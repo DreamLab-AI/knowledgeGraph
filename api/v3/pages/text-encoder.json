@@ -217,8 +217,24 @@
       "label": "AI Video"
     },
     {
-      "slug": "diffusion-models",
-      "label": "Diffusion Models"
+      "slug": "conditional-image-generation",
+      "label": "Conditional Image Generation"
+    },
+    {
+      "slug": "diffusion-model",
+      "label": "Diffusion Model"
+    },
+    {
+      "slug": "ksampler",
+      "label": "KSampler"
+    },
+    {
+      "slug": "latent-diffusion-pipeline",
+      "label": "Latent Diffusion Pipeline"
+    },
+    {
+      "slug": "latent-tensor",
+      "label": "Latent Tensor"
     }
   ],
   "reviewBinding": {

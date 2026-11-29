@@ -68,10 +68,6 @@
       {
         "id": "urn:ngm:class:spatial-audio-processor",
         "label": "Spatial Audio Processor"
-      },
-      {
-        "id": "urn:ngm:class:coordinate-system",
-        "label": "3D Coordinate System"
       }
     ],
     "enables": [
@@ -122,16 +118,12 @@
         "label": "3D Scene Graph"
       },
       {
-        "id": "urn:ngm:class:immersive-audio-system",
-        "label": "Immersive Audio System"
+        "id": "urn:ngm:class:immersive-audio",
+        "label": "Immersive Audio"
       },
       {
         "id": "urn:ngm:class:virtual-environment-specification",
         "label": "Virtual Environment Specification"
-      },
-      {
-        "id": "urn:ngm:class:scene-graph",
-        "label": "3D Scene Graph"
       }
     ],
     "relatedTo": []
@@ -185,12 +177,12 @@
         "label": "glTF (3D File Format)"
       },
       {
-        "id": "urn:ngm:class:open-usd",
-        "label": "OpenUSD"
-      },
-      {
         "id": "urn:ngm:class:open-xr",
         "label": "OpenXR"
+      },
+      {
+        "id": "urn:ngm:class:universal-scene-description",
+        "label": "OpenUSD"
       }
     ],
     "requires": [
@@ -249,8 +241,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",
@@ -488,8 +480,8 @@
       "label": "Data Layer"
     },
     {
-      "slug": "immersive-audio-system",
-      "label": "Immersive Audio System"
+      "slug": "immersive-audio",
+      "label": "Immersive Audio"
     },
     {
       "slug": "sc-interaction",

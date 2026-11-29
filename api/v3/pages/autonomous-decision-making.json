@@ -187,6 +187,10 @@
         "label": "Multi-Criteria Decision Analysis"
       },
       {
+        "id": "urn:ngm:class:reward-function",
+        "label": "Reward Function"
+      },
+      {
         "id": "urn:ngm:class:utility-theory",
         "label": "Utility Theory"
       },
@@ -197,10 +201,6 @@
       {
         "id": "urn:ngm:class:ai-alignment",
         "label": "AI Alignment"
-      },
-      {
-        "id": "urn:ngm:class:ai-safety",
-        "label": "AI Safety"
       }
     ],
     "requires": [
@@ -403,8 +403,8 @@
         "label": "Information Processing"
       },
       {
-        "id": "urn:ngm:class:knowledge-graphs",
-        "label": "Knowledge Graphs"
+        "id": "urn:ngm:class:knowledge-graph",
+        "label": "Knowledge Graph"
       }
     ],
     "uses": [
@@ -425,8 +425,8 @@
         "label": "Neural Network"
       },
       {
-        "id": "urn:ngm:class:brain-computer-interface",
-        "label": "Brain Computer Interface"
+        "id": "urn:ngm:class:brain-computer-interfaces",
+        "label": "Brain Computer Interfaces"
       },
       {
         "id": "urn:ngm:class:computational-modelling",
@@ -489,8 +489,8 @@
         "label": "NIST AI Risk Management Framework"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:alan-turing-institute",
@@ -509,10 +509,6 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:cognitive-science",
-        "label": "Cognitive Science"
-      },
-      {
         "id": "urn:ngm:class:control-theory",
         "label": "Control Theory"
       },
@@ -525,10 +521,6 @@
         "label": "Natural Language Processing"
       },
       {
-        "id": "urn:ngm:class:operations-research",
-        "label": "Operations Research"
-      },
-      {
         "id": "urn:ngm:class:spatial-computing",
         "label": "Spatial Computing"
       },
@@ -539,14 +531,22 @@
       {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
+      },
+      {
+        "id": "urn:ngm:class:ai-technique",
+        "label": "AI Technique"
+      },
+      {
+        "id": "urn:ngm:class:responsible-ai",
+        "label": "Responsible AI"
       }
     ]
   },
   "wikilinks": [],
   "backlinks": [
     {
-      "slug": "ai-agents",
-      "label": "ai agents"
+      "slug": "ai-agent",
+      "label": "AI Agent"
     },
     {
       "slug": "ai-applications",

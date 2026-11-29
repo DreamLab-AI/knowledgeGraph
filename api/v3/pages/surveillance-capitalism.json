@@ -221,8 +221,8 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:application-programming-interface",
-        "label": "Application Programming Interface"
+        "id": "urn:ngm:class:api",
+        "label": "API"
       },
       {
         "id": "urn:ngm:class:digital-infrastructure",
@@ -449,8 +449,8 @@
   "wikilinks": [],
   "backlinks": [
     {
-      "slug": "ai-risks",
-      "label": "AI Risks"
+      "slug": "ai-risk",
+      "label": "AI Risk"
     },
     {
       "slug": "death-of-the-internet",

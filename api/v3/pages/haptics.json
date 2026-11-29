@@ -71,10 +71,6 @@
         "label": "Tactile Feedback"
       },
       {
-        "id": "urn:ngm:class:haptic-feedback",
-        "label": "Tactile Feedback"
-      },
-      {
         "id": "urn:ngm:class:texture-simulation",
         "label": "Texture Simulation"
       }
@@ -224,8 +220,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       }
     ],
     "contrastsWith": [

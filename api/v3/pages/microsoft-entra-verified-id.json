@@ -141,9 +141,9 @@
       "slug": "privacy-enhancing-technologies"
     },
     {
-      "id": "urn:ngm:class:privacy-preserving-technology",
-      "label": "Privacy Preserving Technology",
-      "slug": "privacy-preserving-technology"
+      "id": "urn:ngm:class:privacy-preserving",
+      "label": "Privacy-Preserving",
+      "slug": "privacy-preserving"
     },
     {
       "id": "urn:ngm:class:spatial-computing",
@@ -341,9 +341,9 @@
       "slug": "artificial-intelligence"
     },
     {
-      "id": "urn:ngm:class:blockchain-technology",
-      "label": "Blockchain Technology",
-      "slug": "blockchain-technology"
+      "id": "urn:ngm:class:distributed-ledger",
+      "label": "Distributed Ledger",
+      "slug": "distributed-ledger"
     },
     {
       "id": "urn:ngm:class:documentation",
@@ -351,9 +351,9 @@
       "slug": "documentation"
     },
     {
-      "id": "urn:ngm:class:open-standards",
-      "label": "Open Standards",
-      "slug": "open-standards"
+      "id": "urn:ngm:class:open-standard",
+      "label": "Open Standard",
+      "slug": "open-standard"
     },
     {
       "id": "urn:ngm:class:systems-theory",
@@ -361,14 +361,24 @@
       "slug": "systems-theory"
     },
     {
+      "id": "urn:ngm:class:append-only-log",
+      "label": "Append-Only Log",
+      "slug": "append-only-log"
+    },
+    {
       "id": "urn:ngm:class:data",
       "label": "Data",
       "slug": "data"
     },
     {
-      "id": "urn:ngm:class:distributed-ledger-technology",
-      "label": "Distributed Ledger Technology",
-      "slug": "distributed-ledger-technology"
+      "id": "urn:ngm:class:data-structure",
+      "label": "Data Structure",
+      "slug": "data-structure"
+    },
+    {
+      "id": "urn:ngm:class:multi-party-database",
+      "label": "Multi-Party Database",
+      "slug": "multi-party-database"
     },
     {
       "id": "urn:ngm:class:software-engineering",
@@ -376,9 +386,9 @@
       "slug": "software-engineering"
     },
     {
-      "id": "urn:ngm:class:standards",
-      "label": "Standards",
-      "slug": "standards"
+      "id": "urn:ngm:class:state-machine-replication",
+      "label": "State Machine Replication",
+      "slug": "state-machine-replication"
     },
     {
       "id": "urn:ngm:class:computer-science",
@@ -391,9 +401,9 @@
       "slug": "data-management"
     },
     {
-      "id": "urn:ngm:class:distributed-systems",
-      "label": "Distributed Systems",
-      "slug": "distributed-systems"
+      "id": "urn:ngm:class:distributed-computing",
+      "label": "Distributed Computing",
+      "slug": "distributed-computing"
     },
     {
       "id": "urn:ngm:class:infra-software-engineering",
@@ -401,14 +411,14 @@
       "slug": "infra-software-engineering"
     },
     {
-      "id": "urn:ngm:class:metaverse",
-      "label": "Metaverse",
-      "slug": "metaverse"
+      "id": "urn:ngm:class:concurrent-computing",
+      "label": "Concurrent Computing",
+      "slug": "concurrent-computing"
     },
     {
-      "id": "urn:ngm:class:digital-infrastructure",
-      "label": "Digital Infrastructure",
-      "slug": "digital-infrastructure"
+      "id": "urn:ngm:class:coordination-systems",
+      "label": "Coordination Systems",
+      "slug": "coordination-systems"
     },
     {
       "id": "urn:ngm:class:infra-data-management",
@@ -416,19 +426,9 @@
       "slug": "infra-data-management"
     },
     {
-      "id": "urn:ngm:class:multiverse",
-      "label": "Multiverse",
-      "slug": "multiverse"
-    },
-    {
-      "id": "urn:ngm:class:sc-platform-and-environment",
-      "label": "Platform and Environment",
-      "slug": "sc-platform-and-environment"
-    },
-    {
-      "id": "urn:ngm:class:semantic-spatial-web-layer",
-      "label": "Semantic Spatial Web Layer",
-      "slug": "semantic-spatial-web-layer"
+      "id": "urn:ngm:class:networked-systems",
+      "label": "Networked Systems",
+      "slug": "networked-systems"
     }
   ],
   "inheritedRelations": {
@@ -458,15 +458,19 @@
         "label": "Cryptographic Proof"
       },
       {
-        "id": "urn:ngm:class:issuer-signature",
-        "label": "Issuer Signature"
+        "id": "urn:ngm:class:holder-binding",
+        "label": "Holder Binding"
       },
       {
-        "id": "urn:ngm:class:proof-method",
-        "label": "Proof Method"
+        "id": "urn:ngm:class:issuer-signature",
+        "label": "Issuer Signature"
       }
     ],
     "requires": [
+      {
+        "id": "urn:ngm:class:cryptographic-key-management",
+        "label": "Cryptographic Key Management"
+      },
       {
         "id": "urn:ngm:class:cryptography-security-and-privacy",
         "label": "Cryptography Security and Privacy"
@@ -474,10 +478,6 @@
       {
         "id": "urn:ngm:class:decentralised-identifier",
         "label": "Decentralised Identifier"
-      },
-      {
-        "id": "urn:ngm:class:decentralized-identity-did",
-        "label": "Decentralized Identity (DID)"
       },
       {
         "id": "urn:ngm:class:did-document",
@@ -624,16 +624,16 @@
         "label": "X.509 Certificate"
       },
       {
+        "id": "urn:ngm:class:fraud-proof",
+        "label": "Fraud Proof"
+      },
+      {
+        "id": "urn:ngm:class:interactive-proof",
+        "label": "Interactive Proof"
+      },
+      {
         "id": "urn:ngm:class:multi-party-computation",
         "label": "Multi-Party Computation"
-      },
-      {
-        "id": "urn:ngm:class:trusted-execution-environment",
-        "label": "Trusted Execution Environment"
-      },
-      {
-        "id": "urn:ngm:class:open-id-connect",
-        "label": "OpenID Connect"
       }
     ],
     "bridgesTo": [
@@ -646,8 +646,8 @@
         "label": "W3C Standard"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:cryptography",
@@ -662,12 +662,12 @@
         "label": "Decentralised Identity"
       },
       {
-        "id": "urn:ngm:class:verifiable-credentials",
-        "label": "Verifiable Credential"
+        "id": "urn:ngm:class:distributed-collaboration",
+        "label": "Distributed Collaboration"
       },
       {
-        "id": "urn:ngm:class:did-nostr-identity",
-        "label": "DID Nostr Identity"
+        "id": "urn:ngm:class:machine-learning",
+        "label": "Machine Learning"
       }
     ],
     "uses": [
@@ -726,16 +726,16 @@
         "label": "Healthcare Data Interoperability"
       },
       {
+        "id": "urn:ngm:class:supply-chain-provenance",
+        "label": "Supply Chain Provenance"
+      },
+      {
         "id": "urn:ngm:class:authentication",
         "label": "Authentication"
       },
       {
-        "id": "urn:ngm:class:data-integrity",
-        "label": "Data Integrity"
-      },
-      {
-        "id": "urn:ngm:class:non-repudiation",
-        "label": "Non-Repudiation"
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
       }
     ],
     "standardizedBy": [
@@ -764,8 +764,8 @@
         "label": "W3C Verifiable Credentials Data Model"
       },
       {
-        "id": "urn:ngm:class:w3-c-did-specification",
-        "label": "W3C DID Specification"
+        "id": "urn:ngm:class:w3-c-did",
+        "label": "W3C DID"
       },
       {
         "id": "urn:ngm:class:decentralized-identity-foundation",
@@ -774,8 +774,8 @@
     ],
     "partOf": [
       {
-        "id": "urn:ngm:class:self-sovereign-identity-ssi",
-        "label": "Self-Sovereign Identity (SSI)"
+        "id": "urn:ngm:class:self-sovereign-identity",
+        "label": "Self Sovereign Identity"
       },
       {
         "id": "urn:ngm:class:trust-infrastructure",
@@ -802,14 +802,14 @@
         "label": "Security"
       },
       {
-        "id": "urn:ngm:class:blockchain-network",
-        "label": "Blockchain Network"
+        "id": "urn:ngm:class:identity-management",
+        "label": "Identity Management"
       }
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:access-control-system",
-        "label": "Access Control System"
+        "id": "urn:ngm:class:access-control",
+        "label": "Access Control"
       },
       {
         "id": "urn:ngm:class:blockchain-network",

@@ -24,7 +24,6 @@ uses:
 supports:
   - urn:ngm:class:machine-learning-discipline-model
   - urn:ngm:class:data-processing
-  - urn:ngm:class:machine-learning-discipline-model
 relatedTo:
   - urn:ngm:class:unsupervised-learning
   - urn:ngm:class:data-preprocessing

@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Speaker Recognition
 resource: urn:ngm:class:speaker-recognition
-domain: ai
+domain: artificial-intelligence
 description: "The automated identification or verification of a person's identity based on characteristics of their voice derived from acoustic speech signals. Speaker recognition encompasses two sub-tasks: speaker verification (confirming a claimed identity) and speaker identification (determining who among a set of known speakers produced a given utterance). Systems extract speaker-discriminative features suc"
 maturity: established
 quality: 0.62
@@ -21,7 +21,7 @@ enables:
 dependsOn:
   - urn:ngm:class:machine-learning
 contrastsWith:
-  - urn:ngm:class:speech-recognition
+  - urn:ngm:class:automatic-speech-recognition
   - urn:ngm:class:voice-activity-detection
 uses:
   - urn:ngm:class:neural-network

@@ -4,7 +4,7 @@ type: Class
 title: "ETSI Domain: Data Management + Ethics"
 resource: urn:ngm:class:etsi-domain-data-management-ethics
 domain: artificial-intelligence
-description: Crossover domain for ETSI metaverse categorisation addressing ical data handling, privacy-preserving storage, consent management, and responsible data governance.
+description: "ETSI Domain: Data Management + Ethics is a crossover category in the ETSI metaverse domain taxonomy for components that must deliver data management functions while meeting ethical and legal constraints on personal data. It covers consent, privacy controls, anonymisation, audit logging, data minimisation, erasure and privacy-preserving analytics, applied to immersive and AI-driven platforms whose "
 maturity: established
 quality: 0.35
 is-a:
@@ -15,16 +15,15 @@ hasPart:
   - urn:ngm:class:audit-logging
   - urn:ngm:class:privacy-controls
   - urn:ngm:class:consent-management
-  - urn:ngm:class:anonymization
+  - urn:ngm:class:anonymisation
   - urn:ngm:class:privacy-preserving-analytics
   - urn:ngm:class:data-minimisation
   - urn:ngm:class:right-to-be-forgotten
 requires:
   - urn:ngm:class:ethics-and-law
   - urn:ngm:class:data-management
-  - urn:ngm:class:ethics-law
   - urn:ngm:class:gdpr
-  - urn:ngm:class:privacy-regulations
+  - urn:ngm:class:privacy-regulation
   - urn:ngm:class:privacy-by-design
   - urn:ngm:class:data-protection-impact-assessment
 enables:
@@ -37,7 +36,7 @@ enables:
   - urn:ngm:class:transparency-reporting
 dependsOn:
   - urn:ngm:class:gdpr
-  - urn:ngm:class:privacy-regulations
+  - urn:ngm:class:privacy-regulation
   - urn:ngm:class:consent-management
   - urn:ngm:class:audit-logging
   - urn:ngm:class:blockchain
@@ -46,6 +45,7 @@ implements:
   - urn:ngm:class:etsi-metaverse-domain-taxonomy
   - urn:ngm:class:gdpr
   - urn:ngm:class:eu-ai-act
+  - urn:ngm:class:gdpr-compliance
 contrastsWith:
   - urn:ngm:class:etsi-domain-data-management-ai
   - urn:ngm:class:etsi-domain-data-management-security
@@ -80,12 +80,12 @@ relatedTo:
   - urn:ngm:class:information-security
   - urn:ngm:class:identity-management
   - urn:ngm:class:digital-rights
-  - urn:ngm:class:ai-fairness
+  - urn:ngm:class:fairness
   - urn:ngm:class:algorithmic-transparency
   - urn:ngm:class:consent-registry
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T01:15:00Z"}
 ---
 
 # ETSI Domain: Data Management + Ethics
 
-Crossover domain for ETSI metaverse categorisation addressing ical data handling, privacy-preserving storage, consent management, and responsible data governance.
+ETSI Domain: Data Management + Ethics is a crossover category in the ETSI metaverse domain taxonomy for components that must deliver data management functions while meeting ethical and legal constraints on personal data. It covers consent, privacy controls, anonymisation, audit logging, data minimisation, erasure and privacy-preserving analytics, applied to immersive and AI-driven platforms whose sensors capture unusually sensitive behavioural and biometric data.

@@ -4,7 +4,7 @@ type: Class
 title: Cross-Validation
 resource: urn:ngm:class:cross-validation
 domain: machine-learning
-description: Cross-validation is a statistical resampling technique for evaluating machine learning model performance by partitioning available data into complementary training and validation subsets, training the model on each partition in turn, and averaging the resulting error estimates. It provides a less optimistic and more generalisable estimate of out-of-sample predictive performance than a single train
+description: Cross-validation is a family of resampling procedures that estimate how well a predictive model will perform on unseen data. The available observations are repeatedly divided into a training portion and a held-out validation portion, the model is fitted and scored on each division, and the scores are averaged. It lets scarce labelled data serve both for fitting and for evaluation, and it underpins
 maturity: established
 quality: 0.9
 is-a:
@@ -26,7 +26,6 @@ requires:
   - urn:ngm:class:resampling
   - urn:ngm:class:performance-metrics
   - urn:ngm:class:annotated-dataset
-  - urn:ngm:class:performance-metrics
   - urn:ngm:class:loss-function
 enables:
   - urn:ngm:class:hyperparameter-tuning
@@ -41,7 +40,7 @@ dependsOn:
   - urn:ngm:class:statistical-estimation
   - urn:ngm:class:statistical-learning-theory
   - urn:ngm:class:supervised-learning
-  - urn:ngm:class:ai-machine-learning
+  - urn:ngm:class:machine-learning
 implements:
   - urn:ngm:class:statistical-inference
   - urn:ngm:class:resampling
@@ -55,7 +54,6 @@ bridgesTo:
 uses:
   - urn:ngm:class:performance-metrics
   - urn:ngm:class:loss-function
-  - urn:ngm:class:performance-metrics
   - urn:ngm:class:random-forest
   - urn:ngm:class:boosting
   - urn:ngm:class:convolutional-neural-network
@@ -81,9 +79,9 @@ relatedTo:
   - urn:ngm:class:bayesian-optimisation
   - urn:ngm:class:auto-ml
   - urn:ngm:class:deep-learning
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Cross-Validation
 
-Cross-validation is a statistical resampling technique for evaluating machine learning model performance by partitioning available data into complementary training and validation subsets, training the model on each partition in turn, and averaging the resulting error estimates. It provides a less optimistic and more generalisable estimate of out-of-sample predictive performance than a single train–test split.
+Cross-validation is a family of resampling procedures that estimate how well a predictive model will perform on unseen data. The available observations are repeatedly divided into a training portion and a held-out validation portion, the model is fitted and scored on each division, and the scores are averaged. It lets scarce labelled data serve both for fitting and for evaluation, and it underpins model selection and hyperparameter tuning.

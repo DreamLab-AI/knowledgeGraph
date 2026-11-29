@@ -95,11 +95,6 @@
       "slug": "applied-mathematics"
     },
     {
-      "id": "urn:ngm:class:applied-mathematics-domain",
-      "label": "Applied Mathematics Domain",
-      "slug": "applied-mathematics-domain"
-    },
-    {
       "id": "urn:ngm:class:artificial-intelligence",
       "label": "Artificial Intelligence",
       "slug": "artificial-intelligence"
@@ -125,14 +120,9 @@
       "slug": "cybernetics"
     },
     {
-      "id": "urn:ngm:class:dynamical-systems-theory",
-      "label": "Dynamical Systems Theory",
-      "slug": "dynamical-systems-theory"
-    },
-    {
-      "id": "urn:ngm:class:mathematical-modelling",
-      "label": "Mathematical Modelling",
-      "slug": "mathematical-modelling"
+      "id": "urn:ngm:class:mathematical-model",
+      "label": "Mathematical Model",
+      "slug": "mathematical-model"
     },
     {
       "id": "urn:ngm:class:robo-actuation-and-control",
@@ -170,14 +160,14 @@
       "slug": "machine-learning"
     },
     {
-      "id": "urn:ngm:class:mathematical-physics",
-      "label": "Mathematical Physics",
-      "slug": "mathematical-physics"
-    },
-    {
       "id": "urn:ngm:class:mathematical-science",
       "label": "Mathematical Science",
       "slug": "mathematical-science"
+    },
+    {
+      "id": "urn:ngm:class:model",
+      "label": "Model",
+      "slug": "model"
     },
     {
       "id": "urn:ngm:class:robotic-system",
@@ -231,6 +221,10 @@
         "label": "Cost Function"
       },
       {
+        "id": "urn:ngm:class:feedback-loop",
+        "label": "Feedback Loop"
+      },
+      {
         "id": "urn:ngm:class:kalman-filter",
         "label": "Kalman Filter"
       },
@@ -249,10 +243,6 @@
       {
         "id": "urn:ngm:class:reward-signal",
         "label": "Reward Signal"
-      },
-      {
-        "id": "urn:ngm:class:safety-constraint",
-        "label": "Safety Constraint"
       }
     ],
     "requires": [
@@ -291,12 +281,20 @@
     ],
     "enables": [
       {
+        "id": "urn:ngm:class:autonomous-navigation",
+        "label": "Autonomous Navigation"
+      },
+      {
         "id": "urn:ngm:class:autonomous-system",
         "label": "Autonomous System"
       },
       {
         "id": "urn:ngm:class:energy-management",
         "label": "Energy Management"
+      },
+      {
+        "id": "urn:ngm:class:energy-optimization",
+        "label": "Energy Optimisation"
       },
       {
         "id": "urn:ngm:class:force-control",
@@ -307,20 +305,12 @@
         "label": "Motion Planning"
       },
       {
+        "id": "urn:ngm:class:precision-manufacturing",
+        "label": "Precision Manufacturing"
+      },
+      {
         "id": "urn:ngm:class:process-automation",
         "label": "Process Automation"
-      },
-      {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
-      },
-      {
-        "id": "urn:ngm:class:control-system",
-        "label": "Control Systems"
-      },
-      {
-        "id": "urn:ngm:class:decision-support",
-        "label": "Decision Support"
       }
     ],
     "dependsOn": [
@@ -337,7 +327,7 @@
         "label": "Linear Algebra"
       },
       {
-        "id": "urn:ngm:class:lyapunov-stability",
+        "id": "urn:ngm:class:lyapunov-stability-theory",
         "label": "Lyapunov Stability"
       },
       {
@@ -409,10 +399,6 @@
         "label": "Rule-Based Systems"
       },
       {
-        "id": "urn:ngm:class:classical-ai",
-        "label": "Classical AI"
-      },
-      {
         "id": "urn:ngm:class:symbolic-ai",
         "label": "Symbolic AI"
       },
@@ -423,6 +409,10 @@
       {
         "id": "urn:ngm:class:classical-optimisation-without-feedback",
         "label": "Classical Optimisation Without Feedback"
+      },
+      {
+        "id": "urn:ngm:class:model-free-heuristic-tuning",
+        "label": "Model-Free Heuristic Tuning"
       }
     ],
     "bridgesTo": [
@@ -431,8 +421,20 @@
         "label": "Attitude Control"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
+      },
+      {
+        "id": "urn:ngm:class:robotics",
+        "label": "Robotics"
+      },
+      {
+        "id": "urn:ngm:class:spatial-computing",
+        "label": "Spatial Computing"
+      },
+      {
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:digital-twin",
@@ -443,20 +445,8 @@
         "label": "Reinforcement Learning"
       },
       {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
-      },
-      {
-        "id": "urn:ngm:class:functional-analysis",
-        "label": "Functional Analysis"
-      },
-      {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
-      },
-      {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
+        "id": "urn:ngm:class:hamiltonian-dynamics",
+        "label": "Hamiltonian Dynamics"
       }
     ],
     "uses": [
@@ -585,10 +575,6 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:control-theory",
-        "label": "Control Theory"
-      },
-      {
         "id": "urn:ngm:class:dynamics",
         "label": "Dynamics"
       },
@@ -611,6 +597,10 @@
       {
         "id": "urn:ngm:class:safety-critical-systems",
         "label": "Safety-Critical Systems"
+      },
+      {
+        "id": "urn:ngm:class:simulation-environment",
+        "label": "Simulation Environment"
       },
       {
         "id": "urn:ngm:class:ai-application",

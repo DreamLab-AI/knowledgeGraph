@@ -4,7 +4,7 @@ type: Class
 title: AI Governance Principle
 resource: urn:ngm:class:ai-governance-principle
 domain: artificial-intelligence
-description: A normative rule or guideline that shapes the design, development, deployment, and oversight of AI systems to ensure they remain safe, fair, transparent, and accountable. AI governance principles operationalise ethical commitments into actionable standards, informing policy frameworks such as the OECD AI Principles and the EU AI Act, and guiding organisational decision-making throughout the AI lif
+description: "An AI governance principle is a normative commitment, such as fairness, transparency, accountability, robustness or human oversight, that guides how artificial intelligence systems are designed, deployed and supervised. Principles are expressed in intergovernmental recommendations, statutes, technical standards and corporate policies, and they become enforceable only when translated into specific "
 maturity: emerging
 quality: 0.91
 is-a:
@@ -61,7 +61,7 @@ standardizedBy:
   - urn:ngm:class:iso-iec-42001
   - urn:ngm:class:oecd-ai-principles
   - urn:ngm:class:bletchley-declaration
-  - urn:ngm:class:g7-hiroshima-ai-process
+  - urn:ngm:class:hiroshima-ai-process
 relatedTo:
   - urn:ngm:class:ai-alignment
   - urn:ngm:class:responsible-ai-principles
@@ -69,9 +69,9 @@ relatedTo:
   - urn:ngm:class:societal-impact
   - urn:ngm:class:digital-rights
   - urn:ngm:class:regulatory-compliance
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:12:19Z"}
 ---
 
 # AI Governance Principle
 
-A normative rule or guideline that shapes the design, development, deployment, and oversight of AI systems to ensure they remain safe, fair, transparent, and accountable. AI governance principles operationalise ethical commitments into actionable standards, informing policy frameworks such as the OECD AI Principles and the EU AI Act, and guiding organisational decision-making throughout the AI lifecycle.
+An AI governance principle is a normative commitment, such as fairness, transparency, accountability, robustness or human oversight, that guides how artificial intelligence systems are designed, deployed and supervised. Principles are expressed in intergovernmental recommendations, statutes, technical standards and corporate policies, and they become enforceable only when translated into specific duties, tests and documentation. They supply the shared vocabulary on which most national AI regulation and organisational AI governance is built.

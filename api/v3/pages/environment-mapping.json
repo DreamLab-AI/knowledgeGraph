@@ -15,7 +15,7 @@
     "state": "pending",
     "keys": []
   },
-  "definition": "Environment mapping is the robotics and computer-vision process of building a spatial representation of a robot's surroundings from sensor data such as lidar, cameras, or depth sensors. Representations include occupancy grids, point clouds, and topological or semantic maps that record obstacles, free space, and landmarks. Accurate mapping is a prerequisite for localisation, path planning, and safe autonomous navigation.",
+  "definition": "Environmental mapping is the computational process of constructing spatial representations of a physical environment from sensor data, enabling autonomous agents or robots to understand, navigate, and interact with their surroundings. It encompasses techniques that transform raw sensory inputs\u2014such as lidar point clouds, camera imagery, and depth data\u2014into structured geometric or semantic maps used for path planning and obstacle avoidance.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:robo-navigation-and-planning",
@@ -27,13 +27,31 @@
   "maturity": "established",
   "relationships": {
     "hasPart": [],
-    "requires": [],
+    "requires": [
+      {
+        "id": "urn:ngm:class:sensor-fusion",
+        "label": "Sensor Fusion"
+      },
+      {
+        "id": "urn:ngm:class:lidar",
+        "label": "Lidar"
+      }
+    ],
     "enables": [],
     "dependsOn": [],
     "implements": [],
     "contrastsWith": [],
     "bridgesTo": [],
-    "uses": [],
+    "uses": [
+      {
+        "id": "urn:ngm:class:point-cloud",
+        "label": "Point Cloud"
+      },
+      {
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
+      }
+    ],
     "supports": [],
     "standardizedBy": [],
     "partOf": [],
@@ -45,6 +63,14 @@
       {
         "id": "urn:ngm:class:mobile-robot-platform",
         "label": "Mobile Robot Platform"
+      },
+      {
+        "id": "urn:ngm:class:mapping",
+        "label": "Mapping"
+      },
+      {
+        "id": "urn:ngm:class:localisation",
+        "label": "Localization"
       }
     ]
   },
@@ -126,14 +152,14 @@
         "label": "Simultaneous Localisation and Mapping"
       },
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
+        "id": "urn:ngm:class:trajectory-planning",
+        "label": "Trajectory Planning"
       }
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:actuators",
-        "label": "Actuators"
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
       },
       {
         "id": "urn:ngm:class:control-system",
@@ -144,8 +170,8 @@
         "label": "Kinematics"
       },
       {
-        "id": "urn:ngm:class:sensors",
-        "label": "Sensors"
+        "id": "urn:ngm:class:sensor",
+        "label": "Sensor"
       },
       {
         "id": "urn:ngm:class:agile-software-development",
@@ -236,11 +262,11 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
-        "id": "urn:ngm:class:agents",
+        "id": "urn:ngm:class:agent",
         "label": "Intelligent Agents"
       },
       {
@@ -342,8 +368,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -364,7 +390,7 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
@@ -384,8 +410,16 @@
   "wikilinks": [],
   "backlinks": [
     {
+      "slug": "3-d-reconstruction",
+      "label": "3D Reconstruction"
+    },
+    {
       "slug": "mobile-robot-platform",
       "label": "Mobile Robot Platform"
+    },
+    {
+      "slug": "perception-system",
+      "label": "Perception System"
     }
   ],
   "reviewBinding": {

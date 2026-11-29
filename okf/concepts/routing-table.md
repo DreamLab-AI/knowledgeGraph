@@ -26,7 +26,7 @@ bridgesTo:
 uses:
   - urn:ngm:class:routing-protocol
 supports:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
 standardizedBy:
   - urn:ngm:class:network-protocol
 partOf:

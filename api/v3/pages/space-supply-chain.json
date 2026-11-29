@@ -52,10 +52,6 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:space-prime",
-        "label": "Space Prime"
-      },
-      {
         "id": "urn:ngm:class:space-systems-integrator",
         "label": "Space Systems Integrator"
       },

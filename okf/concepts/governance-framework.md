@@ -22,6 +22,7 @@ enables:
   - urn:ngm:class:risk-management
   - urn:ngm:class:resource-management
   - urn:ngm:class:strategic-alignment
+  - urn:ngm:class:regulatory-compliance
 implements:
   - urn:ngm:class:decision-rights
   - urn:ngm:class:accountability
@@ -31,6 +32,7 @@ bridgesTo:
   - urn:ngm:class:ai-governance-and-ethics
   - urn:ngm:class:data-governance
   - urn:ngm:class:decentralised-autonomous-organisation
+  - urn:ngm:class:ai-governance
 standardizedBy:
   - urn:ngm:class:cobit
   - urn:ngm:class:itil
@@ -40,6 +42,10 @@ relatedTo:
   - urn:ngm:class:enterprise-architecture
   - urn:ngm:class:regulatory-compliance
   - urn:ngm:class:change-management
+  - urn:ngm:class:governance
+  - urn:ngm:class:ai-governance
+  - urn:ngm:class:corporate-governance
+  - urn:ngm:class:data-governance
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

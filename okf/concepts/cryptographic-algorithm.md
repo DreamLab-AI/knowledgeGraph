@@ -31,13 +31,13 @@ contrastsWith:
   - urn:ngm:class:obfuscation
 bridgesTo:
   - urn:ngm:class:blockchain
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
 supports:
   - urn:ngm:class:zero-knowledge-proof
   - urn:ngm:class:transport-layer-security
   - urn:ngm:class:public-key-infrastructure
 standardizedBy:
-  - urn:ngm:class:internet-engineering-task-force
+  - urn:ngm:class:ietf
 relatedTo:
   - urn:ngm:class:public-key-cryptography
   - urn:ngm:class:message-authentication-code

@@ -4,7 +4,7 @@ type: Class
 title: Network Component
 resource: urn:ngm:class:network-component
 domain: blockchain
-description: Network Component represents the fundamental infrastructure elements that constitute blockchain networks, including different node types, network protocols, and communication layers.
+description: A network component is a discrete element of a communications network that performs a defined function in moving, securing, managing or validating data. The term covers physical and virtualised devices in telecommunications and computer networks, such as routers, switches, firewalls and wireless access points, and the software roles that make up a blockchain network, such as full nodes, light node
 maturity: emerging
 quality: 0.35
 is-a:
@@ -47,9 +47,9 @@ relatedTo:
   - urn:ngm:class:peer-to-peer-network
   - urn:ngm:class:gossip-protocol
   - urn:ngm:class:blockchain-network
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T23:30:00Z"}
 ---
 
 # Network Component
 
-Network Component represents the fundamental infrastructure elements that constitute blockchain networks, including different node types, network protocols, and communication layers.
+A network component is a discrete element of a communications network that performs a defined function in moving, securing, managing or validating data. The term covers physical and virtualised devices in telecommunications and computer networks, such as routers, switches, firewalls and wireless access points, and the software roles that make up a blockchain network, such as full nodes, light nodes, validators and ordering services.

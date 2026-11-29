@@ -4,7 +4,7 @@ type: Class
 title: Translation
 resource: urn:ngm:class:translation
 domain: artificial-intelligence
-description: Machine Translation (MT) is the automated conversion of natural language text or speech from a source language into semantically and pragmatically equivalent target language output, evolving from rule-based symbolic approaches (RBMT, 1950s-1990s) through statistical phrase-based models (SMT, Mose...
+description: Translation, in the computational sense, is the automatic conversion of text or speech from a source language into a target language while preserving meaning, register and intent. It developed through rule-based, statistical and neural methods, and is now dominated by Transformer encoder-decoder systems and general-purpose large language models. Quality is judged by automatic metrics and expert hu
 maturity: established
 quality: 0.52
 is-a:
@@ -29,10 +29,9 @@ requires:
   - urn:ngm:class:parallel-corpus
   - urn:ngm:class:subword-tokenisation
   - urn:ngm:class:neural-network-text-tokenisation
-  - urn:ngm:class:parallel-corpus
-  - urn:ngm:class:subword-tokenisation
   - urn:ngm:class:bilingual-evaluation-data
   - urn:ngm:class:language-pair-coverage
+  - urn:ngm:class:tokenization
 enables:
   - urn:ngm:class:content-delivery
   - urn:ngm:class:localisation
@@ -40,7 +39,6 @@ enables:
   - urn:ngm:class:multilingual-communication
   - urn:ngm:class:cross-lingual-information-retrieval
   - urn:ngm:class:low-resource-language-preservation
-  - urn:ngm:class:content-delivery
 dependsOn:
   - urn:ngm:class:attention-mechanism
   - urn:ngm:class:neural-network
@@ -58,7 +56,6 @@ implements:
   - urn:ngm:class:transformer-architecture
 contrastsWith:
   - urn:ngm:class:interpreting
-  - urn:ngm:class:translation
   - urn:ngm:class:rule-based-machine-translation
   - urn:ngm:class:dictionary-based-translation
 uses:
@@ -68,7 +65,6 @@ uses:
   - urn:ngm:class:data-augmentation
   - urn:ngm:class:adapter-modules
   - urn:ngm:class:human-post-editing
-  - urn:ngm:class:data-augmentation
 supports:
   - urn:ngm:class:localisation
   - urn:ngm:class:accessibility
@@ -81,19 +77,17 @@ standardizedBy:
   - urn:ngm:class:iso-639-language-codes
   - urn:ngm:class:wmt-shared-tasks
   - urn:ngm:class:iwslt
-  - urn:ngm:class:comet-metric
   - urn:ngm:class:flores-200-evaluation-set
 relatedTo:
   - urn:ngm:class:natural-language-understanding
   - urn:ngm:class:text-summarisation
   - urn:ngm:class:named-entity-recognition
   - urn:ngm:class:sentiment-analysis
-  - urn:ngm:class:speech-recognition
+  - urn:ngm:class:automatic-speech-recognition
   - urn:ngm:class:text-to-speech
-  - urn:ngm:class:text-summarisation
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:47:38Z"}
 ---
 
 # Translation
 
-Machine Translation (MT) is the automated conversion of natural language text or speech from a source language into semantically and pragmatically equivalent target language output, evolving from rule-based symbolic approaches (RBMT, 1950s-1990s) through statistical phrase-based models (SMT, Mose...
+Translation, in the computational sense, is the automatic conversion of text or speech from a source language into a target language while preserving meaning, register and intent. It developed through rule-based, statistical and neural methods, and is now dominated by Transformer encoder-decoder systems and general-purpose large language models. Quality is judged by automatic metrics and expert human annotation, and varies widely between high-resource and low-resource languages.

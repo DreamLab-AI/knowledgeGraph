@@ -81,8 +81,8 @@
         "label": "Attention Mechanism"
       },
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       }
     ],
     "supports": [
@@ -99,10 +99,6 @@
       }
     ],
     "relatedTo": [
-      {
-        "id": "urn:ngm:class:computer-vision",
-        "label": "Computer Vision"
-      },
       {
         "id": "urn:ngm:class:object-detection",
         "label": "Object Detection"
@@ -248,7 +244,7 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
@@ -290,8 +286,16 @@
       "label": "ADE20K"
     },
     {
+      "slug": "alternative-text",
+      "label": "Alternative Text"
+    },
+    {
       "slug": "attention-weight",
       "label": "Attention Weight"
+    },
+    {
+      "slug": "bertscore",
+      "label": "BERTScore"
     },
     {
       "slug": "blip-2-captioner",

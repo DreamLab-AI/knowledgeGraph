@@ -15,10 +15,8 @@ hasPart:
   - urn:ngm:class:tracking-system
   - urn:ngm:class:watermarking-service
   - urn:ngm:class:content-encryption-engine
-  - urn:ngm:class:intellectual-property-licence-instrument
-  - urn:ngm:class:tracking-system
 requires:
-  - urn:ngm:class:identity-verification-system
+  - urn:ngm:class:identity-verification
   - urn:ngm:class:payment-gateway
   - urn:ngm:class:cryptographic-key-management
 enables:
@@ -26,7 +24,6 @@ enables:
   - urn:ngm:class:piracy-prevention
   - urn:ngm:class:digital-rights-management
   - urn:ngm:class:revenue-distribution
-  - urn:ngm:class:digital-rights-management
 dependsOn:
   - urn:ngm:class:smart-contract
   - urn:ngm:class:blockchain-network
@@ -34,7 +31,6 @@ dependsOn:
 bridgesTo:
   - urn:ngm:class:virtual-economy
 partOf:
-  - urn:ngm:class:content-protection
   - urn:ngm:class:content-protection
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---

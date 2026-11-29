@@ -65,8 +65,8 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
       },
       {
         "id": "urn:ngm:class:object-detection",
@@ -76,9 +76,9 @@
   },
   "inferredSuperClasses": [
     {
-      "id": "urn:ngm:class:augmented-reality-ar",
-      "label": "Augmented Reality (AR)",
-      "slug": "augmented-reality-ar"
+      "id": "urn:ngm:class:augmented-reality",
+      "label": "Augmented Reality",
+      "slug": "augmented-reality"
     },
     {
       "id": "urn:ngm:class:extended-reality",
@@ -101,11 +101,6 @@
       "slug": "human-computer-interaction"
     },
     {
-      "id": "urn:ngm:class:sc-platform-and-environment",
-      "label": "Platform and Environment",
-      "slug": "sc-platform-and-environment"
-    },
-    {
       "id": "urn:ngm:class:ai-research-area",
       "label": "AI Research Area",
       "slug": "ai-research-area"
@@ -114,6 +109,11 @@
       "id": "urn:ngm:class:immersive-technology",
       "label": "Immersive Technology",
       "slug": "immersive-technology"
+    },
+    {
+      "id": "urn:ngm:class:sc-platform-and-environment",
+      "label": "Platform and Environment",
+      "slug": "sc-platform-and-environment"
     },
     {
       "id": "urn:ngm:class:artificial-intelligence",
@@ -191,8 +191,8 @@
         "label": "Device Camera"
       },
       {
-        "id": "urn:ngm:class:real-time-rendering",
-        "label": "Real-Time Rendering"
+        "id": "urn:ngm:class:inertial-measurement-unit",
+        "label": "Inertial Measurement Unit"
       }
     ],
     "enables": [
@@ -221,12 +221,12 @@
         "label": "Spatial Computing Applications"
       },
       {
-        "id": "urn:ngm:class:contextual-information-overlay",
-        "label": "Contextual Information Overlay"
+        "id": "urn:ngm:class:contextual-information-display",
+        "label": "Contextual Information Display"
       },
       {
-        "id": "urn:ngm:class:interactive-holograms",
-        "label": "Interactive Holograms"
+        "id": "urn:ngm:class:contextual-information-overlay",
+        "label": "Contextual Information Overlay"
       }
     ],
     "dependsOn": [
@@ -239,12 +239,20 @@
         "label": "Depth Sensing"
       },
       {
+        "id": "urn:ngm:class:edge-computing",
+        "label": "Edge Computing"
+      },
+      {
         "id": "urn:ngm:class:environmental-understanding",
         "label": "Environmental Understanding"
       },
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
+        "id": "urn:ngm:class:gpu",
+        "label": "GPU"
+      },
+      {
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
       },
       {
         "id": "urn:ngm:class:computer-vision",
@@ -253,20 +261,16 @@
       {
         "id": "urn:ngm:class:graphics-processing",
         "label": "Graphics Processing"
-      },
-      {
-        "id": "urn:ngm:class:human-computer-interaction",
-        "label": "Human-Computer Interaction"
-      },
-      {
-        "id": "urn:ngm:class:sensor-fusion",
-        "label": "Sensor Fusion"
       }
     ],
     "contrastsWith": [
       {
         "id": "urn:ngm:class:virtual-reality",
         "label": "Virtual Reality"
+      },
+      {
+        "id": "urn:ngm:class:mixed-reality",
+        "label": "Mixed Reality"
       },
       {
         "id": "urn:ngm:class:two-dimensional-interface",
@@ -307,16 +311,16 @@
         "label": "Sensor Input"
       },
       {
+        "id": "urn:ngm:class:artificial-intelligence",
+        "label": "Artificial Intelligence"
+      },
+      {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
       },
       {
         "id": "urn:ngm:class:metaverse",
         "label": "Metaverse"
-      },
-      {
-        "id": "urn:ngm:class:3-d-reconstruction",
-        "label": "3D Reconstruction"
       }
     ],
     "uses": [
@@ -333,24 +337,24 @@
         "label": "Inertial Measurement Unit"
       },
       {
+        "id": "urn:ngm:class:depth-sensor",
+        "label": "Depth Sensor"
+      },
+      {
+        "id": "urn:ngm:class:head-mounted-display",
+        "label": "Head-Mounted Display"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning",
+        "label": "Machine Learning"
+      },
+      {
         "id": "urn:ngm:class:eye-tracking",
         "label": "Eye Tracking"
       },
       {
         "id": "urn:ngm:class:hand-tracking",
         "label": "Hand Tracking"
-      },
-      {
-        "id": "urn:ngm:class:haptics",
-        "label": "Haptics"
-      },
-      {
-        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
-        "label": "Simultaneous Localisation and Mapping"
-      },
-      {
-        "id": "urn:ngm:class:geospatial-technology",
-        "label": "Geospatial Technology"
       }
     ],
     "supports": [
@@ -363,6 +367,14 @@
         "label": "Voice Interaction"
       },
       {
+        "id": "urn:ngm:class:digital-twin",
+        "label": "Digital Twin"
+      },
+      {
+        "id": "urn:ngm:class:remote-collaboration",
+        "label": "Remote Collaboration"
+      },
+      {
         "id": "urn:ngm:class:ai-ethics",
         "label": "AI Ethics"
       },
@@ -373,20 +385,12 @@
       {
         "id": "urn:ngm:class:enterprise-training",
         "label": "Enterprise Training"
-      },
-      {
-        "id": "urn:ngm:class:remote-collaboration",
-        "label": "Remote Collaboration"
       }
     ],
     "standardizedBy": [
       {
         "id": "urn:ngm:class:open-xr",
         "label": "OpenXR"
-      },
-      {
-        "id": "urn:ngm:class:w-3-c-web-xr-device-api",
-        "label": "WebXR Device API"
       },
       {
         "id": "urn:ngm:class:web-xr",
@@ -399,12 +403,12 @@
         "label": "Extended Reality (XR)"
       },
       {
-        "id": "urn:ngm:class:spatial-computing",
-        "label": "Spatial Computing"
+        "id": "urn:ngm:class:metaverse",
+        "label": "Metaverse"
       },
       {
-        "id": "urn:ngm:class:spatial-computing-paradigm",
-        "label": "Spatial Computing Paradigm"
+        "id": "urn:ngm:class:spatial-computing",
+        "label": "Spatial Computing"
       },
       {
         "id": "urn:ngm:class:immersive-technology",
@@ -433,16 +437,16 @@
         "label": "WebXR"
       },
       {
+        "id": "urn:ngm:class:gesture-recognition",
+        "label": "Gesture Recognition"
+      },
+      {
+        "id": "urn:ngm:class:scene-understanding",
+        "label": "Scene Understanding"
+      },
+      {
         "id": "urn:ngm:class:edge-computing",
         "label": "Edge Computing"
-      },
-      {
-        "id": "urn:ngm:class:embodied-cognition",
-        "label": "Embodied Cognition"
-      },
-      {
-        "id": "urn:ngm:class:human-computer-interaction",
-        "label": "Human Computer Interaction"
       }
     ]
   },

@@ -13,8 +13,6 @@ hasPart:
   - urn:ngm:class:paris-agreement
   - urn:ngm:class:esg-reporting
   - urn:ngm:class:sustainability-reporting
-  - urn:ngm:class:esg-reporting
-  - urn:ngm:class:sustainability-reporting
 requires:
   - urn:ngm:class:scope-3-emissions
 enables:
@@ -24,14 +22,12 @@ implements:
   - urn:ngm:class:net-zero
 bridgesTo:
   - urn:ngm:class:decarbonisation
-  - urn:ngm:class:decarbonisation
 uses:
-  - urn:ngm:class:greenhouse-gas-protocol
+  - urn:ngm:class:ghg-protocol
   - urn:ngm:class:life-cycle-assessment
 supports:
   - urn:ngm:class:decarbonisation
   - urn:ngm:class:carbon-footprint
-  - urn:ngm:class:decarbonisation
 partOf:
   - urn:ngm:class:governance
 relatedTo:

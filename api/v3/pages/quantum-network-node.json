@@ -44,10 +44,6 @@
         "label": "Quantum Memory Unit"
       },
       {
-        "id": "urn:ngm:class:communication-interface",
-        "label": "Classical Communication Interface"
-      },
-      {
         "id": "urn:ngm:class:optical-switch",
         "label": "Optical Switch"
       },
@@ -94,10 +90,6 @@
       {
         "id": "urn:ngm:class:secure-communication",
         "label": "Ultra-Secure Communication"
-      },
-      {
-        "id": "urn:ngm:class:secure-communication",
-        "label": "Ultra-Secure Communication"
       }
     ],
     "dependsOn": [],
@@ -115,10 +107,6 @@
       {
         "id": "urn:ngm:class:network-infrastructure",
         "label": "Network Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:communication-network",
-        "label": "Quantum Communication Network"
       }
     ],
     "relatedTo": []
@@ -244,8 +232,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       }
     ],
     "contrastsWith": [

@@ -113,8 +113,8 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:cryptographic-keys",
-        "label": "Cryptographic Keys"
+        "id": "urn:ngm:class:cryptographic-key",
+        "label": "Cryptographic Key"
       },
       {
         "id": "urn:ngm:class:public-key-infrastructure",
@@ -193,8 +193,8 @@
         "label": "Trust Anchor"
       },
       {
-        "id": "urn:ngm:class:digital-signatures",
-        "label": "Digital Signatures"
+        "id": "urn:ngm:class:digital-signature",
+        "label": "Digital Signature"
       },
       {
         "id": "urn:ngm:class:key-management",
@@ -369,8 +369,8 @@
         "label": "OpenID Connect"
       },
       {
-        "id": "urn:ngm:class:iso-iec-27001",
-        "label": "ISO/IEC 27001"
+        "id": "urn:ngm:class:iso-27001",
+        "label": "ISO 27001"
       },
       {
         "id": "urn:ngm:class:nist-sp-800-53",
@@ -385,8 +385,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -425,8 +425,8 @@
         "label": "Multi-Factor Authentication"
       },
       {
-        "id": "urn:ngm:class:threat-model",
-        "label": "Threat Model"
+        "id": "urn:ngm:class:threat-modelling",
+        "label": "Threat Modelling"
       },
       {
         "id": "urn:ngm:class:cybersecurity",
@@ -437,8 +437,12 @@
   "wikilinks": [],
   "backlinks": [
     {
-      "slug": "access-control-system",
-      "label": "Access Control System"
+      "slug": "access-control",
+      "label": "Access Control"
+    },
+    {
+      "slug": "credential-management",
+      "label": "Credential Management"
     }
   ],
   "reviewBinding": {

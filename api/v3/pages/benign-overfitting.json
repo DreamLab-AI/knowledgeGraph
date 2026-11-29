@@ -4,18 +4,18 @@
   "slug": "benign-overfitting",
   "public": true,
   "classIri": "urn:ngm:class:benign-overfitting",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Benign overfitting is the phenomenon, observed in heavily overparameterised models such as deep neural networks, where a model fits its training data exactly, including noise, yet still generalises well to unseen data. This contradicts the classical bias-variance trade-off, which predicts that interpolating noise should harm generalisation. It is closely associated with the double-descent risk curve and is a central puzzle in modern statistical learning theory.",
+  "definition": "Benign overfitting is the phenomenon in which an overparameterised predictor fits noisy training data exactly, interpolating even mislabelled or random examples, yet still achieves test error close to the best attainable. It contradicts the classical expectation that fitting noise must harm generalisation. Rigorous results identify conditions on the data, the model and the optimiser under which it occurs, and others under which interpolation is harmful.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:machine-learning",
@@ -237,10 +237,6 @@
         "label": "Overparameterisation"
       },
       {
-        "id": "urn:ngm:class:statistical-learning-theory",
-        "label": "Statistical Learning Theory"
-      },
-      {
         "id": "urn:ngm:class:deep-learning",
         "label": "Deep Learning"
       },
@@ -277,8 +273,8 @@
         "label": "Attention Mechanism"
       },
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
         "id": "urn:ngm:class:kernel-methods",
@@ -384,6 +380,10 @@
         "label": "Computational Infrastructure"
       },
       {
+        "id": "urn:ngm:class:neural-network-architecture",
+        "label": "Neural Network Architecture"
+      },
+      {
         "id": "urn:ngm:class:optimisation-algorithm",
         "label": "Optimisation Algorithm"
       },
@@ -402,13 +402,13 @@
       {
         "id": "urn:ngm:class:statistics",
         "label": "Statistics"
-      },
-      {
-        "id": "urn:ngm:class:neural-network",
-        "label": "Neural Network"
       }
     ],
     "enables": [
+      {
+        "id": "urn:ngm:class:adaptive-npcs",
+        "label": "Adaptive NPCs"
+      },
       {
         "id": "urn:ngm:class:autonomous-system",
         "label": "Autonomous Systems"
@@ -416,6 +416,10 @@
       {
         "id": "urn:ngm:class:computer-vision",
         "label": "Computer Vision"
+      },
+      {
+        "id": "urn:ngm:class:content-generation",
+        "label": "Content Generation"
       },
       {
         "id": "urn:ngm:class:deep-learning",
@@ -430,16 +434,8 @@
         "label": "Natural Language Processing"
       },
       {
-        "id": "urn:ngm:class:predictive-analytics",
-        "label": "Predictive Analytics"
-      },
-      {
-        "id": "urn:ngm:class:recommendation-system",
-        "label": "Recommendation System"
-      },
-      {
-        "id": "urn:ngm:class:model-selection",
-        "label": "Model Selection"
+        "id": "urn:ngm:class:personalized-experiences",
+        "label": "Personalized Experiences"
       }
     ],
     "dependsOn": [
@@ -534,6 +530,10 @@
         "label": "Association Rule Learning"
       },
       {
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
+      },
+      {
         "id": "urn:ngm:class:data-governance",
         "label": "Data Governance"
       },
@@ -556,10 +556,6 @@
       {
         "id": "urn:ngm:class:bayesian-inference",
         "label": "Bayesian Inference"
-      },
-      {
-        "id": "urn:ngm:class:overfitting",
-        "label": "Overfitting"
       }
     ],
     "uses": [
@@ -632,8 +628,8 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -672,16 +668,16 @@
         "label": "Responsible AI"
       },
       {
+        "id": "urn:ngm:class:generalisation",
+        "label": "Generalisation"
+      },
+      {
+        "id": "urn:ngm:class:inductive-bias",
+        "label": "Inductive Bias"
+      },
+      {
         "id": "urn:ngm:class:information-theory",
         "label": "Information Theory"
-      },
-      {
-        "id": "urn:ngm:class:ai-application",
-        "label": "AI Application"
-      },
-      {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
       }
     ]
   },
@@ -694,11 +690,167 @@
     {
       "slug": "cross-validation",
       "label": "Cross-Validation"
+    },
+    {
+      "slug": "empirical-risk-minimisation",
+      "label": "Empirical Risk Minimisation"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1162/neco.1992.4.1.1"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1611.03530"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1812.11118"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.pnas.org/doi/10.1073/pnas.1907378117"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2009.14286"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1903.08560"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1908.05355"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1903.07571"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1912.02292"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1812.11167"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2202.06526"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2303.04145"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2303.01462"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2209.09315"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/pdf/2410.07746"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/pdf/2409.19345v2"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2409.17625v1"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2502.12508"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/pdf/2604.19724"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2502.11893"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2505.11621v2"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://arxiv.org/pdf/2602.00825"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2207.06569"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2201.02177"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2504.17243"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2203.15556"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2012.07805"
+    },
+    {
+      "id": "28",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2103.09177"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2105.14368"
+    }
+  ]
 }

@@ -4,7 +4,7 @@ type: Class
 title: Topological Map
 resource: urn:ngm:class:topological-map
 domain: robotics
-description: Topological Map is a graph-structured spatial abstraction used in Mobile Robot Navigation and Autonomous Navigation, representing environments as discrete nodes (places, waypoints, landmarks) connected by edges (traversable paths, transitions) rather than storing explicit metric coord...
+description: A topological map is a graph-based spatial representation used in robotics, in which nodes stand for distinctive places and edges for traversable connections between them, so that connectivity rather than precise geometry is the primary structure. Unlike an occupancy grid or point cloud, it stores little metric detail, which makes global route planning cheap, tolerates odometric drift, and suits h
 maturity: established
 quality: 0.52
 is-a:
@@ -21,7 +21,6 @@ hasPart:
   - urn:ngm:class:pose-graph
   - urn:ngm:class:place-node
   - urn:ngm:class:transition-edge
-  - urn:ngm:class:visual-place-recognition
   - urn:ngm:class:graph-optimiser
   - urn:ngm:class:semantic-label
 requires:
@@ -54,14 +53,13 @@ contrastsWith:
   - urn:ngm:class:point-cloud-map
   - urn:ngm:class:metric-map
   - urn:ngm:class:dense-3d-reconstruction
-  - urn:ngm:class:neural-radiance-fields
+  - urn:ngm:class:neural-radiance-field
 uses:
   - urn:ngm:class:bundle-adjustment
   - urn:ngm:class:convolutional-neural-network
   - urn:ngm:class:graph-neural-network
   - urn:ngm:class:ransac
   - urn:ngm:class:convolutional-neural-network
-  - urn:ngm:class:graph-neural-network
   - urn:ngm:class:bag-of-words-model
 supports:
   - urn:ngm:class:assistive-robotics
@@ -69,20 +67,18 @@ supports:
   - urn:ngm:class:service-robot
   - urn:ngm:class:warehouse-robotics
   - urn:ngm:class:autonomous-navigation
-  - urn:ngm:class:service-robots
 standardizedBy:
-  - urn:ngm:class:ieee-ras
+  - urn:ngm:class:ieee-robotics-and-automation-society
   - urn:ngm:class:ros-navigation-stack
   - urn:ngm:class:openslam
 relatedTo:
-  - urn:ngm:class:simultaneous-localisation-and-mapping
   - urn:ngm:class:spatial-cognition
   - urn:ngm:class:visual-odometry
-  - urn:ngm:class:gaussian-splatting
+  - urn:ngm:class:3-d-gaussian-splatting
   - urn:ngm:class:scene-understanding
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:00:54Z"}
 ---
 
 # Topological Map
 
-Topological Map is a graph-structured spatial abstraction used in Mobile Robot Navigation and Autonomous Navigation, representing environments as discrete nodes (places, waypoints, landmarks) connected by edges (traversable paths, transitions) rather than storing explicit metric coord...
+A topological map is a graph-based spatial representation used in robotics, in which nodes stand for distinctive places and edges for traversable connections between them, so that connectivity rather than precise geometry is the primary structure. Unlike an occupancy grid or point cloud, it stores little metric detail, which makes global route planning cheap, tolerates odometric drift, and suits human route descriptions. Modern systems usually pair the graph with local metric or semantic detail at each node.

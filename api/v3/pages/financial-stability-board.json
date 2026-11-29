@@ -15,7 +15,7 @@
     "state": "pending",
     "keys": []
   },
-  "definition": "The Financial Stability Board (FSB) is an international body established in 2009 by the G20 that monitors and makes recommendations about the global financial system to promote financial stability. It coordinates the work of national financial authorities and international standard-setting bodies, and develops and promotes effective regulatory, supervisory, and other financial sector policies to reduce systemic risk.",
+  "definition": "The Financial Stability Board (FSB) is an international body established in 2009 by the G20 that monitors and makes recommendations about the global financial system. It coordinates the work of national financial authorities and international standard-setting bodies to develop and promote effective regulatory, supervisory, and other financial sector policies. The FSB addresses vulnerabilities in financial markets, oversees the implementation of agreed reforms, and assesses systemic risks arising from entities, activities, and instruments across the global financial system, including emerging risks from crypto-assets, non-bank financial intermediation, and climate-related financial exposures.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:financial-regulation",
@@ -30,12 +30,32 @@
       {
         "id": "urn:ngm:class:peer-review",
         "label": "Peer Review"
+      },
+      {
+        "id": "urn:ngm:class:standing-committee",
+        "label": "Standing Committee"
+      },
+      {
+        "id": "urn:ngm:class:regional-consultative-group",
+        "label": "Regional Consultative Group"
       }
     ],
     "requires": [
       {
         "id": "urn:ngm:class:regulatory-reporting",
         "label": "Regulatory Reporting"
+      },
+      {
+        "id": "urn:ngm:class:financial-regulation",
+        "label": "Financial Regulation"
+      },
+      {
+        "id": "urn:ngm:class:g20",
+        "label": "G20"
+      },
+      {
+        "id": "urn:ngm:class:international-coordination",
+        "label": "International Coordination"
       }
     ],
     "enables": [
@@ -46,12 +66,16 @@
       {
         "id": "urn:ngm:class:cross-border-regulatory-cooperation",
         "label": "Cross-Border Regulatory Cooperation"
+      },
+      {
+        "id": "urn:ngm:class:systemic-risk-management",
+        "label": "Systemic Risk Management"
       }
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:bis",
-        "label": "BIS"
+        "id": "urn:ngm:class:bank-for-international-settlements",
+        "label": "Bank for International Settlements"
       },
       {
         "id": "urn:ngm:class:international-monetary-fund",
@@ -76,7 +100,16 @@
         "label": "Crypto-Asset Regulation"
       }
     ],
-    "contrastsWith": [],
+    "contrastsWith": [
+      {
+        "id": "urn:ngm:class:international-monetary-fund",
+        "label": "International Monetary Fund"
+      },
+      {
+        "id": "urn:ngm:class:bank-for-international-settlements",
+        "label": "Bank for International Settlements"
+      }
+    ],
     "bridgesTo": [
       {
         "id": "urn:ngm:class:decentralised-finance",
@@ -89,9 +122,26 @@
       {
         "id": "urn:ngm:class:ai-model-risk",
         "label": "AI Model Risk"
+      },
+      {
+        "id": "urn:ngm:class:ai-in-finance",
+        "label": "AI in Finance"
       }
     ],
-    "uses": [],
+    "uses": [
+      {
+        "id": "urn:ngm:class:peer-review",
+        "label": "Peer Review"
+      },
+      {
+        "id": "urn:ngm:class:stress-testing",
+        "label": "Stress Testing"
+      },
+      {
+        "id": "urn:ngm:class:data-reporting",
+        "label": "Data Reporting"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:systemic-risk",
@@ -104,6 +154,18 @@
       {
         "id": "urn:ngm:class:climate-related-financial-risk",
         "label": "Climate-Related Financial Risk"
+      },
+      {
+        "id": "urn:ngm:class:macroprudential-policy",
+        "label": "Macroprudential Policy"
+      },
+      {
+        "id": "urn:ngm:class:resolution-framework",
+        "label": "Resolution Framework"
+      },
+      {
+        "id": "urn:ngm:class:too-big-to-fail",
+        "label": "Too Big To Fail"
       }
     ],
     "standardizedBy": [
@@ -114,6 +176,10 @@
       {
         "id": "urn:ngm:class:iosco",
         "label": "IOSCO"
+      },
+      {
+        "id": "urn:ngm:class:iais",
+        "label": "IAIS"
       }
     ],
     "partOf": [
@@ -136,8 +202,28 @@
         "label": "Compliance Framework"
       },
       {
-        "id": "urn:ngm:class:tokenised-real-world-assets",
+        "id": "urn:ngm:class:real-world-asset",
         "label": "Tokenised Assets"
+      },
+      {
+        "id": "urn:ngm:class:systemic-risk",
+        "label": "Systemic Risk"
+      },
+      {
+        "id": "urn:ngm:class:financial-system",
+        "label": "Financial System"
+      },
+      {
+        "id": "urn:ngm:class:crypto-regulation",
+        "label": "Crypto-Asset Regulation"
+      },
+      {
+        "id": "urn:ngm:class:climate-related-financial-risk",
+        "label": "Climate-Related Financial Risk"
+      },
+      {
+        "id": "urn:ngm:class:non-bank-financial-intermediation",
+        "label": "Non-Bank Financial Intermediation"
       }
     ]
   },
@@ -318,12 +404,12 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       },
       {
-        "id": "urn:ngm:class:regtech",
-        "label": "RegTech"
+        "id": "urn:ngm:class:regulatory-technology",
+        "label": "Regulatory Technology"
       },
       {
         "id": "urn:ngm:class:ai-governance-and-ethics",
@@ -350,6 +436,12 @@
         "label": "Governance"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:fault-tolerance",
@@ -365,10 +457,6 @@
       }
     ],
     "standardizedBy": [
-      {
-        "id": "urn:ngm:class:basel-committee",
-        "label": "Basel Committee"
-      },
       {
         "id": "urn:ngm:class:fatf",
         "label": "FATF"
@@ -386,8 +474,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -398,10 +486,6 @@
       {
         "id": "urn:ngm:class:monetary-policy",
         "label": "Monetary Policy"
-      },
-      {
-        "id": "urn:ngm:class:systemic-risk",
-        "label": "Systemic Risk"
       },
       {
         "id": "urn:ngm:class:algorithmic-accountability",
@@ -422,26 +506,63 @@
       {
         "id": "urn:ngm:class:compliance-monitoring",
         "label": "Compliance Monitoring"
+      },
+      {
+        "id": "urn:ngm:class:data-governance",
+        "label": "Data Governance"
       }
     ]
   },
-  "wikilinks": [],
+  "wikilinks": [
+    {
+      "slug": "financial-regulation",
+      "label": "Financial Regulation"
+    },
+    {
+      "slug": "financial-stability",
+      "label": "Financial Stability"
+    },
+    {
+      "slug": "systemic-risk",
+      "label": "Systemic Risk"
+    },
+    {
+      "slug": "financial-system",
+      "label": "Financial System"
+    }
+  ],
   "backlinks": [
     {
       "slug": "cross-border-compliance",
       "label": "Cross Border Compliance"
     },
     {
-      "slug": "stablecoin-regulation",
-      "label": "Stablecoin Regulation"
+      "slug": "enterprise-token-standards",
+      "label": "Enterprise Token Standards"
+    },
+    {
+      "slug": "risk-assessment",
+      "label": "Risk Assessment"
+    },
+    {
+      "slug": "securities-regulation",
+      "label": "Securities Regulation"
     },
     {
       "slug": "stablecoin-regulation",
       "label": "Stablecoin Regulation"
     },
     {
-      "slug": "stablecoin-regulation",
-      "label": "Stablecoin Regulation"
+      "slug": "supervisory-technology",
+      "label": "Supervisory Technology"
+    },
+    {
+      "slug": "value-transfer",
+      "label": "Value Transfer"
+    },
+    {
+      "slug": "world-bank",
+      "label": "World Bank"
     }
   ],
   "reviewBinding": {

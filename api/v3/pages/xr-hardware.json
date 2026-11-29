@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "XR Hardware comprises the physical computing and sensing devices \u2014 including head-mounted displays, spatial computing headsets, hand-tracking controllers, haptic peripherals, and body-worn sensors \u2014 that enable augmented, mixed, and virtual reality experiences across the extended reality spectrum. These devices integrate high-resolution micro-display optics, inertial measurement units, inside-out positional tracking cameras, and wireless connectivity stacks to deliver low-latency immersive spatial content. Modern XR hardware increasingly embeds dedicated neural processing units for on-device spatial AI inference, eye-tracking modules for foveated rendering, and environmental depth sensors for real-time world reconstruction. The category spans standalone untethered headsets, tethered PC-class systems, and lightweight optical see-through spectacles optimised for always-on wearability.",
+  "definition": "XR hardware is the physical equipment that delivers augmented, virtual and mixed reality: head-worn displays and glasses, together with the cameras, inertial sensors, eye and hand trackers, processors, audio and wireless links that let them place digital content in a user's surroundings. Devices range from tethered and standalone headsets to video passthrough computers and lightweight display or display-less smart glasses, and they run on shared runtimes such as OpenXR.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:spatial-computing",
@@ -108,10 +108,6 @@
       {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
-      },
-      {
-        "id": "urn:ngm:class:edge-inference",
-        "label": "Edge AI Inference"
       }
     ],
     "uses": [
@@ -130,10 +126,6 @@
       {
         "id": "urn:ngm:class:neural-processing-unit",
         "label": "Neural Processing Unit"
-      },
-      {
-        "id": "urn:ngm:class:spatial-computing-paradigm",
-        "label": "Spatial Computing Paradigm"
       }
     ],
     "supports": [
@@ -162,10 +154,6 @@
     ],
     "partOf": [],
     "relatedTo": [
-      {
-        "id": "urn:ngm:class:sc-display-and-rendering",
-        "label": "Display and Rendering"
-      },
       {
         "id": "urn:ngm:class:wearable-computing",
         "label": "Wearable Computing"
@@ -284,8 +272,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",
@@ -457,5 +445,72 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://news.samsung.com/us/introducing-galaxy-xr-opening-new-worlds/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://vr.org/steam-frame-specs"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://bestinxr.com/post/microsoft-hololens"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://bestinxr.com/post/xr-graveyard"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://roadtovr.com/samsung-galaxy-xr-headset-price-specs-release-date/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.apple.com/newsroom/2025/10/apple-vision-pro-upgraded-with-the-m5-chip-and-dual-knit-band/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://about.fb.com/news/2025/09/meta-ray-ban-display-ai-glasses-emg-wristband/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.meta.com/blog/orion-ar-glasses-augmented-reality/"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://www.khronos.org/news/press/khronos-releases-openxr-1.1-to-further-streamline-cross-platform-xr-development"
+    },
+    {
+      "id": "10",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/webxr/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://dev.idc.com/resource-center/press-releases/xr-market-grew-44-4-in-2025-as-smart-glasses-redefine-the-category/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://dev.idc.com/resource-center/blog/smart-glasses-surge-the-xr-market-is-rewriting-its-own-rules/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.idc.com/promo/arvr/"
+    }
+  ]
 }

@@ -20,7 +20,7 @@ enables:
 dependsOn:
   - urn:ngm:class:robot-joint
 bridgesTo:
-  - urn:ngm:class:proprioceptive-sensing
+  - urn:ngm:class:proprioception
 uses:
   - urn:ngm:class:sensor
 supports:

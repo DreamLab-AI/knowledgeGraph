@@ -36,16 +36,8 @@
         "label": "Entity Model"
       },
       {
-        "id": "urn:ngm:class:entity",
-        "label": "Entity Model"
-      },
-      {
         "id": "urn:ngm:class:activity-model",
         "label": "Activity Model"
-      },
-      {
-        "id": "urn:ngm:class:agent-based-modelling",
-        "label": "Agent Model"
       },
       {
         "id": "urn:ngm:class:derivation-chains",
@@ -78,16 +70,16 @@
         "label": "Ontology Reasoner"
       },
       {
-        "id": "urn:ngm:class:rdf-store",
-        "label": "RDF Store"
+        "id": "urn:ngm:class:triple-store",
+        "label": "Triple Store"
       },
       {
         "id": "urn:ngm:class:sparql-endpoint",
         "label": "SPARQL Endpoint"
       },
       {
-        "id": "urn:ngm:class:ontology-engineering",
-        "label": "Ontology Reasoner"
+        "id": "urn:ngm:class:world-wide-web-consortium",
+        "label": "World Wide Web Consortium"
       }
     ],
     "enables": [
@@ -106,14 +98,6 @@
       {
         "id": "urn:ngm:class:reproducibility",
         "label": "Scientific Reproducibility"
-      },
-      {
-        "id": "urn:ngm:class:reproducibility",
-        "label": "Scientific Reproducibility"
-      },
-      {
-        "id": "urn:ngm:class:audit-trails",
-        "label": "Audit Trails"
       },
       {
         "id": "urn:ngm:class:trust-verification",
@@ -146,7 +130,12 @@
         "label": "Semantic Web Standards"
       }
     ],
-    "relatedTo": []
+    "relatedTo": [
+      {
+        "id": "urn:ngm:class:technical-standard",
+        "label": "Technical Standard"
+      }
+    ]
   },
   "inferredSuperClasses": [
     {
@@ -197,12 +186,12 @@
         "label": "glTF (3D File Format)"
       },
       {
-        "id": "urn:ngm:class:open-usd",
-        "label": "OpenUSD"
-      },
-      {
         "id": "urn:ngm:class:open-xr",
         "label": "OpenXR"
+      },
+      {
+        "id": "urn:ngm:class:universal-scene-description",
+        "label": "OpenUSD"
       }
     ],
     "requires": [
@@ -261,8 +250,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",
@@ -464,8 +453,8 @@
       "label": "Qualified Relations"
     },
     {
-      "slug": "rdf-store",
-      "label": "RDF Store"
+      "slug": "triple-store",
+      "label": "Triple Store"
     },
     {
       "slug": "scientific-reproducibility",
@@ -510,9 +499,25 @@
     {
       "slug": "ai-governance-and-ethics",
       "label": "TrustAndGovernanceDomain"
+    },
+    {
+      "slug": "w-3-c",
+      "label": "W3C"
+    },
+    {
+      "slug": "technical-standard",
+      "label": "Technical Standard"
     }
   ],
   "backlinks": [
+    {
+      "slug": "data-provenance",
+      "label": "Data Provenance"
+    },
+    {
+      "slug": "provenance-verification",
+      "label": "Provenance Verification"
+    },
     {
       "slug": "traceability-data-standard",
       "label": "Traceability Data Standard"

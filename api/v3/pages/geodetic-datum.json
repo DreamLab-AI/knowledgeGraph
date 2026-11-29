@@ -44,10 +44,6 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:geodesy",
-        "label": "Geodesy"
-      },
-      {
         "id": "urn:ngm:class:positioning-navigation-and-timing",
         "label": "Positioning Navigation and Timing"
       }

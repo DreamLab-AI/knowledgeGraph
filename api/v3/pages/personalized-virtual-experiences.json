@@ -34,10 +34,6 @@
       {
         "id": "urn:ngm:class:behavioural-analytics",
         "label": "Behavioural Analytics"
-      },
-      {
-        "id": "urn:ngm:class:content-generation",
-        "label": "Dynamic Content Generation"
       }
     ],
     "requires": [
@@ -46,12 +42,12 @@
         "label": "User Profiling"
       },
       {
-        "id": "urn:ngm:class:recommendation-systems",
-        "label": "Recommendation Systems"
+        "id": "urn:ngm:class:recommendation-system",
+        "label": "Recommendation System"
       },
       {
-        "id": "urn:ngm:class:real-time-data-processing",
-        "label": "Real-Time Data Processing"
+        "id": "urn:ngm:class:real-time-processing",
+        "label": "Real-time Processing"
       },
       {
         "id": "urn:ngm:class:data-collection",
@@ -93,10 +89,6 @@
         "label": "Shared Virtual Environment"
       },
       {
-        "id": "urn:ngm:class:shared-virtual-space",
-        "label": "Shared Virtual Environment"
-      },
-      {
         "id": "urn:ngm:class:static-virtual-experience",
         "label": "Static Virtual Experience"
       }
@@ -131,10 +123,6 @@
       {
         "id": "urn:ngm:class:spatial-audio",
         "label": "Spatial Audio"
-      },
-      {
-        "id": "urn:ngm:class:avatar-system",
-        "label": "Avatar Systems"
       }
     ],
     "supports": [],
@@ -285,8 +273,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       }
     ],
     "contrastsWith": [

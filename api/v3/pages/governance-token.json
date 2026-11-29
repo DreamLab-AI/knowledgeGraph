@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Governance Token is a class of ERC-20 (or equivalent chain-native) fungible cryptographic asset that confers programmable voting rights and protocol decision-making authority over a Decentralised Autonomous Organisation or smart-contract protocol, unbundling political control (one-token-one-v...",
+  "definition": "A governance token is a transferable, often ERC-20, fungible token that gives its holder voting rights over the decisions of a decentralised autonomous organisation or smart-contract protocol, such as parameter changes, upgrades and treasury spending. Voting power is typically proportional to the holder's balance; in on-chain Ethereum governance it is commonly read from past checkpoints through OpenZeppelin's ERC20Votes extension, under which only delegated balances count as votes.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:bc-token-and-asset",
@@ -26,8 +26,8 @@
       "label": "Fungible Token"
     },
     {
-      "id": "urn:ngm:class:erc20-token",
-      "label": "ERC-20 Token"
+      "id": "urn:ngm:class:erc-20",
+      "label": "ERC-20"
     },
     {
       "id": "urn:ngm:class:digital-asset",
@@ -80,12 +80,8 @@
         "label": "Proposal System"
       },
       {
-        "id": "urn:ngm:class:erc-20-tokens",
-        "label": "ERC-20 Tokens"
-      },
-      {
-        "id": "urn:ngm:class:delegation-system",
-        "label": "Delegation Mechanism"
+        "id": "urn:ngm:class:erc-20",
+        "label": "ERC-20"
       },
       {
         "id": "urn:ngm:class:token-treasury",
@@ -124,10 +120,6 @@
       {
         "id": "urn:ngm:class:wallet",
         "label": "Wallet"
-      },
-      {
-        "id": "urn:ngm:class:block-height",
-        "label": "Block Number Reference"
       }
     ],
     "enables": [
@@ -154,10 +146,6 @@
       {
         "id": "urn:ngm:class:treasury-management",
         "label": "Treasury Management"
-      },
-      {
-        "id": "urn:ngm:class:decentralised-governance",
-        "label": "Decentralised Governance"
       },
       {
         "id": "urn:ngm:class:protocol-parameter-control",
@@ -220,8 +208,8 @@
         "label": "Optimistic Governance"
       },
       {
-        "id": "urn:ngm:class:vote-escrow-model",
-        "label": "Vote-Escrow Model"
+        "id": "urn:ngm:class:vote-escrow",
+        "label": "Vote Escrow"
       },
       {
         "id": "urn:ngm:class:conviction-voting",
@@ -301,10 +289,6 @@
         "label": "Snapshot Voting"
       },
       {
-        "id": "urn:ngm:class:eip-712",
-        "label": "EIP-712 Typed Signatures"
-      },
-      {
         "id": "urn:ngm:class:vesting-contract",
         "label": "Vesting Contract"
       }
@@ -329,10 +313,6 @@
       {
         "id": "urn:ngm:class:meta-governance",
         "label": "Meta-Governance"
-      },
-      {
-        "id": "urn:ngm:class:defi-protocol",
-        "label": "DeFi Protocol"
       },
       {
         "id": "urn:ngm:class:defi-protocol",
@@ -369,16 +349,8 @@
         "label": "OpenZeppelin Governor Contracts"
       },
       {
-        "id": "urn:ngm:class:erc20votes",
-        "label": "ERC20Votes"
-      },
-      {
         "id": "urn:ngm:class:erc-5805-voting-token",
         "label": "ERC-5805 Voting Token"
-      },
-      {
-        "id": "urn:ngm:class:compound-governor-bravo",
-        "label": "Compound Governor Bravo Interface"
       }
     ],
     "partOf": [],
@@ -424,9 +396,19 @@
       "slug": "blockchain"
     },
     {
+      "id": "urn:ngm:class:enterprise-token-standards",
+      "label": "Enterprise Token Standards",
+      "slug": "enterprise-token-standards"
+    },
+    {
       "id": "urn:ngm:class:token",
       "label": "Token",
       "slug": "token"
+    },
+    {
+      "id": "urn:ngm:class:token-standard",
+      "label": "Token Standard",
+      "slug": "token-standard"
     },
     {
       "id": "urn:ngm:class:blockchain-entity",
@@ -434,29 +416,104 @@
       "slug": "blockchain-entity"
     },
     {
+      "id": "urn:ngm:class:digital-asset-standards",
+      "label": "Digital Asset Standards",
+      "slug": "digital-asset-standards"
+    },
+    {
+      "id": "urn:ngm:class:financial-instruments",
+      "label": "Financial Instruments",
+      "slug": "financial-instruments"
+    },
+    {
+      "id": "urn:ngm:class:securities-representation-format",
+      "label": "Securities Representation Format",
+      "slug": "securities-representation-format"
+    },
+    {
+      "id": "urn:ngm:class:smart-contract-specification",
+      "label": "Smart Contract Specification",
+      "slug": "smart-contract-specification"
+    },
+    {
       "id": "urn:ngm:class:transferable-right",
       "label": "Transferable Right",
       "slug": "transferable-right"
     },
     {
-      "id": "urn:ngm:class:blockchain-technology",
-      "label": "Blockchain Technology",
-      "slug": "blockchain-technology"
+      "id": "urn:ngm:class:distributed-ledger",
+      "label": "Distributed Ledger",
+      "slug": "distributed-ledger"
     },
     {
-      "id": "urn:ngm:class:distributed-ledger-technology",
-      "label": "Distributed Ledger Technology",
-      "slug": "distributed-ledger-technology"
+      "id": "urn:ngm:class:financial-services",
+      "label": "Financial Services",
+      "slug": "financial-services"
     },
     {
-      "id": "urn:ngm:class:distributed-systems",
-      "label": "Distributed Systems",
-      "slug": "distributed-systems"
+      "id": "urn:ngm:class:sc-standards-and-interop",
+      "label": "Standards and Interoperability",
+      "slug": "sc-standards-and-interop"
     },
     {
-      "id": "urn:ngm:class:digital-infrastructure",
-      "label": "Digital Infrastructure",
-      "slug": "digital-infrastructure"
+      "id": "urn:ngm:class:append-only-log",
+      "label": "Append-Only Log",
+      "slug": "append-only-log"
+    },
+    {
+      "id": "urn:ngm:class:data-structure",
+      "label": "Data Structure",
+      "slug": "data-structure"
+    },
+    {
+      "id": "urn:ngm:class:distributed-system",
+      "label": "Distributed System",
+      "slug": "distributed-system"
+    },
+    {
+      "id": "urn:ngm:class:economic-systems",
+      "label": "Economic Systems",
+      "slug": "economic-systems"
+    },
+    {
+      "id": "urn:ngm:class:multi-party-database",
+      "label": "Multi-Party Database",
+      "slug": "multi-party-database"
+    },
+    {
+      "id": "urn:ngm:class:network-component",
+      "label": "Network Component",
+      "slug": "network-component"
+    },
+    {
+      "id": "urn:ngm:class:spatial-computing",
+      "label": "Spatial Computing",
+      "slug": "spatial-computing"
+    },
+    {
+      "id": "urn:ngm:class:state-machine-replication",
+      "label": "State Machine Replication",
+      "slug": "state-machine-replication"
+    },
+    {
+      "id": "urn:ngm:class:bc-network-component",
+      "label": "Network Component (Blockchain)",
+      "slug": "bc-network-component"
+    },
+    {
+      "id": "urn:ngm:class:dc-protocol-and-infra",
+      "label": "Protocol and Infrastructure",
+      "slug": "dc-protocol-and-infra"
+    },
+    {
+      "id": "urn:ngm:class:distributed-computing",
+      "label": "Distributed Computing",
+      "slug": "distributed-computing"
+    },
+    {
+      "id": "urn:ngm:class:human-computer-interaction",
+      "label": "Human Computer Interaction",
+      "slug": "human-computer-interaction"
     },
     {
       "id": "urn:ngm:class:infra-computing-and-cloud",
@@ -464,9 +521,64 @@
       "slug": "infra-computing-and-cloud"
     },
     {
+      "id": "urn:ngm:class:network-architecture",
+      "label": "Network Architecture",
+      "slug": "network-architecture"
+    },
+    {
+      "id": "urn:ngm:class:sc-platform-and-environment",
+      "label": "Platform and Environment",
+      "slug": "sc-platform-and-environment"
+    },
+    {
+      "id": "urn:ngm:class:software-engineering",
+      "label": "Software Engineering",
+      "slug": "software-engineering"
+    },
+    {
+      "id": "urn:ngm:class:ai-model-architecture",
+      "label": "AI Model Architecture",
+      "slug": "ai-model-architecture"
+    },
+    {
+      "id": "urn:ngm:class:ai-research-area",
+      "label": "AI Research Area",
+      "slug": "ai-research-area"
+    },
+    {
       "id": "urn:ngm:class:cat-ai-infrastructure",
       "label": "AI Infrastructure (Artificial Intelligence)",
       "slug": "cat-ai-infrastructure"
+    },
+    {
+      "id": "urn:ngm:class:computer-science",
+      "label": "Computer Science",
+      "slug": "computer-science"
+    },
+    {
+      "id": "urn:ngm:class:concurrent-computing",
+      "label": "Concurrent Computing",
+      "slug": "concurrent-computing"
+    },
+    {
+      "id": "urn:ngm:class:coordination-systems",
+      "label": "Coordination Systems",
+      "slug": "coordination-systems"
+    },
+    {
+      "id": "urn:ngm:class:distributed-collaboration",
+      "label": "Distributed Collaboration",
+      "slug": "distributed-collaboration"
+    },
+    {
+      "id": "urn:ngm:class:infra-network-and-comms",
+      "label": "Network and Communication",
+      "slug": "infra-network-and-comms"
+    },
+    {
+      "id": "urn:ngm:class:infra-software-engineering",
+      "label": "Software Engineering (Infrastructure)",
+      "slug": "infra-software-engineering"
     },
     {
       "id": "urn:ngm:class:infrastructure",
@@ -474,9 +586,9 @@
       "slug": "infrastructure"
     },
     {
-      "id": "urn:ngm:class:ai-research-area",
-      "label": "AI Research Area",
-      "slug": "ai-research-area"
+      "id": "urn:ngm:class:networked-systems",
+      "label": "Networked Systems",
+      "slug": "networked-systems"
     },
     {
       "id": "urn:ngm:class:artificial-intelligence",
@@ -511,12 +623,12 @@
         "label": "Utility Token"
       },
       {
-        "id": "urn:ngm:class:block",
-        "label": "Block"
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       },
       {
-        "id": "urn:ngm:class:consensus-mechanism",
-        "label": "Consensus Mechanism"
+        "id": "urn:ngm:class:transfer-event",
+        "label": "Transfer Event"
       }
     ],
     "requires": [
@@ -533,24 +645,24 @@
         "label": "Blockchain"
       },
       {
+        "id": "urn:ngm:class:ethereum",
+        "label": "Ethereum"
+      },
+      {
+        "id": "urn:ngm:class:ethereum-smart-contract-platform-virtual-machine",
+        "label": "Ethereum Virtual Machine"
+      },
+      {
+        "id": "urn:ngm:class:solidity",
+        "label": "Solidity"
+      },
+      {
         "id": "urn:ngm:class:cryptographic-key",
         "label": "Cryptographic Key"
       },
       {
         "id": "urn:ngm:class:digital-wallet",
         "label": "Digital Wallet"
-      },
-      {
-        "id": "urn:ngm:class:cryptographic-hash-function",
-        "label": "Cryptographic Hash Function"
-      },
-      {
-        "id": "urn:ngm:class:distributed-consensus",
-        "label": "Distributed Consensus"
-      },
-      {
-        "id": "urn:ngm:class:peer-to-peer-network",
-        "label": "Peer-to-Peer Network"
       }
     ],
     "enables": [
@@ -571,20 +683,20 @@
         "label": "Token Swap"
       },
       {
-        "id": "urn:ngm:class:transaction",
-        "label": "Transaction"
-      },
-      {
-        "id": "urn:ngm:class:wallet",
-        "label": "Wallet"
-      },
-      {
         "id": "urn:ngm:class:asset-tokenisation",
         "label": "Asset Tokenisation"
       },
       {
         "id": "urn:ngm:class:decentralised-finance",
         "label": "Decentralised Finance"
+      },
+      {
+        "id": "urn:ngm:class:fungible-token",
+        "label": "Fungible Token"
+      },
+      {
+        "id": "urn:ngm:class:initial-coin-offering",
+        "label": "Initial Coin Offering"
       }
     ],
     "dependsOn": [
@@ -601,16 +713,24 @@
         "label": "Oracle"
       },
       {
-        "id": "urn:ngm:class:cryptographic-hash-function",
-        "label": "Cryptographic Hash Function"
+        "id": "urn:ngm:class:blockchain-network",
+        "label": "Blockchain Network"
       },
       {
-        "id": "urn:ngm:class:ethereum",
-        "label": "Ethereum"
+        "id": "urn:ngm:class:cryptographic-identity",
+        "label": "Cryptographic Identity"
       },
       {
-        "id": "urn:ngm:class:open-source-software",
-        "label": "Open Source Software"
+        "id": "urn:ngm:class:custodian-network",
+        "label": "Custodian Network"
+      },
+      {
+        "id": "urn:ngm:class:legal-enforceability",
+        "label": "Legal Enforceability"
+      },
+      {
+        "id": "urn:ngm:class:oracle-network",
+        "label": "Oracle Network"
       }
     ],
     "implements": [
@@ -623,28 +743,28 @@
         "label": "SPL Token"
       },
       {
-        "id": "urn:ngm:class:erc-1155",
-        "label": "ERC-1155"
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
       },
       {
-        "id": "urn:ngm:class:erc-721",
-        "label": "ERC-721"
+        "id": "urn:ngm:class:ethereum-improvement-proposal",
+        "label": "Ethereum Improvement Proposal"
+      },
+      {
+        "id": "urn:ngm:class:fungible-token",
+        "label": "Fungible Token"
       },
       {
         "id": "urn:ngm:class:smart-contract",
         "label": "Smart Contract"
       },
       {
-        "id": "urn:ngm:class:byzantine-fault-tolerance",
-        "label": "Byzantine Fault Tolerance"
+        "id": "urn:ngm:class:token-standard",
+        "label": "Token Standard"
       },
       {
-        "id": "urn:ngm:class:immutability",
-        "label": "Immutability"
-      },
-      {
-        "id": "urn:ngm:class:cap-theorem",
-        "label": "CAP Theorem"
+        "id": "urn:ngm:class:aml-kyc-compliance",
+        "label": "AML KYC Compliance"
       }
     ],
     "contrastsWith": [
@@ -657,8 +777,20 @@
         "label": "Semi-Fungible Token"
       },
       {
+        "id": "urn:ngm:class:erc-1155",
+        "label": "ERC-1155"
+      },
+      {
         "id": "urn:ngm:class:erc-721",
         "label": "ERC-721"
+      },
+      {
+        "id": "urn:ngm:class:erc-777",
+        "label": "ERC-777"
+      },
+      {
+        "id": "urn:ngm:class:spl-token",
+        "label": "SPL Token"
       },
       {
         "id": "urn:ngm:class:central-bank-digital-currency",
@@ -667,18 +799,6 @@
       {
         "id": "urn:ngm:class:fiat-currency",
         "label": "Fiat Currency"
-      },
-      {
-        "id": "urn:ngm:class:physical-asset",
-        "label": "Physical Asset"
-      },
-      {
-        "id": "urn:ngm:class:coin",
-        "label": "Coin"
-      },
-      {
-        "id": "urn:ngm:class:cryptocurrency",
-        "label": "Cryptocurrency"
       }
     ],
     "bridgesTo": [
@@ -691,28 +811,28 @@
         "label": "Digital Currency"
       },
       {
+        "id": "urn:ngm:class:on-chain-governance",
+        "label": "On-chain Governance"
+      },
+      {
+        "id": "urn:ngm:class:security-token",
+        "label": "Security Token"
+      },
+      {
+        "id": "urn:ngm:class:tokenization",
+        "label": "Tokenisation"
+      },
+      {
+        "id": "urn:ngm:class:tokenized-asset",
+        "label": "Tokenized Asset"
+      },
+      {
         "id": "urn:ngm:class:artificial-intelligence",
         "label": "Artificial Intelligence"
       },
       {
         "id": "urn:ngm:class:decentralised-autonomous-organisation",
         "label": "Decentralised Autonomous Organisation"
-      },
-      {
-        "id": "urn:ngm:class:metaverse-economy",
-        "label": "Metaverse Economy"
-      },
-      {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
-      },
-      {
-        "id": "urn:ngm:class:ai-energy-optimisation",
-        "label": "AI Energy Optimisation"
-      },
-      {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
       }
     ],
     "uses": [
@@ -729,24 +849,24 @@
         "label": "Wallet"
       },
       {
-        "id": "urn:ngm:class:gas",
-        "label": "Gas"
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
       },
       {
-        "id": "urn:ngm:class:token-economics",
-        "label": "Token Economics"
+        "id": "urn:ngm:class:enterprise-smart-contracts",
+        "label": "Enterprise Smart Contracts"
       },
       {
-        "id": "urn:ngm:class:token-standard",
-        "label": "Token Standard"
+        "id": "urn:ngm:class:ethereum",
+        "label": "Ethereum"
       },
       {
-        "id": "urn:ngm:class:consensus-mechanism",
-        "label": "Consensus Mechanism"
+        "id": "urn:ngm:class:evm-compatible-blockchain",
+        "label": "EVM-Compatible Blockchain"
       },
       {
-        "id": "urn:ngm:class:cryptographic-hash",
-        "label": "Cryptographic Hash"
+        "id": "urn:ngm:class:evm-compatible-network",
+        "label": "EVM-Compatible Network"
       }
     ],
     "supports": [
@@ -763,24 +883,24 @@
         "label": "Stablecoin"
       },
       {
-        "id": "urn:ngm:class:edge-computing",
-        "label": "Edge Computing"
+        "id": "urn:ngm:class:automated-market-maker",
+        "label": "Automated Market Maker"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:token-composability",
+        "label": "Token Composability"
       },
       {
-        "id": "urn:ngm:class:stream-processing",
-        "label": "Stream Processing"
+        "id": "urn:ngm:class:institutional-defi",
+        "label": "Institutional DeFi"
       },
       {
-        "id": "urn:ngm:class:artificial-intelligence",
-        "label": "Artificial Intelligence"
+        "id": "urn:ngm:class:permissioned-defi",
+        "label": "Permissioned DeFi"
       },
       {
-        "id": "urn:ngm:class:distributed-collaboration",
-        "label": "Distributed Collaboration"
+        "id": "urn:ngm:class:real-estate-tokenization",
+        "label": "Tokenised Real Estate"
       }
     ],
     "standardizedBy": [
@@ -789,32 +909,66 @@
         "label": "Ethereum Improvement Proposal"
       },
       {
-        "id": "urn:ngm:class:erc-721",
-        "label": "ERC-721"
+        "id": "urn:ngm:class:ethereum-smart-contract-platform-foundation",
+        "label": "Ethereum Foundation"
       },
       {
-        "id": "urn:ngm:class:erc-standards",
-        "label": "ERC Standards"
+        "id": "urn:ngm:class:erc-721",
+        "label": "ERC-721"
       },
       {
         "id": "urn:ngm:class:iso-iec-23257-2021",
         "label": "ISO-IEC 23257 2021"
       },
       {
-        "id": "urn:ngm:class:ieee-blockchain-initiative",
-        "label": "IEEE Blockchain Initiative"
+        "id": "urn:ngm:class:capital-markets-and-technology-association-cmtat",
+        "label": "Capital Markets and Technology Association CMTAT"
       },
       {
-        "id": "urn:ngm:class:iso-tc-307",
-        "label": "ISO TC 307"
+        "id": "urn:ngm:class:ethereum-improvement-proposal-process",
+        "label": "Ethereum Improvement Proposal Process"
       },
       {
-        "id": "urn:ngm:class:cloud-native-computing-foundation",
-        "label": "Cloud Native Computing Foundation"
+        "id": "urn:ngm:class:fca-asset-tokenisation-implementation-group",
+        "label": "FCA Asset Tokenisation Implementation Group"
       },
       {
-        "id": "urn:ngm:class:ieee",
-        "label": "IEEE"
+        "id": "urn:ngm:class:finos",
+        "label": "FINOS"
+      }
+    ],
+    "partOf": [
+      {
+        "id": "urn:ngm:class:blockchain-protocol",
+        "label": "Blockchain Protocol"
+      },
+      {
+        "id": "urn:ngm:class:decentralised-finance",
+        "label": "Decentralised Finance"
+      },
+      {
+        "id": "urn:ngm:class:capital-markets",
+        "label": "Capital Markets"
+      },
+      {
+        "id": "urn:ngm:class:financial-services",
+        "label": "Financial Services"
+      },
+      {
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
+      },
+      {
+        "id": "urn:ngm:class:computer-science",
+        "label": "Computer Science"
+      },
+      {
+        "id": "urn:ngm:class:blockchain-network",
+        "label": "Blockchain Network"
+      },
+      {
+        "id": "urn:ngm:class:network-architecture",
+        "label": "Network Architecture"
       }
     ],
     "relatedTo": [
@@ -835,6 +989,10 @@
         "label": "ERC-721"
       },
       {
+        "id": "urn:ngm:class:brc-20",
+        "label": "BRC-20"
+      },
+      {
         "id": "urn:ngm:class:cryptocurrency",
         "label": "Cryptocurrency"
       },
@@ -843,12 +1001,8 @@
         "label": "Deflationary Token"
       },
       {
-        "id": "urn:ngm:class:token-standard",
-        "label": "Token Standard"
-      },
-      {
-        "id": "urn:ngm:class:tokenomics",
-        "label": "Tokenomics"
+        "id": "urn:ngm:class:erc-1155",
+        "label": "ERC-1155"
       }
     ]
   },
@@ -864,10 +1018,6 @@
     {
       "slug": "a16z",
       "label": "a16z"
-    },
-    {
-      "slug": "aave",
-      "label": "Aave"
     },
     {
       "slug": "aave",
@@ -1106,10 +1256,6 @@
       "label": "Decentralised Autonomous Organisation"
     },
     {
-      "slug": "decentralised-autonomous-organisation",
-      "label": "Decentralised Autonomous Organisation"
-    },
-    {
       "slug": "decentralised-governance",
       "label": "Decentralised Governance"
     },
@@ -1166,8 +1312,8 @@
       "label": "ERC20Votes Standard"
     },
     {
-      "slug": "ethereum-name-service",
-      "label": "Ethereum Name Service"
+      "slug": "ens",
+      "label": "ENS"
     },
     {
       "slug": "eu-mi-ca-regulation-2023",
@@ -1666,7 +1812,7 @@
       "label": "Tornado Cash"
     },
     {
-      "slug": "ucl",
+      "slug": "university-college-london",
       "label": "UCL"
     },
     {
@@ -1722,8 +1868,8 @@
       "label": "Vote Delegation"
     },
     {
-      "slug": "vote-escrow-model",
-      "label": "Vote-Escrow Model"
+      "slug": "vote-escrow",
+      "label": "Vote Escrow"
     },
     {
       "slug": "voting-instrument",
@@ -1806,16 +1952,12 @@
       "label": "DeFi Protocol"
     },
     {
-      "slug": "digital-asset",
-      "label": "Digital Asset"
-    },
-    {
       "slug": "ethereum",
       "label": "Ethereum"
     },
     {
-      "slug": "eu-mi-ca-regulation",
-      "label": "EU MiCA Regulation"
+      "slug": "mi-ca",
+      "label": "MiCA"
     },
     {
       "slug": "fungible-token",
@@ -1896,16 +2038,16 @@
       "label": "Climate Action DAO"
     },
     {
-      "slug": "community-governance-model",
-      "label": "Community Governance Model"
+      "slug": "community-governance",
+      "label": "Community Governance"
     },
     {
       "slug": "conviction-voting",
       "label": "Conviction Voting"
     },
     {
-      "slug": "decentralized-finance-de-fi",
-      "label": "Decentralized Finance (DeFi)"
+      "slug": "decentralised-finance",
+      "label": "decentralised finance"
     },
     {
       "slug": "digital-citizenship",
@@ -1944,10 +2086,6 @@
       "label": "On Chain Voting"
     },
     {
-      "slug": "on-chain-voting",
-      "label": "On Chain Voting"
-    },
-    {
       "slug": "proof-of-stake-sustainability",
       "label": "Proof Of Stake Sustainability"
     },
@@ -1956,16 +2094,12 @@
       "label": "Proposal System"
     },
     {
-      "slug": "stable-coins",
-      "label": "Stable Coins"
+      "slug": "stablecoin",
+      "label": "Stablecoin"
     },
     {
       "slug": "tally",
       "label": "Tally"
-    },
-    {
-      "slug": "token-economics",
-      "label": "Token Economics"
     },
     {
       "slug": "token-governance",
@@ -1978,6 +2112,10 @@
     {
       "slug": "tokenomics-governance",
       "label": "Tokenomics Governance"
+    },
+    {
+      "slug": "tokenomics",
+      "label": "Tokenomics"
     },
     {
       "slug": "treasury-management",
@@ -1996,5 +2134,217 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "metlabs-governance-token",
+      "rel": "reference",
+      "resource": "https://metlabs.io/en/glossary/governance-token/"
+    },
+    {
+      "id": "metlabs-erc20votes",
+      "rel": "reference",
+      "resource": "https://metlabs.io/en/glossary/erc-20-votes/"
+    },
+    {
+      "id": "cube-governance-tokens",
+      "rel": "reference",
+      "resource": "https://www.cube.exchange/what-is/governance-tokens"
+    },
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://docs.openzeppelin.com/contracts/4.x/governance"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://docs.openzeppelin.com/contracts/4.x/api/governance"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://eips.ethereum.org/EIPS/eip-5805"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://docs.compound.xyz/v2/governance/"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://docs.snapshot.box/user-guides/voting-strategies"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://docs.curve.finance/user/curve-tokens/vecrv"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://docs.curve.finance/developer/curve-dao/voting-escrow/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://resources.curve.fi/vecrv/overview/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://compound.substack.com/p/comp-distribution-key-delegates-new"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.theblock.co/news/defi/2020-06-15-compound-governance-tokens-begin-its-first-day-of-trading-68369"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://blog.uniswap.org/uni"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://developers.uniswap.org/docs/ecosystem/governance/uni"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.bitcoin.com/get-started/altcoins-and-tokens/asset-types/what-is-yfi/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://vitalik.eth.limo/general/2021/08/16/voting3.html"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://developers.skyeco.com/guides/sky/token-governance-upgrade/token-holders/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://upgrademkrtosky.skyeco.com/"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://forum.arbitrum.foundation/t/aip-1-arbitrum-improvement-proposal-framework/30/1"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://banxa.com/learn/crypto-basics/what-is-arbitrum"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://community.optimism.io/docs/citizen-house/"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://optimism.io/blog/governance-in-season-8-the-next-phase"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://optimism.io/blog/retro-funding-2025"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://gov.optimism.io/t/evolution-of-retro-funding-in-season-8/10024"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://gov.uniswap.org/t/executed-unification-proposal/25881/1.md"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://vote.uniswapfoundation.org/proposals/93"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://www.certik.com/blog/revisiting-beanstalk-farms-exploit"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://nysd.uscourts.gov/sites/default/files/2025-05/23cr10%20Opinion%20and%20Order.pdf"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://www.ca5.uscourts.gov/opinions/pub/23/23-50669-CV0.pdf"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://www.legal500.com/intelligence/united-states/technology/treasury-department-delists-tornado-cash-following-the-fifth-circuit's-decision"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://www.sec.gov/newsroom/speeches-statements/atkins-111225-securities-exchange-commissions-approach-digital-assets-inside-project-crypto"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://www.sec.gov/newsroom/speeches-statements/atkins-remarks-regulation-crypto-assets-031726"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://clerk.house.gov/evs/2025/roll199"
+    },
+    {
+      "id": "32",
+      "rel": "reference",
+      "resource": "https://www.congress.gov/crs-product/IF13313"
+    },
+    {
+      "id": "33",
+      "rel": "reference",
+      "resource": "https://www.galaxy.com/insights/research/clarity-act-senate-banking-markup-may-2026-analysis"
+    },
+    {
+      "id": "34",
+      "rel": "reference",
+      "resource": "https://www.fintechweekly.com/news/clarity-act-cloture-vote-fails-49-50-september-2026"
+    },
+    {
+      "id": "35",
+      "rel": "reference",
+      "resource": "https://coinmarketcap.com/academy/article/clarity-act-crypto-democratic-congress"
+    },
+    {
+      "id": "36",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2023/1114/oj/eng"
+    },
+    {
+      "id": "37",
+      "rel": "reference",
+      "resource": "https://lawcom.gov.uk/news/the-property-digital-assets-etc-act-2025-has-received-royal-assent/"
+    },
+    {
+      "id": "38",
+      "rel": "reference",
+      "resource": "https://lawcom.gov.uk/publication/decentralised-autonomous-organisations-scoping-paper/"
+    },
+    {
+      "id": "39",
+      "rel": "reference",
+      "resource": "https://www.fca.org.uk/cryptoassets"
+    }
+  ]
 }

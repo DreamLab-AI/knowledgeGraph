@@ -39,10 +39,6 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:orbital-dynamics",
-        "label": "Orbital Dynamics"
-      },
-      {
         "id": "urn:ngm:class:collision-avoidance",
         "label": "Collision Avoidance"
       }
@@ -91,32 +87,32 @@
   },
   "sources": [
     {
-      "id": "reference",
+      "id": "s1",
       "rel": "reference",
       "resource": "https://science.nasa.gov/learn/basics-of-space-flight/chapter3-1/"
     },
     {
-      "id": "reference",
+      "id": "s2",
       "rel": "reference",
       "resource": "https://orbitaldebris.jsc.nasa.gov/mitigation/"
     },
     {
-      "id": "esa-space-debris-statistics",
+      "id": "2",
       "rel": "reference",
       "resource": "https://sdup.esoc.esa.int/discosweb/statistics/"
     },
     {
-      "id": "iso-24113-2023",
+      "id": "3",
       "rel": "reference",
       "resource": "https://www.iso.org/standard/83494.html"
     },
     {
-      "id": "caa-orbital-operator-guidance",
+      "id": "4",
       "rel": "reference",
       "resource": "https://www.caa.co.uk/publication/download/18909"
     },
     {
-      "id": "uksa-active-debris-removal-tender",
+      "id": "5",
       "rel": "reference",
       "resource": "https://www.gov.uk/government/news/uk-launches-tender-for-mission-to-clean-up-space-and-safeguard-vital-services"
     }

@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Domain adaptation is a sub-field of transfer learning that addresses the domain shift problem: a model trained on a labelled source distribution degrades when applied to a target distribution whose marginal or conditional statistics differ. Methods fall into feature-alignment approaches (learning domain-invariant representations via adversarial training, maximum mean discrepancy minimisation, or optimal transport), instance re-weighting schemes that correct for covariate shift, and self-training or pseudo-labelling strategies that exploit unlabelled target data. It spans unsupervised, semi-supervised, and multi-source settings and underpins practical deployment of models in NLP, computer vision, speech recognition, and scientific computing wherever labelled target data is scarce or costly.",
+  "definition": "Domain adaptation is the branch of [[Transfer Learning]] concerned with keeping a model accurate when the data it meets in deployment (the target domain) is distributed differently from the data it was trained on (the source domain). Methods align source and target representations, re-weight source examples, exploit unlabelled target data through pseudo-labels, or adjust a pretrained model with few parameters. The task is usually the same in both domains; only the data distribution changes.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:transfer-learning",
@@ -76,14 +76,6 @@
       {
         "id": "urn:ngm:class:training-data",
         "label": "Training Data"
-      },
-      {
-        "id": "urn:ngm:class:source-domain",
-        "label": "Source Domain"
-      },
-      {
-        "id": "urn:ngm:class:target-domain",
-        "label": "Target Domain"
       },
       {
         "id": "urn:ngm:class:representation-learning",
@@ -255,7 +247,7 @@
       },
       {
         "id": "urn:ngm:class:parameter-efficient-fine-tuning",
-        "label": "Parameter Efficient Fine Tuning"
+        "label": "Parameter-Efficient Fine-Tuning"
       },
       {
         "id": "urn:ngm:class:lora",
@@ -447,6 +439,10 @@
         "label": "Computational Infrastructure"
       },
       {
+        "id": "urn:ngm:class:neural-network-architecture",
+        "label": "Neural Network Architecture"
+      },
+      {
         "id": "urn:ngm:class:optimisation-algorithm",
         "label": "Optimisation Algorithm"
       },
@@ -455,12 +451,8 @@
         "label": "Neural Network"
       },
       {
-        "id": "urn:ngm:class:dataset-curation",
-        "label": "Dataset Curation"
-      },
-      {
-        "id": "urn:ngm:class:gpu-compute",
-        "label": "GPU Compute"
+        "id": "urn:ngm:class:data-curation",
+        "label": "Data Curation"
       }
     ],
     "enables": [
@@ -477,6 +469,10 @@
         "label": "Large Language Model"
       },
       {
+        "id": "urn:ngm:class:adaptive-npcs",
+        "label": "Adaptive NPCs"
+      },
+      {
         "id": "urn:ngm:class:autonomous-system",
         "label": "Autonomous Systems"
       },
@@ -485,16 +481,12 @@
         "label": "Computer Vision"
       },
       {
+        "id": "urn:ngm:class:content-generation",
+        "label": "Content Generation"
+      },
+      {
         "id": "urn:ngm:class:deep-learning",
         "label": "Deep Learning"
-      },
-      {
-        "id": "urn:ngm:class:generative-ai",
-        "label": "Generative AI"
-      },
-      {
-        "id": "urn:ngm:class:natural-language-processing",
-        "label": "Natural Language Processing"
       }
     ],
     "dependsOn": [
@@ -566,10 +558,6 @@
       }
     ],
     "contrastsWith": [
-      {
-        "id": "urn:ngm:class:multitask-learning",
-        "label": "Multitask Learning"
-      },
       {
         "id": "urn:ngm:class:training-from-scratch",
         "label": "Training From Scratch"
@@ -699,8 +687,8 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -739,10 +727,6 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
       },
@@ -757,6 +741,10 @@
       {
         "id": "urn:ngm:class:feature-extraction",
         "label": "Feature Extraction"
+      },
+      {
+        "id": "urn:ngm:class:multimodal-ai-architecture-learning",
+        "label": "Multimodal Learning"
       }
     ]
   },
@@ -779,12 +767,16 @@
       "label": "Continual Learning"
     },
     {
-      "slug": "generative-adversarial-networks",
-      "label": "Generative Adversarial Networks"
+      "slug": "distribution-shift",
+      "label": "Distribution Shift"
+    },
+    {
+      "slug": "generative-adversarial-network",
+      "label": "Generative Adversarial Network"
     },
     {
       "slug": "lo-ra-do-ra-etc",
-      "label": "LoRA DoRA etc"
+      "label": "Low-Rank Adaptation Variants"
     },
     {
       "slug": "real-time-translation",
@@ -799,5 +791,187 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/S0378-3758(00)00115-4"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1802.03916"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://link.springer.com/article/10.1007/s10994-009-5152-4"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://jmlr.org/papers/v13/gretton12a.html"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/W06-1615/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1607.01719"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1502.02791"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1505.07818"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1705.10667"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1712.02560"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1507.00504"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1803.10081"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1703.01780"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2001.07685"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1711.03213"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1703.06907"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2002.08546"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2006.10726"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2004.10964"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1901.08746"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2106.09685"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1902.00751"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2104.08691"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2103.00020"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2109.01134"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://www.ijcai.org/proceedings/2025/1196.pdf"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://link.springer.com/chapter/10.1007/978-3-642-15561-1_16"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1706.07522"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1710.06924"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1812.01754"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://wilds.stanford.edu/"
+    },
+    {
+      "id": "32",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2012.07421"
+    },
+    {
+      "id": "33",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2007.01434"
+    },
+    {
+      "id": "34",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "35",
+      "rel": "reference",
+      "resource": "https://www.europarl.europa.eu/legislative-train/theme-a-europe-fit-for-the-digital-age/file-digital-omnibus-on-ai"
+    },
+    {
+      "id": "36",
+      "rel": "reference",
+      "resource": "https://link.springer.com/book/10.1007/978-981-97-1025-6"
+    }
+  ]
 }

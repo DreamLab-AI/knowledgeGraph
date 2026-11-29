@@ -9,8 +9,7 @@ maturity: established
 quality: 0.72
 is-a:
   - urn:ngm:class:blockchain
-  - urn:ngm:class:layer-1-blockchain
-  - urn:ngm:class:blockchain-domain
+  - urn:ngm:class:layer-1
 requires:
   - urn:ngm:class:proof-of-authority
   - urn:ngm:class:smart-contract
@@ -33,17 +32,16 @@ bridgesTo:
   - urn:ngm:class:digital-asset
   - urn:ngm:class:supply-chain-management
   - urn:ngm:class:internet-of-things
-  - urn:ngm:class:digital-asset-domain
 uses:
   - urn:ngm:class:internet-of-things
   - urn:ngm:class:digital-identity
 supports:
-  - urn:ngm:class:logistics-management
+  - urn:ngm:class:logistics
   - urn:ngm:class:enterprise-resource-planning
 partOf:
   - urn:ngm:class:enterprise-blockchain
 relatedTo:
-  - urn:ngm:class:non-fungible-token
+  - urn:ngm:class:nft
   - urn:ngm:class:decentralised-finance
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---

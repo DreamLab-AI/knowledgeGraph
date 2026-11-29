@@ -15,7 +15,7 @@ enables:
   - urn:ngm:class:semantic-search
   - urn:ngm:class:information-retrieval
 uses:
-  - urn:ngm:class:database-system
+  - urn:ngm:class:database
   - urn:ngm:class:scene-graph
 relatedTo:
   - urn:ngm:class:knowledge-graph

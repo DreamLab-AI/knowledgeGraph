@@ -87,8 +87,8 @@
         "label": "Digital Signature"
       },
       {
-        "id": "urn:ngm:class:cryptographic-keys",
-        "label": "Cryptographic Keys"
+        "id": "urn:ngm:class:cryptographic-key",
+        "label": "Cryptographic Key"
       },
       {
         "id": "urn:ngm:class:public-key-cryptography",
@@ -229,6 +229,10 @@
         "label": "Authentication"
       },
       {
+        "id": "urn:ngm:class:authentication-mechanism",
+        "label": "Authentication Mechanism"
+      },
+      {
         "id": "urn:ngm:class:conformity-assessment-body",
         "label": "Conformity Assessment Body"
       },
@@ -241,12 +245,8 @@
         "label": "Federation"
       },
       {
-        "id": "urn:ngm:class:identity-proofing",
-        "label": "Identity Proofing"
-      },
-      {
-        "id": "urn:ngm:class:relying-party",
-        "label": "Relying Party"
+        "id": "urn:ngm:class:federation-protocol",
+        "label": "Federation Protocol"
       }
     ],
     "requires": [
@@ -297,6 +297,10 @@
         "label": "Digital Identity"
       },
       {
+        "id": "urn:ngm:class:digital-identity-wallet",
+        "label": "Digital Identity Wallet"
+      },
+      {
         "id": "urn:ngm:class:interoperability",
         "label": "Interoperability"
       },
@@ -311,10 +315,6 @@
       {
         "id": "urn:ngm:class:trust-transitivity",
         "label": "Trust Transitivity"
-      },
-      {
-        "id": "urn:ngm:class:resource-management",
-        "label": "Resource Management"
       }
     ],
     "dependsOn": [
@@ -357,10 +357,6 @@
         "label": "OpenID Federation"
       },
       {
-        "id": "urn:ngm:class:openid-federation",
-        "label": "OpenID Federation"
-      },
-      {
         "id": "urn:ngm:class:trust-over-ip-stack",
         "label": "Trust over IP"
       },
@@ -371,6 +367,10 @@
       {
         "id": "urn:ngm:class:accountability",
         "label": "Accountability"
+      },
+      {
+        "id": "urn:ngm:class:decision-rights",
+        "label": "Decision Rights"
       }
     ],
     "contrastsWith": [
@@ -391,6 +391,14 @@
         "label": "Self-Regulation"
       },
       {
+        "id": "urn:ngm:class:centralised-database",
+        "label": "Centralised Database"
+      },
+      {
+        "id": "urn:ngm:class:traditional-financial-system",
+        "label": "Traditional Financial System"
+      },
+      {
         "id": "urn:ngm:class:voluntary-guidelines",
         "label": "Voluntary Guidelines"
       },
@@ -403,6 +411,10 @@
       {
         "id": "urn:ngm:class:infra-security-and-identity",
         "label": "Security and Identity"
+      },
+      {
+        "id": "urn:ngm:class:ai-governance",
+        "label": "AI Governance"
       },
       {
         "id": "urn:ngm:class:ai-governance-and-ethics",
@@ -425,22 +437,18 @@
         "label": "Interoperability Standard"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
-      },
-      {
-        "id": "urn:ngm:class:ai-energy-optimisation",
-        "label": "AI Energy Optimisation"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       }
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:iso-iec-17065",
-        "label": "ISO/IEC 17065"
+        "id": "urn:ngm:class:iso-27001",
+        "label": "ISO 27001"
       },
       {
-        "id": "urn:ngm:class:iso-iec-27001",
-        "label": "ISO/IEC 27001"
+        "id": "urn:ngm:class:iso-iec-17065",
+        "label": "ISO/IEC 17065"
       },
       {
         "id": "urn:ngm:class:json-data-interchange-format-web-token",
@@ -453,20 +461,32 @@
       {
         "id": "urn:ngm:class:sd-jwt",
         "label": "SD-JWT"
+      },
+      {
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
+      },
+      {
+        "id": "urn:ngm:class:cryptographic-hash",
+        "label": "Cryptographic Hash"
+      },
+      {
+        "id": "urn:ngm:class:merkle-tree",
+        "label": "Merkle Tree"
       }
     ],
     "supports": [
       {
-        "id": "urn:ngm:class:access-control-system",
-        "label": "Access Control System"
+        "id": "urn:ngm:class:access-control",
+        "label": "Access Control"
       },
       {
         "id": "urn:ngm:class:aml-kyc-compliance",
         "label": "AML KYC Compliance"
       },
       {
-        "id": "urn:ngm:class:digital-signatures",
-        "label": "Digital Signatures"
+        "id": "urn:ngm:class:digital-signature",
+        "label": "Digital Signature"
       },
       {
         "id": "urn:ngm:class:self-sovereign-identity",
@@ -551,16 +571,16 @@
         "label": "Regulatory Compliance"
       },
       {
+        "id": "urn:ngm:class:trust-service-provider",
+        "label": "Trust Service Provider"
+      },
+      {
         "id": "urn:ngm:class:bc-defi-and-economics",
         "label": "DeFi and Economics"
       },
       {
         "id": "urn:ngm:class:bc-protocol-and-consensus",
         "label": "Protocol and Consensus"
-      },
-      {
-        "id": "urn:ngm:class:regulatory-technology",
-        "label": "Regulatory Technology"
       }
     ]
   },

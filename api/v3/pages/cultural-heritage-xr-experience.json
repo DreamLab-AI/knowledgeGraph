@@ -54,8 +54,8 @@
         "label": "3D Rendering Engine"
       },
       {
-        "id": "urn:ngm:class:spatial-audio-system",
-        "label": "Spatial Audio System"
+        "id": "urn:ngm:class:spatial-audio",
+        "label": "Spatial Audio"
       },
       {
         "id": "urn:ngm:class:xr-runtime-environment",
@@ -114,10 +114,6 @@
     "supports": [],
     "standardizedBy": [],
     "partOf": [
-      {
-        "id": "urn:ngm:class:cultural-heritage-preservation",
-        "label": "Cultural Heritage Preservation System"
-      },
       {
         "id": "urn:ngm:class:cultural-heritage-preservation",
         "label": "Cultural Heritage Preservation System"
@@ -246,8 +242,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       }
     ],
     "contrastsWith": [
@@ -465,8 +461,8 @@
       "label": "Photogrammetry"
     },
     {
-      "slug": "spatial-audio-system",
-      "label": "Spatial Audio System"
+      "slug": "spatial-audio",
+      "label": "Spatial Audio"
     },
     {
       "slug": "virtual-museum-tour",

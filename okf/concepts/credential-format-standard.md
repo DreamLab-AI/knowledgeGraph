@@ -10,7 +10,7 @@ quality: 0.65
 is-a:
   - urn:ngm:class:identity-standards
 requires:
-  - urn:ngm:class:cryptographic-proofs
+  - urn:ngm:class:cryptographic-proof
   - urn:ngm:class:standards-body
   - urn:ngm:class:decentralised-identifier
   - urn:ngm:class:digital-signature

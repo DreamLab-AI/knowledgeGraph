@@ -23,7 +23,7 @@ implements:
 uses:
   - urn:ngm:class:digital-certificate
 supports:
-  - urn:ngm:class:ocsp
+  - urn:ngm:class:online-certificate-status-protocol
   - urn:ngm:class:certificate-revocation
 partOf:
   - urn:ngm:class:public-key-infrastructure

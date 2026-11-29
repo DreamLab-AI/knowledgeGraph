@@ -46,6 +46,18 @@
       {
         "id": "urn:ngm:class:foveated-rendering",
         "label": "Foveated Rendering"
+      },
+      {
+        "id": "urn:ngm:class:vr-controllers",
+        "label": "VR Controllers"
+      },
+      {
+        "id": "urn:ngm:class:vr-rendering-engine",
+        "label": "VR Rendering Engine"
+      },
+      {
+        "id": "urn:ngm:class:tracking-sensors",
+        "label": "Tracking Sensors"
       }
     ],
     "requires": [
@@ -60,6 +72,22 @@
       {
         "id": "urn:ngm:class:six-degrees-of-freedom",
         "label": "Six Degrees of Freedom"
+      },
+      {
+        "id": "urn:ngm:class:6-do-f-tracking",
+        "label": "6DoF Tracking"
+      },
+      {
+        "id": "urn:ngm:class:low-latency",
+        "label": "Low-Latency Display"
+      },
+      {
+        "id": "urn:ngm:class:stereoscopic-rendering",
+        "label": "Stereoscopic Rendering"
+      },
+      {
+        "id": "urn:ngm:class:spatial-computing",
+        "label": "Spatial Computing"
       }
     ],
     "enables": [
@@ -76,11 +104,36 @@
         "label": "Spatial Computing"
       },
       {
-        "id": "urn:ngm:class:virtual-training",
-        "label": "Virtual Training Simulation"
+        "id": "urn:ngm:class:immersive-gaming",
+        "label": "Immersive Gaming"
+      },
+      {
+        "id": "urn:ngm:class:virtual-presence",
+        "label": "Virtual Presence"
+      },
+      {
+        "id": "urn:ngm:class:virtual-tourism",
+        "label": "Virtual Tourism"
       }
     ],
-    "dependsOn": [],
+    "dependsOn": [
+      {
+        "id": "urn:ngm:class:gpu",
+        "label": "GPU"
+      },
+      {
+        "id": "urn:ngm:class:real-time-rendering",
+        "label": "Real-time Rendering"
+      },
+      {
+        "id": "urn:ngm:class:motion-tracking",
+        "label": "Motion Tracking"
+      },
+      {
+        "id": "urn:ngm:class:haptic-feedback",
+        "label": "Haptic Feedback"
+      }
+    ],
     "implements": [],
     "contrastsWith": [
       {
@@ -155,8 +208,8 @@
         "label": "Presence and Telepresence"
       },
       {
-        "id": "urn:ngm:class:telepresence",
-        "label": "Presence and Telepresence"
+        "id": "urn:ngm:class:sc-platform-and-environment",
+        "label": "Platform and Environment"
       }
     ]
   },
@@ -200,8 +253,8 @@
   "inheritedRelations": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:augmented-reality-ar",
-        "label": "Augmented Reality (AR)"
+        "id": "urn:ngm:class:augmented-reality",
+        "label": "Augmented Reality"
       },
       {
         "id": "urn:ngm:class:mixed-reality-mr",
@@ -210,14 +263,6 @@
       {
         "id": "urn:ngm:class:reality-virtuality-continuum",
         "label": "Reality Virtuality Continuum"
-      },
-      {
-        "id": "urn:ngm:class:virtual-reality-vr",
-        "label": "Virtual Reality (VR)"
-      },
-      {
-        "id": "urn:ngm:class:augmented-reality",
-        "label": "Augmented Reality"
       },
       {
         "id": "urn:ngm:class:extended-reality",
@@ -230,6 +275,14 @@
       {
         "id": "urn:ngm:class:edge-computing",
         "label": "Edge Computing"
+      },
+      {
+        "id": "urn:ngm:class:game-engine",
+        "label": "Game Engine"
+      },
+      {
+        "id": "urn:ngm:class:middleware",
+        "label": "Middleware"
       }
     ],
     "requires": [
@@ -254,16 +307,16 @@
         "label": "Depth Sensing"
       },
       {
-        "id": "urn:ngm:class:low-latency",
-        "label": "Low Latency"
-      },
-      {
         "id": "urn:ngm:class:sensor-fusion",
         "label": "Sensor Fusion"
       },
       {
         "id": "urn:ngm:class:cognitive-science",
         "label": "Cognitive Science"
+      },
+      {
+        "id": "urn:ngm:class:user-research",
+        "label": "User Research"
       }
     ],
     "enables": [
@@ -272,8 +325,8 @@
         "label": "Cross-Reality Transitions"
       },
       {
-        "id": "urn:ngm:class:immersive-experiences",
-        "label": "Immersive Experiences"
+        "id": "urn:ngm:class:immersive-experience",
+        "label": "Immersive Experience"
       },
       {
         "id": "urn:ngm:class:presence",
@@ -316,14 +369,6 @@
       {
         "id": "urn:ngm:class:sensor-fusion",
         "label": "Sensor Fusion"
-      },
-      {
-        "id": "urn:ngm:class:graphics-processing-unit",
-        "label": "Graphics Processing Unit"
-      },
-      {
-        "id": "urn:ngm:class:haptic-feedback",
-        "label": "Haptic Feedback"
       },
       {
         "id": "urn:ngm:class:spatial-audio",
@@ -436,12 +481,8 @@
         "label": "OpenXR"
       },
       {
-        "id": "urn:ngm:class:w-3-c-web-xr-device-api",
-        "label": "WebXR Device API"
-      },
-      {
         "id": "urn:ngm:class:web-xr",
-        "label": "WebXR"
+        "label": "WebXR Device API"
       }
     ],
     "partOf": [
@@ -452,10 +493,6 @@
       {
         "id": "urn:ngm:class:spatial-computing",
         "label": "Spatial Computing"
-      },
-      {
-        "id": "urn:ngm:class:spatial-computing-paradigm",
-        "label": "Spatial Computing Paradigm"
       }
     ],
     "relatedTo": [
@@ -493,11 +530,108 @@
       }
     ]
   },
-  "wikilinks": [],
+  "wikilinks": [
+    {
+      "slug": "6-do-f-tracking",
+      "label": "6DoF Tracking"
+    },
+    {
+      "slug": "gpu",
+      "label": "GPU"
+    },
+    {
+      "slug": "head-mounted-display",
+      "label": "Head-Mounted Display"
+    },
+    {
+      "slug": "ieee-vr-standards",
+      "label": "IEEE VR Standards"
+    },
+    {
+      "slug": "iso-iec-18039",
+      "label": "ISO/IEC 18039"
+    },
+    {
+      "slug": "khronos-open-xr",
+      "label": "Khronos OpenXR"
+    },
+    {
+      "slug": "low-latency-display",
+      "label": "Low-Latency Display"
+    },
+    {
+      "slug": "stereoscopic-rendering",
+      "label": "Stereoscopic Rendering"
+    },
+    {
+      "slug": "tracking-sensors",
+      "label": "Tracking Sensors"
+    },
+    {
+      "slug": "application-layer",
+      "label": "ApplicationLayer"
+    },
+    {
+      "slug": "extended-reality-xr",
+      "label": "Extended Reality (XR)"
+    },
+    {
+      "slug": "haptic-feedback",
+      "label": "Haptic Feedback"
+    },
+    {
+      "slug": "immersive-gaming",
+      "label": "Immersive Gaming"
+    },
+    {
+      "slug": "sc-interaction",
+      "label": "InteractionDomain"
+    },
+    {
+      "slug": "motion-tracking",
+      "label": "Motion Tracking"
+    },
+    {
+      "slug": "real-time-rendering",
+      "label": "Real-time Rendering"
+    },
+    {
+      "slug": "spatial-audio",
+      "label": "Spatial Audio"
+    },
+    {
+      "slug": "spatial-computing",
+      "label": "Spatial Computing"
+    },
+    {
+      "slug": "virtual-presence",
+      "label": "Virtual Presence"
+    },
+    {
+      "slug": "virtual-tourism",
+      "label": "Virtual Tourism"
+    },
+    {
+      "slug": "virtual-training",
+      "label": "Virtual Training"
+    },
+    {
+      "slug": "vr-controllers",
+      "label": "VR Controllers"
+    },
+    {
+      "slug": "vr-rendering-engine",
+      "label": "VR Rendering Engine"
+    }
+  ],
   "backlinks": [
     {
       "slug": "360-video",
       "label": "360 Video"
+    },
+    {
+      "slug": "3-d-gaussian-splatting",
+      "label": "3D Gaussian Splatting"
     },
     {
       "slug": "altspace-vr",
@@ -524,8 +658,8 @@
       "label": "Edge Computing"
     },
     {
-      "slug": "gaussian-splatting",
-      "label": "Gaussian Splatting"
+      "slug": "extended-reality-xr",
+      "label": "Extended Reality (XR)"
     },
     {
       "slug": "hand-tracking",
@@ -540,10 +674,6 @@
       "label": "Human Robot Interaction"
     },
     {
-      "slug": "khronos-open-xr-1-1-specification",
-      "label": "Khronos OpenXR 1.1 Specification"
-    },
-    {
       "slug": "khronos-open-xr",
       "label": "Khronos OpenXR"
     },
@@ -554,6 +684,10 @@
     {
       "slug": "mixed-reality",
       "label": "Mixed Reality"
+    },
+    {
+      "slug": "open-xr",
+      "label": "OpenXR"
     },
     {
       "slug": "privacy",
@@ -604,12 +738,16 @@
       "label": "VRChat"
     },
     {
-      "slug": "variational-autoencoders",
-      "label": "Variational Autoencoders"
+      "slug": "variational-autoencoder",
+      "label": "Variational Autoencoder"
     },
     {
       "slug": "vircadia",
       "label": "Vircadia"
+    },
+    {
+      "slug": "visual-fidelity",
+      "label": "Visual Fidelity"
     },
     {
       "slug": "web-xr",

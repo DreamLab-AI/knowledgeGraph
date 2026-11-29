@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A decision tree is a supervised learning model that predicts an outcome by recursively partitioning the feature space into regions, represented as a tree of decision nodes and leaf nodes. Each internal node tests a feature against a threshold and routes an instance down a branch, while leaves assign a class label or numeric value. Decision trees are valued for their interpretability and form the building blocks of ensemble methods such as random forests and gradient boosting.",
+  "definition": "A decision tree is a supervised learning model that predicts a class label or numeric value by recursively partitioning the input space with a sequence of simple feature tests, arranged as a tree of internal nodes and leaves. Each prediction follows one readable root-to-leaf path. Single trees are valued as transparent models, and as the base learners of random forests and gradient-boosted ensembles, they remain a leading approach for tabular data.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:supervised-learning",
@@ -259,8 +259,8 @@
         "label": "Regulatory Compliance"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
+        "id": "urn:ngm:class:fairness",
+        "label": "Fairness"
       },
       {
         "id": "urn:ngm:class:decision-transparency",
@@ -329,8 +329,8 @@
         "label": "SHAP"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
+        "id": "urn:ngm:class:fairness",
+        "label": "Fairness"
       },
       {
         "id": "urn:ngm:class:ieee-p2976-xai",
@@ -453,8 +453,8 @@
         "label": "Algorithmic Transparency"
       },
       {
-        "id": "urn:ngm:class:model-interpretability",
-        "label": "Model Interpretability"
+        "id": "urn:ngm:class:interpretability",
+        "label": "Interpretability"
       },
       {
         "id": "urn:ngm:class:ai-infrastructure",
@@ -465,12 +465,12 @@
         "label": "Computational Infrastructure"
       },
       {
-        "id": "urn:ngm:class:optimisation-algorithm",
-        "label": "Optimisation Algorithm"
+        "id": "urn:ngm:class:neural-network-architecture",
+        "label": "Neural Network Architecture"
       },
       {
-        "id": "urn:ngm:class:neural-network",
-        "label": "Neural Network"
+        "id": "urn:ngm:class:optimisation-algorithm",
+        "label": "Optimisation Algorithm"
       }
     ],
     "enables": [
@@ -627,16 +627,16 @@
         "label": "Association Rule Learning"
       },
       {
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
+      },
+      {
         "id": "urn:ngm:class:geospatial-feature-extraction",
         "label": "Geospatial Feature Extraction"
       },
       {
         "id": "urn:ngm:class:responsible-ai",
         "label": "Responsible AI"
-      },
-      {
-        "id": "urn:ngm:class:smart-grid",
-        "label": "Smart Grid"
       }
     ],
     "uses": [
@@ -709,8 +709,8 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -745,10 +745,6 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
       },
@@ -771,6 +767,10 @@
       {
         "id": "urn:ngm:class:ai-governance-framework",
         "label": "AI Governance Framework"
+      },
+      {
+        "id": "urn:ngm:class:transparency",
+        "label": "Transparency"
       }
     ]
   },
@@ -908,8 +908,8 @@
       "label": "Regulatory Compliance"
     },
     {
-      "slug": "ai-fairness",
-      "label": "AI Fairness"
+      "slug": "fairness",
+      "label": "Fairness"
     }
   ],
   "backlinks": [
@@ -932,11 +932,182 @@
     {
       "slug": "decision-transparency",
       "label": "Decision Transparency"
+    },
+    {
+      "slug": "ieee-p2976-xai",
+      "label": "IEEE P2976 (XAI)"
+    },
+    {
+      "slug": "k-nearest-neighbours",
+      "label": "K-Nearest Neighbours"
+    },
+    {
+      "slug": "logistic-regression",
+      "label": "Logistic Regression"
+    },
+    {
+      "slug": "multi-label-classification",
+      "label": "Multi-Label Classification"
+    },
+    {
+      "slug": "opaque-ai",
+      "label": "Opaque AI"
+    },
+    {
+      "slug": "spam-filtering",
+      "label": "Spam Filtering"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.routledge.com/Classification-and-Regression-Trees/Breiman-Friedman-Stone-Olshen/p/book/9780412048418"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1007/BF00116251"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://scikit-learn.org/stable/modules/tree.html"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/0020-0190(76)90095-8"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1186/1471-2105-8-25"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1023/A:1010933404324"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1214/aos/1013203451"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1603.02754"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://papers.nips.cc/paper/2017/hash/6449f44a102fde848669bdd9eb6b76fa-Abstract.html"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1706.09516"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1802.03888"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1606.03490"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1038/s42256-019-0048-x"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1805.08328"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1904.12847"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2006.08690"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://github.com/interpretml/interpret"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/ICDM.2008.17"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1214/09-AOAS285"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1510.04342"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2207.08815"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://jmlr.org/papers/v15/delgado14a.html"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1038/s41586-024-08328-6"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/physics/0408124"
+    },
+    {
+      "id": "25",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "26",
+      "rel": "standard",
+      "resource": "https://www.consilium.europa.eu/en/press/press-releases/2026/06/29/artificial-intelligence-council-gives-final-green-light-to-simplify-and-streamline-rules/"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1711.09784"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1909.06312"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://hastie.su.domains/ElemStatLearn/"
+    }
+  ]
 }

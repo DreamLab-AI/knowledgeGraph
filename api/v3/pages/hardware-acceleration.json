@@ -280,8 +280,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       }
     ],
     "contrastsWith": [
@@ -410,8 +410,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -487,6 +487,14 @@
     {
       "slug": "jax",
       "label": "JAX"
+    },
+    {
+      "slug": "numpyro",
+      "label": "NumPyro"
+    },
+    {
+      "slug": "openvino",
+      "label": "OpenVINO"
     },
     {
       "slug": "telecollaboration-and-telepresence",

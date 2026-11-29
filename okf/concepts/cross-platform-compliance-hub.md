@@ -4,7 +4,7 @@ type: Class
 title: Cross-Platform Compliance Hub
 resource: urn:ngm:class:cross-platform-compliance-hub
 domain: artificial-intelligence
-description: A unified regulatory compliance system that harmonizes and coordinates compliance activities across multiple platforms, jurisdictions, and regulatory frameworks through centralized policy management and audit aggregation.
+description: A Cross-Platform Compliance Hub is a governance, risk and compliance system that maps one library of controls onto the requirements of several regulatory and certification frameworks at once. It gathers evidence of those controls from an organisation's cloud, identity, endpoint and software-as-a-service platforms, keeps it in a tamper-evident record, and reports posture, gaps and audit packages pe
 maturity: established
 quality: 0.9
 is-a:
@@ -18,8 +18,6 @@ hasPart:
   - urn:ngm:class:regulatory-mapping-engine
   - urn:ngm:class:policy-synchronization
   - urn:ngm:class:reporting-engine
-  - urn:ngm:class:audit
-  - urn:ngm:class:risk-assessment
 requires:
   - urn:ngm:class:audit-trail
   - urn:ngm:class:compliance-monitoring
@@ -60,14 +58,12 @@ standardizedBy:
 partOf:
   - urn:ngm:class:governance-infrastructure
   - urn:ngm:class:compliance-framework
-  - urn:ngm:class:compliance-framework
 relatedTo:
-  - urn:ngm:class:ai-governance
   - urn:ngm:class:responsible-ai
   - urn:ngm:class:telecollaboration
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:23:26Z"}
 ---
 
 # Cross-Platform Compliance Hub
 
-A unified regulatory compliance system that harmonizes and coordinates compliance activities across multiple platforms, jurisdictions, and regulatory frameworks through centralized policy management and audit aggregation.
+A Cross-Platform Compliance Hub is a governance, risk and compliance system that maps one library of controls onto the requirements of several regulatory and certification frameworks at once. It gathers evidence of those controls from an organisation's cloud, identity, endpoint and software-as-a-service platforms, keeps it in a tamper-evident record, and reports posture, gaps and audit packages per framework and jurisdiction, so that one implemented control can serve many obligations.

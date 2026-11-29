@@ -3,8 +3,8 @@ okf_version: "0.2"
 type: Class
 title: Dense Passage Retrieval
 resource: urn:ngm:class:dense-passage-retrieval
-domain: ai
-description: "Dense Passage Retrieval (DPR) is an information retrieval approach in which both queries and document passages are encoded into dense continuous vector representations using dual-encoder neural networks, enabling similarity search via dot-product or cosine distance rather than sparse lexical matching. It substantially outperforms traditional BM25 retrieval on semantic matching tasks and forms the "
+domain: artificial-intelligence
+description: Dense Passage Retrieval (DPR) is a neural method for finding relevant text passages in which a question and every candidate passage are encoded by two separate BERT-based networks into fixed-length vectors, and relevance is scored by the inner product of those vectors. Introduced by Facebook AI researchers in 2020 for open-domain question answering, it replaced sparse term matching with learned se
 maturity: established
 quality: 0.8
 is-a:
@@ -18,7 +18,7 @@ is-a:
   - urn:ngm:class:bge-m3
   - urn:ngm:class:ance
   - urn:ngm:class:e5-embedding
-  - urn:ngm:class:hybrid-retrieval
+  - urn:ngm:class:hybrid-search
 hasPart:
   - urn:ngm:class:query-encoder
   - urn:ngm:class:passage-encoder
@@ -55,7 +55,7 @@ dependsOn:
   - urn:ngm:class:natural-language-processing
   - urn:ngm:class:deep-learning
 implements:
-  - urn:ngm:class:bi-encoder-architecture
+  - urn:ngm:class:bi-encoder
   - urn:ngm:class:maximum-inner-product-search
   - urn:ngm:class:in-batch-negative-training
   - urn:ngm:class:contrastive-learning
@@ -70,7 +70,7 @@ contrastsWith:
   - urn:ngm:class:closed-book-generation
 uses:
   - urn:ngm:class:embedding
-  - urn:ngm:class:transformer
+  - urn:ngm:class:transformer-architecture
   - urn:ngm:class:vector-database
   - urn:ngm:class:faiss
   - urn:ngm:class:bm25
@@ -82,7 +82,7 @@ uses:
 supports:
   - urn:ngm:class:retrieval-augmented-generation
   - urn:ngm:class:open-domain-question-answering
-  - urn:ngm:class:dialogue-systems
+  - urn:ngm:class:dialogue-system
   - urn:ngm:class:knowledge-management
   - urn:ngm:class:legal-research
   - urn:ngm:class:clinical-decision-support
@@ -106,9 +106,9 @@ relatedTo:
   - urn:ngm:class:fusionindecoder
   - urn:ngm:class:atlas
   - urn:ngm:class:question-answering
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:30:00Z"}
 ---
 
 # Dense Passage Retrieval
 
-Dense Passage Retrieval (DPR) is an information retrieval approach in which both queries and document passages are encoded into dense continuous vector representations using dual-encoder neural networks, enabling similarity search via dot-product or cosine distance rather than sparse lexical matching. It substantially outperforms traditional BM25 retrieval on semantic matching tasks and forms the retriever component of open-domain question-answering and retrieval-augmented generation systems.
+Dense Passage Retrieval (DPR) is a neural method for finding relevant text passages in which a question and every candidate passage are encoded by two separate BERT-based networks into fixed-length vectors, and relevance is scored by the inner product of those vectors. Introduced by Facebook AI researchers in 2020 for open-domain question answering, it replaced sparse term matching with learned semantic matching and became the template for modern dense retrievers.

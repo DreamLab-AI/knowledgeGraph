@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Canary deployment is a progressive release strategy in which a new version of a service or model is exposed to a small subset of traffic before being rolled out more widely. Operators monitor health, performance and quality metrics on the canary cohort, promoting the release only if it behaves acceptably and otherwise rolling back. It limits the blast radius of a faulty change and is widely used in continuous delivery pipelines and in serving machine-learning models.",
+  "definition": "Canary deployment is a progressive release technique in which a new version of a service, configuration or machine-learning model is first exposed to a small, instrumented share of production traffic while the rest continues to use the stable version. Operators or automation compare the canary's health and quality metrics with the baseline, then either widen the rollout in stages or revert, so that a faulty change reaches few users.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:continuous-deployment",
@@ -90,8 +90,8 @@
         "label": "Monitoring"
       },
       {
-        "id": "urn:ngm:class:automated-testing",
-        "label": "Automated Testing"
+        "id": "urn:ngm:class:test-automation",
+        "label": "Test Automation"
       },
       {
         "id": "urn:ngm:class:version-control",
@@ -387,12 +387,12 @@
   "inheritedRelations": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:automated-testing",
-        "label": "Automated Testing"
-      },
-      {
         "id": "urn:ngm:class:monitoring",
         "label": "Monitoring"
+      },
+      {
+        "id": "urn:ngm:class:test-automation",
+        "label": "Test Automation"
       },
       {
         "id": "urn:ngm:class:continuous-delivery",
@@ -475,12 +475,12 @@
         "label": "API Gateway"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:system-integration",
@@ -661,8 +661,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -729,5 +729,72 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://martinfowler.com/bliki/CanaryRelease.html"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://sre.google/workbook/canarying-releases/"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://istio.io/latest/docs/tasks/traffic-management/traffic-shifting/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://sre.google/sre-book/monitoring-distributed-systems/"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://netflixtechblog.com/automated-canary-analysis-at-netflix-with-kayenta-3260bc7acc69"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://argoproj.github.io/argo-rollouts/features/canary/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://docs.flagger.app/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://bex.co/blog/2026/08/02/flagger-vs-argo-rollouts-progressive-delivery-git-push-paas"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://kserve.github.io/website/latest/modelserving/v1beta1/rollout/canary/"
+    },
+    {
+      "id": "10",
+      "rel": "standard",
+      "resource": "https://gateway-api.sigs.k8s.io/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://kubernetes.io/blog/2026/01/29/ingress-nginx-statement/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://revisit.tech/blog/progressive-delivery-in-2026-revisit-argo-rollouts-flagger-and-pipecd-before-you-ship-another-big-bang-deploy/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://hogin.pro/posts/argorollouts-canary-gateway-api/"
+    }
+  ]
 }

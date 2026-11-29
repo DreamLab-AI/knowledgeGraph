@@ -4,7 +4,7 @@ type: Class
 title: Responsible AI
 resource: urn:ngm:class:responsible-ai
 domain: artificial-intelligence
-description: The practice of designing, developing, deploying, and operating artificial intelligence systems with explicit attention to their societal impacts, ethical implications, and potential harms, incorporating accountability mechanisms, stakeholder engagement, risk management, transparency, and governance throughout the AI lifecycle to ensure that AI systems are developed and used in ways that benefit i
+description: Responsible AI is the organisational and technical practice of designing, building, deploying and operating artificial intelligence systems so that their societal impacts are anticipated, their harms are managed, and a named party stays answerable for their outcomes. It turns ethical principles into governance structures, documentation, testing, oversight and audit that run across the system lifec
 maturity: draft
 quality: 0.65
 is-a:
@@ -20,7 +20,6 @@ requires:
   - urn:ngm:class:ai-impact-assessment
   - urn:ngm:class:ai-risk-management
   - urn:ngm:class:stakeholder-engagement
-  - urn:ngm:class:risk-management
 enables:
   - urn:ngm:class:trustworthy-ai
   - urn:ngm:class:public-trust-in-ai
@@ -44,9 +43,9 @@ relatedTo:
   - urn:ngm:class:explainability
   - urn:ngm:class:ai-safety
   - urn:ngm:class:algorithmic-accountability
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Responsible AI
 
-The practice of designing, developing, deploying, and operating artificial intelligence systems with explicit attention to their societal impacts, ethical implications, and potential harms, incorporating accountability mechanisms, stakeholder engagement, risk management, transparency, and governance throughout the AI lifecycle to ensure that AI systems are developed and used in ways that benefit individuals and society whilst minimising negative consequences, respecting human rights and democratic values, and maintaining clear lines of responsibility for AI-driven outcomes.
+Responsible AI is the organisational and technical practice of designing, building, deploying and operating artificial intelligence systems so that their societal impacts are anticipated, their harms are managed, and a named party stays answerable for their outcomes. It turns ethical principles into governance structures, documentation, testing, oversight and audit that run across the system lifecycle, and it is increasingly shaped by regulation and management standards as well as by voluntary corporate commitments.

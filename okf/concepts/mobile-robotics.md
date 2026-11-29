@@ -4,7 +4,7 @@ type: Class
 title: Mobile Robotics
 resource: urn:ngm:class:mobile-robotics
 domain: robotics
-description: Mobile robotics is the engineering and scientific discipline concerned with the design, construction, and programming of robots capable of autonomous locomotion through unstructured or semi-structured physical environments. It integrates mechanical locomotion systems (wheeled, tracked, legged, aerial, aquatic), onboard sensor suites, simultaneous localisation and mapping (SLAM) for spatial state e
+description: "Mobile robotics is the branch of [[Robotics]] concerned with machines that move through their environment under their own control rather than being fixed to a workcell. It combines a locomotion platform (wheeled, tracked, legged, aerial or aquatic), sensing, state estimation, mapping, motion planning and control, so that a robot can perceive an incompletely known space, decide where to go and get "
 maturity: established
 quality: 0.74
 is-a:
@@ -42,9 +42,9 @@ relatedTo:
   - urn:ngm:class:legged-locomotion
   - urn:ngm:class:drone
   - urn:ngm:class:humanoid-robot
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:12:19Z"}
 ---
 
 # Mobile Robotics
 
-Mobile robotics is the engineering and scientific discipline concerned with the design, construction, and programming of robots capable of autonomous locomotion through unstructured or semi-structured physical environments. It integrates mechanical locomotion systems (wheeled, tracked, legged, aerial, aquatic), onboard sensor suites, simultaneous localisation and mapping (SLAM) for spatial state estimation, motion planning for collision-free trajectory generation, and control systems for execution — all without continuous human tele-operation. The field is fundamentally interdisciplinary, drawing on computer science, control theory, mechanical engineering, and artificial intelligence, and underpins major commercial domains including warehouse automation, autonomous vehicles, agricultural robotics, and planetary exploration.
+Mobile robotics is the branch of [[Robotics]] concerned with machines that move through their environment under their own control rather than being fixed to a workcell. It combines a locomotion platform (wheeled, tracked, legged, aerial or aquatic), sensing, state estimation, mapping, motion planning and control, so that a robot can perceive an incompletely known space, decide where to go and get there safely without continuous human teleoperation.

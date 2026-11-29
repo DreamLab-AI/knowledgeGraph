@@ -42,8 +42,8 @@
         "label": "Constraint Satisfaction"
       },
       {
-        "id": "urn:ngm:class:search-algorithms",
-        "label": "Search Algorithms"
+        "id": "urn:ngm:class:search-algorithm",
+        "label": "Search Algorithm"
       }
     ],
     "enables": [
@@ -132,7 +132,7 @@
         "label": "Heuristic Search"
       },
       {
-        "id": "urn:ngm:class:multi-agent-systems",
+        "id": "urn:ngm:class:multi-agent-system",
         "label": "Multi-Agent Systems"
       },
       {
@@ -286,10 +286,6 @@
       "label": "AI Agent"
     },
     {
-      "slug": "ai-agents",
-      "label": "ai agents"
-    },
-    {
       "slug": "action-executor",
       "label": "Action Executor"
     },
@@ -330,12 +326,16 @@
       "label": "Constraint Solver"
     },
     {
+      "slug": "minizinc",
+      "label": "MiniZinc"
+    },
+    {
       "slug": "progressive-disclosure-harnesses",
       "label": "Progressive Disclosure Harnesses"
     },
     {
-      "slug": "search-algorithms",
-      "label": "Search Algorithms"
+      "slug": "search-algorithm",
+      "label": "Search Algorithm"
     }
   ],
   "reviewBinding": {

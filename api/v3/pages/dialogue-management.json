@@ -4,7 +4,7 @@
   "slug": "dialogue-management",
   "public": true,
   "classIri": "urn:ngm:class:dialogue-management",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
@@ -121,12 +121,12 @@
   "inheritedRelations": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:chatbot",
-        "label": "Chatbot"
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       },
       {
-        "id": "urn:ngm:class:chatbots",
-        "label": "Chatbots"
+        "id": "urn:ngm:class:chatbot",
+        "label": "Chatbot"
       },
       {
         "id": "urn:ngm:class:dialogue-state-tracking",
@@ -155,6 +155,10 @@
     ],
     "requires": [
       {
+        "id": "urn:ngm:class:alignment-techniques",
+        "label": "Alignment Techniques"
+      },
+      {
         "id": "urn:ngm:class:context-management",
         "label": "Context Management"
       },
@@ -181,10 +185,6 @@
       {
         "id": "urn:ngm:class:computational-infrastructure",
         "label": "Computational Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:neural-network",
-        "label": "Neural Network"
       }
     ],
     "enables": [
@@ -325,8 +325,8 @@
         "label": "Augmented Reality"
       },
       {
-        "id": "urn:ngm:class:knowledge-graphs",
-        "label": "Knowledge Graphs"
+        "id": "urn:ngm:class:knowledge-graph",
+        "label": "Knowledge Graph"
       }
     ],
     "uses": [
@@ -359,8 +359,8 @@
         "label": "Speech Processing"
       },
       {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
+        "id": "urn:ngm:class:text-to-speech",
+        "label": "Text-to-Speech"
       }
     ],
     "supports": [
@@ -455,6 +455,14 @@
     {
       "slug": "customer-support",
       "label": "Customer Support"
+    },
+    {
+      "slug": "form-based-interface",
+      "label": "Form-Based Interface"
+    },
+    {
+      "slug": "response-generation",
+      "label": "Response Generation"
     }
   ],
   "reviewBinding": {

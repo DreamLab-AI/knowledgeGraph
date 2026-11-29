@@ -4,7 +4,7 @@ type: Class
 title: Decision Theory
 resource: urn:ngm:class:decision-theory
 domain: artificial-intelligence
-description: Decision theory is the formal study of how a rational agent should choose among actions whose outcomes are uncertain, combining probabilities over states of the world with utilities over outcomes to select actions that maximise expected utility. Its normative branch prescribes optimal choice under axioms of rationality, while its descriptive branch studies how agents actually decide. It provides t
+description: Decision theory is the formal study of rational choice under uncertainty. It models an agent's beliefs as probabilities over states of the world and its preferences as utilities over outcomes, and asks which action the agent should take. A normative branch prescribes choices from axioms of rationality, chiefly expected utility maximisation, while a descriptive branch records how people actually de
 maturity: mature
 quality: 0.9
 is-a:
@@ -57,7 +57,6 @@ standardizedBy:
   - urn:ngm:class:von-neumann-morgenstern-axioms
   - urn:ngm:class:savage-expected-utility
 relatedTo:
-  - urn:ngm:class:operations-research
   - urn:ngm:class:bayesian-inference
   - urn:ngm:class:knowledge-representation
   - urn:ngm:class:control-theory
@@ -65,9 +64,9 @@ relatedTo:
   - urn:ngm:class:autonomous-agent
   - urn:ngm:class:cognitive-science
   - urn:ngm:class:decision-making
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:45:00Z"}
 ---
 
 # Decision Theory
 
-Decision theory is the formal study of how a rational agent should choose among actions whose outcomes are uncertain, combining probabilities over states of the world with utilities over outcomes to select actions that maximise expected utility. Its normative branch prescribes optimal choice under axioms of rationality, while its descriptive branch studies how agents actually decide. It provides the foundational framework for rational action in artificial intelligence, economics, and operations research.
+Decision theory is the formal study of rational choice under uncertainty. It models an agent's beliefs as probabilities over states of the world and its preferences as utilities over outcomes, and asks which action the agent should take. A normative branch prescribes choices from axioms of rationality, chiefly expected utility maximisation, while a descriptive branch records how people actually decide. It underlies economics, statistics, operations research and the design of artificial agents.

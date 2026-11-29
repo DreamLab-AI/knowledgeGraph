@@ -294,8 +294,8 @@
         "label": "Responsible AI"
       },
       {
-        "id": "urn:ngm:class:drug-discovery-ai",
-        "label": "Drug Discovery AI"
+        "id": "urn:ngm:class:drug-discovery",
+        "label": "Drug Discovery"
       }
     ]
   },
@@ -312,6 +312,10 @@
     {
       "slug": "bayesian-optimisation",
       "label": "Bayesian Optimisation"
+    },
+    {
+      "slug": "behavioural-science",
+      "label": "Behavioural Science"
     }
   ],
   "reviewBinding": {

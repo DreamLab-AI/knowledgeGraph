@@ -11,7 +11,7 @@ is-a:
   - urn:ngm:class:sc-platform-and-environment
   - urn:ngm:class:artificial-intelligence
 requires:
-  - urn:ngm:class:context-awareness-system
+  - urn:ngm:class:context-awareness
   - urn:ngm:class:machine-learning
   - urn:ngm:class:natural-language-processing
 enables:

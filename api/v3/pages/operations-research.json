@@ -4,7 +4,7 @@
   "slug": "operations-research",
   "public": true,
   "classIri": "urn:ngm:class:operations-research",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
@@ -240,16 +240,16 @@
         "label": "Computational Infrastructure"
       },
       {
+        "id": "urn:ngm:class:neural-network-architecture",
+        "label": "Neural Network Architecture"
+      },
+      {
         "id": "urn:ngm:class:optimisation-algorithm",
         "label": "Optimisation Algorithm"
       },
       {
         "id": "urn:ngm:class:training-data",
         "label": "Training Data"
-      },
-      {
-        "id": "urn:ngm:class:neural-network",
-        "label": "Neural Network"
       }
     ],
     "enables": [
@@ -390,6 +390,10 @@
         "label": "Association Rule Learning"
       },
       {
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
+      },
+      {
         "id": "urn:ngm:class:data-governance",
         "label": "Data Governance"
       },
@@ -404,10 +408,6 @@
       {
         "id": "urn:ngm:class:smart-grid",
         "label": "Smart Grid"
-      },
-      {
-        "id": "urn:ngm:class:supply-chain-optimisation",
-        "label": "Supply Chain Optimisation"
       }
     ],
     "uses": [
@@ -480,8 +480,8 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -576,8 +576,16 @@
       "label": "Decision Theory"
     },
     {
+      "slug": "sequential-decision-making",
+      "label": "Sequential Decision Making"
+    },
+    {
       "slug": "supply-chain-network-design",
       "label": "Supply Chain Network Design"
+    },
+    {
+      "slug": "systems-thinking",
+      "label": "Systems Thinking"
     },
     {
       "slug": "time-series-forecasting",

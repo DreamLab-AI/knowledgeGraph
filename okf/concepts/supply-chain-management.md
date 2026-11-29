@@ -23,7 +23,6 @@ enables:
   - urn:ngm:class:provenance-tracking
   - urn:ngm:class:trade-finance
   - urn:ngm:class:sustainability-reporting
-  - urn:ngm:class:sustainability-reporting
 contrastsWith:
   - urn:ngm:class:just-in-time-manufacturing
   - urn:ngm:class:value-chain-management
@@ -37,7 +36,6 @@ uses:
   - urn:ngm:class:digital-twin
   - urn:ngm:class:machine-learning
   - urn:ngm:class:rfid
-  - urn:ngm:class:blockchain-technology
 standardizedBy:
   - urn:ngm:class:gs-1-standards
   - urn:ngm:class:iso-28000

@@ -150,16 +150,16 @@
   "inheritedRelations": {
     "hasPart": [
       {
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
+      },
+      {
         "id": "urn:ngm:class:coreference-resolution",
         "label": "Coreference Resolution"
       },
       {
         "id": "urn:ngm:class:machine-translation",
         "label": "Machine Translation"
-      },
-      {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
       },
       {
         "id": "urn:ngm:class:text-classification",
@@ -260,10 +260,6 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:knowledge-graphs",
-        "label": "Knowledge Graphs"
-      },
-      {
         "id": "urn:ngm:class:multimodal-ai-architecture-ai",
         "label": "Multimodal AI"
       },
@@ -298,8 +294,8 @@
         "label": "Transfer Learning"
       },
       {
-        "id": "urn:ngm:class:word-embeddings",
-        "label": "Word Embeddings"
+        "id": "urn:ngm:class:word-embedding",
+        "label": "Word Embedding"
       }
     ],
     "relatedTo": [
@@ -357,6 +353,10 @@
       "label": "Coreference Resolution"
     },
     {
+      "slug": "cross-lingual-transfer",
+      "label": "Cross-Lingual Transfer"
+    },
+    {
       "slug": "customer-service-automation",
       "label": "customer service automation"
     },
@@ -377,6 +377,10 @@
       "label": "Knowledge Graphing"
     },
     {
+      "slug": "linguistics",
+      "label": "Linguistics"
+    },
+    {
       "slug": "meeting-ai-assistant",
       "label": "Meeting AI Assistant"
     },
@@ -385,8 +389,8 @@
       "label": "Recurrent Neural Network"
     },
     {
-      "slug": "recurrent-neural-network",
-      "label": "Recurrent Neural Network"
+      "slug": "semantic-role-labelling",
+      "label": "Semantic Role Labelling"
     },
     {
       "slug": "telecollaboration-and-telepresence",
@@ -395,6 +399,14 @@
     {
       "slug": "translation",
       "label": "Translation"
+    },
+    {
+      "slug": "word-sense-disambiguation",
+      "label": "Word Sense Disambiguation"
+    },
+    {
+      "slug": "word2vec",
+      "label": "Word2Vec"
     }
   ],
   "reviewBinding": {

@@ -18,8 +18,8 @@
   "definition": "Chainlink Cross-Chain Interoperability Protocol (CCIP) is a cross-chain messaging and token transfer standard developed by Chainlink Labs that enables smart contracts on different blockchain networks to securely send messages and transfer assets across chain boundaries, backed by a decentralised oracle network providing an independent risk management layer that monitors and validates cross-chain transactions. CCIP introduces a programmable token transfer abstraction allowing arbitrary data payloads to accompany token movements, enabling complex cross-chain application logic.",
   "subClassOf": [
     {
-      "id": "urn:ngm:class:cross-chain-interoperability",
-      "label": "Cross-Chain Interoperability"
+      "id": "urn:ngm:class:blockchain-interoperability",
+      "label": "Blockchain Interoperability"
     }
   ],
   "entityType": "Class",
@@ -43,7 +43,7 @@
         "label": "Cross-Chain Messaging"
       },
       {
-        "id": "urn:ngm:class:tokenised-real-world-assets",
+        "id": "urn:ngm:class:real-world-asset",
         "label": "Tokenised Real-World Asset"
       }
     ],
@@ -63,7 +63,7 @@
         "label": "Wormhole"
       },
       {
-        "id": "urn:ngm:class:ibc",
+        "id": "urn:ngm:class:inter-blockchain-communication",
         "label": "IBC Protocol"
       }
     ],
@@ -104,10 +104,6 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:blockchain-interoperability",
-        "label": "Blockchain Interoperability"
-      },
-      {
         "id": "urn:ngm:class:oracle-network",
         "label": "Oracle Network"
       },
@@ -123,9 +119,9 @@
   },
   "inferredSuperClasses": [
     {
-      "id": "urn:ngm:class:blockchain-interoperability",
-      "label": "Blockchain Interoperability",
-      "slug": "blockchain-interoperability"
+      "id": "urn:ngm:class:blockchain-entity",
+      "label": "Blockchain Entity",
+      "slug": "blockchain-entity"
     },
     {
       "id": "urn:ngm:class:blockchain-infrastructure",
@@ -173,9 +169,14 @@
       "slug": "dc-protocol-and-infra"
     },
     {
-      "id": "urn:ngm:class:distributed-systems",
-      "label": "Distributed Systems",
-      "slug": "distributed-systems"
+      "id": "urn:ngm:class:distributed-ledger",
+      "label": "Distributed Ledger",
+      "slug": "distributed-ledger"
+    },
+    {
+      "id": "urn:ngm:class:distributed-system",
+      "label": "Distributed System",
+      "slug": "distributed-system"
     },
     {
       "id": "urn:ngm:class:infra-network-and-comms",
@@ -193,6 +194,11 @@
       "slug": "ai-model-architecture"
     },
     {
+      "id": "urn:ngm:class:append-only-log",
+      "label": "Append-Only Log",
+      "slug": "append-only-log"
+    },
+    {
       "id": "urn:ngm:class:cat-ai-infrastructure",
       "label": "AI Infrastructure (Artificial Intelligence)",
       "slug": "cat-ai-infrastructure"
@@ -203,9 +209,9 @@
       "slug": "cryptographic-security"
     },
     {
-      "id": "urn:ngm:class:digital-infrastructure",
-      "label": "Digital Infrastructure",
-      "slug": "digital-infrastructure"
+      "id": "urn:ngm:class:data-structure",
+      "label": "Data Structure",
+      "slug": "data-structure"
     },
     {
       "id": "urn:ngm:class:distributed-collaboration",
@@ -213,14 +219,29 @@
       "slug": "distributed-collaboration"
     },
     {
+      "id": "urn:ngm:class:infra-computing-and-cloud",
+      "label": "Computing and Cloud",
+      "slug": "infra-computing-and-cloud"
+    },
+    {
       "id": "urn:ngm:class:infrastructure",
       "label": "Infrastructure",
       "slug": "infrastructure"
     },
     {
+      "id": "urn:ngm:class:multi-party-database",
+      "label": "Multi-Party Database",
+      "slug": "multi-party-database"
+    },
+    {
       "id": "urn:ngm:class:security",
       "label": "Security",
       "slug": "security"
+    },
+    {
+      "id": "urn:ngm:class:state-machine-replication",
+      "label": "State Machine Replication",
+      "slug": "state-machine-replication"
     },
     {
       "id": "urn:ngm:class:ai-research-area",
@@ -233,14 +254,14 @@
       "slug": "artificial-intelligence"
     },
     {
+      "id": "urn:ngm:class:distributed-computing",
+      "label": "Distributed Computing",
+      "slug": "distributed-computing"
+    },
+    {
       "id": "urn:ngm:class:governance",
       "label": "Governance",
       "slug": "governance"
-    },
-    {
-      "id": "urn:ngm:class:infra-computing-and-cloud",
-      "label": "Computing and Cloud",
-      "slug": "infra-computing-and-cloud"
     },
     {
       "id": "urn:ngm:class:infra-security-and-identity",
@@ -248,9 +269,39 @@
       "slug": "infra-security-and-identity"
     },
     {
+      "id": "urn:ngm:class:software-engineering",
+      "label": "Software Engineering",
+      "slug": "software-engineering"
+    },
+    {
+      "id": "urn:ngm:class:computer-science",
+      "label": "Computer Science",
+      "slug": "computer-science"
+    },
+    {
+      "id": "urn:ngm:class:concurrent-computing",
+      "label": "Concurrent Computing",
+      "slug": "concurrent-computing"
+    },
+    {
+      "id": "urn:ngm:class:coordination-systems",
+      "label": "Coordination Systems",
+      "slug": "coordination-systems"
+    },
+    {
       "id": "urn:ngm:class:infra-legal-and-regulatory",
       "label": "Legal and Regulatory",
       "slug": "infra-legal-and-regulatory"
+    },
+    {
+      "id": "urn:ngm:class:infra-software-engineering",
+      "label": "Software Engineering (Infrastructure)",
+      "slug": "infra-software-engineering"
+    },
+    {
+      "id": "urn:ngm:class:networked-systems",
+      "label": "Networked Systems",
+      "slug": "networked-systems"
     }
   ],
   "inheritedRelations": {
@@ -258,6 +309,10 @@
       {
         "id": "urn:ngm:class:atomic-swap",
         "label": "Atomic Swap"
+      },
+      {
+        "id": "urn:ngm:class:bridge-contract",
+        "label": "Bridge Contract"
       },
       {
         "id": "urn:ngm:class:cross-chain-bridge",
@@ -268,14 +323,6 @@
         "label": "Cross-Chain Messaging"
       },
       {
-        "id": "urn:ngm:class:light-client-verification",
-        "label": "Light Client Verification"
-      },
-      {
-        "id": "urn:ngm:class:bridge-contract",
-        "label": "Bridge Contract"
-      },
-      {
         "id": "urn:ngm:class:cryptographic-proof-system",
         "label": "Cryptographic Proof System"
       },
@@ -284,26 +331,22 @@
         "label": "Light Client"
       },
       {
+        "id": "urn:ngm:class:light-client-verification",
+        "label": "Light Client Verification"
+      },
+      {
         "id": "urn:ngm:class:message-passing",
         "label": "Message Passing Protocol"
       }
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:consensus-mechanism",
-        "label": "Consensus Mechanism"
-      },
-      {
-        "id": "urn:ngm:class:merkle-proof",
-        "label": "Merkle Proof"
-      },
-      {
-        "id": "urn:ngm:class:smart-contract",
-        "label": "Smart Contract"
-      },
-      {
         "id": "urn:ngm:class:chain-state",
         "label": "Source Chain State"
+      },
+      {
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
       },
       {
         "id": "urn:ngm:class:cryptographic-verification",
@@ -320,9 +363,21 @@
       {
         "id": "urn:ngm:class:finality",
         "label": "Consensus Finality"
+      },
+      {
+        "id": "urn:ngm:class:merkle-proof",
+        "label": "Merkle Proof"
+      },
+      {
+        "id": "urn:ngm:class:message-ordering",
+        "label": "Message Ordering"
       }
     ],
     "enables": [
+      {
+        "id": "urn:ngm:class:cross-chain-composability",
+        "label": "Cross-Chain Composability"
+      },
       {
         "id": "urn:ngm:class:cross-chain-governance",
         "label": "Cross-Chain Governance"
@@ -336,12 +391,12 @@
         "label": "Decentralised Finance"
       },
       {
-        "id": "urn:ngm:class:multi-chain-application",
-        "label": "Multi-Chain Application"
-      },
-      {
         "id": "urn:ngm:class:modular-blockchain-architecture",
         "label": "Modular Blockchain Architecture"
+      },
+      {
+        "id": "urn:ngm:class:multi-chain-application",
+        "label": "Multi-Chain Application"
       },
       {
         "id": "urn:ngm:class:multi-chain-de-fi",
@@ -350,25 +405,9 @@
       {
         "id": "urn:ngm:class:omnichain-application",
         "label": "Omnichain Application"
-      },
-      {
-        "id": "urn:ngm:class:token-standard",
-        "label": "Interchain Token Standard"
       }
     ],
     "dependsOn": [
-      {
-        "id": "urn:ngm:class:cryptographic-proof",
-        "label": "Cryptographic Proof"
-      },
-      {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
-      },
-      {
-        "id": "urn:ngm:class:hash-time-locked-contract",
-        "label": "Hash Time-Locked Contract"
-      },
       {
         "id": "urn:ngm:class:blockchain-consensus",
         "label": "Blockchain Consensus"
@@ -378,8 +417,20 @@
         "label": "Cryptographic Hash Function"
       },
       {
+        "id": "urn:ngm:class:cryptographic-proof",
+        "label": "Cryptographic Proof"
+      },
+      {
         "id": "urn:ngm:class:digital-signature",
         "label": "Digital Signature"
+      },
+      {
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
+      },
+      {
+        "id": "urn:ngm:class:hash-time-locked-contract",
+        "label": "Hash Time-Locked Contract"
       },
       {
         "id": "urn:ngm:class:liquidity-provider",
@@ -430,10 +481,6 @@
         "label": "Centralised Exchange"
       },
       {
-        "id": "urn:ngm:class:wrapped-token",
-        "label": "Wrapped Token"
-      },
-      {
         "id": "urn:ngm:class:centralised-exchange-bridging",
         "label": "Centralised Exchange Bridging"
       },
@@ -450,6 +497,10 @@
         "label": "Single-Chain Architecture"
       },
       {
+        "id": "urn:ngm:class:wrapped-token",
+        "label": "Wrapped Token"
+      },
+      {
         "id": "urn:ngm:class:wrapped-token-custodian-model",
         "label": "Wrapped Token Custodian Model"
       },
@@ -464,32 +515,32 @@
         "label": "Decentralised Identity"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
-        "id": "urn:ngm:class:zero-knowledge-proof",
-        "label": "Zero-Knowledge Proof"
+        "id": "urn:ngm:class:interoperability",
+        "label": "Interoperability"
       },
       {
         "id": "urn:ngm:class:network-interoperability",
         "label": "Network Interoperability"
       },
       {
-        "id": "urn:ngm:class:ai-energy-optimisation",
-        "label": "AI Energy Optimisation"
+        "id": "urn:ngm:class:zero-knowledge-proof",
+        "label": "Zero-Knowledge Proof"
       },
       {
-        "id": "urn:ngm:class:internet-of-things",
-        "label": "Internet of Things"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
-        "id": "urn:ngm:class:multi-party-computation",
-        "label": "Multi-Party Computation"
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
       },
       {
-        "id": "urn:ngm:class:post-quantum-cryptography",
-        "label": "Post-Quantum-Cryptography"
+        "id": "urn:ngm:class:digital-twin",
+        "label": "Digital Twin"
       }
     ],
     "uses": [
@@ -498,20 +549,12 @@
         "label": "Cosmos IBC"
       },
       {
-        "id": "urn:ngm:class:interoperability-protocol",
-        "label": "Interoperability Protocol"
-      },
-      {
-        "id": "urn:ngm:class:polkadot-xcm",
-        "label": "Polkadot XCM"
-      },
-      {
-        "id": "urn:ngm:class:zero-knowledge-proof",
-        "label": "Zero-Knowledge Proof"
-      },
-      {
         "id": "urn:ngm:class:hash-time-locked-contract",
         "label": "Hash Time-Locked Contract"
+      },
+      {
+        "id": "urn:ngm:class:interoperability-protocol",
+        "label": "Interoperability Protocol"
       },
       {
         "id": "urn:ngm:class:multi-party-computation",
@@ -524,6 +567,14 @@
       {
         "id": "urn:ngm:class:optimistic-oracle",
         "label": "Optimistic Oracle"
+      },
+      {
+        "id": "urn:ngm:class:polkadot-xcm",
+        "label": "Polkadot XCM"
+      },
+      {
+        "id": "urn:ngm:class:restaked-validator",
+        "label": "Restaked Validator"
       }
     ],
     "supports": [
@@ -566,16 +617,16 @@
         "label": "Cosmos IBC"
       },
       {
-        "id": "urn:ngm:class:ieee-standards",
-        "label": "IEEE Standards"
-      },
-      {
         "id": "urn:ngm:class:erc-7683",
         "label": "ERC-7683"
       },
       {
-        "id": "urn:ngm:class:ibc-specification",
-        "label": "IBC Specification"
+        "id": "urn:ngm:class:ieee-standards",
+        "label": "IEEE Standards"
+      },
+      {
+        "id": "urn:ngm:class:inter-blockchain-communication",
+        "label": "Inter-Blockchain Communication"
       },
       {
         "id": "urn:ngm:class:iso-20022",
@@ -596,7 +647,7 @@
     ],
     "partOf": [
       {
-        "id": "urn:ngm:class:distributed-systems",
+        "id": "urn:ngm:class:distributed-system",
         "label": "Distributed Systems Infrastructure"
       },
       {
@@ -630,18 +681,6 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:blockchain-scalability",
-        "label": "Blockchain Scalability"
-      },
-      {
-        "id": "urn:ngm:class:layer-2-scaling",
-        "label": "Layer 2 Scaling"
-      },
-      {
-        "id": "urn:ngm:class:polkadot",
-        "label": "Polkadot"
-      },
-      {
         "id": "urn:ngm:class:across-protocol",
         "label": "Across Protocol"
       },
@@ -654,12 +693,24 @@
         "label": "Axelar"
       },
       {
+        "id": "urn:ngm:class:blockchain-scalability",
+        "label": "Blockchain Scalability"
+      },
+      {
         "id": "urn:ngm:class:celestia",
         "label": "Celestia"
       },
       {
         "id": "urn:ngm:class:cosmos",
         "label": "Cosmos"
+      },
+      {
+        "id": "urn:ngm:class:cross-chain-communication",
+        "label": "Cross-Chain Communication"
+      },
+      {
+        "id": "urn:ngm:class:cross-chain-messaging",
+        "label": "Cross-Chain Messaging"
       }
     ]
   },
@@ -674,8 +725,8 @@
       "label": "Cross-Chain Bridge"
     },
     {
-      "slug": "layer2",
-      "label": "Layer2"
+      "slug": "layer-2",
+      "label": "Layer 2"
     },
     {
       "slug": "value-transfer",

@@ -4,11 +4,11 @@ type: Class
 title: Discriminator Network
 resource: urn:ngm:class:discriminator-network
 domain: machine-learning
-description: A discriminator network is the adversarial component of a generative adversarial network that learns to distinguish real data samples from those synthesised by the generator. Trained as a binary classifier, it outputs a probability that a given input is genuine, and its gradients provide the learning signal that pushes the generator toward producing more realistic outputs. The discriminator and ge
+description: "A discriminator network is the classifier half of a generative adversarial network. It receives a sample that is either real or produced by the generator and outputs a score for how likely it is to be real. Trained against the generator in a minimax game, it acts as a learned loss function: its gradients are the generator's only training signal. Variants such as the Wasserstein critic and patch di"
 maturity: established
 quality: 0.62
 is-a:
-  - urn:ngm:class:generative-adversarial-networks
+  - urn:ngm:class:generative-adversarial-network
   - urn:ngm:class:neural-network
   - urn:ngm:class:binary-classifier
   - urn:ngm:class:deep-generative-model
@@ -90,10 +90,9 @@ standardizedBy:
   - urn:ngm:class:fid-benchmark-protocol
   - urn:ngm:class:inception-score
 partOf:
-  - urn:ngm:class:generative-adversarial-networks
+  - urn:ngm:class:generative-adversarial-network
 relatedTo:
   - urn:ngm:class:deep-learning
-  - urn:ngm:class:gan
   - urn:ngm:class:generative-ai
   - urn:ngm:class:synthetic-media
   - urn:ngm:class:adversarial-machine-learning
@@ -103,9 +102,9 @@ relatedTo:
   - urn:ngm:class:information-theory
   - urn:ngm:class:deepfake-detection
   - urn:ngm:class:representation-learning
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:59:51Z"}
 ---
 
 # Discriminator Network
 
-A discriminator network is the adversarial component of a generative adversarial network that learns to distinguish real data samples from those synthesised by the generator. Trained as a binary classifier, it outputs a probability that a given input is genuine, and its gradients provide the learning signal that pushes the generator toward producing more realistic outputs. The discriminator and generator are locked in a minimax game whose equilibrium yields a generator whose samples are indistinguishable from real data.
+A discriminator network is the classifier half of a generative adversarial network. It receives a sample that is either real or produced by the generator and outputs a score for how likely it is to be real. Trained against the generator in a minimax game, it acts as a learned loss function: its gradients are the generator's only training signal. Variants such as the Wasserstein critic and patch discriminator change what it scores, and it also appears in domain adaptation and diffusion distillation.

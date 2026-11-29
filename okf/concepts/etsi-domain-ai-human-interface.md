@@ -4,14 +4,13 @@ type: Class
 title: ETSI Domain AI + Human Interface
 resource: urn:ngm:class:etsi-domain-ai-human-interface
 domain: artificial-intelligence
-description: Cross-domain marker for metaverse components combining artificial intelligence with human interaction systems including conversational AI, gesture recognition, emotion detection, and intelligent user experience adaptation.
+description: ETSI Domain AI + Human Interface is a cross-domain classification marker in the ETSI domain taxonomy for metaverse and extended-reality components in which artificial intelligence mediates how people and systems communicate. It covers speech and dialogue, gesture, gaze and affect sensing, and interfaces that adapt to the individual user. Flagging a component with it signals design obligations arou
 maturity: established
 quality: 0.35
 is-a:
   - urn:ngm:class:ai-research-area
   - urn:ngm:class:etsi-domain-ai
   - urn:ngm:class:human-computer-interaction
-  - urn:ngm:class:interactiondomain
 hasPart:
   - urn:ngm:class:conversational-ai-classification
   - urn:ngm:class:intelligent-ux-categorization
@@ -20,14 +19,14 @@ hasPart:
   - urn:ngm:class:emotion-recognition
   - urn:ngm:class:gesture-recognition
   - urn:ngm:class:affective-computing
-  - urn:ngm:class:speech-recognition
+  - urn:ngm:class:automatic-speech-recognition
   - urn:ngm:class:gaze-tracking
   - urn:ngm:class:accessibility
 requires:
   - urn:ngm:class:natural-language-processing
   - urn:ngm:class:machine-learning
   - urn:ngm:class:computer-vision
-  - urn:ngm:class:speech-recognition
+  - urn:ngm:class:automatic-speech-recognition
   - urn:ngm:class:multimodal-ai-architecture-ai
   - urn:ngm:class:affective-computing
   - urn:ngm:class:user-modelling
@@ -39,11 +38,10 @@ enables:
   - urn:ngm:class:accessible-xr
   - urn:ngm:class:intelligent-tutoring-system
   - urn:ngm:class:telecollaboration
-  - urn:ngm:class:adaptive-interface
+  - urn:ngm:class:adaptive-interfaces
   - urn:ngm:class:embodied-conversational-agent
 dependsOn:
   - urn:ngm:class:etsi-domain-ai
-  - urn:ngm:class:interactiondomain
   - urn:ngm:class:natural-language-processing
   - urn:ngm:class:deep-learning
   - urn:ngm:class:multimodal-ai-architecture-ai
@@ -70,7 +68,7 @@ uses:
   - urn:ngm:class:convolutional-neural-network
   - urn:ngm:class:reinforcement-learning-from-human-feedback
   - urn:ngm:class:attention-mechanism
-  - urn:ngm:class:speech-recognition
+  - urn:ngm:class:automatic-speech-recognition
   - urn:ngm:class:text-to-speech
   - urn:ngm:class:affective-computing
 supports:
@@ -98,10 +96,9 @@ relatedTo:
   - urn:ngm:class:emotion-recognition
   - urn:ngm:class:affective-computing
   - urn:ngm:class:multimodal-ai-architecture-ai
-  - urn:ngm:class:human-computer-interaction
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # ETSI Domain AI + Human Interface
 
-Cross-domain marker for metaverse components combining artificial intelligence with human interaction systems including conversational AI, gesture recognition, emotion detection, and intelligent user experience adaptation.
+ETSI Domain AI + Human Interface is a cross-domain classification marker in the ETSI domain taxonomy for metaverse and extended-reality components in which artificial intelligence mediates how people and systems communicate. It covers speech and dialogue, gesture, gaze and affect sensing, and interfaces that adapt to the individual user. Flagging a component with it signals design obligations around naturalness, latency, accessibility and user evaluation, and frequently an overlap with governance rules on biometric and emotion-related processing.

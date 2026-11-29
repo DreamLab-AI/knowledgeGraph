@@ -4,7 +4,7 @@ type: Class
 title: secp256k1
 resource: urn:ngm:class:secp256k1
 domain: blockchain
-description: secp256k1 is a Koblitz elliptic curve defined by the short Weierstrass equation y² = x³ + 7 over the 256-bit prime field ᴽₚ (where p = 2²⁵⁶ − 2³² − 977), standardised in SEC 2 by the Standards for Efficient Cryptography Group (SECG) and widely adopted as the asymmetric cryptographic backbone of Bitcoin, Ethereum, and dozens of subsequent blockchain protocols. Its specific Koblitz-form parameters p
+description: "secp256k1 is a 256-bit Koblitz [[Elliptic Curve Cryptography|elliptic curve]] defined over a prime field by the equation y² = x³ + 7 and specified in the SEC 2 parameter recommendations. It is the curve used for key pairs and signatures in Bitcoin, Ethereum, Nostr and many related systems, chiefly through ECDSA and, since the Taproot upgrade, Schnorr signatures. Its security rests on the elliptic "
 maturity: mature
 quality: 0.74
 is-a:
@@ -20,7 +20,6 @@ enables:
   - urn:ngm:class:taproot
   - urn:ngm:class:threshold-signature-scheme
   - urn:ngm:class:wallet-address-derivation
-  - urn:ngm:class:threshold-signature-scheme
 implements:
   - urn:ngm:class:sec-2-standard
 contrastsWith:
@@ -38,7 +37,7 @@ uses:
 supports:
   - urn:ngm:class:bitcoin
   - urn:ngm:class:ethereum
-  - urn:ngm:class:nostr-protocol
+  - urn:ngm:class:nostr
   - urn:ngm:class:lightning-network
 standardizedBy:
   - urn:ngm:class:standards-for-efficient-cryptography-group
@@ -46,9 +45,9 @@ relatedTo:
   - urn:ngm:class:key-derivation-function
   - urn:ngm:class:hierarchical-deterministic-wallet
   - urn:ngm:class:blockchain-security
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:30:00Z"}
 ---
 
 # secp256k1
 
-secp256k1 is a Koblitz elliptic curve defined by the short Weierstrass equation y² = x³ + 7 over the 256-bit prime field ᴽₚ (where p = 2²⁵⁶ − 2³² − 977), standardised in SEC 2 by the Standards for Efficient Cryptography Group (SECG) and widely adopted as the asymmetric cryptographic backbone of Bitcoin, Ethereum, and dozens of subsequent blockchain protocols. Its specific Koblitz-form parameters permit the Frobenius endomorphism optimisation (GLV decomposition), yielding scalar multiplication roughly 30% faster than equivalent-security NIST curves without requiring a random-looking but opaque seed. The curve underpins both the Elliptic Curve Digital Signature Algorithm (ECDSA) used for transaction authorisation and, via BIP 340, the Schnorr signature scheme that enables key and signature aggregation in Taproot-based Bitcoin smart contracts.
+secp256k1 is a 256-bit Koblitz [[Elliptic Curve Cryptography|elliptic curve]] defined over a prime field by the equation y² = x³ + 7 and specified in the SEC 2 parameter recommendations. It is the curve used for key pairs and signatures in Bitcoin, Ethereum, Nostr and many related systems, chiefly through ECDSA and, since the Taproot upgrade, Schnorr signatures. Its security rests on the elliptic curve discrete logarithm problem, which classical computers cannot solve in practice but a large quantum computer could.

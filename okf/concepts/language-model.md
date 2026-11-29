@@ -3,8 +3,8 @@ okf_version: "0.2"
 type: Class
 title: Language Model
 resource: urn:ngm:class:language-model
-domain: ai
-description: A language model is a probabilistic model of natural language that assigns a probability distribution over sequences of tokens — words, subwords, or characters — enabling both likelihood estimation of observed text and generation of new text via sampling from learned conditional distributions. Modern large language models are deep neural networks based on the transformer architecture, trained on v
+domain: artificial-intelligence
+description: A language model is a probabilistic model of text that assigns a probability to sequences of tokens, typically by predicting each token from the ones before it. The same distribution supports scoring existing text and generating new text by sampling. Modern language models are neural networks, almost always transformers, pretrained on very large corpora with a self-supervised objective and then ad
 maturity: established
 quality: 0.74
 is-a:
@@ -35,11 +35,10 @@ bridgesTo:
 uses:
   - urn:ngm:class:transformer-architecture
   - urn:ngm:class:attention-mechanism
-  - urn:ngm:class:embeddings
+  - urn:ngm:class:embedding
   - urn:ngm:class:context-window
   - urn:ngm:class:tokenization
   - urn:ngm:class:byte-pair-encoding
-  - urn:ngm:class:tokenization
 relatedTo:
   - urn:ngm:class:large-language-model
   - urn:ngm:class:fine-tuning
@@ -49,10 +48,9 @@ relatedTo:
   - urn:ngm:class:prompt-engineering
   - urn:ngm:class:mixture-of-experts
   - urn:ngm:class:quantisation
-  - urn:ngm:class:mixture-of-experts
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Language Model
 
-A language model is a probabilistic model of natural language that assigns a probability distribution over sequences of tokens — words, subwords, or characters — enabling both likelihood estimation of observed text and generation of new text via sampling from learned conditional distributions. Modern large language models are deep neural networks based on the transformer architecture, trained on vast corpora through a self-supervised next-token prediction objective. They acquire implicit representations of syntax, semantics, world knowledge, and reasoning patterns entirely from this training signal, and can be adapted to downstream tasks through fine-tuning, instruction tuning, or prompt engineering. The paradigm has displaced earlier n-gram and recurrent neural network approaches, becoming the dominant framework for natural language processing across virtually all applied domains.
+A language model is a probabilistic model of text that assigns a probability to sequences of tokens, typically by predicting each token from the ones before it. The same distribution supports scoring existing text and generating new text by sampling. Modern language models are neural networks, almost always transformers, pretrained on very large corpora with a self-supervised objective and then adapted to follow instructions, use tools and reason step by step.

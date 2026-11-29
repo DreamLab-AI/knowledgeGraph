@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: ONNX Runtime
 resource: urn:ngm:class:onnx-runtime
-domain: ai
+domain: artificial-intelligence
 description: ONNX Runtime is an open-source, cross-platform inference and training acceleration engine developed by Microsoft that executes models represented in the Open Neural Network Exchange (ONNX) format. It applies a multi-pass graph optimisation pipeline—including operator fusion, constant folding, and common subexpression elimination—before routing computation through hardware-specific execution provid
 maturity: established
 quality: 0.74
@@ -36,24 +36,19 @@ bridgesTo:
 uses:
   - urn:ngm:class:graph-optimisation
   - urn:ngm:class:operator-fusion
-  - urn:ngm:class:neural-network-quantisation
+  - urn:ngm:class:quantisation
   - urn:ngm:class:kv-cache
-  - urn:ngm:class:neural-network-quantisation
   - urn:ngm:class:execution-provider
 supports:
   - urn:ngm:class:py-torch
   - urn:ngm:class:tensor-flow
-  - urn:ngm:class:transformers
+  - urn:ngm:class:transformer-architecture
   - urn:ngm:class:scikit-learn
-  - urn:ngm:class:py-torch
-  - urn:ngm:class:transformers
 standardizedBy:
-  - urn:ngm:class:onnx
   - urn:ngm:class:onnx
 relatedTo:
   - urn:ngm:class:model-optimisation-and-performance
   - urn:ngm:class:mlops
-  - urn:ngm:class:model-optimisation-and-performance
   - urn:ngm:class:neural-network-compilation
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---

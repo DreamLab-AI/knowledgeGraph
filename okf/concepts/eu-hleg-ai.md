@@ -16,12 +16,10 @@ enables:
   - urn:ngm:class:ai-regulation
   - urn:ngm:class:eu-ai-act
   - urn:ngm:class:ai-policy
-  - urn:ngm:class:eu-ai-act
 implements:
   - urn:ngm:class:european-ai-strategy
 contrastsWith:
   - urn:ngm:class:oecd-ai-principles
-  - urn:ngm:class:nist-ai-risk-management-framework
   - urn:ngm:class:nist-ai-risk-management-framework
 bridgesTo:
   - urn:ngm:class:digital-ethics
@@ -29,8 +27,7 @@ bridgesTo:
 supports:
   - urn:ngm:class:human-centric-ai
   - urn:ngm:class:responsible-ai
-  - urn:ngm:class:ai-transparency-framework
-  - urn:ngm:class:ai-transparency-framework
+  - urn:ngm:class:transparency
 partOf:
   - urn:ngm:class:ai-governance
 relatedTo:

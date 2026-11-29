@@ -15,7 +15,7 @@ requires:
   - urn:ngm:class:lightning-network
   - urn:ngm:class:onion-routing
 enables:
-  - urn:ngm:class:phoenix
+  - urn:ngm:class:phoenix-wallet
   - urn:ngm:class:privacy-preserving
 dependsOn:
   - urn:ngm:class:bitcoin
@@ -32,13 +32,12 @@ uses:
 supports:
   - urn:ngm:class:micropayment
 standardizedBy:
-  - urn:ngm:class:lightning-network-specification
+  - urn:ngm:class:bolt-specifications
 partOf:
-  - urn:ngm:class:lightning-network-specification
+  - urn:ngm:class:bolt-specifications
 relatedTo:
   - urn:ngm:class:payment-protocol
   - urn:ngm:class:invoice
-  - urn:ngm:class:lightning-network
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

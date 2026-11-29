@@ -17,11 +17,13 @@ requires:
   - urn:ngm:class:multisignature
   - urn:ngm:class:blockchain
   - urn:ngm:class:digital-signature
+  - urn:ngm:class:bitcoin-proof-of-work-protocol
+  - urn:ngm:class:smart-contract
 enables:
   - urn:ngm:class:micropayment
   - urn:ngm:class:streaming-payment
   - urn:ngm:class:payment-routing
-  - urn:ngm:class:streaming-payment
+  - urn:ngm:class:lightning-network
 dependsOn:
   - urn:ngm:class:on-chain-settlement
   - urn:ngm:class:cryptographic-hash-function
@@ -33,6 +35,7 @@ contrastsWith:
 bridgesTo:
   - urn:ngm:class:machine-economy
   - urn:ngm:class:iot-payments
+  - urn:ngm:class:lightning-network
 uses:
   - urn:ngm:class:hash-time-locked-contract
   - urn:ngm:class:smart-contract
@@ -41,7 +44,7 @@ supports:
   - urn:ngm:class:decentralised-finance
   - urn:ngm:class:peer-to-peer-network
 partOf:
-  - urn:ngm:class:layer-2-solutions
+  - urn:ngm:class:layer2
   - urn:ngm:class:lightning-network
 relatedTo:
   - urn:ngm:class:settlement

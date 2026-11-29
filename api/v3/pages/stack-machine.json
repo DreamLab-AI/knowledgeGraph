@@ -246,8 +246,8 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:fault-tolerance",
@@ -266,16 +266,16 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
       },
       {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
+      },
+      {
+        "id": "urn:ngm:class:ai-technique",
+        "label": "AI Technique"
       }
     ]
   },

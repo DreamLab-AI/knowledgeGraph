@@ -1,10 +1,10 @@
 ---
 okf_version: "0.2"
 type: Class
-title: LoRA DoRA etc
+title: Low-Rank Adaptation Variants
 resource: urn:ngm:class:lo-ra-do-ra-etc
 domain: artificial-intelligence
-description: Parameter-Efficient Fine-Tuning (PEFT) is a family of machine learning techniques enabling adaptation of large pre-trained neural networks — particularly Large Language Models and diffusion models — to downstream tasks by updating only a small fraction (0.01–) of total model parameters rather...
+description: "Low-rank adaptation variants are a family of parameter-efficient fine-tuning methods that descend from LoRA. Each freezes the weights of a pre-trained neural network and trains a small set of added parameters, usually a product of thin matrices, so that a task is stored as a compact adapter rather than a full checkpoint. The variants differ in how they scale, initialise, allocate, quantise, share "
 maturity: established
 quality: 0.52
 is-a:
@@ -24,7 +24,6 @@ hasPart:
   - urn:ngm:class:prompt-tuning
   - urn:ngm:class:qlo-ra
   - urn:ngm:class:lora
-  - urn:ngm:class:low-rank-adaptation
   - urn:ngm:class:vera
   - urn:ngm:class:galore
   - urn:ngm:class:ia3
@@ -36,18 +35,15 @@ requires:
   - urn:ngm:class:task-specific-dataset
   - urn:ngm:class:gradient-descent
   - urn:ngm:class:transformer-architecture
-  - urn:ngm:class:pre-trained-model
 enables:
   - urn:ngm:class:diffusion-model
   - urn:ngm:class:domain-adaptation
   - urn:ngm:class:fine-tuning
   - urn:ngm:class:memory-efficient-training
   - urn:ngm:class:multi-task-learning
-  - urn:ngm:class:fine-tuning
-  - urn:ngm:class:diffusion-model
   - urn:ngm:class:on-device-training
 dependsOn:
-  - urn:ngm:class:transformers
+  - urn:ngm:class:transformer-architecture
   - urn:ngm:class:large-language-model
   - urn:ngm:class:py-torch
   - urn:ngm:class:cuda
@@ -71,7 +67,6 @@ uses:
   - urn:ngm:class:low-rank-adaptation
   - urn:ngm:class:node-based-diffusion-pipeline-interface
   - urn:ngm:class:mixed-precision-training
-  - urn:ngm:class:low-rank-adaptation
   - urn:ngm:class:parameter-sharing
 supports:
   - urn:ngm:class:meta-llama-model-family
@@ -80,22 +75,21 @@ supports:
   - urn:ngm:class:computer-vision
   - urn:ngm:class:natural-language-processing
   - urn:ngm:class:stable-diffusion
+  - urn:ngm:class:edge-deployment
 standardizedBy:
   - urn:ngm:class:hugging-face
   - urn:ngm:class:meta-ai
   - urn:ngm:class:microsoft
   - urn:ngm:class:nvidia-corporation
-  - urn:ngm:class:microsoft
-  - urn:ngm:class:meta-ai
 relatedTo:
   - urn:ngm:class:agent-frameworks
-  - urn:ngm:class:agents
+  - urn:ngm:class:agent
   - urn:ngm:class:ai-adoption
   - urn:ngm:class:cognitive-ai
   - urn:ngm:class:node-based-diffusion-pipeline-interface-workflows
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T21:00:00Z"}
 ---
 
-# LoRA DoRA etc
+# Low-Rank Adaptation Variants
 
-Parameter-Efficient Fine-Tuning (PEFT) is a family of machine learning techniques enabling adaptation of large pre-trained neural networks — particularly Large Language Models and diffusion models — to downstream tasks by updating only a small fraction (0.01–) of total model parameters rather...
+Low-rank adaptation variants are a family of parameter-efficient fine-tuning methods that descend from LoRA. Each freezes the weights of a pre-trained neural network and trains a small set of added parameters, usually a product of thin matrices, so that a task is stored as a compact adapter rather than a full checkpoint. The variants differ in how they scale, initialise, allocate, quantise, share or combine that low-rank update.

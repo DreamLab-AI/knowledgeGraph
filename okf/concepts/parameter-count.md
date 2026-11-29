@@ -4,7 +4,7 @@ type: Class
 title: Parameter Count
 resource: urn:ngm:class:parameter-count
 domain: artificial-intelligence
-description: The total number of trainable weights and biases in a neural network, serving as the primary measure of model size and capacity. Parameter count typically ranges from millions to hundreds of billions in modern language models, and governs memory requirements, inference cost, and the upper bound on information that can be encoded; scaling law research relates it to training compute and dataset size
+description: "Parameter count is the number of learned numerical values, chiefly weights and biases, that a machine-learning model adjusts during training. It is the most common shorthand for the size of a neural network and is fixed by its architecture: depth, width, vocabulary and any expert modules. It governs memory footprint and, with training data, training compute. For sparse models it must be qualified "
 maturity: emerging
 quality: 0
 is-a:
@@ -19,9 +19,9 @@ partOf:
   - urn:ngm:class:large-language-model
 relatedTo:
   - urn:ngm:class:machine-learning-discipline-infrastructure
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:27:59Z"}
 ---
 
 # Parameter Count
 
-The total number of trainable weights and biases in a neural network, serving as the primary measure of model size and capacity. Parameter count typically ranges from millions to hundreds of billions in modern language models, and governs memory requirements, inference cost, and the upper bound on information that can be encoded; scaling law research relates it to training compute and dataset size.
+Parameter count is the number of learned numerical values, chiefly weights and biases, that a machine-learning model adjusts during training. It is the most common shorthand for the size of a neural network and is fixed by its architecture: depth, width, vocabulary and any expert modules. It governs memory footprint and, with training data, training compute. For sparse models it must be qualified as total or active parameters.

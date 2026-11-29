@@ -88,10 +88,6 @@
       {
         "id": "urn:ngm:class:continuous-integration",
         "label": "Continuous Integration"
-      },
-      {
-        "id": "urn:ngm:class:software-engineering",
-        "label": "Software Engineering"
       }
     ]
   },
@@ -142,8 +138,8 @@
         "label": "DevOps"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:programming-language",
@@ -202,12 +198,12 @@
         "label": "API Gateway"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:platform-engineering",
@@ -298,6 +294,10 @@
       {
         "id": "urn:ngm:class:type-theory",
         "label": "Type Theory"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -340,8 +340,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -380,7 +380,20 @@
     ]
   },
   "wikilinks": [],
-  "backlinks": [],
+  "backlinks": [
+    {
+      "slug": "mainframe-computing",
+      "label": "Mainframe Computing"
+    },
+    {
+      "slug": "repository-scale-refactoring",
+      "label": "Repository-Scale Refactoring"
+    },
+    {
+      "slug": "shadow-it",
+      "label": "Shadow IT"
+    }
+  ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,

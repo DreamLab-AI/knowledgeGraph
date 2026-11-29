@@ -18,7 +18,6 @@ hasPart:
 requires:
   - urn:ngm:class:measurement-methodology
   - urn:ngm:class:calibration-standards
-  - urn:ngm:class:measurement-methodology
   - urn:ngm:class:environmental-control
 enables:
   - urn:ngm:class:compliance-testing

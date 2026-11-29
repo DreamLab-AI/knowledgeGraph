@@ -4,7 +4,7 @@ type: Class
 title: Bitcoin Distribution
 resource: urn:ngm:class:bitcoin-proof-of-work-protocol-distribution
 domain: blockchain
-description: Bitcoin Distribution is the sub-field of Blockchain economics that measures, models, and interprets the allocation of Bitcoin's circulating supply across identifiable holder categories — individuals, corporations, governments, miners, exchanges, custodians, and the permanently lost or provabl...
+description: "Bitcoin distribution is the study of how the capped supply of bitcoin is divided among holders: individuals, exchanges, funds, companies, miners, governments and coins that are lost or dormant. Because the ledger records only pseudonymous addresses and unspent outputs, analysts must infer ownership by clustering addresses and labelling entities. The results inform research on inequality and decent"
 maturity: established
 quality: 0.52
 is-a:
@@ -27,7 +27,7 @@ hasPart:
   - urn:ngm:class:lost-coins
   - urn:ngm:class:dormant-supply
 requires:
-  - urn:ngm:class:blockchain-analysis
+  - urn:ngm:class:blockchain-analytics
   - urn:ngm:class:on-chain-data
   - urn:ngm:class:aml-kyc-compliance
   - urn:ngm:class:bitcoin-proof-of-work-protocol-mining
@@ -43,7 +43,6 @@ enables:
   - urn:ngm:class:bitcoin-proof-of-work-protocol-etf
   - urn:ngm:class:bitcoin-proof-of-work-protocol-value-proposition
   - urn:ngm:class:micro-strategy
-  - urn:ngm:class:bitcoin-proof-of-work-protocol
 dependsOn:
   - urn:ngm:class:bitcoin-proof-of-work-protocol-mining
   - urn:ngm:class:bitcoin-proof-of-work-protocol-technical-overview
@@ -54,7 +53,7 @@ dependsOn:
   - urn:ngm:class:blockchain-network
 implements:
   - urn:ngm:class:bitcoin-proof-of-work-protocol-halving
-  - urn:ngm:class:blockchain-analysis
+  - urn:ngm:class:blockchain-analytics
   - urn:ngm:class:gini-coefficient
   - urn:ngm:class:hodl-waves
   - urn:ngm:class:nakamoto-coefficient
@@ -67,7 +66,7 @@ contrastsWith:
   - urn:ngm:class:blockchain-as-a-service
 uses:
   - urn:ngm:class:bitcoin-proof-of-work-protocol-halving
-  - urn:ngm:class:blockchain-analysis
+  - urn:ngm:class:blockchain-analytics
   - urn:ngm:class:chainalysis
   - urn:ngm:class:glassnode
   - urn:ngm:class:bitinfocharts
@@ -91,15 +90,14 @@ relatedTo:
   - urn:ngm:class:bitcoin-proof-of-work-protocol-environmental-issues
   - urn:ngm:class:bitcoin-proof-of-work-protocol-etf
   - urn:ngm:class:bitcoin-proof-of-work-protocol-mining
-  - urn:ngm:class:bitcoin-proof-of-work-protocol-technical-overview
   - urn:ngm:class:blockchain-interoperability
   - urn:ngm:class:blockchain-network
   - urn:ngm:class:btc-layer-3
   - urn:ngm:class:cashu
   - urn:ngm:class:central-bank-digital-currency
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:09:53Z"}
 ---
 
 # Bitcoin Distribution
 
-Bitcoin Distribution is the sub-field of Blockchain economics that measures, models, and interprets the allocation of Bitcoin's circulating supply across identifiable holder categories — individuals, corporations, governments, miners, exchanges, custodians, and the permanently lost or provabl...
+Bitcoin distribution is the study of how the capped supply of bitcoin is divided among holders: individuals, exchanges, funds, companies, miners, governments and coins that are lost or dormant. Because the ledger records only pseudonymous addresses and unspent outputs, analysts must infer ownership by clustering addresses and labelling entities. The results inform research on inequality and decentralisation, market liquidity, accounting, regulation and sovereign reserve policy.

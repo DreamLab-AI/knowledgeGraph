@@ -38,7 +38,7 @@ contrastsWith:
   - urn:ngm:class:open-loop-control
   - urn:ngm:class:rb-1001-open-loop-control
 bridgesTo:
-  - urn:ngm:class:ai-agent-system
+  - urn:ngm:class:ai-agent
   - urn:ngm:class:reinforcement-learning
   - urn:ngm:class:digital-twin
 uses:
@@ -51,7 +51,7 @@ supports:
   - urn:ngm:class:autonomous-vehicle
   - urn:ngm:class:industrial-automation
 standardizedBy:
-  - urn:ngm:class:iso-8373-2021
+  - urn:ngm:class:iso-8373
 partOf:
   - urn:ngm:class:control-system
   - urn:ngm:class:control-theory

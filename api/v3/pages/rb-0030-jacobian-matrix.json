@@ -48,8 +48,8 @@
     "bridgesTo": [],
     "uses": [
       {
-        "id": "urn:ngm:class:rb-0021-robot-kinematics",
-        "label": "rb 0021 robot kinematics"
+        "id": "urn:ngm:class:robot-kinematics",
+        "label": "Robot Kinematics"
       },
       {
         "id": "urn:ngm:class:rb-0023-degrees-of-freedom",
@@ -61,8 +61,8 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:rb-0029-inverse-kinematics",
-        "label": "rb 0029 inverse kinematics"
+        "id": "urn:ngm:class:inverse-kinematics",
+        "label": "Inverse Kinematics"
       },
       {
         "id": "urn:ngm:class:rb-0028-forward-kinematics",
@@ -179,8 +179,8 @@
         "label": "Homogeneous Transformation"
       },
       {
-        "id": "urn:ngm:class:actuators",
-        "label": "Actuators"
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
       },
       {
         "id": "urn:ngm:class:control-system",
@@ -191,8 +191,8 @@
         "label": "Kinematics"
       },
       {
-        "id": "urn:ngm:class:sensors",
-        "label": "Sensors"
+        "id": "urn:ngm:class:sensor",
+        "label": "Sensor"
       },
       {
         "id": "urn:ngm:class:agile-software-development",
@@ -295,11 +295,11 @@
         "label": "Computer Vision"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
-        "id": "urn:ngm:class:agents",
+        "id": "urn:ngm:class:agent",
         "label": "Intelligent Agents"
       },
       {
@@ -393,8 +393,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [

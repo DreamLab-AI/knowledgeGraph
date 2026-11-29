@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "BayesFilter denotes the canonical recursive probabilistic framework for sequential state estimation in partially-observable stochastic dynamical systems, computing at each timestep the posterior belief bel(x_t) = p(x_t | z_{1:t}, u_{1:t}) over the latent system state x_t conditioned on the full h...",
+  "definition": "A Bayes filter is a recursive algorithm that maintains a probability distribution, called the belief, over the hidden state of a dynamic system and revises it as control inputs and noisy measurements arrive. Each step has two parts: a prediction through a motion model, then a correction through an observation likelihood using Bayes' rule. Kalman filters, particle filters and grid filters are different ways of representing and computing this belief.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-technique",
@@ -98,14 +98,6 @@
         "label": "Markov Assumption"
       },
       {
-        "id": "urn:ngm:class:motion-model",
-        "label": "Probabilistic Motion Model"
-      },
-      {
-        "id": "urn:ngm:class:observation-model",
-        "label": "Probabilistic Observation Model"
-      },
-      {
         "id": "urn:ngm:class:initial-belief",
         "label": "Initial Belief"
       },
@@ -150,12 +142,12 @@
         "label": "Probability Theory"
       },
       {
-        "id": "urn:ngm:class:stochastic-processes",
-        "label": "Stochastic Processes"
+        "id": "urn:ngm:class:stochastic-process",
+        "label": "Stochastic Process"
       },
       {
-        "id": "urn:ngm:class:hidden-markov-models",
-        "label": "Hidden Markov Models"
+        "id": "urn:ngm:class:hidden-markov-model",
+        "label": "Hidden Markov Model"
       },
       {
         "id": "urn:ngm:class:dynamic-bayesian-networks",
@@ -182,14 +174,6 @@
       {
         "id": "urn:ngm:class:bayes-rule",
         "label": "Bayes Rule"
-      },
-      {
-        "id": "urn:ngm:class:state-estimation",
-        "label": "Recursive State Estimation"
-      },
-      {
-        "id": "urn:ngm:class:bayesian-inference",
-        "label": "Sequential Bayesian Updating"
       }
     ],
     "contrastsWith": [
@@ -405,7 +389,7 @@
         "label": "Statistical Model"
       },
       {
-        "id": "urn:ngm:class:imu",
+        "id": "urn:ngm:class:inertial-measurement-unit",
         "label": "IMU"
       },
       {
@@ -681,10 +665,6 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
       },
@@ -707,6 +687,10 @@
       {
         "id": "urn:ngm:class:gaussian-process",
         "label": "Gaussian Process"
+      },
+      {
+        "id": "urn:ngm:class:graphical-model",
+        "label": "Probabilistic Graphical Model"
       }
     ]
   },
@@ -1108,7 +1092,7 @@
       "label": "Sensor Fusion"
     },
     {
-      "slug": "slam",
+      "slug": "simultaneous-localisation-and-mapping",
       "label": "SLAM"
     },
     {
@@ -1132,11 +1116,172 @@
     {
       "slug": "probabilistic-model",
       "label": "Probabilistic Model"
+    },
+    {
+      "slug": "tracking",
+      "label": "Tracking"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://mitpress.mit.edu/9780262201629/probabilistic-robotics/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://users.aalto.fi/~ssarkka/pub/cup_book_online_20131111.pdf"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/0022-247X(64)90015-0"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1007/BF00536382"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1115/1.3662552"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1117/12.280797"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1711.02508"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1410.1465"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1049/ip-f-2.1993.0015"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1080/01621459.1999.10474153"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1301.3853"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1177/0278364903022012001"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/TAC.1972.1100034"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/ROBOT.1999.770401"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.aaai.org/Papers/AAAI/2002/AAAI02-089.pdf"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1177/0278364911430419"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/ROBOT.2007.364024"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/TRO.2016.2597321"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1023/A:1008078328650"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1029/94JC00572"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://events.ecmwf.int/event/464/contributions/5296/attachments/3244/5410/UEF2025_Modigliani.pdf"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://www.ecmwf.int/sites/default/files/elibrary/072025/81666-newsletter-no-184-summer-2025.pdf"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://docs.nav2.org/configuration/packages/configuring-amcl.html"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "http://docs.ros.org/en/noetic/api/robot_localization/html/index.html"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1805.11122"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1805.08975"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1605.07148"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1609.09869"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2302.09639"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2510.25693"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2507.15716"
+    }
+  ]
 }

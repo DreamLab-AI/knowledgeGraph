@@ -4,13 +4,13 @@ type: Class
 title: IoT Sensor Network
 resource: urn:ngm:class:io-t-sensor-network
 domain: infrastructure
-description: A distributed system of spatially separated, resource-constrained sensing devices—each comprising a sensor element, microcontroller, radio transceiver, and power source—interconnected through heterogeneous wireless protocols to collect, process, and transmit physical-world measurements toward gat...
+description: An IoT sensor network is a set of spatially distributed, typically resource-constrained sensor nodes that measure physical conditions such as temperature, humidity or vibration and send the readings, directly or over multiple hops, to gateways that connect them to the Internet. Gateways, edge nodes or cloud platforms then store, analyse and act on the data, so the network forms the sensing layer o
 maturity: established
 quality: 0.52
 is-a:
   - urn:ngm:class:infra-network-and-comms
   - urn:ngm:class:pervasive-computing
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:cyber-physical-systems
   - urn:ngm:class:networked-embedded-systems
 hasPart:
@@ -22,10 +22,7 @@ hasPart:
   - urn:ngm:class:communication-protocol
   - urn:ngm:class:network-topology
   - urn:ngm:class:sensor-node
-  - urn:ngm:class:data-aggregation
   - urn:ngm:class:cloud-platform
-  - urn:ngm:class:power-management
-  - urn:ngm:class:time-synchronisation
 requires:
   - urn:ngm:class:co-ap
   - urn:ngm:class:device-identity
@@ -42,9 +39,9 @@ enables:
   - urn:ngm:class:industrial-io-t
   - urn:ngm:class:precision-agriculture
   - urn:ngm:class:smart-building
-  - urn:ngm:class:smart-cities
+  - urn:ngm:class:smart-city
   - urn:ngm:class:digital-twin
-  - urn:ngm:class:smart-building
+  - urn:ngm:class:smart-city-infrastructure
 dependsOn:
   - urn:ngm:class:edge-computing
   - urn:ngm:class:cloud-computing
@@ -63,7 +60,6 @@ implements:
   - urn:ngm:class:wireless-hart
   - urn:ngm:class:z-wave
   - urn:ngm:class:zigbee
-  - urn:ngm:class:6lowpan
 contrastsWith:
   - urn:ngm:class:wired-sensor-network
   - urn:ngm:class:cellular-m2m
@@ -80,7 +76,6 @@ uses:
   - urn:ngm:class:transport-layer-security
   - urn:ngm:class:x-509-certificate
   - urn:ngm:class:tiny-ml
-  - urn:ngm:class:x-509-certificates
   - urn:ngm:class:ota-firmware-update
 supports:
   - urn:ngm:class:building-automation
@@ -99,10 +94,6 @@ standardizedBy:
   - urn:ngm:class:lo-ra-alliance
   - urn:ngm:class:matter-protocol
   - urn:ngm:class:ietf-rfc-1883
-  - urn:ngm:class:nb-io-t
-  - urn:ngm:class:matter-protocol
-  - urn:ngm:class:etsi
-  - urn:ngm:class:wireless-hart
 relatedTo:
   - urn:ngm:class:5-g-network
   - urn:ngm:class:embedded-system
@@ -113,14 +104,17 @@ relatedTo:
   - urn:ngm:class:digital-twin
   - urn:ngm:class:edge-computing
   - urn:ngm:class:robotics
-  - urn:ngm:class:io-t-sensor-network
-  - urn:ngm:class:smart-cities
+  - urn:ngm:class:smart-city
   - urn:ngm:class:tiny-ml
   - urn:ngm:class:lpwan
   - urn:ngm:class:5-g-network
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:sensor-networks
+  - urn:ngm:class:iot-sensor
+  - urn:ngm:class:iot-platform
+  - urn:ngm:class:iot-device
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T01:00:00Z"}
 ---
 
 # IoT Sensor Network
 
-A distributed system of spatially separated, resource-constrained sensing devices—each comprising a sensor element, microcontroller, radio transceiver, and power source—interconnected through heterogeneous wireless protocols to collect, process, and transmit physical-world measurements toward gat...
+An IoT sensor network is a set of spatially distributed, typically resource-constrained sensor nodes that measure physical conditions such as temperature, humidity or vibration and send the readings, directly or over multiple hops, to gateways that connect them to the Internet. Gateways, edge nodes or cloud platforms then store, analyse and act on the data, so the network forms the sensing layer of an Internet of Things deployment.

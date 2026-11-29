@@ -3,8 +3,8 @@ okf_version: "0.2"
 type: Class
 title: Action Space
 resource: urn:ngm:class:action-space
-domain: ai
-description: The action space in reinforcement learning and control theory is the complete set of actions available to an agent at any given decision step, defining the boundaries of what the agent may do when interacting with its environment. It may be discrete—a finite enumeration of choices—or continuous—a real-valued manifold such as joint torques or steering angles—and its structure fundamentally determin
+domain: artificial-intelligence
+description: An action space is the set of all actions an agent may choose at a decision step in a sequential decision problem such as a Markov decision process. It may be a finite list of choices, a bounded region of real-valued vectors, a product or hybrid of the two, or a structured set such as tool calls or text. Its form largely determines which reinforcement learning algorithms apply, how exploration sca
 maturity: established
 quality: 0.87
 is-a:
@@ -74,8 +74,6 @@ standardizedBy:
 relatedTo:
   - urn:ngm:class:reinforcement-learning
   - urn:ngm:class:reward-function
-  - urn:ngm:class:markov-decision-process
-  - urn:ngm:class:control-theory
   - urn:ngm:class:exploration-exploitation
   - urn:ngm:class:reward-shaping
   - urn:ngm:class:sample-efficiency
@@ -88,10 +86,9 @@ relatedTo:
   - urn:ngm:class:deep-reinforcement-learning
   - urn:ngm:class:reinforcement-learning-from-human-feedback
   - urn:ngm:class:hierarchical-reinforcement-learning
-  - urn:ngm:class:state-space
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:59:51Z"}
 ---
 
 # Action Space
 
-The action space in reinforcement learning and control theory is the complete set of actions available to an agent at any given decision step, defining the boundaries of what the agent may do when interacting with its environment. It may be discrete—a finite enumeration of choices—or continuous—a real-valued manifold such as joint torques or steering angles—and its structure fundamentally determines which learning algorithms are applicable and how efficiently a policy can be discovered.
+An action space is the set of all actions an agent may choose at a decision step in a sequential decision problem such as a Markov decision process. It may be a finite list of choices, a bounded region of real-valued vectors, a product or hybrid of the two, or a structured set such as tool calls or text. Its form largely determines which reinforcement learning algorithms apply, how exploration scales and how constraints are enforced.

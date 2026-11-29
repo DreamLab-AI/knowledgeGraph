@@ -3,8 +3,8 @@ okf_version: "0.2"
 type: Class
 title: Content Generation
 resource: urn:ngm:class:content-generation
-domain: ai
-description: Content Generation is the application domain within [[Generative AI]] and [[AI Machine Learning]] concerned with automatically synthesising novel media artefacts — including text, images, code, audio, video, and mixed-modality outputs — from structured or natural-language inputs, using probabilistic generative models that have learned the distribution of training corpora. It encompasses [[Large La
+domain: artificial-intelligence
+description: Content generation is the use of trained generative models to synthesise new text, images, audio, video, code or other artefacts from a prompt, a schema or retrieved context. The models learn the statistical distribution of a training corpus and sample from it, most often with autoregressive transformers for sequences and diffusion models for images, video and audio. The term covers both the under
 maturity: established
 quality: 0.9
 is-a:
@@ -24,10 +24,10 @@ hasPart:
 requires:
   - urn:ngm:class:foundation-model
   - urn:ngm:class:gpu-compute
-  - urn:ngm:class:embeddings
+  - urn:ngm:class:embedding
   - urn:ngm:class:training-data
   - urn:ngm:class:prompt-engineering
-  - urn:ngm:class:alignment
+  - urn:ngm:class:ai-alignment
   - urn:ngm:class:reinforcement-learning-from-human-feedback
   - urn:ngm:class:fine-tuning
 enables:
@@ -47,7 +47,6 @@ dependsOn:
   - urn:ngm:class:fine-tuning
   - urn:ngm:class:reinforcement-learning-from-human-feedback
   - urn:ngm:class:scaling-laws
-  - urn:ngm:class:reinforcement-learning-from-human-feedback
 implements:
   - urn:ngm:class:transformer-architecture
   - urn:ngm:class:diffusion-model
@@ -66,8 +65,8 @@ uses:
   - urn:ngm:class:natural-language-processing
   - urn:ngm:class:grounding
   - urn:ngm:class:watermarking-service
-  - urn:ngm:class:alignment
-  - urn:ngm:class:embeddings
+  - urn:ngm:class:ai-alignment
+  - urn:ngm:class:embedding
   - urn:ngm:class:gpu-compute
   - urn:ngm:class:nearest-neighbor-search
   - urn:ngm:class:direct-preference-optimisation
@@ -94,13 +93,13 @@ relatedTo:
   - urn:ngm:class:responsible-ai
   - urn:ngm:class:copyright
   - urn:ngm:class:ai-safety
-  - urn:ngm:class:bias-in-ai
+  - urn:ngm:class:bias
   - urn:ngm:class:model-collapse
   - urn:ngm:class:c2-pa
   - urn:ngm:class:constitutional-ai
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T22:00:00Z"}
 ---
 
 # Content Generation
 
-Content Generation is the application domain within [[Generative AI]] and [[AI Machine Learning]] concerned with automatically synthesising novel media artefacts — including text, images, code, audio, video, and mixed-modality outputs — from structured or natural-language inputs, using probabilistic generative models that have learned the distribution of training corpora. It encompasses [[Large Language Model]]-based text and code generation, [[Diffusion Model]]-based image and video synthesis, multimodal fusion pipelines, and the wider infrastructure for deployment, evaluation, and governance of such systems at scale.
+Content generation is the use of trained generative models to synthesise new text, images, audio, video, code or other artefacts from a prompt, a schema or retrieved context. The models learn the statistical distribution of a training corpus and sample from it, most often with autoregressive transformers for sequences and diffusion models for images, video and audio. The term covers both the underlying techniques and the surrounding practice of deployment, evaluation, provenance labelling and regulation.

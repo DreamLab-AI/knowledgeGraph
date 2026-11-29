@@ -17,7 +17,7 @@ hasPart:
   - urn:ngm:class:cultural-metadata
 requires:
   - urn:ngm:class:3-d-rendering-engine
-  - urn:ngm:class:spatial-audio-system
+  - urn:ngm:class:spatial-audio
   - urn:ngm:class:xr-runtime-environment
   - urn:ngm:class:cultural-database
 enables:
@@ -33,7 +33,6 @@ dependsOn:
 bridgesTo:
   - urn:ngm:class:computer-vision
 partOf:
-  - urn:ngm:class:cultural-heritage-preservation
   - urn:ngm:class:cultural-heritage-preservation
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---

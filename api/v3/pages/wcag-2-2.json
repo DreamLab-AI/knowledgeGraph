@@ -59,10 +59,6 @@
       {
         "id": "urn:ngm:class:user-interface-standard",
         "label": "User Interface Standard"
-      },
-      {
-        "id": "urn:ngm:class:accessibility-standards",
-        "label": "Accessibility Standards"
       }
     ]
   },
@@ -134,6 +130,18 @@
         "label": "Assistive Technology"
       },
       {
+        "id": "urn:ngm:class:assistive-technology-integration",
+        "label": "Assistive Technology Integration"
+      },
+      {
+        "id": "urn:ngm:class:eye-tracking",
+        "label": "Eye Tracking"
+      },
+      {
+        "id": "urn:ngm:class:multi-modal-interfaces",
+        "label": "Multi-Modal Interfaces"
+      },
+      {
         "id": "urn:ngm:class:user-interface-standard",
         "label": "User Interface Standard"
       },
@@ -148,18 +156,6 @@
       {
         "id": "urn:ngm:class:risk-assessment",
         "label": "Risk Assessment"
-      },
-      {
-        "id": "urn:ngm:class:depth-sensing",
-        "label": "Depth Sensing"
-      },
-      {
-        "id": "urn:ngm:class:low-latency",
-        "label": "Low Latency"
-      },
-      {
-        "id": "urn:ngm:class:real-time-rendering",
-        "label": "Real-Time Rendering"
       }
     ],
     "enables": [
@@ -198,11 +194,23 @@
     ],
     "implements": [
       {
+        "id": "urn:ngm:class:accessibility",
+        "label": "Accessibility"
+      },
+      {
+        "id": "urn:ngm:class:inclusive-design",
+        "label": "Inclusive Design Principles"
+      },
+      {
         "id": "urn:ngm:class:section-508",
         "label": "Section 508"
       }
     ],
     "contrastsWith": [
+      {
+        "id": "urn:ngm:class:interface-standards",
+        "label": "Proprietary Interface Standards"
+      },
       {
         "id": "urn:ngm:class:pervasive-computing",
         "label": "Pervasive Computing"
@@ -214,8 +222,16 @@
     ],
     "bridgesTo": [
       {
+        "id": "urn:ngm:class:governance",
+        "label": "Governance"
+      },
+      {
         "id": "urn:ngm:class:human-computer-interaction",
         "label": "Human Computer Interaction"
+      },
+      {
+        "id": "urn:ngm:class:infra-legal-and-regulatory",
+        "label": "Legal and Regulatory"
       },
       {
         "id": "urn:ngm:class:telecollaboration",
@@ -236,14 +252,6 @@
       {
         "id": "urn:ngm:class:extended-reality-xr",
         "label": "Extended Reality (XR)"
-      },
-      {
-        "id": "urn:ngm:class:geodesy",
-        "label": "Geodesy"
-      },
-      {
-        "id": "urn:ngm:class:gesture-recognition",
-        "label": "Gesture Recognition"
       }
     ],
     "uses": [
@@ -282,6 +290,14 @@
     ],
     "supports": [
       {
+        "id": "urn:ngm:class:metaverse",
+        "label": "Metaverse"
+      },
+      {
+        "id": "urn:ngm:class:telecollaboration",
+        "label": "Telecollaboration"
+      },
+      {
         "id": "urn:ngm:class:user-experience-design",
         "label": "User Experience Design"
       },
@@ -308,6 +324,10 @@
         "label": "World Wide Web Consortium"
       },
       {
+        "id": "urn:ngm:class:xr-accessibility-user-requirements",
+        "label": "XR Accessibility User Requirements"
+      },
+      {
         "id": "urn:ngm:class:open-xr",
         "label": "OpenXR"
       },
@@ -328,36 +348,36 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:accessibility",
+        "label": "Accessibility"
+      },
+      {
         "id": "urn:ngm:class:ai-governance-and-ethics",
         "label": "AI Governance and Ethics"
+      },
+      {
+        "id": "urn:ngm:class:design-standards",
+        "label": "Design Standards"
+      },
+      {
+        "id": "urn:ngm:class:extended-reality",
+        "label": "Extended Reality"
       },
       {
         "id": "urn:ngm:class:middleware-layer",
         "label": "Middleware Layer"
       },
       {
+        "id": "urn:ngm:class:spatial-computing",
+        "label": "Spatial Computing"
+      },
+      {
+        "id": "urn:ngm:class:user-experience-design",
+        "label": "User Experience Design"
+      },
+      {
         "id": "urn:ngm:class:compliance-framework",
         "label": "Compliance Framework"
-      },
-      {
-        "id": "urn:ngm:class:regulatory-framework",
-        "label": "Regulatory Framework"
-      },
-      {
-        "id": "urn:ngm:class:sc-platform-and-environment",
-        "label": "Platform and Environment"
-      },
-      {
-        "id": "urn:ngm:class:sc-standards-and-interop",
-        "label": "Standards and Interoperability"
-      },
-      {
-        "id": "urn:ngm:class:positioning-navigation-and-timing",
-        "label": "Positioning Navigation and Timing"
-      },
-      {
-        "id": "urn:ngm:class:affective-computing",
-        "label": "Affective Computing"
       }
     ]
   },
@@ -370,6 +390,10 @@
     {
       "slug": "accessibility",
       "label": "Accessibility"
+    },
+    {
+      "slug": "alternative-text",
+      "label": "Alternative Text"
     },
     {
       "slug": "collaborative-whiteboard",

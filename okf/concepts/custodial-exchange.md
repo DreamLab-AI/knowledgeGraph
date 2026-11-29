@@ -15,7 +15,7 @@ requires:
 dependsOn:
   - urn:ngm:class:regulatory-compliance
 implements:
-  - urn:ngm:class:proof-of-reserve
+  - urn:ngm:class:proof-of-reserves
 contrastsWith:
   - urn:ngm:class:decentralised-exchange
   - urn:ngm:class:self-custody

@@ -4,7 +4,7 @@
   "slug": "value-function",
   "public": true,
   "classIri": "urn:ngm:class:value-function",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
@@ -141,12 +141,12 @@
         "label": "AI Infrastructure"
       },
       {
-        "id": "urn:ngm:class:optimisation-algorithm",
-        "label": "Optimisation Algorithm"
+        "id": "urn:ngm:class:neural-network-architecture",
+        "label": "Neural Network Architecture"
       },
       {
-        "id": "urn:ngm:class:dataset-curation",
-        "label": "Dataset Curation"
+        "id": "urn:ngm:class:optimisation-algorithm",
+        "label": "Optimisation Algorithm"
       }
     ],
     "enables": [
@@ -377,8 +377,8 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -417,10 +417,6 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
       },
@@ -431,6 +427,10 @@
       {
         "id": "urn:ngm:class:ai-technique",
         "label": "AI Technique"
+      },
+      {
+        "id": "urn:ngm:class:responsible-ai",
+        "label": "Responsible AI"
       }
     ]
   },
@@ -461,8 +461,8 @@
       "label": "Exploration Exploitation Tradeoff"
     },
     {
-      "slug": "generative-adversarial-networks",
-      "label": "Generative Adversarial Networks"
+      "slug": "generative-adversarial-network",
+      "label": "Generative Adversarial Network"
     },
     {
       "slug": "learning-algorithm",
@@ -471,6 +471,10 @@
     {
       "slug": "reinforcement-learning",
       "label": "Reinforcement Learning"
+    },
+    {
+      "slug": "sequential-decision-making",
+      "label": "Sequential Decision Making"
     }
   ],
   "reviewBinding": {

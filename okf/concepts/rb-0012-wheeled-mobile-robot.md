@@ -15,12 +15,12 @@ dependsOn:
   - urn:ngm:class:autonomous-navigation
 uses:
   - urn:ngm:class:odometry
-  - urn:ngm:class:slam
+  - urn:ngm:class:simultaneous-localisation-and-mapping
   - urn:ngm:class:rb-0075-range-finder
 relatedTo:
   - urn:ngm:class:differential-drive-robot
   - urn:ngm:class:mobile-robot-platform
-  - urn:ngm:class:wheeled-mobile-robot
+  - urn:ngm:class:wheeled-robot
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

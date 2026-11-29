@@ -4,7 +4,7 @@ type: Class
 title: Epidemiological Modelling
 resource: urn:ngm:class:epidemiological-modelling
 domain: artificial-intelligence
-description: "Epidemiological modelling is the use of mathematical and computational models to describe how infectious diseases spread through populations over time. Compartmental models partition a population into states such as susceptible, infected, and recovered, and use differential equations to govern transitions between them, while network and agent-based models capture heterogeneous contact structures. "
+description: Epidemiological modelling is the use of mathematical and computational models to represent how infectious diseases spread through populations, and to estimate the effect of interventions. Models range from compartmental differential-equation systems that divide a population into disease states, through stochastic and network formulations, to individual-based simulations of synthetic populations. T
 maturity: established
 quality: 0.62
 is-a:
@@ -13,7 +13,7 @@ is-a:
   - urn:ngm:class:simulation
 hasPart:
   - urn:ngm:class:differential-equations
-  - urn:ngm:class:ordinary-differential-equations
+  - urn:ngm:class:ordinary-differential-equation
   - urn:ngm:class:stochastic-process
   - urn:ngm:class:basic-reproduction-number
   - urn:ngm:class:next-generation-matrix
@@ -61,7 +61,6 @@ uses:
   - urn:ngm:class:differential-equations
   - urn:ngm:class:simulation
   - urn:ngm:class:agent-based-modelling
-  - urn:ngm:class:differential-equations
   - urn:ngm:class:monte-carlo-simulation
   - urn:ngm:class:network-analysis
   - urn:ngm:class:graph-theory
@@ -91,9 +90,9 @@ relatedTo:
   - urn:ngm:class:complex-systems
   - urn:ngm:class:digital-twin
   - urn:ngm:class:wastewater-surveillance
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Epidemiological Modelling
 
-Epidemiological modelling is the use of mathematical and computational models to describe how infectious diseases spread through populations over time. Compartmental models partition a population into states such as susceptible, infected, and recovered, and use differential equations to govern transitions between them, while network and agent-based models capture heterogeneous contact structures. These models inform forecasting, intervention design, and public-health policy.
+Epidemiological modelling is the use of mathematical and computational models to represent how infectious diseases spread through populations, and to estimate the effect of interventions. Models range from compartmental differential-equation systems that divide a population into disease states, through stochastic and network formulations, to individual-based simulations of synthetic populations. They are fitted to surveillance data and used for forecasting, scenario analysis, vaccination planning and public-health policy.

@@ -9,7 +9,6 @@ maturity: established
 quality: 0.72
 is-a:
   - urn:ngm:class:text-to-image-generation
-  - urn:ngm:class:creative-media-domain
 requires:
   - urn:ngm:class:diffusion-model
   - urn:ngm:class:gpu-compute

@@ -148,9 +148,9 @@
   },
   "inferredSuperClasses": [
     {
-      "id": "urn:ngm:class:automated-compliance",
-      "label": "Automated Compliance",
-      "slug": "automated-compliance"
+      "id": "urn:ngm:class:compliance-automation",
+      "label": "Compliance Automation",
+      "slug": "compliance-automation"
     },
     {
       "id": "urn:ngm:class:continuous-control-monitoring",
@@ -201,6 +201,16 @@
       "id": "urn:ngm:class:infrastructure",
       "label": "Infrastructure",
       "slug": "infrastructure"
+    },
+    {
+      "id": "urn:ngm:class:regulatory-compliance",
+      "label": "Regulatory Compliance",
+      "slug": "regulatory-compliance"
+    },
+    {
+      "id": "urn:ngm:class:ai-governance-principle",
+      "label": "AI Governance Principle",
+      "slug": "ai-governance-principle"
     },
     {
       "id": "urn:ngm:class:ai-research-area",
@@ -270,16 +280,16 @@
         "label": "Regulatory Framework"
       },
       {
-        "id": "urn:ngm:class:security-information-and-event-management",
-        "label": "Security Information and Event Management"
+        "id": "urn:ngm:class:siem",
+        "label": "SIEM"
+      },
+      {
+        "id": "urn:ngm:class:governance",
+        "label": "Governance"
       },
       {
         "id": "urn:ngm:class:identity-management",
         "label": "Identity Management"
-      },
-      {
-        "id": "urn:ngm:class:audit-trail",
-        "label": "Audit Trail"
       }
     ],
     "enables": [
@@ -300,6 +310,10 @@
         "label": "ISO 27001 Controls"
       },
       {
+        "id": "urn:ngm:class:regulatory-reporting-automation",
+        "label": "Regulatory Reporting Automation"
+      },
+      {
         "id": "urn:ngm:class:soc-2-compliance",
         "label": "SOC 2 Compliance"
       },
@@ -310,10 +324,6 @@
       {
         "id": "urn:ngm:class:compliance-audit-trail",
         "label": "Compliance Audit Trail"
-      },
-      {
-        "id": "urn:ngm:class:compliance-monitoring",
-        "label": "Compliance Monitoring"
       }
     ],
     "dependsOn": [
@@ -326,12 +336,16 @@
         "label": "Cryptographic Hashing"
       },
       {
-        "id": "urn:ngm:class:graph-databases",
-        "label": "Graph Databases"
+        "id": "urn:ngm:class:graph-database",
+        "label": "Graph Database"
       },
       {
         "id": "urn:ngm:class:machine-learning",
         "label": "Machine Learning"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-pipeline",
+        "label": "Machine Learning Pipeline"
       },
       {
         "id": "urn:ngm:class:natural-language-processing",
@@ -342,12 +356,8 @@
         "label": "Stream Processing"
       },
       {
-        "id": "urn:ngm:class:application-programming-interface",
-        "label": "Application Programming Interface"
-      },
-      {
-        "id": "urn:ngm:class:data-standardisation",
-        "label": "Data Standardisation"
+        "id": "urn:ngm:class:api",
+        "label": "API"
       }
     ],
     "implements": [
@@ -380,8 +390,8 @@
         "label": "Compliance as Code"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23894",
-        "label": "ISO 23894"
+        "id": "urn:ngm:class:prudential-regulation",
+        "label": "Prudential Regulation"
       }
     ],
     "contrastsWith": [
@@ -420,8 +430,8 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:automated-compliance",
-        "label": "Automated Compliance"
+        "id": "urn:ngm:class:compliance-automation",
+        "label": "Compliance Automation"
       },
       {
         "id": "urn:ngm:class:artificial-intelligence",
@@ -440,16 +450,16 @@
         "label": "AI Governance"
       },
       {
+        "id": "urn:ngm:class:anti-money-laundering",
+        "label": "Anti-Money Laundering"
+      },
+      {
         "id": "urn:ngm:class:decentralised-finance",
         "label": "Decentralised Finance"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
-      },
-      {
-        "id": "urn:ngm:class:cybersecurity-risk-management",
-        "label": "Cybersecurity Risk Management"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       }
     ],
     "uses": [
@@ -474,16 +484,16 @@
         "label": "Knowledge Graph"
       },
       {
-        "id": "urn:ngm:class:knowledge-graphs",
-        "label": "Knowledge Graphs"
-      },
-      {
         "id": "urn:ngm:class:large-language-model",
         "label": "Large Language Model"
       },
       {
         "id": "urn:ngm:class:access-control",
         "label": "Access Control"
+      },
+      {
+        "id": "urn:ngm:class:audit-trail",
+        "label": "Audit Trail"
       }
     ],
     "supports": [
@@ -504,6 +514,10 @@
         "label": "Operational Resilience"
       },
       {
+        "id": "urn:ngm:class:risk-management-framework",
+        "label": "Risk Management Framework"
+      },
+      {
         "id": "urn:ngm:class:security-operations",
         "label": "Security Operations"
       },
@@ -514,10 +528,6 @@
       {
         "id": "urn:ngm:class:gdpr-compliance",
         "label": "GDPR Compliance"
-      },
-      {
-        "id": "urn:ngm:class:regulatory-reporting",
-        "label": "Regulatory Reporting"
       }
     ],
     "standardizedBy": [
@@ -542,8 +552,8 @@
         "label": "IOSCO"
       },
       {
-        "id": "urn:ngm:class:iso-iec-27001",
-        "label": "ISO/IEC 27001"
+        "id": "urn:ngm:class:iso-27001",
+        "label": "ISO 27001"
       },
       {
         "id": "urn:ngm:class:nist-cybersecurity-framework",
@@ -556,6 +566,10 @@
     ],
     "partOf": [
       {
+        "id": "urn:ngm:class:regulatory-compliance",
+        "label": "Regulatory Compliance"
+      },
+      {
         "id": "urn:ngm:class:ai-governance-and-ethics",
         "label": "AI Governance and Ethics"
       },
@@ -566,6 +580,10 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:continuous-monitoring",
+        "label": "Continuous Monitoring"
+      },
+      {
         "id": "urn:ngm:class:digital-operational-resilience",
         "label": "Digital Operational Resilience"
       },
@@ -574,8 +592,8 @@
         "label": "Fraud Detection"
       },
       {
-        "id": "urn:ngm:class:governance-risk-compliance",
-        "label": "Governance Risk Compliance"
+        "id": "urn:ngm:class:regulatory-compliance",
+        "label": "Regulatory Compliance"
       },
       {
         "id": "urn:ngm:class:regulatory-reporting",
@@ -590,12 +608,8 @@
         "label": "AI Governance"
       },
       {
-        "id": "urn:ngm:class:dev-sec-ops",
-        "label": "DevSecOps"
-      },
-      {
-        "id": "urn:ngm:class:smart-contract",
-        "label": "Smart Contract"
+        "id": "urn:ngm:class:compliance-framework",
+        "label": "Compliance Framework"
       }
     ]
   },
@@ -616,6 +630,10 @@
     {
       "slug": "elliptic",
       "label": "Elliptic"
+    },
+    {
+      "slug": "onboarding",
+      "label": "Onboarding"
     },
     {
       "slug": "x402-and-l402-payment-protocols",

@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Under the OECD AI Principles (Principle 1.4, updated 2024), AI systems must operate without posing unacceptable risks of physical, psychological, or environmental harm. This requires lifecycle-spanning hazard analysis, fail-safe design, continuous monitoring, and incident response mechanisms, with responsibilities shared between providers who design safety in and deployers who maintain operational safety.",
+  "definition": "Safety, in the OECD sense, is the requirement within Principle 1.4 of the OECD Recommendation on Artificial Intelligence that AI systems function appropriately and pose no unreasonable safety risk throughout their lifecycle, including under normal use, foreseeable misuse and other adverse conditions. It also calls for mechanisms to override, repair or safely decommission a system that risks undue harm or shows undesired behaviour. It is a non-binding international norm that national laws and technical standards implement.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:sc-governance-and-safety",
@@ -184,8 +184,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",
@@ -340,5 +340,67 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://legalinstruments.oecd.org/en/instruments/oecd-legal-0449"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.oecd.org/en/topics/ai-principles.html"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://digitalpolicyalert.org/ai-rules/2024-update-OECD-principles"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/81283.html"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.oecd.org/en/topics/sub-issues/ai-risks-and-incidents/oecd-ai-incidents-monitor.html"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.oecd.org/en/blogs/2025/03/from-deepfake-scams-to-biased-ai-how-incident-reporting-can-help-us-keep-ahead-of-ais-harms.html"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.oecd.org/en/publications/towards-a-common-reporting-framework-for-ai-incidents_f326d4ac-en.html"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.oecd-ilibrary.org/en/about/news/press-releases/2025/02/oecd-launches-global-framework-to-monitor-application-of-g7-hiroshima-ai-code-of-conduct.html"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.oecd.org/en/publications/how-are-ai-developers-managing-risks_658c2ad6-en.html"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.soumu.go.jp/hiroshimaaiprocess/en/report.html"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "http://publications.europa.eu/resource/cellar/b459c07f-86fb-11f1-bf5e-01aa75ed71a1.0006.01/DOC_1"
+    }
+  ]
 }

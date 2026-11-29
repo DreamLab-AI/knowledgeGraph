@@ -14,7 +14,6 @@ hasPart:
   - urn:ngm:class:p2-p-network
   - urn:ngm:class:blockchain
   - urn:ngm:class:consensus-protocol
-  - urn:ngm:class:p2p-network
 requires:
   - urn:ngm:class:cryptographic-primitive
   - urn:ngm:class:distributed-storage
@@ -25,7 +24,6 @@ enables:
   - urn:ngm:class:trust
   - urn:ngm:class:censorship-resistance
   - urn:ngm:class:fault-tolerance
-  - urn:ngm:class:trust
 bridgesTo:
   - urn:ngm:class:blockchain
 partOf:

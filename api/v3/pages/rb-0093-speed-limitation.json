@@ -49,8 +49,8 @@
     "uses": [],
     "supports": [
       {
-        "id": "urn:ngm:class:rb-0007-collaborative-robot",
-        "label": "rb 0007 collaborative robot"
+        "id": "urn:ngm:class:collaborative-systems-modality-robot",
+        "label": "Collaborative Robot"
       }
     ],
     "standardizedBy": [
@@ -179,7 +179,7 @@
         "label": "Force Torque Sensing"
       },
       {
-        "id": "urn:ngm:class:real-time-systems",
+        "id": "urn:ngm:class:real-time",
         "label": "Real-Time Systems"
       },
       {
@@ -187,8 +187,8 @@
         "label": "Sensor Fusion"
       },
       {
-        "id": "urn:ngm:class:actuators",
-        "label": "Actuators"
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
       },
       {
         "id": "urn:ngm:class:control-system",
@@ -309,11 +309,11 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
-        "id": "urn:ngm:class:agents",
+        "id": "urn:ngm:class:agent",
         "label": "Intelligent Agents"
       },
       {

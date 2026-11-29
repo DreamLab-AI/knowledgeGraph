@@ -8,13 +8,14 @@
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
-    "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a"
+    "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A medium of exchange, unit of account, and store of value accepted within an economic system, encompassing physical currency, digital money, cryptocurrencies, and virtual currency forms that facilitate economic activity.",
+  "definition": "Money is a generally accepted medium of exchange that also serves as a unit of account and a store of value. In modern economies it takes the form of central bank cash and commercial bank deposits, both fiat, alongside emerging digital forms including regulated stablecoins, tokenised deposits and central bank digital currencies. Its value rests on trust in an issuer and on wide acceptance rather than on a commodity backing.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:bc-token-and-asset",
@@ -43,8 +44,8 @@
         "label": "Cryptocurrency"
       },
       {
-        "id": "urn:ngm:class:digital-money",
-        "label": "Digital Money"
+        "id": "urn:ngm:class:digital-currency",
+        "label": "Digital Currency"
       },
       {
         "id": "urn:ngm:class:stablecoin",
@@ -243,8 +244,8 @@
         "label": "Sybil Resistance"
       },
       {
-        "id": "urn:ngm:class:distributed-consensus",
-        "label": "Distributed Consensus"
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
       }
     ],
     "enables": [
@@ -367,34 +368,46 @@
         "label": "Tokenised Deposit"
       },
       {
-        "id": "urn:ngm:class:traditional-security",
-        "label": "Traditional Security"
+        "id": "urn:ngm:class:traditional-securities",
+        "label": "Traditional Securities"
+      },
+      {
+        "id": "urn:ngm:class:centralised-database",
+        "label": "Centralised Database"
+      },
+      {
+        "id": "urn:ngm:class:traditional-financial-system",
+        "label": "Traditional Financial System"
       },
       {
         "id": "urn:ngm:class:physical-asset",
         "label": "Physical Asset"
-      },
-      {
-        "id": "urn:ngm:class:symbolic-ai",
-        "label": "Symbolic AI"
-      },
-      {
-        "id": "urn:ngm:class:centralised-workflow",
-        "label": "Centralised Workflow"
       }
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:ai-energy-optimisation",
         "label": "AI Energy Optimisation"
       },
       {
+        "id": "urn:ngm:class:digital-identity",
+        "label": "Digital Identity"
+      },
+      {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
+      },
+      {
+        "id": "urn:ngm:class:federated-learning",
+        "label": "Federated Learning"
+      },
+      {
+        "id": "urn:ngm:class:supply-chain-management",
+        "label": "Supply Chain Management"
       },
       {
         "id": "urn:ngm:class:telecollaboration",
@@ -403,18 +416,6 @@
       {
         "id": "urn:ngm:class:artificial-intelligence",
         "label": "Artificial Intelligence"
-      },
-      {
-        "id": "urn:ngm:class:decentralised-autonomous-organisation",
-        "label": "Decentralised Autonomous Organisation"
-      },
-      {
-        "id": "urn:ngm:class:metaverse-economy",
-        "label": "Metaverse Economy"
-      },
-      {
-        "id": "urn:ngm:class:network-infrastructure",
-        "label": "Network Infrastructure"
       }
     ],
     "uses": [
@@ -465,8 +466,8 @@
         "label": "Neural Network Text Tokenisation"
       },
       {
-        "id": "urn:ngm:class:non-fungible-token",
-        "label": "Non-Fungible Token"
+        "id": "urn:ngm:class:nft",
+        "label": "NFT"
       },
       {
         "id": "urn:ngm:class:smart-contract",
@@ -477,12 +478,12 @@
         "label": "Stablecoin"
       },
       {
-        "id": "urn:ngm:class:web3",
-        "label": "Web3"
+        "id": "urn:ngm:class:tokenization",
+        "label": "Tokenization"
       },
       {
-        "id": "urn:ngm:class:model-compression",
-        "label": "Model Compression"
+        "id": "urn:ngm:class:web3",
+        "label": "Web3"
       }
     ],
     "standardizedBy": [
@@ -511,12 +512,12 @@
         "label": "ISO 24165 Digital Token Identifier"
       },
       {
-        "id": "urn:ngm:class:mi-ca-regulation",
-        "label": "MiCA Regulation"
+        "id": "urn:ngm:class:mi-ca",
+        "label": "MiCA"
       },
       {
-        "id": "urn:ngm:class:erc-20",
-        "label": "ERC-20"
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
       }
     ],
     "partOf": [
@@ -559,6 +560,10 @@
         "label": "ERC-721"
       },
       {
+        "id": "urn:ngm:class:bitcoin",
+        "label": "Bitcoin"
+      },
+      {
         "id": "urn:ngm:class:bitcoin-proof-of-work-protocol",
         "label": "Bitcoin Proof-of-Work Protocol"
       },
@@ -567,12 +572,8 @@
         "label": "Centralised Exchange"
       },
       {
-        "id": "urn:ngm:class:decentralised-exchange",
-        "label": "Decentralised Exchange"
-      },
-      {
-        "id": "urn:ngm:class:ethereum",
-        "label": "Ethereum"
+        "id": "urn:ngm:class:crypto-regulation",
+        "label": "Crypto Regulation"
       }
     ]
   },
@@ -606,7 +607,7 @@
       "label": "bertomeu2023uncle"
     },
     {
-      "slug": "bis",
+      "slug": "bank-for-international-settlements",
       "label": "BIS"
     },
     {
@@ -662,7 +663,7 @@
       "label": "DigitalFinanceDomain"
     },
     {
-      "slug": "ecb",
+      "slug": "european-central-bank",
       "label": "ECB"
     },
     {
@@ -862,10 +863,6 @@
       "label": "Blockchain"
     },
     {
-      "slug": "blockchain",
-      "label": "BlockchainDomain"
-    },
-    {
       "slug": "central-bank-digital-currency",
       "label": "Central Bank Digital Currency"
     },
@@ -874,8 +871,8 @@
       "label": "Cryptocurrency"
     },
     {
-      "slug": "digital-money",
-      "label": "Digital Money"
+      "slug": "digital-currency",
+      "label": "Digital Currency"
     },
     {
       "slug": "economic-layer",
@@ -944,8 +941,8 @@
       "label": "Gold Standard"
     },
     {
-      "slug": "micropayments",
-      "label": "Micropayments"
+      "slug": "micropayment",
+      "label": "Micropayment"
     },
     {
       "slug": "privacy",
@@ -976,5 +973,107 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.bankofengland.co.uk/explainers/what-is-money"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.bankofengland.co.uk/quarterly-bulletin/2014/q1/money-creation-in-the-modern-economy/"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://nakamotoinstitute.org/library/shelling-out/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://bitcoin.org/bitcoin.pdf"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://castlelabs.io/research/stablecoins"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.congress.gov/crs-product/IN12553"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-50.html"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.esma.europa.eu/sites/default/files/2026-04/ESMA75-113276571-1679_Statement_on_the_end_of_transitional_periods_under_MiCA.pdf"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.bankofengland.co.uk/news/2026/june/boe-launches-policy-statement-and-draft-rules-on-regulating-systemic-stablecoins"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.bankofengland.co.uk/the-digital-pound/progress-update-digital-pound-design-phase"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.atlanticcouncil.org/CBDCtracker/"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://www.federalregister.gov/documents/2025/01/31/2025-02123/strengthening-american-leadership-in-digital-financial-technology"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.federalreserve.gov/paymentsystems/fednow_about.htm"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.ecb.europa.eu/euro/digital_euro/progress/html/index.en.html"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.europarl.europa.eu/legislative-train/theme-an-economy-that-works-for-people/file-digital-euro"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.bankofengland.co.uk/financial-stability-paper/2025/holding-limits-for-sterling-denominated-systemic-stablecoins-and-a-digital-pound"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://english.www.gov.cn/english.www.gov.cn/news/202512/29/content_WS69526d4ec6d00ca5f9a08511.html"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.bny.com/assets/corporate/documents/pdf/iso-20022-end-of-co-existence_-may-2025-final.pdf"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://statecraftencyclopedia.org/editions/2.0.46/entries/mbridge/"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.business-standard.com/world-news/saudi-arabia-exits-china-backed-mbridge-cross-border-currency-platform-126092000207_1.html"
+    }
+  ]
 }

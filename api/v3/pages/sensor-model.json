@@ -52,8 +52,8 @@
         "label": "Localization"
       },
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
       }
     ],
     "dependsOn": [],
@@ -94,8 +94,8 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:robot-perception",
-        "label": "Robot Perception"
+        "id": "urn:ngm:class:robotics-perception",
+        "label": "Robotics Perception"
       },
       {
         "id": "urn:ngm:class:mapping",
@@ -117,11 +117,6 @@
       "id": "urn:ngm:class:robotics",
       "label": "Robotics",
       "slug": "robotics"
-    },
-    {
-      "id": "urn:ngm:class:robotics-domain",
-      "label": "Robotics Domain",
-      "slug": "robotics-domain"
     },
     {
       "id": "urn:ngm:class:automation",
@@ -175,7 +170,7 @@
         "label": "Uncertainty Quantification"
       },
       {
-        "id": "urn:ngm:class:imu",
+        "id": "urn:ngm:class:inertial-measurement-unit",
         "label": "IMU"
       },
       {
@@ -191,8 +186,8 @@
         "label": "Sensor Fusion"
       },
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
       },
       {
         "id": "urn:ngm:class:stereo-camera",
@@ -213,8 +208,8 @@
         "label": "Probability Theory"
       },
       {
-        "id": "urn:ngm:class:actuators",
-        "label": "Actuators"
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
       },
       {
         "id": "urn:ngm:class:control-system",
@@ -225,8 +220,8 @@
         "label": "Kinematics"
       },
       {
-        "id": "urn:ngm:class:sensors",
-        "label": "Sensors"
+        "id": "urn:ngm:class:sensor",
+        "label": "Sensor"
       },
       {
         "id": "urn:ngm:class:agile-software-development",
@@ -331,11 +326,11 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
-        "id": "urn:ngm:class:agents",
+        "id": "urn:ngm:class:agent",
         "label": "Intelligent Agents"
       },
       {
@@ -429,8 +424,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [

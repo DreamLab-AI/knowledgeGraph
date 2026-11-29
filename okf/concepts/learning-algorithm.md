@@ -4,7 +4,7 @@ type: Class
 title: Learning Algorithm
 resource: urn:ngm:class:learning-algorithm
 domain: artificial-intelligence
-description: LearningAlgorithm is a computational procedure that enables a model or agent to improve task performance through exposure to data or environmental interaction, encompassing the full spectrum of paradigms — supervised learning unsupervised learning (discovering latent structure in unlabelled data ...
+description: "A learning algorithm is a computational procedure that improves a model's performance on a task by adjusting its parameters or structure in response to data or interaction with an environment. It combines a model, an objective that measures success, an update rule and a source of experience. Families are distinguished by the signal they learn from: labels, structure in unlabelled data, self-genera"
 maturity: established
 quality: 0.52
 is-a:
@@ -22,12 +22,9 @@ hasPart:
   - urn:ngm:class:value-function
   - urn:ngm:class:gradient-descent
   - urn:ngm:class:loss-function
-  - urn:ngm:class:policy-gradient-methods
   - urn:ngm:class:replay-buffer
   - urn:ngm:class:critic-network
   - urn:ngm:class:actor-network
-  - urn:ngm:class:meta-learning
-  - urn:ngm:class:continual-learning
 requires:
   - urn:ngm:class:evaluation-metric
   - urn:ngm:class:hyperparameter-tuning
@@ -66,6 +63,7 @@ implements:
   - urn:ngm:class:byol
   - urn:ngm:class:dino
   - urn:ngm:class:ewc
+  - urn:ngm:class:proximal-policy-optimisation
 contrastsWith:
   - urn:ngm:class:rule-based-systems
   - urn:ngm:class:expert-systems
@@ -78,9 +76,7 @@ uses:
   - urn:ngm:class:monte-carlo-methods
   - urn:ngm:class:neural-network
   - urn:ngm:class:backpropagation
-  - urn:ngm:class:markov-decision-process
   - urn:ngm:class:neural-network
-  - urn:ngm:class:loss-function
 supports:
   - urn:ngm:class:autonomous-vehicle
   - urn:ngm:class:drug-discovery
@@ -104,9 +100,9 @@ relatedTo:
   - urn:ngm:class:curriculum-learning
   - urn:ngm:class:federated-learning
   - urn:ngm:class:semi-supervised-learning
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:59:51Z"}
 ---
 
 # Learning Algorithm
 
-LearningAlgorithm is a computational procedure that enables a model or agent to improve task performance through exposure to data or environmental interaction, encompassing the full spectrum of paradigms — supervised learning unsupervised learning (discovering latent structure in unlabelled data ...
+A learning algorithm is a computational procedure that improves a model's performance on a task by adjusting its parameters or structure in response to data or interaction with an environment. It combines a model, an objective that measures success, an update rule and a source of experience. Families are distinguished by the signal they learn from: labels, structure in unlabelled data, self-generated targets, or rewards.

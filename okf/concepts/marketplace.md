@@ -16,20 +16,17 @@ hasPart:
   - urn:ngm:class:transaction-processing
   - urn:ngm:class:reputation-system
   - urn:ngm:class:product-listing
-  - urn:ngm:class:transaction-processing
 requires:
-  - urn:ngm:class:identity-systems
+  - urn:ngm:class:identity-system
   - urn:ngm:class:asset-registry
   - urn:ngm:class:digital-wallet
   - urn:ngm:class:smart-contract
-  - urn:ngm:class:identity-system
 enables:
   - urn:ngm:class:value-transfer
   - urn:ngm:class:asset-trading
   - urn:ngm:class:price-discovery
   - urn:ngm:class:secure-transaction
   - urn:ngm:class:economic-activity
-  - urn:ngm:class:value-transfer
 dependsOn:
   - urn:ngm:class:blockchain
   - urn:ngm:class:payment-protocol

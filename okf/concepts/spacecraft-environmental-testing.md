@@ -8,7 +8,7 @@ description: Spacecraft environmental testing is ground testing of space hardwar
 maturity: draft
 quality: 0
 is-a:
-  - urn:ngm:class:testing
+  - urn:ngm:class:software-testing
 relatedTo:
   - urn:ngm:class:space-systems-engineering
   - urn:ngm:class:quality-assurance

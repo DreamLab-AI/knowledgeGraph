@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Algorithmic Transparency Reports are periodic public disclosures that document AI system characteristics, performance metrics, governance practices, and accountability mechanisms, enabling external stakeholders, regulators, and affected communities to scrutinise how algorithmic decision-making systems operate and impact individuals. Core sections include system purpose and deployment scope, disaggregated performance and fairness metrics, bias and disparate-impact analyses, data governance practices, explainability provisions, incident and remediation records, and stakeholder engagement summaries. Reports balance transparency objectives against proprietary-information protection and adversarial-exploitation risks, and align with requirements in EU AI Act Article 13 (high-risk system transparency), Platform-to-Business Regulation disclosure obligations, and voluntary civil-society commitments led by organisations such as the AI Now Institute.",
+  "definition": "An algorithmic transparency report is a structured public disclosure in which an organisation describes an automated or AI-assisted decision system: its purpose, data, performance, oversight and known risks. Some are mandated by law, such as those under the EU Digital Services Act or the UK Algorithmic Transparency Recording Standard, and others are voluntary. They let regulators, researchers and affected people scrutinise systems that would otherwise be opaque, and they are weakest where formats are inconsistent.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-governance-and-ethics",
@@ -304,14 +304,14 @@
         "label": "Algorithmic Accountability System"
       },
       {
-        "id": "urn:ngm:class:trustworthy-ai-framework",
-        "label": "Trustworthy AI Framework"
+        "id": "urn:ngm:class:trustworthy-ai",
+        "label": "Trustworthy AI"
       }
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:redress-procedure",
-        "label": "Redress Procedure"
+        "id": "urn:ngm:class:redress-mechanism",
+        "label": "Redress Mechanism"
       },
       {
         "id": "urn:ngm:class:diversity-non-discrimination-and-fairness",
@@ -326,20 +326,12 @@
         "label": "Risk Assessment"
       },
       {
-        "id": "urn:ngm:class:algorithmic-transparency",
-        "label": "Algorithmic Transparency"
-      },
-      {
         "id": "urn:ngm:class:algorithmic-transparency-index",
         "label": "Algorithmic Transparency Index"
       },
       {
         "id": "urn:ngm:class:ai-impact-assessment",
         "label": "AI Impact Assessment"
-      },
-      {
-        "id": "urn:ngm:class:ai-ethics",
-        "label": "AI Ethics"
       },
       {
         "id": "urn:ngm:class:ai-now-institute",
@@ -424,10 +416,6 @@
         "label": "AI Ethics"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
-      },
-      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
       },
@@ -446,6 +434,10 @@
       {
         "id": "urn:ngm:class:algorithmic-accountability",
         "label": "Algorithmic Accountability"
+      },
+      {
+        "id": "urn:ngm:class:algorithmic-bias",
+        "label": "Algorithmic Bias"
       }
     ],
     "requires": [
@@ -492,16 +484,16 @@
         "label": "AI Safety"
       },
       {
-        "id": "urn:ngm:class:ai-transparency-framework",
-        "label": "AI Transparency"
-      },
-      {
         "id": "urn:ngm:class:ethical-ai",
         "label": "Ethical AI Operation"
       },
       {
         "id": "urn:ngm:class:explainable-ai",
         "label": "Explainable AI"
+      },
+      {
+        "id": "urn:ngm:class:transparency",
+        "label": "AI Transparency"
       },
       {
         "id": "urn:ngm:class:ai-governance-framework",
@@ -534,12 +526,12 @@
         "label": "Risk Management"
       },
       {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
+        "id": "urn:ngm:class:interpretability",
+        "label": "Interpretability"
       },
       {
-        "id": "urn:ngm:class:model-interpretability",
-        "label": "Model Interpretability"
+        "id": "urn:ngm:class:machine-learning",
+        "label": "Machine Learning"
       },
       {
         "id": "urn:ngm:class:stakeholder-agreement",
@@ -586,8 +578,8 @@
         "label": "Algorithmic Bias"
       },
       {
-        "id": "urn:ngm:class:artificial-superintelligence-theory",
-        "label": "Artificial Superintelligence Theory"
+        "id": "urn:ngm:class:superintelligence",
+        "label": "Superintelligence"
       },
       {
         "id": "urn:ngm:class:surveillance-capitalism",
@@ -616,8 +608,8 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:digital-rights",
@@ -650,10 +642,6 @@
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:algorithmic-impact-assessment",
-        "label": "Algorithmic Impact Assessment"
-      },
-      {
         "id": "urn:ngm:class:bias-mitigation-techniques",
         "label": "Bias Mitigation Techniques"
       },
@@ -680,6 +668,10 @@
       {
         "id": "urn:ngm:class:attention-mechanism",
         "label": "Attention Mechanism"
+      },
+      {
+        "id": "urn:ngm:class:decision-tree",
+        "label": "Decision Tree"
       }
     ],
     "supports": [
@@ -786,8 +778,8 @@
         "label": "AI Governance Framework"
       },
       {
-        "id": "urn:ngm:class:ai-transparency-framework",
-        "label": "Ai Transparency Framework"
+        "id": "urn:ngm:class:transparency",
+        "label": "Transparency"
       },
       {
         "id": "urn:ngm:class:ai-risk",
@@ -841,11 +833,131 @@
     {
       "slug": "ai-documentation-standards",
       "label": "AI Documentation Standards"
+    },
+    {
+      "slug": "opaque-ai",
+      "label": "Opaque AI"
+    },
+    {
+      "slug": "unregulated-deployment",
+      "label": "Unregulated Deployment"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1089/big.2016.0047"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/3287560.3287596"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/3458723"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1080/21670811.2014.976411"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://ainowinstitute.org/publications/algorithmic-impact-assessments-report-2"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2001.00973"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.hiig.de/en/analysis-of-the-dsas-transparency-reports/"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg_impl/2024/2835/oj/eng"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/library/implementing-regulation-laying-down-templates-concerning-transparency-reporting-obligations"
+    },
+    {
+      "id": "10",
+      "rel": "standard",
+      "resource": "https://www.gov.uk/government/publications/algorithmic-transparency-recording-standard-mandatory-scope-and-exemptions-policy/algorithmic-transparency-recording-standard-atrs-mandatory-scope-and-exemptions-policy"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://www.gov.uk/government/publications/guidance-for-organisations-using-the-algorithmic-transparency-recording-standard/algorithmic-transparency-recording-standard-guidance-for-public-sector-bodies"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://www.gov.uk/government/collections/algorithmic-transparency-recording-standard-hub"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/algorithmic-transparency-records"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://wp.oecd.ai/app/uploads/2025/05/algorithmic-transparency-in-the-public-sector.pdf"
+    },
+    {
+      "id": "15",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/eu-ai-act-implementation-timeline"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.orrick.com/en/Insights/2026/07/EU-AI-Act-Update-Digital-Omnibus-Finalizes-8-Compliance-Changes"
+    },
+    {
+      "id": "19",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2310.12941"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://crfm.stanford.edu/fmti/December-2025/"
+    },
+    {
+      "id": "22",
+      "rel": "standard",
+      "resource": "https://doi.org/10.6028/NIST.AI.100-1"
+    }
+  ]
 }

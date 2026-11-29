@@ -42,7 +42,7 @@ bridgesTo:
   - urn:ngm:class:distributed-collaboration
   - urn:ngm:class:edge-computing
   - urn:ngm:class:artificial-intelligence
-  - urn:ngm:class:ai-agent-system
+  - urn:ngm:class:ai-agent
 uses:
   - urn:ngm:class:gossip-protocol
   - urn:ngm:class:cryptographic-hash-function
@@ -50,7 +50,7 @@ supports:
   - urn:ngm:class:smart-contract
   - urn:ngm:class:decentralised-application
 partOf:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:infrastructure
 relatedTo:
   - urn:ngm:class:network-synchronization

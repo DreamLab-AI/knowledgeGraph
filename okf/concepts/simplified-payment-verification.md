@@ -26,7 +26,7 @@ uses:
 supports:
   - urn:ngm:class:bitcoin
 partOf:
-  - urn:ngm:class:blockchain-node
+  - urn:ngm:class:node
 relatedTo:
   - urn:ngm:class:utxo-model
   - urn:ngm:class:bloom-filter

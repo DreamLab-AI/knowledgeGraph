@@ -39,10 +39,6 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:code-review",
-        "label": "Code Review"
-      },
-      {
         "id": "urn:ngm:class:pull-request",
         "label": "Pull Request"
       },
@@ -51,8 +47,8 @@
         "label": "Static Analysis"
       },
       {
-        "id": "urn:ngm:class:ai-code-generation",
-        "label": "AI Code Generation"
+        "id": "urn:ngm:class:code-generation",
+        "label": "Code Generation"
       }
     ]
   },
@@ -108,8 +104,8 @@
         "label": "DevOps"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:programming-language",
@@ -184,12 +180,12 @@
         "label": "API Gateway"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:platform-engineering",
@@ -344,8 +340,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [

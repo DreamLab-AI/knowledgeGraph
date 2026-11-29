@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Comprehensive ecosystem of physical and logical systems that provide durable, scalable, and performant data retention, retrieval, and replication across distributed computing environments.",
+  "definition": "Storage infrastructure is the combination of devices, protocols, software and services that keeps data durable and retrievable beyond the life of a process or machine. It spans local filesystems and flash, block, file and object services, distributed and decentralised stores, and the table, catalogue and vector layers built on top of them. Its design trades durability, latency, throughput, consistency and cost against one another.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:data-management",
@@ -38,8 +38,8 @@
       "label": "Data Engineering"
     },
     {
-      "id": "urn:ngm:class:distributed-systems",
-      "label": "Distributed Systems"
+      "id": "urn:ngm:class:distributed-system",
+      "label": "Distributed System"
     },
     {
       "id": "urn:ngm:class:information-systems",
@@ -92,8 +92,8 @@
         "label": "Persistent Memory"
       },
       {
-        "id": "urn:ngm:class:vector-databases",
-        "label": "Vector Databases"
+        "id": "urn:ngm:class:vector-database",
+        "label": "Vector Database"
       },
       {
         "id": "urn:ngm:class:data-lake",
@@ -106,6 +106,10 @@
       {
         "id": "urn:ngm:class:zfs",
         "label": "ZFS"
+      },
+      {
+        "id": "urn:ngm:class:decentralised-storage",
+        "label": "Decentralised Storage"
       }
     ],
     "requires": [
@@ -136,6 +140,10 @@
       {
         "id": "urn:ngm:class:consistency-protocols",
         "label": "Consistency Protocols"
+      },
+      {
+        "id": "urn:ngm:class:network-fabric",
+        "label": "Network Fabric"
       }
     ],
     "enables": [
@@ -176,18 +184,6 @@
         "label": "Data Lakes"
       },
       {
-        "id": "urn:ngm:class:data-analytics",
-        "label": "Big Data Analytics"
-      },
-      {
-        "id": "urn:ngm:class:content-delivery-networks",
-        "label": "Content Delivery Networks"
-      },
-      {
-        "id": "urn:ngm:class:decentralised-application",
-        "label": "Decentralised Applications"
-      },
-      {
         "id": "urn:ngm:class:retrieval-augmented-generation",
         "label": "RAG"
       }
@@ -210,8 +206,8 @@
         "label": "Erasure Coding"
       },
       {
-        "id": "urn:ngm:class:consensus-mechanisms",
-        "label": "Consensus Mechanisms"
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
       },
       {
         "id": "urn:ngm:class:pki",
@@ -260,10 +256,6 @@
         "label": "NVMe-oF"
       },
       {
-        "id": "urn:ngm:class:crdts",
-        "label": "CRDTs"
-      },
-      {
         "id": "urn:ngm:class:crush-algorithm",
         "label": "CRUSH Algorithm"
       }
@@ -305,7 +297,7 @@
         "label": "Merkle Tree"
       },
       {
-        "id": "urn:ngm:class:raft-consensus",
+        "id": "urn:ngm:class:raft",
         "label": "RAFT Consensus"
       },
       {
@@ -361,10 +353,6 @@
       {
         "id": "urn:ngm:class:regulatory-compliance",
         "label": "Regulatory Compliance"
-      },
-      {
-        "id": "urn:ngm:class:model-training",
-        "label": "AI Model Training"
       }
     ],
     "standardizedBy": [
@@ -387,10 +375,6 @@
       {
         "id": "urn:ngm:class:nvm-express-specification",
         "label": "NVM Express Specification"
-      },
-      {
-        "id": "urn:ngm:class:ipld",
-        "label": "W3C IPLD"
       },
       {
         "id": "urn:ngm:class:nist-sp-800-111",
@@ -444,9 +428,9 @@
       "slug": "architectural-layer"
     },
     {
-      "id": "urn:ngm:class:digital-infrastructure",
-      "label": "Digital Infrastructure",
-      "slug": "digital-infrastructure"
+      "id": "urn:ngm:class:infra-computing-and-cloud",
+      "label": "Computing and Cloud",
+      "slug": "infra-computing-and-cloud"
     },
     {
       "id": "urn:ngm:class:infra-data-management",
@@ -457,11 +441,6 @@
       "id": "urn:ngm:class:infra-network-and-comms",
       "label": "Network and Communication",
       "slug": "infra-network-and-comms"
-    },
-    {
-      "id": "urn:ngm:class:infrastructure-domain",
-      "label": "Infrastructure Domain",
-      "slug": "infrastructure-domain"
     },
     {
       "id": "urn:ngm:class:software-layer",
@@ -477,11 +456,6 @@
       "id": "urn:ngm:class:cat-ai-infrastructure",
       "label": "AI Infrastructure (Artificial Intelligence)",
       "slug": "cat-ai-infrastructure"
-    },
-    {
-      "id": "urn:ngm:class:infra-computing-and-cloud",
-      "label": "Computing and Cloud",
-      "slug": "infra-computing-and-cloud"
     },
     {
       "id": "urn:ngm:class:software-architecture",
@@ -502,6 +476,11 @@
       "id": "urn:ngm:class:artificial-intelligence",
       "label": "Artificial Intelligence",
       "slug": "artificial-intelligence"
+    },
+    {
+      "id": "urn:ngm:class:digital-infrastructure",
+      "label": "Digital Infrastructure",
+      "slug": "digital-infrastructure"
     }
   ],
   "inheritedRelations": {
@@ -535,8 +514,8 @@
         "label": "Data Storage"
       },
       {
-        "id": "urn:ngm:class:database-system",
-        "label": "Database System"
+        "id": "urn:ngm:class:database",
+        "label": "Database"
       }
     ],
     "requires": [
@@ -637,8 +616,8 @@
         "label": "High Availability"
       },
       {
-        "id": "urn:ngm:class:open-source-software",
-        "label": "Open Source Software"
+        "id": "urn:ngm:class:cloud-computing",
+        "label": "Cloud Computing"
       }
     ],
     "implements": [
@@ -753,6 +732,10 @@
         "label": "Cypher"
       },
       {
+        "id": "urn:ngm:class:database",
+        "label": "Database"
+      },
+      {
         "id": "urn:ngm:class:graph-ql",
         "label": "GraphQL"
       },
@@ -771,10 +754,6 @@
       {
         "id": "urn:ngm:class:reed-solomon-codes",
         "label": "Reed-Solomon Codes"
-      },
-      {
-        "id": "urn:ngm:class:sparql",
-        "label": "SPARQL"
       }
     ],
     "supports": [
@@ -1096,8 +1075,8 @@
       "label": "POSIX IEEE 1003.1"
     },
     {
-      "slug": "raft-consensus",
-      "label": "RAFT Consensus"
+      "slug": "raft",
+      "label": "Raft"
     },
     {
       "slug": "rag",
@@ -1242,6 +1221,10 @@
       "label": "Collective Memory Archive"
     },
     {
+      "slug": "consistency-protocols",
+      "label": "Consistency Protocols"
+    },
+    {
       "slug": "data-layer",
       "label": "Data Layer"
     },
@@ -1266,10 +1249,6 @@
       "label": "Meeting Recording"
     },
     {
-      "slug": "meeting-recording",
-      "label": "Meeting Recording"
-    },
-    {
       "slug": "reality-capture-system",
       "label": "Reality Capture System"
     }
@@ -1278,5 +1257,187 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/50202.50214"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/258533.258660"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://ceph.com/assets/pdfs/weil-crush-sc06.pdf"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/146941.146943"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1407.3561"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://kubernetes.io/docs/concepts/storage/persistent-volumes/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://aws.amazon.com/s3/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.cloudzero.com/blog/s3-pricing/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://github.com/0-draft/s3-atlas/blob/main/docs/en/06-new-frontiers.md"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://aws.amazon.com/s3/pricing/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://aws.amazon.com/s3/#s3-vectors"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://docs.aws.amazon.com/decision-guides/latest/decision-guides/choosing-aws-storage-service.html"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://developers.cloudflare.com/r2/pricing/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.backblaze.com/pricing.md"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://github.com/minio/minio/issues/21714"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://pinggy.io/blog/minio_archived_self_hosted_s3_alternatives/"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.ceph.com/en/news/blog/2025/v20-2-0-tentacle-released/"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://docs.ceph.com/en/latest/releases/tentacle/"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://github.com/openzfs/zfs/releases/tag/zfs-2.3.0"
+    },
+    {
+      "id": "20",
+      "rel": "standard",
+      "resource": "https://nvmexpress.org/specification/nvme-zoned-namespaces-zns-command-set-specification/"
+    },
+    {
+      "id": "21",
+      "rel": "standard",
+      "resource": "https://www.lto.org/lto-10/"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://www.datacenterdynamics.com/en/news/intel-kills-off-optane-memory-writes-off-559-million-inventory/"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://www.tomshardware.com/pc-components/ssds/intel-schedules-the-end-of-its-200-series-optane-memory-dimms-shipments-to-draw-to-an-end-in-late-2025"
+    },
+    {
+      "id": "24",
+      "rel": "standard",
+      "resource": "https://computeexpresslink.org/wp-content/uploads/2025/11/CXL_4.0-White-Paper_FINAL.pdf"
+    },
+    {
+      "id": "25",
+      "rel": "standard",
+      "resource": "https://iceberg.apache.org/spec/"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://www.dremio.com/blog/looking-back-the-last-year-in-lakehouse-oss-advances-in-apache-arrow-iceberg-polaris-incubating/"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://datalakehousehub.com/blog/iceberg-market-2026/"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://polaris.apache.org/blog/2026/02/19/apache-polaris-graduates-to-top-level-project/"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://docs.aws.amazon.com/decision-guides/latest/decision-guides/choosing-aws-storage-service.html#vectors"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://docs.aws.amazon.com/decision-guides/latest/decision-guides/choosing-aws-storage-service.html#ai-ml"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://www.filecoin.io/blog/filecoins-nv25-teep-network-upgrade-is-here"
+    },
+    {
+      "id": "32",
+      "rel": "reference",
+      "resource": "https://walrus.xyz/blog/public-mainnet-launch/"
+    },
+    {
+      "id": "33",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2505.05370v4"
+    },
+    {
+      "id": "34",
+      "rel": "reference",
+      "resource": "https://kubernetes.io/docs/concepts/storage/volumes/"
+    },
+    {
+      "id": "35",
+      "rel": "reference",
+      "resource": "https://www.cisa.gov/audiences/small-and-medium-businesses/secure-your-business/back-up-business-data"
+    },
+    {
+      "id": "36",
+      "rel": "standard",
+      "resource": "https://csrc.nist.gov/pubs/fips/203/final"
+    }
+  ]
 }

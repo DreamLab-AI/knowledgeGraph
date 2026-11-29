@@ -17,7 +17,6 @@ requires:
   - urn:ngm:class:decentralised-identifier
 enables:
   - urn:ngm:class:verifiable-credentials
-  - urn:ngm:class:verifiable-credentials
   - urn:ngm:class:selective-disclosure
   - urn:ngm:class:zero-knowledge-proof
   - urn:ngm:class:interoperability
@@ -35,8 +34,7 @@ uses:
   - urn:ngm:class:json-data-interchange-format-schema
   - urn:ngm:class:json-data-interchange-format-ld
   - urn:ngm:class:semantic-web
-  - urn:ngm:class:distributed-ledger-technology
-  - urn:ngm:class:semantic-web
+  - urn:ngm:class:distributed-ledger
 standardizedBy:
   - urn:ngm:class:world-wide-web-consortium
   - urn:ngm:class:open-id-foundation

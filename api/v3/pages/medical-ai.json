@@ -66,16 +66,8 @@
         "label": "Personalized Medicine"
       },
       {
-        "id": "urn:ngm:class:medical-imaging",
-        "label": "Medical Imaging Analysis"
-      },
-      {
         "id": "urn:ngm:class:clinical-decision-support",
         "label": "Clinical Decision Support"
-      },
-      {
-        "id": "urn:ngm:class:precision-medicine",
-        "label": "Personalized Medicine"
       }
     ],
     "dependsOn": [],
@@ -486,12 +478,16 @@
       "label": "Clinical Decision Support"
     },
     {
-      "slug": "drug-discovery-ai",
-      "label": "Drug Discovery AI"
+      "slug": "drug-discovery",
+      "label": "drug discovery"
     },
     {
       "slug": "healthcare-analytics",
       "label": "Healthcare Analytics"
+    },
+    {
+      "slug": "healthcare-triage",
+      "label": "Healthcare Triage"
     },
     {
       "slug": "medical-diagnosis-ai",
@@ -514,8 +510,8 @@
       "label": "Precision Medicine"
     },
     {
-      "slug": "retrieval-augmented-generation-rag",
-      "label": "Retrieval Augmented Generation - RAG"
+      "slug": "retrieval-augmented-generation",
+      "label": "retrieval-augmented generation"
     },
     {
       "slug": "training-and-fine-tuning",

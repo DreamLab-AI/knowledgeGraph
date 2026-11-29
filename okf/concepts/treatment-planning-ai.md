@@ -4,7 +4,7 @@ type: Class
 title: Treatment Planning AI
 resource: urn:ngm:class:treatment-planning-ai
 domain: artificial-intelligence
-description: Artificial intelligence systems that optimise therapeutic interventions by integrating patient-specific clinical data, treatment guidelines, outcome predictions, and resource constraints to generate evidence-based, individualised care plans. Core capabilities include automated treatment protocol selection, dosage optimisation, radiotherapy dose distribution planning, surgical simulation, and adver
+description: Treatment Planning AI is the use of machine learning and optimisation to help design a patient's therapy, most maturely the radiotherapy plan that specifies how radiation dose is delivered to a tumour while sparing healthy tissue. Systems predict achievable dose distributions, automate contouring and plan optimisation, adapt plans to daily anatomy, and are regulated as medical devices whose output
 maturity: emerging
 quality: 0
 is-a:
@@ -14,16 +14,15 @@ requires:
   - urn:ngm:class:healthcare-records
   - urn:ngm:class:medical-diagnosis-ai
 dependsOn:
-  - urn:ngm:class:drug-discovery-ai
+  - urn:ngm:class:drug-discovery
 uses:
   - urn:ngm:class:reinforcement-learning
   - urn:ngm:class:deep-learning
 relatedTo:
-  - urn:ngm:class:medical-ai
   - urn:ngm:class:data-governance
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:48:39Z"}
 ---
 
 # Treatment Planning AI
 
-Artificial intelligence systems that optimise therapeutic interventions by integrating patient-specific clinical data, treatment guidelines, outcome predictions, and resource constraints to generate evidence-based, individualised care plans. Core capabilities include automated treatment protocol selection, dosage optimisation, radiotherapy dose distribution planning, surgical simulation, and adverse event risk stratification.
+Treatment Planning AI is the use of machine learning and optimisation to help design a patient's therapy, most maturely the radiotherapy plan that specifies how radiation dose is delivered to a tumour while sparing healthy tissue. Systems predict achievable dose distributions, automate contouring and plan optimisation, adapt plans to daily anatomy, and are regulated as medical devices whose outputs a clinician reviews and approves.

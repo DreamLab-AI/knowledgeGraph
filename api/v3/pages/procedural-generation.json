@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Procedural Generation is the algorithmic creation of digital content \u2014 including terrain, geometry, textures, vegetation, buildings, soundscapes, quests, and narrative elements \u2014 using mathematical functions, noise algorithms, grammars, and rule-based systems rather than entirely manual authoring. It enables scalable world-building by deriving arbitrarily large, varied outputs from compact parametric seeds, making it foundational to games, simulation, virtual environments, and generative design workflows. Modern procedural generation incorporates machine-learning-guided heuristics alongside classical stochastic sampling, bridging traditional algorithmic design with contemporary AI-driven content synthesis. The technique trades artist-authoring effort for computational cost while preserving statistical variety and stylistic coherence.",
+  "definition": "Procedural generation is the algorithmic creation of digital content, such as terrain, textures, plants, buildings, levels, quests and whole worlds, from rules, noise functions, grammars, search or learned models rather than manual authoring. Procedural content generation (PCG) is the games-research name for the same practice applied to game content. A compact specification, usually parameters plus a pseudo-random seed, deterministically expands into large or varied outputs, trading direct artistic control for scale, variety and small storage.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:sc-content-and-assets",
@@ -42,6 +42,26 @@
       {
         "id": "urn:ngm:class:l-system",
         "label": "L-System"
+      },
+      {
+        "id": "urn:ngm:class:ai-model-inference-engine",
+        "label": "AI Model Inference Engine"
+      },
+      {
+        "id": "urn:ngm:class:grammar-system",
+        "label": "Grammar System"
+      },
+      {
+        "id": "urn:ngm:class:noise-function-library",
+        "label": "Noise Function Library"
+      },
+      {
+        "id": "urn:ngm:class:rule-based-generator",
+        "label": "Rule-Based Generator"
+      },
+      {
+        "id": "urn:ngm:class:asset-synthesizer",
+        "label": "Asset Synthesizer"
       }
     ],
     "requires": [
@@ -52,6 +72,18 @@
       {
         "id": "urn:ngm:class:rendering-pipeline",
         "label": "Rendering Pipeline"
+      },
+      {
+        "id": "urn:ngm:class:3d-modelling",
+        "label": "3D Modeling API"
+      },
+      {
+        "id": "urn:ngm:class:algorithmic-framework",
+        "label": "Algorithmic Framework"
+      },
+      {
+        "id": "urn:ngm:class:texture-generation-system",
+        "label": "Texture Generation System"
       }
     ],
     "enables": [
@@ -70,17 +102,46 @@
       {
         "id": "urn:ngm:class:level-design",
         "label": "Level Design"
+      },
+      {
+        "id": "urn:ngm:class:asset-creation",
+        "label": "Automated Asset Creation"
+      },
+      {
+        "id": "urn:ngm:class:unique-content-variation",
+        "label": "Unique Content Variation"
+      },
+      {
+        "id": "urn:ngm:class:infinite-world-generation",
+        "label": "Infinite World Generation"
+      },
+      {
+        "id": "urn:ngm:class:dynamic-environments",
+        "label": "Dynamic Environments"
       }
     ],
-    "dependsOn": [],
+    "dependsOn": [
+      {
+        "id": "urn:ngm:class:perlin-noise",
+        "label": "Perlin Noise"
+      },
+      {
+        "id": "urn:ngm:class:l-systems",
+        "label": "L-Systems"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-model",
+        "label": "Machine Learning Model"
+      },
+      {
+        "id": "urn:ngm:class:fractal-algorithms",
+        "label": "Fractal Algorithms"
+      }
+    ],
     "implements": [
       {
         "id": "urn:ngm:class:stochastic-modelling",
         "label": "Stochastic Modelling"
-      },
-      {
-        "id": "urn:ngm:class:parametric-design-methodology",
-        "label": "Parametric Design"
       },
       {
         "id": "urn:ngm:class:parametric-design-methodology",
@@ -109,14 +170,6 @@
       {
         "id": "urn:ngm:class:latent-diffusion",
         "label": "Latent Diffusion Model"
-      },
-      {
-        "id": "urn:ngm:class:style-transfer",
-        "label": "Neural Style Transfer"
-      },
-      {
-        "id": "urn:ngm:class:latent-diffusion",
-        "label": "Latent Diffusion Model"
       }
     ],
     "uses": [
@@ -135,10 +188,6 @@
       {
         "id": "urn:ngm:class:random-seed",
         "label": "Random Seed"
-      },
-      {
-        "id": "urn:ngm:class:spatial-index",
-        "label": "Spatial Indexing"
       }
     ],
     "supports": [
@@ -156,7 +205,12 @@
       }
     ],
     "standardizedBy": [],
-    "partOf": [],
+    "partOf": [
+      {
+        "id": "urn:ngm:class:content-creation-pipeline",
+        "label": "Content Creation Pipeline"
+      }
+    ],
     "relatedTo": [
       {
         "id": "urn:ngm:class:computational-creativity",
@@ -293,8 +347,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",
@@ -434,7 +488,92 @@
       }
     ]
   },
-  "wikilinks": [],
+  "wikilinks": [
+    {
+      "slug": "3-d-modeling-api",
+      "label": "3D Modeling API"
+    },
+    {
+      "slug": "ai-model-inference-engine",
+      "label": "AI Model Inference Engine"
+    },
+    {
+      "slug": "asset-synthesizer",
+      "label": "Asset Synthesizer"
+    },
+    {
+      "slug": "automated-asset-creation",
+      "label": "Automated Asset Creation"
+    },
+    {
+      "slug": "content-creation-pipeline",
+      "label": "Content Creation Pipeline"
+    },
+    {
+      "slug": "dynamic-environments",
+      "label": "Dynamic Environments"
+    },
+    {
+      "slug": "etsi-gr-arf-010",
+      "label": "ETSI GR ARF 010"
+    },
+    {
+      "slug": "fractal-algorithms",
+      "label": "Fractal Algorithms"
+    },
+    {
+      "slug": "infinite-world-generation",
+      "label": "Infinite World Generation"
+    },
+    {
+      "slug": "l-systems",
+      "label": "L-Systems"
+    },
+    {
+      "slug": "perlin-noise",
+      "label": "Perlin Noise"
+    },
+    {
+      "slug": "rule-based-generator",
+      "label": "Rule-Based Generator"
+    },
+    {
+      "slug": "texture-generation-system",
+      "label": "Texture Generation System"
+    },
+    {
+      "slug": "algorithmic-framework",
+      "label": "Algorithmic Framework"
+    },
+    {
+      "slug": "compute-layer",
+      "label": "ComputeLayer"
+    },
+    {
+      "slug": "ai-application",
+      "label": "CreativeMediaDomain"
+    },
+    {
+      "slug": "data-layer",
+      "label": "DataLayer"
+    },
+    {
+      "slug": "grammar-system",
+      "label": "Grammar System"
+    },
+    {
+      "slug": "machine-learning-models",
+      "label": "Machine Learning Models"
+    },
+    {
+      "slug": "noise-function-library",
+      "label": "Noise Function Library"
+    },
+    {
+      "slug": "unique-content-variation",
+      "label": "Unique Content Variation"
+    }
+  ],
   "backlinks": [
     {
       "slug": "3-d-content-generation",
@@ -445,8 +584,16 @@
       "label": "Adaptive Virtual World"
     },
     {
+      "slug": "artificial-life",
+      "label": "Artificial Life"
+    },
+    {
       "slug": "creative-tools",
       "label": "creative tools"
+    },
+    {
+      "slug": "ieee-cig",
+      "label": "IEEE CIG"
     },
     {
       "slug": "metaverse-content-pipeline",
@@ -477,5 +624,137 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.pcgbook.com/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Rogue_(video_game)"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://sea.ign.com/elite/205578/feature/how-elite-influenced-starfield-and-40-years-of-space-games"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.theregister.com/software/2021/11/17/annotated-online-source-code-shows-how-elite-worked/848192"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/325165.325247"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Perlin_noise"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/74334.74337"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/237170.237267"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/0022-5193(68)90079-9"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://algorithmicbotany.org/papers/abop/abop-fm.pdf"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://minecraft.wiki/w/World_generation"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://learn.microsoft.com/en-us/minecraft/creator/documents/world-generation?view=minecraft-bedrock-stable"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Development_of_No_Man's_Sky"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/383259.383292"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/1141911.1141931"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://github.com/mxgmn/WaveFunctionCollapse"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/3102071.3110566"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/TCIAIG.2011.2148116"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/TG.2018.2846639"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2001.09212"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/a9bbeb2858dfbdbd4c19814e5d80ec60-Abstract-Conference.html"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/2422956.2422957"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://dev.epicgames.com/documentation/en-us/unreal-engine/procedural-content-generation-overview"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://www.sidefx.com/docs/houdini/tops/intro.html"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1703.06907"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://openaccess.thecvf.com/content/CVPR2023/papers/Raistrick_Infinite_Photorealistic_Worlds_Using_Procedural_Generation_CVPR_2023_paper.pdf"
+    }
+  ]
 }

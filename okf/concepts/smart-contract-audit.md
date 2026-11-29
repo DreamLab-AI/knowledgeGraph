@@ -28,7 +28,7 @@ uses:
   - urn:ngm:class:static-analysis
   - urn:ngm:class:formal-verification
 supports:
-  - urn:ngm:class:evm
+  - urn:ngm:class:ethereum-smart-contract-platform-virtual-machine
 partOf:
   - urn:ngm:class:blockchain-security
 relatedTo:

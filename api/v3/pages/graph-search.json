@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Graph search encompasses algorithms that systematically traverse graph-structured state spaces \u2014 sets of nodes (states) connected by edges (transitions) \u2014 to discover paths, optimal solutions, or reachable configurations satisfying given criteria. Classical uninformed methods (Breadth-First Search, Depth-First Search, Dijkstra) provide completeness and optimality guarantees on finite discrete graphs; informed heuristic methods (A*, IDA*, weighted A*) accelerate search using problem-specific cost estimates; sampling-based planners (RRT, PRM, RRT*) extend graph search to high-dimensional continuous configuration spaces by building implicit graphs from random samples. Graph search is the algorithmic backbone of robot motion planning, AI planning, knowledge graph querying, route navigation, and game-tree evaluation.",
+  "definition": "Graph search is the family of algorithms that systematically explore a graph of states and transitions to find a path, an optimal solution or the set of reachable configurations that satisfy a goal condition. It covers uninformed traversal, heuristic-guided search, incremental replanning, sampling-based planning in continuous spaces and adversarial tree search. It underlies route finding, robot motion planning, automated planning, graph query evaluation and, more recently, graph-based retrieval for language models.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:graph-algorithms",
@@ -42,10 +42,6 @@
       {
         "id": "urn:ngm:class:dijkstra-algorithm",
         "label": "Dijkstra Algorithm"
-      },
-      {
-        "id": "urn:ngm:class:search-algorithm",
-        "label": "A* Search"
       }
     ],
     "requires": [
@@ -56,10 +52,6 @@
       {
         "id": "urn:ngm:class:heuristic-function",
         "label": "Heuristic Function"
-      },
-      {
-        "id": "urn:ngm:class:data-structure",
-        "label": "Graph Data Structure"
       }
     ],
     "enables": [
@@ -88,10 +80,6 @@
       {
         "id": "urn:ngm:class:data-structure",
         "label": "Data Structures"
-      },
-      {
-        "id": "urn:ngm:class:data-structure",
-        "label": "Data Structures"
       }
     ],
     "implements": [],
@@ -109,10 +97,6 @@
       {
         "id": "urn:ngm:class:graph-neural-network",
         "label": "Graph Neural Network"
-      },
-      {
-        "id": "urn:ngm:class:spatial-index",
-        "label": "Spatial Indexing"
       },
       {
         "id": "urn:ngm:class:spatial-index",
@@ -307,10 +291,6 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
       },
@@ -351,5 +331,107 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1007/BF01386390"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/TSSC.1968.300136"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/0004-3702(85)90084-0"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/70.508439"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "http://lavalle.pl/planning/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1105.1186"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://ompl.kavrakilab.org/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1712.01815"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc2328"
+    },
+    {
+      "id": "10",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/sparql11-query/"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://www.gqlstandards.org/"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/79473.html"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://graph500.org/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.microsoft.com/en-us/research/blog/lazygraphrag-setting-a-new-standard-for-quality-and-cost/"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.microsoft.com/en-us/research/story/the-evolution-of-graphrag-advancing-systems-and-evaluation-together/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://stackscape.org/en/p/microsoft-graphrag/"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.iclr.cc/virtual/2026/poster/10007992"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2502.11371"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2405.14831"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2501.11216"
+    }
+  ]
 }

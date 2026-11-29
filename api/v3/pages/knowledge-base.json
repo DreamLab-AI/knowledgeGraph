@@ -144,10 +144,6 @@
       {
         "id": "urn:ngm:class:natural-language-processing",
         "label": "Natural Language Processing"
-      },
-      {
-        "id": "urn:ngm:class:semantic-web",
-        "label": "Semantic Web"
       }
     ]
   },
@@ -354,8 +350,8 @@
   "wikilinks": [],
   "backlinks": [
     {
-      "slug": "ai-agent-system",
-      "label": "AI Agent System"
+      "slug": "ai-agent",
+      "label": "AI Agent"
     },
     {
       "slug": "agentic-rag",
@@ -374,8 +370,8 @@
       "label": "Call Centres"
     },
     {
-      "slug": "chatbots",
-      "label": "Chatbots"
+      "slug": "chatbot",
+      "label": "Chatbot"
     },
     {
       "slug": "classification-rules",
@@ -384,6 +380,10 @@
     {
       "slug": "commonsense-reasoning",
       "label": "Commonsense Reasoning"
+    },
+    {
+      "slug": "cross-encoder",
+      "label": "Cross-Encoder"
     },
     {
       "slug": "customer-service-automation",
@@ -406,12 +406,24 @@
       "label": "Meeting AI Assistant"
     },
     {
+      "slug": "parametric-knowledge",
+      "label": "Parametric Knowledge"
+    },
+    {
       "slug": "personal-agent-runtimes",
       "label": "Personal Agent Runtimes"
     },
     {
       "slug": "semantic-search",
       "label": "Semantic Search"
+    },
+    {
+      "slug": "source-attribution",
+      "label": "Source Attribution"
+    },
+    {
+      "slug": "word-sense-disambiguation",
+      "label": "Word Sense Disambiguation"
     }
   ],
   "reviewBinding": {

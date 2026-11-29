@@ -11,10 +11,8 @@ is-a:
   - urn:ngm:class:quality-assurance
 hasPart:
   - urn:ngm:class:validation-process
-  - urn:ngm:class:validation-process
 requires:
   - urn:ngm:class:scientific-method
-  - urn:ngm:class:validation-process
   - urn:ngm:class:validation-process
 enables:
   - urn:ngm:class:reproducibility

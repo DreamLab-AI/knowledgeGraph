@@ -12,11 +12,10 @@ is-a:
 hasPart:
   - urn:ngm:class:audio-engine
   - urn:ngm:class:parameter-modulation-system
-  - urn:ngm:class:audio-engine
   - urn:ngm:class:context-analysis-module
   - urn:ngm:class:real-time-mixer
 requires:
-  - urn:ngm:class:context-awareness-system
+  - urn:ngm:class:context-awareness
   - urn:ngm:class:digital-signal-processing
   - urn:ngm:class:audio-api
 enables:

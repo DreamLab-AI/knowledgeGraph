@@ -4,7 +4,7 @@ type: Class
 title: Classification Threshold
 resource: urn:ngm:class:classification-threshold
 domain: artificial-intelligence
-description: A Classification Threshold is a decision boundary applied to the probabilistic output of a classifier to assign discrete class labels. By default set at 0.5 for binary classification, the threshold can be adjusted to trade off precision against recall, or sensitivity against specificity, depending on application requirements. Threshold selection is a critical model calibration step that directly a
+description: A classification threshold is the cut-off applied to a classifier's continuous output, such as an estimated probability or a decision score, to turn it into a discrete class label. In binary problems an input is assigned the positive class when its score reaches the threshold. The default of 0.5 is rarely appropriate, because choosing the threshold sets the balance between false positives and fals
 maturity: established
 quality: 0.62
 is-a:
@@ -80,7 +80,7 @@ uses:
   - urn:ngm:class:false-positive-rate
   - urn:ngm:class:average-precision
 supports:
-  - urn:ngm:class:ai-fairness
+  - urn:ngm:class:fairness
   - urn:ngm:class:ai-governance
   - urn:ngm:class:explainable-ai
   - urn:ngm:class:ai-model-card
@@ -108,9 +108,9 @@ relatedTo:
   - urn:ngm:class:adversarial-robustness
   - urn:ngm:class:platt-scaling
   - urn:ngm:class:temperature-scaling
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Classification Threshold
 
-A Classification Threshold is a decision boundary applied to the probabilistic output of a classifier to assign discrete class labels. By default set at 0.5 for binary classification, the threshold can be adjusted to trade off precision against recall, or sensitivity against specificity, depending on application requirements. Threshold selection is a critical model calibration step that directly affects downstream decision quality and fairness properties.
+A classification threshold is the cut-off applied to a classifier's continuous output, such as an estimated probability or a decision score, to turn it into a discrete class label. In binary problems an input is assigned the positive class when its score reaches the threshold. The default of 0.5 is rarely appropriate, because choosing the threshold sets the balance between false positives and false negatives and so determines how a deployed model behaves.

@@ -86,37 +86,37 @@
   },
   "sources": [
     {
-      "id": "reference",
+      "id": "1",
       "rel": "reference",
       "resource": "https://www.esa.int/Enabling_Support/Operations/Keeping_track_of_spacecraft_with_Delta-DOR"
     },
     {
-      "id": "reference",
+      "id": "2",
       "rel": "reference",
       "resource": "https://www.esa.int/Enabling_Support/Operations/Highlights/Brightest_beacons"
     },
     {
-      "id": "reference",
+      "id": "3",
       "rel": "reference",
       "resource": "https://www.esa.int/Science_Exploration/Space_Science/Mars_Express/What_stops_Mars_Express_getting_lost_in_space"
     },
     {
-      "id": "reference",
+      "id": "4",
       "rel": "reference",
       "resource": "https://ccsds.org/Pubs/506x0m2e1.pdf"
     },
     {
-      "id": "reference",
+      "id": "5",
       "rel": "reference",
       "resource": "https://ccsds.org/wp-content/uploads/gravity_forms/9-6f599803174a64f5da08b9814720b5c4/2025/02/506x2r1.pdf"
     },
     {
-      "id": "reference",
+      "id": "6",
       "rel": "reference",
       "resource": "https://www.esa.int/Enabling_Support/Operations/ESA_Ground_Stations/New_Norcia_-_DSA_1"
     },
     {
-      "id": "reference",
+      "id": "7",
       "rel": "reference",
       "resource": "https://descanso.jpl.nasa.gov/monograph/series1/Descanso1_C03.pdf"
     }

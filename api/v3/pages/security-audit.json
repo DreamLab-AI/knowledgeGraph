@@ -46,16 +46,16 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:threat-model",
-        "label": "Threat Model"
+        "id": "urn:ngm:class:threat-modelling",
+        "label": "Threat Modelling"
       },
       {
         "id": "urn:ngm:class:access-control",
         "label": "Access Control"
       },
       {
-        "id": "urn:ngm:class:audit-log",
-        "label": "Audit Log"
+        "id": "urn:ngm:class:audit-logging",
+        "label": "Audit Logging"
       }
     ],
     "enables": [
@@ -225,10 +225,6 @@
         "label": "Authorisation"
       },
       {
-        "id": "urn:ngm:class:threat-modelling",
-        "label": "Threat Modeling"
-      },
-      {
         "id": "urn:ngm:class:computational-infrastructure",
         "label": "Computational Infrastructure"
       },
@@ -239,6 +235,10 @@
       {
         "id": "urn:ngm:class:training-data",
         "label": "Training Data"
+      },
+      {
+        "id": "urn:ngm:class:data-centre",
+        "label": "Data Center"
       }
     ],
     "enables": [
@@ -311,8 +311,8 @@
         "label": "AI Governance and Ethics"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:gnss-spoofing",
@@ -357,8 +357,8 @@
         "label": "Firewall"
       },
       {
-        "id": "urn:ngm:class:intrusion-detection-system",
-        "label": "Intrusion Detection System"
+        "id": "urn:ngm:class:intrusion-detection",
+        "label": "Intrusion Detection"
       },
       {
         "id": "urn:ngm:class:differential-privacy",
@@ -369,8 +369,8 @@
         "label": "Federated Learning"
       },
       {
-        "id": "urn:ngm:class:secure-multi-party-computation",
-        "label": "Secure Multi-Party Computation"
+        "id": "urn:ngm:class:multi-party-computation",
+        "label": "Multi-Party Computation"
       }
     ],
     "supports": [
@@ -401,16 +401,12 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:iso-iec-27001",
-        "label": "ISO/IEC 27001"
-      },
-      {
         "id": "urn:ngm:class:iso-iec",
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [

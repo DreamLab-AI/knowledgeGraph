@@ -1,0 +1,678 @@
+{
+  "id": "urn:visionflow:page:3c79bb6dacb1d3cadca8efa5d2e944ff7afd9267820dab0899ee6ad1a2a5da85",
+  "title": "World Bank",
+  "slug": "world-bank",
+  "public": true,
+  "classIri": "urn:ngm:class:world-bank",
+  "domain": "finance",
+  "provenance": {
+    "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
+    "label": "jjohare",
+    "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
+    "via": "agent:fill-mesh/1.0"
+  },
+  "certification": {
+    "state": "pending",
+    "keys": []
+  },
+  "definition": "The World Bank is a multilateral development lender owned by its member governments, made up of the International Bank for Reconstruction and Development (IBRD) and the International Development Association (IDA). It lends to, and gives grants, guarantees and policy advice to, developing-country governments to reduce poverty and fund development. Its two sister bodies, the International Finance Corporation and the Multilateral Investment Guarantee Agency, extend the same mission to private-sector finance and investment risk under the wider World Bank Group.",
+  "subClassOf": [
+    {
+      "id": "urn:ngm:class:economic-governance",
+      "label": "Economic Governance"
+    },
+    {
+      "id": "urn:ngm:class:finance",
+      "label": "Finance"
+    }
+  ],
+  "entityType": "Class",
+  "qualityScore": 0.0,
+  "maturity": "emerging",
+  "relationships": {
+    "hasPart": [],
+    "requires": [],
+    "enables": [],
+    "dependsOn": [],
+    "implements": [],
+    "contrastsWith": [],
+    "bridgesTo": [],
+    "uses": [],
+    "supports": [],
+    "standardizedBy": [],
+    "partOf": [],
+    "relatedTo": []
+  },
+  "inferredSuperClasses": [
+    {
+      "id": "urn:ngm:class:ai-governance-and-ethics",
+      "label": "AI Governance and Ethics",
+      "slug": "ai-governance-and-ethics"
+    },
+    {
+      "id": "urn:ngm:class:economics",
+      "label": "Economics",
+      "slug": "economics"
+    },
+    {
+      "id": "urn:ngm:class:ai-research-area",
+      "label": "AI Research Area",
+      "slug": "ai-research-area"
+    },
+    {
+      "id": "urn:ngm:class:artificial-intelligence",
+      "label": "Artificial Intelligence",
+      "slug": "artificial-intelligence"
+    },
+    {
+      "id": "urn:ngm:class:complexity-science",
+      "label": "Complexity Science",
+      "slug": "complexity-science"
+    },
+    {
+      "id": "urn:ngm:class:information-theory",
+      "label": "Information Theory",
+      "slug": "information-theory"
+    },
+    {
+      "id": "urn:ngm:class:social-science",
+      "label": "Social Science",
+      "slug": "social-science"
+    },
+    {
+      "id": "urn:ngm:class:applied-mathematics",
+      "label": "Applied Mathematics",
+      "slug": "applied-mathematics"
+    },
+    {
+      "id": "urn:ngm:class:mathematical-science",
+      "label": "Mathematical Science",
+      "slug": "mathematical-science"
+    },
+    {
+      "id": "urn:ngm:class:machine-learning",
+      "label": "Machine Learning",
+      "slug": "machine-learning"
+    },
+    {
+      "id": "urn:ngm:class:ai-technique",
+      "label": "AI Technique",
+      "slug": "ai-technique"
+    },
+    {
+      "id": "urn:ngm:class:artificial-intelligence-core",
+      "label": "Artificial Intelligence Core",
+      "slug": "artificial-intelligence-core"
+    }
+  ],
+  "inheritedRelations": {
+    "hasPart": [
+      {
+        "id": "urn:ngm:class:artificial-intelligence",
+        "label": "Artificial Intelligence"
+      },
+      {
+        "id": "urn:ngm:class:asset-management",
+        "label": "Asset Management"
+      },
+      {
+        "id": "urn:ngm:class:capital-markets",
+        "label": "Capital Markets"
+      },
+      {
+        "id": "urn:ngm:class:investment-management",
+        "label": "Investment Management"
+      },
+      {
+        "id": "urn:ngm:class:ai-alignment",
+        "label": "AI Alignment"
+      },
+      {
+        "id": "urn:ngm:class:ai-ethics",
+        "label": "AI Ethics"
+      },
+      {
+        "id": "urn:ngm:class:ai-governance",
+        "label": "AI Governance"
+      },
+      {
+        "id": "urn:ngm:class:ai-regulation",
+        "label": "AI Regulation"
+      }
+    ],
+    "requires": [
+      {
+        "id": "urn:ngm:class:banking-system",
+        "label": "Banking System"
+      },
+      {
+        "id": "urn:ngm:class:financial-system",
+        "label": "Financial System"
+      },
+      {
+        "id": "urn:ngm:class:contract-theory",
+        "label": "Contract Theory"
+      },
+      {
+        "id": "urn:ngm:class:game-theory",
+        "label": "Game Theory"
+      },
+      {
+        "id": "urn:ngm:class:incentive-structures",
+        "label": "Incentive Structures"
+      },
+      {
+        "id": "urn:ngm:class:information-asymmetry",
+        "label": "Information Asymmetry"
+      },
+      {
+        "id": "urn:ngm:class:market-institutions",
+        "label": "Market Institutions"
+      },
+      {
+        "id": "urn:ngm:class:property-rights",
+        "label": "Property Rights"
+      }
+    ],
+    "enables": [
+      {
+        "id": "urn:ngm:class:financial-technology",
+        "label": "FinTech"
+      },
+      {
+        "id": "urn:ngm:class:payment-processing",
+        "label": "Payment Processing"
+      },
+      {
+        "id": "urn:ngm:class:ai-governance",
+        "label": "AI Governance"
+      },
+      {
+        "id": "urn:ngm:class:antitrust-policy",
+        "label": "Antitrust Policy"
+      },
+      {
+        "id": "urn:ngm:class:carbon-market-design",
+        "label": "Carbon Market Design"
+      },
+      {
+        "id": "urn:ngm:class:dao-governance",
+        "label": "DAO Governance"
+      },
+      {
+        "id": "urn:ngm:class:labour-market-policy",
+        "label": "Labour Market Policy"
+      },
+      {
+        "id": "urn:ngm:class:platform-regulation",
+        "label": "Platform Regulation"
+      }
+    ],
+    "dependsOn": [
+      {
+        "id": "urn:ngm:class:monetary-policy",
+        "label": "Monetary Policy"
+      },
+      {
+        "id": "urn:ngm:class:behavioural-science",
+        "label": "Behavioural Science"
+      },
+      {
+        "id": "urn:ngm:class:causal-inference",
+        "label": "Causal Inference"
+      },
+      {
+        "id": "urn:ngm:class:computational-complexity-theory",
+        "label": "Computational Complexity"
+      },
+      {
+        "id": "urn:ngm:class:econometrics",
+        "label": "Econometrics"
+      },
+      {
+        "id": "urn:ngm:class:game-theory",
+        "label": "Game Theory"
+      },
+      {
+        "id": "urn:ngm:class:information-theory",
+        "label": "Information Theory"
+      },
+      {
+        "id": "urn:ngm:class:statistics",
+        "label": "Statistics"
+      }
+    ],
+    "implements": [
+      {
+        "id": "urn:ngm:class:auction-theory",
+        "label": "Auction Theory"
+      },
+      {
+        "id": "urn:ngm:class:contract-theory",
+        "label": "Contract Theory"
+      },
+      {
+        "id": "urn:ngm:class:game-theory",
+        "label": "Game Theory"
+      },
+      {
+        "id": "urn:ngm:class:matching-theory",
+        "label": "Matching Theory"
+      },
+      {
+        "id": "urn:ngm:class:mechanism-design",
+        "label": "Mechanism Design"
+      },
+      {
+        "id": "urn:ngm:class:optimal-taxation",
+        "label": "Optimal Taxation"
+      },
+      {
+        "id": "urn:ngm:class:quadratic-funding",
+        "label": "Quadratic Funding"
+      },
+      {
+        "id": "urn:ngm:class:social-choice-theory",
+        "label": "Social Choice Theory"
+      }
+    ],
+    "contrastsWith": [
+      {
+        "id": "urn:ngm:class:legal-reasoning",
+        "label": "Legal Reasoning"
+      },
+      {
+        "id": "urn:ngm:class:pure-computer-science",
+        "label": "Pure Computer Science"
+      },
+      {
+        "id": "urn:ngm:class:pure-engineering",
+        "label": "Pure Engineering"
+      },
+      {
+        "id": "urn:ngm:class:technical-standard",
+        "label": "Technical Standard"
+      },
+      {
+        "id": "urn:ngm:class:mathematical-hard-problems",
+        "label": "Mathematical Hard Problems"
+      },
+      {
+        "id": "urn:ngm:class:mathematical-logic",
+        "label": "Mathematical Logic"
+      },
+      {
+        "id": "urn:ngm:class:expert-systems",
+        "label": "Expert System"
+      },
+      {
+        "id": "urn:ngm:class:rule-based-systems",
+        "label": "Rule-Based System"
+      }
+    ],
+    "bridgesTo": [
+      {
+        "id": "urn:ngm:class:decentralised-autonomous-organisation",
+        "label": "Decentralised Autonomous Organisation"
+      },
+      {
+        "id": "urn:ngm:class:decentralised-finance",
+        "label": "Decentralised Finance"
+      },
+      {
+        "id": "urn:ngm:class:token-economy",
+        "label": "Token Economy"
+      },
+      {
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
+      },
+      {
+        "id": "urn:ngm:class:digital-twin",
+        "label": "Digital Twin"
+      },
+      {
+        "id": "urn:ngm:class:robotics",
+        "label": "Robotics"
+      },
+      {
+        "id": "urn:ngm:class:telecollaboration",
+        "label": "Telecollaboration"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning",
+        "label": "Machine Learning"
+      }
+    ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:financial-services",
+        "label": "Financial Services"
+      },
+      {
+        "id": "urn:ngm:class:risk",
+        "label": "Risk"
+      },
+      {
+        "id": "urn:ngm:class:agent-based-modelling",
+        "label": "Agent-Based Modelling"
+      },
+      {
+        "id": "urn:ngm:class:causal-inference",
+        "label": "Causal Inference"
+      },
+      {
+        "id": "urn:ngm:class:complexity-modelling",
+        "label": "Complexity Modelling"
+      },
+      {
+        "id": "urn:ngm:class:econometrics",
+        "label": "Econometrics"
+      },
+      {
+        "id": "urn:ngm:class:empirical-io",
+        "label": "Empirical IO"
+      },
+      {
+        "id": "urn:ngm:class:general-equilibrium-models",
+        "label": "General Equilibrium Models"
+      }
+    ],
+    "supports": [
+      {
+        "id": "urn:ngm:class:banking",
+        "label": "Banking"
+      },
+      {
+        "id": "urn:ngm:class:financial-inclusion",
+        "label": "Financial Inclusion"
+      },
+      {
+        "id": "urn:ngm:class:agent-frameworks",
+        "label": "Agent Frameworks"
+      },
+      {
+        "id": "urn:ngm:class:ai-adoption",
+        "label": "AI Adoption"
+      },
+      {
+        "id": "urn:ngm:class:algorithmic-bias-and-variance",
+        "label": "Algorithmic Bias and Variance"
+      },
+      {
+        "id": "urn:ngm:class:bitcoin-proof-of-work-protocol-value-proposition",
+        "label": "Bitcoin Value Proposition"
+      },
+      {
+        "id": "urn:ngm:class:blockchain-network",
+        "label": "Blockchain Network"
+      },
+      {
+        "id": "urn:ngm:class:cashu",
+        "label": "Cashu"
+      }
+    ],
+    "standardizedBy": [
+      {
+        "id": "urn:ngm:class:bank-for-international-settlements",
+        "label": "Bank for International Settlements"
+      },
+      {
+        "id": "urn:ngm:class:bank-of-england",
+        "label": "Bank of England"
+      },
+      {
+        "id": "urn:ngm:class:fca",
+        "label": "FCA"
+      },
+      {
+        "id": "urn:ngm:class:hm-treasury",
+        "label": "UK HM Treasury"
+      },
+      {
+        "id": "urn:ngm:class:international-monetary-fund",
+        "label": "International Monetary Fund"
+      },
+      {
+        "id": "urn:ngm:class:oecd",
+        "label": "OECD"
+      },
+      {
+        "id": "urn:ngm:class:uk-competition-and-markets-authority",
+        "label": "UK Competition and Markets Authority"
+      },
+      {
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
+      }
+    ],
+    "partOf": [
+      {
+        "id": "urn:ngm:class:economics",
+        "label": "Economics"
+      },
+      {
+        "id": "urn:ngm:class:artificial-intelligence",
+        "label": "Artificial Intelligence"
+      }
+    ],
+    "relatedTo": [
+      {
+        "id": "urn:ngm:class:digital-economy",
+        "label": "Digital Economy"
+      },
+      {
+        "id": "urn:ngm:class:governance",
+        "label": "Governance"
+      },
+      {
+        "id": "urn:ngm:class:tokenomics",
+        "label": "Tokenomics"
+      },
+      {
+        "id": "urn:ngm:class:open-banking",
+        "label": "Open Banking"
+      },
+      {
+        "id": "urn:ngm:class:regulatory-compliance",
+        "label": "Regulatory Compliance"
+      },
+      {
+        "id": "urn:ngm:class:accountability",
+        "label": "Accountability"
+      },
+      {
+        "id": "urn:ngm:class:ai-governance-framework",
+        "label": "AI Governance Framework"
+      },
+      {
+        "id": "urn:ngm:class:transparency",
+        "label": "Transparency"
+      }
+    ]
+  },
+  "wikilinks": [
+    {
+      "slug": "central-bank",
+      "label": "Central Bank"
+    },
+    {
+      "slug": "international-monetary-fund",
+      "label": "International Monetary Fund"
+    },
+    {
+      "slug": "capital-markets",
+      "label": "capital markets"
+    },
+    {
+      "slug": "poverty-reduction",
+      "label": "Poverty Reduction"
+    },
+    {
+      "slug": "human-capital",
+      "label": "Human Capital"
+    },
+    {
+      "slug": "climate-change",
+      "label": "Climate Change"
+    },
+    {
+      "slug": "sustainable-development-goals",
+      "label": "Sustainable Development Goals"
+    },
+    {
+      "slug": "financial-stability-board",
+      "label": "Financial Stability Board"
+    },
+    {
+      "slug": "open-data",
+      "label": "Open Data"
+    },
+    {
+      "slug": "economics",
+      "label": "Economics"
+    },
+    {
+      "slug": "g20",
+      "label": "G20"
+    },
+    {
+      "slug": "small-modular-reactors",
+      "label": "Small Modular Reactors"
+    },
+    {
+      "slug": "nuclear-energy",
+      "label": "Nuclear Energy"
+    },
+    {
+      "slug": "renewable-energy",
+      "label": "Renewable Energy"
+    },
+    {
+      "slug": "climate-finance",
+      "label": "Climate Finance"
+    },
+    {
+      "slug": "bank-for-international-settlements",
+      "label": "Bank for International Settlements"
+    },
+    {
+      "slug": "iosco",
+      "label": "IOSCO"
+    },
+    {
+      "slug": "financial-inclusion",
+      "label": "Financial Inclusion"
+    },
+    {
+      "slug": "digital-identity",
+      "label": "Digital Identity"
+    },
+    {
+      "slug": "digital-public-goods",
+      "label": "Digital Public Goods"
+    }
+  ],
+  "backlinks": [
+    {
+      "slug": "economics",
+      "label": "Economics"
+    },
+    {
+      "slug": "global-inequality",
+      "label": "Global Inequality"
+    }
+  ],
+  "reviewBinding": {
+    "current": 0,
+    "stale": 0,
+    "unbound": 0
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.britannica.com/topic/World-Bank"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.worldbank.org/ext/en/who-we-are/leadership/ajay-banga"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://documents1.worldbank.org/curated/en/640801478261593940/pdf/109392-BRI-WBG-PUBLIC-date-04-01-1993-How-the-World-Bank-is-Governed.pdf"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/World_Bank_Group"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.britannica.com/topic/World-Bank#organization"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://thedocs.worldbank.org/en/doc/f09629025297c215d7e5b97851f50a7d-0340022025/original/IDA-Information-Statement-FY25.pdf"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.worldbank.org/en/archive/history/exhibits/Bretton-Woods-and-the-Birth-of-the-World-Bank"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://thedocs.worldbank.org/en/doc/634901541019944926-0340022018/original/70yearsprologue.pdf"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/International_Bank_for_Reconstruction_and_Development"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.worldbank.org/en/about/annual-report/leadership-perspectives"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://openknowledge.worldbank.org/server/api/core/bitstreams/05a5e2d6-3aae-48cd-af02-e4c6d974ead4/content"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://thedocs.worldbank.org/en/doc/cfa71d9e42ecf4e119d564f0ba9f99b2-0040012025/original/IDA-Financial-Statements-September-2025.pdf"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.worldbank.org/en/news/press-release/2024/12/05/donors-and-world-bank-group-boost-ida-development"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.worldbank.org/en/news/speech/2026/10/16/remarks-by-world-bank-group-president-ajay-banga-at-the-2026-annual-meetings-plena"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.devcommittee.org/content/dam/sites/devcommittee/doc/statements/2026/DCS2026-0061-United%20Kingdom.pdf"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://wnn.world-nuclear.org/articles/world-bank-agrees-to-end-ban-on-funding-nuclear-energy"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://thedocs.worldbank.org/en/doc/508649db72bf587ba66e88f3caad2dbc-0330212026/original/AfG1-2026-Interim-Report-April-10-2026-Final.pdf"
+    }
+  ]
+}

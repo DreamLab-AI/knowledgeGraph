@@ -72,10 +72,6 @@
       {
         "id": "urn:ngm:class:event-sequencing",
         "label": "Event Sequencing"
-      },
-      {
-        "id": "urn:ngm:class:graph-database",
-        "label": "Plot Graph Database"
       }
     ],
     "enables": [
@@ -84,7 +80,7 @@
         "label": "Interactive Fiction"
       },
       {
-        "id": "urn:ngm:class:procedural-content-generation",
+        "id": "urn:ngm:class:procedural-generation",
         "label": "Procedural Story Generation"
       },
       {
@@ -94,18 +90,6 @@
       {
         "id": "urn:ngm:class:game-narratives",
         "label": "Game Narratives"
-      },
-      {
-        "id": "urn:ngm:class:interactive-storytelling",
-        "label": "Interactive Fiction"
-      },
-      {
-        "id": "urn:ngm:class:storytelling",
-        "label": "Transmedia Storytelling"
-      },
-      {
-        "id": "urn:ngm:class:procedural-content-generation",
-        "label": "Procedural Story Generation"
       }
     ],
     "dependsOn": [
@@ -129,10 +113,6 @@
     "supports": [],
     "standardizedBy": [],
     "partOf": [
-      {
-        "id": "urn:ngm:class:interactive-storytelling",
-        "label": "Interactive Storytelling System"
-      },
       {
         "id": "urn:ngm:class:interactive-storytelling",
         "label": "Interactive Storytelling System"
@@ -189,12 +169,12 @@
         "label": "glTF (3D File Format)"
       },
       {
-        "id": "urn:ngm:class:open-usd",
-        "label": "OpenUSD"
-      },
-      {
         "id": "urn:ngm:class:open-xr",
         "label": "OpenXR"
+      },
+      {
+        "id": "urn:ngm:class:universal-scene-description",
+        "label": "OpenUSD"
       }
     ],
     "requires": [
@@ -253,8 +233,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",

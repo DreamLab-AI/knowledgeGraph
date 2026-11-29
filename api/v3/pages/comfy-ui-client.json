@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "ComfyUI Client refers collectively to the suite of client-side interfaces, API layers, and software components that communicate with a running ComfyUI server\u2014the open-source, node-based diffusion model inference engine created by comfyanonymous (GitHub user) and released in January 2023\u2014enabling ...",
+  "definition": "A ComfyUI client is any program that drives a running ComfyUI server over its HTTP and WebSocket interfaces. ComfyUI is an open-source, node-based engine for running diffusion and other generative models, created by the developer known as comfyanonymous. Clients include the bundled browser editor, the Electron desktop application, scripts and libraries that submit JSON workflows, hosted services and mobile front ends. All of them share one server-side protocol.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-infrastructure",
@@ -50,10 +50,6 @@
       {
         "id": "urn:ngm:class:node-based-diffusion-pipeline-interface-manager",
         "label": "ComfyUI Manager"
-      },
-      {
-        "id": "urn:ngm:class:node-based-editor",
-        "label": "Node Graph Editor"
       },
       {
         "id": "urn:ngm:class:node-based-editor",
@@ -126,8 +122,8 @@
         "label": "HTTP API"
       },
       {
-        "id": "urn:ngm:class:node-graph-visual-programming-interface",
-        "label": "Node Graph"
+        "id": "urn:ngm:class:directed-acyclic-graph",
+        "label": "Directed Acyclic Graph"
       }
     ],
     "enables": [
@@ -170,10 +166,6 @@
       {
         "id": "urn:ngm:class:lora-application",
         "label": "LoRA Application"
-      },
-      {
-        "id": "urn:ngm:class:control-net-conditioning",
-        "label": "ControlNet Guidance"
       }
     ],
     "dependsOn": [
@@ -236,12 +228,8 @@
         "label": "REST API Pattern"
       },
       {
-        "id": "urn:ngm:class:web-socket-protocol",
-        "label": "WebSocket Protocol"
-      },
-      {
-        "id": "urn:ngm:class:rest-api",
-        "label": "REST API Pattern"
+        "id": "urn:ngm:class:web-socket",
+        "label": "WebSocket"
       },
       {
         "id": "urn:ngm:class:queue-management-pattern",
@@ -315,10 +303,6 @@
       {
         "id": "urn:ngm:class:aiohttp",
         "label": "aiohttp"
-      },
-      {
-        "id": "urn:ngm:class:json",
-        "label": "JSON"
       }
     ],
     "supports": [
@@ -365,20 +349,16 @@
         "label": "ComfyUI API Specification"
       },
       {
-        "id": "urn:ngm:class:web-socket-protocol",
+        "id": "urn:ngm:class:web-socket",
         "label": "WebSocket RFC 6455"
       },
       {
-        "id": "urn:ngm:class:comfy-org",
+        "id": "urn:ngm:class:comfy-org-github-organisation",
         "label": "Comfy-Org"
       },
       {
         "id": "urn:ngm:class:comfyui-node-registry",
         "label": "ComfyUI Node Registry"
-      },
-      {
-        "id": "urn:ngm:class:web-socket-protocol",
-        "label": "WebSocket RFC 6455"
       }
     ],
     "partOf": [],
@@ -430,10 +410,6 @@
       {
         "id": "urn:ngm:class:replicate",
         "label": "Replicate"
-      },
-      {
-        "id": "urn:ngm:class:node-graph-visual-programming-interface",
-        "label": "Node Based Interface"
       },
       {
         "id": "urn:ngm:class:lora",
@@ -589,8 +565,8 @@
         "label": "Cloud Computing"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:orchestration",
@@ -651,8 +627,8 @@
         "label": "Hardware Engineering"
       },
       {
-        "id": "urn:ngm:class:application-programming-interface",
-        "label": "Application Programming Interface"
+        "id": "urn:ngm:class:api",
+        "label": "API"
       },
       {
         "id": "urn:ngm:class:command-line-interface",
@@ -795,8 +771,8 @@
         "label": "SWEBOK"
       },
       {
-        "id": "urn:ngm:class:w-3-c-standards",
-        "label": "W3C Standards"
+        "id": "urn:ngm:class:w-3-c-standard",
+        "label": "W3C Standard"
       },
       {
         "id": "urn:ngm:class:wcag-2-2",
@@ -1214,10 +1190,6 @@
       "label": "WebSocket Client"
     },
     {
-      "slug": "web-socket-protocol",
-      "label": "WebSocket Protocol"
-    },
-    {
       "slug": "web-socket-rfc-6455",
       "label": "WebSocket RFC 6455"
     },
@@ -1246,8 +1218,8 @@
       "label": "Zheng et al 2024 Wan Video Models"
     },
     {
-      "slug": "ai-agent-system",
-      "label": "AI Agent System"
+      "slug": "ai-agent",
+      "label": "AI Agent"
     },
     {
       "slug": "ai-technique",
@@ -1328,5 +1300,122 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://docs.comfy.org/development/comfyui-server/comms_overview"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://docs.comfy.org/development/comfyui-server/comms_routes"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://docs.comfy.org/development/comfyui-server/comms_messages"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://docs.comfy.org/development/comfyui-server/api-examples"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://blog.comfy.org/p/dynamic-vram-in-comfyui-saving-local"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.aquanode.io/blog/what-is-dynamic-vram-in-comfyui"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://blog.comfy.org/p/new-comfyui-optimizations-for-nvidia"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://developer.nvidia.com/blog/open-source-ai-tool-upgrades-speed-up-llm-and-diffusion-models-on-nvidia-rtx-pcs/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://docs.comfy.org/interface/nodes-2"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://blog.comfy.org/p/comfyui-node-2-0"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://research.strata2signal.com/a-short-history-of-comfyui/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://blog.comfy.org/p/from-workflow-to-app-introducing"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://blog.comfy.org/p/comfyui-v1-release"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://blog.comfy.org/p/open-sourcing-v1-desktop"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://github.com/Comfy-Org/ComfyUI/blob/master/README.md"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://docs.comfy.org/custom-nodes/v3_migration"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://blog.comfy.org/p/comfyui-manager-joins-comfy-org"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://blog.comfy.org/p/meet-the-new-comfyui-manager"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://blog.comfy.org/p/upscaler-4k-malicious-node-pack-post"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://blog.comfy.org/p/comfyui-native-api-nodes"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://docs.comfy.org/tutorials/partner-nodes/overview.md"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://blog.comfy.org/p/comfyui-raises-30m-to-scale-open"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://docs.comfy.org/changelog/index"
+    }
+  ]
 }

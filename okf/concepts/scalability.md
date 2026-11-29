@@ -13,10 +13,9 @@ hasPart:
   - urn:ngm:class:horizontal-scalability
   - urn:ngm:class:data-partitioning
   - urn:ngm:class:load-balancing
-  - urn:ngm:class:horizontal-scalability
   - urn:ngm:class:vertical-scaling
 requires:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:data-partitioning
   - urn:ngm:class:stateless-architecture
 enables:
@@ -34,15 +33,15 @@ bridgesTo:
   - urn:ngm:class:blockchain-scalability
   - urn:ngm:class:ai-model-scaling
 uses:
-  - urn:ngm:class:microservices-architecture
+  - urn:ngm:class:microservices
   - urn:ngm:class:kubernetes
   - urn:ngm:class:consistent-hashing
   - urn:ngm:class:caching
   - urn:ngm:class:message-queuing
 supports:
-  - urn:ngm:class:cloud-native-architecture
+  - urn:ngm:class:cloud-native
   - urn:ngm:class:edge-computing
-  - urn:ngm:class:ai-inference
+  - urn:ngm:class:inference
 relatedTo:
   - urn:ngm:class:scalability-pattern
   - urn:ngm:class:performance-optimization

@@ -12,14 +12,14 @@ is-a:
 hasPart:
   - urn:ngm:class:kalman-filter
   - urn:ngm:class:particle-filter
-  - urn:ngm:class:imu
+  - urn:ngm:class:inertial-measurement-unit
 requires:
   - urn:ngm:class:lidar
   - urn:ngm:class:radar
   - urn:ngm:class:camera-sensor
   - urn:ngm:class:gps
 enables:
-  - urn:ngm:class:slam
+  - urn:ngm:class:simultaneous-localisation-and-mapping
   - urn:ngm:class:autonomous-vehicle
   - urn:ngm:class:localisation
   - urn:ngm:class:obstacle-avoidance

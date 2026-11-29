@@ -15,32 +15,24 @@ requires:
   - urn:ngm:class:network-slicing
   - urn:ngm:class:etsi-mec
   - urn:ngm:class:network-function-virtualization
-  - urn:ngm:class:network-slicing
-  - urn:ngm:class:etsi-mec
-  - urn:ngm:class:network-function-virtualization
 enables:
   - urn:ngm:class:edge-computing
   - urn:ngm:class:low-latency-communication
   - urn:ngm:class:mec-service-continuity
 dependsOn:
   - urn:ngm:class:etsi
-  - urn:ngm:class:etsi
   - urn:ngm:class:3gpp-5g-core
   - urn:ngm:class:network-slice-management
 implements:
   - urn:ngm:class:reference-architecture
   - urn:ngm:class:technical-standard
-  - urn:ngm:class:reference-architecture
 contrastsWith:
   - urn:ngm:class:etsi-gs-mec-003
   - urn:ngm:class:cloud-computing
 bridgesTo:
   - urn:ngm:class:edge-ai
   - urn:ngm:class:federated-learning
-  - urn:ngm:class:edge-ai
 uses:
-  - urn:ngm:class:network-slice-management-function
-  - urn:ngm:class:mec-platform-manager
   - urn:ngm:class:mec-orchestrator
 supports:
   - urn:ngm:class:v2x-communication
@@ -48,11 +40,9 @@ supports:
   - urn:ngm:class:augmented-reality
 standardizedBy:
   - urn:ngm:class:etsi-mec
-  - urn:ngm:class:etsi-mec
 partOf:
   - urn:ngm:class:etsi-mec
   - urn:ngm:class:etsi
-  - urn:ngm:class:etsi-mec
 relatedTo:
   - urn:ngm:class:mobile-edge-computing
   - urn:ngm:class:network-slicing

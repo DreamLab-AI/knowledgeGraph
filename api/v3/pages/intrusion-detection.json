@@ -26,25 +26,71 @@
   "qualityScore": 0.8,
   "maturity": "mature",
   "relationships": {
-    "hasPart": [],
-    "requires": [],
-    "enables": [],
-    "dependsOn": [],
-    "implements": [],
-    "contrastsWith": [],
-    "bridgesTo": [],
-    "uses": [
+    "hasPart": [
       {
         "id": "urn:ngm:class:anomaly-detection",
         "label": "Anomaly Detection"
       }
     ],
-    "supports": [],
+    "requires": [
+      {
+        "id": "urn:ngm:class:network-security",
+        "label": "Network Security"
+      }
+    ],
+    "enables": [
+      {
+        "id": "urn:ngm:class:incident-response",
+        "label": "Incident Response"
+      },
+      {
+        "id": "urn:ngm:class:threat-detection",
+        "label": "Threat Detection"
+      }
+    ],
+    "dependsOn": [
+      {
+        "id": "urn:ngm:class:network-security",
+        "label": "Network Security"
+      }
+    ],
+    "implements": [],
+    "contrastsWith": [
+      {
+        "id": "urn:ngm:class:penetration-testing",
+        "label": "Penetration Testing"
+      }
+    ],
+    "bridgesTo": [],
+    "uses": [
+      {
+        "id": "urn:ngm:class:anomaly-detection",
+        "label": "Anomaly Detection"
+      },
+      {
+        "id": "urn:ngm:class:threat-intelligence",
+        "label": "Threat Intelligence"
+      }
+    ],
+    "supports": [
+      {
+        "id": "urn:ngm:class:siem",
+        "label": "SIEM"
+      },
+      {
+        "id": "urn:ngm:class:vulnerability-management",
+        "label": "Vulnerability Management"
+      }
+    ],
     "standardizedBy": [],
     "partOf": [
       {
         "id": "urn:ngm:class:information-security",
         "label": "Information Security"
+      },
+      {
+        "id": "urn:ngm:class:security",
+        "label": "Security"
       }
     ],
     "relatedTo": [
@@ -55,6 +101,18 @@
       {
         "id": "urn:ngm:class:threat-detection",
         "label": "Threat Detection"
+      },
+      {
+        "id": "urn:ngm:class:siem",
+        "label": "SIEM"
+      },
+      {
+        "id": "urn:ngm:class:threat-intelligence",
+        "label": "Threat Intelligence"
+      },
+      {
+        "id": "urn:ngm:class:access-control",
+        "label": "Access Control"
       }
     ]
   },
@@ -176,14 +234,6 @@
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:incident-response",
-        "label": "Incident Response"
-      },
-      {
-        "id": "urn:ngm:class:threat-detection",
-        "label": "Threat Detection"
-      },
-      {
         "id": "urn:ngm:class:vulnerability-management",
         "label": "Vulnerability Management"
       },
@@ -206,6 +256,14 @@
       {
         "id": "urn:ngm:class:data-protection",
         "label": "Data Protection"
+      },
+      {
+        "id": "urn:ngm:class:digital-trust",
+        "label": "Digital Trust"
+      },
+      {
+        "id": "urn:ngm:class:data-governance",
+        "label": "Data Governance"
       }
     ],
     "dependsOn": [
@@ -256,8 +314,8 @@
         "label": "AI Governance and Ethics"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:gnss-spoofing",
@@ -328,10 +386,6 @@
         "label": "Network Security"
       },
       {
-        "id": "urn:ngm:class:vulnerability-management",
-        "label": "Vulnerability Management"
-      },
-      {
         "id": "urn:ngm:class:zero-trust-architecture",
         "label": "Zero Trust Security"
       },
@@ -342,6 +396,10 @@
       {
         "id": "urn:ngm:class:data-security",
         "label": "Data Security"
+      },
+      {
+        "id": "urn:ngm:class:privacy",
+        "label": "Privacy"
       }
     ],
     "standardizedBy": [
@@ -354,16 +412,12 @@
         "label": "NIST Cybersecurity Framework"
       },
       {
-        "id": "urn:ngm:class:iso-iec-27001",
-        "label": "ISO/IEC 27001"
-      },
-      {
         "id": "urn:ngm:class:iso-iec",
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -386,24 +440,24 @@
         "label": "Anomaly Detection"
       },
       {
-        "id": "urn:ngm:class:intrusion-detection-system",
-        "label": "Intrusion Detection System"
-      },
-      {
-        "id": "urn:ngm:class:security-information-and-event-management",
-        "label": "Security Information and Event Management"
-      },
-      {
         "id": "urn:ngm:class:threat-actor",
         "label": "Threat Actor"
       },
       {
-        "id": "urn:ngm:class:threat-intelligence",
-        "label": "Threat Intelligence"
+        "id": "urn:ngm:class:threat-modelling",
+        "label": "Threat Modelling"
       },
       {
-        "id": "urn:ngm:class:threat-model",
-        "label": "Threat Model"
+        "id": "urn:ngm:class:ground-station",
+        "label": "Ground Station"
+      },
+      {
+        "id": "urn:ngm:class:privacy",
+        "label": "Privacy"
+      },
+      {
+        "id": "urn:ngm:class:vulnerability",
+        "label": "Vulnerability"
       }
     ]
   },
@@ -423,8 +477,16 @@
   ],
   "backlinks": [
     {
-      "slug": "ai-agent-system",
-      "label": "AI Agent System"
+      "slug": "ai-agent",
+      "label": "AI Agent"
+    },
+    {
+      "slug": "anomaly-detection",
+      "label": "anomaly detection"
+    },
+    {
+      "slug": "cyber-security-and-cryptography",
+      "label": "Cyber Security and Cryptography"
     }
   ],
   "reviewBinding": {

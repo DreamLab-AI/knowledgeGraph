@@ -172,8 +172,8 @@
         "label": "Task Parallelism"
       },
       {
-        "id": "urn:ngm:class:algorithms",
-        "label": "Algorithms"
+        "id": "urn:ngm:class:algorithm",
+        "label": "Algorithm"
       },
       {
         "id": "urn:ngm:class:computability-theory",
@@ -384,8 +384,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       },
       {
         "id": "urn:ngm:class:ieee-std-730",
@@ -442,7 +442,12 @@
     ]
   },
   "wikilinks": [],
-  "backlinks": [],
+  "backlinks": [
+    {
+      "slug": "processor",
+      "label": "Processor"
+    }
+  ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,

@@ -29,8 +29,8 @@
     "hasPart": [],
     "requires": [
       {
-        "id": "urn:ngm:class:attention",
-        "label": "Attention"
+        "id": "urn:ngm:class:attention-mechanism",
+        "label": "Attention Mechanism"
       }
     ],
     "enables": [
@@ -45,8 +45,8 @@
         "label": "Working Memory"
       },
       {
-        "id": "urn:ngm:class:attention",
-        "label": "Attention"
+        "id": "urn:ngm:class:attention-mechanism",
+        "label": "Attention Mechanism"
       }
     ],
     "implements": [],
@@ -196,8 +196,8 @@
         "label": "User Engagement"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",
@@ -284,8 +284,8 @@
         "label": "Journey Mapping"
       },
       {
-        "id": "urn:ngm:class:personas",
-        "label": "Personas"
+        "id": "urn:ngm:class:persona",
+        "label": "Persona"
       },
       {
         "id": "urn:ngm:class:computer-vision",
@@ -370,6 +370,14 @@
     {
       "slug": "affective-computing-system",
       "label": "Affective Computing System"
+    },
+    {
+      "slug": "manual-control",
+      "label": "Manual Control"
+    },
+    {
+      "slug": "traditional-classroom-instruction",
+      "label": "Traditional Classroom Instruction"
     }
   ],
   "reviewBinding": {

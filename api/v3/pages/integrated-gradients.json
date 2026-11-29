@@ -74,9 +74,9 @@
       "slug": "explainable-ai"
     },
     {
-      "id": "urn:ngm:class:model-interpretability",
-      "label": "Model Interpretability",
-      "slug": "model-interpretability"
+      "id": "urn:ngm:class:interpretability",
+      "label": "Interpretability",
+      "slug": "interpretability"
     },
     {
       "id": "urn:ngm:class:ai-governance-and-ethics",
@@ -147,20 +147,20 @@
         "label": "Algorithmic Transparency"
       },
       {
-        "id": "urn:ngm:class:model-interpretability",
-        "label": "Model Interpretability"
+        "id": "urn:ngm:class:interpretability",
+        "label": "Interpretability"
+      },
+      {
+        "id": "urn:ngm:class:feature-engineering",
+        "label": "Feature Engineering"
       },
       {
         "id": "urn:ngm:class:predictive-model",
         "label": "Predictive Model"
       },
       {
-        "id": "urn:ngm:class:computational-infrastructure",
-        "label": "Computational Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:training-data",
-        "label": "Training Data"
+        "id": "urn:ngm:class:transparency",
+        "label": "Transparency"
       }
     ],
     "enables": [
@@ -181,10 +181,6 @@
         "label": "Model Debugging"
       },
       {
-        "id": "urn:ngm:class:model-interpretability",
-        "label": "Model Interpretability"
-      },
-      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
       },
@@ -195,6 +191,10 @@
       {
         "id": "urn:ngm:class:bias-detection-methods",
         "label": "Bias Detection Methods"
+      },
+      {
+        "id": "urn:ngm:class:human-ai-collaboration",
+        "label": "Human-AI Collaboration"
       }
     ],
     "dependsOn": [
@@ -217,6 +217,10 @@
       {
         "id": "urn:ngm:class:machine-learning",
         "label": "Machine Learning"
+      },
+      {
+        "id": "urn:ngm:class:model-complexity",
+        "label": "Model Complexity"
       }
     ],
     "implements": [
@@ -263,6 +267,10 @@
         "label": "Intrinsic Interpretability"
       },
       {
+        "id": "urn:ngm:class:explainability",
+        "label": "Explainability"
+      },
+      {
         "id": "urn:ngm:class:model-complexity",
         "label": "Model Complexity"
       }
@@ -285,20 +293,20 @@
         "label": "Medical Decision Support"
       },
       {
+        "id": "urn:ngm:class:governance",
+        "label": "Governance"
+      },
+      {
+        "id": "urn:ngm:class:human-computer-interaction",
+        "label": "Human Computer Interaction"
+      },
+      {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
       },
       {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
-      },
-      {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
-      },
-      {
-        "id": "urn:ngm:class:telecollaboration",
-        "label": "Telecollaboration"
       }
     ],
     "uses": [
@@ -323,8 +331,16 @@
         "label": "Causal Inference"
       },
       {
+        "id": "urn:ngm:class:decision-tree",
+        "label": "Decision Tree"
+      },
+      {
         "id": "urn:ngm:class:lime",
         "label": "LIME"
+      },
+      {
+        "id": "urn:ngm:class:sparse-autoencoders",
+        "label": "Sparse Autoencoder"
       }
     ],
     "supports": [
@@ -357,8 +373,8 @@
         "label": "AI Safety"
       },
       {
-        "id": "urn:ngm:class:algorithmic-bias",
-        "label": "Algorithmic Bias Detection"
+        "id": "urn:ngm:class:accountability",
+        "label": "Accountability"
       }
     ],
     "standardizedBy": [
@@ -383,6 +399,10 @@
       {
         "id": "urn:ngm:class:trustworthy-ai",
         "label": "Trustworthy AI"
+      },
+      {
+        "id": "urn:ngm:class:ai-trustworthiness",
+        "label": "AI Trustworthiness"
       }
     ],
     "relatedTo": [
@@ -439,6 +459,10 @@
     }
   ],
   "backlinks": [
+    {
+      "slug": "attribution",
+      "label": "Attribution"
+    },
     {
       "slug": "local-explanation",
       "label": "Local Explanation"

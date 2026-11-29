@@ -4,18 +4,18 @@
   "slug": "ai-talent-war",
   "public": true,
   "classIri": "urn:ngm:class:ai-talent-war",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "The intensely competitive global contest among technology companies, research institutions, and nation-states to attract, retain, and concentrate the scarce pool of highly skilled AI researchers and engineers. The competition manifests through escalating compensation packages, aggressive academic recruitment, strategic immigration policy, and corporate acquisitions of talent-rich startups. Because frontier AI capability is tightly coupled to the concentration of top research talent, this competition is simultaneously an economic, geopolitical, and strategic-security phenomenon.",
+  "definition": "The AI talent war is the competition among technology companies, universities and governments to recruit and keep the small group of researchers and engineers able to build frontier artificial intelligence systems. It is fought through compensation, equity structures, acquisitions that are really hiring deals, immigration policy and research funding, and it matters beyond the labour market because frontier capability depends on scarce people as well as on compute and data.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:competition-in-ai",
@@ -96,8 +96,8 @@
         "label": "Technological Leadership"
       },
       {
-        "id": "urn:ngm:class:ai-model-development",
-        "label": "AI Model Development"
+        "id": "urn:ngm:class:ai-development",
+        "label": "AI Development"
       },
       {
         "id": "urn:ngm:class:national-security-advantage",
@@ -136,8 +136,8 @@
     ],
     "implements": [
       {
-        "id": "urn:ngm:class:national-ai-strategies",
-        "label": "National AI Strategies"
+        "id": "urn:ngm:class:national-ai-strategy",
+        "label": "National Ai Strategy"
       },
       {
         "id": "urn:ngm:class:ai-policy",
@@ -213,8 +213,8 @@
         "label": "AI Policy"
       },
       {
-        "id": "urn:ngm:class:national-ai-strategies",
-        "label": "National AI Strategies"
+        "id": "urn:ngm:class:national-ai-strategy",
+        "label": "National Ai Strategy"
       }
     ],
     "partOf": [],
@@ -226,10 +226,6 @@
       {
         "id": "urn:ngm:class:frontier-ai",
         "label": "Frontier AI"
-      },
-      {
-        "id": "urn:ngm:class:geopolitics",
-        "label": "Geopolitics"
       },
       {
         "id": "urn:ngm:class:anthropic",
@@ -256,12 +252,8 @@
         "label": "Export Controls"
       },
       {
-        "id": "urn:ngm:class:technology-race",
-        "label": "Technology Race"
-      },
-      {
-        "id": "urn:ngm:class:national-ai-strategies",
-        "label": "National AI Strategies"
+        "id": "urn:ngm:class:national-ai-strategy",
+        "label": "National Ai Strategy"
       }
     ]
   },
@@ -373,8 +365,8 @@
         "label": "Export Controls"
       },
       {
-        "id": "urn:ngm:class:frontier-models",
-        "label": "Frontier Models"
+        "id": "urn:ngm:class:frontier-ai",
+        "label": "Frontier AI"
       }
     ],
     "requires": [
@@ -395,10 +387,6 @@
         "label": "Regulatory Framework"
       },
       {
-        "id": "urn:ngm:class:regulatory-frameworks",
-        "label": "Regulatory Frameworks"
-      },
-      {
         "id": "urn:ngm:class:training-data",
         "label": "Training Data"
       },
@@ -409,6 +397,10 @@
       {
         "id": "urn:ngm:class:human-oversight",
         "label": "Human Oversight"
+      },
+      {
+        "id": "urn:ngm:class:regulatory-compliance",
+        "label": "Regulatory Compliance"
       }
     ],
     "enables": [
@@ -545,6 +537,10 @@
     ],
     "bridgesTo": [
       {
+        "id": "urn:ngm:class:ai-geopolitics",
+        "label": "AI Geopolitics"
+      },
+      {
         "id": "urn:ngm:class:geopolitics",
         "label": "Geopolitics"
       },
@@ -571,16 +567,12 @@
       {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
-      },
-      {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
       }
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:agentic-ai-systems",
-        "label": "Agentic AI Systems"
+        "id": "urn:ngm:class:agentic-ai",
+        "label": "Agentic AI"
       },
       {
         "id": "urn:ngm:class:inference-optimisation",
@@ -625,7 +617,7 @@
         "label": "AI Sovereignty"
       },
       {
-        "id": "urn:ngm:class:national-ai-strategies",
+        "id": "urn:ngm:class:national-ai-strategy",
         "label": "National AI Strategies"
       },
       {
@@ -685,12 +677,12 @@
         "label": "AI Chips"
       },
       {
-        "id": "urn:ngm:class:ai-regulation",
-        "label": "AI Regulation"
+        "id": "urn:ngm:class:ai-model-competition",
+        "label": "AI Model Competition"
       },
       {
-        "id": "urn:ngm:class:frontier-models",
-        "label": "Frontier Models"
+        "id": "urn:ngm:class:ai-regulation",
+        "label": "AI Regulation"
       },
       {
         "id": "urn:ngm:class:mistral-ai-open-weight-model-family",
@@ -760,8 +752,8 @@
       "label": "AI Safety Research"
     },
     {
-      "slug": "ai-model-development",
-      "label": "AI Model Development"
+      "slug": "ai-development",
+      "label": "AI Development"
     },
     {
       "slug": "export-controls",
@@ -882,5 +874,152 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.informationweek.com/data-management/google-buys-machine-learning-startup"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://techcrunch.com/2013/03/12/google-scoops-up-neural-networks-startup-dnnresearch-to-boost-its-voice-and-image-search-tech/"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Geoffrey_Hinton"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://cset.georgetown.edu/publication/keeping-top-ai-talent-in--the-united-states/"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://thenextweb.com/news/meta-thinking-machines-lab-talent-raid"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.trendforce.com/news/2025/08/05/news-metas-poaching-effort-at-ex-openai-ctos-startup-fails-as-ai-talent-war-escalates/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.wired.com/story/mark-zuckerberg-ai-recruiting-spree-thinking-machines/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.techspot.com/news/108917-ai-engineers-reject-meta-15-billion-offers-stay.html"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.deeplearning.ai/the-batch/metas-hiring-spree-raised-compensation-for-top-ai-engineers-and-executives"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.pwc.com/id/en/media-centre/press-release/2026/english/ai-jobs-barometer-en.html"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.pwc.com/gx/en/issues/artificial-intelligence/job-barometer/2026/2026-global-ai-jobs-barometer-global-findings.pdf"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://embed.businessinsider.com/thinking-machines-lab-key-talent-meta-openai-xai-2026-5"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.signalfire.com/blog/signalfire-state-of-talent-report-2025"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.pin.com/blog/ai-lab-talent-flow-report-2026/"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.reuters.com/technology/us-scientist-john-jumper-leave-google-deepmind-anthropic-2026-06-19/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://lawreview.uchicago.edu/sites/default/files/2026-06/04_Fridman_CMT.pdf"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://ppc.land/acqui-hire/"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.warren.senate.gov/wp-content/uploads/media/doc/final_-_warren_wyden_blumenthal_letter_to_the_department_of_justice_and_the_federal_trade_commission_on_big_tech_reverse_acqui-hires.pdf"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://cmr.berkeley.edu/2026/11/antitrust-pressure-pushed-acquirers-to-unbundle-deals-they-may-prefer-the-result/"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.ftc.gov/news-events/news/press-releases/2025/09/federal-trade-commission-files-accede-vacatur-non-compete-clause-rule"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://hai.stanford.edu/ai-index/2026-ai-index-report"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://hai.stanford.edu/assets/files/ai_index_report_2026_chapter_1_research_development.pdf"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://www.business-standard.com/topic/h-1b-visa/page-5"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://thenextweb.com/news/stanford-ai-index-2026-china-us-performance-gap"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://ggba.swiss/en/switzerland-tops-the-2026-stanford-ai-index-for-ai-talent-density/"
+    },
+    {
+      "id": "26",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/news/uk-launches-global-talent-drive-to-attract-world-leading-researchers-and-innovators"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://techround.co.uk/business/america-is-closing-the-door-on-global-talent-britain-is-holding-it-open/"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://www.business-standard.com/immigration/uk-plans-visa-fee-cuts-for-top-talent-as-us-hikes-h-1b-charge-to-100-000-125092200388_1.html"
+    }
+  ]
 }

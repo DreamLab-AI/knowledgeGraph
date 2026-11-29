@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Identity Verification (IDV, often used interchangeably with identity proofing for the one-time onboarding event) is the trust-establishment process by which a relying party tests an identity claim \u2014 that a specific natural person or legal entity is who they purport to be \u2014 by collecting evide...",
+  "definition": "Identity Verification is the process by which a relying party tests a claimed identity, establishing that the identity is real and that the applicant presenting it is its genuine owner. It combines checks on identity evidence, such as document inspection, biometric comparison with liveness detection and lookups against authoritative records, and NIST SP 800-63A-4 treats it as the confirming step of identity proofing for onboarding, know-your-customer checks, age assurance and similar regulated uses.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:infra-security-and-identity",
@@ -74,6 +74,18 @@
       {
         "id": "urn:ngm:class:mobile-network-operator-data",
         "label": "Mobile Network Operator Data"
+      },
+      {
+        "id": "urn:ngm:class:audit-logging",
+        "label": "Audit Logging"
+      },
+      {
+        "id": "urn:ngm:class:document-authentication",
+        "label": "Document Authentication"
+      },
+      {
+        "id": "urn:ngm:class:risk-scoring",
+        "label": "Risk Scoring"
       }
     ],
     "requires": [
@@ -102,8 +114,16 @@
         "label": "Authoritative Data Source"
       },
       {
-        "id": "urn:ngm:class:consent-management",
-        "label": "Consent Mechanism"
+        "id": "urn:ngm:class:biometric-authentication",
+        "label": "Biometric Authentication"
+      },
+      {
+        "id": "urn:ngm:class:optical-character-recognition",
+        "label": "Optical Character Recognition"
+      },
+      {
+        "id": "urn:ngm:class:database-lookup",
+        "label": "Database Lookup"
       }
     ],
     "enables": [
@@ -138,6 +158,14 @@
       {
         "id": "urn:ngm:class:reusable-identity",
         "label": "Reusable Identity"
+      },
+      {
+        "id": "urn:ngm:class:digital-onboarding",
+        "label": "Digital Onboarding"
+      },
+      {
+        "id": "urn:ngm:class:access-control",
+        "label": "Access Control"
       }
     ],
     "dependsOn": [
@@ -164,6 +192,10 @@
       {
         "id": "urn:ngm:class:optical-character-recognition",
         "label": "Optical Character Recognition"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning",
+        "label": "Machine Learning"
       }
     ],
     "implements": [
@@ -184,24 +216,20 @@
         "label": "ISO/IEC 30107"
       },
       {
-        "id": "urn:ngm:class:nist-800-63",
-        "label": "NIST 800-63"
+        "id": "urn:ngm:class:nist-sp-800-63",
+        "label": "NIST SP 800-63"
       },
       {
         "id": "urn:ngm:class:uk-diatf",
         "label": "UK DIATF"
       },
       {
-        "id": "urn:ngm:class:fatf-recommendations",
-        "label": "FATF Recommendation 10"
-      },
-      {
         "id": "urn:ngm:class:icao-9303",
         "label": "ICAO 9303"
       },
       {
-        "id": "urn:ngm:class:iso-iec",
-        "label": "ISO/IEC 30107"
+        "id": "urn:ngm:class:identity-proofing",
+        "label": "Identity Proofing"
       }
     ],
     "contrastsWith": [
@@ -216,9 +244,26 @@
       {
         "id": "urn:ngm:class:pseudonymity",
         "label": "Pseudonymity"
+      },
+      {
+        "id": "urn:ngm:class:authentication",
+        "label": "Authentication"
       }
     ],
-    "bridgesTo": [],
+    "bridgesTo": [
+      {
+        "id": "urn:ngm:class:customer-due-diligence",
+        "label": "Customer Due Diligence"
+      },
+      {
+        "id": "urn:ngm:class:decentralised-identity",
+        "label": "Decentralised Identity"
+      },
+      {
+        "id": "urn:ngm:class:verifiable-credentials",
+        "label": "Verifiable Credential"
+      }
+    ],
     "uses": [
       {
         "id": "urn:ngm:class:face-recognition",
@@ -237,12 +282,20 @@
         "label": "Zero-Knowledge Proof"
       },
       {
-        "id": "urn:ngm:class:face-recognition",
-        "label": "Face Match"
-      },
-      {
         "id": "urn:ngm:class:machine-readable-zone",
         "label": "Machine-Readable Zone"
+      },
+      {
+        "id": "urn:ngm:class:facial-recognition",
+        "label": "Facial Recognition"
+      },
+      {
+        "id": "urn:ngm:class:natural-language-processing",
+        "label": "Natural Language Processing"
+      },
+      {
+        "id": "urn:ngm:class:cryptographic-signature",
+        "label": "Cryptographic Signature"
       }
     ],
     "supports": [
@@ -259,14 +312,6 @@
         "label": "Telecommunications"
       },
       {
-        "id": "urn:ngm:class:financial-services",
-        "label": "Financial Services Onboarding"
-      },
-      {
-        "id": "urn:ngm:class:online-safety-act-2023",
-        "label": "Online Safety Act"
-      },
-      {
         "id": "urn:ngm:class:travel-and-border-control",
         "label": "Travel and Border Control"
       },
@@ -281,6 +326,14 @@
       {
         "id": "urn:ngm:class:gambling-regulation",
         "label": "Gambling Regulation"
+      },
+      {
+        "id": "urn:ngm:class:fraud-detection",
+        "label": "Fraud Detection"
+      },
+      {
+        "id": "urn:ngm:class:regulatory-compliance",
+        "label": "Regulatory Compliance"
       }
     ],
     "standardizedBy": [
@@ -297,8 +350,8 @@
         "label": "FATF"
       },
       {
-        "id": "urn:ngm:class:ico",
-        "label": "ICO"
+        "id": "urn:ngm:class:initial-coin-offering",
+        "label": "Initial Coin Offering"
       },
       {
         "id": "urn:ngm:class:iso",
@@ -319,9 +372,26 @@
       {
         "id": "urn:ngm:class:ofdia",
         "label": "OfDIA"
+      },
+      {
+        "id": "urn:ngm:class:nist-sp-800-63",
+        "label": "NIST SP 800-63"
+      },
+      {
+        "id": "urn:ngm:class:iso-iec",
+        "label": "ISO/IEC 30107"
+      },
+      {
+        "id": "urn:ngm:class:eidas-regulation",
+        "label": "eIDAS Regulation"
       }
     ],
-    "partOf": [],
+    "partOf": [
+      {
+        "id": "urn:ngm:class:identity-management",
+        "label": "Identity Management"
+      }
+    ],
     "relatedTo": [
       {
         "id": "urn:ngm:class:decentralised-identifier",
@@ -350,6 +420,14 @@
       {
         "id": "urn:ngm:class:deepfakes",
         "label": "Deepfake"
+      },
+      {
+        "id": "urn:ngm:class:identity-management",
+        "label": "Identity Management"
+      },
+      {
+        "id": "urn:ngm:class:privacy-preserving-computation",
+        "label": "Privacy-Preserving Computation"
       }
     ]
   },
@@ -765,10 +843,6 @@
     ],
     "supports": [
       {
-        "id": "urn:ngm:class:regulatory-compliance",
-        "label": "Regulatory Compliance"
-      },
-      {
         "id": "urn:ngm:class:security-framework",
         "label": "Security Framework"
       },
@@ -795,6 +869,10 @@
       {
         "id": "urn:ngm:class:financial-reporting-integrity",
         "label": "Financial Reporting Integrity"
+      },
+      {
+        "id": "urn:ngm:class:operational-resilience",
+        "label": "Operational Resilience"
       }
     ],
     "standardizedBy": [
@@ -966,20 +1044,12 @@
       "label": "Credit Bureau"
     },
     {
-      "slug": "credit-bureau",
-      "label": "Credit Bureau"
-    },
-    {
       "slug": "cryptographic-signature",
       "label": "Cryptographic Signature"
     },
     {
       "slug": "customer-due-diligence",
       "label": "Customer Due Diligence"
-    },
-    {
-      "slug": "database-verification",
-      "label": "Database Verification"
     },
     {
       "slug": "database-verification",
@@ -1044,10 +1114,6 @@
     {
       "slug": "european-commission-eudi-wallet-arf-v1-5-mar-2026",
       "label": "European Commission EUDI Wallet ARF v1.5 Mar 2026"
-    },
-    {
-      "slug": "face-match",
-      "label": "Face Match"
     },
     {
       "slug": "face-match",
@@ -1130,7 +1196,7 @@
       "label": "ICAO Doc 9303"
     },
     {
-      "slug": "ico",
+      "slug": "initial-coin-offering",
       "label": "ICO"
     },
     {
@@ -1238,10 +1304,6 @@
       "label": "Machine-Readable Zone"
     },
     {
-      "slug": "machine-readable-zone",
-      "label": "Machine-Readable Zone"
-    },
-    {
       "slug": "mirsky-lee-deepfake-survey-acm-csur-2021",
       "label": "Mirsky Lee Deepfake Survey ACM CSUR 2021"
     },
@@ -1266,10 +1328,6 @@
       "label": "Near-Field Communication"
     },
     {
-      "slug": "near-field-communication",
-      "label": "Near-Field Communication"
-    },
-    {
       "slug": "nec-neo-face",
       "label": "NEC NeoFace"
     },
@@ -1282,8 +1340,8 @@
       "label": "NIST"
     },
     {
-      "slug": "nist-800-63",
-      "label": "NIST 800-63"
+      "slug": "nist-sp-800-63",
+      "label": "NIST SP 800-63"
     },
     {
       "slug": "nist-fate-age-estimation-ir-8525",
@@ -1292,10 +1350,6 @@
     {
       "slug": "nist-frvt-march-2026",
       "label": "NIST FRVT March 2026"
-    },
-    {
-      "slug": "nist-sp-800-63-4",
-      "label": "NIST SP 800-63-4"
     },
     {
       "slug": "nist-sp-800-63-a-4",
@@ -1362,10 +1416,6 @@
       "label": "Presentation Attack Detection"
     },
     {
-      "slug": "presentation-attack-detection",
-      "label": "Presentation Attack Detection"
-    },
-    {
       "slug": "privado-id",
       "label": "Privado ID"
     },
@@ -1398,10 +1448,6 @@
       "label": "Reusable KYC"
     },
     {
-      "slug": "reusable-kyc",
-      "label": "Reusable KYC"
-    },
-    {
       "slug": "risk-scoring-engine",
       "label": "Risk Scoring Engine"
     },
@@ -1412,10 +1458,6 @@
     {
       "slug": "sanctions-compliance",
       "label": "Sanctions Compliance"
-    },
-    {
-      "slug": "sanctions-screening",
-      "label": "Sanctions Screening"
     },
     {
       "slug": "sanctions-screening",
@@ -1490,8 +1532,8 @@
       "label": "UK Finance Annual Fraud Report 2025"
     },
     {
-      "slug": "uk-online-safety-act",
-      "label": "UK Online Safety Act"
+      "slug": "online-safety-act-2023",
+      "label": "Online Safety Act 2023"
     },
     {
       "slug": "uk-online-safety-act-2023",
@@ -1522,8 +1564,8 @@
       "label": "W3C Verifiable Credentials"
     },
     {
-      "slug": "w3-c-verifiable-credentials-data-model-2-0",
-      "label": "W3C Verifiable Credentials Data Model 2.0"
+      "slug": "w-3-c-verifiable-credentials-data-model",
+      "label": "W3C Verifiable Credentials Data Model"
     },
     {
       "slug": "web3-compliance",
@@ -1570,10 +1612,6 @@
       "label": "Digital Identity Wallet"
     },
     {
-      "slug": "identity-verification",
-      "label": "Identity Verification"
-    },
-    {
       "slug": "public-key-infrastructure",
       "label": "Public Key Infrastructure"
     },
@@ -1594,8 +1632,12 @@
       "label": "Zero-Knowledge Proof"
     },
     {
-      "slug": "zero-knowledge-proof",
-      "label": "Zero-Knowledge Proof"
+      "slug": "biometric-authentication",
+      "label": "Biometric Authentication"
+    },
+    {
+      "slug": "identity-management",
+      "label": "Identity Management"
     }
   ],
   "backlinks": [
@@ -1628,8 +1670,16 @@
       "label": "Central Bank Digital Currency"
     },
     {
+      "slug": "centralized-identity-provider",
+      "label": "Centralized Identity Provider"
+    },
+    {
       "slug": "cortex-agent",
       "label": "Cortex Agent"
+    },
+    {
+      "slug": "did-resolution",
+      "label": "DID Resolution"
     },
     {
       "slug": "democratic-participation",
@@ -1656,12 +1706,20 @@
       "label": "Digital Identity"
     },
     {
+      "slug": "digital-rights-management-extended",
+      "label": "Digital Rights Management (Extended)"
+    },
+    {
       "slug": "digital-signature",
       "label": "Digital Signature"
     },
     {
-      "slug": "dispute-resolution-mechanism",
-      "label": "Dispute Resolution Mechanism"
+      "slug": "digital-tax-compliance-node",
+      "label": "Digital Tax Compliance Node"
+    },
+    {
+      "slug": "dispute-resolution",
+      "label": "Dispute Resolution"
     },
     {
       "slug": "e-contract-arbitration",
@@ -1704,6 +1762,14 @@
       "label": "Microsoft Entra Verified ID"
     },
     {
+      "slug": "onboarding",
+      "label": "Onboarding"
+    },
+    {
+      "slug": "onfido",
+      "label": "Onfido"
+    },
+    {
       "slug": "quadratic-voting",
       "label": "Quadratic Voting"
     },
@@ -1714,6 +1780,10 @@
     {
       "slug": "telecollaboration-and-telepresence",
       "label": "Telecollaboration and Telepresence"
+    },
+    {
+      "slug": "token-custody-service",
+      "label": "Token Custody Service"
     },
     {
       "slug": "trust-framework",
@@ -1740,17 +1810,158 @@
       "label": "Yoti"
     },
     {
-      "slug": "zero-trust-architecture-zta",
-      "label": "Zero-Trust Architecture (ZTA)"
+      "slug": "zero-trust-architecture",
+      "label": "zero trust architecture"
     },
     {
       "slug": "eidas-regulation",
       "label": "eIDAS Regulation"
+    },
+    {
+      "slug": "i-proov",
+      "label": "iProov"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "nist-sp-800-63a-4",
+      "rel": "standard",
+      "resource": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63A-4.pdf"
+    },
+    {
+      "id": "nist-sp-800-63a-4-page",
+      "rel": "reference",
+      "resource": "https://www.nist.gov/publications/nist-sp-800-63a-4digital-identity-guidelines-identity-proofing-and-enrollment"
+    },
+    {
+      "id": "uk-dia-trust-framework-0-4",
+      "rel": "standard",
+      "resource": "https://www.gov.uk/government/publications/uk-digital-identity-and-attributes-trust-framework-04"
+    },
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://csrc.nist.gov/pubs/sp/800/63/4/final"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://www.icao.int/sites/default/files/publications/DocSeries/9303_p3_cons_en.pdf"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://www.icao.int/sites/default/files/TRIP/Publications/Doc-9303-7th-Part11.pdf"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://www.icao.int/sites/default/files/publications/DocSeries/9303_p12_cons_en.pdf"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1503.03832"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1801.07698"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://verihubs.com/en/blog/presentation-attack-detection"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.fatf-gafi.org/content/dam/fatf-gafi/guidance/Guidance-on-Digital-Identity.pdf"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/eudi-regulation"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://neuraldefend.com/insights/topics/injection-attack-detection-standards"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://authenticate.com/resources/blog/liveness-detection/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.ofcom.org.uk/online-safety/protecting-children/age-assurance"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.ofcom.org.uk/online-safety/protecting-children/statement-age-assurance-and-childrens-access?language=en"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.ofcom.org.uk/siteassets/resources/documents/consultations/category-1-10-weeks/statement-age-assurance-and-childrens-access/part-3-guidance-on-highly-effective-age-assurance.pdf?v=427202"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://home-affairs.ec.europa.eu/news/entryexit-system-ees-fully-operational-2026-04-10_en"
+    },
+    {
+      "id": "17",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/vc-data-model-2.0/"
+    },
+    {
+      "id": "18",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/did-core/"
+    },
+    {
+      "id": "19",
+      "rel": "standard",
+      "resource": "https://www.gov.uk/government/publications/uk-digital-verification-services-trust-framework-1-0"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.businesswire.com/news/home/20240409800662/en/Entrust-Completes-Acquisition-of-Onfido-Creating-A-New-Era-of-Identity-Centric-Security"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://www.europarl.europa.eu/legislative-train/spotlight-Simplification%202024-2029/file-digital-omnibus-on-ai"
+    },
+    {
+      "id": "19",
+      "rel": "standard",
+      "resource": "https://www.legislation.gov.uk/ukpga/2025/18/part/2"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://assets.publishing.service.gov.uk/media/6a54d8b51228eb26a4cab83a/Annual_Report_of_Part_2_DUAA__1_.pdf"
+    },
+    {
+      "id": "23",
+      "rel": "standard",
+      "resource": "https://www.gov.uk/government/publications/uk-digital-verification-services-trust-framework-1-0/uk-digital-verification-services-trust-framework-1-0-pre-release"
+    }
+  ]
 }

@@ -4,7 +4,7 @@ type: Class
 title: Common Crawl
 resource: urn:ngm:class:common-crawl
 domain: artificial-intelligence
-description: Common Crawl is a California 501(c)3 non-profit organisation founded in 2008 by Gil Elbaz that maintains a petabyte-scale, freely accessible archive of web crawl data stored on Amazon S3 under the AWS Open Data Sponsorship Programme. The dataset — distributed as WARC, WAT, and WET files — underpins virtually every major open pre-training corpus including C4, FineWeb, RedPajama, Dolma, and DCLM, an
+description: Common Crawl is a United States non-profit foundation, founded by Gil Elbaz, that crawls the public web every month and publishes the raw results as a free, openly licensed archive hosted on Amazon Web Services. Its snapshots, distributed as WARC, WAT and WET files with accompanying indexes, are the largest single source of text for open pre-training corpora such as C4, RefinedWeb, FineWeb and DCL
 maturity: established
 quality: 0.9
 is-a:
@@ -93,9 +93,9 @@ relatedTo:
   - urn:ngm:class:language-model
   - urn:ngm:class:gpt
   - urn:ngm:class:synthetic-data
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:23:26Z"}
 ---
 
 # Common Crawl
 
-Common Crawl is a California 501(c)3 non-profit organisation founded in 2008 by Gil Elbaz that maintains a petabyte-scale, freely accessible archive of web crawl data stored on Amazon S3 under the AWS Open Data Sponsorship Programme. The dataset — distributed as WARC, WAT, and WET files — underpins virtually every major open pre-training corpus including C4, FineWeb, RedPajama, Dolma, and DCLM, and has been cited by the Mozilla Foundation (2024) as essential to the emergence of modern generative AI.
+Common Crawl is a United States non-profit foundation, founded by Gil Elbaz, that crawls the public web every month and publishes the raw results as a free, openly licensed archive hosted on Amazon Web Services. Its snapshots, distributed as WARC, WAT and WET files with accompanying indexes, are the largest single source of text for open pre-training corpora such as C4, RefinedWeb, FineWeb and DCLM, and are central to the supply chain of modern language models.

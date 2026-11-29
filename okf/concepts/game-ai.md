@@ -20,7 +20,7 @@ requires:
   - urn:ngm:class:decision-theory
 enables:
   - urn:ngm:class:game-mechanics
-  - urn:ngm:class:procedural-content-generation
+  - urn:ngm:class:procedural-generation
   - urn:ngm:class:non-player-character
 contrastsWith:
   - urn:ngm:class:artificial-general-intelligence

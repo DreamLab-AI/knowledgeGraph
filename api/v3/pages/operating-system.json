@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "An Operating System (OS) is system software that manages computer hardware, software resources, and provides common services for application programs \u2014 encompassing process scheduling, memory management, file-system abstraction, device-driver interfaces, networking stacks, and security enforcement. Acting as the intermediary between hardware and user-space applications, the OS exposes stable APIs that decouple software from underlying physical or virtualised hardware. Specialised variants range from real-time operating systems (RTOS) for deterministic control loops in embedded and robotic systems, to hypervisor-based OSes supporting full hardware virtualisation, to spatial-computing runtime stacks that coordinate sensor fusion, GPU pipelines, and display refresh at sub-millisecond latencies.",
+  "definition": "An operating system is the system software that manages a computer's [[Hardware]] and shares it among application programs. It schedules work on the processor, allocates and protects memory, presents storage as files, drives peripheral devices, provides networking, and enforces access control. By exposing stable interfaces to applications, it lets the same software run across different physical or virtualised machines, from phones and servers to microcontrollers and headsets.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:infra-computing-and-cloud",
@@ -52,10 +52,6 @@
         "label": "Kernel"
       },
       {
-        "id": "urn:ngm:class:device-drivers",
-        "label": "Device Driver"
-      },
-      {
         "id": "urn:ngm:class:network-stack",
         "label": "Network Stack"
       }
@@ -66,8 +62,8 @@
         "label": "Hardware"
       },
       {
-        "id": "urn:ngm:class:cpu",
-        "label": "CPU"
+        "id": "urn:ngm:class:central-processing-unit",
+        "label": "Central Processing Unit"
       },
       {
         "id": "urn:ngm:class:memory",
@@ -217,8 +213,8 @@
         "label": "GPU Compute"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:quantum-computing",
@@ -257,6 +253,10 @@
         "label": "Distributed Collaboration"
       },
       {
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
+      },
+      {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
       },
@@ -265,16 +265,12 @@
         "label": "Spatial Computing"
       },
       {
+        "id": "urn:ngm:class:technology-ecosystem",
+        "label": "Technology Ecosystem"
+      },
+      {
         "id": "urn:ngm:class:autonomous-system",
         "label": "Autonomous System"
-      },
-      {
-        "id": "urn:ngm:class:decision-support",
-        "label": "Decision Support"
-      },
-      {
-        "id": "urn:ngm:class:intelligent-automation",
-        "label": "Intelligent Automation"
       }
     ],
     "contrastsWith": [
@@ -309,6 +305,12 @@
         "label": "Telecollaboration"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:fault-tolerance",
@@ -329,8 +331,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -355,16 +357,16 @@
         "label": "Edge Computing"
       },
       {
-        "id": "urn:ngm:class:microservices",
-        "label": "Microservices"
+        "id": "urn:ngm:class:infra-computing-and-cloud",
+        "label": "Computing and Cloud"
       },
       {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
+        "id": "urn:ngm:class:infrastructure-as-code",
+        "label": "Infrastructure as Code"
       },
       {
-        "id": "urn:ngm:class:ai-technique",
-        "label": "AI Technique"
+        "id": "urn:ngm:class:kubernetes",
+        "label": "Kubernetes"
       }
     ]
   },
@@ -387,12 +389,16 @@
       "label": "Graphics API"
     },
     {
-      "slug": "hardware-abstraction-layer-hal",
-      "label": "Hardware Abstraction Layer (HAL)"
+      "slug": "hardware-abstraction-layer",
+      "label": "Hardware Abstraction Layer"
     },
     {
       "slug": "middleware",
       "label": "Middleware"
+    },
+    {
+      "slug": "processor",
+      "label": "Processor"
     },
     {
       "slug": "server",
@@ -407,5 +413,62 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://standards.ieee.org/ieee/1003.1/7700/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.phoronix.com/news/Linux-6.12-Does-Real-Time"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://www.khronos.org/news/press/khronos-releases-openxr-1.1-to-further-streamline-cross-platform-xr-development"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.microsoft.com/en-us/windows/end-of-support"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://blogs.windows.com/windowsdeveloper/2026/06/02/build-2026-furthering-windows-as-the-trusted-platform-for-development/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.zdnet.com/article/microsoft-continues-its-linux-company-shift/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.macrumors.com/2025/09/15/apple-releases-macos-tahoe/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.developer.apple.com/documentation/macos-release-notes/macos-26-release-notes"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/MacOS_Tahoe"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://lwn.net/Articles/1049831/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://lwn.net/Articles/1050174/"
+    }
+  ]
 }

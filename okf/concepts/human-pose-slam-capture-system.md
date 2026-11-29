@@ -13,7 +13,6 @@ hasPart:
   - urn:ngm:class:3-d-scene-reconstruction
   - urn:ngm:class:loop-closure-detection
   - urn:ngm:class:skeletal-tracking
-  - urn:ngm:class:3-d-scene-reconstruction
 requires:
   - urn:ngm:class:computer-vision
   - urn:ngm:class:real-time-processing
@@ -34,7 +33,7 @@ bridgesTo:
   - urn:ngm:class:autonomous-navigation
   - urn:ngm:class:metaverse-presence
 uses:
-  - urn:ngm:class:slam
+  - urn:ngm:class:simultaneous-localisation-and-mapping
   - urn:ngm:class:depth-sensing
   - urn:ngm:class:pose-estimation
   - urn:ngm:class:inertial-measurement-unit

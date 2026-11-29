@@ -40,16 +40,8 @@
         "label": "Risk Assessment Matrix"
       },
       {
-        "id": "urn:ngm:class:threat-model",
-        "label": "Threat Model"
-      },
-      {
-        "id": "urn:ngm:class:vulnerability",
-        "label": "Vulnerability Surface"
-      },
-      {
-        "id": "urn:ngm:class:attack-vector",
-        "label": "Attack Vector Inventory"
+        "id": "urn:ngm:class:threat-modelling",
+        "label": "Threat Modelling"
       },
       {
         "id": "urn:ngm:class:vulnerability",
@@ -78,16 +70,12 @@
         "label": "Security Monitoring"
       },
       {
-        "id": "urn:ngm:class:vulnerability-scanner",
-        "label": "Vulnerability Scanner"
+        "id": "urn:ngm:class:vulnerability-scanning",
+        "label": "Vulnerability Scanning"
       },
       {
         "id": "urn:ngm:class:network-topology",
         "label": "Network Topology"
-      },
-      {
-        "id": "urn:ngm:class:penetration-testing",
-        "label": "Penetration Testing Tools"
       }
     ],
     "enables": [
@@ -118,8 +106,8 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:security-information-and-event-management",
-        "label": "Security Information and Event Management"
+        "id": "urn:ngm:class:siem",
+        "label": "SIEM"
       },
       {
         "id": "urn:ngm:class:threat-intelligence-feed",
@@ -274,8 +262,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",
@@ -485,8 +473,8 @@
       "label": "Security Control Mapping"
     },
     {
-      "slug": "security-information-and-event-management",
-      "label": "Security Information and Event Management"
+      "slug": "siem",
+      "label": "SIEM"
     },
     {
       "slug": "security-monitoring",
@@ -505,12 +493,12 @@
       "label": "Threat Intelligence Platform"
     },
     {
-      "slug": "threat-model",
-      "label": "Threat Model"
+      "slug": "threat-modelling",
+      "label": "Threat Modelling"
     },
     {
-      "slug": "vulnerability-scanner",
-      "label": "Vulnerability Scanner"
+      "slug": "vulnerability-scanning",
+      "label": "Vulnerability Scanning"
     },
     {
       "slug": "vulnerability-surface",

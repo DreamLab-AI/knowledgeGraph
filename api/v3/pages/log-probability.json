@@ -4,7 +4,7 @@
   "slug": "log-probability",
   "public": true,
   "classIri": "urn:ngm:class:log-probability",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
@@ -185,8 +185,8 @@
         "label": "Conformal Prediction"
       },
       {
-        "id": "urn:ngm:class:diffusion-models",
-        "label": "Diffusion Models"
+        "id": "urn:ngm:class:diffusion-model",
+        "label": "Diffusion Model"
       },
       {
         "id": "urn:ngm:class:financial-mathematics",
@@ -291,6 +291,10 @@
     {
       "slug": "beam-search",
       "label": "Beam Search"
+    },
+    {
+      "slug": "negative-log-likelihood",
+      "label": "Negative Log-Likelihood"
     }
   ],
   "reviewBinding": {

@@ -11,7 +11,7 @@ is-a:
   - urn:ngm:class:traceability-and-product-identification
 requires:
   - urn:ngm:class:data-integration
-  - urn:ngm:class:real-time-data-processing
+  - urn:ngm:class:real-time-processing
 enables:
   - urn:ngm:class:supply-chain-provenance
   - urn:ngm:class:cold-chain-monitoring
@@ -26,7 +26,7 @@ uses:
   - urn:ngm:class:supply-chain-traceability
   - urn:ngm:class:provenance-tracking
   - urn:ngm:class:logistics-optimisation
-  - urn:ngm:class:io-t-sensors
+  - urn:ngm:class:iot-sensor
   - urn:ngm:class:rfid
   - urn:ngm:class:api-integration
 supports:

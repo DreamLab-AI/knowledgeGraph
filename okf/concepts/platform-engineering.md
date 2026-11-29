@@ -20,7 +20,7 @@ enables:
 uses:
   - urn:ngm:class:cloud-infrastructure
   - urn:ngm:class:cloud-native-applications
-  - urn:ngm:class:microservices-architecture
+  - urn:ngm:class:microservices
 relatedTo:
   - urn:ngm:class:computing-platform
   - urn:ngm:class:development-platform

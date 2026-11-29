@@ -4,7 +4,7 @@ type: Class
 title: AI Upscaling and Super-Resolution
 resource: urn:ngm:class:ai-upscaling-and-super-resolution
 domain: artificial-intelligence
-description: "AI Upscaling and Super-Resolution is a family of deep learning techniques that synthesise plausible high-frequency detail when enlarging images or video frames beyond their native resolution. Methods range from convolutional neural network regressors (SRCNN, ESRGAN) and generative adversarial approaches to diffusion-based reconstruction, enabling applications from consumer photography enhancement "
+description: AI upscaling, also called learned or neural super-resolution, is the use of trained neural networks to turn a low-resolution image or video frame into a higher-resolution one by predicting the fine detail that enlargement alone cannot supply. It spans regression networks that optimise fidelity, adversarial and diffusion models that synthesise plausible texture, and real-time game reconstruction su
 maturity: established
 quality: 0.8
 is-a:
@@ -25,9 +25,9 @@ relatedTo:
   - urn:ngm:class:sc-display-and-rendering
   - urn:ngm:class:neural-rendering
   - urn:ngm:class:latent-diffusion
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:48:39Z"}
 ---
 
 # AI Upscaling and Super-Resolution
 
-AI Upscaling and Super-Resolution is a family of deep learning techniques that synthesise plausible high-frequency detail when enlarging images or video frames beyond their native resolution. Methods range from convolutional neural network regressors (SRCNN, ESRGAN) and generative adversarial approaches to diffusion-based reconstruction, enabling applications from consumer photography enhancement to real-time game upscaling (DLSS, FSR) and medical imaging.
+AI upscaling, also called learned or neural super-resolution, is the use of trained neural networks to turn a low-resolution image or video frame into a higher-resolution one by predicting the fine detail that enlargement alone cannot supply. It spans regression networks that optimise fidelity, adversarial and diffusion models that synthesise plausible texture, and real-time game reconstruction such as DLSS and FSR.

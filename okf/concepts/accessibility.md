@@ -4,7 +4,7 @@ type: Class
 title: Accessibility
 resource: urn:ngm:class:accessibility
 domain: spatial-computing
-description: Accessibility is the systematic property of digital products, services, environments and information systems being perceivable, operable, understandable and robust (POUR) for the widest possible range of users including those with permanent disabilities temporary impairments (broken arm, post-sur...
+description: Accessibility is the quality of a digital product, service or environment that lets people across the widest range of abilities, whether they live with permanent disabilities, temporary impairments or situational limits, perceive, operate, understand and rely on it, directly or through assistive technologies. On the web it is organised around the four WCAG principles of perceivable, operable, unde
 maturity: established
 quality: 0.52
 is-a:
@@ -24,8 +24,6 @@ hasPart:
   - urn:ngm:class:focus-management
   - urn:ngm:class:keyboard-navigation
   - urn:ngm:class:alternative-text
-  - urn:ngm:class:live-captions
-  - urn:ngm:class:audio-description
   - urn:ngm:class:accessibility-statement
 requires:
   - urn:ngm:class:assistive-technology
@@ -34,8 +32,6 @@ requires:
   - urn:ngm:class:wai-aria
   - urn:ngm:class:colour-contrast
   - urn:ngm:class:keyboard-operability
-  - urn:ngm:class:assistive-technology
-  - urn:ngm:class:user-research
 enables:
   - urn:ngm:class:disability-inclusion
   - urn:ngm:class:equitable-access
@@ -43,9 +39,8 @@ enables:
   - urn:ngm:class:market-expansion
   - urn:ngm:class:usability
   - urn:ngm:class:regulatory-compliance
-  - urn:ngm:class:usability
 dependsOn:
-  - urn:ngm:class:web-standards
+  - urn:ngm:class:web-standard
   - urn:ngm:class:operating-system-accessibility-apis
   - urn:ngm:class:assistive-technology-ecosystem
   - urn:ngm:class:human-factors-research
@@ -79,7 +74,6 @@ supports:
   - urn:ngm:class:switch-users
   - urn:ngm:class:eye-tracking-users
   - urn:ngm:class:voice-control-users
-  - urn:ngm:class:accessibility-captioning
   - urn:ngm:class:cognitively-diverse-users
 standardizedBy:
   - urn:ngm:class:en-301-549
@@ -95,9 +89,11 @@ relatedTo:
   - urn:ngm:class:user-experience
   - urn:ngm:class:privacy
   - urn:ngm:class:safety
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:cognitive-load
+  - urn:ngm:class:user-interface-design
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Accessibility
 
-Accessibility is the systematic property of digital products, services, environments and information systems being perceivable, operable, understandable and robust (POUR) for the widest possible range of users including those with permanent disabilities temporary impairments (broken arm, post-sur...
+Accessibility is the quality of a digital product, service or environment that lets people across the widest range of abilities, whether they live with permanent disabilities, temporary impairments or situational limits, perceive, operate, understand and rely on it, directly or through assistive technologies. On the web it is organised around the four WCAG principles of perceivable, operable, understandable and robust content, and it is required by instruments such as the UK Equality Act 2010, the US Section 508 and the European standard EN 301 549.

@@ -12,7 +12,6 @@ is-a:
 hasPart:
   - urn:ngm:class:action-recognition
   - urn:ngm:class:behavior-analysis
-  - urn:ngm:class:action-recognition
   - urn:ngm:class:environment-response
   - urn:ngm:class:adaptive-reinforcement
 requires:
@@ -24,7 +23,6 @@ enables:
   - urn:ngm:class:adaptive-virtual-experience
   - urn:ngm:class:personalized-interaction
   - urn:ngm:class:behavioral-learning
-  - urn:ngm:class:adaptive-virtual-experience
   - urn:ngm:class:dynamic-adjustment
 dependsOn:
   - urn:ngm:class:machine-learning

@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "MQTT (Message Queuing Telemetry Transport) is a lightweight publish-subscribe messaging protocol standardised as ISO/IEC 20922 and OASIS MQTT 5.0, designed for constrained devices and low-bandwidth or unreliable networks with minimal protocol overhead. Clients connect to a central broker that routes messages hierarchically by topic string; publishers post payloads to topic endpoints and subscribers receive all messages matching wildcard-capable topic filters. MQTT defines three quality-of-service levels\u2014at most once (QoS 0), at least once (QoS 1), and exactly once (QoS 2)\u2014enabling integrators to balance delivery guarantees against network and compute cost across heterogeneous deployments spanning embedded microcontrollers to cloud-scale brokers.",
+  "definition": "MQTT (Message Queuing Telemetry Transport) is a lightweight, binary, client-server publish/subscribe messaging protocol for connecting constrained devices over low-bandwidth or unreliable networks. Clients exchange messages through a central broker, addressing them by hierarchical topic names rather than by recipient. It is an OASIS standard, with version 3.1.1 also published as ISO/IEC 20922, and is widely used for telemetry and device messaging in the Internet of Things.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:infra-network-and-comms",
@@ -57,14 +57,6 @@
       {
         "id": "urn:ngm:class:event-driven-architecture",
         "label": "Event Driven Architecture"
-      },
-      {
-        "id": "urn:ngm:class:real-time-streaming",
-        "label": "Real-Time Data Streaming"
-      },
-      {
-        "id": "urn:ngm:class:telemetry-and-analytics",
-        "label": "Telemetry and Analytics"
       }
     ],
     "dependsOn": [
@@ -113,10 +105,6 @@
       {
         "id": "urn:ngm:class:inference",
         "label": "Machine Learning Inference"
-      },
-      {
-        "id": "urn:ngm:class:inference",
-        "label": "Machine Learning Inference"
       }
     ],
     "uses": [
@@ -125,16 +113,12 @@
         "label": "Communication Protocol"
       },
       {
-        "id": "urn:ngm:class:tcp-ip",
-        "label": "TCP-IP"
+        "id": "urn:ngm:class:internet-protocol-suite",
+        "label": "Internet Protocol Suite"
       },
       {
-        "id": "urn:ngm:class:web-sockets",
-        "label": "WebSockets"
-      },
-      {
-        "id": "urn:ngm:class:transport-layer-security",
-        "label": "TLS/SSL"
+        "id": "urn:ngm:class:web-socket",
+        "label": "WebSocket"
       },
       {
         "id": "urn:ngm:class:transport-layer-security",
@@ -165,10 +149,6 @@
         "label": "OASIS Open"
       },
       {
-        "id": "urn:ngm:class:oasis",
-        "label": "OASIS Open"
-      },
-      {
         "id": "urn:ngm:class:iso-iec-20922",
         "label": "ISO/IEC 20922"
       }
@@ -176,7 +156,7 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:data-serialization",
+        "id": "urn:ngm:class:serialisation",
         "label": "Data Serialisation"
       },
       {
@@ -186,10 +166,6 @@
       {
         "id": "urn:ngm:class:sparkplug-b",
         "label": "Sparkplug B"
-      },
-      {
-        "id": "urn:ngm:class:data-serialization",
-        "label": "Data Serialisation"
       }
     ]
   },
@@ -290,6 +266,10 @@
         "label": "Distributed Collaboration"
       },
       {
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
+      },
+      {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
       },
@@ -298,16 +278,12 @@
         "label": "Spatial Computing"
       },
       {
+        "id": "urn:ngm:class:technology-ecosystem",
+        "label": "Technology Ecosystem"
+      },
+      {
         "id": "urn:ngm:class:autonomous-system",
         "label": "Autonomous System"
-      },
-      {
-        "id": "urn:ngm:class:decision-support",
-        "label": "Decision Support"
-      },
-      {
-        "id": "urn:ngm:class:intelligent-automation",
-        "label": "Intelligent Automation"
       }
     ],
     "contrastsWith": [
@@ -338,6 +314,12 @@
         "label": "Telecollaboration"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:fault-tolerance",
@@ -358,8 +340,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -384,16 +366,16 @@
         "label": "Edge Computing"
       },
       {
-        "id": "urn:ngm:class:microservices",
-        "label": "Microservices"
+        "id": "urn:ngm:class:infra-computing-and-cloud",
+        "label": "Computing and Cloud"
       },
       {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
+        "id": "urn:ngm:class:infrastructure-as-code",
+        "label": "Infrastructure as Code"
       },
       {
-        "id": "urn:ngm:class:ai-technique",
-        "label": "AI Technique"
+        "id": "urn:ngm:class:kubernetes",
+        "label": "Kubernetes"
       }
     ]
   },
@@ -428,5 +410,97 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/MQTT"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://www.oasis-open.org/standard/mqttv3-1-1/"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://cdn.standards.iteh.ai/sist-preview/69466/df73d37e74714900baefd1c4426fc242/ISO-IEC-20922-2016.pdf"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://docs.oasis-open.org/mqtt/mqtt/v5.0/mqtt-v5.0.html"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://groups.oasis-open.org/communities/community-home/digestviewer?communitykey=99c86e3a-593c-4448-b7c5-018dc7d3f2f6"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://mqtt.org/mqtt-specification/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://hivebook.wiki/wiki/mqtt-sn-mqtt-for-sensor-networks-udp"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.oasis-open.org/committees/mqtt/charter.php"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://committee.iso.org/standard/86204.html?browse=tc"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://newsroom.eclipse.org/news/announcements/eclipse-foundation-announces-sparkplug-international-standard-%E2%80%9Cplug-and-play%E2%80%9D"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://mosquitto.org/blog/2026/01/version-2-1-0-released/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://mosquitto.org/blog/2026/11/version-2-1-3-released/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://github.com/eclipse-mosquitto/mosquitto/blob/master/ChangeLog.txt"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.emqx.com/en/blog/adopting-business-source-license-to-accelerate-mqtt-and-ai-innovation"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://docs.emqx.com/en/emqx/latest/release-notes/eol-ee.html"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://docs.emqx.com/en/emqx/latest/develop/mqtt-over-quic/introduction.html"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.emqx.com/mqtt-for-ai/mqtt-quic/"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://docs.emqx.com/en/emqx/latest/emqx-ai/mcp-over-mqtt/overview.html"
+    }
+  ]
 }

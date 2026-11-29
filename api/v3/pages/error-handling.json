@@ -79,8 +79,8 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       }
     ],
     "uses": [],
@@ -106,12 +106,8 @@
         "label": "Debugging"
       },
       {
-        "id": "urn:ngm:class:testing",
-        "label": "Testing"
-      },
-      {
-        "id": "urn:ngm:class:software-engineering",
-        "label": "Software Engineering"
+        "id": "urn:ngm:class:software-testing",
+        "label": "Software Testing"
       }
     ]
   },
@@ -149,32 +145,32 @@
         "label": "Cloud Computing"
       },
       {
+        "id": "urn:ngm:class:containerisation",
+        "label": "Containerisation"
+      },
+      {
+        "id": "urn:ngm:class:content-delivery-network",
+        "label": "Content Delivery Network"
+      },
+      {
         "id": "urn:ngm:class:data-storage",
         "label": "Data Storage"
+      },
+      {
+        "id": "urn:ngm:class:distributed-computing",
+        "label": "Distributed Computing"
+      },
+      {
+        "id": "urn:ngm:class:edge-computing",
+        "label": "Edge Computing"
       },
       {
         "id": "urn:ngm:class:identity-management",
         "label": "Identity Management"
       },
       {
-        "id": "urn:ngm:class:networking",
-        "label": "Networking"
-      },
-      {
-        "id": "urn:ngm:class:security",
-        "label": "Security"
-      },
-      {
-        "id": "urn:ngm:class:software-engineering",
-        "label": "Software Engineering"
-      },
-      {
-        "id": "urn:ngm:class:code-generation",
-        "label": "Code Generation"
-      },
-      {
-        "id": "urn:ngm:class:continuous-integration",
-        "label": "Continuous Integration"
+        "id": "urn:ngm:class:load-balancing",
+        "label": "Load Balancing"
       }
     ],
     "requires": [
@@ -225,6 +221,10 @@
         "label": "Distributed Collaboration"
       },
       {
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
+      },
+      {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
       },
@@ -233,16 +233,12 @@
         "label": "Spatial Computing"
       },
       {
+        "id": "urn:ngm:class:technology-ecosystem",
+        "label": "Technology Ecosystem"
+      },
+      {
         "id": "urn:ngm:class:api-gateway",
         "label": "API Gateway"
-      },
-      {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
-      },
-      {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
       }
     ],
     "contrastsWith": [
@@ -291,6 +287,10 @@
     ],
     "uses": [
       {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      },
+      {
         "id": "urn:ngm:class:containerisation",
         "label": "Containerisation"
       },
@@ -331,8 +331,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       },
       {
         "id": "urn:ngm:class:ieee-std-730",
@@ -365,28 +365,28 @@
         "label": "Edge Computing"
       },
       {
+        "id": "urn:ngm:class:infra-computing-and-cloud",
+        "label": "Computing and Cloud"
+      },
+      {
+        "id": "urn:ngm:class:infrastructure-as-code",
+        "label": "Infrastructure as Code"
+      },
+      {
+        "id": "urn:ngm:class:kubernetes",
+        "label": "Kubernetes"
+      },
+      {
         "id": "urn:ngm:class:microservices",
         "label": "Microservices"
       },
       {
-        "id": "urn:ngm:class:cloud-infrastructure",
-        "label": "Cloud Infrastructure"
+        "id": "urn:ngm:class:platform-engineering",
+        "label": "Platform Engineering"
       },
       {
-        "id": "urn:ngm:class:distributed-system",
-        "label": "Distributed System"
-      },
-      {
-        "id": "urn:ngm:class:domain-driven-design",
-        "label": "Domain-Driven Design"
-      },
-      {
-        "id": "urn:ngm:class:infra-legal-and-regulatory",
-        "label": "Legal and Regulatory"
-      },
-      {
-        "id": "urn:ngm:class:refactoring",
-        "label": "Refactoring"
+        "id": "urn:ngm:class:site-reliability-engineering",
+        "label": "Site Reliability Engineering"
       }
     ]
   },
@@ -405,8 +405,8 @@
       "label": "Agent-to-Agent Protocol"
     },
     {
-      "slug": "agent2-agent-protocol-google-2025",
-      "label": "Agent2Agent Protocol (Google 2025)"
+      "slug": "agent2-agent-protocol",
+      "label": "Agent2Agent Protocol"
     },
     {
       "slug": "data-pipeline",

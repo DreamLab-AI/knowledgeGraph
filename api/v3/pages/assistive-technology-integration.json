@@ -4,18 +4,18 @@
   "slug": "assistive-technology-integration",
   "public": true,
   "classIri": "urn:ngm:class:assistive-technology-integration",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Assistive Technology Integration is the practice of embedding tools, software, and hardware designed to support people with disabilities into digital systems, applications, and physical environments so that those individuals can access and interact with technology equitably. It encompasses screen readers, alternative input devices, augmentative communication systems, and adaptive interfaces, requiring compliance with accessibility standards and universal design principles. Effective integration ensures that assistive technologies interoperate seamlessly with underlying platforms rather than operating as bolt-on afterthoughts. The discipline spans hardware-software co-design, API compatibility, and user-centred testing with disabled communities.",
+  "definition": "Assistive technology integration is the engineering and design practice of making digital systems, devices and environments work reliably with the tools disabled people use to access them, such as screen readers, switches, eye trackers, captioning and communication aids. It combines platform accessibility interfaces, semantic markup, standards conformance and testing with disabled users, so that assistive tools are supported by the underlying product instead of added afterwards.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:accessibility",
@@ -42,10 +42,6 @@
       {
         "id": "urn:ngm:class:accessibility-captioning",
         "label": "Accessibility Captioning"
-      },
-      {
-        "id": "urn:ngm:class:audio-description",
-        "label": "Audio Description"
       },
       {
         "id": "urn:ngm:class:alternative-text",
@@ -122,8 +118,8 @@
         "label": "Gesture Recognition"
       },
       {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       },
       {
         "id": "urn:ngm:class:multimodal-interaction",
@@ -135,7 +131,7 @@
       },
       {
         "id": "urn:ngm:class:real-time-processing",
-        "label": "Real Time Processing"
+        "label": "Real-time Processing"
       }
     ],
     "implements": [
@@ -177,8 +173,8 @@
         "label": "Accessibility Audit Tool"
       },
       {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       },
       {
         "id": "urn:ngm:class:large-language-model",
@@ -232,20 +228,12 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:universal-design",
-        "label": "Universal Design"
-      },
-      {
         "id": "urn:ngm:class:accessibility-standard",
         "label": "Accessibility Standard"
       },
       {
         "id": "urn:ngm:class:human-computer-interaction",
         "label": "Human Computer Interaction"
-      },
-      {
-        "id": "urn:ngm:class:inclusive-design",
-        "label": "Inclusive Design"
       },
       {
         "id": "urn:ngm:class:multimodal-ai-architecture-ai",
@@ -268,8 +256,8 @@
         "label": "OpenXR"
       },
       {
-        "id": "urn:ngm:class:augmented-reality-ar",
-        "label": "Augmented Reality (AR)"
+        "id": "urn:ngm:class:augmented-reality",
+        "label": "Augmented Reality"
       },
       {
         "id": "urn:ngm:class:extended-reality-xr",
@@ -368,11 +356,6 @@
       "id": "urn:ngm:class:robotics",
       "label": "Robotics",
       "slug": "robotics"
-    },
-    {
-      "id": "urn:ngm:class:roboticsdomain",
-      "label": "RoboticsDomain",
-      "slug": "roboticsdomain"
     },
     {
       "id": "urn:ngm:class:artificial-intelligence",
@@ -526,8 +509,8 @@
         "label": "Operating System Accessibility APIs"
       },
       {
-        "id": "urn:ngm:class:web-standards",
-        "label": "Web Standards"
+        "id": "urn:ngm:class:web-standard",
+        "label": "Web Standard"
       },
       {
         "id": "urn:ngm:class:biomechanics",
@@ -616,12 +599,12 @@
         "label": "Software Engineering"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
-      },
-      {
         "id": "urn:ngm:class:algorithmic-bias",
         "label": "Algorithmic Bias"
+      },
+      {
+        "id": "urn:ngm:class:fairness",
+        "label": "Fairness"
       },
       {
         "id": "urn:ngm:class:spatial-computing",
@@ -762,6 +745,10 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:cognitive-load",
+        "label": "Cognitive Load"
+      },
+      {
         "id": "urn:ngm:class:disability-rights",
         "label": "Disability Rights"
       },
@@ -788,10 +775,6 @@
       {
         "id": "urn:ngm:class:user-experience",
         "label": "User Experience"
-      },
-      {
-        "id": "urn:ngm:class:design-thinking",
-        "label": "Design Thinking"
       }
     ]
   },
@@ -901,8 +884,8 @@
       "label": "Computer Vision"
     },
     {
-      "slug": "speech-recognition",
-      "label": "Speech Recognition"
+      "slug": "automatic-speech-recognition",
+      "label": "Automatic Speech Recognition"
     },
     {
       "slug": "digital-equity",
@@ -987,8 +970,8 @@
   ],
   "backlinks": [
     {
-      "slug": "accessibility-standards",
-      "label": "Accessibility Standards"
+      "slug": "accessibility-standard",
+      "label": "Accessibility Standard"
     },
     {
       "slug": "accessible-design",
@@ -1003,5 +986,127 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.who.int/news-room/fact-sheets/detail/assistive-technology"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://iris.who.int/bitstream/handle/10665/365268/9789240049178-eng.pdf"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://www.w3.org/WAI/standards-guidelines/aria/"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/wai-aria-1.3/"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://w3c.github.io/charter-drafts/2027/aria-wg.html"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://webaim.org/projects/screenreadersurvey10/"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://www.legislation.gov.uk/ukpga/2010/15/section/20"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.legislation.gov.uk/ukpga/2010/15/notes/division/3/16/19"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://www.ada.gov/assets/pdfs/web-rule.pdf"
+    },
+    {
+      "id": "10",
+      "rel": "standard",
+      "resource": "https://www.govinfo.gov/content/pkg/FR-2026-04-20/html/2026-07663.htm"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://accessible-eu-centre.ec.europa.eu/content-corner/news/european-accessibility-standard-en-301-549-has-been-updated-2026-09-07_en"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://nda.ie/news/en301549-published"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.levelaccess.com/compliance-overview/en-301-549-compliance/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://accessibilitycertified.eu/knowledge/law/"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/guidance/accessibility-requirements-for-public-sector-websites-and-apps"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/guidance/accessibility-monitoring-how-we-test"
+    },
+    {
+      "id": "17",
+      "rel": "standard",
+      "resource": "https://www.w3.org/WAI/news/2025-10-21/wcag22-iso/"
+    },
+    {
+      "id": "18",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/wcag-3.0/"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.bemyeyes.com/news/announcing-be-my-ai-soon-available-for-hundreds-of-thousands-of-be-my-eyes-users/"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://aiforcause.org/stories/be-my-eyes-ai-vision-assistant"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://images.apple.com/newsroom/2026/05/apple-unveils-new-accessibility-features-and-updates-with-apple-intelligence/"
+    },
+    {
+      "id": "22",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/xaur/"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://www.disabilityinnovation.com/who-we-are"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://www.ftc.gov/news-events/news/press-releases/2025/04/ftc-approves-final-order-requiring-accessibe-pay-1-million"
+    }
+  ]
 }

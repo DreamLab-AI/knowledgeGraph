@@ -15,7 +15,7 @@ enables:
   - urn:ngm:class:home-automation
   - urn:ngm:class:iot-device
 implements:
-  - urn:ngm:class:mesh-networking
+  - urn:ngm:class:mesh-network
   - urn:ngm:class:wireless-protocol
 contrastsWith:
   - urn:ngm:class:zigbee

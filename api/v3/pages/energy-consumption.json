@@ -48,10 +48,6 @@
       {
         "id": "urn:ngm:class:cooling-system",
         "label": "Cooling Systems"
-      },
-      {
-        "id": "urn:ngm:class:cooling-system",
-        "label": "Cooling Systems"
       }
     ],
     "enables": [
@@ -91,16 +87,12 @@
         "label": "AI Model Training"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       },
       {
         "id": "urn:ngm:class:edge-computing",
         "label": "Edge Computing"
-      },
-      {
-        "id": "urn:ngm:class:model-training",
-        "label": "AI Model Training"
       }
     ],
     "uses": [],
@@ -128,10 +120,6 @@
       {
         "id": "urn:ngm:class:renewable-energy",
         "label": "Renewable Energy"
-      },
-      {
-        "id": "urn:ngm:class:computational-complexity-theory",
-        "label": "Computational Complexity"
       },
       {
         "id": "urn:ngm:class:computational-complexity-theory",
@@ -328,8 +316,8 @@
         "label": "Federated Learning"
       },
       {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       },
       {
         "id": "urn:ngm:class:ai-governance-and-ethics",
@@ -350,6 +338,12 @@
       {
         "id": "urn:ngm:class:data",
         "label": "Data"
+      }
+    ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -404,8 +398,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -487,8 +481,8 @@
       "label": "Proof Of Work"
     },
     {
-      "slug": "semiconductor-fabrication",
-      "label": "Semiconductor Fabrication"
+      "slug": "semiconductor-manufacturing",
+      "label": "Semiconductor Manufacturing"
     }
   ],
   "reviewBinding": {

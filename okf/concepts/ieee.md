@@ -16,12 +16,11 @@ hasPart:
   - urn:ngm:class:ieee-754
   - urn:ngm:class:ieee-1588-ptp
   - urn:ngm:class:ieee-standards-association
-  - urn:ngm:class:ieee-1588-ptp
 requires:
   - urn:ngm:class:consensus-process
   - urn:ngm:class:technical-committee
 enables:
-  - urn:ngm:class:technical-standards
+  - urn:ngm:class:technical-standard
   - urn:ngm:class:interoperability-standard
   - urn:ngm:class:wireless-networking
   - urn:ngm:class:time-sensitive-networking
@@ -35,8 +34,6 @@ supports:
   - urn:ngm:class:autonomous-system
   - urn:ngm:class:quantum-computing
   - urn:ngm:class:cybersecurity
-  - urn:ngm:class:autonomous-system
-  - urn:ngm:class:quantum-computing
 relatedTo:
   - urn:ngm:class:ietf
   - urn:ngm:class:iso

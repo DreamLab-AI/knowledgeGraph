@@ -9,7 +9,7 @@ maturity: mature
 quality: 0.62
 is-a:
   - urn:ngm:class:infrastructure
-  - urn:ngm:class:networking-infrastructure
+  - urn:ngm:class:network-infrastructure
 hasPart:
   - urn:ngm:class:network-switch
   - urn:ngm:class:wireless-access-point
@@ -27,13 +27,12 @@ bridgesTo:
 uses:
   - urn:ngm:class:ethernet
   - urn:ngm:class:wi-fi
-  - urn:ngm:class:tcp-ip
+  - urn:ngm:class:internet-protocol-suite
 supports:
   - urn:ngm:class:edge-computing
   - urn:ngm:class:internet-of-things
   - urn:ngm:class:high-performance-computing
 standardizedBy:
-  - urn:ngm:class:ieee-802-x
   - urn:ngm:class:ieee-802-x
 partOf:
   - urn:ngm:class:network-infrastructure

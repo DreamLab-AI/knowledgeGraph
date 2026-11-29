@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "An autoregressive model generates sequences by predicting each element conditioned on all previously generated elements, thereby factorising the joint probability distribution of a sequence into an ordered product of conditional distributions via the chain rule of probability. This approach yields exact log-likelihoods and a straightforward maximum-likelihood training objective, making it the dominant paradigm for large language models, neural audio synthesis, and image generation. Inference is inherently sequential \u2014 each token must be sampled before the next can be computed \u2014 creating a fundamental latency trade-off relative to parallel decoding strategies. Modern architectures such as the Transformer exploit masked self-attention to parallelise training while preserving the strictly left-to-right conditional structure at inference time.",
+  "definition": "An autoregressive model is a probabilistic generative model that represents the joint distribution of a sequence as an ordered product of conditional distributions, each element being predicted from the elements that precede it. Because the factorisation follows from the chain rule of probability, it is exact, gives a tractable likelihood and is trained by maximum likelihood. The approach underlies most large language models, as well as many systems for audio, images, code and time series.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:generative-model",
@@ -50,6 +50,14 @@
       {
         "id": "urn:ngm:class:key-value-cache",
         "label": "Key-Value Cache"
+      },
+      {
+        "id": "urn:ngm:class:token-embedding",
+        "label": "Token Embedding"
+      },
+      {
+        "id": "urn:ngm:class:positional-encoding",
+        "label": "Positional Encoding"
       }
     ],
     "requires": [
@@ -66,16 +74,16 @@
         "label": "Chain Rule of Probability"
       },
       {
-        "id": "urn:ngm:class:tokenization",
-        "label": "Tokenisation"
-      },
-      {
         "id": "urn:ngm:class:training-data",
         "label": "Training Data"
       },
       {
         "id": "urn:ngm:class:gpu-computing",
         "label": "GPU Computing"
+      },
+      {
+        "id": "urn:ngm:class:backpropagation",
+        "label": "Backpropagation"
       }
     ],
     "enables": [
@@ -172,10 +180,6 @@
       {
         "id": "urn:ngm:class:generative-adversarial-network",
         "label": "Generative Adversarial Network"
-      },
-      {
-        "id": "urn:ngm:class:masked-language-modelling",
-        "label": "Masked Language Model"
       }
     ],
     "bridgesTo": [
@@ -198,8 +202,8 @@
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
         "id": "urn:ngm:class:self-attention",
@@ -244,12 +248,16 @@
         "label": "In-Context Learning"
       },
       {
-        "id": "urn:ngm:class:chain-of-thought-reasoning",
+        "id": "urn:ngm:class:chain-of-thought",
         "label": "Chain-of-Thought Reasoning"
       },
       {
         "id": "urn:ngm:class:retrieval-augmented-generation",
         "label": "Retrieval-Augmented Generation"
+      },
+      {
+        "id": "urn:ngm:class:tool-use",
+        "label": "Tool Use"
       }
     ],
     "standardizedBy": [
@@ -437,10 +445,6 @@
         "label": "Probability Distribution"
       },
       {
-        "id": "urn:ngm:class:backpropagation",
-        "label": "Backpropagation"
-      },
-      {
         "id": "urn:ngm:class:latent-space",
         "label": "Latent Space"
       },
@@ -453,12 +457,16 @@
         "label": "Automatic Differentiation"
       },
       {
-        "id": "urn:ngm:class:computational-graph",
-        "label": "Computational Graph"
+        "id": "urn:ngm:class:computation-graph",
+        "label": "Computation Graph"
       },
       {
         "id": "urn:ngm:class:measure-theory",
         "label": "Measure Theory"
+      },
+      {
+        "id": "urn:ngm:class:monte-carlo-methods",
+        "label": "Monte Carlo Methods"
       }
     ],
     "enables": [
@@ -469,6 +477,14 @@
       {
         "id": "urn:ngm:class:data-augmentation",
         "label": "Data Augmentation"
+      },
+      {
+        "id": "urn:ngm:class:generative-ai",
+        "label": "Generative AI"
+      },
+      {
+        "id": "urn:ngm:class:synthetic-data",
+        "label": "Synthetic Data"
       },
       {
         "id": "urn:ngm:class:drug-discovery",
@@ -483,19 +499,15 @@
         "label": "Natural Language Generation"
       },
       {
-        "id": "urn:ngm:class:synthetic-data",
-        "label": "Synthetic Data"
-      },
-      {
         "id": "urn:ngm:class:text-to-image",
         "label": "Text-to-Image"
-      },
-      {
-        "id": "urn:ngm:class:video-generation",
-        "label": "Video Generation"
       }
     ],
     "dependsOn": [
+      {
+        "id": "urn:ngm:class:backpropagation",
+        "label": "Backpropagation"
+      },
       {
         "id": "urn:ngm:class:deep-learning",
         "label": "Deep Learning"
@@ -507,10 +519,6 @@
       {
         "id": "urn:ngm:class:unsupervised-learning",
         "label": "Unsupervised Learning"
-      },
-      {
-        "id": "urn:ngm:class:backpropagation",
-        "label": "Backpropagation"
       },
       {
         "id": "urn:ngm:class:computational-statistics",
@@ -530,6 +538,14 @@
       }
     ],
     "implements": [
+      {
+        "id": "urn:ngm:class:self-supervised-learning",
+        "label": "Self-Supervised Learning"
+      },
+      {
+        "id": "urn:ngm:class:unsupervised-learning",
+        "label": "Unsupervised Learning"
+      },
       {
         "id": "urn:ngm:class:bayes-theorem",
         "label": "Bayes Theorem"
@@ -553,14 +569,6 @@
       {
         "id": "urn:ngm:class:message-passing",
         "label": "Message Passing"
-      },
-      {
-        "id": "urn:ngm:class:score-matching",
-        "label": "Score Matching"
-      },
-      {
-        "id": "urn:ngm:class:variational-inference",
-        "label": "Variational Inference"
       }
     ],
     "contrastsWith": [
@@ -599,39 +607,43 @@
     ],
     "bridgesTo": [
       {
+        "id": "urn:ngm:class:artificial-intelligence",
+        "label": "Artificial Intelligence"
+      },
+      {
+        "id": "urn:ngm:class:c2-pa",
+        "label": "C2PA"
+      },
+      {
         "id": "urn:ngm:class:content-creation",
         "label": "Content Creation"
       },
       {
-        "id": "urn:ngm:class:synthetic-data",
-        "label": "Synthetic Data"
+        "id": "urn:ngm:class:copyright",
+        "label": "Copyright"
       },
       {
-        "id": "urn:ngm:class:governance",
-        "label": "Governance"
+        "id": "urn:ngm:class:diffusion-model",
+        "label": "Diffusion Model"
       },
       {
-        "id": "urn:ngm:class:privacy-preserving-machine-learning",
-        "label": "Privacy-Preserving Machine Learning"
+        "id": "urn:ngm:class:eu-ai-act",
+        "label": "EU AI Act"
       },
       {
-        "id": "urn:ngm:class:synthetic-media",
-        "label": "Synthetic Media"
+        "id": "urn:ngm:class:generative-adversarial-network",
+        "label": "Generative Adversarial Network"
       },
       {
-        "id": "urn:ngm:class:assimilation",
-        "label": "Assimilation"
-      },
-      {
-        "id": "urn:ngm:class:causal-inference",
-        "label": "Causal Inference"
-      },
-      {
-        "id": "urn:ngm:class:decision-theory",
-        "label": "Decision Theory"
+        "id": "urn:ngm:class:robotics",
+        "label": "Robotics"
       }
     ],
     "uses": [
+      {
+        "id": "urn:ngm:class:maximum-likelihood-estimation",
+        "label": "Maximum Likelihood Estimation"
+      },
       {
         "id": "urn:ngm:class:attention-mechanism",
         "label": "Attention Mechanism"
@@ -659,10 +671,6 @@
       {
         "id": "urn:ngm:class:score-matching",
         "label": "Score Matching"
-      },
-      {
-        "id": "urn:ngm:class:stochastic-gradient-descent",
-        "label": "Stochastic Gradient Descent"
       }
     ],
     "supports": [
@@ -757,36 +765,36 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:foundation-model",
-        "label": "Foundation Model"
-      },
-      {
-        "id": "urn:ngm:class:reinforcement-learning-from-human-feedback",
-        "label": "Reinforcement Learning from Human Feedback"
-      },
-      {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
-      },
-      {
-        "id": "urn:ngm:class:consistency-distillation",
-        "label": "Consistency Distillation"
-      },
-      {
         "id": "urn:ngm:class:density-estimation",
         "label": "Density Estimation"
       },
       {
-        "id": "urn:ngm:class:flow-matching",
-        "label": "Flow Matching"
+        "id": "urn:ngm:class:foundation-model",
+        "label": "Foundation Model"
+      },
+      {
+        "id": "urn:ngm:class:generative-ai",
+        "label": "Generative AI"
       },
       {
         "id": "urn:ngm:class:large-language-model",
         "label": "Large Language Model"
       },
       {
-        "id": "urn:ngm:class:representation-learning",
-        "label": "Representation Learning"
+        "id": "urn:ngm:class:latent-variable-model",
+        "label": "Latent Variable Model"
+      },
+      {
+        "id": "urn:ngm:class:reinforcement-learning-from-human-feedback",
+        "label": "Reinforcement Learning from Human Feedback"
+      },
+      {
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
+      },
+      {
+        "id": "urn:ngm:class:consistency-distillation",
+        "label": "Consistency Distillation"
       }
     ]
   },
@@ -800,7 +808,7 @@
       "label": "Language Model"
     },
     {
-      "slug": "transformer",
+      "slug": "transformer-architecture",
       "label": "Transformer"
     },
     {
@@ -838,20 +846,32 @@
       "label": "Deep Generative Model"
     },
     {
-      "slug": "diffusion-models",
-      "label": "Diffusion Models"
+      "slug": "diffusion-model",
+      "label": "Diffusion Model"
     },
     {
-      "slug": "generative-adversarial-networks",
-      "label": "Generative Adversarial Networks"
+      "slug": "energy-based-model",
+      "label": "Energy-Based Model"
+    },
+    {
+      "slug": "generative-adversarial-network",
+      "label": "Generative Adversarial Network"
+    },
+    {
+      "slug": "negative-log-likelihood",
+      "label": "Negative Log-Likelihood"
+    },
+    {
+      "slug": "residual-vector-quantisation",
+      "label": "Residual Vector Quantisation"
     },
     {
       "slug": "stochastic-process",
       "label": "Stochastic Process"
     },
     {
-      "slug": "variational-autoencoders",
-      "label": "Variational Autoencoders"
+      "slug": "variational-autoencoder",
+      "label": "Variational Autoencoder"
     },
     {
       "slug": "wave-net",
@@ -862,5 +882,227 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1508.07909"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1706.03762"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2104.09864"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2305.13245"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1506.03099"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1904.09751"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1308.0850"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1409.3215"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1609.03499"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1601.06759"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://cdn.openai.com/research-covers/language-unsupervised/language_understanding_paper.pdf"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://cdn.openai.com/better-language-models/language_models_are_unsupervised_multitask_learners.pdf"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2005.14165"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2001.08361"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2203.15556"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2302.13971"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2407.21783"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2312.00752"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1705.07057"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2102.12092"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2406.11838"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2203.02155"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2305.18290"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2212.08073"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2107.03374"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1704.04110"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2201.11903"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2408.03314"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2501.12948"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2211.17192"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2302.01318"
+    },
+    {
+      "id": "32",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2309.06180"
+    },
+    {
+      "id": "33",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2205.14135"
+    },
+    {
+      "id": "34",
+      "rel": "reference",
+      "resource": "https://benchlm.ai/blog/posts/diffusion-vs-autoregressive-llm"
+    },
+    {
+      "id": "35",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2502.09992"
+    },
+    {
+      "id": "36",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2506.17298"
+    },
+    {
+      "id": "37",
+      "rel": "reference",
+      "resource": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-diffusion/"
+    },
+    {
+      "id": "38",
+      "rel": "reference",
+      "resource": "https://blog.google/innovation-and-ai/technology/developers-tools/diffusion-gemma-faster-text-generation/"
+    },
+    {
+      "id": "39",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2510.27688"
+    },
+    {
+      "id": "40",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2012.07805"
+    },
+    {
+      "id": "41",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2301.10226"
+    },
+    {
+      "id": "42",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/guidelines-obligations-general-purpose-ai-providers"
+    },
+    {
+      "id": "43",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/guidelines-gpai-providers"
+    },
+    {
+      "id": "44",
+      "rel": "reference",
+      "resource": "https://www.europarl.europa.eu/RegData/etudes/ATAG/2025/772906/EPRS_ATA(2025)772906_EN.xml"
+    }
+  ]
 }

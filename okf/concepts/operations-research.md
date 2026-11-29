@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Operations Research
 resource: urn:ngm:class:operations-research
-domain: ai
+domain: artificial-intelligence
 description: Operations research (OR) is an analytical discipline that applies advanced mathematical and computational methods — including linear programming, integer optimisation, stochastic modelling, and simulation — to support decision-making in complex systems. It originated during World War II to optimise military logistics and has since expanded to industrial, financial, and humanitarian domains. OR pro
 maturity: established
 quality: 0.8

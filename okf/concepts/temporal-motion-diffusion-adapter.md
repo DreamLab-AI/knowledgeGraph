@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Temporal Motion Diffusion Adapter
 resource: urn:ngm:class:temporal-motion-diffusion-adapter
-domain: ai
+domain: artificial-intelligence
 description: "AnimateDiff is an open-source framework that inserts lightweight motion-module adapters into pre-trained text-to-image diffusion models to generate temporally consistent animated sequences without retraining the base image model. Developed by researchers at CUHK and ByteDance and released in 2023, it enables personalised diffusion model checkpoints to produce video clips by learning motion priors "
 maturity: established
 quality: 0.8
@@ -18,7 +18,7 @@ enables:
   - urn:ngm:class:animation-technique
   - urn:ngm:class:image-to-image-translation
 contrastsWith:
-  - urn:ngm:class:motion-capture-technology
+  - urn:ngm:class:motion-capture
 uses:
   - urn:ngm:class:fine-tuning
   - urn:ngm:class:motion-capture

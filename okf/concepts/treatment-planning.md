@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Treatment Planning
 resource: urn:ngm:class:treatment-planning
-domain: ai
+domain: artificial-intelligence
 description: "The clinical process of deciding how a patient's condition will be treated: integrating diagnosis, imaging, patient history, and evidence-based guidelines into a specific course of therapy with defined goals, doses, sequencing, and review points; in domains such as radiotherapy and surgery it is a quantitative, imaging-driven activity that medical image analysis and medical imaging AI systems supp"
 maturity: mature
 quality: 0.8

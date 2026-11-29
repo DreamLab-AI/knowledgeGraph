@@ -28,12 +28,9 @@ contrastsWith:
   - urn:ngm:class:nist
   - urn:ngm:class:federal-information-processing-standards
   - urn:ngm:class:iso-iec
-  - urn:ngm:class:nist
-  - urn:ngm:class:iso-iec
 bridgesTo:
   - urn:ngm:class:ai-trustworthiness
   - urn:ngm:class:iot-security
-  - urn:ngm:class:quantum-computing
   - urn:ngm:class:quantum-computing
 uses:
   - urn:ngm:class:measurement-science
@@ -42,7 +39,6 @@ supports:
   - urn:ngm:class:nist
   - urn:ngm:class:federal-information-processing-standards
   - urn:ngm:class:risk-management-framework
-  - urn:ngm:class:nist
 standardizedBy:
   - urn:ngm:class:nist
 partOf:

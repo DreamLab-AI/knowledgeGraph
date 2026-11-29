@@ -15,8 +15,6 @@ hasPart:
   - urn:ngm:class:message-queue
   - urn:ngm:class:verification
   - urn:ngm:class:message-passing
-  - urn:ngm:class:verification
-  - urn:ngm:class:code-execution
 requires:
   - urn:ngm:class:message-authentication
   - urn:ngm:class:relay-network
@@ -28,19 +26,18 @@ enables:
   - urn:ngm:class:state-synchronisation
   - urn:ngm:class:decentralised-computation
   - urn:ngm:class:cross-chain-asset-transfer
-  - urn:ngm:class:cross-chain-communication
   - urn:ngm:class:asset-movement
 dependsOn:
   - urn:ngm:class:smart-contract
   - urn:ngm:class:consensus-mechanism
 implements:
-  - urn:ngm:class:ibc
+  - urn:ngm:class:inter-blockchain-communication
 contrastsWith:
   - urn:ngm:class:atomic-swap
   - urn:ngm:class:centralised-bridge
 bridgesTo:
-  - urn:ngm:class:ai-agent-system
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:ai-agent
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:decentralised-computation
 uses:
   - urn:ngm:class:merkle-proof

@@ -43,10 +43,6 @@
         "label": "Earth Observation Processing"
       },
       {
-        "id": "urn:ngm:class:geodesy",
-        "label": "Geodesy"
-      },
-      {
         "id": "urn:ngm:class:mapping",
         "label": "Mapping"
       }

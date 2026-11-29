@@ -24,10 +24,6 @@
     {
       "id": "urn:ngm:class:wearable-device-integration",
       "label": "Wearable Device Integration"
-    },
-    {
-      "id": "urn:ngm:class:spatial-computing-domain",
-      "label": "Spatial Computing Domain"
     }
   ],
   "entityType": "Class",
@@ -214,8 +210,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",

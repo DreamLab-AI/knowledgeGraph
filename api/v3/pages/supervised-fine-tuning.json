@@ -225,11 +225,6 @@
       "slug": "pre-trained-model"
     },
     {
-      "id": "urn:ngm:class:machine-learning-discipline-models",
-      "label": "Machine Learning Models",
-      "slug": "machine-learning-discipline-models"
-    },
-    {
       "id": "urn:ngm:class:mathematical-science",
       "label": "Mathematical Science",
       "slug": "mathematical-science"
@@ -301,12 +296,12 @@
         "label": "Compute Infrastructure"
       },
       {
-        "id": "urn:ngm:class:data-pipeline",
-        "label": "Data Pipeline"
+        "id": "urn:ngm:class:compute-resources",
+        "label": "Compute Resource"
       },
       {
-        "id": "urn:ngm:class:distributed-computing",
-        "label": "Distributed Computing"
+        "id": "urn:ngm:class:data-pipeline",
+        "label": "Data Pipeline"
       }
     ],
     "enables": [
@@ -357,12 +352,16 @@
         "label": "Training Data"
       },
       {
-        "id": "urn:ngm:class:attention",
-        "label": "Attention"
+        "id": "urn:ngm:class:attention-mechanism",
+        "label": "Attention Mechanism"
       },
       {
         "id": "urn:ngm:class:graphical-model",
         "label": "Probabilistic Graphical Models"
+      },
+      {
+        "id": "urn:ngm:class:hyperparameter",
+        "label": "Hyperparameter"
       },
       {
         "id": "urn:ngm:class:information-theory",
@@ -371,10 +370,6 @@
       {
         "id": "urn:ngm:class:linear-algebra",
         "label": "Linear Algebra"
-      },
-      {
-        "id": "urn:ngm:class:numerical-computation",
-        "label": "Numerical Computation"
       }
     ],
     "implements": [
@@ -392,11 +387,15 @@
       },
       {
         "id": "urn:ngm:class:lo-ra-do-ra-etc",
-        "label": "LoRA DoRA etc"
+        "label": "Low-Rank Adaptation Variants"
       },
       {
         "id": "urn:ngm:class:pipeline-parallelism",
         "label": "Pipeline Parallelism"
+      },
+      {
+        "id": "urn:ngm:class:proximal-policy-optimisation",
+        "label": "Proximal Policy Optimisation"
       },
       {
         "id": "urn:ngm:class:stochastic-gradient-descent",
@@ -405,10 +404,6 @@
       {
         "id": "urn:ngm:class:tensor-parallelism",
         "label": "Tensor Parallelism"
-      },
-      {
-        "id": "urn:ngm:class:ze-ro-optimisation",
-        "label": "ZeRO Optimisation"
       }
     ],
     "contrastsWith": [
@@ -437,12 +432,12 @@
         "label": "Imitation Learning"
       },
       {
-        "id": "urn:ngm:class:multitask-learning",
-        "label": "Multitask Learning"
+        "id": "urn:ngm:class:inference",
+        "label": "Inference"
       },
       {
-        "id": "urn:ngm:class:shallow-machine-learning",
-        "label": "Shallow Machine Learning"
+        "id": "urn:ngm:class:overfitting",
+        "label": "Overfitting"
       }
     ],
     "bridgesTo": [
@@ -471,12 +466,12 @@
         "label": "Telecollaboration"
       },
       {
-        "id": "urn:ngm:class:computer-vision",
-        "label": "Computer Vision"
+        "id": "urn:ngm:class:federated-learning",
+        "label": "Federated Learning"
       },
       {
-        "id": "urn:ngm:class:natural-language-processing",
-        "label": "Natural Language Processing"
+        "id": "urn:ngm:class:reinforcement-learning",
+        "label": "Reinforcement Learning"
       }
     ],
     "uses": [
@@ -497,6 +492,10 @@
         "label": "Low-Rank Adaptation"
       },
       {
+        "id": "urn:ngm:class:batch-normalisation",
+        "label": "Batch Normalisation"
+      },
+      {
         "id": "urn:ngm:class:checkpoints",
         "label": "Checkpoints"
       },
@@ -507,28 +506,24 @@
       {
         "id": "urn:ngm:class:deep-speed",
         "label": "DeepSpeed"
-      },
-      {
-        "id": "urn:ngm:class:flash-attention",
-        "label": "Flash Attention"
       }
     ],
     "supports": [
+      {
+        "id": "urn:ngm:class:agent",
+        "label": "Agent"
+      },
       {
         "id": "urn:ngm:class:agent-frameworks",
         "label": "Agent Frameworks"
       },
       {
-        "id": "urn:ngm:class:agents",
-        "label": "Agents"
+        "id": "urn:ngm:class:benchmark-evaluation",
+        "label": "Benchmark Evaluation"
       },
       {
         "id": "urn:ngm:class:constitutional-ai-training-methodology-language-model-family",
         "label": "Constitutional AI Language Model Family"
-      },
-      {
-        "id": "urn:ngm:class:evaluation-benchmarks-and-leaderboards",
-        "label": "Evaluation benchmarks and leaderboards"
       },
       {
         "id": "urn:ngm:class:google-ai-technology-corporation-deep-mind",
@@ -539,12 +534,12 @@
         "label": "Instruction-Following Conversational AI System"
       },
       {
-        "id": "urn:ngm:class:decentralized-ai",
-        "label": "Decentralized AI"
+        "id": "urn:ngm:class:multimodal-ai-architecture-learning",
+        "label": "Multimodal Learning"
       },
       {
-        "id": "urn:ngm:class:federated-learning",
-        "label": "Federated Learning"
+        "id": "urn:ngm:class:decentralised-ai",
+        "label": "Decentralised Ai"
       }
     ],
     "standardizedBy": [
@@ -557,6 +552,14 @@
         "label": "EU AI Act"
       },
       {
+        "id": "urn:ngm:class:iso-iec-22989-2022",
+        "label": "ISO/IEC 22989"
+      },
+      {
+        "id": "urn:ngm:class:nist-ai-risk-management-framework",
+        "label": "NIST AI Risk Management Framework"
+      },
+      {
         "id": "urn:ngm:class:responsible-scaling-policy",
         "label": "Responsible Scaling Policy"
       },
@@ -565,26 +568,18 @@
         "label": "Chinchilla Scaling Laws"
       },
       {
-        "id": "urn:ngm:class:iso-iec-22989-2022",
-        "label": "ISO/IEC 22989:2022"
-      },
-      {
         "id": "urn:ngm:class:nist-ai-standards",
         "label": "NIST AI Standards"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
-      },
-      {
-        "id": "urn:ngm:class:nist-ai-risk-management-framework",
-        "label": "NIST AI Risk Management Framework"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       }
     ],
     "partOf": [
       {
-        "id": "urn:ngm:class:model-training-pipeline",
-        "label": "Model Training Pipeline"
+        "id": "urn:ngm:class:training-pipeline",
+        "label": "Training Pipeline"
       },
       {
         "id": "urn:ngm:class:artificial-intelligence",
@@ -629,12 +624,12 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
+      },
+      {
+        "id": "urn:ngm:class:ai-governance",
+        "label": "AI Governance"
       }
     ]
   },

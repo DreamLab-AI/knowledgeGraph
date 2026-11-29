@@ -20,8 +20,7 @@ dependsOn:
   - urn:ngm:class:fatf
 uses:
   - urn:ngm:class:smart-contract
-  - urn:ngm:class:smart-contracts
-  - urn:ngm:class:blockchain-application
+  - urn:ngm:class:decentralised-application
   - urn:ngm:class:cryptographic-verification
   - urn:ngm:class:aml-kyc-compliance
 supports:

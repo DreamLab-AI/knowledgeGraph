@@ -4,14 +4,14 @@ type: Class
 title: Wallet
 resource: urn:ngm:class:wallet
 domain: blockchain
-description: A software or hardware interface that stores cryptographic private keys and enables users to manage cryptocurrency assets, sign transactions, and interact with blockchain networks securely. Wallets range from hot custodial services to air-gapped hardware devices, and manage key derivation, address generation, UTXO selection, and transaction broadcasting.
+description: "A wallet is software, a hardware device or a service that creates, stores and uses the cryptographic keys controlling assets on a blockchain. It does not hold coins themselves, which exist as entries on the ledger, but produces the digital signatures that authorise transfers, derives addresses and tracks balances. Wallets differ in who holds the keys, whether they are online, and how many parties "
 maturity: established
 quality: 0.8
 is-a:
   - urn:ngm:class:network-component
 enables:
   - urn:ngm:class:decentralised-finance
-  - urn:ngm:class:blockchain-application
+  - urn:ngm:class:decentralised-application
 uses:
   - urn:ngm:class:private-key
   - urn:ngm:class:public-key-cryptography
@@ -26,9 +26,9 @@ relatedTo:
   - urn:ngm:class:digital-wallet
   - urn:ngm:class:digital-identity-wallet
   - urn:ngm:class:self-custody
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:00:00Z"}
 ---
 
 # Wallet
 
-A software or hardware interface that stores cryptographic private keys and enables users to manage cryptocurrency assets, sign transactions, and interact with blockchain networks securely. Wallets range from hot custodial services to air-gapped hardware devices, and manage key derivation, address generation, UTXO selection, and transaction broadcasting.
+A wallet is software, a hardware device or a service that creates, stores and uses the cryptographic keys controlling assets on a blockchain. It does not hold coins themselves, which exist as entries on the ledger, but produces the digital signatures that authorise transfers, derives addresses and tracks balances. Wallets differ in who holds the keys, whether they are online, and how many parties must sign.

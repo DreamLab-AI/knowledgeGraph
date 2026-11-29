@@ -54,8 +54,8 @@
         "label": "Digital Wallet"
       },
       {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       }
     ],
     "enables": [
@@ -78,8 +78,8 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:nft-standards",
-        "label": "NFT Standards"
+        "id": "urn:ngm:class:nft-standard",
+        "label": "NFT Standard"
       },
       {
         "id": "urn:ngm:class:asset-registry",
@@ -230,8 +230,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",
@@ -465,10 +465,6 @@
     {
       "slug": "digital-asset-workflow",
       "label": "Digital Asset Workflow"
-    },
-    {
-      "slug": "etsi-domain-virtual-economy",
-      "label": "ETSI_Domain_Virtual_Economy"
     },
     {
       "slug": "etsi-domain-virtual-economy",

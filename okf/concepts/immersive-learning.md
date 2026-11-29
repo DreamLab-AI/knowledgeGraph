@@ -8,7 +8,7 @@ description: Educational approaches utilising VR, AR, and metaverse technologies
 maturity: draft
 quality: 0.72
 is-a:
-  - urn:ngm:class:educational-technology
+  - urn:ngm:class:education-technology
 requires:
   - urn:ngm:class:extended-reality
   - urn:ngm:class:learning-management-system

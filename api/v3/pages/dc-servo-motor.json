@@ -68,10 +68,6 @@
       {
         "id": "urn:ngm:class:servo-amplifier",
         "label": "Servo Amplifier"
-      },
-      {
-        "id": "urn:ngm:class:power-supply",
-        "label": "DC Power Supply"
       }
     ],
     "enables": [
@@ -110,8 +106,8 @@
     "contrastsWith": [],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       }
     ],
     "uses": [],
@@ -248,8 +244,8 @@
         "label": "Thermal Dissipation"
       },
       {
-        "id": "urn:ngm:class:actuators",
-        "label": "Actuators"
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
       },
       {
         "id": "urn:ngm:class:control-system",
@@ -330,7 +326,7 @@
         "label": "Direct Drive Actuation"
       },
       {
-        "id": "urn:ngm:class:series-elastic-actuation",
+        "id": "urn:ngm:class:series-elastic-actuator",
         "label": "Series Elastic Actuation"
       }
     ],
@@ -370,11 +366,11 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
-        "id": "urn:ngm:class:agents",
+        "id": "urn:ngm:class:agent",
         "label": "Intelligent Agents"
       },
       {
@@ -595,8 +591,8 @@
       "label": "Robotic Joint"
     },
     {
-      "slug": "robotic-manipulation",
-      "label": "Robotic Manipulation"
+      "slug": "manipulation",
+      "label": "Manipulation"
     },
     {
       "slug": "servo-amplifier",
@@ -607,8 +603,8 @@
       "label": "Trajectory Tracking"
     },
     {
-      "slug": "ai-agent-system",
-      "label": "AI Agent System"
+      "slug": "ai-agent",
+      "label": "AI Agent"
     },
     {
       "slug": "electric-motor",

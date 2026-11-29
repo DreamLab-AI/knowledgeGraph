@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A systematic process for identifying, analysing, evaluating, and documenting the potential positive and negative effects of an artificial intelligence system on individuals, groups, organisations, society, and the environment across multiple dimensions including fundamental rights, ethical principles, safety, fairness, privacy, environmental sustainability, and socioeconomic impacts, conducted prior to deployment and periodically thereafter to inform design decisions, risk mitigation strategies, governance arrangements, and stakeholder communication regarding AI system consequences.",
+  "definition": "An AI impact assessment is a documented process for identifying, analysing and evaluating the likely positive and negative effects of an artificial intelligence system on individuals, groups, society and the environment. It is carried out before deployment and revisited as the system or its context changes, and it informs design choices, mitigation measures and governance decisions. It is required or recommended by several standards and laws, including ISO/IEC 42001, the EU AI Act and Canada's directive on automated decision-making.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-governance-and-ethics",
@@ -44,6 +44,18 @@
       {
         "id": "urn:ngm:class:human-rights",
         "label": "Human Rights"
+      },
+      {
+        "id": "urn:ngm:class:transparency",
+        "label": "Transparency"
+      },
+      {
+        "id": "urn:ngm:class:stakeholder-engagement",
+        "label": "Stakeholder Engagement"
+      },
+      {
+        "id": "urn:ngm:class:human-oversight",
+        "label": "Human Oversight"
       }
     ],
     "enables": [
@@ -74,6 +86,18 @@
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
         "label": "NIST AI Risk Management Framework"
+      },
+      {
+        "id": "urn:ngm:class:algorithmic-accountability",
+        "label": "Algorithmic Accountability"
+      },
+      {
+        "id": "urn:ngm:class:accountability",
+        "label": "Accountability"
+      },
+      {
+        "id": "urn:ngm:class:responsible-ai",
+        "label": "Responsible AI"
       }
     ],
     "contrastsWith": [],
@@ -97,12 +121,24 @@
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:algorithmic-impact-assessment",
-        "label": "Algorithmic Impact Assessment"
-      },
-      {
         "id": "urn:ngm:class:human-rights-impact-assessment",
         "label": "Human Rights Impact Assessment"
+      },
+      {
+        "id": "urn:ngm:class:risk-assessment",
+        "label": "Risk Assessment"
+      },
+      {
+        "id": "urn:ngm:class:bias",
+        "label": "Bias"
+      },
+      {
+        "id": "urn:ngm:class:algorithmic-bias",
+        "label": "Algorithmic Bias"
+      },
+      {
+        "id": "urn:ngm:class:explainability",
+        "label": "Explainability"
       }
     ],
     "supports": [
@@ -113,12 +149,20 @@
       {
         "id": "urn:ngm:class:regulatory-compliance",
         "label": "Regulatory Compliance"
+      },
+      {
+        "id": "urn:ngm:class:ai-regulation",
+        "label": "AI Regulation"
+      },
+      {
+        "id": "urn:ngm:class:fairness",
+        "label": "Fairness"
       }
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:iso-iec-42001-2023",
-        "label": "ISO-IEC 42001 2023"
+        "id": "urn:ngm:class:iso-iec-42001",
+        "label": "ISO IEC 42001"
       },
       {
         "id": "urn:ngm:class:iso-iec-23894",
@@ -147,6 +191,34 @@
       {
         "id": "urn:ngm:class:responsible-ai",
         "label": "Responsible AI"
+      },
+      {
+        "id": "urn:ngm:class:ai-governance",
+        "label": "AI Governance"
+      },
+      {
+        "id": "urn:ngm:class:data-protection-impact-assessment",
+        "label": "Data Protection Impact Assessment"
+      },
+      {
+        "id": "urn:ngm:class:privacy-impact-assessment",
+        "label": "Privacy Impact Assessment"
+      },
+      {
+        "id": "urn:ngm:class:compliance-framework",
+        "label": "Compliance Framework"
+      },
+      {
+        "id": "urn:ngm:class:gdpr",
+        "label": "GDPR"
+      },
+      {
+        "id": "urn:ngm:class:model-governance",
+        "label": "Model Governance"
+      },
+      {
+        "id": "urn:ngm:class:impact-assessment",
+        "label": "Impact Assessment"
       }
     ]
   },
@@ -173,10 +245,6 @@
         "label": "AI Ethics"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
-      },
-      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
       },
@@ -195,6 +263,10 @@
       {
         "id": "urn:ngm:class:algorithmic-accountability",
         "label": "Algorithmic Accountability"
+      },
+      {
+        "id": "urn:ngm:class:algorithmic-bias",
+        "label": "Algorithmic Bias"
       }
     ],
     "requires": [
@@ -257,12 +329,8 @@
         "label": "AI Governance Framework"
       },
       {
-        "id": "urn:ngm:class:ai-transparency-framework",
-        "label": "Ai Transparency Framework"
-      },
-      {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
+        "id": "urn:ngm:class:transparency",
+        "label": "Transparency"
       },
       {
         "id": "urn:ngm:class:ai-technique",
@@ -296,8 +364,8 @@
       "label": "ISO/IEC 24368"
     },
     {
-      "slug": "iso-iec-42001-2023",
-      "label": "ISO/IEC 42001:2023"
+      "slug": "iso-iec-42001",
+      "label": "ISO IEC 42001"
     },
     {
       "slug": "nist-ai-risk-management-framework",
@@ -310,10 +378,6 @@
     {
       "slug": "accountability",
       "label": "accountability"
-    },
-    {
-      "slug": "accountability",
-      "label": "Accountability"
     },
     {
       "slug": "ai-audit",
@@ -358,10 +422,6 @@
     {
       "slug": "transparency",
       "label": "transparency"
-    },
-    {
-      "slug": "transparency",
-      "label": "Transparency"
     }
   ],
   "backlinks": [
@@ -376,6 +436,10 @@
     {
       "slug": "ai-documentation-standards",
       "label": "AI Documentation Standards"
+    },
+    {
+      "slug": "ai-ethics-checklist",
+      "label": "AI Ethics Checklist"
     },
     {
       "slug": "ai-lifecycle",
@@ -410,17 +474,112 @@
       "label": "Model Card"
     },
     {
+      "slug": "regulatory-compliance",
+      "label": "Regulatory Compliance"
+    },
+    {
       "slug": "responsible-ai",
       "label": "Responsible AI"
     },
     {
       "slug": "stakeholder",
       "label": "Stakeholder"
+    },
+    {
+      "slug": "unregulated-deployment",
+      "label": "Unregulated Deployment"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://airc.nist.gov/airmf-resources/airmf/5-sec-core/"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/42005"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://datasociety.net/library/assembling-accountability-algorithmic-impact-assessment-for-the-public-interest/"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://www.tbs-sct.canada.ca/pol/doc-eng.aspx?id=32592"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/automated-decision-making/algorithmic-impact-assessment.html"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/advancing-ai/progress.html"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.adalovelaceinstitute.org/report/algorithmic-impact-assessment-case-study-healthcare/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://gaicc.org/blog/iso-42001-clause-6-1-4-ai-system-impact-assessment/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.coe.int/en/web/artificial-intelligence/huderia-risk-and-impact-assessment-of-ai-systems"
+    },
+    {
+      "id": "10",
+      "rel": "standard",
+      "resource": "https://rm.coe.int/cai-2024-16rev2-methodology-for-the-risk-and-impact-assessment-of-arti/1680b2a09f"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-27"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/navigating-ai-act"
+    },
+    {
+      "id": "13",
+      "rel": "standard",
+      "resource": "http://publications.europa.eu/resource/cellar/b459c07f-86fb-11f1-bf5e-01aa75ed71a1.0006.01/DOC_1"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://edri.org/wp-content/uploads/2026/06/AI-Omnibus-analysis.pdf"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-draft-template-fundamental-rights-impact-assessment-under-ai-act"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://fra.europa.eu/sites/default/files/fra_uploads/fra-2025-assessing-high-risk-ai-fundamental-rights-risks_en.pdf"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.eckertseamans.com/app/uploads/Legal-Update-June-11-2026.pdf"
+    }
+  ]
 }

@@ -12,9 +12,6 @@ is-a:
 enables:
   - urn:ngm:class:healthcare-application-classification
   - urn:ngm:class:medical-platform-categorization
-dependsOn:
-  - urn:ngm:class:infrastructuredomain
-  - urn:ngm:class:virtualsocietydomain
 bridgesTo:
   - urn:ngm:class:telecollaboration
 partOf:

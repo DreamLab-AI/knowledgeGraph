@@ -48,8 +48,8 @@
     "contrastsWith": [],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       },
       {
         "id": "urn:ngm:class:smart-contract",
@@ -126,15 +126,19 @@
         "label": "Payment Systems"
       },
       {
-        "id": "urn:ngm:class:token-economics",
-        "label": "Token Economics"
-      },
-      {
         "id": "urn:ngm:class:tokenomics",
         "label": "Tokenomics"
+      },
+      {
+        "id": "urn:ngm:class:edge-computing",
+        "label": "Edge Computing"
       }
     ],
     "requires": [
+      {
+        "id": "urn:ngm:class:aml-kyc-compliance",
+        "label": "AML KYC Compliance"
+      },
       {
         "id": "urn:ngm:class:financial-infrastructure",
         "label": "Financial Infrastructure"
@@ -142,10 +146,6 @@
       {
         "id": "urn:ngm:class:financial-regulation",
         "label": "Financial Regulation"
-      },
-      {
-        "id": "urn:ngm:class:kyc-aml",
-        "label": "KYC/AML"
       },
       {
         "id": "urn:ngm:class:smart-contract",
@@ -244,10 +244,6 @@
         "label": "Cryptocurrency"
       },
       {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
-      },
-      {
         "id": "urn:ngm:class:tokenization",
         "label": "Tokenisation"
       },
@@ -266,6 +262,10 @@
       {
         "id": "urn:ngm:class:extended-reality-xr",
         "label": "Extended Reality (XR)"
+      },
+      {
+        "id": "urn:ngm:class:geodesy",
+        "label": "Geodesy"
       }
     ],
     "uses": [
@@ -274,20 +274,16 @@
         "label": "AML KYC Compliance"
       },
       {
-        "id": "urn:ngm:class:blockchain-application",
-        "label": "Blockchain Application"
-      },
-      {
         "id": "urn:ngm:class:cryptographic-verification",
         "label": "Cryptographic Verification"
       },
       {
-        "id": "urn:ngm:class:smart-contract",
-        "label": "Smart Contract"
+        "id": "urn:ngm:class:decentralised-application",
+        "label": "Decentralised Application"
       },
       {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       },
       {
         "id": "urn:ngm:class:api-economy",
@@ -298,8 +294,12 @@
         "label": "Cryptography"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning",
+        "label": "Machine Learning"
       }
     ],
     "supports": [
@@ -391,8 +391,8 @@
       "label": "Payment Channel"
     },
     {
-      "slug": "distributed-ledger-technology",
-      "label": "Distributed Ledger Technology"
+      "slug": "distributed-ledger",
+      "label": "Distributed Ledger"
     },
     {
       "slug": "smart-contract",

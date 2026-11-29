@@ -4,7 +4,7 @@
   "slug": "openai-research-organisation",
   "public": true,
   "classIri": "urn:ngm:class:openai-research-organisation",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
@@ -37,10 +37,6 @@
       {
         "id": "urn:ngm:class:whisper",
         "label": "Whisper"
-      },
-      {
-        "id": "urn:ngm:class:dall-e-3",
-        "label": "DALL-E"
       },
       {
         "id": "urn:ngm:class:sora",
@@ -78,10 +74,6 @@
       {
         "id": "urn:ngm:class:azure",
         "label": "Microsoft Azure"
-      },
-      {
-        "id": "urn:ngm:class:azure",
-        "label": "Microsoft Azure"
       }
     ],
     "implements": [],
@@ -93,10 +85,6 @@
       {
         "id": "urn:ngm:class:deep-mind",
         "label": "DeepMind"
-      },
-      {
-        "id": "urn:ngm:class:meta-ai",
-        "label": "Meta AI Research"
       },
       {
         "id": "urn:ngm:class:meta-ai",
@@ -115,8 +103,8 @@
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
         "id": "urn:ngm:class:deep-learning",
@@ -282,6 +270,10 @@
     {
       "slug": "anthropic",
       "label": "anthropic"
+    },
+    {
+      "slug": "apollo-research",
+      "label": "Apollo Research"
     },
     {
       "slug": "claude",

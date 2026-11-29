@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Zero Trust Architecture (ZTA) is a cybersecurity paradigm that abandons the notion of a trusted network perimeter and instead requires explicit, continuous verification of every principal \u2014 user, device, or service \u2014 for every request regardless of network origin. Grounded in least-privilege access, ZTA evaluates contextual signals including identity assertions, device health posture, behavioural risk, and data sensitivity at each access decision point, enforced by a Policy Decision Point and Policy Enforcement Point pair operating across micro-segmented environments. Formalised in NIST SP 800-207, ZTA has become the dominant enterprise security reference model in response to the dissolution of traditional perimeter boundaries by cloud-native, remote-work, and supply-chain threat vectors.",
+  "definition": "Zero trust architecture (ZTA) is an enterprise cybersecurity design in which no user, device or service is trusted because of its network location or ownership. Every request for a resource is authenticated, authorised and evaluated against policy and current context before access is granted, and access is limited to what the task needs. It replaces the perimeter model, in which anything inside the corporate network was implicitly trusted, and is defined principally by NIST SP 800-207.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:cybersecurity",
@@ -26,7 +26,28 @@
   "qualityScore": 0.74,
   "maturity": "established",
   "relationships": {
-    "hasPart": [],
+    "hasPart": [
+      {
+        "id": "urn:ngm:class:continuous-verification",
+        "label": "Continuous Verification"
+      },
+      {
+        "id": "urn:ngm:class:access-control",
+        "label": "Least-Privilege Access Control"
+      },
+      {
+        "id": "urn:ngm:class:policy-decision-point",
+        "label": "Policy Decision Point"
+      },
+      {
+        "id": "urn:ngm:class:policy-enforcement-point",
+        "label": "Policy Enforcement Point"
+      },
+      {
+        "id": "urn:ngm:class:policy-engine",
+        "label": "Policy Engine"
+      }
+    ],
     "requires": [
       {
         "id": "urn:ngm:class:authentication",
@@ -43,6 +64,22 @@
       {
         "id": "urn:ngm:class:device-attestation",
         "label": "Device Attestation"
+      },
+      {
+        "id": "urn:ngm:class:encryption",
+        "label": "Encryption"
+      },
+      {
+        "id": "urn:ngm:class:monitoring",
+        "label": "Logging and Monitoring"
+      },
+      {
+        "id": "urn:ngm:class:network-segmentation",
+        "label": "Network Segmentation"
+      },
+      {
+        "id": "urn:ngm:class:identity-verification",
+        "label": "Identity Verification"
       }
     ],
     "enables": [
@@ -57,9 +94,46 @@
       {
         "id": "urn:ngm:class:least-privilege-access",
         "label": "Least Privilege Access"
+      },
+      {
+        "id": "urn:ngm:class:access-control",
+        "label": "Dynamic Access Control"
+      },
+      {
+        "id": "urn:ngm:class:threat-detection",
+        "label": "Threat Detection"
+      },
+      {
+        "id": "urn:ngm:class:breach-containment",
+        "label": "Breach Containment"
+      },
+      {
+        "id": "urn:ngm:class:microsegmentation",
+        "label": "Microsegmentation"
+      },
+      {
+        "id": "urn:ngm:class:insider-threat-mitigation",
+        "label": "Insider Threat Mitigation"
       }
     ],
-    "dependsOn": [],
+    "dependsOn": [
+      {
+        "id": "urn:ngm:class:authentication-protocol",
+        "label": "Authentication Protocol"
+      },
+      {
+        "id": "urn:ngm:class:authorization-framework",
+        "label": "Authorization Framework"
+      },
+      {
+        "id": "urn:ngm:class:access-control",
+        "label": "Access Control"
+      },
+      {
+        "id": "urn:ngm:class:security-information-and-event-management-siem",
+        "label": "Security Information and Event Management (SIEM)"
+      }
+    ],
     "implements": [
       {
         "id": "urn:ngm:class:software-defined-perimeter",
@@ -68,6 +142,10 @@
       {
         "id": "urn:ngm:class:secure-access-service-edge",
         "label": "Secure Access Service Edge"
+      },
+      {
+        "id": "urn:ngm:class:least-privilege",
+        "label": "Least Privilege"
       }
     ],
     "contrastsWith": [
@@ -88,10 +166,6 @@
       {
         "id": "urn:ngm:class:federated-identity",
         "label": "Federated Identity"
-      },
-      {
-        "id": "urn:ngm:class:threat-detection",
-        "label": "AI-Driven Threat Detection"
       }
     ],
     "uses": [
@@ -132,7 +206,16 @@
         "label": "NIST SP 800-207"
       }
     ],
-    "partOf": [],
+    "partOf": [
+      {
+        "id": "urn:ngm:class:cybersecurity-framework",
+        "label": "Cybersecurity Framework"
+      },
+      {
+        "id": "urn:ngm:class:security-architecture",
+        "label": "Security Architecture"
+      }
+    ],
     "relatedTo": [
       {
         "id": "urn:ngm:class:confidential-computing",
@@ -143,12 +226,28 @@
         "label": "Endpoint Detection and Response"
       },
       {
-        "id": "urn:ngm:class:security-information-and-event-management",
-        "label": "Security Information and Event Management"
+        "id": "urn:ngm:class:siem",
+        "label": "SIEM"
       },
       {
         "id": "urn:ngm:class:supply-chain-security",
         "label": "Supply Chain Security"
+      },
+      {
+        "id": "urn:ngm:class:security-architecture",
+        "label": "Security Architecture"
+      },
+      {
+        "id": "urn:ngm:class:access-control",
+        "label": "Access Control"
+      },
+      {
+        "id": "urn:ngm:class:network-security",
+        "label": "Network Security"
+      },
+      {
+        "id": "urn:ngm:class:sc-governance-and-safety",
+        "label": "Governance and Safety"
       }
     ]
   },
@@ -208,10 +307,6 @@
         "label": "Threat Intelligence"
       },
       {
-        "id": "urn:ngm:class:access-control",
-        "label": "Access Control"
-      },
-      {
         "id": "urn:ngm:class:cryptography",
         "label": "Cryptography"
       },
@@ -222,6 +317,10 @@
       {
         "id": "urn:ngm:class:vulnerability-management",
         "label": "Vulnerability Management"
+      },
+      {
+        "id": "urn:ngm:class:ai-alignment",
+        "label": "AI Alignment"
       }
     ],
     "requires": [
@@ -322,8 +421,8 @@
         "label": "AI Governance and Ethics"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:gnss-spoofing",
@@ -368,8 +467,8 @@
         "label": "Firewall"
       },
       {
-        "id": "urn:ngm:class:intrusion-detection-system",
-        "label": "Intrusion Detection System"
+        "id": "urn:ngm:class:intrusion-detection",
+        "label": "Intrusion Detection"
       },
       {
         "id": "urn:ngm:class:differential-privacy",
@@ -380,8 +479,8 @@
         "label": "Federated Learning"
       },
       {
-        "id": "urn:ngm:class:secure-multi-party-computation",
-        "label": "Secure Multi-Party Computation"
+        "id": "urn:ngm:class:multi-party-computation",
+        "label": "Multi-Party Computation"
       }
     ],
     "supports": [
@@ -420,16 +519,12 @@
         "label": "NIST Cybersecurity Framework"
       },
       {
-        "id": "urn:ngm:class:iso-iec-27001",
-        "label": "ISO/IEC 27001"
-      },
-      {
         "id": "urn:ngm:class:iso-iec",
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -439,10 +534,6 @@
       }
     ],
     "relatedTo": [
-      {
-        "id": "urn:ngm:class:access-control",
-        "label": "Access Control"
-      },
       {
         "id": "urn:ngm:class:ground-station",
         "label": "Ground Station"
@@ -470,18 +561,155 @@
       {
         "id": "urn:ngm:class:ai-governance-framework",
         "label": "AI Governance Framework"
+      },
+      {
+        "id": "urn:ngm:class:transparency",
+        "label": "Transparency"
       }
     ]
   },
-  "wikilinks": [],
+  "wikilinks": [
+    {
+      "slug": "security-architecture",
+      "label": "Security Architecture"
+    },
+    {
+      "slug": "authentication",
+      "label": "Authentication"
+    },
+    {
+      "slug": "least-privilege",
+      "label": "Least Privilege"
+    },
+    {
+      "slug": "perimeter-security",
+      "label": "Perimeter Security"
+    },
+    {
+      "slug": "authentication-protocol",
+      "label": "Authentication Protocol"
+    },
+    {
+      "slug": "authorization-framework",
+      "label": "Authorization Framework"
+    },
+    {
+      "slug": "breach-containment",
+      "label": "Breach Containment"
+    },
+    {
+      "slug": "continuous-verification",
+      "label": "Continuous Verification"
+    },
+    {
+      "slug": "cybersecurity-framework",
+      "label": "Cybersecurity Framework"
+    },
+    {
+      "slug": "device-authentication",
+      "label": "Device Authentication"
+    },
+    {
+      "slug": "dynamic-access-control",
+      "label": "Dynamic Access Control"
+    },
+    {
+      "slug": "encryption",
+      "label": "Encryption"
+    },
+    {
+      "slug": "enisa-2024",
+      "label": "ENISA 2024"
+    },
+    {
+      "slug": "insider-threat-mitigation",
+      "label": "Insider Threat Mitigation"
+    },
+    {
+      "slug": "iso-27001",
+      "label": "ISO 27001"
+    },
+    {
+      "slug": "least-privilege-access-control",
+      "label": "Least-Privilege Access Control"
+    },
+    {
+      "slug": "logging-and-monitoring",
+      "label": "Logging and Monitoring"
+    },
+    {
+      "slug": "microsegmentation",
+      "label": "Microsegmentation"
+    },
+    {
+      "slug": "network-segmentation",
+      "label": "Network Segmentation"
+    },
+    {
+      "slug": "nist-sp-800-207",
+      "label": "NIST SP 800-207"
+    },
+    {
+      "slug": "policy-decision-point",
+      "label": "Policy Decision Point"
+    },
+    {
+      "slug": "policy-enforcement-point",
+      "label": "Policy Enforcement Point"
+    },
+    {
+      "slug": "security-information-and-event-management-siem",
+      "label": "Security Information and Event Management (SIEM)"
+    },
+    {
+      "slug": "threat-detection",
+      "label": "Threat Detection"
+    },
+    {
+      "slug": "access-control",
+      "label": "Access Control"
+    },
+    {
+      "slug": "data-layer",
+      "label": "DataLayer"
+    },
+    {
+      "slug": "identity-verification",
+      "label": "Identity Verification"
+    },
+    {
+      "slug": "middleware-layer",
+      "label": "MiddlewareLayer"
+    },
+    {
+      "slug": "network-layer",
+      "label": "NetworkLayer"
+    },
+    {
+      "slug": "policy-engine",
+      "label": "Policy Engine"
+    },
+    {
+      "slug": "ai-governance-and-ethics",
+      "label": "TrustAndGovernanceDomain"
+    }
+  ],
   "backlinks": [
     {
       "slug": "api-gateway",
       "label": "API Gateway"
     },
     {
-      "slug": "access-control-system",
-      "label": "Access Control System"
+      "slug": "access-control",
+      "label": "Access Control"
+    },
+    {
+      "slug": "agent-identity",
+      "label": "Agent Identity"
+    },
+    {
+      "slug": "credential-management",
+      "label": "Credential Management"
     },
     {
       "slug": "cryptography-security-and-privacy",
@@ -508,16 +736,28 @@
       "label": "ETSI Domain Identity and Trust"
     },
     {
-      "slug": "identity-management-system",
-      "label": "Identity Management System"
+      "slug": "etsi-domain-security-and-privacy",
+      "label": "ETSI Domain Security and Privacy"
+    },
+    {
+      "slug": "enforcement",
+      "label": "Enforcement"
+    },
+    {
+      "slug": "identity-management",
+      "label": "Identity Management"
     },
     {
       "slug": "identity-provider",
       "label": "Identity Provider"
     },
     {
-      "slug": "identity-provider",
-      "label": "Identity Provider"
+      "slug": "process-isolation",
+      "label": "Process Isolation"
+    },
+    {
+      "slug": "sandboxing",
+      "label": "Sandboxing"
     },
     {
       "slug": "trust-framework",
@@ -528,5 +768,82 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://nvlpubs.nist.gov/nistpubs/specialpublications/NIST.SP.800-207.pdf"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.ncsc.gov.uk/collection/zero-trust/demystifying-zero-trust"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.federalregister.gov/documents/full_text/html/2021/05/17/2021-10460.html"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.ncsc.gov.uk/collection/zero-trust/architecture-design-principles/know-your-user-service-device-identities"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://research.google/pubs/beyondcorp-a-new-approach-to-enterprise-security/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.ncsc.gov.uk/collection/zero-trust/architecture-design-principles"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.cisa.gov/sites/default/files/2025-07/ZT-Microsegmentation-Guidance-Part-One_508c.pdf"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.cisa.gov/sites/default/files/2026-07/The_Journey_to_Zero_Trust-Using_SAS_in_a_Modern_TIC3.0_Solution.pdf"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://csrc.nist.gov/pubs/sp/1800/35/final"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.cisa.gov/sites/default/files/2023-04/zero_trust_maturity_model_v2_508.pdf"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.cisa.gov/zero-trust-maturity-model"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.govinfo.gov/content/pkg/FR-2025-01-17/html/2025-01470.htm"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://dodcio.defense.gov/Portals/0/Documents/Library/DoD-ZTStrategy.pdf"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://defensescoop.com/2026/11/23/ai-cyber-warfare-zero-trust-lt-gen-stanton/"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.ncsc.gov.uk/collection/zero-trust/architecture-design-principles/know-your-architecture"
+    }
+  ]
 }

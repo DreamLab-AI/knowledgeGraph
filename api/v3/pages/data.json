@@ -87,10 +87,6 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:data-management",
-        "label": "Data Management"
-      },
-      {
         "id": "urn:ngm:class:data-integration",
         "label": "Data Integration"
       }
@@ -222,8 +218,8 @@
         "label": "Distributed Collaboration"
       },
       {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
       }
     ],
     "contrastsWith": [
@@ -270,6 +266,12 @@
         "label": "Robotics"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:ai-infrastructure",
@@ -310,8 +312,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -352,8 +354,8 @@
   "wikilinks": [],
   "backlinks": [
     {
-      "slug": "ai-inference",
-      "label": "AI Inference"
+      "slug": "inference",
+      "label": "Inference"
     },
     {
       "slug": "x402-and-l402-payment-protocols",

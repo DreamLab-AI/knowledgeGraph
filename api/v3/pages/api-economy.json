@@ -49,8 +49,8 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:application-programming-interface",
-        "label": "Application Programming Interface"
+        "id": "urn:ngm:class:api",
+        "label": "API"
       }
     ],
     "implements": [],
@@ -163,10 +163,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:application-programming-interface",
-        "label": "Application Programming Interface"
-      },
-      {
         "id": "urn:ngm:class:digital-infrastructure",
         "label": "Digital Infrastructure"
       },
@@ -193,6 +189,10 @@
       {
         "id": "urn:ngm:class:user-research",
         "label": "User Research"
+      },
+      {
+        "id": "urn:ngm:class:computational-infrastructure",
+        "label": "Computational Infrastructure"
       }
     ],
     "enables": [

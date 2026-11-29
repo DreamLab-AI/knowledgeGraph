@@ -4,7 +4,7 @@ type: Class
 title: Human Centred Values
 resource: urn:ngm:class:human-centred-values
 domain: spatial-computing
-description: AI systems should be designed and operated in ways that respect the rule of law, human rights, democratic values and diversity, with appropriate safeguards to ensure human determination and control over consequential decisions (human agency), whilst incorporating mechanisms to protect fairness an...
+description: "Human centred values are the requirement, set out in AI governance instruments, that artificial intelligence systems respect the rule of law, human rights, democratic values and diversity throughout their lifecycle, and that people keep meaningful agency and oversight over consequential decisions. The idea is most formally stated in the OECD AI Principles and is carried into binding law in the EU "
 maturity: emerging
 quality: 0
 is-a:
@@ -21,9 +21,9 @@ supports:
 relatedTo:
   - urn:ngm:class:fairness
   - urn:ngm:class:value-alignment
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:09:53Z"}
 ---
 
 # Human Centred Values
 
-AI systems should be designed and operated in ways that respect the rule of law, human rights, democratic values and diversity, with appropriate safeguards to ensure human determination and control over consequential decisions (human agency), whilst incorporating mechanisms to protect fairness an...
+Human centred values are the requirement, set out in AI governance instruments, that artificial intelligence systems respect the rule of law, human rights, democratic values and diversity throughout their lifecycle, and that people keep meaningful agency and oversight over consequential decisions. The idea is most formally stated in the OECD AI Principles and is carried into binding law in the EU AI Act and the Council of Europe Framework Convention on AI.

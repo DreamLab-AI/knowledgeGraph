@@ -4,7 +4,7 @@ type: Class
 title: Consumer Protection
 resource: urn:ngm:class:consumer-protection
 domain: infrastructure
-description: Body of law, regulation, and enforcement mechanisms protecting individuals from unfair, deceptive, or abusive commercial practices — spanning statutory rights, enforcement agencies, complaint and redress processes, and product liability standards — now substantially reshaped by digital markets, A...
+description: "Consumer protection is the body of law, regulation and enforcement practice that shields individuals acting outside their trade, business, craft or profession from unfair, deceptive, unsafe or abusive commercial conduct. It combines statutory rights, regulators with investigative and penalty powers, complaint and redress routes, and product liability and safety rules, and it is now being extended "
 maturity: established
 quality: 0.52
 is-a:
@@ -21,13 +21,9 @@ hasPart:
   - urn:ngm:class:disclosure-requirements
   - urn:ngm:class:enforcement-mechanism
   - urn:ngm:class:safety-standard
-  - urn:ngm:class:redress-procedure
+  - urn:ngm:class:redress-mechanism
   - urn:ngm:class:statutory-rights
-  - urn:ngm:class:enforcement-mechanism
-  - urn:ngm:class:redress-procedure
   - urn:ngm:class:dark-pattern-prohibition
-  - urn:ngm:class:algorithmic-accountability
-  - urn:ngm:class:safety-standard
   - urn:ngm:class:adr-schemes
   - urn:ngm:class:collective-redress
 requires:
@@ -39,9 +35,8 @@ requires:
   - urn:ngm:class:cross-border-cooperation
   - urn:ngm:class:technical-audit-capability
 enables:
-  - urn:ngm:class:redress-procedure
+  - urn:ngm:class:redress-mechanism
   - urn:ngm:class:trust-in-digital-platforms
-  - urn:ngm:class:redress-procedure
   - urn:ngm:class:market-fairness
   - urn:ngm:class:informed-purchasing-decisions
   - urn:ngm:class:ai-product-safety
@@ -63,13 +58,14 @@ implements:
   - urn:ngm:class:eu-consumer-rights-directive
   - urn:ngm:class:digital-markets-competition-and-consumers-act-2024
   - urn:ngm:class:ai-act-product-safety
-  - urn:ngm:class:fca-consumer-duty
 contrastsWith:
   - urn:ngm:class:industry-self-regulation
   - urn:ngm:class:platform-terms-of-service
   - urn:ngm:class:voluntary-codes-of-conduct
   - urn:ngm:class:co-regulation
   - urn:ngm:class:sandbox-approaches
+bridgesTo:
+  - urn:ngm:class:product-liability
 uses:
   - urn:ngm:class:algorithmic-auditing
   - urn:ngm:class:enforcement-action
@@ -87,8 +83,8 @@ supports:
   - urn:ngm:class:fair-trading
   - urn:ngm:class:vulnerable-consumer-protection
 standardizedBy:
-  - urn:ngm:class:financial-conduct-authority
-  - urn:ngm:class:ico
+  - urn:ngm:class:fca
+  - urn:ngm:class:initial-coin-offering
   - urn:ngm:class:ofcom
   - urn:ngm:class:cma
   - urn:ngm:class:ftc
@@ -99,7 +95,7 @@ standardizedBy:
 relatedTo:
   - urn:ngm:class:ai-adoption
   - urn:ngm:class:ai-liability
-  - urn:ngm:class:ai-risks
+  - urn:ngm:class:ai-risk
   - urn:ngm:class:algorithmic-bias-and-variance
   - urn:ngm:class:aml-kyc-compliance
   - urn:ngm:class:california-ai-bill
@@ -107,9 +103,10 @@ relatedTo:
   - urn:ngm:class:data-protection
   - urn:ngm:class:deepfakes-and-fraudulent-content
   - urn:ngm:class:eu-ai-act
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:information-asymmetry
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:45:00Z"}
 ---
 
 # Consumer Protection
 
-Body of law, regulation, and enforcement mechanisms protecting individuals from unfair, deceptive, or abusive commercial practices — spanning statutory rights, enforcement agencies, complaint and redress processes, and product liability standards — now substantially reshaped by digital markets, A...
+Consumer protection is the body of law, regulation and enforcement practice that shields individuals acting outside their trade, business, craft or profession from unfair, deceptive, unsafe or abusive commercial conduct. It combines statutory rights, regulators with investigative and penalty powers, complaint and redress routes, and product liability and safety rules, and it is now being extended to digital markets, subscription contracts, dark patterns, algorithmic pricing and software and AI products.

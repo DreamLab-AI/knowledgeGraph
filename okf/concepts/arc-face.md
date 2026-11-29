@@ -3,8 +3,8 @@ okf_version: "0.2"
 type: Class
 title: ArcFace
 resource: urn:ngm:class:arc-face
-domain: ai
-description: ArcFace is a deep learning loss function and associated training methodology for facial recognition, introduced by Deng et al. at Imperial College London in 2019, that improves discriminative feature learning by adding an additive angular margin penalty to the softmax loss function. By penalising the angle between a sample embedding and its class centre in hyperspherical feature space, ArcFace for
+domain: artificial-intelligence
+description: ArcFace is a loss function for training deep face recognition networks, introduced by Jiankang Deng, Jia Guo, Niannan Xue and Stefanos Zafeiriou and published at CVPR 2019. It normalises both the face embedding and the class weights onto a hypersphere, then adds a fixed angular margin to the angle between an embedding and its identity centre. The result is tighter clusters for each person and wide
 maturity: established
 quality: 0.92
 is-a:
@@ -53,7 +53,6 @@ supports:
   - urn:ngm:class:liveness-detection
 relatedTo:
   - urn:ngm:class:contrastive-learning
-  - urn:ngm:class:representation-learning
   - urn:ngm:class:liveness-detection
   - urn:ngm:class:face-swap
   - urn:ngm:class:biometric-data
@@ -64,9 +63,9 @@ relatedTo:
   - urn:ngm:class:graph-neural-network
   - urn:ngm:class:neural-network-architecture
   - urn:ngm:class:transfer-learning
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T01:00:00Z"}
 ---
 
 # ArcFace
 
-ArcFace is a deep learning loss function and associated training methodology for facial recognition, introduced by Deng et al. at Imperial College London in 2019, that improves discriminative feature learning by adding an additive angular margin penalty to the softmax loss function. By penalising the angle between a sample embedding and its class centre in hyperspherical feature space, ArcFace forces the model to learn more compact intra-class and more separable inter-class feature embeddings than standard softmax or earlier margin-based losses. It has achieved state-of-the-art performance on numerous facial recognition benchmarks and is widely adopted in production identity verification systems.
+ArcFace is a loss function for training deep face recognition networks, introduced by Jiankang Deng, Jia Guo, Niannan Xue and Stefanos Zafeiriou and published at CVPR 2019. It normalises both the face embedding and the class weights onto a hypersphere, then adds a fixed angular margin to the angle between an embedding and its identity centre. The result is tighter clusters for each person and wider gaps between people. Its open-source implementation in InsightFace made it a standard baseline for face verification and identification.

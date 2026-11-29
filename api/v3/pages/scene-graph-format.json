@@ -128,12 +128,12 @@
         "label": "glTF (3D File Format)"
       },
       {
-        "id": "urn:ngm:class:open-usd",
-        "label": "OpenUSD"
-      },
-      {
         "id": "urn:ngm:class:open-xr",
         "label": "OpenXR"
+      },
+      {
+        "id": "urn:ngm:class:universal-scene-description",
+        "label": "OpenUSD"
       }
     ],
     "requires": [
@@ -298,6 +298,10 @@
     ],
     "supports": [
       {
+        "id": "urn:ngm:class:skeletal-animation",
+        "label": "Skeletal Animation"
+      },
+      {
         "id": "urn:ngm:class:ai-ethics",
         "label": "AI Ethics"
       },
@@ -356,24 +360,24 @@
         "label": "Universal Scene Description"
       },
       {
-        "id": "urn:ngm:class:avatar-system",
-        "label": "Avatar System"
+        "id": "urn:ngm:class:bounding-volume-hierarchy",
+        "label": "Bounding Volume Hierarchy"
       },
       {
-        "id": "urn:ngm:class:digital-asset-management",
-        "label": "Digital Asset Management"
+        "id": "urn:ngm:class:directed-acyclic-graph",
+        "label": "Directed Acyclic Graph"
       },
       {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
+        "id": "urn:ngm:class:scene-management",
+        "label": "Scene Management"
       },
       {
-        "id": "urn:ngm:class:extended-reality",
-        "label": "Extended Reality"
+        "id": "urn:ngm:class:scene-optimization",
+        "label": "Scene Optimization"
       },
       {
-        "id": "urn:ngm:class:immersive-experience",
-        "label": "Immersive Experience"
+        "id": "urn:ngm:class:scene-representation",
+        "label": "Scene Representation"
       }
     ]
   },

@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "OAuth 2.0 is an open authorisation framework standardised as RFC 6749 (2012) that enables a resource owner to delegate scoped, time-limited access to their protected resources on a resource server to a third-party client application, without exposing credentials. The framework separates four distinct roles\u2014resource owner, client, authorisation server, and resource server\u2014and defines multiple grant types (authorisation code, client credentials, device code, refresh token) suited to different trust levels and client profiles. Access tokens with explicit scopes enforce the principle of least privilege, while extensions such as PKCE (RFC 7636), JWT access tokens (RFC 9068), token introspection (RFC 7662), and token revocation (RFC 7009) complete the lifecycle. OAuth 2.0 serves as the foundation upon which OpenID Connect 1.0 adds federated authentication, together underpinning modern Identity and Access Management platforms and Zero Trust Architecture policies.",
+  "definition": "OAuth 2.0 is the IETF authorisation framework that lets a client application obtain limited, revocable access to a resource owner's protected resources on a resource server, without ever handling the owner's credentials. An authorisation server issues scoped access tokens after the owner consents. Published as RFC 6749 in 2012, it is the base layer for API access, social login via OpenID Connect and most delegated-access schemes on the web.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:infra-security-and-identity",
@@ -44,10 +44,6 @@
         "label": "PKCE"
       },
       {
-        "id": "urn:ngm:class:authorisation",
-        "label": "Authorisation Code Flow"
-      },
-      {
         "id": "urn:ngm:class:client-credentials-flow",
         "label": "Client Credentials Flow"
       }
@@ -64,10 +60,6 @@
       {
         "id": "urn:ngm:class:json-data-interchange-format-web-token",
         "label": "JSON Web Token"
-      },
-      {
-        "id": "urn:ngm:class:http",
-        "label": "HTTPS"
       }
     ],
     "enables": [
@@ -103,10 +95,6 @@
       {
         "id": "urn:ngm:class:api-key-authentication",
         "label": "API Key Authentication"
-      },
-      {
-        "id": "urn:ngm:class:oauth",
-        "label": "OAuth 1.0"
       }
     ],
     "bridgesTo": [
@@ -131,10 +119,6 @@
       {
         "id": "urn:ngm:class:scope",
         "label": "Scope"
-      },
-      {
-        "id": "urn:ngm:class:authorisation",
-        "label": "Authorisation Server"
       }
     ],
     "supports": [
@@ -270,6 +254,10 @@
         "label": "Distributed Collaboration"
       },
       {
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
+      },
+      {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
       },
@@ -278,16 +266,12 @@
         "label": "Spatial Computing"
       },
       {
+        "id": "urn:ngm:class:technology-ecosystem",
+        "label": "Technology Ecosystem"
+      },
+      {
         "id": "urn:ngm:class:autonomous-system",
         "label": "Autonomous System"
-      },
-      {
-        "id": "urn:ngm:class:decision-support",
-        "label": "Decision Support"
-      },
-      {
-        "id": "urn:ngm:class:intelligent-automation",
-        "label": "Intelligent Automation"
       }
     ],
     "contrastsWith": [
@@ -330,6 +314,10 @@
       {
         "id": "urn:ngm:class:digital-certificate",
         "label": "Digital Certificate"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -352,8 +340,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -378,32 +366,28 @@
         "label": "Edge Computing"
       },
       {
-        "id": "urn:ngm:class:microservices",
-        "label": "Microservices"
+        "id": "urn:ngm:class:infra-computing-and-cloud",
+        "label": "Computing and Cloud"
       },
       {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
+        "id": "urn:ngm:class:infrastructure-as-code",
+        "label": "Infrastructure as Code"
       },
       {
-        "id": "urn:ngm:class:ai-technique",
-        "label": "AI Technique"
+        "id": "urn:ngm:class:kubernetes",
+        "label": "Kubernetes"
       }
     ]
   },
   "wikilinks": [],
   "backlinks": [
     {
-      "slug": "a2-a-protocol",
-      "label": "A2A Protocol"
-    },
-    {
       "slug": "api-gateway",
       "label": "API Gateway"
     },
     {
-      "slug": "access-control-system",
-      "label": "Access Control System"
+      "slug": "access-control",
+      "label": "Access Control"
     },
     {
       "slug": "agent-communication-protocol",
@@ -414,12 +398,16 @@
       "label": "Agent-to-Agent Protocol"
     },
     {
-      "slug": "agent2-agent-protocol-google-2025",
-      "label": "Agent2Agent Protocol (Google 2025)"
+      "slug": "agent2-agent-protocol",
+      "label": "Agent2Agent Protocol"
     },
     {
       "slug": "collaborative-whiteboard",
       "label": "Collaborative Whiteboard"
+    },
+    {
+      "slug": "credential-management",
+      "label": "Credential Management"
     },
     {
       "slug": "decentralised-identifier",
@@ -434,8 +422,8 @@
       "label": "Home Assistant"
     },
     {
-      "slug": "identity-management-system",
-      "label": "Identity Management System"
+      "slug": "identity-management",
+      "label": "Identity Management"
     },
     {
       "slug": "model-control-protocols-like-mcp",
@@ -454,5 +442,122 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc6749"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc6750"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc9068"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc7662"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc7009"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc7636"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc8628"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://datatracker.ietf.org/doc/rfc9700/"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc6819"
+    },
+    {
+      "id": "10",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc8252"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://openid.net/specs/openid-connect-core-1_0.html"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc9126"
+    },
+    {
+      "id": "13",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc9101"
+    },
+    {
+      "id": "14",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc9207"
+    },
+    {
+      "id": "15",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc9449"
+    },
+    {
+      "id": "16",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc8705"
+    },
+    {
+      "id": "17",
+      "rel": "standard",
+      "resource": "https://datatracker.ietf.org/doc/draft-ietf-oauth-v2-1/"
+    },
+    {
+      "id": "18",
+      "rel": "standard",
+      "resource": "https://openid.net/specs/fapi-security-profile-2_0-final.html"
+    },
+    {
+      "id": "19",
+      "rel": "standard",
+      "resource": "https://openid.net/specs/fapi-message-signing-2_0-final.html"
+    },
+    {
+      "id": "20",
+      "rel": "standard",
+      "resource": "https://modelcontextprotocol.io/specification/2025-11-25/basic/authorization"
+    },
+    {
+      "id": "21",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc9728"
+    },
+    {
+      "id": "22",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc9701"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://oauth.net/specs/"
+    }
+  ]
 }

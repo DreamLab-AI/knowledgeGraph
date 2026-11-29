@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A conceptual framing of metaverse platforms as economic ecosystems in which virtual goods, services, experiences, and digital assets are produced, traded, and consumed. This view foregrounds creator economies, digital ownership, interoperable asset standards, and market dynamics including adoption curves, pricing models, and regulatory challenges specific to virtual worlds.",
+  "definition": "Virtual Economy Market Framing is an analytical approach that treats metaverse and virtual-world platforms as economies rather than as technologies. It asks how virtual goods, services and experiences are produced, priced, traded and regulated, and judges a platform by adoption, retention, creator earnings, asset portability and legal exposure instead of by headset specifications or forecasts of total market size.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:sc-platform-and-environment",
@@ -192,8 +192,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       }
     ],
     "contrastsWith": [
@@ -335,5 +335,87 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.deloitte.com/uk/en/Industries/tmt/research/digital-consumer-trends-2022-metaverse.html"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.deloitte.com/content/dam/assets-zone2/pt/pt/docs/industries/technology-media-telecommunications/2024/deloitte-uk-digital-consumer-trends-2022-metaverse.pdf"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.sec.gov/Archives/edgar/data/1315098/000131509826000009/ex991-q42025shareholder.htm"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.sec.gov/Archives/edgar/data/0001315098/000155837025004965/rblx-20250331xars.pdf"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.theblock.co/news/web3/2025-01-15-nft-trading-volume-2024-334700"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://greyarealabs.co/2026/11/04/are-nfts-dead/"
+    },
+    {
+      "id": "5b",
+      "rel": "reference",
+      "resource": "https://gamesbeat.com/metas-reality-labs-division-for-vr-and-wearables-loses-4-62b-in-q2/"
+    },
+    {
+      "id": "6b",
+      "rel": "reference",
+      "resource": "https://vr.org/articles/meta-reality-labs-q2-2026-earnings-loss-widens-88-billion"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.shanethegamer.com/video-gaming/meta-reality-labs-posts-4-62b-q2-2026-loss-as-quest-game-studios-vanish/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.idc.com/resource-center/press-releases/xr-market-grew-44-4-in-2025-as-smart-glasses-redefine-the-category/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://metaverse-standards.org/wp-content/uploads/glTF-USD-BOF-SIGGRAPH-Vancouver-Aug25-FINAL.pdf"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://metaverse-standards.org/wp-content/uploads/MSF-3D-Assets-BOF-SIGGRAPH-Jul26.pdf"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2023/1114/oj"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2022/2065/oj"
+    },
+    {
+      "id": "13",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2023/2854/oj"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/collections/online-safety-act"
+    }
+  ]
 }

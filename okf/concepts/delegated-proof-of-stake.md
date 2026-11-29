@@ -17,7 +17,7 @@ contrastsWith:
   - urn:ngm:class:proof-of-work
   - urn:ngm:class:nakamoto-consensus
 bridgesTo:
-  - urn:ngm:class:ai-agent-system
+  - urn:ngm:class:ai-agent
   - urn:ngm:class:virtual-economy
 uses:
   - urn:ngm:class:validator-set

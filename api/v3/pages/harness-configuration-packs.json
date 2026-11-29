@@ -4,18 +4,18 @@
   "slug": "harness-configuration-packs",
   "public": true,
   "classIri": "urn:ngm:class:harness-configuration-packs",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Skill packs, slash-command libraries, and meta-prompting frameworks that enhance existing coding agents with structured workflows, multi-role capabilities, and progressive disclosure \u2014 includes Superpowers, Everything Claude Code, GStack, Anthropic Skills, Get-Shit-Done (GSD), wshobson/agents, and pmstack.",
+  "definition": "A harness configuration pack is a versioned, distributable bundle of plain-text configuration that changes how an existing coding agent behaves without altering the agent itself. A pack typically combines instruction files, skills, slash commands, lifecycle hooks, subagent definitions and tool-server registrations, and is installed through the interfaces the agent already exposes. Examples include Superpowers, gstack, Get Shit Done and the wshobson/agents marketplace.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:agent-harness",
@@ -174,6 +174,10 @@
       {
         "id": "urn:ngm:class:tree-of-thoughts",
         "label": "Tree of Thoughts"
+      },
+      {
+        "id": "urn:ngm:class:multi-agent-orchestration",
+        "label": "Multi-Agent Orchestration"
       }
     ],
     "contrastsWith": [
@@ -284,10 +288,6 @@
         "label": "Large Language Model"
       },
       {
-        "id": "urn:ngm:class:agentic-ai",
-        "label": "Agentic AI"
-      },
-      {
         "id": "urn:ngm:class:agent-memory-layers",
         "label": "Agent Memory Layers"
       },
@@ -304,14 +304,9 @@
       "slug": "agent-based-modelling"
     },
     {
-      "id": "urn:ngm:class:ai-agent-system",
-      "label": "AI Agent System",
-      "slug": "ai-agent-system"
-    },
-    {
-      "id": "urn:ngm:class:ai-agents",
-      "label": "AI Agents",
-      "slug": "ai-agents"
+      "id": "urn:ngm:class:ai-agent",
+      "label": "AI Agent",
+      "slug": "ai-agent"
     },
     {
       "id": "urn:ngm:class:ai-alignment",
@@ -347,6 +342,11 @@
       "id": "urn:ngm:class:cognitive-architecture",
       "label": "Cognitive Architecture",
       "slug": "cognitive-architecture"
+    },
+    {
+      "id": "urn:ngm:class:generative-ai-engineering",
+      "label": "Generative AI Engineering",
+      "slug": "generative-ai-engineering"
     },
     {
       "id": "urn:ngm:class:human-computer-interaction",
@@ -407,11 +407,6 @@
       "id": "urn:ngm:class:cat-ai-infrastructure",
       "label": "AI Infrastructure (Artificial Intelligence)",
       "slug": "cat-ai-infrastructure"
-    },
-    {
-      "id": "urn:ngm:class:complex-systems-science",
-      "label": "Complex Systems Science",
-      "slug": "complex-systems-science"
     },
     {
       "id": "urn:ngm:class:complexity-science",
@@ -551,8 +546,8 @@
         "label": "Task Planning"
       },
       {
-        "id": "urn:ngm:class:attention",
-        "label": "Attention"
+        "id": "urn:ngm:class:attention-mechanism",
+        "label": "Attention Mechanism"
       },
       {
         "id": "urn:ngm:class:instruction-following",
@@ -577,7 +572,7 @@
         "label": "Durable Execution"
       },
       {
-        "id": "urn:ngm:class:multi-agent-systems",
+        "id": "urn:ngm:class:multi-agent-system",
         "label": "Multi-Agent Systems"
       },
       {
@@ -607,8 +602,8 @@
         "label": "Credential Management"
       },
       {
-        "id": "urn:ngm:class:sandboxed-code-execution",
-        "label": "Sandboxed Code Execution"
+        "id": "urn:ngm:class:sandboxed-execution",
+        "label": "Sandboxed Execution"
       },
       {
         "id": "urn:ngm:class:state-persistence",
@@ -725,7 +720,7 @@
         "label": "Multi-Agent Reinforcement Learning"
       },
       {
-        "id": "urn:ngm:class:multi-agent-systems",
+        "id": "urn:ngm:class:multi-agent-system",
         "label": "Multi-Agent Systems"
       },
       {
@@ -755,8 +750,8 @@
         "label": "Retrieval-Augmented Generation"
       },
       {
-        "id": "urn:ngm:class:sandboxed-code-execution",
-        "label": "Sandboxed Code Execution"
+        "id": "urn:ngm:class:sandboxed-execution",
+        "label": "Sandboxed Execution"
       },
       {
         "id": "urn:ngm:class:agent-communication-protocol",
@@ -819,12 +814,12 @@
         "label": "AI Technology Skills Curriculum"
       },
       {
-        "id": "urn:ngm:class:constitutional-ai-training-methodology-language-model-family",
-        "label": "Constitutional AI Language Model Family"
+        "id": "urn:ngm:class:benchmark-evaluation",
+        "label": "Benchmark Evaluation"
       },
       {
-        "id": "urn:ngm:class:evaluation-benchmarks-and-leaderboards",
-        "label": "Evaluation benchmarks and leaderboards"
+        "id": "urn:ngm:class:constitutional-ai-training-methodology-language-model-family",
+        "label": "Constitutional AI Language Model Family"
       },
       {
         "id": "urn:ngm:class:openai-research-organisation",
@@ -841,12 +836,12 @@
         "label": "Artificial Intelligence"
       },
       {
-        "id": "urn:ngm:class:complex-systems-science",
-        "label": "Complex Systems Science"
-      },
-      {
         "id": "urn:ngm:class:complexity-science",
         "label": "Complexity Science"
+      },
+      {
+        "id": "urn:ngm:class:computational-intelligence",
+        "label": "Computational Intelligence"
       },
       {
         "id": "urn:ngm:class:computational-social-science",
@@ -861,12 +856,12 @@
         "label": "AI Safety"
       },
       {
-        "id": "urn:ngm:class:ai-system",
-        "label": "AI System"
+        "id": "urn:ngm:class:ai-safety-research",
+        "label": "AI Safety Research"
       },
       {
-        "id": "urn:ngm:class:autonomous-system",
-        "label": "Autonomous System"
+        "id": "urn:ngm:class:ai-system",
+        "label": "AI System"
       }
     ],
     "relatedTo": [
@@ -887,6 +882,10 @@
         "label": "LangGraph"
       },
       {
+        "id": "urn:ngm:class:model",
+        "label": "Model"
+      },
+      {
         "id": "urn:ngm:class:prompt-injection",
         "label": "Prompt Injection"
       },
@@ -897,10 +896,6 @@
       {
         "id": "urn:ngm:class:agent-identity",
         "label": "Agent Identity"
-      },
-      {
-        "id": "urn:ngm:class:agent-to-agent-protocol",
-        "label": "Agent-to-Agent Protocol"
       }
     ]
   },
@@ -1034,24 +1029,8 @@
       "label": "Tree of Thoughts"
     },
     {
-      "slug": "large-language-model",
-      "label": "Large Language Model"
-    },
-    {
-      "slug": "autonomous-coding",
-      "label": "Autonomous Coding"
-    },
-    {
       "slug": "agent-memory-layers",
       "label": "Agent Memory Layers"
-    },
-    {
-      "slug": "agent-evaluation-benchmarks",
-      "label": "Agent Evaluation Benchmarks"
-    },
-    {
-      "slug": "agentic-ai",
-      "label": "Agentic AI"
     },
     {
       "slug": "agent-execution-sandboxes",
@@ -1072,6 +1051,10 @@
       "label": "Agent Memory Layers"
     },
     {
+      "slug": "hook-system",
+      "label": "Hook System"
+    },
+    {
       "slug": "ide-coding-agents",
       "label": "IDE Coding Agents"
     },
@@ -1088,5 +1071,117 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://code.claude.com/docs/en/features-overview"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.hlyr.dev/blog/skill-issue-harness-engineering-for-coding-agents"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://agents.md/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.linuxfoundation.org/press/linux-foundation-announces-the-formation-of-the-agentic-ai-foundation"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://agentskills.io/home"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://agentskills.io/specification"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://code.visualstudio.com/docs/agent-customization/agent-skills"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://agentskills.io/llms-full.txt"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://code.claude.com/docs/en/plugins"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://code.claude.com/docs/en/hooks"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://academy.claude.com/courses/claude-code-in-action/hooks"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://code.claude.com/docs/en/plugins/install"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://github.com/wshobson/agents/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://github.com/obra/superpowers/"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://github.com/garrytan/gstack"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://github.com/gsd-build/get-shit-done"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://github.com/affaan-m/ECC"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2606.12344"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2603.17973"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2401.12954"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2201.11903"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2310.08560"
+    }
+  ]
 }

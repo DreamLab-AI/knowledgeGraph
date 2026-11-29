@@ -4,7 +4,7 @@
   "slug": "agent-layer",
   "public": true,
   "classIri": "urn:ngm:class:agent-layer",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
@@ -20,10 +20,6 @@
     {
       "id": "urn:ngm:class:ai-model-architecture",
       "label": "AI Model Architecture"
-    },
-    {
-      "id": "urn:ngm:class:owl-thing",
-      "label": "owl:Thing"
     }
   ],
   "entityType": "Class",
@@ -242,16 +238,16 @@
   ],
   "backlinks": [
     {
-      "slug": "a2-a-protocol",
-      "label": "A2A Protocol"
-    },
-    {
       "slug": "agent-orchestrator",
       "label": "Agent Orchestrator"
     },
     {
       "slug": "agent-runtime",
       "label": "Agent Runtime"
+    },
+    {
+      "slug": "agent2-agent-protocol",
+      "label": "Agent2Agent Protocol"
     },
     {
       "slug": "artificial-general-intelligence",

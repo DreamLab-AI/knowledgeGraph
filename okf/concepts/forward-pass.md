@@ -17,7 +17,7 @@ requires:
   - urn:ngm:class:activation-function
 enables:
   - urn:ngm:class:inference
-  - urn:ngm:class:model-inference
+  - urn:ngm:class:inference
 dependsOn:
   - urn:ngm:class:deep-learning
 contrastsWith:
@@ -29,7 +29,7 @@ supports:
   - urn:ngm:class:loss-function
 partOf:
   - urn:ngm:class:neural-network
-  - urn:ngm:class:training
+  - urn:ngm:class:model-training
 relatedTo:
   - urn:ngm:class:gradient-descent
   - urn:ngm:class:batch-processing

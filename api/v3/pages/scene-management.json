@@ -61,8 +61,8 @@
     "standardizedBy": [],
     "partOf": [
       {
-        "id": "urn:ngm:class:render-pipeline",
-        "label": "Render Pipeline"
+        "id": "urn:ngm:class:rendering-pipeline",
+        "label": "Rendering Pipeline"
       }
     ],
     "relatedTo": []
@@ -188,8 +188,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       }
     ],
     "contrastsWith": [

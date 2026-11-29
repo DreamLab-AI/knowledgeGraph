@@ -23,7 +23,7 @@ enables:
   - urn:ngm:class:virtual-collaboration
   - urn:ngm:class:digital-twin
 dependsOn:
-  - urn:ngm:class:graphics-processing-unit
+  - urn:ngm:class:gpu
   - urn:ngm:class:spatial-audio
   - urn:ngm:class:haptic-feedback
 contrastsWith:
@@ -41,7 +41,7 @@ supports:
   - urn:ngm:class:remote-collaboration
 standardizedBy:
   - urn:ngm:class:open-xr
-  - urn:ngm:class:w-3-c-web-xr-device-api
+  - urn:ngm:class:web-xr
 partOf:
   - urn:ngm:class:spatial-computing
 relatedTo:

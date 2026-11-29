@@ -128,8 +128,8 @@
         "label": "GDPR Compliance"
       },
       {
-        "id": "urn:ngm:class:intellectual-property-rights-framework",
-        "label": "Intellectual Property Rights Framework"
+        "id": "urn:ngm:class:intellectual-property-rights",
+        "label": "Intellectual Property Rights"
       },
       {
         "id": "urn:ngm:class:legal-framework",
@@ -232,8 +232,8 @@
         "label": "GDPR"
       },
       {
-        "id": "urn:ngm:class:iso-iec-27701",
-        "label": "ISO-IEC 27701"
+        "id": "urn:ngm:class:iso-27701",
+        "label": "ISO 27701"
       },
       {
         "id": "urn:ngm:class:privacy-by-design",
@@ -292,6 +292,12 @@
         "label": "Telecollaboration"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:fault-tolerance",
@@ -316,8 +322,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -350,8 +356,8 @@
         "label": "Edge Computing"
       },
       {
-        "id": "urn:ngm:class:microservices",
-        "label": "Microservices"
+        "id": "urn:ngm:class:infra-computing-and-cloud",
+        "label": "Computing and Cloud"
       }
     ]
   },

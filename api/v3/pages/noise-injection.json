@@ -130,8 +130,8 @@
         "label": "Feature-Space Augmentation"
       },
       {
-        "id": "urn:ngm:class:generative-adversarial-networks",
-        "label": "Generative Adversarial Networks"
+        "id": "urn:ngm:class:generative-adversarial-network",
+        "label": "Generative Adversarial Network"
       },
       {
         "id": "urn:ngm:class:geometric-transformation",
@@ -176,8 +176,8 @@
         "label": "Computational Infrastructure"
       },
       {
-        "id": "urn:ngm:class:optimisation-algorithm",
-        "label": "Optimisation Algorithm"
+        "id": "urn:ngm:class:neural-network-architecture",
+        "label": "Neural Network Architecture"
       }
     ],
     "enables": [
@@ -190,16 +190,12 @@
         "label": "Class Imbalance Mitigation"
       },
       {
+        "id": "urn:ngm:class:generalisation",
+        "label": "Generalisation"
+      },
+      {
         "id": "urn:ngm:class:image-classification",
         "label": "Image Classification"
-      },
-      {
-        "id": "urn:ngm:class:model-generalisation",
-        "label": "Model Generalisation"
-      },
-      {
-        "id": "urn:ngm:class:model-robustness",
-        "label": "Model Robustness"
       },
       {
         "id": "urn:ngm:class:overfitting",
@@ -208,6 +204,10 @@
       {
         "id": "urn:ngm:class:overfitting-prevention",
         "label": "Overfitting Prevention"
+      },
+      {
+        "id": "urn:ngm:class:adaptive-npcs",
+        "label": "Adaptive NPCs"
       },
       {
         "id": "urn:ngm:class:autonomous-system",
@@ -318,6 +318,10 @@
         "label": "Association Rule Learning"
       },
       {
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
+      },
+      {
         "id": "urn:ngm:class:data-governance",
         "label": "Data Governance"
       },
@@ -340,10 +344,6 @@
       {
         "id": "urn:ngm:class:bayesian-inference",
         "label": "Bayesian Inference"
-      },
-      {
-        "id": "urn:ngm:class:explainable-ai",
-        "label": "Explainable AI"
       }
     ],
     "uses": [
@@ -352,8 +352,8 @@
         "label": "Diffusion Model"
       },
       {
-        "id": "urn:ngm:class:generative-adversarial-networks",
-        "label": "Generative Adversarial Networks"
+        "id": "urn:ngm:class:generative-adversarial-network",
+        "label": "Generative Adversarial Network"
       },
       {
         "id": "urn:ngm:class:neural-architecture-search",
@@ -382,6 +382,10 @@
     ],
     "supports": [
       {
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
+      },
+      {
         "id": "urn:ngm:class:computer-vision",
         "label": "Computer Vision"
       },
@@ -406,18 +410,14 @@
         "label": "Semi-Supervised Learning"
       },
       {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
-      },
-      {
         "id": "urn:ngm:class:supervised-learning",
         "label": "Supervised Learning"
       }
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",

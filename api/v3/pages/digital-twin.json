@@ -15,7 +15,7 @@
     "state": "pending",
     "keys": []
   },
-  "definition": "Digital Twin is a spatial computing concept and a type of Digital Twin Technology. that enables Collaborative Design, Process Optimisation. comprising Control Interface, IoT Sensor Data.",
+  "definition": "Digital Twin Technology is the discipline of constructing and operating persistent, synchronised virtual replicas of physical objects, systems, or environments that continuously ingest real-time sensor and telemetry data to mirror the state, behaviour, and lifecycle of their physical counterparts. Rooted in model-based engineering, it combines IoT connectivity, physics-based simulation, data analytics, and 3D visualisation to enable predictive maintenance, design optimisation, remote monitoring, and what-if scenario analysis without physical intervention. The technology spans the full asset lifecycle\u2014from design and commissioning through operation and decommissioning\u2014and underpins industrial metaverse platforms, smart-city infrastructure, and autonomous system validation. Standardisation efforts led by ISO/IEC JTC 1 and the Industrial Internet Consortium (IIC) are consolidating reference architectures and interoperability frameworks across vendor ecosystems.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:sc-platform-and-environment",
@@ -52,8 +52,20 @@
         "label": "Virtual Replica"
       },
       {
-        "id": "urn:ngm:class:sensor-data",
-        "label": "IoT Sensor Data"
+        "id": "urn:ngm:class:digital-twin-framework",
+        "label": "Digital Twin Framework"
+      },
+      {
+        "id": "urn:ngm:class:digital-twin-ecosystem",
+        "label": "Digital Twin Ecosystem"
+      },
+      {
+        "id": "urn:ngm:class:sensor-fusion",
+        "label": "Sensor Fusion"
+      },
+      {
+        "id": "urn:ngm:class:physics-simulation",
+        "label": "Physics-Based Simulation"
       }
     ],
     "requires": [
@@ -72,6 +84,22 @@
       {
         "id": "urn:ngm:class:3d-visualisation",
         "label": "3D Visualisation"
+      },
+      {
+        "id": "urn:ngm:class:cyber-physical-systems",
+        "label": "Cyber Physical Systems"
+      },
+      {
+        "id": "urn:ngm:class:internet-of-things",
+        "label": "Internet of Things"
+      },
+      {
+        "id": "urn:ngm:class:real-time-streaming",
+        "label": "Real-Time Data Streaming"
+      },
+      {
+        "id": "urn:ngm:class:cloud-computing",
+        "label": "Cloud Computing"
       }
     ],
     "enables": [
@@ -94,16 +122,37 @@
       {
         "id": "urn:ngm:class:remote-monitoring",
         "label": "Remote Monitoring"
+      },
+      {
+        "id": "urn:ngm:class:metaverse",
+        "label": "Metaverse"
+      },
+      {
+        "id": "urn:ngm:class:industrial-metaverse",
+        "label": "Industrial Metaverse"
+      },
+      {
+        "id": "urn:ngm:class:smart-city",
+        "label": "Smart City"
+      },
+      {
+        "id": "urn:ngm:class:autonomous-system",
+        "label": "Autonomous Systems"
       }
     ],
     "dependsOn": [],
     "implements": [],
-    "contrastsWith": [],
-    "bridgesTo": [
+    "contrastsWith": [
       {
-        "id": "urn:ngm:class:digital-twin-technology",
-        "label": "Digital Twin Technology"
+        "id": "urn:ngm:class:bim-virtual-model",
+        "label": "Building Information Modelling"
       },
+      {
+        "id": "urn:ngm:class:simulation-modelling",
+        "label": "Simulation Modelling"
+      }
+    ],
+    "bridgesTo": [
       {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
@@ -123,16 +172,62 @@
       {
         "id": "urn:ngm:class:digital-twin-data-assimilation",
         "label": "Digital Twin Data Assimilation"
+      },
+      {
+        "id": "urn:ngm:class:spatial-computing",
+        "label": "Spatial Computing"
+      },
+      {
+        "id": "urn:ngm:class:extended-reality",
+        "label": "Extended Reality"
       }
     ],
-    "uses": [],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning",
+        "label": "Machine Learning"
+      },
+      {
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
+      },
+      {
+        "id": "urn:ngm:class:3-d-rendering",
+        "label": "3D Rendering"
+      },
+      {
+        "id": "urn:ngm:class:data-analytics",
+        "label": "Data Analytics"
+      }
+    ],
     "supports": [],
-    "standardizedBy": [],
+    "standardizedBy": [
+      {
+        "id": "urn:ngm:class:iso-iec-jtc-1",
+        "label": "ISO/IEC JTC 1"
+      },
+      {
+        "id": "urn:ngm:class:industrial-internet-consortium",
+        "label": "Industrial Internet Consortium"
+      }
+    ],
     "partOf": [],
     "relatedTo": [
       {
         "id": "urn:ngm:class:digital-elevation-model",
         "label": "Digital Elevation Model"
+      },
+      {
+        "id": "urn:ngm:class:cyber-physical-systems",
+        "label": "Cyber Physical Systems"
+      },
+      {
+        "id": "urn:ngm:class:model-based-engineering",
+        "label": "Model-Based Engineering"
+      },
+      {
+        "id": "urn:ngm:class:asset-lifecycle-management",
+        "label": "Asset Lifecycle Management"
       }
     ]
   },
@@ -241,10 +336,6 @@
         "label": "Immersive Computing"
       },
       {
-        "id": "urn:ngm:class:metaverse",
-        "label": "Metaverse"
-      },
-      {
         "id": "urn:ngm:class:scene-understanding",
         "label": "Scene Understanding"
       },
@@ -253,12 +344,16 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",
         "label": "Human-AI Collaboration"
+      },
+      {
+        "id": "urn:ngm:class:user-experience",
+        "label": "User Experience"
       }
     ],
     "contrastsWith": [
@@ -279,10 +374,6 @@
       {
         "id": "urn:ngm:class:earth-observation-and-geospatial-sensing",
         "label": "Earth Observation and Geospatial Sensing"
-      },
-      {
-        "id": "urn:ngm:class:extended-reality",
-        "label": "Extended Reality"
       },
       {
         "id": "urn:ngm:class:extended-reality-xr",
@@ -306,10 +397,6 @@
       }
     ],
     "uses": [
-      {
-        "id": "urn:ngm:class:computer-vision",
-        "label": "Computer Vision"
-      },
       {
         "id": "urn:ngm:class:eye-tracking",
         "label": "Eye Tracking"
@@ -335,8 +422,8 @@
         "label": "Head-Mounted Display"
       },
       {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
+        "id": "urn:ngm:class:natural-language-processing",
+        "label": "Natural Language Processing"
       }
     ],
     "supports": [
@@ -482,9 +569,21 @@
     {
       "slug": "virtual-replica",
       "label": "Virtual Replica"
+    },
+    {
+      "slug": "computer-vision",
+      "label": "Computer Vision"
+    },
+    {
+      "slug": "owl-thing",
+      "label": "owl:Thing"
     }
   ],
   "backlinks": [
+    {
+      "slug": "3-d-gaussian-splatting",
+      "label": "3D Gaussian Splatting"
+    },
     {
       "slug": "3-d-generation",
       "label": "3D Generation"
@@ -494,16 +593,8 @@
       "label": "3D Reconstruction"
     },
     {
-      "slug": "a2-a-protocol",
-      "label": "A2A Protocol"
-    },
-    {
       "slug": "ai-agent",
       "label": "AI Agent"
-    },
-    {
-      "slug": "ai-agents",
-      "label": "ai agents"
     },
     {
       "slug": "ai-search",
@@ -538,8 +629,8 @@
       "label": "Agent-Based Modelling"
     },
     {
-      "slug": "agent-based-models",
-      "label": "Agent-Based Models"
+      "slug": "agent2-agent-protocol",
+      "label": "Agent2Agent Protocol"
     },
     {
       "slug": "agentic-ai",
@@ -594,10 +685,6 @@
       "label": "Collision Detection"
     },
     {
-      "slug": "collision-detection",
-      "label": "Collision Detection"
-    },
-    {
       "slug": "complex-adaptive-systems",
       "label": "Complex Adaptive Systems"
     },
@@ -638,18 +725,6 @@
       "label": "Convergence"
     },
     {
-      "slug": "convergence",
-      "label": "Convergence"
-    },
-    {
-      "slug": "convergence",
-      "label": "Convergence"
-    },
-    {
-      "slug": "convergence",
-      "label": "Convergence"
-    },
-    {
       "slug": "conversational-ai",
       "label": "Conversational AI"
     },
@@ -664,6 +739,10 @@
     {
       "slug": "creative-tools",
       "label": "creative tools"
+    },
+    {
+      "slug": "cross-platform-digital-twins",
+      "label": "Cross Platform Digital Twins"
     },
     {
       "slug": "cryptographic-protocol",
@@ -750,16 +829,8 @@
       "label": "ETSI_Domain_Virtual_Society"
     },
     {
-      "slug": "etsi-domain-virtual-society",
-      "label": "ETSI_Domain_Virtual_Society"
-    },
-    {
       "slug": "edge-ai-accelerator",
       "label": "Edge AI Accelerator"
-    },
-    {
-      "slug": "edge-ai-accelerators",
-      "label": "Edge AI Accelerators"
     },
     {
       "slug": "edge-ai-for-smart-cities",
@@ -814,10 +885,6 @@
       "label": "Feature Store"
     },
     {
-      "slug": "gaussian-splatting",
-      "label": "Gaussian Splatting"
-    },
-    {
       "slug": "ground-robot",
       "label": "Ground Robot"
     },
@@ -842,16 +909,24 @@
       "label": "Industrial Robot"
     },
     {
-      "slug": "io-t-sensors",
-      "label": "Io T Sensors"
-    },
-    {
       "slug": "io-t-sensor-network",
       "label": "IoT Sensor Network"
     },
     {
-      "slug": "mechanical-component",
-      "label": "Mechanical Component"
+      "slug": "iot-sensor",
+      "label": "IoT Sensor"
+    },
+    {
+      "slug": "lagrangian-mechanics",
+      "label": "Lagrangian Mechanics"
+    },
+    {
+      "slug": "mathematical-model",
+      "label": "Mathematical Model"
+    },
+    {
+      "slug": "measurement-instrument",
+      "label": "Measurement Instrument"
     },
     {
       "slug": "mechanical-component",
@@ -894,6 +969,10 @@
       "label": "Open-Source Video Diffusion Community Platform"
     },
     {
+      "slug": "physics-informed-neural-network",
+      "label": "Physics-Informed Neural Network"
+    },
+    {
       "slug": "predictive-maintenance",
       "label": "Predictive Maintenance"
     },
@@ -910,12 +989,24 @@
       "label": "Proprioceptive Sensor"
     },
     {
+      "slug": "proteomics",
+      "label": "Proteomics"
+    },
+    {
       "slug": "ray-tracing",
       "label": "Ray Tracing"
     },
     {
+      "slug": "real-time-digital-twin-synchronization",
+      "label": "Real Time Digital Twin Synchronization"
+    },
+    {
       "slug": "real-time-processing",
       "label": "Real-time Processing"
+    },
+    {
+      "slug": "robot-control",
+      "label": "Robot Control"
     },
     {
       "slug": "robot-hardware",
@@ -946,8 +1037,20 @@
       "label": "Smart City"
     },
     {
+      "slug": "social-simulation",
+      "label": "Social Simulation"
+    },
+    {
       "slug": "state-channel",
       "label": "State Channel"
+    },
+    {
+      "slug": "systems-biology",
+      "label": "Systems Biology"
+    },
+    {
+      "slug": "systems-thinking",
+      "label": "Systems Thinking"
     },
     {
       "slug": "telecollaboration-and-telepresence",
@@ -966,8 +1069,8 @@
       "label": "Unreal Engine"
     },
     {
-      "slug": "variational-autoencoders",
-      "label": "Variational Autoencoders"
+      "slug": "variational-autoencoder",
+      "label": "Variational Autoencoder"
     },
     {
       "slug": "vircadia",
@@ -988,6 +1091,10 @@
     {
       "slug": "virtual-production",
       "label": "Virtual Production"
+    },
+    {
+      "slug": "visual-fidelity",
+      "label": "Visual Fidelity"
     },
     {
       "slug": "metaverse-core-concepts",

@@ -4,18 +4,18 @@
   "slug": "customer-experience",
   "public": true,
   "classIri": "urn:ngm:class:customer-experience",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Customer experience (CX) is the holistic perception a customer forms of an organisation across every interaction and touchpoint throughout the customer lifecycle, from initial awareness through purchase, post-sale service, and eventual advocacy or churn. It encompasses emotional, cognitive, sensory, and behavioural dimensions of customer engagement and is recognised as a primary competitive differentiator in markets where product parity is high. Organisations systematically measure and engineer CX through journey mapping, voice-of-customer programmes, service design, and data-driven personalisation.",
+  "definition": "Customer experience (CX) is the cumulative perception a customer forms of an organisation across every interaction, from first awareness through purchase, service and eventual loyalty or departure. It spans cognitive, emotional, behavioural, sensory and social responses and is shaped by touchpoints the organisation owns, by partners and by customers themselves. Organisations manage it through journey design, feedback measurement, data-driven personalisation and, increasingly, AI-assisted service, within legal duties on outcomes, transparency and data use.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:customer-experience-management",
@@ -287,10 +287,6 @@
       {
         "id": "urn:ngm:class:crm",
         "label": "CRM"
-      },
-      {
-        "id": "urn:ngm:class:customer-experience-management",
-        "label": "Customer Experience Management"
       }
     ]
   },
@@ -437,8 +433,8 @@
         "label": "User Engagement"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",
@@ -543,8 +539,8 @@
         "label": "Heuristic Evaluation"
       },
       {
-        "id": "urn:ngm:class:personas",
-        "label": "Personas"
+        "id": "urn:ngm:class:persona",
+        "label": "Persona"
       },
       {
         "id": "urn:ngm:class:computer-vision",
@@ -659,10 +655,6 @@
         "label": "Service Blueprint"
       },
       {
-        "id": "urn:ngm:class:user-experience",
-        "label": "User Experience"
-      },
-      {
         "id": "urn:ngm:class:blockchain-as-a-service",
         "label": "Blockchain As A Service"
       },
@@ -677,6 +669,10 @@
       {
         "id": "urn:ngm:class:affective-computing",
         "label": "Affective Computing"
+      },
+      {
+        "id": "urn:ngm:class:conversational-ai",
+        "label": "Conversational AI"
       }
     ]
   },
@@ -864,5 +860,67 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://hbr.org/1998/07/welcome-to-the-experience-economy"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1509/jmkg.73.3.052"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1509/jm.15.0420"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://hbr.org/2003/12/the-one-number-you-need-to-grow"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://hbr.org/2010/07/stop-trying-to-delight-your-customers"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.fca.org.uk/firms/consumer-duty"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://www.legislation.gov.uk/ukpga/2025/18"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/publications/data-use-and-access-act-2025-factsheets/data-use-and-access-act-factsheet-pec-regulations"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guidance-on-the-use-of-cookies-and-similar-technologies/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://privacysandbox.google.com/blog/privacy-sandbox-next-steps/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.instituteofcustomerservice.com/research-insight/ukcsi/"
+    }
+  ]
 }

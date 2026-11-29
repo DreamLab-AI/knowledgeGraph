@@ -315,8 +315,8 @@
         "label": "ActivityPub"
       },
       {
-        "id": "urn:ngm:class:nostr-protocol",
-        "label": "Nostr Protocol"
+        "id": "urn:ngm:class:nostr",
+        "label": "Nostr"
       },
       {
         "id": "urn:ngm:class:pagerank",
@@ -361,20 +361,20 @@
         "label": "Structured Data"
       },
       {
+        "id": "urn:ngm:class:data-architecture",
+        "label": "Data Architecture"
+      },
+      {
+        "id": "urn:ngm:class:master-data-management",
+        "label": "Master Data Management"
+      },
+      {
         "id": "urn:ngm:class:ai-ethics",
         "label": "AI Ethics"
       },
       {
         "id": "urn:ngm:class:explainable-ai",
         "label": "Explainable AI"
-      },
-      {
-        "id": "urn:ngm:class:ai-infrastructure",
-        "label": "AI Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:business-intelligence",
-        "label": "Business Intelligence"
       }
     ],
     "standardizedBy": [
@@ -399,8 +399,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [

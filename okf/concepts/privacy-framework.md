@@ -33,7 +33,6 @@ implements:
 contrastsWith:
   - urn:ngm:class:surveillance-capitalism
   - urn:ngm:class:data-brokers
-  - urn:ngm:class:data-brokers
 bridgesTo:
   - urn:ngm:class:ai-ethics
   - urn:ngm:class:self-sovereign-identity

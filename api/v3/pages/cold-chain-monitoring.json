@@ -9,21 +9,21 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Cold chain monitoring is an integrated infrastructure discipline encompassing sensor networks, communication protocols, data management platforms, and provenance-recording systems that collectively maintain, verify, and audit temperature-controlled conditions for perishable goods across the entir...",
+  "definition": "Cold chain monitoring is the continuous measurement, recording and verification of temperature, and often humidity, shock and location, for perishable goods such as medicines, vaccines, blood components and fresh food as they move through storage and transport. Sensors, data loggers and connected gateways feed software that raises alerts on excursions and keeps an auditable record, which regulators and trading partners use to judge whether a product remained fit for use.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:infra-legal-and-regulatory",
       "label": "Legal and Regulatory"
     },
     {
-      "id": "urn:ngm:class:monitoring-systems",
-      "label": "Monitoring Systems"
+      "id": "urn:ngm:class:monitoring-system",
+      "label": "Monitoring System"
     },
     {
       "id": "urn:ngm:class:sensor-networks",
@@ -38,8 +38,8 @@
       "label": "Compliance Infrastructure"
     },
     {
-      "id": "urn:ngm:class:logistics-management",
-      "label": "Logistics Management"
+      "id": "urn:ngm:class:logistics",
+      "label": "Logistics"
     }
   ],
   "entityType": "Class",
@@ -68,15 +68,15 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
-        "label": "Io T Sensors"
+        "id": "urn:ngm:class:iot-sensor",
+        "label": "IoT Sensor"
       },
       {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
@@ -98,6 +98,10 @@
       {
         "id": "urn:ngm:class:certificate-of-compliance",
         "label": "Certificate of Compliance"
+      },
+      {
+        "id": "urn:ngm:class:io-t-sensor-network",
+        "label": "IoT Sensor Network"
       }
     ],
     "requires": [
@@ -132,6 +136,10 @@
       {
         "id": "urn:ngm:class:refrigeration-technology",
         "label": "Refrigeration Technology"
+      },
+      {
+        "id": "urn:ngm:class:blockchain-network",
+        "label": "Blockchain Network"
       }
     ],
     "enables": [
@@ -170,10 +178,6 @@
       {
         "id": "urn:ngm:class:automated-lot-release",
         "label": "Automated Lot Release"
-      },
-      {
-        "id": "urn:ngm:class:sustainability-reporting",
-        "label": "Sustainability Reporting"
       }
     ],
     "dependsOn": [
@@ -264,8 +268,8 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:logistics-management",
-        "label": "Logistics Management"
+        "id": "urn:ngm:class:logistics",
+        "label": "Logistics"
       },
       {
         "id": "urn:ngm:class:supply-chain",
@@ -306,8 +310,8 @@
         "label": "Machine Learning"
       },
       {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       },
       {
         "id": "urn:ngm:class:zero-knowledge-proof",
@@ -316,6 +320,10 @@
       {
         "id": "urn:ngm:class:satellite-connectivity",
         "label": "Satellite Connectivity"
+      },
+      {
+        "id": "urn:ngm:class:permissioned-blockchain",
+        "label": "Permissioned Blockchain"
       }
     ],
     "supports": [
@@ -342,10 +350,6 @@
       {
         "id": "urn:ngm:class:chemical-logistics",
         "label": "Chemical Logistics"
-      },
-      {
-        "id": "urn:ngm:class:sustainability-reporting",
-        "label": "Sustainability Reporting"
       },
       {
         "id": "urn:ngm:class:insurance-claims-processing",
@@ -382,10 +386,6 @@
         "label": "EU GDP Guidelines"
       },
       {
-        "id": "urn:ngm:class:dscsa-compliance",
-        "label": "FDA DSCSA"
-      },
-      {
         "id": "urn:ngm:class:mhra-gdp-chapter-9",
         "label": "MHRA GDP Chapter 9"
       },
@@ -405,10 +405,6 @@
         "label": "Internet of Things"
       },
       {
-        "id": "urn:ngm:class:logistics",
-        "label": "Logistics"
-      },
-      {
         "id": "urn:ngm:class:pharmaceutical-supply-chain",
         "label": "Pharmaceutical Supply Chain"
       },
@@ -417,16 +413,8 @@
         "label": "RFID"
       },
       {
-        "id": "urn:ngm:class:sensor-networks",
-        "label": "Sensor Networks"
-      },
-      {
         "id": "urn:ngm:class:supply-chain",
         "label": "Supply Chain"
-      },
-      {
-        "id": "urn:ngm:class:traceability",
-        "label": "Traceability"
       },
       {
         "id": "urn:ngm:class:asset-registry",
@@ -441,8 +429,8 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       },
       {
         "id": "urn:ngm:class:food-supply-chain",
@@ -461,14 +449,14 @@
       "slug": "cat-ai-infrastructure"
     },
     {
+      "id": "urn:ngm:class:infra-computing-and-cloud",
+      "label": "Computing and Cloud",
+      "slug": "infra-computing-and-cloud"
+    },
+    {
       "id": "urn:ngm:class:infrastructure",
       "label": "Infrastructure",
       "slug": "infrastructure"
-    },
-    {
-      "id": "urn:ngm:class:logistics",
-      "label": "Logistics",
-      "slug": "logistics"
     },
     {
       "id": "urn:ngm:class:robo-perception",
@@ -476,9 +464,14 @@
       "slug": "robo-perception"
     },
     {
-      "id": "urn:ngm:class:sensors",
-      "label": "Sensors",
-      "slug": "sensors"
+      "id": "urn:ngm:class:sensor",
+      "label": "Sensor",
+      "slug": "sensor"
+    },
+    {
+      "id": "urn:ngm:class:supply-chain-management",
+      "label": "Supply Chain Management",
+      "slug": "supply-chain-management"
     },
     {
       "id": "urn:ngm:class:traceability-and-product-identification",
@@ -496,24 +489,14 @@
       "slug": "artificial-intelligence"
     },
     {
+      "id": "urn:ngm:class:hardware-component",
+      "label": "Hardware Component",
+      "slug": "hardware-component"
+    },
+    {
       "id": "urn:ngm:class:robotics",
       "label": "Robotics",
       "slug": "robotics"
-    },
-    {
-      "id": "urn:ngm:class:robotics-domain",
-      "label": "Robotics Domain",
-      "slug": "robotics-domain"
-    },
-    {
-      "id": "urn:ngm:class:sensor-technology",
-      "label": "Sensor Technology",
-      "slug": "sensor-technology"
-    },
-    {
-      "id": "urn:ngm:class:supply-chain-management",
-      "label": "Supply Chain Management",
-      "slug": "supply-chain-management"
     },
     {
       "id": "urn:ngm:class:supply-chains-and-logistics",
@@ -560,8 +543,8 @@
         "label": "GDPR Compliance"
       },
       {
-        "id": "urn:ngm:class:intellectual-property-rights-framework",
-        "label": "Intellectual Property Rights Framework"
+        "id": "urn:ngm:class:intellectual-property-rights",
+        "label": "Intellectual Property Rights"
       },
       {
         "id": "urn:ngm:class:legal-framework",
@@ -578,6 +561,18 @@
     ],
     "requires": [
       {
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
+      },
+      {
+        "id": "urn:ngm:class:instrumentation",
+        "label": "Instrumentation"
+      },
+      {
+        "id": "urn:ngm:class:network-infrastructure",
+        "label": "Network Infrastructure"
+      },
+      {
         "id": "urn:ngm:class:data-centre",
         "label": "Data Center"
       },
@@ -591,23 +586,11 @@
       },
       {
         "id": "urn:ngm:class:analog-to-digital-converter",
-        "label": "Analog-to-Digital Conversion"
+        "label": "Analog To Digital Converter"
       },
       {
         "id": "urn:ngm:class:signal-processing",
         "label": "Signal Processing"
-      },
-      {
-        "id": "urn:ngm:class:computational-infrastructure",
-        "label": "Computational Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:neural-network",
-        "label": "Neural Network"
-      },
-      {
-        "id": "urn:ngm:class:training-data",
-        "label": "Training Data"
       }
     ],
     "enables": [
@@ -620,34 +603,50 @@
         "label": "Privacy Framework"
       },
       {
-        "id": "urn:ngm:class:sensor-fusion",
-        "label": "Sensor Fusion"
+        "id": "urn:ngm:class:ai-monitoring",
+        "label": "AI Monitoring"
       },
       {
-        "id": "urn:ngm:class:compliance",
-        "label": "Compliance"
+        "id": "urn:ngm:class:capacity-planning",
+        "label": "Capacity Planning"
       },
       {
-        "id": "urn:ngm:class:artificial-intelligence",
-        "label": "Artificial Intelligence"
+        "id": "urn:ngm:class:compliance-monitoring",
+        "label": "Compliance Monitoring"
       },
       {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
+        "id": "urn:ngm:class:incident-management",
+        "label": "Incident Management"
       },
       {
-        "id": "urn:ngm:class:distributed-collaboration",
-        "label": "Distributed Collaboration"
+        "id": "urn:ngm:class:real-time-monitoring",
+        "label": "Real-Time Monitoring"
       },
       {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
+        "id": "urn:ngm:class:site-reliability-engineering",
+        "label": "Site Reliability Engineering"
       }
     ],
     "dependsOn": [
       {
+        "id": "urn:ngm:class:message-broker",
+        "label": "Message Broker"
+      },
+      {
         "id": "urn:ngm:class:embedded-system",
         "label": "Embedded System"
+      },
+      {
+        "id": "urn:ngm:class:power-management",
+        "label": "Power Management"
+      },
+      {
+        "id": "urn:ngm:class:semiconductor-manufacturing",
+        "label": "Semiconductor Manufacturing"
+      },
+      {
+        "id": "urn:ngm:class:supply-chain-management",
+        "label": "Supply Chain Management"
       },
       {
         "id": "urn:ngm:class:feedback-loop",
@@ -660,12 +659,20 @@
     ],
     "contrastsWith": [
       {
+        "id": "urn:ngm:class:audit-logging",
+        "label": "Logging System"
+      },
+      {
+        "id": "urn:ngm:class:tracing-system",
+        "label": "Tracing System"
+      },
+      {
         "id": "urn:ngm:class:application-layer",
         "label": "Application Layer"
       },
       {
-        "id": "urn:ngm:class:actuators",
-        "label": "Actuators"
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
       },
       {
         "id": "urn:ngm:class:just-in-time-manufacturing",
@@ -676,18 +683,30 @@
         "label": "Value Chain Management"
       },
       {
-        "id": "urn:ngm:class:human-in-the-loop",
-        "label": "Human in the Loop"
+        "id": "urn:ngm:class:component",
+        "label": "Software Component"
       },
       {
-        "id": "urn:ngm:class:hardware-engineering",
-        "label": "Hardware Engineering"
+        "id": "urn:ngm:class:virtual-machine",
+        "label": "Virtual Machine"
       }
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:aiops",
+        "label": "AIOps"
+      },
+      {
+        "id": "urn:ngm:class:mlops",
+        "label": "MLOps"
+      },
+      {
+        "id": "urn:ngm:class:model-drift-detection",
+        "label": "Model Drift Detection"
+      },
+      {
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:data",
@@ -702,23 +721,35 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:internet-of-things",
-        "label": "Internet of Things"
-      },
-      {
-        "id": "urn:ngm:class:lidar",
-        "label": "Lidar"
-      },
-      {
-        "id": "urn:ngm:class:radar",
-        "label": "Radar"
-      },
-      {
-        "id": "urn:ngm:class:spatial-computing",
-        "label": "Spatial Computing"
+        "id": "urn:ngm:class:edge-computing",
+        "label": "Edge Computing"
       }
     ],
     "uses": [
+      {
+        "id": "urn:ngm:class:anomaly-detection",
+        "label": "Anomaly Detection"
+      },
+      {
+        "id": "urn:ngm:class:data-analytics",
+        "label": "Data Analytics"
+      },
+      {
+        "id": "urn:ngm:class:open-telemetry",
+        "label": "OpenTelemetry"
+      },
+      {
+        "id": "urn:ngm:class:predictive-analytics",
+        "label": "Predictive Analytics"
+      },
+      {
+        "id": "urn:ngm:class:stream-processing",
+        "label": "Stream Processing"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      },
       {
         "id": "urn:ngm:class:kalman-filter",
         "label": "Kalman Filter"
@@ -726,30 +757,6 @@
       {
         "id": "urn:ngm:class:point-cloud",
         "label": "Point Cloud"
-      },
-      {
-        "id": "urn:ngm:class:depth-sensing",
-        "label": "Depth Sensing"
-      },
-      {
-        "id": "urn:ngm:class:blockchain-technology",
-        "label": "Blockchain Technology"
-      },
-      {
-        "id": "urn:ngm:class:smart-contract",
-        "label": "Smart Contract"
-      },
-      {
-        "id": "urn:ngm:class:computer-vision",
-        "label": "Computer Vision"
-      },
-      {
-        "id": "urn:ngm:class:natural-language-processing",
-        "label": "Natural Language Processing"
-      },
-      {
-        "id": "urn:ngm:class:containerisation",
-        "label": "Containerisation"
       }
     ],
     "supports": [
@@ -766,6 +773,14 @@
         "label": "Scalability"
       },
       {
+        "id": "urn:ngm:class:autonomous-vehicle",
+        "label": "Autonomous Vehicle"
+      },
+      {
+        "id": "urn:ngm:class:digital-twin",
+        "label": "Digital Twin"
+      },
+      {
         "id": "urn:ngm:class:object-detection",
         "label": "Object Detection"
       },
@@ -774,26 +789,26 @@
         "label": "Simultaneous Localisation and Mapping"
       },
       {
-        "id": "urn:ngm:class:business-process-management",
-        "label": "Business Process Management"
-      },
-      {
-        "id": "urn:ngm:class:edge-computing",
-        "label": "Edge Computing"
-      },
-      {
-        "id": "urn:ngm:class:supply-chain-management",
-        "label": "Supply Chain Management"
+        "id": "urn:ngm:class:device-drivers",
+        "label": "Device Driver"
       }
     ],
     "standardizedBy": [
+      {
+        "id": "urn:ngm:class:open-telemetry",
+        "label": "OpenTelemetry"
+      },
+      {
+        "id": "urn:ngm:class:prometheus",
+        "label": "Prometheus"
+      },
       {
         "id": "urn:ngm:class:iso-iec",
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       },
       {
         "id": "urn:ngm:class:ieee-1451",
@@ -801,7 +816,7 @@
       },
       {
         "id": "urn:ngm:class:robot-operating-system",
-        "label": "ROS (Robot Operating System)"
+        "label": "Robot Operating System"
       },
       {
         "id": "urn:ngm:class:gs-1-standards",
@@ -810,20 +825,16 @@
       {
         "id": "urn:ngm:class:iso-28000",
         "label": "ISO 28000"
-      },
-      {
-        "id": "urn:ngm:class:ieee-std-730",
-        "label": "IEEE Std 730"
-      },
-      {
-        "id": "urn:ngm:class:iso-iec-12207",
-        "label": "ISO/IEC 12207"
       }
     ],
     "partOf": [
       {
         "id": "urn:ngm:class:supply-chain-management",
         "label": "Supply Chain Management"
+      },
+      {
+        "id": "urn:ngm:class:iot-device",
+        "label": "IoT Device"
       },
       {
         "id": "urn:ngm:class:perception-system",
@@ -834,8 +845,20 @@
         "label": "Robotic System"
       },
       {
+        "id": "urn:ngm:class:robotics-systems",
+        "label": "Robotics Systems"
+      },
+      {
         "id": "urn:ngm:class:operations-management",
         "label": "Operations Management"
+      },
+      {
+        "id": "urn:ngm:class:edge-computing-node",
+        "label": "Edge Computing Node"
+      },
+      {
+        "id": "urn:ngm:class:embedded-system",
+        "label": "Embedded System"
       }
     ],
     "relatedTo": [
@@ -852,24 +875,24 @@
         "label": "Software Engineering"
       },
       {
+        "id": "urn:ngm:class:chaos-engineering",
+        "label": "Chaos Engineering"
+      },
+      {
+        "id": "urn:ngm:class:devops",
+        "label": "DevOps"
+      },
+      {
+        "id": "urn:ngm:class:service-level-objective",
+        "label": "Service Level Objective"
+      },
+      {
         "id": "urn:ngm:class:provenance-tracking",
         "label": "Provenance Tracking"
       },
       {
         "id": "urn:ngm:class:supply-chain-traceability",
         "label": "Supply Chain Traceability"
-      },
-      {
-        "id": "urn:ngm:class:traceability-mechanism",
-        "label": "Traceability Mechanism"
-      },
-      {
-        "id": "urn:ngm:class:fleet-management",
-        "label": "Fleet Management"
-      },
-      {
-        "id": "urn:ngm:class:logistics-service-provider",
-        "label": "Logistics Service Provider"
       }
     ]
   },
@@ -1019,10 +1042,6 @@
       "label": "Logistics"
     },
     {
-      "slug": "logistics-management",
-      "label": "Logistics Management"
-    },
-    {
       "slug": "manual-temperature-logging",
       "label": "Manual Temperature Logging"
     },
@@ -1103,10 +1122,6 @@
       "label": "Supply Chain"
     },
     {
-      "slug": "supply-chain",
-      "label": "SupplyChainDomain"
-    },
-    {
       "slug": "sustainability-reporting",
       "label": "Sustainability Reporting"
     },
@@ -1147,8 +1162,8 @@
       "label": "Zero-Knowledge Proofs"
     },
     {
-      "slug": "ai-agent-system",
-      "label": "AI Agent System"
+      "slug": "ai-agent",
+      "label": "AI Agent"
     },
     {
       "slug": "application-layer",
@@ -1269,5 +1284,87 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://www.gs1.org/standards/epcis"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/85557.html"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://extranet.who.int/prequal/immunization-devices/e006-temperature-monitoring-devices"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52013XC1123(01)"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/guidance/good-distribution-practice"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://www.legislation.gov.uk/uksi/2012/1916/contents"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg_del/2016/161/oj"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.fda.gov/drugs/drug-alerts-and-statements/dscsa-compliance-policies-establish-1-year-stabilization-period-implementing-electronic-systems"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.fda.gov/media/194424/download"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.fda.gov/food/food-safety-modernization-act-fsma/fsma-final-rule-requirements-additional-traceability-records-certain-foods"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://www.legislation.gov.uk/uksi/1995/2200/made"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.sensitech.com/en/resources/news/news-article/2024-02-20-temptale-geo-x.html"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.sensitech.com/en/resources/news/news-article/2024-10-17-sensitech-x-qualcomm.html"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.ibm.com/docs/en/food-trust"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.ibm.com/support/pages/cloud-service-program-withdrawal-ibm-supply-chain-intelligence-suite-and-ibm-blockchain-transparent-supply-and-select-parts-withdrawal-ibm-sterling-order-management"
+    },
+    {
+      "id": "16",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/85558.html"
+    }
+  ]
 }

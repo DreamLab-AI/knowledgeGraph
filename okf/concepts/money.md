@@ -4,7 +4,7 @@ type: Class
 title: Money
 resource: urn:ngm:class:money
 domain: blockchain
-description: A medium of exchange, unit of account, and store of value accepted within an economic system, encompassing physical currency, digital money, cryptocurrencies, and virtual currency forms that facilitate economic activity.
+description: Money is a generally accepted medium of exchange that also serves as a unit of account and a store of value. In modern economies it takes the form of central bank cash and commercial bank deposits, both fiat, alongside emerging digital forms including regulated stablecoins, tokenised deposits and central bank digital currencies. Its value rests on trust in an issuer and on wide acceptance rather t
 maturity: established
 quality: 0.5
 is-a:
@@ -14,7 +14,7 @@ hasPart:
   - urn:ngm:class:fiat-currency
   - urn:ngm:class:central-bank-digital-currency
   - urn:ngm:class:cryptocurrency
-  - urn:ngm:class:digital-money
+  - urn:ngm:class:digital-currency
   - urn:ngm:class:stablecoin
 requires:
   - urn:ngm:class:liquidity
@@ -29,9 +29,9 @@ enables:
   - urn:ngm:class:price-discovery
 partOf:
   - urn:ngm:class:value-transfer
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:30:00Z"}
 ---
 
 # Money
 
-A medium of exchange, unit of account, and store of value accepted within an economic system, encompassing physical currency, digital money, cryptocurrencies, and virtual currency forms that facilitate economic activity.
+Money is a generally accepted medium of exchange that also serves as a unit of account and a store of value. In modern economies it takes the form of central bank cash and commercial bank deposits, both fiat, alongside emerging digital forms including regulated stablecoins, tokenised deposits and central bank digital currencies. Its value rests on trust in an issuer and on wide acceptance rather than on a commodity backing.

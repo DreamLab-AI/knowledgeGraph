@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "The Financial Conduct Authority (FCA) is the UK's statutory conduct regulator for financial services and markets, established under the Financial Services and Markets Act 2000 and reconstituted by the Financial Services Act 2012. Operating independently of government and funded by industry fees, it authorises firms, supervises conduct across retail and wholesale markets, and enforces anti-money-laundering obligations. In the digital asset sphere the FCA registers crypto-asset businesses under the Money Laundering Regulations, regulates crypto financial promotions, and coordinates with the Bank of England and HM Treasury on emerging regulatory frameworks for stablecoins, custody, and tokenised finance.",
+  "definition": "The Financial Conduct Authority (FCA) is the United Kingdom's statutory regulator of conduct in financial services and markets. It is independent of government and funded by fees on the firms it regulates. It authorises and supervises firms, writes binding rules, and enforces them. It also supervises anti-money-laundering controls and, from 2027, will authorise cryptoasset businesses under a new regime. It operates alongside the Prudential Regulation Authority within the Bank of England.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:infra-legal-and-regulatory",
@@ -41,8 +41,12 @@
         "label": "AML/CFT"
       },
       {
-        "id": "urn:ngm:class:anti-money-laundering",
-        "label": "AML/CFT"
+        "id": "urn:ngm:class:financial-services-authorisation",
+        "label": "Financial Services Authorisation"
+      },
+      {
+        "id": "urn:ngm:class:approved-persons-regime",
+        "label": "Approved Persons Regime"
       }
     ],
     "enables": [
@@ -57,9 +61,30 @@
       {
         "id": "urn:ngm:class:financial-promotion",
         "label": "Financial Promotion"
+      },
+      {
+        "id": "urn:ngm:class:securities-regulation",
+        "label": "Securities Regulation"
+      },
+      {
+        "id": "urn:ngm:class:consumer-protection",
+        "label": "Consumer Protection"
+      },
+      {
+        "id": "urn:ngm:class:market-integrity",
+        "label": "Market Integrity"
       }
     ],
-    "dependsOn": [],
+    "dependsOn": [
+      {
+        "id": "urn:ngm:class:prudential-regulation-authority",
+        "label": "Prudential Regulation Authority"
+      },
+      {
+        "id": "urn:ngm:class:financial-policy-committee",
+        "label": "Financial Policy Committee"
+      }
+    ],
     "implements": [
       {
         "id": "urn:ngm:class:financial-services-and-markets-act",
@@ -70,8 +95,16 @@
         "label": "Money Laundering Regulations"
       },
       {
-        "id": "urn:ngm:class:anti-money-laundering",
-        "label": "Money Laundering Regulations"
+        "id": "urn:ngm:class:fca-consumer-duty",
+        "label": "Consumer Duty"
+      },
+      {
+        "id": "urn:ngm:class:financial-services-act-2012",
+        "label": "Financial Services Act 2012"
+      },
+      {
+        "id": "urn:ngm:class:senior-managers-and-certification-regime",
+        "label": "Senior Managers and Certification Regime"
       }
     ],
     "contrastsWith": [
@@ -82,6 +115,18 @@
       {
         "id": "urn:ngm:class:esma",
         "label": "ESMA"
+      },
+      {
+        "id": "urn:ngm:class:prudential-regulation-authority",
+        "label": "Prudential Regulation Authority"
+      },
+      {
+        "id": "urn:ngm:class:securities-exchange-commission",
+        "label": "Securities and Exchange Commission"
+      },
+      {
+        "id": "urn:ngm:class:european-securities-and-markets-authority",
+        "label": "European Securities and Markets Authority"
       }
     ],
     "bridgesTo": [
@@ -102,11 +147,32 @@
         "label": "Decentralised Finance"
       },
       {
-        "id": "urn:ngm:class:crypto-regulation",
-        "label": "Crypto-Asset Regulation"
+        "id": "urn:ngm:class:cryptoasset-regulation",
+        "label": "Cryptoasset Regulation"
+      },
+      {
+        "id": "urn:ngm:class:regulatory-technology",
+        "label": "Regulatory Technology"
+      },
+      {
+        "id": "urn:ngm:class:open-banking",
+        "label": "Open Banking"
       }
     ],
-    "uses": [],
+    "uses": [
+      {
+        "id": "urn:ngm:class:regulatory-sandbox",
+        "label": "Regulatory Sandbox"
+      },
+      {
+        "id": "urn:ngm:class:fca-handbook",
+        "label": "FCA Handbook"
+      },
+      {
+        "id": "urn:ngm:class:supervisory-technology",
+        "label": "Supervisory Technology"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:anti-money-laundering",
@@ -123,6 +189,14 @@
       {
         "id": "urn:ngm:class:market-integrity",
         "label": "Market Integrity"
+      },
+      {
+        "id": "urn:ngm:class:market-abuse-regulation",
+        "label": "Market Abuse Regulation"
+      },
+      {
+        "id": "urn:ngm:class:financial-crime-prevention",
+        "label": "Financial Crime Prevention"
       }
     ],
     "standardizedBy": [
@@ -137,6 +211,14 @@
       {
         "id": "urn:ngm:class:financial-stability-board",
         "label": "Financial Stability Board"
+      },
+      {
+        "id": "urn:ngm:class:bank-of-england",
+        "label": "Bank of England"
+      },
+      {
+        "id": "urn:ngm:class:hm-treasury",
+        "label": "HM Treasury"
       }
     ],
     "partOf": [],
@@ -156,6 +238,18 @@
       {
         "id": "urn:ngm:class:bank-of-england",
         "label": "Bank of England"
+      },
+      {
+        "id": "urn:ngm:class:financial-ombudsman-service",
+        "label": "Financial Ombudsman Service"
+      },
+      {
+        "id": "urn:ngm:class:financial-services-compensation-scheme",
+        "label": "Financial Services Compensation Scheme"
+      },
+      {
+        "id": "urn:ngm:class:payment-systems-regulator",
+        "label": "Payment Systems Regulator"
       }
     ]
   },
@@ -200,8 +294,8 @@
         "label": "GDPR Compliance"
       },
       {
-        "id": "urn:ngm:class:intellectual-property-rights-framework",
-        "label": "Intellectual Property Rights Framework"
+        "id": "urn:ngm:class:intellectual-property-rights",
+        "label": "Intellectual Property Rights"
       },
       {
         "id": "urn:ngm:class:legal-framework",
@@ -264,16 +358,16 @@
         "label": "Distributed Collaboration"
       },
       {
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
+      },
+      {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
       },
       {
         "id": "urn:ngm:class:spatial-computing",
         "label": "Spatial Computing"
-      },
-      {
-        "id": "urn:ngm:class:autonomous-system",
-        "label": "Autonomous System"
       }
     ],
     "contrastsWith": [
@@ -308,6 +402,12 @@
         "label": "Telecollaboration"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:fault-tolerance",
@@ -328,8 +428,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -354,20 +454,29 @@
         "label": "Edge Computing"
       },
       {
-        "id": "urn:ngm:class:microservices",
-        "label": "Microservices"
+        "id": "urn:ngm:class:infra-computing-and-cloud",
+        "label": "Computing and Cloud"
       },
       {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
+        "id": "urn:ngm:class:infrastructure-as-code",
+        "label": "Infrastructure as Code"
       },
       {
-        "id": "urn:ngm:class:ai-technique",
-        "label": "AI Technique"
+        "id": "urn:ngm:class:kubernetes",
+        "label": "Kubernetes"
       }
     ]
   },
-  "wikilinks": [],
+  "wikilinks": [
+    {
+      "slug": "securities-regulation",
+      "label": "Securities Regulation"
+    },
+    {
+      "slug": "financial-regulation",
+      "label": "Financial Regulation"
+    }
+  ],
   "backlinks": [
     {
       "slug": "aml-kyc-compliance",
@@ -398,20 +507,36 @@
       "label": "DAO Tooling"
     },
     {
+      "slug": "decentralised-identifier",
+      "label": "Decentralised Identifier"
+    },
+    {
+      "slug": "distributed-ledger",
+      "label": "Distributed Ledger"
+    },
+    {
       "slug": "esg-reporting",
       "label": "ESG Reporting"
+    },
+    {
+      "slug": "economics",
+      "label": "Economics"
     },
     {
       "slug": "enterprise-token-standards",
       "label": "Enterprise Token Standards"
     },
     {
-      "slug": "financial-conduct-authority",
-      "label": "Financial Conduct Authority"
+      "slug": "interoperability",
+      "label": "Interoperability"
     },
     {
       "slug": "licensing-requirements",
       "label": "Licensing Requirements"
+    },
+    {
+      "slug": "onboarding",
+      "label": "Onboarding"
     },
     {
       "slug": "private-blockchain",
@@ -434,6 +559,10 @@
       "label": "Stablecoin Regulation"
     },
     {
+      "slug": "supervisory-technology",
+      "label": "Supervisory Technology"
+    },
+    {
       "slug": "travel-rule",
       "label": "Travel Rule"
     },
@@ -446,5 +575,87 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.fca.org.uk/about"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://www.legislation.gov.uk/ukpga/2000/8/part/1A"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.fca.org.uk/news/news-stories/fca-takes-over-conduct-regulation"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://www.handbook.fca.org.uk/"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://www.fca.org.uk/publications/finalised-guidance/fg22-5-finalised-guidance-consumer-duty"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.fca.org.uk/firms/financial-crime/cryptoassets-aml-ctf"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.fca.org.uk/consumers/cryptoassets"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://www.fca.org.uk/publications/policy-statements/cryptoasset-regime"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.fca.org.uk/firms/financial-crime/money-laundering-terrorist-financing/cryptoassets-aml-ctf-regime"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.fca.org.uk/firms/innovation/regulatory-sandbox"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.supremecourt.uk/cases/uksc-2024-0159"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://www.fca.org.uk/publications/policy-statements/ps26-3-motor-finance-consumer-redress-scheme"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.fca.org.uk/publication/corporate/regulatory-initiatives-grid-dec-2025.pdf"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.fca.org.uk/publications/annual-work-programmes/2025-26"
+    },
+    {
+      "id": "15",
+      "rel": "standard",
+      "resource": "https://www.fca.org.uk/markets/primary-markets/uk-listing-rules"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.fca.org.uk/firms/climate-change-and-sustainable-finance/sustainability-disclosure-and-labelling-regime"
+    }
+  ]
 }

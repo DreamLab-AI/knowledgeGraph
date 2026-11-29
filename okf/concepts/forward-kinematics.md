@@ -32,12 +32,10 @@ contrastsWith:
 bridgesTo:
   - urn:ngm:class:spatial-computing
   - urn:ngm:class:augmented-reality
-  - urn:ngm:class:spatial-computing-paradigm
 uses:
   - urn:ngm:class:coordinate-transformation
   - urn:ngm:class:coordinate-frame
   - urn:ngm:class:denavit-hartenberg-parameters
-  - urn:ngm:class:coordinate-transformation
   - urn:ngm:class:homogeneous-coordinates
 supports:
   - urn:ngm:class:robot-programming

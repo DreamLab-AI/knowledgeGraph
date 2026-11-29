@@ -37,8 +37,8 @@
         "label": "Positional Encoding"
       },
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       }
     ],
     "enables": [
@@ -196,8 +196,8 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:knowledge-graphs",
-        "label": "Knowledge Graphs"
+        "id": "urn:ngm:class:knowledge-graph",
+        "label": "Knowledge Graph"
       },
       {
         "id": "urn:ngm:class:multimodal-ai-architecture-ai",
@@ -238,18 +238,14 @@
         "label": "Transformer Architecture"
       },
       {
-        "id": "urn:ngm:class:word-embeddings",
-        "label": "Word Embeddings"
+        "id": "urn:ngm:class:word-embedding",
+        "label": "Word Embedding"
       }
     ],
     "relatedTo": [
       {
         "id": "urn:ngm:class:ai-application",
         "label": "AI Application"
-      },
-      {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
       },
       {
         "id": "urn:ngm:class:neural-network",

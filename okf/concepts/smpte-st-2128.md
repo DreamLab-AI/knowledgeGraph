@@ -9,7 +9,6 @@ maturity: established
 quality: 0.6
 is-a:
   - urn:ngm:class:sc-standards-and-interop
-  - urn:ngm:class:owl-thing
 enables:
   - urn:ngm:class:content-delivery
 bridgesTo:

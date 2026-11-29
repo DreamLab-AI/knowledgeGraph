@@ -42,10 +42,6 @@
       {
         "id": "urn:ngm:class:conflict-resolution",
         "label": "Conflict Resolution Strategy"
-      },
-      {
-        "id": "urn:ngm:class:conflict-resolution",
-        "label": "Conflict Resolution Strategy"
       }
     ],
     "requires": [
@@ -97,10 +93,6 @@
         "label": "Neural Networks"
       },
       {
-        "id": "urn:ngm:class:neural-network",
-        "label": "Neural Networks"
-      },
-      {
         "id": "urn:ngm:class:case-based-reasoning",
         "label": "Case-Based Reasoning"
       }
@@ -111,8 +103,8 @@
         "label": "Regulatory Compliance"
       },
       {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       },
       {
         "id": "urn:ngm:class:ontology",
@@ -137,10 +129,6 @@
       {
         "id": "urn:ngm:class:explainable-ai",
         "label": "Explainable AI"
-      },
-      {
-        "id": "urn:ngm:class:decision-support",
-        "label": "Decision Support Systems"
       },
       {
         "id": "urn:ngm:class:decision-support",
@@ -271,10 +259,6 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
       },
@@ -324,12 +308,16 @@
       "label": "AI System"
     },
     {
+      "slug": "answer-set-programming",
+      "label": "Answer Set Programming"
+    },
+    {
       "slug": "backward-chaining",
       "label": "Backward Chaining"
     },
     {
-      "slug": "chatbots",
-      "label": "Chatbots"
+      "slug": "chatbot",
+      "label": "Chatbot"
     },
     {
       "slug": "computational-creativity",

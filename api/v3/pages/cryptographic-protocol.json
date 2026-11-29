@@ -38,6 +38,18 @@
       {
         "id": "urn:ngm:class:commitment-scheme",
         "label": "Commitment Scheme"
+      },
+      {
+        "id": "urn:ngm:class:transport-layer-security",
+        "label": "TLS (Transport Layer Security)"
+      },
+      {
+        "id": "urn:ngm:class:ipsec",
+        "label": "IPsec"
+      },
+      {
+        "id": "urn:ngm:class:diffie-hellman-key-exchange",
+        "label": "Diffie-Hellman Key Exchange"
       }
     ],
     "requires": [
@@ -60,6 +72,14 @@
       {
         "id": "urn:ngm:class:random-number-generator",
         "label": "Random Number Generator"
+      },
+      {
+        "id": "urn:ngm:class:encryption",
+        "label": "Encryption"
+      },
+      {
+        "id": "urn:ngm:class:cryptographic-hash-function",
+        "label": "Cryptographic Hash Functions"
       }
     ],
     "enables": [
@@ -82,6 +102,22 @@
       {
         "id": "urn:ngm:class:zero-knowledge-proof",
         "label": "Zero-Knowledge Proof"
+      },
+      {
+        "id": "urn:ngm:class:kerberos",
+        "label": "Kerberos"
+      },
+      {
+        "id": "urn:ngm:class:authentication",
+        "label": "Authentication"
+      },
+      {
+        "id": "urn:ngm:class:key-exchange",
+        "label": "Key Exchange"
+      },
+      {
+        "id": "urn:ngm:class:non-repudiation",
+        "label": "Non-Repudiation"
       }
     ],
     "dependsOn": [
@@ -102,12 +138,24 @@
       {
         "id": "urn:ngm:class:trust-model",
         "label": "Trust Model"
+      },
+      {
+        "id": "urn:ngm:class:zero-knowledge-proof",
+        "label": "Zero-Knowledge Proofs"
+      },
+      {
+        "id": "urn:ngm:class:message-authentication-code",
+        "label": "Message Authentication Codes"
       }
     ],
     "contrastsWith": [
       {
         "id": "urn:ngm:class:post-quantum-cryptography",
         "label": "Post-Quantum Cryptography"
+      },
+      {
+        "id": "urn:ngm:class:obfuscation",
+        "label": "Obfuscation"
       }
     ],
     "bridgesTo": [
@@ -126,6 +174,18 @@
       {
         "id": "urn:ngm:class:post-quantum-cryptography",
         "label": "Post-Quantum-Cryptography"
+      },
+      {
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
+      },
+      {
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
+      },
+      {
+        "id": "urn:ngm:class:network-security",
+        "label": "Network Security"
       }
     ],
     "uses": [
@@ -144,6 +204,14 @@
       {
         "id": "urn:ngm:class:hmac",
         "label": "HMAC"
+      },
+      {
+        "id": "urn:ngm:class:symmetric-encryption",
+        "label": "Symmetric Key Cryptography"
+      },
+      {
+        "id": "urn:ngm:class:asymmetric-encryption",
+        "label": "Asymmetric Key Cryptography"
       }
     ],
     "supports": [
@@ -154,6 +222,14 @@
       {
         "id": "urn:ngm:class:smart-contract",
         "label": "Smart Contract"
+      },
+      {
+        "id": "urn:ngm:class:network-security",
+        "label": "Network Security"
+      },
+      {
+        "id": "urn:ngm:class:data-integrity",
+        "label": "Data Integrity"
       }
     ],
     "standardizedBy": [
@@ -164,6 +240,14 @@
       {
         "id": "urn:ngm:class:post-quantum-cryptography",
         "label": "Post-Quantum Cryptography Standards"
+      },
+      {
+        "id": "urn:ngm:class:nist",
+        "label": "NIST"
+      },
+      {
+        "id": "urn:ngm:class:ietf",
+        "label": "IETF"
       }
     ],
     "partOf": [
@@ -180,6 +264,14 @@
       {
         "id": "urn:ngm:class:digital-infrastructure",
         "label": "Digital Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:formal-verification",
+        "label": "Formal Verification"
+      },
+      {
+        "id": "urn:ngm:class:post-quantum-cryptography",
+        "label": "Post-Quantum Cryptography"
       }
     ]
   },
@@ -287,23 +379,19 @@
         "label": "Cryptographic Key Management"
       },
       {
-        "id": "urn:ngm:class:encryption",
-        "label": "Encryption"
-      },
-      {
         "id": "urn:ngm:class:identity-and-access-management",
         "label": "Identity and Access Management"
       },
       {
         "id": "urn:ngm:class:threat-modelling",
         "label": "Threat Modelling"
+      },
+      {
+        "id": "urn:ngm:class:enforcement-mechanism",
+        "label": "Enforcement Mechanism"
       }
     ],
     "enables": [
-      {
-        "id": "urn:ngm:class:authentication",
-        "label": "Authentication"
-      },
       {
         "id": "urn:ngm:class:digital-asset",
         "label": "Digital Asset"
@@ -313,12 +401,12 @@
         "label": "Digital Identity"
       },
       {
-        "id": "urn:ngm:class:privacy-preserving-computation",
-        "label": "Privacy-Preserving Computation"
+        "id": "urn:ngm:class:multi-party-computation",
+        "label": "Multi-Party Computation"
       },
       {
-        "id": "urn:ngm:class:secure-multi-party-computation",
-        "label": "Secure Multi-Party Computation"
+        "id": "urn:ngm:class:privacy-preserving-computation",
+        "label": "Privacy-Preserving Computation"
       },
       {
         "id": "urn:ngm:class:cybersecurity",
@@ -331,6 +419,10 @@
       {
         "id": "urn:ngm:class:privacy",
         "label": "Privacy"
+      },
+      {
+        "id": "urn:ngm:class:trust",
+        "label": "Trust"
       }
     ],
     "dependsOn": [
@@ -409,10 +501,6 @@
         "label": "Machine Learning"
       },
       {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
-      },
-      {
         "id": "urn:ngm:class:decentralised-identity",
         "label": "Decentralised Identity"
       },
@@ -435,6 +523,10 @@
       {
         "id": "urn:ngm:class:ai-governance-and-ethics",
         "label": "AI Governance and Ethics"
+      },
+      {
+        "id": "urn:ngm:class:data-governance",
+        "label": "Data Governance"
       }
     ],
     "uses": [
@@ -445,6 +537,10 @@
       {
         "id": "urn:ngm:class:digital-certificate",
         "label": "Digital Certificate"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -487,14 +583,6 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:nist",
-        "label": "NIST"
-      },
-      {
-        "id": "urn:ngm:class:ietf",
-        "label": "IETF"
-      },
-      {
         "id": "urn:ngm:class:iso-27001",
         "label": "ISO 27001"
       },
@@ -511,8 +599,8 @@
         "label": "OECD Principles on AI"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -547,8 +635,8 @@
         "label": "Network Security"
       },
       {
-        "id": "urn:ngm:class:threat-model",
-        "label": "Threat Model"
+        "id": "urn:ngm:class:threat-modelling",
+        "label": "Threat Modelling"
       },
       {
         "id": "urn:ngm:class:supply-chain-security",
@@ -602,16 +690,8 @@
       "label": "blockchain"
     },
     {
-      "slug": "blockchain",
-      "label": "Blockchain"
-    },
-    {
       "slug": "collaboration",
       "label": "Collaboration"
-    },
-    {
-      "slug": "consensus-protocol",
-      "label": "Consensus-Protocol"
     },
     {
       "slug": "consensus-protocol",
@@ -624,10 +704,6 @@
     {
       "slug": "convergence",
       "label": "Convergence"
-    },
-    {
-      "slug": "cryptographic-protocol",
-      "label": "Cryptographic-Protocol"
     },
     {
       "slug": "cryptography",
@@ -668,6 +744,26 @@
     {
       "slug": "security",
       "label": "Security"
+    },
+    {
+      "slug": "encryption",
+      "label": "Encryption"
+    },
+    {
+      "slug": "kerberos",
+      "label": "Kerberos"
+    },
+    {
+      "slug": "network-security",
+      "label": "Network Security"
+    },
+    {
+      "slug": "https-en-wikipedia-org-wiki-cryptographic-protocol",
+      "label": "https://en.wikipedia.org/wiki/Cryptographic_protocol"
+    },
+    {
+      "slug": "https-csrc-nist-gov",
+      "label": "https://csrc.nist.gov/"
     }
   ],
   "backlinks": [
@@ -700,8 +796,8 @@
       "label": "Cryptography"
     },
     {
-      "slug": "identity-management-system",
-      "label": "Identity Management System"
+      "slug": "identity-management",
+      "label": "Identity Management"
     },
     {
       "slug": "key-exchange",

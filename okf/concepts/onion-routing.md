@@ -25,7 +25,7 @@ implements:
   - urn:ngm:class:tor
   - urn:ngm:class:lightning-network
 contrastsWith:
-  - urn:ngm:class:vpn
+  - urn:ngm:class:virtual-private-network
 bridgesTo:
   - urn:ngm:class:payment-channel-network
   - urn:ngm:class:source-routing

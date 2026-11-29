@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Crossover domain for ETSI metaverse categorisation addressing ical data handling, privacy-preserving storage, consent management, and responsible data governance.",
+  "definition": "ETSI Domain: Data Management + Ethics is a crossover category in the ETSI metaverse domain taxonomy for components that must deliver data management functions while meeting ethical and legal constraints on personal data. It covers consent, privacy controls, anonymisation, audit logging, data minimisation, erasure and privacy-preserving analytics, applied to immersive and AI-driven platforms whose sensors capture unusually sensitive behavioural and biometric data.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-governance-and-ethics",
@@ -48,8 +48,8 @@
         "label": "Consent Management"
       },
       {
-        "id": "urn:ngm:class:anonymization",
-        "label": "Anonymization"
+        "id": "urn:ngm:class:anonymisation",
+        "label": "Anonymisation"
       },
       {
         "id": "urn:ngm:class:privacy-preserving-analytics",
@@ -74,16 +74,12 @@
         "label": "Data Management"
       },
       {
-        "id": "urn:ngm:class:ethics-law",
-        "label": "Ethics & Law"
-      },
-      {
         "id": "urn:ngm:class:gdpr",
         "label": "GDPR"
       },
       {
-        "id": "urn:ngm:class:privacy-regulations",
-        "label": "Privacy Regulations"
+        "id": "urn:ngm:class:privacy-regulation",
+        "label": "Privacy Regulation"
       },
       {
         "id": "urn:ngm:class:privacy-by-design",
@@ -130,8 +126,8 @@
         "label": "GDPR"
       },
       {
-        "id": "urn:ngm:class:privacy-regulations",
-        "label": "Privacy Regulations"
+        "id": "urn:ngm:class:privacy-regulation",
+        "label": "Privacy Regulation"
       },
       {
         "id": "urn:ngm:class:consent-management",
@@ -162,6 +158,10 @@
       {
         "id": "urn:ngm:class:eu-ai-act",
         "label": "EU AI Act"
+      },
+      {
+        "id": "urn:ngm:class:gdpr-compliance",
+        "label": "GDPR Compliance"
       }
     ],
     "contrastsWith": [
@@ -286,8 +286,8 @@
         "label": "Digital Rights"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
+        "id": "urn:ngm:class:fairness",
+        "label": "Fairness"
       },
       {
         "id": "urn:ngm:class:algorithmic-transparency",
@@ -362,10 +362,6 @@
         "label": "AI Ethics"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
-      },
-      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
       },
@@ -384,6 +380,10 @@
       {
         "id": "urn:ngm:class:algorithmic-accountability",
         "label": "Algorithmic Accountability"
+      },
+      {
+        "id": "urn:ngm:class:algorithmic-bias",
+        "label": "Algorithmic Bias"
       }
     ],
     "requires": [
@@ -392,12 +392,8 @@
         "label": "Caching Infrastructure"
       },
       {
-        "id": "urn:ngm:class:database-system",
-        "label": "Database System"
-      },
-      {
-        "id": "urn:ngm:class:database-systems",
-        "label": "Database Systems"
+        "id": "urn:ngm:class:database",
+        "label": "Database"
       },
       {
         "id": "urn:ngm:class:replication",
@@ -418,6 +414,10 @@
       {
         "id": "urn:ngm:class:access-control",
         "label": "Access Control"
+      },
+      {
+        "id": "urn:ngm:class:data-security",
+        "label": "Data Security"
       }
     ],
     "enables": [
@@ -434,7 +434,7 @@
         "label": "State Persistence"
       },
       {
-        "id": "urn:ngm:class:interoperability-standards",
+        "id": "urn:ngm:class:interoperability-standard",
         "label": "Standards Interoperability"
       },
       {
@@ -460,8 +460,8 @@
         "label": "Consistency Protocols"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       }
     ],
     "contrastsWith": [
@@ -534,6 +534,10 @@
         "label": "Thesaurus"
       },
       {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      },
+      {
         "id": "urn:ngm:class:computer-vision",
         "label": "Computer Vision"
       },
@@ -552,10 +556,6 @@
       {
         "id": "urn:ngm:class:hand-tracking",
         "label": "Hand Tracking"
-      },
-      {
-        "id": "urn:ngm:class:haptic-feedback",
-        "label": "Haptic Feedback"
       }
     ],
     "supports": [
@@ -606,8 +606,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       },
       {
         "id": "urn:ngm:class:open-xr",
@@ -638,8 +638,8 @@
         "label": "AI Governance Framework"
       },
       {
-        "id": "urn:ngm:class:ai-transparency-framework",
-        "label": "Ai Transparency Framework"
+        "id": "urn:ngm:class:transparency",
+        "label": "Transparency"
       },
       {
         "id": "urn:ngm:class:ai-governance",
@@ -733,11 +733,127 @@
     {
       "slug": "consent-management",
       "label": "Consent Management"
+    },
+    {
+      "slug": "etsi-isg-ai",
+      "label": "ETSI ISG AI"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.usenix.org/conference/usenixsecurity23/presentation/nair-identification"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/cs/0610105"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.europarl.europa.eu/legislative-train/spotlight-Simplification%202024-2029/file-digital-omnibus-on-ai"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.consilium.europa.eu/en/press/press-releases/2026/06/29/artificial-intelligence-council-gives-final-green-light-to-simplify-and-streamline-rules/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.edpb.europa.eu/system/files/documents/2024-12/edpb_opinion_202428_ai-models_en.pdf"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/guidance/data-use-and-access-act-2025-data-protection-and-privacy-changes"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/guidance/data-use-and-access-act-2025-plans-for-commencement"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/06/one-year-on-marking-the-12-month-commencement-of-the-data-use-and-access-act/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/publications/data-ethics-framework/data-and-ai-ethics-framework"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/70331.html"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-sharing/anonymisation"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://link.springer.com/chapter/10.1007/11681878_14"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1607.00133"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1602.05629"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.edps.europa.eu/data-protection/our-work/publications/techdispatch/2025-06-10-techdispatch-12025-federated-learning_en"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1610.05820"
+    },
+    {
+      "id": "19",
+      "rel": "standard",
+      "resource": "https://www.etsi.org/deliver/etsi_en/304200_304299/304223/02.01.01_60/en_304223v020101p.pdf"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.etsi.org/newsroom/press-releases/2627-etsi-releases-world-leading-standard-for-securing-ai/"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.etsi.org/technical-groups/sai/"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1906.11668"
+    }
+  ]
 }

@@ -113,16 +113,16 @@
   "inheritedRelations": {
     "hasPart": [
       {
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
+      },
+      {
         "id": "urn:ngm:class:coreference-resolution",
         "label": "Coreference Resolution"
       },
       {
         "id": "urn:ngm:class:machine-translation",
         "label": "Machine Translation"
-      },
-      {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
       },
       {
         "id": "urn:ngm:class:text-classification",
@@ -223,8 +223,8 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:knowledge-graphs",
-        "label": "Knowledge Graphs"
+        "id": "urn:ngm:class:knowledge-graph",
+        "label": "Knowledge Graph"
       },
       {
         "id": "urn:ngm:class:multimodal-ai-architecture-ai",
@@ -261,8 +261,8 @@
         "label": "Transformer Architecture"
       },
       {
-        "id": "urn:ngm:class:word-embeddings",
-        "label": "Word Embeddings"
+        "id": "urn:ngm:class:word-embedding",
+        "label": "Word Embedding"
       }
     ],
     "relatedTo": [
@@ -285,7 +285,12 @@
     ]
   },
   "wikilinks": [],
-  "backlinks": [],
+  "backlinks": [
+    {
+      "slug": "semantic-role-labelling",
+      "label": "Semantic Role Labelling"
+    }
+  ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,

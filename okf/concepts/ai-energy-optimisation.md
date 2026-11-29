@@ -4,8 +4,8 @@ type: Class
 title: AI Energy Optimisation
 resource: urn:ngm:class:ai-energy-optimisation
 domain: artificial-intelligence
-description: The set of techniques and engineering practices that reduce the energy consumed by training and running artificial intelligence systems while preserving acceptable task performance, spanning model compression, efficient hardware selection, workload scheduling, and data-centre operation.
-maturity: growing
+description: AI energy optimisation is the body of techniques and engineering practice that reduces the electricity, and hence the carbon, consumed by training and serving artificial intelligence systems while keeping task performance acceptable. It works on the model through compression, efficient architectures and training methods, on the software that runs it, on the hardware and data centre that host it, a
+maturity: emerging
 quality: 0.87
 is-a:
   - urn:ngm:class:artificial-intelligence
@@ -13,11 +13,10 @@ is-a:
   - urn:ngm:class:model-compression
   - urn:ngm:class:green-ai
 hasPart:
-  - urn:ngm:class:neural-network-quantisation
-  - urn:ngm:class:model-pruning
+  - urn:ngm:class:quantisation
+  - urn:ngm:class:pruning
   - urn:ngm:class:knowledge-distillation
   - urn:ngm:class:neural-architecture-search
-  - urn:ngm:class:neural-network-quantisation
   - urn:ngm:class:mixed-precision-training
   - urn:ngm:class:gradient-checkpointing
   - urn:ngm:class:flash-attention
@@ -45,7 +44,7 @@ dependsOn:
   - urn:ngm:class:hardware-acceleration
 implements:
   - urn:ngm:class:green-ai
-  - urn:ngm:class:transformers
+  - urn:ngm:class:transformer-architecture
   - urn:ngm:class:parameter-efficient-fine-tuning
   - urn:ngm:class:model-compression
 contrastsWith:
@@ -74,17 +73,16 @@ standardizedBy:
   - urn:ngm:class:eu-ai-act
 relatedTo:
   - urn:ngm:class:federated-learning
-  - urn:ngm:class:transformers
-  - urn:ngm:class:transformers
+  - urn:ngm:class:transformer-architecture
   - urn:ngm:class:power-usage-effectiveness
   - urn:ngm:class:neuromorphic-computing
   - urn:ngm:class:on-device-inference
   - urn:ngm:class:flash-attention
   - urn:ngm:class:speculative-decoding
   - urn:ngm:class:knowledge-distillation
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T01:15:00Z"}
 ---
 
 # AI Energy Optimisation
 
-The set of techniques and engineering practices that reduce the energy consumed by training and running artificial intelligence systems while preserving acceptable task performance, spanning model compression, efficient hardware selection, workload scheduling, and data-centre operation.
+AI energy optimisation is the body of techniques and engineering practice that reduces the electricity, and hence the carbon, consumed by training and serving artificial intelligence systems while keeping task performance acceptable. It works on the model through compression, efficient architectures and training methods, on the software that runs it, on the hardware and data centre that host it, and on the timing and location of the work. It is closely tied to the Green AI research agenda.

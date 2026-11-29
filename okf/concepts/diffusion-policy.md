@@ -13,7 +13,7 @@ requires:
   - urn:ngm:class:demonstration-data
   - urn:ngm:class:proprioception
 enables:
-  - urn:ngm:class:robot-manipulation
+  - urn:ngm:class:manipulation
   - urn:ngm:class:teleoperation
   - urn:ngm:class:embodied-ai
   - urn:ngm:class:dexterous-manipulation

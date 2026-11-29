@@ -13,9 +13,6 @@ hasPart:
   - urn:ngm:class:computer-science
   - urn:ngm:class:artificial-intelligence
   - urn:ngm:class:ucl-gatsby-computational-neuroscience-unit
-  - urn:ngm:class:gatsby-computational-neuroscience-unit
-  - urn:ngm:class:computer-science
-  - urn:ngm:class:artificial-intelligence
   - urn:ngm:class:ucl-quantum-science-and-technology-institute
 enables:
   - urn:ngm:class:machine-learning
@@ -30,7 +27,7 @@ bridgesTo:
   - urn:ngm:class:spatial-computing
   - urn:ngm:class:digital-health
   - urn:ngm:class:quantum-computing
-  - urn:ngm:class:quantum-computing
+  - urn:ngm:class:alan-turing-institute
 uses:
   - urn:ngm:class:high-performance-computing
   - urn:ngm:class:federated-learning

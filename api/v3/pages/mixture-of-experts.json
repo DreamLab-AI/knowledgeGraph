@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:lcr-swarm/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A sparse neural network architecture in which a learned router (gating network) dispatches each input \u2014 in modern transformers, each token at each MoE layer \u2014 to a small subset of many parallel expert sub-networks, so that total parameter count can grow enormously while per-token computation stays roughly constant; introduced by Jacobs and Jordan in 1991 and revived at scale by Shazeer's sparsely-gated MoE and the Switch Transformer, it underpins frontier models such as Mixtral and DeepSeek-V3.",
+  "definition": "Mixture of Experts (MoE) is a neural network architecture built on conditional computation. A learned router, or gating network, sends each input to a small subset of many parallel expert sub-networks and combines their outputs. In modern transformers the experts replace the dense feed-forward block, so total parameter count can grow far beyond the number of parameters used per token. The design dates from 1991 and now underlies most frontier-scale language models.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:neural-network-architecture",
@@ -78,8 +78,8 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       }
     ],
     "uses": [
@@ -110,11 +110,11 @@
         "label": "Ensemble Methods"
       },
       {
-        "id": "urn:ngm:class:attention-mechanisms",
-        "label": "Attention Mechanisms"
+        "id": "urn:ngm:class:attention-mechanism",
+        "label": "Attention Mechanism"
       },
       {
-        "id": "urn:ngm:class:transformer",
+        "id": "urn:ngm:class:transformer-architecture",
         "label": "Switch Transformer"
       },
       {
@@ -446,7 +446,7 @@
         "label": "Federated Learning"
       },
       {
-        "id": "urn:ngm:class:multi-modal-learning",
+        "id": "urn:ngm:class:multimodal-ai-architecture-learning",
         "label": "Multi-Modal Learning"
       },
       {
@@ -492,8 +492,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -520,10 +520,6 @@
         "label": "Reinforcement Learning"
       },
       {
-        "id": "urn:ngm:class:attention-mechanism",
-        "label": "Attention Mechanism"
-      },
-      {
         "id": "urn:ngm:class:deep-learning",
         "label": "Deep Learning"
       },
@@ -538,6 +534,10 @@
       {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
+      },
+      {
+        "id": "urn:ngm:class:ai-technique",
+        "label": "AI Technique"
       }
     ]
   },
@@ -577,10 +577,6 @@
       "label": "AI Companies"
     },
     {
-      "slug": "ai-inference",
-      "label": "AI Inference"
-    },
-    {
       "slug": "ai-model",
       "label": "AI Model"
     },
@@ -593,12 +589,8 @@
       "label": "Artificial General Intelligence"
     },
     {
-      "slug": "attention-mechanisms",
-      "label": "Attention Mechanisms"
-    },
-    {
-      "slug": "attention",
-      "label": "Attention"
+      "slug": "attention-mechanism",
+      "label": "Attention Mechanism"
     },
     {
       "slug": "cohere",
@@ -613,6 +605,14 @@
       "label": "Feed Forward Network"
     },
     {
+      "slug": "high-speed-interconnect",
+      "label": "High-Speed Interconnect"
+    },
+    {
+      "slug": "inference",
+      "label": "Inference"
+    },
+    {
       "slug": "ms-phi-models",
       "label": "MS Phi models"
     },
@@ -621,25 +621,183 @@
       "label": "Model Optimisation and Performance"
     },
     {
+      "slug": "model-scale",
+      "label": "Model Scale"
+    },
+    {
+      "slug": "nccl",
+      "label": "NCCL"
+    },
+    {
       "slug": "open-generative-ai-tools",
       "label": "Open Generative AI tools"
+    },
+    {
+      "slug": "openvino",
+      "label": "OpenVINO"
     },
     {
       "slug": "prime-intellect",
       "label": "Prime Intellect"
     },
     {
-      "slug": "transformers",
-      "label": "Transformers"
+      "slug": "transformer-architecture",
+      "label": "Transformer Architecture"
     },
     {
       "slug": "translation",
       "label": "Translation"
+    },
+    {
+      "slug": "zero-redundancy-optimiser",
+      "label": "ZeRO Redundancy Optimiser"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2407.06204"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1162/neco.1991.3.1.79"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1162/neco.1994.6.2.181"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1701.06538"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2006.16668"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2101.03961"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2112.06905"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2106.05974"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2202.09368"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2202.08906"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2401.06066"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2412.19437"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2408.15664"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2201.05596"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2401.04088"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2212.05055"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://huggingface.co/blog/moe"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2401.04081"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2402.01771"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2403.19887"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2403.05530"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://ai.meta.com/blog/llama-4-multimodal-intelligence/"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2505.09388"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2507.20534"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2508.10925"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://blogs.nvidia.com/blog/mixture-of-experts-frontier-models/"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://developers.redhat.com/articles/2025/09/08/scaling-deepseek-style-moes-vllm-and-llm-d-using-wide-ep"
+    }
+  ]
 }

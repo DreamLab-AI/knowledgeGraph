@@ -4,7 +4,7 @@ type: Class
 title: DeFi Protocol
 resource: urn:ngm:class:defi-protocol
 domain: blockchain
-description: A DeFi Protocol is a set of immutable or upgradeable smart contracts deployed on a public blockchain that implements a specific financial primitive—such as lending, decentralised exchange, derivatives, or yield aggregation—in a permissionless and non-custodial manner. Protocol logic encodes all rules governing asset custody, interest-rate models, fee distribution, and liquidation mechanics directl
+description: "A DeFi protocol is a set of smart contracts on a public blockchain that implements a financial function, such as exchange, lending, derivatives or yield management, without a custodian or operator. Users keep their assets in their own wallets or in the contracts and interact directly with on-chain code. Rules for pricing, interest, fees and liquidation are fixed in that code, while parameters are "
 maturity: established
 quality: 0.72
 is-a:
@@ -31,7 +31,7 @@ contrastsWith:
 bridgesTo:
   - urn:ngm:class:regulatory-compliance
   - urn:ngm:class:cross-chain-bridge
-  - urn:ngm:class:ai-agent-system
+  - urn:ngm:class:ai-agent
   - urn:ngm:class:virtual-economy
 uses:
   - urn:ngm:class:stablecoin
@@ -45,9 +45,9 @@ relatedTo:
   - urn:ngm:class:impermanent-loss
   - urn:ngm:class:blockchain-security
   - urn:ngm:class:tokenomics
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # DeFi Protocol
 
-A DeFi Protocol is a set of immutable or upgradeable smart contracts deployed on a public blockchain that implements a specific financial primitive—such as lending, decentralised exchange, derivatives, or yield aggregation—in a permissionless and non-custodial manner. Protocol logic encodes all rules governing asset custody, interest-rate models, fee distribution, and liquidation mechanics directly in on-chain code that executes deterministically without intermediaries. Most DeFi protocols expose a composable interface through standardised token standards so that outputs (liquidity tokens, receipt tokens, or yield-bearing positions) can be consumed as inputs by other protocols. Governance over protocol parameters is typically delegated to token holders via an on-chain voting system, making protocol evolution itself a decentralised process.
+A DeFi protocol is a set of smart contracts on a public blockchain that implements a financial function, such as exchange, lending, derivatives or yield management, without a custodian or operator. Users keep their assets in their own wallets or in the contracts and interact directly with on-chain code. Rules for pricing, interest, fees and liquidation are fixed in that code, while parameters are often set by token-holder governance. Protocols share token standards, so one protocol's outputs can serve as another's inputs.

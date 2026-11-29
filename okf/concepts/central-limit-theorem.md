@@ -4,7 +4,7 @@ type: Class
 title: Central Limit Theorem
 resource: urn:ngm:class:central-limit-theorem
 domain: machine-learning
-description: The Central Limit Theorem states that, under broad conditions, the distribution of the sum or mean of a large number of independent, identically distributed random variables approaches a normal distribution regardless of the underlying distribution's shape. It explains the ubiquity of the Gaussian distribution and provides the theoretical basis for many inferential procedures, including confidence
+description: The central limit theorem is a family of results in [[Probability Theory]] stating that the suitably centred and scaled sum of many independent random variables, each with finite variance and none dominating the total, is approximately normally distributed whatever the shape of the individual distributions. It explains why the Gaussian distribution recurs across the sciences and underpins confiden
 maturity: mature
 quality: 0.62
 is-a:
@@ -69,7 +69,6 @@ standardizedBy:
   - urn:ngm:class:esseen-1956
 relatedTo:
   - urn:ngm:class:data-analysis
-  - urn:ngm:class:probability-theory
   - urn:ngm:class:uncertainty-quantification
   - urn:ngm:class:machine-learning
   - urn:ngm:class:law-of-large-numbers
@@ -77,9 +76,9 @@ relatedTo:
   - urn:ngm:class:markov-chain-monte-carlo
   - urn:ngm:class:conformal-prediction
   - urn:ngm:class:information-theory
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T01:15:00Z"}
 ---
 
 # Central Limit Theorem
 
-The Central Limit Theorem states that, under broad conditions, the distribution of the sum or mean of a large number of independent, identically distributed random variables approaches a normal distribution regardless of the underlying distribution's shape. It explains the ubiquity of the Gaussian distribution and provides the theoretical basis for many inferential procedures, including confidence intervals and significance tests. It is foundational to statistics, machine learning, and Monte Carlo estimation.
+The central limit theorem is a family of results in [[Probability Theory]] stating that the suitably centred and scaled sum of many independent random variables, each with finite variance and none dominating the total, is approximately normally distributed whatever the shape of the individual distributions. It explains why the Gaussian distribution recurs across the sciences and underpins confidence intervals, significance tests, Monte Carlo error estimates and the analysis of stochastic optimisation.

@@ -37,8 +37,8 @@
         "label": "Data Collection"
       },
       {
-        "id": "urn:ngm:class:machine-learning-discipline-models",
-        "label": "Machine Learning Models"
+        "id": "urn:ngm:class:machine-learning-discipline-model",
+        "label": "Machine Learning Model"
       },
       {
         "id": "urn:ngm:class:pattern-recognition",
@@ -51,8 +51,8 @@
         "label": "Predictive Analytics"
       },
       {
-        "id": "urn:ngm:class:personalization",
-        "label": "Personalization"
+        "id": "urn:ngm:class:personalisation",
+        "label": "Personalisation"
       },
       {
         "id": "urn:ngm:class:user-experience-optimization",
@@ -151,6 +151,10 @@
         "label": "Computational Infrastructure"
       },
       {
+        "id": "urn:ngm:class:neural-network-architecture",
+        "label": "Neural Network Architecture"
+      },
+      {
         "id": "urn:ngm:class:optimisation-algorithm",
         "label": "Optimisation Algorithm"
       },
@@ -163,16 +167,12 @@
         "label": "Neural Network"
       },
       {
-        "id": "urn:ngm:class:dataset-curation",
-        "label": "Dataset Curation"
+        "id": "urn:ngm:class:data-curation",
+        "label": "Data Curation"
       },
       {
         "id": "urn:ngm:class:gpu-compute",
         "label": "GPU Compute"
-      },
-      {
-        "id": "urn:ngm:class:gradient-descent",
-        "label": "Gradient Descent"
       }
     ],
     "enables": [
@@ -181,12 +181,20 @@
         "label": "Immersive Entertainment"
       },
       {
+        "id": "urn:ngm:class:adaptive-npcs",
+        "label": "Adaptive NPCs"
+      },
+      {
         "id": "urn:ngm:class:autonomous-system",
         "label": "Autonomous Systems"
       },
       {
         "id": "urn:ngm:class:computer-vision",
         "label": "Computer Vision"
+      },
+      {
+        "id": "urn:ngm:class:content-generation",
+        "label": "Content Generation"
       },
       {
         "id": "urn:ngm:class:deep-learning",
@@ -199,14 +207,6 @@
       {
         "id": "urn:ngm:class:natural-language-processing",
         "label": "Natural Language Processing"
-      },
-      {
-        "id": "urn:ngm:class:recommendation-system",
-        "label": "Recommendation System"
-      },
-      {
-        "id": "urn:ngm:class:decision-support",
-        "label": "Decision Support"
       }
     ],
     "dependsOn": [
@@ -305,6 +305,10 @@
         "label": "Association Rule Learning"
       },
       {
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
+      },
+      {
         "id": "urn:ngm:class:data-governance",
         "label": "Data Governance"
       },
@@ -327,10 +331,6 @@
       {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
-      },
-      {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
       }
     ],
     "uses": [
@@ -403,8 +403,8 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",

@@ -30,8 +30,8 @@
     "requires": [],
     "enables": [
       {
-        "id": "urn:ngm:class:database-systems",
-        "label": "Database Systems"
+        "id": "urn:ngm:class:database",
+        "label": "Database"
       }
     ],
     "dependsOn": [],
@@ -51,14 +51,9 @@
   },
   "inferredSuperClasses": [
     {
-      "id": "urn:ngm:class:distributed-systems",
-      "label": "Distributed Systems",
-      "slug": "distributed-systems"
-    },
-    {
-      "id": "urn:ngm:class:digital-infrastructure",
-      "label": "Digital Infrastructure",
-      "slug": "digital-infrastructure"
+      "id": "urn:ngm:class:distributed-system",
+      "label": "Distributed System",
+      "slug": "distributed-system"
     },
     {
       "id": "urn:ngm:class:infra-computing-and-cloud",
@@ -109,16 +104,16 @@
         "label": "Consensus Mechanism"
       },
       {
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
+      },
+      {
         "id": "urn:ngm:class:fault-tolerance",
         "label": "Fault Tolerance"
       },
       {
         "id": "urn:ngm:class:message-passing",
         "label": "Message Passing"
-      },
-      {
-        "id": "urn:ngm:class:replication",
-        "label": "Replication"
       }
     ],
     "requires": [
@@ -135,24 +130,24 @@
         "label": "Virtualisation"
       },
       {
+        "id": "urn:ngm:class:cryptographic-hash",
+        "label": "Cryptographic Hash"
+      },
+      {
+        "id": "urn:ngm:class:data-replication",
+        "label": "Data Replication"
+      },
+      {
+        "id": "urn:ngm:class:fault-tolerance",
+        "label": "Fault Tolerance"
+      },
+      {
         "id": "urn:ngm:class:network-protocol",
         "label": "Network Protocol"
       },
       {
         "id": "urn:ngm:class:time-synchronisation",
         "label": "Clock Synchronisation"
-      },
-      {
-        "id": "urn:ngm:class:cooling-system",
-        "label": "Cooling Systems"
-      },
-      {
-        "id": "urn:ngm:class:power-grid",
-        "label": "Power Grid"
-      },
-      {
-        "id": "urn:ngm:class:hardware",
-        "label": "Hardware"
       }
     ],
     "enables": [
@@ -185,8 +180,8 @@
         "label": "Blockchain"
       },
       {
-        "id": "urn:ngm:class:high-availability",
-        "label": "High Availability"
+        "id": "urn:ngm:class:cloud-computing",
+        "label": "Cloud Computing"
       }
     ],
     "dependsOn": [
@@ -197,13 +192,13 @@
       {
         "id": "urn:ngm:class:high-availability",
         "label": "High Availability"
-      },
-      {
-        "id": "urn:ngm:class:open-source-software",
-        "label": "Open Source Software"
       }
     ],
     "implements": [
+      {
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
+      },
       {
         "id": "urn:ngm:class:cap-theorem",
         "label": "CAP Theorem"
@@ -211,14 +206,6 @@
       {
         "id": "urn:ngm:class:eventual-consistency",
         "label": "Eventual Consistency"
-      },
-      {
-        "id": "urn:ngm:class:containerisation",
-        "label": "Containerisation"
-      },
-      {
-        "id": "urn:ngm:class:infrastructure-as-code",
-        "label": "Infrastructure as Code"
       }
     ],
     "contrastsWith": [
@@ -233,6 +220,10 @@
       {
         "id": "urn:ngm:class:centralised-computing",
         "label": "Centralised Computing"
+      },
+      {
+        "id": "urn:ngm:class:centralised-system",
+        "label": "Centralised System"
       },
       {
         "id": "urn:ngm:class:monolithic-architecture",
@@ -261,20 +252,20 @@
         "label": "Blockchain"
       },
       {
+        "id": "urn:ngm:class:blockchain-network",
+        "label": "Blockchain Network"
+      },
+      {
+        "id": "urn:ngm:class:decentralised-autonomous-organisation",
+        "label": "Decentralised Autonomous Organisation"
+      },
+      {
         "id": "urn:ngm:class:decentralised-governance",
         "label": "Decentralised Governance"
       },
       {
-        "id": "urn:ngm:class:data",
-        "label": "Data"
-      },
-      {
-        "id": "urn:ngm:class:governance",
-        "label": "Governance"
-      },
-      {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       }
     ],
     "uses": [
@@ -295,16 +286,20 @@
         "label": "Object Storage"
       },
       {
-        "id": "urn:ngm:class:remote-procedure-call",
-        "label": "Remote Procedure Call"
+        "id": "urn:ngm:class:consensus-algorithm",
+        "label": "Consensus Algorithm"
       },
       {
-        "id": "urn:ngm:class:service-discovery",
-        "label": "Service Discovery"
+        "id": "urn:ngm:class:distributed-hash-table",
+        "label": "Distributed Hash Table"
       },
       {
-        "id": "urn:ngm:class:serverless-architecture",
-        "label": "Serverless Computing"
+        "id": "urn:ngm:class:gossip-protocol",
+        "label": "Gossip Protocol"
+      },
+      {
+        "id": "urn:ngm:class:leader-election",
+        "label": "Leader Election"
       }
     ],
     "supports": [
@@ -321,24 +316,24 @@
         "label": "Hybrid Cloud"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:stream-processing",
         "label": "Stream Processing"
       },
       {
-        "id": "urn:ngm:class:artificial-intelligence",
-        "label": "Artificial Intelligence"
-      },
-      {
-        "id": "urn:ngm:class:distributed-collaboration",
-        "label": "Distributed Collaboration"
-      },
-      {
         "id": "urn:ngm:class:fault-tolerance",
         "label": "Fault Tolerance"
+      },
+      {
+        "id": "urn:ngm:class:high-availability",
+        "label": "High Availability"
+      },
+      {
+        "id": "urn:ngm:class:scalability",
+        "label": "Scalability"
       }
     ],
     "standardizedBy": [
@@ -351,28 +346,12 @@
         "label": "NIST Cloud Computing Definition"
       },
       {
-        "id": "urn:ngm:class:nist-cloud-computing-definition",
-        "label": "NIST Cloud Computing Definition"
-      },
-      {
-        "id": "urn:ngm:class:cloud-native-computing-foundation",
-        "label": "Cloud Native Computing Foundation"
-      },
-      {
-        "id": "urn:ngm:class:ieee",
-        "label": "IEEE"
-      },
-      {
-        "id": "urn:ngm:class:ietf",
-        "label": "IETF"
-      },
-      {
         "id": "urn:ngm:class:iso-iec",
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -399,6 +378,10 @@
         "label": "Multi-Cloud"
       },
       {
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
+      },
+      {
         "id": "urn:ngm:class:cloud-computing",
         "label": "Cloud Computing"
       },
@@ -407,12 +390,8 @@
         "label": "Digital Infrastructure"
       },
       {
-        "id": "urn:ngm:class:peer-to-peer-network",
-        "label": "Peer-to-Peer Network"
-      },
-      {
-        "id": "urn:ngm:class:cybersecurity",
-        "label": "Cybersecurity"
+        "id": "urn:ngm:class:distributed-computing",
+        "label": "Distributed Computing"
       }
     ]
   },

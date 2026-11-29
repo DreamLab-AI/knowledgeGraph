@@ -17,17 +17,15 @@ hasPart:
   - urn:ngm:class:electronic-product-code
   - urn:ngm:class:ean-barcode
 requires:
-  - urn:ngm:class:open-standards
+  - urn:ngm:class:open-standard
   - urn:ngm:class:data-governance
 enables:
   - urn:ngm:class:supply-chain
   - urn:ngm:class:digital-product-passport
   - urn:ngm:class:traceability
   - urn:ngm:class:inventory-management
-  - urn:ngm:class:traceability
 implements:
   - urn:ngm:class:electronic-data-interchange
-  - urn:ngm:class:gs1-epcis
   - urn:ngm:class:gs1-epcis
 contrastsWith:
   - urn:ngm:class:proprietary-identification
@@ -35,7 +33,6 @@ bridgesTo:
   - urn:ngm:class:verifiable-credentials
   - urn:ngm:class:semantic-web
   - urn:ngm:class:linked-data
-  - urn:ngm:class:semantic-web
   - urn:ngm:class:global-trade-item-number
   - urn:ngm:class:global-location-number
   - urn:ngm:class:serial-shipping-container-code
@@ -50,12 +47,10 @@ supports:
   - urn:ngm:class:regulatory-compliance
 standardizedBy:
   - urn:ngm:class:gs1
-  - urn:ngm:class:gs1
 relatedTo:
   - urn:ngm:class:iso-standards
   - urn:ngm:class:synchronisation
   - urn:ngm:class:product-master-data
-  - urn:ngm:class:synchronisation
   - urn:ngm:class:electronic-data-interchange
   - urn:ngm:class:supply-chain
   - urn:ngm:class:digital-product-passport

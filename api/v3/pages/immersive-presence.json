@@ -74,8 +74,16 @@
   "inheritedRelations": {
     "hasPart": [
       {
+        "id": "urn:ngm:class:augmented-reality",
+        "label": "Augmented Reality"
+      },
+      {
         "id": "urn:ngm:class:haptic-feedback",
         "label": "Haptic Feedback"
+      },
+      {
+        "id": "urn:ngm:class:mixed-reality",
+        "label": "Mixed Reality"
       },
       {
         "id": "urn:ngm:class:presence",
@@ -90,20 +98,12 @@
         "label": "Spatial Audio"
       },
       {
+        "id": "urn:ngm:class:virtual-reality",
+        "label": "Virtual Reality"
+      },
+      {
         "id": "urn:ngm:class:edge-computing",
         "label": "Edge Computing"
-      },
-      {
-        "id": "urn:ngm:class:game-engine",
-        "label": "Game Engine"
-      },
-      {
-        "id": "urn:ngm:class:middleware",
-        "label": "Middleware"
-      },
-      {
-        "id": "urn:ngm:class:mixed-reality-platform",
-        "label": "Mixed Reality Platform"
       }
     ],
     "requires": [
@@ -114,6 +114,14 @@
       {
         "id": "urn:ngm:class:motion-tracking",
         "label": "Motion Tracking"
+      },
+      {
+        "id": "urn:ngm:class:real-time-rendering",
+        "label": "Real-Time Rendering"
+      },
+      {
+        "id": "urn:ngm:class:spatial-audio",
+        "label": "Spatial Audio"
       },
       {
         "id": "urn:ngm:class:virtual-reality",
@@ -128,16 +136,8 @@
         "label": "Low Latency"
       },
       {
-        "id": "urn:ngm:class:real-time-rendering",
-        "label": "Real-Time Rendering"
-      },
-      {
         "id": "urn:ngm:class:sensor-fusion",
         "label": "Sensor Fusion"
-      },
-      {
-        "id": "urn:ngm:class:cognitive-science",
-        "label": "Cognitive Science"
       }
     ],
     "enables": [
@@ -158,23 +158,27 @@
         "label": "Telepresence"
       },
       {
+        "id": "urn:ngm:class:virtual-collaboration",
+        "label": "Virtual Collaboration"
+      },
+      {
+        "id": "urn:ngm:class:virtual-presence",
+        "label": "Virtual Presence"
+      },
+      {
         "id": "urn:ngm:class:open-xr",
         "label": "OpenXR"
       },
       {
         "id": "urn:ngm:class:spatial-computing",
         "label": "Spatial Computing"
-      },
-      {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
-      },
-      {
-        "id": "urn:ngm:class:immersive-computing",
-        "label": "Immersive Computing"
       }
     ],
     "dependsOn": [
+      {
+        "id": "urn:ngm:class:6-do-f-tracking",
+        "label": "6DoF Tracking"
+      },
       {
         "id": "urn:ngm:class:low-latency-network",
         "label": "Low Latency Network"
@@ -182,6 +186,10 @@
       {
         "id": "urn:ngm:class:rendering-pipeline",
         "label": "GPU Rendering Pipeline"
+      },
+      {
+        "id": "urn:ngm:class:spatial-computing",
+        "label": "Spatial Computing"
       }
     ],
     "contrastsWith": [
@@ -204,6 +212,10 @@
         "label": "Blockchain"
       },
       {
+        "id": "urn:ngm:class:digital-twin",
+        "label": "Digital Twin"
+      },
+      {
         "id": "urn:ngm:class:3-d-reconstruction",
         "label": "3D Reconstruction"
       },
@@ -222,10 +234,6 @@
       {
         "id": "urn:ngm:class:geodesy",
         "label": "Geodesy"
-      },
-      {
-        "id": "urn:ngm:class:gesture-recognition",
-        "label": "Gesture Recognition"
       }
     ],
     "uses": [
@@ -238,8 +246,20 @@
         "label": "Digital Twin"
       },
       {
+        "id": "urn:ngm:class:game-engine",
+        "label": "Game Engine"
+      },
+      {
         "id": "urn:ngm:class:mixed-reality",
         "label": "Mixed Reality"
+      },
+      {
+        "id": "urn:ngm:class:spatial-mapping",
+        "label": "3D Spatial Mapping"
+      },
+      {
+        "id": "urn:ngm:class:web-xr",
+        "label": "WebXR"
       },
       {
         "id": "urn:ngm:class:computer-vision",
@@ -248,21 +268,17 @@
       {
         "id": "urn:ngm:class:eye-tracking",
         "label": "Eye Tracking"
-      },
-      {
-        "id": "urn:ngm:class:geospatial-technology",
-        "label": "Geospatial Technology"
-      },
-      {
-        "id": "urn:ngm:class:gpu-computing",
-        "label": "GPU Computing"
-      },
-      {
-        "id": "urn:ngm:class:hand-tracking",
-        "label": "Hand Tracking"
       }
     ],
     "supports": [
+      {
+        "id": "urn:ngm:class:enterprise-training",
+        "label": "Enterprise Training"
+      },
+      {
+        "id": "urn:ngm:class:experiential-learning",
+        "label": "Experiential Learning"
+      },
       {
         "id": "urn:ngm:class:virtual-collaboration",
         "label": "Virtual Collaboration"
@@ -298,8 +314,20 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:avatar",
+        "label": "Avatar"
+      },
+      {
+        "id": "urn:ngm:class:digital-experience",
+        "label": "Digital Experience"
+      },
+      {
         "id": "urn:ngm:class:extended-reality",
         "label": "Extended Reality"
+      },
+      {
+        "id": "urn:ngm:class:user-generated-content",
+        "label": "User-Generated Content"
       },
       {
         "id": "urn:ngm:class:sc-display-and-rendering",
@@ -316,18 +344,6 @@
       {
         "id": "urn:ngm:class:positioning-navigation-and-timing",
         "label": "Positioning Navigation and Timing"
-      },
-      {
-        "id": "urn:ngm:class:affective-computing",
-        "label": "Affective Computing"
-      },
-      {
-        "id": "urn:ngm:class:conversational-ai",
-        "label": "Conversational AI"
-      },
-      {
-        "id": "urn:ngm:class:user-experience-design",
-        "label": "User Experience Design"
       }
     ]
   },

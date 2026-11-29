@@ -15,7 +15,7 @@ requires:
 enables:
   - urn:ngm:class:multi-party-royalties
   - urn:ngm:class:digital-marketplace
-  - urn:ngm:class:non-fungible-token-nft
+  - urn:ngm:class:nft
 dependsOn:
   - urn:ngm:class:content-distribution
   - urn:ngm:class:digital-payment-system

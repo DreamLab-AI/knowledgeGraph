@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Agent-to-Agent Protocol is a class of communication specifications that define how autonomous AI agents discover one another, advertise capabilities, delegate tasks, and exchange results directly \u2014 without requiring a centralised broker \u2014 enabling peer-to-peer coordination between agents built by different organisations or on different frameworks. These protocols treat agents as first-class addressable entities with discoverable skill sets and negotiable service contracts.",
+  "definition": "An agent-to-agent protocol is a communication specification that lets independently built software agents discover one another, describe what they can do, delegate tasks, and exchange results and state without sharing an implementation or framework. The class runs from 1990s agent communication languages such as KQML and FIPA ACL to the Agent2Agent (A2A) protocol, the dominant open standard for language-model-based agents since its 1.0 release in 2026.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:agent-communication-protocol",
@@ -70,12 +70,12 @@
         "label": "Capability Advertisement"
       },
       {
-        "id": "urn:ngm:class:http-protocol",
-        "label": "HTTP Protocol"
+        "id": "urn:ngm:class:http",
+        "label": "HTTP"
       },
       {
-        "id": "urn:ngm:class:json-data-interchange-format-rpc-2-0",
-        "label": "JSON-RPC 2.0"
+        "id": "urn:ngm:class:json-data-interchange-format-rpc",
+        "label": "JSON-RPC"
       }
     ],
     "enables": [
@@ -114,8 +114,8 @@
         "label": "Large Language Model"
       },
       {
-        "id": "urn:ngm:class:http-protocol",
-        "label": "HTTP Protocol"
+        "id": "urn:ngm:class:http",
+        "label": "HTTP"
       },
       {
         "id": "urn:ngm:class:oauth-2-0",
@@ -128,8 +128,8 @@
     ],
     "implements": [
       {
-        "id": "urn:ngm:class:agent2-agent-protocol-google-2025",
-        "label": "Agent2Agent Protocol (Google 2025)"
+        "id": "urn:ngm:class:agent2-agent-protocol",
+        "label": "Agent2Agent Protocol"
       },
       {
         "id": "urn:ngm:class:fipa-acl",
@@ -152,16 +152,16 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:web-of-things",
         "label": "Web of Things"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:supply-chain-automation",
@@ -186,8 +186,8 @@
         "label": "JSON-LD"
       },
       {
-        "id": "urn:ngm:class:json-data-interchange-format-rpc-2-0",
-        "label": "JSON-RPC 2.0"
+        "id": "urn:ngm:class:json-data-interchange-format-rpc",
+        "label": "JSON-RPC"
       },
       {
         "id": "urn:ngm:class:server-sent-events",
@@ -273,9 +273,9 @@
       "slug": "communication-protocol"
     },
     {
-      "id": "urn:ngm:class:distributed-systems",
-      "label": "Distributed Systems",
-      "slug": "distributed-systems"
+      "id": "urn:ngm:class:distributed-system",
+      "label": "Distributed System",
+      "slug": "distributed-system"
     },
     {
       "id": "urn:ngm:class:interoperability",
@@ -288,11 +288,6 @@
       "slug": "communication-infrastructure"
     },
     {
-      "id": "urn:ngm:class:digital-infrastructure",
-      "label": "Digital Infrastructure",
-      "slug": "digital-infrastructure"
-    },
-    {
       "id": "urn:ngm:class:human-robot-interaction",
       "label": "Human Robot Interaction",
       "slug": "human-robot-interaction"
@@ -301,6 +296,11 @@
       "id": "urn:ngm:class:information-architecture",
       "label": "Information Architecture",
       "slug": "information-architecture"
+    },
+    {
+      "id": "urn:ngm:class:infra-computing-and-cloud",
+      "label": "Computing and Cloud",
+      "slug": "infra-computing-and-cloud"
     },
     {
       "id": "urn:ngm:class:infra-network-and-comms",
@@ -318,11 +318,6 @@
       "slug": "cat-ai-infrastructure"
     },
     {
-      "id": "urn:ngm:class:infra-computing-and-cloud",
-      "label": "Computing and Cloud",
-      "slug": "infra-computing-and-cloud"
-    },
-    {
       "id": "urn:ngm:class:infrastructure",
       "label": "Infrastructure",
       "slug": "infrastructure"
@@ -338,11 +333,6 @@
       "slug": "robotics"
     },
     {
-      "id": "urn:ngm:class:roboticsdomain",
-      "label": "RoboticsDomain",
-      "slug": "roboticsdomain"
-    },
-    {
       "id": "urn:ngm:class:ai-research-area",
       "label": "AI Research Area",
       "slug": "ai-research-area"
@@ -356,6 +346,11 @@
       "id": "urn:ngm:class:automation",
       "label": "Automation",
       "slug": "automation"
+    },
+    {
+      "id": "urn:ngm:class:digital-infrastructure",
+      "label": "Digital Infrastructure",
+      "slug": "digital-infrastructure"
     },
     {
       "id": "urn:ngm:class:software-engineering",
@@ -410,8 +405,8 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:ontology",
@@ -434,8 +429,8 @@
         "label": "Bandwidth Constraints"
       },
       {
-        "id": "urn:ngm:class:data-serialization",
-        "label": "Data Serialisation"
+        "id": "urn:ngm:class:data-encoding",
+        "label": "Data Encoding"
       },
       {
         "id": "urn:ngm:class:fault-tolerance",
@@ -482,8 +477,8 @@
         "label": "Concurrent Programming"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:game-theory",
@@ -562,20 +557,20 @@
         "label": "Data Serialisation Format"
       },
       {
+        "id": "urn:ngm:class:proprietary-interface",
+        "label": "Proprietary Interface"
+      },
+      {
         "id": "urn:ngm:class:centralised-computing",
         "label": "Centralised Computing"
       },
       {
+        "id": "urn:ngm:class:centralised-system",
+        "label": "Centralised System"
+      },
+      {
         "id": "urn:ngm:class:monolithic-architecture",
         "label": "Monolithic Architecture"
-      },
-      {
-        "id": "urn:ngm:class:vendor-lock-in",
-        "label": "Vendor Lock-In"
-      },
-      {
-        "id": "urn:ngm:class:autonomous-robot",
-        "label": "Autonomous Robot"
       }
     ],
     "bridgesTo": [
@@ -608,8 +603,8 @@
         "label": "Model Context Protocol"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:agent-communication-language",
+        "label": "Agent Communication Language"
       }
     ],
     "uses": [
@@ -622,8 +617,8 @@
         "label": "Decentralised Identifier"
       },
       {
-        "id": "urn:ngm:class:http-protocol",
-        "label": "HTTP Protocol"
+        "id": "urn:ngm:class:http",
+        "label": "HTTP"
       },
       {
         "id": "urn:ngm:class:ontology",
@@ -694,6 +689,14 @@
         "label": "IETF"
       },
       {
+        "id": "urn:ngm:class:ieee",
+        "label": "IEEE"
+      },
+      {
+        "id": "urn:ngm:class:iso",
+        "label": "ISO"
+      },
+      {
         "id": "urn:ngm:class:cosmos-ibc",
         "label": "Cosmos IBC"
       },
@@ -702,16 +705,8 @@
         "label": "HL7 FHIR"
       },
       {
-        "id": "urn:ngm:class:w-3-c-standards",
-        "label": "W3C Standards"
-      },
-      {
-        "id": "urn:ngm:class:cloud-native-computing-foundation",
-        "label": "Cloud Native Computing Foundation"
-      },
-      {
-        "id": "urn:ngm:class:ieee",
-        "label": "IEEE"
+        "id": "urn:ngm:class:iso-iec",
+        "label": "ISO/IEC Standards"
       }
     ],
     "partOf": [
@@ -797,8 +792,8 @@
       "label": "Decentralised Identifier"
     },
     {
-      "slug": "agent2-agent-protocol-google-2025",
-      "label": "Agent2Agent Protocol (Google 2025)"
+      "slug": "agent2-agent-protocol",
+      "label": "Agent2Agent Protocol"
     },
     {
       "slug": "fipa-acl",
@@ -825,8 +820,8 @@
       "label": "Prompt Injection"
     },
     {
-      "slug": "microservices-architecture",
-      "label": "Microservices Architecture"
+      "slug": "microservices",
+      "label": "Microservices"
     },
     {
       "slug": "web-of-things",
@@ -853,8 +848,8 @@
       "label": "Server-Sent Events"
     },
     {
-      "slug": "json-rpc-2-0",
-      "label": "JSON-RPC 2.0"
+      "slug": "json-data-interchange-format-rpc",
+      "label": "JSON-RPC"
     },
     {
       "slug": "agent-identity",
@@ -901,8 +896,8 @@
       "label": "Distributed Systems"
     },
     {
-      "slug": "http-protocol",
-      "label": "HTTP Protocol"
+      "slug": "http",
+      "label": "HTTP"
     },
     {
       "slug": "linux-foundation",
@@ -1015,20 +1010,12 @@
   ],
   "backlinks": [
     {
-      "slug": "a2-a-protocol",
-      "label": "A2A Protocol"
-    },
-    {
       "slug": "ai-agent-coordination",
       "label": "AI Agent Coordination"
     },
     {
       "slug": "ai-agent",
       "label": "AI Agent"
-    },
-    {
-      "slug": "ai-agents",
-      "label": "ai agents"
     },
     {
       "slug": "agent-communication-protocol",
@@ -1051,8 +1038,12 @@
       "label": "Agent Orchestrator"
     },
     {
-      "slug": "agent2-agent-protocol-google-2025",
-      "label": "Agent2Agent Protocol (Google 2025)"
+      "slug": "agent2-agent-protocol",
+      "label": "Agent2Agent Protocol"
+    },
+    {
+      "slug": "etsi-isg-eni",
+      "label": "ETSI ISG ENI"
     },
     {
       "slug": "external-ai-harness",
@@ -1075,5 +1066,137 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1017/S0269888900008122"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "http://www.fipa.org/specs/fipa00061/"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://developers.googleblog.com/en/a2a-a-new-era-of-agent-interoperability/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://developers.googleblog.com/google-cloud-donates-a2a-to-linux-foundation/"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://modelcontextprotocol.io/specification"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.linuxfoundation.org/press/linux-foundation-announces-the-formation-of-the-Agentic-ai-foundation"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://a2a-protocol.org/v1.0.0/specification/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://a2a-protocol.org/latest/whats-new-v1/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://a2a-protocol.org/latest/blog/2026/03/12/a2a-protocol-ships-v10-production-ready-standard-for-agent-to-agent-communication/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://agent2agent.info/specification/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://a2a-protocol.org/latest/roadmap/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://lfaidata.foundation/communityblog/2025/08/29/acp-joins-forces-with-a2a-under-the-linux-foundations-lf-ai-data/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2508.00007"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.w3.org/community/agentprotocol/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://cloud.google.com/blog/products/ai-machine-learning/announcing-agents-to-payments-ap2-protocol"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.formance.com/blog/product/ap2-x402-acp-agentic-payment-protocols"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2505.02279"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://a2a-protocol.org/latest/blog/2026/08/27/a-new-chapter-for-a2a-joining-the-agentic-ai-foundation/"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://aaif.io/blog/a2a-joins-aaif"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2504.16902"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2610.12524"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://unit42.paloaltonetworks.com/agent-session-smuggling-in-agent2agent-systems/"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2609.10871"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2611.18887"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2602.11327"
+    }
+  ]
 }

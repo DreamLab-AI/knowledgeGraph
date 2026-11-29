@@ -13,7 +13,7 @@ enables:
   - urn:ngm:class:agentic-internet
   - urn:ngm:class:autonomous-task-execution
 uses:
-  - urn:ngm:class:micropayments
+  - urn:ngm:class:micropayment
   - urn:ngm:class:digital-currency
   - urn:ngm:class:lightning-network
 relatedTo:

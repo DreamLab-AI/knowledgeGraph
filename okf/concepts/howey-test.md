@@ -15,7 +15,7 @@ dependsOn:
   - urn:ngm:class:securities-act-1933
   - urn:ngm:class:securities-exchange-act-1934
 contrastsWith:
-  - urn:ngm:class:eu-mi-ca-regulation
+  - urn:ngm:class:mi-ca
 bridgesTo:
   - urn:ngm:class:security-token-offering
   - urn:ngm:class:initial-coin-offering

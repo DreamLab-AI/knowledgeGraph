@@ -4,7 +4,7 @@ type: Class
 title: Confidential Computing
 resource: urn:ngm:class:confidential-computing
 domain: security
-description: A hardware-based security paradigm that protects data in use by isolating computation within trusted execution environments (TEEs) backed by processor security extensions (Intel SGX, AMD SEV, ARM TrustZone). It extends encryption from data at rest and in transit to data actively being processed, preventing access even by privileged software, hypervisors, or cloud providers. Key AI applications inc
+description: Confidential computing is the protection of data in use by performing computation inside a hardware-based, attested trusted execution environment, so that code and data stay hidden from, and unmodifiable by, the host operating system, hypervisor and cloud operator. It closes the gap left by encryption at rest and in transit, and it depends on remote attestation to prove to a relying party that the
 maturity: established
 quality: 0.8
 is-a:
@@ -30,10 +30,13 @@ contrastsWith:
 bridgesTo:
   - urn:ngm:class:blockchain
   - urn:ngm:class:digital-twin
+  - urn:ngm:class:data-sovereignty
 uses:
   - urn:ngm:class:homomorphic-encryption
-  - urn:ngm:class:secure-multi-party-computation
+  - urn:ngm:class:multi-party-computation
   - urn:ngm:class:differential-privacy
+  - urn:ngm:class:attestation
+  - urn:ngm:class:key-management-system
 supports:
   - urn:ngm:class:gdpr-compliance
   - urn:ngm:class:hardware-security-module
@@ -45,9 +48,11 @@ relatedTo:
   - urn:ngm:class:cybersecurity
   - urn:ngm:class:data-security
   - urn:ngm:class:ai-security
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:trusted-platform-module
+  - urn:ngm:class:side-channel-attack
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T15:20:00Z"}
 ---
 
 # Confidential Computing
 
-A hardware-based security paradigm that protects data in use by isolating computation within trusted execution environments (TEEs) backed by processor security extensions (Intel SGX, AMD SEV, ARM TrustZone). It extends encryption from data at rest and in transit to data actively being processed, preventing access even by privileged software, hypervisors, or cloud providers. Key AI applications include secure model training, private inference, and TEE-protected federated learning aggregation.
+Confidential computing is the protection of data in use by performing computation inside a hardware-based, attested trusted execution environment, so that code and data stay hidden from, and unmodifiable by, the host operating system, hypervisor and cloud operator. It closes the gap left by encryption at rest and in transit, and it depends on remote attestation to prove to a relying party that the expected code is running on genuine, correctly configured hardware.

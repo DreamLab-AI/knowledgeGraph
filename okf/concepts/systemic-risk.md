@@ -4,7 +4,7 @@ type: Class
 title: Systemic Risk
 resource: urn:ngm:class:systemic-risk
 domain: artificial-intelligence
-description: Risk specific to high-impact capabilities of general-purpose AI models with significant impact on the Union market due to reach, or actual or foreseeable negative effects on public health, safety, fundamental rights, environment, democracy, or rule of law. Under EU AI Act Article 51, models exceeding 10^25 FLOPs training compute or matching the most advanced GPAI capabilities are presumed to carry
+description: Systemic risk, in the context of the EU AI Act, is a risk specific to the high-impact capabilities of general-purpose AI models that can be propagated at scale across the value chain and has a significant effect on the Union market or on public health, safety, public security, fundamental rights or society as a whole. Models presumed to carry it, chiefly those trained with more than 10^25 floating
 maturity: emerging
 quality: 0.72
 is-a:
@@ -42,9 +42,9 @@ relatedTo:
   - urn:ngm:class:cybersecurity
   - urn:ngm:class:ai-alignment
   - urn:ngm:class:emergent-capabilities
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Systemic Risk
 
-Risk specific to high-impact capabilities of general-purpose AI models with significant impact on the Union market due to reach, or actual or foreseeable negative effects on public health, safety, fundamental rights, environment, democracy, or rule of law. Under EU AI Act Article 51, models exceeding 10^25 FLOPs training compute or matching the most advanced GPAI capabilities are presumed to carry systemic risk and face enhanced obligations including adversarial testing, incident reporting, and cybersecurity protection.
+Systemic risk, in the context of the EU AI Act, is a risk specific to the high-impact capabilities of general-purpose AI models that can be propagated at scale across the value chain and has a significant effect on the Union market or on public health, safety, public security, fundamental rights or society as a whole. Models presumed to carry it, chiefly those trained with more than 10^25 floating-point operations, face additional evaluation, mitigation, incident-reporting and cybersecurity duties.

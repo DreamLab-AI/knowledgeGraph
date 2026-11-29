@@ -4,7 +4,7 @@
   "slug": "ly-coris",
   "public": true,
   "classIri": "urn:ngm:class:ly-coris",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
@@ -82,7 +82,7 @@
         "label": "AdaLoRA"
       },
       {
-        "id": "urn:ngm:class:lo-ra-fine-tuning",
+        "id": "urn:ngm:class:low-rank-adaptation",
         "label": "LoRA Fine-Tuning"
       },
       {
@@ -214,7 +214,7 @@
         "label": "Model Training"
       },
       {
-        "id": "urn:ngm:class:neural-network-quantisation",
+        "id": "urn:ngm:class:quantisation",
         "label": "Model Quantisation"
       }
     ],
@@ -252,10 +252,6 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
       },
@@ -281,7 +277,7 @@
     },
     {
       "slug": "lo-ra-do-ra-etc",
-      "label": "LoRA DoRA etc"
+      "label": "Low-Rank Adaptation Variants"
     }
   ],
   "reviewBinding": {

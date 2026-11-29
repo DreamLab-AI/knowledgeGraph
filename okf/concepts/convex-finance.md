@@ -26,24 +26,22 @@ contrastsWith:
   - urn:ngm:class:concentrated-liquidity
   - urn:ngm:class:aura-finance
   - urn:ngm:class:yearn
-  - urn:ngm:class:yearn
 bridgesTo:
   - urn:ngm:class:on-chain-governance
   - urn:ngm:class:mechanism-design
 uses:
   - urn:ngm:class:automated-market-maker
   - urn:ngm:class:liquidity-pool
-  - urn:ngm:class:token-economics
+  - urn:ngm:class:tokenomics
   - urn:ngm:class:curve-finance
   - urn:ngm:class:governance-token
 partOf:
-  - urn:ngm:class:decentralized-finance-de-fi
+  - urn:ngm:class:decentralised-finance
   - urn:ngm:class:curve-wars
 relatedTo:
   - urn:ngm:class:decentralised-autonomous-organisation
   - urn:ngm:class:total-value-locked
   - urn:ngm:class:frax-finance
-  - urn:ngm:class:decentralised-autonomous-organisation
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

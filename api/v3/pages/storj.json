@@ -60,14 +60,14 @@
       "slug": "data-management"
     },
     {
-      "id": "urn:ngm:class:distributed-systems",
-      "label": "Distributed Systems",
-      "slug": "distributed-systems"
+      "id": "urn:ngm:class:distributed-system",
+      "label": "Distributed System",
+      "slug": "distributed-system"
     },
     {
-      "id": "urn:ngm:class:digital-infrastructure",
-      "label": "Digital Infrastructure",
-      "slug": "digital-infrastructure"
+      "id": "urn:ngm:class:infra-computing-and-cloud",
+      "label": "Computing and Cloud",
+      "slug": "infra-computing-and-cloud"
     },
     {
       "id": "urn:ngm:class:infra-data-management",
@@ -83,11 +83,6 @@
       "id": "urn:ngm:class:cat-ai-infrastructure",
       "label": "AI Infrastructure (Artificial Intelligence)",
       "slug": "cat-ai-infrastructure"
-    },
-    {
-      "id": "urn:ngm:class:infra-computing-and-cloud",
-      "label": "Computing and Cloud",
-      "slug": "infra-computing-and-cloud"
     },
     {
       "id": "urn:ngm:class:ai-research-area",
@@ -161,12 +156,12 @@
         "label": "Data Storage"
       },
       {
-        "id": "urn:ngm:class:network-protocol",
-        "label": "Network Protocol"
+        "id": "urn:ngm:class:data-replication",
+        "label": "Data Replication"
       },
       {
-        "id": "urn:ngm:class:time-synchronisation",
-        "label": "Clock Synchronisation"
+        "id": "urn:ngm:class:fault-tolerance",
+        "label": "Fault Tolerance"
       }
     ],
     "enables": [
@@ -211,10 +206,6 @@
       {
         "id": "urn:ngm:class:consensus-mechanism",
         "label": "Consensus Mechanism"
-      },
-      {
-        "id": "urn:ngm:class:open-source-software",
-        "label": "Open Source Software"
       }
     ],
     "implements": [
@@ -231,20 +222,16 @@
         "label": "IPFS"
       },
       {
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
+      },
+      {
         "id": "urn:ngm:class:cap-theorem",
         "label": "CAP Theorem"
       },
       {
         "id": "urn:ngm:class:eventual-consistency",
         "label": "Eventual Consistency"
-      },
-      {
-        "id": "urn:ngm:class:containerisation",
-        "label": "Containerisation"
-      },
-      {
-        "id": "urn:ngm:class:infrastructure-as-code",
-        "label": "Infrastructure as Code"
       }
     ],
     "contrastsWith": [
@@ -259,6 +246,10 @@
       {
         "id": "urn:ngm:class:centralised-computing",
         "label": "Centralised Computing"
+      },
+      {
+        "id": "urn:ngm:class:centralised-system",
+        "label": "Centralised System"
       },
       {
         "id": "urn:ngm:class:monolithic-architecture",
@@ -325,16 +316,16 @@
         "label": "Token Incentive"
       },
       {
-        "id": "urn:ngm:class:remote-procedure-call",
-        "label": "Remote Procedure Call"
+        "id": "urn:ngm:class:consensus-algorithm",
+        "label": "Consensus Algorithm"
       },
       {
-        "id": "urn:ngm:class:service-discovery",
-        "label": "Service Discovery"
+        "id": "urn:ngm:class:distributed-hash-table",
+        "label": "Distributed Hash Table"
       },
       {
-        "id": "urn:ngm:class:kubernetes",
-        "label": "Kubernetes"
+        "id": "urn:ngm:class:gossip-protocol",
+        "label": "Gossip Protocol"
       }
     ],
     "supports": [
@@ -343,8 +334,8 @@
         "label": "Decentralised Application"
       },
       {
-        "id": "urn:ngm:class:non-fungible-token",
-        "label": "Non-Fungible Token"
+        "id": "urn:ngm:class:nft",
+        "label": "NFT"
       },
       {
         "id": "urn:ngm:class:ai-infrastructure",
@@ -363,8 +354,8 @@
         "label": "Edge Computing"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:stream-processing",
@@ -381,24 +372,12 @@
         "label": "GDPR"
       },
       {
-        "id": "urn:ngm:class:cloud-native-computing-foundation",
-        "label": "Cloud Native Computing Foundation"
-      },
-      {
-        "id": "urn:ngm:class:ieee",
-        "label": "IEEE"
-      },
-      {
-        "id": "urn:ngm:class:ietf",
-        "label": "IETF"
-      },
-      {
         "id": "urn:ngm:class:iso-iec",
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [

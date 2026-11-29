@@ -4,7 +4,7 @@ type: Class
 title: Speech and Voice
 resource: urn:ngm:class:speech-and-voice
 domain: artificial-intelligence
-description: Speech and Voice AI is the computational subdomain of artificial intelligence encompassing mods for producing, recognising, transforming, cloning, and reasoning over human speech audio signals, implemented through neural architectures ranging from WaveNet autoregressive dilated convolutional voco...
+description: Speech and Voice is the field of machine processing of spoken language and the human voice, covering automatic speech recognition (audio to text), text-to-speech synthesis (text to audio) and related tasks such as speaker verification, voice conversion and speech enhancement. Modern systems rely on neural acoustic models, vocoders and language models, and underpin voice assistants, call-centre aut
 maturity: established
 quality: 0.52
 is-a:
@@ -24,6 +24,10 @@ hasPart:
   - urn:ngm:class:text-to-speech
   - urn:ngm:class:speech-enhancement
   - urn:ngm:class:prosody-modelling
+  - urn:ngm:class:speaker-recognition
+  - urn:ngm:class:speaker-diarisation
+  - urn:ngm:class:voice-activity-detection
+  - urn:ngm:class:acoustic-model
 requires:
   - urn:ngm:class:language-model
   - urn:ngm:class:low-latency-computing
@@ -31,7 +35,6 @@ requires:
   - urn:ngm:class:speech-corpus
   - urn:ngm:class:streaming-infrastructure
   - urn:ngm:class:audio-data
-  - urn:ngm:class:language-models
   - urn:ngm:class:neural-network
 enables:
   - urn:ngm:class:podcast-production
@@ -41,8 +44,10 @@ enables:
   - urn:ngm:class:conversational-ai
   - urn:ngm:class:human-computer-interaction
   - urn:ngm:class:real-time-translation
-  - urn:ngm:class:voice-assistants
   - urn:ngm:class:voice-security
+  - urn:ngm:class:voice-interfaces
+  - urn:ngm:class:voice-user-interface
+  - urn:ngm:class:real-time-transcription
 dependsOn:
   - urn:ngm:class:deep-learning
   - urn:ngm:class:signal-processing
@@ -50,11 +55,11 @@ dependsOn:
   - urn:ngm:class:information-theory
   - urn:ngm:class:large-language-model
 implements:
-  - urn:ngm:class:state-space-models
+  - urn:ngm:class:state-space-model
   - urn:ngm:class:wave-net
   - urn:ngm:class:attention-mechanism
   - urn:ngm:class:contrastive-learning
-  - urn:ngm:class:diffusion-models
+  - urn:ngm:class:diffusion-model
   - urn:ngm:class:transformer-architecture
   - urn:ngm:class:vits
 contrastsWith:
@@ -70,7 +75,7 @@ uses:
   - urn:ngm:class:telephony
   - urn:ngm:class:web-socket
   - urn:ngm:class:web-rtc
-  - urn:ngm:class:rest-apis
+  - urn:ngm:class:hidden-markov-model
 supports:
   - urn:ngm:class:customer-service-automation
   - urn:ngm:class:education-technology
@@ -82,17 +87,14 @@ standardizedBy:
   - urn:ngm:class:ieee
   - urn:ngm:class:ietf
   - urn:ngm:class:w3-c-web-speech-api
-  - urn:ngm:class:ietf
-  - urn:ngm:class:ieee
 relatedTo:
   - urn:ngm:class:ai-ethics
   - urn:ngm:class:digital-identity
-  - urn:ngm:class:multimodal-ai-architecture-ai
-  - urn:ngm:class:natural-language-processing
   - urn:ngm:class:emotional-ai
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:emotion-recognition
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Speech and Voice
 
-Speech and Voice AI is the computational subdomain of artificial intelligence encompassing mods for producing, recognising, transforming, cloning, and reasoning over human speech audio signals, implemented through neural architectures ranging from WaveNet autoregressive dilated convolutional voco...
+Speech and Voice is the field of machine processing of spoken language and the human voice, covering automatic speech recognition (audio to text), text-to-speech synthesis (text to audio) and related tasks such as speaker verification, voice conversion and speech enhancement. Modern systems rely on neural acoustic models, vocoders and language models, and underpin voice assistants, call-centre automation, accessibility tools and real-time translation.

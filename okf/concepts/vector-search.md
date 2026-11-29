@@ -13,10 +13,8 @@ hasPart:
   - urn:ngm:class:hnsw-index
   - urn:ngm:class:inverted-index
   - urn:ngm:class:product-quantisation
-  - urn:ngm:class:hnsw-index
-  - urn:ngm:class:inverted-index
 requires:
-  - urn:ngm:class:embeddings
+  - urn:ngm:class:embedding
   - urn:ngm:class:embedding-model
   - urn:ngm:class:similarity-metric
 enables:
@@ -27,14 +25,11 @@ enables:
 dependsOn:
   - urn:ngm:class:nearest-neighbor-search
   - urn:ngm:class:vector-index
-  - urn:ngm:class:nearest-neighbor-search
 contrastsWith:
   - urn:ngm:class:keyword-search
   - urn:ngm:class:nearest-neighbor-search
-  - urn:ngm:class:nearest-neighbor-search
 bridgesTo:
   - urn:ngm:class:knowledge-graph
-  - urn:ngm:class:spatial-index
   - urn:ngm:class:spatial-index
 uses:
   - urn:ngm:class:cosine-similarity

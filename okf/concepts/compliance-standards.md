@@ -16,14 +16,12 @@ requires:
   - urn:ngm:class:regulatory-guidance
   - urn:ngm:class:risk-assessment
   - urn:ngm:class:audit-and-accountability
-  - urn:ngm:class:monitoring-systems
 enables:
   - urn:ngm:class:consumer-protection
   - urn:ngm:class:legal-compliance
   - urn:ngm:class:data-protection
   - urn:ngm:class:trust-and-safety
   - urn:ngm:class:interoperability
-  - urn:ngm:class:consumer-protection
 dependsOn:
   - urn:ngm:class:legal-framework
   - urn:ngm:class:identity-and-access-management

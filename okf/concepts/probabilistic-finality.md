@@ -10,7 +10,7 @@ quality: 0.5
 is-a:
   - urn:ngm:class:bc-protocol-and-consensus
   - urn:ngm:class:blockchain
-  - urn:ngm:class:transaction-finality
+  - urn:ngm:class:finality
 requires:
   - urn:ngm:class:longest-chain-rule
 contrastsWith:

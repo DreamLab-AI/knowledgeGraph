@@ -25,7 +25,7 @@ bridgesTo:
 uses:
   - urn:ngm:class:monitoring
 supports:
-  - urn:ngm:class:threat-model
+  - urn:ngm:class:threat-modelling
   - urn:ngm:class:cybersecurity
 partOf:
   - urn:ngm:class:vulnerability-management

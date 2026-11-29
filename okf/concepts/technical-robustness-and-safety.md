@@ -17,7 +17,7 @@ requires:
 enables:
   - urn:ngm:class:ai-safety
   - urn:ngm:class:responsible-ai
-  - urn:ngm:class:model-robustness
+  - urn:ngm:class:robustness
 uses:
   - urn:ngm:class:red-teaming
   - urn:ngm:class:data-poisoning

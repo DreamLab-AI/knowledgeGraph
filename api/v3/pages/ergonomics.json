@@ -134,11 +134,6 @@
       "slug": "robotics"
     },
     {
-      "id": "urn:ngm:class:roboticsdomain",
-      "label": "RoboticsDomain",
-      "slug": "roboticsdomain"
-    },
-    {
       "id": "urn:ngm:class:ai-research-area",
       "label": "AI Research Area",
       "slug": "ai-research-area"
@@ -197,16 +192,16 @@
         "label": "Accessibility"
       },
       {
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
+      },
+      {
         "id": "urn:ngm:class:collaborative-systems-modality-robot",
         "label": "Collaborative Robot"
       },
       {
         "id": "urn:ngm:class:gesture-recognition",
         "label": "Gesture Recognition"
-      },
-      {
-        "id": "urn:ngm:class:haptic-feedback",
-        "label": "Haptic Feedback"
       }
     ],
     "requires": [
@@ -231,16 +226,16 @@
         "label": "Safety Metrics"
       },
       {
-        "id": "urn:ngm:class:safetymetrics",
-        "label": "SafetyMetrics"
-      },
-      {
         "id": "urn:ngm:class:shared-workspace",
         "label": "Shared Workspace"
       },
       {
-        "id": "urn:ngm:class:sharedworkspace",
-        "label": "SharedWorkspace"
+        "id": "urn:ngm:class:user-experience",
+        "label": "User Experience"
+      },
+      {
+        "id": "urn:ngm:class:cognitive-science",
+        "label": "Cognitive Science"
       }
     ],
     "enables": [
@@ -265,12 +260,12 @@
         "label": "Collaborative Robot"
       },
       {
-        "id": "urn:ngm:class:safety-metrics",
-        "label": "Safety Metrics"
+        "id": "urn:ngm:class:robot-control",
+        "label": "Robot Control"
       },
       {
-        "id": "urn:ngm:class:safetymetrics",
-        "label": "SafetyMetrics"
+        "id": "urn:ngm:class:safety-metrics",
+        "label": "Safety Metrics"
       },
       {
         "id": "urn:ngm:class:accessible-design",
@@ -355,6 +350,10 @@
         "label": "Augmented Reality"
       },
       {
+        "id": "urn:ngm:class:conversational-ai",
+        "label": "Conversational AI"
+      },
+      {
         "id": "urn:ngm:class:human-computer-interaction",
         "label": "Human Computer Interaction"
       },
@@ -365,10 +364,6 @@
       {
         "id": "urn:ngm:class:multimodal-interaction",
         "label": "Multimodal Interaction"
-      },
-      {
-        "id": "urn:ngm:class:natural-language-interface",
-        "label": "Natural Language Interface"
       }
     ],
     "uses": [
@@ -401,8 +396,8 @@
         "label": "Wireframing"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       }
     ],
     "supports": [
@@ -461,16 +456,16 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
-      },
-      {
         "id": "urn:ngm:class:ieee-std-730",
         "label": "IEEE Std 730"
       },
       {
         "id": "urn:ngm:class:iso-iec-12207",
         "label": "ISO/IEC 12207"
+      },
+      {
+        "id": "urn:ngm:class:swebok",
+        "label": "SWEBOK"
       }
     ],
     "partOf": [

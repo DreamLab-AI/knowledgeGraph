@@ -9,7 +9,6 @@ maturity: established
 quality: 0.72
 is-a:
   - urn:ngm:class:cryptographic-primitive
-  - urn:ngm:class:cryptographic-domain
 requires:
   - urn:ngm:class:zero-knowledge-proof
   - urn:ngm:class:ethereum
@@ -20,13 +19,12 @@ enables:
 implements:
   - urn:ngm:class:smart-contract
 contrastsWith:
-  - urn:ngm:class:blockchain-analysis
+  - urn:ngm:class:blockchain-analytics
   - urn:ngm:class:custodial-exchange
 bridgesTo:
   - urn:ngm:class:financial-privacy
   - urn:ngm:class:infra-legal-and-regulatory
   - urn:ngm:class:zk-snark
-  - urn:ngm:class:regulatory-domain
 uses:
   - urn:ngm:class:commitment-scheme
   - urn:ngm:class:relayer

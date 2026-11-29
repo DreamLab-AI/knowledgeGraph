@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Face Swap is the family of computer vision techniques that transfers the identity of a source face onto a target image, video frame, or live stream while preserving the target's pose, expression, illumination, occlusions, and surrounding scene context, formalised as the conditional generation pro...",
+  "definition": "Face swap is a computer-vision and generative-modelling technique that replaces the identity of the face in a target image, video or live stream with that of a source person, while keeping the target's pose, expression, lighting, occlusions and scene. It is implemented with autoencoders, generative adversarial networks or diffusion models, and is used in visual effects, anonymisation and avatars, and in fraud and non-consensual imagery.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-application",
@@ -98,20 +98,12 @@
         "label": "GPU Compute"
       },
       {
-        "id": "urn:ngm:class:face-recognition",
-        "label": "Face Recognition Model"
-      },
-      {
         "id": "urn:ngm:class:source-image",
         "label": "Source Image"
       },
       {
         "id": "urn:ngm:class:target-image",
         "label": "Target Image"
-      },
-      {
-        "id": "urn:ngm:class:arc-face",
-        "label": "ArcFace Embedding"
       },
       {
         "id": "urn:ngm:class:landmark-detector",
@@ -148,10 +140,6 @@
         "label": "Talking Head Synthesis"
       },
       {
-        "id": "urn:ngm:class:synthetic-data-generation",
-        "label": "Synthetic Dataset Generation"
-      },
-      {
         "id": "urn:ngm:class:entertainment-content",
         "label": "Entertainment Content"
       }
@@ -162,8 +150,8 @@
         "label": "Convolutional Neural Networks"
       },
       {
-        "id": "urn:ngm:class:generative-adversarial-networks",
-        "label": "Generative Adversarial Networks"
+        "id": "urn:ngm:class:generative-adversarial-network",
+        "label": "Generative Adversarial Network"
       },
       {
         "id": "urn:ngm:class:diffusion-model",
@@ -186,8 +174,8 @@
         "label": "U-Net"
       },
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       }
     ],
     "implements": [
@@ -629,7 +617,7 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
@@ -641,12 +629,12 @@
         "label": "Robotics"
       },
       {
-        "id": "urn:ngm:class:decentralised-storage",
-        "label": "Decentralised Storage"
+        "id": "urn:ngm:class:copyright",
+        "label": "Copyright"
       },
       {
-        "id": "urn:ngm:class:lightning-network",
-        "label": "Lightning Network"
+        "id": "urn:ngm:class:decentralised-storage",
+        "label": "Decentralised Storage"
       }
     ],
     "uses": [
@@ -659,34 +647,34 @@
         "label": "Machine Learning"
       },
       {
-        "id": "urn:ngm:class:clip",
-        "label": "CLIP"
+        "id": "urn:ngm:class:fine-tuning",
+        "label": "Fine-Tuning"
       },
       {
-        "id": "urn:ngm:class:convolutional-neural-network",
-        "label": "Convolutional Neural Network"
+        "id": "urn:ngm:class:foundation-model",
+        "label": "Foundation Model"
+      },
+      {
+        "id": "urn:ngm:class:self-supervised-learning",
+        "label": "Self-Supervised Learning"
       },
       {
         "id": "urn:ngm:class:transformer-architecture",
         "label": "Transformer Architecture"
       },
       {
-        "id": "urn:ngm:class:diffusion-model",
-        "label": "Diffusion Model"
+        "id": "urn:ngm:class:clip",
+        "label": "CLIP"
       },
       {
-        "id": "urn:ngm:class:generative-adversarial-network",
-        "label": "Generative Adversarial Network"
-      },
-      {
-        "id": "urn:ngm:class:image-generation",
-        "label": "Image Generation"
+        "id": "urn:ngm:class:convolutional-neural-network",
+        "label": "Convolutional Neural Network"
       }
     ],
     "supports": [
       {
-        "id": "urn:ngm:class:decentralized-ai",
-        "label": "Decentralized AI"
+        "id": "urn:ngm:class:decentralised-ai",
+        "label": "Decentralised Ai"
       },
       {
         "id": "urn:ngm:class:federated-learning",
@@ -735,8 +723,8 @@
         "label": "NIST AI Standards"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -775,24 +763,24 @@
         "label": "Machine Learning"
       },
       {
+        "id": "urn:ngm:class:deepfakes",
+        "label": "Deepfakes"
+      },
+      {
+        "id": "urn:ngm:class:hallucination",
+        "label": "Hallucination"
+      },
+      {
+        "id": "urn:ngm:class:model-collapse",
+        "label": "Model Collapse"
+      },
+      {
+        "id": "urn:ngm:class:multimodal-ai-architecture-ai",
+        "label": "Multimodal AI"
+      },
+      {
         "id": "urn:ngm:class:natural-language-processing",
         "label": "Natural Language Processing"
-      },
-      {
-        "id": "urn:ngm:class:prompt-engineering",
-        "label": "Prompt Engineering"
-      },
-      {
-        "id": "urn:ngm:class:content-moderation",
-        "label": "Content Moderation"
-      },
-      {
-        "id": "urn:ngm:class:content-provenance",
-        "label": "Content Provenance"
-      },
-      {
-        "id": "urn:ngm:class:digital-watermarking",
-        "label": "Digital Watermarking"
       }
     ]
   },
@@ -1262,7 +1250,7 @@
       "label": "Style Transfer"
     },
     {
-      "slug": "transformer",
+      "slug": "transformer-architecture",
       "label": "Transformer"
     },
     {
@@ -1280,8 +1268,8 @@
       "label": "Deepfakes and fraudulent content"
     },
     {
-      "slug": "deepfakes-and-fraudulent-content",
-      "label": "Deepfakes and fraudulent content"
+      "slug": "face-detection",
+      "label": "Face Detection"
     },
     {
       "slug": "fine-tuning",
@@ -1296,6 +1284,10 @@
       "label": "Model Width"
     },
     {
+      "slug": "synthid",
+      "label": "SynthID"
+    },
+    {
       "slug": "telecollaboration-and-telepresence",
       "label": "Telecollaboration and Telepresence"
     },
@@ -1308,5 +1300,162 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2007.14808"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2101.04061"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2206.11253"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1801.07698"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2106.06340"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2004.11138"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2005.05535"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1912.13457"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2105.04932"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2106.09965"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.insightface.ai/solutions/face-swapping"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://docs.facefusion.io/introduction/licenses"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2212.13344"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2308.06721"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2401.07519"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2312.04461"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2404.16022"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2407.03168"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.ft.com/content/b977e8d4-664c-4ae4-8a8e-eb93bdf785ea"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://socialengineeringexamples.com/arup-deepfake-cfo-video-call-2024"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1901.08971"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2006.07397"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1909.12962"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2503.02857"
+    },
+    {
+      "id": "25",
+      "rel": "standard",
+      "resource": "https://spec.c2pa.org/specifications/specifications/2.2/specs/C2PA_Specification"
+    },
+    {
+      "id": "26",
+      "rel": "standard",
+      "resource": "https://c2pa.org/conformance/"
+    },
+    {
+      "id": "27",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act"
+    },
+    {
+      "id": "28",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/code-practice-transparency-ai-generated-content"
+    },
+    {
+      "id": "29",
+      "rel": "standard",
+      "resource": "https://www.gov.uk/government/publications/crime-and-policing-act-2026-factsheets/crime-and-policing-act-2026-intimate-image-abuse-factsheet"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://swgfl.org.uk/magazine/the-law-and-non-consensual-synthetic-intimate-images-deepfakes/"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://www.ftc.gov/news-events/news/press-releases/2026/05/ftc-begins-enforcing-take-it-down-act"
+    }
+  ]
 }

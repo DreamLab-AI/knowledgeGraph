@@ -4,7 +4,7 @@ type: Class
 title: Model Context Protocol
 resource: urn:ngm:class:model-context-protocol
 domain: artificial-intelligence
-description: The Model Context Protocol (MCP) is an open standard published by Anthropic in November 2024 that defines a JSON-RPC 2.0-based client–server protocol for connecting Large Language Model inference hosts (MCP clients) to external capability providers (MCP servers), exposing tools, resources, an...
+description: The Model Context Protocol (MCP) is an open client–server protocol, introduced by Anthropic in November 2024, that standardises how LLM applications (hosts) connect to external tools, data and prompt templates exposed by MCP servers. Clients and servers exchange JSON-RPC 2.0 messages, servers offer resources, prompts and tools as their core features, and connections run over STDIO or HTTP-based tr
 maturity: established
 quality: 0.7
 is-a:
@@ -19,10 +19,10 @@ hasPart:
   - urn:ngm:class:mcp-tool
   - urn:ngm:class:mcp-transport-layer
 requires:
-  - urn:ngm:class:http-protocol
-  - urn:ngm:class:json-data-interchange-format-rpc-2-0
+  - urn:ngm:class:http
+  - urn:ngm:class:json-data-interchange-format-rpc
   - urn:ngm:class:stdio-transport
-  - urn:ngm:class:web-socket-protocol
+  - urn:ngm:class:web-socket
 enables:
   - urn:ngm:class:agent-tool-use
   - urn:ngm:class:context-injection
@@ -40,17 +40,23 @@ bridgesTo:
   - urn:ngm:class:infra-network-and-comms
   - urn:ngm:class:agent-communication-protocol
   - urn:ngm:class:robot-operating-system
-  - urn:ngm:class:nostr-protocol
+  - urn:ngm:class:nostr
   - urn:ngm:class:solid-pod
   - urn:ngm:class:web-assembly
 partOf:
   - urn:ngm:class:claude-agent-sdk
   - urn:ngm:class:lang-chain-agent-framework
   - urn:ngm:class:vision-claw-agentic-container
-  - urn:ngm:class:langchain-agent-framework
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+relatedTo:
+  - urn:ngm:class:agent-to-agent-protocol
+  - urn:ngm:class:function-calling
+  - urn:ngm:class:mcp-connectors
+  - urn:ngm:class:technical-standard
+  - urn:ngm:class:agent
+  - urn:ngm:class:computer-use-and-browser-agents
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T14:40:00Z"}
 ---
 
 # Model Context Protocol
 
-The Model Context Protocol (MCP) is an open standard published by Anthropic in November 2024 that defines a JSON-RPC 2.0-based client–server protocol for connecting Large Language Model inference hosts (MCP clients) to external capability providers (MCP servers), exposing tools, resources, an...
+The Model Context Protocol (MCP) is an open client–server protocol, introduced by Anthropic in November 2024, that standardises how LLM applications (hosts) connect to external tools, data and prompt templates exposed by MCP servers. Clients and servers exchange JSON-RPC 2.0 messages, servers offer resources, prompts and tools as their core features, and connections run over STDIO or HTTP-based transports, with an authorisation framework for HTTP.

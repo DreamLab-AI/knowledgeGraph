@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Bitcoin Related Links is a curated reference collection aggregating news, technical resources, regulatory developments, and community analysis pertaining to the Bitcoin blockchain ecosystem. It encompasses coverage of Bitcoin as money, mining economics, environmental debates, ETF instruments, and the broader cryptocurrency landscape.",
+  "definition": "Bitcoin related links is a curated reference collection covering the Bitcoin network and the ecosystem around it: protocol design, mining and energy use, scaling and custody, corporate and institutional adoption, national legal treatment and regulation, and the failures and criticisms that have shaped public debate. This article summarises those themes as they stood in late 2026.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:bc-token-and-asset",
@@ -118,6 +118,10 @@
     ],
     "requires": [
       {
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
+      },
+      {
         "id": "urn:ngm:class:cryptographic-hash-function",
         "label": "Cryptographic Hash Function"
       },
@@ -126,14 +130,34 @@
         "label": "Distributed Consensus"
       },
       {
+        "id": "urn:ngm:class:immutability",
+        "label": "Immutability"
+      },
+      {
+        "id": "urn:ngm:class:network-node",
+        "label": "Network Node"
+      },
+      {
+        "id": "urn:ngm:class:node",
+        "label": "Node"
+      },
+      {
         "id": "urn:ngm:class:peer-to-peer-network",
         "label": "Peer-to-Peer Network"
       }
     ],
     "enables": [
       {
+        "id": "urn:ngm:class:blockchain-provenance",
+        "label": "Blockchain Provenance"
+      },
+      {
         "id": "urn:ngm:class:cryptocurrency",
         "label": "Cryptocurrency"
+      },
+      {
+        "id": "urn:ngm:class:decentralised-autonomous-organisation",
+        "label": "Decentralised Autonomous Organisation"
       },
       {
         "id": "urn:ngm:class:decentralised-finance",
@@ -144,26 +168,52 @@
         "label": "Digital Asset"
       },
       {
-        "id": "urn:ngm:class:supply-chain-transparency",
-        "label": "Supply Chain Transparency"
+        "id": "urn:ngm:class:nft",
+        "label": "NFT"
       },
       {
-        "id": "urn:ngm:class:token-economics",
-        "label": "Token Economics"
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
+      },
+      {
+        "id": "urn:ngm:class:supply-chain-transparency",
+        "label": "Supply Chain Transparency"
+      }
+    ],
+    "contrastsWith": [
+      {
+        "id": "urn:ngm:class:centralised-database",
+        "label": "Centralised Database"
+      },
+      {
+        "id": "urn:ngm:class:traditional-financial-system",
+        "label": "Traditional Financial System"
       }
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:ai-energy-optimisation",
         "label": "AI Energy Optimisation"
       },
       {
+        "id": "urn:ngm:class:digital-identity",
+        "label": "Digital Identity"
+      },
+      {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
+      },
+      {
+        "id": "urn:ngm:class:federated-learning",
+        "label": "Federated Learning"
+      },
+      {
+        "id": "urn:ngm:class:supply-chain-management",
+        "label": "Supply Chain Management"
       },
       {
         "id": "urn:ngm:class:telecollaboration",
@@ -174,6 +224,36 @@
       {
         "id": "urn:ngm:class:blockchain-transaction",
         "label": "Blockchain Transaction"
+      },
+      {
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
+      },
+      {
+        "id": "urn:ngm:class:cryptographic-hash",
+        "label": "Cryptographic Hash"
+      },
+      {
+        "id": "urn:ngm:class:digital-signature",
+        "label": "Digital Signature"
+      },
+      {
+        "id": "urn:ngm:class:merkle-tree",
+        "label": "Merkle Tree"
+      },
+      {
+        "id": "urn:ngm:class:peer-to-peer-network",
+        "label": "Peer-to-Peer Network"
+      },
+      {
+        "id": "urn:ngm:class:public-key-cryptography",
+        "label": "Public Key Cryptography"
+      }
+    ],
+    "standardizedBy": [
+      {
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
       }
     ],
     "relatedTo": [
@@ -192,6 +272,22 @@
       {
         "id": "urn:ngm:class:erc-721",
         "label": "ERC-721"
+      },
+      {
+        "id": "urn:ngm:class:bitcoin",
+        "label": "Bitcoin"
+      },
+      {
+        "id": "urn:ngm:class:blockchain-interoperability",
+        "label": "Blockchain Interoperability"
+      },
+      {
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
+      },
+      {
+        "id": "urn:ngm:class:ethereum",
+        "label": "Ethereum"
       }
     ]
   },
@@ -437,8 +533,8 @@
       "label": "Jurisdictional Adoption"
     },
     {
-      "slug": "kyc-aml",
-      "label": "KYC/AML"
+      "slug": "aml-kyc-compliance",
+      "label": "AML KYC Compliance"
     },
     {
       "slug": "kyc-requirements",
@@ -453,8 +549,8 @@
       "label": "Layer 2 Scaling"
     },
     {
-      "slug": "layer-2-solutions",
-      "label": "Layer 2 Solutions"
+      "slug": "layer2",
+      "label": "Layer 2"
     },
     {
       "slug": "legal-tender",
@@ -509,7 +605,7 @@
       "label": "Monetary Policy"
     },
     {
-      "slug": "multisig",
+      "slug": "multisignature",
       "label": "Multisig"
     },
     {
@@ -742,5 +838,122 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://bitcoin.org/bitcoin.pdf"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.bitcoin.com/get-started/bitcoin/technical/what-is-bitcoin-halving/"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://bitcoin.org/bip/341/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://help.blockstream.com/education/development/how-bitcoin-evolves/what-is-taproot"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://coinpaprika.com/education/bitcoin-lightning-network"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.spark.money/research/lightning-network-2026-state"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.jbs.cam.ac.uk/2025/cambridge-study-sustainable-energy-rising-in-bitcoin-mining/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://coinpaprika.com/education/bitcoin-halving-how-reward-cuts-shape-supply-price-cycles-and-miners"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.bitcoin.com/get-started/bitcoin/buying-spending/what-is-a-bitcoin-corporate-treasury/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.ssga.com/us/en/intermediary/insights/cryptocurrencies-in-institutional-portfolios"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.sec.gov/newsroom/speeches-statements/gensler-statement-spot-bitcoin-011023"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.congress.gov/crs_external_products/IF/PDF/IF12573/IF12573.1.pdf"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.whitehouse.gov/presidential-actions/2025/03/establishment-of-the-strategic-bitcoin-reserve-and-united-states-digital-asset-stockpile/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.sec.gov/Archives/edgar/data/1763415/000119312526085335/bitb-20251231.htm"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.imf.org/en/news/articles/2025/02/26/pr25043-el-salvador-imf-approves-new-40-month-us1-bn-eff-arr"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.imf.org/-/media/files/publications/cr/2025/english/1slvea2025001-print-pdf.pdf"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.reuters.com/world/americas/lawmakers-el-salvador-rush-new-bitcoin-reform-after-imf-deal-2025-01-30/"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.fca.org.uk/firms/new-regime-cryptoasset-regulation"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.fca.org.uk/publications/policy-statements/cryptoasset-regime"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.legislation.gov.uk/uksi/2026/102/pdfs/uksiem_20260102_en_001.pdf"
+    },
+    {
+      "id": "21",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2023/1114/oj"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://apnews.com/article/cryptocurrency-exchange-binance-justice-department-settlement-sec-8314e9697b98cfe3a9827c78e5720914"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://apnews.com/article/binance-crypto-money-laundering-sanctions-changpeng-zhao-cf81925ff9b4b65e27f80f906a6a63ae"
+    }
+  ]
 }

@@ -54,7 +54,7 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:rb-0077-depth-camera",
+        "id": "urn:ngm:class:depth-camera",
         "label": "Depth Cameras"
       },
       {
@@ -66,12 +66,8 @@
         "label": "Computer Vision"
       },
       {
-        "id": "urn:ngm:class:machine-learning-discipline-models",
-        "label": "Machine Learning Models"
-      },
-      {
-        "id": "urn:ngm:class:rb-0077-depth-camera",
-        "label": "Depth Cameras"
+        "id": "urn:ngm:class:machine-learning-discipline-model",
+        "label": "Machine Learning Model"
       }
     ],
     "enables": [
@@ -231,8 +227,8 @@
         "label": "Immersive Experience"
       },
       {
-        "id": "urn:ngm:class:environmental-mapping",
-        "label": "Environmental Mapping"
+        "id": "urn:ngm:class:environment-mapping",
+        "label": "Environment Mapping"
       },
       {
         "id": "urn:ngm:class:point-cloud-processing",
@@ -406,8 +402,8 @@
       "label": "Depth Cameras"
     },
     {
-      "slug": "etsi-arf-010",
-      "label": "ETSI ARF 010"
+      "slug": "etsi-gr-arf-010",
+      "label": "ETSI GR ARF 010"
     },
     {
       "slug": "facial-recognition",
@@ -478,10 +474,6 @@
     {
       "slug": "action-recognition",
       "label": "Action Recognition"
-    },
-    {
-      "slug": "etsi-domain-reality-capture",
-      "label": "ETSI_Domain_Reality_Capture"
     },
     {
       "slug": "etsi-domain-reality-capture",

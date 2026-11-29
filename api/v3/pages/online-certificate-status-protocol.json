@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "The Online Certificate Status Protocol (OCSP) is an internet protocol for obtaining the real-time revocation status of an X.509 digital certificate. A client queries an OCSP responder, which returns a signed good, revoked or unknown status, avoiding the need to download large certificate revocation lists. OCSP stapling allows a server to present a recent signed status during the TLS handshake to improve privacy and performance.",
+  "definition": "The Online Certificate Status Protocol (OCSP) is an Internet protocol, specified in RFC 6960, that lets a client ask a responder operated by or for a certificate authority whether a specific X.509 certificate has been revoked. The responder returns a digitally signed status of good, revoked or unknown, avoiding the download of a full revocation list. Since 2024 it has become optional for public web certificates, and several major certificate authorities and browsers have retired it.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:public-key-infrastructure",
@@ -54,6 +54,10 @@
       {
         "id": "urn:ngm:class:certificate-revocation",
         "label": "Certificate Revocation"
+      },
+      {
+        "id": "urn:ngm:class:mutual-tls",
+        "label": "Mutual TLS"
       }
     ],
     "dependsOn": [
@@ -76,6 +80,10 @@
       {
         "id": "urn:ngm:class:trust-anchor",
         "label": "Trust Anchor"
+      },
+      {
+        "id": "urn:ngm:class:certificate-revocation-list",
+        "label": "Certificate Revocation List"
       }
     ],
     "bridgesTo": [],
@@ -83,12 +91,28 @@
       {
         "id": "urn:ngm:class:transport-layer-security",
         "label": "Transport Layer Security"
+      },
+      {
+        "id": "urn:ngm:class:public-key-infrastructure",
+        "label": "Public Key Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:public-key-cryptography",
+        "label": "Public Key Cryptography"
       }
     ],
     "supports": [
       {
         "id": "urn:ngm:class:tls-handshake",
         "label": "TLS Handshake"
+      },
+      {
+        "id": "urn:ngm:class:transport-layer-security",
+        "label": "Transport Layer Security"
+      },
+      {
+        "id": "urn:ngm:class:trust-model",
+        "label": "Trust Model"
       }
     ],
     "standardizedBy": [],
@@ -103,8 +127,12 @@
         "label": "Certificate Revocation"
       },
       {
-        "id": "urn:ngm:class:ocsp",
-        "label": "OCSP"
+        "id": "urn:ngm:class:security",
+        "label": "Security"
+      },
+      {
+        "id": "urn:ngm:class:privacy",
+        "label": "Privacy"
       }
     ]
   },
@@ -207,12 +235,12 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:asymmetric-cryptography",
-        "label": "Asymmetric Cryptography"
+        "id": "urn:ngm:class:asymmetric-encryption",
+        "label": "Asymmetric Encryption"
       },
       {
-        "id": "urn:ngm:class:cryptographic-keys",
-        "label": "Cryptographic Keys"
+        "id": "urn:ngm:class:cryptographic-key",
+        "label": "Cryptographic Key"
       },
       {
         "id": "urn:ngm:class:digital-signature",
@@ -377,8 +405,8 @@
         "label": "Blockchain"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:machine-learning",
@@ -401,6 +429,10 @@
       {
         "id": "urn:ngm:class:digital-certificate",
         "label": "Digital Certificate"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -421,10 +453,6 @@
         "label": "Public Key Infrastructure"
       },
       {
-        "id": "urn:ngm:class:transport-layer-security",
-        "label": "Transport Layer Security"
-      },
-      {
         "id": "urn:ngm:class:zero-knowledge-proof",
         "label": "Zero-Knowledge Proof"
       },
@@ -435,6 +463,10 @@
       {
         "id": "urn:ngm:class:data-privacy",
         "label": "Data Privacy"
+      },
+      {
+        "id": "urn:ngm:class:digital-identity",
+        "label": "Digital Identity"
       }
     ],
     "standardizedBy": [
@@ -443,8 +475,8 @@
         "label": "CA/Browser Forum"
       },
       {
-        "id": "urn:ngm:class:internet-engineering-task-force",
-        "label": "Internet Engineering Task Force"
+        "id": "urn:ngm:class:ietf",
+        "label": "IETF"
       },
       {
         "id": "urn:ngm:class:nist",
@@ -453,10 +485,6 @@
       {
         "id": "urn:ngm:class:iso-iec",
         "label": "ISO/IEC"
-      },
-      {
-        "id": "urn:ngm:class:ietf",
-        "label": "IETF"
       },
       {
         "id": "urn:ngm:class:iso-27001",
@@ -469,6 +497,10 @@
       {
         "id": "urn:ngm:class:iso-iec-38500",
         "label": "ISO-IEC 38500"
+      },
+      {
+        "id": "urn:ngm:class:oecd-ai-principles",
+        "label": "OECD Principles on AI"
       }
     ],
     "partOf": [
@@ -499,8 +531,8 @@
         "label": "Certificate Authority"
       },
       {
-        "id": "urn:ngm:class:cryptographic-signing",
-        "label": "Cryptographic Signing"
+        "id": "urn:ngm:class:cryptographic-signature",
+        "label": "Cryptographic Signature"
       },
       {
         "id": "urn:ngm:class:digital-signature",
@@ -517,10 +549,82 @@
     ]
   },
   "wikilinks": [],
-  "backlinks": [],
+  "backlinks": [
+    {
+      "slug": "non-repudiation",
+      "label": "Non-Repudiation"
+    }
+  ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc6960"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc2560"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc5019"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc8954.html"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc6066"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc7633"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc6961"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://cabforum.org/2023/07/14/ballot-sc063v4-make-ocsp-optional-require-crls-and-incentivize-automation/"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://cabforum.org/working-groups/server/baseline-requirements/requirements/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://letsencrypt.org/2024/12/05/ending-ocsp/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://letsencrypt.org/2025/08/06/ocsp-service-has-reached-end-of-life"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://hacks.mozilla.org/2025/08/crlite-fast-private-and-comprehensive-certificate-revocation-checking-in-firefox/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://github.com/mozilla/crlite/issues/313"
+    }
+  ]
 }

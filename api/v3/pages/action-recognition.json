@@ -4,18 +4,18 @@
   "slug": "action-recognition",
   "public": true,
   "classIri": "urn:ngm:class:action-recognition",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Action Recognition is a computer-vision task that classifies the activity being performed by one or more agents from video or motion-sequence data. Models ingest spatiotemporal features, often built on detected body keypoints or 3D convolutions and transformers, to label actions such as walking, waving, or falling. It underpins applications in surveillance, sports analytics, human-robot interaction, and assistive monitoring.",
+  "definition": "Action recognition is the computer-vision and sensing task of identifying what people or other agents are doing from video or motion data. A model takes a sequence of frames, body keypoints or inertial readings and outputs an action label, and in some variants also when and where the action occurs. It differs from image classification in needing temporal modelling, and it underpins sports analysis, clinical monitoring, robotics and video search.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:computer-vision",
@@ -92,6 +92,10 @@
       {
         "id": "urn:ngm:class:motion-tracking",
         "label": "Motion Tracking"
+      },
+      {
+        "id": "urn:ngm:class:gpu-compute",
+        "label": "GPU Compute"
       }
     ],
     "enables": [
@@ -300,10 +304,6 @@
         "label": "Multimodal AI"
       },
       {
-        "id": "urn:ngm:class:multimodal-ai-architecture-ai",
-        "label": "Multimodal AI"
-      },
-      {
         "id": "urn:ngm:class:explainable-ai",
         "label": "Explainable AI"
       },
@@ -478,7 +478,7 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
@@ -502,10 +502,6 @@
       {
         "id": "urn:ngm:class:attention-mechanism",
         "label": "Attention Mechanism"
-      },
-      {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
       },
       {
         "id": "urn:ngm:class:deep-learning",
@@ -725,5 +721,162 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/3664815"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1705.08421"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://link.springer.com/article/10.1007/s11263-005-1838-7"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1212.0402"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1412.0767"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1406.2199"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1705.06950"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1705.07750"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1907.06987"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1801.07455"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2003.12039"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1812.03982"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2102.05095"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2103.15691"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2203.12602"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2303.16727"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2107.12213"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1604.02808"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1905.04757"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2312.00752"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2411.19544"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2506.09985"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2603.14482"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2403.15377"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://computervisiononline.com/explains/video-foundation-models/"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2402.13217"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1706.04261"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2006.13256"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2605.02834"
+    },
+    {
+      "id": "30",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "31",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/navigating-ai-act"
+    }
+  ]
 }

@@ -28,12 +28,35 @@
   "relationships": {
     "hasPart": [],
     "requires": [],
-    "enables": [],
-    "dependsOn": [],
+    "enables": [
+      {
+        "id": "urn:ngm:class:trajectory-planning",
+        "label": "Trajectory Planning"
+      }
+    ],
+    "dependsOn": [
+      {
+        "id": "urn:ngm:class:rb-0022-robot-dynamics",
+        "label": "rb 0022 robot dynamics"
+      },
+      {
+        "id": "urn:ngm:class:robot-kinematics",
+        "label": "Robot Kinematics"
+      }
+    ],
     "implements": [],
     "contrastsWith": [],
     "bridgesTo": [],
-    "uses": [],
+    "uses": [
+      {
+        "id": "urn:ngm:class:rb-0043-torque",
+        "label": "rb 0043 torque"
+      },
+      {
+        "id": "urn:ngm:class:pid-controller",
+        "label": "Pid Controller"
+      }
+    ],
     "supports": [],
     "standardizedBy": [],
     "partOf": [],
@@ -45,6 +68,22 @@
       {
         "id": "urn:ngm:class:motion-control",
         "label": "Motion Control"
+      },
+      {
+        "id": "urn:ngm:class:model-based-control",
+        "label": "Model Based Control"
+      },
+      {
+        "id": "urn:ngm:class:rb-0061-nonlinear-control",
+        "label": "rb 0061 nonlinear control"
+      },
+      {
+        "id": "urn:ngm:class:model-predictive-control",
+        "label": "Model Predictive Control"
+      },
+      {
+        "id": "urn:ngm:class:impedance-control",
+        "label": "Impedance Control"
       }
     ]
   },
@@ -132,8 +171,8 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:actuators",
-        "label": "Actuators"
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
       },
       {
         "id": "urn:ngm:class:control-system",
@@ -144,8 +183,8 @@
         "label": "Kinematics"
       },
       {
-        "id": "urn:ngm:class:sensors",
-        "label": "Sensors"
+        "id": "urn:ngm:class:sensor",
+        "label": "Sensor"
       },
       {
         "id": "urn:ngm:class:agile-software-development",
@@ -236,11 +275,11 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
-        "id": "urn:ngm:class:agents",
+        "id": "urn:ngm:class:agent",
         "label": "Intelligent Agents"
       },
       {
@@ -342,18 +381,14 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
       {
         "id": "urn:ngm:class:control-theory",
         "label": "Control Theory"
-      },
-      {
-        "id": "urn:ngm:class:impedance-control",
-        "label": "Impedance Control"
       },
       {
         "id": "urn:ngm:class:kinematics",
@@ -368,7 +403,7 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
@@ -378,14 +413,27 @@
       {
         "id": "urn:ngm:class:autonomous-system",
         "label": "Autonomous Systems"
+      },
+      {
+        "id": "urn:ngm:class:internet-of-things",
+        "label": "Internet of Things"
       }
     ]
   },
-  "wikilinks": [],
+  "wikilinks": [
+    {
+      "slug": "robotics",
+      "label": "RoboticsDomain"
+    }
+  ],
   "backlinks": [
     {
       "slug": "force-control",
       "label": "Force Control"
+    },
+    {
+      "slug": "lagrangian-mechanics",
+      "label": "Lagrangian Mechanics"
     },
     {
       "slug": "motion-control",

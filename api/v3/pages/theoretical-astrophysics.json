@@ -37,12 +37,7 @@
     "supports": [],
     "standardizedBy": [],
     "partOf": [],
-    "relatedTo": [
-      {
-        "id": "urn:ngm:class:astronomy",
-        "label": "Astronomy"
-      }
-    ]
+    "relatedTo": []
   },
   "inferredSuperClasses": [
     {

@@ -19,16 +19,12 @@ enables:
   - urn:ngm:class:spatial-computing
   - urn:ngm:class:augmented-reality
   - urn:ngm:class:on-device-learning
-  - urn:ngm:class:on-device-learning
   - urn:ngm:class:private-cloud-compute
 implements:
   - urn:ngm:class:secure-enclave
   - urn:ngm:class:neural-processing-unit
   - urn:ngm:class:arm-architecture
-  - urn:ngm:class:neural-processing-unit
 contrastsWith:
-  - urn:ngm:class:microsoft
-  - urn:ngm:class:google-ai-technology-corporation
   - urn:ngm:class:microsoft
   - urn:ngm:class:google-ai-technology-corporation
 bridgesTo:
@@ -39,7 +35,6 @@ uses:
   - urn:ngm:class:hardware-acceleration
   - urn:ngm:class:compiler
   - urn:ngm:class:unified-memory-architecture
-  - urn:ngm:class:compiler
 relatedTo:
   - urn:ngm:class:platform-economy
   - urn:ngm:class:digital-markets-act

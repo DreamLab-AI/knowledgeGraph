@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Convex optimisation is the mathematical discipline concerned with minimising convex objective functions over convex feasible sets, exploiting the fundamental property that every local minimum is also a global minimum. This structural guarantee enables the design of polynomial-time algorithms \u2014 such as interior-point methods, subgradient descent, and proximal methods \u2014 that reliably find exact or near-exact solutions. The field is grounded in convex analysis and duality theory (Lagrangian and Fenchel duality), and underpins a vast range of applications spanning machine learning, signal processing, control systems, finance, and operations research. Canonical problem classes include linear programming, quadratic programming, second-order cone programming, and semidefinite programming.",
+  "definition": "Convex optimisation is the branch of mathematical optimisation concerned with minimising a convex function over a convex set. Because every local minimum of such a problem is a global minimum, and because duality supplies checkable certificates of optimality, many convex problems can be solved reliably and in polynomial time. Linear, quadratic, second-order cone and semidefinite programmes are its standard classes, and the framework underlies much of statistics, signal processing, control and machine learning.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:optimisation",
@@ -591,6 +591,10 @@
         "label": "Computer Graphics"
       },
       {
+        "id": "urn:ngm:class:fluid-simulation",
+        "label": "Fluid Simulation"
+      },
+      {
         "id": "urn:ngm:class:gradient-descent",
         "label": "Gradient Descent"
       },
@@ -601,10 +605,6 @@
       {
         "id": "urn:ngm:class:orbit-propagation",
         "label": "Orbit Propagation"
-      },
-      {
-        "id": "urn:ngm:class:orbital-dynamics",
-        "label": "Orbital Dynamics"
       }
     ],
     "uses": [
@@ -671,14 +671,14 @@
         "label": "Bayesian Optimisation"
       },
       {
-        "id": "urn:ngm:class:diffusion-models",
-        "label": "Diffusion Models"
+        "id": "urn:ngm:class:diffusion-model",
+        "label": "Diffusion Model"
       }
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -842,12 +842,24 @@
       "label": "Functional Analysis"
     },
     {
+      "slug": "logistic-regression",
+      "label": "Logistic Regression"
+    },
+    {
+      "slug": "lyapunov-stability-theory",
+      "label": "Lyapunov Stability Theory"
+    },
+    {
       "slug": "model-based-control",
       "label": "Model Based Control"
     },
     {
       "slug": "non-convex-optimisation",
       "label": "Non-Convex Optimisation"
+    },
+    {
+      "slug": "siam",
+      "label": "SIAM"
     },
     {
       "slug": "stochastic-optimisation",
@@ -858,5 +870,122 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://stanford.edu/~boyd/cvxbook/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.cambridge.org/highereducation/books/convex-optimization/17D2FAA54F641A2F62C7CCD01DFA97C4"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://link.springer.com/content/pdf/10.1007/s10479-019-03186-2.pdf"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://ir.cwi.nl/pub/10182/10182D.pdf"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://link.springer.com/article/10.1007/bf02579150"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://books.google.com/books/about/Interior_point_Polynomial_Algorithms_in.html?id=MgWY_clJXusC"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://pubsonline.informs.org/servlet/linkout?suffix=B11&dbid=16&doi=10.1287/moor.28.3.497.16392&key=10.1137/1.9781611970791"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://epubs.siam.org/doi/abs/10.1137/080716542?journalCode=sjisbi"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://link.springer.com/article/10.1007/s12532-026-00320-7"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://github.com/oxfordcontrol/Clarabel.rs/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://stanford.edu/~boyd/papers/pdf/cuclarabel.pdf"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://stanford.edu/~boyd/papers/admm_distr_stats.html"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://link.springer.com/article/10.1007/s12532-020-00179-2"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://jmlr.csail.mit.edu/papers/volume17/15-408/15-408.pdf"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.cvxpy.org/updates/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://github.com/cvxpy/cvxpy/releases"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1910.12430"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2412.20679v1"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/math/0409186v1"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.math.ucla.edu/~lvese/285j.1.09f/ROF.pdf"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.aa.washington.edu/news/article/2024-03-19/breaking-barrier-sub-second-onboard-decisions-rocket-landing"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Lossless_convexification"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://authors.library.caltech.edu/records/89psq-3c794"
+    }
+  ]
 }

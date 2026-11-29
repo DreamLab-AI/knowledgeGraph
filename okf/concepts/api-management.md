@@ -8,7 +8,7 @@ description: API Management is the discipline and tooling concerned with designi
 maturity: established
 quality: 0.72
 is-a:
-  - urn:ngm:class:technology-infrastructure
+  - urn:ngm:class:infra-computing-and-cloud
 hasPart:
   - urn:ngm:class:api-gateway
   - urn:ngm:class:authentication-service
@@ -18,7 +18,7 @@ requires:
   - urn:ngm:class:identity-provider
   - urn:ngm:class:transport-layer-security
 enables:
-  - urn:ngm:class:microservices-architecture
+  - urn:ngm:class:microservices
   - urn:ngm:class:api-integration
   - urn:ngm:class:api-monetisation
 dependsOn:
@@ -43,7 +43,7 @@ standardizedBy:
   - urn:ngm:class:api-standard
   - urn:ngm:class:openapi-initiative
 partOf:
-  - urn:ngm:class:cloud-native-architecture
+  - urn:ngm:class:cloud-native
 relatedTo:
   - urn:ngm:class:container-orchestration
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}

@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Logistics is the part of supply chain management that plans and controls the flow and storage of goods, services and related information. The CSCMP glossary describes logistics management as that part of supply chain management that plans, implements and controls forward and reverse flow and storage of goods, services and related information between the point of origin and the point of consumption in order to meet customers' requirements.[^1]",
+  "definition": "Logistics is the planning, execution and control of the movement and storage of goods, materials, people and related information between their point of origin and point of use. It originated as a military discipline concerned with moving and maintaining armed forces and now underpins commerce, covering transport, warehousing, inventory, packaging and order fulfilment. In business usage it is a component of supply chain management rather than a synonym for it.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:supply-chain-management",
@@ -50,6 +50,18 @@
       {
         "id": "urn:ngm:class:reverse-logistics",
         "label": "Reverse Logistics"
+      },
+      {
+        "id": "urn:ngm:class:cold-chain-monitoring",
+        "label": "Cold Chain Monitoring"
+      },
+      {
+        "id": "urn:ngm:class:logistics-service-provider",
+        "label": "Logistics Service Provider"
+      },
+      {
+        "id": "urn:ngm:class:fleet-management",
+        "label": "Fleet Management"
       }
     ]
   },
@@ -139,10 +151,6 @@
       {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
-      },
-      {
-        "id": "urn:ngm:class:blockchain-technology",
-        "label": "Blockchain Technology"
       },
       {
         "id": "urn:ngm:class:digital-twin",
@@ -235,6 +243,10 @@
       "label": "Global Trade"
     },
     {
+      "slug": "logistics-service-provider",
+      "label": "Logistics Service Provider"
+    },
+    {
       "slug": "supply-chains-and-logistics",
       "label": "Supply Chains and Logistics"
     }
@@ -264,6 +276,71 @@
       "id": "nato-ajp4",
       "rel": "reference",
       "resource": "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/907825/doctrine_nato_logistics_ajp_4.pdf"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:2001.05.0051:chapter=6"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://unctad.org/system/files/official-document/dtl2018d1_en.pdf"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/76912.html"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://unctad.org/publication/review-maritime-transport-2025"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://unctad.org/news/maritime-trade-under-pressure-growth-set-stall-2025"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://unctad.org/news/shipping-data-unctad-releases-new-seaborne-trade-statistics"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://submissions.unfccc.int/api/files/download?serverRelativeFilePath=/submissions/Archive/202611031324---IMO%20submission%20to%20SBSTA%2065.pdf"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.imo.org/en/mediacentre/hottopics/pages/cutting-ghg-emissions.aspx"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://transport.ec.europa.eu/transport-modes/maritime/decarbonising-maritime-transport-fueleu-maritime_en"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://transport.ec.europa.eu/transport-modes/air/environment/refueleu-aviation_en"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://environment.ec.europa.eu/topics/waste-and-recycling/packaging-waste_en"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/publications/the-border-target-operating-model"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://openknowledge.worldbank.org/server/api/core/bitstreams/ed3a3d9d-1bdb-4ee1-afd2-409b99d3987c/content"
     }
   ]
 }

@@ -4,18 +4,18 @@
   "slug": "automatic-1111-web-ui",
   "public": true,
   "classIri": "urn:ngm:class:automatic-1111-web-ui",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "AUTOMATIC1111 WebUI (also referred to as sd-webui or A1111) is an open-source, community-maintained browser-based graphical interface for running Stable Diffusion latent diffusion models locally on consumer and professional GPU hardware. Built in Python with a Gradio front end, it wraps the core Stable Diffusion inference pipeline in an accessible point-and-click UI that exposes text-to-image generation, image-to-image transformation, inpainting, outpainting, upscaling, model training tabs, and an extensible plugin architecture. Since its first public release in August 2022, it has accumulated over 160,000 GitHub stars, making it one of the most-starred open-source AI repositories in history and the dominant entry point for local Stable Diffusion experimentation.",
+  "definition": "AUTOMATIC1111 WebUI, also called stable-diffusion-webui, sd-webui or A1111, is an open-source browser interface for running Stable Diffusion image models on local hardware. Written in Python on PyTorch with a Gradio front end, it provides text-to-image generation, image-to-image transformation, inpainting, upscaling, model-training tabs, a REST API and an extension mechanism. First released in August 2022, it became the default way to run Stable Diffusion locally and is now a feature-stable legacy platform.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:open-generative-ai-tools",
@@ -96,6 +96,10 @@
       {
         "id": "urn:ngm:class:u-net",
         "label": "U-Net"
+      },
+      {
+        "id": "urn:ngm:class:python-runtime",
+        "label": "Python Runtime"
       }
     ],
     "enables": [
@@ -130,6 +134,10 @@
       {
         "id": "urn:ngm:class:textual-inversion",
         "label": "Textual Inversion"
+      },
+      {
+        "id": "urn:ngm:class:text-to-image-generation",
+        "label": "Text-to-Image Generation"
       }
     ],
     "dependsOn": [
@@ -184,10 +192,6 @@
       {
         "id": "urn:ngm:class:invoke-ai",
         "label": "InvokeAI"
-      },
-      {
-        "id": "urn:ngm:class:comfy-ui",
-        "label": "ComfyUI"
       }
     ],
     "bridgesTo": [],
@@ -304,8 +308,8 @@
         "label": "Stable Diffusion"
       },
       {
-        "id": "urn:ngm:class:image-generation",
-        "label": "Image Generation"
+        "id": "urn:ngm:class:hugging-face-model-hub",
+        "label": "Hugging Face Model Hub"
       }
     ]
   },
@@ -446,11 +450,6 @@
       "slug": "infra-software-engineering"
     },
     {
-      "id": "urn:ngm:class:machine-learning-discipline-models",
-      "label": "Machine Learning Models",
-      "slug": "machine-learning-discipline-models"
-    },
-    {
       "id": "urn:ngm:class:model",
       "label": "Model",
       "slug": "model"
@@ -491,7 +490,7 @@
         "label": "Flux.1"
       },
       {
-        "id": "urn:ngm:class:hugging-face-hub",
+        "id": "urn:ngm:class:hugging-face-model-hub",
         "label": "HuggingFace Hub"
       },
       {
@@ -499,12 +498,12 @@
         "label": "LLM Inference"
       },
       {
-        "id": "urn:ngm:class:lo-ra-fine-tuning",
-        "label": "LoRA Fine-Tuning"
-      },
-      {
         "id": "urn:ngm:class:local-llm-runtime-platform",
         "label": "Local LLM Runtime Platform"
+      },
+      {
+        "id": "urn:ngm:class:low-rank-adaptation",
+        "label": "LoRA Fine-Tuning"
       },
       {
         "id": "urn:ngm:class:meta-llama-model-family-3",
@@ -529,6 +528,10 @@
         "label": "GPU Infrastructure"
       },
       {
+        "id": "urn:ngm:class:inference-optimisation",
+        "label": "Inference Optimisation"
+      },
+      {
         "id": "urn:ngm:class:inference-runtime",
         "label": "Inference Runtime"
       },
@@ -539,20 +542,16 @@
       {
         "id": "urn:ngm:class:py-torch",
         "label": "PyTorch"
-      },
-      {
-        "id": "urn:ngm:class:quantisation",
-        "label": "Quantisation"
       }
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:agent-frameworks",
-        "label": "Agent Frameworks"
+        "id": "urn:ngm:class:agent",
+        "label": "Agent"
       },
       {
-        "id": "urn:ngm:class:agents",
-        "label": "Agents"
+        "id": "urn:ngm:class:agent-frameworks",
+        "label": "Agent Frameworks"
       },
       {
         "id": "urn:ngm:class:ai-adoption",
@@ -597,8 +596,8 @@
         "label": "GPU Infrastructure"
       },
       {
-        "id": "urn:ngm:class:hugging-face-hub",
-        "label": "Hugging Face Hub"
+        "id": "urn:ngm:class:hugging-face-model-hub",
+        "label": "Hugging Face Model Hub"
       },
       {
         "id": "urn:ngm:class:open-source-software",
@@ -615,8 +614,8 @@
     ],
     "implements": [
       {
-        "id": "urn:ngm:class:diffusion-models",
-        "label": "Diffusion Models"
+        "id": "urn:ngm:class:diffusion-model",
+        "label": "Diffusion Model"
       },
       {
         "id": "urn:ngm:class:flash-attention",
@@ -695,6 +694,10 @@
         "label": "Metaverse"
       },
       {
+        "id": "urn:ngm:class:copyright",
+        "label": "Copyright"
+      },
+      {
         "id": "urn:ngm:class:decentralised-storage",
         "label": "Decentralised Storage"
       },
@@ -709,10 +712,6 @@
       {
         "id": "urn:ngm:class:smart-contract",
         "label": "Smart Contract"
-      },
-      {
-        "id": "urn:ngm:class:decentralised-ai",
-        "label": "Decentralised AI"
       }
     ],
     "uses": [
@@ -729,12 +728,8 @@
         "label": "Diffusers Library"
       },
       {
-        "id": "urn:ngm:class:lo-ra-fine-tuning",
+        "id": "urn:ngm:class:low-rank-adaptation",
         "label": "LoRA Fine-Tuning"
-      },
-      {
-        "id": "urn:ngm:class:openai-chat-completions-api",
-        "label": "OpenAI Chat Completions API"
       },
       {
         "id": "urn:ngm:class:openai-research-organisation-chat-completions-api",
@@ -747,6 +742,10 @@
       {
         "id": "urn:ngm:class:safetensors",
         "label": "Safetensors"
+      },
+      {
+        "id": "urn:ngm:class:transformers-library",
+        "label": "Transformers Library"
       }
     ],
     "supports": [
@@ -757,6 +756,10 @@
       {
         "id": "urn:ngm:class:agentic-internet",
         "label": "Agentic Internet"
+      },
+      {
+        "id": "urn:ngm:class:agentic-workflow",
+        "label": "Agentic Workflow"
       },
       {
         "id": "urn:ngm:class:ai-adoption",
@@ -771,16 +774,12 @@
         "label": "CLI Multi-Agent Systems"
       },
       {
+        "id": "urn:ngm:class:code-generation",
+        "label": "Code Generation"
+      },
+      {
         "id": "urn:ngm:class:node-based-diffusion-pipeline-interface",
         "label": "Node-Based Diffusion Pipeline Interface"
-      },
-      {
-        "id": "urn:ngm:class:node-based-diffusion-pipeline-interface-workflows",
-        "label": "ComfyUI Workflows"
-      },
-      {
-        "id": "urn:ngm:class:reproducibility",
-        "label": "Research Reproducibility"
       }
     ],
     "standardizedBy": [
@@ -793,20 +792,16 @@
         "label": "GGUF Specification"
       },
       {
-        "id": "urn:ngm:class:hugging-face-hub",
+        "id": "urn:ngm:class:hugging-face-model-hub",
         "label": "HuggingFace Hub"
-      },
-      {
-        "id": "urn:ngm:class:openai-chat-completions-api",
-        "label": "OpenAI Chat Completions API"
       },
       {
         "id": "urn:ngm:class:openai-research-organisation-chat-completions-api",
         "label": "Open AI Chat Completions API"
       },
       {
-        "id": "urn:ngm:class:safetensors-format",
-        "label": "Safetensors Format"
+        "id": "urn:ngm:class:safetensors",
+        "label": "Safetensors"
       },
       {
         "id": "urn:ngm:class:ai-governance-framework",
@@ -815,6 +810,10 @@
       {
         "id": "urn:ngm:class:ai-standards",
         "label": "AI Standards"
+      },
+      {
+        "id": "urn:ngm:class:eu-ai-act",
+        "label": "EU AI Act"
       }
     ],
     "partOf": [
@@ -845,8 +844,8 @@
         "label": "AI Companies"
       },
       {
-        "id": "urn:ngm:class:ai-risks",
-        "label": "AI Risks"
+        "id": "urn:ngm:class:ai-risk",
+        "label": "AI Risk"
       },
       {
         "id": "urn:ngm:class:ai-video",
@@ -1037,5 +1036,142 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://github.com/AUTOMATIC1111/stable-diffusion-webui"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/Features"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2112.10752"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2103.00020"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1505.04597"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2006.11239"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2010.02502"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2206.00927"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://github.com/AUTOMATIC1111/stable-diffusion-webui/blob/master/CHANGELOG.md"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://github.com/AUTOMATIC1111/stable-diffusion-webui/releases/tag/v1.10.0"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2307.01952"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://github.com/AUTOMATIC1111/stable-diffusion-webui/discussions/16271"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://github.com/AUTOMATIC1111/stable-diffusion-webui/releases"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2108.01073"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1809.00219"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://github.com/huggingface/safetensors"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2208.01618"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2208.12242"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2106.09685"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://github.com/Mikubill/sd-webui-controlnet"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2302.05543"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2308.06721"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://github.com/lllyasviel/stable-diffusion-webui-forge"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://github.com/Panchovix/stable-diffusion-webui-reForge"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://github.com/comfyanonymous/ComfyUI"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2403.03206"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2210.08402"
+    }
+  ]
 }

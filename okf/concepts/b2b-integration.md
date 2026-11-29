@@ -10,7 +10,7 @@ quality: 0
 is-a:
   - urn:ngm:class:supply-chain-information-systems
 bridgesTo:
-  - urn:ngm:class:application-programming-interface
+  - urn:ngm:class:api
   - urn:ngm:class:interoperability
 relatedTo:
   - urn:ngm:class:ietf-rfc

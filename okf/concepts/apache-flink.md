@@ -21,7 +21,6 @@ contrastsWith:
 uses:
   - urn:ngm:class:data-pipeline
   - urn:ngm:class:quorum
-  - urn:ngm:class:distributed-computing
 supports:
   - urn:ngm:class:apache-kafka
 relatedTo:

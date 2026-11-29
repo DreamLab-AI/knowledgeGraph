@@ -55,10 +55,6 @@
         "label": "Global Localization"
       },
       {
-        "id": "urn:ngm:class:localisation",
-        "label": "Global Localization"
-      },
-      {
         "id": "urn:ngm:class:kidnapped-robot-problem",
         "label": "Kidnapped Robot Problem"
       }
@@ -229,8 +225,8 @@
         "label": "Simultaneous Localisation and Mapping"
       },
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
+        "id": "urn:ngm:class:trajectory-planning",
+        "label": "Trajectory Planning"
       }
     ],
     "requires": [
@@ -323,8 +319,8 @@
         "label": "Dynamic Bayesian Networks"
       },
       {
-        "id": "urn:ngm:class:hidden-markov-models",
-        "label": "Hidden Markov Models"
+        "id": "urn:ngm:class:hidden-markov-model",
+        "label": "Hidden Markov Model"
       },
       {
         "id": "urn:ngm:class:measure-theory",
@@ -571,16 +567,16 @@
         "label": "Geolocation Accuracy"
       },
       {
-        "id": "urn:ngm:class:global-navigation-satellite-system",
+        "id": "urn:ngm:class:map-matching",
+        "label": "Map Matching"
+      },
+      {
+        "id": "urn:ngm:class:navigation",
         "label": "Global Navigation Satellite System"
       },
       {
-        "id": "urn:ngm:class:localisation",
-        "label": "Localization"
-      },
-      {
-        "id": "urn:ngm:class:map-matching",
-        "label": "Map Matching"
+        "id": "urn:ngm:class:pose-estimation",
+        "label": "Pose Estimation"
       }
     ]
   },
@@ -666,7 +662,7 @@
       "label": "Sensor Fusion"
     },
     {
-      "slug": "slam",
+      "slug": "simultaneous-localisation-and-mapping",
       "label": "SLAM"
     }
   ],

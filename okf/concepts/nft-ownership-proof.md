@@ -38,7 +38,7 @@ uses:
 standardizedBy:
   - urn:ngm:class:ethereum-improvement-proposal
 relatedTo:
-  - urn:ngm:class:non-fungible-token-nft
+  - urn:ngm:class:nft
   - urn:ngm:class:nft-marketplace
   - urn:ngm:class:royalty-distribution
   - urn:ngm:class:digital-rights-management

@@ -13,7 +13,7 @@ requires:
   - urn:ngm:class:private-key
   - urn:ngm:class:self-custody
 enables:
-  - urn:ngm:class:non-fungible-token
+  - urn:ngm:class:nft
 bridgesTo:
   - urn:ngm:class:wallet
   - urn:ngm:class:ethereum

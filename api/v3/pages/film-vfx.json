@@ -210,8 +210,8 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:graphics-processing-unit",
-        "label": "Graphics Processing Unit"
+        "id": "urn:ngm:class:gpu",
+        "label": "GPU"
       },
       {
         "id": "urn:ngm:class:scene-graph",
@@ -284,8 +284,8 @@
         "label": "Motion Capture"
       },
       {
-        "id": "urn:ngm:class:particle-systems",
-        "label": "Particle Systems"
+        "id": "urn:ngm:class:particle-system",
+        "label": "Particle System"
       },
       {
         "id": "urn:ngm:class:post-processing",

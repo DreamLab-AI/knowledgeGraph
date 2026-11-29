@@ -246,8 +246,8 @@
         "label": "Distributed Collaboration"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:robotics",
@@ -290,12 +290,16 @@
       {
         "id": "urn:ngm:class:routing-algorithm",
         "label": "Routing Algorithm"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
       {
-        "id": "urn:ngm:class:tcp-ip",
-        "label": "TCP-IP"
+        "id": "urn:ngm:class:internet-protocol-suite",
+        "label": "Internet Protocol Suite"
       },
       {
         "id": "urn:ngm:class:time-sensitive-networking",
@@ -348,8 +352,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -366,10 +370,6 @@
       {
         "id": "urn:ngm:class:bandwidth",
         "label": "Bandwidth"
-      },
-      {
-        "id": "urn:ngm:class:network-protocol",
-        "label": "Network Protocol"
       },
       {
         "id": "urn:ngm:class:latency",
@@ -394,6 +394,10 @@
       {
         "id": "urn:ngm:class:edge-computing",
         "label": "Edge Computing"
+      },
+      {
+        "id": "urn:ngm:class:infra-computing-and-cloud",
+        "label": "Computing and Cloud"
       }
     ]
   },

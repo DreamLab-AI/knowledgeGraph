@@ -126,11 +126,7 @@
         "label": "AI Safety"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "Fairness in AI"
-      },
-      {
-        "id": "urn:ngm:class:ai-fairness",
+        "id": "urn:ngm:class:fairness",
         "label": "Fairness in AI"
       }
     ],
@@ -211,8 +207,8 @@
         "label": "DevOps"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:programming-language",
@@ -231,8 +227,8 @@
         "label": "Software Design Patterns"
       },
       {
-        "id": "urn:ngm:class:software-development-process",
-        "label": "Software Development Process"
+        "id": "urn:ngm:class:software-development",
+        "label": "Software Development"
       }
     ],
     "requires": [
@@ -275,12 +271,12 @@
         "label": "API Gateway"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:platform-engineering",
@@ -367,6 +363,10 @@
       {
         "id": "urn:ngm:class:type-theory",
         "label": "Type Theory"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -409,8 +409,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -459,8 +459,8 @@
       "label": "AI in Games"
     },
     {
-      "slug": "access-control-system",
-      "label": "Access Control System"
+      "slug": "access-control",
+      "label": "Access Control"
     },
     {
       "slug": "benchmark-standard",

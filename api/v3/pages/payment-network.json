@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A payment network is an infrastructure system of interconnected nodes, protocols, messaging standards, and settlement mechanisms that enables the authenticated transfer of value between participants \u2014 individuals, merchants, financial institutions, or autonomous software agents \u2014 with guarantees on finality, atomicity, and fraud prevention. Payment networks operate at multiple layers: a messaging layer (e.g. SWIFT MT/MX, ISO 20022) carries authenticated payment instructions; a clearing layer nets obligations across participants; and a settlement layer achieves irrevocable finality through central bank reserves or distributed ledger consensus. The architecture spans traditional four-party card networks (Visa, Mastercard), interbank clearing systems (SWIFT, ACH, SEPA, Fedwire), cryptographic peer-to-peer blockchain networks, and second-layer off-chain channel networks such as the Lightning Network, collectively underpinning commerce, financial inclusion, and machine-to-machine value exchange.",
+  "definition": "A payment network is the combination of participants, rules, messaging standards, clearing arrangements and settlement mechanisms through which value is transferred between payers and payees. Networks differ in topology (centralised schemes, federated interbank systems, or decentralised ledgers), in settlement medium (central bank money, commercial bank money or crypto-assets), and in finality, speed and cost. They include card schemes, interbank transfer systems, instant payment rails, blockchain networks and off-chain channel networks.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:financial-infrastructure",
@@ -64,8 +64,8 @@
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:micropayments",
-        "label": "Micropayments"
+        "id": "urn:ngm:class:micropayment",
+        "label": "Micropayment"
       },
       {
         "id": "urn:ngm:class:cross-border-payments",
@@ -241,8 +241,8 @@
         "label": "Cryptographic Protocol"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       },
       {
         "id": "urn:ngm:class:network-security",
@@ -295,12 +295,12 @@
         "label": "Distributed Collaboration"
       },
       {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
       },
       {
-        "id": "urn:ngm:class:spatial-computing",
-        "label": "Spatial Computing"
+        "id": "urn:ngm:class:robotics",
+        "label": "Robotics"
       }
     ],
     "dependsOn": [
@@ -361,6 +361,12 @@
         "label": "Robotics"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:capital-markets",
@@ -401,15 +407,11 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
-      {
-        "id": "urn:ngm:class:economic-layer",
-        "label": "Economic Layer"
-      },
       {
         "id": "urn:ngm:class:financial-regulation",
         "label": "Financial Regulation"
@@ -437,6 +439,10 @@
       {
         "id": "urn:ngm:class:infra-network-and-comms",
         "label": "Network and Communication"
+      },
+      {
+        "id": "urn:ngm:class:devops",
+        "label": "DevOps"
       }
     ]
   },
@@ -451,8 +457,8 @@
       "label": "Central Bank Digital Currency"
     },
     {
-      "slug": "digital-money",
-      "label": "Digital Money"
+      "slug": "digital-currency",
+      "label": "Digital Currency"
     },
     {
       "slug": "mastercard",
@@ -487,5 +493,132 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://www.bis.org/committees/cpmi/pfmi/overview"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://github.com/lightning/bolts"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://github.com/coinbase/x402"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://docs.cdp.coinbase.com/x402/how-it-works"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.swift.com/standards/iso-20022/iso-20022-faqs/implementation"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.bankofengland.co.uk/payments/rtgs-renewal-programme/iso-20022"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.bankofengland.co.uk/payments/rtgs-renewal-programme"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.frbservices.org/resources/financial-services/wires/fedwire-services-frequently-asked-questions/november-2026-release-frequently-asked-questions/"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://blog.pcisecuritystandards.org/coffee-with-the-council-podcast-guidance-for-pci-dss-e-commerce-requirements-effective-after-31-march-2025"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://mc2-51041ca3-a630-4db2-a36a-4c25-cd.managedcloud.sitecore.com/payment-systems/Articles/2025/02/BNY_$10M_Payment_RTP-Network_02-10-2025"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://mc2-51041ca3-a630-4db2-a36a-4c25-cd.managedcloud.sitecore.com/payment-systems/Articles/2025/01/RTP_2024_Year_Records_01-08-2025"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.frbservices.org/news/press-releases/090525-fednow-transaction-limit-increase/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://explore.fednow.org/explore-the-city?id=3&building=news-center&postId=106&postTitle=fednow%C2%AE-service-year-in-review"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.frbservices.org/resources/financial-services/fednow-service-resources/fednow-service-volume-value-statistics/"
+    },
+    {
+      "id": "15",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2024/886"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.ecb.europa.eu/paym/retail/instant_payments/html/instant_payments_regulation.it.html"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.europarl.europa.eu/legislative-train/theme-an-economy-that-works-for-people/file-revision-of-eu-rules-on-payment-services"
+    },
+    {
+      "id": "18",
+      "rel": "standard",
+      "resource": "https://www.congress.gov/bill/119th-congress/senate-bill/1582/text/pl"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://comptrollerofthecurrency.gov/news-issuances/bulletins/2026/bulletin-2026-50.html"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.esma.europa.eu/sites/default/files/2026-06/ESMA75-113276571-1710_Public_Statement_MiCA_transitional_period_ends.pdf"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.21951.html"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.22851.html"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://www.mastercard.com/us/en/news-and-trends/press/2026/august/mastercard-completes-acquisition-of-bvnk-to-advance-global-stabl.html"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://www.mastercard.com/global/en/news-and-trends/press/2026/march/Mastercard-to-acquire-BVNK-to-connect-on-chain-payments-and-fiat-rails.html"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://www.atlanticcouncil.org/CBDCtracker/"
+    }
+  ]
 }

@@ -132,6 +132,18 @@
       {
         "id": "urn:ngm:class:universal-scene-description",
         "label": "Universal Scene Description"
+      },
+      {
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
+      },
+      {
+        "id": "urn:ngm:class:ar-scene-graph",
+        "label": "Ar Scene Graph"
+      },
+      {
+        "id": "urn:ngm:class:mixed-reality",
+        "label": "Mixed Reality"
       }
     ]
   },
@@ -215,8 +227,8 @@
         "label": "Autonomous Navigation"
       },
       {
-        "id": "urn:ngm:class:environmental-mapping",
-        "label": "Environmental Mapping"
+        "id": "urn:ngm:class:environment-mapping",
+        "label": "Environment Mapping"
       },
       {
         "id": "urn:ngm:class:object-recognition",
@@ -257,8 +269,8 @@
         "label": "Intelligent Virtual Entity"
       },
       {
-        "id": "urn:ngm:class:smart-cities",
-        "label": "Smart Cities"
+        "id": "urn:ngm:class:smart-city",
+        "label": "Smart City"
       },
       {
         "id": "urn:ngm:class:blockchain",
@@ -287,8 +299,8 @@
         "label": "Deep Learning"
       },
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       }
     ],
     "standardizedBy": [
@@ -307,8 +319,8 @@
     ],
     "partOf": [
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:intelligent-virtual-entity",
@@ -327,10 +339,6 @@
       {
         "id": "urn:ngm:class:ai-application",
         "label": "AI Application"
-      },
-      {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
       },
       {
         "id": "urn:ngm:class:neural-network",
@@ -380,6 +388,10 @@
     {
       "slug": "ade20-k",
       "label": "ADE20K"
+    },
+    {
+      "slug": "ar-scene-graph",
+      "label": "Ar Scene Graph"
     },
     {
       "slug": "computational-photography",

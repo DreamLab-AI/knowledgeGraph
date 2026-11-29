@@ -47,8 +47,8 @@
         "label": "Virtual World Platform"
       },
       {
-        "id": "urn:ngm:class:virtual-environment-creation",
-        "label": "Virtual Environment Creation"
+        "id": "urn:ngm:class:virtual-world-creation",
+        "label": "Virtual World Creation"
       },
       {
         "id": "urn:ngm:class:virtual-destination",
@@ -222,12 +222,12 @@
         "label": "API Gateway"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:platform-engineering",

@@ -42,12 +42,7 @@
     "supports": [],
     "standardizedBy": [],
     "partOf": [],
-    "relatedTo": [
-      {
-        "id": "urn:ngm:class:positioning-navigation-and-timing",
-        "label": "Positioning Navigation and Timing"
-      }
-    ]
+    "relatedTo": []
   },
   "inferredSuperClasses": [
     {
@@ -95,7 +90,12 @@
     ]
   },
   "wikilinks": [],
-  "backlinks": [],
+  "backlinks": [
+    {
+      "slug": "tracking",
+      "label": "Tracking"
+    }
+  ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
@@ -103,27 +103,27 @@
   },
   "sources": [
     {
-      "id": "reference",
+      "id": "1",
       "rel": "reference",
       "resource": "https://gssc.esa.int/navipedia/index.php?title=Tracking_Loops"
     },
     {
-      "id": "reference",
+      "id": "2",
       "rel": "reference",
       "resource": "https://gssc.esa.int/navipedia/index.php/Baseband_Processing"
     },
     {
-      "id": "reference",
+      "id": "3",
       "rel": "reference",
       "resource": "https://gssc.esa.int/navipedia/index.php/Receiver_Operations"
     },
     {
-      "id": "reference",
+      "id": "4",
       "rel": "reference",
       "resource": "https://files.igs.org/pub/data/format/rinex_4.02.pdf"
     },
     {
-      "id": "reference",
+      "id": "5",
       "rel": "reference",
       "resource": "https://www.esa.int/Applications/Satellite_navigation/Characterization_of_receivers"
     }

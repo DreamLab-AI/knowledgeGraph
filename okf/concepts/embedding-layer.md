@@ -4,7 +4,7 @@ type: Class
 title: Embedding Layer
 resource: urn:ngm:class:embedding-layer
 domain: machine-learning
-description: An embedding layer is a trainable component of a neural network that maps discrete tokens or categorical indices to dense, continuous vector representations. It is implemented as a lookup table whose rows are learned vectors, transforming sparse one-hot inputs into low-dimensional embeddings that capture semantic and relational structure. Embedding layers are the standard entry point for language,
+description: An embedding layer is a trainable component of a neural network that maps discrete symbols, such as tokens, item identifiers or categorical values, to dense, continuous vectors. It is implemented as a matrix with one learned row per symbol, so that a lookup replaces multiplication by a one-hot vector. Trained by gradient descent with the rest of the network, it is the standard interface between di
 maturity: established
 quality: 0.62
 is-a:
@@ -54,7 +54,6 @@ standardizedBy:
   - urn:ngm:class:tensor-flow
 partOf:
   - urn:ngm:class:neural-network
-  - urn:ngm:class:transformer
   - urn:ngm:class:transformer-architecture
   - urn:ngm:class:recurrent-neural-network
   - urn:ngm:class:convolutional-neural-network
@@ -66,9 +65,9 @@ relatedTo:
   - urn:ngm:class:word2vec
   - urn:ngm:class:glove
   - urn:ngm:class:embedding-model
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T01:00:00Z"}
 ---
 
 # Embedding Layer
 
-An embedding layer is a trainable component of a neural network that maps discrete tokens or categorical indices to dense, continuous vector representations. It is implemented as a lookup table whose rows are learned vectors, transforming sparse one-hot inputs into low-dimensional embeddings that capture semantic and relational structure. Embedding layers are the standard entry point for language, recommendation, and sequence models.
+An embedding layer is a trainable component of a neural network that maps discrete symbols, such as tokens, item identifiers or categorical values, to dense, continuous vectors. It is implemented as a matrix with one learned row per symbol, so that a lookup replaces multiplication by a one-hot vector. Trained by gradient descent with the rest of the network, it is the standard interface between discrete inputs and the continuous computation of language, recommendation and sequence models.

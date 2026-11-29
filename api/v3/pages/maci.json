@@ -219,12 +219,8 @@
         "label": "Merkle Proof"
       },
       {
-        "id": "urn:ngm:class:merkle-proofs",
-        "label": "Merkle Proofs"
-      },
-      {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       },
       {
         "id": "urn:ngm:class:sybil-resistance",
@@ -233,6 +229,10 @@
       {
         "id": "urn:ngm:class:voice-credit-allocation",
         "label": "Voice Credit Allocation"
+      },
+      {
+        "id": "urn:ngm:class:blockchain-infrastructure",
+        "label": "Blockchain Infrastructure"
       }
     ],
     "enables": [
@@ -299,8 +299,8 @@
         "label": "Zero Knowledge Proof"
       },
       {
-        "id": "urn:ngm:class:zk-snarks",
-        "label": "ZK-SNARKs"
+        "id": "urn:ngm:class:zk-snark",
+        "label": "ZK-SNARK"
       }
     ],
     "implements": [
@@ -373,8 +373,8 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:collective-intelligence",
@@ -393,7 +393,7 @@
         "label": "Cryptoeconomics"
       },
       {
-        "id": "urn:ngm:class:multi-agent-systems",
+        "id": "urn:ngm:class:multi-agent-system",
         "label": "Multi-Agent Systems"
       },
       {
@@ -431,12 +431,12 @@
         "label": "Merkle Proof"
       },
       {
-        "id": "urn:ngm:class:merkle-proofs",
-        "label": "Merkle Proofs"
-      },
-      {
         "id": "urn:ngm:class:polygon-id",
         "label": "Polygon ID"
+      },
+      {
+        "id": "urn:ngm:class:snapshot-voting",
+        "label": "Snapshot Voting"
       }
     ],
     "supports": [
@@ -499,12 +499,12 @@
         "label": "RadicalxChange Foundation"
       },
       {
-        "id": "urn:ngm:class:bank-of-england",
-        "label": "Bank of England"
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
       },
       {
-        "id": "urn:ngm:class:bis",
-        "label": "BIS"
+        "id": "urn:ngm:class:bank-for-international-settlements",
+        "label": "Bank for International Settlements"
       }
     ],
     "partOf": [

@@ -17,13 +17,12 @@ requires:
   - urn:ngm:class:asynchronous-communication
 enables:
   - urn:ngm:class:metaverse-infrastructure
-  - urn:ngm:class:real-time-data-processing
+  - urn:ngm:class:real-time-processing
   - urn:ngm:class:loose-coupling
   - urn:ngm:class:stream-processing
-  - urn:ngm:class:metaverse-infrastructure
 dependsOn:
   - urn:ngm:class:publish-subscribe-pattern
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
 implements:
   - urn:ngm:class:reactive-programming
   - urn:ngm:class:cqrs
@@ -39,7 +38,7 @@ uses:
   - urn:ngm:class:rabbitmq
   - urn:ngm:class:event-sourcing
 supports:
-  - urn:ngm:class:microservices-architecture
+  - urn:ngm:class:microservices
   - urn:ngm:class:serverless-architecture
   - urn:ngm:class:edge-computing
 relatedTo:

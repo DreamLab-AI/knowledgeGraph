@@ -103,8 +103,8 @@
         "label": "Blockchain"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       }
     ],
     "uses": [],
@@ -124,8 +124,8 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:internet-engineering-task-force",
-        "label": "Internet Engineering Task Force"
+        "id": "urn:ngm:class:ietf",
+        "label": "IETF"
       }
     ],
     "partOf": [],
@@ -278,12 +278,12 @@
         "label": "Digital Identity"
       },
       {
-        "id": "urn:ngm:class:privacy-preserving-computation",
-        "label": "Privacy-Preserving Computation"
+        "id": "urn:ngm:class:multi-party-computation",
+        "label": "Multi-Party Computation"
       },
       {
-        "id": "urn:ngm:class:secure-multi-party-computation",
-        "label": "Secure Multi-Party Computation"
+        "id": "urn:ngm:class:privacy-preserving-computation",
+        "label": "Privacy-Preserving Computation"
       },
       {
         "id": "urn:ngm:class:zero-knowledge-proof",
@@ -406,6 +406,10 @@
       {
         "id": "urn:ngm:class:digital-certificate",
         "label": "Digital Certificate"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -452,10 +456,6 @@
         "label": "NIST"
       },
       {
-        "id": "urn:ngm:class:ietf",
-        "label": "IETF"
-      },
-      {
         "id": "urn:ngm:class:iso-27001",
         "label": "ISO 27001"
       },
@@ -472,8 +472,8 @@
         "label": "OECD Principles on AI"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -504,8 +504,8 @@
         "label": "Network Security"
       },
       {
-        "id": "urn:ngm:class:threat-model",
-        "label": "Threat Model"
+        "id": "urn:ngm:class:threat-modelling",
+        "label": "Threat Modelling"
       },
       {
         "id": "urn:ngm:class:supply-chain-security",
@@ -528,8 +528,8 @@
       "label": "Algorithm Layer"
     },
     {
-      "slug": "distributed-ledger-technology-dlt",
-      "label": "Distributed Ledger Technology (DLT)"
+      "slug": "distributed-ledger",
+      "label": "Distributed Ledger"
     },
     {
       "slug": "hash-function",

@@ -31,14 +31,13 @@ contrastsWith:
   - urn:ngm:class:network-appliance
   - urn:ngm:class:proprietary-hardware
 bridgesTo:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:edge-ai
 uses:
   - urn:ngm:class:container-orchestration
-  - urn:ngm:class:microservices-architecture
+  - urn:ngm:class:microservices
   - urn:ngm:class:openstack
 supports:
-  - urn:ngm:class:5-g-network
   - urn:ngm:class:5-g-network
   - urn:ngm:class:telecom-cloud
 standardizedBy:

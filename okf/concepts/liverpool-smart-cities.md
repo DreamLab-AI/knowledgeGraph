@@ -14,7 +14,7 @@ hasPart:
   - urn:ngm:class:digital-infrastructure
   - urn:ngm:class:edge-ai-for-smart-cities
 requires:
-  - urn:ngm:class:io-t-sensors
+  - urn:ngm:class:iot-sensor
   - urn:ngm:class:sensor-data
 enables:
   - urn:ngm:class:industrial-io-t

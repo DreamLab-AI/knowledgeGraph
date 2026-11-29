@@ -4,7 +4,7 @@ type: Class
 title: Accountability
 resource: urn:ngm:class:accountability
 domain: artificial-intelligence
-description: The assignment of clear responsibilities for AI system development, deployment, and outcomes, coupled with mechanisms for oversight, redress, and remediation, ensuring that actors can be held answerable for system impacts and failures.
+description: Accountability, in artificial intelligence governance, is the allocation of identifiable responsibility for an AI system's design, deployment and outcomes to named actors, together with the means to hold them answerable. It combines assigned roles, oversight, traceable records and routes to redress, so that those affected can obtain an explanation and a remedy, and those responsible can be require
 maturity: draft
 quality: 0.7
 is-a:
@@ -14,14 +14,11 @@ requires:
   - urn:ngm:class:transparency
   - urn:ngm:class:audit-trail
   - urn:ngm:class:human-oversight
-  - urn:ngm:class:transparency
-  - urn:ngm:class:explainability
 enables:
   - urn:ngm:class:compliance
   - urn:ngm:class:risk-management
   - urn:ngm:class:trust
   - urn:ngm:class:redress-mechanism
-  - urn:ngm:class:risk-management
 implements:
   - urn:ngm:class:eu-ai-act
   - urn:ngm:class:gdpr
@@ -41,9 +38,9 @@ relatedTo:
   - urn:ngm:class:ai-audit
   - urn:ngm:class:governance-framework
   - urn:ngm:class:algorithmic-bias
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Accountability
 
-The assignment of clear responsibilities for AI system development, deployment, and outcomes, coupled with mechanisms for oversight, redress, and remediation, ensuring that actors can be held answerable for system impacts and failures.
+Accountability, in artificial intelligence governance, is the allocation of identifiable responsibility for an AI system's design, deployment and outcomes to named actors, together with the means to hold them answerable. It combines assigned roles, oversight, traceable records and routes to redress, so that those affected can obtain an explanation and a remedy, and those responsible can be required to demonstrate compliance and correct failures.

@@ -199,12 +199,12 @@
         "label": "glTF (3D File Format)"
       },
       {
-        "id": "urn:ngm:class:open-usd",
-        "label": "OpenUSD"
-      },
-      {
         "id": "urn:ngm:class:open-xr",
         "label": "OpenXR"
+      },
+      {
+        "id": "urn:ngm:class:universal-scene-description",
+        "label": "OpenUSD"
       }
     ],
     "requires": [
@@ -271,8 +271,8 @@
         "label": "Distributed Collaboration"
       },
       {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
       }
     ],
     "contrastsWith": [
@@ -329,6 +329,10 @@
     ],
     "uses": [
       {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      },
+      {
         "id": "urn:ngm:class:computer-vision",
         "label": "Computer Vision"
       },
@@ -355,10 +359,6 @@
       {
         "id": "urn:ngm:class:head-mounted-display",
         "label": "Head-Mounted Display"
-      },
-      {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
       }
     ],
     "supports": [
@@ -413,8 +413,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       },
       {
         "id": "urn:ngm:class:open-xr",

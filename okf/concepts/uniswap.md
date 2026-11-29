@@ -13,7 +13,6 @@ hasPart:
   - urn:ngm:class:liquidity-pool
   - urn:ngm:class:governance-token
   - urn:ngm:class:router-contract
-  - urn:ngm:class:governance-token
   - urn:ngm:class:factory-contract
 requires:
   - urn:ngm:class:ethereum
@@ -23,10 +22,9 @@ enables:
   - urn:ngm:class:decentralised-finance
   - urn:ngm:class:yield-farming
   - urn:ngm:class:token-swapping
-  - urn:ngm:class:token-swapping
   - urn:ngm:class:permissionless-token-listing
 dependsOn:
-  - urn:ngm:class:token-economics
+  - urn:ngm:class:tokenomics
   - urn:ngm:class:on-chain-governance
   - urn:ngm:class:price-oracle
 contrastsWith:

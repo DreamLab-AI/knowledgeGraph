@@ -17,7 +17,6 @@ hasPart:
   - urn:ngm:class:identity-verification
   - urn:ngm:class:participation-framework
   - urn:ngm:class:civic-duties
-  - urn:ngm:class:access-controls
 requires:
   - urn:ngm:class:governance-token
   - urn:ngm:class:identity-management
@@ -28,7 +27,7 @@ enables:
   - urn:ngm:class:civic-participation
   - urn:ngm:class:access-to-services
 dependsOn:
-  - urn:ngm:class:community-governance-model
+  - urn:ngm:class:community-governance
   - urn:ngm:class:legal-framework
   - urn:ngm:class:privacy-protection
 bridgesTo:

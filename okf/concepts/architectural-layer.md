@@ -15,7 +15,7 @@ hasPart:
   - urn:ngm:class:service-layer
   - urn:ngm:class:application-layer
 enables:
-  - urn:ngm:class:microservices-architecture
+  - urn:ngm:class:microservices
   - urn:ngm:class:hardware-abstraction
 relatedTo:
   - urn:ngm:class:system-architecture

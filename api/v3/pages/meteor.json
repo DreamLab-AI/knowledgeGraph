@@ -37,12 +37,7 @@
     "supports": [],
     "standardizedBy": [],
     "partOf": [],
-    "relatedTo": [
-      {
-        "id": "urn:ngm:class:planetary-science",
-        "label": "Planetary Science"
-      }
-    ]
+    "relatedTo": []
   },
   "inferredSuperClasses": [
     {
@@ -71,7 +66,12 @@
     ]
   },
   "wikilinks": [],
-  "backlinks": [],
+  "backlinks": [
+    {
+      "slug": "bertscore",
+      "label": "BERTScore"
+    }
+  ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,

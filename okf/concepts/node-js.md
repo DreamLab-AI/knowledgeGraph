@@ -14,7 +14,7 @@ hasPart:
 requires:
   - urn:ngm:class:network-protocol
 enables:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:smart-contract
 dependsOn:
   - urn:ngm:class:authentication

@@ -13,12 +13,9 @@ hasPart:
   - urn:ngm:class:omniverse
   - urn:ngm:class:nvidia-corporation-isaac-sim
   - urn:ngm:class:nucleus-server
-  - urn:ngm:class:omniverse
-  - urn:ngm:class:nvidia-corporation-isaac-sim
 requires:
   - urn:ngm:class:gpu
   - urn:ngm:class:universal-scene-description
-  - urn:ngm:class:gpu
 enables:
   - urn:ngm:class:digital-twin
   - urn:ngm:class:embodied-ai-simulation
@@ -29,12 +26,11 @@ enables:
 contrastsWith:
   - urn:ngm:class:unreal-engine
   - urn:ngm:class:unity
-  - urn:ngm:class:unity
 bridgesTo:
   - urn:ngm:class:reinforcement-learning
   - urn:ngm:class:sim-to-real-transfer
 uses:
-  - urn:ngm:class:open-usd
+  - urn:ngm:class:universal-scene-description
   - urn:ngm:class:physics-simulation
   - urn:ngm:class:gpu-computing
   - urn:ngm:class:ray-tracing
@@ -42,7 +38,6 @@ uses:
   - urn:ngm:class:physx-engine
 supports:
   - urn:ngm:class:autonomous-vehicle-simulation
-  - urn:ngm:class:digital-twin
   - urn:ngm:class:digital-twin
   - urn:ngm:class:computer-vision-training
 relatedTo:

@@ -21,10 +21,8 @@ enables:
 dependsOn:
   - urn:ngm:class:data-pipeline
   - urn:ngm:class:model-evaluation
-  - urn:ngm:class:model-evaluation
 contrastsWith:
   - urn:ngm:class:real-world-data
-  - urn:ngm:class:anonymisation
   - urn:ngm:class:anonymisation
 bridgesTo:
   - urn:ngm:class:digital-twin
@@ -38,13 +36,11 @@ supports:
   - urn:ngm:class:autonomous-system
   - urn:ngm:class:robotics
   - urn:ngm:class:drug-discovery
-  - urn:ngm:class:autonomous-system
 relatedTo:
   - urn:ngm:class:differential-privacy
   - urn:ngm:class:machine-learning
   - urn:ngm:class:data-governance
-  - urn:ngm:class:bias-in-ai
-  - urn:ngm:class:machine-learning
+  - urn:ngm:class:bias
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

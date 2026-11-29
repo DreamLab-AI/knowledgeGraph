@@ -11,7 +11,7 @@ is-a:
   - urn:ngm:class:observability
 hasPart:
   - urn:ngm:class:instrumentation
-  - urn:ngm:class:time-series-data
+  - urn:ngm:class:time-series
 requires:
   - urn:ngm:class:instrumentation
   - urn:ngm:class:sensor
@@ -31,7 +31,6 @@ relatedTo:
   - urn:ngm:class:prometheus
   - urn:ngm:class:monitoring-dashboard
   - urn:ngm:class:monitoring
-  - urn:ngm:class:monitoring-dashboard
   - urn:ngm:class:telemetry-tracking-and-command
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---

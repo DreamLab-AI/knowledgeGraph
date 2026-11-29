@@ -12,7 +12,6 @@ is-a:
 requires:
   - urn:ngm:class:confusion-matrix
   - urn:ngm:class:classification
-  - urn:ngm:class:classification
 enables:
   - urn:ngm:class:threshold-selection
   - urn:ngm:class:roc-curve
@@ -24,7 +23,6 @@ contrastsWith:
 bridgesTo:
   - urn:ngm:class:medical-diagnosis-ai
   - urn:ngm:class:fraud-detection
-  - urn:ngm:class:medical-diagnosis-ai
 uses:
   - urn:ngm:class:true-negative
   - urn:ngm:class:false-positive

@@ -414,6 +414,10 @@
     {
       "slug": "computational-complexity-theory",
       "label": "Computational Complexity Theory"
+    },
+    {
+      "slug": "mathematics",
+      "label": "Mathematics"
     }
   ],
   "reviewBinding": {

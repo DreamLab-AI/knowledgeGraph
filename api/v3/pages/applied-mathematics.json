@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Applied Mathematics is the systematic use of mathematical structures, methods, and reasoning to model, analyse, and solve problems arising in science, engineering, economics, computing, and industry. Distinct from pure mathematics by its orientation toward practical effectiveness, Applied Mathematics encompasses numerical analysis, mathematical modelling, optimisation, probability and statistics, differential equations, control theory, fluid dynamics, information theory, and scientific computing. It provides the formal substrate on which machine learning training dynamics, signal processing algorithms, control systems, financial derivatives pricing, and physical simulation all rest. The discipline demands both rigorous theoretical grounding \u2014 convergence proofs, stability analysis, error bounds \u2014 and pragmatic accommodation of real constraints such as floating-point arithmetic, computational cost, and measurement noise.",
+  "definition": "Applied mathematics is the branch of [[Mathematical Science]] that develops and analyses mathematical models and methods in order to solve problems arising in science, engineering, economics, computing and industry. It is distinguished from pure mathematics by its motivation, which is effective tools for problems that originate outside mathematics, and it combines theory such as convergence, stability and error bounds with the practical limits of finite-precision arithmetic, computing cost and noisy data.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-research-area",
@@ -24,10 +24,6 @@
     {
       "id": "urn:ngm:class:mathematical-science",
       "label": "Mathematical Science"
-    },
-    {
-      "id": "urn:ngm:class:owl-thing",
-      "label": "owl:Thing"
     }
   ],
   "entityType": "Class",
@@ -64,8 +60,8 @@
         "label": "Functional Analysis"
       },
       {
-        "id": "urn:ngm:class:stochastic-processes",
-        "label": "Stochastic Processes"
+        "id": "urn:ngm:class:stochastic-process",
+        "label": "Stochastic Process"
       },
       {
         "id": "urn:ngm:class:information-theory",
@@ -220,8 +216,8 @@
         "label": "Bayesian Deep Learning"
       },
       {
-        "id": "urn:ngm:class:diffusion-models",
-        "label": "Diffusion Models"
+        "id": "urn:ngm:class:diffusion-model",
+        "label": "Diffusion Model"
       },
       {
         "id": "urn:ngm:class:reinforcement-learning",
@@ -348,20 +344,20 @@
         "label": "AI Infrastructure"
       },
       {
+        "id": "urn:ngm:class:neural-network-architecture",
+        "label": "Neural Network Architecture"
+      },
+      {
         "id": "urn:ngm:class:optimisation-algorithm",
         "label": "Optimisation Algorithm"
       },
       {
-        "id": "urn:ngm:class:dataset-curation",
-        "label": "Dataset Curation"
+        "id": "urn:ngm:class:data-curation",
+        "label": "Data Curation"
       },
       {
         "id": "urn:ngm:class:gpu-compute",
         "label": "GPU Compute"
-      },
-      {
-        "id": "urn:ngm:class:gradient-descent",
-        "label": "Gradient Descent"
       }
     ],
     "enables": [
@@ -390,12 +386,12 @@
         "label": "Predictive Analytics"
       },
       {
-        "id": "urn:ngm:class:computer-vision",
-        "label": "Computer Vision"
+        "id": "urn:ngm:class:adaptive-npcs",
+        "label": "Adaptive NPCs"
       },
       {
-        "id": "urn:ngm:class:generative-ai",
-        "label": "Generative AI"
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
       }
     ],
     "dependsOn": [
@@ -502,16 +498,16 @@
         "label": "Association Rule Learning"
       },
       {
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
+      },
+      {
         "id": "urn:ngm:class:data-governance",
         "label": "Data Governance"
       },
       {
         "id": "urn:ngm:class:geospatial-feature-extraction",
         "label": "Geospatial Feature Extraction"
-      },
-      {
-        "id": "urn:ngm:class:responsible-ai",
-        "label": "Responsible AI"
       }
     ],
     "uses": [
@@ -584,8 +580,8 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -628,12 +624,12 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:adversarial-machine-learning",
         "label": "Adversarial Machine Learning"
+      },
+      {
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       }
     ]
   },
@@ -807,10 +803,6 @@
       "label": "Neural Network"
     },
     {
-      "slug": "diffusion-models",
-      "label": "Diffusion Models"
-    },
-    {
       "slug": "scientific-computing",
       "label": "Scientific Computing"
     },
@@ -839,11 +831,146 @@
     {
       "slug": "cyber-security-and-cryptography",
       "label": "Cyber Security and Cryptography"
+    },
+    {
+      "slug": "mathematics",
+      "label": "Mathematics"
+    },
+    {
+      "slug": "siam",
+      "label": "SIAM"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://people.math.harvard.edu/~ctm/home/text/others/shannon/entropy/entropy.pdf"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.ams.org/journals/mcom/1965-19-090/S0025-5718-1965-0178586-1/"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.jstor.org/stable/1831029"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1412.6980"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1706.02677"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1806.07572"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2011.13456"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2006.11239"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1306.0895"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2210.02747"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/j.jcp.2018.10.045"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1910.03193"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2010.08895"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.science.org/doi/10.1126/science.adi2336"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2509.18994"
+    },
+    {
+      "id": "16",
+      "rel": "standard",
+      "resource": "https://csrc.nist.gov/pubs/fips/203/final"
+    },
+    {
+      "id": "17",
+      "rel": "standard",
+      "resource": "https://csrc.nist.gov/pubs/fips/204/final"
+    },
+    {
+      "id": "18",
+      "rel": "standard",
+      "resource": "https://csrc.nist.gov/pubs/fips/205/final"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://csrc.nist.gov/csrc/media/Presentations/2025/nist-pqc-the-road-ahead/images-media/rwcpqc-march2025-moody.pdf"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.ncsc.gov.uk/guidance/pqc-migration-timelines"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://deepmind.google/blog/ai-solves-imo-problems-at-silver-medal-level/"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://deepmind.google/blog/advanced-version-of-gemini-with-deep-think-officially-achieves-gold-medal-standard-at-the-international-mathematical-olympiad/"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://link.springer.com/chapter/10.1007/11681878_14"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2104.13478"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/0811.3171"
+    }
+  ]
 }

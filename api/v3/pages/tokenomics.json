@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Tokenomics is the study and design of the economic systems underpinning blockchain-based tokens, encompassing token supply mechanics (fixed supply, inflationary, or deflationary schedules), distribution models (initial coin offerings, airdrops, liquidity mining), utility functions (governance rights, access control, fee payment), and incentive alignment mechanisms. A well-designed tokenomic model balances value creation and capture across stakeholders \u2014 developers, users, liquidity providers, and governance participants \u2014 through mechanisms such as staking, burning, bonding curves, and vesting schedules. Tokenomics draws from monetary theory, game theory, and mechanism design to engineer sustainable digital economies where token holders are incentivised to act in ways that grow the ecosystem's long-term value.",
+  "definition": "Tokenomics, or token economics, is the design and analysis of the economic rules that govern a blockchain-based token: how many units exist, how they are issued, removed and distributed, what they can be used for, and how those rules align the incentives of developers, investors, validators and users. It applies monetary theory, game theory and mechanism design to systems whose rules are enforced by code rather than by an institution.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:bc-defi-and-economics",
@@ -52,8 +52,12 @@
         "label": "Token Burn"
       },
       {
-        "id": "urn:ngm:class:token-bonding-curve",
-        "label": "Bonding Curve"
+        "id": "urn:ngm:class:token",
+        "label": "Token Supply Mechanics"
+      },
+      {
+        "id": "urn:ngm:class:incentive-structures",
+        "label": "Incentive Structure"
       }
     ],
     "requires": [
@@ -74,8 +78,8 @@
         "label": "Digital Token"
       },
       {
-        "id": "urn:ngm:class:token",
-        "label": "Digital Token"
+        "id": "urn:ngm:class:cryptocurrency",
+        "label": "Cryptocurrency"
       }
     ],
     "enables": [
@@ -100,12 +104,46 @@
         "label": "Play-to-Earn"
       },
       {
-        "id": "urn:ngm:class:play-to-earn-p2-e",
-        "label": "Play-to-Earn"
+        "id": "urn:ngm:class:decentralised-governance",
+        "label": "Decentralised Governance"
+      },
+      {
+        "id": "urn:ngm:class:value",
+        "label": "Value Capture"
+      },
+      {
+        "id": "urn:ngm:class:liquidity-mining",
+        "label": "Liquidity Mining"
+      },
+      {
+        "id": "urn:ngm:class:staking",
+        "label": "Staking"
+      },
+      {
+        "id": "urn:ngm:class:network-incentives",
+        "label": "Network Incentives"
       }
     ],
-    "dependsOn": [],
-    "implements": [],
+    "dependsOn": [
+      {
+        "id": "urn:ngm:class:game-theory",
+        "label": "Game Theory"
+      },
+      {
+        "id": "urn:ngm:class:mechanism-design",
+        "label": "Mechanism Design"
+      }
+    ],
+    "implements": [
+      {
+        "id": "urn:ngm:class:monetary-policy",
+        "label": "Monetary Policy"
+      },
+      {
+        "id": "urn:ngm:class:deflationary-token",
+        "label": "Deflationary Mechanism"
+      }
+    ],
     "contrastsWith": [
       {
         "id": "urn:ngm:class:fiat-currency",
@@ -114,6 +152,10 @@
       {
         "id": "urn:ngm:class:centralised-finance",
         "label": "Centralised Finance"
+      },
+      {
+        "id": "urn:ngm:class:central-bank-digital-currency",
+        "label": "Central Bank Digital Currency"
       }
     ],
     "bridgesTo": [
@@ -128,6 +170,14 @@
       {
         "id": "urn:ngm:class:governance-token",
         "label": "Governance Token"
+      },
+      {
+        "id": "urn:ngm:class:behavioural-economics",
+        "label": "Behavioural Economics"
+      },
+      {
+        "id": "urn:ngm:class:regulatory-compliance",
+        "label": "Regulatory Compliance"
       }
     ],
     "uses": [
@@ -138,11 +188,37 @@
       {
         "id": "urn:ngm:class:game-theory",
         "label": "Game Theory"
+      },
+      {
+        "id": "urn:ngm:class:governance-token",
+        "label": "Governance Token"
+      },
+      {
+        "id": "urn:ngm:class:utility-token",
+        "label": "Utility Token"
+      },
+      {
+        "id": "urn:ngm:class:mev",
+        "label": "MEV"
       }
     ],
-    "supports": [],
+    "supports": [
+      {
+        "id": "urn:ngm:class:decentralised-finance",
+        "label": "Decentralised Finance"
+      },
+      {
+        "id": "urn:ngm:class:proof-of-stake",
+        "label": "Proof of Stake"
+      }
+    ],
     "standardizedBy": [],
-    "partOf": [],
+    "partOf": [
+      {
+        "id": "urn:ngm:class:blockchain-economics",
+        "label": "Blockchain Economics"
+      }
+    ],
     "relatedTo": [
       {
         "id": "urn:ngm:class:nft",
@@ -159,6 +235,18 @@
       {
         "id": "urn:ngm:class:initial-coin-offering",
         "label": "Initial Coin Offering"
+      },
+      {
+        "id": "urn:ngm:class:blockchain-economics",
+        "label": "Blockchain Economics"
+      },
+      {
+        "id": "urn:ngm:class:real-world-asset-tokenisation",
+        "label": "Real-World Asset Tokenisation"
+      },
+      {
+        "id": "urn:ngm:class:automated-market-maker",
+        "label": "Automated Market Maker"
       }
     ]
   },
@@ -188,8 +276,8 @@
         "label": "Decentralised Exchange"
       },
       {
-        "id": "urn:ngm:class:decentralized-finance-de-fi",
-        "label": "Decentralized Finance (DeFi)"
+        "id": "urn:ngm:class:decentralised-finance",
+        "label": "Decentralised Finance"
       },
       {
         "id": "urn:ngm:class:digital-asset-lending",
@@ -206,6 +294,10 @@
     ],
     "requires": [
       {
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
+      },
+      {
         "id": "urn:ngm:class:cryptographic-hash-function",
         "label": "Cryptographic Hash Function"
       },
@@ -214,11 +306,27 @@
         "label": "Distributed Consensus"
       },
       {
+        "id": "urn:ngm:class:immutability",
+        "label": "Immutability"
+      },
+      {
+        "id": "urn:ngm:class:network-node",
+        "label": "Network Node"
+      },
+      {
+        "id": "urn:ngm:class:node",
+        "label": "Node"
+      },
+      {
         "id": "urn:ngm:class:peer-to-peer-network",
         "label": "Peer-to-Peer Network"
       }
     ],
     "enables": [
+      {
+        "id": "urn:ngm:class:blockchain-provenance",
+        "label": "Blockchain Provenance"
+      },
       {
         "id": "urn:ngm:class:cryptocurrency",
         "label": "Cryptocurrency"
@@ -228,26 +336,56 @@
         "label": "Digital Asset"
       },
       {
+        "id": "urn:ngm:class:nft",
+        "label": "NFT"
+      },
+      {
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
+      },
+      {
         "id": "urn:ngm:class:supply-chain-transparency",
         "label": "Supply Chain Transparency"
       },
       {
-        "id": "urn:ngm:class:token-economics",
-        "label": "Token Economics"
+        "id": "urn:ngm:class:tokenization",
+        "label": "Tokenisation"
+      }
+    ],
+    "contrastsWith": [
+      {
+        "id": "urn:ngm:class:centralised-database",
+        "label": "Centralised Database"
+      },
+      {
+        "id": "urn:ngm:class:traditional-financial-system",
+        "label": "Traditional Financial System"
       }
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:ai-energy-optimisation",
         "label": "AI Energy Optimisation"
       },
       {
+        "id": "urn:ngm:class:digital-identity",
+        "label": "Digital Identity"
+      },
+      {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
+      },
+      {
+        "id": "urn:ngm:class:federated-learning",
+        "label": "Federated Learning"
+      },
+      {
+        "id": "urn:ngm:class:supply-chain-management",
+        "label": "Supply Chain Management"
       },
       {
         "id": "urn:ngm:class:telecollaboration",
@@ -262,6 +400,36 @@
       {
         "id": "urn:ngm:class:incentive-alignment",
         "label": "Incentive Alignment"
+      },
+      {
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
+      },
+      {
+        "id": "urn:ngm:class:cryptographic-hash",
+        "label": "Cryptographic Hash"
+      },
+      {
+        "id": "urn:ngm:class:digital-signature",
+        "label": "Digital Signature"
+      },
+      {
+        "id": "urn:ngm:class:merkle-tree",
+        "label": "Merkle Tree"
+      },
+      {
+        "id": "urn:ngm:class:peer-to-peer-network",
+        "label": "Peer-to-Peer Network"
+      },
+      {
+        "id": "urn:ngm:class:public-key-cryptography",
+        "label": "Public Key Cryptography"
+      }
+    ],
+    "standardizedBy": [
+      {
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
       }
     ],
     "relatedTo": [
@@ -276,6 +444,26 @@
       {
         "id": "urn:ngm:class:smart-contract",
         "label": "Smart Contract"
+      },
+      {
+        "id": "urn:ngm:class:bitcoin",
+        "label": "Bitcoin"
+      },
+      {
+        "id": "urn:ngm:class:blockchain-interoperability",
+        "label": "Blockchain Interoperability"
+      },
+      {
+        "id": "urn:ngm:class:cryptocurrency",
+        "label": "Cryptocurrency"
+      },
+      {
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
+      },
+      {
+        "id": "urn:ngm:class:ethereum",
+        "label": "Ethereum"
       }
     ]
   },
@@ -283,56 +471,216 @@
     {
       "slug": "owl-thing",
       "label": "owl:Thing"
+    },
+    {
+      "slug": "de-fi",
+      "label": "DeFi"
+    },
+    {
+      "slug": "decentralised-governance",
+      "label": "Decentralised Governance"
+    },
+    {
+      "slug": "network-incentives",
+      "label": "Network Incentives"
+    },
+    {
+      "slug": "staking",
+      "label": "Staking"
+    },
+    {
+      "slug": "value-capture",
+      "label": "Value Capture"
+    },
+    {
+      "slug": "blockchain",
+      "label": "BlockchainDomain"
+    },
+    {
+      "slug": "blockchain-economics",
+      "label": "Blockchain Economics"
+    },
+    {
+      "slug": "cryptocurrency",
+      "label": "Cryptocurrency"
+    },
+    {
+      "slug": "governance-token",
+      "label": "Governance Token"
+    },
+    {
+      "slug": "mev",
+      "label": "MEV"
+    },
+    {
+      "slug": "smart-contract",
+      "label": "Smart Contract"
     }
   ],
   "backlinks": [
     {
+      "slug": "base-fee",
+      "label": "Base Fee"
+    },
+    {
+      "slug": "bittensor",
+      "label": "Bittensor"
+    },
+    {
+      "slug": "blockchain",
+      "label": "Blockchain"
+    },
+    {
+      "slug": "burning-mechanism",
+      "label": "Burning Mechanism"
+    },
+    {
+      "slug": "circulating-supply",
+      "label": "Circulating Supply"
+    },
+    {
+      "slug": "climate-action-dao",
+      "label": "Climate Action DAO"
+    },
+    {
+      "slug": "coin",
+      "label": "Coin"
+    },
+    {
       "slug": "commons-stack",
       "label": "Commons Stack"
+    },
+    {
+      "slug": "community-governance",
+      "label": "Community Governance"
+    },
+    {
+      "slug": "dao-analytics",
+      "label": "DAO Analytics"
     },
     {
       "slug": "dao-tooling",
       "label": "DAO Tooling"
     },
     {
+      "slug": "decentralised-governance",
+      "label": "Decentralised Governance"
+    },
+    {
       "slug": "decentralised-file-storage",
       "label": "Decentralised file storage"
     },
     {
-      "slug": "etsi-domain-virtual-society",
-      "label": "ETSI_Domain_Virtual_Society"
+      "slug": "deflationary-token",
+      "label": "Deflationary Token"
+    },
+    {
+      "slug": "digital-economy",
+      "label": "Digital Economy"
     },
     {
       "slug": "etsi-domain-virtual-society",
       "label": "ETSI_Domain_Virtual_Society"
+    },
+    {
+      "slug": "economic-security",
+      "label": "Economic Security"
     },
     {
       "slug": "economics",
       "label": "Economics"
     },
     {
+      "slug": "emission-schedule",
+      "label": "Emission Schedule"
+    },
+    {
+      "slug": "fee-market",
+      "label": "Fee Market"
+    },
+    {
+      "slug": "gas-limit",
+      "label": "Gas Limit"
+    },
+    {
+      "slug": "gas-price",
+      "label": "Gas Price"
+    },
+    {
+      "slug": "gas",
+      "label": "Gas"
+    },
+    {
       "slug": "gauge-voting",
       "label": "Gauge Voting"
+    },
+    {
+      "slug": "halving",
+      "label": "Halving"
     },
     {
       "slug": "hidden-hand",
       "label": "Hidden Hand"
     },
     {
+      "slug": "incentive-alignment",
+      "label": "Incentive Alignment"
+    },
+    {
+      "slug": "inflation",
+      "label": "Inflation"
+    },
+    {
+      "slug": "inflationary-token",
+      "label": "Inflationary Token"
+    },
+    {
+      "slug": "market-capitalization",
+      "label": "Market Capitalization"
+    },
+    {
+      "slug": "mathematical-model",
+      "label": "Mathematical Model"
+    },
+    {
       "slug": "mint-burn-mechanism",
       "label": "Mint-Burn Mechanism"
+    },
+    {
+      "slug": "minting",
+      "label": "Minting"
+    },
+    {
+      "slug": "native-token",
+      "label": "Native Token"
     },
     {
       "slug": "play-to-earn-p2-e",
       "label": "Play-to-Earn (P2E)"
     },
     {
+      "slug": "priority-fee",
+      "label": "Priority Fee"
+    },
+    {
+      "slug": "proof-of-stake-sustainability",
+      "label": "Proof Of Stake Sustainability"
+    },
+    {
       "slug": "reward-distribution",
       "label": "Reward Distribution"
     },
     {
+      "slug": "sablier",
+      "label": "Sablier"
+    },
+    {
       "slug": "sink-mechanism",
       "label": "Sink Mechanism"
+    },
+    {
+      "slug": "supply-cap",
+      "label": "Supply Cap"
     },
     {
       "slug": "telecollaboration-and-telepresence",
@@ -347,6 +695,14 @@
       "label": "Token"
     },
     {
+      "slug": "total-supply",
+      "label": "Total Supply"
+    },
+    {
+      "slug": "transaction-fee",
+      "label": "Transaction Fee"
+    },
+    {
       "slug": "votium",
       "label": "Votium"
     },
@@ -359,5 +715,57 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://en.bitcoin.it/wiki/Controlled_supply"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://eips.ethereum.org/EIPS/eip-1559"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://gov.uniswap.org/t/executed-unification-proposal/25881/1"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.galaxy.com/insights/research/weekly-top-stories-01-02-26"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://www.esma.europa.eu/publications-and-data/interactive-single-rulebook/mica/article-143-transitional-measures"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.congress.gov/crs-product/IN12553"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.reuters.com/practical-law-the-journal/transactional/understanding-genius-act-2026-03-01/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.hkma.gov.hk/media/eng/publication-and-research/research/research-memorandums/2022/RM09-2022.pdf"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://finance.unibocconi.eu/sites/default/files/files/media/attachments/terralunacrash_april202320230516135124.pdf"
+    }
+  ]
 }

@@ -64,8 +64,8 @@
         "label": "Autonomous Driving"
       },
       {
-        "id": "urn:ngm:class:robot-perception",
-        "label": "Robot Perception"
+        "id": "urn:ngm:class:robotics-perception",
+        "label": "Robotics Perception"
       },
       {
         "id": "urn:ngm:class:augmented-reality",
@@ -257,8 +257,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",

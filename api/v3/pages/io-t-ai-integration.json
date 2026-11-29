@@ -32,12 +32,12 @@
         "label": "IoT Sensor Network"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
-        "label": "Io T Sensors"
+        "id": "urn:ngm:class:iot-sensor",
+        "label": "IoT Sensor"
       },
       {
-        "id": "urn:ngm:class:edge-ai-system",
-        "label": "Edge AI System"
+        "id": "urn:ngm:class:edge-ai",
+        "label": "Edge AI"
       }
     ],
     "requires": [
@@ -228,8 +228,8 @@
         "label": "Cloud Computing"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:orchestration",
@@ -328,6 +328,10 @@
       {
         "id": "urn:ngm:class:serverless-architecture",
         "label": "Serverless Computing"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -378,8 +382,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [

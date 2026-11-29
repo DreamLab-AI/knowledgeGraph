@@ -69,8 +69,8 @@
         "label": "Edge Network"
       },
       {
-        "id": "urn:ngm:class:edge-computing-architecture",
-        "label": "Edge Computing Architecture"
+        "id": "urn:ngm:class:edge-computing",
+        "label": "Edge Computing"
       },
       {
         "id": "urn:ngm:class:content-delivery-network",
@@ -364,6 +364,10 @@
     {
       "slug": "io-t-sensor-network",
       "label": "IoT Sensor Network"
+    },
+    {
+      "slug": "offline-operation",
+      "label": "Offline Operation"
     }
   ],
   "reviewBinding": {

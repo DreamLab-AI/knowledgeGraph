@@ -44,8 +44,8 @@
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:stochastic-processes",
-        "label": "Stochastic Processes"
+        "id": "urn:ngm:class:stochastic-process",
+        "label": "Stochastic Process"
       }
     ],
     "supports": [],
@@ -208,8 +208,8 @@
         "label": "Conformal Prediction"
       },
       {
-        "id": "urn:ngm:class:diffusion-models",
-        "label": "Diffusion Models"
+        "id": "urn:ngm:class:diffusion-model",
+        "label": "Diffusion Model"
       },
       {
         "id": "urn:ngm:class:financial-mathematics",
@@ -331,6 +331,14 @@
     {
       "slug": "emergence",
       "label": "Emergence"
+    },
+    {
+      "slug": "energy-based-model",
+      "label": "Energy-Based Model"
+    },
+    {
+      "slug": "self-organised-criticality",
+      "label": "Self-Organised Criticality"
     }
   ],
   "reviewBinding": {

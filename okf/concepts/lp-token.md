@@ -12,7 +12,7 @@ is-a:
 enables:
   - urn:ngm:class:yield-farming
   - urn:ngm:class:liquidity-provider
-  - urn:ngm:class:decentralized-finance-de-fi
+  - urn:ngm:class:decentralised-finance
 uses:
   - urn:ngm:class:liquidity-pool
   - urn:ngm:class:smart-contract

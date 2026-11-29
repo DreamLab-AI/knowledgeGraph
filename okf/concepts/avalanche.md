@@ -18,10 +18,8 @@ requires:
   - urn:ngm:class:validator-node
   - urn:ngm:class:staking
 enables:
-  - urn:ngm:class:decentralized-finance-de-fi
-  - urn:ngm:class:cross-chain-interoperability
-  - urn:ngm:class:decentralised-application
-  - urn:ngm:class:tokenization
+  - urn:ngm:class:decentralised-finance
+  - urn:ngm:class:blockchain-interoperability
   - urn:ngm:class:decentralised-application
   - urn:ngm:class:tokenization
 implements:
@@ -37,13 +35,13 @@ bridgesTo:
   - urn:ngm:class:enterprise-blockchain
 uses:
   - urn:ngm:class:consensus-mechanism
-  - urn:ngm:class:evm
+  - urn:ngm:class:ethereum-smart-contract-platform-virtual-machine
   - urn:ngm:class:proof-of-stake
   - urn:ngm:class:smart-contract
 relatedTo:
   - urn:ngm:class:ethereum
-  - urn:ngm:class:layer-1-blockchain
-  - urn:ngm:class:distributed-ledger-technology
+  - urn:ngm:class:layer-1
+  - urn:ngm:class:distributed-ledger
   - urn:ngm:class:warp-messaging
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---

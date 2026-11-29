@@ -17,7 +17,6 @@ hasPart:
   - urn:ngm:class:nonce
   - urn:ngm:class:merkle-tree
   - urn:ngm:class:utxo-unspent-transaction-output
-  - urn:ngm:class:nonce
 requires:
   - urn:ngm:class:digital-signature
   - urn:ngm:class:public-key-cryptography
@@ -30,9 +29,7 @@ enables:
   - urn:ngm:class:decentralised-finance
   - urn:ngm:class:tokenization
   - urn:ngm:class:atomic-swap
-  - urn:ngm:class:tokenization
 contrastsWith:
-  - urn:ngm:class:transaction
   - urn:ngm:class:transaction
   - urn:ngm:class:traditional-payment
 bridgesTo:
@@ -47,7 +44,7 @@ partOf:
   - urn:ngm:class:distributed-ledger
 relatedTo:
   - urn:ngm:class:block
-  - urn:ngm:class:layer-2-protocol
+  - urn:ngm:class:layer2
   - urn:ngm:class:transaction-throughput
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---

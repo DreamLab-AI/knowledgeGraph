@@ -89,8 +89,8 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:standards-organization",
-        "label": "Standards Organization"
+        "id": "urn:ngm:class:standards-body",
+        "label": "Standards Body"
       }
     ],
     "partOf": [

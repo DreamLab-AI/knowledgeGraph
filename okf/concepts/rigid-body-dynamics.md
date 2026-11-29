@@ -14,29 +14,24 @@ hasPart:
   - urn:ngm:class:collision-response
   - urn:ngm:class:constraint-satisfaction
   - urn:ngm:class:numerical-integration
-  - urn:ngm:class:constraint-satisfaction
 requires:
   - urn:ngm:class:linear-algebra
   - urn:ngm:class:quaternion-math
   - urn:ngm:class:inertia-tensor
-  - urn:ngm:class:quaternion-math
 enables:
   - urn:ngm:class:physics-engine
   - urn:ngm:class:physics-based-animation
   - urn:ngm:class:motion-planning
   - urn:ngm:class:vehicle-simulation
-  - urn:ngm:class:motion-planning
 contrastsWith:
   - urn:ngm:class:soft-body-dynamics
   - urn:ngm:class:fluid-simulation
-  - urn:ngm:class:finite-element-analysis
   - urn:ngm:class:finite-element-analysis
 bridgesTo:
   - urn:ngm:class:reinforcement-learning
   - urn:ngm:class:digital-twin
 uses:
   - urn:ngm:class:real-time-processing
-  - urn:ngm:class:coordinate-system
   - urn:ngm:class:coordinate-system
 partOf:
   - urn:ngm:class:classical-mechanics

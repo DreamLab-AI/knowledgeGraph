@@ -167,8 +167,8 @@
         "label": "Augmented Reality"
       },
       {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       },
       {
         "id": "urn:ngm:class:telecollaboration",
@@ -349,8 +349,8 @@
   "wikilinks": [],
   "backlinks": [
     {
-      "slug": "audio-signal-processing",
-      "label": "Audio Signal Processing"
+      "slug": "audio-processing",
+      "label": "Audio Processing"
     },
     {
       "slug": "audio-synthesis",

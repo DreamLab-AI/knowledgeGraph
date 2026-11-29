@@ -4,7 +4,7 @@ type: Class
 title: Digital Asset
 resource: urn:ngm:class:digital-asset
 domain: blockchain
-description: A digital asset is any electronically stored item of value that carries ownership rights and can be transferred, traded, or programmatically controlled — encompassing cryptocurrencies, tokenised securities, non-fungible tokens, stablecoins, and programmable financial instruments. Digital assets achieve verifiable scarcity and ownership through cryptographic proofs, with blockchain-based variants r
+description: A digital asset is an electronically stored item of value whose ownership can be proved cryptographically and transferred, traded or controlled by software. The term covers native blockchain assets such as cryptocurrencies, stablecoins and non-fungible tokens, and tokenised representations of existing rights such as bonds, fund shares and commodities. Its legal treatment varies by jurisdiction and
 maturity: established
 quality: 0.72
 is-a:
@@ -47,9 +47,9 @@ relatedTo:
   - urn:ngm:class:digital-asset-management
   - urn:ngm:class:custody
   - urn:ngm:class:tokenomics
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Digital Asset
 
-A digital asset is any electronically stored item of value that carries ownership rights and can be transferred, traded, or programmatically controlled — encompassing cryptocurrencies, tokenised securities, non-fungible tokens, stablecoins, and programmable financial instruments. Digital assets achieve verifiable scarcity and ownership through cryptographic proofs, with blockchain-based variants recorded immutably on distributed ledgers and governed by smart contracts. The class spans both on-chain native assets (e.g., BTC, ETH) and real-world asset tokenisations (RWAs), where legal property rights are encoded into blockchain representations enabling fractional ownership, automated compliance, and atomic settlement. Regulatory frameworks globally now classify digital assets across securities, commodities, payment instruments, and utility categories, shaping issuance, custody, and trading obligations.
+A digital asset is an electronically stored item of value whose ownership can be proved cryptographically and transferred, traded or controlled by software. The term covers native blockchain assets such as cryptocurrencies, stablecoins and non-fungible tokens, and tokenised representations of existing rights such as bonds, fund shares and commodities. Its legal treatment varies by jurisdiction and by function: payment instrument, security, commodity or collectible.

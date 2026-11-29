@@ -54,10 +54,6 @@
       {
         "id": "urn:ngm:class:tone-mapping",
         "label": "Tone Mapping"
-      },
-      {
-        "id": "urn:ngm:class:ambient-occlusion",
-        "label": "Screen Space Ambient Occlusion"
       }
     ],
     "requires": [
@@ -282,8 +278,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",
@@ -440,6 +436,10 @@
     {
       "slug": "virtual-production",
       "label": "Virtual Production"
+    },
+    {
+      "slug": "visual-fidelity",
+      "label": "Visual Fidelity"
     }
   ],
   "reviewBinding": {

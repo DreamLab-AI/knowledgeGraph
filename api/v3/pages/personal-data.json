@@ -144,8 +144,16 @@
   "inheritedRelations": {
     "hasPart": [
       {
+        "id": "urn:ngm:class:access-control",
+        "label": "Access Control"
+      },
+      {
         "id": "urn:ngm:class:data-catalogue",
         "label": "Data Catalogue"
+      },
+      {
+        "id": "urn:ngm:class:data-classification",
+        "label": "Data Classification"
       },
       {
         "id": "urn:ngm:class:data-lineage",
@@ -166,14 +174,6 @@
       {
         "id": "urn:ngm:class:data-governance",
         "label": "Data Governance"
-      },
-      {
-        "id": "urn:ngm:class:data-integration",
-        "label": "Data Integration"
-      },
-      {
-        "id": "urn:ngm:class:data-lake",
-        "label": "Data Lake"
       }
     ],
     "requires": [
@@ -182,12 +182,24 @@
         "label": "Access Control"
       },
       {
+        "id": "urn:ngm:class:data-catalogue",
+        "label": "Data Catalogue"
+      },
+      {
         "id": "urn:ngm:class:data-classification",
         "label": "Data Classification"
       },
       {
+        "id": "urn:ngm:class:data-lineage",
+        "label": "Data Lineage"
+      },
+      {
         "id": "urn:ngm:class:data-ownership",
         "label": "Data Ownership"
+      },
+      {
+        "id": "urn:ngm:class:metadata-registry",
+        "label": "Metadata Registry"
       },
       {
         "id": "urn:ngm:class:data-security",
@@ -196,21 +208,13 @@
       {
         "id": "urn:ngm:class:data-storage",
         "label": "Data Storage"
-      },
-      {
-        "id": "urn:ngm:class:data-centre",
-        "label": "Data Center"
-      },
-      {
-        "id": "urn:ngm:class:hardware",
-        "label": "Hardware"
-      },
-      {
-        "id": "urn:ngm:class:operating-system",
-        "label": "Operating System"
       }
     ],
     "enables": [
+      {
+        "id": "urn:ngm:class:compliance-monitoring",
+        "label": "Compliance Monitoring"
+      },
       {
         "id": "urn:ngm:class:data-analytics",
         "label": "Analytics"
@@ -220,28 +224,24 @@
         "label": "Data Interoperability"
       },
       {
+        "id": "urn:ngm:class:gdpr-compliance",
+        "label": "GDPR Compliance"
+      },
+      {
         "id": "urn:ngm:class:machine-learning",
         "label": "Machine Learning"
+      },
+      {
+        "id": "urn:ngm:class:privacy-and-data-governance",
+        "label": "Privacy and Data Governance"
       },
       {
         "id": "urn:ngm:class:regulatory-compliance",
         "label": "Regulatory Compliance"
       },
       {
-        "id": "urn:ngm:class:federated-learning",
-        "label": "Federated Learning"
-      },
-      {
-        "id": "urn:ngm:class:artificial-intelligence",
-        "label": "Artificial Intelligence"
-      },
-      {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
-      },
-      {
-        "id": "urn:ngm:class:distributed-collaboration",
-        "label": "Distributed Collaboration"
+        "id": "urn:ngm:class:regulatory-reporting",
+        "label": "Regulatory Reporting"
       }
     ],
     "dependsOn": [
@@ -274,12 +274,20 @@
         "label": "AI Governance and Ethics"
       },
       {
+        "id": "urn:ngm:class:artificial-intelligence",
+        "label": "Artificial Intelligence"
+      },
+      {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
       },
       {
         "id": "urn:ngm:class:federated-learning",
         "label": "Federated Learning"
+      },
+      {
+        "id": "urn:ngm:class:security",
+        "label": "Security"
       },
       {
         "id": "urn:ngm:class:data-archiving",
@@ -292,17 +300,31 @@
       {
         "id": "urn:ngm:class:earth-observation-data-cube",
         "label": "Earth Observation Data Cube"
+      }
+    ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:data-mesh",
+        "label": "Data Mesh"
       },
       {
-        "id": "urn:ngm:class:metaverse-technology",
-        "label": "Metaverse Technology"
+        "id": "urn:ngm:class:data-pipeline",
+        "label": "Data Pipeline"
       },
       {
-        "id": "urn:ngm:class:data",
-        "label": "Data"
+        "id": "urn:ngm:class:metadata-management",
+        "label": "Metadata Management"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
+      {
+        "id": "urn:ngm:class:trustworthy-ai",
+        "label": "Trustworthy AI"
+      },
       {
         "id": "urn:ngm:class:ai-infrastructure",
         "label": "AI Infrastructure"
@@ -342,14 +364,26 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:ai-governance-framework",
+        "label": "AI Governance Framework"
+      },
+      {
         "id": "urn:ngm:class:data-archiving",
         "label": "Data Archiving"
+      },
+      {
+        "id": "urn:ngm:class:data-ethics",
+        "label": "Data Ethics"
+      },
+      {
+        "id": "urn:ngm:class:data-protection",
+        "label": "Data Protection"
       },
       {
         "id": "urn:ngm:class:data-security",
@@ -366,18 +400,6 @@
       {
         "id": "urn:ngm:class:master-data-management",
         "label": "Master Data Management"
-      },
-      {
-        "id": "urn:ngm:class:data-architecture",
-        "label": "Data Architecture"
-      },
-      {
-        "id": "urn:ngm:class:data-product-version",
-        "label": "Data Product Version"
-      },
-      {
-        "id": "urn:ngm:class:distributed-system",
-        "label": "Distributed System"
       }
     ]
   },

@@ -11,7 +11,6 @@ is-a:
   - urn:ngm:class:structure-from-motion
 enables:
   - urn:ngm:class:3-d-gaussian-splatting
-  - urn:ngm:class:gaussian-splatting
 uses:
   - urn:ngm:class:computer-vision
   - urn:ngm:class:gpu-computing

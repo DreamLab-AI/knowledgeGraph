@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Cortex Agent is a class of enterprise agentic AI system that orchestrates multi-step reasoning and action across both structured and unstructured data sources within a governed cloud data platform, with Snowflake Cortex Agents (General Availability November 4, 2025) as the dominant production ins...",
+  "definition": "A Cortex Agent is an AI agent that plans tasks, calls tools and reflects on results to answer questions over an organisation's data. The term chiefly denotes Snowflake Cortex Agents, a managed service that orchestrates text-to-SQL over governed structured data and hybrid retrieval over documents inside the Snowflake platform, generally available since November 2025. It is also used more loosely for agents modelled on modular cognitive architectures.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-application",
@@ -26,8 +26,8 @@
       "label": "Agentic Internet"
     },
     {
-      "id": "urn:ngm:class:agents",
-      "label": "Agents"
+      "id": "urn:ngm:class:agent",
+      "label": "Agent"
     },
     {
       "id": "urn:ngm:class:agent-frameworks",
@@ -52,8 +52,8 @@
         "label": "Context Engineering"
       },
       {
-        "id": "urn:ngm:class:evaluation-benchmarks-and-leaderboards",
-        "label": "Evaluation benchmarks and leaderboards"
+        "id": "urn:ngm:class:benchmark-evaluation",
+        "label": "Benchmark Evaluation"
       },
       {
         "id": "urn:ngm:class:feedback-loop",
@@ -66,6 +66,14 @@
       {
         "id": "urn:ngm:class:graph-database",
         "label": "Graph Database"
+      },
+      {
+        "id": "urn:ngm:class:planning-module",
+        "label": "Planning Module"
+      },
+      {
+        "id": "urn:ngm:class:tool-registry",
+        "label": "Tool Registry"
       }
     ],
     "requires": [
@@ -88,6 +96,14 @@
       {
         "id": "urn:ngm:class:foundation-model",
         "label": "Foundation Model"
+      },
+      {
+        "id": "urn:ngm:class:large-language-model",
+        "label": "Large Language Model"
+      },
+      {
+        "id": "urn:ngm:class:vector-index",
+        "label": "Vector Index"
       }
     ],
     "enables": [
@@ -96,8 +112,8 @@
         "label": "Call Centres"
       },
       {
-        "id": "urn:ngm:class:chatbots",
-        "label": "Chatbots"
+        "id": "urn:ngm:class:chatbot",
+        "label": "Chatbot"
       },
       {
         "id": "urn:ngm:class:cli-multi-agent-systems",
@@ -110,6 +126,10 @@
       {
         "id": "urn:ngm:class:gpts-and-custom-assistants",
         "label": "GPTs and Custom Assistants"
+      },
+      {
+        "id": "urn:ngm:class:multi-step-reasoning",
+        "label": "Multi-Step Reasoning"
       }
     ],
     "dependsOn": [
@@ -132,6 +152,14 @@
       {
         "id": "urn:ngm:class:distributed-identity",
         "label": "Distributed Identity"
+      },
+      {
+        "id": "urn:ngm:class:natural-language-processing",
+        "label": "Natural Language Processing"
+      },
+      {
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       }
     ],
     "implements": [
@@ -140,8 +168,8 @@
         "label": "Retrieval-Augmented Generation"
       },
       {
-        "id": "urn:ngm:class:attention",
-        "label": "Attention"
+        "id": "urn:ngm:class:attention-mechanism",
+        "label": "Attention Mechanism"
       },
       {
         "id": "urn:ngm:class:context-engineering",
@@ -181,20 +209,24 @@
         "label": "Constitutional AI Language Model Family"
       },
       {
-        "id": "urn:ngm:class:attention",
-        "label": "Attention"
+        "id": "urn:ngm:class:attention-mechanism",
+        "label": "Attention Mechanism"
       },
       {
         "id": "urn:ngm:class:emergence",
         "label": "Emergence"
       },
       {
-        "id": "urn:ngm:class:evaluation-benchmarks-and-leaderboards",
-        "label": "Evaluation benchmarks and leaderboards"
+        "id": "urn:ngm:class:benchmark-evaluation",
+        "label": "Benchmark Evaluation"
       },
       {
         "id": "urn:ngm:class:foundation-model",
         "label": "Foundation Model"
+      },
+      {
+        "id": "urn:ngm:class:mixture-of-experts",
+        "label": "Mixture of Experts"
       }
     ],
     "supports": [
@@ -217,6 +249,10 @@
       {
         "id": "urn:ngm:class:identity-verification",
         "label": "Identity Verification"
+      },
+      {
+        "id": "urn:ngm:class:customer-service-automation",
+        "label": "Customer Service Automation"
       }
     ],
     "standardizedBy": [
@@ -240,10 +276,6 @@
         "label": "Brain Computer Interfaces"
       },
       {
-        "id": "urn:ngm:class:cognitive-ai",
-        "label": "Cognitive AI"
-      },
-      {
         "id": "urn:ngm:class:context-engineering",
         "label": "Context Engineering"
       },
@@ -259,14 +291,19 @@
   },
   "inferredSuperClasses": [
     {
+      "id": "urn:ngm:class:agent-entity",
+      "label": "Agent Entity",
+      "slug": "agent-entity"
+    },
+    {
       "id": "urn:ngm:class:agent-oriented-computing",
       "label": "Agent-Oriented Computing",
       "slug": "agent-oriented-computing"
     },
     {
-      "id": "urn:ngm:class:ai-agent-system",
-      "label": "AI Agent System",
-      "slug": "ai-agent-system"
+      "id": "urn:ngm:class:ai-agent",
+      "label": "AI Agent",
+      "slug": "ai-agent"
     },
     {
       "id": "urn:ngm:class:ai-model-architecture",
@@ -309,11 +346,6 @@
       "slug": "hybrid-ai"
     },
     {
-      "id": "urn:ngm:class:intelligent-system",
-      "label": "Intelligent System",
-      "slug": "intelligent-system"
-    },
-    {
       "id": "urn:ngm:class:llm-orchestration",
       "label": "LLM Orchestration",
       "slug": "llm-orchestration"
@@ -349,11 +381,6 @@
       "slug": "web-architecture"
     },
     {
-      "id": "urn:ngm:class:agent",
-      "label": "Agent",
-      "slug": "agent"
-    },
-    {
       "id": "urn:ngm:class:agent-based-modelling",
       "label": "Agent-Based Modelling",
       "slug": "agent-based-modelling"
@@ -364,9 +391,9 @@
       "slug": "ai-technique"
     },
     {
-      "id": "urn:ngm:class:artificial-intelligence-core",
-      "label": "Artificial Intelligence Core",
-      "slug": "artificial-intelligence-core"
+      "id": "urn:ngm:class:autonomous-agent",
+      "label": "Autonomous Agent",
+      "slug": "autonomous-agent"
     },
     {
       "id": "urn:ngm:class:complex-systems",
@@ -382,6 +409,11 @@
       "id": "urn:ngm:class:coordination-systems",
       "label": "Coordination Systems",
       "slug": "coordination-systems"
+    },
+    {
+      "id": "urn:ngm:class:goal-directed-system",
+      "label": "Goal-Directed System",
+      "slug": "goal-directed-system"
     },
     {
       "id": "urn:ngm:class:infra-computing-and-cloud",
@@ -409,11 +441,6 @@
       "slug": "machine-learning"
     },
     {
-      "id": "urn:ngm:class:machine-learning-discipline-models",
-      "label": "Machine Learning Models",
-      "slug": "machine-learning-discipline-models"
-    },
-    {
       "id": "urn:ngm:class:model",
       "label": "Model",
       "slug": "model"
@@ -434,19 +461,14 @@
       "slug": "symbolic-reasoning"
     },
     {
-      "id": "urn:ngm:class:agent-entity",
-      "label": "Agent Entity",
-      "slug": "agent-entity"
+      "id": "urn:ngm:class:artificial-intelligence-core",
+      "label": "Artificial Intelligence Core",
+      "slug": "artificial-intelligence-core"
     },
     {
       "id": "urn:ngm:class:cat-ai-infrastructure",
       "label": "AI Infrastructure (Artificial Intelligence)",
       "slug": "cat-ai-infrastructure"
-    },
-    {
-      "id": "urn:ngm:class:complex-systems-science",
-      "label": "Complex Systems Science",
-      "slug": "complex-systems-science"
     },
     {
       "id": "urn:ngm:class:complexity-science",
@@ -487,6 +509,11 @@
       "id": "urn:ngm:class:robotics",
       "label": "Robotics",
       "slug": "robotics"
+    },
+    {
+      "id": "urn:ngm:class:sc-platform-and-environment",
+      "label": "Platform and Environment",
+      "slug": "sc-platform-and-environment"
     },
     {
       "id": "urn:ngm:class:simulation",
@@ -539,6 +566,11 @@
       "slug": "software-engineering"
     },
     {
+      "id": "urn:ngm:class:spatial-computing",
+      "label": "Spatial Computing",
+      "slug": "spatial-computing"
+    },
+    {
       "id": "urn:ngm:class:computer-science",
       "label": "Computer Science",
       "slug": "computer-science"
@@ -559,29 +591,19 @@
       "slug": "general-intelligence"
     },
     {
+      "id": "urn:ngm:class:human-computer-interaction",
+      "label": "Human Computer Interaction",
+      "slug": "human-computer-interaction"
+    },
+    {
       "id": "urn:ngm:class:infra-software-engineering",
       "label": "Software Engineering (Infrastructure)",
       "slug": "infra-software-engineering"
     },
     {
-      "id": "urn:ngm:class:sc-platform-and-environment",
-      "label": "Platform and Environment",
-      "slug": "sc-platform-and-environment"
-    },
-    {
       "id": "urn:ngm:class:scientific-discovery",
       "label": "Scientific Discovery",
       "slug": "scientific-discovery"
-    },
-    {
-      "id": "urn:ngm:class:spatial-computing",
-      "label": "Spatial Computing",
-      "slug": "spatial-computing"
-    },
-    {
-      "id": "urn:ngm:class:human-computer-interaction",
-      "label": "Human Computer Interaction",
-      "slug": "human-computer-interaction"
     }
   ],
   "inheritedRelations": {
@@ -633,10 +655,6 @@
         "label": "Discovery Protocol"
       },
       {
-        "id": "urn:ngm:class:large-language-model",
-        "label": "Large Language Model"
-      },
-      {
         "id": "urn:ngm:class:persistent-memory",
         "label": "Persistent Memory"
       },
@@ -651,6 +669,10 @@
       {
         "id": "urn:ngm:class:transport-layer",
         "label": "Transport Layer"
+      },
+      {
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       }
     ],
     "enables": [
@@ -717,8 +739,8 @@
         "label": "Transport Layer Security"
       },
       {
-        "id": "urn:ngm:class:web-sockets",
-        "label": "WebSockets"
+        "id": "urn:ngm:class:web-socket",
+        "label": "WebSocket"
       }
     ],
     "implements": [
@@ -752,7 +774,7 @@
       },
       {
         "id": "urn:ngm:class:bdi-model",
-        "label": "BDI Architecture"
+        "label": "BDI Model"
       }
     ],
     "contrastsWith": [
@@ -799,8 +821,16 @@
         "label": "Cognitive Architecture"
       },
       {
-        "id": "urn:ngm:class:intelligent-systems",
-        "label": "Intelligent Systems"
+        "id": "urn:ngm:class:intelligent-system",
+        "label": "Intelligent System"
+      },
+      {
+        "id": "urn:ngm:class:robotic-system",
+        "label": "Robotic System"
+      },
+      {
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       },
       {
         "id": "urn:ngm:class:ai-infrastructure",
@@ -813,14 +843,6 @@
       {
         "id": "urn:ngm:class:ai-alignment",
         "label": "AI Alignment"
-      },
-      {
-        "id": "urn:ngm:class:compute-governance",
-        "label": "Compute Governance"
-      },
-      {
-        "id": "urn:ngm:class:generative-ai",
-        "label": "Generative AI"
       }
     ],
     "uses": [
@@ -833,12 +855,16 @@
         "label": "Machine Learning"
       },
       {
-        "id": "urn:ngm:class:embeddings",
-        "label": "Embeddings"
+        "id": "urn:ngm:class:decentralised-identifier",
+        "label": "Decentralised Identifier"
       },
       {
-        "id": "urn:ngm:class:google-ai-technology-corporation-gemini",
-        "label": "Google Gemini"
+        "id": "urn:ngm:class:embedding",
+        "label": "Embedding"
+      },
+      {
+        "id": "urn:ngm:class:gemini-multimodal-language-model",
+        "label": "Gemini Multimodal Language Model"
       },
       {
         "id": "urn:ngm:class:gpt",
@@ -851,10 +877,6 @@
       {
         "id": "urn:ngm:class:mistral",
         "label": "Mistral"
-      },
-      {
-        "id": "urn:ngm:class:retrieval-augmented-generation",
-        "label": "Retrieval-Augmented Generation"
       }
     ],
     "supports": [
@@ -865,10 +887,6 @@
       {
         "id": "urn:ngm:class:coding-copilots",
         "label": "Coding Copilots"
-      },
-      {
-        "id": "urn:ngm:class:customer-service-automation",
-        "label": "Customer Service Automation"
       },
       {
         "id": "urn:ngm:class:personal-assistance",
@@ -889,6 +907,10 @@
       {
         "id": "urn:ngm:class:software-engineering-agents",
         "label": "Software Engineering Agents"
+      },
+      {
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       }
     ],
     "standardizedBy": [
@@ -921,11 +943,15 @@
         "label": "World Wide Web Consortium"
       },
       {
-        "id": "urn:ngm:class:agent2-agent-protocol-google-2025",
-        "label": "Agent2Agent Protocol (Google 2025)"
+        "id": "urn:ngm:class:agent2-agent-protocol",
+        "label": "Agent2Agent Protocol"
       }
     ],
     "partOf": [
+      {
+        "id": "urn:ngm:class:multi-agent-system",
+        "label": "Multi-Agent System"
+      },
       {
         "id": "urn:ngm:class:machine-learning-discipline-pipeline",
         "label": "Machine Learning Pipeline"
@@ -935,28 +961,24 @@
         "label": "Deep Learning"
       },
       {
-        "id": "urn:ngm:class:multi-agent-system",
-        "label": "Multi-Agent System"
-      },
-      {
         "id": "urn:ngm:class:artificial-intelligence",
         "label": "Artificial Intelligence"
-      },
-      {
-        "id": "urn:ngm:class:complex-systems-science",
-        "label": "Complex Systems Science"
       },
       {
         "id": "urn:ngm:class:complexity-science",
         "label": "Complexity Science"
       },
       {
+        "id": "urn:ngm:class:computational-intelligence",
+        "label": "Computational Intelligence"
+      },
+      {
         "id": "urn:ngm:class:computational-social-science",
         "label": "Computational Social Science"
       },
       {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
+        "id": "urn:ngm:class:ai-system",
+        "label": "AI System"
       }
     ],
     "relatedTo": [
@@ -977,10 +999,6 @@
         "label": "Agentic Economy"
       },
       {
-        "id": "urn:ngm:class:ai-agents",
-        "label": "AI Agents"
-      },
-      {
         "id": "urn:ngm:class:ai-search",
         "label": "AI Search"
       },
@@ -991,6 +1009,10 @@
       {
         "id": "urn:ngm:class:browser-automation",
         "label": "Browser Use"
+      },
+      {
+        "id": "urn:ngm:class:computer-use",
+        "label": "Computer Use"
       }
     ]
   },
@@ -1124,7 +1146,7 @@
       "label": "Agentic Internet"
     },
     {
-      "slug": "agents",
+      "slug": "agent",
       "label": "Agents"
     },
     {
@@ -1148,7 +1170,7 @@
       "label": "ApplicationLayer"
     },
     {
-      "slug": "attention",
+      "slug": "attention-mechanism",
       "label": "Attention"
     },
     {
@@ -1160,7 +1182,7 @@
       "label": "Call Centres"
     },
     {
-      "slug": "chatbots",
+      "slug": "chatbot",
       "label": "Chatbots"
     },
     {
@@ -1228,8 +1250,8 @@
       "label": "ESG Reporting"
     },
     {
-      "slug": "evaluation-benchmarks-and-leaderboards",
-      "label": "Evaluation benchmarks and leaderboards"
+      "slug": "benchmark-evaluation",
+      "label": "Benchmark Evaluation"
     },
     {
       "slug": "fast-ai",
@@ -1278,5 +1300,217 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://docs.snowflake.com/en/release-notes/2025/other/2025-11-04-cortex-agents"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-agents"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://docs.snowflake.com/en/sql-reference/sql/create-agent"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-agents-rest-api"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://docs.snowflake.cn/en/en/user-guide/snowflake-cortex/cortex-agents-manage"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://docs.snowflake.com/en/release-notes/2026/other/2026-08-30-cortex-agents-async-api-ga"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-analyst"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://docs.snowflake.com/en/user-guide/views-semantic/overview"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://docs.snowflake.com/en/user-guide/views-semantic/sql"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.snowflake.com/en/developers/guides/best-practices-semantic-views-cortex-analyst/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://docs.snowflake.com/en/release-notes/feature-releases-2026"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://nexla.com/blog/ai-agents-for-data-engineering-what-they-actually-automate/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-search/cortex-search-overview"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.snowflake.com/en/blog/cortex-search-ai-hybrid-search/"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.snowflake.com/en/blog/engineering/cortex-search-and-retrieval-enterprise-ai/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.techtarget.com/news/Snowflake-Anthropic-boost-partnership-with-200M-commitment/842367/"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.snowflake.com/en/news/press-releases/snowflake-and-anthropic-announce-200-million-partnership-to-bring-agentic-ai-to-global-enterprises/"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.snowflake.com/en/blog/arctic-open-efficient-foundation-language-models-snowflake/"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.snowflake.com/en/news/press-releases/snowflake-launches-arctic-the-most-open-enterprise-grade-large-language-model-2/"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://docs.snowflake.com/en/release-notes/2025/other/2025-11-04-cortex-aisql-operators-ga"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://docs.snowflake.com/en/release-notes/feature-releases-2025"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://docs.snowflake.com/en/release-notes/2025/other/2025-11-04-cortex-agents-mcp"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://www.owox.com/blog/articles/analytics-agents-vendor-ai-or-platform-neutral"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://www.snowflake.com/en/news/press-releases/snowflake-expands-snowflake-intelligence-and-cortex-code-to-power-the-control-plane-for-the-agentic-enterprise/"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://docs.snowflake.com/en/release-notes/2025/other/2025-11-05-cortex-agents-teams-ga"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://docs.snowflake.com/en/release-notes/2025/other/2025-11-04-snowflake-intelligence"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://docs.snowflake.com/en/user-guide/snowflake-cortex/snowflake-cowork/deploy-agents"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-agents-resource-budgets"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://docs.snowflake.com/en/release-notes/2026/other/2026-08-26-cortex-agents-coding-agent-ga"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://docs.snowflake.com/en/release-notes/2026/other/2026-10-05-cortex-agents-code-execution-tool-ga"
+    },
+    {
+      "id": "32",
+      "rel": "reference",
+      "resource": "https://docs.snowflake.com/en/release-notes/2026/other/2026-08-07-native-apps-agents-mcp-ga"
+    },
+    {
+      "id": "33",
+      "rel": "reference",
+      "resource": "https://docs.snowflake.com/en/release-notes/2026/other/2026-11-18-cortex-agent-sdk-ga"
+    },
+    {
+      "id": "34",
+      "rel": "reference",
+      "resource": "https://www.snowflake.com/en/news/press-releases/snowflake-cowork-powers-the-agentic-enterprise-as-the-personal-agent-for-knowledge-workers-to-work-smarter/"
+    },
+    {
+      "id": "35",
+      "rel": "reference",
+      "resource": "https://www.flexera.com/blog/perspectives/snowflake-summit-2026/"
+    },
+    {
+      "id": "36",
+      "rel": "reference",
+      "resource": "https://mitpress.mit.edu/9780262122962/the-soar-cognitive-architecture/"
+    },
+    {
+      "id": "37",
+      "rel": "reference",
+      "resource": "http://act-r.psy.cmu.edu/wordpress/wp-content/uploads/2012/12/844architectures.pdf"
+    },
+    {
+      "id": "38",
+      "rel": "reference",
+      "resource": "https://aaai.org/papers/icmas95-042-bdi-agents-from-theory-to-practice/"
+    },
+    {
+      "id": "39",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2210.03629"
+    },
+    {
+      "id": "40",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2302.04761"
+    },
+    {
+      "id": "41",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1809.09600"
+    },
+    {
+      "id": "42",
+      "rel": "reference",
+      "resource": "https://tecyfy.com/blog/talk-to-your-data-agents-compared"
+    }
+  ]
 }

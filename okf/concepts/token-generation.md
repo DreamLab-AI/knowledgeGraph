@@ -17,10 +17,9 @@ enables:
   - urn:ngm:class:conversational-ai
   - urn:ngm:class:ai-agent
 dependsOn:
-  - urn:ngm:class:transformer
+  - urn:ngm:class:transformer-architecture
   - urn:ngm:class:tokenization
   - urn:ngm:class:gpu-acceleration
-  - urn:ngm:class:tokenization
 contrastsWith:
   - urn:ngm:class:encoder-model
 uses:

@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "GPS (Global Positioning System) - A satellite-based Navigation System that determines the absolute geographical location of a robot, providing latitude, longitude, and altitude data for large-scale autonomous navigation, outdoor delivery, and trajectory planning with typical accuracy of 5-15 ...",
+  "definition": "The Global Positioning System (GPS) is the United States satellite-based radionavigation system, operated by the US Space Force, that broadcasts timing signals from a medium Earth orbit constellation so that a receiver can compute its three-dimensional position, velocity and time anywhere on or near Earth. In robotics it supplies the absolute geographic fix used for outdoor navigation, geofencing and mission planning; the GPS Standard Positioning Service Performance Standard (2020) commits to a global average horizontal error of 8 m or less 95% of the time, and notes that well-designed receivers were already achieving 3 m or better.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:robo-navigation-and-planning",
@@ -61,15 +61,32 @@
       {
         "id": "urn:ngm:class:geofencing",
         "label": "Geofencing"
+      },
+      {
+        "id": "urn:ngm:class:real-time-kinematic-positioning",
+        "label": "Real-time Kinematic Positioning"
+      },
+      {
+        "id": "urn:ngm:class:precise-point-positioning",
+        "label": "Precise Point Positioning"
       }
     ],
     "dependsOn": [],
     "implements": [],
-    "contrastsWith": [],
+    "contrastsWith": [
+      {
+        "id": "urn:ngm:class:dead-reckoning",
+        "label": "Dead Reckoning"
+      }
+    ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:spatial-computing-paradigm",
-        "label": "Spatial Computing Paradigm"
+        "id": "urn:ngm:class:global-navigation-satellite-system",
+        "label": "Global Navigation Satellite System"
+      },
+      {
+        "id": "urn:ngm:class:gnss-time-transfer",
+        "label": "GNSS Time Transfer"
       }
     ],
     "uses": [],
@@ -85,7 +102,20 @@
         "label": "Mission Planning"
       }
     ],
-    "relatedTo": []
+    "relatedTo": [
+      {
+        "id": "urn:ngm:class:gnss-receiver",
+        "label": "GNSS Receiver"
+      },
+      {
+        "id": "urn:ngm:class:gnss-satellite",
+        "label": "GNSS Satellite"
+      },
+      {
+        "id": "urn:ngm:class:gnss-augmentation",
+        "label": "GNSS Augmentation"
+      }
+    ]
   },
   "inferredSuperClasses": [
     {
@@ -160,8 +190,8 @@
         "label": "Simultaneous Localisation and Mapping"
       },
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
+        "id": "urn:ngm:class:trajectory-planning",
+        "label": "Trajectory Planning"
       }
     ],
     "requires": [
@@ -170,12 +200,12 @@
         "label": "Sensor"
       },
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
       },
       {
-        "id": "urn:ngm:class:actuators",
-        "label": "Actuators"
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
       },
       {
         "id": "urn:ngm:class:control-system",
@@ -186,16 +216,16 @@
         "label": "Kinematics"
       },
       {
-        "id": "urn:ngm:class:sensors",
-        "label": "Sensors"
-      },
-      {
         "id": "urn:ngm:class:agile-software-development",
         "label": "Agile Methodology"
       },
       {
         "id": "urn:ngm:class:code-review",
         "label": "Code Review"
+      },
+      {
+        "id": "urn:ngm:class:version-control",
+        "label": "Version Control"
       }
     ],
     "enables": [
@@ -270,11 +300,11 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
-        "id": "urn:ngm:class:agents",
+        "id": "urn:ngm:class:agent",
         "label": "Intelligent Agents"
       },
       {
@@ -376,8 +406,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -398,7 +428,7 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
@@ -475,5 +505,27 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "gps-gov-space-segment",
+      "rel": "reference",
+      "resource": "https://www.gps.gov/space-segment"
+    },
+    {
+      "id": "gps-sps-performance-standard-2020",
+      "rel": "standard",
+      "resource": "https://www.gps.gov/sites/default/files/2025-07/2020-SPS-performance-standard.pdf"
+    },
+    {
+      "id": "gps-gov-performance",
+      "rel": "reference",
+      "resource": "https://www.gps.gov/gps-performance"
+    },
+    {
+      "id": "gps-gov-accuracy",
+      "rel": "reference",
+      "resource": "https://www.gps.gov/gps-accuracy"
+    }
+  ]
 }

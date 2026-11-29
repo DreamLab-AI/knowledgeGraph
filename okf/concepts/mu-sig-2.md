@@ -10,15 +10,12 @@ quality: 0.75
 is-a:
   - urn:ngm:class:multisignature
 requires:
-  - urn:ngm:class:schnorr-signatures
+  - urn:ngm:class:schnorr-signature
   - urn:ngm:class:elliptic-curve-cryptography
   - urn:ngm:class:key-aggregation
   - urn:ngm:class:nonce-commitment
 enables:
   - urn:ngm:class:taproot
-  - urn:ngm:class:threshold-signature-scheme
-  - urn:ngm:class:privacy-preserving
-  - urn:ngm:class:custody
   - urn:ngm:class:threshold-signature-scheme
   - urn:ngm:class:privacy-preserving
   - urn:ngm:class:custody
@@ -31,7 +28,7 @@ contrastsWith:
   - urn:ngm:class:ecdsa-multisig
 bridgesTo:
   - urn:ngm:class:decentralised-autonomous-organisation
-  - urn:ngm:class:secure-multi-party-computation
+  - urn:ngm:class:multi-party-computation
 uses:
   - urn:ngm:class:secp256k1
   - urn:ngm:class:hash-function
@@ -43,7 +40,6 @@ supports:
   - urn:ngm:class:hardware-wallet
   - urn:ngm:class:custody
 standardizedBy:
-  - urn:ngm:class:bitcoin-proof-of-work-protocol-improvement-proposals
   - urn:ngm:class:bitcoin-proof-of-work-protocol-improvement-proposals
 relatedTo:
   - urn:ngm:class:digital-signature

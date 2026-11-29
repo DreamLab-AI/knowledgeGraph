@@ -20,10 +20,6 @@
     {
       "id": "urn:ngm:class:embedded-system",
       "label": "Embedded System"
-    },
-    {
-      "id": "urn:ngm:class:embedded-systems-domain",
-      "label": "Embedded Systems Domain"
     }
   ],
   "entityType": "Class",
@@ -99,10 +95,6 @@
       {
         "id": "urn:ngm:class:power-supply",
         "label": "Linear Power Supply"
-      },
-      {
-        "id": "urn:ngm:class:power-supply",
-        "label": "Linear Power Supply"
       }
     ],
     "bridgesTo": [
@@ -163,10 +155,6 @@
       {
         "id": "urn:ngm:class:ieee-standards",
         "label": "IEEE Standards"
-      },
-      {
-        "id": "urn:ngm:class:iec-61800-adjustable-speed-electrical-power-drive-systems",
-        "label": "IEC 61800"
       },
       {
         "id": "urn:ngm:class:iec-61800-adjustable-speed-electrical-power-drive-systems",
@@ -329,8 +317,8 @@
         "label": "Task Scheduling"
       },
       {
-        "id": "urn:ngm:class:actuators",
-        "label": "Actuators"
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
       },
       {
         "id": "urn:ngm:class:control-system",
@@ -479,7 +467,7 @@
         "label": "Computer Vision"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       }
     ],
@@ -557,8 +545,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       },
       {
         "id": "urn:ngm:class:ieee-std-730",

@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: ECCV
 resource: urn:ngm:class:eccv
-domain: ai
+domain: artificial-intelligence
 description: ECCV, the European Conference on Computer Vision, is a biennial premier venue for research in computer vision and pattern recognition, held in alternating years with ICCV to provide the community with annual high-quality publication opportunities. Founded in 1990, it attracts thousands of submissions covering topics from low-level image processing and 3D reconstruction to high-level scene understa
 maturity: established
 quality: 0.8

@@ -82,20 +82,12 @@
       {
         "id": "urn:ngm:class:design-systems",
         "label": "Design System"
-      },
-      {
-        "id": "urn:ngm:class:design-systems",
-        "label": "Design System"
       }
     ],
     "supports": [
       {
         "id": "urn:ngm:class:accessibility",
         "label": "Accessibility"
-      },
-      {
-        "id": "urn:ngm:class:user-centred-design",
-        "label": "User-Centered Design"
       },
       {
         "id": "urn:ngm:class:user-centred-design",
@@ -191,8 +183,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",

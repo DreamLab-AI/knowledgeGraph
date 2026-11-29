@@ -60,14 +60,14 @@
       "slug": "sc-platform-and-environment"
     },
     {
-      "id": "urn:ngm:class:semantic-spatial-web-layer",
-      "label": "Semantic Spatial Web Layer",
-      "slug": "semantic-spatial-web-layer"
-    },
-    {
       "id": "urn:ngm:class:spatial-computing",
       "label": "Spatial Computing",
       "slug": "spatial-computing"
+    },
+    {
+      "id": "urn:ngm:class:spatial-web",
+      "label": "Spatial Web",
+      "slug": "spatial-web"
     },
     {
       "id": "urn:ngm:class:human-computer-interaction",
@@ -112,12 +112,12 @@
         "label": "Spatial Computing"
       },
       {
-        "id": "urn:ngm:class:spatial-computing-paradigm",
-        "label": "Spatial Computing Paradigm"
-      },
-      {
         "id": "urn:ngm:class:synchronous-interaction",
         "label": "Synchronous Interaction"
+      },
+      {
+        "id": "urn:ngm:class:user-identity-management",
+        "label": "User Identity System"
       }
     ],
     "requires": [
@@ -198,8 +198,8 @@
         "label": "Content Distribution Network"
       },
       {
-        "id": "urn:ngm:class:database-system",
-        "label": "Database System"
+        "id": "urn:ngm:class:database",
+        "label": "Database"
       },
       {
         "id": "urn:ngm:class:extended-reality",
@@ -234,14 +234,6 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:semantic-web",
-        "label": "Semantic Web"
-      },
-      {
-        "id": "urn:ngm:class:web3",
-        "label": "Web3"
-      },
-      {
         "id": "urn:ngm:class:3-d-reconstruction",
         "label": "3D Reconstruction"
       },
@@ -264,6 +256,14 @@
       {
         "id": "urn:ngm:class:gesture-recognition",
         "label": "Gesture Recognition"
+      },
+      {
+        "id": "urn:ngm:class:location-based-service",
+        "label": "Location Based Service"
+      },
+      {
+        "id": "urn:ngm:class:metaverse",
+        "label": "Metaverse"
       }
     ],
     "uses": [
@@ -296,8 +296,8 @@
         "label": "Head-Mounted Display"
       },
       {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
+        "id": "urn:ngm:class:decentralised-identifier",
+        "label": "Decentralised Identifier"
       }
     ],
     "supports": [
@@ -311,6 +311,10 @@
       }
     ],
     "standardizedBy": [
+      {
+        "id": "urn:ngm:class:ieee-p-2048",
+        "label": "IEEE P2048"
+      },
       {
         "id": "urn:ngm:class:open-xr",
         "label": "OpenXR"
@@ -326,42 +330,42 @@
         "label": "Multiverse"
       },
       {
-        "id": "urn:ngm:class:semantic-spatial-web-layer",
-        "label": "Semantic Spatial Web Layer"
+        "id": "urn:ngm:class:spatial-web",
+        "label": "Spatial Web"
       }
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:augmented-reality",
+        "label": "Augmented Reality"
+      },
+      {
+        "id": "urn:ngm:class:avatar-portability",
+        "label": "Avatar Portability"
+      },
+      {
+        "id": "urn:ngm:class:digital-twin",
+        "label": "Digital Twin"
+      },
+      {
+        "id": "urn:ngm:class:metaverse-interoperability",
+        "label": "Metaverse Interoperability"
+      },
+      {
+        "id": "urn:ngm:class:metaverse-standards-forum",
+        "label": "Metaverse Standards Forum"
+      },
+      {
+        "id": "urn:ngm:class:nft",
+        "label": "NFT"
+      },
+      {
+        "id": "urn:ngm:class:virtual-reality",
+        "label": "Virtual Reality"
+      },
+      {
         "id": "urn:ngm:class:sc-display-and-rendering",
         "label": "Display and Rendering"
-      },
-      {
-        "id": "urn:ngm:class:sc-interaction",
-        "label": "Interaction Technology"
-      },
-      {
-        "id": "urn:ngm:class:sc-standards-and-interop",
-        "label": "Standards and Interoperability"
-      },
-      {
-        "id": "urn:ngm:class:positioning-navigation-and-timing",
-        "label": "Positioning Navigation and Timing"
-      },
-      {
-        "id": "urn:ngm:class:affective-computing",
-        "label": "Affective Computing"
-      },
-      {
-        "id": "urn:ngm:class:conversational-ai",
-        "label": "Conversational AI"
-      },
-      {
-        "id": "urn:ngm:class:user-experience-design",
-        "label": "User Experience Design"
-      },
-      {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
       }
     ]
   },

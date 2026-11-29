@@ -131,10 +131,6 @@
         "label": "OECD AI Policy Observatory"
       },
       {
-        "id": "urn:ngm:class:ai-office",
-        "label": "EU AI Office"
-      },
-      {
         "id": "urn:ngm:class:deceptive-alignment",
         "label": "Deceptive Alignment"
       },
@@ -167,10 +163,6 @@
         "label": "AI Ethics"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
-      },
-      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
       },
@@ -189,6 +181,10 @@
       {
         "id": "urn:ngm:class:algorithmic-accountability",
         "label": "Algorithmic Accountability"
+      },
+      {
+        "id": "urn:ngm:class:algorithmic-bias",
+        "label": "Algorithmic Bias"
       }
     ],
     "requires": [
@@ -255,8 +251,8 @@
         "label": "AI Governance Framework"
       },
       {
-        "id": "urn:ngm:class:ai-transparency-framework",
-        "label": "Ai Transparency Framework"
+        "id": "urn:ngm:class:transparency",
+        "label": "Transparency"
       },
       {
         "id": "urn:ngm:class:ai-governance",
@@ -279,20 +275,32 @@
       "label": "AI Liability"
     },
     {
-      "slug": "ai-risks",
-      "label": "AI Risks"
+      "slug": "ai-risk",
+      "label": "AI Risk"
+    },
+    {
+      "slug": "apollo-research",
+      "label": "Apollo Research"
+    },
+    {
+      "slug": "benchmark-evaluation",
+      "label": "Benchmark Evaluation"
     },
     {
       "slug": "empathetic-ai",
       "label": "Empathetic AI"
     },
     {
-      "slug": "evaluation-benchmarks-and-leaderboards",
-      "label": "Evaluation benchmarks and leaderboards"
+      "slug": "expert-elicitation",
+      "label": "Expert Elicitation"
     },
     {
       "slug": "proprietary-large-language-models",
       "label": "Proprietary Large Language Models"
+    },
+    {
+      "slug": "technology-policy",
+      "label": "Technology Policy"
     },
     {
       "slug": "us-ai-safety-institute",

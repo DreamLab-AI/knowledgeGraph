@@ -18,7 +18,6 @@ requires:
   - urn:ngm:class:communication-protocol
   - urn:ngm:class:network-standards
   - urn:ngm:class:physical-network-hardware
-  - urn:ngm:class:communication-protocols
 enables:
   - urn:ngm:class:low-latency-interaction
   - urn:ngm:class:real-time-communication

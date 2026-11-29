@@ -25,8 +25,7 @@ enables:
   - urn:ngm:class:net-zero-targets
   - urn:ngm:class:esg-reporting
   - urn:ngm:class:carbon-offset
-  - urn:ngm:class:decarbonization
-  - urn:ngm:class:net-zero-targets
+  - urn:ngm:class:decarbonisation
 implements:
   - urn:ngm:class:paris-agreement
 contrastsWith:

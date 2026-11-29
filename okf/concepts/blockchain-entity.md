@@ -8,15 +8,14 @@ description: A Blockchain Entity is the foundational abstract conceptual class r
 maturity: established
 quality: 0.5
 is-a:
-  - urn:ngm:class:blockchain-technology
+  - urn:ngm:class:distributed-ledger
 hasPart:
-  - urn:ngm:class:cryptographic-keys
+  - urn:ngm:class:cryptographic-key
   - urn:ngm:class:block
   - urn:ngm:class:consensus-mechanism
   - urn:ngm:class:node
   - urn:ngm:class:smart-contract
   - urn:ngm:class:transaction
-  - urn:ngm:class:cryptographic-key
 requires:
   - urn:ngm:class:network-participation
   - urn:ngm:class:cryptographic-security
@@ -26,9 +25,8 @@ enables:
   - urn:ngm:class:decentralised-coordination
   - urn:ngm:class:distributed-trust
   - urn:ngm:class:audit-trail
-  - urn:ngm:class:audit-trail
 bridgesTo:
-  - urn:ngm:class:ai-agent-system
+  - urn:ngm:class:ai-agent
   - urn:ngm:class:blockchain
   - urn:ngm:class:digital-twin
 relatedTo:

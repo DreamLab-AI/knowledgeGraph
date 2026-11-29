@@ -43,10 +43,6 @@
         "label": "Microgravity"
       },
       {
-        "id": "urn:ngm:class:space-life-sciences",
-        "label": "Space Life Sciences"
-      },
-      {
         "id": "urn:ngm:class:spaceflight-analogue",
         "label": "Spaceflight Analogue"
       }

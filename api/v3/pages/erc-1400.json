@@ -26,7 +26,12 @@
   "qualityScore": 0.74,
   "maturity": "established",
   "relationships": {
-    "hasPart": [],
+    "hasPart": [
+      {
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
+      }
+    ],
     "requires": [
       {
         "id": "urn:ngm:class:ethereum",
@@ -35,6 +40,18 @@
       {
         "id": "urn:ngm:class:smart-contract",
         "label": "Smart Contract"
+      },
+      {
+        "id": "urn:ngm:class:regulatory-compliance",
+        "label": "Regulatory Compliance"
+      },
+      {
+        "id": "urn:ngm:class:aml-kyc-compliance",
+        "label": "AML KYC Compliance"
+      },
+      {
+        "id": "urn:ngm:class:blockchain-compliance",
+        "label": "Blockchain Compliance"
       }
     ],
     "enables": [
@@ -53,6 +70,18 @@
       {
         "id": "urn:ngm:class:token-partition",
         "label": "Token Partition"
+      },
+      {
+        "id": "urn:ngm:class:regulatory-compliance",
+        "label": "Regulatory Compliance"
+      },
+      {
+        "id": "urn:ngm:class:security-token-offering",
+        "label": "Security Token Offering"
+      },
+      {
+        "id": "urn:ngm:class:digital-asset-trading",
+        "label": "Digital Asset Trading"
       }
     ],
     "dependsOn": [],
@@ -76,6 +105,10 @@
       {
         "id": "urn:ngm:class:erc-1644",
         "label": "ERC-1644"
+      },
+      {
+        "id": "urn:ngm:class:smart-contract-platform",
+        "label": "Smart Contract Platform"
       }
     ],
     "contrastsWith": [
@@ -118,6 +151,14 @@
       {
         "id": "urn:ngm:class:on-chain-document-management",
         "label": "On-Chain Document Management"
+      },
+      {
+        "id": "urn:ngm:class:erc-20",
+        "label": "ERC-20"
+      },
+      {
+        "id": "urn:ngm:class:compliance-framework",
+        "label": "Compliance Framework"
       }
     ],
     "supports": [
@@ -130,8 +171,8 @@
         "label": "Securities Law"
       },
       {
-        "id": "urn:ngm:class:kyc-aml",
-        "label": "KYC/AML"
+        "id": "urn:ngm:class:aml-kyc-compliance",
+        "label": "AML KYC Compliance"
       }
     ],
     "standardizedBy": [],
@@ -150,12 +191,36 @@
         "label": "Ethereum Improvement Proposal"
       },
       {
-        "id": "urn:ngm:class:tokenised-real-world-assets",
+        "id": "urn:ngm:class:real-world-asset",
         "label": "Real-World Assets"
       },
       {
-        "id": "urn:ngm:class:tokenised-real-world-assets",
-        "label": "Real-World Assets"
+        "id": "urn:ngm:class:bc-token-and-asset",
+        "label": "Token and Asset"
+      },
+      {
+        "id": "urn:ngm:class:security-token",
+        "label": "Security Token"
+      },
+      {
+        "id": "urn:ngm:class:tokenization",
+        "label": "Tokenisation"
+      },
+      {
+        "id": "urn:ngm:class:erc-3643",
+        "label": "ERC-3643"
+      },
+      {
+        "id": "urn:ngm:class:digital-asset",
+        "label": "Digital Asset"
+      },
+      {
+        "id": "urn:ngm:class:securities-regulation",
+        "label": "Securities Regulation"
+      },
+      {
+        "id": "urn:ngm:class:financial-regulation",
+        "label": "Financial Regulation"
       }
     ]
   },
@@ -212,12 +277,28 @@
         "label": "Application Binary Interface"
       },
       {
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
+      },
+      {
         "id": "urn:ngm:class:cryptographic-hash-function",
         "label": "Cryptographic Hash Function"
       },
       {
         "id": "urn:ngm:class:distributed-consensus",
         "label": "Distributed Consensus"
+      },
+      {
+        "id": "urn:ngm:class:immutability",
+        "label": "Immutability"
+      },
+      {
+        "id": "urn:ngm:class:network-node",
+        "label": "Network Node"
+      },
+      {
+        "id": "urn:ngm:class:node",
+        "label": "Node"
       },
       {
         "id": "urn:ngm:class:peer-to-peer-network",
@@ -242,20 +323,20 @@
         "label": "Token Interoperability"
       },
       {
+        "id": "urn:ngm:class:blockchain-provenance",
+        "label": "Blockchain Provenance"
+      },
+      {
         "id": "urn:ngm:class:cryptocurrency",
         "label": "Cryptocurrency"
       },
       {
+        "id": "urn:ngm:class:decentralised-autonomous-organisation",
+        "label": "Decentralised Autonomous Organisation"
+      },
+      {
         "id": "urn:ngm:class:digital-asset",
         "label": "Digital Asset"
-      },
-      {
-        "id": "urn:ngm:class:supply-chain-transparency",
-        "label": "Supply Chain Transparency"
-      },
-      {
-        "id": "urn:ngm:class:token-economics",
-        "label": "Token Economics"
       }
     ],
     "dependsOn": [
@@ -282,6 +363,14 @@
       {
         "id": "urn:ngm:class:native-token",
         "label": "Native Currency"
+      },
+      {
+        "id": "urn:ngm:class:centralised-database",
+        "label": "Centralised Database"
+      },
+      {
+        "id": "urn:ngm:class:traditional-financial-system",
+        "label": "Traditional Financial System"
       }
     ],
     "bridgesTo": [
@@ -294,20 +383,28 @@
         "label": "Digital Asset Standard"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:ai-energy-optimisation",
         "label": "AI Energy Optimisation"
       },
       {
+        "id": "urn:ngm:class:digital-identity",
+        "label": "Digital Identity"
+      },
+      {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:telecollaboration",
-        "label": "Telecollaboration"
+        "id": "urn:ngm:class:federated-learning",
+        "label": "Federated Learning"
+      },
+      {
+        "id": "urn:ngm:class:supply-chain-management",
+        "label": "Supply Chain Management"
       }
     ],
     "uses": [
@@ -326,6 +423,22 @@
       {
         "id": "urn:ngm:class:blockchain-transaction",
         "label": "Blockchain Transaction"
+      },
+      {
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
+      },
+      {
+        "id": "urn:ngm:class:cryptographic-hash",
+        "label": "Cryptographic Hash"
+      },
+      {
+        "id": "urn:ngm:class:digital-signature",
+        "label": "Digital Signature"
+      },
+      {
+        "id": "urn:ngm:class:merkle-tree",
+        "label": "Merkle Tree"
       }
     ],
     "supports": [
@@ -346,6 +459,10 @@
       {
         "id": "urn:ngm:class:ethereum-improvement-proposal",
         "label": "Ethereum Improvement Proposal"
+      },
+      {
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
       }
     ],
     "partOf": [
@@ -376,16 +493,20 @@
         "label": "Asset Tokenisation"
       },
       {
-        "id": "urn:ngm:class:digital-asset",
-        "label": "Digital Asset"
-      },
-      {
         "id": "urn:ngm:class:erc-20",
         "label": "ERC-20"
       },
       {
         "id": "urn:ngm:class:erc-721",
         "label": "ERC-721"
+      },
+      {
+        "id": "urn:ngm:class:bitcoin",
+        "label": "Bitcoin"
+      },
+      {
+        "id": "urn:ngm:class:blockchain-interoperability",
+        "label": "Blockchain Interoperability"
       }
     ]
   },
@@ -397,6 +518,14 @@
     {
       "slug": "technical-standard",
       "label": "Technical Standard"
+    },
+    {
+      "slug": "blockchain",
+      "label": "Blockchain"
+    },
+    {
+      "slug": "security-token",
+      "label": "Security Token"
     }
   ],
   "backlinks": [

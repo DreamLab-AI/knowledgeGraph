@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Usability is the extent to which a product, system, or service can be used by specified users to achieve specified goals with effectiveness, efficiency, and satisfaction in a specified context of use, as defined by ISO 9241-11. It is a core quality attribute in human-computer interaction and user-centred design that encompasses learnability, memorability, error prevention, and user satisfaction. Usability is measured empirically through user testing, heuristic evaluation, and cognitive walkthroughs, and is distinct from\u2014yet prerequisite to\u2014broader user experience concerns. Poor usability results in task failure, user frustration, abandonment, and safety risks in safety-critical systems.",
+  "definition": "Usability is the quality of how well a product, system or service lets people accomplish what they set out to do. International standards define it as the extent to which specified users can achieve specified goals with effectiveness, efficiency and satisfaction in a specified context of use. It is assessed empirically, through expert inspection, observed testing with representative users and standardised questionnaires, and it underpins safe and inclusive design in both consumer and regulated settings.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:user-experience",
@@ -118,10 +118,6 @@
       {
         "id": "urn:ngm:class:spatial-user-interfaces",
         "label": "Spatial User Interface"
-      },
-      {
-        "id": "urn:ngm:class:spatial-user-interfaces",
-        "label": "Spatial User Interface"
       }
     ],
     "uses": [
@@ -152,10 +148,6 @@
       {
         "id": "urn:ngm:class:iso-9241",
         "label": "ISO 9241"
-      },
-      {
-        "id": "urn:ngm:class:wcag-2-2",
-        "label": "WCAG"
       },
       {
         "id": "urn:ngm:class:wcag-2-2",
@@ -279,8 +271,8 @@
         "label": "User Engagement"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",
@@ -371,8 +363,8 @@
         "label": "Journey Mapping"
       },
       {
-        "id": "urn:ngm:class:personas",
-        "label": "Personas"
+        "id": "urn:ngm:class:persona",
+        "label": "Persona"
       },
       {
         "id": "urn:ngm:class:computer-vision",
@@ -446,7 +438,7 @@
   },
   "wikilinks": [
     {
-      "slug": "hri",
+      "slug": "human-robot-interaction",
       "label": "HRI"
     },
     {
@@ -468,6 +460,10 @@
       "label": "Accessibility"
     },
     {
+      "slug": "form-based-interface",
+      "label": "Form-Based Interface"
+    },
+    {
       "slug": "user-experience-layer",
       "label": "User Experience Layer"
     }
@@ -476,5 +472,82 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://standards.iteh.ai/catalog/standards/cen/27038069-43af-418a-9523-59d74171d848/en-iso-9241-11-2018"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.nngroup.com/articles/usability-101-introduction-to-usability/"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.nngroup.com/articles/ten-usability-heuristics/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.textbookofusability.com/references/brooke1996.html"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/77520.html"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://standards.iteh.ai/catalog/standards/iec/00dbec33-5b2c-4b30-9ac6-ff6bbd558c6d/iec-62366-1-2015-amd1-2020"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.fda.gov/media/80481/download"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/service-manual/service-standard/point-5-make-sure-everyone-can-use-the-service"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.w3.org/WAI/news/all/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://accessible-eu-centre.ec.europa.eu/document/download/7bf9cb97-8ccf-421f-9d2d-6d1283e602ef_en?filename=AccEU_Guidance%20on%20legislation_English_acc.pdf"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/wcag-3.0/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://webaim.org/projects/million/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://almanac.httparchive.org/en/2025/accessibility"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.nngroup.com/articles/genai-ux-research-agenda/"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://ar5iv.labs.arxiv.org/html/2605.02729"
+    }
+  ]
 }

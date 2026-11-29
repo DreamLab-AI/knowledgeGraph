@@ -68,8 +68,8 @@
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:environmental-mapping",
-        "label": "Environmental Mapping"
+        "id": "urn:ngm:class:environment-mapping",
+        "label": "Environment Mapping"
       },
       {
         "id": "urn:ngm:class:point-cloud-generation",
@@ -310,7 +310,7 @@
         "label": "Change Detection"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
@@ -429,8 +429,8 @@
       "label": "Camera Calibration"
     },
     {
-      "slug": "environmental-mapping",
-      "label": "Environmental Mapping"
+      "slug": "environment-mapping",
+      "label": "Environment Mapping"
     },
     {
       "slug": "feature-matching",
@@ -471,6 +471,10 @@
   ],
   "backlinks": [
     {
+      "slug": "3-d-gaussian-splatting",
+      "label": "3D Gaussian Splatting"
+    },
+    {
       "slug": "3-d-generation",
       "label": "3D Generation"
     },
@@ -493,10 +497,6 @@
     {
       "slug": "depth-estimation",
       "label": "Depth Estimation"
-    },
-    {
-      "slug": "gaussian-splatting",
-      "label": "Gaussian Splatting"
     },
     {
       "slug": "human-capture-and-recognition",

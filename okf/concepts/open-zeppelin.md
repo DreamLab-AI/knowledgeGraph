@@ -17,13 +17,12 @@ hasPart:
   - urn:ngm:class:access-control
   - urn:ngm:class:proxy-pattern
   - urn:ngm:class:open-zeppelin-governor
-  - urn:ngm:class:open-zeppelin-governor
 requires:
   - urn:ngm:class:solidity
   - urn:ngm:class:ethereum-smart-contract-platform-virtual-machine
 enables:
   - urn:ngm:class:decentralised-finance
-  - urn:ngm:class:non-fungible-token
+  - urn:ngm:class:nft
   - urn:ngm:class:decentralised-autonomous-organisation
   - urn:ngm:class:token-contract
 dependsOn:
@@ -38,13 +37,12 @@ contrastsWith:
 bridgesTo:
   - urn:ngm:class:supply-chain-security
   - urn:ngm:class:digital-asset-governance
-  - urn:ngm:class:supply-chain-security
 uses:
   - urn:ngm:class:hardhat
   - urn:ngm:class:foundry
 supports:
   - urn:ngm:class:role-based-access-control
-  - urn:ngm:class:multisig-wallet
+  - urn:ngm:class:multi-signature-wallet
   - urn:ngm:class:upgradeable-contract
 relatedTo:
   - urn:ngm:class:security-audit

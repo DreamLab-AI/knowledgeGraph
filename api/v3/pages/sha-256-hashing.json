@@ -194,6 +194,10 @@
         "label": "Second-Preimage Resistance"
       },
       {
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
+      },
+      {
         "id": "urn:ngm:class:cryptographic-hash-function",
         "label": "Cryptographic Hash Function"
       },
@@ -202,12 +206,8 @@
         "label": "Distributed Consensus"
       },
       {
-        "id": "urn:ngm:class:peer-to-peer-network",
-        "label": "Peer-to-Peer Network"
-      },
-      {
-        "id": "urn:ngm:class:digital-signature",
-        "label": "Digital-Signature"
+        "id": "urn:ngm:class:immutability",
+        "label": "Immutability"
       }
     ],
     "enables": [
@@ -302,6 +302,14 @@
         "label": "Symmetric Encryption"
       },
       {
+        "id": "urn:ngm:class:centralised-database",
+        "label": "Centralised Database"
+      },
+      {
+        "id": "urn:ngm:class:traditional-financial-system",
+        "label": "Traditional Financial System"
+      },
+      {
         "id": "urn:ngm:class:steganography",
         "label": "Steganography"
       },
@@ -316,14 +324,6 @@
       {
         "id": "urn:ngm:class:attack-vector",
         "label": "Attack Vector"
-      },
-      {
-        "id": "urn:ngm:class:threat-actor",
-        "label": "Threat Actor"
-      },
-      {
-        "id": "urn:ngm:class:anarchy",
-        "label": "Anarchy"
       }
     ],
     "bridgesTo": [
@@ -340,8 +340,8 @@
         "label": "Verifiable Credential"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:cryptography",
@@ -352,12 +352,12 @@
         "label": "AI Energy Optimisation"
       },
       {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
+        "id": "urn:ngm:class:digital-identity",
+        "label": "Digital Identity"
       },
       {
-        "id": "urn:ngm:class:telecollaboration",
-        "label": "Telecollaboration"
+        "id": "urn:ngm:class:digital-twin",
+        "label": "Digital Twin"
       }
     ],
     "uses": [
@@ -382,12 +382,16 @@
         "label": "Cryptographic Protocol"
       },
       {
-        "id": "urn:ngm:class:cryptographic-primitive",
-        "label": "Cryptographic Primitive"
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
       },
       {
-        "id": "urn:ngm:class:digital-certificate",
-        "label": "Digital Certificate"
+        "id": "urn:ngm:class:digital-signature",
+        "label": "Digital Signature"
+      },
+      {
+        "id": "urn:ngm:class:merkle-tree",
+        "label": "Merkle Tree"
       }
     ],
     "supports": [
@@ -434,6 +438,10 @@
         "label": "NIST"
       },
       {
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
+      },
+      {
         "id": "urn:ngm:class:iso-iec",
         "label": "ISO/IEC"
       },
@@ -452,10 +460,6 @@
       {
         "id": "urn:ngm:class:oecd-ai-principles",
         "label": "OECD Principles on AI"
-      },
-      {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
       }
     ],
     "partOf": [
@@ -502,8 +506,8 @@
         "label": "Public Key Infrastructure"
       },
       {
-        "id": "urn:ngm:class:multi-party-computation",
-        "label": "Multi-Party Computation"
+        "id": "urn:ngm:class:bitcoin",
+        "label": "Bitcoin"
       }
     ]
   },

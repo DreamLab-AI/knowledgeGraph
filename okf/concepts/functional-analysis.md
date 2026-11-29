@@ -9,7 +9,6 @@ maturity: established
 quality: 0.6
 is-a:
   - urn:ngm:class:ai-research-area
-  - urn:ngm:class:owl-thing
 enables:
   - urn:ngm:class:convex-optimisation
 bridgesTo:

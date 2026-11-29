@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "DAO Tooling is the integrated software stack of governance platforms, treasury custodians, execution oracles, deliberation forums, identity primitives, analytics layers, and compensation rails that operationalises decentralised autonomous organisations as functioning socio-technical institutions ...",
+  "definition": "DAO tooling is the software layer that lets a decentralised autonomous organisation operate: platforms for deliberation and voting, governor contracts and timelocks that bind decisions to chain state, multisignature and modular smart accounts that hold treasuries, identity and anti-Sybil services, and monitoring and analytics. It separates off-chain signalling from on-chain execution, and since 2024 it has consolidated sharply as several venture-backed products closed.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:bc-governance-and-regulation",
@@ -68,14 +68,6 @@
         "label": "Governance Platform"
       },
       {
-        "id": "urn:ngm:class:treasury-management",
-        "label": "Treasury Management System"
-      },
-      {
-        "id": "urn:ngm:class:oracle",
-        "label": "Execution Oracle"
-      },
-      {
         "id": "urn:ngm:class:deliberation-forum",
         "label": "Deliberation Forum"
       },
@@ -124,10 +116,6 @@
       {
         "id": "urn:ngm:class:token-standard",
         "label": "Token Standard"
-      },
-      {
-        "id": "urn:ngm:class:decentralised-storage",
-        "label": "Decentralised Storage"
       }
     ],
     "enables": [
@@ -170,8 +158,8 @@
         "label": "Ethereum Virtual Machine"
       },
       {
-        "id": "urn:ngm:class:layer-2-networks",
-        "label": "Layer 2 Networks"
+        "id": "urn:ngm:class:layer2",
+        "label": "Layer 2"
       },
       {
         "id": "urn:ngm:class:decentralised-identity",
@@ -212,8 +200,8 @@
         "label": "OpenZeppelin Governor"
       },
       {
-        "id": "urn:ngm:class:reality-eth-oracle",
-        "label": "Reality ETH Oracle"
+        "id": "urn:ngm:class:reality-eth",
+        "label": "Reality.eth"
       },
       {
         "id": "urn:ngm:class:gnosis-safe",
@@ -230,14 +218,6 @@
       {
         "id": "urn:ngm:class:quadratic-voting",
         "label": "Quadratic Voting"
-      },
-      {
-        "id": "urn:ngm:class:compound-governor-bravo",
-        "label": "Governor Bravo"
-      },
-      {
-        "id": "urn:ngm:class:gnosis-safe",
-        "label": "Safe Multi-Sig"
       }
     ],
     "contrastsWith": [
@@ -296,10 +276,6 @@
       {
         "id": "urn:ngm:class:zero-knowledge-proof",
         "label": "Zero-Knowledge Proof"
-      },
-      {
-        "id": "urn:ngm:class:multisignature",
-        "label": "Multi-Signature Approval"
       }
     ],
     "supports": [
@@ -318,10 +294,6 @@
       {
         "id": "urn:ngm:class:treasury-diversification",
         "label": "Treasury Diversification"
-      },
-      {
-        "id": "urn:ngm:class:creator-compensation",
-        "label": "Contributor Compensation"
       },
       {
         "id": "urn:ngm:class:grant-distribution",
@@ -352,10 +324,6 @@
       {
         "id": "urn:ngm:class:eip-4824",
         "label": "EIP-4824"
-      },
-      {
-        "id": "urn:ngm:class:erc-20votes",
-        "label": "ERC-20Votes"
       },
       {
         "id": "urn:ngm:class:erc-721votes",
@@ -405,9 +373,9 @@
       "slug": "blockchain"
     },
     {
-      "id": "urn:ngm:class:distributed-systems",
-      "label": "Distributed Systems",
-      "slug": "distributed-systems"
+      "id": "urn:ngm:class:distributed-system",
+      "label": "Distributed System",
+      "slug": "distributed-system"
     },
     {
       "id": "urn:ngm:class:network-component",
@@ -425,9 +393,9 @@
       "slug": "dc-protocol-and-infra"
     },
     {
-      "id": "urn:ngm:class:digital-infrastructure",
-      "label": "Digital Infrastructure",
-      "slug": "digital-infrastructure"
+      "id": "urn:ngm:class:infra-computing-and-cloud",
+      "label": "Computing and Cloud",
+      "slug": "infra-computing-and-cloud"
     },
     {
       "id": "urn:ngm:class:network-architecture",
@@ -440,14 +408,19 @@
       "slug": "ai-model-architecture"
     },
     {
+      "id": "urn:ngm:class:cat-ai-infrastructure",
+      "label": "AI Infrastructure (Artificial Intelligence)",
+      "slug": "cat-ai-infrastructure"
+    },
+    {
       "id": "urn:ngm:class:distributed-collaboration",
       "label": "Distributed Collaboration",
       "slug": "distributed-collaboration"
     },
     {
-      "id": "urn:ngm:class:infra-computing-and-cloud",
-      "label": "Computing and Cloud",
-      "slug": "infra-computing-and-cloud"
+      "id": "urn:ngm:class:infrastructure",
+      "label": "Infrastructure",
+      "slug": "infrastructure"
     },
     {
       "id": "urn:ngm:class:ai-research-area",
@@ -458,16 +431,6 @@
       "id": "urn:ngm:class:artificial-intelligence",
       "label": "Artificial Intelligence",
       "slug": "artificial-intelligence"
-    },
-    {
-      "id": "urn:ngm:class:cat-ai-infrastructure",
-      "label": "AI Infrastructure (Artificial Intelligence)",
-      "slug": "cat-ai-infrastructure"
-    },
-    {
-      "id": "urn:ngm:class:infrastructure",
-      "label": "Infrastructure",
-      "slug": "infrastructure"
     }
   ],
   "inheritedRelations": {
@@ -519,6 +482,10 @@
         "label": "Peer-to-Peer Network"
       },
       {
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
+      },
+      {
         "id": "urn:ngm:class:cryptographic-hash-function",
         "label": "Cryptographic Hash Function"
       },
@@ -527,22 +494,18 @@
         "label": "Distributed Consensus"
       },
       {
-        "id": "urn:ngm:class:network-protocol",
-        "label": "Network Protocol"
+        "id": "urn:ngm:class:immutability",
+        "label": "Immutability"
       },
       {
-        "id": "urn:ngm:class:time-synchronisation",
-        "label": "Clock Synchronisation"
-      },
-      {
-        "id": "urn:ngm:class:cooling-system",
-        "label": "Cooling Systems"
+        "id": "urn:ngm:class:network-node",
+        "label": "Network Node"
       }
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:blockchain-application",
-        "label": "Blockchain Application"
+        "id": "urn:ngm:class:decentralised-application",
+        "label": "Decentralised Application"
       },
       {
         "id": "urn:ngm:class:decentralised-finance",
@@ -553,12 +516,16 @@
         "label": "Layer 2 Scaling"
       },
       {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       },
       {
         "id": "urn:ngm:class:tokenization",
         "label": "Tokenization"
+      },
+      {
+        "id": "urn:ngm:class:blockchain-provenance",
+        "label": "Blockchain Provenance"
       },
       {
         "id": "urn:ngm:class:cryptocurrency",
@@ -567,10 +534,6 @@
       {
         "id": "urn:ngm:class:digital-asset",
         "label": "Digital Asset"
-      },
-      {
-        "id": "urn:ngm:class:supply-chain-transparency",
-        "label": "Supply Chain Transparency"
       }
     ],
     "dependsOn": [
@@ -585,10 +548,6 @@
       {
         "id": "urn:ngm:class:network-protocol",
         "label": "Network Protocol"
-      },
-      {
-        "id": "urn:ngm:class:open-source-software",
-        "label": "Open Source Software"
       },
       {
         "id": "urn:ngm:class:backpropagation",
@@ -617,6 +576,10 @@
         "label": "Proof Of Work"
       },
       {
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
+      },
+      {
         "id": "urn:ngm:class:cap-theorem",
         "label": "CAP Theorem"
       },
@@ -625,20 +588,16 @@
         "label": "Eventual Consistency"
       },
       {
-        "id": "urn:ngm:class:containerisation",
-        "label": "Containerisation"
-      },
-      {
-        "id": "urn:ngm:class:infrastructure-as-code",
-        "label": "Infrastructure as Code"
-      },
-      {
         "id": "urn:ngm:class:convolutional-neural-network",
         "label": "Convolutional Neural Networks"
       },
       {
         "id": "urn:ngm:class:graph-neural-network",
         "label": "Graph Neural Network"
+      },
+      {
+        "id": "urn:ngm:class:neural-network",
+        "label": "Neural Network"
       }
     ],
     "contrastsWith": [
@@ -651,8 +610,16 @@
         "label": "Traditional Financial Infrastructure"
       },
       {
+        "id": "urn:ngm:class:traditional-financial-system",
+        "label": "Traditional Financial System"
+      },
+      {
         "id": "urn:ngm:class:centralised-computing",
         "label": "Centralised Computing"
+      },
+      {
+        "id": "urn:ngm:class:centralised-system",
+        "label": "Centralised System"
       },
       {
         "id": "urn:ngm:class:monolithic-architecture",
@@ -665,14 +632,6 @@
       {
         "id": "urn:ngm:class:centralised-workflow",
         "label": "Centralised Workflow"
-      },
-      {
-        "id": "urn:ngm:class:co-located-collaboration",
-        "label": "Co-Located Collaboration"
-      },
-      {
-        "id": "urn:ngm:class:application-layer",
-        "label": "Application Layer"
       }
     ],
     "bridgesTo": [
@@ -689,24 +648,24 @@
         "label": "Internet of Things"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
+      },
+      {
+        "id": "urn:ngm:class:digital-identity",
+        "label": "Digital Identity"
       },
       {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:telecollaboration",
-        "label": "Telecollaboration"
+        "id": "urn:ngm:class:federated-learning",
+        "label": "Federated Learning"
       },
       {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
-      },
-      {
-        "id": "urn:ngm:class:decentralised-governance",
-        "label": "Decentralised Governance"
+        "id": "urn:ngm:class:supply-chain-management",
+        "label": "Supply Chain Management"
       }
     ],
     "uses": [
@@ -719,28 +678,28 @@
         "label": "Peer-to-Peer Network"
       },
       {
-        "id": "urn:ngm:class:remote-procedure-call",
-        "label": "Remote Procedure Call"
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
       },
       {
-        "id": "urn:ngm:class:service-discovery",
-        "label": "Service Discovery"
+        "id": "urn:ngm:class:cryptographic-hash",
+        "label": "Cryptographic Hash"
       },
       {
-        "id": "urn:ngm:class:communication-protocol",
-        "label": "Communication Protocol"
+        "id": "urn:ngm:class:digital-signature",
+        "label": "Digital Signature"
       },
       {
-        "id": "urn:ngm:class:network-protocol",
-        "label": "Network Protocol"
+        "id": "urn:ngm:class:public-key-cryptography",
+        "label": "Public Key Cryptography"
       },
       {
-        "id": "urn:ngm:class:decentralised-identifier",
-        "label": "Decentralised Identifier"
+        "id": "urn:ngm:class:consensus-algorithm",
+        "label": "Consensus Algorithm"
       },
       {
-        "id": "urn:ngm:class:kubernetes",
-        "label": "Kubernetes"
+        "id": "urn:ngm:class:distributed-hash-table",
+        "label": "Distributed Hash Table"
       }
     ],
     "supports": [
@@ -749,59 +708,51 @@
         "label": "Decentralised Autonomous Organisation"
       },
       {
-        "id": "urn:ngm:class:non-fungible-token",
-        "label": "Non-Fungible Token"
+        "id": "urn:ngm:class:nft",
+        "label": "NFT"
       },
       {
         "id": "urn:ngm:class:edge-computing",
         "label": "Edge Computing"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:stream-processing",
         "label": "Stream Processing"
       },
       {
-        "id": "urn:ngm:class:artificial-intelligence",
-        "label": "Artificial Intelligence"
-      },
-      {
-        "id": "urn:ngm:class:distributed-collaboration",
-        "label": "Distributed Collaboration"
-      },
-      {
         "id": "urn:ngm:class:model-compression",
         "label": "Model Compression"
+      },
+      {
+        "id": "urn:ngm:class:neural-architecture-search",
+        "label": "Neural Architecture Search"
+      },
+      {
+        "id": "urn:ngm:class:knowledge-management",
+        "label": "Knowledge Management"
       }
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:cloud-native-computing-foundation",
-        "label": "Cloud Native Computing Foundation"
-      },
-      {
-        "id": "urn:ngm:class:ieee",
-        "label": "IEEE"
-      },
-      {
-        "id": "urn:ngm:class:ietf",
-        "label": "IETF"
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
       },
       {
         "id": "urn:ngm:class:iso-iec",
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
       {
-        "id": "urn:ngm:class:distributed-systems",
+        "id": "urn:ngm:class:distributed-system",
         "label": "Distributed Systems Infrastructure"
       },
       {
@@ -847,10 +798,6 @@
         "label": "Cross-Platform Compliance Hub"
       },
       {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
-      },
-      {
         "id": "urn:ngm:class:consensus-mechanism",
         "label": "Consensus Mechanism"
       },
@@ -859,8 +806,12 @@
         "label": "Modular Blockchain"
       },
       {
-        "id": "urn:ngm:class:cloud-computing",
-        "label": "Cloud Computing"
+        "id": "urn:ngm:class:bitcoin",
+        "label": "Bitcoin"
+      },
+      {
+        "id": "urn:ngm:class:blockchain-interoperability",
+        "label": "Blockchain Interoperability"
       }
     ]
   },
@@ -1502,10 +1453,6 @@
       "label": "corporate governance"
     },
     {
-      "slug": "corporate-governance",
-      "label": "Corporate Governance"
-    },
-    {
       "slug": "cosmos",
       "label": "Cosmos"
     },
@@ -1794,10 +1741,6 @@
       "label": "ERC-20 Votes"
     },
     {
-      "slug": "erc-20-votes",
-      "label": "ERC-20Votes"
-    },
-    {
       "slug": "erc-5805",
       "label": "ERC-5805"
     },
@@ -1830,10 +1773,6 @@
       "label": "Ethereum Foundation"
     },
     {
-      "slug": "ethereum-name-service",
-      "label": "Ethereum Name Service"
-    },
-    {
       "slug": "ethereum-virtual-machine",
       "label": "Ethereum Virtual Machine"
     },
@@ -1848,10 +1787,6 @@
     {
       "slug": "eu-mi-ca",
       "label": "EU MiCA"
-    },
-    {
-      "slug": "evm",
-      "label": "EVM"
     },
     {
       "slug": "execution-oracle",
@@ -2062,10 +1997,6 @@
       "label": "guardian"
     },
     {
-      "slug": "guardian",
-      "label": "Guardian"
-    },
-    {
       "slug": "hal-finney",
       "label": "Hal Finney"
     },
@@ -2230,8 +2161,8 @@
       "label": "Law of Chains"
     },
     {
-      "slug": "layer-2-networks",
-      "label": "Layer 2 Networks"
+      "slug": "layer2",
+      "label": "Layer 2"
     },
     {
       "slug": "layer-zero",
@@ -2306,16 +2237,8 @@
       "label": "Llama Pay"
     },
     {
-      "slug": "llama-pay",
-      "label": "LlamaPay"
-    },
-    {
       "slug": "llama-risk",
       "label": "LlamaRisk"
-    },
-    {
-      "slug": "llama-risk",
-      "label": "Llama Risk"
     },
     {
       "slug": "llama-token",
@@ -2402,10 +2325,6 @@
       "label": "Mechanism Design"
     },
     {
-      "slug": "mechanism-design",
-      "label": "mechanism design"
-    },
-    {
       "slug": "messari-governor",
       "label": "Messari Governor"
     },
@@ -2446,20 +2365,12 @@
       "label": "Moloch DAO"
     },
     {
-      "slug": "moloch-dao",
-      "label": "MolochDAO"
-    },
-    {
       "slug": "monetalis",
       "label": "Monetalis"
     },
     {
       "slug": "moon-dao",
       "label": "MoonDAO"
-    },
-    {
-      "slug": "multi-agent-systems",
-      "label": "multi-agent systems"
     },
     {
       "slug": "multi-signature-approval",
@@ -2478,7 +2389,7 @@
       "label": "Multis"
     },
     {
-      "slug": "multisig",
+      "slug": "multisignature",
       "label": "Multisig"
     },
     {
@@ -2818,10 +2729,6 @@
       "label": "Reality.eth"
     },
     {
-      "slug": "reality-eth-oracle",
-      "label": "Reality.eth Oracle"
-    },
-    {
       "slug": "reality-module",
       "label": "Reality Module"
     },
@@ -2986,20 +2893,12 @@
       "label": "Sky"
     },
     {
-      "slug": "sky",
-      "label": "SKY"
-    },
-    {
       "slug": "smart-burn-engine",
       "label": "Smart Burn Engine"
     },
     {
       "slug": "snapshot",
       "label": "Snapshot"
-    },
-    {
-      "slug": "snapshot",
-      "label": "snapshot"
     },
     {
       "slug": "snapshot-documentation",
@@ -3222,10 +3121,6 @@
       "label": "Timelock Controller"
     },
     {
-      "slug": "timelock-controller",
-      "label": "TimelockController"
-    },
-    {
       "slug": "token-buybacks-and-burns",
       "label": "Token Buybacks and Burns"
     },
@@ -3240,10 +3135,6 @@
     {
       "slug": "token-weighted-voting",
       "label": "Token-Weighted Voting"
-    },
-    {
-      "slug": "token-weighted-voting",
-      "label": "token-weighted voting"
     },
     {
       "slug": "tokenised-rwa",
@@ -3470,10 +3361,6 @@
       "label": "ZkSync"
     },
     {
-      "slug": "zk-sync",
-      "label": "zkSync"
-    },
-    {
       "slug": "zo-hitzig",
       "label": "Zo\u00eb Hitzig"
     },
@@ -3554,20 +3441,12 @@
       "label": "Quadratic Voting"
     },
     {
-      "slug": "quadratic-voting",
-      "label": "quadratic voting"
-    },
-    {
       "slug": "robin-hanson",
       "label": "Robin Hanson"
     },
     {
       "slug": "smart-contract",
       "label": "Smart Contract"
-    },
-    {
-      "slug": "smart-contract",
-      "label": "smart contract"
     },
     {
       "slug": "solana",
@@ -3600,5 +3479,252 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://doi.org/10.14763/2021.2.1556"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://eips.ethereum.org/EIPS/eip-5805"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://eips.ethereum.org/EIPS/eip-4824"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://onchainattack.org/document/examples/2016-06-the-dao/"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://blog.ethereum.org/2016/07/20/hard-fork-completed"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://vitalik.eth.limo/general/2017/12/17/voting.html"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://docs.openzeppelin.com/contracts/5.x/api/governance"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://discuss.octant.app/t/snapshot-the-leading-governance-platform/646"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://caper.network/wiki/dao-governance/tooling/voting/snapshot"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://x.com/tallyxyz/status/2033914203837280737"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.coindesk.com/markets/2026/03/17/gensler-and-biden-were-just-better-for-crypto-says-tally-ceo-as-dao-governance-platform-shuts-down"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://cointelegraph.com/news/tally-winds-down-citing-lack-of-viable-market-for-dao-tooling"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.safe.global/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://safefoundation.org/blog/safe-wallet-gets-a-reset"
+    },
+    {
+      "id": "15",
+      "rel": "standard",
+      "resource": "https://www.npmjs.com/package/@gnosis-guild/zodiac?activeTab=readme"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://docs.roles.gnosisguild.org/"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://caper.network/wiki/dao-governance/tooling/frameworks/zodiac"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://blog.aragon.org/a-new-chapter-for-the-aragon-project/"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://defipedia.com/reviews/aragon-dao-dao-review"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.openzeppelin.com/news/doubling-down-on-open-source-and-phasing-out-defender"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://guardian.security/blog/openzeppelin-defender-alternatives/"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1287/mnsc.2019.3337"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://gov.gitcoin.co/t/focusing-gitcoins-future-sunsetting-grants-stack-eol-may-2025/20333"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://mason.gmu.edu/~rhanson/futarchy2013.pdf"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://caper.network/wiki/daos/infrastructure/metadao"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://polityatlas.org/experiments/metadao-futarchy"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://docs.optimism.io/governance/evolution-and-experimentation"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://optimism.io/blog/retro-funding-2025"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://gov.optimism.io/t/evolution-of-retro-funding-in-season-8/10024"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://caper.network/wiki/daos/networks/optimism-collective"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://passport.human.tech/blog/holonym-foundation-acquires-gitcoin-passport-and-launches-human-tech"
+    },
+    {
+      "id": "32",
+      "rel": "reference",
+      "resource": "https://shutternetwork.discourse.group/t/shutter-dao-0x36-impact-pilot-program-round-1-proactive-grant-shielded-voting-evidence-pack-ens-scope-proposal-arbitrum-brief-and-fee-structure-inputs/968"
+    },
+    {
+      "id": "33",
+      "rel": "reference",
+      "resource": "https://www.certik.com/blog/revisiting-beanstalk-farms-exploit"
+    },
+    {
+      "id": "34",
+      "rel": "reference",
+      "resource": "https://www.coinspect.com/learn-evm-attacks/cases/tornadocash-governance-takeover/"
+    },
+    {
+      "id": "35",
+      "rel": "reference",
+      "resource": "https://protos.com/tornado-cash-dao-faces-malicious-governance-attack-researchers-warn/"
+    },
+    {
+      "id": "36",
+      "rel": "reference",
+      "resource": "https://cointelegraph.com/news/compound-finance-proposals-elicit-governance-attack-allegations-dao"
+    },
+    {
+      "id": "37",
+      "rel": "reference",
+      "resource": "https://cointelegraph.com/news/golden-boys-behind-compound-governance-attack-agree-to-rescind-proposal"
+    },
+    {
+      "id": "38",
+      "rel": "reference",
+      "resource": "https://wyoleg.gov/2021/Enroll/SF0038.pdf"
+    },
+    {
+      "id": "39",
+      "rel": "reference",
+      "resource": "https://rmiparliament.org/cms/images/LEGISLATION/PRINCIPAL/2022/2022-0050/2022-0050_1.pdf"
+    },
+    {
+      "id": "40",
+      "rel": "reference",
+      "resource": "https://gov.uniswap.org/t/executed-unification-proposal/25881"
+    },
+    {
+      "id": "41",
+      "rel": "reference",
+      "resource": "https://www.galaxy.com/insights/research/weekly-top-stories-01-02-26"
+    },
+    {
+      "id": "42",
+      "rel": "reference",
+      "resource": "https://www.cftc.gov/PressRoom/PressReleases/8715-23"
+    },
+    {
+      "id": "43",
+      "rel": "reference",
+      "resource": "https://www.cftc.gov/PressRoom/PressReleases/8822-23"
+    },
+    {
+      "id": "44",
+      "rel": "reference",
+      "resource": "https://lawcom.gov.uk/project/decentralised-autonomous-organisations-daos/"
+    },
+    {
+      "id": "45",
+      "rel": "reference",
+      "resource": "https://www.lexology.com/library/detail.aspx?g=7a14d2e8-3a90-47c4-9b43-afb68735d611"
+    },
+    {
+      "id": "46",
+      "rel": "reference",
+      "resource": "https://lawcom.gov.uk/news/the-property-digital-assets-etc-act-2025-has-received-royal-assent/"
+    },
+    {
+      "id": "47",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2023/1114/oj/eng"
+    },
+    {
+      "id": "48",
+      "rel": "reference",
+      "resource": "https://www.coindesk.com/markets/2026/08/05/ai-agent-token-once-worth-usd2-4-billion-ends-with-founder-calling-it-dead"
+    },
+    {
+      "id": "49",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2005.13701"
+    }
+  ]
 }

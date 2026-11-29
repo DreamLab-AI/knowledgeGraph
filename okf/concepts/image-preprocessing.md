@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Image Preprocessing
 resource: urn:ngm:class:image-preprocessing
-domain: ai
+domain: artificial-intelligence
 description: Image preprocessing is the set of operations applied to raw image data before it is fed into a computer vision or machine learning model. It standardises and conditions images through resizing, normalisation, colour-space conversion, denoising and contrast adjustment to improve downstream model accuracy and robustness. Preprocessing also includes augmentation transforms that synthetically expand t
 maturity: established
 quality: 0.62

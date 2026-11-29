@@ -21,7 +21,7 @@ enables:
   - urn:ngm:class:user-experience
   - urn:ngm:class:accessibility
   - urn:ngm:class:human-ai-collaboration
-  - urn:ngm:class:adaptive-user-interface
+  - urn:ngm:class:adaptive-interfaces
 contrastsWith:
   - urn:ngm:class:autonomous-agent
 bridgesTo:

@@ -46,7 +46,7 @@
     ],
     "implements": [
       {
-        "id": "urn:ngm:class:proof-of-reserve",
+        "id": "urn:ngm:class:proof-of-reserves",
         "label": "Proof of Reserve"
       }
     ],
@@ -162,12 +162,12 @@
         "label": "NFT Marketplace"
       },
       {
-        "id": "urn:ngm:class:token-economics",
-        "label": "Token Economics"
-      },
-      {
         "id": "urn:ngm:class:tokenomics",
         "label": "Tokenomics"
+      },
+      {
+        "id": "urn:ngm:class:edge-computing",
+        "label": "Edge Computing"
       }
     ],
     "requires": [
@@ -192,16 +192,16 @@
         "label": "Digital Payments"
       },
       {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
-      },
-      {
         "id": "urn:ngm:class:smart-contract",
         "label": "Smart Contract"
       },
       {
         "id": "urn:ngm:class:depth-sensing",
         "label": "Depth Sensing"
+      },
+      {
+        "id": "urn:ngm:class:low-latency",
+        "label": "Low Latency"
       }
     ],
     "enables": [
@@ -222,8 +222,8 @@
         "label": "Play-to-Earn"
       },
       {
-        "id": "urn:ngm:class:token-economics",
-        "label": "Token Economics"
+        "id": "urn:ngm:class:tokenomics",
+        "label": "Tokenomics"
       },
       {
         "id": "urn:ngm:class:virtual-commerce",

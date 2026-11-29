@@ -11,9 +11,9 @@ is-a:
   - urn:ngm:class:software-engineering
 enables:
   - urn:ngm:class:performance-optimization
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
 uses:
-  - urn:ngm:class:microservices-architecture
+  - urn:ngm:class:microservices
   - urn:ngm:class:orchestration
 supports:
   - urn:ngm:class:technology-infrastructure-domain-architecture

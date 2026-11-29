@@ -66,10 +66,6 @@
       {
         "id": "urn:ngm:class:trusted-execution-environment",
         "label": "Trusted Execution Environment"
-      },
-      {
-        "id": "urn:ngm:class:trusted-execution-environment",
-        "label": "Trusted Execution Environment"
       }
     ],
     "bridgesTo": [],
@@ -295,7 +291,7 @@
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:asymmetric-cryptography",
+        "id": "urn:ngm:class:asymmetric-encryption",
         "label": "Asymmetric Key Cryptography"
       },
       {
@@ -359,8 +355,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -403,10 +399,6 @@
     {
       "slug": "digital-identity-wallet",
       "label": "Digital Identity Wallet"
-    },
-    {
-      "slug": "wallet",
-      "label": "Wallet"
     },
     {
       "slug": "wallet",

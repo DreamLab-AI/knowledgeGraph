@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Cosine Similarity is a metric that measures the cosine of the angle between two non-zero vectors in an inner product space, yielding a value in [\u22121, 1] that quantifies directional similarity independently of vector magnitude. It is the dominant similarity measure for comparing high-dimensional sparse and dense vector representations of text, images, and other data in information retrieval and machine learning systems.",
+  "definition": "Cosine similarity is a measure of how closely two non-zero vectors point in the same direction, computed as the cosine of the angle between them, or equivalently the dot product of the vectors after each is divided by its length. It ranges from -1 to 1, ignores magnitude, and is the default way to compare text, image and other learned embeddings in search, retrieval and recommendation systems.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-technique",
@@ -104,6 +104,10 @@
       {
         "id": "urn:ngm:class:contrastive-learning",
         "label": "Contrastive Learning"
+      },
+      {
+        "id": "urn:ngm:class:embedding-model",
+        "label": "Embedding Model"
       }
     ],
     "implements": [
@@ -118,6 +122,10 @@
       {
         "id": "urn:ngm:class:semantic-search",
         "label": "Semantic Search"
+      },
+      {
+        "id": "urn:ngm:class:hnsw-index",
+        "label": "HNSW Index"
       }
     ],
     "contrastsWith": [
@@ -192,10 +200,6 @@
         "label": "Bi-Encoder"
       },
       {
-        "id": "urn:ngm:class:nearest-neighbor-search",
-        "label": "Approximate Nearest Neighbour"
-      },
-      {
         "id": "urn:ngm:class:faiss",
         "label": "FAISS"
       },
@@ -240,10 +244,6 @@
       {
         "id": "urn:ngm:class:bm25",
         "label": "BM25"
-      },
-      {
-        "id": "urn:ngm:class:representation-learning",
-        "label": "Matryoshka Representation Learning"
       },
       {
         "id": "urn:ngm:class:knowledge-graph-embedding",
@@ -300,10 +300,6 @@
       {
         "id": "urn:ngm:class:hybrid-search",
         "label": "Hybrid Search"
-      },
-      {
-        "id": "urn:ngm:class:information-retrieval",
-        "label": "Information Retrieval"
       }
     ]
   },
@@ -378,10 +374,6 @@
         "label": "Distance Metric"
       },
       {
-        "id": "urn:ngm:class:vector-embedding",
-        "label": "Vector Embedding"
-      },
-      {
         "id": "urn:ngm:class:computational-infrastructure",
         "label": "Computational Infrastructure"
       },
@@ -396,6 +388,10 @@
       {
         "id": "urn:ngm:class:language-model",
         "label": "Language Model"
+      },
+      {
+        "id": "urn:ngm:class:graph-theory",
+        "label": "Graph Theory"
       }
     ],
     "enables": [
@@ -442,10 +438,6 @@
         "label": "Evaluation Metrics"
       },
       {
-        "id": "urn:ngm:class:embedding-model",
-        "label": "Embedding Model"
-      },
-      {
         "id": "urn:ngm:class:vector-database",
         "label": "Vector Database"
       },
@@ -456,6 +448,14 @@
       {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Networks"
+      },
+      {
+        "id": "urn:ngm:class:optimisation",
+        "label": "Optimization"
+      },
+      {
+        "id": "urn:ngm:class:state-space-representation",
+        "label": "State Space Representation"
       }
     ],
     "implements": [
@@ -474,6 +474,10 @@
       {
         "id": "urn:ngm:class:depth-first-search",
         "label": "Depth-First Search"
+      },
+      {
+        "id": "urn:ngm:class:dynamic-programming",
+        "label": "Dynamic Programming"
       }
     ],
     "contrastsWith": [
@@ -540,8 +544,8 @@
         "label": "Telecollaboration"
       },
       {
-        "id": "urn:ngm:class:knowledge-graphs",
-        "label": "Knowledge Graphs"
+        "id": "urn:ngm:class:knowledge-graph",
+        "label": "Knowledge Graph"
       }
     ],
     "uses": [
@@ -554,16 +558,16 @@
         "label": "Semantic Search"
       },
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
         "id": "urn:ngm:class:vector-database",
         "label": "Vector Database"
       },
       {
-        "id": "urn:ngm:class:word-embeddings",
-        "label": "Word Embeddings"
+        "id": "urn:ngm:class:word-embedding",
+        "label": "Word Embedding"
       },
       {
         "id": "urn:ngm:class:euclidean-distance",
@@ -578,6 +582,16 @@
         "label": "Attention Mechanism"
       }
     ],
+    "supports": [
+      {
+        "id": "urn:ngm:class:machine-learning",
+        "label": "Machine Learning"
+      },
+      {
+        "id": "urn:ngm:class:natural-language-processing",
+        "label": "Natural Language Processing"
+      }
+    ],
     "partOf": [
       {
         "id": "urn:ngm:class:natural-language-processing",
@@ -588,10 +602,6 @@
       {
         "id": "urn:ngm:class:ai-application",
         "label": "AI Application"
-      },
-      {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
       },
       {
         "id": "urn:ngm:class:neural-network",
@@ -616,6 +626,10 @@
       {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
+      },
+      {
+        "id": "urn:ngm:class:ai-technique",
+        "label": "AI Technique"
       }
     ]
   },
@@ -727,21 +741,167 @@
       "label": "ArcFace"
     },
     {
+      "slug": "bertscore",
+      "label": "BERTScore"
+    },
+    {
+      "slug": "bi-encoder",
+      "label": "Bi-Encoder"
+    },
+    {
       "slug": "cross-encoder-reranking",
       "label": "Cross-Encoder Reranking"
+    },
+    {
+      "slug": "k-nearest-neighbours",
+      "label": "K-Nearest Neighbours"
     },
     {
       "slug": "semantic-search",
       "label": "Semantic Search"
     },
     {
+      "slug": "sentence-transformers",
+      "label": "Sentence Transformers"
+    },
+    {
+      "slug": "similarity-function",
+      "label": "Similarity Function"
+    },
+    {
       "slug": "tf-idf",
       "label": "TF-IDF"
+    },
+    {
+      "slug": "word2vec",
+      "label": "Word2Vec"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/361219.361220"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1108/eb026526"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1301.3781"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1810.04805"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1908.10084"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2004.04906"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2005.11401"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2401.08281"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1603.09320"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1908.10396"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/TPAMI.2010.57"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2205.13147"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2004.12832"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2112.01488"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2104.08663"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2210.07316"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2502.13595"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://getaight.ai/blog/best-embedding-models/"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1909.00512"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2103.15316"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2005.10242"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2403.05440"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2602.19393"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://jmlr.org/papers/v11/radovanovic10a.html"
+    }
+  ]
 }

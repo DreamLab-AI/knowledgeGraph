@@ -4,18 +4,18 @@
   "slug": "model-evaluation",
   "public": true,
   "classIri": "urn:ngm:class:model-evaluation",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Model Evaluation is the systematic process of measuring the performance, reliability, safety, and fitness-for-purpose of machine learning models against defined metrics, held-out datasets, and behavioural benchmarks. It spans quantitative metric computation (accuracy, F1, perplexity, BLEU, AUC-ROC), qualitative red-teaming and adversarial probing, and comparative benchmarking across standardised test suites. Evaluation drives deployment decisions, informs architectural iteration, and increasingly underpins regulatory conformity assessments demanded by AI governance frameworks. Both static offline evaluation and dynamic online evaluation in live production environments are within scope.",
+  "definition": "Model evaluation is the practice of measuring how well a trained machine learning model performs, and how far it can be trusted, against defined metrics, data and tests. It spans quantitative scoring on held-out data, comparison on shared benchmarks, human and automated judgement of open-ended outputs, adversarial probing for unsafe behaviour, and monitoring after deployment. Its results inform model selection, release decisions and, increasingly, legal compliance.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:machine-learning",
@@ -30,7 +30,40 @@
   "qualityScore": 0.74,
   "maturity": "established",
   "relationships": {
-    "hasPart": [],
+    "hasPart": [
+      {
+        "id": "urn:ngm:class:benchmark-evaluation",
+        "label": "Evaluation Benchmarks and Leaderboards"
+      },
+      {
+        "id": "urn:ngm:class:evaluation-metric",
+        "label": "Evaluation Metric"
+      },
+      {
+        "id": "urn:ngm:class:llm-as-judge",
+        "label": "LLM-as-Judge"
+      },
+      {
+        "id": "urn:ngm:class:red-teaming",
+        "label": "Red-Teaming"
+      },
+      {
+        "id": "urn:ngm:class:capability-elicitation",
+        "label": "Capability Elicitation"
+      },
+      {
+        "id": "urn:ngm:class:safety-evaluation",
+        "label": "Safety Evaluation"
+      },
+      {
+        "id": "urn:ngm:class:human-preference-evaluation",
+        "label": "Human Preference Evaluation"
+      },
+      {
+        "id": "urn:ngm:class:alignment-evaluation",
+        "label": "Alignment Evaluation"
+      }
+    ],
     "requires": [
       {
         "id": "urn:ngm:class:labelled-data",
@@ -45,8 +78,24 @@
         "label": "Experiment Tracking"
       },
       {
-        "id": "urn:ngm:class:ground-truth",
-        "label": "Ground Truth"
+        "id": "urn:ngm:class:held-out-test-set",
+        "label": "Held-Out Test Set"
+      },
+      {
+        "id": "urn:ngm:class:human-oracle",
+        "label": "Human Oracle"
+      },
+      {
+        "id": "urn:ngm:class:calibration",
+        "label": "Calibration"
+      },
+      {
+        "id": "urn:ngm:class:prompt-sensitivity",
+        "label": "Prompt Sensitivity"
+      },
+      {
+        "id": "urn:ngm:class:ai-model-card",
+        "label": "Model Card"
       }
     ],
     "enables": [
@@ -67,8 +116,36 @@
         "label": "AI Governance"
       },
       {
-        "id": "urn:ngm:class:ai-safety-evaluation",
-        "label": "AI Safety Evaluation"
+        "id": "urn:ngm:class:ai-model-card",
+        "label": "Model Card"
+      },
+      {
+        "id": "urn:ngm:class:scalable-oversight",
+        "label": "Scalable Oversight"
+      },
+      {
+        "id": "urn:ngm:class:alignment-evaluation",
+        "label": "Alignment Evaluation"
+      },
+      {
+        "id": "urn:ngm:class:frontier-ai",
+        "label": "Frontier Model"
+      },
+      {
+        "id": "urn:ngm:class:ai-ethics",
+        "label": "AI Ethics"
+      },
+      {
+        "id": "urn:ngm:class:eval-factsheet",
+        "label": "Eval Factsheet"
+      },
+      {
+        "id": "urn:ngm:class:sandbagging",
+        "label": "Sandbagging"
+      },
+      {
+        "id": "urn:ngm:class:regulatory-compliance",
+        "label": "Regulatory Compliance"
       }
     ],
     "dependsOn": [
@@ -79,9 +156,42 @@
       {
         "id": "urn:ngm:class:machine-learning-discipline-pipeline",
         "label": "Machine Learning Pipeline"
+      },
+      {
+        "id": "urn:ngm:class:large-language-model",
+        "label": "Large Language Model"
+      },
+      {
+        "id": "urn:ngm:class:reinforcement-learning-from-human-feedback",
+        "label": "Reinforcement Learning from Human Feedback"
+      },
+      {
+        "id": "urn:ngm:class:reward-model",
+        "label": "Reward Model"
       }
     ],
-    "implements": [],
+    "implements": [
+      {
+        "id": "urn:ngm:class:elo-rating",
+        "label": "ELO Rating"
+      },
+      {
+        "id": "urn:ngm:class:bradley-terry-model",
+        "label": "Bradley-Terry Model"
+      },
+      {
+        "id": "urn:ngm:class:adversarial-testing",
+        "label": "Adversarial Evaluation"
+      },
+      {
+        "id": "urn:ngm:class:dynamic-evaluation",
+        "label": "Dynamic Evaluation"
+      },
+      {
+        "id": "urn:ngm:class:uncertainty-quantification",
+        "label": "Uncertainty Quantification"
+      }
+    ],
     "contrastsWith": [
       {
         "id": "urn:ngm:class:model-training",
@@ -90,6 +200,18 @@
       {
         "id": "urn:ngm:class:overfitting",
         "label": "Overfitting"
+      },
+      {
+        "id": "urn:ngm:class:benchmark-contamination",
+        "label": "Benchmark Contamination"
+      },
+      {
+        "id": "urn:ngm:class:benchmark-saturation",
+        "label": "Benchmark Saturation"
+      },
+      {
+        "id": "urn:ngm:class:goodhart-s-law",
+        "label": "Goodhart's Law"
       }
     ],
     "bridgesTo": [
@@ -134,6 +256,62 @@
       {
         "id": "urn:ngm:class:statistical-hypothesis-testing",
         "label": "Statistical Hypothesis Testing"
+      },
+      {
+        "id": "urn:ngm:class:mmlu",
+        "label": "MMLU"
+      },
+      {
+        "id": "urn:ngm:class:helm",
+        "label": "HELM"
+      },
+      {
+        "id": "urn:ngm:class:gpqa",
+        "label": "GPQA"
+      },
+      {
+        "id": "urn:ngm:class:aime",
+        "label": "AIME"
+      },
+      {
+        "id": "urn:ngm:class:swe-bench",
+        "label": "SWE-Bench"
+      },
+      {
+        "id": "urn:ngm:class:gaia-benchmark",
+        "label": "GAIA Benchmark"
+      },
+      {
+        "id": "urn:ngm:class:humanity-s-last-exam",
+        "label": "Humanity's Last Exam"
+      },
+      {
+        "id": "urn:ngm:class:livecodebench",
+        "label": "LiveCodeBench"
+      },
+      {
+        "id": "urn:ngm:class:chatbot-arena",
+        "label": "Chatbot Arena"
+      },
+      {
+        "id": "urn:ngm:class:mt-bench",
+        "label": "MT-Bench"
+      },
+      {
+        "id": "urn:ngm:class:arena-hard",
+        "label": "Arena-Hard"
+      },
+      {
+        "id": "urn:ngm:class:eleutherai-lm-evaluation-harness",
+        "label": "EleutherAI LM Evaluation Harness"
+      },
+      {
+        "id": "urn:ngm:class:inspect-framework",
+        "label": "Inspect Framework"
+      },
+      {
+        "id": "urn:ngm:class:uk-ai-safety-institute",
+        "label": "UK AI Security Institute"
       }
     ],
     "supports": [
@@ -144,6 +322,18 @@
       {
         "id": "urn:ngm:class:mlops",
         "label": "MLOps"
+      },
+      {
+        "id": "urn:ngm:class:ai-benchmark-epistemological-critique",
+        "label": "AI Benchmark Epistemological Critique"
+      },
+      {
+        "id": "urn:ngm:class:bias",
+        "label": "Bias"
+      },
+      {
+        "id": "urn:ngm:class:distribution-shift",
+        "label": "Distribution Shift"
       }
     ],
     "standardizedBy": [],
@@ -168,6 +358,38 @@
       {
         "id": "urn:ngm:class:bias-and-fairness",
         "label": "Bias and Fairness"
+      },
+      {
+        "id": "urn:ngm:class:ai-research-area",
+        "label": "AI Research Area"
+      },
+      {
+        "id": "urn:ngm:class:ai-safety",
+        "label": "AI Safety"
+      },
+      {
+        "id": "urn:ngm:class:bias",
+        "label": "Bias"
+      },
+      {
+        "id": "urn:ngm:class:ai-ethics",
+        "label": "AI Ethics"
+      },
+      {
+        "id": "urn:ngm:class:large-language-model",
+        "label": "Large Language Model"
+      },
+      {
+        "id": "urn:ngm:class:ai-benchmark-epistemological-critique",
+        "label": "AI Benchmark Epistemological Critique"
+      },
+      {
+        "id": "urn:ngm:class:prompt-sensitivity",
+        "label": "Prompt Sensitivity"
+      },
+      {
+        "id": "urn:ngm:class:task-complexity",
+        "label": "Task Complexity"
       }
     ]
   },
@@ -233,6 +455,10 @@
         "label": "Computational Infrastructure"
       },
       {
+        "id": "urn:ngm:class:neural-network-architecture",
+        "label": "Neural Network Architecture"
+      },
+      {
         "id": "urn:ngm:class:optimisation-algorithm",
         "label": "Optimisation Algorithm"
       },
@@ -245,19 +471,19 @@
         "label": "Neural Network"
       },
       {
-        "id": "urn:ngm:class:dataset-curation",
-        "label": "Dataset Curation"
+        "id": "urn:ngm:class:data-curation",
+        "label": "Data Curation"
       },
       {
         "id": "urn:ngm:class:gpu-compute",
         "label": "GPU Compute"
-      },
-      {
-        "id": "urn:ngm:class:gradient-descent",
-        "label": "Gradient Descent"
       }
     ],
     "enables": [
+      {
+        "id": "urn:ngm:class:adaptive-npcs",
+        "label": "Adaptive NPCs"
+      },
       {
         "id": "urn:ngm:class:autonomous-system",
         "label": "Autonomous Systems"
@@ -265,6 +491,10 @@
       {
         "id": "urn:ngm:class:computer-vision",
         "label": "Computer Vision"
+      },
+      {
+        "id": "urn:ngm:class:content-generation",
+        "label": "Content Generation"
       },
       {
         "id": "urn:ngm:class:deep-learning",
@@ -279,16 +509,8 @@
         "label": "Natural Language Processing"
       },
       {
-        "id": "urn:ngm:class:predictive-analytics",
-        "label": "Predictive Analytics"
-      },
-      {
-        "id": "urn:ngm:class:recommendation-system",
-        "label": "Recommendation System"
-      },
-      {
-        "id": "urn:ngm:class:decision-support",
-        "label": "Decision Support"
+        "id": "urn:ngm:class:personalized-experiences",
+        "label": "Personalized Experiences"
       }
     ],
     "dependsOn": [
@@ -379,6 +601,10 @@
         "label": "Association Rule Learning"
       },
       {
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
+      },
+      {
         "id": "urn:ngm:class:data-governance",
         "label": "Data Governance"
       },
@@ -401,10 +627,6 @@
       {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
-      },
-      {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
       }
     ],
     "uses": [
@@ -477,8 +699,8 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -509,10 +731,6 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
       },
@@ -527,10 +745,211 @@
       {
         "id": "urn:ngm:class:responsible-ai",
         "label": "Responsible AI"
+      },
+      {
+        "id": "urn:ngm:class:adversarial-machine-learning",
+        "label": "Adversarial Machine Learning"
       }
     ]
   },
-  "wikilinks": [],
+  "wikilinks": [
+    {
+      "slug": "benchmark-evaluation",
+      "label": "Benchmark Evaluation"
+    },
+    {
+      "slug": "evaluation-metric",
+      "label": "Evaluation Metric"
+    },
+    {
+      "slug": "benchmark-contamination",
+      "label": "Benchmark Contamination"
+    },
+    {
+      "slug": "benchmark-saturation",
+      "label": "Benchmark Saturation"
+    },
+    {
+      "slug": "human-preference-evaluation",
+      "label": "Human Preference Evaluation"
+    },
+    {
+      "slug": "llm-as-judge",
+      "label": "LLM-as-Judge"
+    },
+    {
+      "slug": "red-teaming",
+      "label": "Red-Teaming"
+    },
+    {
+      "slug": "capability-elicitation",
+      "label": "Capability Elicitation"
+    },
+    {
+      "slug": "dynamic-evaluation",
+      "label": "Dynamic Evaluation"
+    },
+    {
+      "slug": "mmlu",
+      "label": "MMLU"
+    },
+    {
+      "slug": "helm",
+      "label": "HELM"
+    },
+    {
+      "slug": "humanitys-last-exam",
+      "label": "Humanity's Last Exam"
+    },
+    {
+      "slug": "livecodebench",
+      "label": "LiveCodeBench"
+    },
+    {
+      "slug": "chatbot-arena",
+      "label": "Chatbot Arena"
+    },
+    {
+      "slug": "mt-bench",
+      "label": "MT-Bench"
+    },
+    {
+      "slug": "arena-hard",
+      "label": "Arena-Hard"
+    },
+    {
+      "slug": "goodharts-law",
+      "label": "Goodhart's Law"
+    },
+    {
+      "slug": "distribution-shift",
+      "label": "Distribution Shift"
+    },
+    {
+      "slug": "safety-evaluation",
+      "label": "Safety Evaluation"
+    },
+    {
+      "slug": "alignment-evaluation",
+      "label": "Alignment Evaluation"
+    },
+    {
+      "slug": "reward-model",
+      "label": "Reward Model"
+    },
+    {
+      "slug": "scalable-oversight",
+      "label": "Scalable Oversight"
+    },
+    {
+      "slug": "eval-factsheet",
+      "label": "Eval Factsheet"
+    },
+    {
+      "slug": "gaia-benchmark",
+      "label": "GAIA Benchmark"
+    },
+    {
+      "slug": "gpqa",
+      "label": "GPQA"
+    },
+    {
+      "slug": "aime",
+      "label": "AIME"
+    },
+    {
+      "slug": "swe-bench",
+      "label": "SWE-Bench"
+    },
+    {
+      "slug": "elo-rating",
+      "label": "ELO Rating"
+    },
+    {
+      "slug": "bradley-terry-model",
+      "label": "Bradley-Terry Model"
+    },
+    {
+      "slug": "prompt-sensitivity",
+      "label": "Prompt Sensitivity"
+    },
+    {
+      "slug": "automated-playtesting",
+      "label": "Automated Playtesting"
+    },
+    {
+      "slug": "reinforcement-learning-from-human-feedback",
+      "label": "RLHF"
+    },
+    {
+      "slug": "model-card",
+      "label": "Model Card"
+    },
+    {
+      "slug": "sandbagging",
+      "label": "Sandbagging"
+    },
+    {
+      "slug": "ai-safety",
+      "label": "AI Safety"
+    },
+    {
+      "slug": "large-language-models",
+      "label": "Large Language Models"
+    },
+    {
+      "slug": "ai-research-area",
+      "label": "AI Research Area"
+    },
+    {
+      "slug": "bias",
+      "label": "Bias"
+    },
+    {
+      "slug": "ai-ethics",
+      "label": "AI Ethics"
+    },
+    {
+      "slug": "ai-benchmark-epistemological-critique",
+      "label": "AI Benchmark Epistemological Critique"
+    },
+    {
+      "slug": "frontier-model",
+      "label": "Frontier Model"
+    },
+    {
+      "slug": "held-out-test-set",
+      "label": "Held-Out Test Set"
+    },
+    {
+      "slug": "calibration",
+      "label": "Calibration"
+    },
+    {
+      "slug": "uk-ai-security-institute",
+      "label": "UK AI Security Institute"
+    },
+    {
+      "slug": "inspect-framework",
+      "label": "Inspect Framework"
+    },
+    {
+      "slug": "eleutherai-lm-evaluation-harness",
+      "label": "EleutherAI LM Evaluation Harness"
+    },
+    {
+      "slug": "task-complexity",
+      "label": "Task Complexity"
+    },
+    {
+      "slug": "adversarial-evaluation",
+      "label": "Adversarial Evaluation"
+    },
+    {
+      "slug": "human-oracle",
+      "label": "Human Oracle"
+    }
+  ],
   "backlinks": [
     {
       "slug": "ade20-k",
@@ -541,8 +960,12 @@
       "label": "AGI Timelines"
     },
     {
-      "slug": "ai-model-development",
-      "label": "AI Model Development"
+      "slug": "ai-alignment",
+      "label": "AI Alignment"
+    },
+    {
+      "slug": "ai-development",
+      "label": "AI Development"
     },
     {
       "slug": "ai-model-inference-engine",
@@ -575,10 +998,6 @@
     {
       "slug": "algorithmic-bias",
       "label": "Algorithmic Bias"
-    },
-    {
-      "slug": "alignment",
-      "label": "Alignment"
     },
     {
       "slug": "applied-machine-learning",
@@ -633,8 +1052,32 @@
       "label": "Decision Tree"
     },
     {
+      "slug": "distribution-shift",
+      "label": "Distribution Shift"
+    },
+    {
+      "slug": "goodhart-s-law",
+      "label": "Goodhart's Law"
+    },
+    {
+      "slug": "helm",
+      "label": "HELM"
+    },
+    {
+      "slug": "imagenet",
+      "label": "ImageNet"
+    },
+    {
       "slug": "leaderboard",
       "label": "Leaderboard"
+    },
+    {
+      "slug": "metr",
+      "label": "METR"
+    },
+    {
+      "slug": "mmlu",
+      "label": "MMLU"
     },
     {
       "slug": "mean-absolute-error",
@@ -645,13 +1088,128 @@
       "label": "Model Performance"
     },
     {
+      "slug": "rouge",
+      "label": "ROUGE"
+    },
+    {
       "slug": "root-mean-square-error",
       "label": "Root Mean Square Error"
+    },
+    {
+      "slug": "swe-bench",
+      "label": "SWE-bench"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2211.09110"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://crfm.stanford.edu/2024/05/01/helm-mmlu.html"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2510.24450v1"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2403.04132"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2306.05685"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2606.19544v1"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2509.16941"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41586-025-09962-4"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arcprize.org/blog/arc-agi-3-launch"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://snorkel.ai/arc-agi-3-interactive-reasoning-benchmark/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.aisi.gov.uk/frontier-ai-trends-report"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://inspect.aisi.org.uk/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.aisi.gov.uk/blog/our-2025-year-in-review"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2608.07515v1"
+    },
+    {
+      "id": "15",
+      "rel": "standard",
+      "resource": "https://airc.nist.gov/airmf-resources/airmf/5-sec-core/"
+    },
+    {
+      "id": "16",
+      "rel": "standard",
+      "resource": "https://airc.nist.gov/docs/NIST_AI_RMF_to_ISO_IEC_42001_Crosswalk.pdf"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.enisa.europa.eu/sites/default/files/publications/Cybersecurity%20of%20AI%20and%20Standardisation.pdf"
+    },
+    {
+      "id": "18",
+      "rel": "standard",
+      "resource": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-55"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/guidelines-obligations-general-purpose-ai-providers"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/navigating-ai-act"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.europarl.europa.eu/legislative-train/package-digital-omnibus/file-digital-omnibus-on-ai"
+    }
+  ]
 }

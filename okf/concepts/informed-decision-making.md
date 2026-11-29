@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Informed decision-making
 resource: urn:ngm:class:informed-decision-making
-domain: ai
+domain: artificial-intelligence
 description: Informed decision-making is a cognitive and organisational process in which choices are grounded in accurate, relevant, and timely evidence rather than intuition, habit, or incomplete information. It encompasses the collection, analysis, and interpretation of data, the surfacing of relevant context through knowledge management systems, and the mitigation of cognitive biases that distort judgement.
 maturity: established
 quality: 0.8

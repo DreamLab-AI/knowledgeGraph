@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "ComfyUI Manager is a community-developed extension for the ComfyUI node-based image and video generation interface that provides an integrated package management system for discovering, installing, updating, and disabling custom nodes and their Python dependencies. It maintains a curated registry of available custom node repositories and model assets, resolves dependency conflicts, and enables reproducible workflow sharing by exporting workflow snapshots that encode all required node specifications. The extension also integrates model management features for downloading checkpoint, LoRA, VAE, and ControlNet files from external repositories, and performs missing-node detection when importing workflows created on other machines. As the de facto package manager for the ComfyUI ecosystem, it substantially lowers the barrier to extending the platform with community-developed preprocessing, sampling, and post-processing nodes.",
+  "definition": "ComfyUI Manager (ComfyUI-Manager) is the extension and Python package used to install, update, disable and remove custom nodes and models for the ComfyUI node-based generative-media interface. Created by the developer Dr.Lt.Data and now maintained by Comfy-Org, it provides a registry browser, missing-node detection for imported workflows, environment snapshots, a command-line tool and a tiered security policy. Since late 2025 it has been integrated into ComfyUI itself and ships by default with ComfyUI Desktop.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-application",
@@ -62,10 +62,6 @@
         "label": "Python Package Management"
       },
       {
-        "id": "urn:ngm:class:comfy-ui",
-        "label": "ComfyUI"
-      },
-      {
         "id": "urn:ngm:class:python",
         "label": "Python"
       }
@@ -98,8 +94,8 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:diffusion-models",
-        "label": "Diffusion Models"
+        "id": "urn:ngm:class:diffusion-model",
+        "label": "Diffusion Model"
       },
       {
         "id": "urn:ngm:class:python",
@@ -116,10 +112,6 @@
       {
         "id": "urn:ngm:class:py-torch",
         "label": "PyTorch"
-      },
-      {
-        "id": "urn:ngm:class:diffusion-model",
-        "label": "Diffusion Model"
       }
     ],
     "implements": [
@@ -140,10 +132,6 @@
       {
         "id": "urn:ngm:class:pip",
         "label": "pip"
-      },
-      {
-        "id": "urn:ngm:class:automatic-1111-web-ui",
-        "label": "AUTOMATIC1111 Stable Diffusion WebUI"
       }
     ],
     "bridgesTo": [],
@@ -161,15 +149,7 @@
         "label": "CivitAI"
       },
       {
-        "id": "urn:ngm:class:hugging-face-hub",
-        "label": "Hugging Face Hub"
-      },
-      {
-        "id": "urn:ngm:class:node-graph-visual-programming-interface",
-        "label": "Node-Based Programming"
-      },
-      {
-        "id": "urn:ngm:class:hugging-face-hub",
+        "id": "urn:ngm:class:hugging-face-model-hub",
         "label": "Hugging Face Hub"
       },
       {
@@ -219,15 +199,11 @@
         "label": "Face Restoration"
       },
       {
-        "id": "urn:ngm:class:lora",
-        "label": "LoRA"
-      },
-      {
         "id": "urn:ngm:class:real-esrgan",
         "label": "ESRGAN Upscaling"
       },
       {
-        "id": "urn:ngm:class:animatediff",
+        "id": "urn:ngm:class:temporal-motion-diffusion-adapter",
         "label": "AnimateDiff"
       },
       {
@@ -287,10 +263,6 @@
       {
         "id": "urn:ngm:class:comfy-node-registry",
         "label": "Comfy Node Registry"
-      },
-      {
-        "id": "urn:ngm:class:stable-diffusion",
-        "label": "Stable Diffusion"
       },
       {
         "id": "urn:ngm:class:comfy-cli",
@@ -401,6 +373,10 @@
         "label": "Training Data"
       },
       {
+        "id": "urn:ngm:class:code-review",
+        "label": "Code Review"
+      },
+      {
         "id": "urn:ngm:class:programming-paradigm",
         "label": "Programming Paradigm"
       },
@@ -409,12 +385,8 @@
         "label": "Software Design Pattern"
       },
       {
-        "id": "urn:ngm:class:agile-software-development",
-        "label": "Agile Methodology"
-      },
-      {
-        "id": "urn:ngm:class:code-review",
-        "label": "Code Review"
+        "id": "urn:ngm:class:software-engineering",
+        "label": "Software Engineering"
       }
     ],
     "enables": [
@@ -457,12 +429,30 @@
         "label": "Version Control"
       },
       {
+        "id": "urn:ngm:class:agile-software-development",
+        "label": "Agile Development"
+      },
+      {
         "id": "urn:ngm:class:cloud-computing",
         "label": "Cloud Computing"
       },
       {
         "id": "urn:ngm:class:containerisation",
         "label": "Containerisation"
+      },
+      {
+        "id": "urn:ngm:class:project-management",
+        "label": "Project Management"
+      }
+    ],
+    "implements": [
+      {
+        "id": "urn:ngm:class:devops",
+        "label": "DevOps"
+      },
+      {
+        "id": "urn:ngm:class:mlops",
+        "label": "MLOps"
       }
     ],
     "contrastsWith": [
@@ -497,20 +487,20 @@
         "label": "Telecollaboration"
       },
       {
-        "id": "urn:ngm:class:ai-code-generation",
-        "label": "AI Code Generation"
-      },
-      {
         "id": "urn:ngm:class:code-generation",
         "label": "AI Code Generation"
       },
       {
-        "id": "urn:ngm:class:machine-learning-engineering",
-        "label": "Machine Learning Engineering"
+        "id": "urn:ngm:class:data-governance",
+        "label": "Data Governance"
       },
       {
-        "id": "urn:ngm:class:security-engineering",
-        "label": "Security Engineering"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-engineering",
+        "label": "Machine Learning Engineering"
       }
     ],
     "uses": [
@@ -527,24 +517,24 @@
         "label": "Version Control"
       },
       {
+        "id": "urn:ngm:class:ai-development-tools",
+        "label": "AI Development Tools"
+      },
+      {
         "id": "urn:ngm:class:continuous-integration",
         "label": "Continuous Integration"
+      },
+      {
+        "id": "urn:ngm:class:empirical-experimental-design-tracking",
+        "label": "Experiment Tracking"
       },
       {
         "id": "urn:ngm:class:integrated-development-environment",
         "label": "Integrated Development Environment"
       },
       {
-        "id": "urn:ngm:class:programming-language",
-        "label": "Programming Language"
-      },
-      {
-        "id": "urn:ngm:class:software-development-process",
-        "label": "Software Development Process"
-      },
-      {
-        "id": "urn:ngm:class:containerisation",
-        "label": "Containerisation"
+        "id": "urn:ngm:class:machine-learning-discipline-pipeline",
+        "label": "Machine Learning Pipeline"
       }
     ],
     "supports": [
@@ -563,6 +553,10 @@
       {
         "id": "urn:ngm:class:software-supply-chain",
         "label": "Software Supply Chain"
+      },
+      {
+        "id": "urn:ngm:class:standards-conformance-testing",
+        "label": "Standards Conformance Testing"
       },
       {
         "id": "urn:ngm:class:fault-tolerance",
@@ -603,8 +597,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -639,16 +633,16 @@
         "label": "Reproducibility"
       },
       {
-        "id": "urn:ngm:class:software-development",
-        "label": "Software Development"
-      },
-      {
         "id": "urn:ngm:class:version-control",
         "label": "Version Control"
       },
       {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
+      },
+      {
+        "id": "urn:ngm:class:ai-technique",
+        "label": "AI Technique"
       }
     ]
   },
@@ -694,8 +688,8 @@
       "label": "Hugging Face"
     },
     {
-      "slug": "hugging-face-hub",
-      "label": "Hugging Face Hub"
+      "slug": "hugging-face-model-hub",
+      "label": "Hugging Face Model Hub"
     },
     {
       "slug": "civit-ai",
@@ -790,8 +784,8 @@
       "label": "AI Application"
     },
     {
-      "slug": "model-checkpoint",
-      "label": "Model Checkpoint"
+      "slug": "checkpoints",
+      "label": "Checkpoints"
     },
     {
       "slug": "variational-autoencoder",
@@ -904,5 +898,117 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://github.com/Comfy-Org/ComfyUI-Manager/blob/main/README.md"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://docs.comfy.org/registry/overview"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://docs.comfy.org/registry/publishing"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://docs.comfy.org/registry/specifications"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://github.com/Comfy-Org/ComfyUI-Manager/issues/3440"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://pypi.org/project/comfyui-manager/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://blog.comfy.org/p/meet-the-new-comfyui-manager"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://docs.comfy.org/manager/configuration"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://github.com/Comfy-Org/ComfyUI-Manager/blob/main/docs/en/cm-cli.md"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://pypi.org/project/comfy-cli/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://docs.comfy.org/comfy-cli/reference"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://docs.comfy.org/manager/install"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://vdf.ai/blog/is-comfyui-safe/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://github.com/Comfy-Org/ComfyUI-Manager/blob/manager-v4/CHANGELOG.md"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://docs.comfy.org/manager/troubleshooting"
+    },
+    {
+      "id": "16",
+      "rel": "standard",
+      "resource": "https://nvd.nist.gov/vuln/detail/cve-2025-67303"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://docs.byteplus.com/en/docs/byteplus-security-bulletins/CVE-2025-67303"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://censys.com/blog/comfyui-servers-cryptomining-proxy-botnet"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://cirt.gov.jm/index.php/advisory/exposed-comfyui-instances-targeted-botnet-campaign-cryptocurrency-mining-and-proxy"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://blog.kingsclaw.org/malicious-comfyui-custom-nodes-rat-cryptominer-supply-chain-attack/"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://techcrunch.com/2026/04/24/comfyui-hits-500m-valuation-as-creators-seek-more-control-over-ai-generated-media/"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://www.compuserve.com/tech/story/0022/20260424/9696700.htm"
+    }
+  ]
 }

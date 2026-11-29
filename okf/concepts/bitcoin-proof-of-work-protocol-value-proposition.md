@@ -4,7 +4,7 @@ type: Class
 title: Bitcoin Value Proposition
 resource: urn:ngm:class:bitcoin-proof-of-work-protocol-value-proposition
 domain: blockchain
-description: Bitcoin Value Proposition is the aggregate set of economic, monetary, and philosophical arguments that justify holding, using, or building on Bitcoin as a distinct and superior form of money, property, or network infrastructure.
+description: "The Bitcoin value proposition is the set of monetary, economic and political arguments for holding or using Bitcoin: that a fixed-supply, permissionless digital asset can act as sound money, a store of value, a hedge against currency debasement and a means of payment outside intermediaries. Its strength varies by frame and by period, and the 2025 to 2026 market tested several of the claims."
 maturity: established
 quality: 0.52
 is-a:
@@ -17,7 +17,7 @@ is-a:
   - urn:ngm:class:economic-philosophy
 hasPart:
   - urn:ngm:class:supply-cap
-  - urn:ngm:class:block-reward-halving
+  - urn:ngm:class:bitcoin-proof-of-work-protocol-halving
   - urn:ngm:class:financial-sovereignty
   - urn:ngm:class:hyperbitcoinization
   - urn:ngm:class:inflation-hedge
@@ -27,7 +27,6 @@ hasPart:
   - urn:ngm:class:censorship-resistance
   - urn:ngm:class:lightning-network
   - urn:ngm:class:digital-scarcity
-  - urn:ngm:class:supply-cap
   - urn:ngm:class:proof-of-work-security
 requires:
   - urn:ngm:class:bitcoin-proof-of-work-protocol-network
@@ -37,7 +36,6 @@ requires:
   - urn:ngm:class:proof-of-work
   - urn:ngm:class:open-source-protocol
   - urn:ngm:class:bitcoin-miners
-  - urn:ngm:class:full-node
 enables:
   - urn:ngm:class:ai-agent-payments
   - urn:ngm:class:censorship-resistant-payments
@@ -50,8 +48,6 @@ enables:
   - urn:ngm:class:strategic-bitcoin-reserve
   - urn:ngm:class:store-of-value
   - urn:ngm:class:corporate-treasury-strategy
-  - urn:ngm:class:strategic-bitcoin-reserve
-  - urn:ngm:class:ai-agent-payments
   - urn:ngm:class:rural-electrification-subsidy
 dependsOn:
   - urn:ngm:class:bitcoin-proof-of-work-protocol
@@ -60,7 +56,7 @@ dependsOn:
   - urn:ngm:class:nakamoto-consensus
   - urn:ngm:class:global-internet-infrastructure
   - urn:ngm:class:cryptographic-hash-function
-  - urn:ngm:class:asic-hardware
+  - urn:ngm:class:asic
 implements:
   - urn:ngm:class:austrian-economics
   - urn:ngm:class:bitcoin-proof-of-work-protocol-standard
@@ -69,7 +65,6 @@ implements:
   - urn:ngm:class:mises-regression-theorem
   - urn:ngm:class:hayek-denationalisation
   - urn:ngm:class:gresham-s-law
-  - urn:ngm:class:bitcoin-proof-of-work-protocol-standard
 contrastsWith:
   - urn:ngm:class:fiat-currency
   - urn:ngm:class:central-bank-digital-currency
@@ -83,14 +78,12 @@ contrastsWith:
 uses:
   - urn:ngm:class:cold-storage
   - urn:ngm:class:l-402
-  - urn:ngm:class:multisignature-wallets
+  - urn:ngm:class:multi-signature-wallet
   - urn:ngm:class:self-custody
   - urn:ngm:class:spot-bitcoin-etf
   - urn:ngm:class:x-402
   - urn:ngm:class:bitcoin-proof-of-work-protocol-etf
   - urn:ngm:class:lightning-network
-  - urn:ngm:class:self-custody
-  - urn:ngm:class:spot-bitcoin-etfs
   - urn:ngm:class:corporate-treasury-reserve
 supports:
   - urn:ngm:class:black-rock-bitcoin-etf
@@ -101,6 +94,7 @@ supports:
   - urn:ngm:class:human-rights-foundation-bitcoin-fund
   - urn:ngm:class:gridless
   - urn:ngm:class:bitcoin-standard-adoption
+  - urn:ngm:class:human-rights
 standardizedBy:
   - urn:ngm:class:bitcoin-proof-of-work-protocol-improvement-proposals
   - urn:ngm:class:bitcoin-proof-of-work-protocol-whitepaper
@@ -110,19 +104,18 @@ standardizedBy:
 relatedTo:
   - urn:ngm:class:austrian-economics
   - urn:ngm:class:black-rock-bitcoin-etf
-  - urn:ngm:class:block-reward-halving
+  - urn:ngm:class:bitcoin-proof-of-work-protocol-halving
   - urn:ngm:class:digital-gold
   - urn:ngm:class:hyperbitcoinization
   - urn:ngm:class:lindy-effect
   - urn:ngm:class:network-effects
-  - urn:ngm:class:sound-money
   - urn:ngm:class:bitcoin-proof-of-work-protocol-mining
   - urn:ngm:class:micro-strategy
   - urn:ngm:class:financial-nihilism
   - urn:ngm:class:stock-to-flow-model
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:00:54Z"}
 ---
 
 # Bitcoin Value Proposition
 
-Bitcoin Value Proposition is the aggregate set of economic, monetary, and philosophical arguments that justify holding, using, or building on Bitcoin as a distinct and superior form of money, property, or network infrastructure.
+The Bitcoin value proposition is the set of monetary, economic and political arguments for holding or using Bitcoin: that a fixed-supply, permissionless digital asset can act as sound money, a store of value, a hedge against currency debasement and a means of payment outside intermediaries. Its strength varies by frame and by period, and the 2025 to 2026 market tested several of the claims.

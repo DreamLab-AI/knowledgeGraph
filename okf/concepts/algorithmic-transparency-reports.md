@@ -4,7 +4,7 @@ type: Class
 title: Algorithmic Transparency Reports
 resource: urn:ngm:class:algorithmic-transparency-reports
 domain: artificial-intelligence
-description: Algorithmic Transparency Reports are periodic public disclosures that document AI system characteristics, performance metrics, governance practices, and accountability mechanisms, enabling external stakeholders, regulators, and affected communities to scrutinise how algorithmic decision-making systems operate and impact individuals. Core sections include system purpose and deployment scope, disagg
+description: "An algorithmic transparency report is a structured public disclosure in which an organisation describes an automated or AI-assisted decision system: its purpose, data, performance, oversight and known risks. Some are mandated by law, such as those under the EU Digital Services Act or the UK Algorithmic Transparency Recording Standard, and others are voluntary. They let regulators, researchers and "
 maturity: established
 quality: 0
 is-a:
@@ -84,21 +84,19 @@ standardizedBy:
 partOf:
   - urn:ngm:class:ai-governance-framework
   - urn:ngm:class:algorithmic-accountability
-  - urn:ngm:class:trustworthy-ai-framework
+  - urn:ngm:class:trustworthy-ai
 relatedTo:
-  - urn:ngm:class:redress-procedure
+  - urn:ngm:class:redress-mechanism
   - urn:ngm:class:diversity-non-discrimination-and-fairness
   - urn:ngm:class:human-oversight
   - urn:ngm:class:risk-assessment
-  - urn:ngm:class:algorithmic-transparency
   - urn:ngm:class:algorithmic-transparency-index
   - urn:ngm:class:ai-impact-assessment
-  - urn:ngm:class:ai-ethics
   - urn:ngm:class:ai-now-institute
   - urn:ngm:class:explainable-ai
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:48:39Z"}
 ---
 
 # Algorithmic Transparency Reports
 
-Algorithmic Transparency Reports are periodic public disclosures that document AI system characteristics, performance metrics, governance practices, and accountability mechanisms, enabling external stakeholders, regulators, and affected communities to scrutinise how algorithmic decision-making systems operate and impact individuals. Core sections include system purpose and deployment scope, disaggregated performance and fairness metrics, bias and disparate-impact analyses, data governance practices, explainability provisions, incident and remediation records, and stakeholder engagement summaries. Reports balance transparency objectives against proprietary-information protection and adversarial-exploitation risks, and align with requirements in EU AI Act Article 13 (high-risk system transparency), Platform-to-Business Regulation disclosure obligations, and voluntary civil-society commitments led by organisations such as the AI Now Institute.
+An algorithmic transparency report is a structured public disclosure in which an organisation describes an automated or AI-assisted decision system: its purpose, data, performance, oversight and known risks. Some are mandated by law, such as those under the EU Digital Services Act or the UK Algorithmic Transparency Recording Standard, and others are voluntary. They let regulators, researchers and affected people scrutinise systems that would otherwise be opaque, and they are weakest where formats are inconsistent.

@@ -28,16 +28,12 @@
   "relationships": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:automated-testing",
+        "id": "urn:ngm:class:test-automation",
         "label": "Automated Testing Engine"
       },
       {
         "id": "urn:ngm:class:compliance-dashboard",
         "label": "Compliance Dashboard"
-      },
-      {
-        "id": "urn:ngm:class:automated-testing",
-        "label": "Automated Testing Engine"
       },
       {
         "id": "urn:ngm:class:wcag-validator",
@@ -50,16 +46,12 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:testing",
+        "id": "urn:ngm:class:software-testing",
         "label": "Testing Framework"
       },
       {
-        "id": "urn:ngm:class:accessibility-standards",
-        "label": "Accessibility Standards"
-      },
-      {
-        "id": "urn:ngm:class:testing",
-        "label": "Testing Framework"
+        "id": "urn:ngm:class:accessibility-standard",
+        "label": "Accessibility Standard"
       },
       {
         "id": "urn:ngm:class:user-interface-analyzer",
@@ -90,8 +82,8 @@
         "label": "WCAG Guidelines"
       },
       {
-        "id": "urn:ngm:class:xr-accessibility-standards",
-        "label": "XR Accessibility Standards"
+        "id": "urn:ngm:class:accessibility-standard",
+        "label": "Accessibility Standard"
       },
       {
         "id": "urn:ngm:class:testing-protocol",
@@ -110,10 +102,6 @@
     "supports": [],
     "standardizedBy": [],
     "partOf": [
-      {
-        "id": "urn:ngm:class:quality-assurance",
-        "label": "Quality Assurance Toolchain"
-      },
       {
         "id": "urn:ngm:class:quality-assurance",
         "label": "Quality Assurance Toolchain"
@@ -234,8 +222,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",
@@ -463,13 +451,13 @@
     {
       "slug": "ai-governance-and-ethics",
       "label": "TrustAndGovernanceDomain"
-    },
-    {
-      "slug": "xr-accessibility-standards",
-      "label": "XR Accessibility Standards"
     }
   ],
   "backlinks": [
+    {
+      "slug": "alternative-text",
+      "label": "Alternative Text"
+    },
     {
       "slug": "assistive-technology-integration",
       "label": "Assistive Technology Integration"

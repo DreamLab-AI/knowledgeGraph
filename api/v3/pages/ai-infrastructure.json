@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "AI Infrastructure is the integrated ensemble of hardware, software, data systems, and operational tooling required to develop, train, deploy, monitor, and govern artificial intelligence and machine learning workloads at scale. It spans physical compute resources such as GPU and TPU clusters, networking fabrics, and storage systems through to cloud-managed AI platforms, model-serving runtimes, data pipelines, and MLOps toolchains. Unlike general-purpose computing infrastructure, AI Infrastructure is specifically optimised for tensor operations, distributed parallel training, high-throughput vector data ingestion, and low-latency inference serving. It constitutes the production backbone that determines the cost, velocity, reliability, and scalability of AI system development cycles.",
+  "definition": "AI Infrastructure is the combined hardware, software and facilities used to build, train, deploy and operate artificial intelligence systems at scale. It comprises accelerator clusters, high-bandwidth networks, storage and data systems, container orchestration, model-serving runtimes, lifecycle tooling, and the data centres, power and cooling that sustain them. It differs from general-purpose computing in being organised around massively parallel tensor arithmetic and the movement of very large volumes of data between accelerators.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:digital-infrastructure",
@@ -123,10 +123,6 @@
       {
         "id": "urn:ngm:class:gpu-computing",
         "label": "Accelerated Computing"
-      },
-      {
-        "id": "urn:ngm:class:gpu-computing",
-        "label": "Accelerated Computing"
       }
     ],
     "supports": [
@@ -141,10 +137,6 @@
       {
         "id": "urn:ngm:class:artificial-intelligence",
         "label": "Artificial Intelligence"
-      },
-      {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
       }
     ],
     "standardizedBy": [],
@@ -261,8 +253,8 @@
         "label": "Cloud Computing"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:orchestration",
@@ -341,6 +333,10 @@
       {
         "id": "urn:ngm:class:serverless-architecture",
         "label": "Serverless Computing"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -379,8 +375,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -458,6 +454,10 @@
       "label": "External AI Harness"
     },
     {
+      "slug": "inference-orchestration-system",
+      "label": "Inference Orchestration System"
+    },
+    {
       "slug": "internal-ai-harness",
       "label": "Internal AI Harness"
     },
@@ -486,5 +486,87 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.nvidia.com/en-us/data-center/vera-rubin-nvl72/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Vera-Rubin-Ramps-Into-Full-Production-to-Power-Agentic-AI-Factories-Worldwide/default.aspx"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.tomshardware.com/tech-industry/semiconductors/custom-ai-asics-examined-from-broadcom-to-mtia?type=AI"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://ualinkconsortium.org/specification/"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "http://blog.aks.azure.com/2025/12/05/kubernetes-ai-conformance-aks"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.infoq.com/news/2025/12/cncf-kubernetes-ai-conformance/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://kubernetes.io/blog/2026/10/29/sig-arch-ai-conformance-2026/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2309.06180"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.datacentres.com/guides/hyperscaler-capex-trends"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.ubp.com/en/news-insights/newsroom/financing-the-ai-build-out"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.iea.org/reports/energy-and-ai/executive-summary"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.osti.gov/biblio/3374245"
+    },
+    {
+      "id": "14",
+      "rel": "standard",
+      "resource": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/eu-ai-act-implementation-timeline"
+    },
+    {
+      "id": "15",
+      "rel": "standard",
+      "resource": "https://www.europarl.europa.eu/legislative-train/spotlight-Simplification%202024-2029/file-digital-omnibus-on-ai"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.cncf.io/blog/2026/08/27/building-an-ai-factory-on-kubernetes/"
+    }
+  ]
 }

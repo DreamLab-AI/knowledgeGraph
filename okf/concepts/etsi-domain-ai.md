@@ -4,12 +4,11 @@ type: Class
 title: ETSI Domain AI
 resource: urn:ngm:class:etsi-domain-ai
 domain: artificial-intelligence
-description: Domain marker concept for categorising metaverse components related to artificial intelligence, machine learning, and computational intelligence capabilities.
+description: ETSI Domain AI is the classification marker in the [[ETSI Domain Taxonomy]] that groups work items of the European Telecommunications Standards Institute whose defining characteristic is artificial intelligence. It is not a standard itself. It indexes the AI-related output of several ETSI groups, for network management, edge computing, AI security and automation, and connects that output to adjace
 maturity: established
 quality: 0.35
 is-a:
   - urn:ngm:class:ai-research-area
-  - urn:ngm:class:computationandintelligencedomain
   - urn:ngm:class:standardisation-domain-concept
 hasPart:
   - urn:ngm:class:etsi-domain-ai-creative-media
@@ -33,7 +32,6 @@ enables:
   - urn:ngm:class:harmonised-standards-navigation
   - urn:ngm:class:cross-domain-applicability
 dependsOn:
-  - urn:ngm:class:computationandintelligencedomain
   - urn:ngm:class:etsi-domain-taxonomy
   - urn:ngm:class:machine-learning
   - urn:ngm:class:technical-committee
@@ -62,7 +60,7 @@ uses:
   - urn:ngm:class:semantic-web
 supports:
   - urn:ngm:class:eu-ai-act
-  - urn:ngm:class:harmonised-standards
+  - urn:ngm:class:harmonised-standard
   - urn:ngm:class:ai-governance-framework
   - urn:ngm:class:interoperability
   - urn:ngm:class:ai-regulation
@@ -79,16 +77,16 @@ relatedTo:
   - urn:ngm:class:cen-cenelec
   - urn:ngm:class:ai-governance
   - urn:ngm:class:federated-learning
-  - urn:ngm:class:etsi-arf-010
+  - urn:ngm:class:etsi-gr-arf-010
   - urn:ngm:class:etsi-gr-arf-012
   - urn:ngm:class:etsi-eni-008
   - urn:ngm:class:etsi-gr-mec-032
   - urn:ngm:class:ai-governance-maturity-model
   - urn:ngm:class:machine-learning-discipline-framework
   - urn:ngm:class:computational-intelligence
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # ETSI Domain AI
 
-Domain marker concept for categorising metaverse components related to artificial intelligence, machine learning, and computational intelligence capabilities.
+ETSI Domain AI is the classification marker in the [[ETSI Domain Taxonomy]] that groups work items of the European Telecommunications Standards Institute whose defining characteristic is artificial intelligence. It is not a standard itself. It indexes the AI-related output of several ETSI groups, for network management, edge computing, AI security and automation, and connects that output to adjacent domains and to European regulation of AI.

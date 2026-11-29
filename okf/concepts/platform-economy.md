@@ -14,7 +14,7 @@ hasPart:
   - urn:ngm:class:platform-governance
 requires:
   - urn:ngm:class:digital-infrastructure
-  - urn:ngm:class:application-programming-interface
+  - urn:ngm:class:api
 enables:
   - urn:ngm:class:digital-marketplace
   - urn:ngm:class:nft-marketplace

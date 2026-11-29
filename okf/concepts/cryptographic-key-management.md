@@ -22,7 +22,7 @@ enables:
   - urn:ngm:class:encryption
   - urn:ngm:class:authentication
 dependsOn:
-  - urn:ngm:class:cryptographic-keys
+  - urn:ngm:class:cryptographic-key
   - urn:ngm:class:private-key
 implements:
   - urn:ngm:class:nist-sp-800-57
@@ -31,7 +31,7 @@ contrastsWith:
   - urn:ngm:class:password-management
 bridgesTo:
   - urn:ngm:class:blockchain
-  - urn:ngm:class:ai-agent-system
+  - urn:ngm:class:ai-agent
 uses:
   - urn:ngm:class:key-derivation-function
   - urn:ngm:class:secure-enclave

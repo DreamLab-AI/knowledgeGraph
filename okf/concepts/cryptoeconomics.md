@@ -23,7 +23,7 @@ bridgesTo:
   - urn:ngm:class:game-theory
   - urn:ngm:class:economic-security
 uses:
-  - urn:ngm:class:token-economics
+  - urn:ngm:class:tokenomics
   - urn:ngm:class:tokenomics
 supports:
   - urn:ngm:class:decentralised-finance

@@ -80,10 +80,6 @@
       {
         "id": "urn:ngm:class:etl-pipeline",
         "label": "ETL"
-      },
-      {
-        "id": "urn:ngm:class:etl-pipeline",
-        "label": "ETL"
       }
     ],
     "implements": [],
@@ -137,10 +133,6 @@
       {
         "id": "urn:ngm:class:data-warehouse",
         "label": "Data Warehouse"
-      },
-      {
-        "id": "urn:ngm:class:decision-support",
-        "label": "Decision Support Systems"
       }
     ],
     "standardizedBy": [
@@ -240,8 +232,8 @@
         "label": "Data Storage"
       },
       {
-        "id": "urn:ngm:class:database-system",
-        "label": "Database System"
+        "id": "urn:ngm:class:database",
+        "label": "Database"
       },
       {
         "id": "urn:ngm:class:etl-pipeline",
@@ -308,12 +300,12 @@
         "label": "Distributed Collaboration"
       },
       {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
       },
       {
-        "id": "urn:ngm:class:spatial-computing",
-        "label": "Spatial Computing"
+        "id": "urn:ngm:class:robotics",
+        "label": "Robotics"
       }
     ],
     "contrastsWith": [
@@ -360,6 +352,12 @@
         "label": "Digital Twin"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:ai-infrastructure",
@@ -396,8 +394,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -471,20 +469,28 @@
       "label": "Concept Drift"
     },
     {
-      "slug": "data-pipeline",
-      "label": "Data Pipeline"
+      "slug": "data-curation",
+      "label": "Data Curation"
     },
     {
-      "slug": "dataset-curation",
-      "label": "Dataset Curation"
+      "slug": "data-pipeline",
+      "label": "Data Pipeline"
     },
     {
       "slug": "dataset",
       "label": "Dataset"
     },
     {
+      "slug": "distribution-shift",
+      "label": "Distribution Shift"
+    },
+    {
       "slug": "entity-resolution",
       "label": "Entity Resolution"
+    },
+    {
+      "slug": "knowledge-work-augmentation",
+      "label": "Knowledge Work Augmentation"
     },
     {
       "slug": "master-data-management",
@@ -493,6 +499,10 @@
     {
       "slug": "metadata-management",
       "label": "Metadata Management"
+    },
+    {
+      "slug": "supervisory-technology",
+      "label": "Supervisory Technology"
     }
   ],
   "reviewBinding": {

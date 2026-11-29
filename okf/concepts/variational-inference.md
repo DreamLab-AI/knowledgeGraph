@@ -14,14 +14,12 @@ requires:
   - urn:ngm:class:kullback-leibler-divergence
   - urn:ngm:class:evidence-lower-bound
   - urn:ngm:class:graphical-model
-  - urn:ngm:class:graphical-model
 enables:
   - urn:ngm:class:variational-autoencoder
   - urn:ngm:class:generative-model
   - urn:ngm:class:probabilistic-programming
   - urn:ngm:class:latent-diffusion
   - urn:ngm:class:amortised-inference
-  - urn:ngm:class:latent-diffusion
 contrastsWith:
   - urn:ngm:class:markov-chain-monte-carlo
   - urn:ngm:class:expectation-propagation
@@ -33,7 +31,7 @@ uses:
   - urn:ngm:class:reparameterisation-trick
   - urn:ngm:class:stochastic-gradient-descent
   - urn:ngm:class:mean-field-approximation
-  - urn:ngm:class:normalising-flows
+  - urn:ngm:class:normalising-flow
 relatedTo:
   - urn:ngm:class:deep-learning
   - urn:ngm:class:latent-variable-model

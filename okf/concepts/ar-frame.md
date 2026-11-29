@@ -4,7 +4,7 @@ type: Class
 title: AR Frame
 resource: urn:ngm:class:ar-frame
 domain: spatial-computing
-description: An AR Frame is a head-worn optical see-through augmented reality platform integrating a transparent or semi-transparent microdisplay (typically a microOLED, LCoS, or holographic waveguide projecting 480p-1080p imagery onto a combiner lens of 20°-50° diagonal field-of-view), onboard processing (AR...
+description: An AR frame is a pair of glasses-shaped, head-worn devices that overlay digital imagery on the wearer's direct view of the world. Light from a miniature display is steered into the eye through a transparent combiner such as a waveguide, prism or birdbath mirror, while onboard cameras, inertial sensors and a small processor, usually backed by a phone and cloud AI, supply tracking and context. The t
 maturity: established
 quality: 0.52
 is-a:
@@ -25,16 +25,13 @@ hasPart:
   - urn:ngm:class:world-facing-camera
   - urn:ngm:class:onboard-soc
   - urn:ngm:class:battery
-  - urn:ngm:class:eye-tracking
 requires:
-  - urn:ngm:class:imu-sensors
+  - urn:ngm:class:inertial-measurement-unit
   - urn:ngm:class:power-management
-  - urn:ngm:class:slam
+  - urn:ngm:class:simultaneous-localisation-and-mapping
   - urn:ngm:class:wireless-connectivity
   - urn:ngm:class:edge-computing
   - urn:ngm:class:optical-display
-  - urn:ngm:class:imu-sensors
-  - urn:ngm:class:slam
 enables:
   - urn:ngm:class:persistent-content-anchoring
   - urn:ngm:class:remote-assistance
@@ -43,7 +40,6 @@ enables:
   - urn:ngm:class:hands-free-interaction
   - urn:ngm:class:environmental-awareness
   - urn:ngm:class:heads-up-display
-  - urn:ngm:class:remote-assistance
 dependsOn:
   - urn:ngm:class:computer-vision
   - urn:ngm:class:inertial-navigation
@@ -53,10 +49,8 @@ dependsOn:
 implements:
   - urn:ngm:class:foveated-rendering
   - urn:ngm:class:xr-runtime-environment
-  - urn:ngm:class:slam
+  - urn:ngm:class:simultaneous-localisation-and-mapping
   - urn:ngm:class:sensor-fusion
-  - urn:ngm:class:xr-runtime-environment
-  - urn:ngm:class:slam
   - urn:ngm:class:late-stage-reprojection
 contrastsWith:
   - urn:ngm:class:virtual-reality-headset
@@ -69,9 +63,7 @@ uses:
   - urn:ngm:class:waveguide-optics
   - urn:ngm:class:micro-oled-display
   - urn:ngm:class:birdbath-optics
-  - urn:ngm:class:microoled-display
   - urn:ngm:class:microled-display
-  - urn:ngm:class:waveguide-optics
   - urn:ngm:class:snapdragon-ar-soc
   - urn:ngm:class:wi-fi-6
 supports:
@@ -97,10 +89,9 @@ relatedTo:
   - urn:ngm:class:metaverse
   - urn:ngm:class:mixed-reality
   - urn:ngm:class:spatial-computing
-  - urn:ngm:class:spatial-computing-paradigm
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T01:15:00Z"}
 ---
 
 # AR Frame
 
-An AR Frame is a head-worn optical see-through augmented reality platform integrating a transparent or semi-transparent microdisplay (typically a microOLED, LCoS, or holographic waveguide projecting 480p-1080p imagery onto a combiner lens of 20°-50° diagonal field-of-view), onboard processing (AR...
+An AR frame is a pair of glasses-shaped, head-worn devices that overlay digital imagery on the wearer's direct view of the world. Light from a miniature display is steered into the eye through a transparent combiner such as a waveguide, prism or birdbath mirror, while onboard cameras, inertial sensors and a small processor, usually backed by a phone and cloud AI, supply tracking and context. The term covers products from monocular heads-up displays to wide-field binocular AR eyewear, and is also the name of the open-source Brilliant Labs Frame.

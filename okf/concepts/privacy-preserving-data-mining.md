@@ -11,7 +11,7 @@ is-a:
   - urn:ngm:class:ai-governance-and-ethics
 requires:
   - urn:ngm:class:differential-privacy
-  - urn:ngm:class:secure-multi-party-computation
+  - urn:ngm:class:multi-party-computation
 enables:
   - urn:ngm:class:privacy
   - urn:ngm:class:data-sharing

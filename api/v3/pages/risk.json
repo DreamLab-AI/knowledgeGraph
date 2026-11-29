@@ -82,8 +82,8 @@
         "label": "Data Quality"
       },
       {
-        "id": "urn:ngm:class:model-robustness",
-        "label": "Model Robustness"
+        "id": "urn:ngm:class:robustness",
+        "label": "Robustness"
       }
     ],
     "implements": [],
@@ -137,8 +137,8 @@
         "label": "Uncertainty"
       },
       {
-        "id": "urn:ngm:class:threat-model",
-        "label": "Threat Model"
+        "id": "urn:ngm:class:threat-modelling",
+        "label": "Threat Modelling"
       },
       {
         "id": "urn:ngm:class:explainability",
@@ -169,10 +169,6 @@
         "label": "AI Ethics"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
-      },
-      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
       },
@@ -191,6 +187,10 @@
       {
         "id": "urn:ngm:class:algorithmic-accountability",
         "label": "Algorithmic Accountability"
+      },
+      {
+        "id": "urn:ngm:class:fairness",
+        "label": "Fairness"
       }
     ],
     "requires": [
@@ -257,8 +257,8 @@
         "label": "AI Governance Framework"
       },
       {
-        "id": "urn:ngm:class:ai-transparency-framework",
-        "label": "Ai Transparency Framework"
+        "id": "urn:ngm:class:transparency",
+        "label": "Transparency"
       },
       {
         "id": "urn:ngm:class:ai-governance",
@@ -292,6 +292,10 @@
     {
       "slug": "data-breach",
       "label": "Data Breach"
+    },
+    {
+      "slug": "liability",
+      "label": "Liability"
     },
     {
       "slug": "third-party-vulnerability",

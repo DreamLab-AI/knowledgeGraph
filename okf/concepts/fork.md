@@ -24,7 +24,7 @@ contrastsWith:
   - urn:ngm:class:merge
   - urn:ngm:class:backward-compatibility
 bridgesTo:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
 uses:
   - urn:ngm:class:cryptographic-hash
 relatedTo:

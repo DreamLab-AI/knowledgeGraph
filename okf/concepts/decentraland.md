@@ -14,9 +14,8 @@ hasPart:
 requires:
   - urn:ngm:class:ethereum
   - urn:ngm:class:smart-contract
-  - urn:ngm:class:non-fungible-token
+  - urn:ngm:class:nft
   - urn:ngm:class:cryptocurrency-wallet
-  - urn:ngm:class:ethereum
 enables:
   - urn:ngm:class:asset-tokenisation
   - urn:ngm:class:social-vr

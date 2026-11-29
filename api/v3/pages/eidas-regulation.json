@@ -254,12 +254,12 @@
         "label": "GDPR Compliance"
       },
       {
-        "id": "urn:ngm:class:disclosure-requirements",
-        "label": "Disclosure Requirements"
+        "id": "urn:ngm:class:compliance",
+        "label": "Compliance Obligations"
       },
       {
-        "id": "urn:ngm:class:enforcement-mechanism",
-        "label": "Enforcement Mechanism"
+        "id": "urn:ngm:class:disclosure-requirements",
+        "label": "Disclosure Requirements"
       }
     ],
     "requires": [
@@ -284,19 +284,23 @@
         "label": "Compliance"
       },
       {
+        "id": "urn:ngm:class:data-governance",
+        "label": "Data Governance"
+      },
+      {
         "id": "urn:ngm:class:know-your-customer",
         "label": "Know Your Customer"
       },
       {
         "id": "urn:ngm:class:licensing",
         "label": "Licensing"
-      },
-      {
-        "id": "urn:ngm:class:interpretability",
-        "label": "Interpretability"
       }
     ],
     "enables": [
+      {
+        "id": "urn:ngm:class:accountability",
+        "label": "Accountability"
+      },
       {
         "id": "urn:ngm:class:consumer-protection",
         "label": "Consumer Protection"
@@ -312,10 +316,6 @@
       {
         "id": "urn:ngm:class:market-integrity",
         "label": "Market Integrity"
-      },
-      {
-        "id": "urn:ngm:class:accountability",
-        "label": "Accountability"
       },
       {
         "id": "urn:ngm:class:ai-governance-framework",
@@ -336,6 +336,14 @@
         "label": "Legal Jurisdiction"
       },
       {
+        "id": "urn:ngm:class:legal-system",
+        "label": "Legal System"
+      },
+      {
+        "id": "urn:ngm:class:standards",
+        "label": "Standards"
+      },
+      {
         "id": "urn:ngm:class:supervisory-authority",
         "label": "Supervisory Authority"
       },
@@ -354,20 +362,24 @@
       {
         "id": "urn:ngm:class:responsible-ai-principles",
         "label": "Responsible AI Principles"
-      },
-      {
-        "id": "urn:ngm:class:jurisdiction",
-        "label": "Jurisdiction"
       }
     ],
     "implements": [
       {
-        "id": "urn:ngm:class:eu-mi-ca-regulation",
-        "label": "EU MiCA Regulation"
-      },
-      {
         "id": "urn:ngm:class:genius-act",
         "label": "GENIUS Act"
+      },
+      {
+        "id": "urn:ngm:class:international-agreements",
+        "label": "International Agreements"
+      },
+      {
+        "id": "urn:ngm:class:mi-ca",
+        "label": "MiCA"
+      },
+      {
+        "id": "urn:ngm:class:policy",
+        "label": "Policy"
       },
       {
         "id": "urn:ngm:class:ai-ethics",
@@ -384,17 +396,13 @@
       {
         "id": "urn:ngm:class:value-alignment",
         "label": "Value Alignment"
-      },
-      {
-        "id": "urn:ngm:class:privacy-by-design",
-        "label": "Data Protection by Design"
-      },
-      {
-        "id": "urn:ngm:class:privacy-requirements",
-        "label": "Privacy Requirements"
       }
     ],
     "contrastsWith": [
+      {
+        "id": "urn:ngm:class:co-regulation",
+        "label": "Co-Regulation"
+      },
       {
         "id": "urn:ngm:class:regulatory-arbitrage",
         "label": "Regulatory Arbitrage"
@@ -418,12 +426,24 @@
     ],
     "bridgesTo": [
       {
+        "id": "urn:ngm:class:ai-governance",
+        "label": "AI Governance"
+      },
+      {
         "id": "urn:ngm:class:central-bank-digital-currency",
         "label": "Central Bank Digital Currency"
       },
       {
+        "id": "urn:ngm:class:data-protection",
+        "label": "Data Protection"
+      },
+      {
         "id": "urn:ngm:class:decentralised-finance",
         "label": "Decentralised Finance"
+      },
+      {
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       },
       {
         "id": "urn:ngm:class:ai-ethics",
@@ -434,20 +454,8 @@
         "label": "Cybersecurity Policy"
       },
       {
-        "id": "urn:ngm:class:smart-contract",
-        "label": "Smart Contract"
-      },
-      {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
-      },
-      {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
-      },
-      {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
       }
     ],
     "uses": [
@@ -466,9 +474,21 @@
       {
         "id": "urn:ngm:class:red-teaming",
         "label": "Red Teaming"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
+      {
+        "id": "urn:ngm:class:interoperability",
+        "label": "Interoperability"
+      },
+      {
+        "id": "urn:ngm:class:trust",
+        "label": "Trust"
+      },
       {
         "id": "urn:ngm:class:corrigibility",
         "label": "Corrigibility"
@@ -492,14 +512,6 @@
       {
         "id": "urn:ngm:class:data-governance",
         "label": "Data Governance"
-      },
-      {
-        "id": "urn:ngm:class:trust-framework",
-        "label": "Trust Framework"
-      },
-      {
-        "id": "urn:ngm:class:fault-tolerance",
-        "label": "Fault Tolerance"
       }
     ],
     "standardizedBy": [
@@ -508,12 +520,20 @@
         "label": "Bank for International Settlements"
       },
       {
-        "id": "urn:ngm:class:financial-action-task-force",
-        "label": "Financial Action Task Force"
+        "id": "urn:ngm:class:fatf",
+        "label": "FATF"
       },
       {
         "id": "urn:ngm:class:international-organization-of-securities-commissions",
         "label": "International Organization of Securities Commissions"
+      },
+      {
+        "id": "urn:ngm:class:iso-standards",
+        "label": "Iso Standards"
+      },
+      {
+        "id": "urn:ngm:class:oecd-guidelines",
+        "label": "OECD Guidelines"
       },
       {
         "id": "urn:ngm:class:bletchley-declaration",
@@ -524,19 +544,25 @@
         "label": "EU AI Act"
       },
       {
-        "id": "urn:ngm:class:g7-hiroshima-ai-process",
+        "id": "urn:ngm:class:hiroshima-ai-process",
         "label": "G7 Hiroshima AI Process"
+      }
+    ],
+    "partOf": [
+      {
+        "id": "urn:ngm:class:governance",
+        "label": "Governance"
       },
       {
-        "id": "urn:ngm:class:iso-iec-42001",
-        "label": "ISO IEC 42001"
-      },
-      {
-        "id": "urn:ngm:class:nist-ai-risk-management-framework",
-        "label": "NIST AI Risk Management Framework"
+        "id": "urn:ngm:class:policy-infrastructure",
+        "label": "Policy Infrastructure"
       }
     ],
     "relatedTo": [
+      {
+        "id": "urn:ngm:class:ai-governance",
+        "label": "AI Governance"
+      },
       {
         "id": "urn:ngm:class:ai-governance-framework",
         "label": "AI Governance Framework"
@@ -546,8 +572,16 @@
         "label": "AI Risk Management"
       },
       {
+        "id": "urn:ngm:class:compliance",
+        "label": "Compliance"
+      },
+      {
         "id": "urn:ngm:class:data-protection",
         "label": "Data Protection"
+      },
+      {
+        "id": "urn:ngm:class:audit",
+        "label": "Audit"
       },
       {
         "id": "urn:ngm:class:blockchain",
@@ -556,18 +590,6 @@
       {
         "id": "urn:ngm:class:cryptoasset",
         "label": "Cryptoasset"
-      },
-      {
-        "id": "urn:ngm:class:stablecoin",
-        "label": "Stablecoin"
-      },
-      {
-        "id": "urn:ngm:class:accountability",
-        "label": "Accountability"
-      },
-      {
-        "id": "urn:ngm:class:ai-transparency-framework",
-        "label": "Ai Transparency Framework"
       }
     ]
   },

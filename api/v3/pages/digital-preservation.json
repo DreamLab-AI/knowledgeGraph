@@ -70,19 +70,11 @@
       {
         "id": "urn:ngm:class:long-term-access",
         "label": "Long-Term Access"
-      },
-      {
-        "id": "urn:ngm:class:etsi-domain-data-management-cultural-heritage",
-        "label": "Cultural Heritage Management"
       }
     ],
     "dependsOn": [],
     "implements": [],
     "contrastsWith": [
-      {
-        "id": "urn:ngm:class:backup-and-recovery",
-        "label": "Data Backup"
-      },
       {
         "id": "urn:ngm:class:backup-and-recovery",
         "label": "Data Backup"
@@ -122,10 +114,6 @@
       {
         "id": "urn:ngm:class:content-addressed-storage",
         "label": "Content-Addressable Storage"
-      },
-      {
-        "id": "urn:ngm:class:content-addressed-storage",
-        "label": "Content-Addressable Storage"
       }
     ],
     "supports": [],
@@ -141,14 +129,6 @@
       {
         "id": "urn:ngm:class:iso-14721",
         "label": "ISO 14721"
-      },
-      {
-        "id": "urn:ngm:class:reference-model",
-        "label": "OAIS Reference Model"
-      },
-      {
-        "id": "urn:ngm:class:metadata-standard",
-        "label": "PREMIS Metadata Standard"
       }
     ],
     "partOf": [],
@@ -164,10 +144,6 @@
       {
         "id": "urn:ngm:class:digital-rights-management",
         "label": "Digital Rights Management"
-      },
-      {
-        "id": "urn:ngm:class:lifecycle-management",
-        "label": "Information Lifecycle Management"
       }
     ]
   },
@@ -297,8 +273,8 @@
         "label": "Distributed Collaboration"
       },
       {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
       }
     ],
     "contrastsWith": [
@@ -345,6 +321,12 @@
         "label": "Digital Twin"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:ai-infrastructure",
@@ -385,8 +367,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [

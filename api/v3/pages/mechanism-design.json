@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Mechanism design, sometimes called reverse game theory, is a field of economics and game theory concerned with constructing the rules, incentive structures, and institutional frameworks of strategic interactions so that self-interested participants collectively produce socially desirable outcomes. Starting from a target social choice function rather than from a given game, the designer works backwards to identify what game structure (the mechanism) would implement that function as an equilibrium for rational agents. Mechanism design underpins auction theory, voting systems, market design, and cryptoeconomic protocol engineering, and has been central to Nobel-Prize-recognised work by Hurwicz, Maskin, and Myerson. Its principles govern token incentive structures, automated market makers, governance protocols, and public-goods funding schemes across decentralised systems.",
+  "definition": "Mechanism design is the branch of economics and [[Game Theory]] that works backwards from a desired outcome to the rules of a strategic interaction. The designer chooses a game, such as an auction, a voting rule or a fee market, so that self-interested participants with private information reach that outcome when each acts in their own interest. It is sometimes called reverse game theory and underpins auction, matching, regulatory and blockchain protocol design.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:game-theory",
@@ -99,15 +99,11 @@
       {
         "id": "urn:ngm:class:behavioural-economics",
         "label": "Behavioral Economics"
-      },
-      {
-        "id": "urn:ngm:class:behavioural-economics",
-        "label": "Behavioral Economics"
       }
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:multi-agent-systems",
+        "id": "urn:ngm:class:multi-agent-system",
         "label": "Multi-Agent Systems"
       },
       {
@@ -138,8 +134,8 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:token-economics",
-        "label": "Token Economics"
+        "id": "urn:ngm:class:tokenomics",
+        "label": "Tokenomics"
       },
       {
         "id": "urn:ngm:class:voting-mechanism",
@@ -342,6 +338,10 @@
       "label": "AI Agent Coordination"
     },
     {
+      "slug": "behavioural-science",
+      "label": "Behavioural Science"
+    },
+    {
       "slug": "conviction-voting",
       "label": "Conviction Voting"
     },
@@ -352,10 +352,6 @@
     {
       "slug": "cost-function",
       "label": "cost function"
-    },
-    {
-      "slug": "dao-tooling",
-      "label": "DAO Tooling"
     },
     {
       "slug": "dao-tooling",
@@ -382,6 +378,10 @@
       "label": "Governance Token"
     },
     {
+      "slug": "mathematical-model",
+      "label": "Mathematical Model"
+    },
+    {
       "slug": "quadratic-voting",
       "label": "Quadratic Voting"
     },
@@ -400,15 +400,118 @@
     {
       "slug": "tokenomics-governance",
       "label": "Tokenomics Governance"
-    },
-    {
-      "slug": "tokenomics-governance",
-      "label": "Tokenomics Governance"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.nobelprize.org/prizes/economic-sciences/2007/popular-information/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.nobelprize.org/prizes/economic-sciences/2007/press-release/"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.nobelprize.org/prizes/economic-sciences/2007/speedread/%E2%80%8B/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.nobelprize.org/uploads/2018/06/advanced-economicsciences2007.pdf"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.nobelprize.org/prizes/economic-sciences/2012/press-release/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "http://dl.acm.org/doi/10.1145/3736252.3742578"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.congress.gov/crs_external_products/R/HTML/R48862.html"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.nobelprize.org/prizes/economic-sciences/2012/popular-information/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://ar5iv.labs.arxiv.org/html/1809.06421"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://gitcoin.co/mechanisms/quadratic-funding"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://eips.ethereum.org/EIPS/eip-1559"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://ethereum.org/en/history/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://ar5iv.labs.arxiv.org/html/2106.01340"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://app.uniswap.org/whitepaper.pdf"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2310.10826"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.acm.org/conferences/best-paper-awards-2024"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.sigecom.org/exchanges/volume_22/2/CURRY.pdf"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2502.12203v1"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.pnas.org/doi/10.1073/pnas.2319949121"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11929920/"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2410.01871"
+    }
+  ]
 }

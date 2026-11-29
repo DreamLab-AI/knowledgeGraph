@@ -9,20 +9,16 @@ maturity: established
 quality: 0.75
 is-a:
   - urn:ngm:class:agentic-workflow
-  - urn:ngm:class:agenticworkflow
 requires:
   - urn:ngm:class:large-language-model
-  - urn:ngm:class:largelanguagemodel
 enables:
   - urn:ngm:class:self-consistency
-  - urn:ngm:class:selfconsistency
 uses:
   - urn:ngm:class:chain-of-thought
-  - urn:ngm:class:chainofthought
+  - urn:ngm:class:chain-of-thought
 relatedTo:
   - urn:ngm:class:golden-set
   - urn:ngm:class:guardrail
-  - urn:ngm:class:goldenset
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:lcr-swarm/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

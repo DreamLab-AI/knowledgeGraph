@@ -35,7 +35,6 @@ uses:
   - urn:ngm:class:vertex-shader
 standardizedBy:
   - urn:ngm:class:gl-tf
-  - urn:ngm:class:gl-tf
 relatedTo:
   - urn:ngm:class:physics-based-animation
   - urn:ngm:class:procedural-animation

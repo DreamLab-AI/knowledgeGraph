@@ -8,7 +8,7 @@ description: Blockchain Provenance is the application of distributed ledger tech
 maturity: emerging
 quality: 0.75
 is-a:
-  - urn:ngm:class:blockchain-technology
+  - urn:ngm:class:distributed-ledger
 requires:
   - urn:ngm:class:consensus-mechanism
   - urn:ngm:class:oracle-network
@@ -17,7 +17,7 @@ enables:
   - urn:ngm:class:supply-chain-traceability
   - urn:ngm:class:audit-trail
   - urn:ngm:class:chain-of-custody
-  - urn:ngm:class:non-fungible-token
+  - urn:ngm:class:nft
   - urn:ngm:class:digital-product-passport
 dependsOn:
   - urn:ngm:class:immutability
@@ -35,7 +35,7 @@ uses:
   - urn:ngm:class:smart-contract
   - urn:ngm:class:merkle-tree
   - urn:ngm:class:digital-signature
-  - urn:ngm:class:distributed-ledger-technology
+  - urn:ngm:class:distributed-ledger
   - urn:ngm:class:content-addressed-storage
 supports:
   - urn:ngm:class:regulatory-compliance

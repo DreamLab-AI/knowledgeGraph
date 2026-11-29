@@ -171,8 +171,8 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:semiconductor-fabrication",
-        "label": "Semiconductor Fabrication"
+        "id": "urn:ngm:class:semiconductor-manufacturing",
+        "label": "Semiconductor Manufacturing"
       },
       {
         "id": "urn:ngm:class:supply-chain",
@@ -357,6 +357,10 @@
     {
       "slug": "semiconductor-industry",
       "label": "Semiconductor Industry"
+    },
+    {
+      "slug": "technology-policy",
+      "label": "Technology Policy"
     }
   ],
   "reviewBinding": {

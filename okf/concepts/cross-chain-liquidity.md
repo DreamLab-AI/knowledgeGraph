@@ -8,7 +8,7 @@ description: Cross-chain liquidity refers to the availability and free movement 
 maturity: emerging
 quality: 0.62
 is-a:
-  - urn:ngm:class:cross-chain-interoperability
+  - urn:ngm:class:blockchain-interoperability
 enables:
   - urn:ngm:class:cross-chain-asset-transfer
   - urn:ngm:class:interoperability
@@ -24,9 +24,9 @@ uses:
   - urn:ngm:class:liquidity-pool
 supports:
   - urn:ngm:class:decentralised-finance
-  - urn:ngm:class:dex
+  - urn:ngm:class:decentralised-exchange
 partOf:
-  - urn:ngm:class:cross-chain-interoperability
+  - urn:ngm:class:blockchain-interoperability
 relatedTo:
   - urn:ngm:class:decentralised-exchange
   - urn:ngm:class:stablecoin

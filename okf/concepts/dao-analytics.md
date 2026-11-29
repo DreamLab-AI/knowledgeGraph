@@ -4,7 +4,7 @@ type: Class
 title: DAO Analytics
 resource: urn:ngm:class:dao-analytics
 domain: blockchain
-description: Specialised data analysis and business intelligence infrastructure providing quantitative insight into Decentralised Autonomous Organisation performance across governance participation, treasury health, delegate accountability, proposal lifecycle dynamics, sybil resistance, and ecosystem-wide...
+description: DAO analytics is the measurement of how a [[Decentralised Autonomous Organisation]] behaves, using the public records its smart contracts and voting platforms leave behind. It turns proposals, votes, delegations and treasury movements into indicators such as turnout, voting-power concentration, delegate activity and financial runway, so that members, funders and researchers can judge governance qu
 maturity: established
 quality: 0.52
 is-a:
@@ -27,7 +27,6 @@ hasPart:
   - urn:ngm:class:delegate-performance-tracker
   - urn:ngm:class:proposal-lifecycle-analysis
   - urn:ngm:class:voter-participation-metrics
-  - urn:ngm:class:sybil-resistance
   - urn:ngm:class:voting-power-distribution
   - urn:ngm:class:messari
   - urn:ngm:class:governance-alert-system
@@ -43,7 +42,6 @@ requires:
   - urn:ngm:class:token-holder-mapping
   - urn:ngm:class:subgraph-protocol
   - urn:ngm:class:the-graph-protocol
-  - urn:ngm:class:price-oracle
   - urn:ngm:class:abi-repository
 enables:
   - urn:ngm:class:cross-dao-benchmarking
@@ -77,7 +75,6 @@ implements:
   - urn:ngm:class:treasury-runway-calculation
   - urn:ngm:class:proposal-success-rate
   - urn:ngm:class:delegate-reputation-score
-  - urn:ngm:class:quadratic-voting
   - urn:ngm:class:sybil-clustering
 contrastsWith:
   - urn:ngm:class:centralised-corporate-governance-reporting
@@ -98,7 +95,6 @@ uses:
   - urn:ngm:class:machine-learning
   - urn:ngm:class:natural-language-processing
   - urn:ngm:class:sql-analytics
-  - urn:ngm:class:graph-databases
   - urn:ngm:class:zero-knowledge-proof
   - urn:ngm:class:duckdb
   - urn:ngm:class:dbt-data-build-tool
@@ -119,9 +115,7 @@ standardizedBy:
   - urn:ngm:class:open-zeppelin-governor
   - urn:ngm:class:tally
   - urn:ngm:class:eip-4824-dao-uri-standard
-  - urn:ngm:class:tally
   - urn:ngm:class:snapshot-governance-framework
-  - urn:ngm:class:metadata-standard
 relatedTo:
   - urn:ngm:class:gitcoin-passport
   - urn:ngm:class:liquid-democracy
@@ -132,12 +126,11 @@ relatedTo:
   - urn:ngm:class:voting-mechanism
   - urn:ngm:class:delegate-democracy
   - urn:ngm:class:grant-programs
-  - urn:ngm:class:token-economics
+  - urn:ngm:class:tokenomics
   - urn:ngm:class:treasury-management
-  - urn:ngm:class:voting-mechanisms
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:48:39Z"}
 ---
 
 # DAO Analytics
 
-Specialised data analysis and business intelligence infrastructure providing quantitative insight into Decentralised Autonomous Organisation performance across governance participation, treasury health, delegate accountability, proposal lifecycle dynamics, sybil resistance, and ecosystem-wide...
+DAO analytics is the measurement of how a [[Decentralised Autonomous Organisation]] behaves, using the public records its smart contracts and voting platforms leave behind. It turns proposals, votes, delegations and treasury movements into indicators such as turnout, voting-power concentration, delegate activity and financial runway, so that members, funders and researchers can judge governance quality without relying on the organisation's own reporting.

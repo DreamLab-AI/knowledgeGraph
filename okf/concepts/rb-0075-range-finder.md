@@ -12,7 +12,7 @@ is-a:
   - urn:ngm:class:exteroceptive-sensor
 enables:
   - urn:ngm:class:rb-0095-safety-zone
-  - urn:ngm:class:slam
+  - urn:ngm:class:simultaneous-localisation-and-mapping
 uses:
   - urn:ngm:class:point-cloud
   - urn:ngm:class:sensor-fusion

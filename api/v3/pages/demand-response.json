@@ -78,8 +78,8 @@
         "label": "Machine Learning"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:blockchain",
@@ -152,6 +152,14 @@
       {
         "id": "urn:ngm:class:peak-load-management",
         "label": "Peak Load Management"
+      },
+      {
+        "id": "urn:ngm:class:sustainability",
+        "label": "Sustainability"
+      },
+      {
+        "id": "urn:ngm:class:home-assistant",
+        "label": "Home Assistant"
       }
     ]
   },
@@ -556,8 +564,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       },
       {
         "id": "urn:ngm:class:ieee-std-730",
@@ -632,12 +640,12 @@
       "label": "Bitcoin Mining"
     },
     {
-      "slug": "bitcoin-mining",
-      "label": "Bitcoin Mining"
-    },
-    {
       "slug": "energy-and-power",
       "label": "Energy and Power"
+    },
+    {
+      "slug": "home-assistant",
+      "label": "Home Assistant"
     }
   ],
   "reviewBinding": {

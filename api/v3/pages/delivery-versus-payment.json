@@ -157,8 +157,8 @@
         "label": "Cryptographic Protocol"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       },
       {
         "id": "urn:ngm:class:network-security",
@@ -285,6 +285,10 @@
       {
         "id": "urn:ngm:class:smart-contract",
         "label": "Smart Contract"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -335,8 +339,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -353,10 +357,6 @@
         "label": "Tokenomics"
       },
       {
-        "id": "urn:ngm:class:economic-layer",
-        "label": "Economic Layer"
-      },
-      {
         "id": "urn:ngm:class:systemic-risk",
         "label": "Systemic Risk"
       },
@@ -371,6 +371,10 @@
       {
         "id": "urn:ngm:class:compute-infrastructure",
         "label": "Compute Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:data-management",
+        "label": "Data Management"
       }
     ]
   },

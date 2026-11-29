@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Document Processing
 resource: urn:ngm:class:document-processing
-domain: ai
+domain: artificial-intelligence
 description: The automated ingestion, interpretation, and transformation of documents — scans, PDFs, forms, invoices, contracts, and email — into structured, machine-actionable data, combining optical character recognition, layout analysis, classification, and entity extraction; in its AI-driven form (intelligent document processing) it feeds downstream automation, search, and analytics with high-accuracy extr
 maturity: mature
 quality: 0.8

@@ -26,7 +26,7 @@ bridgesTo:
   - urn:ngm:class:robotics
   - urn:ngm:class:supply-chain
 uses:
-  - urn:ngm:class:search-algorithms
+  - urn:ngm:class:search-algorithm
   - urn:ngm:class:optimisation-algorithm
 supports:
   - urn:ngm:class:decision-making

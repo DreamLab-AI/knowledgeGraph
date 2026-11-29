@@ -282,7 +282,7 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
@@ -344,16 +344,16 @@
   "wikilinks": [],
   "backlinks": [
     {
+      "slug": "3-d-gaussian-splatting",
+      "label": "3D Gaussian Splatting"
+    },
+    {
       "slug": "3-d-generation",
       "label": "3D Generation"
     },
     {
       "slug": "depth-estimation",
       "label": "Depth Estimation"
-    },
-    {
-      "slug": "gaussian-splatting",
-      "label": "Gaussian Splatting"
     },
     {
       "slug": "light-field",

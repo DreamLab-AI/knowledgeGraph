@@ -8,7 +8,7 @@ description: The saga pattern is a distributed-systems design for managing long-
 maturity: established
 quality: 0.62
 is-a:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
 requires:
   - urn:ngm:class:microservices
 enables:
@@ -28,7 +28,7 @@ supports:
   - urn:ngm:class:fault-tolerance
   - urn:ngm:class:reliability
 partOf:
-  - urn:ngm:class:microservices-architecture
+  - urn:ngm:class:microservices
 relatedTo:
   - urn:ngm:class:transaction
   - urn:ngm:class:event-driven-architecture

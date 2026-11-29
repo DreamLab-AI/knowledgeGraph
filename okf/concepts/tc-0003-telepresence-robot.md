@@ -17,17 +17,13 @@ hasPart:
   - urn:ngm:class:manipulation
   - urn:ngm:class:microphone
   - urn:ngm:class:motor-controller
-  - urn:ngm:class:camera
-  - urn:ngm:class:manipulation
 requires:
-  - urn:ngm:class:autonomous-navigation
   - urn:ngm:class:autonomous-navigation
 enables:
   - urn:ngm:class:embodied-collaboration
   - urn:ngm:class:physical-presence
   - urn:ngm:class:remote-task-execution
 implements:
-  - urn:ngm:class:computer-vision
   - urn:ngm:class:computer-vision
 bridgesTo:
   - urn:ngm:class:mobile-robot

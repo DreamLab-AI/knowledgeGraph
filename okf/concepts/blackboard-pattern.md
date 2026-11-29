@@ -9,18 +9,14 @@ maturity: established
 quality: 0.75
 is-a:
   - urn:ngm:class:multi-agent-orchestration
-  - urn:ngm:class:multiagentorchestration
 requires:
   - urn:ngm:class:multi-agent-system
   - urn:ngm:class:multi-agent-system
 uses:
   - urn:ngm:class:memory-bank
-  - urn:ngm:class:memorybank
 relatedTo:
   - urn:ngm:class:supervisor-worker-pattern
   - urn:ngm:class:task-delegation
-  - urn:ngm:class:supervisorworkerpattern
-  - urn:ngm:class:taskdelegation
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:lcr-swarm/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Noise Cancellation
 resource: urn:ngm:class:noise-cancellation
-domain: ai
+domain: artificial-intelligence
 description: Noise cancellation is the process of reducing or eliminating unwanted audio signals from a primary audio stream using signal processing techniques. Active noise cancellation generates an anti-phase signal to destructively interfere with the noise, while passive methods use physical barriers. The technique is applied in audio hardware, telecommunications, and AI-driven speech enhancement systems to
 maturity: established
 quality: 0.62
@@ -16,7 +16,7 @@ requires:
   - urn:ngm:class:microphone
   - urn:ngm:class:digital-signal-processor
 enables:
-  - urn:ngm:class:speech-recognition
+  - urn:ngm:class:automatic-speech-recognition
   - urn:ngm:class:voice-communication
 contrastsWith:
   - urn:ngm:class:passive-noise-isolation

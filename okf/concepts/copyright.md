@@ -8,7 +8,7 @@ description: "Copyright is a legal right that grants the creator of an original 
 maturity: mature
 quality: 0.62
 is-a:
-  - urn:ngm:class:intellectual-property-rights-framework
+  - urn:ngm:class:intellectual-property-rights
 hasPart:
   - urn:ngm:class:licensing
 requires:
@@ -22,9 +22,9 @@ contrastsWith:
 uses:
   - urn:ngm:class:licensing
 partOf:
-  - urn:ngm:class:intellectual-property-rights-framework
+  - urn:ngm:class:intellectual-property-rights
 relatedTo:
-  - urn:ngm:class:non-fungible-token
+  - urn:ngm:class:nft
   - urn:ngm:class:content-moderation
   - urn:ngm:class:compliance
   - urn:ngm:class:governance

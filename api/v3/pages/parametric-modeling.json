@@ -225,12 +225,30 @@
     ],
     "dependsOn": [
       {
+        "id": "urn:ngm:class:agile-software-development",
+        "label": "Agile Development"
+      },
+      {
         "id": "urn:ngm:class:cloud-computing",
         "label": "Cloud Computing"
       },
       {
         "id": "urn:ngm:class:containerisation",
         "label": "Containerisation"
+      },
+      {
+        "id": "urn:ngm:class:project-management",
+        "label": "Project Management"
+      }
+    ],
+    "implements": [
+      {
+        "id": "urn:ngm:class:devops",
+        "label": "DevOps"
+      },
+      {
+        "id": "urn:ngm:class:mlops",
+        "label": "MLOps"
       }
     ],
     "contrastsWith": [

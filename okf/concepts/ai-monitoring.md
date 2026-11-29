@@ -4,7 +4,7 @@ type: Class
 title: AI Monitoring
 resource: urn:ngm:class:ai-monitoring
 domain: artificial-intelligence
-description: The systematic and ongoing observation, measurement, and analysis of an artificial intelligence system's behaviour, performance, inputs, outputs, and impacts during operational use, employing automated tools and human oversight to detect degradation, anomalies, bias, safety issues, or unintended consequences, enabling timely intervention, maintenance, and continuous improvement whilst ensuring acc
+description: "AI monitoring is the continuous observation and measurement of a deployed artificial intelligence system's inputs, outputs, performance and effects, so that degradation, drift, bias, safety failures and misuse are detected and acted on. It combines automated telemetry, statistical tests and human review, and supplies the evidence that standards and regulators expect operators to hold throughout a "
 maturity: draft
 quality: 0.65
 is-a:
@@ -32,7 +32,7 @@ contrastsWith:
   - urn:ngm:class:ai-audit
   - urn:ngm:class:static-testing
 bridgesTo:
-  - urn:ngm:class:ai-agent-system
+  - urn:ngm:class:ai-agent
   - urn:ngm:class:data-drift
 supports:
   - urn:ngm:class:ai-audit
@@ -40,7 +40,7 @@ supports:
   - urn:ngm:class:fairness
   - urn:ngm:class:bias
 standardizedBy:
-  - urn:ngm:class:iso-iec-42001-2023
+  - urn:ngm:class:iso-iec-42001
   - urn:ngm:class:nist-ai-risk-management-framework
   - urn:ngm:class:eu-ai-act
   - urn:ngm:class:iso-iec-23894
@@ -50,10 +50,10 @@ partOf:
 relatedTo:
   - urn:ngm:class:ai-operator
   - urn:ngm:class:explainability
-  - urn:ngm:class:model-retraining
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:retraining
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:00:00Z"}
 ---
 
 # AI Monitoring
 
-The systematic and ongoing observation, measurement, and analysis of an artificial intelligence system's behaviour, performance, inputs, outputs, and impacts during operational use, employing automated tools and human oversight to detect degradation, anomalies, bias, safety issues, or unintended consequences, enabling timely intervention, maintenance, and continuous improvement whilst ensuring accountability and compliance with governance requirements.
+AI monitoring is the continuous observation and measurement of a deployed artificial intelligence system's inputs, outputs, performance and effects, so that degradation, drift, bias, safety failures and misuse are detected and acted on. It combines automated telemetry, statistical tests and human review, and supplies the evidence that standards and regulators expect operators to hold throughout a system's operational life. The term also describes, in a different sense, the use of AI to monitor people or places.

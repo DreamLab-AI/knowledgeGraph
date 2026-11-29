@@ -12,7 +12,7 @@ is-a:
   - urn:ngm:class:machine-learning
 requires:
   - urn:ngm:class:model-capacity
-  - urn:ngm:class:training
+  - urn:ngm:class:model-training
 contrastsWith:
   - urn:ngm:class:overfitting
 relatedTo:

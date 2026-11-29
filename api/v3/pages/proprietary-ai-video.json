@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Proprietary AI Video denotes the class of closed-source, commercially operated Generative AI systems that synthesise temporally-coherent moving imagery conditioned on text prompts, reference images, existing video clips, audio signals, or structured control inputs (depth maps, pose skeletons,...",
+  "definition": "Proprietary AI video is the class of closed-weight, commercially operated generative systems that synthesise moving images, increasingly with synchronised sound, from text prompts, reference images, existing footage or audio. Access is sold as subscriptions, credits or per-second APIs, and the developer keeps weights, training data and detailed architecture private. Typical examples are Google's Veo and Gemini Omni, Runway's Gen-4.5, Kuaishou's Kling and, until its 2026 shutdown, OpenAI's Sora, in contrast to open-weight models.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-application",
@@ -38,8 +38,8 @@
       "label": "Foundation Model"
     },
     {
-      "id": "urn:ngm:class:diffusion-models",
-      "label": "Diffusion Models"
+      "id": "urn:ngm:class:diffusion-model",
+      "label": "Diffusion Model"
     },
     {
       "id": "urn:ngm:class:computer-vision",
@@ -60,8 +60,8 @@
         "label": "Text-to-Video Generation"
       },
       {
-        "id": "urn:ngm:class:attention",
-        "label": "Attention"
+        "id": "urn:ngm:class:attention-mechanism",
+        "label": "Attention Mechanism"
       },
       {
         "id": "urn:ngm:class:checkpoints",
@@ -80,12 +80,12 @@
         "label": "Stable Diffusion"
       },
       {
-        "id": "urn:ngm:class:transformers",
-        "label": "Transformers"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
-        "id": "urn:ngm:class:latent-space",
-        "label": "Latent Space"
+        "id": "urn:ngm:class:text-encoder",
+        "label": "Text Encoder"
       }
     ],
     "requires": [
@@ -94,8 +94,8 @@
         "label": "Compute Infrastructure"
       },
       {
-        "id": "urn:ngm:class:diffusion-models",
-        "label": "Diffusion Models"
+        "id": "urn:ngm:class:diffusion-model",
+        "label": "Diffusion Model"
       },
       {
         "id": "urn:ngm:class:foundation-model",
@@ -118,8 +118,8 @@
         "label": "Training Data"
       },
       {
-        "id": "urn:ngm:class:latent-space",
-        "label": "Latent Space"
+        "id": "urn:ngm:class:gpu-cluster",
+        "label": "GPU Cluster"
       }
     ],
     "enables": [
@@ -188,8 +188,8 @@
     ],
     "implements": [
       {
-        "id": "urn:ngm:class:attention",
-        "label": "Attention"
+        "id": "urn:ngm:class:attention-mechanism",
+        "label": "Attention Mechanism"
       },
       {
         "id": "urn:ngm:class:checkpoints",
@@ -200,8 +200,8 @@
         "label": "ControlNet and Similar Spatial Conditioning Systems"
       },
       {
-        "id": "urn:ngm:class:diffusion-models",
-        "label": "Diffusion Models"
+        "id": "urn:ngm:class:diffusion-model",
+        "label": "Diffusion Model"
       },
       {
         "id": "urn:ngm:class:function-calling",
@@ -213,15 +213,15 @@
       },
       {
         "id": "urn:ngm:class:lo-ra-do-ra-etc",
-        "label": "LoRA DoRA etc"
+        "label": "Low-Rank Adaptation Variants"
       },
       {
-        "id": "urn:ngm:class:transformers",
-        "label": "Transformers"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
-        "id": "urn:ngm:class:latent-space",
-        "label": "Latent Space"
+        "id": "urn:ngm:class:classifier-free-guidance",
+        "label": "Classifier-Free Guidance"
       }
     ],
     "contrastsWith": [
@@ -234,8 +234,8 @@
         "label": "Stable Diffusion"
       },
       {
-        "id": "urn:ngm:class:generative-adversarial-networks",
-        "label": "Generative Adversarial Networks"
+        "id": "urn:ngm:class:generative-adversarial-network",
+        "label": "Generative Adversarial Network"
       },
       {
         "id": "urn:ngm:class:node-based-diffusion-pipeline-interface",
@@ -246,8 +246,8 @@
         "label": "Open Source AI"
       },
       {
-        "id": "urn:ngm:class:gaussian-splatting",
-        "label": "Gaussian Splatting"
+        "id": "urn:ngm:class:3-d-gaussian-splatting",
+        "label": "3D Gaussian Splatting"
       }
     ],
     "bridgesTo": [],
@@ -257,8 +257,8 @@
         "label": "Temporal Motion Diffusion Adapter"
       },
       {
-        "id": "urn:ngm:class:attention",
-        "label": "Attention"
+        "id": "urn:ngm:class:attention-mechanism",
+        "label": "Attention Mechanism"
       },
       {
         "id": "urn:ngm:class:node-based-diffusion-pipeline-interface",
@@ -269,8 +269,8 @@
         "label": "ComfyUI Workflows"
       },
       {
-        "id": "urn:ngm:class:diffusion-models",
-        "label": "Diffusion Models"
+        "id": "urn:ngm:class:diffusion-model",
+        "label": "Diffusion Model"
       },
       {
         "id": "urn:ngm:class:latent-space",
@@ -285,12 +285,12 @@
         "label": "Latent Diffusion Model Training"
       },
       {
-        "id": "urn:ngm:class:transformers",
-        "label": "Transformers"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
-        "id": "urn:ngm:class:latent-space",
-        "label": "Latent Space"
+        "id": "urn:ngm:class:content-provenance",
+        "label": "Content Provenance"
       }
     ],
     "supports": [
@@ -307,8 +307,8 @@
         "label": "AI Video"
       },
       {
-        "id": "urn:ngm:class:chatbots",
-        "label": "Chatbots"
+        "id": "urn:ngm:class:chatbot",
+        "label": "Chatbot"
       },
       {
         "id": "urn:ngm:class:competition-in-ai",
@@ -329,6 +329,10 @@
       {
         "id": "urn:ngm:class:social-media-platform-infrastructure",
         "label": "Social Media"
+      },
+      {
+        "id": "urn:ngm:class:creative-industries",
+        "label": "Creative Industries"
       }
     ],
     "standardizedBy": [
@@ -360,12 +364,8 @@
         "label": "AI Liability"
       },
       {
-        "id": "urn:ngm:class:ai-risks",
-        "label": "AI Risks"
-      },
-      {
-        "id": "urn:ngm:class:ai-video",
-        "label": "AI Video"
+        "id": "urn:ngm:class:ai-risk",
+        "label": "AI Risk"
       },
       {
         "id": "urn:ngm:class:constitutional-ai-training-methodology-language-model-family",
@@ -380,16 +380,20 @@
         "label": "Deepfakes and fraudulent content"
       },
       {
-        "id": "urn:ngm:class:foundation-model",
-        "label": "Foundation Model"
-      },
-      {
         "id": "urn:ngm:class:google-ai-technology-corporation-deep-mind",
         "label": "Google DeepMind"
       },
       {
         "id": "urn:ngm:class:reasoning",
         "label": "Reasoning"
+      },
+      {
+        "id": "urn:ngm:class:deepfake-detection",
+        "label": "Deepfake Detection"
+      },
+      {
+        "id": "urn:ngm:class:digital-watermarking",
+        "label": "Digital Watermarking"
       }
     ]
   },
@@ -430,11 +434,6 @@
       "slug": "generative-model"
     },
     {
-      "id": "urn:ngm:class:latent-variable-model",
-      "label": "Latent Variable Model",
-      "slug": "latent-variable-model"
-    },
-    {
       "id": "urn:ngm:class:machine-learning",
       "label": "Machine Learning",
       "slug": "machine-learning"
@@ -443,11 +442,6 @@
       "id": "urn:ngm:class:machine-learning-discipline-model",
       "label": "Machine Learning Model",
       "slug": "machine-learning-discipline-model"
-    },
-    {
-      "id": "urn:ngm:class:markov-chain-model",
-      "label": "Markov Chain Model",
-      "slug": "markov-chain-model"
     },
     {
       "id": "urn:ngm:class:multimodal-ai-architecture-ai",
@@ -470,11 +464,6 @@
       "slug": "pre-trained-model"
     },
     {
-      "id": "urn:ngm:class:score-based-model",
-      "label": "Score-Based Model",
-      "slug": "score-based-model"
-    },
-    {
       "id": "urn:ngm:class:synthetic-media",
       "label": "Synthetic Media",
       "slug": "synthetic-media"
@@ -483,11 +472,6 @@
       "id": "urn:ngm:class:artificial-intelligence-core",
       "label": "Artificial Intelligence Core",
       "slug": "artificial-intelligence-core"
-    },
-    {
-      "id": "urn:ngm:class:machine-learning-discipline-models",
-      "label": "Machine Learning Models",
-      "slug": "machine-learning-discipline-models"
     },
     {
       "id": "urn:ngm:class:mathematical-foundations",
@@ -500,49 +484,9 @@
       "slug": "model"
     },
     {
-      "id": "urn:ngm:class:probabilistic-model",
-      "label": "Probabilistic Model",
-      "slug": "probabilistic-model"
-    },
-    {
-      "id": "urn:ngm:class:bayesian-inference",
-      "label": "Bayesian Inference",
-      "slug": "bayesian-inference"
-    },
-    {
       "id": "urn:ngm:class:mathematical-science",
       "label": "Mathematical Science",
       "slug": "mathematical-science"
-    },
-    {
-      "id": "urn:ngm:class:statistical-learning-theory",
-      "label": "Statistical Learning Theory",
-      "slug": "statistical-learning-theory"
-    },
-    {
-      "id": "urn:ngm:class:probabilistic-inference",
-      "label": "Probabilistic Inference",
-      "slug": "probabilistic-inference"
-    },
-    {
-      "id": "urn:ngm:class:statistical-inference",
-      "label": "Statistical Inference",
-      "slug": "statistical-inference"
-    },
-    {
-      "id": "urn:ngm:class:statistics",
-      "label": "Statistics",
-      "slug": "statistics"
-    },
-    {
-      "id": "urn:ngm:class:probability-theory",
-      "label": "Probability Theory",
-      "slug": "probability-theory"
-    },
-    {
-      "id": "urn:ngm:class:measure-theory",
-      "label": "Measure Theory",
-      "slug": "measure-theory"
     }
   ],
   "inheritedRelations": {
@@ -582,6 +526,10 @@
     ],
     "requires": [
       {
+        "id": "urn:ngm:class:compute-resources",
+        "label": "Compute Resource"
+      },
+      {
         "id": "urn:ngm:class:data-pipeline",
         "label": "Data Pipeline"
       },
@@ -590,12 +538,12 @@
         "label": "Distributed Computing"
       },
       {
-        "id": "urn:ngm:class:gpu-cluster",
-        "label": "GPU Cluster"
+        "id": "urn:ngm:class:gradient-descent",
+        "label": "Gradient Descent"
       },
       {
-        "id": "urn:ngm:class:gpu-clusters",
-        "label": "GPU Clusters"
+        "id": "urn:ngm:class:labelled-dataset",
+        "label": "Labelled Dataset"
       },
       {
         "id": "urn:ngm:class:loss-function",
@@ -608,16 +556,12 @@
       {
         "id": "urn:ngm:class:tokeniser",
         "label": "Tokeniser"
-      },
-      {
-        "id": "urn:ngm:class:backpropagation",
-        "label": "Backpropagation"
       }
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:alignment",
-        "label": "Alignment"
+        "id": "urn:ngm:class:ai-alignment",
+        "label": "AI Alignment"
       },
       {
         "id": "urn:ngm:class:code-generation",
@@ -628,8 +572,16 @@
         "label": "Emergent Capabilities"
       },
       {
+        "id": "urn:ngm:class:fine-tuning",
+        "label": "Fine-Tuning"
+      },
+      {
         "id": "urn:ngm:class:foundation-model",
         "label": "Foundation Model"
+      },
+      {
+        "id": "urn:ngm:class:inference",
+        "label": "Inference"
       },
       {
         "id": "urn:ngm:class:instruction-following",
@@ -638,24 +590,20 @@
       {
         "id": "urn:ngm:class:large-language-model",
         "label": "Large Language Model"
-      },
-      {
-        "id": "urn:ngm:class:reasoning",
-        "label": "Reasoning"
-      },
-      {
-        "id": "urn:ngm:class:ai-avatar-synthesis",
-        "label": "AI Avatar Synthesis"
       }
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:attention",
-        "label": "Attention"
+        "id": "urn:ngm:class:attention-mechanism",
+        "label": "Attention Mechanism"
       },
       {
         "id": "urn:ngm:class:graphical-model",
         "label": "Probabilistic Graphical Models"
+      },
+      {
+        "id": "urn:ngm:class:hyperparameter",
+        "label": "Hyperparameter"
       },
       {
         "id": "urn:ngm:class:information-theory",
@@ -666,20 +614,16 @@
         "label": "Linear Algebra"
       },
       {
-        "id": "urn:ngm:class:numerical-computation",
+        "id": "urn:ngm:class:neural-network-architecture",
+        "label": "Neural Network Architecture"
+      },
+      {
+        "id": "urn:ngm:class:numerical-methods",
         "label": "Numerical Computation"
       },
       {
-        "id": "urn:ngm:class:scaling-laws",
-        "label": "Scaling Laws"
-      },
-      {
-        "id": "urn:ngm:class:clip",
-        "label": "CLIP"
-      },
-      {
-        "id": "urn:ngm:class:diffusion-model",
-        "label": "Diffusion Model"
+        "id": "urn:ngm:class:optimiser",
+        "label": "Optimiser"
       }
     ],
     "implements": [
@@ -700,6 +644,10 @@
         "label": "Pipeline Parallelism"
       },
       {
+        "id": "urn:ngm:class:proximal-policy-optimisation",
+        "label": "Proximal Policy Optimisation"
+      },
+      {
         "id": "urn:ngm:class:stochastic-gradient-descent",
         "label": "Stochastic Gradient Descent"
       },
@@ -709,10 +657,6 @@
       },
       {
         "id": "urn:ngm:class:ze-ro-optimisation",
-        "label": "ZeRO Optimisation"
-      },
-      {
-        "id": "urn:ngm:class:zero-optimisation",
         "label": "ZeRO Optimisation"
       }
     ],
@@ -734,26 +678,38 @@
         "label": "Imitation Learning"
       },
       {
+        "id": "urn:ngm:class:inference",
+        "label": "Inference"
+      },
+      {
+        "id": "urn:ngm:class:overfitting",
+        "label": "Overfitting"
+      },
+      {
         "id": "urn:ngm:class:reinforcement-learning",
         "label": "Reinforcement Learning"
       },
       {
         "id": "urn:ngm:class:classical-animation",
         "label": "Classical Animation"
-      },
-      {
-        "id": "urn:ngm:class:motion-capture",
-        "label": "Motion Capture"
-      },
-      {
-        "id": "urn:ngm:class:procedural-animation",
-        "label": "Procedural Animation"
       }
     ],
     "bridgesTo": [
       {
+        "id": "urn:ngm:class:federated-learning",
+        "label": "Federated Learning"
+      },
+      {
+        "id": "urn:ngm:class:reinforcement-learning",
+        "label": "Reinforcement Learning"
+      },
+      {
         "id": "urn:ngm:class:synthetic-media",
         "label": "Synthetic Media"
+      },
+      {
+        "id": "urn:ngm:class:copyright",
+        "label": "Copyright"
       },
       {
         "id": "urn:ngm:class:decentralised-storage",
@@ -770,18 +726,6 @@
       {
         "id": "urn:ngm:class:smart-contract",
         "label": "Smart Contract"
-      },
-      {
-        "id": "urn:ngm:class:ai-alignment",
-        "label": "AI Alignment"
-      },
-      {
-        "id": "urn:ngm:class:compute-governance",
-        "label": "Compute Governance"
-      },
-      {
-        "id": "urn:ngm:class:generative-ai",
-        "label": "Generative AI"
       }
     ],
     "uses": [
@@ -792,6 +736,14 @@
       {
         "id": "urn:ngm:class:machine-learning",
         "label": "Machine Learning"
+      },
+      {
+        "id": "urn:ngm:class:backpropagation",
+        "label": "Backpropagation"
+      },
+      {
+        "id": "urn:ngm:class:batch-normalisation",
+        "label": "Batch Normalisation"
       },
       {
         "id": "urn:ngm:class:checkpoints",
@@ -806,34 +758,26 @@
         "label": "DeepSpeed"
       },
       {
-        "id": "urn:ngm:class:flash-attention",
-        "label": "Flash Attention"
-      },
-      {
-        "id": "urn:ngm:class:foundation-model",
-        "label": "Foundation Model"
-      },
-      {
-        "id": "urn:ngm:class:jax",
-        "label": "JAX"
+        "id": "urn:ngm:class:dropout",
+        "label": "Dropout"
       }
     ],
     "supports": [
+      {
+        "id": "urn:ngm:class:agent",
+        "label": "Agent"
+      },
       {
         "id": "urn:ngm:class:agent-frameworks",
         "label": "Agent Frameworks"
       },
       {
-        "id": "urn:ngm:class:agents",
-        "label": "Agents"
+        "id": "urn:ngm:class:benchmark-evaluation",
+        "label": "Benchmark Evaluation"
       },
       {
         "id": "urn:ngm:class:constitutional-ai-training-methodology-language-model-family",
         "label": "Constitutional AI Language Model Family"
-      },
-      {
-        "id": "urn:ngm:class:evaluation-benchmarks-and-leaderboards",
-        "label": "Evaluation benchmarks and leaderboards"
       },
       {
         "id": "urn:ngm:class:google-ai-technology-corporation-deep-mind",
@@ -844,18 +788,26 @@
         "label": "Instruction-Following Conversational AI System"
       },
       {
-        "id": "urn:ngm:class:accessibility-captioning",
-        "label": "Accessibility Captioning"
+        "id": "urn:ngm:class:multimodal-ai-architecture-learning",
+        "label": "Multimodal Learning"
       },
       {
-        "id": "urn:ngm:class:advertising",
-        "label": "Advertising"
+        "id": "urn:ngm:class:accessibility-captioning",
+        "label": "Accessibility Captioning"
       }
     ],
     "standardizedBy": [
       {
         "id": "urn:ngm:class:aisi-frontier-ai-safety-framework",
         "label": "AISI Frontier AI Safety Framework"
+      },
+      {
+        "id": "urn:ngm:class:iso-iec-22989-2022",
+        "label": "ISO/IEC 22989"
+      },
+      {
+        "id": "urn:ngm:class:nist-ai-risk-management-framework",
+        "label": "NIST AI Risk Management Framework"
       },
       {
         "id": "urn:ngm:class:responsible-scaling-policy",
@@ -876,14 +828,6 @@
       {
         "id": "urn:ngm:class:fvd",
         "label": "FVD"
-      },
-      {
-        "id": "urn:ngm:class:online-safety-act-2023",
-        "label": "Online Safety Act 2023"
-      },
-      {
-        "id": "urn:ngm:class:sag-aftra-tv-theatrical-contract",
-        "label": "SAG-AFTRA TV-Theatrical Contract"
       }
     ],
     "partOf": [
@@ -896,10 +840,6 @@
         "label": "Generative AI"
       },
       {
-        "id": "urn:ngm:class:probabilistic-model",
-        "label": "Probabilistic Model"
-      },
-      {
         "id": "urn:ngm:class:artificial-intelligence",
         "label": "Artificial Intelligence"
       },
@@ -910,14 +850,6 @@
       {
         "id": "urn:ngm:class:mathematical-foundations",
         "label": "Mathematical Foundations"
-      },
-      {
-        "id": "urn:ngm:class:statistics",
-        "label": "Statistics"
-      },
-      {
-        "id": "urn:ngm:class:measure-theory",
-        "label": "Measure Theory"
       }
     ],
     "relatedTo": [
@@ -938,6 +870,10 @@
         "label": "Artificial General Intelligence"
       },
       {
+        "id": "urn:ngm:class:benchmark-evaluation",
+        "label": "Benchmark Evaluation"
+      },
+      {
         "id": "urn:ngm:class:bias-in-large-language-models",
         "label": "Bias in Large Language Models"
       },
@@ -946,12 +882,8 @@
         "label": "Compute Infrastructure"
       },
       {
-        "id": "urn:ngm:class:emergence",
-        "label": "Emergence"
-      },
-      {
-        "id": "urn:ngm:class:evaluation-benchmarks-and-leaderboards",
-        "label": "Evaluation benchmarks and leaderboards"
+        "id": "urn:ngm:class:distributed-training",
+        "label": "Distributed Training"
       }
     ]
   },
@@ -1049,7 +981,7 @@
       "label": "Artificial General Intelligence"
     },
     {
-      "slug": "attention",
+      "slug": "attention-mechanism",
       "label": "Attention"
     },
     {
@@ -1065,7 +997,7 @@
       "label": "ChatGPT"
     },
     {
-      "slug": "chatbots",
+      "slug": "chatbot",
       "label": "Chatbots"
     },
     {
@@ -1089,20 +1021,12 @@
       "label": "Compute Infrastructure"
     },
     {
-      "slug": "computer-vision",
-      "label": "Computer Vision"
-    },
-    {
       "slug": "control-net-and-similar-spatial-conditioning-systems",
       "label": "ControlNet and Similar Spatial Conditioning Systems"
     },
     {
       "slug": "deepfakes-and-fraudulent-content",
       "label": "Deepfakes and fraudulent content"
-    },
-    {
-      "slug": "diffusion-models",
-      "label": "Diffusion Models"
     },
     {
       "slug": "education-and-ai",
@@ -1113,8 +1037,8 @@
       "label": "EU AI Act"
     },
     {
-      "slug": "evaluation-benchmarks-and-leaderboards",
-      "label": "Evaluation benchmarks and leaderboards"
+      "slug": "benchmark-evaluation",
+      "label": "Benchmark Evaluation"
     },
     {
       "slug": "film-production",
@@ -1162,7 +1086,7 @@
     },
     {
       "slug": "lo-ra-do-ra-etc",
-      "label": "LoRA DoRA etc"
+      "label": "Low-Rank Adaptation Variants"
     },
     {
       "slug": "model-optimisation-and-performance",
@@ -1189,7 +1113,7 @@
       "label": "Training Data"
     },
     {
-      "slug": "transformers",
+      "slug": "transformer-architecture",
       "label": "Transformers"
     }
   ],
@@ -1203,5 +1127,212 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2204.03458"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2210.02303"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2212.09748"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://openai.com/index/video-generation-models-as-world-simulators/"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2310.05737"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2207.12598"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2403.03206"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2401.12945"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2410.13720"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://developers.googleblog.com/veo-3-now-available-gemini-api/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://openai.com/index/sora-2/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://ir.kuaishou.com/news-releases/news-release-details/kling-ai-launches-video-26-model-simultaneous-audio-visual/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://github.com/Wan-Video/Wan2.2"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://aialleyway.com/open-source-ai-video-generator/"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://neurocanvas.net/blog/wan-2-2-vs-ltx-2-comparison/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://getleadwave.io/blog/best-ai-video-generators"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://blog.google/innovation-and-ai/technology/ai/io-2025-keynote/"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://blog.google/innovation-and-ai/products/veo-updates-flow/"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://blog.google/innovation-and-ai/technology/ai/veo-3-1-ingredients-to-video/"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://blog.google/innovation-and-ai/technology/ai/veo-3-1-lite/"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-omni/"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://blog.google/innovation-and-ai/technology/ai/google-io-2026-all-our-announcements/"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://edition.cnn.com/2026/03/24/tech/openai-sora-video-app-shutting-down"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://help.openai.com/en/articles/20001152-sora-shutdown-faq"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://www.npr.org/2026/03/25/g-s1-115055/openai-pulls-the-plug-on-sora-the-viral-ai-video-app-that-sparked-deepfake-concerns"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://variety.com/2026/digital/news/openai-shutting-down-sora-video-disney-1236698277/"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://runway.com/research/introducing-runway-gen-4.5"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://startlandnews.com/2026/03/disney-openai-screenland/"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://ir.kuaishou.com/news-releases/news-release-details/kling-ai-launches-30-model-ushering-era-where-everyone-can-be"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://ir.kuaishou.com/news-releases/news-release-details/kling-ai-officially-launches-next-generation-kling-40-raising/"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://helpx.adobe.com/creative-cloud/apps/generative-ai/non-adobe-models-in-adobe-products.html"
+    },
+    {
+      "id": "32",
+      "rel": "reference",
+      "resource": "https://www.adobe.com/products/firefly/partner-models/luma-ai.html"
+    },
+    {
+      "id": "33",
+      "rel": "reference",
+      "resource": "https://techcrunch.com/2026/01/26/synthesia-hits-4b-valuation-lets-employees-cash-in/"
+    },
+    {
+      "id": "34",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1812.01717"
+    },
+    {
+      "id": "35",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2311.17982"
+    },
+    {
+      "id": "36",
+      "rel": "standard",
+      "resource": "https://spec.c2pa.org/specifications/specifications/2.2/specs/C2PA_Specification"
+    },
+    {
+      "id": "37",
+      "rel": "reference",
+      "resource": "https://c2pa.org/wp-content/uploads/sites/33/2026/07/Use-of-Content-Credentials-to-Identify-Synthetic-and-Non-Synthetic-Content.pdf"
+    },
+    {
+      "id": "38",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act"
+    },
+    {
+      "id": "39",
+      "rel": "reference",
+      "resource": "https://www.goodwinlaw.com/en/insights/publications/2026/08/alerts-technology-dpc-eu-ai-act-transparency-obligations-now-in-force"
+    },
+    {
+      "id": "40",
+      "rel": "reference",
+      "resource": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/eu-ai-act-implementation-timeline"
+    },
+    {
+      "id": "41",
+      "rel": "standard",
+      "resource": "https://www.legislation.gov.uk/ukpga/2025/18/section/138/2026-02-06"
+    }
+  ]
 }

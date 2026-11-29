@@ -20,7 +20,6 @@ enables:
   - urn:ngm:class:risk-assessment
   - urn:ngm:class:recommendation-system
   - urn:ngm:class:decision-support
-  - urn:ngm:class:decision-support
 contrastsWith:
   - urn:ngm:class:descriptive-analytics
   - urn:ngm:class:prescriptive-analytics
@@ -35,12 +34,11 @@ uses:
   - urn:ngm:class:classification
   - urn:ngm:class:ensemble-methods
   - urn:ngm:class:time-series-analysis
-  - urn:ngm:class:regression
 partOf:
   - urn:ngm:class:business-intelligence
 relatedTo:
   - urn:ngm:class:exploratory-data-analysis
-  - urn:ngm:class:model-inference
+  - urn:ngm:class:inference
   - urn:ngm:class:natural-language-processing
   - urn:ngm:class:supply-chain
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}

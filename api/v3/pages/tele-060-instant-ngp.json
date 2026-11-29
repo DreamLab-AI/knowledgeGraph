@@ -29,8 +29,8 @@
     "hasPart": [],
     "requires": [
       {
-        "id": "urn:ngm:class:neural-radiance-fields",
-        "label": "Neural Radiance Fields"
+        "id": "urn:ngm:class:neural-radiance-field",
+        "label": "Neural Radiance Field"
       },
       {
         "id": "urn:ngm:class:differentiable-rendering",
@@ -48,8 +48,8 @@
     "contrastsWith": [],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:ne-rf",
-        "label": "NeRF"
+        "id": "urn:ngm:class:neural-radiance-field",
+        "label": "Neural Radiance Field"
       }
     ],
     "uses": [],
@@ -93,8 +93,8 @@
   "inheritedRelations": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:gaussian-splatting",
-        "label": "Gaussian Splatting"
+        "id": "urn:ngm:class:3-d-gaussian-splatting",
+        "label": "3D Gaussian Splatting"
       },
       {
         "id": "urn:ngm:class:neural-scene-representation",
@@ -127,8 +127,8 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:graphics-processing-unit",
-        "label": "Graphics Processing Unit"
+        "id": "urn:ngm:class:gpu",
+        "label": "GPU"
       },
       {
         "id": "urn:ngm:class:implicit-neural-representation",
@@ -143,10 +143,6 @@
         "label": "3D Geometry"
       },
       {
-        "id": "urn:ngm:class:gpu",
-        "label": "GPU"
-      },
-      {
         "id": "urn:ngm:class:linear-algebra",
         "label": "Linear Algebra"
       },
@@ -157,6 +153,10 @@
       {
         "id": "urn:ngm:class:low-latency",
         "label": "Low Latency"
+      },
+      {
+        "id": "urn:ngm:class:real-time-rendering",
+        "label": "Real-Time Rendering"
       }
     ],
     "enables": [
@@ -370,8 +370,8 @@
       "label": "Novel View Synthesis"
     },
     {
-      "slug": "ne-rf",
-      "label": "NeRF"
+      "slug": "neural-radiance-field",
+      "label": "Neural Radiance Field"
     },
     {
       "slug": "neural-rendering",
@@ -388,8 +388,8 @@
       "label": "AI Avatars"
     },
     {
-      "slug": "neural-radiance-fields",
-      "label": "Neural Radiance Fields"
+      "slug": "neural-radiance-field",
+      "label": "Neural Radiance Field"
     }
   ],
   "reviewBinding": {

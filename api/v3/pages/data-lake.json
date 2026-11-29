@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A centralized repository that stores structured, semi-structured, and unstructured data at any scale in its native format, deferring schema enforcement to query time (schema-on-read). Data lakes enable big-data analytics, machine learning pipelines, and exploratory analysis without upfront data modelling, serving as the foundational ingestion layer for modern data architectures.",
+  "definition": "A data lake is a centralised repository that holds large volumes of structured, semi-structured and unstructured data in its original format, usually on low-cost object storage, and applies a schema only when the data is read (schema-on-read). It serves as the raw ingestion and storage layer from which analytics, machine learning and exploratory work draw their data.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:data-storage",
@@ -44,8 +44,8 @@
         "label": "Batch Processing"
       },
       {
-        "id": "urn:ngm:class:metadata-catalog",
-        "label": "Metadata Catalog"
+        "id": "urn:ngm:class:data-catalogue",
+        "label": "Data Catalogue"
       },
       {
         "id": "urn:ngm:class:object-storage",
@@ -118,6 +118,10 @@
       {
         "id": "urn:ngm:class:apache-iceberg",
         "label": "Apache Iceberg"
+      },
+      {
+        "id": "urn:ngm:class:apache-spark",
+        "label": "Apache Spark"
       }
     ],
     "supports": [
@@ -139,8 +143,8 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:data-fabric-architecture",
-        "label": "Data Fabric Architecture"
+        "id": "urn:ngm:class:data-fabric",
+        "label": "Data Fabric"
       },
       {
         "id": "urn:ngm:class:graph-database",
@@ -149,6 +153,22 @@
       {
         "id": "urn:ngm:class:data-mesh",
         "label": "Data Mesh"
+      },
+      {
+        "id": "urn:ngm:class:data-ingestion",
+        "label": "Data Ingestion"
+      },
+      {
+        "id": "urn:ngm:class:data-quality",
+        "label": "Data Quality"
+      },
+      {
+        "id": "urn:ngm:class:data-lineage",
+        "label": "Data Lineage"
+      },
+      {
+        "id": "urn:ngm:class:data-catalogue",
+        "label": "Data Catalogue"
       }
     ]
   },
@@ -472,8 +492,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       },
       {
         "id": "urn:ngm:class:cloud-native-computing-foundation",
@@ -557,6 +577,10 @@
       "label": "Activity Data"
     },
     {
+      "slug": "apache-airflow",
+      "label": "Apache Airflow"
+    },
+    {
       "slug": "dataset",
       "label": "Dataset"
     },
@@ -569,5 +593,47 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "ibm-data-lake",
+      "rel": "reference",
+      "resource": "https://www.ibm.com/think/topics/data-lake"
+    },
+    {
+      "id": "infoworld-data-lake",
+      "rel": "reference",
+      "resource": "https://www.infoworld.com/article/2335103/what-is-a-data-lake-massively-scalable-storage-for-big-data-analytics.html"
+    },
+    {
+      "id": "ieee-data-lakes-survey",
+      "rel": "reference",
+      "resource": "https://ieeexplore.ieee.org/document/10107808/"
+    },
+    {
+      "id": "sawadogo-darmont-arch",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2107.11152"
+    },
+    {
+      "id": "aws-what-is-data-lake",
+      "rel": "reference",
+      "resource": "https://aws.amazon.com/what-is/data-lake/"
+    },
+    {
+      "id": "aws-lakes-vs-mesh",
+      "rel": "reference",
+      "resource": "https://aws.amazon.com/blogs/enterprise-strategy/data-lakes-vs-data-mesh-navigating-the-future-of-organizational-data-strategies/"
+    },
+    {
+      "id": "cidr-lakehouse-2021",
+      "rel": "reference",
+      "resource": "https://www.cidrdb.org/cidr2021/papers/cidr2021_paper17.pdf"
+    },
+    {
+      "id": "databricks-tabular-2024",
+      "rel": "evidence",
+      "resource": "https://www.databricks.com/company/newsroom/press-releases/databricks-agrees-acquire-tabular-company-founded-original-creators"
+    }
+  ]
 }

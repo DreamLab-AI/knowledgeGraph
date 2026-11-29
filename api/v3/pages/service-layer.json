@@ -58,8 +58,8 @@
         "label": "API Management"
       },
       {
-        "id": "urn:ngm:class:data-models",
-        "label": "Data Models"
+        "id": "urn:ngm:class:data-model",
+        "label": "Data Model"
       },
       {
         "id": "urn:ngm:class:service-orchestration",
@@ -80,8 +80,8 @@
         "label": "Service Discovery"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       }
     ],
     "dependsOn": [
@@ -90,8 +90,8 @@
         "label": "Middleware Layer"
       },
       {
-        "id": "urn:ngm:class:database-systems",
-        "label": "Database Systems"
+        "id": "urn:ngm:class:database",
+        "label": "Database"
       },
       {
         "id": "urn:ngm:class:message-queue",
@@ -228,8 +228,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       }
     ],
     "contrastsWith": [
@@ -431,8 +431,8 @@
       "label": "InfrastructureDomain"
     },
     {
-      "slug": "microservices-architecture",
-      "label": "Microservices Architecture"
+      "slug": "microservices",
+      "label": "Microservices"
     },
     {
       "slug": "middleware-layer",
@@ -453,8 +453,8 @@
       "label": "Call Centres"
     },
     {
-      "slug": "chatbots",
-      "label": "Chatbots"
+      "slug": "chatbot",
+      "label": "Chatbot"
     },
     {
       "slug": "etsi-domain-interoperability",

@@ -74,6 +74,10 @@
   "inheritedRelations": {
     "hasPart": [
       {
+        "id": "urn:ngm:class:cache-layer",
+        "label": "Cache System"
+      },
+      {
         "id": "urn:ngm:class:edge-server",
         "label": "Edge Server"
       },
@@ -82,8 +86,16 @@
         "label": "Load Balancer"
       },
       {
+        "id": "urn:ngm:class:origin-server",
+        "label": "Origin Server"
+      },
+      {
         "id": "urn:ngm:class:point-of-presence",
         "label": "Point of Presence"
+      },
+      {
+        "id": "urn:ngm:class:routing-protocol",
+        "label": "Routing Protocol"
       },
       {
         "id": "urn:ngm:class:web-application-firewall",
@@ -92,18 +104,6 @@
       {
         "id": "urn:ngm:class:content-delivery-network",
         "label": "Content Delivery Network"
-      },
-      {
-        "id": "urn:ngm:class:edge-computing",
-        "label": "Edge Computing"
-      },
-      {
-        "id": "urn:ngm:class:network-component",
-        "label": "Network Component"
-      },
-      {
-        "id": "urn:ngm:class:network-protocol",
-        "label": "Network Protocol"
       }
     ],
     "requires": [
@@ -120,8 +120,16 @@
         "label": "Load Balancing"
       },
       {
+        "id": "urn:ngm:class:network-infrastructure",
+        "label": "Network Infrastructure"
+      },
+      {
         "id": "urn:ngm:class:origin-server",
         "label": "Origin Server"
+      },
+      {
+        "id": "urn:ngm:class:storage-systems",
+        "label": "Storage Systems"
       },
       {
         "id": "urn:ngm:class:transport-layer-security",
@@ -130,14 +138,6 @@
       {
         "id": "urn:ngm:class:identity-and-access-management",
         "label": "Identity and Access Management"
-      },
-      {
-        "id": "urn:ngm:class:network-security",
-        "label": "Network Security"
-      },
-      {
-        "id": "urn:ngm:class:physical-layer",
-        "label": "Physical Layer"
       }
     ],
     "enables": [
@@ -150,8 +150,16 @@
         "label": "DDoS Mitigation"
       },
       {
+        "id": "urn:ngm:class:ddos-protection",
+        "label": "DDoS Protection"
+      },
+      {
         "id": "urn:ngm:class:edge-computing",
         "label": "Edge Computing"
+      },
+      {
+        "id": "urn:ngm:class:geographic-redundancy",
+        "label": "Geographic Redundancy"
       },
       {
         "id": "urn:ngm:class:latency",
@@ -162,19 +170,35 @@
         "label": "Low-Latency Delivery"
       },
       {
-        "id": "urn:ngm:class:origin-offload",
-        "label": "Origin Offload"
-      },
-      {
-        "id": "urn:ngm:class:serverless-architecture",
-        "label": "Serverless Edge Compute"
-      },
-      {
-        "id": "urn:ngm:class:cloud-computing",
-        "label": "Cloud Computing"
+        "id": "urn:ngm:class:low-latency-content-delivery",
+        "label": "Low-Latency Content Delivery"
       }
     ],
     "dependsOn": [
+      {
+        "id": "urn:ngm:class:data-centre",
+        "label": "Data Centre"
+      },
+      {
+        "id": "urn:ngm:class:internet-service-provider",
+        "label": "Internet Service Provider"
+      },
+      {
+        "id": "urn:ngm:class:network-protocol",
+        "label": "Network Protocol"
+      },
+      {
+        "id": "urn:ngm:class:bandwidth-adaptation",
+        "label": "Bandwidth Adaptation"
+      },
+      {
+        "id": "urn:ngm:class:latency",
+        "label": "Latency"
+      },
+      {
+        "id": "urn:ngm:class:optical-fibre",
+        "label": "Optical Fibre"
+      },
       {
         "id": "urn:ngm:class:power-infrastructure",
         "label": "Power Infrastructure"
@@ -194,8 +218,16 @@
         "label": "Peer-to-Peer Network"
       },
       {
+        "id": "urn:ngm:class:compute-infrastructure",
+        "label": "Compute Infrastructure"
+      },
+      {
         "id": "urn:ngm:class:overlay-network",
         "label": "Overlay Network"
+      },
+      {
+        "id": "urn:ngm:class:storage-infrastructure",
+        "label": "Storage Infrastructure"
       },
       {
         "id": "urn:ngm:class:application-layer",
@@ -204,8 +236,12 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
+      },
+      {
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:edge-inference",
@@ -224,16 +260,12 @@
         "label": "Blockchain Network"
       },
       {
+        "id": "urn:ngm:class:decentralised-network",
+        "label": "Decentralised Network"
+      },
+      {
         "id": "urn:ngm:class:federated-learning",
         "label": "Federated Learning"
-      },
-      {
-        "id": "urn:ngm:class:data",
-        "label": "Data"
-      },
-      {
-        "id": "urn:ngm:class:governance",
-        "label": "Governance"
       }
     ],
     "uses": [
@@ -276,8 +308,8 @@
         "label": "Cloud Infrastructure"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:scalability-pattern",
@@ -296,12 +328,12 @@
         "label": "Autonomous Systems"
       },
       {
-        "id": "urn:ngm:class:spatial-computing",
-        "label": "Spatial Computing"
+        "id": "urn:ngm:class:internet-of-things",
+        "label": "Internet of Things"
       },
       {
-        "id": "urn:ngm:class:fault-tolerance",
-        "label": "Fault Tolerance"
+        "id": "urn:ngm:class:spatial-computing",
+        "label": "Spatial Computing"
       }
     ],
     "standardizedBy": [
@@ -322,14 +354,18 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
       {
         "id": "urn:ngm:class:internet-infrastructure",
         "label": "Internet Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:network-infrastructure",
+        "label": "Network Infrastructure"
       },
       {
         "id": "urn:ngm:class:digital-infrastructure",
@@ -346,12 +382,12 @@
         "label": "Cloud Infrastructure"
       },
       {
-        "id": "urn:ngm:class:content-delivery-network-cdn",
-        "label": "Content Delivery Network (CDN)"
-      },
-      {
         "id": "urn:ngm:class:http-caching",
         "label": "HTTP Caching"
+      },
+      {
+        "id": "urn:ngm:class:infra-network-and-comms",
+        "label": "Network and Communication"
       },
       {
         "id": "urn:ngm:class:internet-infrastructure",

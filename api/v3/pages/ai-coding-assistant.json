@@ -39,16 +39,24 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:gpt",
-        "label": "GPT"
-      },
-      {
         "id": "urn:ngm:class:code-generation",
         "label": "Code Generation"
       },
       {
         "id": "urn:ngm:class:natural-language-processing",
         "label": "Natural Language Processing"
+      },
+      {
+        "id": "urn:ngm:class:model",
+        "label": "Model"
+      },
+      {
+        "id": "urn:ngm:class:ai-coding-agents",
+        "label": "AI Coding Agents"
+      },
+      {
+        "id": "urn:ngm:class:large-language-model",
+        "label": "Large Language Model"
       }
     ]
   },
@@ -256,10 +264,6 @@
         "label": "Deep Learning"
       },
       {
-        "id": "urn:ngm:class:large-language-model",
-        "label": "Large Language Model"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
       },
@@ -270,11 +274,24 @@
       {
         "id": "urn:ngm:class:ai-technique",
         "label": "AI Technique"
+      },
+      {
+        "id": "urn:ngm:class:responsible-ai",
+        "label": "Responsible AI"
       }
     ]
   },
   "wikilinks": [],
-  "backlinks": [],
+  "backlinks": [
+    {
+      "slug": "knowledge-work-augmentation",
+      "label": "Knowledge Work Augmentation"
+    },
+    {
+      "slug": "metr",
+      "label": "METR"
+    }
+  ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,

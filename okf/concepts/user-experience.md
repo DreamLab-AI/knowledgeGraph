@@ -4,7 +4,7 @@ type: Class
 title: User Experience
 resource: urn:ngm:class:user-experience
 domain: spatial-computing
-description: User Experience (UX) is the totality of perceptions, responses, and outcomes that a person encounters before, during, and after interacting with a product, service, or system — encompassing functional usability, aesthetic appeal, emotional resonance, accessibility, and long-term satisfaction. In spatial and immersive computing contexts, UX additionally addresses physical comfort, motion sickness m
+description: User experience (UX) is the quality of a person's whole encounter with a product, system or service, covering their perceptions, emotions, behaviour and outcomes before, during and after use. It extends beyond task efficiency to include aesthetics, comfort, meaning and trust. UX is both a property of a product and a design practice that relies on user research, prototyping and testing, and it is d
 maturity: mature
 quality: 0.72
 is-a:
@@ -24,7 +24,6 @@ enables:
   - urn:ngm:class:immersive-experience
   - urn:ngm:class:user-engagement
   - urn:ngm:class:accessibility
-  - urn:ngm:class:accessibility
 dependsOn:
   - urn:ngm:class:cognitive-load
   - urn:ngm:class:affordance
@@ -39,10 +38,9 @@ bridgesTo:
 uses:
   - urn:ngm:class:heuristic-evaluation
   - urn:ngm:class:journey-mapping
-  - urn:ngm:class:personas
+  - urn:ngm:class:persona
 standardizedBy:
   - urn:ngm:class:iso-9241-210
-  - urn:ngm:class:wcag-2-2
   - urn:ngm:class:wcag-2-2
 partOf:
   - urn:ngm:class:human-computer-interaction
@@ -51,9 +49,9 @@ relatedTo:
   - urn:ngm:class:service-design
   - urn:ngm:class:ergonomics
   - urn:ngm:class:design-thinking
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # User Experience
 
-User Experience (UX) is the totality of perceptions, responses, and outcomes that a person encounters before, during, and after interacting with a product, service, or system — encompassing functional usability, aesthetic appeal, emotional resonance, accessibility, and long-term satisfaction. In spatial and immersive computing contexts, UX additionally addresses physical comfort, motion sickness mitigation, spatial audio fidelity, haptic feedback, and the cognitive load imposed by three-dimensional interaction paradigms. UX design is an iterative, evidence-based discipline drawing on human-computer interaction research, cognitive psychology, and ergonomics, and is formalised in ISO 9241-210 as encompassing all perceptions and responses resulting from actual or anticipated use. Empirical evaluation methods — including heuristic analysis, usability testing, eye tracking, and physiological measurement — ground UX practice in observable user behaviour.
+User experience (UX) is the quality of a person's whole encounter with a product, system or service, covering their perceptions, emotions, behaviour and outcomes before, during and after use. It extends beyond task efficiency to include aesthetics, comfort, meaning and trust. UX is both a property of a product and a design practice that relies on user research, prototyping and testing, and it is defined in the international standard ISO 9241-210.

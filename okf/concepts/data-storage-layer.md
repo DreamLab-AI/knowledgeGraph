@@ -13,22 +13,19 @@ is-a:
 hasPart:
   - urn:ngm:class:cache-layer
   - urn:ngm:class:object-storage
-  - urn:ngm:class:database-system
-  - urn:ngm:class:object-storage
+  - urn:ngm:class:database
   - urn:ngm:class:blockchain-storage
   - urn:ngm:class:cdn-storage
 requires:
   - urn:ngm:class:backup-and-recovery
   - urn:ngm:class:network-infrastructure
   - urn:ngm:class:storage-hardware
-  - urn:ngm:class:backup-and-recovery
 enables:
   - urn:ngm:class:content-distribution
   - urn:ngm:class:state-management
   - urn:ngm:class:data-analytics
   - urn:ngm:class:asset-persistence
   - urn:ngm:class:user-profile-storage
-  - urn:ngm:class:state-management
 dependsOn:
   - urn:ngm:class:replication
   - urn:ngm:class:on-chain-data-indexing

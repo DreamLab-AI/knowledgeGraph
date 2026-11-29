@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A collaborative educational approach in virtual environments and metaverse platforms where groups of learners work toger to construct knowledge, share experiences, and solve problems through social interaction, benefiting from diverse perspectives, AI-powered personalization, and immersive VR/AR ...",
+  "definition": "Collective learning, also called collaborative learning in this vault, is an educational approach in which groups of learners build knowledge together through shared tasks, discussion and joint problem-solving. In its technology-mediated form the group works inside a shared digital space, such as a video platform, a virtual classroom or an immersive virtual reality environment, where embodied avatars, spatial audio and shared objects support communication and coordination.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-technique",
@@ -43,6 +43,14 @@
       {
         "id": "urn:ngm:class:virtual-environment",
         "label": "Virtual Environment"
+      },
+      {
+        "id": "urn:ngm:class:shared-workspace",
+        "label": "Shared Workspace"
+      },
+      {
+        "id": "urn:ngm:class:social-presence",
+        "label": "Social Presence"
       }
     ],
     "enables": [
@@ -59,11 +67,28 @@
         "label": "Peer Learning"
       },
       {
-        "id": "urn:ngm:class:collaboration",
-        "label": "Global Collaboration"
+        "id": "urn:ngm:class:social-learning",
+        "label": "Social Learning"
+      },
+      {
+        "id": "urn:ngm:class:remote-collaboration",
+        "label": "Remote Collaboration"
+      },
+      {
+        "id": "urn:ngm:class:collective-intelligence",
+        "label": "Collective Intelligence"
       }
     ],
-    "dependsOn": [],
+    "dependsOn": [
+      {
+        "id": "urn:ngm:class:avatar",
+        "label": "Avatar Representation"
+      },
+      {
+        "id": "urn:ngm:class:network-infrastructure",
+        "label": "Network Infrastructure"
+      }
+    ],
     "implements": [],
     "contrastsWith": [],
     "bridgesTo": [
@@ -74,13 +99,49 @@
       {
         "id": "urn:ngm:class:telecollaboration",
         "label": "Telecollaboration"
+      },
+      {
+        "id": "urn:ngm:class:federated-learning",
+        "label": "Federated Learning"
       }
     ],
-    "uses": [],
-    "supports": [],
+    "uses": [
+      {
+        "id": "urn:ngm:class:immersive-technology",
+        "label": "Immersive Technology"
+      },
+      {
+        "id": "urn:ngm:class:spatial-audio",
+        "label": "Spatial Audio"
+      },
+      {
+        "id": "urn:ngm:class:collaboration-platform",
+        "label": "Real-Time Collaboration Platform"
+      }
+    ],
+    "supports": [
+      {
+        "id": "urn:ngm:class:experiential-learning",
+        "label": "Experiential Learning"
+      },
+      {
+        "id": "urn:ngm:class:formative-assessment",
+        "label": "Formative Assessment"
+      }
+    ],
     "standardizedBy": [],
-    "partOf": [],
-    "relatedTo": []
+    "partOf": [
+      {
+        "id": "urn:ngm:class:educational-methodology",
+        "label": "Educational Methodology"
+      }
+    ],
+    "relatedTo": [
+      {
+        "id": "urn:ngm:class:metaverse",
+        "label": "Metaverse"
+      }
+    ]
   },
   "inferredSuperClasses": [
     {
@@ -316,10 +377,6 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
       },
@@ -342,6 +399,10 @@
       {
         "id": "urn:ngm:class:responsible-ai",
         "label": "Responsible AI"
+      },
+      {
+        "id": "urn:ngm:class:avatar-system",
+        "label": "Avatar System"
       }
     ]
   },
@@ -381,17 +442,92 @@
     {
       "slug": "virtual-environment",
       "label": "Virtual Environment"
+    },
+    {
+      "slug": "shared-workspace",
+      "label": "Shared Workspace"
+    },
+    {
+      "slug": "social-learning",
+      "label": "Social Learning"
+    },
+    {
+      "slug": "remote-collaboration",
+      "label": "Remote Collaboration"
     }
   ],
   "backlinks": [
     {
+      "slug": "ai-group-formation",
+      "label": "AI Group Formation"
+    },
+    {
       "slug": "collective-intelligence-system",
       "label": "Collective Intelligence System"
+    },
+    {
+      "slug": "education-metaverse",
+      "label": "Education Metaverse"
+    },
+    {
+      "slug": "federated-learning",
+      "label": "Federated Learning"
+    },
+    {
+      "slug": "peer-learning",
+      "label": "Peer Learning"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://link.springer.com/article/10.1007/s10055-024-00975-4"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2023.1159905/full"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.theverge.com/tech/863209/meta-has-discontinued-its-metaverse-for-work-too"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://work.meta.com/help/631508646026213"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://ouci.dntb.gov.ua/en/works/7WjZNQzw/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://link.springer.com/article/10.1007/s10055-025-01280-4"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://webobjects2.cdw.com/is/content/CDW/cdw/on-domain-cdw/brands/meta/industry-customer-stories-new.pdf"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://link.springer.com/article/10.1007/s10055-025-01136-x"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://zenodo.org/records/24342703/files/Immersive%20Virtual%20Reality%20Improve%20Learning%20Outcomes%20in%20Higher%20Education%20A%20Critical%20Quantitative%20Review%20of%20Experimental%20Evidence.pdf?download=1"
+    }
+  ]
 }

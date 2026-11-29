@@ -21,7 +21,7 @@ enables:
   - urn:ngm:class:api-contract
   - urn:ngm:class:data-interoperability
 contrastsWith:
-  - urn:ngm:class:database-system
+  - urn:ngm:class:database
 bridgesTo:
   - urn:ngm:class:artificial-intelligence
   - urn:ngm:class:distributed-collaboration

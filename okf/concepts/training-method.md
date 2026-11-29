@@ -18,17 +18,23 @@ hasPart:
   - urn:ngm:class:reinforcement-learning
   - urn:ngm:class:fine-tuning
   - urn:ngm:class:pretraining
+  - urn:ngm:class:transfer-learning
+  - urn:ngm:class:contrastive-learning
 requires:
   - urn:ngm:class:loss-function
   - urn:ngm:class:neural-network
+  - urn:ngm:class:training-data
+  - urn:ngm:class:machine-learning-discipline-model
+enables:
+  - urn:ngm:class:fine-tuning
 relatedTo:
   - urn:ngm:class:optimisation-algorithm
-  - urn:ngm:class:machine-learning
   - urn:ngm:class:transfer-learning
   - urn:ngm:class:mixed-precision-training
   - urn:ngm:class:distributed-training
   - urn:ngm:class:gradient-clipping
   - urn:ngm:class:learning-rate-schedule
+  - urn:ngm:class:artificial-intelligence
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

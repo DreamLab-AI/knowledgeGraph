@@ -9,7 +9,7 @@ maturity: emerging
 quality: 0.62
 is-a:
   - urn:ngm:class:spatial-computing
-  - urn:ngm:class:environmental-mapping
+  - urn:ngm:class:environment-mapping
 enables:
   - urn:ngm:class:wayfinding
   - urn:ngm:class:asset-tracking

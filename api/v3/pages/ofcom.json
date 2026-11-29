@@ -110,8 +110,8 @@
         "label": "Online Safety Act 2023"
       },
       {
-        "id": "urn:ngm:class:uk-online-safety-act",
-        "label": "UK Online Safety Act"
+        "id": "urn:ngm:class:online-safety-act-2023",
+        "label": "Online Safety Act 2023"
       },
       {
         "id": "urn:ngm:class:content-moderation",
@@ -332,6 +332,10 @@
       {
         "id": "urn:ngm:class:regulatory-technology",
         "label": "Regulatory Technology"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -362,8 +366,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -412,8 +416,20 @@
       "label": "Death of the Internet"
     },
     {
+      "slug": "enforcement",
+      "label": "Enforcement"
+    },
+    {
       "slug": "identity-verification",
       "label": "Identity Verification"
+    },
+    {
+      "slug": "online-safety",
+      "label": "Online Safety"
+    },
+    {
+      "slug": "technology-policy",
+      "label": "Technology Policy"
     }
   ],
   "reviewBinding": {

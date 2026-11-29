@@ -4,13 +4,13 @@ type: Class
 title: Carbon Neutral Blockchain
 resource: urn:ngm:class:carbon-neutral-blockchain
 domain: blockchain
-description: "Carbon Neutral Blockchain is any distributed ledger infrastructure that achieves net-zero or carbon-negative lifecycle greenhouse gas emissions through one or more of three principal mechanisms: (1) Consensus mechanism transition: Adoption of low-energy Consensus Mechanisms — pre-eminently"
+description: A carbon neutral blockchain is a distributed ledger whose operation is claimed to cause no net greenhouse gas emissions, either because its consensus mechanism uses very little electricity or because the remaining emissions are offset or matched with purchased clean energy. The term also covers ledgers that record carbon credits and energy certificates. Claims range from measured low consumption t
 maturity: established
 quality: 0.53
 is-a:
   - urn:ngm:class:bc-governance-and-regulation
   - urn:ngm:class:blockchain
-  - urn:ngm:class:distributed-ledger-technology
+  - urn:ngm:class:distributed-ledger
   - urn:ngm:class:sustainable-technology
   - urn:ngm:class:green-infrastructure
   - urn:ngm:class:climate-aligned-finance
@@ -26,7 +26,6 @@ hasPart:
   - urn:ngm:class:renewable-energy-certificates
   - urn:ngm:class:carbon-credits
   - urn:ngm:class:energy-metering-system
-  - urn:ngm:class:sustainability-reporting
   - urn:ngm:class:ghg-protocol-accounting
 requires:
   - urn:ngm:class:energy-audit
@@ -49,9 +48,7 @@ enables:
   - urn:ngm:class:carbon-credits
   - urn:ngm:class:voluntary-carbon-market
   - urn:ngm:class:carbon-credit-tracking
-  - urn:ngm:class:carbon-credits
-  - urn:ngm:class:carbon-markets
-  - urn:ngm:class:sustainable-supply-chain
+  - urn:ngm:class:sustainable-supply-chains
 dependsOn:
   - urn:ngm:class:proof-of-stake
   - urn:ngm:class:renewable-energy
@@ -69,15 +66,12 @@ implements:
   - urn:ngm:class:paris-agreement
   - urn:ngm:class:carbon-neutrality
   - urn:ngm:class:science-based-targets
-  - urn:ngm:class:paris-agreement
-  - urn:ngm:class:environmental-accounting
-  - urn:ngm:class:carbon-neutrality
 contrastsWith:
   - urn:ngm:class:proof-of-work
   - urn:ngm:class:bitcoin-proof-of-work-protocol-mining
   - urn:ngm:class:energy-intensive-blockchain
   - urn:ngm:class:high-carbon-consensus
-  - urn:ngm:class:traditional-carbon-registry
+  - urn:ngm:class:carbon-registry
   - urn:ngm:class:centralised-carbon-market
 bridgesTo:
   - urn:ngm:class:sustainability
@@ -93,7 +87,6 @@ uses:
   - urn:ngm:class:hashgraph-consensus
   - urn:ngm:class:renewable-energy-certificates
   - urn:ngm:class:climatetrade
-  - urn:ngm:class:energy-attribute-certificates
 supports:
   - urn:ngm:class:carbon-neutrality
   - urn:ngm:class:climate-commitments
@@ -112,9 +105,7 @@ standardizedBy:
   - urn:ngm:class:integrity-council-for-the-voluntary-carbon-market
   - urn:ngm:class:iso-14064
   - urn:ngm:class:pas-2060
-  - urn:ngm:class:verra-vcs-standard
-  - urn:ngm:class:verra-vcs-standard
-  - urn:ngm:class:energy-attribute-certificates
+  - urn:ngm:class:verified-carbon-standard
 relatedTo:
   - urn:ngm:class:algorand
   - urn:ngm:class:carbon-credits
@@ -125,15 +116,14 @@ relatedTo:
   - urn:ngm:class:hedera-hashgraph
   - urn:ngm:class:polkadot
   - urn:ngm:class:tezos
-  - urn:ngm:class:blockchain
   - urn:ngm:class:cardano
   - urn:ngm:class:ethereum
   - urn:ngm:class:smart-contract
   - urn:ngm:class:solana
   - urn:ngm:class:carbon-credits
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:47:38Z"}
 ---
 
 # Carbon Neutral Blockchain
 
-Carbon Neutral Blockchain is any distributed ledger infrastructure that achieves net-zero or carbon-negative lifecycle greenhouse gas emissions through one or more of three principal mechanisms: (1) Consensus mechanism transition: Adoption of low-energy Consensus Mechanisms — pre-eminently
+A carbon neutral blockchain is a distributed ledger whose operation is claimed to cause no net greenhouse gas emissions, either because its consensus mechanism uses very little electricity or because the remaining emissions are offset or matched with purchased clean energy. The term also covers ledgers that record carbon credits and energy certificates. Claims range from measured low consumption to self-declared, offset-based neutrality, and are judged against carbon accounting and verification standards.

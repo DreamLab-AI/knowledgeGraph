@@ -13,7 +13,7 @@ hasPart:
   - urn:ngm:class:verifiable-credential-standard
   - urn:ngm:class:challenge-response-protocol
 requires:
-  - urn:ngm:class:cryptographic-keys
+  - urn:ngm:class:cryptographic-key
   - urn:ngm:class:public-key-infrastructure
   - urn:ngm:class:secure-channel
 enables:

@@ -129,12 +129,20 @@
     ],
     "requires": [
       {
+        "id": "urn:ngm:class:crafted-perturbations",
+        "label": "Crafted Perturbations"
+      },
+      {
+        "id": "urn:ngm:class:knowledge-of-target-model",
+        "label": "Knowledge of Target Model"
+      },
+      {
         "id": "urn:ngm:class:machine-learning-discipline-model",
         "label": "Machine Learning Model"
       },
       {
-        "id": "urn:ngm:class:threat-model",
-        "label": "Threat Model"
+        "id": "urn:ngm:class:threat-modelling",
+        "label": "Threat Modelling"
       },
       {
         "id": "urn:ngm:class:computational-infrastructure",
@@ -151,8 +159,16 @@
         "label": "Adversarial Robustness"
       },
       {
+        "id": "urn:ngm:class:model-evasion",
+        "label": "Model Evasion"
+      },
+      {
         "id": "urn:ngm:class:red-teaming",
         "label": "Red Team Testing"
+      },
+      {
+        "id": "urn:ngm:class:system-manipulation",
+        "label": "System Manipulation"
       },
       {
         "id": "urn:ngm:class:autonomous-system",
@@ -169,10 +185,6 @@
       {
         "id": "urn:ngm:class:personalisation",
         "label": "Personalisation"
-      },
-      {
-        "id": "urn:ngm:class:predictive-analytics",
-        "label": "Predictive Analytics"
       }
     ],
     "contrastsWith": [
@@ -227,10 +239,6 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
       },
@@ -243,16 +251,20 @@
         "label": "AI Safety"
       },
       {
+        "id": "urn:ngm:class:ai-security-threats",
+        "label": "AI Security Threats"
+      },
+      {
+        "id": "urn:ngm:class:ai-technique",
+        "label": "AI Technique"
+      },
+      {
         "id": "urn:ngm:class:computer-vision",
         "label": "Computer Vision"
       },
       {
         "id": "urn:ngm:class:differential-privacy",
         "label": "Differential Privacy"
-      },
-      {
-        "id": "urn:ngm:class:accountability",
-        "label": "Accountability"
       }
     ]
   },
@@ -290,14 +302,6 @@
       "label": "computer vision"
     },
     {
-      "slug": "computer-vision",
-      "label": "Computer Vision"
-    },
-    {
-      "slug": "diffusion-models",
-      "label": "Diffusion Models"
-    },
-    {
       "slug": "fooocus",
       "label": "Fooocus"
     },
@@ -314,7 +318,7 @@
       "label": "MetaverseDomain"
     },
     {
-      "slug": "transformers",
+      "slug": "transformer-architecture",
       "label": "Transformers"
     },
     {
@@ -326,6 +330,14 @@
     {
       "slug": "data-breach",
       "label": "Data Breach"
+    },
+    {
+      "slug": "etsi-isg-ai",
+      "label": "ETSI ISG AI"
+    },
+    {
+      "slug": "spam-filtering",
+      "label": "Spam Filtering"
     },
     {
       "slug": "training-data",

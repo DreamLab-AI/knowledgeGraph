@@ -234,10 +234,6 @@
         "label": "Spatial Computing"
       },
       {
-        "id": "urn:ngm:class:spatial-computing-paradigm",
-        "label": "Spatial Computing Paradigm"
-      },
-      {
         "id": "urn:ngm:class:edge-computing",
         "label": "Edge Computing"
       },
@@ -248,6 +244,10 @@
       {
         "id": "urn:ngm:class:hardware-acceleration",
         "label": "Hardware Acceleration"
+      },
+      {
+        "id": "urn:ngm:class:on-device-inference",
+        "label": "On-Device Inference"
       }
     ],
     "dependsOn": [
@@ -260,8 +260,8 @@
         "label": "GPU"
       },
       {
-        "id": "urn:ngm:class:semiconductor-fabrication",
-        "label": "Semiconductor Fabrication"
+        "id": "urn:ngm:class:semiconductor-manufacturing",
+        "label": "Semiconductor Manufacturing"
       },
       {
         "id": "urn:ngm:class:supply-chain",

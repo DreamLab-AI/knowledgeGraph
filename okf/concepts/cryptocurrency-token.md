@@ -13,7 +13,7 @@ hasPart:
   - urn:ngm:class:fungible-token
   - urn:ngm:class:governance-token
   - urn:ngm:class:utility-token
-  - urn:ngm:class:non-fungible-token
+  - urn:ngm:class:nft
   - urn:ngm:class:security-token
   - urn:ngm:class:wrapped-token
 requires:
@@ -48,7 +48,7 @@ partOf:
   - urn:ngm:class:decentralised-finance
   - urn:ngm:class:token-economy
 relatedTo:
-  - urn:ngm:class:token-economics
+  - urn:ngm:class:tokenomics
   - urn:ngm:class:initial-coin-offering
   - urn:ngm:class:airdrop
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}

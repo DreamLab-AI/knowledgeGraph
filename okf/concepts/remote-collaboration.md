@@ -13,9 +13,8 @@ is-a:
 hasPart:
   - urn:ngm:class:video-conferencing
   - urn:ngm:class:asynchronous-communication
-  - urn:ngm:class:tc-0002-collaborative-document-editing
+  - urn:ngm:class:collaborative-editing
   - urn:ngm:class:virtual-workspace
-  - urn:ngm:class:tc-0002-collaborative-document-editing
 requires:
   - urn:ngm:class:network-connectivity
   - urn:ngm:class:identity-and-access-management
@@ -39,12 +38,11 @@ uses:
   - urn:ngm:class:spatial-audio
   - urn:ngm:class:operational-transformation
   - urn:ngm:class:version-control
-  - urn:ngm:class:conflict-free-replicated-data-types
+  - urn:ngm:class:crdt
 supports:
   - urn:ngm:class:agile-software-development
   - urn:ngm:class:open-source-development
   - urn:ngm:class:human-computer-interaction
-  - urn:ngm:class:agile-software-development
 relatedTo:
   - urn:ngm:class:computer-supported-cooperative-work
   - urn:ngm:class:presence-awareness

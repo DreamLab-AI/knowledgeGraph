@@ -32,7 +32,7 @@ implements:
 contrastsWith:
   - urn:ngm:class:data-parallelism
 bridgesTo:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:hardware-accelerator
 partOf:
   - urn:ngm:class:3d-parallelism

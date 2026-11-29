@@ -48,8 +48,8 @@
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:non-fungible-token",
-        "label": "Non-Fungible Token"
+        "id": "urn:ngm:class:nft",
+        "label": "NFT"
       },
       {
         "id": "urn:ngm:class:digital-art",
@@ -303,8 +303,8 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:seg-wit",
-        "label": "SegWit"
+        "id": "urn:ngm:class:segregated-witness",
+        "label": "Segregated Witness"
       },
       {
         "id": "urn:ngm:class:cryptographic-hash-function",
@@ -433,8 +433,8 @@
         "label": "Network Infrastructure"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       }
     ],
     "uses": [
@@ -485,8 +485,8 @@
         "label": "Neural Network Text Tokenisation"
       },
       {
-        "id": "urn:ngm:class:non-fungible-token",
-        "label": "Non-Fungible Token"
+        "id": "urn:ngm:class:nft",
+        "label": "NFT"
       },
       {
         "id": "urn:ngm:class:smart-contract",
@@ -497,12 +497,12 @@
         "label": "Stablecoin"
       },
       {
-        "id": "urn:ngm:class:web3",
-        "label": "Web3"
+        "id": "urn:ngm:class:tokenization",
+        "label": "Tokenization"
       },
       {
-        "id": "urn:ngm:class:model-compression",
-        "label": "Model Compression"
+        "id": "urn:ngm:class:web3",
+        "label": "Web3"
       }
     ],
     "standardizedBy": [
@@ -531,8 +531,8 @@
         "label": "ISO 24165 Digital Token Identifier"
       },
       {
-        "id": "urn:ngm:class:mi-ca-regulation",
-        "label": "MiCA Regulation"
+        "id": "urn:ngm:class:mi-ca",
+        "label": "MiCA"
       },
       {
         "id": "urn:ngm:class:erc-20",
@@ -571,10 +571,6 @@
         "label": "Digital Collectible"
       },
       {
-        "id": "urn:ngm:class:non-fungible-token",
-        "label": "Non-Fungible Token"
-      },
-      {
         "id": "urn:ngm:class:on-chain-storage",
         "label": "On-Chain Storage"
       },
@@ -595,8 +591,12 @@
         "label": "Blockchain Energy Consumption"
       },
       {
-        "id": "urn:ngm:class:decentralized-finance-de-fi",
-        "label": "Decentralized Finance (DeFi)"
+        "id": "urn:ngm:class:decentralised-finance",
+        "label": "Decentralised Finance"
+      },
+      {
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       }
     ]
   },

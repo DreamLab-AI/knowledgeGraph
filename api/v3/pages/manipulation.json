@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Manipulation is the capability of robotic or autonomous systems to physically interact with, grasp, reposition, and transform objects in an environment through controlled mechanical action. It integrates perception, kinematics, dynamics, and planning to enable precise, dexterous, and adaptive contact-rich tasks. Robotic manipulation encompasses the full pipeline from object detection and pose estimation through grasp planning, motion execution, and force-regulated contact control. As a foundational capability in intelligent systems, it bridges physical embodiment with higher-level task reasoning and is central to industrial automation, service robotics, and human-robot collaboration.",
+  "definition": "Manipulation is the capability of a robot to change the state of objects in its environment through controlled physical contact: grasping, repositioning, assembling, cutting, pouring or otherwise transforming them. It combines perception of object pose and geometry, kinematic and dynamic modelling, motion planning and contact control, and in recent years has increasingly been driven by learned policies. It is distinguished from locomotion, which moves the robot's own body rather than external objects.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:robotics-systems",
@@ -42,6 +42,14 @@
       {
         "id": "urn:ngm:class:trajectory-generation",
         "label": "Trajectory Generation"
+      },
+      {
+        "id": "urn:ngm:class:motion-planning",
+        "label": "Motion Planning"
+      },
+      {
+        "id": "urn:ngm:class:in-hand-manipulation",
+        "label": "In-Hand Manipulation"
       }
     ],
     "requires": [
@@ -62,8 +70,20 @@
         "label": "Collision Detection"
       },
       {
-        "id": "urn:ngm:class:pose-estimation",
-        "label": "Object Pose Estimation"
+        "id": "urn:ngm:class:robotics-perception",
+        "label": "Robotics Perception"
+      },
+      {
+        "id": "urn:ngm:class:robot-kinematics",
+        "label": "Robot Kinematics"
+      },
+      {
+        "id": "urn:ngm:class:contact-mechanics",
+        "label": "Contact Mechanics"
+      },
+      {
+        "id": "urn:ngm:class:perception",
+        "label": "Perception"
       }
     ],
     "enables": [
@@ -82,6 +102,22 @@
       {
         "id": "urn:ngm:class:teleoperation",
         "label": "Teleoperation"
+      },
+      {
+        "id": "urn:ngm:class:human-robot-interaction",
+        "label": "Human Robot Interaction"
+      },
+      {
+        "id": "urn:ngm:class:robot-learning",
+        "label": "Robot Learning"
+      },
+      {
+        "id": "urn:ngm:class:warehouse-automation",
+        "label": "Warehouse Automation"
+      },
+      {
+        "id": "urn:ngm:class:robotic-grasping",
+        "label": "Robotic Grasping"
       }
     ],
     "dependsOn": [
@@ -96,6 +132,18 @@
       {
         "id": "urn:ngm:class:sensor-fusion",
         "label": "Sensor Fusion"
+      },
+      {
+        "id": "urn:ngm:class:robotic-arm",
+        "label": "Robotic Arm"
+      },
+      {
+        "id": "urn:ngm:class:depth-sensing",
+        "label": "Depth Sensing"
+      },
+      {
+        "id": "urn:ngm:class:robot",
+        "label": "Robot"
       }
     ],
     "implements": [],
@@ -103,6 +151,10 @@
       {
         "id": "urn:ngm:class:locomotion",
         "label": "Locomotion"
+      },
+      {
+        "id": "urn:ngm:class:robot-locomotion",
+        "label": "Robot Locomotion"
       }
     ],
     "bridgesTo": [
@@ -117,6 +169,10 @@
       {
         "id": "urn:ngm:class:computer-vision",
         "label": "Computer Vision"
+      },
+      {
+        "id": "urn:ngm:class:perception",
+        "label": "Perception"
       }
     ],
     "uses": [
@@ -135,9 +191,34 @@
       {
         "id": "urn:ngm:class:point-cloud",
         "label": "Point Cloud"
+      },
+      {
+        "id": "urn:ngm:class:inverse-kinematics",
+        "label": "Inverse Kinematics"
+      },
+      {
+        "id": "urn:ngm:class:force-control",
+        "label": "Force Control"
+      },
+      {
+        "id": "urn:ngm:class:sensor-fusion",
+        "label": "Sensor Fusion"
+      },
+      {
+        "id": "urn:ngm:class:point-cloud-processing",
+        "label": "Point Cloud Processing"
       }
     ],
-    "supports": [],
+    "supports": [
+      {
+        "id": "urn:ngm:class:industrial-robot",
+        "label": "Industrial Robot"
+      },
+      {
+        "id": "urn:ngm:class:autonomous-robot",
+        "label": "Autonomous Robot"
+      }
+    ],
     "standardizedBy": [],
     "partOf": [],
     "relatedTo": [
@@ -152,6 +233,30 @@
       {
         "id": "urn:ngm:class:task-and-motion-planning",
         "label": "Task and Motion Planning"
+      },
+      {
+        "id": "urn:ngm:class:object-manipulation",
+        "label": "Object Manipulation"
+      },
+      {
+        "id": "urn:ngm:class:industrial-manipulation",
+        "label": "Industrial Manipulation"
+      },
+      {
+        "id": "urn:ngm:class:teleoperation",
+        "label": "Teleoperation"
+      },
+      {
+        "id": "urn:ngm:class:sim-to-real-transfer",
+        "label": "Sim-to-Real Transfer"
+      },
+      {
+        "id": "urn:ngm:class:bimanual-manipulation",
+        "label": "Bimanual Manipulation"
+      },
+      {
+        "id": "urn:ngm:class:reinforcement-learning",
+        "label": "Reinforcement Learning"
       }
     ]
   },
@@ -160,11 +265,6 @@
       "id": "urn:ngm:class:robo-actuation-and-control",
       "label": "Actuation and Control",
       "slug": "robo-actuation-and-control"
-    },
-    {
-      "id": "urn:ngm:class:technology-domain",
-      "label": "Technology Domain",
-      "slug": "technology-domain"
     },
     {
       "id": "urn:ngm:class:robotics",
@@ -249,8 +349,8 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:actuators",
-        "label": "Actuators"
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
       },
       {
         "id": "urn:ngm:class:control-system",
@@ -261,8 +361,8 @@
         "label": "Kinematics"
       },
       {
-        "id": "urn:ngm:class:sensors",
-        "label": "Sensors"
+        "id": "urn:ngm:class:sensor",
+        "label": "Sensor"
       },
       {
         "id": "urn:ngm:class:agile-software-development",
@@ -303,16 +403,16 @@
         "label": "Smart Manufacturing"
       },
       {
-        "id": "urn:ngm:class:warehouse-automation",
-        "label": "Warehouse Automation"
-      },
-      {
         "id": "urn:ngm:class:continuous-integration",
         "label": "Continuous Integration"
       },
       {
         "id": "urn:ngm:class:devops",
         "label": "DevOps"
+      },
+      {
+        "id": "urn:ngm:class:robotics",
+        "label": "Robotics"
       }
     ],
     "dependsOn": [
@@ -361,11 +461,11 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
-        "id": "urn:ngm:class:agents",
+        "id": "urn:ngm:class:agent",
         "label": "Intelligent Agents"
       },
       {
@@ -459,8 +559,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -506,12 +606,32 @@
   ],
   "backlinks": [
     {
+      "slug": "adaptive-behaviour",
+      "label": "Adaptive Behaviour"
+    },
+    {
+      "slug": "dc-servo-motor",
+      "label": "DC Servo Motor"
+    },
+    {
+      "slug": "depth-estimation",
+      "label": "Depth Estimation"
+    },
+    {
       "slug": "embodied-minds",
       "label": "Embodied Minds"
     },
     {
+      "slug": "imitation-learning",
+      "label": "Imitation Learning"
+    },
+    {
       "slug": "mobile-manipulation",
       "label": "Mobile Manipulation"
+    },
+    {
+      "slug": "motion-control",
+      "label": "Motion Control"
     },
     {
       "slug": "proprioceptive-sensor",
@@ -522,6 +642,10 @@
       "label": "Robot Learning"
     },
     {
+      "slug": "robotics-platform",
+      "label": "Robotics Platform"
+    },
+    {
       "slug": "tc-0003-telepresence-robot",
       "label": "tc 0003 telepresence robot"
     }
@@ -530,5 +654,122 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://spectrum.ieee.org/unimation-robot"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/TC.1983.1676196"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1504.00702"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1703.09312"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1910.07113"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2304.13705"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2303.04137"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2307.15818"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2406.09246"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2410.24164"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2504.16054"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://website.pi-asset.com/pi06star/PI06_model_card.pdf"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.pi.website/blog/pistar06"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://github.com/Physical-Intelligence/openpi"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://research.nvidia.com/labs/gear/gr00t-n1_6/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Releases-New-Physical-AI-Models-as-Global-Partners-Unveil-Next-Generation-Robots/default.aspx"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.agilityrobotics.com/content/agility-unveils-digit-5-humanoid-robot-built-for-cooperatively-safe-work-at-scale"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.agilityrobotics.com/content/agility-robotics-highlights-commercial-momentum-and-growing-enterprise-demand-for-digit-humanoid-robot"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://moveit.ai/"
+    },
+    {
+      "id": "20",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/22244.html"
+    },
+    {
+      "id": "21",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/73933.html"
+    },
+    {
+      "id": "22",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/73934.html"
+    },
+    {
+      "id": "23",
+      "rel": "standard",
+      "resource": "https://webstore.ansi.org/preview-pages/ISO/preview_ISO+10218-1-2025.pdf"
+    }
+  ]
 }

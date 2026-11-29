@@ -15,7 +15,7 @@ enables:
   - urn:ngm:class:building-automation
 contrastsWith:
   - urn:ngm:class:mqtt
-  - urn:ngm:class:http-protocol
+  - urn:ngm:class:http
 uses:
   - urn:ngm:class:embedded-system
   - urn:ngm:class:rest-api

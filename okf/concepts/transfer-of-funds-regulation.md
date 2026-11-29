@@ -24,7 +24,7 @@ supports:
   - urn:ngm:class:anti-money-laundering
   - urn:ngm:class:counter-terrorist-financing
 standardizedBy:
-  - urn:ngm:class:financial-action-task-force
+  - urn:ngm:class:fatf
 relatedTo:
   - urn:ngm:class:payment-service-provider
   - urn:ngm:class:crypto-asset-service-provider

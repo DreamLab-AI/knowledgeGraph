@@ -37,12 +37,7 @@
     "supports": [],
     "standardizedBy": [],
     "partOf": [],
-    "relatedTo": [
-      {
-        "id": "urn:ngm:class:spacecraft-power-and-thermal-control",
-        "label": "Spacecraft Power and Thermal Control"
-      }
-    ]
+    "relatedTo": []
   },
   "inferredSuperClasses": [
     {

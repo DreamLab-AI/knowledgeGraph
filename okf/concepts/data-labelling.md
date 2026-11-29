@@ -11,7 +11,7 @@ is-a:
   - urn:ngm:class:data-annotation
 hasPart:
   - urn:ngm:class:ground-truth
-  - urn:ngm:class:dataset-curation
+  - urn:ngm:class:data-curation
 requires:
   - urn:ngm:class:human-in-the-loop
   - urn:ngm:class:training-data
@@ -23,7 +23,7 @@ dependsOn:
 contrastsWith:
   - urn:ngm:class:active-learning
 bridgesTo:
-  - urn:ngm:class:dataset-curation
+  - urn:ngm:class:data-curation
 uses:
   - urn:ngm:class:human-in-the-loop
 supports:

@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A convergent network of persistent, synchronous 3D virtual worlds, augmented reality environments, and internet platforms that enable shared spatial computing experiences with interoperable digital assets, persistent identity, and real-time social interaction.",
+  "definition": "The metaverse is a persistent, shared network of three-dimensional digital environments, reached through virtual reality, augmented reality or ordinary screens, in which users represented by avatars interact in real time with one another and with digital objects. It is defined less by any single technology than by persistence, social presence and, as an aim rather than a present fact, interoperability between platforms.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:sc-platform-and-environment",
@@ -68,16 +68,8 @@
         "label": "Virtual World"
       },
       {
-        "id": "urn:ngm:class:spatial-computing-paradigm",
-        "label": "Spatial Computing Paradigm"
-      },
-      {
         "id": "urn:ngm:class:synchronous-interaction",
         "label": "Synchronous Interaction"
-      },
-      {
-        "id": "urn:ngm:class:user-identity-management",
-        "label": "User Identity System"
       }
     ],
     "requires": [
@@ -138,10 +130,6 @@
       {
         "id": "urn:ngm:class:virtual-commerce",
         "label": "Virtual Commerce"
-      },
-      {
-        "id": "urn:ngm:class:portability",
-        "label": "Cross-World Portability"
       }
     ],
     "dependsOn": [
@@ -162,8 +150,8 @@
         "label": "Game Engine"
       },
       {
-        "id": "urn:ngm:class:database-system",
-        "label": "Database System"
+        "id": "urn:ngm:class:database",
+        "label": "Database"
       },
       {
         "id": "urn:ngm:class:content-distribution-network",
@@ -175,25 +163,59 @@
     "bridgesTo": [],
     "uses": [],
     "supports": [],
-    "standardizedBy": [],
+    "standardizedBy": [
+      {
+        "id": "urn:ngm:class:ieee-p-2048",
+        "label": "IEEE P2048"
+      }
+    ],
     "partOf": [
       {
         "id": "urn:ngm:class:multiverse",
         "label": "Multiverse"
       }
     ],
-    "relatedTo": []
+    "relatedTo": [
+      {
+        "id": "urn:ngm:class:metaverse-standards-forum",
+        "label": "Metaverse Standards Forum"
+      },
+      {
+        "id": "urn:ngm:class:metaverse-interoperability",
+        "label": "Metaverse Interoperability"
+      },
+      {
+        "id": "urn:ngm:class:virtual-reality",
+        "label": "Virtual Reality"
+      },
+      {
+        "id": "urn:ngm:class:augmented-reality",
+        "label": "Augmented Reality"
+      },
+      {
+        "id": "urn:ngm:class:avatar-portability",
+        "label": "Avatar Portability"
+      },
+      {
+        "id": "urn:ngm:class:digital-twin",
+        "label": "Digital Twin"
+      },
+      {
+        "id": "urn:ngm:class:nft",
+        "label": "NFT"
+      }
+    ]
   },
   "inferredSuperClasses": [
-    {
-      "id": "urn:ngm:class:semantic-spatial-web-layer",
-      "label": "Semantic Spatial Web Layer",
-      "slug": "semantic-spatial-web-layer"
-    },
     {
       "id": "urn:ngm:class:spatial-computing",
       "label": "Spatial Computing",
       "slug": "spatial-computing"
+    },
+    {
+      "id": "urn:ngm:class:spatial-web",
+      "label": "Spatial Web",
+      "slug": "spatial-web"
     },
     {
       "id": "urn:ngm:class:human-computer-interaction",
@@ -272,12 +294,12 @@
         "label": "Standard Format Support"
       },
       {
-        "id": "urn:ngm:class:internet-of-things",
-        "label": "Internet of Things"
+        "id": "urn:ngm:class:depth-sensing",
+        "label": "Depth Sensing"
       },
       {
-        "id": "urn:ngm:class:spatial-anchor",
-        "label": "Spatial Anchor"
+        "id": "urn:ngm:class:low-latency",
+        "label": "Low Latency"
       }
     ],
     "enables": [
@@ -334,6 +356,10 @@
       {
         "id": "urn:ngm:class:verifiable-credentials",
         "label": "Verifiable Credential"
+      },
+      {
+        "id": "urn:ngm:class:standards",
+        "label": "Standards"
       }
     ],
     "contrastsWith": [
@@ -347,14 +373,6 @@
       }
     ],
     "bridgesTo": [
-      {
-        "id": "urn:ngm:class:semantic-web",
-        "label": "Semantic Web"
-      },
-      {
-        "id": "urn:ngm:class:web3",
-        "label": "Web3"
-      },
       {
         "id": "urn:ngm:class:3-d-reconstruction",
         "label": "3D Reconstruction"
@@ -378,6 +396,14 @@
       {
         "id": "urn:ngm:class:gesture-recognition",
         "label": "Gesture Recognition"
+      },
+      {
+        "id": "urn:ngm:class:location-based-service",
+        "label": "Location Based Service"
+      },
+      {
+        "id": "urn:ngm:class:semantic-web",
+        "label": "Semantic Web"
       }
     ],
     "uses": [
@@ -410,8 +436,8 @@
         "label": "Head-Mounted Display"
       },
       {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
+        "id": "urn:ngm:class:decentralised-identifier",
+        "label": "Decentralised Identifier"
       }
     ],
     "supports": [
@@ -436,8 +462,8 @@
     ],
     "partOf": [
       {
-        "id": "urn:ngm:class:semantic-spatial-web-layer",
-        "label": "Semantic Spatial Web Layer"
+        "id": "urn:ngm:class:spatial-web",
+        "label": "Spatial Web"
       }
     ],
     "relatedTo": [
@@ -458,20 +484,20 @@
         "label": "Positioning Navigation and Timing"
       },
       {
+        "id": "urn:ngm:class:mixed-reality",
+        "label": "Mixed Reality"
+      },
+      {
+        "id": "urn:ngm:class:sc-platform-and-environment",
+        "label": "Platform and Environment"
+      },
+      {
         "id": "urn:ngm:class:affective-computing",
         "label": "Affective Computing"
       },
       {
         "id": "urn:ngm:class:conversational-ai",
         "label": "Conversational AI"
-      },
-      {
-        "id": "urn:ngm:class:user-experience-design",
-        "label": "User Experience Design"
-      },
-      {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
       }
     ]
   },
@@ -553,8 +579,8 @@
       "label": "Creator Economy"
     },
     {
-      "slug": "database-system",
-      "label": "Database System"
+      "slug": "database",
+      "label": "Database"
     },
     {
       "slug": "digital-asset",
@@ -639,8 +665,8 @@
       "label": "ADAS"
     },
     {
-      "slug": "ai-agent-system",
-      "label": "AI Agent System"
+      "slug": "ai-agent",
+      "label": "AI Agent"
     },
     {
       "slug": "ai-alignment",
@@ -731,8 +757,8 @@
       "label": "AUC"
     },
     {
-      "slug": "accessibility-standards",
-      "label": "Accessibility Standards"
+      "slug": "accessibility-standard",
+      "label": "Accessibility Standard"
     },
     {
       "slug": "accessible-design",
@@ -775,10 +801,6 @@
       "label": "Adversarial Attack"
     },
     {
-      "slug": "adversarial-attacks",
-      "label": "Adversarial Attacks"
-    },
-    {
       "slug": "adversarial-robustness",
       "label": "Adversarial Robustness"
     },
@@ -791,16 +813,8 @@
       "label": "Ai Art Categorization"
     },
     {
-      "slug": "ai-machine-learning",
-      "label": "Ai Machine Learning"
-    },
-    {
       "slug": "ai-origin-declaration",
       "label": "Ai Origin Declaration"
-    },
-    {
-      "slug": "ai-transparency-framework",
-      "label": "Ai Transparency Framework"
     },
     {
       "slug": "altspace-vr",
@@ -1099,10 +1113,6 @@
       "label": "Co Training"
     },
     {
-      "slug": "collaborative-learning",
-      "label": "Collaborative Learning"
-    },
-    {
       "slug": "collective-learning",
       "label": "Collective Learning"
     },
@@ -1155,8 +1165,8 @@
       "label": "Context Aware Response"
     },
     {
-      "slug": "context-awareness-system",
-      "label": "Context Awareness System"
+      "slug": "context-awareness",
+      "label": "Context Awareness"
     },
     {
       "slug": "continued-pre-training",
@@ -1165,10 +1175,6 @@
     {
       "slug": "contrastive-learning",
       "label": "Contrastive Learning"
-    },
-    {
-      "slug": "controlled-vocabularies",
-      "label": "Controlled Vocabularies"
     },
     {
       "slug": "controlled-vocabulary",
@@ -1335,8 +1341,8 @@
       "label": "Digital Economy"
     },
     {
-      "slug": "digital-forensics-framework",
-      "label": "Digital Forensics Framework"
+      "slug": "digital-forensics",
+      "label": "Digital Forensics"
     },
     {
       "slug": "digital-humans",
@@ -1357,10 +1363,6 @@
     {
       "slug": "digital-marketplace",
       "label": "Digital Marketplace"
-    },
-    {
-      "slug": "digital-money",
-      "label": "Digital Money"
     },
     {
       "slug": "digital-objects",
@@ -1403,8 +1405,8 @@
       "label": "Digital Signature Verification"
     },
     {
-      "slug": "digital-signatures",
-      "label": "Digital Signatures"
+      "slug": "digital-signature",
+      "label": "Digital Signature"
     },
     {
       "slug": "digital-transformation",
@@ -1451,12 +1453,12 @@
       "label": "Display Hardware"
     },
     {
-      "slug": "distributed-authentication-architecture",
-      "label": "Distributed Authentication Architecture"
+      "slug": "distributed-architecture",
+      "label": "Distributed Architecture"
     },
     {
-      "slug": "distributed-system-architecture",
-      "label": "Distributed System Architecture"
+      "slug": "distributed-authentication-architecture",
+      "label": "Distributed Authentication Architecture"
     },
     {
       "slug": "distributor",
@@ -1471,8 +1473,8 @@
       "label": "Driver Software"
     },
     {
-      "slug": "drug-discovery-ai",
-      "label": "Drug Discovery AI"
+      "slug": "drug-discovery",
+      "label": "drug discovery"
     },
     {
       "slug": "dynamic-character-animation",
@@ -1527,10 +1529,6 @@
       "label": "ETSI_Domain_Infrastructure"
     },
     {
-      "slug": "etsi-domain-infrastructure",
-      "label": "ETSI_Domain_Infrastructure"
-    },
-    {
       "slug": "etsi-domain-infrastructure-data",
       "label": "ETSI_Domain_Infrastructure_Data"
     },
@@ -1571,14 +1569,6 @@
       "label": "ETSI_Domain_Virtual_Society"
     },
     {
-      "slug": "etsi-domain-virtual-society",
-      "label": "ETSI_Domain_Virtual_Society"
-    },
-    {
-      "slug": "etsi-domain-virtual-society",
-      "label": "ETSI_Domain_Virtual_Society"
-    },
-    {
       "slug": "early-stopping",
       "label": "Early Stopping"
     },
@@ -1591,8 +1581,8 @@
       "label": "Economic Participation"
     },
     {
-      "slug": "edge-computing-architecture",
-      "label": "Edge Computing Architecture"
+      "slug": "edge-computing",
+      "label": "Edge Computing"
     },
     {
       "slug": "educational-narrative",
@@ -1843,8 +1833,8 @@
       "label": "Image to Image Translation"
     },
     {
-      "slug": "immersive-audio-system",
-      "label": "Immersive Audio System"
+      "slug": "immersive-audio",
+      "label": "Immersive Audio"
     },
     {
       "slug": "immersive-entertainment",
@@ -1857,10 +1847,6 @@
     {
       "slug": "immersive-experience",
       "label": "Immersive Experience"
-    },
-    {
-      "slug": "immersive-experiences",
-      "label": "Immersive Experiences"
     },
     {
       "slug": "immersive-gaming",
@@ -1987,6 +1973,10 @@
       "label": "Knowledge Sharing"
     },
     {
+      "slug": "lstm",
+      "label": "LSTM"
+    },
+    {
       "slug": "label-smoothing",
       "label": "Label Smoothing"
     },
@@ -2067,10 +2057,6 @@
       "label": "Local Explanation"
     },
     {
-      "slug": "long-short-term-memory",
-      "label": "Long Short Term Memory"
-    },
-    {
       "slug": "long-term-archival",
       "label": "Long Term Archival"
     },
@@ -2091,12 +2077,12 @@
       "label": "Machine Learning Model"
     },
     {
-      "slug": "machine-learning-models",
-      "label": "Machine Learning Models"
-    },
-    {
       "slug": "machine-learning-platform",
       "label": "Machine Learning Platform"
+    },
+    {
+      "slug": "machine-learning",
+      "label": "Machine Learning"
     },
     {
       "slug": "making-available",
@@ -2163,8 +2149,8 @@
       "label": "Metadata Repository"
     },
     {
-      "slug": "metadata-standards",
-      "label": "Metadata Standards"
+      "slug": "metadata-standard",
+      "label": "Metadata Standard"
     },
     {
       "slug": "metaverse-application-platform",
@@ -2203,12 +2189,8 @@
       "label": "Metaverse-Telepresence Bridge"
     },
     {
-      "slug": "metaverse-platforms",
-      "label": "MetaversePlatforms"
-    },
-    {
-      "slug": "microservices-architecture",
-      "label": "Microservices Architecture"
+      "slug": "microservices",
+      "label": "Microservices"
     },
     {
       "slug": "microsoft-mesh",
@@ -2237,6 +2219,10 @@
     {
       "slug": "model-architecture",
       "label": "Model Architecture"
+    },
+    {
+      "slug": "model-training",
+      "label": "Model Training"
     },
     {
       "slug": "model-transparency",
@@ -2355,8 +2341,8 @@
       "label": "Non Linear Storytelling"
     },
     {
-      "slug": "nostr-protocol",
-      "label": "Nostr Protocol"
+      "slug": "nostr",
+      "label": "Nostr"
     },
     {
       "slug": "notified-body",
@@ -2409,10 +2395,6 @@
     {
       "slug": "overfitting",
       "label": "Overfitting"
-    },
-    {
-      "slug": "ownership-freedom-distributed",
-      "label": "Ownership Freedom distributed"
     },
     {
       "slug": "ownership-and-freedom-distributed",
@@ -2473,10 +2455,6 @@
     {
       "slug": "particle-system",
       "label": "Particle System"
-    },
-    {
-      "slug": "particle-systems",
-      "label": "Particle Systems"
     },
     {
       "slug": "pathology-ai",
@@ -2609,10 +2587,6 @@
     {
       "slug": "provenance-standard",
       "label": "Provenance Standard"
-    },
-    {
-      "slug": "provider",
-      "label": "Provider"
     },
     {
       "slug": "proximal-policy-optimisation",
@@ -2791,12 +2765,8 @@
       "label": "Rule of Law"
     },
     {
-      "slug": "slam",
-      "label": "SLAM"
-    },
-    {
-      "slug": "sparql-examples",
-      "label": "SPARQL EXAMPLES"
+      "slug": "sparql",
+      "label": "sparql"
     },
     {
       "slug": "summary",
@@ -2927,6 +2897,10 @@
       "label": "SimCLR"
     },
     {
+      "slug": "simultaneous-localisation-and-mapping",
+      "label": "simultaneous localisation and mapping"
+    },
+    {
       "slug": "skos-vocabulary",
       "label": "Skos Vocabulary"
     },
@@ -2963,20 +2937,16 @@
       "label": "Sparse Mixture of Experts"
     },
     {
+      "slug": "spatial-anchor",
+      "label": "Spatial Anchor"
+    },
+    {
       "slug": "spatial-anchoring",
       "label": "Spatial Anchoring"
     },
     {
-      "slug": "spatial-anchors",
-      "label": "Spatial Anchors"
-    },
-    {
       "slug": "spatial-audio-processor",
       "label": "Spatial Audio Processor"
-    },
-    {
-      "slug": "spatial-audio-system",
-      "label": "Spatial Audio System"
     },
     {
       "slug": "spatial-audio",
@@ -3017,10 +2987,6 @@
     {
       "slug": "spatial-queries",
       "label": "Spatial Queries"
-    },
-    {
-      "slug": "spatial-tracking-system",
-      "label": "Spatial Tracking System"
     },
     {
       "slug": "spatial-tracking",
@@ -3065,10 +3031,6 @@
     {
       "slug": "standards-validation",
       "label": "Standards Validation"
-    },
-    {
-      "slug": "standards",
-      "label": "Standards"
     },
     {
       "slug": "standards",
@@ -3123,8 +3085,8 @@
       "label": "Teacher Student Training"
     },
     {
-      "slug": "technical-standards",
-      "label": "Technical Standards"
+      "slug": "technical-standard",
+      "label": "Technical Standard"
     },
     {
       "slug": "technology-adoption",
@@ -3161,10 +3123,6 @@
     {
       "slug": "training-data-repository",
       "label": "Training Data Repository"
-    },
-    {
-      "slug": "training",
-      "label": "Training"
     },
     {
       "slug": "transparency-oecd",
@@ -3275,8 +3233,8 @@
       "label": "Value Transfer"
     },
     {
-      "slug": "variational-autoencoders",
-      "label": "Variational Autoencoders"
+      "slug": "variational-autoencoder",
+      "label": "Variational Autoencoder"
     },
     {
       "slug": "verifiable-credential-standard",
@@ -3339,10 +3297,6 @@
       "label": "Virtual Community Platform"
     },
     {
-      "slug": "virtual-community-platform",
-      "label": "Virtual Community Platform"
-    },
-    {
       "slug": "virtual-community-practice",
       "label": "Virtual Community Practice"
     },
@@ -3367,24 +3321,12 @@
       "label": "Virtual Environment Connectivity"
     },
     {
-      "slug": "virtual-environment-creation",
-      "label": "Virtual Environment Creation"
-    },
-    {
       "slug": "virtual-environment-specification",
       "label": "Virtual Environment Specification"
     },
     {
       "slug": "virtual-environment",
       "label": "Virtual Environment"
-    },
-    {
-      "slug": "virtual-environment",
-      "label": "Virtual Environment"
-    },
-    {
-      "slug": "virtual-event-platform",
-      "label": "Virtual Event Platform"
     },
     {
       "slug": "virtual-event-platform",
@@ -3457,10 +3399,6 @@
     {
       "slug": "virtual-presence",
       "label": "Virtual Presence"
-    },
-    {
-      "slug": "virtual-production-pipeline",
-      "label": "Virtual Production Pipeline"
     },
     {
       "slug": "virtual-production-workflow",
@@ -3599,10 +3537,6 @@
       "label": "XLNet"
     },
     {
-      "slug": "xr-accessibility-standards",
-      "label": "XR Accessibility Standards"
-    },
-    {
       "slug": "xr-device",
       "label": "XR Device"
     },
@@ -3623,8 +3557,8 @@
       "label": "XR Testing Infrastructure"
     },
     {
-      "slug": "zk-snarks",
-      "label": "ZK-SNARKs"
+      "slug": "zk-snark",
+      "label": "ZK-SNARK"
     },
     {
       "slug": "zk-starks",
@@ -3675,5 +3609,42 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "ieee-metaverse",
+      "rel": "reference",
+      "resource": "https://standards.ieee.org/initiatives/metaverse-standards/"
+    },
+    {
+      "id": "arxiv-metaverse-survey",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2405.04718v1"
+    },
+    {
+      "id": "ieee-p2048",
+      "rel": "standard",
+      "resource": "https://standards.ieee.org/ieee/2048/11169/"
+    },
+    {
+      "id": "edgepedia-metaverse",
+      "rel": "reference",
+      "resource": "https://www.edgepedia.org/metaverse"
+    },
+    {
+      "id": "techtarget-msf",
+      "rel": "reference",
+      "resource": "https://www.techtarget.com/news/The-Metaverse-Standards-Forum-What-you-need-to-know/847238/"
+    },
+    {
+      "id": "iec-tr-63614-3",
+      "rel": "standard",
+      "resource": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_iectr63614-3%7Bed1.0%7Den.pdf"
+    },
+    {
+      "id": "eu-rolling-plan-metaverse",
+      "rel": "reference",
+      "resource": "https://interoperable-europe.ec.europa.eu/collection/rolling-plan-ict-standardisation/metaverse"
+    }
+  ]
 }

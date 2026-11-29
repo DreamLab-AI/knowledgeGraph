@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A sensor is a transducer or measurement device that detects, converts, and quantifies a physical, chemical, or environmental stimulus \u2014 such as light, pressure, temperature, motion, or electromagnetic fields \u2014 into an electrical signal suitable for processing, storage, or actuation. Sensors form the perceptual interface between computational systems and the physical world, enabling autonomous robots, IoT devices, spacecraft, and industrial machinery to react to real-world conditions. They are characterised by key metrology attributes including sensitivity, resolution, dynamic range, linearity, bandwidth, and noise floor. Modern sensor fusion architectures combine heterogeneous sensor streams \u2014 e.g. [[LiDAR]], [[Camera]], and [[IMU]] \u2014 using probabilistic filters to produce robust, high-fidelity world models.",
+  "definition": "A sensor is a device that detects a physical, chemical or environmental quantity, the measurand, and converts it into a signal that a person or machine can read, usually an electrical one. Sensors are the input side of every measurement, monitoring and control system. They are described by sensitivity, resolution, range, linearity, bandwidth and noise, and they contrast with actuators, which turn signals into physical action.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:hardware-component",
@@ -36,7 +36,7 @@
         "label": "Camera"
       },
       {
-        "id": "urn:ngm:class:imu",
+        "id": "urn:ngm:class:inertial-measurement-unit",
         "label": "IMU"
       },
       {
@@ -50,6 +50,10 @@
       {
         "id": "urn:ngm:class:ultrasonic-sensor",
         "label": "Ultrasonic Sensor"
+      },
+      {
+        "id": "urn:ngm:class:radar",
+        "label": "Radar"
       }
     ],
     "requires": [
@@ -82,6 +86,18 @@
       {
         "id": "urn:ngm:class:condition-monitoring",
         "label": "Condition Monitoring"
+      },
+      {
+        "id": "urn:ngm:class:perception-system",
+        "label": "Perception System"
+      },
+      {
+        "id": "urn:ngm:class:state-estimation",
+        "label": "State Estimation"
+      },
+      {
+        "id": "urn:ngm:class:real-time-control",
+        "label": "Real-Time Control"
       }
     ],
     "dependsOn": [
@@ -113,6 +129,22 @@
       {
         "id": "urn:ngm:class:spatial-computing",
         "label": "Spatial Computing"
+      },
+      {
+        "id": "urn:ngm:class:internet-of-things",
+        "label": "Internet of Things"
+      },
+      {
+        "id": "urn:ngm:class:digital-twin",
+        "label": "Digital Twin"
+      },
+      {
+        "id": "urn:ngm:class:lidar",
+        "label": "Lidar"
+      },
+      {
+        "id": "urn:ngm:class:radar",
+        "label": "Radar"
       }
     ],
     "uses": [
@@ -123,6 +155,10 @@
       {
         "id": "urn:ngm:class:real-time-operating-system",
         "label": "Real-Time Operating System"
+      },
+      {
+        "id": "urn:ngm:class:point-cloud",
+        "label": "Point Cloud"
       }
     ],
     "supports": [
@@ -133,6 +169,14 @@
       {
         "id": "urn:ngm:class:autonomous-vehicle",
         "label": "Autonomous Vehicle"
+      },
+      {
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
+      },
+      {
+        "id": "urn:ngm:class:object-detection",
+        "label": "Object Detection"
       }
     ],
     "standardizedBy": [
@@ -153,6 +197,14 @@
       {
         "id": "urn:ngm:class:iot-device",
         "label": "IoT Device"
+      },
+      {
+        "id": "urn:ngm:class:perception-system",
+        "label": "Perception System"
+      },
+      {
+        "id": "urn:ngm:class:robotic-system",
+        "label": "Robotic System"
       }
     ],
     "relatedTo": [
@@ -163,6 +215,18 @@
       {
         "id": "urn:ngm:class:data-acquisition",
         "label": "Data Acquisition"
+      },
+      {
+        "id": "urn:ngm:class:robotics",
+        "label": "Robotics"
+      },
+      {
+        "id": "urn:ngm:class:sensor-technology",
+        "label": "Sensor Technology"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning",
+        "label": "Machine Learning"
       }
     ]
   },
@@ -292,14 +356,14 @@
         "label": "Distributed Collaboration"
       },
       {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
       }
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:semiconductor-fabrication",
-        "label": "Semiconductor Fabrication"
+        "id": "urn:ngm:class:semiconductor-manufacturing",
+        "label": "Semiconductor Manufacturing"
       },
       {
         "id": "urn:ngm:class:supply-chain-management",
@@ -346,12 +410,12 @@
         "label": "Blockchain"
       },
       {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
-      },
-      {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
+      },
+      {
+        "id": "urn:ngm:class:telecollaboration",
+        "label": "Telecollaboration"
       }
     ],
     "uses": [
@@ -362,6 +426,10 @@
       {
         "id": "urn:ngm:class:communication-protocol",
         "label": "Communication Protocol"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -400,8 +468,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -416,8 +484,8 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:field-programmable-gate-array",
-        "label": "Field-Programmable Gate Array"
+        "id": "urn:ngm:class:fpga",
+        "label": "FPGA"
       },
       {
         "id": "urn:ngm:class:printed-circuit-board",
@@ -453,12 +521,52 @@
     {
       "slug": "robotics-systems",
       "label": "Robotics Systems"
+    },
+    {
+      "slug": "perception-system",
+      "label": "Perception System"
+    },
+    {
+      "slug": "sensor-fusion",
+      "label": "Sensor Fusion"
+    },
+    {
+      "slug": "lidar",
+      "label": "Lidar"
+    },
+    {
+      "slug": "radar",
+      "label": "Radar"
+    },
+    {
+      "slug": "robotics",
+      "label": "Robotics Domain"
     }
   ],
   "backlinks": [
     {
+      "slug": "aerial-robot",
+      "label": "Aerial Robot"
+    },
+    {
+      "slug": "autonomous-robot",
+      "label": "Autonomous Robot"
+    },
+    {
+      "slug": "boston-dynamics-spot",
+      "label": "Boston Dynamics Spot"
+    },
+    {
       "slug": "camera",
       "label": "Camera"
+    },
+    {
+      "slug": "collaborative-robot",
+      "label": "Collaborative Robot"
+    },
+    {
+      "slug": "collision-avoidance",
+      "label": "Collision Avoidance"
     },
     {
       "slug": "control-theory",
@@ -467,6 +575,14 @@
     {
       "slug": "current-sensor",
       "label": "Current Sensor"
+    },
+    {
+      "slug": "digital-signal-processing",
+      "label": "Digital Signal Processing"
+    },
+    {
+      "slug": "embodied-minds",
+      "label": "Embodied Minds"
     },
     {
       "slug": "exteroceptive-sensor",
@@ -489,8 +605,8 @@
       "label": "Machine Vision"
     },
     {
-      "slug": "mechanical-component",
-      "label": "Mechanical Component"
+      "slug": "measurement-instrument",
+      "label": "Measurement Instrument"
     },
     {
       "slug": "mechanical-component",
@@ -517,6 +633,18 @@
       "label": "Radar"
     },
     {
+      "slug": "radar",
+      "label": "Radar"
+    },
+    {
+      "slug": "robotics-perception",
+      "label": "Robotics Perception"
+    },
+    {
+      "slug": "sensor-networks",
+      "label": "Sensor Networks"
+    },
+    {
       "slug": "star-tracker",
       "label": "Star Tracker"
     },
@@ -529,5 +657,67 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.cs.cmu.edu/~motionplanning/papers/sbp_papers/k/Kalman1960.pdf"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://standards.ieee.org/ieee/1451.0/11001/"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://standards.ieee.org/ieee/1451.1.6/11619/"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://www.ogc.org/standards/sensorthings/"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://docs.ros.org/en/rolling/p/sensor_msgs/"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/68384.html"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://iec.ch/functional-safety"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://61508.org/knowledge/what-is-iec-61508/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://ai.meta.com/blog/fair-robotics-open-source/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://digit.ml/digit360.html"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.prnewswire.com/news-releases/robosense-unveils-ai-robotics-strategy-and-cutting-edge-innovations-at-2025-global-launch-event-302341851.html"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.robosense.ai/en/rslidar/E1R"
+    }
+  ]
 }

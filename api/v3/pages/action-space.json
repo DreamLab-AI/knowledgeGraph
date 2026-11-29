@@ -4,18 +4,18 @@
   "slug": "action-space",
   "public": true,
   "classIri": "urn:ngm:class:action-space",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "The action space in reinforcement learning and control theory is the complete set of actions available to an agent at any given decision step, defining the boundaries of what the agent may do when interacting with its environment. It may be discrete\u2014a finite enumeration of choices\u2014or continuous\u2014a real-valued manifold such as joint torques or steering angles\u2014and its structure fundamentally determines which learning algorithms are applicable and how efficiently a policy can be discovered.",
+  "definition": "An action space is the set of all actions an agent may choose at a decision step in a sequential decision problem such as a Markov decision process. It may be a finite list of choices, a bounded region of real-valued vectors, a product or hybrid of the two, or a structured set such as tool calls or text. Its form largely determines which reinforcement learning algorithms apply, how exploration scales and how constraints are enforced.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:state-space",
@@ -268,14 +268,6 @@
         "label": "Reward Function"
       },
       {
-        "id": "urn:ngm:class:markov-decision-process",
-        "label": "Markov Decision Process"
-      },
-      {
-        "id": "urn:ngm:class:control-theory",
-        "label": "Control Theory"
-      },
-      {
         "id": "urn:ngm:class:exploration-exploitation",
         "label": "Exploration-Exploitation"
       },
@@ -322,10 +314,6 @@
       {
         "id": "urn:ngm:class:hierarchical-reinforcement-learning",
         "label": "Hierarchical Reinforcement Learning"
-      },
-      {
-        "id": "urn:ngm:class:state-space",
-        "label": "State Space"
       }
     ]
   },
@@ -351,9 +339,9 @@
       "slug": "cybernetics"
     },
     {
-      "id": "urn:ngm:class:dynamical-systems-theory",
-      "label": "Dynamical Systems Theory",
-      "slug": "dynamical-systems-theory"
+      "id": "urn:ngm:class:dynamical-systems",
+      "label": "Dynamical Systems",
+      "slug": "dynamical-systems"
     },
     {
       "id": "urn:ngm:class:markov-chain",
@@ -391,9 +379,9 @@
       "slug": "feedback-systems"
     },
     {
-      "id": "urn:ngm:class:mathematical-physics",
-      "label": "Mathematical Physics",
-      "slug": "mathematical-physics"
+      "id": "urn:ngm:class:mathematical-model",
+      "label": "Mathematical Model",
+      "slug": "mathematical-model"
     },
     {
       "id": "urn:ngm:class:mathematical-science",
@@ -436,16 +424,6 @@
       "slug": "automation"
     },
     {
-      "id": "urn:ngm:class:dynamical-system",
-      "label": "Dynamical System",
-      "slug": "dynamical-system"
-    },
-    {
-      "id": "urn:ngm:class:dynamical-systems",
-      "label": "Dynamical Systems",
-      "slug": "dynamical-systems"
-    },
-    {
       "id": "urn:ngm:class:infra-software-engineering",
       "label": "Software Engineering (Infrastructure)",
       "slug": "infra-software-engineering"
@@ -464,6 +442,11 @@
       "id": "urn:ngm:class:measure-theory",
       "label": "Measure Theory",
       "slug": "measure-theory"
+    },
+    {
+      "id": "urn:ngm:class:model",
+      "label": "Model",
+      "slug": "model"
     },
     {
       "id": "urn:ngm:class:probability-theory",
@@ -486,11 +469,6 @@
       "slug": "time-series-analysis"
     },
     {
-      "id": "urn:ngm:class:applied-mathematics-domain",
-      "label": "Applied Mathematics Domain",
-      "slug": "applied-mathematics-domain"
-    },
-    {
       "id": "urn:ngm:class:artificial-intelligence-core",
       "label": "Artificial Intelligence Core",
       "slug": "artificial-intelligence-core"
@@ -509,11 +487,6 @@
       "id": "urn:ngm:class:infrastructure",
       "label": "Infrastructure",
       "slug": "infrastructure"
-    },
-    {
-      "id": "urn:ngm:class:mathematical-modelling",
-      "label": "Mathematical Modelling",
-      "slug": "mathematical-modelling"
     },
     {
       "id": "urn:ngm:class:process",
@@ -572,8 +545,8 @@
         "label": "Feedback Loop"
       },
       {
-        "id": "urn:ngm:class:plant-model",
-        "label": "Plant Model"
+        "id": "urn:ngm:class:optimal-control",
+        "label": "Optimal Control"
       }
     ],
     "requires": [
@@ -606,8 +579,8 @@
         "label": "Optimisation"
       },
       {
-        "id": "urn:ngm:class:real-time-computation",
-        "label": "Real-Time Computation"
+        "id": "urn:ngm:class:real-time-computing",
+        "label": "Real-Time Computing"
       }
     ],
     "enables": [
@@ -776,8 +749,8 @@
         "label": "Functional Analysis"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       }
     ],
     "uses": [
@@ -1103,8 +1076,8 @@
   ],
   "backlinks": [
     {
-      "slug": "ai-agent-system",
-      "label": "AI Agent System"
+      "slug": "ai-agent",
+      "label": "AI Agent"
     },
     {
       "slug": "action-executor",
@@ -1131,5 +1104,152 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "http://incompleteideas.net/book/the-book-2nd.html"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://gymnasium.farama.org/api/spaces/"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/nature14236"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1509.02971"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1801.01290"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1802.09477"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1707.06347"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2006.14171"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://sb3-contrib.readthedocs.io/en/master/modules/ppo_mask.html"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41586-019-1724-z"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1912.06680"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1810.06394"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2109.05490"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/S0004-3702(99)00052-1"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1805.08296"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1803.08475"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2010.16011"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://deepmind.google/discover/blog/alphadev-discovers-faster-sorting-algorithms/"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2303.04137"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2307.15818"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2501.09747"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://www.pi.website/download/pi05.pdf"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://website.pi-asset.com/pi06star/PI06_model_card.pdf"
+    },
+    {
+      "id": "24",
+      "rel": "standard",
+      "resource": "https://modelcontextprotocol.io/specification/2026-07-28/server/tools"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://www.nist.gov/news-events/news/2026/02/announcing-ai-agent-standards-initiative-interoperable-and-secure"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2203.02155"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1512.07679"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2307.13854"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2404.07972"
+    }
+  ]
 }

@@ -4,7 +4,7 @@ type: Class
 title: Bitcoin
 resource: urn:ngm:class:bitcoin
 domain: blockchain
-description: "Bitcoin is the first decentralised, permissionless, peer-to-peer electronic cash system, introduced by the pseudonymous Satoshi Nakamoto in a 2008 whitepaper and launched as open-source software in January 2009. It maintains a globally shared, tamper-evident ledger — the blockchain — through a proof-of-work consensus mechanism called Nakamoto Consensus, in which miners compete to extend the chain "
+description: Bitcoin is a decentralised digital currency and payment network that records ownership on a shared public ledger, the blockchain, without a central issuer or intermediary. Pseudonymous developer Satoshi Nakamoto described it in 2008 and launched it in January 2009. Participants agree on the ledger through proof-of-work, and new coins are issued on a fixed, declining schedule capped at 21 million u
 maturity: mature
 quality: 0.74
 is-a:
@@ -27,7 +27,7 @@ implements:
   - urn:ngm:class:blockchain
   - urn:ngm:class:sound-money
   - urn:ngm:class:consensus-mechanism
-  - urn:ngm:class:distributed-ledger-technology
+  - urn:ngm:class:distributed-ledger
 contrastsWith:
   - urn:ngm:class:ethereum
   - urn:ngm:class:solana
@@ -52,9 +52,9 @@ relatedTo:
   - urn:ngm:class:mining-pool
   - urn:ngm:class:digital-asset
   - urn:ngm:class:blockchain-scalability
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Bitcoin
 
-Bitcoin is the first decentralised, permissionless, peer-to-peer electronic cash system, introduced by the pseudonymous Satoshi Nakamoto in a 2008 whitepaper and launched as open-source software in January 2009. It maintains a globally shared, tamper-evident ledger — the blockchain — through a proof-of-work consensus mechanism called Nakamoto Consensus, in which miners compete to extend the chain by finding nonces satisfying a difficulty-adjusted SHA-256 hash target, earning new bitcoin and transaction fees as reward. The monetary supply is strictly bounded by a 21 million coin cap enforced deterministically via a halving schedule that reduces the block subsidy approximately every four years, conferring programmatic scarcity and censorship-resistant value transfer without reliance on any trusted intermediary. Bitcoin's UTXO model, Script-based transaction authorisation, and secp256k1 elliptic-curve cryptography together form the foundational substrate upon which Lightning Network payment channels, Taproot smart contracting, and a growing ecosystem of Layer 2 protocols are built.
+Bitcoin is a decentralised digital currency and payment network that records ownership on a shared public ledger, the blockchain, without a central issuer or intermediary. Pseudonymous developer Satoshi Nakamoto described it in 2008 and launched it in January 2009. Participants agree on the ledger through proof-of-work, and new coins are issued on a fixed, declining schedule capped at 21 million units.

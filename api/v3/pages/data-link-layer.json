@@ -81,8 +81,8 @@
         "label": "Network Layer"
       },
       {
-        "id": "urn:ngm:class:tcp-ip",
-        "label": "TCP-IP"
+        "id": "urn:ngm:class:internet-protocol-suite",
+        "label": "Internet Protocol Suite"
       },
       {
         "id": "urn:ngm:class:network-protocol",
@@ -191,8 +191,8 @@
         "label": "Deep Learning"
       },
       {
-        "id": "urn:ngm:class:model-inference",
-        "label": "Model Inference"
+        "id": "urn:ngm:class:inference",
+        "label": "Inference"
       },
       {
         "id": "urn:ngm:class:transfer-learning",
@@ -243,8 +243,8 @@
         "label": "Recurrent Neural Network"
       },
       {
-        "id": "urn:ngm:class:transformers",
-        "label": "Transformers"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       }
     ],
     "contrastsWith": [
@@ -259,8 +259,8 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:microservices",

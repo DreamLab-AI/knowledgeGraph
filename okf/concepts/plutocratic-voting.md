@@ -20,17 +20,14 @@ contrastsWith:
   - urn:ngm:class:conviction-voting
 bridgesTo:
   - urn:ngm:class:decentralisation
-  - urn:ngm:class:decentralisation
 uses:
   - urn:ngm:class:governance-token
 supports:
-  - urn:ngm:class:decentralised-autonomous-organisation
   - urn:ngm:class:decentralised-autonomous-organisation
 partOf:
   - urn:ngm:class:on-chain-governance
 relatedTo:
   - urn:ngm:class:sybil-resistance
-  - urn:ngm:class:governance
   - urn:ngm:class:voting-mechanism
   - urn:ngm:class:collective-decision-making
   - urn:ngm:class:tokenomics

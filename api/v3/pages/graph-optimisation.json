@@ -4,7 +4,7 @@
   "slug": "graph-optimisation",
   "public": true,
   "classIri": "urn:ngm:class:graph-optimisation",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
@@ -39,8 +39,8 @@
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:model-inference",
-        "label": "Model Inference"
+        "id": "urn:ngm:class:inference",
+        "label": "Inference"
       },
       {
         "id": "urn:ngm:class:inference-serving",
@@ -65,8 +65,8 @@
     ],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:neural-network-quantisation",
-        "label": "Model Quantisation"
+        "id": "urn:ngm:class:quantisation",
+        "label": "Quantisation"
       }
     ],
     "bridgesTo": [],
@@ -144,9 +144,9 @@
       "slug": "mlops"
     },
     {
-      "id": "urn:ngm:class:neural-network-quantisation",
-      "label": "Model Quantisation",
-      "slug": "neural-network-quantisation"
+      "id": "urn:ngm:class:quantisation",
+      "label": "Quantisation",
+      "slug": "quantisation"
     },
     {
       "id": "urn:ngm:class:systems-engineering",
@@ -189,11 +189,6 @@
       "slug": "infrastructure"
     },
     {
-      "id": "urn:ngm:class:model-compression",
-      "label": "Model Compression",
-      "slug": "model-compression"
-    },
-    {
       "id": "urn:ngm:class:infra-computing-and-cloud",
       "label": "Computing and Cloud",
       "slug": "infra-computing-and-cloud"
@@ -202,16 +197,6 @@
       "id": "urn:ngm:class:infra-software-engineering",
       "label": "Software Engineering (Infrastructure)",
       "slug": "infra-software-engineering"
-    },
-    {
-      "id": "urn:ngm:class:model-optimization",
-      "label": "Model Optimization",
-      "slug": "model-optimization"
-    },
-    {
-      "id": "urn:ngm:class:model-deployment",
-      "label": "Model Deployment",
-      "slug": "model-deployment"
     }
   ],
   "inheritedRelations": {
@@ -437,6 +422,10 @@
         "label": "Association Rule Learning"
       },
       {
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
+      },
+      {
         "id": "urn:ngm:class:data-governance",
         "label": "Data Governance"
       },
@@ -447,10 +436,6 @@
       {
         "id": "urn:ngm:class:responsible-ai",
         "label": "Responsible AI"
-      },
-      {
-        "id": "urn:ngm:class:smart-grid",
-        "label": "Smart Grid"
       }
     ],
     "uses": [
@@ -539,12 +524,8 @@
         "label": "OpenXLA"
       },
       {
-        "id": "urn:ngm:class:openxla",
-        "label": "OpenXLA"
-      },
-      {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -553,6 +534,10 @@
       {
         "id": "urn:ngm:class:iso-iec-ieee-15288",
         "label": "ISO/IEC/IEEE 15288"
+      },
+      {
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -565,16 +550,16 @@
         "label": "AI Lifecycle"
       },
       {
-        "id": "urn:ngm:class:model-optimization",
-        "label": "Model Optimization"
-      },
-      {
-        "id": "urn:ngm:class:model-deployment",
-        "label": "Model Deployment"
-      },
-      {
         "id": "urn:ngm:class:mlops",
         "label": "MLOps"
+      },
+      {
+        "id": "urn:ngm:class:model-compression",
+        "label": "Model Compression"
+      },
+      {
+        "id": "urn:ngm:class:model-optimization",
+        "label": "Model Optimization"
       }
     ],
     "relatedTo": [
@@ -587,15 +572,11 @@
         "label": "Hyperparameter Optimisation"
       },
       {
-        "id": "urn:ngm:class:mlops",
-        "label": "MLOps"
-      },
-      {
         "id": "urn:ngm:class:neural-architecture-search",
         "label": "Neural Architecture Search"
       },
       {
-        "id": "urn:ngm:class:transformers",
+        "id": "urn:ngm:class:transformer-architecture",
         "label": "Efficient Transformers"
       },
       {
@@ -609,6 +590,10 @@
       {
         "id": "urn:ngm:class:model-registry",
         "label": "Model Registry"
+      },
+      {
+        "id": "urn:ngm:class:ai-application",
+        "label": "AI Application"
       }
     ]
   },

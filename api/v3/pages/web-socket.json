@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "WebSocket is an application-layer communication protocol defined in RFC 6455 that establishes a persistent, full-duplex channel over a single TCP connection, initiated via an HTTP/1.1 upgrade handshake. Unlike the request-response model of HTTP, WebSocket permits the server and client to send data frames independently at any time after connection establishment, enabling low-latency bidirectional communication. The protocol specifies a lightweight framing mechanism with opcodes for text, binary, ping/pong keepalives, and graceful connection close, and is extended by RFC 7692 for per-message DEFLATE compression. It is the de facto standard transport for real-time web applications including collaborative editing, live dashboards, chat systems, and streaming LLM token output.",
+  "definition": "WebSocket is a standardised application-layer [[Network Protocol]] that provides a persistent, full-duplex message channel between a client and a server over a single TCP connection. A connection begins as an ordinary HTTP request and is upgraded, after which either side may send framed text or binary messages at any time. Defined by the IETF in RFC 6455 and exposed to scripts through a browser API maintained by the WHATWG, it underpins real-time web applications, streaming interfaces and agent tooling.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:network-protocol",
@@ -29,12 +29,16 @@
     "hasPart": [],
     "requires": [
       {
-        "id": "urn:ngm:class:transmission-control-protocol",
-        "label": "Transmission Control Protocol"
+        "id": "urn:ngm:class:tcp",
+        "label": "TCP"
       },
       {
-        "id": "urn:ngm:class:hypertext-transfer-protocol",
-        "label": "Hypertext Transfer Protocol"
+        "id": "urn:ngm:class:http",
+        "label": "HTTP"
+      },
+      {
+        "id": "urn:ngm:class:transport-layer-security",
+        "label": "Transport Layer Security"
       }
     ],
     "enables": [
@@ -53,6 +57,26 @@
       {
         "id": "urn:ngm:class:collaborative-editing",
         "label": "Collaborative Editing"
+      },
+      {
+        "id": "urn:ngm:class:network-communication",
+        "label": "Network Communication"
+      },
+      {
+        "id": "urn:ngm:class:real-time-collaboration",
+        "label": "Real-Time Collaboration"
+      },
+      {
+        "id": "urn:ngm:class:agent-event-stream",
+        "label": "Agent Event Stream"
+      },
+      {
+        "id": "urn:ngm:class:server-push",
+        "label": "Server Push"
+      },
+      {
+        "id": "urn:ngm:class:real-time-streaming",
+        "label": "Live Data Streaming"
       }
     ],
     "dependsOn": [
@@ -91,6 +115,14 @@
       {
         "id": "urn:ngm:class:web-rtc",
         "label": "WebRTC"
+      },
+      {
+        "id": "urn:ngm:class:g-rpc",
+        "label": "gRPC"
+      },
+      {
+        "id": "urn:ngm:class:http",
+        "label": "HTTP Long Polling"
       }
     ],
     "bridgesTo": [
@@ -103,8 +135,12 @@
         "label": "AI Inference Serving"
       },
       {
-        "id": "urn:ngm:class:inference-serving",
-        "label": "AI Inference Serving"
+        "id": "urn:ngm:class:web-technology",
+        "label": "Web Technology"
+      },
+      {
+        "id": "urn:ngm:class:multi-agent-system",
+        "label": "Multi-Agent System"
       }
     ],
     "uses": [
@@ -117,12 +153,16 @@
         "label": "Protocol Buffers"
       },
       {
-        "id": "urn:ngm:class:protocol-buffer",
-        "label": "Protocol Buffers"
-      },
-      {
         "id": "urn:ngm:class:message-framing",
         "label": "Message Framing"
+      },
+      {
+        "id": "urn:ngm:class:network-infrastructure",
+        "label": "Network Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:tcp-connection",
+        "label": "TCP Connection"
       }
     ],
     "supports": [
@@ -133,12 +173,24 @@
       {
         "id": "urn:ngm:class:api-gateway",
         "label": "API Gateway"
+      },
+      {
+        "id": "urn:ngm:class:asynchronous-communication",
+        "label": "Asynchronous Communication"
+      },
+      {
+        "id": "urn:ngm:class:event-driven-architecture",
+        "label": "Event Driven Architecture"
+      },
+      {
+        "id": "urn:ngm:class:publish-subscribe-pattern",
+        "label": "Publish-Subscribe Pattern"
       }
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:internet-engineering-task-force",
-        "label": "Internet Engineering Task Force"
+        "id": "urn:ngm:class:ietf",
+        "label": "IETF"
       },
       {
         "id": "urn:ngm:class:world-wide-web-consortium",
@@ -154,6 +206,22 @@
       {
         "id": "urn:ngm:class:g-rpc",
         "label": "gRPC"
+      },
+      {
+        "id": "urn:ngm:class:communication-protocol",
+        "label": "Communication Protocol"
+      },
+      {
+        "id": "urn:ngm:class:real-time-communication",
+        "label": "Real-Time Communication"
+      },
+      {
+        "id": "urn:ngm:class:http",
+        "label": "HTTP/2"
+      },
+      {
+        "id": "urn:ngm:class:mqtt",
+        "label": "MQTT"
       }
     ]
   },
@@ -267,10 +335,6 @@
         "label": "Interoperability"
       },
       {
-        "id": "urn:ngm:class:network-communication",
-        "label": "Network Communication"
-      },
-      {
         "id": "urn:ngm:class:artificial-intelligence",
         "label": "Artificial Intelligence"
       },
@@ -281,6 +345,10 @@
       {
         "id": "urn:ngm:class:distributed-collaboration",
         "label": "Distributed Collaboration"
+      },
+      {
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
       }
     ],
     "dependsOn": [
@@ -359,6 +427,10 @@
       {
         "id": "urn:ngm:class:routing-algorithm",
         "label": "Routing Algorithm"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -389,10 +461,6 @@
         "label": "IEEE"
       },
       {
-        "id": "urn:ngm:class:ietf",
-        "label": "IETF"
-      },
-      {
         "id": "urn:ngm:class:iso",
         "label": "ISO"
       },
@@ -401,8 +469,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -431,32 +499,69 @@
         "label": "Edge Computing"
       },
       {
-        "id": "urn:ngm:class:microservices",
-        "label": "Microservices"
+        "id": "urn:ngm:class:infra-computing-and-cloud",
+        "label": "Computing and Cloud"
       },
       {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
+        "id": "urn:ngm:class:infrastructure-as-code",
+        "label": "Infrastructure as Code"
       }
     ]
   },
-  "wikilinks": [],
+  "wikilinks": [
+    {
+      "slug": "http",
+      "label": "HTTP"
+    },
+    {
+      "slug": "network-communication",
+      "label": "Network Communication"
+    },
+    {
+      "slug": "web-technology",
+      "label": "Web Technology"
+    },
+    {
+      "slug": "communication-protocol",
+      "label": "Communication Protocol"
+    },
+    {
+      "slug": "https-datatracker-ietf-org-doc-html-rfc-6455",
+      "label": "https://datatracker.ietf.org/doc/html/rfc6455"
+    },
+    {
+      "slug": "https-developer-mozilla-org-en-us-docs-web-api-web-sockets-api",
+      "label": "https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API"
+    }
+  ],
   "backlinks": [
     {
       "slug": "api-gateway",
       "label": "API Gateway"
     },
     {
-      "slug": "collaborative-document-editing",
-      "label": "Collaborative Document Editing"
+      "slug": "agent-event-stream",
+      "label": "Agent Event Stream"
+    },
+    {
+      "slug": "collaborative-editing",
+      "label": "Collaborative Editing"
     },
     {
       "slug": "collaborative-whiteboard",
       "label": "Collaborative Whiteboard"
     },
     {
+      "slug": "comfy-ui-api-specification",
+      "label": "ComfyUI API Specification"
+    },
+    {
       "slug": "comfy-ui-client",
       "label": "ComfyUI Client"
+    },
+    {
+      "slug": "comfy-ui-workflows",
+      "label": "ComfyUI Workflows"
     },
     {
       "slug": "decentralised-web",
@@ -467,6 +572,14 @@
       "label": "Digital Twin Interop Protocol"
     },
     {
+      "slug": "model-context-protocol",
+      "label": "Model Context Protocol"
+    },
+    {
+      "slug": "nostr",
+      "label": "Nostr"
+    },
+    {
       "slug": "speech-and-voice",
       "label": "Speech and Voice"
     }
@@ -475,5 +588,77 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc6455.html"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://websocket.org/guides/websocket-protocol"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.rfc-editor.org/subjects/websocket/"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc7692.html"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://websockets.spec.whatwg.org/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://websocket.org/standards/"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc8441.html"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc9220.html"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://websocket.org/guides/future-of-websockets/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://developers.openai.com/api/reference/resources/realtime/methods/connect"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://developers.openai.com/api/docs/guides/voice-websockets"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://developers.openai.com/api/docs/guides/websocket-mode"
+    },
+    {
+      "id": "14",
+      "rel": "standard",
+      "resource": "https://html.spec.whatwg.org/multipage/server-sent-events.html"
+    }
+  ]
 }

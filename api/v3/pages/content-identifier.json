@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A Content Identifier (CID) is a self-describing, cryptographically derived label used in the InterPlanetary File System and IPLD ecosystem to uniquely identify and verify content through its hash, encoding the hash function used, the hash digest, and a multicodec descriptor for the serialised data format into a compact, version-aware multihash structure.",
+  "definition": "A Content Identifier (CID) is a self-describing, content-addressed label that names a piece of data by a cryptographic hash of that data rather than by its location. It combines a version, a multicodec code for the data's format and a multihash naming the hash function and digest, and may be written as a string through a multibase prefix. CIDs are the addressing primitive of IPFS, IPLD and related distributed systems.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:content-addressing",
@@ -45,6 +45,18 @@
       {
         "id": "urn:ngm:class:verifiable-data-registry",
         "label": "Verifiable Data"
+      },
+      {
+        "id": "urn:ngm:class:ipfs",
+        "label": "IPFS"
+      },
+      {
+        "id": "urn:ngm:class:decentralised-storage",
+        "label": "Decentralised Storage"
+      },
+      {
+        "id": "urn:ngm:class:content-addressing",
+        "label": "Content Addressing"
       }
     ],
     "dependsOn": [],
@@ -89,6 +101,10 @@
       {
         "id": "urn:ngm:class:multibase",
         "label": "Multibase"
+      },
+      {
+        "id": "urn:ngm:class:cryptographic-hash-function",
+        "label": "Cryptographic Hash Function"
       }
     ],
     "supports": [
@@ -128,6 +144,14 @@
       {
         "id": "urn:ngm:class:nft-metadata",
         "label": "NFT Metadata"
+      },
+      {
+        "id": "urn:ngm:class:distributed-hash-table",
+        "label": "Distributed Hash Table"
+      },
+      {
+        "id": "urn:ngm:class:merkle-dag",
+        "label": "Merkle DAG"
       }
     ]
   },
@@ -223,34 +247,34 @@
         "label": "Deterministic Encoding"
       },
       {
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
+      },
+      {
         "id": "urn:ngm:class:distributed-consensus",
         "label": "Distributed Consensus"
       },
       {
+        "id": "urn:ngm:class:immutability",
+        "label": "Immutability"
+      },
+      {
+        "id": "urn:ngm:class:network-node",
+        "label": "Network Node"
+      },
+      {
+        "id": "urn:ngm:class:node",
+        "label": "Node"
+      },
+      {
         "id": "urn:ngm:class:peer-to-peer-network",
         "label": "Peer-to-Peer Network"
-      },
-      {
-        "id": "urn:ngm:class:hyperparameter-tuning",
-        "label": "Hyperparameter Tuning"
-      },
-      {
-        "id": "urn:ngm:class:training-data",
-        "label": "Training Data"
-      },
-      {
-        "id": "urn:ngm:class:communication-protocol",
-        "label": "Communication Protocol"
-      },
-      {
-        "id": "urn:ngm:class:identity-and-access-management",
-        "label": "Identity and Access Management"
       }
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:decentralised-storage",
-        "label": "Decentralised Storage"
+        "id": "urn:ngm:class:data-integrity-verification",
+        "label": "Data Integrity Verification"
       },
       {
         "id": "urn:ngm:class:immutability",
@@ -329,11 +353,19 @@
         "label": "Recurrent Neural Network"
       },
       {
-        "id": "urn:ngm:class:transformers",
-        "label": "Transformers"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       }
     ],
     "contrastsWith": [
+      {
+        "id": "urn:ngm:class:centralised-database",
+        "label": "Centralised Database"
+      },
+      {
+        "id": "urn:ngm:class:traditional-financial-system",
+        "label": "Traditional Financial System"
+      },
       {
         "id": "urn:ngm:class:symbolic-ai",
         "label": "Symbolic AI"
@@ -369,16 +401,16 @@
         "label": "Network Infrastructure"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:ai-energy-optimisation",
         "label": "AI Energy Optimisation"
       },
       {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
+        "id": "urn:ngm:class:digital-identity",
+        "label": "Digital Identity"
       }
     ],
     "uses": [
@@ -391,28 +423,28 @@
         "label": "Network Protocol"
       },
       {
-        "id": "urn:ngm:class:decentralised-identifier",
-        "label": "Decentralised Identifier"
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
       },
       {
-        "id": "urn:ngm:class:loss-function",
-        "label": "Loss Function"
+        "id": "urn:ngm:class:cryptographic-hash",
+        "label": "Cryptographic Hash"
       },
       {
-        "id": "urn:ngm:class:model-weights",
-        "label": "Model Weights"
+        "id": "urn:ngm:class:digital-signature",
+        "label": "Digital Signature"
       },
       {
-        "id": "urn:ngm:class:conflict-free-replicated-data-type",
-        "label": "Conflict-Free Replicated Data Type"
+        "id": "urn:ngm:class:merkle-tree",
+        "label": "Merkle Tree"
       },
       {
-        "id": "urn:ngm:class:end-to-end-encryption",
-        "label": "End-to-End Encryption"
+        "id": "urn:ngm:class:peer-to-peer-network",
+        "label": "Peer-to-Peer Network"
       },
       {
-        "id": "urn:ngm:class:operational-transformation",
-        "label": "Operational Transformation"
+        "id": "urn:ngm:class:public-key-cryptography",
+        "label": "Public Key Cryptography"
       }
     ],
     "supports": [
@@ -431,6 +463,12 @@
       {
         "id": "urn:ngm:class:project-management",
         "label": "Project Management"
+      }
+    ],
+    "standardizedBy": [
+      {
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
       }
     ],
     "partOf": [
@@ -456,6 +494,10 @@
       }
     ],
     "relatedTo": [
+      {
+        "id": "urn:ngm:class:ipfs",
+        "label": "IPFS"
+      },
       {
         "id": "urn:ngm:class:blockchain-entity",
         "label": "Blockchain Entity"
@@ -483,15 +525,15 @@
       {
         "id": "urn:ngm:class:network-latency",
         "label": "Network Latency"
-      },
-      {
-        "id": "urn:ngm:class:peer-to-peer-network",
-        "label": "Peer-to-Peer Network"
       }
     ]
   },
   "wikilinks": [],
   "backlinks": [
+    {
+      "slug": "decentralised-web",
+      "label": "Decentralised Web"
+    },
     {
       "slug": "decentralised-file-storage",
       "label": "Decentralised file storage"
@@ -499,11 +541,62 @@
     {
       "slug": "nft-minting",
       "label": "NFT Minting"
+    },
+    {
+      "slug": "telecollaboration-and-telepresence",
+      "label": "Telecollaboration and Telepresence"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://specs.ipfs.tech/cid/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://github.com/multiformats/cid"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://github.com/multiformats/multicodec"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://blog.ipfs.tech/newsletter-205/"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://newsletter.ipfs.tech/archive/u1f333-ipfs-newsletter-mainnet-improvements-web/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://ipfsfoundation.org/content-addressing-2025-in-review/"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://specs.ipfs.tech/http-gateways/trustless-gateway/"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://eips.ethereum.org/EIPS/eip-721"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://specs.ipfs.tech/ipips/"
+    }
+  ]
 }

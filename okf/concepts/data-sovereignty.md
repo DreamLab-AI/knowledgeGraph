@@ -4,7 +4,7 @@ type: Class
 title: Data Sovereignty
 resource: urn:ngm:class:data-sovereignty
 domain: governance
-description: Data sovereignty is the legal and political principle that digital data is subject to the laws, governance structures, and enforcement jurisdiction of the nation, region, or community in which it originates or is processed. It encompasses requirements such as data localisation (mandating that data remain physically within specified geographic boundaries), restrictions on cross-border data flows, a
+description: Data sovereignty is the principle that data is subject to the laws and governance of the state, region or community where it is collected or held, and that those authorities can regulate, access and protect it. It is expressed through localisation and residency rules, limits on cross-border transfers, compelled-access powers and community governance of collective data. It concerns jurisdictional c
 maturity: established
 quality: 0.76
 is-a:
@@ -35,23 +35,22 @@ uses:
   - urn:ngm:class:federated-learning
   - urn:ngm:class:confidential-computing
   - urn:ngm:class:homomorphic-encryption
-  - urn:ngm:class:secure-multi-party-computation
+  - urn:ngm:class:multi-party-computation
 supports:
   - urn:ngm:class:privacy
   - urn:ngm:class:digital-autonomy
   - urn:ngm:class:national-security
 standardizedBy:
-  - urn:ngm:class:iso-iec-27701
+  - urn:ngm:class:iso-27701
   - urn:ngm:class:cloud-security-alliance
 relatedTo:
   - urn:ngm:class:cybersecurity
   - urn:ngm:class:cloud-computing
   - urn:ngm:class:cross-border-data-transfer
-  - urn:ngm:class:cross-border-data-transfer
   - urn:ngm:class:vendor-lock-in
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Data Sovereignty
 
-Data sovereignty is the legal and political principle that digital data is subject to the laws, governance structures, and enforcement jurisdiction of the nation, region, or community in which it originates or is processed. It encompasses requirements such as data localisation (mandating that data remain physically within specified geographic boundaries), restrictions on cross-border data flows, and the right of governments or communities to compel access for regulatory, security, or cultural-preservation purposes. Data sovereignty directly shapes cloud architecture decisions, AI training dataset curation, federated system design, and multinational data-sharing agreements. It intersects with — yet is conceptually distinct from — privacy rights, data protection law, and cybersecurity, being principally concerned with jurisdictional control rather than individual rights.
+Data sovereignty is the principle that data is subject to the laws and governance of the state, region or community where it is collected or held, and that those authorities can regulate, access and protect it. It is expressed through localisation and residency rules, limits on cross-border transfers, compelled-access powers and community governance of collective data. It concerns jurisdictional control rather than individual privacy rights, though the two overlap.

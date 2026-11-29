@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Community detection is the computational task of identifying cohesive subgroups, or communities, within a network graph, where nodes within each group are more densely interconnected than they are with nodes in other groups. Algorithms such as the Louvain and Leiden methods optimise a modularity objective to partition the graph, whilst spectral clustering, label propagation, and stochastic block models offer alternative formulations. The problem is formally NP-hard in its general form, making approximation and heuristic approaches the practical norm. Applications span social-network analysis, bioinformatics, knowledge-graph organisation, recommendation systems, and cybersecurity anomaly detection.",
+  "definition": "Community detection is the task of finding groups of nodes in a network that are connected more densely to one another than to the rest of the graph. Unlike classical graph partitioning, it is normally unsupervised: the number and size of the groups are inferred from the data. Methods include modularity optimisation, spectral and random-walk techniques, statistical inference and neural approaches, and are applied to social, biological, financial and knowledge-graph data.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:network-analysis",
@@ -104,8 +104,8 @@
         "label": "Data Aggregation"
       },
       {
-        "id": "urn:ngm:class:recommendation-systems",
-        "label": "Recommendation Systems"
+        "id": "urn:ngm:class:recommendation-system",
+        "label": "Recommendation System"
       },
       {
         "id": "urn:ngm:class:anomaly-detection",
@@ -188,8 +188,8 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:blockchain-governance",
@@ -224,10 +224,6 @@
       {
         "id": "urn:ngm:class:node-embedding",
         "label": "Node Embedding"
-      },
-      {
-        "id": "urn:ngm:class:random-walk",
-        "label": "Random Walks"
       },
       {
         "id": "urn:ngm:class:graph-convolutional-network",
@@ -280,8 +276,8 @@
         "label": "Blockchain Governance"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:knowledge-graph-embedding",
@@ -303,10 +299,6 @@
       {
         "id": "urn:ngm:class:link-prediction",
         "label": "Link Prediction"
-      },
-      {
-        "id": "urn:ngm:class:clustering",
-        "label": "Clustering"
       },
       {
         "id": "urn:ngm:class:network-topology",
@@ -333,8 +325,8 @@
         "label": "Ontology"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:complex-networks",
@@ -349,8 +341,8 @@
         "label": "Small-World Networks"
       },
       {
-        "id": "urn:ngm:class:community-governance-model",
-        "label": "Community Governance Model"
+        "id": "urn:ngm:class:community-governance",
+        "label": "Community Governance"
       }
     ]
   },
@@ -510,10 +502,6 @@
         "label": "Knowledge Graph Construction"
       },
       {
-        "id": "urn:ngm:class:recommendation-system",
-        "label": "Recommendation System"
-      },
-      {
         "id": "urn:ngm:class:cell-type-identification",
         "label": "Cell Type Identification"
       },
@@ -532,6 +520,10 @@
       {
         "id": "urn:ngm:class:image-retrieval",
         "label": "Image Retrieval"
+      },
+      {
+        "id": "urn:ngm:class:topic-modelling",
+        "label": "Topic Modelling"
       }
     ],
     "dependsOn": [
@@ -666,8 +658,8 @@
         "label": "Cryptography"
       },
       {
-        "id": "urn:ngm:class:distributed-systems-domain",
-        "label": "Distributed Systems Domain"
+        "id": "urn:ngm:class:linear-algebra",
+        "label": "Linear Algebra"
       }
     ],
     "uses": [
@@ -748,8 +740,8 @@
         "label": "scikit-learn"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -792,10 +784,6 @@
         "label": "Complex Systems"
       },
       {
-        "id": "urn:ngm:class:distributed-system",
-        "label": "Distributed System"
-      },
-      {
         "id": "urn:ngm:class:knowledge-management",
         "label": "Knowledge Management"
       },
@@ -818,6 +806,10 @@
       {
         "id": "urn:ngm:class:combinatorial-optimisation",
         "label": "Combinatorial Optimisation"
+      },
+      {
+        "id": "urn:ngm:class:contrastive-learning",
+        "label": "Contrastive Learning"
       }
     ]
   },
@@ -1009,5 +1001,152 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1608.00163"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1073/pnas.122653799"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/cond-mat/0308217"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/TKDE.2007.190689"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/0906.0612"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/0803.0476"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41598-019-41695-z"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/physics/0607100"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://papers.nips.cc/paper/2092-on-spectral-clustering-analysis-and-an-algorithm"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/0709.2938"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://journals.aps.org/pre/abstract/10.1103/PhysRevE.84.066106"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/0707.0609"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/physics/0512106"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1038/nature03607"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1205.6228"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1611.07308"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1609.02907"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2105.12584v2"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/pdf/2505.10197"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/0805.4770"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.biorxiv.org/content/10.1101/2025.05.07.652778v1.full.pdf"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://neo4j.com/docs/graph-data-science/current/algorithms/leiden/"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://networkx.org/documentation/stable/reference/algorithms/generated/networkx.algorithms.community.leiden.leiden_communities.html"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://scanpy.readthedocs.io/en/stable/release-notes/index.html"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12411782/"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2509.24662"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/3735976"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://arxiv.org/pdf/2510.00741"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2405.11658"
+    }
+  ]
 }

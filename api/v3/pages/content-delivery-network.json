@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A Content Delivery Network (CDN) is a geographically distributed system of edge servers and Points of Presence (PoPs) that cache, replicate, and serve web assets \u2014 static files, media streams, and increasingly dynamic API responses \u2014 from locations physically near end users, substantially reducing round-trip latency and offloading origin-server load. CDNs use anycast routing, DNS-based request steering, and intelligent load balancing to direct each client request to the nearest healthy PoP, with cache coherence governed by HTTP cache-control semantics (RFC 9111) and conditional request mechanisms. Modern CDNs have evolved into full edge-compute platforms, offering TLS termination, DDoS mitigation, Web Application Firewall (WAF) services, and serverless edge runtimes (e.g. Cloudflare Workers, Fastly Compute) that execute application logic at PoPs without origin round-trips, blurring the boundary between network infrastructure and distributed application hosting.",
+  "definition": "A content delivery network (CDN) is a geographically distributed set of servers that sits between clients and an origin and serves cached or generated responses from a nearby point of presence. By shortening the network path and absorbing repeat requests, it reduces latency and origin load. Modern CDNs also terminate encrypted connections, filter hostile traffic and run customer code at the edge.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:network-infrastructure",
@@ -42,6 +42,18 @@
       {
         "id": "urn:ngm:class:load-balancer",
         "label": "Load Balancer"
+      },
+      {
+        "id": "urn:ngm:class:cache-layer",
+        "label": "Cache System"
+      },
+      {
+        "id": "urn:ngm:class:origin-server",
+        "label": "Origin Server"
+      },
+      {
+        "id": "urn:ngm:class:routing-protocol",
+        "label": "Routing Protocol"
       }
     ],
     "requires": [
@@ -64,6 +76,18 @@
       {
         "id": "urn:ngm:class:load-balancing",
         "label": "Load Balancing"
+      },
+      {
+        "id": "urn:ngm:class:storage-systems",
+        "label": "Storage Systems"
+      },
+      {
+        "id": "urn:ngm:class:network-infrastructure",
+        "label": "Network Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:storage-systems",
+        "label": "Storage System"
       }
     ],
     "enables": [
@@ -80,10 +104,6 @@
         "label": "DDoS Mitigation"
       },
       {
-        "id": "urn:ngm:class:low-latency",
-        "label": "Low-Latency Delivery"
-      },
-      {
         "id": "urn:ngm:class:origin-offload",
         "label": "Origin Offload"
       },
@@ -98,9 +118,38 @@
       {
         "id": "urn:ngm:class:serverless-architecture",
         "label": "Serverless Edge Compute"
+      },
+      {
+        "id": "urn:ngm:class:low-latency-content-delivery",
+        "label": "Low-Latency Content Delivery"
+      },
+      {
+        "id": "urn:ngm:class:scalable-distribution",
+        "label": "Scalable Distribution"
+      },
+      {
+        "id": "urn:ngm:class:geographic-redundancy",
+        "label": "Geographic Redundancy"
+      },
+      {
+        "id": "urn:ngm:class:ddos-protection",
+        "label": "DDoS Protection"
       }
     ],
-    "dependsOn": [],
+    "dependsOn": [
+      {
+        "id": "urn:ngm:class:internet-service-provider",
+        "label": "Internet Service Provider"
+      },
+      {
+        "id": "urn:ngm:class:data-centre",
+        "label": "Data Centre"
+      },
+      {
+        "id": "urn:ngm:class:network-protocol",
+        "label": "Network Protocol"
+      }
+    ],
     "implements": [],
     "contrastsWith": [
       {
@@ -122,16 +171,16 @@
         "label": "Spatial Computing"
       },
       {
-        "id": "urn:ngm:class:edge-inference",
-        "label": "Edge AI Inference"
-      },
-      {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:machine-learning",
         "label": "Machine Learning"
+      },
+      {
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
       }
     ],
     "uses": [
@@ -150,10 +199,6 @@
       {
         "id": "urn:ngm:class:anycast-routing",
         "label": "Anycast Routing"
-      },
-      {
-        "id": "urn:ngm:class:quic",
-        "label": "HTTP/3 QUIC"
       },
       {
         "id": "urn:ngm:class:edge-computing",
@@ -190,8 +235,8 @@
         "label": "Streaming Media"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       }
     ],
     "standardizedBy": [],
@@ -199,6 +244,10 @@
       {
         "id": "urn:ngm:class:internet-infrastructure",
         "label": "Internet Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:network-infrastructure",
+        "label": "Network Infrastructure"
       }
     ],
     "relatedTo": [
@@ -227,12 +276,12 @@
         "label": "Internet Infrastructure"
       },
       {
-        "id": "urn:ngm:class:content-delivery-network-cdn",
-        "label": "Content Delivery Network (CDN)"
-      },
-      {
         "id": "urn:ngm:class:http-caching",
         "label": "HTTP Caching"
+      },
+      {
+        "id": "urn:ngm:class:infra-network-and-comms",
+        "label": "Network and Communication"
       }
     ]
   },
@@ -266,12 +315,20 @@
   "inheritedRelations": {
     "hasPart": [
       {
+        "id": "urn:ngm:class:dns",
+        "label": "DNS"
+      },
+      {
         "id": "urn:ngm:class:edge-computing",
         "label": "Edge Computing"
       },
       {
         "id": "urn:ngm:class:network-component",
         "label": "Network Component"
+      },
+      {
+        "id": "urn:ngm:class:network-function-virtualization",
+        "label": "Network Function Virtualisation"
       },
       {
         "id": "urn:ngm:class:network-protocol",
@@ -288,14 +345,6 @@
       {
         "id": "urn:ngm:class:distributed-system",
         "label": "Distributed System"
-      },
-      {
-        "id": "urn:ngm:class:internet-of-things",
-        "label": "Internet of Things"
-      },
-      {
-        "id": "urn:ngm:class:latency",
-        "label": "Latency"
       }
     ],
     "requires": [
@@ -312,6 +361,14 @@
         "label": "Physical Layer"
       },
       {
+        "id": "urn:ngm:class:quality-of-service",
+        "label": "Quality Of Service"
+      },
+      {
+        "id": "urn:ngm:class:traffic-engineering",
+        "label": "Traffic Engineering"
+      },
+      {
         "id": "urn:ngm:class:data-centre",
         "label": "Data Center"
       },
@@ -322,14 +379,6 @@
       {
         "id": "urn:ngm:class:operating-system",
         "label": "Operating System"
-      },
-      {
-        "id": "urn:ngm:class:computational-infrastructure",
-        "label": "Computational Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:neural-network",
-        "label": "Neural Network"
       }
     ],
     "enables": [
@@ -338,12 +387,20 @@
         "label": "Cloud Computing"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
+      },
+      {
+        "id": "urn:ngm:class:federated-learning",
+        "label": "Federated Learning"
       },
       {
         "id": "urn:ngm:class:internet-of-things",
         "label": "Internet of Things"
+      },
+      {
+        "id": "urn:ngm:class:metaverse-infrastructure",
+        "label": "Metaverse Infrastructure"
       },
       {
         "id": "urn:ngm:class:real-time-communication",
@@ -356,17 +413,21 @@
       {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
-      },
-      {
-        "id": "urn:ngm:class:distributed-collaboration",
-        "label": "Distributed Collaboration"
-      },
-      {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
       }
     ],
     "dependsOn": [
+      {
+        "id": "urn:ngm:class:bandwidth-adaptation",
+        "label": "Bandwidth Adaptation"
+      },
+      {
+        "id": "urn:ngm:class:latency",
+        "label": "Latency"
+      },
+      {
+        "id": "urn:ngm:class:optical-fibre",
+        "label": "Optical Fibre"
+      },
       {
         "id": "urn:ngm:class:power-infrastructure",
         "label": "Power Infrastructure"
@@ -378,8 +439,16 @@
     ],
     "contrastsWith": [
       {
+        "id": "urn:ngm:class:compute-infrastructure",
+        "label": "Compute Infrastructure"
+      },
+      {
         "id": "urn:ngm:class:overlay-network",
         "label": "Overlay Network"
+      },
+      {
+        "id": "urn:ngm:class:storage-infrastructure",
+        "label": "Storage Infrastructure"
       },
       {
         "id": "urn:ngm:class:application-layer",
@@ -392,8 +461,16 @@
         "label": "Blockchain Network"
       },
       {
+        "id": "urn:ngm:class:decentralised-network",
+        "label": "Decentralised Network"
+      },
+      {
         "id": "urn:ngm:class:federated-learning",
         "label": "Federated Learning"
+      },
+      {
+        "id": "urn:ngm:class:inference-infrastructure",
+        "label": "AI Inference Infrastructure"
       },
       {
         "id": "urn:ngm:class:data",
@@ -410,14 +487,12 @@
       {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
-      },
+      }
+    ],
+    "uses": [
       {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
-      },
-      {
-        "id": "urn:ngm:class:telecollaboration",
-        "label": "Telecollaboration"
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -428,6 +503,10 @@
       {
         "id": "urn:ngm:class:autonomous-system",
         "label": "Autonomous Systems"
+      },
+      {
+        "id": "urn:ngm:class:internet-of-things",
+        "label": "Internet of Things"
       },
       {
         "id": "urn:ngm:class:spatial-computing",
@@ -464,8 +543,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -475,6 +554,10 @@
       }
     ],
     "relatedTo": [
+      {
+        "id": "urn:ngm:class:5-g-network",
+        "label": "5G Networks"
+      },
       {
         "id": "urn:ngm:class:cybersecurity",
         "label": "Cybersecurity"
@@ -502,14 +585,95 @@
       {
         "id": "urn:ngm:class:edge-computing",
         "label": "Edge Computing"
-      },
-      {
-        "id": "urn:ngm:class:microservices",
-        "label": "Microservices"
       }
     ]
   },
-  "wikilinks": [],
+  "wikilinks": [
+    {
+      "slug": "cache-system",
+      "label": "Cache System"
+    },
+    {
+      "slug": "data-centre",
+      "label": "Data Center"
+    },
+    {
+      "slug": "ddo-s-protection",
+      "label": "DDoS Protection"
+    },
+    {
+      "slug": "dns-service",
+      "label": "DNS Service"
+    },
+    {
+      "slug": "edge-server",
+      "label": "Edge Server"
+    },
+    {
+      "slug": "etsi-gr-arf-010",
+      "label": "ETSI GR ARF 010"
+    },
+    {
+      "slug": "ewg-msf-taxonomy",
+      "label": "EWG/MSF taxonomy"
+    },
+    {
+      "slug": "geographic-redundancy",
+      "label": "Geographic Redundancy"
+    },
+    {
+      "slug": "internet-service-provider",
+      "label": "Internet Service Provider"
+    },
+    {
+      "slug": "load-balancer",
+      "label": "Load Balancer"
+    },
+    {
+      "slug": "low-latency-content-delivery",
+      "label": "Low-Latency Content Delivery"
+    },
+    {
+      "slug": "origin-server",
+      "label": "Origin Server"
+    },
+    {
+      "slug": "routing-protocol",
+      "label": "Routing Protocol"
+    },
+    {
+      "slug": "scalable-distribution",
+      "label": "Scalable Distribution"
+    },
+    {
+      "slug": "storage-system",
+      "label": "Storage System"
+    },
+    {
+      "slug": "computer-vision",
+      "label": "Computer Vision"
+    },
+    {
+      "slug": "infrastructure",
+      "label": "Infrastructure Domain"
+    },
+    {
+      "slug": "network-infrastructure",
+      "label": "Network Infrastructure"
+    },
+    {
+      "slug": "network-layer",
+      "label": "Network Layer"
+    },
+    {
+      "slug": "network-protocol",
+      "label": "Network Protocol"
+    },
+    {
+      "slug": "physical-layer",
+      "label": "Physical Layer"
+    }
+  ],
   "backlinks": [
     {
       "slug": "api-gateway",
@@ -522,6 +686,10 @@
     {
       "slug": "audience-engagement",
       "label": "Audience Engagement"
+    },
+    {
+      "slug": "availability",
+      "label": "Availability"
     },
     {
       "slug": "bandwidth-adaptation",
@@ -546,6 +714,10 @@
     {
       "slug": "digital-rights-management-extended",
       "label": "Digital Rights Management (Extended)"
+    },
+    {
+      "slug": "etsi-domain-infrastructure",
+      "label": "ETSI_Domain_Infrastructure"
     },
     {
       "slug": "etsi-domain-infrastructure-immersive",
@@ -600,5 +772,52 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.akamai.com/company/company-history"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc9111.html"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://httpwg.org/specs/rfc5861.html"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc9114.html"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc7336.html"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://developers.cloudflare.com/workers/reference/how-workers-works/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.akamai.com/newsroom/press-release/2025/akamai-announces-acquisition-of-function-as-a-service-company-fermyon"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.akamai.com/newsroom/press-release/akamai-completes-acquisition-of-select-assets-of-edgio"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://blog.cloudflare.com/18-november-2025-outage/"
+    }
+  ]
 }

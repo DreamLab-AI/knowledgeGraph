@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "An initial coin offering (ICO) is a blockchain-based fundraising mechanism in which a project issues and sells newly created cryptographic tokens to early backers, typically in exchange for established cryptocurrencies such as Bitcoin or Ether. Tokens are usually distributed via smart contracts and may grant utility within a planned protocol, governance rights, or speculative value. Pioneered around 2013\u20132017, ICOs enabled permissionless global capital formation but attracted intense regulatory scrutiny over investor protection and securities classification, prompting more structured successors such as security token offerings and initial exchange offerings.",
+  "definition": "An initial coin offering (ICO) is a fundraising method in which a blockchain project sells newly created digital tokens to the public, usually for established cryptocurrencies such as Bitcoin or Ether, and typically before the promised network or product exists. The tokens may confer access, governance rights or speculative exposure. ICOs boomed in 2017 and 2018, drew securities enforcement, and have returned since 2025 in more regulated, platform-mediated token sales.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:cryptocurrency-token",
@@ -34,12 +34,28 @@
       {
         "id": "urn:ngm:class:whitepaper",
         "label": "Whitepaper"
+      },
+      {
+        "id": "urn:ngm:class:tokenomics",
+        "label": "Tokenomics"
       }
     ],
     "requires": [
       {
         "id": "urn:ngm:class:cryptocurrency-wallet",
         "label": "Cryptocurrency Wallet"
+      },
+      {
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
+      },
+      {
+        "id": "urn:ngm:class:erc-20",
+        "label": "ERC-20"
+      },
+      {
+        "id": "urn:ngm:class:aml-kyc-compliance",
+        "label": "AML KYC Compliance"
       }
     ],
     "enables": [
@@ -50,6 +66,10 @@
       {
         "id": "urn:ngm:class:capital-formation",
         "label": "Capital Formation"
+      },
+      {
+        "id": "urn:ngm:class:token-distribution",
+        "label": "Token Distribution"
       }
     ],
     "dependsOn": [
@@ -67,6 +87,14 @@
       {
         "id": "urn:ngm:class:security-token-offering",
         "label": "Security Token Offering"
+      },
+      {
+        "id": "urn:ngm:class:mi-ca",
+        "label": "MiCA"
+      },
+      {
+        "id": "urn:ngm:class:venture-capital",
+        "label": "Venture Capital"
       }
     ],
     "bridgesTo": [
@@ -77,6 +105,14 @@
       {
         "id": "urn:ngm:class:initial-dex-offering",
         "label": "Initial DEX Offering"
+      },
+      {
+        "id": "urn:ngm:class:crowdfunding",
+        "label": "Crowdfunding"
+      },
+      {
+        "id": "urn:ngm:class:securities-law",
+        "label": "Securities Law"
       }
     ],
     "uses": [
@@ -87,6 +123,18 @@
       {
         "id": "urn:ngm:class:erc-20",
         "label": "ERC-20"
+      },
+      {
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
+      },
+      {
+        "id": "urn:ngm:class:cryptocurrency",
+        "label": "Cryptocurrency"
+      },
+      {
+        "id": "urn:ngm:class:multi-signature-wallet",
+        "label": "Multi-Signature Wallet"
       }
     ],
     "supports": [
@@ -99,11 +147,20 @@
         "label": "Protocol Bootstrapping"
       }
     ],
-    "standardizedBy": [],
+    "standardizedBy": [
+      {
+        "id": "urn:ngm:class:securities-and-exchange-commission",
+        "label": "Securities and Exchange Commission"
+      },
+      {
+        "id": "urn:ngm:class:fca",
+        "label": "FCA"
+      }
+    ],
     "partOf": [
       {
-        "id": "urn:ngm:class:token-economics",
-        "label": "Token Economics"
+        "id": "urn:ngm:class:tokenomics",
+        "label": "Tokenomics"
       }
     ],
     "relatedTo": [
@@ -114,6 +171,26 @@
       {
         "id": "urn:ngm:class:securities-regulation",
         "label": "Securities Regulation"
+      },
+      {
+        "id": "urn:ngm:class:crypto-token",
+        "label": "Crypto Token"
+      },
+      {
+        "id": "urn:ngm:class:security-token-offering",
+        "label": "Security Token Offering"
+      },
+      {
+        "id": "urn:ngm:class:financial-regulation",
+        "label": "Financial Regulation"
+      },
+      {
+        "id": "urn:ngm:class:blockchain-economics",
+        "label": "Blockchain Economics"
+      },
+      {
+        "id": "urn:ngm:class:initial-dex-offering",
+        "label": "Initial DEX Offering"
       }
     ]
   },
@@ -140,8 +217,8 @@
         "label": "Governance Token"
       },
       {
-        "id": "urn:ngm:class:non-fungible-token",
-        "label": "Non-Fungible Token"
+        "id": "urn:ngm:class:nft",
+        "label": "NFT"
       },
       {
         "id": "urn:ngm:class:security-token",
@@ -160,8 +237,8 @@
         "label": "Cryptocurrency"
       },
       {
-        "id": "urn:ngm:class:nft",
-        "label": "NFT"
+        "id": "urn:ngm:class:stablecoin",
+        "label": "Stablecoin"
       }
     ],
     "requires": [
@@ -178,8 +255,8 @@
         "label": "Digital Wallet"
       },
       {
-        "id": "urn:ngm:class:smart-contract",
-        "label": "Smart Contract"
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
       },
       {
         "id": "urn:ngm:class:cryptographic-hash-function",
@@ -190,8 +267,12 @@
         "label": "Distributed Consensus"
       },
       {
-        "id": "urn:ngm:class:peer-to-peer-network",
-        "label": "Peer-to-Peer Network"
+        "id": "urn:ngm:class:immutability",
+        "label": "Immutability"
+      },
+      {
+        "id": "urn:ngm:class:network-node",
+        "label": "Network Node"
       }
     ],
     "enables": [
@@ -208,6 +289,10 @@
         "label": "Staking"
       },
       {
+        "id": "urn:ngm:class:blockchain-provenance",
+        "label": "Blockchain Provenance"
+      },
+      {
         "id": "urn:ngm:class:cryptocurrency",
         "label": "Cryptocurrency"
       },
@@ -220,12 +305,8 @@
         "label": "Digital Asset"
       },
       {
-        "id": "urn:ngm:class:supply-chain-transparency",
-        "label": "Supply Chain Transparency"
-      },
-      {
-        "id": "urn:ngm:class:token-economics",
-        "label": "Token Economics"
+        "id": "urn:ngm:class:nft",
+        "label": "NFT"
       }
     ],
     "dependsOn": [
@@ -252,6 +333,14 @@
       {
         "id": "urn:ngm:class:cryptocurrency",
         "label": "Cryptocurrency"
+      },
+      {
+        "id": "urn:ngm:class:centralised-database",
+        "label": "Centralised Database"
+      },
+      {
+        "id": "urn:ngm:class:traditional-financial-system",
+        "label": "Traditional Financial System"
       }
     ],
     "bridgesTo": [
@@ -268,8 +357,8 @@
         "label": "Supply Chain"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:ai-energy-optimisation",
@@ -280,8 +369,12 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:telecollaboration",
-        "label": "Telecollaboration"
+        "id": "urn:ngm:class:federated-learning",
+        "label": "Federated Learning"
+      },
+      {
+        "id": "urn:ngm:class:supply-chain-management",
+        "label": "Supply Chain Management"
       }
     ],
     "uses": [
@@ -296,6 +389,26 @@
       {
         "id": "urn:ngm:class:blockchain-transaction",
         "label": "Blockchain Transaction"
+      },
+      {
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
+      },
+      {
+        "id": "urn:ngm:class:cryptographic-hash",
+        "label": "Cryptographic Hash"
+      },
+      {
+        "id": "urn:ngm:class:digital-signature",
+        "label": "Digital Signature"
+      },
+      {
+        "id": "urn:ngm:class:merkle-tree",
+        "label": "Merkle Tree"
+      },
+      {
+        "id": "urn:ngm:class:peer-to-peer-network",
+        "label": "Peer-to-Peer Network"
       }
     ],
     "standardizedBy": [
@@ -310,6 +423,10 @@
       {
         "id": "urn:ngm:class:token-standard",
         "label": "Token Standard"
+      },
+      {
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
       }
     ],
     "partOf": [
@@ -328,8 +445,8 @@
         "label": "Airdrop"
       },
       {
-        "id": "urn:ngm:class:token-economics",
-        "label": "Token Economics"
+        "id": "urn:ngm:class:tokenomics",
+        "label": "Tokenomics"
       },
       {
         "id": "urn:ngm:class:asset-tokenisation",
@@ -346,11 +463,47 @@
       {
         "id": "urn:ngm:class:erc-721",
         "label": "ERC-721"
+      },
+      {
+        "id": "urn:ngm:class:bitcoin",
+        "label": "Bitcoin"
+      },
+      {
+        "id": "urn:ngm:class:blockchain-interoperability",
+        "label": "Blockchain Interoperability"
       }
     ]
   },
   "wikilinks": [],
   "backlinks": [
+    {
+      "slug": "ai-liability",
+      "label": "AI Liability"
+    },
+    {
+      "slug": "compliance-control",
+      "label": "Compliance Control"
+    },
+    {
+      "slug": "consumer-protection",
+      "label": "Consumer Protection"
+    },
+    {
+      "slug": "cross-border-compliance",
+      "label": "Cross Border Compliance"
+    },
+    {
+      "slug": "fatf-recommendations",
+      "label": "FATF Recommendations"
+    },
+    {
+      "slug": "identity-verification",
+      "label": "Identity Verification"
+    },
+    {
+      "slug": "private-blockchain",
+      "label": "Private Blockchain"
+    },
     {
       "slug": "securities-regulation",
       "label": "Securities Regulation"
@@ -360,5 +513,92 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://repub.eur.nl/pub/125156/Repub_125156.pdf"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://eips.ethereum.org/EIPS/eip-20"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.sec.gov/litigation/investreport/34-81207.pdf"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.sec.gov/corpfin/framework-investment-contract-analysis-digital-assets"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.sec.gov/newsroom/speeches-statements/gensler-remarks-piper-sandler-060823"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2023/1114/oj/eng"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.fca.org.uk/publication/handbook/handbook-notice-143.pdf"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.fca.org.uk/publication/policy/ps26-9.pdf"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.sec.gov/files/rules/proposed/2026/33-11434.pdf"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.sec.gov/newsroom/speeches-statements/atkins-remarks-regulation-crypto-assets-031726"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.sec.gov/newsroom/press-releases/2026-76-sec-proposes-new-regulation-crypto-assets"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.congress.gov/crs-product/LSB11480"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.theblock.co/news/business/2025-11-10-coinbase-public-token-sales-ico-platform-monad-first-378177"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://castlelabs.io/research/icos-are-officially-back"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.theblock.co/newsletters/layer-one/2025-11-27-layer-one-can-icos-make-a-comeback-410701"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.cryptotrafficmarket.com/best-crypto-launchpads/"
+    }
+  ]
 }

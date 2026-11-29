@@ -15,7 +15,7 @@ enables:
   - urn:ngm:class:3-d-perception
 uses:
   - urn:ngm:class:sensor-fusion
-  - urn:ngm:class:imu
+  - urn:ngm:class:inertial-measurement-unit
   - urn:ngm:class:simultaneous-localisation-and-mapping
 relatedTo:
   - urn:ngm:class:pose-estimation

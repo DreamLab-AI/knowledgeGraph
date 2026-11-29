@@ -4,7 +4,7 @@ type: Class
 title: Credential Verification
 resource: urn:ngm:class:credential-verification
 domain: security
-description: Credential verification is the process of cryptographically or institutionally confirming the authenticity, integrity, and current validity of a credential — such as a digital certificate, verifiable credential, or identity assertion — issued by a trusted authority about a subject, so that a relying party can grant access or trust without real-time contact with the original issuer. In decentralise
+description: Credential verification is the process by which a relying party checks that a credential presented by a holder was issued by a trusted authority, has not been altered, is bound to the party presenting it, and has not expired or been revoked. It rests on digital signatures and issuer trust lists, and in modern wallet ecosystems on formats and protocols that let holders disclose only selected attrib
 maturity: established
 quality: 0.74
 is-a:
@@ -12,7 +12,6 @@ is-a:
 hasPart:
   - urn:ngm:class:digital-signature-verification
   - urn:ngm:class:schema-validation
-  - urn:ngm:class:digital-signature-verification
   - urn:ngm:class:revocation-check
 requires:
   - urn:ngm:class:cryptographic-signature
@@ -33,10 +32,10 @@ contrastsWith:
   - urn:ngm:class:password-authentication
 bridgesTo:
   - urn:ngm:class:smart-contract
-  - urn:ngm:class:distributed-ledger-technology
+  - urn:ngm:class:distributed-ledger
 uses:
   - urn:ngm:class:cryptographic-verification
-  - urn:ngm:class:decentralized-identity-did
+  - urn:ngm:class:decentralised-identity
   - urn:ngm:class:zero-knowledge-proof
   - urn:ngm:class:digital-signature
 standardizedBy:
@@ -51,9 +50,9 @@ relatedTo:
   - urn:ngm:class:self-sovereign-identity
   - urn:ngm:class:know-your-customer
   - urn:ngm:class:mobile-driving-licence
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:09:53Z"}
 ---
 
 # Credential Verification
 
-Credential verification is the process of cryptographically or institutionally confirming the authenticity, integrity, and current validity of a credential — such as a digital certificate, verifiable credential, or identity assertion — issued by a trusted authority about a subject, so that a relying party can grant access or trust without real-time contact with the original issuer. In decentralised identity systems it relies on public-key cryptography, digital signatures, and optionally distributed ledgers to enable privacy-preserving, tamper-evident verification. The process must also resolve issuer keys and query revocation registries (via CRL, OCSP, or on-chain status) to ensure invalidated credentials cannot be fraudulently reused. Selective-disclosure techniques, including zero-knowledge proofs and SD-JWTs, allow subjects to prove specific attributes without exposing unnecessary personal data.
+Credential verification is the process by which a relying party checks that a credential presented by a holder was issued by a trusted authority, has not been altered, is bound to the party presenting it, and has not expired or been revoked. It rests on digital signatures and issuer trust lists, and in modern wallet ecosystems on formats and protocols that let holders disclose only selected attributes.

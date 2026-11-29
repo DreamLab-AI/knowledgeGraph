@@ -24,7 +24,7 @@ supports:
   - urn:ngm:class:governance
   - urn:ngm:class:regulatory-compliance
 standardizedBy:
-  - urn:ngm:class:standards-organization
+  - urn:ngm:class:standards-body
 relatedTo:
   - urn:ngm:class:devops
   - urn:ngm:class:risk-management

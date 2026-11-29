@@ -15,25 +15,21 @@ hasPart:
   - urn:ngm:class:decentralised-autonomous-organisation
   - urn:ngm:class:on-chain-voting
   - urn:ngm:class:proposal-system
-  - urn:ngm:class:decentralised-autonomous-organisation
   - urn:ngm:class:blockchain-entity
   - urn:ngm:class:quadratic-voting
   - urn:ngm:class:delegation-system
-  - urn:ngm:class:decentralised-autonomous-organisation
 requires:
   - urn:ngm:class:token
   - urn:ngm:class:voting-mechanism
   - urn:ngm:class:smart-contract
   - urn:ngm:class:consensus-mechanism
-  - urn:ngm:class:token
 enables:
   - urn:ngm:class:decentralised-decision-making
   - urn:ngm:class:protocol-upgrade
-  - urn:ngm:class:decentralised-decision-making
   - urn:ngm:class:protocol-evolution
   - urn:ngm:class:community-alignment
 dependsOn:
-  - urn:ngm:class:blockchain-technology
+  - urn:ngm:class:blockchain
   - urn:ngm:class:distributed-ledger
 contrastsWith:
   - urn:ngm:class:centralised-governance
@@ -44,10 +40,10 @@ bridgesTo:
   - urn:ngm:class:digital-democracy
 uses:
   - urn:ngm:class:token
-  - urn:ngm:class:smart-contracts
+  - urn:ngm:class:smart-contract
   - urn:ngm:class:cryptographic-proof
 relatedTo:
-  - urn:ngm:class:token-economics
+  - urn:ngm:class:tokenomics
   - urn:ngm:class:network-effects
   - urn:ngm:class:stakeholder-coordination
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}

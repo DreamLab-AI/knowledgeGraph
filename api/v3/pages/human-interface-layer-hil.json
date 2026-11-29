@@ -20,10 +20,6 @@
     {
       "id": "urn:ngm:class:sc-interaction",
       "label": "Interaction Technology"
-    },
-    {
-      "id": "urn:ngm:class:sc-interaction",
-      "label": "Interaction Technology"
     }
   ],
   "entityType": "Class",
@@ -48,14 +44,6 @@
         "label": "Output Devices"
       },
       {
-        "id": "urn:ngm:class:haptic-feedback-system",
-        "label": "Haptic Systems"
-      },
-      {
-        "id": "urn:ngm:class:tracking-systems",
-        "label": "Tracking Systems"
-      },
-      {
         "id": "urn:ngm:class:interaction-models",
         "label": "Interaction Models"
       }
@@ -66,8 +54,8 @@
         "label": "Tracking System"
       },
       {
-        "id": "urn:ngm:class:hardware-abstraction-layer-hal",
-        "label": "Hardware Abstraction Layer (HAL)"
+        "id": "urn:ngm:class:hardware-abstraction-layer",
+        "label": "Hardware Abstraction Layer"
       },
       {
         "id": "urn:ngm:class:rendering-engine",
@@ -76,7 +64,7 @@
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:multimodal-ai-architecture",
+        "id": "urn:ngm:class:multimodal-ai-architecture-ai",
         "label": "Multimodal Feedback"
       },
       {
@@ -90,14 +78,6 @@
       {
         "id": "urn:ngm:class:presence",
         "label": "Presence"
-      },
-      {
-        "id": "urn:ngm:class:immersion",
-        "label": "User Immersion"
-      },
-      {
-        "id": "urn:ngm:class:multimodal-ai-architecture",
-        "label": "Multimodal Feedback"
       }
     ],
     "dependsOn": [],
@@ -111,10 +91,6 @@
       {
         "id": "urn:ngm:class:sc-interaction",
         "label": "Interaction Technology"
-      },
-      {
-        "id": "urn:ngm:class:interaction-domain",
-        "label": "Interaction Domain"
       }
     ],
     "relatedTo": []
@@ -240,8 +216,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       }
     ],
     "contrastsWith": [
@@ -419,16 +395,12 @@
       "label": "User Immersion"
     },
     {
-      "slug": "hardware-abstraction-layer-hal",
-      "label": "Hardware Abstraction Layer (HAL)"
+      "slug": "hardware-abstraction-layer",
+      "label": "Hardware Abstraction Layer"
     },
     {
       "slug": "sc-interaction",
       "label": "InteractionDomain"
-    },
-    {
-      "slug": "sc-interaction",
-      "label": "Interaction Domain"
     },
     {
       "slug": "network-layer",

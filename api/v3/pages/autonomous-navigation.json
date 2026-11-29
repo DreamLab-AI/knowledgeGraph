@@ -38,8 +38,8 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
       },
       {
         "id": "urn:ngm:class:sensor-fusion",
@@ -90,10 +90,6 @@
       {
         "id": "urn:ngm:class:pid-controller",
         "label": "Pid Controller"
-      },
-      {
-        "id": "urn:ngm:class:a-star-algorithm",
-        "label": "A* Algorithm"
       }
     ],
     "contrastsWith": [
@@ -222,16 +218,16 @@
         "label": "Perception Module"
       },
       {
+        "id": "urn:ngm:class:agent-memory",
+        "label": "Agent Memory"
+      },
+      {
         "id": "urn:ngm:class:autonomy-level",
         "label": "Autonomy Level"
       },
       {
-        "id": "urn:ngm:class:reasoning-engine",
-        "label": "Reasoning Engine"
-      },
-      {
-        "id": "urn:ngm:class:edge-computing",
-        "label": "Edge Computing"
+        "id": "urn:ngm:class:large-language-model",
+        "label": "Large Language Model"
       }
     ],
     "requires": [
@@ -248,24 +244,24 @@
         "label": "Runtime Environment"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
+      },
+      {
+        "id": "urn:ngm:class:context-window",
+        "label": "Context Window"
       },
       {
         "id": "urn:ngm:class:environment",
         "label": "Environment"
       },
       {
-        "id": "urn:ngm:class:goal",
-        "label": "Goal"
+        "id": "urn:ngm:class:foundation-model",
+        "label": "Foundation Model"
       },
       {
-        "id": "urn:ngm:class:depth-sensing",
-        "label": "Depth Sensing"
-      },
-      {
-        "id": "urn:ngm:class:low-latency",
-        "label": "Low Latency"
+        "id": "urn:ngm:class:function-calling",
+        "label": "Function Calling"
       }
     ],
     "enables": [
@@ -290,16 +286,16 @@
         "label": "Process Automation"
       },
       {
+        "id": "urn:ngm:class:agentic-workflow",
+        "label": "Agentic Workflow"
+      },
+      {
+        "id": "urn:ngm:class:ai-augmented-software-engineering",
+        "label": "AI Software Engineering"
+      },
+      {
         "id": "urn:ngm:class:autonomous-decision-making",
         "label": "Autonomous Decision Making"
-      },
-      {
-        "id": "urn:ngm:class:emergent-behavior",
-        "label": "Emergent Behaviour"
-      },
-      {
-        "id": "urn:ngm:class:task-automation",
-        "label": "Task Automation"
       }
     ],
     "dependsOn": [
@@ -316,21 +312,81 @@
         "label": "Knowledge Base"
       },
       {
+        "id": "urn:ngm:class:constitutional-ai",
+        "label": "Constitutional AI"
+      },
+      {
+        "id": "urn:ngm:class:function-calling-api",
+        "label": "Function Calling API"
+      },
+      {
         "id": "urn:ngm:class:knowledge-representation",
         "label": "Knowledge Representation"
       },
       {
-        "id": "urn:ngm:class:sensor",
-        "label": "Sensor"
+        "id": "urn:ngm:class:reinforcement-learning-from-human-feedback",
+        "label": "Reinforcement Learning from Human Feedback"
+      },
+      {
+        "id": "urn:ngm:class:retrieval-augmented-generation",
+        "label": "Retrieval Augmented Generation"
       }
     ],
     "implements": [
       {
         "id": "urn:ngm:class:bdi-model",
         "label": "BDI Model"
+      },
+      {
+        "id": "urn:ngm:class:contract-net-protocol",
+        "label": "Contract Net Protocol"
+      },
+      {
+        "id": "urn:ngm:class:plan-and-execute",
+        "label": "Plan and Execute"
+      },
+      {
+        "id": "urn:ngm:class:re-act",
+        "label": "ReAct"
+      },
+      {
+        "id": "urn:ngm:class:reflexion",
+        "label": "Reflexion"
+      },
+      {
+        "id": "urn:ngm:class:self-consistency",
+        "label": "Self-Consistency"
+      },
+      {
+        "id": "urn:ngm:class:subsumption-architecture",
+        "label": "Subsumption Architecture"
+      },
+      {
+        "id": "urn:ngm:class:tree-of-thoughts",
+        "label": "Tree of Thoughts"
       }
     ],
     "contrastsWith": [
+      {
+        "id": "urn:ngm:class:chatbot",
+        "label": "Chatbot"
+      },
+      {
+        "id": "urn:ngm:class:digital-assistant-siri-alexa",
+        "label": "Digital Assistant (Siri/Alexa)"
+      },
+      {
+        "id": "urn:ngm:class:robotic-process-automation",
+        "label": "Robotic Process Automation"
+      },
+      {
+        "id": "urn:ngm:class:static-inference-pipeline",
+        "label": "Static Inference Pipeline"
+      },
+      {
+        "id": "urn:ngm:class:workflow-automation",
+        "label": "Workflow Automation"
+      },
       {
         "id": "urn:ngm:class:pervasive-computing",
         "label": "Pervasive Computing"
@@ -341,6 +397,22 @@
       }
     ],
     "bridgesTo": [
+      {
+        "id": "urn:ngm:class:agent-based-modelling",
+        "label": "Agent-Based Modelling"
+      },
+      {
+        "id": "urn:ngm:class:reinforcement-learning",
+        "label": "Reinforcement Learning"
+      },
+      {
+        "id": "urn:ngm:class:cognitive-architecture",
+        "label": "Cognitive Architecture"
+      },
+      {
+        "id": "urn:ngm:class:intelligent-system",
+        "label": "Intelligent System"
+      },
       {
         "id": "urn:ngm:class:robotic-system",
         "label": "Robotic System"
@@ -356,77 +428,93 @@
       {
         "id": "urn:ngm:class:earth-observation-and-geospatial-sensing",
         "label": "Earth Observation and Geospatial Sensing"
-      },
-      {
-        "id": "urn:ngm:class:extended-reality",
-        "label": "Extended Reality"
-      },
-      {
-        "id": "urn:ngm:class:extended-reality-xr",
-        "label": "Extended Reality (XR)"
-      },
-      {
-        "id": "urn:ngm:class:geodesy",
-        "label": "Geodesy"
-      },
-      {
-        "id": "urn:ngm:class:gesture-recognition",
-        "label": "Gesture Recognition"
       }
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:agent-capability",
-        "label": "Agent Capability"
+        "id": "urn:ngm:class:agent-loop",
+        "label": "Agent Loop"
       },
       {
-        "id": "urn:ngm:class:bdi-model",
-        "label": "BDI Model"
-      },
-      {
-        "id": "urn:ngm:class:cryptographic-key",
-        "label": "Cryptographic Key"
-      },
-      {
-        "id": "urn:ngm:class:goal",
-        "label": "Goal"
+        "id": "urn:ngm:class:agent-memory",
+        "label": "Agent Memory"
       },
       {
         "id": "urn:ngm:class:large-language-model",
         "label": "Large Language Model"
       },
       {
-        "id": "urn:ngm:class:planning",
-        "label": "Planning"
+        "id": "urn:ngm:class:tool-use",
+        "label": "Tool Use"
       },
       {
-        "id": "urn:ngm:class:eye-tracking",
-        "label": "Eye Tracking"
+        "id": "urn:ngm:class:agent-capability",
+        "label": "Agent Capability"
       },
       {
-        "id": "urn:ngm:class:geospatial-technology",
-        "label": "Geospatial Technology"
+        "id": "urn:ngm:class:agent2-agent-protocol",
+        "label": "Agent2Agent Protocol"
+      },
+      {
+        "id": "urn:ngm:class:bdi-model",
+        "label": "BDI Model"
+      },
+      {
+        "id": "urn:ngm:class:chain-of-thought",
+        "label": "Chain of Thought"
       }
     ],
     "supports": [
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
+      },
+      {
+        "id": "urn:ngm:class:customer-service-automation",
+        "label": "Customer Service Automation"
+      },
+      {
+        "id": "urn:ngm:class:drug-discovery",
+        "label": "Drug Discovery"
+      },
+      {
+        "id": "urn:ngm:class:enterprise-workflow",
+        "label": "Enterprise Workflow"
       },
       {
         "id": "urn:ngm:class:human-in-the-loop",
         "label": "Human in the Loop"
       },
       {
-        "id": "urn:ngm:class:ai-ethics",
-        "label": "AI Ethics"
+        "id": "urn:ngm:class:personal-assistance",
+        "label": "Personal Assistance"
       },
       {
-        "id": "urn:ngm:class:explainable-ai",
-        "label": "Explainable AI"
+        "id": "urn:ngm:class:robotics-control",
+        "label": "Robotics Control"
+      },
+      {
+        "id": "urn:ngm:class:scientific-research",
+        "label": "Scientific Research"
       }
     ],
     "standardizedBy": [
+      {
+        "id": "urn:ngm:class:agent2-agent-protocol",
+        "label": "Agent2Agent Protocol"
+      },
+      {
+        "id": "urn:ngm:class:fipa-acl-2002",
+        "label": "FIPA-ACL (2002)"
+      },
+      {
+        "id": "urn:ngm:class:model-context-protocol",
+        "label": "Model Context Protocol"
+      },
+      {
+        "id": "urn:ngm:class:owasp-llm-top-10-2025",
+        "label": "OWASP LLM Top 10 2025"
+      },
       {
         "id": "urn:ngm:class:open-xr",
         "label": "OpenXR"
@@ -456,6 +544,26 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:agent-intent",
+        "label": "Agent Intent"
+      },
+      {
+        "id": "urn:ngm:class:agent-task",
+        "label": "Agent Task"
+      },
+      {
+        "id": "urn:ngm:class:agentic-ai",
+        "label": "Agentic AI"
+      },
+      {
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
+      },
+      {
+        "id": "urn:ngm:class:belief-desire-intention",
+        "label": "Belief Desire Intention"
+      },
+      {
         "id": "urn:ngm:class:agent-action",
         "label": "Agent Action"
       },
@@ -466,26 +574,6 @@
       {
         "id": "urn:ngm:class:agent-identity",
         "label": "Agent Identity"
-      },
-      {
-        "id": "urn:ngm:class:agent-identity-set",
-        "label": "Agent Identity Set"
-      },
-      {
-        "id": "urn:ngm:class:agent-intent",
-        "label": "Agent Intent"
-      },
-      {
-        "id": "urn:ngm:class:agent-lifecycle-record",
-        "label": "Agent Lifecycle Record"
-      },
-      {
-        "id": "urn:ngm:class:agent-operational-profile",
-        "label": "Agent Operational Profile"
-      },
-      {
-        "id": "urn:ngm:class:agent-profile",
-        "label": "Agent Profile"
       }
     ]
   },
@@ -507,7 +595,7 @@
       "label": "Path Planning"
     },
     {
-      "slug": "slam",
+      "slug": "simultaneous-localisation-and-mapping",
       "label": "SLAM"
     }
   ],
@@ -589,16 +677,12 @@
       "label": "Robotics Platform"
     },
     {
-      "slug": "slam",
-      "label": "SLAM"
-    },
-    {
       "slug": "scene-capture-and-reconstruction",
       "label": "Scene Capture and Reconstruction"
     },
     {
-      "slug": "topological-map",
-      "label": "Topological Map"
+      "slug": "simultaneous-localisation-and-mapping",
+      "label": "simultaneous localisation and mapping"
     },
     {
       "slug": "topological-map",

@@ -20,19 +20,16 @@ requires:
   - urn:ngm:class:classification-rules
   - urn:ngm:class:machine-learning
   - urn:ngm:class:privacy-policy
-  - urn:ngm:class:regular-expressions
-  - urn:ngm:class:machine-learning
+  - urn:ngm:class:regular-expression
 enables:
   - urn:ngm:class:gdpr-compliance
   - urn:ngm:class:privacy-preservation
   - urn:ngm:class:selective-disclosure
   - urn:ngm:class:data-minimisation
-  - urn:ngm:class:gdpr-compliance
   - urn:ngm:class:compliance-with-ccpa
 implements:
   - urn:ngm:class:anonymisation
   - urn:ngm:class:privacy-preserving-data-emission
-  - urn:ngm:class:anonymisation
   - urn:ngm:class:redaction-policies
 bridgesTo:
   - urn:ngm:class:compliance-framework

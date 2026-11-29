@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Model Deployment is the engineering discipline of transitioning a trained machine learning model from a development or research environment into a production system where it can serve real-time or batch predictions to users and downstream applications. It encompasses model packaging, serving infrastructure, API exposure, versioning, scaling, and monitoring, ensuring that the model behaves reliably and efficiently under operational conditions. Deployment strategies range from synchronous online endpoints for low-latency inference to batch scoring pipelines, edge device embedding, and serverless function invocations. The discipline is tightly coupled with MLOps practices that treat models as first-class software artefacts subject to continuous integration, delivery, observation, and rollback.",
+  "definition": "Model deployment is the part of the machine-learning lifecycle in which a trained model is packaged, released and operated in a production environment so that applications and users can obtain predictions from it. It covers serialisation, serving runtimes, interfaces, release strategies, scaling, versioning and monitoring, and sits within MLOps. Deployment targets include online endpoints, batch jobs, edge devices and serverless functions.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:mlops",
@@ -100,10 +100,6 @@
       {
         "id": "urn:ngm:class:edge-computing",
         "label": "Edge Computing"
-      },
-      {
-        "id": "urn:ngm:class:serverless-architecture",
-        "label": "Serverless Computing"
       }
     ],
     "uses": [
@@ -122,10 +118,6 @@
       {
         "id": "urn:ngm:class:g-rpc",
         "label": "gRPC"
-      },
-      {
-        "id": "urn:ngm:class:docker-containerisation-platform",
-        "label": "Docker"
       }
     ],
     "supports": [
@@ -448,10 +440,6 @@
         "label": "CI/CD"
       },
       {
-        "id": "urn:ngm:class:ci-cd-automation",
-        "label": "CI/CD"
-      },
-      {
         "id": "urn:ngm:class:cloud-computing",
         "label": "Cloud Computing"
       },
@@ -474,6 +462,10 @@
       {
         "id": "urn:ngm:class:containerisation",
         "label": "Containerisation"
+      },
+      {
+        "id": "urn:ngm:class:gpu-computing",
+        "label": "Accelerated Computing"
       }
     ],
     "supports": [
@@ -528,12 +520,12 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -613,8 +605,8 @@
       "label": "AI Development Tools"
     },
     {
-      "slug": "ai-model-development",
-      "label": "AI Model Development"
+      "slug": "ai-development",
+      "label": "AI Development"
     },
     {
       "slug": "ai-model-inference-engine",
@@ -681,5 +673,87 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://papers.nips.cc/paper/2015/hash/86df7dcfd896fcaf2674f757a2463eba-Abstract.html"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://cloud.google.com/architecture/mlops-continuous-delivery-and-automation-pipelines-in-machine-learning"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://onnx.ai/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://mlflow.org/docs/latest/models.html"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://docs.nvidia.com/deeplearning/triton-inference-server/user-guide/docs/index.html"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2309.06180"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://kubernetes.io/docs/concepts/workloads/autoscaling/horizontal-pod-autoscale/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.cncf.io/projects/kserve/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://kserve.github.io/website/docs/0.16/intro"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://docs.nvidia.com/deeplearning/frameworks/vllm-release-notes/index.html"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://developer.nvidia.com/blog/introducing-nvidia-dynamo-a-low-latency-distributed-inference-framework-for-scaling-reasoning-ai-models/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.cncf.io/blog/2025/11/11/kserve-becomes-a-cncf-incubating-project/"
+    },
+    {
+      "id": "13",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/81230.html"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/guidelines-gpai-providers"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.consilium.europa.eu/en/press/press-releases/2026/06/29/artificial-intelligence-council-gives-final-green-light-to-simplify-and-streamline-rules/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.europarl.europa.eu/legislative-train/spotlight-Simplification%202024-2029/file-digital-omnibus-on-ai"
+    }
+  ]
 }

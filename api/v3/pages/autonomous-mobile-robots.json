@@ -83,8 +83,8 @@
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
       },
       {
         "id": "urn:ngm:class:path-planning",
@@ -265,8 +265,8 @@
         "label": "Real-Time Control"
       },
       {
-        "id": "urn:ngm:class:actuators",
-        "label": "Actuators"
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
       }
     ],
     "enables": [
@@ -377,11 +377,11 @@
         "label": "Computer Vision"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
-        "id": "urn:ngm:class:agents",
+        "id": "urn:ngm:class:agent",
         "label": "Intelligent Agents"
       },
       {
@@ -407,10 +407,6 @@
         "label": "Motion Control"
       },
       {
-        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
-        "label": "Simultaneous Localisation and Mapping"
-      },
-      {
         "id": "urn:ngm:class:navigation",
         "label": "Navigation"
       },
@@ -425,6 +421,10 @@
       {
         "id": "urn:ngm:class:containerisation",
         "label": "Containerisation"
+      },
+      {
+        "id": "urn:ngm:class:infrastructure-as-code",
+        "label": "Infrastructure as Code"
       }
     ],
     "supports": [
@@ -463,16 +463,12 @@
         "label": "ANSI/RIA R15.08"
       },
       {
-        "id": "urn:ngm:class:iso-8373-2021",
-        "label": "ISO 8373 2021"
+        "id": "urn:ngm:class:iso-8373",
+        "label": "ISO 8373"
       },
       {
         "id": "urn:ngm:class:iec-62061",
         "label": "IEC 62061"
-      },
-      {
-        "id": "urn:ngm:class:iso-8373",
-        "label": "ISO 8373"
       },
       {
         "id": "urn:ngm:class:ieee-std-730",
@@ -485,6 +481,10 @@
       {
         "id": "urn:ngm:class:swebok",
         "label": "SWEBOK"
+      },
+      {
+        "id": "urn:ngm:class:acm",
+        "label": "ACM"
       }
     ],
     "partOf": [

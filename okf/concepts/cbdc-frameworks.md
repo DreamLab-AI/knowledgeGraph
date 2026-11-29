@@ -4,7 +4,7 @@ type: Class
 title: CBDC Frameworks
 resource: urn:ngm:class:cbdc-frameworks
 domain: blockchain
-description: CBDC Frameworks are the integrated bodies of technical specifications, regulatory governance structures, design principles, and interoperability standards that central banks and international monetary institutions use to research, pilot, and deploy Central Bank Digital Currencies — sovereign digi...
+description: CBDC frameworks are the principles, architectures, legal regimes and cross-border arrangements that central banks and international bodies use to design, test and govern central bank digital currencies, which are digital money issued as a direct liability of a central bank. They cover retail instruments for the public and wholesale instruments for settlement between financial institutions, and the
 maturity: established
 quality: 0.52
 is-a:
@@ -12,7 +12,7 @@ is-a:
   - urn:ngm:class:monetary-policy-framework
   - urn:ngm:class:payment-system-standard
   - urn:ngm:class:financial-regulation
-  - urn:ngm:class:digital-money
+  - urn:ngm:class:digital-currency
   - urn:ngm:class:central-bank-infrastructure
 hasPart:
   - urn:ngm:class:compliance-layer
@@ -20,9 +20,7 @@ hasPart:
   - urn:ngm:class:privacy-framework
   - urn:ngm:class:two-tier-cbdc-architecture
   - urn:ngm:class:core-ledger
-  - urn:ngm:class:interoperability
   - urn:ngm:class:programmability-layer
-  - urn:ngm:class:compliance-layer
   - urn:ngm:class:holding-limit-mechanism
   - urn:ngm:class:cross-border-protocol
   - urn:ngm:class:kyc-tier-system
@@ -33,14 +31,11 @@ requires:
   - urn:ngm:class:central-bank
   - urn:ngm:class:cryptographic-infrastructure
   - urn:ngm:class:data-protection-law
-  - urn:ngm:class:dlt
+  - urn:ngm:class:distributed-ledger
   - urn:ngm:class:operational-resilience
   - urn:ngm:class:regulatory-authorisation
   - urn:ngm:class:legal-tender-designation
-  - urn:ngm:class:anti-money-laundering
   - urn:ngm:class:kyc-compliance
-  - urn:ngm:class:api-standards
-  - urn:ngm:class:operational-resilience
 enables:
   - urn:ngm:class:atomic-delivery-versus-payment
   - urn:ngm:class:cross-border-payments
@@ -51,14 +46,12 @@ enables:
   - urn:ngm:class:programmable-money
   - urn:ngm:class:retail-cbdc
   - urn:ngm:class:wholesale-cbdc
-  - urn:ngm:class:retail-cbdc
-  - urn:ngm:class:wholesale-cbdc
   - urn:ngm:class:targeted-fiscal-transfers
 dependsOn:
   - urn:ngm:class:central-bank
   - urn:ngm:class:commercial-bank
   - urn:ngm:class:payment-service-provider
-  - urn:ngm:class:dlt
+  - urn:ngm:class:distributed-ledger
   - urn:ngm:class:zero-knowledge-proof
   - urn:ngm:class:smart-contract
   - urn:ngm:class:fast-payment-system
@@ -84,15 +77,16 @@ bridgesTo:
   - urn:ngm:class:infra-security-and-identity
 uses:
   - urn:ngm:class:blind-signatures
-  - urn:ngm:class:distributed-ledger-technology
+  - urn:ngm:class:distributed-ledger
   - urn:ngm:class:multi-party-computation
   - urn:ngm:class:near-field-communication
   - urn:ngm:class:zero-knowledge-proof
   - urn:ngm:class:api-gateway
   - urn:ngm:class:atomic-swap
-  - urn:ngm:class:smart-contracts
+  - urn:ngm:class:smart-contract
   - urn:ngm:class:neural-network-text-tokenisation
   - urn:ngm:class:zero-knowledge-proof
+  - urn:ngm:class:tokenization
 supports:
   - urn:ngm:class:cross-border-payments
   - urn:ngm:class:digital-euro
@@ -112,14 +106,12 @@ standardizedBy:
   - urn:ngm:class:fsb-cbdc-financial-stability-recommendations-2023
   - urn:ngm:class:imf-cbdc-virtual-handbook
   - urn:ngm:class:cpmi-fast-payment-system-standards
-  - urn:ngm:class:fatf-recommendations
 relatedTo:
-  - urn:ngm:class:bis
+  - urn:ngm:class:bank-for-international-settlements
   - urn:ngm:class:central-bank
   - urn:ngm:class:cross-border-payments
   - urn:ngm:class:digital-euro
   - urn:ngm:class:e-cny
-  - urn:ngm:class:financial-regulation
   - urn:ngm:class:international-monetary-fund
   - urn:ngm:class:programmable-money
   - urn:ngm:class:project-agora
@@ -130,9 +122,9 @@ relatedTo:
   - urn:ngm:class:central-bank-digital-currency
   - urn:ngm:class:interoperability
   - urn:ngm:class:zero-knowledge-proof
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:45:00Z"}
 ---
 
 # CBDC Frameworks
 
-CBDC Frameworks are the integrated bodies of technical specifications, regulatory governance structures, design principles, and interoperability standards that central banks and international monetary institutions use to research, pilot, and deploy Central Bank Digital Currencies — sovereign digi...
+CBDC frameworks are the principles, architectures, legal regimes and cross-border arrangements that central banks and international bodies use to design, test and govern central bank digital currencies, which are digital money issued as a direct liability of a central bank. They cover retail instruments for the public and wholesale instruments for settlement between financial institutions, and they address privacy, financial stability, compliance, interoperability and the relationship with commercial banks and private payment providers.

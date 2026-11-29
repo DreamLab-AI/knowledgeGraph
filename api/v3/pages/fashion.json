@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Fashion, as an AI-application domain, encompasses the convergence of machine learning, computer vision, generative models, and blockchain supply-chain infrastructure with the global apparel, luxury, and textile industries, valued at approximately 1.7 and forecast to reach 2.1 by 2030 .",
+  "definition": "Fashion, as an application domain of artificial intelligence, is the use of machine learning, computer vision, generative models and digital-traceability systems across the design, manufacture, retail, resale and disposal of clothing, footwear and accessories. It is unusually multi-modal: a single product may pass through text-to-image concept generation, body-aware virtual try-on, recommendation and demand forecasting, and regulated product-data records, each drawing on a different technical literature.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:infra-computing-and-cloud",
@@ -94,10 +94,6 @@
       {
         "id": "urn:ngm:class:aura-blockchain",
         "label": "Aura Blockchain"
-      },
-      {
-        "id": "urn:ngm:class:digital-product-passport",
-        "label": "Product Passport"
       }
     ],
     "requires": [
@@ -106,8 +102,8 @@
         "label": "NFT"
       },
       {
-        "id": "urn:ngm:class:recommendation-systems",
-        "label": "Recommendation Systems"
+        "id": "urn:ngm:class:recommendation-system",
+        "label": "Recommendation System"
       },
       {
         "id": "urn:ngm:class:ar-frame",
@@ -122,12 +118,16 @@
         "label": "Computer Vision"
       },
       {
-        "id": "urn:ngm:class:diffusion-models",
-        "label": "Diffusion Models"
+        "id": "urn:ngm:class:diffusion-model",
+        "label": "Diffusion Model"
       },
       {
         "id": "urn:ngm:class:body-estimation-networks",
         "label": "Body Estimation Networks"
+      },
+      {
+        "id": "urn:ngm:class:blockchain-ledger",
+        "label": "Blockchain Ledger"
       }
     ],
     "enables": [
@@ -178,8 +178,8 @@
         "label": "AR Frame"
       },
       {
-        "id": "urn:ngm:class:recommendation-systems",
-        "label": "Recommendation Systems"
+        "id": "urn:ngm:class:recommendation-system",
+        "label": "Recommendation System"
       },
       {
         "id": "urn:ngm:class:node-based-diffusion-pipeline-interface",
@@ -190,8 +190,12 @@
         "label": "Temporal Motion Diffusion Adapter"
       },
       {
-        "id": "urn:ngm:class:generative-adversarial-networks",
-        "label": "Generative Adversarial Networks"
+        "id": "urn:ngm:class:generative-adversarial-network",
+        "label": "Generative Adversarial Network"
+      },
+      {
+        "id": "urn:ngm:class:augmented-reality",
+        "label": "Augmented Reality"
       }
     ],
     "implements": [
@@ -254,16 +258,16 @@
         "label": "CLIP"
       },
       {
-        "id": "urn:ngm:class:ne-rf",
-        "label": "NeRF"
+        "id": "urn:ngm:class:neural-radiance-field",
+        "label": "Neural Radiance Field"
       },
       {
         "id": "urn:ngm:class:agent-frameworks",
         "label": "Agent Frameworks"
       },
       {
-        "id": "urn:ngm:class:attention",
-        "label": "Attention"
+        "id": "urn:ngm:class:attention-mechanism",
+        "label": "Attention Mechanism"
       },
       {
         "id": "urn:ngm:class:node-based-diffusion-pipeline-interface-client",
@@ -274,16 +278,24 @@
         "label": "ComfyUI Workflows"
       },
       {
-        "id": "urn:ngm:class:diffusion-models",
-        "label": "Diffusion Models"
+        "id": "urn:ngm:class:diffusion-model",
+        "label": "Diffusion Model"
       },
       {
-        "id": "urn:ngm:class:generative-adversarial-networks",
-        "label": "Generative Adversarial Networks"
+        "id": "urn:ngm:class:generative-adversarial-network",
+        "label": "Generative Adversarial Network"
       },
       {
         "id": "urn:ngm:class:multi-agent-rag-architecture-compendium",
         "label": "Multi-Agent RAG Architecture Compendium"
+      },
+      {
+        "id": "urn:ngm:class:control-net",
+        "label": "ControlNet"
+      },
+      {
+        "id": "urn:ngm:class:permissioned-blockchain",
+        "label": "Permissioned Blockchain"
       }
     ],
     "supports": [
@@ -314,6 +326,10 @@
       {
         "id": "urn:ngm:class:metaverse-ontology",
         "label": "Metaverse Ontology"
+      },
+      {
+        "id": "urn:ngm:class:supply-chain-transparency",
+        "label": "Supply Chain Transparency"
       }
     ],
     "standardizedBy": [
@@ -328,22 +344,6 @@
       {
         "id": "urn:ngm:class:iso-14040",
         "label": "ISO 14040 LCA"
-      },
-      {
-        "id": "urn:ngm:class:sa8000",
-        "label": "SA8000 Labour Standard"
-      },
-      {
-        "id": "urn:ngm:class:digital-product-passport",
-        "label": "EU Digital Product Passport"
-      },
-      {
-        "id": "urn:ngm:class:iso-14040",
-        "label": "ISO 14040 LCA"
-      },
-      {
-        "id": "urn:ngm:class:gri-standards",
-        "label": "GRI Sustainability Standards"
       },
       {
         "id": "urn:ngm:class:sa8000",
@@ -528,8 +528,8 @@
         "label": "GPU Compute"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:quantum-computing",
@@ -558,8 +558,8 @@
         "label": "Data Governance"
       },
       {
-        "id": "urn:ngm:class:intellectual-property-rights-framework",
-        "label": "Intellectual Property Rights Framework"
+        "id": "urn:ngm:class:intellectual-property-rights",
+        "label": "Intellectual Property Rights"
       },
       {
         "id": "urn:ngm:class:licensing",
@@ -576,12 +576,12 @@
         "label": "API Gateway"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:platform-engineering",
@@ -736,7 +736,7 @@
         "label": "Change Detection"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       }
     ],
@@ -770,8 +770,8 @@
         "label": "Creative Software"
       },
       {
-        "id": "urn:ngm:class:diffusion-model",
-        "label": "Diffusion Model"
+        "id": "urn:ngm:class:foundation-model",
+        "label": "Foundation Model"
       }
     ],
     "supports": [
@@ -784,8 +784,8 @@
         "label": "Knowledge Economy"
       },
       {
-        "id": "urn:ngm:class:decentralized-ai",
-        "label": "Decentralized AI"
+        "id": "urn:ngm:class:decentralised-ai",
+        "label": "Decentralised Ai"
       },
       {
         "id": "urn:ngm:class:federated-learning",
@@ -826,8 +826,8 @@
         "label": "AI Regulation"
       },
       {
-        "id": "urn:ngm:class:intellectual-property-rights-framework",
-        "label": "Intellectual Property Rights Framework"
+        "id": "urn:ngm:class:intellectual-property-rights",
+        "label": "Intellectual Property Rights"
       },
       {
         "id": "urn:ngm:class:gs-1-standards",
@@ -957,8 +957,8 @@
       "label": "Mass Customisation"
     },
     {
-      "slug": "ne-rf",
-      "label": "NeRF"
+      "slug": "neural-radiance-field",
+      "label": "Neural Radiance Field"
     },
     {
       "slug": "neural-garment-warping",
@@ -1065,7 +1065,7 @@
       "label": "AR Frame"
     },
     {
-      "slug": "attention",
+      "slug": "attention-mechanism",
       "label": "Attention"
     },
     {
@@ -1123,10 +1123,6 @@
     {
       "slug": "data-layer",
       "label": "DataLayer"
-    },
-    {
-      "slug": "diffusion-models",
-      "label": "Diffusion Models"
     },
     {
       "slug": "digital-asset",
@@ -1187,5 +1183,182 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.mckinsey.com/industries/retail/our-insights/state-of-fashion"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.mckinsey.com/~/media/mckinsey/industries/retail/our%20insights/state%20of%20fashion/2026/the-state-of-fashion-2026_feb.pdf"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2112.10752"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2307.01952"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2302.05543"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2308.06721"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2103.00020"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2307.04725"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2004.12276"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1901.07973"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1807.01394"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1812.08008"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1802.00434"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1904.05866"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2006.10204"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1910.09777"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1711.08447"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1807.07688"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2206.14180"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2204.08532"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2312.01725"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2407.15886"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://blog.google/products-and-platforms/products/shopping/ai-virtual-try-on-google-shopping/"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://blog.google/products-and-platforms/products/shopping/google-shopping-ai-mode-virtual-try-on-update/"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://blog.google/products-and-platforms/products/shopping/back-to-school-ai-updates-try-on-price-alerts/"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2005.09801"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://www.sec.gov/Archives/edgar/data/1576942/000162828025042587/exhibit991-q425.htm"
+    },
+    {
+      "id": "28",
+      "rel": "standard",
+      "resource": "https://eips.ethereum.org/EIPS/eip-721"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://about.nike.com/en/newsroom/releases/rtfkt-to-wind-down-operations"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://www.richemont.com/news-media/press-releases-news/cartier-partners-with-lvmh-and-prada-group-to-form-the-aura-blockchain-consortium/"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://www.pradagroup.com/en/news-media/press-releases-documents/2022/22-01-13-aura-saas-luxury-brands.html"
+    },
+    {
+      "id": "32",
+      "rel": "reference",
+      "resource": "https://sdgs.un.org/partnerships/aura-blockchain-consortium"
+    },
+    {
+      "id": "33",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2024/1781/eng"
+    },
+    {
+      "id": "34",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/dir/2025/1892/oj/eng"
+    },
+    {
+      "id": "35",
+      "rel": "reference",
+      "resource": "https://investor.coupang.com/news-releases/news-release-details/coupang-acquire-farfetch"
+    }
+  ]
 }

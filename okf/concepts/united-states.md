@@ -9,7 +9,6 @@ maturity: established
 quality: 0.6
 is-a:
   - urn:ngm:class:infra-legal-and-regulatory
-  - urn:ngm:class:owl-thing
 bridgesTo:
   - urn:ngm:class:china
 relatedTo:

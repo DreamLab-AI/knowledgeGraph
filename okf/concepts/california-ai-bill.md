@@ -4,7 +4,7 @@ type: Class
 title: California AI bill
 resource: urn:ngm:class:california-ai-bill
 domain: artificial-intelligence
-description: California AI bill is the collective designation for a sequence of California state legislative instruments enacted or proposed between 2023 and 2026 to regulate the development, deployment, and disclosure obligations of large-scale Frontier Models — most prominently Senate Bill 1047 (SB 1047...
+description: "California AI bill is a collective name for the state legislation and executive action through which California has tried, since 2024, to regulate advanced artificial intelligence. It covers the vetoed SB 1047, which would have imposed pre-training safety duties on frontier developers, and the narrower laws that followed: SB 53 on frontier transparency and incident reporting, AB 2013 on training d"
 maturity: established
 quality: 0.52
 is-a:
@@ -26,12 +26,10 @@ hasPart:
   - urn:ngm:class:ab-1008
   - urn:ngm:class:ab-489
   - urn:ngm:class:sb-942
-  - urn:ngm:class:incident-reporting
-  - urn:ngm:class:compliance
   - urn:ngm:class:frontier-model-division
 requires:
   - urn:ngm:class:compute-threshold
-  - urn:ngm:class:frontier-models
+  - urn:ngm:class:frontier-ai
   - urn:ngm:class:liability-framework
   - urn:ngm:class:revenue-threshold
   - urn:ngm:class:safety-evaluation
@@ -58,10 +56,7 @@ implements:
   - urn:ngm:class:ai-governance
   - urn:ngm:class:transparency
   - urn:ngm:class:whistleblower-protection
-  - urn:ngm:class:ai-governance
-  - urn:ngm:class:transparency
   - urn:ngm:class:pre-deployment-safety-checks
-  - urn:ngm:class:whistleblower-protection
   - urn:ngm:class:dual-threshold-regulation
 contrastsWith:
   - urn:ngm:class:eu-ai-act
@@ -107,10 +102,8 @@ relatedTo:
   - urn:ngm:class:openai-research-organisation
   - urn:ngm:class:sb-1047
   - urn:ngm:class:sb-53
-  - urn:ngm:class:frontier-models
+  - urn:ngm:class:frontier-ai
   - urn:ngm:class:ai-safety
-  - urn:ngm:class:ai-regulation
-  - urn:ngm:class:technology-policy
   - urn:ngm:class:liability
   - urn:ngm:class:algorithmic-accountability
   - urn:ngm:class:whistleblower-protection
@@ -134,9 +127,9 @@ relatedTo:
   - urn:ngm:class:center-for-ai-safety
   - urn:ngm:class:nist
   - urn:ngm:class:iso-iec-jtc-1-sc-42
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:59:51Z"}
 ---
 
 # California AI bill
 
-California AI bill is the collective designation for a sequence of California state legislative instruments enacted or proposed between 2023 and 2026 to regulate the development, deployment, and disclosure obligations of large-scale Frontier Models — most prominently Senate Bill 1047 (SB 1047...
+California AI bill is a collective name for the state legislation and executive action through which California has tried, since 2024, to regulate advanced artificial intelligence. It covers the vetoed SB 1047, which would have imposed pre-training safety duties on frontier developers, and the narrower laws that followed: SB 53 on frontier transparency and incident reporting, AB 2013 on training data, AB 1008 on privacy, SB 942 and AB 853 on content provenance, and AB 489 on health advice.

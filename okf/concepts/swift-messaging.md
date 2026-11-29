@@ -22,7 +22,6 @@ enables:
   - urn:ngm:class:securities-settlement
   - urn:ngm:class:trade-finance
   - urn:ngm:class:treasury-management
-  - urn:ngm:class:cross-border-payments
 dependsOn:
   - urn:ngm:class:real-time-gross-settlement
   - urn:ngm:class:public-key-infrastructure
@@ -35,7 +34,7 @@ contrastsWith:
   - urn:ngm:class:fedwire
 bridgesTo:
   - urn:ngm:class:central-bank-digital-currency
-  - urn:ngm:class:distributed-ledger-technology
+  - urn:ngm:class:distributed-ledger
 uses:
   - urn:ngm:class:message-authentication-code
   - urn:ngm:class:financial-cryptography
@@ -48,7 +47,6 @@ standardizedBy:
   - urn:ngm:class:iso-tc68
 partOf:
   - urn:ngm:class:swift
-  - urn:ngm:class:financial-infrastructure
   - urn:ngm:class:financial-infrastructure
 relatedTo:
   - urn:ngm:class:payment-system

@@ -36,20 +36,12 @@
         "label": "Pricing Formula"
       },
       {
-        "id": "urn:ngm:class:constant-product-formula",
-        "label": "Pricing Formula"
-      },
-      {
         "id": "urn:ngm:class:reserve-pool",
         "label": "Reserve Pool"
       },
       {
         "id": "urn:ngm:class:supply-function",
         "label": "Supply Function"
-      },
-      {
-        "id": "urn:ngm:class:liquidity",
-        "label": "Liquidity Mechanism"
       }
     ],
     "requires": [
@@ -64,10 +56,6 @@
       {
         "id": "urn:ngm:class:smart-contract",
         "label": "Smart Contract"
-      },
-      {
-        "id": "urn:ngm:class:reserve-asset",
-        "label": "Reserve Token"
       }
     ],
     "enables": [
@@ -78,10 +66,6 @@
       {
         "id": "urn:ngm:class:decentralised-exchange",
         "label": "Decentralised Exchange"
-      },
-      {
-        "id": "urn:ngm:class:liquidity",
-        "label": "Continuous Liquidity"
       },
       {
         "id": "urn:ngm:class:predictable-pricing",
@@ -245,8 +229,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       }
     ],
     "contrastsWith": [
@@ -464,6 +448,10 @@
     {
       "slug": "etsi-domain-virtual-economy",
       "label": "ETSI_Domain_Virtual_Economy"
+    },
+    {
+      "slug": "mathematical-model",
+      "label": "Mathematical Model"
     }
   ],
   "reviewBinding": {

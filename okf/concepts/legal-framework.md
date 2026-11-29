@@ -29,7 +29,6 @@ implements:
   - urn:ngm:class:privacy-requirements
   - urn:ngm:class:security
   - urn:ngm:class:privacy-by-design
-  - urn:ngm:class:security
 contrastsWith:
   - urn:ngm:class:self-regulation
 bridgesTo:

@@ -34,7 +34,6 @@ uses:
   - urn:ngm:class:computational-complexity-theory
   - urn:ngm:class:reduction-proof
   - urn:ngm:class:adversarial-model
-  - urn:ngm:class:computational-complexity-theory
 relatedTo:
   - urn:ngm:class:schnorr-signature
   - urn:ngm:class:fiat-shamir-transform

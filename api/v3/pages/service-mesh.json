@@ -18,8 +18,8 @@
   "definition": "A service mesh is a dedicated infrastructure layer for managing service-to-service communication within a microservices architecture, providing traffic management, mutual TLS encryption, observability, and policy enforcement transparently to application code through sidecar proxies or eBPF-based data planes. It decouples operational concerns\u2014load balancing, retries, circuit breaking, telemetry\u2014from business logic, enabling consistent reliability and security across heterogeneous services.",
   "subClassOf": [
     {
-      "id": "urn:ngm:class:microservices-architecture",
-      "label": "Microservices Architecture"
+      "id": "urn:ngm:class:microservices",
+      "label": "Microservices"
     }
   ],
   "entityType": "Class",
@@ -114,27 +114,17 @@
     "standardizedBy": [],
     "partOf": [
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:cloud-native",
         "label": "Cloud Native Computing"
       }
     ],
-    "relatedTo": [
-      {
-        "id": "urn:ngm:class:microservices",
-        "label": "Microservices"
-      }
-    ]
+    "relatedTo": []
   },
   "inferredSuperClasses": [
-    {
-      "id": "urn:ngm:class:system-architecture",
-      "label": "System Architecture",
-      "slug": "system-architecture"
-    },
     {
       "id": "urn:ngm:class:software-architecture",
       "label": "Software Architecture",
@@ -183,6 +173,10 @@
         "label": "API Gateway"
       },
       {
+        "id": "urn:ngm:class:circuit-breaker",
+        "label": "Circuit Breaker"
+      },
+      {
         "id": "urn:ngm:class:container",
         "label": "Container"
       },
@@ -191,27 +185,27 @@
         "label": "Message Broker"
       },
       {
-        "id": "urn:ngm:class:data-pipeline",
-        "label": "Data Pipeline"
+        "id": "urn:ngm:class:service-discovery",
+        "label": "Service Discovery"
       },
       {
-        "id": "urn:ngm:class:load-balancer",
-        "label": "Load Balancer"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
-        "id": "urn:ngm:class:model-registry",
-        "label": "Model Registry"
+        "id": "urn:ngm:class:feature-store",
+        "label": "Feature Store"
       },
       {
-        "id": "urn:ngm:class:monitoring-system",
-        "label": "Monitoring System"
-      },
-      {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       }
     ],
     "requires": [
+      {
+        "id": "urn:ngm:class:continuous-delivery",
+        "label": "Continuous Delivery"
+      },
       {
         "id": "urn:ngm:class:continuous-integration",
         "label": "Continuous Integration and Delivery"
@@ -221,16 +215,8 @@
         "label": "Distributed Tracing"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
-      },
-      {
-        "id": "urn:ngm:class:edge-computing",
-        "label": "Edge Computing"
-      },
-      {
-        "id": "urn:ngm:class:networking",
-        "label": "Networking"
+        "id": "urn:ngm:class:observability",
+        "label": "Observability"
       },
       {
         "id": "urn:ngm:class:data-pipeline",
@@ -243,24 +229,32 @@
       {
         "id": "urn:ngm:class:high-performance-computing",
         "label": "High-Performance Computing"
+      },
+      {
+        "id": "urn:ngm:class:networking-fabric",
+        "label": "Networking Fabric"
       }
     ],
     "enables": [
       {
+        "id": "urn:ngm:class:devops",
+        "label": "DevOps"
+      },
+      {
+        "id": "urn:ngm:class:fault-tolerance",
+        "label": "Fault Tolerance"
+      },
+      {
+        "id": "urn:ngm:class:persistence",
+        "label": "Polyglot Persistence"
+      },
+      {
+        "id": "urn:ngm:class:scalability",
+        "label": "Scalability"
+      },
+      {
         "id": "urn:ngm:class:scalable-applications",
         "label": "Scalable Applications"
-      },
-      {
-        "id": "urn:ngm:class:autoscaling",
-        "label": "Autoscaling"
-      },
-      {
-        "id": "urn:ngm:class:high-availability",
-        "label": "High Availability"
-      },
-      {
-        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
-        "label": "Machine Learning Infrastructure"
       },
       {
         "id": "urn:ngm:class:continuous-integration",
@@ -269,10 +263,6 @@
       {
         "id": "urn:ngm:class:mlops",
         "label": "MLOps"
-      },
-      {
-        "id": "urn:ngm:class:scalability",
-        "label": "Scalability"
       },
       {
         "id": "urn:ngm:class:federated-learning",
@@ -291,10 +281,6 @@
       {
         "id": "urn:ngm:class:cloud-computing",
         "label": "Cloud Computing"
-      },
-      {
-        "id": "urn:ngm:class:infrastructure-as-code",
-        "label": "Infrastructure as Code"
       },
       {
         "id": "urn:ngm:class:containerisation",
@@ -319,14 +305,6 @@
         "label": "Event Driven Architecture"
       },
       {
-        "id": "urn:ngm:class:fault-tolerance",
-        "label": "Fault Tolerance"
-      },
-      {
-        "id": "urn:ngm:class:multi-tenancy",
-        "label": "Multi-Tenancy"
-      },
-      {
         "id": "urn:ngm:class:design-pattern",
         "label": "Design Pattern"
       },
@@ -349,10 +327,6 @@
         "label": "Service Oriented Architecture"
       },
       {
-        "id": "urn:ngm:class:model-architecture",
-        "label": "Model Architecture"
-      },
-      {
         "id": "urn:ngm:class:general-purpose-computing",
         "label": "General-Purpose Computing"
       },
@@ -371,14 +345,6 @@
         "label": "Serverless Computing"
       },
       {
-        "id": "urn:ngm:class:ai-safety",
-        "label": "AI Safety"
-      },
-      {
-        "id": "urn:ngm:class:data-governance",
-        "label": "Data Governance"
-      },
-      {
         "id": "urn:ngm:class:devops",
         "label": "DevOps"
       },
@@ -393,12 +359,32 @@
       {
         "id": "urn:ngm:class:spatial-computing",
         "label": "Spatial Computing"
+      },
+      {
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
+      },
+      {
+        "id": "urn:ngm:class:digital-twin",
+        "label": "Digital Twin"
       }
     ],
     "uses": [
       {
+        "id": "urn:ngm:class:docker-containerisation-platform",
+        "label": "Docker"
+      },
+      {
         "id": "urn:ngm:class:g-rpc",
         "label": "gRPC"
+      },
+      {
+        "id": "urn:ngm:class:message-broker",
+        "label": "Message Broker"
+      },
+      {
+        "id": "urn:ngm:class:open-telemetry",
+        "label": "OpenTelemetry"
       },
       {
         "id": "urn:ngm:class:rest-api",
@@ -415,14 +401,6 @@
       {
         "id": "urn:ngm:class:containerisation",
         "label": "Containerisation"
-      },
-      {
-        "id": "urn:ngm:class:gpu-computing",
-        "label": "Accelerated Computing"
-      },
-      {
-        "id": "urn:ngm:class:serverless-architecture",
-        "label": "Serverless Computing"
       }
     ],
     "supports": [
@@ -433,10 +411,6 @@
       {
         "id": "urn:ngm:class:observability",
         "label": "Observability"
-      },
-      {
-        "id": "urn:ngm:class:mlops",
-        "label": "MLOps"
       },
       {
         "id": "urn:ngm:class:knowledge-graph",
@@ -457,6 +431,10 @@
       {
         "id": "urn:ngm:class:machine-learning",
         "label": "Machine Learning"
+      },
+      {
+        "id": "urn:ngm:class:distributed-collaboration",
+        "label": "Distributed Collaboration"
       }
     ],
     "standardizedBy": [
@@ -477,11 +455,19 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
+      {
+        "id": "urn:ngm:class:cloud-native-applications",
+        "label": "Cloud-Native Applications"
+      },
+      {
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
+      },
       {
         "id": "urn:ngm:class:software-engineering",
         "label": "Software Engineering"
@@ -493,32 +479,32 @@
         "label": "Circuit Breaker Pattern"
       },
       {
-        "id": "urn:ngm:class:twelve-factor-app",
-        "label": "Twelve-Factor App"
-      },
-      {
-        "id": "urn:ngm:class:kubernetes",
-        "label": "Kubernetes"
-      },
-      {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
-      },
-      {
-        "id": "urn:ngm:class:model-architecture",
-        "label": "Model Architecture"
-      },
-      {
-        "id": "urn:ngm:class:security-architecture",
-        "label": "Security Architecture"
-      },
-      {
         "id": "urn:ngm:class:domain-driven-design",
         "label": "Domain-Driven Design"
       },
       {
+        "id": "urn:ngm:class:event-driven-architecture",
+        "label": "Event Driven Architecture"
+      },
+      {
+        "id": "urn:ngm:class:system-architecture",
+        "label": "System Architecture"
+      },
+      {
+        "id": "urn:ngm:class:twelve-factor-app",
+        "label": "Twelve-Factor App"
+      },
+      {
         "id": "urn:ngm:class:technical-debt",
         "label": "Technical Debt"
+      },
+      {
+        "id": "urn:ngm:class:cloud-infrastructure",
+        "label": "Cloud Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:empirical-experimental-design-tracking",
+        "label": "Experiment Tracking"
       }
     ]
   },

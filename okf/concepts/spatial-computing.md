@@ -4,11 +4,10 @@ type: Class
 title: Spatial Computing
 resource: urn:ngm:class:spatial-computing
 domain: spatial-computing
-description: Spatial computing is a computing paradigm in which digital information, computation, and interaction are anchored to and organised within three-dimensional physical or virtual space, enabling humans and machines to engage with data as if it inhabits the real world. It integrates continuous spatial sensing — through depth cameras, LiDAR, inertial measurement units, and computer vision — with real-t
+description: "Spatial computing is a paradigm in which software perceives the three-dimensional space around a user and places digital content, computation and interaction within it. It combines continuous sensing of geometry (cameras, depth sensors, inertial units) with real-time rendering and body-centred input such as gaze, hands and voice, so that virtual objects stay aligned with the physical world. It is "
 maturity: emerging
 quality: 0.72
 is-a:
-  - urn:ngm:class:thing
   - urn:ngm:class:human-computer-interaction
 hasPart:
   - urn:ngm:class:augmented-reality
@@ -49,9 +48,9 @@ standardizedBy:
   - urn:ngm:class:web-xr
 relatedTo:
   - urn:ngm:class:positioning-navigation-and-timing
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Spatial Computing
 
-Spatial computing is a computing paradigm in which digital information, computation, and interaction are anchored to and organised within three-dimensional physical or virtual space, enabling humans and machines to engage with data as if it inhabits the real world. It integrates continuous spatial sensing — through depth cameras, LiDAR, inertial measurement units, and computer vision — with real-time 3D rendering and multi-modal input (gaze, gesture, voice, touch) to create systems that perceive, reason about, and respond to the user's physical environment. The paradigm subsumes augmented reality, mixed reality, virtual reality, and autonomous spatial agents, unifying them under a common architectural requirement: the continuous, low-latency alignment of digital representations with physical geometry.
+Spatial computing is a paradigm in which software perceives the three-dimensional space around a user and places digital content, computation and interaction within it. It combines continuous sensing of geometry (cameras, depth sensors, inertial units) with real-time rendering and body-centred input such as gaze, hands and voice, so that virtual objects stay aligned with the physical world. It is delivered through headsets, glasses and other wearable or room-scale devices.

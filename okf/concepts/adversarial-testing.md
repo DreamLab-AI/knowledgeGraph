@@ -11,7 +11,7 @@ is-a:
   - urn:ngm:class:ai-safety
 requires:
   - urn:ngm:class:machine-learning-discipline-model
-  - urn:ngm:class:threat-model
+  - urn:ngm:class:threat-modelling
 enables:
   - urn:ngm:class:bias-detection-methods
 dependsOn:

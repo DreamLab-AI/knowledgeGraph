@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "PneumaticActuator is a mechanical device that converts compressed-air energy into controlled mechanical motion \u2014 linear (cylinders, bellows), rotary (vane motors, semi-rotary actuators), or contractile (McKibben muscles, fibre-reinforced elastomers, Festo fluidic muscles) \u2014 and serves as the prim...",
+  "definition": "A pneumatic actuator is a device that converts the energy of compressed gas, almost always air, into mechanical motion or force. Linear cylinders, rotary and vane drives, inflatable bellows, braided artificial muscles and moulded elastomer chambers all belong to the family. Pneumatic actuators dominate low-cost industrial automation because air is clean, fast and spark-free at the point of use. Their compressible working fluid also gives them natural compliance, which has made them central to soft robotics.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:robo-actuation-and-control",
@@ -74,10 +74,6 @@
       {
         "id": "urn:ngm:class:pneumatic-cylinder",
         "label": "Pneumatic Cylinder"
-      },
-      {
-        "id": "urn:ngm:class:mckibben-muscle",
-        "label": "McKibben Muscle"
       },
       {
         "id": "urn:ngm:class:air-supply-system",
@@ -140,18 +136,6 @@
         "label": "Human Robot Interaction"
       },
       {
-        "id": "urn:ngm:class:safe-human-robot-interaction",
-        "label": "Safe Physical Interaction"
-      },
-      {
-        "id": "urn:ngm:class:robotic-grasping",
-        "label": "Compliant Grasping"
-      },
-      {
-        "id": "urn:ngm:class:locomotion",
-        "label": "Soft Locomotion"
-      },
-      {
         "id": "urn:ngm:class:hazardous-environment-operation",
         "label": "Hazardous Environment Operation"
       },
@@ -202,10 +186,6 @@
       {
         "id": "urn:ngm:class:fibre-reinforced-elastomer-actuation",
         "label": "Fibre-Reinforced Elastomer Actuation"
-      },
-      {
-        "id": "urn:ngm:class:iso",
-        "label": "ISO 15552 Standard"
       },
       {
         "id": "urn:ngm:class:iso-6432-standard",
@@ -263,10 +243,6 @@
       {
         "id": "urn:ngm:class:carbon-fibre-reinforcement",
         "label": "Carbon Fibre Reinforcement"
-      },
-      {
-        "id": "urn:ngm:class:proportional-control",
-        "label": "Proportional Pressure Control"
       },
       {
         "id": "urn:ngm:class:festo-fluidic-muscle",
@@ -343,14 +319,6 @@
         "label": "Industrial Automation"
       },
       {
-        "id": "urn:ngm:class:pick-and-place",
-        "label": "Pick and Place Robotics"
-      },
-      {
-        "id": "urn:ngm:class:exoskeleton",
-        "label": "Exoskeleton Design"
-      },
-      {
         "id": "urn:ngm:class:soft-gripper-systems",
         "label": "Soft Gripper Systems"
       }
@@ -359,10 +327,6 @@
       {
         "id": "urn:ngm:class:emc-standard",
         "label": "IEC 61000 EMC Standards for Control Valves"
-      },
-      {
-        "id": "urn:ngm:class:iso",
-        "label": "ISO 15552"
       },
       {
         "id": "urn:ngm:class:iso",
@@ -379,10 +343,6 @@
       {
         "id": "urn:ngm:class:nfpa-t3-21-3",
         "label": "NFPA T3.21.3"
-      },
-      {
-        "id": "urn:ngm:class:emc-standard",
-        "label": "IEC 61000 EMC Standards for Control Valves"
       }
     ],
     "partOf": [
@@ -425,20 +385,8 @@
         "label": "Fluidic Logic"
       },
       {
-        "id": "urn:ngm:class:actuator",
-        "label": "Actuator"
-      },
-      {
-        "id": "urn:ngm:class:compliant-mechanism",
-        "label": "Compliant Mechanism"
-      },
-      {
         "id": "urn:ngm:class:mckibben-muscle",
         "label": "McKibben Muscle"
-      },
-      {
-        "id": "urn:ngm:class:soft-robotics",
-        "label": "Soft Robotics"
       },
       {
         "id": "urn:ngm:class:fluidic-elastomers",
@@ -655,6 +603,10 @@
         "label": "Feedback Control"
       },
       {
+        "id": "urn:ngm:class:motion-control",
+        "label": "Motion Controller"
+      },
+      {
         "id": "urn:ngm:class:power-electronics",
         "label": "Power Electronics"
       },
@@ -667,19 +619,27 @@
         "label": "Finite Element Analysis"
       },
       {
-        "id": "urn:ngm:class:actuators",
-        "label": "Actuators"
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
       },
       {
         "id": "urn:ngm:class:kinematics",
         "label": "Kinematics"
-      },
-      {
-        "id": "urn:ngm:class:sensors",
-        "label": "Sensors"
       }
     ],
     "enables": [
+      {
+        "id": "urn:ngm:class:force-torque-control",
+        "label": "Force Torque Control"
+      },
+      {
+        "id": "urn:ngm:class:haptic-feedback",
+        "label": "Haptic Feedback"
+      },
+      {
+        "id": "urn:ngm:class:manipulation",
+        "label": "Manipulation"
+      },
       {
         "id": "urn:ngm:class:motion-planning",
         "label": "Motion Planning"
@@ -699,21 +659,13 @@
       {
         "id": "urn:ngm:class:surgical-robotics",
         "label": "Surgical Robotics"
-      },
-      {
-        "id": "urn:ngm:class:autonomous-manufacturing",
-        "label": "Autonomous Manufacturing"
-      },
-      {
-        "id": "urn:ngm:class:humanoid-robotics",
-        "label": "Humanoid Robotics"
-      },
-      {
-        "id": "urn:ngm:class:industrial-automation",
-        "label": "IndustrialAutomation"
       }
     ],
     "dependsOn": [
+      {
+        "id": "urn:ngm:class:control-system",
+        "label": "Control System"
+      },
       {
         "id": "urn:ngm:class:embedded-system",
         "label": "Embedded System"
@@ -727,12 +679,22 @@
         "label": "Pid Controller"
       },
       {
+        "id": "urn:ngm:class:sensor",
+        "label": "Sensor"
+      },
+      {
         "id": "urn:ngm:class:feedback-loop",
         "label": "Feedback Loops"
       },
       {
         "id": "urn:ngm:class:logic",
         "label": "Programmable Logic Controllers"
+      }
+    ],
+    "implements": [
+      {
+        "id": "urn:ngm:class:robot-actuator",
+        "label": "Robot Actuator"
       }
     ],
     "contrastsWith": [
@@ -767,6 +729,10 @@
         "label": "Digital Twin"
       },
       {
+        "id": "urn:ngm:class:extended-reality",
+        "label": "Extended Reality"
+      },
+      {
         "id": "urn:ngm:class:internet-of-things",
         "label": "Internet of Things"
       },
@@ -783,16 +749,12 @@
         "label": "Computer Vision"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
-        "id": "urn:ngm:class:agents",
+        "id": "urn:ngm:class:agent",
         "label": "Intelligent Agents"
-      },
-      {
-        "id": "urn:ngm:class:machine-learning-engineering",
-        "label": "Machine Learning Engineering"
       }
     ],
     "uses": [
@@ -803,6 +765,14 @@
       {
         "id": "urn:ngm:class:servo-motor",
         "label": "Servo Motor"
+      },
+      {
+        "id": "urn:ngm:class:ether-cat",
+        "label": "EtherCAT"
+      },
+      {
+        "id": "urn:ngm:class:robot-operating-system",
+        "label": "Robot Operating System"
       },
       {
         "id": "urn:ngm:class:3d-printing",
@@ -819,14 +789,6 @@
       {
         "id": "urn:ngm:class:physics-engine",
         "label": "Physics Engine"
-      },
-      {
-        "id": "urn:ngm:class:simulation",
-        "label": "Simulation"
-      },
-      {
-        "id": "urn:ngm:class:computer-vision",
-        "label": "Computer Vision"
       }
     ],
     "supports": [
@@ -881,14 +843,18 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
       {
         "id": "urn:ngm:class:cyber-physical-systems",
         "label": "Cyber-Physical System"
+      },
+      {
+        "id": "urn:ngm:class:humanoid-robot",
+        "label": "Humanoid Robot"
       },
       {
         "id": "urn:ngm:class:mechatronic-system",
@@ -913,24 +879,24 @@
         "label": "Kinematics"
       },
       {
+        "id": "urn:ngm:class:prosthetics",
+        "label": "Prosthetics"
+      },
+      {
+        "id": "urn:ngm:class:robot-component",
+        "label": "Robot Component"
+      },
+      {
+        "id": "urn:ngm:class:soft-robotics",
+        "label": "Soft Robotics"
+      },
+      {
         "id": "urn:ngm:class:spacecraft-mechanism",
         "label": "Spacecraft Mechanism"
       },
       {
         "id": "urn:ngm:class:torque-control",
         "label": "Torque Control"
-      },
-      {
-        "id": "urn:ngm:class:collaborative-systems-modality-robotics",
-        "label": "Collaborative Robotics"
-      },
-      {
-        "id": "urn:ngm:class:haptic-feedback",
-        "label": "Haptic Feedback"
-      },
-      {
-        "id": "urn:ngm:class:reinforcement-learning",
-        "label": "Reinforcement Learning"
       }
     ]
   },
@@ -1390,5 +1356,102 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/44790.html"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://onlinelibrary.wiley.com/doi/10.1002/anie.201006464"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://apps.dtic.mil/sti/tr/pdf/ADA299458.pdf"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://ieeexplore.ieee.org/document/481753"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.pnas.org/doi/full/10.1073/pnas.1116564108"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://onlinelibrary.wiley.com/doi/full/10.1002/adem.201700016"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/nature19100"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/66921.html"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/64054.html"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.science.org/doi/full/10.1126/scirobotics.aan3028"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.festo.com/in/en/e/solutions/digital-transformation/digitised-pneumatics-with-the-motion-terminal-id_395774"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/legal-content/en/LSU/?uri=CELEX:32023R1230"
+    },
+    {
+      "id": "13",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/dir/2014/34/oj/eng"
+    },
+    {
+      "id": "14",
+      "rel": "standard",
+      "resource": "https://www.legislation.gov.uk/uksi/2005/1643/body/made"
+    },
+    {
+      "id": "15",
+      "rel": "standard",
+      "resource": "https://webstore.ansi.org/preview-pages/ISO/preview_ISO+10218-1-2025.pdf"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Shadow_Hand"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.festo.com/net/SupportPortal/Files/597078/Festo_BionicSoftHand_en.pdf"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://press.festo.com/en-gb/bionics-1/autonomous-flying-in-a-swarm"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://link.springer.com/article/10.1007/s40684-024-00638-4"
+    }
+  ]
 }

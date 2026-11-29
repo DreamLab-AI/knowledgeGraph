@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "User Experience (UX) is the totality of perceptions, responses, and outcomes that a person encounters before, during, and after interacting with a product, service, or system \u2014 encompassing functional usability, aesthetic appeal, emotional resonance, accessibility, and long-term satisfaction. In spatial and immersive computing contexts, UX additionally addresses physical comfort, motion sickness mitigation, spatial audio fidelity, haptic feedback, and the cognitive load imposed by three-dimensional interaction paradigms. UX design is an iterative, evidence-based discipline drawing on human-computer interaction research, cognitive psychology, and ergonomics, and is formalised in ISO 9241-210 as encompassing all perceptions and responses resulting from actual or anticipated use. Empirical evaluation methods \u2014 including heuristic analysis, usability testing, eye tracking, and physiological measurement \u2014 ground UX practice in observable user behaviour.",
+  "definition": "User experience (UX) is the quality of a person's whole encounter with a product, system or service, covering their perceptions, emotions, behaviour and outcomes before, during and after use. It extends beyond task efficiency to include aesthetics, comfort, meaning and trust. UX is both a property of a product and a design practice that relies on user research, prototyping and testing, and it is defined in the international standard ISO 9241-210.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:human-computer-interaction",
@@ -78,10 +78,6 @@
       {
         "id": "urn:ngm:class:accessibility",
         "label": "Digital Accessibility"
-      },
-      {
-        "id": "urn:ngm:class:accessibility",
-        "label": "Digital Accessibility"
       }
     ],
     "dependsOn": [
@@ -133,8 +129,8 @@
         "label": "Journey Mapping"
       },
       {
-        "id": "urn:ngm:class:personas",
-        "label": "Personas"
+        "id": "urn:ngm:class:persona",
+        "label": "Persona"
       }
     ],
     "supports": [],
@@ -142,10 +138,6 @@
       {
         "id": "urn:ngm:class:iso-9241-210",
         "label": "ISO 9241-210"
-      },
-      {
-        "id": "urn:ngm:class:wcag-2-2",
-        "label": "WCAG"
       },
       {
         "id": "urn:ngm:class:wcag-2-2",
@@ -244,8 +236,8 @@
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",
@@ -366,10 +358,6 @@
       "label": "AI User"
     },
     {
-      "slug": "ai-user",
-      "label": "AI User"
-    },
-    {
       "slug": "accessibility",
       "label": "Accessibility"
     },
@@ -398,6 +386,10 @@
       "label": "Audience Engagement"
     },
     {
+      "slug": "behavioural-science",
+      "label": "Behavioural Science"
+    },
+    {
       "slug": "conversion-rate-optimisation",
       "label": "Conversion Rate Optimisation"
     },
@@ -422,12 +414,16 @@
       "label": "Feature Importance"
     },
     {
-      "slug": "hri",
-      "label": "HRI"
+      "slug": "form-based-interface",
+      "label": "Form-Based Interface"
     },
     {
       "slug": "high-risk-ai-system",
       "label": "High Risk AI System"
+    },
+    {
+      "slug": "human-robot-interaction",
+      "label": "Human Robot Interaction"
     },
     {
       "slug": "image-generation",
@@ -436,10 +432,6 @@
     {
       "slug": "inclusive-experience",
       "label": "Inclusive Experience"
-    },
-    {
-      "slug": "lightning-and-similar-l2",
-      "label": "Lightning and Similar L2"
     },
     {
       "slug": "lightning-and-similar-l2",
@@ -474,5 +466,77 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://cdn.standards.iteh.ai/samples/77520/33cc3cf17e5e4f1894ee872ed4f54fb6/ISO-9241-210-2019.pdf"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/63500.html"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.nngroup.com/articles/what-is-user-experience/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.nngroup.com/articles/ten-usability-heuristics/"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://www.w3.org/WAI/standards-guidelines/wcag/"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://www.w3.org/WAI/news/all/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/guidance/accessibility-requirements-for-public-sector-websites-and-apps"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.deque.com/accessibility-compliance/european-accessibility-act-eaa/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://nda.ie/news/en301549-published"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://developer.apple.com/design/human-interface-guidelines/designing-for-visionos"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://developer.android.com/design/ui/xr/guides/spatial-ui"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://9to5google.com/2025/10/21/samsung-galaxy-xr-launch/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://blog.google/products-and-platforms/platforms/android/android-xr/"
+    },
+    {
+      "id": "14",
+      "rel": "standard",
+      "resource": "https://www.khronos.org/news/press/khronos-releases-openxr-1.1-to-further-streamline-cross-platform-xr-development"
+    }
+  ]
 }

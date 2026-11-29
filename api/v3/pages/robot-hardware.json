@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "RobotHardware is the integrated electromechanical substrate of robotic systems encompassing all physical components required for autonomous or semi-autonomous operation: compute platforms (NVIDIA Jetson Orin NX/AGX, Raspberry Pi 5, BeagleBone AI-64), real-time microcontrollers (STM32H7, Teensy 4....",
+  "definition": "Robot hardware is the physical substrate of a robot: the compute boards, microcontrollers, actuators, motor drivers, sensors, power systems, wiring, communication buses and structure that turn software commands into motion and measurement. Its physical limits, such as heat dissipation, peak current, bus bandwidth, mechanical strength and ingress protection, constrain every higher layer of control, perception and planning, and it is distinct from simulated or purely software agents.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:robo-actuation-and-control",
@@ -68,10 +68,6 @@
         "label": "Sensor Suite"
       },
       {
-        "id": "urn:ngm:class:controller",
-        "label": "Embedded Controller"
-      },
-      {
         "id": "urn:ngm:class:wiring-harness",
         "label": "Wiring Harness"
       },
@@ -94,7 +90,7 @@
         "label": "EtherCAT"
       },
       {
-        "id": "urn:ngm:class:imu",
+        "id": "urn:ngm:class:inertial-measurement-unit",
         "label": "IMU Sensor"
       },
       {
@@ -112,10 +108,6 @@
       {
         "id": "urn:ngm:class:lipo-battery",
         "label": "LiPo Battery"
-      },
-      {
-        "id": "urn:ngm:class:imu",
-        "label": "IMU Sensor"
       }
     ],
     "enables": [
@@ -124,8 +116,8 @@
         "label": "Autonomous Operation"
       },
       {
-        "id": "urn:ngm:class:robot-perception",
-        "label": "Robot Perception"
+        "id": "urn:ngm:class:robotics-perception",
+        "label": "Robotics Perception"
       },
       {
         "id": "urn:ngm:class:kinematics-model",
@@ -146,6 +138,10 @@
       {
         "id": "urn:ngm:class:teleoperation",
         "label": "Teleoperation"
+      },
+      {
+        "id": "urn:ngm:class:proprioception",
+        "label": "Proprioception"
       }
     ],
     "dependsOn": [
@@ -194,14 +190,6 @@
       {
         "id": "urn:ngm:class:urdf",
         "label": "URDF Hardware Description"
-      },
-      {
-        "id": "urn:ngm:class:ether-cat",
-        "label": "EtherCAT Protocol"
-      },
-      {
-        "id": "urn:ngm:class:urdf",
-        "label": "URDF Hardware Description"
       }
     ],
     "contrastsWith": [
@@ -241,10 +229,6 @@
         "label": "STM32 Microcontroller"
       },
       {
-        "id": "urn:ngm:class:fpga",
-        "label": "FPGA Acceleration"
-      },
-      {
         "id": "urn:ngm:class:ethernet-switch",
         "label": "Ethernet Switch"
       }
@@ -273,6 +257,14 @@
       {
         "id": "urn:ngm:class:surgical-robot",
         "label": "Surgical Robot"
+      },
+      {
+        "id": "urn:ngm:class:humanoid-robot",
+        "label": "Humanoid Robot"
+      },
+      {
+        "id": "urn:ngm:class:collaborative-systems-modality-robot",
+        "label": "Collaborative Robot"
       }
     ],
     "standardizedBy": [
@@ -291,18 +283,6 @@
       {
         "id": "urn:ngm:class:ros-rep",
         "label": "ROS 2 REPs"
-      },
-      {
-        "id": "urn:ngm:class:iec-61800-adjustable-speed-electrical-power-drive-systems",
-        "label": "IEC 61800 Drives Standard"
-      },
-      {
-        "id": "urn:ngm:class:ros-rep",
-        "label": "ROS 2 REPs"
-      },
-      {
-        "id": "urn:ngm:class:ether-cat",
-        "label": "EtherCAT Technology Group"
       },
       {
         "id": "urn:ngm:class:cia-301-canopen-standard",
@@ -343,11 +323,6 @@
       "id": "urn:ngm:class:control-system",
       "label": "Control System",
       "slug": "control-system"
-    },
-    {
-      "id": "urn:ngm:class:cyber-physical-system",
-      "label": "Cyber Physical System",
-      "slug": "cyber-physical-system"
     },
     {
       "id": "urn:ngm:class:cyber-physical-systems",
@@ -490,11 +465,6 @@
       "slug": "simulation"
     },
     {
-      "id": "urn:ngm:class:technology-domain",
-      "label": "Technology Domain",
-      "slug": "technology-domain"
-    },
-    {
       "id": "urn:ngm:class:ai-technique",
       "label": "AI Technique",
       "slug": "ai-technique"
@@ -588,12 +558,12 @@
         "label": "Nav2"
       },
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
       },
       {
-        "id": "urn:ngm:class:dds",
-        "label": "DDS"
+        "id": "urn:ngm:class:data-distribution-service",
+        "label": "Data Distribution Service"
       },
       {
         "id": "urn:ngm:class:ethernet",
@@ -648,8 +618,8 @@
         "label": "Gazebo"
       },
       {
-        "id": "urn:ngm:class:imu",
-        "label": "IMU"
+        "id": "urn:ngm:class:inertial-measurement-unit",
+        "label": "Inertial Measurement Unit"
       },
       {
         "id": "urn:ngm:class:lidar",
@@ -864,7 +834,7 @@
         "label": "ROSCon"
       },
       {
-        "id": "urn:ngm:class:dds",
+        "id": "urn:ngm:class:data-distribution-service",
         "label": "OMG DDS Standard"
       },
       {
@@ -1007,10 +977,6 @@
       "label": "Embedded Systems"
     },
     {
-      "slug": "embedded-systems",
-      "label": "EmbeddedSystemsDomain"
-    },
-    {
       "slug": "ether-cat",
       "label": "EtherCAT"
     },
@@ -1139,8 +1105,8 @@
       "label": "Real-Time Scheduling"
     },
     {
-      "slug": "robot-perception",
-      "label": "Robot Perception"
+      "slug": "robotics-perception",
+      "label": "Robotics Perception"
     },
     {
       "slug": "ros-2",
@@ -1305,5 +1271,97 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-orin/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://nvidianews.nvidia.com/news/nvidia-blackwell-powered-jetson-thor-now-available-accelerating-the-age-of-general-robotics"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-thor/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://blogs.nvidia.com/blog/jetson-thor-physical-ai-edge/"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://ieeexplore.ieee.org/document/525827"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://ieeexplore.ieee.org/document/7827048"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www2.can-cia.org/can-knowledge/can/can-fd/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.can-cia.org/fileadmin/cia/documents/brochures/can_1986_to_2021.pdf"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://www.ethercat.org/en/technology.html"
+    },
+    {
+      "id": "10",
+      "rel": "standard",
+      "resource": "https://www.ethercat.org/en/safety.html"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.ethercat.org/download/press/etg_062021_en.pdf"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.ti.com/lit/pdf/snvaa25"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1126/scirobotics.abm6074"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://micro.ros.org/docs/concepts/"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://docs.ros.org/en/lyrical/Releases.html"
+    },
+    {
+      "id": "16",
+      "rel": "standard",
+      "resource": "https://webstore.ansi.org/preview-pages/ISO/preview_ISO+10218-1-2025.pdf"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/pdf/2602.17822.pdf"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.idec.com/en-us/blog/iso-10218-updates-revisions-background-part-1"
+    }
+  ]
 }

@@ -13,7 +13,6 @@ is-a:
 hasPart:
   - urn:ngm:class:checkpoints
   - urn:ngm:class:model-metadata
-  - urn:ngm:class:checkpoints
 requires:
   - urn:ngm:class:data-format
   - urn:ngm:class:model-architecture
@@ -23,7 +22,6 @@ enables:
   - urn:ngm:class:model-versioning
   - urn:ngm:class:inference-engine
 dependsOn:
-  - urn:ngm:class:storage-systems
   - urn:ngm:class:storage-systems
 contrastsWith:
   - urn:ngm:class:just-in-time-compilation

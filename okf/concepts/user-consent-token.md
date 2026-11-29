@@ -17,11 +17,10 @@ hasPart:
   - urn:ngm:class:timestamp
 requires:
   - urn:ngm:class:consent-registry
-  - urn:ngm:class:cryptographic-keys
+  - urn:ngm:class:cryptographic-key
   - urn:ngm:class:data-schema
   - urn:ngm:class:privacy-policy
   - urn:ngm:class:digital-identity
-  - urn:ngm:class:cryptographic-key
 enables:
   - urn:ngm:class:automated-privacy-compliance
   - urn:ngm:class:consent-audit-trail
@@ -34,7 +33,6 @@ dependsOn:
   - urn:ngm:class:blockchain-ledger
   - urn:ngm:class:time-oracle
 partOf:
-  - urn:ngm:class:consent-management
   - urn:ngm:class:consent-management
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---

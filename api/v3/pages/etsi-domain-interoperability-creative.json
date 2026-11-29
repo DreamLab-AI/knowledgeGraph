@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "The ETSI Domain Interoperability/Creative is a functional domain classification defined by the European Telecommunications Standards Institute that addresses the intersection of technical interoperability standards and creative content workflows within metaverse and extended reality ecosystems. It encompasses the standards, protocols, and toolchains\u2014including glTF 2.0, USD, WebXR, OpenXR, and MPEG-I Scene Description\u2014that enable digital creative assets such as three-dimensional models, animations, and immersive environments to be authored once and deployed across heterogeneous platforms without proprietary lock-in or fidelity degradation. The domain integrates digital rights management frameworks and semantic metadata schemas to preserve creator attribution, licensing terms, and provenance across cross-platform distribution pipelines.",
+  "definition": "ETSI Domain Interoperability/Creative is a grouping of the standards that let creative digital assets (three-dimensional models, materials, animation, spatial audio and immersive scenes) move between authoring tools, engines and devices without loss of fidelity, ownership information or provenance. It spans scene and asset formats, runtime APIs, edge-computing and augmented-reality architectures from ETSI, and rights and provenance mechanisms, and is coordinated rather than owned by any single standards body.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:infra-network-and-comms",
@@ -189,6 +189,10 @@
         "label": "Distributed Collaboration"
       },
       {
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
+      },
+      {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
       },
@@ -197,16 +201,12 @@
         "label": "Spatial Computing"
       },
       {
+        "id": "urn:ngm:class:technology-ecosystem",
+        "label": "Technology Ecosystem"
+      },
+      {
         "id": "urn:ngm:class:autonomous-system",
         "label": "Autonomous System"
-      },
-      {
-        "id": "urn:ngm:class:decision-support",
-        "label": "Decision Support"
-      },
-      {
-        "id": "urn:ngm:class:intelligent-automation",
-        "label": "Intelligent Automation"
       }
     ],
     "contrastsWith": [
@@ -241,6 +241,12 @@
         "label": "Telecollaboration"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:fault-tolerance",
@@ -261,8 +267,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -287,16 +293,16 @@
         "label": "Edge Computing"
       },
       {
-        "id": "urn:ngm:class:microservices",
-        "label": "Microservices"
+        "id": "urn:ngm:class:infra-computing-and-cloud",
+        "label": "Computing and Cloud"
       },
       {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
+        "id": "urn:ngm:class:infrastructure-as-code",
+        "label": "Infrastructure as Code"
       },
       {
-        "id": "urn:ngm:class:ai-technique",
-        "label": "AI Technique"
+        "id": "urn:ngm:class:kubernetes",
+        "label": "Kubernetes"
       }
     ]
   },
@@ -346,8 +352,8 @@
       "label": "Pixar USD Universal Scene Description"
     },
     {
-      "slug": "w3-c-web-xr-device-api",
-      "label": "W3C WebXR Device API"
+      "slug": "web-xr",
+      "label": "WebXR"
     },
     {
       "slug": "metaverse-content-pipeline",
@@ -363,5 +369,112 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://www.etsi.org/deliver/etsi_gs/ARF/001_099/003/02.01.01_60/gs_ARF003v020101p.pdf"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://www.etsi.org/deliver/etsi_gs/mec/001_099/003/04.01.01_60/gs_mec003v040101p.pdf"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://research.academyimmersive.org/immersive-ecosystem/standards-bodies/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://members.khronos.org/document/dl/34658"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.khronos.org/news/press/gltf-gaussian-splatting-press-release"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.khronos.org/blog/khronos-at-siggraph-2026"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.khronos.org/assets/uploads/developers/presentations/glTF_2_1_and_Beyond_-_SIGGRAPH_Jul26.pdf"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.linuxfoundation.org/press/alliance-for-openusd-announces-core-specification-1.0-the-universal-language-for-building-3d-worlds"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.linuxfoundation.org/press/aousd_prmarch2026"
+    },
+    {
+      "id": "10",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/80900.html"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://ksbe-jbe.org/xml/38979/38979.pdf"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.khronos.org/news/press/khronos-releases-openxr-1.1-to-further-streamline-cross-platform-xr-development"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://metaverse-standards.org/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://metaverse-standards.org/news/press-releases/leading-standards-organizations-and-companies-unite-to-drive-open-metaverse-interoperability/"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://metaverse-standards.org/news/press-releases/metaverse-standards-forum-incorporates/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/news/towards-next-technological-transition-commission-presents-eu-strategy-lead-web-40-and-virtual"
+    },
+    {
+      "id": "17",
+      "rel": "standard",
+      "resource": "https://spec.c2pa.org/specifications/specifications/2.4/specs/C2PA_Specification.html"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/factpages/quick-facts-transparency-rules-ai-systems"
+    },
+    {
+      "id": "20",
+      "rel": "standard",
+      "resource": "https://eips.ethereum.org/EIPS/eip-721"
+    },
+    {
+      "id": "21",
+      "rel": "standard",
+      "resource": "https://eips.ethereum.org/EIPS/eip-2981"
+    }
+  ]
 }

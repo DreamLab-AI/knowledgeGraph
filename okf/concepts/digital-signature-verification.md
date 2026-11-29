@@ -13,9 +13,8 @@ requires:
   - urn:ngm:class:cryptographic-hash-function
   - urn:ngm:class:signature-algorithm
   - urn:ngm:class:public-key
-  - urn:ngm:class:asymmetric-cryptography
+  - urn:ngm:class:asymmetric-encryption
   - urn:ngm:class:public-key-infrastructure
-  - urn:ngm:class:cryptographic-hash-function
 enables:
   - urn:ngm:class:non-repudiation
   - urn:ngm:class:identity-attestation

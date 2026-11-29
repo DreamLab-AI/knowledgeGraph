@@ -4,18 +4,18 @@
   "slug": "concept-art",
   "public": true,
   "classIri": "urn:ngm:class:concept-art",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Concept art is a discipline of visual development practice in which illustrators, designers, and increasingly AI-assisted workflows produce preliminary visual representations of characters, environments, vehicles, creatures, and props to establish the aesthetic, mood, and functional parameters of an intended creative production before commitment to the labour-intensive downstream stages of 3D modelling, animation, and rendering. It functions as the design language and communication medium between creative direction and production teams across games, film, animation, and extended reality.",
+  "definition": "Concept art is the preliminary visual design work in which artists depict characters, environments, vehicles, creatures and props to fix the look, mood and function of a film, game, animation or immersive production before costly modelling, animation and rendering begin. It serves as the shared visual reference between creative direction and production teams. Since 2022 it has increasingly combined hand drawing and digital painting with generative image models used for early exploration.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-application",
@@ -192,8 +192,8 @@
         "label": "Generative Design"
       },
       {
-        "id": "urn:ngm:class:procedural-content-generation",
-        "label": "Procedural Content Generation"
+        "id": "urn:ngm:class:procedural-generation",
+        "label": "Procedural Generation"
       }
     ],
     "contrastsWith": [
@@ -257,8 +257,8 @@
         "label": "Proprietary Image Generation"
       },
       {
-        "id": "urn:ngm:class:diffusion-models",
-        "label": "Diffusion Models"
+        "id": "urn:ngm:class:diffusion-model",
+        "label": "Diffusion Model"
       },
       {
         "id": "urn:ngm:class:control-net-conditioning",
@@ -328,8 +328,8 @@
         "label": "Synthetic Media"
       },
       {
-        "id": "urn:ngm:class:procedural-content-generation",
-        "label": "Procedural Content Generation"
+        "id": "urn:ngm:class:procedural-generation",
+        "label": "Procedural Generation"
       },
       {
         "id": "urn:ngm:class:generative-design",
@@ -378,10 +378,6 @@
       {
         "id": "urn:ngm:class:colour-grading",
         "label": "Colour Grading"
-      },
-      {
-        "id": "urn:ngm:class:creative-expression",
-        "label": "Creative Expression"
       }
     ]
   },
@@ -507,8 +503,8 @@
         "label": "Data Governance"
       },
       {
-        "id": "urn:ngm:class:intellectual-property-rights-framework",
-        "label": "Intellectual Property Rights Framework"
+        "id": "urn:ngm:class:intellectual-property-rights",
+        "label": "Intellectual Property Rights"
       },
       {
         "id": "urn:ngm:class:licensing",
@@ -647,8 +643,8 @@
         "label": "Pure Engineering"
       },
       {
-        "id": "urn:ngm:class:technical-standards",
-        "label": "Technical Standards"
+        "id": "urn:ngm:class:technical-standard",
+        "label": "Technical Standard"
       },
       {
         "id": "urn:ngm:class:pervasive-computing",
@@ -723,16 +719,16 @@
         "label": "Creative Software"
       },
       {
-        "id": "urn:ngm:class:diffusion-model",
-        "label": "Diffusion Model"
-      },
-      {
         "id": "urn:ngm:class:foundation-model",
         "label": "Foundation Model"
       },
       {
         "id": "urn:ngm:class:generative-ai",
         "label": "Generative AI"
+      },
+      {
+        "id": "urn:ngm:class:image-generation",
+        "label": "Image Generation"
       }
     ],
     "supports": [
@@ -775,20 +771,20 @@
         "label": "AI Regulation"
       },
       {
-        "id": "urn:ngm:class:intellectual-property-rights-framework",
-        "label": "Intellectual Property Rights Framework"
+        "id": "urn:ngm:class:intellectual-property-rights",
+        "label": "Intellectual Property Rights"
+      },
+      {
+        "id": "urn:ngm:class:bank-for-international-settlements",
+        "label": "Bank for International Settlements"
       },
       {
         "id": "urn:ngm:class:bank-of-england",
         "label": "Bank of England"
       },
       {
-        "id": "urn:ngm:class:bis",
-        "label": "BIS"
-      },
-      {
-        "id": "urn:ngm:class:financial-conduct-authority",
-        "label": "Financial Conduct Authority"
+        "id": "urn:ngm:class:fca",
+        "label": "FCA"
       },
       {
         "id": "urn:ngm:class:hm-treasury",
@@ -1032,5 +1028,117 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Ralph_McQuarrie"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Syd_Mead"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/H._R._Giger"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2006.11239"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2112.10752"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2302.05543"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2106.09685"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2208.12242"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2206.02904"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2502.00283"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2212.03860"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2301.13188"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://apnews.com/article/disney-universal-midjourney-copyright-lawsuit-722b1b892192e7e1628f7ae5da8cc427"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2025/2863"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.copyright.gov/ai/Copyright-and-Artificial-Intelligence-Part-2-Copyrightability-Report.pdf"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.penningtonslaw.com/insights/ai-art-and-global-approaches-to-copyright-law-us-supreme-court-declines-to-review-the-case-of-thaler-v-perlmutter/"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.skadden.com/insights/publications/2025/05/copyright-office-report"
+    },
+    {
+      "id": "18",
+      "rel": "standard",
+      "resource": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/eu-ai-act-implementation-timeline"
+    },
+    {
+      "id": "19",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/publications/report-and-impact-assessment-on-copyright-and-artificial-intelligence"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.adobe.com/products/firefly/faq.html"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://updates.midjourney.com/v7-is-now-default/"
+    }
+  ]
 }

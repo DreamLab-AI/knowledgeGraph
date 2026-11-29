@@ -4,18 +4,18 @@
   "slug": "arc-agi",
   "public": true,
   "classIri": "urn:ngm:class:arc-agi",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "ARC-AGI (Abstraction and Reasoning Corpus for Artificial General Intelligence) is a benchmark designed by Fran\u00e7ois Chollet and published in 2019 to measure general fluid intelligence in AI systems through abstract visual pattern completion tasks that require novel rule induction rather than pattern recall from training data. Each task presents a small number of input-output grid transformation examples from which the solver must infer the underlying rule and apply it to a new input, using only core knowledge priors available to young children. The benchmark explicitly resists solution by memorisation, making it a proxy test for human-like generalisation ability.",
+  "definition": "ARC-AGI (Abstraction and Reasoning Corpus for Artificial General Intelligence) is a benchmark series created by Fran\u00e7ois Chollet in 2019 to measure skill-acquisition efficiency, his operational definition of general intelligence. Early versions present small coloured grids in which a solver infers a transformation rule from a few examples and applies it to a new input. The series has since grown through ARC-AGI-2 and the interactive ARC-AGI-3, and is run by the ARC Prize Foundation.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:benchmarks",
@@ -118,8 +118,8 @@
         "label": "Machine Learning"
       },
       {
-        "id": "urn:ngm:class:programme-synthesis",
-        "label": "Programme Synthesis"
+        "id": "urn:ngm:class:program-synthesis",
+        "label": "Program Synthesis"
       }
     ],
     "implements": [
@@ -191,8 +191,8 @@
         "label": "Neurosymbolic AI"
       },
       {
-        "id": "urn:ngm:class:chain-of-thought-reasoning",
-        "label": "Chain-of-Thought Reasoning"
+        "id": "urn:ngm:class:chain-of-thought",
+        "label": "Chain of Thought"
       }
     ],
     "standardizedBy": [
@@ -206,10 +206,6 @@
       {
         "id": "urn:ngm:class:artificial-general-intelligence",
         "label": "Artificial General Intelligence"
-      },
-      {
-        "id": "urn:ngm:class:benchmark-standard",
-        "label": "Benchmark Standard"
       },
       {
         "id": "urn:ngm:class:ai-safety-research",
@@ -239,19 +235,9 @@
   },
   "inferredSuperClasses": [
     {
-      "id": "urn:ngm:class:ai-evaluation",
-      "label": "AI Evaluation",
-      "slug": "ai-evaluation"
-    },
-    {
       "id": "urn:ngm:class:benchmarking",
       "label": "Benchmarking",
       "slug": "benchmarking"
-    },
-    {
-      "id": "urn:ngm:class:evaluation-benchmarks-and-leaderboards",
-      "label": "Evaluation benchmarks and leaderboards",
-      "slug": "evaluation-benchmarks-and-leaderboards"
     },
     {
       "id": "urn:ngm:class:model-evaluation",
@@ -274,29 +260,9 @@
       "slug": "technical-standard"
     },
     {
-      "id": "urn:ngm:class:ai-research-area",
-      "label": "AI Research Area",
-      "slug": "ai-research-area"
-    },
-    {
-      "id": "urn:ngm:class:ai-safety",
-      "label": "AI Safety",
-      "slug": "ai-safety"
-    },
-    {
       "id": "urn:ngm:class:ai-technique",
       "label": "AI Technique",
       "slug": "ai-technique"
-    },
-    {
-      "id": "urn:ngm:class:capability-assessment",
-      "label": "Capability Assessment",
-      "slug": "capability-assessment"
-    },
-    {
-      "id": "urn:ngm:class:empirical-methodology",
-      "label": "Empirical Methodology",
-      "slug": "empirical-methodology"
     },
     {
       "id": "urn:ngm:class:infra-legal-and-regulatory",
@@ -307,11 +273,6 @@
       "id": "urn:ngm:class:machine-learning",
       "label": "Machine Learning",
       "slug": "machine-learning"
-    },
-    {
-      "id": "urn:ngm:class:measurement",
-      "label": "Measurement",
-      "slug": "measurement"
     },
     {
       "id": "urn:ngm:class:performance-optimization",
@@ -329,14 +290,9 @@
       "slug": "specification"
     },
     {
-      "id": "urn:ngm:class:standardised-testing",
-      "label": "Standardised Testing",
-      "slug": "standardised-testing"
-    },
-    {
-      "id": "urn:ngm:class:ai-governance-and-ethics",
-      "label": "AI Governance and Ethics",
-      "slug": "ai-governance-and-ethics"
+      "id": "urn:ngm:class:ai-research-area",
+      "label": "AI Research Area",
+      "slug": "ai-research-area"
     },
     {
       "id": "urn:ngm:class:artificial-intelligence",
@@ -420,12 +376,12 @@
         "label": "Annotation Pipelines"
       },
       {
-        "id": "urn:ngm:class:datasets",
-        "label": "Datasets"
+        "id": "urn:ngm:class:benchmark-evaluation",
+        "label": "Leaderboards"
       },
       {
-        "id": "urn:ngm:class:evaluation-benchmarks-and-leaderboards",
-        "label": "Leaderboards"
+        "id": "urn:ngm:class:dataset",
+        "label": "Dataset"
       },
       {
         "id": "urn:ngm:class:evaluation-metric",
@@ -480,10 +436,6 @@
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:evaluation-benchmarks-and-leaderboards",
-        "label": "Leaderboards"
-      },
-      {
         "id": "urn:ngm:class:model-comparison",
         "label": "Model Comparison"
       },
@@ -510,6 +462,10 @@
       {
         "id": "urn:ngm:class:performance-comparison",
         "label": "Performance Comparison"
+      },
+      {
+        "id": "urn:ngm:class:quality-assurance",
+        "label": "Quality Assurance"
       }
     ],
     "dependsOn": [
@@ -530,6 +486,10 @@
         "label": "Standards Body"
       },
       {
+        "id": "urn:ngm:class:construct-validity",
+        "label": "Construct Validity"
+      },
+      {
         "id": "urn:ngm:class:data-annotation",
         "label": "Data Annotation"
       },
@@ -540,10 +500,6 @@
       {
         "id": "urn:ngm:class:evaluation-harness",
         "label": "Evaluation Harness"
-      },
-      {
-        "id": "urn:ngm:class:ground-truth-labels",
-        "label": "Ground Truth Labels"
       }
     ],
     "implements": [
@@ -564,20 +520,20 @@
         "label": "Benchmarking"
       },
       {
-        "id": "urn:ngm:class:adversarial-testing",
-        "label": "Adversarial Evaluation"
+        "id": "urn:ngm:class:bradley-terry-aggregation",
+        "label": "Bradley-Terry Aggregation"
       },
       {
-        "id": "urn:ngm:class:bradley-terry-model",
-        "label": "Bradley-Terry Model"
+        "id": "urn:ngm:class:contamination-detection",
+        "label": "Contamination Detection"
       },
       {
-        "id": "urn:ngm:class:dynamic-evaluation",
-        "label": "Dynamic Evaluation"
+        "id": "urn:ngm:class:cross-validation",
+        "label": "Cross-Validation"
       },
       {
-        "id": "urn:ngm:class:elo-rating",
-        "label": "ELO Rating"
+        "id": "urn:ngm:class:elo-rating-update",
+        "label": "Elo Rating Update"
       }
     ],
     "contrastsWith": [
@@ -590,6 +546,14 @@
         "label": "Human Evaluation"
       },
       {
+        "id": "urn:ngm:class:a-b-testing",
+        "label": "A-B Testing"
+      },
+      {
+        "id": "urn:ngm:class:academic-peer-review",
+        "label": "Academic Peer Review"
+      },
+      {
         "id": "urn:ngm:class:ai-benchmark-epistemological-critique",
         "label": "AI Benchmark Epistemological Critique"
       },
@@ -598,20 +562,12 @@
         "label": "Heuristic Evaluation"
       },
       {
-        "id": "urn:ngm:class:benchmark-contamination",
-        "label": "Benchmark Contamination"
+        "id": "urn:ngm:class:real-world-deployment-evaluation",
+        "label": "Real-World Deployment Evaluation"
       },
       {
-        "id": "urn:ngm:class:benchmark-saturation",
-        "label": "Benchmark Saturation"
-      },
-      {
-        "id": "urn:ngm:class:goodhart-s-law",
-        "label": "Goodhart's Law"
-      },
-      {
-        "id": "urn:ngm:class:a-b-testing",
-        "label": "A-B Testing"
+        "id": "urn:ngm:class:red-teaming",
+        "label": "Red-Teaming"
       }
     ],
     "bridgesTo": [
@@ -640,18 +596,18 @@
         "label": "AI Model Evaluation"
       },
       {
-        "id": "urn:ngm:class:performance-optimization",
-        "label": "Performance Optimization"
-      },
-      {
         "id": "urn:ngm:class:ai-infrastructure",
         "label": "AI Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:performance-optimization",
+        "label": "Performance Optimization"
       }
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:datasets",
-        "label": "Datasets"
+        "id": "urn:ngm:class:dataset",
+        "label": "Dataset"
       },
       {
         "id": "urn:ngm:class:ground-truth-labels",
@@ -678,8 +634,8 @@
         "label": "Workload Characterisation"
       },
       {
-        "id": "urn:ngm:class:cross-validation",
-        "label": "Cross-Validation"
+        "id": "urn:ngm:class:adversarial-generation",
+        "label": "Adversarial Generation"
       }
     ],
     "supports": [
@@ -712,8 +668,8 @@
         "label": "Regulatory Compliance"
       },
       {
-        "id": "urn:ngm:class:computer-vision",
-        "label": "Computer Vision"
+        "id": "urn:ngm:class:ai-procurement",
+        "label": "AI Procurement"
       }
     ],
     "standardizedBy": [
@@ -738,7 +694,7 @@
         "label": "ISO/IEC JTC1"
       },
       {
-        "id": "urn:ngm:class:standards-organization",
+        "id": "urn:ngm:class:standards-body",
         "label": "SPEC Organization"
       },
       {
@@ -768,16 +724,12 @@
         "label": "Quality Assurance"
       },
       {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
-      },
-      {
         "id": "urn:ngm:class:artificial-intelligence",
         "label": "Artificial Intelligence"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -798,6 +750,10 @@
         "label": "Annotation Pipelines"
       },
       {
+        "id": "urn:ngm:class:benchmark-standard",
+        "label": "Benchmark Standard"
+      },
+      {
         "id": "urn:ngm:class:benign-overfitting",
         "label": "Benign Overfitting"
       },
@@ -808,10 +764,6 @@
       {
         "id": "urn:ngm:class:calibration",
         "label": "Calibration"
-      },
-      {
-        "id": "urn:ngm:class:deep-learning",
-        "label": "Deep Learning"
       }
     ]
   },
@@ -945,8 +897,8 @@
       "label": "AI Benchmark Epistemological Critique"
     },
     {
-      "slug": "chain-of-thought-reasoning",
-      "label": "Chain-of-Thought Reasoning"
+      "slug": "chain-of-thought",
+      "label": "Chain of Thought"
     },
     {
       "slug": "automated-reasoning",
@@ -975,6 +927,10 @@
       "label": "Artificial General Intelligence"
     },
     {
+      "slug": "mmlu",
+      "label": "MMLU"
+    },
+    {
       "slug": "reasoning",
       "label": "Reasoning"
     }
@@ -983,5 +939,127 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1911.01547"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arcprize.org/blog/launch"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1111/j.1467-7687.2007.00569.x"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arcprize.org/blog/oai-o3-pub-breakthrough"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/0712.3329"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2505.11831"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2006.08381"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2405.06399"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2411.07279"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2412.04604"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arcprize.org/blog/announcing-arc-agi-2-and-arc-prize-2025"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arcprize.org/blog/oai-o3-pub-breakthrough?curius=2138"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arcprize.org/blog/arc-agi-2-technical-report"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://web3.arxiv.org/pdf/2601.10904"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arcprize.org/blog/arc-prize-2025-results-analysis"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arcprize.org/competitions/2025"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://developer.nvidia.com/blog/nvidia-kaggle-grandmasters-win-artificial-general-intelligence-competition/"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2603.13372"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arcprize.org/blog/arc-agi-3-launch"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arcprize.org/media/ARC_AGI_3_Technical_Report.pdf"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arcprize.org/blog/arc-agi-3-preview-30-day-learnings"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://arcprize.org/blog/arc-agi-3-human-dataset"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://arcprize.org/competitions/2026"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://arcprize.org/arc-agi/3"
+    }
+  ]
 }

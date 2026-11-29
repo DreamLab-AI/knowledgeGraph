@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Computability theory, also known as recursion theory, is the branch of mathematical logic and theoretical computer science that studies which problems can be solved algorithmically in principle, independent of resource constraints. It defines models of computation such as the Turing machine, establishes the existence of undecidable problems like the halting problem, and characterises the limits of effective procedures via the Church-Turing thesis. It contrasts with complexity theory, which asks how efficiently solvable problems can be solved.",
+  "definition": "Computability theory, also called recursion theory, is the branch of mathematical logic and theoretical computer science that determines which functions and decision problems can be solved by an effective procedure, whatever the time or memory required. It defines formal models of computation, proves that some well-posed problems have no algorithmic solution, and classifies unsolvable problems by their degree of difficulty. It is distinct from complexity theory, which asks how efficiently solvable problems can be solved.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:mathematical-logic",
@@ -435,8 +435,8 @@
         "label": "Set Theory"
       },
       {
-        "id": "urn:ngm:class:algorithms",
-        "label": "Algorithms"
+        "id": "urn:ngm:class:algorithm",
+        "label": "Algorithm"
       },
       {
         "id": "urn:ngm:class:computational-complexity-theory",
@@ -451,8 +451,8 @@
         "label": "Data Structures"
       },
       {
-        "id": "urn:ngm:class:database-systems",
-        "label": "Database Systems"
+        "id": "urn:ngm:class:database",
+        "label": "Database"
       },
       {
         "id": "urn:ngm:class:operating-system",
@@ -511,8 +511,8 @@
         "label": "Cybersecurity"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:software-engineering",
@@ -693,8 +693,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -904,11 +904,92 @@
     {
       "slug": "computational-complexity-theory",
       "label": "Computational Complexity Theory"
+    },
+    {
+      "slug": "mathematics",
+      "label": "Mathematics"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://plato.stanford.edu/entries/goedel/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.2307/2371045"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1112/plms/s2-42.1.230"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://plato.stanford.edu/entries/church-turing/"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.ams.org/journals/bull/1944-50-05/S0002-9904-1944-08111-1/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1073/pnas.43.2.236"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.ams.org/journals/tran/1953-074-02/S0002-9947-1953-0053041-6/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1080/00029890.1973.11993297"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1098/rspa.1985.0070"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1137/S0097539796300921"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2509.12337"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/3798129.3806376"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://wiki.bbchallenge.org/wiki/BB(6)"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://rocq-prover.org/changelog/2025-03-12-rocq-9.0"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://cacm.acm.org/research/mip-re/"
+    }
+  ]
 }

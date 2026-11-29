@@ -13,7 +13,6 @@ hasPart:
   - urn:ngm:class:etl-pipeline
   - urn:ngm:class:stream-processing
   - urn:ngm:class:batch-processing
-  - urn:ngm:class:etl-pipeline
 requires:
   - urn:ngm:class:data-integration
   - urn:ngm:class:schema-mapping
@@ -34,13 +33,11 @@ bridgesTo:
   - urn:ngm:class:federated-learning
   - urn:ngm:class:differential-privacy
   - urn:ngm:class:semantic-web
-  - urn:ngm:class:semantic-web
 uses:
   - urn:ngm:class:sql
   - urn:ngm:class:map-reduce
   - urn:ngm:class:apache-spark
   - urn:ngm:class:message-queue
-  - urn:ngm:class:mapreduce
 supports:
   - urn:ngm:class:machine-learning
   - urn:ngm:class:knowledge-graph

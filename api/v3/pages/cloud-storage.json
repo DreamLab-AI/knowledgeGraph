@@ -38,10 +38,6 @@
       {
         "id": "urn:ngm:class:file-system",
         "label": "Cloud File System"
-      },
-      {
-        "id": "urn:ngm:class:file-system",
-        "label": "Cloud File System"
       }
     ],
     "requires": [
@@ -70,10 +66,6 @@
       {
         "id": "urn:ngm:class:backup-and-recovery",
         "label": "Backup and Recovery"
-      },
-      {
-        "id": "urn:ngm:class:cloud-native-applications",
-        "label": "Cloud-Native Application"
       }
     ],
     "dependsOn": [],
@@ -429,8 +421,8 @@
         "label": "Kubernetes"
       },
       {
-        "id": "urn:ngm:class:serverless-architecture",
-        "label": "Serverless Computing"
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -481,8 +473,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       },
       {
         "id": "urn:ngm:class:cloud-native-computing-foundation",
@@ -549,8 +541,8 @@
       "label": "Asynchronous Video"
     },
     {
-      "slug": "collaborative-document-editing",
-      "label": "Collaborative Document Editing"
+      "slug": "collaborative-editing",
+      "label": "Collaborative Editing"
     },
     {
       "slug": "collaborative-whiteboard",

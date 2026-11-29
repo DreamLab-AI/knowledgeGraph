@@ -32,7 +32,7 @@ enables:
   - urn:ngm:class:social-contract
   - urn:ngm:class:legitimate-authority
 dependsOn:
-  - urn:ngm:class:community-governance-model
+  - urn:ngm:class:community-governance
   - urn:ngm:class:consensus-mechanism
   - urn:ngm:class:dispute-resolution
 bridgesTo:

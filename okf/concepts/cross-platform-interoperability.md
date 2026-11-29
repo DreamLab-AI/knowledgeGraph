@@ -24,7 +24,7 @@ dependsOn:
   - urn:ngm:class:layer-0
   - urn:ngm:class:api-standard
 implements:
-  - urn:ngm:class:ibc
+  - urn:ngm:class:inter-blockchain-communication
   - urn:ngm:class:inter-blockchain-communication
   - urn:ngm:class:light-client
 contrastsWith:
@@ -46,7 +46,7 @@ standardizedBy:
   - urn:ngm:class:w3-c-did
   - urn:ngm:class:ieee
 partOf:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:decentralised-finance
 relatedTo:
   - urn:ngm:class:oracle-network

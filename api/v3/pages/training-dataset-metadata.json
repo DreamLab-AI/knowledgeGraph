@@ -64,8 +64,8 @@
         "label": "Model Transparency"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
+        "id": "urn:ngm:class:fairness",
+        "label": "Fairness"
       },
       {
         "id": "urn:ngm:class:model-evaluation-results",
@@ -225,12 +225,12 @@
         "label": "Real-Time Inference"
       },
       {
-        "id": "urn:ngm:class:ai-model-development",
-        "label": "AI Model Development"
+        "id": "urn:ngm:class:ai-development",
+        "label": "AI Development"
       },
       {
-        "id": "urn:ngm:class:model-inference",
-        "label": "Model Inference"
+        "id": "urn:ngm:class:inference",
+        "label": "Inference"
       },
       {
         "id": "urn:ngm:class:transfer-learning",
@@ -241,8 +241,8 @@
         "label": "Cloud Computing"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       }
     ],
     "dependsOn": [
@@ -425,7 +425,7 @@
         "label": "Federated Learning"
       },
       {
-        "id": "urn:ngm:class:multi-modal-learning",
+        "id": "urn:ngm:class:multimodal-ai-architecture-learning",
         "label": "Multi-Modal Learning"
       },
       {
@@ -459,8 +459,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [

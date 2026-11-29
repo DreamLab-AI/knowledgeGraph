@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Feature Matching
 resource: urn:ngm:class:feature-matching
-domain: ai
+domain: artificial-intelligence
 description: Feature Matching is a computer vision technique that identifies and associates corresponding salient regions—keypoints and their descriptors—across two or more images or point clouds, enabling geometric relationships such as homographies, fundamental matrices, or rigid-body transformations to be estimated. Classical detectors such as SIFT, SURF, and ORB extract rotation- and scale-invariant descri
 maturity: established
 quality: 0.8
@@ -15,7 +15,7 @@ requires:
 enables:
   - urn:ngm:class:structure-from-motion
   - urn:ngm:class:visual-odometry
-  - urn:ngm:class:slam
+  - urn:ngm:class:simultaneous-localisation-and-mapping
   - urn:ngm:class:photogrammetry
   - urn:ngm:class:localisation
   - urn:ngm:class:pose-estimation

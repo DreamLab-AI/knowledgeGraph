@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Cross-domain marker for metaverse components that combine artificial intelligence capabilities with creative media applications such as generative content, procedural generation, and AI-assisted authoring.",
+  "definition": "ETSI Domain AI + Creative Media is a cross-domain marker in the vault's ETSI metaverse taxonomy. It tags standards, specifications and technical reports that concern artificial intelligence generating, transforming, labelling or governing creative media such as images, video, audio, 3D assets and avatars. It sits between ETSI Domain AI and ETSI Domain: Creative Media, and its content is mostly ETSI's AI security work, the EU transparency rules for synthetic content, provenance standards and edge deployment.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-research-area",
@@ -24,14 +24,6 @@
     {
       "id": "urn:ngm:class:etsi-domain-ai",
       "label": "ETSI Domain AI"
-    },
-    {
-      "id": "urn:ngm:class:creativemediadomain",
-      "label": "CreativeMediaDomain"
-    },
-    {
-      "id": "urn:ngm:class:computationandintelligencedomain",
-      "label": "ComputationAndIntelligenceDomain"
     }
   ],
   "entityType": "Class",
@@ -48,8 +40,8 @@
         "label": "AI Art Categorization"
       },
       {
-        "id": "urn:ngm:class:procedural-content-generation",
-        "label": "Procedural Content Generation"
+        "id": "urn:ngm:class:procedural-generation",
+        "label": "Procedural Generation"
       },
       {
         "id": "urn:ngm:class:ai-assisted-authoring",
@@ -124,10 +116,6 @@
       {
         "id": "urn:ngm:class:etsi-domain-ai",
         "label": "ETSI Domain AI"
-      },
-      {
-        "id": "urn:ngm:class:creativemediadomain",
-        "label": "CreativeMediaDomain"
       },
       {
         "id": "urn:ngm:class:generative-ai",
@@ -420,10 +408,6 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:computationandintelligencedomain",
-        "label": "ComputationAndIntelligenceDomain"
-      },
-      {
         "id": "urn:ngm:class:etsi-domain-taxonomy",
         "label": "ETSI Domain Taxonomy"
       },
@@ -542,8 +526,8 @@
         "label": "EU AI Act"
       },
       {
-        "id": "urn:ngm:class:harmonised-standards",
-        "label": "Harmonised Standards"
+        "id": "urn:ngm:class:harmonised-standard",
+        "label": "Harmonised Standard"
       },
       {
         "id": "urn:ngm:class:interoperability",
@@ -582,12 +566,12 @@
         "label": "Computational Intelligence"
       },
       {
-        "id": "urn:ngm:class:etsi-arf-010",
-        "label": "ETSI ARF 010"
-      },
-      {
         "id": "urn:ngm:class:etsi-eni-008",
         "label": "ETSI ENI 008"
+      },
+      {
+        "id": "urn:ngm:class:etsi-gr-arf-010",
+        "label": "ETSI GR ARF 010"
       }
     ]
   },
@@ -633,11 +617,137 @@
     {
       "slug": "etsi-domain-ai",
       "label": "ETSI Domain AI"
+    },
+    {
+      "slug": "synthid",
+      "label": "SynthID"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://ar5iv.labs.arxiv.org/html/2112.10752"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://etsi.org/deliver/etsi_en/304200_304299/304223/02.01.01_60/en_304223v020101p.pdf"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.etsi.org/enjoy-magazine/articles/ai-cybersecurity-standard-etsi-en-304-223/"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://www.etsi.org/deliver/etsi_tr/104100_104199/104159/01.01.01_60/tr_104159v010101p.pdf"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.etsi.org/newsroom/press-releases/2627-etsi-releases-world-leading-standard-for-securing-ai/"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=78186"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.etsi.org/technical-groups/sai/"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.twobirds.com/en/insights/2026/taking-the-eu-ai-act-to-practice-the-final-transparency-code-of-practice"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/news/commission-publishes-first-draft-code-practice-marking-and-labelling-ai-generated-content"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/code-practice-transparency-ai-generated-content"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/code-practice-ai-generated-content"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://spec.c2pa.org/specifications/specifications/2.2/explainer/Explainer.html"
+    },
+    {
+      "id": "15",
+      "rel": "standard",
+      "resource": "https://spec.c2pa.org/specifications/specifications/2.2/specs/C2PA_Specification"
+    },
+    {
+      "id": "16",
+      "rel": "standard",
+      "resource": "https://spec.c2pa.org/specifications/specifications/2.2/index.html"
+    },
+    {
+      "id": "17",
+      "rel": "standard",
+      "resource": "https://portal.etsi.org/Portals/0/TBpages/MEC/Docs/ISG_MEC_ToR_Approved_20241014.pdf"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.etsi.org/technical-groups/mec/"
+    },
+    {
+      "id": "19",
+      "rel": "standard",
+      "resource": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=73072"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/publications/report-and-impact-assessment-on-copyright-and-artificial-intelligence"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/publications/report-and-impact-assessment-on-copyright-and-artificial-intelligence/copyright-and-artificial-intelligence-impact-assessment"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://apnews.com/article/udio-suno-ai-music-universal-b90f9f5f968101ef617e41c5369da02a"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://www.reuters.com/legal/litigation/warner-music-settles-with-ai-firm-udio-plans-joint-platform-2025-11-19/"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://www.reuters.com/legal/litigation/warner-music-group-settles-copyright-case-with-suno-licensed-ai-music-2025-11-25/"
+    }
+  ]
 }

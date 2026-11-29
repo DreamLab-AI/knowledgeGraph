@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Risk specific to high-impact capabilities of general-purpose AI models with significant impact on the Union market due to reach, or actual or foreseeable negative effects on public health, safety, fundamental rights, environment, democracy, or rule of law. Under EU AI Act Article 51, models exceeding 10^25 FLOPs training compute or matching the most advanced GPAI capabilities are presumed to carry systemic risk and face enhanced obligations including adversarial testing, incident reporting, and cybersecurity protection.",
+  "definition": "Systemic risk, in the context of the EU AI Act, is a risk specific to the high-impact capabilities of general-purpose AI models that can be propagated at scale across the value chain and has a significant effect on the Union market or on public health, safety, public security, fundamental rights or society as a whole. Models presumed to carry it, chiefly those trained with more than 10^25 floating-point operations, face additional evaluation, mitigation, incident-reporting and cybersecurity duties.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-governance-and-ethics",
@@ -164,10 +164,6 @@
         "label": "AI Ethics"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
-      },
-      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
       },
@@ -186,6 +182,10 @@
       {
         "id": "urn:ngm:class:algorithmic-accountability",
         "label": "Algorithmic Accountability"
+      },
+      {
+        "id": "urn:ngm:class:algorithmic-bias",
+        "label": "Algorithmic Bias"
       }
     ],
     "requires": [
@@ -252,8 +252,8 @@
         "label": "AI Governance Framework"
       },
       {
-        "id": "urn:ngm:class:ai-transparency-framework",
-        "label": "Ai Transparency Framework"
+        "id": "urn:ngm:class:transparency",
+        "label": "Transparency"
       },
       {
         "id": "urn:ngm:class:ai-governance",
@@ -277,25 +277,120 @@
   ],
   "backlinks": [
     {
-      "slug": "ai-risks",
-      "label": "AI Risks"
+      "slug": "ai-risk",
+      "label": "AI Risk"
     },
     {
       "slug": "bitcoin-centralisation-risks",
       "label": "Bitcoin Centralisation Risks"
     },
     {
-      "slug": "fsb",
-      "label": "FSB"
+      "slug": "federal-reserve",
+      "label": "Federal Reserve"
+    },
+    {
+      "slug": "financial-stability-board",
+      "label": "Financial Stability Board"
     },
     {
       "slug": "risk-assessment",
       "label": "Risk Assessment"
+    },
+    {
+      "slug": "self-organised-criticality",
+      "label": "Self-Organised Criticality"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://code-of-practice.ai/?section=safety-security"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/guidelines-obligations-general-purpose-ai-providers"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-51"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/faq/when-general-purpose-ai-model-one-systemic-risk"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://ai-act-service-desk.ec.europa.eu/sites/default/files/2025-07/guidelines_on_the_scope_of_the_obligations_for_generalpurpose_ai_models_established_by_regulation_1cx2atxgq79us4n3x8jfgyy1qlm_118340-3.pdf"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/navigating-ai-act"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/factpages/general-purpose-ai-obligations-under-ai-act"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/questions-and-answers-code-practice-general-purpose-ai"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/General-Purpose_AI_Code_of_Practice"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1606.06565"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1802.07228"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_1714/IP_26_1714_EN.pdf"
+    },
+    {
+      "id": "15",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://cdp.cooley.com/digital-ai-omnibus-delays-key-deadlines-introduces-new-rules/"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.orrick.com/en/Insights/2026/07/EU-AI-Act-Update-Digital-Omnibus-Finalizes-8-Compliance-Changes"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/news/tackling-ai-security-risks-to-unleash-growth-and-deliver-plan-for-change"
+    }
+  ]
 }

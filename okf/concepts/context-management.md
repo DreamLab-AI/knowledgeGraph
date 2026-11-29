@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Context Management
 resource: urn:ngm:class:context-management
-domain: ai
+domain: artificial-intelligence
 description: Context management is the set of techniques for assembling, prioritising, compressing, and maintaining the information supplied to a language model within its bounded context window across a task or conversation. It governs what prompts, retrieved documents, prior turns, tool outputs, and state are placed in context, in what order, and at what fidelity, so that the model has the most relevant evid
 maturity: emerging
 quality: 0.62
@@ -32,7 +32,6 @@ supports:
 relatedTo:
   - urn:ngm:class:state-management
   - urn:ngm:class:memory-management
-  - urn:ngm:class:prompt-engineering
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

@@ -4,7 +4,7 @@ type: Class
 title: Human Feedback
 resource: urn:ngm:class:human-feedback
 domain: artificial-intelligence
-description: Information provided by human evaluators about model outputs, typically in the form of rankings, ratings, demonstrations, or corrections. Human feedback serves as the training signal for aligning AI systems with human preferences and values, enabling learning of complex objectives that are difficult to specify formally.
+description: Human feedback, in machine learning, is information that people supply about a model's outputs or behaviour, such as demonstrations, rankings, ratings or corrections, and that is used as a training or evaluation signal. It lets developers teach systems objectives that are hard to write as a formal loss function, and it underpins the alignment of large language models with human preferences, most p
 maturity: emerging
 quality: 0.72
 is-a:
@@ -39,9 +39,9 @@ relatedTo:
   - urn:ngm:class:model-performance
   - urn:ngm:class:bias-mitigation-techniques
   - urn:ngm:class:instruction-following
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:59:51Z"}
 ---
 
 # Human Feedback
 
-Information provided by human evaluators about model outputs, typically in the form of rankings, ratings, demonstrations, or corrections. Human feedback serves as the training signal for aligning AI systems with human preferences and values, enabling learning of complex objectives that are difficult to specify formally.
+Human feedback, in machine learning, is information that people supply about a model's outputs or behaviour, such as demonstrations, rankings, ratings or corrections, and that is used as a training or evaluation signal. It lets developers teach systems objectives that are hard to write as a formal loss function, and it underpins the alignment of large language models with human preferences, most prominently through reinforcement learning from human feedback.

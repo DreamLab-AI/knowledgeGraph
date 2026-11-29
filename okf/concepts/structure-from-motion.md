@@ -20,14 +20,13 @@ enables:
   - urn:ngm:class:3d-mapping
   - urn:ngm:class:augmented-reality
 contrastsWith:
-  - urn:ngm:class:slam
+  - urn:ngm:class:simultaneous-localisation-and-mapping
   - urn:ngm:class:visual-odometry
   - urn:ngm:class:lidar-scanning
 bridgesTo:
   - urn:ngm:class:digital-twin
   - urn:ngm:class:autonomous-vehicle
   - urn:ngm:class:robotics
-  - urn:ngm:class:autonomous-vehicle
 uses:
   - urn:ngm:class:computer-vision
   - urn:ngm:class:feature-detection
@@ -37,11 +36,10 @@ partOf:
   - urn:ngm:class:photogrammetry
   - urn:ngm:class:3-d-reconstruction
 relatedTo:
-  - urn:ngm:class:neural-radiance-fields
-  - urn:ngm:class:gaussian-splatting
+  - urn:ngm:class:neural-radiance-field
+  - urn:ngm:class:3-d-gaussian-splatting
   - urn:ngm:class:3-d-scene-reconstruction
   - urn:ngm:class:stereo-vision
-  - urn:ngm:class:3-d-scene-reconstruction
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

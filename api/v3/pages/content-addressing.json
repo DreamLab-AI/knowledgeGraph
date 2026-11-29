@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "The fundamental principle (R1 in ADR-013) that derives a resource's URI deterministically from its Content Hash|cryptographic content hash (SHA-256), ensuring immutability, tamper-detection, and deduplication, enabling VisionClaw Agentic Container|VisionClaw artefacts (credentials, receip...",
+  "definition": "Content addressing is a way of naming data in which the identifier is derived from the content itself, normally as a cryptographic hash of its bytes, rather than from where the content is stored. The same content therefore always yields the same identifier and any change yields a different one, which supports immutability, tamper detection and deduplication; in VisionClaw it is the basis for deriving resource URIs from a SHA-256 content hash.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:network-component",
@@ -38,10 +38,6 @@
       {
         "id": "urn:ngm:class:sha-256-hashing",
         "label": "SHA-256 Hashing"
-      },
-      {
-        "id": "urn:ngm:class:content-identifier",
-        "label": "Content Hash"
       },
       {
         "id": "urn:ngm:class:hash-minting",
@@ -84,8 +80,12 @@
         "label": "Permanent Referenceability"
       },
       {
-        "id": "urn:ngm:class:decentralised-storage",
-        "label": "Decentralised Storage"
+        "id": "urn:ngm:class:data-integrity-verification",
+        "label": "Data Integrity Verification"
+      },
+      {
+        "id": "urn:ngm:class:deduplication",
+        "label": "Deduplication"
       }
     ],
     "dependsOn": [],
@@ -101,10 +101,6 @@
       {
         "id": "urn:ngm:class:git-object-addressing",
         "label": "Git Object Addressing"
-      },
-      {
-        "id": "urn:ngm:class:content-addressed-storage",
-        "label": "Content-Addressed Storage Principles"
       }
     ],
     "contrastsWith": [],
@@ -130,7 +126,16 @@
     "supports": [],
     "standardizedBy": [],
     "partOf": [],
-    "relatedTo": []
+    "relatedTo": [
+      {
+        "id": "urn:ngm:class:ipfs",
+        "label": "IPFS"
+      },
+      {
+        "id": "urn:ngm:class:merkle-dag",
+        "label": "Merkle DAG"
+      }
+    ]
   },
   "inferredSuperClasses": [
     {
@@ -211,8 +216,24 @@
     ],
     "requires": [
       {
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
+      },
+      {
         "id": "urn:ngm:class:distributed-consensus",
         "label": "Distributed Consensus"
+      },
+      {
+        "id": "urn:ngm:class:immutability",
+        "label": "Immutability"
+      },
+      {
+        "id": "urn:ngm:class:network-node",
+        "label": "Network Node"
+      },
+      {
+        "id": "urn:ngm:class:node",
+        "label": "Node"
       },
       {
         "id": "urn:ngm:class:peer-to-peer-network",
@@ -225,22 +246,6 @@
       {
         "id": "urn:ngm:class:training-data",
         "label": "Training Data"
-      },
-      {
-        "id": "urn:ngm:class:communication-protocol",
-        "label": "Communication Protocol"
-      },
-      {
-        "id": "urn:ngm:class:identity-and-access-management",
-        "label": "Identity and Access Management"
-      },
-      {
-        "id": "urn:ngm:class:network-infrastructure",
-        "label": "Network Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:computational-infrastructure",
-        "label": "Computational Infrastructure"
       }
     ],
     "enables": [
@@ -269,12 +274,12 @@
         "label": "Internet of Things"
       },
       {
-        "id": "urn:ngm:class:cryptocurrency",
-        "label": "Cryptocurrency"
+        "id": "urn:ngm:class:blockchain-provenance",
+        "label": "Blockchain Provenance"
       },
       {
-        "id": "urn:ngm:class:decentralised-finance",
-        "label": "Decentralised Finance"
+        "id": "urn:ngm:class:cryptocurrency",
+        "label": "Cryptocurrency"
       }
     ],
     "dependsOn": [
@@ -313,11 +318,19 @@
         "label": "Recurrent Neural Network"
       },
       {
-        "id": "urn:ngm:class:transformers",
-        "label": "Transformers"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       }
     ],
     "contrastsWith": [
+      {
+        "id": "urn:ngm:class:centralised-database",
+        "label": "Centralised Database"
+      },
+      {
+        "id": "urn:ngm:class:traditional-financial-system",
+        "label": "Traditional Financial System"
+      },
       {
         "id": "urn:ngm:class:symbolic-ai",
         "label": "Symbolic AI"
@@ -337,32 +350,32 @@
         "label": "Network Infrastructure"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:ai-energy-optimisation",
         "label": "AI Energy Optimisation"
       },
       {
+        "id": "urn:ngm:class:digital-identity",
+        "label": "Digital Identity"
+      },
+      {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
       },
       {
+        "id": "urn:ngm:class:federated-learning",
+        "label": "Federated Learning"
+      },
+      {
+        "id": "urn:ngm:class:supply-chain-management",
+        "label": "Supply Chain Management"
+      },
+      {
         "id": "urn:ngm:class:telecollaboration",
         "label": "Telecollaboration"
-      },
-      {
-        "id": "urn:ngm:class:distributed-training",
-        "label": "Distributed Training"
-      },
-      {
-        "id": "urn:ngm:class:hardware-accelerator",
-        "label": "Hardware Accelerator"
-      },
-      {
-        "id": "urn:ngm:class:ai-assisted-collaboration",
-        "label": "AI-Assisted Collaboration"
       }
     ],
     "uses": [
@@ -375,28 +388,28 @@
         "label": "Network Protocol"
       },
       {
-        "id": "urn:ngm:class:decentralised-identifier",
-        "label": "Decentralised Identifier"
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
       },
       {
-        "id": "urn:ngm:class:loss-function",
-        "label": "Loss Function"
+        "id": "urn:ngm:class:cryptographic-hash",
+        "label": "Cryptographic Hash"
       },
       {
-        "id": "urn:ngm:class:model-weights",
-        "label": "Model Weights"
+        "id": "urn:ngm:class:digital-signature",
+        "label": "Digital Signature"
       },
       {
-        "id": "urn:ngm:class:conflict-free-replicated-data-type",
-        "label": "Conflict-Free Replicated Data Type"
+        "id": "urn:ngm:class:merkle-tree",
+        "label": "Merkle Tree"
       },
       {
-        "id": "urn:ngm:class:end-to-end-encryption",
-        "label": "End-to-End Encryption"
+        "id": "urn:ngm:class:peer-to-peer-network",
+        "label": "Peer-to-Peer Network"
       },
       {
-        "id": "urn:ngm:class:operational-transformation",
-        "label": "Operational Transformation"
+        "id": "urn:ngm:class:public-key-cryptography",
+        "label": "Public Key Cryptography"
       }
     ],
     "supports": [
@@ -415,6 +428,12 @@
       {
         "id": "urn:ngm:class:project-management",
         "label": "Project Management"
+      }
+    ],
+    "standardizedBy": [
+      {
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
       }
     ],
     "partOf": [
@@ -494,10 +513,6 @@
     {
       "slug": "content-addressed-storage-principles",
       "label": "Content-Addressed Storage Principles"
-    },
-    {
-      "slug": "content-hash",
-      "label": "Content Hash"
     },
     {
       "slug": "content-hash",
@@ -658,5 +673,17 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "ipfs-cid-spec",
+      "rel": "standard",
+      "resource": "https://specs.ipfs.tech/cid/"
+    },
+    {
+      "id": "ipfs-docs-cids",
+      "rel": "reference",
+      "resource": "https://docs.ipfs.tech/concepts/content-addressing/"
+    }
+  ]
 }

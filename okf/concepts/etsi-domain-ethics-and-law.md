@@ -4,7 +4,7 @@ type: Class
 title: "ETSI Domain: Ethics & Law"
 resource: urn:ngm:class:etsi-domain-ethics-and-law
 domain: artificial-intelligence
-description: Domain marker for ETSI metaverse categorisation covering ical frameworks, legal compliance, regulatory requirements, and responsible governance structures for virtual environments.
+description: "ETSI Domain: Ethics & Law is the category in a metaverse taxonomy that groups the ethical principles, statutory obligations and regulatory machinery governing immersive, persistent virtual environments. It covers data protection, platform regulation, AI regulation, digital identity, digital-asset rules, rights management and governance standards, treating them as design requirements for extended-r"
 maturity: established
 quality: 0.35
 is-a:
@@ -13,9 +13,6 @@ is-a:
 hasPart:
   - urn:ngm:class:ethical-framework
   - urn:ngm:class:legal-compliance
-  - urn:ngm:class:regulatory-compliance
-  - urn:ngm:class:digital-rights-management
-  - urn:ngm:class:ethical-frameworks
   - urn:ngm:class:regulatory-compliance
   - urn:ngm:class:digital-rights-management
   - urn:ngm:class:content-moderation-standards
@@ -52,8 +49,8 @@ bridgesTo:
   - urn:ngm:class:blockchain
 uses:
   - urn:ngm:class:blockchain
-  - urn:ngm:class:smart-contracts
-  - urn:ngm:class:audit-trails
+  - urn:ngm:class:smart-contract
+  - urn:ngm:class:audit-trail
   - urn:ngm:class:compliance-monitoring
 supports:
   - urn:ngm:class:ai-governance
@@ -73,9 +70,9 @@ relatedTo:
   - urn:ngm:class:extended-reality
   - urn:ngm:class:ai-safety
   - urn:ngm:class:explainability
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:47:38Z"}
 ---
 
 # ETSI Domain: Ethics & Law
 
-Domain marker for ETSI metaverse categorisation covering ical frameworks, legal compliance, regulatory requirements, and responsible governance structures for virtual environments.
+ETSI Domain: Ethics & Law is the category in a metaverse taxonomy that groups the ethical principles, statutory obligations and regulatory machinery governing immersive, persistent virtual environments. It covers data protection, platform regulation, AI regulation, digital identity, digital-asset rules, rights management and governance standards, treating them as design requirements for extended-reality and metaverse platforms rather than as afterthoughts to the technology.

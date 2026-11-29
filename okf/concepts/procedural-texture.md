@@ -9,13 +9,12 @@ maturity: established
 quality: 0.35
 is-a:
   - urn:ngm:class:sc-display-and-rendering
-  - urn:ngm:class:render-pipeline
+  - urn:ngm:class:rendering-pipeline
 hasPart:
   - urn:ngm:class:noise-function
   - urn:ngm:class:shader
   - urn:ngm:class:parameter-set
   - urn:ngm:class:pattern-generator
-  - urn:ngm:class:shader
 requires:
   - urn:ngm:class:shader
   - urn:ngm:class:gpu-shader
@@ -27,7 +26,7 @@ enables:
   - urn:ngm:class:resolution-independent-graphics
   - urn:ngm:class:procedural-materials
 dependsOn:
-  - urn:ngm:class:graphics-processing-unit
+  - urn:ngm:class:gpu
   - urn:ngm:class:shader-language
 partOf:
   - urn:ngm:class:material-system

@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "The continuous or periodic involvement of competent human actors in the governance, development, deployment, and operation of artificial intelligence systems, exercising meaningful control, judgment, and intervention capabilities to ensure AI system decisions and actions remain aligned with human values, ethical principles, legal requirements, and intended purposes, with particular emphasis on preventing, detecting, and correcting harmful or inappropriate AI behaviours through informed human decision-making authority.",
+  "definition": "Human oversight is the arrangement by which competent people retain real authority over an artificial intelligence system: they can understand its behaviour, monitor it, interpret its outputs, and decide to override, interrupt or stop it. It is a design and organisational requirement rather than a single technique, and it now appears in binding law, voluntary frameworks and management standards for AI.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-governance",
@@ -261,6 +261,10 @@
         "label": "Trustworthy AI"
       },
       {
+        "id": "urn:ngm:class:regulatory-compliance",
+        "label": "Regulatory Compliance"
+      },
+      {
         "id": "urn:ngm:class:resource-management",
         "label": "Resource Management"
       },
@@ -283,10 +287,6 @@
       {
         "id": "urn:ngm:class:artificial-intelligence",
         "label": "Artificial Intelligence"
-      },
-      {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
       }
     ],
     "dependsOn": [
@@ -341,6 +341,10 @@
         "label": "Smart Contract"
       },
       {
+        "id": "urn:ngm:class:ai-governance",
+        "label": "AI Governance"
+      },
+      {
         "id": "urn:ngm:class:ai-governance-and-ethics",
         "label": "AI Governance and Ethics"
       },
@@ -359,10 +363,12 @@
       {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
-      },
+      }
+    ],
+    "uses": [
       {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -417,8 +423,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -439,20 +445,20 @@
         "label": "Risk Management"
       },
       {
+        "id": "urn:ngm:class:ai-governance",
+        "label": "AI Governance"
+      },
+      {
         "id": "urn:ngm:class:change-management",
         "label": "Change Management"
       },
       {
-        "id": "urn:ngm:class:enterprise-architecture",
-        "label": "Enterprise Architecture"
+        "id": "urn:ngm:class:corporate-governance",
+        "label": "Corporate Governance"
       },
       {
-        "id": "urn:ngm:class:regulatory-compliance",
-        "label": "Regulatory Compliance"
-      },
-      {
-        "id": "urn:ngm:class:compliance-monitoring",
-        "label": "Compliance Monitoring"
+        "id": "urn:ngm:class:data-governance",
+        "label": "Data Governance"
       }
     ]
   },
@@ -520,6 +526,10 @@
       "label": "AI Agent Coordination"
     },
     {
+      "slug": "ai-alignment",
+      "label": "AI Alignment"
+    },
+    {
       "slug": "ai-deployment",
       "label": "AI Deployment"
     },
@@ -564,8 +574,8 @@
       "label": "Action Executor"
     },
     {
-      "slug": "agents",
-      "label": "Agents"
+      "slug": "agent",
+      "label": "Agent"
     },
     {
       "slug": "ai-governance-principle",
@@ -574,10 +584,6 @@
     {
       "slug": "algorithmic-accountability",
       "label": "Algorithmic Accountability"
-    },
-    {
-      "slug": "alignment",
-      "label": "Alignment"
     },
     {
       "slug": "asia-pacific-regulation",
@@ -616,17 +622,123 @@
       "label": "Internal AI Harness"
     },
     {
+      "slug": "manual-control",
+      "label": "Manual Control"
+    },
+    {
+      "slug": "opaque-ai",
+      "label": "Opaque AI"
+    },
+    {
+      "slug": "process-isolation",
+      "label": "Process Isolation"
+    },
+    {
       "slug": "responsible-ai",
       "label": "Responsible AI"
     },
     {
       "slug": "safety-and-alignment",
       "label": "Safety and alignment"
+    },
+    {
+      "slug": "source-attribution",
+      "label": "Source Attribution"
+    },
+    {
+      "slug": "supervised-automation",
+      "label": "Supervised Automation"
+    },
+    {
+      "slug": "unregulated-deployment",
+      "label": "Unregulated Deployment"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1177/0018720810376055"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-14"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-26"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/ai-literacy-questions-answers"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/news/ai-omnibus-enters-force"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://nvlpubs.nist.gov/nistpubs/ai/nist.ai.100-1.pdf"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://airc.nist.gov/airmf-resources/playbook/govern/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://airc.nist.gov/airmf-resources/playbook/map/"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/81230.html"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://www.unesco.org/en/artificial-intelligence/recommendation-ethics"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/j.clsr.2022.105681"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11614927/"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://al-kindipublisher.com/index.php/jcsts/article/download/13643/12369/36770"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://doi.org/10.2139/ssrn.5147196"
+    }
+  ]
 }

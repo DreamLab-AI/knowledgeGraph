@@ -15,7 +15,6 @@ hasPart:
   - urn:ngm:class:fluid-simulation
   - urn:ngm:class:collision-detection
   - urn:ngm:class:constraint-solver
-  - urn:ngm:class:soft-body-dynamics
 requires:
   - urn:ngm:class:numerical-integration
   - urn:ngm:class:spatial-data-structure
@@ -32,7 +31,6 @@ bridgesTo:
   - urn:ngm:class:neural-physics
 uses:
   - urn:ngm:class:finite-element-analysis
-  - urn:ngm:class:finite-element-analysis
   - urn:ngm:class:smoothed-particle-hydrodynamics
 supports:
   - urn:ngm:class:robot-learning
@@ -44,7 +42,7 @@ relatedTo:
   - urn:ngm:class:3-d-rendering
   - urn:ngm:class:animation
   - urn:ngm:class:scientific-computing
-  - urn:ngm:class:real-time-systems
+  - urn:ngm:class:real-time
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

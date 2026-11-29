@@ -62,8 +62,8 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:procedural-content-generation",
-        "label": "Procedural Content Generation"
+        "id": "urn:ngm:class:procedural-generation",
+        "label": "Procedural Generation"
       }
     ]
   },
@@ -180,8 +180,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",

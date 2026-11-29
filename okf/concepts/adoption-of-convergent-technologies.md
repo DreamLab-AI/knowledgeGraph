@@ -4,7 +4,7 @@ type: Class
 title: Adoption of Convergent Technologies
 resource: urn:ngm:class:adoption-of-convergent-technologies
 domain: artificial-intelligence
-description: Adoption of Convergent Technologies is the socio-technical process by which enterprises, governments, consumers and communities progressively integrate interoperating stacks of mutually reinforcing deep-technology families — artificial intelligence (including foundation models, generative AI and ...
+description: Adoption of convergent technologies is the socio-technical process by which organisations, sectors and governments take up interdependent stacks of technologies, typically artificial intelligence combined with sensing, connectivity, distributed ledgers, extended reality and biotechnology, so that the combined system delivers capabilities no single component could. It is shaped by integration effor
 maturity: established
 quality: 0.52
 is-a:
@@ -24,17 +24,15 @@ hasPart:
   - urn:ngm:class:iot-adoption
   - urn:ngm:class:biotech-commercialisation
   - urn:ngm:class:convergence-readiness-assessment
-  - urn:ngm:class:technology-stack
   - urn:ngm:class:skills-transition-programme
 requires:
   - urn:ngm:class:ai-talent
   - urn:ngm:class:change-management
-  - urn:ngm:class:data-governance-framework
+  - urn:ngm:class:data-governance
   - urn:ngm:class:executive-sponsorship
   - urn:ngm:class:interoperability-standard
   - urn:ngm:class:regulatory-clarity
   - urn:ngm:class:digital-infrastructure
-  - urn:ngm:class:interoperability-standards
   - urn:ngm:class:investment-capital
 enables:
   - urn:ngm:class:autonomous-system
@@ -45,9 +43,6 @@ enables:
   - urn:ngm:class:precision-medicine
   - urn:ngm:class:productivity-multiplier-effects
   - urn:ngm:class:digital-physical-integration
-  - urn:ngm:class:autonomous-system
-  - urn:ngm:class:decentralised-application
-  - urn:ngm:class:immersive-collaboration
 dependsOn:
   - urn:ngm:class:5-g-network
   - urn:ngm:class:cloud-computing
@@ -65,7 +60,6 @@ implements:
   - urn:ngm:class:technology-acceptance-model
   - urn:ngm:class:toe-framework
   - urn:ngm:class:utaut
-  - urn:ngm:class:nbic-convergence
 contrastsWith:
   - urn:ngm:class:siloed-technology-adoption
   - urn:ngm:class:sequential-technology-rollout
@@ -94,25 +88,22 @@ supports:
   - urn:ngm:class:sustainable-development-goals
   - urn:ngm:class:future-of-work-transition
   - urn:ngm:class:public-sector-modernisation
-  - urn:ngm:class:climate-tech
 standardizedBy:
   - urn:ngm:class:do-ra
   - urn:ngm:class:gdpr
   - urn:ngm:class:hl7-fhir
-  - urn:ngm:class:iso-iec-42001-ai-management-system
+  - urn:ngm:class:iso-iec-42001
   - urn:ngm:class:matter-protocol
   - urn:ngm:class:uk-ai-opportunities-action-plan
   - urn:ngm:class:eu-ai-act
   - urn:ngm:class:open-xr
-  - urn:ngm:class:iso-iec-42001-ai-management-system
-  - urn:ngm:class:matter-protocol
   - urn:ngm:class:ieee-p2510
 relatedTo:
   - urn:ngm:class:digital-sovereignty
   - urn:ngm:class:fourth-industrial-revolution
   - urn:ngm:class:platform-economy
   - urn:ngm:class:ai-adoption
-  - urn:ngm:class:ai-risks
+  - urn:ngm:class:ai-risk
   - urn:ngm:class:algorithmic-bias-and-variance
   - urn:ngm:class:carbon-credit-tracking
   - urn:ngm:class:carbon-footprint-measurement
@@ -120,9 +111,9 @@ relatedTo:
   - urn:ngm:class:web3
   - urn:ngm:class:technology-governance
   - urn:ngm:class:skills-gap
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:47:38Z"}
 ---
 
 # Adoption of Convergent Technologies
 
-Adoption of Convergent Technologies is the socio-technical process by which enterprises, governments, consumers and communities progressively integrate interoperating stacks of mutually reinforcing deep-technology families — artificial intelligence (including foundation models, generative AI and ...
+Adoption of convergent technologies is the socio-technical process by which organisations, sectors and governments take up interdependent stacks of technologies, typically artificial intelligence combined with sensing, connectivity, distributed ledgers, extended reality and biotechnology, so that the combined system delivers capabilities no single component could. It is shaped by integration effort, skills, standards and regulation as much as by engineering.

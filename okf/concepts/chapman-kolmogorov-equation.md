@@ -3,8 +3,8 @@ okf_version: "0.2"
 type: Class
 title: Chapman-Kolmogorov Equation
 resource: urn:ngm:class:chapman-kolmogorov-equation
-domain: ai
-description: The Chapman-Kolmogorov Equation is a fundamental identity in probability theory and stochastic processes that expresses the consistency condition for transition probabilities of a Markov chain or continuous stochastic process. It states that the probability of moving from state i to state j in n+m steps equals the sum over all intermediate states k of the product of the n-step and m-step transitio
+domain: artificial-intelligence
+description: "The Chapman-Kolmogorov equation is the consistency identity that defines how transition probabilities of a Markov process compose over time: the probability of moving from one state to another over a long interval equals the sum, or integral, over all intermediate states of the probabilities for the two sub-intervals. For finite chains it reduces to multiplying transition matrices. It underlies th"
 maturity: mature
 quality: 0.8
 is-a:
@@ -115,14 +115,14 @@ relatedTo:
   - urn:ngm:class:stan
   - urn:ngm:class:pymc
   - urn:ngm:class:numpyro
-  - urn:ngm:class:huggingface-diffusers
+  - urn:ngm:class:hugging-face-diffusers
   - urn:ngm:class:pyemma
   - urn:ngm:class:filterpy
   - urn:ngm:class:rllib
   - urn:ngm:class:stable-baselines3
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:59:51Z"}
 ---
 
 # Chapman-Kolmogorov Equation
 
-The Chapman-Kolmogorov Equation is a fundamental identity in probability theory and stochastic processes that expresses the consistency condition for transition probabilities of a Markov chain or continuous stochastic process. It states that the probability of moving from state i to state j in n+m steps equals the sum over all intermediate states k of the product of the n-step and m-step transition probabilities. This equation is the cornerstone of Markov chain analysis and underlies key algorithms in machine learning, Bayesian inference, and diffusion modelling.
+The Chapman-Kolmogorov equation is the consistency identity that defines how transition probabilities of a Markov process compose over time: the probability of moving from one state to another over a long interval equals the sum, or integral, over all intermediate states of the probabilities for the two sub-intervals. For finite chains it reduces to multiplying transition matrices. It underlies the forward and backward equations of diffusion theory and much of modern probabilistic computation.

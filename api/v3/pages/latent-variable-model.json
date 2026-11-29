@@ -217,8 +217,8 @@
         "label": "Automatic Differentiation"
       },
       {
-        "id": "urn:ngm:class:computational-graph",
-        "label": "Computational Graph"
+        "id": "urn:ngm:class:computation-graph",
+        "label": "Computation Graph"
       },
       {
         "id": "urn:ngm:class:measure-theory",
@@ -301,8 +301,8 @@
         "label": "Information Theory"
       },
       {
-        "id": "urn:ngm:class:stochastic-processes",
-        "label": "Stochastic Processes"
+        "id": "urn:ngm:class:stochastic-process",
+        "label": "Stochastic Process"
       },
       {
         "id": "urn:ngm:class:conditional-probability",
@@ -403,16 +403,16 @@
         "label": "Minimum Description Length"
       },
       {
+        "id": "urn:ngm:class:artificial-intelligence",
+        "label": "Artificial Intelligence"
+      },
+      {
+        "id": "urn:ngm:class:c2-pa",
+        "label": "C2PA"
+      },
+      {
         "id": "urn:ngm:class:content-creation",
         "label": "Content Creation"
-      },
-      {
-        "id": "urn:ngm:class:synthetic-data",
-        "label": "Synthetic Data"
-      },
-      {
-        "id": "urn:ngm:class:association-rule-learning",
-        "label": "Association Rule Learning"
       }
     ],
     "uses": [
@@ -433,8 +433,8 @@
         "label": "Hamiltonian Monte Carlo"
       },
       {
-        "id": "urn:ngm:class:normalising-flows",
-        "label": "Normalising Flows"
+        "id": "urn:ngm:class:normalising-flow",
+        "label": "Normalising Flow"
       },
       {
         "id": "urn:ngm:class:particle-filter",
@@ -445,8 +445,8 @@
         "label": "Variational Autoencoder"
       },
       {
-        "id": "urn:ngm:class:variational-autoencoders",
-        "label": "Variational Autoencoders"
+        "id": "urn:ngm:class:knowledge-representation",
+        "label": "Knowledge Representation"
       }
     ],
     "supports": [
@@ -549,28 +549,28 @@
         "label": "Gaussian Process"
       },
       {
-        "id": "urn:ngm:class:normalising-flows",
-        "label": "Normalising Flows"
+        "id": "urn:ngm:class:normalising-flow",
+        "label": "Normalising Flow"
+      },
+      {
+        "id": "urn:ngm:class:probabilistic-modelling",
+        "label": "Probabilistic Modelling"
+      },
+      {
+        "id": "urn:ngm:class:probability-distribution",
+        "label": "Probability Distribution"
       },
       {
         "id": "urn:ngm:class:score-based-diffusion",
         "label": "Score-Based Diffusion"
-      },
-      {
-        "id": "urn:ngm:class:uncertainty-quantification",
-        "label": "Uncertainty Quantification"
-      },
-      {
-        "id": "urn:ngm:class:ai-application",
-        "label": "AI Application"
       }
     ]
   },
   "wikilinks": [],
   "backlinks": [
     {
-      "slug": "diffusion-models",
-      "label": "Diffusion Models"
+      "slug": "diffusion-model",
+      "label": "Diffusion Model"
     }
   ],
   "reviewBinding": {

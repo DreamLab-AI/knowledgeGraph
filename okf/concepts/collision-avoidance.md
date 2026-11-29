@@ -16,7 +16,6 @@ requires:
   - urn:ngm:class:real-time-processing
   - urn:ngm:class:sensor-fusion
   - urn:ngm:class:obstacle-detection
-  - urn:ngm:class:rb-0090-emergency-stop
 enables:
   - urn:ngm:class:autonomous-navigation
   - urn:ngm:class:safe-human-robot-proximity
@@ -38,7 +37,7 @@ standardizedBy:
 partOf:
   - urn:ngm:class:safety-system
   - urn:ngm:class:motion-control
-  - urn:ngm:class:advanced-driver-assistance-system
+  - urn:ngm:class:adas
 relatedTo:
   - urn:ngm:class:functional-safety
   - urn:ngm:class:orbital-debris

@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Proprietary Video denotes the class of video coding formats, digital rights management (DRM) systems, adaptive bitrate streaming protocols, and broadcast transmission standards whose specification, licensing, or enforcement mechanism is controlled by a corporation, patent pool, or standards body ...",
+  "definition": "Proprietary Video is the layered stack of video coding formats, content-protection (DRM) systems, streaming protocols and broadcast standards whose use depends on patent licences, vendor certification or contractual compliance rather than on freely implementable specifications. It spans codecs such as H.264, HEVC and VVC, the Widevine, FairPlay and PlayReady DRM systems, and broadcast systems such as ATSC 3.0, and is contrasted with royalty-free alternatives such as AV1.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:infra-network-and-comms",
@@ -166,8 +166,8 @@
         "label": "Hardware and Edge"
       },
       {
-        "id": "urn:ngm:class:patent",
-        "label": "Patent Licensing"
+        "id": "urn:ngm:class:key-management-system",
+        "label": "Key Management System"
       }
     ],
     "enables": [
@@ -208,12 +208,8 @@
         "label": "Over The Top Streaming"
       },
       {
-        "id": "urn:ngm:class:advertising",
-        "label": "Addressable Advertising"
-      },
-      {
-        "id": "urn:ngm:class:low-latency",
-        "label": "Low Latency Streaming"
+        "id": "urn:ngm:class:adaptive-bitrate-streaming",
+        "label": "Adaptive Bitrate Streaming"
       }
     ],
     "dependsOn": [
@@ -268,18 +264,6 @@
         "label": "MPEG Standards"
       },
       {
-        "id": "urn:ngm:class:itu-t",
-        "label": "ITU-T Standards"
-      },
-      {
-        "id": "urn:ngm:class:iso-iec",
-        "label": "ISO IEC Standards"
-      },
-      {
-        "id": "urn:ngm:class:etsi",
-        "label": "ETSI Standards"
-      },
-      {
         "id": "urn:ngm:class:atsc-standards",
         "label": "ATSC Standards"
       },
@@ -314,8 +298,8 @@
         "label": "WebRTC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       },
       {
         "id": "urn:ngm:class:royalty-free-codecs",
@@ -373,14 +357,6 @@
         "label": "Hardware and Edge"
       },
       {
-        "id": "urn:ngm:class:av1-codec",
-        "label": "AV1"
-      },
-      {
-        "id": "urn:ngm:class:vp9-codec",
-        "label": "VP9"
-      },
-      {
         "id": "urn:ngm:class:fmp4",
         "label": "fMP4"
       }
@@ -415,10 +391,6 @@
         "label": "Amazon Prime Video"
       },
       {
-        "id": "urn:ngm:class:apple-inc-technology-corporation",
-        "label": "Apple TV Plus"
-      },
-      {
         "id": "urn:ngm:class:bbc-iplayer",
         "label": "BBC iPlayer"
       },
@@ -433,14 +405,6 @@
       {
         "id": "urn:ngm:class:bt-sport",
         "label": "BT Sport"
-      },
-      {
-        "id": "urn:ngm:class:youtube",
-        "label": "YouTube"
-      },
-      {
-        "id": "urn:ngm:class:regulatory-frameworks",
-        "label": "Regulatory Frameworks"
       }
     ],
     "standardizedBy": [
@@ -504,10 +468,6 @@
         "label": "Advertising and Marketing"
       },
       {
-        "id": "urn:ngm:class:content-delivery-network",
-        "label": "Content Delivery Network"
-      },
-      {
         "id": "urn:ngm:class:digital-cinema",
         "label": "Digital Cinema"
       },
@@ -542,10 +502,6 @@
       {
         "id": "urn:ngm:class:streaming-services",
         "label": "Streaming Services"
-      },
-      {
-        "id": "urn:ngm:class:regulatory-frameworks",
-        "label": "Regulatory Frameworks"
       }
     ]
   },
@@ -650,8 +606,16 @@
         "label": "Load Balancing"
       },
       {
+        "id": "urn:ngm:class:network-infrastructure",
+        "label": "Network Infrastructure"
+      },
+      {
         "id": "urn:ngm:class:origin-server",
         "label": "Origin Server"
+      },
+      {
+        "id": "urn:ngm:class:storage-systems",
+        "label": "Storage Systems"
       },
       {
         "id": "urn:ngm:class:transport-layer-security",
@@ -660,14 +624,6 @@
       {
         "id": "urn:ngm:class:digital-watermarking",
         "label": "Digital Watermarking"
-      },
-      {
-        "id": "urn:ngm:class:license-management",
-        "label": "License Management"
-      },
-      {
-        "id": "urn:ngm:class:public-key-infrastructure",
-        "label": "Public Key Infrastructure"
       }
     ],
     "enables": [
@@ -688,23 +644,35 @@
         "label": "DDoS Mitigation"
       },
       {
+        "id": "urn:ngm:class:ddos-protection",
+        "label": "DDoS Protection"
+      },
+      {
         "id": "urn:ngm:class:edge-computing",
         "label": "Edge Computing"
       },
       {
+        "id": "urn:ngm:class:geographic-redundancy",
+        "label": "Geographic Redundancy"
+      },
+      {
         "id": "urn:ngm:class:latency",
         "label": "Latency"
-      },
-      {
-        "id": "urn:ngm:class:origin-offload",
-        "label": "Origin Offload"
-      },
-      {
-        "id": "urn:ngm:class:serverless-architecture",
-        "label": "Serverless Edge Compute"
       }
     ],
     "dependsOn": [
+      {
+        "id": "urn:ngm:class:data-centre",
+        "label": "Data Centre"
+      },
+      {
+        "id": "urn:ngm:class:internet-service-provider",
+        "label": "Internet Service Provider"
+      },
+      {
+        "id": "urn:ngm:class:network-protocol",
+        "label": "Network Protocol"
+      },
       {
         "id": "urn:ngm:class:information-asymmetry",
         "label": "Information Asymmetry"
@@ -714,12 +682,16 @@
         "label": "Rule of Law"
       },
       {
-        "id": "urn:ngm:class:power-infrastructure",
-        "label": "Power Infrastructure"
+        "id": "urn:ngm:class:bandwidth-adaptation",
+        "label": "Bandwidth Adaptation"
       },
       {
-        "id": "urn:ngm:class:telecommunications-infrastructure",
-        "label": "Telecommunications Infrastructure"
+        "id": "urn:ngm:class:latency",
+        "label": "Latency"
+      },
+      {
+        "id": "urn:ngm:class:optical-fibre",
+        "label": "Optical Fibre"
       }
     ],
     "implements": [
@@ -758,14 +730,18 @@
         "label": "Application Layer"
       },
       {
-        "id": "urn:ngm:class:overlay-network",
-        "label": "Overlay Network"
+        "id": "urn:ngm:class:compute-infrastructure",
+        "label": "Compute Infrastructure"
       }
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
+      },
+      {
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:edge-inference",
@@ -790,10 +766,6 @@
       {
         "id": "urn:ngm:class:metaverse",
         "label": "Metaverse"
-      },
-      {
-        "id": "urn:ngm:class:ai-governance-and-ethics",
-        "label": "AI Governance and Ethics"
       }
     ],
     "uses": [
@@ -836,8 +808,8 @@
         "label": "Cloud Infrastructure"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:scalability-pattern",
@@ -874,8 +846,8 @@
         "label": "OECD Principles on AI"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       },
       {
         "id": "urn:ngm:class:3-gpp",
@@ -902,6 +874,10 @@
       {
         "id": "urn:ngm:class:internet-infrastructure",
         "label": "Internet Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:network-infrastructure",
+        "label": "Network Infrastructure"
       },
       {
         "id": "urn:ngm:class:digital-infrastructure",
@@ -938,8 +914,8 @@
         "label": "Caching"
       },
       {
-        "id": "urn:ngm:class:content-delivery-network-cdn",
-        "label": "Content Delivery Network (CDN)"
+        "id": "urn:ngm:class:http-caching",
+        "label": "HTTP Caching"
       }
     ]
   },
@@ -1371,5 +1347,182 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://www.itu.int/rec/T-REC-H.264"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://www.itu.int/rec/T-REC-H.265"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.openh264.org/faq.html"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.streamingmediaglobal.com/Articles/Editorial/Featured-Articles/Decoding-the-Landscape-Recent-Developments-in-Video-Codec-Licensing-164043.aspx"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.streamingmedia.com/Articles/Editorial/Featured-Articles/The-State-of-Video-Codecs-2023-158116.aspx"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.streamingmediaglobal.com/Articles/ReadArticle.aspx?ArticleID=163440"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.via-la.com/licensing-programs/hevc-vvc/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://streaminglearningcenter.com/articles/what-the-access-advance-via-la-deal-doesnt-change-about-codec-adoption.html"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.afp.com/en/infos/access-advance-announces-hevc-advance-and-vvc-advance-pricing-through-2030"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.itu.int/en/mediacentre/Pages/pr13-2020-New-Versatile-Video-coding-standard-video-compression.aspx"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.mpegstandards.org/wp-content/uploads/2020/07/w19387_PR.pdf"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.itu.int/en/ITU-T/studygroups/2017-2020/16/Pages/results-2006.aspx"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.streamingmediaglobal.com/Articles/ReadArticle.aspx?ArticleID=173874"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://lumenci.com/blogs/hevc-vs-av1-vs-vvc-royalties-licensing-risk/"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.afp.com/ar/node/3834968"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.nokia.com/newsroom/nokia-and-amazon-sign-patent-agreement/"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.juve-patent.com/cases/nokia-and-amazon-sign-agreement-settling-global-patent-dispute/"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://caselaw.nationalarchives.gov.uk/uksc/2020/37/press-summary"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.tvbeurope.com/business/european-union-closes-investigation-into-alliance-for-open-media-licensing-policy"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.reuters.com/technology/eu-antitrust-regulators-drop-probe-into-tech-groups-video-licensing-policy-2023-05-23/"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.broadbandtvnews.com/2025/12/05/netflix-says-av1-now-powers-30-of-its-streaming/"
+    },
+    {
+      "id": "22",
+      "rel": "standard",
+      "resource": "https://av2.aomedia.org/"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://aomedia.org/press%20releases/AOMedia-Rapid-AV2-Adoption-Across-the-Video-Ecosystem/"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://bitmovin.com/blog/blog-dolby-vision-profile-10-av1"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://bitmovin.com/blog/av1-and-vp9-device-compatibility/"
+    },
+    {
+      "id": "26",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/encrypted-media/"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://www.forasoft.com/learn/ott/articles-ott/eme-browser-drm-stack"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://bunny.net/docs/stream/widevine-security-levels"
+    },
+    {
+      "id": "29",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc8216"
+    },
+    {
+      "id": "30",
+      "rel": "standard",
+      "resource": "https://www.atsc.org/atsc-documents/type/3-0-standards/"
+    },
+    {
+      "id": "31",
+      "rel": "standard",
+      "resource": "https://www.atsc.org/wp-content/uploads/2026/09/A362-2026-09-RP-DRM.pdf"
+    },
+    {
+      "id": "32",
+      "rel": "standard",
+      "resource": "https://www.hbbtv.org/resource-library/specifications/"
+    },
+    {
+      "id": "33",
+      "rel": "reference",
+      "resource": "https://www.ofcom.org.uk/tv-radio-and-on-demand/public-service-broadcasting/future-of-tv-distribution"
+    },
+    {
+      "id": "34",
+      "rel": "reference",
+      "resource": "https://www.streamingmedia.com/Articles/ReadArticle.aspx?ArticleID=161116"
+    },
+    {
+      "id": "35",
+      "rel": "reference",
+      "resource": "https://nabpilot.org/hevc-advance-revises-royalties-to-remove-most-broadcaster-licensing-fees/"
+    }
+  ]
 }

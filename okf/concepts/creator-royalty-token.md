@@ -14,8 +14,6 @@ hasPart:
   - urn:ngm:class:ownership-record
   - urn:ngm:class:revenue-distribution
   - urn:ngm:class:smart-royalty-contract
-  - urn:ngm:class:smart-royalty-contract
-  - urn:ngm:class:revenue-distribution
   - urn:ngm:class:ip-rights-metadata
 requires:
   - urn:ngm:class:blockchain
@@ -26,7 +24,6 @@ enables:
   - urn:ngm:class:royalty-distribution
   - urn:ngm:class:creator-compensation
   - urn:ngm:class:revenue-sharing
-  - urn:ngm:class:royalty-distribution
   - urn:ngm:class:ip-monetization
   - urn:ngm:class:fan-investment
 dependsOn:
@@ -34,7 +31,7 @@ dependsOn:
   - urn:ngm:class:payment-gateway
   - urn:ngm:class:revenue-monitoring-service
 bridgesTo:
-  - urn:ngm:class:ai-agent-system
+  - urn:ngm:class:ai-agent
 partOf:
   - urn:ngm:class:creator-economy
   - urn:ngm:class:virtual-economy

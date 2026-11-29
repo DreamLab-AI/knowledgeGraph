@@ -11,7 +11,7 @@ is-a:
   - urn:ngm:class:sc-display-and-rendering
 hasPart:
   - urn:ngm:class:spatial-audio
-  - urn:ngm:class:immersive-audio-technology
+  - urn:ngm:class:immersive-audio
 enables:
   - urn:ngm:class:virtual-presence
   - urn:ngm:class:voice-interaction

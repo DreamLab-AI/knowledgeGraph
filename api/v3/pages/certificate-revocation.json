@@ -32,7 +32,7 @@
         "label": "Certificate Revocation List"
       },
       {
-        "id": "urn:ngm:class:ocsp",
+        "id": "urn:ngm:class:online-certificate-status-protocol",
         "label": "OCSP"
       }
     ],
@@ -97,10 +97,6 @@
       {
         "id": "urn:ngm:class:rfc-5280",
         "label": "RFC 5280"
-      },
-      {
-        "id": "urn:ngm:class:x-509-certificate",
-        "label": "X.509"
       }
     ],
     "partOf": [],
@@ -344,6 +340,12 @@
         "label": "Data"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:regulatory-compliance",
@@ -392,8 +394,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -433,6 +435,10 @@
   },
   "wikilinks": [],
   "backlinks": [
+    {
+      "slug": "credential-management",
+      "label": "Credential Management"
+    },
     {
       "slug": "non-repudiation",
       "label": "Non-Repudiation"

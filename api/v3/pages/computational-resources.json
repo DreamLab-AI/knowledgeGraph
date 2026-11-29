@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Computational Resources denotes the aggregate hardware and software infrastructure \u2014 encompassing processors (CPUs, GPUs, NPUs, TPUs), memory hierarchies, storage systems, network fabrics, and associated middleware \u2014 that a computing system makes available to execute workloads. The capacity, performance characteristics, and allocation policies of these resources determine achievable throughput, latency, and quality of service across application domains from real-time simulation and AI inference to distributed data processing. Resource management disciplines \u2014 including scheduling, load balancing, virtualisation, and power efficiency \u2014 govern how competing workloads share finite physical capacity, making computational resources a foundational abstraction in systems design and infrastructure planning.",
+  "definition": "Computational resources are the processors, memory, storage, networking and supporting software that a computing system makes available for executing workloads. They are finite and heterogeneous, so throughput, latency and cost depend on how well the different components are matched to a workload and how competing jobs are scheduled onto them. The term covers a single laptop, a hyperscale data centre and a national supercomputer, and in the 2020s it also names the scarce input to training artificial intelligence models.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:infrastructure",
@@ -36,8 +36,8 @@
         "label": "Central Processing Unit"
       },
       {
-        "id": "urn:ngm:class:graphics-processing-unit",
-        "label": "Graphics Processing Unit"
+        "id": "urn:ngm:class:gpu",
+        "label": "GPU"
       },
       {
         "id": "urn:ngm:class:memory-subsystem",
@@ -54,10 +54,6 @@
       {
         "id": "urn:ngm:class:neural-processing-unit",
         "label": "Neural Processing Unit"
-      },
-      {
-        "id": "urn:ngm:class:storage-systems",
-        "label": "Storage"
       }
     ],
     "requires": [
@@ -160,10 +156,6 @@
       {
         "id": "urn:ngm:class:optimisation",
         "label": "Performance Optimisation"
-      },
-      {
-        "id": "urn:ngm:class:optimisation",
-        "label": "Performance Optimisation"
       }
     ]
   },
@@ -196,32 +188,32 @@
         "label": "Cloud Computing"
       },
       {
+        "id": "urn:ngm:class:containerisation",
+        "label": "Containerisation"
+      },
+      {
+        "id": "urn:ngm:class:content-delivery-network",
+        "label": "Content Delivery Network"
+      },
+      {
         "id": "urn:ngm:class:data-storage",
         "label": "Data Storage"
+      },
+      {
+        "id": "urn:ngm:class:distributed-computing",
+        "label": "Distributed Computing"
+      },
+      {
+        "id": "urn:ngm:class:edge-computing",
+        "label": "Edge Computing"
       },
       {
         "id": "urn:ngm:class:identity-management",
         "label": "Identity Management"
       },
       {
-        "id": "urn:ngm:class:networking",
-        "label": "Networking"
-      },
-      {
-        "id": "urn:ngm:class:security",
-        "label": "Security"
-      },
-      {
-        "id": "urn:ngm:class:software-engineering",
-        "label": "Software Engineering"
-      },
-      {
-        "id": "urn:ngm:class:gpu-compute",
-        "label": "GPU Compute"
-      },
-      {
-        "id": "urn:ngm:class:network-infrastructure",
-        "label": "Network Infrastructure"
+        "id": "urn:ngm:class:load-balancing",
+        "label": "Load Balancing"
       }
     ],
     "requires": [
@@ -256,6 +248,10 @@
         "label": "Distributed Collaboration"
       },
       {
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
+      },
+      {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
       },
@@ -264,20 +260,16 @@
         "label": "Spatial Computing"
       },
       {
+        "id": "urn:ngm:class:technology-ecosystem",
+        "label": "Technology Ecosystem"
+      },
+      {
         "id": "urn:ngm:class:ai-infrastructure",
         "label": "AI Infrastructure"
       },
       {
         "id": "urn:ngm:class:orchestration",
         "label": "Orchestration"
-      },
-      {
-        "id": "urn:ngm:class:autonomous-system",
-        "label": "Autonomous System"
-      },
-      {
-        "id": "urn:ngm:class:decision-support",
-        "label": "Decision Support"
       }
     ],
     "contrastsWith": [
@@ -312,6 +304,12 @@
         "label": "Telecollaboration"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:fault-tolerance",
@@ -340,8 +338,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -354,28 +352,28 @@
         "label": "Edge Computing"
       },
       {
+        "id": "urn:ngm:class:infra-computing-and-cloud",
+        "label": "Computing and Cloud"
+      },
+      {
+        "id": "urn:ngm:class:infrastructure-as-code",
+        "label": "Infrastructure as Code"
+      },
+      {
+        "id": "urn:ngm:class:kubernetes",
+        "label": "Kubernetes"
+      },
+      {
         "id": "urn:ngm:class:microservices",
         "label": "Microservices"
       },
       {
-        "id": "urn:ngm:class:cloud-infrastructure",
-        "label": "Cloud Infrastructure"
+        "id": "urn:ngm:class:platform-engineering",
+        "label": "Platform Engineering"
       },
       {
-        "id": "urn:ngm:class:digital-infrastructure",
-        "label": "Digital Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:distributed-computing",
-        "label": "Distributed Computing"
-      },
-      {
-        "id": "urn:ngm:class:compute-infrastructure",
-        "label": "Compute Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:data-management",
-        "label": "Data Management"
+        "id": "urn:ngm:class:site-reliability-engineering",
+        "label": "Site Reliability Engineering"
       }
     ]
   },
@@ -410,5 +408,52 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://www.businesswire.com/news/home/20250611299049/en/PCI-SIG-Releases-PCIe-7.0-Specification-to-Support-the-Bandwidth-Demands-of-Artificial-Intelligence-at-128.0-GTs-Transfer-Rates"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://www.jedec.org/news/pressreleases/jedec%C2%AE-and-industry-leaders-collaborate-release-jesd270-4-hbm4-standard-advancing"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://nvmexpress.org/nvm-express-announces-the-rearchitected-nvme-2-0-library-of-specifications/"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://ultraethernet.org/ultra-ethernet-consortium-uec-launches-specification-1-0-transforming-ethernet-for-ai-and-hpc-at-scale/"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://ultraethernet.org/specification-history/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.top500.org/news/el-capitan-retains-1-as-jupiter-becomes-europes-first-exascale-system-in-the-66th-top500-list/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.iea.org/reports/energy-and-ai/energy-demand-from-ai"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.iea.org/reports/energy-and-ai/energy-supply-for-ai"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/guidelines-obligations-general-purpose-ai-providers"
+    }
+  ]
 }

@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A Certificate Authority (CA) is a trusted third-party organisation that issues, signs, and manages the lifecycle of X.509 digital certificates, cryptographically binding a public key to an entity's verified identity within a Public Key Infrastructure (PKI). CAs operate within a hierarchical trust model where offline root CAs delegate signing authority to online intermediate CAs, which in turn issue end-entity certificates for servers, users, clients, and devices. The CA's signing operations \u2014 governed by RFC 5280, the CA/Browser Forum Baseline Requirements, and WebTrust auditing standards \u2014 underpin the TLS handshake, code-signing pipelines, S/MIME email encryption, mutual TLS (mTLS) in service meshes, and document-signing workflows across the internet. Trust propagates via chain-of-trust verification: a relying party validates each certificate against its issuer's signature, tracing back to an implicitly trusted root embedded in OS or browser trust stores.",
+  "definition": "A certificate authority (CA) is an organisation that issues digitally signed X.509 certificates binding a public key to a verified subject, such as a domain name, person, organisation or device. It is the central trusted party of a public key infrastructure. Relying parties accept a certificate because it chains, through signatures, to a root CA that their browser, operating system or enterprise policy already trusts.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:infra-security-and-identity",
@@ -38,10 +38,6 @@
       {
         "id": "urn:ngm:class:online-certificate-status-protocol",
         "label": "Online Certificate Status Protocol"
-      },
-      {
-        "id": "urn:ngm:class:certificate-authority",
-        "label": "Intermediate Certificate Authority"
       }
     ],
     "requires": [
@@ -54,16 +50,12 @@
         "label": "Digital Signature"
       },
       {
-        "id": "urn:ngm:class:asymmetric-cryptography",
+        "id": "urn:ngm:class:asymmetric-encryption",
         "label": "Asymmetric Key Cryptography"
       },
       {
         "id": "urn:ngm:class:hardware-security-module",
         "label": "Hardware Security Module"
-      },
-      {
-        "id": "urn:ngm:class:asymmetric-cryptography",
-        "label": "Asymmetric Key Cryptography"
       }
     ],
     "enables": [
@@ -112,10 +104,6 @@
       {
         "id": "urn:ngm:class:zero-knowledge-proof",
         "label": "Zero-Knowledge Proof"
-      },
-      {
-        "id": "urn:ngm:class:verifiable-credentials",
-        "label": "Verifiable Credential"
       }
     ],
     "uses": [],
@@ -135,10 +123,6 @@
       {
         "id": "urn:ngm:class:mutual-tls",
         "label": "Mutual TLS"
-      },
-      {
-        "id": "urn:ngm:class:zero-trust-architecture",
-        "label": "Zero Trust Security"
       }
     ],
     "standardizedBy": [
@@ -281,6 +265,10 @@
         "label": "Distributed Collaboration"
       },
       {
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
+      },
+      {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
       },
@@ -289,16 +277,12 @@
         "label": "Spatial Computing"
       },
       {
+        "id": "urn:ngm:class:technology-ecosystem",
+        "label": "Technology Ecosystem"
+      },
+      {
         "id": "urn:ngm:class:autonomous-system",
         "label": "Autonomous System"
-      },
-      {
-        "id": "urn:ngm:class:decision-support",
-        "label": "Decision Support"
-      },
-      {
-        "id": "urn:ngm:class:intelligent-automation",
-        "label": "Intelligent Automation"
       }
     ],
     "contrastsWith": [
@@ -337,6 +321,10 @@
       {
         "id": "urn:ngm:class:digital-certificate",
         "label": "Digital Certificate"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -359,8 +347,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -385,16 +373,16 @@
         "label": "Edge Computing"
       },
       {
-        "id": "urn:ngm:class:microservices",
-        "label": "Microservices"
+        "id": "urn:ngm:class:infra-computing-and-cloud",
+        "label": "Computing and Cloud"
       },
       {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
+        "id": "urn:ngm:class:infrastructure-as-code",
+        "label": "Infrastructure as Code"
       },
       {
-        "id": "urn:ngm:class:ai-technique",
-        "label": "AI Technique"
+        "id": "urn:ngm:class:kubernetes",
+        "label": "Kubernetes"
       }
     ]
   },
@@ -407,6 +395,10 @@
     {
       "slug": "consortium-blockchain",
       "label": "Consortium Blockchain"
+    },
+    {
+      "slug": "credential-management",
+      "label": "Credential Management"
     },
     {
       "slug": "cyber-security-and-cryptography",
@@ -453,5 +445,72 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc5280"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://letsencrypt.org/2024/12/05/ending-ocsp/"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc9162"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc8555"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.digicert.com/campaigns/entrust-certificate-distrust"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://blog.google/security/sustaining-digital-certificate-security-chrome-root-store-changes/"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://cabforum.org/2025/04/11/ballot-sc081v3-introduce-schedule-of-reducing-validity-and-data-reuse-periods/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.unsungltd.com/blog-posts/reduction-of-public-tls-certificate-lifetimes"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://letsencrypt.org/2025/01/16/6-day-and-ip-certs"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://letsencrypt.org/2025/12/02/from-90-to-45"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://letsencrypt.org/upcoming-features/"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc9881"
+    },
+    {
+      "id": "13",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc9909"
+    }
+  ]
 }

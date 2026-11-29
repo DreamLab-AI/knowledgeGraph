@@ -4,7 +4,7 @@ type: Class
 title: Continual Learning
 resource: urn:ngm:class:continual-learning
 domain: machine-learning
-description: Continual Learning is a machine learning paradigm in which a model sequentially learns from a non-stationary stream of tasks or data distributions while retaining competence on previously acquired knowledge. It directly confronts catastrophic forgetting — the tendency of neural networks to overwrite earlier representations when updated on new training distributions. Core strategies span regularisa
+description: "Continual learning, also called lifelong or incremental learning, is the study of machine learning systems that learn from a non-stationary stream of tasks or data without retraining from scratch and without losing earlier competence. It addresses the stability-plasticity trade-off: a model must keep what it has learned while remaining able to learn more. Its central obstacles are forgetting of ol"
 maturity: emerging
 quality: 0.91
 is-a:
@@ -59,11 +59,11 @@ bridgesTo:
   - urn:ngm:class:machine-unlearning
   - urn:ngm:class:edge-computing
 uses:
-  - urn:ngm:class:generative-adversarial-networks
+  - urn:ngm:class:generative-adversarial-network
   - urn:ngm:class:meta-learning
   - urn:ngm:class:lora
   - urn:ngm:class:parameter-efficient-fine-tuning
-  - urn:ngm:class:variational-autoencoders
+  - urn:ngm:class:variational-autoencoder
   - urn:ngm:class:fisher-information
   - urn:ngm:class:knowledge-distillation
 supports:
@@ -85,9 +85,9 @@ relatedTo:
   - urn:ngm:class:natural-language-processing
   - urn:ngm:class:machine-unlearning
   - urn:ngm:class:federated-learning
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Continual Learning
 
-Continual Learning is a machine learning paradigm in which a model sequentially learns from a non-stationary stream of tasks or data distributions while retaining competence on previously acquired knowledge. It directly confronts catastrophic forgetting — the tendency of neural networks to overwrite earlier representations when updated on new training distributions. Core strategies span regularisation-based protection of critical parameters, rehearsal-based replay of past exemplars or synthetic surrogates, and architectural methods that expand or isolate network capacity per task. The field spans both supervised and reinforcement learning settings and is fundamental wherever data arrives incrementally and retraining from scratch is computationally or commercially infeasible.
+Continual learning, also called lifelong or incremental learning, is the study of machine learning systems that learn from a non-stationary stream of tasks or data without retraining from scratch and without losing earlier competence. It addresses the stability-plasticity trade-off: a model must keep what it has learned while remaining able to learn more. Its central obstacles are forgetting of old knowledge and, as later work showed, gradual loss of the ability to learn at all.

@@ -16,7 +16,7 @@ enables:
 dependsOn:
   - urn:ngm:class:large-language-model
 contrastsWith:
-  - urn:ngm:class:chain-of-thought-reasoning
+  - urn:ngm:class:chain-of-thought
   - urn:ngm:class:standard-prompting
 bridgesTo:
   - urn:ngm:class:in-context-learning

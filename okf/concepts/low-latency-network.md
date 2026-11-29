@@ -4,7 +4,7 @@ type: Class
 title: Low-Latency Network
 resource: urn:ngm:class:low-latency-network
 domain: spatial-computing
-description: "A low-latency network is a communications network engineered to minimise the round-trip delay experienced by data packets travelling between endpoints. It combines short physical paths, fast switching, prioritised traffic handling, and edge placement of compute so that interactive and real-time applications respond within tight, predictable time bounds. Such networks are foundational to immersive "
+description: A low-latency network is a communications network engineered to keep the delay between sending and receiving data small, bounded and predictable. It does so through short physical paths, edge placement of compute, shallow queues, prioritised or scheduled forwarding and efficient transport protocols. Such networks serve interactive and time-critical applications, including cloud gaming, extended re
 maturity: established
 quality: 0.62
 is-a:
@@ -13,13 +13,19 @@ is-a:
 requires:
   - urn:ngm:class:bandwidth
   - urn:ngm:class:quality-of-service
+  - urn:ngm:class:network-latency
 enables:
   - urn:ngm:class:immersive-experience
   - urn:ngm:class:cloud-gaming
   - urn:ngm:class:telepresence
+  - urn:ngm:class:real-time-rendering
+  - urn:ngm:class:cloud-rendering
+  - urn:ngm:class:teleoperation
+  - urn:ngm:class:metaverse-infrastructure
 dependsOn:
   - urn:ngm:class:edge-computing
   - urn:ngm:class:network-topology
+  - urn:ngm:class:network-protocol
 contrastsWith:
   - urn:ngm:class:latency
 uses:
@@ -28,12 +34,17 @@ uses:
 supports:
   - urn:ngm:class:real-time-rendering
   - urn:ngm:class:real-time-communication
+  - urn:ngm:class:spatial-computing
+partOf:
+  - urn:ngm:class:network-infrastructure
 relatedTo:
   - urn:ngm:class:spatial-computing
-  - urn:ngm:class:distributed-systems
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:distributed-system
+  - urn:ngm:class:network-infrastructure
+  - urn:ngm:class:latency
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T21:00:00Z"}
 ---
 
 # Low-Latency Network
 
-A low-latency network is a communications network engineered to minimise the round-trip delay experienced by data packets travelling between endpoints. It combines short physical paths, fast switching, prioritised traffic handling, and edge placement of compute so that interactive and real-time applications respond within tight, predictable time bounds. Such networks are foundational to immersive and time-critical experiences where perceptible delay degrades usability.
+A low-latency network is a communications network engineered to keep the delay between sending and receiving data small, bounded and predictable. It does so through short physical paths, edge placement of compute, shallow queues, prioritised or scheduled forwarding and efficient transport protocols. Such networks serve interactive and time-critical applications, including cloud gaming, extended reality, remote operation and industrial control, where perceptible or harmful lag limits usability.

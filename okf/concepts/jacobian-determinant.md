@@ -15,13 +15,13 @@ hasPart:
 requires:
   - urn:ngm:class:differential-equations
 enables:
-  - urn:ngm:class:normalising-flows
+  - urn:ngm:class:normalising-flow
 bridgesTo:
-  - urn:ngm:class:normalising-flows
+  - urn:ngm:class:normalising-flow
 uses:
   - urn:ngm:class:linear-algebra
 supports:
-  - urn:ngm:class:normalising-flows
+  - urn:ngm:class:normalising-flow
   - urn:ngm:class:deep-learning
 partOf:
   - urn:ngm:class:jacobian-matrix

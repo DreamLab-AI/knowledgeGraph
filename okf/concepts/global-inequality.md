@@ -4,7 +4,7 @@ type: Class
 title: Global Inequality
 resource: urn:ngm:class:global-inequality
 domain: artificial-intelligence
-description: Global Inequality is the systematic, multi-dimensional divergence in life chances, material resources, political power, and technological access experienced by individuals, households, communities, and nations across the world economic order — encompassing income inequality (the Gini coefficient ...
+description: "Global inequality is the unequal distribution of income, wealth, opportunity and power among the world's people, whether measured between countries, within them, or across the world population treated as a single society. It is studied through distributional statistics such as the Gini coefficient, top income shares and the Palma ratio, and through explanations that range from structural economic "
 maturity: established
 quality: 0.52
 is-a:
@@ -30,7 +30,6 @@ requires:
   - urn:ngm:class:world-inequality-database
   - urn:ngm:class:distributional-data
   - urn:ngm:class:household-survey-data
-  - urn:ngm:class:corporate-tax-compliance-framework
 enables:
   - urn:ngm:class:universal-basic-income
   - urn:ngm:class:policy-design
@@ -66,7 +65,6 @@ uses:
   - urn:ngm:class:world-bank-findex
   - urn:ngm:class:oecd-income-distribution-database
   - urn:ngm:class:imf-article-iv-consultations
-  - urn:ngm:class:human-development-index
 supports:
   - urn:ngm:class:financial-inclusion
   - urn:ngm:class:just-transition
@@ -75,7 +73,6 @@ supports:
   - urn:ngm:class:global-digital-compact
   - urn:ngm:class:climate-justice
 standardizedBy:
-  - urn:ngm:class:sustainable-development-goals
   - urn:ngm:class:sustainable-development-goals
   - urn:ngm:class:oecd-guidelines-on-measuring-inequality
   - urn:ngm:class:world-bank-povcalnet-standards
@@ -92,9 +89,9 @@ relatedTo:
   - urn:ngm:class:migration
   - urn:ngm:class:social-mobility
   - urn:ngm:class:poverty
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:00:00Z"}
 ---
 
 # Global Inequality
 
-Global Inequality is the systematic, multi-dimensional divergence in life chances, material resources, political power, and technological access experienced by individuals, households, communities, and nations across the world economic order — encompassing income inequality (the Gini coefficient ...
+Global inequality is the unequal distribution of income, wealth, opportunity and power among the world's people, whether measured between countries, within them, or across the world population treated as a single society. It is studied through distributional statistics such as the Gini coefficient, top income shares and the Palma ratio, and through explanations that range from structural economic change and technology to taxation, institutions and political power.

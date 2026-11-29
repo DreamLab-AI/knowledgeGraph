@@ -71,9 +71,9 @@
       "slug": "cryptographic-protocol"
     },
     {
-      "id": "urn:ngm:class:distributed-system-protocol",
-      "label": "Distributed System Protocol",
-      "slug": "distributed-system-protocol"
+      "id": "urn:ngm:class:distributed-protocol",
+      "label": "Distributed Protocol",
+      "slug": "distributed-protocol"
     },
     {
       "id": "urn:ngm:class:network-protocol",
@@ -96,6 +96,11 @@
       "slug": "blockchain"
     },
     {
+      "id": "urn:ngm:class:blockchain-entity",
+      "label": "Blockchain Entity",
+      "slug": "blockchain-entity"
+    },
+    {
       "id": "urn:ngm:class:cryptography",
       "label": "Cryptography",
       "slug": "cryptography"
@@ -109,11 +114,6 @@
       "id": "urn:ngm:class:infra-network-and-comms",
       "label": "Network and Communication",
       "slug": "infra-network-and-comms"
-    },
-    {
-      "id": "urn:ngm:class:protocol-layer",
-      "label": "Protocol Layer",
-      "slug": "protocol-layer"
     },
     {
       "id": "urn:ngm:class:cat-ai-infrastructure",
@@ -134,6 +134,11 @@
       "id": "urn:ngm:class:cryptographic-security",
       "label": "Cryptographic Security",
       "slug": "cryptographic-security"
+    },
+    {
+      "id": "urn:ngm:class:distributed-ledger",
+      "label": "Distributed Ledger",
+      "slug": "distributed-ledger"
     },
     {
       "id": "urn:ngm:class:infra-computing-and-cloud",
@@ -161,9 +166,24 @@
       "slug": "ai-research-area"
     },
     {
+      "id": "urn:ngm:class:append-only-log",
+      "label": "Append-Only Log",
+      "slug": "append-only-log"
+    },
+    {
       "id": "urn:ngm:class:artificial-intelligence",
       "label": "Artificial Intelligence",
       "slug": "artificial-intelligence"
+    },
+    {
+      "id": "urn:ngm:class:data-structure",
+      "label": "Data Structure",
+      "slug": "data-structure"
+    },
+    {
+      "id": "urn:ngm:class:distributed-system",
+      "label": "Distributed System",
+      "slug": "distributed-system"
     },
     {
       "id": "urn:ngm:class:governance",
@@ -176,9 +196,59 @@
       "slug": "infra-security-and-identity"
     },
     {
+      "id": "urn:ngm:class:multi-party-database",
+      "label": "Multi-Party Database",
+      "slug": "multi-party-database"
+    },
+    {
+      "id": "urn:ngm:class:network-component",
+      "label": "Network Component",
+      "slug": "network-component"
+    },
+    {
+      "id": "urn:ngm:class:bc-network-component",
+      "label": "Network Component (Blockchain)",
+      "slug": "bc-network-component"
+    },
+    {
+      "id": "urn:ngm:class:dc-protocol-and-infra",
+      "label": "Protocol and Infrastructure",
+      "slug": "dc-protocol-and-infra"
+    },
+    {
       "id": "urn:ngm:class:infra-legal-and-regulatory",
       "label": "Legal and Regulatory",
       "slug": "infra-legal-and-regulatory"
+    },
+    {
+      "id": "urn:ngm:class:network-architecture",
+      "label": "Network Architecture",
+      "slug": "network-architecture"
+    },
+    {
+      "id": "urn:ngm:class:software-engineering",
+      "label": "Software Engineering",
+      "slug": "software-engineering"
+    },
+    {
+      "id": "urn:ngm:class:ai-model-architecture",
+      "label": "AI Model Architecture",
+      "slug": "ai-model-architecture"
+    },
+    {
+      "id": "urn:ngm:class:computer-science",
+      "label": "Computer Science",
+      "slug": "computer-science"
+    },
+    {
+      "id": "urn:ngm:class:distributed-collaboration",
+      "label": "Distributed Collaboration",
+      "slug": "distributed-collaboration"
+    },
+    {
+      "id": "urn:ngm:class:infra-software-engineering",
+      "label": "Software Engineering (Infrastructure)",
+      "slug": "infra-software-engineering"
     }
   ],
   "inheritedRelations": {
@@ -264,16 +334,16 @@
         "label": "Lightning Network"
       },
       {
+        "id": "urn:ngm:class:blockchain-interoperability",
+        "label": "Blockchain Interoperability"
+      },
+      {
         "id": "urn:ngm:class:byzantine-fault-tolerance",
         "label": "Byzantine Fault Tolerance"
       },
       {
         "id": "urn:ngm:class:censorship-resistance",
         "label": "Censorship Resistance"
-      },
-      {
-        "id": "urn:ngm:class:cross-chain-interoperability",
-        "label": "Cross-Chain Interoperability"
       },
       {
         "id": "urn:ngm:class:decentralized-consensus",
@@ -294,8 +364,8 @@
         "label": "Open Source Software"
       },
       {
-        "id": "urn:ngm:class:database-system",
-        "label": "Database System"
+        "id": "urn:ngm:class:database",
+        "label": "Database"
       },
       {
         "id": "urn:ngm:class:digital-signature-scheme",
@@ -370,6 +440,10 @@
         "label": "Two-Phase Commit"
       },
       {
+        "id": "urn:ngm:class:obfuscation",
+        "label": "Obfuscation"
+      },
+      {
         "id": "urn:ngm:class:post-quantum-cryptography",
         "label": "Post-Quantum Cryptography"
       },
@@ -380,24 +454,20 @@
       {
         "id": "urn:ngm:class:client-server-architecture",
         "label": "Client-Server Architecture"
-      },
-      {
-        "id": "urn:ngm:class:proprietary-protocol",
-        "label": "Proprietary Protocol"
       }
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
-        "id": "urn:ngm:class:distributed-system-protocol",
-        "label": "Distributed System Protocol"
+        "id": "urn:ngm:class:distributed-protocol",
+        "label": "Distributed Protocol"
       },
       {
         "id": "urn:ngm:class:digital-twin",
@@ -408,16 +478,16 @@
         "label": "Multi-Agent System"
       },
       {
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
+      },
+      {
         "id": "urn:ngm:class:multi-party-computation",
         "label": "Multi-Party Computation"
       },
       {
-        "id": "urn:ngm:class:post-quantum-cryptography",
-        "label": "Post-Quantum-Cryptography"
-      },
-      {
-        "id": "urn:ngm:class:quantum-computing",
-        "label": "Quantum Computing"
+        "id": "urn:ngm:class:network-security",
+        "label": "Network Security"
       }
     ],
     "uses": [
@@ -442,16 +512,16 @@
         "label": "Peer-to-Peer Network"
       },
       {
+        "id": "urn:ngm:class:asymmetric-encryption",
+        "label": "Asymmetric Key Cryptography"
+      },
+      {
         "id": "urn:ngm:class:ecdsa",
         "label": "ECDSA"
       },
       {
         "id": "urn:ngm:class:ed-dsa",
         "label": "EdDSA"
-      },
-      {
-        "id": "urn:ngm:class:hmac",
-        "label": "HMAC"
       }
     ],
     "supports": [
@@ -468,27 +538,35 @@
         "label": "Smart Contract"
       },
       {
+        "id": "urn:ngm:class:data-integrity",
+        "label": "Data Integrity"
+      },
+      {
         "id": "urn:ngm:class:digital-asset",
         "label": "Digital Asset"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:network-security",
+        "label": "Network Security"
+      },
+      {
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       },
       {
         "id": "urn:ngm:class:microservices",
         "label": "Microservices"
-      },
-      {
-        "id": "urn:ngm:class:peer-to-peer-network",
-        "label": "Peer-to-Peer Network"
-      },
-      {
-        "id": "urn:ngm:class:network-security",
-        "label": "Network Security"
       }
     ],
     "standardizedBy": [
+      {
+        "id": "urn:ngm:class:ietf",
+        "label": "IETF"
+      },
+      {
+        "id": "urn:ngm:class:nist",
+        "label": "NIST"
+      },
       {
         "id": "urn:ngm:class:nist-post-quantum-cryptography",
         "label": "NIST Post-Quantum Cryptography"
@@ -502,24 +580,16 @@
         "label": "IEEE"
       },
       {
-        "id": "urn:ngm:class:ietf",
-        "label": "IETF"
-      },
-      {
         "id": "urn:ngm:class:iso",
         "label": "ISO"
       },
       {
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
+      },
+      {
         "id": "urn:ngm:class:iso-iec",
         "label": "ISO/IEC"
-      },
-      {
-        "id": "urn:ngm:class:nist",
-        "label": "NIST"
-      },
-      {
-        "id": "urn:ngm:class:apache-software-foundation",
-        "label": "Apache Software Foundation"
       }
     ],
     "partOf": [
@@ -534,6 +604,26 @@
       {
         "id": "urn:ngm:class:security",
         "label": "Security"
+      },
+      {
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
+      },
+      {
+        "id": "urn:ngm:class:computer-science",
+        "label": "Computer Science"
+      },
+      {
+        "id": "urn:ngm:class:blockchain-network",
+        "label": "Blockchain Network"
+      },
+      {
+        "id": "urn:ngm:class:network-architecture",
+        "label": "Network Architecture"
+      },
+      {
+        "id": "urn:ngm:class:network-infrastructure",
+        "label": "Network Infrastructure"
       }
     ],
     "relatedTo": [
@@ -558,16 +648,16 @@
         "label": "Taproot"
       },
       {
+        "id": "urn:ngm:class:blockchain-network",
+        "label": "Blockchain Network"
+      },
+      {
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
+      },
+      {
         "id": "urn:ngm:class:bc-defi-and-economics",
         "label": "DeFi and Economics"
-      },
-      {
-        "id": "urn:ngm:class:blockchain-governance",
-        "label": "Blockchain Governance"
-      },
-      {
-        "id": "urn:ngm:class:blockchain-scalability",
-        "label": "Blockchain Scalability"
       }
     ]
   },

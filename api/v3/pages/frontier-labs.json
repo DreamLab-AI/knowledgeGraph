@@ -158,7 +158,16 @@
     ]
   },
   "wikilinks": [],
-  "backlinks": [],
+  "backlinks": [
+    {
+      "slug": "apollo-research",
+      "label": "Apollo Research"
+    },
+    {
+      "slug": "proprietary-ai",
+      "label": "Proprietary AI"
+    }
+  ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,

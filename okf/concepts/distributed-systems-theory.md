@@ -8,7 +8,7 @@ description: The theoretical study of computational systems whose components run
 maturity: established
 quality: 0.72
 is-a:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
 hasPart:
   - urn:ngm:class:cap-theorem
   - urn:ngm:class:consensus-algorithm
@@ -28,7 +28,7 @@ dependsOn:
   - urn:ngm:class:asynchronous-communication
 implements:
   - urn:ngm:class:paxos
-  - urn:ngm:class:raft-consensus
+  - urn:ngm:class:raft
 contrastsWith:
   - urn:ngm:class:centralised-computing
 bridgesTo:
@@ -39,7 +39,7 @@ uses:
   - urn:ngm:class:vector-clock
   - urn:ngm:class:logical-clock
 partOf:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:computer-science
 relatedTo:
   - urn:ngm:class:eventual-consistency

@@ -10,7 +10,7 @@ quality: 0.7
 is-a:
   - urn:ngm:class:dc-communication
 enables:
-  - urn:ngm:class:attention
+  - urn:ngm:class:attention-mechanism
 relatedTo:
   - urn:ngm:class:group-chat-channel
   - urn:ngm:class:instant-messaging

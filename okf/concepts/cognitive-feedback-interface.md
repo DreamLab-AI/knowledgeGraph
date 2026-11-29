@@ -24,9 +24,7 @@ enables:
   - urn:ngm:class:adaptive-interfaces
   - urn:ngm:class:personalized-experiences
   - urn:ngm:class:attention-aware-interaction
-  - urn:ngm:class:adaptive-interfaces
   - urn:ngm:class:cognitive-load-management
-  - urn:ngm:class:personalized-experiences
 dependsOn:
   - urn:ngm:class:neurofeedback-system
   - urn:ngm:class:biometric-sensors

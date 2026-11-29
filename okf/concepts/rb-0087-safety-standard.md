@@ -12,7 +12,7 @@ is-a:
   - urn:ngm:class:robot-standard
 hasPart:
   - urn:ngm:class:rb-0088-iso-13482-compliance
-  - urn:ngm:class:rb-0100-safety-integrity-level
+  - urn:ngm:class:safety-integrity-level
   - urn:ngm:class:rb-0101-performance-level
 requires:
   - urn:ngm:class:rb-0089-risk-assessment

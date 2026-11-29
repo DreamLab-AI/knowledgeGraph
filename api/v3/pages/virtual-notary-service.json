@@ -70,8 +70,8 @@
         "label": "Digital Signature"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger-technology-dlt",
-        "label": "Distributed Ledger Technology (DLT)"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       },
       {
         "id": "urn:ngm:class:identity-verification",
@@ -256,8 +256,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",
@@ -491,8 +491,8 @@
       "label": "Digital Signature Verification"
     },
     {
-      "slug": "distributed-ledger-technology-dlt",
-      "label": "Distributed Ledger Technology (DLT)"
+      "slug": "distributed-ledger",
+      "label": "Distributed Ledger"
     },
     {
       "slug": "identity-verification",
@@ -529,8 +529,8 @@
   ],
   "backlinks": [
     {
-      "slug": "distributed-ledger-technology-dlt",
-      "label": "Distributed Ledger Technology (DLT)"
+      "slug": "distributed-ledger",
+      "label": "Distributed Ledger"
     }
   ],
   "reviewBinding": {

@@ -15,7 +15,7 @@
     "state": "pending",
     "keys": []
   },
-  "definition": "Distributed teams are groups of collaborators who work from different geographic locations and often across time zones, coordinating primarily through digital communication and collaboration tools. They rely on asynchronous workflows, shared documentation, and recorded or AI-assisted meetings to maintain alignment without co-location. They have become a dominant model of knowledge work, trading the spontaneity of the office for flexibility and access to a global talent pool.",
+  "definition": "Distributed teamwork is the coordinated effort of team members who are geographically dispersed and collaborate primarily through digital and immersive tools rather than co-located presence. It addresses the challenges of time-zone separation, reduced informal contact, and asynchronous decision-making by combining shared artefacts, communication norms, and presence technologies. In spatial computing, distributed teamwork increasingly leverages virtual environments that recreate co-presence and shared spatial context for remote collaborators.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:dc-communication",
@@ -26,17 +26,80 @@
   "qualityScore": 0.72,
   "maturity": "established",
   "relationships": {
-    "hasPart": [],
-    "requires": [],
-    "enables": [],
+    "hasPart": [
+      {
+        "id": "urn:ngm:class:knowledge-sharing",
+        "label": "Knowledge Sharing"
+      },
+      {
+        "id": "urn:ngm:class:virtual-meeting",
+        "label": "Virtual Meeting"
+      }
+    ],
+    "requires": [
+      {
+        "id": "urn:ngm:class:asynchronous-communication",
+        "label": "Asynchronous Communication"
+      },
+      {
+        "id": "urn:ngm:class:collaboration",
+        "label": "Collaboration"
+      }
+    ],
+    "enables": [
+      {
+        "id": "urn:ngm:class:remote-work",
+        "label": "Remote Work"
+      },
+      {
+        "id": "urn:ngm:class:virtual-collaboration",
+        "label": "Virtual Collaboration"
+      }
+    ],
     "dependsOn": [],
     "implements": [],
     "contrastsWith": [],
-    "bridgesTo": [],
-    "uses": [],
-    "supports": [],
+    "bridgesTo": [
+      {
+        "id": "urn:ngm:class:spatial-computing",
+        "label": "Spatial Computing"
+      },
+      {
+        "id": "urn:ngm:class:virtual-collaboration",
+        "label": "Virtual Collaboration"
+      }
+    ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:immersive-communication",
+        "label": "Immersive Communication"
+      },
+      {
+        "id": "urn:ngm:class:telepresence",
+        "label": "Telepresence"
+      },
+      {
+        "id": "urn:ngm:class:virtual-meeting",
+        "label": "Virtual Meeting"
+      }
+    ],
+    "supports": [
+      {
+        "id": "urn:ngm:class:co-presence",
+        "label": "Co-presence"
+      },
+      {
+        "id": "urn:ngm:class:knowledge-sharing",
+        "label": "Knowledge Sharing"
+      }
+    ],
     "standardizedBy": [],
-    "partOf": [],
+    "partOf": [
+      {
+        "id": "urn:ngm:class:distributed-collaboration",
+        "label": "Distributed Collaboration"
+      }
+    ],
     "relatedTo": [
       {
         "id": "urn:ngm:class:asynchronous-video",
@@ -45,6 +108,18 @@
       {
         "id": "urn:ngm:class:meeting-ai-assistant",
         "label": "Meeting AI Assistant"
+      },
+      {
+        "id": "urn:ngm:class:distributed-collaboration",
+        "label": "Distributed Collaboration"
+      },
+      {
+        "id": "urn:ngm:class:dc-workspace-tools",
+        "label": "Workspace Tools"
+      },
+      {
+        "id": "urn:ngm:class:remote-work",
+        "label": "Remote Work"
       }
     ]
   },
@@ -110,16 +185,8 @@
         "label": "Remote Collaboration"
       },
       {
-        "id": "urn:ngm:class:virtual-collaboration",
-        "label": "Virtual Collaboration"
-      },
-      {
         "id": "urn:ngm:class:open-source-development",
         "label": "Open Source Development"
-      },
-      {
-        "id": "urn:ngm:class:remote-work",
-        "label": "Remote Work"
       },
       {
         "id": "urn:ngm:class:telecollaboration",
@@ -160,12 +227,8 @@
         "label": "Decentralised Autonomous Organisation"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
-      },
-      {
-        "id": "urn:ngm:class:spatial-computing",
-        "label": "Spatial Computing"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       }
     ],
     "uses": [
@@ -178,7 +241,7 @@
         "label": "Edge Computing"
       },
       {
-        "id": "urn:ngm:class:conflict-free-replicated-data-type",
+        "id": "urn:ngm:class:crdt",
         "label": "Conflict-Free Replicated Data Type"
       },
       {
@@ -240,6 +303,10 @@
     {
       "slug": "asynchronous-video",
       "label": "Asynchronous Video"
+    },
+    {
+      "slug": "collaborative-editing",
+      "label": "Collaborative Editing"
     },
     {
       "slug": "meeting-ai-assistant",

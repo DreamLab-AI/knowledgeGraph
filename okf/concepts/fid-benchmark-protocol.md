@@ -4,7 +4,7 @@ type: Class
 title: FID Benchmark Protocol
 resource: urn:ngm:class:fid-benchmark-protocol
 domain: artificial-intelligence
-description: The FID benchmark protocol is the standardised methodology for evaluating generative image models using the Fréchet Inception Distance, which compares the distribution of generated images with that of real images in the feature space of a pretrained Inception network. The protocol fixes the feature extractor, the number of samples, and preprocessing so that scores are comparable across models; low
+description: The FID Benchmark Protocol is the standard procedure for scoring generative image models with the Fréchet Inception Distance. It embeds sets of real and generated images with a fixed pretrained Inception-v3 network, fits a Gaussian to each set of features and reports the Fréchet distance between the two Gaussians. Lower scores mean the generated distribution lies closer to the real one. Fixing the
 maturity: established
 quality: 0.9
 is-a:
@@ -19,7 +19,6 @@ hasPart:
   - urn:ngm:class:feature-extraction
   - urn:ngm:class:clean-fid
   - urn:ngm:class:precision-recall-curve
-  - urn:ngm:class:fr-chet-distance
   - urn:ngm:class:gaussian-distribution-estimator
   - urn:ngm:class:matrix-square-root
   - urn:ngm:class:reference-statistics-cache
@@ -27,8 +26,6 @@ requires:
   - urn:ngm:class:inception-v3
   - urn:ngm:class:image-net
   - urn:ngm:class:probability-theory
-  - urn:ngm:class:convolutional-neural-network
-  - urn:ngm:class:imagenet
   - urn:ngm:class:convolutional-neural-network
   - urn:ngm:class:deep-learning
   - urn:ngm:class:gpu-compute
@@ -51,7 +48,6 @@ dependsOn:
 implements:
   - urn:ngm:class:frechet-distance
   - urn:ngm:class:wasserstein-distance
-  - urn:ngm:class:fr-chet-distance
   - urn:ngm:class:optimal-transport
   - urn:ngm:class:kernel-maximum-mean-discrepancy
 contrastsWith:
@@ -68,12 +64,12 @@ uses:
   - urn:ngm:class:stochastic-gradient-descent
   - urn:ngm:class:neural-network
 supports:
-  - urn:ngm:class:diffusion-models
-  - urn:ngm:class:generative-adversarial-networks
+  - urn:ngm:class:diffusion-model
+  - urn:ngm:class:generative-adversarial-network
   - urn:ngm:class:variational-autoencoder
   - urn:ngm:class:text-to-image
   - urn:ngm:class:stable-diffusion
-  - urn:ngm:class:score-based-model
+  - urn:ngm:class:score-based-generative-model
   - urn:ngm:class:flow-matching
   - urn:ngm:class:latent-variable-model
 standardizedBy:
@@ -82,20 +78,18 @@ standardizedBy:
   - urn:ngm:class:iclr
   - urn:ngm:class:icml
 relatedTo:
-  - urn:ngm:class:diffusion-models
-  - urn:ngm:class:generative-adversarial-networks
+  - urn:ngm:class:diffusion-model
+  - urn:ngm:class:generative-adversarial-network
   - urn:ngm:class:computer-vision
   - urn:ngm:class:frechet-audio-distance
   - urn:ngm:class:frechet-video-distance
-  - urn:ngm:class:fr-chet-audio-distance
-  - urn:ngm:class:fr-chet-video-distance
   - urn:ngm:class:synthetic-media
   - urn:ngm:class:representation-learning
   - urn:ngm:class:deep-generative-model
   - urn:ngm:class:generative-ai
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:48:39Z"}
 ---
 
 # FID Benchmark Protocol
 
-The FID benchmark protocol is the standardised methodology for evaluating generative image models using the Fréchet Inception Distance, which compares the distribution of generated images with that of real images in the feature space of a pretrained Inception network. The protocol fixes the feature extractor, the number of samples, and preprocessing so that scores are comparable across models; lower FID indicates greater similarity to real data. It is the de facto standard for benchmarking GANs and diffusion models.
+The FID Benchmark Protocol is the standard procedure for scoring generative image models with the Fréchet Inception Distance. It embeds sets of real and generated images with a fixed pretrained Inception-v3 network, fits a Gaussian to each set of features and reports the Fréchet distance between the two Gaussians. Lower scores mean the generated distribution lies closer to the real one. Fixing the extractor, sample size and preprocessing is what makes scores comparable across papers.

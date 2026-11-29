@@ -17,7 +17,7 @@ enables:
   - urn:ngm:class:fine-tuning
   - urn:ngm:class:language-model
 dependsOn:
-  - urn:ngm:class:transformer
+  - urn:ngm:class:transformer-architecture
 implements:
   - urn:ngm:class:autoregressive-model
 contrastsWith:
@@ -25,7 +25,7 @@ contrastsWith:
 bridgesTo:
   - urn:ngm:class:representation-learning
 uses:
-  - urn:ngm:class:transformer
+  - urn:ngm:class:transformer-architecture
   - urn:ngm:class:self-supervised-learning
 supports:
   - urn:ngm:class:gpt

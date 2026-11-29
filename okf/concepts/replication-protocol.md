@@ -25,7 +25,7 @@ implements:
 contrastsWith:
   - urn:ngm:class:partition-tolerance
 bridgesTo:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
 uses:
   - urn:ngm:class:quorum
   - urn:ngm:class:gossip-protocol

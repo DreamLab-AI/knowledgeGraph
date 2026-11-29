@@ -34,8 +34,8 @@
     "requires": [],
     "enables": [
       {
-        "id": "urn:ngm:class:immersive-experiences",
-        "label": "Immersive Experiences"
+        "id": "urn:ngm:class:immersive-experience",
+        "label": "Immersive Experience"
       }
     ],
     "dependsOn": [],
@@ -180,8 +180,8 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:semiconductor-fabrication",
-        "label": "Semiconductor Fabrication"
+        "id": "urn:ngm:class:semiconductor-manufacturing",
+        "label": "Semiconductor Manufacturing"
       },
       {
         "id": "urn:ngm:class:supply-chain",

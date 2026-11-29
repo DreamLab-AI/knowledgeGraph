@@ -4,7 +4,7 @@
   "slug": "constitutional-ai-language-model-family",
   "public": true,
   "classIri": "urn:ngm:class:constitutional-ai-training-methodology-language-model-family",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
@@ -227,11 +227,6 @@
       "slug": "interdisciplinary-science"
     },
     {
-      "id": "urn:ngm:class:machine-learning-discipline-models",
-      "label": "Machine Learning Models",
-      "slug": "machine-learning-discipline-models"
-    },
-    {
       "id": "urn:ngm:class:model",
       "label": "Model",
       "slug": "model"
@@ -245,11 +240,6 @@
       "id": "urn:ngm:class:agent-entity",
       "label": "Agent Entity",
       "slug": "agent-entity"
-    },
-    {
-      "id": "urn:ngm:class:complex-systems-science",
-      "label": "Complex Systems Science",
-      "slug": "complex-systems-science"
     },
     {
       "id": "urn:ngm:class:complexity-science",
@@ -364,8 +354,8 @@
         "label": "API Gateway"
       },
       {
-        "id": "urn:ngm:class:attention",
-        "label": "Attention"
+        "id": "urn:ngm:class:attention-mechanism",
+        "label": "Attention Mechanism"
       },
       {
         "id": "urn:ngm:class:constitutional-ai",
@@ -436,6 +426,10 @@
         "label": "Agentic Internet"
       },
       {
+        "id": "urn:ngm:class:agentic-workflow",
+        "label": "Agentic Workflow"
+      },
+      {
         "id": "urn:ngm:class:ai-adoption",
         "label": "AI Adoption"
       },
@@ -452,12 +446,8 @@
         "label": "AI Search"
       },
       {
-        "id": "urn:ngm:class:chatbots",
-        "label": "Chatbots"
-      },
-      {
-        "id": "urn:ngm:class:cli-multi-agent-systems",
-        "label": "CLI Multi-Agent Systems"
+        "id": "urn:ngm:class:chatbot",
+        "label": "Chatbot"
       }
     ],
     "dependsOn": [
@@ -496,16 +486,20 @@
     ],
     "implements": [
       {
-        "id": "urn:ngm:class:attention",
-        "label": "Attention"
+        "id": "urn:ngm:class:attention-mechanism",
+        "label": "Attention Mechanism"
       },
       {
         "id": "urn:ngm:class:chain-of-thought",
         "label": "Chain of Thought"
       },
       {
-        "id": "urn:ngm:class:multimodal-ai-architecture",
-        "label": "Multimodal AI Architecture"
+        "id": "urn:ngm:class:multimodal",
+        "label": "Multimodal"
+      },
+      {
+        "id": "urn:ngm:class:multimodal-ai-architecture-ai",
+        "label": "Multimodal AI"
       },
       {
         "id": "urn:ngm:class:reinforcement-learning",
@@ -522,10 +516,6 @@
       {
         "id": "urn:ngm:class:tool-use",
         "label": "Tool Use"
-      },
-      {
-        "id": "urn:ngm:class:act-r",
-        "label": "ACT-R"
       }
     ],
     "contrastsWith": [
@@ -576,6 +566,10 @@
         "label": "Generative AI"
       },
       {
+        "id": "urn:ngm:class:copyright",
+        "label": "Copyright"
+      },
+      {
         "id": "urn:ngm:class:decentralised-storage",
         "label": "Decentralised Storage"
       },
@@ -590,16 +584,12 @@
       {
         "id": "urn:ngm:class:smart-contract",
         "label": "Smart Contract"
-      },
-      {
-        "id": "urn:ngm:class:autonomous-economic-agents",
-        "label": "Autonomous Economic Agents"
       }
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:attention",
-        "label": "Attention"
+        "id": "urn:ngm:class:attention-mechanism",
+        "label": "Attention Mechanism"
       },
       {
         "id": "urn:ngm:class:chain-of-thought",
@@ -610,24 +600,24 @@
         "label": "Constitutional AI"
       },
       {
-        "id": "urn:ngm:class:multimodal-ai-architecture",
-        "label": "Multimodal AI Architecture"
+        "id": "urn:ngm:class:grouped-query-attention",
+        "label": "Grouped Query Attention"
+      },
+      {
+        "id": "urn:ngm:class:mixture-of-experts",
+        "label": "Mixture of Experts"
+      },
+      {
+        "id": "urn:ngm:class:multimodal",
+        "label": "Multimodal"
+      },
+      {
+        "id": "urn:ngm:class:multimodal-ai-architecture-ai",
+        "label": "Multimodal AI"
       },
       {
         "id": "urn:ngm:class:reinforcement-learning-from-human-feedback",
         "label": "RLHF"
-      },
-      {
-        "id": "urn:ngm:class:retrieval-augmented-generation",
-        "label": "Retrieval-Augmented Generation"
-      },
-      {
-        "id": "urn:ngm:class:tokeniser",
-        "label": "Tokeniser"
-      },
-      {
-        "id": "urn:ngm:class:tool-use",
-        "label": "Tool Use"
       }
     ],
     "supports": [
@@ -660,8 +650,8 @@
         "label": "Carbon Footprint Measurement"
       },
       {
-        "id": "urn:ngm:class:cognitive-ai",
-        "label": "Cognitive AI"
+        "id": "urn:ngm:class:code-generation",
+        "label": "Code Generation"
       }
     ],
     "standardizedBy": [
@@ -716,20 +706,20 @@
         "label": "Multi-Agent System"
       },
       {
-        "id": "urn:ngm:class:complex-systems-science",
-        "label": "Complex Systems Science"
-      },
-      {
         "id": "urn:ngm:class:complexity-science",
         "label": "Complexity Science"
+      },
+      {
+        "id": "urn:ngm:class:computational-intelligence",
+        "label": "Computational Intelligence"
       },
       {
         "id": "urn:ngm:class:computational-social-science",
         "label": "Computational Social Science"
       },
       {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
+        "id": "urn:ngm:class:simulation",
+        "label": "Simulation"
       }
     ],
     "relatedTo": [
@@ -742,16 +732,12 @@
         "label": "AI Liability"
       },
       {
-        "id": "urn:ngm:class:ai-risks",
-        "label": "AI Risks"
+        "id": "urn:ngm:class:ai-risk",
+        "label": "AI Risk"
       },
       {
         "id": "urn:ngm:class:artificial-general-intelligence",
         "label": "Artificial General Intelligence"
-      },
-      {
-        "id": "urn:ngm:class:artificial-superintelligence-theory",
-        "label": "Artificial Superintelligence Theory"
       },
       {
         "id": "urn:ngm:class:bias-in-large-language-models",
@@ -764,6 +750,10 @@
       {
         "id": "urn:ngm:class:competition-in-ai",
         "label": "Competition in AI"
+      },
+      {
+        "id": "urn:ngm:class:instruction-following-conversational-ai-system",
+        "label": "Instruction-Following Conversational AI System"
       }
     ]
   },

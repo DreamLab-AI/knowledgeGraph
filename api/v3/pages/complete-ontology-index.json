@@ -119,12 +119,12 @@
         "label": "glTF (3D File Format)"
       },
       {
-        "id": "urn:ngm:class:open-usd",
-        "label": "OpenUSD"
-      },
-      {
         "id": "urn:ngm:class:open-xr",
         "label": "OpenXR"
+      },
+      {
+        "id": "urn:ngm:class:universal-scene-description",
+        "label": "OpenUSD"
       }
     ],
     "requires": [
@@ -281,8 +281,8 @@
         "label": "Large Language Model"
       },
       {
-        "id": "urn:ngm:class:nostr-protocol",
-        "label": "Nostr Protocol"
+        "id": "urn:ngm:class:nostr",
+        "label": "Nostr"
       },
       {
         "id": "urn:ngm:class:ontology",

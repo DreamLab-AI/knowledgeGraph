@@ -15,7 +15,7 @@ requires:
   - urn:ngm:class:token-standard
 enables:
   - urn:ngm:class:decentralised-autonomous-organisation
-  - urn:ngm:class:blockchain-application
+  - urn:ngm:class:decentralised-application
   - urn:ngm:class:access-control
 contrastsWith:
   - urn:ngm:class:nft

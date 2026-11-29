@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A database schema is the formal, declarative description of the logical structure of a database, specifying its tables, columns, data types, primary and foreign keys, integrity constraints, views, indexes, and relationships. It constitutes the logical layer of a three-level ANSI/SPARC architecture that separates the conceptual organisation of data from physical storage details and from application-level views, and is enforced at runtime by the Database Management System. Schemas evolve through controlled migration scripts \u2014 governed by tools such as Flyway and Liquibase \u2014 and contrast with ontologies in being prescriptive, closed-world storage structures rather than open, inference-supporting conceptual models for reasoning.",
+  "definition": "A database schema is the formal, declarative description of how a database is organised: its tables or other record types, their typed attributes, keys, constraints, views and indexes, and the relationships between them. Enforced by the database management system at write time, it defines which database states are valid. It separates logical structure from physical storage and from application views, and it is changed over time through versioned migrations.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:data-model",
@@ -45,10 +45,6 @@
       },
       {
         "id": "urn:ngm:class:view",
-        "label": "Database View"
-      },
-      {
-        "id": "urn:ngm:class:database-view",
         "label": "Database View"
       },
       {
@@ -84,7 +80,7 @@
         "label": "Database Query"
       },
       {
-        "id": "urn:ngm:class:acid-transactions",
+        "id": "urn:ngm:class:acid-properties",
         "label": "ACID Transactions"
       },
       {
@@ -325,6 +321,10 @@
         "label": "Data Storage"
       },
       {
+        "id": "urn:ngm:class:concurrency-control",
+        "label": "Concurrency Control"
+      },
+      {
         "id": "urn:ngm:class:data-centre",
         "label": "Data Center"
       },
@@ -339,13 +339,13 @@
       {
         "id": "urn:ngm:class:computational-infrastructure",
         "label": "Computational Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:neural-network",
-        "label": "Neural Network"
       }
     ],
     "enables": [
+      {
+        "id": "urn:ngm:class:data-integrity",
+        "label": "Data Integrity"
+      },
       {
         "id": "urn:ngm:class:data-analytics",
         "label": "Data Analytics"
@@ -373,10 +373,6 @@
       {
         "id": "urn:ngm:class:distributed-collaboration",
         "label": "Distributed Collaboration"
-      },
-      {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
       }
     ],
     "dependsOn": [
@@ -401,6 +397,10 @@
     ],
     "bridgesTo": [
       {
+        "id": "urn:ngm:class:ontology",
+        "label": "Ontology"
+      },
+      {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
       },
@@ -421,19 +421,37 @@
         "label": "Metaverse Technology"
       },
       {
+        "id": "urn:ngm:class:access-control",
+        "label": "Access Control"
+      },
+      {
         "id": "urn:ngm:class:data",
         "label": "Data"
+      }
+    ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:b-tree-index",
+        "label": "B-Tree Index"
       },
       {
-        "id": "urn:ngm:class:governance",
-        "label": "Governance"
+        "id": "urn:ngm:class:write-ahead-logging",
+        "label": "Write-Ahead Logging"
       },
       {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
+      {
+        "id": "urn:ngm:class:data-architecture",
+        "label": "Data Architecture"
+      },
+      {
+        "id": "urn:ngm:class:master-data-management",
+        "label": "Master Data Management"
+      },
       {
         "id": "urn:ngm:class:data-management",
         "label": "Data Management"
@@ -451,16 +469,12 @@
         "label": "Knowledge Graph"
       },
       {
-        "id": "urn:ngm:class:fault-tolerance",
-        "label": "Fault Tolerance"
+        "id": "urn:ngm:class:acid-properties",
+        "label": "ACID Properties"
       },
       {
-        "id": "urn:ngm:class:high-availability",
-        "label": "High Availability"
-      },
-      {
-        "id": "urn:ngm:class:scalability",
-        "label": "Scalability"
+        "id": "urn:ngm:class:data-integrity",
+        "label": "Data Integrity"
       }
     ],
     "standardizedBy": [
@@ -477,8 +491,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -489,36 +503,36 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:data-schema",
+        "label": "Data Schema"
+      },
+      {
+        "id": "urn:ngm:class:digital-twin-framework",
+        "label": "Digital Twin Framework"
+      },
+      {
+        "id": "urn:ngm:class:knowledge-graph",
+        "label": "Knowledge Graph"
+      },
+      {
         "id": "urn:ngm:class:metadata-standard",
         "label": "Metadata Standard"
       },
       {
-        "id": "urn:ngm:class:database-management-system",
-        "label": "Database Management System"
+        "id": "urn:ngm:class:relational-database",
+        "label": "Relational Database"
+      },
+      {
+        "id": "urn:ngm:class:schema-evolution",
+        "label": "Schema Evolution"
+      },
+      {
+        "id": "urn:ngm:class:service-layer",
+        "label": "Service Layer"
       },
       {
         "id": "urn:ngm:class:data-architecture",
         "label": "Data Architecture"
-      },
-      {
-        "id": "urn:ngm:class:data-product-version",
-        "label": "Data Product Version"
-      },
-      {
-        "id": "urn:ngm:class:distributed-system",
-        "label": "Distributed System"
-      },
-      {
-        "id": "urn:ngm:class:etl-pipeline",
-        "label": "ETL"
-      },
-      {
-        "id": "urn:ngm:class:information-management",
-        "label": "Information Management"
-      },
-      {
-        "id": "urn:ngm:class:infra-computing-and-cloud",
-        "label": "Computing and Cloud"
       }
     ]
   },
@@ -600,8 +614,8 @@
       "label": "Relational Algebra"
     },
     {
-      "slug": "acid-transactions",
-      "label": "ACID Transactions"
+      "slug": "acid-properties",
+      "label": "ACID Properties"
     }
   ],
   "backlinks": [],
@@ -609,5 +623,107 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://doi.org/10.3233/ao-150158"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/0306-4379(78)90020-8"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/362384.362685"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Database_normalization"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/shacl/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://docs.confluent.io/platform/current/schema-registry/fundamentals/schema-evolution.html"
+    },
+    {
+      "id": "6a",
+      "rel": "reference",
+      "resource": "https://www.postgresql.org/about/news/postgresql-18-released-3142/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://documentation.red-gate.com/flyway/flyway-concepts/migrations/flyway-schema-history-table"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://docs.liquibase.com/oss/user-guide-4-33/what-is-the-databasechangelog-table"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://github.com/xataio/pgroll"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://iceberg.apache.org/docs/1.11.0/evolution/"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://iceberg.apache.org/spec/"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/76583.html"
+    },
+    {
+      "id": "13",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/79473.html"
+    },
+    {
+      "id": "14",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/87342.html"
+    },
+    {
+      "id": "14a",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2510.01989v1"
+    },
+    {
+      "id": "15",
+      "rel": "standard",
+      "resource": "https://www.jtc1info.org/wp-content/uploads/2024/04/2024-Article-39075-Database-Language-GQL.docx.pdf"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.postgresql.org/docs/release/18.0/"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.postgresql.org/about/press/presskit18/"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2608.20356"
+    }
+  ]
 }

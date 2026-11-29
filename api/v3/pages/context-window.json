@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "The maximum sequence length that a language model can process in a single forward pass, measured in tokens; it determines how much prior context the model can attend to during generation or understanding tasks and directly bounds memory, coherence, and long-range reasoning capabilities.",
+  "definition": "A context window is the span of tokens a language model can take into account in a single request: the system prompt, conversation history, retrieved documents, tool results and the text it is generating all count against it. It is a property of a model's architecture, training and serving configuration rather than of its stored knowledge, and it bounds how much working material the model can condition on at once. By late 2026 frontier models commonly advertise windows of around one million tokens.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-model-architecture",
@@ -335,16 +335,16 @@
       "label": "Agent-to-Agent Protocol"
     },
     {
-      "slug": "agent2-agent-protocol-google-2025",
-      "label": "Agent2Agent Protocol (Google 2025)"
+      "slug": "agent",
+      "label": "Agent"
+    },
+    {
+      "slug": "agent2-agent-protocol",
+      "label": "Agent2Agent Protocol"
     },
     {
       "slug": "agentic-workflow",
       "label": "Agentic Workflow"
-    },
-    {
-      "slug": "agents",
-      "label": "Agents"
     },
     {
       "slug": "auto-gen",
@@ -355,8 +355,8 @@
       "label": "Automatic Prompt Optimisation"
     },
     {
-      "slug": "chatbots",
-      "label": "Chatbots"
+      "slug": "chatbot",
+      "label": "Chatbot"
     },
     {
       "slug": "context-engineering",
@@ -365,6 +365,10 @@
     {
       "slug": "crew-ai",
       "label": "CrewAI"
+    },
+    {
+      "slug": "cross-encoder",
+      "label": "Cross-Encoder"
     },
     {
       "slug": "dspy",
@@ -395,12 +399,16 @@
       "label": "Internal AI Harness"
     },
     {
-      "slug": "llm-application-frameworks",
-      "label": "LLM Application Frameworks"
+      "slug": "llm-application-framework",
+      "label": "LLM Application Framework"
     },
     {
       "slug": "ms-phi-models",
       "label": "MS Phi models"
+    },
+    {
+      "slug": "parametric-knowledge",
+      "label": "Parametric Knowledge"
     },
     {
       "slug": "progressive-disclosure-harnesses",
@@ -415,6 +423,26 @@
       "label": "Proprietary Large Language Models"
     },
     {
+      "slug": "repository-scale-refactoring",
+      "label": "Repository-Scale Refactoring"
+    },
+    {
+      "slug": "self-reflection",
+      "label": "Self-Reflection"
+    },
+    {
+      "slug": "source-attribution",
+      "label": "Source Attribution"
+    },
+    {
+      "slug": "state-persistence",
+      "label": "State Persistence"
+    },
+    {
+      "slug": "static-inference-pipeline",
+      "label": "Static Inference Pipeline"
+    },
+    {
       "slug": "terminal-coding-agents",
       "label": "Terminal Coding Agents"
     },
@@ -427,5 +455,127 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1706.03762"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://platform.claude.com/docs/en/build-with-claude/context-windows"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1810.04805"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://cdn.openai.com/better-language-models/language_models_are_unsupervised_multitask_learners.pdf"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2005.14165"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://openai.com/index/new-models-and-developer-products-announced-at-devday/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.anthropic.com/news/100k-context-windows"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://assets.claude.com/75639748080275c93d2ef9fc4239bdd111d7c234.pdf"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2403.05530"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1901.02860"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2104.09864"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2309.00071"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2205.14135"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2310.01889"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://ai.meta.com/blog/llama-4-multimodal-intelligence"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://huggingface.co/blog/llama4-release"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2312.00752"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2307.03172"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2404.06654"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.trychroma.com/research/context-rot"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://platform.claude.com/docs/en/models/overview"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://www.maximem.ai/blog/llm-context-window-sizes-2026"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents"
+    },
+    {
+      "id": "24",
+      "rel": "standard",
+      "resource": "https://modelcontextprotocol.io/specification/2025-11-25"
+    }
+  ]
 }

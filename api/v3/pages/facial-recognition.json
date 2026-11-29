@@ -4,7 +4,7 @@
   "slug": "facial-recognition",
   "public": true,
   "classIri": "urn:ngm:class:facial-recognition",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
@@ -113,10 +113,6 @@
       {
         "id": "urn:ngm:class:face-embedding",
         "label": "Face Embedding"
-      },
-      {
-        "id": "urn:ngm:class:nearest-neighbor-search",
-        "label": "Approximate Nearest Neighbour Search"
       }
     ],
     "supports": [],
@@ -143,10 +139,6 @@
       {
         "id": "urn:ngm:class:algorithmic-bias",
         "label": "Algorithmic Bias"
-      },
-      {
-        "id": "urn:ngm:class:eu-ai-act",
-        "label": "EU AI Act"
       },
       {
         "id": "urn:ngm:class:eu-ai-act",
@@ -285,7 +277,7 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
@@ -339,12 +331,20 @@
       "label": "Digital Society Surveillance"
     },
     {
+      "slug": "face-detection",
+      "label": "Face Detection"
+    },
+    {
       "slug": "human-capture-and-recognition",
       "label": "Human Capture & Recognition"
     },
     {
       "slug": "onfido",
       "label": "Onfido"
+    },
+    {
+      "slug": "unregulated-deployment",
+      "label": "Unregulated Deployment"
     },
     {
       "slug": "worldcoin",

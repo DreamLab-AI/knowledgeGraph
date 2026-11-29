@@ -60,10 +60,6 @@
       {
         "id": "urn:ngm:class:normalising-flow",
         "label": "Normalizing Flow"
-      },
-      {
-        "id": "urn:ngm:class:normalising-flow",
-        "label": "Normalizing Flow"
       }
     ],
     "contrastsWith": [
@@ -143,8 +139,20 @@
         "label": "Estimation Theory"
       },
       {
+        "id": "urn:ngm:class:exploratory-data-analysis",
+        "label": "Exploratory Data Analysis"
+      },
+      {
+        "id": "urn:ngm:class:hypothesis-testing",
+        "label": "Hypothesis Testing"
+      },
+      {
         "id": "urn:ngm:class:regression",
         "label": "Regression Analysis"
+      },
+      {
+        "id": "urn:ngm:class:statistical-inference",
+        "label": "Statistical Inference"
       },
       {
         "id": "urn:ngm:class:central-limit-theorem",
@@ -153,18 +161,6 @@
       {
         "id": "urn:ngm:class:markov-chain",
         "label": "Markov Chain"
-      },
-      {
-        "id": "urn:ngm:class:probability-distribution",
-        "label": "Probability Distribution"
-      },
-      {
-        "id": "urn:ngm:class:random-variable",
-        "label": "Random Variable"
-      },
-      {
-        "id": "urn:ngm:class:stochastic-process",
-        "label": "Stochastic Process"
       }
     ],
     "requires": [
@@ -313,6 +309,10 @@
     ],
     "uses": [
       {
+        "id": "urn:ngm:class:statistical-model",
+        "label": "Statistical Model"
+      },
+      {
         "id": "urn:ngm:class:convergence",
         "label": "Convergence Theorems"
       }
@@ -321,6 +321,10 @@
       {
         "id": "urn:ngm:class:causal-inference",
         "label": "Causal Inference"
+      },
+      {
+        "id": "urn:ngm:class:statistical-process-control",
+        "label": "Statistical Process Control"
       },
       {
         "id": "urn:ngm:class:bayesian-networks",
@@ -355,8 +359,12 @@
         "label": "Data Science"
       },
       {
-        "id": "urn:ngm:class:stochastic-processes",
-        "label": "Stochastic Processes"
+        "id": "urn:ngm:class:econometrics",
+        "label": "Econometrics"
+      },
+      {
+        "id": "urn:ngm:class:stochastic-process",
+        "label": "Stochastic Process"
       },
       {
         "id": "urn:ngm:class:bayesian-decision-theory",
@@ -377,10 +385,6 @@
       {
         "id": "urn:ngm:class:statistics",
         "label": "Statistics"
-      },
-      {
-        "id": "urn:ngm:class:fourier-analysis",
-        "label": "Fourier Analysis"
       }
     ]
   },

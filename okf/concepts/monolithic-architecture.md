@@ -21,7 +21,7 @@ enables:
 dependsOn:
   - urn:ngm:class:vertical-scaling
 contrastsWith:
-  - urn:ngm:class:microservices-architecture
+  - urn:ngm:class:microservices
   - urn:ngm:class:service-oriented-architecture
   - urn:ngm:class:distributed-architecture
 bridgesTo:

@@ -4,7 +4,7 @@ type: Class
 title: Photorealistic Rendering
 resource: urn:ngm:class:photorealistic-rendering
 domain: spatial-computing
-description: Photorealistic Rendering is the computational process of generating images from 3D scene descriptions that are visually indistinguishable from photographs, achieved through physically accurate simulation of light transport, material properties, camera optics, and atmospheric phenomena. Core algorithms include path tracing and bidirectional path tracing, which apply Monte Carlo integration over the
+description: "Photorealistic rendering is the computation of images from a three-dimensional scene description that are intended to be indistinguishable from photographs. It does so by simulating how light is emitted, scattered and absorbed by surfaces, volumes and camera optics. Most modern systems solve the rendering equation by Monte Carlo sampling, use physically based material models, and rely on hardware "
 maturity: mature
 quality: 0.72
 is-a:
@@ -45,10 +45,9 @@ relatedTo:
   - urn:ngm:class:neural-radiance-field
   - urn:ngm:class:rasterization
   - urn:ngm:class:denoising
-  - urn:ngm:class:rasterization
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T23:30:00Z"}
 ---
 
 # Photorealistic Rendering
 
-Photorealistic Rendering is the computational process of generating images from 3D scene descriptions that are visually indistinguishable from photographs, achieved through physically accurate simulation of light transport, material properties, camera optics, and atmospheric phenomena. Core algorithms include path tracing and bidirectional path tracing, which apply Monte Carlo integration over the rendering equation to compute global illumination, caustics, subsurface scattering, and volumetric effects. Modern implementations leverage GPU hardware ray-tracing acceleration, physically based rendering (PBR) material models such as the Cook-Torrance BRDF, and AI-driven denoising to make high-fidelity output feasible in interactive and real-time contexts. Photorealistic rendering underpins digital twin visualisation, cinematic virtual production, immersive XR experiences, and AI-generated synthetic training data.
+Photorealistic rendering is the computation of images from a three-dimensional scene description that are intended to be indistinguishable from photographs. It does so by simulating how light is emitted, scattered and absorbed by surfaces, volumes and camera optics. Most modern systems solve the rendering equation by Monte Carlo sampling, use physically based material models, and rely on hardware ray tracing and learned denoising to reach interactive speeds.

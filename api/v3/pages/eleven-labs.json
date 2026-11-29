@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "ElevenLabs is a company that develops artificial intelligence software for speech synthesis and voice generation.",
+  "definition": "ElevenLabs is a privately held AI audio company, founded in 2022 and headquartered in New York with a European base in London, that develops neural text-to-speech, voice cloning, speech recognition, dubbing, music generation and a platform for building conversational voice agents. Its models are available through a web application and API, and its enterprise customers use them for customer support and content production. By late 2026 it was valued at $22 billion in a secondary tender.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:generative-ai",
@@ -26,8 +26,8 @@
       "label": "Speech Processing"
     },
     {
-      "id": "urn:ngm:class:ai-company",
-      "label": "AI Company"
+      "id": "urn:ngm:class:ai-companies",
+      "label": "AI Companies"
     }
   ],
   "entityType": "Class",
@@ -112,6 +112,10 @@
       {
         "id": "urn:ngm:class:large-language-model",
         "label": "Large Language Model"
+      },
+      {
+        "id": "urn:ngm:class:speech-corpus",
+        "label": "Speech Corpus"
       }
     ],
     "enables": [
@@ -178,8 +182,8 @@
         "label": "Natural Language Processing"
       },
       {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       },
       {
         "id": "urn:ngm:class:diffusion-model",
@@ -222,8 +226,8 @@
     ],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       },
       {
         "id": "urn:ngm:class:automatic-speech-recognition",
@@ -352,8 +356,8 @@
         "label": "Natural Language Processing"
       },
       {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       },
       {
         "id": "urn:ngm:class:voice-interfaces",
@@ -386,14 +390,6 @@
       {
         "id": "urn:ngm:class:speech-synthesis",
         "label": "SpeechSynthesis"
-      },
-      {
-        "id": "urn:ngm:class:speech-processing",
-        "label": "Speech Processing"
-      },
-      {
-        "id": "urn:ngm:class:generative-ai",
-        "label": "Generative AI"
       },
       {
         "id": "urn:ngm:class:conversational-ai",
@@ -456,6 +452,11 @@
       "slug": "ai-application"
     },
     {
+      "id": "urn:ngm:class:ai-governance-and-ethics",
+      "label": "AI Governance and Ethics",
+      "slug": "ai-governance-and-ethics"
+    },
+    {
       "id": "urn:ngm:class:artificial-intelligence",
       "label": "Artificial Intelligence",
       "slug": "artificial-intelligence"
@@ -466,14 +467,39 @@
       "slug": "audio-processing"
     },
     {
+      "id": "urn:ngm:class:commercial-enterprise",
+      "label": "Commercial Enterprise",
+      "slug": "commercial-enterprise"
+    },
+    {
       "id": "urn:ngm:class:deep-learning",
       "label": "Deep Learning",
       "slug": "deep-learning"
     },
     {
+      "id": "urn:ngm:class:industry-sector",
+      "label": "Industry Sector",
+      "slug": "industry-sector"
+    },
+    {
       "id": "urn:ngm:class:machine-learning",
       "label": "Machine Learning",
       "slug": "machine-learning"
+    },
+    {
+      "id": "urn:ngm:class:research-organisation",
+      "label": "Research Organisation",
+      "slug": "research-organisation"
+    },
+    {
+      "id": "urn:ngm:class:software-vendor",
+      "label": "Software Vendor",
+      "slug": "software-vendor"
+    },
+    {
+      "id": "urn:ngm:class:technology-company",
+      "label": "Technology Company",
+      "slug": "technology-company"
     },
     {
       "id": "urn:ngm:class:ai-research-area",
@@ -504,12 +530,12 @@
   "inheritedRelations": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:diffusion-models",
-        "label": "Diffusion Models"
+        "id": "urn:ngm:class:diffusion-model",
+        "label": "Diffusion Model"
       },
       {
-        "id": "urn:ngm:class:gan",
-        "label": "GAN"
+        "id": "urn:ngm:class:generative-adversarial-network",
+        "label": "Generative Adversarial Network"
       },
       {
         "id": "urn:ngm:class:large-language-model",
@@ -528,12 +554,12 @@
         "label": "VAE"
       },
       {
-        "id": "urn:ngm:class:autonomous-driving",
-        "label": "Autonomous Driving"
+        "id": "urn:ngm:class:ai-infrastructure",
+        "label": "AI Infrastructure Providers"
       },
       {
-        "id": "urn:ngm:class:autonomous-system",
-        "label": "Autonomous System"
+        "id": "urn:ngm:class:ai-research-laboratory",
+        "label": "AI Research Laboratory"
       }
     ],
     "requires": [
@@ -558,16 +584,16 @@
         "label": "Audio Processing"
       },
       {
-        "id": "urn:ngm:class:computational-infrastructure",
-        "label": "Computational Infrastructure"
+        "id": "urn:ngm:class:capital-investment",
+        "label": "Capital Investment"
       },
       {
-        "id": "urn:ngm:class:neural-network",
-        "label": "Neural Network"
+        "id": "urn:ngm:class:cloud-infrastructure",
+        "label": "Cloud Infrastructure"
       },
       {
-        "id": "urn:ngm:class:training-data",
-        "label": "Training Data"
+        "id": "urn:ngm:class:regulatory-licence",
+        "label": "Regulatory Licence"
       }
     ],
     "enables": [
@@ -588,54 +614,54 @@
         "label": "Synthetic Media"
       },
       {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
+      },
+      {
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
+      },
+      {
+        "id": "urn:ngm:class:ai-apis",
+        "label": "AI APIs"
       },
       {
         "id": "urn:ngm:class:autonomous-system",
         "label": "Autonomous System"
-      },
-      {
-        "id": "urn:ngm:class:decision-support",
-        "label": "Decision Support"
-      },
-      {
-        "id": "urn:ngm:class:intelligent-automation",
-        "label": "Intelligent Automation"
       }
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:digital-signal-processing",
-        "label": "Digital Signal Processing"
+        "id": "urn:ngm:class:academic-research-pipeline",
+        "label": "Academic Research Pipeline"
       },
       {
-        "id": "urn:ngm:class:fourier-analysis",
-        "label": "Fourier Analysis"
+        "id": "urn:ngm:class:hyperscaler-cloud",
+        "label": "Hyperscaler Cloud"
       },
       {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
+        "id": "urn:ngm:class:nvidia-gpu",
+        "label": "Nvidia Gpu"
       },
       {
-        "id": "urn:ngm:class:nyquist-shannon-sampling-theorem",
-        "label": "Nyquist-Shannon Sampling Theorem"
+        "id": "urn:ngm:class:power-grid-capacity",
+        "label": "Power Grid Capacity"
       },
       {
-        "id": "urn:ngm:class:psychoacoustics",
-        "label": "Psychoacoustics"
+        "id": "urn:ngm:class:semiconductor-supply-chain",
+        "label": "Semiconductor Supply Chain"
       },
       {
-        "id": "urn:ngm:class:attention-mechanism",
-        "label": "Attention Mechanism"
+        "id": "urn:ngm:class:sovereign-wealth-investment",
+        "label": "Sovereign Wealth Investment"
       },
       {
-        "id": "urn:ngm:class:backpropagation",
-        "label": "Backpropagation"
+        "id": "urn:ngm:class:venture-capital",
+        "label": "Venture Capital"
       },
       {
-        "id": "urn:ngm:class:batch-normalisation",
-        "label": "Batch Normalisation"
+        "id": "urn:ngm:class:audio-parameters",
+        "label": "Audio Parameters"
       }
     ],
     "implements": [
@@ -660,22 +686,42 @@
         "label": "Video Generation"
       },
       {
-        "id": "urn:ngm:class:reinforcement-learning",
-        "label": "Reinforcement Learning"
+        "id": "urn:ngm:class:ai-safety-research",
+        "label": "Safety Research Programmes"
       },
       {
-        "id": "urn:ngm:class:self-supervised-learning",
-        "label": "Self-Supervised Learning"
+        "id": "urn:ngm:class:commercial-productisation",
+        "label": "Commercial Productisation"
       },
       {
-        "id": "urn:ngm:class:supervised-learning",
-        "label": "Supervised Learning"
+        "id": "urn:ngm:class:frontier-model-training",
+        "label": "Frontier Model Training"
       }
     ],
     "contrastsWith": [
       {
+        "id": "urn:ngm:class:academic-ai-labs",
+        "label": "Academic AI Labs"
+      },
+      {
+        "id": "urn:ngm:class:open-source-communities",
+        "label": "Open Source Communities"
+      },
+      {
+        "id": "urn:ngm:class:pure-play-saas-companies",
+        "label": "Pure-Play SaaS Companies"
+      },
+      {
+        "id": "urn:ngm:class:traditional-software-vendors",
+        "label": "Traditional Software Vendors"
+      },
+      {
         "id": "urn:ngm:class:analogue-signal-processing",
         "label": "Analogue Signal Processing"
+      },
+      {
+        "id": "urn:ngm:class:audio-synthesis",
+        "label": "Audio Synthesis"
       },
       {
         "id": "urn:ngm:class:image-processing",
@@ -684,21 +730,13 @@
       {
         "id": "urn:ngm:class:shallow-machine-learning",
         "label": "Shallow Machine Learning"
-      },
-      {
-        "id": "urn:ngm:class:symbolic-ai",
-        "label": "Symbolic AI"
-      },
-      {
-        "id": "urn:ngm:class:expert-systems",
-        "label": "Expert System"
-      },
-      {
-        "id": "urn:ngm:class:rule-based-systems",
-        "label": "Rule-Based System"
       }
     ],
     "bridgesTo": [
+      {
+        "id": "urn:ngm:class:copyright",
+        "label": "Copyright"
+      },
       {
         "id": "urn:ngm:class:decentralised-storage",
         "label": "Decentralised Storage"
@@ -720,87 +758,107 @@
         "label": "Natural Language Processing"
       },
       {
+        "id": "urn:ngm:class:software-engineering",
+        "label": "Software Engineering"
+      },
+      {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
-      },
-      {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
-      },
-      {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
       }
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:deep-learning",
-        "label": "Deep Learning"
+        "id": "urn:ngm:class:fine-tuning",
+        "label": "Fine-Tuning"
       },
       {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
+        "id": "urn:ngm:class:foundation-model",
+        "label": "Foundation Model"
       },
       {
-        "id": "urn:ngm:class:attention-mechanism",
-        "label": "Attention Mechanism"
-      },
-      {
-        "id": "urn:ngm:class:audio-parameters",
-        "label": "Audio Parameters"
-      },
-      {
-        "id": "urn:ngm:class:convolutional-neural-network",
-        "label": "Convolutional Neural Network"
-      },
-      {
-        "id": "urn:ngm:class:neural-network",
-        "label": "Neural Network"
-      },
-      {
-        "id": "urn:ngm:class:residual-vector-quantisation",
-        "label": "Residual Vector Quantisation"
+        "id": "urn:ngm:class:self-supervised-learning",
+        "label": "Self-Supervised Learning"
       },
       {
         "id": "urn:ngm:class:transformer-architecture",
         "label": "Transformer Architecture"
+      },
+      {
+        "id": "urn:ngm:class:chain-of-thought",
+        "label": "Chain-of-Thought Reasoning"
+      },
+      {
+        "id": "urn:ngm:class:constitutional-ai",
+        "label": "Constitutional AI"
+      },
+      {
+        "id": "urn:ngm:class:distributed-training",
+        "label": "Distributed Training"
+      },
+      {
+        "id": "urn:ngm:class:mixture-of-experts",
+        "label": "Mixture of Experts"
       }
     ],
     "supports": [
       {
-        "id": "urn:ngm:class:extended-reality",
-        "label": "Extended Reality"
+        "id": "urn:ngm:class:creative-industries",
+        "label": "Creative Industries"
       },
       {
-        "id": "urn:ngm:class:human-computer-interaction",
-        "label": "Human Computer Interaction"
+        "id": "urn:ngm:class:defence-and-security-ai",
+        "label": "Defence and Security AI"
       },
       {
-        "id": "urn:ngm:class:music-information-retrieval",
-        "label": "Music Information Retrieval"
+        "id": "urn:ngm:class:education-technology",
+        "label": "Education Technology"
       },
       {
-        "id": "urn:ngm:class:natural-language-processing",
-        "label": "Natural Language Processing"
+        "id": "urn:ngm:class:enterprise-automation",
+        "label": "Enterprise Automation"
       },
       {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
+        "id": "urn:ngm:class:legal-tech",
+        "label": "Legal Tech"
       },
       {
-        "id": "urn:ngm:class:telecommunications",
-        "label": "Telecommunications"
+        "id": "urn:ngm:class:national-ai-strategy",
+        "label": "National AI Strategy"
       },
       {
-        "id": "urn:ngm:class:decentralized-ai",
-        "label": "Decentralized AI"
+        "id": "urn:ngm:class:scientific-research",
+        "label": "Scientific Research"
       },
       {
-        "id": "urn:ngm:class:federated-learning",
-        "label": "Federated Learning"
+        "id": "urn:ngm:class:adaptive-music",
+        "label": "Adaptive Music"
       }
     ],
     "standardizedBy": [
+      {
+        "id": "urn:ngm:class:frontier-model-forum",
+        "label": "Frontier Model Forum"
+      },
+      {
+        "id": "urn:ngm:class:iso-iec-42001",
+        "label": "ISO IEC 42001"
+      },
+      {
+        "id": "urn:ngm:class:nist-ai-risk-management-framework",
+        "label": "NIST AI Risk Management Framework"
+      },
+      {
+        "id": "urn:ngm:class:partnership-on-ai",
+        "label": "Partnership on AI"
+      },
+      {
+        "id": "urn:ngm:class:uk-ai-safety-institute",
+        "label": "UK AI Security Institute"
+      },
+      {
+        "id": "urn:ngm:class:white-house-voluntary-ai-commitments",
+        "label": "White House Voluntary AI Commitments"
+      },
       {
         "id": "urn:ngm:class:mpeg-h-audio",
         "label": "MPEG-H Audio"
@@ -808,26 +866,6 @@
       {
         "id": "urn:ngm:class:opus-codec",
         "label": "Opus Codec"
-      },
-      {
-        "id": "urn:ngm:class:iso-iec-22989-2022",
-        "label": "ISO/IEC 22989:2022"
-      },
-      {
-        "id": "urn:ngm:class:nist-ai-standards",
-        "label": "NIST AI Standards"
-      },
-      {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
-      },
-      {
-        "id": "urn:ngm:class:nist-ai-risk-management-framework",
-        "label": "NIST AI Risk Management Framework"
-      },
-      {
-        "id": "urn:ngm:class:alan-turing-institute",
-        "label": "Alan Turing Institute"
       }
     ],
     "partOf": [
@@ -846,36 +884,36 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:ai-infrastructure",
-        "label": "AI Infrastructure"
-      },
-      {
         "id": "urn:ngm:class:ai-safety",
         "label": "AI Safety"
       },
       {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
+        "id": "urn:ngm:class:deepfakes",
+        "label": "Deepfakes"
       },
       {
-        "id": "urn:ngm:class:audio-processing-system",
-        "label": "Audio Processing System"
+        "id": "urn:ngm:class:hallucination",
+        "label": "Hallucination"
       },
       {
-        "id": "urn:ngm:class:music-information-retrieval",
-        "label": "Music Information Retrieval"
+        "id": "urn:ngm:class:model-collapse",
+        "label": "Model Collapse"
       },
       {
-        "id": "urn:ngm:class:psychoacoustics",
-        "label": "Psychoacoustics"
+        "id": "urn:ngm:class:multimodal-ai-architecture-ai",
+        "label": "Multimodal AI"
       },
       {
-        "id": "urn:ngm:class:waveform",
-        "label": "Waveform"
+        "id": "urn:ngm:class:agi-race",
+        "label": "AGI Race"
       },
       {
-        "id": "urn:ngm:class:attention-mechanism",
-        "label": "Attention Mechanism"
+        "id": "urn:ngm:class:ai-acquisitions-and-m-a",
+        "label": "AI Acquisitions and M&A"
+      },
+      {
+        "id": "urn:ngm:class:ai-funding-landscape",
+        "label": "AI Funding Landscape"
       }
     ]
   },
@@ -919,5 +957,242 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://multiples.vc/private-comps/elevenlabs"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.revenuememo.com/p/elevenlabs-funding"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://elevenlabs.io/blog/eleven-v4"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://elevenlabs.io/text-to-speech"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://elevenlabs.io/blog/eleven-v3"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://elevenlabs.io/docs/overview/models"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://elevenlabs.io/v4"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://elevenlabs.io/docs/changelog"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://elevenlabs.io/docs/overview/capabilities/text-to-speech/eleven-v4"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1609.03499"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1712.05884"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1905.09263"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2010.05646"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2106.06103"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2306.15687"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2304.09116"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1806.04558"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1710.10467"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://innovation.consumerreports.org/AI-Voice-Cloning-Report-.pdf"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://variety.com/2025/digital/news/matthew-mcconaughey-michael-caine-ai-voice-elevenlabs-1236574041/"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.techradar.com/ai-platforms-assistants/michael-caine-and-matthew-mcconaughey-have-licensed-their-voices-to-ai-but-not-every-iconic-voice-on-the-platform-can-consent"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://elevenlabs.io/blog/meet-scribe"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://elevenlabs.io/blog/conversational-ai-2-0"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://elevenlabs.io/blog/introducing-elevenlabs-agents"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://www.aitrace.org/company/elevenlabs"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://elevenlabs.io/dubbing-studio"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://elevenlabs.io/blog/spotify-is-now-accepting-audiobooks-narrated-by-elevenlabs"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://techcrunch.com/2026/05/21/spotify-launches-an-elevenlabs-powered-audiobook-creation-tool/"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://newsroom.spotify.com/tag/books/"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://www.recordoftheday.com/news-and-press/elevenlabs-launches-eleven-music-in-collaboration-with-music-industry-partners"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://elevenlabs.io/blog/umg"
+    },
+    {
+      "id": "32",
+      "rel": "reference",
+      "resource": "https://elevenlabs.io/blog/revolut"
+    },
+    {
+      "id": "33",
+      "rel": "reference",
+      "resource": "https://elevenlabs.io/blog/klarna"
+    },
+    {
+      "id": "34",
+      "rel": "reference",
+      "resource": "https://elevenlabs.io/blog/series-d"
+    },
+    {
+      "id": "35",
+      "rel": "reference",
+      "resource": "https://techcrunch.com/2025/01/30/elevenlabs-raises-180-million-in-series-c-funding-at-3-3-billion-valuation/"
+    },
+    {
+      "id": "36",
+      "rel": "reference",
+      "resource": "https://www.reuters.com/technology/elevenlabs-raises-500-million-11-billion-valuation-wsj-reports-2026-02-04/"
+    },
+    {
+      "id": "37",
+      "rel": "reference",
+      "resource": "https://elevenlabs.io/blog/500m-arr-and-new-investors"
+    },
+    {
+      "id": "38",
+      "rel": "reference",
+      "resource": "https://elevenlabs.io/blog/tender-22bn"
+    },
+    {
+      "id": "39",
+      "rel": "reference",
+      "resource": "https://docs.fcc.gov/public/attachments/FCC-24-59A1.pdf"
+    },
+    {
+      "id": "40",
+      "rel": "reference",
+      "resource": "https://docs.fcc.gov/public/attachments/DOC-405811A1.pdf"
+    },
+    {
+      "id": "41",
+      "rel": "reference",
+      "resource": "https://apnews.com/article/joe-biden-artificial-intelligence-deceptive-phone-calls-33bab2049c12f952eb683a83039ddbba"
+    },
+    {
+      "id": "42",
+      "rel": "reference",
+      "resource": "https://exhibitai.info/cases/vacker-v-eleven-labs/"
+    },
+    {
+      "id": "43",
+      "rel": "reference",
+      "resource": "https://elevenlabs.io/docs/eleven-creative/audio-tools/audio-detector"
+    },
+    {
+      "id": "44",
+      "rel": "reference",
+      "resource": "https://elevenlabs.io/ai-speech-classifier"
+    },
+    {
+      "id": "45",
+      "rel": "standard",
+      "resource": "https://publications.tnsosfiles.com/acts/113/pub/pc0588.pdf"
+    },
+    {
+      "id": "46",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act"
+    },
+    {
+      "id": "47",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    }
+  ]
 }

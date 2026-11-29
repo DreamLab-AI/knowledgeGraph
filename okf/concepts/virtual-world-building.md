@@ -15,7 +15,7 @@ requires:
   - urn:ngm:class:real-time-rendering
 enables:
   - urn:ngm:class:virtual-world-platform
-  - urn:ngm:class:virtual-environment-creation
+  - urn:ngm:class:virtual-world-creation
   - urn:ngm:class:virtual-destination
 bridgesTo:
   - urn:ngm:class:3-d-design

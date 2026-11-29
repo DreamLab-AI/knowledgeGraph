@@ -14,17 +14,16 @@ hasPart:
   - urn:ngm:class:end-effector
   - urn:ngm:class:robot-control
 requires:
-  - urn:ngm:class:actuators
-  - urn:ngm:class:sensors
+  - urn:ngm:class:actuator
+  - urn:ngm:class:sensor
   - urn:ngm:class:control-theory
   - urn:ngm:class:motion-planning
 enables:
   - urn:ngm:class:collaborative-systems-modality-robot
   - urn:ngm:class:flexible-manufacturing
-  - urn:ngm:class:collaborative-systems-modality-robot
 dependsOn:
   - urn:ngm:class:logic
-  - urn:ngm:class:communication-protocols
+  - urn:ngm:class:communication-protocol
 implements:
   - urn:ngm:class:robot-operating-system
   - urn:ngm:class:iso-10218

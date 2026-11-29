@@ -17,7 +17,7 @@ requires:
   - urn:ngm:class:decision-making
   - urn:ngm:class:deliberation
 enables:
-  - urn:ngm:class:open-standards
+  - urn:ngm:class:open-standard
   - urn:ngm:class:technical-standard
 dependsOn:
   - urn:ngm:class:stakeholder-engagement

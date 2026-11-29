@@ -27,7 +27,6 @@ supports:
   - urn:ngm:class:incident-response
 standardizedBy:
   - urn:ngm:class:cloud-native-computing-foundation
-  - urn:ngm:class:cloud-native-computing-foundation
 partOf:
   - urn:ngm:class:monitoring
   - urn:ngm:class:observability

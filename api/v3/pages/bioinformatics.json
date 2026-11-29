@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Bioinformatics is the interdisciplinary field that develops computational methods and software to acquire, store, analyse, and interpret biological data, especially molecular sequences and structures. It combines biology, computer science, statistics, and increasingly machine learning to address problems such as genome assembly, sequence alignment, protein structure prediction, and the inference of biological networks. As high-throughput sequencing and imaging generate vast datasets, bioinformatics provides the algorithms and pipelines that turn raw measurements into testable biological insight.",
+  "definition": "Bioinformatics is the interdisciplinary field that develops algorithms, statistical methods, databases and software to store, analyse and interpret biological data, above all molecular sequences, structures and expression measurements. It draws on biology, computer science and statistics, and increasingly on machine learning, to turn high-throughput sequencing and imaging output into testable hypotheses. Its core tasks include sequence alignment, genome assembly, variant calling, structure prediction and the analysis of biological networks.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:data-science",
@@ -146,6 +146,14 @@
       {
         "id": "urn:ngm:class:phylogenetic-analysis",
         "label": "Phylogenetic Analysis"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-pipeline",
+        "label": "Machine Learning Pipeline"
+      },
+      {
+        "id": "urn:ngm:class:statistical-model",
+        "label": "Statistical Model"
       }
     ],
     "contrastsWith": [
@@ -263,10 +271,6 @@
       {
         "id": "urn:ngm:class:large-language-model",
         "label": "Large Language Model"
-      },
-      {
-        "id": "urn:ngm:class:data-science",
-        "label": "Data Science"
       },
       {
         "id": "urn:ngm:class:scientific-machine-learning",
@@ -527,7 +531,7 @@
         "label": "GPU Computing"
       },
       {
-        "id": "urn:ngm:class:mpi",
+        "id": "urn:ngm:class:message-passing-interface",
         "label": "MPI"
       },
       {
@@ -595,8 +599,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -619,6 +623,10 @@
         "label": "Unsupervised Learning"
       },
       {
+        "id": "urn:ngm:class:data-science",
+        "label": "Data Science"
+      },
+      {
         "id": "urn:ngm:class:big-data",
         "label": "Big Data"
       },
@@ -633,10 +641,6 @@
       {
         "id": "urn:ngm:class:ai-hardware",
         "label": "AI Hardware"
-      },
-      {
-        "id": "urn:ngm:class:ai-infrastructure",
-        "label": "AI Infrastructure"
       }
     ]
   },
@@ -657,11 +661,155 @@
     {
       "slug": "computational-biology",
       "label": "Computational Biology"
+    },
+    {
+      "slug": "proteomics",
+      "label": "Proteomics"
+    },
+    {
+      "slug": "sequence-alignment",
+      "label": "Sequence Alignment"
+    },
+    {
+      "slug": "systems-biology",
+      "label": "Systems Biology"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://pubmed.ncbi.nlm.nih.gov/5420325/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://pubmed.ncbi.nlm.nih.gov/7265238/"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://pubmed.ncbi.nlm.nih.gov/2231712/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://academic.oup.com/bioinformatics/article/25/14/1754/225615"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://academic.oup.com/bioinformatics/article/29/1/15/272537"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/nbt.4235"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-014-0550-8"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://samtools.github.io/hts-specs/SAMv1.pdf"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://samtools.github.io/hts-specs/VCFv4.3.pdf"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/nbt.3820"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41587-020-0439-x"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/35057062"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41586-021-03819-2"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.nobelprize.org/prizes/chemistry/2024/press-release/"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41576-023-00586-w"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41586-024-07487-w"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41586-023-06139-9"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.science.org/doi/10.1126/science.ado9336"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arcinstitute.org/tools/evo"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.ebi.ac.uk/pdbe/news/alphafold-database-release-notes"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.ebi.ac.uk/about/news/technology-and-innovation/first-complexes-alphafold-database/"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://www.ebi.ac.uk/about/news/technology-and-innovation/alphafold-database-adds-viral-protein-complexes-to-support-pandemic-preparedness/"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41586-023-05896-x"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://www.humanpangenome.org/hprc-data-release-2/"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13419748/"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/sdata201618"
+    }
+  ]
 }

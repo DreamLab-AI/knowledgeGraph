@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Bitcoin Improvement Proposals (BIPs) are the formal design documents through which changes, enhancements, and new features are proposed and ratified for the Bitcoin protocol and its broader ecosystem. First introduced by Amir Taaki in 2011, modelled on Python's PEP and Python Enhancement Proposal process, BIPs serve as the primary coordination mechanism for a decentralised developer community that lacks any central authority. Each BIP progresses through a defined lifecycle \u2014 draft, proposed, final, and optionally superseded \u2014 and must achieve rough consensus among economic nodes, miners, and users before activation. BIPs are organised into three tracks: Standards Track (protocol-level changes requiring network-wide adoption), Informational (guidelines and best practices), and Process (procedural rules governing the BIP process itself).",
+  "definition": "Bitcoin Improvement Proposals (BIPs) are numbered design documents, kept as text files in a public version-controlled repository, through which changes to the Bitcoin protocol, its processes and surrounding conventions are described and reviewed. Introduced in 2011 and adapted from Python's PEP process, a BIP records a specification and its rationale but confers no authority: a consensus change takes effect only when the people running Bitcoin software choose to enforce it.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:blockchain-governance",
@@ -48,24 +48,12 @@
         "label": "BIP-173 Bech32"
       },
       {
-        "id": "urn:ngm:class:bip-32-hd-wallets",
-        "label": "BIP-32 HD Wallets"
-      },
-      {
-        "id": "urn:ngm:class:bip-141-segwit",
-        "label": "BIP-141 SegWit"
-      },
-      {
         "id": "urn:ngm:class:bip-340-schnorr-signatures",
         "label": "BIP-340 Schnorr Signatures"
       },
       {
         "id": "urn:ngm:class:bip-341-taproot",
         "label": "BIP-341 Taproot"
-      },
-      {
-        "id": "urn:ngm:class:bip-173-bech32",
-        "label": "BIP-173 Bech32"
       }
     ],
     "requires": [
@@ -96,16 +84,12 @@
         "label": "Protocol Upgrade"
       },
       {
-        "id": "urn:ngm:class:schnorr-signatures",
-        "label": "Schnorr Signatures"
+        "id": "urn:ngm:class:schnorr-signature",
+        "label": "Schnorr Signature"
       },
       {
         "id": "urn:ngm:class:taproot",
         "label": "Taproot"
-      },
-      {
-        "id": "urn:ngm:class:protocol-upgrade",
-        "label": "Protocol Upgrade"
       }
     ],
     "dependsOn": [
@@ -144,10 +128,6 @@
       {
         "id": "urn:ngm:class:w3c-recommendation",
         "label": "W3C Recommendation"
-      },
-      {
-        "id": "urn:ngm:class:ethereum-improvement-proposal",
-        "label": "Ethereum Improvement Proposals"
       }
     ],
     "bridgesTo": [
@@ -228,24 +208,54 @@
       "slug": "blockchain"
     },
     {
-      "id": "urn:ngm:class:blockchain-technology",
-      "label": "Blockchain Technology",
-      "slug": "blockchain-technology"
+      "id": "urn:ngm:class:distributed-ledger",
+      "label": "Distributed Ledger",
+      "slug": "distributed-ledger"
     },
     {
-      "id": "urn:ngm:class:distributed-ledger-technology",
-      "label": "Distributed Ledger Technology",
-      "slug": "distributed-ledger-technology"
+      "id": "urn:ngm:class:append-only-log",
+      "label": "Append-Only Log",
+      "slug": "append-only-log"
     },
     {
-      "id": "urn:ngm:class:distributed-systems",
-      "label": "Distributed Systems",
-      "slug": "distributed-systems"
+      "id": "urn:ngm:class:data-structure",
+      "label": "Data Structure",
+      "slug": "data-structure"
     },
     {
-      "id": "urn:ngm:class:digital-infrastructure",
-      "label": "Digital Infrastructure",
-      "slug": "digital-infrastructure"
+      "id": "urn:ngm:class:distributed-system",
+      "label": "Distributed System",
+      "slug": "distributed-system"
+    },
+    {
+      "id": "urn:ngm:class:multi-party-database",
+      "label": "Multi-Party Database",
+      "slug": "multi-party-database"
+    },
+    {
+      "id": "urn:ngm:class:network-component",
+      "label": "Network Component",
+      "slug": "network-component"
+    },
+    {
+      "id": "urn:ngm:class:state-machine-replication",
+      "label": "State Machine Replication",
+      "slug": "state-machine-replication"
+    },
+    {
+      "id": "urn:ngm:class:bc-network-component",
+      "label": "Network Component (Blockchain)",
+      "slug": "bc-network-component"
+    },
+    {
+      "id": "urn:ngm:class:dc-protocol-and-infra",
+      "label": "Protocol and Infrastructure",
+      "slug": "dc-protocol-and-infra"
+    },
+    {
+      "id": "urn:ngm:class:distributed-computing",
+      "label": "Distributed Computing",
+      "slug": "distributed-computing"
     },
     {
       "id": "urn:ngm:class:infra-computing-and-cloud",
@@ -253,14 +263,64 @@
       "slug": "infra-computing-and-cloud"
     },
     {
+      "id": "urn:ngm:class:network-architecture",
+      "label": "Network Architecture",
+      "slug": "network-architecture"
+    },
+    {
+      "id": "urn:ngm:class:software-engineering",
+      "label": "Software Engineering",
+      "slug": "software-engineering"
+    },
+    {
+      "id": "urn:ngm:class:ai-model-architecture",
+      "label": "AI Model Architecture",
+      "slug": "ai-model-architecture"
+    },
+    {
       "id": "urn:ngm:class:cat-ai-infrastructure",
       "label": "AI Infrastructure (Artificial Intelligence)",
       "slug": "cat-ai-infrastructure"
     },
     {
+      "id": "urn:ngm:class:computer-science",
+      "label": "Computer Science",
+      "slug": "computer-science"
+    },
+    {
+      "id": "urn:ngm:class:concurrent-computing",
+      "label": "Concurrent Computing",
+      "slug": "concurrent-computing"
+    },
+    {
+      "id": "urn:ngm:class:coordination-systems",
+      "label": "Coordination Systems",
+      "slug": "coordination-systems"
+    },
+    {
+      "id": "urn:ngm:class:distributed-collaboration",
+      "label": "Distributed Collaboration",
+      "slug": "distributed-collaboration"
+    },
+    {
+      "id": "urn:ngm:class:infra-network-and-comms",
+      "label": "Network and Communication",
+      "slug": "infra-network-and-comms"
+    },
+    {
+      "id": "urn:ngm:class:infra-software-engineering",
+      "label": "Software Engineering (Infrastructure)",
+      "slug": "infra-software-engineering"
+    },
+    {
       "id": "urn:ngm:class:infrastructure",
       "label": "Infrastructure",
       "slug": "infrastructure"
+    },
+    {
+      "id": "urn:ngm:class:networked-systems",
+      "label": "Networked Systems",
+      "slug": "networked-systems"
     },
     {
       "id": "urn:ngm:class:ai-research-area",
@@ -378,8 +438,8 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:blockchain-technology",
-        "label": "Blockchain Technology"
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
       },
       {
         "id": "urn:ngm:class:distributed-ledger",
@@ -394,8 +454,20 @@
         "label": "Tokenomics"
       },
       {
-        "id": "urn:ngm:class:open-source-software",
-        "label": "Open Source Software"
+        "id": "urn:ngm:class:cryptographic-hash-function",
+        "label": "Cryptographic Hash Function"
+      },
+      {
+        "id": "urn:ngm:class:cryptography",
+        "label": "Cryptography"
+      },
+      {
+        "id": "urn:ngm:class:data-replication",
+        "label": "Data Replication"
+      },
+      {
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       }
     ],
     "implements": [
@@ -412,24 +484,24 @@
         "label": "Byzantine Fault Tolerance"
       },
       {
+        "id": "urn:ngm:class:channel-isolation-pattern",
+        "label": "Channel Isolation Pattern"
+      },
+      {
+        "id": "urn:ngm:class:consensus-algorithm",
+        "label": "Consensus Algorithm"
+      },
+      {
+        "id": "urn:ngm:class:cryptographic-commitment",
+        "label": "Cryptographic Commitment"
+      },
+      {
         "id": "urn:ngm:class:immutability",
         "label": "Immutability"
       },
       {
-        "id": "urn:ngm:class:cap-theorem",
-        "label": "CAP Theorem"
-      },
-      {
-        "id": "urn:ngm:class:eventual-consistency",
-        "label": "Eventual Consistency"
-      },
-      {
-        "id": "urn:ngm:class:containerisation",
-        "label": "Containerisation"
-      },
-      {
-        "id": "urn:ngm:class:infrastructure-as-code",
-        "label": "Infrastructure as Code"
+        "id": "urn:ngm:class:merkle-tree",
+        "label": "Merkle Tree Structure"
       }
     ],
     "contrastsWith": [
@@ -454,16 +526,16 @@
         "label": "Traditional Financial System"
       },
       {
-        "id": "urn:ngm:class:payment-system",
-        "label": "Traditional Payment System"
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
       },
       {
-        "id": "urn:ngm:class:centralised-computing",
-        "label": "Centralised Computing"
+        "id": "urn:ngm:class:centralised-ledger",
+        "label": "Centralised Ledger"
       },
       {
-        "id": "urn:ngm:class:monolithic-architecture",
-        "label": "Monolithic Architecture"
+        "id": "urn:ngm:class:cloud-database",
+        "label": "Cloud Database"
       }
     ],
     "bridgesTo": [
@@ -480,8 +552,8 @@
         "label": "Telecollaboration"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:blockchain",
@@ -506,8 +578,8 @@
         "label": "Cryptographic Proof"
       },
       {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       },
       {
         "id": "urn:ngm:class:token",
@@ -526,8 +598,8 @@
         "label": "Governance Token"
       },
       {
-        "id": "urn:ngm:class:multisig-wallet",
-        "label": "Multisig Wallet"
+        "id": "urn:ngm:class:multi-signature-wallet",
+        "label": "Multi-Signature Wallet"
       },
       {
         "id": "urn:ngm:class:on-chain-voting",
@@ -536,66 +608,100 @@
     ],
     "supports": [
       {
-        "id": "urn:ngm:class:edge-computing",
-        "label": "Edge Computing"
+        "id": "urn:ngm:class:identity-management",
+        "label": "Identity Management"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:real-world-asset",
+        "label": "Real World Asset"
       },
       {
-        "id": "urn:ngm:class:stream-processing",
-        "label": "Stream Processing"
+        "id": "urn:ngm:class:retail-cbdc",
+        "label": "Retail CBDC"
       },
       {
-        "id": "urn:ngm:class:artificial-intelligence",
-        "label": "Artificial Intelligence"
+        "id": "urn:ngm:class:securities-settlement",
+        "label": "Securities Settlement"
       },
       {
-        "id": "urn:ngm:class:distributed-collaboration",
-        "label": "Distributed Collaboration"
+        "id": "urn:ngm:class:supply-chain-provenance",
+        "label": "Supply Chain Provenance"
       },
       {
-        "id": "urn:ngm:class:fault-tolerance",
-        "label": "Fault Tolerance"
+        "id": "urn:ngm:class:tokenised-deposits",
+        "label": "Tokenised Deposits"
       },
       {
-        "id": "urn:ngm:class:high-availability",
-        "label": "High Availability"
+        "id": "urn:ngm:class:trade-finance",
+        "label": "Trade Finance"
       },
       {
-        "id": "urn:ngm:class:scalability",
-        "label": "Scalability"
+        "id": "urn:ngm:class:wholesale-cbdc",
+        "label": "Wholesale CBDC"
       }
     ],
     "standardizedBy": [
+      {
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
+      },
+      {
+        "id": "urn:ngm:class:eu-dlt-pilot-regime",
+        "label": "EU DLT Pilot Regime"
+      },
+      {
+        "id": "urn:ngm:class:fatf-travel-rule",
+        "label": "FATF Travel Rule"
+      },
       {
         "id": "urn:ngm:class:ieee-blockchain-initiative",
         "label": "IEEE Blockchain Initiative"
       },
       {
+        "id": "urn:ngm:class:ieee-p2418",
+        "label": "IEEE P2418"
+      },
+      {
+        "id": "urn:ngm:class:isda-common-domain-model",
+        "label": "ISDA Common Domain Model"
+      },
+      {
+        "id": "urn:ngm:class:iso-22739",
+        "label": "ISO 22739"
+      },
+      {
         "id": "urn:ngm:class:iso-tc-307",
         "label": "ISO TC 307"
+      }
+    ],
+    "partOf": [
+      {
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       },
       {
-        "id": "urn:ngm:class:cloud-native-computing-foundation",
-        "label": "Cloud Native Computing Foundation"
+        "id": "urn:ngm:class:computer-science",
+        "label": "Computer Science"
       },
       {
-        "id": "urn:ngm:class:ieee",
-        "label": "IEEE"
+        "id": "urn:ngm:class:blockchain-network",
+        "label": "Blockchain Network"
       },
       {
-        "id": "urn:ngm:class:ietf",
-        "label": "IETF"
+        "id": "urn:ngm:class:network-architecture",
+        "label": "Network Architecture"
       },
       {
-        "id": "urn:ngm:class:iso-iec",
-        "label": "ISO/IEC"
+        "id": "urn:ngm:class:network-infrastructure",
+        "label": "Network Infrastructure"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:telecommunications-infrastructure",
+        "label": "Telecommunications Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:deep-learning",
+        "label": "Deep Learning System"
       }
     ],
     "relatedTo": [
@@ -608,8 +714,8 @@
         "label": "Stakeholder Coordination"
       },
       {
-        "id": "urn:ngm:class:token-economics",
-        "label": "Token Economics"
+        "id": "urn:ngm:class:tokenomics",
+        "label": "Tokenomics"
       },
       {
         "id": "urn:ngm:class:bc-defi-and-economics",
@@ -660,5 +766,127 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://bips.dev/1/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://github.com/bitcoin/bips/blob/master/README.mediawiki"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://bips.dev/3/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.learnbitcoin.com/rabbit-hole/bip-process"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://github.com/bitcoin/bips/blob/master/bip-0009.mediawiki"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://help.blockstream.com/education/development/how-bitcoin-evolves/how-do-bitcoin-upgrades-work"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://github.com/bitcoin/bips/blob/master/bip-0148.mediawiki"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://github.com/bitcoin/bips/blob/master/bip-0341.mediawiki"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://github.com/bitcoin/bips/blob/master/bip-0032.mediawiki"
+    },
+    {
+      "id": "10",
+      "rel": "standard",
+      "resource": "https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://github.com/bitcoin/bips/blob/master/bip-0141.mediawiki"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://github.com/bitcoin/bips/blob/master/bip-0173.mediawiki"
+    },
+    {
+      "id": "13",
+      "rel": "standard",
+      "resource": "https://github.com/bitcoin/bips/blob/master/bip-0174.mediawiki"
+    },
+    {
+      "id": "14",
+      "rel": "standard",
+      "resource": "https://github.com/lightning/bolts"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://bitcoincore.org/en/releases/30.0/"
+    },
+    {
+      "id": "16",
+      "rel": "standard",
+      "resource": "https://bitcoin.org/bip/110/"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.simplemining.io/insights/post/bip-110"
+    },
+    {
+      "id": "18",
+      "rel": "standard",
+      "resource": "https://github.com/bitcoin/bips/blob/master/bip-0054.md"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.spark.money/research/bitcoin-covenant-great-script-restoration"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://miningdisrupt.com/bips/covenants"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://bitcoin-powerlaw.com/en/magazin/covenants"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://postquantum.com/quantum-threat-crypto/fixing-bitcoin-pqc-migration/"
+    },
+    {
+      "id": "23",
+      "rel": "standard",
+      "resource": "https://bitcoin.org/bip/361/"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://postquantum.com/security-pqc/coinbase-bitcoin-post-quantum-requirements/"
+    }
+  ]
 }

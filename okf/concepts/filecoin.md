@@ -16,16 +16,14 @@ requires:
 enables:
   - urn:ngm:class:decentralised-application
   - urn:ngm:class:decentralised-autonomous-organisation
-  - urn:ngm:class:decentralised-autonomous-organisation
   - urn:ngm:class:nft-storage
   - urn:ngm:class:web3-storage
 implements:
-  - urn:ngm:class:token-economics
+  - urn:ngm:class:tokenomics
   - urn:ngm:class:proof-of-work
 contrastsWith:
   - urn:ngm:class:arweave
   - urn:ngm:class:storj
-  - urn:ngm:class:cloud-storage
   - urn:ngm:class:cloud-storage
 bridgesTo:
   - urn:ngm:class:machine-learning-discipline-infrastructure
@@ -41,7 +39,6 @@ relatedTo:
   - urn:ngm:class:peer-to-peer-network
   - urn:ngm:class:decentralised-autonomous-organisation
   - urn:ngm:class:blockchain-protocol
-  - urn:ngm:class:decentralised-autonomous-organisation
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

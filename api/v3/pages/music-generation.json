@@ -4,7 +4,7 @@
   "slug": "music-generation",
   "public": true,
   "classIri": "urn:ngm:class:music-generation",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
@@ -74,8 +74,8 @@
         "label": "Diffusion Model"
       },
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       }
     ],
     "supports": [
@@ -137,12 +137,12 @@
   "inheritedRelations": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:diffusion-models",
-        "label": "Diffusion Models"
+        "id": "urn:ngm:class:diffusion-model",
+        "label": "Diffusion Model"
       },
       {
-        "id": "urn:ngm:class:gan",
-        "label": "GAN"
+        "id": "urn:ngm:class:generative-adversarial-network",
+        "label": "Generative Adversarial Network"
       },
       {
         "id": "urn:ngm:class:large-language-model",
@@ -325,6 +325,10 @@
     ],
     "bridgesTo": [
       {
+        "id": "urn:ngm:class:copyright",
+        "label": "Copyright"
+      },
+      {
         "id": "urn:ngm:class:decentralised-storage",
         "label": "Decentralised Storage"
       },
@@ -351,13 +355,21 @@
       {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
-      },
-      {
-        "id": "urn:ngm:class:telecollaboration",
-        "label": "Telecollaboration"
       }
     ],
     "uses": [
+      {
+        "id": "urn:ngm:class:fine-tuning",
+        "label": "Fine-Tuning"
+      },
+      {
+        "id": "urn:ngm:class:foundation-model",
+        "label": "Foundation Model"
+      },
+      {
+        "id": "urn:ngm:class:self-supervised-learning",
+        "label": "Self-Supervised Learning"
+      },
       {
         "id": "urn:ngm:class:deep-learning",
         "label": "Deep Learning"
@@ -377,24 +389,12 @@
       {
         "id": "urn:ngm:class:gradient-descent",
         "label": "Gradient Descent"
-      },
-      {
-        "id": "urn:ngm:class:neural-network",
-        "label": "Neural Network"
-      },
-      {
-        "id": "urn:ngm:class:probabilistic-model",
-        "label": "Probabilistic Model"
-      },
-      {
-        "id": "urn:ngm:class:cognitive-science",
-        "label": "Cognitive Science"
       }
     ],
     "supports": [
       {
-        "id": "urn:ngm:class:decentralized-ai",
-        "label": "Decentralized AI"
+        "id": "urn:ngm:class:decentralised-ai",
+        "label": "Decentralised Ai"
       },
       {
         "id": "urn:ngm:class:federated-learning",
@@ -435,8 +435,8 @@
         "label": "NIST AI Standards"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -455,12 +455,28 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:ai-infrastructure",
-        "label": "AI Infrastructure"
-      },
-      {
         "id": "urn:ngm:class:ai-safety",
         "label": "AI Safety"
+      },
+      {
+        "id": "urn:ngm:class:deepfakes",
+        "label": "Deepfakes"
+      },
+      {
+        "id": "urn:ngm:class:hallucination",
+        "label": "Hallucination"
+      },
+      {
+        "id": "urn:ngm:class:model-collapse",
+        "label": "Model Collapse"
+      },
+      {
+        "id": "urn:ngm:class:multimodal-ai-architecture-ai",
+        "label": "Multimodal AI"
+      },
+      {
+        "id": "urn:ngm:class:ai-infrastructure",
+        "label": "AI Infrastructure"
       },
       {
         "id": "urn:ngm:class:machine-learning",
@@ -469,22 +485,6 @@
       {
         "id": "urn:ngm:class:attention-mechanism",
         "label": "Attention Mechanism"
-      },
-      {
-        "id": "urn:ngm:class:convolutional-neural-network",
-        "label": "Convolutional Neural Network"
-      },
-      {
-        "id": "urn:ngm:class:diffusion-model",
-        "label": "Diffusion Model"
-      },
-      {
-        "id": "urn:ngm:class:federated-learning",
-        "label": "Federated Learning"
-      },
-      {
-        "id": "urn:ngm:class:generative-adversarial-network",
-        "label": "Generative Adversarial Network"
       }
     ]
   },
@@ -523,8 +523,20 @@
       "label": "Generative AI"
     },
     {
+      "slug": "mel-spectrogram",
+      "label": "Mel-Spectrogram"
+    },
+    {
       "slug": "music-information-retrieval",
       "label": "Music Information Retrieval"
+    },
+    {
+      "slug": "residual-vector-quantisation",
+      "label": "Residual Vector Quantisation"
+    },
+    {
+      "slug": "source-separation",
+      "label": "Source Separation"
     }
   ],
   "reviewBinding": {

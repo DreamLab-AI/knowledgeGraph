@@ -26,7 +26,7 @@ enables:
   - urn:ngm:class:procedural-generation
 dependsOn:
   - urn:ngm:class:asset-management-system
-  - urn:ngm:class:ci-cd-automation
+  - urn:ngm:class:ci-cd
 bridgesTo:
   - urn:ngm:class:cloud-computing
 uses:

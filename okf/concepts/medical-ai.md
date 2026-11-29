@@ -20,9 +20,7 @@ enables:
   - urn:ngm:class:drug-discovery
   - urn:ngm:class:medical-imaging
   - urn:ngm:class:precision-medicine
-  - urn:ngm:class:medical-imaging
   - urn:ngm:class:clinical-decision-support
-  - urn:ngm:class:precision-medicine
 implements:
   - urn:ngm:class:explainable-ai
 contrastsWith:

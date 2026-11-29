@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Localisation is the computational process by which a mobile agent\u2014robot, autonomous vehicle, or mixed-reality device\u2014estimates its six-degree-of-freedom pose (position and orientation) within a reference coordinate frame, using sensor observations fused through probabilistic inference algorithms. It encompasses both map-based approaches (matching live sensor data against a prior map) and map-free approaches (dead-reckoning and visual odometry), as well as the joint Simultaneous Localisation and Mapping (SLAM) problem in which the map and pose are estimated concurrently. Accurate localisation is a prerequisite for autonomous navigation, path planning, and real-time spatial anchoring in both physical and virtual environments. The field draws on Bayesian filtering, factor graph optimisation, deep metric learning, and multi-sensor fusion across domains ranging from warehouse automation and self-driving vehicles to extended-reality (XR) headsets.",
+  "definition": "Localisation is the estimation of an agent's pose, meaning its position and orientation, within a reference coordinate frame from sensor observations. It is a core problem in mobile robotics, autonomous driving and mixed-reality tracking. Solutions combine motion models, sensor models and probabilistic inference, and operate either against a prior map or while building one, as in simultaneous localisation and mapping. The result is the pose that navigation, planning and spatial anchoring depend on.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:robo-navigation-and-planning",
@@ -102,10 +102,6 @@
       {
         "id": "urn:ngm:class:mapping",
         "label": "Mapping"
-      },
-      {
-        "id": "urn:ngm:class:position-control",
-        "label": "Position Tracking"
       }
     ],
     "bridgesTo": [
@@ -166,10 +162,6 @@
       {
         "id": "urn:ngm:class:sensor-model",
         "label": "Sensor Model"
-      },
-      {
-        "id": "urn:ngm:class:monte-carlo-localization",
-        "label": "Monte Carlo Localisation"
       }
     ],
     "supports": [
@@ -180,18 +172,14 @@
       {
         "id": "urn:ngm:class:mobile-robotics",
         "label": "Mobile Robotics"
-      },
-      {
-        "id": "urn:ngm:class:autonomous-vehicle",
-        "label": "Autonomous Vehicles"
       }
     ],
     "standardizedBy": [],
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
       },
       {
         "id": "urn:ngm:class:dead-reckoning",
@@ -214,16 +202,8 @@
         "label": "Uncertainty"
       },
       {
-        "id": "urn:ngm:class:global-navigation-satellite-system",
-        "label": "Global Navigation Satellite System"
-      },
-      {
         "id": "urn:ngm:class:map-matching",
         "label": "Map Matching"
-      },
-      {
-        "id": "urn:ngm:class:localisation",
-        "label": "Localization"
       },
       {
         "id": "urn:ngm:class:visual-odometry",
@@ -327,17 +307,17 @@
         "label": "Simultaneous Localisation and Mapping"
       },
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
-      },
-      {
         "id": "urn:ngm:class:trajectory-planning",
         "label": "Trajectory Planning"
+      },
+      {
+        "id": "urn:ngm:class:extended-kalman-filter",
+        "label": "Extended Kalman Filter"
       }
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:imu",
+        "id": "urn:ngm:class:inertial-measurement-unit",
         "label": "IMU"
       },
       {
@@ -361,8 +341,8 @@
         "label": "Prior Distribution"
       },
       {
-        "id": "urn:ngm:class:actuators",
-        "label": "Actuators"
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
       },
       {
         "id": "urn:ngm:class:control-system",
@@ -383,10 +363,6 @@
         "label": "Robot Control"
       },
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
-      },
-      {
         "id": "urn:ngm:class:bayesian-decision-theory",
         "label": "Bayesian Decision Theory"
       },
@@ -401,6 +377,10 @@
       {
         "id": "urn:ngm:class:autonomous-manufacturing",
         "label": "Autonomous Manufacturing"
+      },
+      {
+        "id": "urn:ngm:class:humanoid-robotics",
+        "label": "Humanoid Robotics"
       }
     ],
     "dependsOn": [
@@ -413,8 +393,8 @@
         "label": "Linear Algebra"
       },
       {
-        "id": "urn:ngm:class:stochastic-processes",
-        "label": "Stochastic Processes"
+        "id": "urn:ngm:class:stochastic-process",
+        "label": "Stochastic Process"
       },
       {
         "id": "urn:ngm:class:bayes-theorem",
@@ -597,8 +577,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -692,5 +672,42 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://publications.ri.cmu.edu/monte-carlo-localization-for-mobile-robots"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://docs.ros.org/en/jazzy/p/nav2_amcl/"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2502.19374"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://www.ros.org/reps/rep-0105.html"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://standards.ieee.org/ieee/1873/5355/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2512.25008"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://www.etsi.org/deliver/etsi_ts/138300_138399/138355/19.00.00_60/ts_138355v190000p.pdf"
+    }
+  ]
 }

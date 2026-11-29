@@ -8,7 +8,7 @@ description: An Externally Owned Account (EOA) is a type of Ethereum account con
 maturity: established
 quality: 0.62
 is-a:
-  - urn:ngm:class:blockchain-wallet
+  - urn:ngm:class:cryptocurrency-wallet
 requires:
   - urn:ngm:class:public-key-cryptography
   - urn:ngm:class:encryption
@@ -29,7 +29,7 @@ uses:
 supports:
   - urn:ngm:class:data-management
 partOf:
-  - urn:ngm:class:blockchain-wallet
+  - urn:ngm:class:cryptocurrency-wallet
 relatedTo:
   - urn:ngm:class:distributed-ledger
   - urn:ngm:class:digital-identity

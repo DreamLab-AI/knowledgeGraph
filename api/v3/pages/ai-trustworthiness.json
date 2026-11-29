@@ -64,14 +64,6 @@
       {
         "id": "urn:ngm:class:human-oversight",
         "label": "Human Oversight"
-      },
-      {
-        "id": "urn:ngm:class:risk-management",
-        "label": "Risk Management (AI-0062)"
-      },
-      {
-        "id": "urn:ngm:class:governance-framework",
-        "label": "Governance Framework (AI-0035)"
       }
     ],
     "enables": [
@@ -82,10 +74,6 @@
       {
         "id": "urn:ngm:class:human-ai-collaboration",
         "label": "Human-AI Collaboration"
-      },
-      {
-        "id": "urn:ngm:class:responsible-ai",
-        "label": "Responsible AI (AI-0033)"
       },
       {
         "id": "urn:ngm:class:ai-assurance-ai-0102",
@@ -120,8 +108,8 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:cybersecurity-framework",
@@ -183,10 +171,6 @@
         "label": "AI Ethics"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
-      },
-      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
       },
@@ -205,6 +189,10 @@
       {
         "id": "urn:ngm:class:algorithmic-bias",
         "label": "Algorithmic Bias"
+      },
+      {
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
       }
     ],
     "requires": [
@@ -271,8 +259,8 @@
         "label": "AI Governance Framework"
       },
       {
-        "id": "urn:ngm:class:ai-transparency-framework",
-        "label": "Ai Transparency Framework"
+        "id": "urn:ngm:class:transparency",
+        "label": "Transparency"
       },
       {
         "id": "urn:ngm:class:ai-governance",
@@ -314,8 +302,8 @@
       "label": "Risk Management (AI-0062)"
     },
     {
-      "slug": "ai-agent-system",
-      "label": "AI Agent System"
+      "slug": "ai-agent",
+      "label": "AI Agent"
     },
     {
       "slug": "eu-ai-act",
@@ -342,6 +330,10 @@
     {
       "slug": "decision-transparency",
       "label": "Decision Transparency"
+    },
+    {
+      "slug": "etsi-isg-ai",
+      "label": "ETSI ISG AI"
     },
     {
       "slug": "iso-iec-tr-24028",

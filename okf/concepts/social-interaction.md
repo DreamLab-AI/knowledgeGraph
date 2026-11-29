@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Social Interaction
 resource: urn:ngm:class:social-interaction
-domain: ai
+domain: artificial-intelligence
 description: "Social Interaction refers to the dynamic process by which two or more agents — human or artificial — mutually influence one another's behaviour, cognition, and emotional states through communicative acts, physical co-presence, or mediated channels. It is the fundamental unit of social life, encompassing verbal conversation, nonverbal signals, turn-taking, joint attention, empathic responsiveness, "
 maturity: established
 quality: 0.8
@@ -17,7 +17,7 @@ enables:
   - urn:ngm:class:conversational-ai
   - urn:ngm:class:emotion-aware-interaction
   - urn:ngm:class:social-network-graph
-  - urn:ngm:class:collaborative-systems-modality-learning
+  - urn:ngm:class:collective-learning
   - urn:ngm:class:trust-building
 bridgesTo:
   - urn:ngm:class:distributed-collaboration

@@ -24,10 +24,6 @@
     {
       "id": "urn:ngm:class:sc-standards-and-interop",
       "label": "Standards and Interoperability"
-    },
-    {
-      "id": "urn:ngm:class:spatial-computing-domain",
-      "label": "Spatial Computing Domain"
     }
   ],
   "entityType": "Class",
@@ -178,8 +174,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",
@@ -363,16 +359,16 @@
       "label": "Collision Detection"
     },
     {
-      "slug": "khronos-open-xr-1-1-specification",
-      "label": "Khronos OpenXR 1.1 Specification"
+      "slug": "open-standard",
+      "label": "Open Standard"
     },
     {
-      "slug": "open-standards",
-      "label": "Open Standards"
+      "slug": "open-xr",
+      "label": "OpenXR"
     },
     {
-      "slug": "virtual-reality-vr",
-      "label": "Virtual Reality (VR)"
+      "slug": "virtual-reality",
+      "label": "Virtual Reality"
     }
   ],
   "reviewBinding": {

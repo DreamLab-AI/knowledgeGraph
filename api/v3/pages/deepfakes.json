@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "AI-generated or manipulated synthetic media content that convincingly alters a person's appearance, voice, or actions using deep learning techniques such as GANs, autoencoders, and voice synthesis models.",
+  "definition": "Deepfakes are synthetic or manipulated images, video and audio, produced with deep neural networks, that convincingly depict a real person's face, voice or actions in events that never took place. The term covers face swapping, facial reenactment, audio-driven talking heads and cloned speech. The same techniques serve film, accessibility and personalised media, but are also used for non-consensual intimate imagery, fraud and disinformation, which has prompted detection research, provenance standards and criminal and platform law.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-application",
@@ -62,10 +62,6 @@
       {
         "id": "urn:ngm:class:voice-cloning",
         "label": "Voice Cloning"
-      },
-      {
-        "id": "urn:ngm:class:face-swap",
-        "label": "Face Swapping"
       },
       {
         "id": "urn:ngm:class:talking-head-synthesis",
@@ -162,8 +158,8 @@
         "label": "Audio Processing"
       },
       {
-        "id": "urn:ngm:class:machine-learning-discipline-models",
-        "label": "Machine Learning Models"
+        "id": "urn:ngm:class:machine-learning-discipline-model",
+        "label": "Machine Learning Model"
       },
       {
         "id": "urn:ngm:class:face-recognition",
@@ -642,16 +638,16 @@
         "label": "Digital Media"
       },
       {
+        "id": "urn:ngm:class:copyright",
+        "label": "Copyright"
+      },
+      {
         "id": "urn:ngm:class:decentralised-storage",
         "label": "Decentralised Storage"
       },
       {
         "id": "urn:ngm:class:lightning-network",
         "label": "Lightning Network"
-      },
-      {
-        "id": "urn:ngm:class:nft",
-        "label": "NFT"
       }
     ],
     "uses": [
@@ -694,8 +690,8 @@
         "label": "Digital Watermarking"
       },
       {
-        "id": "urn:ngm:class:decentralized-ai",
-        "label": "Decentralized AI"
+        "id": "urn:ngm:class:decentralised-ai",
+        "label": "Decentralised Ai"
       },
       {
         "id": "urn:ngm:class:federated-learning",
@@ -748,8 +744,8 @@
         "label": "OECD Principles on AI"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -917,21 +913,158 @@
   ],
   "backlinks": [
     {
-      "slug": "ai-risks",
-      "label": "AI Risks"
+      "slug": "ai-risk",
+      "label": "AI Risk"
     },
     {
       "slug": "ai-generated-content-disclosure",
       "label": "AI-Generated Content Disclosure"
     },
     {
+      "slug": "attribution",
+      "label": "Attribution"
+    },
+    {
       "slug": "disinformation",
       "label": "Disinformation"
+    },
+    {
+      "slug": "etsi-isg-ai",
+      "label": "ETSI ISG AI"
+    },
+    {
+      "slug": "human-authored-content",
+      "label": "Human-Authored Content"
+    },
+    {
+      "slug": "online-safety",
+      "label": "Online Safety"
+    },
+    {
+      "slug": "synthid",
+      "label": "SynthID"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2001.00179"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1406.2661"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1912.13457"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2106.06340"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2112.10752"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2003.00196"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2211.12194"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2301.02111"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2305.09636"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://edition.cnn.com/2024/05/16/tech/arup-deepfake-scam-loss-hong-kong-intl-hnk"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1901.08971"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1912.13458"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1909.12962"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2006.07397"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2503.02857"
+    },
+    {
+      "id": "16",
+      "rel": "standard",
+      "resource": "https://spec.c2pa.org/specifications/specifications/2.3/"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.nist.gov/publications/reducing-risks-posed-synthetic-content-overview-technical-approaches-digital-content"
+    },
+    {
+      "id": "18",
+      "rel": "standard",
+      "resource": "https://www.legislation.gov.uk/ukpga/2023/50/section/188"
+    },
+    {
+      "id": "19",
+      "rel": "standard",
+      "resource": "https://www.legislation.gov.uk/ukpga/2025/18"
+    },
+    {
+      "id": "20",
+      "rel": "standard",
+      "resource": "https://www.legislation.gov.uk/ukpga/2026/20/notes/division/11/index.htm"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/code-practice-ai-generated-content"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://www.ftc.gov/business-guidance/resources/complying-take-it-down-act"
+    }
+  ]
 }

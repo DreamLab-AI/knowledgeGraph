@@ -46,10 +46,6 @@
       {
         "id": "urn:ngm:class:robo-advisory",
         "label": "Robo-Advisory"
-      },
-      {
-        "id": "urn:ngm:class:digital-payments",
-        "label": "Digital Payment"
       }
     ],
     "requires": [
@@ -145,8 +141,8 @@
         "label": "Cloud Computing"
       },
       {
-        "id": "urn:ngm:class:application-programming-interface",
-        "label": "Application Programming Interface"
+        "id": "urn:ngm:class:api",
+        "label": "API"
       },
       {
         "id": "urn:ngm:class:payment-gateway",
@@ -186,10 +182,6 @@
       {
         "id": "urn:ngm:class:cryptocurrency",
         "label": "Cryptocurrency"
-      },
-      {
-        "id": "urn:ngm:class:digital-economy",
-        "label": "Digital Economy"
       },
       {
         "id": "urn:ngm:class:central-bank",
@@ -240,10 +232,6 @@
         "label": "NFT Marketplace"
       },
       {
-        "id": "urn:ngm:class:token-economics",
-        "label": "Token Economics"
-      },
-      {
         "id": "urn:ngm:class:tokenomics",
         "label": "Tokenomics"
       },
@@ -262,6 +250,10 @@
       {
         "id": "urn:ngm:class:mixed-reality-platform",
         "label": "Mixed Reality Platform"
+      },
+      {
+        "id": "urn:ngm:class:operating-system",
+        "label": "Operating System"
       }
     ],
     "requires": [
@@ -278,10 +270,6 @@
         "label": "Digital Payments"
       },
       {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
-      },
-      {
         "id": "urn:ngm:class:smart-contract",
         "label": "Smart Contract"
       },
@@ -296,6 +284,10 @@
       {
         "id": "urn:ngm:class:real-time-rendering",
         "label": "Real-Time Rendering"
+      },
+      {
+        "id": "urn:ngm:class:sensor-fusion",
+        "label": "Sensor Fusion"
       }
     ],
     "enables": [
@@ -312,8 +304,8 @@
         "label": "Play-to-Earn"
       },
       {
-        "id": "urn:ngm:class:token-economics",
-        "label": "Token Economics"
+        "id": "urn:ngm:class:tokenomics",
+        "label": "Tokenomics"
       },
       {
         "id": "urn:ngm:class:virtual-commerce",
@@ -491,12 +483,8 @@
   ],
   "backlinks": [
     {
-      "slug": "decentralized-finance-de-fi",
-      "label": "Decentralized Finance (DeFi)"
-    },
-    {
-      "slug": "decentralized-finance-de-fi",
-      "label": "Decentralized Finance (DeFi)"
+      "slug": "decentralised-finance",
+      "label": "decentralised finance"
     },
     {
       "slug": "digital-currency",
@@ -513,6 +501,10 @@
     {
       "slug": "leeds",
       "label": "Leeds"
+    },
+    {
+      "slug": "supervisory-technology",
+      "label": "Supervisory Technology"
     }
   ],
   "reviewBinding": {

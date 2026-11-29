@@ -107,8 +107,8 @@
         "label": "Data Lake"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       }
     ]
   },
@@ -317,6 +317,10 @@
       {
         "id": "urn:ngm:class:sql",
         "label": "SQL"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -371,8 +375,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -395,10 +399,6 @@
         "label": "Data Product Version"
       },
       {
-        "id": "urn:ngm:class:distributed-system",
-        "label": "Distributed System"
-      },
-      {
         "id": "urn:ngm:class:etl-pipeline",
         "label": "ETL"
       },
@@ -413,6 +413,10 @@
       {
         "id": "urn:ngm:class:software-engineering",
         "label": "Software Engineering"
+      },
+      {
+        "id": "urn:ngm:class:supply-chain",
+        "label": "Supply Chain"
       }
     ]
   },
@@ -429,6 +433,10 @@
     {
       "slug": "data-mining",
       "label": "Data Mining"
+    },
+    {
+      "slug": "proteomics",
+      "label": "Proteomics"
     }
   ],
   "reviewBinding": {

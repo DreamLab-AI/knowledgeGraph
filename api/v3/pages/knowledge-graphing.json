@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Knowledge Graphing is the discipline and computational framework for constructing, enriching, storing, querying, and reasoning over structured semantic knowledge encoded as a graph of typed entities (nodes) and directed typed relationships (edges), spanning formal Semantic Web standards (RDF/...",
+  "definition": "Knowledge Graphing is the practice of building, enriching, storing, querying and reasoning over knowledge graphs: graphs of data that accumulate and convey knowledge of the real world, with nodes for entities of interest and typed edges for the relations between them. It combines Semantic Web standards (RDF, OWL, SPARQL), property graph databases, information extraction, graph embeddings and graph neural networks, and increasingly pairs graphs with large language models for retrieval and grounding.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-technique",
@@ -30,8 +30,8 @@
       "label": "Semantic Web"
     },
     {
-      "id": "urn:ngm:class:graph-databases",
-      "label": "Graph Databases"
+      "id": "urn:ngm:class:graph-database",
+      "label": "Graph Database"
     },
     {
       "id": "urn:ngm:class:information-retrieval",
@@ -108,8 +108,8 @@
         "label": "SPARQL Endpoint"
       },
       {
-        "id": "urn:ngm:class:knowledge-graph-embeddings",
-        "label": "Knowledge Graph Embeddings"
+        "id": "urn:ngm:class:knowledge-graph-embedding",
+        "label": "Knowledge Graph Embedding"
       }
     ],
     "requires": [
@@ -134,8 +134,8 @@
         "label": "Relation Extraction"
       },
       {
-        "id": "urn:ngm:class:attention",
-        "label": "Attention"
+        "id": "urn:ngm:class:attention-mechanism",
+        "label": "Attention Mechanism"
       },
       {
         "id": "urn:ngm:class:named-entity-recognition",
@@ -168,8 +168,8 @@
         "label": "Multi-Hop Reasoning"
       },
       {
-        "id": "urn:ngm:class:recommendation-systems",
-        "label": "Recommendation Systems"
+        "id": "urn:ngm:class:recommendation-system",
+        "label": "Recommendation System"
       },
       {
         "id": "urn:ngm:class:retrieval-augmented-generation",
@@ -214,12 +214,12 @@
         "label": "Information Extraction"
       },
       {
-        "id": "urn:ngm:class:transformers",
-        "label": "Transformers"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
-        "id": "urn:ngm:class:attention",
-        "label": "Attention"
+        "id": "urn:ngm:class:attention-mechanism",
+        "label": "Attention Mechanism"
       },
       {
         "id": "urn:ngm:class:cognitive-ai",
@@ -278,12 +278,12 @@
         "label": "Relational Databases"
       },
       {
-        "id": "urn:ngm:class:vector-databases",
-        "label": "Vector Databases"
+        "id": "urn:ngm:class:vector-database",
+        "label": "Vector Database"
       },
       {
-        "id": "urn:ngm:class:document-stores",
-        "label": "Document Stores"
+        "id": "urn:ngm:class:document-store",
+        "label": "Document Store"
       },
       {
         "id": "urn:ngm:class:key-value-stores",
@@ -318,12 +318,12 @@
         "label": "LlamaIndex"
       },
       {
-        "id": "urn:ngm:class:vector-databases",
-        "label": "Vector Databases"
+        "id": "urn:ngm:class:vector-database",
+        "label": "Vector Database"
       },
       {
-        "id": "urn:ngm:class:agents",
-        "label": "Agents"
+        "id": "urn:ngm:class:agent",
+        "label": "Agent"
       },
       {
         "id": "urn:ngm:class:cli-multi-agent-systems",
@@ -334,8 +334,8 @@
         "label": "Node-Based Diffusion Pipeline Interface"
       },
       {
-        "id": "urn:ngm:class:evaluation-benchmarks-and-leaderboards",
-        "label": "Evaluation benchmarks and leaderboards"
+        "id": "urn:ngm:class:benchmark-evaluation",
+        "label": "Benchmark Evaluation"
       },
       {
         "id": "urn:ngm:class:graph-neural-network",
@@ -350,8 +350,16 @@
         "label": "Large Language Model"
       },
       {
-        "id": "urn:ngm:class:transformers",
-        "label": "Transformers"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
+      },
+      {
+        "id": "urn:ngm:class:graph-attention-network",
+        "label": "Graph Attention Network"
+      },
+      {
+        "id": "urn:ngm:class:embedding",
+        "label": "Embedding"
       }
     ],
     "supports": [
@@ -368,12 +376,12 @@
         "label": "Financial Regulation"
       },
       {
-        "id": "urn:ngm:class:recommendation-systems",
-        "label": "Recommendation Systems"
+        "id": "urn:ngm:class:recommendation-system",
+        "label": "Recommendation System"
       },
       {
-        "id": "urn:ngm:class:agents",
-        "label": "Agents"
+        "id": "urn:ngm:class:agent",
+        "label": "Agent"
       },
       {
         "id": "urn:ngm:class:aml-kyc-compliance",
@@ -394,6 +402,10 @@
       {
         "id": "urn:ngm:class:biomedical-research",
         "label": "Biomedical Research"
+      },
+      {
+        "id": "urn:ngm:class:financial-crime-detection",
+        "label": "Financial Crime Detection"
       }
     ],
     "standardizedBy": [
@@ -410,36 +422,16 @@
         "label": "schema.org Vocabulary"
       },
       {
-        "id": "urn:ngm:class:w-3-c-sparql-1-1",
+        "id": "urn:ngm:class:sparql",
         "label": "SPARQL 1.1 W3C Recommendation"
       },
       {
         "id": "urn:ngm:class:rdf",
         "label": "W3C RDF Standard"
-      },
-      {
-        "id": "urn:ngm:class:rdf",
-        "label": "W3C RDF Standard"
-      },
-      {
-        "id": "urn:ngm:class:owl-2-web-ontology-language",
-        "label": "OWL 2 W3C Recommendation"
-      },
-      {
-        "id": "urn:ngm:class:w-3-c-sparql-1-1",
-        "label": "SPARQL 1.1 W3C Recommendation"
       },
       {
         "id": "urn:ngm:class:iso-gql-standard",
         "label": "ISO GQL Standard"
-      },
-      {
-        "id": "urn:ngm:class:schema-org",
-        "label": "schema.org Vocabulary"
-      },
-      {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
       }
     ],
     "partOf": [],
@@ -493,8 +485,12 @@
         "label": "AI-Assisted Ontology Elicitation Method"
       },
       {
-        "id": "urn:ngm:class:semantic-web",
-        "label": "Semantic Web"
+        "id": "urn:ngm:class:knowledge-graph",
+        "label": "Knowledge Graph"
+      },
+      {
+        "id": "urn:ngm:class:knowledge-graph-construction",
+        "label": "Knowledge Graph Construction"
       }
     ]
   },
@@ -520,9 +516,14 @@
       "slug": "data-management"
     },
     {
-      "id": "urn:ngm:class:database-systems",
-      "label": "Database Systems",
-      "slug": "database-systems"
+      "id": "urn:ngm:class:data-management-system",
+      "label": "Data Management System",
+      "slug": "data-management-system"
+    },
+    {
+      "id": "urn:ngm:class:database",
+      "label": "Database",
+      "slug": "database"
     },
     {
       "id": "urn:ngm:class:foundation-model-capability",
@@ -540,14 +541,24 @@
       "slug": "general-intelligence"
     },
     {
-      "id": "urn:ngm:class:infrastructure-domain",
-      "label": "Infrastructure Domain",
-      "slug": "infrastructure-domain"
-    },
-    {
       "id": "urn:ngm:class:natural-language-processing",
       "label": "Natural Language Processing",
       "slug": "natural-language-processing"
+    },
+    {
+      "id": "urn:ngm:class:nosql-database",
+      "label": "NoSQL Database",
+      "slug": "nosql-database"
+    },
+    {
+      "id": "urn:ngm:class:persistent-data-store",
+      "label": "Persistent Data Store",
+      "slug": "persistent-data-store"
+    },
+    {
+      "id": "urn:ngm:class:database-management-system",
+      "label": "Database Management System",
+      "slug": "database-management-system"
     },
     {
       "id": "urn:ngm:class:foundation-model",
@@ -588,11 +599,6 @@
       "id": "urn:ngm:class:pre-trained-model",
       "label": "Pre-Trained Model",
       "slug": "pre-trained-model"
-    },
-    {
-      "id": "urn:ngm:class:machine-learning-discipline-models",
-      "label": "Machine Learning Models",
-      "slug": "machine-learning-discipline-models"
     },
     {
       "id": "urn:ngm:class:model",
@@ -657,16 +663,16 @@
         "label": "Ontology"
       },
       {
+        "id": "urn:ngm:class:algorithm",
+        "label": "Indexing Algorithm"
+      },
+      {
+        "id": "urn:ngm:class:compute-infrastructure",
+        "label": "Compute Infrastructure"
+      },
+      {
         "id": "urn:ngm:class:graph-algorithms",
         "label": "Graph Algorithms"
-      },
-      {
-        "id": "urn:ngm:class:graph-data-model",
-        "label": "Graph Data Model"
-      },
-      {
-        "id": "urn:ngm:class:text-representation",
-        "label": "Text Representation"
       }
     ],
     "enables": [
@@ -709,32 +715,32 @@
         "label": "Ontology Engineering"
       },
       {
+        "id": "urn:ngm:class:b-tree-indexing",
+        "label": "B-Tree Indexing"
+      },
+      {
+        "id": "urn:ngm:class:distributed-systems-theory",
+        "label": "Distributed Systems Theory"
+      },
+      {
+        "id": "urn:ngm:class:first-order-logic",
+        "label": "First-Order Logic"
+      },
+      {
+        "id": "urn:ngm:class:hash-indexing",
+        "label": "Hash Indexing"
+      },
+      {
+        "id": "urn:ngm:class:set-theory",
+        "label": "Set Theory"
+      },
+      {
         "id": "urn:ngm:class:corpus",
         "label": "Corpus"
       },
       {
         "id": "urn:ngm:class:evaluation-metric",
         "label": "Evaluation Metrics"
-      },
-      {
-        "id": "urn:ngm:class:data-pipeline",
-        "label": "Data Pipeline"
-      },
-      {
-        "id": "urn:ngm:class:feature-engineering",
-        "label": "Feature Engineering"
-      },
-      {
-        "id": "urn:ngm:class:benchmarks",
-        "label": "Benchmarks"
-      },
-      {
-        "id": "urn:ngm:class:bitter-lesson",
-        "label": "Bitter Lesson"
-      },
-      {
-        "id": "urn:ngm:class:compute-trends",
-        "label": "Compute Trends"
       }
     ],
     "implements": [
@@ -747,28 +753,28 @@
         "label": "Open World Assumption"
       },
       {
-        "id": "urn:ngm:class:data-lineage",
-        "label": "Data Lineage"
+        "id": "urn:ngm:class:cypher-query-language",
+        "label": "Cypher Query Language"
       },
       {
-        "id": "urn:ngm:class:data-quality-management",
-        "label": "Data Quality Management"
+        "id": "urn:ngm:class:gql-standard",
+        "label": "GQL Standard"
       },
       {
-        "id": "urn:ngm:class:chain-of-thought-reasoning",
-        "label": "Chain-of-Thought Reasoning"
+        "id": "urn:ngm:class:graph-algorithms",
+        "label": "Graph Traversal Algorithm"
       },
       {
-        "id": "urn:ngm:class:constitutional-ai",
-        "label": "Constitutional AI"
+        "id": "urn:ngm:class:gremlin",
+        "label": "Gremlin"
       },
       {
-        "id": "urn:ngm:class:inference-compute",
-        "label": "Inference-Time Compute"
+        "id": "urn:ngm:class:index-free-adjacency",
+        "label": "Index-Free Adjacency"
       },
       {
-        "id": "urn:ngm:class:mixture-of-experts",
-        "label": "Mixture of Experts"
+        "id": "urn:ngm:class:property-graph-model",
+        "label": "Property Graph Model"
       }
     ],
     "contrastsWith": [
@@ -779,6 +785,14 @@
       {
         "id": "urn:ngm:class:sub-symbolic-ai",
         "label": "Sub-Symbolic AI"
+      },
+      {
+        "id": "urn:ngm:class:columnar-database",
+        "label": "Columnar Database"
+      },
+      {
+        "id": "urn:ngm:class:key-value-store",
+        "label": "Key-Value Store"
       },
       {
         "id": "urn:ngm:class:data-mining",
@@ -795,14 +809,6 @@
       {
         "id": "urn:ngm:class:rule-based-systems",
         "label": "Rule-Based System"
-      },
-      {
-        "id": "urn:ngm:class:symbolic-ai",
-        "label": "Symbolic AI"
-      },
-      {
-        "id": "urn:ngm:class:data-science",
-        "label": "Data Science"
       }
     ],
     "bridgesTo": [
@@ -895,22 +901,38 @@
         "label": "Reasoning"
       },
       {
-        "id": "urn:ngm:class:decision-support",
-        "label": "Decision Support"
+        "id": "urn:ngm:class:anti-money-laundering",
+        "label": "Anti-Money Laundering"
       },
       {
-        "id": "urn:ngm:class:intelligent-automation",
-        "label": "Intelligent Automation"
+        "id": "urn:ngm:class:cybersecurity",
+        "label": "Cybersecurity Analytics"
       },
       {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
+        "id": "urn:ngm:class:master-data-management",
+        "label": "Master Data Management"
       }
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:apache-tinker-pop",
+        "label": "Apache TinkerPop"
+      },
+      {
+        "id": "urn:ngm:class:iso-iec",
+        "label": "ISO/IEC 39075:2024 GQL"
+      },
+      {
+        "id": "urn:ngm:class:owl",
+        "label": "OWL"
+      },
+      {
+        "id": "urn:ngm:class:world-wide-web-consortium",
+        "label": "W3C SHACL"
+      },
+      {
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -923,22 +945,6 @@
       {
         "id": "urn:ngm:class:eu-ai-act",
         "label": "EU AI Act"
-      },
-      {
-        "id": "urn:ngm:class:iso-iec-42001",
-        "label": "ISO IEC 42001"
-      },
-      {
-        "id": "urn:ngm:class:openai-charter",
-        "label": "OpenAI Charter"
-      },
-      {
-        "id": "urn:ngm:class:alan-turing-institute",
-        "label": "Alan Turing Institute"
-      },
-      {
-        "id": "urn:ngm:class:dama-dmbok",
-        "label": "DAMA DMBOK"
       }
     ],
     "partOf": [
@@ -955,6 +961,10 @@
         "label": "Artificial Intelligence"
       },
       {
+        "id": "urn:ngm:class:database-management-system",
+        "label": "Database Management System"
+      },
+      {
         "id": "urn:ngm:class:machine-learning-discipline-pipeline",
         "label": "Machine Learning Pipeline"
       },
@@ -967,10 +977,6 @@
       {
         "id": "urn:ngm:class:ai-application",
         "label": "AI Application"
-      },
-      {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
       },
       {
         "id": "urn:ngm:class:neural-network",
@@ -995,6 +1001,10 @@
       {
         "id": "urn:ngm:class:natural-language-processing",
         "label": "Natural Language Processing"
+      },
+      {
+        "id": "urn:ngm:class:semantic-web-linked-data-standard-standards",
+        "label": "Semantic Web Standards"
       }
     ]
   },
@@ -1002,14 +1012,6 @@
     {
       "slug": "autogen",
       "label": "Autogen"
-    },
-    {
-      "slug": "biomedical-research",
-      "label": "Biomedical Research"
-    },
-    {
-      "slug": "biomedical-research",
-      "label": "Biomedical Research"
     },
     {
       "slug": "biomedical-research",
@@ -1052,16 +1054,8 @@
       "label": "Digital Twins"
     },
     {
-      "slug": "digital-twins",
-      "label": "Digital Twins"
-    },
-    {
       "slug": "document-stores",
       "label": "Document Stores"
-    },
-    {
-      "slug": "drug-discovery",
-      "label": "Drug Discovery"
     },
     {
       "slug": "drug-discovery",
@@ -1256,19 +1250,7 @@
       "label": "Agentic Mycelia"
     },
     {
-      "slug": "agents",
-      "label": "Agents"
-    },
-    {
-      "slug": "agents",
-      "label": "Agents"
-    },
-    {
-      "slug": "agents",
-      "label": "Agents"
-    },
-    {
-      "slug": "agents",
+      "slug": "agent",
       "label": "Agents"
     },
     {
@@ -1300,20 +1282,8 @@
       "label": "Artificial General Intelligence"
     },
     {
-      "slug": "artificial-general-intelligence",
-      "label": "Artificial General Intelligence"
-    },
-    {
-      "slug": "artificial-general-intelligence",
-      "label": "Artificial General Intelligence"
-    },
-    {
-      "slug": "attention",
+      "slug": "attention-mechanism",
       "label": "Attention"
-    },
-    {
-      "slug": "blockchain-network",
-      "label": "Blockchain Network"
     },
     {
       "slug": "blockchain-network",
@@ -1328,28 +1298,12 @@
       "label": "ChatGPT"
     },
     {
-      "slug": "chat-gpt",
-      "label": "ChatGPT"
-    },
-    {
-      "slug": "chat-gpt",
-      "label": "ChatGPT"
-    },
-    {
-      "slug": "cli-multi-agent-systems",
-      "label": "CLI Multi-Agent Systems"
-    },
-    {
       "slug": "cli-multi-agent-systems",
       "label": "CLI Multi-Agent Systems"
     },
     {
       "slug": "clinical-decision-support",
       "label": "Clinical Decision Support"
-    },
-    {
-      "slug": "cognitive-ai",
-      "label": "Cognitive AI"
     },
     {
       "slug": "cognitive-ai",
@@ -1368,8 +1322,8 @@
       "label": "Decentralised Web"
     },
     {
-      "slug": "evaluation-benchmarks-and-leaderboards",
-      "label": "Evaluation benchmarks and leaderboards"
+      "slug": "benchmark-evaluation",
+      "label": "Benchmark Evaluation"
     },
     {
       "slug": "explainable-ai",
@@ -1380,20 +1334,8 @@
       "label": "Graph Neural Network"
     },
     {
-      "slug": "graph-neural-network",
-      "label": "Graph Neural Network"
-    },
-    {
-      "slug": "graph-neural-network",
-      "label": "Graph Neural Network"
-    },
-    {
       "slug": "information-retrieval",
       "label": "Information Retrieval"
-    },
-    {
-      "slug": "knowledge-representation",
-      "label": "Knowledge Representation"
     },
     {
       "slug": "lang-chain",
@@ -1402,18 +1344,6 @@
     {
       "slug": "large-language-models",
       "label": "Large Language Models"
-    },
-    {
-      "slug": "large-language-models",
-      "label": "Large Language Models"
-    },
-    {
-      "slug": "large-language-models",
-      "label": "Large Language Models"
-    },
-    {
-      "slug": "machine-learning",
-      "label": "Machine Learning"
     },
     {
       "slug": "machine-learning",
@@ -1460,11 +1390,7 @@
       "label": "SPARQL Endpoint"
     },
     {
-      "slug": "transformers",
-      "label": "Transformers"
-    },
-    {
-      "slug": "transformers",
+      "slug": "transformer-architecture",
       "label": "Transformers"
     }
   ],
@@ -1510,8 +1436,8 @@
       "label": "Open Webui and Pipelines"
     },
     {
-      "slug": "retrieval-augmented-generation-rag",
-      "label": "Retrieval Augmented Generation - RAG"
+      "slug": "retrieval-augmented-generation",
+      "label": "retrieval-augmented generation"
     },
     {
       "slug": "text-generation",
@@ -1526,5 +1452,202 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "hogan-kg-survey",
+      "rel": "reference",
+      "resource": "https://aidanhogan.com/docs/knowledge-graphs-computing-surveys.pdf"
+    },
+    {
+      "id": "w3c-rdf11-concepts",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/rdf-concepts/"
+    },
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2003.02320"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/rdf11-concepts/"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/owl2-overview/"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/sparql11-query/"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/shacl/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://blog.google/products/search/introducing-knowledge-graph-things-not/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.wikidata.org/wiki/Wikidata:Statistics"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.dbpedia.org/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://schema.org/docs/about.html"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://papers.nips.cc/paper/2013/hash/1cecc7a77928ca8133fa24680a88d2f9-Abstract.html"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1703.06103"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/76120.html"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.gqlstandards.org/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2404.16130"
+    },
+    {
+      "id": "15",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/rdf12-concepts/"
+    },
+    {
+      "id": "16",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/rdf12-semantics/"
+    },
+    {
+      "id": "17",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/shacl12-core/"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://neo4j.com/docs/cypher-manual/25/deprecations-additions-removals-compatibility/"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://neo4j.com/docs/cypher-manual/25/indexes/semantic-indexes/vector-indexes/"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.wikidata.org/wiki/Wikidata:SPARQL_query_service/WDQS_graph_split"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.wikidata.org/wiki/Wikidata:SPARQL_query_service/WDQS_backend_update"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://schema.org/docs/releases.html"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1606.06357"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1902.10197"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://github.com/pykeen/pykeen"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2106.06935"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2310.04562"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41598-019-41695-z"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://www.microsoft.com/en-us/research/blog/lazygraphrag-setting-a-new-standard-for-quality-and-cost/"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://www.microsoft.com/en-us/research/story/the-evolution-of-graphrag-advancing-systems-and-evaluation-together/"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2307.07697"
+    },
+    {
+      "id": "32",
+      "rel": "reference",
+      "resource": "https://spec.edmcouncil.org/fibo/"
+    },
+    {
+      "id": "33",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/sdata201618"
+    },
+    {
+      "id": "34",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/prov-o/"
+    },
+    {
+      "id": "35",
+      "rel": "standard",
+      "resource": "https://solidproject.org/TR/protocol"
+    },
+    {
+      "id": "36",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2010.12882"
+    },
+    {
+      "id": "37",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/legal-content/en/ALL/?uri=CELEX:32025R0327"
+    }
+  ]
 }

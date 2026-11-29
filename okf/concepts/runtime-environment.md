@@ -13,7 +13,6 @@ hasPart:
   - urn:ngm:class:memory-management
   - urn:ngm:class:compiler
   - urn:ngm:class:garbage-collector
-  - urn:ngm:class:compiler
   - urn:ngm:class:standard-library
 requires:
   - urn:ngm:class:operating-system
@@ -24,7 +23,6 @@ enables:
   - urn:ngm:class:containerisation
   - urn:ngm:class:serverless-architecture
   - urn:ngm:class:edge-computing
-  - urn:ngm:class:serverless-architecture
 dependsOn:
   - urn:ngm:class:instruction-set-architecture
   - urn:ngm:class:process-scheduler
@@ -34,11 +32,10 @@ contrastsWith:
 bridgesTo:
   - urn:ngm:class:inference
   - urn:ngm:class:spatial-computing
-  - urn:ngm:class:inference
 uses:
   - urn:ngm:class:web-assembly
   - urn:ngm:class:virtual-machine
-  - urn:ngm:class:application-programming-interface
+  - urn:ngm:class:api
 supports:
   - urn:ngm:class:cross-platform-interoperability
   - urn:ngm:class:3-d-rendering-engine

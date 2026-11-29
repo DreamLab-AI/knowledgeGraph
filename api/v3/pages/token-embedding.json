@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A learnable lookup table that maps each discrete token in a vocabulary to a dense continuous vector, providing the initial semantic encoding fed into transformer model layers. Embeddings are trained end-to-end and combined with positional encodings; they may be tied with the output un-embedding matrix to reduce parameter count and improve training stability.",
+  "definition": "A token embedding is a learned mapping from each discrete token in a model's vocabulary to a dense, continuous vector. It is the first layer of a transformer language model, implemented as a lookup table whose rows are trained by gradient descent together with the rest of the network. The resulting vectors give the later layers a numerical representation of tokens that is context-free at input and becomes contextual as it passes through the model.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-technique",
@@ -110,8 +110,8 @@
     "standardizedBy": [],
     "partOf": [
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
         "id": "urn:ngm:class:encoder-decoder",
@@ -248,10 +248,6 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
       },
@@ -280,5 +276,102 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1706.03762"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1810.04805"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2104.09864"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://jmlr.org/papers/v3/bengio03a.html"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1301.3781"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/D14-1162/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1607.04606"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1802.05365"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1508.07909"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1808.06226"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/2026.findings-acl.1618.pdf"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/pdf/2605.29459"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1608.05859"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2603.26663v1"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1909.11942"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2601.22040v1"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2610.04002v2"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2507.04886"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/2026.cl-1.9.pdf"
+    }
+  ]
 }

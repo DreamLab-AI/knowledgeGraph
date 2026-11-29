@@ -253,10 +253,6 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
       },
@@ -338,8 +334,12 @@
       "label": "MS Phi models"
     },
     {
-      "slug": "recurrent-neural-network",
-      "label": "Recurrent Neural Network"
+      "slug": "multi-label-classification",
+      "label": "Multi-Label Classification"
+    },
+    {
+      "slug": "physics-informed-neural-network",
+      "label": "Physics-Informed Neural Network"
     },
     {
       "slug": "recurrent-neural-network",

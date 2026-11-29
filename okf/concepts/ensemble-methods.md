@@ -10,7 +10,6 @@ quality: 0.72
 is-a:
   - urn:ngm:class:machine-learning
   - urn:ngm:class:ai-technique
-  - urn:ngm:class:machine-learning
 hasPart:
   - urn:ngm:class:bagging
   - urn:ngm:class:boosting

@@ -71,8 +71,8 @@
         "label": "Signal Protocol"
       },
       {
-        "id": "urn:ngm:class:vpn",
-        "label": "VPN"
+        "id": "urn:ngm:class:virtual-private-network",
+        "label": "Virtual Private Network"
       }
     ],
     "contrastsWith": [],
@@ -206,8 +206,20 @@
         "label": "Commitment Scheme"
       },
       {
+        "id": "urn:ngm:class:diffie-hellman-key-exchange",
+        "label": "Diffie-Hellman Key Exchange"
+      },
+      {
+        "id": "urn:ngm:class:ipsec",
+        "label": "IPsec"
+      },
+      {
         "id": "urn:ngm:class:key-exchange",
         "label": "Key Exchange Protocol"
+      },
+      {
+        "id": "urn:ngm:class:transport-layer-security",
+        "label": "TLS (Transport Layer Security)"
       },
       {
         "id": "urn:ngm:class:asymmetric-encryption",
@@ -216,24 +228,20 @@
       {
         "id": "urn:ngm:class:digital-signature",
         "label": "Digital Signature"
-      },
-      {
-        "id": "urn:ngm:class:hash-function",
-        "label": "Hash Function"
-      },
-      {
-        "id": "urn:ngm:class:symmetric-encryption",
-        "label": "Symmetric Encryption"
-      },
-      {
-        "id": "urn:ngm:class:zero-knowledge-proof",
-        "label": "Zero-Knowledge Proof"
       }
     ],
     "requires": [
       {
+        "id": "urn:ngm:class:cryptographic-hash-function",
+        "label": "Cryptographic Hash Functions"
+      },
+      {
         "id": "urn:ngm:class:digital-signature",
         "label": "Digital Signature"
+      },
+      {
+        "id": "urn:ngm:class:encryption",
+        "label": "Encryption"
       },
       {
         "id": "urn:ngm:class:encryption-scheme",
@@ -254,17 +262,13 @@
       {
         "id": "urn:ngm:class:key-management",
         "label": "Key Management"
-      },
-      {
-        "id": "urn:ngm:class:hardware-security-module",
-        "label": "Hardware Security Module"
-      },
-      {
-        "id": "urn:ngm:class:random-number-generation",
-        "label": "Random Number Generation"
       }
     ],
     "enables": [
+      {
+        "id": "urn:ngm:class:authentication",
+        "label": "Authentication"
+      },
       {
         "id": "urn:ngm:class:blockchain-security",
         "label": "Blockchain Security"
@@ -274,28 +278,24 @@
         "label": "Consensus Protocol"
       },
       {
+        "id": "urn:ngm:class:kerberos",
+        "label": "Kerberos"
+      },
+      {
+        "id": "urn:ngm:class:key-exchange",
+        "label": "Key Exchange"
+      },
+      {
+        "id": "urn:ngm:class:non-repudiation",
+        "label": "Non-Repudiation"
+      },
+      {
         "id": "urn:ngm:class:privacy-preservation",
         "label": "Privacy Preservation"
       },
       {
         "id": "urn:ngm:class:zero-knowledge-proof",
         "label": "Zero-Knowledge Proof"
-      },
-      {
-        "id": "urn:ngm:class:authentication",
-        "label": "Authentication"
-      },
-      {
-        "id": "urn:ngm:class:cryptographic-protocol",
-        "label": "Cryptographic Protocol"
-      },
-      {
-        "id": "urn:ngm:class:digital-asset",
-        "label": "Digital Asset"
-      },
-      {
-        "id": "urn:ngm:class:digital-identity",
-        "label": "Digital Identity"
       }
     ],
     "dependsOn": [
@@ -334,12 +334,20 @@
     ],
     "implements": [
       {
+        "id": "urn:ngm:class:message-authentication-code",
+        "label": "Message Authentication Codes"
+      },
+      {
         "id": "urn:ngm:class:security-framework",
         "label": "Security Framework"
       },
       {
         "id": "urn:ngm:class:trust-model",
         "label": "Trust Model"
+      },
+      {
+        "id": "urn:ngm:class:zero-knowledge-proof",
+        "label": "Zero-Knowledge Proofs"
       },
       {
         "id": "urn:ngm:class:blockchain",
@@ -351,6 +359,10 @@
       }
     ],
     "contrastsWith": [
+      {
+        "id": "urn:ngm:class:obfuscation",
+        "label": "Obfuscation"
+      },
       {
         "id": "urn:ngm:class:post-quantum-cryptography",
         "label": "Post-Quantum Cryptography"
@@ -378,16 +390,24 @@
       {
         "id": "urn:ngm:class:self-organisation",
         "label": "Self-Organisation"
-      },
-      {
-        "id": "urn:ngm:class:application-layer",
-        "label": "Application Layer"
       }
     ],
     "bridgesTo": [
       {
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
+      },
+      {
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
+      },
+      {
         "id": "urn:ngm:class:multi-party-computation",
         "label": "Multi-Party Computation"
+      },
+      {
+        "id": "urn:ngm:class:network-security",
+        "label": "Network Security"
       },
       {
         "id": "urn:ngm:class:post-quantum-cryptography",
@@ -402,23 +422,15 @@
         "label": "Machine Learning"
       },
       {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
-      },
-      {
         "id": "urn:ngm:class:decentralised-identity",
         "label": "Decentralised Identity"
-      },
-      {
-        "id": "urn:ngm:class:federated-learning",
-        "label": "Federated Learning"
-      },
-      {
-        "id": "urn:ngm:class:ai-governance-law-and-privacy",
-        "label": "AI Governance Law and Privacy"
       }
     ],
     "uses": [
+      {
+        "id": "urn:ngm:class:asymmetric-encryption",
+        "label": "Asymmetric Key Cryptography"
+      },
       {
         "id": "urn:ngm:class:ecdsa",
         "label": "ECDSA"
@@ -436,6 +448,10 @@
         "label": "Schnorr Signature"
       },
       {
+        "id": "urn:ngm:class:symmetric-encryption",
+        "label": "Symmetric Key Cryptography"
+      },
+      {
         "id": "urn:ngm:class:cryptographic-primitive",
         "label": "Cryptographic Primitive"
       },
@@ -446,8 +462,16 @@
     ],
     "supports": [
       {
+        "id": "urn:ngm:class:data-integrity",
+        "label": "Data Integrity"
+      },
+      {
         "id": "urn:ngm:class:digital-asset",
         "label": "Digital Asset"
+      },
+      {
+        "id": "urn:ngm:class:network-security",
+        "label": "Network Security"
       },
       {
         "id": "urn:ngm:class:smart-contract",
@@ -468,14 +492,6 @@
       {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
-      },
-      {
-        "id": "urn:ngm:class:decentralised-application",
-        "label": "Decentralised Application"
-      },
-      {
-        "id": "urn:ngm:class:privacy-framework",
-        "label": "Privacy Framework"
       }
     ],
     "standardizedBy": [
@@ -508,8 +524,8 @@
         "label": "OECD Principles on AI"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -536,6 +552,14 @@
         "label": "Digital Infrastructure"
       },
       {
+        "id": "urn:ngm:class:formal-verification",
+        "label": "Formal Verification"
+      },
+      {
+        "id": "urn:ngm:class:post-quantum-cryptography",
+        "label": "Post-Quantum Cryptography"
+      },
+      {
         "id": "urn:ngm:class:homomorphic-encryption",
         "label": "Homomorphic Encryption"
       },
@@ -550,14 +574,6 @@
       {
         "id": "urn:ngm:class:access-control",
         "label": "Access Control"
-      },
-      {
-        "id": "urn:ngm:class:threat-model",
-        "label": "Threat Model"
-      },
-      {
-        "id": "urn:ngm:class:supply-chain-security",
-        "label": "Supply Chain Security"
       }
     ]
   },

@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "The creative industries are the economic sectors that generate value primarily from individual creativity, skill, and intellectual property, spanning design, fashion, film, music, gaming, advertising, architecture, and publishing. They combine cultural production with commercial distribution and are increasingly reshaped by generative AI tooling. As an economic domain they constitute a significant employer and exporter of cultural goods \u2014 contributing \u00a3124 billion in gross value added to the UK economy in 2023 \u2014 while simultaneously representing the sector most affected by unresolved questions of copyright, training data use, and AI-enabled labour displacement.",
+  "definition": "The creative industries are the group of economic sectors whose value derives mainly from individual creativity, skill and the exploitation of intellectual property. The category was formalised by the UK Department for Culture, Media and Sport in 1998 and covers advertising, architecture, design, fashion, film, games, music, publishing and the performing arts. It is now defined as much by its exposure to generative AI, and by the unresolved question of how copyright applies to model training, as by its economic weight.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:economics",
@@ -74,8 +74,8 @@
         "label": "Copyright"
       },
       {
-        "id": "urn:ngm:class:intellectual-property-rights-framework",
-        "label": "Intellectual Property Rights Framework"
+        "id": "urn:ngm:class:intellectual-property-rights",
+        "label": "Intellectual Property Rights"
       },
       {
         "id": "urn:ngm:class:licensing",
@@ -200,8 +200,8 @@
         "label": "AI Regulation"
       },
       {
-        "id": "urn:ngm:class:intellectual-property-rights-framework",
-        "label": "Intellectual Property Rights Framework"
+        "id": "urn:ngm:class:intellectual-property-rights",
+        "label": "Intellectual Property Rights"
       }
     ],
     "partOf": [],
@@ -239,8 +239,8 @@
         "label": "AI Governance"
       },
       {
-        "id": "urn:ngm:class:procedural-content-generation",
-        "label": "Procedural Content Generation"
+        "id": "urn:ngm:class:procedural-generation",
+        "label": "Procedural Generation"
       }
     ]
   },
@@ -481,8 +481,8 @@
         "label": "Pure Engineering"
       },
       {
-        "id": "urn:ngm:class:technical-standards",
-        "label": "Technical Standards"
+        "id": "urn:ngm:class:technical-standard",
+        "label": "Technical Standard"
       },
       {
         "id": "urn:ngm:class:mathematical-hard-problems",
@@ -537,8 +537,8 @@
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:agent-based-models",
-        "label": "Agent-Based Models"
+        "id": "urn:ngm:class:agent-based-modelling",
+        "label": "Agent-Based Modelling"
       },
       {
         "id": "urn:ngm:class:causal-inference",
@@ -605,16 +605,16 @@
     ],
     "standardizedBy": [
       {
+        "id": "urn:ngm:class:bank-for-international-settlements",
+        "label": "Bank for International Settlements"
+      },
+      {
         "id": "urn:ngm:class:bank-of-england",
         "label": "Bank of England"
       },
       {
-        "id": "urn:ngm:class:bis",
-        "label": "BIS"
-      },
-      {
-        "id": "urn:ngm:class:financial-conduct-authority",
-        "label": "Financial Conduct Authority"
+        "id": "urn:ngm:class:fca",
+        "label": "FCA"
       },
       {
         "id": "urn:ngm:class:hm-treasury",
@@ -645,16 +645,16 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:agents",
-        "label": "Agents"
+        "id": "urn:ngm:class:agent",
+        "label": "Agent"
       },
       {
         "id": "urn:ngm:class:ai-liability",
         "label": "AI Liability"
       },
       {
-        "id": "urn:ngm:class:ai-risks",
-        "label": "AI Risks"
+        "id": "urn:ngm:class:ai-risk",
+        "label": "AI Risk"
       },
       {
         "id": "urn:ngm:class:aml-kyc-compliance",
@@ -700,8 +700,8 @@
       "label": "Copyright"
     },
     {
-      "slug": "intellectual-property-rights-framework",
-      "label": "Intellectual Property Rights Framework"
+      "slug": "intellectual-property-rights",
+      "label": "Intellectual Property Rights"
     },
     {
       "slug": "film-production",
@@ -894,5 +894,97 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.nesta.org.uk/report/beyond-the-creative-industries/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/statistics/dcms-economic-estimates-gva-2024-provisional/dcms-sectors-economic-estimates-gross-value-added-2024-provisional"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/statistics/economic-estimates-employment-january-2024-to-december-2024-for-dcms-sectors"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/statistics/dcms-sectors-economic-estimates-trade-2022-and-2023"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/news/380-million-boost-for-creative-industries-to-help-drive-innovation-regional-growth-and-investment"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://assets.publishing.service.gov.uk/media/685943ddb328f1ba50f3cf15/industrial_strategy_creative_industries_sector_plan.pdf"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://questions-statements.parliament.uk/written-statements/detail/2025-06-23/hlws729"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/news/uk-creative-businesses-to-benefit-from-funding-package"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/publications/copyright-and-artificial-intelligence-progress-report/copyright-and-artificial-intelligence-statement-of-progress-under-section-137-data-use-and-access-act"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.skadden.com/-/media/files/publications/2026/04/insights-april-2026/march-6-2026-house-of-lords-report-article-7.pdf"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://assets.publishing.service.gov.uk/media/69ba692226909a14239612e4/CP2602959_-_Report_on_Copyright_and_Artificial_Intelligence_web.pdf"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.osborneclarke.com/insights/opted-out-uk-government-moves-away-preferred-position-ai-and-copyright-following-report"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2025/2863"
+    },
+    {
+      "id": "14",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act"
+    },
+    {
+      "id": "15",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.musicbusinessworldwide.com/four-music-datasets-holding-millions-of-tracks-are-being-shared-among-ai-developers-the-atlantic-reports/"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.reuters.com/legal/litigation/warner-music-settles-with-ai-firm-udio-plans-joint-platform-2025-11-19/"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.reuters.com/legal/litigation/warner-music-group-settles-copyright-case-with-suno-licensed-ai-music-2025-11-25/"
+    }
+  ]
 }

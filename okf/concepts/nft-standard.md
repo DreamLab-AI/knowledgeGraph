@@ -14,12 +14,11 @@ hasPart:
   - urn:ngm:class:erc-1155
   - urn:ngm:class:eip-2981
   - urn:ngm:class:token-metadata
-  - urn:ngm:class:token-metadata
 requires:
   - urn:ngm:class:blockchain
   - urn:ngm:class:decentralised-storage
 enables:
-  - urn:ngm:class:non-fungible-token
+  - urn:ngm:class:nft
   - urn:ngm:class:digital-ownership
   - urn:ngm:class:nft-marketplace
   - urn:ngm:class:on-chain-royalty
@@ -30,6 +29,7 @@ dependsOn:
 implements:
   - urn:ngm:class:smart-contract
   - urn:ngm:class:ethereum-improvement-proposal
+  - urn:ngm:class:blockchain
 contrastsWith:
   - urn:ngm:class:erc-20
   - urn:ngm:class:fungible-token
@@ -37,12 +37,10 @@ bridgesTo:
   - urn:ngm:class:digital-twin
   - urn:ngm:class:metaverse
   - urn:ngm:class:provenance-tracking
-  - urn:ngm:class:metaverse
 supports:
   - urn:ngm:class:digital-art
-  - urn:ngm:class:tokenised-real-world-assets
+  - urn:ngm:class:real-world-asset
   - urn:ngm:class:gaming-asset
-  - urn:ngm:class:tokenised-real-world-assets
 standardizedBy:
   - urn:ngm:class:ethereum-smart-contract-platform-foundation
 relatedTo:

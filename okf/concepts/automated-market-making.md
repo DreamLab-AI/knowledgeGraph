@@ -14,7 +14,6 @@ requires:
   - urn:ngm:class:price-oracle
   - urn:ngm:class:smart-contract-deployment
   - urn:ngm:class:liquidity-provision
-  - urn:ngm:class:price-oracle
 enables:
   - urn:ngm:class:decentralized-trading
   - urn:ngm:class:liquidity-mining

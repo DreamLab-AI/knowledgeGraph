@@ -327,7 +327,7 @@
         "label": "Corrigibility"
       },
       {
-        "id": "urn:ngm:class:distributional-shift",
+        "id": "urn:ngm:class:distribution-shift",
         "label": "Distributional Shift"
       },
       {

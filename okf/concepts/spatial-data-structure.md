@@ -14,12 +14,10 @@ hasPart:
   - urn:ngm:class:bounding-volume-hierarchy
   - urn:ngm:class:bsp-tree
   - urn:ngm:class:quadtree
-  - urn:ngm:class:octree-spatial-index
   - urn:ngm:class:k-d-tree
   - urn:ngm:class:r-tree
   - urn:ngm:class:spatial-hash-grid
 requires:
-  - urn:ngm:class:spatial-index
   - urn:ngm:class:spatial-index
 enables:
   - urn:ngm:class:collision-detection
@@ -28,7 +26,6 @@ enables:
   - urn:ngm:class:frustum-culling
   - urn:ngm:class:nearest-neighbor-search
   - urn:ngm:class:path-planning
-  - urn:ngm:class:nearest-neighbor-search
 contrastsWith:
   - urn:ngm:class:uniform-grid
   - urn:ngm:class:brute-force-collision

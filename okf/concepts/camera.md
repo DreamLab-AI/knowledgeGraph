@@ -4,17 +4,16 @@ type: Class
 title: Camera
 resource: urn:ngm:class:camera
 domain: robotics
-description: An imaging sensor device that captures visual information in robotics and spatial-computing systems, enabling computer vision applications including object detection, SLAM, 3D reconstruction, visual servoing, and semantic scene understanding through various modalities (RGB, depth, thermal, event-based) and sensor technologies (CCD, CMOS, ToF, structured light).
+description: A camera, in robotics and spatial computing, is an imaging sensor system that forms an image of a scene through optics and converts it into digital data for a machine to interpret. It combines a lens, an image sensor, a processing unit and a calibration model. Variants include monocular, stereo, depth, thermal and event-based designs, and its output feeds detection, mapping, reconstruction and con
 maturity: established
 quality: 0.72
 is-a:
   - urn:ngm:class:sensor
-  - urn:ngm:class:visualperception
+  - urn:ngm:class:visual-perception
 hasPart:
   - urn:ngm:class:image-sensor
   - urn:ngm:class:lens
   - urn:ngm:class:camera-calibration
-  - urn:ngm:class:imagesensor
   - urn:ngm:class:processingunit
   - urn:ngm:class:camera-calibration
 requires:
@@ -24,11 +23,10 @@ enables:
   - urn:ngm:class:3-d-reconstruction
   - urn:ngm:class:object-detection
   - urn:ngm:class:semantic-segmentation
-  - urn:ngm:class:slam
+  - urn:ngm:class:simultaneous-localisation-and-mapping
   - urn:ngm:class:visual-odometry
   - urn:ngm:class:depth-estimation
   - urn:ngm:class:object-detection
-  - urn:ngm:class:3dreconstruction
   - urn:ngm:class:semantic-segmentation
 dependsOn:
   - urn:ngm:class:computer-vision
@@ -47,13 +45,13 @@ standardizedBy:
   - urn:ngm:class:ieee
   - urn:ngm:class:iso-iec
 partOf:
-  - urn:ngm:class:robot-perception
+  - urn:ngm:class:robotics-perception
 relatedTo:
   - urn:ngm:class:structure-from-motion
   - urn:ngm:class:neural-radiance-field
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T22:00:00Z"}
 ---
 
 # Camera
 
-An imaging sensor device that captures visual information in robotics and spatial-computing systems, enabling computer vision applications including object detection, SLAM, 3D reconstruction, visual servoing, and semantic scene understanding through various modalities (RGB, depth, thermal, event-based) and sensor technologies (CCD, CMOS, ToF, structured light).
+A camera, in robotics and spatial computing, is an imaging sensor system that forms an image of a scene through optics and converts it into digital data for a machine to interpret. It combines a lens, an image sensor, a processing unit and a calibration model. Variants include monocular, stereo, depth, thermal and event-based designs, and its output feeds detection, mapping, reconstruction and control.

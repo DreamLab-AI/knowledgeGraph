@@ -25,7 +25,7 @@ contrastsWith:
   - urn:ngm:class:groth-16
 bridgesTo:
   - urn:ngm:class:security
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
 uses:
   - urn:ngm:class:elliptic-curve-cryptography
   - urn:ngm:class:commitment-scheme

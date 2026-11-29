@@ -68,8 +68,8 @@
         "label": "Human-AI Collaboration"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       }
     ],
     "dependsOn": [],
@@ -286,10 +286,6 @@
       "label": "Accessibility Tree"
     },
     {
-      "slug": "accessibility-tree",
-      "label": "Accessibility Tree"
-    },
-    {
       "slug": "accessibility",
       "label": "Accessibility"
     },
@@ -326,12 +322,8 @@
       "label": "Brain Computer Interfaces"
     },
     {
-      "slug": "chatbots",
-      "label": "Chatbots"
-    },
-    {
-      "slug": "chatbots",
-      "label": "Chatbots"
+      "slug": "chatbot",
+      "label": "Chatbot"
     },
     {
       "slug": "cognitive-ai",
@@ -378,10 +370,6 @@
       "label": "Empathetic AI"
     },
     {
-      "slug": "empathetic-ai",
-      "label": "Empathetic AI"
-    },
-    {
       "slug": "extended-reality-xr",
       "label": "Extended Reality (XR)"
     },
@@ -396,14 +384,6 @@
     {
       "slug": "hand-tracking",
       "label": "Hand Tracking"
-    },
-    {
-      "slug": "hand-tracking",
-      "label": "Hand Tracking"
-    },
-    {
-      "slug": "mixed-reality",
-      "label": "Mixed Reality"
     },
     {
       "slug": "mixed-reality",
@@ -428,10 +408,6 @@
     {
       "slug": "product-design",
       "label": "Product Design"
-    },
-    {
-      "slug": "prompt-engineering",
-      "label": "Prompt Engineering"
     },
     {
       "slug": "prompt-engineering",

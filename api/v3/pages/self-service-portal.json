@@ -148,8 +148,8 @@
         "label": "User Experience"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",
@@ -180,8 +180,8 @@
     ],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:application-programming-interface",
-        "label": "Application Programming Interface"
+        "id": "urn:ngm:class:api",
+        "label": "API"
       },
       {
         "id": "urn:ngm:class:command-line-interface",
@@ -268,8 +268,8 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:w-3-c-standards",
-        "label": "W3C Standards"
+        "id": "urn:ngm:class:w-3-c-standard",
+        "label": "W3C Standard"
       },
       {
         "id": "urn:ngm:class:wcag-2-2",

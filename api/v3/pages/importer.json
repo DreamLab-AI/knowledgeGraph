@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A natural or legal person located or established in the Union that places on the market an AI system that bears the name or trademark of a natural or legal person established in a third country.",
+  "definition": "In the European Union's [[EU AI Act]], an importer is a natural or legal person located or established in the Union that places on the market an [[AI System]] bearing the name or trademark of a person established in a third country. The role gives non-EU providers a point of accountability inside the single market. For high-risk systems the importer must verify conformity before placing the system on the market, and must keep records and cooperate with authorities.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:sc-standards-and-interop",
@@ -120,12 +120,12 @@
         "label": "glTF (3D File Format)"
       },
       {
-        "id": "urn:ngm:class:open-usd",
-        "label": "OpenUSD"
-      },
-      {
         "id": "urn:ngm:class:open-xr",
         "label": "OpenXR"
+      },
+      {
+        "id": "urn:ngm:class:universal-scene-description",
+        "label": "OpenUSD"
       }
     ],
     "requires": [
@@ -184,8 +184,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",
@@ -344,5 +344,57 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.rtr.at/rtr/service/ki-servicestelle/ai-act/actors.en.html"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-23"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-25"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-99"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:32024L2853"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2026/1744"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/news/ai-omnibus-enters-force"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1910754"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.cuatrecasas.com/resources/ai-omnibus-regulation-eng-txt-6a6c91679b13e331880996.pdf?v1.100.3.20261002"
+    }
+  ]
 }

@@ -15,14 +15,13 @@ requires:
   - urn:ngm:class:enterprise-resource-planning
 enables:
   - urn:ngm:class:warehouse-automation
-  - urn:ngm:class:logistics-management
+  - urn:ngm:class:logistics
 dependsOn:
   - urn:ngm:class:enterprise-resource-planning
 implements:
   - urn:ngm:class:inventory-management
 bridgesTo:
   - urn:ngm:class:warehouse-automation
-  - urn:ngm:class:fleet-management
   - urn:ngm:class:fleet-management
 uses:
   - urn:ngm:class:barcode

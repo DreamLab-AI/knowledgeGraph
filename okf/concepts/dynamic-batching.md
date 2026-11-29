@@ -3,8 +3,8 @@ okf_version: "0.2"
 type: Class
 title: Dynamic Batching
 resource: urn:ngm:class:dynamic-batching
-domain: ai
-description: Dynamic batching is a serving-system technique that aggregates multiple independently arriving inference requests into a single batch for joint GPU execution, without requiring a fixed batch size determined at service startup. Requests are collected over a short time window or until a target batch size is reached, then processed together in one forward pass, amortising the fixed overhead of GPU ke
+domain: artificial-intelligence
+description: Dynamic batching is a model-serving technique in which a server groups independently arriving inference requests into a single batch at run time, rather than at a fixed size set in advance. Requests wait briefly in a queue until a size limit or time limit is reached, then run together in one forward pass on a GPU or other accelerator. The approach trades a small, bounded increase in per-request la
 maturity: established
 quality: 0.91
 is-a:
@@ -29,7 +29,7 @@ enables:
   - urn:ngm:class:gpu-utilisation
   - urn:ngm:class:llm-api
 dependsOn:
-  - urn:ngm:class:transformer
+  - urn:ngm:class:transformer-architecture
   - urn:ngm:class:kv-cache
   - urn:ngm:class:gpu-acceleration
   - urn:ngm:class:attention-mechanism
@@ -73,9 +73,9 @@ relatedTo:
   - urn:ngm:class:slo-aware-scheduling
   - urn:ngm:class:mlops
   - urn:ngm:class:quantisation
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T01:15:00Z"}
 ---
 
 # Dynamic Batching
 
-Dynamic batching is a serving-system technique that aggregates multiple independently arriving inference requests into a single batch for joint GPU execution, without requiring a fixed batch size determined at service startup. Requests are collected over a short time window or until a target batch size is reached, then processed together in one forward pass, amortising the fixed overhead of GPU kernel launches and memory transfers across requests. This substantially increases GPU utilisation and throughput compared with processing each request independently, at the cost of a small, controllable increase in per-request latency.
+Dynamic batching is a model-serving technique in which a server groups independently arriving inference requests into a single batch at run time, rather than at a fixed size set in advance. Requests wait briefly in a queue until a size limit or time limit is reached, then run together in one forward pass on a GPU or other accelerator. The approach trades a small, bounded increase in per-request latency for much higher hardware utilisation and throughput.

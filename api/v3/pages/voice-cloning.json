@@ -51,16 +51,8 @@
         "label": "Accessibility Technology"
       },
       {
-        "id": "urn:ngm:class:voice-assistant",
-        "label": "Personalised Voice Assistant"
-      },
-      {
         "id": "urn:ngm:class:audiobook-narration",
         "label": "Audiobook Narration"
-      },
-      {
-        "id": "urn:ngm:class:accessibility",
-        "label": "Accessibility Technology"
       },
       {
         "id": "urn:ngm:class:audio-deepfake",
@@ -111,8 +103,8 @@
         "label": "Diffusion Model"
       },
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
         "id": "urn:ngm:class:vocoder",
@@ -128,8 +120,8 @@
         "label": "Deepfakes"
       },
       {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       },
       {
         "id": "urn:ngm:class:natural-language-processing",
@@ -182,16 +174,16 @@
         "label": "Neural Vocoder"
       },
       {
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
+      },
+      {
         "id": "urn:ngm:class:coreference-resolution",
         "label": "Coreference Resolution"
       },
       {
         "id": "urn:ngm:class:machine-translation",
         "label": "Machine Translation"
-      },
-      {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
       },
       {
         "id": "urn:ngm:class:text-classification",
@@ -280,8 +272,8 @@
     ],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       },
       {
         "id": "urn:ngm:class:rule-based-systems",
@@ -294,6 +286,10 @@
     ],
     "bridgesTo": [
       {
+        "id": "urn:ngm:class:assistive-technology",
+        "label": "Assistive Technology"
+      },
+      {
         "id": "urn:ngm:class:extended-reality",
         "label": "Extended Reality"
       },
@@ -302,8 +298,8 @@
         "label": "Human Computer Interaction"
       },
       {
-        "id": "urn:ngm:class:knowledge-graphs",
-        "label": "Knowledge Graphs"
+        "id": "urn:ngm:class:knowledge-graph",
+        "label": "Knowledge Graph"
       },
       {
         "id": "urn:ngm:class:multimodal-ai-architecture-ai",
@@ -320,10 +316,6 @@
       {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
-      },
-      {
-        "id": "urn:ngm:class:telecollaboration",
-        "label": "Telecollaboration"
       }
     ],
     "uses": [
@@ -340,8 +332,16 @@
         "label": "Attention Mechanism"
       },
       {
-        "id": "urn:ngm:class:transformer-architecture",
-        "label": "Transformer Architecture"
+        "id": "urn:ngm:class:generative-adversarial-network",
+        "label": "Generative Adversarial Network"
+      },
+      {
+        "id": "urn:ngm:class:neural-audio-codec",
+        "label": "Neural Audio Codec"
+      },
+      {
+        "id": "urn:ngm:class:wave-net",
+        "label": "WaveNet"
       },
       {
         "id": "urn:ngm:class:recurrent-neural-network",
@@ -350,10 +350,6 @@
       {
         "id": "urn:ngm:class:transfer-learning",
         "label": "Transfer Learning"
-      },
-      {
-        "id": "urn:ngm:class:word-embeddings",
-        "label": "Word Embeddings"
       }
     ],
     "partOf": [
@@ -372,12 +368,20 @@
         "label": "Audio Processing"
       },
       {
+        "id": "urn:ngm:class:audio-synthesis",
+        "label": "Audio Synthesis"
+      },
+      {
         "id": "urn:ngm:class:dialogue-system",
         "label": "Dialogue System"
       },
       {
         "id": "urn:ngm:class:large-language-model",
         "label": "Large Language Model"
+      },
+      {
+        "id": "urn:ngm:class:natural-language-generation",
+        "label": "Natural Language Generation"
       },
       {
         "id": "urn:ngm:class:natural-language-understanding",
@@ -390,14 +394,6 @@
       {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
-      },
-      {
-        "id": "urn:ngm:class:ai-technique",
-        "label": "AI Technique"
-      },
-      {
-        "id": "urn:ngm:class:responsible-ai",
-        "label": "Responsible AI"
       }
     ]
   },
@@ -426,6 +422,18 @@
     {
       "slug": "face-swap",
       "label": "Face Swap"
+    },
+    {
+      "slug": "mel-spectrogram",
+      "label": "Mel-Spectrogram"
+    },
+    {
+      "slug": "residual-vector-quantisation",
+      "label": "Residual Vector Quantisation"
+    },
+    {
+      "slug": "source-separation",
+      "label": "Source Separation"
     },
     {
       "slug": "speech-and-voice",

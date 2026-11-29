@@ -88,8 +88,8 @@
         "label": "Zero Trust Architecture"
       },
       {
-        "id": "urn:ngm:class:intrusion-detection-system",
-        "label": "Intrusion Detection System"
+        "id": "urn:ngm:class:intrusion-detection",
+        "label": "Intrusion Detection"
       },
       {
         "id": "urn:ngm:class:defence-in-depth",
@@ -345,6 +345,12 @@
         "label": "Data"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:regulatory-compliance",
@@ -393,8 +399,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -437,6 +443,10 @@
     {
       "slug": "cybersecurity-risk-management",
       "label": "Cybersecurity Risk Management"
+    },
+    {
+      "slug": "technology-policy",
+      "label": "Technology Policy"
     }
   ],
   "reviewBinding": {

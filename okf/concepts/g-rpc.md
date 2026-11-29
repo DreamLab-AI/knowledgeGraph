@@ -36,7 +36,7 @@ supports:
 standardizedBy:
   - urn:ngm:class:cloud-native-computing-foundation
 relatedTo:
-  - urn:ngm:class:microservices-architecture
+  - urn:ngm:class:microservices
   - urn:ngm:class:api-standard
   - urn:ngm:class:api-gateway
   - urn:ngm:class:mutual-tls

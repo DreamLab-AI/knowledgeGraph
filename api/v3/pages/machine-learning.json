@@ -4,18 +4,18 @@
   "slug": "machine-learning",
   "public": true,
   "classIri": "urn:ngm:class:machine-learning",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Machine Learning is a sub-field of Artificial Intelligence in which computational systems learn to improve their performance on tasks by identifying statistical patterns in data rather than by following explicitly programmed rules. A model is exposed to a training dataset, an optimisation algorithm adjusts its parameters to minimise a loss function, and the resulting parameters generalise to unseen inputs. The discipline encompasses supervised learning from labelled examples, unsupervised learning from unlabelled structure, and reinforcement learning from reward signals in interactive environments. Foundational to modern AI stacks, machine learning underpins capabilities ranging from image recognition and natural language processing to recommendation systems and autonomous decision-making.",
+  "definition": "Machine learning is the branch of [[Artificial Intelligence]] concerned with algorithms that improve at a task by fitting statistical models to data rather than following hand-written rules. A training procedure adjusts a model's parameters to reduce a measured error, and the fitted model is then judged on how well it generalises to inputs it has not seen. It underlies modern language, vision, recommendation and forecasting systems.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:artificial-intelligence",
@@ -84,6 +84,10 @@
       {
         "id": "urn:ngm:class:ai-infrastructure",
         "label": "AI Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:neural-network-architecture",
+        "label": "Neural Network Architecture"
       }
     ],
     "enables": [
@@ -114,6 +118,22 @@
       {
         "id": "urn:ngm:class:deep-learning",
         "label": "Deep Learning"
+      },
+      {
+        "id": "urn:ngm:class:adaptive-npcs",
+        "label": "Adaptive NPCs"
+      },
+      {
+        "id": "urn:ngm:class:content-generation",
+        "label": "Content Generation"
+      },
+      {
+        "id": "urn:ngm:class:personalized-experiences",
+        "label": "Personalized Experiences"
+      },
+      {
+        "id": "urn:ngm:class:smart-virtual-environments",
+        "label": "Smart Virtual Environments"
       }
     ],
     "dependsOn": [
@@ -139,10 +159,6 @@
       {
         "id": "urn:ngm:class:rule-based-systems",
         "label": "Rule-Based System"
-      },
-      {
-        "id": "urn:ngm:class:expert-systems",
-        "label": "Expert System"
       }
     ],
     "bridgesTo": [
@@ -169,6 +185,10 @@
       {
         "id": "urn:ngm:class:association-rule-learning",
         "label": "Association Rule Learning"
+      },
+      {
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
       }
     ],
     "uses": [
@@ -209,8 +229,8 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -276,8 +296,8 @@
         "label": "Neural Network"
       },
       {
-        "id": "urn:ngm:class:dataset-curation",
-        "label": "Dataset Curation"
+        "id": "urn:ngm:class:data-curation",
+        "label": "Data Curation"
       },
       {
         "id": "urn:ngm:class:gpu-compute",
@@ -488,10 +508,6 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
       },
@@ -500,8 +516,8 @@
         "label": "Adversarial Machine Learning"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:ai-research",
@@ -514,6 +530,10 @@
       {
         "id": "urn:ngm:class:artificial-general-intelligence",
         "label": "Artificial General Intelligence"
+      },
+      {
+        "id": "urn:ngm:class:bayesian-deep-learning",
+        "label": "Bayesian Deep Learning"
       }
     ]
   },
@@ -535,16 +555,48 @@
       "label": "latent space"
     },
     {
-      "slug": "machine-learning",
-      "label": "machine learning"
-    },
-    {
       "slug": "overview-of-machine-learning-techniques",
       "label": "Overview of Machine Learning Techniques"
     },
     {
       "slug": "telethrone",
       "label": "Telethrone"
+    },
+    {
+      "slug": "adaptive-npcs",
+      "label": "Adaptive NPCs"
+    },
+    {
+      "slug": "computational-infrastructure",
+      "label": "Computational Infrastructure"
+    },
+    {
+      "slug": "content-generation",
+      "label": "Content Generation"
+    },
+    {
+      "slug": "neural-network-architectures",
+      "label": "Neural Network Architectures"
+    },
+    {
+      "slug": "personalized-experiences",
+      "label": "Personalized Experiences"
+    },
+    {
+      "slug": "smart-virtual-environments",
+      "label": "Smart Virtual Environments"
+    },
+    {
+      "slug": "computer-vision",
+      "label": "Computer Vision"
+    },
+    {
+      "slug": "metaverse",
+      "label": "metaverse"
+    },
+    {
+      "slug": "training-data",
+      "label": "Training Data"
     }
   ],
   "backlinks": [
@@ -565,12 +617,8 @@
       "label": "AI Adoption"
     },
     {
-      "slug": "ai-agent-system",
-      "label": "AI Agent System"
-    },
-    {
-      "slug": "ai-agent-system",
-      "label": "AI Agent System"
+      "slug": "ai-agent",
+      "label": "AI Agent"
     },
     {
       "slug": "ai-applications",
@@ -601,14 +649,6 @@
       "label": "AI Group Formation"
     },
     {
-      "slug": "ai-inference",
-      "label": "AI Inference"
-    },
-    {
-      "slug": "ai-model-development",
-      "label": "AI Model Development"
-    },
-    {
       "slug": "ai-model",
       "label": "AI Model"
     },
@@ -617,8 +657,8 @@
       "label": "AI Research"
     },
     {
-      "slug": "ai-risks",
-      "label": "AI Risks"
+      "slug": "ai-risk",
+      "label": "AI Risk"
     },
     {
       "slug": "ai-safety-research",
@@ -677,10 +717,6 @@
       "label": "Agent-Based Modelling"
     },
     {
-      "slug": "agent-based-models",
-      "label": "Agent-Based Models"
-    },
-    {
       "slug": "alan-turing-institute",
       "label": "Alan Turing Institute"
     },
@@ -709,16 +745,12 @@
       "label": "Artificial Intelligence"
     },
     {
-      "slug": "artificial-intelligence",
-      "label": "Artificial Intelligence"
+      "slug": "artificial-life",
+      "label": "Artificial Life"
     },
     {
       "slug": "audio-processing",
       "label": "Audio Processing"
-    },
-    {
-      "slug": "audio-signal-processing",
-      "label": "Audio Signal Processing"
     },
     {
       "slug": "automatic-prompt-optimisation",
@@ -789,8 +821,8 @@
       "label": "Carbon Footprint Measurement"
     },
     {
-      "slug": "chatbots",
-      "label": "Chatbots"
+      "slug": "chatbot",
+      "label": "Chatbot"
     },
     {
       "slug": "checkpoints",
@@ -909,6 +941,10 @@
       "label": "Constraint Solver"
     },
     {
+      "slug": "content-generation",
+      "label": "Content Generation"
+    },
+    {
       "slug": "context-aware-response",
       "label": "Context Aware Response"
     },
@@ -947,6 +983,10 @@
     {
       "slug": "covariance-matrix",
       "label": "Covariance Matrix"
+    },
+    {
+      "slug": "credit-scoring",
+      "label": "Credit Scoring"
     },
     {
       "slug": "cross-validation",
@@ -1057,6 +1097,10 @@
       "label": "ETSI Domain Data"
     },
     {
+      "slug": "etsi-isg-ai",
+      "label": "ETSI ISG AI"
+    },
+    {
       "slug": "economics",
       "label": "Economics"
     },
@@ -1081,6 +1125,10 @@
       "label": "Feature Attribution"
     },
     {
+      "slug": "feature-representation",
+      "label": "Feature Representation"
+    },
+    {
       "slug": "feed-forward-network",
       "label": "Feed Forward Network"
     },
@@ -1091,6 +1139,10 @@
     {
       "slug": "flexport",
       "label": "Flexport"
+    },
+    {
+      "slug": "fluid-dynamics",
+      "label": "Fluid Dynamics"
     },
     {
       "slug": "generative-ai",
@@ -1137,8 +1189,16 @@
       "label": "Hyper personalisation"
     },
     {
-      "slug": "identity-management-system",
-      "label": "Identity Management System"
+      "slug": "ieee-cig",
+      "label": "IEEE CIG"
+    },
+    {
+      "slug": "ieee-p2976-xai",
+      "label": "IEEE P2976 (XAI)"
+    },
+    {
+      "slug": "identity-management",
+      "label": "Identity Management"
     },
     {
       "slug": "image-classification",
@@ -1157,12 +1217,20 @@
       "label": "Industrial Robot"
     },
     {
+      "slug": "inference",
+      "label": "Inference"
+    },
+    {
       "slug": "information-theory",
       "label": "Information Theory"
     },
     {
       "slug": "intelligent-system",
       "label": "Intelligent System"
+    },
+    {
+      "slug": "interpretability",
+      "label": "Interpretability"
     },
     {
       "slug": "interpretable-ai",
@@ -1183,10 +1251,6 @@
     {
       "slug": "keras",
       "label": "Keras"
-    },
-    {
-      "slug": "knowledge-graphing",
-      "label": "Knowledge Graphing"
     },
     {
       "slug": "knowledge-graphing",
@@ -1222,7 +1286,11 @@
     },
     {
       "slug": "lo-ra-do-ra-etc",
-      "label": "LoRA DoRA etc"
+      "label": "Low-Rank Adaptation Variants"
+    },
+    {
+      "slug": "lyapunov-stability-theory",
+      "label": "Lyapunov Stability Theory"
     },
     {
       "slug": "mitre-atlas",
@@ -1245,8 +1313,8 @@
       "label": "Manipulator Arm"
     },
     {
-      "slug": "metadata-management",
-      "label": "Metadata Management"
+      "slug": "mathematics",
+      "label": "Mathematics"
     },
     {
       "slug": "metadata-management",
@@ -1257,20 +1325,12 @@
       "label": "Mixed Reality"
     },
     {
-      "slug": "model-interpretability",
-      "label": "Model Interpretability"
-    },
-    {
       "slug": "model-layer",
       "label": "Model Layer"
     },
     {
       "slug": "model-optimisation-and-performance",
       "label": "Model Optimisation and Performance"
-    },
-    {
-      "slug": "model-parameters",
-      "label": "Model Parameters"
     },
     {
       "slug": "model-training",
@@ -1313,12 +1373,12 @@
       "label": "Optimal Control"
     },
     {
-      "slug": "particle-filter",
-      "label": "Particle Filter"
+      "slug": "parameter",
+      "label": "Parameter"
     },
     {
-      "slug": "patent",
-      "label": "Patent"
+      "slug": "particle-filter",
+      "label": "Particle Filter"
     },
     {
       "slug": "patent",
@@ -1353,6 +1413,10 @@
       "label": "Prompt Engineering"
     },
     {
+      "slug": "proteomics",
+      "label": "Proteomics"
+    },
+    {
       "slug": "py-torch",
       "label": "PyTorch"
     },
@@ -1377,12 +1441,12 @@
       "label": "Robot Learning"
     },
     {
-      "slug": "robot-perception",
-      "label": "Robot Perception"
-    },
-    {
       "slug": "robot-standard",
       "label": "Robot Standard"
+    },
+    {
+      "slug": "robotics-perception",
+      "label": "Robotics Perception"
     },
     {
       "slug": "robotics-platform",
@@ -1391,6 +1455,10 @@
     {
       "slug": "robotics",
       "label": "Robotics"
+    },
+    {
+      "slug": "siam",
+      "label": "SIAM"
     },
     {
       "slug": "safety-and-alignment",
@@ -1407,6 +1475,14 @@
     {
       "slug": "semi-supervised-learning",
       "label": "Semi-Supervised Learning"
+    },
+    {
+      "slug": "sequential-decision-making",
+      "label": "Sequential Decision Making"
+    },
+    {
+      "slug": "similarity-function",
+      "label": "Similarity Function"
     },
     {
       "slug": "soft-robotics",
@@ -1431,6 +1507,14 @@
     {
       "slug": "storage-infrastructure",
       "label": "Storage Infrastructure"
+    },
+    {
+      "slug": "supervisory-technology",
+      "label": "Supervisory Technology"
+    },
+    {
+      "slug": "systems-biology",
+      "label": "Systems Biology"
     },
     {
       "slug": "telecollaboration-and-telepresence",
@@ -1461,10 +1545,6 @@
       "label": "Training and fine tuning"
     },
     {
-      "slug": "ucl",
-      "label": "UCL"
-    },
-    {
       "slug": "university-college-london",
       "label": "University College London"
     },
@@ -1473,8 +1553,8 @@
       "label": "University of Oxford"
     },
     {
-      "slug": "variational-autoencoders",
-      "label": "Variational Autoencoders"
+      "slug": "variational-autoencoder",
+      "label": "Variational Autoencoder"
     },
     {
       "slug": "wayve",
@@ -1487,15 +1567,133 @@
     {
       "slug": "ai-core-concepts",
       "label": "ai core concepts"
-    },
-    {
-      "slug": "ai-core-concepts",
-      "label": "ai core concepts"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/74296.html"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1412.6980"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1147/rd.33.0210"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://papers.nips.cc/paper/4824-imagenet-classification-with-deep-convolutional-neural-networks"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1038/nature16961"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1706.03762"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1810.04805"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2001.08361"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2501.12948"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2203.02155"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1602.05629"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://hai.stanford.edu/ai-index/2026-ai-index-report/technical-performance"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.microsoft.com/en-us/research/podcast/ai-frontiers-a-deep-dive-into-deep-learning-with-ashley-llorens-and-chris-bishop/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://hai.stanford.edu/ai-index/2026-ai-index-report"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://hai.stanford.edu/ai-index/2026-ai-index-report/research-and-development"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://hai.stanford.edu/assets/files/ai_index_report_2026_chapter_4_economy.pdf"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://hai.stanford.edu/ai-index/2026-ai-index-report/economy"
+    },
+    {
+      "id": "18",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/74438.html"
+    },
+    {
+      "id": "19",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/81230.html"
+    },
+    {
+      "id": "20",
+      "rel": "standard",
+      "resource": "https://doi.org/10.6028/NIST.AI.100-1"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "22",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://hai.stanford.edu/news/inside-the-ai-index-12-takeaways-from-the-2026-report"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://hai.stanford.edu/ai-index"
+    }
+  ]
 }

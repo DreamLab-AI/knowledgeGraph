@@ -22,7 +22,7 @@ enables:
   - urn:ngm:class:avatar
   - urn:ngm:class:immersive-experience
 dependsOn:
-  - urn:ngm:class:graphics-processing-unit
+  - urn:ngm:class:gpu
   - urn:ngm:class:scene-graph
 contrastsWith:
   - urn:ngm:class:animation

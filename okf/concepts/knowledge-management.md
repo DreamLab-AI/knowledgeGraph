@@ -18,7 +18,6 @@ enables:
   - urn:ngm:class:retrieval-augmented-generation
   - urn:ngm:class:organisational-learning
   - urn:ngm:class:decision-support
-  - urn:ngm:class:decision-support
 contrastsWith:
   - urn:ngm:class:data-management
   - urn:ngm:class:document-management
@@ -38,7 +37,6 @@ relatedTo:
   - urn:ngm:class:information-architecture
   - urn:ngm:class:enterprise-search
   - urn:ngm:class:natural-language-processing
-  - urn:ngm:class:information-management
   - urn:ngm:class:community-of-practice
   - urn:ngm:class:tacit-knowledge
   - urn:ngm:class:explicit-knowledge

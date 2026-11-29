@@ -4,7 +4,7 @@ type: Class
 title: Embedded System
 resource: urn:ngm:class:embedded-system
 domain: robotics
-description: Embedded Systems are specialised computing systems designed and deployed to perform dedicated functions within larger mechanical, electronic, or cyber-physical host devices, operating under strict resource constraints, real-time deadlines, and tight hardware-software coupling. They comprise microcontrollers, microprocessors, FPGAs, ASICs, sensors, actuators, and the firmware or RTOS environments t
+description: An embedded system is a computer built into a larger mechanical, electrical or cyber-physical product to perform a dedicated function, usually under tight limits on memory, power, cost and timing. It combines a processor, such as a microcontroller, system-on-chip or FPGA, with sensors, actuators and purpose-written firmware, and is judged by whether it meets its deadlines and safety requirements r
 maturity: mature
 quality: 0.62
 is-a:
@@ -24,7 +24,6 @@ enables:
   - urn:ngm:class:robot-control
   - urn:ngm:class:internet-of-things
   - urn:ngm:class:robotics
-  - urn:ngm:class:internet-of-things
   - urn:ngm:class:industrial-automation
   - urn:ngm:class:edge-ai
   - urn:ngm:class:industrial-automation
@@ -61,13 +60,12 @@ relatedTo:
   - urn:ngm:class:real-time
   - urn:ngm:class:system-on-chip
   - urn:ngm:class:fpga
-  - urn:ngm:class:real-time
   - urn:ngm:class:control-system
   - urn:ngm:class:hardware-security
   - urn:ngm:class:command-and-data-handling
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Embedded System
 
-Embedded Systems are specialised computing systems designed and deployed to perform dedicated functions within larger mechanical, electronic, or cyber-physical host devices, operating under strict resource constraints, real-time deadlines, and tight hardware-software coupling. They comprise microcontrollers, microprocessors, FPGAs, ASICs, sensors, actuators, and the firmware or RTOS environments that orchestrate them. Unlike general-purpose computers, embedded systems are optimised for a specific task domain — motor control, signal processing, network communication, or safety-critical actuation — and must satisfy reliability, power-budget, thermal, and often functional-safety requirements simultaneously. They form the foundational computational layer beneath robotics, industrial automation, consumer electronics, automotive ECUs, medical devices, and the Internet of Things.
+An embedded system is a computer built into a larger mechanical, electrical or cyber-physical product to perform a dedicated function, usually under tight limits on memory, power, cost and timing. It combines a processor, such as a microcontroller, system-on-chip or FPGA, with sensors, actuators and purpose-written firmware, and is judged by whether it meets its deadlines and safety requirements reliably over years of unattended service rather than by general-purpose flexibility.

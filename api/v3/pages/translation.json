@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Machine Translation (MT) is the automated conversion of natural language text or speech from a source language into semantically and pragmatically equivalent target language output, evolving from rule-based symbolic approaches (RBMT, 1950s-1990s) through statistical phrase-based models (SMT, Mose...",
+  "definition": "Translation, in the computational sense, is the automatic conversion of text or speech from a source language into a target language while preserving meaning, register and intent. It developed through rule-based, statistical and neural methods, and is now dominated by Transformer encoder-decoder systems and general-purpose large language models. Quality is judged by automatic metrics and expert human annotation, and varies widely between high-resource and low-resource languages.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-application",
@@ -102,20 +102,16 @@
         "label": "Neural Network Text Tokenisation"
       },
       {
-        "id": "urn:ngm:class:parallel-corpus",
-        "label": "Parallel Corpora"
-      },
-      {
-        "id": "urn:ngm:class:subword-tokenisation",
-        "label": "Subword Segmentation"
-      },
-      {
         "id": "urn:ngm:class:bilingual-evaluation-data",
         "label": "Bilingual Evaluation Data"
       },
       {
         "id": "urn:ngm:class:language-pair-coverage",
         "label": "Language Pair Coverage"
+      },
+      {
+        "id": "urn:ngm:class:tokenization",
+        "label": "Tokenization"
       }
     ],
     "enables": [
@@ -142,10 +138,6 @@
       {
         "id": "urn:ngm:class:low-resource-language-preservation",
         "label": "Low-Resource Language Preservation"
-      },
-      {
-        "id": "urn:ngm:class:content-delivery",
-        "label": "Global Content Delivery"
       }
     ],
     "dependsOn": [
@@ -210,10 +202,6 @@
         "label": "Interpreting"
       },
       {
-        "id": "urn:ngm:class:translation",
-        "label": "Human Translation"
-      },
-      {
         "id": "urn:ngm:class:rule-based-machine-translation",
         "label": "Rule-Based Machine Translation"
       },
@@ -247,10 +235,6 @@
       {
         "id": "urn:ngm:class:human-post-editing",
         "label": "Human Post-Editing"
-      },
-      {
-        "id": "urn:ngm:class:data-augmentation",
-        "label": "Monolingual Data Augmentation"
       }
     ],
     "supports": [
@@ -297,10 +281,6 @@
         "label": "IWSLT"
       },
       {
-        "id": "urn:ngm:class:comet-metric",
-        "label": "COMET Benchmark"
-      },
-      {
         "id": "urn:ngm:class:flores-200-evaluation-set",
         "label": "FLORES-200 Evaluation Set"
       }
@@ -324,16 +304,12 @@
         "label": "Sentiment Analysis"
       },
       {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       },
       {
         "id": "urn:ngm:class:text-to-speech",
         "label": "Text-to-Speech"
-      },
-      {
-        "id": "urn:ngm:class:text-summarisation",
-        "label": "Summarisation"
       }
     ]
   },
@@ -364,9 +340,19 @@
       "slug": "supervised-learning"
     },
     {
+      "id": "urn:ngm:class:transfer-learning",
+      "label": "Transfer Learning",
+      "slug": "transfer-learning"
+    },
+    {
       "id": "urn:ngm:class:artificial-intelligence-core",
       "label": "Artificial Intelligence Core",
       "slug": "artificial-intelligence-core"
+    },
+    {
+      "id": "urn:ngm:class:deep-learning",
+      "label": "Deep Learning",
+      "slug": "deep-learning"
     }
   ],
   "inheritedRelations": {
@@ -410,10 +396,6 @@
         "label": "Language Model"
       },
       {
-        "id": "urn:ngm:class:tokenization",
-        "label": "Tokenisation"
-      },
-      {
         "id": "urn:ngm:class:training-data",
         "label": "Training Data"
       },
@@ -436,6 +418,10 @@
       {
         "id": "urn:ngm:class:word-embedding",
         "label": "Word Embedding"
+      },
+      {
+        "id": "urn:ngm:class:computational-infrastructure",
+        "label": "Computational Infrastructure"
       }
     ],
     "enables": [
@@ -464,12 +450,12 @@
         "label": "Text Generation"
       },
       {
-        "id": "urn:ngm:class:machine-translation",
-        "label": "Machine Translation"
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       },
       {
-        "id": "urn:ngm:class:natural-language-processing",
-        "label": "Natural Language Processing"
+        "id": "urn:ngm:class:machine-translation",
+        "label": "Machine Translation"
       }
     ],
     "dependsOn": [
@@ -494,8 +480,8 @@
         "label": "Pre Trained Language Model"
       },
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
         "id": "urn:ngm:class:word-embedding",
@@ -510,6 +496,10 @@
       {
         "id": "urn:ngm:class:encoder-decoder",
         "label": "Encoder Decoder"
+      },
+      {
+        "id": "urn:ngm:class:recurrent-neural-network",
+        "label": "Recurrent Neural Network"
       },
       {
         "id": "urn:ngm:class:cross-lingual-transfer",
@@ -534,10 +524,6 @@
       {
         "id": "urn:ngm:class:semantics",
         "label": "Semantics"
-      },
-      {
-        "id": "urn:ngm:class:syntax",
-        "label": "Syntax"
       }
     ],
     "contrastsWith": [
@@ -554,6 +540,10 @@
         "label": "Recurrent Neural Network"
       },
       {
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
+      },
+      {
         "id": "urn:ngm:class:psycholinguistics",
         "label": "Psycholinguistics"
       },
@@ -568,24 +558,20 @@
       {
         "id": "urn:ngm:class:semi-supervised-learning",
         "label": "Semi-Supervised Learning"
-      },
-      {
-        "id": "urn:ngm:class:unsupervised-learning",
-        "label": "Unsupervised Learning"
       }
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:knowledge-graphs",
-        "label": "Knowledge Graphs"
+        "id": "urn:ngm:class:knowledge-graph",
+        "label": "Knowledge Graph"
       },
       {
         "id": "urn:ngm:class:multimodal-ai-architecture-ai",
         "label": "Multimodal AI"
       },
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
         "id": "urn:ngm:class:information-retrieval",
@@ -634,18 +620,22 @@
         "label": "Transformer Architecture"
       },
       {
-        "id": "urn:ngm:class:word-embeddings",
-        "label": "Word Embeddings"
+        "id": "urn:ngm:class:word-embedding",
+        "label": "Word Embedding"
       },
       {
-        "id": "urn:ngm:class:fine-tuning",
-        "label": "Fine-Tuning"
+        "id": "urn:ngm:class:beam-search",
+        "label": "Beam Search"
       }
     ],
     "supports": [
       {
         "id": "urn:ngm:class:machine-translation",
         "label": "Machine Translation"
+      },
+      {
+        "id": "urn:ngm:class:natural-language-processing",
+        "label": "Natural Language Processing"
       },
       {
         "id": "urn:ngm:class:automatic-speech-recognition",
@@ -660,12 +650,8 @@
         "label": "Knowledge Graph"
       },
       {
-        "id": "urn:ngm:class:sequence-to-sequence-model",
-        "label": "Sequence-to-Sequence Model"
-      },
-      {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
+        "id": "urn:ngm:class:sequence-to-sequence-learning",
+        "label": "Sequence To Sequence Learning"
       },
       {
         "id": "urn:ngm:class:text-mining",
@@ -686,8 +672,8 @@
         "label": "Universal Dependencies"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -696,9 +682,21 @@
       {
         "id": "urn:ngm:class:alan-turing-institute",
         "label": "Alan Turing Institute"
+      },
+      {
+        "id": "urn:ngm:class:iso-iec-22989-2022",
+        "label": "ISO/IEC 22989:2022"
+      },
+      {
+        "id": "urn:ngm:class:nist-ai-standards",
+        "label": "NIST AI Standards"
       }
     ],
     "partOf": [
+      {
+        "id": "urn:ngm:class:deep-learning",
+        "label": "Deep Learning"
+      },
       {
         "id": "urn:ngm:class:natural-language-processing",
         "label": "Natural Language Processing"
@@ -734,16 +732,16 @@
         "label": "Deep Learning"
       },
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:language-model",
+        "label": "Language Model"
       },
       {
-        "id": "urn:ngm:class:artificial-intelligence",
-        "label": "Artificial Intelligence"
+        "id": "urn:ngm:class:neural-network",
+        "label": "Neural Network"
       },
       {
-        "id": "urn:ngm:class:cognitive-science",
-        "label": "Cognitive Science"
+        "id": "urn:ngm:class:sequence-model",
+        "label": "Sequence Model"
       }
     ]
   },
@@ -827,10 +825,6 @@
     {
       "slug": "human-post-editing",
       "label": "Human Post-Editing"
-    },
-    {
-      "slug": "human-translation",
-      "label": "Human Translation"
     },
     {
       "slug": "interpreting",
@@ -1001,10 +995,6 @@
       "label": "Named Entity Recognition"
     },
     {
-      "slug": "natural-language-processing",
-      "label": "Natural Language Processing"
-    },
-    {
       "slug": "sentiment-analysis",
       "label": "Sentiment Analysis"
     },
@@ -1013,8 +1003,8 @@
       "label": "ServiceLayer"
     },
     {
-      "slug": "speech-recognition",
-      "label": "Speech Recognition"
+      "slug": "automatic-speech-recognition",
+      "label": "Automatic Speech Recognition"
     },
     {
       "slug": "text-to-speech",
@@ -1035,6 +1025,10 @@
       "label": "Back-Translation"
     },
     {
+      "slug": "cross-lingual-transfer",
+      "label": "Cross-Lingual Transfer"
+    },
+    {
       "slug": "large-language-model",
       "label": "Large Language Model"
     },
@@ -1051,5 +1045,222 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/www.mt-archive.info/10/Hutchins-2014.pdf"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.cri.minesparis.psl.eu/people/silber/cours/2025/nlp/bib/HutchinsJ2006.pdf"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/J93-2003/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/P07-2045/"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/J07-2003/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1409.3215"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1409.0473"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1609.08144"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1706.03762"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1508.07909"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1808.06226"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1909.08478"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1804.06609"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2001.08210"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1911.02116"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2010.11934"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2207.04672"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://github.com/facebookresearch/fairseq/tree/nllb"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2308.11596"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2312.05187"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2603.16309"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2302.09210"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/2024.wmt-1.1.pdf"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2402.17733"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/2025.wmt-1.22.pdf"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/P02-1040/"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/W15-3049/"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2009.09025"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2209.06243"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2310.10482"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/P13-4014/"
+    },
+    {
+      "id": "32",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2104.14478"
+    },
+    {
+      "id": "33",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/2025.wmt-1.24.pdf"
+    },
+    {
+      "id": "34",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1511.06709"
+    },
+    {
+      "id": "35",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1804.07755"
+    },
+    {
+      "id": "36",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1911.04944"
+    },
+    {
+      "id": "37",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2010.02353"
+    },
+    {
+      "id": "38",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/62970.html"
+    },
+    {
+      "id": "39",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1804.00344"
+    },
+    {
+      "id": "40",
+      "rel": "reference",
+      "resource": "https://blog.google/products-and-platforms/products/search/gemini-capabilities-translation-upgrades/"
+    },
+    {
+      "id": "41",
+      "rel": "reference",
+      "resource": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-3-5-translate/"
+    },
+    {
+      "id": "42",
+      "rel": "reference",
+      "resource": "https://blog.google/products-and-platforms/products/translate/google-translate-new-languages-2024/"
+    },
+    {
+      "id": "43",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/C/2026/6005/oj/eng"
+    }
+  ]
 }

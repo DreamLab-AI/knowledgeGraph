@@ -12,7 +12,7 @@ is-a:
 contrastsWith:
   - urn:ngm:class:basel-iii
 partOf:
-  - urn:ngm:class:basel-committee
+  - urn:ngm:class:basel-committee-on-banking-supervision
 relatedTo:
   - urn:ngm:class:banking-regulation
   - urn:ngm:class:prudential-regulation

@@ -20,10 +20,6 @@
     {
       "id": "urn:ngm:class:ai-research-area",
       "label": "AI Research Area"
-    },
-    {
-      "id": "urn:ngm:class:owl-thing",
-      "label": "owl:Thing"
     }
   ],
   "entityType": "Class",
@@ -66,10 +62,6 @@
       {
         "id": "urn:ngm:class:hash-function",
         "label": "Hash Function"
-      },
-      {
-        "id": "urn:ngm:class:cryptography-domain",
-        "label": "Cryptography Domain"
       }
     ],
     "dependsOn": [],
@@ -289,12 +281,16 @@
       "label": "Hash Function"
     },
     {
+      "slug": "mathematics",
+      "label": "Mathematics"
+    },
+    {
       "slug": "modular-arithmetic",
       "label": "Modular Arithmetic"
     },
     {
-      "slug": "zero-knowledge-proof-zkp",
-      "label": "Zero-Knowledge Proof (ZKP)"
+      "slug": "zero-knowledge-proof",
+      "label": "Zero-Knowledge Proof"
     }
   ],
   "reviewBinding": {

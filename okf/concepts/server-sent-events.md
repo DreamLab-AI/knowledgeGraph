@@ -16,9 +16,7 @@ enables:
   - urn:ngm:class:real-time-streaming
   - urn:ngm:class:server-push
   - urn:ngm:class:mentions-and-notifications
-  - urn:ngm:class:real-time-streaming
   - urn:ngm:class:token-streaming
-  - urn:ngm:class:mentions-and-notifications
 implements:
   - urn:ngm:class:event-driven-architecture
   - urn:ngm:class:publish-subscribe-pattern
@@ -32,7 +30,6 @@ bridgesTo:
 uses:
   - urn:ngm:class:http2
   - urn:ngm:class:eventsource-api
-  - urn:ngm:class:http2
 supports:
   - urn:ngm:class:model-context-protocol
   - urn:ngm:class:llm-inference-api

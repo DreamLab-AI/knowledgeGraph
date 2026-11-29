@@ -48,8 +48,8 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:gaussian-splatting",
-        "label": "Gaussian Splatting"
+        "id": "urn:ngm:class:3-d-gaussian-splatting",
+        "label": "3D Gaussian Splatting"
       },
       {
         "id": "urn:ngm:class:rendering-pipeline",
@@ -335,8 +335,8 @@
   "wikilinks": [],
   "backlinks": [
     {
-      "slug": "gaussian-splatting",
-      "label": "Gaussian Splatting"
+      "slug": "3-d-gaussian-splatting",
+      "label": "3D Gaussian Splatting"
     }
   ],
   "reviewBinding": {

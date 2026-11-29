@@ -34,7 +34,7 @@ uses:
   - urn:ngm:class:curve25519
 standardizedBy:
   - urn:ngm:class:rfc-8032
-  - urn:ngm:class:internet-engineering-task-force
+  - urn:ngm:class:ietf
 relatedTo:
   - urn:ngm:class:ed25519
   - urn:ngm:class:schnorr-signature

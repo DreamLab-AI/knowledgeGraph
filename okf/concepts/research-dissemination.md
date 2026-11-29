@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Research Dissemination
 resource: urn:ngm:class:research-dissemination
-domain: ai
+domain: artificial-intelligence
 description: Research dissemination is the systematic communication of research findings to academic peers, practitioners, and the public through conferences, journals, preprints, and open repositories. It encompasses peer review, publication, and presentation practices that allow new results to be scrutinised, replicated, and built upon. In artificial intelligence research it is closely tied to conference pro
 maturity: draft
 quality: 0.55

@@ -204,6 +204,10 @@
     {
       "slug": "convex-optimisation",
       "label": "Convex Optimisation"
+    },
+    {
+      "slug": "sequential-decision-making",
+      "label": "Sequential Decision Making"
     }
   ],
   "reviewBinding": {

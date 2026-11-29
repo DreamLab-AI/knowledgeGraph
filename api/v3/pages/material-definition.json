@@ -50,8 +50,8 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:render-pipeline",
-        "label": "Render Pipeline"
+        "id": "urn:ngm:class:rendering-pipeline",
+        "label": "Rendering Pipeline"
       },
       {
         "id": "urn:ngm:class:gpu",
@@ -121,7 +121,7 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:open-usd",
+        "id": "urn:ngm:class:universal-scene-description",
         "label": "OpenUSD"
       },
       {
@@ -206,10 +206,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:graphics-processing-unit",
-        "label": "Graphics Processing Unit"
-      },
-      {
         "id": "urn:ngm:class:scene-graph",
         "label": "Scene Graph"
       },
@@ -236,6 +232,10 @@
       {
         "id": "urn:ngm:class:cognitive-science",
         "label": "Cognitive Science"
+      },
+      {
+        "id": "urn:ngm:class:user-research",
+        "label": "User Research"
       }
     ],
     "enables": [

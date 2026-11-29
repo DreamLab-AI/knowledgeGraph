@@ -163,20 +163,8 @@
       "label": "AAAI"
     },
     {
-      "slug": "ai-agent-system",
-      "label": "AI Agent System"
-    },
-    {
       "slug": "ai-agent",
       "label": "AI Agent"
-    },
-    {
-      "slug": "ai-agents",
-      "label": "ai agents"
-    },
-    {
-      "slug": "ai-evaluation",
-      "label": "AI Evaluation"
     },
     {
       "slug": "ai-search",
@@ -207,8 +195,8 @@
       "label": "Agent Harness"
     },
     {
-      "slug": "agents",
-      "label": "Agents"
+      "slug": "agent",
+      "label": "Agent"
     },
     {
       "slug": "algorithmic-bias-and-variance",
@@ -227,8 +215,8 @@
       "label": "Artificial General Intelligence"
     },
     {
-      "slug": "attention",
-      "label": "Attention"
+      "slug": "attention-mechanism",
+      "label": "Attention Mechanism"
     },
     {
       "slug": "audit-trail",
@@ -283,16 +271,16 @@
       "label": "Cryptography Security and Privacy"
     },
     {
-      "slug": "data-fabric-architecture",
-      "label": "Data Fabric Architecture"
+      "slug": "data-fabric",
+      "label": "Data Fabric"
     },
     {
       "slug": "deep-learning",
       "label": "Deep Learning"
     },
     {
-      "slug": "diffusion-models",
-      "label": "Diffusion Models"
+      "slug": "diffusion-model",
+      "label": "Diffusion Model"
     },
     {
       "slug": "digital-curation-platform",
@@ -371,8 +359,8 @@
       "label": "Generative AI"
     },
     {
-      "slug": "generative-adversarial-networks",
-      "label": "Generative Adversarial Networks"
+      "slug": "generative-adversarial-network",
+      "label": "Generative Adversarial Network"
     },
     {
       "slug": "generative-design-tool",
@@ -423,6 +411,10 @@
       "label": "Model Card"
     },
     {
+      "slug": "model-evaluation",
+      "label": "Model Evaluation"
+    },
+    {
       "slug": "model-optimisation-and-performance",
       "label": "Model Optimisation and Performance"
     },
@@ -441,10 +433,6 @@
     {
       "slug": "proprietary-image-generation",
       "label": "Proprietary Image Generation"
-    },
-    {
-      "slug": "reasoning",
-      "label": "Reasoning"
     },
     {
       "slug": "reasoning",

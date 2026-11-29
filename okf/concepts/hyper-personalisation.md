@@ -4,12 +4,12 @@ type: Class
 title: Hyper personalisation
 resource: urn:ngm:class:hyper-personalisation
 domain: artificial-intelligence
-description: Hyper personalisation is the application of real-time behavioural signals, rich first-party identity data, and AI/ML inference — spanning collaborative filtering, content-based filtering, hybrid ensemble models, transformer-based sequential recommendation, reinforcement-learning-from-feedback loo...
+description: "Hyper personalisation is the practice of adapting content, offers, prices and interfaces to each individual user in real time, using continuously updated behavioural, contextual and first-party profile data together with machine-learning inference. It extends earlier recommender systems and segment-based marketing by modelling the individual rather than a cohort, by updating within a session, and "
 maturity: established
 quality: 0.52
 is-a:
   - urn:ngm:class:ai-application
-  - urn:ngm:class:ai-agent-system
+  - urn:ngm:class:ai-agent
   - urn:ngm:class:machine-learning
   - urn:ngm:class:recommender-systems
   - urn:ngm:class:predictive-personalization
@@ -26,7 +26,6 @@ hasPart:
   - urn:ngm:class:identity-graph
   - urn:ngm:class:hybrid-recommender
   - urn:ngm:class:a-b-testing-framework
-  - urn:ngm:class:dynamic-pricing
 requires:
   - urn:ngm:class:embedding-model
   - urn:ngm:class:identity-resolution
@@ -44,7 +43,7 @@ enables:
 dependsOn:
   - urn:ngm:class:foundation-model
   - urn:ngm:class:large-language-model
-  - urn:ngm:class:vector-databases
+  - urn:ngm:class:vector-database
   - urn:ngm:class:feature-engineering
   - urn:ngm:class:privacy-preserving
   - urn:ngm:class:gdpr-compliance
@@ -55,7 +54,6 @@ implements:
   - urn:ngm:class:neural-collaborative-filtering
   - urn:ngm:class:transformer-sequential-recommendation
   - urn:ngm:class:contextual-bandits
-  - urn:ngm:class:graph-neural-network
 contrastsWith:
   - urn:ngm:class:segment-based-marketing
   - urn:ngm:class:rules-based-personalisation
@@ -64,7 +62,7 @@ contrastsWith:
 bridgesTo:
   - urn:ngm:class:customer-experience-management
 uses:
-  - urn:ngm:class:embeddings
+  - urn:ngm:class:embedding
   - urn:ngm:class:multi-armed-bandit
   - urn:ngm:class:attention-mechanism
   - urn:ngm:class:contrastive-learning
@@ -84,20 +82,20 @@ standardizedBy:
   - urn:ngm:class:uk-data-use-and-access-act-2025
   - urn:ngm:class:iab-openrtb-protocol
 relatedTo:
-  - urn:ngm:class:agents
+  - urn:ngm:class:agent
   - urn:ngm:class:ai-adoption
-  - urn:ngm:class:ai-risks
+  - urn:ngm:class:ai-risk
   - urn:ngm:class:algorithmic-bias-and-variance
   - urn:ngm:class:bias-in-large-language-models
-  - urn:ngm:class:chatbots
+  - urn:ngm:class:chatbot
   - urn:ngm:class:data-layer
   - urn:ngm:class:deepfakes-and-fraudulent-content
   - urn:ngm:class:digital-society-surveillance
   - urn:ngm:class:eu-ai-act
   - urn:ngm:class:foundation-model
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T22:00:00Z"}
 ---
 
 # Hyper personalisation
 
-Hyper personalisation is the application of real-time behavioural signals, rich first-party identity data, and AI/ML inference — spanning collaborative filtering, content-based filtering, hybrid ensemble models, transformer-based sequential recommendation, reinforcement-learning-from-feedback loo...
+Hyper personalisation is the practice of adapting content, offers, prices and interfaces to each individual user in real time, using continuously updated behavioural, contextual and first-party profile data together with machine-learning inference. It extends earlier recommender systems and segment-based marketing by modelling the individual rather than a cohort, by updating within a session, and increasingly by using large language models and agents to generate or mediate the experience.

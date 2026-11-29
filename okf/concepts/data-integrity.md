@@ -19,7 +19,7 @@ enables:
   - urn:ngm:class:data-provenance
   - urn:ngm:class:regulatory-compliance
 dependsOn:
-  - urn:ngm:class:acid-transactions
+  - urn:ngm:class:acid-properties
   - urn:ngm:class:fault-tolerance
   - urn:ngm:class:erasure-coding
 contrastsWith:

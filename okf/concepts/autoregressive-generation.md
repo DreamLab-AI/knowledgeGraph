@@ -23,7 +23,7 @@ implements:
 bridgesTo:
   - urn:ngm:class:attention-mechanism
 uses:
-  - urn:ngm:class:transformer
+  - urn:ngm:class:transformer-architecture
   - urn:ngm:class:sampling
   - urn:ngm:class:beam-search
 supports:

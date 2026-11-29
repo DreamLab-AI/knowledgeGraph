@@ -8,13 +8,12 @@ description: A Collaboration Platform is an integrated software environment that
 maturity: mature
 quality: 0.74
 is-a:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
 hasPart:
   - urn:ngm:class:real-time-messaging
   - urn:ngm:class:video-conferencing
-  - urn:ngm:class:tc-0002-collaborative-document-editing
+  - urn:ngm:class:collaborative-editing
   - urn:ngm:class:workflow-automation
-  - urn:ngm:class:tc-0002-collaborative-document-editing
 requires:
   - urn:ngm:class:identity-and-access-management
   - urn:ngm:class:cloud-storage
@@ -23,7 +22,6 @@ enables:
   - urn:ngm:class:augmented-reality-collaboration
   - urn:ngm:class:digital-twin-collaboration
   - urn:ngm:class:remote-work
-  - urn:ngm:class:tc-0080-team-coordination
   - urn:ngm:class:tc-0080-team-coordination
 contrastsWith:
   - urn:ngm:class:email-system
@@ -35,7 +33,7 @@ bridgesTo:
 uses:
   - urn:ngm:class:edge-computing
   - urn:ngm:class:api-gateway
-  - urn:ngm:class:microservices-architecture
+  - urn:ngm:class:microservices
   - urn:ngm:class:end-to-end-encryption
 supports:
   - urn:ngm:class:enterprise-security

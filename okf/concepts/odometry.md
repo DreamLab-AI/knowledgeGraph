@@ -4,7 +4,7 @@ type: Class
 title: Odometry
 resource: urn:ngm:class:odometry
 domain: robotics
-description: The estimation of a mobile robot's position and orientation (pose) over time by integrating motion measurements from wheel encoders, IMUs, or visual sensors. It provides relative position estimates based on incremental motion and is subject to cumulative drift without correction.
+description: Odometry is the estimation of a moving platform's change in position and orientation over time by integrating incremental motion measurements from onboard sensors such as wheel encoders, inertial units, cameras or lidar. Because it measures only relative motion and chains small errors together, its pose estimate drifts without bound unless it is corrected by an external reference.
 maturity: established
 quality: 0.72
 is-a:
@@ -13,10 +13,9 @@ hasPart:
   - urn:ngm:class:wheel-odometry
   - urn:ngm:class:visual-odometry
 requires:
-  - urn:ngm:class:sensors
+  - urn:ngm:class:sensor
   - urn:ngm:class:encoder
   - urn:ngm:class:kinematic-model
-  - urn:ngm:class:sensors
 enables:
   - urn:ngm:class:navigation
   - urn:ngm:class:localisation
@@ -31,14 +30,15 @@ bridgesTo:
   - urn:ngm:class:kalman-filter
   - urn:ngm:class:augmented-reality
 uses:
-  - urn:ngm:class:imu
-  - urn:ngm:class:sensors
+  - urn:ngm:class:inertial-measurement-unit
+  - urn:ngm:class:sensor
   - urn:ngm:class:camera
   - urn:ngm:class:lidar
   - urn:ngm:class:encoder
-  - urn:ngm:class:sensors
+  - urn:ngm:class:accelerometer
+  - urn:ngm:class:gyroscope
 supports:
-  - urn:ngm:class:slam
+  - urn:ngm:class:simultaneous-localisation-and-mapping
   - urn:ngm:class:path-planning
 partOf:
   - urn:ngm:class:mobile-robotics
@@ -46,10 +46,13 @@ partOf:
 relatedTo:
   - urn:ngm:class:particle-filter
   - urn:ngm:class:kalman-filter
-  - urn:ngm:class:slam
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:simultaneous-localisation-and-mapping
+  - urn:ngm:class:pose-graph
+  - urn:ngm:class:loop-closure-detection
+  - urn:ngm:class:extended-kalman-filter
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T15:45:00Z"}
 ---
 
 # Odometry
 
-The estimation of a mobile robot's position and orientation (pose) over time by integrating motion measurements from wheel encoders, IMUs, or visual sensors. It provides relative position estimates based on incremental motion and is subject to cumulative drift without correction.
+Odometry is the estimation of a moving platform's change in position and orientation over time by integrating incremental motion measurements from onboard sensors such as wheel encoders, inertial units, cameras or lidar. Because it measures only relative motion and chains small errors together, its pose estimate drifts without bound unless it is corrected by an external reference.

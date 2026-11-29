@@ -42,16 +42,12 @@
         "label": "Smart Contract"
       },
       {
-        "id": "urn:ngm:class:non-fungible-token",
-        "label": "Non-Fungible Token"
+        "id": "urn:ngm:class:nft",
+        "label": "NFT"
       },
       {
         "id": "urn:ngm:class:cryptocurrency-wallet",
         "label": "Cryptocurrency Wallet"
-      },
-      {
-        "id": "urn:ngm:class:ethereum",
-        "label": "Ethereum"
       }
     ],
     "enables": [
@@ -229,6 +225,10 @@
         "label": "Real-Time Rendering"
       },
       {
+        "id": "urn:ngm:class:virtual-world",
+        "label": "Virtual World"
+      },
+      {
         "id": "urn:ngm:class:3-d-rendering-engine",
         "label": "3D Rendering Engine"
       },
@@ -241,15 +241,15 @@
         "label": "Authentication Service"
       },
       {
-        "id": "urn:ngm:class:database-system",
-        "label": "Database System"
-      },
-      {
-        "id": "urn:ngm:class:network-protocol",
-        "label": "Network Protocol"
+        "id": "urn:ngm:class:database",
+        "label": "Database"
       }
     ],
     "enables": [
+      {
+        "id": "urn:ngm:class:avatar-system",
+        "label": "Avatar System"
+      },
       {
         "id": "urn:ngm:class:creator-economy",
         "label": "Creator Economy"
@@ -277,10 +277,6 @@
       {
         "id": "urn:ngm:class:digital-economy",
         "label": "Digital Economy"
-      },
-      {
-        "id": "urn:ngm:class:virtual-society",
-        "label": "Virtual Society"
       }
     ],
     "dependsOn": [
@@ -317,6 +313,14 @@
         "label": "Traditional Social Media Platform"
       },
       {
+        "id": "urn:ngm:class:digital-twin",
+        "label": "Digital Twin"
+      },
+      {
+        "id": "urn:ngm:class:virtual-reality",
+        "label": "Virtual Reality"
+      },
+      {
         "id": "urn:ngm:class:pervasive-computing",
         "label": "Pervasive Computing"
       },
@@ -327,8 +331,20 @@
     ],
     "bridgesTo": [
       {
+        "id": "urn:ngm:class:altspace-vr",
+        "label": "AltspaceVR"
+      },
+      {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
+      },
+      {
+        "id": "urn:ngm:class:microsoft-mesh",
+        "label": "Microsoft Mesh"
+      },
+      {
+        "id": "urn:ngm:class:social-platform",
+        "label": "Social Platform"
       },
       {
         "id": "urn:ngm:class:3-d-reconstruction",
@@ -345,18 +361,6 @@
       {
         "id": "urn:ngm:class:extended-reality-xr",
         "label": "Extended Reality (XR)"
-      },
-      {
-        "id": "urn:ngm:class:geodesy",
-        "label": "Geodesy"
-      },
-      {
-        "id": "urn:ngm:class:gesture-recognition",
-        "label": "Gesture Recognition"
-      },
-      {
-        "id": "urn:ngm:class:location-based-service",
-        "label": "Location Based Service"
       }
     ],
     "uses": [
@@ -369,8 +373,16 @@
         "label": "Extended Reality"
       },
       {
-        "id": "urn:ngm:class:non-fungible-token",
-        "label": "Non-Fungible Token"
+        "id": "urn:ngm:class:nft",
+        "label": "NFT"
+      },
+      {
+        "id": "urn:ngm:class:avatar",
+        "label": "Avatar"
+      },
+      {
+        "id": "urn:ngm:class:game-engine",
+        "label": "Game Engine"
       },
       {
         "id": "urn:ngm:class:computer-vision",
@@ -383,14 +395,6 @@
       {
         "id": "urn:ngm:class:geospatial-technology",
         "label": "Geospatial Technology"
-      },
-      {
-        "id": "urn:ngm:class:gpu-computing",
-        "label": "GPU Computing"
-      },
-      {
-        "id": "urn:ngm:class:hand-tracking",
-        "label": "Hand Tracking"
       }
     ],
     "supports": [
@@ -441,28 +445,28 @@
         "label": "Spatial Computing"
       },
       {
-        "id": "urn:ngm:class:sc-display-and-rendering",
-        "label": "Display and Rendering"
+        "id": "urn:ngm:class:adaptive-virtual-world",
+        "label": "Adaptive Virtual World"
       },
       {
-        "id": "urn:ngm:class:sc-interaction",
-        "label": "Interaction Technology"
+        "id": "urn:ngm:class:creator-economy",
+        "label": "Creator Economy"
       },
       {
-        "id": "urn:ngm:class:sc-standards-and-interop",
-        "label": "Standards and Interoperability"
+        "id": "urn:ngm:class:immersive-gaming",
+        "label": "Immersive Gaming"
       },
       {
-        "id": "urn:ngm:class:positioning-navigation-and-timing",
-        "label": "Positioning Navigation and Timing"
+        "id": "urn:ngm:class:metaverse-interoperability",
+        "label": "Metaverse Interoperability"
       },
       {
-        "id": "urn:ngm:class:affective-computing",
-        "label": "Affective Computing"
+        "id": "urn:ngm:class:open-metaverse",
+        "label": "Open Metaverse"
       },
       {
-        "id": "urn:ngm:class:conversational-ai",
-        "label": "Conversational AI"
+        "id": "urn:ngm:class:social-vr",
+        "label": "Social VR"
       }
     ]
   },
@@ -494,8 +498,8 @@
   ],
   "backlinks": [
     {
-      "slug": "blockchain-application",
-      "label": "Blockchain Application"
+      "slug": "decentralised-application",
+      "label": "Decentralised Application"
     },
     {
       "slug": "decentralised-web",

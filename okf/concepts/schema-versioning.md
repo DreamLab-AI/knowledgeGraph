@@ -29,7 +29,7 @@ uses:
   - urn:ngm:class:data-schema
 supports:
   - urn:ngm:class:api-versioning
-  - urn:ngm:class:data-serialization
+  - urn:ngm:class:serialisation
 partOf:
   - urn:ngm:class:data-versioning
 relatedTo:

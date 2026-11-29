@@ -4,7 +4,7 @@ type: Class
 title: Bias Detection Methods
 resource: urn:ngm:class:bias-detection-methods
 domain: artificial-intelligence
-description: Bias Detection Methods are systematic analytical techniques for identifying algorithmic bias in AI systems through statistical hypothesis testing, fairness audits, counterfactual analysis, intersectional evaluation, and causal inference. These methods examine model predictions across protected demographic groups to detect disparate impacts, unequal error rates, and discriminatory patterns, produci
+description: Bias detection methods are the statistical, causal and qualitative techniques used to find out whether an AI or machine-learning system treats demographic groups unequally. They compare data, predictions and error rates across protected groups, probe models with counterfactual inputs, and test whether differences are larger than chance would explain. The results form audit evidence that supports m
 maturity: established
 quality: 0.75
 is-a:
@@ -25,20 +25,19 @@ requires:
   - urn:ngm:class:ground-truth-labels
   - urn:ngm:class:statistical-testing
   - urn:ngm:class:protected-attributes
-  - urn:ngm:class:statistical-testing
   - urn:ngm:class:training-data
   - urn:ngm:class:model-evaluation
   - urn:ngm:class:data-quality
   - urn:ngm:class:protected-attribute-data
 enables:
   - urn:ngm:class:bias-mitigation-techniques
-  - urn:ngm:class:ai-fairness
+  - urn:ngm:class:fairness
   - urn:ngm:class:regulatory-reporting
   - urn:ngm:class:algorithmic-accountability
   - urn:ngm:class:regulatory-compliance
   - urn:ngm:class:ai-audit
   - urn:ngm:class:algorithmic-transparency
-  - urn:ngm:class:algorithmic-impact-assessment
+  - urn:ngm:class:ai-impact-assessment
   - urn:ngm:class:explainability
 dependsOn:
   - urn:ngm:class:machine-learning
@@ -48,10 +47,9 @@ dependsOn:
   - urn:ngm:class:causal-inference
 implements:
   - urn:ngm:class:fairness-assessment
-  - urn:ngm:class:algorithmic-impact-assessment
+  - urn:ngm:class:ai-impact-assessment
   - urn:ngm:class:bias-and-fairness
 contrastsWith:
-  - urn:ngm:class:bias
   - urn:ngm:class:bias
   - urn:ngm:class:automation-bias
   - urn:ngm:class:harmful-bias
@@ -71,7 +69,7 @@ uses:
   - urn:ngm:class:disparate-impact
   - urn:ngm:class:intersectional-fairness
 supports:
-  - urn:ngm:class:ai-fairness
+  - urn:ngm:class:fairness
   - urn:ngm:class:responsible-ai
   - urn:ngm:class:explainable-ai
   - urn:ngm:class:ai-audit
@@ -94,9 +92,9 @@ relatedTo:
   - urn:ngm:class:algorithmic-transparency
   - urn:ngm:class:data-quality-management
   - urn:ngm:class:algorithmic-bias-and-variance
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T01:00:00Z"}
 ---
 
 # Bias Detection Methods
 
-Bias Detection Methods are systematic analytical techniques for identifying algorithmic bias in AI systems through statistical hypothesis testing, fairness audits, counterfactual analysis, intersectional evaluation, and causal inference. These methods examine model predictions across protected demographic groups to detect disparate impacts, unequal error rates, and discriminatory patterns, producing bias audit reports that document severity, affected populations, and regulatory compliance status.
+Bias detection methods are the statistical, causal and qualitative techniques used to find out whether an AI or machine-learning system treats demographic groups unequally. They compare data, predictions and error rates across protected groups, probe models with counterfactual inputs, and test whether differences are larger than chance would explain. The results form audit evidence that supports mitigation, accountability and compliance with anti-discrimination and AI regulation.

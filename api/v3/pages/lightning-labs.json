@@ -81,10 +81,6 @@
       {
         "id": "urn:ngm:class:bolt-specifications",
         "label": "BOLT Specification"
-      },
-      {
-        "id": "urn:ngm:class:bolt-specifications",
-        "label": "BOLT Specification"
       }
     ],
     "contrastsWith": [
@@ -105,16 +101,12 @@
       {
         "id": "urn:ngm:class:internet-of-things",
         "label": "Internet of Things"
-      },
-      {
-        "id": "urn:ngm:class:machine-to-machine-payments",
-        "label": "Machine Payments"
       }
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:hashed-timelock-contract",
-        "label": "Hashed Timelock Contract"
+        "id": "urn:ngm:class:hash-time-locked-contract",
+        "label": "Hash Time-Locked Contract"
       },
       {
         "id": "urn:ngm:class:taproot",
@@ -169,9 +161,9 @@
       "slug": "dc-protocol-and-infra"
     },
     {
-      "id": "urn:ngm:class:distributed-systems",
-      "label": "Distributed Systems",
-      "slug": "distributed-systems"
+      "id": "urn:ngm:class:distributed-system",
+      "label": "Distributed System",
+      "slug": "distributed-system"
     },
     {
       "id": "urn:ngm:class:network-architecture",
@@ -184,14 +176,14 @@
       "slug": "ai-model-architecture"
     },
     {
-      "id": "urn:ngm:class:digital-infrastructure",
-      "label": "Digital Infrastructure",
-      "slug": "digital-infrastructure"
-    },
-    {
       "id": "urn:ngm:class:distributed-collaboration",
       "label": "Distributed Collaboration",
       "slug": "distributed-collaboration"
+    },
+    {
+      "id": "urn:ngm:class:infra-computing-and-cloud",
+      "label": "Computing and Cloud",
+      "slug": "infra-computing-and-cloud"
     },
     {
       "id": "urn:ngm:class:ai-research-area",
@@ -202,11 +194,6 @@
       "id": "urn:ngm:class:artificial-intelligence",
       "label": "Artificial Intelligence",
       "slug": "artificial-intelligence"
-    },
-    {
-      "id": "urn:ngm:class:infra-computing-and-cloud",
-      "label": "Computing and Cloud",
-      "slug": "infra-computing-and-cloud"
     },
     {
       "id": "urn:ngm:class:cat-ai-infrastructure",
@@ -222,10 +209,6 @@
   "inheritedRelations": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:blockchain-node",
-        "label": "Blockchain Node"
-      },
-      {
         "id": "urn:ngm:class:consensus-mechanism",
         "label": "Consensus Mechanism"
       },
@@ -234,8 +217,12 @@
         "label": "Cross-Chain Bridge"
       },
       {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
+        "id": "urn:ngm:class:node",
+        "label": "Node"
+      },
+      {
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       },
       {
         "id": "urn:ngm:class:archival-node",
@@ -268,6 +255,10 @@
         "label": "Peer-to-Peer Network"
       },
       {
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
+      },
+      {
         "id": "urn:ngm:class:cryptographic-hash-function",
         "label": "Cryptographic Hash Function"
       },
@@ -276,22 +267,18 @@
         "label": "Distributed Consensus"
       },
       {
-        "id": "urn:ngm:class:network-protocol",
-        "label": "Network Protocol"
+        "id": "urn:ngm:class:immutability",
+        "label": "Immutability"
       },
       {
-        "id": "urn:ngm:class:time-synchronisation",
-        "label": "Clock Synchronisation"
-      },
-      {
-        "id": "urn:ngm:class:hyperparameter-tuning",
-        "label": "Hyperparameter Tuning"
+        "id": "urn:ngm:class:network-node",
+        "label": "Network Node"
       }
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:blockchain-application",
-        "label": "Blockchain Application"
+        "id": "urn:ngm:class:decentralised-application",
+        "label": "Decentralised Application"
       },
       {
         "id": "urn:ngm:class:decentralised-finance",
@@ -302,8 +289,8 @@
         "label": "Layer 2 Scaling"
       },
       {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       },
       {
         "id": "urn:ngm:class:tokenization",
@@ -344,10 +331,6 @@
         "label": "Gradient Descent"
       },
       {
-        "id": "urn:ngm:class:open-source-software",
-        "label": "Open Source Software"
-      },
-      {
         "id": "urn:ngm:class:consensus-algorithm",
         "label": "Consensus Algorithm"
       },
@@ -364,6 +347,10 @@
       {
         "id": "urn:ngm:class:proof-of-work",
         "label": "Proof Of Work"
+      },
+      {
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
       },
       {
         "id": "urn:ngm:class:cap-theorem",
@@ -384,10 +371,6 @@
       {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
-      },
-      {
-        "id": "urn:ngm:class:recurrent-neural-network",
-        "label": "Recurrent Neural Network"
       }
     ],
     "contrastsWith": [
@@ -400,8 +383,16 @@
         "label": "Traditional Financial Infrastructure"
       },
       {
+        "id": "urn:ngm:class:traditional-financial-system",
+        "label": "Traditional Financial System"
+      },
+      {
         "id": "urn:ngm:class:centralised-computing",
         "label": "Centralised Computing"
+      },
+      {
+        "id": "urn:ngm:class:centralised-system",
+        "label": "Centralised System"
       },
       {
         "id": "urn:ngm:class:monolithic-architecture",
@@ -414,14 +405,6 @@
       {
         "id": "urn:ngm:class:centralised-workflow",
         "label": "Centralised Workflow"
-      },
-      {
-        "id": "urn:ngm:class:co-located-collaboration",
-        "label": "Co-Located Collaboration"
-      },
-      {
-        "id": "urn:ngm:class:application-layer",
-        "label": "Application Layer"
       }
     ],
     "bridgesTo": [
@@ -438,24 +421,24 @@
         "label": "Network Infrastructure"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
+      },
+      {
+        "id": "urn:ngm:class:digital-identity",
+        "label": "Digital Identity"
       },
       {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:telecollaboration",
-        "label": "Telecollaboration"
+        "id": "urn:ngm:class:federated-learning",
+        "label": "Federated Learning"
       },
       {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
-      },
-      {
-        "id": "urn:ngm:class:decentralised-governance",
-        "label": "Decentralised Governance"
+        "id": "urn:ngm:class:supply-chain-management",
+        "label": "Supply Chain Management"
       }
     ],
     "uses": [
@@ -480,16 +463,16 @@
         "label": "Network Protocol"
       },
       {
-        "id": "urn:ngm:class:decentralised-identifier",
-        "label": "Decentralised Identifier"
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
       },
       {
-        "id": "urn:ngm:class:remote-procedure-call",
-        "label": "Remote Procedure Call"
+        "id": "urn:ngm:class:cryptographic-hash",
+        "label": "Cryptographic Hash"
       },
       {
-        "id": "urn:ngm:class:service-discovery",
-        "label": "Service Discovery"
+        "id": "urn:ngm:class:digital-signature",
+        "label": "Digital Signature"
       }
     ],
     "supports": [
@@ -498,16 +481,16 @@
         "label": "Decentralised Autonomous Organisation"
       },
       {
-        "id": "urn:ngm:class:non-fungible-token",
-        "label": "Non-Fungible Token"
+        "id": "urn:ngm:class:nft",
+        "label": "NFT"
       },
       {
         "id": "urn:ngm:class:edge-computing",
         "label": "Edge Computing"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:stream-processing",
@@ -522,35 +505,27 @@
         "label": "Neural Architecture Search"
       },
       {
-        "id": "urn:ngm:class:artificial-intelligence",
-        "label": "Artificial Intelligence"
+        "id": "urn:ngm:class:knowledge-management",
+        "label": "Knowledge Management"
       }
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:cloud-native-computing-foundation",
-        "label": "Cloud Native Computing Foundation"
-      },
-      {
-        "id": "urn:ngm:class:ieee",
-        "label": "IEEE"
-      },
-      {
-        "id": "urn:ngm:class:ietf",
-        "label": "IETF"
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
       },
       {
         "id": "urn:ngm:class:iso-iec",
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
       {
-        "id": "urn:ngm:class:distributed-systems",
+        "id": "urn:ngm:class:distributed-system",
         "label": "Distributed Systems Infrastructure"
       },
       {
@@ -580,10 +555,6 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
-      },
-      {
         "id": "urn:ngm:class:consensus-mechanism",
         "label": "Consensus Mechanism"
       },
@@ -610,6 +581,10 @@
       {
         "id": "urn:ngm:class:digital-infrastructure",
         "label": "Digital Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:gossip-protocol",
+        "label": "Gossip Protocol"
       }
     ]
   },

@@ -119,8 +119,8 @@
         "label": "Stereo Vision"
       },
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
       }
     ]
   },
@@ -189,11 +189,6 @@
       "id": "urn:ngm:class:artificial-intelligence-core",
       "label": "Artificial Intelligence Core",
       "slug": "artificial-intelligence-core"
-    },
-    {
-      "id": "urn:ngm:class:complex-systems-science",
-      "label": "Complex Systems Science",
-      "slug": "complex-systems-science"
     },
     {
       "id": "urn:ngm:class:complexity-science",
@@ -269,6 +264,10 @@
   "inheritedRelations": {
     "hasPart": [
       {
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
+      },
+      {
         "id": "urn:ngm:class:depth-estimation",
         "label": "Depth Estimation"
       },
@@ -281,11 +280,7 @@
         "label": "Semantic Segmentation"
       },
       {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
-      },
-      {
-        "id": "urn:ngm:class:imu",
+        "id": "urn:ngm:class:inertial-measurement-unit",
         "label": "IMU"
       },
       {
@@ -297,8 +292,8 @@
         "label": "Sensor Fusion"
       },
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
       }
     ],
     "requires": [
@@ -485,7 +480,7 @@
         "label": "Brain-Computer Interface"
       },
       {
-        "id": "urn:ngm:class:multi-agent-systems",
+        "id": "urn:ngm:class:multi-agent-system",
         "label": "Multi-Agent Systems"
       },
       {
@@ -515,8 +510,8 @@
         "label": "Deep Learning"
       },
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
         "id": "urn:ngm:class:agent-memory",
@@ -565,12 +560,12 @@
         "label": "Autonomous Navigation"
       },
       {
-        "id": "urn:ngm:class:robotic-manipulation",
-        "label": "Robotic Manipulation"
+        "id": "urn:ngm:class:humanoid-robotics",
+        "label": "Humanoid Robotics"
       },
       {
-        "id": "urn:ngm:class:surgical-robotics",
-        "label": "Surgical Robotics"
+        "id": "urn:ngm:class:manipulation",
+        "label": "Manipulation"
       }
     ],
     "standardizedBy": [
@@ -595,16 +590,16 @@
         "label": "Robot Operating System"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:agent2-agent-protocol",
+        "label": "Agent2Agent Protocol"
       },
       {
-        "id": "urn:ngm:class:nist-ai-risk-management-framework",
-        "label": "NIST AI Risk Management Framework"
+        "id": "urn:ngm:class:fipa-acl-2002",
+        "label": "FIPA-ACL (2002)"
       },
       {
-        "id": "urn:ngm:class:alan-turing-institute",
-        "label": "Alan Turing Institute"
+        "id": "urn:ngm:class:model-context-protocol",
+        "label": "Model Context Protocol"
       }
     ],
     "partOf": [
@@ -617,16 +612,20 @@
         "label": "Artificial Intelligence"
       },
       {
-        "id": "urn:ngm:class:complex-systems-science",
-        "label": "Complex Systems Science"
-      },
-      {
         "id": "urn:ngm:class:complexity-science",
         "label": "Complexity Science"
       },
       {
+        "id": "urn:ngm:class:computational-intelligence",
+        "label": "Computational Intelligence"
+      },
+      {
         "id": "urn:ngm:class:computational-social-science",
         "label": "Computational Social Science"
+      },
+      {
+        "id": "urn:ngm:class:simulation",
+        "label": "Simulation"
       },
       {
         "id": "urn:ngm:class:machine-learning",
@@ -641,10 +640,6 @@
       {
         "id": "urn:ngm:class:multimodal-ai-architecture-learning",
         "label": "Multimodal Learning"
-      },
-      {
-        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
-        "label": "Simultaneous Localisation and Mapping"
       },
       {
         "id": "urn:ngm:class:odometry",
@@ -665,6 +660,10 @@
       {
         "id": "urn:ngm:class:cognitive-psychology",
         "label": "Cognitive Psychology"
+      },
+      {
+        "id": "urn:ngm:class:cognitive-science",
+        "label": "Cognitive Science"
       }
     ]
   },

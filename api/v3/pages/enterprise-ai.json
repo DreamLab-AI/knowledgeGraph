@@ -4,18 +4,18 @@
   "slug": "enterprise-ai",
   "public": true,
   "classIri": "urn:ngm:class:enterprise-ai",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Enterprise AI is the application of artificial-intelligence systems within large organisations to automate workflows, augment knowledge work and inform decisions, subject to governance, security and integration constraints. It spans foundation-model assistants, retrieval-augmented systems over corporate data, and agentic automation embedded in existing software estates. Distinct from consumer AI, it prioritises auditability, data residency, access control and measurable return on investment.",
+  "definition": "Enterprise AI is the use of machine-learning systems, now chiefly foundation-model assistants, retrieval over corporate data and software agents, inside organisations to automate workflows, support knowledge work and inform decisions. It differs from consumer AI in being bound to an organisation's systems of record, access controls, audit duties and regulatory obligations, and in being judged on measured operational outcomes rather than on individual convenience or novelty.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:artificial-intelligence",
@@ -68,8 +68,8 @@
         "label": "Vector Database"
       },
       {
-        "id": "urn:ngm:class:ai-agents",
-        "label": "AI Agents"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       }
     ],
     "requires": [
@@ -160,8 +160,8 @@
         "label": "Large Language Model"
       },
       {
-        "id": "urn:ngm:class:ai-agents",
-        "label": "AI Agents"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:retrieval-augmented-generation",
@@ -202,7 +202,7 @@
         "label": "Foundation Model"
       },
       {
-        "id": "urn:ngm:class:ai-agents",
+        "id": "urn:ngm:class:ai-agent",
         "label": "AI Agents"
       },
       {
@@ -254,8 +254,8 @@
         "label": "NIST AI Risk Management Framework"
       },
       {
-        "id": "urn:ngm:class:iso-42001",
-        "label": "ISO 42001"
+        "id": "urn:ngm:class:iso-iec-42001",
+        "label": "ISO IEC 42001"
       },
       {
         "id": "urn:ngm:class:gdpr",
@@ -583,8 +583,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -631,10 +631,6 @@
   "wikilinks": [],
   "backlinks": [
     {
-      "slug": "a2-a-protocol",
-      "label": "A2A Protocol"
-    },
-    {
       "slug": "adobe-firefly",
       "label": "Adobe Firefly"
     },
@@ -643,8 +639,8 @@
       "label": "Agent-to-Agent Protocol"
     },
     {
-      "slug": "agent2-agent-protocol-google-2025",
-      "label": "Agent2Agent Protocol (Google 2025)"
+      "slug": "agent2-agent-protocol",
+      "label": "Agent2Agent Protocol"
     },
     {
       "slug": "call-centres",
@@ -659,5 +655,132 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2005.11401"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://modelcontextprotocol.io/specification"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.linuxfoundation.org/press/linux-foundation-launches-the-agent2agent-protocol-project-to-enable-secure-intelligent-communication-between-ai-agents"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://hbr.org/2018/01/artificial-intelligence-for-the-real-world"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2108.07258"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.nber.org/papers/w31161"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai-2025"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai?issue=64"
+    },
+    {
+      "id": "10",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/dir/2022/2555"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj/eng"
+    },
+    {
+      "id": "13",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/guidelines-gpai-providers"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.europarl.europa.eu/RegData/etudes/BRIE/2026/782651/EPRS_BRI(2026)782651_EN.pdf"
+    },
+    {
+      "id": "16",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/42001"
+    },
+    {
+      "id": "17",
+      "rel": "standard",
+      "resource": "https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.fca.org.uk/firms/innovation/ai-approach/printable/print"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://committees.parliament.uk/committee/158/treasury-committee/news/211401/current-approach-to-ai-in-financial-services-risks-serious-harm-to-consumers-and-wider-system/"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.gartner.com/en/newsroom/press-releases/2025-08-26-gartner-predicts-40-percent-of-enterprise-apps-will-feature-task-specific-ai-agents-by-2026-up-from-less-than-5-percent-in-2025"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://storage.ghost.io/c/44/95/449506ca-034e-480f-9725-fcde08ef1cc1/content/files/2025/09/The-GenAI-Divide-STATE-OF-AI-IN-BUSINESS-2025.pdf"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://cisr.mit.edu/publication/2024_1201_EnterpriseAIMaturityModel_WeillWoernerSebastian"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/publications/ai-adoption-research"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/publications/ai-adoption-survey-2026/ai-adoption-survey-report-2026-executive-summary"
+    }
+  ]
 }

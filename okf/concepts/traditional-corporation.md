@@ -25,7 +25,6 @@ supports:
 partOf:
   - urn:ngm:class:governance
 relatedTo:
-  - urn:ngm:class:governance
   - urn:ngm:class:accountability
   - urn:ngm:class:fiduciary-duty
   - urn:ngm:class:treasury-management

@@ -4,7 +4,7 @@
   "slug": "information-extraction",
   "public": true,
   "classIri": "urn:ngm:class:information-extraction",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
@@ -58,10 +58,6 @@
         "label": "Part-of-Speech Tagging"
       },
       {
-        "id": "urn:ngm:class:tokenization",
-        "label": "Tokenisation"
-      },
-      {
         "id": "urn:ngm:class:dependency-parsing",
         "label": "Dependency Parsing"
       }
@@ -104,15 +100,11 @@
       {
         "id": "urn:ngm:class:data-integration",
         "label": "Data Integration"
-      },
-      {
-        "id": "urn:ngm:class:semantic-web",
-        "label": "Semantic Web"
       }
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:transformer",
+        "id": "urn:ngm:class:transformer-architecture",
         "label": "Transformer Model"
       },
       {
@@ -122,10 +114,6 @@
       {
         "id": "urn:ngm:class:conditional-random-field",
         "label": "Conditional Random Field"
-      },
-      {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer Model"
       }
     ],
     "supports": [],
@@ -166,12 +154,12 @@
   "inheritedRelations": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:machine-translation",
-        "label": "Machine Translation"
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       },
       {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
+        "id": "urn:ngm:class:machine-translation",
+        "label": "Machine Translation"
       },
       {
         "id": "urn:ngm:class:text-classification",
@@ -272,10 +260,6 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:knowledge-graphs",
-        "label": "Knowledge Graphs"
-      },
-      {
         "id": "urn:ngm:class:multimodal-ai-architecture-ai",
         "label": "Multimodal AI"
       },
@@ -310,12 +294,8 @@
         "label": "Transfer Learning"
       },
       {
-        "id": "urn:ngm:class:transformer-architecture",
-        "label": "Transformer Architecture"
-      },
-      {
-        "id": "urn:ngm:class:word-embeddings",
-        "label": "Word Embeddings"
+        "id": "urn:ngm:class:word-embedding",
+        "label": "Word Embedding"
       }
     ],
     "relatedTo": [
@@ -353,6 +333,10 @@
       "label": "Coreference Resolution"
     },
     {
+      "slug": "form-based-interface",
+      "label": "Form-Based Interface"
+    },
+    {
       "slug": "knowledge-graphing",
       "label": "Knowledge Graphing"
     },
@@ -365,8 +349,16 @@
       "label": "Patent"
     },
     {
+      "slug": "semantic-role-labelling",
+      "label": "Semantic Role Labelling"
+    },
+    {
       "slug": "semantic-web",
       "label": "Semantic Web"
+    },
+    {
+      "slug": "word-sense-disambiguation",
+      "label": "Word Sense Disambiguation"
     }
   ],
   "reviewBinding": {

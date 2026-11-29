@@ -174,8 +174,8 @@
         "label": "Distributed Collaboration"
       },
       {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
       }
     ],
     "contrastsWith": [
@@ -222,6 +222,12 @@
         "label": "Digital Twin"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:ai-infrastructure",
@@ -262,8 +268,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -308,16 +314,24 @@
       "label": "Agent-Based Modelling"
     },
     {
-      "slug": "agent-based-models",
-      "label": "Agent-Based Models"
-    },
-    {
       "slug": "complex-adaptive-systems",
       "label": "Complex Adaptive Systems"
     },
     {
       "slug": "graph-database",
       "label": "Graph Database"
+    },
+    {
+      "slug": "siam",
+      "label": "SIAM"
+    },
+    {
+      "slug": "social-simulation",
+      "label": "Social Simulation"
+    },
+    {
+      "slug": "systems-biology",
+      "label": "Systems Biology"
     }
   ],
   "reviewBinding": {

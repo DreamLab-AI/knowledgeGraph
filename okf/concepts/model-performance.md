@@ -4,7 +4,7 @@ type: Class
 title: Model Performance
 resource: urn:ngm:class:model-performance
 domain: artificial-intelligence
-description: The quantitative and qualitative measure of how effectively an artificial intelligence model accomplishes its designated tasks, typically assessed through statistical metrics evaluating prediction accuracy, reliability, generalisability, computational efficiency, and robustness, considered across different data distributions, operational conditions, and stakeholder requirements, serving as a criti
+description: Model performance is the degree to which a trained machine-learning or artificial-intelligence model completes its intended task, judged against defined metrics, datasets and operating conditions. It covers predictive quality (for example accuracy, precision, recall and calibration), robustness to changed data, fairness across groups, and the cost of delivering results, such as latency, throughput
 maturity: emerging
 quality: 0.72
 is-a:
@@ -42,9 +42,9 @@ relatedTo:
   - urn:ngm:class:ai-monitoring
   - urn:ngm:class:calibration
   - urn:ngm:class:explainability
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Model Performance
 
-The quantitative and qualitative measure of how effectively an artificial intelligence model accomplishes its designated tasks, typically assessed through statistical metrics evaluating prediction accuracy, reliability, generalisability, computational efficiency, and robustness, considered across different data distributions, operational conditions, and stakeholder requirements, serving as a critical basis for model selection, deployment decisions, ongoing monitoring, and continuous improvement throughout the AI lifecycle.
+Model performance is the degree to which a trained machine-learning or artificial-intelligence model completes its intended task, judged against defined metrics, datasets and operating conditions. It covers predictive quality (for example accuracy, precision, recall and calibration), robustness to changed data, fairness across groups, and the cost of delivering results, such as latency, throughput and memory. Performance is always relative to a task, a test set and a protocol, so no single score describes a model.

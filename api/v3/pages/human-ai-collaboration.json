@@ -275,6 +275,10 @@
     {
       "slug": "human-computer-interaction",
       "label": "Human Computer Interaction"
+    },
+    {
+      "slug": "knowledge-work-augmentation",
+      "label": "Knowledge Work Augmentation"
     }
   ],
   "reviewBinding": {

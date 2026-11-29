@@ -4,18 +4,18 @@
   "slug": "enterprise-ai-adoption",
   "public": true,
   "classIri": "urn:ngm:class:enterprise-ai-adoption",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Enterprise AI adoption is the organisational process of integrating artificial-intelligence capabilities into business operations, products, and decision-making at scale. It spans strategy, data readiness, platform selection, governance, change management, and measurement of return on investment. Successful adoption depends as much on workflow redesign, skills, and executive sponsorship as on the underlying models.",
+  "definition": "Enterprise AI adoption is the organisational process of moving artificial-intelligence systems, from predictive models to generative assistants and autonomous agents, out of experiments and into the routine operations, products and decisions of a business. It covers strategy, data preparation, platform choice, governance, workforce change and the measurement of returns, and its outcomes depend at least as much on workflow redesign and sponsorship as on model capability.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-application",
@@ -136,8 +136,8 @@
         "label": "Large Language Model"
       },
       {
-        "id": "urn:ngm:class:ai-agents",
-        "label": "AI Agents"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       }
     ],
     "contrastsWith": [
@@ -201,8 +201,8 @@
         "label": "NIST AI Risk Management Framework"
       },
       {
-        "id": "urn:ngm:class:iso-42001",
-        "label": "ISO 42001"
+        "id": "urn:ngm:class:iso-iec-42001",
+        "label": "ISO IEC 42001"
       }
     ],
     "partOf": [],
@@ -226,10 +226,6 @@
       {
         "id": "urn:ngm:class:ai-governance-framework",
         "label": "AI Governance Framework"
-      },
-      {
-        "id": "urn:ngm:class:technology-adoption",
-        "label": "Technology Adoption"
       }
     ]
   },
@@ -330,16 +326,12 @@
         "label": "Infrastructure"
       },
       {
+        "id": "urn:ngm:class:model-training",
+        "label": "Model Training"
+      },
+      {
         "id": "urn:ngm:class:stakeholder",
         "label": "Stakeholder Buy-In"
-      },
-      {
-        "id": "urn:ngm:class:technology-infrastructure",
-        "label": "Technology Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:training",
-        "label": "Training"
       },
       {
         "id": "urn:ngm:class:cloud-computing",
@@ -352,6 +344,10 @@
       {
         "id": "urn:ngm:class:data-analytics",
         "label": "Data Analytics"
+      },
+      {
+        "id": "urn:ngm:class:computational-infrastructure",
+        "label": "Computational Infrastructure"
       }
     ],
     "enables": [
@@ -500,7 +496,7 @@
         "label": "Decentralised Identifier"
       },
       {
-        "id": "urn:ngm:class:conflict-free-replicated-data-type",
+        "id": "urn:ngm:class:crdt",
         "label": "Conflict-Free Replicated Data Type"
       }
     ],
@@ -552,8 +548,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -606,6 +602,10 @@
       "label": "Claude"
     },
     {
+      "slug": "knowledge-work-augmentation",
+      "label": "Knowledge Work Augmentation"
+    },
+    {
       "slug": "machine-learning-platform",
       "label": "Machine Learning Platform"
     }
@@ -614,5 +614,102 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/163298.163309"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://doi.org/10.2307/249008"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://doi.org/10.2307/30036540"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://mitsloan.mit.edu/press/new-mit-cisr-research-finds-companies-advanced-enterprise-ai-outpace-industry-peers-financial-performance"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.nber.org/papers/w31161"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai-2025"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai?issue=64"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.gallup.com/workplace/716585/ai-changing-employees-spend-time-work.aspx"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.teamim.com/hubfs/AI/v0.1_State_of_AI_in_Business_2025_Report.pdf"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "13",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/ai-literacy-questions-answers"
+    },
+    {
+      "id": "14",
+      "rel": "standard",
+      "resource": "https://www.europarl.europa.eu/RegData/etudes/BRIE/2026/782651/EPRS_BRI(2026)782651_EN.pdf"
+    },
+    {
+      "id": "15",
+      "rel": "standard",
+      "resource": "https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence"
+    },
+    {
+      "id": "16",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/42001"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/publications/ai-opportunities-action-plan/ai-opportunities-action-plan"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/publications/ai-adoption-research/ai-adoption-research"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/publications/ai-adoption-survey-2026/ai-adoption-survey-report-2026-executive-summary"
+    }
+  ]
 }

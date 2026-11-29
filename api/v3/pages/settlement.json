@@ -52,10 +52,6 @@
       {
         "id": "urn:ngm:class:liquidity",
         "label": "Liquidity"
-      },
-      {
-        "id": "urn:ngm:class:risk-management",
-        "label": "Counterparty Risk Management"
       }
     ],
     "enables": [
@@ -66,10 +62,6 @@
       {
         "id": "urn:ngm:class:cross-border-settlement",
         "label": "Cross-Border Settlement"
-      },
-      {
-        "id": "urn:ngm:class:securities-settlement",
-        "label": "Securities Transfer"
       },
       {
         "id": "urn:ngm:class:securities-settlement",
@@ -116,8 +108,8 @@
         "label": "Smart Contract"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       },
       {
         "id": "urn:ngm:class:central-bank-digital-currency",
@@ -133,10 +125,6 @@
         "label": "Financial Infrastructure"
       },
       {
-        "id": "urn:ngm:class:financial-infrastructure-domain",
-        "label": "Financial Infrastructure Domain"
-      },
-      {
         "id": "urn:ngm:class:post-trade-processing",
         "label": "Post-Trade Processing"
       }
@@ -149,10 +137,6 @@
       {
         "id": "urn:ngm:class:correspondent-banking",
         "label": "Correspondent Banking"
-      },
-      {
-        "id": "urn:ngm:class:tokenization",
-        "label": "Tokenisation"
       },
       {
         "id": "urn:ngm:class:tokenization",
@@ -233,8 +217,8 @@
         "label": "Cryptographic Protocol"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       },
       {
         "id": "urn:ngm:class:network-security",
@@ -291,8 +275,8 @@
         "label": "Distributed Collaboration"
       },
       {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
       }
     ],
     "dependsOn": [
@@ -353,6 +337,12 @@
         "label": "Telecollaboration"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:capital-markets",
@@ -397,15 +387,11 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
-      {
-        "id": "urn:ngm:class:economic-layer",
-        "label": "Economic Layer"
-      },
       {
         "id": "urn:ngm:class:financial-regulation",
         "label": "Financial Regulation"
@@ -433,6 +419,10 @@
       {
         "id": "urn:ngm:class:devops",
         "label": "DevOps"
+      },
+      {
+        "id": "urn:ngm:class:edge-computing",
+        "label": "Edge Computing"
       }
     ]
   },
@@ -460,16 +450,16 @@
       "label": "CBDC Cross-Border Settlement"
     },
     {
+      "slug": "finality",
+      "label": "Finality"
+    },
+    {
       "slug": "netting",
       "label": "Netting"
     },
     {
       "slug": "settlement-interface",
       "label": "Settlement Interface"
-    },
-    {
-      "slug": "transaction-finality",
-      "label": "Transaction Finality"
     },
     {
       "slug": "value-transfer",

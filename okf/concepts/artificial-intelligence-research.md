@@ -3,8 +3,8 @@ okf_version: "0.2"
 type: Class
 title: Artificial Intelligence Research
 resource: urn:ngm:class:artificial-intelligence-research
-domain: ai
-description: Artificial intelligence research is the scientific and engineering discipline concerned with understanding and building systems that exhibit intelligent behaviour, including perception, reasoning, learning, planning, and language. It spans theoretical foundations, algorithmic innovation, and empirical evaluation, and feeds discoveries into subfields such as machine learning, computer vision, and n
+domain: artificial-intelligence
+description: Artificial intelligence research is the scientific and engineering discipline that studies how to build machines that perceive, learn, reason, plan and use language, and that tests those systems empirically. It combines theory, algorithm design and large-scale experiment, and it is carried out in universities, public institutes and industrial laboratories. Its results feed machine learning, vision
 maturity: established
 quality: 0.91
 is-a:
@@ -13,7 +13,7 @@ hasPart:
   - urn:ngm:class:benchmark-evaluation
   - urn:ngm:class:empirical-evaluation
   - urn:ngm:class:hypothesis-testing
-  - urn:ngm:class:dataset-curation
+  - urn:ngm:class:data-curation
   - urn:ngm:class:peer-review
   - urn:ngm:class:experimental-design
   - urn:ngm:class:reproducibility
@@ -21,7 +21,7 @@ hasPart:
   - urn:ngm:class:preprint-culture
 requires:
   - urn:ngm:class:gpu-compute
-  - urn:ngm:class:dataset-curation
+  - urn:ngm:class:data-curation
   - urn:ngm:class:evaluation-metric
   - urn:ngm:class:scientific-method
   - urn:ngm:class:benchmarks
@@ -41,7 +41,7 @@ enables:
   - urn:ngm:class:agentic-ai
 dependsOn:
   - urn:ngm:class:research-and-development
-  - urn:ngm:class:dataset-curation
+  - urn:ngm:class:data-curation
   - urn:ngm:class:gpu-compute
   - urn:ngm:class:benchmark-evaluation
   - urn:ngm:class:open-source-ai
@@ -108,9 +108,9 @@ relatedTo:
   - urn:ngm:class:reinforcement-learning
   - urn:ngm:class:knowledge-discovery
   - urn:ngm:class:artificial-general-intelligence
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:30:00Z"}
 ---
 
 # Artificial Intelligence Research
 
-Artificial intelligence research is the scientific and engineering discipline concerned with understanding and building systems that exhibit intelligent behaviour, including perception, reasoning, learning, planning, and language. It spans theoretical foundations, algorithmic innovation, and empirical evaluation, and feeds discoveries into subfields such as machine learning, computer vision, and natural language processing. The field advances through hypothesis-driven inquiry using the scientific method, publication and peer review, standardised benchmarking, and reproducible experimentation, generating knowledge that flows into applied AI systems and deployed products across industry and government.
+Artificial intelligence research is the scientific and engineering discipline that studies how to build machines that perceive, learn, reason, plan and use language, and that tests those systems empirically. It combines theory, algorithm design and large-scale experiment, and it is carried out in universities, public institutes and industrial laboratories. Its results feed machine learning, vision, language and robotics, and increasingly shape regulation and scientific practice.

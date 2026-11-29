@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A Data Breach is a security incident in which sensitive, protected, or confidential data is accessed, disclosed, copied, transmitted, or destroyed by an unauthorised actor, whether through external attack, insider threat, or accidental exposure. In AI contexts, data breaches can compromise training datasets, model weights, inference outputs, or user interaction logs, triggering GDPR notification obligations (within 72 hours to supervisory authorities), regulatory penalties, and reputational damage. AI systems increase both the attack surface (by aggregating and processing large personal-data collections) and the potential for novel breach vectors such as model-inversion attacks and membership-inference attacks that reconstruct or identify individuals from model outputs without direct database access.",
+  "definition": "A data breach is a security incident in which personal, confidential or otherwise protected data is accessed, disclosed, altered, lost or destroyed without authorisation, whether through deliberate attack, insider misuse or accidental exposure. Data protection law treats it as a failure of confidentiality, integrity or availability that can trigger notification duties and penalties. Machine-learning systems add breach routes of their own, because trained models, embeddings and interaction logs can reveal the data they were built from.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-governance-and-ethics",
@@ -84,6 +84,10 @@
       {
         "id": "urn:ngm:class:cybersecurity",
         "label": "Cybersecurity"
+      },
+      {
+        "id": "urn:ngm:class:security-monitoring",
+        "label": "Security Monitoring"
       }
     ],
     "enables": [
@@ -102,6 +106,10 @@
       {
         "id": "urn:ngm:class:risk-assessment",
         "label": "Risk Assessment"
+      },
+      {
+        "id": "urn:ngm:class:privacy-protection",
+        "label": "Privacy Protection"
       }
     ],
     "dependsOn": [
@@ -116,6 +124,10 @@
       {
         "id": "urn:ngm:class:adversarial-attack",
         "label": "Adversarial Attack"
+      },
+      {
+        "id": "urn:ngm:class:cybersecurity-framework",
+        "label": "Cybersecurity Framework"
       }
     ],
     "implements": [
@@ -279,10 +291,6 @@
         "label": "AI Ethics"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
-      },
-      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
       },
@@ -301,6 +309,10 @@
       {
         "id": "urn:ngm:class:algorithmic-accountability",
         "label": "Algorithmic Accountability"
+      },
+      {
+        "id": "urn:ngm:class:algorithmic-bias",
+        "label": "Algorithmic Bias"
       }
     ],
     "requires": [
@@ -369,8 +381,8 @@
         "label": "Data Quality"
       },
       {
-        "id": "urn:ngm:class:model-robustness",
-        "label": "Model Robustness"
+        "id": "urn:ngm:class:robustness",
+        "label": "Robustness"
       }
     ],
     "contrastsWith": [
@@ -423,8 +435,8 @@
         "label": "AI Governance Framework"
       },
       {
-        "id": "urn:ngm:class:ai-transparency-framework",
-        "label": "Ai Transparency Framework"
+        "id": "urn:ngm:class:transparency",
+        "label": "Transparency"
       },
       {
         "id": "urn:ngm:class:adversarial-robustness",
@@ -580,13 +592,143 @@
   ],
   "backlinks": [
     {
+      "slug": "liability",
+      "label": "Liability"
+    },
+    {
       "slug": "ransomware",
       "label": "Ransomware"
+    },
+    {
+      "slug": "shadow-it",
+      "label": "Shadow IT"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.verizon.com/business/resources/reports/2025-dbir-executive-summary.pdf"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/cs/0610105"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://link.springer.com/chapter/10.1007/11681878_14"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1610.05820"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/2810103.2813677"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1609.02943"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2012.07805"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2202.07646"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1708.06733"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://owasp.org/www-project-top-10-for-large-language-model-applications/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://newsroom.ibm.com/2025-07-30-ibm-report-13-of-organizations-reported-breaches-of-ai-models-or-applications,-97-of-which-reported-lacking-proper-ai-access-controls"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.ibm.com/downloads/documents/us-en/131cf87b20b31c91"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://ico.org.uk/for-organisations/report-a-breach/personal-data-breach/personal-data-breaches-a-guide"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.dlapiper.com/en/insights/publications/2026/01/dla-piper-gdpr-fines-and-data-breach-survey-january-2026"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/publications/cyber-security-and-resilience-network-and-information-systems-bill-factsheets/incident-reporting"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.surecloud.com/blog-hub/uk-cyber-security-and-resilience-bill-explained"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.computerweekly.com/news/366634454/Synnovis-to-notify-NHS-of-data-breach-after-nearly-18-months"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://thecyphere.com/blog/healthcare-cyber-attack-statistics/"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.computerweekly.com/news/366644037/Scale-of-Synnovis-breach-widens-as-Essex-NHS-Trust-comes-forward"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://www.itpro.com/security/cyber-attacks/nhs-supplier-dxs-international-confirms-cyber-attack-heres-what-we-know-so-far"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://www.infosecurity-magazine.com/news/uk-nhs-supplier-confirms/"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1607.00133"
+    }
+  ]
 }

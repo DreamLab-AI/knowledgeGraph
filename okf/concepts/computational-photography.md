@@ -3,8 +3,8 @@ okf_version: "0.2"
 type: Class
 title: Computational Photography
 resource: urn:ngm:class:computational-photography
-domain: ai
-description: A discipline that extends or supplants the optical and electromechanical capabilities of a camera system through digital computation, combining multiple sensor readings, learned priors, and algorithmic inference to produce images that no single physical exposure could yield. The field integrates optics, signal processing, machine learning, and human visual perception to reconstruct scene radiance,
+domain: artificial-intelligence
+description: Computational photography is the use of digital computation, rather than optics alone, to form a photograph. A camera captures one or more raw sensor readings, often with varied exposure, focus, viewpoint or illumination, and software merges, restores or synthesises them into the final image. The approach lets small sensors and lenses, notably those in smartphones, reach dynamic range, low-light p
 maturity: established
 quality: 0
 is-a:
@@ -79,18 +79,17 @@ standardizedBy:
 relatedTo:
   - urn:ngm:class:light-field-camera
   - urn:ngm:class:plenoptic-camera
-  - urn:ngm:class:ne-rf
+  - urn:ngm:class:neural-radiance-field
   - urn:ngm:class:diffusion-model
   - urn:ngm:class:scene-understanding
   - urn:ngm:class:video-stabilisation
   - urn:ngm:class:face-detection
   - urn:ngm:class:image-segmentation
   - urn:ngm:class:3-d-reconstruction
-  - urn:ngm:class:computational-imaging
   - urn:ngm:class:image-noise-reduction
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:00:54Z"}
 ---
 
 # Computational Photography
 
-A discipline that extends or supplants the optical and electromechanical capabilities of a camera system through digital computation, combining multiple sensor readings, learned priors, and algorithmic inference to produce images that no single physical exposure could yield. The field integrates optics, signal processing, machine learning, and human visual perception to reconstruct scene radiance, estimate scene geometry, and synthesise perceptually superior final images.
+Computational photography is the use of digital computation, rather than optics alone, to form a photograph. A camera captures one or more raw sensor readings, often with varied exposure, focus, viewpoint or illumination, and software merges, restores or synthesises them into the final image. The approach lets small sensors and lenses, notably those in smartphones, reach dynamic range, low-light performance and zoom that a single conventional exposure could not.

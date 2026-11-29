@@ -69,10 +69,6 @@
       {
         "id": "urn:ngm:class:privacy-enhancing-technologies",
         "label": "Privacy-Enhancing Technology"
-      },
-      {
-        "id": "urn:ngm:class:privacy-enhancing-technologies",
-        "label": "Privacy-Enhancing Technology"
       }
     ],
     "bridgesTo": [],
@@ -293,6 +289,12 @@
         "label": "Digital Twin"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:fault-tolerance",
@@ -321,8 +323,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -373,6 +375,14 @@
     {
       "slug": "arc-face",
       "label": "ArcFace"
+    },
+    {
+      "slug": "face-detection",
+      "label": "Face Detection"
+    },
+    {
+      "slug": "unregulated-deployment",
+      "label": "Unregulated Deployment"
     }
   ],
   "reviewBinding": {

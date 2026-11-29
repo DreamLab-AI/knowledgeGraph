@@ -90,8 +90,8 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
         "id": "urn:ngm:class:deep-learning",
@@ -312,6 +312,10 @@
     {
       "slug": "mixture-of-experts",
       "label": "Mixture of Experts"
+    },
+    {
+      "slug": "model-scale",
+      "label": "Model Scale"
     }
   ],
   "reviewBinding": {

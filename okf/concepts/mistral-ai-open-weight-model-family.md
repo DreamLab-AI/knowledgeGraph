@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Mistral AI Open-Weight Model Family
 resource: urn:ngm:class:mistral-ai-open-weight-model-family
-domain: ai
+domain: artificial-intelligence
 description: Mistral AI is a French AI company that developed a family of open-weight large language models, including the dense Mistral 7B and the sparse Mixture-of-Experts Mixtral 8x7B and 8x22B architectures. These models are distinguished by their efficient use of grouped-query attention, sliding window attention, and sparse expert routing, achieving performance competitive with much larger models at a fra
 maturity: established
 quality: 0.8

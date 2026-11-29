@@ -4,7 +4,7 @@ type: Class
 title: Streaming Payment
 resource: urn:ngm:class:streaming-payment
 domain: blockchain
-description: A Streaming Payment is a continuous, real-time value transfer mechanism enabled by programmable money protocols — particularly Layer 2 payment channel networks such as the Bitcoin Lightning Network — whereby funds flow incrementally over time in proportion to ongoing service consumption rather than in discrete lump-sum transactions. Streaming payments enable pay-per-second, pay-per-byte, or pay-pe
+description: A streaming payment is a payment in which value moves continuously from payer to payee, accruing per second, per block or per request, instead of being settled as one lump sum or at the end of a billing cycle. It is implemented on programmable ledgers by contracts that compute a claimable balance from a flow rate, in payment channels by repeated signed balance updates, and over the web by interope
 maturity: emerging
 quality: 0.62
 is-a:
@@ -19,7 +19,6 @@ enables:
   - urn:ngm:class:web-monetization
   - urn:ngm:class:machine-to-machine-payments
   - urn:ngm:class:real-time-economy
-  - urn:ngm:class:machine-to-machine-payments
   - urn:ngm:class:micropayment
 dependsOn:
   - urn:ngm:class:payment-channel
@@ -51,9 +50,9 @@ relatedTo:
   - urn:ngm:class:superfluid
   - urn:ngm:class:sablier
   - urn:ngm:class:lightning-network
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T22:00:00Z"}
 ---
 
 # Streaming Payment
 
-A Streaming Payment is a continuous, real-time value transfer mechanism enabled by programmable money protocols — particularly Layer 2 payment channel networks such as the Bitcoin Lightning Network — whereby funds flow incrementally over time in proportion to ongoing service consumption rather than in discrete lump-sum transactions. Streaming payments enable pay-per-second, pay-per-byte, or pay-per-computation billing models that align payment precisely with value delivered, eliminating invoicing cycles and reducing counterparty risk. They are foundational to micropayment-based business models for media, APIs, AI inference, bandwidth, and real-time data feeds.
+A streaming payment is a payment in which value moves continuously from payer to payee, accruing per second, per block or per request, instead of being settled as one lump sum or at the end of a billing cycle. It is implemented on programmable ledgers by contracts that compute a claimable balance from a flow rate, in payment channels by repeated signed balance updates, and over the web by interoperable payment protocols.

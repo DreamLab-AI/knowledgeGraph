@@ -18,9 +18,9 @@ enables:
   - urn:ngm:class:interoperability
   - urn:ngm:class:api
 dependsOn:
-  - urn:ngm:class:data-serialization
+  - urn:ngm:class:serialisation
 implements:
-  - urn:ngm:class:data-serialization
+  - urn:ngm:class:serialisation
 contrastsWith:
   - urn:ngm:class:data-model
 bridgesTo:
@@ -32,13 +32,11 @@ supports:
   - urn:ngm:class:api
 standardizedBy:
   - urn:ngm:class:standardisation
-  - urn:ngm:class:standardisation
 partOf:
   - urn:ngm:class:interoperability
 relatedTo:
   - urn:ngm:class:protocol-buffer
   - urn:ngm:class:data-standards
-  - urn:ngm:class:protocol-buffer
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

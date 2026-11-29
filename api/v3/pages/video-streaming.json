@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Video Streaming is the continuous, real-time transmission of encoded video data over a network to a client device that decodes and renders the content progressively, without requiring the complete file to be downloaded before playback begins. It relies on transport protocols such as RTMP, HLS, DASH, and WebRTC, combined with adaptive bitrate (ABR) algorithms that dynamically adjust resolution and compression to match available network conditions. Modern deployments encompass live streaming, video-on-demand (VoD), 360-degree video, volumetric video, and cloud-rendered remote-display streaming, each with distinct latency, bandwidth, and codec trade-offs. Content delivery networks (CDNs), edge computing nodes, and specialised video codecs such as H.264, H.265/HEVC, AV1, and VP9 are the principal technical pillars enabling scalable, low-latency distribution at global scale.",
+  "definition": "Video streaming is the delivery of encoded video over a network so that a client can decode and play it while it is still arriving, instead of waiting for a complete file. Servers split media into timed segments or packets, clients choose among several quality levels to suit current network conditions, and content delivery networks carry the load. It covers live broadcast, stored on-demand libraries, interactive real-time sessions and cloud-rendered applications.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:network-infrastructure",
@@ -88,10 +88,6 @@
       {
         "id": "urn:ngm:class:latency-optimisation",
         "label": "Latency Optimisation"
-      },
-      {
-        "id": "urn:ngm:class:bandwidth",
-        "label": "Bandwidth Management"
       }
     ],
     "implements": [],
@@ -109,10 +105,6 @@
       {
         "id": "urn:ngm:class:spatial-computing",
         "label": "Spatial Computing"
-      },
-      {
-        "id": "urn:ngm:class:inference",
-        "label": "Machine Learning Inference"
       },
       {
         "id": "urn:ngm:class:inference",
@@ -211,12 +203,24 @@
         "label": "Content Delivery Network"
       },
       {
+        "id": "urn:ngm:class:dns",
+        "label": "DNS"
+      },
+      {
         "id": "urn:ngm:class:edge-computing",
         "label": "Edge Computing"
       },
       {
+        "id": "urn:ngm:class:load-balancer",
+        "label": "Load Balancer"
+      },
+      {
         "id": "urn:ngm:class:network-component",
         "label": "Network Component"
+      },
+      {
+        "id": "urn:ngm:class:network-function-virtualization",
+        "label": "Network Function Virtualisation"
       },
       {
         "id": "urn:ngm:class:network-protocol",
@@ -225,18 +229,6 @@
       {
         "id": "urn:ngm:class:software-defined-networking",
         "label": "Software-Defined Networking"
-      },
-      {
-        "id": "urn:ngm:class:communication-protocol",
-        "label": "Communication Protocol"
-      },
-      {
-        "id": "urn:ngm:class:distributed-system",
-        "label": "Distributed System"
-      },
-      {
-        "id": "urn:ngm:class:internet-of-things",
-        "label": "Internet of Things"
       }
     ],
     "requires": [
@@ -253,6 +245,14 @@
         "label": "Physical Layer"
       },
       {
+        "id": "urn:ngm:class:quality-of-service",
+        "label": "Quality Of Service"
+      },
+      {
+        "id": "urn:ngm:class:traffic-engineering",
+        "label": "Traffic Engineering"
+      },
+      {
         "id": "urn:ngm:class:data-centre",
         "label": "Data Center"
       },
@@ -263,14 +263,6 @@
       {
         "id": "urn:ngm:class:operating-system",
         "label": "Operating System"
-      },
-      {
-        "id": "urn:ngm:class:computational-infrastructure",
-        "label": "Computational Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:neural-network",
-        "label": "Neural Network"
       }
     ],
     "enables": [
@@ -279,12 +271,20 @@
         "label": "Cloud Computing"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
+      },
+      {
+        "id": "urn:ngm:class:federated-learning",
+        "label": "Federated Learning"
       },
       {
         "id": "urn:ngm:class:internet-of-things",
         "label": "Internet of Things"
+      },
+      {
+        "id": "urn:ngm:class:metaverse-infrastructure",
+        "label": "Metaverse Infrastructure"
       },
       {
         "id": "urn:ngm:class:real-time-communication",
@@ -297,17 +297,25 @@
       {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
-      },
-      {
-        "id": "urn:ngm:class:distributed-collaboration",
-        "label": "Distributed Collaboration"
-      },
-      {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
       }
     ],
     "dependsOn": [
+      {
+        "id": "urn:ngm:class:bandwidth-adaptation",
+        "label": "Bandwidth Adaptation"
+      },
+      {
+        "id": "urn:ngm:class:latency",
+        "label": "Latency"
+      },
+      {
+        "id": "urn:ngm:class:network-protocol",
+        "label": "Network Protocol"
+      },
+      {
+        "id": "urn:ngm:class:optical-fibre",
+        "label": "Optical Fibre"
+      },
       {
         "id": "urn:ngm:class:power-infrastructure",
         "label": "Power Infrastructure"
@@ -319,8 +327,16 @@
     ],
     "contrastsWith": [
       {
+        "id": "urn:ngm:class:compute-infrastructure",
+        "label": "Compute Infrastructure"
+      },
+      {
         "id": "urn:ngm:class:overlay-network",
         "label": "Overlay Network"
+      },
+      {
+        "id": "urn:ngm:class:storage-infrastructure",
+        "label": "Storage Infrastructure"
       },
       {
         "id": "urn:ngm:class:application-layer",
@@ -333,8 +349,16 @@
         "label": "Blockchain Network"
       },
       {
+        "id": "urn:ngm:class:decentralised-network",
+        "label": "Decentralised Network"
+      },
+      {
         "id": "urn:ngm:class:federated-learning",
         "label": "Federated Learning"
+      },
+      {
+        "id": "urn:ngm:class:inference-infrastructure",
+        "label": "AI Inference Infrastructure"
       },
       {
         "id": "urn:ngm:class:data",
@@ -351,14 +375,12 @@
       {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
-      },
+      }
+    ],
+    "uses": [
       {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
-      },
-      {
-        "id": "urn:ngm:class:telecollaboration",
-        "label": "Telecollaboration"
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -369,6 +391,10 @@
       {
         "id": "urn:ngm:class:autonomous-system",
         "label": "Autonomous Systems"
+      },
+      {
+        "id": "urn:ngm:class:internet-of-things",
+        "label": "Internet of Things"
       },
       {
         "id": "urn:ngm:class:spatial-computing",
@@ -405,8 +431,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -416,6 +442,10 @@
       }
     ],
     "relatedTo": [
+      {
+        "id": "urn:ngm:class:5-g-network",
+        "label": "5G Networks"
+      },
       {
         "id": "urn:ngm:class:cybersecurity",
         "label": "Cybersecurity"
@@ -443,10 +473,6 @@
       {
         "id": "urn:ngm:class:edge-computing",
         "label": "Edge Computing"
-      },
-      {
-        "id": "urn:ngm:class:microservices",
-        "label": "Microservices"
       }
     ]
   },
@@ -481,5 +507,57 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/info/rfc8216/"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/83314.html"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/79106.html"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/info/rfc9317/"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc9000"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc9725.html"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.broadbandtvnews.com/2025/12/05/netflix-says-av1-now-powers-30-of-its-streaming/"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://av2.aomedia.org/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://aomedia.org/press%20releases/Alliance-for-Open-Media-Releases-AV2-Codec/"
+    },
+    {
+      "id": "10",
+      "rel": "standard",
+      "resource": "https://datatracker.ietf.org/doc/html/draft-ietf-moq-transport-23"
+    }
+  ]
 }

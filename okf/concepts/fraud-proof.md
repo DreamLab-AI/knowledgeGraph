@@ -31,7 +31,7 @@ partOf:
   - urn:ngm:class:optimistic-rollup
 relatedTo:
   - urn:ngm:class:rollup
-  - urn:ngm:class:layer-2-networks
+  - urn:ngm:class:layer2
   - urn:ngm:class:state-channel
   - urn:ngm:class:slashing
   - urn:ngm:class:challenge-period

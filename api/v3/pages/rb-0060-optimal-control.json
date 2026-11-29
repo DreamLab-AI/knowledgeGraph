@@ -38,14 +38,14 @@
         "label": "Trajectory Planning"
       },
       {
-        "id": "urn:ngm:class:rb-0051-trajectory-planning",
-        "label": "rb 0051 trajectory planning"
+        "id": "urn:ngm:class:trajectory-planning",
+        "label": "Trajectory Planning"
       }
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:rb-0064-computed-torque-control",
-        "label": "rb 0064 computed torque control"
+        "id": "urn:ngm:class:computed-torque-control",
+        "label": "Computed Torque Control"
       }
     ],
     "implements": [],
@@ -66,12 +66,12 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:rb-0062-model-predictive-control",
-        "label": "rb 0062 model predictive control"
+        "id": "urn:ngm:class:model-predictive-control",
+        "label": "Model Predictive Control"
       },
       {
-        "id": "urn:ngm:class:rb-0047-feedback-control",
-        "label": "rb 0047 feedback control"
+        "id": "urn:ngm:class:feedback-control",
+        "label": "Feedback Control"
       },
       {
         "id": "urn:ngm:class:reinforcement-learning",
@@ -101,9 +101,9 @@
       "slug": "cybernetics"
     },
     {
-      "id": "urn:ngm:class:dynamical-systems-theory",
-      "label": "Dynamical Systems Theory",
-      "slug": "dynamical-systems-theory"
+      "id": "urn:ngm:class:dynamical-systems",
+      "label": "Dynamical Systems",
+      "slug": "dynamical-systems"
     },
     {
       "id": "urn:ngm:class:robotics",
@@ -136,9 +136,9 @@
       "slug": "feedback-systems"
     },
     {
-      "id": "urn:ngm:class:mathematical-physics",
-      "label": "Mathematical Physics",
-      "slug": "mathematical-physics"
+      "id": "urn:ngm:class:mathematical-model",
+      "label": "Mathematical Model",
+      "slug": "mathematical-model"
     },
     {
       "id": "urn:ngm:class:mathematical-science",
@@ -169,6 +169,11 @@
       "id": "urn:ngm:class:machine-learning",
       "label": "Machine Learning",
       "slug": "machine-learning"
+    },
+    {
+      "id": "urn:ngm:class:model",
+      "label": "Model",
+      "slug": "model"
     },
     {
       "id": "urn:ngm:class:robo-robot-type",
@@ -258,8 +263,8 @@
         "label": "Probability Theory"
       },
       {
-        "id": "urn:ngm:class:real-time-computation",
-        "label": "Real-Time Computation"
+        "id": "urn:ngm:class:real-time-computing",
+        "label": "Real-Time Computing"
       },
       {
         "id": "urn:ngm:class:sensor",
@@ -416,16 +421,16 @@
         "label": "Functional Analysis"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:robotic-system",
         "label": "Robotic System"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:robotics",

@@ -28,13 +28,13 @@ contrastsWith:
   - urn:ngm:class:adversarial-machine-learning
 bridgesTo:
   - urn:ngm:class:ai-governance-and-ethics
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:gnss-spoofing
 uses:
   - urn:ngm:class:encryption
   - urn:ngm:class:authentication
   - urn:ngm:class:anomaly-detection
-  - urn:ngm:class:intrusion-detection-system
+  - urn:ngm:class:intrusion-detection
   - urn:ngm:class:firewall
 standardizedBy:
   - urn:ngm:class:iso-27001

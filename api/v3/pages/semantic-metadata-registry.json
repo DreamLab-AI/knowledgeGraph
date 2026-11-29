@@ -48,12 +48,8 @@
         "label": "Term Definitions"
       },
       {
-        "id": "urn:ngm:class:controlled-vocabularies",
-        "label": "Controlled Vocabularies"
-      },
-      {
-        "id": "urn:ngm:class:metadata-schemas",
-        "label": "Metadata Schemas"
+        "id": "urn:ngm:class:controlled-vocabulary",
+        "label": "Controlled Vocabulary"
       },
       {
         "id": "urn:ngm:class:relationship-mappings",
@@ -62,8 +58,8 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:rdf-store",
-        "label": "RDF Store"
+        "id": "urn:ngm:class:triple-store",
+        "label": "Triple Store"
       },
       {
         "id": "urn:ngm:class:validator",
@@ -72,10 +68,6 @@
       {
         "id": "urn:ngm:class:vocabulary-services",
         "label": "Vocabulary Services"
-      },
-      {
-        "id": "urn:ngm:class:validator",
-        "label": "Schema Validator"
       }
     ],
     "enables": [
@@ -94,10 +86,6 @@
       {
         "id": "urn:ngm:class:semantic-search",
         "label": "Semantic Search"
-      },
-      {
-        "id": "urn:ngm:class:asset-registry",
-        "label": "Asset Cataloging"
       }
     ],
     "dependsOn": [
@@ -121,10 +109,6 @@
     "supports": [],
     "standardizedBy": [],
     "partOf": [
-      {
-        "id": "urn:ngm:class:metadata-management",
-        "label": "Metadata Management Infrastructure"
-      },
       {
         "id": "urn:ngm:class:metadata-management",
         "label": "Metadata Management Infrastructure"
@@ -221,16 +205,16 @@
         "label": "Identity Management"
       },
       {
+        "id": "urn:ngm:class:data-catalogue",
+        "label": "Data Catalogue"
+      },
+      {
         "id": "urn:ngm:class:data-classification",
         "label": "Data Classification"
       },
       {
-        "id": "urn:ngm:class:data-ownership",
-        "label": "Data Ownership"
-      },
-      {
-        "id": "urn:ngm:class:data-centre",
-        "label": "Data Center"
+        "id": "urn:ngm:class:data-lineage",
+        "label": "Data Lineage"
       }
     ],
     "enables": [
@@ -259,12 +243,12 @@
         "label": "Data Interoperability"
       },
       {
-        "id": "urn:ngm:class:artificial-intelligence",
-        "label": "Artificial Intelligence"
+        "id": "urn:ngm:class:compliance-monitoring",
+        "label": "Compliance Monitoring"
       },
       {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
+        "id": "urn:ngm:class:gdpr-compliance",
+        "label": "GDPR Compliance"
       }
     ],
     "dependsOn": [
@@ -363,6 +347,22 @@
       {
         "id": "urn:ngm:class:semantic-web",
         "label": "Semantic Web"
+      },
+      {
+        "id": "urn:ngm:class:data-mesh",
+        "label": "Data Mesh"
+      },
+      {
+        "id": "urn:ngm:class:data-pipeline",
+        "label": "Data Pipeline"
+      },
+      {
+        "id": "urn:ngm:class:metadata-management",
+        "label": "Metadata Management"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -391,12 +391,12 @@
         "label": "Data Quality Management"
       },
       {
-        "id": "urn:ngm:class:fault-tolerance",
-        "label": "Fault Tolerance"
+        "id": "urn:ngm:class:data-sovereignty",
+        "label": "Data Sovereignty"
       },
       {
-        "id": "urn:ngm:class:high-availability",
-        "label": "High Availability"
+        "id": "urn:ngm:class:trustworthy-ai",
+        "label": "Trustworthy AI"
       }
     ],
     "standardizedBy": [
@@ -425,8 +425,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -500,8 +500,8 @@
       "label": "Ontology Repository"
     },
     {
-      "slug": "rdf-store",
-      "label": "RDF Store"
+      "slug": "triple-store",
+      "label": "Triple Store"
     },
     {
       "slug": "relationship-mappings",

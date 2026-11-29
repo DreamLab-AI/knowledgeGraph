@@ -29,7 +29,7 @@ uses:
   - urn:ngm:class:machine-learning
   - urn:ngm:class:process-mining
   - urn:ngm:class:natural-language-processing
-  - urn:ngm:class:ai-agents
+  - urn:ngm:class:ai-agent
 supports:
   - urn:ngm:class:digital-transformation
 partOf:

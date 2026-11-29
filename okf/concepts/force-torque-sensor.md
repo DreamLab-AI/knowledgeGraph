@@ -22,12 +22,10 @@ enables:
   - urn:ngm:class:impedance-control
   - urn:ngm:class:force-feedback
   - urn:ngm:class:compliance-control
-  - urn:ngm:class:robotic-grasping
   - urn:ngm:class:precision-assembly
   - urn:ngm:class:contact-detection
 dependsOn:
   - urn:ngm:class:robot-wrist
-  - urn:ngm:class:real-time-control
   - urn:ngm:class:real-time-control
 contrastsWith:
   - urn:ngm:class:tactile-sensor

@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "eIDAS 2.0 (Regulation EU 2024/1183) is the amended EU framework for electronic identification, authentication, and trust services, entered into force in May 2024 as a successor to the original eIDAS Regulation (EU 910/2014). Its cornerstone is the European Digital Identity Wallet (EUDIW), a mandatory public-infrastructure obligation requiring each EU member state to offer citizens, residents, and businesses a certified wallet for storing qualified electronic attestations of attributes, verifiable credentials, and qualified electronic signatures. The regulation obliges online platforms with more than 45 million EU users to accept the wallet as an authentication mechanism, dismantling private-sector identity lock-in and creating a public-interest counterweight to data concentration. eIDAS 2.0 aligns with W3C Verifiable Credentials, Decentralised Identifiers, OpenID for Verifiable Credential Issuance (OID4VCI), and OpenID for Verifiable Presentations (OID4VP), embedding open interoperability requirements and selective-disclosure privacy protections into binding EU law.",
+  "definition": "eIDAS 2.0 is the common name for Regulation (EU) 2024/1183, which amended the 2014 eIDAS Regulation to create the European digital identity framework. It requires every EU Member State to offer citizens, residents and businesses at least one free European Digital Identity Wallet, adds new qualified trust services such as electronic attestations of attributes, and obliges designated public and private relying parties to accept the wallet. It entered into force on 20 May 2024.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:digital-identity-framework",
@@ -36,10 +36,6 @@
         "label": "Qualified Electronic Signature"
       },
       {
-        "id": "urn:ngm:class:digital-identity-wallet",
-        "label": "European Digital Identity Wallet"
-      },
-      {
         "id": "urn:ngm:class:qualified-electronic-attestation-of-attributes",
         "label": "Qualified Electronic Attestation of Attributes"
       },
@@ -56,10 +52,6 @@
       {
         "id": "urn:ngm:class:selective-disclosure",
         "label": "Selective Disclosure"
-      },
-      {
-        "id": "urn:ngm:class:standards-conformance-testing",
-        "label": "Conformance Testing"
       },
       {
         "id": "urn:ngm:class:standards-conformance-testing",
@@ -120,10 +112,6 @@
       {
         "id": "urn:ngm:class:centralized-identity-provider",
         "label": "Centralised Identity Provider"
-      },
-      {
-        "id": "urn:ngm:class:centralized-identity-provider",
-        "label": "Centralised Identity Provider"
       }
     ],
     "bridgesTo": [
@@ -144,10 +132,6 @@
       {
         "id": "urn:ngm:class:cryptographic-key-management",
         "label": "Cryptographic Key Management"
-      },
-      {
-        "id": "urn:ngm:class:iso-iec-18013-5-m-dl",
-        "label": "mDoc ISO 18013-5"
       },
       {
         "id": "urn:ngm:class:iso-iec-18013-5-m-dl",
@@ -279,16 +263,8 @@
         "label": "Cryptographic System"
       },
       {
-        "id": "urn:ngm:class:cryptographic-systems",
-        "label": "Cryptographic Systems"
-      },
-      {
         "id": "urn:ngm:class:policy-framework",
         "label": "Policy Framework"
-      },
-      {
-        "id": "urn:ngm:class:policy-frameworks",
-        "label": "Policy Frameworks"
       },
       {
         "id": "urn:ngm:class:standardization-bodies",
@@ -305,6 +281,14 @@
       {
         "id": "urn:ngm:class:operating-system",
         "label": "Operating System"
+      },
+      {
+        "id": "urn:ngm:class:computational-infrastructure",
+        "label": "Computational Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:neural-network",
+        "label": "Neural Network"
       }
     ],
     "enables": [
@@ -333,12 +317,12 @@
         "label": "Distributed Collaboration"
       },
       {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
       },
       {
-        "id": "urn:ngm:class:spatial-computing",
-        "label": "Spatial Computing"
+        "id": "urn:ngm:class:robotics",
+        "label": "Robotics"
       }
     ],
     "contrastsWith": [
@@ -385,6 +369,10 @@
       {
         "id": "urn:ngm:class:digital-certificate",
         "label": "Digital Certificate"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -407,8 +395,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -443,16 +431,16 @@
         "label": "Edge Computing"
       },
       {
-        "id": "urn:ngm:class:microservices",
-        "label": "Microservices"
+        "id": "urn:ngm:class:infra-computing-and-cloud",
+        "label": "Computing and Cloud"
       },
       {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
+        "id": "urn:ngm:class:infrastructure-as-code",
+        "label": "Infrastructure as Code"
       },
       {
-        "id": "urn:ngm:class:ai-technique",
-        "label": "AI Technique"
+        "id": "urn:ngm:class:kubernetes",
+        "label": "Kubernetes"
       }
     ]
   },
@@ -495,5 +483,112 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://ec.europa.eu/digital-building-blocks/sites/spaces/EUDIGITALIDENTITYWALLET/pages/915931903/The+legal+and+technical+road+to+EU+Digital+Identity+Wallets"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://qoobiss.com/blog/eidas-2.0"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.legal500.com/intelligence/european-union/privacy/the-european-digital-identity-wallet-now-has-a-timetable-tasks-to-be-completed-by-december-2027"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.taylorwessing.com/en/insights-and-events/insights/2026/10/die-eudi-wallet-ist-da"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://25452956.fs1.hubspotusercontent-eu1.net/hubfs/25452956/eIDAS%202.0%20report%202024%20Truid%20(final).pdf"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://trustindigitallife.eu/wp-content/uploads/eIDAS-2.0.pdf"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=LEGISSUM:4812147"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/eudi-regulation"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://idnow.io/insights/blog/milas-regulatory-radar-march-2026-2/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://evilrobots.lol/profiles/eidas-eudi-wallet/"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg_impl/2024/2979/2026-08-11/eng"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://eudi.dev/2.9.0/architecture-and-reference-framework-main/"
+    },
+    {
+      "id": "13",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg_impl/2024/2977/2026-08-11/eng"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.openideurope.eu/digital-identity/eudi-wallet-timeline/"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.intesa.it/en/eidas-2-0-implementing-acts-where-we-stand-and-what-changes-for-businesses/"
+    },
+    {
+      "id": "16",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg_impl/2026/798/oj/eng"
+    },
+    {
+      "id": "17",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg_impl/2026/1731"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.scrive.com/eu-digital-identity-wallet"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://eudigo.eu/en/eudi-index/"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://wislacode.com/blog/eudi-wallet-status-eu-27-banks-2027/"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://ciamweekly.substack.com/p/the-coming-eu-regulatory-wave"
+    }
+  ]
 }

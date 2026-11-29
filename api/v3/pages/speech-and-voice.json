@@ -8,13 +8,14 @@
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
-    "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a"
+    "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Speech and Voice AI is the computational subdomain of artificial intelligence encompassing mods for producing, recognising, transforming, cloning, and reasoning over human speech audio signals, implemented through neural architectures ranging from WaveNet autoregressive dilated convolutional voco...",
+  "definition": "Speech and Voice is the field of machine processing of spoken language and the human voice, covering automatic speech recognition (audio to text), text-to-speech synthesis (text to audio) and related tasks such as speaker verification, voice conversion and speech enhancement. Modern systems rely on neural acoustic models, vocoders and language models, and underpin voice assistants, call-centre automation, accessibility tools and real-time translation.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-research-area",
@@ -81,6 +82,22 @@
       {
         "id": "urn:ngm:class:prosody-modelling",
         "label": "Prosody Modelling"
+      },
+      {
+        "id": "urn:ngm:class:speaker-recognition",
+        "label": "Speaker Recognition"
+      },
+      {
+        "id": "urn:ngm:class:speaker-diarisation",
+        "label": "Speaker Diarisation"
+      },
+      {
+        "id": "urn:ngm:class:voice-activity-detection",
+        "label": "Voice Activity Detection"
+      },
+      {
+        "id": "urn:ngm:class:acoustic-model",
+        "label": "Acoustic Model"
       }
     ],
     "requires": [
@@ -107,10 +124,6 @@
       {
         "id": "urn:ngm:class:audio-data",
         "label": "Audio Data"
-      },
-      {
-        "id": "urn:ngm:class:language-models",
-        "label": "Language Models"
       },
       {
         "id": "urn:ngm:class:neural-network",
@@ -147,12 +160,20 @@
         "label": "Real-time Translation"
       },
       {
-        "id": "urn:ngm:class:voice-assistants",
-        "label": "Voice Assistants"
-      },
-      {
         "id": "urn:ngm:class:voice-security",
         "label": "Voice Security"
+      },
+      {
+        "id": "urn:ngm:class:voice-interfaces",
+        "label": "Voice Interfaces"
+      },
+      {
+        "id": "urn:ngm:class:voice-user-interface",
+        "label": "Voice User Interface"
+      },
+      {
+        "id": "urn:ngm:class:real-time-transcription",
+        "label": "Real-time Transcription"
       }
     ],
     "dependsOn": [
@@ -179,8 +200,8 @@
     ],
     "implements": [
       {
-        "id": "urn:ngm:class:state-space-models",
-        "label": "State Space Models"
+        "id": "urn:ngm:class:state-space-model",
+        "label": "State Space Model"
       },
       {
         "id": "urn:ngm:class:wave-net",
@@ -195,8 +216,8 @@
         "label": "Contrastive Learning"
       },
       {
-        "id": "urn:ngm:class:diffusion-models",
-        "label": "Diffusion Models"
+        "id": "urn:ngm:class:diffusion-model",
+        "label": "Diffusion Model"
       },
       {
         "id": "urn:ngm:class:transformer-architecture",
@@ -253,8 +274,8 @@
         "label": "WebRTC"
       },
       {
-        "id": "urn:ngm:class:rest-apis",
-        "label": "REST APIs"
+        "id": "urn:ngm:class:hidden-markov-model",
+        "label": "Hidden Markov Model"
       }
     ],
     "supports": [
@@ -295,14 +316,6 @@
       {
         "id": "urn:ngm:class:w3-c-web-speech-api",
         "label": "W3C Web Speech API"
-      },
-      {
-        "id": "urn:ngm:class:ietf",
-        "label": "IETF WebRTC Standards"
-      },
-      {
-        "id": "urn:ngm:class:ieee",
-        "label": "IEEE Audio Standards"
       }
     ],
     "partOf": [],
@@ -316,16 +329,12 @@
         "label": "Digital Identity"
       },
       {
-        "id": "urn:ngm:class:multimodal-ai-architecture-ai",
-        "label": "Multimodal AI"
-      },
-      {
-        "id": "urn:ngm:class:natural-language-processing",
-        "label": "Natural Language Processing"
-      },
-      {
         "id": "urn:ngm:class:emotional-ai",
         "label": "Emotional AI"
+      },
+      {
+        "id": "urn:ngm:class:emotion-recognition",
+        "label": "Emotion Recognition"
       }
     ]
   },
@@ -398,6 +407,14 @@
     ],
     "requires": [
       {
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
+      },
+      {
+        "id": "urn:ngm:class:large-language-model",
+        "label": "Large Language Model"
+      },
+      {
         "id": "urn:ngm:class:tokenization",
         "label": "Tokenisation"
       },
@@ -410,24 +427,16 @@
         "label": "Analogue-to-Digital Conversion"
       },
       {
+        "id": "urn:ngm:class:digital-signal-processor",
+        "label": "Digital Signal Processor"
+      },
+      {
         "id": "urn:ngm:class:fast-fourier-transform",
         "label": "Fast Fourier Transform"
       },
       {
-        "id": "urn:ngm:class:nyquist-shannon-sampling-theorem",
-        "label": "Nyquist-Shannon Sampling Theorem"
-      },
-      {
-        "id": "urn:ngm:class:psychoacoustics",
-        "label": "Psychoacoustics"
-      },
-      {
-        "id": "urn:ngm:class:spectrogram",
-        "label": "Spectrogram"
-      },
-      {
-        "id": "urn:ngm:class:ai-infrastructure",
-        "label": "AI Infrastructure"
+        "id": "urn:ngm:class:fourier-analysis",
+        "label": "Fourier Analysis"
       }
     ],
     "enables": [
@@ -444,6 +453,10 @@
         "label": "Text-to-Image"
       },
       {
+        "id": "urn:ngm:class:text-to-speech",
+        "label": "Text-to-Speech"
+      },
+      {
         "id": "urn:ngm:class:information-extraction",
         "label": "Information Extraction"
       },
@@ -458,10 +471,6 @@
       {
         "id": "urn:ngm:class:question-answering",
         "label": "Question Answering"
-      },
-      {
-        "id": "urn:ngm:class:sentiment-analysis",
-        "label": "Sentiment Analysis"
       }
     ],
     "dependsOn": [
@@ -470,12 +479,24 @@
         "label": "Neural Networks"
       },
       {
+        "id": "urn:ngm:class:audio-parameters",
+        "label": "Audio Parameters"
+      },
+      {
         "id": "urn:ngm:class:digital-signal-processing",
         "label": "Digital Signal Processing"
       },
       {
+        "id": "urn:ngm:class:embedded-system",
+        "label": "Embedded System"
+      },
+      {
         "id": "urn:ngm:class:fourier-analysis",
         "label": "Fourier Analysis"
+      },
+      {
+        "id": "urn:ngm:class:gpu-acceleration",
+        "label": "GPU Acceleration"
       },
       {
         "id": "urn:ngm:class:machine-learning",
@@ -484,21 +505,21 @@
       {
         "id": "urn:ngm:class:nyquist-shannon-sampling-theorem",
         "label": "Nyquist-Shannon Sampling Theorem"
+      }
+    ],
+    "implements": [
+      {
+        "id": "urn:ngm:class:convolution",
+        "label": "Convolution"
+      },
+      {
+        "id": "urn:ngm:class:fourier-transform",
+        "label": "Fourier Transform"
       },
       {
         "id": "urn:ngm:class:psychoacoustics",
         "label": "Psychoacoustics"
       },
-      {
-        "id": "urn:ngm:class:data-pipeline",
-        "label": "Data Pipeline"
-      },
-      {
-        "id": "urn:ngm:class:feature-engineering",
-        "label": "Feature Engineering"
-      }
-    ],
-    "implements": [
       {
         "id": "urn:ngm:class:coreference-resolution",
         "label": "Coreference Resolution"
@@ -518,18 +539,6 @@
       {
         "id": "urn:ngm:class:response-generation",
         "label": "Response Generation"
-      },
-      {
-        "id": "urn:ngm:class:active-learning",
-        "label": "Active Learning"
-      },
-      {
-        "id": "urn:ngm:class:backpropagation",
-        "label": "Backpropagation"
-      },
-      {
-        "id": "urn:ngm:class:bayesian-inference",
-        "label": "Bayesian Inference"
       }
     ],
     "contrastsWith": [
@@ -546,6 +555,10 @@
         "label": "Analogue Signal Processing"
       },
       {
+        "id": "urn:ngm:class:audio-synthesis",
+        "label": "Audio Synthesis"
+      },
+      {
         "id": "urn:ngm:class:image-processing",
         "label": "Image Processing"
       },
@@ -560,16 +573,12 @@
       {
         "id": "urn:ngm:class:form-based-interface",
         "label": "Form-Based Interface"
-      },
-      {
-        "id": "urn:ngm:class:scripted-chatbot",
-        "label": "Scripted Chatbot"
       }
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:knowledge-graphs",
-        "label": "Knowledge Graphs"
+        "id": "urn:ngm:class:knowledge-graph",
+        "label": "Knowledge Graph"
       },
       {
         "id": "urn:ngm:class:multimodal-ai-architecture-ai",
@@ -580,10 +589,6 @@
         "label": "Audio Generation"
       },
       {
-        "id": "urn:ngm:class:audio-spatialisation",
-        "label": "Audio Spatialisation"
-      },
-      {
         "id": "urn:ngm:class:audio-spatialization",
         "label": "Audio Spatialization"
       },
@@ -592,12 +597,16 @@
         "label": "Extended Reality"
       },
       {
+        "id": "urn:ngm:class:machine-learning",
+        "label": "Machine Learning"
+      },
+      {
         "id": "urn:ngm:class:spatial-audio",
         "label": "Spatial Audio"
       },
       {
-        "id": "urn:ngm:class:association-rule-learning",
-        "label": "Association Rule Learning"
+        "id": "urn:ngm:class:spatial-computing",
+        "label": "Spatial Computing"
       }
     ],
     "uses": [
@@ -614,10 +623,6 @@
         "label": "Neural Network"
       },
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
-      },
-      {
         "id": "urn:ngm:class:transformer-architecture",
         "label": "Transformer Architecture"
       },
@@ -632,40 +637,44 @@
       {
         "id": "urn:ngm:class:transfer-learning",
         "label": "Transfer Learning"
+      },
+      {
+        "id": "urn:ngm:class:word-embedding",
+        "label": "Word Embedding"
       }
     ],
     "supports": [
       {
+        "id": "urn:ngm:class:adaptive-music",
+        "label": "Adaptive Music"
+      },
+      {
+        "id": "urn:ngm:class:audio-engine",
+        "label": "Audio Engine"
+      },
+      {
         "id": "urn:ngm:class:audio-generation",
         "label": "Audio Generation"
+      },
+      {
+        "id": "urn:ngm:class:audio-system",
+        "label": "Audio System"
+      },
+      {
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       },
       {
         "id": "urn:ngm:class:extended-reality",
         "label": "Extended Reality"
       },
       {
+        "id": "urn:ngm:class:hearing-aids",
+        "label": "Hearing Aids"
+      },
+      {
         "id": "urn:ngm:class:human-computer-interaction",
         "label": "Human Computer Interaction"
-      },
-      {
-        "id": "urn:ngm:class:music-information-retrieval",
-        "label": "Music Information Retrieval"
-      },
-      {
-        "id": "urn:ngm:class:natural-language-processing",
-        "label": "Natural Language Processing"
-      },
-      {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
-      },
-      {
-        "id": "urn:ngm:class:telecommunications",
-        "label": "Telecommunications"
-      },
-      {
-        "id": "urn:ngm:class:decision-support",
-        "label": "Decision Support"
       }
     ],
     "standardizedBy": [
@@ -678,8 +687,12 @@
         "label": "Opus Codec"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:telecommunications",
+        "label": "Telecommunications"
+      },
+      {
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -696,10 +709,6 @@
       {
         "id": "urn:ngm:class:world-wide-web-consortium",
         "label": "W3C Voice Browser Working Group"
-      },
-      {
-        "id": "urn:ngm:class:alan-turing-institute",
-        "label": "Alan Turing Institute"
       }
     ],
     "partOf": [
@@ -730,24 +739,24 @@
         "label": "Responsible AI"
       },
       {
+        "id": "urn:ngm:class:ai-model-architecture",
+        "label": "AI Model Architecture"
+      },
+      {
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
+      },
+      {
+        "id": "urn:ngm:class:diffusion-model",
+        "label": "Diffusion Model"
+      },
+      {
         "id": "urn:ngm:class:large-language-model",
         "label": "Large Language Model"
       },
       {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
-      },
-      {
-        "id": "urn:ngm:class:sensor-fusion",
-        "label": "Sensor Fusion"
-      },
-      {
-        "id": "urn:ngm:class:machine-translation",
-        "label": "Machine Translation"
-      },
-      {
-        "id": "urn:ngm:class:audio-generation",
-        "label": "Audio Generation"
       }
     ]
   },
@@ -961,10 +970,6 @@
       "label": "Deep Learning"
     },
     {
-      "slug": "diffusion-models",
-      "label": "Diffusion Models"
-    },
-    {
       "slug": "digital-identity",
       "label": "Digital Identity"
     },
@@ -1019,6 +1024,10 @@
       "label": "Automated Podcasting"
     },
     {
+      "slug": "linguistics",
+      "label": "Linguistics"
+    },
+    {
       "slug": "music-and-audio",
       "label": "Music and Audio"
     },
@@ -1035,5 +1044,172 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "ms-learn-speech",
+      "rel": "reference",
+      "resource": "https://learn.microsoft.com/en-us/training/modules/get-started-speech-azure/"
+    },
+    {
+      "id": "videosdk-asr-tts",
+      "rel": "reference",
+      "resource": "https://www.videosdk.live/developer-hub/stt/speech-recognition-and-synthesis"
+    },
+    {
+      "id": "lth-speech-overview",
+      "rel": "reference",
+      "resource": "https://fileadmin.cs.lth.se/cs/Personal/Pierre_Nugues/ilppp/chapters/speech.pdf"
+    },
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1211.3711"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2212.04356"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://huggingface.co/openai/whisper-large-v3-turbo"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2006.11477"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2106.07447"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2110.13900"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2305.13516"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1609.03499"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1712.05884"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2010.05646"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2106.06103"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2105.06337"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2210.13438"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2301.02111"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2306.15687"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2005.07143"
+    },
+    {
+      "id": "17",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc6716"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://openai.com/index/introducing-gpt-realtime/"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://developers.openai.com/api/docs/changelog"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2410.00037"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://github.com/SesameAILabs/csm"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2308.11596"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2502.08857"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2601.03944"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://www.fcc.gov/document/fcc-confirms-tcpa-applies-ai-technologies-generate-human-voices"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://www.sagaftra.org/contracts-industry-resources/member-resources/artificial-intelligence"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://www.skadden.com/-/media/files/publications/2024/09/california_enacts_host_of_airelated_bills_designed_to_protect_individuals.pdf"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2402.08021"
+    }
+  ]
 }

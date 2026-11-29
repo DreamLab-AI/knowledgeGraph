@@ -4,7 +4,7 @@ type: Class
 title: Payment Network
 resource: urn:ngm:class:payment-network
 domain: finance
-description: "A payment network is an infrastructure system of interconnected nodes, protocols, messaging standards, and settlement mechanisms that enables the authenticated transfer of value between participants — individuals, merchants, financial institutions, or autonomous software agents — with guarantees on finality, atomicity, and fraud prevention. Payment networks operate at multiple layers: a messaging "
+description: A payment network is the combination of participants, rules, messaging standards, clearing arrangements and settlement mechanisms through which value is transferred between payers and payees. Networks differ in topology (centralised schemes, federated interbank systems, or decentralised ledgers), in settlement medium (central bank money, commercial bank money or crypto-assets), and in finality, sp
 maturity: mature
 quality: 0.74
 is-a:
@@ -20,7 +20,7 @@ requires:
   - urn:ngm:class:network-protocol
   - urn:ngm:class:trust-model
 enables:
-  - urn:ngm:class:micropayments
+  - urn:ngm:class:micropayment
   - urn:ngm:class:cross-border-payments
   - urn:ngm:class:machine-to-machine-payments
   - urn:ngm:class:real-time-payments
@@ -48,9 +48,9 @@ relatedTo:
   - urn:ngm:class:layer-2-scaling
   - urn:ngm:class:stablecoin
   - urn:ngm:class:decentralised-finance
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T01:15:00Z"}
 ---
 
 # Payment Network
 
-A payment network is an infrastructure system of interconnected nodes, protocols, messaging standards, and settlement mechanisms that enables the authenticated transfer of value between participants — individuals, merchants, financial institutions, or autonomous software agents — with guarantees on finality, atomicity, and fraud prevention. Payment networks operate at multiple layers: a messaging layer (e.g. SWIFT MT/MX, ISO 20022) carries authenticated payment instructions; a clearing layer nets obligations across participants; and a settlement layer achieves irrevocable finality through central bank reserves or distributed ledger consensus. The architecture spans traditional four-party card networks (Visa, Mastercard), interbank clearing systems (SWIFT, ACH, SEPA, Fedwire), cryptographic peer-to-peer blockchain networks, and second-layer off-chain channel networks such as the Lightning Network, collectively underpinning commerce, financial inclusion, and machine-to-machine value exchange.
+A payment network is the combination of participants, rules, messaging standards, clearing arrangements and settlement mechanisms through which value is transferred between payers and payees. Networks differ in topology (centralised schemes, federated interbank systems, or decentralised ledgers), in settlement medium (central bank money, commercial bank money or crypto-assets), and in finality, speed and cost. They include card schemes, interbank transfer systems, instant payment rails, blockchain networks and off-chain channel networks.

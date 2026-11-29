@@ -169,8 +169,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       }
     ],
     "contrastsWith": [
@@ -322,8 +322,8 @@
   ],
   "backlinks": [
     {
-      "slug": "dispute-resolution-mechanism",
-      "label": "Dispute Resolution Mechanism"
+      "slug": "dispute-resolution",
+      "label": "Dispute Resolution"
     }
   ],
   "reviewBinding": {

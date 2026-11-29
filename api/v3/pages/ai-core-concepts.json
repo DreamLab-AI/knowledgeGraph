@@ -267,24 +267,12 @@
       "label": "MachineLearning"
     },
     {
-      "slug": "machine-learning",
-      "label": "MachineLearning"
-    },
-    {
       "slug": "metaverse",
       "label": "MetaverseDomain"
     },
     {
       "slug": "neural-network",
       "label": "NeuralNetwork"
-    },
-    {
-      "slug": "neural-network",
-      "label": "NeuralNetwork"
-    },
-    {
-      "slug": "reinforcement-learning",
-      "label": "ReinforcementLearning"
     },
     {
       "slug": "reinforcement-learning",

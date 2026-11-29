@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Rapid Prototyping
 resource: urn:ngm:class:rapid-prototyping
-domain: ai
+domain: artificial-intelligence
 description: Rapid Prototyping is an iterative product development approach that emphasises the construction of quick, low-fidelity or medium-fidelity artefacts—physical mock-ups, interactive wireframes, or functional code spikes—to test hypotheses with users and stakeholders before committing to full implementation. The methodology aims to compress the feedback loop between ideation and validated learning, re
 maturity: established
 quality: 0.8

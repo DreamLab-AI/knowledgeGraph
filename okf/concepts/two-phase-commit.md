@@ -8,7 +8,7 @@ description: "Two-Phase Commit (2PC) is a distributed transaction coordination p
 maturity: established
 quality: 0.75
 is-a:
-  - urn:ngm:class:distributed-system-protocol
+  - urn:ngm:class:distributed-protocol
 hasPart:
   - urn:ngm:class:commit-phase
   - urn:ngm:class:transaction-manager
@@ -21,15 +21,15 @@ enables:
 dependsOn:
   - urn:ngm:class:crash-recovery
 contrastsWith:
-  - urn:ngm:class:raft-consensus
+  - urn:ngm:class:raft
   - urn:ngm:class:saga-pattern
   - urn:ngm:class:paxos
 bridgesTo:
   - urn:ngm:class:blockchain
   - urn:ngm:class:atomic-swap
 uses:
-  - urn:ngm:class:distributed-systems
-  - urn:ngm:class:database-system
+  - urn:ngm:class:distributed-system
+  - urn:ngm:class:database
 supports:
   - urn:ngm:class:relational-database
 standardizedBy:
@@ -38,7 +38,7 @@ partOf:
   - urn:ngm:class:distributed-transaction
 relatedTo:
   - urn:ngm:class:transaction-processing
-  - urn:ngm:class:transaction-finality
+  - urn:ngm:class:finality
   - urn:ngm:class:distributed-consensus
   - urn:ngm:class:consensus-protocol
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}

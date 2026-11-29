@@ -192,8 +192,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       }
     ],
     "contrastsWith": [
@@ -330,7 +330,12 @@
     ]
   },
   "wikilinks": [],
-  "backlinks": [],
+  "backlinks": [
+    {
+      "slug": "comfy-org-github-organisation",
+      "label": "Comfy-Org GitHub Organisation"
+    }
+  ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,

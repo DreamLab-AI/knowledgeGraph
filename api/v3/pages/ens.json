@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "The Ethereum Name Service (ENS) is a decentralised, on-chain naming system built on Ethereum that maps human-readable names ending in .eth to Ethereum addresses, content hashes, multi-coin addresses, and arbitrary text records via ERC-137 compliant smart contracts and pluggable resolver contracts. It functions as the Web3 analogue of DNS, replacing opaque hexadecimal addresses with memorable, self-sovereign labels backed by ERC-721 NFTs and governed by the ENS DAO. Off-chain resolution via CCIP-Read (EIP-3668) extends the system to conventional databases with on-chain verification, reducing gas overhead for high-frequency updates whilst preserving trustless resolution semantics.",
+  "definition": "The Ethereum Name Service (ENS) is a decentralised naming protocol on [[Ethereum]] that maps human-readable names such as alice.eth to addresses on many blockchains, content hashes and arbitrary text records. Specified in ERC-137 and implemented as a registry, registrars and pluggable resolver [[Smart Contract|smart contracts]], it plays a role analogous to the [[DNS]] for [[Web3]]. Names are owned as tokens, and the protocol is governed by the ENS DAO.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:decentralised-identity",
@@ -35,6 +35,18 @@
       {
         "id": "urn:ngm:class:on-chain-governance",
         "label": "On-chain Governance"
+      },
+      {
+        "id": "urn:ngm:class:ethereum",
+        "label": "Ethereum"
+      },
+      {
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
+      },
+      {
+        "id": "urn:ngm:class:nft",
+        "label": "NFT"
       }
     ],
     "enables": [
@@ -53,6 +65,18 @@
       {
         "id": "urn:ngm:class:decentralised-application",
         "label": "Decentralised Application"
+      },
+      {
+        "id": "urn:ngm:class:decentralised-identity",
+        "label": "Decentralised Identity"
+      },
+      {
+        "id": "urn:ngm:class:web3-wallet",
+        "label": "Web3 Wallet"
+      },
+      {
+        "id": "urn:ngm:class:human-readable-address",
+        "label": "Human-Readable Address"
       }
     ],
     "dependsOn": [],
@@ -66,12 +90,12 @@
         "label": "EIP-3668 CCIP-Read"
       },
       {
-        "id": "urn:ngm:class:eip-3668-ccip-read",
-        "label": "EIP-3668 CCIP-Read"
-      },
-      {
         "id": "urn:ngm:class:slip-0044",
         "label": "SLIP-0044"
+      },
+      {
+        "id": "urn:ngm:class:erc-721",
+        "label": "ERC-721"
       }
     ],
     "contrastsWith": [
@@ -82,6 +106,10 @@
       {
         "id": "urn:ngm:class:unstoppable-domains",
         "label": "Unstoppable Domains"
+      },
+      {
+        "id": "urn:ngm:class:handshake-protocol",
+        "label": "Handshake Protocol"
       }
     ],
     "bridgesTo": [
@@ -94,8 +122,8 @@
         "label": "Verifiable Credential"
       },
       {
-        "id": "urn:ngm:class:verifiable-credentials",
-        "label": "Verifiable Credential"
+        "id": "urn:ngm:class:self-sovereign-identity",
+        "label": "Self Sovereign Identity"
       }
     ],
     "uses": [
@@ -118,15 +146,28 @@
       {
         "id": "urn:ngm:class:ipfs",
         "label": "IPFS"
+      },
+      {
+        "id": "urn:ngm:class:public-key-cryptography",
+        "label": "Public Key Cryptography"
+      },
+      {
+        "id": "urn:ngm:class:namehash-algorithm",
+        "label": "Namehash Algorithm"
+      },
+      {
+        "id": "urn:ngm:class:ethereum-transaction",
+        "label": "Ethereum Transaction"
       }
     ],
     "supports": [],
-    "standardizedBy": [],
-    "partOf": [
+    "standardizedBy": [
       {
-        "id": "urn:ngm:class:ethereum",
-        "label": "Ethereum Ecosystem"
-      },
+        "id": "urn:ngm:class:ethereum-smart-contract-platform-foundation",
+        "label": "Ethereum Foundation"
+      }
+    ],
+    "partOf": [
       {
         "id": "urn:ngm:class:ethereum",
         "label": "Ethereum Ecosystem"
@@ -148,6 +189,26 @@
       {
         "id": "urn:ngm:class:name-registry",
         "label": "Name Registry"
+      },
+      {
+        "id": "urn:ngm:class:network-component",
+        "label": "Network Component"
+      },
+      {
+        "id": "urn:ngm:class:ipfs",
+        "label": "IPFS"
+      },
+      {
+        "id": "urn:ngm:class:decentralised-identifier",
+        "label": "Decentralised Identifier"
+      },
+      {
+        "id": "urn:ngm:class:ethereum-improvement-proposal",
+        "label": "Ethereum Improvement Proposal"
+      },
+      {
+        "id": "urn:ngm:class:reverse-resolution",
+        "label": "Reverse Resolution"
       }
     ]
   },
@@ -199,6 +260,18 @@
         "label": "DID Document"
       },
       {
+        "id": "urn:ngm:class:did-method",
+        "label": "DID Method"
+      },
+      {
+        "id": "urn:ngm:class:did-resolver",
+        "label": "DID Resolver"
+      },
+      {
+        "id": "urn:ngm:class:did-uri",
+        "label": "DID URI"
+      },
+      {
         "id": "urn:ngm:class:didcomm",
         "label": "DIDComm"
       },
@@ -209,21 +282,13 @@
       {
         "id": "urn:ngm:class:verifiable-credentials",
         "label": "Verifiable Credential"
-      },
-      {
-        "id": "urn:ngm:class:decentralised-identifier",
-        "label": "Decentralised Identifier"
-      },
-      {
-        "id": "urn:ngm:class:digital-signature",
-        "label": "Digital Signature"
-      },
-      {
-        "id": "urn:ngm:class:verifiable-claim",
-        "label": "Verifiable Claim"
       }
     ],
     "requires": [
+      {
+        "id": "urn:ngm:class:cryptographic-key",
+        "label": "Cryptographic Key"
+      },
       {
         "id": "urn:ngm:class:cryptographic-key-management",
         "label": "Cryptographic Key Management"
@@ -237,30 +302,34 @@
         "label": "DID Method"
       },
       {
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
+      },
+      {
+        "id": "urn:ngm:class:public-key-infrastructure",
+        "label": "Public Key Infrastructure"
+      },
+      {
         "id": "urn:ngm:class:verifiable-data-registry",
         "label": "Verifiable Data Registry"
       },
       {
         "id": "urn:ngm:class:credential-storage",
         "label": "Credential Storage"
-      },
-      {
-        "id": "urn:ngm:class:identity-verification",
-        "label": "Identity Verification"
-      },
-      {
-        "id": "urn:ngm:class:privacy-controls",
-        "label": "Privacy Controls"
-      },
-      {
-        "id": "urn:ngm:class:public-key-infrastructure",
-        "label": "Public Key Infrastructure"
       }
     ],
     "enables": [
       {
         "id": "urn:ngm:class:cross-border-authentication",
         "label": "Cross-Border Authentication"
+      },
+      {
+        "id": "urn:ngm:class:cross-domain-identity",
+        "label": "Cross-Domain Identity"
+      },
+      {
+        "id": "urn:ngm:class:decentralised-authentication",
+        "label": "Decentralised Authentication"
       },
       {
         "id": "urn:ngm:class:digital-identity",
@@ -275,26 +344,26 @@
         "label": "Privacy-Preserving Authentication"
       },
       {
+        "id": "urn:ngm:class:privacy-preserving-identity",
+        "label": "Privacy-Preserving Identity"
+      },
+      {
         "id": "urn:ngm:class:selective-disclosure",
         "label": "Selective Disclosure"
-      },
-      {
-        "id": "urn:ngm:class:access-control",
-        "label": "Access Control"
-      },
-      {
-        "id": "urn:ngm:class:authentication",
-        "label": "Authentication"
-      },
-      {
-        "id": "urn:ngm:class:authorisation",
-        "label": "Authorisation"
       }
     ],
     "dependsOn": [
       {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
+      },
+      {
+        "id": "urn:ngm:class:json-data-interchange-format-ld",
+        "label": "JSON-LD"
+      },
+      {
+        "id": "urn:ngm:class:w3-c-did",
+        "label": "W3C DID"
       },
       {
         "id": "urn:ngm:class:zero-knowledge-proof",
@@ -315,8 +384,8 @@
         "label": "Verifiable Credentials Data Model"
       },
       {
-        "id": "urn:ngm:class:w3-c-did-specification",
-        "label": "W3C DID Specification"
+        "id": "urn:ngm:class:w3-c-did",
+        "label": "W3C DID"
       },
       {
         "id": "urn:ngm:class:did-nostr-identity",
@@ -363,8 +432,12 @@
         "label": "Access Control"
       },
       {
-        "id": "urn:ngm:class:ai-agent-identity",
+        "id": "urn:ngm:class:agent-identity",
         "label": "AI Agent Identity"
+      },
+      {
+        "id": "urn:ngm:class:did-nostr-identity",
+        "label": "DID Nostr Identity"
       },
       {
         "id": "urn:ngm:class:iot-device-authentication",
@@ -377,10 +450,6 @@
       {
         "id": "urn:ngm:class:web3",
         "label": "Web3"
-      },
-      {
-        "id": "urn:ngm:class:did-nostr-identity",
-        "label": "DID Nostr Identity"
       },
       {
         "id": "urn:ngm:class:spatial-computing",
@@ -397,8 +466,8 @@
         "label": "Blockchain"
       },
       {
-        "id": "urn:ngm:class:cryptographic-keys",
-        "label": "Cryptographic Keys"
+        "id": "urn:ngm:class:cryptographic-key",
+        "label": "Cryptographic Key"
       },
       {
         "id": "urn:ngm:class:did-document",
@@ -409,12 +478,8 @@
         "label": "Digital Identity Wallet"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
-      },
-      {
-        "id": "urn:ngm:class:public-key-cryptography",
-        "label": "Public Key Cryptography"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       },
       {
         "id": "urn:ngm:class:public-key-infrastructure",
@@ -423,6 +488,10 @@
       {
         "id": "urn:ngm:class:verifiable-credentials",
         "label": "Verifiable Credential"
+      },
+      {
+        "id": "urn:ngm:class:zero-knowledge-proof",
+        "label": "Zero-Knowledge Proof"
       }
     ],
     "supports": [
@@ -461,27 +530,31 @@
         "label": "W3C Verifiable Credentials Data Model"
       },
       {
-        "id": "urn:ngm:class:w3-c-did-specification",
-        "label": "W3C DID Specification"
+        "id": "urn:ngm:class:w3-c-did",
+        "label": "W3C DID"
       },
       {
         "id": "urn:ngm:class:verifiable-credentials",
         "label": "Verifiable Credential"
       },
       {
-        "id": "urn:ngm:class:w3-c-did-core",
-        "label": "W3C DID Core"
-      },
-      {
         "id": "urn:ngm:class:iso-iec",
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
+      {
+        "id": "urn:ngm:class:identity-management",
+        "label": "Identity Management"
+      },
+      {
+        "id": "urn:ngm:class:self-sovereign-identity",
+        "label": "Self Sovereign Identity"
+      },
       {
         "id": "urn:ngm:class:identity-and-access-management",
         "label": "Identity and Access Management"
@@ -505,6 +578,10 @@
         "label": "Federated Identity"
       },
       {
+        "id": "urn:ngm:class:infra-security-and-identity",
+        "label": "Security and Identity"
+      },
+      {
         "id": "urn:ngm:class:oauth-2-0",
         "label": "OAuth 2.0"
       },
@@ -515,22 +592,39 @@
       {
         "id": "urn:ngm:class:trust-framework",
         "label": "Trust Framework"
-      },
-      {
-        "id": "urn:ngm:class:know-your-customer",
-        "label": "KYC Know Your Customer"
       }
     ]
   },
-  "wikilinks": [],
-  "backlinks": [
+  "wikilinks": [
     {
-      "slug": "blockchain-application",
-      "label": "Blockchain Application"
+      "slug": "ethereum-smart-contracts",
+      "label": "Ethereum Smart Contracts"
     },
+    {
+      "slug": "identity",
+      "label": "Identity"
+    },
+    {
+      "slug": "smart-contract",
+      "label": "Smart Contract"
+    },
+    {
+      "slug": "ethereum",
+      "label": "Ethereum"
+    }
+  ],
+  "backlinks": [
     {
       "slug": "dao-tooling",
       "label": "DAO Tooling"
+    },
+    {
+      "slug": "did-nostr-identity",
+      "label": "DID Nostr Identity"
+    },
+    {
+      "slug": "decentralised-application",
+      "label": "Decentralised Application"
     },
     {
       "slug": "decentralised-identifier",
@@ -543,6 +637,10 @@
     {
       "slug": "delegate-democracy",
       "label": "Delegate Democracy"
+    },
+    {
+      "slug": "governance-token",
+      "label": "Governance Token"
     },
     {
       "slug": "on-chain-voting",
@@ -577,5 +675,82 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://eips.ethereum.org/EIPS/eip-137"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://scs.owasp.org/handbooks/02-dns-hosting-security/part3-ens-ethereum-name-service/"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://docs.ens.domains/ensip/"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://docs.ens.domains/ensip/19/"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.onchainatlas.org/ens/history/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://basics.ensdao.org/ens-token"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://pixelplex.io/glossary/ens-ethereum-name-service/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.coinrithm.com/en/cryptocurrencies/ethereum-name-service"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://eips.ethereum.org/EIPS/eip-2544"
+    },
+    {
+      "id": "10",
+      "rel": "standard",
+      "resource": "https://docs.ens.domains/ensip/23/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://discuss.ens.domains/t/ens-research-namechain-ensip-19-multichain-interop/21392"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://ens.domains/blog/post/ens-staying-on-ethereum"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.theblock.co/news/ecosystems/2026-02-06-ens-labs-scraps-namechain-l2-shifts-ensv2-fully-ethereum-mainnet-388932"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://discuss.ens.domains/t/ens-labs-quarterly-progress-reports/20565/7"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://tradingdefined.com/ethereum-name-service"
+    }
+  ]
 }

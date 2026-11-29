@@ -309,8 +309,8 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:iso-iec-27001",
-        "label": "ISO/IEC 27001"
+        "id": "urn:ngm:class:iso-27001",
+        "label": "ISO 27001"
       },
       {
         "id": "urn:ngm:class:nist-sp-800-57",
@@ -321,8 +321,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [

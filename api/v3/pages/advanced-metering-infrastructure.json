@@ -44,10 +44,6 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:smart-metering",
-        "label": "Smart Metering"
-      },
-      {
         "id": "urn:ngm:class:demand-response",
         "label": "Demand Response"
       }
@@ -447,8 +443,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       },
       {
         "id": "urn:ngm:class:ieee-std-730",

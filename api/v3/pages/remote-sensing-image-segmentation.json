@@ -54,12 +54,7 @@
     "supports": [],
     "standardizedBy": [],
     "partOf": [],
-    "relatedTo": [
-      {
-        "id": "urn:ngm:class:earth-observation-processing",
-        "label": "Earth Observation Processing"
-      }
-    ]
+    "relatedTo": []
   },
   "inferredSuperClasses": [
     {
@@ -180,16 +175,16 @@
         "label": "Loss Function"
       },
       {
-        "id": "urn:ngm:class:loss-functions",
-        "label": "Loss Functions"
-      },
-      {
         "id": "urn:ngm:class:feature-extraction",
         "label": "Feature Extraction"
       },
       {
         "id": "urn:ngm:class:image-processing",
         "label": "Image Processing"
+      },
+      {
+        "id": "urn:ngm:class:pattern-recognition",
+        "label": "Pattern Recognition"
       }
     ],
     "enables": [
@@ -206,6 +201,10 @@
         "label": "Medical Imaging"
       },
       {
+        "id": "urn:ngm:class:medical-imaging-ai",
+        "label": "Medical Imaging AI"
+      },
+      {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
       },
@@ -220,16 +219,16 @@
       {
         "id": "urn:ngm:class:autonomous-navigation",
         "label": "Autonomous Vehicle Navigation"
-      },
-      {
-        "id": "urn:ngm:class:medical-imaging-ai",
-        "label": "Medical Imaging AI"
       }
     ],
     "dependsOn": [
       {
         "id": "urn:ngm:class:convolutional-neural-network",
         "label": "Convolutional Neural Networks"
+      },
+      {
+        "id": "urn:ngm:class:data-augmentation",
+        "label": "Data Augmentation"
       },
       {
         "id": "urn:ngm:class:object-detection",
@@ -240,12 +239,12 @@
         "label": "Transfer Learning"
       },
       {
-        "id": "urn:ngm:class:transformers",
-        "label": "Transformers"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
-        "id": "urn:ngm:class:vision-transformers",
-        "label": "Vision Transformers"
+        "id": "urn:ngm:class:vision-transformer",
+        "label": "Vision Transformer"
       },
       {
         "id": "urn:ngm:class:deep-learning",
@@ -254,10 +253,6 @@
       {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Networks"
-      },
-      {
-        "id": "urn:ngm:class:attention-mechanism",
-        "label": "Attention Mechanism"
       }
     ],
     "implements": [
@@ -350,7 +345,7 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
@@ -418,8 +413,8 @@
         "label": "Surgical Robotics"
       },
       {
-        "id": "urn:ngm:class:decentralized-ai",
-        "label": "Decentralized AI"
+        "id": "urn:ngm:class:decentralised-ai",
+        "label": "Decentralised Ai"
       },
       {
         "id": "urn:ngm:class:federated-learning",
@@ -460,8 +455,8 @@
         "label": "NIST AI Standards"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       }
     ],
     "partOf": [
@@ -478,8 +473,8 @@
         "label": "Artificial Intelligence"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:intelligent-virtual-entity",
@@ -504,10 +499,6 @@
         "label": "Keypoint Detection"
       },
       {
-        "id": "urn:ngm:class:multi-modal-learning",
-        "label": "Multi-Modal Learning"
-      },
-      {
         "id": "urn:ngm:class:multimodal-ai-architecture-learning",
         "label": "Multimodal Learning"
       },
@@ -522,6 +513,10 @@
       {
         "id": "urn:ngm:class:ai-application",
         "label": "AI Application"
+      },
+      {
+        "id": "urn:ngm:class:neural-network",
+        "label": "Neural Network"
       }
     ]
   },

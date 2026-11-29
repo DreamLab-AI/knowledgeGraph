@@ -45,7 +45,7 @@
         "label": "Feature Matching"
       },
       {
-        "id": "urn:ngm:class:imu",
+        "id": "urn:ngm:class:inertial-measurement-unit",
         "label": "IMU"
       },
       {
@@ -159,6 +159,10 @@
     ],
     "requires": [
       {
+        "id": "urn:ngm:class:sensor-fusion",
+        "label": "Sensor Fusion"
+      },
+      {
         "id": "urn:ngm:class:feature-extraction",
         "label": "Feature Extraction"
       },
@@ -177,10 +181,6 @@
       {
         "id": "urn:ngm:class:real-time-processing",
         "label": "Real-time Processing"
-      },
-      {
-        "id": "urn:ngm:class:sensor-fusion",
-        "label": "Sensor Fusion"
       },
       {
         "id": "urn:ngm:class:low-latency",
@@ -205,24 +205,24 @@
         "label": "Immersive VR"
       },
       {
+        "id": "urn:ngm:class:mixed-reality",
+        "label": "Mixed Reality"
+      },
+      {
+        "id": "urn:ngm:class:precise-spatial-positioning",
+        "label": "Precise Spatial Positioning"
+      },
+      {
+        "id": "urn:ngm:class:room-scale",
+        "label": "Room Scale"
+      },
+      {
         "id": "urn:ngm:class:autonomous-navigation",
         "label": "Autonomous Vehicle Navigation"
       },
       {
         "id": "urn:ngm:class:medical-imaging-ai",
         "label": "Medical Imaging AI"
-      },
-      {
-        "id": "urn:ngm:class:quality-control",
-        "label": "Quality Control"
-      },
-      {
-        "id": "urn:ngm:class:robotics-perception",
-        "label": "Robotics Perception"
-      },
-      {
-        "id": "urn:ngm:class:surveillance-systems",
-        "label": "Surveillance Systems"
       }
     ],
     "dependsOn": [
@@ -267,7 +267,7 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
@@ -359,6 +359,10 @@
         "label": "Platform and Environment"
       },
       {
+        "id": "urn:ngm:class:haptic-feedback",
+        "label": "Haptic Feedback"
+      },
+      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
       },
@@ -373,10 +377,6 @@
       {
         "id": "urn:ngm:class:motion-capture",
         "label": "Motion Capture"
-      },
-      {
-        "id": "urn:ngm:class:six-degrees-of-freedom",
-        "label": "Six Degrees of Freedom"
       }
     ]
   },
@@ -394,7 +394,7 @@
       "label": "Geometric Accuracy"
     },
     {
-      "slug": "imu",
+      "slug": "inertial-measurement-unit",
       "label": "IMU"
     },
     {
@@ -426,7 +426,7 @@
       "label": "Pose Estimation"
     },
     {
-      "slug": "slam",
+      "slug": "simultaneous-localisation-and-mapping",
       "label": "SLAM"
     },
     {

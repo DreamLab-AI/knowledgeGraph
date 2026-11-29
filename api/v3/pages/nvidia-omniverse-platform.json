@@ -38,14 +38,6 @@
       {
         "id": "urn:ngm:class:nucleus-server",
         "label": "Nucleus Server"
-      },
-      {
-        "id": "urn:ngm:class:omniverse",
-        "label": "Omniverse Kit"
-      },
-      {
-        "id": "urn:ngm:class:nvidia-corporation-isaac-sim",
-        "label": "Isaac Sim"
       }
     ],
     "requires": [
@@ -56,10 +48,6 @@
       {
         "id": "urn:ngm:class:universal-scene-description",
         "label": "Universal Scene Description"
-      },
-      {
-        "id": "urn:ngm:class:gpu",
-        "label": "NVIDIA RTX GPU"
       }
     ],
     "enables": [
@@ -98,10 +86,6 @@
       {
         "id": "urn:ngm:class:unity",
         "label": "Unity Platform"
-      },
-      {
-        "id": "urn:ngm:class:unity",
-        "label": "Unity Platform"
       }
     ],
     "bridgesTo": [
@@ -116,7 +100,7 @@
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:open-usd",
+        "id": "urn:ngm:class:universal-scene-description",
         "label": "OpenUSD"
       },
       {
@@ -144,10 +128,6 @@
       {
         "id": "urn:ngm:class:autonomous-vehicle-simulation",
         "label": "Autonomous Vehicle Simulation"
-      },
-      {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Industrial Digital Twin"
       },
       {
         "id": "urn:ngm:class:digital-twin",
@@ -292,8 +272,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",

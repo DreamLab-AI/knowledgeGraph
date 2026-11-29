@@ -101,8 +101,8 @@
         "label": "Anomaly Detection"
       },
       {
-        "id": "urn:ngm:class:intrusion-detection-system",
-        "label": "Intrusion Detection System"
+        "id": "urn:ngm:class:intrusion-detection",
+        "label": "Intrusion Detection"
       }
     ]
   },
@@ -190,16 +190,16 @@
         "label": "Training Data"
       },
       {
+        "id": "urn:ngm:class:ai-model-card",
+        "label": "Model Card"
+      },
+      {
+        "id": "urn:ngm:class:calibration",
+        "label": "Calibration"
+      },
+      {
         "id": "urn:ngm:class:empirical-experimental-design-tracking",
         "label": "Experiment Tracking"
-      },
-      {
-        "id": "urn:ngm:class:ground-truth",
-        "label": "Ground Truth"
-      },
-      {
-        "id": "urn:ngm:class:labelled-data",
-        "label": "Labelled Data"
       }
     ],
     "enables": [
@@ -238,8 +238,20 @@
     ],
     "dependsOn": [
       {
+        "id": "urn:ngm:class:large-language-model",
+        "label": "Large Language Model"
+      },
+      {
         "id": "urn:ngm:class:machine-learning-discipline-pipeline",
         "label": "Machine Learning Pipeline"
+      },
+      {
+        "id": "urn:ngm:class:reinforcement-learning-from-human-feedback",
+        "label": "Reinforcement Learning from Human Feedback"
+      },
+      {
+        "id": "urn:ngm:class:reward-model",
+        "label": "Reward Model"
       },
       {
         "id": "urn:ngm:class:training-data",
@@ -256,21 +268,29 @@
       {
         "id": "urn:ngm:class:active-learning",
         "label": "Active Learning"
-      },
-      {
-        "id": "urn:ngm:class:gpu-compute",
-        "label": "GPU Compute"
-      },
-      {
-        "id": "urn:ngm:class:neural-network",
-        "label": "Neural Network"
-      },
-      {
-        "id": "urn:ngm:class:probability-theory",
-        "label": "Probability Theory"
       }
     ],
     "implements": [
+      {
+        "id": "urn:ngm:class:adversarial-testing",
+        "label": "Adversarial Evaluation"
+      },
+      {
+        "id": "urn:ngm:class:bradley-terry-model",
+        "label": "Bradley-Terry Model"
+      },
+      {
+        "id": "urn:ngm:class:dynamic-evaluation",
+        "label": "Dynamic Evaluation"
+      },
+      {
+        "id": "urn:ngm:class:elo-rating",
+        "label": "ELO Rating"
+      },
+      {
+        "id": "urn:ngm:class:uncertainty-quantification",
+        "label": "Uncertainty Quantification"
+      },
       {
         "id": "urn:ngm:class:active-learning",
         "label": "Active Learning"
@@ -282,32 +302,24 @@
       {
         "id": "urn:ngm:class:backpropagation",
         "label": "Backpropagation"
-      },
-      {
-        "id": "urn:ngm:class:bayesian-inference",
-        "label": "Bayesian Inference"
-      },
-      {
-        "id": "urn:ngm:class:continual-learning",
-        "label": "Continual Learning"
-      },
-      {
-        "id": "urn:ngm:class:data-driven-learning",
-        "label": "Data-Driven Learning"
-      },
-      {
-        "id": "urn:ngm:class:reinforcement-learning",
-        "label": "Reinforcement Learning"
-      },
-      {
-        "id": "urn:ngm:class:transformer-architecture",
-        "label": "Transformer Architecture"
       }
     ],
     "contrastsWith": [
       {
         "id": "urn:ngm:class:roc-curve",
         "label": "ROC Curve"
+      },
+      {
+        "id": "urn:ngm:class:benchmark-contamination",
+        "label": "Benchmark Contamination"
+      },
+      {
+        "id": "urn:ngm:class:benchmark-saturation",
+        "label": "Benchmark Saturation"
+      },
+      {
+        "id": "urn:ngm:class:goodhart-s-law",
+        "label": "Goodhart's Law"
       },
       {
         "id": "urn:ngm:class:model-training",
@@ -324,10 +336,6 @@
       {
         "id": "urn:ngm:class:rule-based-systems",
         "label": "Rule-Based System"
-      },
-      {
-        "id": "urn:ngm:class:symbolic-ai",
-        "label": "Symbolic AI"
       }
     ],
     "bridgesTo": [
@@ -374,28 +382,28 @@
         "label": "Supervised Learning"
       },
       {
+        "id": "urn:ngm:class:aime",
+        "label": "AIME"
+      },
+      {
+        "id": "urn:ngm:class:arena-hard",
+        "label": "Arena-Hard"
+      },
+      {
         "id": "urn:ngm:class:benchmarks",
         "label": "Benchmarks"
       },
       {
+        "id": "urn:ngm:class:chatbot-arena",
+        "label": "Chatbot Arena"
+      },
+      {
+        "id": "urn:ngm:class:eleutherai-lm-evaluation-harness",
+        "label": "EleutherAI LM Evaluation Harness"
+      },
+      {
         "id": "urn:ngm:class:evaluation-metric",
         "label": "Evaluation Metric"
-      },
-      {
-        "id": "urn:ngm:class:statistical-hypothesis-testing",
-        "label": "Statistical Hypothesis Testing"
-      },
-      {
-        "id": "urn:ngm:class:test-dataset",
-        "label": "Test Dataset"
-      },
-      {
-        "id": "urn:ngm:class:bayesian-inference",
-        "label": "Bayesian Inference"
-      },
-      {
-        "id": "urn:ngm:class:feature-engineering",
-        "label": "Feature Engineering"
       }
     ],
     "supports": [
@@ -424,12 +432,12 @@
         "label": "Specificity"
       },
       {
-        "id": "urn:ngm:class:mlops",
-        "label": "MLOps"
+        "id": "urn:ngm:class:ai-benchmark-epistemological-critique",
+        "label": "AI Benchmark Epistemological Critique"
       },
       {
-        "id": "urn:ngm:class:responsible-ai",
-        "label": "Responsible AI"
+        "id": "urn:ngm:class:bias",
+        "label": "Bias"
       }
     ],
     "standardizedBy": [
@@ -442,8 +450,8 @@
         "label": "NIST AI Risk Management Framework"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:alan-turing-institute",
@@ -474,10 +482,6 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
       },
@@ -492,6 +496,10 @@
       {
         "id": "urn:ngm:class:responsible-ai",
         "label": "Responsible AI"
+      },
+      {
+        "id": "urn:ngm:class:ai-benchmark-epistemological-critique",
+        "label": "AI Benchmark Epistemological Critique"
       }
     ]
   },
@@ -504,6 +512,10 @@
     {
       "slug": "precision",
       "label": "Precision"
+    },
+    {
+      "slug": "spam-filtering",
+      "label": "Spam Filtering"
     }
   ],
   "reviewBinding": {

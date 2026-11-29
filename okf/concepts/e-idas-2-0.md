@@ -4,7 +4,7 @@ type: Class
 title: eIDAS 2.0
 resource: urn:ngm:class:e-idas-2-0
 domain: governance
-description: "eIDAS 2.0 (Regulation EU 2024/1183) is the amended EU framework for electronic identification, authentication, and trust services, entered into force in May 2024 as a successor to the original eIDAS Regulation (EU 910/2014). Its cornerstone is the European Digital Identity Wallet (EUDIW), a mandatory public-infrastructure obligation requiring each EU member state to offer citizens, residents, and "
+description: eIDAS 2.0 is the common name for Regulation (EU) 2024/1183, which amended the 2014 eIDAS Regulation to create the European digital identity framework. It requires every EU Member State to offer citizens, residents and businesses at least one free European Digital Identity Wallet, adds new qualified trust services such as electronic attestations of attributes, and obliges designated public and priv
 maturity: established
 quality: 0.74
 is-a:
@@ -12,13 +12,11 @@ is-a:
 hasPart:
   - urn:ngm:class:digital-identity-wallet
   - urn:ngm:class:qualified-electronic-signature
-  - urn:ngm:class:digital-identity-wallet
   - urn:ngm:class:qualified-electronic-attestation-of-attributes
   - urn:ngm:class:architecture-and-reference-framework
 requires:
   - urn:ngm:class:public-key-infrastructure
   - urn:ngm:class:selective-disclosure
-  - urn:ngm:class:standards-conformance-testing
   - urn:ngm:class:standards-conformance-testing
 enables:
   - urn:ngm:class:digital-identity-management
@@ -36,14 +34,12 @@ contrastsWith:
   - urn:ngm:class:federated-identity
   - urn:ngm:class:social-login
   - urn:ngm:class:centralized-identity-provider
-  - urn:ngm:class:centralized-identity-provider
 bridgesTo:
   - urn:ngm:class:decentralised-finance
   - urn:ngm:class:artificial-intelligence-act
 uses:
   - urn:ngm:class:zero-knowledge-proof
   - urn:ngm:class:cryptographic-key-management
-  - urn:ngm:class:iso-iec-18013-5-m-dl
   - urn:ngm:class:iso-iec-18013-5-m-dl
 supports:
   - urn:ngm:class:data-protection-regulation
@@ -61,9 +57,9 @@ relatedTo:
   - urn:ngm:class:authentication-standards
   - urn:ngm:class:nis2-directive
   - urn:ngm:class:digital-identity-wallet
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T23:30:00Z"}
 ---
 
 # eIDAS 2.0
 
-eIDAS 2.0 (Regulation EU 2024/1183) is the amended EU framework for electronic identification, authentication, and trust services, entered into force in May 2024 as a successor to the original eIDAS Regulation (EU 910/2014). Its cornerstone is the European Digital Identity Wallet (EUDIW), a mandatory public-infrastructure obligation requiring each EU member state to offer citizens, residents, and businesses a certified wallet for storing qualified electronic attestations of attributes, verifiable credentials, and qualified electronic signatures. The regulation obliges online platforms with more than 45 million EU users to accept the wallet as an authentication mechanism, dismantling private-sector identity lock-in and creating a public-interest counterweight to data concentration. eIDAS 2.0 aligns with W3C Verifiable Credentials, Decentralised Identifiers, OpenID for Verifiable Credential Issuance (OID4VCI), and OpenID for Verifiable Presentations (OID4VP), embedding open interoperability requirements and selective-disclosure privacy protections into binding EU law.
+eIDAS 2.0 is the common name for Regulation (EU) 2024/1183, which amended the 2014 eIDAS Regulation to create the European digital identity framework. It requires every EU Member State to offer citizens, residents and businesses at least one free European Digital Identity Wallet, adds new qualified trust services such as electronic attestations of attributes, and obliges designated public and private relying parties to accept the wallet. It entered into force on 20 May 2024.

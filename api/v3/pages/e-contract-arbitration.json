@@ -107,8 +107,8 @@
         "label": "Smart Contract Governance"
       },
       {
-        "id": "urn:ngm:class:dispute-resolution-mechanism",
-        "label": "Dispute Resolution Mechanism"
+        "id": "urn:ngm:class:dispute-resolution",
+        "label": "Dispute Resolution"
       }
     ],
     "relatedTo": []
@@ -226,8 +226,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",
@@ -433,8 +433,8 @@
       "label": "Blockchain"
     },
     {
-      "slug": "dispute-resolution-mechanism",
-      "label": "Dispute Resolution Mechanism"
+      "slug": "dispute-resolution",
+      "label": "Dispute Resolution"
     },
     {
       "slug": "identity-verification",
@@ -455,8 +455,8 @@
   ],
   "backlinks": [
     {
-      "slug": "dispute-resolution-mechanism",
-      "label": "Dispute Resolution Mechanism"
+      "slug": "dispute-resolution",
+      "label": "Dispute Resolution"
     }
   ],
   "reviewBinding": {

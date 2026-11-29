@@ -4,7 +4,7 @@ type: Class
 title: Multisignature
 resource: urn:ngm:class:multisignature
 domain: blockchain
-description: Multisignature (multisig) is a cryptographic access-control scheme in which a transaction or operation requires a quorum of M independent signatures drawn from a declared set of N authorised keyholders before it can be validated and executed. Applied to cryptocurrency wallets, smart contracts, and DAO treasuries, the M-of-N threshold eliminates single points of failure in key custody by distributi
+description: "Multisignature (multisig) is an authorisation scheme in which an operation, most often a blockchain transaction, is valid only if it carries signatures from a stated quorum of M keys drawn from a declared set of N. It removes the single point of failure of a lone private key by spreading signing authority across devices, people or organisations. It can be enforced by script, by smart contract, or "
 maturity: established
 quality: 0.74
 is-a:
@@ -16,15 +16,16 @@ requires:
   - urn:ngm:class:quorum-threshold
   - urn:ngm:class:key-management
   - urn:ngm:class:digital-signature
+  - urn:ngm:class:cryptography
 enables:
   - urn:ngm:class:multi-signature-wallet
   - urn:ngm:class:self-custody
   - urn:ngm:class:treasury-management
   - urn:ngm:class:institutional-custody
-  - urn:ngm:class:treasury-management
   - urn:ngm:class:multi-sig-governance
   - urn:ngm:class:dao-governance
   - urn:ngm:class:cross-chain-bridge
+  - urn:ngm:class:custody
 dependsOn:
   - urn:ngm:class:bitcoin-script
   - urn:ngm:class:smart-contract
@@ -41,14 +42,15 @@ bridgesTo:
   - urn:ngm:class:decentralised-governance
   - urn:ngm:class:zero-knowledge-proof
   - urn:ngm:class:decentralised-identity
+  - urn:ngm:class:smart-contract
 uses:
-  - urn:ngm:class:digital-signatures
+  - urn:ngm:class:digital-signature
   - urn:ngm:class:threshold-cryptography
   - urn:ngm:class:key-management
   - urn:ngm:class:elliptic-curve-cryptography
   - urn:ngm:class:schnorr-signature
   - urn:ngm:class:hash-function
-  - urn:ngm:class:cryptographic-keys
+  - urn:ngm:class:cryptographic-key
   - urn:ngm:class:smart-contract
   - urn:ngm:class:public-key-cryptography
 relatedTo:
@@ -62,9 +64,10 @@ relatedTo:
   - urn:ngm:class:ecdsa
   - urn:ngm:class:pay-to-script-hash
   - urn:ngm:class:key-ceremony
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:wallet
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Multisignature
 
-Multisignature (multisig) is a cryptographic access-control scheme in which a transaction or operation requires a quorum of M independent signatures drawn from a declared set of N authorised keyholders before it can be validated and executed. Applied to cryptocurrency wallets, smart contracts, and DAO treasuries, the M-of-N threshold eliminates single points of failure in key custody by distributing signing authority across multiple parties, devices, or organisations. More advanced variants — threshold signature schemes (TSS) and multi-party computation (MPC) — achieve the same security guarantee without assembling the full key set on-chain, reducing transaction cost and improving privacy.
+Multisignature (multisig) is an authorisation scheme in which an operation, most often a blockchain transaction, is valid only if it carries signatures from a stated quorum of M keys drawn from a declared set of N. It removes the single point of failure of a lone private key by spreading signing authority across devices, people or organisations. It can be enforced by script, by smart contract, or by cryptographic key aggregation and threshold protocols.

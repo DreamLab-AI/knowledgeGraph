@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A Controller is a computational or hardware module that receives a reference setpoint and measured feedback signals, applies a control law or learned policy, and generates command signals that drive a plant or process towards desired states. Controllers span a spectrum from classical linear regulators such as PID and LQR to nonlinear model-based controllers such as Model Predictive Control and computed-torque methods, as well as data-driven approaches including neural network policies trained via reinforcement learning. Operating within closed-loop feedback architectures, the controller continuously computes an error signal \u2014 the difference between desired and measured output \u2014 and produces corrective actuation to minimise that error subject to stability and performance constraints.",
+  "definition": "A controller is the computational or hardware element of a control system that compares a desired reference with measured feedback and computes the command signals sent to a plant or process. It implements a control law, such as PID, optimal state feedback, model predictive optimisation or a learned neural policy, and runs at a fixed sampling rate so that the controlled system stays stable, tracks its reference and rejects disturbances within actuator limits.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:robo-actuation-and-control",
@@ -152,14 +152,6 @@
       {
         "id": "urn:ngm:class:cyber-physical-systems",
         "label": "Cyber-Physical System"
-      },
-      {
-        "id": "urn:ngm:class:closed-loop-control",
-        "label": "Closed Loop System"
-      },
-      {
-        "id": "urn:ngm:class:cyber-physical-systems",
-        "label": "Cyber-Physical System"
       }
     ],
     "relatedTo": [
@@ -178,10 +170,6 @@
       {
         "id": "urn:ngm:class:kalman-filter",
         "label": "Kalman Filter"
-      },
-      {
-        "id": "urn:ngm:class:state-observer",
-        "label": "Observer"
       }
     ]
   },
@@ -269,20 +257,12 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:actuators",
-        "label": "Actuators"
-      },
-      {
         "id": "urn:ngm:class:control-system",
         "label": "Control System"
       },
       {
         "id": "urn:ngm:class:kinematics",
         "label": "Kinematics"
-      },
-      {
-        "id": "urn:ngm:class:sensors",
-        "label": "Sensors"
       },
       {
         "id": "urn:ngm:class:agile-software-development",
@@ -299,6 +279,14 @@
       {
         "id": "urn:ngm:class:discrete-mathematics",
         "label": "Discrete Mathematics"
+      },
+      {
+        "id": "urn:ngm:class:logic",
+        "label": "Logic"
+      },
+      {
+        "id": "urn:ngm:class:data-centre",
+        "label": "Data Center"
       }
     ],
     "enables": [
@@ -369,11 +357,11 @@
         "label": "Computer Vision"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
-        "id": "urn:ngm:class:agents",
+        "id": "urn:ngm:class:agent",
         "label": "Intelligent Agents"
       },
       {
@@ -479,8 +467,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -501,7 +489,7 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
@@ -537,13 +525,64 @@
       "label": "Feedback Loop"
     },
     {
-      "slug": "variational-autoencoders",
-      "label": "Variational Autoencoders"
+      "slug": "manual-control",
+      "label": "Manual Control"
+    },
+    {
+      "slug": "variational-autoencoder",
+      "label": "Variational Autoencoder"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://webstore.iec.ch/en/publication/68533"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/IEC_61131-3"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://control.ros.org/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2502.03206v3"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2506.20487v5"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.agilityrobotics.com/content/training-a-whole-body-control-foundation-model"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2512.01996"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.fanuc.co.jp/en/product/new_product/2025/202512_robot_physicalai.html"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.edge-ai-vision.com/2025/10/nvidia-contributes-to-open-frameworks-for-next-generation-robotics-development/"
+    }
+  ]
 }

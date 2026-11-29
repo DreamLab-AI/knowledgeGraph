@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "The set of techniques and engineering practices that reduce the energy consumed by training and running artificial intelligence systems while preserving acceptable task performance, spanning model compression, efficient hardware selection, workload scheduling, and data-centre operation.",
+  "definition": "AI energy optimisation is the body of techniques and engineering practice that reduces the electricity, and hence the carbon, consumed by training and serving artificial intelligence systems while keeping task performance acceptable. It works on the model through compression, efficient architectures and training methods, on the software that runs it, on the hardware and data centre that host it, and on the timing and location of the work. It is closely tied to the Green AI research agenda.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:artificial-intelligence",
@@ -36,16 +36,16 @@
   ],
   "entityType": "Class",
   "qualityScore": 0.87,
-  "maturity": "growing",
+  "maturity": "emerging",
   "relationships": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:neural-network-quantisation",
+        "id": "urn:ngm:class:quantisation",
         "label": "Model Quantisation"
       },
       {
-        "id": "urn:ngm:class:model-pruning",
-        "label": "Model Pruning"
+        "id": "urn:ngm:class:pruning",
+        "label": "Pruning"
       },
       {
         "id": "urn:ngm:class:knowledge-distillation",
@@ -54,10 +54,6 @@
       {
         "id": "urn:ngm:class:neural-architecture-search",
         "label": "Neural Architecture Search"
-      },
-      {
-        "id": "urn:ngm:class:neural-network-quantisation",
-        "label": "Model Quantisation"
       },
       {
         "id": "urn:ngm:class:mixed-precision-training",
@@ -160,7 +156,7 @@
         "label": "Green AI"
       },
       {
-        "id": "urn:ngm:class:transformers",
+        "id": "urn:ngm:class:transformer-architecture",
         "label": "Efficient Transformers"
       },
       {
@@ -265,11 +261,7 @@
         "label": "Federated Learning"
       },
       {
-        "id": "urn:ngm:class:transformers",
-        "label": "Efficient Transformers"
-      },
-      {
-        "id": "urn:ngm:class:transformers",
+        "id": "urn:ngm:class:transformer-architecture",
         "label": "Efficient Transformers"
       },
       {
@@ -416,8 +408,8 @@
         "label": "Networking Fabric"
       },
       {
-        "id": "urn:ngm:class:training",
-        "label": "Training"
+        "id": "urn:ngm:class:model-training",
+        "label": "Model Training"
       },
       {
         "id": "urn:ngm:class:cooling-system",
@@ -454,7 +446,7 @@
         "label": "Real-Time Inference"
       },
       {
-        "id": "urn:ngm:class:ai-inference",
+        "id": "urn:ngm:class:inference",
         "label": "Efficient Inference"
       }
     ],
@@ -680,12 +672,12 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -736,20 +728,20 @@
         "label": "Large Language Model"
       },
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
-      },
-      {
         "id": "urn:ngm:class:ai-application",
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
+      },
+      {
+        "id": "urn:ngm:class:cybersecurity",
+        "label": "Cybersecurity"
+      },
+      {
+        "id": "urn:ngm:class:data-governance",
+        "label": "Data Governance"
       }
     ]
   },
@@ -775,12 +767,12 @@
       "label": "Artificial Intelligence"
     },
     {
-      "slug": "model-pruning",
-      "label": "Model Pruning"
+      "slug": "pruning",
+      "label": "Pruning"
     },
     {
-      "slug": "neural-network-quantisation",
-      "label": "Model Quantisation"
+      "slug": "quantisation",
+      "label": "Quantisation"
     },
     {
       "slug": "neural-architecture-search",
@@ -969,5 +961,167 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.iea.org/reports/energy-and-ai/energy-demand-from-ai"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1906.02629"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/3381831"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2104.10350"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2001.08361"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2203.15556"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1710.03740"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1604.06174"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2106.09685"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2305.14314"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2210.17323"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2306.00978"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2402.17764"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1803.03635"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1503.02531"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1910.01108"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1905.11946"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2205.14135"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2211.17192"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2309.06180"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2401.04088"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2312.00752"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2508.15734"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/ironwood-tpu-age-of-inference/"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://datacenters.google/efficiency/"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://carbonintensity.org.uk/"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1002/advs.202100707"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2410.12032"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://mlcommons.org/2025/03/ml-commons-power-hpca/"
+    },
+    {
+      "id": "30",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/navigating-ai-act"
+    },
+    {
+      "id": "31",
+      "rel": "standard",
+      "resource": "https://ai-act-service-desk.ec.europa.eu/en/taxonomy/term/69"
+    },
+    {
+      "id": "32",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/42001"
+    }
+  ]
 }

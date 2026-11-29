@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Techniques that create modified versions of training examples to increase dataset diversity and model robustness. Data augmentation strategies apply transformations that preserve label semantics whilst introducing variation, improving generalisation and reducing overfitting.",
+  "definition": "Data augmentation strategies are techniques that enlarge or diversify a training set by applying label-preserving transformations to existing examples, or by synthesising new ones with generative models. They act as a regulariser: the model sees more variation than the raw data contains, which reduces overfitting and improves generalisation. The transformations are specific to the data modality and task, and in self-supervised contrastive learning they also define the training signal.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-technique",
@@ -139,6 +139,10 @@
         "label": "Computational Infrastructure"
       },
       {
+        "id": "urn:ngm:class:neural-network-architecture",
+        "label": "Neural Network Architecture"
+      },
+      {
         "id": "urn:ngm:class:optimisation-algorithm",
         "label": "Optimisation Algorithm"
       },
@@ -147,8 +151,8 @@
         "label": "Neural Network"
       },
       {
-        "id": "urn:ngm:class:dataset-curation",
-        "label": "Dataset Curation"
+        "id": "urn:ngm:class:data-curation",
+        "label": "Data Curation"
       },
       {
         "id": "urn:ngm:class:gpu-compute",
@@ -157,16 +161,20 @@
       {
         "id": "urn:ngm:class:gradient-descent",
         "label": "Gradient Descent"
-      },
-      {
-        "id": "urn:ngm:class:information-theory",
-        "label": "Information Theory"
       }
     ],
     "enables": [
       {
+        "id": "urn:ngm:class:adaptive-npcs",
+        "label": "Adaptive NPCs"
+      },
+      {
         "id": "urn:ngm:class:autonomous-system",
         "label": "Autonomous Systems"
+      },
+      {
+        "id": "urn:ngm:class:content-generation",
+        "label": "Content Generation"
       },
       {
         "id": "urn:ngm:class:deep-learning",
@@ -181,20 +189,12 @@
         "label": "Natural Language Processing"
       },
       {
+        "id": "urn:ngm:class:personalized-experiences",
+        "label": "Personalized Experiences"
+      },
+      {
         "id": "urn:ngm:class:predictive-analytics",
         "label": "Predictive Analytics"
-      },
-      {
-        "id": "urn:ngm:class:recommendation-system",
-        "label": "Recommendation System"
-      },
-      {
-        "id": "urn:ngm:class:decision-support",
-        "label": "Decision Support"
-      },
-      {
-        "id": "urn:ngm:class:intelligent-automation",
-        "label": "Intelligent Automation"
       }
     ],
     "dependsOn": [
@@ -383,8 +383,8 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -405,10 +405,6 @@
       {
         "id": "urn:ngm:class:ai-application",
         "label": "AI Application"
-      },
-      {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
       },
       {
         "id": "urn:ngm:class:neural-network",
@@ -433,6 +429,10 @@
       {
         "id": "urn:ngm:class:responsible-ai",
         "label": "Responsible AI"
+      },
+      {
+        "id": "urn:ngm:class:adversarial-machine-learning",
+        "label": "Adversarial Machine Learning"
       }
     ]
   },
@@ -476,5 +476,117 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2405.09591v4"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://papers.nips.cc/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://journalofbigdata.springeropen.com/articles/10.1186/s40537-019-0197-0"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2002.05709"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1708.04552"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1710.09412"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1905.04899"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1805.09501"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1909.13719"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2403.08352v3"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1901.11196"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1511.06709"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1904.08779"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1106.1813"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2502.17119v2"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1803.01229"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2401.15422"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2503.14023"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41598-025-12796-9"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://machinelearning.apple.com/research/interactive-data-augmentation"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41586-024-07566-y"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2509.16499v2"
+    }
+  ]
 }

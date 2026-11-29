@@ -278,16 +278,16 @@
         "label": "Digital Twin"
       },
       {
+        "id": "urn:ngm:class:infrastructure",
+        "label": "Infrastructure"
+      },
+      {
         "id": "urn:ngm:class:system-of-systems",
         "label": "System of Systems"
       },
       {
         "id": "urn:ngm:class:technical-architecture-framework",
         "label": "Technical Architecture Framework"
-      },
-      {
-        "id": "urn:ngm:class:technology-infrastructure",
-        "label": "Technology Infrastructure"
       },
       {
         "id": "urn:ngm:class:artificial-intelligence",
@@ -374,8 +374,8 @@
         "label": "Weibull Analysis"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:formal-methods",

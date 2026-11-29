@@ -8,7 +8,7 @@ description: Data synchronization is the process of keeping data consistent acro
 maturity: established
 quality: 0.72
 is-a:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
 relatedTo:
   - urn:ngm:class:etsi-domain-data-management
   - urn:ngm:class:collective-intelligence-system

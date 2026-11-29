@@ -319,16 +319,16 @@
       "label": "Low-Rank Adaptation"
     },
     {
+      "slug": "proprietary-ai",
+      "label": "Proprietary AI"
+    },
+    {
       "slug": "text-generation",
       "label": "Text Generation"
     },
     {
-      "slug": "transformer",
-      "label": "Transformer"
-    },
-    {
-      "slug": "transformers",
-      "label": "Transformers"
+      "slug": "transformer-architecture",
+      "label": "Transformer Architecture"
     }
   ],
   "reviewBinding": {

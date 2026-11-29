@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Hyperledger Iroha is a general-purpose permissioned Byzantine-fault-tolerant Distributed Ledger framework originally designed by Soramitsu (Tokyo, Japan) in collaboration with Hitachi, NTT Data and Colu, contributed to the Hyperledger Foundation (now Linux Foundation Decentralised Trust) ...",
+  "definition": "Hyperledger Iroha is an open-source permissioned distributed ledger framework, created by the Japanese company Soramitsu and now hosted by LF Decentralized Trust. It offers a built-in domain model of accounts, assets, roles and permissions, executed deterministically by a small set of validating peers. It exists in two incompatible generations, a C++ original and a Rust rewrite, and underpins Cambodia's Bakong national payment system and several central bank digital currency pilots.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:network-component",
@@ -34,8 +34,8 @@
       "label": "Distributed Ledger"
     },
     {
-      "id": "urn:ngm:class:byzantine-fault-tolerant-system",
-      "label": "Byzantine Fault Tolerant System"
+      "id": "urn:ngm:class:byzantine-fault-tolerance",
+      "label": "Byzantine Fault Tolerance"
     },
     {
       "id": "urn:ngm:class:hyperledger-foundation",
@@ -110,24 +110,8 @@
         "label": "Public Key Infrastructure"
       },
       {
-        "id": "urn:ngm:class:ed25519",
-        "label": "Ed25519 Signatures"
-      },
-      {
         "id": "urn:ngm:class:blake2b-hashing",
         "label": "BLAKE2b Hashing"
-      },
-      {
-        "id": "urn:ngm:class:g-rpc",
-        "label": "gRPC Transport"
-      },
-      {
-        "id": "urn:ngm:class:rust-systems-programming-language",
-        "label": "Rust Runtime"
-      },
-      {
-        "id": "urn:ngm:class:validator-set",
-        "label": "Permissioned Validator Set"
       }
     ],
     "enables": [
@@ -150,14 +134,6 @@
       {
         "id": "urn:ngm:class:digital-identity",
         "label": "Digital Identity"
-      },
-      {
-        "id": "urn:ngm:class:payment-system",
-        "label": "National Payment System"
-      },
-      {
-        "id": "urn:ngm:class:cross-border-payments",
-        "label": "Cross-Border Retail Payment"
       },
       {
         "id": "urn:ngm:class:permissioned-smart-contracts",
@@ -214,10 +190,6 @@
       {
         "id": "urn:ngm:class:command-query-separation",
         "label": "Command Query Separation"
-      },
-      {
-        "id": "urn:ngm:class:multi-party-transactions",
-        "label": "Multi-Signature Transactions"
       },
       {
         "id": "urn:ngm:class:atomic-batch-transactions",
@@ -303,10 +275,6 @@
       {
         "id": "urn:ngm:class:tokio",
         "label": "Tokio"
-      },
-      {
-        "id": "urn:ngm:class:polkadot",
-        "label": "Kagome Polkadot Host"
       }
     ],
     "supports": [
@@ -361,14 +329,6 @@
         "label": "WebAssembly 2.0 Specification"
       },
       {
-        "id": "urn:ngm:class:linux-foundation",
-        "label": "Linux Foundation Decentralised Trust"
-      },
-      {
-        "id": "urn:ngm:class:web-assembly",
-        "label": "WebAssembly 2.0 Specification"
-      },
-      {
         "id": "urn:ngm:class:bsi-pas-19668",
         "label": "BSI PAS 19668"
       },
@@ -410,10 +370,6 @@
       {
         "id": "urn:ngm:class:hyperledger-sawtooth",
         "label": "Hyperledger Sawtooth"
-      },
-      {
-        "id": "urn:ngm:class:mbridge",
-        "label": "mBridge"
       }
     ]
   },
@@ -434,6 +390,11 @@
       "slug": "bc-network-component"
     },
     {
+      "id": "urn:ngm:class:consensus-mechanism",
+      "label": "Consensus Mechanism",
+      "slug": "consensus-mechanism"
+    },
+    {
       "id": "urn:ngm:class:data-structure",
       "label": "Data Structure",
       "slug": "data-structure"
@@ -444,14 +405,14 @@
       "slug": "dc-protocol-and-infra"
     },
     {
+      "id": "urn:ngm:class:distributed-agreement",
+      "label": "Distributed Agreement",
+      "slug": "distributed-agreement"
+    },
+    {
       "id": "urn:ngm:class:distributed-system",
       "label": "Distributed System",
       "slug": "distributed-system"
-    },
-    {
-      "id": "urn:ngm:class:infra-computing-and-cloud",
-      "label": "Computing and Cloud",
-      "slug": "infra-computing-and-cloud"
     },
     {
       "id": "urn:ngm:class:multi-party-database",
@@ -474,9 +435,24 @@
       "slug": "ai-model-architecture"
     },
     {
-      "id": "urn:ngm:class:cat-ai-infrastructure",
-      "label": "AI Infrastructure (Artificial Intelligence)",
-      "slug": "cat-ai-infrastructure"
+      "id": "urn:ngm:class:atomic-broadcast",
+      "label": "Atomic Broadcast",
+      "slug": "atomic-broadcast"
+    },
+    {
+      "id": "urn:ngm:class:bc-protocol-and-consensus",
+      "label": "Protocol and Consensus",
+      "slug": "bc-protocol-and-consensus"
+    },
+    {
+      "id": "urn:ngm:class:coordination-protocol",
+      "label": "Coordination Protocol",
+      "slug": "coordination-protocol"
+    },
+    {
+      "id": "urn:ngm:class:distributed-algorithm",
+      "label": "Distributed Algorithm",
+      "slug": "distributed-algorithm"
     },
     {
       "id": "urn:ngm:class:distributed-collaboration",
@@ -489,9 +465,9 @@
       "slug": "distributed-computing"
     },
     {
-      "id": "urn:ngm:class:infrastructure",
-      "label": "Infrastructure",
-      "slug": "infrastructure"
+      "id": "urn:ngm:class:infra-computing-and-cloud",
+      "label": "Computing and Cloud",
+      "slug": "infra-computing-and-cloud"
     },
     {
       "id": "urn:ngm:class:software-engineering",
@@ -507,6 +483,16 @@
       "id": "urn:ngm:class:artificial-intelligence",
       "label": "Artificial Intelligence",
       "slug": "artificial-intelligence"
+    },
+    {
+      "id": "urn:ngm:class:cat-ai-infrastructure",
+      "label": "AI Infrastructure (Artificial Intelligence)",
+      "slug": "cat-ai-infrastructure"
+    },
+    {
+      "id": "urn:ngm:class:communication-protocol",
+      "label": "Communication Protocol",
+      "slug": "communication-protocol"
     },
     {
       "id": "urn:ngm:class:computer-science",
@@ -534,9 +520,54 @@
       "slug": "infra-software-engineering"
     },
     {
+      "id": "urn:ngm:class:infrastructure",
+      "label": "Infrastructure",
+      "slug": "infrastructure"
+    },
+    {
       "id": "urn:ngm:class:networked-systems",
       "label": "Networked Systems",
       "slug": "networked-systems"
+    },
+    {
+      "id": "urn:ngm:class:communication-infrastructure",
+      "label": "Communication Infrastructure",
+      "slug": "communication-infrastructure"
+    },
+    {
+      "id": "urn:ngm:class:human-robot-interaction",
+      "label": "Human Robot Interaction",
+      "slug": "human-robot-interaction"
+    },
+    {
+      "id": "urn:ngm:class:information-architecture",
+      "label": "Information Architecture",
+      "slug": "information-architecture"
+    },
+    {
+      "id": "urn:ngm:class:ai-infrastructure",
+      "label": "AI Infrastructure",
+      "slug": "ai-infrastructure"
+    },
+    {
+      "id": "urn:ngm:class:knowledge-organization-system",
+      "label": "Knowledge Organization System",
+      "slug": "knowledge-organization-system"
+    },
+    {
+      "id": "urn:ngm:class:robotics",
+      "label": "Robotics",
+      "slug": "robotics"
+    },
+    {
+      "id": "urn:ngm:class:automation",
+      "label": "Automation",
+      "slug": "automation"
+    },
+    {
+      "id": "urn:ngm:class:digital-infrastructure",
+      "label": "Digital Infrastructure",
+      "slug": "digital-infrastructure"
     }
   ],
   "inheritedRelations": {
@@ -576,6 +607,10 @@
     ],
     "requires": [
       {
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
+      },
+      {
         "id": "urn:ngm:class:cryptographic-hash-function",
         "label": "Cryptographic Hash Function"
       },
@@ -584,28 +619,24 @@
         "label": "Distributed Consensus"
       },
       {
+        "id": "urn:ngm:class:immutability",
+        "label": "Immutability"
+      },
+      {
+        "id": "urn:ngm:class:network-node",
+        "label": "Network Node"
+      },
+      {
+        "id": "urn:ngm:class:node",
+        "label": "Node"
+      },
+      {
         "id": "urn:ngm:class:peer-to-peer-network",
         "label": "Peer-to-Peer Network"
       },
       {
         "id": "urn:ngm:class:access-control",
         "label": "Access Control"
-      },
-      {
-        "id": "urn:ngm:class:bc-0120-consensus-mechanism",
-        "label": "BC-0120-consensus-mechanism"
-      },
-      {
-        "id": "urn:ngm:class:consensus-mechanism",
-        "label": "Consensus Mechanism"
-      },
-      {
-        "id": "urn:ngm:class:identity-management",
-        "label": "Identity Management"
-      },
-      {
-        "id": "urn:ngm:class:proof-of-authority",
-        "label": "Proof of Authority"
       }
     ],
     "enables": [
@@ -634,18 +665,30 @@
         "label": "Internet of Things"
       },
       {
-        "id": "urn:ngm:class:cryptocurrency",
-        "label": "Cryptocurrency"
+        "id": "urn:ngm:class:blockchain-provenance",
+        "label": "Blockchain Provenance"
       },
       {
-        "id": "urn:ngm:class:decentralised-finance",
-        "label": "Decentralised Finance"
+        "id": "urn:ngm:class:cryptocurrency",
+        "label": "Cryptocurrency"
       }
     ],
     "dependsOn": [
       {
         "id": "urn:ngm:class:cryptographic-hash-function",
         "label": "Cryptographic Hash Function"
+      },
+      {
+        "id": "urn:ngm:class:cryptography",
+        "label": "Cryptography"
+      },
+      {
+        "id": "urn:ngm:class:data-replication",
+        "label": "Data Replication"
+      },
+      {
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:governance-framework",
@@ -656,24 +699,12 @@
         "label": "Network Connectivity"
       },
       {
+        "id": "urn:ngm:class:network-infrastructure",
+        "label": "Network Infrastructure"
+      },
+      {
         "id": "urn:ngm:class:node-operators",
         "label": "Node Operators"
-      },
-      {
-        "id": "urn:ngm:class:public-key-cryptography",
-        "label": "Public Key Cryptography"
-      },
-      {
-        "id": "urn:ngm:class:cryptographic-signature",
-        "label": "Cryptographic Signature"
-      },
-      {
-        "id": "urn:ngm:class:network-communication",
-        "label": "Network Communication Model"
-      },
-      {
-        "id": "urn:ngm:class:peer-to-peer-network",
-        "label": "Peer-to-Peer Network"
       }
     ],
     "implements": [
@@ -694,6 +725,10 @@
         "label": "R3 Corda"
       },
       {
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
+      },
+      {
         "id": "urn:ngm:class:channel-isolation-pattern",
         "label": "Channel Isolation Pattern"
       },
@@ -704,13 +739,17 @@
       {
         "id": "urn:ngm:class:cryptographic-commitment",
         "label": "Cryptographic Commitment"
-      },
-      {
-        "id": "urn:ngm:class:merkle-tree",
-        "label": "Merkle Tree Structure"
       }
     ],
     "contrastsWith": [
+      {
+        "id": "urn:ngm:class:centralised-database",
+        "label": "Centralised Database"
+      },
+      {
+        "id": "urn:ngm:class:traditional-financial-system",
+        "label": "Traditional Financial System"
+      },
       {
         "id": "urn:ngm:class:private-blockchain",
         "label": "Private Blockchain"
@@ -734,14 +773,6 @@
       {
         "id": "urn:ngm:class:federated-database",
         "label": "Federated Database"
-      },
-      {
-        "id": "urn:ngm:class:traditional-database",
-        "label": "Traditional Database"
-      },
-      {
-        "id": "urn:ngm:class:crash-fault-tolerant-system",
-        "label": "Crash Fault Tolerant System"
       }
     ],
     "bridgesTo": [
@@ -750,32 +781,32 @@
         "label": "Network Infrastructure"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:ai-energy-optimisation",
         "label": "AI Energy Optimisation"
       },
       {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
-      },
-      {
-        "id": "urn:ngm:class:telecollaboration",
-        "label": "Telecollaboration"
-      },
-      {
-        "id": "urn:ngm:class:data-governance",
-        "label": "Data Governance"
-      },
-      {
         "id": "urn:ngm:class:digital-identity",
         "label": "Digital Identity"
       },
       {
-        "id": "urn:ngm:class:decentralised-finance",
-        "label": "Decentralised Finance"
+        "id": "urn:ngm:class:digital-twin",
+        "label": "Digital Twin"
+      },
+      {
+        "id": "urn:ngm:class:federated-learning",
+        "label": "Federated Learning"
+      },
+      {
+        "id": "urn:ngm:class:supply-chain-management",
+        "label": "Supply Chain Management"
+      },
+      {
+        "id": "urn:ngm:class:telecollaboration",
+        "label": "Telecollaboration"
       }
     ],
     "uses": [
@@ -788,28 +819,28 @@
         "label": "Network Protocol"
       },
       {
-        "id": "urn:ngm:class:cryptographic-hash-function",
-        "label": "Cryptographic Hashing"
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:cryptographic-hash",
+        "label": "Cryptographic Hash"
       },
       {
-        "id": "urn:ngm:class:public-key-infrastructure",
-        "label": "Public Key Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:digital-signatures",
-        "label": "Digital Signatures"
-      },
-      {
-        "id": "urn:ngm:class:hash-pointers",
-        "label": "Hash Pointers"
+        "id": "urn:ngm:class:digital-signature",
+        "label": "Digital Signature"
       },
       {
         "id": "urn:ngm:class:merkle-tree",
         "label": "Merkle Tree"
+      },
+      {
+        "id": "urn:ngm:class:peer-to-peer-network",
+        "label": "Peer-to-Peer Network"
+      },
+      {
+        "id": "urn:ngm:class:public-key-cryptography",
+        "label": "Public Key Cryptography"
       }
     ],
     "supports": [
@@ -826,6 +857,10 @@
         "label": "Identity Management"
       },
       {
+        "id": "urn:ngm:class:real-world-asset",
+        "label": "Real World Asset"
+      },
+      {
         "id": "urn:ngm:class:retail-cbdc",
         "label": "Retail CBDC"
       },
@@ -840,13 +875,13 @@
       {
         "id": "urn:ngm:class:tokenised-deposits",
         "label": "Tokenised Deposits"
-      },
-      {
-        "id": "urn:ngm:class:tokenised-real-world-assets",
-        "label": "Tokenised Real World Assets"
       }
     ],
     "standardizedBy": [
+      {
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
+      },
       {
         "id": "urn:ngm:class:eu-dlt-pilot-regime",
         "label": "EU DLT Pilot Regime"
@@ -854,6 +889,10 @@
       {
         "id": "urn:ngm:class:fatf-travel-rule",
         "label": "FATF Travel Rule"
+      },
+      {
+        "id": "urn:ngm:class:ieee-blockchain-initiative",
+        "label": "IEEE Blockchain Initiative"
       },
       {
         "id": "urn:ngm:class:ieee-p2418",
@@ -870,14 +909,6 @@
       {
         "id": "urn:ngm:class:iso-tr-23244",
         "label": "ISO TR 23244"
-      },
-      {
-        "id": "urn:ngm:class:iso-ts-23258",
-        "label": "ISO TS 23258"
-      },
-      {
-        "id": "urn:ngm:class:world-wide-web-consortium",
-        "label": "World Wide Web Consortium"
       }
     ],
     "partOf": [
@@ -898,20 +929,20 @@
         "label": "Telecommunications Infrastructure"
       },
       {
-        "id": "urn:ngm:class:enterprise-blockchain-architecture",
-        "label": "Enterprise Blockchain Architecture"
+        "id": "urn:ngm:class:enterprise-blockchain",
+        "label": "Enterprise Blockchain"
+      },
+      {
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
+      },
+      {
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:linux-foundation",
         "label": "Linux Foundation"
-      },
-      {
-        "id": "urn:ngm:class:distributed-ledger",
-        "label": "Distributed Ledger"
-      },
-      {
-        "id": "urn:ngm:class:computer-science",
-        "label": "Computer Science"
       }
     ],
     "relatedTo": [
@@ -1031,8 +1062,8 @@
       "label": "Buchman 2016 Tendermint MSc Thesis"
     },
     {
-      "slug": "byzantine-fault-tolerant-system",
-      "label": "Byzantine Fault Tolerant System"
+      "slug": "byzantine-fault-tolerance",
+      "label": "Byzantine Fault Tolerance"
     },
     {
       "slug": "cambridge-ccaf-2024-bakong-retrospective-study",
@@ -1363,10 +1394,6 @@
       "label": "Central Bank Digital Currency"
     },
     {
-      "slug": "central-bank-digital-currency",
-      "label": "Central Bank Digital Currency"
-    },
-    {
       "slug": "digital-identity",
       "label": "Digital Identity"
     },
@@ -1433,5 +1460,117 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://iroha.readthedocs.io/en/main/overview.html"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://soramitsu.co.jp/iroha-10-years"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.lfdecentralizedtrust.org/blog/announcing-hyperledger-iroha-2"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://soramitsu.co.jp/"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://iroha.readthedocs.io/en/main/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://lf-decentralized-trust.github.io/governance/project-updates/2026/2026-annual-Hyperledger-Iroha/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1809.00554"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://iroha.readthedocs.io/en/main/concepts_architecture/architecture.html"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://iroha.readthedocs.io/en/develop/concepts_architecture/er_model.html"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://docs.iroha.tech/blockchain/instructions.html"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.lfdecentralizedtrust.org/blog/announcing-hyperledger-iroha-2#use-cases"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://docs.iroha.tech/blockchain/iroha-explained.html"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://docs.iroha.tech/blockchain/consensus.html"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://docs.iroha.tech/blockchain/world.html"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://docs.iroha.tech/reference/norito.html"
+    },
+    {
+      "id": "16",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc8032"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://permissionedblockchain.ca/frameworks"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://nbc.gov.kh/files/publications/other-reports/en/ENG-Whitepaperfinal.pdf"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://cambodianess.com/article/bakong-transactions-reach-13-billion-in-2025"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://cfotech.asia/story/soramitsu-marks-10-years-of-hyperledger-iroha-in-bakong"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://lfdecentralizedtrust.org/hubfs/LFDT_CBDC%20ebook_V3-1.pdf"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://soramitsu.co.jp/iroha-cbdc-2025"
+    }
+  ]
 }

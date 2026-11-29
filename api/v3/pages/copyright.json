@@ -18,8 +18,8 @@
   "definition": "Copyright is a legal right that grants the creator of an original work exclusive control over its reproduction, distribution, adaptation and public performance for a limited term. It arises automatically upon fixation of an expressive work and may be licensed, assigned or waived by the rights holder. Within governance it anchors how digital content, software and creative outputs are owned, shared and monetised.",
   "subClassOf": [
     {
-      "id": "urn:ngm:class:intellectual-property-rights-framework",
-      "label": "Intellectual Property Rights Framework"
+      "id": "urn:ngm:class:intellectual-property-rights",
+      "label": "Intellectual Property Rights"
     }
   ],
   "entityType": "Class",
@@ -71,14 +71,14 @@
     "standardizedBy": [],
     "partOf": [
       {
-        "id": "urn:ngm:class:intellectual-property-rights-framework",
-        "label": "Intellectual Property Rights Framework"
+        "id": "urn:ngm:class:intellectual-property-rights",
+        "label": "Intellectual Property Rights"
       }
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:non-fungible-token",
-        "label": "Non-Fungible Token"
+        "id": "urn:ngm:class:nft",
+        "label": "NFT"
       },
       {
         "id": "urn:ngm:class:content-moderation",
@@ -96,9 +96,9 @@
   },
   "inferredSuperClasses": [
     {
-      "id": "urn:ngm:class:legal-framework",
-      "label": "Legal Framework",
-      "slug": "legal-framework"
+      "id": "urn:ngm:class:governance",
+      "label": "Governance",
+      "slug": "governance"
     },
     {
       "id": "urn:ngm:class:infra-legal-and-regulatory",
@@ -141,24 +141,24 @@
         "label": "Trade Secret"
       },
       {
-        "id": "urn:ngm:class:ai-regulation",
-        "label": "AI Regulation"
+        "id": "urn:ngm:class:accountability",
+        "label": "Accountability"
       },
       {
-        "id": "urn:ngm:class:breach-notification",
-        "label": "Breach Notification"
+        "id": "urn:ngm:class:policy",
+        "label": "Policy"
       },
       {
-        "id": "urn:ngm:class:data-protection-regulation",
-        "label": "Data Protection Regulation"
+        "id": "urn:ngm:class:regulatory-compliance",
+        "label": "Regulatory Compliance"
       },
       {
-        "id": "urn:ngm:class:compliance-framework",
-        "label": "Compliance Framework"
+        "id": "urn:ngm:class:risk-management",
+        "label": "Risk Management"
       },
       {
-        "id": "urn:ngm:class:gdpr-compliance",
-        "label": "GDPR Compliance"
+        "id": "urn:ngm:class:transparency",
+        "label": "Transparency"
       }
     ],
     "requires": [
@@ -171,16 +171,20 @@
         "label": "Legal Compliance"
       },
       {
-        "id": "urn:ngm:class:compliance",
-        "label": "Compliance Programme"
+        "id": "urn:ngm:class:licensing",
+        "label": "Licensing"
       },
       {
-        "id": "urn:ngm:class:data-protection-officer",
-        "label": "Data Protection Officer"
+        "id": "urn:ngm:class:enforcement-mechanism",
+        "label": "Enforcement Mechanism"
       },
       {
-        "id": "urn:ngm:class:regulatory-framework",
-        "label": "Regulatory Framework"
+        "id": "urn:ngm:class:institutional-trust",
+        "label": "Institutional Trust"
+      },
+      {
+        "id": "urn:ngm:class:stakeholder-participation",
+        "label": "Stakeholder Participation"
       },
       {
         "id": "urn:ngm:class:data-centre",
@@ -189,13 +193,13 @@
       {
         "id": "urn:ngm:class:hardware",
         "label": "Hardware"
-      },
-      {
-        "id": "urn:ngm:class:operating-system",
-        "label": "Operating System"
       }
     ],
     "enables": [
+      {
+        "id": "urn:ngm:class:licensing",
+        "label": "Licensing"
+      },
       {
         "id": "urn:ngm:class:open-source-licensing",
         "label": "Open-Source Licensing"
@@ -205,24 +209,20 @@
         "label": "Technology Transfer"
       },
       {
-        "id": "urn:ngm:class:accountability",
-        "label": "Accountability"
+        "id": "urn:ngm:class:tokenization",
+        "label": "Tokenization"
       },
       {
-        "id": "urn:ngm:class:data-subject-rights",
-        "label": "Data Subject Rights"
+        "id": "urn:ngm:class:collective-action",
+        "label": "Collective Action"
       },
       {
-        "id": "urn:ngm:class:legal-compliance",
-        "label": "Legal Compliance"
+        "id": "urn:ngm:class:coordination",
+        "label": "Coordination"
       },
       {
-        "id": "urn:ngm:class:regulatory-enforcement",
-        "label": "Regulatory Enforcement"
-      },
-      {
-        "id": "urn:ngm:class:rights-protection",
-        "label": "Rights Protection"
+        "id": "urn:ngm:class:legitimacy",
+        "label": "Legitimacy"
       },
       {
         "id": "urn:ngm:class:compliance-verification",
@@ -231,25 +231,27 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:jurisdiction",
-        "label": "Jurisdiction"
-      }
-    ],
-    "implements": [
-      {
-        "id": "urn:ngm:class:privacy-by-design",
-        "label": "Data Protection by Design"
+        "id": "urn:ngm:class:licensing",
+        "label": "Licensing"
       },
       {
-        "id": "urn:ngm:class:privacy-requirements",
-        "label": "Privacy Requirements"
+        "id": "urn:ngm:class:regulation",
+        "label": "Regulation"
       },
       {
-        "id": "urn:ngm:class:security",
-        "label": "Security Obligations"
+        "id": "urn:ngm:class:information-asymmetry",
+        "label": "Information Asymmetry"
+      },
+      {
+        "id": "urn:ngm:class:rule-of-law",
+        "label": "Rule of Law"
       }
     ],
     "contrastsWith": [
+      {
+        "id": "urn:ngm:class:creative-commons",
+        "label": "Creative Commons"
+      },
       {
         "id": "urn:ngm:class:generative-ai",
         "label": "Generative AI"
@@ -259,12 +261,16 @@
         "label": "Open Data"
       },
       {
-        "id": "urn:ngm:class:public-domain",
-        "label": "Public Domain"
+        "id": "urn:ngm:class:open-source",
+        "label": "Open Source"
       },
       {
-        "id": "urn:ngm:class:self-regulation",
-        "label": "Self-Regulation"
+        "id": "urn:ngm:class:anarchy",
+        "label": "Anarchy"
+      },
+      {
+        "id": "urn:ngm:class:self-organisation",
+        "label": "Self-Organisation"
       },
       {
         "id": "urn:ngm:class:application-layer",
@@ -285,24 +291,38 @@
         "label": "Decentralised Autonomous Organisation"
       },
       {
-        "id": "urn:ngm:class:non-fungible-token",
-        "label": "Non-Fungible Token"
-      },
-      {
-        "id": "urn:ngm:class:ai-ethics",
-        "label": "AI Ethics"
-      },
-      {
-        "id": "urn:ngm:class:cybersecurity-policy",
-        "label": "Cybersecurity Policy"
+        "id": "urn:ngm:class:nft",
+        "label": "NFT"
       },
       {
         "id": "urn:ngm:class:smart-contract",
         "label": "Smart Contract"
       },
       {
+        "id": "urn:ngm:class:ai-governance-and-ethics",
+        "label": "AI Governance and Ethics"
+      },
+      {
+        "id": "urn:ngm:class:internet-governance",
+        "label": "Internet Governance"
+      },
+      {
         "id": "urn:ngm:class:data",
         "label": "Data"
+      }
+    ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:digital-rights-management",
+        "label": "Digital Rights Management"
+      },
+      {
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -315,16 +335,20 @@
         "label": "Digital Rights"
       },
       {
-        "id": "urn:ngm:class:innovation-ecosystem",
-        "label": "Innovation Ecosystem"
+        "id": "urn:ngm:class:digital-rights-management",
+        "label": "Digital Rights Management"
       },
       {
-        "id": "urn:ngm:class:data-governance",
-        "label": "Data Governance"
+        "id": "urn:ngm:class:innovation-ecosystems",
+        "label": "Innovation Ecosystems"
       },
       {
-        "id": "urn:ngm:class:trust-framework",
-        "label": "Trust Framework"
+        "id": "urn:ngm:class:nft",
+        "label": "NFT"
+      },
+      {
+        "id": "urn:ngm:class:tokenization",
+        "label": "Tokenization"
       },
       {
         "id": "urn:ngm:class:fault-tolerance",
@@ -333,10 +357,6 @@
       {
         "id": "urn:ngm:class:high-availability",
         "label": "High Availability"
-      },
-      {
-        "id": "urn:ngm:class:scalability",
-        "label": "Scalability"
       }
     ],
     "standardizedBy": [
@@ -349,20 +369,20 @@
         "label": "World Intellectual Property Organization"
       },
       {
-        "id": "urn:ngm:class:eu-ai-act",
-        "label": "EU AI Act"
+        "id": "urn:ngm:class:iso-iec-38500",
+        "label": "ISO-IEC 38500"
       },
       {
-        "id": "urn:ngm:class:gdpr",
-        "label": "GDPR"
+        "id": "urn:ngm:class:oecd-ai-principles",
+        "label": "OECD Principles on AI"
       },
       {
         "id": "urn:ngm:class:iso-iec",
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -381,28 +401,28 @@
         "label": "Fair Use"
       },
       {
+        "id": "urn:ngm:class:legal-framework",
+        "label": "Legal Framework"
+      },
+      {
+        "id": "urn:ngm:class:patent",
+        "label": "Patent"
+      },
+      {
         "id": "urn:ngm:class:regulatory-compliance",
         "label": "Regulatory Compliance"
       },
       {
-        "id": "urn:ngm:class:audit-trail",
-        "label": "Audit Trail"
+        "id": "urn:ngm:class:tokenization",
+        "label": "Tokenization"
       },
       {
-        "id": "urn:ngm:class:consent-management",
-        "label": "Consent Management"
+        "id": "urn:ngm:class:algorithmic-accountability",
+        "label": "Algorithmic Accountability"
       },
       {
-        "id": "urn:ngm:class:compliance-monitoring",
-        "label": "Compliance Monitoring"
-      },
-      {
-        "id": "urn:ngm:class:data-governance",
-        "label": "Data Governance"
-      },
-      {
-        "id": "urn:ngm:class:software-engineering",
-        "label": "Software Engineering"
+        "id": "urn:ngm:class:corporate-governance",
+        "label": "Corporate Governance"
       }
     ]
   },
@@ -417,8 +437,12 @@
       "label": "AI Scrapers"
     },
     {
-      "slug": "co-training",
-      "label": "Co Training"
+      "slug": "attribution",
+      "label": "Attribution"
+    },
+    {
+      "slug": "civitai-workflow-sharing",
+      "label": "Civitai Workflow Sharing"
     },
     {
       "slug": "co-training",
@@ -445,12 +469,16 @@
       "label": "Creative Industries"
     },
     {
-      "slug": "image-generation",
-      "label": "Image Generation"
+      "slug": "human-authored-content",
+      "label": "Human-Authored Content"
     },
     {
       "slug": "image-generation",
       "label": "Image Generation"
+    },
+    {
+      "slug": "imagenet",
+      "label": "ImageNet"
     },
     {
       "slug": "intellectual-property",
@@ -463,6 +491,10 @@
     {
       "slug": "sensor-fusion",
       "label": "Sensor Fusion"
+    },
+    {
+      "slug": "technology-policy",
+      "label": "Technology Policy"
     },
     {
       "slug": "training-data",

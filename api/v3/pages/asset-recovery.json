@@ -96,10 +96,6 @@
       {
         "id": "urn:ngm:class:risk-management",
         "label": "Risk Management"
-      },
-      {
-        "id": "urn:ngm:class:anti-money-laundering",
-        "label": "Anti-Money Laundering"
       }
     ]
   },
@@ -216,12 +212,12 @@
         "label": "Risk Scoring"
       },
       {
-        "id": "urn:ngm:class:financial-infrastructure",
-        "label": "Financial Infrastructure"
+        "id": "urn:ngm:class:aml-kyc-compliance",
+        "label": "AML KYC Compliance"
       },
       {
-        "id": "urn:ngm:class:financial-regulation",
-        "label": "Financial Regulation"
+        "id": "urn:ngm:class:financial-infrastructure",
+        "label": "Financial Infrastructure"
       }
     ],
     "enables": [
@@ -346,8 +342,8 @@
         "label": "Central Bank Digital Currency"
       },
       {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       },
       {
         "id": "urn:ngm:class:tokenization",
@@ -392,8 +388,8 @@
         "label": "Cryptography"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       }
     ],
     "supports": [
@@ -428,8 +424,8 @@
         "label": "Basel Committee on Banking Supervision"
       },
       {
-        "id": "urn:ngm:class:financial-action-task-force",
-        "label": "Financial Action Task Force"
+        "id": "urn:ngm:class:fatf",
+        "label": "FATF"
       },
       {
         "id": "urn:ngm:class:basel-iii",
@@ -452,7 +448,7 @@
         "label": "EU AI Act"
       },
       {
-        "id": "urn:ngm:class:g7-hiroshima-ai-process",
+        "id": "urn:ngm:class:hiroshima-ai-process",
         "label": "G7 Hiroshima AI Process"
       }
     ],
@@ -488,8 +484,8 @@
         "label": "Financial Regulation"
       },
       {
-        "id": "urn:ngm:class:regtech",
-        "label": "RegTech"
+        "id": "urn:ngm:class:regulatory-technology",
+        "label": "Regulatory Technology"
       },
       {
         "id": "urn:ngm:class:open-banking",

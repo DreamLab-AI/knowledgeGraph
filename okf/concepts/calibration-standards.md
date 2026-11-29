@@ -13,12 +13,10 @@ is-a:
 requires:
   - urn:ngm:class:traceability
   - urn:ngm:class:reference-materials
-  - urn:ngm:class:traceability
   - urn:ngm:class:validation-procedures
 enables:
   - urn:ngm:class:accuracy
   - urn:ngm:class:quality-assurance
-  - urn:ngm:class:measurement-accuracy
   - urn:ngm:class:device-alignment
 bridgesTo:
   - urn:ngm:class:technical-standard

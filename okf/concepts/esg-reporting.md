@@ -4,7 +4,7 @@ type: Class
 title: ESG Reporting
 resource: urn:ngm:class:esg-reporting
 domain: blockchain
-description: ESG Reporting is the composite corporate disclosure discipline by which obligated and voluntary entities — listed companies, large private undertakings, banks, insurers, asset managers, investment funds and a rapidly expanding perimeter of public-interest organisations — measure, assure and publi...
+description: ESG Reporting is the corporate disclosure practice in which an organisation measures, assures and publishes information on its environmental, social and governance performance, risks and impacts against codified frameworks and regulations. Its main reference points are the EU Corporate Sustainability Reporting Directive with the European Sustainability Reporting Standards (which use double materia
 maturity: established
 quality: 0.52
 is-a:
@@ -25,24 +25,20 @@ hasPart:
   - urn:ngm:class:xbrl
   - urn:ngm:class:double-materiality-assessment
   - urn:ngm:class:transition-plan
-  - urn:ngm:class:science-based-target
   - urn:ngm:class:sustainability-statement
   - urn:ngm:class:limited-assurance-opinion
   - urn:ngm:class:reasonable-assurance-opinion
-  - urn:ngm:class:xbrl
   - urn:ngm:class:principal-adverse-impact-statement
 requires:
   - urn:ngm:class:board-level-oversight
   - urn:ngm:class:carbon-accounting
   - urn:ngm:class:stakeholder-engagement
   - urn:ngm:class:sustainability-data-collection
-  - urn:ngm:class:carbon-accounting
   - urn:ngm:class:value-chain-mapping
   - urn:ngm:class:independent-assurance-provider
   - urn:ngm:class:reporting-framework-selection
   - urn:ngm:class:materiality-threshold
 enables:
-  - urn:ngm:class:decision-support
   - urn:ngm:class:decision-support
   - urn:ngm:class:capital-allocation-efficiency
   - urn:ngm:class:climate-risk-pricing
@@ -52,7 +48,7 @@ enables:
   - urn:ngm:class:carbon-border-adjustment-compliance
   - urn:ngm:class:sustainability-linked-loan-pricing
 dependsOn:
-  - urn:ngm:class:greenhouse-gas-protocol
+  - urn:ngm:class:ghg-protocol
   - urn:ngm:class:emission-factor-database
   - urn:ngm:class:value-chain-data
   - urn:ngm:class:climate-scenario-database
@@ -68,11 +64,9 @@ implements:
   - urn:ngm:class:ifrs-s2
   - urn:ngm:class:tcfd
   - urn:ngm:class:tnfd
-  - urn:ngm:class:tcfd
   - urn:ngm:class:esrs-standards
   - urn:ngm:class:sasb-standards
   - urn:ngm:class:cdp-questionnaires
-  - urn:ngm:class:tnfd
   - urn:ngm:class:pcaf-methodology
 contrastsWith:
   - urn:ngm:class:voluntary-csr-report
@@ -90,12 +84,10 @@ uses:
   - urn:ngm:class:climate-modelling
   - urn:ngm:class:life-cycle-assessment
   - urn:ngm:class:xbrl
-  - urn:ngm:class:xbrl
   - urn:ngm:class:esg-data-management-platform
   - urn:ngm:class:nlp-regulatory-monitoring
   - urn:ngm:class:satellite-emissions-inventory
   - urn:ngm:class:materiality-heatmap
-  - urn:ngm:class:climate-modelling
   - urn:ngm:class:ai-sustainability-copilot
 supports:
   - urn:ngm:class:carbon-border-adjustment-mechanism
@@ -115,11 +107,9 @@ standardizedBy:
   - urn:ngm:class:ifrs-s2
   - urn:ngm:class:csrd-directive-2022-2464
   - urn:ngm:class:esrs-delegated-regulation-2023-2772
-  - urn:ngm:class:eu-taxonomy
   - urn:ngm:class:sfdr-2019-2088
   - urn:ngm:class:sec-climate-rule-33-11275
   - urn:ngm:class:fca-sdr-ps23-16
-  - urn:ngm:class:gri-standards
   - urn:ngm:class:issa-5000-assurance-standard
   - urn:ngm:class:isae-3000
   - urn:ngm:class:isae-3410
@@ -133,8 +123,7 @@ relatedTo:
   - urn:ngm:class:sec
   - urn:ngm:class:tcfd
   - urn:ngm:class:tnfd
-  - urn:ngm:class:gri-standards
-  - urn:ngm:class:cdp
+  - urn:ngm:class:chrome-devtools-protocol
   - urn:ngm:class:sasb
   - urn:ngm:class:efrag
   - urn:ngm:class:frc
@@ -151,9 +140,11 @@ relatedTo:
   - urn:ngm:class:dws-greenwashing-settlement
   - urn:ngm:class:texas-anti-esg-legislation
   - urn:ngm:class:corporate-sustainability-due-diligence-directive
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:corporate-sustainability-reporting-directive
+  - urn:ngm:class:corporate-sustainability-reporting
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # ESG Reporting
 
-ESG Reporting is the composite corporate disclosure discipline by which obligated and voluntary entities — listed companies, large private undertakings, banks, insurers, asset managers, investment funds and a rapidly expanding perimeter of public-interest organisations — measure, assure and publi...
+ESG Reporting is the corporate disclosure practice in which an organisation measures, assures and publishes information on its environmental, social and governance performance, risks and impacts against codified frameworks and regulations. Its main reference points are the EU Corporate Sustainability Reporting Directive with the European Sustainability Reporting Standards (which use double materiality), the ISSB's IFRS S1 and S2 (which centre on investor-relevant financial materiality), and voluntary standards such as GRI, SASB and the GHG Protocol.

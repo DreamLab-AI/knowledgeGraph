@@ -78,10 +78,6 @@
       {
         "id": "urn:ngm:class:quantum-computing",
         "label": "Quantum Computing"
-      },
-      {
-        "id": "urn:ngm:class:quantum-computing",
-        "label": "Quantum Computing"
       }
     ],
     "uses": [],

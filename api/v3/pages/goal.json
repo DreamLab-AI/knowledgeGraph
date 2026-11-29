@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A desired future state that an agent aims to realise through planned action sequences. Goals are declarative, future-oriented, and action-guiding; they encompass achievement, maintenance, optimisation, and avoidance types, and are managed in hierarchies that decompose complex objectives into sub-goals. In AI systems, goal specification is central to alignment: misspecified goals produce unintended consequences regardless of capability.",
+  "definition": "A goal is a desired state of affairs that an agent, whether a person, organisation or artificial system, is committed to bringing about or preserving. Goals are declarative, saying what is wanted rather than how to obtain it, and they guide the choice of action. In artificial intelligence a goal may be an explicit logical condition, a reward signal or a natural-language instruction, and how faithfully it captures intent is central to planning, multi-agent coordination and alignment.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-technique",
@@ -43,8 +43,8 @@
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:agentic-ai",
@@ -195,10 +195,6 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
       },
@@ -221,6 +217,10 @@
       {
         "id": "urn:ngm:class:reward-function",
         "label": "Reward Function"
+      },
+      {
+        "id": "urn:ngm:class:ai-governance",
+        "label": "AI Governance"
       }
     ]
   },
@@ -296,5 +296,62 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www-cs.stanford.edu/~epacuit/classes/lori-spr09/cohenlevesque-intention-aij90.pdf"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://aaai.org/papers/icmas95-042-bdi-agents-from-theory-to-practice/"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.computer.org/csdl/proceedings-article/focs/1977/542800046/12OmNBpVPRS"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://ar5iv.labs.arxiv.org/html/2402.02716"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/2025.acl-long.958.pdf"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.decisionskills.com/uploads/5/1/6/0/5160560/doran_1981_s.m.a.r.t-way-management-review.pdf"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://deepmind.google/blog/specification-gaming-the-flip-side-of-ai-ingenuity/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2210.01790"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2502.12435"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://cointelegraph.com/news/maker-rebrands-sky-launches-usds-sky-token"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://makerdao.com/da/whitepaper/"
+    }
+  ]
 }

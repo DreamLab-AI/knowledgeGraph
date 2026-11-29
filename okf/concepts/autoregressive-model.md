@@ -4,7 +4,7 @@ type: Class
 title: Autoregressive Model
 resource: urn:ngm:class:autoregressive-model
 domain: machine-learning
-description: An autoregressive model generates sequences by predicting each element conditioned on all previously generated elements, thereby factorising the joint probability distribution of a sequence into an ordered product of conditional distributions via the chain rule of probability. This approach yields exact log-likelihoods and a straightforward maximum-likelihood training objective, making it the domi
+description: An autoregressive model is a probabilistic generative model that represents the joint distribution of a sequence as an ordered product of conditional distributions, each element being predicted from the elements that precede it. Because the factorisation follows from the chain rule of probability, it is exact, gives a tractable likelihood and is trained by maximum likelihood. The approach underlie
 maturity: established
 quality: 0.92
 is-a:
@@ -16,13 +16,15 @@ hasPart:
   - urn:ngm:class:decoder-stack
   - urn:ngm:class:language-model-head
   - urn:ngm:class:key-value-cache
+  - urn:ngm:class:token-embedding
+  - urn:ngm:class:positional-encoding
 requires:
   - urn:ngm:class:probabilistic-model
   - urn:ngm:class:tokenization
   - urn:ngm:class:chain-rule-of-probability
-  - urn:ngm:class:tokenization
   - urn:ngm:class:training-data
   - urn:ngm:class:gpu-computing
+  - urn:ngm:class:backpropagation
 enables:
   - urn:ngm:class:language-model
   - urn:ngm:class:text-generation
@@ -49,14 +51,13 @@ contrastsWith:
   - urn:ngm:class:masked-language-modelling
   - urn:ngm:class:flow-based-model
   - urn:ngm:class:generative-adversarial-network
-  - urn:ngm:class:masked-language-modelling
 bridgesTo:
   - urn:ngm:class:reinforcement-learning-from-human-feedback
   - urn:ngm:class:multimodal-ai-architecture-ai
   - urn:ngm:class:protein-structure-prediction
   - urn:ngm:class:constitutional-ai
 uses:
-  - urn:ngm:class:transformer
+  - urn:ngm:class:transformer-architecture
   - urn:ngm:class:self-attention
   - urn:ngm:class:cross-entropy-loss
   - urn:ngm:class:softmax-function
@@ -68,8 +69,9 @@ uses:
 supports:
   - urn:ngm:class:prompt-engineering
   - urn:ngm:class:in-context-learning
-  - urn:ngm:class:chain-of-thought-reasoning
+  - urn:ngm:class:chain-of-thought
   - urn:ngm:class:retrieval-augmented-generation
+  - urn:ngm:class:tool-use
 standardizedBy:
   - urn:ngm:class:neur-ips
   - urn:ngm:class:icml
@@ -85,9 +87,9 @@ relatedTo:
   - urn:ngm:class:time-series-forecasting
   - urn:ngm:class:wave-net
   - urn:ngm:class:pixelcnn
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T21:00:00Z"}
 ---
 
 # Autoregressive Model
 
-An autoregressive model generates sequences by predicting each element conditioned on all previously generated elements, thereby factorising the joint probability distribution of a sequence into an ordered product of conditional distributions via the chain rule of probability. This approach yields exact log-likelihoods and a straightforward maximum-likelihood training objective, making it the dominant paradigm for large language models, neural audio synthesis, and image generation. Inference is inherently sequential — each token must be sampled before the next can be computed — creating a fundamental latency trade-off relative to parallel decoding strategies. Modern architectures such as the Transformer exploit masked self-attention to parallelise training while preserving the strictly left-to-right conditional structure at inference time.
+An autoregressive model is a probabilistic generative model that represents the joint distribution of a sequence as an ordered product of conditional distributions, each element being predicted from the elements that precede it. Because the factorisation follows from the chain rule of probability, it is exact, gives a tractable likelihood and is trained by maximum likelihood. The approach underlies most large language models, as well as many systems for audio, images, code and time series.

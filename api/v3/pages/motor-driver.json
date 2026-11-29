@@ -134,8 +134,8 @@
         "label": "Robotic System"
       },
       {
-        "id": "urn:ngm:class:motor-control-system",
-        "label": "Motor Control System"
+        "id": "urn:ngm:class:motor-control",
+        "label": "Motor Control"
       }
     ],
     "relatedTo": [
@@ -154,11 +154,6 @@
       "id": "urn:ngm:class:embedded-system",
       "label": "Embedded System",
       "slug": "embedded-system"
-    },
-    {
-      "id": "urn:ngm:class:embedded-systems-domain",
-      "label": "Embedded Systems Domain",
-      "slug": "embedded-systems-domain"
     },
     {
       "id": "urn:ngm:class:infra-computing-and-cloud",
@@ -538,8 +533,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       },
       {
         "id": "urn:ngm:class:ieee-std-730",

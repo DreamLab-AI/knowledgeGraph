@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Uncertainty Quantification
 resource: urn:ngm:class:uncertainty-quantification
-domain: ai
+domain: artificial-intelligence
 description: Uncertainty Quantification (UQ) is a discipline concerned with characterising, propagating, and communicating the uncertainties inherent in computational models, predictions, and measurements. It distinguishes between aleatoric uncertainty (irreducible randomness in the data or system) and epistemic uncertainty (reducible uncertainty arising from limited knowledge or data), providing principled me
 maturity: established
 quality: 0.8
@@ -12,7 +12,7 @@ is-a:
 enables:
   - urn:ngm:class:trustworthy-ai
   - urn:ngm:class:risk-assessment
-  - urn:ngm:class:model-robustness
+  - urn:ngm:class:robustness
 dependsOn:
   - urn:ngm:class:machine-learning
 contrastsWith:

@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A functional domain classification within the European Telecommunications Standards Institute (ETSI) metaverse technical architecture framework (GS MEC 003, GS ARF 003) that encompasses the foundational technological infrastructure required to deliver immersive experiences including extended real...",
+  "definition": "The infrastructure domain of the ETSI-aligned immersive-technology taxonomy groups the networks, edge and cloud compute, rendering runtimes and storage that deliver extended reality and shared virtual worlds at acceptable latency and bandwidth. It is a classification rather than a single standard: it organises work from ETSI's edge computing, augmented reality and fixed-network groups, 3GPP's 5G specifications and Khronos's OpenXR into one infrastructure layer for immersive services.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:infra-computing-and-cloud",
@@ -110,10 +110,6 @@
         "label": "FiberOpticsInfrastructure"
       },
       {
-        "id": "urn:ngm:class:compute-infrastructure",
-        "label": "GPUComputeInfrastructure"
-      },
-      {
         "id": "urn:ngm:class:distributedcaching",
         "label": "DistributedCaching"
       }
@@ -140,20 +136,8 @@
         "label": "ImmersiveExperience"
       },
       {
-        "id": "urn:ngm:class:extendedreality",
-        "label": "ExtendedReality"
-      },
-      {
-        "id": "urn:ngm:class:spatialcomputing",
-        "label": "SpatialComputing"
-      },
-      {
         "id": "urn:ngm:class:metaverseenvironment",
         "label": "MetaverseEnvironment"
-      },
-      {
-        "id": "urn:ngm:class:realtimesynchronization",
-        "label": "RealtimeSynchronization"
       }
     ],
     "dependsOn": [
@@ -182,7 +166,12 @@
     "contrastsWith": [],
     "bridgesTo": [],
     "uses": [],
-    "supports": [],
+    "supports": [
+      {
+        "id": "urn:ngm:class:virtual-reality-applications",
+        "label": "Virtual Reality Applications"
+      }
+    ],
     "standardizedBy": [],
     "partOf": [],
     "relatedTo": []
@@ -266,8 +255,8 @@
         "label": "GPU Compute"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:quantum-computing",
@@ -288,8 +277,8 @@
         "label": "Power Systems"
       },
       {
-        "id": "urn:ngm:class:standards-organization",
-        "label": "Standards Organization"
+        "id": "urn:ngm:class:standards-body",
+        "label": "Standards Body"
       },
       {
         "id": "urn:ngm:class:data-centre",
@@ -334,12 +323,12 @@
         "label": "Scalability"
       },
       {
-        "id": "urn:ngm:class:technology-ecosystem",
-        "label": "Technology Ecosystem"
+        "id": "urn:ngm:class:infrastructure",
+        "label": "Infrastructure"
       },
       {
-        "id": "urn:ngm:class:technology-infrastructure",
-        "label": "Technology Infrastructure"
+        "id": "urn:ngm:class:technology-ecosystem",
+        "label": "Technology Ecosystem"
       }
     ],
     "dependsOn": [
@@ -424,8 +413,8 @@
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:distributed-system-architecture",
-        "label": "Distributed System Architecture"
+        "id": "urn:ngm:class:distributed-architecture",
+        "label": "Distributed Architecture"
       },
       {
         "id": "urn:ngm:class:systems-engineering",
@@ -440,6 +429,10 @@
         "label": "Blockchain"
       },
       {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      },
+      {
         "id": "urn:ngm:class:json-data-interchange-format-ld",
         "label": "JSON-LD"
       },
@@ -450,10 +443,6 @@
       {
         "id": "urn:ngm:class:large-language-model",
         "label": "Large Language Model"
-      },
-      {
-        "id": "urn:ngm:class:nostr-protocol",
-        "label": "Nostr Protocol"
       }
     ],
     "supports": [
@@ -500,10 +489,6 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
-      },
-      {
         "id": "urn:ngm:class:3-d-asset-standard",
         "label": "3D Asset Standard"
       },
@@ -525,10 +510,6 @@
       }
     ],
     "partOf": [
-      {
-        "id": "urn:ngm:class:infrastructuredomain",
-        "label": "InfrastructureDomain"
-      },
       {
         "id": "urn:ngm:class:metaverse",
         "label": "Metaverse"
@@ -704,5 +685,117 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://www.etsi.org/deliver/etsi_tr/126900_126999/126928/19.00.00_60/tr_126928v190000p.pdf"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.3gpp.org/technologies/xr-nr"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://etsi.org/deliver/etsi_gs/MEC/001_099/003/04.01.01_60/gs_MEC003v040101p.pdf"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.etsi.org/images/News/2024/PR_Latest_MEC_phase_3_deliverables.pdf"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://www.etsi.org/deliver/etsi_gs/MEC/001_099/040/03.03.01_60/gs_mec040v030301p.pdf"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://portal.etsi.org/Portals/0/TBpages/MEC/Docs/ISG_MEC_ToR_Approved_20241014.pdf?ver=N94_zZFk4LJxFeHTuBDgZA=="
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.3gpp.org/ftp/information/Highlights/3GPP_Highlights_Issue_11_WEB.pdf"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.3gpp.org/technologies/ran-rel-19"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.3gpp.org/news-events/3gpp-news/plenary109"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.3gpp.org/ftp/Information/Highlights/3GPP_Highlights_Issue_10_WEB.pdf"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.etsi.org/newsroom/press-releases/2453-etsi-completes-f5g-advanced-release-3-enabling-10gbits-to-everybody/"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://etsi.org/deliver/etsi_gs/F5G/001_099/024/01.01.01_60/gs_F5G024v010101p.pdf"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://docbox.etsi.org/ISG/F5G/Open/Release_Documentation/F5G_Advanced_Release_Documentation_2025_05_clean.docx"
+    },
+    {
+      "id": "14",
+      "rel": "standard",
+      "resource": "https://www.etsi.org/deliver/etsi_gs/ARF/001_099/003/02.01.01_60/gs_ARF003v020101p.pdf"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.etsi.org/newsroom/press-releases/1740-2020-03-etsi-unveils-augmented-reality-framework-enabling-multi-vendor-ecosystem-for-industry-and-consumers"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.khronos.org/news/press/khronos-releases-openxr-1.1-to-further-streamline-cross-platform-xr-development"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://unity.com/blog/unity-6-3-lts-is-now-available"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1407.3561"
+    },
+    {
+      "id": "19",
+      "rel": "standard",
+      "resource": "https://spec.filecoin.io/"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.ofcom.org.uk/siteassets/resources/documents/research-and-data/multi-sector/infrastructure-research/connected-nations-2025/connected-nations-uk-report-2025.pdf?v=407947"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.computerworld.com/article/4136836/with-attention-shifting-to-ai-smart-glasses-vr-faces-another-reality-check.html"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://techcrunch.com/2026/03/19/meta-decides-not-to-shut-down-horizon-worlds-on-vr-after-all"
+    }
+  ]
 }

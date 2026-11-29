@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Information provided by human evaluators about model outputs, typically in the form of rankings, ratings, demonstrations, or corrections. Human feedback serves as the training signal for aligning AI systems with human preferences and values, enabling learning of complex objectives that are difficult to specify formally.",
+  "definition": "Human feedback, in machine learning, is information that people supply about a model's outputs or behaviour, such as demonstrations, rankings, ratings or corrections, and that is used as a training or evaluation signal. It lets developers teach systems objectives that are hard to write as a formal loss function, and it underpins the alignment of large language models with human preferences, most prominently through reinforcement learning from human feedback.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-technique",
@@ -239,10 +239,6 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
       },
@@ -272,12 +268,20 @@
   ],
   "backlinks": [
     {
-      "slug": "alignment",
-      "label": "Alignment"
+      "slug": "ai-alignment",
+      "label": "AI Alignment"
     },
     {
       "slug": "claude",
       "label": "Claude"
+    },
+    {
+      "slug": "goodhart-s-law",
+      "label": "Goodhart's Law"
+    },
+    {
+      "slug": "human-authored-content",
+      "label": "Human-Authored Content"
     },
     {
       "slug": "safety-and-alignment",
@@ -292,5 +296,92 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1706.03741"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1909.08593"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2009.01325"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2203.02155"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2204.05862"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2307.09288"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2212.08073"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2309.00267"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2305.18290"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2305.20050"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2402.03300"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2501.12948"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2307.15217"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2210.10760"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2310.13548"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://openai.com/index/sycophancy-in-gpt-4o/"
+    },
+    {
+      "id": "17",
+      "rel": "standard",
+      "resource": "https://artificialintelligenceact.eu/article/14/"
+    }
+  ]
 }

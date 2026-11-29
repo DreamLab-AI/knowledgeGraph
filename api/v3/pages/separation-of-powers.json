@@ -109,9 +109,9 @@
       "slug": "common-pool-resources"
     },
     {
-      "id": "urn:ngm:class:distributed-systems",
-      "label": "Distributed Systems",
-      "slug": "distributed-systems"
+      "id": "urn:ngm:class:distributed-system",
+      "label": "Distributed System",
+      "slug": "distributed-system"
     },
     {
       "id": "urn:ngm:class:governance",
@@ -139,14 +139,14 @@
       "slug": "coordination-mechanisms"
     },
     {
-      "id": "urn:ngm:class:digital-infrastructure",
-      "label": "Digital Infrastructure",
-      "slug": "digital-infrastructure"
-    },
-    {
       "id": "urn:ngm:class:economics",
       "label": "Economics",
       "slug": "economics"
+    },
+    {
+      "id": "urn:ngm:class:infra-computing-and-cloud",
+      "label": "Computing and Cloud",
+      "slug": "infra-computing-and-cloud"
     },
     {
       "id": "urn:ngm:class:infra-legal-and-regulatory",
@@ -182,11 +182,6 @@
       "id": "urn:ngm:class:information-theory",
       "label": "Information Theory",
       "slug": "information-theory"
-    },
-    {
-      "id": "urn:ngm:class:infra-computing-and-cloud",
-      "label": "Computing and Cloud",
-      "slug": "infra-computing-and-cloud"
     },
     {
       "id": "urn:ngm:class:infrastructure",
@@ -285,12 +280,12 @@
         "label": "Smart Contract"
       },
       {
-        "id": "urn:ngm:class:accountability-mechanism",
-        "label": "Accountability Mechanisms"
+        "id": "urn:ngm:class:access-control",
+        "label": "Access Control"
       },
       {
-        "id": "urn:ngm:class:consensus-mechanism",
-        "label": "Consensus Mechanism"
+        "id": "urn:ngm:class:accountability-mechanism",
+        "label": "Accountability Mechanisms"
       }
     ],
     "enables": [
@@ -307,24 +302,24 @@
         "label": "Quadratic Voting"
       },
       {
+        "id": "urn:ngm:class:collective-action",
+        "label": "Collective Action"
+      },
+      {
         "id": "urn:ngm:class:collective-decision-making",
         "label": "Collective Decision Making"
+      },
+      {
+        "id": "urn:ngm:class:collective-intelligence",
+        "label": "Collective Intelligence"
       },
       {
         "id": "urn:ngm:class:commons-stack",
         "label": "Commons Management"
       },
       {
-        "id": "urn:ngm:class:decentralised-governance",
-        "label": "Decentralised Governance"
-      },
-      {
-        "id": "urn:ngm:class:distributed-governance",
-        "label": "Distributed Governance"
-      },
-      {
-        "id": "urn:ngm:class:on-chain-governance",
-        "label": "On-chain Governance"
+        "id": "urn:ngm:class:community-decision-making",
+        "label": "Community Decision Making"
       }
     ],
     "dependsOn": [
@@ -337,28 +332,28 @@
         "label": "Distributed Ledger"
       },
       {
-        "id": "urn:ngm:class:legitimacy",
-        "label": "Legitimacy"
-      },
-      {
-        "id": "urn:ngm:class:social-contract",
-        "label": "Social Contract"
-      },
-      {
-        "id": "urn:ngm:class:decentralised-finance",
-        "label": "Decentralised Finance"
-      },
-      {
-        "id": "urn:ngm:class:tokenomics",
-        "label": "Tokenomics"
-      },
-      {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
       },
       {
-        "id": "urn:ngm:class:identity-verification",
-        "label": "Identity Verification"
+        "id": "urn:ngm:class:coordination-mechanisms",
+        "label": "Coordination Mechanism"
+      },
+      {
+        "id": "urn:ngm:class:legitimacy",
+        "label": "Legitimacy"
+      },
+      {
+        "id": "urn:ngm:class:reputation-system",
+        "label": "Reputation System"
+      },
+      {
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
+      },
+      {
+        "id": "urn:ngm:class:social-contract",
+        "label": "Social Contract"
       }
     ],
     "implements": [
@@ -367,32 +362,32 @@
         "label": "Liquid Democracy"
       },
       {
-        "id": "urn:ngm:class:dao-governance",
-        "label": "DAO Governance"
-      },
-      {
-        "id": "urn:ngm:class:decentralisation",
-        "label": "Decentralisation"
+        "id": "urn:ngm:class:autonomous-governance",
+        "label": "Autonomous Governance"
       },
       {
         "id": "urn:ngm:class:conviction-voting",
         "label": "Conviction Voting"
       },
       {
-        "id": "urn:ngm:class:decentralised-autonomous-organisation",
-        "label": "Decentralised Autonomous Organisation"
+        "id": "urn:ngm:class:dao-governance-standards",
+        "label": "DAO Governance Standards"
+      },
+      {
+        "id": "urn:ngm:class:distributed-governance",
+        "label": "Distributed Governance"
       },
       {
         "id": "urn:ngm:class:futarchy",
         "label": "Futarchy"
       },
       {
-        "id": "urn:ngm:class:holographic-consensus",
-        "label": "Holographic Consensus"
+        "id": "urn:ngm:class:polycentric-governance",
+        "label": "Polycentric Governance"
       },
       {
-        "id": "urn:ngm:class:optimistic-governance",
-        "label": "Optimistic Governance"
+        "id": "urn:ngm:class:dao-governance",
+        "label": "DAO Governance"
       }
     ],
     "contrastsWith": [
@@ -405,8 +400,12 @@
         "label": "Corporate Board Governance"
       },
       {
-        "id": "urn:ngm:class:centralised-control",
-        "label": "Centralised Control"
+        "id": "urn:ngm:class:representative-democracy",
+        "label": "Representative Democracy"
+      },
+      {
+        "id": "urn:ngm:class:technocracy",
+        "label": "Technocracy"
       },
       {
         "id": "urn:ngm:class:traditional-corporation",
@@ -423,10 +422,6 @@
       {
         "id": "urn:ngm:class:delegated-proof-of-stake",
         "label": "Delegated Proof of Stake"
-      },
-      {
-        "id": "urn:ngm:class:hierarchical-organisation",
-        "label": "Hierarchical Organisation"
       }
     ],
     "bridgesTo": [
@@ -451,16 +446,16 @@
         "label": "AI Alignment"
       },
       {
+        "id": "urn:ngm:class:ai-governance-framework",
+        "label": "AI Governance Framework"
+      },
+      {
+        "id": "urn:ngm:class:civic-technology",
+        "label": "Civic Technology"
+      },
+      {
         "id": "urn:ngm:class:digital-commons",
         "label": "Digital Commons"
-      },
-      {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
-      },
-      {
-        "id": "urn:ngm:class:collective-intelligence",
-        "label": "Collective Intelligence"
       }
     ],
     "uses": [
@@ -477,30 +472,46 @@
         "label": "Soulbound Token"
       },
       {
-        "id": "urn:ngm:class:multisig-wallet",
-        "label": "Multisig Wallet"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
-        "id": "urn:ngm:class:quadratic-voting",
-        "label": "Quadratic Voting"
+        "id": "urn:ngm:class:algorithmic-governance",
+        "label": "Algorithmic Governance"
       },
       {
-        "id": "urn:ngm:class:smart-contract",
-        "label": "Smart Contract"
+        "id": "urn:ngm:class:formal-verification",
+        "label": "Formal Verification"
       },
       {
-        "id": "urn:ngm:class:token-weighted-voting",
-        "label": "Token Voting"
+        "id": "urn:ngm:class:liquid-democracy",
+        "label": "Liquid Democracy"
       },
       {
-        "id": "urn:ngm:class:blockchain-governance",
-        "label": "Blockchain Governance"
+        "id": "urn:ngm:class:multi-signature-wallet",
+        "label": "Multi-Signature Wallet"
       }
     ],
     "supports": [
       {
+        "id": "urn:ngm:class:ai-governance-framework",
+        "label": "AI Governance Framework"
+      },
+      {
+        "id": "urn:ngm:class:algorithmic-governance",
+        "label": "Algorithmic Governance"
+      },
+      {
+        "id": "urn:ngm:class:community-detection",
+        "label": "Community Detection"
+      },
+      {
         "id": "urn:ngm:class:decentralised-autonomous-organisation",
         "label": "Decentralised Autonomous Organisation"
+      },
+      {
+        "id": "urn:ngm:class:digital-public-infrastructure",
+        "label": "Digital Public Infrastructure"
       },
       {
         "id": "urn:ngm:class:open-source",
@@ -513,25 +524,21 @@
       {
         "id": "urn:ngm:class:distributed-collaboration",
         "label": "Distributed Collaboration"
-      },
-      {
-        "id": "urn:ngm:class:open-source-governance",
-        "label": "Open Source Governance"
-      },
-      {
-        "id": "urn:ngm:class:ai-ethics",
-        "label": "AI Ethics"
-      },
-      {
-        "id": "urn:ngm:class:explainable-ai",
-        "label": "Explainable AI"
-      },
-      {
-        "id": "urn:ngm:class:edge-computing",
-        "label": "Edge Computing"
       }
     ],
     "standardizedBy": [
+      {
+        "id": "urn:ngm:class:dao-governance-standards",
+        "label": "DAO Governance Standards"
+      },
+      {
+        "id": "urn:ngm:class:iso-37001-anti-bribery-management",
+        "label": "ISO 37001 Anti-Bribery Management"
+      },
+      {
+        "id": "urn:ngm:class:w3c-decentralized-governance",
+        "label": "W3C Decentralized Governance"
+      },
       {
         "id": "urn:ngm:class:open-xr",
         "label": "OpenXR"
@@ -541,28 +548,16 @@
         "label": "WebXR"
       },
       {
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
+      },
+      {
         "id": "urn:ngm:class:iso-iec-38500",
         "label": "ISO-IEC 38500"
       },
       {
         "id": "urn:ngm:class:oecd-ai-principles",
         "label": "OECD Principles on AI"
-      },
-      {
-        "id": "urn:ngm:class:cobit",
-        "label": "COBIT"
-      },
-      {
-        "id": "urn:ngm:class:itil",
-        "label": "ITIL"
-      },
-      {
-        "id": "urn:ngm:class:togaf",
-        "label": "TOGAF"
-      },
-      {
-        "id": "urn:ngm:class:cloud-native-computing-foundation",
-        "label": "Cloud Native Computing Foundation"
       }
     ],
     "partOf": [
@@ -575,8 +570,20 @@
         "label": "Decentralised Governance"
       },
       {
+        "id": "urn:ngm:class:digital-public-infrastructure",
+        "label": "Digital Public Infrastructure"
+      },
+      {
         "id": "urn:ngm:class:institutional-design",
         "label": "Institutional Design"
+      },
+      {
+        "id": "urn:ngm:class:platform-cooperative",
+        "label": "Platform Cooperative"
+      },
+      {
+        "id": "urn:ngm:class:virtual-community-platform",
+        "label": "Virtual Community Platform"
       },
       {
         "id": "urn:ngm:class:decentralisation",
@@ -585,14 +592,6 @@
       {
         "id": "urn:ngm:class:cloud-computing",
         "label": "Cloud Computing"
-      },
-      {
-        "id": "urn:ngm:class:computing-infrastructure",
-        "label": "Computing Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:artificial-intelligence",
-        "label": "Artificial Intelligence"
       }
     ],
     "relatedTo": [
@@ -617,16 +616,16 @@
         "label": "DeFi Protocol"
       },
       {
-        "id": "urn:ngm:class:token-economics",
-        "label": "Token Economics"
+        "id": "urn:ngm:class:tokenomics",
+        "label": "Tokenomics"
       },
       {
-        "id": "urn:ngm:class:metagovernance",
-        "label": "Metagovernance"
+        "id": "urn:ngm:class:ai-governance-and-ethics",
+        "label": "AI Governance and Ethics"
       },
       {
-        "id": "urn:ngm:class:ostrom-principles",
-        "label": "Ostrom Principles"
+        "id": "urn:ngm:class:ai-governance-framework",
+        "label": "AI Governance Framework"
       }
     ]
   },

@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Blockchain as a Service (BaaS) is a managed cloud delivery model in which a third-party provider provisions, operates, and maintains the distributed ledger infrastructure, consensus-node orchestration, cryptographic identity services, smart contract deployment pipelines, and monitoring tooling re...",
+  "definition": "Blockchain as a service (BaaS) is a cloud delivery model in which a provider provisions, operates and monitors the nodes, consensus services, certificate authorities and storage of a distributed ledger network, while customers define membership and deploy smart contracts. It applies the managed-service pattern to permissioned and consortium blockchains, trading operational control for faster deployment, and carries the vendor-dependency risk of any hosted platform.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:network-component",
@@ -30,8 +30,8 @@
       "label": "Managed Service"
     },
     {
-      "id": "urn:ngm:class:distributed-ledger-technology",
-      "label": "Distributed Ledger Technology"
+      "id": "urn:ngm:class:distributed-ledger",
+      "label": "Distributed Ledger"
     },
     {
       "id": "urn:ngm:class:enterprise-software-platform",
@@ -72,20 +72,12 @@
         "label": "Smart Contract Deployment Pipeline"
       },
       {
-        "id": "urn:ngm:class:certificate-authority",
-        "label": "Certificate Authority Service"
-      },
-      {
         "id": "urn:ngm:class:blockchain-api-gateway",
         "label": "Blockchain API Gateway"
       },
       {
         "id": "urn:ngm:class:ledger-storage",
         "label": "Ledger Storage"
-      },
-      {
-        "id": "urn:ngm:class:identity-management",
-        "label": "Identity Management Integration"
       },
       {
         "id": "urn:ngm:class:network-provisioning-templates",
@@ -158,10 +150,6 @@
       {
         "id": "urn:ngm:class:supply-chain-traceability",
         "label": "Supply Chain Traceability"
-      },
-      {
-        "id": "urn:ngm:class:permissioned-blockchain",
-        "label": "Permissioned Blockchain Network"
       }
     ],
     "dependsOn": [
@@ -204,7 +192,7 @@
         "label": "Quorum"
       },
       {
-        "id": "urn:ngm:class:raft-consensus",
+        "id": "urn:ngm:class:raft",
         "label": "RAFT Consensus"
       },
       {
@@ -234,10 +222,6 @@
       {
         "id": "urn:ngm:class:fisco-bcos",
         "label": "FISCO BCOS"
-      },
-      {
-        "id": "urn:ngm:class:smartbft",
-        "label": "SmartBFT"
       }
     ],
     "contrastsWith": [
@@ -352,10 +336,6 @@
         "label": "Financial Services Compliance"
       },
       {
-        "id": "urn:ngm:class:hipaa",
-        "label": "HIPAA Compliance"
-      },
-      {
         "id": "urn:ngm:class:multi-cloud-deployment",
         "label": "Multi-Cloud Deployment"
       }
@@ -378,8 +358,8 @@
         "label": "LF Decentralized Trust"
       },
       {
-        "id": "urn:ngm:class:w3-c-did-specification",
-        "label": "W3C DID Specification"
+        "id": "urn:ngm:class:w3-c-did",
+        "label": "W3C DID"
       },
       {
         "id": "urn:ngm:class:nist-sp-800-235",
@@ -413,10 +393,6 @@
         "label": "Digital Asset"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
-      },
-      {
         "id": "urn:ngm:class:zero-knowledge-proof",
         "label": "Zero-Knowledge Proof"
       },
@@ -433,8 +409,8 @@
         "label": "Enterprise Blockchain"
       },
       {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       },
       {
         "id": "urn:ngm:class:neural-network-text-tokenisation",
@@ -456,6 +432,11 @@
   },
   "inferredSuperClasses": [
     {
+      "id": "urn:ngm:class:append-only-log",
+      "label": "Append-Only Log",
+      "slug": "append-only-log"
+    },
+    {
       "id": "urn:ngm:class:bc-network-component",
       "label": "Network Component (Blockchain)",
       "slug": "bc-network-component"
@@ -471,14 +452,24 @@
       "slug": "cloud-computing"
     },
     {
+      "id": "urn:ngm:class:data-structure",
+      "label": "Data Structure",
+      "slug": "data-structure"
+    },
+    {
       "id": "urn:ngm:class:dc-protocol-and-infra",
       "label": "Protocol and Infrastructure",
       "slug": "dc-protocol-and-infra"
     },
     {
-      "id": "urn:ngm:class:distributed-systems",
-      "label": "Distributed Systems",
-      "slug": "distributed-systems"
+      "id": "urn:ngm:class:distributed-system",
+      "label": "Distributed System",
+      "slug": "distributed-system"
+    },
+    {
+      "id": "urn:ngm:class:multi-party-database",
+      "label": "Multi-Party Database",
+      "slug": "multi-party-database"
     },
     {
       "id": "urn:ngm:class:network-architecture",
@@ -491,6 +482,11 @@
       "slug": "software-engineering"
     },
     {
+      "id": "urn:ngm:class:state-machine-replication",
+      "label": "State Machine Replication",
+      "slug": "state-machine-replication"
+    },
+    {
       "id": "urn:ngm:class:ai-model-architecture",
       "label": "AI Model Architecture",
       "slug": "ai-model-architecture"
@@ -501,14 +497,19 @@
       "slug": "computer-science"
     },
     {
-      "id": "urn:ngm:class:digital-infrastructure",
-      "label": "Digital Infrastructure",
-      "slug": "digital-infrastructure"
-    },
-    {
       "id": "urn:ngm:class:distributed-collaboration",
       "label": "Distributed Collaboration",
       "slug": "distributed-collaboration"
+    },
+    {
+      "id": "urn:ngm:class:distributed-computing",
+      "label": "Distributed Computing",
+      "slug": "distributed-computing"
+    },
+    {
+      "id": "urn:ngm:class:infra-computing-and-cloud",
+      "label": "Computing and Cloud",
+      "slug": "infra-computing-and-cloud"
     },
     {
       "id": "urn:ngm:class:infra-software-engineering",
@@ -531,14 +532,29 @@
       "slug": "cat-ai-infrastructure"
     },
     {
-      "id": "urn:ngm:class:infra-computing-and-cloud",
-      "label": "Computing and Cloud",
-      "slug": "infra-computing-and-cloud"
+      "id": "urn:ngm:class:concurrent-computing",
+      "label": "Concurrent Computing",
+      "slug": "concurrent-computing"
+    },
+    {
+      "id": "urn:ngm:class:coordination-systems",
+      "label": "Coordination Systems",
+      "slug": "coordination-systems"
+    },
+    {
+      "id": "urn:ngm:class:infra-network-and-comms",
+      "label": "Network and Communication",
+      "slug": "infra-network-and-comms"
     },
     {
       "id": "urn:ngm:class:infrastructure",
       "label": "Infrastructure",
       "slug": "infrastructure"
+    },
+    {
+      "id": "urn:ngm:class:networked-systems",
+      "label": "Networked Systems",
+      "slug": "networked-systems"
     }
   ],
   "inheritedRelations": {
@@ -578,36 +594,36 @@
     ],
     "requires": [
       {
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
+      },
+      {
+        "id": "urn:ngm:class:cryptographic-algorithm",
+        "label": "Cryptographic Algorithm"
+      },
+      {
+        "id": "urn:ngm:class:cryptographic-primitive",
+        "label": "Cryptographic Primitive"
+      },
+      {
         "id": "urn:ngm:class:digital-signature",
         "label": "Digital Signature"
+      },
+      {
+        "id": "urn:ngm:class:network-layer",
+        "label": "Network Layer"
       },
       {
         "id": "urn:ngm:class:network-protocol",
         "label": "Network Protocol"
       },
       {
-        "id": "urn:ngm:class:public-key-cryptography",
-        "label": "Public Key Cryptography"
-      },
-      {
-        "id": "urn:ngm:class:cryptographic-hash-function",
-        "label": "Cryptographic Hash Function"
-      },
-      {
-        "id": "urn:ngm:class:distributed-consensus",
-        "label": "Distributed Consensus"
+        "id": "urn:ngm:class:node-software",
+        "label": "Node Software"
       },
       {
         "id": "urn:ngm:class:peer-to-peer-network",
         "label": "Peer-to-Peer Network"
-      },
-      {
-        "id": "urn:ngm:class:data-centre",
-        "label": "Data Centre"
-      },
-      {
-        "id": "urn:ngm:class:network-infrastructure",
-        "label": "Network Infrastructure"
       }
     ],
     "enables": [
@@ -636,120 +652,124 @@
         "label": "Internet of Things"
       },
       {
-        "id": "urn:ngm:class:central-bank-digital-currency",
-        "label": "Central Bank Digital Currency"
+        "id": "urn:ngm:class:atomic-settlement",
+        "label": "Atomic Settlement"
       },
       {
-        "id": "urn:ngm:class:decentralised-finance",
-        "label": "Decentralised Finance"
+        "id": "urn:ngm:class:central-bank-digital-currency",
+        "label": "Central Bank Digital Currency"
       }
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:infrastructure-as-a-service",
-        "label": "Infrastructure As A Service"
+        "id": "urn:ngm:class:cryptographic-hash-function",
+        "label": "Cryptographic Hash Function"
       },
       {
-        "id": "urn:ngm:class:virtualisation",
-        "label": "Virtualisation"
+        "id": "urn:ngm:class:cryptography",
+        "label": "Cryptography"
       },
       {
-        "id": "urn:ngm:class:distributed-computing",
-        "label": "Distributed Computing"
+        "id": "urn:ngm:class:data-replication",
+        "label": "Data Replication"
       },
       {
-        "id": "urn:ngm:class:high-availability",
-        "label": "High Availability"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
-        "id": "urn:ngm:class:backpropagation",
-        "label": "Backpropagation"
+        "id": "urn:ngm:class:governance-framework",
+        "label": "Governance Framework"
       },
       {
-        "id": "urn:ngm:class:gradient-descent",
-        "label": "Gradient Descent"
+        "id": "urn:ngm:class:network-connectivity",
+        "label": "Network Connectivity"
       },
       {
-        "id": "urn:ngm:class:open-source-software",
-        "label": "Open Source Software"
+        "id": "urn:ngm:class:network-infrastructure",
+        "label": "Network Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:node-operators",
+        "label": "Node Operators"
+      }
+    ],
+    "implements": [
+      {
+        "id": "urn:ngm:class:channel-isolation-pattern",
+        "label": "Channel Isolation Pattern"
       },
       {
         "id": "urn:ngm:class:consensus-algorithm",
         "label": "Consensus Algorithm"
-      }
-    ],
-    "implements": [
+      },
+      {
+        "id": "urn:ngm:class:cryptographic-commitment",
+        "label": "Cryptographic Commitment"
+      },
       {
         "id": "urn:ngm:class:immutability",
         "label": "Immutability"
       },
       {
-        "id": "urn:ngm:class:cap-theorem",
-        "label": "CAP Theorem"
+        "id": "urn:ngm:class:merkle-tree",
+        "label": "Merkle Tree Structure"
       },
       {
-        "id": "urn:ngm:class:eventual-consistency",
-        "label": "Eventual Consistency"
+        "id": "urn:ngm:class:notary-service",
+        "label": "Notary Validation Pattern"
       },
       {
-        "id": "urn:ngm:class:convolutional-neural-network",
-        "label": "Convolutional Neural Networks"
+        "id": "urn:ngm:class:state-machine-replication",
+        "label": "State Replication Protocol"
       },
       {
-        "id": "urn:ngm:class:graph-neural-network",
-        "label": "Graph Neural Network"
-      },
-      {
-        "id": "urn:ngm:class:neural-network",
-        "label": "Neural Network"
-      },
-      {
-        "id": "urn:ngm:class:recurrent-neural-network",
-        "label": "Recurrent Neural Network"
-      },
-      {
-        "id": "urn:ngm:class:transformers",
-        "label": "Transformers"
+        "id": "urn:ngm:class:event-sourcing",
+        "label": "Event Sourcing"
       }
     ],
     "contrastsWith": [
       {
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
+      },
+      {
         "id": "urn:ngm:class:centralised-database",
         "label": "Centralised Database"
+      },
+      {
+        "id": "urn:ngm:class:centralised-ledger",
+        "label": "Centralised Ledger"
+      },
+      {
+        "id": "urn:ngm:class:cloud-database",
+        "label": "Cloud Database"
+      },
+      {
+        "id": "urn:ngm:class:federated-database",
+        "label": "Federated Database"
       },
       {
         "id": "urn:ngm:class:payment-system",
         "label": "Traditional Payment System"
       },
       {
+        "id": "urn:ngm:class:traditional-database",
+        "label": "Traditional Database"
+      },
+      {
         "id": "urn:ngm:class:infrastructure-as-a-service",
         "label": "Infrastructure As A Service"
-      },
-      {
-        "id": "urn:ngm:class:serverless-architecture",
-        "label": "Serverless Architecture"
-      },
-      {
-        "id": "urn:ngm:class:software-as-a-service",
-        "label": "Software As A Service"
-      },
-      {
-        "id": "urn:ngm:class:mainframe-computing",
-        "label": "Mainframe Computing"
-      },
-      {
-        "id": "urn:ngm:class:on-premises-computing",
-        "label": "On-Premises Computing"
-      },
-      {
-        "id": "urn:ngm:class:centralised-computing",
-        "label": "Centralised Computing"
       }
     ],
     "bridgesTo": [
       {
         "id": "urn:ngm:class:network-infrastructure",
         "label": "Network Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
       },
       {
         "id": "urn:ngm:class:federated-learning",
@@ -764,20 +784,16 @@
         "label": "Zero-Knowledge Proof"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:ai-energy-optimisation",
         "label": "AI Energy Optimisation"
       },
       {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
-      },
-      {
-        "id": "urn:ngm:class:telecollaboration",
-        "label": "Telecollaboration"
+        "id": "urn:ngm:class:digital-identity",
+        "label": "Digital Identity"
       }
     ],
     "uses": [
@@ -790,96 +806,96 @@
         "label": "Network Protocol"
       },
       {
-        "id": "urn:ngm:class:automation",
-        "label": "Automation"
+        "id": "urn:ngm:class:digital-signature",
+        "label": "Digital Signature"
       },
       {
-        "id": "urn:ngm:class:containerisation",
-        "label": "Containerisation"
+        "id": "urn:ngm:class:hash-pointers",
+        "label": "Hash Pointers"
       },
       {
-        "id": "urn:ngm:class:content-delivery-network",
-        "label": "Content Delivery Network"
+        "id": "urn:ngm:class:merkle-tree",
+        "label": "Merkle Tree"
       },
       {
-        "id": "urn:ngm:class:object-storage",
-        "label": "Object Storage"
+        "id": "urn:ngm:class:multi-party-computation",
+        "label": "Multi-Party Computation"
       },
       {
-        "id": "urn:ngm:class:decentralised-identifier",
-        "label": "Decentralised Identifier"
+        "id": "urn:ngm:class:threshold-cryptography",
+        "label": "Threshold Cryptography"
       },
       {
-        "id": "urn:ngm:class:remote-procedure-call",
-        "label": "Remote Procedure Call"
+        "id": "urn:ngm:class:zero-knowledge-proof",
+        "label": "Zero-Knowledge Proof"
       }
     ],
     "supports": [
       {
-        "id": "urn:ngm:class:api",
-        "label": "API"
+        "id": "urn:ngm:class:identity-management",
+        "label": "Identity Management"
       },
       {
-        "id": "urn:ngm:class:microservices",
-        "label": "Microservices"
+        "id": "urn:ngm:class:real-world-asset",
+        "label": "Real World Asset"
       },
       {
-        "id": "urn:ngm:class:cloud-platform",
-        "label": "Cloud Platform"
+        "id": "urn:ngm:class:retail-cbdc",
+        "label": "Retail CBDC"
       },
       {
-        "id": "urn:ngm:class:edge-computing",
-        "label": "Edge Computing"
+        "id": "urn:ngm:class:securities-settlement",
+        "label": "Securities Settlement"
       },
       {
-        "id": "urn:ngm:class:hybrid-cloud",
-        "label": "Hybrid Cloud"
+        "id": "urn:ngm:class:supply-chain-provenance",
+        "label": "Supply Chain Provenance"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:tokenised-deposits",
+        "label": "Tokenised Deposits"
       },
       {
-        "id": "urn:ngm:class:stream-processing",
-        "label": "Stream Processing"
+        "id": "urn:ngm:class:trade-finance",
+        "label": "Trade Finance"
       },
       {
-        "id": "urn:ngm:class:model-compression",
-        "label": "Model Compression"
+        "id": "urn:ngm:class:wholesale-cbdc",
+        "label": "Wholesale CBDC"
       }
     ],
     "standardizedBy": [
+      {
+        "id": "urn:ngm:class:eu-dlt-pilot-regime",
+        "label": "EU DLT Pilot Regime"
+      },
+      {
+        "id": "urn:ngm:class:fatf-travel-rule",
+        "label": "FATF Travel Rule"
+      },
       {
         "id": "urn:ngm:class:ieee-blockchain-initiative",
         "label": "IEEE Blockchain Initiative"
       },
       {
-        "id": "urn:ngm:class:iso-iec-17788",
-        "label": "ISO/IEC 17788"
+        "id": "urn:ngm:class:ieee-p2418",
+        "label": "IEEE P2418"
       },
       {
-        "id": "urn:ngm:class:nist-cloud-computing",
-        "label": "NIST Cloud Computing Definition"
+        "id": "urn:ngm:class:isda-common-domain-model",
+        "label": "ISDA Common Domain Model"
       },
       {
-        "id": "urn:ngm:class:nist-cloud-computing-definition",
-        "label": "NIST Cloud Computing Definition"
+        "id": "urn:ngm:class:iso-22739",
+        "label": "ISO 22739"
       },
       {
-        "id": "urn:ngm:class:ieee-std-730",
-        "label": "IEEE Std 730"
+        "id": "urn:ngm:class:iso-tr-23244",
+        "label": "ISO TR 23244"
       },
       {
-        "id": "urn:ngm:class:iso-iec-12207",
-        "label": "ISO/IEC 12207"
-      },
-      {
-        "id": "urn:ngm:class:swebok",
-        "label": "SWEBOK"
-      },
-      {
-        "id": "urn:ngm:class:acm",
-        "label": "ACM"
+        "id": "urn:ngm:class:iso-ts-23258",
+        "label": "ISO TS 23258"
       }
     ],
     "partOf": [
@@ -904,12 +920,16 @@
         "label": "Cloud Computing"
       },
       {
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
+      },
+      {
         "id": "urn:ngm:class:internet-infrastructure",
         "label": "Internet Infrastructure"
       },
       {
-        "id": "urn:ngm:class:deep-learning",
-        "label": "Deep Learning System"
+        "id": "urn:ngm:class:computer-science",
+        "label": "Computer Science"
       }
     ],
     "relatedTo": [
@@ -1101,8 +1121,8 @@
       "label": "Dinh et al. 2018 Untangling Blockchain IEEE TKDE"
     },
     {
-      "slug": "distributed-ledger-technology",
-      "label": "Distributed Ledger Technology"
+      "slug": "distributed-ledger",
+      "label": "Distributed Ledger"
     },
     {
       "slug": "distributed-systems",
@@ -1373,8 +1393,8 @@
       "label": "Quorum"
     },
     {
-      "slug": "raft-consensus",
-      "label": "Raft Consensus"
+      "slug": "raft",
+      "label": "Raft"
     },
     {
       "slug": "rest-api",
@@ -1445,12 +1465,8 @@
       "label": "W3C Decentralised Identifiers (DIDs)"
     },
     {
-      "slug": "w3-c-did-core-specification",
-      "label": "W3C DID Core Specification"
-    },
-    {
-      "slug": "w3-c-did-specification",
-      "label": "W3C DID Specification"
+      "slug": "w3-c-did",
+      "label": "W3C DID"
     },
     {
       "slug": "walmart",
@@ -1475,10 +1491,6 @@
     {
       "slug": "zero-knowledge-proofs",
       "label": "Zero-Knowledge Proofs"
-    },
-    {
-      "slug": "zero-knowledge-proofs",
-      "label": "Zero-knowledge proofs"
     },
     {
       "slug": "api-gateway",
@@ -1615,24 +1627,28 @@
       "label": "Customs Trade Facilitation"
     },
     {
-      "slug": "decentralized-finance-de-fi",
-      "label": "Decentralized Finance (DeFi)"
+      "slug": "decentralised-finance",
+      "label": "decentralised finance"
     },
     {
       "slug": "fashion",
       "label": "Fashion"
     },
     {
-      "slug": "micropayments",
-      "label": "Micropayments"
+      "slug": "micropayment",
+      "label": "Micropayment"
+    },
+    {
+      "slug": "permissionless-blockchain",
+      "label": "Permissionless Blockchain"
     },
     {
       "slug": "quorum-blockchain",
       "label": "Quorum Blockchain"
     },
     {
-      "slug": "stable-coins",
-      "label": "Stable Coins"
+      "slug": "stablecoin",
+      "label": "Stablecoin"
     },
     {
       "slug": "web3",
@@ -1643,5 +1659,192 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://doi.org/10.6028/NIST.IR.8202"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1801.10228"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://raft.github.io/raft.pdf"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://github.com/hyperledger/fabric/releases/tag/v3.0.0"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/357172.357176"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/3149.214121"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://pmg.csail.mit.edu/papers/osdi99.pdf"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://learn.microsoft.com/azure/blockchain/service/migration-guide"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.infoq.com/news/2021/06/microsoft-drops-azure-blockchain/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.consensys.com/blog/consensys-partners-with-kaleido-to-support-qbs-customers"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.ibm.com/support/pages/ibm-blockchain-platform-software-reaches-end-support-april-30-2023"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.maersk.com/news/articles/2022/11/29/maersk-and-ibm-to-discontinue-tradelens"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.theregister.com/software/2022/11/30/ibm-maersk-will-shut-down-tradelens-supply-chain-platform/319673"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://corporate.walmart.com/content/dam/corporate/documents/press-center/in-wake-of-romaine-e-coli-scare-walmart-deploys-blockchain-to-track-leafy-greens/press-release-leafy-greens-on-blockchain.pdf"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.ibm.com/mysupport/s/topic/0TO500000001y2FGAQ/blockchain-transparent-supply?language=en_US"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://docs.aws.amazon.com/managed-blockchain/latest/hyperledger-fabric-dev/managed-blockchain-end-of-support.html"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://docs.aws.amazon.com/general/latest/gr/sunset_services.html"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://blogs.oracle.com/blockchain/unveiling-oracle-blockchain-platform-digital-assets-edition-accelerate-innovation-in-finance-and-other-industries"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.oracle.com/blockchain/"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.kaleido.io/blockchain-blog/getting-started-with-the-kaleido-platform"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.kaleido.io/paladin"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://www.lfdecentralizedtrust.org/projects/fabric"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://lf-decentralized-trust.github.io/governance/project-updates/2026/2026-annual-Hyperledger-Fabric/"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://www.lfdecentralizedtrust.org/blog/the-hyperledger-fabric-x-roadmap"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://genfinity.io/2026/08/18/corda-networks-connect-to-solana-public-liquidity/"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://www.bankofengland.co.uk/financial-stability/financial-market-infrastructure-supervision/who-are-we"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://fnality.com/news/fnality-appoints-senior-central-bankers-cunliffe-metzger-berndsen"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://eprint.iacr.org/2017/375"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://www.fca.org.uk/firms/innovation/digital-securities-sandbox"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/publications/update-on-the-digital-gilt-instrument-digit-pilot-issuance/update-on-the-digital-gilt-instrument-digit-pilot-issuance"
+    },
+    {
+      "id": "31",
+      "rel": "standard",
+      "resource": "https://www.legislation.gov.uk/uksi/2026/102/made/data.html"
+    },
+    {
+      "id": "32",
+      "rel": "reference",
+      "resource": "https://www.bankofengland.co.uk/the-digital-pound/progress-update-digital-pound-design-phase"
+    },
+    {
+      "id": "33",
+      "rel": "standard",
+      "resource": "https://www.edpb.europa.eu/documents/guideline/guidelines-022025-on-processing-of-personal-data-through-blockchain_en"
+    },
+    {
+      "id": "34",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/82208.html"
+    },
+    {
+      "id": "35",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/did-1.0/"
+    },
+    {
+      "id": "36",
+      "rel": "standard",
+      "resource": "https://datatracker.ietf.org/doc/draft-ietf-satp-core/"
+    },
+    {
+      "id": "37",
+      "rel": "standard",
+      "resource": "https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards"
+    }
+  ]
 }

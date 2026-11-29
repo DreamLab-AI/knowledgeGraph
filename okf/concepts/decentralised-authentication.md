@@ -4,7 +4,7 @@ type: Class
 title: Decentralised Authentication
 resource: urn:ngm:class:decentralised-authentication
 domain: security
-description: "Decentralised authentication verifies the identity of a party without relying on a single central identity provider, instead using cryptographic keys, decentralised identifiers and verifiable credentials controlled by the user. The holder proves control of an identifier and presents credentials that a verifier checks against a distributed trust registry rather than a federated login service. This "
+description: Decentralised authentication is a way of proving who or what a party is without a single central identity provider acting as gatekeeper. The holder controls cryptographic keys, usually bound to a decentralised identifier, and proves control of them by signing a challenge or presenting a verifiable credential. The verifier resolves the identifier, checks the signature and decides whether to trust t
 maturity: emerging
 quality: 0.62
 is-a:
@@ -16,10 +16,9 @@ requires:
   - urn:ngm:class:cryptography
   - urn:ngm:class:verifiable-credentials
 enables:
-  - urn:ngm:class:self-sovereign-identity-ssi
-  - urn:ngm:class:decentralised-identity
   - urn:ngm:class:self-sovereign-identity
   - urn:ngm:class:decentralised-identity
+  - urn:ngm:class:self-sovereign-identity
 dependsOn:
   - urn:ngm:class:decentralised-identifier
 implements:
@@ -49,9 +48,9 @@ relatedTo:
   - urn:ngm:class:oauth-2-0
   - urn:ngm:class:identity-provider
   - urn:ngm:class:digital-identity
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T23:30:00Z"}
 ---
 
 # Decentralised Authentication
 
-Decentralised authentication verifies the identity of a party without relying on a single central identity provider, instead using cryptographic keys, decentralised identifiers and verifiable credentials controlled by the user. The holder proves control of an identifier and presents credentials that a verifier checks against a distributed trust registry rather than a federated login service. This shifts control of identity from platforms to individuals while preserving cryptographic assurance.
+Decentralised authentication is a way of proving who or what a party is without a single central identity provider acting as gatekeeper. The holder controls cryptographic keys, usually bound to a decentralised identifier, and proves control of them by signing a challenge or presenting a verifiable credential. The verifier resolves the identifier, checks the signature and decides whether to trust the credential's issuer, so no shared secret passes to the relying party.

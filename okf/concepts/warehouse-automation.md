@@ -12,7 +12,6 @@ is-a:
 hasPart:
   - urn:ngm:class:autonomous-mobile-robots
   - urn:ngm:class:warehouse-management-system
-  - urn:ngm:class:autonomous-mobile-robots
   - urn:ngm:class:automated-storage-and-retrieval-system
   - urn:ngm:class:robotic-picking
   - urn:ngm:class:conveyor-system
@@ -21,16 +20,14 @@ requires:
   - urn:ngm:class:simultaneous-localisation-and-mapping
   - urn:ngm:class:computer-vision
   - urn:ngm:class:fleet-management
-  - urn:ngm:class:fleet-management
 enables:
   - urn:ngm:class:logistics-optimisation
   - urn:ngm:class:inventory-management
   - urn:ngm:class:order-fulfilment
 dependsOn:
   - urn:ngm:class:enterprise-resource-planning
-  - urn:ngm:class:io-t-sensors
+  - urn:ngm:class:iot-sensor
   - urn:ngm:class:edge-computing
-  - urn:ngm:class:io-t-sensors
 contrastsWith:
   - urn:ngm:class:human-robot-collaboration
   - urn:ngm:class:manual-warehousing
@@ -46,7 +43,7 @@ uses:
 partOf:
   - urn:ngm:class:supply-chain-management
 relatedTo:
-  - urn:ngm:class:multi-agent-systems
+  - urn:ngm:class:multi-agent-system
   - urn:ngm:class:grasp-planning
   - urn:ngm:class:motion-planning
   - urn:ngm:class:warehouse-storage-system

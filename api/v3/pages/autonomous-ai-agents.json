@@ -22,8 +22,8 @@
       "label": "AI Application"
     },
     {
-      "id": "urn:ngm:class:ai-agent-system",
-      "label": "AI Agent System"
+      "id": "urn:ngm:class:ai-agent",
+      "label": "AI Agent"
     }
   ],
   "entityType": "Class",
@@ -83,7 +83,7 @@
         "label": "Agentic AI"
       },
       {
-        "id": "urn:ngm:class:multi-agent-systems",
+        "id": "urn:ngm:class:multi-agent-system",
         "label": "Multi-Agent Systems"
       },
       {
@@ -108,14 +108,39 @@
       "slug": "artificial-intelligence"
     },
     {
-      "id": "urn:ngm:class:artificial-intelligence-core",
-      "label": "Artificial Intelligence Core",
-      "slug": "artificial-intelligence-core"
+      "id": "urn:ngm:class:autonomous-agent",
+      "label": "Autonomous Agent",
+      "slug": "autonomous-agent"
     },
     {
-      "id": "urn:ngm:class:ai-technique",
-      "label": "AI Technique",
-      "slug": "ai-technique"
+      "id": "urn:ngm:class:goal-directed-system",
+      "label": "Goal-Directed System",
+      "slug": "goal-directed-system"
+    },
+    {
+      "id": "urn:ngm:class:agent",
+      "label": "Agent",
+      "slug": "agent"
+    },
+    {
+      "id": "urn:ngm:class:sc-platform-and-environment",
+      "label": "Platform and Environment",
+      "slug": "sc-platform-and-environment"
+    },
+    {
+      "id": "urn:ngm:class:agent-entity",
+      "label": "Agent Entity",
+      "slug": "agent-entity"
+    },
+    {
+      "id": "urn:ngm:class:spatial-computing",
+      "label": "Spatial Computing",
+      "slug": "spatial-computing"
+    },
+    {
+      "id": "urn:ngm:class:human-computer-interaction",
+      "label": "Human Computer Interaction",
+      "slug": "human-computer-interaction"
     }
   ],
   "inheritedRelations": {
@@ -167,30 +192,38 @@
         "label": "Authentication System"
       },
       {
+        "id": "urn:ngm:class:context-window",
+        "label": "Context Window"
+      },
+      {
         "id": "urn:ngm:class:environment-model",
         "label": "Environment Model"
       },
       {
-        "id": "urn:ngm:class:resource-budget",
-        "label": "Resource Budget"
+        "id": "urn:ngm:class:foundation-model",
+        "label": "Foundation Model"
       },
       {
-        "id": "urn:ngm:class:reward-function",
-        "label": "Reward Function"
+        "id": "urn:ngm:class:function-calling",
+        "label": "Function Calling"
       },
       {
-        "id": "urn:ngm:class:sensor-input",
-        "label": "Sensor Input"
-      },
-      {
-        "id": "urn:ngm:class:computational-infrastructure",
-        "label": "Computational Infrastructure"
+        "id": "urn:ngm:class:goal-specification",
+        "label": "Goal Specification"
       }
     ],
     "enables": [
       {
         "id": "urn:ngm:class:adaptive-behaviour",
         "label": "Adaptive Behavior"
+      },
+      {
+        "id": "urn:ngm:class:automated-planning",
+        "label": "Automated Planning"
+      },
+      {
+        "id": "urn:ngm:class:autonomous-decision-making",
+        "label": "Autonomous Decision Making"
       },
       {
         "id": "urn:ngm:class:autonomous-operation",
@@ -209,46 +242,42 @@
         "label": "Database Interaction"
       },
       {
-        "id": "urn:ngm:class:file-system",
-        "label": "File System Access"
-      },
-      {
-        "id": "urn:ngm:class:goal-achievement",
-        "label": "Goal Achievement"
-      },
-      {
-        "id": "urn:ngm:class:multi-agent-coordination",
-        "label": "Multi-Agent Coordination"
+        "id": "urn:ngm:class:emergent-behavior",
+        "label": "Emergent Behaviour"
       }
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:active-learning",
-        "label": "Active Learning"
+        "id": "urn:ngm:class:agent-frameworks",
+        "label": "Agent Frameworks"
       },
       {
-        "id": "urn:ngm:class:gpu-compute",
-        "label": "GPU Compute"
+        "id": "urn:ngm:class:api",
+        "label": "API Interface"
       },
       {
-        "id": "urn:ngm:class:neural-network",
-        "label": "Neural Network"
+        "id": "urn:ngm:class:cognitive-architecture",
+        "label": "Cognitive Architecture"
       },
       {
-        "id": "urn:ngm:class:probability-theory",
-        "label": "Probability Theory"
+        "id": "urn:ngm:class:foundation-model",
+        "label": "Foundation Model"
       },
       {
-        "id": "urn:ngm:class:supervised-learning",
-        "label": "Supervised Learning"
+        "id": "urn:ngm:class:function-calling",
+        "label": "Function Calling"
       },
       {
-        "id": "urn:ngm:class:transfer-learning",
-        "label": "Transfer Learning"
+        "id": "urn:ngm:class:task-planning",
+        "label": "Task Planning"
       },
       {
-        "id": "urn:ngm:class:unsupervised-learning",
-        "label": "Unsupervised Learning"
+        "id": "urn:ngm:class:vector-database",
+        "label": "Vector Database"
+      },
+      {
+        "id": "urn:ngm:class:ai-framework",
+        "label": "AI Framework"
       }
     ],
     "implements": [
@@ -259,6 +288,10 @@
       {
         "id": "urn:ngm:class:autonomous-behavior",
         "label": "Autonomous Behavior"
+      },
+      {
+        "id": "urn:ngm:class:belief-desire-intention",
+        "label": "Belief-Desire-Intention"
       },
       {
         "id": "urn:ngm:class:decision-making",
@@ -273,29 +306,53 @@
         "label": "Meta-Learning"
       },
       {
+        "id": "urn:ngm:class:plan-and-execute",
+        "label": "Plan and Execute"
+      },
+      {
         "id": "urn:ngm:class:planning-algorithm",
         "label": "Planning Algorithm"
-      },
-      {
-        "id": "urn:ngm:class:reinforcement-learning",
-        "label": "Reinforcement Learning"
-      },
-      {
-        "id": "urn:ngm:class:transfer-learning",
-        "label": "Transfer Learning"
       }
     ],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:expert-systems",
-        "label": "Expert System"
+        "id": "urn:ngm:class:chatbot",
+        "label": "Chatbot"
       },
       {
-        "id": "urn:ngm:class:symbolic-ai",
-        "label": "Symbolic AI"
+        "id": "urn:ngm:class:conversational-ai",
+        "label": "Conversational AI"
+      },
+      {
+        "id": "urn:ngm:class:robotic-process-automation",
+        "label": "Robotic Process Automation"
+      },
+      {
+        "id": "urn:ngm:class:rule-based-systems",
+        "label": "Rule-Based System"
+      },
+      {
+        "id": "urn:ngm:class:single-agent-system",
+        "label": "Single-Agent System"
+      },
+      {
+        "id": "urn:ngm:class:digital-assistant-siri-alexa",
+        "label": "Digital Assistant (Siri/Alexa)"
+      },
+      {
+        "id": "urn:ngm:class:static-inference-pipeline",
+        "label": "Static Inference Pipeline"
+      },
+      {
+        "id": "urn:ngm:class:workflow-automation",
+        "label": "Workflow Automation"
       }
     ],
     "bridgesTo": [
+      {
+        "id": "urn:ngm:class:agentic-internet",
+        "label": "Agentic Internet"
+      },
       {
         "id": "urn:ngm:class:algorithmic-trading",
         "label": "Algorithmic Trading"
@@ -317,16 +374,12 @@
         "label": "Blockchain"
       },
       {
+        "id": "urn:ngm:class:computer-use",
+        "label": "Computer Use"
+      },
+      {
         "id": "urn:ngm:class:cryptocurrency",
         "label": "Cryptocurrency"
-      },
-      {
-        "id": "urn:ngm:class:decentralized-finance-de-fi",
-        "label": "Decentralized Finance (DeFi)"
-      },
-      {
-        "id": "urn:ngm:class:defi-agent",
-        "label": "DeFi Agent"
       }
     ],
     "uses": [
@@ -339,64 +392,114 @@
         "label": "Machine Learning"
       },
       {
-        "id": "urn:ngm:class:cognitive-science",
-        "label": "Cognitive Science"
+        "id": "urn:ngm:class:agent-communication-protocol",
+        "label": "Agent Communication Protocol"
       },
       {
-        "id": "urn:ngm:class:hypothesis-testing",
-        "label": "Hypothesis Testing"
+        "id": "urn:ngm:class:chain-of-thought",
+        "label": "Chain of Thought"
       },
       {
-        "id": "urn:ngm:class:information-theory",
-        "label": "Information Theory"
+        "id": "urn:ngm:class:function-calling",
+        "label": "Function Calling"
       },
       {
-        "id": "urn:ngm:class:probability-theory",
-        "label": "Probability Theory"
+        "id": "urn:ngm:class:orchestration",
+        "label": "Orchestration"
       },
       {
-        "id": "urn:ngm:class:scientific-method",
-        "label": "Scientific Method"
+        "id": "urn:ngm:class:prompt-engineering",
+        "label": "Prompt Engineering"
       },
       {
-        "id": "urn:ngm:class:statistical-learning-theory",
-        "label": "Statistical Learning"
+        "id": "urn:ngm:class:retrieval-augmented-generation",
+        "label": "Retrieval-Augmented Generation"
       }
     ],
     "supports": [
       {
-        "id": "urn:ngm:class:ai-ethics",
-        "label": "AI Ethics"
+        "id": "urn:ngm:class:ai-alignment",
+        "label": "AI Alignment"
       },
       {
-        "id": "urn:ngm:class:ai-policy",
-        "label": "AI Policy"
+        "id": "urn:ngm:class:ai-safety",
+        "label": "AI Safety"
       },
       {
-        "id": "urn:ngm:class:ai-research",
-        "label": "AI Research"
+        "id": "urn:ngm:class:explainability",
+        "label": "Explainability"
       },
       {
-        "id": "urn:ngm:class:ai-safety-research",
-        "label": "AI Safety Research"
+        "id": "urn:ngm:class:human-in-the-loop",
+        "label": "Human-in-the-Loop"
       },
       {
-        "id": "urn:ngm:class:alignment-research",
-        "label": "Alignment Research"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
-        "id": "urn:ngm:class:benchmark-evaluation",
-        "label": "Benchmark Evaluation"
+        "id": "urn:ngm:class:customer-service-automation",
+        "label": "Customer Service Automation"
       },
       {
-        "id": "urn:ngm:class:explainable-ai",
-        "label": "Explainable AI"
+        "id": "urn:ngm:class:drug-discovery",
+        "label": "Drug Discovery"
+      },
+      {
+        "id": "urn:ngm:class:enterprise-workflow",
+        "label": "Enterprise Workflow"
       }
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:alan-turing-institute",
-        "label": "Alan Turing Institute"
+        "id": "urn:ngm:class:agent-communication-protocol",
+        "label": "Agent Communication Protocol"
+      },
+      {
+        "id": "urn:ngm:class:agent-to-agent-protocol",
+        "label": "Agent-to-Agent Protocol"
+      },
+      {
+        "id": "urn:ngm:class:eu-ai-act",
+        "label": "EU AI Act"
+      },
+      {
+        "id": "urn:ngm:class:model-context-protocol",
+        "label": "Model Context Protocol"
+      },
+      {
+        "id": "urn:ngm:class:agent2-agent-protocol",
+        "label": "Agent2Agent Protocol"
+      },
+      {
+        "id": "urn:ngm:class:fipa-acl-2002",
+        "label": "FIPA-ACL (2002)"
+      },
+      {
+        "id": "urn:ngm:class:owasp-llm-top-10-2025",
+        "label": "OWASP LLM Top 10 2025"
+      },
+      {
+        "id": "urn:ngm:class:open-xr",
+        "label": "OpenXR"
+      }
+    ],
+    "partOf": [
+      {
+        "id": "urn:ngm:class:ai-system",
+        "label": "AI System"
+      },
+      {
+        "id": "urn:ngm:class:autonomous-system",
+        "label": "Autonomous System"
+      },
+      {
+        "id": "urn:ngm:class:intelligent-environment",
+        "label": "Intelligent Environment"
+      },
+      {
+        "id": "urn:ngm:class:multi-agent-system",
+        "label": "Multi-Agent System"
       }
     ],
     "relatedTo": [
@@ -413,24 +516,24 @@
         "label": "Machine Learning"
       },
       {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
+        "id": "urn:ngm:class:artificial-intelligence-core",
+        "label": "Artificial Intelligence Core"
       },
       {
-        "id": "urn:ngm:class:ai-technique",
-        "label": "AI Technique"
+        "id": "urn:ngm:class:coordination-protocol",
+        "label": "Coordination Protocol"
       },
       {
-        "id": "urn:ngm:class:responsible-ai",
-        "label": "Responsible AI"
+        "id": "urn:ngm:class:deep-reinforcement-learning",
+        "label": "Deep Reinforcement Learning"
       },
       {
-        "id": "urn:ngm:class:adversarial-machine-learning",
-        "label": "Adversarial Machine Learning"
+        "id": "urn:ngm:class:digital-twin",
+        "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:emergence",
+        "label": "Emergence"
       }
     ]
   },

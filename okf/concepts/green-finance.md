@@ -4,7 +4,7 @@ type: Class
 title: Green Finance
 resource: urn:ngm:class:green-finance
 domain: finance
-description: Green finance is the broad domain of financial instruments, investment strategies, market mechanisms, and regulatory frameworks that direct capital towards environmentally sustainable economic activities with the explicit objectives of mitigating climate change, halting biodiversity loss, and accelerating the transition to a low-carbon circular economy. It encompasses green bonds, sustainability-l
+description: "Green finance is the part of sustainable finance that directs money to activities with environmental objectives, such as climate mitigation and adaptation, pollution control, water protection, the circular economy and biodiversity. It spans labelled debt (green bonds, sustainability-linked and transition instruments), carbon markets, blended and impact vehicles, and the classification, disclosure "
 maturity: established
 quality: 0.74
 is-a:
@@ -19,7 +19,6 @@ requires:
   - urn:ngm:class:esg-reporting
   - urn:ngm:class:eu-taxonomy
   - urn:ngm:class:life-cycle-assessment
-  - urn:ngm:class:eu-taxonomy
 enables:
   - urn:ngm:class:environmental-sustainability
   - urn:ngm:class:carbon-credit-tracking
@@ -48,9 +47,9 @@ relatedTo:
   - urn:ngm:class:corporate-social-responsibility
   - urn:ngm:class:climate-risk
   - urn:ngm:class:sustainable-development-goals
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:45:00Z"}
 ---
 
 # Green Finance
 
-Green finance is the broad domain of financial instruments, investment strategies, market mechanisms, and regulatory frameworks that direct capital towards environmentally sustainable economic activities with the explicit objectives of mitigating climate change, halting biodiversity loss, and accelerating the transition to a low-carbon circular economy. It encompasses green bonds, sustainability-linked loans and bonds, green funds, voluntary and compliance carbon markets, blended finance structures, and impact investment vehicles, all underpinned by taxonomic classification systems such as the EU Taxonomy for Sustainable Activities and the ICMA Green Bond Principles that define and verify environmental eligibility criteria. Green finance sits at the intersection of macroeconomic policy, capital markets, and environmental science, requiring robust ESG disclosure, lifecycle assessment methodologies, and increasingly blockchain-backed registries to prevent greenwashing and ensure traceability of environmental claims.
+Green finance is the part of sustainable finance that directs money to activities with environmental objectives, such as climate mitigation and adaptation, pollution control, water protection, the circular economy and biodiversity. It spans labelled debt (green bonds, sustainability-linked and transition instruments), carbon markets, blended and impact vehicles, and the classification, disclosure and assurance rules that define what counts as green and guard against misleading claims.

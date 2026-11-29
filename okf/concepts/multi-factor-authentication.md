@@ -4,7 +4,7 @@ type: Class
 title: Multi-Factor Authentication
 resource: urn:ngm:class:multi-factor-authentication
 domain: security
-description: Multi-Factor Authentication (MFA) is a security mechanism that requires a claimant to present two or more independent verification factors drawn from distinct categories — something known (a password or PIN), something possessed (a hardware token or mobile device), and something inherent (a biometric characteristic) — before access is granted to a system or resource. By requiring multiple independ
+description: Multi-factor authentication (MFA) is an [[Authentication Mechanism]] in which a claimant must prove control of two or more independent authentication factors, drawn from different categories of knowledge, possession and inherence, before a system grants access. Because the factors fail independently, stealing one credential, such as a password, is not enough to take over an account. Implementation
 maturity: established
 quality: 0.74
 is-a:
@@ -24,7 +24,7 @@ enables:
   - urn:ngm:class:zero-trust-architecture
   - urn:ngm:class:privileged-access-management
 dependsOn:
-  - urn:ngm:class:cryptographic-keys
+  - urn:ngm:class:cryptographic-key
   - urn:ngm:class:public-key-infrastructure
   - urn:ngm:class:secure-channel
 contrastsWith:
@@ -37,7 +37,6 @@ uses:
   - urn:ngm:class:biometric-binding-mechanism
   - urn:ngm:class:fido2
   - urn:ngm:class:time-based-one-time-password
-  - urn:ngm:class:fido2
 supports:
   - urn:ngm:class:data-security
   - urn:ngm:class:regulatory-compliance
@@ -55,9 +54,9 @@ relatedTo:
   - urn:ngm:class:identity-and-access-management
   - urn:ngm:class:adaptive-authentication
   - urn:ngm:class:phishing-resistance
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T22:00:00Z"}
 ---
 
 # Multi-Factor Authentication
 
-Multi-Factor Authentication (MFA) is a security mechanism that requires a claimant to present two or more independent verification factors drawn from distinct categories — something known (a password or PIN), something possessed (a hardware token or mobile device), and something inherent (a biometric characteristic) — before access is granted to a system or resource. By requiring multiple independent proofs, MFA ensures that compromise of a single credential is insufficient for an attacker to gain access, substantially raising the cost and complexity of successful attacks. It is widely mandated by regulatory frameworks, cybersecurity standards, and national policy as a baseline control for protecting sensitive systems, privileged accounts, and personal data. Modern deployments increasingly employ adaptive or risk-based MFA, invoking stronger authentication only when contextual risk signals exceed a configurable threshold.
+Multi-factor authentication (MFA) is an [[Authentication Mechanism]] in which a claimant must prove control of two or more independent authentication factors, drawn from different categories of knowledge, possession and inherence, before a system grants access. Because the factors fail independently, stealing one credential, such as a password, is not enough to take over an account. Implementations range from SMS codes and authenticator apps to origin-bound public-key credentials such as passkeys.

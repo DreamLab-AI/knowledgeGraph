@@ -4,7 +4,7 @@ type: Class
 title: Identity and Access Management
 resource: urn:ngm:class:identity-and-access-management
 domain: infrastructure
-description: Identity and Access Management (IAM) is a security discipline comprising the frameworks, policies, technologies, and processes that govern how digital identities are created, authenticated, authorised, and managed throughout their lifecycle within and across organisational boundaries. IAM systems enforce the principle of least privilege by ensuring that subjects—users, applications, devices, and s
+description: Identity and access management (IAM) is the discipline and tooling by which an organisation establishes who or what a subject is, decides what that subject may do, and governs both across the subject's lifecycle. Subjects include employees, customers, applications, devices, service accounts and, increasingly, autonomous software agents. IAM combines directories, authentication, authorisation, fede
 maturity: mature
 quality: 0.74
 is-a:
@@ -15,10 +15,8 @@ hasPart:
   - urn:ngm:class:privileged-access-management
   - urn:ngm:class:directory-service
   - urn:ngm:class:identity-governance-and-administration
-  - urn:ngm:class:directory-service
 requires:
   - urn:ngm:class:cryptography
-  - urn:ngm:class:digital-certificate
   - urn:ngm:class:digital-certificate
 enables:
   - urn:ngm:class:access-control
@@ -43,16 +41,16 @@ uses:
   - urn:ngm:class:multi-factor-authentication
   - urn:ngm:class:public-key-infrastructure
 standardizedBy:
-  - urn:ngm:class:iso-iec-27001
+  - urn:ngm:class:iso-27001
   - urn:ngm:class:nist-sp-800-53
   - urn:ngm:class:scim
 relatedTo:
   - urn:ngm:class:identity-management
   - urn:ngm:class:cybersecurity
   - urn:ngm:class:data-governance
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Identity and Access Management
 
-Identity and Access Management (IAM) is a security discipline comprising the frameworks, policies, technologies, and processes that govern how digital identities are created, authenticated, authorised, and managed throughout their lifecycle within and across organisational boundaries. IAM systems enforce the principle of least privilege by ensuring that subjects—users, applications, devices, and service accounts—can access only the resources required for their legitimate purpose at the appropriate time. The discipline spans directory services, multi-factor authentication, role-based and attribute-based access control, privileged access management, identity governance and administration, and federated identity protocols that extend trust across cloud and partner environments. IAM is a foundational control domain within information security frameworks such as ISO/IEC 27001, NIST SP 800-53, and Zero Trust architecture models.
+Identity and access management (IAM) is the discipline and tooling by which an organisation establishes who or what a subject is, decides what that subject may do, and governs both across the subject's lifecycle. Subjects include employees, customers, applications, devices, service accounts and, increasingly, autonomous software agents. IAM combines directories, authentication, authorisation, federation, provisioning, privileged access controls and audit, and serves as the policy layer of modern security architectures.

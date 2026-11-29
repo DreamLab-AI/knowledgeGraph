@@ -4,7 +4,7 @@ type: Class
 title: AI User
 resource: urn:ngm:class:ai-user
 domain: artificial-intelligence
-description: An individual or entity who interacts with, relies upon, or is affected by the outputs, decisions, or recommendations of an AI system in order to accomplish tasks, obtain services, or achieve objectives—either through direct interaction or indirect exposure to AI-mediated decisions. AI users are the primary experiencers of AI benefits and harms, encompassing diverse populations with varying techni
+description: "An AI user is a person who interacts with, relies on, or is affected by the output of an artificial intelligence system, whether by choice, as with a chatbot or coding assistant, or without choosing, as when a model screens an application. The role is distinct from the provider that builds the system and the operator or deployer that puts it to work. Its study covers interaction design, trust and "
 maturity: emerging
 quality: 0.5
 is-a:
@@ -20,9 +20,9 @@ relatedTo:
   - urn:ngm:class:ai-provider
   - urn:ngm:class:ai-operator
   - urn:ngm:class:accountability
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:59:51Z"}
 ---
 
 # AI User
 
-An individual or entity who interacts with, relies upon, or is affected by the outputs, decisions, or recommendations of an AI system in order to accomplish tasks, obtain services, or achieve objectives—either through direct interaction or indirect exposure to AI-mediated decisions. AI users are the primary experiencers of AI benefits and harms, encompassing diverse populations with varying technical literacy, accessibility needs, and degrees of voluntary engagement, making their rights and interests central to responsible AI governance.
+An AI user is a person who interacts with, relies on, or is affected by the output of an artificial intelligence system, whether by choice, as with a chatbot or coding assistant, or without choosing, as when a model screens an application. The role is distinct from the provider that builds the system and the operator or deployer that puts it to work. Its study covers interaction design, trust and reliance, accessibility, consent, and the legal rights users hold.

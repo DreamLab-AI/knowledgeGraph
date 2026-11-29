@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "RoboticsPlatform is an integrated hardware\u2013software\u2013middleware ecosystem providing standardised communication layers, hardware abstraction, simulation environments, motion-planning stacks, real-time control loops, and cloud-edge orchestration that collectively reduce engineering effort for robot ...",
+  "definition": "A robotics platform is the reusable software and hardware foundation on which robots are programmed, simulated, validated, deployed and operated. It combines a real-time execution layer, middleware, a hardware abstraction layer, perception, motion planning, navigation, simulation and fleet tooling behind standard interfaces, so that applications written once can run on different robots. The best-known open example is the Robot Operating System 2 ecosystem; commercial vendors add proprietary SDKs and GPU-accelerated toolchains.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:robo-actuation-and-control",
@@ -90,12 +90,16 @@
       {
         "id": "urn:ngm:class:gripper-control",
         "label": "Gripper Control"
+      },
+      {
+        "id": "urn:ngm:class:real-time-control-loop",
+        "label": "Real-Time Control Loop"
       }
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:dds",
-        "label": "DDS"
+        "id": "urn:ngm:class:data-distribution-service",
+        "label": "Data Distribution Service"
       },
       {
         "id": "urn:ngm:class:ethernet",
@@ -132,8 +136,8 @@
         "label": "Fleet Management"
       },
       {
-        "id": "urn:ngm:class:robot-manipulation",
-        "label": "Robot Manipulation"
+        "id": "urn:ngm:class:manipulation",
+        "label": "Manipulation"
       },
       {
         "id": "urn:ngm:class:sim-to-real-transfer",
@@ -192,6 +196,10 @@
       {
         "id": "urn:ngm:class:eigen-layer",
         "label": "Eigen"
+      },
+      {
+        "id": "urn:ngm:class:physics-engine",
+        "label": "Physics Engine"
       }
     ],
     "implements": [
@@ -232,8 +240,12 @@
         "label": "Reinforcement Learning"
       },
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
+      },
+      {
+        "id": "urn:ngm:class:slam-toolbox",
+        "label": "SLAM Toolbox"
       }
     ],
     "contrastsWith": [
@@ -304,14 +316,6 @@
       {
         "id": "urn:ngm:class:pcl",
         "label": "PCL"
-      },
-      {
-        "id": "urn:ngm:class:eigen-layer",
-        "label": "Eigen"
-      },
-      {
-        "id": "urn:ngm:class:openai-research-organisation",
-        "label": "OpenAI Gym"
       }
     ],
     "supports": [
@@ -340,10 +344,6 @@
         "label": "Warehouse Robotics"
       },
       {
-        "id": "urn:ngm:class:industrial-automation",
-        "label": "Industrial Automation"
-      },
-      {
         "id": "urn:ngm:class:field-robotics",
         "label": "Field Robotics"
       }
@@ -366,16 +366,12 @@
         "label": "ISO 9283"
       },
       {
-        "id": "urn:ngm:class:dds",
+        "id": "urn:ngm:class:data-distribution-service",
         "label": "OMG DDS Standard"
       },
       {
         "id": "urn:ngm:class:ros-rep",
         "label": "ROS REP"
-      },
-      {
-        "id": "urn:ngm:class:dds",
-        "label": "OMG DDS Standard"
       },
       {
         "id": "urn:ngm:class:vda-5050",
@@ -556,8 +552,8 @@
         "label": "Actuator Output"
       },
       {
-        "id": "urn:ngm:class:real-time-computation",
-        "label": "Real-Time Computation"
+        "id": "urn:ngm:class:real-time-computing",
+        "label": "Real-Time Computing"
       },
       {
         "id": "urn:ngm:class:sensor-input",
@@ -684,6 +680,14 @@
         "label": "Hardware-in-the-Loop"
       },
       {
+        "id": "urn:ngm:class:bim-virtual-model",
+        "label": "Building Information Modelling"
+      },
+      {
+        "id": "urn:ngm:class:simulation-modelling",
+        "label": "Simulation Modelling"
+      },
+      {
         "id": "urn:ngm:class:batch-processing",
         "label": "Batch Processing"
       },
@@ -694,20 +698,12 @@
       {
         "id": "urn:ngm:class:emulation",
         "label": "Emulation"
-      },
-      {
-        "id": "urn:ngm:class:physical-prototype",
-        "label": "Physical Prototype"
-      },
-      {
-        "id": "urn:ngm:class:human-in-the-loop",
-        "label": "Human in the Loop"
       }
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:robotic-system",
@@ -730,12 +726,12 @@
         "label": "Onboard Computer"
       },
       {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
+        "id": "urn:ngm:class:robot-operating-system",
+        "label": "Robot Operating System"
       },
       {
-        "id": "urn:ngm:class:metaverse",
-        "label": "Metaverse"
+        "id": "urn:ngm:class:ros-2",
+        "label": "ROS 2"
       }
     ],
     "uses": [
@@ -768,8 +764,8 @@
         "label": "Sensor"
       },
       {
-        "id": "urn:ngm:class:game-engine",
-        "label": "Game Engine"
+        "id": "urn:ngm:class:message-passing",
+        "label": "Message Passing"
       }
     ],
     "supports": [
@@ -780,6 +776,14 @@
       {
         "id": "urn:ngm:class:power-management",
         "label": "Power Management"
+      },
+      {
+        "id": "urn:ngm:class:data-integration",
+        "label": "Data Integration"
+      },
+      {
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:autonomous-vehicle-testing",
@@ -796,17 +800,17 @@
       {
         "id": "urn:ngm:class:artificial-intelligence",
         "label": "Artificial Intelligence"
-      },
-      {
-        "id": "urn:ngm:class:distributed-collaboration",
-        "label": "Distributed Collaboration"
-      },
-      {
-        "id": "urn:ngm:class:collaborative-systems-modality-robotics",
-        "label": "Collaborative Robotics"
       }
     ],
     "standardizedBy": [
+      {
+        "id": "urn:ngm:class:industrial-internet-consortium",
+        "label": "Industrial Internet Consortium"
+      },
+      {
+        "id": "urn:ngm:class:iso-iec-jtc-1",
+        "label": "ISO/IEC JTC 1"
+      },
       {
         "id": "urn:ngm:class:cloud-native-computing-foundation",
         "label": "Cloud Native Computing Foundation"
@@ -824,20 +828,12 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       },
       {
         "id": "urn:ngm:class:open-xr",
         "label": "OpenXR"
-      },
-      {
-        "id": "urn:ngm:class:web-xr",
-        "label": "WebXR"
-      },
-      {
-        "id": "urn:ngm:class:ieee-std-730",
-        "label": "IEEE Std 730"
       }
     ],
     "partOf": [
@@ -935,7 +931,7 @@
       "label": "Custom RTOS Firmware"
     },
     {
-      "slug": "dds",
+      "slug": "data-distribution-service",
       "label": "DDS"
     },
     {
@@ -1087,8 +1083,8 @@
       "label": "RGB-D Camera"
     },
     {
-      "slug": "robot-manipulation",
-      "label": "Robot Manipulation"
+      "slug": "manipulation",
+      "label": "Manipulation"
     },
     {
       "slug": "ros-1",
@@ -1243,7 +1239,7 @@
       "label": "Sensor Fusion"
     },
     {
-      "slug": "slam",
+      "slug": "simultaneous-localisation-and-mapping",
       "label": "SLAM"
     },
     {
@@ -1265,5 +1261,172 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.science.org/doi/abs/10.1126/scirobotics.abm6074"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.openrobotics.org/blog/2025/5/23/ros-2-kilted-kaiju-released"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://docs.ros.org/en/kilted/Releases/Release-Kilted-Kaiju.html"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://control.ros.org/jazzy/doc/getting_started/getting_started.html"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://docs.universal-robots.com/Universal_Robots_ROS2_Documentation/doc/ros2_controller_vs_driver.html"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://docs.ros.org/en/ros2_packages/rolling/api/ur_robot_driver/index.html"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://moveit.ai/documentation/concepts/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://moveit.github.io/moveit_task_constructor/index.html"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://docs.nav2.org/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://docs.ros.org/en/iron/p/nav2_mppi_controller/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://micro.vulcanexus.org/docs/overview/features/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://micro.vulcanexus.org/docs/concepts/middleware/Micro_XRCE-DDS/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://gazebosim.org/docs/jetty/releases/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://discourse.openrobotics.org/t/gazebo-jetty-released/50349"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://gazebosim.org/docs/all/ros2_gz_vendor_pkgs/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://developer.nvidia.com/blog/isaac-sim-and-isaac-lab-are-now-available-for-early-developer-preview/"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://nvidianews.nvidia.com/news/nvidia-accelerates-robotics-research-and-development-with-new-open-models-and-simulation-libraries"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://developer.nvidia.com/isaac/lab/"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://docs.ros.org/en/lyrical/Releases.html"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://docs.ros.org/en/lyrical/Releases/Release-Lyrical-Luth.html"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://discourse.openrobotics.org/t/ros-2-lyrical-luth-released/55021"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://docs.ros.org/en/rolling/The-ROS2-Project/Governance.html"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://www.intrinsic.ai/blog/posts/supporting-the-open-source-robotics-alliance"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2406.09246"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2410.24164"
+    },
+    {
+      "id": "26",
+      "rel": "standard",
+      "resource": "https://www.vda.de/dam/jcr:f0c9c019-1506-4dee-998a-e92723fbf025/VDA5050-V2p1p0.pdf"
+    },
+    {
+      "id": "27",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/73933.html"
+    },
+    {
+      "id": "28",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/73934.html"
+    },
+    {
+      "id": "29",
+      "rel": "standard",
+      "resource": "https://webstore.ansi.org/preview-pages/ISO/preview_ISO+10218-1-2025.pdf"
+    },
+    {
+      "id": "30",
+      "rel": "standard",
+      "resource": "https://single-market-economy.ec.europa.eu/sectors/mechanical-engineering/machinery_en"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "32",
+      "rel": "reference",
+      "resource": "https://github.com/isaac-sim/IsaacSim/blob/main/LICENSE"
+    },
+    {
+      "id": "33",
+      "rel": "reference",
+      "resource": "https://docs.ros.org/en/lyrical/Releases/lyrical/supported-platforms.html"
+    }
+  ]
 }

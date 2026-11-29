@@ -4,18 +4,18 @@
   "slug": "ai-ecosystem",
   "public": true,
   "classIri": "urn:ngm:class:ai-ecosystem",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "The AI Ecosystem is the interconnected network of organisations, technologies, standards, talent pipelines, regulatory frameworks, and capital flows that collectively produce, deploy, and govern artificial intelligence systems. It encompasses foundation model providers, cloud infrastructure operators, toolchain vendors, application developers, research institutions, standardisation bodies, and end-user communities, together constituting the supply chain and governance fabric of AI as a general-purpose technology.",
+  "definition": "The AI ecosystem is the interdependent system of hardware makers, cloud and data-centre operators, model developers, tooling and application vendors, research institutions, investors, standards bodies and regulators that together produce, deploy and govern artificial intelligence. It is characterised by concentration at the chip and frontier-model layers and wide proliferation among tools and applications, and it is shaped as much by capital, energy, talent and public policy as by algorithms.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:digital-economy",
@@ -32,8 +32,8 @@
         "label": "Large Language Model"
       },
       {
-        "id": "urn:ngm:class:ai-inference",
-        "label": "AI Inference"
+        "id": "urn:ngm:class:inference",
+        "label": "Inference"
       },
       {
         "id": "urn:ngm:class:agent-frameworks",
@@ -96,10 +96,6 @@
       {
         "id": "urn:ngm:class:machine-learning",
         "label": "Machine Learning"
-      },
-      {
-        "id": "urn:ngm:class:data-centre",
-        "label": "Data Centres"
       },
       {
         "id": "urn:ngm:class:deep-learning",
@@ -233,8 +229,8 @@
         "label": "Large Language Model"
       },
       {
-        "id": "urn:ngm:class:ai-inference",
-        "label": "AI Inference"
+        "id": "urn:ngm:class:inference",
+        "label": "Inference"
       }
     ],
     "supports": [
@@ -388,10 +384,6 @@
         "label": "NFT Marketplace"
       },
       {
-        "id": "urn:ngm:class:token-economics",
-        "label": "Token Economics"
-      },
-      {
         "id": "urn:ngm:class:tokenomics",
         "label": "Tokenomics"
       },
@@ -406,6 +398,10 @@
       {
         "id": "urn:ngm:class:middleware",
         "label": "Middleware"
+      },
+      {
+        "id": "urn:ngm:class:mixed-reality-platform",
+        "label": "Mixed Reality Platform"
       }
     ],
     "requires": [
@@ -422,10 +418,6 @@
         "label": "Digital Payments"
       },
       {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
-      },
-      {
         "id": "urn:ngm:class:smart-contract",
         "label": "Smart Contract"
       },
@@ -440,6 +432,10 @@
       {
         "id": "urn:ngm:class:real-time-rendering",
         "label": "Real-Time Rendering"
+      },
+      {
+        "id": "urn:ngm:class:sensor-fusion",
+        "label": "Sensor Fusion"
       }
     ],
     "enables": [
@@ -456,8 +452,8 @@
         "label": "Play-to-Earn"
       },
       {
-        "id": "urn:ngm:class:token-economics",
-        "label": "Token Economics"
+        "id": "urn:ngm:class:tokenomics",
+        "label": "Tokenomics"
       },
       {
         "id": "urn:ngm:class:virtual-commerce",
@@ -657,8 +653,8 @@
       "label": "Generative AI"
     },
     {
-      "slug": "ai-inference",
-      "label": "AI Inference"
+      "slug": "inference",
+      "label": "Inference"
     },
     {
       "slug": "foundation-models",
@@ -791,26 +787,6 @@
     {
       "slug": "nist-ai-rmf",
       "label": "NIST AI RMF"
-    },
-    {
-      "slug": "deep-learning",
-      "label": "Deep Learning"
-    },
-    {
-      "slug": "computer-vision",
-      "label": "Computer Vision"
-    },
-    {
-      "slug": "reinforcement-learning",
-      "label": "Reinforcement Learning"
-    },
-    {
-      "slug": "sovereign-ai",
-      "label": "Sovereign AI"
-    },
-    {
-      "slug": "ai-regulation",
-      "label": "AI Regulation"
     }
   ],
   "backlinks": [
@@ -835,5 +811,152 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://hai.stanford.edu/ai-index/2026-ai-index-report"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://papers.nips.cc/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1706.03762"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1810.04805"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2005.14165"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2108.07258"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://hai.stanford.edu/ai-index/2026-ai-index-report/economy"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2001.08361"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2203.15556"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2205.14135"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2309.06180"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.nvidia.com/en-us/data-center/dgx-b200/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://media.bis.gov/press-release/department-commerce-revises-license-review-policy-semiconductors-exported-china"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://hai.stanford.edu/ai-index/2026-ai-index-report/technical-performance"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://hai.stanford.edu/news/inside-the-ai-index-12-takeaways-from-the-2026-report?locale=en"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.linuxfoundation.org/press/linux-foundation-announces-the-formation-of-the-Agentic-ai-foundation"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://hai.stanford.edu/news/inside-the-ai-index-12-takeaways-from-the-2026-report"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.nobelprize.org/prizes/chemistry/2024/press-release/"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41586-021-03819-2"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41586-024-07487-w"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41586-023-06735-9"
+    },
+    {
+      "id": "23",
+      "rel": "standard",
+      "resource": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/eu-ai-act-implementation-timeline"
+    },
+    {
+      "id": "24",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "25",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/news/ai-omnibus-enters-force"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/publications/ai-opportunities-action-plan/ai-opportunities-action-plan"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/publications/ai-opportunities-action-plan-government-response/ai-opportunities-action-plan-government-response"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/collections/ai-growth-zones"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/publications/ai-safety-summit-2023-the-bletchley-declaration/the-bletchley-declaration-by-countries-attending-the-ai-safety-summit-1-2-november-2023"
+    }
+  ]
 }

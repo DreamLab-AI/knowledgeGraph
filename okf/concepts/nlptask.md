@@ -17,7 +17,7 @@ hasPart:
   - urn:ngm:class:question-answering
   - urn:ngm:class:text-generation
 uses:
-  - urn:ngm:class:transformer
+  - urn:ngm:class:transformer-architecture
   - urn:ngm:class:deep-learning
   - urn:ngm:class:tokenization
   - urn:ngm:class:attention-mechanism

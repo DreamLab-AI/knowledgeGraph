@@ -14,7 +14,7 @@ enables:
   - urn:ngm:class:embedded-system
   - urn:ngm:class:high-performance-computing
 uses:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
 relatedTo:
   - urn:ngm:class:performance-optimization
   - urn:ngm:class:runtime-environment

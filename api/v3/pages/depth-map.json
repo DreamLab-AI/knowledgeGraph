@@ -86,10 +86,6 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:computer-vision",
-        "label": "Computer Vision"
-      },
-      {
         "id": "urn:ngm:class:stereo-vision",
         "label": "Stereo Vision"
       },
@@ -234,7 +230,7 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
@@ -274,6 +270,10 @@
     {
       "slug": "depth-estimation",
       "label": "Depth Estimation"
+    },
+    {
+      "slug": "midas-depth-estimation",
+      "label": "MiDaS Depth Estimation"
     }
   ],
   "reviewBinding": {

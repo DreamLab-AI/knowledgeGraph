@@ -4,7 +4,7 @@ type: Class
 title: Calculus
 resource: urn:ngm:class:calculus
 domain: machine-learning
-description: "Calculus is the branch of mathematics concerned with continuous change, comprising differential calculus (rates of change and slopes via derivatives) and integral calculus (accumulation and areas via integrals). In machine learning it provides the foundational machinery for optimisation: gradients computed through differentiation drive parameter updates, while integration underpins probability, ex"
+description: "Calculus is the branch of mathematics that studies continuous change through two linked operations: differentiation, which measures instantaneous rates of change, and integration, which accumulates quantities such as area or total probability. Developed independently by Newton and Leibniz in the seventeenth century and made rigorous through limits in the nineteenth, it underlies physics and engine"
 maturity: mature
 quality: 0.62
 is-a:
@@ -40,7 +40,7 @@ enables:
   - urn:ngm:class:variational-inference
   - urn:ngm:class:neural-tangent-kernel
   - urn:ngm:class:natural-gradient
-  - urn:ngm:class:diffusion-models
+  - urn:ngm:class:diffusion-model
 dependsOn:
   - urn:ngm:class:probability-theory
   - urn:ngm:class:numerical-methods
@@ -60,7 +60,7 @@ uses:
   - urn:ngm:class:numerical-methods
   - urn:ngm:class:linear-algebra
   - urn:ngm:class:automatic-differentiation
-  - urn:ngm:class:computational-graphs
+  - urn:ngm:class:computation-graph
 supports:
   - urn:ngm:class:machine-learning
   - urn:ngm:class:deep-learning
@@ -85,9 +85,9 @@ relatedTo:
   - urn:ngm:class:topology
   - urn:ngm:class:loss-function
   - urn:ngm:class:activation-function
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T01:00:00Z"}
 ---
 
 # Calculus
 
-Calculus is the branch of mathematics concerned with continuous change, comprising differential calculus (rates of change and slopes via derivatives) and integral calculus (accumulation and areas via integrals). In machine learning it provides the foundational machinery for optimisation: gradients computed through differentiation drive parameter updates, while integration underpins probability, expectation and continuous-time models. It is indispensable for understanding how learning algorithms adjust models to minimise loss.
+Calculus is the branch of mathematics that studies continuous change through two linked operations: differentiation, which measures instantaneous rates of change, and integration, which accumulates quantities such as area or total probability. Developed independently by Newton and Leibniz in the seventeenth century and made rigorous through limits in the nineteenth, it underlies physics and engineering. In machine learning it supplies the gradients that drive training and the integrals that define expectations.

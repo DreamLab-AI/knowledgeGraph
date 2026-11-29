@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Persistent capture and archival of synchronous virtual or physical meetings\u2014comprising video, audio, screen share, and transcript streams\u2014stored in cloud platforms or on-premises repositories for asynchronous playback, compliance audit, onboarding, and AI-mediated analysis.",
+  "definition": "Meeting recording is the capture and retention of a synchronous meeting, held online or in a room, as audio, video, shared-screen and transcript artefacts that can be replayed, searched and analysed afterwards. It serves asynchronous participation, onboarding, knowledge capture and regulatory record-keeping. Because it fixes what people said in a durable, reusable form, it raises questions of consent, lawful basis, retention and monitoring. Since 2023 recordings have also become the input to AI-generated summaries and action lists.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:dc-communication",
@@ -72,18 +72,6 @@
         "label": "Video Encoding"
       },
       {
-        "id": "urn:ngm:class:real-time-transcription",
-        "label": "Automatic Transcription"
-      },
-      {
-        "id": "urn:ngm:class:speaker-diarisation",
-        "label": "Speaker Attribution"
-      },
-      {
-        "id": "urn:ngm:class:search-index",
-        "label": "Full-text Search Index"
-      },
-      {
         "id": "urn:ngm:class:chapter-detection",
         "label": "Chapter Detection"
       }
@@ -102,8 +90,8 @@
         "label": "Cloud Storage Infrastructure"
       },
       {
-        "id": "urn:ngm:class:network-bandwidth",
-        "label": "Network Bandwidth"
+        "id": "urn:ngm:class:bandwidth",
+        "label": "Bandwidth"
       },
       {
         "id": "urn:ngm:class:participant-consent",
@@ -162,8 +150,8 @@
         "label": "Storage Infrastructure"
       },
       {
-        "id": "urn:ngm:class:identity-management-system",
-        "label": "Identity Management System"
+        "id": "urn:ngm:class:identity-management",
+        "label": "Identity Management"
       },
       {
         "id": "urn:ngm:class:digital-signature",
@@ -188,20 +176,12 @@
         "label": "Whisper ASR"
       },
       {
-        "id": "urn:ngm:class:access-control-system",
-        "label": "Access Control System"
-      },
-      {
-        "id": "urn:ngm:class:video-encoding",
-        "label": "MP4 Encoding"
+        "id": "urn:ngm:class:access-control",
+        "label": "Access Control"
       },
       {
         "id": "urn:ngm:class:webm-encoding",
         "label": "WebM Encoding"
-      },
-      {
-        "id": "urn:ngm:class:whisper",
-        "label": "Whisper ASR"
       }
     ],
     "contrastsWith": [
@@ -261,6 +241,10 @@
       {
         "id": "urn:ngm:class:education-and-ai",
         "label": "Education and AI"
+      },
+      {
+        "id": "urn:ngm:class:regulatory-compliance",
+        "label": "Regulatory Compliance"
       }
     ],
     "standardizedBy": [
@@ -279,10 +263,6 @@
       {
         "id": "urn:ngm:class:fca-sysc-10a",
         "label": "FCA SYSC 10A"
-      },
-      {
-        "id": "urn:ngm:class:ico-ai-guidance",
-        "label": "UK ICO Guidance"
       },
       {
         "id": "urn:ngm:class:us-state-wiretapping-laws",
@@ -364,9 +344,9 @@
       "slug": "enterprise-software-infrastructure"
     },
     {
-      "id": "urn:ngm:class:graph-databases",
-      "label": "Graph Databases",
-      "slug": "graph-databases"
+      "id": "urn:ngm:class:graph-database",
+      "label": "Graph Database",
+      "slug": "graph-database"
     },
     {
       "id": "urn:ngm:class:information-retrieval",
@@ -434,9 +414,14 @@
       "slug": "data-management"
     },
     {
-      "id": "urn:ngm:class:database-systems",
-      "label": "Database Systems",
-      "slug": "database-systems"
+      "id": "urn:ngm:class:data-management-system",
+      "label": "Data Management System",
+      "slug": "data-management-system"
+    },
+    {
+      "id": "urn:ngm:class:database",
+      "label": "Database",
+      "slug": "database"
     },
     {
       "id": "urn:ngm:class:foundation-model-capability",
@@ -459,14 +444,24 @@
       "slug": "infrastructure"
     },
     {
-      "id": "urn:ngm:class:infrastructure-domain",
-      "label": "Infrastructure Domain",
-      "slug": "infrastructure-domain"
-    },
-    {
       "id": "urn:ngm:class:natural-language-processing",
       "label": "Natural Language Processing",
       "slug": "natural-language-processing"
+    },
+    {
+      "id": "urn:ngm:class:nosql-database",
+      "label": "NoSQL Database",
+      "slug": "nosql-database"
+    },
+    {
+      "id": "urn:ngm:class:persistent-data-store",
+      "label": "Persistent Data Store",
+      "slug": "persistent-data-store"
+    },
+    {
+      "id": "urn:ngm:class:database-management-system",
+      "label": "Database Management System",
+      "slug": "database-management-system"
     },
     {
       "id": "urn:ngm:class:foundation-model",
@@ -502,11 +497,6 @@
       "id": "urn:ngm:class:pre-trained-model",
       "label": "Pre-Trained Model",
       "slug": "pre-trained-model"
-    },
-    {
-      "id": "urn:ngm:class:machine-learning-discipline-models",
-      "label": "Machine Learning Models",
-      "slug": "machine-learning-discipline-models"
     },
     {
       "id": "urn:ngm:class:model",
@@ -647,8 +637,8 @@
         "label": "Internet Infrastructure"
       },
       {
-        "id": "urn:ngm:class:attention",
-        "label": "Attention"
+        "id": "urn:ngm:class:attention-mechanism",
+        "label": "Attention Mechanism"
       }
     ],
     "implements": [
@@ -665,7 +655,7 @@
         "label": "Role-Based Access Control"
       },
       {
-        "id": "urn:ngm:class:saml-2-0",
+        "id": "urn:ngm:class:saml",
         "label": "SAML 2.0 Federation"
       },
       {
@@ -681,8 +671,8 @@
         "label": "Zero Trust Architecture"
       },
       {
-        "id": "urn:ngm:class:algorithmic-bias-and-variance",
-        "label": "Algorithmic Bias and Variance"
+        "id": "urn:ngm:class:apache-kafka",
+        "label": "Apache Kafka"
       }
     ],
     "contrastsWith": [
@@ -729,7 +719,7 @@
         "label": "Federated Learning"
       },
       {
-        "id": "urn:ngm:class:multi-agent-systems",
+        "id": "urn:ngm:class:multi-agent-system",
         "label": "Multi-Agent Systems"
       },
       {
@@ -741,16 +731,16 @@
         "label": "Graph Database"
       },
       {
-        "id": "urn:ngm:class:ai-inference-infrastructure",
-        "label": "AI Inference Infrastructure"
-      },
-      {
         "id": "urn:ngm:class:foundation-model",
         "label": "Foundation Model"
       },
       {
         "id": "urn:ngm:class:inference-infrastructure",
         "label": "AI Inference Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:cloud-infrastructure",
+        "label": "Cloud Infrastructure"
       }
     ],
     "uses": [
@@ -767,6 +757,10 @@
         "label": "Confluence"
       },
       {
+        "id": "urn:ngm:class:event-driven-architecture",
+        "label": "Event Driven Architecture"
+      },
+      {
         "id": "urn:ngm:class:gemini-multimodal-language-model",
         "label": "Gemini for Workspace"
       },
@@ -781,10 +775,6 @@
       {
         "id": "urn:ngm:class:jira",
         "label": "Jira"
-      },
-      {
-        "id": "urn:ngm:class:microsoft-teams",
-        "label": "Microsoft Teams"
       }
     ],
     "supports": [
@@ -805,10 +795,6 @@
         "label": "Knowledge Management System"
       },
       {
-        "id": "urn:ngm:class:knowledge-management-systems",
-        "label": "Knowledge Management Systems"
-      },
-      {
         "id": "urn:ngm:class:meeting-ai-assistant",
         "label": "Meeting AI Assistant"
       },
@@ -819,6 +805,10 @@
       {
         "id": "urn:ngm:class:screen-sharing",
         "label": "Screen Sharing"
+      },
+      {
+        "id": "urn:ngm:class:talent-retention",
+        "label": "Talent Retention"
       }
     ],
     "standardizedBy": [
@@ -839,8 +829,8 @@
         "label": "OWASP Application Security"
       },
       {
-        "id": "urn:ngm:class:saml-2-0",
-        "label": "SAML 2.0"
+        "id": "urn:ngm:class:saml",
+        "label": "SAML"
       },
       {
         "id": "urn:ngm:class:soc-2-type-ii",
@@ -857,6 +847,10 @@
     ],
     "partOf": [
       {
+        "id": "urn:ngm:class:event-driven-architecture",
+        "label": "Event Driven Architecture"
+      },
+      {
         "id": "urn:ngm:class:cloud-infrastructure",
         "label": "Cloud Infrastructure"
       },
@@ -871,6 +865,10 @@
       {
         "id": "urn:ngm:class:knowledge-representation",
         "label": "Knowledge Representation"
+      },
+      {
+        "id": "urn:ngm:class:database-management-system",
+        "label": "Database Management System"
       },
       {
         "id": "urn:ngm:class:machine-learning-discipline-pipeline",
@@ -986,8 +984,8 @@
       "label": "MP4 Encoding"
     },
     {
-      "slug": "network-bandwidth",
-      "label": "Network Bandwidth"
+      "slug": "bandwidth",
+      "label": "Bandwidth"
     },
     {
       "slug": "onboarding",
@@ -1054,8 +1052,8 @@
       "label": "Whisper ASR"
     },
     {
-      "slug": "access-control-system",
-      "label": "Access Control System"
+      "slug": "access-control",
+      "label": "Access Control"
     },
     {
       "slug": "agent-frameworks",
@@ -1114,8 +1112,8 @@
       "label": "Education and AI"
     },
     {
-      "slug": "identity-management-system",
-      "label": "Identity Management System"
+      "slug": "identity-management",
+      "label": "Identity Management"
     },
     {
       "slug": "knowledge-graphing",
@@ -1152,21 +1150,118 @@
     {
       "slug": "storage-infrastructure",
       "label": "StorageInfrastructure"
-    },
-    {
-      "slug": "storage-infrastructure",
-      "label": "Storage Infrastructure"
     }
   ],
   "backlinks": [
     {
       "slug": "asynchronous-video",
       "label": "Asynchronous Video"
+    },
+    {
+      "slug": "onboarding",
+      "label": "Onboarding"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://learn.microsoft.com/en-us/microsoftteams/manage-meeting-recording-options"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://learn.microsoft.com/en-us/microsoftteams/manage-teams-recording-compliance"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2212.04356"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1911.01255"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.pyannote.ai/changelog/stt-orchestration-openai-whisper-v3"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1909.06247"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "http://groups.inf.ed.ac.uk/ami/corpus/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://digitalcommons.law.uw.edu/wlr/vol79/iss1/10/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://learn.microsoft.com/en-us/microsoftteams/intelligent-recap-calls-meetings"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://learn.microsoft.com/microsoftteams/intelligent-recap-without-saving-transcripts"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://support.zoom.com/hc/pb/article?id=zm_kb&sysparm_article=KB0058013"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://support.google.com/meet/answer/14754931"
+    },
+    {
+      "id": "13",
+      "rel": "standard",
+      "resource": "https://handbook.fca.org.uk/handbook/sysc10a/sysc10as1"
+    },
+    {
+      "id": "14",
+      "rel": "standard",
+      "resource": "https://www.sec.gov/investment/amendments-electronic-recordkeeping-requirements-broker-dealers"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/employment/monitoring-workers/specific-data-protection-considerations-for-different-ways-or-methods-of-monitoring-workers"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/employment/monitoring-workers/data-protection-and-monitoring-workers/"
+    },
+    {
+      "id": "17",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    },
+    {
+      "id": "18",
+      "rel": "standard",
+      "resource": "https://www.law.cornell.edu/uscode/text/18/2511"
+    },
+    {
+      "id": "19",
+      "rel": "standard",
+      "resource": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=632"
+    }
+  ]
 }

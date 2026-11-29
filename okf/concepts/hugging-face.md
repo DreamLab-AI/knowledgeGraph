@@ -12,10 +12,8 @@ is-a:
 hasPart:
   - urn:ngm:class:transformers-library
   - urn:ngm:class:hugging-face-diffusers
-  - urn:ngm:class:hugging-face-hub
+  - urn:ngm:class:hugging-face-model-hub
   - urn:ngm:class:parameter-efficient-fine-tuning
-  - urn:ngm:class:hugging-face-diffusers
-  - urn:ngm:class:hugging-face-hub
 requires:
   - urn:ngm:class:deep-learning
   - urn:ngm:class:gpu-computing
@@ -34,8 +32,6 @@ uses:
   - urn:ngm:class:transformer-architecture
   - urn:ngm:class:py-torch
   - urn:ngm:class:ai-model-card
-  - urn:ngm:class:py-torch
-  - urn:ngm:class:ai-model-card
 supports:
   - urn:ngm:class:large-language-model
   - urn:ngm:class:multimodal-ai-architecture-ai
@@ -46,7 +42,6 @@ relatedTo:
   - urn:ngm:class:low-rank-adaptation
   - urn:ngm:class:hugging-face-model-hub
   - urn:ngm:class:responsible-ai
-  - urn:ngm:class:hugging-face-model-hub
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

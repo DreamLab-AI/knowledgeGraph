@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "State Estimation is the computational discipline of inferring the latent, unobservable internal state of a dynamical system \u2014 such as position, velocity, orientation, and joint angles \u2014 from a sequence of noisy, incomplete sensor measurements, using probabilistic inference frameworks. Core algorithms include the Kalman Filter and its nonlinear extensions (EKF, UKF), particle filters, and factor-graph optimisation methods that maintain a belief distribution over state variables over time. The field underpins autonomous navigation, robotic manipulation, aerospace guidance systems, and any cyber-physical system that must act on estimated rather than directly observed quantities. Modern formulations unify Bayesian filtering, maximum-a-posteriori smoothing, and deep-learning-based perception to achieve robust estimation under sensor failure, model mismatch, and adversarial environments.",
+  "definition": "State estimation is the inference of a dynamical system's hidden internal state, such as position, velocity, orientation or joint angles, from noisy, partial and delayed measurements. It combines a model of how the state evolves with a model of how sensors observe it, and returns a probabilistic belief rather than a single value. Its main families are Kalman-type filters, sampling-based filters and smoothers that optimise over factor graphs. It underpins navigation, robot control and tracking.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:probabilistic-inference",
@@ -50,7 +50,7 @@
         "label": "Sensor Fusion"
       },
       {
-        "id": "urn:ngm:class:imu",
+        "id": "urn:ngm:class:inertial-measurement-unit",
         "label": "IMU"
       },
       {
@@ -60,16 +60,12 @@
       {
         "id": "urn:ngm:class:system-dynamics",
         "label": "System Dynamics"
-      },
-      {
-        "id": "urn:ngm:class:probabilistic-model",
-        "label": "Probabilistic Models"
       }
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
       },
       {
         "id": "urn:ngm:class:navigation",
@@ -82,10 +78,6 @@
       {
         "id": "urn:ngm:class:autonomous-system",
         "label": "Autonomous Systems"
-      },
-      {
-        "id": "urn:ngm:class:autonomous-system",
-        "label": "Autonomous Systems"
       }
     ],
     "dependsOn": [
@@ -94,8 +86,8 @@
         "label": "Bayesian Inference"
       },
       {
-        "id": "urn:ngm:class:stochastic-processes",
-        "label": "Stochastic Processes"
+        "id": "urn:ngm:class:stochastic-process",
+        "label": "Stochastic Process"
       },
       {
         "id": "urn:ngm:class:linear-algebra",
@@ -369,10 +361,6 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
       },
@@ -440,11 +428,87 @@
     {
       "slug": "proprioceptive-sensor",
       "label": "Proprioceptive Sensor"
+    },
+    {
+      "slug": "tracking",
+      "label": "Tracking"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1115/1.3662552"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.irisa.fr/aspi/legland/ref/gordon93a.pdf"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://ieeexplore.ieee.org/document/1271397"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.cs.cmu.edu/~kaess/pub/Kaess12ijrr.pdf"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://borglab.github.io/gtsam/isam2/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://ieeexplore.ieee.org/document/4209642"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://docs.ros.org/en/rolling/p/robot_localization/state_estimation_nodes.html"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1410.1465"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2311.04320"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2504.20615"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2606.19512"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2504.06479"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2401.16719"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2511.16306"
+    }
+  ]
 }

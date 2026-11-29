@@ -175,6 +175,10 @@
         "label": "Public Key"
       },
       {
+        "id": "urn:ngm:class:session-key",
+        "label": "Session Key"
+      },
+      {
         "id": "urn:ngm:class:asymmetric-encryption",
         "label": "Asymmetric Encryption"
       },
@@ -193,13 +197,13 @@
       {
         "id": "urn:ngm:class:zero-knowledge-proof",
         "label": "Zero-Knowledge Proof"
-      },
-      {
-        "id": "urn:ngm:class:encryption",
-        "label": "Encryption"
       }
     ],
     "requires": [
+      {
+        "id": "urn:ngm:class:cryptographic-key-management",
+        "label": "Cryptographic Key Management"
+      },
       {
         "id": "urn:ngm:class:encryption",
         "label": "Encryption"
@@ -227,13 +231,13 @@
       {
         "id": "urn:ngm:class:hardware-security-module",
         "label": "Hardware Security Module"
-      },
-      {
-        "id": "urn:ngm:class:public-key-infrastructure",
-        "label": "Public Key Infrastructure"
       }
     ],
     "enables": [
+      {
+        "id": "urn:ngm:class:asymmetric-encryption",
+        "label": "Asymmetric Encryption"
+      },
       {
         "id": "urn:ngm:class:authentication",
         "label": "Authentication"
@@ -261,10 +265,6 @@
       {
         "id": "urn:ngm:class:cryptographic-protocol",
         "label": "Cryptographic Protocol"
-      },
-      {
-        "id": "urn:ngm:class:digital-asset",
-        "label": "Digital Asset"
       }
     ],
     "dependsOn": [
@@ -281,6 +281,10 @@
         "label": "Hardware Root of Trust"
       },
       {
+        "id": "urn:ngm:class:key-derivation-function",
+        "label": "Key Derivation Function"
+      },
+      {
         "id": "urn:ngm:class:computational-complexity-theory",
         "label": "Computational Complexity"
       },
@@ -295,20 +299,20 @@
       {
         "id": "urn:ngm:class:public-key-infrastructure",
         "label": "Public Key Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:secure-boot",
-        "label": "Secure Boot"
       }
     ],
     "implements": [
       {
-        "id": "urn:ngm:class:asymmetric-cryptography",
-        "label": "Asymmetric Cryptography"
+        "id": "urn:ngm:class:asymmetric-encryption",
+        "label": "Asymmetric Encryption"
       },
       {
-        "id": "urn:ngm:class:symmetric-cryptography",
-        "label": "Symmetric Cryptography"
+        "id": "urn:ngm:class:cryptographic-algorithm",
+        "label": "Cryptographic Algorithm"
+      },
+      {
+        "id": "urn:ngm:class:symmetric-encryption",
+        "label": "Symmetric Encryption"
       },
       {
         "id": "urn:ngm:class:blockchain",
@@ -355,8 +359,20 @@
     ],
     "bridgesTo": [
       {
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
+      },
+      {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
+      },
+      {
+        "id": "urn:ngm:class:cryptocurrency-wallet",
+        "label": "Cryptocurrency Wallet"
+      },
+      {
+        "id": "urn:ngm:class:cryptography",
+        "label": "Cryptography"
       },
       {
         "id": "urn:ngm:class:digital-identity",
@@ -373,24 +389,24 @@
       {
         "id": "urn:ngm:class:private-key",
         "label": "Private Key"
-      },
-      {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
-      },
-      {
-        "id": "urn:ngm:class:quantum-computing",
-        "label": "Quantum Computing"
-      },
-      {
-        "id": "urn:ngm:class:decentralised-identity",
-        "label": "Decentralised Identity"
       }
     ],
     "uses": [
       {
+        "id": "urn:ngm:class:asymmetric-encryption",
+        "label": "Asymmetric Encryption"
+      },
+      {
         "id": "urn:ngm:class:elliptic-curve-cryptography",
         "label": "Elliptic Curve Cryptography"
+      },
+      {
+        "id": "urn:ngm:class:rsa-algorithm",
+        "label": "RSA Algorithm"
+      },
+      {
+        "id": "urn:ngm:class:symmetric-encryption",
+        "label": "Symmetric Encryption"
       },
       {
         "id": "urn:ngm:class:cryptographic-primitive",
@@ -399,9 +415,17 @@
       {
         "id": "urn:ngm:class:digital-certificate",
         "label": "Digital Certificate"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
+      {
+        "id": "urn:ngm:class:secure-communication",
+        "label": "Secure Communication"
+      },
       {
         "id": "urn:ngm:class:zero-knowledge-proof",
         "label": "Zero-Knowledge Proof"
@@ -429,13 +453,13 @@
       {
         "id": "urn:ngm:class:privacy-framework",
         "label": "Privacy Framework"
-      },
-      {
-        "id": "urn:ngm:class:regulatory-compliance",
-        "label": "Regulatory Compliance"
       }
     ],
     "standardizedBy": [
+      {
+        "id": "urn:ngm:class:fips-140-3",
+        "label": "FIPS 140"
+      },
       {
         "id": "urn:ngm:class:ietf",
         "label": "IETF"
@@ -443,6 +467,10 @@
       {
         "id": "urn:ngm:class:nist",
         "label": "NIST"
+      },
+      {
+        "id": "urn:ngm:class:nist-cryptographic-standards",
+        "label": "NIST Cryptographic Standards"
       },
       {
         "id": "urn:ngm:class:iso-iec",
@@ -459,14 +487,6 @@
       {
         "id": "urn:ngm:class:iso-iec-38500",
         "label": "ISO-IEC 38500"
-      },
-      {
-        "id": "urn:ngm:class:oecd-ai-principles",
-        "label": "OECD Principles on AI"
-      },
-      {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
       }
     ],
     "partOf": [
@@ -489,6 +509,18 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:certificate-authority",
+        "label": "Certificate Authority"
+      },
+      {
+        "id": "urn:ngm:class:cryptographic-primitive",
+        "label": "Cryptographic Primitive"
+      },
+      {
+        "id": "urn:ngm:class:hardware-security-module",
+        "label": "Hardware Security Module"
+      },
+      {
         "id": "urn:ngm:class:key-exchange",
         "label": "Key Exchange"
       },
@@ -507,18 +539,6 @@
       {
         "id": "urn:ngm:class:threshold-cryptography",
         "label": "Threshold Cryptography"
-      },
-      {
-        "id": "urn:ngm:class:access-control",
-        "label": "Access Control"
-      },
-      {
-        "id": "urn:ngm:class:network-security",
-        "label": "Network Security"
-      },
-      {
-        "id": "urn:ngm:class:threat-model",
-        "label": "Threat Model"
       }
     ]
   },

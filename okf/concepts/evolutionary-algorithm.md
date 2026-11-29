@@ -4,7 +4,7 @@ type: Class
 title: Evolutionary Algorithm
 resource: urn:ngm:class:evolutionary-algorithm
 domain: machine-learning
-description: An evolutionary algorithm is a population-based, stochastic optimisation method inspired by biological evolution, in which a population of candidate solutions is iteratively improved through selection, recombination (crossover) and mutation guided by a fitness function. Because they require only the ability to evaluate a fitness score, evolutionary algorithms are derivative-free and well suited to
+description: An evolutionary algorithm is a population-based, stochastic search method that borrows its vocabulary from biological evolution. A set of candidate solutions is repeatedly scored by a fitness function, the better ones are selected and varied by recombination and mutation, and the resulting offspring replace weaker candidates. Because it needs only a way to evaluate candidates, not a gradient, it s
 maturity: established
 quality: 0.62
 is-a:
@@ -83,9 +83,9 @@ relatedTo:
   - urn:ngm:class:auto-ml
   - urn:ngm:class:combinatorial-optimisation
   - urn:ngm:class:transfer-learning
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Evolutionary Algorithm
 
-An evolutionary algorithm is a population-based, stochastic optimisation method inspired by biological evolution, in which a population of candidate solutions is iteratively improved through selection, recombination (crossover) and mutation guided by a fitness function. Because they require only the ability to evaluate a fitness score, evolutionary algorithms are derivative-free and well suited to non-differentiable, noisy, multimodal or black-box optimisation problems where gradient methods struggle.
+An evolutionary algorithm is a population-based, stochastic search method that borrows its vocabulary from biological evolution. A set of candidate solutions is repeatedly scored by a fitness function, the better ones are selected and varied by recombination and mutation, and the resulting offspring replace weaker candidates. Because it needs only a way to evaluate candidates, not a gradient, it suits noisy, discontinuous, multimodal or black-box problems.

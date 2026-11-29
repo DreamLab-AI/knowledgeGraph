@@ -16,7 +16,7 @@ hasPart:
   - urn:ngm:class:mining-reward
   - urn:ngm:class:nonce
   - urn:ngm:class:block-reward
-  - urn:ngm:class:network-hash-rate
+  - urn:ngm:class:hash-rate
   - urn:ngm:class:mining-difficulty
   - urn:ngm:class:coinbase-transaction
 requires:
@@ -40,12 +40,14 @@ bridgesTo:
 uses:
   - urn:ngm:class:proof-of-work
   - urn:ngm:class:sha-256
-  - urn:ngm:class:application-specific-integrated-circuit
+  - urn:ngm:class:asic
   - urn:ngm:class:merkle-tree
+partOf:
+  - urn:ngm:class:blockchain
 relatedTo:
   - urn:ngm:class:probabilistic-finality
   - urn:ngm:class:transaction-fee
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:owl-lift/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Mining

@@ -19,9 +19,8 @@ requires:
 enables:
   - urn:ngm:class:http3
   - urn:ngm:class:scalability
-  - urn:ngm:class:low-latency-networking
+  - urn:ngm:class:low-latency-network
   - urn:ngm:class:connection-migration
-  - urn:ngm:class:http-protocol
 dependsOn:
   - urn:ngm:class:network-architecture
   - urn:ngm:class:congestion-control
@@ -31,10 +30,9 @@ implements:
 contrastsWith:
   - urn:ngm:class:tcp
   - urn:ngm:class:http2
-  - urn:ngm:class:http2
   - urn:ngm:class:sctp
 bridgesTo:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:real-time-communication
 uses:
   - urn:ngm:class:transport-layer-security

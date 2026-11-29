@@ -1,0 +1,503 @@
+{
+  "id": "urn:visionflow:page:9d72e38b019b6bbc50ad50bb3de529754c66baa03a1c2854d49b2fc12bb8f431",
+  "title": "Semantic Role Labelling",
+  "slug": "semantic-role-labelling",
+  "public": true,
+  "classIri": "urn:ngm:class:semantic-role-labelling",
+  "domain": "artificial-intelligence",
+  "provenance": {
+    "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
+    "label": "jjohare",
+    "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
+    "via": "agent:fill-mesh/1.0"
+  },
+  "certification": {
+    "state": "pending",
+    "keys": []
+  },
+  "definition": "Semantic role labelling (SRL) is a task in natural language processing that identifies the predicates in a sentence and assigns each of their arguments a semantic role, such as agent, patient or instrument. It produces a shallow, predicate-centred representation of \"who did what to whom, when and where\", abstracting away from the syntactic form in which an event is expressed, and is trained on corpora annotated under PropBank or FrameNet.",
+  "subClassOf": [
+    {
+      "id": "urn:ngm:class:natural-language-understanding",
+      "label": "Natural Language Understanding"
+    },
+    {
+      "id": "urn:ngm:class:semantic-parsing",
+      "label": "Semantic Parsing"
+    }
+  ],
+  "entityType": "Class",
+  "qualityScore": 0.0,
+  "maturity": "emerging",
+  "relationships": {
+    "hasPart": [],
+    "requires": [],
+    "enables": [],
+    "dependsOn": [],
+    "implements": [],
+    "contrastsWith": [],
+    "bridgesTo": [],
+    "uses": [],
+    "supports": [],
+    "standardizedBy": [],
+    "partOf": [],
+    "relatedTo": []
+  },
+  "inferredSuperClasses": [
+    {
+      "id": "urn:ngm:class:natural-language-processing",
+      "label": "Natural Language Processing",
+      "slug": "natural-language-processing"
+    },
+    {
+      "id": "urn:ngm:class:ai-research-area",
+      "label": "AI Research Area",
+      "slug": "ai-research-area"
+    },
+    {
+      "id": "urn:ngm:class:artificial-intelligence",
+      "label": "Artificial Intelligence",
+      "slug": "artificial-intelligence"
+    }
+  ],
+  "inheritedRelations": {
+    "hasPart": [
+      {
+        "id": "urn:ngm:class:coreference-resolution",
+        "label": "Coreference Resolution"
+      },
+      {
+        "id": "urn:ngm:class:intent-classification",
+        "label": "Intent Classification"
+      },
+      {
+        "id": "urn:ngm:class:named-entity-recognition",
+        "label": "Named Entity Recognition"
+      },
+      {
+        "id": "urn:ngm:class:relation-extraction",
+        "label": "Relation Extraction"
+      },
+      {
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
+      },
+      {
+        "id": "urn:ngm:class:machine-translation",
+        "label": "Machine Translation"
+      },
+      {
+        "id": "urn:ngm:class:text-classification",
+        "label": "Text Classification"
+      },
+      {
+        "id": "urn:ngm:class:ai-alignment",
+        "label": "AI Alignment"
+      }
+    ],
+    "requires": [
+      {
+        "id": "urn:ngm:class:semantic-parsing",
+        "label": "Semantic Parsing"
+      },
+      {
+        "id": "urn:ngm:class:syntactic-parsing",
+        "label": "Syntactic Parsing"
+      },
+      {
+        "id": "urn:ngm:class:labelled-data",
+        "label": "Labelled Data"
+      },
+      {
+        "id": "urn:ngm:class:natural-language-understanding",
+        "label": "Natural Language Understanding"
+      },
+      {
+        "id": "urn:ngm:class:language-model",
+        "label": "Language Model"
+      },
+      {
+        "id": "urn:ngm:class:tokenization",
+        "label": "Tokenisation"
+      },
+      {
+        "id": "urn:ngm:class:training-data",
+        "label": "Training Data"
+      },
+      {
+        "id": "urn:ngm:class:computational-infrastructure",
+        "label": "Computational Infrastructure"
+      }
+    ],
+    "enables": [
+      {
+        "id": "urn:ngm:class:dialogue-management",
+        "label": "Dialogue Management"
+      },
+      {
+        "id": "urn:ngm:class:information-extraction",
+        "label": "Information Extraction"
+      },
+      {
+        "id": "urn:ngm:class:machine-translation",
+        "label": "Machine Translation"
+      },
+      {
+        "id": "urn:ngm:class:question-answering",
+        "label": "Question Answering"
+      },
+      {
+        "id": "urn:ngm:class:sentiment-analysis",
+        "label": "Sentiment Analysis"
+      },
+      {
+        "id": "urn:ngm:class:code-generation",
+        "label": "Code Generation"
+      },
+      {
+        "id": "urn:ngm:class:large-language-model",
+        "label": "Large Language Model"
+      },
+      {
+        "id": "urn:ngm:class:named-entity-recognition",
+        "label": "Named Entity Recognition"
+      }
+    ],
+    "dependsOn": [
+      {
+        "id": "urn:ngm:class:knowledge-graph",
+        "label": "Knowledge Graph"
+      },
+      {
+        "id": "urn:ngm:class:deep-learning",
+        "label": "Deep Learning"
+      },
+      {
+        "id": "urn:ngm:class:neural-network",
+        "label": "Neural Networks"
+      }
+    ],
+    "contrastsWith": [
+      {
+        "id": "urn:ngm:class:natural-language-generation",
+        "label": "Natural Language Generation"
+      },
+      {
+        "id": "urn:ngm:class:sequence-labelling",
+        "label": "Sequence Labelling"
+      },
+      {
+        "id": "urn:ngm:class:rule-based-systems",
+        "label": "Rule-Based Systems"
+      },
+      {
+        "id": "urn:ngm:class:symbolic-ai",
+        "label": "Symbolic AI"
+      }
+    ],
+    "bridgesTo": [
+      {
+        "id": "urn:ngm:class:knowledge-representation",
+        "label": "Knowledge Representation"
+      },
+      {
+        "id": "urn:ngm:class:multimodal-ai-architecture-ai",
+        "label": "Multimodal AI"
+      },
+      {
+        "id": "urn:ngm:class:knowledge-graph",
+        "label": "Knowledge Graph"
+      },
+      {
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
+      },
+      {
+        "id": "urn:ngm:class:digital-twin",
+        "label": "Digital Twin"
+      },
+      {
+        "id": "urn:ngm:class:robotics",
+        "label": "Robotics"
+      },
+      {
+        "id": "urn:ngm:class:telecollaboration",
+        "label": "Telecollaboration"
+      }
+    ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:attention-mechanism",
+        "label": "Attention Mechanism"
+      },
+      {
+        "id": "urn:ngm:class:knowledge-graph",
+        "label": "Knowledge Graph"
+      },
+      {
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
+      },
+      {
+        "id": "urn:ngm:class:word-embedding",
+        "label": "Word Embedding"
+      },
+      {
+        "id": "urn:ngm:class:sequence-to-sequence",
+        "label": "Sequence-to-Sequence"
+      },
+      {
+        "id": "urn:ngm:class:transformer-model",
+        "label": "Transformer Model"
+      },
+      {
+        "id": "urn:ngm:class:recurrent-neural-network",
+        "label": "Recurrent Neural Networks"
+      },
+      {
+        "id": "urn:ngm:class:transfer-learning",
+        "label": "Transfer Learning"
+      }
+    ],
+    "supports": [
+      {
+        "id": "urn:ngm:class:intent-recognition",
+        "label": "Intent Recognition"
+      }
+    ],
+    "partOf": [
+      {
+        "id": "urn:ngm:class:computational-linguistics",
+        "label": "Computational Linguistics"
+      },
+      {
+        "id": "urn:ngm:class:natural-language-processing",
+        "label": "Natural Language Processing"
+      }
+    ],
+    "relatedTo": [
+      {
+        "id": "urn:ngm:class:conversational-ai",
+        "label": "Conversational AI"
+      },
+      {
+        "id": "urn:ngm:class:large-language-model",
+        "label": "Large Language Model"
+      },
+      {
+        "id": "urn:ngm:class:transfer-learning",
+        "label": "Transfer Learning"
+      },
+      {
+        "id": "urn:ngm:class:information-extraction",
+        "label": "Information Extraction"
+      },
+      {
+        "id": "urn:ngm:class:logical-form",
+        "label": "Logical Form"
+      },
+      {
+        "id": "urn:ngm:class:machine-translation",
+        "label": "Machine Translation"
+      },
+      {
+        "id": "urn:ngm:class:ai-governance",
+        "label": "AI Governance"
+      },
+      {
+        "id": "urn:ngm:class:ai-technique",
+        "label": "AI Technique"
+      }
+    ]
+  },
+  "wikilinks": [
+    {
+      "slug": "linguistics",
+      "label": "syntactic"
+    },
+    {
+      "slug": "part-of-speech-tagging",
+      "label": "part-of-speech"
+    },
+    {
+      "slug": "sequence-labelling",
+      "label": "Sequence Labelling"
+    },
+    {
+      "slug": "lstm",
+      "label": "LSTM"
+    },
+    {
+      "slug": "syntactic-interoperability",
+      "label": "syntactic"
+    },
+    {
+      "slug": "bert",
+      "label": "BERT"
+    },
+    {
+      "slug": "fine-tuning",
+      "label": "fine-tuned"
+    },
+    {
+      "slug": "transformer-architecture",
+      "label": "Transformers"
+    },
+    {
+      "slug": "mbert",
+      "label": "mBERT"
+    },
+    {
+      "slug": "natural-language-understanding",
+      "label": "Natural Language Understanding"
+    },
+    {
+      "slug": "information-extraction",
+      "label": "Information Extraction"
+    },
+    {
+      "slug": "relation-extraction",
+      "label": "Relation Extraction"
+    },
+    {
+      "slug": "question-answering",
+      "label": "Question Answering"
+    },
+    {
+      "slug": "machine-translation",
+      "label": "Machine Translation"
+    },
+    {
+      "slug": "slot-filling",
+      "label": "Slot Filling"
+    },
+    {
+      "slug": "dialogue-system",
+      "label": "Dialogue System"
+    },
+    {
+      "slug": "knowledge-graph",
+      "label": "Knowledge Graph"
+    },
+    {
+      "slug": "coreference-resolution",
+      "label": "Coreference Resolution"
+    },
+    {
+      "slug": "named-entity-recognition",
+      "label": "Named Entity Recognition"
+    },
+    {
+      "slug": "word-sense-disambiguation",
+      "label": "Word Sense Disambiguation"
+    },
+    {
+      "slug": "epistemic-modality-marker",
+      "label": "Epistemic Modality Marker"
+    },
+    {
+      "slug": "large-language-model",
+      "label": "large language models"
+    },
+    {
+      "slug": "semantic-parsing",
+      "label": "Semantic Parsing"
+    },
+    {
+      "slug": "computational-linguistics",
+      "label": "Computational Linguistics"
+    },
+    {
+      "slug": "natural-language-processing",
+      "label": "Natural Language Processing"
+    }
+  ],
+  "backlinks": [],
+  "reviewBinding": {
+    "current": 0,
+    "stale": 0,
+    "unbound": 0
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.cs.rochester.edu/~gildea/palmer-propbank-cl.pdf"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://framenet.icsi.berkeley.edu/"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://catalog.ldc.upenn.edu/LDC2013T19"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/J02-3001/"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/W05-0620/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/W09-1201/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://doi.org/10.2200/S00239ED1V01Y201002HLT010"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/P17-1045/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/N18-2017/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1904.05255"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/W04-3201/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/2024.lrec-main.1064/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://direct.mit.edu/coli/article/40/1/9/1461/Frame-Semantic-Parsing"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/2020.coling-main.122/"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://link.springer.com/article/10.1007/s10462-026-11623-5"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/2022.findings-emnlp.313/"
+    }
+  ]
+}

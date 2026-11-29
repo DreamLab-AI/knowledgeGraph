@@ -3,8 +3,8 @@ okf_version: "0.2"
 type: Class
 title: Classification Rules
 resource: urn:ngm:class:classification-rules
-domain: ai
-description: Classification Rules are explicit logical statements, typically in an if-then form, that assign instances or entities to predefined categories based on the values of their attributes or the satisfaction of specified conditions. Derived from rule-learning algorithms, expert elicitation, or ontology reasoning, classification rules provide interpretable, auditable decision logic for categorising data
+domain: artificial-intelligence
+description: Classification rules are explicit conditional statements, usually of the form "if these conditions hold, then assign this class", that place an instance in one of a set of predefined categories. They may be written by experts, induced from labelled examples, mined from data or derived by a reasoner over an ontology. Because the decision logic is symbolic and readable, rule-based classifiers can be
 maturity: mature
 quality: 0.92
 is-a:
@@ -53,7 +53,6 @@ supports:
   - urn:ngm:class:neuro-symbolic-ai
   - urn:ngm:class:business-rules-engine
   - urn:ngm:class:natural-language-processing
-  - urn:ngm:class:neuro-symbolic-ai
   - urn:ngm:class:knowledge-graph
 standardizedBy:
   - urn:ngm:class:owl
@@ -65,9 +64,9 @@ relatedTo:
   - urn:ngm:class:decision-tree
   - urn:ngm:class:large-language-model
   - urn:ngm:class:artificial-intelligence
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:23:26Z"}
 ---
 
 # Classification Rules
 
-Classification Rules are explicit logical statements, typically in an if-then form, that assign instances or entities to predefined categories based on the values of their attributes or the satisfaction of specified conditions. Derived from rule-learning algorithms, expert elicitation, or ontology reasoning, classification rules provide interpretable, auditable decision logic for categorising data points in machine learning, knowledge engineering, and regulatory compliance contexts. They contrast with black-box classifiers by exposing their decision rationale directly as symbolic propositions.
+Classification rules are explicit conditional statements, usually of the form "if these conditions hold, then assign this class", that place an instance in one of a set of predefined categories. They may be written by experts, induced from labelled examples, mined from data or derived by a reasoner over an ontology. Because the decision logic is symbolic and readable, rule-based classifiers can be audited, which distinguishes them from opaque statistical models.

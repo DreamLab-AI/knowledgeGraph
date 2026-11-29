@@ -76,10 +76,6 @@
       {
         "id": "urn:ngm:class:multilateral-development-banks",
         "label": "Multilateral Development Banks"
-      },
-      {
-        "id": "urn:ngm:class:climate-policy",
-        "label": "International Climate Policy"
       }
     ],
     "implements": [],
@@ -126,10 +122,6 @@
       {
         "id": "urn:ngm:class:unfccc",
         "label": "UNFCCC"
-      },
-      {
-        "id": "urn:ngm:class:eu-taxonomy",
-        "label": "Taxonomy Regulation"
       },
       {
         "id": "urn:ngm:class:eu-taxonomy",
@@ -390,12 +382,12 @@
         "label": "Central Bank Digital Currency"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       },
       {
-        "id": "urn:ngm:class:regtech",
-        "label": "RegTech"
+        "id": "urn:ngm:class:regulatory-technology",
+        "label": "Regulatory Technology"
       },
       {
         "id": "urn:ngm:class:ai-governance-and-ethics",
@@ -468,10 +460,6 @@
         "label": "NGFS"
       },
       {
-        "id": "urn:ngm:class:basel-committee",
-        "label": "Basel Committee"
-      },
-      {
         "id": "urn:ngm:class:basel-committee-on-banking-supervision",
         "label": "Basel Committee on Banking Supervision"
       },
@@ -482,6 +470,10 @@
       {
         "id": "urn:ngm:class:financial-stability-board",
         "label": "Financial Stability Board"
+      },
+      {
+        "id": "urn:ngm:class:iosco",
+        "label": "IOSCO"
       }
     ],
     "partOf": [
@@ -563,6 +555,10 @@
     {
       "slug": "climate-action-dao",
       "label": "Climate Action DAO"
+    },
+    {
+      "slug": "world-bank",
+      "label": "World Bank"
     },
     {
       "slug": "world-economic-forum",

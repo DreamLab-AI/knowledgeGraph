@@ -52,7 +52,7 @@
         "label": "Sensor Fusion"
       },
       {
-        "id": "urn:ngm:class:imu",
+        "id": "urn:ngm:class:inertial-measurement-unit",
         "label": "IMU"
       },
       {
@@ -133,12 +133,16 @@
   "inheritedRelations": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:autonomous-navigation",
-        "label": "Autonomous Navigation"
-      },
-      {
         "id": "urn:ngm:class:localisation",
         "label": "Localization"
+      },
+      {
+        "id": "urn:ngm:class:occupancy-grid",
+        "label": "Occupancy Grid"
+      },
+      {
+        "id": "urn:ngm:class:autonomous-navigation",
+        "label": "Autonomous Navigation"
       },
       {
         "id": "urn:ngm:class:motion-planning",
@@ -159,10 +163,6 @@
       {
         "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
         "label": "Simultaneous Localisation and Mapping"
-      },
-      {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
       }
     ],
     "requires": [
@@ -179,8 +179,12 @@
         "label": "Sensor Fusion"
       },
       {
-        "id": "urn:ngm:class:actuators",
-        "label": "Actuators"
+        "id": "urn:ngm:class:state-estimation",
+        "label": "Probabilistic State Estimation"
+      },
+      {
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
       },
       {
         "id": "urn:ngm:class:control-system",
@@ -191,12 +195,8 @@
         "label": "Kinematics"
       },
       {
-        "id": "urn:ngm:class:sensors",
-        "label": "Sensors"
-      },
-      {
-        "id": "urn:ngm:class:agile-software-development",
-        "label": "Agile Methodology"
+        "id": "urn:ngm:class:sensor",
+        "label": "Sensor"
       }
     ],
     "enables": [
@@ -209,8 +209,16 @@
         "label": "Autonomous Navigation"
       },
       {
+        "id": "urn:ngm:class:autonomous-robot",
+        "label": "Autonomous Robot"
+      },
+      {
         "id": "urn:ngm:class:autonomous-vehicle",
         "label": "Autonomous Vehicles"
+      },
+      {
+        "id": "urn:ngm:class:digital-twin",
+        "label": "Digital Twin"
       },
       {
         "id": "urn:ngm:class:semantic-mapping",
@@ -223,14 +231,6 @@
       {
         "id": "urn:ngm:class:autonomous-manufacturing",
         "label": "Autonomous Manufacturing"
-      },
-      {
-        "id": "urn:ngm:class:humanoid-robotics",
-        "label": "Humanoid Robotics"
-      },
-      {
-        "id": "urn:ngm:class:industrial-automation",
-        "label": "IndustrialAutomation"
       }
     ],
     "dependsOn": [
@@ -239,8 +239,16 @@
         "label": "Computer Vision"
       },
       {
+        "id": "urn:ngm:class:inertial-measurement-unit",
+        "label": "Inertial Measurement Unit"
+      },
+      {
         "id": "urn:ngm:class:non-linear-optimisation",
         "label": "Non-Linear Optimisation"
+      },
+      {
+        "id": "urn:ngm:class:point-cloud-processing",
+        "label": "Point Cloud Processing"
       },
       {
         "id": "urn:ngm:class:feedback-loop",
@@ -279,12 +287,20 @@
         "label": "Digital Twin"
       },
       {
+        "id": "urn:ngm:class:metaverse",
+        "label": "Metaverse"
+      },
+      {
         "id": "urn:ngm:class:neural-radiance-field",
         "label": "Neural Radiance Field"
       },
       {
         "id": "urn:ngm:class:spatial-computing",
         "label": "Spatial Computing"
+      },
+      {
+        "id": "urn:ngm:class:virtual-environment",
+        "label": "Virtual Environment"
       },
       {
         "id": "urn:ngm:class:artificial-intelligence",
@@ -295,16 +311,8 @@
         "label": "Computer Vision"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
-      },
-      {
-        "id": "urn:ngm:class:agents",
-        "label": "Intelligent Agents"
-      },
-      {
-        "id": "urn:ngm:class:machine-learning-engineering",
-        "label": "Machine Learning Engineering"
       }
     ],
     "uses": [
@@ -313,12 +321,12 @@
         "label": "Bayesian Inference"
       },
       {
-        "id": "urn:ngm:class:factor-graph",
-        "label": "Factor Graph"
+        "id": "urn:ngm:class:deep-learning",
+        "label": "Deep Learning"
       },
       {
-        "id": "urn:ngm:class:inertial-measurement-unit",
-        "label": "Inertial Measurement Unit"
+        "id": "urn:ngm:class:factor-graph",
+        "label": "Factor Graph"
       },
       {
         "id": "urn:ngm:class:kalman-filter",
@@ -337,8 +345,8 @@
         "label": "Point Cloud"
       },
       {
-        "id": "urn:ngm:class:navigation",
-        "label": "Navigation"
+        "id": "urn:ngm:class:pose-estimation",
+        "label": "Pose Estimation"
       }
     ],
     "supports": [
@@ -393,11 +401,21 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
+      }
+    ],
+    "partOf": [
+      {
+        "id": "urn:ngm:class:spatial-computing",
+        "label": "Spatial Computing"
       }
     ],
     "relatedTo": [
+      {
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
+      },
       {
         "id": "urn:ngm:class:localisation",
         "label": "Localisation"
@@ -411,6 +429,10 @@
         "label": "Odometry"
       },
       {
+        "id": "urn:ngm:class:spatial-mapping",
+        "label": "Spatial Mapping"
+      },
+      {
         "id": "urn:ngm:class:structure-from-motion",
         "label": "Structure-from-Motion"
       },
@@ -421,14 +443,6 @@
       {
         "id": "urn:ngm:class:robo-actuation-and-control",
         "label": "Actuation and Control"
-      },
-      {
-        "id": "urn:ngm:class:robo-perception",
-        "label": "Perception and Sensing"
-      },
-      {
-        "id": "urn:ngm:class:artificial-intelligence",
-        "label": "Artificial Intelligence"
       }
     ]
   },
@@ -439,8 +453,8 @@
       "label": "Mixed Reality"
     },
     {
-      "slug": "virtual-reality-vr",
-      "label": "Virtual Reality (VR)"
+      "slug": "virtual-reality",
+      "label": "Virtual Reality"
     }
   ],
   "reviewBinding": {

@@ -4,7 +4,7 @@ type: Class
 title: Cybernetics
 resource: urn:ngm:class:cybernetics
 domain: artificial-intelligence
-description: Cybernetics is the transdisciplinary science of regulatory systems, feedback mechanisms, and goal-directed behaviour in animals, machines, and organisations, founded by Norbert Wiener in 1948 to provide a unified framework for understanding how systems use information to maintain stability and achieve purposes across biological, mechanical, and social domains. It centres on the study of circular c
+description: "Cybernetics is the transdisciplinary study of regulation, communication and goal-directed behaviour in animals, machines and organisations. Founded as a named field by Norbert Wiener in 1948, it analyses circular causal processes in which a system compares its actual state with a desired one and acts to reduce the difference. Its central tools are feedback, information and models of the regulated "
 maturity: established
 quality: 0.9
 is-a:
@@ -17,11 +17,12 @@ hasPart:
   - urn:ngm:class:feedback-control
   - urn:ngm:class:closed-loop-control
   - urn:ngm:class:adaptive-control
+  - urn:ngm:class:error-signal
 requires:
   - urn:ngm:class:systems-theory
   - urn:ngm:class:information-theory
   - urn:ngm:class:signal-processing
-  - urn:ngm:class:dynamical-systems-theory
+  - urn:ngm:class:dynamical-systems
 enables:
   - urn:ngm:class:adaptive-control
   - urn:ngm:class:human-robot-interaction
@@ -46,14 +47,13 @@ uses:
   - urn:ngm:class:feedback-control
   - urn:ngm:class:signal-processing
   - urn:ngm:class:information-theory
-  - urn:ngm:class:dynamical-systems-theory
+  - urn:ngm:class:dynamical-systems
   - urn:ngm:class:chaos-theory
 supports:
   - urn:ngm:class:ai-alignment
   - urn:ngm:class:autonomous-system
   - urn:ngm:class:robotics
-  - urn:ngm:class:autonomous-system
-  - urn:ngm:class:multi-agent-systems
+  - urn:ngm:class:multi-agent-system
   - urn:ngm:class:cognitive-architecture
   - urn:ngm:class:neural-network
 standardizedBy:
@@ -67,9 +67,9 @@ relatedTo:
   - urn:ngm:class:evolutionary-computation
   - urn:ngm:class:collective-intelligence
   - urn:ngm:class:self-organised-criticality
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:47:38Z"}
 ---
 
 # Cybernetics
 
-Cybernetics is the transdisciplinary science of regulatory systems, feedback mechanisms, and goal-directed behaviour in animals, machines, and organisations, founded by Norbert Wiener in 1948 to provide a unified framework for understanding how systems use information to maintain stability and achieve purposes across biological, mechanical, and social domains. It centres on the study of circular causal processes — feedback loops — through which a system compares its actual state against a desired state and acts to reduce the discrepancy, extending naturally to concepts of information, communication, control, and self-organisation. Second-order cybernetics extends this to include the observer as a participant in the system being observed, influencing systems theory, cognitive science, constructivism, and AI.
+Cybernetics is the transdisciplinary study of regulation, communication and goal-directed behaviour in animals, machines and organisations. Founded as a named field by Norbert Wiener in 1948, it analyses circular causal processes in which a system compares its actual state with a desired one and acts to reduce the difference. Its central tools are feedback, information and models of the regulated system. Its successors include control engineering, parts of artificial intelligence, cognitive science and management science.

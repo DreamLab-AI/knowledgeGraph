@@ -4,7 +4,7 @@ type: Class
 title: Tool Use
 resource: urn:ngm:class:tool-use
 domain: artificial-intelligence
-description: Tool Use is the capability of large language models and AI agent systems to invoke external functions, APIs, databases, or services at inference time, extending the model's effective knowledge and action repertoire beyond pure text generation. The model receives a structured description of available tools — a tool schema encoding names, descriptions, and JSON Schema parameter specifications — reas
+description: Tool use is the capability of a language model to request that external software carry out an action on its behalf, such as running a search, querying a database, executing code or calling an API. The model emits a structured call naming a tool and its arguments, a surrounding application runs it, and the result is returned to the model as new context. It turns a text generator into the action-tak
 maturity: established
 quality: 0
 is-a:
@@ -41,13 +41,13 @@ supports:
   - urn:ngm:class:audit-logging
   - urn:ngm:class:access-control
 relatedTo:
-  - urn:ngm:class:react-prompting
+  - urn:ngm:class:re-act
   - urn:ngm:class:chain-of-thought
   - urn:ngm:class:multi-agent-system
   - urn:ngm:class:planning
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Tool Use
 
-Tool Use is the capability of large language models and AI agent systems to invoke external functions, APIs, databases, or services at inference time, extending the model's effective knowledge and action repertoire beyond pure text generation. The model receives a structured description of available tools — a tool schema encoding names, descriptions, and JSON Schema parameter specifications — reasons about which tool to call and with what arguments, executes that call via a surrounding orchestration layer, and incorporates the returned observation into its subsequent reasoning. This capability is foundational to agentic AI systems that must take real-world actions such as code execution, web search, database queries, file manipulation, or actuator control, bridging the boundary between language generation and executable computation.
+Tool use is the capability of a language model to request that external software carry out an action on its behalf, such as running a search, querying a database, executing code or calling an API. The model emits a structured call naming a tool and its arguments, a surrounding application runs it, and the result is returned to the model as new context. It turns a text generator into the action-taking core of an agent.

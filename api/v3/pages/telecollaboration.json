@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "\"The process of individuals or groups working toger towards shared goals across geographical distances through technology-mediated communication and coordination tools, integrating synchronous and asynchronous interaction modalities to achieve collaborative outcomes comparable to or exceeding co-...",
+  "definition": "Telecollaboration is the practice of individuals or groups in different locations working together towards shared goals through online or digital communication tools, combining synchronous and asynchronous interaction to co-produce a work output. The term is most firmly established in language education, where it describes online exchange between classes of learners in geographically distant places, and it is also used more widely for distributed teamwork and research.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:dc-communication",
@@ -50,10 +50,6 @@
       {
         "id": "urn:ngm:class:telepresence",
         "label": "Telepresence"
-      },
-      {
-        "id": "urn:ngm:class:virtual-workspaces",
-        "label": "Virtual Workspaces"
       }
     ],
     "requires": [
@@ -72,10 +68,6 @@
       {
         "id": "urn:ngm:class:coordination-mechanisms",
         "label": "CoordinationMechanisms"
-      },
-      {
-        "id": "urn:ngm:class:tele-151-real-time-protocols",
-        "label": "Real-Time Protocols"
       }
     ],
     "enables": [
@@ -117,7 +109,16 @@
     "supports": [],
     "standardizedBy": [],
     "partOf": [],
-    "relatedTo": []
+    "relatedTo": [
+      {
+        "id": "urn:ngm:class:computer-supported-cooperative-work",
+        "label": "Computer-Supported Cooperative Work"
+      },
+      {
+        "id": "urn:ngm:class:social-presence-theory",
+        "label": "Social Presence Theory"
+      }
+    ]
   },
   "inferredSuperClasses": [
     {
@@ -260,8 +261,8 @@
         "label": "API Gateway"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       }
     ],
     "dependsOn": [
@@ -302,8 +303,8 @@
         "label": "Decentralised Autonomous Organisation"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:spatial-computing",
@@ -344,7 +345,7 @@
         "label": "XR Meeting Space"
       },
       {
-        "id": "urn:ngm:class:conflict-free-replicated-data-type",
+        "id": "urn:ngm:class:crdt",
         "label": "Conflict-Free Replicated Data Type"
       },
       {
@@ -408,8 +409,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -430,10 +431,6 @@
         "label": "Virtual Collaboration"
       },
       {
-        "id": "urn:ngm:class:computer-supported-cooperative-work",
-        "label": "Computer-Supported Cooperative Work"
-      },
-      {
         "id": "urn:ngm:class:groupware",
         "label": "Groupware"
       },
@@ -444,6 +441,10 @@
       {
         "id": "urn:ngm:class:cloud-infrastructure",
         "label": "Cloud Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       }
     ]
   },
@@ -501,7 +502,7 @@
       "label": "TELE-011-asynchronous-collaboration"
     },
     {
-      "slug": "tele-026-microsoft-mesh",
+      "slug": "microsoft-mesh",
       "label": "TELE-026-microsoft-mesh"
     },
     {
@@ -541,7 +542,7 @@
       "label": "TELE-251-smart-contract-coordination"
     },
     {
-      "slug": "tele-252-dao-governance-telecollaboration",
+      "slug": "dao-governance-for-telecollaboration",
       "label": "TELE-252-dao-governance-telecollaboration"
     },
     {
@@ -597,10 +598,6 @@
     {
       "slug": "accessibility-standard",
       "label": "Accessibility Standard"
-    },
-    {
-      "slug": "accessibility-standards",
-      "label": "Accessibility Standards"
     },
     {
       "slug": "accessible-design",
@@ -691,16 +688,8 @@
       "label": "Collaboration Technology"
     },
     {
-      "slug": "collaborative-document-editing",
-      "label": "Collaborative Document Editing"
-    },
-    {
-      "slug": "collaborative-document-editing",
-      "label": "Collaborative Document Editing"
-    },
-    {
-      "slug": "collaborative-learning",
-      "label": "Collaborative Learning"
+      "slug": "collaborative-editing",
+      "label": "Collaborative Editing"
     },
     {
       "slug": "collaborative-robot",
@@ -735,8 +724,8 @@
       "label": "Content Moderation"
     },
     {
-      "slug": "controlled-vocabularies",
-      "label": "Controlled Vocabularies"
+      "slug": "controlled-vocabulary",
+      "label": "Controlled Vocabulary"
     },
     {
       "slug": "cross-border-data-transfer-rule",
@@ -745,6 +734,10 @@
     {
       "slug": "cross-platform-compliance-hub",
       "label": "Cross-Platform Compliance Hub"
+    },
+    {
+      "slug": "dao-governance-for-telecollaboration",
+      "label": "DAO Governance for Telecollaboration"
     },
     {
       "slug": "decentralisation",
@@ -875,8 +868,8 @@
       "label": "Non Linear Storytelling"
     },
     {
-      "slug": "nostr-protocol",
-      "label": "Nostr Protocol"
+      "slug": "nostr",
+      "label": "Nostr"
     },
     {
       "slug": "open-xr",
@@ -909,10 +902,6 @@
     {
       "slug": "tele-107-ai-meeting-assistants",
       "label": "TELE-107-ai-meeting-assistants"
-    },
-    {
-      "slug": "tele-252-dao-governance-telecollaboration",
-      "label": "TELE-252-dao-governance-telecollaboration"
     },
     {
       "slug": "telecollaboration-and-telepresence",
@@ -959,5 +948,22 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "sadler-dooly-2022",
+      "rel": "reference",
+      "resource": "https://doi.org/10.4324/9781351117586-22"
+    },
+    {
+      "id": "edutechwiki-telecollaboration",
+      "rel": "reference",
+      "resource": "https://edutechwiki.unige.ch/en/Telecollaboration"
+    },
+    {
+      "id": "wiktionary-telecollaboration",
+      "rel": "reference",
+      "resource": "https://en.wiktionary.org/wiki/telecollaboration"
+    }
+  ]
 }

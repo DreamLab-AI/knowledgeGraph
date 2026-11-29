@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Crossover domain for ETSI metaverse categorisation addressing data infrastructure supporting AI/ML workflows, training data management, model versioning, and inference serving.",
+  "definition": "ETSI Domain: Data Management + AI is a crossover classification in the ETSI domain taxonomy for the data infrastructure that machine-learning systems depend on: training-data storage and versioning, feature management, experiment tracking, model registries, inference serving and monitoring. It groups the components of MLOps that are neither purely data management nor purely modelling, and it is closely tied to the data-governance duties of the EU AI Act.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:etsi-domain-ai-data-mgmt",
@@ -52,8 +52,8 @@
         "label": "Training Data Repository"
       },
       {
-        "id": "urn:ngm:class:data-pipelines",
-        "label": "Data Pipelines"
+        "id": "urn:ngm:class:data-pipeline",
+        "label": "Data Pipeline"
       },
       {
         "id": "urn:ngm:class:data-versioning",
@@ -62,7 +62,7 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:ai-machine-learning",
+        "id": "urn:ngm:class:machine-learning",
         "label": "AI & Machine Learning"
       },
       {
@@ -114,16 +114,12 @@
         "label": "MLOps Infrastructure"
       },
       {
-        "id": "urn:ngm:class:data-pipelines",
-        "label": "Data Pipelines"
+        "id": "urn:ngm:class:data-pipeline",
+        "label": "Data Pipeline"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
-      },
-      {
-        "id": "urn:ngm:class:infrastructuredomain",
-        "label": "InfrastructureDomain"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:etsi-domain-ai-data-mgmt",
@@ -210,6 +206,10 @@
       {
         "id": "urn:ngm:class:ai-governance-and-ethics",
         "label": "AI Governance and Ethics"
+      },
+      {
+        "id": "urn:ngm:class:trustworthy-ai",
+        "label": "Trustworthy AI"
       }
     ],
     "standardizedBy": [
@@ -265,11 +265,6 @@
   },
   "inferredSuperClasses": [
     {
-      "id": "urn:ngm:class:computationandintelligencedomain",
-      "label": "ComputationAndIntelligenceDomain",
-      "slug": "computationandintelligencedomain"
-    },
-    {
       "id": "urn:ngm:class:data-management",
       "label": "Data Management",
       "slug": "data-management"
@@ -278,11 +273,6 @@
       "id": "urn:ngm:class:etsi-domain-ai",
       "label": "ETSI Domain AI",
       "slug": "etsi-domain-ai"
-    },
-    {
-      "id": "urn:ngm:class:infrastructuredomain",
-      "label": "InfrastructureDomain",
-      "slug": "infrastructuredomain"
     },
     {
       "id": "urn:ngm:class:sc-platform-and-environment",
@@ -400,8 +390,8 @@
         "label": "Caching Infrastructure"
       },
       {
-        "id": "urn:ngm:class:database-system",
-        "label": "Database System"
+        "id": "urn:ngm:class:database",
+        "label": "Database"
       }
     ],
     "enables": [
@@ -448,8 +438,8 @@
         "label": "Data Storage"
       },
       {
-        "id": "urn:ngm:class:database-systems",
-        "label": "Database Systems"
+        "id": "urn:ngm:class:database",
+        "label": "Database"
       },
       {
         "id": "urn:ngm:class:etsi-domain-ai",
@@ -460,22 +450,22 @@
         "label": "Consistency Protocols"
       },
       {
-        "id": "urn:ngm:class:computationandintelligencedomain",
-        "label": "ComputationAndIntelligenceDomain"
-      },
-      {
         "id": "urn:ngm:class:etsi-domain-taxonomy",
         "label": "ETSI Domain Taxonomy"
       },
       {
         "id": "urn:ngm:class:machine-learning",
         "label": "Machine Learning"
+      },
+      {
+        "id": "urn:ngm:class:technical-committee",
+        "label": "Technical Committee"
       }
     ],
     "implements": [
       {
-        "id": "urn:ngm:class:data-governance-framework",
-        "label": "Data Governance Framework"
+        "id": "urn:ngm:class:data-governance",
+        "label": "Data Governance"
       },
       {
         "id": "urn:ngm:class:etsi-isg-eni",
@@ -664,8 +654,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       },
       {
         "id": "urn:ngm:class:open-xr",
@@ -799,10 +789,152 @@
       "label": "Training Data Repository"
     }
   ],
-  "backlinks": [],
+  "backlinks": [
+    {
+      "slug": "etsi-isg-ai",
+      "label": "ETSI ISG AI"
+    }
+  ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://papers.nips.cc/paper/2015/hash/86df7dcfd896fcaf2674f757a2463eba-Abstract.html"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.uber.com/blog/michelangelo-machine-learning-platform/"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "http://sites.computer.org/debull/A18dec/p39.pdf"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2205.02302"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2209.09125"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.cidrdb.org/cidr2021/papers/cidr2021_paper17.pdf"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://docs.feast.dev/getting-started/concepts/point-in-time-joins"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://mlflow.org/releases/3/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://mlflow.org/docs/latest/genai/mlflow-3"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.prnewswire.com/news-releases/lakefs-acquires-dvc-uniting-data-version-control-pioneers-to-accelerate-ai-ready-data-302618339.html"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://lakefs.io/blog/lakefs-business-source-license/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1803.09010"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1810.03993"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/sdata201618"
+    },
+    {
+      "id": "15",
+      "rel": "standard",
+      "resource": "https://www.iso.org/publication/PUB200525.html"
+    },
+    {
+      "id": "16",
+      "rel": "standard",
+      "resource": "https://www.iso.org/cms/live/live/en/sites/isoorg/contents/data/committee/67/94/6794475/x/catalogue/"
+    },
+    {
+      "id": "17",
+      "rel": "standard",
+      "resource": "https://artificialintelligenceact.eu/article/10/"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.europarl.europa.eu/legislative-train/spotlight-Simplification%202024-2029/file-digital-omnibus-on-ai"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.gibsondunn.com/eu-ai-act-omnibus-agreement-postponed-high-risk-deadlines-and-other-key-changes/"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://jtc21.eu/working-groups/"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/ai-act-standardisation"
+    },
+    {
+      "id": "22",
+      "rel": "standard",
+      "resource": "https://www.etsi.org/technical-groups/mts/mts-ai/"
+    },
+    {
+      "id": "23",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/81230.html"
+    },
+    {
+      "id": "24",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/74296.html"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://ico.org.uk/about-the-ico/what-we-do/legislation-we-cover/data-use-and-access-act-2025/the-data-use-and-access-act-2025-what-does-it-mean-for-organisations"
+    },
+    {
+      "id": "26",
+      "rel": "standard",
+      "resource": "https://www.etsi.org/deliver/etsi_gr/MEC/001_099/036/04.01.01_60/gr_MEC036v040101p.pdf"
+    },
+    {
+      "id": "27",
+      "rel": "standard",
+      "resource": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=73072"
+    }
+  ]
 }

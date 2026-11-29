@@ -25,7 +25,6 @@ enables:
   - urn:ngm:class:cultural-heritage-preservation
   - urn:ngm:class:destination-marketing
   - urn:ngm:class:virtual-tourism
-  - urn:ngm:class:accessibility
 dependsOn:
   - urn:ngm:class:photogrammetry
   - urn:ngm:class:360-video

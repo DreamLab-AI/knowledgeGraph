@@ -94,10 +94,6 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:hardware-security-module",
-        "label": "Hardware Security Module"
-      },
-      {
         "id": "urn:ngm:class:fido-alliance",
         "label": "FIDO Alliance"
       },
@@ -279,7 +275,7 @@
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:asymmetric-cryptography",
+        "id": "urn:ngm:class:asymmetric-encryption",
         "label": "Asymmetric Key Cryptography"
       },
       {
@@ -343,8 +339,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [

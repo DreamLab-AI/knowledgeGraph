@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Model Optimisation and Performance is the body of post-training techniques, inference-time systems, and hardware-aware transformations that reduce the computational cost, memory footprint, and latency of neural networks\u2014particularly large language models (LLMs)\u2014without unacceptable degradation of...",
+  "definition": "Model optimisation and performance engineering is the set of techniques that make trained neural networks, above all large language models, cheaper and faster to run. It combines numerical compression (quantisation, pruning, distillation), memory-efficient attention and caching, batching and scheduling in serving systems, speculative generation, and hardware-aware kernels. Its aim is to meet latency, throughput, memory, energy and cost targets while keeping output quality within an agreed tolerance of the original model.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:mlops",
@@ -38,7 +38,7 @@
       "label": "Computational Efficiency"
     },
     {
-      "id": "urn:ngm:class:neural-network-quantisation",
+      "id": "urn:ngm:class:quantisation",
       "label": "Neural Network Compression"
     }
   ],
@@ -86,10 +86,6 @@
       {
         "id": "urn:ngm:class:flash-attention",
         "label": "FlashAttention"
-      },
-      {
-        "id": "urn:ngm:class:paged-attention",
-        "label": "PagedAttention"
       }
     ],
     "requires": [
@@ -116,14 +112,6 @@
       {
         "id": "urn:ngm:class:transformer-architecture",
         "label": "Transformer Architecture"
-      },
-      {
-        "id": "urn:ngm:class:calibration",
-        "label": "Calibration Dataset"
-      },
-      {
-        "id": "urn:ngm:class:cuda",
-        "label": "CUDA Runtime"
       }
     ],
     "enables": [
@@ -150,10 +138,6 @@
       {
         "id": "urn:ngm:class:cost-effective-llm-serving",
         "label": "Cost-Effective LLM Serving"
-      },
-      {
-        "id": "urn:ngm:class:low-latency",
-        "label": "Low-Latency APIs"
       }
     ],
     "dependsOn": [
@@ -250,20 +234,12 @@
         "label": "INT8 Arithmetic"
       },
       {
-        "id": "urn:ngm:class:tensor-core",
-        "label": "Tensor Cores"
-      },
-      {
         "id": "urn:ngm:class:neon-simd",
         "label": "NEON SIMD"
       },
       {
         "id": "urn:ngm:class:sme2",
         "label": "SME2"
-      },
-      {
-        "id": "urn:ngm:class:onnx",
-        "label": "ONNX Graph"
       }
     ],
     "supports": [
@@ -310,10 +286,6 @@
         "label": "OpenXLA"
       },
       {
-        "id": "urn:ngm:class:openxla",
-        "label": "OpenXLA"
-      },
-      {
         "id": "urn:ngm:class:khronos-nnapi",
         "label": "Khronos NNAPI"
       }
@@ -321,16 +293,12 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:transformers",
+        "id": "urn:ngm:class:transformer-architecture",
         "label": "Efficient Transformers"
       },
       {
         "id": "urn:ngm:class:hyperparameter-optimisation",
         "label": "Hyperparameter Optimisation"
-      },
-      {
-        "id": "urn:ngm:class:mlops",
-        "label": "MLOps"
       },
       {
         "id": "urn:ngm:class:neural-architecture-search",
@@ -339,10 +307,6 @@
       {
         "id": "urn:ngm:class:auto-ml",
         "label": "AutoML"
-      },
-      {
-        "id": "urn:ngm:class:transformers",
-        "label": "Efficient Transformers"
       }
     ]
   },
@@ -388,11 +352,6 @@
       "slug": "infrastructure"
     },
     {
-      "id": "urn:ngm:class:model-compression",
-      "label": "Model Compression",
-      "slug": "model-compression"
-    },
-    {
       "id": "urn:ngm:class:infra-computing-and-cloud",
       "label": "Computing and Cloud",
       "slug": "infra-computing-and-cloud"
@@ -401,16 +360,6 @@
       "id": "urn:ngm:class:infra-software-engineering",
       "label": "Software Engineering (Infrastructure)",
       "slug": "infra-software-engineering"
-    },
-    {
-      "id": "urn:ngm:class:model-optimization",
-      "label": "Model Optimization",
-      "slug": "model-optimization"
-    },
-    {
-      "id": "urn:ngm:class:model-deployment",
-      "label": "Model Deployment",
-      "slug": "model-deployment"
     }
   ],
   "inheritedRelations": {
@@ -542,12 +491,12 @@
         "label": "Feature Engineering"
       },
       {
-        "id": "urn:ngm:class:active-learning",
-        "label": "Active Learning"
+        "id": "urn:ngm:class:floating-point-arithmetic",
+        "label": "Floating-Point Arithmetic"
       },
       {
-        "id": "urn:ngm:class:gpu-compute",
-        "label": "GPU Compute"
+        "id": "urn:ngm:class:hardware-acceleration",
+        "label": "Hardware Acceleration"
       }
     ],
     "implements": [
@@ -648,17 +597,13 @@
         "label": "Association Rule Learning"
       },
       {
-        "id": "urn:ngm:class:data-governance",
-        "label": "Data Governance"
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
       }
     ],
     "uses": [
       {
         "id": "urn:ngm:class:ci-cd",
-        "label": "CI/CD"
-      },
-      {
-        "id": "urn:ngm:class:ci-cd-automation",
         "label": "CI/CD"
       },
       {
@@ -684,6 +629,10 @@
       {
         "id": "urn:ngm:class:workflow-orchestration",
         "label": "Workflow Orchestration"
+      },
+      {
+        "id": "urn:ngm:class:containerisation",
+        "label": "Containerisation"
       }
     ],
     "supports": [
@@ -722,8 +671,8 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -764,16 +713,16 @@
         "label": "Artificial Intelligence"
       },
       {
-        "id": "urn:ngm:class:model-optimization",
-        "label": "Model Optimization"
-      },
-      {
-        "id": "urn:ngm:class:model-deployment",
-        "label": "Model Deployment"
-      },
-      {
         "id": "urn:ngm:class:mlops",
         "label": "MLOps"
+      },
+      {
+        "id": "urn:ngm:class:model-compression",
+        "label": "Model Compression"
+      },
+      {
+        "id": "urn:ngm:class:model-optimization",
+        "label": "Model Optimization"
       }
     ],
     "relatedTo": [
@@ -1179,5 +1128,292 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/1498765.1498785"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2208.07339"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2211.10438"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2210.17323"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2306.00978"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2401.06118"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://github.com/ggml-org/ggml/blob/master/docs/gguf.md"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://www.opencompute.org/documents/ocp-microscaling-formats-mx-v1-0-spec-final-pdf"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2509.25149"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2402.17764"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1803.03635"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2301.00774"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2306.11695"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2305.11627"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2403.03853"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1503.02531"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1910.01108"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2002.10957"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2401.02385"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2106.09685"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2305.14314"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2310.18547"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1805.02867"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2205.14135"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2307.08691"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2407.08608"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2603.05451"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2309.06180"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://www.usenix.org/conference/osdi22/presentation/yu"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2403.02310"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2312.07104"
+    },
+    {
+      "id": "32",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2401.09670"
+    },
+    {
+      "id": "33",
+      "rel": "reference",
+      "resource": "https://github.com/vllm-project/vllm/releases"
+    },
+    {
+      "id": "34",
+      "rel": "reference",
+      "resource": "https://pytorch.org/blog/driving-the-future-of-open-source-ai-an-update-from-pytorch-foundation-projects/"
+    },
+    {
+      "id": "35",
+      "rel": "reference",
+      "resource": "https://github.com/NVIDIA/TensorRT-LLM"
+    },
+    {
+      "id": "36",
+      "rel": "reference",
+      "resource": "https://onnxruntime.ai/docs/performance/model-optimizations/graph-optimizations.html"
+    },
+    {
+      "id": "37",
+      "rel": "reference",
+      "resource": "https://onnxruntime.ai/docs/execution-providers/"
+    },
+    {
+      "id": "38",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2305.13245"
+    },
+    {
+      "id": "39",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2309.17453"
+    },
+    {
+      "id": "40",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2306.14048"
+    },
+    {
+      "id": "41",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2211.17192"
+    },
+    {
+      "id": "42",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2302.01318"
+    },
+    {
+      "id": "43",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2401.15077"
+    },
+    {
+      "id": "44",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2401.10774"
+    },
+    {
+      "id": "45",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1701.06538"
+    },
+    {
+      "id": "46",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2401.04088"
+    },
+    {
+      "id": "47",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2412.19437"
+    },
+    {
+      "id": "48",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1909.08053"
+    },
+    {
+      "id": "49",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2004.05150"
+    },
+    {
+      "id": "50",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2006.16236"
+    },
+    {
+      "id": "51",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2312.00752"
+    },
+    {
+      "id": "52",
+      "rel": "reference",
+      "resource": "https://github.com/ggml-org/llama.cpp"
+    },
+    {
+      "id": "53",
+      "rel": "reference",
+      "resource": "https://github.com/ml-explore/mlx"
+    },
+    {
+      "id": "54",
+      "rel": "reference",
+      "resource": "https://mlcommons.org/2026/04/mlperf-inference-v6-0-results/"
+    },
+    {
+      "id": "55",
+      "rel": "reference",
+      "resource": "https://mlcommons.org/2026/03/mlperf-inference-gpt-oss/"
+    },
+    {
+      "id": "56",
+      "rel": "reference",
+      "resource": "https://mlcommons.org/wp-content/uploads/2026/09/Supplemental-MLCommons-MLPerf-Inference-v6.1-1.pdf"
+    },
+    {
+      "id": "57",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    }
+  ]
 }

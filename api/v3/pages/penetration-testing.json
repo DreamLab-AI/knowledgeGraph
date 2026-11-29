@@ -110,10 +110,6 @@
       {
         "id": "urn:ngm:class:exploit-framework",
         "label": "Exploit Framework"
-      },
-      {
-        "id": "urn:ngm:class:network-analysis",
-        "label": "Network Protocol Analysis"
       }
     ],
     "supports": [],
@@ -157,10 +153,6 @@
       {
         "id": "urn:ngm:class:ethical-hacking",
         "label": "Ethical Hacking"
-      },
-      {
-        "id": "urn:ngm:class:zero-day-exploits",
-        "label": "Zero-Day Vulnerability"
       }
     ]
   },
@@ -340,8 +332,8 @@
         "label": "AI Governance and Ethics"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:gnss-spoofing",
@@ -386,8 +378,8 @@
         "label": "Firewall"
       },
       {
-        "id": "urn:ngm:class:intrusion-detection-system",
-        "label": "Intrusion Detection System"
+        "id": "urn:ngm:class:intrusion-detection",
+        "label": "Intrusion Detection"
       },
       {
         "id": "urn:ngm:class:differential-privacy",
@@ -398,8 +390,8 @@
         "label": "Federated Learning"
       },
       {
-        "id": "urn:ngm:class:secure-multi-party-computation",
-        "label": "Secure Multi-Party Computation"
+        "id": "urn:ngm:class:multi-party-computation",
+        "label": "Multi-Party Computation"
       }
     ],
     "supports": [
@@ -438,16 +430,12 @@
         "label": "NIST Cybersecurity Framework"
       },
       {
-        "id": "urn:ngm:class:iso-iec-27001",
-        "label": "ISO/IEC 27001"
-      },
-      {
         "id": "urn:ngm:class:iso-iec",
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -519,8 +507,8 @@
       "label": "Threat Surface Map"
     },
     {
-      "slug": "vulnerability-scanner",
-      "label": "Vulnerability Scanner"
+      "slug": "vulnerability-scanning",
+      "label": "Vulnerability Scanning"
     }
   ],
   "reviewBinding": {

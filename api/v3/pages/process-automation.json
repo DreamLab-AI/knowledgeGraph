@@ -100,8 +100,8 @@
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:software-development-process",
-        "label": "Software Development Process"
+        "id": "urn:ngm:class:software-development",
+        "label": "Software Development"
       },
       {
         "id": "urn:ngm:class:machine-learning",
@@ -227,7 +227,7 @@
         "label": "Intelligent Process Automation"
       },
       {
-        "id": "urn:ngm:class:multi-agent-systems",
+        "id": "urn:ngm:class:multi-agent-system",
         "label": "Multi-Agent Systems"
       },
       {
@@ -393,6 +393,10 @@
     {
       "slug": "control-algorithm",
       "label": "Control Algorithm"
+    },
+    {
+      "slug": "supervised-automation",
+      "label": "Supervised Automation"
     }
   ],
   "reviewBinding": {

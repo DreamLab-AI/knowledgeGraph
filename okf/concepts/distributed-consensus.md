@@ -19,8 +19,6 @@ enables:
   - urn:ngm:class:decentralised-trust
   - urn:ngm:class:state-machine-replication
   - urn:ngm:class:distributed-databases
-  - urn:ngm:class:state-machine-replication
-  - urn:ngm:class:distributed-databases
 implements:
   - urn:ngm:class:paxos
   - urn:ngm:class:raft

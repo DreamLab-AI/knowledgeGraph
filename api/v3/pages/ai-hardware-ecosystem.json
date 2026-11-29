@@ -39,10 +39,6 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:ai-hardware",
-        "label": "AI Hardware"
-      },
-      {
         "id": "urn:ngm:class:foundation-model",
         "label": "Foundation Model"
       },
@@ -97,12 +93,12 @@
   "inheritedRelations": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:field-programmable-gate-array",
-        "label": "Field-Programmable Gate Array"
+        "id": "urn:ngm:class:fpga",
+        "label": "FPGA"
       },
       {
-        "id": "urn:ngm:class:graphics-processing-unit",
-        "label": "Graphics Processing Unit"
+        "id": "urn:ngm:class:gpu",
+        "label": "GPU"
       },
       {
         "id": "urn:ngm:class:high-bandwidth-memory",
@@ -135,8 +131,8 @@
         "label": "Cooling System"
       },
       {
-        "id": "urn:ngm:class:semiconductor-fabrication",
-        "label": "Semiconductor Fabrication"
+        "id": "urn:ngm:class:semiconductor-manufacturing",
+        "label": "Semiconductor Manufacturing"
       },
       {
         "id": "urn:ngm:class:distributed-storage",
@@ -165,16 +161,16 @@
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:ai-inference",
-        "label": "AI Inference"
-      },
-      {
         "id": "urn:ngm:class:autonomous-robot",
         "label": "Autonomous Robot"
       },
       {
         "id": "urn:ngm:class:deep-learning",
         "label": "Deep Learning"
+      },
+      {
+        "id": "urn:ngm:class:inference",
+        "label": "Inference"
       },
       {
         "id": "urn:ngm:class:large-language-model",
@@ -305,6 +301,10 @@
       {
         "id": "urn:ngm:class:serverless-architecture",
         "label": "Serverless Computing"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -359,8 +359,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -383,8 +383,8 @@
         "label": "Distributed Computing"
       },
       {
-        "id": "urn:ngm:class:training",
-        "label": "Training"
+        "id": "urn:ngm:class:model-training",
+        "label": "Model Training"
       },
       {
         "id": "urn:ngm:class:cloud-infrastructure",

@@ -11,7 +11,7 @@ is-a:
   - urn:ngm:class:spatial-computing
 hasPart:
   - urn:ngm:class:open-xr
-  - urn:ngm:class:open-usd
+  - urn:ngm:class:universal-scene-description
   - urn:ngm:class:gl-tf-3-d-file-format
   - urn:ngm:class:web-xr-api
   - urn:ngm:class:avatar-standard

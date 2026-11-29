@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Question Answering (QA) is the NLP task of automatically generating accurate answers to natural language questions posed by users, either by extracting answers from text passages (extractive QA) or generating free-form responses (generative QA). QA systems employ reading comprehension models, retrieval-augmented generation, and knowledge reasoning to power applications including search engines, virtual assistants, and customer support.",
+  "definition": "Question answering (QA) is the natural language processing task of returning a direct answer to a question posed in ordinary language, rather than a ranked list of documents. Systems either extract an answer span from supplied text, generate a free-form response with a language model, or combine retrieval and generation. QA underpins search assistants, chatbots, enterprise knowledge tools and document understanding, and its benchmarks have driven much of modern NLP.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:natural-language-processing",
@@ -88,8 +88,8 @@
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
         "id": "urn:ngm:class:knowledge-graph",
@@ -133,16 +133,16 @@
   "inheritedRelations": {
     "hasPart": [
       {
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
+      },
+      {
         "id": "urn:ngm:class:coreference-resolution",
         "label": "Coreference Resolution"
       },
       {
         "id": "urn:ngm:class:machine-translation",
         "label": "Machine Translation"
-      },
-      {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
       },
       {
         "id": "urn:ngm:class:text-classification",
@@ -239,8 +239,8 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:knowledge-graphs",
-        "label": "Knowledge Graphs"
+        "id": "urn:ngm:class:knowledge-graph",
+        "label": "Knowledge Graph"
       },
       {
         "id": "urn:ngm:class:multimodal-ai-architecture-ai",
@@ -273,12 +273,8 @@
         "label": "Transfer Learning"
       },
       {
-        "id": "urn:ngm:class:transformer-architecture",
-        "label": "Transformer Architecture"
-      },
-      {
-        "id": "urn:ngm:class:word-embeddings",
-        "label": "Word Embeddings"
+        "id": "urn:ngm:class:word-embedding",
+        "label": "Word Embedding"
       }
     ],
     "relatedTo": [
@@ -352,6 +348,10 @@
       "label": "Benchmark Evaluation"
     },
     {
+      "slug": "bi-encoder",
+      "label": "Bi-Encoder"
+    },
+    {
       "slug": "cohere",
       "label": "Cohere"
     },
@@ -372,12 +372,24 @@
       "label": "Cross-Encoder Reranking"
     },
     {
+      "slug": "cross-encoder",
+      "label": "Cross-Encoder"
+    },
+    {
+      "slug": "cross-lingual-transfer",
+      "label": "Cross-Lingual Transfer"
+    },
+    {
       "slug": "customer-support",
       "label": "Customer Support"
     },
     {
       "slug": "dialogue-system",
       "label": "Dialogue System"
+    },
+    {
+      "slug": "helm",
+      "label": "HELM"
     },
     {
       "slug": "knowledge-graph",
@@ -392,13 +404,115 @@
       "label": "Large Language Model"
     },
     {
+      "slug": "ms-marco",
+      "label": "MS MARCO"
+    },
+    {
+      "slug": "neural-information-retrieval",
+      "label": "Neural Information Retrieval"
+    },
+    {
+      "slug": "parametric-knowledge",
+      "label": "Parametric Knowledge"
+    },
+    {
+      "slug": "rouge",
+      "label": "ROUGE"
+    },
+    {
+      "slug": "response-generation",
+      "label": "Response Generation"
+    },
+    {
+      "slug": "semantic-role-labelling",
+      "label": "Semantic Role Labelling"
+    },
+    {
       "slug": "semantic-search",
       "label": "Semantic Search"
+    },
+    {
+      "slug": "sentence-transformers",
+      "label": "Sentence Transformers"
+    },
+    {
+      "slug": "source-attribution",
+      "label": "Source Attribution"
+    },
+    {
+      "slug": "trec-deep-learning-track",
+      "label": "TREC Deep Learning Track"
+    },
+    {
+      "slug": "word-sense-disambiguation",
+      "label": "Word Sense Disambiguation"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://aaai.org/ai-magazine/the-ai-behind-watson-the-technical-article/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.ibm.com/history/watson-jeopardy"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1606.05250"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/1810.04805v2"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1806.03822"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1809.09600"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/Q19-1026/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2004.04906"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2005.11401"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2007.00398"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41586-025-09962-4"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.sciencedaily.com/releases/2026/03/260313002650.htm"
+    }
+  ]
 }

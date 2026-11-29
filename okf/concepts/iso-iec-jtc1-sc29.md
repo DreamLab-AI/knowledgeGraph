@@ -8,7 +8,7 @@ description: ISO/IEC JTC 1/SC 29 is the joint ISO and IEC subcommittee for codin
 maturity: mature
 quality: 0.8
 is-a:
-  - urn:ngm:class:standards-organization
+  - urn:ngm:class:standards-body
 enables:
   - urn:ngm:class:video-compression
   - urn:ngm:class:image-processing

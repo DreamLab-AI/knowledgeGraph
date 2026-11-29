@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Bayesian Optimisation is a sequential, sample-efficient strategy for optimising expensive black-box objective functions by constructing a probabilistic surrogate model \u2014 most commonly a Gaussian Process \u2014 over the function's input space, then using an acquisition function to select the next evaluation point by trading off exploration of uncertain regions against exploitation of known optima. The method accumulates knowledge about the objective between evaluations, making it uniquely valuable when each function evaluation is computationally or financially costly. It maintains a posterior distribution over the objective that quantifies uncertainty and guides convergence to a global optimum with far fewer evaluations than grid search or random search. Applications span hyperparameter tuning, neural architecture search, drug discovery, materials science, and robotics controller design.",
+  "definition": "Bayesian optimisation is a sequential strategy for finding the maximum or minimum of an expensive black-box function using few evaluations. It fits a probabilistic surrogate model, usually a Gaussian process, to the observations made so far, then uses an acquisition function to choose the next point by balancing exploration of uncertain regions against exploitation of promising ones. It is widely used for hyperparameter tuning, experiment design and autonomous laboratories.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:optimisation",
@@ -122,10 +122,6 @@
       {
         "id": "urn:ngm:class:self-driving-laboratory",
         "label": "Self-Driving Laboratory"
-      },
-      {
-        "id": "urn:ngm:class:automated-design",
-        "label": "Automated Experiment Design"
       },
       {
         "id": "urn:ngm:class:drug-discovery",
@@ -296,10 +292,6 @@
         "label": "Robotics"
       },
       {
-        "id": "urn:ngm:class:material-science",
-        "label": "Materials Science"
-      },
-      {
         "id": "urn:ngm:class:hyperparameter-tuning",
         "label": "Hyperparameter Tuning"
       },
@@ -351,10 +343,6 @@
       {
         "id": "urn:ngm:class:transfer-learning",
         "label": "Transfer Learning"
-      },
-      {
-        "id": "urn:ngm:class:exploration-exploitation-tradeoff",
-        "label": "Exploration-Exploitation Trade-off"
       },
       {
         "id": "urn:ngm:class:multi-fidelity-optimisation",
@@ -503,8 +491,8 @@
         "label": "Automatic Differentiation"
       },
       {
-        "id": "urn:ngm:class:computational-graph",
-        "label": "Computational Graph"
+        "id": "urn:ngm:class:computation-graph",
+        "label": "Computation Graph"
       },
       {
         "id": "urn:ngm:class:measure-theory",
@@ -575,8 +563,8 @@
         "label": "Information Theory"
       },
       {
-        "id": "urn:ngm:class:stochastic-processes",
-        "label": "Stochastic Processes"
+        "id": "urn:ngm:class:stochastic-process",
+        "label": "Stochastic Process"
       },
       {
         "id": "urn:ngm:class:data-pipeline",
@@ -669,6 +657,10 @@
         "label": "Association Rule Learning"
       },
       {
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
+      },
+      {
         "id": "urn:ngm:class:data-governance",
         "label": "Data Governance"
       },
@@ -683,10 +675,6 @@
       {
         "id": "urn:ngm:class:smart-grid",
         "label": "Smart Grid"
-      },
-      {
-        "id": "urn:ngm:class:supply-chain-optimisation",
-        "label": "Supply Chain Optimisation"
       }
     ],
     "uses": [
@@ -715,8 +703,8 @@
         "label": "Hamiltonian Monte Carlo"
       },
       {
-        "id": "urn:ngm:class:normalising-flows",
-        "label": "Normalising Flows"
+        "id": "urn:ngm:class:normalising-flow",
+        "label": "Normalising Flow"
       },
       {
         "id": "urn:ngm:class:particle-filter",
@@ -783,8 +771,8 @@
         "label": "UAI Conference"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -1068,8 +1056,20 @@
       "label": "Exploration Exploitation Tradeoff"
     },
     {
+      "slug": "laplace-approximation",
+      "label": "Laplace Approximation"
+    },
+    {
+      "slug": "marginal-likelihood",
+      "label": "Marginal Likelihood"
+    },
+    {
       "slug": "probabilistic-model",
       "label": "Probabilistic Model"
+    },
+    {
+      "slug": "statistical-decision-theory",
+      "label": "Statistical Decision Theory"
     },
     {
       "slug": "stochastic-process",
@@ -1080,5 +1080,157 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1012.2599"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1807.02811"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://bayesoptbook.com/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "http://gaussianprocess.org/gpml/"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1023/A:1008306431147"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/0912.3995"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1703.01968"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2006.05078"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1309.6835"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1910.01739"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1807.01774"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1206.2944"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://jmlr.org/papers/v13/bergstra12a.html"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1910.06403"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1907.10902"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://botorch.org/docs/introduction"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://changkun.de/bobook/en/bo/04-bo-in-practice.html"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://changkun.de/bobook/en/frontier/06-software-evaluation.html"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2402.03921"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2305.17535"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2505.23913v1"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://arxiv.org/pdf/2606.09664"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/2025.findings-emnlp.838.pdf"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://ar5iv.labs.arxiv.org/html/2609.36788"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1039/D4DD00115J"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1039/D5MH01984B"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1098/rsos.250646"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1039/D3DD00234A"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2410.00544"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1403.5607"
+    }
+  ]
 }

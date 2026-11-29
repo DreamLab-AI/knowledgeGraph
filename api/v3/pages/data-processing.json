@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Data Processing is the systematic application of operations \u2014 collection, validation, transformation, aggregation, enrichment, and storage \u2014 that convert raw, unstructured, or heterogeneous input data into organised, queryable, and semantically coherent representations suitable for analysis, machine learning, or real-time decision-making. It encompasses both batch and streaming paradigms, spanning ETL/ELT pipelines, in-memory computation frameworks, and edge preprocessing workflows that must balance throughput, latency, fault-tolerance, and data quality. Architecturally, data processing sits between raw data ingestion and higher-order analytical or AI workloads, acting as the foundational substrate for knowledge extraction, model training, and operational intelligence. Mature implementations employ declarative query languages, distributed execution engines, schema registries, and lineage tracking to ensure reproducibility and governance across the full data lifecycle.",
+  "definition": "Data processing is the set of operations that turns collected data into a form fit for use: acquiring, validating, cleaning, transforming, aggregating, enriching and storing it so that it can be queried, analysed, used to train models or acted on in real time. It spans batch and streaming execution, runs on single machines or distributed clusters, and sits between data ingestion and analytical or machine-learning workloads.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:data-management",
@@ -42,10 +42,6 @@
       {
         "id": "urn:ngm:class:batch-processing",
         "label": "Batch Processing"
-      },
-      {
-        "id": "urn:ngm:class:etl-pipeline",
-        "label": "ETL"
       }
     ],
     "requires": [
@@ -220,8 +216,8 @@
         "label": "Data Storage"
       },
       {
-        "id": "urn:ngm:class:database-system",
-        "label": "Database System"
+        "id": "urn:ngm:class:database",
+        "label": "Database"
       }
     ],
     "requires": [
@@ -280,16 +276,16 @@
         "label": "Distributed Collaboration"
       },
       {
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
+      },
+      {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
       },
       {
         "id": "urn:ngm:class:spatial-computing",
         "label": "Spatial Computing"
-      },
-      {
-        "id": "urn:ngm:class:autonomous-system",
-        "label": "Autonomous System"
       }
     ],
     "contrastsWith": [
@@ -336,6 +332,12 @@
         "label": "Digital Twin"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:ai-infrastructure",
@@ -376,8 +378,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -463,5 +465,87 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/362384.362685"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/76583.html"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://research.google/pubs/mapreduce-simplified-data-processing-on-large-clusters/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.usenix.org/conference/nsdi12/technical-sessions/presentation/zaharia"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://research.google/pubs/the-dataflow-model-a-practical-approach-to-balancing-correctness-latency-and-cost-in-massive-scale-unbounded-out-of-order-data-processing/"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://iceberg.apache.org/spec/"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://openlineage.io/"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2023/2854/oj"
+    },
+    {
+      "id": "10",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://flink.apache.org/2025/03/24/apache-flink-2.0.0-a-new-era-of-real-time-data-processing/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://flink.apache.org/2025/07/31/apache-flink-2.1.0-ushers-in-a-new-era-of-unified-real-time-data--ai-with-comprehensive-upgrades/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://spark.apache.org/releases/spark-release-4-0-0.html"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://spark.apache.org/news/"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://opensource.googleblog.com/2025/09/apache-iceberg-110-maturing-the-v3-spec-the-rest-api-and-google-contributions.html"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://fluss.apache.org/blog/releases/0.8/"
+    }
+  ]
 }

@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Visual odometry (VO) is a technique for incrementally estimating the six-degree-of-freedom pose (position and orientation) of a camera-equipped agent by detecting and tracking salient features across consecutive image frames and computing the relative camera motion between them via geometric constraints such as the essential or fundamental matrix. It provides ego-motion estimation without relying on GPS, wheel encoders, or external beacons, making it applicable in GPS-denied environments such as indoor spaces, underground tunnels, and planetary surfaces. Scale ambiguity in monocular configurations is resolved by stereo baselines or depth cameras; drift is bounded by fusing inertial measurements (visual-inertial odometry) or by applying loop-closure detection within a full SLAM pipeline.",
+  "definition": "Visual odometry is the incremental estimation of a camera's six-degree-of-freedom pose, and so the motion of the platform carrying it, from the sequence of images it captures. It tracks features or pixel intensities between frames and recovers relative motion from multi-view geometry, without GPS, wheel encoders or external beacons. It is the front end of most visual SLAM systems and is used wherever satellite positioning is unavailable or unreliable.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-technique",
@@ -86,14 +86,6 @@
       {
         "id": "urn:ngm:class:localisation",
         "label": "GPS Localisation"
-      },
-      {
-        "id": "urn:ngm:class:odometry",
-        "label": "Lidar Odometry"
-      },
-      {
-        "id": "urn:ngm:class:localisation",
-        "label": "GPS Localisation"
       }
     ],
     "bridgesTo": [
@@ -104,10 +96,6 @@
       {
         "id": "urn:ngm:class:mixed-reality",
         "label": "Mixed Reality"
-      },
-      {
-        "id": "urn:ngm:class:autonomous-vehicle",
-        "label": "Autonomous Vehicles"
       },
       {
         "id": "urn:ngm:class:autonomous-vehicle",
@@ -176,10 +164,6 @@
       {
         "id": "urn:ngm:class:factor-graph-optimisation",
         "label": "Factor Graph Optimisation"
-      },
-      {
-        "id": "urn:ngm:class:visual-place-recognition",
-        "label": "Place Recognition"
       }
     ]
   },
@@ -290,10 +274,6 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
       },
@@ -330,8 +310,8 @@
       "label": "Navigation"
     },
     {
-      "slug": "slam",
-      "label": "SLAM"
+      "slug": "simultaneous-localisation-and-mapping",
+      "label": "simultaneous localisation and mapping"
     },
     {
       "slug": "spatial-anchor",
@@ -342,13 +322,125 @@
       "label": "Topological Map"
     },
     {
-      "slug": "topological-map",
-      "label": "Topological Map"
+      "slug": "tracking",
+      "label": "Tracking"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/CVPR.2004.1315094"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://robotics.jpl.nasa.gov/media/documents/vo_ras.pdf"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1002/rob.20184"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1607.02565"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2007.11898"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1708.03852"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1712.07629"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2108.10869"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2208.04726"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2605.03678"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "http://www.cvlibs.net/datasets/kitti/eval_odometry.php"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1177/0278364915620033"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2412.12392"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2503.11651"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2507.13145"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://openaccess.thecvf.com/content/CVPR2025/papers/Lai_ZeroVO_Visual_Odometry_with_Minimal_Assumptions_CVPR_2025_paper.pdf"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://openaccess.thecvf.com/content/ICCV2025W/NeVi/papers/Guan_DEIO_Deep_Event_Inertial_Odometry_ICCVW_2025_paper.pdf"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://openaccess.thecvf.com/content/CVPR2025/papers/Zhao_Tartan_IMU_A_Light_Foundation_Model_for_Inertial_Positioning_in_CVPR_2025_paper.pdf"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://rpg.ifi.uzh.ch/research_vo.html"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2607.06023"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2608.18632"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://openaccess.thecvf.com/content/ICCV2025/papers/Krishnan_Benchmarking_Egocentric_Visual-Inertial_SLAM_at_City_Scale_ICCV_2025_paper.pdf"
+    }
+  ]
 }

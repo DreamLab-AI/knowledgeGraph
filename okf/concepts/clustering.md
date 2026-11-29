@@ -4,7 +4,7 @@ type: Class
 title: Clustering
 resource: urn:ngm:class:clustering
 domain: machine-learning
-description: Clustering is an unsupervised machine learning task that partitions a set of objects into groups, or clusters, such that objects within a group are more similar to one another than to those in other groups, according to a chosen distance or similarity metric. Unlike classification it operates without predefined labels, discovering latent structure directly from the data. Algorithms differ in their
+description: Clustering is the [[Unsupervised Learning]] task of partitioning a set of objects into groups, called clusters, so that members of a group are more similar to one another than to members of other groups under a chosen [[Distance Metric]] or [[Similarity Function]]. It needs no labelled examples and is used to explore data, segment populations, compress or summarise collections, and detect outliers
 maturity: mature
 quality: 0.9
 is-a:
@@ -87,7 +87,6 @@ partOf:
   - urn:ngm:class:unsupervised-learning
 relatedTo:
   - urn:ngm:class:graph-analytics
-  - urn:ngm:class:data-mining
   - urn:ngm:class:natural-language-processing
   - urn:ngm:class:bioinformatics
   - urn:ngm:class:self-supervised-learning
@@ -98,9 +97,9 @@ relatedTo:
   - urn:ngm:class:bayesian-nonparametrics
   - urn:ngm:class:information-theory
   - urn:ngm:class:combinatorial-optimisation
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T22:00:00Z"}
 ---
 
 # Clustering
 
-Clustering is an unsupervised machine learning task that partitions a set of objects into groups, or clusters, such that objects within a group are more similar to one another than to those in other groups, according to a chosen distance or similarity metric. Unlike classification it operates without predefined labels, discovering latent structure directly from the data. Algorithms differ in their cluster model, ranging from centroid-based and density-based to hierarchical and probabilistic approaches. Clustering is widely used for exploratory analysis, segmentation, anomaly detection, and as a preprocessing step for downstream learning.
+Clustering is the [[Unsupervised Learning]] task of partitioning a set of objects into groups, called clusters, so that members of a group are more similar to one another than to members of other groups under a chosen [[Distance Metric]] or [[Similarity Function]]. It needs no labelled examples and is used to explore data, segment populations, compress or summarise collections, and detect outliers. Methods differ in what they take a cluster to be: a centroid, a density peak, a graph community or a probabilistic component.

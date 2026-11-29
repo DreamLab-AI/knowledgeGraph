@@ -9,7 +9,6 @@ maturity: established
 quality: 0.72
 is-a:
   - urn:ngm:class:robo-navigation-and-planning
-  - urn:ngm:class:autonomous-systems-domain
 hasPart:
   - urn:ngm:class:stigmergy
   - urn:ngm:class:self-organisation
@@ -22,12 +21,12 @@ enables:
   - urn:ngm:class:collective-intelligence
   - urn:ngm:class:ant-colony-optimisation
 dependsOn:
-  - urn:ngm:class:multi-agent-systems
+  - urn:ngm:class:multi-agent-system
   - urn:ngm:class:inter-agent-communication
 contrastsWith:
-  - urn:ngm:class:centralised-control
+  - urn:ngm:class:centralised-governance
 bridgesTo:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:decentralized-swarm-control
   - urn:ngm:class:machine-learning
 uses:

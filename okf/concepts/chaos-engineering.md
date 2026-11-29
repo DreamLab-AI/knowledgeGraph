@@ -31,7 +31,7 @@ uses:
   - urn:ngm:class:fault-injection
 supports:
   - urn:ngm:class:resilient-architecture
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
 partOf:
   - urn:ngm:class:resilience-engineering
 relatedTo:

@@ -36,10 +36,6 @@
         "label": "Colour Reference Chart"
       },
       {
-        "id": "urn:ngm:class:resolution-target",
-        "label": "Resolution Target"
-      },
-      {
         "id": "urn:ngm:class:grey-scale-step-wedge",
         "label": "Grey-Scale Step Wedge"
       }
@@ -70,10 +66,6 @@
       {
         "id": "urn:ngm:class:optical-system-accuracy",
         "label": "Optical System Accuracy"
-      },
-      {
-        "id": "urn:ngm:class:camera-calibration",
-        "label": "Camera Intrinsic Calibration"
       },
       {
         "id": "urn:ngm:class:stereo-camera-calibration",
@@ -111,10 +103,6 @@
       {
         "id": "urn:ngm:class:checkerboard-pattern",
         "label": "Checkerboard Pattern"
-      },
-      {
-        "id": "urn:ngm:class:visual-marker",
-        "label": "ArUco Marker"
       },
       {
         "id": "urn:ngm:class:visual-marker",
@@ -161,21 +149,9 @@
       {
         "id": "urn:ngm:class:camera-calibration",
         "label": "Camera Calibration Workflow"
-      },
-      {
-        "id": "urn:ngm:class:camera-calibration",
-        "label": "Camera Calibration Workflow"
       }
     ],
     "relatedTo": [
-      {
-        "id": "urn:ngm:class:transfer-function",
-        "label": "Modulation Transfer Function"
-      },
-      {
-        "id": "urn:ngm:class:sensor-calibration",
-        "label": "Depth Sensor Calibration"
-      },
       {
         "id": "urn:ngm:class:transfer-function",
         "label": "Modulation Transfer Function"
@@ -308,8 +284,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",

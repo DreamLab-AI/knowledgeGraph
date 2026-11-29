@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A neural network architecture based solely on self-attention mechanisms, dispensing with recurrence and convolutions entirely, enabling parallel sequence processing and underpinning modern large language models and multimodal AI systems.",
+  "definition": "The Transformer is a neural network architecture for sequence data that replaces recurrence and convolution with stacked layers of self-attention and position-wise feed-forward networks. Introduced in 2017 for machine translation, it processes all positions of a sequence in parallel, which suits GPU hardware and scales to very large models. It is the basis of nearly all large language models and of many vision, speech, protein and multimodal systems.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-model-architecture",
@@ -50,6 +50,26 @@
       {
         "id": "urn:ngm:class:layer-normalisation",
         "label": "Layer Normalisation"
+      },
+      {
+        "id": "urn:ngm:class:self-attention",
+        "label": "Self Attention"
+      },
+      {
+        "id": "urn:ngm:class:kv-cache",
+        "label": "KV Cache"
+      },
+      {
+        "id": "urn:ngm:class:mixture-of-experts",
+        "label": "Mixture of Experts"
+      },
+      {
+        "id": "urn:ngm:class:residual-connection",
+        "label": "Residual Connection"
+      },
+      {
+        "id": "urn:ngm:class:token-embedding",
+        "label": "Token Embedding"
       }
     ],
     "requires": [
@@ -60,6 +80,34 @@
       {
         "id": "urn:ngm:class:gpu-computing",
         "label": "GPU Accelerated Computing"
+      },
+      {
+        "id": "urn:ngm:class:attention-mechanism",
+        "label": "Attention Mechanism"
+      },
+      {
+        "id": "urn:ngm:class:gradient-descent",
+        "label": "Gradient Descent"
+      },
+      {
+        "id": "urn:ngm:class:embedding-layer",
+        "label": "Embedding Layer"
+      },
+      {
+        "id": "urn:ngm:class:gpu-compute",
+        "label": "GPU Compute"
+      },
+      {
+        "id": "urn:ngm:class:backpropagation",
+        "label": "Backpropagation"
+      },
+      {
+        "id": "urn:ngm:class:tokenization",
+        "label": "Tokenization"
+      },
+      {
+        "id": "urn:ngm:class:training-data",
+        "label": "Training Data"
       }
     ],
     "enables": [
@@ -78,10 +126,108 @@
       {
         "id": "urn:ngm:class:multimodal-ai-architecture-learning",
         "label": "Multimodal Learning"
+      },
+      {
+        "id": "urn:ngm:class:foundation-model",
+        "label": "Foundation Model"
+      },
+      {
+        "id": "urn:ngm:class:bert",
+        "label": "BERT"
+      },
+      {
+        "id": "urn:ngm:class:gpt",
+        "label": "GPT"
+      },
+      {
+        "id": "urn:ngm:class:in-context-learning",
+        "label": "In-Context Learning"
+      },
+      {
+        "id": "urn:ngm:class:protein-structure-prediction",
+        "label": "Protein Structure Prediction"
+      },
+      {
+        "id": "urn:ngm:class:vision-transformer",
+        "label": "Vision Transformer"
+      },
+      {
+        "id": "urn:ngm:class:code-generation",
+        "label": "Code Generation"
+      },
+      {
+        "id": "urn:ngm:class:machine-translation",
+        "label": "Machine Translation"
+      },
+      {
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
+      },
+      {
+        "id": "urn:ngm:class:text-generation",
+        "label": "Text Generation"
       }
     ],
-    "dependsOn": [],
-    "implements": [],
+    "dependsOn": [
+      {
+        "id": "urn:ngm:class:linear-algebra",
+        "label": "Linear Algebra"
+      },
+      {
+        "id": "urn:ngm:class:information-theory",
+        "label": "Information Theory"
+      },
+      {
+        "id": "urn:ngm:class:softmax-function",
+        "label": "Softmax"
+      },
+      {
+        "id": "urn:ngm:class:backpropagation",
+        "label": "Backpropagation"
+      },
+      {
+        "id": "urn:ngm:class:cuda",
+        "label": "CUDA"
+      },
+      {
+        "id": "urn:ngm:class:transformer-training-infrastructure",
+        "label": "Transformer Training Infrastructure"
+      }
+    ],
+    "implements": [
+      {
+        "id": "urn:ngm:class:flash-attention",
+        "label": "Flash Attention"
+      },
+      {
+        "id": "urn:ngm:class:grouped-query-attention",
+        "label": "Grouped Query Attention"
+      },
+      {
+        "id": "urn:ngm:class:rmsnorm",
+        "label": "RMSNorm"
+      },
+      {
+        "id": "urn:ngm:class:swi-glu",
+        "label": "SwiGLU"
+      },
+      {
+        "id": "urn:ngm:class:scaled-dot-product-attention",
+        "label": "Scaled Dot Product Attention"
+      },
+      {
+        "id": "urn:ngm:class:sparse-mixture-of-experts",
+        "label": "Sparse Mixture of Experts"
+      },
+      {
+        "id": "urn:ngm:class:rope",
+        "label": "RoPE"
+      },
+      {
+        "id": "urn:ngm:class:rotary-position-embedding",
+        "label": "Rotary Position Embedding"
+      }
+    ],
     "contrastsWith": [
       {
         "id": "urn:ngm:class:recurrent-neural-network",
@@ -94,12 +240,28 @@
       {
         "id": "urn:ngm:class:state-space-model",
         "label": "State Space Model"
+      },
+      {
+        "id": "urn:ngm:class:lstm",
+        "label": "LSTM"
+      },
+      {
+        "id": "urn:ngm:class:mamba",
+        "label": "Mamba"
+      },
+      {
+        "id": "urn:ngm:class:rwkv",
+        "label": "RWKV"
       }
     ],
     "bridgesTo": [
       {
         "id": "urn:ngm:class:ai-agent",
         "label": "AI Agent"
+      },
+      {
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
       }
     ],
     "uses": [
@@ -114,6 +276,38 @@
       {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
+      },
+      {
+        "id": "urn:ngm:class:self-supervised-learning",
+        "label": "Self-Supervised Learning"
+      },
+      {
+        "id": "urn:ngm:class:tokenization",
+        "label": "Tokenisation"
+      },
+      {
+        "id": "urn:ngm:class:adam-optimiser",
+        "label": "Adam Optimizer"
+      },
+      {
+        "id": "urn:ngm:class:layer-normalisation",
+        "label": "Layer Normalisation"
+      },
+      {
+        "id": "urn:ngm:class:attention-mechanism",
+        "label": "Attention Mechanism"
+      },
+      {
+        "id": "urn:ngm:class:dropout",
+        "label": "Dropout"
+      },
+      {
+        "id": "urn:ngm:class:mixed-precision-training",
+        "label": "Mixed Precision Training"
+      },
+      {
+        "id": "urn:ngm:class:byte-pair-encoding",
+        "label": "Byte Pair Encoding"
       }
     ],
     "supports": [
@@ -122,15 +316,56 @@
         "label": "Computer Vision"
       },
       {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       },
       {
         "id": "urn:ngm:class:protein-structure-prediction",
         "label": "Protein Structure Prediction"
+      },
+      {
+        "id": "urn:ngm:class:audio-processing",
+        "label": "Audio Processing"
+      },
+      {
+        "id": "urn:ngm:class:drug-discovery",
+        "label": "Drug Discovery"
+      },
+      {
+        "id": "urn:ngm:class:natural-language-processing",
+        "label": "Natural Language Processing"
+      },
+      {
+        "id": "urn:ngm:class:reinforcement-learning",
+        "label": "Reinforcement Learning"
+      },
+      {
+        "id": "urn:ngm:class:time-series-forecasting",
+        "label": "Time Series Forecasting"
       }
     ],
-    "standardizedBy": [],
+    "standardizedBy": [
+      {
+        "id": "urn:ngm:class:iso-iec-22989-2022",
+        "label": "ISO/IEC 22989"
+      },
+      {
+        "id": "urn:ngm:class:nist-ai-600-1",
+        "label": "NIST AI 600-1"
+      },
+      {
+        "id": "urn:ngm:class:jax",
+        "label": "JAX"
+      },
+      {
+        "id": "urn:ngm:class:onnx",
+        "label": "ONNX"
+      },
+      {
+        "id": "urn:ngm:class:py-torch",
+        "label": "PyTorch"
+      }
+    ],
     "partOf": [],
     "relatedTo": [
       {
@@ -148,6 +383,74 @@
       {
         "id": "urn:ngm:class:retrieval-augmented-generation",
         "label": "Retrieval-Augmented Generation"
+      },
+      {
+        "id": "urn:ngm:class:foundation-model",
+        "label": "Foundation Model"
+      },
+      {
+        "id": "urn:ngm:class:large-language-model",
+        "label": "Large Language Model"
+      },
+      {
+        "id": "urn:ngm:class:attention-mechanism",
+        "label": "Attention Mechanism"
+      },
+      {
+        "id": "urn:ngm:class:self-attention",
+        "label": "Self Attention"
+      },
+      {
+        "id": "urn:ngm:class:neural-scaling-law",
+        "label": "Neural Scaling Law"
+      },
+      {
+        "id": "urn:ngm:class:neural-network",
+        "label": "Neural Network"
+      },
+      {
+        "id": "urn:ngm:class:deep-learning",
+        "label": "Deep Learning"
+      },
+      {
+        "id": "urn:ngm:class:sequence-modelling",
+        "label": "Sequence Modelling"
+      },
+      {
+        "id": "urn:ngm:class:whisper",
+        "label": "Whisper"
+      },
+      {
+        "id": "urn:ngm:class:claude",
+        "label": "Claude"
+      },
+      {
+        "id": "urn:ngm:class:gemini-multimodal-language-model",
+        "label": "Gemini Multimodal Language Model"
+      },
+      {
+        "id": "urn:ngm:class:meta-llama-model-family",
+        "label": "Meta Llama Model Family"
+      },
+      {
+        "id": "urn:ngm:class:mistral",
+        "label": "Mistral"
+      },
+      {
+        "id": "urn:ngm:class:t5",
+        "label": "T5"
+      },
+      {
+        "id": "urn:ngm:class:meta-llama-model-family",
+        "label": "LLaMA"
+      },
+      {
+        "id": "urn:ngm:class:vit",
+        "label": "ViT"
+      },
+      {
+        "id": "urn:ngm:class:alphafold",
+        "label": "AlphaFold"
       }
     ]
   },
@@ -178,10 +481,6 @@
         "label": "Diffusion Model"
       },
       {
-        "id": "urn:ngm:class:mixture-of-experts",
-        "label": "Mixture of Experts"
-      },
-      {
         "id": "urn:ngm:class:recurrent-neural-network",
         "label": "Recurrent Neural Network"
       },
@@ -196,6 +495,10 @@
       {
         "id": "urn:ngm:class:computer-vision",
         "label": "Computer Vision"
+      },
+      {
+        "id": "urn:ngm:class:deep-learning",
+        "label": "Deep Learning"
       }
     ],
     "requires": [
@@ -206,10 +509,6 @@
       {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
-      },
-      {
-        "id": "urn:ngm:class:training-data",
-        "label": "Training Data"
       }
     ],
     "enables": [
@@ -262,22 +561,6 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:attention-mechanism",
-        "label": "Attention Mechanism"
-      },
-      {
-        "id": "urn:ngm:class:deep-learning",
-        "label": "Deep Learning"
-      },
-      {
-        "id": "urn:ngm:class:large-language-model",
-        "label": "Large Language Model"
-      },
-      {
-        "id": "urn:ngm:class:neural-network",
-        "label": "Neural Network"
-      },
-      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
       },
@@ -307,6 +590,410 @@
     {
       "slug": "lightning-and-similar-l2",
       "label": "Lightning and Similar L2"
+    },
+    {
+      "slug": "aigrounded-domain",
+      "label": "AIGroundedDomain"
+    },
+    {
+      "slug": "foundation-model",
+      "label": "Foundation Model"
+    },
+    {
+      "slug": "hugging-face",
+      "label": "Hugging Face"
+    },
+    {
+      "slug": "iso-iec-22989",
+      "label": "ISO/IEC 22989"
+    },
+    {
+      "slug": "large-language-model",
+      "label": "Large Language Model"
+    },
+    {
+      "slug": "nist-ai-600-1",
+      "label": "NIST AI 600-1"
+    },
+    {
+      "slug": "py-torch",
+      "label": "PyTorch"
+    },
+    {
+      "slug": "tensor-flow",
+      "label": "TensorFlow"
+    },
+    {
+      "slug": "vaswani-et-al-2017",
+      "label": "Vaswani et al. 2017"
+    },
+    {
+      "slug": "attention-mechanism",
+      "label": "Attention Mechanism"
+    },
+    {
+      "slug": "bert",
+      "label": "BERT"
+    },
+    {
+      "slug": "convolutional-neural-network",
+      "label": "Convolutional Neural Network"
+    },
+    {
+      "slug": "eu-ai-act",
+      "label": "EU AI Act"
+    },
+    {
+      "slug": "gpt",
+      "label": "GPT"
+    },
+    {
+      "slug": "recurrent-neural-network",
+      "label": "Recurrent Neural Network"
+    },
+    {
+      "slug": "self-attention",
+      "label": "Self Attention"
+    },
+    {
+      "slug": "adam-optimiser",
+      "label": "Adam Optimizer"
+    },
+    {
+      "slug": "aiarchitecture-domain",
+      "label": "AIArchitectureDomain"
+    },
+    {
+      "slug": "alpha-fold",
+      "label": "AlphaFold"
+    },
+    {
+      "slug": "alpha-fold-2",
+      "label": "AlphaFold 2"
+    },
+    {
+      "slug": "audio-processing",
+      "label": "Audio Processing"
+    },
+    {
+      "slug": "bloom",
+      "label": "BLOOM"
+    },
+    {
+      "slug": "cuda",
+      "label": "CUDA"
+    },
+    {
+      "slug": "de-berta",
+      "label": "DeBERTa"
+    },
+    {
+      "slug": "deep-learning",
+      "label": "DeepLearningDomain"
+    },
+    {
+      "slug": "drug-discovery",
+      "label": "Drug Discovery"
+    },
+    {
+      "slug": "embedding-layer",
+      "label": "Embedding Layer"
+    },
+    {
+      "slug": "falcon",
+      "label": "Falcon"
+    },
+    {
+      "slug": "flash-attention",
+      "label": "Flash Attention"
+    },
+    {
+      "slug": "gemma",
+      "label": "Gemma"
+    },
+    {
+      "slug": "google-brain",
+      "label": "Google Brain"
+    },
+    {
+      "slug": "gpt-neo-x",
+      "label": "GPT-NeoX"
+    },
+    {
+      "slug": "gpu-compute",
+      "label": "GPU Compute"
+    },
+    {
+      "slug": "grouped-query-attention",
+      "label": "Grouped Query Attention"
+    },
+    {
+      "slug": "inference-layer",
+      "label": "InferenceLayer"
+    },
+    {
+      "slug": "information-theory",
+      "label": "Information Theory"
+    },
+    {
+      "slug": "jax",
+      "label": "JAX"
+    },
+    {
+      "slug": "kv-cache",
+      "label": "KV Cache"
+    },
+    {
+      "slug": "layer-normalization",
+      "label": "Layer Normalization"
+    },
+    {
+      "slug": "linear-algebra",
+      "label": "Linear Algebra"
+    },
+    {
+      "slug": "lla-ma-2",
+      "label": "LLaMA 2"
+    },
+    {
+      "slug": "lstm",
+      "label": "LSTM"
+    },
+    {
+      "slug": "mamba",
+      "label": "Mamba"
+    },
+    {
+      "slug": "model-architecture-layer",
+      "label": "ModelArchitectureLayer"
+    },
+    {
+      "slug": "multimodal-learning",
+      "label": "Multimodal Learning"
+    },
+    {
+      "slug": "natural-language-processing",
+      "label": "NaturalLanguageProcessingDomain"
+    },
+    {
+      "slug": "onnx",
+      "label": "ONNX"
+    },
+    {
+      "slug": "pa-lm",
+      "label": "PaLM"
+    },
+    {
+      "slug": "pa-lm-2",
+      "label": "PaLM 2"
+    },
+    {
+      "slug": "phi",
+      "label": "Phi"
+    },
+    {
+      "slug": "protein-structure-prediction",
+      "label": "Protein Structure Prediction"
+    },
+    {
+      "slug": "qwen",
+      "label": "Qwen"
+    },
+    {
+      "slug": "retrieval-augmented-generation",
+      "label": "Retrieval-Augmented Generation"
+    },
+    {
+      "slug": "rmsnorm",
+      "label": "RMSNorm"
+    },
+    {
+      "slug": "ro-pe",
+      "label": "RoPE"
+    },
+    {
+      "slug": "rwkv",
+      "label": "RWKV"
+    },
+    {
+      "slug": "sequence-modelling",
+      "label": "Sequence Modelling"
+    },
+    {
+      "slug": "softmax",
+      "label": "Softmax"
+    },
+    {
+      "slug": "state-space-models",
+      "label": "State Space Models"
+    },
+    {
+      "slug": "swi-glu",
+      "label": "SwiGLU"
+    },
+    {
+      "slug": "training-infrastructure-layer",
+      "label": "TrainingInfrastructureLayer"
+    },
+    {
+      "slug": "transformer-training-infrastructure",
+      "label": "Transformer Training Infrastructure"
+    },
+    {
+      "slug": "vi-t",
+      "label": "ViT"
+    },
+    {
+      "slug": "vision-transformer",
+      "label": "Vision Transformer"
+    },
+    {
+      "slug": "whisper",
+      "label": "Whisper"
+    },
+    {
+      "slug": "agent",
+      "label": "Agents"
+    },
+    {
+      "slug": "ai-risks",
+      "label": "AI Risks"
+    },
+    {
+      "slug": "ai-safety",
+      "label": "AI Safety"
+    },
+    {
+      "slug": "backpropagation",
+      "label": "Backpropagation"
+    },
+    {
+      "slug": "bart",
+      "label": "BART"
+    },
+    {
+      "slug": "claude",
+      "label": "Claude"
+    },
+    {
+      "slug": "code-generation",
+      "label": "Code Generation"
+    },
+    {
+      "slug": "computer-vision",
+      "label": "Computer Vision"
+    },
+    {
+      "slug": "dall-e",
+      "label": "DALL-E"
+    },
+    {
+      "slug": "dropout",
+      "label": "Dropout"
+    },
+    {
+      "slug": "feed-forward-network",
+      "label": "Feed-Forward Network"
+    },
+    {
+      "slug": "foundation-models",
+      "label": "Foundation Models"
+    },
+    {
+      "slug": "gemini",
+      "label": "Gemini"
+    },
+    {
+      "slug": "gpt-3",
+      "label": "GPT 3"
+    },
+    {
+      "slug": "gradient-descent",
+      "label": "Gradient Descent"
+    },
+    {
+      "slug": "lla-ma",
+      "label": "LLaMA"
+    },
+    {
+      "slug": "m-t5",
+      "label": "mT5"
+    },
+    {
+      "slug": "machine-translation",
+      "label": "Machine Translation"
+    },
+    {
+      "slug": "mistral",
+      "label": "Mistral"
+    },
+    {
+      "slug": "mixed-precision-training",
+      "label": "Mixed Precision Training"
+    },
+    {
+      "slug": "mixtral",
+      "label": "Mixtral"
+    },
+    {
+      "slug": "mixture-of-experts",
+      "label": "Mixture of Experts"
+    },
+    {
+      "slug": "multi-head-attention",
+      "label": "Multi-Head Attention"
+    },
+    {
+      "slug": "neural-network",
+      "label": "Neural Network"
+    },
+    {
+      "slug": "positional-encoding",
+      "label": "Positional Encoding"
+    },
+    {
+      "slug": "reinforcement-learning",
+      "label": "Reinforcement Learning"
+    },
+    {
+      "slug": "residual-connection",
+      "label": "Residual Connection"
+    },
+    {
+      "slug": "ro-berta",
+      "label": "RoBERTa"
+    },
+    {
+      "slug": "scaled-dot-product-attention",
+      "label": "Scaled Dot Product Attention"
+    },
+    {
+      "slug": "sparse-mixture-of-experts",
+      "label": "Sparse Mixture of Experts"
+    },
+    {
+      "slug": "automatic-speech-recognition",
+      "label": "Automatic Speech Recognition"
+    },
+    {
+      "slug": "t5",
+      "label": "T5"
+    },
+    {
+      "slug": "text-generation",
+      "label": "Text Generation"
+    },
+    {
+      "slug": "time-series-forecasting",
+      "label": "Time Series Forecasting"
+    },
+    {
+      "slug": "tokenization",
+      "label": "Tokenization"
+    },
+    {
+      "slug": "training-data",
+      "label": "Training Data"
     }
   ],
   "backlinks": [
@@ -319,16 +1006,24 @@
       "label": "ADE20K"
     },
     {
+      "slug": "ai-applications",
+      "label": "AI Applications"
+    },
+    {
+      "slug": "ai-art-generation",
+      "label": "AI Art Generation"
+    },
+    {
       "slug": "ai-companies",
       "label": "AI Companies"
     },
     {
-      "slug": "ai-ecosystem",
-      "label": "AI Ecosystem"
+      "slug": "ai-development",
+      "label": "AI Development"
     },
     {
-      "slug": "ai-model-development",
-      "label": "AI Model Development"
+      "slug": "ai-ecosystem",
+      "label": "AI Ecosystem"
     },
     {
       "slug": "ai-model-inference-engine",
@@ -345,6 +1040,18 @@
     {
       "slug": "ai-system",
       "label": "AI System"
+    },
+    {
+      "slug": "ai-upscaling-and-super-resolution",
+      "label": "AI Upscaling and Super-Resolution"
+    },
+    {
+      "slug": "ai-video",
+      "label": "AI Video"
+    },
+    {
+      "slug": "acoustic-model",
+      "label": "Acoustic Model"
     },
     {
       "slug": "action-recognition",
@@ -371,12 +1078,12 @@
       "label": "Affective Computing"
     },
     {
-      "slug": "agentic-rag",
-      "label": "Agentic RAG"
+      "slug": "agent",
+      "label": "Agent"
     },
     {
-      "slug": "agents",
-      "label": "Agents"
+      "slug": "agentic-rag",
+      "label": "Agentic RAG"
     },
     {
       "slug": "algorithm-layer",
@@ -415,8 +1122,8 @@
       "label": "Artificial Intelligence Research"
     },
     {
-      "slug": "attention-mechanisms",
-      "label": "Attention Mechanisms"
+      "slug": "attention-mechanism",
+      "label": "Attention Mechanism"
     },
     {
       "slug": "attention-weight",
@@ -429,6 +1136,10 @@
     {
       "slug": "audio-processing",
       "label": "Audio Processing"
+    },
+    {
+      "slug": "audio-synthesis",
+      "label": "Audio Synthesis"
     },
     {
       "slug": "automated-podcasting",
@@ -453,6 +1164,14 @@
     {
       "slug": "autonomous-driving",
       "label": "autonomous driving"
+    },
+    {
+      "slug": "autoregressive-model",
+      "label": "Autoregressive Model"
+    },
+    {
+      "slug": "beir-benchmark",
+      "label": "BEIR Benchmark"
     },
     {
       "slug": "blip-2-captioner",
@@ -483,6 +1202,10 @@
       "label": "Beam Search"
     },
     {
+      "slug": "bi-encoder",
+      "label": "Bi-Encoder"
+    },
+    {
       "slug": "bias-in-large-language-models",
       "label": "Bias in Large Language Models"
     },
@@ -495,8 +1218,8 @@
       "label": "Call Centres"
     },
     {
-      "slug": "chatbots",
-      "label": "Chatbots"
+      "slug": "chatbot",
+      "label": "Chatbot"
     },
     {
       "slug": "classification",
@@ -527,6 +1250,10 @@
       "label": "Cohere"
     },
     {
+      "slug": "cohere",
+      "label": "Cohere"
+    },
+    {
       "slug": "collaborative-filtering",
       "label": "Collaborative Filtering"
     },
@@ -541,6 +1268,18 @@
     {
       "slug": "computational-biology",
       "label": "Computational Biology"
+    },
+    {
+      "slug": "computational-creativity",
+      "label": "Computational Creativity"
+    },
+    {
+      "slug": "computational-intelligence",
+      "label": "Computational Intelligence"
+    },
+    {
+      "slug": "computational-linguistics",
+      "label": "Computational Linguistics"
     },
     {
       "slug": "computational-photography",
@@ -599,6 +1338,30 @@
       "label": "cost function"
     },
     {
+      "slug": "creative-ai",
+      "label": "Creative AI"
+    },
+    {
+      "slug": "creative-tools",
+      "label": "creative tools"
+    },
+    {
+      "slug": "cross-encoder-reranking",
+      "label": "Cross-Encoder Reranking"
+    },
+    {
+      "slug": "cross-encoder",
+      "label": "Cross-Encoder"
+    },
+    {
+      "slug": "cross-entropy-loss",
+      "label": "Cross-Entropy Loss"
+    },
+    {
+      "slug": "cross-lingual-transfer",
+      "label": "Cross-Lingual Transfer"
+    },
+    {
       "slug": "cross-modal-conditioning",
       "label": "Cross-Modal Conditioning"
     },
@@ -631,20 +1394,56 @@
       "label": "Data Augmentation"
     },
     {
+      "slug": "data-poisoning",
+      "label": "Data Poisoning"
+    },
+    {
       "slug": "decision-making",
       "label": "Decision Making"
+    },
+    {
+      "slug": "decoder-network",
+      "label": "Decoder Network"
+    },
+    {
+      "slug": "deep-learning-framework",
+      "label": "Deep Learning Framework"
     },
     {
       "slug": "deep-learning",
       "label": "Deep Learning"
     },
     {
+      "slug": "etsi-isg-eni",
+      "label": "ETSI ISG ENI"
+    },
+    {
       "slug": "empathetic-ai",
       "label": "Empathetic AI"
     },
     {
+      "slug": "encoder-decoder",
+      "label": "Encoder-Decoder"
+    },
+    {
+      "slug": "face-swap",
+      "label": "Face Swap"
+    },
+    {
+      "slug": "feed-forward-network",
+      "label": "Feed Forward Network"
+    },
+    {
+      "slug": "gpt-4",
+      "label": "GPT 4"
+    },
+    {
       "slug": "gpt-engineer",
       "label": "GPT Engineer"
+    },
+    {
+      "slug": "generative-ai",
+      "label": "Generative AI"
     },
     {
       "slug": "hand-tracking",
@@ -659,12 +1458,20 @@
       "label": "Humanoid Robot"
     },
     {
+      "slug": "image-segmentation",
+      "label": "Image Segmentation"
+    },
+    {
       "slug": "image-and-video-restoration",
       "label": "Image and Video Restoration"
     },
     {
       "slug": "imitation-learning",
       "label": "Imitation Learning"
+    },
+    {
+      "slug": "inference",
+      "label": "Inference"
     },
     {
       "slug": "inpainting",
@@ -679,28 +1486,140 @@
       "label": "KOHYA Dreambooth and similar"
     },
     {
+      "slug": "knowledge-graphing",
+      "label": "Knowledge Graphing"
+    },
+    {
+      "slug": "lstm",
+      "label": "LSTM"
+    },
+    {
+      "slug": "language-modeling",
+      "label": "Language Modeling"
+    },
+    {
+      "slug": "large-language-model",
+      "label": "Large Language Model"
+    },
+    {
       "slug": "layer-normalisation",
       "label": "Layer Normalisation"
     },
     {
+      "slug": "linguistics",
+      "label": "Linguistics"
+    },
+    {
       "slug": "lo-ra-do-ra-etc",
-      "label": "LoRA DoRA etc"
+      "label": "Low-Rank Adaptation Variants"
+    },
+    {
+      "slug": "lo-ra-do-ra-etc",
+      "label": "Low-Rank Adaptation Variants"
+    },
+    {
+      "slug": "ms-marco",
+      "label": "MS MARCO"
+    },
+    {
+      "slug": "ms-phi-models",
+      "label": "MS Phi models"
+    },
+    {
+      "slug": "machine-learning-techniques-survey",
+      "label": "Machine Learning Techniques Survey"
+    },
+    {
+      "slug": "machine-translation",
+      "label": "Machine Translation"
+    },
+    {
+      "slug": "mel-spectrogram",
+      "label": "Mel-Spectrogram"
+    },
+    {
+      "slug": "meta-llama-model-family",
+      "label": "Meta Llama Model Family"
+    },
+    {
+      "slug": "mistral",
+      "label": "Mistral"
     },
     {
       "slug": "mixture-of-experts",
       "label": "Mixture of Experts"
     },
     {
+      "slug": "modality-specific-encoder",
+      "label": "Modality-Specific Encoder"
+    },
+    {
+      "slug": "model-architecture-layer",
+      "label": "Model Architecture Layer"
+    },
+    {
       "slug": "model-optimisation-and-performance",
       "label": "Model Optimisation and Performance"
+    },
+    {
+      "slug": "model-scale",
+      "label": "Model Scale"
+    },
+    {
+      "slug": "model-width",
+      "label": "Model Width"
+    },
+    {
+      "slug": "motion-capture",
+      "label": "Motion Capture"
+    },
+    {
+      "slug": "multimodal-ai",
+      "label": "Multimodal AI"
+    },
+    {
+      "slug": "multimodal-model",
+      "label": "Multimodal Model"
+    },
+    {
+      "slug": "music-and-audio",
+      "label": "Music and Audio"
+    },
+    {
+      "slug": "natural-language-processing",
+      "label": "Natural Language Processing"
+    },
+    {
+      "slug": "navigation",
+      "label": "Navigation"
+    },
+    {
+      "slug": "network-architecture",
+      "label": "Network Architecture"
+    },
+    {
+      "slug": "neural-information-retrieval",
+      "label": "Neural Information Retrieval"
+    },
+    {
+      "slug": "neural-network",
+      "label": "Neural Network"
     },
     {
       "slug": "open-generative-ai-tools",
       "label": "Open Generative AI tools"
     },
     {
+      "slug": "perception-system",
+      "label": "Perception System"
+    },
+    {
       "slug": "pose-estimation",
       "label": "Pose Estimation"
+    },
+    {
+      "slug": "predictive-maintenance",
+      "label": "Predictive Maintenance"
     },
     {
       "slug": "procedural-and-hybrid-4-d",
@@ -711,6 +1630,10 @@
       "label": "Prompt Engineering"
     },
     {
+      "slug": "proprietary-ai-video",
+      "label": "Proprietary AI Video"
+    },
+    {
       "slug": "proprietary-image-generation",
       "label": "Proprietary Image Generation"
     },
@@ -719,20 +1642,80 @@
       "label": "Proprietary Large Language Models"
     },
     {
+      "slug": "proteomics",
+      "label": "Proteomics"
+    },
+    {
       "slug": "real-time-translation",
       "label": "Real-time Translation"
+    },
+    {
+      "slug": "reasoning",
+      "label": "Reasoning"
+    },
+    {
+      "slug": "recurrent-neural-network",
+      "label": "Recurrent Neural Network"
+    },
+    {
+      "slug": "residual-vector-quantisation",
+      "label": "Residual Vector Quantisation"
+    },
+    {
+      "slug": "response-generation",
+      "label": "Response Generation"
+    },
+    {
+      "slug": "retrieval-augmented-generation",
+      "label": "retrieval-augmented generation"
+    },
+    {
+      "slug": "splade",
+      "label": "SPLADE"
+    },
+    {
+      "slug": "sampling",
+      "label": "Sampling"
     },
     {
       "slug": "segmentation-and-identification",
       "label": "Segmentation and Identification"
     },
     {
+      "slug": "self-attention",
+      "label": "Self Attention"
+    },
+    {
+      "slug": "semantic-role-labelling",
+      "label": "Semantic Role Labelling"
+    },
+    {
       "slug": "semantic-search",
       "label": "Semantic Search"
     },
     {
+      "slug": "sentence-transformers",
+      "label": "Sentence Transformers"
+    },
+    {
+      "slug": "sequence-model",
+      "label": "Sequence Model"
+    },
+    {
+      "slug": "source-separation",
+      "label": "Source Separation"
+    },
+    {
       "slug": "speech-and-voice",
       "label": "Speech and Voice"
+    },
+    {
+      "slug": "state-space-model",
+      "label": "State Space Model"
+    },
+    {
+      "slug": "telecollaboration-and-telepresence",
+      "label": "Telecollaboration and Telepresence"
     },
     {
       "slug": "training-and-fine-tuning",
@@ -743,6 +1726,30 @@
       "label": "Translation"
     },
     {
+      "slug": "trust-and-safety",
+      "label": "Trust and Safety"
+    },
+    {
+      "slug": "variational-autoencoder",
+      "label": "Variational Autoencoder"
+    },
+    {
+      "slug": "vision-transformer",
+      "label": "Vision Transformer"
+    },
+    {
+      "slug": "whisper",
+      "label": "Whisper"
+    },
+    {
+      "slug": "word-sense-disambiguation",
+      "label": "Word Sense Disambiguation"
+    },
+    {
+      "slug": "word2vec",
+      "label": "Word2Vec"
+    },
+    {
       "slug": "fast-ai",
       "label": "fast.ai"
     }
@@ -751,5 +1758,162 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1409.0473"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1706.03762"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1607.06450"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2002.04745"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1910.07467"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2002.05202"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2104.09864"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1810.04805"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2005.14165"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1910.10683"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2001.08361"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2203.15556"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2205.14135"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2407.08608"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2305.13245"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2405.04434"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1701.06538"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2412.19437"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2312.00752"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2401.04081"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2403.19887"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2510.04800v3"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://zenodo.org/records/22785090/files/reimann2026-llm-architectures.pdf?download=1"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://zenodo.org/records/22785090"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://magazine.sebastianraschka.com/p/beyond-standard-llms"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2010.11929"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2212.04356"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41586-021-03819-2"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2212.09748"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://www.adept.ai/blog/fuyu-8b"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2005.11401"
+    }
+  ]
 }

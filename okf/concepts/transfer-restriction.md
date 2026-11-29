@@ -11,7 +11,6 @@ is-a:
   - urn:ngm:class:security-token
 hasPart:
   - urn:ngm:class:know-your-customer
-  - urn:ngm:class:know-your-customer
 enables:
   - urn:ngm:class:regulatory-compliance
   - urn:ngm:class:compliance

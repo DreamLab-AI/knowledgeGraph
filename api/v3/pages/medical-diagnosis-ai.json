@@ -402,6 +402,10 @@
       "label": "Clinical Decision Support"
     },
     {
+      "slug": "healthcare-triage",
+      "label": "Healthcare Triage"
+    },
+    {
       "slug": "medical-ai",
       "label": "Medical AI"
     },

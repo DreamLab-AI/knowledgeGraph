@@ -14,7 +14,7 @@ hasPart:
   - urn:ngm:class:liquidity-coverage-ratio
   - urn:ngm:class:capital-conservation-buffer
 requires:
-  - urn:ngm:class:regulatory-frameworks
+  - urn:ngm:class:regulatory-framework
   - urn:ngm:class:stress-testing
 enables:
   - urn:ngm:class:financial-stability

@@ -153,10 +153,6 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:computer-graphics",
-        "label": "Computer Graphics"
-      },
-      {
         "id": "urn:ngm:class:direct3d",
         "label": "Direct3D"
       },

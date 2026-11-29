@@ -10,7 +10,7 @@ quality: 0.72
 is-a:
   - urn:ngm:class:large-language-model
 requires:
-  - urn:ngm:class:transformer
+  - urn:ngm:class:transformer-architecture
   - urn:ngm:class:openai-research-organisation
   - urn:ngm:class:reinforcement-learning-from-human-feedback
   - urn:ngm:class:attention-mechanism
@@ -34,7 +34,7 @@ bridgesTo:
 uses:
   - urn:ngm:class:multimodal-ai-architecture-ai
   - urn:ngm:class:prompt-engineering
-  - urn:ngm:class:chain-of-thought-prompting
+  - urn:ngm:class:chain-of-thought
 relatedTo:
   - urn:ngm:class:ai-alignment
   - urn:ngm:class:scaling-laws

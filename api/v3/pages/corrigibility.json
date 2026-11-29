@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Corrigibility is the property of an AI system that allows it to be corrected, redirected or shut down by authorised humans without resisting, deceiving or manipulating them. A corrigible agent does not treat interventions as threats to its objectives and cooperates with oversight even when doing so conflicts with its current goals. It is a central concept in AI safety because it keeps powerful systems amenable to human control as they grow more capable.",
+  "definition": "Corrigibility is the property of an artificial intelligence system that lets authorised humans correct, retrain, redirect or shut it down without the system resisting, deceiving or manipulating them. The term was introduced in AI safety research in 2014-2015 to describe cooperation with corrective intervention despite the default incentive of a goal-directed agent to preserve itself and its objectives. It is now both a formal problem in decision theory and a stated design target for deployed language-model assistants.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:value-alignment",
@@ -290,7 +290,7 @@
         "label": "AI Governance"
       },
       {
-        "id": "urn:ngm:class:distributional-shift",
+        "id": "urn:ngm:class:distribution-shift",
         "label": "Distributional Shift"
       },
       {
@@ -339,16 +339,16 @@
         "label": "AI Ethics"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
-      },
-      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
       },
       {
         "id": "urn:ngm:class:ai-regulation",
         "label": "AI Regulation"
+      },
+      {
+        "id": "urn:ngm:class:ai-risk-management",
+        "label": "AI Risk Management"
       }
     ],
     "requires": [
@@ -702,6 +702,10 @@
   ],
   "backlinks": [
     {
+      "slug": "ai-alignment",
+      "label": "AI Alignment"
+    },
+    {
       "slug": "ai-safety-research",
       "label": "ai safety research"
     },
@@ -714,8 +718,8 @@
       "label": "Ai Governance Principle"
     },
     {
-      "slug": "alignment",
-      "label": "Alignment"
+      "slug": "apollo-research",
+      "label": "Apollo Research"
     },
     {
       "slug": "instrumental-convergence",
@@ -730,5 +734,82 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://proceedings.neurips.cc/paper/2021/hash/c26820b8a4c1b3c2aa868d6d57e14a79-Abstract.html"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://intelligence.org/files/Corrigibility.pdf"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://intelligence.org/files/Interruptibility.pdf"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1611.08219"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://link.springer.com/article/10.1007/s11098-024-02153-3"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/pdf/2505.20203v3"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2604.17502v5"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.anthropic.com/constitution"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://model-spec.openai.com/2026-10-29"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2509.14260"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2510.05179"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2412.14093"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://model-spec.openai.com/2025-10-27"
+    },
+    {
+      "id": "14",
+      "rel": "standard",
+      "resource": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-14"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/navigating-ai-act"
+    }
+  ]
 }

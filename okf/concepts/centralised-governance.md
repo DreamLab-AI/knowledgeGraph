@@ -4,7 +4,7 @@ type: Class
 title: Centralised Governance
 resource: urn:ngm:class:centralised-governance
 domain: blockchain
-description: Centralised governance is a model in which decision-making authority over a system, protocol, or organisation is concentrated in a single entity or a small controlling group. In contrast to distributed models, changes, upgrades, and policy are determined by this authority rather than by broad stakeholder consensus, which can deliver faster, more decisive action at the cost of reduced censorship re
+description: Centralised governance is an arrangement in which authority to set rules, allocate resources, approve changes and enforce outcomes for a system or organisation rests with a single entity or a small controlling group, rather than being spread across participants by voting or consensus. It underpins conventional companies, regulated financial institutions and permissioned ledgers, and is the baselin
 maturity: established
 quality: 0.62
 is-a:
@@ -14,21 +14,34 @@ requires:
 enables:
   - urn:ngm:class:compliance
   - urn:ngm:class:audit
+  - urn:ngm:class:hierarchical-organisation
+dependsOn:
+  - urn:ngm:class:single-point-of-failure
+implements:
+  - urn:ngm:class:governance
 contrastsWith:
   - urn:ngm:class:decentralised-governance
   - urn:ngm:class:decentralised-autonomous-organisation
   - urn:ngm:class:decentralisation
+  - urn:ngm:class:distributed-governance
+bridgesTo:
+  - urn:ngm:class:governance
+uses:
+  - urn:ngm:class:access-control
 supports:
   - urn:ngm:class:financial-services
+  - urn:ngm:class:hierarchical-organisation
 partOf:
   - urn:ngm:class:governance
 relatedTo:
   - urn:ngm:class:governance
   - urn:ngm:class:corporate-governance
   - urn:ngm:class:regulatory-compliance
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:community-governance
+  - urn:ngm:class:multi-agent-coordination
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T21:00:00Z"}
 ---
 
 # Centralised Governance
 
-Centralised governance is a model in which decision-making authority over a system, protocol, or organisation is concentrated in a single entity or a small controlling group. In contrast to distributed models, changes, upgrades, and policy are determined by this authority rather than by broad stakeholder consensus, which can deliver faster, more decisive action at the cost of reduced censorship resistance and a single point of control. It is the conventional baseline against which decentralised governance defines itself.
+Centralised governance is an arrangement in which authority to set rules, allocate resources, approve changes and enforce outcomes for a system or organisation rests with a single entity or a small controlling group, rather than being spread across participants by voting or consensus. It underpins conventional companies, regulated financial institutions and permissioned ledgers, and is the baseline that decentralised and distributed governance models are defined against.

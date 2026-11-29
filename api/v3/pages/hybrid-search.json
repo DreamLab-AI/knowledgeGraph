@@ -66,6 +66,10 @@
       {
         "id": "urn:ngm:class:enterprise-search",
         "label": "Enterprise Search"
+      },
+      {
+        "id": "urn:ngm:class:ai-search",
+        "label": "AI Search"
       }
     ],
     "dependsOn": [
@@ -74,7 +78,7 @@
         "label": "Deep Learning"
       },
       {
-        "id": "urn:ngm:class:transformer",
+        "id": "urn:ngm:class:transformer-architecture",
         "label": "Transformer Model"
       }
     ],
@@ -109,8 +113,8 @@
         "label": "BM25"
       },
       {
-        "id": "urn:ngm:class:vector-embedding",
-        "label": "Vector Embedding"
+        "id": "urn:ngm:class:embedding",
+        "label": "Embedding"
       },
       {
         "id": "urn:ngm:class:reciprocal-rank-fusion",
@@ -130,8 +134,8 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:retrieval-augmented-generation-rag",
-        "label": "Retrieval Augmented Generation - RAG"
+        "id": "urn:ngm:class:retrieval-augmented-generation",
+        "label": "Retrieval-Augmented Generation"
       },
       {
         "id": "urn:ngm:class:neural-network",
@@ -144,6 +148,10 @@
       {
         "id": "urn:ngm:class:colbert",
         "label": "ColBERT"
+      },
+      {
+        "id": "urn:ngm:class:semantic-search",
+        "label": "Semantic Search"
       }
     ]
   },
@@ -179,16 +187,16 @@
         "label": "Relevance Ranking"
       },
       {
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
+      },
+      {
         "id": "urn:ngm:class:coreference-resolution",
         "label": "Coreference Resolution"
       },
       {
         "id": "urn:ngm:class:machine-translation",
         "label": "Machine Translation"
-      },
-      {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
       },
       {
         "id": "urn:ngm:class:text-classification",
@@ -301,8 +309,8 @@
         "label": "Spatial Search"
       },
       {
-        "id": "urn:ngm:class:knowledge-graphs",
-        "label": "Knowledge Graphs"
+        "id": "urn:ngm:class:knowledge-graph",
+        "label": "Knowledge Graph"
       },
       {
         "id": "urn:ngm:class:multimodal-ai-architecture-ai",
@@ -331,16 +339,16 @@
         "label": "Knowledge Graph"
       },
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
         "id": "urn:ngm:class:vector-database",
         "label": "Vector Database"
       },
       {
-        "id": "urn:ngm:class:word-embeddings",
-        "label": "Word Embeddings"
+        "id": "urn:ngm:class:word-embedding",
+        "label": "Word Embedding"
       },
       {
         "id": "urn:ngm:class:attention-mechanism",
@@ -353,10 +361,6 @@
       {
         "id": "urn:ngm:class:transfer-learning",
         "label": "Transfer Learning"
-      },
-      {
-        "id": "urn:ngm:class:transformer-architecture",
-        "label": "Transformer Architecture"
       }
     ],
     "partOf": [
@@ -399,16 +403,56 @@
   "wikilinks": [],
   "backlinks": [
     {
+      "slug": "bi-encoder",
+      "label": "Bi-Encoder"
+    },
+    {
       "slug": "cosine-similarity",
       "label": "Cosine Similarity"
+    },
+    {
+      "slug": "cross-encoder",
+      "label": "Cross-Encoder"
     },
     {
       "slug": "gpts-and-custom-assistants",
       "label": "GPTs and Custom Assistants"
     },
     {
-      "slug": "retrieval-augmented-generation-rag",
-      "label": "Retrieval Augmented Generation - RAG"
+      "slug": "knowledge-grounding",
+      "label": "Knowledge Grounding"
+    },
+    {
+      "slug": "ms-marco",
+      "label": "MS MARCO"
+    },
+    {
+      "slug": "neural-information-retrieval",
+      "label": "Neural Information Retrieval"
+    },
+    {
+      "slug": "parametric-knowledge",
+      "label": "Parametric Knowledge"
+    },
+    {
+      "slug": "retrieval-augmented-generation",
+      "label": "retrieval-augmented generation"
+    },
+    {
+      "slug": "splade",
+      "label": "SPLADE"
+    },
+    {
+      "slug": "sentence-transformers",
+      "label": "Sentence Transformers"
+    },
+    {
+      "slug": "source-attribution",
+      "label": "Source Attribution"
+    },
+    {
+      "slug": "trec-deep-learning-track",
+      "label": "TREC Deep Learning Track"
     }
   ],
   "reviewBinding": {

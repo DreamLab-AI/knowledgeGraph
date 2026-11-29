@@ -87,10 +87,6 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:web-technology",
-        "label": "Web Technology"
-      },
-      {
         "id": "urn:ngm:class:caching",
         "label": "Caching"
       },
@@ -172,8 +168,8 @@
         "label": "DNS"
       },
       {
-        "id": "urn:ngm:class:tcp-ip",
-        "label": "TCP-IP"
+        "id": "urn:ngm:class:internet-protocol-suite",
+        "label": "Internet Protocol Suite"
       },
       {
         "id": "urn:ngm:class:transport-layer-security",
@@ -226,12 +222,12 @@
         "label": "Distributed Collaboration"
       },
       {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
       },
       {
-        "id": "urn:ngm:class:spatial-computing",
-        "label": "Spatial Computing"
+        "id": "urn:ngm:class:robotics",
+        "label": "Robotics"
       }
     ],
     "contrastsWith": [
@@ -298,6 +294,10 @@
       {
         "id": "urn:ngm:class:smart-contract",
         "label": "Smart Contract"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -332,8 +332,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -372,7 +372,16 @@
     ]
   },
   "wikilinks": [],
-  "backlinks": [],
+  "backlinks": [
+    {
+      "slug": "offline-operation",
+      "label": "Offline Operation"
+    },
+    {
+      "slug": "whatwg",
+      "label": "WHATWG"
+    }
+  ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,

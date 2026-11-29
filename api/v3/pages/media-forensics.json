@@ -136,12 +136,20 @@
         "label": "Chain of Custody"
       },
       {
+        "id": "urn:ngm:class:data-integrity",
+        "label": "Data Integrity"
+      },
+      {
         "id": "urn:ngm:class:evidence-integrity",
         "label": "Evidence Integrity"
       },
       {
         "id": "urn:ngm:class:forensic-readiness",
         "label": "Forensic Readiness"
+      },
+      {
+        "id": "urn:ngm:class:forensic-tools",
+        "label": "Forensic Tools"
       },
       {
         "id": "urn:ngm:class:identity-and-access-management",
@@ -154,14 +162,6 @@
       {
         "id": "urn:ngm:class:authentication",
         "label": "Authentication"
-      },
-      {
-        "id": "urn:ngm:class:authorisation",
-        "label": "Authorisation"
-      },
-      {
-        "id": "urn:ngm:class:threat-modelling",
-        "label": "Threat Modeling"
       }
     ],
     "enables": [
@@ -174,6 +174,18 @@
         "label": "E-Discovery"
       },
       {
+        "id": "urn:ngm:class:evidence-collection",
+        "label": "Evidence Collection"
+      },
+      {
+        "id": "urn:ngm:class:incident-investigation",
+        "label": "Incident Investigation"
+      },
+      {
+        "id": "urn:ngm:class:legal-documentation",
+        "label": "Legal Documentation"
+      },
+      {
         "id": "urn:ngm:class:threat-intelligence",
         "label": "Threat Intelligence"
       },
@@ -184,18 +196,6 @@
       {
         "id": "urn:ngm:class:data-protection",
         "label": "Data Protection"
-      },
-      {
-        "id": "urn:ngm:class:digital-trust",
-        "label": "Digital Trust"
-      },
-      {
-        "id": "urn:ngm:class:data-governance",
-        "label": "Data Governance"
-      },
-      {
-        "id": "urn:ngm:class:regulatory-compliance",
-        "label": "Regulatory Compliance"
       }
     ],
     "dependsOn": [
@@ -238,6 +238,10 @@
     ],
     "bridgesTo": [
       {
+        "id": "urn:ngm:class:cybersecurity",
+        "label": "Cybersecurity"
+      },
+      {
         "id": "urn:ngm:class:data-analytics",
         "label": "Data Analytics"
       },
@@ -250,8 +254,8 @@
         "label": "AI Governance and Ethics"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:gnss-spoofing",
@@ -264,10 +268,6 @@
       {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
-      },
-      {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
       }
     ],
     "uses": [
@@ -278,10 +278,6 @@
       {
         "id": "urn:ngm:class:digital-evidence-chain-of-custody",
         "label": "Digital Evidence Chain of Custody"
-      },
-      {
-        "id": "urn:ngm:class:digital-forensics-framework",
-        "label": "Digital Forensics Framework"
       },
       {
         "id": "urn:ngm:class:disk-imaging",
@@ -302,6 +298,10 @@
       {
         "id": "urn:ngm:class:encryption",
         "label": "Encryption"
+      },
+      {
+        "id": "urn:ngm:class:firewall",
+        "label": "Firewall"
       }
     ],
     "supports": [
@@ -356,16 +356,12 @@
         "label": "NIST Cybersecurity Framework"
       },
       {
-        "id": "urn:ngm:class:iso-iec-27001",
-        "label": "ISO/IEC 27001"
-      },
-      {
         "id": "urn:ngm:class:iso-iec",
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -396,20 +392,20 @@
         "label": "Penetration Testing"
       },
       {
+        "id": "urn:ngm:class:sc-governance-and-safety",
+        "label": "Governance and Safety"
+      },
+      {
         "id": "urn:ngm:class:threat-detection",
         "label": "Threat Detection"
       },
       {
-        "id": "urn:ngm:class:threat-model",
-        "label": "Threat Model"
+        "id": "urn:ngm:class:threat-modelling",
+        "label": "Threat Modelling"
       },
       {
         "id": "urn:ngm:class:access-control",
         "label": "Access Control"
-      },
-      {
-        "id": "urn:ngm:class:ground-station",
-        "label": "Ground Station"
       }
     ]
   },

@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Gibbs Sampling
 resource: urn:ngm:class:gibbs-sampling
-domain: ai
+domain: artificial-intelligence
 description: Gibbs sampling is a Markov chain Monte Carlo algorithm that draws samples from a multivariate distribution by iteratively sampling each variable from its full conditional distribution given the current values of all others. It is a special case of Metropolis-Hastings in which every proposal is accepted, and it requires the conditionals to be tractable. Gibbs sampling is widely used for posterior i
 maturity: established
 quality: 0.62

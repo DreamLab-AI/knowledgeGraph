@@ -14,7 +14,7 @@ hasPart:
   - urn:ngm:class:caching
 requires:
   - urn:ngm:class:http
-  - urn:ngm:class:tcp-ip
+  - urn:ngm:class:internet-protocol-suite
 enables:
   - urn:ngm:class:high-availability
   - urn:ngm:class:rate-limiting

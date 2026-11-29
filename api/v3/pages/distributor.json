@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A Distributor is a natural or legal person in the AI supply chain, other than the provider or the importer, that makes an AI system available on the Union market without modifying it. Distributors bear verification and cooperation duties under the EU AI Act Article 24, including confirming CE marking, ensuring documentation completeness, and informing authorities of suspected non-compliance.",
+  "definition": "A distributor, under the EU Artificial Intelligence Act, is a natural or legal person in the supply chain, other than the provider or the importer, that makes an AI system available on the Union market. Distributors are intermediaries who handle systems already placed on the market. They carry verification, corrective-action and cooperation duties for high-risk systems, and they become providers if they rebrand or substantially modify a system.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:sc-governance-and-safety",
@@ -58,8 +58,8 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:provider",
-        "label": "Provider"
+        "id": "urn:ngm:class:ai-provider",
+        "label": "AI Provider"
       },
       {
         "id": "urn:ngm:class:importer",
@@ -188,8 +188,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",
@@ -353,5 +353,57 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-25"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.bundesnetzagentur.de/EN/Areas/Digitalisation/AI/17_stakeh_respons/start.html"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-99"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.europarl.europa.eu/legislative-train/spotlight-Simplification%202024-2029/file-digital-omnibus-on-ai"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.consilium.europa.eu/en/press/press-releases/2026/06/29/artificial-intelligence-council-gives-final-green-light-to-simplify-and-streamline-rules/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://data.consilium.europa.eu/doc/document/ST-9034-2026-INIT/en/pdf"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/dir/2024/2853/oj/eng/pdf"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://single-market-economy.ec.europa.eu/single-market/goods/free-movement-sectors/liability-defective-products_en"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://eur-lex.europa.eu/eli/C/2025/5423/oj/eng"
+    }
+  ]
 }

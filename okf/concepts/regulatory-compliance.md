@@ -4,7 +4,7 @@ type: Class
 title: Regulatory Compliance
 resource: urn:ngm:class:regulatory-compliance
 domain: artificial-intelligence
-description: Regulatory Compliance in AI contexts refers to the adherence to legal requirements, statutory obligations, and regulatory standards governing the development, deployment, and operation of artificial intelligence systems within specific jurisdictions or sectors. Compliance requires implementing governance structures, conducting impact assessments, maintaining documentation and audit trails, providi
+description: Regulatory compliance is an organisation's demonstrable adherence to the laws, regulations and binding standards that apply to its activities, backed by supervision and penalties for failure. In artificial intelligence it covers the legal duties on developing, deploying and operating AI systems, and the governance, assessment, documentation and monitoring work needed to evidence them, which varies
 maturity: established
 quality: 0.8
 is-a:
@@ -25,9 +25,11 @@ relatedTo:
   - urn:ngm:class:ai-governance-framework
   - urn:ngm:class:ai-risk-management
   - urn:ngm:class:data-protection
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:ai-governance
+  - urn:ngm:class:compliance
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Regulatory Compliance
 
-Regulatory Compliance in AI contexts refers to the adherence to legal requirements, statutory obligations, and regulatory standards governing the development, deployment, and operation of artificial intelligence systems within specific jurisdictions or sectors. Compliance requires implementing governance structures, conducting impact assessments, maintaining documentation and audit trails, providing transparency, and demonstrating ongoing monitoring for regulatory adherence.
+Regulatory compliance is an organisation's demonstrable adherence to the laws, regulations and binding standards that apply to its activities, backed by supervision and penalties for failure. In artificial intelligence it covers the legal duties on developing, deploying and operating AI systems, and the governance, assessment, documentation and monitoring work needed to evidence them, which varies with jurisdiction, sector and the risk the system poses.

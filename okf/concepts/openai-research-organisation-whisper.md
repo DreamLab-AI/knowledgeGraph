@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Open AI Whisper
 resource: urn:ngm:class:openai-research-organisation-whisper
-domain: ai
+domain: artificial-intelligence
 description: OpenAI Whisper is an open-source automatic speech recognition (ASR) system released by OpenAI in September 2022, trained on approximately 680,000 hours of multilingual and multitask supervised audio data sourced from the internet. It employs a Transformer encoder-decoder architecture that jointly learns transcription, translation, and language identification from weakly supervised training data, a
 maturity: established
 quality: 0.8
@@ -16,7 +16,6 @@ uses:
   - urn:ngm:class:audio-processing-system
   - urn:ngm:class:speech-and-voice
 relatedTo:
-  - urn:ngm:class:speech-recognition
   - urn:ngm:class:transformer-architecture
   - urn:ngm:class:natural-language-processing
   - urn:ngm:class:openai-research-organisation

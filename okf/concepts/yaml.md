@@ -8,7 +8,7 @@ description: A human-readable data serialisation language (YAML Ain't Markup Lan
 maturity: mature
 quality: 0.8
 is-a:
-  - urn:ngm:class:data-serialization
+  - urn:ngm:class:serialisation
 contrastsWith:
   - urn:ngm:class:json
   - urn:ngm:class:xml

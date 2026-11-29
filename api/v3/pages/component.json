@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A discrete, modular unit within an AI system or infrastructure that provides a specific capability, can be developed and tested independently, and interacts with other components through defined interfaces. Components include hardware accelerators, software modules, model artefacts, data pipelines, and monitoring subsystems.",
+  "definition": "A component is a discrete, replaceable unit of a system that provides a specific capability and is reached only through a defined interface, so that it can be developed, tested, deployed and substituted independently of the rest. In artificial intelligence systems, components span hardware accelerators, data pipelines, model artefacts, serving runtimes, orchestration layers and monitoring tools, and their contracts must cover statistical behaviour as well as function signatures.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-infrastructure",
@@ -94,6 +94,10 @@
       {
         "id": "urn:ngm:class:model-registry",
         "label": "Model Registry"
+      },
+      {
+        "id": "urn:ngm:class:attention-head",
+        "label": "Attention Head"
       }
     ],
     "requires": [
@@ -325,10 +329,6 @@
         "label": "AI Framework"
       },
       {
-        "id": "urn:ngm:class:ai-infrastructure",
-        "label": "AI Infrastructure"
-      },
-      {
         "id": "urn:ngm:class:machine-learning-discipline-pipeline",
         "label": "Machine Learning Pipeline"
       },
@@ -343,10 +343,6 @@
       {
         "id": "urn:ngm:class:microservices",
         "label": "Microservices"
-      },
-      {
-        "id": "urn:ngm:class:software-architecture",
-        "label": "Software Architecture"
       },
       {
         "id": "urn:ngm:class:event-driven-architecture",
@@ -544,8 +540,8 @@
         "label": "Cloud Computing"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:orchestration",
@@ -644,6 +640,10 @@
       {
         "id": "urn:ngm:class:message-queue",
         "label": "Message Queue"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -694,8 +694,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -935,5 +935,112 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/361598.361623"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/258077.258078"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/503209.503226"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1561/1000000053"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://proceedings.neurips.cc/paper/2015/hash/86df7dcfd896fcaf2674f757a2463eba-Abstract.html"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://research.google/pubs/the-ml-test-score-a-rubric-for-ml-production-readiness-and-technical-debt-reduction/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://pytorch.org/docs/stable/generated/torch.nn.Module.html"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://onnx.ai/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2309.06180"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://opentelemetry.io/docs/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://kubernetes.io/docs/concepts/overview/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.usenix.org/conference/hotcloud16/workshop-program/presentation/burns"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1602.05629"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2401.04088"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation"
+    },
+    {
+      "id": "16",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/78176.html"
+    },
+    {
+      "id": "17",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/74438.html"
+    },
+    {
+      "id": "18",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689"
+    },
+    {
+      "id": "19",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng"
+    },
+    {
+      "id": "20",
+      "rel": "standard",
+      "resource": "https://www.nist.gov/itl/ai-risk-management-framework"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://mlcommons.org/benchmarks/inference-datacenter/"
+    }
+  ]
 }

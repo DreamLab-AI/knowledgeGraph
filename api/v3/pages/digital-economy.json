@@ -40,8 +40,8 @@
         "label": "Cryptocurrency Exchange"
       },
       {
-        "id": "urn:ngm:class:token-economics",
-        "label": "Token Economics"
+        "id": "urn:ngm:class:tokenomics",
+        "label": "Tokenomics"
       }
     ],
     "requires": [
@@ -54,8 +54,8 @@
         "label": "Digital Payments"
       },
       {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       },
       {
         "id": "urn:ngm:class:digital-identity",
@@ -76,8 +76,8 @@
         "label": "Creator Monetisation"
       },
       {
-        "id": "urn:ngm:class:token-economics",
-        "label": "Token Economics"
+        "id": "urn:ngm:class:tokenomics",
+        "label": "Tokenomics"
       },
       {
         "id": "urn:ngm:class:digital-value-exchange",
@@ -172,10 +172,6 @@
   "inheritedRelations": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:tokenomics",
-        "label": "Tokenomics"
-      },
-      {
         "id": "urn:ngm:class:edge-computing",
         "label": "Edge Computing"
       },
@@ -202,13 +198,13 @@
       {
         "id": "urn:ngm:class:runtime-environment",
         "label": "Runtime Environment"
+      },
+      {
+        "id": "urn:ngm:class:spatial-computing",
+        "label": "Spatial Computing"
       }
     ],
     "requires": [
-      {
-        "id": "urn:ngm:class:smart-contract",
-        "label": "Smart Contract"
-      },
       {
         "id": "urn:ngm:class:depth-sensing",
         "label": "Depth Sensing"
@@ -236,6 +232,10 @@
       {
         "id": "urn:ngm:class:computational-infrastructure",
         "label": "Computational Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:neural-network",
+        "label": "Neural Network"
       }
     ],
     "enables": [
@@ -268,8 +268,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       }
     ],
     "contrastsWith": [
@@ -435,8 +435,8 @@
       "label": "Smart Contracts"
     },
     {
-      "slug": "token-economics",
-      "label": "Token Economics"
+      "slug": "tokenomics",
+      "label": "Tokenomics"
     },
     {
       "slug": "virtual-commerce",
@@ -463,6 +463,10 @@
     {
       "slug": "energy-and-power",
       "label": "Energy and Power"
+    },
+    {
+      "slug": "labour-economics",
+      "label": "Labour Economics"
     },
     {
       "slug": "manchester",

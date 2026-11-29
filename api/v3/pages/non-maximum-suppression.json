@@ -82,8 +82,8 @@
         "label": "Computer Vision System"
       },
       {
-        "id": "urn:ngm:class:real-time-ai-inference",
-        "label": "Real-Time AI Inference"
+        "id": "urn:ngm:class:real-time-inference",
+        "label": "Real-Time Inference"
       }
     ],
     "standardizedBy": [],
@@ -100,10 +100,6 @@
       {
         "id": "urn:ngm:class:bounding-volume-hierarchy",
         "label": "Bounding Volume Hierarchy"
-      },
-      {
-        "id": "urn:ngm:class:risk-intensity-heatmap-regression",
-        "label": "Heatmap Regression"
       }
     ]
   },
@@ -291,7 +287,7 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {

@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A curated reference document compiling empirical evidence countering common objections to AI capability and originality claims, aggregating benchmarks, research findings, and expert commentary demonstrating that large language models exhibit reasoning, world-model construction, and generalisation beyond stochastic pattern matching. Serves as an evidence base for constructive discourse on AI capabilities and their societal implications.",
+  "definition": "The AI Capability Evidence Compendium is a structured body of published evidence about what large language models and related systems can do, assembled to test the claim that they are merely stochastic pattern matchers. It groups peer-reviewed papers, interpretability studies, competition results and economic analyses under the questions of understanding, originality, progress, usefulness and cost, and records where the evidence is contested or weak.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-governance-and-ethics",
@@ -93,10 +93,6 @@
         "label": "AI Ethics"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
-      },
-      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
       },
@@ -115,6 +111,10 @@
       {
         "id": "urn:ngm:class:algorithmic-accountability",
         "label": "Algorithmic Accountability"
+      },
+      {
+        "id": "urn:ngm:class:algorithmic-bias",
+        "label": "Algorithmic Bias"
       }
     ],
     "requires": [
@@ -181,8 +181,8 @@
         "label": "AI Governance Framework"
       },
       {
-        "id": "urn:ngm:class:ai-transparency-framework",
-        "label": "Ai Transparency Framework"
+        "id": "urn:ngm:class:transparency",
+        "label": "Transparency"
       },
       {
         "id": "urn:ngm:class:ai-governance",
@@ -209,5 +209,192 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/3442188.3445922"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2005.14165"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2201.11903"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2206.07682"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2210.07128"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2210.13382"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2310.02207"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2402.10877"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.alignmentforum.org/posts/gTZ2SxesbHckJ3CkF/transformers-represent-belief-state-geometry-in-their"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://anthropic.com/research/tracing-thoughts-language-model"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://transformer-circuits.pub/2025/attribution-graphs/biology.html"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://machinelearning.apple.com/research/illusion-of-thinking"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.nobelprize.org/prizes/physics/2024/press-release/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.science.org/doi/10.1126/science.aar6404"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.science.org/doi/10.1126/science.ade9097"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://hai.stanford.edu/ai-index/2025-ai-index-report"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2310.06770"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://github.com/nus-apr/auto-code-rover"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://storage.googleapis.com/deepmind-media/AlphaCode2/AlphaCode2_Tech_Report.pdf"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://deepmind.google/blog/advanced-version-of-gemini-with-deep-think-officially-achieves-gold-medal-standard-at-the-international-mathematical-olympiad/"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://deepmind.google/blog/gemini-achieves-gold-medal-level-at-the-international-collegiate-programming-contest-world-finals/"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2403.09629"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2312.00752"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2405.09818"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://openai.com/index/hello-gpt-4o/"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://aiimpacts.org/wp-content/uploads/2023/04/Thousands_of_AI_authors_on_the_future_of_AI.pdf"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2404.01413"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://www.sciencedirect.com/science/article/pii/S135964462400134X"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2405.08007"
+    },
+    {
+      "id": "29a",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2303.08774"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2503.23674"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2311.07590"
+    },
+    {
+      "id": "32",
+      "rel": "reference",
+      "resource": "https://www.mckinsey.com/mgi/our-research/generative-ai-and-the-future-of-work-in-america"
+    },
+    {
+      "id": "33",
+      "rel": "reference",
+      "resource": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4375268"
+    },
+    {
+      "id": "34",
+      "rel": "reference",
+      "resource": "https://www.iea.org/reports/energy-and-ai"
+    },
+    {
+      "id": "35",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "36",
+      "rel": "reference",
+      "resource": "https://www.copyright.gov/ai/"
+    }
+  ]
 }

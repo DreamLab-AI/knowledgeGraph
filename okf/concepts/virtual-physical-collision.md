@@ -17,7 +17,7 @@ enables:
   - urn:ngm:class:mixed-reality
 uses:
   - urn:ngm:class:physics-engine
-  - urn:ngm:class:spatial-tracking-technology
+  - urn:ngm:class:spatial-tracking
 relatedTo:
   - urn:ngm:class:augmented-reality
   - urn:ngm:class:user-safety

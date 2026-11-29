@@ -50,7 +50,6 @@ supports:
 standardizedBy:
   - urn:ngm:class:gl-tf
   - urn:ngm:class:obj-format
-  - urn:ngm:class:gl-tf
 partOf:
   - urn:ngm:class:asset-pipeline
 relatedTo:

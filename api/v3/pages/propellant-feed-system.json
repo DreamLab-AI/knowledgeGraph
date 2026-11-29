@@ -43,10 +43,6 @@
         "label": "Propellant Tank"
       },
       {
-        "id": "urn:ngm:class:spacecraft-propulsion",
-        "label": "Spacecraft Propulsion"
-      },
-      {
         "id": "urn:ngm:class:thruster",
         "label": "Thruster"
       }

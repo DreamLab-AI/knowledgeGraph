@@ -14,27 +14,26 @@ hasPart:
   - urn:ngm:class:network-segmentation
 requires:
   - urn:ngm:class:access-control
-  - urn:ngm:class:tcp-ip
+  - urn:ngm:class:internet-protocol-suite
 enables:
   - urn:ngm:class:network-segmentation
   - urn:ngm:class:network-security
 contrastsWith:
-  - urn:ngm:class:intrusion-detection-system
+  - urn:ngm:class:intrusion-detection
 bridgesTo:
   - urn:ngm:class:web-application-firewall
 uses:
   - urn:ngm:class:access-control
-  - urn:ngm:class:tcp-ip
+  - urn:ngm:class:internet-protocol-suite
 supports:
-  - urn:ngm:class:intrusion-detection-system
-  - urn:ngm:class:vpn
+  - urn:ngm:class:intrusion-detection
+  - urn:ngm:class:virtual-private-network
 partOf:
   - urn:ngm:class:network-security
   - urn:ngm:class:cybersecurity
 relatedTo:
-  - urn:ngm:class:network-security
   - urn:ngm:class:cybersecurity
-  - urn:ngm:class:vpn
+  - urn:ngm:class:virtual-private-network
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Precision Medicine
 resource: urn:ngm:class:precision-medicine
-domain: ai
+domain: artificial-intelligence
 description: Precision Medicine utilises artificial intelligence to tailor medical treatment to individual patient characteristics, integrating genomic, proteomic, and clinical data to predict treatment response and stratify patient populations. AI-driven precision medicine enables personalised diagnosis, prognosis, and therapeutic selection based on multi-omic data integration and predictive modelling.
 maturity: emerging
 quality: 0.65
@@ -15,7 +15,7 @@ requires:
   - urn:ngm:class:genomics
   - urn:ngm:class:bioinformatics
 enables:
-  - urn:ngm:class:drug-discovery-ai
+  - urn:ngm:class:drug-discovery
   - urn:ngm:class:biomarker-discovery
   - urn:ngm:class:patient-risk-stratification
 dependsOn:
@@ -29,7 +29,7 @@ bridgesTo:
 uses:
   - urn:ngm:class:medical-ai
   - urn:ngm:class:deep-learning
-  - urn:ngm:class:multi-modal-learning
+  - urn:ngm:class:multimodal-ai-architecture-learning
   - urn:ngm:class:natural-language-processing
 supports:
   - urn:ngm:class:clinical-decision-support

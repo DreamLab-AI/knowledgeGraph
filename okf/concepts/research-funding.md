@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Research Funding
 resource: urn:ngm:class:research-funding
-domain: ai
+domain: artificial-intelligence
 description: Research funding is the provision of financial resources to support scientific, scholarly and technological investigation, supplied through mechanisms such as competitive grants, institutional block funding, philanthropy and industry sponsorship. It typically flows through proposal submission, peer review and award management, and shapes which questions are pursued and by whom. Research funding is
 maturity: established
 quality: 0.62

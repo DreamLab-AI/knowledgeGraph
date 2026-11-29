@@ -4,7 +4,7 @@ type: Class
 title: Time Series Forecasting
 resource: urn:ngm:class:time-series-forecasting
 domain: artificial-intelligence
-description: Time orecasting (TSF) is the domain of statistical and machine learning mods that predict future values of ordered sequential observations indexed by time, encompassing classical statistical approaches (ARIMA — AutoRegressive Integrated Moving Average — modelling the s a linear combination of its...
+description: Time series forecasting is the prediction of future values of a variable from observations recorded in time order, using the history of the series, its seasonal and trend structure and any known external drivers. Methods range from classical statistical models such as ARIMA and exponential smoothing, through gradient boosting and neural networks trained across many series, to pretrained foundation
 maturity: established
 quality: 0.52
 is-a:
@@ -20,7 +20,6 @@ hasPart:
   - urn:ngm:class:probabilistic-forecasting
   - urn:ngm:class:point-forecast
   - urn:ngm:class:interval-forecast
-  - urn:ngm:class:probabilistic-forecasting
   - urn:ngm:class:lookback-window
   - urn:ngm:class:covariates
   - urn:ngm:class:reconciliation-step
@@ -29,7 +28,6 @@ requires:
   - urn:ngm:class:compute-infrastructure
   - urn:ngm:class:historical-time-series-data
   - urn:ngm:class:stationarity-analysis
-  - urn:ngm:class:cross-validation
   - urn:ngm:class:forecast-evaluation-protocol
 enables:
   - urn:ngm:class:anomaly-detection
@@ -50,8 +48,8 @@ implements:
   - urn:ngm:class:arima
   - urn:ngm:class:exponential-smoothing
   - urn:ngm:class:lstm
-  - urn:ngm:class:normalising-flows
-  - urn:ngm:class:state-space-models
+  - urn:ngm:class:normalising-flow
+  - urn:ngm:class:state-space-model
   - urn:ngm:class:transformer-attention
   - urn:ngm:class:quantile-regression
   - urn:ngm:class:hierarchical-reconciliation
@@ -78,7 +76,6 @@ supports:
   - urn:ngm:class:supply-chain-management
   - urn:ngm:class:energy-forecasting
   - urn:ngm:class:financial-risk
-  - urn:ngm:class:smart-grid
   - urn:ngm:class:traffic-prediction
 standardizedBy:
   - urn:ngm:class:m-competition-protocol
@@ -94,9 +91,9 @@ relatedTo:
   - urn:ngm:class:signal-processing
   - urn:ngm:class:supply-chain
   - urn:ngm:class:demand-management
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:47:38Z"}
 ---
 
 # Time Series Forecasting
 
-Time orecasting (TSF) is the domain of statistical and machine learning mods that predict future values of ordered sequential observations indexed by time, encompassing classical statistical approaches (ARIMA — AutoRegressive Integrated Moving Average — modelling the s a linear combination of its...
+Time series forecasting is the prediction of future values of a variable from observations recorded in time order, using the history of the series, its seasonal and trend structure and any known external drivers. Methods range from classical statistical models such as ARIMA and exponential smoothing, through gradient boosting and neural networks trained across many series, to pretrained foundation models that forecast unseen series zero-shot. Output is a point forecast, a set of quantiles or a full predictive distribution.

@@ -28,10 +28,6 @@
     {
       "id": "urn:ngm:class:industrial-robot",
       "label": "Industrial Robot"
-    },
-    {
-      "id": "urn:ngm:class:parallel-robots",
-      "label": "Parallel Robots"
     }
   ],
   "entityType": "Class",
@@ -52,34 +48,18 @@
         "label": "Kinematic Chain"
       },
       {
-        "id": "urn:ngm:class:actuator",
-        "label": "Actuator Motors"
-      },
-      {
-        "id": "urn:ngm:class:kinematic-chains",
-        "label": "Kinematic Chains"
-      },
-      {
         "id": "urn:ngm:class:parallelogram-linkages",
         "label": "Parallelogram Linkages"
-      },
-      {
-        "id": "urn:ngm:class:end-effector",
-        "label": "End-Effector Platform"
       }
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:actuators",
+        "id": "urn:ngm:class:actuator",
         "label": "High-Performance Actuators"
       },
       {
         "id": "urn:ngm:class:synchronisation",
         "label": "Synchronisation"
-      },
-      {
-        "id": "urn:ngm:class:actuators",
-        "label": "High-Performance Actuators"
       },
       {
         "id": "urn:ngm:class:stiff-support-structure",
@@ -192,11 +172,6 @@
       "id": "urn:ngm:class:robot",
       "label": "Robot",
       "slug": "robot"
-    },
-    {
-      "id": "urn:ngm:class:technology-domain",
-      "label": "Technology Domain",
-      "slug": "technology-domain"
     },
     {
       "id": "urn:ngm:class:infra-computing-and-cloud",
@@ -316,16 +291,16 @@
         "label": "Safety Standard"
       },
       {
-        "id": "urn:ngm:class:safety-standards",
-        "label": "Safety Standards"
-      },
-      {
         "id": "urn:ngm:class:formal-verification",
         "label": "Formal Verification"
       },
       {
         "id": "urn:ngm:class:functional-safety",
         "label": "Functional Safety"
+      },
+      {
+        "id": "urn:ngm:class:real-time-computing",
+        "label": "Real-Time Computing"
       }
     ],
     "enables": [

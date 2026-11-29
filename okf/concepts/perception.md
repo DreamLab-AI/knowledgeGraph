@@ -13,7 +13,7 @@ is-a:
 hasPart:
   - urn:ngm:class:object-detection
   - urn:ngm:class:semantic-segmentation
-  - urn:ngm:class:speech-recognition
+  - urn:ngm:class:automatic-speech-recognition
   - urn:ngm:class:depth-estimation
 requires:
   - urn:ngm:class:sensor
@@ -35,7 +35,7 @@ bridgesTo:
   - urn:ngm:class:digital-twin
 uses:
   - urn:ngm:class:convolutional-neural-network
-  - urn:ngm:class:transformer
+  - urn:ngm:class:transformer-architecture
   - urn:ngm:class:point-cloud
   - urn:ngm:class:deep-learning
 relatedTo:

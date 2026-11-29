@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Grant Programs are structured resource allocation mechanisms through which DAOs and blockchain protocols deploy governance treasuries to ecosystem development, public goods, protocol research, and community initiatives. They range from prospective grants and quadratic funding (Gitcoin) to retroactive public goods funding (Optimism RetroPGF), and are administered by elected committees, independent foundations, or algorithmic allocation systems.",
+  "definition": "A grant programme, in blockchain governance, is a structured mechanism by which a decentralised autonomous organisation, protocol foundation or network treasury allocates funds to external contributors for development, research, public goods or ecosystem growth. Programmes differ in who decides (committees, token holders, foundations or algorithms), when money is paid (before work, in milestones or retroactively) and what is rewarded (proposals, usage metrics or demonstrated impact).",
   "subClassOf": [
     {
       "id": "urn:ngm:class:bc-governance-and-regulation",
@@ -111,6 +111,10 @@
     ],
     "requires": [
       {
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
+      },
+      {
         "id": "urn:ngm:class:cryptographic-hash-function",
         "label": "Cryptographic Hash Function"
       },
@@ -119,14 +123,34 @@
         "label": "Distributed Consensus"
       },
       {
+        "id": "urn:ngm:class:immutability",
+        "label": "Immutability"
+      },
+      {
+        "id": "urn:ngm:class:network-node",
+        "label": "Network Node"
+      },
+      {
+        "id": "urn:ngm:class:node",
+        "label": "Node"
+      },
+      {
         "id": "urn:ngm:class:peer-to-peer-network",
         "label": "Peer-to-Peer Network"
       }
     ],
     "enables": [
       {
+        "id": "urn:ngm:class:blockchain-provenance",
+        "label": "Blockchain Provenance"
+      },
+      {
         "id": "urn:ngm:class:cryptocurrency",
         "label": "Cryptocurrency"
+      },
+      {
+        "id": "urn:ngm:class:decentralised-autonomous-organisation",
+        "label": "Decentralised Autonomous Organisation"
       },
       {
         "id": "urn:ngm:class:decentralised-finance",
@@ -137,30 +161,88 @@
         "label": "Digital Asset"
       },
       {
-        "id": "urn:ngm:class:supply-chain-transparency",
-        "label": "Supply Chain Transparency"
+        "id": "urn:ngm:class:nft",
+        "label": "NFT"
       },
       {
-        "id": "urn:ngm:class:token-economics",
-        "label": "Token Economics"
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
+      },
+      {
+        "id": "urn:ngm:class:supply-chain-transparency",
+        "label": "Supply Chain Transparency"
+      }
+    ],
+    "contrastsWith": [
+      {
+        "id": "urn:ngm:class:centralised-database",
+        "label": "Centralised Database"
+      },
+      {
+        "id": "urn:ngm:class:traditional-financial-system",
+        "label": "Traditional Financial System"
       }
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:ai-energy-optimisation",
         "label": "AI Energy Optimisation"
       },
       {
+        "id": "urn:ngm:class:digital-identity",
+        "label": "Digital Identity"
+      },
+      {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
       },
       {
+        "id": "urn:ngm:class:federated-learning",
+        "label": "Federated Learning"
+      },
+      {
+        "id": "urn:ngm:class:supply-chain-management",
+        "label": "Supply Chain Management"
+      },
+      {
         "id": "urn:ngm:class:telecollaboration",
         "label": "Telecollaboration"
+      }
+    ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
+      },
+      {
+        "id": "urn:ngm:class:cryptographic-hash",
+        "label": "Cryptographic Hash"
+      },
+      {
+        "id": "urn:ngm:class:digital-signature",
+        "label": "Digital Signature"
+      },
+      {
+        "id": "urn:ngm:class:merkle-tree",
+        "label": "Merkle Tree"
+      },
+      {
+        "id": "urn:ngm:class:peer-to-peer-network",
+        "label": "Peer-to-Peer Network"
+      },
+      {
+        "id": "urn:ngm:class:public-key-cryptography",
+        "label": "Public Key Cryptography"
+      }
+    ],
+    "standardizedBy": [
+      {
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
       }
     ],
     "relatedTo": [
@@ -175,6 +257,26 @@
       {
         "id": "urn:ngm:class:regulatory-technology",
         "label": "Regulatory Technology"
+      },
+      {
+        "id": "urn:ngm:class:bitcoin",
+        "label": "Bitcoin"
+      },
+      {
+        "id": "urn:ngm:class:blockchain-interoperability",
+        "label": "Blockchain Interoperability"
+      },
+      {
+        "id": "urn:ngm:class:cryptocurrency",
+        "label": "Cryptocurrency"
+      },
+      {
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
+      },
+      {
+        "id": "urn:ngm:class:ethereum",
+        "label": "Ethereum"
       }
     ]
   },
@@ -382,5 +484,102 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1809.06421"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://gov.gitcoin.co/t/gitcoin-grants-rounds-gr1-gg24/25253"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://gitcoin.co/campaigns/gitcoin-grants-24-gg24"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://gitcoin.co/apps/gitcoin-grants-stack"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://github.com/gitcoinco/gitcoin_co_30/issues/565"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://caper.network/wiki/dao-governance/concepts/treasury/retroactive-public-goods-funding"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://gov.optimism.io/t/retropgf-rf-rounds-1-7-uncovering-the-trends-in-participation-categories-op-allocation/10208"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://gov.optimism.io/t/retropgf-rf-evolution-numbers/10128"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://forum.arbitrum.foundation/t/incentive-program-assessments-recommendations/29276"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.arbitrumhub.io/incentive-programs/short-term-incentive-program/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.arbitrumhub.io/incentive-programs/long-term-incentive-pilot-program/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://substack.com/home/post/p-160781363"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://caper.network/wiki/daos/networks/arbitrum-dao"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://gitcoin.co/apps/arbitrum-dao-grants"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://blockworks.com/token-transparency/filing/uniswap"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://gov.uniswap.org/t/uniswap-foundation-summary-fy-2025-financials/26068"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.uniswapfoundation.org/grants"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.web3grant.com/guides/aave-grants-dao"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.web3grant.com/guides/web3-grant-programs-closed-2026"
+    }
+  ]
 }

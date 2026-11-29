@@ -138,30 +138,34 @@
         "label": "Forward Diffusion Process"
       },
       {
+        "id": "urn:ngm:class:forward-noising-process",
+        "label": "Forward Noising Process"
+      },
+      {
         "id": "urn:ngm:class:latent-encoder",
         "label": "Latent Encoder"
+      },
+      {
+        "id": "urn:ngm:class:reverse-denoising-process",
+        "label": "Reverse Denoising Process"
       },
       {
         "id": "urn:ngm:class:reverse-diffusion-process",
         "label": "Reverse Diffusion Process"
       },
       {
-        "id": "urn:ngm:class:u-net-backbone",
-        "label": "U-Net Backbone"
-      },
-      {
-        "id": "urn:ngm:class:variational-autoencoder",
-        "label": "Variational Autoencoder"
-      },
-      {
-        "id": "urn:ngm:class:autoencoder",
-        "label": "Autoencoder"
+        "id": "urn:ngm:class:sampler",
+        "label": "Sampler"
       }
     ],
     "requires": [
       {
         "id": "urn:ngm:class:backpropagation",
         "label": "Backpropagation"
+      },
+      {
+        "id": "urn:ngm:class:differentiable-architecture",
+        "label": "Differentiable Architecture"
       },
       {
         "id": "urn:ngm:class:gpu-compute",
@@ -184,15 +188,15 @@
         "label": "Training Data"
       },
       {
-        "id": "urn:ngm:class:computational-infrastructure",
-        "label": "Computational Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:neural-network",
-        "label": "Neural Network"
+        "id": "urn:ngm:class:training-data-distribution",
+        "label": "Training Data Distribution"
       }
     ],
     "enables": [
+      {
+        "id": "urn:ngm:class:3-d-generation",
+        "label": "3D Generation"
+      },
       {
         "id": "urn:ngm:class:3d-asset-generation",
         "label": "3D Asset Generation"
@@ -210,23 +214,23 @@
         "label": "Drug Discovery"
       },
       {
+        "id": "urn:ngm:class:image-editing",
+        "label": "Image Editing"
+      },
+      {
         "id": "urn:ngm:class:image-generation",
         "label": "Image Generation"
       },
       {
-        "id": "urn:ngm:class:medical-imaging",
-        "label": "Medical Imaging Synthesis"
-      },
-      {
-        "id": "urn:ngm:class:protein-structure-design",
-        "label": "Protein Structure Design"
-      },
-      {
-        "id": "urn:ngm:class:synthetic-data-generation",
-        "label": "Synthetic Data Generation"
+        "id": "urn:ngm:class:image-synthesis",
+        "label": "Image Synthesis"
       }
     ],
     "dependsOn": [
+      {
+        "id": "urn:ngm:class:deep-learning",
+        "label": "Deep Learning"
+      },
       {
         "id": "urn:ngm:class:gaussian-distribution",
         "label": "Gaussian Distribution"
@@ -240,24 +244,20 @@
         "label": "Markov Chain"
       },
       {
+        "id": "urn:ngm:class:nonequilibrium-thermodynamics",
+        "label": "Nonequilibrium Thermodynamics"
+      },
+      {
         "id": "urn:ngm:class:probability-theory",
         "label": "Probability Theory"
       },
       {
-        "id": "urn:ngm:class:attention-mechanism",
-        "label": "Attention Mechanism"
+        "id": "urn:ngm:class:stochastic-calculus",
+        "label": "Stochastic Calculus"
       },
       {
-        "id": "urn:ngm:class:backpropagation",
-        "label": "Backpropagation"
-      },
-      {
-        "id": "urn:ngm:class:batch-normalisation",
-        "label": "Batch Normalisation"
-      },
-      {
-        "id": "urn:ngm:class:stochastic-gradient-descent",
-        "label": "Stochastic Gradient Descent"
+        "id": "urn:ngm:class:variational-inference",
+        "label": "Variational Inference"
       }
     ],
     "implements": [
@@ -266,32 +266,32 @@
         "label": "Denoising Objective"
       },
       {
+        "id": "urn:ngm:class:denoising-score-matching",
+        "label": "Denoising Score Matching"
+      },
+      {
+        "id": "urn:ngm:class:flow-matching",
+        "label": "Flow Matching"
+      },
+      {
         "id": "urn:ngm:class:markov-chain-monte-carlo",
         "label": "Markov Chain Monte Carlo"
+      },
+      {
+        "id": "urn:ngm:class:rectified-flow",
+        "label": "Rectified Flow"
       },
       {
         "id": "urn:ngm:class:score-matching",
         "label": "Score Matching"
       },
       {
+        "id": "urn:ngm:class:stochastic-differential-equation",
+        "label": "Stochastic Differential Equation"
+      },
+      {
         "id": "urn:ngm:class:variational-lower-bound",
         "label": "Variational Lower Bound"
-      },
-      {
-        "id": "urn:ngm:class:reinforcement-learning",
-        "label": "Reinforcement Learning"
-      },
-      {
-        "id": "urn:ngm:class:self-supervised-learning",
-        "label": "Self-Supervised Learning"
-      },
-      {
-        "id": "urn:ngm:class:supervised-learning",
-        "label": "Supervised Learning"
-      },
-      {
-        "id": "urn:ngm:class:transfer-learning",
-        "label": "Transfer Learning"
       }
     ],
     "contrastsWith": [
@@ -372,8 +372,20 @@
         "label": "Classifier-Free Guidance"
       },
       {
+        "id": "urn:ngm:class:clip-encoder",
+        "label": "CLIP Encoder"
+      },
+      {
         "id": "urn:ngm:class:control-net",
         "label": "ControlNet"
+      },
+      {
+        "id": "urn:ngm:class:cross-attention",
+        "label": "Cross Attention"
+      },
+      {
+        "id": "urn:ngm:class:diffusion-transformer",
+        "label": "Diffusion Transformer"
       },
       {
         "id": "urn:ngm:class:neural-network",
@@ -382,18 +394,6 @@
       {
         "id": "urn:ngm:class:rectified-flow",
         "label": "Rectified Flow"
-      },
-      {
-        "id": "urn:ngm:class:text-encoder",
-        "label": "CLIP Text Encoder"
-      },
-      {
-        "id": "urn:ngm:class:u-net",
-        "label": "U-Net"
-      },
-      {
-        "id": "urn:ngm:class:variational-autoencoder",
-        "label": "Variational Autoencoder"
       }
     ],
     "supports": [
@@ -410,24 +410,24 @@
         "label": "Content Provenance"
       },
       {
+        "id": "urn:ngm:class:creative-tools",
+        "label": "Creative Tools"
+      },
+      {
+        "id": "urn:ngm:class:drug-discovery",
+        "label": "Drug Discovery"
+      },
+      {
+        "id": "urn:ngm:class:game-asset-generation",
+        "label": "Game Asset Generation"
+      },
+      {
+        "id": "urn:ngm:class:medical-image-synthesis",
+        "label": "Medical Image Synthesis"
+      },
+      {
         "id": "urn:ngm:class:responsible-ai",
         "label": "Responsible AI"
-      },
-      {
-        "id": "urn:ngm:class:decentralized-ai",
-        "label": "Decentralized AI"
-      },
-      {
-        "id": "urn:ngm:class:federated-learning",
-        "label": "Federated Learning"
-      },
-      {
-        "id": "urn:ngm:class:decision-support",
-        "label": "Decision Support"
-      },
-      {
-        "id": "urn:ngm:class:intelligent-automation",
-        "label": "Intelligent Automation"
       }
     ],
     "standardizedBy": [
@@ -436,28 +436,32 @@
         "label": "C2PA Coalition for Content Provenance and Authenticity"
       },
       {
+        "id": "urn:ngm:class:cvpr",
+        "label": "CVPR"
+      },
+      {
+        "id": "urn:ngm:class:fid-benchmark-protocol",
+        "label": "FID Benchmark Protocol"
+      },
+      {
+        "id": "urn:ngm:class:iclr",
+        "label": "ICLR"
+      },
+      {
+        "id": "urn:ngm:class:icml",
+        "label": "ICML"
+      },
+      {
         "id": "urn:ngm:class:mlcommons",
         "label": "MLCommons MLPerf"
       },
       {
+        "id": "urn:ngm:class:neur-ips",
+        "label": "NeurIPS"
+      },
+      {
         "id": "urn:ngm:class:iso-iec-22989-2022",
         "label": "ISO/IEC 22989:2022"
-      },
-      {
-        "id": "urn:ngm:class:nist-ai-standards",
-        "label": "NIST AI Standards"
-      },
-      {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
-      },
-      {
-        "id": "urn:ngm:class:nist-ai-risk-management-framework",
-        "label": "NIST AI Risk Management Framework"
-      },
-      {
-        "id": "urn:ngm:class:alan-turing-institute",
-        "label": "Alan Turing Institute"
       }
     ],
     "partOf": [
@@ -468,6 +472,10 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:deep-generative-model",
+        "label": "Deep Generative Model"
+      },
+      {
         "id": "urn:ngm:class:flow-matching",
         "label": "Flow Matching"
       },
@@ -476,28 +484,24 @@
         "label": "Foundation Model"
       },
       {
+        "id": "urn:ngm:class:generative-ai",
+        "label": "Generative AI"
+      },
+      {
         "id": "urn:ngm:class:large-language-model",
         "label": "Large Language Model"
+      },
+      {
+        "id": "urn:ngm:class:latent-variable-model",
+        "label": "Latent Variable Model"
       },
       {
         "id": "urn:ngm:class:markov-chain",
         "label": "Markov Chain"
       },
       {
-        "id": "urn:ngm:class:multimodal-model",
-        "label": "Multimodal Model"
-      },
-      {
-        "id": "urn:ngm:class:score-based-generative-model",
-        "label": "Score-Based Generative Model"
-      },
-      {
-        "id": "urn:ngm:class:stochastic-differential-equation",
-        "label": "Stochastic Differential Equation"
-      },
-      {
-        "id": "urn:ngm:class:attention-mechanism",
-        "label": "Attention Mechanism"
+        "id": "urn:ngm:class:markov-chain-model",
+        "label": "Markov Chain Model"
       }
     ]
   },
@@ -506,6 +510,10 @@
     {
       "slug": "classifier-free-guidance",
       "label": "classifier-free guidance"
+    },
+    {
+      "slug": "energy-based-model",
+      "label": "Energy-Based Model"
     },
     {
       "slug": "sampling",

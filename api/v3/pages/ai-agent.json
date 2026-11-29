@@ -4,18 +4,18 @@
   "slug": "ai-agent",
   "public": true,
   "classIri": "urn:ngm:class:ai-agent",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A software system that perceives its environment, makes decisions and takes actions to achieve goals, often using a language model together with tools and memory.",
+  "definition": "An AI agent is a software system that pursues a goal by repeatedly observing its environment, choosing an action and carrying it out, usually through tools, instead of returning one response to one prompt. Since 2022 the term has mostly meant a language model run in a loop with tool access, memory and guardrails, although it also covers the older rational-agent tradition of symbolic planning and reinforcement learning from which the concept descends.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:autonomous-agent",
@@ -32,7 +32,7 @@
   ],
   "entityType": "Class",
   "qualityScore": 0.89,
-  "maturity": "growing",
+  "maturity": "emerging",
   "relationships": {
     "hasPart": [
       {
@@ -66,6 +66,50 @@
       {
         "id": "urn:ngm:class:observation-interface",
         "label": "Observation Interface"
+      },
+      {
+        "id": "urn:ngm:class:action-execution",
+        "label": "Action Execution"
+      },
+      {
+        "id": "urn:ngm:class:orchestration",
+        "label": "Orchestration"
+      },
+      {
+        "id": "urn:ngm:class:action-executor",
+        "label": "Action Executor"
+      },
+      {
+        "id": "urn:ngm:class:decision-engine",
+        "label": "Decision Engine"
+      },
+      {
+        "id": "urn:ngm:class:knowledge-base",
+        "label": "Knowledge Base"
+      },
+      {
+        "id": "urn:ngm:class:tool-use",
+        "label": "Tool Use System"
+      },
+      {
+        "id": "urn:ngm:class:communication-protocol",
+        "label": "Communication Protocol"
+      },
+      {
+        "id": "urn:ngm:class:learning-module",
+        "label": "Learning Module"
+      },
+      {
+        "id": "urn:ngm:class:perception-system",
+        "label": "Perception System"
+      },
+      {
+        "id": "urn:ngm:class:memory-system",
+        "label": "Memory System"
+      },
+      {
+        "id": "urn:ngm:class:goal-planner",
+        "label": "Goal Planner"
       }
     ],
     "requires": [
@@ -96,6 +140,50 @@
       {
         "id": "urn:ngm:class:context-window",
         "label": "Context Window"
+      },
+      {
+        "id": "urn:ngm:class:memory-store",
+        "label": "Memory Store"
+      },
+      {
+        "id": "urn:ngm:class:reasoning",
+        "label": "Reasoning"
+      },
+      {
+        "id": "urn:ngm:class:memory",
+        "label": "Memory"
+      },
+      {
+        "id": "urn:ngm:class:action-space",
+        "label": "Action Space"
+      },
+      {
+        "id": "urn:ngm:class:authentication-system",
+        "label": "Authentication System"
+      },
+      {
+        "id": "urn:ngm:class:environment-model",
+        "label": "Environment Model"
+      },
+      {
+        "id": "urn:ngm:class:sensor-input",
+        "label": "Sensor Input"
+      },
+      {
+        "id": "urn:ngm:class:reward-function",
+        "label": "Reward Function"
+      },
+      {
+        "id": "urn:ngm:class:api-access",
+        "label": "API Access"
+      },
+      {
+        "id": "urn:ngm:class:resource-budget",
+        "label": "Resource Budget"
+      },
+      {
+        "id": "urn:ngm:class:goal-specification",
+        "label": "Goal Specification"
       }
     ],
     "enables": [
@@ -108,7 +196,7 @@
         "label": "Task Automation"
       },
       {
-        "id": "urn:ngm:class:multi-agent-systems",
+        "id": "urn:ngm:class:multi-agent-system",
         "label": "Multi-Agent Systems"
       },
       {
@@ -122,6 +210,50 @@
       {
         "id": "urn:ngm:class:autonomous-decision-making",
         "label": "Autonomous Decision Making"
+      },
+      {
+        "id": "urn:ngm:class:workflow-automation",
+        "label": "Workflow Automation"
+      },
+      {
+        "id": "urn:ngm:class:scientific-discovery",
+        "label": "Scientific Discovery"
+      },
+      {
+        "id": "urn:ngm:class:emergent-behavior",
+        "label": "Emergent Behaviour"
+      },
+      {
+        "id": "urn:ngm:class:adaptive-behaviour",
+        "label": "Adaptive Behavior"
+      },
+      {
+        "id": "urn:ngm:class:autonomous-operation",
+        "label": "Autonomous Operation"
+      },
+      {
+        "id": "urn:ngm:class:browser-automation",
+        "label": "Browser Automation"
+      },
+      {
+        "id": "urn:ngm:class:file-system",
+        "label": "File System Access"
+      },
+      {
+        "id": "urn:ngm:class:multi-agent-coordination",
+        "label": "Multi-Agent Coordination"
+      },
+      {
+        "id": "urn:ngm:class:code-generation",
+        "label": "Code Generation"
+      },
+      {
+        "id": "urn:ngm:class:goal-achievement",
+        "label": "Goal Achievement"
+      },
+      {
+        "id": "urn:ngm:class:database-interaction",
+        "label": "Database Interaction"
       }
     ],
     "dependsOn": [
@@ -144,6 +276,14 @@
       {
         "id": "urn:ngm:class:agent-frameworks",
         "label": "Agent Frameworks"
+      },
+      {
+        "id": "urn:ngm:class:function-calling",
+        "label": "Function Calling"
+      },
+      {
+        "id": "urn:ngm:class:task-planning",
+        "label": "Task Planning"
       }
     ],
     "implements": [
@@ -166,6 +306,42 @@
       {
         "id": "urn:ngm:class:plan-and-execute",
         "label": "Plan and Execute"
+      },
+      {
+        "id": "urn:ngm:class:re-act",
+        "label": "ReAct Framework"
+      },
+      {
+        "id": "urn:ngm:class:autonomous-behavior",
+        "label": "Autonomous Behavior"
+      },
+      {
+        "id": "urn:ngm:class:decision-making",
+        "label": "Decision Making"
+      },
+      {
+        "id": "urn:ngm:class:meta-learning",
+        "label": "Meta-Learning"
+      },
+      {
+        "id": "urn:ngm:class:transfer-learning",
+        "label": "Transfer Learning"
+      },
+      {
+        "id": "urn:ngm:class:active-learning",
+        "label": "Active Learning"
+      },
+      {
+        "id": "urn:ngm:class:imitation-learning",
+        "label": "Imitation Learning"
+      },
+      {
+        "id": "urn:ngm:class:reinforcement-learning",
+        "label": "Reinforcement Learning"
+      },
+      {
+        "id": "urn:ngm:class:planning-algorithm",
+        "label": "Planning Algorithm"
       }
     ],
     "contrastsWith": [
@@ -184,6 +360,10 @@
       {
         "id": "urn:ngm:class:conversational-ai",
         "label": "Conversational AI"
+      },
+      {
+        "id": "urn:ngm:class:single-agent-system",
+        "label": "Single-Agent System"
       }
     ],
     "bridgesTo": [
@@ -214,6 +394,70 @@
       {
         "id": "urn:ngm:class:scientific-discovery",
         "label": "Scientific Discovery"
+      },
+      {
+        "id": "urn:ngm:class:robotic-system",
+        "label": "Robotic Systems"
+      },
+      {
+        "id": "urn:ngm:class:agentic-internet",
+        "label": "Agentic Internet"
+      },
+      {
+        "id": "urn:ngm:class:intelligent-virtual-entity",
+        "label": "Intelligent Virtual Entity"
+      },
+      {
+        "id": "urn:ngm:class:autonomous-robot",
+        "label": "Autonomous Robot"
+      },
+      {
+        "id": "urn:ngm:class:metaverse",
+        "label": "Metaverse"
+      },
+      {
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
+      },
+      {
+        "id": "urn:ngm:class:autonomous-economic-agent",
+        "label": "Autonomous Economic Agent"
+      },
+      {
+        "id": "urn:ngm:class:bitcoin-trading-bot",
+        "label": "Bitcoin Trading Bot"
+      },
+      {
+        "id": "urn:ngm:class:cryptocurrency",
+        "label": "Cryptocurrency"
+      },
+      {
+        "id": "urn:ngm:class:algorithmic-trading",
+        "label": "Algorithmic Trading"
+      },
+      {
+        "id": "urn:ngm:class:defi-agent",
+        "label": "DeFi Agent"
+      },
+      {
+        "id": "urn:ngm:class:decentralised-finance",
+        "label": "Decentralised Finance"
+      },
+      {
+        "id": "urn:ngm:class:protocol-interaction",
+        "label": "Protocol Interaction"
+      },
+      {
+        "id": "urn:ngm:class:lightning-network-node",
+        "label": "Lightning Network Node"
+      },
+      {
+        "id": "urn:ngm:class:bitcoin-proof-of-work-protocol",
+        "label": "Bitcoin Proof-of-Work Protocol"
+      },
+      {
+        "id": "urn:ngm:class:payment-channel-management",
+        "label": "Payment Channel Management"
       }
     ],
     "uses": [
@@ -313,16 +557,28 @@
         "label": "Prompt Injection"
       },
       {
-        "id": "urn:ngm:class:ai-agents",
-        "label": "AI Agents"
-      },
-      {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
       },
       {
         "id": "urn:ngm:class:emergence",
         "label": "Emergence"
+      },
+      {
+        "id": "urn:ngm:class:ai-safety",
+        "label": "AI Safety"
+      },
+      {
+        "id": "urn:ngm:class:human-in-the-loop",
+        "label": "Human in the Loop"
+      },
+      {
+        "id": "urn:ngm:class:coordination-protocol",
+        "label": "Coordination Protocol"
+      },
+      {
+        "id": "urn:ngm:class:artificial-intelligence-core",
+        "label": "Artificial Intelligence Core"
       }
     ]
   },
@@ -366,14 +622,6 @@
   "inheritedRelations": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:action-executor",
-        "label": "Action Executor"
-      },
-      {
-        "id": "urn:ngm:class:decision-engine",
-        "label": "Decision Engine"
-      },
-      {
         "id": "urn:ngm:class:goal-system",
         "label": "Goal System"
       },
@@ -396,6 +644,14 @@
       {
         "id": "urn:ngm:class:computer-vision",
         "label": "Computer Vision"
+      },
+      {
+        "id": "urn:ngm:class:conversational-ai",
+        "label": "Conversational AI"
+      },
+      {
+        "id": "urn:ngm:class:fraud-detection",
+        "label": "Fraud Detection"
       }
     ],
     "requires": [
@@ -404,16 +660,8 @@
         "label": "Computational Resources"
       },
       {
-        "id": "urn:ngm:class:goal-specification",
-        "label": "Goal Specification"
-      },
-      {
         "id": "urn:ngm:class:runtime-environment",
         "label": "Runtime Environment"
-      },
-      {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
       },
       {
         "id": "urn:ngm:class:environment",
@@ -424,12 +672,20 @@
         "label": "Goal"
       },
       {
-        "id": "urn:ngm:class:computational-infrastructure",
-        "label": "Computational Infrastructure"
+        "id": "urn:ngm:class:human-oversight",
+        "label": "Human Oversight"
       },
       {
-        "id": "urn:ngm:class:neural-network",
-        "label": "Neural Network"
+        "id": "urn:ngm:class:inference-compute",
+        "label": "Inference Compute"
+      },
+      {
+        "id": "urn:ngm:class:tool-definition",
+        "label": "Tool Definition"
+      },
+      {
+        "id": "urn:ngm:class:computational-infrastructure",
+        "label": "Computational Infrastructure"
       }
     ],
     "enables": [
@@ -454,16 +710,16 @@
         "label": "Process Automation"
       },
       {
-        "id": "urn:ngm:class:emergent-behavior",
-        "label": "Emergent Behaviour"
+        "id": "urn:ngm:class:agentic-workflow",
+        "label": "Agentic Workflow"
       },
       {
-        "id": "urn:ngm:class:autonomous-system",
-        "label": "Autonomous System"
+        "id": "urn:ngm:class:ai-augmented-software-engineering",
+        "label": "AI Software Engineering"
       },
       {
-        "id": "urn:ngm:class:intelligent-automation",
-        "label": "Intelligent Automation"
+        "id": "urn:ngm:class:autonomous-task-execution",
+        "label": "Autonomous Task Execution"
       }
     ],
     "dependsOn": [
@@ -480,21 +736,57 @@
         "label": "Knowledge Base"
       },
       {
+        "id": "urn:ngm:class:constitutional-ai",
+        "label": "Constitutional AI"
+      },
+      {
+        "id": "urn:ngm:class:function-calling-api",
+        "label": "Function Calling API"
+      },
+      {
         "id": "urn:ngm:class:knowledge-representation",
         "label": "Knowledge Representation"
       },
       {
-        "id": "urn:ngm:class:sensor",
-        "label": "Sensor"
+        "id": "urn:ngm:class:reinforcement-learning-from-human-feedback",
+        "label": "Reinforcement Learning from Human Feedback"
+      },
+      {
+        "id": "urn:ngm:class:retrieval-augmented-generation",
+        "label": "Retrieval Augmented Generation"
       }
     ],
     "implements": [
       {
         "id": "urn:ngm:class:bdi-model",
         "label": "BDI Model"
+      },
+      {
+        "id": "urn:ngm:class:contract-net-protocol",
+        "label": "Contract Net Protocol"
+      },
+      {
+        "id": "urn:ngm:class:self-consistency",
+        "label": "Self-Consistency"
+      },
+      {
+        "id": "urn:ngm:class:subsumption-architecture",
+        "label": "Subsumption Architecture"
       }
     ],
     "contrastsWith": [
+      {
+        "id": "urn:ngm:class:digital-assistant-siri-alexa",
+        "label": "Digital Assistant (Siri/Alexa)"
+      },
+      {
+        "id": "urn:ngm:class:static-inference-pipeline",
+        "label": "Static Inference Pipeline"
+      },
+      {
+        "id": "urn:ngm:class:workflow-automation",
+        "label": "Workflow Automation"
+      },
       {
         "id": "urn:ngm:class:pervasive-computing",
         "label": "Pervasive Computing"
@@ -506,16 +798,20 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:autonomous-robot",
-        "label": "Autonomous Robot"
+        "id": "urn:ngm:class:agent-based-modelling",
+        "label": "Agent-Based Modelling"
       },
       {
-        "id": "urn:ngm:class:robotic-system",
-        "label": "Robotic System"
+        "id": "urn:ngm:class:reinforcement-learning",
+        "label": "Reinforcement Learning"
       },
       {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
+        "id": "urn:ngm:class:cognitive-architecture",
+        "label": "Cognitive Architecture"
+      },
+      {
+        "id": "urn:ngm:class:intelligent-system",
+        "label": "Intelligent System"
       },
       {
         "id": "urn:ngm:class:telecollaboration",
@@ -532,13 +828,25 @@
       {
         "id": "urn:ngm:class:extended-reality",
         "label": "Extended Reality"
-      },
-      {
-        "id": "urn:ngm:class:extended-reality-xr",
-        "label": "Extended Reality (XR)"
       }
     ],
     "uses": [
+      {
+        "id": "urn:ngm:class:agent-loop",
+        "label": "Agent Loop"
+      },
+      {
+        "id": "urn:ngm:class:agent-memory",
+        "label": "Agent Memory"
+      },
+      {
+        "id": "urn:ngm:class:large-language-model",
+        "label": "Large Language Model"
+      },
+      {
+        "id": "urn:ngm:class:tool-use",
+        "label": "Tool Use"
+      },
       {
         "id": "urn:ngm:class:deep-learning",
         "label": "Deep Learning"
@@ -552,41 +860,57 @@
         "label": "Agent Capability"
       },
       {
-        "id": "urn:ngm:class:bdi-model",
-        "label": "BDI Model"
-      },
-      {
-        "id": "urn:ngm:class:cryptographic-key",
-        "label": "Cryptographic Key"
-      },
-      {
-        "id": "urn:ngm:class:goal",
-        "label": "Goal"
-      },
-      {
-        "id": "urn:ngm:class:large-language-model",
-        "label": "Large Language Model"
-      },
-      {
-        "id": "urn:ngm:class:planning",
-        "label": "Planning"
+        "id": "urn:ngm:class:agent2-agent-protocol",
+        "label": "Agent2Agent Protocol"
       }
     ],
     "supports": [
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:customer-service-automation",
+        "label": "Customer Service Automation"
+      },
+      {
+        "id": "urn:ngm:class:drug-discovery",
+        "label": "Drug Discovery"
+      },
+      {
+        "id": "urn:ngm:class:enterprise-workflow",
+        "label": "Enterprise Workflow"
+      },
+      {
+        "id": "urn:ngm:class:personal-assistance",
+        "label": "Personal Assistance"
+      },
+      {
+        "id": "urn:ngm:class:robotics-control",
+        "label": "Robotics Control"
+      },
+      {
+        "id": "urn:ngm:class:scientific-research",
+        "label": "Scientific Research"
+      },
+      {
+        "id": "urn:ngm:class:software-engineering-automation",
+        "label": "Software Engineering Automation"
       },
       {
         "id": "urn:ngm:class:ai-ethics",
         "label": "AI Ethics"
-      },
-      {
-        "id": "urn:ngm:class:explainable-ai",
-        "label": "Explainable AI"
       }
     ],
     "standardizedBy": [
+      {
+        "id": "urn:ngm:class:agent2-agent-protocol",
+        "label": "Agent2Agent Protocol"
+      },
+      {
+        "id": "urn:ngm:class:fipa-acl-2002",
+        "label": "FIPA-ACL (2002)"
+      },
+      {
+        "id": "urn:ngm:class:owasp-llm-top-10-2025",
+        "label": "OWASP LLM Top 10 2025"
+      },
       {
         "id": "urn:ngm:class:open-xr",
         "label": "OpenXR"
@@ -616,12 +940,20 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:ai-infrastructure",
-        "label": "AI Infrastructure"
+        "id": "urn:ngm:class:agent-intent",
+        "label": "Agent Intent"
       },
       {
-        "id": "urn:ngm:class:ai-safety",
-        "label": "AI Safety"
+        "id": "urn:ngm:class:agent-task",
+        "label": "Agent Task"
+      },
+      {
+        "id": "urn:ngm:class:belief-desire-intention",
+        "label": "Belief Desire Intention"
+      },
+      {
+        "id": "urn:ngm:class:ai-infrastructure",
+        "label": "AI Infrastructure"
       },
       {
         "id": "urn:ngm:class:machine-learning",
@@ -638,14 +970,6 @@
       {
         "id": "urn:ngm:class:agent-identity",
         "label": "Agent Identity"
-      },
-      {
-        "id": "urn:ngm:class:agent-identity-set",
-        "label": "Agent Identity Set"
-      },
-      {
-        "id": "urn:ngm:class:agent-intent",
-        "label": "Agent Intent"
       }
     ]
   },
@@ -669,10 +993,6 @@
     {
       "slug": "autonomous-agent",
       "label": "Autonomous Agent"
-    },
-    {
-      "slug": "multi-agent-systems",
-      "label": "Multi-Agent Systems"
     },
     {
       "slug": "reinforcement-learning",
@@ -883,10 +1203,6 @@
       "label": "Multi-Agent Reinforcement Learning"
     },
     {
-      "slug": "ai-agents",
-      "label": "AI Agents"
-    },
-    {
       "slug": "ai-technique",
       "label": "AI-GroundedDomain"
     },
@@ -897,16 +1213,896 @@
     {
       "slug": "ai-research-area",
       "label": "ComputationAndIntelligenceDomain"
-    }
-  ],
-  "backlinks": [
+    },
     {
-      "slug": "ai-agents",
-      "label": "ai agents"
+      "slug": "memory",
+      "label": "Memory"
+    },
+    {
+      "slug": "reasoning",
+      "label": "Reasoning"
+    },
+    {
+      "slug": "action-execution",
+      "label": "Action Execution"
+    },
+    {
+      "slug": "autonomous-decision-making",
+      "label": "Autonomous Decision Making"
+    },
+    {
+      "slug": "workflow-automation",
+      "label": "Workflow Automation"
+    },
+    {
+      "slug": "vector-databases",
+      "label": "Vector Databases"
+    },
+    {
+      "slug": "re-act-framework",
+      "label": "ReAct Framework"
+    },
+    {
+      "slug": "plan-and-execute",
+      "label": "Plan and Execute"
+    },
+    {
+      "slug": "robotic-systems",
+      "label": "Robotic Systems"
+    },
+    {
+      "slug": "smart-contracts",
+      "label": "Smart Contracts"
+    },
+    {
+      "slug": "foundation-models",
+      "label": "Foundation Models"
+    },
+    {
+      "slug": "emergent-behaviour",
+      "label": "Emergent Behaviour"
+    },
+    {
+      "slug": "task-planning",
+      "label": "Task Planning"
+    },
+    {
+      "slug": "scientific-discovery",
+      "label": "Scientific Discovery"
+    },
+    {
+      "slug": "coordination-protocol",
+      "label": "Coordination Protocol"
+    },
+    {
+      "slug": "a-swe",
+      "label": "A-SWE"
+    },
+    {
+      "slug": "action-executor",
+      "label": "Action Executor"
+    },
+    {
+      "slug": "action-space",
+      "label": "Action Space"
+    },
+    {
+      "slug": "adaptive-behavior",
+      "label": "Adaptive Behavior"
+    },
+    {
+      "slug": "address-clustering",
+      "label": "Address Clustering"
+    },
+    {
+      "slug": "agent-autonomy",
+      "label": "Agent Autonomy"
+    },
+    {
+      "slug": "agentic-system",
+      "label": "Agentic System"
     },
     {
       "slug": "ai-model",
       "label": "AI Model"
+    },
+    {
+      "slug": "ai-techniques",
+      "label": "AI Techniques"
+    },
+    {
+      "slug": "alexa",
+      "label": "Alexa"
+    },
+    {
+      "slug": "algorithmic-trading",
+      "label": "Algorithmic Trading"
+    },
+    {
+      "slug": "alpha-go",
+      "label": "AlphaGo"
+    },
+    {
+      "slug": "anthropic",
+      "label": "Anthropic"
+    },
+    {
+      "slug": "anthropic-computer-use",
+      "label": "Anthropic Computer Use"
+    },
+    {
+      "slug": "anthropic-computer-use-documentation",
+      "label": "Anthropic Computer Use Documentation"
+    },
+    {
+      "slug": "api-access",
+      "label": "API Access"
+    },
+    {
+      "slug": "api-integration",
+      "label": "API Integration"
+    },
+    {
+      "slug": "arbitrage",
+      "label": "Arbitrage"
+    },
+    {
+      "slug": "authentication-system",
+      "label": "Authentication System"
+    },
+    {
+      "slug": "auto-gpt",
+      "label": "AutoGPT"
+    },
+    {
+      "slug": "automated-software-engineering",
+      "label": "Automated Software Engineering"
+    },
+    {
+      "slug": "autonomous-behavior",
+      "label": "Autonomous Behavior"
+    },
+    {
+      "slug": "autonomous-drone",
+      "label": "Autonomous Drone"
+    },
+    {
+      "slug": "autonomous-economic-agent",
+      "label": "Autonomous Economic Agent"
+    },
+    {
+      "slug": "autonomous-operation",
+      "label": "Autonomous Operation"
+    },
+    {
+      "slug": "baby-agi",
+      "label": "BabyAGI"
+    },
+    {
+      "slug": "beta-capability",
+      "label": "Beta Capability"
+    },
+    {
+      "slug": "bitcoin-node",
+      "label": "Bitcoin Node"
+    },
+    {
+      "slug": "bitcoin-trading-bot",
+      "label": "Bitcoin Trading Bot"
+    },
+    {
+      "slug": "blockchain-agent",
+      "label": "Blockchain Agent"
+    },
+    {
+      "slug": "blockchain-data-analysis",
+      "label": "Blockchain Data Analysis"
+    },
+    {
+      "slug": "blockchain-integration",
+      "label": "Blockchain Integration"
+    },
+    {
+      "slug": "browser-automation",
+      "label": "Browser Automation"
+    },
+    {
+      "slug": "browser-workflow",
+      "label": "Browser Workflow"
+    },
+    {
+      "slug": "bug-detection",
+      "label": "Bug Detection"
+    },
+    {
+      "slug": "business-workflow",
+      "label": "Business Workflow"
+    },
+    {
+      "slug": "channel-management-agent",
+      "label": "Channel Management Agent"
+    },
+    {
+      "slug": "chess-engine",
+      "label": "Chess Engine"
+    },
+    {
+      "slug": "claude-3-5-sonnet",
+      "label": "Claude 3.5 Sonnet"
+    },
+    {
+      "slug": "code-execution",
+      "label": "Code Execution"
+    },
+    {
+      "slug": "code-review",
+      "label": "Code Review"
+    },
+    {
+      "slug": "comfort-optimization",
+      "label": "Comfort Optimization"
+    },
+    {
+      "slug": "conversational-agent",
+      "label": "Conversational Agent"
+    },
+    {
+      "slug": "customer-support",
+      "label": "Customer Support"
+    },
+    {
+      "slug": "dao-agent",
+      "label": "DAO Agent"
+    },
+    {
+      "slug": "data-collection",
+      "label": "Data Collection"
+    },
+    {
+      "slug": "database-interaction",
+      "label": "Database Interaction"
+    },
+    {
+      "slug": "de-fi",
+      "label": "DeFi"
+    },
+    {
+      "slug": "de-fi-agent",
+      "label": "DeFi Agent"
+    },
+    {
+      "slug": "decentralised-finance",
+      "label": "Decentralised Finance"
+    },
+    {
+      "slug": "decision-engine",
+      "label": "Decision Engine"
+    },
+    {
+      "slug": "decision-making",
+      "label": "Decision Making"
+    },
+    {
+      "slug": "deep-research",
+      "label": "Deep Research"
+    },
+    {
+      "slug": "developer-tool",
+      "label": "Developer Tool"
+    },
+    {
+      "slug": "digital-task-automation",
+      "label": "Digital Task Automation"
+    },
+    {
+      "slug": "drug-discovery",
+      "label": "Drug Discovery"
+    },
+    {
+      "slug": "energy-management",
+      "label": "Energy Management"
+    },
+    {
+      "slug": "environment",
+      "label": "Environment"
+    },
+    {
+      "slug": "environment-model",
+      "label": "Environment Model"
+    },
+    {
+      "slug": "environmental-change",
+      "label": "Environmental Change"
+    },
+    {
+      "slug": "error-profile",
+      "label": "Error Profile"
+    },
+    {
+      "slug": "experiment-design",
+      "label": "Experiment Design"
+    },
+    {
+      "slug": "external-data",
+      "label": "External Data"
+    },
+    {
+      "slug": "file-system-access",
+      "label": "File System Access"
+    },
+    {
+      "slug": "financial-market",
+      "label": "Financial Market"
+    },
+    {
+      "slug": "game-ai",
+      "label": "Game AI"
+    },
+    {
+      "slug": "goal-achievement",
+      "label": "Goal Achievement"
+    },
+    {
+      "slug": "goal-planner",
+      "label": "Goal Planner"
+    },
+    {
+      "slug": "google-assistant",
+      "label": "Google Assistant"
+    },
+    {
+      "slug": "gpt-4-5",
+      "label": "GPT-4.5"
+    },
+    {
+      "slug": "hash-rate",
+      "label": "Hash Rate"
+    },
+    {
+      "slug": "high-frequency-trading",
+      "label": "High-Frequency Trading"
+    },
+    {
+      "slug": "human-intervention",
+      "label": "Human Intervention"
+    },
+    {
+      "slug": "ieee-p7009",
+      "label": "IEEE P7009"
+    },
+    {
+      "slug": "intelligent-system",
+      "label": "Intelligent System"
+    },
+    {
+      "slug": "interface-manipulation",
+      "label": "Interface Manipulation"
+    },
+    {
+      "slug": "intrusion-detection",
+      "label": "Intrusion Detection"
+    },
+    {
+      "slug": "knowledge-base",
+      "label": "Knowledge Base"
+    },
+    {
+      "slug": "lang-graph",
+      "label": "LangGraph"
+    },
+    {
+      "slug": "lightning-network-agent",
+      "label": "Lightning Network Agent"
+    },
+    {
+      "slug": "lightning-network-node",
+      "label": "Lightning Network Node"
+    },
+    {
+      "slug": "literature-review",
+      "label": "Literature Review"
+    },
+    {
+      "slug": "malware-analysis",
+      "label": "Malware Analysis"
+    },
+    {
+      "slug": "market-condition",
+      "label": "Market Condition"
+    },
+    {
+      "slug": "market-making",
+      "label": "Market Making"
+    },
+    {
+      "slug": "material-science",
+      "label": "Material Science"
+    },
+    {
+      "slug": "memory-system",
+      "label": "Memory System"
+    },
+    {
+      "slug": "meta-learning",
+      "label": "Meta-Learning"
+    },
+    {
+      "slug": "multi-agent-coordination",
+      "label": "Multi-Agent Coordination"
+    },
+    {
+      "slug": "multi-agent-system",
+      "label": "Multi-Agent System"
+    },
+    {
+      "slug": "multi-agent-systems-wooldridge",
+      "label": "Multi-Agent Systems (Wooldridge)"
+    },
+    {
+      "slug": "node-management-agent",
+      "label": "Node Management Agent"
+    },
+    {
+      "slug": "o3-mini",
+      "label": "o3-mini"
+    },
+    {
+      "slug": "open-ai-agent-research",
+      "label": "OpenAI Agent Research"
+    },
+    {
+      "slug": "open-ai-agents-sdk",
+      "label": "OpenAI Agents SDK"
+    },
+    {
+      "slug": "oracle-agent",
+      "label": "Oracle Agent"
+    },
+    {
+      "slug": "paper-summarization",
+      "label": "Paper Summarization"
+    },
+    {
+      "slug": "payment-channel",
+      "label": "Payment Channel"
+    },
+    {
+      "slug": "payment-channel-management",
+      "label": "Payment Channel Management"
+    },
+    {
+      "slug": "perception-action-cycle",
+      "label": "Perception-Action Cycle"
+    },
+    {
+      "slug": "personalized-recommendation",
+      "label": "Personalized Recommendation"
+    },
+    {
+      "slug": "planning-algorithm",
+      "label": "Planning Algorithm"
+    },
+    {
+      "slug": "poker-bot",
+      "label": "Poker Bot"
+    },
+    {
+      "slug": "pool-selection",
+      "label": "Pool Selection"
+    },
+    {
+      "slug": "protein-folding",
+      "label": "Protein Folding"
+    },
+    {
+      "slug": "protocol-interaction",
+      "label": "Protocol Interaction"
+    },
+    {
+      "slug": "reasoning-model",
+      "label": "Reasoning Model"
+    },
+    {
+      "slug": "reinforcement-learning-an-introduction-sutton-and-barto",
+      "label": "Reinforcement Learning: An Introduction (Sutton & Barto)"
+    },
+    {
+      "slug": "research-agent",
+      "label": "Research Agent"
+    },
+    {
+      "slug": "research-preview",
+      "label": "Research Preview"
+    },
+    {
+      "slug": "resource-budget",
+      "label": "Resource Budget"
+    },
+    {
+      "slug": "routing-strategy",
+      "label": "Routing Strategy"
+    },
+    {
+      "slug": "russell-and-norvig-ai-a-modern-approach",
+      "label": "Russell & Norvig AI: A Modern Approach"
+    },
+    {
+      "slug": "safety-guardrail",
+      "label": "Safety Guardrail"
+    },
+    {
+      "slug": "security-system",
+      "label": "Security System"
+    },
+    {
+      "slug": "security-threat",
+      "label": "Security Threat"
+    },
+    {
+      "slug": "sensor-input",
+      "label": "Sensor Input"
+    },
+    {
+      "slug": "siri",
+      "label": "Siri"
+    },
+    {
+      "slug": "smart-contract-agent",
+      "label": "Smart Contract Agent"
+    },
+    {
+      "slug": "smart-contract-auditing",
+      "label": "Smart Contract Auditing"
+    },
+    {
+      "slug": "smart-contract-deployment",
+      "label": "Smart Contract Deployment"
+    },
+    {
+      "slug": "software-agent",
+      "label": "Software Agent"
+    },
+    {
+      "slug": "star-craft-ai",
+      "label": "StarCraft AI"
+    },
+    {
+      "slug": "swarm-framework",
+      "label": "Swarm Framework"
+    },
+    {
+      "slug": "test-generation",
+      "label": "Test Generation"
+    },
+    {
+      "slug": "tool-use-system",
+      "label": "Tool Use System"
+    },
+    {
+      "slug": "trading-bot",
+      "label": "Trading Bot"
+    },
+    {
+      "slug": "trading-system",
+      "label": "Trading System"
+    },
+    {
+      "slug": "transaction-analysis",
+      "label": "Transaction Analysis"
+    },
+    {
+      "slug": "transfer-learning",
+      "label": "Transfer Learning"
+    },
+    {
+      "slug": "virtual-assistant",
+      "label": "Virtual Assistant"
+    },
+    {
+      "slug": "yield-farming",
+      "label": "Yield Farming"
+    },
+    {
+      "slug": "active-learning",
+      "label": "Active Learning"
+    },
+    {
+      "slug": "automated-market-maker",
+      "label": "Automated Market Maker"
+    },
+    {
+      "slug": "autonomous-robot",
+      "label": "Autonomous Robot"
+    },
+    {
+      "slug": "autonomous-vehicle",
+      "label": "Autonomous Vehicle"
+    },
+    {
+      "slug": "bitcoin",
+      "label": "Bitcoin"
+    },
+    {
+      "slug": "blockchain",
+      "label": "Blockchain"
+    },
+    {
+      "slug": "blockchain-oracle",
+      "label": "Blockchain Oracle"
+    },
+    {
+      "slug": "chat-gpt",
+      "label": "ChatGPT"
+    },
+    {
+      "slug": "claude",
+      "label": "Claude"
+    },
+    {
+      "slug": "code-generation",
+      "label": "Code Generation"
+    },
+    {
+      "slug": "communication-protocol",
+      "label": "Communication Protocol"
+    },
+    {
+      "slug": "compute-layer",
+      "label": "ComputeLayer"
+    },
+    {
+      "slug": "computer-vision",
+      "label": "Computer Vision"
+    },
+    {
+      "slug": "cross-chain-bridge",
+      "label": "Cross-Chain Bridge"
+    },
+    {
+      "slug": "cryptocurrency",
+      "label": "Cryptocurrency"
+    },
+    {
+      "slug": "dao-governance",
+      "label": "DAO Governance"
+    },
+    {
+      "slug": "data-layer",
+      "label": "DataLayer"
+    },
+    {
+      "slug": "decentralized-finance-de-fi",
+      "label": "Decentralized Finance (DeFi)"
+    },
+    {
+      "slug": "decentralized-governance",
+      "label": "Decentralized Governance"
+    },
+    {
+      "slug": "ethereum",
+      "label": "Ethereum"
+    },
+    {
+      "slug": "full-node",
+      "label": "Full Node"
+    },
+    {
+      "slug": "imitation-learning",
+      "label": "Imitation Learning"
+    },
+    {
+      "slug": "intelligent-virtual-entity",
+      "label": "Intelligent Virtual Entity"
+    },
+    {
+      "slug": "interoperability",
+      "label": "Interoperability"
+    },
+    {
+      "slug": "learning-module",
+      "label": "Learning Module"
+    },
+    {
+      "slug": "lightning-network",
+      "label": "Lightning Network"
+    },
+    {
+      "slug": "liquidity-pool",
+      "label": "Liquidity Pool"
+    },
+    {
+      "slug": "liquidity-provision",
+      "label": "Liquidity Provision"
+    },
+    {
+      "slug": "machine-learning",
+      "label": "Machine Learning"
+    },
+    {
+      "slug": "mempool",
+      "label": "Mempool"
+    },
+    {
+      "slug": "metaverse",
+      "label": "Metaverse"
+    },
+    {
+      "slug": "natural-language-processing",
+      "label": "Natural Language Processing"
+    },
+    {
+      "slug": "open-ai",
+      "label": "OpenAI"
+    },
+    {
+      "slug": "perception-system",
+      "label": "Perception System"
+    },
+    {
+      "slug": "reward-function",
+      "label": "Reward Function"
+    },
+    {
+      "slug": "robotic-system",
+      "label": "Robotic System"
+    },
+    {
+      "slug": "self-driving-car",
+      "label": "Self Driving Car"
+    }
+  ],
+  "backlinks": [
+    {
+      "slug": "ai-agent-coordination",
+      "label": "AI Agent Coordination"
+    },
+    {
+      "slug": "ai-alignment",
+      "label": "AI Alignment"
+    },
+    {
+      "slug": "ai-audit",
+      "label": "AI Audit"
+    },
+    {
+      "slug": "ai-board",
+      "label": "AI Board"
+    },
+    {
+      "slug": "ai-capability-discontinuity-model",
+      "label": "AI Capability Discontinuity Model"
+    },
+    {
+      "slug": "ai-companies",
+      "label": "AI Companies"
+    },
+    {
+      "slug": "ai-deployment",
+      "label": "AI Deployment"
+    },
+    {
+      "slug": "ai-development",
+      "label": "AI Development"
+    },
+    {
+      "slug": "ai-ethics-checklist",
+      "label": "AI Ethics Checklist"
+    },
+    {
+      "slug": "ai-ethics",
+      "label": "AI Ethics"
+    },
+    {
+      "slug": "ai-game-agent",
+      "label": "AI Game Agent"
+    },
+    {
+      "slug": "ai-governance-framework",
+      "label": "AI Governance Framework"
+    },
+    {
+      "slug": "ai-incident",
+      "label": "AI Incident"
+    },
+    {
+      "slug": "ai-liability",
+      "label": "AI Liability"
+    },
+    {
+      "slug": "ai-lifecycle",
+      "label": "AI Lifecycle"
+    },
+    {
+      "slug": "ai-model",
+      "label": "AI Model"
+    },
+    {
+      "slug": "ai-monitoring",
+      "label": "AI Monitoring"
+    },
+    {
+      "slug": "ai-office",
+      "label": "AI Office"
+    },
+    {
+      "slug": "ai-operator",
+      "label": "AI Operator"
+    },
+    {
+      "slug": "ai-provider",
+      "label": "AI Provider"
+    },
+    {
+      "slug": "ai-system-eu-definition",
+      "label": "AI System (EU Definition)"
+    },
+    {
+      "slug": "ai-system",
+      "label": "AI System"
+    },
+    {
+      "slug": "ai-tri-sm",
+      "label": "AI TRiSM"
+    },
+    {
+      "slug": "ai-trust-risk-and-security-management",
+      "label": "AI Trust Risk and Security Management"
+    },
+    {
+      "slug": "ai-trustworthiness",
+      "label": "AI Trustworthiness"
+    },
+    {
+      "slug": "ai-user",
+      "label": "AI User"
+    },
+    {
+      "slug": "ai-companions",
+      "label": "AI companions"
+    },
+    {
+      "slug": "ai-generated-content-disclosure",
+      "label": "AI-Generated Content Disclosure"
+    },
+    {
+      "slug": "aicafev6",
+      "label": "AICafev6"
+    },
+    {
+      "slug": "albert",
+      "label": "ALBERT"
+    },
+    {
+      "slug": "api-standard",
+      "label": "API Standard"
+    },
+    {
+      "slug": "ar-frame",
+      "label": "AR Frame"
+    },
+    {
+      "slug": "auc",
+      "label": "AUC"
+    },
+    {
+      "slug": "account-abstraction",
+      "label": "Account Abstraction"
+    },
+    {
+      "slug": "account-model",
+      "label": "Account Model"
+    },
+    {
+      "slug": "accountability-oecd",
+      "label": "Accountability (OECD)"
+    },
+    {
+      "slug": "adaptive-control",
+      "label": "Adaptive Control"
+    },
+    {
+      "slug": "agent-frameworks",
+      "label": "Agent Frameworks"
     },
     {
       "slug": "agent-harness",
@@ -921,6 +2117,38 @@
       "label": "Agent Memory"
     },
     {
+      "slug": "agent-orchestrator",
+      "label": "Agent Orchestrator"
+    },
+    {
+      "slug": "agent-runtime",
+      "label": "Agent Runtime"
+    },
+    {
+      "slug": "agent",
+      "label": "Agent"
+    },
+    {
+      "slug": "agentic-ai-practitioner-training-programme",
+      "label": "Agentic AI Practitioner Training Programme"
+    },
+    {
+      "slug": "agentic-workflow",
+      "label": "Agentic Workflow"
+    },
+    {
+      "slug": "apache-airflow",
+      "label": "Apache Airflow"
+    },
+    {
+      "slug": "apollo-research",
+      "label": "Apollo Research"
+    },
+    {
+      "slug": "artificial-intelligence-core",
+      "label": "Artificial Intelligence Core"
+    },
+    {
       "slug": "attention-weight",
       "label": "Attention Weight"
     },
@@ -929,16 +2157,108 @@
       "label": "AutoGen"
     },
     {
+      "slug": "autonomy-level",
+      "label": "Autonomy Level"
+    },
+    {
       "slug": "btc-layer-3",
       "label": "BTC Layer 3"
+    },
+    {
+      "slug": "blockchain-entity",
+      "label": "Blockchain Entity"
+    },
+    {
+      "slug": "blockchain-protocol",
+      "label": "Blockchain Protocol"
+    },
+    {
+      "slug": "blockchain",
+      "label": "Blockchain"
+    },
+    {
+      "slug": "brain-computer-interfaces",
+      "label": "Brain Computer Interfaces"
     },
     {
       "slug": "central-bank-digital-currency",
       "label": "Central Bank Digital Currency"
     },
     {
+      "slug": "chatbot",
+      "label": "Chatbot"
+    },
+    {
+      "slug": "closed-loop-control",
+      "label": "Closed-Loop Control"
+    },
+    {
+      "slug": "cold-chain-monitoring",
+      "label": "Cold Chain Monitoring"
+    },
+    {
+      "slug": "comfy-ui-client",
+      "label": "ComfyUI Client"
+    },
+    {
+      "slug": "comfy-ui-workflows",
+      "label": "ComfyUI Workflows"
+    },
+    {
       "slug": "commonsense-reasoning",
       "label": "Commonsense Reasoning"
+    },
+    {
+      "slug": "communication-protocol",
+      "label": "Communication Protocol"
+    },
+    {
+      "slug": "community-governance",
+      "label": "Community Governance"
+    },
+    {
+      "slug": "consensus-rule",
+      "label": "Consensus Rule"
+    },
+    {
+      "slug": "control-system",
+      "label": "Control System"
+    },
+    {
+      "slug": "creator-royalty-token",
+      "label": "Creator Royalty Token"
+    },
+    {
+      "slug": "cross-chain-messaging",
+      "label": "Cross-Chain Messaging"
+    },
+    {
+      "slug": "crypto-token",
+      "label": "Crypto Token"
+    },
+    {
+      "slug": "cryptographic-commitment",
+      "label": "Cryptographic Commitment"
+    },
+    {
+      "slug": "cryptographic-hash",
+      "label": "Cryptographic Hash"
+    },
+    {
+      "slug": "cryptographic-key-management",
+      "label": "Cryptographic Key Management"
+    },
+    {
+      "slug": "cryptographic-key",
+      "label": "Cryptographic Key"
+    },
+    {
+      "slug": "cryptographic-primitive",
+      "label": "Cryptographic Primitive"
+    },
+    {
+      "slug": "cryptographic-system",
+      "label": "Cryptographic System"
     },
     {
       "slug": "customer-service-automation",
@@ -949,20 +2269,160 @@
       "label": "Customer Support Automation"
     },
     {
+      "slug": "cybersecurity-standard",
+      "label": "Cybersecurity Standard"
+    },
+    {
+      "slug": "dc-servo-motor",
+      "label": "DC Servo Motor"
+    },
+    {
+      "slug": "defi-protocol",
+      "label": "DeFi Protocol"
+    },
+    {
+      "slug": "decentralised-application",
+      "label": "Decentralised Application"
+    },
+    {
+      "slug": "decentralised-autonomous-organisation",
+      "label": "decentralised autonomous organisation"
+    },
+    {
+      "slug": "decentralized-swarm-control",
+      "label": "Decentralized Swarm Control"
+    },
+    {
+      "slug": "deflationary-token",
+      "label": "Deflationary Token"
+    },
+    {
+      "slug": "delegated-proof-of-stake",
+      "label": "Delegated Proof of Stake"
+    },
+    {
+      "slug": "derivative-control",
+      "label": "Derivative Control"
+    },
+    {
+      "slug": "deterministic-finality",
+      "label": "Deterministic Finality"
+    },
+    {
+      "slug": "difficulty-adjustment",
+      "label": "Difficulty Adjustment"
+    },
+    {
+      "slug": "difficulty-target",
+      "label": "Difficulty Target"
+    },
+    {
+      "slug": "difficulty",
+      "label": "Difficulty"
+    },
+    {
+      "slug": "digital-wallet",
+      "label": "Digital Wallet"
+    },
+    {
+      "slug": "distributed-data-structure",
+      "label": "Distributed Data Structure"
+    },
+    {
+      "slug": "distributed-protocol",
+      "label": "Distributed Protocol"
+    },
+    {
+      "slug": "double-spending",
+      "label": "Double Spending"
+    },
+    {
+      "slug": "emc-standard",
+      "label": "EMC Standard"
+    },
+    {
+      "slug": "etsi-isg-ai",
+      "label": "ETSI ISG AI"
+    },
+    {
+      "slug": "etsi-isg-eni",
+      "label": "ETSI ISG ENI"
+    },
+    {
+      "slug": "electric-actuator",
+      "label": "Electric Actuator"
+    },
+    {
+      "slug": "electric-motor",
+      "label": "Electric Motor"
+    },
+    {
       "slug": "enterprise-workflow",
       "label": "Enterprise Workflow"
+    },
+    {
+      "slug": "exploratory-concepts-seed-space",
+      "label": "Exploratory Concepts Seed Space"
+    },
+    {
+      "slug": "feedback-control",
+      "label": "Feedback Control"
+    },
+    {
+      "slug": "food-safety-blockchain",
+      "label": "Food Safety Blockchain"
+    },
+    {
+      "slug": "form-based-interface",
+      "label": "Form-Based Interface"
+    },
+    {
+      "slug": "friction",
+      "label": "Friction"
+    },
+    {
+      "slug": "functional-safety",
+      "label": "Functional Safety"
+    },
+    {
+      "slug": "generative-ai-development-methodology",
+      "label": "Generative AI Development Methodology"
+    },
+    {
+      "slug": "gyroscope",
+      "label": "Gyroscope"
+    },
+    {
+      "slug": "hydraulic-actuator",
+      "label": "Hydraulic Actuator"
+    },
+    {
+      "slug": "internal-ai-harness",
+      "label": "Internal AI Harness"
+    },
+    {
+      "slug": "knowledge-grounding",
+      "label": "Knowledge Grounding"
+    },
+    {
+      "slug": "knowledge-work-augmentation",
+      "label": "Knowledge Work Augmentation"
     },
     {
       "slug": "lang-graph",
       "label": "LangGraph"
     },
     {
-      "slug": "lightning-and-similar-l2",
-      "label": "Lightning and Similar L2"
+      "slug": "liability",
+      "label": "Liability"
     },
     {
       "slug": "lightning-and-similar-l2",
       "label": "Lightning and Similar L2"
+    },
+    {
+      "slug": "metr",
+      "label": "METR"
     },
     {
       "slug": "meeting-ai-assistant",
@@ -973,8 +2433,12 @@
       "label": "Multi-Agent Coordination"
     },
     {
-      "slug": "nostr-protocol",
-      "label": "Nostr Protocol"
+      "slug": "multi-agent-orchestration-frameworks",
+      "label": "Multi-Agent Orchestration Frameworks"
+    },
+    {
+      "slug": "nostr",
+      "label": "Nostr"
     },
     {
       "slug": "open-ai-agents-sdk",
@@ -985,12 +2449,64 @@
       "label": "Particle Filter"
     },
     {
+      "slug": "perception-system",
+      "label": "Perception System"
+    },
+    {
+      "slug": "personal-agent-runtimes",
+      "label": "Personal Agent Runtimes"
+    },
+    {
       "slug": "rgb-and-client-side-validation",
       "label": "RGB and Client Side Validation"
     },
     {
+      "slug": "swe-bench",
+      "label": "SWE-bench"
+    },
+    {
+      "slug": "sandboxing",
+      "label": "Sandboxing"
+    },
+    {
+      "slug": "self-reflection",
+      "label": "Self-Reflection"
+    },
+    {
+      "slug": "selfish-mining",
+      "label": "Selfish Mining"
+    },
+    {
+      "slug": "shadow-it",
+      "label": "Shadow IT"
+    },
+    {
+      "slug": "situated-cognition",
+      "label": "Situated Cognition"
+    },
+    {
+      "slug": "sovereign-mesh",
+      "label": "Sovereign Mesh"
+    },
+    {
+      "slug": "state-persistence",
+      "label": "State Persistence"
+    },
+    {
+      "slug": "static-inference-pipeline",
+      "label": "Static Inference Pipeline"
+    },
+    {
       "slug": "subagent",
       "label": "Subagent"
+    },
+    {
+      "slug": "technology-programme-delivery-planning",
+      "label": "Technology Programme Delivery Planning"
+    },
+    {
+      "slug": "vision-claw-agentic-container",
+      "label": "VisionClaw Agentic Container"
     },
     {
       "slug": "voice-assistant",
@@ -1005,5 +2521,242 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://aima.cs.berkeley.edu/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1017/S0269888900008122"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.anthropic.com/research/building-effective-agents"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2302.04761"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2210.03629"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2201.11903"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2305.10601"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2310.04406"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2303.11366"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2310.08560"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2304.03442"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2308.11432"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2308.00352"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2308.08155"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://devblogs.microsoft.com/agent-framework/microsoft-agent-framework-version-1-0/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://aaif.io/blog/a2a-joins-aaif"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://openai.com/index/agentic-ai-foundation"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.linuxfoundation.org/press/agentic-ai-foundation-announces-four-new-projects-agent-skills-open-responses-openenv-and-opensandbox"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2310.06770"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified/"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2404.07972"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://benchmarkingagents.com/osworld/"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2307.13854"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2311.12983"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2308.03688"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2408.06292"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2503.14499"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://metr.org/blog/2026-01-29-time-horizon-1-1/"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027"
+    },
+    {
+      "id": "31",
+      "rel": "standard",
+      "resource": "https://genai.owasp.org/top-10-for-agentic-applications-2026/"
+    },
+    {
+      "id": "32",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2503.04957"
+    },
+    {
+      "id": "33",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2506.23844"
+    },
+    {
+      "id": "34",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "35",
+      "rel": "standard",
+      "resource": "https://www.consilium.europa.eu/en/press/press-releases/2026/06/29/artificial-intelligence-council-gives-final-green-light-to-simplify-and-streamline-rules/"
+    },
+    {
+      "id": "36",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2508.07407"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "http://incompleteideas.net/book/"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/nature16961"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.anthropic.com/news/3-5-models-and-computer-use"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://openai.com/index/introducing-operator/"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://openai.com/index/new-tools-for-building-agents/"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://openai.com/index/introducing-chatgpt-agent/"
+    },
+    {
+      "id": "24",
+      "rel": "standard",
+      "resource": "https://a2a-protocol.org/latest/specification/"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Model_Context_Protocol"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://aiagentinterviews.com/blog/agent-protocol-stack-late-2026-mcp-a2a-acp-ag-ui"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://www.nist.gov/news-events/news/2026/02/announcing-ai-agent-standards-initiative-interoperable-and-secure"
+    },
+    {
+      "id": "42",
+      "rel": "standard",
+      "resource": "https://genai.owasp.org/agentic-applications-2026/asi01-agent-goal-hijack/"
+    }
+  ]
 }

@@ -122,8 +122,8 @@
         "label": "Encryption"
       },
       {
-        "id": "urn:ngm:class:secure-multi-party-computation",
-        "label": "Secure Multi-Party Computation"
+        "id": "urn:ngm:class:multi-party-computation",
+        "label": "Multi-Party Computation"
       }
     ],
     "supports": [
@@ -142,8 +142,8 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:iso-iec-27001",
-        "label": "ISO/IEC 27001"
+        "id": "urn:ngm:class:iso-27001",
+        "label": "ISO 27001"
       },
       {
         "id": "urn:ngm:class:nist-cybersecurity-framework",
@@ -324,6 +324,10 @@
       {
         "id": "urn:ngm:class:digital-certificate",
         "label": "Digital Certificate"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -346,8 +350,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -372,8 +376,8 @@
         "label": "AI Governance Framework"
       },
       {
-        "id": "urn:ngm:class:ai-transparency-framework",
-        "label": "Ai Transparency Framework"
+        "id": "urn:ngm:class:transparency",
+        "label": "Transparency"
       },
       {
         "id": "urn:ngm:class:ai-governance",
@@ -405,24 +409,24 @@
   ],
   "backlinks": [
     {
-      "slug": "ai-risks",
-      "label": "AI Risks"
+      "slug": "ai-risk",
+      "label": "AI Risk"
     },
     {
-      "slug": "access-controls",
-      "label": "Access Controls"
+      "slug": "access-control",
+      "label": "Access Control"
     },
     {
       "slug": "asymmetric-encryption",
       "label": "Asymmetric Encryption"
     },
     {
-      "slug": "compliance-control",
-      "label": "Compliance Control"
+      "slug": "availability",
+      "label": "Availability"
     },
     {
-      "slug": "cryptography-security-and-privacy",
-      "label": "Cryptography Security and Privacy"
+      "slug": "compliance-control",
+      "label": "Compliance Control"
     },
     {
       "slug": "cryptography-security-and-privacy",
@@ -465,12 +469,20 @@
       "label": "Non-Repudiation"
     },
     {
+      "slug": "online-safety",
+      "label": "Online Safety"
+    },
+    {
       "slug": "penetration-testing",
       "label": "Penetration Testing"
     },
     {
       "slug": "privacy-preserving-analytics",
       "label": "Privacy Preserving Analytics"
+    },
+    {
+      "slug": "shadow-it",
+      "label": "Shadow IT"
     },
     {
       "slug": "threat-intelligence",

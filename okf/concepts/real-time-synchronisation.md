@@ -8,11 +8,11 @@ description: Real-time synchronisation is the continuous propagation of state ch
 maturity: established
 quality: 0.72
 is-a:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
 enables:
   - urn:ngm:class:multi-user-systems
 uses:
-  - urn:ngm:class:web-socket-protocol
+  - urn:ngm:class:web-socket
   - urn:ngm:class:consensus-protocol
 relatedTo:
   - urn:ngm:class:distributed-collaboration

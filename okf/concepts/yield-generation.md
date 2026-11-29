@@ -13,10 +13,10 @@ hasPart:
   - urn:ngm:class:staking-reward
 requires:
   - urn:ngm:class:collateral
-  - urn:ngm:class:token-economics
+  - urn:ngm:class:tokenomics
 enables:
   - urn:ngm:class:liquidity-mining
-  - urn:ngm:class:decentralized-finance-de-fi
+  - urn:ngm:class:decentralised-finance
   - urn:ngm:class:capital-efficiency
   - urn:ngm:class:passive-income
 dependsOn:

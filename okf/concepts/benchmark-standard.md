@@ -19,7 +19,6 @@ enables:
   - urn:ngm:class:vendor-selection
   - urn:ngm:class:regression
   - urn:ngm:class:performance-comparison
-  - urn:ngm:class:model-evaluation
   - urn:ngm:class:quality-assurance
 dependsOn:
   - urn:ngm:class:standards-body
@@ -35,7 +34,7 @@ uses:
 supports:
   - urn:ngm:class:regulatory-compliance
 standardizedBy:
-  - urn:ngm:class:standards-organization
+  - urn:ngm:class:standards-body
   - urn:ngm:class:iso-iec-jtc-1
 partOf:
   - urn:ngm:class:quality-assurance

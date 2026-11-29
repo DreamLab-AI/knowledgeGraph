@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Anomaly detection is a machine learning and statistical discipline concerned with identifying observations, sequences, or structural patterns that deviate significantly from a learned or assumed norm, signalling potential faults, threats, or novel phenomena. It operates across three principal modes: point anomaly detection (a single observation is outlying relative to the full dataset), contextual anomaly detection (an observation is anomalous given its local context, such as a transaction at an unusual time of day), and collective anomaly detection (a subsequence or group of observations is jointly anomalous relative to expected behaviour). The field draws on statistical modelling, machine learning, and signal processing to serve applications ranging from fraud detection and network intrusion detection to industrial fault monitoring, medical diagnostics, and log analysis.",
+  "definition": "Anomaly detection is the identification of observations, sequences or structures that deviate markedly from what is expected, whether that expectation is learned from data or specified by a model. It underpins fraud screening, intrusion detection, industrial fault monitoring, quality inspection and the monitoring of deployed machine-learning systems. Methods range from simple statistical tests through density, distance and isolation methods to deep generative and foundation-model approaches, and differ mainly in how much labelled evidence of abnormality they assume.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:machine-learning",
@@ -24,10 +24,6 @@
     {
       "id": "urn:ngm:class:ai-technique",
       "label": "AI Technique"
-    },
-    {
-      "id": "urn:ngm:class:machine-learning",
-      "label": "Machine Learning"
     }
   ],
   "entityType": "Class",
@@ -80,8 +76,8 @@
         "label": "Predictive Maintenance"
       },
       {
-        "id": "urn:ngm:class:intrusion-detection-system",
-        "label": "Intrusion Detection System"
+        "id": "urn:ngm:class:intrusion-detection",
+        "label": "Intrusion Detection"
       },
       {
         "id": "urn:ngm:class:model-monitoring",
@@ -144,10 +140,6 @@
         "label": "IoT Sensor Data"
       },
       {
-        "id": "urn:ngm:class:sensor-data",
-        "label": "IoT Sensor Data"
-      },
-      {
         "id": "urn:ngm:class:spacecraft-housekeeping-data",
         "label": "Spacecraft Housekeeping Data"
       },
@@ -186,24 +178,16 @@
         "label": "Transformer Architecture"
       },
       {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
-      },
-      {
         "id": "urn:ngm:class:variational-autoencoder",
         "label": "Variational Autoencoder"
       },
       {
-        "id": "urn:ngm:class:normalising-flows",
-        "label": "Normalising Flows"
+        "id": "urn:ngm:class:normalising-flow",
+        "label": "Normalising Flow"
       },
       {
         "id": "urn:ngm:class:lstm",
         "label": "LSTM"
-      },
-      {
-        "id": "urn:ngm:class:graph-neural-network",
-        "label": "Graph Neural Network"
       },
       {
         "id": "urn:ngm:class:active-learning",
@@ -331,6 +315,10 @@
         "label": "Computational Infrastructure"
       },
       {
+        "id": "urn:ngm:class:neural-network-architecture",
+        "label": "Neural Network Architecture"
+      },
+      {
         "id": "urn:ngm:class:optimisation-algorithm",
         "label": "Optimisation Algorithm"
       },
@@ -343,19 +331,19 @@
         "label": "Neural Network"
       },
       {
-        "id": "urn:ngm:class:dataset-curation",
-        "label": "Dataset Curation"
+        "id": "urn:ngm:class:data-curation",
+        "label": "Data Curation"
       },
       {
         "id": "urn:ngm:class:gpu-compute",
         "label": "GPU Compute"
-      },
-      {
-        "id": "urn:ngm:class:gradient-descent",
-        "label": "Gradient Descent"
       }
     ],
     "enables": [
+      {
+        "id": "urn:ngm:class:adaptive-npcs",
+        "label": "Adaptive NPCs"
+      },
       {
         "id": "urn:ngm:class:autonomous-system",
         "label": "Autonomous Systems"
@@ -363,6 +351,10 @@
       {
         "id": "urn:ngm:class:computer-vision",
         "label": "Computer Vision"
+      },
+      {
+        "id": "urn:ngm:class:content-generation",
+        "label": "Content Generation"
       },
       {
         "id": "urn:ngm:class:deep-learning",
@@ -377,16 +369,8 @@
         "label": "Natural Language Processing"
       },
       {
-        "id": "urn:ngm:class:predictive-analytics",
-        "label": "Predictive Analytics"
-      },
-      {
-        "id": "urn:ngm:class:recommendation-system",
-        "label": "Recommendation System"
-      },
-      {
-        "id": "urn:ngm:class:decision-support",
-        "label": "Decision Support"
+        "id": "urn:ngm:class:personalized-experiences",
+        "label": "Personalized Experiences"
       }
     ],
     "dependsOn": [
@@ -477,6 +461,10 @@
         "label": "Association Rule Learning"
       },
       {
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
+      },
+      {
         "id": "urn:ngm:class:data-governance",
         "label": "Data Governance"
       },
@@ -499,10 +487,6 @@
       {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
-      },
-      {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
       }
     ],
     "uses": [
@@ -575,8 +559,8 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -607,10 +591,6 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
       },
@@ -625,6 +605,10 @@
       {
         "id": "urn:ngm:class:responsible-ai",
         "label": "Responsible AI"
+      },
+      {
+        "id": "urn:ngm:class:adversarial-machine-learning",
+        "label": "Adversarial Machine Learning"
       }
     ]
   },
@@ -678,8 +662,8 @@
       "label": "Predictive Maintenance"
     },
     {
-      "slug": "intrusion-detection-system",
-      "label": "Intrusion Detection System"
+      "slug": "intrusion-detection",
+      "label": "Intrusion Detection"
     },
     {
       "slug": "time-series-forecasting",
@@ -734,8 +718,8 @@
       "label": "DBSCAN"
     },
     {
-      "slug": "normalising-flows",
-      "label": "Normalising Flows"
+      "slug": "normalising-flow",
+      "label": "Normalising Flow"
     },
     {
       "slug": "one-class-svm",
@@ -836,8 +820,12 @@
       "label": "Covariance Matrix"
     },
     {
-      "slug": "generative-adversarial-networks",
-      "label": "Generative Adversarial Networks"
+      "slug": "distribution-shift",
+      "label": "Distribution Shift"
+    },
+    {
+      "slug": "generative-adversarial-network",
+      "label": "Generative Adversarial Network"
     },
     {
       "slug": "hardware-and-edge",
@@ -846,6 +834,10 @@
     {
       "slug": "intrusion-detection",
       "label": "Intrusion Detection"
+    },
+    {
+      "slug": "k-nearest-neighbours",
+      "label": "K-Nearest Neighbours"
     },
     {
       "slug": "outlier-detection",
@@ -868,21 +860,137 @@
       "label": "Recurrent Neural Network"
     },
     {
-      "slug": "recurrent-neural-network",
-      "label": "Recurrent Neural Network"
+      "slug": "similarity-function",
+      "label": "Similarity Function"
+    },
+    {
+      "slug": "supervisory-technology",
+      "label": "Supervisory Technology"
     },
     {
       "slug": "time-series-forecasting",
       "label": "Time Series Forecasting"
     },
     {
-      "slug": "variational-autoencoders",
-      "label": "Variational Autoencoders"
+      "slug": "variational-autoencoder",
+      "label": "Variational Autoencoder"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/1541880.1541882"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/335191.335388"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1162/089976601750264965"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://ieeexplore.ieee.org/document/4781136"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/3439950"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://proceedings.mlr.press/v80/ruff18a"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://iclr.cc/virtual/2022/poster/7023"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://www.psr.org.uk/publications/policy-statements/ps247-faster-payments-app-scams-reimbursement-requirement-confirming-the-maximum-level-of-reimbursement/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.ukfinance.org.uk/news-and-insight/press-release/fraud-report-2026-press-release"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.psr.org.uk/information-for-consumers/app-scams-reimbursement-dashboard/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/3133956.3134015"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://openaccess.thecvf.com/content_CVPR_2019/html/Bergmann_MVTec_AD_--_A_Comprehensive_Real-World_Dataset_for_Unsupervised_Anomaly_CVPR_2019_paper.html"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://ar5iv.labs.arxiv.org/html/1802.04431"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4836738/"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://proceedings.neurips.cc/paper_files/paper/2022/file/cf93972b116ca5268827d575f2cc226b-Paper-Datasets_and_Benchmarks.pdf"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/pdf/1510.03336"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2009.13807"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://papers.neurips.cc/paper_files/paper/2024/hash/c3f3c690b7a99fba16d0efd35cb83b2c-Abstract-Datasets_and_Benchmarks_Track.html"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2509.24378"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://web3.arxiv.org/abs/2510.16014"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2602.19068v1"
+    },
+    {
+      "id": "22",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    }
+  ]
 }

@@ -17,7 +17,6 @@ hasPart:
   - urn:ngm:class:depth-of-field
   - urn:ngm:class:motion-blur
   - urn:ngm:class:tone-mapping
-  - urn:ngm:class:ambient-occlusion
 requires:
   - urn:ngm:class:shader
   - urn:ngm:class:render-target

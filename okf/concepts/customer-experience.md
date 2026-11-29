@@ -3,8 +3,8 @@ okf_version: "0.2"
 type: Class
 title: Customer Experience
 resource: urn:ngm:class:customer-experience
-domain: ai
-description: Customer experience (CX) is the holistic perception a customer forms of an organisation across every interaction and touchpoint throughout the customer lifecycle, from initial awareness through purchase, post-sale service, and eventual advocacy or churn. It encompasses emotional, cognitive, sensory, and behavioural dimensions of customer engagement and is recognised as a primary competitive differ
+domain: artificial-intelligence
+description: Customer experience (CX) is the cumulative perception a customer forms of an organisation across every interaction, from first awareness through purchase, service and eventual loyalty or departure. It spans cognitive, emotional, behavioural, sensory and social responses and is shaped by touchpoints the organisation owns, by partners and by customers themselves. Organisations manage it through jour
 maturity: established
 quality: 0.9
 is-a:
@@ -80,10 +80,9 @@ relatedTo:
   - urn:ngm:class:data-governance
   - urn:ngm:class:customer-rewards
   - urn:ngm:class:crm
-  - urn:ngm:class:customer-experience-management
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:59:51Z"}
 ---
 
 # Customer Experience
 
-Customer experience (CX) is the holistic perception a customer forms of an organisation across every interaction and touchpoint throughout the customer lifecycle, from initial awareness through purchase, post-sale service, and eventual advocacy or churn. It encompasses emotional, cognitive, sensory, and behavioural dimensions of customer engagement and is recognised as a primary competitive differentiator in markets where product parity is high. Organisations systematically measure and engineer CX through journey mapping, voice-of-customer programmes, service design, and data-driven personalisation.
+Customer experience (CX) is the cumulative perception a customer forms of an organisation across every interaction, from first awareness through purchase, service and eventual loyalty or departure. It spans cognitive, emotional, behavioural, sensory and social responses and is shaped by touchpoints the organisation owns, by partners and by customers themselves. Organisations manage it through journey design, feedback measurement, data-driven personalisation and, increasingly, AI-assisted service, within legal duties on outcomes, transparency and data use.

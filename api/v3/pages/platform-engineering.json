@@ -69,8 +69,8 @@
         "label": "Cloud-Native Applications"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       }
     ],
     "supports": [],
@@ -220,8 +220,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       }
     ],
     "contrastsWith": [
@@ -371,6 +371,10 @@
     {
       "slug": "container",
       "label": "Container"
+    },
+    {
+      "slug": "kubeflow",
+      "label": "Kubeflow"
     }
   ],
   "reviewBinding": {

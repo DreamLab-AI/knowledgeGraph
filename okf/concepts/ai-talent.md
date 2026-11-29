@@ -3,8 +3,8 @@ okf_version: "0.2"
 type: Class
 title: AI Talent
 resource: urn:ngm:class:ai-talent
-domain: ai
-description: The human capital pool comprising individuals with specialised skills in machine learning research, AI engineering, data science, and related disciplines who design, build, evaluate, and govern artificial intelligence systems. AI talent is a scarce and strategically contested resource, with demand from frontier laboratories, technology companies, and public-sector institutions consistently outpaci
+domain: artificial-intelligence
+description: AI talent is the pool of people with the specialised skills needed to research, build, evaluate, deploy and govern artificial intelligence systems, including machine learning researchers, engineers, data scientists, safety and evaluation specialists and AI-literate domain professionals. It is a scarce, mobile and strategically contested form of human capital whose size, geography and composition i
 maturity: established
 quality: 0.88
 is-a:
@@ -26,7 +26,7 @@ requires:
   - urn:ngm:class:neural-network
   - urn:ngm:class:machine-learning
 enables:
-  - urn:ngm:class:ai-model-development
+  - urn:ngm:class:ai-development
   - urn:ngm:class:ai-safety-research
   - urn:ngm:class:frontier-ai
   - urn:ngm:class:technological-leadership
@@ -40,7 +40,7 @@ dependsOn:
   - urn:ngm:class:deep-learning
   - urn:ngm:class:reinforcement-learning
 implements:
-  - urn:ngm:class:national-ai-strategies
+  - urn:ngm:class:national-ai-strategy
   - urn:ngm:class:ai-policy
   - urn:ngm:class:immigration-policy
 contrastsWith:
@@ -60,7 +60,7 @@ supports:
   - urn:ngm:class:bias-and-fairness
 standardizedBy:
   - urn:ngm:class:ai-policy
-  - urn:ngm:class:national-ai-strategies
+  - urn:ngm:class:national-ai-strategy
 relatedTo:
   - urn:ngm:class:ai-talent-war
   - urn:ngm:class:education-and-ai
@@ -74,9 +74,9 @@ relatedTo:
   - urn:ngm:class:ai-investment
   - urn:ngm:class:immigration-policy
   - urn:ngm:class:open-source-ai
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:23:26Z"}
 ---
 
 # AI Talent
 
-The human capital pool comprising individuals with specialised skills in machine learning research, AI engineering, data science, and related disciplines who design, build, evaluate, and govern artificial intelligence systems. AI talent is a scarce and strategically contested resource, with demand from frontier laboratories, technology companies, and public-sector institutions consistently outpacing the supply produced by academic programmes. The composition of the talent pool—including its geographic distribution, diversity, and specialisation—directly shapes the pace and direction of AI progress.
+AI talent is the pool of people with the specialised skills needed to research, build, evaluate, deploy and govern artificial intelligence systems, including machine learning researchers, engineers, data scientists, safety and evaluation specialists and AI-literate domain professionals. It is a scarce, mobile and strategically contested form of human capital whose size, geography and composition influence the pace and direction of AI progress, and which governments, laboratories and employers compete to educate, attract and retain.

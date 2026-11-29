@@ -102,12 +102,12 @@
         "label": "AI Ethics"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
-      },
-      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
+      },
+      {
+        "id": "urn:ngm:class:ai-regulation",
+        "label": "AI Regulation"
       }
     ],
     "requires": [
@@ -180,8 +180,8 @@
         "label": "Data Quality"
       },
       {
-        "id": "urn:ngm:class:model-robustness",
-        "label": "Model Robustness"
+        "id": "urn:ngm:class:robustness",
+        "label": "Robustness"
       }
     ],
     "contrastsWith": [
@@ -246,8 +246,8 @@
         "label": "Explainability"
       },
       {
-        "id": "urn:ngm:class:threat-model",
-        "label": "Threat Model"
+        "id": "urn:ngm:class:threat-modelling",
+        "label": "Threat Modelling"
       },
       {
         "id": "urn:ngm:class:uncertainty",
@@ -278,6 +278,14 @@
     }
   ],
   "backlinks": [
+    {
+      "slug": "credit-scoring",
+      "label": "Credit Scoring"
+    },
+    {
+      "slug": "logistic-regression",
+      "label": "Logistic Regression"
+    },
     {
       "slug": "trade-credit",
       "label": "Trade Credit"

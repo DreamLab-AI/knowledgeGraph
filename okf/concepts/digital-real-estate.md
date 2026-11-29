@@ -18,16 +18,15 @@ hasPart:
 requires:
   - urn:ngm:class:blockchain-infrastructure
   - urn:ngm:class:digital-wallet
-  - urn:ngm:class:smart-contracts
+  - urn:ngm:class:smart-contract
   - urn:ngm:class:spatial-computing
-  - urn:ngm:class:spatial-computing-paradigm
 enables:
   - urn:ngm:class:advertising-space
   - urn:ngm:class:event-hosting
   - urn:ngm:class:property-development
   - urn:ngm:class:virtual-commerce
 dependsOn:
-  - urn:ngm:class:nft-standards
+  - urn:ngm:class:nft-standard
   - urn:ngm:class:land-registry
   - urn:ngm:class:metaverse-platform
 bridgesTo:

@@ -3,13 +3,13 @@ okf_version: "0.2"
 type: Class
 title: CrewAI
 resource: urn:ngm:class:crew-ai
-domain: ai
+domain: artificial-intelligence
 description: CrewAI is an open-source Python framework for orchestrating teams of autonomous LLM-powered agents that collaborate on complex tasks through defined roles, backstories, goals, and structured processes. It models a crew of specialised agents—each with distinct capabilities and a designated toolset—that delegate work, share context through a shared memory system, and execute sequential, parallel, or
 maturity: established
 quality: 0.9
 is-a:
-  - urn:ngm:class:ai-agent-system
-  - urn:ngm:class:multi-agent-systems
+  - urn:ngm:class:ai-agent
+  - urn:ngm:class:multi-agent-system
   - urn:ngm:class:cli-multi-agent-systems
   - urn:ngm:class:agent-frameworks
   - urn:ngm:class:agentic-workflow
@@ -58,8 +58,6 @@ supports:
 standardizedBy:
   - urn:ngm:class:model-context-protocol
 relatedTo:
-  - urn:ngm:class:cli-multi-agent-systems
-  - urn:ngm:class:agentic-workflow
   - urn:ngm:class:auto-gen
   - urn:ngm:class:lang-graph
   - urn:ngm:class:prompt-injection

@@ -27,7 +27,7 @@ contrastsWith:
   - urn:ngm:class:centralised-exchange
 bridgesTo:
   - urn:ngm:class:blockchain
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:infrastructure
   - urn:ngm:class:liquidity-pool
 uses:

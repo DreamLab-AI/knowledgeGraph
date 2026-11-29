@@ -20,10 +20,6 @@
     {
       "id": "urn:ngm:class:human-robot-interaction",
       "label": "Human-Robot Interaction"
-    },
-    {
-      "id": "urn:ngm:class:human-robot-interaction",
-      "label": "Human Robot Interaction"
     }
   ],
   "entityType": "Class",
@@ -37,8 +33,8 @@
         "label": "rb 0067 force torque sensor"
       },
       {
-        "id": "urn:ngm:class:rb-0056-impedance-control",
-        "label": "rb 0056 impedance control"
+        "id": "urn:ngm:class:impedance-control",
+        "label": "Impedance Control"
       }
     ],
     "enables": [],
@@ -62,8 +58,8 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:rb-0007-collaborative-robot",
-        "label": "rb 0007 collaborative robot"
+        "id": "urn:ngm:class:collaborative-systems-modality-robot",
+        "label": "Collaborative Robot"
       },
       {
         "id": "urn:ngm:class:rb-0094-power-and-force-limiting",
@@ -84,11 +80,6 @@
       "id": "urn:ngm:class:robotics",
       "label": "Robotics",
       "slug": "robotics"
-    },
-    {
-      "id": "urn:ngm:class:roboticsdomain",
-      "label": "RoboticsDomain",
-      "slug": "roboticsdomain"
     },
     {
       "id": "urn:ngm:class:automation",
@@ -138,6 +129,10 @@
         "label": "Accessibility"
       },
       {
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
+      },
+      {
         "id": "urn:ngm:class:collaborative-systems-modality-robot",
         "label": "Collaborative Robot"
       },
@@ -158,10 +153,6 @@
         "label": "Social Robotics"
       },
       {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
-      },
-      {
         "id": "urn:ngm:class:teach-pendant",
         "label": "Teach Pendant"
       }
@@ -172,20 +163,16 @@
         "label": "Safety Metrics"
       },
       {
-        "id": "urn:ngm:class:safetymetrics",
-        "label": "SafetyMetrics"
-      },
-      {
         "id": "urn:ngm:class:shared-workspace",
         "label": "Shared Workspace"
       },
       {
-        "id": "urn:ngm:class:sharedworkspace",
-        "label": "SharedWorkspace"
+        "id": "urn:ngm:class:user-experience",
+        "label": "User Experience"
       },
       {
-        "id": "urn:ngm:class:actuators",
-        "label": "Actuators"
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
       },
       {
         "id": "urn:ngm:class:control-system",
@@ -196,8 +183,12 @@
         "label": "Kinematics"
       },
       {
-        "id": "urn:ngm:class:sensors",
-        "label": "Sensors"
+        "id": "urn:ngm:class:sensor",
+        "label": "Sensor"
+      },
+      {
+        "id": "urn:ngm:class:agile-software-development",
+        "label": "Agile Methodology"
       }
     ],
     "enables": [
@@ -206,12 +197,12 @@
         "label": "Collaborative Robot"
       },
       {
-        "id": "urn:ngm:class:safety-metrics",
-        "label": "Safety Metrics"
+        "id": "urn:ngm:class:robot-control",
+        "label": "Robot Control"
       },
       {
-        "id": "urn:ngm:class:safetymetrics",
-        "label": "SafetyMetrics"
+        "id": "urn:ngm:class:safety-metrics",
+        "label": "Safety Metrics"
       },
       {
         "id": "urn:ngm:class:autonomous-manufacturing",
@@ -276,6 +267,10 @@
         "label": "Augmented Reality"
       },
       {
+        "id": "urn:ngm:class:conversational-ai",
+        "label": "Conversational AI"
+      },
+      {
         "id": "urn:ngm:class:human-computer-interaction",
         "label": "Human Computer Interaction"
       },
@@ -296,12 +291,8 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
-      },
-      {
-        "id": "urn:ngm:class:agents",
-        "label": "Intelligent Agents"
       }
     ],
     "uses": [
@@ -398,8 +389,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [

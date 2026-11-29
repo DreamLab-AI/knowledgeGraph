@@ -20,7 +20,6 @@ requires:
   - urn:ngm:class:operating-system
   - urn:ngm:class:device-drivers
   - urn:ngm:class:power-management
-  - urn:ngm:class:device-drivers
 enables:
   - urn:ngm:class:hardware-acceleration
   - urn:ngm:class:embedded-system
@@ -28,7 +27,7 @@ enables:
   - urn:ngm:class:real-time-rendering
   - urn:ngm:class:on-device-inference
 dependsOn:
-  - urn:ngm:class:semiconductor-fabrication
+  - urn:ngm:class:semiconductor-manufacturing
   - urn:ngm:class:supply-chain
 contrastsWith:
   - urn:ngm:class:virtual-machine

@@ -14,6 +14,7 @@ hasPart:
   - urn:ngm:class:working-group
   - urn:ngm:class:internet-engineering-steering-group
   - urn:ngm:class:internet-architecture-board
+  - urn:ngm:class:serialisation
 requires:
   - urn:ngm:class:rough-consensus
 enables:
@@ -21,6 +22,8 @@ enables:
   - urn:ngm:class:network-protocol
   - urn:ngm:class:communication-protocol
   - urn:ngm:class:api-standard
+  - urn:ngm:class:network-communication
+  - urn:ngm:class:open-standard
 contrastsWith:
   - urn:ngm:class:iso
   - urn:ngm:class:world-wide-web-consortium
@@ -29,11 +32,16 @@ bridgesTo:
   - urn:ngm:class:ai-infrastructure
   - urn:ngm:class:decentralised-identity
   - urn:ngm:class:software-attestation
+  - urn:ngm:class:ieee
 supports:
   - urn:ngm:class:ai-governance
   - urn:ngm:class:authentication-standards
   - urn:ngm:class:supply-chain-integrity
   - urn:ngm:class:remote-attestation
+  - urn:ngm:class:http
+  - urn:ngm:class:transport-layer-security
+  - urn:ngm:class:dns
+  - urn:ngm:class:network-protocol
 standardizedBy:
   - urn:ngm:class:oauth-2-0
   - urn:ngm:class:transport-layer-security
@@ -41,11 +49,16 @@ standardizedBy:
   - urn:ngm:class:quic
   - urn:ngm:class:dns
   - urn:ngm:class:smtp
+  - urn:ngm:class:standards-body
 relatedTo:
   - urn:ngm:class:network-standards
   - urn:ngm:class:internet-governance
   - urn:ngm:class:open-source
   - urn:ngm:class:security-protocol
+  - urn:ngm:class:web-standard
+  - urn:ngm:class:osi-model
+  - urn:ngm:class:cryptography
+  - urn:ngm:class:oauth
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

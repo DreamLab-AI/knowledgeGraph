@@ -14,7 +14,6 @@ hasPart:
   - urn:ngm:class:usage-analytics
   - urn:ngm:class:monitoring-dashboard
   - urn:ngm:class:performance-metrics
-  - urn:ngm:class:data-collection
 requires:
   - urn:ngm:class:analytics-engine
   - urn:ngm:class:data-storage
@@ -24,7 +23,6 @@ enables:
   - urn:ngm:class:behavior-analysis
   - urn:ngm:class:performance-optimization
   - urn:ngm:class:quality-assurance
-  - urn:ngm:class:behavior-analysis
 dependsOn:
   - urn:ngm:class:real-time-streaming
   - urn:ngm:class:statistical-analysis

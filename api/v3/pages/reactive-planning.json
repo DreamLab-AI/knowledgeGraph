@@ -58,8 +58,8 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:real-time-systems",
-        "label": "Real Time Systems"
+        "id": "urn:ngm:class:real-time",
+        "label": "Real Time"
       },
       {
         "id": "urn:ngm:class:motion-planning",
@@ -133,8 +133,8 @@
         "label": "Constraint Satisfaction"
       },
       {
-        "id": "urn:ngm:class:search-algorithms",
-        "label": "Search Algorithms"
+        "id": "urn:ngm:class:search-algorithm",
+        "label": "Search Algorithm"
       },
       {
         "id": "urn:ngm:class:computational-infrastructure",
@@ -303,10 +303,6 @@
         "label": "Markov Decision Process"
       },
       {
-        "id": "urn:ngm:class:planning-and-scheduling",
-        "label": "Scheduling"
-      },
-      {
         "id": "urn:ngm:class:temporal-reasoning",
         "label": "Temporal Reasoning"
       },
@@ -315,7 +311,7 @@
         "label": "Heuristic Search"
       },
       {
-        "id": "urn:ngm:class:multi-agent-systems",
+        "id": "urn:ngm:class:multi-agent-system",
         "label": "Multi-Agent Systems"
       },
       {
@@ -329,6 +325,10 @@
       {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
+      },
+      {
+        "id": "urn:ngm:class:ai-technique",
+        "label": "AI Technique"
       }
     ]
   },
@@ -350,7 +350,12 @@
       "label": "Subsumption Architecture"
     }
   ],
-  "backlinks": [],
+  "backlinks": [
+    {
+      "slug": "situated-cognition",
+      "label": "Situated Cognition"
+    }
+  ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,

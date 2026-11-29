@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "3D Generation refers to the automated or semi-automated creation of three-dimensional geometry, appearance, and scene representations using machine learning models, procedural algorithms, or hybrid approaches. Techniques include text-to-3D, image-to-3D, and scene-level generation via neural radiance fields, Gaussian splatting, diffusion models, and large multi-modal networks. The field aims to dramatically reduce the time and skill threshold required to produce photorealistic or stylised 3D content for gaming, film, spatial computing, e-commerce, digital twins, and robotics simulation.",
+  "definition": "3D generation is the automated creation of three-dimensional geometry, materials and scenes by machine-learning models rather than manual modelling or hand-written procedural rules. Systems take text, one or more images, video or a rough layout as conditioning and output meshes, radiance fields, Gaussian splats, point clouds or whole navigable environments. It differs from 3D reconstruction, which recovers what a camera saw, because it must invent unobserved structure.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:3-d-content-generation",
@@ -66,6 +66,10 @@
       {
         "id": "urn:ngm:class:point-cloud",
         "label": "Point Cloud"
+      },
+      {
+        "id": "urn:ngm:class:neural-radiance-field",
+        "label": "Neural Radiance Field"
       }
     ],
     "requires": [
@@ -170,6 +174,10 @@
       {
         "id": "urn:ngm:class:differentiable-rendering",
         "label": "Differentiable Rendering"
+      },
+      {
+        "id": "urn:ngm:class:neural-radiance-field",
+        "label": "Neural Radiance Field"
       }
     ],
     "contrastsWith": [
@@ -189,12 +197,12 @@
         "label": "Diffusion Model"
       },
       {
-        "id": "urn:ngm:class:ne-rf",
-        "label": "NeRF"
+        "id": "urn:ngm:class:neural-radiance-field",
+        "label": "Neural Radiance Field"
       },
       {
-        "id": "urn:ngm:class:gaussian-splatting",
-        "label": "Gaussian Splatting"
+        "id": "urn:ngm:class:3-d-gaussian-splatting",
+        "label": "3D Gaussian Splatting"
       },
       {
         "id": "urn:ngm:class:score-distillation-sampling",
@@ -265,6 +273,10 @@
       {
         "id": "urn:ngm:class:game-asset-generation",
         "label": "Game Asset Generation"
+      },
+      {
+        "id": "urn:ngm:class:robotics-simulation",
+        "label": "Robotics Simulation"
       }
     ],
     "standardizedBy": [
@@ -308,8 +320,8 @@
         "label": "Instant-NGP"
       },
       {
-        "id": "urn:ngm:class:gaussian-splatting",
-        "label": "Gaussian Splatting"
+        "id": "urn:ngm:class:3-d-gaussian-splatting",
+        "label": "3D Gaussian Splatting"
       },
       {
         "id": "urn:ngm:class:neural-3-d-generation",
@@ -382,6 +394,10 @@
         "label": "Autoencoder"
       },
       {
+        "id": "urn:ngm:class:autoregressive-model",
+        "label": "Autoregressive Model"
+      },
+      {
         "id": "urn:ngm:class:deep-generative-model",
         "label": "Deep Generative Model"
       },
@@ -396,20 +412,16 @@
       {
         "id": "urn:ngm:class:large-language-model",
         "label": "Large Language Model"
-      },
-      {
-        "id": "urn:ngm:class:latent-diffusion",
-        "label": "Latent Diffusion"
       }
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:3-d-scene-representation",
-        "label": "3D Scene Representation"
-      },
-      {
         "id": "urn:ngm:class:computer-graphics",
         "label": "Computer Graphics"
+      },
+      {
+        "id": "urn:ngm:class:scene-representation",
+        "label": "Scene Representation"
       },
       {
         "id": "urn:ngm:class:neural-network",
@@ -462,18 +474,22 @@
         "label": "Data Augmentation"
       },
       {
-        "id": "urn:ngm:class:image-generation",
-        "label": "Image Generation"
+        "id": "urn:ngm:class:generative-ai",
+        "label": "Generative AI"
       },
       {
-        "id": "urn:ngm:class:text-generation",
-        "label": "Text Generation"
+        "id": "urn:ngm:class:image-generation",
+        "label": "Image Generation"
       }
     ],
     "dependsOn": [
       {
         "id": "urn:ngm:class:gpu-compute",
         "label": "GPU Compute"
+      },
+      {
+        "id": "urn:ngm:class:backpropagation",
+        "label": "Backpropagation"
       },
       {
         "id": "urn:ngm:class:deep-learning",
@@ -498,20 +514,20 @@
       {
         "id": "urn:ngm:class:attention-mechanism",
         "label": "Attention Mechanism"
-      },
-      {
-        "id": "urn:ngm:class:backpropagation",
-        "label": "Backpropagation"
       }
     ],
     "implements": [
       {
-        "id": "urn:ngm:class:reinforcement-learning",
-        "label": "Reinforcement Learning"
-      },
-      {
         "id": "urn:ngm:class:self-supervised-learning",
         "label": "Self-Supervised Learning"
+      },
+      {
+        "id": "urn:ngm:class:unsupervised-learning",
+        "label": "Unsupervised Learning"
+      },
+      {
+        "id": "urn:ngm:class:reinforcement-learning",
+        "label": "Reinforcement Learning"
       },
       {
         "id": "urn:ngm:class:supervised-learning",
@@ -520,10 +536,6 @@
       {
         "id": "urn:ngm:class:transfer-learning",
         "label": "Transfer Learning"
-      },
-      {
-        "id": "urn:ngm:class:unsupervised-learning",
-        "label": "Unsupervised Learning"
       },
       {
         "id": "urn:ngm:class:audio-generation",
@@ -590,20 +602,20 @@
         "label": "Metaverse"
       },
       {
-        "id": "urn:ngm:class:content-creation",
-        "label": "Content Creation"
-      },
-      {
-        "id": "urn:ngm:class:synthetic-data",
-        "label": "Synthetic Data"
-      },
-      {
         "id": "urn:ngm:class:artificial-intelligence",
         "label": "Artificial Intelligence"
       },
       {
-        "id": "urn:ngm:class:change-detection",
-        "label": "Change Detection"
+        "id": "urn:ngm:class:c2-pa",
+        "label": "C2PA"
+      },
+      {
+        "id": "urn:ngm:class:content-creation",
+        "label": "Content Creation"
+      },
+      {
+        "id": "urn:ngm:class:copyright",
+        "label": "Copyright"
       }
     ],
     "uses": [
@@ -616,10 +628,6 @@
         "label": "Generative Adversarial Network"
       },
       {
-        "id": "urn:ngm:class:neural-radiance-field",
-        "label": "Neural Radiance Field"
-      },
-      {
         "id": "urn:ngm:class:neural-rendering",
         "label": "Neural Rendering"
       },
@@ -628,22 +636,26 @@
         "label": "Procedural Generation"
       },
       {
-        "id": "urn:ngm:class:bayesian-inference",
-        "label": "Bayesian Inference"
+        "id": "urn:ngm:class:maximum-likelihood-estimation",
+        "label": "Maximum Likelihood Estimation"
       },
       {
-        "id": "urn:ngm:class:feature-engineering",
-        "label": "Feature Engineering"
+        "id": "urn:ngm:class:fine-tuning",
+        "label": "Fine-Tuning"
       },
       {
-        "id": "urn:ngm:class:gradient-descent",
-        "label": "Gradient Descent"
+        "id": "urn:ngm:class:foundation-model",
+        "label": "Foundation Model"
+      },
+      {
+        "id": "urn:ngm:class:self-supervised-learning",
+        "label": "Self-Supervised Learning"
       }
     ],
     "supports": [
       {
-        "id": "urn:ngm:class:decentralized-ai",
-        "label": "Decentralized AI"
+        "id": "urn:ngm:class:decentralised-ai",
+        "label": "Decentralised Ai"
       },
       {
         "id": "urn:ngm:class:federated-learning",
@@ -684,8 +696,8 @@
         "label": "NIST AI Standards"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -712,28 +724,28 @@
         "label": "3D Asset"
       },
       {
+        "id": "urn:ngm:class:density-estimation",
+        "label": "Density Estimation"
+      },
+      {
         "id": "urn:ngm:class:foundation-model",
         "label": "Foundation Model"
       },
       {
+        "id": "urn:ngm:class:generative-ai",
+        "label": "Generative AI"
+      },
+      {
+        "id": "urn:ngm:class:large-language-model",
+        "label": "Large Language Model"
+      },
+      {
+        "id": "urn:ngm:class:latent-variable-model",
+        "label": "Latent Variable Model"
+      },
+      {
         "id": "urn:ngm:class:reinforcement-learning-from-human-feedback",
         "label": "Reinforcement Learning from Human Feedback"
-      },
-      {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
-      },
-      {
-        "id": "urn:ngm:class:attention-mechanism",
-        "label": "Attention Mechanism"
-      },
-      {
-        "id": "urn:ngm:class:convolutional-neural-network",
-        "label": "Convolutional Neural Network"
-      },
-      {
-        "id": "urn:ngm:class:diffusion-model",
-        "label": "Diffusion Model"
       }
     ]
   },
@@ -743,8 +755,8 @@
       "label": "Diffusion Model"
     },
     {
-      "slug": "ne-rf",
-      "label": "NeRF"
+      "slug": "neural-radiance-field",
+      "label": "Neural Radiance Field"
     },
     {
       "slug": "gaussian-splatting",
@@ -929,8 +941,8 @@
       "label": "ComfyUI Client"
     },
     {
-      "slug": "diffusion-models",
-      "label": "Diffusion Models"
+      "slug": "diffusion-model",
+      "label": "Diffusion Model"
     },
     {
       "slug": "luma-ai",
@@ -941,5 +953,182 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1812.03828"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1901.05103"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2003.08934"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2201.05989"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2308.04079"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2112.07945"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2111.04276"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2212.08751"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2305.02463"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1610.07584"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2209.11163"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2209.14988"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2305.16213"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2303.11328"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2308.16512"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2311.04400"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2212.08051"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2307.05663"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2412.01506"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://github.com/microsoft/TRELLIS.2"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://microsoft.github.io/TRELLIS.2/"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2506.15442"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2306.09310"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://deepmind.google/blog/genie-3-a-new-frontier-for-world-models/"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://worldlabs.ai/blog/marble-world-model"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://techcrunch.com/2025/11/12/fei-fei-lis-world-labs-speeds-up-the-world-model-race-with-marble-its-first-commercial-product/"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://docs.meshy.ai/en/api/changelog"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://developers.tripo3d.ai/en/models/v3-1"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://www.khronos.org/news/press/gltf-gaussian-splatting-press-release"
+    },
+    {
+      "id": "30",
+      "rel": "standard",
+      "resource": "https://github.com/KhronosGroup/glTF/blob/main/extensions/2.0/Khronos/KHR_gaussian_splatting/README.md"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://radiancefields.com/platforms/the-khronos-group"
+    },
+    {
+      "id": "32",
+      "rel": "reference",
+      "resource": "https://app.cinevva.com/guides/ai-3d-model-generation-timeline-2026"
+    },
+    {
+      "id": "33",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act"
+    },
+    {
+      "id": "34",
+      "rel": "reference",
+      "resource": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/eu-ai-act-implementation-timeline"
+    },
+    {
+      "id": "35",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/publications/report-and-impact-assessment-on-copyright-and-artificial-intelligence/report-on-copyright-and-artificial-intelligence"
+    }
+  ]
 }

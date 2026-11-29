@@ -3,8 +3,8 @@ okf_version: "0.2"
 type: Class
 title: Dynamic Pricing
 resource: urn:ngm:class:dynamic-pricing
-domain: ai
-description: Dynamic Pricing is a strategy in which the price of a good or service is adjusted in real time based on demand, supply, competitor prices, inventory, and customer signals. It is typically driven by machine-learning models that forecast willingness to pay and optimise revenue or other objectives. Common in e-commerce, ride-hailing, travel, and logistics, it relies on continuous data feeds and autom
+domain: artificial-intelligence
+description: Dynamic pricing is the practice of changing the price of a good or service over time, often automatically, in response to demand, remaining supply, competitors' prices, time to use and, in some systems, information about the buyer. It treats pricing as a repeated decision problem rather than a fixed list, and it is built on demand forecasting, optimisation and, increasingly, machine learning. It i
 maturity: established
 quality: 0.72
 is-a:
@@ -31,7 +31,7 @@ enables:
   - urn:ngm:class:revenue-management
   - urn:ngm:class:hyper-personalisation
   - urn:ngm:class:capacity-utilisation
-  - urn:ngm:class:personalised-experiences
+  - urn:ngm:class:personalized-experiences
   - urn:ngm:class:supply-chain-planning
 dependsOn:
   - urn:ngm:class:demand-forecasting
@@ -72,9 +72,9 @@ relatedTo:
   - urn:ngm:class:recommendation-system
   - urn:ngm:class:supply-chain-planning
   - urn:ngm:class:revenue-sharing
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:23:26Z"}
 ---
 
 # Dynamic Pricing
 
-Dynamic Pricing is a strategy in which the price of a good or service is adjusted in real time based on demand, supply, competitor prices, inventory, and customer signals. It is typically driven by machine-learning models that forecast willingness to pay and optimise revenue or other objectives. Common in e-commerce, ride-hailing, travel, and logistics, it relies on continuous data feeds and automated decisioning.
+Dynamic pricing is the practice of changing the price of a good or service over time, often automatically, in response to demand, remaining supply, competitors' prices, time to use and, in some systems, information about the buyer. It treats pricing as a repeated decision problem rather than a fixed list, and it is built on demand forecasting, optimisation and, increasingly, machine learning. It is routine in aviation, hospitality, ride-hailing, retail and electricity retailing, and is now a focus of consumer and competition regulation.

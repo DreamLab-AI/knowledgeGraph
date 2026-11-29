@@ -38,7 +38,6 @@ supports:
   - urn:ngm:class:robot-hardware
   - urn:ngm:class:autonomous-system
   - urn:ngm:class:internet-of-things
-  - urn:ngm:class:autonomous-system
 standardizedBy:
   - urn:ngm:class:iso-ts-15066
   - urn:ngm:class:ieee-1801-upf

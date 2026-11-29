@@ -11,11 +11,11 @@ is-a:
   - urn:ngm:class:sc-platform-and-environment
   - urn:ngm:class:definitions-and-frameworks-for-metaverse
 enables:
-  - urn:ngm:class:technology-infrastructure
+  - urn:ngm:class:infrastructure
   - urn:ngm:class:technology-ecosystem
 uses:
   - urn:ngm:class:systems-engineering
-  - urn:ngm:class:distributed-system-architecture
+  - urn:ngm:class:distributed-architecture
 standardizedBy:
   - urn:ngm:class:open-standard
 relatedTo:

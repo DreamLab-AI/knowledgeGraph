@@ -15,17 +15,15 @@ hasPart:
   - urn:ngm:class:data-processing
   - urn:ngm:class:data-storage
 requires:
-  - urn:ngm:class:database-system
+  - urn:ngm:class:database
   - urn:ngm:class:replication
-  - urn:ngm:class:database-systems
   - urn:ngm:class:caching-infrastructure
-  - urn:ngm:class:replication
 enables:
   - urn:ngm:class:data-analytics
   - urn:ngm:class:state-persistence
   - urn:ngm:class:cross-platform-synchronization
 dependsOn:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:consistency-protocols
 bridgesTo:
   - urn:ngm:class:autonomous-robot

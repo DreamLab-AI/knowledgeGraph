@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A Tensor Processing Unit (TPU) is Google's custom application-specific integrated circuit (ASIC) designed to accelerate machine learning workloads, particularly tensor operations in deep neural network training and inference. Built around a systolic array architecture for highly efficient matrix multiplication, TPUs prioritise throughput and power efficiency over general-purpose flexibility, and have been instrumental in training large-scale models such as BERT, PaLM, and Gemini.",
+  "definition": "A Tensor Processing Unit (TPU) is a family of application-specific integrated circuits designed by Google to accelerate machine-learning workloads, chiefly the dense matrix arithmetic of neural-network training and inference. TPUs trade general-purpose flexibility for throughput and energy efficiency by building the chip around systolic arrays of multiply-accumulate units. They are deployed in Google's data centres, rented through Google Cloud, and, since 2025, supplied to outside customers at gigawatt scale.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:inference-hardware",
@@ -64,8 +64,12 @@
         "label": "Neural Network Inference"
       },
       {
-        "id": "urn:ngm:class:transformer",
+        "id": "urn:ngm:class:transformer-architecture",
         "label": "Transformer Models"
+      },
+      {
+        "id": "urn:ngm:class:distributed-training",
+        "label": "Distributed Training"
       }
     ],
     "dependsOn": [
@@ -90,12 +94,12 @@
     ],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:graphics-processing-unit",
-        "label": "Graphics Processing Unit"
+        "id": "urn:ngm:class:gpu",
+        "label": "GPU"
       },
       {
-        "id": "urn:ngm:class:field-programmable-gate-array",
-        "label": "Field-Programmable Gate Array"
+        "id": "urn:ngm:class:fpga",
+        "label": "FPGA"
       },
       {
         "id": "urn:ngm:class:intelligence-processing-unit",
@@ -120,6 +124,14 @@
       {
         "id": "urn:ngm:class:inter-chip-interconnect",
         "label": "Inter-Chip Interconnect"
+      },
+      {
+        "id": "urn:ngm:class:deep-learning",
+        "label": "Deep Learning"
+      },
+      {
+        "id": "urn:ngm:class:model-training",
+        "label": "Model Training"
       }
     ],
     "supports": [
@@ -151,6 +163,34 @@
       {
         "id": "urn:ngm:class:model-parallelism",
         "label": "Model Parallelism"
+      },
+      {
+        "id": "urn:ngm:class:ai-infrastructure",
+        "label": "AI Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:ai-hardware",
+        "label": "AI Hardware"
+      },
+      {
+        "id": "urn:ngm:class:artificial-intelligence",
+        "label": "Artificial Intelligence"
+      },
+      {
+        "id": "urn:ngm:class:gpu-compute",
+        "label": "GPU Compute"
+      },
+      {
+        "id": "urn:ngm:class:hardware-acceleration",
+        "label": "Hardware Acceleration"
+      },
+      {
+        "id": "urn:ngm:class:edge-ai-accelerator",
+        "label": "Edge AI Accelerator"
+      },
+      {
+        "id": "urn:ngm:class:fpga",
+        "label": "FPGA"
       }
     ]
   },
@@ -212,12 +252,12 @@
         "label": "Tensor Core"
       },
       {
-        "id": "urn:ngm:class:field-programmable-gate-array",
-        "label": "Field-Programmable Gate Array"
+        "id": "urn:ngm:class:fpga",
+        "label": "FPGA"
       },
       {
-        "id": "urn:ngm:class:graphics-processing-unit",
-        "label": "Graphics Processing Unit"
+        "id": "urn:ngm:class:gpu",
+        "label": "GPU"
       },
       {
         "id": "urn:ngm:class:data-pipeline",
@@ -242,16 +282,16 @@
         "label": "Inference Runtime"
       },
       {
-        "id": "urn:ngm:class:neural-network-quantisation",
-        "label": "Model Quantisation"
+        "id": "urn:ngm:class:quantisation",
+        "label": "Quantisation"
       },
       {
         "id": "urn:ngm:class:cooling-system",
         "label": "Cooling System"
       },
       {
-        "id": "urn:ngm:class:semiconductor-fabrication",
-        "label": "Semiconductor Fabrication"
+        "id": "urn:ngm:class:semiconductor-manufacturing",
+        "label": "Semiconductor Manufacturing"
       },
       {
         "id": "urn:ngm:class:distributed-storage",
@@ -288,12 +328,12 @@
         "label": "Real-Time AI"
       },
       {
-        "id": "urn:ngm:class:ai-inference",
-        "label": "AI Inference"
-      },
-      {
         "id": "urn:ngm:class:autonomous-robot",
         "label": "Autonomous Robot"
+      },
+      {
+        "id": "urn:ngm:class:inference",
+        "label": "Inference"
       },
       {
         "id": "urn:ngm:class:neural-network-training",
@@ -349,10 +389,6 @@
       }
     ],
     "contrastsWith": [
-      {
-        "id": "urn:ngm:class:gpu",
-        "label": "General-Purpose GPU"
-      },
       {
         "id": "urn:ngm:class:training-hardware",
         "label": "Training Hardware"
@@ -490,8 +526,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -506,6 +542,10 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:data-storage",
+        "label": "Data Storage"
+      },
+      {
         "id": "urn:ngm:class:energy-efficiency",
         "label": "Energy Efficiency"
       },
@@ -514,8 +554,16 @@
         "label": "Federated Learning"
       },
       {
+        "id": "urn:ngm:class:inference-infrastructure",
+        "label": "Inference Infrastructure"
+      },
+      {
         "id": "urn:ngm:class:model-compression",
         "label": "Model Compression"
+      },
+      {
+        "id": "urn:ngm:class:nvidia-blackwell-gpus",
+        "label": "Nvidia Blackwell GPUs"
       },
       {
         "id": "urn:ngm:class:energy-consumption",
@@ -524,18 +572,6 @@
       {
         "id": "urn:ngm:class:distributed-computing",
         "label": "Distributed Computing"
-      },
-      {
-        "id": "urn:ngm:class:training",
-        "label": "Training"
-      },
-      {
-        "id": "urn:ngm:class:cloud-infrastructure",
-        "label": "Cloud Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:empirical-experimental-design-tracking",
-        "label": "Experiment Tracking"
       }
     ]
   },
@@ -547,12 +583,131 @@
     {
       "slug": "large-language-models",
       "label": "Large Language Models"
+    },
+    {
+      "slug": "google-cloud",
+      "label": "Google Cloud"
+    },
+    {
+      "slug": "ai-hardware",
+      "label": "AI Hardware"
+    },
+    {
+      "slug": "artificial-intelligence",
+      "label": "Artificial Intelligence"
     }
   ],
-  "backlinks": [],
+  "backlinks": [
+    {
+      "slug": "processor",
+      "label": "Processor"
+    }
+  ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1704.04760"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://cloud.google.com/tpu/docs/system-architecture"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://cloud.google.com/blog/products/ai-machine-learning/bfloat16-the-secret-to-high-performance-on-cloud-tpus"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://docs.cloud.google.com/tpu/docs/bfloat16"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://docs.cloud.google.com/tpu/docs/v3"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2304.01433"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2204.02311"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://cloud.google.com/blog/products/ai-machine-learning/introducing-cloud-tpu-v5p-and-ai-hypercomputer"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://cloud.google.com/tpu/docs/v5p"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://cloud.google.com/blog/products/compute/trillium-tpu-is-ga"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://cloud.google.com/tpu/docs/release-notes"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/ironwood-tpu-age-of-inference/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://docs.cloud.google.com/tpu/docs/tpu7x"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://cloud.google.com/blog/products/compute/ai-infrastructure-at-next26"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://cloud.google.com/blog/topics/ai-infrastructure/tpu-8tx-and-tpu-8i-max"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.anthropic.com/news/expanding-our-use-of-google-cloud-tpus-and-services"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://investors.broadcom.com/static-files/c906d370-921b-4bc2-bb7b-57877dfcf1ae"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.mouser.com/datasheet/2/963/Coral_Accelerator_Module_datasheet-1888467.pdf"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://torchtpu.readthedocs.io/en/0.2.0/numerical_precision/"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://cloud.google.com/blog/products/compute/introducing-trillium-6th-gen-tpus"
+    }
+  ]
 }

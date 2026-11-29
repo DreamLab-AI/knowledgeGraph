@@ -9,7 +9,6 @@ maturity: established
 quality: 0.72
 is-a:
   - urn:ngm:class:ai-research-area
-  - urn:ngm:class:owl-thing
 hasPart:
   - urn:ngm:class:sigma-algebra
   - urn:ngm:class:lebesgue-integral
@@ -19,7 +18,7 @@ requires:
   - urn:ngm:class:topology
 enables:
   - urn:ngm:class:probability-theory
-  - urn:ngm:class:stochastic-processes
+  - urn:ngm:class:stochastic-process
   - urn:ngm:class:information-theory
   - urn:ngm:class:ergodic-theory
   - urn:ngm:class:statistical-learning-theory

@@ -15,7 +15,6 @@ bridgesTo:
   - urn:ngm:class:telemedicine
   - urn:ngm:class:digital-health
 relatedTo:
-  - urn:ngm:class:space-life-sciences
   - urn:ngm:class:medical-imaging
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:space-corpus-research/0.1.0","process":"process:space-corpus-research/0.1.0","at":"2026-10-02T07:10:45Z"}
 ---

@@ -49,8 +49,8 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:asymmetric-cryptography",
-        "label": "Asymmetric Cryptography"
+        "id": "urn:ngm:class:asymmetric-encryption",
+        "label": "Asymmetric Encryption"
       }
     ],
     "implements": [
@@ -222,6 +222,14 @@
     ],
     "enables": [
       {
+        "id": "urn:ngm:class:forward-secrecy",
+        "label": "Forward Secrecy"
+      },
+      {
+        "id": "urn:ngm:class:session-key",
+        "label": "Session Key"
+      },
+      {
         "id": "urn:ngm:class:symmetric-encryption",
         "label": "Symmetric Encryption"
       },
@@ -244,17 +252,13 @@
       {
         "id": "urn:ngm:class:secure-communication",
         "label": "Secure Communication"
-      },
-      {
-        "id": "urn:ngm:class:digital-identity",
-        "label": "Digital Identity"
-      },
-      {
-        "id": "urn:ngm:class:privacy-preserving-computation",
-        "label": "Privacy-Preserving Computation"
       }
     ],
     "dependsOn": [
+      {
+        "id": "urn:ngm:class:public-key",
+        "label": "Public Key"
+      },
       {
         "id": "urn:ngm:class:computational-complexity-theory",
         "label": "Computational Complexity"
@@ -334,12 +338,12 @@
         "label": "Cryptographic Protocol"
       },
       {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
-      },
-      {
         "id": "urn:ngm:class:post-quantum-cryptography",
         "label": "Post-Quantum Cryptography"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning",
+        "label": "Machine Learning"
       },
       {
         "id": "urn:ngm:class:quantum-computing",
@@ -364,15 +368,39 @@
     ],
     "uses": [
       {
+        "id": "urn:ngm:class:digital-signature",
+        "label": "Digital Signature"
+      },
+      {
+        "id": "urn:ngm:class:elliptic-curve-diffie-hellman",
+        "label": "Elliptic Curve Diffie-Hellman"
+      },
+      {
+        "id": "urn:ngm:class:key-derivation-function",
+        "label": "Key Derivation Function"
+      },
+      {
+        "id": "urn:ngm:class:public-key-infrastructure",
+        "label": "Public Key Infrastructure"
+      },
+      {
         "id": "urn:ngm:class:cryptographic-primitive",
         "label": "Cryptographic Primitive"
       },
       {
         "id": "urn:ngm:class:digital-certificate",
         "label": "Digital Certificate"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
+      {
+        "id": "urn:ngm:class:signal-protocol",
+        "label": "Signal Protocol"
+      },
       {
         "id": "urn:ngm:class:access-control",
         "label": "Access Control"
@@ -400,10 +428,6 @@
       {
         "id": "urn:ngm:class:regulatory-compliance",
         "label": "Regulatory Compliance"
-      },
-      {
-        "id": "urn:ngm:class:security-framework",
-        "label": "Security Framework"
       }
     ],
     "standardizedBy": [
@@ -436,8 +460,8 @@
         "label": "OECD Principles on AI"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -451,6 +475,10 @@
       }
     ],
     "relatedTo": [
+      {
+        "id": "urn:ngm:class:quantum-key-distribution",
+        "label": "Quantum Key Distribution"
+      },
       {
         "id": "urn:ngm:class:homomorphic-encryption",
         "label": "Homomorphic Encryption"
@@ -472,16 +500,12 @@
         "label": "Network Security"
       },
       {
-        "id": "urn:ngm:class:threat-model",
-        "label": "Threat Model"
+        "id": "urn:ngm:class:threat-modelling",
+        "label": "Threat Modelling"
       },
       {
         "id": "urn:ngm:class:supply-chain-security",
         "label": "Supply Chain Security"
-      },
-      {
-        "id": "urn:ngm:class:surveillance",
-        "label": "Surveillance"
       }
     ]
   },

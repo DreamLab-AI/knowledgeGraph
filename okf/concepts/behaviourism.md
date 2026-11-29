@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Behaviourism
 resource: urn:ngm:class:behaviourism
-domain: ai
+domain: artificial-intelligence
 description: A school of psychology and associated philosophy of mind holding that behaviour should be explained through observable stimulus–response relationships and learning histories rather than by appeal to inner mental states. Dominant from Watson's 1913 manifesto through Skinner's radical behaviourism of the mid-twentieth century, it produced the experimental analysis of classical and operant conditioni
 maturity: mature
 quality: 0.8

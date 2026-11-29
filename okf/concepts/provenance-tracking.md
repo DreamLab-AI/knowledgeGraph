@@ -4,11 +4,11 @@ type: Class
 title: Provenance Tracking
 resource: urn:ngm:class:provenance-tracking
 domain: blockchain
-description: Systems employing immutable distributed ledgers, IoT sensors, and smart contracts to create comprehensive audit trails tracking entities (products, data, AI model outputs) from origin to consumer or end-use, enabling rapid traceability, counterfeit prevention, regulatory compliance, and ethical sourcing verification across food safety, pharmaceuticals, luxury goods, and AI governance contexts.
+description: Provenance tracking is the practice of recording where a product, dataset or piece of digital content came from and every custody, handling and transformation event since, so that origin and history can be verified later. In supply chains it combines unique identifiers, shared event records, sensor data and cryptographic integrity checks, sometimes anchored to a distributed ledger. It supports rec
 maturity: established
 quality: 0.72
 is-a:
-  - urn:ngm:class:blockchain-application
+  - urn:ngm:class:decentralised-application
 hasPart:
   - urn:ngm:class:supply-chain-traceability
   - urn:ngm:class:traceability-mechanism
@@ -26,18 +26,16 @@ implements:
   - urn:ngm:class:gs1-epcis
   - urn:ngm:class:gs-1-standards
   - urn:ngm:class:w3-c-prov
-  - urn:ngm:class:gs1-epcis
 contrastsWith:
   - urn:ngm:class:centralised-database
 bridgesTo:
   - urn:ngm:class:ai-governance-framework
   - urn:ngm:class:data-lineage
-  - urn:ngm:class:ai-governance-framework
   - urn:ngm:class:supply-chain-management
   - urn:ngm:class:gs1-epcis
 uses:
   - urn:ngm:class:smart-contract
-  - urn:ngm:class:distributed-ledger-technology
+  - urn:ngm:class:distributed-ledger
   - urn:ngm:class:internet-of-things
   - urn:ngm:class:audit-trail
   - urn:ngm:class:immutability
@@ -48,9 +46,9 @@ relatedTo:
   - urn:ngm:class:supply-chain-management
   - urn:ngm:class:blockchain-compliance
   - urn:ngm:class:corporate-sustainability-due-diligence-directive
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:00:00Z"}
 ---
 
 # Provenance Tracking
 
-Systems employing immutable distributed ledgers, IoT sensors, and smart contracts to create comprehensive audit trails tracking entities (products, data, AI model outputs) from origin to consumer or end-use, enabling rapid traceability, counterfeit prevention, regulatory compliance, and ethical sourcing verification across food safety, pharmaceuticals, luxury goods, and AI governance contexts.
+Provenance tracking is the practice of recording where a product, dataset or piece of digital content came from and every custody, handling and transformation event since, so that origin and history can be verified later. In supply chains it combines unique identifiers, shared event records, sensor data and cryptographic integrity checks, sometimes anchored to a distributed ledger. It supports recalls, anti-counterfeiting, sustainability claims and regulatory due diligence, and extends to AI-generated media.

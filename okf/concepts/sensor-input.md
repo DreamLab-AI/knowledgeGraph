@@ -14,7 +14,7 @@ hasPart:
   - urn:ngm:class:analogue-to-digital-conversion
   - urn:ngm:class:sensor-calibration
 requires:
-  - urn:ngm:class:real-time-computation
+  - urn:ngm:class:real-time-computing
   - urn:ngm:class:digital-signal-processing
   - urn:ngm:class:sensor-calibration
 enables:
@@ -25,11 +25,9 @@ enables:
 dependsOn:
   - urn:ngm:class:transducer
   - urn:ngm:class:embedded-system
-  - urn:ngm:class:embedded-system
 contrastsWith:
   - urn:ngm:class:actuator
   - urn:ngm:class:synthetic-data
-  - urn:ngm:class:actuator
 bridgesTo:
   - urn:ngm:class:spatial-computing
   - urn:ngm:class:embodied-ai

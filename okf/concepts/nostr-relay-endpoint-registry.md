@@ -13,7 +13,7 @@ uses:
   - urn:ngm:class:web-socket
   - urn:ngm:class:gossip-protocol
 partOf:
-  - urn:ngm:class:nostr-protocol
+  - urn:ngm:class:nostr
 relatedTo:
   - urn:ngm:class:did-nostr-identity
   - urn:ngm:class:peer-to-peer-network

@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Graph Analytics
 resource: urn:ngm:class:graph-analytics
-domain: ai
+domain: artificial-intelligence
 description: Graph Analytics is a computational discipline that applies graph-theoretic algorithms to structured relational data in order to discover patterns, measure importance, detect communities, and predict missing links. It operates on data modelled as nodes (entities) and edges (relationships), enabling analyses that are intractable with tabular data models when relationship structure is central to insi
 maturity: established
 quality: 0.72

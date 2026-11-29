@@ -25,7 +25,6 @@ contrastsWith:
   - urn:ngm:class:disturbance-rejection
 bridgesTo:
   - urn:ngm:class:industrial-automation
-  - urn:ngm:class:industrial-automation
 uses:
   - urn:ngm:class:sensor
 supports:

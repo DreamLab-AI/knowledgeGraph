@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A speech-synthesis technology that converts written text into spoken audio output using neural vocoder models, enabling voice interfaces, accessibility tools, voice assistants, and real-time narration. Modern TTS systems leverage transformer-based architectures to produce natural, expressive speech with controllable prosody.",
+  "definition": "Text-to-speech (TTS) is the automatic conversion of written text into audible speech, performed by a system that analyses the text, predicts the acoustic form of the utterance and renders it as a waveform. Modern systems use neural networks for these steps, which lets them reproduce natural rhythm, intonation and speaker identity, and they underpin voice assistants, narration and assistive reading tools.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:natural-language-processing",
@@ -64,8 +64,8 @@
     ],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       }
     ],
     "bridgesTo": [
@@ -76,6 +76,10 @@
       {
         "id": "urn:ngm:class:extended-reality",
         "label": "Extended Reality"
+      },
+      {
+        "id": "urn:ngm:class:assistive-technology",
+        "label": "Assistive Technology"
       }
     ],
     "uses": [
@@ -90,6 +94,22 @@
       {
         "id": "urn:ngm:class:attention-mechanism",
         "label": "Attention Mechanism"
+      },
+      {
+        "id": "urn:ngm:class:wave-net",
+        "label": "WaveNet"
+      },
+      {
+        "id": "urn:ngm:class:neural-audio-codec",
+        "label": "Neural Audio Codec"
+      },
+      {
+        "id": "urn:ngm:class:generative-adversarial-network",
+        "label": "Generative Adversarial Network"
+      },
+      {
+        "id": "urn:ngm:class:diffusion-model",
+        "label": "Diffusion Model"
       }
     ],
     "supports": [],
@@ -120,6 +140,22 @@
       {
         "id": "urn:ngm:class:large-language-model",
         "label": "Large Language Model"
+      },
+      {
+        "id": "urn:ngm:class:audio-synthesis",
+        "label": "Audio Synthesis"
+      },
+      {
+        "id": "urn:ngm:class:deepfakes",
+        "label": "Deepfakes"
+      },
+      {
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
+      },
+      {
+        "id": "urn:ngm:class:natural-language-generation",
+        "label": "Natural Language Generation"
       }
     ]
   },
@@ -138,16 +174,16 @@
   "inheritedRelations": {
     "hasPart": [
       {
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
+      },
+      {
         "id": "urn:ngm:class:coreference-resolution",
         "label": "Coreference Resolution"
       },
       {
         "id": "urn:ngm:class:machine-translation",
         "label": "Machine Translation"
-      },
-      {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
       },
       {
         "id": "urn:ngm:class:text-classification",
@@ -248,8 +284,8 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:knowledge-graphs",
-        "label": "Knowledge Graphs"
+        "id": "urn:ngm:class:knowledge-graph",
+        "label": "Knowledge Graph"
       },
       {
         "id": "urn:ngm:class:multimodal-ai-architecture-ai",
@@ -282,8 +318,8 @@
         "label": "Transfer Learning"
       },
       {
-        "id": "urn:ngm:class:word-embeddings",
-        "label": "Word Embeddings"
+        "id": "urn:ngm:class:word-embedding",
+        "label": "Word Embedding"
       }
     ],
     "relatedTo": [
@@ -319,6 +355,10 @@
     {
       "slug": "acoustic-model",
       "label": "Acoustic Model"
+    },
+    {
+      "slug": "alternative-text",
+      "label": "Alternative Text"
     },
     {
       "slug": "audio-generation",
@@ -377,8 +417,24 @@
       "label": "Inworld AI"
     },
     {
+      "slug": "linguistics",
+      "label": "Linguistics"
+    },
+    {
+      "slug": "mel-spectrogram",
+      "label": "Mel-Spectrogram"
+    },
+    {
       "slug": "neural-vocoder",
       "label": "Neural Vocoder"
+    },
+    {
+      "slug": "residual-vector-quantisation",
+      "label": "Residual Vector Quantisation"
+    },
+    {
+      "slug": "response-generation",
+      "label": "Response Generation"
     },
     {
       "slug": "speech-processing",
@@ -409,5 +465,32 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "neural-tts-survey",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2106.15561"
+    },
+    {
+      "id": "w3c-ssml-11",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/speech-synthesis/"
+    },
+    {
+      "id": "vall-e",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2301.02111"
+    },
+    {
+      "id": "vall-e-2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2406.05370"
+    },
+    {
+      "id": "nvidia-tts-glossary",
+      "rel": "reference",
+      "resource": "https://www.nvidia.com/en-us/glossary/text-to-speech/"
+    }
+  ]
 }

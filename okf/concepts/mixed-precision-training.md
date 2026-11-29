@@ -22,7 +22,7 @@ dependsOn:
   - urn:ngm:class:gradient-computation
   - urn:ngm:class:automatic-differentiation
 contrastsWith:
-  - urn:ngm:class:neural-network-quantisation
+  - urn:ngm:class:quantisation
 bridgesTo:
   - urn:ngm:class:hardware-software-co-design
 uses:

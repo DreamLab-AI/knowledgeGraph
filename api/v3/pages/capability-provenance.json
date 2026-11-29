@@ -252,12 +252,12 @@
         "label": "Supply Chain"
       },
       {
-        "id": "urn:ngm:class:data-archiving",
-        "label": "Data Archiving"
+        "id": "urn:ngm:class:content-authenticity",
+        "label": "Content Authenticity"
       },
       {
-        "id": "urn:ngm:class:earth-observation-data-archive",
-        "label": "Earth Observation Data Archive"
+        "id": "urn:ngm:class:supply-chain-provenance",
+        "label": "Supply Chain Provenance"
       }
     ],
     "uses": [
@@ -268,6 +268,14 @@
       {
         "id": "urn:ngm:class:merkle-tree",
         "label": "Merkle Tree"
+      },
+      {
+        "id": "urn:ngm:class:hash-function",
+        "label": "Hash Function"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -278,6 +286,10 @@
       {
         "id": "urn:ngm:class:verifiable-credentials",
         "label": "Verifiable Credential"
+      },
+      {
+        "id": "urn:ngm:class:fair-data-principles",
+        "label": "FAIR Data Principles"
       },
       {
         "id": "urn:ngm:class:ai-infrastructure",
@@ -298,10 +310,6 @@
       {
         "id": "urn:ngm:class:high-availability",
         "label": "High Availability"
-      },
-      {
-        "id": "urn:ngm:class:scalability",
-        "label": "Scalability"
       }
     ],
     "standardizedBy": [
@@ -326,8 +334,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [

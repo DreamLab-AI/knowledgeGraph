@@ -216,12 +216,12 @@
     ],
     "supports": [
       {
-        "id": "urn:ngm:class:ai-inference",
-        "label": "Efficient Inference"
-      },
-      {
         "id": "urn:ngm:class:edge-ai",
         "label": "Edge AI"
+      },
+      {
+        "id": "urn:ngm:class:inference",
+        "label": "Efficient Inference"
       },
       {
         "id": "urn:ngm:class:tiny-ml",
@@ -252,10 +252,6 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
       },
@@ -266,6 +262,10 @@
       {
         "id": "urn:ngm:class:ai-technique",
         "label": "AI Technique"
+      },
+      {
+        "id": "urn:ngm:class:responsible-ai",
+        "label": "Responsible AI"
       }
     ]
   },
@@ -289,8 +289,16 @@
   ],
   "backlinks": [
     {
+      "slug": "latent-tensor",
+      "label": "Latent Tensor"
+    },
+    {
       "slug": "patent",
       "label": "Patent"
+    },
+    {
+      "slug": "residual-vector-quantisation",
+      "label": "Residual Vector Quantisation"
     }
   ],
   "reviewBinding": {

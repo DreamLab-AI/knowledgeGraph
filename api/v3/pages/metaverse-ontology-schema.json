@@ -44,10 +44,6 @@
         "label": "OWL Class Hierarchy"
       },
       {
-        "id": "urn:ngm:class:ontology-property-definitions",
-        "label": "Property Definitions"
-      },
-      {
         "id": "urn:ngm:class:axiom-rules",
         "label": "Axiom Rules"
       },
@@ -58,8 +54,8 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:rdf-triple-store",
-        "label": "RDF Triple Store"
+        "id": "urn:ngm:class:triple-store",
+        "label": "Triple Store"
       },
       {
         "id": "urn:ngm:class:sparql-endpoint",
@@ -116,10 +112,6 @@
       {
         "id": "urn:ngm:class:semantic-web-linked-data-standard-infrastructure",
         "label": "Semantic Web Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:knowledge-representation",
-        "label": "Knowledge Representation System"
       }
     ],
     "relatedTo": []
@@ -173,12 +165,12 @@
         "label": "glTF (3D File Format)"
       },
       {
-        "id": "urn:ngm:class:open-usd",
-        "label": "OpenUSD"
-      },
-      {
         "id": "urn:ngm:class:open-xr",
         "label": "OpenXR"
+      },
+      {
+        "id": "urn:ngm:class:universal-scene-description",
+        "label": "OpenUSD"
       }
     ],
     "requires": [
@@ -237,8 +229,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",
@@ -424,8 +416,8 @@
       "label": "RDF Schema"
     },
     {
-      "slug": "rdf-triple-store",
-      "label": "RDF Triple Store"
+      "slug": "triple-store",
+      "label": "Triple Store"
     },
     {
       "slug": "semantic-interoperability",
@@ -444,8 +436,8 @@
       "label": "Validation Constraints"
     },
     {
-      "slug": "w3-c-owl-2",
-      "label": "W3C OWL 2"
+      "slug": "owl",
+      "label": "OWL"
     },
     {
       "slug": "w3-c-rdf-schema",

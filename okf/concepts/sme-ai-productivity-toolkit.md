@@ -4,7 +4,7 @@ type: Class
 title: SME AI Productivity Toolkit
 resource: urn:ngm:class:sme-ai-productivity-toolkit
 domain: infrastructure
-description: Consumer Tools for SMEs encompasses the accessible AI-powered productivity applications, creative tools, and automation platforms used by small and medium enterprises. These tools lower the barrier to adopting generative AI and workflow automation without requiring technical expertise or enterprise-scale infrastructure investment.
+description: An SME AI productivity toolkit is the set of off-the-shelf generative AI assistants, creative generators and automation services that small and medium-sized enterprises assemble to do writing, design, sales, support and administrative work without in-house data scientists or bespoke infrastructure. Typically bought as subscriptions or bundled into existing office suites, the tools cover distinct b
 maturity: emerging
 quality: 0.5
 is-a:
@@ -17,9 +17,9 @@ uses:
 relatedTo:
   - urn:ngm:class:blockchain
   - urn:ngm:class:ai-assisted-developer-tooling
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:09:53Z"}
 ---
 
 # SME AI Productivity Toolkit
 
-Consumer Tools for SMEs encompasses the accessible AI-powered productivity applications, creative tools, and automation platforms used by small and medium enterprises. These tools lower the barrier to adopting generative AI and workflow automation without requiring technical expertise or enterprise-scale infrastructure investment.
+An SME AI productivity toolkit is the set of off-the-shelf generative AI assistants, creative generators and automation services that small and medium-sized enterprises assemble to do writing, design, sales, support and administrative work without in-house data scientists or bespoke infrastructure. Typically bought as subscriptions or bundled into existing office suites, the tools cover distinct business tasks and are increasingly linked by agent protocols and workflow platforms.

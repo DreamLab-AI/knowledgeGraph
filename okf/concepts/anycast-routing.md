@@ -21,11 +21,10 @@ bridgesTo:
 uses:
   - urn:ngm:class:ip-addressing
   - urn:ngm:class:routing
-  - urn:ngm:class:network-routing
+  - urn:ngm:class:routing
 supports:
   - urn:ngm:class:content-delivery-network
   - urn:ngm:class:dns
-  - urn:ngm:class:content-delivery-network
 relatedTo:
   - urn:ngm:class:latency
   - urn:ngm:class:load-balancer

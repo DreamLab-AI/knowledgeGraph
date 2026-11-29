@@ -8,7 +8,7 @@ description: Technical specifications defining how data is structured, encoded, 
 maturity: draft
 quality: 0.7
 is-a:
-  - urn:ngm:class:technical-standards
+  - urn:ngm:class:technical-standard
 hasPart:
   - urn:ngm:class:schema-definition
   - urn:ngm:class:encoding-specification
@@ -22,11 +22,9 @@ enables:
   - urn:ngm:class:content-portability
   - urn:ngm:class:cross-platform-asset-exchange
   - urn:ngm:class:digital-twin
-  - urn:ngm:class:asset-interoperability
-  - urn:ngm:class:cross-platform-asset-exchange
 dependsOn:
   - urn:ngm:class:khronos-group
-  - urn:ngm:class:open-standards
+  - urn:ngm:class:open-standard
 implements:
   - urn:ngm:class:gl-tf
   - urn:ngm:class:universal-scene-description
@@ -35,7 +33,7 @@ contrastsWith:
   - urn:ngm:class:proprietary-format
   - urn:ngm:class:vendor-lock-in
 bridgesTo:
-  - urn:ngm:class:technical-standards
+  - urn:ngm:class:technical-standard
   - urn:ngm:class:computer-vision
   - urn:ngm:class:spatial-computing
 uses:
@@ -50,7 +48,7 @@ standardizedBy:
 partOf:
   - urn:ngm:class:interoperability-framework
 relatedTo:
-  - urn:ngm:class:open-usd
+  - urn:ngm:class:universal-scene-description
   - urn:ngm:class:universal-scene-description
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---

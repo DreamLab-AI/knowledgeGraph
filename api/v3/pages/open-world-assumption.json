@@ -339,10 +339,6 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:knowledge-representation",
-        "label": "Knowledge Representation"
-      },
-      {
         "id": "urn:ngm:class:linked-data",
         "label": "Linked Data"
       },
@@ -369,6 +365,10 @@
       {
         "id": "urn:ngm:class:ai-technique",
         "label": "AI Technique"
+      },
+      {
+        "id": "urn:ngm:class:responsible-ai",
+        "label": "Responsible AI"
       }
     ]
   },

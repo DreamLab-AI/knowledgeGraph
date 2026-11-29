@@ -179,8 +179,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",
@@ -344,20 +344,28 @@
   ],
   "backlinks": [
     {
+      "slug": "conditional-image-generation",
+      "label": "Conditional Image Generation"
+    },
+    {
       "slug": "fooocus",
       "label": "Fooocus"
     },
     {
-      "slug": "generative-adversarial-networks",
-      "label": "Generative Adversarial Networks"
+      "slug": "generative-adversarial-network",
+      "label": "Generative Adversarial Network"
+    },
+    {
+      "slug": "latent-diffusion-pipeline",
+      "label": "Latent Diffusion Pipeline"
     },
     {
       "slug": "style-transfer",
       "label": "Style Transfer"
     },
     {
-      "slug": "variational-autoencoders",
-      "label": "Variational Autoencoders"
+      "slug": "variational-autoencoder",
+      "label": "Variational Autoencoder"
     }
   ],
   "reviewBinding": {

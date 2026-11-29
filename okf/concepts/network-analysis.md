@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Network Analysis
 resource: urn:ngm:class:network-analysis
-domain: ai
+domain: artificial-intelligence
 description: Network Analysis is the systematic study of complex systems modelled as graphs of nodes and edges, applying mathematical, statistical, and computational techniques to characterise topology, detect communities, identify influential vertices, and model dynamic processes such as information diffusion, contagion, and resilience. Rooted in graph theory, sociology, and statistical physics, it encompasse
 maturity: established
 quality: 0.72

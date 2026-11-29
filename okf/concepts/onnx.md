@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: ONNX
 resource: urn:ngm:class:onnx
-domain: ai
+domain: artificial-intelligence
 description: ONNX (Open Neural Network Exchange) is an open, vendor-neutral interchange format and operator specification for representing machine learning models as directed acyclic computation graphs serialised via Protocol Buffers, enabling trained models to be exported from one deep learning framework (e.g. PyTorch, TensorFlow, MXNet) and executed on any compatible runtime or hardware accelerator without r
 maturity: established
 quality: 0.74
@@ -16,7 +16,6 @@ hasPart:
 requires:
   - urn:ngm:class:protocol-buffer
   - urn:ngm:class:computation-graph
-  - urn:ngm:class:protocol-buffer
 enables:
   - urn:ngm:class:model-deployment
   - urn:ngm:class:hardware-acceleration

@@ -12,7 +12,7 @@ is-a:
   - urn:ngm:class:functional-safety
 requires:
   - urn:ngm:class:rb-0089-risk-assessment
-  - urn:ngm:class:rb-0100-safety-integrity-level
+  - urn:ngm:class:safety-integrity-level
 contrastsWith:
   - urn:ngm:class:iso-10218
 standardizedBy:

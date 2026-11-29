@@ -229,8 +229,8 @@
   "inheritedRelations": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:access-control-system",
-        "label": "Access Control System"
+        "id": "urn:ngm:class:access-control",
+        "label": "Access Control"
       },
       {
         "id": "urn:ngm:class:audit",
@@ -271,8 +271,8 @@
         "label": "Authorisation"
       },
       {
-        "id": "urn:ngm:class:cryptographic-keys",
-        "label": "Cryptographic Keys"
+        "id": "urn:ngm:class:cryptographic-key",
+        "label": "Cryptographic Key"
       },
       {
         "id": "urn:ngm:class:identity-management",
@@ -425,6 +425,10 @@
     ],
     "bridgesTo": [
       {
+        "id": "urn:ngm:class:data-governance",
+        "label": "Data Governance"
+      },
+      {
         "id": "urn:ngm:class:governance",
         "label": "Governance"
       },
@@ -451,24 +455,32 @@
       {
         "id": "urn:ngm:class:extended-reality-xr",
         "label": "Extended Reality (XR)"
-      },
-      {
-        "id": "urn:ngm:class:geodesy",
-        "label": "Geodesy"
       }
     ],
     "uses": [
+      {
+        "id": "urn:ngm:class:data-minimisation",
+        "label": "Data Minimisation"
+      },
+      {
+        "id": "urn:ngm:class:encryption",
+        "label": "Encryption"
+      },
+      {
+        "id": "urn:ngm:class:pseudonymisation",
+        "label": "Pseudonymisation"
+      },
       {
         "id": "urn:ngm:class:firewall",
         "label": "Firewall"
       },
       {
-        "id": "urn:ngm:class:intrusion-detection-system",
-        "label": "Intrusion Detection System"
+        "id": "urn:ngm:class:intrusion-detection",
+        "label": "Intrusion Detection"
       },
       {
-        "id": "urn:ngm:class:security-information-and-event-management",
-        "label": "Security Information and Event Management"
+        "id": "urn:ngm:class:siem",
+        "label": "SIEM"
       },
       {
         "id": "urn:ngm:class:computer-vision",
@@ -477,21 +489,13 @@
       {
         "id": "urn:ngm:class:eye-tracking",
         "label": "Eye Tracking"
-      },
-      {
-        "id": "urn:ngm:class:geospatial-technology",
-        "label": "Geospatial Technology"
-      },
-      {
-        "id": "urn:ngm:class:gpu-computing",
-        "label": "GPU Computing"
-      },
-      {
-        "id": "urn:ngm:class:hand-tracking",
-        "label": "Hand Tracking"
       }
     ],
     "supports": [
+      {
+        "id": "urn:ngm:class:data-subject-rights",
+        "label": "Data Subject Rights"
+      },
       {
         "id": "urn:ngm:class:audit-and-accountability",
         "label": "Audit and Accountability"
@@ -519,10 +523,6 @@
       {
         "id": "urn:ngm:class:knowledge-graph",
         "label": "Knowledge Graph"
-      },
-      {
-        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
-        "label": "Machine Learning Infrastructure"
       }
     ],
     "standardizedBy": [

@@ -52,8 +52,8 @@
         "label": "Observability"
       },
       {
-        "id": "urn:ngm:class:audit-log",
-        "label": "Audit Log"
+        "id": "urn:ngm:class:audit-logging",
+        "label": "Audit Logging"
       }
     ],
     "dependsOn": [
@@ -64,8 +64,8 @@
     ],
     "implements": [
       {
-        "id": "urn:ngm:class:audit-log",
-        "label": "Audit Log"
+        "id": "urn:ngm:class:audit-logging",
+        "label": "Audit Logging"
       }
     ],
     "contrastsWith": [],
@@ -173,8 +173,8 @@
         "label": "DevOps"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:programming-language",
@@ -249,12 +249,12 @@
         "label": "API Gateway"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       }
     ],
     "dependsOn": [
@@ -411,8 +411,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [

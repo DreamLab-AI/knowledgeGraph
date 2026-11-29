@@ -15,7 +15,7 @@
     "state": "pending",
     "keys": []
   },
-  "definition": "Privacy-preserving describes methods and systems designed to perform useful computation or data analysis while limiting exposure of the underlying personal or sensitive data.",
+  "definition": "Privacy Preserving Technology (PPT) is the family of cryptographic and computational methods that enable analysis, sharing, and machine learning on sensitive data without exposing raw individual records. Core paradigms include differential privacy (injecting calibrated noise into query outputs), federated learning (training models across distributed silos without centralising data), homomorphic encryption (computing directly on ciphertext), secure multi-party computation (joint computation among mutually distrusting parties), and zero-knowledge proofs (demonstrating a statement's truth without revealing the witness). Together these techniques form the technical foundation for privacy-by-design engineering under regulatory regimes such as GDPR, CCPA, and the EU AI Act, and are increasingly integral to trusted AI pipelines, healthcare analytics, and decentralised identity systems.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:cryptography",
@@ -26,33 +26,138 @@
   "qualityScore": 0.6,
   "maturity": "established",
   "relationships": {
-    "hasPart": [],
+    "hasPart": [
+      {
+        "id": "urn:ngm:class:differential-privacy",
+        "label": "Differential Privacy"
+      },
+      {
+        "id": "urn:ngm:class:federated-learning",
+        "label": "Federated Learning"
+      },
+      {
+        "id": "urn:ngm:class:homomorphic-encryption",
+        "label": "Homomorphic Encryption"
+      },
+      {
+        "id": "urn:ngm:class:zero-knowledge-proof",
+        "label": "Zero-Knowledge Proof"
+      },
+      {
+        "id": "urn:ngm:class:multi-party-computation",
+        "label": "Multi-Party Computation"
+      },
+      {
+        "id": "urn:ngm:class:trusted-execution-environment",
+        "label": "Trusted Execution Environment"
+      }
+    ],
     "requires": [
       {
         "id": "urn:ngm:class:cryptography",
         "label": "Cryptography"
+      },
+      {
+        "id": "urn:ngm:class:public-key-infrastructure",
+        "label": "Public Key Infrastructure"
       }
     ],
     "enables": [
       {
         "id": "urn:ngm:class:privacy-preserving-ai",
         "label": "Privacy-Preserving AI"
+      },
+      {
+        "id": "urn:ngm:class:privacy-by-design",
+        "label": "Privacy By Design"
+      },
+      {
+        "id": "urn:ngm:class:decentralised-identity",
+        "label": "Decentralised Identity"
+      },
+      {
+        "id": "urn:ngm:class:confidential-computing",
+        "label": "Confidential Computing"
+      },
+      {
+        "id": "urn:ngm:class:consent-management",
+        "label": "Consent Management"
       }
     ],
-    "dependsOn": [],
+    "dependsOn": [
+      {
+        "id": "urn:ngm:class:noise-mechanisms",
+        "label": "Noise Mechanisms"
+      },
+      {
+        "id": "urn:ngm:class:elliptic-curve-cryptography",
+        "label": "Elliptic Curve Cryptography"
+      }
+    ],
     "implements": [],
-    "contrastsWith": [],
+    "contrastsWith": [
+      {
+        "id": "urn:ngm:class:anonymisation",
+        "label": "Data Anonymisation"
+      },
+      {
+        "id": "urn:ngm:class:pseudonymisation",
+        "label": "Pseudonymisation"
+      }
+    ],
     "bridgesTo": [
       {
         "id": "urn:ngm:class:federated-learning",
         "label": "Federated Learning"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-security",
+        "label": "Machine Learning Security"
+      },
+      {
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
+      },
+      {
+        "id": "urn:ngm:class:marketplace",
+        "label": "Decentralised Data Marketplace"
       }
     ],
     "uses": [],
-    "supports": [],
+    "supports": [
+      {
+        "id": "urn:ngm:class:data-governance",
+        "label": "Data Governance"
+      },
+      {
+        "id": "urn:ngm:class:regulatory-compliance",
+        "label": "Regulatory Compliance"
+      },
+      {
+        "id": "urn:ngm:class:data-minimisation",
+        "label": "Data Minimisation"
+      }
+    ],
     "standardizedBy": [],
     "partOf": [],
-    "relatedTo": []
+    "relatedTo": [
+      {
+        "id": "urn:ngm:class:infra-security-and-identity",
+        "label": "Security and Identity"
+      },
+      {
+        "id": "urn:ngm:class:gdpr",
+        "label": "GDPR"
+      },
+      {
+        "id": "urn:ngm:class:eu-ai-act",
+        "label": "EU AI Act"
+      },
+      {
+        "id": "urn:ngm:class:data-protection",
+        "label": "Biometric Data Protection"
+      }
+    ]
   },
   "inferredSuperClasses": [
     {
@@ -120,10 +225,6 @@
         "label": "Symmetric Encryption"
       },
       {
-        "id": "urn:ngm:class:zero-knowledge-proof",
-        "label": "Zero-Knowledge Proof"
-      },
-      {
         "id": "urn:ngm:class:encryption",
         "label": "Encryption"
       },
@@ -134,6 +235,10 @@
       {
         "id": "urn:ngm:class:message-authentication-code",
         "label": "Message Authentication Code"
+      },
+      {
+        "id": "urn:ngm:class:public-key-cryptography",
+        "label": "Public-Key Cryptography"
       }
     ],
     "requires": [
@@ -158,16 +263,16 @@
         "label": "Hardware Security Module"
       },
       {
-        "id": "urn:ngm:class:public-key-infrastructure",
-        "label": "Public Key Infrastructure"
-      },
-      {
         "id": "urn:ngm:class:random-number-generation",
         "label": "Random Number Generation"
       },
       {
         "id": "urn:ngm:class:authentication",
         "label": "Authentication"
+      },
+      {
+        "id": "urn:ngm:class:cryptographic-key-management",
+        "label": "Cryptographic Key Management"
       }
     ],
     "enables": [
@@ -196,12 +301,12 @@
         "label": "Digital Identity"
       },
       {
-        "id": "urn:ngm:class:privacy-preserving-computation",
-        "label": "Privacy-Preserving Computation"
+        "id": "urn:ngm:class:multi-party-computation",
+        "label": "Multi-Party Computation"
       },
       {
-        "id": "urn:ngm:class:secure-multi-party-computation",
-        "label": "Secure Multi-Party Computation"
+        "id": "urn:ngm:class:privacy-preserving-computation",
+        "label": "Privacy-Preserving Computation"
       }
     ],
     "dependsOn": [
@@ -292,10 +397,6 @@
         "label": "Quantum Computing"
       },
       {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
-      },
-      {
         "id": "urn:ngm:class:decentralised-identity",
         "label": "Decentralised Identity"
       },
@@ -310,6 +411,10 @@
       {
         "id": "urn:ngm:class:distributed-identity",
         "label": "Distributed Identity"
+      },
+      {
+        "id": "urn:ngm:class:ai-governance-and-ethics",
+        "label": "AI Governance and Ethics"
       }
     ],
     "uses": [
@@ -320,6 +425,10 @@
       {
         "id": "urn:ngm:class:digital-certificate",
         "label": "Digital Certificate"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -352,8 +461,8 @@
         "label": "Transport Layer Security"
       },
       {
-        "id": "urn:ngm:class:regulatory-compliance",
-        "label": "Regulatory Compliance"
+        "id": "urn:ngm:class:security-framework",
+        "label": "Security Framework"
       }
     ],
     "standardizedBy": [
@@ -386,8 +495,8 @@
         "label": "OECD Principles on AI"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -422,8 +531,8 @@
         "label": "Network Security"
       },
       {
-        "id": "urn:ngm:class:threat-model",
-        "label": "Threat Model"
+        "id": "urn:ngm:class:threat-modelling",
+        "label": "Threat Modelling"
       },
       {
         "id": "urn:ngm:class:supply-chain-security",
@@ -451,6 +560,10 @@
   ],
   "backlinks": [
     {
+      "slug": "distributed-identity",
+      "label": "Distributed Identity"
+    },
+    {
       "slug": "perception-system",
       "label": "Perception System"
     },
@@ -459,8 +572,8 @@
       "label": "Privacy-Preserving AI"
     },
     {
-      "slug": "variational-autoencoders",
-      "label": "Variational Autoencoders"
+      "slug": "variational-autoencoder",
+      "label": "Variational Autoencoder"
     },
     {
       "slug": "zero-knowledge",

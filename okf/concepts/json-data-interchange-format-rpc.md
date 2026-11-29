@@ -4,7 +4,7 @@ type: Class
 title: JSON-RPC
 resource: urn:ngm:class:json-data-interchange-format-rpc
 domain: infrastructure
-description: JSON-RPC is a lightweight, stateless, transport-agnostic remote procedure call (RPC) protocol that encodes method invocations and their responses as JSON objects. The JSON-RPC 2.0 specification, finalised in 2013, defines a minimal request envelope comprising a jsonrpc version field, a method name, an optional params argument (array or object), and a correlation id; the response carries either a r
+description: "JSON-RPC is a stateless, lightweight remote procedure call protocol in which a client invokes a named method on a server by sending a JSON object and receives a JSON object carrying either a result or an error. It defines only the message structures and the rules for processing them, not a transport, so the same messages can travel over HTTP, sockets, pipes or standard streams. Version 2.0 is the "
 maturity: mature
 quality: 0.72
 is-a:
@@ -14,12 +14,9 @@ hasPart:
   - urn:ngm:class:batch-processing
   - urn:ngm:class:request-object
   - urn:ngm:class:response-object
-  - urn:ngm:class:push-notification
-  - urn:ngm:class:batch-processing
 requires:
   - urn:ngm:class:json
   - urn:ngm:class:network-transport
-  - urn:ngm:class:json
 enables:
   - urn:ngm:class:tool-use
   - urn:ngm:class:function-calling
@@ -51,9 +48,12 @@ relatedTo:
   - urn:ngm:class:microservices
   - urn:ngm:class:message-passing
   - urn:ngm:class:inter-process-communication
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:communication-protocol
+  - urn:ngm:class:model-context-protocol
+  - urn:ngm:class:function-calling
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:45:00Z"}
 ---
 
 # JSON-RPC
 
-JSON-RPC is a lightweight, stateless, transport-agnostic remote procedure call (RPC) protocol that encodes method invocations and their responses as JSON objects. The JSON-RPC 2.0 specification, finalised in 2013, defines a minimal request envelope comprising a jsonrpc version field, a method name, an optional params argument (array or object), and a correlation id; the response carries either a result or a structured error object. The protocol operates over any byte-stream transport — HTTP, WebSocket, TCP, Unix domain sockets, or stdin/stdout — making it uniquely portable across networked and embedded contexts. It underpins foundational cross-domain infrastructure including the Ethereum node API, the Language Server Protocol, and the Model Context Protocol used for AI tool-calling.
+JSON-RPC is a stateless, lightweight remote procedure call protocol in which a client invokes a named method on a server by sending a JSON object and receives a JSON object carrying either a result or an error. It defines only the message structures and the rules for processing them, not a transport, so the same messages can travel over HTTP, sockets, pipes or standard streams. Version 2.0 is the form used by Ethereum nodes, language servers and the Model Context Protocol.

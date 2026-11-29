@@ -15,7 +15,7 @@ hasPart:
   - urn:ngm:class:decision-making
 requires:
   - urn:ngm:class:sensor-fusion
-  - urn:ngm:class:slam
+  - urn:ngm:class:simultaneous-localisation-and-mapping
   - urn:ngm:class:perception-system
 enables:
   - urn:ngm:class:autonomous-navigation
@@ -35,7 +35,7 @@ uses:
   - urn:ngm:class:deep-learning
   - urn:ngm:class:reinforcement-learning
   - urn:ngm:class:lidar
-  - urn:ngm:class:slam
+  - urn:ngm:class:simultaneous-localisation-and-mapping
   - urn:ngm:class:motion-planning
 standardizedBy:
   - urn:ngm:class:sae-j-3016

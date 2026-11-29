@@ -4,7 +4,7 @@
   "slug": "information-retrieval",
   "public": true,
   "classIri": "urn:ngm:class:information-retrieval",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
@@ -48,10 +48,6 @@
       {
         "id": "urn:ngm:class:text-representation",
         "label": "Text Representation"
-      },
-      {
-        "id": "urn:ngm:class:tokenization",
-        "label": "Tokenisation"
       }
     ],
     "enables": [
@@ -76,10 +72,6 @@
       {
         "id": "urn:ngm:class:corpus",
         "label": "Corpus"
-      },
-      {
-        "id": "urn:ngm:class:evaluation-metric",
-        "label": "Evaluation Metrics"
       },
       {
         "id": "urn:ngm:class:evaluation-metric",
@@ -121,12 +113,12 @@
         "label": "Knowledge Graph"
       },
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
-        "id": "urn:ngm:class:word-embeddings",
-        "label": "Word Embeddings"
+        "id": "urn:ngm:class:word-embedding",
+        "label": "Word Embedding"
       }
     ],
     "supports": [],
@@ -149,10 +141,6 @@
       {
         "id": "urn:ngm:class:nearest-neighbor-search",
         "label": "Approximate Nearest Neighbour"
-      },
-      {
-        "id": "urn:ngm:class:nearest-neighbor-search",
-        "label": "Approximate Nearest Neighbour"
       }
     ]
   },
@@ -171,16 +159,16 @@
   "inheritedRelations": {
     "hasPart": [
       {
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
+      },
+      {
         "id": "urn:ngm:class:coreference-resolution",
         "label": "Coreference Resolution"
       },
       {
         "id": "urn:ngm:class:machine-translation",
         "label": "Machine Translation"
-      },
-      {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
       },
       {
         "id": "urn:ngm:class:text-classification",
@@ -277,8 +265,8 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:knowledge-graphs",
-        "label": "Knowledge Graphs"
+        "id": "urn:ngm:class:knowledge-graph",
+        "label": "Knowledge Graph"
       },
       {
         "id": "urn:ngm:class:multimodal-ai-architecture-ai",
@@ -313,10 +301,6 @@
       {
         "id": "urn:ngm:class:transfer-learning",
         "label": "Transfer Learning"
-      },
-      {
-        "id": "urn:ngm:class:transformer-architecture",
-        "label": "Transformer Architecture"
       }
     ],
     "relatedTo": [
@@ -354,10 +338,6 @@
       "label": "AI Search"
     },
     {
-      "slug": "ai-search",
-      "label": "AI Search"
-    },
-    {
       "slug": "agent-memory-layers",
       "label": "Agent Memory Layers"
     },
@@ -376,6 +356,10 @@
     {
       "slug": "bm25",
       "label": "BM25"
+    },
+    {
+      "slug": "bi-encoder",
+      "label": "Bi-Encoder"
     },
     {
       "slug": "chunking",
@@ -406,8 +390,8 @@
       "label": "Context Engineering"
     },
     {
-      "slug": "controlled-vocabularies",
-      "label": "Controlled Vocabularies"
+      "slug": "controlled-vocabulary",
+      "label": "Controlled Vocabulary"
     },
     {
       "slug": "cosine-similarity",
@@ -416,6 +400,14 @@
     {
       "slug": "cross-encoder-reranking",
       "label": "Cross-Encoder Reranking"
+    },
+    {
+      "slug": "cross-encoder",
+      "label": "Cross-Encoder"
+    },
+    {
+      "slug": "cross-lingual-transfer",
+      "label": "Cross-Lingual Transfer"
     },
     {
       "slug": "customer-support-automation",
@@ -434,12 +426,24 @@
       "label": "Knowledge Graphing"
     },
     {
-      "slug": "llm-application-frameworks",
-      "label": "LLM Application Frameworks"
+      "slug": "llm-application-framework",
+      "label": "LLM Application Framework"
+    },
+    {
+      "slug": "ms-marco",
+      "label": "MS MARCO"
     },
     {
       "slug": "music-information-retrieval",
       "label": "Music Information Retrieval"
+    },
+    {
+      "slug": "neural-information-retrieval",
+      "label": "Neural Information Retrieval"
+    },
+    {
+      "slug": "parametric-knowledge",
+      "label": "Parametric Knowledge"
     },
     {
       "slug": "progressive-disclosure-harnesses",
@@ -450,8 +454,12 @@
       "label": "Question Answering"
     },
     {
-      "slug": "retrieval-augmented-generation-rag",
-      "label": "Retrieval Augmented Generation - RAG"
+      "slug": "retrieval-augmented-generation",
+      "label": "retrieval-augmented generation"
+    },
+    {
+      "slug": "swe-bench",
+      "label": "SWE-bench"
     },
     {
       "slug": "search-discovery",
@@ -470,12 +478,36 @@
       "label": "Semantic Search"
     },
     {
+      "slug": "sequence-alignment",
+      "label": "Sequence Alignment"
+    },
+    {
+      "slug": "similarity-function",
+      "label": "Similarity Function"
+    },
+    {
+      "slug": "source-attribution",
+      "label": "Source Attribution"
+    },
+    {
       "slug": "tf-idf",
       "label": "TF-IDF"
     },
     {
+      "slug": "trec-deep-learning-track",
+      "label": "TREC Deep Learning Track"
+    },
+    {
       "slug": "vector-search",
       "label": "Vector Search"
+    },
+    {
+      "slug": "word-sense-disambiguation",
+      "label": "Word Sense Disambiguation"
+    },
+    {
+      "slug": "word2vec",
+      "label": "Word2Vec"
     }
   ],
   "reviewBinding": {

@@ -176,12 +176,12 @@
         "label": "Distributed Collaboration"
       },
       {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
       },
       {
-        "id": "urn:ngm:class:spatial-computing",
-        "label": "Spatial Computing"
+        "id": "urn:ngm:class:robotics",
+        "label": "Robotics"
       }
     ],
     "contrastsWith": [
@@ -236,6 +236,10 @@
       {
         "id": "urn:ngm:class:digital-certificate",
         "label": "Digital Certificate"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -244,8 +248,8 @@
         "label": "Digital Identity"
       },
       {
-        "id": "urn:ngm:class:privacy-preserving-technology",
-        "label": "Privacy Preserving Technology"
+        "id": "urn:ngm:class:privacy-preserving",
+        "label": "Privacy-Preserving"
       },
       {
         "id": "urn:ngm:class:supply-chain-security",
@@ -270,8 +274,8 @@
         "label": "CIS Controls"
       },
       {
-        "id": "urn:ngm:class:iso-iec-27001",
-        "label": "ISO/IEC 27001"
+        "id": "urn:ngm:class:iso-27001",
+        "label": "ISO 27001"
       },
       {
         "id": "urn:ngm:class:nist-cybersecurity-framework",
@@ -282,8 +286,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [

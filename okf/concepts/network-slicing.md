@@ -28,7 +28,7 @@ contrastsWith:
 bridgesTo:
   - urn:ngm:class:multi-access-edge-computing
 supports:
-  - urn:ngm:class:edge-computing-architecture
+  - urn:ngm:class:edge-computing
   - urn:ngm:class:vehicle-to-everything
   - urn:ngm:class:industrial-io-t
 standardizedBy:

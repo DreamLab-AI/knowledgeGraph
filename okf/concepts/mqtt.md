@@ -4,7 +4,7 @@ type: Class
 title: MQTT
 resource: urn:ngm:class:mqtt
 domain: infrastructure
-description: MQTT (Message Queuing Telemetry Transport) is a lightweight publish-subscribe messaging protocol standardised as ISO/IEC 20922 and OASIS MQTT 5.0, designed for constrained devices and low-bandwidth or unreliable networks with minimal protocol overhead. Clients connect to a central broker that routes messages hierarchically by topic string; publishers post payloads to topic endpoints and subscriber
+description: MQTT (Message Queuing Telemetry Transport) is a lightweight, binary, client-server publish/subscribe messaging protocol for connecting constrained devices over low-bandwidth or unreliable networks. Clients exchange messages through a central broker, addressing them by hierarchical topic names rather than by recipient. It is an OASIS standard, with version 3.1.1 also published as ISO/IEC 20922, and
 maturity: mature
 quality: 0.75
 is-a:
@@ -18,8 +18,6 @@ enables:
   - urn:ngm:class:real-time-streaming
   - urn:ngm:class:telemetry-and-analytics
   - urn:ngm:class:event-driven-architecture
-  - urn:ngm:class:real-time-streaming
-  - urn:ngm:class:telemetry-and-analytics
 dependsOn:
   - urn:ngm:class:network-infrastructure
   - urn:ngm:class:embedded-system
@@ -34,12 +32,10 @@ bridgesTo:
   - urn:ngm:class:ros-2
   - urn:ngm:class:digital-twin
   - urn:ngm:class:inference
-  - urn:ngm:class:inference
 uses:
   - urn:ngm:class:communication-protocol
-  - urn:ngm:class:tcp-ip
-  - urn:ngm:class:web-sockets
-  - urn:ngm:class:transport-layer-security
+  - urn:ngm:class:internet-protocol-suite
+  - urn:ngm:class:web-socket
   - urn:ngm:class:transport-layer-security
 supports:
   - urn:ngm:class:edge-computing
@@ -48,16 +44,14 @@ supports:
   - urn:ngm:class:vehicle-telematics
 standardizedBy:
   - urn:ngm:class:oasis
-  - urn:ngm:class:oasis
   - urn:ngm:class:iso-iec-20922
 relatedTo:
-  - urn:ngm:class:data-serialization
+  - urn:ngm:class:serialisation
   - urn:ngm:class:scada
   - urn:ngm:class:sparkplug-b
-  - urn:ngm:class:data-serialization
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # MQTT
 
-MQTT (Message Queuing Telemetry Transport) is a lightweight publish-subscribe messaging protocol standardised as ISO/IEC 20922 and OASIS MQTT 5.0, designed for constrained devices and low-bandwidth or unreliable networks with minimal protocol overhead. Clients connect to a central broker that routes messages hierarchically by topic string; publishers post payloads to topic endpoints and subscribers receive all messages matching wildcard-capable topic filters. MQTT defines three quality-of-service levels—at most once (QoS 0), at least once (QoS 1), and exactly once (QoS 2)—enabling integrators to balance delivery guarantees against network and compute cost across heterogeneous deployments spanning embedded microcontrollers to cloud-scale brokers.
+MQTT (Message Queuing Telemetry Transport) is a lightweight, binary, client-server publish/subscribe messaging protocol for connecting constrained devices over low-bandwidth or unreliable networks. Clients exchange messages through a central broker, addressing them by hierarchical topic names rather than by recipient. It is an OASIS standard, with version 3.1.1 also published as ISO/IEC 20922, and is widely used for telemetry and device messaging in the Internet of Things.

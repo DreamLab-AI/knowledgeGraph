@@ -3,8 +3,8 @@ okf_version: "0.2"
 type: Class
 title: Customer Support Automation
 resource: urn:ngm:class:customer-support-automation
-domain: ai
-description: Customer Support Automation (CSA-Support) is the application of artificial intelligence, natural language processing, and workflow orchestration to the technical and post-sale support domain, automatically handling customer enquiries, diagnosing faults, routing and resolving service tickets, and delivering self-service resolution pathways through chatbots, virtual agents, and agentic AI systems. I
+domain: artificial-intelligence
+description: Customer support automation is the use of software, increasingly large language model agents, to handle post-sale enquiries without a human agent. It covers answering how-to questions, diagnosing faults, creating and routing service tickets, and carrying out account or product actions through connected back-end systems. It differs from broader customer service automation in its emphasis on technic
 maturity: established
 quality: 0.9
 is-a:
@@ -20,7 +20,7 @@ hasPart:
   - urn:ngm:class:sentiment-analysis
   - urn:ngm:class:knowledge-base
 requires:
-  - urn:ngm:class:dialogue-systems
+  - urn:ngm:class:dialogue-system
   - urn:ngm:class:chatbot
   - urn:ngm:class:intent-classification
   - urn:ngm:class:knowledge-base
@@ -42,7 +42,7 @@ dependsOn:
   - urn:ngm:class:robotic-process-automation
   - urn:ngm:class:workflow-automation
   - urn:ngm:class:retrieval-augmented-generation
-  - urn:ngm:class:customer-relationship-management
+  - urn:ngm:class:crm
 implements:
   - urn:ngm:class:workflow-automation
   - urn:ngm:class:business-process-automation
@@ -66,13 +66,13 @@ uses:
   - urn:ngm:class:agentic-rag
   - urn:ngm:class:intent-classification
   - urn:ngm:class:machine-learning
-  - urn:ngm:class:speech-recognition
+  - urn:ngm:class:automatic-speech-recognition
   - urn:ngm:class:text-to-speech
   - urn:ngm:class:information-retrieval
   - urn:ngm:class:reinforcement-learning
 supports:
   - urn:ngm:class:robotic-process-automation
-  - urn:ngm:class:customer-relationship-management
+  - urn:ngm:class:crm
   - urn:ngm:class:omnichannel
   - urn:ngm:class:active-learning
 standardizedBy:
@@ -80,8 +80,6 @@ standardizedBy:
   - urn:ngm:class:fca-consumer-duty
   - urn:ngm:class:wcag-2-1
 relatedTo:
-  - urn:ngm:class:customer-service-automation
-  - urn:ngm:class:ai-agent
   - urn:ngm:class:business-process-automation
   - urn:ngm:class:workflow-automation
   - urn:ngm:class:robotic-process-automation
@@ -89,9 +87,9 @@ relatedTo:
   - urn:ngm:class:reinforcement-learning
   - urn:ngm:class:natural-language-generation
   - urn:ngm:class:dialogue-system
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:23:26Z"}
 ---
 
 # Customer Support Automation
 
-Customer Support Automation (CSA-Support) is the application of artificial intelligence, natural language processing, and workflow orchestration to the technical and post-sale support domain, automatically handling customer enquiries, diagnosing faults, routing and resolving service tickets, and delivering self-service resolution pathways through chatbots, virtual agents, and agentic AI systems. It specialises the broader Customer Service Automation domain toward helpdesk operations, IT service management, and product support contexts, integrating with ticketing platforms, knowledge bases, diagnostic APIs, and CRM systems to achieve autonomous first-line resolution of technical and product queries at scale.
+Customer support automation is the use of software, increasingly large language model agents, to handle post-sale enquiries without a human agent. It covers answering how-to questions, diagnosing faults, creating and routing service tickets, and carrying out account or product actions through connected back-end systems. It differs from broader customer service automation in its emphasis on technical accuracy, version-specific guidance and policy-compliant resolution, and it is usually deployed alongside human agents.

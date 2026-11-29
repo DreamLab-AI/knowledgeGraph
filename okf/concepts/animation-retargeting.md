@@ -21,8 +21,6 @@ enables:
   - urn:ngm:class:motion-capture
   - urn:ngm:class:avatar
   - urn:ngm:class:real-time-animation
-  - urn:ngm:class:character-animation
-  - urn:ngm:class:motion-capture
 dependsOn:
   - urn:ngm:class:motion-capture
   - urn:ngm:class:animation

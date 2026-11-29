@@ -14,7 +14,7 @@ hasPart:
 requires:
   - urn:ngm:class:cryptography
   - urn:ngm:class:digital-signature
-  - urn:ngm:class:unspent-transaction-output
+  - urn:ngm:class:utxo
   - urn:ngm:class:merkle-tree
 enables:
   - urn:ngm:class:bitcoin-proof-of-work-protocol-network

@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: GraphRAG
 resource: urn:ngm:class:graph-rag
-domain: ai
+domain: artificial-intelligence
 description: GraphRAG (Graph Retrieval-Augmented Generation) is an architecture that extends standard retrieval-augmented generation by structuring the indexed knowledge corpus as a knowledge graph of entities and relationships rather than as a flat collection of text chunks, enabling the retrieval system to answer questions that require multi-hop reasoning over connected facts — such as 'what do entities A an
 maturity: emerging
 quality: 0.8

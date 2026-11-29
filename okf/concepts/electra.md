@@ -18,7 +18,6 @@ contrastsWith:
 bridgesTo:
   - urn:ngm:class:computer-vision
 uses:
-  - urn:ngm:class:transformer
   - urn:ngm:class:transformer-architecture
   - urn:ngm:class:language-modeling
 relatedTo:

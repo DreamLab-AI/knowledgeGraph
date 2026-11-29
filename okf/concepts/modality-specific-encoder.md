@@ -13,7 +13,7 @@ enables:
   - urn:ngm:class:embedding
   - urn:ngm:class:contrastive-learning
 uses:
-  - urn:ngm:class:transformer
+  - urn:ngm:class:transformer-architecture
   - urn:ngm:class:convolutional-neural-network
   - urn:ngm:class:attention-mechanism
 partOf:

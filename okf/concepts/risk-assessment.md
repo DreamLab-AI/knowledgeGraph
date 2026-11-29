@@ -4,7 +4,7 @@ type: Class
 title: Risk Assessment
 resource: urn:ngm:class:risk-assessment
 domain: infrastructure
-description: Risk Assessment is the systematic, evidence-based process of identifying, analysing, and evaluating hazards, vulnerabilities, and adverse-outcome chains across complex sociotechnical systems, forming the core analytical activity within broader Risk Management programmes aligned to
+description: Risk assessment is the structured process of identifying hazards, analysing how likely and how severe their consequences are, and evaluating the result against criteria for what is tolerable, so that risks can be ranked and treated. It forms the analytical core of risk management and is practised in safety engineering, finance, information security and, more recently, artificial intelligence and d
 maturity: established
 quality: 0.52
 is-a:
@@ -23,11 +23,10 @@ hasPart:
   - urn:ngm:class:vulnerability-analysis
   - urn:ngm:class:impact-modelling
   - urn:ngm:class:likelihood-estimation
-  - urn:ngm:class:risk-treatment
   - urn:ngm:class:residual-risk-calculation
 requires:
   - urn:ngm:class:stakeholder-analysis
-  - urn:ngm:class:threat-model
+  - urn:ngm:class:threat-modelling
   - urn:ngm:class:audit-trail
   - urn:ngm:class:control-theory
   - urn:ngm:class:data-governance
@@ -51,9 +50,7 @@ implements:
   - urn:ngm:class:mitre-atlas
   - urn:ngm:class:nist-ai-risk-management-framework
   - urn:ngm:class:owasp-llm-top-10-2025
-  - urn:ngm:class:nist-ai-risk-management-framework
   - urn:ngm:class:bow-tie-analysis
-  - urn:ngm:class:owasp-llm-top-10-2025
 contrastsWith:
   - urn:ngm:class:algorithmic-bias-and-variance
   - urn:ngm:class:compliance-monitoring
@@ -76,22 +73,21 @@ supports:
   - urn:ngm:class:defi-risk
 standardizedBy:
   - urn:ngm:class:basel-iii
-  - urn:ngm:class:fsb
+  - urn:ngm:class:financial-stability-board
   - urn:ngm:class:iso-31000
   - urn:ngm:class:nist-ai-risk-management-framework
   - urn:ngm:class:eu-ai-act
-  - urn:ngm:class:nist-ai-risk-management-framework
   - urn:ngm:class:fca-ps21-3
 relatedTo:
   - urn:ngm:class:operational-resilience
   - urn:ngm:class:ai-liability
-  - urn:ngm:class:ai-risks
+  - urn:ngm:class:ai-risk
   - urn:ngm:class:bias-in-large-language-models
   - urn:ngm:class:systemic-risk
   - urn:ngm:class:oracle-risk
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Risk Assessment
 
-Risk Assessment is the systematic, evidence-based process of identifying, analysing, and evaluating hazards, vulnerabilities, and adverse-outcome chains across complex sociotechnical systems, forming the core analytical activity within broader Risk Management programmes aligned to
+Risk assessment is the structured process of identifying hazards, analysing how likely and how severe their consequences are, and evaluating the result against criteria for what is tolerable, so that risks can be ranked and treated. It forms the analytical core of risk management and is practised in safety engineering, finance, information security and, more recently, artificial intelligence and decentralised finance.

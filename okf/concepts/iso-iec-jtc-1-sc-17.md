@@ -8,7 +8,7 @@ description: ISO/IEC JTC 1/SC 17 is the joint ISO and IEC subcommittee responsib
 maturity: mature
 quality: 0.8
 is-a:
-  - urn:ngm:class:standards-organization
+  - urn:ngm:class:standards-body
 enables:
   - urn:ngm:class:digital-identity
   - urn:ngm:class:biometric-identification

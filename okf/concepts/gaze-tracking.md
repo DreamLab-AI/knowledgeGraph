@@ -13,7 +13,7 @@ hasPart:
   - urn:ngm:class:perception-system
 requires:
   - urn:ngm:class:perception-system
-  - urn:ngm:class:computational-model
+  - urn:ngm:class:computational-modelling
 enables:
   - urn:ngm:class:foveated-rendering
   - urn:ngm:class:immersive-interface

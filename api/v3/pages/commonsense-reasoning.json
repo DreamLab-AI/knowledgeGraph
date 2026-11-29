@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Commonsense reasoning is the ability of an artificial system to make plausible inferences about everyday situations using broad background knowledge that humans take for granted. It covers naive physics, folk psychology, temporal causality, social norms, and typical cause-and-effect expectations that are rarely stated explicitly in text. It remains a long-standing challenge because such knowledge is vast, tacit, and context-dependent, requiring both large-scale knowledge resources and flexible defeasible inference mechanisms.",
+  "definition": "Commonsense reasoning is the capacity of a computational system to draw plausible, defeasible conclusions about everyday situations from the broad background knowledge that people acquire without instruction: how objects behave, why people act, what usually follows what. It is a long-standing problem in artificial intelligence because this knowledge is vast, rarely written down, and holds only by default, so no single logic, knowledge base or training corpus has captured it fully.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:reasoning",
@@ -66,30 +66,6 @@
       {
         "id": "urn:ngm:class:theory-of-mind",
         "label": "Theory of Mind"
-      },
-      {
-        "id": "urn:ngm:class:naive-physics",
-        "label": "Naive Physics"
-      },
-      {
-        "id": "urn:ngm:class:causal-reasoning",
-        "label": "Causal Reasoning"
-      },
-      {
-        "id": "urn:ngm:class:spatial-reasoning",
-        "label": "Spatial Reasoning"
-      },
-      {
-        "id": "urn:ngm:class:non-monotonic-reasoning",
-        "label": "Non-Monotonic Reasoning"
-      },
-      {
-        "id": "urn:ngm:class:default-logic",
-        "label": "Default Logic"
-      },
-      {
-        "id": "urn:ngm:class:frame-semantics",
-        "label": "Frame Semantics"
       }
     ],
     "requires": [
@@ -112,14 +88,6 @@
       {
         "id": "urn:ngm:class:knowledge-representation",
         "label": "Knowledge Representation"
-      },
-      {
-        "id": "urn:ngm:class:grounding",
-        "label": "Grounding"
-      },
-      {
-        "id": "urn:ngm:class:knowledge-base",
-        "label": "Knowledge Base"
       }
     ],
     "enables": [
@@ -152,16 +120,12 @@
         "label": "Dialogue Management"
       },
       {
-        "id": "urn:ngm:class:ai-agents",
-        "label": "AI Agents"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
-      },
-      {
-        "id": "urn:ngm:class:ai-agents",
-        "label": "AI Agents"
       }
     ],
     "dependsOn": [
@@ -200,8 +164,8 @@
         "label": "Retrieval-Augmented Generation"
       },
       {
-        "id": "urn:ngm:class:chain-of-thought-prompting",
-        "label": "Chain-of-Thought Prompting"
+        "id": "urn:ngm:class:chain-of-thought",
+        "label": "Chain of Thought"
       },
       {
         "id": "urn:ngm:class:neuro-symbolic-ai",
@@ -214,14 +178,6 @@
       {
         "id": "urn:ngm:class:constitutional-ai",
         "label": "Constitutional AI"
-      },
-      {
-        "id": "urn:ngm:class:chain-of-thought",
-        "label": "Chain-of-Thought Prompting"
-      },
-      {
-        "id": "urn:ngm:class:neuro-symbolic-ai",
-        "label": "Neurosymbolic AI"
       }
     ],
     "contrastsWith": [
@@ -282,10 +238,6 @@
         "label": "Chain-of-Thought Prompting"
       },
       {
-        "id": "urn:ngm:class:chain-of-thought-prompting",
-        "label": "Chain-of-Thought Prompting"
-      },
-      {
         "id": "urn:ngm:class:retrieval-augmented-generation",
         "label": "Retrieval-Augmented Generation"
       },
@@ -320,10 +272,6 @@
       {
         "id": "urn:ngm:class:natural-language-processing",
         "label": "Natural Language Processing"
-      },
-      {
-        "id": "urn:ngm:class:large-language-model",
-        "label": "Large Language Model"
       }
     ],
     "supports": [
@@ -344,8 +292,8 @@
         "label": "AI Alignment"
       },
       {
-        "id": "urn:ngm:class:multi-modal-learning",
-        "label": "Multi-Modal Learning"
+        "id": "urn:ngm:class:multimodal-ai-architecture-learning",
+        "label": "Multimodal Learning"
       }
     ],
     "standardizedBy": [
@@ -390,10 +338,6 @@
         "label": "Cognitive Architecture"
       },
       {
-        "id": "urn:ngm:class:automated-reasoning",
-        "label": "Automated Reasoning"
-      },
-      {
         "id": "urn:ngm:class:hallucination",
         "label": "Hallucination"
       },
@@ -406,8 +350,8 @@
         "label": "Visual Question Answering"
       },
       {
-        "id": "urn:ngm:class:multi-modal-learning",
-        "label": "Multi-Modal Learning"
+        "id": "urn:ngm:class:multimodal-ai-architecture-learning",
+        "label": "Multimodal Learning"
       },
       {
         "id": "urn:ngm:class:generative-ai",
@@ -450,7 +394,7 @@
         "label": "AI Safety"
       },
       {
-        "id": "urn:ngm:class:evaluation-benchmarks-and-leaderboards",
+        "id": "urn:ngm:class:benchmark-evaluation",
         "label": "Evaluation Benchmarks"
       },
       {
@@ -581,11 +525,6 @@
       "slug": "pre-trained-model"
     },
     {
-      "id": "urn:ngm:class:machine-learning-discipline-models",
-      "label": "Machine Learning Models",
-      "slug": "machine-learning-discipline-models"
-    },
-    {
       "id": "urn:ngm:class:model",
       "label": "Model",
       "slug": "model"
@@ -598,8 +537,8 @@
         "label": "Beam Search"
       },
       {
-        "id": "urn:ngm:class:chain-of-thought-prompting",
-        "label": "Chain-of-Thought Prompting"
+        "id": "urn:ngm:class:chain-of-thought",
+        "label": "Chain of Thought"
       },
       {
         "id": "urn:ngm:class:extended-thinking",
@@ -628,8 +567,8 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:attention",
-        "label": "Attention"
+        "id": "urn:ngm:class:attention-mechanism",
+        "label": "Attention Mechanism"
       },
       {
         "id": "urn:ngm:class:benchmarks",
@@ -644,10 +583,6 @@
         "label": "Knowledge Graph"
       },
       {
-        "id": "urn:ngm:class:knowledge-graphs",
-        "label": "Knowledge Graphs"
-      },
-      {
         "id": "urn:ngm:class:large-language-model",
         "label": "Large Language Model"
       },
@@ -656,18 +591,22 @@
         "label": "Reinforcement Learning"
       },
       {
-        "id": "urn:ngm:class:transformers",
-        "label": "Transformers"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
+      },
+      {
+        "id": "urn:ngm:class:first-order-logic",
+        "label": "First-Order Logic"
       }
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:agent-frameworks",
-        "label": "Agent Frameworks"
+        "id": "urn:ngm:class:agent",
+        "label": "Agent"
       },
       {
-        "id": "urn:ngm:class:agents",
-        "label": "Agents"
+        "id": "urn:ngm:class:agent-frameworks",
+        "label": "Agent Frameworks"
       },
       {
         "id": "urn:ngm:class:artificial-general-intelligence",
@@ -696,8 +635,8 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:attention",
-        "label": "Attention"
+        "id": "urn:ngm:class:attention-mechanism",
+        "label": "Attention Mechanism"
       },
       {
         "id": "urn:ngm:class:benchmarks",
@@ -720,8 +659,8 @@
         "label": "Reinforcement Learning"
       },
       {
-        "id": "urn:ngm:class:transformers",
-        "label": "Transformers"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
         "id": "urn:ngm:class:first-order-logic",
@@ -840,10 +779,6 @@
         "label": "Benchmarks"
       },
       {
-        "id": "urn:ngm:class:knowledge-graphs",
-        "label": "Knowledge Graphs"
-      },
-      {
         "id": "urn:ngm:class:lean",
         "label": "Lean"
       },
@@ -862,9 +797,17 @@
       {
         "id": "urn:ngm:class:first-order-logic",
         "label": "First-Order Logic"
+      },
+      {
+        "id": "urn:ngm:class:ontology",
+        "label": "Ontology"
       }
     ],
     "supports": [
+      {
+        "id": "urn:ngm:class:agent",
+        "label": "Agent"
+      },
       {
         "id": "urn:ngm:class:agent-frameworks",
         "label": "Agent Frameworks"
@@ -872,10 +815,6 @@
       {
         "id": "urn:ngm:class:agentic-internet",
         "label": "Agentic Internet"
-      },
-      {
-        "id": "urn:ngm:class:agents",
-        "label": "Agents"
       },
       {
         "id": "urn:ngm:class:cli-multi-agent-systems",
@@ -956,6 +895,10 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:agent",
+        "label": "Agent"
+      },
+      {
         "id": "urn:ngm:class:agent-frameworks",
         "label": "Agent Frameworks"
       },
@@ -964,20 +907,12 @@
         "label": "Agentic Internet"
       },
       {
-        "id": "urn:ngm:class:agents",
-        "label": "Agents"
-      },
-      {
         "id": "urn:ngm:class:algorithmic-bias-and-variance",
         "label": "Algorithmic Bias and Variance"
       },
       {
-        "id": "urn:ngm:class:artificial-general-intelligence",
-        "label": "Artificial General Intelligence"
-      },
-      {
-        "id": "urn:ngm:class:attention",
-        "label": "Attention"
+        "id": "urn:ngm:class:attention-mechanism",
+        "label": "Attention Mechanism"
       },
       {
         "id": "urn:ngm:class:cli-multi-agent-systems",
@@ -986,6 +921,10 @@
       {
         "id": "urn:ngm:class:cognitive-ai",
         "label": "Cognitive AI"
+      },
+      {
+        "id": "urn:ngm:class:competition-in-ai",
+        "label": "Competition in AI"
       }
     ]
   },
@@ -1155,10 +1094,6 @@
       "label": "Generative AI"
     },
     {
-      "slug": "ai-agents",
-      "label": "AI Agents"
-    },
-    {
       "slug": "ai-alignment",
       "label": "AI Alignment"
     },
@@ -1201,10 +1136,6 @@
     {
       "slug": "reinforcement-learning-from-human-feedback",
       "label": "RLHF"
-    },
-    {
-      "slug": "concept-net",
-      "label": "ConceptNet"
     },
     {
       "slug": "word-net",
@@ -1259,10 +1190,132 @@
       "label": "HellaSwag"
     }
   ],
-  "backlinks": [],
+  "backlinks": [
+    {
+      "slug": "word-sense-disambiguation",
+      "label": "Word Sense Disambiguation"
+    }
+  ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "http://jmc.stanford.edu/articles/mcc59.html"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "http://jmc.stanford.edu/articles/mcchay69.html"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://dspace.mit.edu/handle/1721.1/6089"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/0004-3702(80)90014-4"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2308.04445"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1612.03975"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1811.00146"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2010.05953"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1906.05317"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1905.07830"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1907.10641"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1811.00937"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1911.11641"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1904.09728"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2303.08774"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2201.11903"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/3442188.3445922"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2603.14761"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2601.16504"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2503.15558"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2506.09985"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2212.08073"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2601.20784"
+    }
+  ]
 }

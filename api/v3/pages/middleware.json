@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Software layer that mediates between applications and underlying services or infrastructure to enable communication, resource access, and interoperability.",
+  "definition": "Middleware is a software layer that sits between the operating system and application programs in a distributed system, hiding network and platform heterogeneity behind a common programming abstraction so that independently built components can communicate, share data and be integrated. It spans remote procedure call, object request brokers, message-oriented systems and, in robotics, communication frameworks such as the ROS 2 middleware interface.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:infra-computing-and-cloud",
@@ -96,9 +96,40 @@
     ],
     "implements": [],
     "contrastsWith": [],
-    "bridgesTo": [],
-    "uses": [],
-    "supports": [],
+    "bridgesTo": [
+      {
+        "id": "urn:ngm:class:ros-2",
+        "label": "ROS 2"
+      },
+      {
+        "id": "urn:ngm:class:robot-operating-system",
+        "label": "Robot Operating System"
+      }
+    ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:publish-subscribe-pattern",
+        "label": "Publish-Subscribe Pattern"
+      },
+      {
+        "id": "urn:ngm:class:message-passing",
+        "label": "Message Passing"
+      },
+      {
+        "id": "urn:ngm:class:remote-procedure-call",
+        "label": "Remote Procedure Call"
+      }
+    ],
+    "supports": [
+      {
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
+      },
+      {
+        "id": "urn:ngm:class:data-integration",
+        "label": "Data Integration"
+      }
+    ],
     "standardizedBy": [],
     "partOf": [
       {
@@ -110,7 +141,28 @@
         "label": "Software Architecture"
       }
     ],
-    "relatedTo": []
+    "relatedTo": [
+      {
+        "id": "urn:ngm:class:enterprise-service-bus",
+        "label": "Enterprise Service Bus"
+      },
+      {
+        "id": "urn:ngm:class:service-mesh",
+        "label": "Service Mesh"
+      },
+      {
+        "id": "urn:ngm:class:api-management",
+        "label": "API Management"
+      },
+      {
+        "id": "urn:ngm:class:mqtt",
+        "label": "MQTT"
+      },
+      {
+        "id": "urn:ngm:class:middleware-layer",
+        "label": "Middleware Layer"
+      }
+    ]
   },
   "inferredSuperClasses": [
     {
@@ -161,8 +213,8 @@
         "label": "GPU Compute"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:quantum-computing",
@@ -205,8 +257,8 @@
         "label": "Cloud Computing"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:orchestration",
@@ -225,12 +277,12 @@
         "label": "Distributed Collaboration"
       },
       {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
       },
       {
-        "id": "urn:ngm:class:spatial-computing",
-        "label": "Spatial Computing"
+        "id": "urn:ngm:class:robotics",
+        "label": "Robotics"
       }
     ],
     "dependsOn": [
@@ -293,6 +345,10 @@
       {
         "id": "urn:ngm:class:serverless-architecture",
         "label": "Serverless Computing"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -335,8 +391,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -369,8 +425,8 @@
         "label": "Edge Computing"
       },
       {
-        "id": "urn:ngm:class:microservices",
-        "label": "Microservices"
+        "id": "urn:ngm:class:infra-computing-and-cloud",
+        "label": "Computing and Cloud"
       }
     ]
   },
@@ -470,12 +526,16 @@
       "label": "API Gateway"
     },
     {
-      "slug": "dds",
-      "label": "DDS"
+      "slug": "data-distribution-service",
+      "label": "Data Distribution Service"
     },
     {
       "slug": "etsi-domain-infrastructure",
       "label": "ETSI_Domain_Infrastructure"
+    },
+    {
+      "slug": "hook-system",
+      "label": "Hook System"
     },
     {
       "slug": "lifecycle-hook",
@@ -498,5 +558,47 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "bakken-middleware",
+      "rel": "reference",
+      "resource": "https://eecs.wsu.edu/~bakken/middleware_files/middleware.htm"
+    },
+    {
+      "id": "cambridge-middleware",
+      "rel": "reference",
+      "resource": "https://www.cl.cam.ac.uk/teaching/1011/CDSysII/12-middleware.pdf"
+    },
+    {
+      "id": "azure-middleware",
+      "rel": "reference",
+      "resource": "https://azure.microsoft.com/en-us/resources/cloud-computing-dictionary/what-is-middleware"
+    },
+    {
+      "id": "ibm-middleware",
+      "rel": "reference",
+      "resource": "https://www.ibm.com/think/topics/middleware"
+    },
+    {
+      "id": "wikipedia-mom",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Message-oriented_middleware"
+    },
+    {
+      "id": "bakken-categories",
+      "rel": "reference",
+      "resource": "https://eecs.wsu.edu/~bakken/middleware-article-bakken-OLD3.pdf"
+    },
+    {
+      "id": "wikipedia-middleware",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Middleware"
+    },
+    {
+      "id": "ros2-internal-interfaces",
+      "rel": "reference",
+      "resource": "https://docs.ros.org/en/humble/Concepts/Advanced/About-Internal-Interfaces.html"
+    }
+  ]
 }

@@ -4,7 +4,7 @@ type: Class
 title: Energy and Power
 resource: urn:ngm:class:energy-and-power
 domain: infrastructure
-description: Energy and Power, within the Infrastructure domain, denotes the integrated sociotechnical system governing the generation, transmission, distribution, storage, and consumption of electrical energy in contexts directly relevant to AI Data Centres, Bitcoin Mining operations, and the bro...
+description: "Energy and Power is the electricity supply chain that determines whether large digital loads, chiefly AI data centres and cryptocurrency mining, can be served: generation, transmission and distribution, storage, grid connection, power contracts and the regulation and carbon accounting around them. In the 2020s it has become the binding constraint on computing growth, because demand arrives in mont"
 maturity: established
 quality: 0.52
 is-a:
@@ -27,7 +27,6 @@ hasPart:
   - urn:ngm:class:battery-storage
   - urn:ngm:class:grid-connection
   - urn:ngm:class:carbon-intensity
-  - urn:ngm:class:liquid-cooling
 requires:
   - urn:ngm:class:demand-forecasting
   - urn:ngm:class:grid-infrastructure
@@ -42,9 +41,10 @@ enables:
   - urn:ngm:class:bitcoin-proof-of-work-protocol-mining
   - urn:ngm:class:competition-in-ai
   - urn:ngm:class:digital-economy
-  - urn:ngm:class:ai-data-centres
+  - urn:ngm:class:ai-data-centers
   - urn:ngm:class:hyperscaler-operations
   - urn:ngm:class:electrification
+  - urn:ngm:class:ai-training-infrastructure
 dependsOn:
   - urn:ngm:class:carbon-neutral-blockchain
   - urn:ngm:class:circular-economy
@@ -57,13 +57,13 @@ implements:
   - urn:ngm:class:demand-response
   - urn:ngm:class:small-modular-reactors
   - urn:ngm:class:renewable-energy-certificates
-  - urn:ngm:class:power-purchase-agreements
+  - urn:ngm:class:power-purchase-agreement
   - urn:ngm:class:capacity-markets
   - urn:ngm:class:behind-the-meter-generation
 contrastsWith:
   - urn:ngm:class:carbon-footprint-measurement
   - urn:ngm:class:bitcoin-proof-of-work-protocol-environmental-issues
-  - urn:ngm:class:ai-risks
+  - urn:ngm:class:ai-risk
   - urn:ngm:class:carbon-credit-tracking
 uses:
   - urn:ngm:class:green-hydrogen
@@ -81,6 +81,7 @@ supports:
   - urn:ngm:class:bitcoin-proof-of-work-protocol-technical-overview
   - urn:ngm:class:blockchain-network
   - urn:ngm:class:instruction-following-conversational-ai-system
+  - urn:ngm:class:renewable-energy-integration
 standardizedBy:
   - urn:ngm:class:iea-electricity-reports
   - urn:ngm:class:epri-standards
@@ -99,9 +100,9 @@ relatedTo:
   - urn:ngm:class:cloud-computing
   - urn:ngm:class:cognitive-ai
   - urn:ngm:class:competition-in-ai
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:00:54Z"}
 ---
 
 # Energy and Power
 
-Energy and Power, within the Infrastructure domain, denotes the integrated sociotechnical system governing the generation, transmission, distribution, storage, and consumption of electrical energy in contexts directly relevant to AI Data Centres, Bitcoin Mining operations, and the bro...
+Energy and Power is the electricity supply chain that determines whether large digital loads, chiefly AI data centres and cryptocurrency mining, can be served: generation, transmission and distribution, storage, grid connection, power contracts and the regulation and carbon accounting around them. In the 2020s it has become the binding constraint on computing growth, because demand arrives in months while grid connections and generating plant take years.

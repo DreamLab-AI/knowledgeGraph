@@ -14,22 +14,19 @@ requires:
   - urn:ngm:class:risk-assessment
   - urn:ngm:class:capability-evaluation
   - urn:ngm:class:third-party-verification
-  - urn:ngm:class:third-party-verification
 enables:
   - urn:ngm:class:ai-safety
   - urn:ngm:class:model-accountability
   - urn:ngm:class:incremental-deployment
 dependsOn:
-  - urn:ngm:class:frontier-models
+  - urn:ngm:class:frontier-ai
   - urn:ngm:class:interpretability
-  - urn:ngm:class:frontier-models
 implements:
   - urn:ngm:class:ai-governance-and-ethics
   - urn:ngm:class:precautionary-principle
 contrastsWith:
   - urn:ngm:class:ai-regulation
   - urn:ngm:class:compute-governance
-  - urn:ngm:class:ai-regulation
 bridgesTo:
   - urn:ngm:class:biosecurity
   - urn:ngm:class:nuclear-non-proliferation
@@ -44,7 +41,6 @@ supports:
 relatedTo:
   - urn:ngm:class:frontier-model-forum
   - urn:ngm:class:ai-safety-institute
-  - urn:ngm:class:ai-model-card
   - urn:ngm:class:ai-model-card
   - urn:ngm:class:cbrn-risk
   - urn:ngm:class:deployment-policy

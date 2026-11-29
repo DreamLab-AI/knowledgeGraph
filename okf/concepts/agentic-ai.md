@@ -4,12 +4,12 @@ type: Class
 title: Agentic AI
 resource: urn:ngm:class:agentic-ai
 domain: artificial-intelligence
-description: "Agentic AI refers to AI systems characterised by autonomy, goal-directedness, and the capacity to take sustained sequences of actions — including calling external tools, spawning sub-agents, and modifying their own environment — in pursuit of high-level objectives specified by a user or orchestrator. Agentic systems differ from reactive or conversational AI in that they operate over extended time "
+description: Agentic AI is a class of artificial intelligence systems in which a model, usually a large language model, is given a goal and left to pursue it over many steps. The system plans, calls external tools, observes the results, keeps state and revises its approach, with limited human approval at each step. It differs from single-turn inference and conversational assistants in that it acts on its envir
 maturity: emerging
 quality: 0.92
 is-a:
   - urn:ngm:class:ai-application
-  - urn:ngm:class:ai-agents
+  - urn:ngm:class:ai-agent
   - urn:ngm:class:cognitive-architecture
   - urn:ngm:class:agent-based-modelling
 hasPart:
@@ -32,14 +32,12 @@ enables:
   - urn:ngm:class:workflow-automation
   - urn:ngm:class:software-engineering-automation
   - urn:ngm:class:agentic-rag
-  - urn:ngm:class:software-engineering-automation
   - urn:ngm:class:agentic-workflow
   - urn:ngm:class:ai-agent-payments
 dependsOn:
   - urn:ngm:class:foundation-model
   - urn:ngm:class:vector-database
   - urn:ngm:class:retrieval-augmented-generation
-  - urn:ngm:class:foundation-model
   - urn:ngm:class:embedding-model
   - urn:ngm:class:transformer-architecture
 implements:
@@ -50,7 +48,6 @@ implements:
   - urn:ngm:class:reflexion
 contrastsWith:
   - urn:ngm:class:conversational-ai
-  - urn:ngm:class:reactive-systems
   - urn:ngm:class:reactive-systems
   - urn:ngm:class:robotic-process-automation
   - urn:ngm:class:single-turn-inference
@@ -79,11 +76,9 @@ standardizedBy:
   - urn:ngm:class:agent-frameworks
   - urn:ngm:class:nist-ai-risk-management-framework
 relatedTo:
-  - urn:ngm:class:ai-agents
   - urn:ngm:class:orchestration
   - urn:ngm:class:prompt-engineering
   - urn:ngm:class:ai-alignment
-  - urn:ngm:class:cognitive-architecture
   - urn:ngm:class:agent-communication-protocol
   - urn:ngm:class:agent-identity
   - urn:ngm:class:natural-language-processing
@@ -91,9 +86,10 @@ relatedTo:
   - urn:ngm:class:ai-agent-payments
   - urn:ngm:class:prompt-injection
   - urn:ngm:class:agent-to-agent-protocol
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:ai-system
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Agentic AI
 
-Agentic AI refers to AI systems characterised by autonomy, goal-directedness, and the capacity to take sustained sequences of actions — including calling external tools, spawning sub-agents, and modifying their own environment — in pursuit of high-level objectives specified by a user or orchestrator. Agentic systems differ from reactive or conversational AI in that they operate over extended time horizons, maintain persistent state across steps, and may take consequential or irreversible actions without per-step human approval. The architectural backbone is typically a large language model serving as a cognitive core inside a closed sense-plan-act loop, augmented by memory stores, tool registries, and inter-agent communication protocols. The term encompasses both single-agent pipelines and heterogeneous multi-agent architectures in which agentic components collaborate, compete, or are hierarchically orchestrated.
+Agentic AI is a class of artificial intelligence systems in which a model, usually a large language model, is given a goal and left to pursue it over many steps. The system plans, calls external tools, observes the results, keeps state and revises its approach, with limited human approval at each step. It differs from single-turn inference and conversational assistants in that it acts on its environment and not only on text.

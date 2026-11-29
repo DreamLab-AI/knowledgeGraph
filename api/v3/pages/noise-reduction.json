@@ -4,7 +4,7 @@
   "slug": "noise-reduction",
   "public": true,
   "classIri": "urn:ngm:class:noise-reduction",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
@@ -77,10 +77,6 @@
       }
     ],
     "relatedTo": [
-      {
-        "id": "urn:ngm:class:signal-processing",
-        "label": "Signal Processing"
-      },
       {
         "id": "urn:ngm:class:image-processing",
         "label": "Image Processing"
@@ -167,6 +163,10 @@
     ],
     "enables": [
       {
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
+      },
+      {
         "id": "urn:ngm:class:depth-sensing",
         "label": "Depth Sensing"
       },
@@ -181,10 +181,6 @@
       {
         "id": "urn:ngm:class:spatial-audio",
         "label": "Spatial Audio"
-      },
-      {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
       },
       {
         "id": "urn:ngm:class:autonomous-system",
@@ -293,8 +289,8 @@
         "label": "Reconstruction"
       },
       {
-        "id": "urn:ngm:class:render-pipeline",
-        "label": "Render Pipeline"
+        "id": "urn:ngm:class:rendering-pipeline",
+        "label": "Rendering Pipeline"
       },
       {
         "id": "urn:ngm:class:speckle-filtering",

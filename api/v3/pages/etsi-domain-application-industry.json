@@ -38,16 +38,7 @@
         "label": "Manufacturing Platform Categorization"
       }
     ],
-    "dependsOn": [
-      {
-        "id": "urn:ngm:class:infrastructuredomain",
-        "label": "InfrastructureDomain"
-      },
-      {
-        "id": "urn:ngm:class:virtualeconomydomain",
-        "label": "VirtualEconomyDomain"
-      }
-    ],
+    "dependsOn": [],
     "implements": [],
     "contrastsWith": [],
     "bridgesTo": [
@@ -188,8 +179,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       }
     ],
     "contrastsWith": [

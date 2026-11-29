@@ -167,6 +167,10 @@
     ],
     "enables": [
       {
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
+      },
+      {
         "id": "urn:ngm:class:large-language-model",
         "label": "Large Language Model"
       },
@@ -177,10 +181,6 @@
       {
         "id": "urn:ngm:class:object-detection",
         "label": "Object Detection"
-      },
-      {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
       },
       {
         "id": "urn:ngm:class:autonomous-system",
@@ -291,8 +291,8 @@
         "label": "Blockchain Validation"
       },
       {
-        "id": "urn:ngm:class:decentralized-ai",
-        "label": "Decentralized AI"
+        "id": "urn:ngm:class:decentralised-ai",
+        "label": "Decentralised Ai"
       },
       {
         "id": "urn:ngm:class:lightning-network",
@@ -355,8 +355,8 @@
     ],
     "supports": [
       {
-        "id": "urn:ngm:class:decentralized-ai",
-        "label": "Decentralized AI"
+        "id": "urn:ngm:class:decentralised-ai",
+        "label": "Decentralised Ai"
       },
       {
         "id": "urn:ngm:class:federated-learning",
@@ -397,8 +397,8 @@
         "label": "NIST AI Standards"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -419,10 +419,6 @@
       {
         "id": "urn:ngm:class:ai-application",
         "label": "AI Application"
-      },
-      {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
       },
       {
         "id": "urn:ngm:class:neural-network",
@@ -447,6 +443,10 @@
       {
         "id": "urn:ngm:class:generative-adversarial-network",
         "label": "Generative Adversarial Network"
+      },
+      {
+        "id": "urn:ngm:class:large-language-model",
+        "label": "Large Language Model"
       }
     ]
   },
@@ -456,7 +456,16 @@
       "label": "MetaverseDomain"
     }
   ],
-  "backlinks": [],
+  "backlinks": [
+    {
+      "slug": "imagenet",
+      "label": "ImageNet"
+    },
+    {
+      "slug": "skip-connection-injection",
+      "label": "Skip Connection Injection"
+    }
+  ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,

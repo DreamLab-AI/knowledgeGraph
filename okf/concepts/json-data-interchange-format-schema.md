@@ -12,7 +12,6 @@ is-a:
 requires:
   - urn:ngm:class:json
   - urn:ngm:class:schema-validation
-  - urn:ngm:class:json
 enables:
   - urn:ngm:class:rest-api
   - urn:ngm:class:credential-schema
@@ -22,12 +21,9 @@ enables:
 implements:
   - urn:ngm:class:ietf
   - urn:ngm:class:constraint-specification
-  - urn:ngm:class:ietf
-  - urn:ngm:class:constraint-specification
 contrastsWith:
   - urn:ngm:class:xml-schema-definition
   - urn:ngm:class:apache-avro
-  - urn:ngm:class:protocol-buffer
   - urn:ngm:class:protocol-buffer
 bridgesTo:
   - urn:ngm:class:decentralised-identity
@@ -41,7 +37,6 @@ supports:
   - urn:ngm:class:asyncapi
   - urn:ngm:class:verifiable-credentials
   - urn:ngm:class:kubernetes
-  - urn:ngm:class:openapi
 relatedTo:
   - urn:ngm:class:json-data-interchange-format-ld
   - urn:ngm:class:data-format

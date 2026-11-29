@@ -87,8 +87,8 @@
         "label": "Robot Dynamics"
       },
       {
-        "id": "urn:ngm:class:wheeled-mobile-robot",
-        "label": "Wheeled Mobile Robot"
+        "id": "urn:ngm:class:wheeled-robot",
+        "label": "Wheeled Robot"
       }
     ]
   },
@@ -181,8 +181,8 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:actuators",
-        "label": "Actuators"
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
       },
       {
         "id": "urn:ngm:class:control-system",
@@ -197,8 +197,8 @@
         "label": "Odometry"
       },
       {
-        "id": "urn:ngm:class:sensors",
-        "label": "Sensors"
+        "id": "urn:ngm:class:sensor",
+        "label": "Sensor"
       },
       {
         "id": "urn:ngm:class:agile-software-development",
@@ -239,12 +239,12 @@
         "label": "Warehouse Automation"
       },
       {
-        "id": "urn:ngm:class:continuous-integration",
-        "label": "Continuous Integration"
+        "id": "urn:ngm:class:autonomous-navigation",
+        "label": "Autonomous Navigation"
       },
       {
-        "id": "urn:ngm:class:devops",
-        "label": "DevOps"
+        "id": "urn:ngm:class:digital-twin",
+        "label": "Digital Twin"
       }
     ],
     "dependsOn": [
@@ -285,11 +285,11 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
-        "id": "urn:ngm:class:agents",
+        "id": "urn:ngm:class:agent",
         "label": "Intelligent Agents"
       },
       {
@@ -319,8 +319,12 @@
         "label": "Robot Operating System"
       },
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
+        "id": "urn:ngm:class:sensor-fusion",
+        "label": "Sensor Fusion"
+      },
+      {
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
       },
       {
         "id": "urn:ngm:class:computer-vision",
@@ -333,10 +337,6 @@
       {
         "id": "urn:ngm:class:natural-language-processing",
         "label": "Natural Language Processing"
-      },
-      {
-        "id": "urn:ngm:class:containerisation",
-        "label": "Containerisation"
       }
     ],
     "supports": [
@@ -391,8 +391,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -403,6 +403,10 @@
       {
         "id": "urn:ngm:class:mobile-robot",
         "label": "Mobile Robot"
+      },
+      {
+        "id": "urn:ngm:class:robotics",
+        "label": "Robotics"
       }
     ],
     "relatedTo": [

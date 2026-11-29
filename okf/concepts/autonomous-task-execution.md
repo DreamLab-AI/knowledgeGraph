@@ -3,8 +3,8 @@ okf_version: "0.2"
 type: Class
 title: Autonomous Task Execution
 resource: urn:ngm:class:autonomous-task-execution
-domain: ai
-description: Autonomous Task Execution refers to the capacity of AI agents or automated systems to independently carry out goal-directed actions — including planning, tool invocation, error recovery, and result validation — without continuous human supervision. It encompasses the full lifecycle from task decomposition through completion, spanning single-step tool calls and long-horizon multi-step workflows.
+domain: artificial-intelligence
+description: Autonomous task execution is the ability of an AI system, most often a language-model agent, to carry a goal through to completion without a person approving each step. The system decomposes the goal, chooses and calls tools, observes the results, recovers from failures and checks its own output, repeating this cycle until it judges the task done or hands control back. It differs from scripted aut
 maturity: emerging
 quality: 0.92
 is-a:
@@ -27,7 +27,6 @@ requires:
   - urn:ngm:class:foundation-model
   - urn:ngm:class:task-planning
   - urn:ngm:class:reasoning
-  - urn:ngm:class:operational-design-domain
 enables:
   - urn:ngm:class:agentic-workflow
   - urn:ngm:class:multi-agent-orchestration
@@ -47,7 +46,7 @@ dependsOn:
   - urn:ngm:class:foundation-model
   - urn:ngm:class:agentic-ai
 implements:
-  - urn:ngm:class:react-prompting
+  - urn:ngm:class:re-act
   - urn:ngm:class:chain-of-thought
   - urn:ngm:class:function-calling
   - urn:ngm:class:model-context-protocol
@@ -90,8 +89,7 @@ standardizedBy:
 relatedTo:
   - urn:ngm:class:llm-agents
   - urn:ngm:class:long-horizon-planning
-  - urn:ngm:class:react-prompting
-  - urn:ngm:class:autonomous-operation
+  - urn:ngm:class:re-act
   - urn:ngm:class:swe-bench
   - urn:ngm:class:prompt-injection
   - urn:ngm:class:ai-alignment
@@ -99,9 +97,9 @@ relatedTo:
   - urn:ngm:class:agent-frameworks
   - urn:ngm:class:cognitive-architecture
   - urn:ngm:class:task-completion-verification
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:45:00Z"}
 ---
 
 # Autonomous Task Execution
 
-Autonomous Task Execution refers to the capacity of AI agents or automated systems to independently carry out goal-directed actions — including planning, tool invocation, error recovery, and result validation — without continuous human supervision. It encompasses the full lifecycle from task decomposition through completion, spanning single-step tool calls and long-horizon multi-step workflows.
+Autonomous task execution is the ability of an AI system, most often a language-model agent, to carry a goal through to completion without a person approving each step. The system decomposes the goal, chooses and calls tools, observes the results, recovers from failures and checks its own output, repeating this cycle until it judges the task done or hands control back. It differs from scripted automation in that the next action is decided at run time.

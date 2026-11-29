@@ -11,7 +11,7 @@ is-a:
   - urn:ngm:class:distributed-protocol
 enables:
   - urn:ngm:class:federated-learning
-  - urn:ngm:class:decentralized-identity-did
+  - urn:ngm:class:decentralised-identity
   - urn:ngm:class:interoperability
 uses:
   - urn:ngm:class:federated-identity

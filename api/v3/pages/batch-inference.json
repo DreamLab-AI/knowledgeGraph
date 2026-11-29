@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "The process of applying a trained machine learning model to a collection of inputs simultaneously rather than processing each input individually in real time. Batch inference amortises per-request overhead by grouping inputs into tensors that saturate GPU or accelerator memory bandwidth, significantly reducing per-sample latency at scale. It is the dominant serving pattern for offline analytics, embedding generation, and large-scale data enrichment pipelines where latency deadlines are relaxed. Contrast with online inference, which prioritises low single-request latency over throughput.",
+  "definition": "Batch inference is the practice of running a trained machine-learning model over many inputs together, rather than answering each input as it arrives. Grouping inputs lets accelerators reuse each loaded set of weights across the whole group, which raises throughput and cuts cost per prediction at the price of waiting time. It suits offline work such as embedding corpora, scoring datasets and bulk generation with large language models, where a result is needed in minutes or hours rather than milliseconds.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:machine-learning",
@@ -196,7 +196,7 @@
         "label": "Throughput Optimisation"
       },
       {
-        "id": "urn:ngm:class:neural-network-quantisation",
+        "id": "urn:ngm:class:quantisation",
         "label": "Model Quantisation"
       },
       {
@@ -208,16 +208,8 @@
         "label": "Latency"
       },
       {
-        "id": "urn:ngm:class:neural-network-quantisation",
-        "label": "Model Quantisation"
-      },
-      {
         "id": "urn:ngm:class:tensor-parallelism",
         "label": "Tensor Parallelism"
-      },
-      {
-        "id": "urn:ngm:class:neural-network-quantisation",
-        "label": "Model Quantisation"
       }
     ]
   },
@@ -328,6 +320,10 @@
         "label": "Computational Infrastructure"
       },
       {
+        "id": "urn:ngm:class:neural-network-architecture",
+        "label": "Neural Network Architecture"
+      },
+      {
         "id": "urn:ngm:class:optimisation-algorithm",
         "label": "Optimisation Algorithm"
       },
@@ -346,13 +342,13 @@
       {
         "id": "urn:ngm:class:model-deployment",
         "label": "Model Deployment"
-      },
-      {
-        "id": "urn:ngm:class:rest-api",
-        "label": "REST API"
       }
     ],
     "enables": [
+      {
+        "id": "urn:ngm:class:adaptive-npcs",
+        "label": "Adaptive NPCs"
+      },
       {
         "id": "urn:ngm:class:autonomous-system",
         "label": "Autonomous Systems"
@@ -360,6 +356,10 @@
       {
         "id": "urn:ngm:class:computer-vision",
         "label": "Computer Vision"
+      },
+      {
+        "id": "urn:ngm:class:content-generation",
+        "label": "Content Generation"
       },
       {
         "id": "urn:ngm:class:deep-learning",
@@ -374,16 +374,8 @@
         "label": "Natural Language Processing"
       },
       {
-        "id": "urn:ngm:class:predictive-analytics",
-        "label": "Predictive Analytics"
-      },
-      {
-        "id": "urn:ngm:class:recommendation-system",
-        "label": "Recommendation System"
-      },
-      {
-        "id": "urn:ngm:class:inference-serving",
-        "label": "Inference Serving"
+        "id": "urn:ngm:class:personalized-experiences",
+        "label": "Personalized Experiences"
       }
     ],
     "dependsOn": [
@@ -494,6 +486,10 @@
         "label": "Association Rule Learning"
       },
       {
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
+      },
+      {
         "id": "urn:ngm:class:data-governance",
         "label": "Data Governance"
       },
@@ -516,10 +512,6 @@
       {
         "id": "urn:ngm:class:api-gateway",
         "label": "API Gateway"
-      },
-      {
-        "id": "urn:ngm:class:edge-computing",
-        "label": "Edge Computing"
       }
     ],
     "uses": [
@@ -544,8 +536,8 @@
         "label": "GPU Computing"
       },
       {
-        "id": "urn:ngm:class:neural-network-quantisation",
-        "label": "Model Quantisation"
+        "id": "urn:ngm:class:quantisation",
+        "label": "Quantisation"
       },
       {
         "id": "urn:ngm:class:containerisation",
@@ -592,8 +584,8 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -620,8 +612,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -715,8 +707,8 @@
       "label": "Throughput Optimisation"
     },
     {
-      "slug": "model-quantisation",
-      "label": "Model Quantisation"
+      "slug": "quantisation",
+      "label": "Quantisation"
     },
     {
       "slug": "distributed-training",
@@ -753,10 +745,6 @@
     {
       "slug": "transformer-architecture",
       "label": "Transformer Architecture"
-    },
-    {
-      "slug": "neural-network-quantisation",
-      "label": "Neural Network Quantisation"
     },
     {
       "slug": "edge-inference",
@@ -805,8 +793,8 @@
   ],
   "backlinks": [
     {
-      "slug": "ai-inference",
-      "label": "AI Inference"
+      "slug": "inference",
+      "label": "Inference"
     },
     {
       "slug": "throughput-optimisation",
@@ -817,5 +805,107 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://docs.nvidia.com/deeplearning/triton-inference-server/user-guide/docs/user_guide/batcher.html"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://docs.aws.amazon.com/sagemaker/latest/dg/batch-transform.html"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.usenix.org/conference/osdi22/presentation/yu"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2309.06180"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://docs.vllm.ai/en/latest/getting_started/quickstart/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.usenix.org/system/files/osdi24-agrawal.pdf"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.usenix.org/system/files/osdi24-zhong-yinmin.pdf"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2205.14135"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2407.08608"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2211.17192"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2302.01318"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2312.07104"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://docs.ray.io/en/latest/data/working-with-llms.html"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://platform.claude.com/docs/en/build-with-claude/batch-processing"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://developers.openai.com/api/docs/guides/batch"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://cloud.google.com/vertex-ai/generative-ai/docs/multimodal/batch-prediction-gemini"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://aistudio.google.com/docs/optimization?hl=en"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://mlcommons.org/2026/04/mlperf-inference-v6-0-results/"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://developer.nvidia.com/blog/nvidia-platform-delivers-lowest-token-cost-enabled-by-extreme-co-design/"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2303.06865"
+    }
+  ]
 }

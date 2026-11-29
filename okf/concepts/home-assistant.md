@@ -4,7 +4,7 @@ type: Class
 title: Home Assistant
 resource: urn:ngm:class:home-assistant
 domain: infrastructure
-description: Home Assistant is a free and open-source home automation platform written in Python (backend) and TypeScript (frontend), enabling local-first integration and control of heterogeneous smart-home devices and services across protocols including Zigbee Protocol, Z-Wave Protocol,
+description: "Home Assistant is a free, open-source home automation platform, written mainly in Python, that runs on a computer in the home and unifies lights, sensors, heating, energy equipment, cameras and voice assistants from many manufacturers under one local interface. It is developed by a large volunteer community and governed by the non-profit Open Home Foundation, with local control and privacy as its "
 maturity: established
 quality: 0.52
 is-a:
@@ -23,8 +23,6 @@ hasPart:
   - urn:ngm:class:z-wave-js-ui
   - urn:ngm:class:zigbee
   - urn:ngm:class:zigbee2-mqtt
-  - urn:ngm:class:z-wave-js-ui
-  - urn:ngm:class:zigbee
   - urn:ngm:class:lovelace-dashboard
   - urn:ngm:class:hacs
   - urn:ngm:class:assist-voice-pipeline
@@ -33,8 +31,6 @@ hasPart:
   - urn:ngm:class:matter-server
   - urn:ngm:class:nabu-casa
   - urn:ngm:class:ai-task-integration
-  - urn:ngm:class:local-llm-runtime-platform
-  - urn:ngm:class:automation
 requires:
   - urn:ngm:class:network-infrastructure
   - urn:ngm:class:mqtt
@@ -43,24 +39,18 @@ requires:
   - urn:ngm:class:sqlite
   - urn:ngm:class:zigbee
   - urn:ngm:class:docker-containerisation-platform
-  - urn:ngm:class:mqtt
-  - urn:ngm:class:zigbee
-  - urn:ngm:class:network-infrastructure
   - urn:ngm:class:wake-word-engine
 enables:
-  - urn:ngm:class:demand-side-response
+  - urn:ngm:class:demand-response
   - urn:ngm:class:interoperability
   - urn:ngm:class:energy-management
   - urn:ngm:class:matter-protocol
   - urn:ngm:class:smart-grid
   - urn:ngm:class:smart-home-automation
   - urn:ngm:class:local-voice-control
-  - urn:ngm:class:interoperability
   - urn:ngm:class:privacy-preserving-iot
   - urn:ngm:class:multi-protocol-integration
   - urn:ngm:class:llm-controlled-devices
-  - urn:ngm:class:matter-protocol
-  - urn:ngm:class:smart-grid
 dependsOn:
   - urn:ngm:class:python
   - urn:ngm:class:type-script
@@ -82,9 +72,7 @@ implements:
   - urn:ngm:class:web-socket
   - urn:ngm:class:wyoming-protocol
   - urn:ngm:class:zigbee
-  - urn:ngm:class:zigbee
   - urn:ngm:class:z-wave-protocol
-  - urn:ngm:class:web-socket
 contrastsWith:
   - urn:ngm:class:amazon-alexa
   - urn:ngm:class:google-home
@@ -106,7 +94,6 @@ uses:
   - urn:ngm:class:zigbee2-mqtt
   - urn:ngm:class:constitutional-ai-training-methodology-language-model-family
   - urn:ngm:class:local-llm-runtime-platform
-  - urn:ngm:class:whisper
   - urn:ngm:class:openwakeword
   - urn:ngm:class:microwakeword
   - urn:ngm:class:local-llm-runtime-platform
@@ -127,13 +114,12 @@ standardizedBy:
   - urn:ngm:class:open-home-foundation
   - urn:ngm:class:thread-group
   - urn:ngm:class:wi-fi-alliance
-  - urn:ngm:class:matter-protocol
   - urn:ngm:class:zigbee-alliance
   - urn:ngm:class:z-wave-alliance
   - urn:ngm:class:ietf-coap-working-group
 relatedTo:
   - urn:ngm:class:building-automation
-  - urn:ngm:class:demand-side-response
+  - urn:ngm:class:demand-response
   - urn:ngm:class:edge-ai
   - urn:ngm:class:internet-of-things
   - urn:ngm:class:nilm
@@ -142,9 +128,9 @@ relatedTo:
   - urn:ngm:class:digital-twin
   - urn:ngm:class:large-language-model
   - urn:ngm:class:local-ai
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:00:54Z"}
 ---
 
 # Home Assistant
 
-Home Assistant is a free and open-source home automation platform written in Python (backend) and TypeScript (frontend), enabling local-first integration and control of heterogeneous smart-home devices and services across protocols including Zigbee Protocol, Z-Wave Protocol,
+Home Assistant is a free, open-source home automation platform, written mainly in Python, that runs on a computer in the home and unifies lights, sensors, heating, energy equipment, cameras and voice assistants from many manufacturers under one local interface. It is developed by a large volunteer community and governed by the non-profit Open Home Foundation, with local control and privacy as its defaults.

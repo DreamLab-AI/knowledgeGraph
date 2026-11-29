@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "x402 and l402 payment protocols is a blockchain and distributed systems concept and a type of blockchain.",
+  "definition": "x402 and L402 are two open protocols that use the HTTP 402 Payment Required status code to charge for web resources per request. A server answers an unpaid request with a payment challenge, the client pays, and it retries with proof of payment. L402, from Lightning Labs, settles over the Bitcoin Lightning Network and uses macaroon credentials. x402, from Coinbase and now governed by the Linux Foundation, settles in stablecoins on several blockchains through facilitators. Both target machine-to-machine and AI agent payments.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:bc-defi-and-economics",
@@ -70,8 +70,8 @@
         "label": "Decentralised Exchange"
       },
       {
-        "id": "urn:ngm:class:decentralized-finance-de-fi",
-        "label": "Decentralized Finance (DeFi)"
+        "id": "urn:ngm:class:decentralised-finance",
+        "label": "Decentralised Finance"
       },
       {
         "id": "urn:ngm:class:digital-asset-lending",
@@ -88,6 +88,10 @@
     ],
     "requires": [
       {
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
+      },
+      {
         "id": "urn:ngm:class:cryptographic-hash-function",
         "label": "Cryptographic Hash Function"
       },
@@ -96,14 +100,34 @@
         "label": "Distributed Consensus"
       },
       {
+        "id": "urn:ngm:class:immutability",
+        "label": "Immutability"
+      },
+      {
+        "id": "urn:ngm:class:network-node",
+        "label": "Network Node"
+      },
+      {
+        "id": "urn:ngm:class:node",
+        "label": "Node"
+      },
+      {
         "id": "urn:ngm:class:peer-to-peer-network",
         "label": "Peer-to-Peer Network"
       }
     ],
     "enables": [
       {
+        "id": "urn:ngm:class:blockchain-provenance",
+        "label": "Blockchain Provenance"
+      },
+      {
         "id": "urn:ngm:class:cryptocurrency",
         "label": "Cryptocurrency"
+      },
+      {
+        "id": "urn:ngm:class:decentralised-autonomous-organisation",
+        "label": "Decentralised Autonomous Organisation"
       },
       {
         "id": "urn:ngm:class:decentralised-finance",
@@ -114,26 +138,52 @@
         "label": "Digital Asset"
       },
       {
-        "id": "urn:ngm:class:supply-chain-transparency",
-        "label": "Supply Chain Transparency"
+        "id": "urn:ngm:class:nft",
+        "label": "NFT"
       },
       {
-        "id": "urn:ngm:class:token-economics",
-        "label": "Token Economics"
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
+      },
+      {
+        "id": "urn:ngm:class:supply-chain-transparency",
+        "label": "Supply Chain Transparency"
+      }
+    ],
+    "contrastsWith": [
+      {
+        "id": "urn:ngm:class:centralised-database",
+        "label": "Centralised Database"
+      },
+      {
+        "id": "urn:ngm:class:traditional-financial-system",
+        "label": "Traditional Financial System"
       }
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:ai-energy-optimisation",
         "label": "AI Energy Optimisation"
       },
       {
+        "id": "urn:ngm:class:digital-identity",
+        "label": "Digital Identity"
+      },
+      {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
+      },
+      {
+        "id": "urn:ngm:class:federated-learning",
+        "label": "Federated Learning"
+      },
+      {
+        "id": "urn:ngm:class:supply-chain-management",
+        "label": "Supply Chain Management"
       },
       {
         "id": "urn:ngm:class:telecollaboration",
@@ -148,6 +198,36 @@
       {
         "id": "urn:ngm:class:incentive-alignment",
         "label": "Incentive Alignment"
+      },
+      {
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
+      },
+      {
+        "id": "urn:ngm:class:cryptographic-hash",
+        "label": "Cryptographic Hash"
+      },
+      {
+        "id": "urn:ngm:class:digital-signature",
+        "label": "Digital Signature"
+      },
+      {
+        "id": "urn:ngm:class:merkle-tree",
+        "label": "Merkle Tree"
+      },
+      {
+        "id": "urn:ngm:class:peer-to-peer-network",
+        "label": "Peer-to-Peer Network"
+      },
+      {
+        "id": "urn:ngm:class:public-key-cryptography",
+        "label": "Public Key Cryptography"
+      }
+    ],
+    "standardizedBy": [
+      {
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
       }
     ],
     "relatedTo": [
@@ -162,6 +242,26 @@
       {
         "id": "urn:ngm:class:smart-contract",
         "label": "Smart Contract"
+      },
+      {
+        "id": "urn:ngm:class:bitcoin",
+        "label": "Bitcoin"
+      },
+      {
+        "id": "urn:ngm:class:blockchain-interoperability",
+        "label": "Blockchain Interoperability"
+      },
+      {
+        "id": "urn:ngm:class:cryptocurrency",
+        "label": "Cryptocurrency"
+      },
+      {
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
+      },
+      {
+        "id": "urn:ngm:class:ethereum",
+        "label": "Ethereum"
       }
     ]
   },
@@ -211,16 +311,12 @@
       "label": "AI agent"
     },
     {
-      "slug": "ai-agents",
-      "label": "AI agents"
-    },
-    {
       "slug": "ai-first",
       "label": "AI-first"
     },
     {
-      "slug": "ai-inference",
-      "label": "AI inference"
+      "slug": "inference",
+      "label": "Inference"
     },
     {
       "slug": "ai-ml",
@@ -315,10 +411,6 @@
       "label": "attenuation"
     },
     {
-      "slug": "attenuation",
-      "label": "Attenuation"
-    },
-    {
       "slug": "auction-markets",
       "label": "Auction Markets"
     },
@@ -351,10 +443,6 @@
       "label": "autonomous systems"
     },
     {
-      "slug": "autonomous-systems",
-      "label": "Autonomous systems"
-    },
-    {
       "slug": "aws-lambda",
       "label": "AWS Lambda"
     },
@@ -369,10 +457,6 @@
     {
       "slug": "bearer-token",
       "label": "bearer token"
-    },
-    {
-      "slug": "bearer-token",
-      "label": "Bearer token"
     },
     {
       "slug": "big-query",
@@ -391,8 +475,8 @@
       "label": "Bitcoin Lightning"
     },
     {
-      "slug": "bitcoin-lightning-network",
-      "label": "Bitcoin Lightning Network"
+      "slug": "lightning-network",
+      "label": "Lightning Network"
     },
     {
       "slug": "bitcoin-maximalist",
@@ -401,10 +485,6 @@
     {
       "slug": "bitcoin-native",
       "label": "Bitcoin-Native"
-    },
-    {
-      "slug": "bitcoin-native",
-      "label": "Bitcoin-native"
     },
     {
       "slug": "bitcoin-only",
@@ -511,10 +591,6 @@
       "label": "channel"
     },
     {
-      "slug": "channel",
-      "label": "Channel"
-    },
-    {
       "slug": "client",
       "label": "client"
     },
@@ -565,10 +641,6 @@
     {
       "slug": "compliance",
       "label": "Compliance"
-    },
-    {
-      "slug": "compliance",
-      "label": "compliance"
     },
     {
       "slug": "computational-cost",
@@ -691,10 +763,6 @@
       "label": "Developers"
     },
     {
-      "slug": "developers",
-      "label": "developers"
-    },
-    {
       "slug": "digital-dollar",
       "label": "Digital dollar"
     },
@@ -749,10 +817,6 @@
     {
       "slug": "enterprise",
       "label": "enterprise"
-    },
-    {
-      "slug": "enterprise",
-      "label": "Enterprise"
     },
     {
       "slug": "enterprise-cloud",
@@ -845,10 +909,6 @@
     {
       "slug": "gas-fees",
       "label": "gas fees"
-    },
-    {
-      "slug": "gas-fees",
-      "label": "Gas fees"
     },
     {
       "slug": "gcp",
@@ -1035,10 +1095,6 @@
       "label": "L402"
     },
     {
-      "slug": "l402-protocol",
-      "label": "L402 protocol"
-    },
-    {
       "slug": "l402-reverse-proxy",
       "label": "L402 reverse proxy"
     },
@@ -1053,10 +1109,6 @@
     {
       "slug": "ledger",
       "label": "Ledger"
-    },
-    {
-      "slug": "ledger",
-      "label": "ledger"
     },
     {
       "slug": "legitimate-users",
@@ -1077,10 +1129,6 @@
     {
       "slug": "lightning-invoice",
       "label": "Lightning Invoice"
-    },
-    {
-      "slug": "lightning-invoice",
-      "label": "Lightning invoice"
     },
     {
       "slug": "lightning-labs",
@@ -1155,10 +1203,6 @@
       "label": "Macaroon"
     },
     {
-      "slug": "macaroon",
-      "label": "macaroon"
-    },
-    {
       "slug": "macaroons",
       "label": "Macaroons"
     },
@@ -1195,7 +1239,7 @@
       "label": "Markets in Crypto-Assets"
     },
     {
-      "slug": "mas",
+      "slug": "multi-agent-system",
       "label": "MAS"
     },
     {
@@ -1251,10 +1295,6 @@
       "label": "Multi-chain"
     },
     {
-      "slug": "multi-chain",
-      "label": "multi-chain"
-    },
-    {
       "slug": "multi-cryptocurrency",
       "label": "Multi-cryptocurrency"
     },
@@ -1305,10 +1345,6 @@
     {
       "slug": "on-chain",
       "label": "on-chain"
-    },
-    {
-      "slug": "on-chain",
-      "label": "On-chain"
     },
     {
       "slug": "on-ramp",
@@ -1391,7 +1427,7 @@
       "label": "per-transaction"
     },
     {
-      "slug": "phoenix",
+      "slug": "phoenix-wallet",
       "label": "Phoenix"
     },
     {
@@ -1409,10 +1445,6 @@
     {
       "slug": "preimage",
       "label": "preimage"
-    },
-    {
-      "slug": "preimage",
-      "label": "Preimage"
     },
     {
       "slug": "premium-content",
@@ -1445,10 +1477,6 @@
     {
       "slug": "programmable-money",
       "label": "Programmable Money"
-    },
-    {
-      "slug": "programmable-money",
-      "label": "programmable money"
     },
     {
       "slug": "prompt-marketplace",
@@ -1579,10 +1607,6 @@
       "label": "Satellite imagery"
     },
     {
-      "slug": "satellite-imagery",
-      "label": "satellite imagery"
-    },
-    {
       "slug": "satoshi",
       "label": "satoshi"
     },
@@ -1671,10 +1695,6 @@
       "label": "submarine swap"
     },
     {
-      "slug": "submarine-swap",
-      "label": "Submarine swap"
-    },
-    {
       "slug": "subscription",
       "label": "subscription"
     },
@@ -1729,10 +1749,6 @@
     {
       "slug": "transaction-hash",
       "label": "Transaction hash"
-    },
-    {
-      "slug": "transaction-hash",
-      "label": "transaction hash"
     },
     {
       "slug": "transaction-monitoring",
@@ -1791,7 +1807,7 @@
       "label": "Voltage"
     },
     {
-      "slug": "vpn",
+      "slug": "virtual-private-network",
       "label": "VPN"
     },
     {
@@ -1843,10 +1859,6 @@
       "label": "X402 Discord"
     },
     {
-      "slug": "x402-protocol",
-      "label": "X402 protocol"
-    },
-    {
       "slug": "x402-support",
       "label": "X402 support"
     },
@@ -1867,8 +1879,8 @@
       "label": "Account abstraction"
     },
     {
-      "slug": "agents",
-      "label": "agents"
+      "slug": "agent",
+      "label": "Agent"
     },
     {
       "slug": "ai-infrastructure",
@@ -1881,10 +1893,6 @@
     {
       "slug": "blockchain",
       "label": "Blockchain"
-    },
-    {
-      "slug": "blockchain",
-      "label": "blockchain"
     },
     {
       "slug": "blockchain-oracle",
@@ -1901,10 +1909,6 @@
     {
       "slug": "cypherpunk",
       "label": "Cypherpunk"
-    },
-    {
-      "slug": "cypherpunk",
-      "label": "cypherpunk"
     },
     {
       "slug": "decentralised-autonomous-organisation",
@@ -1943,24 +1947,12 @@
       "label": "infrastructure"
     },
     {
-      "slug": "lightning-network",
-      "label": "Lightning Network"
-    },
-    {
       "slug": "metaverse",
       "label": "metaverse"
     },
     {
       "slug": "micropayment",
       "label": "micropayment"
-    },
-    {
-      "slug": "micropayments",
-      "label": "micropayments"
-    },
-    {
-      "slug": "micropayments",
-      "label": "Micropayments"
     },
     {
       "slug": "model",
@@ -2023,10 +2015,6 @@
       "label": "Transaction"
     },
     {
-      "slug": "transaction",
-      "label": "transaction"
-    },
-    {
       "slug": "transaction-fee",
       "label": "Transaction fee"
     },
@@ -2039,10 +2027,6 @@
       "label": "Wallet"
     },
     {
-      "slug": "wallet",
-      "label": "wallet"
-    },
-    {
       "slug": "web3",
       "label": "Web3"
     }
@@ -2052,5 +2036,122 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc9110#name-402-payment-required"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://research.google/pubs/pub41892/"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://github.com/lightninglabs/L402"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://github.com/lightninglabs/L402/blob/master/protocol-specification.md"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://github.com/lightninglabs/L402/pull/16"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://github.com/lightning/blips/blob/697ae354c205f1aacc450e72067c92a7f2467321/blip-0026.md"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://github.com/lightninglabs/aperture"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://lightning.engineering/posts/2026-03-11-L402-for-agents/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.coinbase.com/developer-platform/discover/launches/x402"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.x402.org/x402-whitepaper.pdf"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://github.com/x402-foundation/x402/blob/main/specs/x402-specification-v2.md"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://github.com/x402-foundation/x402/blob/main/specs/transports-v2/http.md"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://x402.org/x402-v2-launch/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://docs.x402.org/core-concepts/facilitator"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://docs.x402.org/reference/supported-networks"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://docs.stripe.com/payments/machine/x402"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://blog.cloudflare.com/x402/"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://developers.cloudflare.com/agents/x402/"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://vercel.com/blog/introducing-x402-mcp-open-protocol-payments-for-mcp-tools"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://cloud.google.com/blog/products/ai-machine-learning/announcing-agents-to-payments-ap2-protocol"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://github.com/google-agentic-commerce/a2a-x402"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://www.linuxfoundation.org/press/linux-foundation-is-launching-the-x402-foundation-and-welcoming-the-contribution-of-the-x402-protocol"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://www.linuxfoundation.org/press/linux-foundation-announces-operational-launch-of-x402-foundation-to-standardize-internet-native-payments-for-ai-agents-and-applications"
+    }
+  ]
 }

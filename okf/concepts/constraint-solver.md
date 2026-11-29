@@ -3,8 +3,8 @@ okf_version: "0.2"
 type: Class
 title: Constraint Solver
 resource: urn:ngm:class:constraint-solver
-domain: ai
-description: A constraint solver is a computational engine that finds assignments of values to variables such that all specified constraints — mathematical relationships, logical predicates, or physical laws — are simultaneously satisfied, drawing on techniques from constraint programming, SAT/SMT solving, linear programming, and numerical methods. Solvers operate by propagating constraint implications to prun
+domain: artificial-intelligence
+description: A constraint solver is a program that takes a problem stated as variables, the values each may take and the constraints between them, and either returns an assignment satisfying every constraint, returns the best such assignment under an objective, or proves that none exists. Solvers combine inference that prunes impossible values with systematic search, and are built on techniques from constraint
 maturity: established
 quality: 0.9
 is-a:
@@ -77,9 +77,9 @@ relatedTo:
   - urn:ngm:class:reinforcement-learning
   - urn:ngm:class:operations-research
   - urn:ngm:class:supply-chain
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T01:00:00Z"}
 ---
 
 # Constraint Solver
 
-A constraint solver is a computational engine that finds assignments of values to variables such that all specified constraints — mathematical relationships, logical predicates, or physical laws — are simultaneously satisfied, drawing on techniques from constraint programming, SAT/SMT solving, linear programming, and numerical methods. Solvers operate by propagating constraint implications to prune the search space, applying backtracking or branch-and-bound search, and invoking domain-specific inference procedures that make the infeasibility of partial assignments detectable early. They are applied across planning and scheduling, combinatorial optimisation, formal verification, physics simulation, computer-aided design, and robotic motion planning.
+A constraint solver is a program that takes a problem stated as variables, the values each may take and the constraints between them, and either returns an assignment satisfying every constraint, returns the best such assignment under an objective, or proves that none exists. Solvers combine inference that prunes impossible values with systematic search, and are built on techniques from constraint programming, Boolean satisfiability, satisfiability modulo theories, mathematical programming and numerical methods.

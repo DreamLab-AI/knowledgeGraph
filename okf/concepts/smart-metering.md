@@ -12,12 +12,10 @@ is-a:
 requires:
   - urn:ngm:class:sensor-networks
   - urn:ngm:class:internet-of-things
-  - urn:ngm:class:sensor-networks
 enables:
   - urn:ngm:class:demand-response
   - urn:ngm:class:advanced-metering-infrastructure
 dependsOn:
-  - urn:ngm:class:sensor-networks
   - urn:ngm:class:sensor-networks
 bridgesTo:
   - urn:ngm:class:advanced-metering-infrastructure

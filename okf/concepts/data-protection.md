@@ -4,7 +4,7 @@ type: Class
 title: Data Protection
 resource: urn:ngm:class:data-protection
 domain: spatial-computing
-description: A comprehensive set of processes and technologies that safeguard personal and system data in virtual environments through encryption, access control, privacy preservation, and regulatory compliance mechanisms.
+description: Data protection is the body of legal rules, organisational practices and technical safeguards that govern how personal data is collected, used, stored, shared and deleted, so that individuals keep control over information about them and that information is kept secure. In Europe and the UK it is anchored in the GDPR and its UK counterpart, and in virtual and spatial computing systems it is deliver
 maturity: established
 quality: 0.35
 is-a:
@@ -15,12 +15,11 @@ hasPart:
   - urn:ngm:class:data-loss-prevention
   - urn:ngm:class:encryption-service
   - urn:ngm:class:privacy-policy-engine
-  - urn:ngm:class:access-control-system
-  - urn:ngm:class:audit
+  - urn:ngm:class:access-control
 requires:
   - urn:ngm:class:authentication
   - urn:ngm:class:authorisation
-  - urn:ngm:class:cryptographic-keys
+  - urn:ngm:class:cryptographic-key
   - urn:ngm:class:identity-management
 enables:
   - urn:ngm:class:data-privacy
@@ -32,15 +31,24 @@ dependsOn:
   - urn:ngm:class:security-policy
   - urn:ngm:class:regulatory-requirements
   - urn:ngm:class:risk-assessment
+implements:
+  - urn:ngm:class:privacy-by-design
 bridgesTo:
   - urn:ngm:class:blockchain
+  - urn:ngm:class:data-governance
+uses:
+  - urn:ngm:class:encryption
+  - urn:ngm:class:pseudonymisation
+  - urn:ngm:class:data-minimisation
+supports:
+  - urn:ngm:class:data-subject-rights
 partOf:
   - urn:ngm:class:compliance-management
   - urn:ngm:class:privacy-engineering
   - urn:ngm:class:security-framework
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T15:05:00Z"}
 ---
 
 # Data Protection
 
-A comprehensive set of processes and technologies that safeguard personal and system data in virtual environments through encryption, access control, privacy preservation, and regulatory compliance mechanisms.
+Data protection is the body of legal rules, organisational practices and technical safeguards that govern how personal data is collected, used, stored, shared and deleted, so that individuals keep control over information about them and that information is kept secure. In Europe and the UK it is anchored in the GDPR and its UK counterpart, and in virtual and spatial computing systems it is delivered through measures such as encryption, access control, data minimisation and auditing.

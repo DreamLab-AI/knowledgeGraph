@@ -95,8 +95,8 @@
         "label": "Computer Vision"
       },
       {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       },
       {
         "id": "urn:ngm:class:geospatial-feature-extraction",
@@ -233,12 +233,16 @@
         "label": "Computational Infrastructure"
       },
       {
+        "id": "urn:ngm:class:neural-network-architecture",
+        "label": "Neural Network Architecture"
+      },
+      {
         "id": "urn:ngm:class:optimisation-algorithm",
         "label": "Optimisation Algorithm"
       },
       {
-        "id": "urn:ngm:class:dataset-curation",
-        "label": "Dataset Curation"
+        "id": "urn:ngm:class:data-curation",
+        "label": "Data Curation"
       },
       {
         "id": "urn:ngm:class:gpu-compute",
@@ -247,10 +251,6 @@
       {
         "id": "urn:ngm:class:gradient-descent",
         "label": "Gradient Descent"
-      },
-      {
-        "id": "urn:ngm:class:information-theory",
-        "label": "Information Theory"
       }
     ],
     "enables": [
@@ -279,8 +279,8 @@
         "label": "Zero-Shot Learning"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
+        "id": "urn:ngm:class:fairness",
+        "label": "Fairness"
       },
       {
         "id": "urn:ngm:class:federated-learning",
@@ -409,8 +409,8 @@
         "label": "Deep Learning"
       },
       {
-        "id": "urn:ngm:class:embeddings",
-        "label": "Embeddings"
+        "id": "urn:ngm:class:embedding",
+        "label": "Embedding"
       },
       {
         "id": "urn:ngm:class:latent-space",
@@ -473,8 +473,8 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -542,8 +542,8 @@
       "label": "ArcFace"
     },
     {
-      "slug": "audio-signal-processing",
-      "label": "Audio Signal Processing"
+      "slug": "audio-processing",
+      "label": "Audio Processing"
     },
     {
       "slug": "audio-synthesis",
@@ -578,12 +578,24 @@
       "label": "Feature Map"
     },
     {
+      "slug": "feature-representation",
+      "label": "Feature Representation"
+    },
+    {
+      "slug": "imagenet",
+      "label": "ImageNet"
+    },
+    {
       "slug": "lens-and-camera-calibration",
       "label": "Lens and Camera Calibration"
     },
     {
       "slug": "lo-ra-do-ra-etc",
-      "label": "LoRA DoRA etc"
+      "label": "Low-Rank Adaptation Variants"
+    },
+    {
+      "slug": "mel-spectrogram",
+      "label": "Mel-Spectrogram"
     },
     {
       "slug": "optical-sensor-array",
@@ -594,12 +606,16 @@
       "label": "Pattern Recognition"
     },
     {
+      "slug": "spam-filtering",
+      "label": "Spam Filtering"
+    },
+    {
       "slug": "topological-map",
       "label": "Topological Map"
     },
     {
-      "slug": "variational-autoencoders",
-      "label": "Variational Autoencoders"
+      "slug": "variational-autoencoder",
+      "label": "Variational Autoencoder"
     }
   ],
   "reviewBinding": {

@@ -8,7 +8,7 @@ description: "An Apache open-source coordination service for distributed systems
 maturity: mature
 quality: 0.8
 is-a:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
 enables:
   - urn:ngm:class:leader-election
   - urn:ngm:class:configuration-management

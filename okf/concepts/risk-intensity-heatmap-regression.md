@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Heatmap Regression
 resource: urn:ngm:class:risk-intensity-heatmap-regression
-domain: ai
+domain: artificial-intelligence
 description: A dense prediction technique for keypoint localisation in which a neural network outputs a 2D likelihood map per landmark instead of regressing coordinates directly. Ground-truth targets are rendered as Gaussian peaks centred on each keypoint, giving a spatially smooth supervision signal that preserves the convolutional structure of the feature maps. The final location is decoded from the argmax (
 maturity: established
 quality: 0.72

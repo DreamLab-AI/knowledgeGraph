@@ -14,7 +14,7 @@ hasPart:
 requires:
   - urn:ngm:class:tendermint
 enables:
-  - urn:ngm:class:ibc
+  - urn:ngm:class:inter-blockchain-communication
   - urn:ngm:class:application-specific-blockchain
   - urn:ngm:class:on-chain-governance
   - urn:ngm:class:delegated-proof-of-stake
@@ -26,7 +26,7 @@ implements:
 contrastsWith:
   - urn:ngm:class:ethereum-smart-contract-platform-virtual-machine
 bridgesTo:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:decentralised-finance
   - urn:ngm:class:blockchain-interoperability
 uses:
@@ -34,7 +34,7 @@ uses:
 supports:
   - urn:ngm:class:smart-contract
   - urn:ngm:class:blockchain-interoperability
-  - urn:ngm:class:token-economics
+  - urn:ngm:class:tokenomics
 partOf:
   - urn:ngm:class:cosmos
   - urn:ngm:class:blockchain

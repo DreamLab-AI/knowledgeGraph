@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A design pattern and operational approach for artificial intelligence systems in which human judgment, decision-making, or validation is integrated as an essential component of the AI system's decision cycle, requiring active human participation at critical points before AI-generated outputs are finalised or actions are executed, thereby ensuring meaningful human control, accountability, and the application of human values and contextual understanding to consequential AI-assisted decisions.",
+  "definition": "Human in the loop (HITL) is a design pattern for automated and AI systems in which a person takes part in each consequential decision cycle, reviewing, approving, correcting or supplying data before an output is finalised or an action executed. It differs from human-on-the-loop supervision, where a person monitors an autonomous system and intervenes only by exception. The term covers both live decision oversight and human input during training, such as labelling and feedback.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:human-oversight",
@@ -51,7 +51,7 @@
         "label": "Error Correction"
       },
       {
-        "id": "urn:ngm:class:alignment",
+        "id": "urn:ngm:class:ai-alignment",
         "label": "Ethical Alignment"
       },
       {
@@ -65,10 +65,6 @@
       {
         "id": "urn:ngm:class:audit-trail",
         "label": "Decision Audit Trail"
-      },
-      {
-        "id": "urn:ngm:class:alignment",
-        "label": "ethical alignment"
       }
     ],
     "dependsOn": [
@@ -268,6 +264,10 @@
         "label": "Trustworthy AI"
       },
       {
+        "id": "urn:ngm:class:regulatory-compliance",
+        "label": "Regulatory Compliance"
+      },
+      {
         "id": "urn:ngm:class:resource-management",
         "label": "Resource Management"
       },
@@ -278,10 +278,6 @@
       {
         "id": "urn:ngm:class:strategic-alignment",
         "label": "Strategic Alignment"
-      },
-      {
-        "id": "urn:ngm:class:compliance-verification",
-        "label": "Compliance Verification"
       }
     ],
     "dependsOn": [
@@ -352,6 +348,10 @@
         "label": "Smart Contract"
       },
       {
+        "id": "urn:ngm:class:ai-governance",
+        "label": "AI Governance"
+      },
+      {
         "id": "urn:ngm:class:ai-governance-and-ethics",
         "label": "AI Governance and Ethics"
       },
@@ -362,10 +362,6 @@
       {
         "id": "urn:ngm:class:data",
         "label": "Data"
-      },
-      {
-        "id": "urn:ngm:class:governance",
-        "label": "Governance"
       }
     ],
     "uses": [
@@ -376,6 +372,10 @@
       {
         "id": "urn:ngm:class:risk-management",
         "label": "Risk Management"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -468,12 +468,12 @@
         "label": "Risk Management"
       },
       {
-        "id": "urn:ngm:class:change-management",
-        "label": "Change Management"
+        "id": "urn:ngm:class:ai-governance",
+        "label": "AI Governance"
       },
       {
-        "id": "urn:ngm:class:enterprise-architecture",
-        "label": "Enterprise Architecture"
+        "id": "urn:ngm:class:change-management",
+        "label": "Change Management"
       }
     ]
   },
@@ -541,20 +541,12 @@
   ],
   "backlinks": [
     {
-      "slug": "a2-a-protocol",
-      "label": "A2A Protocol"
-    },
-    {
       "slug": "ade20-k",
       "label": "ADE20K"
     },
     {
       "slug": "ai-agent",
       "label": "AI Agent"
-    },
-    {
-      "slug": "ai-agents",
-      "label": "ai agents"
     },
     {
       "slug": "ai-operator",
@@ -601,6 +593,10 @@
       "label": "Agent Runtime"
     },
     {
+      "slug": "agent2-agent-protocol",
+      "label": "Agent2Agent Protocol"
+    },
+    {
       "slug": "agentic-ai",
       "label": "agentic ai"
     },
@@ -611,6 +607,10 @@
     {
       "slug": "ai-governance-principle",
       "label": "Ai Governance Principle"
+    },
+    {
+      "slug": "alternative-text",
+      "label": "Alternative Text"
     },
     {
       "slug": "auto-gen",
@@ -649,6 +649,10 @@
       "label": "Decision Engine"
     },
     {
+      "slug": "healthcare-triage",
+      "label": "Healthcare Triage"
+    },
+    {
       "slug": "human-oversight",
       "label": "Human Oversight"
     },
@@ -657,8 +661,8 @@
       "label": "Human on the Loop"
     },
     {
-      "slug": "llm-application-frameworks",
-      "label": "LLM Application Frameworks"
+      "slug": "llm-application-framework",
+      "label": "LLM Application Framework"
     },
     {
       "slug": "multi-agent-orchestration-frameworks",
@@ -669,6 +673,14 @@
       "label": "Progressive Disclosure Harnesses"
     },
     {
+      "slug": "sandboxing",
+      "label": "Sandboxing"
+    },
+    {
+      "slug": "supervised-automation",
+      "label": "Supervised Automation"
+    },
+    {
       "slug": "terminal-coding-agents",
       "label": "Terminal Coding Agents"
     }
@@ -677,5 +689,57 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/1706.03741"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2203.02155"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-14"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/navigating-ai-act"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex:62021CJ0634"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://nvlpubs.nist.gov/nistpubs/AI/NIST.AI.100-1.pdf"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://www.iso.org/insights/iso-42001-explained"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://journals.sagepub.com/doi/10.1177/0018720810376055"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.sciencedirect.com/science/article/pii/S0267364922000292"
+    }
+  ]
 }

@@ -32,8 +32,8 @@
         "label": "Tokenomics"
       },
       {
-        "id": "urn:ngm:class:token-economics",
-        "label": "Token Economics"
+        "id": "urn:ngm:class:tokenomics",
+        "label": "Tokenomics"
       }
     ],
     "requires": [
@@ -183,8 +183,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       }
     ],
     "contrastsWith": [
@@ -330,6 +330,10 @@
     {
       "slug": "digital-economy",
       "label": "Digital Economy"
+    },
+    {
+      "slug": "systems-thinking",
+      "label": "Systems Thinking"
     }
   ],
   "reviewBinding": {

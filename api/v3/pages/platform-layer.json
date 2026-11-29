@@ -46,10 +46,6 @@
       {
         "id": "urn:ngm:class:world-state-service",
         "label": "World State Service"
-      },
-      {
-        "id": "urn:ngm:class:persistence",
-        "label": "Persistence Service"
       }
     ],
     "requires": [
@@ -58,8 +54,8 @@
         "label": "Authentication System"
       },
       {
-        "id": "urn:ngm:class:database-system",
-        "label": "Database System"
+        "id": "urn:ngm:class:database",
+        "label": "Database"
       },
       {
         "id": "urn:ngm:class:networking-layer",
@@ -82,10 +78,6 @@
       {
         "id": "urn:ngm:class:user-identity-management",
         "label": "User Identity Management"
-      },
-      {
-        "id": "urn:ngm:class:interoperability",
-        "label": "Cross-World Interoperability"
       }
     ],
     "dependsOn": [
@@ -242,8 +234,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       }
     ],
     "contrastsWith": [
@@ -437,8 +429,8 @@
       "label": "Data Storage"
     },
     {
-      "slug": "database-system",
-      "label": "Database System"
+      "slug": "database",
+      "label": "Database"
     },
     {
       "slug": "infrastructure-architecture",
@@ -467,8 +459,8 @@
   ],
   "backlinks": [
     {
-      "slug": "access-control-system",
-      "label": "Access Control System"
+      "slug": "access-control",
+      "label": "Access Control"
     },
     {
       "slug": "accessibility",

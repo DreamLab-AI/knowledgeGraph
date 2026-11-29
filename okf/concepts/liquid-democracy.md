@@ -17,7 +17,6 @@ enables:
   - urn:ngm:class:dao-governance
   - urn:ngm:class:on-chain-governance
   - urn:ngm:class:delegate-democracy
-  - urn:ngm:class:delegate-democracy
   - urn:ngm:class:participatory-governance
 dependsOn:
   - urn:ngm:class:erc-20-votes
@@ -32,7 +31,7 @@ contrastsWith:
   - urn:ngm:class:direct-democracy
 bridgesTo:
   - urn:ngm:class:collective-intelligence
-  - urn:ngm:class:multi-agent-systems
+  - urn:ngm:class:multi-agent-system
 uses:
   - urn:ngm:class:governance-token
   - urn:ngm:class:voting-mechanism

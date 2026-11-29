@@ -28,13 +28,13 @@ dependsOn:
   - urn:ngm:class:distributed-hash-table
   - urn:ngm:class:cryptographic-hash-function
 implements:
-  - urn:ngm:class:distributed-system-protocol
+  - urn:ngm:class:distributed-protocol
   - urn:ngm:class:overlay-network
 bridgesTo:
   - urn:ngm:class:blockchain
   - urn:ngm:class:distributed-collaboration
 uses:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:udp
 relatedTo:
   - urn:ngm:class:distributed-system

@@ -15,7 +15,7 @@ contrastsWith:
   - urn:ngm:class:digital-society-harms
   - urn:ngm:class:death-of-the-internet
 uses:
-  - urn:ngm:class:agents
+  - urn:ngm:class:agent
   - urn:ngm:class:decentralised-agent-coordination-initiative
   - urn:ngm:class:natural-language-processing
 partOf:

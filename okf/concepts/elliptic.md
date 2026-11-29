@@ -35,7 +35,6 @@ uses:
 supports:
   - urn:ngm:class:fatf-travel-rule
   - urn:ngm:class:bc-0456-virtual-asset-service-providers
-  - urn:ngm:class:bc-0456-virtual-asset-service-providers
   - urn:ngm:class:financial-institution
 relatedTo:
   - urn:ngm:class:know-your-customer

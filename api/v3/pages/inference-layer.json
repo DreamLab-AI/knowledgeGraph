@@ -4,7 +4,7 @@
   "slug": "inference-layer",
   "public": true,
   "classIri": "urn:ngm:class:inference-layer",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
@@ -20,10 +20,6 @@
     {
       "id": "urn:ngm:class:ai-model-architecture",
       "label": "AI Model Architecture"
-    },
-    {
-      "id": "urn:ngm:class:owl-thing",
-      "label": "owl:Thing"
     }
   ],
   "entityType": "Class",
@@ -290,8 +286,8 @@
       "label": "Sampling"
     },
     {
-      "slug": "transformers",
-      "label": "Transformers"
+      "slug": "transformer-architecture",
+      "label": "Transformer Architecture"
     }
   ],
   "reviewBinding": {

@@ -57,10 +57,6 @@
       {
         "id": "urn:ngm:class:location-promotion",
         "label": "Location Promotion"
-      },
-      {
-        "id": "urn:ngm:class:advertising",
-        "label": "Immersive Advertising"
       }
     ],
     "dependsOn": [],
@@ -365,8 +361,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [

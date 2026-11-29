@@ -4,7 +4,7 @@ type: Class
 title: Ethical AI
 resource: urn:ngm:class:ethical-ai
 domain: artificial-intelligence
-description: The development, deployment, and use of artificial intelligence systems in accordance with moral principles and values that respect human dignity, rights, and wellbeing, incorporating considerations of fairness, transparency, accountability, privacy, safety, and beneficence throughout the AI lifecycle, whilst promoting human flourishing, social justice, and the common good through deliberate desig
+description: Ethical AI is the practice of designing, building, deploying and governing artificial intelligence systems so that they respect human dignity, rights and wellbeing. It turns broad moral principles, such as fairness, transparency, accountability, privacy and safety, into concrete technical measures, organisational processes and legal duties across the whole system lifecycle. It overlaps with Respon
 maturity: draft
 quality: 0.72
 is-a:
@@ -42,9 +42,9 @@ standardizedBy:
   - urn:ngm:class:oecd-ai-principles
 relatedTo:
   - urn:ngm:class:ai-risk-management
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T01:15:00Z"}
 ---
 
 # Ethical AI
 
-The development, deployment, and use of artificial intelligence systems in accordance with moral principles and values that respect human dignity, rights, and wellbeing, incorporating considerations of fairness, transparency, accountability, privacy, safety, and beneficence throughout the AI lifecycle, whilst promoting human flourishing, social justice, and the common good through deliberate design choices, governance mechanisms, and operational practices that embed ethical reasoning into AI system functioning and organisational decision-making.
+Ethical AI is the practice of designing, building, deploying and governing artificial intelligence systems so that they respect human dignity, rights and wellbeing. It turns broad moral principles, such as fairness, transparency, accountability, privacy and safety, into concrete technical measures, organisational processes and legal duties across the whole system lifecycle. It overlaps with Responsible AI and Trustworthy AI and is now shaped by intergovernmental instruments, standards and binding regulation.

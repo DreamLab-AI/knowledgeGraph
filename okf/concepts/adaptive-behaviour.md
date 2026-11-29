@@ -3,8 +3,8 @@ okf_version: "0.2"
 type: Class
 title: Adaptive Behaviour
 resource: urn:ngm:class:adaptive-behaviour
-domain: ai
-description: "Adaptive behaviour refers to the capacity of an agent, system, or organism to modify its actions, strategies, or responses in real time based on feedback from its environment, internal state, or prior experience. In computational and robotics contexts, it describes dynamic adjustment of policies or control laws to optimise performance under changing conditions. The concept underpins reinforcement "
+domain: artificial-intelligence
+description: Adaptive behaviour is the capacity of an organism, agent or engineered system to change its actions, strategies or control rules in response to feedback from its environment, its own state or its past experience, so that performance is maintained or improved under changing conditions. It is studied in cybernetics, ethology and cognitive science, and is realised computationally through feedback con
 maturity: established
 quality: 0.91
 is-a:
@@ -30,7 +30,7 @@ enables:
   - urn:ngm:class:adaptive-control
   - urn:ngm:class:autonomous-navigation
   - urn:ngm:class:agentic-ai
-  - urn:ngm:class:robotic-manipulation
+  - urn:ngm:class:manipulation
   - urn:ngm:class:game-ai
   - urn:ngm:class:swarm-intelligence
 dependsOn:
@@ -67,14 +67,13 @@ supports:
   - urn:ngm:class:natural-language-processing
   - urn:ngm:class:reinforcement-learning-from-human-feedback
 standardizedBy:
-  - urn:ngm:class:ieee-ras
+  - urn:ngm:class:ieee-robotics-and-automation-society
   - urn:ngm:class:openai-research-organisation
   - urn:ngm:class:mu-jo-co
 relatedTo:
-  - urn:ngm:class:multi-agent-systems
-  - urn:ngm:class:agent-based-models
+  - urn:ngm:class:multi-agent-system
+  - urn:ngm:class:agent-based-modelling
   - urn:ngm:class:swarm-intelligence
-  - urn:ngm:class:cybernetics
   - urn:ngm:class:cognitive-science
   - urn:ngm:class:adaptive-learning
   - urn:ngm:class:meta-learning
@@ -84,9 +83,9 @@ relatedTo:
   - urn:ngm:class:safe-ai
   - urn:ngm:class:distribution-shift
   - urn:ngm:class:agent
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:09:53Z"}
 ---
 
 # Adaptive Behaviour
 
-Adaptive behaviour refers to the capacity of an agent, system, or organism to modify its actions, strategies, or responses in real time based on feedback from its environment, internal state, or prior experience. In computational and robotics contexts, it describes dynamic adjustment of policies or control laws to optimise performance under changing conditions. The concept underpins reinforcement learning, autonomous agents, and self-organising systems.
+Adaptive behaviour is the capacity of an organism, agent or engineered system to change its actions, strategies or control rules in response to feedback from its environment, its own state or its past experience, so that performance is maintained or improved under changing conditions. It is studied in cybernetics, ethology and cognitive science, and is realised computationally through feedback control, reinforcement learning, meta-learning and, more recently, in-context adaptation in foundation models.

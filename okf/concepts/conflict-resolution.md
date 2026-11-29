@@ -8,12 +8,12 @@ description: Conflict Resolution encompasses the structured methods, protocols, 
 maturity: established
 quality: 0.74
 is-a:
-  - urn:ngm:class:dispute-resolution-mechanism
+  - urn:ngm:class:dispute-resolution
 requires:
   - urn:ngm:class:governance-framework
   - urn:ngm:class:trust-model
 enables:
-  - urn:ngm:class:community-governance-model
+  - urn:ngm:class:community-governance
   - urn:ngm:class:decentralised-governance
   - urn:ngm:class:trustless-coordination
 contrastsWith:
@@ -28,11 +28,11 @@ uses:
   - urn:ngm:class:natural-language-processing
   - urn:ngm:class:game-theory
 supports:
-  - urn:ngm:class:multi-agent-systems
-  - urn:ngm:class:distributed-ledger-technology
+  - urn:ngm:class:multi-agent-system
+  - urn:ngm:class:distributed-ledger
   - urn:ngm:class:organisational-resilience
 partOf:
-  - urn:ngm:class:dispute-resolution-mechanism
+  - urn:ngm:class:dispute-resolution
 relatedTo:
   - urn:ngm:class:arbitration-process
   - urn:ngm:class:arbitration-decision-engine

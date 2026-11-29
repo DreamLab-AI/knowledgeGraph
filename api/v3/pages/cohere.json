@@ -4,18 +4,18 @@
   "slug": "cohere",
   "public": true,
   "classIri": "urn:ngm:class:cohere",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Cohere is a Canadian-American enterprise AI company founded in 2019 by Aidan Gomez, Nick Frosst, and Ivan Zhang \u2014 all former Google Brain researchers \u2014 that develops and deploys large language models, text embedding models, and reranking models through a cloud API, private cloud, and on-premises deployment model, with a strategic focus on enterprise data security, sovereign AI, and retrieval-augmented generation pipelines. Its model families include the Command series for generative tasks, the Embed series for dense vector representations, the Rerank series for cross-encoder document scoring, and the Aya multilingual research models covering 101 languages. Cohere is distinguished by its early and consistent commitment to private and on-premises deployment options that ensure enterprise data never transits external infrastructure, and by its April 2026 merger with Germany's Aleph Alpha to form a transatlantic sovereign AI entity valued at approximately $20 billion.",
+  "definition": "Cohere is a Toronto-based enterprise artificial intelligence company, founded in 2019, that builds large language models, text and multimodal embedding models and rerankers for businesses and governments. It sells them through a hosted API, dedicated single-tenant inference and private deployment, and positions itself on data control and sovereign AI rather than consumer products. Its main product lines are Command, Embed, Rerank, the Aya research models and the North agent workspace.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:large-language-model",
@@ -64,8 +64,8 @@
         "label": "Retrieval-Augmented Generation"
       },
       {
-        "id": "urn:ngm:class:embeddings",
-        "label": "Embeddings"
+        "id": "urn:ngm:class:embedding",
+        "label": "Embedding"
       },
       {
         "id": "urn:ngm:class:semantic-search",
@@ -94,12 +94,12 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
-        "id": "urn:ngm:class:embeddings",
-        "label": "Embeddings"
+        "id": "urn:ngm:class:embedding",
+        "label": "Embedding"
       },
       {
         "id": "urn:ngm:class:gpu-compute",
@@ -118,12 +118,12 @@
         "label": "RLHF"
       },
       {
-        "id": "urn:ngm:class:transformer-architecture",
-        "label": "Transformer Architecture"
-      },
-      {
         "id": "urn:ngm:class:fine-tuning",
         "label": "Fine-Tuning"
+      },
+      {
+        "id": "urn:ngm:class:large-scale-datasets",
+        "label": "Large-Scale Datasets"
       }
     ],
     "enables": [
@@ -190,8 +190,8 @@
         "label": "Self-Supervised Learning"
       },
       {
-        "id": "urn:ngm:class:embeddings",
-        "label": "Embeddings"
+        "id": "urn:ngm:class:embedding",
+        "label": "Embedding"
       },
       {
         "id": "urn:ngm:class:vector-database",
@@ -226,6 +226,14 @@
       {
         "id": "urn:ngm:class:model-compression",
         "label": "Model Compression"
+      },
+      {
+        "id": "urn:ngm:class:cross-encoder-reranking",
+        "label": "Cross-Encoder Reranking"
+      },
+      {
+        "id": "urn:ngm:class:dense-passage-retrieval",
+        "label": "Dense Passage Retrieval"
       }
     ],
     "contrastsWith": [
@@ -444,11 +452,6 @@
       "slug": "data-management"
     },
     {
-      "id": "urn:ngm:class:machine-learning-discipline-models",
-      "label": "Machine Learning Models",
-      "slug": "machine-learning-discipline-models"
-    },
-    {
       "id": "urn:ngm:class:model",
       "label": "Model",
       "slug": "model"
@@ -495,12 +498,8 @@
         "label": "Context Window"
       },
       {
-        "id": "urn:ngm:class:embedding",
-        "label": "Embedding"
-      },
-      {
-        "id": "urn:ngm:class:model-parameters",
-        "label": "Model Parameters"
+        "id": "urn:ngm:class:parameter",
+        "label": "Parameter"
       },
       {
         "id": "urn:ngm:class:tokenization",
@@ -511,12 +510,16 @@
         "label": "Training Data"
       },
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
-      },
-      {
         "id": "urn:ngm:class:transformer-architecture",
         "label": "Transformer Architecture"
+      },
+      {
+        "id": "urn:ngm:class:agentic-workflow",
+        "label": "Agentic Workflow"
+      },
+      {
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       }
     ],
     "requires": [
@@ -533,10 +536,6 @@
         "label": "GPU Computing"
       },
       {
-        "id": "urn:ngm:class:large-scale-datasets",
-        "label": "Large-Scale Datasets"
-      },
-      {
         "id": "urn:ngm:class:model-optimization",
         "label": "Model Optimization"
       },
@@ -551,6 +550,10 @@
       {
         "id": "urn:ngm:class:ai-governance-law-and-privacy",
         "label": "AI Governance Law and Privacy"
+      },
+      {
+        "id": "urn:ngm:class:cloud-computing",
+        "label": "Cloud Computing"
       }
     ],
     "enables": [
@@ -643,8 +646,8 @@
         "label": "Self Attention"
       },
       {
-        "id": "urn:ngm:class:ai-agents",
-        "label": "AI Agents"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:foundation-model",
@@ -661,8 +664,8 @@
         "label": "Recurrent Neural Network"
       },
       {
-        "id": "urn:ngm:class:small-language-model",
-        "label": "Small Language Model"
+        "id": "urn:ngm:class:small-language-models",
+        "label": "Small Language Models"
       },
       {
         "id": "urn:ngm:class:ai-adoption",
@@ -741,7 +744,7 @@
         "label": "Tokenisation"
       },
       {
-        "id": "urn:ngm:class:ai-agents",
+        "id": "urn:ngm:class:ai-agent",
         "label": "AI Agents"
       },
       {
@@ -779,8 +782,8 @@
         "label": "Technology Adoption"
       },
       {
-        "id": "urn:ngm:class:decentralized-ai",
-        "label": "Decentralized AI"
+        "id": "urn:ngm:class:decentralised-ai",
+        "label": "Decentralised Ai"
       },
       {
         "id": "urn:ngm:class:federated-learning",
@@ -801,8 +804,8 @@
         "label": "GDPR"
       },
       {
-        "id": "urn:ngm:class:iso-42001",
-        "label": "ISO 42001"
+        "id": "urn:ngm:class:iso-iec-42001",
+        "label": "ISO IEC 42001"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -817,8 +820,8 @@
         "label": "NIST AI Standards"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:alan-turing-institute",
@@ -880,7 +883,7 @@
   },
   "wikilinks": [
     {
-      "slug": "transformer",
+      "slug": "transformer-architecture",
       "label": "Transformer"
     },
     {
@@ -888,7 +891,7 @@
       "label": "Transformer Architecture"
     },
     {
-      "slug": "embeddings",
+      "slug": "embedding",
       "label": "Embeddings"
     },
     {
@@ -1070,5 +1073,207 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://multiples.vc/private-comps/cohere"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://venturebeat.com/technology/cohere-cracks-lossless-quantization-and-native-citations-with-first-full-apache-2-0-licensed-open-model-command-a"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1706.03762"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://cohere.com/blog/cohere-releases-command-a-plus"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://cohere.com/blog/cohere-and-aleph-alpha-sign-agreement"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://valueaddvc.com/blog/cohere-ipo-2026-enterprise-ai-foundation-model-valuation"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2005.11401"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://docs.cohere.com/changelog/command-a"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://docs.cohere.com/docs/command-a"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://cohere.com/blog/command-a-plus"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://docs.cohere.com/docs/command-a-plus"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://docs.cohere.com/changelog/command-a-plus-05-2026"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2004.04906"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://docs.cohere.com/changelog/embed-multimodal-v4"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2205.13147"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://docs.cohere.com/docs/cohere-embed"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://docs.cohere.com/v2/changelog.md"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1901.04085"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2004.12832"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://docs.cohere.com/docs/rerank"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://docs.cohere.com/changelog/rerank-v4.0"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://cohere.com/blog/rerank-5"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://docs.cohere.com/changelog/rerank-v5"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://cohere.com/blog/aya-expanse-connecting-our-world"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://cohere.com/research/aya"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2402.07827"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://cohere.com/research/aya/aya-at-a-glance.pdf"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://cohere.com/blog/north-eap"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://www.rbc.com/newsroom/news/article.html?article=125967"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://cohere.com/blog/model-vault"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://docs.cohere.com/docs/model-vault"
+    },
+    {
+      "id": "32",
+      "rel": "reference",
+      "resource": "https://cohere.com/blog/open-source-model-vault"
+    },
+    {
+      "id": "33",
+      "rel": "reference",
+      "resource": "https://cohere.com/blog/inside-cohere-model-vault-building-verifiable-confidential-ai-inference"
+    },
+    {
+      "id": "34",
+      "rel": "reference",
+      "resource": "https://www.revenuememo.com/p/cohere-funding"
+    },
+    {
+      "id": "35",
+      "rel": "reference",
+      "resource": "https://sacra.com/c/cohere/"
+    },
+    {
+      "id": "36",
+      "rel": "reference",
+      "resource": "https://admiralmarkets.com/education/articles/shares/cohere-ipo"
+    },
+    {
+      "id": "37",
+      "rel": "reference",
+      "resource": "https://www.reuters.com/legal/transactional/canadas-cohere-germanys-aleph-alpha-announce-merger-handelsblatt-reports-2026-04-24/"
+    },
+    {
+      "id": "38",
+      "rel": "reference",
+      "resource": "https://www.reuters.com/legal/transactional/cohere-aleph-alpha-combine-target-enterprise-ai-market-2026-09-16"
+    },
+    {
+      "id": "39",
+      "rel": "reference",
+      "resource": "https://aleph-alpha.com/en/news/cohere-agreement-transatlantic-sovereign-ai/"
+    },
+    {
+      "id": "40",
+      "rel": "reference",
+      "resource": "https://cohere.com/blog/embed-rerank-5-openrouter"
+    }
+  ]
 }

@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Feedback Loop is a cybernetic and control-theoretic structure in which the output of a system is routed back as input to influence its subsequent behaviour, producing closed-loop regulation, amplification, learning, or instability depending on the loop's sign, gain, delay, and phase characteristi...",
+  "definition": "A feedback loop is a causal circuit in which the output of a system is routed back as an input to the same system, so that its past effects shape its subsequent behaviour. Depending on the loop's sign, gain and delay, it stabilises the system around a reference (negative feedback), amplifies deviations (positive feedback), or produces oscillation and instability.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:software-engineering",
@@ -154,12 +154,12 @@
         "label": "Information Theory"
       },
       {
-        "id": "urn:ngm:class:dynamical-systems-theory",
-        "label": "Dynamical Systems Theory"
+        "id": "urn:ngm:class:dynamical-systems",
+        "label": "Dynamical Systems"
       },
       {
-        "id": "urn:ngm:class:stochastic-processes",
-        "label": "Stochastic Processes"
+        "id": "urn:ngm:class:stochastic-process",
+        "label": "Stochastic Process"
       }
     ],
     "implements": [
@@ -242,7 +242,7 @@
         "label": "Nyquist Criterion"
       },
       {
-        "id": "urn:ngm:class:lyapunov-stability",
+        "id": "urn:ngm:class:lyapunov-stability-theory",
         "label": "Lyapunov Stability"
       }
     ],
@@ -278,10 +278,6 @@
       {
         "id": "urn:ngm:class:population-dynamics",
         "label": "Population Dynamics"
-      },
-      {
-        "id": "urn:ngm:class:ai-alignment",
-        "label": "Model Alignment"
       }
     ],
     "standardizedBy": [
@@ -397,8 +393,8 @@
         "label": "DevOps"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:programming-language",
@@ -457,12 +453,12 @@
         "label": "API Gateway"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:platform-engineering",
@@ -553,6 +549,10 @@
       {
         "id": "urn:ngm:class:type-theory",
         "label": "Type Theory"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -595,8 +595,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -756,8 +756,8 @@
       "label": "CyberneticsDomain"
     },
     {
-      "slug": "dynamical-systems-theory",
-      "label": "Dynamical Systems Theory"
+      "slug": "dynamical-systems",
+      "label": "Dynamical Systems"
     },
     {
       "slug": "energy-source",
@@ -1064,10 +1064,6 @@
       "label": "ComputationAndIntelligenceDomain"
     },
     {
-      "slug": "control-theory",
-      "label": "Control Theory"
-    },
-    {
       "slug": "kalman-filter",
       "label": "Kalman Filter"
     },
@@ -1100,10 +1096,6 @@
     {
       "slug": "agent-based-modelling",
       "label": "Agent-Based Modelling"
-    },
-    {
-      "slug": "agent-based-models",
-      "label": "Agent-Based Models"
     },
     {
       "slug": "autonomous-behavior",
@@ -1142,12 +1134,24 @@
       "label": "Cybernetics"
     },
     {
-      "slug": "dynamical-systems-theory",
-      "label": "Dynamical Systems Theory"
+      "slug": "dynamical-systems",
+      "label": "Dynamical Systems"
     },
     {
       "slug": "emergence",
       "label": "Emergence"
+    },
+    {
+      "slug": "goodhart-s-law",
+      "label": "Goodhart's Law"
+    },
+    {
+      "slug": "post-market-monitoring",
+      "label": "Post-Market Monitoring"
+    },
+    {
+      "slug": "self-organised-criticality",
+      "label": "Self-Organised Criticality"
     },
     {
       "slug": "sensor-feedback",
@@ -1156,11 +1160,162 @@
     {
       "slug": "system-dynamics",
       "label": "System Dynamics"
+    },
+    {
+      "slug": "systems-thinking",
+      "label": "Systems Thinking"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "wikipedia-feedback",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Feedback"
+    },
+    {
+      "id": "wikipedia-negative-feedback",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Negative_feedback"
+    },
+    {
+      "id": "wikipedia-cybernetics",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Cybernetics"
+    },
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.cambridge.org/core/journals/philosophy-of-science/article/abs/behavior-purpose-and-teleology/73ACBBEC616CE78767088694F357D57B"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://press.princeton.edu/books/hardcover/9780691193984/feedback-systems"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.damtp.cam.ac.uk/user/gold/pdfs/teaching/old_literature/Maxwell1868.pdf"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "http://pcp.vub.ac.be/books/AshbyReqVar.pdf"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1111/jiec.13084"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://sloanreview.mit.edu/article/the-bullwhip-effect-in-supply-chains/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1126/science.162.3859.1243"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1706.03741"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2203.02155"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2212.08073"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2305.18290"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2210.03629"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2303.11366"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1710.11214"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1706.09847"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41586-024-07566-y"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2404.01413"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1038/s43247-022-00498-3"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-7/"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1029/2019RG000678"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1073/pnas.0705414105"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1126/science.abn7950"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://global-tipping-points.org/"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1038/nature08227"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1126/sciadv.adk1189"
+    },
+    {
+      "id": "26",
+      "rel": "standard",
+      "resource": "https://www.europarl.europa.eu/RegData/etudes/BRIE/2026/782651/EPRS_BRI(2026)782651_EN.pdf"
+    }
+  ]
 }

@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A distance metric is a function that quantifies how dissimilar two data points are, satisfying non-negativity, identity, symmetry and the triangle inequality. In machine learning it defines the geometry of a feature space and thereby governs nearest-neighbour search, clustering and similarity-based retrieval. Choosing or learning an appropriate metric is often as important as the model itself for tasks driven by proximity.",
+  "definition": "A distance metric is a function that assigns a non-negative real number to each pair of points in a set, subject to four axioms: zero distance only for identical points, symmetry, and the triangle inequality. In machine learning it fixes the geometry of a feature or embedding space, and so determines which items count as neighbours in classification, clustering, anomaly detection and similarity search. Metrics may be chosen by hand or learned from data.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:machine-learning",
@@ -78,8 +78,8 @@
         "label": "Statistics"
       },
       {
-        "id": "urn:ngm:class:vector-embedding",
-        "label": "Vector Embedding"
+        "id": "urn:ngm:class:embedding",
+        "label": "Embedding"
       },
       {
         "id": "urn:ngm:class:linear-algebra",
@@ -164,13 +164,17 @@
       {
         "id": "urn:ngm:class:earth-mover-distance",
         "label": "Earth Mover Distance"
+      },
+      {
+        "id": "urn:ngm:class:kullback-leibler-divergence",
+        "label": "Kullback-Leibler Divergence"
       }
     ],
     "bridgesTo": [],
     "uses": [
       {
-        "id": "urn:ngm:class:vector-embedding",
-        "label": "Vector Embedding"
+        "id": "urn:ngm:class:embedding",
+        "label": "Embedding"
       },
       {
         "id": "urn:ngm:class:linear-algebra",
@@ -187,8 +191,8 @@
     ],
     "supports": [
       {
-        "id": "urn:ngm:class:vector-embedding",
-        "label": "Vector Embedding"
+        "id": "urn:ngm:class:embedding",
+        "label": "Embedding"
       },
       {
         "id": "urn:ngm:class:vector-database",
@@ -207,7 +211,7 @@
         "label": "HNSW"
       },
       {
-        "id": "urn:ngm:class:approximate-nearest-neighbor",
+        "id": "urn:ngm:class:nearest-neighbor-search",
         "label": "Approximate Nearest Neighbor"
       }
     ],
@@ -342,6 +346,10 @@
         "label": "Computational Infrastructure"
       },
       {
+        "id": "urn:ngm:class:neural-network-architecture",
+        "label": "Neural Network Architecture"
+      },
+      {
         "id": "urn:ngm:class:optimisation-algorithm",
         "label": "Optimisation Algorithm"
       },
@@ -360,13 +368,13 @@
       {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
-      },
-      {
-        "id": "urn:ngm:class:dataset-curation",
-        "label": "Dataset Curation"
       }
     ],
     "enables": [
+      {
+        "id": "urn:ngm:class:adaptive-npcs",
+        "label": "Adaptive NPCs"
+      },
       {
         "id": "urn:ngm:class:autonomous-system",
         "label": "Autonomous Systems"
@@ -374,6 +382,10 @@
       {
         "id": "urn:ngm:class:computer-vision",
         "label": "Computer Vision"
+      },
+      {
+        "id": "urn:ngm:class:content-generation",
+        "label": "Content Generation"
       },
       {
         "id": "urn:ngm:class:deep-learning",
@@ -388,16 +400,8 @@
         "label": "Natural Language Processing"
       },
       {
-        "id": "urn:ngm:class:predictive-analytics",
-        "label": "Predictive Analytics"
-      },
-      {
-        "id": "urn:ngm:class:recommendation-system",
-        "label": "Recommendation System"
-      },
-      {
-        "id": "urn:ngm:class:bayesian-inference",
-        "label": "Bayesian Inference"
+        "id": "urn:ngm:class:personalized-experiences",
+        "label": "Personalized Experiences"
       }
     ],
     "dependsOn": [
@@ -496,6 +500,10 @@
         "label": "Association Rule Learning"
       },
       {
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
+      },
+      {
         "id": "urn:ngm:class:data-governance",
         "label": "Data Governance"
       },
@@ -518,10 +526,6 @@
       {
         "id": "urn:ngm:class:financial-modelling",
         "label": "Financial Modelling"
-      },
-      {
-        "id": "urn:ngm:class:information-theory",
-        "label": "Information Theory"
       }
     ],
     "uses": [
@@ -546,16 +550,16 @@
         "label": "Probabilistic Model"
       },
       {
+        "id": "urn:ngm:class:statistical-model",
+        "label": "Statistical Model"
+      },
+      {
         "id": "urn:ngm:class:cognitive-science",
         "label": "Cognitive Science"
       },
       {
         "id": "urn:ngm:class:hypothesis-testing",
         "label": "Hypothesis Testing"
-      },
-      {
-        "id": "urn:ngm:class:information-theory",
-        "label": "Information Theory"
       }
     ],
     "supports": [
@@ -576,6 +580,10 @@
         "label": "Causal Inference"
       },
       {
+        "id": "urn:ngm:class:statistical-process-control",
+        "label": "Statistical Process Control"
+      },
+      {
         "id": "urn:ngm:class:ai-ethics",
         "label": "AI Ethics"
       },
@@ -586,16 +594,12 @@
       {
         "id": "urn:ngm:class:ai-research",
         "label": "AI Research"
-      },
-      {
-        "id": "urn:ngm:class:ai-safety-research",
-        "label": "AI Safety Research"
       }
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -630,10 +634,6 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
       },
@@ -642,8 +642,12 @@
         "label": "Data Science"
       },
       {
-        "id": "urn:ngm:class:stochastic-processes",
-        "label": "Stochastic Processes"
+        "id": "urn:ngm:class:econometrics",
+        "label": "Econometrics"
+      },
+      {
+        "id": "urn:ngm:class:stochastic-process",
+        "label": "Stochastic Process"
       },
       {
         "id": "urn:ngm:class:ai-governance",
@@ -662,6 +666,18 @@
       "label": "Clustering"
     },
     {
+      "slug": "feature-representation",
+      "label": "Feature Representation"
+    },
+    {
+      "slug": "k-nearest-neighbours",
+      "label": "K-Nearest Neighbours"
+    },
+    {
+      "slug": "similarity-function",
+      "label": "Similarity Function"
+    },
+    {
       "slug": "spatial-index",
       "label": "Spatial Index"
     }
@@ -670,5 +686,112 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/TIT.1967.1053964"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1007/3-540-49257-7_15"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1306.0895"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1705.08039"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1805.09112"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2503.05321"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://jmlr.org/papers/v10/weinberger09a.html"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1503.03832"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1801.07698"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.mdpi.com/2073-8994/11/9/1066"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2003.08505"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2103.00020"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1807.03748"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2305.05665"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2205.13147"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1603.09320"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1702.08734"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://github.com/pgvector/pgvector/blob/v0.8.5/README.md"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1706.08500"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://proceedings.mlr.press/v81/buolamwini18a.html"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1607.06520"
+    }
+  ]
 }

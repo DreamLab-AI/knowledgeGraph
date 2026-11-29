@@ -3,8 +3,8 @@ okf_version: "0.2"
 type: Class
 title: Detailed Balance
 resource: urn:ngm:class:detailed-balance
-domain: ai
-description: Detailed balance is a condition on a Markov chain stating that, in equilibrium, the probability flux between any two states is equal in both directions. When a transition kernel satisfies detailed balance with respect to a target distribution, that distribution is a stationary distribution of the chain. It is the central design principle behind most Markov chain Monte Carlo samplers, including Met
+domain: artificial-intelligence
+description: Detailed balance is a symmetry condition on a Markov process stating that, in the stationary regime, the probability flow from any state x to any state y equals the flow from y back to x. A transition kernel that satisfies it with respect to a target distribution leaves that distribution invariant, which makes it the standard correctness criterion for reversible Markov chain Monte Carlo samplers a
 maturity: established
 quality: 0.62
 is-a:
@@ -100,9 +100,9 @@ relatedTo:
   - urn:ngm:class:spectral-gap
   - urn:ngm:class:integrated-autocorrelation-time
   - urn:ngm:class:monte-carlo-methods
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:59:51Z"}
 ---
 
 # Detailed Balance
 
-Detailed balance is a condition on a Markov chain stating that, in equilibrium, the probability flux between any two states is equal in both directions. When a transition kernel satisfies detailed balance with respect to a target distribution, that distribution is a stationary distribution of the chain. It is the central design principle behind most Markov chain Monte Carlo samplers, including Metropolis-Hastings.
+Detailed balance is a symmetry condition on a Markov process stating that, in the stationary regime, the probability flow from any state x to any state y equals the flow from y back to x. A transition kernel that satisfies it with respect to a target distribution leaves that distribution invariant, which makes it the standard correctness criterion for reversible Markov chain Monte Carlo samplers and the statistical-mechanical signature of thermodynamic equilibrium.

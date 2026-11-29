@@ -14,7 +14,7 @@ hasPart:
   - urn:ngm:class:certified-defense
 requires:
   - urn:ngm:class:security
-  - urn:ngm:class:threat-model
+  - urn:ngm:class:threat-modelling
 enables:
   - urn:ngm:class:safe-ai-deployment
 dependsOn:
@@ -40,7 +40,7 @@ standardizedBy:
   - urn:ngm:class:iso-iec-tr-24029-1-2021
 partOf:
   - urn:ngm:class:trustworthy-ai
-  - urn:ngm:class:model-robustness
+  - urn:ngm:class:robustness
 relatedTo:
   - urn:ngm:class:resilience
   - urn:ngm:class:risk

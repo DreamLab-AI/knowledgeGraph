@@ -145,8 +145,8 @@
         "label": "AI Ethics"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
+        "id": "urn:ngm:class:ai-governance",
+        "label": "AI Governance"
       }
     ],
     "requires": [
@@ -327,7 +327,12 @@
     ]
   },
   "wikilinks": [],
-  "backlinks": [],
+  "backlinks": [
+    {
+      "slug": "federal-reserve",
+      "label": "Federal Reserve"
+    }
+  ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,

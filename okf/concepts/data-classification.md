@@ -29,7 +29,7 @@ supports:
 standardizedBy:
   - urn:ngm:class:gdpr
 partOf:
-  - urn:ngm:class:data-governance-framework
+  - urn:ngm:class:data-governance
 relatedTo:
   - urn:ngm:class:data-lifecycle
   - urn:ngm:class:data-validation

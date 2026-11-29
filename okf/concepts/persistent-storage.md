@@ -11,7 +11,7 @@ is-a:
   - urn:ngm:class:data-storage
 hasPart:
   - urn:ngm:class:file-system
-  - urn:ngm:class:database-system
+  - urn:ngm:class:database
   - urn:ngm:class:cloud-storage
   - urn:ngm:class:block-storage
   - urn:ngm:class:object-storage
@@ -33,7 +33,7 @@ bridgesTo:
   - urn:ngm:class:machine-learning
   - urn:ngm:class:distributed-collaboration
 supports:
-  - urn:ngm:class:cloud-native-architecture
+  - urn:ngm:class:cloud-native
   - urn:ngm:class:microservices
   - urn:ngm:class:disaster-recovery
 relatedTo:

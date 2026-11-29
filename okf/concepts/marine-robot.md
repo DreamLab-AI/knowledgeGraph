@@ -14,7 +14,7 @@ enables:
   - urn:ngm:class:autonomous-system
 uses:
   - urn:ngm:class:sensor-fusion
-  - urn:ngm:class:slam
+  - urn:ngm:class:simultaneous-localisation-and-mapping
   - urn:ngm:class:pressure-sensor
   - urn:ngm:class:autonomous-navigation
 partOf:

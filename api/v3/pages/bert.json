@@ -4,18 +4,18 @@
   "slug": "bert",
   "public": true,
   "classIri": "urn:ngm:class:bert",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "BERT (Bidirectional Encoder Representations from Transformers) is a pre-trained deep language representation model developed by Google AI Language, published in 2018, which applies a bidirectional Transformer encoder trained with masked language modelling (MLM) and next sentence prediction (NSP) objectives on large text corpora to produce contextualised word embeddings. Unlike prior unidirectional models, BERT conditions each token on its full left and right context simultaneously, enabling a richer semantic representation that generalises across diverse NLP tasks via fine-tuning. It established the pre-train-then-fine-tune paradigm for natural language processing, achieving state-of-the-art performance across eleven NLP benchmarks upon release, including GLUE and SQuAD. Its architecture directly underpins a large family of subsequent encoder models including RoBERTa, ALBERT, DistilBERT, and multilingual mBERT.",
+  "definition": "BERT (Bidirectional Encoder Representations from Transformers) is an encoder-only language model released by Google AI Language in 2018. It is pre-trained on unlabelled text by predicting masked tokens from both left and right context, producing contextual representations that are then adapted to a specific task by fine-tuning. It set the pre-train-then-fine-tune pattern for language understanding, spawned a large family of encoder variants, and remains in wide use for classification, extraction, reranking and embedding.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:language-model",
@@ -154,16 +154,16 @@
       {
         "id": "urn:ngm:class:pretraining",
         "label": "Pre-Training"
+      },
+      {
+        "id": "urn:ngm:class:self-supervised-learning",
+        "label": "Self-Supervised Learning"
       }
     ],
     "contrastsWith": [
       {
         "id": "urn:ngm:class:gpt",
         "label": "GPT"
-      },
-      {
-        "id": "urn:ngm:class:autoregressive-model",
-        "label": "Autoregressive Language Model"
       },
       {
         "id": "urn:ngm:class:autoregressive-model",
@@ -206,16 +206,12 @@
         "label": "Self Attention"
       },
       {
-        "id": "urn:ngm:class:embeddings",
-        "label": "Embeddings"
+        "id": "urn:ngm:class:embedding",
+        "label": "Embedding"
       },
       {
         "id": "urn:ngm:class:masked-language-modelling",
         "label": "Masked Language Modelling"
-      },
-      {
-        "id": "urn:ngm:class:subword-tokenisation",
-        "label": "WordPiece Tokenisation"
       },
       {
         "id": "urn:ngm:class:subword-tokenisation",
@@ -246,7 +242,7 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:transformers",
+        "id": "urn:ngm:class:transformer-architecture",
         "label": "Hugging Face Transformers"
       },
       {
@@ -289,8 +285,8 @@
         "label": "DistilBERT"
       },
       {
-        "id": "urn:ngm:class:deberta",
-        "label": "DeBERTa"
+        "id": "urn:ngm:class:de-ber-ta",
+        "label": "De BER Ta"
       },
       {
         "id": "urn:ngm:class:squad",
@@ -485,6 +481,10 @@
         "label": "RoBERTa"
       },
       {
+        "id": "urn:ngm:class:unsupervised-learning",
+        "label": "Unsupervised Learning"
+      },
+      {
         "id": "urn:ngm:class:active-learning",
         "label": "Active Learning"
       },
@@ -503,10 +503,6 @@
       {
         "id": "urn:ngm:class:continual-learning",
         "label": "Continual Learning"
-      },
-      {
-        "id": "urn:ngm:class:data-driven-learning",
-        "label": "Data-Driven Learning"
       }
     ],
     "contrastsWith": [
@@ -561,12 +557,12 @@
         "label": "Telecollaboration"
       },
       {
-        "id": "urn:ngm:class:content-creation",
-        "label": "Content Creation"
+        "id": "urn:ngm:class:artificial-intelligence",
+        "label": "Artificial Intelligence"
       },
       {
-        "id": "urn:ngm:class:synthetic-data",
-        "label": "Synthetic Data"
+        "id": "urn:ngm:class:c2-pa",
+        "label": "C2PA"
       }
     ],
     "uses": [
@@ -591,8 +587,8 @@
         "label": "Self-Supervised Learning"
       },
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:maximum-likelihood-estimation",
+        "label": "Maximum Likelihood Estimation"
       },
       {
         "id": "urn:ngm:class:bayesian-inference",
@@ -639,8 +635,8 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -703,6 +699,14 @@
       "label": "Attention Weight"
     },
     {
+      "slug": "bertscore",
+      "label": "BERTScore"
+    },
+    {
+      "slug": "bi-encoder",
+      "label": "Bi-Encoder"
+    },
+    {
       "slug": "colbert",
       "label": "ColBERT"
     },
@@ -719,12 +723,24 @@
       "label": "Cross-Encoder Reranking"
     },
     {
+      "slug": "cross-encoder",
+      "label": "Cross-Encoder"
+    },
+    {
+      "slug": "cross-lingual-transfer",
+      "label": "Cross-Lingual Transfer"
+    },
+    {
       "slug": "glue-benchmark",
       "label": "GLUE Benchmark"
     },
     {
       "slug": "language-modeling",
       "label": "Language Modeling"
+    },
+    {
+      "slug": "ms-marco",
+      "label": "MS MARCO"
     },
     {
       "slug": "ms-phi-models",
@@ -735,20 +751,44 @@
       "label": "Named Entity Recognition"
     },
     {
+      "slug": "neural-information-retrieval",
+      "label": "Neural Information Retrieval"
+    },
+    {
+      "slug": "splade",
+      "label": "SPLADE"
+    },
+    {
+      "slug": "semantic-role-labelling",
+      "label": "Semantic Role Labelling"
+    },
+    {
       "slug": "semantic-search",
       "label": "Semantic Search"
     },
     {
-      "slug": "transformer",
-      "label": "Transformer"
+      "slug": "sentence-transformers",
+      "label": "Sentence Transformers"
     },
     {
-      "slug": "transformers",
-      "label": "Transformers"
+      "slug": "trec-deep-learning-track",
+      "label": "TREC Deep Learning Track"
     },
     {
-      "slug": "variational-autoencoders",
-      "label": "Variational Autoencoders"
+      "slug": "transformer-architecture",
+      "label": "Transformer Architecture"
+    },
+    {
+      "slug": "variational-autoencoder",
+      "label": "Variational Autoencoder"
+    },
+    {
+      "slug": "word-sense-disambiguation",
+      "label": "Word Sense Disambiguation"
+    },
+    {
+      "slug": "word2vec",
+      "label": "Word2Vec"
     },
     {
       "slug": "fast-ai",
@@ -759,5 +799,207 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1802.05365"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://cdn.openai.com/research-covers/language-unsupervised/language_understanding_paper.pdf"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1706.03762"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1810.04805"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://github.com/google-research/bert"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://blog.google/products-and-platforms/products/search/search-language-understanding-bert/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2002.12327"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1907.11692"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1909.11942"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2003.10555"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1907.10529"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2006.03654"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1910.01108"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1909.10351"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2004.02984"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://github.com/google-research/bert/blob/master/multilingual.md"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1911.02116"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1901.08746"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1903.10676"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1904.05342"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1908.10063"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2010.02559"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1908.10084"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2004.04906"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2005.11401"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2210.07316"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1909.03193"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1804.07461"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1905.00537"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1606.05250"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1806.03822"
+    },
+    {
+      "id": "32",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1906.02243"
+    },
+    {
+      "id": "33",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2412.13663"
+    },
+    {
+      "id": "34",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/2025.ijcnlp-long.164/"
+    },
+    {
+      "id": "35",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2502.19587"
+    },
+    {
+      "id": "36",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2503.05500"
+    },
+    {
+      "id": "37",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2509.06888"
+    },
+    {
+      "id": "38",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/2026.lrec-1.818.pdf"
+    },
+    {
+      "id": "39",
+      "rel": "reference",
+      "resource": "https://arxiv.org/pdf/2609.01379"
+    },
+    {
+      "id": "40",
+      "rel": "reference",
+      "resource": "https://huggingface.co/docs/transformers/model_doc/bert"
+    }
+  ]
 }

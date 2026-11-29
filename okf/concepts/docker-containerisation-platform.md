@@ -22,15 +22,13 @@ enables:
   - urn:ngm:class:cloud-native-applications
   - urn:ngm:class:continuous-integration
   - urn:ngm:class:machine-learning-discipline-infrastructure
-  - urn:ngm:class:microservices-architecture
+  - urn:ngm:class:microservices
   - urn:ngm:class:devops
-  - urn:ngm:class:continuous-integration
 dependsOn:
   - urn:ngm:class:open-source-software
   - urn:ngm:class:cloud-platform
 contrastsWith:
   - urn:ngm:class:virtual-machine
-  - urn:ngm:class:serverless-architecture
   - urn:ngm:class:serverless-architecture
 bridgesTo:
   - urn:ngm:class:federated-learning

@@ -26,7 +26,7 @@ contrastsWith:
   - urn:ngm:class:data-parallelism
   - urn:ngm:class:pipeline-parallelism
 bridgesTo:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:infrastructure
 uses:
   - urn:ngm:class:nvlink

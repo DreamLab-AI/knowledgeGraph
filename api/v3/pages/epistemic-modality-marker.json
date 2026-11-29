@@ -4,18 +4,18 @@
   "slug": "epistemic-modality-marker",
   "public": true,
   "classIri": "urn:ngm:class:epistemic-modality-marker",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "An Epistemic Modality Marker is a lexical or grammatical element \u2014 such as the modal verbs may, might, could and must, or hedges like perhaps and possibly \u2014 that encodes a speaker's degree of certainty or commitment toward a proposition. Detecting and generating such markers is central to hedge detection, uncertainty-aware natural language processing and calibrated dialogue systems.",
+  "definition": "An epistemic modality marker is a word, phrase or grammatical form that signals how certain a speaker or writer is about a proposition, or what kind of evidence supports it. English examples include the modal verbs may, might, could and must, adverbs such as perhaps and probably, and verbs such as seem and suggest. In computational linguistics the markers are detected as hedge cues and, more recently, studied as the vocabulary through which language models express confidence.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:natural-language-processing",
@@ -84,8 +84,8 @@
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:dialogue-systems",
-        "label": "Dialogue Systems"
+        "id": "urn:ngm:class:dialogue-system",
+        "label": "Dialogue System"
       },
       {
         "id": "urn:ngm:class:hedge-detection",
@@ -169,8 +169,8 @@
     "bridgesTo": [],
     "uses": [
       {
-        "id": "urn:ngm:class:conditional-random-fields",
-        "label": "Conditional Random Fields"
+        "id": "urn:ngm:class:conditional-random-field",
+        "label": "Conditional Random Field"
       },
       {
         "id": "urn:ngm:class:transformer-architecture",
@@ -181,8 +181,8 @@
         "label": "Attention Mechanism"
       },
       {
-        "id": "urn:ngm:class:word-embeddings",
-        "label": "Word Embeddings"
+        "id": "urn:ngm:class:word-embedding",
+        "label": "Word Embedding"
       },
       {
         "id": "urn:ngm:class:corpus-linguistics",
@@ -228,10 +228,6 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:computational-linguistics",
-        "label": "Computational Linguistics"
-      },
-      {
         "id": "urn:ngm:class:large-language-model",
         "label": "Large Language Model"
       },
@@ -240,8 +236,8 @@
         "label": "Uncertainty Quantification"
       },
       {
-        "id": "urn:ngm:class:dialogue-systems",
-        "label": "Dialogue Systems"
+        "id": "urn:ngm:class:dialogue-system",
+        "label": "Dialogue System"
       },
       {
         "id": "urn:ngm:class:named-entity-recognition",
@@ -295,16 +291,16 @@
   "inheritedRelations": {
     "hasPart": [
       {
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
+      },
+      {
         "id": "urn:ngm:class:coreference-resolution",
         "label": "Coreference Resolution"
       },
       {
         "id": "urn:ngm:class:machine-translation",
         "label": "Machine Translation"
-      },
-      {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
       },
       {
         "id": "urn:ngm:class:text-classification",
@@ -421,8 +417,8 @@
         "label": "Pre Trained Language Model"
       },
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
         "id": "urn:ngm:class:word-embedding",
@@ -483,8 +479,8 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:knowledge-graphs",
-        "label": "Knowledge Graphs"
+        "id": "urn:ngm:class:knowledge-graph",
+        "label": "Knowledge Graph"
       },
       {
         "id": "urn:ngm:class:multimodal-ai-architecture-ai",
@@ -545,8 +541,8 @@
         "label": "Statistical Language Model"
       },
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:bayesian-inference",
+        "label": "Bayesian Inference"
       }
     ],
     "supports": [
@@ -563,12 +559,8 @@
         "label": "Knowledge Graph"
       },
       {
-        "id": "urn:ngm:class:sequence-to-sequence-model",
-        "label": "Sequence-to-Sequence Model"
-      },
-      {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
+        "id": "urn:ngm:class:sequence-to-sequence-learning",
+        "label": "Sequence To Sequence Learning"
       },
       {
         "id": "urn:ngm:class:text-mining",
@@ -581,6 +573,10 @@
       {
         "id": "urn:ngm:class:decision-support",
         "label": "Decision Support"
+      },
+      {
+        "id": "urn:ngm:class:intelligent-automation",
+        "label": "Intelligent Automation"
       }
     ],
     "standardizedBy": [
@@ -593,8 +589,8 @@
         "label": "Universal Dependencies"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -621,10 +617,6 @@
         "label": "Machine Translation"
       },
       {
-        "id": "urn:ngm:class:artificial-intelligence",
-        "label": "Artificial Intelligence"
-      },
-      {
         "id": "urn:ngm:class:cognitive-science",
         "label": "Cognitive Science"
       },
@@ -645,8 +637,12 @@
         "label": "Knowledge Graph"
       },
       {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
+        "id": "urn:ngm:class:psycholinguistics",
+        "label": "Psycholinguistics"
+      },
+      {
+        "id": "urn:ngm:class:representation-learning",
+        "label": "Representation Learning"
       }
     ]
   },
@@ -660,10 +656,106 @@
       "label": "Natural Language Processing"
     }
   ],
-  "backlinks": [],
+  "backlinks": [
+    {
+      "slug": "semantic-role-labelling",
+      "label": "Semantic Role Labelling"
+    },
+    {
+      "slug": "word-sense-disambiguation",
+      "label": "Word Sense Disambiguation"
+    }
+  ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://plato.stanford.edu/entries/modality-varieties/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://academic.oup.com/jos/article/28/4/451/1730985"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://link.springer.com/article/10.1007/BF00262952"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://link.springer.com/article/10.1186/1471-2105-9-S11-S9"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/W10-3001/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/J12-2004/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://bmcbioinformatics.biomedcentral.com/articles/10.1186/1471-2105-12-393"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://link.springer.com/article/10.1007/s10579-009-9089-9"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/2023.emnlp-main.335/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/6733cf15e10e2cd1d59af033c3bb8507-Abstract-Conference.html"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/2024.emnlp-main.443/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2405.00623"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/pdf/2410.20774"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2507.06306"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2509.24202v1"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2511.22402"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/2025.uncertainlp-main.0/"
+    }
+  ]
 }

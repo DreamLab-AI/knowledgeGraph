@@ -35,6 +35,10 @@
       {
         "id": "urn:ngm:class:description-logic",
         "label": "Description Logic"
+      },
+      {
+        "id": "urn:ngm:class:world-wide-web-consortium",
+        "label": "World Wide Web Consortium"
       }
     ],
     "enables": [
@@ -125,6 +129,10 @@
       {
         "id": "urn:ngm:class:owl-2-web-ontology-language",
         "label": "OWL 2 Web Ontology Language"
+      },
+      {
+        "id": "urn:ngm:class:technical-standard",
+        "label": "Technical Standard"
       }
     ]
   },
@@ -405,7 +413,16 @@
       }
     ]
   },
-  "wikilinks": [],
+  "wikilinks": [
+    {
+      "slug": "w-3-c",
+      "label": "W3C"
+    },
+    {
+      "slug": "technical-standard",
+      "label": "Technical Standard"
+    }
+  ],
   "backlinks": [
     {
       "slug": "classification-rules",
@@ -416,6 +433,18 @@
       "label": "Description Logic"
     },
     {
+      "slug": "domain-ontology",
+      "label": "Domain Ontology"
+    },
+    {
+      "slug": "domain",
+      "label": "Domain"
+    },
+    {
+      "slug": "graph-database",
+      "label": "Graph Database"
+    },
+    {
       "slug": "knowledge-graphing",
       "label": "Knowledge Graphing"
     },
@@ -424,8 +453,8 @@
       "label": "Metadata Management"
     },
     {
-      "slug": "metadata-management",
-      "label": "Metadata Management"
+      "slug": "metaverse-ontology-schema",
+      "label": "Metaverse Ontology Schema"
     },
     {
       "slug": "owl-2-web-ontology-language",

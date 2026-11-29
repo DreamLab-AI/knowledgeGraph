@@ -10,11 +10,11 @@ quality: 0.8
 is-a:
   - urn:ngm:class:ai-technique
 enables:
-  - urn:ngm:class:edge-ai-system
+  - urn:ngm:class:edge-ai
   - urn:ngm:class:tiny-ml
   - urn:ngm:class:latency-aware-edge-ai
 uses:
-  - urn:ngm:class:neural-network-quantisation
+  - urn:ngm:class:quantisation
   - urn:ngm:class:knowledge-distillation
   - urn:ngm:class:quantisation
 partOf:

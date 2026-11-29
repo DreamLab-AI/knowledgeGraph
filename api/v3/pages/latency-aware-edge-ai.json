@@ -66,8 +66,8 @@
         "label": "Deep Learning"
       },
       {
-        "id": "urn:ngm:class:edge-ai-accelerators",
-        "label": "Edge AI Accelerators"
+        "id": "urn:ngm:class:edge-ai-accelerator",
+        "label": "Edge AI Accelerator"
       }
     ],
     "supports": [],
@@ -75,8 +75,8 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:edge-ai-system",
-        "label": "Edge AI System"
+        "id": "urn:ngm:class:edge-ai",
+        "label": "Edge AI"
       },
       {
         "id": "urn:ngm:class:bandwidth-adaptation",
@@ -207,8 +207,8 @@
         "label": "Cloud Computing"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:orchestration",
@@ -307,6 +307,10 @@
       {
         "id": "urn:ngm:class:serverless-architecture",
         "label": "Serverless Computing"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -357,8 +361,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [

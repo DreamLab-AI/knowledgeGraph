@@ -14,7 +14,6 @@ requires:
   - urn:ngm:class:ar-display-device
   - urn:ngm:class:computer-vision
   - urn:ngm:class:spatial-mapping
-  - urn:ngm:class:ar-display-devices
 enables:
   - urn:ngm:class:interactive-learning
   - urn:ngm:class:enhanced-visualization

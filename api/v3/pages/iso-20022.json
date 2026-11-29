@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "ISO 20022 is the international standard for financial services messaging, providing a universal methodology that decouples business concepts from syntax through a central repository of business components, message definitions, and multi-syntax encoding rules covering XML, ASN.1, and JSON. Published by the International Organisation for Standardisation and maintained by ISO Technical Committee 68, the standard spans payments (credit transfers, direct debits), securities settlement and clearing, trade finance, and foreign exchange, replacing legacy formats such as SWIFT MT and CHIPS. Its rich, structured data model carries full remittance information, Legal Entity Identifiers, purpose codes, and beneficiary details that legacy formats cannot accommodate, enabling straight-through processing, automated reconciliation, and enhanced regulatory reporting. Major financial market infrastructures worldwide \u2014 including TARGET2, CHAPS, Fedwire, and the SWIFT network \u2014 have migrated or are actively migrating to ISO 20022, making it the convergence standard for the global payments landscape.",
+  "definition": "ISO 20022 is the international standard for financial services messaging, produced by ISO Technical Committee 68. It defines a syntax-independent modelling methodology, a central repository of business concepts and message definitions, and rules for deriving XML and ASN.1 schemas from those models. It underpins payments, securities, trade and foreign exchange messaging, and has replaced the older SWIFT MT formats on most major high-value payment systems and on cross-border bank-to-bank payments.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:interoperability-standard",
@@ -68,17 +68,9 @@
       {
         "id": "urn:ngm:class:data-model",
         "label": "Data Model"
-      },
-      {
-        "id": "urn:ngm:class:business-process-management",
-        "label": "Business Process Model"
       }
     ],
     "contrastsWith": [
-      {
-        "id": "urn:ngm:class:swift-messaging",
-        "label": "SWIFT MT"
-      },
       {
         "id": "urn:ngm:class:swift-messaging",
         "label": "SWIFT MT"
@@ -90,8 +82,8 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       },
       {
         "id": "urn:ngm:class:open-banking",
@@ -119,10 +111,6 @@
       {
         "id": "urn:ngm:class:securities-settlement",
         "label": "Securities Settlement"
-      },
-      {
-        "id": "urn:ngm:class:instant-settlement",
-        "label": "Instant Payments"
       }
     ],
     "standardizedBy": [
@@ -228,12 +216,24 @@
   "inheritedRelations": {
     "hasPart": [
       {
+        "id": "urn:ngm:class:api-specification",
+        "label": "API Specification"
+      },
+      {
+        "id": "urn:ngm:class:data-format-standard",
+        "label": "Data Format Specification"
+      },
+      {
         "id": "urn:ngm:class:gl-tf",
         "label": "glTF"
       },
       {
         "id": "urn:ngm:class:open-xr",
         "label": "OpenXR"
+      },
+      {
+        "id": "urn:ngm:class:standards-conformance-testing",
+        "label": "Conformance Testing"
       },
       {
         "id": "urn:ngm:class:universal-scene-description",
@@ -246,24 +246,20 @@
       {
         "id": "urn:ngm:class:standards-conformance",
         "label": "Conformance Clause"
-      },
-      {
-        "id": "urn:ngm:class:test-method",
-        "label": "Test Method"
-      },
-      {
-        "id": "urn:ngm:class:ai-regulation",
-        "label": "AI Regulation"
-      },
-      {
-        "id": "urn:ngm:class:compliance-framework",
-        "label": "Compliance Framework"
       }
     ],
     "requires": [
       {
+        "id": "urn:ngm:class:governance",
+        "label": "Governance"
+      },
+      {
         "id": "urn:ngm:class:protocol-specification",
         "label": "Protocol Specification"
+      },
+      {
+        "id": "urn:ngm:class:standards-body",
+        "label": "Standards Body"
       },
       {
         "id": "urn:ngm:class:standards-conformance-testing",
@@ -278,20 +274,12 @@
         "label": "Governance Framework"
       },
       {
+        "id": "urn:ngm:class:reference-implementation",
+        "label": "Reference Implementation"
+      },
+      {
         "id": "urn:ngm:class:data-centre",
         "label": "Data Center"
-      },
-      {
-        "id": "urn:ngm:class:hardware",
-        "label": "Hardware"
-      },
-      {
-        "id": "urn:ngm:class:operating-system",
-        "label": "Operating System"
-      },
-      {
-        "id": "urn:ngm:class:computational-infrastructure",
-        "label": "Computational Infrastructure"
       }
     ],
     "enables": [
@@ -304,28 +292,28 @@
         "label": "Cross-Platform Compatibility"
       },
       {
-        "id": "urn:ngm:class:compliance",
-        "label": "Compliance"
+        "id": "urn:ngm:class:data-exchange",
+        "label": "Data Exchange"
+      },
+      {
+        "id": "urn:ngm:class:federated-system",
+        "label": "Federated Systems"
       },
       {
         "id": "urn:ngm:class:interoperability",
         "label": "Interoperability"
       },
       {
-        "id": "urn:ngm:class:market-access",
-        "label": "Market Access"
+        "id": "urn:ngm:class:open-ecosystem",
+        "label": "Open Ecosystem"
       },
       {
-        "id": "urn:ngm:class:quality-assurance",
-        "label": "Quality Assurance"
+        "id": "urn:ngm:class:compliance",
+        "label": "Compliance"
       },
       {
-        "id": "urn:ngm:class:safety",
-        "label": "Safety"
-      },
-      {
-        "id": "urn:ngm:class:compliance-verification",
-        "label": "Compliance Verification"
+        "id": "urn:ngm:class:cross-platform-interoperability",
+        "label": "Cross-Platform Interoperability"
       }
     ],
     "dependsOn": [
@@ -348,6 +336,10 @@
     ],
     "implements": [
       {
+        "id": "urn:ngm:class:communication-protocol",
+        "label": "Communication Protocol"
+      },
+      {
         "id": "urn:ngm:class:khronos-group",
         "label": "Khronos Group"
       },
@@ -356,8 +348,16 @@
         "label": "Metaverse Standards Forum"
       },
       {
-        "id": "urn:ngm:class:best-practices",
-        "label": "Best Practices"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
+      },
+      {
+        "id": "urn:ngm:class:semantic-web",
+        "label": "Semantic Web"
+      },
+      {
+        "id": "urn:ngm:class:best-practice",
+        "label": "Best Practice"
       },
       {
         "id": "urn:ngm:class:specification",
@@ -369,6 +369,14 @@
       }
     ],
     "contrastsWith": [
+      {
+        "id": "urn:ngm:class:proprietary-protocol",
+        "label": "Proprietary Protocol"
+      },
+      {
+        "id": "urn:ngm:class:vendor-lock-in",
+        "label": "Vendor Lock-in"
+      },
       {
         "id": "urn:ngm:class:de-facto-standard",
         "label": "De Facto Standard"
@@ -392,12 +400,24 @@
     ],
     "bridgesTo": [
       {
+        "id": "urn:ngm:class:ai-model-interoperability",
+        "label": "AI Model Interoperability"
+      },
+      {
+        "id": "urn:ngm:class:cross-chain-communication",
+        "label": "Cross-Chain Communication"
+      },
+      {
         "id": "urn:ngm:class:data-governance",
         "label": "Data Governance"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
+      },
+      {
+        "id": "urn:ngm:class:spatial-computing",
+        "label": "Spatial Computing"
       },
       {
         "id": "urn:ngm:class:communication-protocol",
@@ -408,20 +428,8 @@
         "label": "Data Format"
       },
       {
-        "id": "urn:ngm:class:security-protocol",
-        "label": "Security Protocol"
-      },
-      {
-        "id": "urn:ngm:class:data",
-        "label": "Data"
-      },
-      {
         "id": "urn:ngm:class:governance",
         "label": "Governance"
-      },
-      {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
       }
     ],
     "uses": [
@@ -432,6 +440,18 @@
       {
         "id": "urn:ngm:class:data-format-standard",
         "label": "Data Format Standard"
+      },
+      {
+        "id": "urn:ngm:class:ontology",
+        "label": "Ontology"
+      },
+      {
+        "id": "urn:ngm:class:schema-definition",
+        "label": "Schema Definition"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       },
       {
         "id": "urn:ngm:class:markdown",
@@ -452,8 +472,20 @@
         "label": "Augmented Reality"
       },
       {
+        "id": "urn:ngm:class:digital-identity",
+        "label": "Digital Identity"
+      },
+      {
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
+      },
+      {
         "id": "urn:ngm:class:metaverse",
         "label": "Metaverse"
+      },
+      {
+        "id": "urn:ngm:class:network-protocol",
+        "label": "Network Protocols"
       },
       {
         "id": "urn:ngm:class:virtual-reality",
@@ -466,29 +498,9 @@
       {
         "id": "urn:ngm:class:procurement",
         "label": "Procurement"
-      },
-      {
-        "id": "urn:ngm:class:regulatory-compliance",
-        "label": "Regulatory Compliance"
-      },
-      {
-        "id": "urn:ngm:class:fault-tolerance",
-        "label": "Fault Tolerance"
-      },
-      {
-        "id": "urn:ngm:class:high-availability",
-        "label": "High Availability"
       }
     ],
     "standardizedBy": [
-      {
-        "id": "urn:ngm:class:khronos-group",
-        "label": "Khronos Group"
-      },
-      {
-        "id": "urn:ngm:class:world-wide-web-consortium",
-        "label": "World Wide Web Consortium"
-      },
       {
         "id": "urn:ngm:class:ieee",
         "label": "IEEE"
@@ -498,60 +510,68 @@
         "label": "IETF"
       },
       {
+        "id": "urn:ngm:class:khronos-group",
+        "label": "Khronos Group"
+      },
+      {
+        "id": "urn:ngm:class:world-wide-web-consortium",
+        "label": "World Wide Web Consortium"
+      },
+      {
+        "id": "urn:ngm:class:3-d-asset-standard",
+        "label": "3D Asset Standard"
+      },
+      {
+        "id": "urn:ngm:class:ieee-standards-association",
+        "label": "IEEE Standards Association"
+      },
+      {
+        "id": "urn:ngm:class:interoperability-standard",
+        "label": "Interoperability Standard"
+      },
+      {
         "id": "urn:ngm:class:iso-iec",
         "label": "ISO/IEC"
-      },
-      {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
-      },
-      {
-        "id": "urn:ngm:class:standards",
-        "label": "Standards"
-      },
-      {
-        "id": "urn:ngm:class:data-governance",
-        "label": "Data Governance"
       }
     ],
     "partOf": [
       {
-        "id": "urn:ngm:class:open-standards",
+        "id": "urn:ngm:class:open-standard",
         "label": "Open Standards Ecosystem"
       }
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:api",
+        "label": "API"
+      },
+      {
+        "id": "urn:ngm:class:data-portability",
+        "label": "Data Portability"
+      },
+      {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
+      },
+      {
+        "id": "urn:ngm:class:middleware",
+        "label": "Middleware"
       },
       {
         "id": "urn:ngm:class:spatial-computing",
         "label": "Spatial Computing"
       },
       {
-        "id": "urn:ngm:class:open-standard",
-        "label": "Open Standard"
+        "id": "urn:ngm:class:standards",
+        "label": "Standards"
       },
       {
-        "id": "urn:ngm:class:protocol",
-        "label": "Protocol"
+        "id": "urn:ngm:class:3-d-file-format",
+        "label": "3D File Format"
       },
       {
-        "id": "urn:ngm:class:compliance-monitoring",
-        "label": "Compliance Monitoring"
-      },
-      {
-        "id": "urn:ngm:class:data-governance",
-        "label": "Data Governance"
-      },
-      {
-        "id": "urn:ngm:class:software-engineering",
-        "label": "Software Engineering"
-      },
-      {
-        "id": "urn:ngm:class:standardisation",
-        "label": "Standardisation"
+        "id": "urn:ngm:class:metaverse-standards-forum",
+        "label": "Metaverse Standards Forum"
       }
     ]
   },
@@ -594,5 +614,67 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://www.iso20022.org/about-iso-20022"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://www.iso20022.org/frequently-asked-questions"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.iso20022.org/registration-authority"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://www.iso20022.org/sites/default/files/media/file/ISO_20022_Generation_of_JSON_Schema_Draft_2020_12_for_ISO_20022_2013_10June2025.pdf"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.iso20022.org/sites/default/files/media/file/ISO_20022_and_Web_APIs_An_Implementation_Best_Practices_White_Paper_10June2025.pdf"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.statestreet.com/gb/en/insights/client-guide-to-iso-20022"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.frbservices.org/wp-content/uploads/fedwire-iso-timeline-high-level.pdf"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.analystengineering.com/articles/rtgs-iso-20022"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.swift.com/standards/iso-20022/iso-20022-financial-institutions-focus-payments-instructions"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.swift.com/insights/newsletters/iso-20022-bytes-payments-journey-continues"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.swift.com/insights/news/iso-20022-milestone-november-2026-unstructured-addresses-be-removed"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.swift.com/swift-resource/252463/download"
+    }
+  ]
 }

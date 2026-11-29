@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "ParticleFilter denotes a class of Sequential Monte Carlo (SMC) algorithms that approximate the posterior probability distribution bel(x_t) = p(x_t | z_{1:t}, u_{1:t}) over the hidden state x_t of a stochastic dynamical system by maintaining a weighted empirical measure {(x_t^(i), w_t^(i))}_{i...",
+  "definition": "A particle filter is a sequential Monte Carlo algorithm that estimates the changing state of a dynamical system by representing its probability distribution with a cloud of weighted random samples, called particles. Each particle is moved by a model of the system's dynamics, reweighted by how well it explains new observations, and periodically resampled. Because it needs neither linear dynamics nor Gaussian noise, it handles nonlinear, multimodal problems such as robot localisation and target tracking.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-technique",
@@ -76,10 +76,6 @@
         "label": "Particle Set"
       },
       {
-        "id": "urn:ngm:class:importance-sampling",
-        "label": "Importance Weight"
-      },
-      {
         "id": "urn:ngm:class:resampling-scheme",
         "label": "Resampling Scheme"
       }
@@ -108,7 +104,7 @@
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:slam",
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
         "label": "FastSLAM"
       },
       {
@@ -128,16 +124,8 @@
         "label": "Monte Carlo Localization"
       },
       {
-        "id": "urn:ngm:class:slam",
-        "label": "FastSLAM"
-      },
-      {
         "id": "urn:ngm:class:kidnapped-robot-recovery",
         "label": "Kidnapped Robot Recovery"
-      },
-      {
-        "id": "urn:ngm:class:target-tracking",
-        "label": "Multi-Target Tracking"
       }
     ],
     "dependsOn": [
@@ -176,10 +164,6 @@
         "label": "Sampling Importance Resampling"
       },
       {
-        "id": "urn:ngm:class:importance-sampling",
-        "label": "Sampling Importance Resampling"
-      },
-      {
         "id": "urn:ngm:class:sequential-importance-sampling",
         "label": "Sequential Importance Sampling"
       },
@@ -194,10 +178,6 @@
       {
         "id": "urn:ngm:class:mcmc-move-step",
         "label": "MCMC Move Step"
-      },
-      {
-        "id": "urn:ngm:class:sampling",
-        "label": "KLD-Sampling"
       }
     ],
     "contrastsWith": [
@@ -230,7 +210,7 @@
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:imu",
+        "id": "urn:ngm:class:inertial-measurement-unit",
         "label": "IMU"
       },
       {
@@ -254,8 +234,8 @@
         "label": "Sensor Fusion"
       },
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
       }
     ],
     "supports": [
@@ -503,8 +483,8 @@
         "label": "Sensor Fusion"
       },
       {
-        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
-        "label": "Simultaneous Localisation and Mapping"
+        "id": "urn:ngm:class:uncertainty-quantification",
+        "label": "Uncertainty Quantification"
       }
     ],
     "dependsOn": [
@@ -513,16 +493,16 @@
         "label": "Dynamic Bayesian Networks"
       },
       {
-        "id": "urn:ngm:class:hidden-markov-models",
-        "label": "Hidden Markov Models"
+        "id": "urn:ngm:class:hidden-markov-model",
+        "label": "Hidden Markov Model"
       },
       {
         "id": "urn:ngm:class:measure-theory",
         "label": "Measure Theory"
       },
       {
-        "id": "urn:ngm:class:stochastic-processes",
-        "label": "Stochastic Processes"
+        "id": "urn:ngm:class:stochastic-process",
+        "label": "Stochastic Process"
       },
       {
         "id": "urn:ngm:class:conditional-probability",
@@ -745,10 +725,6 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
       },
@@ -771,6 +747,10 @@
       {
         "id": "urn:ngm:class:smoothing-and-mapping",
         "label": "Smoothing And Mapping"
+      },
+      {
+        "id": "urn:ngm:class:variational-inference",
+        "label": "Variational Inference"
       }
     ]
   },
@@ -832,7 +812,7 @@
       "label": "Importance Weight"
     },
     {
-      "slug": "imu",
+      "slug": "inertial-measurement-unit",
       "label": "IMU"
     },
     {
@@ -844,7 +824,7 @@
       "label": "Kidnapped Robot Recovery"
     },
     {
-      "slug": "kld-sampling",
+      "slug": "sampling",
       "label": "KLD-Sampling"
     },
     {
@@ -1068,7 +1048,7 @@
       "label": "Simulation"
     },
     {
-      "slug": "slam",
+      "slug": "simultaneous-localisation-and-mapping",
       "label": "SLAM"
     },
     {
@@ -1108,11 +1088,137 @@
     {
       "slug": "sequential-monte-carlo",
       "label": "Sequential Monte Carlo"
+    },
+    {
+      "slug": "tracking",
+      "label": "Tracking"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1049/ip-f-2.1993.0015"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/78.978374"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://mitpress.mit.edu/9780262201629/probabilistic-robotics/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1080/10618600.1996.10474692"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1023/A:1008935410038"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1080/01621459.1999.10474153"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1111/1467-9868.00280"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1214/193940307000000518"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1111/j.1467-9868.2009.00736.x"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.aaai.org/Papers/AAAI/1999/AAAI99-050.pdf"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://docs.nav2.org/jazzy/configuration_and_development/configuration_guide/others/configuring_amcl/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.aaai.org/Papers/AAAI/2002/AAAI02-089.pdf"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/TRO.2006.889486"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1023/A:1008078328650"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1175/2009MWR2835.1"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1175/MWR-D-15-0163.1"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1029/94JC00572"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1805.11122"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1805.08975"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2102.07850"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2302.09639"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2507.15716"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://www-dev.ics.uci.edu/~sudderth/papers/neurips24differentiableParticleSmoother.pdf"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2106.10314"
+    }
+  ]
 }

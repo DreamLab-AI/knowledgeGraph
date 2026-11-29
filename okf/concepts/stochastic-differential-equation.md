@@ -20,7 +20,7 @@ requires:
 enables:
   - urn:ngm:class:markov-chain-monte-carlo
   - urn:ngm:class:stochastic-gradient-descent
-  - urn:ngm:class:diffusion-models
+  - urn:ngm:class:diffusion-model
   - urn:ngm:class:score-based-generative-model
   - urn:ngm:class:langevin-dynamics
 dependsOn:
@@ -38,7 +38,7 @@ uses:
   - urn:ngm:class:numerical-methods
   - urn:ngm:class:stratonovich-calculus
 partOf:
-  - urn:ngm:class:stochastic-processes
+  - urn:ngm:class:stochastic-process
 relatedTo:
   - urn:ngm:class:dynamical-systems
   - urn:ngm:class:markov-processes

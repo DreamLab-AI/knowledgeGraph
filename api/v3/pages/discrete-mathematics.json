@@ -156,7 +156,16 @@
     ]
   },
   "wikilinks": [],
-  "backlinks": [],
+  "backlinks": [
+    {
+      "slug": "mathematics",
+      "label": "Mathematics"
+    },
+    {
+      "slug": "siam",
+      "label": "SIAM"
+    }
+  ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,

@@ -3,8 +3,8 @@ okf_version: "0.2"
 type: Class
 title: AI Art Generation
 resource: urn:ngm:class:ai-art-generation
-domain: ai
-description: AI Art Generation is the production of visual artwork by generative models, most commonly text-to-image diffusion systems that synthesize images from natural-language prompts. Outputs can be steered through prompting, fine-tuning, and lightweight adapters such as LoRA or DreamBooth that teach a model new subjects or styles. It has reshaped creative workflows in illustration, concept art, and desig
+domain: artificial-intelligence
+description: AI Art Generation is the production of images and other visual artwork by trained generative models, most commonly text-to-image diffusion and flow-matching systems that turn a natural-language prompt, and optionally reference images or spatial controls, into a finished picture. It differs from earlier computer art in that the visual style is learned statistically from very large image collections
 maturity: established
 quality: 0.89
 is-a:
@@ -13,17 +13,15 @@ is-a:
   - urn:ngm:class:image-generation
 hasPart:
   - urn:ngm:class:diffusion-model
-  - urn:ngm:class:gan
+  - urn:ngm:class:generative-adversarial-network
   - urn:ngm:class:image-synthesis
   - urn:ngm:class:style-transfer
   - urn:ngm:class:image-editing
   - urn:ngm:class:variational-autoencoder
-  - urn:ngm:class:diffusion-models
   - urn:ngm:class:super-resolution
 requires:
   - urn:ngm:class:training-data
   - urn:ngm:class:gpu-compute
-  - urn:ngm:class:latent-space
   - urn:ngm:class:latent-space
   - urn:ngm:class:large-scale-datasets
   - urn:ngm:class:natural-language-processing
@@ -35,7 +33,7 @@ enables:
   - urn:ngm:class:gan-virtual-landscape-art
 dependsOn:
   - urn:ngm:class:neural-network
-  - urn:ngm:class:transformer
+  - urn:ngm:class:transformer-architecture
   - urn:ngm:class:u-net
   - urn:ngm:class:vision-transformer
   - urn:ngm:class:clip
@@ -50,7 +48,7 @@ contrastsWith:
   - urn:ngm:class:gdpr
   - urn:ngm:class:explainable-ai
 uses:
-  - urn:ngm:class:transformer
+  - urn:ngm:class:transformer-architecture
   - urn:ngm:class:u-net
   - urn:ngm:class:natural-language-processing
   - urn:ngm:class:clip
@@ -65,6 +63,8 @@ uses:
   - urn:ngm:class:image-classification
   - urn:ngm:class:image-and-video-restoration
   - urn:ngm:class:creative-expression
+  - urn:ngm:class:lora
+  - urn:ngm:class:control-net
 supports:
   - urn:ngm:class:digital-asset
   - urn:ngm:class:nft
@@ -94,9 +94,9 @@ relatedTo:
   - urn:ngm:class:image-preprocessing
   - urn:ngm:class:diffusion-transformer
   - urn:ngm:class:gan-virtual-landscape-art
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:00:54Z"}
 ---
 
 # AI Art Generation
 
-AI Art Generation is the production of visual artwork by generative models, most commonly text-to-image diffusion systems that synthesize images from natural-language prompts. Outputs can be steered through prompting, fine-tuning, and lightweight adapters such as LoRA or DreamBooth that teach a model new subjects or styles. It has reshaped creative workflows in illustration, concept art, and design while raising questions about training-data provenance and authorship.
+AI Art Generation is the production of images and other visual artwork by trained generative models, most commonly text-to-image diffusion and flow-matching systems that turn a natural-language prompt, and optionally reference images or spatial controls, into a finished picture. It differs from earlier computer art in that the visual style is learned statistically from very large image collections rather than programmed by hand, which raises continuing questions about training data, authorship and provenance.

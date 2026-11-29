@@ -4,11 +4,10 @@ type: Class
 title: Virtual World
 resource: urn:ngm:class:virtual-world
 domain: spatial-computing
-description: A self-contained digital environment with persistent state, spatial properties, user interaction capabilities, and internal rules that simulate physical or fantastical worlds, providing a shared space for multiple users to interact with each other and digital objects.
+description: A virtual world is a persistent, networked, computer-simulated environment that many users inhabit at the same time, usually through [[Avatar|avatars]], and in which they interact with one another and with digital objects under shared rules. The world keeps its state when a user logs out, so changes made by users remain for everyone who arrives later.
 maturity: established
 quality: 0.35
 is-a:
-  - urn:ngm:class:sc-platform-and-environment
   - urn:ngm:class:sc-platform-and-environment
 hasPart:
   - urn:ngm:class:economic-systems
@@ -25,7 +24,7 @@ requires:
   - urn:ngm:class:3-d-rendering-engine
   - urn:ngm:class:asset-management
   - urn:ngm:class:authentication-service
-  - urn:ngm:class:database-system
+  - urn:ngm:class:database
   - urn:ngm:class:network-protocol
 enables:
   - urn:ngm:class:collaborative-systems-modality
@@ -33,17 +32,33 @@ enables:
   - urn:ngm:class:social-interaction
   - urn:ngm:class:digital-economy
   - urn:ngm:class:virtual-society
-  - urn:ngm:class:collaborative-systems-modality
 dependsOn:
   - urn:ngm:class:client-application
   - urn:ngm:class:infrastructure
   - urn:ngm:class:content-delivery-network
+contrastsWith:
+  - urn:ngm:class:virtual-reality
+  - urn:ngm:class:digital-twin
+bridgesTo:
+  - urn:ngm:class:social-platform
+uses:
+  - urn:ngm:class:game-engine
+  - urn:ngm:class:avatar
 partOf:
   - urn:ngm:class:metaverse
   - urn:ngm:class:metaverse-platform
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+relatedTo:
+  - urn:ngm:class:virtual-environment
+  - urn:ngm:class:virtual-economy
+  - urn:ngm:class:social-vr
+  - urn:ngm:class:immersive-gaming
+  - urn:ngm:class:creator-economy
+  - urn:ngm:class:adaptive-virtual-world
+  - urn:ngm:class:metaverse-interoperability
+  - urn:ngm:class:open-metaverse
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T15:10:00Z"}
 ---
 
 # Virtual World
 
-A self-contained digital environment with persistent state, spatial properties, user interaction capabilities, and internal rules that simulate physical or fantastical worlds, providing a shared space for multiple users to interact with each other and digital objects.
+A virtual world is a persistent, networked, computer-simulated environment that many users inhabit at the same time, usually through [[Avatar|avatars]], and in which they interact with one another and with digital objects under shared rules. The world keeps its state when a user logs out, so changes made by users remain for everyone who arrives later.

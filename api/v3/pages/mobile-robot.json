@@ -46,14 +46,6 @@
       {
         "id": "urn:ngm:class:actuator",
         "label": "Actuator"
-      },
-      {
-        "id": "urn:ngm:class:locomotion",
-        "label": "Locomotion System"
-      },
-      {
-        "id": "urn:ngm:class:sensor-suite",
-        "label": "Robot Sensor Suite"
       }
     ],
     "requires": [
@@ -105,10 +97,6 @@
         "label": "Industrial Manipulator"
       },
       {
-        "id": "urn:ngm:class:manipulator",
-        "label": "Industrial Manipulator"
-      },
-      {
         "id": "urn:ngm:class:fixed-base-robot",
         "label": "Fixed-Base Robot"
       }
@@ -148,8 +136,8 @@
     "supports": [],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:iso-8373-2021",
-        "label": "ISO 8373 2021"
+        "id": "urn:ngm:class:iso-8373",
+        "label": "ISO 8373"
       },
       {
         "id": "urn:ngm:class:ansi-ria-r15-08",
@@ -160,10 +148,6 @@
       {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
-      },
-      {
-        "id": "urn:ngm:class:multi-robot-systems",
-        "label": "Multi-Robot System"
       },
       {
         "id": "urn:ngm:class:multi-robot-systems",
@@ -286,16 +270,16 @@
         "label": "Real-Time Control"
       },
       {
-        "id": "urn:ngm:class:actuators",
-        "label": "Actuators"
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
       },
       {
         "id": "urn:ngm:class:control-system",
         "label": "Control System"
       },
       {
-        "id": "urn:ngm:class:sensors",
-        "label": "Sensors"
+        "id": "urn:ngm:class:sensor",
+        "label": "Sensor"
       },
       {
         "id": "urn:ngm:class:agile-software-development",
@@ -390,11 +374,11 @@
         "label": "Computer Vision"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
-        "id": "urn:ngm:class:agents",
+        "id": "urn:ngm:class:agent",
         "label": "Intelligent Agents"
       },
       {
@@ -480,10 +464,6 @@
         "label": "IEC 62061"
       },
       {
-        "id": "urn:ngm:class:iso-8373",
-        "label": "ISO 8373"
-      },
-      {
         "id": "urn:ngm:class:ieee-std-730",
         "label": "IEEE Std 730"
       },
@@ -506,6 +486,10 @@
       {
         "id": "urn:ngm:class:iso-iec",
         "label": "ISO/IEC"
+      },
+      {
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -555,8 +539,8 @@
   },
   "wikilinks": [
     {
-      "slug": "iso-8373-2021",
-      "label": "ISO 8373:2021"
+      "slug": "iso-8373",
+      "label": "ISO 8373"
     },
     {
       "slug": "robot-rb-0001",

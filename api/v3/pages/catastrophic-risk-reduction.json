@@ -4,18 +4,18 @@
   "slug": "catastrophic-risk-reduction",
   "public": true,
   "classIri": "urn:ngm:class:catastrophic-risk-reduction",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Catastrophic risk reduction is the set of interventions, controls, and governance measures aimed at lowering the probability or severity of large-scale harms, particularly those posed by advanced AI systems. It spans technical safeguards such as alignment and capability control, organisational measures such as staged deployment and incident response, and policy measures such as compute governance. It is a core goal of AI safety and alignment work because it targets the tail risks that could threaten societal stability or human survival.",
+  "definition": "Catastrophic risk reduction is the set of technical, organisational and legal measures that aim to lower the probability or severity of harms on a civilisational scale, most often those that could follow from advanced artificial intelligence. It covers alignment and control research, dangerous-capability evaluation, staged deployment, and public regulation, and it is distinguished from ordinary risk management by its focus on irreversible, wide-reaching outcomes such as mass-casualty weapons misuse or loss of human control.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-safety",
@@ -92,6 +92,10 @@
       {
         "id": "urn:ngm:class:model-evaluation",
         "label": "Model Evaluation"
+      },
+      {
+        "id": "urn:ngm:class:risk-assessment",
+        "label": "Risk Assessment"
       }
     ],
     "enables": [
@@ -114,6 +118,14 @@
       {
         "id": "urn:ngm:class:eu-ai-act",
         "label": "EU AI Act"
+      },
+      {
+        "id": "urn:ngm:class:safe-ai-deployment",
+        "label": "Safe AI Deployment"
+      },
+      {
+        "id": "urn:ngm:class:international-ai-cooperation",
+        "label": "International AI Cooperation"
       }
     ],
     "dependsOn": [
@@ -146,6 +158,10 @@
       {
         "id": "urn:ngm:class:value-alignment",
         "label": "Value Alignment"
+      },
+      {
+        "id": "urn:ngm:class:defence-in-depth",
+        "label": "Defence In Depth"
       }
     ],
     "contrastsWith": [
@@ -177,7 +193,7 @@
         "label": "Adversarial Machine Learning"
       },
       {
-        "id": "urn:ngm:class:distributional-shift",
+        "id": "urn:ngm:class:distribution-shift",
         "label": "Distributional Shift"
       }
     ],
@@ -230,10 +246,6 @@
       {
         "id": "urn:ngm:class:ai-alignment",
         "label": "AI Alignment"
-      },
-      {
-        "id": "urn:ngm:class:global-catastrophic-risk",
-        "label": "Global Catastrophic Risk"
       },
       {
         "id": "urn:ngm:class:compute-governance",
@@ -645,16 +657,16 @@
         "label": "Failure Mode Analysis"
       },
       {
+        "id": "urn:ngm:class:benchmark-evaluation",
+        "label": "Benchmark Evaluation"
+      },
+      {
         "id": "urn:ngm:class:capability-forecasting",
         "label": "Capability Forecasting"
       },
       {
         "id": "urn:ngm:class:dangerous-capability-evaluation",
         "label": "Dangerous Capability Evaluation"
-      },
-      {
-        "id": "urn:ngm:class:evaluation-benchmarks-and-leaderboards",
-        "label": "Evaluation benchmarks and leaderboards"
       },
       {
         "id": "urn:ngm:class:expert-elicitation",
@@ -721,8 +733,8 @@
         "label": "FCA PS21/3"
       },
       {
-        "id": "urn:ngm:class:fsb",
-        "label": "FSB"
+        "id": "urn:ngm:class:financial-stability-board",
+        "label": "Financial Stability Board"
       },
       {
         "id": "urn:ngm:class:cobit",
@@ -781,7 +793,7 @@
         "label": "Corrigibility"
       },
       {
-        "id": "urn:ngm:class:distributional-shift",
+        "id": "urn:ngm:class:distribution-shift",
         "label": "Distributional Shift"
       },
       {
@@ -805,5 +817,107 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://nickbostrom.com/existential/risks"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://theprecipice.com/"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1906.01820"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1706.03741"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2212.08073"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2312.06942"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2305.15324"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.anthropic.com/news/activating-asl3-protections"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.anthropic.com/news/responsible-scaling-policy-v3"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.anthropic.com/responsible-scaling-policy"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://openai.com/index/updating-our-preparedness-framework/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://deepmind.google/discover/blog/strengthening-our-frontier-safety-framework/"
+    },
+    {
+      "id": "13",
+      "rel": "standard",
+      "resource": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB53"
+    },
+    {
+      "id": "14",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/guidelines-gpai-providers"
+    },
+    {
+      "id": "15",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/navigating-ai-act"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.europarl.europa.eu/legislative-train/spotlight-Simplification%202024-2029/file-digital-omnibus-on-ai"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/publications/ai-safety-summit-2023-the-bletchley-declaration/the-bletchley-declaration-by-countries-attending-the-ai-safety-summit-1-2-november-2023"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/publications/frontier-ai-safety-commitments-ai-seoul-summit-2024"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/news/tackling-ai-security-risks-to-unleash-growth-and-deliver-plan-for-change"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://internationalaisafetyreport.org/publication/international-ai-safety-report-2026"
+    }
+  ]
 }

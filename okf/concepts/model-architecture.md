@@ -19,9 +19,9 @@ requires:
   - urn:ngm:class:optimisation-algorithm
   - urn:ngm:class:computational-resources
 enables:
-  - urn:ngm:class:ai-model-development
+  - urn:ngm:class:ai-development
   - urn:ngm:class:transfer-learning
-  - urn:ngm:class:model-inference
+  - urn:ngm:class:inference
 dependsOn:
   - urn:ngm:class:backpropagation
   - urn:ngm:class:gradient-descent
@@ -40,7 +40,7 @@ uses:
   - urn:ngm:class:hyperparameter-tuning
 supports:
   - urn:ngm:class:federated-learning
-  - urn:ngm:class:multi-modal-learning
+  - urn:ngm:class:multimodal-ai-architecture-learning
 partOf:
   - urn:ngm:class:deep-learning-pipeline
 relatedTo:

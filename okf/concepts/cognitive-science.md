@@ -4,7 +4,7 @@ type: Class
 title: Cognitive Science
 resource: urn:ngm:class:cognitive-science
 domain: artificial-intelligence
-description: Cognitive Science is an inherently interdisciplinary field that investigates the nature of mind, intelligence, and cognition by integrating methods and theories from psychology, neuroscience, linguistics, philosophy, computer science, and anthropology. It studies how information is represented, processed, and transformed in biological and artificial systems, encompassing perception, attention, mem
+description: "Cognitive science is the interdisciplinary scientific study of mind and intelligence. It draws on psychology, neuroscience, linguistics, philosophy, computer science and anthropology, and rests on the working hypothesis that thinking can be explained as the representation and transformation of information. It covers perception, attention, memory, language, reasoning and decision-making in humans, "
 maturity: established
 quality: 0.91
 is-a:
@@ -34,7 +34,6 @@ enables:
   - urn:ngm:class:intelligent-tutoring-system
   - urn:ngm:class:neuro-symbolic-ai
   - urn:ngm:class:affective-computing
-  - urn:ngm:class:neuro-symbolic-ai
 dependsOn:
   - urn:ngm:class:psychology
   - urn:ngm:class:neuroscience
@@ -52,7 +51,7 @@ bridgesTo:
   - urn:ngm:class:augmented-reality
   - urn:ngm:class:affective-computing
   - urn:ngm:class:computer-vision
-  - urn:ngm:class:knowledge-graphs
+  - urn:ngm:class:knowledge-graph
   - urn:ngm:class:retrieval-augmented-generation
   - urn:ngm:class:neuromorphic-computing
   - urn:ngm:class:large-language-model
@@ -66,7 +65,7 @@ uses:
   - urn:ngm:class:signal-detection-theory
   - urn:ngm:class:experimental-methods
   - urn:ngm:class:knowledge-representation
-  - urn:ngm:class:brain-computer-interface
+  - urn:ngm:class:brain-computer-interfaces
 supports:
   - urn:ngm:class:machine-learning
   - urn:ngm:class:explainable-ai
@@ -81,9 +80,9 @@ relatedTo:
   - urn:ngm:class:consciousness
   - urn:ngm:class:behavioural-economics
   - urn:ngm:class:cognitive-bias
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Cognitive Science
 
-Cognitive Science is an inherently interdisciplinary field that investigates the nature of mind, intelligence, and cognition by integrating methods and theories from psychology, neuroscience, linguistics, philosophy, computer science, and anthropology. It studies how information is represented, processed, and transformed in biological and artificial systems, encompassing perception, attention, memory, language, reasoning, problem-solving, and decision-making. Computational models derived from cognitive science provide foundational frameworks for artificial intelligence, informing architectures ranging from symbolic reasoning systems to neural network design. Its empirical findings on human cognition directly shape human-computer interaction, educational technology, and the development of intelligent user interfaces.
+Cognitive science is the interdisciplinary scientific study of mind and intelligence. It draws on psychology, neuroscience, linguistics, philosophy, computer science and anthropology, and rests on the working hypothesis that thinking can be explained as the representation and transformation of information. It covers perception, attention, memory, language, reasoning and decision-making in humans, other animals and artificial systems, and supplies much of the vocabulary and many of the tests used in artificial intelligence.

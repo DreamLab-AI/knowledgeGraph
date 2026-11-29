@@ -143,8 +143,8 @@
         "label": "GPU"
       },
       {
-        "id": "urn:ngm:class:tpu",
-        "label": "TPU"
+        "id": "urn:ngm:class:tensor-processing-unit",
+        "label": "Tensor Processing Unit"
       },
       {
         "id": "urn:ngm:class:neural-processing-unit",
@@ -381,8 +381,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -401,12 +401,8 @@
         "label": "NVLink"
       },
       {
-        "id": "urn:ngm:class:tpu",
-        "label": "TPU"
-      },
-      {
-        "id": "urn:ngm:class:graphics-processing-unit",
-        "label": "Graphics Processing Unit"
+        "id": "urn:ngm:class:tensor-processing-unit",
+        "label": "Tensor Processing Unit"
       },
       {
         "id": "urn:ngm:class:inference",
@@ -427,6 +423,10 @@
       {
         "id": "urn:ngm:class:digital-infrastructure",
         "label": "Digital Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:distributed-computing",
+        "label": "Distributed Computing"
       }
     ]
   },

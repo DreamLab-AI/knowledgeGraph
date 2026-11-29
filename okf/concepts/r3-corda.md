@@ -4,7 +4,7 @@ type: Class
 title: R3 Corda
 resource: urn:ngm:class:r3-corda
 domain: blockchain
-description: R3 Corda is a purpose-built permissioned distributed ledger platform designed exclusively for regulated financial services, implementing a "need-to-know" peer-to-peer architecture in which transaction data is shared solely amongst parties with legitimate business interest, eliminating global stat...
+description: "R3 Corda is an open-source-origin distributed ledger platform built by the enterprise software company R3 for recording and enforcing agreements between regulated financial institutions. Unlike a conventional blockchain, it keeps no global ledger: each transaction is shared only with the parties to it, and double-spending is prevented by a notary service. Contracts run on the Java virtual machine,"
 maturity: established
 quality: 0.52
 is-a:
@@ -18,7 +18,6 @@ is-a:
 hasPart:
   - urn:ngm:class:contract-code
   - urn:ngm:class:cor-dapp
-  - urn:ngm:class:notary-service
   - urn:ngm:class:notary-service
   - urn:ngm:class:flow-framework
   - urn:ngm:class:corda-vault
@@ -41,7 +40,6 @@ enables:
   - urn:ngm:class:delivery-versus-payment
   - urn:ngm:class:privacy-preserving-blockchain
   - urn:ngm:class:regulatory-reporting
-  - urn:ngm:class:privacy-preserving-blockchain
   - urn:ngm:class:legal-agreement-automation
   - urn:ngm:class:tokenised-asset-issuance
   - urn:ngm:class:cross-border-payments
@@ -55,7 +53,7 @@ dependsOn:
   - urn:ngm:class:kubernetes
 implements:
   - urn:ngm:class:point-to-point-messaging
-  - urn:ngm:class:raft-consensus
+  - urn:ngm:class:raft
   - urn:ngm:class:two-phase-commit
   - urn:ngm:class:byzantine-fault-tolerance
   - urn:ngm:class:utxo-model
@@ -81,7 +79,6 @@ uses:
   - urn:ngm:class:docker-containerisation-platform
   - urn:ngm:class:sql-server
   - urn:ngm:class:oracle-db
-  - urn:ngm:class:rest-api
 supports:
   - urn:ngm:class:asset-tokenisation
   - urn:ngm:class:securities-settlement
@@ -99,7 +96,6 @@ standardizedBy:
   - urn:ngm:class:fca
   - urn:ngm:class:isda
   - urn:ngm:class:iso-tc-307
-  - urn:ngm:class:iso-tc-307
 relatedTo:
   - urn:ngm:class:bis-innovation-hub
   - urn:ngm:class:digital-security
@@ -109,9 +105,9 @@ relatedTo:
   - urn:ngm:class:fnality
   - urn:ngm:class:digital-securities
   - urn:ngm:class:regulated-liability-network
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # R3 Corda
 
-R3 Corda is a purpose-built permissioned distributed ledger platform designed exclusively for regulated financial services, implementing a "need-to-know" peer-to-peer architecture in which transaction data is shared solely amongst parties with legitimate business interest, eliminating global stat...
+R3 Corda is an open-source-origin distributed ledger platform built by the enterprise software company R3 for recording and enforcing agreements between regulated financial institutions. Unlike a conventional blockchain, it keeps no global ledger: each transaction is shared only with the parties to it, and double-spending is prevented by a notary service. Contracts run on the Java virtual machine, and the platform is sold as Corda Enterprise.

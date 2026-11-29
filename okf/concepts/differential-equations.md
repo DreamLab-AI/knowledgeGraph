@@ -4,12 +4,11 @@ type: Class
 title: Differential Equations
 resource: urn:ngm:class:differential-equations
 domain: machine-learning
-description: Equations relating a function to its derivatives, used to model how quantities change with respect to one or more independent variables; foundational to physics, engineering, biology, and modern machine-learning architectures such as neural ODEs.
+description: A differential equation is an equation that relates an unknown function to one or more of its derivatives, so that the way a quantity changes determines the quantity itself. Differential equations are the standard mathematical language for dynamics in physics, engineering, biology, economics and, increasingly, machine learning. They divide into ordinary equations in one independent variable, parti
 maturity: mature
 quality: 0.72
 is-a:
   - urn:ngm:class:ai-research-area
-  - urn:ngm:class:owl-thing
   - urn:ngm:class:mathematics
   - urn:ngm:class:applied-mathematics
   - urn:ngm:class:scientific-computing
@@ -19,7 +18,7 @@ hasPart:
   - urn:ngm:class:partial-differential-equation
   - urn:ngm:class:boundary-value-problem
   - urn:ngm:class:initial-value-problem
-  - urn:ngm:class:neural-ode
+  - urn:ngm:class:neural-ordinary-differential-equation
 requires:
   - urn:ngm:class:linear-algebra
   - urn:ngm:class:calculus
@@ -28,8 +27,8 @@ requires:
   - urn:ngm:class:numerical-methods
 enables:
   - urn:ngm:class:numerical-methods
-  - urn:ngm:class:dynamical-systems-theory
-  - urn:ngm:class:neural-ode
+  - urn:ngm:class:dynamical-systems
+  - urn:ngm:class:neural-ordinary-differential-equation
   - urn:ngm:class:physics-simulation
   - urn:ngm:class:control-theory
   - urn:ngm:class:diffusion-model
@@ -52,7 +51,7 @@ implements:
 contrastsWith:
   - urn:ngm:class:algebraic-equations
   - urn:ngm:class:difference-equations
-  - urn:ngm:class:stochastic-processes
+  - urn:ngm:class:stochastic-process
   - urn:ngm:class:discrete-mathematics
 bridgesTo:
   - urn:ngm:class:artificial-intelligence
@@ -61,7 +60,6 @@ bridgesTo:
 uses:
   - urn:ngm:class:finite-element-analysis
   - urn:ngm:class:laplace-transform
-  - urn:ngm:class:finite-element-analysis
   - urn:ngm:class:fourier-analysis
   - urn:ngm:class:runge-kutta-method
   - urn:ngm:class:monte-carlo-integration
@@ -76,7 +74,7 @@ supports:
   - urn:ngm:class:fluid-dynamics
 standardizedBy:
   - urn:ngm:class:ieee
-  - urn:ngm:class:society-for-industrial-and-applied-mathematics
+  - urn:ngm:class:siam
 relatedTo:
   - urn:ngm:class:fourier-analysis
   - urn:ngm:class:optimisation
@@ -88,9 +86,9 @@ relatedTo:
   - urn:ngm:class:functional-analysis
   - urn:ngm:class:orbit-propagation
   - urn:ngm:class:two-body-problem
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T21:00:00Z"}
 ---
 
 # Differential Equations
 
-Equations relating a function to its derivatives, used to model how quantities change with respect to one or more independent variables; foundational to physics, engineering, biology, and modern machine-learning architectures such as neural ODEs.
+A differential equation is an equation that relates an unknown function to one or more of its derivatives, so that the way a quantity changes determines the quantity itself. Differential equations are the standard mathematical language for dynamics in physics, engineering, biology, economics and, increasingly, machine learning. They divide into ordinary equations in one independent variable, partial equations in several, and stochastic equations driven by noise.

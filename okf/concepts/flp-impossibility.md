@@ -30,7 +30,7 @@ partOf:
 relatedTo:
   - urn:ngm:class:byzantine-fault-tolerance
   - urn:ngm:class:paxos
-  - urn:ngm:class:raft-consensus
+  - urn:ngm:class:raft
   - urn:ngm:class:two-phase-commit
   - urn:ngm:class:distributed-ledger
   - urn:ngm:class:state-machine-replication

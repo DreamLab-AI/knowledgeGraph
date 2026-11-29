@@ -17,15 +17,12 @@ hasPart:
   - urn:ngm:class:metadata-repository
   - urn:ngm:class:classification-scheme-database
   - urn:ngm:class:unique-identifier-system
-  - urn:ngm:class:api
 requires:
   - urn:ngm:class:change-management
   - urn:ngm:class:database-management-system
   - urn:ngm:class:quality-assurance
   - urn:ngm:class:authentication-service
   - urn:ngm:class:standards-documentation
-  - urn:ngm:class:change-management
-  - urn:ngm:class:quality-assurance
 enables:
   - urn:ngm:class:semantic-interoperability
   - urn:ngm:class:regulatory-compliance

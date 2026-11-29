@@ -4,18 +4,18 @@
   "slug": "browser-automation",
   "public": true,
   "classIri": "urn:ngm:class:browser-automation",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Browser Automation is the programmatic control of web browsers to execute tasks\u2014navigation, form submission, data extraction, and UI interaction\u2014without direct human input. It spans a spectrum from low-level Chrome DevTools Protocol (CDP) scripting and WebDriver-based frameworks to high-level tools such as Playwright and Puppeteer, as well as AI-driven computer-use agents that perceive and act upon rendered page content. Browser automation underpins modern software testing pipelines, robotic process automation, and agentic AI workflows that must interact with web-based services. The field has evolved rapidly with the emergence of large language model agents capable of interpreting visual page state and generating action sequences autonomously.",
+  "definition": "Browser automation is the programmatic control of a web browser by software rather than a person: scripts or agents load pages, click, type, read the resulting page state and capture output. It is implemented through browser-vendor protocols such as the Chrome DevTools Protocol and the W3C WebDriver family, and underpins end-to-end software testing, scraping, robotic process automation and, increasingly, browser agents driven by large language models.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:workflow-automation",
@@ -180,12 +180,12 @@
         "label": "W3C WebDriver Standard"
       },
       {
-        "id": "urn:ngm:class:web-socket-protocol",
-        "label": "WebSocket Protocol"
+        "id": "urn:ngm:class:web-socket",
+        "label": "WebSocket"
       },
       {
-        "id": "urn:ngm:class:http-protocol",
-        "label": "HTTP Protocol"
+        "id": "urn:ngm:class:http",
+        "label": "HTTP"
       },
       {
         "id": "urn:ngm:class:chrome-devtools-protocol",
@@ -246,12 +246,12 @@
         "label": "DOM API"
       },
       {
-        "id": "urn:ngm:class:http-protocol",
-        "label": "HTTP Protocol"
+        "id": "urn:ngm:class:http",
+        "label": "HTTP"
       },
       {
-        "id": "urn:ngm:class:web-socket-protocol",
-        "label": "WebSocket Protocol"
+        "id": "urn:ngm:class:web-socket",
+        "label": "WebSocket"
       },
       {
         "id": "urn:ngm:class:accessibility-tree",
@@ -280,16 +280,8 @@
         "label": "Regression Testing"
       },
       {
-        "id": "urn:ngm:class:accessibility-audit-tool",
-        "label": "Accessibility Testing"
-      },
-      {
         "id": "urn:ngm:class:end-to-end-testing",
         "label": "End-to-End Testing"
-      },
-      {
-        "id": "urn:ngm:class:industrial-automation",
-        "label": "Industrial Automation"
       },
       {
         "id": "urn:ngm:class:visual-regression-testing",
@@ -494,7 +486,7 @@
         "label": "Intelligent Process Automation"
       },
       {
-        "id": "urn:ngm:class:multi-agent-systems",
+        "id": "urn:ngm:class:multi-agent-system",
         "label": "Multi-Agent Systems"
       },
       {
@@ -510,8 +502,8 @@
         "label": "API Gateway"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       }
     ],
     "dependsOn": [
@@ -622,8 +614,8 @@
         "label": "Natural Language Processing"
       },
       {
-        "id": "urn:ngm:class:software-development-process",
-        "label": "Software Development Process"
+        "id": "urn:ngm:class:software-development",
+        "label": "Software Development"
       }
     ],
     "supports": [
@@ -682,8 +674,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -724,8 +716,8 @@
   "wikilinks": [],
   "backlinks": [
     {
-      "slug": "ai-agent-system",
-      "label": "AI Agent System"
+      "slug": "ai-agent",
+      "label": "AI Agent"
     },
     {
       "slug": "accessibility-tree",
@@ -744,12 +736,20 @@
       "label": "Agent Frameworks"
     },
     {
-      "slug": "agents",
-      "label": "Agents"
+      "slug": "agent",
+      "label": "Agent"
+    },
+    {
+      "slug": "chrome-devtools-protocol",
+      "label": "Chrome DevTools Protocol"
     },
     {
       "slug": "computer-use-and-browser-agents",
       "label": "Computer Use and Browser Agents"
+    },
+    {
+      "slug": "form-based-interface",
+      "label": "Form-Based Interface"
     },
     {
       "slug": "harness-configuration-packs",
@@ -762,11 +762,151 @@
     {
       "slug": "personal-agent-runtimes",
       "label": "Personal Agent Runtimes"
+    },
+    {
+      "slug": "whatwg",
+      "label": "WHATWG"
+    },
+    {
+      "slug": "webdriver-bidi",
+      "label": "WebDriver BiDi"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/2026/WD-webdriver2-20260401/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://anatomyit.dev/qa/automation/selenium"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/webdriver-bidi/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://github.com/WebKit/standards-positions/issues/240"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://github.com/microsoft/playwright/releases"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://w3c.github.io/charter-drafts/2026/charter-wg-btt.html"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.scrapeless.com/en/blog/best-browser-automation-tools"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://developer.chrome.com/blog/firefox-support-in-puppeteer-with-webdriver-bidi"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.anthropic.com/news/3-5-models-and-computer-use"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://qa.tech/blog/playwright-vs-selenium"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.selenium.dev/documentation/release_notes/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.selenium.dev/tags/selenium/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://github.com/puppeteer/puppeteer/releases"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://pptr.dev/next/webdriver-bidi"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://testdino.com/blog/playwright-1-64-release"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://changegamer.ai/articles/agentic-browsing-in-production.md"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.accessibilitychecker.org/blog/playwright-mcp/"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://testdino.com/blog/webmcp-testing"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://nerdleveltech.com/ai-browser-agents-claude-chatgpt-gemini"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://www.ajayk.sh/blog/browser-agents-computer-use-2026/"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2307.13854"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2306.06070"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2403.07718"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://benchmarkingagents.com/best-benchmarks-for-browser-agents/"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://cyberscoop.com/openai-chatgpt-atlas-prompt-injection-browser-agent-security-update-head-of-preparedness/"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2511.19477v1"
+    }
+  ]
 }

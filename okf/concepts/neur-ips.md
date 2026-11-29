@@ -3,8 +3,8 @@ okf_version: "0.2"
 type: Class
 title: NeurIPS
 resource: urn:ngm:class:neur-ips
-domain: ai
-description: NeurIPS (Neural Information Processing Systems) is the premier annual international conference on machine learning, computational neuroscience, and artificial intelligence, held each December and governed by the NeurIPS Foundation. Founded in 1987 at the intersection of neuroscience and statistical learning theory, it has evolved into the most selective and impactful peer-reviewed publication venu
+domain: artificial-intelligence
+description: NeurIPS, the Conference on Neural Information Processing Systems, is an annual peer-reviewed meeting on machine learning, artificial intelligence, statistics and computational neuroscience. Founded in 1987 and run by a non-profit foundation, it combines a refereed main track with tutorials, workshops, competitions and an industry exposition. Its proceedings are openly available, and it is widely r
 maturity: established
 quality: 0.76
 is-a:
@@ -14,7 +14,6 @@ hasPart:
   - urn:ngm:class:workshop
   - urn:ngm:class:tutorial
   - urn:ngm:class:poster-session
-  - urn:ngm:class:competition-in-ai
 enables:
   - urn:ngm:class:ai-safety-research
   - urn:ngm:class:peer-review
@@ -47,13 +46,13 @@ relatedTo:
   - urn:ngm:class:deep-learning
   - urn:ngm:class:neural-network
   - urn:ngm:class:benchmark-standard
-  - urn:ngm:class:evaluation-benchmarks-and-leaderboards
+  - urn:ngm:class:benchmark-evaluation
   - urn:ngm:class:computational-neuroscience
   - urn:ngm:class:ai-research
   - urn:ngm:class:academic-conference
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # NeurIPS
 
-NeurIPS (Neural Information Processing Systems) is the premier annual international conference on machine learning, computational neuroscience, and artificial intelligence, held each December and governed by the NeurIPS Foundation. Founded in 1987 at the intersection of neuroscience and statistical learning theory, it has evolved into the most selective and impactful peer-reviewed publication venue in AI, shaping research agendas across deep learning, reinforcement learning, probabilistic modelling, generative AI, and AI ethics. Accepted papers undergo rigorous double-blind peer review and are freely available via the NeurIPS Proceedings archive, with acceptance rates typically below 26 percent in recent years. The conference serves as a primary mechanism for the global dissemination, validation, and agenda-setting of foundational machine learning research.
+NeurIPS, the Conference on Neural Information Processing Systems, is an annual peer-reviewed meeting on machine learning, artificial intelligence, statistics and computational neuroscience. Founded in 1987 and run by a non-profit foundation, it combines a refereed main track with tutorials, workshops, competitions and an industry exposition. Its proceedings are openly available, and it is widely regarded as one of the most selective and influential venues in the field.

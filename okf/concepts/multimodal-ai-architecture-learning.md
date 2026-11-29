@@ -8,7 +8,7 @@ description: Multimodal learning is a sub-field of machine learning concerned wi
 maturity: emerging
 quality: 0.85
 is-a:
-  - urn:ngm:class:ai-machine-learning
+  - urn:ngm:class:machine-learning
 hasPart:
   - urn:ngm:class:cross-modal-conditioning
   - urn:ngm:class:modality-specific-encoder

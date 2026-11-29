@@ -62,8 +62,8 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:model-robustness",
-        "label": "Model Robustness"
+        "id": "urn:ngm:class:robustness",
+        "label": "Robustness"
       },
       {
         "id": "urn:ngm:class:privacy",
@@ -176,10 +176,6 @@
       {
         "id": "urn:ngm:class:ai-application",
         "label": "AI Application"
-      },
-      {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
       },
       {
         "id": "urn:ngm:class:neural-network",

@@ -17,11 +17,10 @@ requires:
   - urn:ngm:class:public-key-infrastructure
   - urn:ngm:class:multi-factor-authentication
 enables:
-  - urn:ngm:class:federated-identity-system
+  - urn:ngm:class:federated-identity
   - urn:ngm:class:single-sign-on
   - urn:ngm:class:user-experience
   - urn:ngm:class:authorisation
-  - urn:ngm:class:federated-identity-system
 dependsOn:
   - urn:ngm:class:directory-service
   - urn:ngm:class:attribute-based-access-control

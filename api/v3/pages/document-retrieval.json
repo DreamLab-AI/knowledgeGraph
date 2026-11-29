@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Document Retrieval is the process of identifying and returning relevant documents from a corpus in response to an information need expressed as a query. It forms the foundational layer of search engines, question-answering systems, and retrieval-augmented generation pipelines. Retrieval methods range from sparse keyword matching to dense neural embedding approaches that encode semantic similarity. Effectiveness is typically measured using metrics such as precision, recall, mean reciprocal rank, and normalised discounted cumulative gain.",
+  "definition": "Document retrieval is the task of finding, within a large collection of documents, those most likely to satisfy a user's information need expressed as a query, and returning them in ranked order. It is the core operation of search engines, question-answering systems and retrieval-augmented generation. Methods range from sparse keyword scoring over inverted indexes to dense neural embeddings, late-interaction models and learned rerankers, and they are judged against human relevance judgements.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:information-retrieval",
@@ -40,8 +40,8 @@
         "label": "Dense Retrieval"
       },
       {
-        "id": "urn:ngm:class:hybrid-retrieval",
-        "label": "Hybrid Retrieval"
+        "id": "urn:ngm:class:hybrid-search",
+        "label": "Hybrid Search"
       },
       {
         "id": "urn:ngm:class:bm25",
@@ -66,6 +66,10 @@
       {
         "id": "urn:ngm:class:reciprocal-rank-fusion",
         "label": "Reciprocal Rank Fusion"
+      },
+      {
+        "id": "urn:ngm:class:query-encoder",
+        "label": "Query Encoder"
       }
     ],
     "requires": [
@@ -138,8 +142,8 @@
         "label": "Large Language Model"
       },
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       }
     ],
     "implements": [
@@ -158,6 +162,10 @@
       {
         "id": "urn:ngm:class:nearest-neighbor-search",
         "label": "Approximate Nearest Neighbour"
+      },
+      {
+        "id": "urn:ngm:class:colbert",
+        "label": "ColBERT"
       }
     ],
     "contrastsWith": [
@@ -198,12 +206,12 @@
         "label": "Vector Database"
       },
       {
-        "id": "urn:ngm:class:word-embeddings",
-        "label": "Word Embeddings"
+        "id": "urn:ngm:class:word-embedding",
+        "label": "Word Embedding"
       },
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       }
     ],
     "supports": [
@@ -249,10 +257,6 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:information-retrieval",
-        "label": "Information Retrieval"
-      },
-      {
         "id": "urn:ngm:class:graph-embedding",
         "label": "Graph Embedding"
       },
@@ -267,10 +271,6 @@
       {
         "id": "urn:ngm:class:nearest-neighbor-search",
         "label": "Approximate Nearest Neighbour"
-      },
-      {
-        "id": "urn:ngm:class:natural-language-processing",
-        "label": "Natural Language Processing"
       }
     ]
   },
@@ -307,16 +307,16 @@
         "label": "Relevance Ranking"
       },
       {
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
+      },
+      {
         "id": "urn:ngm:class:coreference-resolution",
         "label": "Coreference Resolution"
       },
       {
         "id": "urn:ngm:class:machine-translation",
         "label": "Machine Translation"
-      },
-      {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
       },
       {
         "id": "urn:ngm:class:text-classification",
@@ -353,16 +353,16 @@
         "label": "Computational Infrastructure"
       },
       {
+        "id": "urn:ngm:class:neural-network-architecture",
+        "label": "Neural Network Architecture"
+      },
+      {
         "id": "urn:ngm:class:optimisation-algorithm",
         "label": "Optimisation Algorithm"
       },
       {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
-      },
-      {
-        "id": "urn:ngm:class:dataset-curation",
-        "label": "Dataset Curation"
       }
     ],
     "enables": [
@@ -391,12 +391,12 @@
         "label": "Text Generation"
       },
       {
-        "id": "urn:ngm:class:autonomous-system",
-        "label": "Autonomous Systems"
+        "id": "urn:ngm:class:adaptive-npcs",
+        "label": "Adaptive NPCs"
       },
       {
-        "id": "urn:ngm:class:computer-vision",
-        "label": "Computer Vision"
+        "id": "urn:ngm:class:autonomous-system",
+        "label": "Autonomous Systems"
       }
     ],
     "dependsOn": [
@@ -491,8 +491,8 @@
         "label": "Spatial Search"
       },
       {
-        "id": "urn:ngm:class:knowledge-graphs",
-        "label": "Knowledge Graphs"
+        "id": "urn:ngm:class:knowledge-graph",
+        "label": "Knowledge Graph"
       },
       {
         "id": "urn:ngm:class:multimodal-ai-architecture-ai",
@@ -503,16 +503,16 @@
         "label": "Association Rule Learning"
       },
       {
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
+      },
+      {
         "id": "urn:ngm:class:data-governance",
         "label": "Data Governance"
       },
       {
         "id": "urn:ngm:class:geospatial-feature-extraction",
         "label": "Geospatial Feature Extraction"
-      },
-      {
-        "id": "urn:ngm:class:responsible-ai",
-        "label": "Responsible AI"
       }
     ],
     "uses": [
@@ -537,16 +537,16 @@
         "label": "Transfer Learning"
       },
       {
-        "id": "urn:ngm:class:transformer-architecture",
-        "label": "Transformer Architecture"
-      },
-      {
         "id": "urn:ngm:class:bayesian-inference",
         "label": "Bayesian Inference"
       },
       {
         "id": "urn:ngm:class:feature-engineering",
         "label": "Feature Engineering"
+      },
+      {
+        "id": "urn:ngm:class:gradient-descent",
+        "label": "Gradient Descent"
       }
     ],
     "supports": [
@@ -585,8 +585,8 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -657,17 +657,163 @@
       "label": "Customer Support"
     },
     {
-      "slug": "llm-application-frameworks",
-      "label": "LLM Application Frameworks"
+      "slug": "llm-application-framework",
+      "label": "LLM Application Framework"
     },
     {
       "slug": "semantic-search",
       "label": "Semantic Search"
+    },
+    {
+      "slug": "trec-deep-learning-track",
+      "label": "TREC Deep Learning Track"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://nlp.stanford.edu/IR-book/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1603.09320"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1702.08734"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/361219.361220"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1108/eb026526"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1561/1500000019"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/290941.291008"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://trec.nist.gov/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1810.04805"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1901.04085"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2004.04906"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2005.11401"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2212.03533"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2004.12832"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2112.01488"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2107.05720"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/1571941.1572114"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1611.09268"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2104.08663"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2210.07316"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2407.12883"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1704.00051"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2208.03299"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2503.09516"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2401.15884"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://www.elastic.co/guide/en/elasticsearch/reference/current/rrf.html"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2402.03216"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2506.05176"
+    }
+  ]
 }

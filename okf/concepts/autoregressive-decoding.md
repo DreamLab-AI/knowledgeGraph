@@ -13,7 +13,7 @@ is-a:
 hasPart:
   - urn:ngm:class:sampling
 requires:
-  - urn:ngm:class:transformer
+  - urn:ngm:class:transformer-architecture
 enables:
   - urn:ngm:class:large-language-model
 dependsOn:
@@ -29,7 +29,7 @@ uses:
 supports:
   - urn:ngm:class:model-serving
 standardizedBy:
-  - urn:ngm:class:transformer
+  - urn:ngm:class:transformer-architecture
 partOf:
   - urn:ngm:class:large-language-model
 relatedTo:

@@ -22,7 +22,7 @@ implements:
   - urn:ngm:class:optical-flow
 uses:
   - urn:ngm:class:convolutional-neural-network
-  - urn:ngm:class:transformer
+  - urn:ngm:class:transformer-architecture
   - urn:ngm:class:attention-mechanism
 partOf:
   - urn:ngm:class:computer-vision

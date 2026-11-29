@@ -17,11 +17,11 @@ requires:
   - urn:ngm:class:immutability
 enables:
   - urn:ngm:class:observability
-  - urn:ngm:class:audit-log
+  - urn:ngm:class:audit-logging
 dependsOn:
   - urn:ngm:class:solidity
 implements:
-  - urn:ngm:class:audit-log
+  - urn:ngm:class:audit-logging
 uses:
   - urn:ngm:class:event-emission
   - urn:ngm:class:ethereum-smart-contract-platform-virtual-machine

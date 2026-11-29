@@ -15,7 +15,7 @@ enables:
   - urn:ngm:class:cross-chain-bridge
   - urn:ngm:class:optimistic-rollup
 dependsOn:
-  - urn:ngm:class:evm
+  - urn:ngm:class:ethereum-smart-contract-platform-virtual-machine
   - urn:ngm:class:solidity
 implements:
   - urn:ngm:class:smart-contract

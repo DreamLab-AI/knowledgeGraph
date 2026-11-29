@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A graphical performance evaluation tool for binary classification models that plots the True Positive Rate (Recall/Sensitivity) against the False Positive Rate across all possible classification thresholds, visualising the trade-off between correctly identifying positive instances and incorrectly classifying negative instances as positive, enabling threshold selection, model comparison, and assessment of a classifier's discriminative ability independent of class distribution or threshold choice.",
+  "definition": "A receiver operating characteristic (ROC) curve is a plot that shows how well a scoring classifier separates two classes, drawing the true positive rate against the false positive rate at every possible decision threshold. Developed in signal detection theory and later adopted in medicine and machine learning, it describes ranking quality independently of any single operating point and is usually summarised by the area under the curve.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:model-performance",
@@ -326,12 +326,12 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
+      },
+      {
+        "id": "urn:ngm:class:ai-governance",
+        "label": "AI Governance"
       }
     ]
   },
@@ -357,10 +357,6 @@
       "label": "model comparison"
     },
     {
-      "slug": "model-comparison",
-      "label": "Model Comparison"
-    },
-    {
       "slug": "precision-recall-curve",
       "label": "Precision-Recall Curve"
     },
@@ -379,10 +375,6 @@
     {
       "slug": "threshold-selection",
       "label": "Threshold selection"
-    },
-    {
-      "slug": "threshold-selection",
-      "label": "Threshold Selection"
     },
     {
       "slug": "true-positive-rate",
@@ -405,8 +397,8 @@
       "label": "Model Performance"
     },
     {
-      "slug": "retrieval-augmented-generation-rag",
-      "label": "Retrieval Augmented Generation - RAG"
+      "slug": "retrieval-augmented-generation",
+      "label": "Retrieval-Augmented Generation"
     }
   ],
   "backlinks": [
@@ -427,8 +419,16 @@
       "label": "Confusion Matrix"
     },
     {
+      "slug": "logistic-regression",
+      "label": "Logistic Regression"
+    },
+    {
       "slug": "model-performance",
       "label": "Model Performance"
+    },
+    {
+      "slug": "multi-label-classification",
+      "label": "Multi-Label Classification"
     },
     {
       "slug": "precision-recall-curve",
@@ -437,11 +437,87 @@
     {
       "slug": "recall",
       "label": "Recall"
+    },
+    {
+      "slug": "statistical-decision-theory",
+      "label": "Statistical Decision Theory"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/j.patrec.2005.10.010"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/S0031-3203(96)00142-2"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1371/journal.pone.0118432"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/TIT.1954.1057460"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1148/radiology.143.1.7063747"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://doi.org/10.2307/2531595"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3755824"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://scikit-learn.org/stable/modules/model_evaluation.html"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://scikit-learn.org/dev//modules/generated/sklearn.metrics.roc_auc_score.html"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://neurips.cc/virtual/2024/poster/95133"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11240176/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11854876/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://plotly.com/blog/roc-curve-guide/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.varsitytutors.com/learner/subjects/biostatistics/lessons/roc-curves-and-auc"
+    }
+  ]
 }

@@ -228,12 +228,12 @@
         "label": "Logging"
       },
       {
-        "id": "urn:ngm:class:logging",
-        "label": "Logging"
-      },
-      {
         "id": "urn:ngm:class:observability",
         "label": "Observability"
+      },
+      {
+        "id": "urn:ngm:class:large-language-model",
+        "label": "Large Language Model"
       }
     ],
     "implements": [
@@ -246,28 +246,28 @@
         "label": "Scientific Reproducibility"
       },
       {
+        "id": "urn:ngm:class:adversarial-testing",
+        "label": "Adversarial Evaluation"
+      },
+      {
+        "id": "urn:ngm:class:bradley-terry-model",
+        "label": "Bradley-Terry Model"
+      },
+      {
+        "id": "urn:ngm:class:dynamic-evaluation",
+        "label": "Dynamic Evaluation"
+      },
+      {
+        "id": "urn:ngm:class:elo-rating",
+        "label": "ELO Rating"
+      },
+      {
+        "id": "urn:ngm:class:uncertainty-quantification",
+        "label": "Uncertainty Quantification"
+      },
+      {
         "id": "urn:ngm:class:active-learning",
         "label": "Active Learning"
-      },
-      {
-        "id": "urn:ngm:class:attention-mechanism",
-        "label": "Attention Mechanism"
-      },
-      {
-        "id": "urn:ngm:class:backpropagation",
-        "label": "Backpropagation"
-      },
-      {
-        "id": "urn:ngm:class:bayesian-inference",
-        "label": "Bayesian Inference"
-      },
-      {
-        "id": "urn:ngm:class:continual-learning",
-        "label": "Continual Learning"
-      },
-      {
-        "id": "urn:ngm:class:data-driven-learning",
-        "label": "Data-Driven Learning"
       }
     ],
     "contrastsWith": [
@@ -300,8 +300,8 @@
         "label": "Qualitative Assessment"
       },
       {
-        "id": "urn:ngm:class:model-training",
-        "label": "Model Training"
+        "id": "urn:ngm:class:benchmark-contamination",
+        "label": "Benchmark Contamination"
       }
     ],
     "bridgesTo": [
@@ -364,12 +364,12 @@
         "label": "Statistical Testing"
       },
       {
-        "id": "urn:ngm:class:benchmarks",
-        "label": "Benchmarks"
+        "id": "urn:ngm:class:aime",
+        "label": "AIME"
       },
       {
-        "id": "urn:ngm:class:cross-validation",
-        "label": "Cross-Validation"
+        "id": "urn:ngm:class:arena-hard",
+        "label": "Arena-Hard"
       }
     ],
     "supports": [
@@ -413,7 +413,7 @@
       },
       {
         "id": "urn:ngm:class:iso-iec-22989-2022",
-        "label": "ISO IEC 22989 2022"
+        "label": "ISO-IEC 22989 2022"
       },
       {
         "id": "urn:ngm:class:mlcommons",
@@ -424,8 +424,8 @@
         "label": "NIST AI Risk Management Framework"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:alan-turing-institute",
@@ -464,12 +464,8 @@
         "label": "Data Drift"
       },
       {
-        "id": "urn:ngm:class:distributional-shift",
+        "id": "urn:ngm:class:distribution-shift",
         "label": "Distributional Shift"
-      },
-      {
-        "id": "urn:ngm:class:goodhart-s-law",
-        "label": "Goodhart's Law"
       },
       {
         "id": "urn:ngm:class:goodharts-law",
@@ -478,6 +474,10 @@
       {
         "id": "urn:ngm:class:model-evaluation-results",
         "label": "Model Evaluation Results"
+      },
+      {
+        "id": "urn:ngm:class:model-performance",
+        "label": "Model Performance"
       }
     ]
   },

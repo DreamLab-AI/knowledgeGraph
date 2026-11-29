@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "The mathematical study of the resources \u2014 principally time and memory (space) \u2014 required to solve computational problems, and the classification of problems according to their inherent difficulty into complexity classes such as P, NP, PSPACE, BPP, and EXPTIME. It establishes which problems are tractable (solvable efficiently in polynomial time) and which are intractable, and investigates the relationships between complexity classes, most famously the unresolved P vs NP question.",
+  "definition": "Computational complexity theory is the branch of [[Theoretical Computer Science]] that classifies computational problems by the resources, chiefly time and memory, that any algorithm needs to solve them. Where [[Computability Theory]] asks whether a problem can be solved at all, complexity theory asks how efficiently, grouping problems into classes such as P, NP and PSPACE and relating the classes through reductions, hierarchy theorems and unresolved conjectures, above all the P versus NP question.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:theoretical-computer-science",
@@ -28,10 +28,6 @@
     {
       "id": "urn:ngm:class:mathematical-logic",
       "label": "Mathematical Logic"
-    },
-    {
-      "id": "urn:ngm:class:owl-thing",
-      "label": "owl:Thing"
     }
   ],
   "entityType": "Class",
@@ -176,8 +172,8 @@
         "label": "Boolean Satisfiability"
       },
       {
-        "id": "urn:ngm:class:graph-algorithm",
-        "label": "Graph Algorithm"
+        "id": "urn:ngm:class:graph-algorithms",
+        "label": "Graph Algorithms"
       },
       {
         "id": "urn:ngm:class:constraint-satisfaction",
@@ -280,10 +276,6 @@
         "label": "Machine Learning"
       },
       {
-        "id": "urn:ngm:class:ontology",
-        "label": "Ontology Reasoning"
-      },
-      {
         "id": "urn:ngm:class:description-logic",
         "label": "Description Logic"
       },
@@ -307,10 +299,6 @@
       {
         "id": "urn:ngm:class:information-theory",
         "label": "Information Theory"
-      },
-      {
-        "id": "urn:ngm:class:theoretical-computer-science",
-        "label": "Theoretical Computer Science"
       },
       {
         "id": "urn:ngm:class:coding-theory",
@@ -644,8 +632,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -897,6 +885,10 @@
       "label": "Digital Signature"
     },
     {
+      "slug": "mathematics",
+      "label": "Mathematics"
+    },
+    {
       "slug": "post-quantum-cryptography",
       "label": "Post-Quantum Cryptography"
     },
@@ -909,13 +901,190 @@
       "label": "Quantum Computing"
     },
     {
-      "slug": "zero-knowledge-proof-zkp",
-      "label": "Zero-Knowledge Proof (ZKP)"
+      "slug": "zero-knowledge-proof",
+      "label": "Zero-Knowledge Proof"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1017/CBO9780511804090"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1090/S0002-9947-1965-0170805-7"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/800157.805047"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1007/978-1-4684-2001-2_9"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/321864.321877"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://doi.org/10.4007/annals.2004.160.781"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1137/0217058"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/0304-3975(79)90044-6"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1137/0204037"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.claymath.org/millennium/p-vs-np/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/195058.195134"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/2559903"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/146585.146609"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/278298.278306"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/509907.510017"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://doi.org/10.4086/toc.2007.v003a006"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2007.01409"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1512.03547"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/1391289.1391291"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1006/jcss.2000.1727"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/3402029"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/FOCS.2017.37"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/1968.1972"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/S0893-6080(05)80010-3"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/SFCS.1994.365700"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/1568318.1568324"
+    },
+    {
+      "id": "27",
+      "rel": "standard",
+      "resource": "https://csrc.nist.gov/Projects/post-quantum-cryptography/post-quantum-cryptography-standardization"
+    },
+    {
+      "id": "28",
+      "rel": "standard",
+      "resource": "https://www.nist.gov/news-events/news/2025/03/nist-selects-hqc-fifth-algorithm-post-quantum-encryption"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/116825.116852"
+    },
+    {
+      "id": "30",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/owl2-profiles/"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1702.01135"
+    },
+    {
+      "id": "32",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2302.13214"
+    },
+    {
+      "id": "33",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/3618260.3649664"
+    },
+    {
+      "id": "34",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/3717823.3718225"
+    },
+    {
+      "id": "35",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1038/s41586-024-08449-y"
+    }
+  ]
 }

@@ -63,12 +63,12 @@
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:transformers",
-        "label": "Transformers"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
-        "id": "urn:ngm:class:attention",
-        "label": "Attention"
+        "id": "urn:ngm:class:attention-mechanism",
+        "label": "Attention Mechanism"
       },
       {
         "id": "urn:ngm:class:deep-learning",
@@ -84,12 +84,12 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:transformers",
-        "label": "Transformers"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
-        "id": "urn:ngm:class:attention",
-        "label": "Attention"
+        "id": "urn:ngm:class:attention-mechanism",
+        "label": "Attention Mechanism"
       },
       {
         "id": "urn:ngm:class:molecular-dynamics",
@@ -234,12 +234,12 @@
   "wikilinks": [],
   "backlinks": [
     {
-      "slug": "attention-weight",
-      "label": "Attention Weight"
+      "slug": "attention-mechanism",
+      "label": "Attention Mechanism"
     },
     {
-      "slug": "attention",
-      "label": "Attention"
+      "slug": "attention-weight",
+      "label": "Attention Weight"
     },
     {
       "slug": "computational-biology",
@@ -250,8 +250,20 @@
       "label": "Computational Modelling"
     },
     {
-      "slug": "transformers",
-      "label": "Transformers"
+      "slug": "proteomics",
+      "label": "Proteomics"
+    },
+    {
+      "slug": "sequence-alignment",
+      "label": "Sequence Alignment"
+    },
+    {
+      "slug": "systems-biology",
+      "label": "Systems Biology"
+    },
+    {
+      "slug": "transformer-architecture",
+      "label": "Transformer Architecture"
     }
   ],
   "reviewBinding": {

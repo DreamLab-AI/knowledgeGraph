@@ -21,13 +21,13 @@ enables:
   - urn:ngm:class:pagerank
 bridgesTo:
   - urn:ngm:class:artificial-intelligence
-  - urn:ngm:class:distributed-systems
-  - urn:ngm:class:dynamical-systems-theory
+  - urn:ngm:class:distributed-system
+  - urn:ngm:class:dynamical-systems
 uses:
   - urn:ngm:class:random-walk
   - urn:ngm:class:ergodicity
 relatedTo:
-  - urn:ngm:class:dynamical-systems-theory
+  - urn:ngm:class:dynamical-systems
   - urn:ngm:class:reinforcement-learning
   - urn:ngm:class:bayesian-inference
   - urn:ngm:class:graph-theory

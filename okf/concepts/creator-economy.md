@@ -4,7 +4,7 @@ type: Class
 title: Creator Economy
 resource: urn:ngm:class:creator-economy
 domain: spatial-computing
-description: Ecosystem enabling individuals and organizations to design, build, and monetize virtual content and experiences through digital marketplaces, tokenization, and economic incentive structures.
+description: The creator economy is the economic system in which individuals publish content for digital consumption, build their own audiences and earn income from them through platform revenue shares, brand partnerships, fan payments, commerce and licensing. It marks a shift of influence and monetisation from traditional media organisations towards independent, often single-person, content businesses.
 maturity: established
 quality: 0.35
 is-a:
@@ -18,7 +18,6 @@ hasPart:
   - urn:ngm:class:digital-marketplace
   - urn:ngm:class:metaverse-content-pipeline
   - urn:ngm:class:monetization-system
-  - urn:ngm:class:content-distribution
 requires:
   - urn:ngm:class:payment-processing
   - urn:ngm:class:blockchain
@@ -30,14 +29,24 @@ enables:
   - urn:ngm:class:nft-minting
   - urn:ngm:class:royalty-distribution
 dependsOn:
-  - urn:ngm:class:decentralized-exchange-dex
+  - urn:ngm:class:decentralised-exchange
   - urn:ngm:class:virtual-currency
   - urn:ngm:class:content-licensing
 bridgesTo:
   - urn:ngm:class:blockchain
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:attention-economy
+  - urn:ngm:class:copyright
+uses:
+  - urn:ngm:class:content-monetisation
+  - urn:ngm:class:advertising
+  - urn:ngm:class:content-discovery
+relatedTo:
+  - urn:ngm:class:platform-economy
+  - urn:ngm:class:gig-economy
+  - urn:ngm:class:content-creation
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Creator Economy
 
-Ecosystem enabling individuals and organizations to design, build, and monetize virtual content and experiences through digital marketplaces, tokenization, and economic incentive structures.
+The creator economy is the economic system in which individuals publish content for digital consumption, build their own audiences and earn income from them through platform revenue shares, brand partnerships, fan payments, commerce and licensing. It marks a shift of influence and monetisation from traditional media organisations towards independent, often single-person, content businesses.

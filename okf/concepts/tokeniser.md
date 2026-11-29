@@ -28,7 +28,7 @@ contrastsWith:
   - urn:ngm:class:character-level-model
   - urn:ngm:class:word-level-tokenisation
 bridgesTo:
-  - urn:ngm:class:speech-recognition
+  - urn:ngm:class:automatic-speech-recognition
   - urn:ngm:class:computer-vision
 uses:
   - urn:ngm:class:subword-tokenisation
@@ -38,8 +38,6 @@ supports:
   - urn:ngm:class:multilingual-models
   - urn:ngm:class:code-generation
 partOf:
-  - urn:ngm:class:natural-language-processing
-  - urn:ngm:class:pretraining
   - urn:ngm:class:natural-language-processing
   - urn:ngm:class:pretraining
 relatedTo:

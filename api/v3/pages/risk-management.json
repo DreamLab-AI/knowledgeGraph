@@ -84,20 +84,12 @@
       {
         "id": "urn:ngm:class:threat-modelling",
         "label": "Threat Modeling"
-      },
-      {
-        "id": "urn:ngm:class:threat-modelling",
-        "label": "Threat Modeling"
       }
     ],
     "implements": [
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
         "label": "NIST AI Risk Management Framework"
-      },
-      {
-        "id": "urn:ngm:class:iso-iec-23894",
-        "label": "ISO 23894"
       },
       {
         "id": "urn:ngm:class:iso-iec-23894",
@@ -143,10 +135,6 @@
       {
         "id": "urn:ngm:class:iso-31000",
         "label": "ISO 31000"
-      },
-      {
-        "id": "urn:ngm:class:eu-ai-act",
-        "label": "EU AI Act"
       },
       {
         "id": "urn:ngm:class:eu-ai-act",
@@ -213,10 +201,6 @@
         "label": "AI Ethics"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
-      },
-      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
       },
@@ -235,6 +219,10 @@
       {
         "id": "urn:ngm:class:algorithmic-accountability",
         "label": "Algorithmic Accountability"
+      },
+      {
+        "id": "urn:ngm:class:algorithmic-bias",
+        "label": "Algorithmic Bias"
       }
     ],
     "requires": [
@@ -301,8 +289,8 @@
         "label": "AI Governance Framework"
       },
       {
-        "id": "urn:ngm:class:ai-transparency-framework",
-        "label": "Ai Transparency Framework"
+        "id": "urn:ngm:class:transparency",
+        "label": "Transparency"
       },
       {
         "id": "urn:ngm:class:ai-governance",
@@ -442,10 +430,6 @@
       "label": "Cyber Security and Cryptography"
     },
     {
-      "slug": "cyber-security-and-cryptography",
-      "label": "Cyber Security and Cryptography"
-    },
-    {
       "slug": "cybersecurity-risk-management",
       "label": "Cybersecurity Risk Management"
     },
@@ -468,6 +452,10 @@
     {
       "slug": "digital-asset-management",
       "label": "Digital Asset Management"
+    },
+    {
+      "slug": "disclosure",
+      "label": "Disclosure"
     },
     {
       "slug": "etsi-domain-governance-and-compliance",
@@ -502,6 +490,10 @@
       "label": "Human in the Loop"
     },
     {
+      "slug": "liability",
+      "label": "Liability"
+    },
+    {
       "slug": "market-risk",
       "label": "Market Risk"
     },
@@ -520,6 +512,10 @@
     {
       "slug": "risk-assessment",
       "label": "Risk Assessment"
+    },
+    {
+      "slug": "shadow-it",
+      "label": "Shadow IT"
     },
     {
       "slug": "treasury-management",

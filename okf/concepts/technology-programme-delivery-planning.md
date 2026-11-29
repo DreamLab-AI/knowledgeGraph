@@ -15,7 +15,7 @@ dependsOn:
   - urn:ngm:class:collaboration
 uses:
   - urn:ngm:class:digital-platform
-  - urn:ngm:class:ai-agent-system
+  - urn:ngm:class:ai-agent
 supports:
   - urn:ngm:class:digital-twin
   - urn:ngm:class:digital-infrastructure

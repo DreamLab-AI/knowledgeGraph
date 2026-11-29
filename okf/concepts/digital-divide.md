@@ -17,18 +17,16 @@ enables:
   - urn:ngm:class:digital-transformation
   - urn:ngm:class:e-government
   - urn:ngm:class:online-learning
-  - urn:ngm:class:online-learning
 contrastsWith:
   - urn:ngm:class:digital-inclusion
   - urn:ngm:class:connected-society
 bridgesTo:
-  - urn:ngm:class:ai-fairness
+  - urn:ngm:class:fairness
   - urn:ngm:class:algorithmic-bias
   - urn:ngm:class:spatial-computing
   - urn:ngm:class:edge-computing
 standardizedBy:
   - urn:ngm:class:itu
-  - urn:ngm:class:sustainable-development-goals
   - urn:ngm:class:sustainable-development-goals
 partOf:
   - urn:ngm:class:social-inequality

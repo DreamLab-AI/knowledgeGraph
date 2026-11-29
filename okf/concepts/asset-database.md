@@ -8,7 +8,7 @@ description: An Asset Database is a structured, queryable repository that stores
 maturity: established
 quality: 0.8
 is-a:
-  - urn:ngm:class:database-system
+  - urn:ngm:class:database
 hasPart:
   - urn:ngm:class:metadata
 uses:

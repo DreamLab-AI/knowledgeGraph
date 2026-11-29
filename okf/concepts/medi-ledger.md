@@ -8,14 +8,14 @@ description: A permissioned blockchain network for the pharmaceutical industry t
 maturity: established
 quality: 0.6
 is-a:
-  - urn:ngm:class:blockchain-application
+  - urn:ngm:class:decentralised-application
 requires:
   - urn:ngm:class:permissioned-blockchain
   - urn:ngm:class:gs1
 enables:
   - urn:ngm:class:provenance
 bridgesTo:
-  - urn:ngm:class:distributed-ledger-technology
+  - urn:ngm:class:distributed-ledger
   - urn:ngm:class:supply-chain
   - urn:ngm:class:pharmaceutical-supply-chain
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}

@@ -71,9 +71,9 @@
       "slug": "cybernetics"
     },
     {
-      "id": "urn:ngm:class:dynamical-systems-theory",
-      "label": "Dynamical Systems Theory",
-      "slug": "dynamical-systems-theory"
+      "id": "urn:ngm:class:dynamical-systems",
+      "label": "Dynamical Systems",
+      "slug": "dynamical-systems"
     },
     {
       "id": "urn:ngm:class:robo-actuation-and-control",
@@ -101,9 +101,9 @@
       "slug": "feedback-systems"
     },
     {
-      "id": "urn:ngm:class:mathematical-physics",
-      "label": "Mathematical Physics",
-      "slug": "mathematical-physics"
+      "id": "urn:ngm:class:mathematical-model",
+      "label": "Mathematical Model",
+      "slug": "mathematical-model"
     },
     {
       "id": "urn:ngm:class:mathematical-science",
@@ -144,6 +144,11 @@
       "id": "urn:ngm:class:machine-learning",
       "label": "Machine Learning",
       "slug": "machine-learning"
+    },
+    {
+      "id": "urn:ngm:class:model",
+      "label": "Model",
+      "slug": "model"
     },
     {
       "id": "urn:ngm:class:robo-robot-type",
@@ -191,6 +196,10 @@
         "label": "Feedback Loop"
       },
       {
+        "id": "urn:ngm:class:optimal-control",
+        "label": "Optimal Control"
+      },
+      {
         "id": "urn:ngm:class:plant-model",
         "label": "Plant Model"
       },
@@ -199,16 +208,12 @@
         "label": "Reference Signal"
       },
       {
+        "id": "urn:ngm:class:robust-control",
+        "label": "Robust Control"
+      },
+      {
         "id": "urn:ngm:class:stability-analysis",
         "label": "Stability Analysis"
-      },
-      {
-        "id": "urn:ngm:class:state-estimation",
-        "label": "State Estimation"
-      },
-      {
-        "id": "urn:ngm:class:calculus",
-        "label": "Calculus"
       }
     ],
     "requires": [
@@ -233,8 +238,8 @@
         "label": "Probability Theory"
       },
       {
-        "id": "urn:ngm:class:real-time-computation",
-        "label": "Real-Time Computation"
+        "id": "urn:ngm:class:real-time-computing",
+        "label": "Real-Time Computing"
       },
       {
         "id": "urn:ngm:class:sensor",
@@ -391,16 +396,16 @@
         "label": "Functional Analysis"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:robotic-system",
         "label": "Robotic System"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:robotics",

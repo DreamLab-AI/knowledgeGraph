@@ -67,52 +67,52 @@
   },
   "sources": [
     {
-      "id": "reference",
+      "id": "1",
       "rel": "reference",
       "resource": "https://www.nasa.gov/smallsat-institute/sst-soa/soa-communications/"
     },
     {
-      "id": "reference",
+      "id": "2",
       "rel": "reference",
       "resource": "https://science.nasa.gov/learn/basics-of-space-flight/chapter10-1/"
     },
     {
-      "id": "reference",
+      "id": "3",
       "rel": "reference",
       "resource": "https://science.nasa.gov/learn/basics-of-space-flight/chapter18-3/"
     },
     {
-      "id": "reference",
+      "id": "4",
       "rel": "reference",
       "resource": "https://deepspace.jpl.nasa.gov/dsndocs/810-005/"
     },
     {
-      "id": "reference",
+      "id": "5",
       "rel": "reference",
       "resource": "https://ccsds.org/publications/bluebooks/"
     },
     {
-      "id": "reference",
+      "id": "6",
       "rel": "reference",
       "resource": "https://ccsds.org/wp-content/uploads/gravity_forms/5-448e85c647331d9cbaf66c096458bdd5/2025/01//232x0b4e1c1.pdf?gv-iframe=true"
     },
     {
-      "id": "reference",
+      "id": "7",
       "rel": "reference",
       "resource": "https://ccsds.org/Pubs/132x0b3.pdf"
     },
     {
-      "id": "reference",
+      "id": "8",
       "rel": "reference",
       "resource": "https://ccsds.org/Pubs/231x0b4e1.pdf"
     },
     {
-      "id": "reference",
+      "id": "9",
       "rel": "reference",
       "resource": "https://ccsds.org/Pubs/355x0b2.pdf"
     },
     {
-      "id": "reference",
+      "id": "10",
       "rel": "reference",
       "resource": "https://www.nasa.gov/directorates/stmd/tech-demo-missions-program/laser-communications-relay-demonstration-lcrd-overview/"
     }

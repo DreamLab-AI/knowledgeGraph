@@ -8,7 +8,7 @@ description: Turtle (Terse RDF Triple Language) is a W3C-standardised serialisat
 maturity: mature
 quality: 0.72
 is-a:
-  - urn:ngm:class:data-serialization
+  - urn:ngm:class:serialisation
 requires:
   - urn:ngm:class:namespace
   - urn:ngm:class:unicode

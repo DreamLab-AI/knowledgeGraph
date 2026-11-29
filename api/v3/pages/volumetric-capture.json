@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Volumetric Capture is the acquisition process that records a subject or environment in three spatial dimensions over time, using arrays of cameras, depth sensors, structured-light projectors, or LiDAR to produce a fully navigable 4D (space + time) representation. The captured data \u2014 typically as dense point-cloud sequences, multi-view video, or neural radiance fields \u2014 can be rendered from any arbitrary viewpoint and replayed freely in time, enabling photorealistic holographic telepresence, immersive sports and entertainment broadcasting, and real-time digital-twin creation. It sits at the convergence of photogrammetry, computer vision, and real-time graphics pipelines, demanding tightly calibrated hardware rigs and specialised compression and streaming infrastructure.",
+  "definition": "Volumetric capture is the recording of a person, object or place as three-dimensional data that changes over time, so that the result can be viewed from any position and replayed at will. It uses synchronised camera arrays, sometimes with depth sensors or lidar, and reconstructs the scene as meshes, point clouds or learned representations such as Gaussian splats. The output is a free-viewpoint, six-degrees-of-freedom recording rather than a single fixed camera view.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:photogrammetry",
@@ -80,18 +80,14 @@
         "label": "360-Degree Video"
       },
       {
-        "id": "urn:ngm:class:360-video",
-        "label": "360-Degree Video"
-      },
-      {
         "id": "urn:ngm:class:stereoscopic-3d",
         "label": "Stereoscopic 3D"
       }
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:gaussian-splatting",
-        "label": "Gaussian Splatting"
+        "id": "urn:ngm:class:3-d-gaussian-splatting",
+        "label": "3D Gaussian Splatting"
       },
       {
         "id": "urn:ngm:class:machine-learning",
@@ -291,8 +287,8 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:camera-models",
-        "label": "Camera Models"
+        "id": "urn:ngm:class:camera-model",
+        "label": "Camera Model"
       },
       {
         "id": "urn:ngm:class:computer-vision-algorithms",
@@ -319,6 +315,14 @@
     ],
     "bridgesTo": [
       {
+        "id": "urn:ngm:class:geodesy",
+        "label": "Geodesy"
+      },
+      {
+        "id": "urn:ngm:class:lidar",
+        "label": "Lidar"
+      },
+      {
         "id": "urn:ngm:class:3-d-reconstruction",
         "label": "3D Reconstruction"
       },
@@ -335,23 +339,31 @@
         "label": "Extended Reality (XR)"
       },
       {
-        "id": "urn:ngm:class:geodesy",
-        "label": "Geodesy"
-      },
-      {
         "id": "urn:ngm:class:gesture-recognition",
         "label": "Gesture Recognition"
       },
       {
         "id": "urn:ngm:class:location-based-service",
         "label": "Location Based Service"
-      },
-      {
-        "id": "urn:ngm:class:augmented-reality",
-        "label": "Augmented Reality"
       }
     ],
     "uses": [
+      {
+        "id": "urn:ngm:class:bundle-adjustment",
+        "label": "Bundle Adjustment"
+      },
+      {
+        "id": "urn:ngm:class:epipolar-geometry",
+        "label": "Epipolar Geometry"
+      },
+      {
+        "id": "urn:ngm:class:ground-control-point",
+        "label": "Ground Control Point"
+      },
+      {
+        "id": "urn:ngm:class:multi-view-stereo",
+        "label": "Multi-View Stereo"
+      },
       {
         "id": "urn:ngm:class:computer-vision",
         "label": "Computer Vision"
@@ -367,22 +379,6 @@
       {
         "id": "urn:ngm:class:gpu-computing",
         "label": "GPU Computing"
-      },
-      {
-        "id": "urn:ngm:class:hand-tracking",
-        "label": "Hand Tracking"
-      },
-      {
-        "id": "urn:ngm:class:haptic-feedback",
-        "label": "Haptic Feedback"
-      },
-      {
-        "id": "urn:ngm:class:head-mounted-display",
-        "label": "Head-Mounted Display"
-      },
-      {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
       }
     ],
     "supports": [
@@ -417,6 +413,14 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:3-d-gaussian-splatting",
+        "label": "3D Gaussian Splatting"
+      },
+      {
+        "id": "urn:ngm:class:neural-radiance-field",
+        "label": "Neural Radiance Field"
+      },
+      {
         "id": "urn:ngm:class:avatar-system",
         "label": "Avatar System"
       },
@@ -439,26 +443,18 @@
       {
         "id": "urn:ngm:class:positioning-navigation-and-timing",
         "label": "Positioning Navigation and Timing"
-      },
-      {
-        "id": "urn:ngm:class:affective-computing",
-        "label": "Affective Computing"
-      },
-      {
-        "id": "urn:ngm:class:conversational-ai",
-        "label": "Conversational AI"
       }
     ]
   },
   "wikilinks": [],
   "backlinks": [
     {
-      "slug": "etsi-domain-immersive-reality-capture-crossover",
-      "label": "ETSI Domain Immersive + Reality Capture Crossover"
+      "slug": "3-d-gaussian-splatting",
+      "label": "3D Gaussian Splatting"
     },
     {
-      "slug": "gaussian-splatting",
-      "label": "Gaussian Splatting"
+      "slug": "etsi-domain-immersive-reality-capture-crossover",
+      "label": "ETSI Domain Immersive + Reality Capture Crossover"
     },
     {
       "slug": "motion-capture",
@@ -485,5 +481,67 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.lowpass.cc/p/microsoft-mixed-reality-capture-studios-layoffs"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://mixed-news.com/en/microsoft-lays-off-mixed-reality-studio-staff/"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.jonpeddie.com/news/microsofts-mrcs-rehomed-at-arcturus/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://bestinxr.com/post/best-volumetric-video-companies"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2512.15719"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://digitalproduction.com/2025/07/30/dual-export-4dviews-adds-gaussian-splatting-to-holosys/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://eyeline-labs.github.io/DEGS/"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://www.mpeg.org/meetings/mpeg-152/"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://committee.iso.org/standard/94078.html?browse=ics"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.nokia.com/blog/nokia-showcased-pioneering-dash-based-volumetric-video-streaming-at-ibc-2026/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://metaverse-standards.org/wp-content/uploads/V-PCC-coding-profiles.pdf"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://www.3gpp.org/ftp/tsg_SA/WG4_CODEC/TSGS4_133-e/Inbox/Drafts/Video/S4-251321_Gaps_and_Optimization_IDCC_PH_QCOM_PH_IDCC.docx"
+    }
+  ]
 }

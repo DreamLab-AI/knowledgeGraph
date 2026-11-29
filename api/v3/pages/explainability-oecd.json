@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "The OECD AI Principle (1.3) requiring that people affected by AI-based outcomes are able to understand how and why particular decisions or recommendations were reached. Explanations must be contextually appropriate, enable meaningful contestation, and illuminate causal factors\u2014operationalised through LIME, SHAP, attention visualisation, and inherently interpretable model architectures.",
+  "definition": "Explainability, in the OECD sense, is the commitment in Principle 1.3 of the OECD Recommendation on Artificial Intelligence that AI actors give people affected by an AI system plain, context-appropriate information about the data, factors, processes and logic behind an output, so that they can understand it and, if adversely affected, challenge it. It is a non-binding, technology-neutral intergovernmental standard that national laws and technical standards now operationalise.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-governance-and-ethics",
@@ -94,10 +94,6 @@
         "label": "AI Ethics"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
-      },
-      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
       },
@@ -116,6 +112,10 @@
       {
         "id": "urn:ngm:class:algorithmic-accountability",
         "label": "Algorithmic Accountability"
+      },
+      {
+        "id": "urn:ngm:class:algorithmic-bias",
+        "label": "Algorithmic Bias"
       }
     ],
     "requires": [
@@ -182,8 +182,8 @@
         "label": "AI Governance Framework"
       },
       {
-        "id": "urn:ngm:class:ai-transparency-framework",
-        "label": "Ai Transparency Framework"
+        "id": "urn:ngm:class:transparency",
+        "label": "Transparency"
       },
       {
         "id": "urn:ngm:class:ai-governance",
@@ -210,5 +210,127 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://legalinstruments.oecd.org/en/instruments/oecd-legal-0449"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://one.oecd.org/document/C/MIN(2024)16/FINAL/en/pdf"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://one.oecd.org/document/C/MIN(2024)17/en"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.oecd.org/en/topics/sub-issues/ai-principles.html"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://legalinstruments.oecd.org/api/instruments/OECD-LEGAL-0449"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.darpa.mil/research/programs/explainable-artificial-intelligence"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://onlinelibrary.wiley.com/doi/full/10.1002/ail2.61"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/1602.04938"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://papers.nips.cc/paper_files/paper/2017/file/8a20a8621978632d76c43dfd28b67767-Paper.pdf"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/pdf/1711.00399"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s42256-019-0048-x"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/pdf/1908.04626v2"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2306.06123"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/1911.02508v2"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2305.04388"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=960042"
+    },
+    {
+      "id": "17",
+      "rel": "standard",
+      "resource": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-13"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/navigating-ai-act"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2608.02699"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.europarl.europa.eu/legislative-train/theme-internal-market-and-consumer-protection-imco/file-digital-omnibus-on-ai"
+    },
+    {
+      "id": "21",
+      "rel": "standard",
+      "resource": "https://ai-act-service-desk.ec.europa.eu/en/ai-act-explorer"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://eur-lex.europa.eu/legal-content/EN/SUM/?uri=celex:62022CJ0203"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://quality.arc42.org/standards/nist-ai-rmf"
+    },
+    {
+      "id": "25",
+      "rel": "standard",
+      "resource": "https://www.iso.org/cms/live/live/en/sites/isoorg/contents/data/committee/67/94/6794475/x/catalogue/"
+    }
+  ]
 }

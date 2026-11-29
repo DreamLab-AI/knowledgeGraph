@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "The first making available of an AI system or general-purpose AI model on the EU Union market, as defined in EU AI Act Article 3(12). This act triggers the full set of provider obligations under the Act, including risk management, technical documentation, conformity assessment, CE marking, and post-market monitoring, and applies regardless of whether the system is offered for payment or free of charge.",
+  "definition": "Placing on the market is the first making available of an AI system or general-purpose AI model on the European Union market. Defined in Article 3 of the EU Artificial Intelligence Act, it is the legal moment at which a provider's obligations attach: documentation, conformity assessment, CE marking and post-market duties for high-risk systems, and transparency, copyright and safety duties for general-purpose models. It applies whether the product is sold or supplied free of charge.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:sc-governance-and-safety",
@@ -61,8 +61,8 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:provider",
-        "label": "Provider"
+        "id": "urn:ngm:class:ai-provider",
+        "label": "AI Provider"
       },
       {
         "id": "urn:ngm:class:importer",
@@ -187,8 +187,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",
@@ -343,5 +343,47 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:C:2022:247:TOC"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/guidelines-obligations-general-purpose-ai-providers"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://ai-act-service-desk.ec.europa.eu/sites/default/files/2025-07/guidelines_on_the_scope_of_the_obligations_for_generalpurpose_ai_models_established_by_regulation_1cx2atxgq79us4n3x8jfgyy1qlm_118340-3.pdf"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2019/1020/oj"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1910754"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/j.clsr.2021.105567"
+    }
+  ]
 }

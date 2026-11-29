@@ -17,7 +17,7 @@ requires:
   - urn:ngm:class:communication-capabilities
   - urn:ngm:class:social-intelligence
   - urn:ngm:class:social-awareness
-  - urn:ngm:class:speech-recognition
+  - urn:ngm:class:automatic-speech-recognition
 enables:
   - urn:ngm:class:assistive-robotics
   - urn:ngm:class:human-robot-collaboration

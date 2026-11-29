@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A robot actuator is an electromechanical, pneumatic, hydraulic, or shape-memory device that converts stored or supplied energy into controlled mechanical motion, forming the effector substrate through which a robotic system exerts forces and displacements on its environment. Actuators are the physical implementation layer between a robot's control system and its mechanical structure, determining the speed, force, precision, and compliance characteristics achievable by the overall system. Modern robot actuators range from high-torque servo motors and linear voice-coil drives to soft pneumatic bellows and piezoelectric micro-actuators, each presenting distinct trade-offs in power density, bandwidth, back-drivability, and safety. The selection and design of actuators is a primary determinant of robot morphology, task capability, and energy efficiency across manipulation, locomotion, and human-collaborative applications.",
+  "definition": "A robot actuator is the device in a robot that converts supplied energy, electrical, hydraulic, pneumatic or thermal, into controlled mechanical motion or force. It sits between the controller and the mechanical structure of a [[Robot Joint]] or limb, and so sets the speed, force, precision and compliance a robot can achieve. Common types are electric motors with reduction gearing, hydraulic and pneumatic cylinders, piezoelectric stacks and shape-memory or polymer artificial muscles.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:robo-actuation-and-control",
@@ -78,10 +78,6 @@
       {
         "id": "urn:ngm:class:robot-locomotion",
         "label": "Robot Locomotion"
-      },
-      {
-        "id": "urn:ngm:class:motion-planning",
-        "label": "Robot Motion Planning"
       }
     ],
     "dependsOn": [
@@ -96,7 +92,7 @@
     ],
     "implements": [
       {
-        "id": "urn:ngm:class:series-elastic-actuation",
+        "id": "urn:ngm:class:series-elastic-actuator",
         "label": "Series Elastic Actuation"
       },
       {
@@ -146,10 +142,6 @@
       {
         "id": "urn:ngm:class:end-effector",
         "label": "Robot End-Effector"
-      },
-      {
-        "id": "urn:ngm:class:end-effector",
-        "label": "Robot End-Effector"
       }
     ],
     "standardizedBy": [
@@ -170,10 +162,6 @@
       {
         "id": "urn:ngm:class:robot-joint",
         "label": "Robot Joint"
-      },
-      {
-        "id": "urn:ngm:class:manipulator",
-        "label": "Robotic Manipulator"
       },
       {
         "id": "urn:ngm:class:manipulator",
@@ -279,8 +267,8 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:actuators",
-        "label": "Actuators"
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
       },
       {
         "id": "urn:ngm:class:control-system",
@@ -291,8 +279,8 @@
         "label": "Kinematics"
       },
       {
-        "id": "urn:ngm:class:sensors",
-        "label": "Sensors"
+        "id": "urn:ngm:class:sensor",
+        "label": "Sensor"
       },
       {
         "id": "urn:ngm:class:agile-software-development",
@@ -383,11 +371,11 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
-        "id": "urn:ngm:class:agents",
+        "id": "urn:ngm:class:agent",
         "label": "Intelligent Agents"
       },
       {
@@ -489,8 +477,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -515,7 +503,7 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
@@ -544,5 +532,42 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://ieeexplore.ieee.org/document/525827"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://control.ros.org/"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/22244.html"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.automate.org/robotics/blogs/updated-iso-10218-faq"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://webstore.ansi.org/preview-pages/ISO/preview_ISO+10218-2-2025.pdf"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://bostondynamics.com/blog/boston-dynamics-unveils-new-atlas-robot-to-revolutionize-industry/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://insideevs.com/features/783622/boston-dynamics-atlas-hyundai-production/"
+    }
+  ]
 }

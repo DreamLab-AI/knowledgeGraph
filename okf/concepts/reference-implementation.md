@@ -8,7 +8,7 @@ description: A reference implementation is an authoritative, openly available re
 maturity: established
 quality: 0.62
 is-a:
-  - urn:ngm:class:open-standards
+  - urn:ngm:class:open-standard
 hasPart:
   - urn:ngm:class:api
 requires:
@@ -17,7 +17,7 @@ enables:
   - urn:ngm:class:interoperability
   - urn:ngm:class:semantic-interoperability
 implements:
-  - urn:ngm:class:open-standards
+  - urn:ngm:class:open-standard
   - urn:ngm:class:interoperability-standard
 contrastsWith:
   - urn:ngm:class:reference-architecture
@@ -27,9 +27,9 @@ uses:
   - urn:ngm:class:reference-architecture
 supports:
   - urn:ngm:class:interoperability
-  - urn:ngm:class:open-standards
+  - urn:ngm:class:open-standard
 partOf:
-  - urn:ngm:class:open-standards
+  - urn:ngm:class:open-standard
   - urn:ngm:class:interoperability-standard
 relatedTo:
   - urn:ngm:class:governance

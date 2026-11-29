@@ -82,10 +82,6 @@
       {
         "id": "urn:ngm:class:sensor-data",
         "label": "Raw Sensor Data"
-      },
-      {
-        "id": "urn:ngm:class:sensor-data",
-        "label": "Raw Sensor Data"
       }
     ],
     "bridgesTo": [
@@ -100,7 +96,7 @@
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:imu",
+        "id": "urn:ngm:class:inertial-measurement-unit",
         "label": "IMU"
       },
       {
@@ -118,8 +114,8 @@
     ],
     "supports": [
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
       },
       {
         "id": "urn:ngm:class:robot-operating-system",
@@ -141,8 +137,8 @@
         "label": "Perception and Sensing"
       },
       {
-        "id": "urn:ngm:class:robot-perception",
-        "label": "Robot Perception"
+        "id": "urn:ngm:class:robotics-perception",
+        "label": "Robotics Perception"
       }
     ],
     "relatedTo": [
@@ -240,6 +236,10 @@
     ],
     "enables": [
       {
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
+      },
+      {
         "id": "urn:ngm:class:depth-sensing",
         "label": "Depth Sensing"
       },
@@ -254,10 +254,6 @@
       {
         "id": "urn:ngm:class:spatial-audio",
         "label": "Spatial Audio"
-      },
-      {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
       },
       {
         "id": "urn:ngm:class:autonomous-system",
@@ -366,8 +362,8 @@
         "label": "Reconstruction"
       },
       {
-        "id": "urn:ngm:class:render-pipeline",
-        "label": "Render Pipeline"
+        "id": "urn:ngm:class:rendering-pipeline",
+        "label": "Rendering Pipeline"
       },
       {
         "id": "urn:ngm:class:speckle-filtering",

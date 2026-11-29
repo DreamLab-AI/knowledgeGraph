@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Anti-Money Laundering (AML) encompasses the legislative frameworks, regulatory obligations, and operational procedures that financial institutions and other regulated entities must implement to detect, prevent, and report the concealment and integration of proceeds from criminal activity. AML programmes are built around customer due diligence (CDD), enhanced due diligence (EDD) for high-risk relationships, continuous transaction monitoring, suspicious activity reporting (SAR), and sanctions screening against watch-lists maintained by bodies such as OFAC, the EU, and the UN. International standards are promulgated by the Financial Action Task Force (FATF) through its Forty Recommendations and transposed into national law by member jurisdictions, covering banks, virtual asset service providers (VASPs), lawyers, accountants, and real-estate agents. Modern AML increasingly relies on machine learning, graph analytics, and RegTech automation to surface complex layering schemes that evade traditional rule-based systems.",
+  "definition": "Anti-money laundering (AML) is the body of law, regulation and operating practice that obliges banks, payment firms and other designated businesses to identify their customers, watch for and report transactions that may disguise the proceeds of crime, and keep records for investigators. It is set internationally by the Financial Action Task Force and implemented through national statutes and supervisors. In practice it combines customer due diligence, monitoring, reporting and sanctions controls, increasingly supported by data analytics.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:regulatory-compliance",
@@ -46,14 +46,6 @@
       {
         "id": "urn:ngm:class:sanctions-screening",
         "label": "Sanctions Screening"
-      },
-      {
-        "id": "urn:ngm:class:know-your-customer",
-        "label": "Know Your Customer"
-      },
-      {
-        "id": "urn:ngm:class:suspicious-activity-report",
-        "label": "Suspicious Activity Reporting"
       },
       {
         "id": "urn:ngm:class:know-your-customer",
@@ -116,10 +108,6 @@
         "label": "Financial Anonymity"
       },
       {
-        "id": "urn:ngm:class:financial-privacy",
-        "label": "Financial Anonymity"
-      },
-      {
         "id": "urn:ngm:class:fraud-detection",
         "label": "Fraud Detection"
       },
@@ -167,8 +155,8 @@
     "supports": [],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:financial-action-task-force",
-        "label": "Financial Action Task Force"
+        "id": "urn:ngm:class:fatf",
+        "label": "FATF"
       },
       {
         "id": "urn:ngm:class:basel-committee-on-banking-supervision",
@@ -195,8 +183,8 @@
         "label": "Financial Crime"
       },
       {
-        "id": "urn:ngm:class:regtech",
-        "label": "RegTech"
+        "id": "urn:ngm:class:regulatory-technology",
+        "label": "Regulatory Technology"
       },
       {
         "id": "urn:ngm:class:financial-regulation",
@@ -303,16 +291,16 @@
         "label": "Human Oversight"
       },
       {
+        "id": "urn:ngm:class:aml-kyc-compliance",
+        "label": "AML KYC Compliance"
+      },
+      {
         "id": "urn:ngm:class:financial-infrastructure",
         "label": "Financial Infrastructure"
       },
       {
         "id": "urn:ngm:class:financial-regulation",
         "label": "Financial Regulation"
-      },
-      {
-        "id": "urn:ngm:class:kyc-aml",
-        "label": "KYC/AML"
       },
       {
         "id": "urn:ngm:class:interpretability",
@@ -429,8 +417,8 @@
         "label": "Cryptocurrency"
       },
       {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       },
       {
         "id": "urn:ngm:class:tokenization",
@@ -463,8 +451,8 @@
         "label": "Cryptography"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       },
       {
         "id": "urn:ngm:class:ai-impact-assessment",
@@ -535,7 +523,7 @@
         "label": "EU AI Act"
       },
       {
-        "id": "urn:ngm:class:g7-hiroshima-ai-process",
+        "id": "urn:ngm:class:hiroshima-ai-process",
         "label": "G7 Hiroshima AI Process"
       },
       {
@@ -549,12 +537,20 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:ai-governance",
+        "label": "AI Governance"
+      },
+      {
         "id": "urn:ngm:class:ai-governance-framework",
         "label": "AI Governance Framework"
       },
       {
         "id": "urn:ngm:class:ai-risk-management",
         "label": "AI Risk Management"
+      },
+      {
+        "id": "urn:ngm:class:compliance",
+        "label": "Compliance"
       },
       {
         "id": "urn:ngm:class:data-protection",
@@ -565,20 +561,12 @@
         "label": "Open Banking"
       },
       {
-        "id": "urn:ngm:class:regulatory-technology",
-        "label": "Regulatory Technology"
-      },
-      {
         "id": "urn:ngm:class:accountability",
         "label": "Accountability"
       },
       {
-        "id": "urn:ngm:class:ai-transparency-framework",
-        "label": "Ai Transparency Framework"
-      },
-      {
-        "id": "urn:ngm:class:ai-alignment",
-        "label": "AI Alignment"
+        "id": "urn:ngm:class:transparency",
+        "label": "Transparency"
       }
     ]
   },
@@ -586,10 +574,6 @@
     {
       "slug": "classification",
       "label": "Classification"
-    },
-    {
-      "slug": "anti-money-laundering",
-      "label": "Anti-Money Laundering"
     },
     {
       "slug": "financial-services",
@@ -622,16 +606,16 @@
       "label": "Crypto Regulation"
     },
     {
-      "slug": "cryptocurrency-regulation",
-      "label": "Cryptocurrency Regulation"
-    },
-    {
       "slug": "digital-asset-risks",
       "label": "Digital Asset Risks"
     },
     {
       "slug": "elliptic",
       "label": "Elliptic"
+    },
+    {
+      "slug": "enforcement",
+      "label": "Enforcement"
     },
     {
       "slug": "fatf-recommendation-16",
@@ -658,6 +642,10 @@
       "label": "Know Your Customer"
     },
     {
+      "slug": "onboarding",
+      "label": "Onboarding"
+    },
+    {
       "slug": "privacy-preserving-blockchain",
       "label": "Privacy Preserving Blockchain"
     },
@@ -672,6 +660,10 @@
     {
       "slug": "regulatory-reporting",
       "label": "Regulatory Reporting"
+    },
+    {
+      "slug": "supervisory-technology",
+      "label": "Supervisory Technology"
     },
     {
       "slug": "token",
@@ -690,5 +682,167 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.unodc.org/unodc/en/money-laundering/overview.html"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.fincen.gov/resources/history-anti-money-laundering-laws"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.congress.gov/crs-product/IF11064"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.fatf-gafi.org/en/the-fatf/history-of-the-fatf.html"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://www.fatf-gafi.org/en/publications/Fatfrecommendations/Fatf-recommendations.html"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.fatf-gafi.org/en/topics/high-risk-and-other-monitored-jurisdictions.html"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.fatf-gafi.org/en/publications/Fatfgeneral/outcomes-fatf-plenary-october-2026.html"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.fatf-gafi.org/en/publications/High-risk-and-other-monitored-jurisdictions/increased-monitoring-october-2026.html"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.fatf-gafi.org/en/publications/High-risk-and-other-monitored-jurisdictions/call-for-action-october-2026.html"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.twobirds.com/en/insights/2024/global/eu-aml-package-%E2%80%93-a-new-adventure-begins"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2024/1624/oj/eng"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.globalrelay.com/resources/the-compliance-hub/rules-and-regulations/eu-anti-money-laundering-regulation-amlr-and-amla-what-financial-firms-need-to-do-before-july-2027/"
+    },
+    {
+      "id": "13",
+      "rel": "standard",
+      "resource": "https://www.legislation.gov.uk/uksi/2017/692"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://assets.publishing.service.gov.uk/media/68f609dc2f0fc56403a3d0c7/AML_Supervision_Reform_Response_Document_FINAL.pdf"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.fca.org.uk/firms/aml-supervisory-reform"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://assets.publishing.service.gov.uk/media/6a33d34c6422bec01b117788/Powers_Consultation_Response.pdf"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.fincen.gov/boi"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.fincen.gov/system/files/2026-04/Program-NPRM-FactSheet.pdf"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.govinfo.gov/content/pkg/FR-2026-04-10/html/2026-07033.htm"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.federalregister.gov/documents/2026/04/10/2026-06948/anti-money-laundering-and-countering-the-financing-of-terrorism-programs"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.federalregister.gov/documents/full_text/html/2026/04/10/2026-06963.html"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://amlcft.bnm.gov.my/media/gcsjfq3n/2025-targeted-upate-va-vasp-june-2025.pdf"
+    },
+    {
+      "id": "23",
+      "rel": "standard",
+      "resource": "https://www.fatf-gafi.org/en/publications/Fatfrecommendations/update-Recommendation-16-payment-transparency-june-2025.html"
+    },
+    {
+      "id": "24",
+      "rel": "standard",
+      "resource": "https://www.fatf-gafi.org/content/dam/fatf-gafi/recommendations/Explanatory%20note%20for%20revised%20R.16.pdf.coredownload.pdf"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://www.fatf-gafi.org/en/publications/Fatfrecommendations/R16-Public-Consultation-June-2026.html"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://www.bis.org/publications/fsi-insight-18-suptech-applications-anti-money-laundering.pdf"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://www.fatf-gafi.org/content/dam/fatf-gafi/guidance/Opportunities-Challenges-of-New-Technologies-for-AML-CFT.pdf.coredownload.pdf"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://www.fatf-gafi.org/content/dam/fatf-gafi/guidance/Digital-Transformation-executive-summary.pdf.coredownload.pdf"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://www.ifc.org/content/dam/ifc/doc/2026/optimizing-aml-cft-risk-management-with-technology-and-analytics.pdf"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://www.regulationtomorrow.com/2026/11/monthly-cross-border-aml-update-2/"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://www.iaca.int/media/attachments/2026/02/25/iaca_research-paper_alida-radoncic.pdf"
+    },
+    {
+      "id": "32",
+      "rel": "reference",
+      "resource": "https://www.fatf-gafi.org/content/dam/fatf-gafi/reports/cyber-enabled-fraud-paper.pdf.coredownload.inline.pdf"
+    }
+  ]
 }

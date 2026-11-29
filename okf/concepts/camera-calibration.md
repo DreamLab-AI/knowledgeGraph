@@ -25,12 +25,9 @@ dependsOn:
   - urn:ngm:class:corner-detection
 contrastsWith:
   - urn:ngm:class:calibration
-  - urn:ngm:class:calibration
   - urn:ngm:class:radiometric-calibration
 bridgesTo:
   - urn:ngm:class:robotics-perception
-  - urn:ngm:class:autonomous-vehicle
-  - urn:ngm:class:lidar
   - urn:ngm:class:autonomous-vehicle
   - urn:ngm:class:lidar
 uses:
@@ -38,7 +35,7 @@ uses:
   - urn:ngm:class:non-linear-least-squares
   - urn:ngm:class:chessboard-pattern
 supports:
-  - urn:ngm:class:slam
+  - urn:ngm:class:simultaneous-localisation-and-mapping
   - urn:ngm:class:sensor-fusion
   - urn:ngm:class:stereo-vision
   - urn:ngm:class:structure-from-motion

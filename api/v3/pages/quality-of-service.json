@@ -51,8 +51,8 @@
         "label": "Telecollaboration"
       },
       {
-        "id": "urn:ngm:class:low-latency-networking",
-        "label": "Low-Latency Networking"
+        "id": "urn:ngm:class:low-latency-network",
+        "label": "Low-Latency Network"
       },
       {
         "id": "urn:ngm:class:service-level-agreement",
@@ -66,10 +66,6 @@
       },
       {
         "id": "urn:ngm:class:routing-protocol",
-        "label": "Routing"
-      },
-      {
-        "id": "urn:ngm:class:routing",
         "label": "Routing"
       }
     ],
@@ -135,10 +131,6 @@
       {
         "id": "urn:ngm:class:ieee-802-x",
         "label": "IEEE 802.1"
-      },
-      {
-        "id": "urn:ngm:class:ieee-802-x",
-        "label": "IEEE 802.1"
       }
     ],
     "partOf": [],
@@ -195,12 +187,24 @@
         "label": "Content Delivery Network"
       },
       {
+        "id": "urn:ngm:class:dns",
+        "label": "DNS"
+      },
+      {
         "id": "urn:ngm:class:edge-computing",
         "label": "Edge Computing"
       },
       {
+        "id": "urn:ngm:class:load-balancer",
+        "label": "Load Balancer"
+      },
+      {
         "id": "urn:ngm:class:network-component",
         "label": "Network Component"
+      },
+      {
+        "id": "urn:ngm:class:network-function-virtualization",
+        "label": "Network Function Virtualisation"
       },
       {
         "id": "urn:ngm:class:network-protocol",
@@ -209,18 +213,6 @@
       {
         "id": "urn:ngm:class:software-defined-networking",
         "label": "Software-Defined Networking"
-      },
-      {
-        "id": "urn:ngm:class:communication-protocol",
-        "label": "Communication Protocol"
-      },
-      {
-        "id": "urn:ngm:class:distributed-system",
-        "label": "Distributed System"
-      },
-      {
-        "id": "urn:ngm:class:internet-of-things",
-        "label": "Internet of Things"
       }
     ],
     "requires": [
@@ -237,6 +229,10 @@
         "label": "Physical Layer"
       },
       {
+        "id": "urn:ngm:class:traffic-engineering",
+        "label": "Traffic Engineering"
+      },
+      {
         "id": "urn:ngm:class:data-centre",
         "label": "Data Center"
       },
@@ -251,10 +247,6 @@
       {
         "id": "urn:ngm:class:computational-infrastructure",
         "label": "Computational Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:neural-network",
-        "label": "Neural Network"
       }
     ],
     "enables": [
@@ -263,12 +255,20 @@
         "label": "Cloud Computing"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
+      },
+      {
+        "id": "urn:ngm:class:federated-learning",
+        "label": "Federated Learning"
       },
       {
         "id": "urn:ngm:class:internet-of-things",
         "label": "Internet of Things"
+      },
+      {
+        "id": "urn:ngm:class:metaverse-infrastructure",
+        "label": "Metaverse Infrastructure"
       },
       {
         "id": "urn:ngm:class:real-time-communication",
@@ -281,17 +281,25 @@
       {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
-      },
-      {
-        "id": "urn:ngm:class:distributed-collaboration",
-        "label": "Distributed Collaboration"
-      },
-      {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
       }
     ],
     "dependsOn": [
+      {
+        "id": "urn:ngm:class:bandwidth-adaptation",
+        "label": "Bandwidth Adaptation"
+      },
+      {
+        "id": "urn:ngm:class:latency",
+        "label": "Latency"
+      },
+      {
+        "id": "urn:ngm:class:network-protocol",
+        "label": "Network Protocol"
+      },
+      {
+        "id": "urn:ngm:class:optical-fibre",
+        "label": "Optical Fibre"
+      },
       {
         "id": "urn:ngm:class:power-infrastructure",
         "label": "Power Infrastructure"
@@ -303,8 +311,16 @@
     ],
     "contrastsWith": [
       {
+        "id": "urn:ngm:class:compute-infrastructure",
+        "label": "Compute Infrastructure"
+      },
+      {
         "id": "urn:ngm:class:overlay-network",
         "label": "Overlay Network"
+      },
+      {
+        "id": "urn:ngm:class:storage-infrastructure",
+        "label": "Storage Infrastructure"
       },
       {
         "id": "urn:ngm:class:application-layer",
@@ -317,8 +333,16 @@
         "label": "Blockchain Network"
       },
       {
+        "id": "urn:ngm:class:decentralised-network",
+        "label": "Decentralised Network"
+      },
+      {
         "id": "urn:ngm:class:federated-learning",
         "label": "Federated Learning"
+      },
+      {
+        "id": "urn:ngm:class:inference-infrastructure",
+        "label": "AI Inference Infrastructure"
       },
       {
         "id": "urn:ngm:class:data",
@@ -335,14 +359,12 @@
       {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
-      },
+      }
+    ],
+    "uses": [
       {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
-      },
-      {
-        "id": "urn:ngm:class:telecollaboration",
-        "label": "Telecollaboration"
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -353,6 +375,10 @@
       {
         "id": "urn:ngm:class:autonomous-system",
         "label": "Autonomous Systems"
+      },
+      {
+        "id": "urn:ngm:class:internet-of-things",
+        "label": "Internet of Things"
       },
       {
         "id": "urn:ngm:class:spatial-computing",
@@ -381,8 +407,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -392,6 +418,10 @@
       }
     ],
     "relatedTo": [
+      {
+        "id": "urn:ngm:class:5-g-network",
+        "label": "5G Networks"
+      },
       {
         "id": "urn:ngm:class:cybersecurity",
         "label": "Cybersecurity"
@@ -419,10 +449,6 @@
       {
         "id": "urn:ngm:class:edge-computing",
         "label": "Edge Computing"
-      },
-      {
-        "id": "urn:ngm:class:microservices",
-        "label": "Microservices"
       }
     ]
   },

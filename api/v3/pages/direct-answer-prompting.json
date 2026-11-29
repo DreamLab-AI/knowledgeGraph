@@ -48,7 +48,7 @@
     "implements": [],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:chain-of-thought-reasoning",
+        "id": "urn:ngm:class:chain-of-thought",
         "label": "Chain-of-Thought Reasoning"
       },
       {
@@ -120,6 +120,11 @@
       "id": "urn:ngm:class:applied-artificial-intelligence",
       "label": "Applied Artificial Intelligence",
       "slug": "applied-artificial-intelligence"
+    },
+    {
+      "id": "urn:ngm:class:generative-ai-engineering",
+      "label": "Generative AI Engineering",
+      "slug": "generative-ai-engineering"
     },
     {
       "id": "urn:ngm:class:human-computer-interaction",
@@ -209,18 +214,18 @@
         "label": "Prompt Template"
       },
       {
-        "id": "urn:ngm:class:prompt-templates",
-        "label": "Prompt Templates"
-      },
-      {
         "id": "urn:ngm:class:re-act",
         "label": "ReAct"
+      },
+      {
+        "id": "urn:ngm:class:self-consistency",
+        "label": "Self-Consistency"
       }
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:attention",
-        "label": "Attention"
+        "id": "urn:ngm:class:attention-mechanism",
+        "label": "Attention Mechanism"
       },
       {
         "id": "urn:ngm:class:instruction-following",
@@ -239,30 +244,30 @@
         "label": "RLHF"
       },
       {
+        "id": "urn:ngm:class:tokenization",
+        "label": "Tokenization"
+      },
+      {
         "id": "urn:ngm:class:transformer-architecture",
         "label": "Transformer Architecture"
       },
       {
-        "id": "urn:ngm:class:human-oversight",
-        "label": "Human Oversight"
-      },
-      {
-        "id": "urn:ngm:class:reward-modelling",
-        "label": "Reward Modelling"
+        "id": "urn:ngm:class:human-feedback",
+        "label": "Human Feedback"
       }
     ],
     "enables": [
+      {
+        "id": "urn:ngm:class:agent",
+        "label": "Agent"
+      },
       {
         "id": "urn:ngm:class:agentic-internet",
         "label": "Agentic Internet"
       },
       {
-        "id": "urn:ngm:class:agents",
-        "label": "Agents"
-      },
-      {
-        "id": "urn:ngm:class:chatbots",
-        "label": "Chatbots"
+        "id": "urn:ngm:class:chatbot",
+        "label": "Chatbot"
       },
       {
         "id": "urn:ngm:class:cli-multi-agent-systems",
@@ -277,12 +282,12 @@
         "label": "Reasoning"
       },
       {
-        "id": "urn:ngm:class:retrieval-augmented-generation",
-        "label": "Retrieval-Augmented Generation"
+        "id": "urn:ngm:class:reasoning-trace",
+        "label": "Reasoning Trace"
       },
       {
-        "id": "urn:ngm:class:structured-output",
-        "label": "Structured Output"
+        "id": "urn:ngm:class:retrieval-augmented-generation",
+        "label": "Retrieval-Augmented Generation"
       }
     ],
     "dependsOn": [
@@ -291,12 +296,16 @@
         "label": "Artificial General Intelligence"
       },
       {
-        "id": "urn:ngm:class:attention",
-        "label": "Attention"
+        "id": "urn:ngm:class:attention-mechanism",
+        "label": "Attention Mechanism"
       },
       {
         "id": "urn:ngm:class:context-window",
         "label": "Context Window"
+      },
+      {
+        "id": "urn:ngm:class:instruction-tuning",
+        "label": "Instruction Tuning"
       },
       {
         "id": "urn:ngm:class:neural-network-text-tokenisation",
@@ -311,12 +320,8 @@
         "label": "Transformer Architecture"
       },
       {
-        "id": "urn:ngm:class:attention-mechanism",
-        "label": "Attention Mechanism"
-      },
-      {
-        "id": "urn:ngm:class:natural-language-understanding",
-        "label": "Natural Language Understanding"
+        "id": "urn:ngm:class:deep-learning",
+        "label": "Deep Learning"
       }
     ],
     "implements": [
@@ -341,16 +346,16 @@
         "label": "Instruction Following"
       },
       {
+        "id": "urn:ngm:class:prompt-caching",
+        "label": "Prompt Caching"
+      },
+      {
         "id": "urn:ngm:class:re-act",
         "label": "ReAct"
       },
       {
         "id": "urn:ngm:class:self-consistency",
         "label": "Self-Consistency"
-      },
-      {
-        "id": "urn:ngm:class:constitutional-ai",
-        "label": "Constitutional AI"
       }
     ],
     "contrastsWith": [
@@ -363,6 +368,10 @@
         "label": "Model Optimisation and Performance"
       },
       {
+        "id": "urn:ngm:class:prompt-tuning",
+        "label": "Prompt Tuning"
+      },
+      {
         "id": "urn:ngm:class:reinforcement-learning-from-human-feedback",
         "label": "Reinforcement Learning from Human Feedback"
       },
@@ -371,26 +380,22 @@
         "label": "Training and fine tuning"
       },
       {
+        "id": "urn:ngm:class:alignment-faking",
+        "label": "Alignment Faking"
+      },
+      {
         "id": "urn:ngm:class:instrumental-convergence",
         "label": "Instrumental Convergence"
       },
       {
-        "id": "urn:ngm:class:autonomous-agent",
-        "label": "Autonomous Agent"
-      },
-      {
-        "id": "urn:ngm:class:fine-tuning",
-        "label": "Fine-Tuning"
-      },
-      {
-        "id": "urn:ngm:class:parameter-efficient-fine-tuning",
-        "label": "Parameter-Efficient Fine-Tuning"
+        "id": "urn:ngm:class:mesa-optimisation",
+        "label": "Mesa-Optimisation"
       }
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:ai-governance",
@@ -399,6 +404,10 @@
       {
         "id": "urn:ngm:class:ethics",
         "label": "Ethics"
+      },
+      {
+        "id": "urn:ngm:class:human-oversight",
+        "label": "Human Oversight"
       },
       {
         "id": "urn:ngm:class:augmented-reality",
@@ -415,10 +424,6 @@
       {
         "id": "urn:ngm:class:agent-reasoning",
         "label": "Agent Reasoning"
-      },
-      {
-        "id": "urn:ngm:class:knowledge-graph",
-        "label": "Knowledge Graph"
       }
     ],
     "uses": [
@@ -451,8 +456,8 @@
         "label": "Stable Diffusion"
       },
       {
-        "id": "urn:ngm:class:direct-preference-optimisation",
-        "label": "Direct Preference Optimisation"
+        "id": "urn:ngm:class:debate",
+        "label": "Debate"
       }
     ],
     "supports": [
@@ -469,6 +474,10 @@
         "label": "AI Alignment"
       },
       {
+        "id": "urn:ngm:class:benchmark-evaluation",
+        "label": "Benchmark Evaluation"
+      },
+      {
         "id": "urn:ngm:class:code-generation",
         "label": "Code Generation"
       },
@@ -477,16 +486,12 @@
         "label": "Cognitive AI"
       },
       {
-        "id": "urn:ngm:class:evaluation-benchmarks-and-leaderboards",
-        "label": "Evaluation benchmarks and leaderboards"
+        "id": "urn:ngm:class:multimodal-ai-architecture-reasoning",
+        "label": "Multimodal Reasoning"
       },
       {
         "id": "urn:ngm:class:retrieval-augmented-generation",
         "label": "Retrieval-Augmented Generation"
-      },
-      {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
       }
     ],
     "standardizedBy": [
@@ -499,20 +504,20 @@
         "label": "AI Technology Skills Curriculum"
       },
       {
-        "id": "urn:ngm:class:constitutional-ai-training-methodology-language-model-family",
-        "label": "Constitutional AI Language Model Family"
+        "id": "urn:ngm:class:benchmark-evaluation",
+        "label": "Benchmark Evaluation"
       },
       {
-        "id": "urn:ngm:class:evaluation-benchmarks-and-leaderboards",
-        "label": "Evaluation benchmarks and leaderboards"
+        "id": "urn:ngm:class:constitutional-ai-training-methodology-language-model-family",
+        "label": "Constitutional AI Language Model Family"
       },
       {
         "id": "urn:ngm:class:openai-research-organisation",
         "label": "OpenAI Research Organisation"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -533,6 +538,10 @@
         "label": "AI Safety"
       },
       {
+        "id": "urn:ngm:class:ai-safety-research",
+        "label": "AI Safety Research"
+      },
+      {
         "id": "urn:ngm:class:foundation-model",
         "label": "Foundation Model"
       },
@@ -547,16 +556,20 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:agents",
-        "label": "Agents"
+        "id": "urn:ngm:class:agent",
+        "label": "Agent"
+      },
+      {
+        "id": "urn:ngm:class:agentic-ai",
+        "label": "Agentic AI"
       },
       {
         "id": "urn:ngm:class:ai-adoption",
         "label": "AI Adoption"
       },
       {
-        "id": "urn:ngm:class:ai-risks",
-        "label": "AI Risks"
+        "id": "urn:ngm:class:ai-risk",
+        "label": "AI Risk"
       },
       {
         "id": "urn:ngm:class:ai-scrapers",
@@ -571,12 +584,8 @@
         "label": "Bias in Large Language Models"
       },
       {
-        "id": "urn:ngm:class:chatbots",
-        "label": "Chatbots"
-      },
-      {
-        "id": "urn:ngm:class:cognitive-ai",
-        "label": "Cognitive AI"
+        "id": "urn:ngm:class:chatbot",
+        "label": "Chatbot"
       }
     ]
   },

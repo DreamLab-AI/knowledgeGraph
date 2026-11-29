@@ -209,8 +209,8 @@
         "label": "Data Quality"
       },
       {
-        "id": "urn:ngm:class:database-system",
-        "label": "Database System"
+        "id": "urn:ngm:class:database",
+        "label": "Database"
       }
     ],
     "requires": [
@@ -375,6 +375,10 @@
         "label": "Kubernetes"
       },
       {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      },
+      {
         "id": "urn:ngm:class:serverless-architecture",
         "label": "Serverless Computing"
       }
@@ -427,8 +431,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       },
       {
         "id": "urn:ngm:class:cloud-native-computing-foundation",

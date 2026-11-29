@@ -90,10 +90,6 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:observability",
-        "label": "Observability"
-      },
-      {
         "id": "urn:ngm:class:machine-learning",
         "label": "Machine Learning"
       }
@@ -156,10 +152,6 @@
         "label": "Distributed Tracing"
       },
       {
-        "id": "urn:ngm:class:logging",
-        "label": "Logging"
-      },
-      {
         "id": "urn:ngm:class:metrics",
         "label": "Metrics"
       },
@@ -174,6 +166,10 @@
       {
         "id": "urn:ngm:class:fault-tree-analysis",
         "label": "Fault Tree Analysis"
+      },
+      {
+        "id": "urn:ngm:class:reliability-block-diagram",
+        "label": "Reliability Block Diagram"
       }
     ],
     "requires": [
@@ -240,14 +236,14 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:system-of-systems",
-        "label": "System of Systems"
+        "id": "urn:ngm:class:infrastructure",
+        "label": "Infrastructure"
       }
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:microservices",
@@ -358,8 +354,8 @@
         "label": "Weibull Analysis"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:formal-methods",

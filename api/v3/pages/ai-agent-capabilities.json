@@ -39,10 +39,6 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:tool-use",
-        "label": "Tool Use"
-      },
-      {
         "id": "urn:ngm:class:claude",
         "label": "Claude"
       },
@@ -266,16 +262,12 @@
         "label": "Planning"
       },
       {
-        "id": "urn:ngm:class:react-prompting",
+        "id": "urn:ngm:class:re-act",
         "label": "ReAct Prompting"
       },
       {
         "id": "urn:ngm:class:ai-application",
         "label": "AI Application"
-      },
-      {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
       },
       {
         "id": "urn:ngm:class:neural-network",
@@ -284,6 +276,10 @@
       {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
+      },
+      {
+        "id": "urn:ngm:class:ai-technique",
+        "label": "AI Technique"
       }
     ]
   },

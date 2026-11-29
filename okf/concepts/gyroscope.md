@@ -20,7 +20,7 @@ enables:
   - urn:ngm:class:orientation-reference
 bridgesTo:
   - urn:ngm:class:sensor
-  - urn:ngm:class:ai-agent-system
+  - urn:ngm:class:ai-agent
 uses:
   - urn:ngm:class:robotics
 partOf:

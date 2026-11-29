@@ -34,8 +34,6 @@ uses:
 standardizedBy:
   - urn:ngm:class:paris-agreement
   - urn:ngm:class:science-based-targets
-  - urn:ngm:class:science-based-targets
-  - urn:ngm:class:ifrs-sustainability-standards
 partOf:
   - urn:ngm:class:climate-policy
   - urn:ngm:class:sustainable-development

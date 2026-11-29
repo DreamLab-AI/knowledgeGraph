@@ -23,7 +23,7 @@ implements:
 contrastsWith:
   - urn:ngm:class:feedforward-neural-network
 bridgesTo:
-  - urn:ngm:class:transformer
+  - urn:ngm:class:transformer-architecture
 uses:
   - urn:ngm:class:backpropagation
   - urn:ngm:class:gradient-descent

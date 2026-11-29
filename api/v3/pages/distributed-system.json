@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A distributed system is a collection of autonomous computing nodes interconnected by a network, coordinating their actions through message passing to appear as a single coherent system to end users or applications. The architecture is governed by fundamental trade-offs formalised in the CAP theorem \u2014 a system can guarantee at most two of consistency, availability, and partition tolerance simultaneously. Correctness in the presence of node failures and malicious actors is addressed by Byzantine Fault Tolerance protocols and consensus mechanisms such as Paxos, Raft, and Practical Byzantine Fault Tolerance. Canonical instantiations span peer-to-peer networks, blockchain ledgers, microservices architectures, distributed databases, and large-scale cloud infrastructure.",
+  "definition": "A distributed system is a set of autonomous computers that communicate only by exchanging messages over a network and coordinate their work so that users see one coherent service. Because nodes fail independently, messages are delayed or lost and no shared clock exists, such systems need explicit protocols for replication, ordering and agreement. Databases, cloud platforms, peer-to-peer networks and blockchains are all examples.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:infra-computing-and-cloud",
@@ -46,6 +46,10 @@
       {
         "id": "urn:ngm:class:replication",
         "label": "Replication"
+      },
+      {
+        "id": "urn:ngm:class:fault-tolerance",
+        "label": "Fault Tolerance"
       }
     ],
     "requires": [
@@ -64,6 +68,10 @@
       {
         "id": "urn:ngm:class:cryptographic-hash",
         "label": "Cryptographic Hash"
+      },
+      {
+        "id": "urn:ngm:class:time-synchronisation",
+        "label": "Clock Synchronisation"
       }
     ],
     "enables": [
@@ -88,8 +96,16 @@
         "label": "Distributed Database"
       },
       {
-        "id": "urn:ngm:class:distributed-databases",
-        "label": "Distributed Database"
+        "id": "urn:ngm:class:orchestration",
+        "label": "Orchestration"
+      },
+      {
+        "id": "urn:ngm:class:horizontal-scalability",
+        "label": "Horizontal Scalability"
+      },
+      {
+        "id": "urn:ngm:class:high-availability",
+        "label": "High Availability"
       }
     ],
     "dependsOn": [],
@@ -115,6 +131,10 @@
       {
         "id": "urn:ngm:class:monolithic-architecture",
         "label": "Monolithic Architecture"
+      },
+      {
+        "id": "urn:ngm:class:centralised-computing",
+        "label": "Centralised Computing"
       }
     ],
     "bridgesTo": [
@@ -129,6 +149,18 @@
       {
         "id": "urn:ngm:class:decentralised-autonomous-organisation",
         "label": "Decentralised Autonomous Organisation"
+      },
+      {
+        "id": "urn:ngm:class:decentralised-governance",
+        "label": "Decentralised Governance"
+      },
+      {
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
+      },
+      {
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       }
     ],
     "uses": [
@@ -143,9 +175,54 @@
       {
         "id": "urn:ngm:class:load-balancing",
         "label": "Load Balancing"
+      },
+      {
+        "id": "urn:ngm:class:remote-procedure-call",
+        "label": "Remote Procedure Call"
+      },
+      {
+        "id": "urn:ngm:class:service-discovery",
+        "label": "Service Discovery"
+      },
+      {
+        "id": "urn:ngm:class:logical-clock",
+        "label": "Logical Clock"
+      },
+      {
+        "id": "urn:ngm:class:vector-clock",
+        "label": "Vector Clock"
+      },
+      {
+        "id": "urn:ngm:class:leader-election",
+        "label": "Leader Election"
+      },
+      {
+        "id": "urn:ngm:class:quorum-system",
+        "label": "Quorum System"
+      },
+      {
+        "id": "urn:ngm:class:consensus-algorithm",
+        "label": "Consensus Algorithm"
+      },
+      {
+        "id": "urn:ngm:class:sharding",
+        "label": "Sharding"
       }
     ],
-    "supports": [],
+    "supports": [
+      {
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
+      },
+      {
+        "id": "urn:ngm:class:edge-computing",
+        "label": "Edge Computing"
+      },
+      {
+        "id": "urn:ngm:class:stream-processing",
+        "label": "Stream Processing"
+      }
+    ],
     "standardizedBy": [],
     "partOf": [],
     "relatedTo": [
@@ -156,6 +233,38 @@
       {
         "id": "urn:ngm:class:service-mesh",
         "label": "Service Mesh"
+      },
+      {
+        "id": "urn:ngm:class:digital-infrastructure",
+        "label": "Digital Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:cloud-computing",
+        "label": "Cloud Computing"
+      },
+      {
+        "id": "urn:ngm:class:peer-to-peer-network",
+        "label": "Peer-to-Peer Network"
+      },
+      {
+        "id": "urn:ngm:class:distributed-computing",
+        "label": "Distributed Computing"
+      },
+      {
+        "id": "urn:ngm:class:distributed-systems-theory",
+        "label": "Distributed Systems Theory"
+      },
+      {
+        "id": "urn:ngm:class:distributed-systems-security",
+        "label": "Distributed Systems Security"
+      },
+      {
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
+      },
+      {
+        "id": "urn:ngm:class:linearizability",
+        "label": "Linearizability"
       }
     ]
   },
@@ -208,8 +317,8 @@
         "label": "GPU Compute"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:quantum-computing",
@@ -252,6 +361,10 @@
         "label": "Distributed Collaboration"
       },
       {
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
+      },
+      {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
       },
@@ -260,20 +373,16 @@
         "label": "Spatial Computing"
       },
       {
+        "id": "urn:ngm:class:technology-ecosystem",
+        "label": "Technology Ecosystem"
+      },
+      {
         "id": "urn:ngm:class:autonomous-system",
         "label": "Autonomous System"
       },
       {
         "id": "urn:ngm:class:decision-support",
         "label": "Decision Support"
-      },
-      {
-        "id": "urn:ngm:class:intelligent-automation",
-        "label": "Intelligent Automation"
-      },
-      {
-        "id": "urn:ngm:class:personalisation",
-        "label": "Personalisation"
       }
     ],
     "contrastsWith": [
@@ -292,10 +401,6 @@
         "label": "Governance"
       },
       {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
-      },
-      {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
       },
@@ -306,6 +411,12 @@
       {
         "id": "urn:ngm:class:telecollaboration",
         "label": "Telecollaboration"
+      }
+    ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -328,8 +439,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -354,16 +465,16 @@
         "label": "Edge Computing"
       },
       {
-        "id": "urn:ngm:class:microservices",
-        "label": "Microservices"
+        "id": "urn:ngm:class:infra-computing-and-cloud",
+        "label": "Computing and Cloud"
       },
       {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
+        "id": "urn:ngm:class:infrastructure-as-code",
+        "label": "Infrastructure as Code"
       },
       {
-        "id": "urn:ngm:class:ai-technique",
-        "label": "AI Technique"
+        "id": "urn:ngm:class:kubernetes",
+        "label": "Kubernetes"
       }
     ]
   },
@@ -371,6 +482,10 @@
     {
       "slug": "blockchain",
       "label": "Blockchain"
+    },
+    {
+      "slug": "owl-thing",
+      "label": "owl:Thing"
     }
   ],
   "backlinks": [
@@ -379,8 +494,12 @@
       "label": "API Gateway"
     },
     {
-      "slug": "access-control-system",
-      "label": "Access Control System"
+      "slug": "access-control",
+      "label": "Access Control"
+    },
+    {
+      "slug": "availability",
+      "label": "Availability"
     },
     {
       "slug": "blockchain-network",
@@ -403,10 +522,6 @@
       "label": "Digital Twin Synchronisation Bus"
     },
     {
-      "slug": "distributed-ledger-technology-dlt",
-      "label": "Distributed Ledger Technology (DLT)"
-    },
-    {
       "slug": "distributed-ledger",
       "label": "Distributed Ledger"
     },
@@ -415,8 +530,8 @@
       "label": "Graph Database"
     },
     {
-      "slug": "identity-management-system",
-      "label": "Identity Management System"
+      "slug": "identity-management",
+      "label": "Identity Management"
     },
     {
       "slug": "middleware",
@@ -447,5 +562,147 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.distributed-systems.net/my-data/papers/2016.computing.pdf"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://stg-tud.github.io/ctbd/2017/CTBD_02_intro.pdf"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.cl.cam.ac.uk/teaching/2122/ConcDisSys/dist-sys-handout.pdf"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://queue.acm.org/detail.cfm?id=2745385"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/359545.359563"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/357172.357176"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/3149.214121"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/564585.564601"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "http://groups.csail.mit.edu/tds/papers/Gilbert/Brewer2"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://lamport.azurewebsites.net/pubs/paxos-simple.pdf"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://raft.github.io/raft.pdf"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://pmg.csail.mit.edu/papers/osdi99.pdf"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1803.05069"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.amazon.science/publications/dynamo-amazons-highly-available-key-value-store"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/1435417.1435432"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://inria.hal.science/inria-00609399"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://research.google/pubs/spanner-googles-globally-distributed-database-2/"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://pdos.csail.mit.edu/~petar/papers/maymounkov-kademlia-lncs.pdf"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/3600006.3613150"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://blog.cloudflare.com/meerkat-introduction/"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://blog.cloudflare.com/choosing-quepaxa/"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://aws.amazon.com/blogs/aws/amazon-aurora-dsql-is-now-generally-available/"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://docs.aws.amazon.com/aurora-dsql/latest/userguide/release-notes.md"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://kubernetes.io/releases/"
+    },
+    {
+      "id": "25",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/trace-context/"
+    },
+    {
+      "id": "26",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc9000"
+    },
+    {
+      "id": "27",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc9113"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://opentelemetry.io/docs/what-is-opentelemetry/"
+    }
+  ]
 }

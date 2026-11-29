@@ -92,10 +92,6 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:coordinate-transformation",
-        "label": "Coordinate Transformation"
-      },
-      {
         "id": "urn:ngm:class:pose-estimation",
         "label": "Pose Estimation"
       }
@@ -220,8 +216,8 @@
         "label": "Pose Estimation"
       },
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
       },
       {
         "id": "urn:ngm:class:spatial-anchor",
@@ -412,6 +408,10 @@
     {
       "slug": "kinematics-model",
       "label": "Kinematics Model"
+    },
+    {
+      "slug": "mathematical-model",
+      "label": "Mathematical Model"
     }
   ],
   "reviewBinding": {

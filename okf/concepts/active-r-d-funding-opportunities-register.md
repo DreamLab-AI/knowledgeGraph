@@ -12,12 +12,11 @@ is-a:
   - urn:ngm:class:resource-management
 enables:
   - urn:ngm:class:immersive-technology
-  - urn:ngm:class:ai-agent-system
+  - urn:ngm:class:ai-agent
 supports:
   - urn:ngm:class:knowledge-graph
   - urn:ngm:class:agentic-ai
 relatedTo:
-  - urn:ngm:class:resource-management
   - urn:ngm:class:extended-reality
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---

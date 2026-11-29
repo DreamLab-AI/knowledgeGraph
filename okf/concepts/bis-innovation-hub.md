@@ -8,7 +8,7 @@ description: The innovation arm of the Bank for International Settlements, estab
 maturity: established
 quality: 0.72
 is-a:
-  - urn:ngm:class:bis
+  - urn:ngm:class:bank-for-international-settlements
 hasPart:
   - urn:ngm:class:project-nexus
   - urn:ngm:class:project-m-bridge
@@ -26,7 +26,7 @@ bridgesTo:
   - urn:ngm:class:central-bank
   - urn:ngm:class:hong-kong
 uses:
-  - urn:ngm:class:distributed-ledger-technology
+  - urn:ngm:class:distributed-ledger
   - urn:ngm:class:regulatory-technology
   - urn:ngm:class:open-source-software
 supports:
@@ -34,7 +34,7 @@ supports:
   - urn:ngm:class:financial-stability
   - urn:ngm:class:monetary-policy
 partOf:
-  - urn:ngm:class:bis
+  - urn:ngm:class:bank-for-international-settlements
 relatedTo:
   - urn:ngm:class:financial-technology
   - urn:ngm:class:payment-system

@@ -80,10 +80,6 @@
         "label": "Foveated Rendering"
       },
       {
-        "id": "urn:ngm:class:gesture-recognition",
-        "label": "Gesture Control"
-      },
-      {
         "id": "urn:ngm:class:user-identification",
         "label": "User Identification"
       }
@@ -265,7 +261,7 @@
         "label": "Change Detection"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
@@ -348,16 +344,12 @@
       "label": "Infrared Camera"
     },
     {
-      "slug": "spatial-tracking-system",
-      "label": "Spatial Tracking System"
-    },
-    {
       "slug": "spatial-tracking",
       "label": "Spatial Tracking"
     },
     {
-      "slug": "virtual-reality-vr",
-      "label": "Virtual Reality (VR)"
+      "slug": "virtual-reality",
+      "label": "Virtual Reality"
     }
   ],
   "reviewBinding": {

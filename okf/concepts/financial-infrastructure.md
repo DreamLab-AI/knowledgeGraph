@@ -4,7 +4,7 @@ type: Class
 title: Financial Infrastructure
 resource: urn:ngm:class:financial-infrastructure
 domain: finance
-description: Financial Infrastructure comprises the foundational systems, networks, institutions, and regulatory frameworks that enable the creation, transfer, settlement, and custody of financial value at scale. It encompasses payment clearing and settlement networks, central securities depositories, central counterparty clearinghouses, correspondent banking rails, central bank digital currency platforms, and
+description: Financial infrastructure is the set of shared systems, institutions and rules through which money, securities and other financial obligations are transferred, cleared, settled and held. It includes payment networks, central bank settlement systems, central securities depositories, clearing houses, messaging standards and custody arrangements, together with the legal and operational frameworks that
 maturity: established
 quality: 0.72
 is-a:
@@ -18,11 +18,9 @@ hasPart:
 requires:
   - urn:ngm:class:cryptographic-protocol
   - urn:ngm:class:network-security
-  - urn:ngm:class:distributed-ledger-technology
+  - urn:ngm:class:distributed-ledger
 enables:
   - urn:ngm:class:monetary-policy
-  - urn:ngm:class:cross-border-payments
-  - urn:ngm:class:tokenization
   - urn:ngm:class:cross-border-payments
   - urn:ngm:class:tokenization
 dependsOn:
@@ -43,14 +41,12 @@ supports:
 standardizedBy:
   - urn:ngm:class:iso-20022
   - urn:ngm:class:swift
-  - urn:ngm:class:swift
 relatedTo:
-  - urn:ngm:class:economic-layer
   - urn:ngm:class:systemic-risk
   - urn:ngm:class:financial-regulation
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:00:54Z"}
 ---
 
 # Financial Infrastructure
 
-Financial Infrastructure comprises the foundational systems, networks, institutions, and regulatory frameworks that enable the creation, transfer, settlement, and custody of financial value at scale. It encompasses payment clearing and settlement networks, central securities depositories, central counterparty clearinghouses, correspondent banking rails, central bank digital currency platforms, and blockchain-based settlement layers. These components collectively underpin both legacy financial systems and emerging decentralised finance ecosystems, ensuring liquidity, finality, and systemic resilience. The integrity of financial infrastructure is a prerequisite for efficient capital allocation, monetary policy transmission, and macroeconomic stability.
+Financial infrastructure is the set of shared systems, institutions and rules through which money, securities and other financial obligations are transferred, cleared, settled and held. It includes payment networks, central bank settlement systems, central securities depositories, clearing houses, messaging standards and custody arrangements, together with the legal and operational frameworks that give transactions finality. It sits beneath financial products and services, and its failure can propagate across the wider economy.

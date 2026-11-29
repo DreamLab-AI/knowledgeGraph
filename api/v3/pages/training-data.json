@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Training data encompasses all curated, collected, and pre-processed corpora of examples \u2014 text, images, audio, video, structured records, code, and synthetic artefacts \u2014 ingested during the learning phase of Machine Learning and Foundation Models to optimise model parameters via gradient-...",
+  "definition": "Training data is the set of examples, such as text, images, audio, code or tabular records, from which a machine learning model fits its parameters during learning. Examples are usually paired with labels or targets in supervised settings, but may be unlabelled for self-supervised and unsupervised methods, and the set is kept separate from the validation and test data used to tune and assess the fitted model.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-infrastructure",
@@ -64,10 +64,6 @@
         "label": "Code Corpus"
       },
       {
-        "id": "urn:ngm:class:data-annotation",
-        "label": "Annotation"
-      },
-      {
         "id": "urn:ngm:class:labels",
         "label": "Labels"
       },
@@ -90,8 +86,8 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:data-deduplication",
-        "label": "Data Deduplication"
+        "id": "urn:ngm:class:deduplication",
+        "label": "Deduplication"
       },
       {
         "id": "urn:ngm:class:data-quality",
@@ -112,10 +108,6 @@
       {
         "id": "urn:ngm:class:provenance-tracking",
         "label": "Provenance Tracking"
-      },
-      {
-        "id": "urn:ngm:class:data-quality",
-        "label": "Data Quality Assurance"
       },
       {
         "id": "urn:ngm:class:annotation-standards",
@@ -154,8 +146,8 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:commoncrawl",
-        "label": "CommonCrawl"
+        "id": "urn:ngm:class:common-crawl",
+        "label": "Common Crawl"
       },
       {
         "id": "urn:ngm:class:web-scraping",
@@ -230,6 +222,10 @@
       {
         "id": "urn:ngm:class:data-management",
         "label": "Data Management"
+      },
+      {
+        "id": "urn:ngm:class:datasheets-for-datasets",
+        "label": "Datasheets for Datasets"
       }
     ],
     "uses": [
@@ -268,8 +264,8 @@
         "label": "Computer Vision"
       },
       {
-        "id": "urn:ngm:class:diffusion-models",
-        "label": "Diffusion Models"
+        "id": "urn:ngm:class:diffusion-model",
+        "label": "Diffusion Model"
       },
       {
         "id": "urn:ngm:class:large-language-model",
@@ -280,8 +276,8 @@
         "label": "Multimodal AI"
       },
       {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       }
     ],
     "standardizedBy": [
@@ -317,20 +313,20 @@
         "label": "AI Liability"
       },
       {
-        "id": "urn:ngm:class:ai-risks",
-        "label": "AI Risks"
+        "id": "urn:ngm:class:ai-risk",
+        "label": "AI Risk"
       },
       {
         "id": "urn:ngm:class:competition-in-ai",
         "label": "Competition in AI"
       },
       {
-        "id": "urn:ngm:class:intellectual-property-rights-framework",
-        "label": "Intellectual Property Rights Framework"
+        "id": "urn:ngm:class:intellectual-property-rights",
+        "label": "Intellectual Property Rights"
       },
       {
-        "id": "urn:ngm:class:evaluation-benchmarks-and-leaderboards",
-        "label": "Evaluation benchmarks and leaderboards"
+        "id": "urn:ngm:class:benchmark-evaluation",
+        "label": "Benchmark Evaluation"
       },
       {
         "id": "urn:ngm:class:model-optimisation-and-performance",
@@ -343,6 +339,26 @@
       {
         "id": "urn:ngm:class:copyright",
         "label": "Copyright"
+      },
+      {
+        "id": "urn:ngm:class:training-corpus",
+        "label": "Training Corpus"
+      },
+      {
+        "id": "urn:ngm:class:labelled-data",
+        "label": "Labelled Data"
+      },
+      {
+        "id": "urn:ngm:class:data-labelling",
+        "label": "Data Labelling"
+      },
+      {
+        "id": "urn:ngm:class:data-curation",
+        "label": "Data Curation"
+      },
+      {
+        "id": "urn:ngm:class:overfitting",
+        "label": "Overfitting"
       }
     ]
   },
@@ -455,12 +471,12 @@
         "label": "Vector Database"
       },
       {
-        "id": "urn:ngm:class:data-catalogue",
-        "label": "Data Catalogue"
+        "id": "urn:ngm:class:access-control",
+        "label": "Access Control"
       },
       {
-        "id": "urn:ngm:class:data-lineage",
-        "label": "Data Lineage"
+        "id": "urn:ngm:class:data-catalogue",
+        "label": "Data Catalogue"
       }
     ],
     "requires": [
@@ -481,20 +497,20 @@
         "label": "Access Control"
       },
       {
+        "id": "urn:ngm:class:data-catalogue",
+        "label": "Data Catalogue"
+      },
+      {
         "id": "urn:ngm:class:data-classification",
         "label": "Data Classification"
       },
       {
+        "id": "urn:ngm:class:data-lineage",
+        "label": "Data Lineage"
+      },
+      {
         "id": "urn:ngm:class:data-ownership",
         "label": "Data Ownership"
-      },
-      {
-        "id": "urn:ngm:class:data-annotation",
-        "label": "Data Annotation"
-      },
-      {
-        "id": "urn:ngm:class:data-cleaning",
-        "label": "Data Cleaning"
       }
     ],
     "enables": [
@@ -511,6 +527,10 @@
         "label": "Real-Time Inference"
       },
       {
+        "id": "urn:ngm:class:compliance-monitoring",
+        "label": "Compliance Monitoring"
+      },
+      {
         "id": "urn:ngm:class:data-analytics",
         "label": "Analytics"
       },
@@ -519,16 +539,12 @@
         "label": "Data Interoperability"
       },
       {
+        "id": "urn:ngm:class:gdpr-compliance",
+        "label": "GDPR Compliance"
+      },
+      {
         "id": "urn:ngm:class:machine-learning",
         "label": "Machine Learning"
-      },
-      {
-        "id": "urn:ngm:class:regulatory-compliance",
-        "label": "Regulatory Compliance"
-      },
-      {
-        "id": "urn:ngm:class:active-learning",
-        "label": "Active Learning"
       }
     ],
     "dependsOn": [
@@ -571,8 +587,12 @@
         "label": "Data Ethics"
       },
       {
-        "id": "urn:ngm:class:data-governance-framework",
-        "label": "Data Governance Framework"
+        "id": "urn:ngm:class:data-governance",
+        "label": "Data Governance"
+      },
+      {
+        "id": "urn:ngm:class:datasheets-for-datasets",
+        "label": "Datasheets for Datasets"
       },
       {
         "id": "urn:ngm:class:open-data",
@@ -593,10 +613,6 @@
       {
         "id": "urn:ngm:class:active-learning",
         "label": "Active Learning"
-      },
-      {
-        "id": "urn:ngm:class:attention-mechanism",
-        "label": "Attention Mechanism"
       }
     ],
     "contrastsWith": [
@@ -647,6 +663,10 @@
         "label": "AI Governance and Ethics"
       },
       {
+        "id": "urn:ngm:class:artificial-intelligence",
+        "label": "Artificial Intelligence"
+      },
+      {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
       },
@@ -655,16 +675,12 @@
         "label": "Federated Learning"
       },
       {
+        "id": "urn:ngm:class:security",
+        "label": "Security"
+      },
+      {
         "id": "urn:ngm:class:association-rule-learning",
         "label": "Association Rule Learning"
-      },
-      {
-        "id": "urn:ngm:class:data-governance",
-        "label": "Data Governance"
-      },
-      {
-        "id": "urn:ngm:class:geospatial-feature-extraction",
-        "label": "Geospatial Feature Extraction"
       }
     ],
     "uses": [
@@ -681,24 +697,24 @@
         "label": "Kubernetes"
       },
       {
+        "id": "urn:ngm:class:data-mesh",
+        "label": "Data Mesh"
+      },
+      {
+        "id": "urn:ngm:class:data-pipeline",
+        "label": "Data Pipeline"
+      },
+      {
+        "id": "urn:ngm:class:metadata-management",
+        "label": "Metadata Management"
+      },
+      {
         "id": "urn:ngm:class:cross-validation",
         "label": "Cross-Validation"
       },
       {
         "id": "urn:ngm:class:data-augmentation",
         "label": "Data Augmentation"
-      },
-      {
-        "id": "urn:ngm:class:data-augmentation-strategies",
-        "label": "Data Augmentation Strategies"
-      },
-      {
-        "id": "urn:ngm:class:federated-learning",
-        "label": "Federated Learning"
-      },
-      {
-        "id": "urn:ngm:class:bayesian-inference",
-        "label": "Bayesian Inference"
       }
     ],
     "supports": [
@@ -715,6 +731,14 @@
         "label": "Machine Learning"
       },
       {
+        "id": "urn:ngm:class:data-sovereignty",
+        "label": "Data Sovereignty"
+      },
+      {
+        "id": "urn:ngm:class:trustworthy-ai",
+        "label": "Trustworthy AI"
+      },
+      {
         "id": "urn:ngm:class:explainable-ai",
         "label": "Explainable AI"
       },
@@ -725,14 +749,6 @@
       {
         "id": "urn:ngm:class:foundation-model",
         "label": "Foundation Model"
-      },
-      {
-        "id": "urn:ngm:class:natural-language-processing",
-        "label": "Natural Language Processing"
-      },
-      {
-        "id": "urn:ngm:class:decision-support",
-        "label": "Decision Support"
       }
     ],
     "standardizedBy": [
@@ -753,12 +769,8 @@
         "label": "Data Governance"
       },
       {
-        "id": "urn:ngm:class:data-governance-framework",
-        "label": "Data Governance Framework"
-      },
-      {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -767,12 +779,20 @@
       {
         "id": "urn:ngm:class:alan-turing-institute",
         "label": "Alan Turing Institute"
+      },
+      {
+        "id": "urn:ngm:class:siam",
+        "label": "SIAM"
       }
     ],
     "partOf": [
       {
         "id": "urn:ngm:class:artificial-intelligence",
         "label": "Artificial Intelligence"
+      },
+      {
+        "id": "urn:ngm:class:simulation",
+        "label": "Simulation"
       },
       {
         "id": "urn:ngm:class:enterprise-architecture",
@@ -809,24 +829,24 @@
         "label": "Model Registry"
       },
       {
+        "id": "urn:ngm:class:ai-governance-framework",
+        "label": "AI Governance Framework"
+      },
+      {
         "id": "urn:ngm:class:data-archiving",
         "label": "Data Archiving"
+      },
+      {
+        "id": "urn:ngm:class:data-ethics",
+        "label": "Data Ethics"
       },
       {
         "id": "urn:ngm:class:data-privacy",
         "label": "Data Privacy"
       },
       {
-        "id": "urn:ngm:class:data-security",
-        "label": "Data Security"
-      },
-      {
-        "id": "urn:ngm:class:enterprise-architecture",
-        "label": "Enterprise Architecture"
-      },
-      {
-        "id": "urn:ngm:class:information-governance",
-        "label": "Information Governance"
+        "id": "urn:ngm:class:data-protection",
+        "label": "Data Protection"
       }
     ]
   },
@@ -864,8 +884,8 @@
       "label": "Data Cards"
     },
     {
-      "slug": "data-deduplication",
-      "label": "Data Deduplication"
+      "slug": "deduplication",
+      "label": "Deduplication"
     },
     {
       "slug": "data-governance",
@@ -1032,10 +1052,6 @@
       "label": "Cyber Security and Cryptography"
     },
     {
-      "slug": "data-governance",
-      "label": "Data Governance"
-    },
-    {
       "slug": "data-layer",
       "label": "DataLayer"
     },
@@ -1056,16 +1072,12 @@
       "label": "Differential Privacy"
     },
     {
-      "slug": "diffusion-models",
-      "label": "Diffusion Models"
-    },
-    {
       "slug": "eu-ai-act",
       "label": "EU AI Act"
     },
     {
-      "slug": "evaluation-benchmarks-and-leaderboards",
-      "label": "Evaluation benchmarks and leaderboards"
+      "slug": "benchmark-evaluation",
+      "label": "Benchmark Evaluation"
     },
     {
       "slug": "fine-tuning",
@@ -1124,8 +1136,8 @@
       "label": "Reinforcement Learning from Human Feedback"
     },
     {
-      "slug": "speech-recognition",
-      "label": "Speech Recognition"
+      "slug": "automatic-speech-recognition",
+      "label": "Automatic Speech Recognition"
     },
     {
       "slug": "tokenisation",
@@ -1158,20 +1170,12 @@
       "label": "AI Investment"
     },
     {
-      "slug": "ai-investment",
-      "label": "AI Investment"
-    },
-    {
-      "slug": "ai-model-development",
-      "label": "AI Model Development"
-    },
-    {
       "slug": "ai-model",
       "label": "AI Model"
     },
     {
-      "slug": "ai-risks",
-      "label": "AI Risks"
+      "slug": "ai-risk",
+      "label": "AI Risk"
     },
     {
       "slug": "ai-scrapers",
@@ -1182,16 +1186,12 @@
       "label": "AI System"
     },
     {
-      "slug": "access-control-system",
-      "label": "Access Control System"
+      "slug": "access-control",
+      "label": "Access Control"
     },
     {
       "slug": "adobe-firefly",
       "label": "Adobe Firefly"
-    },
-    {
-      "slug": "ai-machine-learning",
-      "label": "Ai Machine Learning"
     },
     {
       "slug": "algorithmic-bias",
@@ -1200,6 +1200,10 @@
     {
       "slug": "artificial-intelligence",
       "label": "Artificial Intelligence"
+    },
+    {
+      "slug": "attribution",
+      "label": "Attribution"
     },
     {
       "slug": "audio-synthesis",
@@ -1222,8 +1226,8 @@
       "label": "Bias-Variance Tradeoff"
     },
     {
-      "slug": "chatbots",
-      "label": "Chatbots"
+      "slug": "chatbot",
+      "label": "Chatbot"
     },
     {
       "slug": "classification",
@@ -1298,8 +1302,16 @@
       "label": "Depth Estimation"
     },
     {
+      "slug": "distribution-shift",
+      "label": "Distribution Shift"
+    },
+    {
       "slug": "eu-ai-act-regulatory-instrument-article-53",
       "label": "EU AI Act Article 53"
+    },
+    {
+      "slug": "face-detection",
+      "label": "Face Detection"
     },
     {
       "slug": "feed-forward-network",
@@ -1314,6 +1326,10 @@
       "label": "History and Path to AGI"
     },
     {
+      "slug": "human-authored-content",
+      "label": "Human-Authored Content"
+    },
+    {
       "slug": "intelligent-virtual-entity",
       "label": "Intelligent Virtual Entity"
     },
@@ -1326,6 +1342,14 @@
       "label": "Learning Algorithm"
     },
     {
+      "slug": "machine-learning",
+      "label": "Machine Learning"
+    },
+    {
+      "slug": "model-scale",
+      "label": "Model Scale"
+    },
+    {
       "slug": "model-training",
       "label": "Model Training"
     },
@@ -1336,6 +1360,10 @@
     {
       "slug": "neural-3-d-generation",
       "label": "Neural 3D Generation"
+    },
+    {
+      "slug": "opaque-ai",
+      "label": "Opaque AI"
     },
     {
       "slug": "perception-system",
@@ -1354,12 +1382,24 @@
       "label": "Proprietary AI Video"
     },
     {
+      "slug": "proprietary-ai",
+      "label": "Proprietary AI"
+    },
+    {
       "slug": "robot-learning",
       "label": "Robot Learning"
     },
     {
       "slug": "sampling",
       "label": "Sampling"
+    },
+    {
+      "slug": "source-separation",
+      "label": "Source Separation"
+    },
+    {
+      "slug": "static-inference-pipeline",
+      "label": "Static Inference Pipeline"
     },
     {
       "slug": "supervised-learning",
@@ -1374,13 +1414,220 @@
       "label": "Training and fine tuning"
     },
     {
-      "slug": "transformers",
-      "label": "Transformers"
+      "slug": "transformer-architecture",
+      "label": "Transformer Architecture"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "wikipedia-train-val-test",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Training,_validation,_and_test_data_sets"
+    },
+    {
+      "id": "google-ml-crash-course-splits",
+      "rel": "reference",
+      "resource": "https://developers.google.com/machine-learning/crash-course/overfitting/dividing-datasets"
+    },
+    {
+      "id": "ibm-training-data",
+      "rel": "reference",
+      "resource": "https://www.ibm.com/think/topics/training-data"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2203.15556"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2305.16264"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://commoncrawl.org"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1910.10683"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2101.00027"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2306.01116"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2406.17557"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2506.20920"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2402.00159"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2411.12372"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2406.11794"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2211.15533"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2506.05209"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2304.07327"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2306.11644"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://huggingface.co/blog/cosmopedia"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2406.08464"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2305.17493"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2404.01413"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2107.06499"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2303.09540"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1803.09010"
+    },
+    {
+      "id": "25",
+      "rel": "standard",
+      "resource": "https://arxiv.org/abs/2403.19546"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1708.06733"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2302.10149"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://www.reuters.com/legal/legalindustry/copyright-law-2025-courts-begin-draw-lines-around-ai-training-piracy-market-harm--pracin-2026-03-16/"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://www.debevoise.com/insights/publications/2025/06/anthropic-and-meta-decisions-on-fair-use"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://apnews.com/article/ai-anthropic-copyright-settlement-claude-books-bartz-74B140444023898AEBA8579B6E9F0D63"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://press.princeton.edu/news/bartz-v-anthropic"
+    },
+    {
+      "id": "32",
+      "rel": "reference",
+      "resource": "https://www.reuters.com/legal/litigation/openai-new-york-times-case-tees-up-key-test-ai-training-under-copyright-law-2026-09-08"
+    },
+    {
+      "id": "33",
+      "rel": "reference",
+      "resource": "https://datapacts.com/cases/andersen-stability/"
+    },
+    {
+      "id": "34",
+      "rel": "reference",
+      "resource": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2025/2863"
+    },
+    {
+      "id": "35",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/factpages/general-purpose-ai-obligations-under-ai-act"
+    },
+    {
+      "id": "36",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/library/explanatory-notice-and-template-public-summary-training-content-general-purpose-ai-models"
+    },
+    {
+      "id": "37",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/template-general-purpose-ai-model-providers-summarise-their-training-content"
+    },
+    {
+      "id": "38",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/enforcement-ai-act"
+    },
+    {
+      "id": "39",
+      "rel": "standard",
+      "resource": "https://www.legislation.gov.uk/ukpga/2025/18/part/7/crossheading/copyright-works-and-artificial-intelligence-systems/2026-03-31"
+    },
+    {
+      "id": "40",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/publications/report-and-impact-assessment-on-copyright-and-artificial-intelligence/copyright-and-artificial-intelligence-impact-assessment"
+    }
+  ]
 }

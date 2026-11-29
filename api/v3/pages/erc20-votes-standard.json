@@ -177,6 +177,14 @@
     ],
     "requires": [
       {
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
+      },
+      {
+        "id": "urn:ngm:class:ethereum",
+        "label": "Ethereum"
+      },
+      {
         "id": "urn:ngm:class:ethereum-smart-contract-platform-virtual-machine",
         "label": "Ethereum Virtual Machine"
       },
@@ -189,24 +197,16 @@
         "label": "Solidity"
       },
       {
+        "id": "urn:ngm:class:token-standard",
+        "label": "Token Standard"
+      },
+      {
         "id": "urn:ngm:class:custody-infrastructure",
         "label": "Custody Infrastructure"
       },
       {
         "id": "urn:ngm:class:digital-identity-verification",
         "label": "Digital Identity Verification"
-      },
-      {
-        "id": "urn:ngm:class:legal-wrapper",
-        "label": "Legal Wrapper"
-      },
-      {
-        "id": "urn:ngm:class:regulatory-authorisation",
-        "label": "Regulatory Authorisation"
-      },
-      {
-        "id": "urn:ngm:class:smart-contract-platform",
-        "label": "Smart Contract Platform"
       }
     ],
     "enables": [
@@ -223,10 +223,6 @@
         "label": "Decentralised Finance"
       },
       {
-        "id": "urn:ngm:class:decentralized-exchange-dex",
-        "label": "Decentralized Exchange (DEX)"
-      },
-      {
         "id": "urn:ngm:class:fungible-token",
         "label": "Fungible Token"
       },
@@ -241,6 +237,10 @@
       {
         "id": "urn:ngm:class:liquidity-pool",
         "label": "Liquidity Pool"
+      },
+      {
+        "id": "urn:ngm:class:stablecoin",
+        "label": "Stablecoin"
       }
     ],
     "dependsOn": [
@@ -299,16 +299,16 @@
         "label": "Token Standard"
       },
       {
+        "id": "urn:ngm:class:aml-kyc-compliance",
+        "label": "AML KYC Compliance"
+      },
+      {
         "id": "urn:ngm:class:financial-instruments",
         "label": "Regulated Financial Instrument"
       },
       {
         "id": "urn:ngm:class:investor-accreditation-verification",
         "label": "Investor Accreditation Verification"
-      },
-      {
-        "id": "urn:ngm:class:kyc-aml-compliance",
-        "label": "KYC/AML Compliance"
       }
     ],
     "contrastsWith": [
@@ -325,6 +325,10 @@
         "label": "ERC-777"
       },
       {
+        "id": "urn:ngm:class:nft",
+        "label": "NFT"
+      },
+      {
         "id": "urn:ngm:class:spl-token",
         "label": "SPL Token"
       },
@@ -339,10 +343,6 @@
       {
         "id": "urn:ngm:class:meme-coin",
         "label": "Meme Coin"
-      },
-      {
-        "id": "urn:ngm:class:permissionless-token",
-        "label": "Permissionless Token"
       }
     ],
     "bridgesTo": [
@@ -371,8 +371,8 @@
         "label": "Data Schema"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:ai-energy-optimisation",
@@ -401,16 +401,16 @@
         "label": "EVM-Compatible Network"
       },
       {
+        "id": "urn:ngm:class:gas",
+        "label": "Gas"
+      },
+      {
+        "id": "urn:ngm:class:tokenomics",
+        "label": "Tokenomics"
+      },
+      {
         "id": "urn:ngm:class:blockchain-transaction",
         "label": "Blockchain Transaction"
-      },
-      {
-        "id": "urn:ngm:class:erc-1155",
-        "label": "ERC-1155"
-      },
-      {
-        "id": "urn:ngm:class:erc-20",
-        "label": "ERC-20"
       }
     ],
     "supports": [
@@ -501,36 +501,36 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:erc-20",
-        "label": "ERC-20"
+        "id": "urn:ngm:class:erc-1400",
+        "label": "ERC-1400"
       },
       {
         "id": "urn:ngm:class:erc-2612-permit",
         "label": "ERC-2612"
       },
       {
-        "id": "urn:ngm:class:erc1400-standard",
-        "label": "ERC1400 Standard"
-      },
-      {
         "id": "urn:ngm:class:erc3643-standard",
         "label": "ERC3643 Standard"
+      },
+      {
+        "id": "urn:ngm:class:fungible-token",
+        "label": "Fungible Token"
       },
       {
         "id": "urn:ngm:class:governance-token",
         "label": "Governance Token"
       },
       {
-        "id": "urn:ngm:class:stablecoin",
-        "label": "Stablecoin"
+        "id": "urn:ngm:class:liquidity-pool",
+        "label": "Liquidity Pool"
       },
       {
-        "id": "urn:ngm:class:token-approval",
-        "label": "Token Approval"
+        "id": "urn:ngm:class:payment-token",
+        "label": "Payment Token"
       },
       {
-        "id": "urn:ngm:class:utility-token",
-        "label": "Utility Token"
+        "id": "urn:ngm:class:security-token",
+        "label": "Security Token"
       }
     ]
   },

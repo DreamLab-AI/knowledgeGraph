@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Constraint Satisfaction is a paradigm in artificial intelligence and combinatorial mathematics in which a problem is represented as a set of variables, each with a domain of possible values, and a set of constraints that restrict the allowable combinations of those values. The goal is to find an assignment of values to all variables such that every constraint is simultaneously satisfied, or to determine that no such assignment exists. Solution methods combine systematic backtracking search with constraint propagation techniques \u2014 notably arc consistency and path consistency \u2014 that prune infeasible values early, dramatically reducing the search space. Constraint satisfaction underpins scheduling, configuration, planning, and combinatorial optimisation across virtually every engineering domain.",
+  "definition": "Constraint satisfaction is the problem of finding values for a set of variables, each drawn from a stated domain, so that every one of a set of declared restrictions holds at once, or of showing that no such assignment exists. It is a general formalism in artificial intelligence and combinatorial computing, solved by combining inference that prunes impossible values with systematic or heuristic search, and it underlies scheduling, configuration, planning and verification tools.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-technique",
@@ -250,10 +250,6 @@
         "label": "Logic Programming"
       },
       {
-        "id": "urn:ngm:class:heuristic-methods",
-        "label": "Heuristic"
-      },
-      {
         "id": "urn:ngm:class:branch-and-bound",
         "label": "Branch and Bound"
       },
@@ -268,6 +264,10 @@
       {
         "id": "urn:ngm:class:genetic-algorithm",
         "label": "Genetic Algorithm"
+      },
+      {
+        "id": "urn:ngm:class:heuristics",
+        "label": "Heuristics"
       }
     ],
     "supports": [
@@ -623,6 +623,10 @@
         "label": "Production Scheduling"
       },
       {
+        "id": "urn:ngm:class:business-rules-engine",
+        "label": "Business Rules Engine"
+      },
+      {
         "id": "urn:ngm:class:knowledge-graph",
         "label": "Knowledge Graph"
       },
@@ -645,10 +649,6 @@
       {
         "id": "urn:ngm:class:quantum-computing",
         "label": "Quantum Computing"
-      },
-      {
-        "id": "urn:ngm:class:association-rule-learning",
-        "label": "Association Rule Learning"
       }
     ],
     "uses": [
@@ -677,12 +677,12 @@
         "label": "Tabu Search"
       },
       {
-        "id": "urn:ngm:class:search-algorithm",
-        "label": "Search Algorithm"
+        "id": "urn:ngm:class:classical-planning",
+        "label": "Classical Planning"
       },
       {
-        "id": "urn:ngm:class:calculus",
-        "label": "Calculus"
+        "id": "urn:ngm:class:hierarchical-task-network",
+        "label": "Hierarchical Task Network"
       }
     ],
     "supports": [
@@ -725,8 +725,8 @@
         "label": "Operations Research"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -765,10 +765,6 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
       },
@@ -777,12 +773,12 @@
         "label": "Constraint Solver"
       },
       {
-        "id": "urn:ngm:class:mathematical-optimisation",
-        "label": "Mathematical Optimisation"
-      },
-      {
         "id": "urn:ngm:class:reinforcement-learning",
         "label": "Reinforcement Learning"
+      },
+      {
+        "id": "urn:ngm:class:automated-reasoning",
+        "label": "Automated Reasoning"
       },
       {
         "id": "urn:ngm:class:bayesian-inference",
@@ -791,6 +787,10 @@
       {
         "id": "urn:ngm:class:cognitive-architecture",
         "label": "Cognitive Architecture"
+      },
+      {
+        "id": "urn:ngm:class:commonsense-reasoning",
+        "label": "Commonsense Reasoning"
       }
     ]
   },
@@ -958,6 +958,10 @@
       "label": "AI Group Formation"
     },
     {
+      "slug": "answer-set-programming",
+      "label": "Answer Set Programming"
+    },
+    {
       "slug": "arc-consistency",
       "label": "Arc Consistency"
     },
@@ -1010,6 +1014,10 @@
       "label": "Local Search"
     },
     {
+      "slug": "mathematical-model",
+      "label": "Mathematical Model"
+    },
+    {
       "slug": "model-based-control",
       "label": "Model Based Control"
     },
@@ -1030,5 +1038,72 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/0004-3702(77)90007-8"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/book/10.5555/2843512"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1703.03021"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/3402029"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.minizinc.org/downloads/"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://xcsp.org/"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://arxiv.org/abs/2009.00514"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://github.com/google/or-tools/releases/tag/v9.15"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.minizinc.org/challenge/2025/results/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.minizinc.org/challenge/2026/results/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://xcsp.org/competitions/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://satcompetition.github.io/2025/satcomp25slides.pdf"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2510.05774"
+    }
+  ]
 }

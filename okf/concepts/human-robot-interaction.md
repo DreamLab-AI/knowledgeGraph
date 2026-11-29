@@ -9,7 +9,6 @@ maturity: draft
 quality: 0.72
 is-a:
   - urn:ngm:class:robotics
-  - urn:ngm:class:roboticsdomain
 hasPart:
   - urn:ngm:class:gesture-recognition
   - urn:ngm:class:haptic-feedback
@@ -17,23 +16,18 @@ hasPart:
   - urn:ngm:class:teleoperation
   - urn:ngm:class:social-robotics
   - urn:ngm:class:collaborative-systems-modality-robot
-  - urn:ngm:class:speech-recognition
+  - urn:ngm:class:automatic-speech-recognition
   - urn:ngm:class:user-interface
   - urn:ngm:class:human-computer-interaction
   - urn:ngm:class:accessibility
-  - urn:ngm:class:gesture-recognition
-  - urn:ngm:class:haptic-feedback
-  - urn:ngm:class:teachpendant
 requires:
   - urn:ngm:class:safety-metrics
   - urn:ngm:class:shared-workspace
-  - urn:ngm:class:safetymetrics
-  - urn:ngm:class:sharedworkspace
+  - urn:ngm:class:user-experience
 enables:
   - urn:ngm:class:safety-metrics
   - urn:ngm:class:collaborative-systems-modality-robot
-  - urn:ngm:class:collaborative-systems-modality-robot
-  - urn:ngm:class:safetymetrics
+  - urn:ngm:class:robot-control
 dependsOn:
   - urn:ngm:class:machine-learning
   - urn:ngm:class:computer-vision
@@ -43,7 +37,7 @@ bridgesTo:
   - urn:ngm:class:virtual-reality
   - urn:ngm:class:augmented-reality
   - urn:ngm:class:human-computer-interaction
-  - urn:ngm:class:virtual-reality
+  - urn:ngm:class:conversational-ai
 uses:
   - urn:ngm:class:artificial-intelligence
   - urn:ngm:class:natural-language-processing

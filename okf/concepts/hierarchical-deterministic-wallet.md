@@ -8,7 +8,7 @@ description: A hierarchical deterministic (HD) wallet is a cryptocurrency wallet
 maturity: established
 quality: 0.62
 is-a:
-  - urn:ngm:class:blockchain-wallet
+  - urn:ngm:class:cryptocurrency-wallet
 hasPart:
   - urn:ngm:class:seed-phrase
   - urn:ngm:class:mnemonic-phrase
@@ -27,7 +27,7 @@ uses:
 supports:
   - urn:ngm:class:key-management
 partOf:
-  - urn:ngm:class:blockchain-wallet
+  - urn:ngm:class:cryptocurrency-wallet
 relatedTo:
   - urn:ngm:class:hardware-wallet
   - urn:ngm:class:digital-wallet

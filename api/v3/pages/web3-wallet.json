@@ -80,8 +80,8 @@
         "label": "Ethereum"
       },
       {
-        "id": "urn:ngm:class:multisig-wallet",
-        "label": "Multisig Wallet"
+        "id": "urn:ngm:class:multi-signature-wallet",
+        "label": "Multi-Signature Wallet"
       }
     ],
     "standardizedBy": [],
@@ -190,8 +190,24 @@
     ],
     "requires": [
       {
+        "id": "urn:ngm:class:digital-signature",
+        "label": "Digital Signature"
+      },
+      {
         "id": "urn:ngm:class:private-key",
         "label": "Private Key"
+      },
+      {
+        "id": "urn:ngm:class:public-key-cryptography",
+        "label": "Public Key Cryptography"
+      },
+      {
+        "id": "urn:ngm:class:seed-phrase",
+        "label": "Seed Phrase"
+      },
+      {
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
       },
       {
         "id": "urn:ngm:class:cryptographic-hash-function",
@@ -202,34 +218,14 @@
         "label": "Distributed Consensus"
       },
       {
-        "id": "urn:ngm:class:peer-to-peer-network",
-        "label": "Peer-to-Peer Network"
-      },
-      {
-        "id": "urn:ngm:class:hyperparameter-tuning",
-        "label": "Hyperparameter Tuning"
-      },
-      {
-        "id": "urn:ngm:class:training-data",
-        "label": "Training Data"
-      },
-      {
-        "id": "urn:ngm:class:communication-protocol",
-        "label": "Communication Protocol"
-      },
-      {
-        "id": "urn:ngm:class:identity-and-access-management",
-        "label": "Identity and Access Management"
+        "id": "urn:ngm:class:immutability",
+        "label": "Immutability"
       }
     ],
     "enables": [
       {
         "id": "urn:ngm:class:decentralised-application",
         "label": "Decentralised Application"
-      },
-      {
-        "id": "urn:ngm:class:blockchain-application",
-        "label": "Blockchain Application"
       },
       {
         "id": "urn:ngm:class:block-propagation",
@@ -254,12 +250,20 @@
       {
         "id": "urn:ngm:class:internet-of-things",
         "label": "Internet of Things"
+      },
+      {
+        "id": "urn:ngm:class:blockchain-provenance",
+        "label": "Blockchain Provenance"
       }
     ],
     "dependsOn": [
       {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
+      },
+      {
+        "id": "urn:ngm:class:transaction-signing",
+        "label": "Transaction Signing"
       },
       {
         "id": "urn:ngm:class:backpropagation",
@@ -300,11 +304,19 @@
         "label": "Recurrent Neural Network"
       },
       {
-        "id": "urn:ngm:class:transformers",
-        "label": "Transformers"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       }
     ],
     "contrastsWith": [
+      {
+        "id": "urn:ngm:class:centralised-database",
+        "label": "Centralised Database"
+      },
+      {
+        "id": "urn:ngm:class:traditional-financial-system",
+        "label": "Traditional Financial System"
+      },
       {
         "id": "urn:ngm:class:symbolic-ai",
         "label": "Symbolic AI"
@@ -324,32 +336,32 @@
         "label": "Decentralised Application"
       },
       {
+        "id": "urn:ngm:class:decentralised-finance",
+        "label": "Decentralised Finance"
+      },
+      {
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
+      },
+      {
         "id": "urn:ngm:class:network-infrastructure",
         "label": "Network Infrastructure"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:ai-energy-optimisation",
         "label": "AI Energy Optimisation"
       },
       {
+        "id": "urn:ngm:class:digital-identity",
+        "label": "Digital Identity"
+      },
+      {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
-      },
-      {
-        "id": "urn:ngm:class:telecollaboration",
-        "label": "Telecollaboration"
-      },
-      {
-        "id": "urn:ngm:class:distributed-training",
-        "label": "Distributed Training"
-      },
-      {
-        "id": "urn:ngm:class:hardware-accelerator",
-        "label": "Hardware Accelerator"
       }
     ],
     "uses": [
@@ -374,19 +386,27 @@
         "label": "Network Protocol"
       },
       {
-        "id": "urn:ngm:class:decentralised-identifier",
-        "label": "Decentralised Identifier"
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
       },
       {
-        "id": "urn:ngm:class:loss-function",
-        "label": "Loss Function"
+        "id": "urn:ngm:class:cryptographic-hash",
+        "label": "Cryptographic Hash"
       },
       {
-        "id": "urn:ngm:class:model-weights",
-        "label": "Model Weights"
+        "id": "urn:ngm:class:merkle-tree",
+        "label": "Merkle Tree"
       }
     ],
     "supports": [
+      {
+        "id": "urn:ngm:class:asset-management",
+        "label": "Asset Management"
+      },
+      {
+        "id": "urn:ngm:class:blockchain-transaction",
+        "label": "Blockchain Transaction"
+      },
       {
         "id": "urn:ngm:class:custody",
         "label": "Custody"
@@ -412,10 +432,20 @@
         "label": "Project Management"
       }
     ],
+    "standardizedBy": [
+      {
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
+      }
+    ],
     "partOf": [
       {
         "id": "urn:ngm:class:cryptocurrency",
         "label": "Cryptocurrency"
+      },
+      {
+        "id": "urn:ngm:class:decentralised-finance",
+        "label": "Decentralised Finance"
       },
       {
         "id": "urn:ngm:class:agent-wallet-set",
@@ -440,44 +470,40 @@
       {
         "id": "urn:ngm:class:telecommunications-infrastructure",
         "label": "Telecommunications Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:deep-learning",
-        "label": "Deep Learning System"
       }
     ],
     "relatedTo": [
+      {
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
+      },
+      {
+        "id": "urn:ngm:class:cryptocurrency",
+        "label": "Cryptocurrency"
+      },
+      {
+        "id": "urn:ngm:class:custody",
+        "label": "Custody"
+      },
       {
         "id": "urn:ngm:class:decentralised-finance",
         "label": "Decentralised Finance"
       },
       {
-        "id": "urn:ngm:class:staking",
-        "label": "Staking"
+        "id": "urn:ngm:class:digital-asset",
+        "label": "Digital Asset"
       },
       {
-        "id": "urn:ngm:class:blockchain-transaction",
-        "label": "Blockchain Transaction"
+        "id": "urn:ngm:class:key-management",
+        "label": "Key Management"
       },
       {
-        "id": "urn:ngm:class:digital-identity-wallet",
-        "label": "Digital Identity Wallet"
-      },
-      {
-        "id": "urn:ngm:class:digital-wallet",
-        "label": "Digital Wallet"
+        "id": "urn:ngm:class:network-component",
+        "label": "Network Component"
       },
       {
         "id": "urn:ngm:class:self-custody",
         "label": "Self-Custody"
-      },
-      {
-        "id": "urn:ngm:class:utxo-model",
-        "label": "UTXO Model"
-      },
-      {
-        "id": "urn:ngm:class:blockchain-entity",
-        "label": "Blockchain Entity"
       }
     ]
   },

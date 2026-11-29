@@ -442,14 +442,6 @@
       "label": "zkSNARK"
     },
     {
-      "slug": "zk-snark",
-      "label": "zkSNARK"
-    },
-    {
-      "slug": "zk-stark",
-      "label": "zkSTARK"
-    },
-    {
       "slug": "zk-stark",
       "label": "zkSTARK"
     },

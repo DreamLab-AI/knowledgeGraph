@@ -9,7 +9,7 @@ maturity: established
 quality: 0.62
 is-a:
   - urn:ngm:class:blockchain
-  - urn:ngm:class:layer-2-protocol
+  - urn:ngm:class:layer2
 requires:
   - urn:ngm:class:consensus
 enables:
@@ -28,7 +28,6 @@ uses:
 supports:
   - urn:ngm:class:scalability
 relatedTo:
-  - urn:ngm:class:blockchain
   - urn:ngm:class:rollup
   - urn:ngm:class:sidechain
   - urn:ngm:class:scalability

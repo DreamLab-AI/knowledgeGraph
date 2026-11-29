@@ -303,8 +303,8 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:fda-software-as-medical-device",
@@ -319,6 +319,10 @@
         "label": "Smart Contract"
       },
       {
+        "id": "urn:ngm:class:ai-governance",
+        "label": "AI Governance"
+      },
+      {
         "id": "urn:ngm:class:ai-governance-and-ethics",
         "label": "AI Governance and Ethics"
       },
@@ -329,16 +333,16 @@
       {
         "id": "urn:ngm:class:data",
         "label": "Data"
-      },
-      {
-        "id": "urn:ngm:class:governance",
-        "label": "Governance"
       }
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -381,8 +385,8 @@
         "label": "ISO-IEC 23053"
       },
       {
-        "id": "urn:ngm:class:iso-iec-42001-2023",
-        "label": "ISO-IEC 42001 2023"
+        "id": "urn:ngm:class:iso-iec-42001",
+        "label": "ISO IEC 42001"
       },
       {
         "id": "urn:ngm:class:iso-iec-5338-2023",
@@ -391,10 +395,6 @@
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
         "label": "NIST AI Risk Management Framework"
-      },
-      {
-        "id": "urn:ngm:class:iso-iec-42001",
-        "label": "ISO IEC 42001"
       },
       {
         "id": "urn:ngm:class:oecd-ai-principles",
@@ -407,6 +407,10 @@
       {
         "id": "urn:ngm:class:iso-iec-38500",
         "label": "ISO-IEC 38500"
+      },
+      {
+        "id": "urn:ngm:class:itil",
+        "label": "ITIL"
       }
     ],
     "relatedTo": [
@@ -435,12 +439,12 @@
         "label": "Risk Management"
       },
       {
-        "id": "urn:ngm:class:change-management",
-        "label": "Change Management"
+        "id": "urn:ngm:class:ai-governance",
+        "label": "AI Governance"
       },
       {
-        "id": "urn:ngm:class:enterprise-architecture",
-        "label": "Enterprise Architecture"
+        "id": "urn:ngm:class:change-management",
+        "label": "Change Management"
       }
     ]
   },
@@ -453,6 +457,10 @@
     {
       "slug": "interpretability",
       "label": "Interpretability"
+    },
+    {
+      "slug": "social-simulation",
+      "label": "Social Simulation"
     }
   ],
   "reviewBinding": {

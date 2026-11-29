@@ -30,12 +30,12 @@
     "requires": [],
     "enables": [
       {
-        "id": "urn:ngm:class:self-sovereign-identity-ssi",
-        "label": "Self-Sovereign Identity (SSI)"
+        "id": "urn:ngm:class:self-sovereign-identity",
+        "label": "Self Sovereign Identity"
       },
       {
-        "id": "urn:ngm:class:decentralized-identity-did",
-        "label": "Decentralized Identity (DID)"
+        "id": "urn:ngm:class:decentralised-identity",
+        "label": "Decentralised Identity"
       }
     ],
     "dependsOn": [],
@@ -318,8 +318,8 @@
         "label": "Blockchain"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:machine-learning",
@@ -354,6 +354,10 @@
       {
         "id": "urn:ngm:class:digital-certificate",
         "label": "Digital Certificate"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -392,8 +396,8 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:internet-engineering-task-force",
-        "label": "Internet Engineering Task Force"
+        "id": "urn:ngm:class:ietf",
+        "label": "IETF"
       },
       {
         "id": "urn:ngm:class:iso-iec",
@@ -402,10 +406,6 @@
       {
         "id": "urn:ngm:class:nist",
         "label": "NIST"
-      },
-      {
-        "id": "urn:ngm:class:ietf",
-        "label": "IETF"
       },
       {
         "id": "urn:ngm:class:iso-27001",
@@ -422,6 +422,10 @@
       {
         "id": "urn:ngm:class:oecd-ai-principles",
         "label": "OECD Principles on AI"
+      },
+      {
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -436,8 +440,8 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:cryptographic-signing",
-        "label": "Cryptographic Signing"
+        "id": "urn:ngm:class:cryptographic-signature",
+        "label": "Cryptographic Signature"
       },
       {
         "id": "urn:ngm:class:digital-signature",

@@ -198,8 +198,8 @@
         "label": "DevOps"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:programming-language",
@@ -262,12 +262,12 @@
         "label": "API Gateway"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:platform-engineering",
@@ -358,16 +358,16 @@
     ],
     "supports": [
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "Fairness in AI"
-      },
-      {
         "id": "urn:ngm:class:ai-safety",
         "label": "AI Safety"
       },
       {
         "id": "urn:ngm:class:devops",
         "label": "DevOps"
+      },
+      {
+        "id": "urn:ngm:class:fairness",
+        "label": "Fairness in AI"
       },
       {
         "id": "urn:ngm:class:mlops",
@@ -483,12 +483,20 @@
       "label": "Artificial Intelligence Research"
     },
     {
+      "slug": "behavioural-science",
+      "label": "Behavioural Science"
+    },
+    {
       "slug": "benchmark-dataset",
       "label": "Benchmark Dataset"
     },
     {
       "slug": "benchmark-evaluation",
       "label": "Benchmark Evaluation"
+    },
+    {
+      "slug": "civitai-workflow-sharing",
+      "label": "Civitai Workflow Sharing"
     },
     {
       "slug": "configuration-management",
@@ -515,16 +523,28 @@
       "label": "Dataset"
     },
     {
-      "slug": "evaluation-benchmarks-and-leaderboards",
-      "label": "Evaluation benchmarks and leaderboards"
-    },
-    {
       "slug": "experiment-tracking",
       "label": "Experiment Tracking"
     },
     {
+      "slug": "helm",
+      "label": "HELM"
+    },
+    {
+      "slug": "ksampler",
+      "label": "KSampler"
+    },
+    {
+      "slug": "openreview",
+      "label": "OpenReview"
+    },
+    {
       "slug": "parameter-set",
       "label": "Parameter Set"
+    },
+    {
+      "slug": "proprietary-ai",
+      "label": "Proprietary AI"
     },
     {
       "slug": "research-layer",
@@ -533,6 +553,14 @@
     {
       "slug": "sensitivity",
       "label": "Sensitivity"
+    },
+    {
+      "slug": "workflow-json-format",
+      "label": "Workflow JSON Format"
+    },
+    {
+      "slug": "workflow-serialisation",
+      "label": "Workflow Serialisation"
     }
   ],
   "reviewBinding": {

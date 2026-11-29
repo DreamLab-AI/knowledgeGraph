@@ -151,6 +151,10 @@
   "inheritedRelations": {
     "hasPart": [
       {
+        "id": "urn:ngm:class:attribute-evaluation",
+        "label": "Attribute Evaluation"
+      },
+      {
         "id": "urn:ngm:class:audit-logging",
         "label": "Audit Logging"
       },
@@ -163,27 +167,31 @@
         "label": "Permission Management"
       },
       {
-        "id": "urn:ngm:class:access-control",
-        "label": "Access Control"
+        "id": "urn:ngm:class:identity-system",
+        "label": "Identity Store"
       },
       {
-        "id": "urn:ngm:class:cryptographic-protocol",
-        "label": "Cryptographic Protocol"
+        "id": "urn:ngm:class:policy-administration-point",
+        "label": "Policy Administration Point"
       },
       {
-        "id": "urn:ngm:class:cryptography",
-        "label": "Cryptography"
+        "id": "urn:ngm:class:policy-decision-point",
+        "label": "Policy Decision Point"
       },
       {
-        "id": "urn:ngm:class:cybersecurity",
-        "label": "Cybersecurity"
-      },
-      {
-        "id": "urn:ngm:class:decentralised-identity",
-        "label": "Decentralised Identity"
+        "id": "urn:ngm:class:policy-enforcement-point",
+        "label": "Policy Enforcement Point"
       }
     ],
     "requires": [
+      {
+        "id": "urn:ngm:class:api-gateway",
+        "label": "API Gateway"
+      },
+      {
+        "id": "urn:ngm:class:cryptographic-primitive",
+        "label": "Cryptographic Primitive"
+      },
       {
         "id": "urn:ngm:class:cryptography",
         "label": "Cryptography"
@@ -193,31 +201,31 @@
         "label": "Identity Management"
       },
       {
+        "id": "urn:ngm:class:identity-provider",
+        "label": "Identity Provider"
+      },
+      {
+        "id": "urn:ngm:class:metadata-management",
+        "label": "Metadata Management"
+      },
+      {
+        "id": "urn:ngm:class:trusted-timestamping",
+        "label": "Trusted Time Source"
+      },
+      {
         "id": "urn:ngm:class:cryptographic-key-management",
         "label": "Cryptographic Key Management"
-      },
-      {
-        "id": "urn:ngm:class:encryption",
-        "label": "Encryption"
-      },
-      {
-        "id": "urn:ngm:class:identity-and-access-management",
-        "label": "Identity and Access Management"
-      },
-      {
-        "id": "urn:ngm:class:threat-modelling",
-        "label": "Threat Modelling"
-      },
-      {
-        "id": "urn:ngm:class:enforcement-mechanism",
-        "label": "Enforcement Mechanism"
-      },
-      {
-        "id": "urn:ngm:class:institutional-trust",
-        "label": "Institutional Trust"
       }
     ],
     "enables": [
+      {
+        "id": "urn:ngm:class:accountability",
+        "label": "Accountability"
+      },
+      {
+        "id": "urn:ngm:class:auditability",
+        "label": "Auditability"
+      },
       {
         "id": "urn:ngm:class:compliance",
         "label": "Compliance"
@@ -227,38 +235,46 @@
         "label": "Data Protection"
       },
       {
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
+      },
+      {
+        "id": "urn:ngm:class:information-security",
+        "label": "Information Security"
+      },
+      {
         "id": "urn:ngm:class:least-privilege",
         "label": "Least Privilege"
       },
       {
-        "id": "urn:ngm:class:security",
-        "label": "System Security"
-      },
-      {
-        "id": "urn:ngm:class:separation-of-duties",
-        "label": "Separation of Duties"
-      },
-      {
-        "id": "urn:ngm:class:cybersecurity",
-        "label": "Cybersecurity"
-      },
-      {
-        "id": "urn:ngm:class:data-integrity",
-        "label": "Data Integrity"
-      },
-      {
-        "id": "urn:ngm:class:privacy",
-        "label": "Privacy"
+        "id": "urn:ngm:class:quality-assurance",
+        "label": "Quality Assurance"
       }
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:hardware-security-module",
-        "label": "Hardware Security Module"
+        "id": "urn:ngm:class:cryptography",
+        "label": "Cryptography"
+      },
+      {
+        "id": "urn:ngm:class:directory-service",
+        "label": "Directory Service"
       },
       {
         "id": "urn:ngm:class:public-key-infrastructure",
         "label": "Public Key Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:secure-logging",
+        "label": "Secure Logging"
+      },
+      {
+        "id": "urn:ngm:class:time-synchronisation",
+        "label": "Time Synchronisation"
+      },
+      {
+        "id": "urn:ngm:class:hardware-security-module",
+        "label": "Hardware Security Module"
       },
       {
         "id": "urn:ngm:class:secure-boot",
@@ -267,30 +283,66 @@
       {
         "id": "urn:ngm:class:information-asymmetry",
         "label": "Information Asymmetry"
-      },
-      {
-        "id": "urn:ngm:class:rule-of-law",
-        "label": "Rule of Law"
       }
     ],
     "implements": [
       {
+        "id": "urn:ngm:class:abac",
+        "label": "ABAC"
+      },
+      {
+        "id": "urn:ngm:class:capability-based-security",
+        "label": "Capability-Based Security"
+      },
+      {
+        "id": "urn:ngm:class:dac",
+        "label": "DAC"
+      },
+      {
         "id": "urn:ngm:class:identity-and-access-management",
         "label": "Permission Management"
+      },
+      {
+        "id": "urn:ngm:class:mac",
+        "label": "MAC"
       },
       {
         "id": "urn:ngm:class:mandatory-access-control",
         "label": "Mandatory Access Control"
       },
       {
-        "id": "urn:ngm:class:role-based-access-control",
-        "label": "Role-Based Access Control"
+        "id": "urn:ngm:class:pbac",
+        "label": "PBAC"
+      },
+      {
+        "id": "urn:ngm:class:rbac",
+        "label": "RBAC"
       }
     ],
     "contrastsWith": [
       {
+        "id": "urn:ngm:class:capability-based-security",
+        "label": "Capability-Based Security"
+      },
+      {
+        "id": "urn:ngm:class:decentralised-identifier",
+        "label": "Decentralised Identifier"
+      },
+      {
         "id": "urn:ngm:class:open-access",
         "label": "Open Access"
+      },
+      {
+        "id": "urn:ngm:class:passwordless-authentication",
+        "label": "Passwordless Authentication"
+      },
+      {
+        "id": "urn:ngm:class:self-sovereign-identity",
+        "label": "Self-Sovereign Identity"
+      },
+      {
+        "id": "urn:ngm:class:verifiable-credentials",
+        "label": "Verifiable Credential"
       },
       {
         "id": "urn:ngm:class:adversarial-machine-learning",
@@ -299,25 +351,13 @@
       {
         "id": "urn:ngm:class:attack-vector",
         "label": "Attack Vector"
-      },
-      {
-        "id": "urn:ngm:class:threat-actor",
-        "label": "Threat Actor"
-      },
-      {
-        "id": "urn:ngm:class:anarchy",
-        "label": "Anarchy"
-      },
-      {
-        "id": "urn:ngm:class:self-organisation",
-        "label": "Self-Organisation"
-      },
-      {
-        "id": "urn:ngm:class:application-layer",
-        "label": "Application Layer"
       }
     ],
     "bridgesTo": [
+      {
+        "id": "urn:ngm:class:control-theory",
+        "label": "Control Theory"
+      },
       {
         "id": "urn:ngm:class:cryptography",
         "label": "Cryptography"
@@ -327,8 +367,16 @@
         "label": "Decentralised Identity"
       },
       {
+        "id": "urn:ngm:class:identity-management",
+        "label": "Identity Management"
+      },
+      {
         "id": "urn:ngm:class:smart-contract",
         "label": "Smart Contract"
+      },
+      {
+        "id": "urn:ngm:class:training-data",
+        "label": "Training Data"
       },
       {
         "id": "urn:ngm:class:ai-governance-law-and-privacy",
@@ -337,18 +385,6 @@
       {
         "id": "urn:ngm:class:cyber-security-and-cryptography",
         "label": "Cyber Security and Cryptography"
-      },
-      {
-        "id": "urn:ngm:class:distributed-identity",
-        "label": "Distributed Identity"
-      },
-      {
-        "id": "urn:ngm:class:ai-governance-and-ethics",
-        "label": "AI Governance and Ethics"
-      },
-      {
-        "id": "urn:ngm:class:data-governance",
-        "label": "Data Governance"
       }
     ],
     "uses": [
@@ -361,19 +397,47 @@
         "label": "Identity and Access Management"
       },
       {
+        "id": "urn:ngm:class:kerberos",
+        "label": "Kerberos"
+      },
+      {
+        "id": "urn:ngm:class:ldap",
+        "label": "LDAP"
+      },
+      {
+        "id": "urn:ngm:class:oauth-2-0",
+        "label": "OAuth 2.0"
+      },
+      {
+        "id": "urn:ngm:class:open-id-connect",
+        "label": "OpenID Connect"
+      },
+      {
+        "id": "urn:ngm:class:open-policy-agent",
+        "label": "Open Policy Agent"
+      },
+      {
         "id": "urn:ngm:class:privileged-access-management",
         "label": "Privileged Access Management"
-      },
-      {
-        "id": "urn:ngm:class:cryptographic-primitive",
-        "label": "Cryptographic Primitive"
-      },
-      {
-        "id": "urn:ngm:class:digital-certificate",
-        "label": "Digital Certificate"
       }
     ],
     "supports": [
+      {
+        "id": "urn:ngm:class:compliance-framework",
+        "label": "Compliance Framework"
+      },
+      {
+        "id": "urn:ngm:class:forensic-investigation",
+        "label": "Forensic Investigation"
+      },
+      {
+        "id": "urn:ngm:class:incident-response",
+        "label": "Incident Response"
+      },
+      {
+        "id": "urn:ngm:class:privileged-access-management",
+        "label": "Privileged Access Management"
+      },
       {
         "id": "urn:ngm:class:regulatory-compliance",
         "label": "Regulatory Compliance"
@@ -389,51 +453,67 @@
       {
         "id": "urn:ngm:class:fault-tolerance",
         "label": "Fault Tolerance"
-      },
-      {
-        "id": "urn:ngm:class:high-availability",
-        "label": "High Availability"
-      },
-      {
-        "id": "urn:ngm:class:scalability",
-        "label": "Scalability"
       }
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:iso-iec-27001",
-        "label": "ISO/IEC 27001"
+        "id": "urn:ngm:class:ansi-incits-359",
+        "label": "ANSI INCITS 359"
       },
       {
-        "id": "urn:ngm:class:nist-sp-800-53",
-        "label": "NIST SP 800-53"
+        "id": "urn:ngm:class:ietf",
+        "label": "IETF RFC 4120"
+      },
+      {
+        "id": "urn:ngm:class:ietf-rfc-6749",
+        "label": "IETF RFC 6749"
       },
       {
         "id": "urn:ngm:class:iso-27001",
         "label": "ISO 27001"
       },
       {
-        "id": "urn:ngm:class:nist-cybersecurity-framework",
-        "label": "NIST Cybersecurity Framework"
+        "id": "urn:ngm:class:iso-iec-27002",
+        "label": "ISO IEC 27002"
       },
       {
-        "id": "urn:ngm:class:iso-iec-38500",
-        "label": "ISO-IEC 38500"
+        "id": "urn:ngm:class:nist",
+        "label": "NIST SP 800-162"
       },
       {
-        "id": "urn:ngm:class:oecd-ai-principles",
-        "label": "OECD Principles on AI"
+        "id": "urn:ngm:class:nist-sp-800-207",
+        "label": "NIST SP 800-207"
       },
       {
-        "id": "urn:ngm:class:iso-iec",
-        "label": "ISO/IEC"
-      },
-      {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:nist-sp-800-53",
+        "label": "NIST SP 800-53"
       }
     ],
     "relatedTo": [
+      {
+        "id": "urn:ngm:class:authorisation",
+        "label": "Authorisation"
+      },
+      {
+        "id": "urn:ngm:class:authorisation-mechanism",
+        "label": "Authorisation Mechanism"
+      },
+      {
+        "id": "urn:ngm:class:governance-control",
+        "label": "Governance Control"
+      },
+      {
+        "id": "urn:ngm:class:identity-and-access-management",
+        "label": "Customer Identity and Access Management"
+      },
+      {
+        "id": "urn:ngm:class:identity-management",
+        "label": "Identity Management"
+      },
+      {
+        "id": "urn:ngm:class:information-security-system",
+        "label": "Information Security System"
+      },
       {
         "id": "urn:ngm:class:multi-factor-authentication",
         "label": "Multi-Factor Authentication"
@@ -441,30 +521,6 @@
       {
         "id": "urn:ngm:class:network-security",
         "label": "Network Security"
-      },
-      {
-        "id": "urn:ngm:class:security",
-        "label": "Security Mechanism"
-      },
-      {
-        "id": "urn:ngm:class:confidential-computing",
-        "label": "Confidential Computing"
-      },
-      {
-        "id": "urn:ngm:class:public-key-cryptography",
-        "label": "Public-Key Cryptography"
-      },
-      {
-        "id": "urn:ngm:class:zero-knowledge-proof",
-        "label": "Zero-Knowledge Proof"
-      },
-      {
-        "id": "urn:ngm:class:supply-chain-security",
-        "label": "Supply Chain Security"
-      },
-      {
-        "id": "urn:ngm:class:surveillance",
-        "label": "Surveillance"
       }
     ]
   },

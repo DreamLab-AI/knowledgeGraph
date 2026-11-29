@@ -121,20 +121,20 @@
   "inheritedRelations": {
     "hasPart": [
       {
+        "id": "urn:ngm:class:bandwidth",
+        "label": "Bandwidth"
+      },
+      {
+        "id": "urn:ngm:class:central-processing-unit",
+        "label": "Central Processing Unit"
+      },
+      {
         "id": "urn:ngm:class:compute-layer",
         "label": "Compute Layer"
       },
       {
-        "id": "urn:ngm:class:cpu",
-        "label": "CPU"
-      },
-      {
         "id": "urn:ngm:class:memory-bandwidth",
         "label": "Memory Bandwidth"
-      },
-      {
-        "id": "urn:ngm:class:network-bandwidth",
-        "label": "Network Bandwidth"
       },
       {
         "id": "urn:ngm:class:cloud-infrastructure",
@@ -283,6 +283,12 @@
         "label": "Digital Twin"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:containerisation",
@@ -323,8 +329,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [

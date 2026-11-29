@@ -38,10 +38,6 @@
       {
         "id": "urn:ngm:class:risk-treatment",
         "label": "Risk Treatment Plan"
-      },
-      {
-        "id": "urn:ngm:class:risk-treatment",
-        "label": "Risk Treatment Plan"
       }
     ],
     "requires": [
@@ -56,6 +52,10 @@
       {
         "id": "urn:ngm:class:management-review",
         "label": "Management Review"
+      },
+      {
+        "id": "urn:ngm:class:information-security",
+        "label": "Information Security"
       }
     ],
     "enables": [
@@ -74,6 +74,18 @@
       {
         "id": "urn:ngm:class:third-party-risk-management",
         "label": "Third-Party Risk Management"
+      },
+      {
+        "id": "urn:ngm:class:compliance-framework",
+        "label": "Compliance Framework"
+      },
+      {
+        "id": "urn:ngm:class:audit-trail",
+        "label": "Audit Trail"
+      },
+      {
+        "id": "urn:ngm:class:regulatory-compliance",
+        "label": "Regulatory Compliance"
       }
     ],
     "dependsOn": [],
@@ -127,16 +139,7 @@
         "label": "IEC"
       }
     ],
-    "partOf": [
-      {
-        "id": "urn:ngm:class:iso-iec-27001",
-        "label": "ISO/IEC 27000 Family"
-      },
-      {
-        "id": "urn:ngm:class:iso-iec-27001",
-        "label": "ISO/IEC 27000 Family"
-      }
-    ],
+    "partOf": [],
     "relatedTo": [
       {
         "id": "urn:ngm:class:iso-iec-27002",
@@ -157,6 +160,26 @@
       {
         "id": "urn:ngm:class:cyber-essentials",
         "label": "Cyber Essentials"
+      },
+      {
+        "id": "urn:ngm:class:infra-legal-and-regulatory",
+        "label": "Legal and Regulatory"
+      },
+      {
+        "id": "urn:ngm:class:cybersecurity",
+        "label": "Cybersecurity"
+      },
+      {
+        "id": "urn:ngm:class:technical-standard",
+        "label": "Technical Standard"
+      },
+      {
+        "id": "urn:ngm:class:information-security",
+        "label": "Information Security"
+      },
+      {
+        "id": "urn:ngm:class:risk-management",
+        "label": "Risk Management"
       }
     ]
   },
@@ -468,7 +491,7 @@
       },
       {
         "id": "urn:ngm:class:ros-industrial",
-        "label": "ROS Industrial"
+        "label": "ROS-Industrial"
       },
       {
         "id": "urn:ngm:class:self-certification",
@@ -479,18 +502,18 @@
         "label": "Voluntary Guideline"
       },
       {
-        "id": "urn:ngm:class:proprietary-specification",
-        "label": "Proprietary Specification"
+        "id": "urn:ngm:class:proprietary-protocol",
+        "label": "Proprietary Protocol"
       },
       {
-        "id": "urn:ngm:class:human-in-the-loop",
-        "label": "Human in the Loop"
+        "id": "urn:ngm:class:proprietary-specification",
+        "label": "Proprietary Specification"
       }
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:security-standards",
@@ -509,7 +532,7 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
@@ -522,6 +545,10 @@
       }
     ],
     "uses": [
+      {
+        "id": "urn:ngm:class:fault-tree-analysis",
+        "label": "Fault Tree Analysis"
+      },
       {
         "id": "urn:ngm:class:force-torque-sensor",
         "label": "Force Torque Sensing"
@@ -549,10 +576,6 @@
       {
         "id": "urn:ngm:class:risk-graph-method",
         "label": "Risk Graph Method"
-      },
-      {
-        "id": "urn:ngm:class:safety-integrity-level",
-        "label": "Safety Integrity Level"
       }
     ],
     "supports": [
@@ -573,20 +596,20 @@
         "label": "Exoskeleton"
       },
       {
-        "id": "urn:ngm:class:exoskeletons",
-        "label": "Exoskeletons"
-      },
-      {
         "id": "urn:ngm:class:industrial-robot",
         "label": "Industrial Robot"
       },
       {
-        "id": "urn:ngm:class:industrial-robots",
-        "label": "Industrial Robots"
-      },
-      {
         "id": "urn:ngm:class:modular-robots",
         "label": "Modular Robots"
+      },
+      {
+        "id": "urn:ngm:class:personal-care-robots",
+        "label": "Personal Care Robots"
+      },
+      {
+        "id": "urn:ngm:class:surgical-robot",
+        "label": "Surgical Robot"
       }
     ],
     "standardizedBy": [
@@ -625,8 +648,8 @@
     ],
     "partOf": [
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -664,15 +687,32 @@
       }
     ]
   },
-  "wikilinks": [],
+  "wikilinks": [
+    {
+      "slug": "technical-standard",
+      "label": "Technical Standard"
+    }
+  ],
   "backlinks": [
+    {
+      "slug": "accountability-oecd",
+      "label": "Accountability (OECD)"
+    },
     {
       "slug": "compliance-control",
       "label": "Compliance Control"
     },
     {
+      "slug": "compliance-monitoring",
+      "label": "Compliance Monitoring"
+    },
+    {
       "slug": "cross-platform-compliance-hub",
       "label": "Cross-Platform Compliance Hub"
+    },
+    {
+      "slug": "cyber-security-and-cryptography",
+      "label": "Cyber Security and Cryptography"
     },
     {
       "slug": "cyber-security-and-military",
@@ -699,16 +739,28 @@
       "label": "ETSI_Domain_Governance_Security"
     },
     {
+      "slug": "empathetic-ai",
+      "label": "Empathetic AI"
+    },
+    {
+      "slug": "meeting-ai-assistant",
+      "label": "Meeting AI Assistant"
+    },
+    {
       "slug": "threat-surface-map",
       "label": "Threat Surface Map"
+    },
+    {
+      "slug": "trust-framework",
+      "label": "Trust Framework"
     },
     {
       "slug": "virtual-notary-service",
       "label": "Virtual Notary Service"
     },
     {
-      "slug": "zero-trust-architecture-zta",
-      "label": "Zero-Trust Architecture (ZTA)"
+      "slug": "zero-trust-architecture",
+      "label": "zero trust architecture"
     },
     {
       "slug": "x402-and-l402-payment-protocols",

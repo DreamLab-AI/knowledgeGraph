@@ -36,10 +36,6 @@
         "label": "Data Ingestion Pipeline"
       },
       {
-        "id": "urn:ngm:class:data-ingestion",
-        "label": "Data Ingestion Pipeline"
-      },
-      {
         "id": "urn:ngm:class:audience-builder",
         "label": "Audience Builder"
       }
@@ -140,10 +136,6 @@
       {
         "id": "urn:ngm:class:master-data-management",
         "label": "Master Data Management"
-      },
-      {
-        "id": "urn:ngm:class:data-protection-regulation",
-        "label": "General Data Protection Regulation"
       }
     ]
   },
@@ -273,8 +265,8 @@
         "label": "Distributed Collaboration"
       },
       {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
       }
     ],
     "contrastsWith": [
@@ -321,6 +313,12 @@
         "label": "Digital Twin"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:ai-infrastructure",
@@ -361,8 +359,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [

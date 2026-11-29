@@ -20,7 +20,6 @@ enables:
 dependsOn:
   - urn:ngm:class:internet-of-things
   - urn:ngm:class:sensor-networks
-  - urn:ngm:class:sensor-networks
 implements:
   - urn:ngm:class:automation
 uses:

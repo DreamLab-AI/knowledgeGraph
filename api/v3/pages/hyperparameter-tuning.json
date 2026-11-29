@@ -43,8 +43,8 @@
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:model-generalisation",
-        "label": "Model Generalisation"
+        "id": "urn:ngm:class:generalisation",
+        "label": "Generalisation"
       },
       {
         "id": "urn:ngm:class:neural-architecture-search",
@@ -250,10 +250,6 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
       },
@@ -334,12 +330,20 @@
       "label": "Feed Forward Network"
     },
     {
+      "slug": "kubeflow",
+      "label": "Kubeflow"
+    },
+    {
       "slug": "learning-algorithm",
       "label": "Learning Algorithm"
     },
     {
-      "slug": "optimization-algorithms",
-      "label": "Optimization Algorithms"
+      "slug": "optimisation-algorithm",
+      "label": "Optimisation Algorithm"
+    },
+    {
+      "slug": "physics-informed-neural-network",
+      "label": "Physics-Informed Neural Network"
     },
     {
       "slug": "training-pipeline",

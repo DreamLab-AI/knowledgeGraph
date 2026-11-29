@@ -4,7 +4,7 @@ type: Class
 title: Screen Sharing
 resource: urn:ngm:class:screen-sharing
 domain: distributed-collaboration
-description: Screen sharing is the real-time capture and transmission of a computing device's visual display output — encompassing full-desktop, application-window, browser-tab, and mobile-device viewports — to one or more remote participants over a network, enabling synchronous visual communication of interf...
+description: Screen sharing is the real-time capture of a device's display, an application window or a browser tab, and its transmission to one or more remote viewers. It turns a private work surface into a shared one for demonstration, support, teaching and review. Implementations range from framebuffer protocols such as VNC and RDP, which can also pass input back, to browser-based capture over WebRTC and bro
 maturity: established
 quality: 0.52
 is-a:
@@ -29,16 +29,15 @@ requires:
   - urn:ngm:class:video-codec
   - urn:ngm:class:video-bandwidth
   - urn:ngm:class:operating-system-capture-apis
-  - urn:ngm:class:transport-protocol
   - urn:ngm:class:network-device-interface
   - urn:ngm:class:session-signalling
+  - urn:ngm:class:nat-traversal
 enables:
   - urn:ngm:class:remote-assistance
   - urn:ngm:class:collaborative-systems-modality-whiteboard
   - urn:ngm:class:remote-pair-programming
   - urn:ngm:class:virtual-classroom
   - urn:ngm:class:visual-design-review
-  - urn:ngm:class:remote-assistance
   - urn:ngm:class:live-code-demonstration
   - urn:ngm:class:ar-screen-projection
 dependsOn:
@@ -54,7 +53,6 @@ implements:
   - urn:ngm:class:web-rtc
   - urn:ngm:class:remote-desktop-protocol
   - urn:ngm:class:rfb-protocol
-  - urn:ngm:class:h-264
   - urn:ngm:class:ndi-protocol
 contrastsWith:
   - urn:ngm:class:asynchronous-video
@@ -67,7 +65,6 @@ uses:
   - urn:ngm:class:stun-and-turn
   - urn:ngm:class:vp9-codec
   - urn:ngm:class:web-rtc
-  - urn:ngm:class:stun-and-turn
   - urn:ngm:class:gpu-hardware-encoding
 supports:
   - urn:ngm:class:collaborative-systems-modality-whiteboard
@@ -81,11 +78,7 @@ standardizedBy:
   - urn:ngm:class:h-264
   - urn:ngm:class:smpte-st-2128
   - urn:ngm:class:screen-capture-api
-  - urn:ngm:class:screen-capture-api
-  - urn:ngm:class:web-rtc
-  - urn:ngm:class:h-264
   - urn:ngm:class:alliance-for-open-media-av1
-  - urn:ngm:class:smpte-st-2128
 relatedTo:
   - urn:ngm:class:breakout-room
   - urn:ngm:class:digital-workplace-platform
@@ -93,9 +86,9 @@ relatedTo:
   - urn:ngm:class:remote-pair-programming
   - urn:ngm:class:video-conferencing
   - urn:ngm:class:collaborative-systems-modality-whiteboard
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T01:00:00Z"}
 ---
 
 # Screen Sharing
 
-Screen sharing is the real-time capture and transmission of a computing device's visual display output — encompassing full-desktop, application-window, browser-tab, and mobile-device viewports — to one or more remote participants over a network, enabling synchronous visual communication of interf...
+Screen sharing is the real-time capture of a device's display, an application window or a browser tab, and its transmission to one or more remote viewers. It turns a private work surface into a shared one for demonstration, support, teaching and review. Implementations range from framebuffer protocols such as VNC and RDP, which can also pass input back, to browser-based capture over WebRTC and broadcast-grade LAN video such as NDI.

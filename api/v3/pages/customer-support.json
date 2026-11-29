@@ -4,18 +4,18 @@
   "slug": "customer-support",
   "public": true,
   "classIri": "urn:ngm:class:customer-support",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Customer Support is the structured operational function and set of AI-augmented processes through which organisations resolve customer queries, technical faults, billing disputes, and product complaints across telephone, email, live chat, self-service portals, and social messaging channels, increasingly powered by Large Language Models, Retrieval-Augmented Generation architectures, and autonomous Agentic Workflow systems that automate first-contact resolution while escalating complex edge cases to human agents with full conversational context.",
+  "definition": "Customer support is the organisational function that helps customers resolve questions, faults, billing disputes and complaints after or during a purchase, across telephone, email, chat, messaging and self-service channels. Since the early 2020s it has been reshaped by language-model assistants that answer from a company's knowledge base, act on account records and hand difficult cases to human staff, so that quality is judged on resolution rather than on call handling alone.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:customer-service-automation",
@@ -70,8 +70,8 @@
         "label": "Dialogue Management"
       },
       {
-        "id": "urn:ngm:class:crm-systems",
-        "label": "CRM Systems"
+        "id": "urn:ngm:class:crm",
+        "label": "CRM"
       },
       {
         "id": "urn:ngm:class:dialogue-system",
@@ -84,6 +84,10 @@
       {
         "id": "urn:ngm:class:natural-language-processing",
         "label": "Natural Language Processing"
+      },
+      {
+        "id": "urn:ngm:class:knowledge-base",
+        "label": "Knowledge Base"
       }
     ],
     "enables": [
@@ -114,8 +118,8 @@
         "label": "Transformer Architecture"
       },
       {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       },
       {
         "id": "urn:ngm:class:named-entity-recognition",
@@ -153,8 +157,8 @@
     "bridgesTo": [],
     "uses": [
       {
-        "id": "urn:ngm:class:chatbots",
-        "label": "Chatbots"
+        "id": "urn:ngm:class:chatbot",
+        "label": "Chatbot"
       },
       {
         "id": "urn:ngm:class:dialogue-system",
@@ -177,16 +181,16 @@
         "label": "CRM"
       },
       {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       },
       {
         "id": "urn:ngm:class:intent-recognition",
         "label": "Intent Recognition"
       },
       {
-        "id": "urn:ngm:class:hybrid-retrieval",
-        "label": "Hybrid Retrieval"
+        "id": "urn:ngm:class:hybrid-search",
+        "label": "Hybrid Search"
       },
       {
         "id": "urn:ngm:class:multimodal-ai-architecture-ai",
@@ -238,10 +242,6 @@
       {
         "id": "urn:ngm:class:explainable-ai",
         "label": "Explainable AI"
-      },
-      {
-        "id": "urn:ngm:class:enterprise-workflow",
-        "label": "Enterprise Workflow"
       }
     ]
   },
@@ -350,16 +350,16 @@
         "label": "Virtual Agent"
       },
       {
+        "id": "urn:ngm:class:action-execution",
+        "label": "Action Execution"
+      },
+      {
+        "id": "urn:ngm:class:action-executor",
+        "label": "Action Executor"
+      },
+      {
         "id": "urn:ngm:class:agent-loop",
         "label": "Agent Loop"
-      },
-      {
-        "id": "urn:ngm:class:agent-memory",
-        "label": "Agent Memory"
-      },
-      {
-        "id": "urn:ngm:class:observation-interface",
-        "label": "Observation Interface"
       }
     ],
     "requires": [
@@ -384,16 +384,16 @@
         "label": "Task-Oriented Dialogue"
       },
       {
-        "id": "urn:ngm:class:context-window",
-        "label": "Context Window"
+        "id": "urn:ngm:class:action-space",
+        "label": "Action Space"
       },
       {
-        "id": "urn:ngm:class:foundation-model",
-        "label": "Foundation Model"
+        "id": "urn:ngm:class:api-access",
+        "label": "API Access"
       },
       {
-        "id": "urn:ngm:class:function-calling",
-        "label": "Function Calling"
+        "id": "urn:ngm:class:authentication-system",
+        "label": "Authentication System"
       }
     ],
     "enables": [
@@ -422,12 +422,12 @@
         "label": "Self-Service Portal"
       },
       {
-        "id": "urn:ngm:class:automated-planning",
-        "label": "Automated Planning"
+        "id": "urn:ngm:class:adaptive-behaviour",
+        "label": "Adaptive Behavior"
       },
       {
-        "id": "urn:ngm:class:autonomous-decision-making",
-        "label": "Autonomous Decision Making"
+        "id": "urn:ngm:class:automated-planning",
+        "label": "Automated Planning"
       }
     ],
     "dependsOn": [
@@ -478,24 +478,24 @@
         "label": "Workflow Automation"
       },
       {
+        "id": "urn:ngm:class:active-learning",
+        "label": "Active Learning"
+      },
+      {
+        "id": "urn:ngm:class:autonomous-behavior",
+        "label": "Autonomous Behavior"
+      },
+      {
         "id": "urn:ngm:class:belief-desire-intention",
         "label": "Belief-Desire-Intention"
       },
       {
-        "id": "urn:ngm:class:plan-and-execute",
-        "label": "Plan and Execute"
+        "id": "urn:ngm:class:decision-making",
+        "label": "Decision Making"
       },
       {
-        "id": "urn:ngm:class:re-act-pattern",
-        "label": "ReAct Pattern"
-      },
-      {
-        "id": "urn:ngm:class:reflexion",
-        "label": "Reflexion Pattern"
-      },
-      {
-        "id": "urn:ngm:class:tree-of-thoughts",
-        "label": "Tree of Thoughts"
+        "id": "urn:ngm:class:imitation-learning",
+        "label": "Imitation Learning"
       }
     ],
     "contrastsWith": [
@@ -528,8 +528,8 @@
         "label": "Rule-Based System"
       },
       {
-        "id": "urn:ngm:class:batch-processing",
-        "label": "Batch Data Processing"
+        "id": "urn:ngm:class:single-agent-system",
+        "label": "Single-Agent System"
       }
     ],
     "bridgesTo": [
@@ -546,24 +546,24 @@
         "label": "AI Agent"
       },
       {
-        "id": "urn:ngm:class:computer-use",
-        "label": "Computer Use"
+        "id": "urn:ngm:class:agentic-internet",
+        "label": "Agentic Internet"
       },
       {
-        "id": "urn:ngm:class:decentralised-autonomous-organisation",
-        "label": "Decentralised Autonomous Organisations"
+        "id": "urn:ngm:class:algorithmic-trading",
+        "label": "Algorithmic Trading"
       },
       {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
+        "id": "urn:ngm:class:autonomous-economic-agent",
+        "label": "Autonomous Economic Agent"
       },
       {
-        "id": "urn:ngm:class:robotic-process-automation",
-        "label": "Robotic Process Automation"
+        "id": "urn:ngm:class:autonomous-robot",
+        "label": "Autonomous Robot"
       },
       {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
+        "id": "urn:ngm:class:bitcoin-proof-of-work-protocol",
+        "label": "Bitcoin Proof-of-Work Protocol"
       }
     ],
     "uses": [
@@ -606,7 +606,7 @@
         "label": "Active Learning"
       },
       {
-        "id": "urn:ngm:class:customer-relationship-management",
+        "id": "urn:ngm:class:crm",
         "label": "Customer Relationship Management"
       },
       {
@@ -688,10 +688,6 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:ai-agent",
-        "label": "AI Agent"
-      },
-      {
         "id": "urn:ngm:class:customer-support-automation",
         "label": "Customer Support Automation"
       },
@@ -718,6 +714,10 @@
       {
         "id": "urn:ngm:class:robotic-process-automation",
         "label": "Robotic Process Automation"
+      },
+      {
+        "id": "urn:ngm:class:workflow-automation",
+        "label": "Workflow Automation"
       }
     ]
   },
@@ -727,7 +727,7 @@
       "label": "Conversational AI"
     },
     {
-      "slug": "chatbots",
+      "slug": "chatbot",
       "label": "Chatbots"
     },
     {
@@ -771,10 +771,6 @@
       "label": "CRM Integration"
     },
     {
-      "slug": "crm-systems",
-      "label": "CRM Systems"
-    },
-    {
       "slug": "intent-recognition",
       "label": "Intent Recognition"
     },
@@ -795,8 +791,8 @@
       "label": "Knowledge Retrieval"
     },
     {
-      "slug": "speech-recognition",
-      "label": "Speech Recognition"
+      "slug": "automatic-speech-recognition",
+      "label": "Automatic Speech Recognition"
     },
     {
       "slug": "reinforcement-learning-from-human-feedback",
@@ -845,8 +841,8 @@
   ],
   "backlinks": [
     {
-      "slug": "ai-agent-system",
-      "label": "AI Agent System"
+      "slug": "ai-agent",
+      "label": "AI Agent"
     },
     {
       "slug": "ai-search",
@@ -877,5 +873,107 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://hbr.org/2010/07/stop-trying-to-delight-your-customers"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://hbr.org/1994/03/putting-the-service-profit-chain-to-work"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/365153.365168"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/JPROC.2012.2225812"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2203.02155"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2005.11401"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2004.04906"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.salesforce.com/news/stories/state-of-service-report-announcement-2025/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.gartner.com/en/newsroom/press-releases/2025-03-05-gartner-predicts-agentic-ai-will-autonomously-resolve-80-percent-of-common-customer-service-issues-without-human-intervention-by-20290"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.intercom.com/help/en/articles/8205718-fin-ai-agent-outcomes"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.customerexperiencedive.com/news/klarna-reinvests-human-talent-customer-service-AI-chatbot/747586/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1810.00278"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1909.05855"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2104.00783"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.middletemple.org.uk/sites/default/files/civicrm/persist/contribute/files/2024bccrt149.pdf"
+    },
+    {
+      "id": "16",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.goodwinlaw.com/en/insights/publications/2026/08/alerts-technology-dpc-eu-ai-act-transparency-obligations-now-in-force"
+    },
+    {
+      "id": "18",
+      "rel": "standard",
+      "resource": "https://www.fca.org.uk/publications/policy-statements/ps22-9-new-consumer-duty"
+    },
+    {
+      "id": "19",
+      "rel": "standard",
+      "resource": "https://www.legislation.gov.uk/ukpga/2025/18/part/5/chapter/1/crossheading/automated-decisionmaking"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://bratby.law/data-use-and-access-act-2025-commencement/"
+    }
+  ]
 }

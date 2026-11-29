@@ -96,10 +96,6 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:graph-neural-network",
-        "label": "Graph Neural Network"
-      },
-      {
         "id": "urn:ngm:class:graph-convolutional-network",
         "label": "Graph Convolutional Network"
       },
@@ -218,12 +214,12 @@
         "label": "Recommendation System"
       },
       {
-        "id": "urn:ngm:class:recommendation-systems",
-        "label": "Recommendation Systems"
-      },
-      {
         "id": "urn:ngm:class:retrieval-augmented-generation",
         "label": "Retrieval-Augmented Generation"
+      },
+      {
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       },
       {
         "id": "urn:ngm:class:computer-vision",
@@ -272,8 +268,8 @@
         "label": "Recurrent Neural Network"
       },
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
         "id": "urn:ngm:class:decision-tree",
@@ -285,10 +281,6 @@
       }
     ],
     "bridgesTo": [
-      {
-        "id": "urn:ngm:class:deep-learning-domain",
-        "label": "Deep Learning Domain"
-      },
       {
         "id": "urn:ngm:class:drug-discovery",
         "label": "Drug Discovery"
@@ -316,6 +308,10 @@
       {
         "id": "urn:ngm:class:edge-computing",
         "label": "Edge Computing"
+      },
+      {
+        "id": "urn:ngm:class:robotics-perception",
+        "label": "Robotics Perception"
       }
     ],
     "uses": [
@@ -382,8 +378,8 @@
         "label": "Semi-Supervised Learning"
       },
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
         "id": "urn:ngm:class:convolutional-neural-network",
@@ -406,8 +402,8 @@
   "wikilinks": [],
   "backlinks": [
     {
-      "slug": "attention-mechanisms",
-      "label": "Attention Mechanisms"
+      "slug": "attention-mechanism",
+      "label": "Attention Mechanism"
     },
     {
       "slug": "community-detection",

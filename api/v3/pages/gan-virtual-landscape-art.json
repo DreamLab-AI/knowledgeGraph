@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Virscapes are AI-generated virtual landscape images produced by training generative adversarial networks (StyleGAN) on a curated dataset of digital game landscapes collected over seven years, exploring latent space to create emotionally resonant synthetic environments. The practice investigates questions of landscape identity, simulacra, and the distinction between human aesthetic curation and algorithmic generation in digital art.",
+  "definition": "GAN Virtual Landscape Art, also called Virscapes, is a practice of training generative adversarial networks, chiefly StyleGAN, on curated collections of landscape images taken from video games and other virtual worlds, then exploring the trained model's latent space to produce new synthetic landscapes. Developed around 2021 in the context of the NFT market, it treats dataset curation, upscaling and naming as the artist's authorial acts.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:infra-computing-and-cloud",
@@ -111,8 +111,8 @@
         "label": "GPU Compute"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:quantum-computing",
@@ -159,6 +159,10 @@
         "label": "Distributed Collaboration"
       },
       {
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
+      },
+      {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
       },
@@ -167,16 +171,12 @@
         "label": "Spatial Computing"
       },
       {
+        "id": "urn:ngm:class:technology-ecosystem",
+        "label": "Technology Ecosystem"
+      },
+      {
         "id": "urn:ngm:class:autonomous-system",
         "label": "Autonomous System"
-      },
-      {
-        "id": "urn:ngm:class:decision-support",
-        "label": "Decision Support"
-      },
-      {
-        "id": "urn:ngm:class:intelligent-automation",
-        "label": "Intelligent Automation"
       }
     ],
     "contrastsWith": [
@@ -211,6 +211,12 @@
         "label": "Telecollaboration"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:fault-tolerance",
@@ -231,8 +237,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -257,16 +263,16 @@
         "label": "Edge Computing"
       },
       {
-        "id": "urn:ngm:class:microservices",
-        "label": "Microservices"
+        "id": "urn:ngm:class:infra-computing-and-cloud",
+        "label": "Computing and Cloud"
       },
       {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
+        "id": "urn:ngm:class:infrastructure-as-code",
+        "label": "Infrastructure as Code"
       },
       {
-        "id": "urn:ngm:class:ai-technique",
-        "label": "AI Technique"
+        "id": "urn:ngm:class:kubernetes",
+        "label": "Kubernetes"
       }
     ]
   },
@@ -281,5 +287,92 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1406.2661"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1812.04948"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://ar5iv.labs.arxiv.org/html/1912.04958"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Landv%C3%A6ttir"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://nadiapiet.com/portfolio/dreaming-up-imaginary-landscapes-with-runway-ml-stylegan/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.youtube.com/watch?v=vM8Cv8CLmr0"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.youtube.com/watch?v=-FJxrtN-o5c"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://ar5iv.labs.arxiv.org/html/2006.06676"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.topazlabs.com/topaz-gigapixel"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.topazlabs.com/updates"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://plato.stanford.edu/entries/baudrillard/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://web.stanford.edu/class/history34q/readings/Baudrillard/Baudrillard_Simulacra.html"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://nvlabs.github.io/stylegan3/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2105.05233"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.theblock.co/news/web3/2025-12-25-2026-nfts-gaming-outlook-382794"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://blockchainreporter.net/are-nfts-dead/"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.blockready.com/blog/are-nfts-dead"
+    }
+  ]
 }

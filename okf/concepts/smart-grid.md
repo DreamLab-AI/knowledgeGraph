@@ -4,7 +4,7 @@ type: Class
 title: Smart Grid
 resource: urn:ngm:class:smart-grid
 domain: infrastructure
-description: A smart grid is a modernised electricity distribution and transmission network that integrates digital communication, real-time sensing, automated control, and distributed intelligence to improve efficiency, reliability, resilience, and sustainability relative to the traditional centralised grid. It enables bidirectional power and information flows, accommodating distributed generation from renewa
+description: A smart grid is an electricity network that overlays the physical transmission and distribution system with digital sensing, two-way communication and automated control. It allows operators to monitor conditions in near real time, coordinate distributed generation, storage and flexible demand, and exchange data with customers. Its purpose is to maintain reliability and efficiency while absorbing v
 maturity: established
 quality: 0.72
 is-a:
@@ -14,7 +14,6 @@ hasPart:
   - urn:ngm:class:energy-management
   - urn:ngm:class:distribution-automation
   - urn:ngm:class:phasor-measurement-unit
-  - urn:ngm:class:energy-management
 requires:
   - urn:ngm:class:cybersecurity
   - urn:ngm:class:edge-computing
@@ -49,9 +48,9 @@ relatedTo:
   - urn:ngm:class:anomaly-detection
   - urn:ngm:class:digital-twin
   - urn:ngm:class:blockchain
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:00:00Z"}
 ---
 
 # Smart Grid
 
-A smart grid is a modernised electricity distribution and transmission network that integrates digital communication, real-time sensing, automated control, and distributed intelligence to improve efficiency, reliability, resilience, and sustainability relative to the traditional centralised grid. It enables bidirectional power and information flows, accommodating distributed generation from renewable sources, battery energy storage systems, demand-side flexibility, and vehicle-to-grid interactions. Advanced metering infrastructure, distribution automation, phasor measurement units, and AI-driven optimisation allow operators to balance supply and demand dynamically across thousands of grid-edge resources. Smart grids are a foundational component of low-carbon energy infrastructure and are governed by a set of interoperability standards spanning communications, cybersecurity, and market protocols.
+A smart grid is an electricity network that overlays the physical transmission and distribution system with digital sensing, two-way communication and automated control. It allows operators to monitor conditions in near real time, coordinate distributed generation, storage and flexible demand, and exchange data with customers. Its purpose is to maintain reliability and efficiency while absorbing variable renewable generation, electrified transport and heating, and new large loads such as data centres.

@@ -3,8 +3,8 @@ okf_version: "0.2"
 type: Class
 title: BLEU Score
 resource: urn:ngm:class:bleu-score
-domain: ai
-description: BLEU Score (Bilingual Evaluation Understudy) is an automatic evaluation metric for machine translation and text generation quality that measures the overlap of n-gram sequences between a candidate output and one or more human reference translations, applying a brevity penalty to discourage pathologically short outputs. Scores range from 0 to 1 (or 0 to 100 in percentage form), with higher values i
+domain: artificial-intelligence
+description: BLEU (Bilingual Evaluation Understudy) is an automatic evaluation metric for machine translation and other text generation. It scores a candidate text by the proportion of its word n-grams that also appear in one or more human reference texts, combines the 1- to 4-gram precisions with a geometric mean, and multiplies the result by a brevity penalty. Introduced by IBM researchers in 2002, it is mea
 maturity: mature
 quality: 0.8
 is-a:
@@ -42,8 +42,6 @@ contrastsWith:
   - urn:ngm:class:bert-score
   - urn:ngm:class:human-evaluation
   - urn:ngm:class:meteor-metric
-  - urn:ngm:class:bertscore
-  - urn:ngm:class:meteor
   - urn:ngm:class:rouge
 bridgesTo:
   - urn:ngm:class:large-language-model
@@ -75,15 +73,12 @@ relatedTo:
   - urn:ngm:class:comet-metric
   - urn:ngm:class:bert-score
   - urn:ngm:class:wmt-benchmark
-  - urn:ngm:class:meteor
-  - urn:ngm:class:rouge
-  - urn:ngm:class:bertscore
-  - urn:ngm:class:evaluation-benchmarks-and-leaderboards
+  - urn:ngm:class:benchmark-evaluation
   - urn:ngm:class:bert
   - urn:ngm:class:natural-language-processing
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:45:00Z"}
 ---
 
 # BLEU Score
 
-BLEU Score (Bilingual Evaluation Understudy) is an automatic evaluation metric for machine translation and text generation quality that measures the overlap of n-gram sequences between a candidate output and one or more human reference translations, applying a brevity penalty to discourage pathologically short outputs. Scores range from 0 to 1 (or 0 to 100 in percentage form), with higher values indicating closer correspondence to the reference. BLEU correlates moderately with human judgement at the corpus level but is known to be unreliable for single-sentence evaluation and insufficient alone for capturing semantic adequacy.
+BLEU (Bilingual Evaluation Understudy) is an automatic evaluation metric for machine translation and other text generation. It scores a candidate text by the proportion of its word n-grams that also appear in one or more human reference texts, combines the 1- to 4-gram precisions with a geometric mean, and multiplies the result by a brevity penalty. Introduced by IBM researchers in 2002, it is meaningful mainly at corpus level and is now a legacy baseline beside learned metrics.

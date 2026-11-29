@@ -81,8 +81,8 @@
         "label": "Computer Vision"
       },
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
       }
     ],
     "supports": [
@@ -231,8 +231,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       }
     ],
     "contrastsWith": [
@@ -373,6 +373,10 @@
     {
       "slug": "mixed-reality",
       "label": "Mixed Reality"
+    },
+    {
+      "slug": "tracking",
+      "label": "Tracking"
     }
   ],
   "reviewBinding": {

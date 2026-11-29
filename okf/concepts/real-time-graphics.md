@@ -26,7 +26,7 @@ bridgesTo:
   - urn:ngm:class:spatial-computing
 uses:
   - urn:ngm:class:rendering-pipeline
-  - urn:ngm:class:graphics-processing-unit
+  - urn:ngm:class:gpu
 supports:
   - urn:ngm:class:game-engine
   - urn:ngm:class:interactive-rendering

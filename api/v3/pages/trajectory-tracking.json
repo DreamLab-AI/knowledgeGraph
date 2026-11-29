@@ -188,9 +188,9 @@
       "slug": "cybernetics"
     },
     {
-      "id": "urn:ngm:class:dynamical-systems-theory",
-      "label": "Dynamical Systems Theory",
-      "slug": "dynamical-systems-theory"
+      "id": "urn:ngm:class:dynamical-systems",
+      "label": "Dynamical Systems",
+      "slug": "dynamical-systems"
     },
     {
       "id": "urn:ngm:class:infra-computing-and-cloud",
@@ -233,9 +233,9 @@
       "slug": "infrastructure"
     },
     {
-      "id": "urn:ngm:class:mathematical-physics",
-      "label": "Mathematical Physics",
-      "slug": "mathematical-physics"
+      "id": "urn:ngm:class:mathematical-model",
+      "label": "Mathematical Model",
+      "slug": "mathematical-model"
     },
     {
       "id": "urn:ngm:class:mathematical-science",
@@ -271,6 +271,11 @@
       "id": "urn:ngm:class:machine-learning",
       "label": "Machine Learning",
       "slug": "machine-learning"
+    },
+    {
+      "id": "urn:ngm:class:model",
+      "label": "Model",
+      "slug": "model"
     },
     {
       "id": "urn:ngm:class:robo-robot-type",
@@ -363,8 +368,8 @@
         "label": "Human-Robot Interaction"
       },
       {
-        "id": "urn:ngm:class:robotic-manipulation",
-        "label": "Robotic Manipulation"
+        "id": "urn:ngm:class:manipulation",
+        "label": "Manipulation"
       },
       {
         "id": "urn:ngm:class:cnc-machining",
@@ -383,12 +388,12 @@
         "label": "Precision Manufacturing"
       },
       {
-        "id": "urn:ngm:class:robot-manipulation",
-        "label": "Robot Manipulation"
-      },
-      {
         "id": "urn:ngm:class:semiconductor-lithography",
         "label": "Semiconductor Lithography"
+      },
+      {
+        "id": "urn:ngm:class:closed-loop-control",
+        "label": "Closed-Loop Operation"
       }
     ],
     "dependsOn": [
@@ -549,16 +554,16 @@
         "label": "IEC 61131-3"
       },
       {
+        "id": "urn:ngm:class:linear-encoder",
+        "label": "Linear Encoder"
+      },
+      {
         "id": "urn:ngm:class:plcopen",
         "label": "PLCopen"
       },
       {
         "id": "urn:ngm:class:quintic-splines",
         "label": "Quintic Splines"
-      },
-      {
-        "id": "urn:ngm:class:s-curve-profiles",
-        "label": "S-Curve Profiles"
       }
     ],
     "supports": [
@@ -575,10 +580,6 @@
         "label": "Delta Robot"
       },
       {
-        "id": "urn:ngm:class:delta-robots",
-        "label": "Delta Robots"
-      },
-      {
         "id": "urn:ngm:class:gantry-systems",
         "label": "Gantry Systems"
       },
@@ -591,8 +592,12 @@
         "label": "SCARA Robot"
       },
       {
-        "id": "urn:ngm:class:scara-robots",
-        "label": "SCARA Robots"
+        "id": "urn:ngm:class:aerospace-engineering",
+        "label": "Aerospace Engineering"
+      },
+      {
+        "id": "urn:ngm:class:autonomous-vehicle",
+        "label": "Autonomous Vehicle"
       }
     ],
     "standardizedBy": [
@@ -673,8 +678,8 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:learning-from-demonstration",
-        "label": "Learning from Demonstration"
+        "id": "urn:ngm:class:inverse-kinematics",
+        "label": "Inverse Kinematics"
       }
     ]
   },

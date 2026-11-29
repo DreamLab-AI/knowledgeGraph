@@ -15,7 +15,7 @@ requires:
 enables:
   - urn:ngm:class:real-time-rendering
 dependsOn:
-  - urn:ngm:class:graphics-processing-unit
+  - urn:ngm:class:gpu
 contrastsWith:
   - urn:ngm:class:occlusion-culling
   - urn:ngm:class:frustum-culling

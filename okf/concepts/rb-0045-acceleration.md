@@ -11,10 +11,10 @@ is-a:
   - urn:ngm:class:robo-actuation-and-control
   - urn:ngm:class:newton-euler-dynamics
 dependsOn:
-  - urn:ngm:class:rb-0021-robot-kinematics
+  - urn:ngm:class:robot-kinematics
   - urn:ngm:class:rb-0030-jacobian-matrix
 supports:
-  - urn:ngm:class:rb-0051-trajectory-planning
+  - urn:ngm:class:trajectory-planning
   - urn:ngm:class:rb-0094-power-and-force-limiting
 relatedTo:
   - urn:ngm:class:rb-0044-velocity

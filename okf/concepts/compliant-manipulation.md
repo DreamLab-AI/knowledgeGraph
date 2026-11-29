@@ -8,7 +8,7 @@ description: Compliant Manipulation is a branch of robotic manipulation in which
 maturity: emerging
 quality: 0.8
 is-a:
-  - urn:ngm:class:robot-manipulation
+  - urn:ngm:class:manipulation
 requires:
   - urn:ngm:class:actuator
 enables:

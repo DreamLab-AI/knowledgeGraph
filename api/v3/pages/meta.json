@@ -20,10 +20,6 @@
     {
       "id": "urn:ngm:class:sc-platform-and-environment",
       "label": "Platform and Environment"
-    },
-    {
-      "id": "urn:ngm:class:owl-thing",
-      "label": "owl:Thing"
     }
   ],
   "entityType": "Class",
@@ -170,8 +166,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",
@@ -327,12 +323,12 @@
   ],
   "backlinks": [
     {
-      "slug": "compute-infrastructure",
-      "label": "Compute Infrastructure"
+      "slug": "3-d-gaussian-splatting",
+      "label": "3D Gaussian Splatting"
     },
     {
-      "slug": "gaussian-splatting",
-      "label": "Gaussian Splatting"
+      "slug": "compute-infrastructure",
+      "label": "Compute Infrastructure"
     },
     {
       "slug": "telecollaboration-and-telepresence",

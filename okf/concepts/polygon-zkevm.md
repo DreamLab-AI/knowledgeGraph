@@ -16,7 +16,7 @@ dependsOn:
   - urn:ngm:class:ethereum
 implements:
   - urn:ngm:class:zk-rollup
-  - urn:ngm:class:evm
+  - urn:ngm:class:ethereum-smart-contract-platform-virtual-machine
 contrastsWith:
   - urn:ngm:class:optimistic-rollup
 uses:

@@ -98,10 +98,6 @@
         "label": "Net Zero"
       },
       {
-        "id": "urn:ngm:class:climate-finance",
-        "label": "Climate Finance"
-      },
-      {
         "id": "urn:ngm:class:esg",
         "label": "ESG"
       }
@@ -451,8 +447,8 @@
         "label": "NGFS"
       },
       {
-        "id": "urn:ngm:class:basel-committee",
-        "label": "Basel Committee"
+        "id": "urn:ngm:class:basel-committee-on-banking-supervision",
+        "label": "Basel Committee on Banking Supervision"
       }
     ],
     "partOf": [
@@ -495,12 +491,12 @@
         "label": "Sustainable Development Goals"
       },
       {
-        "id": "urn:ngm:class:financial-crime-detection",
-        "label": "Financial Crime"
+        "id": "urn:ngm:class:climate-finance",
+        "label": "Climate Finance"
       },
       {
-        "id": "urn:ngm:class:monetary-policy",
-        "label": "Monetary Policy"
+        "id": "urn:ngm:class:financial-crime-detection",
+        "label": "Financial Crime"
       }
     ]
   },

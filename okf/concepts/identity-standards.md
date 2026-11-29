@@ -12,7 +12,7 @@ is-a:
 enables:
   - urn:ngm:class:interoperability
 implements:
-  - urn:ngm:class:technology-infrastructure
+  - urn:ngm:class:infrastructure
 relatedTo:
   - urn:ngm:class:identity-management
   - urn:ngm:class:decentralised-identity

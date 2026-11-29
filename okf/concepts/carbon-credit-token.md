@@ -14,7 +14,6 @@ hasPart:
   - urn:ngm:class:smart-contract
   - urn:ngm:class:carbon-offset-certificate
   - urn:ngm:class:verification-metadata
-  - urn:ngm:class:smart-contract
   - urn:ngm:class:blockchain-record
 requires:
   - urn:ngm:class:blockchain

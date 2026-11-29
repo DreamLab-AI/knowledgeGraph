@@ -82,10 +82,6 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:monetary-policy",
-        "label": "Monetary Policy"
-      },
-      {
         "id": "urn:ngm:class:token",
         "label": "Token"
       },
@@ -332,8 +328,8 @@
         "label": "AI Governance Framework"
       },
       {
-        "id": "urn:ngm:class:ai-transparency-framework",
-        "label": "Ai Transparency Framework"
+        "id": "urn:ngm:class:transparency",
+        "label": "Transparency"
       }
     ]
   },

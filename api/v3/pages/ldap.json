@@ -29,8 +29,8 @@
     "hasPart": [],
     "requires": [
       {
-        "id": "urn:ngm:class:tcp-ip",
-        "label": "TCP-IP"
+        "id": "urn:ngm:class:internet-protocol-suite",
+        "label": "Internet Protocol Suite"
       },
       {
         "id": "urn:ngm:class:transport-layer-security",
@@ -319,6 +319,10 @@
       {
         "id": "urn:ngm:class:routing-algorithm",
         "label": "Routing Algorithm"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -361,8 +365,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -395,20 +399,20 @@
         "label": "Edge Computing"
       },
       {
-        "id": "urn:ngm:class:microservices",
-        "label": "Microservices"
+        "id": "urn:ngm:class:infra-computing-and-cloud",
+        "label": "Computing and Cloud"
       }
     ]
   },
   "wikilinks": [],
   "backlinks": [
     {
-      "slug": "access-control-system",
-      "label": "Access Control System"
+      "slug": "access-control",
+      "label": "Access Control"
     },
     {
-      "slug": "identity-management-system",
-      "label": "Identity Management System"
+      "slug": "identity-management",
+      "label": "Identity Management"
     },
     {
       "slug": "identity-provider",

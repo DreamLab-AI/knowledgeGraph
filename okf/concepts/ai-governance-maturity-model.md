@@ -4,7 +4,7 @@ type: Class
 title: AI Governance Maturity Model
 resource: urn:ngm:class:ai-governance-maturity-model
 domain: artificial-intelligence
-description: AI Governance Maturity Model is an assessment framework that defines progressive maturity levels for AI governance capabilities across multiple dimensions, enabling organizations to evaluate current practices, identify gaps, benchmark against peers, and guide continuous improvement toward trustwo...
+description: An AI governance maturity model is an assessment framework that describes an organisation's AI governance as a sequence of capability levels, usually five, rated across dimensions such as leadership, risk management, technical controls and compliance. It replaces a yes-or-no compliance question with a graded one, showing how embedded, repeatable and measured governance practice is. Organisations u
 maturity: established
 quality: 0.35
 is-a:
@@ -37,7 +37,7 @@ enables:
   - urn:ngm:class:regulatory-compliance
   - urn:ngm:class:continuous-improvement
   - urn:ngm:class:ai-safety
-  - urn:ngm:class:ai-transparency-framework
+  - urn:ngm:class:transparency
 dependsOn:
   - urn:ngm:class:ai-governance-framework
   - urn:ngm:class:data-governance
@@ -82,7 +82,6 @@ partOf:
   - urn:ngm:class:ai-governance
   - urn:ngm:class:governance-model
 relatedTo:
-  - urn:ngm:class:ai-governance-framework
   - urn:ngm:class:ai-governance
   - urn:ngm:class:responsible-ai
   - urn:ngm:class:ai-ethics
@@ -92,9 +91,9 @@ relatedTo:
   - urn:ngm:class:ai-risk-management
   - urn:ngm:class:algorithmic-accountability
   - urn:ngm:class:smart-contract
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:48:39Z"}
 ---
 
 # AI Governance Maturity Model
 
-AI Governance Maturity Model is an assessment framework that defines progressive maturity levels for AI governance capabilities across multiple dimensions, enabling organizations to evaluate current practices, identify gaps, benchmark against peers, and guide continuous improvement toward trustwo...
+An AI governance maturity model is an assessment framework that describes an organisation's AI governance as a sequence of capability levels, usually five, rated across dimensions such as leadership, risk management, technical controls and compliance. It replaces a yes-or-no compliance question with a graded one, showing how embedded, repeatable and measured governance practice is. Organisations use it to locate their current position, find gaps and plan improvement.

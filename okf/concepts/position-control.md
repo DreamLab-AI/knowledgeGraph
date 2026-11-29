@@ -4,7 +4,7 @@ type: Class
 title: PositionControl
 resource: urn:ngm:class:position-control
 domain: robotics
-description: A closed-loop feedback control modology that commands a robotic manipulator, actuator, or motion platform to achieve and maintain a desired spatial position or angular orientation by continuously measuring the actual position via encoders, resolvers, or external sensing systems (vision, LIDAR), c...
+description: Position control is the closed-loop regulation of the location or angle of a mechanical axis, manipulator or motion platform so that it reaches and holds a commanded setpoint or follows a prescribed trajectory. A sensor measures the actual position, a controller compares it with the demand and computes a command, and a drive and actuator apply it. It is the base layer of robot arms, machine tools,
 maturity: established
 quality: 0.5
 is-a:
@@ -18,32 +18,24 @@ hasPart:
   - urn:ngm:class:error-calculation
   - urn:ngm:class:feedforward-compensation
   - urn:ngm:class:position-sensor
-  - urn:ngm:class:position-sensor
-  - urn:ngm:class:errorcalculation
-  - urn:ngm:class:controllaw
   - urn:ngm:class:actuatorcommand
-  - urn:ngm:class:feedforwardcompensation
 requires:
   - urn:ngm:class:calibration
   - urn:ngm:class:kinematic-model
   - urn:ngm:class:motor-driver
   - urn:ngm:class:power-supply
   - urn:ngm:class:positionfeedback
-  - urn:ngm:class:motor-driver
-  - urn:ngm:class:power-supply
 enables:
   - urn:ngm:class:pick-and-place
   - urn:ngm:class:trajectory-tracking
-  - urn:ngm:class:pickandplace
   - urn:ngm:class:pathfollowing
-  - urn:ngm:class:trajectory-tracking
   - urn:ngm:class:homing
-  - urn:ngm:class:synchronization
+  - urn:ngm:class:synchronisation
 bridgesTo:
   - urn:ngm:class:control-algorithm
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:23:26Z"}
 ---
 
 # PositionControl
 
-A closed-loop feedback control modology that commands a robotic manipulator, actuator, or motion platform to achieve and maintain a desired spatial position or angular orientation by continuously measuring the actual position via encoders, resolvers, or external sensing systems (vision, LIDAR), c...
+Position control is the closed-loop regulation of the location or angle of a mechanical axis, manipulator or motion platform so that it reaches and holds a commanded setpoint or follows a prescribed trajectory. A sensor measures the actual position, a controller compares it with the demand and computes a command, and a drive and actuator apply it. It is the base layer of robot arms, machine tools, positioning stages and most servo systems.

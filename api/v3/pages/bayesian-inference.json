@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Bayesian Inference is a principled statistical framework that updates the probability of a hypothesis as new evidence is observed, using Bayes' theorem to combine a prior distribution over parameters with a likelihood function derived from data to yield a posterior distribution. Unlike frequentist methods, it treats probability as a degree of belief and propagates uncertainty through every step of reasoning, enabling calibrated predictions and natural model comparison via marginal likelihoods. In machine learning, it underpins probabilistic graphical models, Gaussian processes, Bayesian neural networks, variational inference, and Markov Chain Monte Carlo methods. Its capacity to incorporate domain knowledge through priors and to quantify epistemic uncertainty makes it foundational for safety-critical AI, active learning, and sequential decision-making.",
+  "definition": "Bayesian inference is a method of statistical inference in which probability expresses a degree of belief and is revised by Bayes' theorem as data arrive. A prior distribution over unknown quantities is combined with a likelihood function to give a posterior distribution, from which estimates, predictions and decisions follow with uncertainty carried through. It underlies probabilistic programming, Bayesian machine learning, sequential filtering and adaptive trial design.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-technique",
@@ -285,10 +285,6 @@
         "label": "Information Theory"
       },
       {
-        "id": "urn:ngm:class:graphical-model",
-        "label": "Probabilistic Graphical Model"
-      },
-      {
         "id": "urn:ngm:class:causal-inference",
         "label": "Causal Inference"
       },
@@ -550,6 +546,10 @@
         "label": "Sampling"
       },
       {
+        "id": "urn:ngm:class:statistical-model",
+        "label": "Statistical Model"
+      },
+      {
         "id": "urn:ngm:class:convergence",
         "label": "Convergence Theorems"
       }
@@ -570,6 +570,10 @@
       {
         "id": "urn:ngm:class:causal-inference",
         "label": "Causal Inference"
+      },
+      {
+        "id": "urn:ngm:class:statistical-process-control",
+        "label": "Statistical Process Control"
       },
       {
         "id": "urn:ngm:class:bayesian-networks",
@@ -600,10 +604,6 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
       },
@@ -626,6 +626,10 @@
       {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
+      },
+      {
+        "id": "urn:ngm:class:ai-technique",
+        "label": "AI Technique"
       }
     ]
   },
@@ -732,6 +736,10 @@
       "label": "Decision Theory"
     },
     {
+      "slug": "expert-elicitation",
+      "label": "Expert Elicitation"
+    },
+    {
       "slug": "extended-kalman-filter",
       "label": "Extended Kalman Filter"
     },
@@ -748,8 +756,28 @@
       "label": "Gaussian Distribution"
     },
     {
+      "slug": "marginal-likelihood",
+      "label": "Marginal Likelihood"
+    },
+    {
+      "slug": "mathematical-model",
+      "label": "Mathematical Model"
+    },
+    {
+      "slug": "negative-log-likelihood",
+      "label": "Negative Log-Likelihood"
+    },
+    {
+      "slug": "numpyro",
+      "label": "NumPyro"
+    },
+    {
       "slug": "particle-filter",
       "label": "Particle Filter"
+    },
+    {
+      "slug": "physics-informed-neural-network",
+      "label": "Physics-Informed Neural Network"
     },
     {
       "slug": "probabilistic-inference",
@@ -766,6 +794,10 @@
     {
       "slug": "probabilistic-robotics",
       "label": "Probabilistic Robotics"
+    },
+    {
+      "slug": "pymc",
+      "label": "PyMC"
     },
     {
       "slug": "risk-assessment",
@@ -788,12 +820,20 @@
       "label": "Sequential Monte Carlo"
     },
     {
+      "slug": "statistical-decision-theory",
+      "label": "Statistical Decision Theory"
+    },
+    {
       "slug": "statistics",
       "label": "Statistics"
     },
     {
       "slug": "stochastic-process",
       "label": "Stochastic Process"
+    },
+    {
+      "slug": "systems-biology",
+      "label": "Systems Biology"
     },
     {
       "slug": "time-series-forecasting",
@@ -804,5 +844,137 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://royalsocietypublishing.org/doi/10.1098/rstl.1763.0053"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/TPAMI.1984.4767596"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1080/01621459.1990.10476213"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1080/01621459.1995.10476572"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "http://www.inference.org.uk/itila/book.html"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://jmlr.org/papers/v15/hoffman14a.html"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1701.02434"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1601.00670"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1312.6114"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1507.04544"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.jstatsoft.org/article/view/v076i01"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://peerj.com/articles/cs-55/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://jmlr.org/papers/v20/18-403.html"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1912.11554"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.pymc.io/blog/2026.html"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://pypi.org/project/pymc/"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.pnas.org/doi/10.1073/pnas.1912789117"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2003.06281"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1807.06209"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/0710.3742"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1707.02038"
+    },
+    {
+      "id": "22",
+      "rel": "standard",
+      "resource": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/use-bayesian-methodology-clinical-trials-drug-and-biological-products"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://www.fda.gov/news-events/press-announcements/fda-issues-guidance-modernizing-statistical-methods-clinical-trials"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://www.tandfonline.com/doi/full/10.1080/00031305.2016.1154108"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1506.02142"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1306.6430"
+    }
+  ]
 }

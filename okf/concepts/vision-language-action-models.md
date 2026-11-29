@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Vision-Language-Action Models
 resource: urn:ngm:class:vision-language-action-models
-domain: ai
+domain: artificial-intelligence
 description: Vision-language-action (VLA) models are foundation models that jointly process visual observations and natural-language instructions to produce executable action sequences for embodied agents such as robots. Extending vision-language models with an action-generation head, VLAs are trained on large datasets pairing perception and instructions with demonstrated behaviour, enabling generalisation acr
 maturity: emerging
 quality: 0.74

@@ -8,9 +8,9 @@ description: A heartbeat mechanism is a distributed-systems technique in which a
 maturity: established
 quality: 0.55
 is-a:
-  - urn:ngm:class:distributed-system-protocol
+  - urn:ngm:class:distributed-protocol
 partOf:
-  - urn:ngm:class:distributed-system-protocol
+  - urn:ngm:class:distributed-protocol
 relatedTo:
   - urn:ngm:class:health-check
   - urn:ngm:class:raft

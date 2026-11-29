@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "AI Safety Research is an interdisciplinary field that develops theoretical frameworks, empirical methods, and engineering techniques to ensure advanced AI systems behave in ways that are safe, reliable, and aligned with human values across a range of capability levels. The field spans near-term concerns \u2014 such as robustness, fairness, and adversarial resistance \u2014 and longer-term challenges including scalable oversight, corrigibility, and the avoidance of catastrophic risks from highly capable systems. It draws on machine learning, decision theory, formal verification, and cognitive science to produce both immediately deployable safety interventions and foundational understanding of how intelligent systems can be made reliably beneficial.",
+  "definition": "AI safety research is the technical and empirical study of how to make AI systems behave reliably and as their developers and users intend, and how to detect and limit harm when they do not. It covers near-term failures such as brittleness, bias and misuse, and longer-term risks from highly capable or autonomous systems, including loss of human control. Its methods range from training techniques and interpretability to adversarial testing, dangerous-capability evaluation and formal analysis.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-governance-and-ethics",
@@ -26,7 +26,12 @@
   "qualityScore": 0.88,
   "maturity": "emerging",
   "relationships": {
-    "hasPart": [],
+    "hasPart": [
+      {
+        "id": "urn:ngm:class:alignment-research",
+        "label": "Alignment Research"
+      }
+    ],
     "requires": [
       {
         "id": "urn:ngm:class:machine-learning",
@@ -77,8 +82,8 @@
         "label": "Autonomous Systems"
       },
       {
-        "id": "urn:ngm:class:ai-agents",
-        "label": "AI Agents"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       }
     ],
     "implements": [],
@@ -96,10 +101,6 @@
       {
         "id": "urn:ngm:class:cognitive-science",
         "label": "Cognitive Science"
-      },
-      {
-        "id": "urn:ngm:class:autonomous-system",
-        "label": "Autonomous Systems"
       },
       {
         "id": "urn:ngm:class:autonomous-system",
@@ -238,10 +239,6 @@
         "label": "AI Ethics"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
-      },
-      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
       },
@@ -260,6 +257,10 @@
       {
         "id": "urn:ngm:class:algorithmic-accountability",
         "label": "Algorithmic Accountability"
+      },
+      {
+        "id": "urn:ngm:class:algorithmic-bias",
+        "label": "Algorithmic Bias"
       }
     ],
     "requires": [
@@ -322,8 +323,8 @@
         "label": "AI Governance Framework"
       },
       {
-        "id": "urn:ngm:class:ai-transparency-framework",
-        "label": "Ai Transparency Framework"
+        "id": "urn:ngm:class:transparency",
+        "label": "Transparency"
       },
       {
         "id": "urn:ngm:class:ai-governance",
@@ -503,10 +504,6 @@
     {
       "slug": "constitutional-ai",
       "label": "Constitutional AI"
-    },
-    {
-      "slug": "ai-agents",
-      "label": "AI Agents"
     }
   ],
   "backlinks": [
@@ -515,12 +512,16 @@
       "label": "AGI Timelines"
     },
     {
+      "slug": "ai-alignment",
+      "label": "AI Alignment"
+    },
+    {
       "slug": "ai-ecosystem",
       "label": "AI Ecosystem"
     },
     {
-      "slug": "ai-risks",
-      "label": "AI Risks"
+      "slug": "ai-risk",
+      "label": "AI Risk"
     },
     {
       "slug": "ai-talent-war",
@@ -541,10 +542,6 @@
     {
       "slug": "alan-turing-institute",
       "label": "Alan Turing Institute"
-    },
-    {
-      "slug": "alignment",
-      "label": "Alignment"
     },
     {
       "slug": "anthropic",
@@ -591,5 +588,167 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1606.06565"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://internationalaisafetyreport.org/sites/default/files/2026-02/international-ai-safety-report-2026-executive-summary_1.pdf"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://deepmind.google/discover/blog/specification-gaming-the-flip-side-of-ai-ingenuity/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://intelligence.org/files/Corrigibility.pdf"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1906.01820"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1412.6572"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1706.06083"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "http://proceedings.mlr.press/v81/buolamwini18a.html"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1706.03741"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2212.08073"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2305.18290"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1805.00899"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2312.09390"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://transformer-circuits.pub/2023/monosemantic-features"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.anthropic.com/research/tracing-thoughts-language-model"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.anthropic.com/research/open-source-circuit-tracing"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.technologyreview.com/2026/01/12/1130697/10-breakthrough-technologies-2026/"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2501.18837"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2601.04603"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.aisi.gov.uk/blog/5-key-findings-from-our-first-frontier-ai-trends-report"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/news/inaugural-report-pioneered-by-ai-security-institute-gives-clearest-picture-yet-of-capabilities-of-most-advanced-ai"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2412.14093"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2509.15541"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2502.13295"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://dailynous.com/2024/04/18/end-future-of-humanity-institute/"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://www.commerce.gov/news/press-releases/2025/06/statement-us-secretary-commerce-howard-lutnick-transforming-us-ai"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://www.anthropic.com/news/responsible-scaling-policy-v3"
+    },
+    {
+      "id": "28",
+      "rel": "standard",
+      "resource": "https://www.nist.gov/itl/ai-risk-management-framework"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/navigating-ai-act"
+    },
+    {
+      "id": "30",
+      "rel": "standard",
+      "resource": "http://publications.europa.eu/resource/cellar/b459c07f-86fb-11f1-bf5e-01aa75ed71a1.0006.01/DOC_1"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://www.gov.ca.gov/2025/09/29/governor-newsom-signs-sb-53-advancing-californias-world-leading-artificial-intelligence-industry/"
+    },
+    {
+      "id": "32",
+      "rel": "reference",
+      "resource": "https://www.cdt.ca.gov/wp-content/uploads/2026/11/CDT-TFAIA-Annual-Report-2027.pdf"
+    }
+  ]
 }

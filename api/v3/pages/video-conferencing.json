@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Real-time audio-visual communication technology enabling multiple geographically distributed participants to see and hear each other simultaneously through internet-connected devices, supporting face-to-face interaction across distances via compressed media streams, network protocols, and centralised or peer-to-peer media routing.",
+  "definition": "Video conferencing is the real-time, two-way transmission of audio and video between participants in different places, so that they can see and hear one another as they talk. It combines capture devices, compression, network transport, signalling and media routing, and increasingly adds software for captioning, translation and summarising. It is a form of synchronous collaboration, delivered through standalone applications, browsers and dedicated room systems.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:synchronous-collaboration",
@@ -60,10 +60,6 @@
       {
         "id": "urn:ngm:class:end-to-end-encryption",
         "label": "End-to-End Encryption"
-      },
-      {
-        "id": "urn:ngm:class:real-time-communication",
-        "label": "Real-Time Communication Protocols"
       }
     ],
     "enables": [
@@ -170,11 +166,6 @@
       "slug": "dc-communication"
     },
     {
-      "id": "urn:ngm:class:tc-0001-telecollaboration-domain",
-      "label": "TC-0001-telecollaboration-domain",
-      "slug": "tc-0001-telecollaboration-domain"
-    },
-    {
       "id": "urn:ngm:class:telecollaboration",
       "label": "Telecollaboration",
       "slug": "telecollaboration"
@@ -262,7 +253,7 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:communication-protocols",
+        "id": "urn:ngm:class:communication-protocol",
         "label": "TC-0040-Communication-Protocols"
       },
       {
@@ -278,10 +269,6 @@
         "label": "Real-Time Protocols"
       },
       {
-        "id": "urn:ngm:class:communication-protocol",
-        "label": "Communication Protocol"
-      },
-      {
         "id": "urn:ngm:class:identity-and-access-management",
         "label": "Identity and Access Management"
       },
@@ -292,6 +279,10 @@
       {
         "id": "urn:ngm:class:asynchronous-collaboration",
         "label": "Asynchronous Collaboration"
+      },
+      {
+        "id": "urn:ngm:class:collaboration-platform",
+        "label": "Collaboration Platform"
       }
     ],
     "enables": [
@@ -378,8 +369,8 @@
         "label": "Decentralised Autonomous Organisation"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:spatial-computing",
@@ -400,7 +391,7 @@
         "label": "Edge Computing"
       },
       {
-        "id": "urn:ngm:class:conflict-free-replicated-data-type",
+        "id": "urn:ngm:class:crdt",
         "label": "Conflict-Free Replicated Data Type"
       },
       {
@@ -472,8 +463,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -494,6 +485,10 @@
         "label": "Computer-Supported Cooperative Work"
       },
       {
+        "id": "urn:ngm:class:social-presence-theory",
+        "label": "Social Presence Theory"
+      },
+      {
         "id": "urn:ngm:class:groupware",
         "label": "Groupware"
       },
@@ -504,10 +499,6 @@
       {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
-      },
-      {
-        "id": "urn:ngm:class:virtual-collaboration",
-        "label": "Virtual Collaboration"
       }
     ]
   },
@@ -583,6 +574,10 @@
       "label": "Digital Workplace Platform"
     },
     {
+      "slug": "face-detection",
+      "label": "Face Detection"
+    },
+    {
       "slug": "patent",
       "label": "Patent"
     },
@@ -603,10 +598,6 @@
       "label": "TELE-053-volumetric-video-conferencing"
     },
     {
-      "slug": "telecollaboration-and-telepresence",
-      "label": "Telecollaboration and Telepresence"
-    },
-    {
       "slug": "unified-communications",
       "label": "Unified Communications"
     }
@@ -615,5 +606,92 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/info/rfc3261/"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc8825.html"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/2021/REC-webrtc-20210126/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://developer.mozilla.org/en-US/docs/Web/API/WebRTC_API/Protocols"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/2024/WD-webrtc-svc-20240508/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://jitsi.org/blog/av1-and-more-how-does-jitsi-meet-pick-video-codecs/"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc6716.html"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.ofcom.org.uk/siteassets/resources/documents/research-and-data/multi-sector/cmr/cmr2025/communications-market-report-2025_pdf.pdf?v=400305"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.ofcom.org.uk/siteassets/resources/documents/research-and-data/media-literacy-research/adults/adults-media-use-and-attitudes-2025/adults-media-use-and-attitudes-report-2025.pdf?v=396240"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.ftc.gov/news-events/news/press-releases/2020/11/ftc-requires-zoom-enhance-its-security-practices-part-settlement"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc9420.html"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc9605.html"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://help.webex.com/en-us/article/5h5d8ab/End-to-end-encryption-for-Webex-Meetings-and-Webex-Calling"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.cisco.com/c/dam/en/us/td/docs/solutions/PA/security/Webex_Suite_Meetings_Security_technical_paper.pdf"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.zoom.com/en/products/whats-new/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.theglobeandmail.com/investing/markets/stocks/ZM/pressreleases/8240739/zoom-advances-its-ai-strategy-with-a-new-unified-context-layer-that-helps-turn-meeting-conversations-into-completed-work/"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://vhil.stanford.edu/publications/social-interaction/nonverbal-overload-theoretical-argument-causes-zoom-fatigue"
+    }
+  ]
 }

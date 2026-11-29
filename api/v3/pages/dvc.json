@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "DVC (Data Version Control) is an open-source, Git-integrated data and model versioning tool that applies version control semantics to machine learning datasets, trained model artefacts, and reproducible ML pipelines. It stores large binary artefacts in external object storage while committing hash-based pointer files to Git, enabling deterministic experiment replay, collaborative data science, and automated CI/CD-driven ML pipelines.",
+  "definition": "DVC (Data Version Control) is an open-source, Apache-2.0 command-line tool and Python library that adds version control for datasets, model files and machine-learning pipelines on top of Git. Large files live in a content-addressed cache and in remote object storage, while small text metafiles that record their hashes are committed to Git, so a single Git revision identifies the code, data, parameters and results of a run. Since November 2025 it has been maintained by lakeFS.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-infrastructure",
@@ -58,10 +58,6 @@
       {
         "id": "urn:ngm:class:data-lineage",
         "label": "Data Lineage"
-      },
-      {
-        "id": "urn:ngm:class:empirical-experimental-design-tracking",
-        "label": "Experiment Tracking"
       }
     ],
     "requires": [
@@ -258,10 +254,6 @@
       {
         "id": "urn:ngm:class:lakefs",
         "label": "lakeFS"
-      },
-      {
-        "id": "urn:ngm:class:empirical-experimental-design-tracking",
-        "label": "Experiment Tracking"
       },
       {
         "id": "urn:ngm:class:neptune-ai",
@@ -591,10 +583,6 @@
         "label": "CI/CD"
       },
       {
-        "id": "urn:ngm:class:ci-cd-automation",
-        "label": "CI/CD"
-      },
-      {
         "id": "urn:ngm:class:cloud-computing",
         "label": "Cloud Computing"
       },
@@ -605,6 +593,10 @@
       {
         "id": "urn:ngm:class:continuous-integration",
         "label": "Continuous Integration"
+      },
+      {
+        "id": "urn:ngm:class:feature-store",
+        "label": "Feature Store"
       }
     ],
     "supports": [
@@ -637,8 +629,8 @@
         "label": "MLOps"
       },
       {
-        "id": "urn:ngm:class:decision-support",
-        "label": "Decision Support"
+        "id": "urn:ngm:class:regulatory-compliance",
+        "label": "Regulatory Compliance"
       }
     ],
     "standardizedBy": [
@@ -647,8 +639,8 @@
         "label": "EU AI Act"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -874,8 +866,8 @@
       "label": "Model Serving"
     },
     {
-      "slug": "hugging-face-hub",
-      "label": "Hugging Face Hub"
+      "slug": "hugging-face-model-hub",
+      "label": "Hugging Face Model Hub"
     },
     {
       "slug": "fine-tuning",
@@ -904,6 +896,10 @@
   ],
   "backlinks": [
     {
+      "slug": "apache-airflow",
+      "label": "Apache Airflow"
+    },
+    {
       "slug": "checkpoints",
       "label": "Checkpoints"
     },
@@ -914,11 +910,147 @@
     {
       "slug": "experiment-tracking",
       "label": "Experiment Tracking"
+    },
+    {
+      "slug": "kubeflow",
+      "label": "Kubeflow"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://doc.dvc.org/user-guide"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doc.dvc.org/user-guide/project-structure/internal-files"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.cheatgrid.com/ai-and-machine-learning/1520-dvc-data-version-control-cheat-sheet"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://doc.dvc.org/user-guide/project-structure/dvcyaml-files"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://dvc.org/blog/dvc-1-0-release/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://dvc.org/blog/dvc-2-0-release/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://doc.dvc.org/command-reference/exp/run"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://dvc.org/blog/experiment-refs/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://doc.dvc.org/user-guide/experiment-management"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://doc.dvc.org/user-guide/experiment-management/running-experiments"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://doc.dvc.org/dvclive"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.kdnuggets.com/2017/05/data-version-control-iterative-machine-learning.html"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://dvc.org/blog/dvc-3-years-and-1-0-release/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Data_Version_Control_(software)"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://github.com/treeverse/dvc/releases/tag/3.0.0"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.prnewswire.com/news-releases/lakefs-acquires-dvc-uniting-data-version-control-pioneers-to-accelerate-ai-ready-data-302618339.html"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://dvc.org/blog/dvc-joins-lakefs-your-questions-answered/"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://github.com/treeverse/dvc/releases"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://lakefs.io/blog/celebration-shared-vision-lakefs-dvc/"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://doc.dvc.org/user-guide/data-management/cloud-versioning"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://dvc.org/blog/cloud-versioning/"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://cml.dev/"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://hivebook.wiki/wiki/dvc-git-like-data-version-control-for-ml-and-data-pipelines"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://proceedings.neurips.cc/paper/2015/hash/86df7dcfd896fcaf2674f757a2463eba-Abstract.html"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1109/ICSE-SEIP.2019.00042"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2209.09125"
+    }
+  ]
 }

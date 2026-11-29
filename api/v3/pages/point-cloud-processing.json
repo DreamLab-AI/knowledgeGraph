@@ -64,8 +64,8 @@
         "label": "3D Gaussian Splatting"
       },
       {
-        "id": "urn:ngm:class:ne-rf",
-        "label": "NeRF"
+        "id": "urn:ngm:class:neural-radiance-field",
+        "label": "Neural Radiance Field"
       },
       {
         "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
@@ -74,10 +74,6 @@
       {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
-      },
-      {
-        "id": "urn:ngm:class:autonomous-driving-perception",
-        "label": "Autonomous Vehicle Perception"
       },
       {
         "id": "urn:ngm:class:autonomous-driving-perception",
@@ -130,10 +126,6 @@
       {
         "id": "urn:ngm:class:iterative-closest-point",
         "label": "Iterative Closest Point"
-      },
-      {
-        "id": "urn:ngm:class:octree-spatial-index",
-        "label": "Octree"
       }
     ],
     "supports": [],
@@ -390,8 +382,8 @@
         "label": "Robotics Perception"
       },
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
       },
       {
         "id": "urn:ngm:class:ai-ethics",
@@ -422,8 +414,8 @@
     ],
     "partOf": [
       {
-        "id": "urn:ngm:class:3-d-scene-representation",
-        "label": "3D Scene Representation"
+        "id": "urn:ngm:class:scene-representation",
+        "label": "Scene Representation"
       }
     ],
     "relatedTo": [

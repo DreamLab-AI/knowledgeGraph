@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "The end-to-end process for creating film and television content using virtual production techniques, integrating pre-visualisation, virtual art department asset creation, real-time game engine rendering, LED volume shooting, and post-production refinement in a non-linear pipeline where VFX work begins in pre-production rather than post-production. This approach captures composited digital environments in-camera, enabling creative decisions about lighting and framing to be made on set.",
+  "definition": "A virtual production workflow is the sequence of departments, tools and stages through which a film, television or commercial project is made when digital environments, real-time rendering and live camera tracking are combined with physical photography on set. It moves much of the visual-effects design into pre-production, so that final or near-final imagery, usually displayed on an LED volume, is captured in camera rather than added in post-production.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:sc-display-and-rendering",
@@ -43,6 +43,14 @@
       {
         "id": "urn:ngm:class:3-d-rendering-engine",
         "label": "3D Rendering Engine"
+      },
+      {
+        "id": "urn:ngm:class:real-time-rendering",
+        "label": "Real-Time Rendering"
+      },
+      {
+        "id": "urn:ngm:class:motion-capture",
+        "label": "Motion Capture"
       }
     ],
     "enables": [
@@ -67,6 +75,14 @@
       {
         "id": "urn:ngm:class:content-production-workflow",
         "label": "Content Production Workflow"
+      },
+      {
+        "id": "urn:ngm:class:virtual-production-volume",
+        "label": "Virtual Production Volume"
+      },
+      {
+        "id": "urn:ngm:class:visual-effects",
+        "label": "Visual Effects"
       }
     ],
     "supports": [],
@@ -76,6 +92,10 @@
       {
         "id": "urn:ngm:class:metaverse",
         "label": "Metaverse"
+      },
+      {
+        "id": "urn:ngm:class:virtual-production",
+        "label": "Virtual Production"
       }
     ]
   },
@@ -151,10 +171,6 @@
         "label": "Low Latency"
       },
       {
-        "id": "urn:ngm:class:real-time-rendering",
-        "label": "Real-Time Rendering"
-      },
-      {
         "id": "urn:ngm:class:sensor-fusion",
         "label": "Sensor Fusion"
       },
@@ -173,6 +189,10 @@
       {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
+      },
+      {
+        "id": "urn:ngm:class:training-data",
+        "label": "Training Data"
       }
     ],
     "enables": [
@@ -205,8 +225,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       }
     ],
     "contrastsWith": [
@@ -354,6 +374,10 @@
     {
       "slug": "production-pipeline",
       "label": "Production Pipeline"
+    },
+    {
+      "slug": "virtual-production",
+      "label": "Virtual Production"
     }
   ],
   "backlinks": [
@@ -364,11 +388,87 @@
     {
       "slug": "reality-capture-system",
       "label": "Reality Capture System"
+    },
+    {
+      "slug": "virtual-production-volume",
+      "label": "Virtual Production Volume"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.entertainmenttechnologists.com/files/vp/VP-Terms-and-Technologies-Cheat-Sheet.pdf"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://vpglossary.com/vpg/virtual-production/"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://dev.epicgames.com/documentation/unreal-engine/in-camera-vfx-overview-in-unreal-engine"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://dev.epicgames.com/documentation/en-us/unreal-engine/in-camera-vfx-best-practices-in-unreal-engine"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://dev.epicgames.com/documentation/unreal-engine/ndisplay-workflows-for-smpte-2110-in-unreal-engine"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://dev.epicgames.com/documentation/unreal-engine/incamera-vfx-production-test-sample-project-for-unreal-engine?lang=en-US"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.starwars.com/news/the-mandalorian-stagecraft-feature"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.fxguide.com/fxfeatured/art-of-led-wall-virtual-production-part-one-lessons-from-the-mandalorian/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.markstudios.com/research/virtual-production-statistics"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://market.us/report/virtual-production-market/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://eprints.bournemouth.ac.uk/36826/1/LED_Comparison_White_Paper(1).pdf"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://filmmakermagazine.com/131350-working-with-led-volume-for-cinematographers"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.unrealengine.com/news/unreal-engine-5-7-is-now-available"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://superrendersfarm.com/article/vfx-industry-trends-2026"
+    }
+  ]
 }

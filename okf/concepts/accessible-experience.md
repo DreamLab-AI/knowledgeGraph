@@ -18,7 +18,6 @@ requires:
   - urn:ngm:class:multimodal-ai-architecture-interfaces
   - urn:ngm:class:accessibility-standard
   - urn:ngm:class:accessible-design
-  - urn:ngm:class:multimodal-interfaces
 enables:
   - urn:ngm:class:equitable-engagement
   - urn:ngm:class:inclusive-participation

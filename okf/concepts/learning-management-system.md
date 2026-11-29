@@ -8,7 +8,7 @@ description: Software platforms that deliver, track, and manage educational cont
 maturity: draft
 quality: 0.72
 is-a:
-  - urn:ngm:class:educational-technology
+  - urn:ngm:class:education-technology
 hasPart:
   - urn:ngm:class:authoring-tool
 requires:
@@ -30,7 +30,7 @@ uses:
   - urn:ngm:class:blockchain-credentialing
 supports:
   - urn:ngm:class:mobile-learning
-  - urn:ngm:class:collaborative-systems-modality-learning
+  - urn:ngm:class:collective-learning
 standardizedBy:
   - urn:ngm:class:ieee
 relatedTo:

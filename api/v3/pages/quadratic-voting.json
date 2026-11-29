@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Collective decision-making mechanism where the cost of casting n votes on any single proposal equals n\u00b2 voice credits, formalising preference-intensity revelation whilst resisting plutocratic capture \u2014 developed by Steven Lalley and E.",
+  "definition": "Quadratic voting (QV) is a collective decision rule in which each participant receives a budget of voice credits and may buy as many votes as they like on any issue, paying the square of the number of votes cast. Because the marginal price of each extra vote rises linearly, influence grows with the square root of spending. The rule lets strong preferences count for more than weak ones without letting wealth buy unlimited power.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:bc-governance-and-regulation",
@@ -114,8 +114,8 @@
         "label": "Identity Verification"
       },
       {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       },
       {
         "id": "urn:ngm:class:zero-knowledge-proof",
@@ -124,10 +124,6 @@
       {
         "id": "urn:ngm:class:voice-credit-allocation",
         "label": "Voice Credit Allocation"
-      },
-      {
-        "id": "urn:ngm:class:merkle-proofs",
-        "label": "Merkle Proofs"
       }
     ],
     "enables": [
@@ -182,8 +178,8 @@
         "label": "Blockchain Infrastructure"
       },
       {
-        "id": "urn:ngm:class:zk-snarks",
-        "label": "ZK-SNARKs"
+        "id": "urn:ngm:class:zk-snark",
+        "label": "ZK-SNARK"
       },
       {
         "id": "urn:ngm:class:circom",
@@ -222,10 +218,6 @@
       {
         "id": "urn:ngm:class:lalley-weyl-qv-protocol",
         "label": "Lalley-Weyl QV Protocol"
-      },
-      {
-        "id": "urn:ngm:class:maci",
-        "label": "MACI v2"
       },
       {
         "id": "urn:ngm:class:clr-fund-protocol",
@@ -301,16 +293,8 @@
         "label": "Snapshot Voting"
       },
       {
-        "id": "urn:ngm:class:zk-snarks",
-        "label": "ZK-SNARKs"
-      },
-      {
-        "id": "urn:ngm:class:merkle-proofs",
-        "label": "Merkle Proofs"
-      },
-      {
-        "id": "urn:ngm:class:ethereum",
-        "label": "Ethereum Mainnet"
+        "id": "urn:ngm:class:zk-snark",
+        "label": "ZK-SNARK"
       }
     ],
     "supports": [
@@ -679,16 +663,16 @@
         "label": "Traditional Corporation"
       },
       {
+        "id": "urn:ngm:class:centralised-database",
+        "label": "Centralised Database"
+      },
+      {
+        "id": "urn:ngm:class:traditional-financial-system",
+        "label": "Traditional Financial System"
+      },
+      {
         "id": "urn:ngm:class:decision-theory",
         "label": "Decision Theory"
-      },
-      {
-        "id": "urn:ngm:class:macroeconomics",
-        "label": "Macroeconomics"
-      },
-      {
-        "id": "urn:ngm:class:legal-reasoning",
-        "label": "Legal Reasoning"
       }
     ],
     "bridgesTo": [
@@ -705,7 +689,7 @@
         "label": "Cryptoeconomics"
       },
       {
-        "id": "urn:ngm:class:multi-agent-systems",
+        "id": "urn:ngm:class:multi-agent-system",
         "label": "Multi-Agent Systems"
       },
       {
@@ -713,8 +697,8 @@
         "label": "Reinforcement Learning"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:collective-intelligence",
@@ -795,16 +779,20 @@
     ],
     "standardizedBy": [
       {
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
+      },
+      {
+        "id": "urn:ngm:class:bank-for-international-settlements",
+        "label": "Bank for International Settlements"
+      },
+      {
         "id": "urn:ngm:class:bank-of-england",
         "label": "Bank of England"
       },
       {
-        "id": "urn:ngm:class:bis",
-        "label": "BIS"
-      },
-      {
-        "id": "urn:ngm:class:financial-conduct-authority",
-        "label": "Financial Conduct Authority"
+        "id": "urn:ngm:class:fca",
+        "label": "FCA"
       },
       {
         "id": "urn:ngm:class:hm-treasury",
@@ -821,10 +809,6 @@
       {
         "id": "urn:ngm:class:uk-competition-and-markets-authority",
         "label": "UK Competition and Markets Authority"
-      },
-      {
-        "id": "urn:ngm:class:world-bank",
-        "label": "World Bank"
       }
     ],
     "partOf": [
@@ -867,8 +851,8 @@
         "label": "Market Design"
       },
       {
-        "id": "urn:ngm:class:token-economics",
-        "label": "Token Economics"
+        "id": "urn:ngm:class:tokenomics",
+        "label": "Tokenomics"
       }
     ]
   },
@@ -1286,18 +1270,14 @@
       "label": "Zero Knowledge Proof"
     },
     {
-      "slug": "zk-snarks",
+      "slug": "zk-snark",
       "label": "ZK-SNARKs"
     }
   ],
   "backlinks": [
     {
-      "slug": "community-governance-model",
-      "label": "Community Governance Model"
-    },
-    {
-      "slug": "conviction-voting",
-      "label": "Conviction Voting"
+      "slug": "community-governance",
+      "label": "Community Governance"
     },
     {
       "slug": "conviction-voting",
@@ -1316,16 +1296,8 @@
       "label": "DAO Tooling"
     },
     {
-      "slug": "dao-tooling",
-      "label": "DAO Tooling"
-    },
-    {
       "slug": "decentralised-governance",
       "label": "Decentralised Governance"
-    },
-    {
-      "slug": "delegate-democracy",
-      "label": "Delegate Democracy"
     },
     {
       "slug": "delegate-democracy",
@@ -1372,5 +1344,107 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.aeaweb.org/articles?id=10.1257/pandp.20181002"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.ias.edu/sites/default/files/sss/pdfs/Rodrik/workshop%2014-15/Weyl-Quadratic_Voting.pdf"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://gitcoin.co/mechanisms/quadratic-voting"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.aeaweb.org/conference/2018/preliminary/paper/kaE8ZsHz"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://coloradosun.com/2019/05/28/quadratic-voting-colorado-house-budget/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1809.06421"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.wired.com/story/colorado-quadratic-voting-experiment/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://coloradosun.com/2019/05/28/quadratic-voting-colorado-house-budget/#results"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://presidential-hackathon.taiwan.gov.tw/history/2020/eng/2020_01_eng.html"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://80000hours.org/podcast/episodes/audrey-tang-what-we-can-learn-from-taiwan/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://pdis.nat.gov.tw/en/blog/%E5%95%86%E5%91%A8%E5%B0%88%E6%AC%84-%E5%B9%B3%E6%96%B9%E6%8A%95%E7%A5%A8%E6%B3%95-%E8%88%87-%E5%85%B1%E6%9C%89%E8%87%AA%E8%A9%95%E7%A8%85/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://archive.tw/2025-08-21-interview-with-indo-pacific-journalists"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://vitalik.ca/general/2019/10/24/gitcoin.html"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://passport.human.tech/blog/from-gitcoin-passport-to-human-passport-we-re-now-part-of-human-tech"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://passport.human.tech/blog/holonym-foundation-acquires-gitcoin-passport-and-launches-human-tech"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://gitcoin.co/campaigns/gitcoin-grants-24-gg24"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://levduc.github.io/papers/concave-dao.pdf"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://maci.pse.dev/docs/use-cases/public-goods"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://optimism.io/blog/retro-funding-2025"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://gov.optimism.io/t/evolution-of-retro-funding-in-season-8/10024"
+    }
+  ]
 }

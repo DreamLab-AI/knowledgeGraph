@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Natural Language Understanding
 resource: urn:ngm:class:natural-language-understanding
-domain: ai
+domain: artificial-intelligence
 description: Natural Language Understanding (NLU) is the subfield of Natural Language Processing dedicated to enabling machines to comprehend the meaning, intent, and pragmatic context of human language input beyond surface-level syntax. Core NLU tasks include semantic role labelling, named entity recognition, coreference resolution, intent classification, relation extraction, and natural language inference, a
 maturity: established
 quality: 0.74
@@ -30,7 +30,7 @@ bridgesTo:
   - urn:ngm:class:knowledge-representation
   - urn:ngm:class:multimodal-ai-architecture-ai
 uses:
-  - urn:ngm:class:transformer
+  - urn:ngm:class:transformer-architecture
   - urn:ngm:class:word-embedding
   - urn:ngm:class:attention-mechanism
   - urn:ngm:class:knowledge-graph

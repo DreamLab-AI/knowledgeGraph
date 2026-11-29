@@ -5,7 +5,7 @@ title: Few-Shot Learning
 resource: urn:ngm:class:few-shot-learning
 domain: machine-learning
 description: A learning setting in which a model is required to generalise to a new task or class from only a small number of labelled examples, typically by leveraging prior knowledge or inductive biases learned across many related tasks.
-maturity: growing
+maturity: emerging
 quality: 0.72
 is-a:
   - urn:ngm:class:machine-learning

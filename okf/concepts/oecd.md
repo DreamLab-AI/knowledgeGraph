@@ -22,7 +22,6 @@ enables:
   - urn:ngm:class:corporate-tax-compliance-framework
   - urn:ngm:class:trustworthy-ai
   - urn:ngm:class:automatic-exchange-of-information
-  - urn:ngm:class:corporate-tax-compliance-framework
   - urn:ngm:class:policy-harmonisation
 implements:
   - urn:ngm:class:common-reporting-standard
@@ -37,12 +36,10 @@ bridgesTo:
 uses:
   - urn:ngm:class:peer-review
   - urn:ngm:class:statistics
-  - urn:ngm:class:statistics
 supports:
   - urn:ngm:class:infra-legal-and-regulatory
   - urn:ngm:class:open-government
   - urn:ngm:class:digital-economy
-  - urn:ngm:class:regulatory-domain
 standardizedBy:
   - urn:ngm:class:g20
   - urn:ngm:class:oecd-council
@@ -52,7 +49,6 @@ relatedTo:
   - urn:ngm:class:fatf
   - urn:ngm:class:eu-ai-act
   - urn:ngm:class:financial-stability-board
-  - urn:ngm:class:eu-ai-act
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

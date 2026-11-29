@@ -10,7 +10,6 @@ quality: 0
 is-a:
   - urn:ngm:class:network-component
   - urn:ngm:class:blockchain-entity
-  - urn:ngm:class:network-component
 requires:
   - urn:ngm:class:consensus-mechanism
   - urn:ngm:class:peer-to-peer-network
@@ -18,7 +17,7 @@ enables:
   - urn:ngm:class:public-blockchain
   - urn:ngm:class:incentive-alignment
 contrastsWith:
-  - urn:ngm:class:distributed-ledger-technology
+  - urn:ngm:class:distributed-ledger
 relatedTo:
   - urn:ngm:class:51-attack
   - urn:ngm:class:double-spending

@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Emotion Recognition
 resource: urn:ngm:class:emotion-recognition
-domain: ai
+domain: artificial-intelligence
 description: Emotion recognition is the computational task of inferring a person's affective state from signals such as facial expressions, voice prosody, language and physiological measurements. It draws on affective computing and machine learning to classify or estimate emotions along discrete categories or continuous dimensions. The technology raises significant accuracy, bias and privacy concerns that cons
 maturity: emerging
 quality: 0.62
@@ -13,7 +13,7 @@ hasPart:
   - urn:ngm:class:facial-recognition
   - urn:ngm:class:sentiment-analysis
 requires:
-  - urn:ngm:class:speech-recognition
+  - urn:ngm:class:automatic-speech-recognition
 enables:
   - urn:ngm:class:empathetic-ai
   - urn:ngm:class:social-robotics

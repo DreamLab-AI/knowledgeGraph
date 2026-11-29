@@ -11,12 +11,11 @@ is-a:
   - urn:ngm:class:sc-platform-and-environment
 hasPart:
   - urn:ngm:class:neuromorphic-chip
-  - urn:ngm:class:neuromorphic-chips
 requires:
   - urn:ngm:class:ai-hardware
   - urn:ngm:class:inference-hardware
 enables:
-  - urn:ngm:class:edge-ai-system
+  - urn:ngm:class:edge-ai
   - urn:ngm:class:edge-ai-accelerator
   - urn:ngm:class:autonomous-system
   - urn:ngm:class:robotics

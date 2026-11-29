@@ -24,7 +24,7 @@ dependsOn:
   - urn:ngm:class:bank-secrecy-act
   - urn:ngm:class:usa-patriot-act
 implements:
-  - urn:ngm:class:financial-action-task-force
+  - urn:ngm:class:fatf
 bridgesTo:
   - urn:ngm:class:blockchain-compliance
   - urn:ngm:class:bc-0456-virtual-asset-service-providers

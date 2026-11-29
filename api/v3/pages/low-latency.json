@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Low latency is an engineering design property characterising systems in which the elapsed time between an input event and the corresponding system response is minimised to meet real-time interaction requirements. It is a cross-cutting concern spanning network topology, compute placement, operating-system scheduling, memory hierarchy, and hardware design. Achievable thresholds are domain-dependent \u2014 sub-100 \u00b5s in high-frequency trading, under 20 ms for vestibulo-ocular reflex alignment in extended-reality headsets, and under 150 ms for interactive video \u2014 and are reached through a combination of edge computing, kernel-bypass networking, hardware acceleration, and optimised serialisation. As a foundational property of distributed infrastructure, low latency is a prerequisite for real-time AI inference, immersive spatial computing, autonomous robotics, and ultra-reliable industrial control.",
+  "definition": "Low latency is the engineering property of a system in which the elapsed time between an input event and the corresponding response is kept small enough to meet a stated time budget. It spans network design, compute placement, operating-system scheduling and hardware, and is judged by tail behaviour as well as averages. Acceptable delay varies by orders of magnitude, from microseconds in accelerator interconnects to tens of milliseconds in immersive headsets.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:latency",
@@ -47,8 +47,8 @@
         "label": "Real Time"
       },
       {
-        "id": "urn:ngm:class:real-time-ai-inference",
-        "label": "Real-Time AI Inference"
+        "id": "urn:ngm:class:real-time-inference",
+        "label": "Real-Time Inference"
       },
       {
         "id": "urn:ngm:class:extended-reality-xr",
@@ -65,10 +65,6 @@
       {
         "id": "urn:ngm:class:industrial-automation",
         "label": "IndustrialAutomation"
-      },
-      {
-        "id": "urn:ngm:class:robotics",
-        "label": "Autonomous Robotics"
       },
       {
         "id": "urn:ngm:class:industrial-automation",
@@ -232,20 +228,20 @@
         "label": "Content Delivery Network"
       },
       {
+        "id": "urn:ngm:class:dns",
+        "label": "DNS"
+      },
+      {
         "id": "urn:ngm:class:edge-computing",
         "label": "Edge Computing"
       },
       {
+        "id": "urn:ngm:class:load-balancer",
+        "label": "Load Balancer"
+      },
+      {
         "id": "urn:ngm:class:network-component",
         "label": "Network Component"
-      },
-      {
-        "id": "urn:ngm:class:network-protocol",
-        "label": "Network Protocol"
-      },
-      {
-        "id": "urn:ngm:class:software-defined-networking",
-        "label": "Software-Defined Networking"
       }
     ],
     "requires": [
@@ -308,8 +304,8 @@
         "label": "Latency-Aware Edge AI"
       },
       {
-        "id": "urn:ngm:class:low-latency-networking",
-        "label": "Low-Latency Networking"
+        "id": "urn:ngm:class:low-latency-network",
+        "label": "Low-Latency Network"
       },
       {
         "id": "urn:ngm:class:service-level-agreement",
@@ -346,8 +342,8 @@
         "label": "Packet Switching"
       },
       {
-        "id": "urn:ngm:class:routing",
-        "label": "Routing"
+        "id": "urn:ngm:class:bandwidth-adaptation",
+        "label": "Bandwidth Adaptation"
       }
     ],
     "implements": [
@@ -370,8 +366,16 @@
         "label": "Best-Effort Delivery"
       },
       {
+        "id": "urn:ngm:class:compute-infrastructure",
+        "label": "Compute Infrastructure"
+      },
+      {
         "id": "urn:ngm:class:overlay-network",
         "label": "Overlay Network"
+      },
+      {
+        "id": "urn:ngm:class:storage-infrastructure",
+        "label": "Storage Infrastructure"
       },
       {
         "id": "urn:ngm:class:application-layer",
@@ -396,6 +400,10 @@
         "label": "Inference Serving"
       },
       {
+        "id": "urn:ngm:class:memory-hierarchy",
+        "label": "Memory Hierarchy"
+      },
+      {
         "id": "urn:ngm:class:edge-computing",
         "label": "Edge Computing"
       },
@@ -404,12 +412,8 @@
         "label": "Blockchain Network"
       },
       {
-        "id": "urn:ngm:class:federated-learning",
-        "label": "Federated Learning"
-      },
-      {
-        "id": "urn:ngm:class:data",
-        "label": "Data"
+        "id": "urn:ngm:class:decentralised-network",
+        "label": "Decentralised Network"
       }
     ],
     "uses": [
@@ -424,6 +428,10 @@
       {
         "id": "urn:ngm:class:traffic-shaping",
         "label": "Traffic Shaping"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -456,8 +464,8 @@
         "label": "Autonomous Systems"
       },
       {
-        "id": "urn:ngm:class:spatial-computing",
-        "label": "Spatial Computing"
+        "id": "urn:ngm:class:internet-of-things",
+        "label": "Internet of Things"
       }
     ],
     "standardizedBy": [
@@ -470,8 +478,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -490,8 +498,20 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:caching",
+        "label": "Caching"
+      },
+      {
         "id": "urn:ngm:class:edge-computing",
         "label": "Edge Computing"
+      },
+      {
+        "id": "urn:ngm:class:latency-optimisation",
+        "label": "Latency Optimisation"
+      },
+      {
+        "id": "urn:ngm:class:load-balancing",
+        "label": "Load Balancing"
       },
       {
         "id": "urn:ngm:class:round-trip-time",
@@ -508,18 +528,6 @@
       {
         "id": "urn:ngm:class:latency",
         "label": "Latency"
-      },
-      {
-        "id": "urn:ngm:class:jitter",
-        "label": "Jitter"
-      },
-      {
-        "id": "urn:ngm:class:network-congestion",
-        "label": "Network Congestion"
-      },
-      {
-        "id": "urn:ngm:class:cybersecurity",
-        "label": "Cybersecurity"
       }
     ]
   },
@@ -558,5 +566,107 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://ultraethernet.org/wp-content/uploads/sites/20/2025/06/UE-Specification-6.11.25.pdf"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://ar5iv.labs.arxiv.org/html/1801.07587"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://ieeexplore.ieee.org/document/8954518/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://link.springer.com/content/pdf/10.3758/s13428-022-01983-5.pdf"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/info/rfc2475/"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc9330.html"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/info/rfc9331"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/info/rfc9332"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Time-Sensitive_Networking"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://doc.dpdk.org/guides/prog_guide/ethdev/ethdev.html"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://kernelnewbies.org/Linux_6.12"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://www.itu.int/en/ITU-R/study-groups/rsg5/rwp5d/imt-2020/Documents/S01-1_Requirements%20for%20IMT-2020_Rev.pdf"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.cept.org/files/2380/2_2%20Sverker%20Magnusson%20-%20GSA.pdf"
+    },
+    {
+      "id": "14",
+      "rel": "standard",
+      "resource": "https://ultraethernet.org/wp-content/uploads/sites/20/2025/10/UE-Specification-1.0.1.pdf"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://ultraethernet.org/feed/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.keysight.com/content/dam/keysight/en/doc/ungate/infographics/Ultra-Ethernet-1.0-Overview.pdf"
+    },
+    {
+      "id": "17",
+      "rel": "standard",
+      "resource": "https://ualinkconsortium.org/wp-content/uploads/2025/04/UALink-1.0-Specification-PR_FINAL.pdf"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.ietf.org/archive/id/draft-livingood-low-latency-deployment-12.html"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/L4S"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2608.26601v1"
+    }
+  ]
 }

@@ -36,17 +36,13 @@
         "label": "Multihash"
       },
       {
-        "id": "urn:ngm:class:cid",
-        "label": "CID"
+        "id": "urn:ngm:class:content-identifier",
+        "label": "Content Identifier"
       }
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:data-serialization",
-        "label": "Data Serialisation"
-      },
-      {
-        "id": "urn:ngm:class:data-serialization",
+        "id": "urn:ngm:class:serialisation",
         "label": "Data Serialisation"
       }
     ],
@@ -56,8 +52,8 @@
         "label": "Content Addressing"
       },
       {
-        "id": "urn:ngm:class:cid",
-        "label": "CID"
+        "id": "urn:ngm:class:content-identifier",
+        "label": "Content Identifier"
       }
     ],
     "dependsOn": [],
@@ -70,8 +66,8 @@
     "contrastsWith": [],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:cid",
-        "label": "CID"
+        "id": "urn:ngm:class:content-identifier",
+        "label": "Content Identifier"
       }
     ],
     "uses": [
@@ -102,10 +98,6 @@
       }
     ],
     "relatedTo": [
-      {
-        "id": "urn:ngm:class:multiformats",
-        "label": "Multiformats"
-      },
       {
         "id": "urn:ngm:class:ipfs",
         "label": "IPFS"
@@ -179,32 +171,32 @@
         "label": "Cloud Computing"
       },
       {
+        "id": "urn:ngm:class:containerisation",
+        "label": "Containerisation"
+      },
+      {
+        "id": "urn:ngm:class:content-delivery-network",
+        "label": "Content Delivery Network"
+      },
+      {
         "id": "urn:ngm:class:data-storage",
         "label": "Data Storage"
+      },
+      {
+        "id": "urn:ngm:class:distributed-computing",
+        "label": "Distributed Computing"
+      },
+      {
+        "id": "urn:ngm:class:edge-computing",
+        "label": "Edge Computing"
       },
       {
         "id": "urn:ngm:class:identity-management",
         "label": "Identity Management"
       },
       {
-        "id": "urn:ngm:class:networking",
-        "label": "Networking"
-      },
-      {
-        "id": "urn:ngm:class:security",
-        "label": "Security"
-      },
-      {
-        "id": "urn:ngm:class:software-engineering",
-        "label": "Software Engineering"
-      },
-      {
-        "id": "urn:ngm:class:content-identifier",
-        "label": "Content Identifier"
-      },
-      {
-        "id": "urn:ngm:class:deterministic-serialisation",
-        "label": "Deterministic Serialisation"
+        "id": "urn:ngm:class:load-balancing",
+        "label": "Load Balancing"
       }
     ],
     "requires": [
@@ -233,12 +225,12 @@
         "label": "Deterministic Encoding"
       },
       {
-        "id": "urn:ngm:class:distributed-consensus",
-        "label": "Distributed Consensus"
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
       },
       {
-        "id": "urn:ngm:class:peer-to-peer-network",
-        "label": "Peer-to-Peer Network"
+        "id": "urn:ngm:class:distributed-consensus",
+        "label": "Distributed Consensus"
       }
     ],
     "enables": [
@@ -255,6 +247,10 @@
         "label": "Distributed Collaboration"
       },
       {
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
+      },
+      {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
       },
@@ -263,16 +259,12 @@
         "label": "Spatial Computing"
       },
       {
+        "id": "urn:ngm:class:technology-ecosystem",
+        "label": "Technology Ecosystem"
+      },
+      {
         "id": "urn:ngm:class:interoperability",
         "label": "Interoperability"
-      },
-      {
-        "id": "urn:ngm:class:decentralised-storage",
-        "label": "Decentralised Storage"
-      },
-      {
-        "id": "urn:ngm:class:deduplication",
-        "label": "Deduplication"
       }
     ],
     "dependsOn": [
@@ -333,6 +325,14 @@
         "label": "Application Layer"
       },
       {
+        "id": "urn:ngm:class:centralised-database",
+        "label": "Centralised Database"
+      },
+      {
+        "id": "urn:ngm:class:traditional-financial-system",
+        "label": "Traditional Financial System"
+      },
+      {
         "id": "urn:ngm:class:symbolic-ai",
         "label": "Symbolic AI"
       },
@@ -375,11 +375,15 @@
         "label": "Network Infrastructure"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       }
     ],
     "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      },
       {
         "id": "urn:ngm:class:cryptography",
         "label": "Cryptography"
@@ -393,24 +397,20 @@
         "label": "Network Protocol"
       },
       {
-        "id": "urn:ngm:class:decentralised-identifier",
-        "label": "Decentralised Identifier"
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
       },
       {
-        "id": "urn:ngm:class:loss-function",
-        "label": "Loss Function"
+        "id": "urn:ngm:class:cryptographic-hash",
+        "label": "Cryptographic Hash"
       },
       {
-        "id": "urn:ngm:class:model-weights",
-        "label": "Model Weights"
+        "id": "urn:ngm:class:digital-signature",
+        "label": "Digital Signature"
       },
       {
-        "id": "urn:ngm:class:conflict-free-replicated-data-type",
-        "label": "Conflict-Free Replicated Data Type"
-      },
-      {
-        "id": "urn:ngm:class:end-to-end-encryption",
-        "label": "End-to-End Encryption"
+        "id": "urn:ngm:class:merkle-tree",
+        "label": "Merkle Tree"
       }
     ],
     "supports": [
@@ -449,12 +449,16 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       },
       {
         "id": "urn:ngm:class:standards",
         "label": "Standards"
+      },
+      {
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
       }
     ],
     "partOf": [
@@ -493,28 +497,28 @@
         "label": "Edge Computing"
       },
       {
+        "id": "urn:ngm:class:infra-computing-and-cloud",
+        "label": "Computing and Cloud"
+      },
+      {
+        "id": "urn:ngm:class:infrastructure-as-code",
+        "label": "Infrastructure as Code"
+      },
+      {
+        "id": "urn:ngm:class:kubernetes",
+        "label": "Kubernetes"
+      },
+      {
         "id": "urn:ngm:class:microservices",
         "label": "Microservices"
       },
       {
-        "id": "urn:ngm:class:decentralised-file-storage",
-        "label": "Decentralised file storage"
+        "id": "urn:ngm:class:platform-engineering",
+        "label": "Platform Engineering"
       },
       {
-        "id": "urn:ngm:class:distributed-hash-table",
-        "label": "Distributed Hash Table"
-      },
-      {
-        "id": "urn:ngm:class:interoperability",
-        "label": "Interoperability"
-      },
-      {
-        "id": "urn:ngm:class:blockchain-entity",
-        "label": "Blockchain Entity"
-      },
-      {
-        "id": "urn:ngm:class:blockchain-network",
-        "label": "Blockchain Network"
+        "id": "urn:ngm:class:site-reliability-engineering",
+        "label": "Site Reliability Engineering"
       }
     ]
   },

@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Segmentation and Identification is a foundational computer vision subdomain encompassing the computational processes of partitioning digital images and video frames into semantically meaningful regions and assigning categorical or instance-level identities to those regions.",
+  "definition": "Segmentation and Identification is the computer-vision task of dividing an image or video into spatially coherent regions and assigning each region an identity: a class label, an individual instance, or a concept named at inference time. It is a dense, pixel-level form of prediction, distinct from whole-image classification and from box-based detection. Modern systems range from closed-set convolutional and transformer networks to promptable foundation models.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-application",
@@ -76,24 +76,12 @@
         "label": "Semantic Segmentation"
       },
       {
-        "id": "urn:ngm:class:image-segmentation",
-        "label": "Promptable Segmentation"
-      },
-      {
         "id": "urn:ngm:class:open-vocabulary-segmentation",
         "label": "Open-Vocabulary Segmentation"
       },
       {
-        "id": "urn:ngm:class:medical-imaging",
-        "label": "Medical Segmentation"
-      },
-      {
         "id": "urn:ngm:class:pixel-classification-head",
         "label": "Pixel Classification Head"
-      },
-      {
-        "id": "urn:ngm:class:decoder",
-        "label": "Mask Decoder"
       }
     ],
     "requires": [
@@ -148,20 +136,8 @@
         "label": "Surgical Robotics Vision"
       },
       {
-        "id": "urn:ngm:class:surgical-robotics",
-        "label": "Surgical Robotics Vision"
-      },
-      {
         "id": "urn:ngm:class:ar-content-removal",
         "label": "AR Content Removal"
-      },
-      {
-        "id": "urn:ngm:class:satellite-monitoring",
-        "label": "Satellite Earth Observation"
-      },
-      {
-        "id": "urn:ngm:class:quality-control",
-        "label": "Industrial Quality Control"
       },
       {
         "id": "urn:ngm:class:video-editing-automation",
@@ -224,10 +200,6 @@
         "label": "SegFormer"
       },
       {
-        "id": "urn:ngm:class:panoptic-segmentation",
-        "label": "Panoptic FPN"
-      },
-      {
         "id": "urn:ngm:class:segment-anything-model",
         "label": "Segment Anything Model"
       },
@@ -250,10 +222,6 @@
       {
         "id": "urn:ngm:class:owlv2",
         "label": "OWLv2"
-      },
-      {
-        "id": "urn:ngm:class:decoder",
-        "label": "X-Decoder"
       }
     ],
     "contrastsWith": [
@@ -293,10 +261,6 @@
         "label": "Panoptic Quality Metric"
       },
       {
-        "id": "urn:ngm:class:loss-function",
-        "label": "Dice Loss"
-      },
-      {
         "id": "urn:ngm:class:iou-metric",
         "label": "IoU Metric"
       },
@@ -323,16 +287,16 @@
         "label": "Medical Segmentation Decathlon"
       },
       {
-        "id": "urn:ngm:class:benchmark-evaluation",
-        "label": "Cityscapes Benchmark"
-      },
-      {
         "id": "urn:ngm:class:bdd100k",
         "label": "BDD100K"
       },
       {
         "id": "urn:ngm:class:nuscenes",
         "label": "nuScenes"
+      },
+      {
+        "id": "urn:ngm:class:manipulation",
+        "label": "Manipulation"
       }
     ],
     "standardizedBy": [
@@ -349,23 +313,15 @@
         "label": "Medical Segmentation Decathlon"
       },
       {
-        "id": "urn:ngm:class:coco-dataset",
-        "label": "COCO Benchmark"
-      },
-      {
         "id": "urn:ngm:class:pascal-voc-protocol",
         "label": "Pascal VOC Protocol"
-      },
-      {
-        "id": "urn:ngm:class:model-evaluation",
-        "label": "Cityscapes Evaluation"
       }
     ],
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:agents",
-        "label": "Agents"
+        "id": "urn:ngm:class:agent",
+        "label": "Agent"
       },
       {
         "id": "urn:ngm:class:ai-diagram-tools",
@@ -374,10 +330,6 @@
       {
         "id": "urn:ngm:class:node-based-diffusion-pipeline-interface",
         "label": "Node-Based Diffusion Pipeline Interface"
-      },
-      {
-        "id": "urn:ngm:class:computer-vision",
-        "label": "Computer Vision"
       },
       {
         "id": "urn:ngm:class:human-pose-slam-capture-system",
@@ -633,7 +585,7 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
@@ -689,8 +641,8 @@
     ],
     "supports": [
       {
-        "id": "urn:ngm:class:decentralized-ai",
-        "label": "Decentralized AI"
+        "id": "urn:ngm:class:decentralised-ai",
+        "label": "Decentralised Ai"
       },
       {
         "id": "urn:ngm:class:federated-learning",
@@ -731,8 +683,8 @@
         "label": "NIST AI Standards"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -773,8 +725,8 @@
         "label": "Artificial Intelligence"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:intelligent-virtual-entity",
@@ -1046,11 +998,11 @@
       "label": "Visual Foundation Models"
     },
     {
-      "slug": "x-decoder",
+      "slug": "decoder",
       "label": "X-Decoder"
     },
     {
-      "slug": "agents",
+      "slug": "agent",
       "label": "Agents"
     },
     {
@@ -1140,5 +1092,112 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1801.00868"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1411.4038"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1505.04597"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1703.06870"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2005.12872"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2105.15203"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2107.06278"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2112.01527"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1604.01685"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2304.02643"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2408.00714"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://ai.meta.com/research/publications/sam-3-segment-anything-with-concepts/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2508.10104"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2503.19108"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2306.09683"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2303.05499"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1038/s41592-020-01008-z"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1038/s41467-024-44824-z"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2504.03600"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/collections/software-and-ai-as-a-medical-device"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    }
+  ]
 }

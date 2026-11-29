@@ -15,7 +15,7 @@
     "state": "pending",
     "keys": []
   },
-  "definition": "Coordinate reference that binds a virtual object's pose to a stable location in physical space, enabling persistent AR placement and physical-virtual registration.",
+  "definition": "Spatial anchors are persistent, georeferenced coordinate frames that bind virtual content to specific physical locations, enabling augmented and mixed reality experiences to survive device handoffs, multi-user sessions, and temporal gaps between visits. They are constructed by fusing visual feature maps (point clouds or learned descriptors), inertial measurements, and optionally GPS or Ultra-Wideband signals to produce a stable six-degrees-of-freedom pose estimate within a real-world coordinate system. Platform-level implementations such as ARKit, ARCore, Azure Spatial Anchors, and OpenXR's XR_MSFT_spatial_anchor extension expose this capability through APIs that serialise anchor state for later relocalisation. The technology underpins cross-device shared AR, indoor navigation, and location-aware digital twins by ensuring that virtual overlays remain semantically and geometrically coupled to the objects and surfaces they annotate.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:sc-platform-and-environment",
@@ -48,16 +48,12 @@
         "label": "Visual Marker"
       },
       {
-        "id": "urn:ngm:class:pose-estimation",
-        "label": "Pose Data"
-      },
-      {
-        "id": "urn:ngm:class:gps",
-        "label": "GPS Reference"
-      },
-      {
         "id": "urn:ngm:class:tracking-features",
         "label": "Tracking Features"
+      },
+      {
+        "id": "urn:ngm:class:feature-map",
+        "label": "Feature Map"
       }
     ],
     "requires": [
@@ -72,6 +68,18 @@
       {
         "id": "urn:ngm:class:tracking-system",
         "label": "Tracking System"
+      },
+      {
+        "id": "urn:ngm:class:sensor-fusion",
+        "label": "Sensor Fusion"
+      },
+      {
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
+      },
+      {
+        "id": "urn:ngm:class:visual-inertial-odometry",
+        "label": "Visual-Inertial Odometry"
       }
     ],
     "enables": [
@@ -86,6 +94,14 @@
       {
         "id": "urn:ngm:class:shared-ar-experiences",
         "label": "Shared Ar Experiences"
+      },
+      {
+        "id": "urn:ngm:class:indoor-navigation",
+        "label": "Indoor Navigation"
+      },
+      {
+        "id": "urn:ngm:class:digital-twin",
+        "label": "Digital Twin"
       }
     ],
     "dependsOn": [
@@ -94,20 +110,89 @@
         "label": "Visual Odometry"
       },
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
       },
       {
         "id": "urn:ngm:class:world-coordinate-frame",
         "label": "World Coordinate Frame"
+      },
+      {
+        "id": "urn:ngm:class:coordinate-system",
+        "label": "World Space Coordinate System"
+      },
+      {
+        "id": "urn:ngm:class:relocalisation",
+        "label": "Relocalisation"
       }
     ],
     "implements": [],
-    "contrastsWith": [],
-    "bridgesTo": [],
-    "uses": [],
-    "supports": [],
-    "standardizedBy": [],
+    "contrastsWith": [
+      {
+        "id": "urn:ngm:class:image-target",
+        "label": "Image Target"
+      },
+      {
+        "id": "urn:ngm:class:gps-coordinate",
+        "label": "GPS Coordinate"
+      }
+    ],
+    "bridgesTo": [
+      {
+        "id": "urn:ngm:class:geospatial-data",
+        "label": "Geospatial Data"
+      },
+      {
+        "id": "urn:ngm:class:spatial-web",
+        "label": "Spatial Web"
+      }
+    ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:point-cloud",
+        "label": "Point Cloud"
+      },
+      {
+        "id": "urn:ngm:class:lidar",
+        "label": "Lidar"
+      },
+      {
+        "id": "urn:ngm:class:ultra-wideband",
+        "label": "Ultra-Wideband"
+      },
+      {
+        "id": "urn:ngm:class:global-positioning-system",
+        "label": "Global Positioning System"
+      }
+    ],
+    "supports": [
+      {
+        "id": "urn:ngm:class:mixed-reality",
+        "label": "Mixed Reality"
+      },
+      {
+        "id": "urn:ngm:class:metaverse",
+        "label": "Metaverse"
+      },
+      {
+        "id": "urn:ngm:class:location-based-service",
+        "label": "Location-Based Services"
+      }
+    ],
+    "standardizedBy": [
+      {
+        "id": "urn:ngm:class:open-xr",
+        "label": "OpenXR"
+      },
+      {
+        "id": "urn:ngm:class:arcore",
+        "label": "ARCore"
+      },
+      {
+        "id": "urn:ngm:class:arkit",
+        "label": "ARKit"
+      }
+    ],
     "partOf": [
       {
         "id": "urn:ngm:class:ar-scene-graph",
@@ -122,7 +207,16 @@
         "label": "Spatial Computing System"
       }
     ],
-    "relatedTo": []
+    "relatedTo": [
+      {
+        "id": "urn:ngm:class:ar-technology",
+        "label": "AR Technology"
+      },
+      {
+        "id": "urn:ngm:class:world-locking-tools",
+        "label": "World Locking Tools"
+      }
+    ]
   },
   "inferredSuperClasses": [
     {
@@ -247,12 +341,12 @@
         "label": "Real-Time Rendering"
       },
       {
-        "id": "urn:ngm:class:sensor-fusion",
-        "label": "Sensor Fusion"
-      },
-      {
         "id": "urn:ngm:class:spatial-index",
         "label": "Spatial Indexing"
+      },
+      {
+        "id": "urn:ngm:class:algorithm",
+        "label": "Algorithm"
       }
     ],
     "enables": [
@@ -273,20 +367,20 @@
         "label": "Context-Aware AR"
       },
       {
-        "id": "urn:ngm:class:semantic-scene-understanding",
-        "label": "Semantic Scene Understanding"
+        "id": "urn:ngm:class:scene-understanding",
+        "label": "Scene Understanding"
       },
       {
         "id": "urn:ngm:class:immersive-entertainment",
         "label": "Immersive Entertainment"
       },
       {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
-      },
-      {
         "id": "urn:ngm:class:immersive-computing",
         "label": "Immersive Computing"
+      },
+      {
+        "id": "urn:ngm:class:metaverse",
+        "label": "Metaverse"
       }
     ],
     "dependsOn": [
@@ -429,10 +523,6 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:open-xr",
-        "label": "OpenXR"
-      },
-      {
         "id": "urn:ngm:class:web-xr",
         "label": "WebXR"
       },
@@ -459,6 +549,10 @@
       {
         "id": "urn:ngm:class:iso-iec",
         "label": "ISO/IEC"
+      },
+      {
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -568,7 +662,7 @@
       "label": "Shared AR Experiences"
     },
     {
-      "slug": "slam",
+      "slug": "simultaneous-localisation-and-mapping",
       "label": "SLAM"
     },
     {
@@ -578,9 +672,22 @@
     {
       "slug": "visual-marker",
       "label": "Visual Marker"
+    },
+    {
+      "slug": "ar-technology",
+      "label": "AR Technology"
+    },
+    {
+      "slug": "metaverse",
+      "label": "metaverse"
     }
   ],
-  "backlinks": [],
+  "backlinks": [
+    {
+      "slug": "tracking",
+      "label": "Tracking"
+    }
+  ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,

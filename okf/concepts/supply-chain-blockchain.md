@@ -8,12 +8,12 @@ description: Supply chain blockchain refers to the application of distributed le
 maturity: emerging
 quality: 0.7
 is-a:
-  - urn:ngm:class:blockchain-application
+  - urn:ngm:class:decentralised-application
 hasPart:
   - urn:ngm:class:cold-chain-monitoring
   - urn:ngm:class:supplier-compliance-verification
 requires:
-  - urn:ngm:class:distributed-ledger-technology
+  - urn:ngm:class:distributed-ledger
   - urn:ngm:class:consensus-mechanism
   - urn:ngm:class:cryptographic-hash-function
 enables:
@@ -21,7 +21,6 @@ enables:
   - urn:ngm:class:provenance-verification
   - urn:ngm:class:supply-chain-transparency
   - urn:ngm:class:anti-counterfeiting
-  - urn:ngm:class:traceability
 dependsOn:
   - urn:ngm:class:permissioned-blockchain
   - urn:ngm:class:peer-to-peer-network
@@ -45,7 +44,7 @@ standardizedBy:
   - urn:ngm:class:nist-cybersecurity-framework
 relatedTo:
   - urn:ngm:class:hyperledger-fabric
-  - urn:ngm:class:non-fungible-token
+  - urn:ngm:class:nft
   - urn:ngm:class:food-supply-chain
   - urn:ngm:class:digital-product-passport
   - urn:ngm:class:gs1-epcis

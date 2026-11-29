@@ -14,7 +14,6 @@ requires:
   - urn:ngm:class:ethereum-smart-contract-platform-smart-contracts
   - urn:ngm:class:vote-delegation
   - urn:ngm:class:comp-token
-  - urn:ngm:class:ethereum-smart-contract-platform-smart-contracts
 enables:
   - urn:ngm:class:decentralised-finance
   - urn:ngm:class:decentralised-autonomous-organisation
@@ -25,7 +24,7 @@ dependsOn:
 implements:
   - urn:ngm:class:token-weighted-voting
   - urn:ngm:class:proposal-lifecycle
-  - urn:ngm:class:quorum-mechanism
+  - urn:ngm:class:quorum
 contrastsWith:
   - urn:ngm:class:open-zeppelin-governor
   - urn:ngm:class:snapshot-governance
@@ -42,7 +41,6 @@ supports:
   - urn:ngm:class:dao-governance
 partOf:
   - urn:ngm:class:compound
-  - urn:ngm:class:governance-framework
   - urn:ngm:class:governance-framework
 relatedTo:
   - urn:ngm:class:governance-attack

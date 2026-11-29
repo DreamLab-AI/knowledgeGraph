@@ -22,14 +22,10 @@ enables:
   - urn:ngm:class:classification
   - urn:ngm:class:inference
   - urn:ngm:class:consistency-checking
-  - urn:ngm:class:classification
-  - urn:ngm:class:inference
 dependsOn:
   - urn:ngm:class:open-world-assumption
   - urn:ngm:class:formal-semantics
 implements:
-  - urn:ngm:class:owl-2-web-ontology-language
-  - urn:ngm:class:description-logic
   - urn:ngm:class:owl-2-web-ontology-language
   - urn:ngm:class:description-logic
 contrastsWith:
@@ -43,16 +39,13 @@ uses:
   - urn:ngm:class:turtle
   - urn:ngm:class:rdfs-subclassof
   - urn:ngm:class:manchester-syntax
-  - urn:ngm:class:turtle
 supports:
   - urn:ngm:class:knowledge-graph
   - urn:ngm:class:semantic-web
   - urn:ngm:class:ontology-alignment
-  - urn:ngm:class:semantic-web
 standardizedBy:
   - urn:ngm:class:world-wide-web-consortium
 partOf:
-  - urn:ngm:class:owl-2-web-ontology-language
   - urn:ngm:class:owl-2-web-ontology-language
 relatedTo:
   - urn:ngm:class:biomedical-ontology

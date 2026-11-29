@@ -4,7 +4,7 @@ type: Class
 title: Tokenomics
 resource: urn:ngm:class:tokenomics
 domain: blockchain
-description: "Tokenomics is the study and design of the economic systems underpinning blockchain-based tokens, encompassing token supply mechanics (fixed supply, inflationary, or deflationary schedules), distribution models (initial coin offerings, airdrops, liquidity mining), utility functions (governance rights, access control, fee payment), and incentive alignment mechanisms. A well-designed tokenomic model "
+description: "Tokenomics, or token economics, is the design and analysis of the economic rules that govern a blockchain-based token: how many units exist, how they are issued, removed and distributed, what they can be used for, and how those rules align the incentives of developers, investors, validators and users. It applies monetary theory, game theory and mechanism design to systems whose rules are enforced "
 maturity: emerging
 quality: 0.72
 is-a:
@@ -16,38 +16,63 @@ hasPart:
   - urn:ngm:class:token-bonding-curve
   - urn:ngm:class:token-supply
   - urn:ngm:class:token-burn
-  - urn:ngm:class:token-bonding-curve
+  - urn:ngm:class:token
+  - urn:ngm:class:incentive-structures
 requires:
   - urn:ngm:class:blockchain
   - urn:ngm:class:smart-contract
   - urn:ngm:class:consensus-mechanism
   - urn:ngm:class:token
-  - urn:ngm:class:token
+  - urn:ngm:class:cryptocurrency
 enables:
   - urn:ngm:class:decentralised-autonomous-organisation
   - urn:ngm:class:decentralised-finance
   - urn:ngm:class:payment-system
   - urn:ngm:class:liquidity-pool
   - urn:ngm:class:play-to-earn-p2-e
-  - urn:ngm:class:play-to-earn-p2-e
+  - urn:ngm:class:decentralised-governance
+  - urn:ngm:class:value
+  - urn:ngm:class:liquidity-mining
+  - urn:ngm:class:staking
+  - urn:ngm:class:network-incentives
+dependsOn:
+  - urn:ngm:class:game-theory
+  - urn:ngm:class:mechanism-design
+implements:
+  - urn:ngm:class:monetary-policy
+  - urn:ngm:class:deflationary-token
 contrastsWith:
   - urn:ngm:class:fiat-currency
   - urn:ngm:class:centralised-finance
+  - urn:ngm:class:central-bank-digital-currency
 bridgesTo:
   - urn:ngm:class:incentive-alignment
   - urn:ngm:class:digital-economy
   - urn:ngm:class:governance-token
+  - urn:ngm:class:behavioural-economics
+  - urn:ngm:class:regulatory-compliance
 uses:
   - urn:ngm:class:mechanism-design
   - urn:ngm:class:game-theory
+  - urn:ngm:class:governance-token
+  - urn:ngm:class:utility-token
+  - urn:ngm:class:mev
+supports:
+  - urn:ngm:class:decentralised-finance
+  - urn:ngm:class:proof-of-stake
+partOf:
+  - urn:ngm:class:blockchain-economics
 relatedTo:
   - urn:ngm:class:nft
   - urn:ngm:class:monetary-policy
   - urn:ngm:class:decentralised-exchange
   - urn:ngm:class:initial-coin-offering
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:blockchain-economics
+  - urn:ngm:class:real-world-asset-tokenisation
+  - urn:ngm:class:automated-market-maker
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T21:00:00Z"}
 ---
 
 # Tokenomics
 
-Tokenomics is the study and design of the economic systems underpinning blockchain-based tokens, encompassing token supply mechanics (fixed supply, inflationary, or deflationary schedules), distribution models (initial coin offerings, airdrops, liquidity mining), utility functions (governance rights, access control, fee payment), and incentive alignment mechanisms. A well-designed tokenomic model balances value creation and capture across stakeholders — developers, users, liquidity providers, and governance participants — through mechanisms such as staking, burning, bonding curves, and vesting schedules. Tokenomics draws from monetary theory, game theory, and mechanism design to engineer sustainable digital economies where token holders are incentivised to act in ways that grow the ecosystem's long-term value.
+Tokenomics, or token economics, is the design and analysis of the economic rules that govern a blockchain-based token: how many units exist, how they are issued, removed and distributed, what they can be used for, and how those rules align the incentives of developers, investors, validators and users. It applies monetary theory, game theory and mechanism design to systems whose rules are enforced by code rather than by an institution.

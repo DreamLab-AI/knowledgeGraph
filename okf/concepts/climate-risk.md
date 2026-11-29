@@ -23,7 +23,6 @@ dependsOn:
 bridgesTo:
   - urn:ngm:class:sustainability-reporting
   - urn:ngm:class:financial-regulation
-  - urn:ngm:class:sustainability-reporting
 supports:
   - urn:ngm:class:sustainable-finance
   - urn:ngm:class:corporate-governance

@@ -4,32 +4,35 @@ type: Class
 title: Digital Signature
 resource: urn:ngm:class:digital-signature
 domain: blockchain
-description: A Digital Signature is a cryptographic primitive consisting of three probabilistic polynomial-time algorithms (KeyGen, Sign, Verify) operating over an asymmetric keypair (sk, pk) such that, for any message m drawn from the message space M, Sign(sk, m) produces a signature σ that Verify(pk, m,...
+description: A digital signature is a cryptographic scheme, built from key generation, signing and verification algorithms over an asymmetric key pair, in which the holder of a private key produces a value bound to a message that anyone with the matching public key can check. A valid signature detects unauthorised modification of the data and authenticates the signatory, and it lets a third party confirm who s
 maturity: established
 quality: 0.52
 is-a:
   - urn:ngm:class:cryptographic-primitive
-  - urn:ngm:class:asymmetric-cryptography
+  - urn:ngm:class:asymmetric-encryption
   - urn:ngm:class:authentication-mechanism
   - urn:ngm:class:public-key-cryptosystem
 hasPart:
   - urn:ngm:class:key-generation-algorithm
   - urn:ngm:class:nonce
-  - urn:ngm:class:cryptographic-signing
+  - urn:ngm:class:cryptographic-signature
   - urn:ngm:class:hash-function
   - urn:ngm:class:private-key
   - urn:ngm:class:public-key
-  - urn:ngm:class:cryptographic-signing
   - urn:ngm:class:verification-algorithm
   - urn:ngm:class:signature-value
-  - urn:ngm:class:nonce
+  - urn:ngm:class:signature-algorithm
 requires:
   - urn:ngm:class:computational-hardness-assumption
   - urn:ngm:class:random-number-generator
   - urn:ngm:class:hash-function
   - urn:ngm:class:public-key-infrastructure
-  - urn:ngm:class:random-number-generator
   - urn:ngm:class:trusted-key-distribution
+  - urn:ngm:class:cryptographic-hash-function
+  - urn:ngm:class:asymmetric-encryption
+  - urn:ngm:class:certificate-authority
+  - urn:ngm:class:private-key
+  - urn:ngm:class:signature-algorithm
 enables:
   - urn:ngm:class:certificate-authority
   - urn:ngm:class:code-signing
@@ -39,7 +42,8 @@ enables:
   - urn:ngm:class:identity-verification
   - urn:ngm:class:non-repudiation
   - urn:ngm:class:document-signing
-  - urn:ngm:class:software-supply-chain
+  - urn:ngm:class:authentication
+  - urn:ngm:class:data-integrity
 dependsOn:
   - urn:ngm:class:number-theory
   - urn:ngm:class:elliptic-curve-theory
@@ -53,7 +57,10 @@ implements:
   - urn:ngm:class:existential-unforgeability
   - urn:ngm:class:euf-cma-security
   - urn:ngm:class:integer-factorisation-problem
-  - urn:ngm:class:lattice-cryptography
+  - urn:ngm:class:ecdsa
+  - urn:ngm:class:ed-dsa
+  - urn:ngm:class:bls-signature
+  - urn:ngm:class:schnorr-signature
 contrastsWith:
   - urn:ngm:class:message-authentication-code
   - urn:ngm:class:hash-based-commitment
@@ -61,9 +68,12 @@ contrastsWith:
   - urn:ngm:class:threshold-signature-scheme
   - urn:ngm:class:symmetric-authenticator
   - urn:ngm:class:wet-signature
+  - urn:ngm:class:symmetric-encryption
 bridgesTo:
-  - urn:ngm:class:asymmetric-cryptography
+  - urn:ngm:class:asymmetric-encryption
   - urn:ngm:class:authentication-mechanism
+  - urn:ngm:class:blockchain
+  - urn:ngm:class:post-quantum-cryptography
 uses:
   - urn:ngm:class:blake3
   - urn:ngm:class:curve25519
@@ -82,6 +92,10 @@ supports:
   - urn:ngm:class:openpgp
   - urn:ngm:class:eidas-qes
   - urn:ngm:class:smart-contract-authorisation
+  - urn:ngm:class:bitcoin
+  - urn:ngm:class:smart-contract
+  - urn:ngm:class:decentralised-identity
+  - urn:ngm:class:zero-knowledge-proof
 standardizedBy:
   - urn:ngm:class:e-idas-2-0
   - urn:ngm:class:etsi
@@ -94,15 +108,19 @@ standardizedBy:
   - urn:ngm:class:rfc-8032
   - urn:ngm:class:ansi-x9
   - urn:ngm:class:fips-204
+  - urn:ngm:class:nist-cryptographic-standards
+  - urn:ngm:class:nist-fips-186
 relatedTo:
   - urn:ngm:class:bls-signature
   - urn:ngm:class:certificate-transparency
   - urn:ngm:class:multisignature
   - urn:ngm:class:verifiable-random-function
   - urn:ngm:class:zero-knowledge-proof
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:electronic-signature
+  - urn:ngm:class:cryptography
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Digital Signature
 
-A Digital Signature is a cryptographic primitive consisting of three probabilistic polynomial-time algorithms (KeyGen, Sign, Verify) operating over an asymmetric keypair (sk, pk) such that, for any message m drawn from the message space M, Sign(sk, m) produces a signature σ that Verify(pk, m,...
+A digital signature is a cryptographic scheme, built from key generation, signing and verification algorithms over an asymmetric key pair, in which the holder of a private key produces a value bound to a message that anyone with the matching public key can check. A valid signature detects unauthorised modification of the data and authenticates the signatory, and it lets a third party confirm who signed, which supports non-repudiation. Current standards such as NIST FIPS 186-5 specify RSA, ECDSA and EdDSA for this purpose.

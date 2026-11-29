@@ -13,11 +13,10 @@ requires:
   - urn:ngm:class:uri
   - urn:ngm:class:http-server
 enables:
-  - urn:ngm:class:microservices-architecture
+  - urn:ngm:class:microservices
   - urn:ngm:class:service-oriented-architecture
   - urn:ngm:class:cloud-native
   - urn:ngm:class:api-economy
-  - urn:ngm:class:cloud-native
 implements:
   - urn:ngm:class:http
   - urn:ngm:class:openapi
@@ -37,7 +36,6 @@ uses:
   - urn:ngm:class:xml
   - urn:ngm:class:oauth-2-0
   - urn:ngm:class:transport-layer-security
-  - urn:ngm:class:json
 supports:
   - urn:ngm:class:api-gateway
   - urn:ngm:class:rate-limiting

@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A humanoid robot is an autonomous or semi-autonomous mechanical system whose overall morphology, kinematic chain, and sensorimotor organisation deliberately mirrors the human body plan: a vertical torso supported on two bipedal legs, bilateral upper limbs terminating in multi-fingered end-effecto...",
+  "definition": "A humanoid robot is a [[Robot]] whose body follows the human plan: a torso on two legs, two arms ending in hands, and a head carrying cameras and other sensors. The shape lets it work in spaces, tools and workflows built for people, at the cost of difficult balance control and dexterous manipulation. Humanoids range from research platforms to early commercial units working in logistics and car plants.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:robo-robot-type",
@@ -60,8 +60,8 @@
         "label": "Onboard Compute"
       },
       {
-        "id": "urn:ngm:class:proprioceptive-sensing",
-        "label": "Proprioceptive Sensing"
+        "id": "urn:ngm:class:proprioception",
+        "label": "Proprioception"
       },
       {
         "id": "urn:ngm:class:series-elastic-actuator",
@@ -80,12 +80,8 @@
         "label": "Whole Body Control"
       },
       {
-        "id": "urn:ngm:class:computer-vision-system",
-        "label": "Vision System"
-      },
-      {
-        "id": "urn:ngm:class:compute-resources",
-        "label": "Onboard Compute"
+        "id": "urn:ngm:class:proprioceptive-sensor",
+        "label": "Proprioceptive Sensor"
       }
     ],
     "requires": [
@@ -112,6 +108,10 @@
       {
         "id": "urn:ngm:class:contact-dynamics",
         "label": "Contact Dynamics"
+      },
+      {
+        "id": "urn:ngm:class:real-time-control-loop",
+        "label": "Real-Time Control Loop"
       }
     ],
     "enables": [
@@ -136,16 +136,8 @@
         "label": "Warehouse Automation"
       },
       {
-        "id": "urn:ngm:class:social-robotics",
-        "label": "Elder Care Robotics"
-      },
-      {
         "id": "urn:ngm:class:hazardous-environment-inspection",
         "label": "Hazardous Environment Inspection"
-      },
-      {
-        "id": "urn:ngm:class:manipulation",
-        "label": "General-Purpose Manipulation"
       }
     ],
     "dependsOn": [
@@ -170,8 +162,8 @@
         "label": "Natural Language Processing"
       },
       {
-        "id": "urn:ngm:class:real-time-operating-systems",
-        "label": "Real-Time Operating Systems"
+        "id": "urn:ngm:class:real-time-operating-system",
+        "label": "Real-Time Operating System"
       }
     ],
     "implements": [
@@ -180,7 +172,7 @@
         "label": "Model Predictive Control"
       },
       {
-        "id": "urn:ngm:class:series-elastic-actuation",
+        "id": "urn:ngm:class:series-elastic-actuator",
         "label": "Series Elastic Actuation"
       },
       {
@@ -237,8 +229,8 @@
         "label": "Physics Simulation"
       },
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
       },
       {
         "id": "urn:ngm:class:transformer-architecture",
@@ -296,16 +288,16 @@
         "label": "Agent Frameworks"
       },
       {
-        "id": "urn:ngm:class:agents",
-        "label": "Agents"
+        "id": "urn:ngm:class:agent",
+        "label": "Agent"
       },
       {
         "id": "urn:ngm:class:ai-adoption",
         "label": "AI Adoption"
       },
       {
-        "id": "urn:ngm:class:ai-risks",
-        "label": "AI Risks"
+        "id": "urn:ngm:class:ai-risk",
+        "label": "AI Risk"
       },
       {
         "id": "urn:ngm:class:brain-computer-interfaces",
@@ -624,10 +616,6 @@
         "label": "Machine Learning"
       },
       {
-        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
-        "label": "Simultaneous Localisation and Mapping"
-      },
-      {
         "id": "urn:ngm:class:inertial-measurement-unit",
         "label": "Inertial Measurement Unit"
       },
@@ -644,8 +632,12 @@
         "label": "Contrastive Learning"
       },
       {
-        "id": "urn:ngm:class:embeddings",
-        "label": "Embeddings"
+        "id": "urn:ngm:class:embedding",
+        "label": "Embedding"
+      },
+      {
+        "id": "urn:ngm:class:large-language-model",
+        "label": "Large Language Model"
       }
     ],
     "supports": [
@@ -662,8 +654,12 @@
         "label": "Autonomous Navigation"
       },
       {
-        "id": "urn:ngm:class:robotic-manipulation",
-        "label": "Robotic Manipulation"
+        "id": "urn:ngm:class:humanoid-robotics",
+        "label": "Humanoid Robotics"
+      },
+      {
+        "id": "urn:ngm:class:manipulation",
+        "label": "Manipulation"
       },
       {
         "id": "urn:ngm:class:surgical-robotics",
@@ -676,10 +672,6 @@
       {
         "id": "urn:ngm:class:decision-support",
         "label": "Decision Support"
-      },
-      {
-        "id": "urn:ngm:class:intelligent-automation",
-        "label": "Intelligent Automation"
       }
     ],
     "standardizedBy": [
@@ -696,10 +688,6 @@
         "label": "ANSI/RIA R15.08"
       },
       {
-        "id": "urn:ngm:class:iso-8373-2021",
-        "label": "ISO 8373 2021"
-      },
-      {
         "id": "urn:ngm:class:open-x-embodiment-dataset",
         "label": "Open X-Embodiment Dataset"
       },
@@ -714,6 +702,10 @@
       {
         "id": "urn:ngm:class:iso-iec-42010",
         "label": "ISO/IEC 42010"
+      },
+      {
+        "id": "urn:ngm:class:sae-j-3016",
+        "label": "SAE Levels of Driving Automation"
       }
     ],
     "partOf": [
@@ -915,8 +907,8 @@
       "label": "Pratt & Williamson 1995"
     },
     {
-      "slug": "proprioceptive-sensing",
-      "label": "Proprioceptive Sensing"
+      "slug": "proprioception",
+      "label": "Proprioception"
     },
     {
       "slug": "real-time-control",
@@ -925,10 +917,6 @@
     {
       "slug": "real-time-operating-systems",
       "label": "Real-Time Operating Systems"
-    },
-    {
-      "slug": "series-elastic-actuation",
-      "label": "Series Elastic Actuation"
     },
     {
       "slug": "series-elastic-actuator",
@@ -971,7 +959,7 @@
       "label": "Agent Frameworks"
     },
     {
-      "slug": "agents",
+      "slug": "agent",
       "label": "Agents"
     },
     {
@@ -1059,7 +1047,7 @@
       "label": "Robotics"
     },
     {
-      "slug": "slam",
+      "slug": "simultaneous-localisation-and-mapping",
       "label": "SLAM"
     },
     {
@@ -1077,6 +1065,10 @@
       "label": "Hydraulic Actuator"
     },
     {
+      "slug": "lagrangian-mechanics",
+      "label": "Lagrangian Mechanics"
+    },
+    {
       "slug": "robotics-systems",
       "label": "Robotics Systems"
     }
@@ -1085,5 +1077,112 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1142/S0219843604000083"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/ROBOT.2003.1241826"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/IROS.1995.525827"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/JRA.1987.1087068"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://humanoid.observer/blog/a-short-history-of-humanoids-1939-to-2026/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2307.15818"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2410.24164"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2406.09246"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2504.16054"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://github.com/Physical-Intelligence/openpi"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://physicaiportal.com/en/posts/groot-vs-gemini-robotics-vs-pi05-foundation-models/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://bostondynamics.com/blog/boston-dynamics-unveils-new-atlas-robot-to-revolutionize-industry/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://org2.hyundai.com/worldwide/en/brand-journal/mobility-solution/ces-2026-robotics-exhibition"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066738/exhibit9914.htm"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://robotscomparison.com/news/2026-humanoid-robots-evidence-shortlist/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.reogma.com/technology-reports/humanoid-robot-market/"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://mekawire.com/news/humanoid-robot-shipments-2026-explained-7000-full-size-units-sold-china-ships-thousands-us-counts-hundreds-20261017"
+    },
+    {
+      "id": "18",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/73933.html"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.i-scoop.eu/iso-25785-1-explained-and-what-it-means-for-humanoid-robot-safety/"
+    },
+    {
+      "id": "20",
+      "rel": "standard",
+      "resource": "https://dps.gov.al/en/project/show/iso:proj:91469"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.taylorwessing.com/en/insights-and-events/insights/2026/11/machinery-regulation-status"
+    }
+  ]
 }

@@ -64,8 +64,8 @@
         "label": "Stochastic Gradient Descent"
       },
       {
-        "id": "urn:ngm:class:diffusion-models",
-        "label": "Diffusion Models"
+        "id": "urn:ngm:class:diffusion-model",
+        "label": "Diffusion Model"
       },
       {
         "id": "urn:ngm:class:score-based-generative-model",
@@ -126,8 +126,8 @@
     "standardizedBy": [],
     "partOf": [
       {
-        "id": "urn:ngm:class:stochastic-processes",
-        "label": "Stochastic Processes"
+        "id": "urn:ngm:class:stochastic-process",
+        "label": "Stochastic Process"
       }
     ],
     "relatedTo": [
@@ -228,8 +228,8 @@
         "label": "Initial Value Problem"
       },
       {
-        "id": "urn:ngm:class:neural-ode",
-        "label": "Neural ODE"
+        "id": "urn:ngm:class:neural-ordinary-differential-equation",
+        "label": "Neural Ordinary Differential Equation"
       },
       {
         "id": "urn:ngm:class:ordinary-differential-equation",
@@ -296,15 +296,11 @@
         "label": "Control Theory"
       },
       {
-        "id": "urn:ngm:class:diffusion-model",
-        "label": "Diffusion Model"
+        "id": "urn:ngm:class:dynamical-systems",
+        "label": "Dynamical Systems"
       },
       {
-        "id": "urn:ngm:class:dynamical-systems-theory",
-        "label": "Dynamical Systems Theory"
-      },
-      {
-        "id": "urn:ngm:class:neural-ode",
+        "id": "urn:ngm:class:neural-ordinary-differential-equation",
         "label": "Neural ODE"
       },
       {
@@ -318,6 +314,10 @@
       {
         "id": "urn:ngm:class:physics-simulation",
         "label": "Physics Simulation"
+      },
+      {
+        "id": "urn:ngm:class:quantum-computing",
+        "label": "Quantum Computing"
       }
     ],
     "dependsOn": [
@@ -402,8 +402,8 @@
         "label": "Discrete Mathematics"
       },
       {
-        "id": "urn:ngm:class:stochastic-processes",
-        "label": "Stochastic Processes"
+        "id": "urn:ngm:class:stochastic-process",
+        "label": "Stochastic Process"
       },
       {
         "id": "urn:ngm:class:mathematical-hard-problems",
@@ -530,12 +530,12 @@
         "label": "IEEE"
       },
       {
-        "id": "urn:ngm:class:society-for-industrial-and-applied-mathematics",
+        "id": "urn:ngm:class:siam",
         "label": "Society for Industrial and Applied Mathematics"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -550,8 +550,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -606,8 +606,12 @@
       "label": "classifier-free guidance"
     },
     {
-      "slug": "diffusion-models",
-      "label": "Diffusion Models"
+      "slug": "diffusion-model",
+      "label": "Diffusion Model"
+    },
+    {
+      "slug": "ksampler",
+      "label": "KSampler"
     },
     {
       "slug": "stochastic-process",

@@ -129,9 +129,9 @@
       "slug": "data-management"
     },
     {
-      "id": "urn:ngm:class:distributed-systems",
-      "label": "Distributed Systems",
-      "slug": "distributed-systems"
+      "id": "urn:ngm:class:distributed-system",
+      "label": "Distributed System",
+      "slug": "distributed-system"
     },
     {
       "id": "urn:ngm:class:information-systems",
@@ -149,9 +149,9 @@
       "slug": "architectural-layer"
     },
     {
-      "id": "urn:ngm:class:digital-infrastructure",
-      "label": "Digital Infrastructure",
-      "slug": "digital-infrastructure"
+      "id": "urn:ngm:class:infra-computing-and-cloud",
+      "label": "Computing and Cloud",
+      "slug": "infra-computing-and-cloud"
     },
     {
       "id": "urn:ngm:class:infra-data-management",
@@ -162,11 +162,6 @@
       "id": "urn:ngm:class:infra-network-and-comms",
       "label": "Network and Communication",
       "slug": "infra-network-and-comms"
-    },
-    {
-      "id": "urn:ngm:class:infrastructure-domain",
-      "label": "Infrastructure Domain",
-      "slug": "infrastructure-domain"
     },
     {
       "id": "urn:ngm:class:software-layer",
@@ -182,11 +177,6 @@
       "id": "urn:ngm:class:cat-ai-infrastructure",
       "label": "AI Infrastructure (Artificial Intelligence)",
       "slug": "cat-ai-infrastructure"
-    },
-    {
-      "id": "urn:ngm:class:infra-computing-and-cloud",
-      "label": "Computing and Cloud",
-      "slug": "infra-computing-and-cloud"
     },
     {
       "id": "urn:ngm:class:software-architecture",
@@ -207,6 +197,11 @@
       "id": "urn:ngm:class:artificial-intelligence",
       "label": "Artificial Intelligence",
       "slug": "artificial-intelligence"
+    },
+    {
+      "id": "urn:ngm:class:digital-infrastructure",
+      "label": "Digital Infrastructure",
+      "slug": "digital-infrastructure"
     }
   ],
   "inheritedRelations": {
@@ -228,6 +223,10 @@
         "label": "Data Lake"
       },
       {
+        "id": "urn:ngm:class:decentralised-storage",
+        "label": "Decentralised Storage"
+      },
+      {
         "id": "urn:ngm:class:distributed-storage",
         "label": "Distributed Storage"
       },
@@ -238,10 +237,6 @@
       {
         "id": "urn:ngm:class:ipfs",
         "label": "IPFS"
-      },
-      {
-        "id": "urn:ngm:class:nvme",
-        "label": "NVMe"
       }
     ],
     "requires": [
@@ -266,26 +261,22 @@
         "label": "Identity and Access Management"
       },
       {
+        "id": "urn:ngm:class:network-fabric",
+        "label": "Network Fabric"
+      },
+      {
         "id": "urn:ngm:class:network-infrastructure",
         "label": "Network Infrastructure"
       },
       {
         "id": "urn:ngm:class:physical-layer",
         "label": "Physical Layer"
-      },
-      {
-        "id": "urn:ngm:class:data-centre",
-        "label": "Data Centre"
       }
     ],
     "enables": [
       {
         "id": "urn:ngm:class:content-delivery-network",
         "label": "Content Delivery Network"
-      },
-      {
-        "id": "urn:ngm:class:content-delivery-networks",
-        "label": "Content Delivery Networks"
       },
       {
         "id": "urn:ngm:class:data-analytics",
@@ -310,6 +301,10 @@
       {
         "id": "urn:ngm:class:machine-learning",
         "label": "Machine Learning"
+      },
+      {
+        "id": "urn:ngm:class:retrieval-augmented-generation",
+        "label": "RAG"
       }
     ],
     "dependsOn": [
@@ -318,8 +313,8 @@
         "label": "Compute Infrastructure"
       },
       {
-        "id": "urn:ngm:class:consensus-mechanisms",
-        "label": "Consensus Mechanisms"
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
       },
       {
         "id": "urn:ngm:class:cryptographic-hash-function",
@@ -360,10 +355,6 @@
         "label": "CRDT"
       },
       {
-        "id": "urn:ngm:class:crdts",
-        "label": "CRDTs"
-      },
-      {
         "id": "urn:ngm:class:crush-algorithm",
         "label": "CRUSH Algorithm"
       },
@@ -378,6 +369,10 @@
       {
         "id": "urn:ngm:class:nvme-of",
         "label": "NVMe-oF"
+      },
+      {
+        "id": "urn:ngm:class:posix",
+        "label": "POSIX"
       }
     ],
     "contrastsWith": [
@@ -466,7 +461,7 @@
         "label": "Merkle Tree"
       },
       {
-        "id": "urn:ngm:class:raft-consensus",
+        "id": "urn:ngm:class:raft",
         "label": "RAFT Consensus"
       },
       {

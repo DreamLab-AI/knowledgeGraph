@@ -11,12 +11,12 @@ is-a:
   - urn:ngm:class:performance-optimization
 requires:
   - urn:ngm:class:quality-assurance
-  - urn:ngm:class:testing
+  - urn:ngm:class:software-testing
 enables:
   - urn:ngm:class:performance-optimization
   - urn:ngm:class:continuous-integration
 implements:
-  - urn:ngm:class:testing
+  - urn:ngm:class:software-testing
 bridgesTo:
   - urn:ngm:class:performance-optimization
 uses:

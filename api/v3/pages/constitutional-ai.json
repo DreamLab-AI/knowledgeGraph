@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:lcr-swarm/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "An alignment training method, introduced by Anthropic in 2022, in which a language model is steered by an explicit written set of principles (a constitution) rather than solely by human preference labels: the model critiques and revises its own outputs against the principles during supervised learning, then a preference model trained on AI-generated comparisons (RLAIF) provides the reinforcement signal, yielding harmlessness that is transparent, auditable, and scalable with far less human labelling.",
+  "definition": "Constitutional AI is an alignment method, introduced by Anthropic in 2022, that steers a language model with an explicit written list of principles instead of relying only on human labels of harmful outputs. The model critiques and revises its own responses against those principles, and AI-generated preference judgements then supply the reinforcement signal. The aim is a harmless but non-evasive assistant whose governing values can be read, criticised and amended.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-alignment",
@@ -46,7 +46,7 @@
         "label": "Large Language Model"
       },
       {
-        "id": "urn:ngm:class:chain-of-thought-reasoning",
+        "id": "urn:ngm:class:chain-of-thought",
         "label": "Chain-of-Thought Reasoning"
       }
     ],
@@ -165,6 +165,14 @@
   "inheritedRelations": {
     "hasPart": [
       {
+        "id": "urn:ngm:class:corrigibility",
+        "label": "Corrigibility"
+      },
+      {
+        "id": "urn:ngm:class:reward-modelling",
+        "label": "Reward Modelling"
+      },
+      {
         "id": "urn:ngm:class:scalable-oversight",
         "label": "Scalable Oversight"
       },
@@ -187,20 +195,24 @@
       {
         "id": "urn:ngm:class:generative-ai",
         "label": "Generative AI"
-      },
-      {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
-      },
-      {
-        "id": "urn:ngm:class:natural-language-processing",
-        "label": "Natural Language Processing"
       }
     ],
     "requires": [
       {
+        "id": "urn:ngm:class:human-feedback",
+        "label": "Human Feedback"
+      },
+      {
         "id": "urn:ngm:class:human-oversight",
         "label": "Human Oversight"
+      },
+      {
+        "id": "urn:ngm:class:interpretability",
+        "label": "Interpretability"
+      },
+      {
+        "id": "urn:ngm:class:mechanistic-interpretability",
+        "label": "Mechanistic Interpretability"
       },
       {
         "id": "urn:ngm:class:reinforcement-learning-from-human-feedback",
@@ -217,21 +229,17 @@
       {
         "id": "urn:ngm:class:formal-verification",
         "label": "Formal Verification"
-      },
-      {
-        "id": "urn:ngm:class:interpretability",
-        "label": "Interpretability"
-      },
-      {
-        "id": "urn:ngm:class:robustness",
-        "label": "Robustness"
-      },
-      {
-        "id": "urn:ngm:class:computational-infrastructure",
-        "label": "Computational Infrastructure"
       }
     ],
     "enables": [
+      {
+        "id": "urn:ngm:class:aisi-frontier-ai-safety-framework",
+        "label": "AISI Frontier AI Safety Framework"
+      },
+      {
+        "id": "urn:ngm:class:responsible-ai",
+        "label": "Responsible AI"
+      },
       {
         "id": "urn:ngm:class:safe-ai-deployment",
         "label": "Safe AI Deployment"
@@ -249,30 +257,34 @@
         "label": "Model Evaluation"
       },
       {
-        "id": "urn:ngm:class:responsible-ai",
-        "label": "Responsible AI"
-      },
-      {
         "id": "urn:ngm:class:autonomous-system",
         "label": "Autonomous System"
       },
       {
         "id": "urn:ngm:class:decision-support",
         "label": "Decision Support"
-      },
-      {
-        "id": "urn:ngm:class:intelligent-automation",
-        "label": "Intelligent Automation"
       }
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:ai-system",
-        "label": "AI System"
-      },
-      {
         "id": "urn:ngm:class:deep-learning",
         "label": "Deep Learning"
+      },
+      {
+        "id": "urn:ngm:class:mechanistic-interpretability",
+        "label": "Mechanistic Interpretability"
+      },
+      {
+        "id": "urn:ngm:class:reinforcement-learning-from-human-feedback",
+        "label": "Reinforcement Learning from Human Feedback"
+      },
+      {
+        "id": "urn:ngm:class:sparse-autoencoders",
+        "label": "Sparse Autoencoder"
+      },
+      {
+        "id": "urn:ngm:class:ai-system",
+        "label": "AI System"
       },
       {
         "id": "urn:ngm:class:value-alignment",
@@ -285,18 +297,22 @@
         "label": "Direct Preference Optimisation"
       },
       {
+        "id": "urn:ngm:class:inverse-reinforcement-learning",
+        "label": "Inverse Reinforcement Learning"
+      },
+      {
         "id": "urn:ngm:class:reinforcement-learning-from-human-feedback",
         "label": "Reinforcement Learning from Human Feedback"
       }
     ],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:instrumental-convergence",
-        "label": "Instrumental Convergence"
+        "id": "urn:ngm:class:alignment-faking",
+        "label": "Alignment Faking"
       },
       {
-        "id": "urn:ngm:class:ai-capabilities-research",
-        "label": "AI Capabilities Research"
+        "id": "urn:ngm:class:instrumental-convergence",
+        "label": "Instrumental Convergence"
       },
       {
         "id": "urn:ngm:class:mesa-optimisation",
@@ -305,12 +321,20 @@
       {
         "id": "urn:ngm:class:reward-hacking",
         "label": "Reward Hacking"
+      },
+      {
+        "id": "urn:ngm:class:sycophancy",
+        "label": "Sycophancy"
+      },
+      {
+        "id": "urn:ngm:class:ai-capabilities-research",
+        "label": "AI Capabilities Research"
       }
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:ai-governance",
@@ -319,6 +343,10 @@
       {
         "id": "urn:ngm:class:ethics",
         "label": "Ethics"
+      },
+      {
+        "id": "urn:ngm:class:human-oversight",
+        "label": "Human Oversight"
       },
       {
         "id": "urn:ngm:class:autonomous-robot",
@@ -335,13 +363,13 @@
       {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
-      },
-      {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
       }
     ],
     "uses": [
+      {
+        "id": "urn:ngm:class:debate",
+        "label": "Debate"
+      },
       {
         "id": "urn:ngm:class:direct-preference-optimisation",
         "label": "Direct Preference Optimisation"
@@ -351,8 +379,20 @@
         "label": "Interpretability"
       },
       {
-        "id": "urn:ngm:class:adversarial-machine-learning",
-        "label": "Adversarial Machine Learning"
+        "id": "urn:ngm:class:iterated-amplification",
+        "label": "Iterated Amplification"
+      },
+      {
+        "id": "urn:ngm:class:model-evaluation",
+        "label": "Model Evaluation"
+      },
+      {
+        "id": "urn:ngm:class:preference-learning",
+        "label": "Preference Learning"
+      },
+      {
+        "id": "urn:ngm:class:reward-model",
+        "label": "Reward Model"
       },
       {
         "id": "urn:ngm:class:sparse-autoencoders",
@@ -365,6 +405,22 @@
         "label": "AI Governance"
       },
       {
+        "id": "urn:ngm:class:ai-governance-framework",
+        "label": "AI Governance Framework"
+      },
+      {
+        "id": "urn:ngm:class:ai-regulation",
+        "label": "AI Regulation"
+      },
+      {
+        "id": "urn:ngm:class:eu-ai-act",
+        "label": "EU AI Act"
+      },
+      {
+        "id": "urn:ngm:class:nist-ai-risk-management-framework",
+        "label": "NIST AI Risk Management Framework"
+      },
+      {
         "id": "urn:ngm:class:responsible-ai",
         "label": "Responsible AI"
       },
@@ -373,16 +429,8 @@
         "label": "AI Ethics"
       },
       {
-        "id": "urn:ngm:class:ai-regulation",
-        "label": "AI Regulation"
-      },
-      {
         "id": "urn:ngm:class:explainable-ai",
         "label": "Explainable AI"
-      },
-      {
-        "id": "urn:ngm:class:risk-management",
-        "label": "Risk Management"
       }
     ],
     "standardizedBy": [
@@ -419,36 +467,36 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:agentic-misalignment",
+        "label": "Agentic Misalignment"
+      },
+      {
         "id": "urn:ngm:class:ai-robustness",
         "label": "AI Robustness"
       },
       {
+        "id": "urn:ngm:class:ai-safety-research",
+        "label": "AI Safety Research"
+      },
+      {
+        "id": "urn:ngm:class:apollo-research",
+        "label": "Apollo Research"
+      },
+      {
+        "id": "urn:ngm:class:bletchley-declaration",
+        "label": "Bletchley Declaration"
+      },
+      {
+        "id": "urn:ngm:class:distributional-shift",
+        "label": "Distributional Shift"
+      },
+      {
+        "id": "urn:ngm:class:existential-risk",
+        "label": "Existential Risk"
+      },
+      {
         "id": "urn:ngm:class:explainable-ai",
         "label": "Explainable AI"
-      },
-      {
-        "id": "urn:ngm:class:mesa-optimisation",
-        "label": "Mesa-Optimisation"
-      },
-      {
-        "id": "urn:ngm:class:ai-application",
-        "label": "AI Application"
-      },
-      {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
-        "id": "urn:ngm:class:neural-network",
-        "label": "Neural Network"
-      },
-      {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
-      },
-      {
-        "id": "urn:ngm:class:ai-technique",
-        "label": "AI Technique"
       }
     ]
   },
@@ -474,10 +522,6 @@
       "label": "Computer Vision"
     },
     {
-      "slug": "constitutional-ai",
-      "label": "Constitutional AI"
-    },
-    {
       "slug": "metaverse",
       "label": "MetaverseDomain"
     }
@@ -496,8 +540,8 @@
       "label": "AI Safety"
     },
     {
-      "slug": "agents",
-      "label": "Agents"
+      "slug": "agent",
+      "label": "Agent"
     },
     {
       "slug": "ai-governance-principle",
@@ -512,8 +556,8 @@
       "label": "Bias in Large Language Models"
     },
     {
-      "slug": "chatbots",
-      "label": "Chatbots"
+      "slug": "chatbot",
+      "label": "Chatbot"
     },
     {
       "slug": "commonsense-reasoning",
@@ -552,6 +596,10 @@
       "label": "Safety and alignment"
     },
     {
+      "slug": "self-reflection",
+      "label": "Self-Reflection"
+    },
+    {
       "slug": "training-and-fine-tuning",
       "label": "Training and fine tuning"
     }
@@ -560,5 +608,77 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2212.08073"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.anthropic.com/index/claudes-constitution"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2309.00267"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://rlhfbook.com/c/12-synthetic-data"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.anthropic.com/research/collective-constitutional-ai-aligning-a-language-model-with-public-input"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2406.07814"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.cip.org/blog/ccai"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.anthropic.com/research/constitutional-classifiers"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.anthropic.com/research/next-generation-constitutional-classifiers"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2601.04603"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.anthropic.com/news/claude-new-constitution"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.anthropic.com/constitution"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://openai.com/index/deliberative-alignment"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://huggingface.co/blog/constitutional_ai"
+    }
+  ]
 }

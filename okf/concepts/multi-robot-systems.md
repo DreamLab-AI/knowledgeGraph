@@ -31,7 +31,7 @@ contrastsWith:
   - urn:ngm:class:single-robot-system
   - urn:ngm:class:teleoperation
 bridgesTo:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:artificial-intelligence
 uses:
   - urn:ngm:class:robotic-control

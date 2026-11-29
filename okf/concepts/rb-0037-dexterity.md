@@ -11,7 +11,7 @@ is-a:
   - urn:ngm:class:robo-actuation-and-control
 dependsOn:
   - urn:ngm:class:rb-0030-jacobian-matrix
-  - urn:ngm:class:rb-0029-inverse-kinematics
+  - urn:ngm:class:inverse-kinematics
 supports:
   - urn:ngm:class:manipulation
   - urn:ngm:class:end-effector

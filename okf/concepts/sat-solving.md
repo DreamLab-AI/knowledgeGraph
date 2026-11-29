@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Sat Solving
 resource: urn:ngm:class:sat-solving
-domain: ai
+domain: artificial-intelligence
 description: SAT solving is the algorithmic process of determining whether a propositional logic formula, typically in conjunctive normal form, has a satisfying truth assignment — the Boolean satisfiability problem. Although SAT is the canonical NP-complete problem, modern conflict-driven clause-learning solvers routinely decide instances with millions of variables and clauses, making SAT a practical engine fo
 maturity: mature
 quality: 0.62

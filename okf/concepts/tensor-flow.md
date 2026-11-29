@@ -24,7 +24,7 @@ enables:
   - urn:ngm:class:model-serving
   - urn:ngm:class:edge-inference
 implements:
-  - urn:ngm:class:computational-graph
+  - urn:ngm:class:computation-graph
 contrastsWith:
   - urn:ngm:class:py-torch
   - urn:ngm:class:jax

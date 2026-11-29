@@ -60,8 +60,8 @@
         "label": "Computer Vision"
       },
       {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       },
       {
         "id": "urn:ngm:class:anomaly-detection",
@@ -246,10 +246,6 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
       },
@@ -323,8 +319,16 @@
       "label": "Humanity Attestation"
     },
     {
+      "slug": "k-nearest-neighbours",
+      "label": "K-Nearest Neighbours"
+    },
+    {
       "slug": "neural-network",
       "label": "Neural Network"
+    },
+    {
+      "slug": "similarity-function",
+      "label": "Similarity Function"
     }
   ],
   "reviewBinding": {

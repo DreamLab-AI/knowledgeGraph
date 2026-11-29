@@ -10,7 +10,7 @@ quality: 0.8
 is-a:
   - urn:ngm:class:service-layer
 enables:
-  - urn:ngm:class:microservices-architecture
+  - urn:ngm:class:microservices
 uses:
   - urn:ngm:class:api-management
   - urn:ngm:class:digital-asset-management

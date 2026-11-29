@@ -24,7 +24,7 @@ implements:
 contrastsWith:
   - urn:ngm:class:network-topology
 uses:
-  - urn:ngm:class:tcp-ip
+  - urn:ngm:class:internet-protocol-suite
   - urn:ngm:class:dns
 supports:
   - urn:ngm:class:broadband-connectivity

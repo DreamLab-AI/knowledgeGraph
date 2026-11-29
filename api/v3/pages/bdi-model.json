@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A deliberative agent architecture grounded in Bratman's theory of practical reasoning, structuring agent cognition around Beliefs (knowledge about the world), Desires (motivational goals), and Intentions (committed plans), with a reasoning cycle of belief revision, deliberation, means-end reasoning, and intention reconsideration.",
+  "definition": "The BDI model is a deliberative architecture for software [[Agent|agents]] that organises reasoning around three mental attitudes: beliefs about the world, desires the agent would like to bring about, and intentions it has committed to pursuing. Derived from Michael Bratman's philosophy of practical reasoning and formalised in the 1990s, it underpins agent programming languages such as AgentSpeak and Jason, and is now being combined with large language models.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-research-area",
@@ -47,8 +47,8 @@
         "label": "Autonomy Level"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       }
     ],
     "dependsOn": [],
@@ -248,5 +248,92 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://plato.stanford.edu/entries/intention/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://aaai.org/papers/icmas95-042-bdi-agents-from-theory-to-practice/"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://link.springer.com/chapter/10.1007/bfb0031845"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.ijcai.org/Proceedings/2020/684"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://jason-lang.github.io/jason/release-notes.html"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://github.com/jacamo-lang/jacamo/releases"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://ar5iv.labs.arxiv.org/html/2510.20641"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://aamas.csc.liv.ac.uk/Proceedings/aamas2025/pdfs/p2541.pdf"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/pdf/2510.25445"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://web3.arxiv.org/pdf/2511.17162"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/pdf/2506.01463.pdf"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://jason-lang.github.io/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://jacamo-lang.github.io/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://iris.unimore.it/retrieve/d47ee351-af53-43e8-a7b0-aaa668cea692/FAIA-413-FAIA251242.pdf"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://interactions.ics.unisg.ch/agent-toolkits-2025/papers/aguzzi-et-al.pdf"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://mosaico-project.eu/wp-content/uploads/2025/11/D3.1-BDI-Framework-for-Agents-in-AI-Communities.pdf"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2512.02329v1"
+    }
+  ]
 }

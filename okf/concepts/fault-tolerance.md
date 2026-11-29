@@ -4,7 +4,7 @@ type: Class
 title: Fault Tolerance
 resource: urn:ngm:class:fault-tolerance
 domain: infrastructure
-description: System property denoting the capability of a computing or distributed system to continue providing correct service in the presence of component failures, encompassing the formal failure-model taxonomy enumerated by Cristian (fail-stop, fail-silent, omission, crash-recovery, timing, Byzantine arbi...
+description: Fault tolerance is the ability of a system to continue delivering correct service in the presence of faults. It is achieved through error detection and system recovery (error handling and fault handling), typically supported by redundancy, and is one of the four means of dependability alongside fault prevention, fault removal and fault forecasting.
 maturity: established
 quality: 0.52
 is-a:
@@ -25,7 +25,6 @@ hasPart:
   - urn:ngm:class:checkpointing
   - urn:ngm:class:recovery-procedure
   - urn:ngm:class:heartbeat
-  - urn:ngm:class:write-ahead-logging
 requires:
   - urn:ngm:class:idempotency
   - urn:ngm:class:monitoring-system
@@ -76,11 +75,11 @@ uses:
   - urn:ngm:class:erasure-coding
   - urn:ngm:class:hamming-codes
   - urn:ngm:class:reed-solomon-codes
-  - urn:ngm:class:vector-clocks
+  - urn:ngm:class:vector-clock
   - urn:ngm:class:gossip-protocol
   - urn:ngm:class:heartbeat-protocol
   - urn:ngm:class:lamport-clocks
-  - urn:ngm:class:reed-solomon-codes
+  - urn:ngm:class:failover
 supports:
   - urn:ngm:class:avionics
   - urn:ngm:class:autonomous-vehicle
@@ -89,9 +88,8 @@ supports:
   - urn:ngm:class:medical-devices
   - urn:ngm:class:blockchain
   - urn:ngm:class:cloud-computing
-  - urn:ngm:class:avionics
   - urn:ngm:class:autonomous-vehicle
-  - urn:ngm:class:financial-trading
+  - urn:ngm:class:graceful-degradation
 standardizedBy:
   - urn:ngm:class:arp4754-a
   - urn:ngm:class:do-178-c
@@ -108,11 +106,12 @@ relatedTo:
   - urn:ngm:class:flp-impossibility
   - urn:ngm:class:linearizability
   - urn:ngm:class:site-reliability-engineering
-  - urn:ngm:class:linearizability
   - urn:ngm:class:spacecraft-redundancy
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:byzantine-fault-tolerance
+  - urn:ngm:class:crash-fault-tolerance
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Fault Tolerance
 
-System property denoting the capability of a computing or distributed system to continue providing correct service in the presence of component failures, encompassing the formal failure-model taxonomy enumerated by Cristian (fail-stop, fail-silent, omission, crash-recovery, timing, Byzantine arbi...
+Fault tolerance is the ability of a system to continue delivering correct service in the presence of faults. It is achieved through error detection and system recovery (error handling and fault handling), typically supported by redundancy, and is one of the four means of dependability alongside fault prevention, fault removal and fault forecasting.

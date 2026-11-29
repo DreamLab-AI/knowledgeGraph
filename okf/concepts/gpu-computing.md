@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: GPU Computing
 resource: urn:ngm:class:gpu-computing
-domain: ai
+domain: artificial-intelligence
 description: GPU Computing is the use of graphics processing units as massively parallel co-processors to accelerate general-purpose computational workloads beyond rendering. Modern GPUs contain thousands of shader cores organised into streaming multiprocessors capable of executing thousands of threads simultaneously, making them ideal for data-parallel algorithms in deep learning training, scientific simulati
 maturity: established
 quality: 0.75
@@ -23,7 +23,7 @@ enables:
 contrastsWith:
   - urn:ngm:class:tensor-processing-unit
   - urn:ngm:class:cpu-computing
-  - urn:ngm:class:field-programmable-gate-array
+  - urn:ngm:class:fpga
 bridgesTo:
   - urn:ngm:class:spatial-computing
   - urn:ngm:class:digital-twin
@@ -34,11 +34,10 @@ uses:
   - urn:ngm:class:compute-shader
   - urn:ngm:class:compiler
   - urn:ngm:class:mixed-precision-training
-  - urn:ngm:class:compiler
 relatedTo:
   - urn:ngm:class:gpu-compute
   - urn:ngm:class:inference-hardware
-  - urn:ngm:class:render-pipeline
+  - urn:ngm:class:rendering-pipeline
   - urn:ngm:class:model-parallelism
   - urn:ngm:class:nvlink
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}

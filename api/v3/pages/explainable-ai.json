@@ -42,8 +42,8 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:model-interpretability",
-        "label": "Model Interpretability"
+        "id": "urn:ngm:class:interpretability",
+        "label": "Interpretability"
       },
       {
         "id": "urn:ngm:class:algorithmic-transparency",
@@ -161,10 +161,6 @@
         "label": "AI Ethics"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
-      },
-      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
       },
@@ -183,6 +179,10 @@
       {
         "id": "urn:ngm:class:algorithmic-accountability",
         "label": "Algorithmic Accountability"
+      },
+      {
+        "id": "urn:ngm:class:algorithmic-bias",
+        "label": "Algorithmic Bias"
       }
     ],
     "requires": [
@@ -249,8 +249,8 @@
         "label": "AI Governance Framework"
       },
       {
-        "id": "urn:ngm:class:ai-transparency-framework",
-        "label": "Ai Transparency Framework"
+        "id": "urn:ngm:class:transparency",
+        "label": "Transparency"
       },
       {
         "id": "urn:ngm:class:ai-governance",
@@ -308,8 +308,8 @@
       "label": "MetaverseDomain"
     },
     {
-      "slug": "model-interpretability",
-      "label": "Model Interpretability"
+      "slug": "interpretability",
+      "label": "Interpretability"
     },
     {
       "slug": "post-hoc-explanation",
@@ -390,16 +390,16 @@
       "label": "Ai Governance Principle"
     },
     {
-      "slug": "ai-transparency-framework",
-      "label": "Ai Transparency Framework"
-    },
-    {
       "slug": "alan-turing-institute",
       "label": "Alan Turing Institute"
     },
     {
       "slug": "algorithmic-accountability",
       "label": "Algorithmic Accountability"
+    },
+    {
+      "slug": "answer-set-programming",
+      "label": "Answer Set Programming"
     },
     {
       "slug": "applied-machine-learning",
@@ -422,12 +422,16 @@
       "label": "Assistive Technology Integration"
     },
     {
-      "slug": "attention-mechanisms",
-      "label": "Attention Mechanisms"
+      "slug": "attention-mechanism",
+      "label": "Attention Mechanism"
     },
     {
       "slug": "attention-weight",
       "label": "Attention Weight"
+    },
+    {
+      "slug": "attribution",
+      "label": "Attribution"
     },
     {
       "slug": "audio-synthesis",
@@ -486,6 +490,10 @@
       "label": "Creative AI"
     },
     {
+      "slug": "credit-scoring",
+      "label": "Credit Scoring"
+    },
+    {
       "slug": "customer-support",
       "label": "Customer Support"
     },
@@ -510,16 +518,32 @@
       "label": "Feature Attribution"
     },
     {
+      "slug": "feature-representation",
+      "label": "Feature Representation"
+    },
+    {
       "slug": "global-explanation",
       "label": "Global Explanation"
+    },
+    {
+      "slug": "healthcare-triage",
+      "label": "Healthcare Triage"
     },
     {
       "slug": "human-computer-interaction",
       "label": "Human Computer Interaction"
     },
     {
+      "slug": "ieee-p2976-xai",
+      "label": "IEEE P2976 (XAI)"
+    },
+    {
       "slug": "integrated-gradients",
       "label": "Integrated Gradients"
+    },
+    {
+      "slug": "interpretability",
+      "label": "Interpretability"
     },
     {
       "slug": "interpretable-ai",
@@ -542,12 +566,16 @@
       "label": "Local Explanation"
     },
     {
+      "slug": "logistic-regression",
+      "label": "Logistic Regression"
+    },
+    {
       "slug": "medical-ai",
       "label": "Medical AI"
     },
     {
-      "slug": "model-interpretability",
-      "label": "Model Interpretability"
+      "slug": "opaque-ai",
+      "label": "Opaque AI"
     },
     {
       "slug": "post-hoc-explanation",
@@ -562,8 +590,16 @@
       "label": "SHAP"
     },
     {
+      "slug": "supervised-automation",
+      "label": "Supervised Automation"
+    },
+    {
       "slug": "task-planning",
       "label": "Task Planning"
+    },
+    {
+      "slug": "transparency",
+      "label": "Transparency"
     },
     {
       "slug": "ai-core-concepts",

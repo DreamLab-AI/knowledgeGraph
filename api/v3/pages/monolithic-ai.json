@@ -4,7 +4,7 @@
   "slug": "monolithic-ai",
   "public": true,
   "classIri": "urn:ngm:class:monolithic-ai",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
@@ -78,10 +78,6 @@
       {
         "id": "urn:ngm:class:agentic-ai",
         "label": "Agentic AI"
-      },
-      {
-        "id": "urn:ngm:class:microservices",
-        "label": "Microservice"
       }
     ],
     "bridgesTo": [

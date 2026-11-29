@@ -50,10 +50,6 @@
       {
         "id": "urn:ngm:class:enforcement-module",
         "label": "Enforcement Module"
-      },
-      {
-        "id": "urn:ngm:class:event-emission",
-        "label": "Event Emitter"
       }
     ],
     "requires": [
@@ -75,10 +71,6 @@
       }
     ],
     "enables": [
-      {
-        "id": "urn:ngm:class:creator-royalties",
-        "label": "Perpetual Creator Royalties"
-      },
       {
         "id": "urn:ngm:class:creator-royalties",
         "label": "Perpetual Creator Royalties"
@@ -121,10 +113,6 @@
     "supports": [],
     "standardizedBy": [],
     "partOf": [
-      {
-        "id": "urn:ngm:class:nft-standard",
-        "label": "NFT Standard Implementation"
-      },
       {
         "id": "urn:ngm:class:nft-standard",
         "label": "NFT Standard Implementation"
@@ -345,8 +333,8 @@
         "label": "Cryptographic Hash Function"
       },
       {
-        "id": "urn:ngm:class:non-fungible-token",
-        "label": "Non-Fungible Token"
+        "id": "urn:ngm:class:nft",
+        "label": "NFT"
       },
       {
         "id": "urn:ngm:class:computer-vision",
@@ -421,8 +409,8 @@
         "label": "Positioning Navigation and Timing"
       },
       {
-        "id": "urn:ngm:class:intellectual-property-rights-framework",
-        "label": "Intellectual Property Rights Framework"
+        "id": "urn:ngm:class:intellectual-property-rights",
+        "label": "Intellectual Property Rights"
       },
       {
         "id": "urn:ngm:class:affective-computing",

@@ -24,7 +24,7 @@ standardizedBy:
 partOf:
   - urn:ngm:class:information-security
 relatedTo:
-  - urn:ngm:class:kyc-aml-compliance
+  - urn:ngm:class:aml-kyc-compliance
   - urn:ngm:class:fraud-detection
   - urn:ngm:class:payment-network
   - urn:ngm:class:payment-gateway

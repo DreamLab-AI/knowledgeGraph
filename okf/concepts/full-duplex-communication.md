@@ -10,7 +10,7 @@ quality: 0.62
 is-a:
   - urn:ngm:class:communication-protocol
 requires:
-  - urn:ngm:class:transmission-control-protocol
+  - urn:ngm:class:tcp
 enables:
   - urn:ngm:class:real-time-communication
   - urn:ngm:class:low-latency
@@ -23,7 +23,7 @@ contrastsWith:
 bridgesTo:
   - urn:ngm:class:real-time-communication
 uses:
-  - urn:ngm:class:transmission-control-protocol
+  - urn:ngm:class:tcp
 supports:
   - urn:ngm:class:real-time-communication
 partOf:

@@ -25,7 +25,7 @@ contrastsWith:
   - urn:ngm:class:digital-divide
 uses:
   - urn:ngm:class:packet-switching
-  - urn:ngm:class:tcp-ip
+  - urn:ngm:class:internet-protocol-suite
   - urn:ngm:class:internet-protocol
 supports:
   - urn:ngm:class:digital-infrastructure

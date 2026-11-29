@@ -14,7 +14,6 @@ hasPart:
   - urn:ngm:class:data-protection
   - urn:ngm:class:capital-requirements
   - urn:ngm:class:conduct-of-business-rules
-  - urn:ngm:class:data-protection
 requires:
   - urn:ngm:class:audit
   - urn:ngm:class:data-governance
@@ -35,16 +34,16 @@ bridgesTo:
   - urn:ngm:class:algorithmic-accountability
 standardizedBy:
   - urn:ngm:class:financial-stability-board
-  - urn:ngm:class:basel-committee
+  - urn:ngm:class:basel-committee-on-banking-supervision
   - urn:ngm:class:international-standards-organisation
 partOf:
-  - urn:ngm:class:regulatory-frameworks
+  - urn:ngm:class:regulatory-framework
   - urn:ngm:class:governance
 relatedTo:
   - urn:ngm:class:policy
   - urn:ngm:class:supervisory-authority
   - urn:ngm:class:enforcement
-  - urn:ngm:class:regtech
+  - urn:ngm:class:regulatory-technology
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

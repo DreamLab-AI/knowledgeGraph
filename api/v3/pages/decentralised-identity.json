@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Decentralised Identity is a model for digital identity management in which individuals, organisations, and devices create, own, and control their own cryptographic identifiers and verifiable credentials without dependence on centralised identity providers or registries. Identifiers are anchored to a verifiable data registry \u2014 typically a blockchain or distributed ledger \u2014 as Decentralised Identifiers (DIDs) standardised by the W3C DID Core 1.0 specification, which defines a URI scheme resolving to a DID Document containing public keys and service endpoints. Credentials attesting to attributes of the DID subject are issued by trusted parties as W3C Verifiable Credentials, stored in a user-controlled digital wallet, and selectively disclosed to verifiers using zero-knowledge proofs or selective-disclosure mechanisms. The model operationalises Self-Sovereign Identity principles, giving subjects full autonomy over their identity data across systems and jurisdictions.",
+  "definition": "Decentralised identity is a model of [[Digital Identity]] in which people, organisations and devices hold their own cryptographic identifiers and receive signed credentials from issuers, then present proofs of those credentials to verifiers without a central identity provider mediating each exchange. It rests on W3C Decentralized Identifiers and Verifiable Credentials, increasingly carried in wallet applications, and is now being deployed at national scale under the European Union's digital identity regulation.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:digital-identity",
@@ -48,8 +48,20 @@
         "label": "Digital Identity Wallet"
       },
       {
-        "id": "urn:ngm:class:verifiable-credentials",
-        "label": "Verifiable Credential"
+        "id": "urn:ngm:class:did-method",
+        "label": "DID Method"
+      },
+      {
+        "id": "urn:ngm:class:did-resolver",
+        "label": "DID Resolver"
+      },
+      {
+        "id": "urn:ngm:class:verifiable-data-registry",
+        "label": "Verifiable Data Registry"
+      },
+      {
+        "id": "urn:ngm:class:did-uri",
+        "label": "DID URI"
       }
     ],
     "requires": [
@@ -68,6 +80,18 @@
       {
         "id": "urn:ngm:class:cryptographic-signature",
         "label": "Cryptographic Signature"
+      },
+      {
+        "id": "urn:ngm:class:cryptographic-key",
+        "label": "Cryptographic Key"
+      },
+      {
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
+      },
+      {
+        "id": "urn:ngm:class:public-key-infrastructure",
+        "label": "Public Key Infrastructure"
       }
     ],
     "enables": [
@@ -88,31 +112,52 @@
         "label": "Cross-Border Digital Identity"
       },
       {
-        "id": "urn:ngm:class:digital-identity",
-        "label": "Cross-Border Digital Identity"
-      },
-      {
         "id": "urn:ngm:class:privacy-by-design",
         "label": "Privacy By Design"
       },
       {
         "id": "urn:ngm:class:cross-border-authentication",
         "label": "Cross-Border Authentication"
+      },
+      {
+        "id": "urn:ngm:class:decentralised-authentication",
+        "label": "Decentralised Authentication"
+      },
+      {
+        "id": "urn:ngm:class:privacy-preserving-identity",
+        "label": "Privacy-Preserving Identity"
+      },
+      {
+        "id": "urn:ngm:class:verifiable-credentials",
+        "label": "Verifiable Credential"
+      },
+      {
+        "id": "urn:ngm:class:cross-domain-identity",
+        "label": "Cross-Domain Identity"
       }
     ],
-    "dependsOn": [],
+    "dependsOn": [
+      {
+        "id": "urn:ngm:class:w3-c-did",
+        "label": "W3C DID"
+      },
+      {
+        "id": "urn:ngm:class:json-data-interchange-format-ld",
+        "label": "JSON-LD"
+      },
+      {
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
+      }
+    ],
     "implements": [
       {
-        "id": "urn:ngm:class:w3-c-did-specification",
-        "label": "W3C DID Specification"
+        "id": "urn:ngm:class:w3-c-did",
+        "label": "W3C DID"
       },
       {
         "id": "urn:ngm:class:openid-for-verifiable-credentials",
         "label": "OpenID for Verifiable Credentials"
-      },
-      {
-        "id": "urn:ngm:class:w-3-c-verifiable-credentials-data-model",
-        "label": "Verifiable Credentials Data Model"
       },
       {
         "id": "urn:ngm:class:w-3-c-verifiable-credentials-data-model",
@@ -129,17 +174,13 @@
         "label": "Federated Identity"
       },
       {
-        "id": "urn:ngm:class:centralized-identity-provider",
-        "label": "Centralised Identity Provider"
-      },
-      {
         "id": "urn:ngm:class:oauth",
         "label": "OAuth"
       }
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:ai-agent-identity",
+        "id": "urn:ngm:class:agent-identity",
         "label": "AI Agent Identity"
       },
       {
@@ -157,6 +198,10 @@
       {
         "id": "urn:ngm:class:iot-device-authentication",
         "label": "IoT Device Authentication"
+      },
+      {
+        "id": "urn:ngm:class:did-nostr-identity",
+        "label": "DID Nostr Identity"
       }
     ],
     "uses": [
@@ -181,8 +226,8 @@
         "label": "Public Key Cryptography"
       },
       {
-        "id": "urn:ngm:class:cryptographic-keys",
-        "label": "Cryptographic Keys"
+        "id": "urn:ngm:class:cryptographic-key",
+        "label": "Cryptographic Key"
       },
       {
         "id": "urn:ngm:class:blockchain",
@@ -193,8 +238,8 @@
         "label": "Public Key Infrastructure"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       }
     ],
     "supports": [],
@@ -208,7 +253,16 @@
         "label": "OpenID Foundation"
       }
     ],
-    "partOf": [],
+    "partOf": [
+      {
+        "id": "urn:ngm:class:self-sovereign-identity",
+        "label": "Self Sovereign Identity"
+      },
+      {
+        "id": "urn:ngm:class:identity-management",
+        "label": "Identity Management"
+      }
+    ],
     "relatedTo": [
       {
         "id": "urn:ngm:class:credential-schema",
@@ -237,6 +291,10 @@
       {
         "id": "urn:ngm:class:supply-chain-provenance",
         "label": "Supply Chain Provenance"
+      },
+      {
+        "id": "urn:ngm:class:infra-security-and-identity",
+        "label": "Security and Identity"
       }
     ]
   },
@@ -321,10 +379,6 @@
         "label": "Privacy Controls"
       },
       {
-        "id": "urn:ngm:class:public-key-infrastructure",
-        "label": "Public Key Infrastructure"
-      },
-      {
         "id": "urn:ngm:class:authentication",
         "label": "Authentication"
       },
@@ -339,6 +393,10 @@
       {
         "id": "urn:ngm:class:data-centre",
         "label": "Data Center"
+      },
+      {
+        "id": "urn:ngm:class:hardware",
+        "label": "Hardware"
       }
     ],
     "enables": [
@@ -376,10 +434,6 @@
       }
     ],
     "dependsOn": [
-      {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
-      },
       {
         "id": "urn:ngm:class:zero-knowledge-proof",
         "label": "Zero-Knowledge Proof"
@@ -419,10 +473,6 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:did-nostr-identity",
-        "label": "DID Nostr Identity"
-      },
-      {
         "id": "urn:ngm:class:spatial-computing",
         "label": "Spatial Computing"
       },
@@ -449,6 +499,10 @@
       {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
+      },
+      {
+        "id": "urn:ngm:class:robotics",
+        "label": "Robotics"
       }
     ],
     "uses": [
@@ -467,6 +521,10 @@
       {
         "id": "urn:ngm:class:digital-certificate",
         "label": "Digital Certificate"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -497,24 +555,20 @@
         "label": "W3C Verifiable Credentials Data Model"
       },
       {
-        "id": "urn:ngm:class:w3-c-did-specification",
-        "label": "W3C DID Specification"
+        "id": "urn:ngm:class:w3-c-did",
+        "label": "W3C DID"
       },
       {
         "id": "urn:ngm:class:verifiable-credentials",
         "label": "Verifiable Credential"
       },
       {
-        "id": "urn:ngm:class:w3-c-did-core",
-        "label": "W3C DID Core"
-      },
-      {
         "id": "urn:ngm:class:iso-iec",
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -558,11 +612,96 @@
       }
     ]
   },
-  "wikilinks": [],
+  "wikilinks": [
+    {
+      "slug": "blockchain",
+      "label": "Blockchain"
+    },
+    {
+      "slug": "cross-domain-identity",
+      "label": "Cross-Domain Identity"
+    },
+    {
+      "slug": "decentralized-authentication",
+      "label": "Decentralized Authentication"
+    },
+    {
+      "slug": "did-document",
+      "label": "DID Document"
+    },
+    {
+      "slug": "did-method",
+      "label": "DID Method"
+    },
+    {
+      "slug": "did-resolver",
+      "label": "DID Resolver"
+    },
+    {
+      "slug": "did-uri",
+      "label": "DID URI"
+    },
+    {
+      "slug": "json-ld",
+      "label": "JSON-LD"
+    },
+    {
+      "slug": "privacy-preserving-identity",
+      "label": "Privacy-Preserving Identity"
+    },
+    {
+      "slug": "self-sovereign-identity",
+      "label": "Self Sovereign Identity"
+    },
+    {
+      "slug": "w3-c-did",
+      "label": "W3C DID"
+    },
+    {
+      "slug": "cryptographic-keys",
+      "label": "Cryptographic Keys"
+    },
+    {
+      "slug": "did-nostr-identity",
+      "label": "DID Nostr Identity"
+    },
+    {
+      "slug": "distributed-ledger",
+      "label": "Distributed Ledger"
+    },
+    {
+      "slug": "identity-management",
+      "label": "Identity Management"
+    },
+    {
+      "slug": "middleware-layer",
+      "label": "MiddlewareLayer"
+    },
+    {
+      "slug": "public-key-infrastructure",
+      "label": "Public Key Infrastructure"
+    },
+    {
+      "slug": "ai-governance-and-ethics",
+      "label": "TrustAndGovernanceDomain"
+    },
+    {
+      "slug": "verifiable-credential-vc",
+      "label": "Verifiable Credential (VC)"
+    },
+    {
+      "slug": "verifiable-data-registry",
+      "label": "Verifiable Data Registry"
+    }
+  ],
   "backlinks": [
     {
       "slug": "blockchain-as-a-service",
       "label": "Blockchain As A Service"
+    },
+    {
+      "slug": "credit-scoring",
+      "label": "Credit Scoring"
     },
     {
       "slug": "dao-tooling",
@@ -585,8 +724,12 @@
       "label": "Farcaster"
     },
     {
-      "slug": "identity-management-system",
-      "label": "Identity Management System"
+      "slug": "identity-management",
+      "label": "Identity Management"
+    },
+    {
+      "slug": "identity-provider",
+      "label": "Identity Provider"
     },
     {
       "slug": "lens-protocol",
@@ -633,6 +776,10 @@
       "label": "Trust Framework"
     },
     {
+      "slug": "verifiable-credential",
+      "label": "Verifiable Credential"
+    },
+    {
       "slug": "web-3-infrastructure",
       "label": "Web3 Infrastructure"
     },
@@ -645,5 +792,97 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/did-1.0/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.w3.org/press-releases/2025/verifiable-credentials-2-0/"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.lifewithalacrity.com/article/the-path-to-self-soverereign-identity/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.w3.org/TR/2026/NOTE-vc-overview-20260618/"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/2026/CR-did-1.1-20260305/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.w3.org/TR/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://w3c.github.io/did-wg-charter/"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc9901.html"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://eudi.dev/3.0.0/technical-specifications/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://openid.net/openid-for-verifiable-presentations-1-0-final-specification-approved/"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://openid.net/specs/openid-4-verifiable-presentations-1_0.html"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://ec.europa.eu/digital-building-blocks/sites/spaces/EUDIGITALIDENTITYWALLET/pages/915931811/The+European+Digital+Identity+Regulation"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://trustid-solutions.eu/en/articles/eudi-wallet-ecosystem"
+    },
+    {
+      "id": "14",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202601731"
+    },
+    {
+      "id": "15",
+      "rel": "standard",
+      "resource": "https://www.gov.uk/government/publications/uk-digital-verification-services-trust-framework-1-0"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/guidance/using-govuk-wallet-in-the-digital-identity-sector"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/consultations/making-public-services-work-for-you-with-your-digital-identity/making-public-services-work-for-you-with-your-digital-identity"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://learn.microsoft.com/en-us/entra/verified-id/whats-new"
+    }
+  ]
 }

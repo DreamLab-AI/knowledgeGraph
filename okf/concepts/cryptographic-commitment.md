@@ -10,15 +10,14 @@ quality: 0.75
 is-a:
   - urn:ngm:class:cryptographic-primitive
   - urn:ngm:class:blockchain-entity
-  - urn:ngm:class:cryptographic-primitive
 enables:
-  - urn:ngm:class:zk-snarks
+  - urn:ngm:class:zk-snark
   - urn:ngm:class:zk-starks
   - urn:ngm:class:immutability
   - urn:ngm:class:cryptographic-protocol
   - urn:ngm:class:confidential-transactions
   - urn:ngm:class:atomic-swap
-  - urn:ngm:class:secure-multi-party-computation
+  - urn:ngm:class:multi-party-computation
 dependsOn:
   - urn:ngm:class:random-oracle-model
   - urn:ngm:class:discrete-logarithm-problem
@@ -29,7 +28,7 @@ contrastsWith:
   - urn:ngm:class:digital-signature
   - urn:ngm:class:encryption
 bridgesTo:
-  - urn:ngm:class:ai-agent-system
+  - urn:ngm:class:ai-agent
   - urn:ngm:class:verifiable-credentials
 uses:
   - urn:ngm:class:cryptographic-hash-function

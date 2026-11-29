@@ -13,7 +13,7 @@ hasPart:
   - urn:ngm:class:probabilistic-matching
   - urn:ngm:class:identity-graph
 requires:
-  - urn:ngm:class:data-deduplication
+  - urn:ngm:class:deduplication
 enables:
   - urn:ngm:class:fraud-detection
   - urn:ngm:class:personalisation

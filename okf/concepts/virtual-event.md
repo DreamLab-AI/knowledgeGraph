@@ -34,7 +34,7 @@ contrastsWith:
 bridgesTo:
   - urn:ngm:class:metaverse
   - urn:ngm:class:digital-economy
-  - urn:ngm:class:non-fungible-token
+  - urn:ngm:class:nft
 uses:
   - urn:ngm:class:virtual-reality
   - urn:ngm:class:augmented-reality
@@ -46,7 +46,6 @@ relatedTo:
   - urn:ngm:class:immersive-experience
   - urn:ngm:class:virtual-event-platform
   - urn:ngm:class:presence
-  - urn:ngm:class:virtual-event-platform
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

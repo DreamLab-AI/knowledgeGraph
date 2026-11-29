@@ -32,8 +32,8 @@
         "label": "GPU"
       },
       {
-        "id": "urn:ngm:class:tpu",
-        "label": "TPU"
+        "id": "urn:ngm:class:tensor-processing-unit",
+        "label": "Tensor Processing Unit"
       },
       {
         "id": "urn:ngm:class:fpga",
@@ -103,8 +103,8 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:graphics-processing-unit",
-        "label": "Graphics Processing Unit"
+        "id": "urn:ngm:class:gpu",
+        "label": "GPU"
       },
       {
         "id": "urn:ngm:class:inference",
@@ -182,16 +182,16 @@
         "label": "Network Infrastructure"
       },
       {
-        "id": "urn:ngm:class:networking-infrastructure",
-        "label": "Networking Infrastructure"
-      },
-      {
         "id": "urn:ngm:class:storage-infrastructure",
         "label": "Storage Infrastructure"
       },
       {
         "id": "urn:ngm:class:display-hardware",
         "label": "Display Hardware"
+      },
+      {
+        "id": "urn:ngm:class:foveated-rendering",
+        "label": "Foveated Rendering"
       }
     ],
     "requires": [
@@ -406,8 +406,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -448,12 +448,16 @@
   "wikilinks": [],
   "backlinks": [
     {
-      "slug": "ai-inference",
-      "label": "AI Inference"
-    },
-    {
       "slug": "ai-model-inference-engine",
       "label": "AI Model Inference Engine"
+    },
+    {
+      "slug": "inference",
+      "label": "Inference"
+    },
+    {
+      "slug": "processor",
+      "label": "Processor"
     }
   ],
   "reviewBinding": {

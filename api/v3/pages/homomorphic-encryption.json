@@ -42,18 +42,14 @@
         "label": "Lattice-Based Cryptography"
       },
       {
-        "id": "urn:ngm:class:lattice-cryptography",
-        "label": "Lattice-Based Cryptography"
-      },
-      {
         "id": "urn:ngm:class:learning-with-errors",
         "label": "Learning With Errors"
       }
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:secure-multi-party-computation",
-        "label": "Secure Multi-Party Computation"
+        "id": "urn:ngm:class:multi-party-computation",
+        "label": "Multi-Party Computation"
       },
       {
         "id": "urn:ngm:class:federated-learning",
@@ -66,10 +62,6 @@
       {
         "id": "urn:ngm:class:private-information-retrieval",
         "label": "Private Information Retrieval"
-      },
-      {
-        "id": "urn:ngm:class:homomorphic-encryption-for-machine-learning",
-        "label": "Encrypted Machine Learning"
       }
     ],
     "dependsOn": [
@@ -95,10 +87,6 @@
       {
         "id": "urn:ngm:class:garbled-circuits",
         "label": "Garbled Circuits"
-      },
-      {
-        "id": "urn:ngm:class:secure-enclave",
-        "label": "Secure Enclaves"
       }
     ],
     "bridgesTo": [
@@ -147,16 +135,12 @@
       {
         "id": "urn:ngm:class:homomorphicencryption-org",
         "label": "HomomorphicEncryption.org"
-      },
-      {
-        "id": "urn:ngm:class:iso-iec-jtc-1",
-        "label": "ISO/IEC JTC1 SC27"
       }
     ],
     "partOf": [
       {
-        "id": "urn:ngm:class:privacy-preserving-technology",
-        "label": "Privacy Preserving Technology"
+        "id": "urn:ngm:class:privacy-preserving",
+        "label": "Privacy-Preserving"
       }
     ],
     "relatedTo": [
@@ -440,6 +424,10 @@
       {
         "id": "urn:ngm:class:digital-certificate",
         "label": "Digital Certificate"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -506,8 +494,8 @@
         "label": "OECD Principles on AI"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -538,8 +526,8 @@
         "label": "Network Security"
       },
       {
-        "id": "urn:ngm:class:threat-model",
-        "label": "Threat Model"
+        "id": "urn:ngm:class:threat-modelling",
+        "label": "Threat Modelling"
       },
       {
         "id": "urn:ngm:class:supply-chain-security",
@@ -598,8 +586,8 @@
       "label": "Telecollaboration and Telepresence"
     },
     {
-      "slug": "variational-autoencoders",
-      "label": "Variational Autoencoders"
+      "slug": "variational-autoencoder",
+      "label": "Variational Autoencoder"
     }
   ],
   "reviewBinding": {

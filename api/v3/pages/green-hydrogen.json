@@ -208,8 +208,12 @@
         "label": "AI Adoption"
       },
       {
-        "id": "urn:ngm:class:ai-data-centres",
-        "label": "AI Data Centres"
+        "id": "urn:ngm:class:ai-data-centers",
+        "label": "AI Data Centers"
+      },
+      {
+        "id": "urn:ngm:class:ai-training-infrastructure",
+        "label": "AI Training Infrastructure"
       },
       {
         "id": "urn:ngm:class:bitcoin-proof-of-work-protocol-mining",
@@ -218,10 +222,6 @@
       {
         "id": "urn:ngm:class:competition-in-ai",
         "label": "Competition in AI"
-      },
-      {
-        "id": "urn:ngm:class:digital-economy",
-        "label": "Digital Economy"
       }
     ],
     "dependsOn": [
@@ -276,8 +276,8 @@
         "label": "Demand Response"
       },
       {
-        "id": "urn:ngm:class:power-purchase-agreements",
-        "label": "Power Purchase Agreements"
+        "id": "urn:ngm:class:power-purchase-agreement",
+        "label": "Power Purchase Agreement"
       },
       {
         "id": "urn:ngm:class:renewable-energy-certificates",
@@ -302,8 +302,8 @@
         "label": "Nuclear Power"
       },
       {
-        "id": "urn:ngm:class:ai-risks",
-        "label": "AI Risks"
+        "id": "urn:ngm:class:ai-risk",
+        "label": "AI Risk"
       },
       {
         "id": "urn:ngm:class:bitcoin-proof-of-work-protocol-environmental-issues",
@@ -327,10 +327,6 @@
       }
     ],
     "bridgesTo": [
-      {
-        "id": "urn:ngm:class:ai-energy-consumption",
-        "label": "AI Energy Consumption"
-      },
       {
         "id": "urn:ngm:class:energy-consumption",
         "label": "AI Energy Consumption"
@@ -358,6 +354,10 @@
       {
         "id": "urn:ngm:class:deforestation-monitoring",
         "label": "Deforestation Monitoring"
+      },
+      {
+        "id": "urn:ngm:class:federated-learning",
+        "label": "Federated Learning"
       }
     ],
     "uses": [

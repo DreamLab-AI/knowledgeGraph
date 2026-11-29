@@ -277,7 +277,7 @@
     ],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:advanced-driver-assistance-system",
+        "id": "urn:ngm:class:adas",
         "label": "Advanced Driver Assistance Systems"
       },
       {
@@ -335,7 +335,7 @@
         "label": "Computer Vision"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
@@ -459,14 +459,6 @@
         "label": "Internet of Things"
       },
       {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
-      },
-      {
-        "id": "urn:ngm:class:safety-critical-systems",
-        "label": "Safety-Critical Systems"
-      },
-      {
         "id": "urn:ngm:class:ai-infrastructure",
         "label": "AI Infrastructure"
       },
@@ -477,6 +469,14 @@
       {
         "id": "urn:ngm:class:machine-learning",
         "label": "Machine Learning"
+      },
+      {
+        "id": "urn:ngm:class:artificial-intelligence",
+        "label": "Artificial Intelligence"
+      },
+      {
+        "id": "urn:ngm:class:iot-sensor",
+        "label": "IoT Sensors"
       }
     ]
   },

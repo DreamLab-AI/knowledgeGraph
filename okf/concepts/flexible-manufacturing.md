@@ -28,7 +28,6 @@ uses:
 supports:
   - urn:ngm:class:scada
 relatedTo:
-  - urn:ngm:class:industrial-automation
   - urn:ngm:class:robotics
   - urn:ngm:class:scada
   - urn:ngm:class:robot

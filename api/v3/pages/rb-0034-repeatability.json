@@ -31,12 +31,12 @@
     "enables": [],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:rb-0021-robot-kinematics",
-        "label": "rb 0021 robot kinematics"
+        "id": "urn:ngm:class:robot-kinematics",
+        "label": "Robot Kinematics"
       },
       {
-        "id": "urn:ngm:class:rb-0047-feedback-control",
-        "label": "rb 0047 feedback control"
+        "id": "urn:ngm:class:feedback-control",
+        "label": "Feedback Control"
       }
     ],
     "implements": [],
@@ -160,8 +160,8 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:actuators",
-        "label": "Actuators"
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
       },
       {
         "id": "urn:ngm:class:control-system",
@@ -172,8 +172,8 @@
         "label": "Kinematics"
       },
       {
-        "id": "urn:ngm:class:sensors",
-        "label": "Sensors"
+        "id": "urn:ngm:class:sensor",
+        "label": "Sensor"
       },
       {
         "id": "urn:ngm:class:agile-software-development",
@@ -264,11 +264,11 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
-        "id": "urn:ngm:class:agents",
+        "id": "urn:ngm:class:agent",
         "label": "Intelligent Agents"
       },
       {
@@ -370,8 +370,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -396,7 +396,7 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {

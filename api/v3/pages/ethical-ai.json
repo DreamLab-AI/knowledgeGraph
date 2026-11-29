@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "The development, deployment, and use of artificial intelligence systems in accordance with moral principles and values that respect human dignity, rights, and wellbeing, incorporating considerations of fairness, transparency, accountability, privacy, safety, and beneficence throughout the AI lifecycle, whilst promoting human flourishing, social justice, and the common good through deliberate design choices, governance mechanisms, and operational practices that embed ethical reasoning into AI system functioning and organisational decision-making.",
+  "definition": "Ethical AI is the practice of designing, building, deploying and governing artificial intelligence systems so that they respect human dignity, rights and wellbeing. It turns broad moral principles, such as fairness, transparency, accountability, privacy and safety, into concrete technical measures, organisational processes and legal duties across the whole system lifecycle. It overlaps with Responsible AI and Trustworthy AI and is now shaped by intergovernmental instruments, standards and binding regulation.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-governance-and-ethics",
@@ -164,10 +164,6 @@
         "label": "AI Ethics"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
-      },
-      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
       },
@@ -186,6 +182,10 @@
       {
         "id": "urn:ngm:class:algorithmic-accountability",
         "label": "Algorithmic Accountability"
+      },
+      {
+        "id": "urn:ngm:class:algorithmic-bias",
+        "label": "Algorithmic Bias"
       }
     ],
     "requires": [
@@ -252,8 +252,8 @@
         "label": "AI Governance Framework"
       },
       {
-        "id": "urn:ngm:class:ai-transparency-framework",
-        "label": "Ai Transparency Framework"
+        "id": "urn:ngm:class:transparency",
+        "label": "Transparency"
       },
       {
         "id": "urn:ngm:class:ai-governance",
@@ -349,5 +349,67 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1038/s42256-019-0088-2"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1007/s11023-018-9482-5"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/library/ethics-guidelines-trustworthy-ai"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://legalinstruments.oecd.org/en/instruments/oecd-legal-0449"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://www.unesco.org/en/artificial-intelligence/recommendation-ethics"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://doi.org/10.6028/NIST.AI.100-1"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://www.iso.org/committee/6794475/x/catalogue/p/1/u/1/w/0/d/0"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/eu-ai-act-implementation-timeline"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.europarl.europa.eu/legislative-train/theme-a-europe-fit-for-the-digital-age/file-digital-omnibus-on-ai"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://verdragenbank.overheid.nl/en/Treaty/Details/013947_p.html"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://eur-lex.europa.eu/EN/legal-content/summary/artificial-intelligence-and-human-rights-democracy-and-the-rule-of-law.html"
+    }
+  ]
 }

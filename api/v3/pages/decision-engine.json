@@ -4,18 +4,18 @@
   "slug": "decision-engine",
   "public": true,
   "classIri": "urn:ngm:class:decision-engine",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A decision engine is a software component that encapsulates decision logic\u2014rules, models, policies, or heuristics\u2014and evaluates inputs against that logic to produce actionable outputs such as approvals, classifications, recommendations, or routing choices. Decision engines decouple business logic from application code, enabling non-developers to modify decision policies without code deployments, and support auditability by providing traceable reasoning paths for each decision. They range from rule-based expert systems to ML model inference services to hybrid architectures combining both. The emergence of large language model reasoning cores has extended the decision engine concept to unstructured input spaces, enabling complex multi-step decisioning with natural language explanation traces.",
+  "definition": "A decision engine is a software component that holds decision logic (rules, statistical models, policies or learned reasoning) separately from the applications that call it, and evaluates supplied facts against that logic to return a decision such as an approval, score, classification or routing choice, usually with an explanation and a log entry. Separating the logic allows it to be versioned, tested, audited and changed without redeploying the calling system.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:expert-systems",
@@ -66,6 +66,10 @@
       {
         "id": "urn:ngm:class:feature-engineering",
         "label": "Feature Engineering"
+      },
+      {
+        "id": "urn:ngm:class:rule-engine",
+        "label": "Rule Engine"
       }
     ],
     "requires": [
@@ -858,8 +862,8 @@
   ],
   "backlinks": [
     {
-      "slug": "ai-agent-system",
-      "label": "AI Agent System"
+      "slug": "ai-agent",
+      "label": "AI Agent"
     },
     {
       "slug": "ai-game-agent",
@@ -878,5 +882,112 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/0004-3702(82)90020-0"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://kie.apache.org/about/history/"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://kie.apache.org/blog/kie_10_2_0_release/"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://www.omg.org/spec/DMN/1.6/About-DMN"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://dmg.org/pmml/v4-4/GeneralStructure.html"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1705.07874"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1602.04938"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.cncf.io/projects/open-policy-agent-opa/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://platform-monkey.com/oss-tales/opa"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://aws.amazon.com/blogs/opensource/cedar-joins-cncf-as-a-sandbox-project/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2201.11903"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2210.03629"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://eur-lex.europa.eu/legal-content/EN/SUM/?uri=celex:62022CJ0203"
+    },
+    {
+      "id": "14",
+      "rel": "standard",
+      "resource": "https://www.legislation.gov.uk/ukpga/2025/18/section/80"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.europarl.europa.eu/legislative-train/spotlight-Simplification%202024-2029/file-digital-omnibus-on-ai"
+    },
+    {
+      "id": "17",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    },
+    {
+      "id": "18",
+      "rel": "standard",
+      "resource": "https://www.bankofengland.co.uk/prudential-regulation/publication/2023/may/model-risk-management-principles-for-banks-ss"
+    },
+    {
+      "id": "19",
+      "rel": "standard",
+      "resource": "https://www.gov.uk/government/publications/algorithmic-transparency-recording-standard-mandatory-scope-and-exemptions-policy"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1610.07524"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1609.05807"
+    }
+  ]
 }

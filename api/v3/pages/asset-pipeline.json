@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "An asset pipeline is an automated, staged workflow that ingests raw digital content\u2014meshes, textures, audio, animations, and shaders\u2014and transforms it through validation, processing, optimisation, and packaging steps into runtime-ready formats consumable by real-time engines, streaming platforms, or spatial computing environments. It enforces deterministic builds, enables version-controlled dependency graphs, and dramatically reduces manual content-preparation labour. Asset pipelines are foundational to game development, visual effects, and metaverse platform engineering, and increasingly incorporate AI-assisted level-of-detail generation, texture compression, and semantic tagging to scale content delivery across heterogeneous device targets.",
+  "definition": "An asset pipeline is an automated, staged workflow that takes raw digital content such as meshes, textures, animations, audio and shaders from authoring tools and turns it, through validation, conversion, optimisation and packaging, into formats that a real-time engine, streaming service or spatial-computing platform can load directly. It makes builds repeatable, traceable and incremental, and it is a core piece of infrastructure in game development, visual effects and industrial 3D.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:content-pipeline",
@@ -32,8 +32,8 @@
         "label": "Asset Management"
       },
       {
-        "id": "urn:ngm:class:render-pipeline",
-        "label": "Render Pipeline"
+        "id": "urn:ngm:class:rendering-pipeline",
+        "label": "Rendering Pipeline"
       },
       {
         "id": "urn:ngm:class:level-of-detail",
@@ -82,10 +82,6 @@
       {
         "id": "urn:ngm:class:content-delivery",
         "label": "Streaming Content Delivery"
-      },
-      {
-        "id": "urn:ngm:class:content-delivery",
-        "label": "Streaming Content Delivery"
       }
     ],
     "dependsOn": [
@@ -108,10 +104,6 @@
       {
         "id": "urn:ngm:class:supply-chain-provenance",
         "label": "Supply Chain Provenance"
-      },
-      {
-        "id": "urn:ngm:class:content-generation",
-        "label": "AI Content Generation"
       }
     ],
     "uses": [
@@ -138,10 +130,6 @@
       {
         "id": "urn:ngm:class:gl-tf",
         "label": "glTF"
-      },
-      {
-        "id": "urn:ngm:class:gl-tf",
-        "label": "glTF"
       }
     ],
     "supports": [
@@ -160,11 +148,7 @@
         "label": "Khronos Group"
       },
       {
-        "id": "urn:ngm:class:open-usd",
-        "label": "Pixar USD"
-      },
-      {
-        "id": "urn:ngm:class:open-usd",
+        "id": "urn:ngm:class:universal-scene-description",
         "label": "Pixar USD"
       }
     ],
@@ -231,10 +215,6 @@
         "label": "Digital Asset Workflow"
       },
       {
-        "id": "urn:ngm:class:rendering-pipeline",
-        "label": "Rendering Pipeline"
-      },
-      {
         "id": "urn:ngm:class:3-d-asset",
         "label": "3D Asset"
       },
@@ -249,6 +229,10 @@
       {
         "id": "urn:ngm:class:digital-content-creation",
         "label": "Digital Content Creation"
+      },
+      {
+        "id": "urn:ngm:class:nft",
+        "label": "NFT"
       }
     ],
     "requires": [
@@ -495,5 +479,72 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://www.khronos.org/gltf/"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://registry.khronos.org/KTX/specs/2.0/ktxspec.v2.html"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.khronos.org/news/press/khronos-ktx-2-0-textures-enable-compact-visually-rich-gltf-3d-assets"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://opencolorio.readthedocs.io/en/main/releases/ocio_2_5.html"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://materialx.org/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://dev.epicgames.com/documentation/unreal-engine/using-derived-data-cache-in-unreal-engine"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.aswf.io/news/openassetio-forms-as-sandbox-project-at-academy-software-foundation/"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://aousd.org/news/core-spec-announcement/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://aousd.org/blog/openusd-v26-03/"
+    },
+    {
+      "id": "10",
+      "rel": "standard",
+      "resource": "https://openusd.org/release/user_guides/schemas/usdVol/ParticleField3DGaussianSplat.html"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.khronos.org/news/press/gltf-gaussian-splatting-press-release"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://github.com/KhronosGroup/glTF/blob/main/extensions/2.0/Khronos/KHR_gaussian_splatting/README.md"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.prnewswire.com/news-releases/alliance-for-openusd-announces-new-member-milestones-and-industrial-momentum-following-core-specification-1-0--302725028.html"
+    }
+  ]
 }

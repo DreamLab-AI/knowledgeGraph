@@ -16,9 +16,9 @@ enables:
   - urn:ngm:class:hyper-personalisation
   - urn:ngm:class:privacy
 dependsOn:
-  - urn:ngm:class:multimodal-ai-architecture
+  - urn:ngm:class:multimodal-ai-architecture-ai
 uses:
-  - urn:ngm:class:nostr-protocol
+  - urn:ngm:class:nostr
   - urn:ngm:class:latent-space
   - urn:ngm:class:hardware-and-edge
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}

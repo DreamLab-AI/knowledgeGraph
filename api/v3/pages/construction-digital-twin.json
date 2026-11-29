@@ -50,14 +50,6 @@
       {
         "id": "urn:ngm:class:io-t-sensor-network",
         "label": "IoT Sensor Network"
-      },
-      {
-        "id": "urn:ngm:class:bim-virtual-model",
-        "label": "BIM Model"
-      },
-      {
-        "id": "urn:ngm:class:energy-management",
-        "label": "Energy Management System"
       }
     ],
     "requires": [
@@ -94,10 +86,6 @@
       {
         "id": "urn:ngm:class:predictive-maintenance",
         "label": "Predictive Maintenance"
-      },
-      {
-        "id": "urn:ngm:class:energy-optimization",
-        "label": "Energy Optimization"
       }
     ],
     "dependsOn": [
@@ -200,32 +188,32 @@
         "label": "3D Visualisation"
       },
       {
+        "id": "urn:ngm:class:cloud-computing",
+        "label": "Cloud Computing"
+      },
+      {
+        "id": "urn:ngm:class:cyber-physical-systems",
+        "label": "Cyber Physical Systems"
+      },
+      {
         "id": "urn:ngm:class:data-aggregation",
         "label": "Data Aggregation"
+      },
+      {
+        "id": "urn:ngm:class:internet-of-things",
+        "label": "Internet of Things"
       },
       {
         "id": "urn:ngm:class:machine-learning",
         "label": "Machine Learning"
       },
       {
+        "id": "urn:ngm:class:real-time-streaming",
+        "label": "Real-Time Data Streaming"
+      },
+      {
         "id": "urn:ngm:class:depth-sensing",
         "label": "Depth Sensing"
-      },
-      {
-        "id": "urn:ngm:class:low-latency",
-        "label": "Low Latency"
-      },
-      {
-        "id": "urn:ngm:class:real-time-rendering",
-        "label": "Real-Time Rendering"
-      },
-      {
-        "id": "urn:ngm:class:sensor-fusion",
-        "label": "Sensor Fusion"
-      },
-      {
-        "id": "urn:ngm:class:cognitive-science",
-        "label": "Cognitive Science"
       }
     ],
     "enables": [
@@ -238,8 +226,20 @@
         "label": "Spatial Computing"
       },
       {
+        "id": "urn:ngm:class:autonomous-system",
+        "label": "Autonomous Systems"
+      },
+      {
         "id": "urn:ngm:class:collaborative-systems-modality-design",
         "label": "Collaborative Design"
+      },
+      {
+        "id": "urn:ngm:class:industrial-metaverse",
+        "label": "Industrial Metaverse"
+      },
+      {
+        "id": "urn:ngm:class:metaverse",
+        "label": "Metaverse"
       },
       {
         "id": "urn:ngm:class:process-optimisation",
@@ -248,21 +248,17 @@
       {
         "id": "urn:ngm:class:remote-monitoring",
         "label": "Remote Monitoring"
-      },
-      {
-        "id": "urn:ngm:class:virtual-commissioning",
-        "label": "Virtual Commissioning"
-      },
-      {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
-      },
-      {
-        "id": "urn:ngm:class:immersive-computing",
-        "label": "Immersive Computing"
       }
     ],
     "contrastsWith": [
+      {
+        "id": "urn:ngm:class:bim-virtual-model",
+        "label": "Building Information Modelling"
+      },
+      {
+        "id": "urn:ngm:class:simulation-modelling",
+        "label": "Simulation Modelling"
+      },
       {
         "id": "urn:ngm:class:pervasive-computing",
         "label": "Pervasive Computing"
@@ -286,12 +282,16 @@
         "label": "Digital Twin Data Assimilation"
       },
       {
-        "id": "urn:ngm:class:digital-twin-technology",
-        "label": "Digital Twin Technology"
+        "id": "urn:ngm:class:extended-reality",
+        "label": "Extended Reality"
       },
       {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
+      },
+      {
+        "id": "urn:ngm:class:spatial-computing",
+        "label": "Spatial Computing"
       },
       {
         "id": "urn:ngm:class:telecollaboration",
@@ -300,16 +300,24 @@
       {
         "id": "urn:ngm:class:3-d-reconstruction",
         "label": "3D Reconstruction"
-      },
-      {
-        "id": "urn:ngm:class:earth-observation-and-geospatial-sensing",
-        "label": "Earth Observation and Geospatial Sensing"
       }
     ],
     "uses": [
       {
+        "id": "urn:ngm:class:3-d-rendering",
+        "label": "3D Rendering"
+      },
+      {
         "id": "urn:ngm:class:computer-vision",
         "label": "Computer Vision"
+      },
+      {
+        "id": "urn:ngm:class:data-analytics",
+        "label": "Data Analytics"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning",
+        "label": "Machine Learning"
       },
       {
         "id": "urn:ngm:class:eye-tracking",
@@ -326,18 +334,6 @@
       {
         "id": "urn:ngm:class:hand-tracking",
         "label": "Hand Tracking"
-      },
-      {
-        "id": "urn:ngm:class:haptic-feedback",
-        "label": "Haptic Feedback"
-      },
-      {
-        "id": "urn:ngm:class:head-mounted-display",
-        "label": "Head-Mounted Display"
-      },
-      {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
       }
     ],
     "supports": [
@@ -351,6 +347,14 @@
       }
     ],
     "standardizedBy": [
+      {
+        "id": "urn:ngm:class:industrial-internet-consortium",
+        "label": "Industrial Internet Consortium"
+      },
+      {
+        "id": "urn:ngm:class:iso-iec-jtc-1",
+        "label": "ISO/IEC JTC 1"
+      },
       {
         "id": "urn:ngm:class:open-xr",
         "label": "OpenXR"
@@ -374,24 +378,24 @@
         "label": "Standards and Interoperability"
       },
       {
+        "id": "urn:ngm:class:asset-lifecycle-management",
+        "label": "Asset Lifecycle Management"
+      },
+      {
+        "id": "urn:ngm:class:cyber-physical-systems",
+        "label": "Cyber Physical Systems"
+      },
+      {
         "id": "urn:ngm:class:digital-elevation-model",
         "label": "Digital Elevation Model"
       },
       {
+        "id": "urn:ngm:class:model-based-engineering",
+        "label": "Model-Based Engineering"
+      },
+      {
         "id": "urn:ngm:class:positioning-navigation-and-timing",
         "label": "Positioning Navigation and Timing"
-      },
-      {
-        "id": "urn:ngm:class:affective-computing",
-        "label": "Affective Computing"
-      },
-      {
-        "id": "urn:ngm:class:conversational-ai",
-        "label": "Conversational AI"
-      },
-      {
-        "id": "urn:ngm:class:user-experience-design",
-        "label": "User Experience Design"
       }
     ]
   },

@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "An AI model inference engine is the software runtime that executes a trained model to produce predictions from new inputs. It manages computation graph execution, hardware acceleration and memory to run models efficiently.",
+  "definition": "An AI model inference engine is the software runtime that executes a trained neural network on new inputs to produce outputs, managing graph execution, memory, batching and hardware kernels so that requests are served quickly and cheaply. It is distinct from training frameworks: it holds frozen weights and optimises for latency, throughput and cost per token rather than gradient computation. Modern engines span data-centre language-model servers, general runtimes and on-device libraries.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:inference-serving",
@@ -26,8 +26,8 @@
       "label": "AI Infrastructure (Artificial Intelligence)"
     },
     {
-      "id": "urn:ngm:class:ai-inference",
-      "label": "AI Inference"
+      "id": "urn:ngm:class:inference",
+      "label": "Inference"
     },
     {
       "id": "urn:ngm:class:deep-learning-framework",
@@ -96,8 +96,8 @@
         "label": "Model Serving"
       },
       {
-        "id": "urn:ngm:class:ai-inference",
-        "label": "AI Inference"
+        "id": "urn:ngm:class:inference",
+        "label": "Inference"
       },
       {
         "id": "urn:ngm:class:generative-ai",
@@ -126,8 +126,8 @@
         "label": "AI Model"
       },
       {
-        "id": "urn:ngm:class:ai-model-development",
-        "label": "AI Model Development"
+        "id": "urn:ngm:class:ai-development",
+        "label": "AI Development"
       },
       {
         "id": "urn:ngm:class:neural-network",
@@ -174,8 +174,8 @@
         "label": "Fine-Tuning"
       },
       {
-        "id": "urn:ngm:class:ai-model-development",
-        "label": "AI Model Development"
+        "id": "urn:ngm:class:ai-development",
+        "label": "AI Development"
       }
     ],
     "bridgesTo": [],
@@ -205,8 +205,8 @@
         "label": "GPU Acceleration"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       }
     ],
     "supports": [
@@ -267,6 +267,11 @@
   },
   "inferredSuperClasses": [
     {
+      "id": "urn:ngm:class:ai-technique",
+      "label": "AI Technique",
+      "slug": "ai-technique"
+    },
+    {
       "id": "urn:ngm:class:cat-ai-infrastructure",
       "label": "AI Infrastructure (Artificial Intelligence)",
       "slug": "cat-ai-infrastructure"
@@ -275,11 +280,6 @@
       "id": "urn:ngm:class:deep-learning",
       "label": "Deep Learning",
       "slug": "deep-learning"
-    },
-    {
-      "id": "urn:ngm:class:deep-learning-domain",
-      "label": "Deep Learning Domain",
-      "slug": "deep-learning-domain"
     },
     {
       "id": "urn:ngm:class:digital-infrastructure",
@@ -302,24 +302,9 @@
       "slug": "model-serving"
     },
     {
-      "id": "urn:ngm:class:neural-network",
-      "label": "Neural Network",
-      "slug": "neural-network"
-    },
-    {
-      "id": "urn:ngm:class:ai-model-architecture",
-      "label": "AI Model Architecture",
-      "slug": "ai-model-architecture"
-    },
-    {
       "id": "urn:ngm:class:ai-research-area",
       "label": "AI Research Area",
       "slug": "ai-research-area"
-    },
-    {
-      "id": "urn:ngm:class:ai-technique",
-      "label": "AI Technique",
-      "slug": "ai-technique"
     },
     {
       "id": "urn:ngm:class:artificial-intelligence",
@@ -350,6 +335,11 @@
       "id": "urn:ngm:class:software-engineering",
       "label": "Software Engineering",
       "slug": "software-engineering"
+    },
+    {
+      "id": "urn:ngm:class:ai-model-architecture",
+      "label": "AI Model Architecture",
+      "slug": "ai-model-architecture"
     },
     {
       "id": "urn:ngm:class:computer-science",
@@ -429,16 +419,16 @@
         "label": "Networking Fabric"
       },
       {
+        "id": "urn:ngm:class:inference-engine",
+        "label": "Inference Engine"
+      },
+      {
         "id": "urn:ngm:class:inference-runtime",
         "label": "Inference Runtime"
       },
       {
-        "id": "urn:ngm:class:automatic-differentiation",
-        "label": "Automatic Differentiation"
-      },
-      {
-        "id": "urn:ngm:class:cuda",
-        "label": "CUDA"
+        "id": "urn:ngm:class:model-training",
+        "label": "Model Training"
       }
     ],
     "enables": [
@@ -463,16 +453,16 @@
         "label": "Large Language Model"
       },
       {
+        "id": "urn:ngm:class:ai-deployment",
+        "label": "AI Deployment"
+      },
+      {
+        "id": "urn:ngm:class:edge-ai",
+        "label": "Edge AI"
+      },
+      {
         "id": "urn:ngm:class:edge-inference",
         "label": "Edge Inference"
-      },
-      {
-        "id": "urn:ngm:class:real-time-ai-inference",
-        "label": "Real-Time AI Inference"
-      },
-      {
-        "id": "urn:ngm:class:backpropagation",
-        "label": "Backpropagation"
       }
     ],
     "dependsOn": [
@@ -493,20 +483,20 @@
         "label": "Data Centre"
       },
       {
+        "id": "urn:ngm:class:compute-resources",
+        "label": "Compute Resource"
+      },
+      {
         "id": "urn:ngm:class:deep-learning",
         "label": "Deep Learning"
       },
       {
-        "id": "urn:ngm:class:gpu-compute",
-        "label": "GPU Compute"
+        "id": "urn:ngm:class:model-deployment",
+        "label": "Model Deployment"
       },
       {
-        "id": "urn:ngm:class:gradient-descent",
-        "label": "Gradient Descent"
-      },
-      {
-        "id": "urn:ngm:class:attention-mechanism",
-        "label": "Attention Mechanism"
+        "id": "urn:ngm:class:trained-model",
+        "label": "Trained Model"
       }
     ],
     "implements": [
@@ -531,8 +521,8 @@
         "label": "Stochastic Gradient Descent"
       },
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
         "id": "urn:ngm:class:reinforcement-learning",
@@ -569,12 +559,12 @@
         "label": "Rule-Based System"
       },
       {
-        "id": "urn:ngm:class:decision-tree",
-        "label": "Decision Tree"
+        "id": "urn:ngm:class:model-evaluation",
+        "label": "Model Evaluation"
       },
       {
-        "id": "urn:ngm:class:support-vector-machine",
-        "label": "Support Vector Machine"
+        "id": "urn:ngm:class:hardware-engineering",
+        "label": "Hardware Engineering"
       }
     ],
     "bridgesTo": [
@@ -599,26 +589,22 @@
         "label": "Cloud Computing"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
+      },
+      {
+        "id": "urn:ngm:class:spatial-ai",
+        "label": "Spatial AI"
       },
       {
         "id": "urn:ngm:class:edge-inference",
         "label": "Edge Inference Runtime"
-      },
-      {
-        "id": "urn:ngm:class:model-serving",
-        "label": "Model Serving Infrastructure"
       }
     ],
     "uses": [
       {
         "id": "urn:ngm:class:kv-cache",
         "label": "KV Cache"
-      },
-      {
-        "id": "urn:ngm:class:neural-network-quantisation",
-        "label": "Model Quantisation"
       },
       {
         "id": "urn:ngm:class:containerisation",
@@ -641,8 +627,12 @@
         "label": "AI Model Architecture"
       },
       {
-        "id": "urn:ngm:class:mixture-of-experts",
-        "label": "Mixture-of-Experts"
+        "id": "urn:ngm:class:hardware-acceleration",
+        "label": "Hardware Acceleration"
+      },
+      {
+        "id": "urn:ngm:class:inference-hardware",
+        "label": "Inference Hardware"
       }
     ],
     "supports": [
@@ -663,30 +653,30 @@
         "label": "AI Governance"
       },
       {
+        "id": "urn:ngm:class:model-monitoring",
+        "label": "Model Monitoring"
+      },
+      {
+        "id": "urn:ngm:class:model-serving",
+        "label": "Model Serving"
+      },
+      {
         "id": "urn:ngm:class:distributed-training",
         "label": "Distributed Training"
       },
       {
         "id": "urn:ngm:class:federated-learning",
         "label": "Federated Learning"
-      },
-      {
-        "id": "urn:ngm:class:mixed-precision-training",
-        "label": "Mixed Precision Training"
-      },
-      {
-        "id": "urn:ngm:class:decentralized-ai",
-        "label": "Decentralized AI"
       }
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:ieee",
-        "label": "IEEE (Institute of Electrical and Electronics Engineers)"
+        "id": "urn:ngm:class:iso-iec-22989-2022",
+        "label": "ISO/IEC 22989"
       },
       {
-        "id": "urn:ngm:class:iso-iec-22989-2022",
-        "label": "ISO/IEC 22989:2022"
+        "id": "urn:ngm:class:ieee",
+        "label": "IEEE (Institute of Electrical and Electronics Engineers)"
       },
       {
         "id": "urn:ngm:class:nist-ai-standards",
@@ -701,8 +691,8 @@
         "label": "IETF"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -761,8 +751,8 @@
         "label": "Model Registry"
       },
       {
-        "id": "urn:ngm:class:chain-of-thought",
-        "label": "Chain-of-Thought"
+        "id": "urn:ngm:class:batch-processing",
+        "label": "Batch Processing"
       }
     ]
   },
@@ -792,8 +782,8 @@
       "label": "Model Deployment"
     },
     {
-      "slug": "ai-inference",
-      "label": "AI Inference"
+      "slug": "inference",
+      "label": "Inference"
     },
     {
       "slug": "quantisation",
@@ -864,8 +854,8 @@
       "label": "AI Model"
     },
     {
-      "slug": "ai-model-development",
-      "label": "AI Model Development"
+      "slug": "ai-development",
+      "label": "AI Development"
     },
     {
       "slug": "retrieval-augmented-generation",
@@ -938,13 +928,160 @@
       "label": "Model Optimization"
     },
     {
-      "slug": "procedural-content-generation",
-      "label": "Procedural Content Generation"
+      "slug": "procedural-generation",
+      "label": "Procedural Generation"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1706.03762"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2309.06180"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2205.14135"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2407.08608"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2305.13245"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2403.02310"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2211.17192"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2302.01318"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2210.17323"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2306.00978"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2211.10438"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://onnxruntime.ai/docs/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://github.com/huggingface/text-generation-inference"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2312.07104"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://nvidia.github.io/TensorRT-LLM/release-notes.html"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://docs.vllm.ai/en/latest/"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://oripoin.me/posts/vllm-engine-anatomy/"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.yottalabs.ai/post/what-is-vllm-architecture-performance-and-why-teams-use-it-for-llm-inference"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2401.09670"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2311.18677"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://docs.nvidia.com/dynamo/v1.3.0/getting-started/introduction"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://developer.nvidia.com/blog/introducing-nvidia-dynamo-a-low-latency-distributed-inference-framework-for-scaling-reasoning-ai-models/"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://huggingface.co/blog/ggml-joins-hf"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://www.deeplearning.ai/the-batch/llama-cpp-makes-it-official"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://www.nvidia.com/en-us/data-center/h200/"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://mlcommons.org/2026/04/mlperf-inference-v6-0-results/"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://mlcommons.org/2026/03/mlperf-inference-gpt-oss/"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1609.02207"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2402.17764"
+    }
+  ]
 }

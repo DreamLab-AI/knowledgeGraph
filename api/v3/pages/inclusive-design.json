@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Inclusive design is a design methodology and philosophy that creates products, services, environments, and digital experiences to be usable by the widest possible range of people across diverse abilities, ages, languages, cultures, and contexts, without requiring specialised adaptations or separate versions for different user groups. It treats human diversity as a design resource rather than a problem to be accommodated, recognising that designing for people with disabilities, situational impairments, or non-standard use contexts typically produces solutions that benefit all users. The approach is distinct from universal design in emphasising process \u2014 including people with diverse characteristics as active co-designers throughout \u2014 rather than solely optimising for a single configuration serving all. Across digital, spatial, and AI-mediated systems, inclusive design establishes both participatory methods and measurable technical criteria that reduce systematic exclusion.",
+  "definition": "Inclusive design is a design methodology for products, services and digital experiences that aims to be usable by as wide a range of people as possible, across ability, age, language and circumstance. It treats human variation as a source of ideas rather than a problem to be accommodated, and it differs from universal design chiefly in making the participation of people at the margins, as co-designers throughout the process, central to the practice.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:design-thinking",
@@ -61,10 +61,6 @@
       {
         "id": "urn:ngm:class:assistive-technology",
         "label": "Assistive Technology"
-      },
-      {
-        "id": "urn:ngm:class:digital-technology-access-equity",
-        "label": "Digital Equity"
       }
     ],
     "dependsOn": [],
@@ -81,8 +77,8 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
+        "id": "urn:ngm:class:fairness",
+        "label": "Fairness"
       },
       {
         "id": "urn:ngm:class:algorithmic-bias",
@@ -126,10 +122,6 @@
         "label": "WAI-ARIA"
       },
       {
-        "id": "urn:ngm:class:wcag-2-2",
-        "label": "WCAG"
-      },
-      {
         "id": "urn:ngm:class:european-accessibility-act",
         "label": "European Accessibility Act"
       }
@@ -151,10 +143,6 @@
       {
         "id": "urn:ngm:class:disability-rights",
         "label": "Disability Rights"
-      },
-      {
-        "id": "urn:ngm:class:design-thinking",
-        "label": "Design Thinking"
       }
     ]
   },
@@ -430,5 +418,77 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://inclusive.microsoft.design/articles/inclusive-101-guidebook"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://idrc.ocadu.ca/collections/ideas/the-three-dimensions-of-inclusive-design-part-one/"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://design.ncsu.edu/research/center-for-universal-design/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://webaim.org/projects/million/"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://news.microsoft.com/stories/xbox-adaptive-controller/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://news.xbox.com/en-us/2018/09/04/gaming-gets-more-inclusive-with-the-launch-of-the-xbox-adaptive-controller/"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://www.w3.org/WAI/standards-guidelines/wcag/"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/91029.html"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://www.w3.org/WAI/standards-guidelines/wcag/wcag3-intro/"
+    },
+    {
+      "id": "10",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/EN/legal-content/summary/accessibility-of-products-and-services.html"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://accessible-eu-centre.ec.europa.eu/content-corner/news/european-accessibility-standard-en-301-549-has-been-updated-2026-09-07_en"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/guidance/accessibility-requirements-for-public-sector-websites-and-apps"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.federalregister.gov/documents/full_text/html/2026/04/20/2026-07663.html"
+    },
+    {
+      "id": "14",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/xaur/"
+    }
+  ]
 }

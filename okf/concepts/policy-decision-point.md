@@ -8,7 +8,7 @@ description: "A Policy Decision Point (PDP) is the logical component in an attri
 maturity: established
 quality: 0.8
 is-a:
-  - urn:ngm:class:access-control-system
+  - urn:ngm:class:access-control
 enables:
   - urn:ngm:class:zero-trust-architecture
   - urn:ngm:class:policy-framework
@@ -24,7 +24,7 @@ contrastsWith:
   - urn:ngm:class:network-perimeter-security
 bridgesTo:
   - urn:ngm:class:service-mesh
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
 uses:
   - urn:ngm:class:verifiable-credentials
   - urn:ngm:class:open-policy-agent
@@ -38,7 +38,6 @@ relatedTo:
   - urn:ngm:class:policy-enforcement-point
   - urn:ngm:class:policy-enforcement
   - urn:ngm:class:policy-engine
-  - urn:ngm:class:access-control
   - urn:ngm:class:policy-administration-point
   - urn:ngm:class:policy-information-point
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}

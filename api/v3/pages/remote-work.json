@@ -39,10 +39,6 @@
       {
         "id": "urn:ngm:class:communication-infrastructure",
         "label": "Digital Communication Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:communication-infrastructure",
-        "label": "Digital Communication Infrastructure"
       }
     ],
     "enables": [
@@ -98,16 +94,8 @@
         "label": "Zero-Trust Security"
       },
       {
-        "id": "urn:ngm:class:meeting-ai-assistant",
-        "label": "AI Meeting Assistant"
-      },
-      {
         "id": "urn:ngm:class:virtual-reality-workspace",
         "label": "Virtual Reality Workspace"
-      },
-      {
-        "id": "urn:ngm:class:zero-trust-architecture",
-        "label": "Zero-Trust Security"
       }
     ],
     "uses": [
@@ -222,8 +210,8 @@
         "label": "DevOps"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:programming-language",
@@ -282,12 +270,12 @@
         "label": "API Gateway"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:platform-engineering",
@@ -428,8 +416,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [

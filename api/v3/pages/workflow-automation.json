@@ -56,7 +56,7 @@
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:multi-agent-systems",
+        "id": "urn:ngm:class:multi-agent-system",
         "label": "Multi-Agent Systems"
       },
       {
@@ -66,10 +66,6 @@
       {
         "id": "urn:ngm:class:hyperautomation",
         "label": "Hyperautomation"
-      },
-      {
-        "id": "urn:ngm:class:intelligent-automation",
-        "label": "Intelligent Process Automation"
       },
       {
         "id": "urn:ngm:class:intelligent-automation",
@@ -153,10 +149,6 @@
       {
         "id": "urn:ngm:class:integration-platform-as-a-service",
         "label": "Integration Platform as a Service"
-      },
-      {
-        "id": "urn:ngm:class:low-code-platform",
-        "label": "Low-Code Platforms"
       },
       {
         "id": "urn:ngm:class:supply-chain",
@@ -301,12 +293,8 @@
   "wikilinks": [],
   "backlinks": [
     {
-      "slug": "a2-a-protocol",
-      "label": "A2A Protocol"
-    },
-    {
-      "slug": "ai-agents",
-      "label": "ai agents"
+      "slug": "ai-agent",
+      "label": "AI Agent"
     },
     {
       "slug": "adobe-firefly",
@@ -325,16 +313,20 @@
       "label": "Agent Orchestrator"
     },
     {
+      "slug": "agent",
+      "label": "Agent"
+    },
+    {
+      "slug": "agent2-agent-protocol",
+      "label": "Agent2Agent Protocol"
+    },
+    {
       "slug": "agentic-ai",
       "label": "agentic ai"
     },
     {
       "slug": "agentic-workflow",
       "label": "Agentic Workflow"
-    },
-    {
-      "slug": "agents",
-      "label": "Agents"
     },
     {
       "slug": "auto-gen",
@@ -425,8 +417,8 @@
       "label": "IDE Coding Agents"
     },
     {
-      "slug": "llm-application-frameworks",
-      "label": "LLM Application Frameworks"
+      "slug": "llm-application-framework",
+      "label": "LLM Application Framework"
     },
     {
       "slug": "model-control-protocols-like-mcp",
@@ -437,8 +429,16 @@
       "label": "Multi-Agent Orchestration Frameworks"
     },
     {
+      "slug": "onboarding",
+      "label": "Onboarding"
+    },
+    {
       "slug": "service-now",
       "label": "ServiceNow"
+    },
+    {
+      "slug": "shadow-it",
+      "label": "Shadow IT"
     },
     {
       "slug": "task-automation",

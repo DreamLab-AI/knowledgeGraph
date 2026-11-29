@@ -18,15 +18,15 @@ enables:
   - urn:ngm:class:security-monitoring
   - urn:ngm:class:threat-intelligence
 dependsOn:
-  - urn:ngm:class:domain-name-system
+  - urn:ngm:class:dns
 contrastsWith:
-  - urn:ngm:class:ocsp
+  - urn:ngm:class:online-certificate-status-protocol
 bridgesTo:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:supply-chain-security
 uses:
   - urn:ngm:class:cryptographic-hash-function
-  - urn:ngm:class:audit-log
+  - urn:ngm:class:audit-logging
   - urn:ngm:class:transport-layer-security
   - urn:ngm:class:merkle-tree
   - urn:ngm:class:digital-signature

@@ -4,7 +4,7 @@ type: Class
 title: ETSI_Domain_Virtual_Society
 resource: urn:ngm:class:etsi-domain-virtual-society
 domain: spatial-computing
-description: ETSI_Domain_Virtual_Society is a standardisation domain within the European Telecommunications Standards Institute (ETSI) that addresses the technical foundations and interoperability requirements of virtual society infrastructures, including metaverse ecosystems, Extended Reality (XR) environments, decentralised digital identity, virtual economies, and interoperable virtual worlds. It produces te
+description: "ETSI Domain: Virtual Society is the grouping under which the standards work of the European Telecommunications Standards Institute on virtual worlds, immersive media and their supporting identity, privacy and interoperability layers is collected. Its centre of gravity is the Industry Specification Group on the Augmented Reality Framework (ISG ARF), which publishes reference architectures and surve"
 maturity: established
 quality: 0
 is-a:
@@ -30,12 +30,12 @@ partOf:
   - urn:ngm:class:etsi-domain-taxonomy
 relatedTo:
   - urn:ngm:class:metaverse-platform
-  - urn:ngm:class:decentralized-identity-did
+  - urn:ngm:class:decentralised-identity
   - urn:ngm:class:nft
   - urn:ngm:class:digital-citizenship
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:21:15Z"}
 ---
 
 # ETSI_Domain_Virtual_Society
 
-ETSI_Domain_Virtual_Society is a standardisation domain within the European Telecommunications Standards Institute (ETSI) that addresses the technical foundations and interoperability requirements of virtual society infrastructures, including metaverse ecosystems, Extended Reality (XR) environments, decentralised digital identity, virtual economies, and interoperable virtual worlds. It produces technical reports and specifications that coordinate standardisation work across ETSI technical bodies, liaising with ISO/IEC, ITU-T, 3GPP, W3C, and the Metaverse Standards Forum to ensure coherent standards coverage. The domain spans immersive media, avatar portability, blockchain-based identity and ownership, privacy-preserving authentication, and the governance frameworks required for responsible virtual society deployment.
+ETSI Domain: Virtual Society is the grouping under which the standards work of the European Telecommunications Standards Institute on virtual worlds, immersive media and their supporting identity, privacy and interoperability layers is collected. Its centre of gravity is the Industry Specification Group on the Augmented Reality Framework (ISG ARF), which publishes reference architectures and surveys of the virtual-world standards landscape and coordinates with Khronos, W3C, ISO/IEC, ITU-T, 3GPP and the Metaverse Standards Forum.

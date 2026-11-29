@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Accountability (AI-0068) is the principle \u2014 codified under ontology reference identifier AI-0068 in structured AI ethics and governance frameworks \u2014 requiring that organisations developing, deploying, or operating AI systems must be able to demonstrate traceable, enforceable responsibility for the systems' decisions and impacts, provide redress mechanisms when harm occurs, maintain identifiable human oversight over automated processes, and document the entire lifecycle of AI systems through auditable artefacts. It grounds the ethical aspiration of accountability in specific technical and organisational obligations, distinguishing it from aspirational guidelines by imposing concrete requirements for AI audit trails, explainability outputs, model documentation, incident response procedures, and designated role assignments for liability.",
+  "definition": "Accountability in artificial intelligence is the principle that the organisations and people who develop, deploy and operate an AI system must be answerable for its decisions and effects. It is made concrete through traceable records, documented roles, human oversight, explanations, impact assessment, incident handling and routes for affected people to challenge outcomes and obtain redress. Identified in this vault as AI-0068, it links ethical principle to auditable obligations in law and standards.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:accountability",
@@ -70,10 +70,6 @@
       {
         "id": "urn:ngm:class:ai-impact-assessment",
         "label": "AI Impact Assessment"
-      },
-      {
-        "id": "urn:ngm:class:ai-model-card",
-        "label": "Model Card"
       },
       {
         "id": "urn:ngm:class:human-oversight",
@@ -192,7 +188,7 @@
         "label": "NIST AI Risk Management Framework"
       },
       {
-        "id": "urn:ngm:class:iso-iec-42001-2023",
+        "id": "urn:ngm:class:iso-iec-42001",
         "label": "ISO/IEC 42001:2023"
       },
       {
@@ -289,8 +285,8 @@
         "label": "EU AI Act"
       },
       {
-        "id": "urn:ngm:class:iso-iec-42001-2023",
-        "label": "ISO/IEC 42001:2023"
+        "id": "urn:ngm:class:iso-iec-42001",
+        "label": "ISO IEC 42001"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -308,18 +304,6 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
-      },
-      {
-        "id": "urn:ngm:class:responsible-ai",
-        "label": "Responsible AI"
-      },
-      {
-        "id": "urn:ngm:class:algorithmic-accountability",
-        "label": "Algorithmic Accountability"
-      },
-      {
         "id": "urn:ngm:class:fairness-ai",
         "label": "Fairness (AI)"
       },
@@ -330,10 +314,6 @@
       {
         "id": "urn:ngm:class:ai-governance-framework",
         "label": "AI Governance Framework"
-      },
-      {
-        "id": "urn:ngm:class:ai-ethics",
-        "label": "AI Ethics"
       },
       {
         "id": "urn:ngm:class:ai-risk-management",
@@ -355,14 +335,14 @@
   },
   "inferredSuperClasses": [
     {
+      "id": "urn:ngm:class:ai-governance-principle",
+      "label": "AI Governance Principle",
+      "slug": "ai-governance-principle"
+    },
+    {
       "id": "urn:ngm:class:ai-research-area",
       "label": "AI Research Area",
       "slug": "ai-research-area"
-    },
-    {
-      "id": "urn:ngm:class:aigovernanceprinciple",
-      "label": "AIGovernancePrinciple",
-      "slug": "aigovernanceprinciple"
     },
     {
       "id": "urn:ngm:class:artificial-intelligence",
@@ -390,11 +370,6 @@
       "slug": "regulatory-compliance"
     },
     {
-      "id": "urn:ngm:class:ai-governance-principle",
-      "label": "AI Governance Principle",
-      "slug": "ai-governance-principle"
-    },
-    {
       "id": "urn:ngm:class:cat-ai-infrastructure",
       "label": "AI Infrastructure (Artificial Intelligence)",
       "slug": "cat-ai-infrastructure"
@@ -416,10 +391,6 @@
         "label": "AI Ethics"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
-      },
-      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
       },
@@ -438,6 +409,10 @@
       {
         "id": "urn:ngm:class:algorithmic-accountability",
         "label": "Algorithmic Accountability"
+      },
+      {
+        "id": "urn:ngm:class:algorithmic-bias",
+        "label": "Algorithmic Bias"
       }
     ],
     "requires": [
@@ -492,10 +467,6 @@
         "label": "Accountability"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
-      },
-      {
         "id": "urn:ngm:class:ai-impact-assessment",
         "label": "AI Impact Assessment"
       },
@@ -506,6 +477,10 @@
       {
         "id": "urn:ngm:class:fairness",
         "label": "Fairness"
+      },
+      {
+        "id": "urn:ngm:class:public-sector-ai",
+        "label": "Public Sector AI"
       }
     ],
     "dependsOn": [
@@ -544,8 +519,8 @@
     ],
     "implements": [
       {
-        "id": "urn:ngm:class:aigovernanceprinciple",
-        "label": "AIGovernancePrinciple"
+        "id": "urn:ngm:class:ai-governance-principle",
+        "label": "Ai Governance Principle"
       },
       {
         "id": "urn:ngm:class:ethical-framework",
@@ -560,10 +535,6 @@
         "label": "Ethical AI"
       },
       {
-        "id": "urn:ngm:class:iso-iec-42001",
-        "label": "ISO IEC 42001"
-      },
-      {
         "id": "urn:ngm:class:accountability",
         "label": "Accountability"
       },
@@ -574,6 +545,10 @@
       {
         "id": "urn:ngm:class:policy-enforcement",
         "label": "Policy Enforcement"
+      },
+      {
+        "id": "urn:ngm:class:transparency",
+        "label": "Transparency"
       }
     ],
     "contrastsWith": [
@@ -586,8 +561,8 @@
         "label": "Algorithmic Bias"
       },
       {
-        "id": "urn:ngm:class:artificial-superintelligence-theory",
-        "label": "Artificial Superintelligence Theory"
+        "id": "urn:ngm:class:superintelligence",
+        "label": "Superintelligence"
       },
       {
         "id": "urn:ngm:class:surveillance-capitalism",
@@ -632,8 +607,8 @@
         "label": "Human Rights"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       }
     ],
     "uses": [
@@ -654,20 +629,20 @@
         "label": "Explainable AI"
       },
       {
-        "id": "urn:ngm:class:model-interpretability",
-        "label": "Model Interpretability"
-      },
-      {
-        "id": "urn:ngm:class:algorithmic-impact-assessment",
-        "label": "Algorithmic Impact Assessment"
+        "id": "urn:ngm:class:interpretability",
+        "label": "Interpretability"
       },
       {
         "id": "urn:ngm:class:value-sensitive-design",
         "label": "Value-Sensitive Design"
       },
       {
-        "id": "urn:ngm:class:interpretability",
-        "label": "Interpretability"
+        "id": "urn:ngm:class:model-evaluation",
+        "label": "Model Evaluation"
+      },
+      {
+        "id": "urn:ngm:class:red-teaming",
+        "label": "Red Teaming"
       }
     ],
     "supports": [
@@ -718,10 +693,6 @@
         "label": "IEEE P2863"
       },
       {
-        "id": "urn:ngm:class:iso-iec-42001",
-        "label": "ISO/IEC 42001"
-      },
-      {
         "id": "urn:ngm:class:ai-policy",
         "label": "AI Regulatory Policy"
       },
@@ -736,6 +707,10 @@
       {
         "id": "urn:ngm:class:itil",
         "label": "ITIL"
+      },
+      {
+        "id": "urn:ngm:class:togaf",
+        "label": "TOGAF"
       }
     ],
     "partOf": [
@@ -746,10 +721,6 @@
       {
         "id": "urn:ngm:class:ai-governance-and-ethics",
         "label": "AI Governance and Ethics"
-      },
-      {
-        "id": "urn:ngm:class:aiethicsdomain",
-        "label": "AIEthicsDomain"
       },
       {
         "id": "urn:ngm:class:responsible-ai",
@@ -774,24 +745,24 @@
         "label": "Accountability"
       },
       {
-        "id": "urn:ngm:class:ai-transparency-framework",
-        "label": "Ai Transparency Framework"
+        "id": "urn:ngm:class:transparency",
+        "label": "Transparency"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
+        "id": "urn:ngm:class:ai-governance",
+        "label": "AI Governance"
       },
       {
         "id": "urn:ngm:class:data-protection",
         "label": "Data Protection"
       },
       {
-        "id": "urn:ngm:class:gdpr",
-        "label": "GDPR"
+        "id": "urn:ngm:class:fairness",
+        "label": "Fairness"
       },
       {
-        "id": "urn:ngm:class:risk-based-regulation",
-        "label": "Risk-Based Regulation"
+        "id": "urn:ngm:class:gdpr",
+        "label": "GDPR"
       }
     ]
   },
@@ -889,8 +860,8 @@
       "label": "Incident Response"
     },
     {
-      "slug": "iso-iec-42001-2023",
-      "label": "ISO/IEC 42001:2023"
+      "slug": "iso-iec-42001",
+      "label": "ISO IEC 42001"
     },
     {
       "slug": "iso-iec-42005",
@@ -961,10 +932,6 @@
       "label": "GovernanceFramework"
     },
     {
-      "slug": "regulatory-compliance",
-      "label": "RegulatoryCompliance"
-    },
-    {
       "slug": "trust-and-governance-domain",
       "label": "TrustAndGovernanceDomain"
     }
@@ -983,5 +950,142 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1111/j.1468-0386.2007.00378.x"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/2844110"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1038/s42256-019-0088-2"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0449"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1810.03993"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1803.09010"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1705.07874"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1602.04938"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2001.00973"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://ainowinstitute.org/publications/algorithmic-impact-assessments-report-2"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2102.04201"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/3351095.3372833"
+    },
+    {
+      "id": "14",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    },
+    {
+      "id": "15",
+      "rel": "standard",
+      "resource": "https://doi.org/10.6028/NIST.AI.100-1"
+    },
+    {
+      "id": "16",
+      "rel": "standard",
+      "resource": "https://doi.org/10.6028/NIST.AI.600-1"
+    },
+    {
+      "id": "17",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/81230.html"
+    },
+    {
+      "id": "18",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/44545.html"
+    },
+    {
+      "id": "19",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/44546.html"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/news/ai-omnibus-enters-force"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.europarl.europa.eu/legislative-train/spotlight-Simplification%202024-2029/file-digital-omnibus-on-ai"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/enforcement-ai-act"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/guidelines-gpai-providers"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://www.europarl.europa.eu/legislative-train/theme-legal-affairs-juri/file-ai-liability-directive"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://www.whitehouse.gov/presidential-actions/2025/01/initial-rescissions-of-harmful-executive-orders-and-actions/"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/publications/algorithmic-transparency-recording-standard-mandatory-scope-and-exemptions-policy"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/organisations/ai-security-institute"
+    }
+  ]
 }

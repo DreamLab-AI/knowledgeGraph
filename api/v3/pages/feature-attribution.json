@@ -9,21 +9,21 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A family of explainable AI techniques that assign a contribution score to each input feature, indicating how much it influenced a model's particular prediction.",
+  "definition": "Feature attribution is a family of post hoc methods in [[Explainable AI]] that assign each input feature of a trained model a signed score for its contribution to one particular prediction, measured against a baseline or reference. Methods rely on gradients, input perturbation, surrogate models or cooperative game theory. The scores describe the model's behaviour on a single instance; they do not by themselves establish causal effects in the world.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:explainable-ai",
       "label": "Explainable AI"
     },
     {
-      "id": "urn:ngm:class:model-interpretability",
-      "label": "Model Interpretability"
+      "id": "urn:ngm:class:interpretability",
+      "label": "Interpretability"
     }
   ],
   "entityType": "Class",
@@ -86,10 +86,6 @@
       {
         "id": "urn:ngm:class:interpretability",
         "label": "Interpretability"
-      },
-      {
-        "id": "urn:ngm:class:model-interpretability",
-        "label": "Model Interpretability"
       },
       {
         "id": "urn:ngm:class:mechanistic-interpretability",
@@ -285,20 +281,20 @@
         "label": "Global Explanation"
       },
       {
+        "id": "urn:ngm:class:global-interpretability",
+        "label": "Global Interpretability"
+      },
+      {
         "id": "urn:ngm:class:local-explanation",
         "label": "Local Explanation"
       },
       {
-        "id": "urn:ngm:class:surrogate-model",
-        "label": "Surrogate Model"
+        "id": "urn:ngm:class:local-interpretability",
+        "label": "Local Interpretability"
       },
       {
-        "id": "urn:ngm:class:ai-alignment",
-        "label": "AI Alignment"
-      },
-      {
-        "id": "urn:ngm:class:ai-ethics",
-        "label": "AI Ethics"
+        "id": "urn:ngm:class:mechanistic-interpretability",
+        "label": "Mechanistic Interpretability"
       }
     ],
     "requires": [
@@ -307,12 +303,20 @@
         "label": "Algorithmic Transparency"
       },
       {
-        "id": "urn:ngm:class:model-interpretability",
-        "label": "Model Interpretability"
+        "id": "urn:ngm:class:interpretability",
+        "label": "Interpretability"
+      },
+      {
+        "id": "urn:ngm:class:feature-engineering",
+        "label": "Feature Engineering"
       },
       {
         "id": "urn:ngm:class:predictive-model",
         "label": "Predictive Model"
+      },
+      {
+        "id": "urn:ngm:class:transparency",
+        "label": "Transparency"
       },
       {
         "id": "urn:ngm:class:computational-infrastructure",
@@ -345,22 +349,26 @@
         "label": "Algorithmic Accountability"
       },
       {
-        "id": "urn:ngm:class:autonomous-system",
-        "label": "Autonomous System"
+        "id": "urn:ngm:class:debugging",
+        "label": "Debugging"
       },
       {
-        "id": "urn:ngm:class:decision-support",
-        "label": "Decision Support"
+        "id": "urn:ngm:class:human-oversight",
+        "label": "Human Oversight"
       },
       {
-        "id": "urn:ngm:class:intelligent-automation",
-        "label": "Intelligent Automation"
+        "id": "urn:ngm:class:model-validation",
+        "label": "Model Validation"
       }
     ],
     "dependsOn": [
       {
         "id": "urn:ngm:class:machine-learning",
         "label": "Machine Learning"
+      },
+      {
+        "id": "urn:ngm:class:model-complexity",
+        "label": "Model Complexity"
       }
     ],
     "implements": [
@@ -374,6 +382,10 @@
       }
     ],
     "contrastsWith": [
+      {
+        "id": "urn:ngm:class:explainability",
+        "label": "Explainability"
+      },
       {
         "id": "urn:ngm:class:model-complexity",
         "label": "Model Complexity"
@@ -397,20 +409,20 @@
         "label": "Medical Decision Support"
       },
       {
+        "id": "urn:ngm:class:governance",
+        "label": "Governance"
+      },
+      {
+        "id": "urn:ngm:class:human-computer-interaction",
+        "label": "Human Computer Interaction"
+      },
+      {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
       },
       {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
-      },
-      {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
-      },
-      {
-        "id": "urn:ngm:class:telecollaboration",
-        "label": "Telecollaboration"
       }
     ],
     "uses": [
@@ -419,8 +431,16 @@
         "label": "Causal Inference"
       },
       {
+        "id": "urn:ngm:class:decision-tree",
+        "label": "Decision Tree"
+      },
+      {
         "id": "urn:ngm:class:lime",
         "label": "LIME"
+      },
+      {
+        "id": "urn:ngm:class:sparse-autoencoders",
+        "label": "Sparse Autoencoder"
       }
     ],
     "supports": [
@@ -431,6 +451,10 @@
       {
         "id": "urn:ngm:class:ai-safety",
         "label": "AI Safety"
+      },
+      {
+        "id": "urn:ngm:class:accountability",
+        "label": "Accountability"
       },
       {
         "id": "urn:ngm:class:algorithmic-bias",
@@ -449,6 +473,10 @@
       {
         "id": "urn:ngm:class:trustworthy-ai",
         "label": "Trustworthy AI"
+      },
+      {
+        "id": "urn:ngm:class:ai-trustworthiness",
+        "label": "AI Trustworthiness"
       }
     ],
     "relatedTo": [
@@ -459,6 +487,10 @@
       {
         "id": "urn:ngm:class:causal-inference",
         "label": "Causal Inference"
+      },
+      {
+        "id": "urn:ngm:class:explainable-ai",
+        "label": "Explainable AI"
       },
       {
         "id": "urn:ngm:class:uncertainty-quantification",
@@ -473,16 +505,12 @@
         "label": "AI Governance Framework"
       },
       {
-        "id": "urn:ngm:class:ai-transparency-framework",
-        "label": "Ai Transparency Framework"
+        "id": "urn:ngm:class:transparency",
+        "label": "Transparency"
       },
       {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
-      },
-      {
-        "id": "urn:ngm:class:ai-technique",
-        "label": "AI Technique"
       }
     ]
   },
@@ -528,10 +556,6 @@
       "label": "Mechanistic Interpretability"
     },
     {
-      "slug": "model-interpretability",
-      "label": "Model Interpretability"
-    },
-    {
       "slug": "feature-engineering",
       "label": "Feature Engineering"
     },
@@ -558,8 +582,16 @@
   ],
   "backlinks": [
     {
+      "slug": "attribution",
+      "label": "Attribution"
+    },
+    {
       "slug": "feature-importance",
       "label": "Feature Importance"
+    },
+    {
+      "slug": "ieee-p2976-xai",
+      "label": "IEEE P2976 (XAI)"
     },
     {
       "slug": "integrated-gradients",
@@ -570,17 +602,187 @@
       "label": "Local Explanation"
     },
     {
+      "slug": "opaque-ai",
+      "label": "Opaque AI"
+    },
+    {
       "slug": "post-hoc-explanation",
       "label": "Post Hoc Explanation"
     },
     {
       "slug": "shap",
       "label": "SHAP"
+    },
+    {
+      "slug": "source-attribution",
+      "label": "Source Attribution"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://jmlr.org/papers/v11/baehrens10a.html"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1312.6034"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1602.04938"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1704.02685"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1703.01365"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1705.07874"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1706.03825"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1610.02391"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1905.04610"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1908.08474"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1910.13413"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2011.14878"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2006.16234"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1810.03292"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1806.10758"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1901.09392"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1902.02041"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1911.02508"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1902.10186"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1908.04626"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://transformer-circuits.pub/2021/framework/index.html"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://transformer-circuits.pub/2023/monosemantic-features/index.html"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2304.14997"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2009.07896"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://pypi.org/project/shap/"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://pypi.org/project/captum/"
+    },
+    {
+      "id": "27",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "28",
+      "rel": "standard",
+      "resource": "https://www.consilium.europa.eu/en/press/press-releases/2026/06/29/artificial-intelligence-council-gives-final-green-light-to-simplify-and-streamline-rules/"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2510.06165"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1910.10045"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2603.05093"
+    },
+    {
+      "id": "32",
+      "rel": "reference",
+      "resource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12680242/"
+    }
+  ]
 }

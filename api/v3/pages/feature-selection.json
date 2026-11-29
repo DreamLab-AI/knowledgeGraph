@@ -78,19 +78,11 @@
       {
         "id": "urn:ngm:class:classification",
         "label": "Classification"
-      },
-      {
-        "id": "urn:ngm:class:machine-learning-discipline-model",
-        "label": "Machine Learning Model"
       }
     ],
     "standardizedBy": [],
     "partOf": [],
     "relatedTo": [
-      {
-        "id": "urn:ngm:class:feature-engineering",
-        "label": "Feature Engineering"
-      },
       {
         "id": "urn:ngm:class:regularisation",
         "label": "Regularisation"
@@ -275,6 +267,10 @@
         "label": "Deep Learning"
       },
       {
+        "id": "urn:ngm:class:generalisation",
+        "label": "Generalisation"
+      },
+      {
         "id": "urn:ngm:class:model-accuracy",
         "label": "Model Accuracy"
       },
@@ -285,10 +281,6 @@
       {
         "id": "urn:ngm:class:reinforcement-learning",
         "label": "Reinforcement Learning"
-      },
-      {
-        "id": "urn:ngm:class:supervised-learning",
-        "label": "Supervised Learning"
       }
     ],
     "dependsOn": [
@@ -483,16 +475,16 @@
         "label": "Natural Language Processing"
       },
       {
+        "id": "urn:ngm:class:recommendation-system",
+        "label": "Recommendation System"
+      },
+      {
         "id": "urn:ngm:class:time-series-analysis",
         "label": "Time Series Analysis"
       },
       {
         "id": "urn:ngm:class:audit-trail",
         "label": "Audit Trail"
-      },
-      {
-        "id": "urn:ngm:class:a-b-testing",
-        "label": "A-B Testing"
       }
     ],
     "standardizedBy": [
@@ -517,8 +509,8 @@
         "label": "GDPR"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -599,6 +591,10 @@
     {
       "slug": "feature-importance",
       "label": "Feature Importance"
+    },
+    {
+      "slug": "feature-representation",
+      "label": "Feature Representation"
     },
     {
       "slug": "machine-learning-model",

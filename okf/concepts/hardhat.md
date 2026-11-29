@@ -16,7 +16,6 @@ hasPart:
 requires:
   - urn:ngm:class:node-js
   - urn:ngm:class:compiler
-  - urn:ngm:class:compiler
 enables:
   - urn:ngm:class:smart-contract
   - urn:ngm:class:smart-contract-deployment
@@ -24,7 +23,7 @@ enables:
   - urn:ngm:class:contract-verification
 dependsOn:
   - urn:ngm:class:ethereum
-  - urn:ngm:class:evm
+  - urn:ngm:class:ethereum-smart-contract-platform-virtual-machine
   - urn:ngm:class:ethereum-smart-contract-platform-virtual-machine
 contrastsWith:
   - urn:ngm:class:truffle

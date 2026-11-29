@@ -567,8 +567,8 @@
         "label": "NIST AI Risk Management Framework"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:aistats",
@@ -643,8 +643,8 @@
   "wikilinks": [],
   "backlinks": [
     {
-      "slug": "ai-model-development",
-      "label": "AI Model Development"
+      "slug": "ai-development",
+      "label": "AI Development"
     },
     {
       "slug": "adam-optimiser",
@@ -669,6 +669,14 @@
     {
       "slug": "combinatorial-optimisation",
       "label": "Combinatorial Optimisation"
+    },
+    {
+      "slug": "laplace-approximation",
+      "label": "Laplace Approximation"
+    },
+    {
+      "slug": "marginal-likelihood",
+      "label": "Marginal Likelihood"
     },
     {
       "slug": "model-optimisation-and-performance",

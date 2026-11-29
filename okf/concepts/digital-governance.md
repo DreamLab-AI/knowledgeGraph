@@ -30,7 +30,6 @@ implements:
   - urn:ngm:class:gdpr
   - urn:ngm:class:eu-ai-act
   - urn:ngm:class:digital-services-act
-  - urn:ngm:class:eu-ai-act
 contrastsWith:
   - urn:ngm:class:deregulation
   - urn:ngm:class:techno-solutionism
@@ -38,7 +37,7 @@ bridgesTo:
   - urn:ngm:class:blockchain
   - urn:ngm:class:decentralised-autonomous-organisation
   - urn:ngm:class:ai-governance-and-ethics
-  - urn:ngm:class:smart-contracts
+  - urn:ngm:class:smart-contract
 standardizedBy:
   - urn:ngm:class:itu
   - urn:ngm:class:ietf

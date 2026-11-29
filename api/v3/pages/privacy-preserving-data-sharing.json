@@ -32,8 +32,8 @@
         "label": "Differential Privacy"
       },
       {
-        "id": "urn:ngm:class:secure-multi-party-computation",
-        "label": "Secure Multi-Party Computation"
+        "id": "urn:ngm:class:multi-party-computation",
+        "label": "Multi-Party Computation"
       },
       {
         "id": "urn:ngm:class:homomorphic-encryption",
@@ -50,17 +50,17 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:cryptographic-protocols",
-        "label": "Cryptographic Protocols"
+        "id": "urn:ngm:class:cryptographic-protocol",
+        "label": "Cryptographic Protocol"
       },
       {
-        "id": "urn:ngm:class:trust-models",
-        "label": "Trust Models"
+        "id": "urn:ngm:class:trust-model",
+        "label": "Trust Model"
       }
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:distributed-ai-training",
+        "id": "urn:ngm:class:distributed-training",
         "label": "Cross-Organisational AI Training"
       },
       {
@@ -70,10 +70,6 @@
       {
         "id": "urn:ngm:class:data-clean-rooms",
         "label": "Data Clean Rooms"
-      },
-      {
-        "id": "urn:ngm:class:distributed-ai-training",
-        "label": "Cross-Organisational AI Training"
       }
     ],
     "dependsOn": [
@@ -82,12 +78,8 @@
         "label": "Zero-Knowledge Proofs"
       },
       {
-        "id": "urn:ngm:class:trusted-execution-environments",
-        "label": "Trusted Execution Environments"
-      },
-      {
-        "id": "urn:ngm:class:zero-knowledge-proof",
-        "label": "Zero-Knowledge Proofs"
+        "id": "urn:ngm:class:trusted-execution-environment",
+        "label": "Trusted Execution Environment"
       }
     ],
     "implements": [
@@ -108,17 +100,9 @@
       {
         "id": "urn:ngm:class:data-masking",
         "label": "Data Masking"
-      },
-      {
-        "id": "urn:ngm:class:anonymisation",
-        "label": "Data Anonymisation"
       }
     ],
     "bridgesTo": [
-      {
-        "id": "urn:ngm:class:federated-learning",
-        "label": "Federated Machine Learning"
-      },
       {
         "id": "urn:ngm:class:federated-learning",
         "label": "Federated Machine Learning"
@@ -357,6 +341,10 @@
       {
         "id": "urn:ngm:class:interoperability",
         "label": "Interoperability"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -399,8 +387,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [

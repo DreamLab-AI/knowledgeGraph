@@ -4,7 +4,7 @@ type: Class
 title: Euclidean Distance
 resource: urn:ngm:class:euclidean-distance
 domain: machine-learning
-description: Euclidean distance is the straight-line distance between two points in Euclidean space, computed as the square root of the sum of squared differences across all coordinate dimensions. It is the most widely used distance metric in geometry, statistics, and machine learning, serving as the default measure of dissimilarity in clustering algorithms, nearest-neighbour search, and dimensionality reducti
+description: Euclidean distance is the length of the straight line segment joining two points in Euclidean space, computed as the square root of the sum of the squared differences between their coordinates. It is the ordinary geometric notion of distance generalised to any number of dimensions, the p = 2 member of the Minkowski family of metrics, and the default dissimilarity measure in clustering, nearest-nei
 maturity: mature
 quality: 0.88
 is-a:
@@ -39,6 +39,7 @@ implements:
   - urn:ngm:class:minkowski-distance
   - urn:ngm:class:metric-space
   - urn:ngm:class:similarity-function
+  - urn:ngm:class:proximity-search
 contrastsWith:
   - urn:ngm:class:cosine-similarity
   - urn:ngm:class:manhattan-distance
@@ -61,7 +62,7 @@ supports:
   - urn:ngm:class:dimensionality-reduction
   - urn:ngm:class:faiss
   - urn:ngm:class:hnsw-index
-  - urn:ngm:class:approximate-nearest-neighbor
+  - urn:ngm:class:nearest-neighbor-search
 standardizedBy:
   - urn:ngm:class:ann-benchmarks
   - urn:ngm:class:faiss
@@ -78,9 +79,9 @@ relatedTo:
   - urn:ngm:class:gaussian-mixture-model
   - urn:ngm:class:representation-learning
   - urn:ngm:class:metric-learning
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T01:00:00Z"}
 ---
 
 # Euclidean Distance
 
-Euclidean distance is the straight-line distance between two points in Euclidean space, computed as the square root of the sum of squared differences across all coordinate dimensions. It is the most widely used distance metric in geometry, statistics, and machine learning, serving as the default measure of dissimilarity in clustering algorithms, nearest-neighbour search, and dimensionality reduction methods. As a special case of the Minkowski distance (p=2), it satisfies the metric axioms of non-negativity, symmetry, and the triangle inequality.
+Euclidean distance is the length of the straight line segment joining two points in Euclidean space, computed as the square root of the sum of the squared differences between their coordinates. It is the ordinary geometric notion of distance generalised to any number of dimensions, the p = 2 member of the Minkowski family of metrics, and the default dissimilarity measure in clustering, nearest-neighbour search and many other machine learning methods.

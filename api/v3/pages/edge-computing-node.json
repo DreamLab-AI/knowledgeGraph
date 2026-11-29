@@ -82,14 +82,6 @@
       {
         "id": "urn:ngm:class:real-time-analytics",
         "label": "Real-Time Analytics"
-      },
-      {
-        "id": "urn:ngm:class:low-latency-computing",
-        "label": "Low Latency Processing"
-      },
-      {
-        "id": "urn:ngm:class:data-processing",
-        "label": "Local Data Processing"
       }
     ],
     "dependsOn": [],
@@ -232,8 +224,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       }
     ],
     "contrastsWith": [
@@ -379,8 +371,8 @@
       "label": "Cooling System"
     },
     {
-      "slug": "etsi-arf-010",
-      "label": "ETSI ARF 010"
+      "slug": "etsi-gr-arf-010",
+      "label": "ETSI GR ARF 010"
     },
     {
       "slug": "gpu",
@@ -471,6 +463,10 @@
     {
       "slug": "edge-network",
       "label": "Edge Network"
+    },
+    {
+      "slug": "processor",
+      "label": "Processor"
     }
   ],
   "reviewBinding": {

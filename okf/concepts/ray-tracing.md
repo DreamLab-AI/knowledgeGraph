@@ -4,7 +4,7 @@ type: Class
 title: Ray Tracing
 resource: urn:ngm:class:ray-tracing
 domain: spatial-computing
-description: Ray Tracing is a physically-based light-transport simulation technique in computer graphics that generates images by casting rays from a virtual camera through each image-plane pixel into a three-dimensional scene, recursively computing colour values by evaluating ray-geometry intersections, surf...
+description: Ray Tracing is a rendering technique in computer graphics that works out the colour of each pixel by following rays from a virtual camera into a three-dimensional scene, finding the surfaces they hit and spawning further rays for shadows, reflection and refraction. Introduced in its recursive form by Turner Whitted in 1980 and given a physical basis by Kajiya's rendering equation, it is accelerate
 maturity: established
 quality: 0.52
 is-a:
@@ -42,7 +42,7 @@ enables:
   - urn:ngm:class:subsurface-scattering
   - urn:ngm:class:global-illumination
   - urn:ngm:class:photorealistic-rendering
-  - urn:ngm:class:reflections
+  - urn:ngm:class:reflection
   - urn:ngm:class:real-time-path-tracing
   - urn:ngm:class:participating-media-rendering
 dependsOn:
@@ -62,7 +62,6 @@ implements:
   - urn:ngm:class:metropolis-light-transport
   - urn:ngm:class:restir
   - urn:ngm:class:whitted-ray-tracing
-  - urn:ngm:class:importance-sampling
 contrastsWith:
   - urn:ngm:class:rasterization
   - urn:ngm:class:screen-space-reflections
@@ -82,8 +81,8 @@ uses:
   - urn:ngm:class:russian-roulette-termination
   - urn:ngm:class:reservoir-based-resampling
   - urn:ngm:class:neural-denoising
-  - urn:ngm:class:ai-upscaling-and-super-resolution
   - urn:ngm:class:spatiotemporal-filtering
+  - urn:ngm:class:bounding-volume-hierarchy
 supports:
   - urn:ngm:class:architectural-visualisation
   - urn:ngm:class:film-vfx
@@ -95,7 +94,6 @@ supports:
   - urn:ngm:class:product-visualisation
 standardizedBy:
   - urn:ngm:class:vulkan
-  - urn:ngm:class:vulkan
   - urn:ngm:class:directx-raytracing
   - urn:ngm:class:pbrt-standard
   - urn:ngm:class:openrl
@@ -105,13 +103,12 @@ relatedTo:
   - urn:ngm:class:dlss
   - urn:ngm:class:lumen
   - urn:ngm:class:vulkan
-  - urn:ngm:class:neural-radiance-fields
-  - urn:ngm:class:physically-based-rendering
+  - urn:ngm:class:neural-radiance-field
   - urn:ngm:class:directx
   - urn:ngm:class:optix
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Ray Tracing
 
-Ray Tracing is a physically-based light-transport simulation technique in computer graphics that generates images by casting rays from a virtual camera through each image-plane pixel into a three-dimensional scene, recursively computing colour values by evaluating ray-geometry intersections, surf...
+Ray Tracing is a rendering technique in computer graphics that works out the colour of each pixel by following rays from a virtual camera into a three-dimensional scene, finding the surfaces they hit and spawning further rays for shadows, reflection and refraction. Introduced in its recursive form by Turner Whitted in 1980 and given a physical basis by Kajiya's rendering equation, it is accelerated by bounding volume hierarchies and, since 2018, by dedicated GPU hardware exposed through DirectX Raytracing and Vulkan ray tracing extensions.

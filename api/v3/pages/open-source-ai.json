@@ -42,10 +42,6 @@
       {
         "id": "urn:ngm:class:benchmark-evaluation",
         "label": "Evaluation Benchmark"
-      },
-      {
-        "id": "urn:ngm:class:benchmark-evaluation",
-        "label": "Evaluation Benchmark"
       }
     ],
     "requires": [
@@ -68,7 +64,7 @@
         "label": "Red Teaming"
       },
       {
-        "id": "urn:ngm:class:neural-network-quantisation",
+        "id": "urn:ngm:class:quantisation",
         "label": "Model Quantisation"
       },
       {
@@ -78,10 +74,6 @@
       {
         "id": "urn:ngm:class:edge-ai",
         "label": "Edge AI"
-      },
-      {
-        "id": "urn:ngm:class:neural-network-quantisation",
-        "label": "Model Quantisation"
       }
     ],
     "dependsOn": [
@@ -128,10 +120,6 @@
       {
         "id": "urn:ngm:class:reproducibility",
         "label": "Scientific Reproducibility"
-      },
-      {
-        "id": "urn:ngm:class:reproducibility",
-        "label": "Scientific Reproducibility"
       }
     ],
     "standardizedBy": [
@@ -142,10 +130,6 @@
       {
         "id": "urn:ngm:class:osi-open-source-ai-definition",
         "label": "OSI Open Source AI Definition"
-      },
-      {
-        "id": "urn:ngm:class:eu-ai-act",
-        "label": "EU AI Act"
       }
     ],
     "partOf": [
@@ -160,16 +144,24 @@
         "label": "Model Hub"
       },
       {
-        "id": "urn:ngm:class:hugging-face-model-hub",
-        "label": "Model Hub"
-      },
-      {
         "id": "urn:ngm:class:community-fine-tuning",
         "label": "Community Fine-Tuning"
       },
       {
         "id": "urn:ngm:class:dual-use-risk",
         "label": "Dual-Use Risk"
+      },
+      {
+        "id": "urn:ngm:class:large-language-model",
+        "label": "Large Language Model"
+      },
+      {
+        "id": "urn:ngm:class:open-claude",
+        "label": "Open Claude"
+      },
+      {
+        "id": "urn:ngm:class:meta-llama-model-family",
+        "label": "Meta Llama Model Family"
       }
     ]
   },
@@ -237,8 +229,8 @@
         "label": "DevOps"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:programming-language",
@@ -301,12 +293,12 @@
         "label": "API Gateway"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:platform-engineering",
@@ -465,8 +457,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -565,6 +557,10 @@
     {
       "slug": "proprietary-ai-video",
       "label": "Proprietary AI Video"
+    },
+    {
+      "slug": "proprietary-ai",
+      "label": "Proprietary AI"
     },
     {
       "slug": "proprietary-image-generation",

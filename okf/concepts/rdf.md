@@ -17,12 +17,12 @@ hasPart:
 requires:
   - urn:ngm:class:iri
   - urn:ngm:class:namespace
+  - urn:ngm:class:world-wide-web-consortium
 enables:
   - urn:ngm:class:semantic-web
   - urn:ngm:class:linked-data
   - urn:ngm:class:knowledge-graph
   - urn:ngm:class:federated-query
-  - urn:ngm:class:semantic-web
   - urn:ngm:class:ontological-reasoning
 implements:
   - urn:ngm:class:web-standard
@@ -38,7 +38,6 @@ uses:
   - urn:ngm:class:turtle
   - urn:ngm:class:json-data-interchange-format-ld
   - urn:ngm:class:sparql
-  - urn:ngm:class:rdfs
 supports:
   - urn:ngm:class:owl
   - urn:ngm:class:shacl
@@ -49,6 +48,7 @@ relatedTo:
   - urn:ngm:class:ontology
   - urn:ngm:class:schema-org
   - urn:ngm:class:provenance
+  - urn:ngm:class:technical-standard
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

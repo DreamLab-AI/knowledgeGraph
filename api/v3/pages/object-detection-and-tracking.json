@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Object Detection and Tracking combines spatial object localisation with temporal tracking to identify, classify, and follow objects across video frames or sensor streams.",
+  "definition": "Object detection and tracking is the computer-vision task of locating objects of interest in each frame of a video or sensor stream, classifying them, and linking the detections over time so that each physical object keeps a persistent identity. A detector supplies per-frame bounding boxes or masks; a tracker associates them across frames, predicts motion and recovers objects through occlusion. It underpins autonomous navigation, surveillance, robotics and video annotation.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:sc-interaction",
@@ -192,8 +192,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       }
     ],
     "contrastsWith": [
@@ -375,10 +375,87 @@
       "label": "WebDev and Consumer Tooling"
     }
   ],
-  "backlinks": [],
+  "backlinks": [
+    {
+      "slug": "tracking",
+      "label": "Tracking"
+    }
+  ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1506.01497"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1506.02640"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://docs.ultralytics.com/models"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2005.12872"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2606.03748"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1602.00763"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1703.07402"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2110.06864"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://docs.ultralytics.com/modes/track"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2304.02643"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2408.00714"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2511.16719"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2307.01197"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2312.13789"
+    }
+  ]
 }

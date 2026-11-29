@@ -24,7 +24,7 @@ supports:
   - urn:ngm:class:investor-protection
   - urn:ngm:class:regulatory-compliance
 relatedTo:
-  - urn:ngm:class:cryptocurrency-regulation
+  - urn:ngm:class:crypto-regulation
   - urn:ngm:class:digital-asset
   - urn:ngm:class:stablecoin
   - urn:ngm:class:crypto-asset

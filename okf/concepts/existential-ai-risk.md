@@ -3,8 +3,8 @@ okf_version: "0.2"
 type: Class
 title: Existential AI Risk
 resource: urn:ngm:class:existential-ai-risk
-domain: ai
-description: Existential AI risk is the class of scenarios in which advanced artificial intelligence systems could cause human extinction or permanently and drastically curtail humanity's long-term potential, in ways that are irreversible at civilisational scale. These risks arise from misalignment between AI objectives and human values, from insufficient human oversight of increasingly capable systems, or fro
+domain: artificial-intelligence
+description: "Existential AI risk is the possibility that advanced artificial intelligence could cause human extinction or permanently and drastically curtail humanity's long-term potential. The concern covers misaligned goals in highly capable systems, loss of human control over autonomous agents, deliberate misuse such as biological or cyber attack, and competitive dynamics that erode safety. It differs from "
 maturity: established
 quality: 0.74
 is-a:
@@ -49,7 +49,7 @@ contrastsWith:
   - urn:ngm:class:near-term-ai-harm
   - urn:ngm:class:ai-misuse-risk
   - urn:ngm:class:algorithmic-discrimination
-  - urn:ngm:class:ai-fairness
+  - urn:ngm:class:fairness
 bridgesTo:
   - urn:ngm:class:biosecurity
   - urn:ngm:class:nuclear-risk
@@ -81,16 +81,15 @@ relatedTo:
   - urn:ngm:class:superintelligence
   - urn:ngm:class:reward-hacking
   - urn:ngm:class:mesa-optimisation
-  - urn:ngm:class:value-alignment
   - urn:ngm:class:power-seeking-behaviour
   - urn:ngm:class:ai-control-problem
   - urn:ngm:class:scalable-oversight
   - urn:ngm:class:deceptive-alignment
   - urn:ngm:class:ai-safety-institute
   - urn:ngm:class:bletchley-declaration
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:59:51Z"}
 ---
 
 # Existential AI Risk
 
-Existential AI risk is the class of scenarios in which advanced artificial intelligence systems could cause human extinction or permanently and drastically curtail humanity's long-term potential, in ways that are irreversible at civilisational scale. These risks arise from misalignment between AI objectives and human values, from insufficient human oversight of increasingly capable systems, or from deliberate misuse enabling catastrophic outcomes. The concept motivates foundational research in AI alignment, corrigibility, and interpretability, as well as international governance frameworks aimed at preventing unrecoverable failure modes. It is distinguished from near-term harms by its emphasis on trajectories toward transformative, hard-to-reverse states rather than localised or recoverable damage.
+Existential AI risk is the possibility that advanced artificial intelligence could cause human extinction or permanently and drastically curtail humanity's long-term potential. The concern covers misaligned goals in highly capable systems, loss of human control over autonomous agents, deliberate misuse such as biological or cyber attack, and competitive dynamics that erode safety. It differs from near-term AI harms in its emphasis on irreversibility and civilisational scale, and it motivates both technical alignment research and international governance.

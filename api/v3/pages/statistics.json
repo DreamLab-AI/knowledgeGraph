@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "The discipline concerned with collecting, analysing, interpreting, and drawing conclusions from data under uncertainty, encompassing both frequentist and Bayesian frameworks for inference, estimation, and hypothesis testing.",
+  "definition": "Statistics is the discipline concerned with collecting, organising, analysing, interpreting and presenting data, using probability models to describe samples and to draw conclusions about wider populations under uncertainty. It spans descriptive methods that summarise observed data and inferential methods, frequentist and Bayesian, that estimate quantities and test hypotheses.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:probability-theory",
@@ -38,6 +38,18 @@
       {
         "id": "urn:ngm:class:bayesian-inference",
         "label": "Bayesian Inference"
+      },
+      {
+        "id": "urn:ngm:class:statistical-inference",
+        "label": "Statistical Inference"
+      },
+      {
+        "id": "urn:ngm:class:hypothesis-testing",
+        "label": "Hypothesis Testing"
+      },
+      {
+        "id": "urn:ngm:class:exploratory-data-analysis",
+        "label": "Exploratory Data Analysis"
       }
     ],
     "requires": [
@@ -135,11 +147,20 @@
         "label": "Sampling Bias"
       }
     ],
-    "uses": [],
+    "uses": [
+      {
+        "id": "urn:ngm:class:statistical-model",
+        "label": "Statistical Model"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:causal-inference",
         "label": "Causal Inference"
+      },
+      {
+        "id": "urn:ngm:class:statistical-process-control",
+        "label": "Statistical Process Control"
       }
     ],
     "standardizedBy": [],
@@ -150,8 +171,12 @@
         "label": "Data Science"
       },
       {
-        "id": "urn:ngm:class:stochastic-processes",
-        "label": "Stochastic Processes"
+        "id": "urn:ngm:class:stochastic-process",
+        "label": "Stochastic Process"
+      },
+      {
+        "id": "urn:ngm:class:econometrics",
+        "label": "Econometrics"
       }
     ]
   },
@@ -301,8 +326,8 @@
         "label": "Conformal Prediction"
       },
       {
-        "id": "urn:ngm:class:diffusion-models",
-        "label": "Diffusion Models"
+        "id": "urn:ngm:class:diffusion-model",
+        "label": "Diffusion Model"
       },
       {
         "id": "urn:ngm:class:financial-mathematics",
@@ -422,6 +447,10 @@
       "label": "Bayesian Decision Theory"
     },
     {
+      "slug": "behavioural-science",
+      "label": "Behavioural Science"
+    },
+    {
       "slug": "computational-biology",
       "label": "Computational Biology"
     },
@@ -454,8 +483,16 @@
       "label": "Information Theory"
     },
     {
+      "slug": "mathematics",
+      "label": "Mathematics"
+    },
+    {
       "slug": "mean-squared-error",
       "label": "Mean Squared Error"
+    },
+    {
+      "slug": "proteomics",
+      "label": "Proteomics"
     },
     {
       "slug": "random-variable",
@@ -482,5 +519,27 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "wikipedia-statistics",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Statistics"
+    },
+    {
+      "id": "britannica-statistics",
+      "rel": "reference",
+      "resource": "https://www.britannica.com/print/article/564172"
+    },
+    {
+      "id": "abs-what-statistics-are",
+      "rel": "reference",
+      "resource": "https://www.abs.gov.au/statistics/understanding-statistics/statistical-terms-and-concepts/what-statistics-are"
+    },
+    {
+      "id": "asa-p-value-statement-2016",
+      "rel": "standard",
+      "resource": "https://www.tandfonline.com/doi/abs/10.1080/00031305.2016.1154108"
+    }
+  ]
 }

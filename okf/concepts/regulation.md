@@ -10,7 +10,7 @@ quality: 0.74
 is-a:
   - urn:ngm:class:governance
 hasPart:
-  - urn:ngm:class:regulatory-frameworks
+  - urn:ngm:class:regulatory-framework
   - urn:ngm:class:supervisory-authority
   - urn:ngm:class:enforcement
   - urn:ngm:class:rule-making

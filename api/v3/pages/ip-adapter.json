@@ -4,7 +4,7 @@
   "slug": "ip-adapter",
   "public": true,
   "classIri": "urn:ngm:class:ip-adapter",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
@@ -141,7 +141,7 @@
         "label": "AdaLoRA"
       },
       {
-        "id": "urn:ngm:class:lo-ra-fine-tuning",
+        "id": "urn:ngm:class:low-rank-adaptation",
         "label": "LoRA Fine-Tuning"
       },
       {
@@ -319,7 +319,7 @@
         "label": "Model Training"
       },
       {
-        "id": "urn:ngm:class:neural-network-quantisation",
+        "id": "urn:ngm:class:quantisation",
         "label": "Model Quantisation"
       }
     ],
@@ -369,10 +369,6 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
       },
@@ -393,6 +389,10 @@
   "wikilinks": [],
   "backlinks": [
     {
+      "slug": "civitai-workflow-sharing",
+      "label": "Civitai Workflow Sharing"
+    },
+    {
       "slug": "comfy-ui-api-specification",
       "label": "ComfyUI API Specification"
     },
@@ -403,6 +403,10 @@
     {
       "slug": "comfy-ui-workflows",
       "label": "ComfyUI Workflows"
+    },
+    {
+      "slug": "conditional-image-generation",
+      "label": "Conditional Image Generation"
     },
     {
       "slug": "control-net-conditioning",
@@ -427,6 +431,26 @@
     {
       "slug": "kohya-dreambooth-and-similar",
       "label": "KOHYA Dreambooth and similar"
+    },
+    {
+      "slug": "latent-diffusion-pipeline",
+      "label": "Latent Diffusion Pipeline"
+    },
+    {
+      "slug": "openart-workflow-registry",
+      "label": "OpenArt Workflow Registry"
+    },
+    {
+      "slug": "skip-connection-injection",
+      "label": "Skip Connection Injection"
+    },
+    {
+      "slug": "spatial-conditioning",
+      "label": "Spatial Conditioning"
+    },
+    {
+      "slug": "workflow-json-format",
+      "label": "Workflow JSON Format"
     }
   ],
   "reviewBinding": {

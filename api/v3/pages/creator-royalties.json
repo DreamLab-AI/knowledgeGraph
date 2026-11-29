@@ -53,14 +53,6 @@
       {
         "id": "urn:ngm:class:marketplace",
         "label": "Decentralised Marketplace"
-      },
-      {
-        "id": "urn:ngm:class:programmable-money",
-        "label": "Programmable Revenue"
-      },
-      {
-        "id": "urn:ngm:class:marketplace",
-        "label": "Decentralised Marketplace"
       }
     ],
     "dependsOn": [
@@ -86,20 +78,12 @@
       {
         "id": "urn:ngm:class:traditional-copyright",
         "label": "Traditional Copyright"
-      },
-      {
-        "id": "urn:ngm:class:marketplace",
-        "label": "Zero-Royalty Marketplace"
       }
     ],
     "bridgesTo": [
       {
         "id": "urn:ngm:class:digital-ownership",
         "label": "Digital Ownership"
-      },
-      {
-        "id": "urn:ngm:class:creator-monetization",
-        "label": "Creator Monetisation"
       },
       {
         "id": "urn:ngm:class:creator-monetization",
@@ -130,7 +114,7 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:intellectual-property-rights-framework",
+        "id": "urn:ngm:class:intellectual-property-rights",
         "label": "Intellectual Property"
       },
       {
@@ -144,14 +128,6 @@
       {
         "id": "urn:ngm:class:decentralised-finance",
         "label": "Decentralised Finance"
-      },
-      {
-        "id": "urn:ngm:class:intellectual-property",
-        "label": "Intellectual Property"
-      },
-      {
-        "id": "urn:ngm:class:royalty-distribution",
-        "label": "Royalty Splitting"
       }
     ]
   },
@@ -240,10 +216,6 @@
         "label": "Public Key Infrastructure"
       },
       {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
-      },
-      {
         "id": "urn:ngm:class:digital-rights",
         "label": "Digital Rights"
       },
@@ -254,6 +226,10 @@
       {
         "id": "urn:ngm:class:risk-assessment",
         "label": "Risk Assessment"
+      },
+      {
+        "id": "urn:ngm:class:depth-sensing",
+        "label": "Depth Sensing"
       }
     ],
     "enables": [
@@ -358,8 +334,8 @@
         "label": "Cryptographic Hash Function"
       },
       {
-        "id": "urn:ngm:class:non-fungible-token",
-        "label": "Non-Fungible Token"
+        "id": "urn:ngm:class:nft",
+        "label": "NFT"
       },
       {
         "id": "urn:ngm:class:access-control",
@@ -445,10 +421,6 @@
     {
       "slug": "smart-contract",
       "label": "Smart Contract"
-    },
-    {
-      "slug": "creator-royalties",
-      "label": "Creator Royalties"
     }
   ],
   "backlinks": [
@@ -457,8 +429,8 @@
       "label": "Digital Ownership"
     },
     {
-      "slug": "non-fungible-token-nft",
-      "label": "Non-Fungible Token (NFT)"
+      "slug": "nft",
+      "label": "nft"
     }
   ],
   "reviewBinding": {

@@ -99,10 +99,6 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:conflict-resolution",
-        "label": "Conflict Resolution"
-      },
-      {
         "id": "urn:ngm:class:negotiation-protocol",
         "label": "Negotiation Protocol"
       },
@@ -114,19 +110,19 @@
   },
   "inferredSuperClasses": [
     {
-      "id": "urn:ngm:class:dispute-resolution-mechanism",
-      "label": "Dispute Resolution Mechanism",
-      "slug": "dispute-resolution-mechanism"
-    },
-    {
-      "id": "urn:ngm:class:infra-legal-and-regulatory",
-      "label": "Legal and Regulatory",
-      "slug": "infra-legal-and-regulatory"
+      "id": "urn:ngm:class:dispute-resolution",
+      "label": "Dispute Resolution",
+      "slug": "dispute-resolution"
     },
     {
       "id": "urn:ngm:class:legal-framework",
       "label": "Legal Framework",
       "slug": "legal-framework"
+    },
+    {
+      "id": "urn:ngm:class:infra-legal-and-regulatory",
+      "label": "Legal and Regulatory",
+      "slug": "infra-legal-and-regulatory"
     },
     {
       "id": "urn:ngm:class:cat-ai-infrastructure",
@@ -168,6 +164,10 @@
         "label": "Evidence Submission System"
       },
       {
+        "id": "urn:ngm:class:mediation",
+        "label": "Mediation"
+      },
+      {
         "id": "urn:ngm:class:mediation-process",
         "label": "Mediation Process"
       },
@@ -176,12 +176,8 @@
         "label": "AI Regulation"
       },
       {
-        "id": "urn:ngm:class:compliance-framework",
-        "label": "Compliance Framework"
-      },
-      {
-        "id": "urn:ngm:class:data-protection-regulation",
-        "label": "Data Protection Regulation"
+        "id": "urn:ngm:class:breach-notification",
+        "label": "Breach Notification"
       }
     ],
     "requires": [
@@ -206,22 +202,22 @@
         "label": "Identity Verification"
       },
       {
+        "id": "urn:ngm:class:legal-framework",
+        "label": "Legal Framework"
+      },
+      {
+        "id": "urn:ngm:class:procedural-fairness",
+        "label": "Procedural Fairness"
+      },
+      {
         "id": "urn:ngm:class:smart-contract",
         "label": "Smart Contract"
-      },
-      {
-        "id": "urn:ngm:class:compliance",
-        "label": "Compliance Programme"
-      },
-      {
-        "id": "urn:ngm:class:data-protection-officer",
-        "label": "Data Protection Officer"
       }
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:community-governance-model",
-        "label": "Community Governance Model"
+        "id": "urn:ngm:class:community-governance",
+        "label": "Community Governance"
       },
       {
         "id": "urn:ngm:class:decentralised-governance",
@@ -240,22 +236,30 @@
         "label": "Conflict Resolution"
       },
       {
-        "id": "urn:ngm:class:fair-adjudication",
-        "label": "Fair Adjudication"
+        "id": "urn:ngm:class:contract-enforcement",
+        "label": "Contract Enforcement"
       },
       {
-        "id": "urn:ngm:class:participant-protection",
-        "label": "Participant Protection"
+        "id": "urn:ngm:class:dao-governance",
+        "label": "DAO Governance"
       },
       {
-        "id": "urn:ngm:class:compliance-verification",
-        "label": "Compliance Verification"
+        "id": "urn:ngm:class:e-contract-arbitration",
+        "label": "E-Contract Arbitration"
       }
     ],
     "dependsOn": [
       {
+        "id": "urn:ngm:class:cryptoeconomic-incentive",
+        "label": "Cryptoeconomic Incentive"
+      },
+      {
         "id": "urn:ngm:class:dispute-classification-system",
         "label": "Dispute Classification System"
+      },
+      {
+        "id": "urn:ngm:class:escrow-system",
+        "label": "Escrow"
       },
       {
         "id": "urn:ngm:class:legal-framework",
@@ -308,8 +312,16 @@
         "label": "Value Alignment"
       },
       {
+        "id": "urn:ngm:class:artificial-intelligence",
+        "label": "Artificial Intelligence"
+      },
+      {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
+      },
+      {
+        "id": "urn:ngm:class:distributed-collaboration",
+        "label": "Distributed Collaboration"
       },
       {
         "id": "urn:ngm:class:ai-ethics",
@@ -322,14 +334,6 @@
       {
         "id": "urn:ngm:class:smart-contract",
         "label": "Smart Contract"
-      },
-      {
-        "id": "urn:ngm:class:data",
-        "label": "Data"
-      },
-      {
-        "id": "urn:ngm:class:governance",
-        "label": "Governance"
       }
     ],
     "uses": [
@@ -344,20 +348,44 @@
       {
         "id": "urn:ngm:class:smart-contract-coordination",
         "label": "Smart Contract Coordination"
+      },
+      {
+        "id": "urn:ngm:class:arbitration-decision-engine",
+        "label": "Arbitration Decision Engine"
+      },
+      {
+        "id": "urn:ngm:class:decentralised-identity",
+        "label": "Decentralised Identity"
+      },
+      {
+        "id": "urn:ngm:class:legal-compliance",
+        "label": "Legal Compliance"
+      },
+      {
+        "id": "urn:ngm:class:oracle",
+        "label": "Oracle"
+      },
+      {
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       }
     ],
     "supports": [
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       },
       {
-        "id": "urn:ngm:class:multi-agent-systems",
+        "id": "urn:ngm:class:multi-agent-system",
         "label": "Multi-Agent Systems"
       },
       {
         "id": "urn:ngm:class:organisational-resilience",
         "label": "Organisational Resilience"
+      },
+      {
+        "id": "urn:ngm:class:dao-legal-structures",
+        "label": "DAO Legal Structures"
       },
       {
         "id": "urn:ngm:class:data-governance",
@@ -374,10 +402,6 @@
       {
         "id": "urn:ngm:class:high-availability",
         "label": "High Availability"
-      },
-      {
-        "id": "urn:ngm:class:scalability",
-        "label": "Scalability"
       }
     ],
     "standardizedBy": [
@@ -394,14 +418,14 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
       {
-        "id": "urn:ngm:class:dispute-resolution-mechanism",
-        "label": "Dispute Resolution Mechanism"
+        "id": "urn:ngm:class:dispute-resolution",
+        "label": "Dispute Resolution"
       },
       {
         "id": "urn:ngm:class:governance-framework",
@@ -430,16 +454,16 @@
         "label": "Mediation"
       },
       {
-        "id": "urn:ngm:class:compliance-monitoring",
-        "label": "Compliance Monitoring"
+        "id": "urn:ngm:class:conflict-resolution",
+        "label": "Conflict Resolution"
       },
       {
-        "id": "urn:ngm:class:data-governance",
-        "label": "Data Governance"
+        "id": "urn:ngm:class:infra-legal-and-regulatory",
+        "label": "Legal and Regulatory"
       },
       {
-        "id": "urn:ngm:class:software-engineering",
-        "label": "Software Engineering"
+        "id": "urn:ngm:class:reputation-system",
+        "label": "Reputation System"
       },
       {
         "id": "urn:ngm:class:audit-trail",
@@ -458,8 +482,8 @@
       "label": "Agent-to-Agent Protocol"
     },
     {
-      "slug": "agent2-agent-protocol-google-2025",
-      "label": "Agent2Agent Protocol (Google 2025)"
+      "slug": "agent2-agent-protocol",
+      "label": "Agent2Agent Protocol"
     },
     {
       "slug": "mediation",

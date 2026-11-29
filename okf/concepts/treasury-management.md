@@ -4,7 +4,7 @@ type: Class
 title: Treasury Management
 resource: urn:ngm:class:treasury-management
 domain: blockchain
-description: Treasury management in Blockchain Network|blockchain and DAO|decentralised autonomous organisation (DAO) contexts encompasses the governance-directed custody, allocation, diversification, yield generation, and reporting of organisational funds held in Smart Contract|smart contract-con...
+description: Treasury management is the oversight of an organisation's financial resources (cash, assets and liabilities) to meet its obligations and strategic objectives, covering liquidity, investment, borrowing and financial risk. In the blockchain domain the same function is applied to the reserves of DAOs, protocols and crypto-holding companies, where allocation and spending decisions run through token-ho
 maturity: established
 quality: 0.52
 is-a:
@@ -18,16 +18,15 @@ is-a:
 hasPart:
   - urn:ngm:class:governance-proposal
   - urn:ngm:class:grant-programs
-  - urn:ngm:class:multisig-wallet
+  - urn:ngm:class:multi-signature-wallet
   - urn:ngm:class:protocol-owned-liquidity
   - urn:ngm:class:treasury-analytics
   - urn:ngm:class:treasury-diversification
   - urn:ngm:class:yield-generation
-  - urn:ngm:class:grant-program
-  - urn:ngm:class:yield-generation
   - urn:ngm:class:rwa-allocation
   - urn:ngm:class:spending-policy
   - urn:ngm:class:token-buyback
+  - urn:ngm:class:liquidity-management
 requires:
   - urn:ngm:class:audit-function
   - urn:ngm:class:custody-infrastructure
@@ -37,7 +36,6 @@ requires:
   - urn:ngm:class:risk-management-framework
   - urn:ngm:class:smart-contract
   - urn:ngm:class:token-valuation
-  - urn:ngm:class:risk-management-framework
 enables:
   - urn:ngm:class:protocol-owned-liquidity
   - urn:ngm:class:yield-generation
@@ -62,12 +60,9 @@ implements:
   - urn:ngm:class:protocol-owned-liquidity
   - urn:ngm:class:quadratic-funding
   - urn:ngm:class:governance-model
-  - urn:ngm:class:multisignature
-  - urn:ngm:class:governance-model
   - urn:ngm:class:dollar-cost-averaging
   - urn:ngm:class:otc-token-sale
   - urn:ngm:class:rwa-integration
-  - urn:ngm:class:protocol-owned-liquidity
   - urn:ngm:class:delegated-treasury-management
 contrastsWith:
   - urn:ngm:class:traditional-corporate-treasury
@@ -90,9 +85,6 @@ uses:
   - urn:ngm:class:pendle
   - urn:ngm:class:gnosis-safe
   - urn:ngm:class:snapshot-voting
-  - urn:ngm:class:gnosis-safe
-  - urn:ngm:class:pendle
-  - urn:ngm:class:lido
   - urn:ngm:class:coinshift
   - urn:ngm:class:tres-finance
   - urn:ngm:class:nansen
@@ -102,16 +94,14 @@ supports:
   - urn:ngm:class:financial-transparency
   - urn:ngm:class:open-source-development
   - urn:ngm:class:protocol-sustainability
-  - urn:ngm:class:decentralised-finance
   - urn:ngm:class:ecosystem-grants
   - urn:ngm:class:token-holder-value
 standardizedBy:
   - urn:ngm:class:dao-legal-structures
   - urn:ngm:class:fasb-asu-2023-08
-  - urn:ngm:class:mi-ca-regulation
+  - urn:ngm:class:mi-ca
   - urn:ngm:class:sec-form-8-k
   - urn:ngm:class:gaap-fair-value-accounting
-  - urn:ngm:class:dao-legal-structures
   - urn:ngm:class:aicpa-digital-asset-practice-aid-2022
 relatedTo:
   - urn:ngm:class:aave
@@ -123,12 +113,12 @@ relatedTo:
   - urn:ngm:class:optimism
   - urn:ngm:class:uniswap
   - urn:ngm:class:micro-strategy
-  - urn:ngm:class:olympusdao
   - urn:ngm:class:enzyme-finance
   - urn:ngm:class:metaplanet
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:dao-treasury
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T22:00:00Z"}
 ---
 
 # Treasury Management
 
-Treasury management in Blockchain Network|blockchain and DAO|decentralised autonomous organisation (DAO) contexts encompasses the governance-directed custody, allocation, diversification, yield generation, and reporting of organisational funds held in Smart Contract|smart contract-con...
+Treasury management is the oversight of an organisation's financial resources (cash, assets and liabilities) to meet its obligations and strategic objectives, covering liquidity, investment, borrowing and financial risk. In the blockchain domain the same function is applied to the reserves of DAOs, protocols and crypto-holding companies, where allocation and spending decisions run through token-holder governance and multisig custody, and holdings are visible on public ledgers.

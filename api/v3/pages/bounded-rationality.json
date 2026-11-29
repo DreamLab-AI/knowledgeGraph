@@ -4,18 +4,18 @@
   "slug": "bounded-rationality",
   "public": true,
   "classIri": "urn:ngm:class:bounded-rationality",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Bounded rationality is the principle that decision-makers are constrained by limited information, finite cognitive resources and time pressure, and therefore seek satisfactory rather than optimal outcomes. It contrasts with the idealised fully rational agent of classical economics and informs models of human and artificial decision behaviour. The concept grounds heuristics, satisficing and resource-rational approaches to reasoning.",
+  "definition": "Bounded rationality is the principle that real decision-makers, whether people, organisations or machines, choose under limits on information, computation and time, and so cannot optimise over every alternative. Introduced by Herbert Simon in the 1950s as an alternative to the omniscient agent of classical economics, it holds that choices are made with simplified procedures that aim at satisfactory outcomes. It underpins behavioural economics, heuristics research and resource-limited models of artificial agents.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:decision-making",
@@ -266,10 +266,6 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:cognitive-science",
-        "label": "Cognitive Science"
-      },
-      {
         "id": "urn:ngm:class:economics",
         "label": "Economics"
       },
@@ -415,6 +411,10 @@
         "label": "Multi-Criteria Decision Analysis"
       },
       {
+        "id": "urn:ngm:class:reward-function",
+        "label": "Reward Function"
+      },
+      {
         "id": "urn:ngm:class:utility-theory",
         "label": "Utility Theory"
       },
@@ -429,10 +429,6 @@
       {
         "id": "urn:ngm:class:nudge-theory",
         "label": "Nudge Theory"
-      },
-      {
-        "id": "urn:ngm:class:present-bias",
-        "label": "Present Bias"
       }
     ],
     "requires": [
@@ -597,8 +593,8 @@
         "label": "Pure Engineering"
       },
       {
-        "id": "urn:ngm:class:technical-standards",
-        "label": "Technical Standards"
+        "id": "urn:ngm:class:technical-standard",
+        "label": "Technical Standard"
       },
       {
         "id": "urn:ngm:class:heuristic-methods",
@@ -717,16 +713,16 @@
         "label": "NIST AI Risk Management Framework"
       },
       {
+        "id": "urn:ngm:class:bank-for-international-settlements",
+        "label": "Bank for International Settlements"
+      },
+      {
         "id": "urn:ngm:class:bank-of-england",
         "label": "Bank of England"
       },
       {
-        "id": "urn:ngm:class:bis",
-        "label": "BIS"
-      },
-      {
-        "id": "urn:ngm:class:financial-conduct-authority",
-        "label": "Financial Conduct Authority"
+        "id": "urn:ngm:class:fca",
+        "label": "FCA"
       },
       {
         "id": "urn:ngm:class:hm-treasury",
@@ -793,6 +789,10 @@
   "wikilinks": [],
   "backlinks": [
     {
+      "slug": "behavioural-science",
+      "label": "Behavioural Science"
+    },
+    {
       "slug": "decision-making",
       "label": "Decision Making"
     },
@@ -809,5 +809,72 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.nobelprize.org/prizes/economic-sciences/1978/press-release/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.2307/1884852"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1126/science.185.4157.1124"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://doi.org/10.2307/1914185"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.oxera.com/wp-content/uploads/2018/07/The-science-of-misbehaving-Richard-Thaler-wins-the-Nobel-Prize.pdf.pdf"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1037/0033-295X.103.4.650"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1613/jair.133"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1017/S0140525X1900061X"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.bi.team/about-us/our-history/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://link.springer.com/article/10.1007/s10462-025-11341-4"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2505.23729"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1177/21582440251380135"
+    },
+    {
+      "id": "13",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    }
+  ]
 }

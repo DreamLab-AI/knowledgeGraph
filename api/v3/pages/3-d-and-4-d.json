@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "The domain of three-dimensional and four-dimensional content creation, covering tools, techniques, and AI-powered pipelines for generating, editing, and rendering 3D assets and temporally dynamic (4D) representations. Encompasses text-to-3D systems (NVIDIA Edify, Luma Genie, Point-E), neural radiance fields, Gaussian splatting, and diffusion-based mesh generation, as well as 6D pose estimation, scene-scale generation, and integration with AR/VR workflows.",
+  "definition": "3D and 4D content creation is the practice of producing, capturing, editing and rendering objects and scenes that can be viewed from any angle (3D), and scenes whose geometry or appearance also changes over time (4D). Since 2020 it has been reshaped by neural radiance fields, Gaussian splatting and diffusion-based generative models, which turn text, images or video into textured meshes, splats and dynamic scenes for games, extended reality, simulation and visual effects.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:sc-content-and-assets",
@@ -195,8 +195,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",
@@ -446,8 +446,8 @@
       "label": "software engineering"
     },
     {
-      "slug": "training",
-      "label": "training"
+      "slug": "model-training",
+      "label": "Model Training"
     }
   ],
   "backlinks": [
@@ -464,5 +464,197 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2003.08934"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2308.04079v1"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://www.khronos.org/news/press/gltf-gaussian-splatting-press-release"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://github.com/KhronosGroup/glTF/blob/main/extensions/2.0/Khronos/KHR_gaussian_splatting/README.md"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://openaccess.thecvf.com/content/CVPR2024/papers/Wu_4D_Gaussian_Splatting_for_Real-Time_Dynamic_Scene_Rendering_CVPR_2024_paper.pdf"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2412.20720"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2212.04495"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2209.14988"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2112.01455"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2203.13333"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2110.02624"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2112.03221"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2310.16818"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2303.14184"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2212.08751"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2209.11163"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2210.06978"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2403.15385"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2303.11328"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://huggingface.co/stabilityai/stable-zero123"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2403.02151"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2402.05054"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2411.07135"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2506.16504v1"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2412.01506"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2604.23629v2"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2303.11989"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://huggingface.co/papers/2402.07207"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2401.17895"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://proceedings.mlr.press/v202/singer23a/singer23a.pdf"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://openaccess.thecvf.com/content/CVPR2024/papers/Ling_Align_Your_Gaussians_Text-to-4D_with_Dynamic_3D_Gaussians_and_Composed_CVPR_2024_paper.pdf"
+    },
+    {
+      "id": "32",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2312.17142v2"
+    },
+    {
+      "id": "33",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2301.07673"
+    },
+    {
+      "id": "34",
+      "rel": "reference",
+      "resource": "https://github.com/wjakob/instant-meshes"
+    },
+    {
+      "id": "35",
+      "rel": "reference",
+      "resource": "https://github.com/gd3kr/BlenderGPT"
+    },
+    {
+      "id": "36",
+      "rel": "reference",
+      "resource": "https://github.com/carson-katri/dream-textures"
+    },
+    {
+      "id": "37",
+      "rel": "reference",
+      "resource": "https://stableprojectorz.com/"
+    },
+    {
+      "id": "38",
+      "rel": "reference",
+      "resource": "https://unity-research.github.io/holo-gen/"
+    }
+  ]
 }

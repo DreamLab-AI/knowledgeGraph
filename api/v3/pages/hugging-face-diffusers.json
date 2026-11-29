@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Hugging Face Diffusers is an open-source Python library that provides a modular, composable toolkit for training, fine-tuning, and running inference with state-of-the-art diffusion models for image, audio, and video generation. The library abstracts the scheduling, noise prediction, and decoder stages of diffusion pipelines behind a consistent API, exposing interchangeable components \u2014 noise schedulers (DDPM, DDIM, DPM-Solver), denoising U-Net or Diffusion Transformer (DiT) backbones, and variational autoencoders \u2014 that researchers can recombine freely. It integrates natively with the Hugging Face Hub for model discovery, versioning, and model-card governance, and supports PyTorch and JAX as compute backends with optional xFormers memory-efficient attention and Accelerate-based distributed training.",
+  "definition": "Hugging Face Diffusers is an open-source Python library, released under the Apache 2.0 licence, that supplies pretrained diffusion models and the modular building blocks for running and training them. Developed by Hugging Face and built on PyTorch, it covers image, video and audio generation through interchangeable pipelines, models and schedulers, integrates with the Hugging Face Hub for distributing checkpoints, and includes quantisation, offloading and adapter tooling for running large models on limited hardware.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-infrastructure",
@@ -38,10 +38,6 @@
       {
         "id": "urn:ngm:class:u-net",
         "label": "U-Net"
-      },
-      {
-        "id": "urn:ngm:class:noise-schedule",
-        "label": "Noise Scheduler"
       }
     ],
     "requires": [],
@@ -73,16 +69,12 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:hugging-face-hub",
+        "id": "urn:ngm:class:hugging-face-model-hub",
         "label": "HuggingFace Hub"
       },
       {
         "id": "urn:ngm:class:transformers-library",
         "label": "Transformers Library"
-      },
-      {
-        "id": "urn:ngm:class:hugging-face-hub",
-        "label": "Hugging Face Hub"
       }
     ],
     "implements": [
@@ -93,10 +85,6 @@
       {
         "id": "urn:ngm:class:score-based-generative-model",
         "label": "Score-Based Generative Model"
-      },
-      {
-        "id": "urn:ngm:class:latent-diffusion",
-        "label": "Latent Diffusion Model"
       }
     ],
     "contrastsWith": [
@@ -137,16 +125,8 @@
         "label": "Accelerate"
       },
       {
-        "id": "urn:ngm:class:py-torch",
-        "label": "PyTorch"
-      },
-      {
         "id": "urn:ngm:class:xformers",
         "label": "xFormers"
-      },
-      {
-        "id": "urn:ngm:class:hugging-face-accelerate",
-        "label": "Accelerate"
       }
     ],
     "supports": [
@@ -165,10 +145,6 @@
       {
         "id": "urn:ngm:class:textual-inversion",
         "label": "Textual Inversion"
-      },
-      {
-        "id": "urn:ngm:class:kohya-dreambooth-and-similar",
-        "label": "DreamBooth"
       }
     ],
     "standardizedBy": [],
@@ -185,14 +161,6 @@
       {
         "id": "urn:ngm:class:clip",
         "label": "CLIP"
-      },
-      {
-        "id": "urn:ngm:class:hugging-face-model-hub",
-        "label": "Model Hub"
-      },
-      {
-        "id": "urn:ngm:class:stable-diffusion",
-        "label": "Stable Diffusion"
       },
       {
         "id": "urn:ngm:class:hugging-face-model-hub",
@@ -319,8 +287,8 @@
         "label": "Cloud Computing"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:orchestration",
@@ -415,6 +383,10 @@
       {
         "id": "urn:ngm:class:serverless-architecture",
         "label": "Serverless Computing"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -465,8 +437,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -507,6 +479,10 @@
   "wikilinks": [],
   "backlinks": [
     {
+      "slug": "conditioning-preprocessor",
+      "label": "Conditioning Preprocessor"
+    },
+    {
       "slug": "control-net-conditioning",
       "label": "ControlNet Conditioning"
     },
@@ -523,13 +499,87 @@
       "label": "KOHYA Dreambooth and similar"
     },
     {
+      "slug": "latent-diffusion-pipeline",
+      "label": "Latent Diffusion Pipeline"
+    },
+    {
       "slug": "sampling",
       "label": "Sampling"
+    },
+    {
+      "slug": "skip-connection-injection",
+      "label": "Skip Connection Injection"
+    },
+    {
+      "slug": "spatial-conditioning",
+      "label": "Spatial Conditioning"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://github.com/huggingface/diffusers/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://huggingface.co/docs/diffusers/conceptual/philosophy"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://huggingface.co/docs/diffusers/quicktour"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://huggingface.co/docs/diffusers/en/using-diffusers/write_own_pipeline"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://github.com/huggingface/diffusers/releases"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://releasebot.io/updates/huggingface/diffusers"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://releases.sh/hugging-face/diffusers"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://github.com/huggingface/diffusers/releases/tag/v0.40.0"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://huggingface.co/docs/diffusers/index"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://huggingface.co/docs/diffusers/en/quantization/overview"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://huggingface.co/blog/diffusers-quantization"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://releases.sh/hugging-face/diffusers-releases.md"
+    }
+  ]
 }

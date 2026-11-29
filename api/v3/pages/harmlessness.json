@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "An alignment objective ensuring AI systems avoid generating outputs that could cause harm, including toxic, dangerous, misleading, or unethical content. Harmlessness is one of the three core alignment dimensions alongside helpfulness and honesty, implemented through techniques such as Constitutional AI and RLHF to constrain model behaviour without sacrificing utility.",
+  "definition": "Harmlessness is an alignment objective for AI assistants, requiring that a system avoid outputs that cause or facilitate harm, whether offensive, discriminatory, dangerous or deceptive. It was named as one third of the \"helpful, honest and harmless\" specification of an aligned language assistant in 2021 and has since been pursued through human-feedback training, AI-feedback methods such as Constitutional AI, red teaming, standardised safety benchmarks and regulation.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:sc-governance-and-safety",
@@ -188,8 +188,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",
@@ -352,5 +352,52 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2112.00861"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2204.05862"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2212.08073"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.anthropic.com/news/claudes-constitution"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.anthropic.com/news/claude-new-constitution"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://techcrunch.com/2026/01/21/anthropic-revises-claudes-constitution-and-hints-at-chatbot-consciousness/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://crfm.stanford.edu/2024/11/08/helm-safety.html"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://hai.stanford.edu/assets/files/ai_index_report_2026_chapter_3_responsible_ai.pdf"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://crfm.stanford.edu/2024/08/01/eu-ai-act.html"
+    }
+  ]
 }

@@ -10,7 +10,7 @@ quality: 0.8
 is-a:
   - urn:ngm:class:distributed-ledger
 enables:
-  - urn:ngm:class:audit-log
+  - urn:ngm:class:audit-logging
   - urn:ngm:class:data-provenance
   - urn:ngm:class:provenance-tracking
 uses:

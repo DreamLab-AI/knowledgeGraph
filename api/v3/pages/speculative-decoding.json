@@ -78,10 +78,6 @@
         "label": "Parallel Computation"
       },
       {
-        "id": "urn:ngm:class:parallel-computing",
-        "label": "Parallel Computation"
-      },
-      {
         "id": "urn:ngm:class:gpu-accelerated-inference",
         "label": "GPU Accelerated Inference"
       }
@@ -112,7 +108,7 @@
         "label": "Edge AI"
       },
       {
-        "id": "urn:ngm:class:real-time-systems",
+        "id": "urn:ngm:class:real-time",
         "label": "Real-Time Systems"
       }
     ],
@@ -139,7 +135,7 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:neural-network-quantisation",
+        "id": "urn:ngm:class:quantisation",
         "label": "Model Quantisation"
       },
       {
@@ -161,18 +157,6 @@
       {
         "id": "urn:ngm:class:model-compression-for-edge",
         "label": "Model Compression for Edge"
-      },
-      {
-        "id": "urn:ngm:class:neural-network-quantisation",
-        "label": "Model Quantisation"
-      },
-      {
-        "id": "urn:ngm:class:knowledge-distillation",
-        "label": "Knowledge Distillation"
-      },
-      {
-        "id": "urn:ngm:class:sampling",
-        "label": "Sampling Strategies"
       }
     ]
   },
@@ -283,10 +267,6 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
       },
@@ -311,16 +291,12 @@
       "label": "AI Energy Optimisation"
     },
     {
-      "slug": "ai-inference",
-      "label": "AI Inference"
-    },
-    {
       "slug": "ai-model-inference-engine",
       "label": "AI Model Inference Engine"
     },
     {
-      "slug": "attention-mechanisms",
-      "label": "Attention Mechanisms"
+      "slug": "attention-mechanism",
+      "label": "Attention Mechanism"
     },
     {
       "slug": "batch-inference",
@@ -339,12 +315,28 @@
       "label": "Continuous Batching"
     },
     {
+      "slug": "inference",
+      "label": "Inference"
+    },
+    {
       "slug": "model-optimisation-and-performance",
       "label": "Model Optimisation and Performance"
     },
     {
+      "slug": "openvino",
+      "label": "OpenVINO"
+    },
+    {
+      "slug": "response-generation",
+      "label": "Response Generation"
+    },
+    {
       "slug": "sampling",
       "label": "Sampling"
+    },
+    {
+      "slug": "static-inference-pipeline",
+      "label": "Static Inference Pipeline"
     }
   ],
   "reviewBinding": {

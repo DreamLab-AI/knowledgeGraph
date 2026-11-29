@@ -16,7 +16,6 @@ enables:
   - urn:ngm:class:nearest-neighbor-search
   - urn:ngm:class:procedural-generation
   - urn:ngm:class:spatial-analysis
-  - urn:ngm:class:nearest-neighbor-search
 implements:
   - urn:ngm:class:spatial-partitioning
 contrastsWith:

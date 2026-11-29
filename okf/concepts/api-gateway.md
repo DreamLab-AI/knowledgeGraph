@@ -4,7 +4,7 @@ type: Class
 title: API Gateway
 resource: urn:ngm:class:api-gateway
 domain: infrastructure
-description: Infrastructure component serving as the unified northbound entry point for client requests into a Distributed System|distributed or Microservices|microservices backend, providing cross-cutting policy enforcement (request routing across hundreds-to-thousands of upstream services, authentic...
+description: An API gateway is a server that sits between clients and a set of backend services and acts as their single entry point, routing each request to the right service and applying cross-cutting policies such as authentication, authorisation, rate limiting, TLS termination, request transformation and observability. It builds on a reverse proxy by adding an API-aware policy layer, handles mainly north-s
 maturity: established
 quality: 0.52
 is-a:
@@ -28,7 +28,7 @@ requires:
   - urn:ngm:class:certificate-authority
   - urn:ngm:class:service-discovery
   - urn:ngm:class:identity-provider
-  - urn:ngm:class:access-control-system
+  - urn:ngm:class:access-control
   - urn:ngm:class:configuration-store
   - urn:ngm:class:observability-pipeline
 enables:
@@ -36,15 +36,14 @@ enables:
   - urn:ngm:class:microservices
   - urn:ngm:class:multi-tenancy
   - urn:ngm:class:zero-trust-architecture
-  - urn:ngm:class:api-management
   - urn:ngm:class:backend-for-frontend
   - urn:ngm:class:graphql-federation
   - urn:ngm:class:strangler-fig-pattern
 dependsOn:
   - urn:ngm:class:http2
-  - urn:ngm:class:http-protocol
+  - urn:ngm:class:http
   - urn:ngm:class:transport-layer-security
-  - urn:ngm:class:tcp-ip
+  - urn:ngm:class:internet-protocol-suite
   - urn:ngm:class:dns
   - urn:ngm:class:service-discovery
 implements:
@@ -81,7 +80,6 @@ supports:
   - urn:ngm:class:webhook
 standardizedBy:
   - urn:ngm:class:cloud-native-computing-foundation
-  - urn:ngm:class:cloud-native-computing-foundation
   - urn:ngm:class:ietf
   - urn:ngm:class:kubernetes-gateway-api
   - urn:ngm:class:openapi-initiative
@@ -93,9 +91,10 @@ relatedTo:
   - urn:ngm:class:web-application-firewall
   - urn:ngm:class:identity-aware-proxy
   - urn:ngm:class:ai-gateway
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:envoy-proxy
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # API Gateway
 
-Infrastructure component serving as the unified northbound entry point for client requests into a Distributed System|distributed or Microservices|microservices backend, providing cross-cutting policy enforcement (request routing across hundreds-to-thousands of upstream services, authentic...
+An API gateway is a server that sits between clients and a set of backend services and acts as their single entry point, routing each request to the right service and applying cross-cutting policies such as authentication, authorisation, rate limiting, TLS termination, request transformation and observability. It builds on a reverse proxy by adding an API-aware policy layer, handles mainly north-south (external client to service) traffic, and is a common component of microservice architectures.

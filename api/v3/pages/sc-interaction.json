@@ -202,8 +202,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",
@@ -358,8 +358,8 @@
       "label": "Accessibility Audit Tool"
     },
     {
-      "slug": "augmented-reality-ar",
-      "label": "Augmented Reality (AR)"
+      "slug": "augmented-reality",
+      "label": "Augmented Reality"
     },
     {
       "slug": "authoring-tool",
@@ -434,10 +434,6 @@
       "label": "Human Interface Layer (HIL)"
     },
     {
-      "slug": "human-interface-layer-hil",
-      "label": "Human Interface Layer (HIL)"
-    },
-    {
       "slug": "immersion",
       "label": "Immersion"
     },
@@ -466,8 +462,8 @@
       "label": "Spatial Audio Scene Description"
     },
     {
-      "slug": "virtual-reality-vr",
-      "label": "Virtual Reality (VR)"
+      "slug": "virtual-reality",
+      "label": "Virtual Reality"
     },
     {
       "slug": "voice-interaction",

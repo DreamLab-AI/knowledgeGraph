@@ -4,7 +4,7 @@ type: Class
 title: Blockstream
 resource: urn:ngm:class:blockstream
 domain: blockchain
-description: Blockstream is a Bitcoin-focused technology company founded in 2014 that develops open-source infrastructure and commercial products for the Bitcoin ecosystem, including the Liquid Network federated sidechain, c-lightning (now Core Lightning), and satellite-based blockchain distribution via Blockstream Satellite. The company is led by co-founders including Adam Back (inventor of Hashcash) and is a
+description: Blockstream is a Bitcoin infrastructure company co-founded in 2014 by Adam Back, the inventor of Hashcash, and a group of Bitcoin developers and cryptographers. It builds open-source protocol software and commercial products on top of Bitcoin, including the Elements platform and the federated Liquid sidechain, the Core Lightning node, the Jade hardware wallet and the Blockstream Satellite broadcas
 maturity: established
 quality: 0.75
 is-a:
@@ -46,10 +46,10 @@ supports:
 relatedTo:
   - urn:ngm:class:layer-2-scaling
   - urn:ngm:class:payment-channel-network
-  - urn:ngm:class:multisig
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:multisignature
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Blockstream
 
-Blockstream is a Bitcoin-focused technology company founded in 2014 that develops open-source infrastructure and commercial products for the Bitcoin ecosystem, including the Liquid Network federated sidechain, c-lightning (now Core Lightning), and satellite-based blockchain distribution via Blockstream Satellite. The company is led by co-founders including Adam Back (inventor of Hashcash) and is a major contributor to Bitcoin Core protocol development. Blockstream's work spans cryptographic research, Layer 2 payment channels, hardware security modules, and institutional-grade Bitcoin financial products such as Blockstream AMP (Asset Management Platform).
+Blockstream is a Bitcoin infrastructure company co-founded in 2014 by Adam Back, the inventor of Hashcash, and a group of Bitcoin developers and cryptographers. It builds open-source protocol software and commercial products on top of Bitcoin, including the Elements platform and the federated Liquid sidechain, the Core Lightning node, the Jade hardware wallet and the Blockstream Satellite broadcast service. It does not issue a token of its own.

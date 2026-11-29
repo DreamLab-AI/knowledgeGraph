@@ -4,7 +4,7 @@ type: Class
 title: Breadth-First Search
 resource: urn:ngm:class:breadth-first-search
 domain: artificial-intelligence
-description: Breadth-first search (BFS) is a graph and tree traversal algorithm that explores all neighbours of a node before moving to nodes at the next depth level, expanding the search frontier in order of increasing distance from the source. It is implemented with a first-in-first-out queue and, on unweighted graphs, finds the shortest path in terms of edge count from the start vertex to every reachable ve
+description: Breadth-first search (BFS) is a graph and tree traversal algorithm that visits every vertex at distance k from a start vertex before any vertex at distance k+1, using a first-in-first-out queue to hold the frontier. It runs in time linear in the number of vertices and edges and, on unweighted graphs, yields a shortest path, measured in edges, to every reachable vertex. It underlies pathfinding, co
 maturity: mature
 quality: 0.62
 is-a:
@@ -75,7 +75,6 @@ partOf:
   - urn:ngm:class:graph-algorithms
 relatedTo:
   - urn:ngm:class:dijkstra-algorithm
-  - urn:ngm:class:search-algorithms
   - urn:ngm:class:node
   - urn:ngm:class:ai-search
   - urn:ngm:class:computer-science
@@ -85,9 +84,9 @@ relatedTo:
   - urn:ngm:class:beam-search
   - urn:ngm:class:monte-carlo-tree-search
   - urn:ngm:class:graph-neural-network
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:45:00Z"}
 ---
 
 # Breadth-First Search
 
-Breadth-first search (BFS) is a graph and tree traversal algorithm that explores all neighbours of a node before moving to nodes at the next depth level, expanding the search frontier in order of increasing distance from the source. It is implemented with a first-in-first-out queue and, on unweighted graphs, finds the shortest path in terms of edge count from the start vertex to every reachable vertex. BFS runs in time linear in the number of vertices and edges and is foundational to pathfinding, connectivity analysis and level-order processing.
+Breadth-first search (BFS) is a graph and tree traversal algorithm that visits every vertex at distance k from a start vertex before any vertex at distance k+1, using a first-in-first-out queue to hold the frontier. It runs in time linear in the number of vertices and edges and, on unweighted graphs, yields a shortest path, measured in edges, to every reachable vertex. It underlies pathfinding, connectivity analysis, web crawling and many other graph algorithms.

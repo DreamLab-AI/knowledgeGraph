@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Zero-Shot Prompting
 resource: urn:ngm:class:zero-shot-prompting
-domain: ai
+domain: artificial-intelligence
 description: Zero-shot prompting is the technique of instructing a language model to perform a task using only a description, without providing worked examples. It relies on knowledge the model acquired during pretraining.
 maturity: established
 quality: 0.6

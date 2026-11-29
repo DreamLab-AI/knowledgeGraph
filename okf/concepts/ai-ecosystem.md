@@ -3,15 +3,15 @@ okf_version: "0.2"
 type: Class
 title: AI Ecosystem
 resource: urn:ngm:class:ai-ecosystem
-domain: ai
-description: The AI Ecosystem is the interconnected network of organisations, technologies, standards, talent pipelines, regulatory frameworks, and capital flows that collectively produce, deploy, and govern artificial intelligence systems. It encompasses foundation model providers, cloud infrastructure operators, toolchain vendors, application developers, research institutions, standardisation bodies, and end
+domain: artificial-intelligence
+description: The AI ecosystem is the interdependent system of hardware makers, cloud and data-centre operators, model developers, tooling and application vendors, research institutions, investors, standards bodies and regulators that together produce, deploy and govern artificial intelligence. It is characterised by concentration at the chip and frontier-model layers and wide proliferation among tools and appl
 maturity: established
 quality: 0.93
 is-a:
   - urn:ngm:class:digital-economy
 hasPart:
   - urn:ngm:class:large-language-model
-  - urn:ngm:class:ai-inference
+  - urn:ngm:class:inference
   - urn:ngm:class:agent-frameworks
   - urn:ngm:class:foundation-model
   - urn:ngm:class:gpu-computing
@@ -28,7 +28,6 @@ requires:
   - urn:ngm:class:gpu-computing
   - urn:ngm:class:data-centre
   - urn:ngm:class:machine-learning
-  - urn:ngm:class:data-centre
   - urn:ngm:class:deep-learning
   - urn:ngm:class:transformer-architecture
   - urn:ngm:class:natural-language-processing
@@ -64,7 +63,7 @@ uses:
   - urn:ngm:class:cloud-computing
   - urn:ngm:class:agent-frameworks
   - urn:ngm:class:large-language-model
-  - urn:ngm:class:ai-inference
+  - urn:ngm:class:inference
 supports:
   - urn:ngm:class:ai-governance
   - urn:ngm:class:responsible-ai
@@ -92,9 +91,9 @@ relatedTo:
   - urn:ngm:class:agentic-ai
   - urn:ngm:class:generative-ai
   - urn:ngm:class:foundation-model
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:59:51Z"}
 ---
 
 # AI Ecosystem
 
-The AI Ecosystem is the interconnected network of organisations, technologies, standards, talent pipelines, regulatory frameworks, and capital flows that collectively produce, deploy, and govern artificial intelligence systems. It encompasses foundation model providers, cloud infrastructure operators, toolchain vendors, application developers, research institutions, standardisation bodies, and end-user communities, together constituting the supply chain and governance fabric of AI as a general-purpose technology.
+The AI ecosystem is the interdependent system of hardware makers, cloud and data-centre operators, model developers, tooling and application vendors, research institutions, investors, standards bodies and regulators that together produce, deploy and govern artificial intelligence. It is characterised by concentration at the chip and frontier-model layers and wide proliferation among tools and applications, and it is shaped as much by capital, energy, talent and public policy as by algorithms.

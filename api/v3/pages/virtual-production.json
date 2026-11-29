@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Real-time filmmaking technique combining LED Volume stages, game engine rendering, and in-camera visual effects (ICVFX) to create photorealistic virtual environments during live-action production, enabling directors to see final composited imagery on set. It integrates motion capture, photogrammetry, and neural rendering to compress post-production timelines and allow creative decisions to be made on set rather than in post.",
+  "definition": "Virtual production is a filmmaking approach that merges physical and digital production in real time, so that computer-generated imagery is available to the cast and crew during principal photography. Its dominant form places performers in front of a camera-tracked LED display wall driven by a game engine, which renders the background from the camera's own viewpoint, so that the final composite is captured in-camera rather than assembled afterwards.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:sc-display-and-rendering",
@@ -28,8 +28,8 @@
   "relationships": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:virtual-production-pipeline",
-        "label": "Virtual Production Pipeline"
+        "id": "urn:ngm:class:virtual-production-workflow",
+        "label": "Virtual Production Workflow"
       },
       {
         "id": "urn:ngm:class:virtual-production-volume",
@@ -38,10 +38,6 @@
       {
         "id": "urn:ngm:class:virtual-stage",
         "label": "Virtual Stage"
-      },
-      {
-        "id": "urn:ngm:class:virtual-production-workflow",
-        "label": "Virtual Production Workflow"
       }
     ],
     "requires": [],
@@ -216,8 +212,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",
@@ -567,8 +563,8 @@
       "label": "Binance"
     },
     {
-      "slug": "bitcoin-lightning-network",
-      "label": "Bitcoin Lightning Network"
+      "slug": "lightning-network",
+      "label": "Lightning Network"
     },
     {
       "slug": "black-burst",
@@ -639,10 +635,6 @@
       "label": "camera tracking"
     },
     {
-      "slug": "camera-tracking",
-      "label": "Camera tracking"
-    },
-    {
       "slug": "camera-tracking-systems",
       "label": "camera tracking systems"
     },
@@ -685,10 +677,6 @@
     {
       "slug": "cine-tape",
       "label": "Cine Tape"
-    },
-    {
-      "slug": "cine-tape",
-      "label": "CineTape"
     },
     {
       "slug": "cinema-cameras",
@@ -1099,10 +1087,6 @@
       "label": "HDR10+"
     },
     {
-      "slug": "hdr10",
-      "label": "HDR10"
-    },
-    {
       "slug": "helios",
       "label": "Helios"
     },
@@ -1277,10 +1261,6 @@
     {
       "slug": "led-volume",
       "label": "LED Volume"
-    },
-    {
-      "slug": "led-volume",
-      "label": "LED volume"
     },
     {
       "slug": "led-volumes",
@@ -1555,8 +1535,8 @@
       "label": "Ncam Reality"
     },
     {
-      "slug": "ne-rf",
-      "label": "NeRF"
+      "slug": "neural-radiance-field",
+      "label": "Neural Radiance Field"
     },
     {
       "slug": "ne-rf2-mesh",
@@ -1743,10 +1723,6 @@
       "label": "Pixel pitch"
     },
     {
-      "slug": "pixel-pitch",
-      "label": "pixel pitch"
-    },
-    {
       "slug": "pixotope",
       "label": "Pixotope"
     },
@@ -1785,10 +1761,6 @@
     {
       "slug": "post-production",
       "label": "post-production"
-    },
-    {
-      "slug": "post-production",
-      "label": "Post-production"
     },
     {
       "slug": "precision-time-protocol",
@@ -1913,10 +1885,6 @@
     {
       "slug": "refresh-rates",
       "label": "Refresh rates"
-    },
-    {
-      "slug": "refresh-rates",
-      "label": "refresh rates"
     },
     {
       "slug": "reits",
@@ -2123,7 +2091,7 @@
       "label": "Tatooine"
     },
     {
-      "slug": "tcp-ip",
+      "slug": "internet-protocol-suite",
       "label": "TCP/IP"
     },
     {
@@ -2351,14 +2319,6 @@
       "label": "Virtual Art Department"
     },
     {
-      "slug": "virtual-art-department",
-      "label": "Virtual art department"
-    },
-    {
-      "slug": "virtual-art-department",
-      "label": "virtual art department"
-    },
-    {
       "slug": "virtual-art-departments",
       "label": "virtual art departments"
     },
@@ -2471,10 +2431,6 @@
       "label": "game engine"
     },
     {
-      "slug": "game-engine",
-      "label": "Game engine"
-    },
-    {
       "slug": "gaussian-splatting",
       "label": "Gaussian Splatting"
     },
@@ -2515,10 +2471,6 @@
       "label": "photogrammetry"
     },
     {
-      "slug": "photogrammetry",
-      "label": "Photogrammetry"
-    },
-    {
       "slug": "post-processing",
       "label": "Post-processing"
     },
@@ -2547,7 +2499,7 @@
       "label": "Semantic segmentation"
     },
     {
-      "slug": "slam",
+      "slug": "simultaneous-localisation-and-mapping",
       "label": "SLAM"
     },
     {
@@ -2569,10 +2521,6 @@
     {
       "slug": "virtual-commissioning",
       "label": "virtual commissioning"
-    },
-    {
-      "slug": "virtual-production",
-      "label": "Virtual Production"
     },
     {
       "slug": "volumetric-capture",
@@ -2621,13 +2569,134 @@
       "label": "Virtual Camera"
     },
     {
-      "slug": "virtual-production-pipeline",
-      "label": "Virtual Production Pipeline"
+      "slug": "virtual-production-workflow",
+      "label": "Virtual Production Workflow"
+    },
+    {
+      "slug": "visual-fidelity",
+      "label": "Visual Fidelity"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://dev.epicgames.com/documentation/unreal-engine/in-camera-vfx-overview-in-unreal-engine?application_version=5.7"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://theasc.com/article/the-mandalorian/"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://dev.epicgames.com/documentation/unreal-engine/in-camera-vfx-quick-start-for-unreal-engine"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.smpte.org/rapid-industry-solutions/on-set-virtual-production"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.ilm.com/groundbreaking-led-stage-production-technology-created-for-hit-lucasfilm-series-the-mandalorian/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://filmmakermagazine.com/131350-working-with-led-volume-for-cinematographers"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://broadcastengineering.com/topics/virtual-production/led-volume-engineering-scan-rates-genlock-shutter-sync-color-and-moire"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://dev.epicgames.com/documentation/unreal-engine/incamera-vfx-production-test-sample-project-for-unreal-engine?lang=en-US"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://dev.epicgames.com/documentation/unreal-engine/in-camera-vfx-best-practices-in-unreal-engine?application_version=5.7"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.unrealengine.com/news/unreal-engine-5-7-is-now-available"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://dev.epicgames.com/documentation/unreal-engine/unreal-engine-5-7-release-notes?application_version=5.7"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://dev.epicgames.com/documentation/en-us/unreal-engine/in-camera-vfx-editor-for-unreal-engine"
+    },
+    {
+      "id": "13",
+      "rel": "standard",
+      "resource": "https://aousd.org/news/core-spec-announcement/"
+    },
+    {
+      "id": "14",
+      "rel": "standard",
+      "resource": "https://ris-pub.smpte.org/ris-osvp-metadata-camdkit/"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://mo-sys.com/news/smpte/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://pro.sony/en_GB/technology/opentrackio"
+    },
+    {
+      "id": "17",
+      "rel": "standard",
+      "resource": "https://press.oscars.org/news/academy-motion-picture-arts-and-sciences-launches-next-chapter-aces-academy-software"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2308.04079v1"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.markstudios.com/research/virtual-production-statistics"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.fixitinpost.ai/articles/2026.10.20/pixomondo-wind-down-led-volume-becomes-kit/"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.ledwallcentral.com/virtual-production-dvled-volumes.htm"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/guidance/claim-audio-visual-expenditure-credits-for-corporation-tax"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/publications/reform-of-audio-visual-creative-tax-reliefs-to-expenditure-credits/reform-of-audio-visual-creative-tax-reliefs"
+    }
+  ]
 }

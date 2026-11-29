@@ -33,8 +33,8 @@
     "hasPart": [],
     "requires": [
       {
-        "id": "urn:ngm:class:context-awareness-system",
-        "label": "Context Awareness System"
+        "id": "urn:ngm:class:context-awareness",
+        "label": "Context Awareness"
       },
       {
         "id": "urn:ngm:class:machine-learning",
@@ -349,8 +349,8 @@
       "label": "Computer Vision"
     },
     {
-      "slug": "context-awareness-system",
-      "label": "Context Awareness System"
+      "slug": "context-awareness",
+      "label": "Context Awareness"
     },
     {
       "slug": "machine-learning",
@@ -369,6 +369,10 @@
     {
       "slug": "intelligent-virtual-entity",
       "label": "Intelligent Virtual Entity"
+    },
+    {
+      "slug": "response-generation",
+      "label": "Response Generation"
     }
   ],
   "reviewBinding": {

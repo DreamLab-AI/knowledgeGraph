@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "State Machine Replication (SMR) is a fault-tolerance and consistency technique in which multiple server replicas each maintain an identical deterministic state machine by processing the same totally-ordered sequence of client commands, ensuring that all correct replicas converge to the same state after executing every command. The approach was formalised by Leslie Lamport and later by Fred Schneider, and it provides the theoretical foundation for consensus protocols such as Paxos, Raft, and Viewstamped Replication. SMR simultaneously achieves high availability and strong consistency in the presence of crash or Byzantine failures by decoupling the agreement problem (ordering) from the execution problem (state transition). It is the core architectural abstraction underlying permissioned blockchains, cloud database replication, and coordination services such as Apache ZooKeeper.",
+  "definition": "State machine replication (SMR) is a general method for building a fault-tolerant service by running identical copies of a deterministic state machine on several servers and having every correct copy apply the same commands in the same order. Because the replicas start in the same state and transition deterministically, they stay identical, and the service survives the failure of a bounded number of them. Agreement on command order is delegated to a consensus or atomic-broadcast protocol.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:distributed-computing",
@@ -50,8 +50,8 @@
         "label": "Fault Tolerance"
       },
       {
-        "id": "urn:ngm:class:total-order-broadcast",
-        "label": "Total Order Broadcast"
+        "id": "urn:ngm:class:atomic-broadcast",
+        "label": "Atomic Broadcast"
       },
       {
         "id": "urn:ngm:class:deterministic-execution",
@@ -83,7 +83,7 @@
         "label": "Paxos"
       },
       {
-        "id": "urn:ngm:class:raft-consensus",
+        "id": "urn:ngm:class:raft",
         "label": "RAFT Consensus"
       },
       {
@@ -95,8 +95,8 @@
         "label": "Viewstamped Replication"
       },
       {
-        "id": "urn:ngm:class:practical-byzantine-fault-tolerance",
-        "label": "Practical Byzantine Fault Tolerance"
+        "id": "urn:ngm:class:pbft",
+        "label": "PBFT"
       }
     ],
     "contrastsWith": [
@@ -107,10 +107,6 @@
       {
         "id": "urn:ngm:class:eventual-consistency",
         "label": "Eventual Consistency"
-      },
-      {
-        "id": "urn:ngm:class:replication",
-        "label": "Primary-Backup Replication"
       }
     ],
     "bridgesTo": [
@@ -119,8 +115,8 @@
         "label": "Smart Contract"
       },
       {
-        "id": "urn:ngm:class:distributed-ai-training",
-        "label": "Distributed AI Training"
+        "id": "urn:ngm:class:distributed-training",
+        "label": "Distributed Training"
       }
     ],
     "uses": [
@@ -137,14 +133,6 @@
       {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
-      },
-      {
-        "id": "urn:ngm:class:distributed-databases",
-        "label": "Distributed Database"
-      },
-      {
-        "id": "urn:ngm:class:coordination-layer",
-        "label": "Coordination Service"
       },
       {
         "id": "urn:ngm:class:distributed-databases",
@@ -290,8 +278,8 @@
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:distributed-ai-training",
-        "label": "Distributed AI Training"
+        "id": "urn:ngm:class:distributed-training",
+        "label": "Distributed Training"
       },
       {
         "id": "urn:ngm:class:elastic-capacity",
@@ -348,8 +336,8 @@
         "label": "Two Generals Problem"
       },
       {
-        "id": "urn:ngm:class:vector-clocks",
-        "label": "Vector Clocks"
+        "id": "urn:ngm:class:vector-clock",
+        "label": "Vector Clock"
       }
     ],
     "implements": [
@@ -368,14 +356,6 @@
       {
         "id": "urn:ngm:class:map-reduce",
         "label": "MapReduce"
-      },
-      {
-        "id": "urn:ngm:class:mapreduce",
-        "label": "MapReduce"
-      },
-      {
-        "id": "urn:ngm:class:raft",
-        "label": "Raft"
       },
       {
         "id": "urn:ngm:class:saga-pattern",
@@ -478,8 +458,8 @@
         "label": "Cloud Computing"
       },
       {
-        "id": "urn:ngm:class:distributed-ai-training",
-        "label": "Distributed AI Training"
+        "id": "urn:ngm:class:distributed-training",
+        "label": "Distributed Training"
       },
       {
         "id": "urn:ngm:class:microservices",
@@ -532,14 +512,18 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
       {
         "id": "urn:ngm:class:cloud-native",
         "label": "Cloud Native"
+      },
+      {
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:edge-computing",
@@ -564,10 +548,6 @@
       {
         "id": "urn:ngm:class:compute-infrastructure",
         "label": "Compute Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:data-management",
-        "label": "Data Management"
       }
     ]
   },
@@ -587,6 +567,10 @@
       "label": "Consensus Mechanism"
     },
     {
+      "slug": "consistency-protocols",
+      "label": "Consistency Protocols"
+    },
+    {
       "slug": "fault-tolerance-system",
       "label": "Fault Tolerance System"
     },
@@ -603,5 +587,107 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/359545.359563"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/98163.98167"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://stanford.edu/~ouster/cgi-bin/papers/raft-atc14"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/226643.226647"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/State_machine_replication"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/62546.62549"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://pmg.csail.mit.edu/papers/vr-revisited.pdf"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/279227.279229"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://pmg.csail.mit.edu/papers/osdi99.pdf"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2407.19863v2"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/pdf/10.1145/3380787.3393681"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1803.05069"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/3149.214121"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.ndss-symposium.org/wp-content/uploads/2025-929-paper.pdf"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.sui.io/blog/sui-vs-solana-object-model-finality-safety"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.usenix.org/system/files/nsdi25-arun.pdf"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.cs.cornell.edu/lorenzo/papers/Suri24Autobahn.pdf"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.helius.dev/blog/alpenglow"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://ethereum.org/developers/docs/consensus-mechanisms/pos/gasper/"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/SP63933.2026.00009"
+    }
+  ]
 }

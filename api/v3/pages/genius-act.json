@@ -29,8 +29,8 @@
     "hasPart": [],
     "requires": [
       {
-        "id": "urn:ngm:class:regulatory-frameworks",
-        "label": "Regulatory Frameworks"
+        "id": "urn:ngm:class:regulatory-framework",
+        "label": "Regulatory Framework"
       }
     ],
     "enables": [
@@ -196,8 +196,12 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:financial-action-task-force",
-        "label": "Financial Action Task Force"
+        "id": "urn:ngm:class:cryptocurrency",
+        "label": "Cryptocurrency"
+      },
+      {
+        "id": "urn:ngm:class:fatf",
+        "label": "FATF"
       },
       {
         "id": "urn:ngm:class:financial-stability-board",
@@ -270,12 +274,12 @@
         "label": "Decentralised Finance"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       },
       {
-        "id": "urn:ngm:class:regtech",
-        "label": "RegTech"
+        "id": "urn:ngm:class:regulatory-technology",
+        "label": "Regulatory Technology"
       },
       {
         "id": "urn:ngm:class:ai-governance-and-ethics",
@@ -296,8 +300,12 @@
         "label": "Blockchain"
       },
       {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -332,10 +340,6 @@
         "label": "International Organization of Securities Commissions"
       },
       {
-        "id": "urn:ngm:class:basel-committee",
-        "label": "Basel Committee"
-      },
-      {
         "id": "urn:ngm:class:fatf",
         "label": "FATF"
       },
@@ -354,6 +358,10 @@
       {
         "id": "urn:ngm:class:oecd-ai-principles",
         "label": "OECD Principles on AI"
+      },
+      {
+        "id": "urn:ngm:class:iso-iec",
+        "label": "ISO/IEC"
       }
     ],
     "partOf": [
@@ -370,6 +378,10 @@
       {
         "id": "urn:ngm:class:cybersecurity",
         "label": "Cybersecurity"
+      },
+      {
+        "id": "urn:ngm:class:regulation",
+        "label": "Regulation"
       },
       {
         "id": "urn:ngm:class:securities-law",
@@ -394,10 +406,6 @@
       {
         "id": "urn:ngm:class:algorithmic-accountability",
         "label": "Algorithmic Accountability"
-      },
-      {
-        "id": "urn:ngm:class:corporate-governance",
-        "label": "Corporate Governance"
       }
     ]
   },

@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "The FATF Recommendations are the comprehensive international standards established by the Financial Action Task Force\u2014an intergovernmental body founded in 1989 comprising 40 member jurisdictions\u2014for combating money laundering, terrorist financing, and proliferation financing, covering customer due diligence, suspicious transaction reporting, record-keeping, and the regulation of virtual asset service providers through Recommendation 15 and the Travel Rule. They constitute the primary global anti-financial-crime framework that national regulators translate into domestic law, creating compliance obligations for financial institutions and cryptocurrency exchanges.",
+  "definition": "The FATF Recommendations are the international standard for combating money laundering, terrorist financing and proliferation financing, issued by the Financial Action Task Force, an intergovernmental body founded in 1989. Comprising forty Recommendations with Interpretive Notes, they cover risk assessment, customer due diligence, record-keeping, suspicious transaction reporting and supervision, and since 2018 apply to virtual assets and their service providers. Compliance is assessed by peer review, and national law gives the standard binding effect.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:anti-money-laundering",
@@ -46,8 +46,8 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:regulatory-frameworks",
-        "label": "Regulatory Frameworks"
+        "id": "urn:ngm:class:regulatory-framework",
+        "label": "Regulatory Framework"
       },
       {
         "id": "urn:ngm:class:anti-money-laundering",
@@ -123,6 +123,11 @@
       "id": "urn:ngm:class:blockchain",
       "label": "Blockchain",
       "slug": "blockchain"
+    },
+    {
+      "id": "urn:ngm:class:blockchain-compliance",
+      "label": "Blockchain Compliance",
+      "slug": "blockchain-compliance"
     },
     {
       "id": "urn:ngm:class:customer-onboarding-discipline",
@@ -418,20 +423,20 @@
         "label": "Legal and Regulatory"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:regulatory-technology",
+        "label": "Regulatory Technology"
+      },
+      {
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:ai-energy-optimisation",
         "label": "AI Energy Optimisation"
       },
       {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
-      },
-      {
-        "id": "urn:ngm:class:telecollaboration",
-        "label": "Telecollaboration"
+        "id": "urn:ngm:class:digital-identity",
+        "label": "Digital Identity"
       }
     ],
     "uses": [
@@ -508,8 +513,8 @@
         "label": "Basel Committee on Banking Supervision"
       },
       {
-        "id": "urn:ngm:class:financial-action-task-force",
-        "label": "Financial Action Task Force"
+        "id": "urn:ngm:class:fatf",
+        "label": "FATF"
       },
       {
         "id": "urn:ngm:class:bank-secrecy-act",
@@ -576,8 +581,8 @@
         "label": "Financial Regulation"
       },
       {
-        "id": "urn:ngm:class:regtech",
-        "label": "RegTech"
+        "id": "urn:ngm:class:regulatory-technology",
+        "label": "Regulatory Technology"
       },
       {
         "id": "urn:ngm:class:bc-defi-and-economics",
@@ -623,7 +628,7 @@
       "label": "BC-0457-aml-kyc-compliance"
     },
     {
-      "slug": "mica-regulation",
+      "slug": "mica",
       "label": "BC-0482-eu-mica-regulation"
     },
     {
@@ -715,7 +720,7 @@
       "label": "G7 Summit Paris July 1989"
     },
     {
-      "slug": "ico",
+      "slug": "initial-coin-offering",
       "label": "ICO"
     },
     {
@@ -731,8 +736,8 @@
       "label": "Monero"
     },
     {
-      "slug": "non-fungible-token",
-      "label": "Non-Fungible Token"
+      "slug": "nft",
+      "label": "NFT"
     },
     {
       "slug": "non-fungible-tokens",
@@ -813,5 +818,92 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://www.fatf-gafi.org/en/publications/Fatfrecommendations/Fatf-recommendations.html"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://www.fatf-gafi.org/en/publications/Fatfrecommendations/Guidance-rba-virtual-assets-2021.html"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.fatf-gafi.org/en/the-fatf/history-of-the-fatf.html"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.fatf-gafi.org/en/publications/Fatfgeneral/fatf-statement-russia.html"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.fatf-gafi.org/content/fatf-gafi/en/publications/Fatfrecommendations/targeted-update-virtual-assets-vasps-2025.html"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://www.fatf-gafi.org/en/publications/Fatfrecommendations/update-Recommendation-16-payment-transparency-june-2025.html"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.fatf-gafi.org/en/the-fatf/who-we-are/members-and-observers.html"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.fatf-gafi.org/en/publications/Fatfgeneral/outcomes-fatf-plenary-october-2026.html"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.fatf-gafi.org/en/publications/High-risk-and-other-monitored-jurisdictions/call-for-action-october-2026.html"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.fatf-gafi.org/en/publications/High-risk-and-other-monitored-jurisdictions/increased-monitoring-october-2026.html"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.fatf-gafi.org/content/dam/fatf-gafi/recommendations/2025-Targeted-Upate-VA-VASPs.pdf"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://www.fatf-gafi.org/content/dam/fatf-gafi/recommendations/Explanatory%20Note%20for%20Revised%20R.16.pdf.coredownload.pdf"
+    },
+    {
+      "id": "13",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:32023R1113"
+    },
+    {
+      "id": "14",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1624"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.fca.org.uk/firms/cryptoassets-travel-rule"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.justice.gov/archives/opa/pr/binance-and-ceo-plead-guilty-federal-charges-4b-resolution"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.dfs.ny.gov/reports_and_publications/press_releases/pr202301041"
+    }
+  ]
 }

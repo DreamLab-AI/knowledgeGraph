@@ -20,7 +20,7 @@ enables:
   - urn:ngm:class:real-time-processing
 uses:
   - urn:ngm:class:sensor-fusion
-  - urn:ngm:class:imu
+  - urn:ngm:class:inertial-measurement-unit
   - urn:ngm:class:lidar
   - urn:ngm:class:camera
 relatedTo:

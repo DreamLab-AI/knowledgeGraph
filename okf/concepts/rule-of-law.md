@@ -4,7 +4,7 @@ type: Class
 title: Rule of Law
 resource: urn:ngm:class:rule-of-law
 domain: infrastructure
-description: The constitutional and institutional principle that all persons, institutions, and entities—including AI systems and their operators—are accountable to laws that are publicly promulgated, equally enforced, independently adjudicated, and consistent with international human rights norms. Applied to AI governance, the rule of law requires legal certainty, non-arbitrary decision-making, procedural fai
+description: The rule of law is the constitutional principle that public power and private conduct alike are governed by laws that are publicly known, prospective, equally applied and enforced through independent courts, rather than by arbitrary will. It ranges from thin, procedural accounts of legal form to thicker accounts that include human rights. In AI governance it demands legal certainty, reasoned and r
 maturity: emerging
 quality: 0
 is-a:
@@ -20,9 +20,9 @@ supports:
 relatedTo:
   - urn:ngm:class:compliance-framework
   - urn:ngm:class:ai-governance
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:59:51Z"}
 ---
 
 # Rule of Law
 
-The constitutional and institutional principle that all persons, institutions, and entities—including AI systems and their operators—are accountable to laws that are publicly promulgated, equally enforced, independently adjudicated, and consistent with international human rights norms. Applied to AI governance, the rule of law requires legal certainty, non-arbitrary decision-making, procedural fairness, and effective remedies for AI-related harms.
+The rule of law is the constitutional principle that public power and private conduct alike are governed by laws that are publicly known, prospective, equally applied and enforced through independent courts, rather than by arbitrary will. It ranges from thin, procedural accounts of legal form to thicker accounts that include human rights. In AI governance it demands legal certainty, reasoned and reviewable decisions, accountable operators and effective remedies for algorithmic harm.

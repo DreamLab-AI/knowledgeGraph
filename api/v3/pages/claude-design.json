@@ -39,10 +39,6 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:claude",
-        "label": "Claude"
-      },
-      {
         "id": "urn:ngm:class:image-generation",
         "label": "Image Generation"
       }
@@ -75,9 +71,9 @@
       "slug": "agent-based-modelling"
     },
     {
-      "id": "urn:ngm:class:ai-agents",
-      "label": "AI Agents",
-      "slug": "ai-agents"
+      "id": "urn:ngm:class:ai-agent",
+      "label": "AI Agent",
+      "slug": "ai-agent"
     },
     {
       "id": "urn:ngm:class:ai-application",
@@ -180,11 +176,6 @@
       "slug": "cognitive-science"
     },
     {
-      "id": "urn:ngm:class:complex-systems-science",
-      "label": "Complex Systems Science",
-      "slug": "complex-systems-science"
-    },
-    {
       "id": "urn:ngm:class:complexity-science",
       "label": "Complexity Science",
       "slug": "complexity-science"
@@ -203,11 +194,6 @@
       "id": "urn:ngm:class:hybrid-ai",
       "label": "Hybrid AI",
       "slug": "hybrid-ai"
-    },
-    {
-      "id": "urn:ngm:class:machine-learning-discipline-models",
-      "label": "Machine Learning Models",
-      "slug": "machine-learning-discipline-models"
     },
     {
       "id": "urn:ngm:class:model",
@@ -677,12 +663,12 @@
         "label": "Artificial Intelligence"
       },
       {
-        "id": "urn:ngm:class:complex-systems-science",
-        "label": "Complex Systems Science"
-      },
-      {
         "id": "urn:ngm:class:complexity-science",
         "label": "Complexity Science"
+      },
+      {
+        "id": "urn:ngm:class:computational-intelligence",
+        "label": "Computational Intelligence"
       },
       {
         "id": "urn:ngm:class:computational-social-science",
@@ -707,10 +693,6 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:agentic-ai",
-        "label": "Agentic AI"
-      },
-      {
         "id": "urn:ngm:class:ai-alignment",
         "label": "AI Alignment"
       },
@@ -731,12 +713,16 @@
         "label": "Enterprise AI Adoption"
       },
       {
-        "id": "urn:ngm:class:foundation-model",
-        "label": "Foundation Model"
+        "id": "urn:ngm:class:mechanistic-interpretability",
+        "label": "Mechanistic Interpretability"
       },
       {
-        "id": "urn:ngm:class:large-language-model",
-        "label": "Large Language Model"
+        "id": "urn:ngm:class:red-teaming",
+        "label": "Red Teaming"
+      },
+      {
+        "id": "urn:ngm:class:responsible-scaling-policy",
+        "label": "Responsible Scaling Policy"
       }
     ]
   },

@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Depth Estimation is the computer vision task of recovering per-pixel distance from a camera (or a virtual viewpoint) to the surfaces of a 3D scene, producing a depth map D(u,v) \u2208 \u211d\u207a aligned to an image I(u,v) that encodes scene geometry needed for 3D reconstruction, robotic perception, augmented-...",
+  "definition": "Depth Estimation is the computer vision task of recovering, for each pixel of an image, the distance from the camera to the visible scene surface, producing a depth map aligned to that image. Depth can be triangulated from stereo pairs or multiple views, measured with active sensors such as time-of-flight or structured-light cameras, or learned from a single image, where models predict either relative depth, known only up to an unknown scale and shift, or metric depth in real units.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-technique",
@@ -78,10 +78,6 @@
       {
         "id": "urn:ngm:class:point-cloud",
         "label": "Point Cloud"
-      },
-      {
-        "id": "urn:ngm:class:loss-function",
-        "label": "Photometric Loss"
       }
     ],
     "requires": [
@@ -108,10 +104,6 @@
       {
         "id": "urn:ngm:class:image-pair",
         "label": "Image Pair"
-      },
-      {
-        "id": "urn:ngm:class:optimisation",
-        "label": "Optimization"
       }
     ],
     "enables": [
@@ -154,12 +146,12 @@
         "label": "Convolutional Neural Networks"
       },
       {
-        "id": "urn:ngm:class:vision-transformers",
-        "label": "Vision Transformers"
+        "id": "urn:ngm:class:vision-transformer",
+        "label": "Vision Transformer"
       },
       {
-        "id": "urn:ngm:class:diffusion-models",
-        "label": "Diffusion Models"
+        "id": "urn:ngm:class:diffusion-model",
+        "label": "Diffusion Model"
       },
       {
         "id": "urn:ngm:class:epipolar-geometry",
@@ -200,15 +192,11 @@
         "label": "PSMNet"
       },
       {
-        "id": "urn:ngm:class:stereo-vision",
-        "label": "RAFT-Stereo"
-      },
-      {
         "id": "urn:ngm:class:monodepth",
         "label": "MonoDepth"
       },
       {
-        "id": "urn:ngm:class:midas",
+        "id": "urn:ngm:class:midas-depth-estimation",
         "label": "MiDaS"
       },
       {
@@ -250,7 +238,12 @@
         "label": "Semantic Segmentation"
       }
     ],
-    "bridgesTo": [],
+    "bridgesTo": [
+      {
+        "id": "urn:ngm:class:robotics-perception",
+        "label": "Robotics Perception"
+      }
+    ],
     "uses": [
       {
         "id": "urn:ngm:class:lidar",
@@ -265,16 +258,12 @@
         "label": "Structured Light"
       },
       {
-        "id": "urn:ngm:class:time-of-flight-sensor",
+        "id": "urn:ngm:class:time-of-flight",
         "label": "Time-of-Flight Camera"
       },
       {
         "id": "urn:ngm:class:stereo-camera",
         "label": "Stereo Camera"
-      },
-      {
-        "id": "urn:ngm:class:time-of-flight-sensor",
-        "label": "Time-of-Flight Camera"
       },
       {
         "id": "urn:ngm:class:kinect",
@@ -299,8 +288,8 @@
         "label": "Autonomous Driving"
       },
       {
-        "id": "urn:ngm:class:robotic-manipulation",
-        "label": "Robotic Manipulation"
+        "id": "urn:ngm:class:manipulation",
+        "label": "Manipulation"
       },
       {
         "id": "urn:ngm:class:visual-odometry",
@@ -311,8 +300,8 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
       },
       {
         "id": "urn:ngm:class:telepresence",
@@ -337,10 +326,6 @@
         "label": "ScanNet"
       },
       {
-        "id": "urn:ngm:class:stereo-vision",
-        "label": "Middlebury Stereo"
-      },
-      {
         "id": "urn:ngm:class:da-2k",
         "label": "DA-2K"
       },
@@ -360,8 +345,8 @@
         "label": "Monocular 3D Object Detection"
       },
       {
-        "id": "urn:ngm:class:ne-rf",
-        "label": "NeRF"
+        "id": "urn:ngm:class:neural-radiance-field",
+        "label": "Neural Radiance Field"
       },
       {
         "id": "urn:ngm:class:visual-slam",
@@ -374,10 +359,6 @@
       {
         "id": "urn:ngm:class:photogrammetry",
         "label": "Photogrammetry"
-      },
-      {
-        "id": "urn:ngm:class:object-detection",
-        "label": "Monocular 3D Object Detection"
       },
       {
         "id": "urn:ngm:class:depth-completion",
@@ -543,7 +524,7 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
@@ -559,8 +540,8 @@
         "label": "Human Computer Interaction"
       },
       {
-        "id": "urn:ngm:class:robotics-perception",
-        "label": "Robotics Perception"
+        "id": "urn:ngm:class:spatial-computing",
+        "label": "Spatial Computing"
       }
     ],
     "uses": [
@@ -593,8 +574,8 @@
         "label": "Deep Learning"
       },
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       }
     ],
     "standardizedBy": [
@@ -621,8 +602,8 @@
         "label": "Perception System"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:intelligent-virtual-entity",
@@ -637,10 +618,6 @@
       {
         "id": "urn:ngm:class:ai-application",
         "label": "AI Application"
-      },
-      {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
       },
       {
         "id": "urn:ngm:class:neural-network",
@@ -659,12 +636,16 @@
         "label": "Semantic Segmentation"
       },
       {
-        "id": "urn:ngm:class:universal-scene-description",
-        "label": "Universal Scene Description"
+        "id": "urn:ngm:class:ar-scene-graph",
+        "label": "Ar Scene Graph"
       },
       {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
+      },
+      {
+        "id": "urn:ngm:class:mixed-reality",
+        "label": "Mixed Reality"
       }
     ]
   },
@@ -898,8 +879,8 @@
       "label": "Multi-View Stereo"
     },
     {
-      "slug": "ne-rf",
-      "label": "NeRF"
+      "slug": "neural-radiance-field",
+      "label": "Neural Radiance Field"
     },
     {
       "slug": "newcombe-et-al-2011-kinect-fusion",
@@ -962,8 +943,8 @@
       "label": "RGB-D Camera"
     },
     {
-      "slug": "robotic-manipulation",
-      "label": "Robotic Manipulation"
+      "slug": "manipulation",
+      "label": "Manipulation"
     },
     {
       "slug": "robotic-perception-domain",
@@ -1066,14 +1047,6 @@
       "label": "AI-GroundedDomain"
     },
     {
-      "slug": "computer-vision",
-      "label": "Computer Vision"
-    },
-    {
-      "slug": "diffusion-models",
-      "label": "Diffusion Models"
-    },
-    {
       "slug": "digital-twin",
       "label": "Digital Twin"
     },
@@ -1106,7 +1079,7 @@
       "label": "Semantic Segmentation"
     },
     {
-      "slug": "slam",
+      "slug": "simultaneous-localisation-and-mapping",
       "label": "SLAM"
     },
     {
@@ -1130,6 +1103,14 @@
     {
       "slug": "computational-photography",
       "label": "Computational Photography"
+    },
+    {
+      "slug": "conditional-image-generation",
+      "label": "Conditional Image Generation"
+    },
+    {
+      "slug": "conditioning-preprocessor",
+      "label": "Conditioning Preprocessor"
     },
     {
       "slug": "control-net-conditioning",
@@ -1186,11 +1167,196 @@
     {
       "slug": "segmentation-and-identification",
       "label": "Segmentation and Identification"
+    },
+    {
+      "slug": "skip-connection-injection",
+      "label": "Skip Connection Injection"
+    },
+    {
+      "slug": "spatial-conditioning",
+      "label": "Spatial Conditioning"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "depth-anything-2024",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2401.10891"
+    },
+    {
+      "id": "mmde-survey-2025",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2501.11841"
+    },
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.cambridge.org/core/books/multiple-view-geometry-in-computer-vision/0B6F289C78B2B23F596CAA76D3D43F7A"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://link.springer.com/article/10.1023/A:1014573219977"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://ieeexplore.ieee.org/document/4359315"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://openaccess.thecvf.com/content_cvpr_2016/html/Schonberger_Structure-From-Motion_Revisited_CVPR_2016_paper.html"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1512.02134"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1703.04309"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1803.08669"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2109.07547"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.cvlibs.net/datasets/kitti/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1406.2283"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1609.03677"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1704.07813"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1806.01260"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1907.01341"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2103.13413"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2302.12288"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2401.10891"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2406.09414"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2312.02145"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2409.18124"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2403.18913"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2404.15206"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2410.02073"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://huggingface.co/apple/DepthPro2"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2312.14132"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://github.com/facebookresearch/vggt"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2511.10647"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://github.com/ByteDance-Seed/depth-anything-3"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2003.08934"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2308.04079"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://developers.google.com/ar/develop/depth"
+    },
+    {
+      "id": "32",
+      "rel": "reference",
+      "resource": "https://developer.apple.com/documentation/arkit/arframe/scenedepth"
+    },
+    {
+      "id": "33",
+      "rel": "reference",
+      "resource": "https://cs.nyu.edu/~fergus/datasets/nyu_depth_v2.html"
+    }
+  ]
 }

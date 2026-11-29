@@ -294,6 +294,10 @@
         "label": "Deep Learning"
       },
       {
+        "id": "urn:ngm:class:generalisation",
+        "label": "Generalisation"
+      },
+      {
         "id": "urn:ngm:class:model-accuracy",
         "label": "Model Accuracy"
       },
@@ -316,10 +320,6 @@
       {
         "id": "urn:ngm:class:real-time-analytics",
         "label": "Real-Time Analytics"
-      },
-      {
-        "id": "urn:ngm:class:continuous-training",
-        "label": "Continuous Training"
       }
     ],
     "dependsOn": [
@@ -506,6 +506,10 @@
         "label": "Natural Language Processing"
       },
       {
+        "id": "urn:ngm:class:recommendation-system",
+        "label": "Recommendation System"
+      },
+      {
         "id": "urn:ngm:class:time-series-analysis",
         "label": "Time Series Analysis"
       },
@@ -520,10 +524,6 @@
       {
         "id": "urn:ngm:class:model-governance",
         "label": "Model Governance"
-      },
-      {
-        "id": "urn:ngm:class:artificial-intelligence",
-        "label": "Artificial Intelligence"
       }
     ],
     "standardizedBy": [
@@ -548,8 +548,8 @@
         "label": "GDPR"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -617,12 +617,12 @@
   ],
   "backlinks": [
     {
-      "slug": "ai-group-formation",
-      "label": "AI Group Formation"
+      "slug": "ai-development",
+      "label": "AI Development"
     },
     {
-      "slug": "ai-model-development",
-      "label": "AI Model Development"
+      "slug": "ai-group-formation",
+      "label": "AI Group Formation"
     },
     {
       "slug": "activity-data",
@@ -693,12 +693,28 @@
       "label": "Feature Attribution"
     },
     {
+      "slug": "feature-representation",
+      "label": "Feature Representation"
+    },
+    {
       "slug": "hyper-personalisation",
       "label": "Hyper personalisation"
     },
     {
+      "slug": "k-nearest-neighbours",
+      "label": "K-Nearest Neighbours"
+    },
+    {
+      "slug": "logistic-regression",
+      "label": "Logistic Regression"
+    },
+    {
       "slug": "machine-learning-pipeline",
       "label": "Machine Learning Pipeline"
+    },
+    {
+      "slug": "spam-filtering",
+      "label": "Spam Filtering"
     }
   ],
   "reviewBinding": {

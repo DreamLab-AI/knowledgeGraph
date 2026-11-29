@@ -296,8 +296,8 @@
       "label": "ISO/IEC 22989:2022"
     },
     {
-      "slug": "iso-iec-23053-2022",
-      "label": "ISO/IEC 23053:2022"
+      "slug": "iso-iec-23053",
+      "label": "ISO-IEC 23053"
     },
     {
       "slug": "iso-iec-23894-2023",
@@ -366,8 +366,8 @@
       "label": "Architecture"
     },
     {
-      "slug": "attention",
-      "label": "Attention"
+      "slug": "attention-mechanism",
+      "label": "Attention Mechanism"
     },
     {
       "slug": "audio-generation",
@@ -376,10 +376,6 @@
     {
       "slug": "audio-processing",
       "label": "Audio Processing"
-    },
-    {
-      "slug": "audio-signal-processing",
-      "label": "Audio Signal Processing"
     },
     {
       "slug": "audio-synthesis",
@@ -462,6 +458,10 @@
       "label": "Deep Reinforcement Learning"
     },
     {
+      "slug": "face-detection",
+      "label": "Face Detection"
+    },
+    {
       "slug": "facial-action-coding-system",
       "label": "Facial Action Coding System"
     },
@@ -472,6 +472,10 @@
     {
       "slug": "feature-map",
       "label": "Feature Map"
+    },
+    {
+      "slug": "feature-representation",
+      "label": "Feature Representation"
     },
     {
       "slug": "feed-forward-network",
@@ -494,12 +498,28 @@
       "label": "Image Classification"
     },
     {
+      "slug": "imagenet",
+      "label": "ImageNet"
+    },
+    {
       "slug": "medical-imaging-ai",
       "label": "Medical Imaging AI"
     },
     {
+      "slug": "mel-spectrogram",
+      "label": "Mel-Spectrogram"
+    },
+    {
+      "slug": "midas-depth-estimation",
+      "label": "MiDaS Depth Estimation"
+    },
+    {
       "slug": "motion-capture",
       "label": "Motion Capture"
+    },
+    {
+      "slug": "multi-label-classification",
+      "label": "Multi-Label Classification"
     },
     {
       "slug": "neural-network",
@@ -530,6 +550,10 @@
       "label": "Scene Capture and Reconstruction"
     },
     {
+      "slug": "source-separation",
+      "label": "Source Separation"
+    },
+    {
       "slug": "style-transfer",
       "label": "Style Transfer"
     },
@@ -538,20 +562,16 @@
       "label": "Super Resolution"
     },
     {
-      "slug": "transformer",
-      "label": "Transformer"
-    },
-    {
-      "slug": "transformers",
-      "label": "Transformers"
+      "slug": "transformer-architecture",
+      "label": "Transformer Architecture"
     },
     {
       "slug": "u-net",
       "label": "U-Net"
     },
     {
-      "slug": "variational-autoencoders",
-      "label": "Variational Autoencoders"
+      "slug": "variational-autoencoder",
+      "label": "Variational Autoencoder"
     },
     {
       "slug": "wave-net",

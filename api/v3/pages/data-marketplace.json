@@ -125,10 +125,6 @@
         "label": "Identity System"
       },
       {
-        "id": "urn:ngm:class:identity-systems",
-        "label": "Identity Systems"
-      },
-      {
         "id": "urn:ngm:class:smart-contract",
         "label": "Smart Contract"
       },
@@ -143,6 +139,10 @@
       {
         "id": "urn:ngm:class:real-time-rendering",
         "label": "Real-Time Rendering"
+      },
+      {
+        "id": "urn:ngm:class:sensor-fusion",
+        "label": "Sensor Fusion"
       }
     ],
     "enables": [

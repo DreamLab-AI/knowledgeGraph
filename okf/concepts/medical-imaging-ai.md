@@ -31,7 +31,7 @@ uses:
   - urn:ngm:class:convolutional-neural-network
   - urn:ngm:class:computer-vision
   - urn:ngm:class:deep-learning
-  - urn:ngm:class:transformer
+  - urn:ngm:class:transformer-architecture
   - urn:ngm:class:transfer-learning
 standardizedBy:
   - urn:ngm:class:hl7-fhir

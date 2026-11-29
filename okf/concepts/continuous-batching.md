@@ -4,7 +4,7 @@ type: Class
 title: Continuous Batching
 resource: urn:ngm:class:continuous-batching
 domain: artificial-intelligence
-description: Continuous batching is a large language model serving technique in which the inference scheduler admits and evicts requests at the granularity of individual decoding steps rather than running a whole batch to completion before starting the next. As soon as any sequence in the batch finishes generating, its slot is freed and a queued request takes its place, keeping the GPU saturated and dramatical
+description: Continuous batching, also called iteration-level scheduling or in-flight batching, is a scheduling technique for serving autoregressive language models in which requests join and leave the running batch after every decoding step rather than waiting for a whole batch to finish. A finished sequence frees its slot and its key-value cache memory at once, and a queued request takes its place on the nex
 maturity: established
 quality: 0.91
 is-a:
@@ -76,7 +76,7 @@ relatedTo:
   - urn:ngm:class:flash-attention
   - urn:ngm:class:quantisation
   - urn:ngm:class:retrieval-augmented-generation
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:pipeline-parallelism
   - urn:ngm:class:model-optimisation-and-performance
   - urn:ngm:class:mixture-of-experts
@@ -87,9 +87,9 @@ relatedTo:
   - urn:ngm:class:federated-learning
   - urn:ngm:class:reinforcement-learning
   - urn:ngm:class:vertex-ai
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Continuous Batching
 
-Continuous batching is a large language model serving technique in which the inference scheduler admits and evicts requests at the granularity of individual decoding steps rather than running a whole batch to completion before starting the next. As soon as any sequence in the batch finishes generating, its slot is freed and a queued request takes its place, keeping the GPU saturated and dramatically improving throughput and latency under heterogeneous request lengths. It is a defining feature of modern inference engines such as vLLM and is typically combined with paged attention and a shared key-value cache.
+Continuous batching, also called iteration-level scheduling or in-flight batching, is a scheduling technique for serving autoregressive language models in which requests join and leave the running batch after every decoding step rather than waiting for a whole batch to finish. A finished sequence frees its slot and its key-value cache memory at once, and a queued request takes its place on the next forward pass. It is the default scheduling model of modern inference engines.

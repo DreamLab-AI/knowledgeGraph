@@ -22,7 +22,7 @@ implements:
   - urn:ngm:class:publish-subscribe-pattern
 bridgesTo:
   - urn:ngm:class:infrastructure
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:robot-operating-system
   - urn:ngm:class:dds-middleware
 uses:

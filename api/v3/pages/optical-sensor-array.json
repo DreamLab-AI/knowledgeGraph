@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A multi-element optical sensing arrangement comprising spatially distributed photodetectors\u2014including CCD (Charge-Coupled Device) arrays, CMOS (Complementary Metal-Oxide-Semiconductor) image sensors, SPAD (Single-Photon Avalanche Diode) arrays, InGaAs infrared arrays, avalanche photodiode (APD) a...",
+  "definition": "An optical sensor array is a regular arrangement of many photodetectors on one substrate that samples light across space, and often across time or wavelength, in a single readout. The elements are typically charge-coupled device, CMOS, single-photon avalanche diode or compound-semiconductor pixels, and each converts incident photons into an electrical signal. Arrays form the sensing layer of cameras, depth sensors, spectrometers, astronomical focal planes and robotic and extended-reality perception systems.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:robo-perception",
@@ -84,8 +84,8 @@
         "label": "Lens and Camera Calibration"
       },
       {
-        "id": "urn:ngm:class:infrared-sensor",
-        "label": "Infrared Sensor"
+        "id": "urn:ngm:class:analog-to-digital-converter",
+        "label": "Analog To Digital Converter"
       }
     ],
     "requires": [
@@ -160,8 +160,16 @@
         "label": "Point Cloud"
       },
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
+      },
+      {
+        "id": "urn:ngm:class:foveated-rendering",
+        "label": "Foveated Rendering"
+      },
+      {
+        "id": "urn:ngm:class:hyperspectral-imaging",
+        "label": "Hyperspectral Imaging"
       }
     ],
     "dependsOn": [
@@ -182,8 +190,8 @@
         "label": "Real-time Processing"
       },
       {
-        "id": "urn:ngm:class:edge-computing-architecture",
-        "label": "Edge Computing Architecture"
+        "id": "urn:ngm:class:edge-computing",
+        "label": "Edge Computing"
       },
       {
         "id": "urn:ngm:class:embedded-ai-frameworks",
@@ -192,6 +200,10 @@
       {
         "id": "urn:ngm:class:digital-signal-processing",
         "label": "Digital Signal Processing"
+      },
+      {
+        "id": "urn:ngm:class:semiconductor-manufacturing",
+        "label": "Semiconductor Manufacturing"
       }
     ],
     "implements": [
@@ -238,12 +250,12 @@
         "label": "Force Torque Sensor"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
-        "label": "Io T Sensors"
+        "id": "urn:ngm:class:iot-sensor",
+        "label": "IoT Sensor"
       },
       {
         "id": "urn:ngm:class:io-t-sensor-network",
-        "label": "Iot Sensor Network"
+        "label": "IoT Sensor Network"
       }
     ],
     "bridgesTo": [],
@@ -257,8 +269,8 @@
         "label": "Digital Signal Processing"
       },
       {
-        "id": "urn:ngm:class:edge-computing-architecture",
-        "label": "Edge Computing Architecture"
+        "id": "urn:ngm:class:edge-computing",
+        "label": "Edge Computing"
       },
       {
         "id": "urn:ngm:class:embedded-ai-frameworks",
@@ -287,8 +299,8 @@
         "label": "AR Technology"
       },
       {
-        "id": "urn:ngm:class:augmented-reality-ar",
-        "label": "Augmented Reality (AR)"
+        "id": "urn:ngm:class:augmented-reality",
+        "label": "Augmented Reality"
       },
       {
         "id": "urn:ngm:class:autonomous-robot",
@@ -325,10 +337,6 @@
       {
         "id": "urn:ngm:class:spatial-computing",
         "label": "Spatial Computing"
-      },
-      {
-        "id": "urn:ngm:class:spatial-computing-paradigm",
-        "label": "Spatial Computing Paradigm"
       }
     ],
     "standardizedBy": [
@@ -368,10 +376,6 @@
         "label": "AR Technology"
       },
       {
-        "id": "urn:ngm:class:computer-vision-system",
-        "label": "Computer Vision System"
-      },
-      {
         "id": "urn:ngm:class:depth-sensing",
         "label": "Depth Sensing"
       },
@@ -400,16 +404,12 @@
         "label": "Neural Rendering"
       },
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
       },
       {
         "id": "urn:ngm:class:spatial-computing",
         "label": "Spatial Computing"
-      },
-      {
-        "id": "urn:ngm:class:spatial-computing-paradigm",
-        "label": "Spatial Computing Paradigm"
       }
     ]
   },
@@ -508,7 +508,7 @@
   "inheritedRelations": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:imu",
+        "id": "urn:ngm:class:inertial-measurement-unit",
         "label": "IMU"
       },
       {
@@ -524,8 +524,8 @@
         "label": "Sensor Fusion"
       },
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
       },
       {
         "id": "urn:ngm:class:stereo-camera",
@@ -592,20 +592,20 @@
         "label": "Perception"
       },
       {
+        "id": "urn:ngm:class:perception-system",
+        "label": "Perception System"
+      },
+      {
+        "id": "urn:ngm:class:real-time-control",
+        "label": "Real-Time Control"
+      },
+      {
         "id": "urn:ngm:class:sensor-fusion",
         "label": "Sensor Fusion"
       },
       {
-        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
-        "label": "Simultaneous Localisation and Mapping"
-      },
-      {
-        "id": "urn:ngm:class:grasp-planning",
-        "label": "Grasp Planning"
-      },
-      {
-        "id": "urn:ngm:class:mapping",
-        "label": "Mapping"
+        "id": "urn:ngm:class:state-estimation",
+        "label": "State Estimation"
       }
     ],
     "dependsOn": [
@@ -712,12 +712,28 @@
     ],
     "bridgesTo": [
       {
+        "id": "urn:ngm:class:digital-twin",
+        "label": "Digital Twin"
+      },
+      {
         "id": "urn:ngm:class:edge-computing",
         "label": "Edge Computing"
       },
       {
+        "id": "urn:ngm:class:internet-of-things",
+        "label": "Internet of Things"
+      },
+      {
+        "id": "urn:ngm:class:lidar",
+        "label": "Lidar"
+      },
+      {
         "id": "urn:ngm:class:machine-learning",
         "label": "Machine Learning"
+      },
+      {
+        "id": "urn:ngm:class:radar",
+        "label": "Radar"
       },
       {
         "id": "urn:ngm:class:spatial-computing",
@@ -726,28 +742,16 @@
       {
         "id": "urn:ngm:class:environmental-sensor",
         "label": "Environmental Sensor"
-      },
-      {
-        "id": "urn:ngm:class:computer-vision",
-        "label": "Computer Vision"
-      },
-      {
-        "id": "urn:ngm:class:robotics-perception",
-        "label": "Robotics Perception"
-      },
-      {
-        "id": "urn:ngm:class:neural-processing-unit",
-        "label": "Neural Processing Unit"
-      },
-      {
-        "id": "urn:ngm:class:trusted-execution-environment",
-        "label": "Trusted Execution Environment"
       }
     ],
     "uses": [
       {
         "id": "urn:ngm:class:kalman-filter",
         "label": "Kalman Filter"
+      },
+      {
+        "id": "urn:ngm:class:point-cloud",
+        "label": "Point Cloud"
       },
       {
         "id": "urn:ngm:class:real-time-operating-system",
@@ -772,16 +776,20 @@
       {
         "id": "urn:ngm:class:point-cloud-processing",
         "label": "Point Cloud Processing"
-      },
-      {
-        "id": "urn:ngm:class:sensor-fusion",
-        "label": "Sensor Fusion"
       }
     ],
     "supports": [
       {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
+      },
+      {
+        "id": "urn:ngm:class:object-detection",
+        "label": "Object Detection"
+      },
+      {
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
       },
       {
         "id": "urn:ngm:class:agricultural-robotics",
@@ -802,14 +810,6 @@
       {
         "id": "urn:ngm:class:mobile-manipulation",
         "label": "Mobile Manipulation"
-      },
-      {
-        "id": "urn:ngm:class:surgical-robotics",
-        "label": "Surgical Robotics"
-      },
-      {
-        "id": "urn:ngm:class:industrial-robot",
-        "label": "Industrial Robot"
       }
     ],
     "standardizedBy": [
@@ -852,6 +852,14 @@
         "label": "IoT Device"
       },
       {
+        "id": "urn:ngm:class:perception-system",
+        "label": "Perception System"
+      },
+      {
+        "id": "urn:ngm:class:robotic-system",
+        "label": "Robotic System"
+      },
+      {
         "id": "urn:ngm:class:robotics-systems",
         "label": "Robotics Systems"
       },
@@ -866,10 +874,6 @@
       {
         "id": "urn:ngm:class:embedded-system",
         "label": "Embedded System"
-      },
-      {
-        "id": "urn:ngm:class:robotic-system",
-        "label": "Robotic System"
       },
       {
         "id": "urn:ngm:class:robotics",
@@ -898,16 +902,16 @@
         "label": "Data Acquisition"
       },
       {
-        "id": "urn:ngm:class:telemetry",
-        "label": "Telemetry"
+        "id": "urn:ngm:class:machine-learning",
+        "label": "Machine Learning"
       },
       {
-        "id": "urn:ngm:class:3-d-perception",
-        "label": "3D Perception"
+        "id": "urn:ngm:class:robotics",
+        "label": "Robotics"
       },
       {
-        "id": "urn:ngm:class:bird-s-eye-view-perception",
-        "label": "Bird's-Eye-View Perception"
+        "id": "urn:ngm:class:sensor-technology",
+        "label": "Sensor Technology"
       }
     ]
   },
@@ -933,8 +937,8 @@
       "label": "AR Technology"
     },
     {
-      "slug": "augmented-reality-ar",
-      "label": "Augmented Reality (AR)"
+      "slug": "augmented-reality",
+      "label": "Augmented Reality"
     },
     {
       "slug": "autonomous-navigation",
@@ -1001,10 +1005,6 @@
       "label": "Edge Computing"
     },
     {
-      "slug": "edge-computing-architecture",
-      "label": "Edge Computing Architecture"
-    },
-    {
       "slug": "embedded-ai-frameworks",
       "label": "Embedded AI Frameworks"
     },
@@ -1067,10 +1067,6 @@
     {
       "slug": "infrared-sensor",
       "label": "Infrared Sensor"
-    },
-    {
-      "slug": "infrared-sensor",
-      "label": "InfraredSensor"
     },
     {
       "slug": "io-t-sensor-network",
@@ -1141,7 +1137,7 @@
       "label": "Sensor"
     },
     {
-      "slug": "slam",
+      "slug": "simultaneous-localisation-and-mapping",
       "label": "SLAM"
     },
     {
@@ -1167,5 +1163,102 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.nobelprize.org/prizes/physics/2009/press-release/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://qeprize.org/news/2017-qeprize-winners-image-sensors"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.jpl.nasa.gov/news/queen-elizabeth-prize-honors-digital-imaging-pioneers/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.sony-semicon.com/en/news/2021/2021121601.html"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.sony-semicon.com/en/info/2025/2025112701.html"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.st.com/resource/en/datasheet/vl53l8cx.pdf"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://jwst-docs.stsci.edu/jwst-near-infrared-camera/nircam-instrumentation/nircam-detector-overview"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.prophesee.ai/event-based-sensors/"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://www.mipi.org/specifications/csi-2"
+    },
+    {
+      "id": "10",
+      "rel": "standard",
+      "resource": "https://www.emva.org/news/new-release-4-0-of-emva-1288-standard-for-camera-characterization-in-effect/"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://www.mipi.org/press-releases/major-update-to-mipi-csi-2-camera-specification-enables-next-generation-of-always-on-low-power-machine-vision-applications"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.apple.com/apple-vision-pro/specs/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.euclid-ec.org/public/mission/vis/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://orbitaltoday.com/2025/01/15/the-esa-gaia-spacecraft-has-ended-its-life/"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.cosmos.esa.int/web/gaia/iow_20251216"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.nsf.gov/news/action-nsf-doe-vera-c-rubin-observatory-begins-capturing"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://link.aps.org/doi/10.1103/Physics.18.122"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://techcrunch.com/2025/12/15/lidar-maker-luminar-files-for-bankruptcy/"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://physicalailab.io/en/luminar-lidar-bankruptcy-microvision-iris-halo/"
+    }
+  ]
 }

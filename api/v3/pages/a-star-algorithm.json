@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "The A* algorithm is an informed best-first graph-search method that finds a least-cost path from a start node to a goal node by evaluating each candidate node n with the function f(n) = g(n) + h(n), where g(n) is the exact cost accumulated from the start node to n and h(n) is an admissible heuristic estimating the remaining cost from n to the goal. By always expanding the open-list node with the lowest f-value, A* is guaranteed to find the optimal path when h is admissible (never overestimates) and is also consistent (satisfies the triangle inequality h(n) \u2264 c(n,n') + h(n') for every edge (n,n')). A* generalises Dijkstra's algorithm by adding goal-directed heuristic guidance, and subsumes greedy best-first search as the special case g(n)=0. First described by Peter Hart, Nils Nilsson, and Bertram Raphael at the Stanford Research Institute in 1968, A* remains the most widely deployed optimal graph-search algorithm in artificial intelligence, robotics, game development, and logistics.",
+  "definition": "A* is a best-first graph [[Search Algorithm|search algorithm]] that finds a least-cost path from a start node to a goal node. It ranks candidate nodes by f(n) = g(n) + h(n), where g(n) is the cost already incurred and h(n) is a [[Heuristic Function|heuristic]] estimate of the remaining cost. With an admissible heuristic it returns optimal paths, and it is the standard method for pathfinding in games, robotics, route planning and automated planning.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:search-algorithm",
@@ -62,6 +62,10 @@
       {
         "id": "urn:ngm:class:path-planning",
         "label": "Shortest Path"
+      },
+      {
+        "id": "urn:ngm:class:heuristic-function",
+        "label": "Heuristic Function"
       }
     ],
     "requires": [
@@ -112,7 +116,7 @@
         "label": "Navigation"
       },
       {
-        "id": "urn:ngm:class:network-routing",
+        "id": "urn:ngm:class:routing",
         "label": "Network Routing"
       }
     ],
@@ -150,6 +154,10 @@
       {
         "id": "urn:ngm:class:optimisation",
         "label": "Optimisation"
+      },
+      {
+        "id": "urn:ngm:class:heuristic-search",
+        "label": "Heuristic Search"
       }
     ],
     "contrastsWith": [
@@ -280,18 +288,6 @@
         "label": "Occupancy Grid"
       },
       {
-        "id": "urn:ngm:class:ida",
-        "label": "IDA*"
-      },
-      {
-        "id": "urn:ngm:class:theta",
-        "label": "Theta*"
-      },
-      {
-        "id": "urn:ngm:class:d",
-        "label": "D*"
-      },
-      {
         "id": "urn:ngm:class:completeness",
         "label": "Completeness"
       },
@@ -334,16 +330,24 @@
   "inheritedRelations": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:informed-search",
-        "label": "Informed Search"
-      },
-      {
         "id": "urn:ngm:class:breadth-first-search",
         "label": "Breadth-First Search"
       },
       {
         "id": "urn:ngm:class:depth-first-search",
         "label": "Depth-First Search"
+      },
+      {
+        "id": "urn:ngm:class:informed-search",
+        "label": "Informed Search"
+      },
+      {
+        "id": "urn:ngm:class:minimax-algorithm",
+        "label": "Minimax Algorithm"
+      },
+      {
+        "id": "urn:ngm:class:monte-carlo-tree-search",
+        "label": "Monte Carlo Tree Search"
       },
       {
         "id": "urn:ngm:class:dijkstra-algorithm",
@@ -356,17 +360,13 @@
       {
         "id": "urn:ngm:class:computer-vision",
         "label": "Computer Vision"
-      },
-      {
-        "id": "urn:ngm:class:deep-learning",
-        "label": "Deep Learning"
-      },
-      {
-        "id": "urn:ngm:class:federated-learning",
-        "label": "Federated Learning"
       }
     ],
     "requires": [
+      {
+        "id": "urn:ngm:class:heuristic-methods",
+        "label": "Heuristic Functions"
+      },
       {
         "id": "urn:ngm:class:data-structure",
         "label": "Graph Data Structure"
@@ -406,6 +406,10 @@
         "label": "Planning"
       },
       {
+        "id": "urn:ngm:class:planning-and-scheduling",
+        "label": "Planning and Scheduling"
+      },
+      {
         "id": "urn:ngm:class:autonomous-system",
         "label": "Autonomous System"
       },
@@ -416,13 +420,17 @@
       {
         "id": "urn:ngm:class:route-planning",
         "label": "Route Planning"
-      },
-      {
-        "id": "urn:ngm:class:feature-importance",
-        "label": "Feature Importance"
       }
     ],
     "dependsOn": [
+      {
+        "id": "urn:ngm:class:optimisation",
+        "label": "Optimization"
+      },
+      {
+        "id": "urn:ngm:class:state-space-representation",
+        "label": "State Space Representation"
+      },
       {
         "id": "urn:ngm:class:data-structure",
         "label": "Data Structures"
@@ -444,6 +452,10 @@
       {
         "id": "urn:ngm:class:depth-first-search",
         "label": "Depth-First Search"
+      },
+      {
+        "id": "urn:ngm:class:dynamic-programming",
+        "label": "Dynamic Programming"
       }
     ],
     "contrastsWith": [
@@ -470,6 +482,10 @@
         "label": "Information Retrieval"
       },
       {
+        "id": "urn:ngm:class:robotics",
+        "label": "Robotics"
+      },
+      {
         "id": "urn:ngm:class:route-planning",
         "label": "Route Planning"
       },
@@ -492,13 +508,13 @@
       {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
-      },
-      {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
       }
     ],
     "uses": [
+      {
+        "id": "urn:ngm:class:data-structure",
+        "label": "Data Structures"
+      },
       {
         "id": "urn:ngm:class:heuristic-methods",
         "label": "Heuristic Methods"
@@ -521,6 +537,14 @@
       }
     ],
     "supports": [
+      {
+        "id": "urn:ngm:class:machine-learning",
+        "label": "Machine Learning"
+      },
+      {
+        "id": "urn:ngm:class:natural-language-processing",
+        "label": "Natural Language Processing"
+      },
       {
         "id": "urn:ngm:class:automated-planning",
         "label": "Automated Planning"
@@ -771,5 +795,77 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://ieeexplore.ieee.org/document/4082128/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/0004-3702(70)90007-x"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://cse.sc.edu/~mgv/csce580f11/gradPres/korf_IDAStar_1985.pdf"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.5555/1070432.1070455"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://aaai.org/papers/7994-online-graph-pruning-for-pathfinding-on-grid-maps/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://aaai.org/papers/00476-AAAI02-072-d-lite/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://aaai.org/papers/ws08-10-006-practical-search-techniques-in-path-planning-for-autonomous-driving/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/abs/10.1016/j.artint.2014.11.006"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://github.com/recastnavigation/recastnavigation"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.movingai.com/benchmarks/grids.html"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.movingai.com/benchmarks/mapf.html"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://docs.nav2.org/jazzy/configuration_and_development/navigation_plugins/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.5555/1788888.1788912"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "http://proceedings.mlr.press/v139/yonetani21a.html"
+    }
+  ]
 }

@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "ComfyUI Workflows are node-based directed acyclic graph (DAG) pipelines for Stable Diffusion and broader generative AI inference, implemented within the ComfyUI open-source graphical interface developed by comfyanonymous (first commit January 2023), in which discrete processing operations...",
+  "definition": "A ComfyUI workflow is a directed graph of nodes and links, built in the ComfyUI editor, that describes how a generative model produces images, video, audio or 3D output, with each node performing one step such as loading a checkpoint, encoding a prompt, sampling or decoding. It is stored as JSON in either a save format, which keeps canvas layout and groups for reopening in the editor, or an API format, which holds only each node's ID, type and inputs, with links expressed as references to other nodes' outputs, and is the form the server accepts for programmatic execution.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:generative-model",
@@ -30,7 +30,7 @@
       "label": "Generative AI Pipeline"
     },
     {
-      "id": "urn:ngm:class:node-based-visual-programming",
+      "id": "urn:ngm:class:node-graph-visual-programming-interface",
       "label": "Node-Based Visual Programming"
     },
     {
@@ -102,8 +102,8 @@
         "label": "GPU Compute"
       },
       {
-        "id": "urn:ngm:class:model-checkpoint",
-        "label": "Model Checkpoint"
+        "id": "urn:ngm:class:checkpoints",
+        "label": "Checkpoints"
       },
       {
         "id": "urn:ngm:class:py-torch",
@@ -120,6 +120,10 @@
       {
         "id": "urn:ngm:class:stable-diffusion",
         "label": "Stable Diffusion"
+      },
+      {
+        "id": "urn:ngm:class:comfy-ui",
+        "label": "Comfy Ui"
       }
     ],
     "enables": [
@@ -150,10 +154,6 @@
       {
         "id": "urn:ngm:class:style-transfer",
         "label": "Style Transfer"
-      },
-      {
-        "id": "urn:ngm:class:image-to-image",
-        "label": "Image-to-Image Generation"
       },
       {
         "id": "urn:ngm:class:image-upscaling",
@@ -204,6 +204,10 @@
       {
         "id": "urn:ngm:class:latent-space",
         "label": "Latent Space"
+      },
+      {
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       }
     ],
     "implements": [
@@ -266,7 +270,7 @@
         "label": "CUDA"
       },
       {
-        "id": "urn:ngm:class:hugging-face-hub",
+        "id": "urn:ngm:class:hugging-face-model-hub",
         "label": "HuggingFace Hub"
       },
       {
@@ -282,16 +286,12 @@
         "label": "REST API"
       },
       {
-        "id": "urn:ngm:class:web-socket-protocol",
-        "label": "WebSocket Protocol"
+        "id": "urn:ngm:class:web-socket",
+        "label": "WebSocket"
       },
       {
         "id": "urn:ngm:class:png-metadata-embedding",
         "label": "PNG Metadata Embedding"
-      },
-      {
-        "id": "urn:ngm:class:hugging-face-hub",
-        "label": "Hugging Face Hub"
       }
     ],
     "supports": [
@@ -334,14 +334,6 @@
       {
         "id": "urn:ngm:class:wan2-1-video",
         "label": "Wan2.1 Video"
-      },
-      {
-        "id": "urn:ngm:class:real-esrgan",
-        "label": "ESRGAN Upscaling"
-      },
-      {
-        "id": "urn:ngm:class:gfpgan",
-        "label": "GFPGAN Face Restoration"
       }
     ],
     "standardizedBy": [
@@ -407,6 +399,14 @@
       {
         "id": "urn:ngm:class:stable-diffusion",
         "label": "Stable Diffusion"
+      },
+      {
+        "id": "urn:ngm:class:comfy-ui",
+        "label": "Comfy Ui"
+      },
+      {
+        "id": "urn:ngm:class:node-based-diffusion-pipeline-interface-client",
+        "label": "ComfyUI Client"
       }
     ]
   },
@@ -427,6 +427,21 @@
       "slug": "machine-learning"
     },
     {
+      "id": "urn:ngm:class:model-serving",
+      "label": "Model Serving",
+      "slug": "model-serving"
+    },
+    {
+      "id": "urn:ngm:class:orchestration-layer",
+      "label": "Orchestration Layer",
+      "slug": "orchestration-layer"
+    },
+    {
+      "id": "urn:ngm:class:software-engineering",
+      "label": "Software Engineering",
+      "slug": "software-engineering"
+    },
+    {
       "id": "urn:ngm:class:ai-research-area",
       "label": "AI Research Area",
       "slug": "ai-research-area"
@@ -445,6 +460,61 @@
       "id": "urn:ngm:class:artificial-intelligence-core",
       "label": "Artificial Intelligence Core",
       "slug": "artificial-intelligence-core"
+    },
+    {
+      "id": "urn:ngm:class:computer-science",
+      "label": "Computer Science",
+      "slug": "computer-science"
+    },
+    {
+      "id": "urn:ngm:class:inference-layer",
+      "label": "Inference Layer",
+      "slug": "inference-layer"
+    },
+    {
+      "id": "urn:ngm:class:infra-software-engineering",
+      "label": "Software Engineering (Infrastructure)",
+      "slug": "infra-software-engineering"
+    },
+    {
+      "id": "urn:ngm:class:model-deployment",
+      "label": "Model Deployment",
+      "slug": "model-deployment"
+    },
+    {
+      "id": "urn:ngm:class:orchestration",
+      "label": "Orchestration",
+      "slug": "orchestration"
+    },
+    {
+      "id": "urn:ngm:class:ai-infrastructure",
+      "label": "AI Infrastructure",
+      "slug": "ai-infrastructure"
+    },
+    {
+      "id": "urn:ngm:class:cat-ai-infrastructure",
+      "label": "AI Infrastructure (Artificial Intelligence)",
+      "slug": "cat-ai-infrastructure"
+    },
+    {
+      "id": "urn:ngm:class:infra-computing-and-cloud",
+      "label": "Computing and Cloud",
+      "slug": "infra-computing-and-cloud"
+    },
+    {
+      "id": "urn:ngm:class:infrastructure",
+      "label": "Infrastructure",
+      "slug": "infrastructure"
+    },
+    {
+      "id": "urn:ngm:class:mlops",
+      "label": "MLOps",
+      "slug": "mlops"
+    },
+    {
+      "id": "urn:ngm:class:digital-infrastructure",
+      "label": "Digital Infrastructure",
+      "slug": "digital-infrastructure"
     }
   ],
   "inheritedRelations": {
@@ -452,6 +522,10 @@
       {
         "id": "urn:ngm:class:autoencoder",
         "label": "Autoencoder"
+      },
+      {
+        "id": "urn:ngm:class:autoregressive-model",
+        "label": "Autoregressive Model"
       },
       {
         "id": "urn:ngm:class:deep-generative-model",
@@ -476,10 +550,6 @@
       {
         "id": "urn:ngm:class:normalising-flow",
         "label": "Normalising Flow"
-      },
-      {
-        "id": "urn:ngm:class:variational-autoencoder",
-        "label": "Variational Autoencoder"
       }
     ],
     "requires": [
@@ -512,8 +582,8 @@
         "label": "Computational Infrastructure"
       },
       {
-        "id": "urn:ngm:class:optimisation-algorithm",
-        "label": "Optimisation Algorithm"
+        "id": "urn:ngm:class:neural-network-architecture",
+        "label": "Neural Network Architecture"
       }
     ],
     "enables": [
@@ -530,27 +600,31 @@
         "label": "Data Augmentation"
       },
       {
+        "id": "urn:ngm:class:generative-ai",
+        "label": "Generative AI"
+      },
+      {
         "id": "urn:ngm:class:image-generation",
         "label": "Image Generation"
+      },
+      {
+        "id": "urn:ngm:class:synthetic-data",
+        "label": "Synthetic Data"
       },
       {
         "id": "urn:ngm:class:text-generation",
         "label": "Text Generation"
       },
       {
-        "id": "urn:ngm:class:generative-ai",
-        "label": "Generative AI"
-      },
-      {
         "id": "urn:ngm:class:text-to-image",
         "label": "Text-to-Image"
-      },
-      {
-        "id": "urn:ngm:class:fine-tuning",
-        "label": "Fine-Tuning"
       }
     ],
     "dependsOn": [
+      {
+        "id": "urn:ngm:class:backpropagation",
+        "label": "Backpropagation"
+      },
       {
         "id": "urn:ngm:class:deep-learning",
         "label": "Deep Learning"
@@ -568,23 +642,27 @@
         "label": "Feature Engineering"
       },
       {
-        "id": "urn:ngm:class:active-learning",
-        "label": "Active Learning"
+        "id": "urn:ngm:class:feature-store",
+        "label": "Feature Store"
       },
       {
-        "id": "urn:ngm:class:gpu-compute",
-        "label": "GPU Compute"
+        "id": "urn:ngm:class:latency",
+        "label": "Latency"
       },
       {
-        "id": "urn:ngm:class:neural-network",
-        "label": "Neural Network"
-      },
-      {
-        "id": "urn:ngm:class:probability-theory",
-        "label": "Probability Theory"
+        "id": "urn:ngm:class:model-versioning",
+        "label": "Model Versioning"
       }
     ],
     "implements": [
+      {
+        "id": "urn:ngm:class:self-supervised-learning",
+        "label": "Self-Supervised Learning"
+      },
+      {
+        "id": "urn:ngm:class:unsupervised-learning",
+        "label": "Unsupervised Learning"
+      },
       {
         "id": "urn:ngm:class:directed-acyclic-graph",
         "label": "Directed Acyclic Graph"
@@ -594,28 +672,20 @@
         "label": "Dataflow Execution Model"
       },
       {
+        "id": "urn:ngm:class:g-rpc",
+        "label": "gRPC"
+      },
+      {
+        "id": "urn:ngm:class:openapi",
+        "label": "OpenAPI"
+      },
+      {
         "id": "urn:ngm:class:active-learning",
         "label": "Active Learning"
       },
       {
         "id": "urn:ngm:class:attention-mechanism",
         "label": "Attention Mechanism"
-      },
-      {
-        "id": "urn:ngm:class:backpropagation",
-        "label": "Backpropagation"
-      },
-      {
-        "id": "urn:ngm:class:bayesian-inference",
-        "label": "Bayesian Inference"
-      },
-      {
-        "id": "urn:ngm:class:continual-learning",
-        "label": "Continual Learning"
-      },
-      {
-        "id": "urn:ngm:class:data-driven-learning",
-        "label": "Data-Driven Learning"
       }
     ],
     "contrastsWith": [
@@ -642,43 +712,55 @@
       {
         "id": "urn:ngm:class:symbolic-ai",
         "label": "Symbolic AI"
+      },
+      {
+        "id": "urn:ngm:class:model-training",
+        "label": "Model Training"
+      },
+      {
+        "id": "urn:ngm:class:hardware-engineering",
+        "label": "Hardware Engineering"
       }
     ],
     "bridgesTo": [
+      {
+        "id": "urn:ngm:class:artificial-intelligence",
+        "label": "Artificial Intelligence"
+      },
+      {
+        "id": "urn:ngm:class:c2-pa",
+        "label": "C2PA"
+      },
       {
         "id": "urn:ngm:class:content-creation",
         "label": "Content Creation"
       },
       {
-        "id": "urn:ngm:class:synthetic-data",
-        "label": "Synthetic Data"
+        "id": "urn:ngm:class:copyright",
+        "label": "Copyright"
       },
       {
-        "id": "urn:ngm:class:generative-ai-api",
-        "label": "Generative AI API"
+        "id": "urn:ngm:class:diffusion-model",
+        "label": "Diffusion Model"
       },
       {
-        "id": "urn:ngm:class:node-graph-visual-programming-interface",
-        "label": "Visual Effects Node Graph"
+        "id": "urn:ngm:class:eu-ai-act",
+        "label": "EU AI Act"
       },
       {
-        "id": "urn:ngm:class:shader-graph",
-        "label": "Shader Graph"
+        "id": "urn:ngm:class:generative-adversarial-network",
+        "label": "Generative Adversarial Network"
       },
       {
-        "id": "urn:ngm:class:association-rule-learning",
-        "label": "Association Rule Learning"
-      },
-      {
-        "id": "urn:ngm:class:data-governance",
-        "label": "Data Governance"
-      },
-      {
-        "id": "urn:ngm:class:geospatial-feature-extraction",
-        "label": "Geospatial Feature Extraction"
+        "id": "urn:ngm:class:robotics",
+        "label": "Robotics"
       }
     ],
     "uses": [
+      {
+        "id": "urn:ngm:class:maximum-likelihood-estimation",
+        "label": "Maximum Likelihood Estimation"
+      },
       {
         "id": "urn:ngm:class:control-net",
         "label": "ControlNet"
@@ -704,15 +786,15 @@
         "label": "Stable Diffusion"
       },
       {
-        "id": "urn:ngm:class:deep-learning",
-        "label": "Deep Learning"
-      },
-      {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
+        "id": "urn:ngm:class:data-visualisation",
+        "label": "Data Visualisation"
       }
     ],
     "supports": [
+      {
+        "id": "urn:ngm:class:user-interface-architecture",
+        "label": "User Interface Architecture"
+      },
       {
         "id": "urn:ngm:class:decision-support",
         "label": "Decision Support"
@@ -726,38 +808,54 @@
         "label": "Robotics"
       },
       {
+        "id": "urn:ngm:class:a-b-testing",
+        "label": "A-B Testing"
+      },
+      {
+        "id": "urn:ngm:class:canary-deployment",
+        "label": "Canary Deployment"
+      },
+      {
+        "id": "urn:ngm:class:model-monitoring",
+        "label": "Model Monitoring"
+      },
+      {
         "id": "urn:ngm:class:ai-ethics",
         "label": "AI Ethics"
-      },
-      {
-        "id": "urn:ngm:class:ai-policy",
-        "label": "AI Policy"
-      },
-      {
-        "id": "urn:ngm:class:ai-research",
-        "label": "AI Research"
-      },
-      {
-        "id": "urn:ngm:class:ai-safety-research",
-        "label": "AI Safety Research"
-      },
-      {
-        "id": "urn:ngm:class:alignment-research",
-        "label": "Alignment Research"
       }
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
         "label": "NIST AI Risk Management Framework"
       },
       {
+        "id": "urn:ngm:class:ieee-std-730",
+        "label": "IEEE Std 730"
+      },
+      {
+        "id": "urn:ngm:class:iso-iec-12207",
+        "label": "ISO/IEC 12207"
+      },
+      {
+        "id": "urn:ngm:class:swebok",
+        "label": "SWEBOK"
+      },
+      {
         "id": "urn:ngm:class:alan-turing-institute",
         "label": "Alan Turing Institute"
+      },
+      {
+        "id": "urn:ngm:class:acm",
+        "label": "ACM"
+      },
+      {
+        "id": "urn:ngm:class:ieee",
+        "label": "IEEE"
       }
     ],
     "partOf": [
@@ -768,24 +866,44 @@
       {
         "id": "urn:ngm:class:artificial-intelligence",
         "label": "Artificial Intelligence"
+      },
+      {
+        "id": "urn:ngm:class:mlops",
+        "label": "MLOps"
+      },
+      {
+        "id": "urn:ngm:class:cloud-native",
+        "label": "Cloud Native Computing"
+      },
+      {
+        "id": "urn:ngm:class:ai-lifecycle",
+        "label": "AI Lifecycle"
       }
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:density-estimation",
+        "label": "Density Estimation"
+      },
+      {
         "id": "urn:ngm:class:foundation-model",
         "label": "Foundation Model"
+      },
+      {
+        "id": "urn:ngm:class:large-language-model",
+        "label": "Large Language Model"
+      },
+      {
+        "id": "urn:ngm:class:latent-variable-model",
+        "label": "Latent Variable Model"
       },
       {
         "id": "urn:ngm:class:reinforcement-learning-from-human-feedback",
         "label": "Reinforcement Learning from Human Feedback"
       },
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
-      },
-      {
-        "id": "urn:ngm:class:animatediff",
-        "label": "AnimateDiff"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
         "id": "urn:ngm:class:dataflow-programming",
@@ -794,14 +912,6 @@
       {
         "id": "urn:ngm:class:machine-learning-discipline-pipeline",
         "label": "Machine Learning Pipeline"
-      },
-      {
-        "id": "urn:ngm:class:node-based-editor",
-        "label": "Node Based Editor"
-      },
-      {
-        "id": "urn:ngm:class:node-graph-visual-programming-interface",
-        "label": "Visual Programming Environment"
       }
     ]
   },
@@ -959,8 +1069,8 @@
       "label": "Hu et al. 2022 LoRA"
     },
     {
-      "slug": "hugging-face-hub",
-      "label": "Hugging Face Hub"
+      "slug": "hugging-face-model-hub",
+      "label": "Hugging Face Model Hub"
     },
     {
       "slug": "image-to-image-generation",
@@ -1023,8 +1133,8 @@
       "label": "ltdrdata 2023 ComfyUI-Manager"
     },
     {
-      "slug": "model-checkpoint",
-      "label": "Model Checkpoint"
+      "slug": "checkpoints",
+      "label": "Checkpoints"
     },
     {
       "slug": "mou-et-al-2023-t2-i-adapter",
@@ -1127,8 +1237,8 @@
       "label": "Wang et al. 2021 GFPGAN"
     },
     {
-      "slug": "web-socket-protocol",
-      "label": "WebSocket Protocol"
+      "slug": "web-socket",
+      "label": "WebSocket"
     },
     {
       "slug": "wifitalents-2026-comfy-ui-statistics",
@@ -1167,8 +1277,8 @@
       "label": "Zhou et al. 2022 CodeFormer"
     },
     {
-      "slug": "ai-agent-system",
-      "label": "AI Agent System"
+      "slug": "ai-agent",
+      "label": "AI Agent"
     },
     {
       "slug": "ai-technique",
@@ -1262,7 +1372,7 @@
     },
     {
       "slug": "lo-ra-do-ra-etc",
-      "label": "LoRA DoRA etc"
+      "label": "Low-Rank Adaptation Variants"
     },
     {
       "slug": "open-generative-ai-tools",
@@ -1281,5 +1391,227 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "comfy-workflow-concepts",
+      "rel": "reference",
+      "resource": "https://docs.comfy.org/basic-concepts/workflow"
+    },
+    {
+      "id": "comfy-workflow-api-format",
+      "rel": "reference",
+      "resource": "https://docs.comfy.org/development/api-development/workflow-api-format"
+    },
+    {
+      "id": "comfy-workflow-json-spec",
+      "rel": "standard",
+      "resource": "https://docs.comfy.org/specs/workflow_json"
+    },
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://docs.comfy.org/development/comfyui-server/comms_routes"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2112.10752"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2006.11239"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://docs.comfy.org/custom-nodes/backend/datatypes"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://docs.comfy.org/api-reference/v2/jobs/submit-a-workflow-for-execution"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://freakyjolly.com/comfyui-workflows/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://docs.comfy.org/custom-nodes/backend/server_overview"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://docs.comfy.org/custom-nodes/v3_migration"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://docs.comfy.org/basic-concepts/custom-nodes"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://docs.comfy.org/registry/overview"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://github.com/Comfy-Org/ComfyUI"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://docs.comfy.org/changelog/index"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://techcrunch.com/2026/04/24/comfyui-hits-500m-valuation-as-creators-seek-more-control-over-ai-generated-media/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.globenewswire.com/news-release/2026/04/24/3281014/0/en/comfyui-raises-30m-at-500m-valuation-to-scale-open-source-ai-for-creative-production.html"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://docs.comfy.org/interface/features/subgraph"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://theproofdesk.com/comfyui-review"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://blog.comfy.org/p/from-workflow-to-app-introducing"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2302.05543"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2302.08453"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2106.09685"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2308.06721"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1809.00219"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2101.04061"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2206.11253"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2307.04725"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2307.01952"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2403.03206"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://huggingface.co/black-forest-labs/FLUX.1-dev"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2210.02747"
+    },
+    {
+      "id": "32",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2506.15742"
+    },
+    {
+      "id": "33",
+      "rel": "reference",
+      "resource": "https://blog.comfy.org/p/flux2-state-of-the-art-visual-intelligence"
+    },
+    {
+      "id": "34",
+      "rel": "reference",
+      "resource": "https://blog.comfy.org/p/flux2-klein-4b-fast-local-image-editing"
+    },
+    {
+      "id": "35",
+      "rel": "reference",
+      "resource": "https://www.nvidia.com/en-us/geforce/news/gfecnt/20259/rtx-ai-garage-comfyui-wan-qwen-flux-krea-remix/"
+    },
+    {
+      "id": "36",
+      "rel": "reference",
+      "resource": "https://aiwiki.ai/wiki/wan_2_1"
+    },
+    {
+      "id": "37",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2503.20314"
+    },
+    {
+      "id": "38",
+      "rel": "reference",
+      "resource": "https://www.edgepedia.org/wan"
+    },
+    {
+      "id": "39",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2303.01469"
+    },
+    {
+      "id": "40",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2402.13929"
+    },
+    {
+      "id": "41",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2206.00364"
+    },
+    {
+      "id": "42",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act"
+    },
+    {
+      "id": "43",
+      "rel": "reference",
+      "resource": "https://www.goodwinlaw.com/en/insights/publications/2026/08/alerts-technology-dpc-eu-ai-act-transparency-obligations-now-in-force"
+    }
+  ]
 }

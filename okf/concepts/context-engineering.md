@@ -4,12 +4,12 @@ type: Class
 title: Context Engineering
 resource: urn:ngm:class:context-engineering
 domain: artificial-intelligence
-description: Context Engineering is the systems-level discipline of designing, curating, compressing, and orchestrating the information delivered into a Large Language Model's context window across a multi-step agentic loop, popularised between mid-2024 and mid-2025 by Walden Yan (Cognition AI's "Don't Build ...
+description: Context engineering is the discipline of deciding what information a large language model sees at each step of a task, and in what form. It covers instructions, tool definitions, retrieved documents, conversation history, memory and tool results, and the budgeting, compression, ordering and caching of all of them within a finite context window. It extends prompt engineering from writing one good i
 maturity: established
 quality: 0.52
 is-a:
   - urn:ngm:class:ai-technique
-  - urn:ngm:class:ai-agent-system
+  - urn:ngm:class:ai-agent
   - urn:ngm:class:ai-engineering
   - urn:ngm:class:llm-application-engineering
   - urn:ngm:class:agent-engineering
@@ -31,7 +31,6 @@ requires:
   - urn:ngm:class:retrieval-system
   - urn:ngm:class:tokeniser
   - urn:ngm:class:context-window
-  - urn:ngm:class:large-language-model
 enables:
   - urn:ngm:class:cost-efficient-inference
   - urn:ngm:class:llm-agents
@@ -64,10 +63,9 @@ uses:
   - urn:ngm:class:json-data-interchange-format-schema
   - urn:ngm:class:prompt-caching
   - urn:ngm:class:reranking
-  - urn:ngm:class:vector-embedding
+  - urn:ngm:class:embedding
   - urn:ngm:class:xml-tags
   - urn:ngm:class:function-calling
-  - urn:ngm:class:vector-embeddings
 supports:
   - urn:ngm:class:browser-agents
   - urn:ngm:class:coding-agents
@@ -81,18 +79,15 @@ standardizedBy:
   - urn:ngm:class:lang-graph-state-schema
   - urn:ngm:class:openai-research-organisation-instruction-hierarchy-spec
   - urn:ngm:class:model-context-protocol
-  - urn:ngm:class:openai-instruction-hierarchy-spec
-  - urn:ngm:class:langgraph-state-schema
 relatedTo:
   - urn:ngm:class:agentic-ai
   - urn:ngm:class:long-context-modelling
   - urn:ngm:class:memory-architecture
   - urn:ngm:class:prompt-injection
   - urn:ngm:class:retrieval-augmented-generation
-  - urn:ngm:class:long-context-modelling
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:09:53Z"}
 ---
 
 # Context Engineering
 
-Context Engineering is the systems-level discipline of designing, curating, compressing, and orchestrating the information delivered into a Large Language Model's context window across a multi-step agentic loop, popularised between mid-2024 and mid-2025 by Walden Yan (Cognition AI's "Don't Build ...
+Context engineering is the discipline of deciding what information a large language model sees at each step of a task, and in what form. It covers instructions, tool definitions, retrieved documents, conversation history, memory and tool results, and the budgeting, compression, ordering and caching of all of them within a finite context window. It extends prompt engineering from writing one good instruction to managing an evolving information environment across a multi-step agent loop.

@@ -3,13 +3,12 @@ okf_version: "0.2"
 type: Class
 title: Dialogue State Tracking
 resource: urn:ngm:class:dialogue-state-tracking
-domain: ai
-description: A component of conversational systems that maintains a structured representation of the user's goals and the context of a conversation across turns. It updates the dialogue state as new utterances are processed.
+domain: artificial-intelligence
+description: "Dialogue state tracking (DST) is the component of a task-oriented dialogue system that maintains, turn by turn, a structured estimate of what the user wants, usually as a set of slot-value pairs grouped by domain. It reads the latest utterance together with the conversation so far and updates this belief state, which downstream modules use to query databases, call tools and choose the next system "
 maturity: established
 quality: 0.6
 is-a:
   - urn:ngm:class:dialogue-system
-  - urn:ngm:class:dialogue-systems
   - urn:ngm:class:natural-language-processing
   - urn:ngm:class:task-oriented-dialogue-systems
   - urn:ngm:class:conversational-ai
@@ -65,7 +64,7 @@ contrastsWith:
 uses:
   - urn:ngm:class:multiwoz
   - urn:ngm:class:attention-mechanism
-  - urn:ngm:class:sequence-to-sequence-model
+  - urn:ngm:class:sequence-to-sequence-learning
   - urn:ngm:class:in-context-learning
   - urn:ngm:class:function-calling
   - urn:ngm:class:retrieval-augmented-generation
@@ -83,7 +82,6 @@ standardizedBy:
   - urn:ngm:class:multiwoz-benchmark
   - urn:ngm:class:dstc-challenge-series
 relatedTo:
-  - urn:ngm:class:dialogue-systems
   - urn:ngm:class:dialogue-policy
   - urn:ngm:class:natural-language-generation
   - urn:ngm:class:question-answering
@@ -92,9 +90,9 @@ relatedTo:
   - urn:ngm:class:sentiment-analysis
   - urn:ngm:class:agentic-ai
   - urn:ngm:class:tool-augmented-reasoning
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Dialogue State Tracking
 
-A component of conversational systems that maintains a structured representation of the user's goals and the context of a conversation across turns. It updates the dialogue state as new utterances are processed.
+Dialogue state tracking (DST) is the component of a task-oriented dialogue system that maintains, turn by turn, a structured estimate of what the user wants, usually as a set of slot-value pairs grouped by domain. It reads the latest utterance together with the conversation so far and updates this belief state, which downstream modules use to query databases, call tools and choose the next system action. Accuracy is conventionally reported as joint goal accuracy.

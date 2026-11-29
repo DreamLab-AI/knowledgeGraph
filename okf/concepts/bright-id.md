@@ -13,7 +13,6 @@ requires:
   - urn:ngm:class:social-network-graph
   - urn:ngm:class:peer-to-peer-network
   - urn:ngm:class:public-key-cryptography
-  - urn:ngm:class:social-network-graph
 enables:
   - urn:ngm:class:sybil-resistance
   - urn:ngm:class:quadratic-voting

@@ -17,7 +17,7 @@ hasPart:
   - urn:ngm:class:data-lineage
   - urn:ngm:class:data-catalogue
   - urn:ngm:class:data-lake
-  - urn:ngm:class:database-system
+  - urn:ngm:class:database
   - urn:ngm:class:vector-database
   - urn:ngm:class:graph-database
   - urn:ngm:class:data-pipeline
@@ -33,7 +33,6 @@ enables:
   - urn:ngm:class:federated-learning
   - urn:ngm:class:data-analytics
   - urn:ngm:class:regulatory-compliance
-  - urn:ngm:class:machine-learning
 contrastsWith:
   - urn:ngm:class:data-hoarding
 bridgesTo:
@@ -53,7 +52,6 @@ relatedTo:
   - urn:ngm:class:information-management
   - urn:ngm:class:distributed-system
   - urn:ngm:class:data-architecture
-  - urn:ngm:class:etl-pipeline
   - urn:ngm:class:etl-pipeline
   - urn:ngm:class:infra-computing-and-cloud
   - urn:ngm:class:software-engineering

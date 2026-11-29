@@ -19,7 +19,6 @@ enables:
   - urn:ngm:class:passwordless-authentication
   - urn:ngm:class:continuous-authentication
   - urn:ngm:class:zero-trust-architecture
-  - urn:ngm:class:zero-trust-architecture
 implements:
   - urn:ngm:class:fido2
   - urn:ngm:class:web-authn

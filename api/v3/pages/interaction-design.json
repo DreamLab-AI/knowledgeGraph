@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Interaction design (IxD) is the practice of defining and shaping the dynamic behaviour of interactive systems \u2014 determining how they respond to user inputs, communicate state and feedback, and guide users through task sequences \u2014 with the goal of creating products that are usable, efficient, and satisfying across diverse contexts. It encompasses the design of interaction flows, affordances, timing, error recovery patterns, and multi-modal input modalities across digital, physical, spatial, and conversational interfaces. Interaction design is distinguished from visual design by its focus on behaviour over time rather than static composition, and from software engineering by its concern for the human experience of system use rather than technical implementation. As interactive surfaces expand into AR, VR, voice, and AI-mediated interfaces, the field continuously develops new design vocabularies, prototyping methods, and evaluation heuristics to address emergent interaction paradigms.",
+  "definition": "Interaction design is the discipline of defining how an interactive product behaves over time: how it responds to input, signals its state, guides people through tasks and recovers from mistakes. It is a branch of human-computer interaction that treats behaviour, rather than static appearance or underlying code, as the thing being designed, and it spans screens, voice, wearables, physical devices and spatial environments. Its methods combine user research, modelling, prototyping and evaluation.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:human-computer-interaction",
@@ -91,10 +91,6 @@
       {
         "id": "urn:ngm:class:multimodal-interaction",
         "label": "Multimodal Interaction"
-      },
-      {
-        "id": "urn:ngm:class:spatial-user-interfaces",
-        "label": "Spatial User Interface"
       }
     ],
     "uses": [
@@ -143,10 +139,6 @@
       {
         "id": "urn:ngm:class:usability-testing",
         "label": "Usability Testing"
-      },
-      {
-        "id": "urn:ngm:class:design-systems",
-        "label": "Design System"
       },
       {
         "id": "urn:ngm:class:design-systems",
@@ -221,8 +213,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",
@@ -355,6 +347,10 @@
       "label": "Error Recovery"
     },
     {
+      "slug": "form-based-interface",
+      "label": "Form-Based Interface"
+    },
+    {
       "slug": "human-factors",
       "label": "Human Factors"
     },
@@ -367,5 +363,102 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://assets.interaction-design.org/literature/book/the-encyclopedia-of-human-computer-interaction-2nd-ed/interaction-design-brief-intro"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://ixdf.org/literature/book/the-encyclopedia-of-human-computer-interaction-2nd-ed/affordances"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.yorku.ca/mack/hhci2018.html"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://journals.sagepub.com/doi/10.1080/17470218.2017.1322622"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.nngroup.com/articles/usability-heuristics-complex-applications/"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://cdn.standards.iteh.ai/samples/75258/1aa455483df543e2939a6a4f76194ef8/ISO-9241-110-2020.pdf"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://www.iso.org/es/contents/data/standard/07/75/77520.html"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.designcouncil.org.uk/resources/the-double-diamond/"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://webstore.iec.ch/preview/info_iec62366-1%7Bed1.1%7Db.pdf"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://developer.apple.com/design/human-interface-guidelines/materials"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://m3.material.io/get-started"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://m3.material.io/blog/whats-new-at-io26"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://developer.apple.com/design/human-interface-guidelines/designing-for-visionos"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://developer.apple.com/design/human-interface-guidelines/eyes"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.microsoft.com/en-us/research/wp-content/uploads/2019/01/Guidelines-for-Human-AI-Interaction-camera-ready.pdf"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2010.11761v1"
+    },
+    {
+      "id": "17",
+      "rel": "standard",
+      "resource": "https://www.w3.org/WAI/standards-guidelines/wcag/"
+    },
+    {
+      "id": "18",
+      "rel": "standard",
+      "resource": "https://www.w3.org/WAI/standards-guidelines/wcag/wcag3-intro/"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://nda.ie/news/en301549-published"
+    }
+  ]
 }

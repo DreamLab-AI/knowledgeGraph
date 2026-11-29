@@ -4,7 +4,7 @@
   "slug": "cooperative-game-theory",
   "public": true,
   "classIri": "urn:ngm:class:cooperative-game-theory",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
@@ -98,10 +98,6 @@
       }
     ],
     "relatedTo": [
-      {
-        "id": "urn:ngm:class:game-theory",
-        "label": "Game Theory"
-      },
       {
         "id": "urn:ngm:class:social-choice-theory",
         "label": "Social Choice Theory"

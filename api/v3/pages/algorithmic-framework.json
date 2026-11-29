@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "An Algorithmic Framework is a structured collection of algorithms, data structures, and design principles that together provide a reusable computational scaffold for solving a class of related problems. It abstracts common patterns of search, optimisation, inference, and decision-making into composable building blocks that can be instantiated and extended for specific applications. Algorithmic frameworks underpin fields such as machine learning, procedural content generation, automated planning, and symbolic reasoning by providing principled, reproducible computational architectures.",
+  "definition": "An Algorithmic Framework is a reusable computational scaffold that fixes the structure of a family of algorithms (its search strategy, update rule or inference procedure, and the guarantees that follow) while leaving problem-specific parts such as cost functions, transition models, heuristics and data representations to be supplied by the user. Because properties are proved once at the framework level, they carry over to every conforming instantiation. Dynamic programming, branch and bound, Monte Carlo sampling, evolutionary search and gradient-based optimisation are the classic examples.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-technique",
@@ -72,16 +72,12 @@
       {
         "id": "urn:ngm:class:mathematical-logic",
         "label": "Mathematical Logic"
-      },
-      {
-        "id": "urn:ngm:class:computational-complexity-theory",
-        "label": "Computational Complexity"
       }
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:procedural-content-generation",
-        "label": "Procedural Content Generation"
+        "id": "urn:ngm:class:procedural-generation",
+        "label": "Procedural Generation"
       },
       {
         "id": "urn:ngm:class:automated-planning",
@@ -153,8 +149,8 @@
         "label": "Gradient Descent"
       },
       {
-        "id": "urn:ngm:class:evolutionary-algorithm",
-        "label": "Evolutionary Algorithms"
+        "id": "urn:ngm:class:branch-and-bound",
+        "label": "Branch and Bound"
       }
     ],
     "supports": [
@@ -474,18 +470,14 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
       {
         "id": "urn:ngm:class:ai-application",
         "label": "AI Application"
-      },
-      {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
       },
       {
         "id": "urn:ngm:class:neural-network",
@@ -510,6 +502,10 @@
       {
         "id": "urn:ngm:class:ai-technique",
         "label": "AI Technique"
+      },
+      {
+        "id": "urn:ngm:class:responsible-ai",
+        "label": "Responsible AI"
       }
     ]
   },
@@ -621,13 +617,130 @@
       "label": "Algorithm"
     },
     {
-      "slug": "procedural-content-generation",
-      "label": "Procedural Content Generation"
+      "slug": "procedural-generation",
+      "label": "Procedural Generation"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1063/1.1699114"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.2307/1910129"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/TSSC.1968.300136"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1126/science.220.4598.671"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/1968.1972"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1906.01629"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/TCIAIG.2012.2186810"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1038/nature16961"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1712.01815"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/4235.585893"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1412.6980"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1312.6114"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1038/nature14236"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1707.06347"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "http://incompleteideas.net/book/the-book-2nd.html"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/227683.227684"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://jmlr.org/papers/v12/pedregosa11a.html"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1912.01703"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://github.com/mxgmn/WaveFunctionCollapse"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1038/s41586-023-06924-6"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2506.13131"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://research.google/blog/ai-as-a-research-partner-advancing-theoretical-computer-science-with-alphaevolve/"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1038/s41586-023-06747-5"
+    }
+  ]
 }

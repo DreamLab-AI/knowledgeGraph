@@ -22,9 +22,7 @@ enables:
   - urn:ngm:class:provenance-verification
   - urn:ngm:class:media-authentication
   - urn:ngm:class:ai-generated-content-disclosure
-  - urn:ngm:class:ai-generated-content-disclosure
 implements:
-  - urn:ngm:class:content-authenticity
   - urn:ngm:class:content-authenticity
   - urn:ngm:class:project-origin
 contrastsWith:
@@ -32,8 +30,6 @@ contrastsWith:
   - urn:ngm:class:synthetic-media
 bridgesTo:
   - urn:ngm:class:ai-governance-and-ethics
-  - urn:ngm:class:watermarking-service
-  - urn:ngm:class:provenance-ontology-prov-o
   - urn:ngm:class:watermarking-service
   - urn:ngm:class:provenance-ontology-prov-o
 uses:

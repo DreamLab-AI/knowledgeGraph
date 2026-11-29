@@ -60,10 +60,6 @@
       {
         "id": "urn:ngm:class:decentralisation",
         "label": "Decentralisation"
-      },
-      {
-        "id": "urn:ngm:class:decentralisation",
-        "label": "Decentralisation"
       }
     ],
     "uses": [
@@ -73,10 +69,6 @@
       }
     ],
     "supports": [
-      {
-        "id": "urn:ngm:class:decentralised-autonomous-organisation",
-        "label": "Decentralised Autonomous Organisation"
-      },
       {
         "id": "urn:ngm:class:decentralised-autonomous-organisation",
         "label": "Decentralised Autonomous Organisation"
@@ -93,10 +85,6 @@
       {
         "id": "urn:ngm:class:sybil-resistance",
         "label": "Sybil Resistance"
-      },
-      {
-        "id": "urn:ngm:class:governance",
-        "label": "Governance"
       },
       {
         "id": "urn:ngm:class:voting-mechanism",
@@ -300,6 +288,12 @@
         "label": "Digital Twin"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:fault-tolerance",
@@ -328,8 +322,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [

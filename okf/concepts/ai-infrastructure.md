@@ -4,7 +4,7 @@ type: Class
 title: AI Infrastructure
 resource: urn:ngm:class:ai-infrastructure
 domain: infrastructure
-description: AI Infrastructure is the integrated ensemble of hardware, software, data systems, and operational tooling required to develop, train, deploy, monitor, and govern artificial intelligence and machine learning workloads at scale. It spans physical compute resources such as GPU and TPU clusters, networking fabrics, and storage systems through to cloud-managed AI platforms, model-serving runtimes, data
+description: AI Infrastructure is the combined hardware, software and facilities used to build, train, deploy and operate artificial intelligence systems at scale. It comprises accelerator clusters, high-bandwidth networks, storage and data systems, container orchestration, model-serving runtimes, lifecycle tooling, and the data centres, power and cooling that sustain them. It differs from general-purpose comp
 maturity: established
 quality: 0.72
 is-a:
@@ -37,19 +37,17 @@ uses:
   - urn:ngm:class:containerisation
   - urn:ngm:class:kubernetes
   - urn:ngm:class:gpu-computing
-  - urn:ngm:class:gpu-computing
 supports:
   - urn:ngm:class:machine-learning
   - urn:ngm:class:deep-learning
   - urn:ngm:class:artificial-intelligence
-  - urn:ngm:class:machine-learning
 relatedTo:
   - urn:ngm:class:cloud-infrastructure
   - urn:ngm:class:model-registry
   - urn:ngm:class:empirical-experimental-design-tracking
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:00:00Z"}
 ---
 
 # AI Infrastructure
 
-AI Infrastructure is the integrated ensemble of hardware, software, data systems, and operational tooling required to develop, train, deploy, monitor, and govern artificial intelligence and machine learning workloads at scale. It spans physical compute resources such as GPU and TPU clusters, networking fabrics, and storage systems through to cloud-managed AI platforms, model-serving runtimes, data pipelines, and MLOps toolchains. Unlike general-purpose computing infrastructure, AI Infrastructure is specifically optimised for tensor operations, distributed parallel training, high-throughput vector data ingestion, and low-latency inference serving. It constitutes the production backbone that determines the cost, velocity, reliability, and scalability of AI system development cycles.
+AI Infrastructure is the combined hardware, software and facilities used to build, train, deploy and operate artificial intelligence systems at scale. It comprises accelerator clusters, high-bandwidth networks, storage and data systems, container orchestration, model-serving runtimes, lifecycle tooling, and the data centres, power and cooling that sustain them. It differs from general-purpose computing in being organised around massively parallel tensor arithmetic and the movement of very large volumes of data between accelerators.

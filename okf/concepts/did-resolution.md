@@ -18,17 +18,15 @@ requires:
   - urn:ngm:class:did-method
   - urn:ngm:class:verifiable-data-registry
 enables:
-  - urn:ngm:class:identity-verification-system
+  - urn:ngm:class:identity-verification
   - urn:ngm:class:verifiable-credentials
   - urn:ngm:class:decentralised-authentication
   - urn:ngm:class:self-sovereign-identity
-  - urn:ngm:class:verifiable-credentials
 implements:
-  - urn:ngm:class:w-3-c-did-core-specification
+  - urn:ngm:class:w3-c-did
 contrastsWith:
   - urn:ngm:class:dns
   - urn:ngm:class:centralized-identity-provider
-  - urn:ngm:class:dns
 bridgesTo:
   - urn:ngm:class:zero-knowledge-proof
   - urn:ngm:class:blockchain

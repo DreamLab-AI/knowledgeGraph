@@ -25,7 +25,6 @@ uses:
 supports:
   - urn:ngm:class:smart-contract
   - urn:ngm:class:decentralised-finance
-  - urn:ngm:class:decentralised-finance
 relatedTo:
   - urn:ngm:class:oracle
   - urn:ngm:class:blockchain

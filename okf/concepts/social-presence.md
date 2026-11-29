@@ -4,7 +4,7 @@ type: Class
 title: Social Presence
 resource: urn:ngm:class:social-presence
 domain: distributed-collaboration
-description: Subjective experience of feeling connected to and aware of other people in a mediated communication environment, fostering social interactions and relationships. Social presence is heightened by richer media, avatar fidelity, spatial audio, and shared immersive spaces, and is a key quality metric for telecollaboration and virtual world platforms.
+description: Social presence is the degree to which another person is perceived as a real, salient participant in a mediated interaction, together with the sense of connection and awareness of others that follows from it. It is a property of the experience of communicating through a medium, and varies with the medium, the representation of the other party and the behaviour exchanged.
 maturity: established
 quality: 0.72
 is-a:
@@ -20,7 +20,6 @@ enables:
   - urn:ngm:class:group-cohesion
 dependsOn:
   - urn:ngm:class:media-richness-theory
-  - urn:ngm:class:media-richness-theory
   - urn:ngm:class:nonverbal-cues
 contrastsWith:
   - urn:ngm:class:asynchronous-communication
@@ -28,6 +27,7 @@ bridgesTo:
   - urn:ngm:class:presence
   - urn:ngm:class:virtual-reality
   - urn:ngm:class:metaverse-social-layer
+  - urn:ngm:class:remote-education
 uses:
   - urn:ngm:class:video-conferencing
   - urn:ngm:class:web-rtc
@@ -44,9 +44,12 @@ relatedTo:
   - urn:ngm:class:haptic-feedback
   - urn:ngm:class:awareness
   - urn:ngm:class:co-presence
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:spatial-presence
+  - urn:ngm:class:embodied-presence
+  - urn:ngm:class:self-presence
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T15:45:00Z"}
 ---
 
 # Social Presence
 
-Subjective experience of feeling connected to and aware of other people in a mediated communication environment, fostering social interactions and relationships. Social presence is heightened by richer media, avatar fidelity, spatial audio, and shared immersive spaces, and is a key quality metric for telecollaboration and virtual world platforms.
+Social presence is the degree to which another person is perceived as a real, salient participant in a mediated interaction, together with the sense of connection and awareness of others that follows from it. It is a property of the experience of communicating through a medium, and varies with the medium, the representation of the other party and the behaviour exchanged.

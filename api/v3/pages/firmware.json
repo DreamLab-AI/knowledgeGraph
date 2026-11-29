@@ -34,10 +34,6 @@
       {
         "id": "urn:ngm:class:device-drivers",
         "label": "Device Driver"
-      },
-      {
-        "id": "urn:ngm:class:device-drivers",
-        "label": "Device Driver"
       }
     ],
     "requires": [
@@ -251,8 +247,8 @@
         "label": "Task Scheduling"
       },
       {
-        "id": "urn:ngm:class:actuators",
-        "label": "Actuators"
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
       },
       {
         "id": "urn:ngm:class:control-system",
@@ -401,7 +397,7 @@
         "label": "Computer Vision"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       }
     ],
@@ -479,8 +475,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       },
       {
         "id": "urn:ngm:class:ieee-std-730",
@@ -550,6 +546,10 @@
   },
   "wikilinks": [],
   "backlinks": [
+    {
+      "slug": "processor",
+      "label": "Processor"
+    },
     {
       "slug": "wallet",
       "label": "Wallet"

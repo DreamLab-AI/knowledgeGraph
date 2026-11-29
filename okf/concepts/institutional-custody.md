@@ -22,7 +22,7 @@ dependsOn:
   - urn:ngm:class:financial-regulation
   - urn:ngm:class:fiduciary-duty
 implements:
-  - urn:ngm:class:segregation-of-duties
+  - urn:ngm:class:separation-of-duties
   - urn:ngm:class:audit-trail
 contrastsWith:
   - urn:ngm:class:self-custody
@@ -37,6 +37,9 @@ supports:
   - urn:ngm:class:digital-asset-custody
 relatedTo:
   - urn:ngm:class:proof-of-reserves
+  - urn:ngm:class:digital-asset
+  - urn:ngm:class:multi-sig-governance
+  - urn:ngm:class:custody-infrastructure
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

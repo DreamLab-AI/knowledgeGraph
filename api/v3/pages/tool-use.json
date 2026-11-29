@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Tool Use is the capability of large language models and AI agent systems to invoke external functions, APIs, databases, or services at inference time, extending the model's effective knowledge and action repertoire beyond pure text generation. The model receives a structured description of available tools \u2014 a tool schema encoding names, descriptions, and JSON Schema parameter specifications \u2014 reasons about which tool to call and with what arguments, executes that call via a surrounding orchestration layer, and incorporates the returned observation into its subsequent reasoning. This capability is foundational to agentic AI systems that must take real-world actions such as code execution, web search, database queries, file manipulation, or actuator control, bridging the boundary between language generation and executable computation.",
+  "definition": "Tool use is the capability of a language model to request that external software carry out an action on its behalf, such as running a search, querying a database, executing code or calling an API. The model emits a structured call naming a tool and its arguments, a surrounding application runs it, and the result is returned to the model as new context. It turns a text generator into the action-taking core of an agent.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-technique",
@@ -139,7 +139,7 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:react-prompting",
+        "id": "urn:ngm:class:re-act",
         "label": "ReAct Prompting"
       },
       {
@@ -263,10 +263,6 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
       },
@@ -291,16 +287,8 @@
       "label": "AI Agent Coordination"
     },
     {
-      "slug": "ai-agent-system",
-      "label": "AI Agent System"
-    },
-    {
       "slug": "ai-agent",
       "label": "AI Agent"
-    },
-    {
-      "slug": "ai-agents",
-      "label": "ai agents"
     },
     {
       "slug": "ai-search",
@@ -351,6 +339,10 @@
       "label": "Agent Skill"
     },
     {
+      "slug": "agent",
+      "label": "Agent"
+    },
+    {
       "slug": "agentic-ai",
       "label": "agentic ai"
     },
@@ -365,10 +357,6 @@
     {
       "slug": "agentic-workflow",
       "label": "Agentic Workflow"
-    },
-    {
-      "slug": "agents",
-      "label": "Agents"
     },
     {
       "slug": "auto-gen",
@@ -443,8 +431,8 @@
       "label": "Internal AI Harness"
     },
     {
-      "slug": "llm-application-frameworks",
-      "label": "LLM Application Frameworks"
+      "slug": "llm-application-framework",
+      "label": "LLM Application Framework"
     },
     {
       "slug": "llm-orchestration",
@@ -467,6 +455,10 @@
       "label": "OpenAI Agents SDK"
     },
     {
+      "slug": "parametric-knowledge",
+      "label": "Parametric Knowledge"
+    },
+    {
       "slug": "personal-agent-runtimes",
       "label": "Personal Agent Runtimes"
     },
@@ -481,6 +473,22 @@
     {
       "slug": "proprietary-large-language-models",
       "label": "Proprietary Large Language Models"
+    },
+    {
+      "slug": "repository-scale-refactoring",
+      "label": "Repository-Scale Refactoring"
+    },
+    {
+      "slug": "self-reflection",
+      "label": "Self-Reflection"
+    },
+    {
+      "slug": "static-inference-pipeline",
+      "label": "Static Inference Pipeline"
+    },
+    {
+      "slug": "supervised-automation",
+      "label": "Supervised Automation"
     },
     {
       "slug": "terminal-coding-agents",
@@ -499,5 +507,87 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://openai.com/index/function-calling-and-other-api-updates/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://openai.com/index/new-models-and-developer-products-announced-at-devday/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2210.03629"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2302.04761"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.anthropic.com/news/model-context-protocol"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.linuxfoundation.org/press/linux-foundation-announces-the-formation-of-the-Agentic-ai-foundation"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://blog.modelcontextprotocol.io/posts/2026-07-28/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://modelcontextprotocol.io/development/roadmap"
+    },
+    {
+      "id": "10",
+      "rel": "standard",
+      "resource": "https://json-schema.org/specification"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.anthropic.com/engineering/advanced-tool-use"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/tool-search-tool"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/programmatic-tool-calling"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://gorilla.cs.berkeley.edu/leaderboard.html"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.honeyhive.ai/learn/bfcl"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://owasp.github.io/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf"
+    }
+  ]
 }

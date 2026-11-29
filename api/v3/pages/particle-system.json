@@ -38,8 +38,8 @@
         "label": "Dynamic Visual Effects"
       },
       {
-        "id": "urn:ngm:class:visual-effects",
-        "label": "Dynamic Visual Effects"
+        "id": "urn:ngm:class:real-time-vfx",
+        "label": "Real-Time VFX"
       }
     ],
     "dependsOn": [],
@@ -50,7 +50,12 @@
     "supports": [],
     "standardizedBy": [],
     "partOf": [],
-    "relatedTo": []
+    "relatedTo": [
+      {
+        "id": "urn:ngm:class:vfx-tools",
+        "label": "VFX Tools"
+      }
+    ]
   },
   "inferredSuperClasses": [
     {
@@ -179,8 +184,8 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:graphics-processing-unit",
-        "label": "Graphics Processing Unit"
+        "id": "urn:ngm:class:gpu",
+        "label": "GPU"
       },
       {
         "id": "urn:ngm:class:scene-graph",
@@ -253,10 +258,6 @@
         "label": "Motion Capture"
       },
       {
-        "id": "urn:ngm:class:particle-systems",
-        "label": "Particle Systems"
-      },
-      {
         "id": "urn:ngm:class:post-processing",
         "label": "Post Processing"
       },
@@ -271,6 +272,10 @@
       {
         "id": "urn:ngm:class:eye-tracking",
         "label": "Eye Tracking"
+      },
+      {
+        "id": "urn:ngm:class:geospatial-technology",
+        "label": "Geospatial Technology"
       }
     ],
     "supports": [
@@ -358,6 +363,14 @@
     {
       "slug": "visual-effects",
       "label": "Visual Effects"
+    },
+    {
+      "slug": "real-time-vfx",
+      "label": "Real Time VFX"
+    },
+    {
+      "slug": "vfx-tools",
+      "label": "VFX Tools"
     }
   ],
   "backlinks": [

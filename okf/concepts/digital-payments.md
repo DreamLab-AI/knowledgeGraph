@@ -24,7 +24,7 @@ enables:
   - urn:ngm:class:virtual-purchases
 dependsOn:
   - urn:ngm:class:payment-gateway
-  - urn:ngm:class:kyc-aml-compliance
+  - urn:ngm:class:aml-kyc-compliance
 contrastsWith:
   - urn:ngm:class:cash-transaction
 bridgesTo:

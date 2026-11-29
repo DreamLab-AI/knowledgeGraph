@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Speaker Diarisation
 resource: urn:ngm:class:speaker-diarisation
-domain: ai
+domain: artificial-intelligence
 description: Speaker diarisation is the automated process of partitioning a continuous multi-speaker audio stream into temporally contiguous, speaker-homogeneous segments and assigning a speaker label to each segment, answering the question 'who spoke when?' without necessarily mapping labels to real-world identities. A canonical pipeline comprises voice activity detection, acoustic feature extraction, speaker
 maturity: established
 quality: 0.74
@@ -14,7 +14,6 @@ hasPart:
   - urn:ngm:class:speaker-embedding
   - urn:ngm:class:feature-extraction
   - urn:ngm:class:spectral-clustering
-  - urn:ngm:class:feature-extraction
   - urn:ngm:class:overlap-detection
 requires:
   - urn:ngm:class:audio-processing-system

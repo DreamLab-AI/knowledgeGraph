@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A governance structure is the formal arrangement of authority, accountability, decision-making rights, and control mechanisms within an organisation, system, protocol, or jurisdiction that determines how strategic direction is set, resources are allocated, obligations are enforced, and stakeholde...",
+  "definition": "A governance structure is the formal arrangement of decision rights, accountability relationships and control mechanisms through which an organisation, protocol or jurisdiction sets direction, allocates resources, monitors those who act for others and enforces obligations. It combines legal instruments, organisational design and information flows, and exists chiefly to make delegation workable when principals cannot directly observe or direct their agents.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:infra-legal-and-regulatory",
@@ -72,8 +72,8 @@
         "label": "Trust Framework Policy"
       },
       {
-        "id": "urn:ngm:class:voting-systems",
-        "label": "Voting Systems"
+        "id": "urn:ngm:class:voting-system",
+        "label": "Voting System"
       },
       {
         "id": "urn:ngm:class:institutional-design",
@@ -86,6 +86,10 @@
       {
         "id": "urn:ngm:class:trust-framework",
         "label": "Trust Framework"
+      },
+      {
+        "id": "urn:ngm:class:voting-mechanism",
+        "label": "Voting Mechanism"
       }
     ],
     "requires": [
@@ -108,6 +112,10 @@
       {
         "id": "urn:ngm:class:transparency-obligation",
         "label": "Transparency Obligation"
+      },
+      {
+        "id": "urn:ngm:class:stakeholder-mapping",
+        "label": "Stakeholder Mapping"
       }
     ],
     "enables": [
@@ -138,6 +146,14 @@
       {
         "id": "urn:ngm:class:digital-governance",
         "label": "Digital Governance"
+      },
+      {
+        "id": "urn:ngm:class:resource-allocation",
+        "label": "Resource Allocation"
+      },
+      {
+        "id": "urn:ngm:class:conflict-resolution",
+        "label": "Conflict Resolution"
       }
     ],
     "dependsOn": [
@@ -164,8 +180,8 @@
     ],
     "implements": [
       {
-        "id": "urn:ngm:class:iso-42001",
-        "label": "ISO 42001"
+        "id": "urn:ngm:class:iso-iec-42001",
+        "label": "ISO IEC 42001"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -186,6 +202,14 @@
       {
         "id": "urn:ngm:class:oecd-corporate-governance-principles",
         "label": "OECD Corporate Governance Principles"
+      },
+      {
+        "id": "urn:ngm:class:token-weighted-voting",
+        "label": "Token-Weighted Voting"
+      },
+      {
+        "id": "urn:ngm:class:quadratic-voting",
+        "label": "Quadratic Voting"
       }
     ],
     "contrastsWith": [
@@ -221,8 +245,8 @@
         "label": "Smart Contract"
       },
       {
-        "id": "urn:ngm:class:voting-systems",
-        "label": "Voting Systems"
+        "id": "urn:ngm:class:voting-system",
+        "label": "Voting System"
       }
     ],
     "supports": [
@@ -231,8 +255,8 @@
         "label": "AI Governance Maturity Model"
       },
       {
-        "id": "urn:ngm:class:community-governance-model",
-        "label": "Community Governance Model"
+        "id": "urn:ngm:class:community-governance",
+        "label": "Community Governance"
       },
       {
         "id": "urn:ngm:class:compliance-monitoring",
@@ -245,6 +269,10 @@
       {
         "id": "urn:ngm:class:digital-regulation",
         "label": "Digital Regulation"
+      },
+      {
+        "id": "urn:ngm:class:esg-reporting",
+        "label": "ESG Reporting"
       }
     ],
     "standardizedBy": [
@@ -286,6 +314,14 @@
       {
         "id": "urn:ngm:class:tokenomics-governance",
         "label": "Tokenomics Governance"
+      },
+      {
+        "id": "urn:ngm:class:political-economy",
+        "label": "Political Economy"
+      },
+      {
+        "id": "urn:ngm:class:organisational-theory",
+        "label": "Organisational Theory"
       }
     ]
   },
@@ -425,8 +461,8 @@
         "label": "GDPR Compliance"
       },
       {
-        "id": "urn:ngm:class:intellectual-property-rights-framework",
-        "label": "Intellectual Property Rights Framework"
+        "id": "urn:ngm:class:intellectual-property-rights",
+        "label": "Intellectual Property Rights"
       },
       {
         "id": "urn:ngm:class:legal-framework",
@@ -485,6 +521,10 @@
         "label": "Privacy Framework"
       },
       {
+        "id": "urn:ngm:class:regulatory-compliance",
+        "label": "Regulatory Compliance"
+      },
+      {
         "id": "urn:ngm:class:resource-management",
         "label": "Resource Management"
       },
@@ -503,10 +543,6 @@
       {
         "id": "urn:ngm:class:organisational-trust",
         "label": "Organisational Trust"
-      },
-      {
-        "id": "urn:ngm:class:regulatory-compliance",
-        "label": "Regulatory Compliance"
       }
     ],
     "dependsOn": [
@@ -613,6 +649,10 @@
     ],
     "bridgesTo": [
       {
+        "id": "urn:ngm:class:ai-governance",
+        "label": "AI Governance"
+      },
+      {
         "id": "urn:ngm:class:ai-governance-and-ethics",
         "label": "AI Governance and Ethics"
       },
@@ -639,10 +679,6 @@
       {
         "id": "urn:ngm:class:strategic-planning",
         "label": "Strategic Planning"
-      },
-      {
-        "id": "urn:ngm:class:infra-security-and-identity",
-        "label": "Security and Identity"
       }
     ],
     "uses": [
@@ -651,20 +687,20 @@
         "label": "Mechanism Design"
       },
       {
-        "id": "urn:ngm:class:audit-log",
-        "label": "Audit Log"
+        "id": "urn:ngm:class:audit-logging",
+        "label": "Audit Logging"
       },
       {
         "id": "urn:ngm:class:audit-trail",
         "label": "Audit Trail"
       },
       {
-        "id": "urn:ngm:class:iso-iec-17065",
-        "label": "ISO/IEC 17065"
+        "id": "urn:ngm:class:iso-27001",
+        "label": "ISO 27001"
       },
       {
-        "id": "urn:ngm:class:iso-iec-27001",
-        "label": "ISO/IEC 27001"
+        "id": "urn:ngm:class:iso-iec-17065",
+        "label": "ISO/IEC 17065"
       },
       {
         "id": "urn:ngm:class:json-data-interchange-format-web-token",
@@ -701,16 +737,16 @@
         "label": "Voting Mechanism"
       },
       {
-        "id": "urn:ngm:class:access-control-system",
-        "label": "Access Control System"
+        "id": "urn:ngm:class:access-control",
+        "label": "Access Control"
       },
       {
         "id": "urn:ngm:class:aml-kyc-compliance",
         "label": "AML KYC Compliance"
       },
       {
-        "id": "urn:ngm:class:digital-signatures",
-        "label": "Digital Signatures"
+        "id": "urn:ngm:class:digital-signature",
+        "label": "Digital Signature"
       }
     ],
     "standardizedBy": [
@@ -735,8 +771,8 @@
         "label": "ISO 27001"
       },
       {
-        "id": "urn:ngm:class:iso-42001",
-        "label": "ISO 42001"
+        "id": "urn:ngm:class:iso-iec-42001",
+        "label": "ISO IEC 42001"
       },
       {
         "id": "urn:ngm:class:nist-cybersecurity-framework",
@@ -775,24 +811,24 @@
         "label": "Software Engineering"
       },
       {
+        "id": "urn:ngm:class:ai-governance",
+        "label": "AI Governance"
+      },
+      {
         "id": "urn:ngm:class:change-management",
         "label": "Change Management"
+      },
+      {
+        "id": "urn:ngm:class:corporate-governance",
+        "label": "Corporate Governance"
       },
       {
         "id": "urn:ngm:class:enterprise-architecture",
         "label": "Enterprise Architecture"
       },
       {
-        "id": "urn:ngm:class:regulatory-compliance",
-        "label": "Regulatory Compliance"
-      },
-      {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
-      },
-      {
-        "id": "urn:ngm:class:ai-model-card",
-        "label": "Model Card"
+        "id": "urn:ngm:class:governance",
+        "label": "Governance"
       }
     ]
   },
@@ -846,8 +882,8 @@
       "label": "InstitutionalLayer"
     },
     {
-      "slug": "iso-42001",
-      "label": "ISO 42001"
+      "slug": "iso-iec-42001",
+      "label": "ISO IEC 42001"
     },
     {
       "slug": "itil-framework",
@@ -920,10 +956,6 @@
     {
       "slug": "community-governance",
       "label": "Community Governance"
-    },
-    {
-      "slug": "community-governance-model",
-      "label": "Community Governance Model"
     },
     {
       "slug": "compliance-audit-trail",
@@ -1052,5 +1084,107 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/0304-405X(76)90026-X"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1017/CBO9780511807763"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://www.ecgi.global/code/cadbury-report-financial-aspects-corporate-governance"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2023/09/g20-oecd-principles-of-corporate-governance-2023_60836fcb/ed750b30-en.pdf"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://www.frc.org.uk/docs/6709/html/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.frc.org.uk/docs/9097/html/"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://www.isaca.org/resources/cobit"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/62816.html"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.dama.org/cpages/body-of-knowledge"
+    },
+    {
+      "id": "10",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/news/ai-omnibus-enters-force"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://nvlpubs.nist.gov/nistpubs/ai/nist.ai.100-1.pdf"
+    },
+    {
+      "id": "13",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/81230.html"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/guidance/uk-sustainability-reporting-standards"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.fca.org.uk/publications/policy-statements/ps26-19-aligning-listed-issuers-sustainability-disclosures-international-standards"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1257/pandp.20181002"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2204.01176"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.halborn.com/blog/post/explained-the-beanstalk-hack-april-2022"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://publications.parliament.uk/pa/cm201719/cmselect/cmworpen/769/76902.htm"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/publications/offence-of-failure-to-prevent-fraud-introduced-by-the-economic-crime-and-corporate-transparency-act-2023"
+    }
+  ]
 }

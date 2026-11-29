@@ -20,11 +20,10 @@ enables:
   - urn:ngm:class:computer-vision
   - urn:ngm:class:quantum-computing
   - urn:ngm:class:knowledge-graph
-  - urn:ngm:class:quantum-computing
 bridgesTo:
   - urn:ngm:class:blockchain
   - urn:ngm:class:spatial-computing
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
 supports:
   - urn:ngm:class:open-source-software
   - urn:ngm:class:technology-transfer

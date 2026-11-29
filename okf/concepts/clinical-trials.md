@@ -4,7 +4,7 @@ type: Class
 title: Clinical Trials
 resource: urn:ngm:class:clinical-trials
 domain: blockchain
-description: Blockchain-based clinical trial management systems employ immutable audit trails, smart contracts for protocol compliance, and cryptographic verification to ensure data integrity, prevent fraud, and provide FDA 21 CFR Part 11 compliant tamper-proof records whilst reducing monitoring costs. These systems address pharmaceutical development challenges including data falsification, patient recruitment
+description: A clinical trial is a prospective study in which human participants are assigned to one or more health-related interventions so that their safety and effectiveness can be evaluated. Trials are conducted to ethical and regulatory standards such as Good Clinical Practice, and generate the evidence on which medicines are authorised. In this vault the term also covers the data-integrity, consent and s
 maturity: emerging
 quality: 0
 is-a:
@@ -21,9 +21,9 @@ uses:
 supports:
   - urn:ngm:class:drug-discovery
   - urn:ngm:class:healthcare-records
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:59:51Z"}
 ---
 
 # Clinical Trials
 
-Blockchain-based clinical trial management systems employ immutable audit trails, smart contracts for protocol compliance, and cryptographic verification to ensure data integrity, prevent fraud, and provide FDA 21 CFR Part 11 compliant tamper-proof records whilst reducing monitoring costs. These systems address pharmaceutical development challenges including data falsification, patient recruitment inefficiency, and multi-site coordination failures.
+A clinical trial is a prospective study in which human participants are assigned to one or more health-related interventions so that their safety and effectiveness can be evaluated. Trials are conducted to ethical and regulatory standards such as Good Clinical Practice, and generate the evidence on which medicines are authorised. In this vault the term also covers the data-integrity, consent and supply-tracking infrastructure around trials, including experimental use of distributed ledgers.

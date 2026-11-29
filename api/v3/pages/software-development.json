@@ -42,6 +42,14 @@
       {
         "id": "urn:ngm:class:code-review",
         "label": "Code Review"
+      },
+      {
+        "id": "urn:ngm:class:continuous-integration",
+        "label": "Continuous Integration"
+      },
+      {
+        "id": "urn:ngm:class:continuous-deployment",
+        "label": "Continuous Deployment"
       }
     ],
     "requires": [
@@ -52,6 +60,18 @@
       {
         "id": "urn:ngm:class:software-design-pattern",
         "label": "Software Design Pattern"
+      },
+      {
+        "id": "urn:ngm:class:software-engineering",
+        "label": "Software Engineering"
+      },
+      {
+        "id": "urn:ngm:class:version-control",
+        "label": "Version Control"
+      },
+      {
+        "id": "urn:ngm:class:code-review",
+        "label": "Code Review"
       }
     ],
     "enables": [
@@ -72,8 +92,12 @@
         "label": "DevOps"
       },
       {
-        "id": "urn:ngm:class:cloud-native-applications",
-        "label": "Cloud-Native Application"
+        "id": "urn:ngm:class:ai-deployment",
+        "label": "AI Deployment"
+      },
+      {
+        "id": "urn:ngm:class:quality-assurance",
+        "label": "Quality Assurance"
       }
     ],
     "dependsOn": [
@@ -84,9 +108,26 @@
       {
         "id": "urn:ngm:class:containerisation",
         "label": "Containerisation"
+      },
+      {
+        "id": "urn:ngm:class:agile-software-development",
+        "label": "Agile Development"
+      },
+      {
+        "id": "urn:ngm:class:project-management",
+        "label": "Project Management"
       }
     ],
-    "implements": [],
+    "implements": [
+      {
+        "id": "urn:ngm:class:devops",
+        "label": "DevOps"
+      },
+      {
+        "id": "urn:ngm:class:mlops",
+        "label": "MLOps"
+      }
+    ],
     "contrastsWith": [
       {
         "id": "urn:ngm:class:waterfall-model",
@@ -103,8 +144,12 @@
         "label": "AI Code Generation"
       },
       {
-        "id": "urn:ngm:class:ai-code-generation",
-        "label": "AI Code Generation"
+        "id": "urn:ngm:class:data-governance",
+        "label": "Data Governance"
+      },
+      {
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       }
     ],
     "uses": [
@@ -117,16 +162,24 @@
         "label": "Version Control"
       },
       {
-        "id": "urn:ngm:class:software-development-process",
-        "label": "Software Development Process"
-      },
-      {
         "id": "urn:ngm:class:continuous-integration",
         "label": "Continuous Integration"
       },
       {
         "id": "urn:ngm:class:integrated-development-environment",
         "label": "Integrated Development Environment"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-pipeline",
+        "label": "Machine Learning Pipeline"
+      },
+      {
+        "id": "urn:ngm:class:ai-development-tools",
+        "label": "AI Development Tools"
+      },
+      {
+        "id": "urn:ngm:class:empirical-experimental-design-tracking",
+        "label": "Experiment Tracking"
       }
     ],
     "supports": [
@@ -137,6 +190,14 @@
       {
         "id": "urn:ngm:class:software-supply-chain",
         "label": "Software Supply Chain"
+      },
+      {
+        "id": "urn:ngm:class:standards-conformance-testing",
+        "label": "Standards Conformance Testing"
+      },
+      {
+        "id": "urn:ngm:class:reproducibility",
+        "label": "Reproducibility"
       }
     ],
     "standardizedBy": [],
@@ -160,8 +221,12 @@
         "label": "Technical Debt"
       },
       {
-        "id": "urn:ngm:class:agile-software-development",
-        "label": "Agile Methodology"
+        "id": "urn:ngm:class:ai-infrastructure",
+        "label": "AI Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:software-architecture",
+        "label": "Software Architecture"
       }
     ]
   },
@@ -204,16 +269,12 @@
         "label": "Code Generation"
       },
       {
-        "id": "urn:ngm:class:continuous-integration",
-        "label": "Continuous Integration"
-      },
-      {
         "id": "urn:ngm:class:devops",
         "label": "DevOps"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:programming-language",
@@ -224,26 +285,22 @@
         "label": "Software Design Patterns"
       },
       {
-        "id": "urn:ngm:class:software-development-process",
-        "label": "Software Development Process"
-      },
-      {
         "id": "urn:ngm:class:testing-process",
         "label": "Testing Process"
+      },
+      {
+        "id": "urn:ngm:class:version-control",
+        "label": "Version Control"
+      },
+      {
+        "id": "urn:ngm:class:algorithm",
+        "label": "Algorithm"
       }
     ],
     "requires": [
       {
         "id": "urn:ngm:class:agile-software-development",
         "label": "Agile Methodology"
-      },
-      {
-        "id": "urn:ngm:class:code-review",
-        "label": "Code Review"
-      },
-      {
-        "id": "urn:ngm:class:version-control",
-        "label": "Version Control"
       },
       {
         "id": "urn:ngm:class:discrete-mathematics",
@@ -264,6 +321,14 @@
       {
         "id": "urn:ngm:class:operating-system",
         "label": "Operating System"
+      },
+      {
+        "id": "urn:ngm:class:computational-infrastructure",
+        "label": "Computational Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:neural-network",
+        "label": "Neural Network"
       }
     ],
     "enables": [
@@ -272,12 +337,12 @@
         "label": "API Gateway"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:platform-engineering",
@@ -368,6 +433,10 @@
       {
         "id": "urn:ngm:class:type-theory",
         "label": "Type Theory"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -410,8 +479,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -449,7 +518,24 @@
       }
     ]
   },
-  "wikilinks": [],
+  "wikilinks": [
+    {
+      "slug": "agile-development",
+      "label": "Agile Development"
+    },
+    {
+      "slug": "dev-ops",
+      "label": "DevOps"
+    },
+    {
+      "slug": "mlops",
+      "label": "MLOps"
+    },
+    {
+      "slug": "version-control",
+      "label": "Version Control"
+    }
+  ],
   "backlinks": [
     {
       "slug": "3-d-development",

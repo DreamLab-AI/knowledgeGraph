@@ -36,7 +36,7 @@
         "label": "Pid Controller"
       },
       {
-        "id": "urn:ngm:class:imu",
+        "id": "urn:ngm:class:inertial-measurement-unit",
         "label": "IMU"
       },
       {
@@ -78,8 +78,8 @@
         "label": "Computer Vision"
       },
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
       },
       {
         "id": "urn:ngm:class:aerial-robot",
@@ -206,8 +206,8 @@
         "label": "Power Management"
       },
       {
-        "id": "urn:ngm:class:actuators",
-        "label": "Actuators"
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
       },
       {
         "id": "urn:ngm:class:control-system",
@@ -218,8 +218,8 @@
         "label": "Kinematics"
       },
       {
-        "id": "urn:ngm:class:sensors",
-        "label": "Sensors"
+        "id": "urn:ngm:class:sensor",
+        "label": "Sensor"
       }
     ],
     "enables": [
@@ -322,11 +322,11 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
-        "id": "urn:ngm:class:agents",
+        "id": "urn:ngm:class:agent",
         "label": "Intelligent Agents"
       },
       {
@@ -408,16 +408,12 @@
         "label": "ANSI/RIA R15.08"
       },
       {
-        "id": "urn:ngm:class:iso-8373-2021",
-        "label": "ISO 8373 2021"
+        "id": "urn:ngm:class:iso-8373",
+        "label": "ISO 8373"
       },
       {
         "id": "urn:ngm:class:iec-62061",
         "label": "IEC 62061"
-      },
-      {
-        "id": "urn:ngm:class:iso-8373",
-        "label": "ISO 8373"
       },
       {
         "id": "urn:ngm:class:ieee-std-730",
@@ -434,6 +430,10 @@
       {
         "id": "urn:ngm:class:acm",
         "label": "ACM"
+      },
+      {
+        "id": "urn:ngm:class:ieee",
+        "label": "IEEE"
       }
     ],
     "partOf": [

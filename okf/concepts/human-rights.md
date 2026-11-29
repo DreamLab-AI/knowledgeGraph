@@ -26,7 +26,7 @@ dependsOn:
 contrastsWith:
   - urn:ngm:class:surveillance-technology
 bridgesTo:
-  - urn:ngm:class:blockchain-technology
+  - urn:ngm:class:blockchain
   - urn:ngm:class:self-sovereign-identity
   - urn:ngm:class:zero-knowledge-proof
 standardizedBy:
@@ -40,7 +40,7 @@ relatedTo:
   - urn:ngm:class:ai-ethics
   - urn:ngm:class:algorithmic-bias
   - urn:ngm:class:informed-consent
-  - urn:ngm:class:blockchain-technology
+  - urn:ngm:class:blockchain
   - urn:ngm:class:digital-rights
   - urn:ngm:class:privacy-rights
   - urn:ngm:class:sa8000

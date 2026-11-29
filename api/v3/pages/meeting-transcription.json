@@ -22,8 +22,8 @@
       "label": "AI Application"
     },
     {
-      "id": "urn:ngm:class:speech-recognition",
-      "label": "Speech Recognition"
+      "id": "urn:ngm:class:automatic-speech-recognition",
+      "label": "Automatic Speech Recognition"
     }
   ],
   "entityType": "Class",
@@ -67,10 +67,6 @@
       {
         "id": "urn:ngm:class:audio-technology",
         "label": "Audio Technology"
-      },
-      {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
       }
     ]
   },
@@ -86,9 +82,49 @@
       "slug": "artificial-intelligence"
     },
     {
+      "id": "urn:ngm:class:audio-processing",
+      "label": "Audio Processing",
+      "slug": "audio-processing"
+    },
+    {
+      "id": "urn:ngm:class:deep-learning",
+      "label": "Deep Learning",
+      "slug": "deep-learning"
+    },
+    {
+      "id": "urn:ngm:class:machine-learning",
+      "label": "Machine Learning",
+      "slug": "machine-learning"
+    },
+    {
       "id": "urn:ngm:class:natural-language-processing",
       "label": "Natural Language Processing",
       "slug": "natural-language-processing"
+    },
+    {
+      "id": "urn:ngm:class:speech-processing",
+      "label": "Speech Processing",
+      "slug": "speech-processing"
+    },
+    {
+      "id": "urn:ngm:class:ai-technique",
+      "label": "AI Technique",
+      "slug": "ai-technique"
+    },
+    {
+      "id": "urn:ngm:class:artificial-intelligence-core",
+      "label": "Artificial Intelligence Core",
+      "slug": "artificial-intelligence-core"
+    },
+    {
+      "id": "urn:ngm:class:digital-signal-processing",
+      "label": "Digital Signal Processing",
+      "slug": "digital-signal-processing"
+    },
+    {
+      "id": "urn:ngm:class:signal-processing",
+      "label": "Signal Processing",
+      "slug": "signal-processing"
     }
   ],
   "inheritedRelations": {
@@ -132,32 +168,32 @@
         "label": "Acoustic Model"
       },
       {
-        "id": "urn:ngm:class:audio-signal-processing",
-        "label": "Audio Signal Processing"
+        "id": "urn:ngm:class:audio-processing",
+        "label": "Audio Processing"
+      },
+      {
+        "id": "urn:ngm:class:deep-learning",
+        "label": "Deep Learning"
       },
       {
         "id": "urn:ngm:class:feature-extraction",
         "label": "Feature Extraction"
       },
       {
+        "id": "urn:ngm:class:gpu-computing",
+        "label": "GPU Accelerated Computing"
+      },
+      {
         "id": "urn:ngm:class:language-model",
         "label": "Language Model"
-      },
-      {
-        "id": "urn:ngm:class:computational-infrastructure",
-        "label": "Computational Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:neural-network",
-        "label": "Neural Network"
       },
       {
         "id": "urn:ngm:class:training-data",
         "label": "Training Data"
       },
       {
-        "id": "urn:ngm:class:tokenization",
-        "label": "Tokenisation"
+        "id": "urn:ngm:class:computational-infrastructure",
+        "label": "Computational Infrastructure"
       }
     ],
     "enables": [
@@ -170,6 +206,18 @@
         "label": "Language Translation"
       },
       {
+        "id": "urn:ngm:class:large-language-model",
+        "label": "Large Language Model"
+      },
+      {
+        "id": "urn:ngm:class:machine-translation",
+        "label": "Machine Translation"
+      },
+      {
+        "id": "urn:ngm:class:natural-language-processing",
+        "label": "Natural Language Processing"
+      },
+      {
         "id": "urn:ngm:class:question-answering",
         "label": "Question Answering"
       },
@@ -178,20 +226,8 @@
         "label": "Real-Time Captioning"
       },
       {
-        "id": "urn:ngm:class:virtual-assistant",
-        "label": "Virtual Assistant"
-      },
-      {
-        "id": "urn:ngm:class:voice-user-interface",
-        "label": "Voice User Interface"
-      },
-      {
-        "id": "urn:ngm:class:autonomous-system",
-        "label": "Autonomous System"
-      },
-      {
-        "id": "urn:ngm:class:decision-support",
-        "label": "Decision Support"
+        "id": "urn:ngm:class:spoken-language-understanding",
+        "label": "Spoken Language Understanding"
       }
     ],
     "dependsOn": [
@@ -200,34 +236,100 @@
         "label": "Labelled Training Data"
       },
       {
-        "id": "urn:ngm:class:model-compression",
-        "label": "Model Compression"
-      },
-      {
         "id": "urn:ngm:class:deep-learning",
         "label": "Deep Learning"
       },
       {
-        "id": "urn:ngm:class:neural-network",
-        "label": "Neural Networks"
+        "id": "urn:ngm:class:model-compression",
+        "label": "Model Compression"
+      },
+      {
+        "id": "urn:ngm:class:recurrent-neural-network",
+        "label": "Recurrent Neural Network"
+      },
+      {
+        "id": "urn:ngm:class:self-supervised-learning",
+        "label": "Self-Supervised Learning"
+      },
+      {
+        "id": "urn:ngm:class:training-data",
+        "label": "Training Data"
+      },
+      {
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
+      },
+      {
+        "id": "urn:ngm:class:audio-parameters",
+        "label": "Audio Parameters"
+      }
+    ],
+    "implements": [
+      {
+        "id": "urn:ngm:class:attention-mechanism",
+        "label": "Attention Mechanism"
+      },
+      {
+        "id": "urn:ngm:class:connectionist-temporal-classification",
+        "label": "Connectionist Temporal Classification"
+      },
+      {
+        "id": "urn:ngm:class:self-supervised-learning",
+        "label": "Self-Supervised Learning"
+      },
+      {
+        "id": "urn:ngm:class:transfer-learning",
+        "label": "Transfer Learning"
+      },
+      {
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
+      },
+      {
+        "id": "urn:ngm:class:convolution",
+        "label": "Convolution"
+      },
+      {
+        "id": "urn:ngm:class:fourier-transform",
+        "label": "Fourier Transform"
+      },
+      {
+        "id": "urn:ngm:class:psychoacoustics",
+        "label": "Psychoacoustics"
       }
     ],
     "contrastsWith": [
       {
+        "id": "urn:ngm:class:keyword-spotting",
+        "label": "Keyword Spotting"
+      },
+      {
         "id": "urn:ngm:class:speaker-recognition",
         "label": "Speaker Recognition"
+      },
+      {
+        "id": "urn:ngm:class:text-to-speech",
+        "label": "Text-to-Speech"
       },
       {
         "id": "urn:ngm:class:voice-activity-detection",
         "label": "Voice Activity Detection"
       },
       {
-        "id": "urn:ngm:class:rule-based-systems",
-        "label": "Rule-Based Systems"
+        "id": "urn:ngm:class:analogue-signal-processing",
+        "label": "Analogue Signal Processing"
       },
       {
-        "id": "urn:ngm:class:symbolic-ai",
-        "label": "Symbolic AI"
+        "id": "urn:ngm:class:audio-synthesis",
+        "label": "Audio Synthesis"
+      },
+      {
+        "id": "urn:ngm:class:image-processing",
+        "label": "Image Processing"
+      },
+      {
+        "id": "urn:ngm:class:shallow-machine-learning",
+        "label": "Shallow Machine Learning"
       }
     ],
     "bridgesTo": [
@@ -236,8 +338,16 @@
         "label": "Accessibility Technology"
       },
       {
+        "id": "urn:ngm:class:distributed-collaboration",
+        "label": "Distributed Collaboration"
+      },
+      {
         "id": "urn:ngm:class:multimodal-interaction",
         "label": "Multimodal Interaction"
+      },
+      {
+        "id": "urn:ngm:class:spatial-audio",
+        "label": "Spatial Audio"
       },
       {
         "id": "urn:ngm:class:voice-user-interface",
@@ -254,14 +364,6 @@
       {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
-      },
-      {
-        "id": "urn:ngm:class:telecollaboration",
-        "label": "Telecollaboration"
-      },
-      {
-        "id": "urn:ngm:class:knowledge-graphs",
-        "label": "Knowledge Graphs"
       }
     ],
     "uses": [
@@ -278,6 +380,10 @@
         "label": "Attention Mechanism"
       },
       {
+        "id": "urn:ngm:class:beam-search",
+        "label": "Beam Search"
+      },
+      {
         "id": "urn:ngm:class:connectionist-temporal-classification",
         "label": "Connectionist Temporal Classification"
       },
@@ -286,16 +392,46 @@
         "label": "Convolutional Neural Network"
       },
       {
+        "id": "urn:ngm:class:knowledge-distillation",
+        "label": "Knowledge Distillation"
+      },
+      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
+      }
+    ],
+    "supports": [
+      {
+        "id": "urn:ngm:class:accessibility",
+        "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:digital-inclusion",
+        "label": "Digital Inclusion"
       },
       {
-        "id": "urn:ngm:class:recurrent-neural-network",
-        "label": "Recurrent Neural Networks"
+        "id": "urn:ngm:class:distributed-collaboration",
+        "label": "Distributed Collaboration"
+      },
+      {
+        "id": "urn:ngm:class:human-computer-interaction",
+        "label": "Human-Computer Interaction"
+      },
+      {
+        "id": "urn:ngm:class:multimodal-ai-architecture-ai",
+        "label": "Multimodal AI"
+      },
+      {
+        "id": "urn:ngm:class:spatial-computing",
+        "label": "Spatial Computing"
+      },
+      {
+        "id": "urn:ngm:class:adaptive-music",
+        "label": "Adaptive Music"
+      },
+      {
+        "id": "urn:ngm:class:audio-engine",
+        "label": "Audio Engine"
       }
     ],
     "standardizedBy": [
@@ -306,6 +442,44 @@
       {
         "id": "urn:ngm:class:w3-c-web-speech-api",
         "label": "W3C Web Speech API"
+      },
+      {
+        "id": "urn:ngm:class:mpeg-h-audio",
+        "label": "MPEG-H Audio"
+      },
+      {
+        "id": "urn:ngm:class:opus-codec",
+        "label": "Opus Codec"
+      },
+      {
+        "id": "urn:ngm:class:telecommunications",
+        "label": "Telecommunications"
+      },
+      {
+        "id": "urn:ngm:class:iso-iec-22989-2022",
+        "label": "ISO/IEC 22989:2022"
+      },
+      {
+        "id": "urn:ngm:class:nist-ai-standards",
+        "label": "NIST AI Standards"
+      },
+      {
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
+      }
+    ],
+    "partOf": [
+      {
+        "id": "urn:ngm:class:multimedia-processing",
+        "label": "Multimedia Processing"
+      },
+      {
+        "id": "urn:ngm:class:signal-processing",
+        "label": "Signal Processing"
+      },
+      {
+        "id": "urn:ngm:class:artificial-intelligence",
+        "label": "Artificial Intelligence"
       }
     ],
     "relatedTo": [
@@ -322,24 +496,24 @@
         "label": "Machine Learning"
       },
       {
+        "id": "urn:ngm:class:distributed-collaboration",
+        "label": "Distributed Collaboration"
+      },
+      {
+        "id": "urn:ngm:class:knowledge-distillation",
+        "label": "Knowledge Distillation"
+      },
+      {
+        "id": "urn:ngm:class:language-modeling",
+        "label": "Language Modeling"
+      },
+      {
+        "id": "urn:ngm:class:model-compression",
+        "label": "Model Compression"
+      },
+      {
         "id": "urn:ngm:class:named-entity-recognition",
         "label": "Named Entity Recognition"
-      },
-      {
-        "id": "urn:ngm:class:sentiment-analysis",
-        "label": "Sentiment Analysis"
-      },
-      {
-        "id": "urn:ngm:class:speaker-diarisation",
-        "label": "Speaker Diarisation"
-      },
-      {
-        "id": "urn:ngm:class:speech-synthesis",
-        "label": "SpeechSynthesis"
-      },
-      {
-        "id": "urn:ngm:class:text-to-speech",
-        "label": "Text-to-Speech"
       }
     ]
   },
@@ -349,8 +523,8 @@
       "label": "Artificial Intelligence"
     },
     {
-      "slug": "speech-recognition",
-      "label": "Speech Recognition"
+      "slug": "automatic-speech-recognition",
+      "label": "Automatic Speech Recognition"
     }
   ],
   "backlinks": [

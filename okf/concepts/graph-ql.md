@@ -13,7 +13,7 @@ requires:
   - urn:ngm:class:type-system
 enables:
   - urn:ngm:class:api-integration
-  - urn:ngm:class:microservices-architecture
+  - urn:ngm:class:microservices
   - urn:ngm:class:code-generation
 contrastsWith:
   - urn:ngm:class:rest-api
@@ -24,7 +24,7 @@ bridgesTo:
 uses:
   - urn:ngm:class:json
   - urn:ngm:class:schema-definition
-  - urn:ngm:class:http-protocol
+  - urn:ngm:class:http
   - urn:ngm:class:type-system
 supports:
   - urn:ngm:class:federation

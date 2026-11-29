@@ -26,7 +26,6 @@ enables:
   - urn:ngm:class:spatial-computing
   - urn:ngm:class:passthrough-ar
   - urn:ngm:class:immersive-visualization
-  - urn:ngm:class:spatial-computing-paradigm
 dependsOn:
   - urn:ngm:class:gpu
   - urn:ngm:class:embedded-system

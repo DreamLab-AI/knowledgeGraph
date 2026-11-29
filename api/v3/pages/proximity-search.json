@@ -70,11 +70,6 @@
       "slug": "sc-platform-and-environment"
     },
     {
-      "id": "urn:ngm:class:spatial-computing-paradigm",
-      "label": "Spatial Computing Paradigm",
-      "slug": "spatial-computing-paradigm"
-    },
-    {
       "id": "urn:ngm:class:ai-research-area",
       "label": "AI Research Area",
       "slug": "ai-research-area"
@@ -116,8 +111,8 @@
         "label": "Geographic Information System"
       },
       {
-        "id": "urn:ngm:class:geospatial-information",
-        "label": "Geospatial Information"
+        "id": "urn:ngm:class:geospatial-data",
+        "label": "Geospatial Data"
       }
     ],
     "requires": [
@@ -340,8 +335,8 @@
         "label": "Geodesy"
       },
       {
-        "id": "urn:ngm:class:spatial-computing",
-        "label": "Spatial Computing"
+        "id": "urn:ngm:class:spatial-data-infrastructure",
+        "label": "Spatial Data Infrastructure"
       }
     ]
   },

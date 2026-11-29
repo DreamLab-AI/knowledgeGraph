@@ -4,15 +4,14 @@ type: Class
 title: Blockchain Protocol
 resource: urn:ngm:class:blockchain-protocol
 domain: blockchain
-description: Foundational rule set governing distributed ledger system operation comprising consensus mechanisms (algorithmic procedures enabling network-wide agreement on canonical state without centralized authority including Proof of Work PoW SHA-256 hash puzzles requiring computational expenditure Bitcoin...
+description: "A blockchain protocol is the rule set that governs how a blockchain network operates: the block and transaction formats, the validation rules, the consensus mechanism by which nodes agree on a single ledger state, the peer-to-peer messaging that spreads blocks and transactions, and the state-transition logic that applies them. Because every full node applies the same rules, participants who do not"
 maturity: established
 quality: 0.5
 is-a:
   - urn:ngm:class:bc-protocol-and-consensus
   - urn:ngm:class:peerto-peer-protocol
-  - urn:ngm:class:distributed-system-protocol
+  - urn:ngm:class:distributed-protocol
   - urn:ngm:class:consensus-algorithm
-  - urn:ngm:class:peerto-peer-protocol
   - urn:ngm:class:cryptographic-protocol
   - urn:ngm:class:network-protocol
   - urn:ngm:class:state-machine-replication
@@ -43,14 +42,14 @@ requires:
   - urn:ngm:class:state-database
   - urn:ngm:class:economic-incentives
 enables:
-  - urn:ngm:class:cross-chain-interoperability
+  - urn:ngm:class:blockchain-interoperability
   - urn:ngm:class:double-spend-prevention
   - urn:ngm:class:permissionless-participation
   - urn:ngm:class:smart-contract-execution
   - urn:ngm:class:trustless-execution
   - urn:ngm:class:byzantine-fault-tolerance
   - urn:ngm:class:censorship-resistance
-  - urn:ngm:class:nft-standards
+  - urn:ngm:class:nft-standard
   - urn:ngm:class:tokenization
   - urn:ngm:class:value-transfer
   - urn:ngm:class:decentralized-consensus
@@ -61,26 +60,28 @@ dependsOn:
   - urn:ngm:class:public-key-cryptography
   - urn:ngm:class:merkle-tree
   - urn:ngm:class:networking-stack
-  - urn:ngm:class:database-system
+  - urn:ngm:class:database
   - urn:ngm:class:virtual-machine
   - urn:ngm:class:economic-model
 implements:
   - urn:ngm:class:bft-consensus
   - urn:ngm:class:governance-voting
   - urn:ngm:class:merkle-proof
-  - urn:ngm:class:slashing-conditions
+  - urn:ngm:class:slashing-condition
   - urn:ngm:class:transaction-ordering
   - urn:ngm:class:nakamoto-consensus
   - urn:ngm:class:state-machine-replication
   - urn:ngm:class:consensus-algorithm
-  - urn:ngm:class:merkle-proof
   - urn:ngm:class:fee-mechanism
 bridgesTo:
-  - urn:ngm:class:distributed-system-protocol
-  - urn:ngm:class:ai-agent-system
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:distributed-protocol
+  - urn:ngm:class:ai-agent
+relatedTo:
+  - urn:ngm:class:blockchain-network
+  - urn:ngm:class:distributed-ledger
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T01:15:00Z"}
 ---
 
 # Blockchain Protocol
 
-Foundational rule set governing distributed ledger system operation comprising consensus mechanisms (algorithmic procedures enabling network-wide agreement on canonical state without centralized authority including Proof of Work PoW SHA-256 hash puzzles requiring computational expenditure Bitcoin...
+A blockchain protocol is the rule set that governs how a blockchain network operates: the block and transaction formats, the validation rules, the consensus mechanism by which nodes agree on a single ledger state, the peer-to-peer messaging that spreads blocks and transactions, and the state-transition logic that applies them. Because every full node applies the same rules, participants who do not trust each other can maintain a shared, tamper-evident ledger without a central authority.

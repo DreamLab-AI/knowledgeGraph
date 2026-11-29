@@ -190,8 +190,8 @@
         "label": "API Gateway"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       }
     ],
     "dependsOn": [
@@ -352,8 +352,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -384,8 +384,8 @@
         "label": "Compiler Optimization"
       },
       {
-        "id": "urn:ngm:class:software-development-process",
-        "label": "Software Development Process"
+        "id": "urn:ngm:class:software-development",
+        "label": "Software Development"
       },
       {
         "id": "urn:ngm:class:transformer-architecture",

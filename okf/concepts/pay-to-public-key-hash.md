@@ -26,7 +26,7 @@ uses:
 supports:
   - urn:ngm:class:transaction
 partOf:
-  - urn:ngm:class:unspent-transaction-output
+  - urn:ngm:class:utxo
 relatedTo:
   - urn:ngm:class:bitcoin
   - urn:ngm:class:multisignature

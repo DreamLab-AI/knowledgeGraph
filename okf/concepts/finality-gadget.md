@@ -10,7 +10,7 @@ quality: 0.8
 is-a:
   - urn:ngm:class:consensus-mechanism
 enables:
-  - urn:ngm:class:transaction-finality
+  - urn:ngm:class:finality
   - urn:ngm:class:blockchain-security
 uses:
   - urn:ngm:class:validator-set

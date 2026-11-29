@@ -56,8 +56,8 @@
         "label": "Neural Network"
       },
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       }
     ],
     "relatedTo": [
@@ -184,8 +184,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",
@@ -335,10 +335,6 @@
     {
       "slug": "particle-filter",
       "label": "Particle Filter"
-    },
-    {
-      "slug": "recurrent-neural-network",
-      "label": "Recurrent Neural Network"
     },
     {
       "slug": "recurrent-neural-network",

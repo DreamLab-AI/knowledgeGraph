@@ -4,18 +4,18 @@
   "slug": "ai-system",
   "public": true,
   "classIri": "urn:ngm:class:ai-system",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "An integrated assembly of software, hardware, data, and processes that employs machine learning or related techniques to perceive inputs, infer patterns or decisions, and produce outputs that affect its environment or users. AI systems range from narrow task-specific classifiers to general-purpose language models and autonomous agents, and they are characterised by behaviour that emerges from learned parameters rather than explicit programming. Regulatory definitions such as that codified in the EU AI Act emphasise the system-level perspective, encompassing the full sociotechnical context of deployment.",
+  "definition": "An AI system is a machine-based system that infers, from the inputs it receives, how to generate outputs such as predictions, content, recommendations or decisions that influence physical or virtual environments. It is the deployed whole, not just the trained [[AI Model]]: data pipelines, runtime, interfaces, monitoring, human roles and organisational processes all shape its behaviour. This system-level view is the unit used by standards, risk management and regulation such as the EU AI Act.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:sociotechnical-system",
@@ -36,8 +36,8 @@
         "label": "AI Model"
       },
       {
-        "id": "urn:ngm:class:ai-inference",
-        "label": "AI Inference"
+        "id": "urn:ngm:class:inference",
+        "label": "Inference"
       },
       {
         "id": "urn:ngm:class:data-pipeline",
@@ -46,10 +46,6 @@
       {
         "id": "urn:ngm:class:inference-runtime",
         "label": "Inference Runtime"
-      },
-      {
-        "id": "urn:ngm:class:monitoring",
-        "label": "Monitoring Instrumentation"
       },
       {
         "id": "urn:ngm:class:monitoring",
@@ -82,8 +78,8 @@
         "label": "Machine Learning Algorithm"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       }
     ],
     "enables": [
@@ -132,10 +128,6 @@
         "label": "Machine Learning Algorithm"
       },
       {
-        "id": "urn:ngm:class:learning-algorithm",
-        "label": "Machine Learning Algorithm"
-      },
-      {
         "id": "urn:ngm:class:deep-learning",
         "label": "Deep Learning"
       },
@@ -156,10 +148,6 @@
       {
         "id": "urn:ngm:class:rule-based-systems",
         "label": "Rule-Based System"
-      },
-      {
-        "id": "urn:ngm:class:rule-based-systems",
-        "label": "Rule-Based System"
       }
     ],
     "bridgesTo": [
@@ -172,8 +160,8 @@
         "label": "Regulatory Compliance"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       }
     ],
     "uses": [
@@ -218,12 +206,12 @@
         "label": "EU AI Act"
       },
       {
-        "id": "urn:ngm:class:eu-ai-act",
-        "label": "EU AI Act"
-      },
-      {
         "id": "urn:ngm:class:regulatory-compliance",
         "label": "Regulatory Compliance"
+      },
+      {
+        "id": "urn:ngm:class:nist-ai-risk-management-framework",
+        "label": "NIST AI Risk Management Framework"
       }
     ],
     "partOf": [],
@@ -233,8 +221,8 @@
         "label": "AI System (EU Definition)"
       },
       {
-        "id": "urn:ngm:class:edge-ai-system",
-        "label": "Edge AI System"
+        "id": "urn:ngm:class:edge-ai",
+        "label": "Edge AI"
       },
       {
         "id": "urn:ngm:class:multi-agent-system",
@@ -338,7 +326,7 @@
         "label": "Vector Database"
       },
       {
-        "id": "urn:ngm:class:agent-based-models",
+        "id": "urn:ngm:class:agent-based-modelling",
         "label": "Agent-Based Model"
       },
       {
@@ -360,8 +348,8 @@
         "label": "Networking Fabric"
       },
       {
-        "id": "urn:ngm:class:dynamical-systems-theory",
-        "label": "Dynamical Systems Theory"
+        "id": "urn:ngm:class:dynamical-systems",
+        "label": "Dynamical Systems"
       },
       {
         "id": "urn:ngm:class:network-theory",
@@ -478,8 +466,8 @@
         "label": "Artificial Intelligence"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:ecology",
@@ -520,16 +508,16 @@
         "label": "Serverless Computing"
       },
       {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      },
+      {
         "id": "urn:ngm:class:infrastructure-as-code",
         "label": "Infrastructure as Code"
       },
       {
         "id": "urn:ngm:class:observability",
         "label": "Observability"
-      },
-      {
-        "id": "urn:ngm:class:static-analysis",
-        "label": "Static Analysis"
       }
     ],
     "supports": [
@@ -584,8 +572,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       },
       {
         "id": "urn:ngm:class:ieee-std-730",
@@ -641,8 +629,8 @@
       "label": "AI Model"
     },
     {
-      "slug": "ai-inference",
-      "label": "AI Inference"
+      "slug": "inference",
+      "label": "Inference"
     },
     {
       "slug": "data-pipeline",
@@ -693,8 +681,8 @@
       "label": "Intelligent Automation"
     },
     {
-      "slug": "edge-ai-system",
-      "label": "Edge AI System"
+      "slug": "edge-ai",
+      "label": "Edge AI"
     },
     {
       "slug": "multi-agent-system",
@@ -801,10 +789,6 @@
       "label": "AI Systems"
     },
     {
-      "slug": "aigovernance",
-      "label": "AIGovernance"
-    },
-    {
       "slug": "deployed-on",
       "label": "deployedOn"
     },
@@ -857,8 +841,8 @@
       "label": "usesDataset"
     },
     {
-      "slug": "ai-agent-system",
-      "label": "AI Agent System"
+      "slug": "ai-agent",
+      "label": "AI Agent"
     },
     {
       "slug": "ai-ethics",
@@ -903,8 +887,8 @@
   ],
   "backlinks": [
     {
-      "slug": "ai-model-development",
-      "label": "AI Model Development"
+      "slug": "ai-development",
+      "label": "AI Development"
     },
     {
       "slug": "ai-safety",
@@ -943,5 +927,157 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/library/commission-publishes-guidelines-ai-system-definition-facilitate-first-ai-acts-rules-application"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/74296.html"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://papers.nips.cc/paper/2015/hash/86df7dcfd896fcaf2674f757a2463eba-Abstract.html"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://bair.berkeley.edu/blog/2024/02/18/compound-ai-systems/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2309.06180"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2211.17192"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2005.11401"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2210.03629"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://genai.owasp.org/llmrisk/llm01-prompt-injection/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1711.05225"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1001/jama.2016.17216"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1038/s41591-019-0508-1"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1602.05629"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.consilium.europa.eu/en/press/press-releases/2026/06/29/artificial-intelligence-council-gives-final-green-light-to-simplify-and-streamline-rules/"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.europarl.europa.eu/legislative-train/spotlight-Simplification%202024-2029/file-digital-omnibus-on-ai"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.winstontaylor.com/insights/ai-act-rules-on-high-risk-ai-delayed-as-ai-digital-omnibus-agreed"
+    },
+    {
+      "id": "19",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/81230.html"
+    },
+    {
+      "id": "20",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/77304.html"
+    },
+    {
+      "id": "21",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/81118.html"
+    },
+    {
+      "id": "22",
+      "rel": "standard",
+      "resource": "https://doi.org/10.6028/NIST.AI.100-1"
+    },
+    {
+      "id": "23",
+      "rel": "standard",
+      "resource": "https://doi.org/10.6028/NIST.AI.600-1"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1810.03993"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1803.09010"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1609.05807"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/publications/ai-regulation-a-pro-innovation-approach"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://www.bankofengland.co.uk/prudential-regulation/publication/2023/may/model-risk-management-principles-for-banks-ss"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://transform.england.nhs.uk/key-tools-and-info/digital-technology-assessment-criteria-dtac/"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://artificialintelligenceregulations.com/jurisdictions/united-kingdom.html"
+    }
+  ]
 }

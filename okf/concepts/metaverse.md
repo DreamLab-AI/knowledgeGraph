@@ -4,7 +4,7 @@ type: Class
 title: Metaverse
 resource: urn:ngm:class:metaverse
 domain: spatial-computing
-description: A convergent network of persistent, synchronous 3D virtual worlds, augmented reality environments, and internet platforms that enable shared spatial computing experiences with interoperable digital assets, persistent identity, and real-time social interaction.
+description: The metaverse is a persistent, shared network of three-dimensional digital environments, reached through virtual reality, augmented reality or ordinary screens, in which users represented by avatars interact in real time with one another and with digital objects. It is defined less by any single technology than by persistence, social presence and, as an aim rather than a present fact, interoperabi
 maturity: established
 quality: 0.35
 is-a:
@@ -20,9 +20,7 @@ hasPart:
   - urn:ngm:class:spatial-computing
   - urn:ngm:class:virtual-economy
   - urn:ngm:class:virtual-world
-  - urn:ngm:class:spatial-computing-paradigm
   - urn:ngm:class:synchronous-interaction
-  - urn:ngm:class:user-identity-management
 requires:
   - urn:ngm:class:3-d-rendering
   - urn:ngm:class:real-time-synchronisation
@@ -39,19 +37,28 @@ enables:
   - urn:ngm:class:social-vr
   - urn:ngm:class:virtual-collaboration
   - urn:ngm:class:virtual-commerce
-  - urn:ngm:class:portability
 dependsOn:
   - urn:ngm:class:internet
   - urn:ngm:class:cloud-computing
   - urn:ngm:class:extended-reality
   - urn:ngm:class:game-engine
-  - urn:ngm:class:database-system
+  - urn:ngm:class:database
   - urn:ngm:class:content-distribution-network
+standardizedBy:
+  - urn:ngm:class:ieee-p-2048
 partOf:
   - urn:ngm:class:multiverse
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+relatedTo:
+  - urn:ngm:class:metaverse-standards-forum
+  - urn:ngm:class:metaverse-interoperability
+  - urn:ngm:class:virtual-reality
+  - urn:ngm:class:augmented-reality
+  - urn:ngm:class:avatar-portability
+  - urn:ngm:class:digital-twin
+  - urn:ngm:class:nft
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T15:05:00Z"}
 ---
 
 # Metaverse
 
-A convergent network of persistent, synchronous 3D virtual worlds, augmented reality environments, and internet platforms that enable shared spatial computing experiences with interoperable digital assets, persistent identity, and real-time social interaction.
+The metaverse is a persistent, shared network of three-dimensional digital environments, reached through virtual reality, augmented reality or ordinary screens, in which users represented by avatars interact in real time with one another and with digital objects. It is defined less by any single technology than by persistence, social presence and, as an aim rather than a present fact, interoperability between platforms.

@@ -116,10 +116,6 @@
         "label": "ITU Standards"
       },
       {
-        "id": "urn:ngm:class:itu-t",
-        "label": "ITU Standards"
-      },
-      {
         "id": "urn:ngm:class:un-broadband-commission",
         "label": "UN Broadband Commission"
       }
@@ -142,10 +138,6 @@
       {
         "id": "urn:ngm:class:data-sovereignty",
         "label": "Data Sovereignty"
-      },
-      {
-        "id": "urn:ngm:class:human-rights",
-        "label": "Human Rights and Technology"
       },
       {
         "id": "urn:ngm:class:human-rights",
@@ -176,10 +168,6 @@
         "label": "AI Ethics"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
-      },
-      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
       },
@@ -198,6 +186,10 @@
       {
         "id": "urn:ngm:class:algorithmic-accountability",
         "label": "Algorithmic Accountability"
+      },
+      {
+        "id": "urn:ngm:class:algorithmic-bias",
+        "label": "Algorithmic Bias"
       }
     ],
     "requires": [
@@ -264,8 +256,8 @@
         "label": "AI Governance Framework"
       },
       {
-        "id": "urn:ngm:class:ai-transparency-framework",
-        "label": "Ai Transparency Framework"
+        "id": "urn:ngm:class:transparency",
+        "label": "Transparency"
       },
       {
         "id": "urn:ngm:class:ai-governance",

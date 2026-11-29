@@ -20,28 +20,24 @@ enables:
   - urn:ngm:class:eventual-consistency
 implements:
   - urn:ngm:class:replication
-  - urn:ngm:class:replication
 contrastsWith:
   - urn:ngm:class:crdt
   - urn:ngm:class:synchronisation
   - urn:ngm:class:pessimistic-locking
-  - urn:ngm:class:synchronisation
 bridgesTo:
   - urn:ngm:class:large-language-model
-  - urn:ngm:class:multi-user-systems
   - urn:ngm:class:multi-user-systems
 uses:
   - urn:ngm:class:vector-clock
   - urn:ngm:class:operation-log
   - urn:ngm:class:transformation-function
 partOf:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:real-time-collaboration
 relatedTo:
   - urn:ngm:class:conflict-resolution
   - urn:ngm:class:distributed-systems-theory
   - urn:ngm:class:consensus-protocol
-  - urn:ngm:class:distributed-systems-theory
   - urn:ngm:class:merge-algorithm
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---

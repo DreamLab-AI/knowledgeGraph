@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "CBDC Frameworks are the integrated bodies of technical specifications, regulatory governance structures, design principles, and interoperability standards that central banks and international monetary institutions use to research, pilot, and deploy Central Bank Digital Currencies \u2014 sovereign digi...",
+  "definition": "CBDC frameworks are the principles, architectures, legal regimes and cross-border arrangements that central banks and international bodies use to design, test and govern central bank digital currencies, which are digital money issued as a direct liability of a central bank. They cover retail instruments for the public and wholesale instruments for settlement between financial institutions, and they address privacy, financial stability, compliance, interoperability and the relationship with commercial banks and private payment providers.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:bc-governance-and-regulation",
@@ -34,8 +34,8 @@
       "label": "Financial Regulation"
     },
     {
-      "id": "urn:ngm:class:digital-money",
-      "label": "Digital Money"
+      "id": "urn:ngm:class:digital-currency",
+      "label": "Digital Currency"
     },
     {
       "id": "urn:ngm:class:central-bank-infrastructure",
@@ -68,16 +68,8 @@
         "label": "Core Ledger"
       },
       {
-        "id": "urn:ngm:class:interoperability",
-        "label": "Interoperability Layer"
-      },
-      {
         "id": "urn:ngm:class:programmability-layer",
         "label": "Programmability Layer"
-      },
-      {
-        "id": "urn:ngm:class:compliance-layer",
-        "label": "AML CFT Compliance Layer"
       },
       {
         "id": "urn:ngm:class:holding-limit-mechanism",
@@ -118,8 +110,8 @@
         "label": "Data Protection Law"
       },
       {
-        "id": "urn:ngm:class:dlt",
-        "label": "DLT"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       },
       {
         "id": "urn:ngm:class:operational-resilience",
@@ -134,20 +126,8 @@
         "label": "Legal Tender Designation"
       },
       {
-        "id": "urn:ngm:class:anti-money-laundering",
-        "label": "AML CFT Framework"
-      },
-      {
         "id": "urn:ngm:class:kyc-compliance",
         "label": "KYC Compliance"
-      },
-      {
-        "id": "urn:ngm:class:api-standards",
-        "label": "API Standards"
-      },
-      {
-        "id": "urn:ngm:class:operational-resilience",
-        "label": "Operational Resilience Standards"
       }
     ],
     "enables": [
@@ -188,14 +168,6 @@
         "label": "Wholesale CBDC Settlement"
       },
       {
-        "id": "urn:ngm:class:retail-cbdc",
-        "label": "Retail CBDC Issuance"
-      },
-      {
-        "id": "urn:ngm:class:wholesale-cbdc",
-        "label": "Wholesale CBDC Settlement"
-      },
-      {
         "id": "urn:ngm:class:targeted-fiscal-transfers",
         "label": "Targeted Fiscal Transfers"
       }
@@ -214,8 +186,8 @@
         "label": "Payment Service Provider"
       },
       {
-        "id": "urn:ngm:class:dlt",
-        "label": "DLT"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       },
       {
         "id": "urn:ngm:class:zero-knowledge-proof",
@@ -310,8 +282,8 @@
         "label": "Blind Signatures"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       },
       {
         "id": "urn:ngm:class:multi-party-computation",
@@ -334,8 +306,8 @@
         "label": "Atomic Swap"
       },
       {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       },
       {
         "id": "urn:ngm:class:neural-network-text-tokenisation",
@@ -344,6 +316,10 @@
       {
         "id": "urn:ngm:class:zero-knowledge-proof",
         "label": "Zero Knowledge Proofs"
+      },
+      {
+        "id": "urn:ngm:class:tokenization",
+        "label": "Tokenization"
       }
     ],
     "supports": [
@@ -416,17 +392,13 @@
       {
         "id": "urn:ngm:class:cpmi-fast-payment-system-standards",
         "label": "CPMI Fast Payment System Standards"
-      },
-      {
-        "id": "urn:ngm:class:fatf-recommendations",
-        "label": "FATF AML CFT Standards"
       }
     ],
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:bis",
-        "label": "BIS"
+        "id": "urn:ngm:class:bank-for-international-settlements",
+        "label": "Bank for International Settlements"
       },
       {
         "id": "urn:ngm:class:central-bank",
@@ -443,10 +415,6 @@
       {
         "id": "urn:ngm:class:e-cny",
         "label": "e-CNY"
-      },
-      {
-        "id": "urn:ngm:class:financial-regulation",
-        "label": "Financial Regulation"
       },
       {
         "id": "urn:ngm:class:international-monetary-fund",
@@ -497,9 +465,9 @@
       "slug": "blockchain"
     },
     {
-      "id": "urn:ngm:class:financial-instruments",
-      "label": "Financial Instruments",
-      "slug": "financial-instruments"
+      "id": "urn:ngm:class:financial-technology",
+      "label": "Financial Technology",
+      "slug": "financial-technology"
     },
     {
       "id": "urn:ngm:class:governance",
@@ -512,9 +480,9 @@
       "slug": "payment-infrastructure"
     },
     {
-      "id": "urn:ngm:class:sc-platform-and-environment",
-      "label": "Platform and Environment",
-      "slug": "sc-platform-and-environment"
+      "id": "urn:ngm:class:digital-economy",
+      "label": "Digital Economy",
+      "slug": "digital-economy"
     },
     {
       "id": "urn:ngm:class:financial-infrastructure",
@@ -522,19 +490,9 @@
       "slug": "financial-infrastructure"
     },
     {
-      "id": "urn:ngm:class:financial-services",
-      "label": "Financial Services",
-      "slug": "financial-services"
-    },
-    {
       "id": "urn:ngm:class:infra-legal-and-regulatory",
       "label": "Legal and Regulatory",
       "slug": "infra-legal-and-regulatory"
-    },
-    {
-      "id": "urn:ngm:class:spatial-computing",
-      "label": "Spatial Computing",
-      "slug": "spatial-computing"
     },
     {
       "id": "urn:ngm:class:cat-ai-infrastructure",
@@ -550,11 +508,6 @@
       "id": "urn:ngm:class:economic-systems",
       "label": "Economic Systems",
       "slug": "economic-systems"
-    },
-    {
-      "id": "urn:ngm:class:human-computer-interaction",
-      "label": "Human Computer Interaction",
-      "slug": "human-computer-interaction"
     },
     {
       "id": "urn:ngm:class:infrastructure",
@@ -575,6 +528,21 @@
       "id": "urn:ngm:class:infra-computing-and-cloud",
       "label": "Computing and Cloud",
       "slug": "infra-computing-and-cloud"
+    },
+    {
+      "id": "urn:ngm:class:sc-platform-and-environment",
+      "label": "Platform and Environment",
+      "slug": "sc-platform-and-environment"
+    },
+    {
+      "id": "urn:ngm:class:spatial-computing",
+      "label": "Spatial Computing",
+      "slug": "spatial-computing"
+    },
+    {
+      "id": "urn:ngm:class:human-computer-interaction",
+      "label": "Human Computer Interaction",
+      "slug": "human-computer-interaction"
     }
   ],
   "inheritedRelations": {
@@ -626,6 +594,10 @@
         "label": "Regulatory Compliance"
       },
       {
+        "id": "urn:ngm:class:cryptographic-key-management",
+        "label": "Cryptographic Key Management"
+      },
+      {
         "id": "urn:ngm:class:digital-wallet",
         "label": "Digital Wallet"
       },
@@ -638,12 +610,8 @@
         "label": "Security Infrastructure"
       },
       {
-        "id": "urn:ngm:class:cryptographic-hash-function",
-        "label": "Cryptographic Hash Function"
-      },
-      {
-        "id": "urn:ngm:class:distributed-consensus",
-        "label": "Distributed Consensus"
+        "id": "urn:ngm:class:transaction-network",
+        "label": "Transaction Network"
       }
     ],
     "enables": [
@@ -660,6 +628,10 @@
         "label": "Market Integrity"
       },
       {
+        "id": "urn:ngm:class:digital-payments",
+        "label": "Digital Payments"
+      },
+      {
         "id": "urn:ngm:class:electronic-payments",
         "label": "Electronic Payments"
       },
@@ -668,16 +640,12 @@
         "label": "Instant Settlement"
       },
       {
-        "id": "urn:ngm:class:atomic-settlement",
-        "label": "Atomic Settlement"
+        "id": "urn:ngm:class:micropayment",
+        "label": "Micropayment"
       },
       {
-        "id": "urn:ngm:class:cbdc-infrastructure",
-        "label": "CBDC Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:monetary-policy-implementation",
-        "label": "Monetary Policy Implementation"
+        "id": "urn:ngm:class:remittances",
+        "label": "Cross-Border Remittance"
       }
     ],
     "dependsOn": [
@@ -690,16 +658,16 @@
         "label": "Supervisory Authority"
       },
       {
-        "id": "urn:ngm:class:liquidity",
-        "label": "Liquidity"
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
       },
       {
-        "id": "urn:ngm:class:market-infrastructure",
-        "label": "Market Infrastructure"
+        "id": "urn:ngm:class:cryptography",
+        "label": "Cryptography"
       },
       {
-        "id": "urn:ngm:class:price-discovery",
-        "label": "Price Discovery"
+        "id": "urn:ngm:class:internet-infrastructure",
+        "label": "Internet Infrastructure"
       },
       {
         "id": "urn:ngm:class:information-asymmetry",
@@ -715,6 +683,10 @@
       }
     ],
     "implements": [
+      {
+        "id": "urn:ngm:class:monetary-policy",
+        "label": "Monetary Policy"
+      },
       {
         "id": "urn:ngm:class:iso-20022",
         "label": "ISO 20022"
@@ -734,12 +706,20 @@
         "label": "Self-Regulation"
       },
       {
-        "id": "urn:ngm:class:intangible-assets",
-        "label": "Intangible Assets"
+        "id": "urn:ngm:class:fiat-currency",
+        "label": "Fiat Currency"
       },
       {
-        "id": "urn:ngm:class:real-assets",
-        "label": "Real Assets"
+        "id": "urn:ngm:class:centralised-database",
+        "label": "Centralised Database"
+      },
+      {
+        "id": "urn:ngm:class:traditional-financial-system",
+        "label": "Traditional Financial System"
+      },
+      {
+        "id": "urn:ngm:class:traditional-banking",
+        "label": "Traditional Banking"
       },
       {
         "id": "urn:ngm:class:anarchy",
@@ -748,14 +728,6 @@
       {
         "id": "urn:ngm:class:self-organisation",
         "label": "Self-Organisation"
-      },
-      {
-        "id": "urn:ngm:class:decentralised-finance",
-        "label": "Decentralised Finance"
-      },
-      {
-        "id": "urn:ngm:class:shadow-banking",
-        "label": "Shadow Banking"
       }
     ],
     "bridgesTo": [
@@ -768,62 +740,62 @@
         "label": "Decentralised Finance"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       },
       {
-        "id": "urn:ngm:class:regtech",
-        "label": "RegTech"
+        "id": "urn:ngm:class:regulatory-technology",
+        "label": "Regulatory Technology"
       },
       {
         "id": "urn:ngm:class:financial-instruments",
         "label": "Financial Instruments"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:financial-technology",
+        "label": "Financial Technology"
       },
       {
-        "id": "urn:ngm:class:ai-energy-optimisation",
-        "label": "AI Energy Optimisation"
+        "id": "urn:ngm:class:metaverse-economy",
+        "label": "Metaverse Economy"
       },
       {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       }
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:api-economy",
-        "label": "API Economy"
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
       },
       {
-        "id": "urn:ngm:class:cryptography",
-        "label": "Cryptography"
+        "id": "urn:ngm:class:cryptographic-hash",
+        "label": "Cryptographic Hash"
       },
       {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
+        "id": "urn:ngm:class:digital-signature",
+        "label": "Digital Signature"
       },
       {
-        "id": "urn:ngm:class:computer-vision",
-        "label": "Computer Vision"
+        "id": "urn:ngm:class:merkle-tree",
+        "label": "Merkle Tree"
       },
       {
-        "id": "urn:ngm:class:eye-tracking",
-        "label": "Eye Tracking"
+        "id": "urn:ngm:class:peer-to-peer-network",
+        "label": "Peer-to-Peer Network"
       },
       {
-        "id": "urn:ngm:class:geospatial-technology",
-        "label": "Geospatial Technology"
+        "id": "urn:ngm:class:public-key-cryptography",
+        "label": "Public Key Cryptography"
       },
       {
-        "id": "urn:ngm:class:gpu-computing",
-        "label": "GPU Computing"
+        "id": "urn:ngm:class:api",
+        "label": "API"
       },
       {
-        "id": "urn:ngm:class:hand-tracking",
-        "label": "Hand Tracking"
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
       }
     ],
     "supports": [
@@ -852,19 +824,15 @@
         "label": "Financial Services"
       },
       {
-        "id": "urn:ngm:class:ai-ethics",
-        "label": "AI Ethics"
+        "id": "urn:ngm:class:fault-tolerance",
+        "label": "Fault Tolerance"
       },
       {
-        "id": "urn:ngm:class:explainable-ai",
-        "label": "Explainable AI"
+        "id": "urn:ngm:class:high-availability",
+        "label": "High Availability"
       }
     ],
     "standardizedBy": [
-      {
-        "id": "urn:ngm:class:basel-committee",
-        "label": "Basel Committee"
-      },
       {
         "id": "urn:ngm:class:basel-committee-on-banking-supervision",
         "label": "Basel Committee on Banking Supervision"
@@ -882,22 +850,26 @@
         "label": "IOSCO"
       },
       {
-        "id": "urn:ngm:class:international-accounting-standards",
-        "label": "International Accounting Standards"
+        "id": "urn:ngm:class:financial-regulation",
+        "label": "Financial Regulation"
       },
       {
-        "id": "urn:ngm:class:securities-regulation",
-        "label": "Securities Regulation"
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
       },
       {
-        "id": "urn:ngm:class:iso-iec-38500",
-        "label": "ISO-IEC 38500"
+        "id": "urn:ngm:class:financial-services-regulatory-body",
+        "label": "Financial Services Regulatory Body"
+      },
+      {
+        "id": "urn:ngm:class:iso-20022",
+        "label": "ISO 20022"
       }
     ],
     "partOf": [
       {
-        "id": "urn:ngm:class:capital-markets",
-        "label": "Capital Markets"
+        "id": "urn:ngm:class:monetary-system",
+        "label": "Monetary System"
       },
       {
         "id": "urn:ngm:class:financial-services",
@@ -930,12 +902,12 @@
         "label": "Systemic Risk"
       },
       {
-        "id": "urn:ngm:class:asset-management",
-        "label": "Asset Management"
+        "id": "urn:ngm:class:financial-instruments",
+        "label": "Financial Instruments"
       },
       {
-        "id": "urn:ngm:class:cryptocurrency",
-        "label": "Cryptocurrency"
+        "id": "urn:ngm:class:payment-system",
+        "label": "Payment System"
       }
     ]
   },
@@ -981,7 +953,7 @@
       "label": "Bank of England Digital Pound Update October 2025"
     },
     {
-      "slug": "bis",
+      "slug": "bank-for-international-settlements",
       "label": "BIS"
     },
     {
@@ -1101,19 +1073,15 @@
       "label": "Digital Euro"
     },
     {
-      "slug": "distributed-ledger-technology",
-      "label": "Distributed Ledger Technology"
-    },
-    {
-      "slug": "dlt",
-      "label": "DLT"
+      "slug": "distributed-ledger",
+      "label": "Distributed Ledger"
     },
     {
       "slug": "e-cny",
       "label": "e-CNY"
     },
     {
-      "slug": "ecb",
+      "slug": "european-central-bank",
       "label": "ECB"
     },
     {
@@ -1147,10 +1115,6 @@
     {
       "slug": "financial-regulation",
       "label": "Financial Regulation"
-    },
-    {
-      "slug": "financial-regulation",
-      "label": "FinancialRegulationDomain"
     },
     {
       "slug": "financial-stability",
@@ -1381,8 +1345,8 @@
       "label": "Cryptocurrency"
     },
     {
-      "slug": "digital-money",
-      "label": "Digital Money"
+      "slug": "digital-currency",
+      "label": "Digital Currency"
     },
     {
       "slug": "interoperability",
@@ -1435,8 +1399,8 @@
       "label": "Death of the Internet"
     },
     {
-      "slug": "decentralized-finance-de-fi",
-      "label": "Decentralized Finance (DeFi)"
+      "slug": "decentralised-finance",
+      "label": "decentralised finance"
     },
     {
       "slug": "economics",
@@ -1451,8 +1415,8 @@
       "label": "Lightning Network"
     },
     {
-      "slug": "micropayments",
-      "label": "Micropayments"
+      "slug": "micropayment",
+      "label": "Micropayment"
     },
     {
       "slug": "quorum-blockchain",
@@ -1467,16 +1431,12 @@
       "label": "Self Sovereign Identity"
     },
     {
-      "slug": "stable-coins",
-      "label": "Stable Coins"
+      "slug": "stablecoin",
+      "label": "Stablecoin"
     },
     {
       "slug": "sustainable-consensus",
       "label": "Sustainable Consensus"
-    },
-    {
-      "slug": "travel-rule",
-      "label": "Travel Rule"
     },
     {
       "slug": "travel-rule",
@@ -1487,5 +1447,177 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.bis.org/publications/othp33-summary.pdf"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/publications/g7-public-policy-principles-for-retail-central-bank-digital-currencies-and-g7-finance-ministers-and-central-bank-governors-statement-on-central-bank"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.bis.org/publications/lessons-learnt-cbdcs.pdf"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.bostonfed.org/publications/one-time-pubs/project-hamilton-phase-1-executive-summary.aspx"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://publikationen.bundesbank.de/publikationen-en/reports-studies/monthly-reports/monthly-report-march-2026-991174?article=the-digital-euro-key-elements-and-outlook-991182"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.europarl.europa.eu/legislative-train/theme-an-economy-that-works-for-people/file-digital-euro"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.europarl.europa.eu/news/en/press-room/20260622IPR45912/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.europarl.europa.eu/news/en/press-room/20260708IPR46377/digital-euro-meps-ready-to-start-negotiations"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.bis.org/publ/work1242.htm"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.bis.org/project/tourbillon"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://triviumchina.com/2026/01/14/pboc-reclassifies-e-cny-as-interest-bearing-deposit-in-major-overhaul/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.bis.org/publ/bppdf/bispap159.htm"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.bis.org/publications/aer-2025/next-generation-monetary-financial-system"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.bis.org/media-releases/20260623-path-next-generation-monetary-and-financial-system-lies-safeguarding-trust-money-bis"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.fsb.org/uploads/P310521.pdf"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.fsb.org/2025/10/g20-roadmap-for-cross-border-payments-consolidated-progress-report-for-2025/"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.bis.org/project/mbridge"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.bis.org/project/nexus"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.bis.org/publ/othp47.htm"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.bis.org/media-releases/20260527-project-agora-shows-how-tokenisation-can-improve-wholesale-cross-border-payments-work-will"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.bis.org/project/agora"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://english.www.gov.cn/english.www.gov.cn/news/202512/29/content_WS69526d4ec6d00ca5f9a08511.html"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://www.jsm.com/publications/2026/china-unveils-new-framework-for-digital-yuan-e-cny-operations-and-ecosystem/"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://www.ecb.europa.eu/press/pr/date/2025/html/ecb.pr251030~8c5b5beef0.en.html"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://www.ecb.europa.eu/pub/pdf/other/ecb.mepletter251030_Lalucq~73fbd00059.nl.pdf"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1906976"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://www.bankofengland.co.uk/the-digital-pound"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://www.bankofengland.co.uk/the-digital-pound/progress-update-digital-pound-design-phase"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://www.bankofengland.co.uk/report/2025/digital-pound-update-october"
+    },
+    {
+      "id": "30",
+      "rel": "standard",
+      "resource": "https://www.federalregister.gov/documents/2025/01/31/2025-02123/strengthening-american-leadership-in-digital-financial-technology"
+    },
+    {
+      "id": "31",
+      "rel": "standard",
+      "resource": "https://www.congress.gov/bill/119th-congress/senate-bill/1582/text/pl"
+    },
+    {
+      "id": "32",
+      "rel": "reference",
+      "resource": "https://www.atlanticcouncil.org/cbdctracker/"
+    },
+    {
+      "id": "33",
+      "rel": "reference",
+      "resource": "https://www.nber.org/papers/w26753"
+    },
+    {
+      "id": "34",
+      "rel": "reference",
+      "resource": "https://www.nber.org/papers/w25877"
+    }
+  ]
 }

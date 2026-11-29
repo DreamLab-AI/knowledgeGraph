@@ -13,12 +13,11 @@ hasPart:
   - urn:ngm:class:5-g
   - urn:ngm:class:multi-access-edge-computing
   - urn:ngm:class:network-slicing
-  - urn:ngm:class:5-g
   - urn:ngm:class:5g-core
   - urn:ngm:class:multi-access-edge-computing
 requires:
   - urn:ngm:class:spectrum-allocation
-  - urn:ngm:class:cloud-native-architecture
+  - urn:ngm:class:cloud-native
   - urn:ngm:class:transport-network
 enables:
   - urn:ngm:class:5-g-connectivity
@@ -26,7 +25,6 @@ enables:
   - urn:ngm:class:autonomous-vehicle
   - urn:ngm:class:extended-reality
   - urn:ngm:class:private-5g
-  - urn:ngm:class:autonomous-vehicle
 contrastsWith:
   - urn:ngm:class:wi-fi
   - urn:ngm:class:4g-lte
@@ -34,7 +32,6 @@ bridgesTo:
   - urn:ngm:class:6-g-network-slice
   - urn:ngm:class:artificial-intelligence-operations
   - urn:ngm:class:digital-twin
-  - urn:ngm:class:ai-driven-network-operations
 uses:
   - urn:ngm:class:network-function-virtualization
   - urn:ngm:class:software-defined-networking

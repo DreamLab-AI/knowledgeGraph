@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Robotics discipline employing compliant, flexible materials enabling safe human interaction and adaptation to unstructured environments, with applications across surgical robotics, food handling automation, wearable assistive devices, and collaborative manufacturing\u2014advancing through bio-inspired...",
+  "definition": "Soft robotics is the branch of robotics concerned with machines whose bodies are made primarily of compliant materials, with a Young's modulus comparable to that of soft biological tissue (roughly below 1 GPa), so that they deform continuously, absorb collision energy and adapt to objects and unstructured surroundings. It combines embedded soft actuation, sensing and control, often inspired by organisms such as cephalopods, and suits delicate grasping, safe human interaction, surgical tools and wearable assistive devices.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:robo-robot-type",
@@ -132,6 +132,14 @@
       {
         "id": "urn:ngm:class:collaborative-systems-modality-robotics",
         "label": "Collaborative Robotics"
+      },
+      {
+        "id": "urn:ngm:class:shape-memory-alloy-actuator",
+        "label": "Shape Memory Alloy Actuator"
+      },
+      {
+        "id": "urn:ngm:class:variable-stiffness-actuator",
+        "label": "Variable Stiffness Actuator"
       }
     ]
   },
@@ -219,8 +227,8 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:actuators",
-        "label": "Actuators"
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
       },
       {
         "id": "urn:ngm:class:control-system",
@@ -231,8 +239,8 @@
         "label": "Kinematics"
       },
       {
-        "id": "urn:ngm:class:sensors",
-        "label": "Sensors"
+        "id": "urn:ngm:class:sensor",
+        "label": "Sensor"
       },
       {
         "id": "urn:ngm:class:agile-software-development",
@@ -319,11 +327,11 @@
         "label": "Computer Vision"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
-        "id": "urn:ngm:class:agents",
+        "id": "urn:ngm:class:agent",
         "label": "Intelligent Agents"
       },
       {
@@ -429,8 +437,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -459,7 +467,7 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
@@ -556,6 +564,10 @@
       "label": "Agricultural Robot"
     },
     {
+      "slug": "artificial-life",
+      "label": "Artificial Life"
+    },
+    {
       "slug": "control-algorithm",
       "label": "Control Algorithm"
     },
@@ -596,5 +608,17 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "rus-tolley-2015",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/nature14543"
+    },
+    {
+      "id": "rus-tolley-2015-mit-author-version",
+      "rel": "reference",
+      "resource": "https://dspace.mit.edu/bitstream/handle/1721.1/100772/SoftRoboticsReview-FinalAuthorVersion.pdf?isAllowed=y&sequence=1"
+    }
+  ]
 }

@@ -15,7 +15,6 @@ hasPart:
   - urn:ngm:class:message-format
   - urn:ngm:class:settlement
   - urn:ngm:class:transaction-ledger
-  - urn:ngm:class:settlement
 requires:
   - urn:ngm:class:data-persistence
   - urn:ngm:class:cryptographic-key-management

@@ -8,7 +8,7 @@ description: Remote education is the delivery of teaching and learning to geogra
 maturity: established
 quality: 0.72
 is-a:
-  - urn:ngm:class:educational-technology
+  - urn:ngm:class:education-technology
 relatedTo:
   - urn:ngm:class:education-metaverse
   - urn:ngm:class:breakout-room

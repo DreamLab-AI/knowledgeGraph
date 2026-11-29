@@ -41,12 +41,8 @@
         "label": "Blockchain Infrastructure"
       },
       {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
-      },
-      {
-        "id": "urn:ngm:class:digital-wallets",
-        "label": "Digital Wallets"
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       }
     ],
     "enables": [
@@ -61,10 +57,6 @@
       {
         "id": "urn:ngm:class:creator-economy",
         "label": "Creator Economy"
-      },
-      {
-        "id": "urn:ngm:class:virtual-asset-trading",
-        "label": "Virtual Asset Exchange"
       }
     ],
     "dependsOn": [],
@@ -400,6 +392,10 @@
     {
       "slug": "creator-economy",
       "label": "Creator Economy"
+    },
+    {
+      "slug": "openart-workflow-registry",
+      "label": "OpenArt Workflow Registry"
     }
   ],
   "reviewBinding": {

@@ -38,8 +38,8 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:digital-twin-technology",
-        "label": "Digital Twin Technology"
+        "id": "urn:ngm:class:digital-twin",
+        "label": "Digital Twin"
       }
     ],
     "uses": [],

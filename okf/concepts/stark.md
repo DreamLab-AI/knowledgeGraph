@@ -9,7 +9,6 @@ maturity: established
 quality: 0.6
 is-a:
   - urn:ngm:class:cryptography
-  - urn:ngm:class:cryptography-domain
 requires:
   - urn:ngm:class:zero-knowledge-proof
 enables:

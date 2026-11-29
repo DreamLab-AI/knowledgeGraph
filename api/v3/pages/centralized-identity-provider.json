@@ -35,8 +35,8 @@
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:identity-verification-system",
-        "label": "Identity Verification System"
+        "id": "urn:ngm:class:identity-verification",
+        "label": "Identity Verification"
       }
     ],
     "dependsOn": [],
@@ -56,9 +56,9 @@
   },
   "inferredSuperClasses": [
     {
-      "id": "urn:ngm:class:access-control-system",
-      "label": "Access Control System",
-      "slug": "access-control-system"
+      "id": "urn:ngm:class:access-control",
+      "label": "Access Control",
+      "slug": "access-control"
     },
     {
       "id": "urn:ngm:class:authentication-service",
@@ -66,9 +66,9 @@
       "slug": "authentication-service"
     },
     {
-      "id": "urn:ngm:class:identity-management-system",
-      "label": "Identity Management System",
-      "slug": "identity-management-system"
+      "id": "urn:ngm:class:identity-management",
+      "label": "Identity Management",
+      "slug": "identity-management"
     },
     {
       "id": "urn:ngm:class:infra-security-and-identity",
@@ -86,34 +86,9 @@
       "slug": "trust-service"
     },
     {
-      "id": "urn:ngm:class:authorisation-mechanism",
-      "label": "Authorisation Mechanism",
-      "slug": "authorisation-mechanism"
-    },
-    {
       "id": "urn:ngm:class:cat-ai-infrastructure",
       "label": "AI Infrastructure (Artificial Intelligence)",
       "slug": "cat-ai-infrastructure"
-    },
-    {
-      "id": "urn:ngm:class:digital-infrastructure",
-      "label": "Digital Infrastructure",
-      "slug": "digital-infrastructure"
-    },
-    {
-      "id": "urn:ngm:class:governance-control",
-      "label": "Governance Control",
-      "slug": "governance-control"
-    },
-    {
-      "id": "urn:ngm:class:governance-framework",
-      "label": "Governance Framework",
-      "slug": "governance-framework"
-    },
-    {
-      "id": "urn:ngm:class:information-security-system",
-      "label": "Information Security System",
-      "slug": "information-security-system"
     },
     {
       "id": "urn:ngm:class:infrastructure",
@@ -121,14 +96,9 @@
       "slug": "infrastructure"
     },
     {
-      "id": "urn:ngm:class:security-architecture",
-      "label": "Security Architecture",
-      "slug": "security-architecture"
-    },
-    {
-      "id": "urn:ngm:class:security-control",
-      "label": "Security Control",
-      "slug": "security-control"
+      "id": "urn:ngm:class:security",
+      "label": "Security",
+      "slug": "security"
     },
     {
       "id": "urn:ngm:class:security-framework",
@@ -136,14 +106,9 @@
       "slug": "security-framework"
     },
     {
-      "id": "urn:ngm:class:security-service",
-      "label": "Security Service",
-      "slug": "security-service"
-    },
-    {
-      "id": "urn:ngm:class:zero-trust-architecture",
-      "label": "Zero Trust Architecture",
-      "slug": "zero-trust-architecture"
+      "id": "urn:ngm:class:security-services",
+      "label": "Security Services",
+      "slug": "security-services"
     },
     {
       "id": "urn:ngm:class:ai-research-area",
@@ -156,24 +121,9 @@
       "slug": "artificial-intelligence"
     },
     {
-      "id": "urn:ngm:class:cybersecurity",
-      "label": "Cybersecurity",
-      "slug": "cybersecurity"
-    },
-    {
-      "id": "urn:ngm:class:infra-computing-and-cloud",
-      "label": "Computing and Cloud",
-      "slug": "infra-computing-and-cloud"
-    },
-    {
-      "id": "urn:ngm:class:infra-legal-and-regulatory",
-      "label": "Legal and Regulatory",
-      "slug": "infra-legal-and-regulatory"
-    },
-    {
-      "id": "urn:ngm:class:organisational-framework",
-      "label": "Organisational Framework",
-      "slug": "organisational-framework"
+      "id": "urn:ngm:class:governance",
+      "label": "Governance",
+      "slug": "governance"
     },
     {
       "id": "urn:ngm:class:sc-governance-and-safety",
@@ -181,34 +131,14 @@
       "slug": "sc-governance-and-safety"
     },
     {
-      "id": "urn:ngm:class:system-architecture",
-      "label": "System Architecture",
-      "slug": "system-architecture"
-    },
-    {
-      "id": "urn:ngm:class:information-security",
-      "label": "Information Security",
-      "slug": "information-security"
-    },
-    {
-      "id": "urn:ngm:class:software-architecture",
-      "label": "Software Architecture",
-      "slug": "software-architecture"
+      "id": "urn:ngm:class:infra-legal-and-regulatory",
+      "label": "Legal and Regulatory",
+      "slug": "infra-legal-and-regulatory"
     },
     {
       "id": "urn:ngm:class:spatial-computing",
       "label": "Spatial Computing",
       "slug": "spatial-computing"
-    },
-    {
-      "id": "urn:ngm:class:ai-governance-and-ethics",
-      "label": "AI Governance and Ethics",
-      "slug": "ai-governance-and-ethics"
-    },
-    {
-      "id": "urn:ngm:class:ai-infrastructure",
-      "label": "AI Infrastructure",
-      "slug": "ai-infrastructure"
     },
     {
       "id": "urn:ngm:class:human-computer-interaction",
@@ -219,12 +149,16 @@
   "inheritedRelations": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:audit-log",
-        "label": "Audit Log"
+        "id": "urn:ngm:class:audit-logging",
+        "label": "Audit Logging"
       },
       {
         "id": "urn:ngm:class:authentication-engine",
         "label": "Authentication Engine"
+      },
+      {
+        "id": "urn:ngm:class:authentication-server",
+        "label": "Authentication Server"
       },
       {
         "id": "urn:ngm:class:credential-store",
@@ -239,22 +173,26 @@
         "label": "MFA Module"
       },
       {
+        "id": "urn:ngm:class:policy-engine",
+        "label": "Policy Engine"
+      },
+      {
         "id": "urn:ngm:class:risk-engine",
         "label": "Risk Engine"
-      },
-      {
-        "id": "urn:ngm:class:session-manager",
-        "label": "Session Manager"
-      },
-      {
-        "id": "urn:ngm:class:token-issuance-service",
-        "label": "Token Issuance Service"
       }
     ],
     "requires": [
       {
+        "id": "urn:ngm:class:authentication-protocol",
+        "label": "Authentication Protocol"
+      },
+      {
         "id": "urn:ngm:class:cryptographic-key-management",
         "label": "Cryptographic Key Management"
+      },
+      {
+        "id": "urn:ngm:class:cryptographic-key-store",
+        "label": "Cryptographic Key Store"
       },
       {
         "id": "urn:ngm:class:directory-service",
@@ -273,19 +211,15 @@
         "label": "Public Key Infrastructure"
       },
       {
-        "id": "urn:ngm:class:api-gateway",
-        "label": "API Gateway"
-      },
-      {
-        "id": "urn:ngm:class:authentication",
-        "label": "Authentication"
-      },
-      {
-        "id": "urn:ngm:class:cryptographic-primitive",
-        "label": "Cryptographic Primitive"
+        "id": "urn:ngm:class:user-database",
+        "label": "User Database"
       }
     ],
     "enables": [
+      {
+        "id": "urn:ngm:class:access-control",
+        "label": "Access Control"
+      },
       {
         "id": "urn:ngm:class:authorisation",
         "label": "Delegated Authorization"
@@ -303,23 +237,23 @@
         "label": "Identity Governance"
       },
       {
+        "id": "urn:ngm:class:identity-federation",
+        "label": "Identity Federation"
+      },
+      {
+        "id": "urn:ngm:class:multi-factor-authentication",
+        "label": "Multi-Factor Authentication"
+      },
+      {
         "id": "urn:ngm:class:passkey-authentication",
         "label": "Passkey Authentication"
-      },
-      {
-        "id": "urn:ngm:class:privileged-access-management",
-        "label": "Privileged Access Management"
-      },
-      {
-        "id": "urn:ngm:class:single-sign-on",
-        "label": "Single Sign-On"
-      },
-      {
-        "id": "urn:ngm:class:zero-trust-architecture",
-        "label": "Zero Trust Architecture"
       }
     ],
     "dependsOn": [
+      {
+        "id": "urn:ngm:class:credential-schema",
+        "label": "Credential Schema"
+      },
       {
         "id": "urn:ngm:class:cryptographic-hash-function",
         "label": "Cryptographic Hash Function"
@@ -337,20 +271,16 @@
         "label": "JSON Web Token"
       },
       {
+        "id": "urn:ngm:class:pki-infrastructure",
+        "label": "PKI Infrastructure"
+      },
+      {
         "id": "urn:ngm:class:transport-layer-security",
         "label": "Transport Layer Security"
       },
       {
         "id": "urn:ngm:class:cryptography",
         "label": "Cryptography"
-      },
-      {
-        "id": "urn:ngm:class:public-key-infrastructure",
-        "label": "Public Key Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:secure-logging",
-        "label": "Secure Logging"
       }
     ],
     "implements": [
@@ -389,8 +319,8 @@
     ],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:decentralized-identity-did",
-        "label": "Decentralized Identity (DID)"
+        "id": "urn:ngm:class:decentralised-identity",
+        "label": "Decentralised Identity"
       },
       {
         "id": "urn:ngm:class:distributed-authentication-architecture",
@@ -409,30 +339,22 @@
         "label": "Decentralised Identifier"
       },
       {
+        "id": "urn:ngm:class:open-access",
+        "label": "Open Access"
+      },
+      {
         "id": "urn:ngm:class:passwordless-authentication",
         "label": "Passwordless Authentication"
       },
       {
         "id": "urn:ngm:class:verifiable-credentials",
         "label": "Verifiable Credential"
-      },
-      {
-        "id": "urn:ngm:class:authorisation",
-        "label": "Authorisation Service"
       }
     ],
     "bridgesTo": [
       {
         "id": "urn:ngm:class:control-theory",
         "label": "Control Theory"
-      },
-      {
-        "id": "urn:ngm:class:smart-contract",
-        "label": "Smart Contract"
-      },
-      {
-        "id": "urn:ngm:class:training-data",
-        "label": "Training Data"
       },
       {
         "id": "urn:ngm:class:cryptography",
@@ -443,16 +365,24 @@
         "label": "Decentralised Identity"
       },
       {
+        "id": "urn:ngm:class:identity-management",
+        "label": "Identity Management"
+      },
+      {
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
+      },
+      {
+        "id": "urn:ngm:class:training-data",
+        "label": "Training Data"
+      },
+      {
         "id": "urn:ngm:class:security-services",
         "label": "Security Services"
       },
       {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
-      },
-      {
-        "id": "urn:ngm:class:spatial-computing",
-        "label": "Spatial Computing"
+        "id": "urn:ngm:class:artificial-intelligence-ethics",
+        "label": "Artificial Intelligence Ethics"
       }
     ],
     "uses": [
@@ -477,16 +407,16 @@
         "label": "Push Notification"
       },
       {
+        "id": "urn:ngm:class:access-control-list",
+        "label": "Access Control List"
+      },
+      {
+        "id": "urn:ngm:class:identity-and-access-management",
+        "label": "Identity and Access Management"
+      },
+      {
         "id": "urn:ngm:class:kerberos",
         "label": "Kerberos"
-      },
-      {
-        "id": "urn:ngm:class:ldap",
-        "label": "LDAP"
-      },
-      {
-        "id": "urn:ngm:class:oauth-2-0",
-        "label": "OAuth 2.0"
       }
     ],
     "supports": [
@@ -559,24 +489,24 @@
     ],
     "partOf": [
       {
+        "id": "urn:ngm:class:federated-identity",
+        "label": "Federated Identity"
+      },
+      {
+        "id": "urn:ngm:class:federation-infrastructure",
+        "label": "Federation Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:identity-management",
+        "label": "Identity Management"
+      },
+      {
         "id": "urn:ngm:class:identity-and-access-management",
         "label": "Identity and Access Management"
       },
       {
         "id": "urn:ngm:class:zero-trust-architecture",
         "label": "Zero Trust Architecture"
-      },
-      {
-        "id": "urn:ngm:class:system-architecture",
-        "label": "System Architecture"
-      },
-      {
-        "id": "urn:ngm:class:risk-management",
-        "label": "Risk Management"
-      },
-      {
-        "id": "urn:ngm:class:software-engineering",
-        "label": "Software Engineering"
       }
     ],
     "relatedTo": [
@@ -601,16 +531,16 @@
         "label": "Identity Federation"
       },
       {
-        "id": "urn:ngm:class:identity-management",
-        "label": "Identity Management"
-      },
-      {
         "id": "urn:ngm:class:identity-verification",
         "label": "Identity Verification"
       },
       {
-        "id": "urn:ngm:class:identity-and-access-management",
-        "label": "Customer Identity and Access Management"
+        "id": "urn:ngm:class:relying-party",
+        "label": "Relying Party"
+      },
+      {
+        "id": "urn:ngm:class:authorisation",
+        "label": "Authorisation"
       }
     ]
   },
@@ -620,8 +550,8 @@
       "label": "Identity Management"
     },
     {
-      "slug": "identity-verification-system",
-      "label": "Identity Verification System"
+      "slug": "identity-verification",
+      "label": "Identity Verification"
     },
     {
       "slug": "decentralized-identifier",

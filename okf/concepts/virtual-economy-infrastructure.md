@@ -13,7 +13,7 @@ is-a:
 hasPart:
   - urn:ngm:class:blockchain
   - urn:ngm:class:nft-marketplace
-  - urn:ngm:class:decentralized-finance-de-fi
+  - urn:ngm:class:decentralised-finance
 enables:
   - urn:ngm:class:digital-asset-trading
   - urn:ngm:class:virtual-currency

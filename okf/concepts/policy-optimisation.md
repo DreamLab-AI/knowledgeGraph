@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Policy Optimisation
 resource: urn:ngm:class:policy-optimisation
-domain: ai
+domain: artificial-intelligence
 description: Policy optimisation is the process of searching over a parameterised space of decision-making policies to maximise a scalar objective, typically a cumulative reward signal in a reinforcement learning context. It encompasses both gradient-based methods such as proximal policy optimisation and gradient-free approaches such as evolutionary strategies, applied across discrete and continuous action spa
 maturity: established
 quality: 0.8

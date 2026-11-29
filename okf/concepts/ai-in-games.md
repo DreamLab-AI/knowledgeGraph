@@ -4,7 +4,7 @@ type: Class
 title: AI in Games
 resource: urn:ngm:class:ai-in-games
 domain: artificial-intelligence
-description: AI in Games is the interdisciplinary research and engineering field encompassing the design, implementation, and study of computational systems that perceive, decide, learn, and generate within interactive entertainment software, spanning classical symbolic techniques (finite-state machines FSM d...
+description: AI in games is the research and engineering field concerned with computational agents and content systems that act, decide, generate and learn inside interactive entertainment software. It covers classical techniques such as finite-state machines, behaviour trees, planners and pathfinding, learning systems such as reinforcement-learning agents that play games, procedural and generative content too
 maturity: established
 quality: 0.52
 is-a:
@@ -19,17 +19,14 @@ hasPart:
   - urn:ngm:class:behaviour-tree
   - urn:ngm:class:finite-state-machine
   - urn:ngm:class:ai-game-agent
-  - urn:ngm:class:htn-planning
+  - urn:ngm:class:hierarchical-task-network
   - urn:ngm:class:navigation-mesh
   - urn:ngm:class:dialogue-system
   - urn:ngm:class:pathfinding
   - urn:ngm:class:monte-carlo-tree-search
-  - urn:ngm:class:procedural-content-generation
-  - urn:ngm:class:behaviour-trees
+  - urn:ngm:class:procedural-generation
   - urn:ngm:class:goap
   - urn:ngm:class:influence-map
-  - urn:ngm:class:ai-game-agent
-  - urn:ngm:class:dialogue-system
 requires:
   - urn:ngm:class:content-creation-pipeline
   - urn:ngm:class:player-modelling
@@ -38,11 +35,9 @@ requires:
   - urn:ngm:class:real-time-constraints
   - urn:ngm:class:spatial-reasoning
   - urn:ngm:class:game-state-representation
-  - urn:ngm:class:content-creation-pipeline
 enables:
   - urn:ngm:class:difficulty-adjustment
   - urn:ngm:class:emergent-gameplay
-  - urn:ngm:class:difficulty-adjustment
   - urn:ngm:class:procedural-replayability
   - urn:ngm:class:believable-npc-behaviour
   - urn:ngm:class:dynamic-narrative
@@ -52,7 +47,7 @@ enables:
 dependsOn:
   - urn:ngm:class:game-theory
   - urn:ngm:class:reinforcement-learning
-  - urn:ngm:class:search-algorithms
+  - urn:ngm:class:search-algorithm
   - urn:ngm:class:planning-algorithms
   - urn:ngm:class:probabilistic-reasoning
   - urn:ngm:class:neural-network
@@ -66,9 +61,7 @@ implements:
   - urn:ngm:class:utility-ai
   - urn:ngm:class:voronoi-diagram
   - urn:ngm:class:wave-function-collapse
-  - urn:ngm:class:search-algorithm
   - urn:ngm:class:recast-navmesh
-  - urn:ngm:class:proximal-policy-optimisation
   - urn:ngm:class:impala
   - urn:ngm:class:dreamerv3
   - urn:ngm:class:alphazero
@@ -97,17 +90,14 @@ supports:
   - urn:ngm:class:roblox
   - urn:ngm:class:unity
   - urn:ngm:class:unreal-engine
-  - urn:ngm:class:unity
   - urn:ngm:class:bevy
   - urn:ngm:class:cryengine
   - urn:ngm:class:gamemaker
-  - urn:ngm:class:nvidia-corporation
   - urn:ngm:class:convai
 standardizedBy:
   - urn:ngm:class:ieee
   - urn:ngm:class:khronos-gl-tf
-  - urn:ngm:class:open-usd
-  - urn:ngm:class:ieee
+  - urn:ngm:class:universal-scene-description
   - urn:ngm:class:aaai-aiide
   - urn:ngm:class:fdg-conference
   - urn:ngm:class:igda-ai-special-interest-group
@@ -121,9 +111,9 @@ relatedTo:
   - urn:ngm:class:game-user-research
   - urn:ngm:class:speedrunning
   - urn:ngm:class:twitch-plays
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:09:53Z"}
 ---
 
 # AI in Games
 
-AI in Games is the interdisciplinary research and engineering field encompassing the design, implementation, and study of computational systems that perceive, decide, learn, and generate within interactive entertainment software, spanning classical symbolic techniques (finite-state machines FSM d...
+AI in games is the research and engineering field concerned with computational agents and content systems that act, decide, generate and learn inside interactive entertainment software. It covers classical techniques such as finite-state machines, behaviour trees, planners and pathfinding, learning systems such as reinforcement-learning agents that play games, procedural and generative content tools, and player modelling. It is shaped by hard real-time limits and by the aim of being fun rather than optimal.

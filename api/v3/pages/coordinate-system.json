@@ -32,10 +32,6 @@
         "label": "Reference Frame"
       },
       {
-        "id": "urn:ngm:class:reference-frames",
-        "label": "Reference Frame"
-      },
-      {
         "id": "urn:ngm:class:basis-vector",
         "label": "Basis Vector"
       },
@@ -60,8 +56,8 @@
         "label": "Pose Estimation"
       },
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
       },
       {
         "id": "urn:ngm:class:spatial-anchor",
@@ -108,14 +104,6 @@
       }
     ],
     "uses": [
-      {
-        "id": "urn:ngm:class:quaternion-math",
-        "label": "Quaternion"
-      },
-      {
-        "id": "urn:ngm:class:coordinate-transformation",
-        "label": "Transformation Matrix"
-      },
       {
         "id": "urn:ngm:class:quaternion-math",
         "label": "Quaternion"
@@ -282,8 +270,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",

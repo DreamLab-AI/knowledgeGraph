@@ -18,8 +18,8 @@
   "definition": "A human-readable data serialisation language (YAML Ain't Markup Language) that expresses mappings, sequences, and scalars through indentation-based structure rather than delimiters, and is a strict superset of JSON. Designed for legibility and hand-editing, it adds comments, anchors and aliases for reuse, and multi-document streams, which has made it the dominant format for configuration in the DevOps ecosystem \u2014 Kubernetes manifests, CI pipelines, Ansible playbooks, and OpenAPI definitions \u2014 despite well-known pitfalls around implicit typing.",
   "subClassOf": [
     {
-      "id": "urn:ngm:class:data-serialization",
-      "label": "Data Serialization"
+      "id": "urn:ngm:class:serialisation",
+      "label": "Serialisation"
     }
   ],
   "entityType": "Class",
@@ -59,19 +59,29 @@
   },
   "inferredSuperClasses": [
     {
-      "id": "urn:ngm:class:data-format",
-      "label": "Data Format",
-      "slug": "data-format"
+      "id": "urn:ngm:class:data-format-standard",
+      "label": "Data Format Standard",
+      "slug": "data-format-standard"
     },
     {
-      "id": "urn:ngm:class:data-management",
-      "label": "Data Management",
-      "slug": "data-management"
+      "id": "urn:ngm:class:technical-standard",
+      "label": "Technical Standard",
+      "slug": "technical-standard"
     },
     {
-      "id": "urn:ngm:class:infra-data-management",
-      "label": "Data Management (Infrastructure)",
-      "slug": "infra-data-management"
+      "id": "urn:ngm:class:infra-legal-and-regulatory",
+      "label": "Legal and Regulatory",
+      "slug": "infra-legal-and-regulatory"
+    },
+    {
+      "id": "urn:ngm:class:specification",
+      "label": "Specification",
+      "slug": "specification"
+    },
+    {
+      "id": "urn:ngm:class:cat-ai-infrastructure",
+      "label": "AI Infrastructure (Artificial Intelligence)",
+      "slug": "cat-ai-infrastructure"
     },
     {
       "id": "urn:ngm:class:infrastructure",
@@ -79,9 +89,9 @@
       "slug": "infrastructure"
     },
     {
-      "id": "urn:ngm:class:cat-ai-infrastructure",
-      "label": "AI Infrastructure (Artificial Intelligence)",
-      "slug": "cat-ai-infrastructure"
+      "id": "urn:ngm:class:technical-documentation",
+      "label": "Technical Documentation",
+      "slug": "technical-documentation"
     },
     {
       "id": "urn:ngm:class:ai-research-area",
@@ -92,41 +102,61 @@
       "id": "urn:ngm:class:artificial-intelligence",
       "label": "Artificial Intelligence",
       "slug": "artificial-intelligence"
+    },
+    {
+      "id": "urn:ngm:class:documentation",
+      "label": "Documentation",
+      "slug": "documentation"
+    },
+    {
+      "id": "urn:ngm:class:data",
+      "label": "Data",
+      "slug": "data"
+    },
+    {
+      "id": "urn:ngm:class:data-management",
+      "label": "Data Management",
+      "slug": "data-management"
+    },
+    {
+      "id": "urn:ngm:class:infra-data-management",
+      "label": "Data Management (Infrastructure)",
+      "slug": "infra-data-management"
     }
   ],
   "inheritedRelations": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:encoding",
-        "label": "Encoding"
+        "id": "urn:ngm:class:deserialisation",
+        "label": "Deserialisation"
       },
       {
-        "id": "urn:ngm:class:schema",
-        "label": "Schema"
+        "id": "urn:ngm:class:encoding-specification",
+        "label": "Encoding Specification"
       },
       {
-        "id": "urn:ngm:class:serialisation",
-        "label": "Serialisation"
+        "id": "urn:ngm:class:schema-definition",
+        "label": "Schema Definition"
       },
       {
-        "id": "urn:ngm:class:data-catalogue",
-        "label": "Data Catalogue"
+        "id": "urn:ngm:class:validation-tools",
+        "label": "Validation Tools"
       },
       {
-        "id": "urn:ngm:class:data-governance",
-        "label": "Data Governance"
+        "id": "urn:ngm:class:gl-tf",
+        "label": "glTF"
       },
       {
-        "id": "urn:ngm:class:data-integration",
-        "label": "Data Integration"
+        "id": "urn:ngm:class:standards-conformance",
+        "label": "Conformance Clause"
       },
       {
-        "id": "urn:ngm:class:data-lake",
-        "label": "Data Lake"
+        "id": "urn:ngm:class:test-method",
+        "label": "Test Method"
       },
       {
-        "id": "urn:ngm:class:data-lineage",
-        "label": "Data Lineage"
+        "id": "urn:ngm:class:web-xr",
+        "label": "WebXR"
       }
     ],
     "requires": [
@@ -135,32 +165,32 @@
         "label": "Backward Compatibility"
       },
       {
+        "id": "urn:ngm:class:data-format",
+        "label": "Data Format"
+      },
+      {
         "id": "urn:ngm:class:schema-evolution",
         "label": "Schema Evolution"
       },
       {
-        "id": "urn:ngm:class:codec",
-        "label": "Codec"
+        "id": "urn:ngm:class:implementation-libraries",
+        "label": "Implementation Libraries"
       },
       {
-        "id": "urn:ngm:class:schema-registry",
-        "label": "Schema Registry"
+        "id": "urn:ngm:class:standards-body",
+        "label": "Standards Body"
       },
       {
-        "id": "urn:ngm:class:access-control",
-        "label": "Access Control"
+        "id": "urn:ngm:class:validation-tools",
+        "label": "Validation Tools"
       },
       {
-        "id": "urn:ngm:class:data-security",
-        "label": "Data Security"
+        "id": "urn:ngm:class:consensus-process",
+        "label": "Consensus Process"
       },
       {
-        "id": "urn:ngm:class:data-storage",
-        "label": "Data Storage"
-      },
-      {
-        "id": "urn:ngm:class:data-centre",
-        "label": "Data Center"
+        "id": "urn:ngm:class:governance-framework",
+        "label": "Governance Framework"
       }
     ],
     "enables": [
@@ -181,92 +211,136 @@
         "label": "Remote Procedure Call"
       },
       {
-        "id": "urn:ngm:class:api-design",
-        "label": "API Design"
+        "id": "urn:ngm:class:asset-interoperability",
+        "label": "3D Asset Interoperability"
       },
       {
-        "id": "urn:ngm:class:data-exchange",
-        "label": "Data Exchange"
+        "id": "urn:ngm:class:content-portability",
+        "label": "Content Portability"
       },
       {
-        "id": "urn:ngm:class:data-interoperability",
-        "label": "Data Interoperability"
+        "id": "urn:ngm:class:cross-platform-asset-exchange",
+        "label": "Cross-Platform Exchange"
       },
       {
-        "id": "urn:ngm:class:data-analytics",
-        "label": "Data Analytics"
+        "id": "urn:ngm:class:digital-twin",
+        "label": "Digital Twin Visualization"
       }
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:character-encoding",
-        "label": "Character Encoding"
+        "id": "urn:ngm:class:khronos-group",
+        "label": "Khronos Group"
       },
       {
-        "id": "urn:ngm:class:type-system",
-        "label": "Type System"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standards Process"
+      },
+      {
+        "id": "urn:ngm:class:data",
+        "label": "Data"
+      },
+      {
+        "id": "urn:ngm:class:data-quality",
+        "label": "Data Quality"
       }
     ],
     "implements": [
       {
-        "id": "urn:ngm:class:interface-definition-language",
-        "label": "Interface Definition Language"
+        "id": "urn:ngm:class:data-format",
+        "label": "Data Format"
       },
       {
-        "id": "urn:ngm:class:open-standard",
-        "label": "Open Standard"
+        "id": "urn:ngm:class:gl-tf",
+        "label": "glTF"
+      },
+      {
+        "id": "urn:ngm:class:material-x",
+        "label": "MaterialX"
+      },
+      {
+        "id": "urn:ngm:class:universal-scene-description",
+        "label": "Universal Scene Description"
+      },
+      {
+        "id": "urn:ngm:class:best-practice",
+        "label": "Best Practice"
+      },
+      {
+        "id": "urn:ngm:class:specification",
+        "label": "Specification"
+      },
+      {
+        "id": "urn:ngm:class:technical-requirements",
+        "label": "Technical Requirements"
       }
     ],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:binary-format",
-        "label": "Binary Format"
+        "id": "urn:ngm:class:deserialisation",
+        "label": "Deserialisation"
       },
       {
-        "id": "urn:ngm:class:text-format",
-        "label": "Text Format"
+        "id": "urn:ngm:class:proprietary-format",
+        "label": "Proprietary Format"
       },
       {
-        "id": "urn:ngm:class:data-hoarding",
-        "label": "Data Hoarding"
+        "id": "urn:ngm:class:vendor-lock-in",
+        "label": "Vendor Lock-In"
+      },
+      {
+        "id": "urn:ngm:class:de-facto-standard",
+        "label": "De Facto Standard"
+      },
+      {
+        "id": "urn:ngm:class:proprietary-protocol",
+        "label": "Proprietary Protocol"
+      },
+      {
+        "id": "urn:ngm:class:proprietary-specification",
+        "label": "Proprietary Specification"
       },
       {
         "id": "urn:ngm:class:application-layer",
         "label": "Application Layer"
+      },
+      {
+        "id": "urn:ngm:class:tribal-knowledge",
+        "label": "Tribal Knowledge"
       }
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:machine-learning",
         "label": "Machine Learning"
       },
       {
+        "id": "urn:ngm:class:message-passing",
+        "label": "Message Passing"
+      },
+      {
         "id": "urn:ngm:class:computer-vision",
         "label": "Computer Vision"
       },
       {
-        "id": "urn:ngm:class:knowledge-graph",
-        "label": "Knowledge Graph"
+        "id": "urn:ngm:class:spatial-computing",
+        "label": "Spatial Computing"
       },
       {
-        "id": "urn:ngm:class:linked-data",
-        "label": "Linked Data"
+        "id": "urn:ngm:class:technical-standard",
+        "label": "Technical Standard"
       },
       {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
+        "id": "urn:ngm:class:communication-protocol",
+        "label": "Communication Protocol"
       },
       {
-        "id": "urn:ngm:class:data-archiving",
-        "label": "Data Archiving"
-      },
-      {
-        "id": "urn:ngm:class:earth-observation-data-archive",
-        "label": "Earth Observation Data Archive"
+        "id": "urn:ngm:class:data-format",
+        "label": "Data Format"
       }
     ],
     "uses": [
@@ -275,19 +349,39 @@
         "label": "Data Schema"
       },
       {
+        "id": "urn:ngm:class:json",
+        "label": "JSON"
+      },
+      {
+        "id": "urn:ngm:class:protocol-buffer",
+        "label": "Protocol Buffers"
+      },
+      {
         "id": "urn:ngm:class:type-system",
         "label": "Type System"
       },
       {
-        "id": "urn:ngm:class:data-compression",
-        "label": "Compression"
+        "id": "urn:ngm:class:binary-encoding",
+        "label": "Binary Encoding"
       },
       {
-        "id": "urn:ngm:class:data-validation",
-        "label": "Data Validation"
+        "id": "urn:ngm:class:json-data-interchange-format-serialisation",
+        "label": "JSON Serialisation"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:markdown",
+        "label": "Markdown"
       }
     ],
     "supports": [
+      {
+        "id": "urn:ngm:class:api",
+        "label": "API"
+      },
       {
         "id": "urn:ngm:class:data-storage",
         "label": "Data Storage"
@@ -297,72 +391,68 @@
         "label": "Event Streaming"
       },
       {
+        "id": "urn:ngm:class:interoperability",
+        "label": "Interoperability"
+      },
+      {
         "id": "urn:ngm:class:network-communication",
         "label": "Network Communication"
       },
       {
-        "id": "urn:ngm:class:ai-infrastructure",
-        "label": "AI Infrastructure"
+        "id": "urn:ngm:class:metaverse",
+        "label": "Metaverse"
       },
       {
-        "id": "urn:ngm:class:business-intelligence",
-        "label": "Business Intelligence"
+        "id": "urn:ngm:class:virtual-production",
+        "label": "Virtual Production"
       },
       {
-        "id": "urn:ngm:class:knowledge-graph",
-        "label": "Knowledge Graph"
-      },
-      {
-        "id": "urn:ngm:class:fault-tolerance",
-        "label": "Fault Tolerance"
-      },
-      {
-        "id": "urn:ngm:class:high-availability",
-        "label": "High Availability"
+        "id": "urn:ngm:class:certification",
+        "label": "Certification"
       }
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:internet-engineering-task-force",
-        "label": "Internet Engineering Task Force"
+        "id": "urn:ngm:class:ietf",
+        "label": "IETF"
       },
       {
         "id": "urn:ngm:class:world-wide-web-consortium",
         "label": "World Wide Web Consortium"
       },
       {
-        "id": "urn:ngm:class:ietf",
-        "label": "IETF"
+        "id": "urn:ngm:class:khronos-group",
+        "label": "Khronos Group"
       },
       {
-        "id": "urn:ngm:class:iso",
-        "label": "ISO"
+        "id": "urn:ngm:class:metaverse-standards-forum",
+        "label": "Metaverse Standards Forum"
       },
       {
-        "id": "urn:ngm:class:dama-dmbok",
-        "label": "DAMA DMBOK"
+        "id": "urn:ngm:class:3-d-asset-standard",
+        "label": "3D Asset Standard"
       },
       {
-        "id": "urn:ngm:class:gdpr",
-        "label": "GDPR"
+        "id": "urn:ngm:class:ieee",
+        "label": "IEEE"
       },
       {
-        "id": "urn:ngm:class:iso-iec",
-        "label": "ISO/IEC"
+        "id": "urn:ngm:class:ieee-standards-association",
+        "label": "IEEE Standards Association"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:interoperability-standard",
+        "label": "Interoperability Standard"
       }
     ],
     "partOf": [
       {
-        "id": "urn:ngm:class:data-architecture",
-        "label": "Data Architecture"
+        "id": "urn:ngm:class:interoperability-framework",
+        "label": "Interoperability Framework"
       },
       {
-        "id": "urn:ngm:class:data-standards",
-        "label": "Data Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -375,16 +465,16 @@
         "label": "Binary Encoding"
       },
       {
-        "id": "urn:ngm:class:data-format-standard",
-        "label": "Data Format Standard"
-      },
-      {
         "id": "urn:ngm:class:json",
         "label": "JSON"
       },
       {
         "id": "urn:ngm:class:messagepack",
         "label": "MessagePack"
+      },
+      {
+        "id": "urn:ngm:class:network-communication",
+        "label": "Network Communication"
       },
       {
         "id": "urn:ngm:class:protocol-buffer",
@@ -402,8 +492,8 @@
   },
   "wikilinks": [
     {
-      "slug": "data-serialization",
-      "label": "Data Serialization"
+      "slug": "serialisation",
+      "label": "Serialisation"
     },
     {
       "slug": "json",

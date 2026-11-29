@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "HydraulicActuator is a mechanical transduction device that converts the energy stored in pressurised hydraulic fluid into controlled mechanical work\u2014linear force and stroke via hydraulic cylinders, continuous rotational torque and speed via hydraulic motors, or limited angular displacement via ro...",
+  "definition": "A hydraulic actuator is a device that converts the energy of pressurised liquid into mechanical work. It takes the form of a linear cylinder, a continuously rotating motor or a limited-angle rotary vane unit. Because liquids are nearly incompressible and operate at high pressure, hydraulic actuators deliver very large forces from compact, lightweight units. They are used in heavy machinery, aircraft, simulators, legged robots and remote-handling equipment, where force density and robustness matter more than quietness or cleanliness.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:robo-actuation-and-control",
@@ -76,10 +76,6 @@
         "label": "Hydraulic Pump"
       },
       {
-        "id": "urn:ngm:class:cryptographic-accumulator",
-        "label": "Accumulator"
-      },
-      {
         "id": "urn:ngm:class:pressure-relief-valve",
         "label": "Pressure Relief Valve"
       },
@@ -108,10 +104,6 @@
       {
         "id": "urn:ngm:class:pressurised-fluid-supply",
         "label": "Pressurised Fluid Supply"
-      },
-      {
-        "id": "urn:ngm:class:servo-control",
-        "label": "Servo Controller"
       },
       {
         "id": "urn:ngm:class:hydraulic-fluid",
@@ -156,28 +148,12 @@
         "label": "Teleoperation"
       },
       {
-        "id": "urn:ngm:class:legged-locomotion",
-        "label": "Legged Robot Locomotion"
-      },
-      {
-        "id": "urn:ngm:class:manipulation",
-        "label": "Heavy Manipulation"
-      },
-      {
         "id": "urn:ngm:class:flight-simulation",
         "label": "Flight Simulation"
       },
       {
         "id": "urn:ngm:class:exoskeleton-actuation",
         "label": "Exoskeleton Actuation"
-      },
-      {
-        "id": "urn:ngm:class:force-control",
-        "label": "Compliant Force Control"
-      },
-      {
-        "id": "urn:ngm:class:industrial-automation",
-        "label": "High-Force Industrial Automation"
       },
       {
         "id": "urn:ngm:class:deep-sea-robotics",
@@ -228,7 +204,7 @@
         "label": "Proportional Flow Control"
       },
       {
-        "id": "urn:ngm:class:series-elastic-actuation",
+        "id": "urn:ngm:class:series-elastic-actuator",
         "label": "Series Elastic Actuation"
       },
       {
@@ -236,20 +212,8 @@
         "label": "Pascal Law Actuation"
       },
       {
-        "id": "urn:ngm:class:position-control",
-        "label": "Closed-Loop Position Control"
-      },
-      {
-        "id": "urn:ngm:class:impedance-control",
-        "label": "Force Impedance Control"
-      },
-      {
         "id": "urn:ngm:class:electrohydrostatic-drive",
         "label": "Electrohydrostatic Drive"
-      },
-      {
-        "id": "urn:ngm:class:proportional-control",
-        "label": "Proportional Flow Control"
       }
     ],
     "contrastsWith": [
@@ -301,10 +265,6 @@
         "label": "Impedance Control"
       },
       {
-        "id": "urn:ngm:class:servo-valve",
-        "label": "Electrohydraulic Servo Valve"
-      },
-      {
         "id": "urn:ngm:class:linear-variable-differential-transformer",
         "label": "Linear Variable Differential Transformer"
       },
@@ -337,10 +297,6 @@
       {
         "id": "urn:ngm:class:darpa-robotics-challenge",
         "label": "DARPA Robotics Challenge"
-      },
-      {
-        "id": "urn:ngm:class:legged-locomotion",
-        "label": "Legged Locomotion Research"
       },
       {
         "id": "urn:ngm:class:nuclear-remote-handling",
@@ -384,8 +340,8 @@
         "label": "Legged Robotics"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:digital-twin",
@@ -497,6 +453,10 @@
         "label": "Feedback Control"
       },
       {
+        "id": "urn:ngm:class:motion-control",
+        "label": "Motion Controller"
+      },
+      {
         "id": "urn:ngm:class:power-electronics",
         "label": "Power Electronics"
       },
@@ -505,16 +465,12 @@
         "label": "Sensor"
       },
       {
-        "id": "urn:ngm:class:actuators",
-        "label": "Actuators"
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
       },
       {
         "id": "urn:ngm:class:kinematics",
         "label": "Kinematics"
-      },
-      {
-        "id": "urn:ngm:class:sensors",
-        "label": "Sensors"
       },
       {
         "id": "urn:ngm:class:agile-software-development",
@@ -523,8 +479,20 @@
     ],
     "enables": [
       {
+        "id": "urn:ngm:class:force-torque-control",
+        "label": "Force Torque Control"
+      },
+      {
+        "id": "urn:ngm:class:haptic-feedback",
+        "label": "Haptic Feedback"
+      },
+      {
         "id": "urn:ngm:class:human-robot-interaction",
         "label": "Human Robot Interaction"
+      },
+      {
+        "id": "urn:ngm:class:locomotion",
+        "label": "Locomotion"
       },
       {
         "id": "urn:ngm:class:motion-planning",
@@ -541,21 +509,13 @@
       {
         "id": "urn:ngm:class:humanoid-robotics",
         "label": "Humanoid Robotics"
-      },
-      {
-        "id": "urn:ngm:class:precision-manufacturing",
-        "label": "Precision Engineering"
-      },
-      {
-        "id": "urn:ngm:class:smart-manufacturing",
-        "label": "Smart Manufacturing"
-      },
-      {
-        "id": "urn:ngm:class:warehouse-automation",
-        "label": "Warehouse Automation"
       }
     ],
     "dependsOn": [
+      {
+        "id": "urn:ngm:class:control-system",
+        "label": "Control System"
+      },
       {
         "id": "urn:ngm:class:embedded-system",
         "label": "Embedded System"
@@ -569,12 +529,22 @@
         "label": "Pid Controller"
       },
       {
+        "id": "urn:ngm:class:sensor",
+        "label": "Sensor"
+      },
+      {
         "id": "urn:ngm:class:feedback-loop",
         "label": "Feedback Loops"
       },
       {
         "id": "urn:ngm:class:logic",
         "label": "Programmable Logic Controllers"
+      }
+    ],
+    "implements": [
+      {
+        "id": "urn:ngm:class:robot-actuator",
+        "label": "Robot Actuator"
       }
     ],
     "contrastsWith": [
@@ -605,6 +575,10 @@
         "label": "Digital Twin"
       },
       {
+        "id": "urn:ngm:class:extended-reality",
+        "label": "Extended Reality"
+      },
+      {
         "id": "urn:ngm:class:internet-of-things",
         "label": "Internet of Things"
       },
@@ -617,20 +591,16 @@
         "label": "Computer Vision"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
-        "id": "urn:ngm:class:agents",
+        "id": "urn:ngm:class:agent",
         "label": "Intelligent Agents"
       },
       {
         "id": "urn:ngm:class:machine-learning-engineering",
         "label": "Machine Learning Engineering"
-      },
-      {
-        "id": "urn:ngm:class:security-engineering",
-        "label": "Security Engineering"
       }
     ],
     "uses": [
@@ -641,6 +611,14 @@
       {
         "id": "urn:ngm:class:servo-motor",
         "label": "Servo Motor"
+      },
+      {
+        "id": "urn:ngm:class:ether-cat",
+        "label": "EtherCAT"
+      },
+      {
+        "id": "urn:ngm:class:robot-operating-system",
+        "label": "Robot Operating System"
       },
       {
         "id": "urn:ngm:class:computer-vision",
@@ -657,14 +635,6 @@
       {
         "id": "urn:ngm:class:containerisation",
         "label": "Containerisation"
-      },
-      {
-        "id": "urn:ngm:class:infrastructure-as-code",
-        "label": "Infrastructure as Code"
-      },
-      {
-        "id": "urn:ngm:class:observability",
-        "label": "Observability"
       }
     ],
     "supports": [
@@ -719,14 +689,18 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
       {
         "id": "urn:ngm:class:cyber-physical-systems",
         "label": "Cyber-Physical System"
+      },
+      {
+        "id": "urn:ngm:class:humanoid-robot",
+        "label": "Humanoid Robot"
       },
       {
         "id": "urn:ngm:class:mechatronic-system",
@@ -755,20 +729,20 @@
         "label": "IndustrialAutomation"
       },
       {
+        "id": "urn:ngm:class:prosthetics",
+        "label": "Prosthetics"
+      },
+      {
+        "id": "urn:ngm:class:robot-component",
+        "label": "Robot Component"
+      },
+      {
         "id": "urn:ngm:class:soft-robotics",
         "label": "Soft Robotics"
       },
       {
         "id": "urn:ngm:class:spacecraft-mechanism",
         "label": "Spacecraft Mechanism"
-      },
-      {
-        "id": "urn:ngm:class:torque-control",
-        "label": "Torque Control"
-      },
-      {
-        "id": "urn:ngm:class:artificial-intelligence",
-        "label": "Artificial Intelligence"
       }
     ]
   },
@@ -954,10 +928,6 @@
       "label": "Linear Variable Differential Transformer"
     },
     {
-      "slug": "robo-actuation-and-control",
-      "label": "MechanicalEngineeringDomain"
-    },
-    {
       "slug": "mechanical-system-layer",
       "label": "MechanicalSystemLayer"
     },
@@ -1042,10 +1012,6 @@
       "label": "Seal System"
     },
     {
-      "slug": "series-elastic-actuation",
-      "label": "Series Elastic Actuation"
-    },
-    {
       "slug": "series-elastic-actuator",
       "label": "Series Elastic Actuator"
     },
@@ -1078,8 +1044,8 @@
       "label": "wikilink"
     },
     {
-      "slug": "ai-agent-system",
-      "label": "AI Agent System"
+      "slug": "ai-agent",
+      "label": "AI Agent"
     },
     {
       "slug": "control-theory",
@@ -1148,5 +1114,172 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.wiley-vch.de/en/areas-interest/engineering/mechanical-engineering-10me/fluid-mechanics-10me3/hydraulic-control-systems-978-0-471-59617-2"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://ieeexplore.ieee.org/document/525827"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.machinedesign.com/archive/article/21826904/pet-projects-go-robotic"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.moog.co.uk/content/dam/moog/literature/products/servovalves/Moog-ServoValves-Techn_Look-Overview-en.pdf"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.moog.com/content/dam/moog/literature/literature-search/published-articles/dissecting.pdf"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "http://dl.acm.org/doi/10.1109/TRO.2015.2482061"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://standards.iteh.ai/catalog/standards/sist/2b7d6aa2-4bc6-4ec8-aa1a-a06360a11fc2/sist-iso-15380-2024"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.boschrexroth.com/media/b1c1d66b-2adc-4f6d-9a65-f51b6bc22073"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://merarobotics.com/en-us/quadrupeds/boston-dynamics-bigdog/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://spectrum.ieee.org/boston-dynamics-bigger-bigdog-robot-is-alive"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://aiwiki.ai/wiki/darpa_robotics_challenge/raw"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.war.gov/News/News-Stories/Article/Article/604788/robots-from-south-korea-us-win-darpa-finals/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://spectrum.ieee.org/darpa-robotics-challenge-finals-winner"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://spectrum.ieee.org/atlas-humanoid-robot"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://aiwiki.ai/wiki/atlas_electric/raw"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://spectrum.ieee.org/watch-iits-new-hyqreal-quadruped-robot-pull-an-airplane"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.eurekalert.org/news-releases/713173"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://newatlas.com/hyqreal-robot-tows-plane/59837/"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "http://www.icas.org/icas_archive/ICAS2006/PAPERS/048.PDF"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://journals.sagepub.com/doi/full/10.1177/0954406217749869"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://purehost.bath.ac.uk/ws/files/188458749/A_review_of_high_speed_electro_hydrostatic_actuator_pumps_in_aerospace_applications_challenges_and_solutions.pdf"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://www.powerprogress.com/news/the-dawn-of-digital-displacement/8009861.article"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://assets.danfoss.com/documents/149424/BE319469138486en-000101.pdf"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://www.fluidpowerworld.com/is-the-time-right-for-digital-fluid-power/"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://humanoid.guide/hydraulic-vs-electric-actuation-humanoid-robots/"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://www.edgepedia.org/guardian-xo"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://robottoday.com/suppliers-discovery/sarcos"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://ieeexplore.ieee.org/document/7827048"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://aiwiki.ai/wiki/atlas_robot/raw"
+    },
+    {
+      "id": "30",
+      "rel": "standard",
+      "resource": "https://www.iso.org/cms/%20render/live/en/sites/isoorg/contents/data/standard/04/47/44781.html"
+    },
+    {
+      "id": "31",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/EN/legal-content/summary/machinery-safety-requirements.html"
+    },
+    {
+      "id": "32",
+      "rel": "reference",
+      "resource": "https://www.hse.gov.uk/pressure-systems/pssr.htm"
+    },
+    {
+      "id": "33",
+      "rel": "reference",
+      "resource": "https://www.hse.gov.uk/Pubns/indg178.pdf"
+    }
+  ]
 }

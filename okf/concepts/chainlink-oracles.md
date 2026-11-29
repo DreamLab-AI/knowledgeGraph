@@ -10,9 +10,9 @@ quality: 0.8
 is-a:
   - urn:ngm:class:oracle-network
 enables:
-  - urn:ngm:class:decentralized-finance-de-fi
+  - urn:ngm:class:decentralised-finance
   - urn:ngm:class:smart-contract
-  - urn:ngm:class:cross-chain-interoperability
+  - urn:ngm:class:blockchain-interoperability
 uses:
   - urn:ngm:class:cryptographic-proof
   - urn:ngm:class:verifiable-random-function

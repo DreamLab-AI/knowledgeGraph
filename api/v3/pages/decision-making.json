@@ -4,18 +4,18 @@
   "slug": "decision-making",
   "public": true,
   "classIri": "urn:ngm:class:decision-making",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Decision making is the cognitive and computational process of selecting a course of action from a set of available alternatives by evaluating options against objectives, constraints, and uncertainty. It spans normative models of rational choice (expected utility, Bayesian reasoning), descriptive behavioural accounts that document systematic biases, and computational frameworks such as Markov Decision Processes and reinforcement learning that formalise sequential choice under uncertainty. In artificial intelligence, decision making underpins agent planning, autonomous systems, and large-scale optimisation, bridging probability theory, control theory, and game theory into operational policies.",
+  "definition": "Decision making is the process of choosing a course of action from a set of alternatives by weighing outcomes against objectives, constraints and uncertainty. It is studied normatively (what a rational agent should choose), descriptively (what people actually choose) and computationally (how machines can choose). In artificial intelligence it is formalised through utility, probability and sequential models such as Markov decision processes, and it underlies planning, reinforcement learning and autonomous agents.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-research-area",
@@ -58,6 +58,10 @@
       {
         "id": "urn:ngm:class:value-function",
         "label": "Value Function"
+      },
+      {
+        "id": "urn:ngm:class:reward-function",
+        "label": "Reward Function"
       }
     ],
     "requires": [
@@ -213,16 +217,8 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:cognitive-science",
-        "label": "Cognitive Science"
-      },
-      {
         "id": "urn:ngm:class:control-theory",
         "label": "Control Theory"
-      },
-      {
-        "id": "urn:ngm:class:operations-research",
-        "label": "Operations Research"
       },
       {
         "id": "urn:ngm:class:natural-language-processing",
@@ -553,8 +549,8 @@
         "label": "Stochastic Modelling"
       },
       {
-        "id": "urn:ngm:class:brain-computer-interface",
-        "label": "Brain Computer Interface"
+        "id": "urn:ngm:class:brain-computer-interfaces",
+        "label": "Brain Computer Interfaces"
       },
       {
         "id": "urn:ngm:class:computational-modelling",
@@ -597,8 +593,8 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:alan-turing-institute",
@@ -810,8 +806,8 @@
       "label": "3D and 4D"
     },
     {
-      "slug": "ai-agent-system",
-      "label": "AI Agent System"
+      "slug": "ai-agent",
+      "label": "AI Agent"
     },
     {
       "slug": "autonomous-behavior",
@@ -866,5 +862,127 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://plato.stanford.edu/entries/decision-theory/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.science.org/doi/10.1126/science.185.4157.1124"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://doi.org/10.2307/1884852"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.jstor.org/stable/1914185"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://link.springer.com/article/10.1007/BF00122574"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://plato.stanford.edu/entries/arrows-theorem/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.pnas.org/doi/10.1073/pnas.36.1.48"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://sheffield.ac.uk/nice-dsu/methods-development/multiple-criteria-decision-analysis"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "http://incompleteideas.net/book/the-book-2nd.html"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/S0004-3702(98)00023-X"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://link.springer.com/article/10.1007/BF00992698"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/nature14236"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1707.06347"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/nature16961"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1706.03741"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2203.02155"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2305.18290"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2210.03629"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.europarl.europa.eu/RegData/etudes/BRIE/2026/782651/EPRS_BRI(2026)782651_EN.pdf"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/navigating-ai-act"
+    },
+    {
+      "id": "21",
+      "rel": "standard",
+      "resource": "https://www.legislation.gov.uk/ukpga/2025/18/section/80"
+    },
+    {
+      "id": "22",
+      "rel": "standard",
+      "resource": "https://www.nist.gov/itl/ai-risk-management-framework"
+    },
+    {
+      "id": "23",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/65694.html"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2107.07511"
+    }
+  ]
 }

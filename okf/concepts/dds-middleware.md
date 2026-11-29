@@ -23,7 +23,7 @@ enables:
 implements:
   - urn:ngm:class:publish-subscribe-pattern
   - urn:ngm:class:communication-protocol
-  - urn:ngm:class:distributed-system-protocol
+  - urn:ngm:class:distributed-protocol
 contrastsWith:
   - urn:ngm:class:message-broker
   - urn:ngm:class:mqtt
@@ -31,7 +31,7 @@ bridgesTo:
   - urn:ngm:class:robotics
   - urn:ngm:class:infrastructure
 uses:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:embedded-system
 supports:
   - urn:ngm:class:ros-2

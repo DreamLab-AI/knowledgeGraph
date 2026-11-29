@@ -125,6 +125,10 @@
     ],
     "requires": [
       {
+        "id": "urn:ngm:class:world-wide-web-consortium",
+        "label": "World Wide Web Consortium"
+      },
+      {
         "id": "urn:ngm:class:entity-linking",
         "label": "Entity Linking"
       },
@@ -151,10 +155,6 @@
       {
         "id": "urn:ngm:class:computational-infrastructure",
         "label": "Computational Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:neural-network",
-        "label": "Neural Network"
       }
     ],
     "enables": [
@@ -345,6 +345,10 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:technical-standard",
+        "label": "Technical Standard"
+      },
+      {
         "id": "urn:ngm:class:knowledge-base",
         "label": "Knowledge Base"
       },
@@ -371,10 +375,6 @@
       {
         "id": "urn:ngm:class:information-extraction",
         "label": "Information Extraction"
-      },
-      {
-        "id": "urn:ngm:class:knowledge-management",
-        "label": "Knowledge Management"
       }
     ]
   },

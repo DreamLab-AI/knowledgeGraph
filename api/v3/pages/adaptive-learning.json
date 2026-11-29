@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Adaptive learning is an educational methodology and technology paradigm in which instructional content, pacing, and assessment are dynamically tailored to each learner's demonstrated knowledge, learning style, and progress in real time. Computational systems analyse performance data to identify gaps and misconceptions, then serve personalised learning paths that optimise for mastery and engagement. The approach draws on psychometric theory, knowledge tracing algorithms, and machine learning to individualise instruction at scale.",
+  "definition": "Adaptive learning is an approach to instruction in which software continuously estimates what each learner knows and adjusts the content, sequence, pacing, feedback or assessment items they receive in response. It combines a model of the subject, a model of the learner and a policy for choosing the next activity, drawing on psychometrics, cognitive science and machine learning. It is used in schools, universities, language apps, professional training and standardised testing.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:education-technology",
@@ -74,8 +74,8 @@
         "label": "Knowledge Graph"
       },
       {
-        "id": "urn:ngm:class:real-time-data-processing",
-        "label": "Real-Time Data Processing"
+        "id": "urn:ngm:class:real-time-processing",
+        "label": "Real-time Processing"
       },
       {
         "id": "urn:ngm:class:learner-model",
@@ -313,8 +313,8 @@
         "label": "Gamification"
       },
       {
-        "id": "urn:ngm:class:multi-modal-learning",
-        "label": "Multi-Modal Learning"
+        "id": "urn:ngm:class:multimodal-ai-architecture-learning",
+        "label": "Multimodal Learning"
       },
       {
         "id": "urn:ngm:class:transfer-learning",
@@ -394,8 +394,8 @@
         "label": "Open Educational Resources"
       },
       {
-        "id": "urn:ngm:class:recommendation-systems",
-        "label": "Recommendation Systems"
+        "id": "urn:ngm:class:recommendation-system",
+        "label": "Recommendation System"
       }
     ],
     "requires": [
@@ -408,8 +408,16 @@
         "label": "Data Privacy"
       },
       {
+        "id": "urn:ngm:class:digital-identity",
+        "label": "Digital Identity"
+      },
+      {
         "id": "urn:ngm:class:digital-infrastructure",
         "label": "Digital Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:learning-management-system",
+        "label": "Learning Management System"
       },
       {
         "id": "urn:ngm:class:machine-learning",
@@ -420,26 +428,22 @@
         "label": "Natural Language Processing"
       },
       {
-        "id": "urn:ngm:class:ai-infrastructure",
-        "label": "AI Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:computational-infrastructure",
-        "label": "Computational Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:optimisation-algorithm",
-        "label": "Optimisation Algorithm"
+        "id": "urn:ngm:class:network-infrastructure",
+        "label": "Network Infrastructure"
       }
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:collaborative-systems-modality-learning",
-        "label": "Collaborative Learning"
+        "id": "urn:ngm:class:collective-learning",
+        "label": "Collective Learning"
       },
       {
         "id": "urn:ngm:class:competency-based-education",
         "label": "Competency-Based Education"
+      },
+      {
+        "id": "urn:ngm:class:immersive-learning",
+        "label": "Immersive Learning"
       },
       {
         "id": "urn:ngm:class:lifelong-learning",
@@ -454,16 +458,12 @@
         "label": "Scalable Education"
       },
       {
+        "id": "urn:ngm:class:skills-assessment",
+        "label": "Skills Assessment"
+      },
+      {
         "id": "urn:ngm:class:education-and-ai",
         "label": "Education and AI"
-      },
-      {
-        "id": "urn:ngm:class:immersive-learning",
-        "label": "Immersive Learning"
-      },
-      {
-        "id": "urn:ngm:class:intelligent-tutoring-system",
-        "label": "Intelligent Tutoring Systems"
       }
     ],
     "dependsOn": [
@@ -566,16 +566,20 @@
         "label": "Augmented Reality"
       },
       {
+        "id": "urn:ngm:class:data-governance",
+        "label": "Data Governance"
+      },
+      {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:virtual-reality",
-        "label": "Virtual Reality"
+        "id": "urn:ngm:class:machine-learning",
+        "label": "Machine Learning"
       },
       {
-        "id": "urn:ngm:class:data-governance",
-        "label": "Data Governance"
+        "id": "urn:ngm:class:virtual-reality",
+        "label": "Virtual Reality"
       },
       {
         "id": "urn:ngm:class:spatial-computing",
@@ -586,15 +590,23 @@
         "label": "Association Rule Learning"
       },
       {
-        "id": "urn:ngm:class:geospatial-feature-extraction",
-        "label": "Geospatial Feature Extraction"
-      },
-      {
-        "id": "urn:ngm:class:responsible-ai",
-        "label": "Responsible AI"
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
       }
     ],
     "uses": [
+      {
+        "id": "urn:ngm:class:artificial-intelligence",
+        "label": "Artificial Intelligence"
+      },
+      {
+        "id": "urn:ngm:class:augmented-reality",
+        "label": "Augmented Reality"
+      },
+      {
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
+      },
       {
         "id": "urn:ngm:class:computer-vision",
         "label": "Computer Vision"
@@ -614,18 +626,6 @@
       {
         "id": "urn:ngm:class:large-language-model",
         "label": "Large Language Model"
-      },
-      {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
-      },
-      {
-        "id": "urn:ngm:class:natural-language-processing",
-        "label": "Natural Language Processing"
-      },
-      {
-        "id": "urn:ngm:class:recommendation-systems",
-        "label": "Recommendation Systems"
       }
     ],
     "supports": [
@@ -676,8 +676,8 @@
         "label": "xAPI"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -696,8 +696,20 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:accessibility",
+        "label": "Accessibility"
+      },
+      {
         "id": "urn:ngm:class:cognitive-science",
         "label": "Cognitive Science"
+      },
+      {
+        "id": "urn:ngm:class:digital-twin",
+        "label": "Digital Twin"
+      },
+      {
+        "id": "urn:ngm:class:extended-reality",
+        "label": "Extended Reality"
       },
       {
         "id": "urn:ngm:class:human-computer-interaction",
@@ -712,20 +724,8 @@
         "label": "Learning Science"
       },
       {
-        "id": "urn:ngm:class:open-educational-resources",
-        "label": "Open Educational Resources"
-      },
-      {
-        "id": "urn:ngm:class:digital-technology-access-equity",
-        "label": "Digital Equity"
-      },
-      {
-        "id": "urn:ngm:class:education-technology",
-        "label": "Education Technology"
-      },
-      {
-        "id": "urn:ngm:class:educational-methodology",
-        "label": "Educational Methodology"
+        "id": "urn:ngm:class:metaverse-technology",
+        "label": "Metaverse Technology"
       }
     ]
   },
@@ -771,8 +771,8 @@
       "label": "Knowledge Graph"
     },
     {
-      "slug": "real-time-data-processing",
-      "label": "Real-Time Data Processing"
+      "slug": "real-time-processing",
+      "label": "Real-time Processing"
     },
     {
       "slug": "reinforcement-learning",
@@ -981,17 +981,136 @@
       "label": "Deep Knowledge Tracing"
     },
     {
+      "slug": "differentiated-instruction",
+      "label": "Differentiated Instruction"
+    },
+    {
       "slug": "education-and-ai",
       "label": "Education and AI"
     },
     {
+      "slug": "ieee-ltsc",
+      "label": "IEEE LTSC"
+    },
+    {
       "slug": "learning-analytics",
       "label": "Learning Analytics"
+    },
+    {
+      "slug": "traditional-classroom-instruction",
+      "label": "Traditional Classroom Instruction"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://journals.sagepub.com/doi/abs/10.3102/0013189x013006004"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://link.springer.com/doi/10.1007/BF01099821"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://eric.ed.gov/?id=EJ1049508"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://proceedings.neurips.cc/paper/2015/hash/bac9162b47c56fc8a4d2a519803d51b3-Abstract.html"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://ar5iv.arxiv.org/html/1611.08108"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://ar5iv.labs.arxiv.org/html/1907.06837"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2007.12324"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/P16-1174.pdf"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/pdf/2108.08604"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5676016/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://link.springer.com/article/10.1038/s41598-025-97652-6"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.nber.org/system/files/working_papers/w35620/w35620.pdf"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2610.15692"
+    },
+    {
+      "id": "14",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://cdp.cooley.com/digital-ai-omnibus-delays-key-deadlines-introduces-new-rules/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/publications/generative-ai-product-safety-standards/generative-ai-product-safety-standards"
+    },
+    {
+      "id": "17",
+      "rel": "standard",
+      "resource": "https://sagroups.ieee.org/2247-1/wp-content/uploads/sites/316/2020/01/IEEE-Project-2247_one-pager.pdf"
+    },
+    {
+      "id": "18",
+      "rel": "standard",
+      "resource": "https://www.normadoc.com/products/ieee-p2247-1-ieee00007333-243907"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/pdf/2611.20061"
+    },
+    {
+      "id": "20",
+      "rel": "standard",
+      "resource": "https://standards.ieee.org/ieee/2247.2/12580/"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://roadmap-for-modern-digital-government.campaign.gov.uk/ai/ai-in-education/"
+    }
+  ]
 }

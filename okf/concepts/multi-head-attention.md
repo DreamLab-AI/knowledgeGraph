@@ -4,7 +4,7 @@ type: Class
 title: Multi-Head Attention
 resource: urn:ngm:class:multi-head-attention
 domain: machine-learning
-description: An extension of scaled dot-product attention that runs multiple attention operations in parallel over distinct learned projection subspaces, then concatenates and linearly projects the results. Multi-head attention enables Transformer models to capture diverse dependency patterns across positions and representation subspaces simultaneously, and is foundational to modern large language models.
+description: Multi-head attention is a neural network layer that runs several [[Scaled Dot Product Attention]] operations in parallel, each over its own learned linear projections of the queries, keys and values, then concatenates the outputs and projects them back to the model dimension. It lets a [[Transformer Architecture|Transformer]] attend to information from different representation subspaces at differe
 maturity: established
 quality: 0.75
 is-a:
@@ -46,9 +46,13 @@ relatedTo:
   - urn:ngm:class:large-language-model
   - urn:ngm:class:bert
   - urn:ngm:class:vision-transformer
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:causal-attention
+  - urn:ngm:class:pruning
+  - urn:ngm:class:neural-machine-translation
+  - urn:ngm:class:interpretability
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T15:45:00Z"}
 ---
 
 # Multi-Head Attention
 
-An extension of scaled dot-product attention that runs multiple attention operations in parallel over distinct learned projection subspaces, then concatenates and linearly projects the results. Multi-head attention enables Transformer models to capture diverse dependency patterns across positions and representation subspaces simultaneously, and is foundational to modern large language models.
+Multi-head attention is a neural network layer that runs several [[Scaled Dot Product Attention]] operations in parallel, each over its own learned linear projections of the queries, keys and values, then concatenates the outputs and projects them back to the model dimension. It lets a [[Transformer Architecture|Transformer]] attend to information from different representation subspaces at different positions at once, and it is the core sublayer of modern language and vision models.

@@ -5,7 +5,7 @@ title: NBIC Convergence
 resource: urn:ngm:class:nbic-convergence
 domain: governance
 description: NBIC convergence refers to the integration of Nanotechnology, Biotechnology, Information technology, and Cognitive science into mutually reinforcing capabilities. The premise is that advances in each field accelerate the others, enabling systems that span the molecular, biological, computational, and cognitive scales. It is a foundational framing in technology-foresight and innovation-policy discu
-maturity: experimental
+maturity: emerging
 quality: 0.72
 is-a:
   - urn:ngm:class:economics

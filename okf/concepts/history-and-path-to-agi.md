@@ -4,7 +4,7 @@ type: Class
 title: History and Path to AGI
 resource: urn:ngm:class:history-and-path-to-agi
 domain: artificial-intelligence
-description: History and Path to AGI is the intellectual and institutional chronicle of artificial intelligence research from its philosophical origins through contemporary frontier AI development, tracing the succession of paradigms, breakthroughs, and failures that collectively constitute the discipline's t...
+description: The history of artificial intelligence is the account of how research into machine intelligence moved from symbolic reasoning, through expert systems and two funding collapses, to statistical learning, deep neural networks and large-scale language models. The path to artificial general intelligence (AGI) is the contested question of whether, when and by what methods systems with human-level compet
 maturity: established
 quality: 0.52
 is-a:
@@ -13,7 +13,6 @@ is-a:
   - urn:ngm:class:ai-research
   - urn:ngm:class:technology-history
   - urn:ngm:class:cognitive-science
-  - urn:ngm:class:scientific-paradigm
 hasPart:
   - urn:ngm:class:connectionism
   - urn:ngm:class:reinforcement-learning-from-human-feedback
@@ -38,7 +37,6 @@ enables:
   - urn:ngm:class:frontier-model-evaluation
   - urn:ngm:class:scientific-discovery-acceleration
   - urn:ngm:class:artificial-general-intelligence
-  - urn:ngm:class:frontier-model-evaluation
   - urn:ngm:class:autonomous-system
 dependsOn:
   - urn:ngm:class:mathematics
@@ -84,14 +82,13 @@ standardizedBy:
 relatedTo:
   - urn:ngm:class:agent-frameworks
   - urn:ngm:class:ai-adoption
-  - urn:ngm:class:ai-risks
+  - urn:ngm:class:ai-risk
   - urn:ngm:class:constitutional-ai-training-methodology-language-model-family
-  - urn:ngm:class:artificial-general-intelligence
   - urn:ngm:class:instruction-following-conversational-ai-system
   - urn:ngm:class:competition-in-ai
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:23:26Z"}
 ---
 
 # History and Path to AGI
 
-History and Path to AGI is the intellectual and institutional chronicle of artificial intelligence research from its philosophical origins through contemporary frontier AI development, tracing the succession of paradigms, breakthroughs, and failures that collectively constitute the discipline's t...
+The history of artificial intelligence is the account of how research into machine intelligence moved from symbolic reasoning, through expert systems and two funding collapses, to statistical learning, deep neural networks and large-scale language models. The path to artificial general intelligence (AGI) is the contested question of whether, when and by what methods systems with human-level competence across most cognitive tasks will be built, and how they can be governed.

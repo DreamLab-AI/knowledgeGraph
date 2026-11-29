@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Music Generation
 resource: urn:ngm:class:music-generation
-domain: ai
+domain: artificial-intelligence
 description: Music generation is the use of artificial intelligence to compose, arrange or synthesise musical content, producing either symbolic scores or raw audio waveforms. It applies generative models such as transformers, diffusion models and autoregressive audio networks trained on large music corpora. Outputs range from melodic and harmonic structure to full instrumental and vocal renderings conditioned
 maturity: emerging
 quality: 0.62
@@ -25,7 +25,7 @@ bridgesTo:
   - urn:ngm:class:generative-ai
 uses:
   - urn:ngm:class:diffusion-model
-  - urn:ngm:class:transformer
+  - urn:ngm:class:transformer-architecture
 supports:
   - urn:ngm:class:audio-processing
 relatedTo:

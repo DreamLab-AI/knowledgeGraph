@@ -74,32 +74,32 @@
   },
   "sources": [
     {
-      "id": "reference",
+      "id": "1",
       "rel": "reference",
       "resource": "https://resilience.esa.int/archives/projects/behop"
     },
     {
-      "id": "reference",
+      "id": "2",
       "rel": "reference",
       "resource": "https://resilience.esa.int/archives/projects/5gleo"
     },
     {
-      "id": "reference",
+      "id": "3",
       "rel": "reference",
       "resource": "https://resilience.esa.int/archives/projects/sb-sat"
     },
     {
-      "id": "reference",
+      "id": "4",
       "rel": "reference",
       "resource": "https://resilience.esa.int/archives/projects/handingover"
     },
     {
-      "id": "reference",
+      "id": "5",
       "rel": "reference",
       "resource": "https://resilience.esa.int/archives/projects/meo-modems"
     },
     {
-      "id": "reference",
+      "id": "6",
       "rel": "reference",
       "resource": "https://www.itu.int/dms_pub/itu-r/opb/rep/R-REP-M.2514-2022-PDF-E.pdf"
     }

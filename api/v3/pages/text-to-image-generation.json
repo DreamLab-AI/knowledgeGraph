@@ -4,18 +4,18 @@
   "slug": "text-to-image-generation",
   "public": true,
   "classIri": "urn:ngm:class:text-to-image-generation",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Text-to-image generation is a class of generative AI techniques that synthesise photorealistic or stylised images from natural-language textual descriptions, typically employing diffusion models, autoregressive transformers, or hybrid architectures trained on large paired datasets of images and captions. The synthesis process encodes a text prompt into a conditioning latent representation, then iteratively denoises random noise into structured visual output guided by that signal through cross-attention mechanisms. Leading systems such as DALL-E 3, Stable Diffusion XL, Midjourney, Imagen, and Flux exemplify the paradigm across proprietary and open-weight deployment modes. The field intersects creative tooling, computer vision, multimodal AI, and contested questions of copyright, consent, and synthetic media provenance.",
+  "definition": "Text-to-image generation is the synthesis of a new image from a natural-language description, using a generative model trained on large collections of paired images and captions. Current systems encode the prompt into a conditioning representation and then iteratively denoise random noise, or predict image tokens, under that guidance. It is a branch of image generation within generative AI, and it raises open questions of copyright, consent and provenance.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:image-generation",
@@ -98,16 +98,12 @@
         "label": "AI Governance"
       },
       {
-        "id": "urn:ngm:class:intellectual-property-rights-framework",
+        "id": "urn:ngm:class:intellectual-property-rights",
         "label": "Intellectual Property"
       },
       {
         "id": "urn:ngm:class:synthetic-media",
         "label": "Synthetic Media"
-      },
-      {
-        "id": "urn:ngm:class:intellectual-property",
-        "label": "Intellectual Property"
       }
     ],
     "uses": [
@@ -167,14 +163,6 @@
       {
         "id": "urn:ngm:class:content-moderation",
         "label": "Content Moderation"
-      },
-      {
-        "id": "urn:ngm:class:stable-diffusion",
-        "label": "Stable Diffusion"
-      },
-      {
-        "id": "urn:ngm:class:kohya-dreambooth-and-similar",
-        "label": "DreamBooth"
       }
     ]
   },
@@ -235,12 +223,12 @@
         "label": "Stable Diffusion"
       },
       {
-        "id": "urn:ngm:class:diffusion-models",
-        "label": "Diffusion Models"
+        "id": "urn:ngm:class:diffusion-model",
+        "label": "Diffusion Model"
       },
       {
-        "id": "urn:ngm:class:gan",
-        "label": "GAN"
+        "id": "urn:ngm:class:generative-adversarial-network",
+        "label": "Generative Adversarial Network"
       },
       {
         "id": "urn:ngm:class:large-language-model",
@@ -423,6 +411,10 @@
         "label": "Metaverse"
       },
       {
+        "id": "urn:ngm:class:copyright",
+        "label": "Copyright"
+      },
+      {
         "id": "urn:ngm:class:decentralised-storage",
         "label": "Decentralised Storage"
       },
@@ -441,10 +433,6 @@
       {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
-      },
-      {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
       }
     ],
     "uses": [
@@ -465,20 +453,20 @@
         "label": "Prompt Engineering"
       },
       {
-        "id": "urn:ngm:class:variational-autoencoders",
-        "label": "Variational Autoencoders"
+        "id": "urn:ngm:class:fine-tuning",
+        "label": "Fine-Tuning"
+      },
+      {
+        "id": "urn:ngm:class:foundation-model",
+        "label": "Foundation Model"
+      },
+      {
+        "id": "urn:ngm:class:self-supervised-learning",
+        "label": "Self-Supervised Learning"
       },
       {
         "id": "urn:ngm:class:deep-learning",
         "label": "Deep Learning"
-      },
-      {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
-      },
-      {
-        "id": "urn:ngm:class:bayesian-inference",
-        "label": "Bayesian Inference"
       }
     ],
     "supports": [
@@ -491,8 +479,8 @@
         "label": "Open Generative AI tools"
       },
       {
-        "id": "urn:ngm:class:decentralized-ai",
-        "label": "Decentralized AI"
+        "id": "urn:ngm:class:decentralised-ai",
+        "label": "Decentralised Ai"
       },
       {
         "id": "urn:ngm:class:federated-learning",
@@ -525,8 +513,8 @@
         "label": "NIST AI Standards"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -553,33 +541,37 @@
         "label": "Copyright"
       },
       {
-        "id": "urn:ngm:class:ai-infrastructure",
-        "label": "AI Infrastructure"
+        "id": "urn:ngm:class:generative-model",
+        "label": "Generative Model"
       },
       {
         "id": "urn:ngm:class:ai-safety",
         "label": "AI Safety"
       },
       {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
+        "id": "urn:ngm:class:deepfakes",
+        "label": "Deepfakes"
       },
       {
-        "id": "urn:ngm:class:attention-mechanism",
-        "label": "Attention Mechanism"
+        "id": "urn:ngm:class:hallucination",
+        "label": "Hallucination"
       },
       {
-        "id": "urn:ngm:class:convolutional-neural-network",
-        "label": "Convolutional Neural Network"
+        "id": "urn:ngm:class:model-collapse",
+        "label": "Model Collapse"
       },
       {
-        "id": "urn:ngm:class:diffusion-model",
-        "label": "Diffusion Model"
+        "id": "urn:ngm:class:multimodal-ai-architecture-ai",
+        "label": "Multimodal AI"
       }
     ]
   },
   "wikilinks": [],
   "backlinks": [
+    {
+      "slug": "civitai-workflow-sharing",
+      "label": "Civitai Workflow Sharing"
+    },
     {
       "slug": "comfy-ui-api-specification",
       "label": "ComfyUI API Specification"
@@ -605,12 +597,28 @@
       "label": "Fooocus"
     },
     {
+      "slug": "helm",
+      "label": "HELM"
+    },
+    {
       "slug": "inpainting",
       "label": "Inpainting"
     },
     {
+      "slug": "latent-diffusion-pipeline",
+      "label": "Latent Diffusion Pipeline"
+    },
+    {
+      "slug": "latent-tensor",
+      "label": "Latent Tensor"
+    },
+    {
       "slug": "midjourney-text-to-image-service",
       "label": "Midjourney Text-to-Image Service"
+    },
+    {
+      "slug": "openart-workflow-registry",
+      "label": "OpenArt Workflow Registry"
     },
     {
       "slug": "proprietary-image-generation",
@@ -619,11 +627,182 @@
     {
       "slug": "stable-diffusion",
       "label": "Stable Diffusion"
+    },
+    {
+      "slug": "workflow-json-format",
+      "label": "Workflow JSON Format"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2103.00020"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2205.11487"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2006.11239"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2112.10752"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2207.12598"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2212.09748"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2403.03206"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1612.03242"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2102.12092"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2204.06125"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2307.01952"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://cdn.openai.com/papers/dall-e-3.pdf"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://stability.ai/news-updates/introducing-stable-diffusion-3-5/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://github.com/black-forest-labs/flux2"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2106.09685"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2208.12242"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2208.01618"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2302.05543"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2308.06721"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://community.openai.com/t/introducing-gpt-image-2-available-today-in-the-api-and-codex/1379479"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://ai.google.dev/gemini-api/docs/deprecations"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://firebase.google.com/docs/ai-logic/imagen-models-migration"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://bfl.ai/blog/flux2-klein-towards-interactive-visual-intelligence"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://docs.us.bfl.ai/release-notes"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2210.08402"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2025/2863"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://datapacts.com/cases/andersen-stability/"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://www.copyright.gov/ai/Copyright-and-Artificial-Intelligence-Part-2-Copyrightability-Report.pdf"
+    },
+    {
+      "id": "31",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act"
+    },
+    {
+      "id": "32",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/code-practice-ai-generated-content"
+    },
+    {
+      "id": "33",
+      "rel": "standard",
+      "resource": "https://c2pa.org/specifications/"
+    }
+  ]
 }

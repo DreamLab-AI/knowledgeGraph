@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "ISO/TS 15066:2016 is an ISO Technical Specification that supplements ISO 10218-1 and ISO 10218-2 by providing detailed guidance and biomechanical data for the safety of collaborative robot applications in which industrial robots and human workers share a common workspace without a physical separating guard. It defines four collaboration modes \u2014 safety-rated monitored stop, hand guiding, speed and separation monitoring, and power and force limiting \u2014 along with body-part-specific pain thresholds that govern permissible contact forces and pressures for 29 anatomical regions. The specification is a foundational reference for cobot risk assessment, CE marking under the EU Machinery Directive, and the basis for evolving ISO 10218-3 work within ISO TC 299.",
+  "definition": "ISO/TS 15066:2016 is an ISO Technical Specification, \"Robots and robotic devices \u2013 Collaborative robots\", that supplements ISO 10218-1 and ISO 10218-2 with safety guidance for industrial robot systems working in a shared workspace with people. It describes four collaborative operating methods and supplies biomechanical force and pressure limits for contact between a robot and 29 body areas. Its content has largely been absorbed into ISO 10218-2:2025.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:robot-standard",
@@ -68,22 +68,6 @@
       {
         "id": "urn:ngm:class:rb-0104-hand-guiding",
         "label": "Hand Guiding"
-      },
-      {
-        "id": "urn:ngm:class:rb-0094-power-and-force-limiting",
-        "label": "Power and Force Limiting"
-      },
-      {
-        "id": "urn:ngm:class:rb-0105-speed-and-separation-monitoring",
-        "label": "Speed and Separation Monitoring"
-      },
-      {
-        "id": "urn:ngm:class:rb-0091-safety-rated-monitored-stop",
-        "label": "Safety-Rated Monitored Stop"
-      },
-      {
-        "id": "urn:ngm:class:rb-0104-hand-guiding",
-        "label": "Hand Guiding"
       }
     ],
     "contrastsWith": [
@@ -118,10 +102,6 @@
       {
         "id": "urn:ngm:class:proximity-sensing",
         "label": "Proximity Sensing"
-      },
-      {
-        "id": "urn:ngm:class:torque",
-        "label": "Torque Sensing"
       },
       {
         "id": "urn:ngm:class:torque",
@@ -358,8 +338,8 @@
         "label": "Technical Documentation"
       },
       {
-        "id": "urn:ngm:class:actuators",
-        "label": "Actuators"
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
       }
     ],
     "enables": [
@@ -479,7 +459,7 @@
       },
       {
         "id": "urn:ngm:class:ros-industrial",
-        "label": "ROS Industrial"
+        "label": "ROS-Industrial"
       },
       {
         "id": "urn:ngm:class:self-certification",
@@ -490,12 +470,12 @@
         "label": "Voluntary Guideline"
       },
       {
-        "id": "urn:ngm:class:proprietary-specification",
-        "label": "Proprietary Specification"
+        "id": "urn:ngm:class:proprietary-protocol",
+        "label": "Proprietary Protocol"
       },
       {
-        "id": "urn:ngm:class:human-in-the-loop",
-        "label": "Human in the Loop"
+        "id": "urn:ngm:class:proprietary-specification",
+        "label": "Proprietary Specification"
       }
     ],
     "bridgesTo": [
@@ -508,7 +488,7 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
@@ -520,19 +500,23 @@
         "label": "Data Format"
       },
       {
+        "id": "urn:ngm:class:governance",
+        "label": "Governance"
+      },
+      {
         "id": "urn:ngm:class:security-protocol",
         "label": "Security Protocol"
       },
       {
-        "id": "urn:ngm:class:agents",
-        "label": "Intelligent Agents"
-      },
-      {
-        "id": "urn:ngm:class:data",
-        "label": "Data"
+        "id": "urn:ngm:class:security-standards",
+        "label": "Security Standard"
       }
     ],
     "uses": [
+      {
+        "id": "urn:ngm:class:fault-tree-analysis",
+        "label": "Fault Tree Analysis"
+      },
       {
         "id": "urn:ngm:class:force-torque-sensor",
         "label": "Force Torque Sensing"
@@ -560,10 +544,6 @@
       {
         "id": "urn:ngm:class:risk-graph-method",
         "label": "Risk Graph Method"
-      },
-      {
-        "id": "urn:ngm:class:safety-integrity-level",
-        "label": "Safety Integrity Level"
       }
     ],
     "supports": [
@@ -584,20 +564,20 @@
         "label": "Exoskeleton"
       },
       {
-        "id": "urn:ngm:class:exoskeletons",
-        "label": "Exoskeletons"
-      },
-      {
         "id": "urn:ngm:class:industrial-robot",
         "label": "Industrial Robot"
       },
       {
-        "id": "urn:ngm:class:industrial-robots",
-        "label": "Industrial Robots"
-      },
-      {
         "id": "urn:ngm:class:modular-robots",
         "label": "Modular Robots"
+      },
+      {
+        "id": "urn:ngm:class:personal-care-robots",
+        "label": "Personal Care Robots"
+      },
+      {
+        "id": "urn:ngm:class:surgical-robot",
+        "label": "Surgical Robot"
       }
     ],
     "standardizedBy": [
@@ -630,14 +610,14 @@
         "label": "RIA"
       },
       {
-        "id": "urn:ngm:class:ieee",
-        "label": "IEEE"
+        "id": "urn:ngm:class:3-d-asset-standard",
+        "label": "3D Asset Standard"
       }
     ],
     "partOf": [
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -710,5 +690,62 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.spilma.com/en/guides/industrial-robotics-iso-10218-15066"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/pdf/2602.17822"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/62996.html"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://webstore.ansi.org/preview-pages/ISO/preview_ISO+10218-2-2025.pdf"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://resources.utec.co/mh-robot-safety/cobots-power-force-limiting-iso-10218-2-2025/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.inmotion.global/resources/cobot-safety/collaborative-robot-safety-standards/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://resources.utec.co/mh-robot-safety/cobots-power-force-limiting-iso-10218-2-2025/#a3"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://webstore.ansi.org/preview-pages/ISO/preview_ISO+10218-1-2025.pdf"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://ets-corp.com/certifications/briefs/robotics/iso-10218-2-2025-robot-systems-and-integration"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.sciencedirect.com/science/article/pii/S2590123026015203"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2023/1230/oj"
+    }
+  ]
 }

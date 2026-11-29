@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Pattern Matching
 resource: urn:ngm:class:pattern-matching
-domain: ai
+domain: artificial-intelligence
 description: Pattern matching is the act of checking a sequence or structure against a pattern to detect the presence of constituent components, and, in programming languages, of binding variables to parts of the matched structure. In symbolic AI and computation it underpins rule firing, unification, and term rewriting; in software it provides a declarative way to deconstruct data by shape. It contrasts with s
 maturity: mature
 quality: 0.62

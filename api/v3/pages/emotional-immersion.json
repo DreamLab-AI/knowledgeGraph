@@ -425,6 +425,10 @@
     {
       "slug": "immersion",
       "label": "Immersion"
+    },
+    {
+      "slug": "visual-fidelity",
+      "label": "Visual Fidelity"
     }
   ],
   "reviewBinding": {

@@ -47,8 +47,8 @@
         "label": "Scene Understanding"
       },
       {
-        "id": "urn:ngm:class:robotic-manipulation",
-        "label": "Robotic Manipulation"
+        "id": "urn:ngm:class:manipulation",
+        "label": "Manipulation"
       },
       {
         "id": "urn:ngm:class:autonomous-driving",
@@ -271,7 +271,7 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {

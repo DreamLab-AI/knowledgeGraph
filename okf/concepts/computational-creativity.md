@@ -3,8 +3,8 @@ okf_version: "0.2"
 type: Class
 title: Computational Creativity
 resource: urn:ngm:class:computational-creativity
-domain: ai
-description: Computational creativity is the subfield of artificial intelligence concerned with building systems that exhibit behaviours regarded as creative, such as generating novel and valuable artefacts in art, music, design, or narrative. It studies both the algorithmic generation of original output and the evaluation of novelty, surprise, and value. The field informs generative models, procedural content
+domain: artificial-intelligence
+description: "Computational creativity is the field of artificial intelligence and cognitive science that studies how software can produce, or help people produce, artefacts and ideas that are new, surprising and valuable. It combines two aims: modelling human creativity in order to understand it, and building systems whose behaviour a reasonable observer would call creative. Its central concerns are generation"
 maturity: emerging
 quality: 0.9
 is-a:
@@ -12,7 +12,7 @@ is-a:
   - urn:ngm:class:artificial-intelligence
   - urn:ngm:class:cognitive-science
 hasPart:
-  - urn:ngm:class:procedural-content-generation
+  - urn:ngm:class:procedural-generation
   - urn:ngm:class:music-generation
   - urn:ngm:class:image-generation
   - urn:ngm:class:content-generation
@@ -51,7 +51,7 @@ implements:
   - urn:ngm:class:evolutionary-algorithm
   - urn:ngm:class:reinforcement-learning
   - urn:ngm:class:large-language-model
-  - urn:ngm:class:transformer
+  - urn:ngm:class:transformer-architecture
   - urn:ngm:class:diffusion-model
   - urn:ngm:class:generative-adversarial-network
   - urn:ngm:class:variational-autoencoder
@@ -85,7 +85,6 @@ standardizedBy:
   - urn:ngm:class:eu-ai-act
   - urn:ngm:class:c2pa-provenance-standard
 relatedTo:
-  - urn:ngm:class:cognitive-science
   - urn:ngm:class:computational-intelligence
   - urn:ngm:class:ai-in-games
   - urn:ngm:class:representation-learning
@@ -94,9 +93,9 @@ relatedTo:
   - urn:ngm:class:eu-ai-act
   - urn:ngm:class:cognitive-architecture
   - urn:ngm:class:affective-computing
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T23:30:00Z"}
 ---
 
 # Computational Creativity
 
-Computational creativity is the subfield of artificial intelligence concerned with building systems that exhibit behaviours regarded as creative, such as generating novel and valuable artefacts in art, music, design, or narrative. It studies both the algorithmic generation of original output and the evaluation of novelty, surprise, and value. The field informs generative models, procedural content systems, and AI-assisted creative tooling.
+Computational creativity is the field of artificial intelligence and cognitive science that studies how software can produce, or help people produce, artefacts and ideas that are new, surprising and valuable. It combines two aims: modelling human creativity in order to understand it, and building systems whose behaviour a reasonable observer would call creative. Its central concerns are generation, evaluation, autonomy and the attribution of authorship.

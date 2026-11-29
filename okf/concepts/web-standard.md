@@ -22,8 +22,9 @@ enables:
   - urn:ngm:class:interoperability
   - urn:ngm:class:progressive-web-app
   - urn:ngm:class:web-xr
-  - urn:ngm:class:interoperability
   - urn:ngm:class:open-web-platform
+implements:
+  - urn:ngm:class:spatial-computing
 contrastsWith:
   - urn:ngm:class:vendor-lock-in
   - urn:ngm:class:proprietary-technology
@@ -44,6 +45,10 @@ relatedTo:
   - urn:ngm:class:open-source
   - urn:ngm:class:interoperability
   - urn:ngm:class:web-platform
+  - urn:ngm:class:sc-standards-and-interop
+  - urn:ngm:class:world-wide-web-consortium
+  - urn:ngm:class:open-standard
+  - urn:ngm:class:web-xr
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

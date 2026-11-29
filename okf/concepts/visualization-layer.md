@@ -13,14 +13,13 @@ hasPart:
   - urn:ngm:class:graphics-pipeline
   - urn:ngm:class:shader
   - urn:ngm:class:rendering-engine
-  - urn:ngm:class:shader
   - urn:ngm:class:display-manager
 requires:
   - urn:ngm:class:gpu-resources
   - urn:ngm:class:display-hardware
   - urn:ngm:class:graphics-api
 enables:
-  - urn:ngm:class:immersive-experiences
+  - urn:ngm:class:immersive-experience
   - urn:ngm:class:visual-output
   - urn:ngm:class:user-interface-rendering
 dependsOn:

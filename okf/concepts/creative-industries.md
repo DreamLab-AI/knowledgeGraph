@@ -4,7 +4,7 @@ type: Class
 title: Creative Industries
 resource: urn:ngm:class:creative-industries
 domain: artificial-intelligence
-description: The creative industries are the economic sectors that generate value primarily from individual creativity, skill, and intellectual property, spanning design, fashion, film, music, gaming, advertising, architecture, and publishing. They combine cultural production with commercial distribution and are increasingly reshaped by generative AI tooling. As an economic domain they constitute a significant
+description: The creative industries are the group of economic sectors whose value derives mainly from individual creativity, skill and the exploitation of intellectual property. The category was formalised by the UK Department for Culture, Media and Sport in 1998 and covers advertising, architecture, design, fashion, film, games, music, publishing and the performing arts. It is now defined as much by its expo
 maturity: established
 quality: 0.9
 is-a:
@@ -22,7 +22,7 @@ hasPart:
   - urn:ngm:class:film-vfx
 requires:
   - urn:ngm:class:copyright
-  - urn:ngm:class:intellectual-property-rights-framework
+  - urn:ngm:class:intellectual-property-rights
   - urn:ngm:class:licensing
   - urn:ngm:class:data-governance
 enables:
@@ -56,7 +56,7 @@ supports:
   - urn:ngm:class:human-ai-collaboration
 standardizedBy:
   - urn:ngm:class:ai-regulation
-  - urn:ngm:class:intellectual-property-rights-framework
+  - urn:ngm:class:intellectual-property-rights
 relatedTo:
   - urn:ngm:class:ai-companies
   - urn:ngm:class:human-ai-collaboration
@@ -66,10 +66,10 @@ relatedTo:
   - urn:ngm:class:nft
   - urn:ngm:class:freelance-economy
   - urn:ngm:class:ai-governance
-  - urn:ngm:class:procedural-content-generation
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:procedural-generation
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:00:00Z"}
 ---
 
 # Creative Industries
 
-The creative industries are the economic sectors that generate value primarily from individual creativity, skill, and intellectual property, spanning design, fashion, film, music, gaming, advertising, architecture, and publishing. They combine cultural production with commercial distribution and are increasingly reshaped by generative AI tooling. As an economic domain they constitute a significant employer and exporter of cultural goods — contributing £124 billion in gross value added to the UK economy in 2023 — while simultaneously representing the sector most affected by unresolved questions of copyright, training data use, and AI-enabled labour displacement.
+The creative industries are the group of economic sectors whose value derives mainly from individual creativity, skill and the exploitation of intellectual property. The category was formalised by the UK Department for Culture, Media and Sport in 1998 and covers advertising, architecture, design, fashion, film, games, music, publishing and the performing arts. It is now defined as much by its exposure to generative AI, and by the unresolved question of how copyright applies to model training, as by its economic weight.

@@ -27,10 +27,8 @@ enables:
 contrastsWith:
   - urn:ngm:class:nuclear-energy
   - urn:ngm:class:fossil-fuels
-  - urn:ngm:class:nuclear-energy
 bridgesTo:
   - urn:ngm:class:energy-consumption
-  - urn:ngm:class:ai-energy-consumption
   - urn:ngm:class:grid-aware-computing
 uses:
   - urn:ngm:class:renewable-energy-certificates
@@ -38,7 +36,6 @@ uses:
 supports:
   - urn:ngm:class:energy-management
   - urn:ngm:class:sustainable-technology
-  - urn:ngm:class:data-centre
   - urn:ngm:class:data-centre
 standardizedBy:
   - urn:ngm:class:international-renewable-energy-agency
@@ -49,7 +46,6 @@ relatedTo:
   - urn:ngm:class:sustainability-reporting
   - urn:ngm:class:carbon-markets
   - urn:ngm:class:sustainability-reporting
-  - urn:ngm:class:carbon-markets
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

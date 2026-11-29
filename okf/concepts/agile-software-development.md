@@ -9,7 +9,6 @@ maturity: mature
 quality: 0.74
 is-a:
   - urn:ngm:class:software-engineering
-  - urn:ngm:class:software-engineering-domain
 hasPart:
   - urn:ngm:class:extreme-programming
   - urn:ngm:class:retrospective
@@ -29,7 +28,7 @@ contrastsWith:
   - urn:ngm:class:waterfall-model
   - urn:ngm:class:big-design-up-front
 bridgesTo:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:mlops
   - urn:ngm:class:organisational-learning
 uses:

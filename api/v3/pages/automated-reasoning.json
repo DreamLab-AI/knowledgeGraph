@@ -4,18 +4,18 @@
   "slug": "automated-reasoning",
   "public": true,
   "classIri": "urn:ngm:class:automated-reasoning",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Automated Reasoning is a subfield of artificial intelligence and computer science concerned with developing algorithms and systems that can perform logical inference, theorem proving, satisfiability checking, and knowledge-based deduction without continuous human guidance. It encompasses formal methods such as first-order logic, propositional calculus, and higher-order logics, implemented in systems ranging from SAT solvers and automated theorem provers to description logic reasoners underpinning knowledge graphs. Automated reasoning forms the rigorous backbone of formal verification, ontology inference, planning, and constraint satisfaction problems.",
+  "definition": "Automated reasoning is the branch of computer science and artificial intelligence that builds programs to derive conclusions from formal premises without step-by-step human direction. Its tools include SAT and SMT solvers, first-order theorem provers, description-logic reasoners, model checkers and interactive proof assistants. Each trades expressive power against decidability, and most can emit machine-checkable evidence for their answers. The field underpins hardware and software verification, ontology classification, and, increasingly, the checking of machine-generated mathematics.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:reasoning",
@@ -193,10 +193,6 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:symbolic-reasoning",
-        "label": "Symbolic Reasoning"
-      },
-      {
         "id": "urn:ngm:class:logic-programming",
         "label": "Logic Programming"
       },
@@ -334,11 +330,6 @@
       "slug": "pre-trained-model"
     },
     {
-      "id": "urn:ngm:class:machine-learning-discipline-models",
-      "label": "Machine Learning Models",
-      "slug": "machine-learning-discipline-models"
-    },
-    {
       "id": "urn:ngm:class:model",
       "label": "Model",
       "slug": "model"
@@ -351,8 +342,8 @@
         "label": "Beam Search"
       },
       {
-        "id": "urn:ngm:class:chain-of-thought-prompting",
-        "label": "Chain-of-Thought Prompting"
+        "id": "urn:ngm:class:chain-of-thought",
+        "label": "Chain of Thought"
       },
       {
         "id": "urn:ngm:class:extended-thinking",
@@ -381,8 +372,8 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:attention",
-        "label": "Attention"
+        "id": "urn:ngm:class:attention-mechanism",
+        "label": "Attention Mechanism"
       },
       {
         "id": "urn:ngm:class:benchmarks",
@@ -397,10 +388,6 @@
         "label": "Knowledge Graph"
       },
       {
-        "id": "urn:ngm:class:knowledge-graphs",
-        "label": "Knowledge Graphs"
-      },
-      {
         "id": "urn:ngm:class:large-language-model",
         "label": "Large Language Model"
       },
@@ -409,18 +396,22 @@
         "label": "Reinforcement Learning"
       },
       {
-        "id": "urn:ngm:class:transformers",
-        "label": "Transformers"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
+      },
+      {
+        "id": "urn:ngm:class:alignment-techniques",
+        "label": "Alignment Techniques"
       }
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:agent-frameworks",
-        "label": "Agent Frameworks"
+        "id": "urn:ngm:class:agent",
+        "label": "Agent"
       },
       {
-        "id": "urn:ngm:class:agents",
-        "label": "Agents"
+        "id": "urn:ngm:class:agent-frameworks",
+        "label": "Agent Frameworks"
       },
       {
         "id": "urn:ngm:class:artificial-general-intelligence",
@@ -449,8 +440,8 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:attention",
-        "label": "Attention"
+        "id": "urn:ngm:class:attention-mechanism",
+        "label": "Attention Mechanism"
       },
       {
         "id": "urn:ngm:class:benchmarks",
@@ -473,8 +464,8 @@
         "label": "Reinforcement Learning"
       },
       {
-        "id": "urn:ngm:class:transformers",
-        "label": "Transformers"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
         "id": "urn:ngm:class:bitter-lesson",
@@ -483,8 +474,8 @@
     ],
     "implements": [
       {
-        "id": "urn:ngm:class:chain-of-thought-prompting",
-        "label": "Chain-of-Thought Prompting"
+        "id": "urn:ngm:class:chain-of-thought",
+        "label": "Chain of Thought"
       },
       {
         "id": "urn:ngm:class:monte-carlo-tree-search",
@@ -555,6 +546,10 @@
         "label": "Formal Verification"
       },
       {
+        "id": "urn:ngm:class:business-rules-engine",
+        "label": "Business Rules Engine"
+      },
+      {
         "id": "urn:ngm:class:knowledge-graph",
         "label": "Knowledge Graph"
       },
@@ -577,10 +572,6 @@
       {
         "id": "urn:ngm:class:telecollaboration",
         "label": "Telecollaboration"
-      },
-      {
-        "id": "urn:ngm:class:decentralised-finance",
-        "label": "Decentralised Finance"
       }
     ],
     "uses": [
@@ -597,10 +588,6 @@
         "label": "Knowledge Graph"
       },
       {
-        "id": "urn:ngm:class:knowledge-graphs",
-        "label": "Knowledge Graphs"
-      },
-      {
         "id": "urn:ngm:class:large-language-model",
         "label": "Large Language Model"
       },
@@ -615,9 +602,17 @@
       {
         "id": "urn:ngm:class:reinforcement-learning",
         "label": "Reinforcement Learning"
+      },
+      {
+        "id": "urn:ngm:class:inference",
+        "label": "Inference"
       }
     ],
     "supports": [
+      {
+        "id": "urn:ngm:class:agent",
+        "label": "Agent"
+      },
       {
         "id": "urn:ngm:class:agent-frameworks",
         "label": "Agent Frameworks"
@@ -625,10 +620,6 @@
       {
         "id": "urn:ngm:class:agentic-internet",
         "label": "Agentic Internet"
-      },
-      {
-        "id": "urn:ngm:class:agents",
-        "label": "Agents"
       },
       {
         "id": "urn:ngm:class:cli-multi-agent-systems",
@@ -701,6 +692,10 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:agent",
+        "label": "Agent"
+      },
+      {
         "id": "urn:ngm:class:agent-frameworks",
         "label": "Agent Frameworks"
       },
@@ -709,20 +704,12 @@
         "label": "Agentic Internet"
       },
       {
-        "id": "urn:ngm:class:agents",
-        "label": "Agents"
-      },
-      {
         "id": "urn:ngm:class:algorithmic-bias-and-variance",
         "label": "Algorithmic Bias and Variance"
       },
       {
-        "id": "urn:ngm:class:artificial-general-intelligence",
-        "label": "Artificial General Intelligence"
-      },
-      {
-        "id": "urn:ngm:class:attention",
-        "label": "Attention"
+        "id": "urn:ngm:class:attention-mechanism",
+        "label": "Attention Mechanism"
       },
       {
         "id": "urn:ngm:class:cli-multi-agent-systems",
@@ -731,6 +718,10 @@
       {
         "id": "urn:ngm:class:cognitive-ai",
         "label": "Cognitive AI"
+      },
+      {
+        "id": "urn:ngm:class:competition-in-ai",
+        "label": "Competition in AI"
       }
     ]
   },
@@ -854,6 +845,10 @@
       "label": "ARC-AGI"
     },
     {
+      "slug": "answer-set-programming",
+      "label": "Answer Set Programming"
+    },
+    {
       "slug": "automatic-differentiation",
       "label": "Automatic Differentiation"
     },
@@ -894,5 +889,137 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/321250.321253"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://ieeexplore.ieee.org/document/769433"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://link.springer.com/article/10.1007/s10009-022-00690-y"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://link.springer.com/doi/10.1007/978-3-540-78800-3_24"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/owl2-profiles/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://uni-ulm.de/elkreasoner"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "http://www.cs.ox.ac.uk/people/ian.horrocks/Publications/download/2009/MoSH09a.pdf"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.acm.org/media-center/2008/february/acm-turing-award-honors-founders-of-automatic-verification-technology"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://link.springer.com/chapter/10.1007/978-3-030-79876-5_37"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://rocq-prover.org/releases/9.0.0"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://link.springer.com/chapter/10.1007/978-3-642-39634-2_14"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.cambridge.org/core/journals/forum-of-mathematics-pi/article/formal-proof-of-the-kepler-conjecture/78FBD5E1A3D1BCCB8E0D5B0C463C9FBC"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://cacm.acm.org/research/how-amazon-web-services-uses-formal-methods/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.sigops.org/s/conferences/sosp/2009/papers/klein-sosp09.pdf"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://sel4.systems/Verification/proofs.html"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.cs.utexas.edu/~bornholt/courses/cs345h-22au/papers/compcert.pdf"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://docs.aws.amazon.com/bedrock/latest/userguide/guardrails-automated-reasoning-checks.html"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://aws.amazon.com/about-aws/whats-new/2025/08/automated-reasoning-checks-amazon-bedrock-guardrails/"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://link.springer.com/article/10.1038/s41586-025-09833-y"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2510.01346v1"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2605.22763v2"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://frontiernow.dev/en/news/alphaproof-nexus-science/"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://leanprover-community.github.io/mathlib_stats.html"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://satcompetition.github.io/2025/satcomp25slides.pdf"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://www.ciirc.cvut.cz/en/dokazovac-vampire-ovladl-vsech-osm-kategorii-svetoveho-sampionatu-v-automatickem-dokazovani/"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://smt-comp.github.io/2025/results/results-single-query/"
+    }
+  ]
 }

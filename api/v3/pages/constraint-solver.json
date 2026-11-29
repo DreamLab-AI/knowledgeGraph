@@ -4,18 +4,18 @@
   "slug": "constraint-solver",
   "public": true,
   "classIri": "urn:ngm:class:constraint-solver",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A constraint solver is a computational engine that finds assignments of values to variables such that all specified constraints \u2014 mathematical relationships, logical predicates, or physical laws \u2014 are simultaneously satisfied, drawing on techniques from constraint programming, SAT/SMT solving, linear programming, and numerical methods. Solvers operate by propagating constraint implications to prune the search space, applying backtracking or branch-and-bound search, and invoking domain-specific inference procedures that make the infeasibility of partial assignments detectable early. They are applied across planning and scheduling, combinatorial optimisation, formal verification, physics simulation, computer-aided design, and robotic motion planning.",
+  "definition": "A constraint solver is a program that takes a problem stated as variables, the values each may take and the constraints between them, and either returns an assignment satisfying every constraint, returns the best such assignment under an objective, or proves that none exists. Solvers combine inference that prunes impossible values with systematic search, and are built on techniques from constraint programming, Boolean satisfiability, satisfiability modulo theories, mathematical programming and numerical methods.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:optimisation-algorithm",
@@ -337,6 +337,10 @@
         "label": "Adam Optimiser"
       },
       {
+        "id": "urn:ngm:class:backpropagation",
+        "label": "Backpropagation"
+      },
+      {
         "id": "urn:ngm:class:gradient-descent",
         "label": "Gradient Descent"
       },
@@ -359,10 +363,6 @@
       {
         "id": "urn:ngm:class:dynamic-batching",
         "label": "Dynamic Batching"
-      },
-      {
-        "id": "urn:ngm:class:kernel-auto-tuning",
-        "label": "Kernel Auto-Tuning"
       }
     ],
     "requires": [
@@ -405,8 +405,16 @@
         "label": "Deep Learning"
       },
       {
+        "id": "urn:ngm:class:fine-tuning",
+        "label": "Fine-Tuning"
+      },
+      {
         "id": "urn:ngm:class:hyperparameter-optimisation",
         "label": "Hyperparameter Optimisation"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning",
+        "label": "Machine Learning"
       },
       {
         "id": "urn:ngm:class:machine-learning-discipline-model",
@@ -423,14 +431,6 @@
       {
         "id": "urn:ngm:class:reinforcement-learning",
         "label": "Reinforcement Learning"
-      },
-      {
-        "id": "urn:ngm:class:ai-deployment",
-        "label": "AI Deployment"
-      },
-      {
-        "id": "urn:ngm:class:model-serving",
-        "label": "Large Language Model Serving"
       }
     ],
     "dependsOn": [
@@ -489,16 +489,16 @@
         "label": "Rule-Based System"
       },
       {
+        "id": "urn:ngm:class:distributed-inference",
+        "label": "Distributed Inference"
+      },
+      {
+        "id": "urn:ngm:class:model-serving",
+        "label": "Model Serving"
+      },
+      {
         "id": "urn:ngm:class:active-learning",
         "label": "Active Learning"
-      },
-      {
-        "id": "urn:ngm:class:attention-mechanism",
-        "label": "Attention Mechanism"
-      },
-      {
-        "id": "urn:ngm:class:backpropagation",
-        "label": "Backpropagation"
       }
     ],
     "contrastsWith": [
@@ -545,6 +545,10 @@
         "label": "Production Scheduling"
       },
       {
+        "id": "urn:ngm:class:business-rules-engine",
+        "label": "Business Rules Engine"
+      },
+      {
         "id": "urn:ngm:class:knowledge-graph",
         "label": "Knowledge Graph"
       },
@@ -563,16 +567,16 @@
       {
         "id": "urn:ngm:class:telecollaboration",
         "label": "Telecollaboration"
-      },
-      {
-        "id": "urn:ngm:class:edge-computing",
-        "label": "Edge Computing"
       }
     ],
     "uses": [
       {
         "id": "urn:ngm:class:mini-batch",
         "label": "Mini-Batch"
+      },
+      {
+        "id": "urn:ngm:class:neural-network",
+        "label": "Neural Network"
       },
       {
         "id": "urn:ngm:class:regularisation",
@@ -597,10 +601,6 @@
       {
         "id": "urn:ngm:class:dynamic-programming",
         "label": "Dynamic Programming"
-      },
-      {
-        "id": "urn:ngm:class:genetic-algorithm",
-        "label": "Genetic Algorithm"
       }
     ],
     "supports": [
@@ -621,20 +621,20 @@
         "label": "Neural Architecture Search"
       },
       {
+        "id": "urn:ngm:class:ai-governance",
+        "label": "AI Governance"
+      },
+      {
+        "id": "urn:ngm:class:model-monitoring",
+        "label": "Model Monitoring"
+      },
+      {
         "id": "urn:ngm:class:model-serving",
         "label": "Model Serving"
       },
       {
-        "id": "urn:ngm:class:neural-network-training",
-        "label": "Neural Network Training"
-      },
-      {
-        "id": "urn:ngm:class:portfolio-optimisation",
-        "label": "Portfolio Optimisation"
-      },
-      {
-        "id": "urn:ngm:class:reinforcement-learning",
-        "label": "Reinforcement Learning"
+        "id": "urn:ngm:class:retrieval-augmented-generation",
+        "label": "Retrieval-Augmented Generation"
       }
     ],
     "standardizedBy": [
@@ -647,8 +647,8 @@
         "label": "ISO/IEC 22989"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -691,6 +691,10 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:ai-technique",
+        "label": "AI Technique"
+      },
+      {
         "id": "urn:ngm:class:convergence",
         "label": "Convergence"
       },
@@ -717,10 +721,6 @@
       {
         "id": "urn:ngm:class:simulated-annealing",
         "label": "Simulated Annealing"
-      },
-      {
-        "id": "urn:ngm:class:kv-cache",
-        "label": "KV Cache"
       }
     ]
   },
@@ -888,6 +888,10 @@
   ],
   "backlinks": [
     {
+      "slug": "answer-set-programming",
+      "label": "Answer Set Programming"
+    },
+    {
       "slug": "backtracking-search",
       "label": "Backtracking Search"
     },
@@ -916,6 +920,10 @@
       "label": "Generative Design Tool"
     },
     {
+      "slug": "minizinc",
+      "label": "MiniZinc"
+    },
+    {
       "slug": "physics-engine",
       "label": "Physics Engine"
     },
@@ -928,5 +936,137 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/book/10.5555/2843512"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/0004-3702(77)90007-8"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://aaai.org/papers/00362-AAAI94-055-a-filtering-algorithm-for-constraints-of-difference-in-csps/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://ieeexplore.ieee.org/document/769433"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://developers.google.com/optimization/support/release_notes"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://github.com/google/or-tools/releases/tag/v9.15"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://link.springer.com/chapter/10.1007/978-3-031-65627-9_7"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://satcompetition.github.io/2025/results.html"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://satcompetition.github.io/2025/satcomp25slides.pdf"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://github.com/ERGO-Code/HiGHS/releases/tag/v1.12.0"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://github.com/ERGO-Code/HiGHS/releases"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://github.com/NVIDIA/cuopt"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://developer.nvidia.com/blog/accelerate-decision-optimization-using-open-source-nvidia-cuopt/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.minizinc.org/challenge/"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2506.14865v1"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/2994258.2994272"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol340-cp2025/html/LIPIcs.CP.2025.21/LIPIcs.CP.2025.21.html"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://jakobnordstrom.se/docs/publications/VeriPB_CPTAI2020.pdf"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1906.01629"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/pdf/2508.20056"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/2025.emnlp-main.809/"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2605.12421"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2506.06052"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/qute.202500753"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://cp2025.a4cp.org/"
+    }
+  ]
 }

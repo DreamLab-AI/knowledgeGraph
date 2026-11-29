@@ -4,7 +4,7 @@ type: Class
 title: DICOM
 resource: urn:ngm:class:dicom
 domain: artificial-intelligence
-description: DICOM (Digital Imaging and Communications in Medicine) is the international standard for storing, transmitting, and managing medical images and associated metadata. It defines both a file format that binds pixel data to rich patient, study, and acquisition attributes, and network services for exchanging images between modalities, archives, and viewing workstations. DICOM enables interoperability a
+description: DICOM (Digital Imaging and Communications in Medicine) is the international standard for storing, transmitting and managing medical images and their associated data. Maintained by the DICOM Standards Committee and published by NEMA as PS3, it specifies a self-describing file format, a hierarchical information model with globally unique identifiers, and network services over TCP/IP and HTTP. Imagin
 maturity: established
 quality: 0.9
 is-a:
@@ -74,9 +74,9 @@ relatedTo:
   - urn:ngm:class:electronic-health-record
   - urn:ngm:class:natural-language-processing
   - urn:ngm:class:artificial-intelligence
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:45:00Z"}
 ---
 
 # DICOM
 
-DICOM (Digital Imaging and Communications in Medicine) is the international standard for storing, transmitting, and managing medical images and associated metadata. It defines both a file format that binds pixel data to rich patient, study, and acquisition attributes, and network services for exchanging images between modalities, archives, and viewing workstations. DICOM enables interoperability across radiology, cardiology, and other imaging-intensive specialities, and serves as the canonical data substrate for medical imaging artificial intelligence.
+DICOM (Digital Imaging and Communications in Medicine) is the international standard for storing, transmitting and managing medical images and their associated data. Maintained by the DICOM Standards Committee and published by NEMA as PS3, it specifies a self-describing file format, a hierarchical information model with globally unique identifiers, and network services over TCP/IP and HTTP. Imaging modalities, archives, viewers and clinical AI tools exchange data through it regardless of manufacturer.

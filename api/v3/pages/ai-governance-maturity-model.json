@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "AI Governance Maturity Model is an assessment framework that defines progressive maturity levels for AI governance capabilities across multiple dimensions, enabling organizations to evaluate current practices, identify gaps, benchmark against peers, and guide continuous improvement toward trustwo...",
+  "definition": "An AI governance maturity model is an assessment framework that describes an organisation's AI governance as a sequence of capability levels, usually five, rated across dimensions such as leadership, risk management, technical controls and compliance. It replaces a yes-or-no compliance question with a graded one, showing how embedded, repeatable and measured governance practice is. Organisations use it to locate their current position, find gaps and plan improvement.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-governance-and-ethics",
@@ -132,7 +132,7 @@
         "label": "AI Safety"
       },
       {
-        "id": "urn:ngm:class:ai-transparency-framework",
+        "id": "urn:ngm:class:transparency",
         "label": "AI Transparency"
       }
     ],
@@ -294,10 +294,6 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:ai-governance-framework",
-        "label": "AI Governance Framework"
-      },
-      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
       },
@@ -398,10 +394,6 @@
         "label": "AI Ethics"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
-      },
-      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
       },
@@ -420,6 +412,10 @@
       {
         "id": "urn:ngm:class:algorithmic-accountability",
         "label": "Algorithmic Accountability"
+      },
+      {
+        "id": "urn:ngm:class:algorithmic-bias",
+        "label": "Algorithmic Bias"
       }
     ],
     "requires": [
@@ -562,8 +558,8 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:ai-governance",
@@ -606,6 +602,10 @@
       {
         "id": "urn:ngm:class:red-teaming",
         "label": "Red Teaming"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -668,12 +668,12 @@
         "label": "ISO 27001"
       },
       {
-        "id": "urn:ngm:class:iso-42001",
-        "label": "ISO 42001"
-      },
-      {
         "id": "urn:ngm:class:nist-cybersecurity-framework",
         "label": "NIST Cybersecurity Framework"
+      },
+      {
+        "id": "urn:ngm:class:cobit",
+        "label": "COBIT"
       }
     ],
     "partOf": [
@@ -692,12 +692,12 @@
         "label": "Accountability"
       },
       {
-        "id": "urn:ngm:class:ai-transparency-framework",
-        "label": "Ai Transparency Framework"
+        "id": "urn:ngm:class:ai-governance-framework",
+        "label": "AI Governance Framework"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:explainability",
@@ -755,11 +755,122 @@
     {
       "slug": "governance-structure",
       "label": "Governance Structure"
+    },
+    {
+      "slug": "unregulated-deployment",
+      "label": "Unregulated Deployment"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/52.2014"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/44716.html"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1038/s42256-019-0088-2"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1038/s42256-019-0114-y"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1007/s11948-019-00165-5"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1007/s43681-022-00143-x"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.databricks.com/blog/ai-governance-maturity-model"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.isaca.org/resources/isaca-journal/issues/2025/volume-3/cmmi-in-the-ai-age"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.isaca.org/about-us/newsroom/press-releases/2026/cmmi-institute-launches-new-cmmi-ai-maturity-model-to-strengthen-ai-governance"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.databricks.com/blog/introducing-databricks-ai-governance-framework"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41746-026-02418-7"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41746-026-02419-6"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41746-026-02679-2"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://researchonline.lse.ac.uk/id/eprint/137619/"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.cna.org/analyses/2025/05/artificial-intelligence-maturity-model"
+    },
+    {
+      "id": "16",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/42001"
+    },
+    {
+      "id": "17",
+      "rel": "standard",
+      "resource": "https://doi.org/10.6028/NIST.AI.100-1"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://compliancedocshq.com/learn/iso-42001-certification-statistics"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://obligara.com/news/2026-11-23-bsi-50th-iso-42001-certificate"
+    },
+    {
+      "id": "20",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    }
+  ]
 }

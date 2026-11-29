@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A measure of disorder or uncertainty. In thermodynamics it quantifies the unavailable energy in a system, and in information theory it quantifies the average uncertainty or information content of a source.",
+  "definition": "Entropy is a measure of the number of microscopic arrangements compatible with a system's observed state, or equivalently of the average uncertainty in the outcome of a random variable. It originated in nineteenth-century thermodynamics as a state function governing the direction of heat flow, was given a statistical meaning by Boltzmann and Gibbs, and was re-derived by Claude Shannon in 1948 as the central quantity of information theory, with the same mathematical form.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:information-theory",
@@ -136,8 +136,8 @@
         "label": "Cross-Entropy Loss"
       },
       {
-        "id": "urn:ngm:class:kl-divergence",
-        "label": "KL Divergence"
+        "id": "urn:ngm:class:kullback-leibler-divergence",
+        "label": "Kullback-Leibler Divergence"
       },
       {
         "id": "urn:ngm:class:mutual-information",
@@ -265,16 +265,12 @@
         "label": "Mutual Information"
       },
       {
-        "id": "urn:ngm:class:kl-divergence",
-        "label": "KL Divergence"
+        "id": "urn:ngm:class:kullback-leibler-divergence",
+        "label": "Kullback-Leibler Divergence"
       },
       {
         "id": "urn:ngm:class:thermodynamics",
         "label": "Thermodynamics"
-      },
-      {
-        "id": "urn:ngm:class:statistical-mechanics",
-        "label": "Statistical Mechanics"
       },
       {
         "id": "urn:ngm:class:coding-theory",
@@ -547,8 +543,8 @@
         "label": "Conformal Prediction"
       },
       {
-        "id": "urn:ngm:class:diffusion-models",
-        "label": "Diffusion Models"
+        "id": "urn:ngm:class:diffusion-model",
+        "label": "Diffusion Model"
       },
       {
         "id": "urn:ngm:class:financial-mathematics",
@@ -565,8 +561,8 @@
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:stochastic-processes",
-        "label": "Stochastic Processes"
+        "id": "urn:ngm:class:stochastic-process",
+        "label": "Stochastic Process"
       },
       {
         "id": "urn:ngm:class:fourier-analysis",
@@ -627,14 +623,14 @@
         "label": "Bayesian Optimisation"
       },
       {
-        "id": "urn:ngm:class:diffusion-models",
-        "label": "Diffusion Models"
+        "id": "urn:ngm:class:diffusion-model",
+        "label": "Diffusion Model"
       }
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -714,6 +710,10 @@
       "label": "Information Theory"
     },
     {
+      "slug": "negative-log-likelihood",
+      "label": "Negative Log-Likelihood"
+    },
+    {
       "slug": "random-variable",
       "label": "Random Variable"
     },
@@ -730,5 +730,127 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1002/andp.18652010702"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1103/PhysRev.106.620"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://ieeexplore.ieee.org/document/6773024"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/JRPROC.1952.273898"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.inference.org.uk/itprnn/book.pdf"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1802.01436"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1214/aoms/1177729694"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1007/BF00116251"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/TPAMI.2005.159"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1312.6114"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/physics/0004057"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1703.00810"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://iopscience.iop.org/article/10.1088/1742-5468/ab3985"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2004.14941v2"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1801.01290"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://ieeexplore.ieee.org/document/6769090"
+    },
+    {
+      "id": "17",
+      "rel": "standard",
+      "resource": "https://csrc.nist.gov/pubs/sp/800/90/b/final"
+    },
+    {
+      "id": "18",
+      "rel": "standard",
+      "resource": "https://csrc.nist.gov/publications/final-pubs"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://kernel-internals.org/crypto/rng/"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://manpages.opensuse.org/Tumbleweed/man-pages/random.4.en.html"
+    },
+    {
+      "id": "21",
+      "rel": "standard",
+      "resource": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=959882"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1073/pnas.88.6.2297"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1152/ajpheart.2000.278.6.H2039"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1147/rd.53.0183"
+    }
+  ]
 }

@@ -84,7 +84,7 @@
         "label": "OpenXR"
       },
       {
-        "id": "urn:ngm:class:w-3-c-web-xr-device-api",
+        "id": "urn:ngm:class:web-xr",
         "label": "WebXR Device API"
       },
       {
@@ -348,8 +348,8 @@
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:application-programming-interface",
-        "label": "Application Programming Interface"
+        "id": "urn:ngm:class:api",
+        "label": "API"
       },
       {
         "id": "urn:ngm:class:virtual-machine",
@@ -428,8 +428,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [

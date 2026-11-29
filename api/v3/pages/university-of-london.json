@@ -174,7 +174,7 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:innovation-ecosystem",
+        "id": "urn:ngm:class:innovation-ecosystems",
         "label": "Innovation Ecosystem"
       },
       {
@@ -210,7 +210,7 @@
     ],
     "supports": [
       {
-        "id": "urn:ngm:class:innovation-ecosystem",
+        "id": "urn:ngm:class:innovation-ecosystems",
         "label": "Innovation Ecosystem"
       },
       {
@@ -236,10 +236,6 @@
       {
         "id": "urn:ngm:class:artificial-intelligence",
         "label": "Artificial Intelligence"
-      },
-      {
-        "id": "urn:ngm:class:research-institution",
-        "label": "Research Institution"
       },
       {
         "id": "urn:ngm:class:academia",

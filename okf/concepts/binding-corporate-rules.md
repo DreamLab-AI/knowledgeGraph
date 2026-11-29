@@ -11,7 +11,7 @@ is-a:
   - urn:ngm:class:cross-border-data-transfer-rule
 requires:
   - urn:ngm:class:gdpr
-  - urn:ngm:class:data-governance-framework
+  - urn:ngm:class:data-governance
 contrastsWith:
   - urn:ngm:class:standard-contractual-clauses
 supports:

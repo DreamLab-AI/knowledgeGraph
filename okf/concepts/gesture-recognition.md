@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Gesture Recognition
 resource: urn:ngm:class:gesture-recognition
-domain: ai
+domain: artificial-intelligence
 description: Gesture recognition is the computational process of identifying and interpreting human physical movements—typically of the hands, arms, head, or full body—as meaningful symbolic inputs to a computing system, enabling touchless, natural interaction paradigms. The field encompasses multiple sensing modalities including optical cameras, depth sensors, inertial measurement units, and electromagnetic f
 maturity: established
 quality: 0.8

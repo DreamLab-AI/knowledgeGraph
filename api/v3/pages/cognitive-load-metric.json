@@ -76,10 +76,6 @@
       {
         "id": "urn:ngm:class:user-experience",
         "label": "User Experience Assessment"
-      },
-      {
-        "id": "urn:ngm:class:user-experience",
-        "label": "User Experience Assessment"
       }
     ],
     "relatedTo": []
@@ -205,8 +201,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       }
     ],
     "contrastsWith": [

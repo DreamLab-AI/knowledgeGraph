@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Interpretability techniques that characterise the overall behaviour, decision-making patterns, and feature importance of a machine learning model across its entire input space, rather than explaining individual predictions. Global explanations\u2014such as feature importance rankings, partial dependence plots, and surrogate model trees\u2014reveal systematic model tendencies and support auditing, debugging, and regulatory compliance.",
+  "definition": "A global explanation is a description of how a trained machine learning model behaves across its whole input distribution, rather than for one prediction. It summarises which features the model relies on, the shape of those relationships and the interactions between them, using feature importance scores, partial dependence curves or interpretable surrogate models. Global explanations support auditing, debugging and scientific inquiry, and contrast with local explanations of single cases.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-technique",
@@ -57,8 +57,8 @@
         "label": "Feature Importance"
       },
       {
-        "id": "urn:ngm:class:model-interpretability",
-        "label": "Model Interpretability"
+        "id": "urn:ngm:class:interpretability",
+        "label": "Interpretability"
       }
     ],
     "supports": [],
@@ -181,12 +181,12 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
+        "id": "urn:ngm:class:interpretability",
+        "label": "Interpretability"
       },
       {
-        "id": "urn:ngm:class:model-interpretability",
-        "label": "Model Interpretability"
+        "id": "urn:ngm:class:machine-learning",
+        "label": "Machine Learning"
       }
     ],
     "implements": [
@@ -285,10 +285,6 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
       },
@@ -311,6 +307,10 @@
       {
         "id": "urn:ngm:class:accountability",
         "label": "Accountability"
+      },
+      {
+        "id": "urn:ngm:class:ai-governance-framework",
+        "label": "AI Governance Framework"
       }
     ]
   },
@@ -360,7 +360,7 @@
       "label": "tomlinson2003third"
     },
     {
-      "slug": "agents",
+      "slug": "agent",
       "label": "Agents"
     },
     {
@@ -380,8 +380,8 @@
       "label": "MetaverseDomain"
     },
     {
-      "slug": "model-interpretability",
-      "label": "Model Interpretability"
+      "slug": "interpretability",
+      "label": "Interpretability"
     },
     {
       "slug": "model-transparency",
@@ -394,17 +394,119 @@
       "label": "Feature Importance"
     },
     {
-      "slug": "local-explanation",
-      "label": "Local Explanation"
+      "slug": "interpretability",
+      "label": "Interpretability"
     },
     {
-      "slug": "model-interpretability",
-      "label": "Model Interpretability"
+      "slug": "local-explanation",
+      "label": "Local Explanation"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1705.07874"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://link.springer.com/article/10.1023/A:1010933404324"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://scikit-learn.org/stable/modules/permutation_importance.html"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1801.01489"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1905.03151"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1905.04610"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2002.11097"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://projecteuclid.org/journals/annals-of-statistics/volume-29/issue-5/Greedy-function-approximation-A-gradient-boosting-machine/10.1214/aos/1013203451.full"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1309.6392"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://scikit-learn.org/stable/api/sklearn.inspection.html"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://scikit-learn.org/stable/modules/generated/sklearn.inspection.partial_dependence.html"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1612.08468"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://christophm.github.io/interpretable-ml-book/index.html"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/0811.1679"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1909.09223"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1811.10154"
+    },
+    {
+      "id": "17",
+      "rel": "standard",
+      "resource": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-13"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.europarl.europa.eu/legislative-train/spotlight-Simplification%202024-2029/file-digital-omnibus-on-ai"
+    },
+    {
+      "id": "19",
+      "rel": "standard",
+      "resource": "http://publications.europa.eu/resource/cellar/b459c07f-86fb-11f1-bf5e-01aa75ed71a1.0006.01/DOC_1"
+    },
+    {
+      "id": "20",
+      "rel": "standard",
+      "resource": "https://standards.ieee.org/ieee/2976/12269/"
+    }
+  ]
 }

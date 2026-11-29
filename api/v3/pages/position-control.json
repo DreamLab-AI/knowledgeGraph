@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A closed-loop feedback control modology that commands a robotic manipulator, actuator, or motion platform to achieve and maintain a desired spatial position or angular orientation by continuously measuring the actual position via encoders, resolvers, or external sensing systems (vision, LIDAR), c...",
+  "definition": "Position control is the closed-loop regulation of the location or angle of a mechanical axis, manipulator or motion platform so that it reaches and holds a commanded setpoint or follows a prescribed trajectory. A sensor measures the actual position, a controller compares it with the demand and computes a command, and a drive and actuator apply it. It is the base layer of robot arms, machine tools, positioning stages and most servo systems.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:robo-actuation-and-control",
@@ -60,24 +60,8 @@
         "label": "Position Sensor"
       },
       {
-        "id": "urn:ngm:class:position-sensor",
-        "label": "PositionSensor"
-      },
-      {
-        "id": "urn:ngm:class:errorcalculation",
-        "label": "ErrorCalculation"
-      },
-      {
-        "id": "urn:ngm:class:controllaw",
-        "label": "ControlLaw"
-      },
-      {
         "id": "urn:ngm:class:actuatorcommand",
         "label": "ActuatorCommand"
-      },
-      {
-        "id": "urn:ngm:class:feedforwardcompensation",
-        "label": "FeedforwardCompensation"
       }
     ],
     "requires": [
@@ -100,14 +84,6 @@
       {
         "id": "urn:ngm:class:positionfeedback",
         "label": "PositionFeedback"
-      },
-      {
-        "id": "urn:ngm:class:motor-driver",
-        "label": "MotorDriver"
-      },
-      {
-        "id": "urn:ngm:class:power-supply",
-        "label": "PowerSupply"
       }
     ],
     "enables": [
@@ -120,24 +96,16 @@
         "label": "Trajectory Tracking"
       },
       {
-        "id": "urn:ngm:class:pickandplace",
-        "label": "PickAndPlace"
-      },
-      {
         "id": "urn:ngm:class:pathfollowing",
         "label": "PathFollowing"
-      },
-      {
-        "id": "urn:ngm:class:trajectory-tracking",
-        "label": "TrajectoryTracking"
       },
       {
         "id": "urn:ngm:class:homing",
         "label": "Homing"
       },
       {
-        "id": "urn:ngm:class:synchronization",
-        "label": "Synchronization"
+        "id": "urn:ngm:class:synchronisation",
+        "label": "Synchronisation"
       }
     ],
     "dependsOn": [],
@@ -217,11 +185,6 @@
       "slug": "applied-mathematics"
     },
     {
-      "id": "urn:ngm:class:applied-mathematics-domain",
-      "label": "Applied Mathematics Domain",
-      "slug": "applied-mathematics-domain"
-    },
-    {
       "id": "urn:ngm:class:artificial-intelligence",
       "label": "Artificial Intelligence",
       "slug": "artificial-intelligence"
@@ -257,19 +220,14 @@
       "slug": "cybernetics"
     },
     {
-      "id": "urn:ngm:class:dynamical-systems-theory",
-      "label": "Dynamical Systems Theory",
-      "slug": "dynamical-systems-theory"
-    },
-    {
       "id": "urn:ngm:class:infra-computing-and-cloud",
       "label": "Computing and Cloud",
       "slug": "infra-computing-and-cloud"
     },
     {
-      "id": "urn:ngm:class:mathematical-modelling",
-      "label": "Mathematical Modelling",
-      "slug": "mathematical-modelling"
+      "id": "urn:ngm:class:mathematical-model",
+      "label": "Mathematical Model",
+      "slug": "mathematical-model"
     },
     {
       "id": "urn:ngm:class:real-time-control",
@@ -307,14 +265,14 @@
       "slug": "machine-learning"
     },
     {
-      "id": "urn:ngm:class:mathematical-physics",
-      "label": "Mathematical Physics",
-      "slug": "mathematical-physics"
-    },
-    {
       "id": "urn:ngm:class:mathematical-science",
       "label": "Mathematical Science",
       "slug": "mathematical-science"
+    },
+    {
+      "id": "urn:ngm:class:model",
+      "label": "Model",
+      "slug": "model"
     },
     {
       "id": "urn:ngm:class:robotic-system",
@@ -418,12 +376,20 @@
     ],
     "enables": [
       {
+        "id": "urn:ngm:class:autonomous-navigation",
+        "label": "Autonomous Navigation"
+      },
+      {
         "id": "urn:ngm:class:autonomous-system",
         "label": "Autonomous System"
       },
       {
         "id": "urn:ngm:class:energy-management",
         "label": "Energy Management"
+      },
+      {
+        "id": "urn:ngm:class:energy-optimization",
+        "label": "Energy Optimisation"
       },
       {
         "id": "urn:ngm:class:fault-tolerant-control",
@@ -438,16 +404,8 @@
         "label": "Motion Planning"
       },
       {
-        "id": "urn:ngm:class:process-automation",
-        "label": "Process Automation"
-      },
-      {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
-      },
-      {
-        "id": "urn:ngm:class:disturbance-rejection",
-        "label": "Disturbance Rejection"
+        "id": "urn:ngm:class:precision-manufacturing",
+        "label": "Precision Manufacturing"
       }
     ],
     "dependsOn": [
@@ -464,7 +422,7 @@
         "label": "Linear Algebra"
       },
       {
-        "id": "urn:ngm:class:lyapunov-stability",
+        "id": "urn:ngm:class:lyapunov-stability-theory",
         "label": "Lyapunov Stability"
       },
       {
@@ -554,8 +512,8 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:attitude-control",
@@ -574,16 +532,16 @@
         "label": "IndustrialAutomation"
       },
       {
-        "id": "urn:ngm:class:cyber-physical-systems",
-        "label": "Cyber Physical Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
-        "id": "urn:ngm:class:edge-computing",
-        "label": "Edge Computing"
+        "id": "urn:ngm:class:robotics",
+        "label": "Robotics"
       },
       {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
+        "id": "urn:ngm:class:spatial-computing",
+        "label": "Spatial Computing"
       }
     ],
     "uses": [
@@ -616,8 +574,8 @@
         "label": "System Identification"
       },
       {
-        "id": "urn:ngm:class:transfer-function",
-        "label": "Transfer Function"
+        "id": "urn:ngm:class:pid-control",
+        "label": "PID Control"
       }
     ],
     "supports": [
@@ -791,12 +749,12 @@
       "label": "IEEE Control Systems Society"
     },
     {
-      "slug": "iso-8373-robotics-vocabulary",
-      "label": "ISO 8373 Robotics Vocabulary"
+      "slug": "iso-8373",
+      "label": "ISO 8373"
     },
     {
-      "slug": "iso-9283-manipulating-industrial-robots-performance-criteria",
-      "label": "ISO 9283 Manipulating Industrial Robots Performance Criteria"
+      "slug": "iso-9283",
+      "label": "ISO 9283"
     },
     {
       "slug": "kinematic-model",
@@ -864,5 +822,47 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/22244.html"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/73933.html"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/73934.html"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://www.ethercat.org/en/technology.html"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://plcopen.org/standards/motion-control"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://control.ros.org/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://ifr.org/img/worldrobotics/Executive_Summary_WR_2025_Industrial_Robots.pdf"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://ifr.org/img/worldrobotics/Executive_Summary_WR_2026_-_Industrial_Robots.pdf"
+    }
+  ]
 }

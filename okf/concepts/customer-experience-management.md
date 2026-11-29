@@ -3,8 +3,8 @@ okf_version: "0.2"
 type: Class
 title: Customer Experience Management
 resource: urn:ngm:class:customer-experience-management
-domain: ai
-description: Customer Experience Management (CEM or CXM) is the systematic discipline of designing, orchestrating, measuring, and continuously improving every interaction a customer has with an organisation across the full lifecycle — from initial brand awareness through purchase, onboarding, ongoing service, and eventual advocacy or churn. It encompasses the tools, processes, data infrastructure, and organisa
+domain: artificial-intelligence
+description: Customer Experience Management (CEM or CXM) is the discipline and software category concerned with designing, delivering, measuring and improving every interaction a customer has with an organisation, from first awareness through purchase, service and renewal or churn. It combines journey design, feedback programmes, behavioural data, channel orchestration and, increasingly, machine learning and A
 maturity: established
 quality: 0.9
 is-a:
@@ -79,14 +79,13 @@ standardizedBy:
 relatedTo:
   - urn:ngm:class:data-privacy
   - urn:ngm:class:data-governance
-  - urn:ngm:class:user-experience
   - urn:ngm:class:service-blueprint
   - urn:ngm:class:next-best-action
   - urn:ngm:class:customer-lifetime-value
   - urn:ngm:class:digital-twin-of-the-customer
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:09:53Z"}
 ---
 
 # Customer Experience Management
 
-Customer Experience Management (CEM or CXM) is the systematic discipline of designing, orchestrating, measuring, and continuously improving every interaction a customer has with an organisation across the full lifecycle — from initial brand awareness through purchase, onboarding, ongoing service, and eventual advocacy or churn. It encompasses the tools, processes, data infrastructure, and organisational culture required to engineer experience quality at scale, relying on journey mapping to document touchpoint sequences, voice-of-customer programmes to capture perception signals, omnichannel platforms to unify channel delivery, and analytics engines to translate interaction data into actionable improvement priorities.
+Customer Experience Management (CEM or CXM) is the discipline and software category concerned with designing, delivering, measuring and improving every interaction a customer has with an organisation, from first awareness through purchase, service and renewal or churn. It combines journey design, feedback programmes, behavioural data, channel orchestration and, increasingly, machine learning and AI agents. It differs from customer relationship management, which records the relationship, in that it targets the perceived quality of the interaction itself.

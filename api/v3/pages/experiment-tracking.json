@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Experiment tracking is the practice of recording the configuration, code, data, and results of machine learning experiments so they can be compared and reproduced, enabling teams to audit, iterate, and roll back to prior model states. It is a core discipline within MLOps.",
+  "definition": "Experiment tracking is the systematic recording of the code, data versions, configuration, environment, metrics and output artefacts of each machine learning training or evaluation run, so that runs can be compared, audited and reproduced. It is a core practice of MLOps and, since the arrival of large language model applications, also covers prompts, traces and automated evaluation scores alongside classical loss curves and hyperparameters.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:mlops",
@@ -252,8 +252,8 @@
         "label": "MLOps"
       },
       {
-        "id": "urn:ngm:class:ai-model-development",
-        "label": "AI Model Development"
+        "id": "urn:ngm:class:ai-development",
+        "label": "AI Development"
       }
     ],
     "relatedTo": [
@@ -266,7 +266,7 @@
         "label": "Hyperparameter Tuning"
       },
       {
-        "id": "urn:ngm:class:ci-cd-automation",
+        "id": "urn:ngm:class:ci-cd",
         "label": "CI/CD Pipeline"
       },
       {
@@ -637,19 +637,15 @@
         "label": "Enterprise Architecture"
       },
       {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
+        "id": "urn:ngm:class:geospatial-metadata",
+        "label": "Geospatial Metadata"
       },
       {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
       }
     ],
     "uses": [
-      {
-        "id": "urn:ngm:class:ci-cd-automation",
-        "label": "CI/CD"
-      },
       {
         "id": "urn:ngm:class:cloud-computing",
         "label": "Cloud Computing"
@@ -677,6 +673,10 @@
       {
         "id": "urn:ngm:class:containerisation",
         "label": "Containerisation"
+      },
+      {
+        "id": "urn:ngm:class:gpu-computing",
+        "label": "Accelerated Computing"
       }
     ],
     "supports": [
@@ -856,8 +856,12 @@
   ],
   "backlinks": [
     {
-      "slug": "ai-model-development",
-      "label": "AI Model Development"
+      "slug": "ai-development",
+      "label": "AI Development"
+    },
+    {
+      "slug": "apache-airflow",
+      "label": "Apache Airflow"
     },
     {
       "slug": "checkpoints",
@@ -880,6 +884,10 @@
       "label": "ETSI Domain: Data Management + AI"
     },
     {
+      "slug": "kubeflow",
+      "label": "Kubeflow"
+    },
+    {
       "slug": "machine-learning-pipeline",
       "label": "Machine Learning Pipeline"
     }
@@ -888,5 +896,87 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://papers.nips.cc/paper/2015/hash/86df7dcfd896fcaf2674f757a2463eba-Abstract.html"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.microsoft.com/en-us/research/publication/software-engineering-for-machine-learning-a-case-study/"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://jmlr.org/papers/v22/20-303.html"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://cloud.google.com/architecture/mlops-continuous-delivery-and-automation-pipelines-in-machine-learning"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2205.02302"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://mlflow.org/releases/3/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://doc.dvc.org/command-reference/exp/run"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://mlflow.org/releases"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://github.com/open-telemetry/semantic-conventions-genai/blob/main/docs/gen-ai/gen-ai-spans.md"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://docs.coreweave.com/products/wandb/weave"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.coreweave.com/news/coreweave-completes-acquisition-of-weights-biases-2"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://docs.neptune.ai/transition_hub"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://support.neptune.ai/en/articles/13925165-service-shutdown-overview"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://dvc.org/blog/dvc-joins-lakefs-your-questions-answered/"
+    },
+    {
+      "id": "15",
+      "rel": "standard",
+      "resource": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-11"
+    },
+    {
+      "id": "16",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng"
+    }
+  ]
 }

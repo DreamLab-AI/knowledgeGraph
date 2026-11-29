@@ -4,7 +4,7 @@ type: Class
 title: Belief Desire Intention
 resource: urn:ngm:class:belief-desire-intention
 domain: artificial-intelligence
-description: "The Belief-Desire-Intention (BDI) model is a framework for designing rational software agents in which mental states are represented as beliefs (what the agent knows about the world), desires (goals the agent wishes to achieve), and intentions (committed plans of action). Originating from Bratman's philosophical work on practical reasoning, BDI has been formalised into agent programming languages "
+description: "Belief-Desire-Intention (BDI) is a model of practical reasoning for rational software agents in which behaviour is explained and engineered through three mental attitudes: beliefs about the world, desires the agent would like to realise, and intentions it has committed to pursue. Derived from Michael Bratman's philosophy of intention and formalised in logic by Rao and Georgeff, it is implemented i"
 maturity: established
 quality: 0.62
 is-a:
@@ -94,18 +94,16 @@ standardizedBy:
   - urn:ngm:class:agentspeak
   - urn:ngm:class:fipa-acl
 relatedTo:
-  - urn:ngm:class:cognitive-architecture
   - urn:ngm:class:symbolic-ai
   - urn:ngm:class:agentic-ai
   - urn:ngm:class:automated-planning
-  - urn:ngm:class:multi-agent-system
   - urn:ngm:class:belief-revision
   - urn:ngm:class:modal-logic
   - urn:ngm:class:temporal-logic
   - urn:ngm:class:goal-oriented-action-planning
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:47:38Z"}
 ---
 
 # Belief Desire Intention
 
-The Belief-Desire-Intention (BDI) model is a framework for designing rational software agents in which mental states are represented as beliefs (what the agent knows about the world), desires (goals the agent wishes to achieve), and intentions (committed plans of action). Originating from Bratman's philosophical work on practical reasoning, BDI has been formalised into agent programming languages such as AgentSpeak and frameworks such as JADE. It underpins many autonomous and multi-agent systems requiring deliberative reasoning.
+Belief-Desire-Intention (BDI) is a model of practical reasoning for rational software agents in which behaviour is explained and engineered through three mental attitudes: beliefs about the world, desires the agent would like to realise, and intentions it has committed to pursue. Derived from Michael Bratman's philosophy of intention and formalised in logic by Rao and Georgeff, it is implemented in plan-library interpreters such as Jason.

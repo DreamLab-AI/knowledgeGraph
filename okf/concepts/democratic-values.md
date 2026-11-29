@@ -4,7 +4,7 @@ type: Class
 title: Democratic Values
 resource: urn:ngm:class:democratic-values
 domain: infrastructure
-description: Principles and practices of democratic governance—including pluralism, participatory decision-making, transparent governance, electoral integrity, free formation of political will, and protection of civic space—which AI systems and digital platforms should respect and strengthen rather than undermine. As codified in the OECD AI Principles 2024 and the EU AI Act, these values impose specific constr
+description: "Democratic values are the principles on which democratic government rests: equality, freedom, justice, pluralism, accountable institutions and the genuine participation of citizens in shaping public decisions. In technology governance the term denotes the commitments that AI systems and digital platforms are expected to respect and reinforce, particularly in elections, public discourse and public "
 maturity: emerging
 quality: 0
 is-a:
@@ -20,9 +20,9 @@ relatedTo:
   - urn:ngm:class:eu-ai-act
   - urn:ngm:class:democratic-governance
   - urn:ngm:class:privacy
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:12:19Z"}
 ---
 
 # Democratic Values
 
-Principles and practices of democratic governance—including pluralism, participatory decision-making, transparent governance, electoral integrity, free formation of political will, and protection of civic space—which AI systems and digital platforms should respect and strengthen rather than undermine. As codified in the OECD AI Principles 2024 and the EU AI Act, these values impose specific constraints on AI deployment in electoral, civic, and public-interest contexts.
+Democratic values are the principles on which democratic government rests: equality, freedom, justice, pluralism, accountable institutions and the genuine participation of citizens in shaping public decisions. In technology governance the term denotes the commitments that AI systems and digital platforms are expected to respect and reinforce, particularly in elections, public discourse and public administration. It features in the OECD AI Principles, the Council of Europe's AI treaty and EU law.

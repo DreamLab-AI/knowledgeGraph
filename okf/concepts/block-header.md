@@ -25,7 +25,7 @@ dependsOn:
   - urn:ngm:class:consensus-mechanism
   - urn:ngm:class:peer-to-peer-network
 bridgesTo:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:security
   - urn:ngm:class:ai-energy-optimisation
 uses:

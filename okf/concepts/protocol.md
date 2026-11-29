@@ -8,7 +8,7 @@ description: A protocol is an agreed set of rules and message formats that gover
 maturity: established
 quality: 0.62
 is-a:
-  - urn:ngm:class:open-standards
+  - urn:ngm:class:open-standard
 hasPart:
   - urn:ngm:class:message-format
   - urn:ngm:class:api
@@ -28,9 +28,9 @@ supports:
   - urn:ngm:class:interoperability
   - urn:ngm:class:semantic-interoperability
 standardizedBy:
-  - urn:ngm:class:internet-engineering-task-force
+  - urn:ngm:class:ietf
 partOf:
-  - urn:ngm:class:open-standards
+  - urn:ngm:class:open-standard
 relatedTo:
   - urn:ngm:class:network-protocol
   - urn:ngm:class:communication-protocol

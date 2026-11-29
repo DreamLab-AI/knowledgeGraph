@@ -26,7 +26,7 @@ contrastsWith:
   - urn:ngm:class:traditional-scada
 bridgesTo:
   - urn:ngm:class:artificial-intelligence
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
 uses:
   - urn:ngm:class:edge-computing
   - urn:ngm:class:mqtt

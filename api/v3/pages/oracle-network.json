@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "An oracle network is a decentralised infrastructure layer composed of independent node operators that collectively fetch, validate, aggregate, and deliver off-chain data \u2014 such as asset prices, weather readings, sports outcomes, or IoT sensor readings \u2014 to smart contracts executing on a blockchain. Because deterministic blockchain ledgers cannot natively make external HTTP requests or access off-chain databases, oracle networks serve as the cryptoeconomically-secured bridge between on-chain logic and real-world state. Node operators are aligned to honest reporting through staking, slashing, and reputation mechanisms, while aggregation techniques such as median computation and time-weighted average pricing reduce susceptibility to individual node manipulation. Oracle networks underpin critical decentralised finance primitives including lending protocols, synthetic assets, prediction markets, insurance products, cross-chain bridges, and real-world asset settlement.",
+  "definition": "An oracle network is a decentralised group of independent node operators that fetch, validate and aggregate off-chain data, then deliver a single agreed value to smart contracts on a blockchain. Because a deterministic ledger cannot query external sources itself, the network acts as an economically secured bridge between on-chain logic and real-world state, such as asset prices, event outcomes, reserve balances or sensor readings, removing the single point of failure of a lone data provider.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:network-component",
@@ -38,10 +38,6 @@
       {
         "id": "urn:ngm:class:aggregation-contract",
         "label": "Aggregation Contract"
-      },
-      {
-        "id": "urn:ngm:class:slashing",
-        "label": "Slashing Mechanism"
       }
     ],
     "requires": [
@@ -72,12 +68,12 @@
         "label": "Verifiable Random Function"
       },
       {
-        "id": "urn:ngm:class:proof-of-reserve",
+        "id": "urn:ngm:class:proof-of-reserves",
         "label": "Proof of Reserve"
       },
       {
-        "id": "urn:ngm:class:cross-chain-interoperability",
-        "label": "Cross-Chain Interoperability"
+        "id": "urn:ngm:class:blockchain-interoperability",
+        "label": "Blockchain Interoperability"
       }
     ],
     "dependsOn": [
@@ -132,10 +128,6 @@
       {
         "id": "urn:ngm:class:real-world-asset-tokenisation",
         "label": "Real-World Asset Tokenisation"
-      },
-      {
-        "id": "urn:ngm:class:prediction-markets",
-        "label": "Prediction Market"
       }
     ],
     "standardizedBy": [],
@@ -238,6 +230,10 @@
     ],
     "requires": [
       {
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
+      },
+      {
         "id": "urn:ngm:class:cryptographic-hash-function",
         "label": "Cryptographic Hash Function"
       },
@@ -246,28 +242,24 @@
         "label": "Distributed Consensus"
       },
       {
+        "id": "urn:ngm:class:immutability",
+        "label": "Immutability"
+      },
+      {
+        "id": "urn:ngm:class:network-node",
+        "label": "Network Node"
+      },
+      {
+        "id": "urn:ngm:class:node",
+        "label": "Node"
+      },
+      {
         "id": "urn:ngm:class:peer-to-peer-network",
         "label": "Peer-to-Peer Network"
       },
       {
         "id": "urn:ngm:class:hyperparameter-tuning",
         "label": "Hyperparameter Tuning"
-      },
-      {
-        "id": "urn:ngm:class:training-data",
-        "label": "Training Data"
-      },
-      {
-        "id": "urn:ngm:class:communication-protocol",
-        "label": "Communication Protocol"
-      },
-      {
-        "id": "urn:ngm:class:identity-and-access-management",
-        "label": "Identity and Access Management"
-      },
-      {
-        "id": "urn:ngm:class:network-infrastructure",
-        "label": "Network Infrastructure"
       }
     ],
     "enables": [
@@ -296,12 +288,12 @@
         "label": "Internet of Things"
       },
       {
-        "id": "urn:ngm:class:cryptocurrency",
-        "label": "Cryptocurrency"
+        "id": "urn:ngm:class:blockchain-provenance",
+        "label": "Blockchain Provenance"
       },
       {
-        "id": "urn:ngm:class:decentralised-finance",
-        "label": "Decentralised Finance"
+        "id": "urn:ngm:class:cryptocurrency",
+        "label": "Cryptocurrency"
       }
     ],
     "dependsOn": [
@@ -340,11 +332,19 @@
         "label": "Recurrent Neural Network"
       },
       {
-        "id": "urn:ngm:class:transformers",
-        "label": "Transformers"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       }
     ],
     "contrastsWith": [
+      {
+        "id": "urn:ngm:class:centralised-database",
+        "label": "Centralised Database"
+      },
+      {
+        "id": "urn:ngm:class:traditional-financial-system",
+        "label": "Traditional Financial System"
+      },
       {
         "id": "urn:ngm:class:symbolic-ai",
         "label": "Symbolic AI"
@@ -364,16 +364,24 @@
         "label": "Network Infrastructure"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
-      },
-      {
         "id": "urn:ngm:class:ai-energy-optimisation",
         "label": "AI Energy Optimisation"
       },
       {
+        "id": "urn:ngm:class:digital-identity",
+        "label": "Digital Identity"
+      },
+      {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
+      },
+      {
+        "id": "urn:ngm:class:federated-learning",
+        "label": "Federated Learning"
+      },
+      {
+        "id": "urn:ngm:class:supply-chain-management",
+        "label": "Supply Chain Management"
       },
       {
         "id": "urn:ngm:class:telecollaboration",
@@ -382,14 +390,6 @@
       {
         "id": "urn:ngm:class:distributed-training",
         "label": "Distributed Training"
-      },
-      {
-        "id": "urn:ngm:class:hardware-accelerator",
-        "label": "Hardware Accelerator"
-      },
-      {
-        "id": "urn:ngm:class:ai-assisted-collaboration",
-        "label": "AI-Assisted Collaboration"
       }
     ],
     "uses": [
@@ -402,28 +402,28 @@
         "label": "Network Protocol"
       },
       {
-        "id": "urn:ngm:class:decentralised-identifier",
-        "label": "Decentralised Identifier"
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
       },
       {
-        "id": "urn:ngm:class:loss-function",
-        "label": "Loss Function"
+        "id": "urn:ngm:class:cryptographic-hash",
+        "label": "Cryptographic Hash"
       },
       {
-        "id": "urn:ngm:class:model-weights",
-        "label": "Model Weights"
+        "id": "urn:ngm:class:digital-signature",
+        "label": "Digital Signature"
       },
       {
-        "id": "urn:ngm:class:conflict-free-replicated-data-type",
-        "label": "Conflict-Free Replicated Data Type"
+        "id": "urn:ngm:class:merkle-tree",
+        "label": "Merkle Tree"
       },
       {
-        "id": "urn:ngm:class:end-to-end-encryption",
-        "label": "End-to-End Encryption"
+        "id": "urn:ngm:class:peer-to-peer-network",
+        "label": "Peer-to-Peer Network"
       },
       {
-        "id": "urn:ngm:class:operational-transformation",
-        "label": "Operational Transformation"
+        "id": "urn:ngm:class:public-key-cryptography",
+        "label": "Public Key Cryptography"
       }
     ],
     "supports": [
@@ -442,6 +442,12 @@
       {
         "id": "urn:ngm:class:project-management",
         "label": "Project Management"
+      }
+    ],
+    "standardizedBy": [
+      {
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
       }
     ],
     "partOf": [
@@ -524,17 +530,60 @@
       "label": "Green Blockchain Initiatives"
     },
     {
-      "slug": "stable-coins",
-      "label": "Stable Coins"
-    },
-    {
-      "slug": "stable-coins",
-      "label": "Stable Coins"
+      "slug": "stablecoin",
+      "label": "Stablecoin"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://research.chain.link/whitepaper-v1.pdf"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://research.chain.link/ocr.pdf"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.galaxy.com/insights/research/chainlink-oracle-ccip-price-feeds"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://defi-intel.com/guides/chainlink-link-oracle-network-2026-guide/"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://blockchainreporter.net/blockchain-oracles-bridging-blockchains-with-the-real-world/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.coindesk.com/business/2025/08/28/chainlink-to-provide-u-s-department-of-commerce-data-on-chain-for-smart-contract-use"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.theblock.co/news/business/2025-08-28-us-government-data-public-blockchains-368631"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://chain.link/blog/quarterly-review-q2-2026"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.prnewswire.com/news-releases/chainlink-launches-ccip-2-0-to-maximize-the-utility-and-reach-of-institutional-digital-assets-across-blockchains-302891388.html"
+    }
+  ]
 }

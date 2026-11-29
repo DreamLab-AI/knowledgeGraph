@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A Reputation System is a decentralised computational infrastructure for aggregating verifiable behavioural signals about network participants into quantified trust scores that enable social coordination in trustless Blockchain environments, spanning algorithmic trust propagation architect...",
+  "definition": "A reputation system is a mechanism that collects, aggregates and distributes feedback about participants' past behaviour so that others can decide whom to trust, trustworthy conduct is encouraged and dishonest or unskilled participants are deterred. In decentralised and blockchain settings the feedback is typically held as signed attestations or on-chain records tied to an identifier, and combined by an aggregation algorithm such as EigenTrust, which derives a global trust value from a matrix of normalised local trust scores, while Sybil resistance limits manipulation through fake identities.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:bc-governance-and-regulation",
@@ -34,12 +34,8 @@
       "label": "Social Coordination"
     },
     {
-      "id": "urn:ngm:class:decentralised-governance",
-      "label": "Decentralised Governance"
-    },
-    {
-      "id": "urn:ngm:class:identity-systems",
-      "label": "Identity Systems"
+      "id": "urn:ngm:class:identity-system",
+      "label": "Identity System"
     },
     {
       "id": "urn:ngm:class:feedback-system",
@@ -62,10 +58,6 @@
       {
         "id": "urn:ngm:class:trust-graph",
         "label": "Trust Graph"
-      },
-      {
-        "id": "urn:ngm:class:ethereum-smart-contract-platform-attestation-service",
-        "label": "Attestation Service"
       },
       {
         "id": "urn:ngm:class:aggregation-algorithm",
@@ -124,10 +116,6 @@
         "label": "Reputation-Gated Access"
       },
       {
-        "id": "urn:ngm:class:social-network-analysis",
-        "label": "Social Graph Analysis"
-      },
-      {
         "id": "urn:ngm:class:peer-selection",
         "label": "Peer Selection"
       }
@@ -146,8 +134,8 @@
         "label": "Ethereum"
       },
       {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       },
       {
         "id": "urn:ngm:class:decentralised-identifier",
@@ -198,6 +186,10 @@
       {
         "id": "urn:ngm:class:control-system",
         "label": "Control System"
+      },
+      {
+        "id": "urn:ngm:class:consumer-trust",
+        "label": "Consumer Trust"
       }
     ],
     "uses": [
@@ -210,8 +202,8 @@
         "label": "IPFS"
       },
       {
-        "id": "urn:ngm:class:layer-2-networks",
-        "label": "Layer 2 Networks"
+        "id": "urn:ngm:class:layer2",
+        "label": "Layer 2"
       },
       {
         "id": "urn:ngm:class:soulbound-tokens",
@@ -220,6 +212,14 @@
       {
         "id": "urn:ngm:class:zero-knowledge-proof",
         "label": "Zero-Knowledge Proof"
+      },
+      {
+        "id": "urn:ngm:class:pagerank",
+        "label": "PageRank"
+      },
+      {
+        "id": "urn:ngm:class:attestation",
+        "label": "Attestation"
       }
     ],
     "supports": [
@@ -291,6 +291,14 @@
       {
         "id": "urn:ngm:class:web3-social",
         "label": "Web3 Social"
+      },
+      {
+        "id": "urn:ngm:class:reputation-scoring-model",
+        "label": "Reputation Scoring Model"
+      },
+      {
+        "id": "urn:ngm:class:reputation-data",
+        "label": "Reputation Data"
       }
     ]
   },
@@ -311,9 +319,9 @@
       "slug": "common-pool-resources"
     },
     {
-      "id": "urn:ngm:class:distributed-systems",
-      "label": "Distributed Systems",
-      "slug": "distributed-systems"
+      "id": "urn:ngm:class:distributed-system",
+      "label": "Distributed System",
+      "slug": "distributed-system"
     },
     {
       "id": "urn:ngm:class:governance",
@@ -326,9 +334,9 @@
       "slug": "governance-framework"
     },
     {
-      "id": "urn:ngm:class:infra-security-and-identity",
-      "label": "Security and Identity",
-      "slug": "infra-security-and-identity"
+      "id": "urn:ngm:class:identity-management",
+      "label": "Identity Management",
+      "slug": "identity-management"
     },
     {
       "id": "urn:ngm:class:institutional-economics",
@@ -341,19 +349,9 @@
       "slug": "sc-interaction"
     },
     {
-      "id": "urn:ngm:class:cat-ai-infrastructure",
-      "label": "AI Infrastructure (Artificial Intelligence)",
-      "slug": "cat-ai-infrastructure"
-    },
-    {
       "id": "urn:ngm:class:coordination-mechanisms",
       "label": "Coordination Mechanisms",
       "slug": "coordination-mechanisms"
-    },
-    {
-      "id": "urn:ngm:class:digital-infrastructure",
-      "label": "Digital Infrastructure",
-      "slug": "digital-infrastructure"
     },
     {
       "id": "urn:ngm:class:economics",
@@ -361,14 +359,19 @@
       "slug": "economics"
     },
     {
+      "id": "urn:ngm:class:infra-computing-and-cloud",
+      "label": "Computing and Cloud",
+      "slug": "infra-computing-and-cloud"
+    },
+    {
       "id": "urn:ngm:class:infra-legal-and-regulatory",
       "label": "Legal and Regulatory",
       "slug": "infra-legal-and-regulatory"
     },
     {
-      "id": "urn:ngm:class:infrastructure",
-      "label": "Infrastructure",
-      "slug": "infrastructure"
+      "id": "urn:ngm:class:infra-security-and-identity",
+      "label": "Security and Identity",
+      "slug": "infra-security-and-identity"
     },
     {
       "id": "urn:ngm:class:organisational-framework",
@@ -391,9 +394,9 @@
       "slug": "ai-research-area"
     },
     {
-      "id": "urn:ngm:class:artificial-intelligence",
-      "label": "Artificial Intelligence",
-      "slug": "artificial-intelligence"
+      "id": "urn:ngm:class:cat-ai-infrastructure",
+      "label": "AI Infrastructure (Artificial Intelligence)",
+      "slug": "cat-ai-infrastructure"
     },
     {
       "id": "urn:ngm:class:complexity-science",
@@ -416,9 +419,9 @@
       "slug": "information-theory"
     },
     {
-      "id": "urn:ngm:class:infra-computing-and-cloud",
-      "label": "Computing and Cloud",
-      "slug": "infra-computing-and-cloud"
+      "id": "urn:ngm:class:infrastructure",
+      "label": "Infrastructure",
+      "slug": "infrastructure"
     },
     {
       "id": "urn:ngm:class:social-science",
@@ -429,6 +432,11 @@
       "id": "urn:ngm:class:applied-mathematics",
       "label": "Applied Mathematics",
       "slug": "applied-mathematics"
+    },
+    {
+      "id": "urn:ngm:class:artificial-intelligence",
+      "label": "Artificial Intelligence",
+      "slug": "artificial-intelligence"
     },
     {
       "id": "urn:ngm:class:mathematical-science",
@@ -496,28 +504,28 @@
         "label": "Consensus Mechanism"
       },
       {
-        "id": "urn:ngm:class:cryptographic-proofs",
-        "label": "Cryptographic Proofs"
-      },
-      {
-        "id": "urn:ngm:class:identity-systems",
-        "label": "Identity Systems"
+        "id": "urn:ngm:class:identity-system",
+        "label": "Identity System"
       },
       {
         "id": "urn:ngm:class:smart-contract",
         "label": "Smart Contract"
       },
       {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
-      },
-      {
         "id": "urn:ngm:class:sybil-resistance",
         "label": "Sybil Resistance"
       },
       {
-        "id": "urn:ngm:class:token-economics",
-        "label": "Token Economics"
+        "id": "urn:ngm:class:tokenomics",
+        "label": "Tokenomics"
+      },
+      {
+        "id": "urn:ngm:class:transparency",
+        "label": "Transparency"
+      },
+      {
+        "id": "urn:ngm:class:communication-channel",
+        "label": "Communication Channel"
       }
     ],
     "enables": [
@@ -560,12 +568,20 @@
         "label": "Blockchain"
       },
       {
+        "id": "urn:ngm:class:blockchain-consensus",
+        "label": "Blockchain Consensus"
+      },
+      {
         "id": "urn:ngm:class:identity-verification",
         "label": "Identity Verification"
       },
       {
         "id": "urn:ngm:class:token",
         "label": "Token"
+      },
+      {
+        "id": "urn:ngm:class:token-standard",
+        "label": "Token Standard"
       },
       {
         "id": "urn:ngm:class:information-asymmetry",
@@ -576,16 +592,8 @@
         "label": "Rule of Law"
       },
       {
-        "id": "urn:ngm:class:path-dependence",
-        "label": "Path Dependence"
-      },
-      {
-        "id": "urn:ngm:class:transaction-costs",
-        "label": "Transaction Costs"
-      },
-      {
-        "id": "urn:ngm:class:communication-protocol",
-        "label": "Communication Protocol"
+        "id": "urn:ngm:class:api-gateway",
+        "label": "API Gateway"
       }
     ],
     "implements": [
@@ -648,12 +656,12 @@
         "label": "Off-Chain Governance"
       },
       {
-        "id": "urn:ngm:class:individual-rationality",
-        "label": "Individual Rationality"
+        "id": "urn:ngm:class:centralised-database",
+        "label": "Centralised Database"
       },
       {
-        "id": "urn:ngm:class:tragedy-of-the-commons",
-        "label": "Tragedy of the Commons"
+        "id": "urn:ngm:class:traditional-financial-system",
+        "label": "Traditional Financial System"
       }
     ],
     "bridgesTo": [
@@ -670,8 +678,8 @@
         "label": "Decentralised Autonomous Organisation"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:distributed-collaboration",
@@ -686,8 +694,8 @@
         "label": "Spatial Computing"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:digital-identity",
+        "label": "Digital Identity"
       }
     ],
     "uses": [
@@ -696,16 +704,16 @@
         "label": "Discourse Forums"
       },
       {
-        "id": "urn:ngm:class:erc-20-tokens",
-        "label": "ERC-20 Tokens"
+        "id": "urn:ngm:class:erc-20",
+        "label": "ERC-20"
       },
       {
         "id": "urn:ngm:class:governance-token",
         "label": "Governance Token"
       },
       {
-        "id": "urn:ngm:class:multisignature-wallets",
-        "label": "Multisignature Wallets"
+        "id": "urn:ngm:class:multi-signature-wallet",
+        "label": "Multi-Signature Wallet"
       },
       {
         "id": "urn:ngm:class:open-zeppelin-governor-contracts",
@@ -734,31 +742,35 @@
         "label": "Open Source Governance"
       },
       {
+        "id": "urn:ngm:class:public-goods-funding",
+        "label": "Public Goods Funding"
+      },
+      {
         "id": "urn:ngm:class:edge-computing",
         "label": "Edge Computing"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:stream-processing",
         "label": "Stream Processing"
       },
       {
-        "id": "urn:ngm:class:organisational-theory",
-        "label": "Organisational Theory"
+        "id": "urn:ngm:class:cloud-computing",
+        "label": "Cloud Computing"
       },
       {
-        "id": "urn:ngm:class:political-economy",
-        "label": "Political Economy"
-      },
-      {
-        "id": "urn:ngm:class:orchestration",
-        "label": "Orchestration"
+        "id": "urn:ngm:class:data-protection",
+        "label": "Data Protection"
       }
     ],
     "standardizedBy": [
+      {
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
+      },
       {
         "id": "urn:ngm:class:iso-iec-38500",
         "label": "ISO-IEC 38500"
@@ -780,12 +792,8 @@
         "label": "TOGAF"
       },
       {
-        "id": "urn:ngm:class:cloud-native-computing-foundation",
-        "label": "Cloud Native Computing Foundation"
-      },
-      {
-        "id": "urn:ngm:class:ieee",
-        "label": "IEEE"
+        "id": "urn:ngm:class:fido-alliance",
+        "label": "FIDO Alliance"
       },
       {
         "id": "urn:ngm:class:ietf",
@@ -824,10 +832,6 @@
         "label": "Regulatory Technology"
       },
       {
-        "id": "urn:ngm:class:common-pool-resources",
-        "label": "Common Pool Resources"
-      },
-      {
         "id": "urn:ngm:class:compound",
         "label": "Compound Finance"
       },
@@ -842,6 +846,10 @@
       {
         "id": "urn:ngm:class:mechanism-design",
         "label": "Mechanism Design"
+      },
+      {
+        "id": "urn:ngm:class:polycentric-governance",
+        "label": "Polycentric Governance"
       }
     ]
   },
@@ -947,8 +955,8 @@
       "label": "KYC Compliance"
     },
     {
-      "slug": "layer-2-networks",
-      "label": "Layer 2 Networks"
+      "slug": "layer2",
+      "label": "Layer 2"
     },
     {
       "slug": "lens-protocol",
@@ -1063,10 +1071,6 @@
       "label": "Blockchain"
     },
     {
-      "slug": "blockchain",
-      "label": "BlockchainDomain"
-    },
-    {
       "slug": "cryptography",
       "label": "Cryptography"
     },
@@ -1091,10 +1095,6 @@
       "label": "ProtocolLayer"
     },
     {
-      "slug": "reputation-system",
-      "label": "Reputation System"
-    },
-    {
       "slug": "self-sovereign-identity",
       "label": "Self Sovereign Identity"
     },
@@ -1117,8 +1117,12 @@
       "label": "BrightID"
     },
     {
-      "slug": "community-governance-model",
-      "label": "Community Governance Model"
+      "slug": "community-governance",
+      "label": "Community Governance"
+    },
+    {
+      "slug": "credit-scoring",
+      "label": "Credit Scoring"
     },
     {
       "slug": "digital-citizenship",
@@ -1153,5 +1157,107 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "resnick-cacm-2000",
+      "rel": "reference",
+      "resource": "https://cacm.acm.org/research/reputation-systems/"
+    },
+    {
+      "id": "kamvar-eigentrust-2003",
+      "rel": "reference",
+      "resource": "https://archives.iw3c2.org/www2003/cdrom/papers/refereed/p446/p446-kamvar/eigentrust.html"
+    },
+    {
+      "id": "wikipedia-reputation-system",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Reputation_system"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.microsoft.com/en-us/research/publication/the-sybil-attack/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "http://infolab.stanford.edu/~backrub/google.html"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://docs.attest.org/docs/core--concepts/attestations"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://attest.org/"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/vc-data-model-2.0/"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/did-core/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4105763"
+    },
+    {
+      "id": "10",
+      "rel": "standard",
+      "resource": "https://eips.ethereum.org/EIPS/eip-5192"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://world.org/blog/announcements/the-new-world-id-and-the-partners-bringing-proof-of-human-to-the-internet"
+    },
+    {
+      "id": "11a",
+      "rel": "reference",
+      "resource": "https://passport.human.tech/blog/holonym-foundation-acquires-gitcoin-passport-and-launches-human-tech"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://proof-human.com/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://optimism.io/blog/retro-funding-2025"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://gov.optimism.io/t/evolution-of-retro-funding-in-season-8/10024"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.onchainatlas.org/openrank/history/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://neynar.com/blog/neynar-is-acquiring-farcaster"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.theblock.co/news/ecosystems/2025-04-04-socialfi-protocol-lens-releases-lens-chain-mainnet-with-avail-da-and-zksync-tech-349582"
+    },
+    {
+      "id": "18",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/summary/ENG/4812147"
+    }
+  ]
 }

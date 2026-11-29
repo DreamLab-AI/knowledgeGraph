@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "An AR Frame is a head-worn optical see-through augmented reality platform integrating a transparent or semi-transparent microdisplay (typically a microOLED, LCoS, or holographic waveguide projecting 480p-1080p imagery onto a combiner lens of 20\u00b0-50\u00b0 diagonal field-of-view), onboard processing (AR...",
+  "definition": "An AR frame is a pair of glasses-shaped, head-worn devices that overlay digital imagery on the wearer's direct view of the world. Light from a miniature display is steered into the eye through a transparent combiner such as a waveguide, prism or birdbath mirror, while onboard cameras, inertial sensors and a small processor, usually backed by a phone and cloud AI, supply tracking and context. The term covers products from monocular heads-up displays to wide-field binocular AR eyewear, and is also the name of the open-source Brilliant Labs Frame.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:sc-display-and-rendering",
@@ -86,15 +86,11 @@
       {
         "id": "urn:ngm:class:battery",
         "label": "Battery"
-      },
-      {
-        "id": "urn:ngm:class:eye-tracking",
-        "label": "Eye-Tracking Sensor"
       }
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:imu-sensors",
+        "id": "urn:ngm:class:inertial-measurement-unit",
         "label": "Inertial Sensors"
       },
       {
@@ -102,7 +98,7 @@
         "label": "Power Management"
       },
       {
-        "id": "urn:ngm:class:slam",
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
         "label": "SLAM Algorithm"
       },
       {
@@ -116,14 +112,6 @@
       {
         "id": "urn:ngm:class:optical-display",
         "label": "Optical Display"
-      },
-      {
-        "id": "urn:ngm:class:imu-sensors",
-        "label": "Inertial Sensors"
-      },
-      {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM Algorithm"
       }
     ],
     "enables": [
@@ -154,10 +142,6 @@
       {
         "id": "urn:ngm:class:heads-up-display",
         "label": "Heads-Up Display"
-      },
-      {
-        "id": "urn:ngm:class:remote-assistance",
-        "label": "Remote Expert Guidance"
       }
     ],
     "dependsOn": [
@@ -192,20 +176,12 @@
         "label": "OpenXR Runtime"
       },
       {
-        "id": "urn:ngm:class:slam",
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
         "label": "SLAM Tracking"
       },
       {
         "id": "urn:ngm:class:sensor-fusion",
         "label": "Sensor Fusion"
-      },
-      {
-        "id": "urn:ngm:class:xr-runtime-environment",
-        "label": "OpenXR Runtime"
-      },
-      {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM Tracking"
       },
       {
         "id": "urn:ngm:class:late-stage-reprojection",
@@ -253,16 +229,8 @@
         "label": "Birdbath Optics"
       },
       {
-        "id": "urn:ngm:class:microoled-display",
-        "label": "MicroOLED Display"
-      },
-      {
         "id": "urn:ngm:class:microled-display",
         "label": "MicroLED Display"
-      },
-      {
-        "id": "urn:ngm:class:waveguide-optics",
-        "label": "Holographic Waveguide"
       },
       {
         "id": "urn:ngm:class:snapdragon-ar-soc",
@@ -358,10 +326,6 @@
       {
         "id": "urn:ngm:class:spatial-computing",
         "label": "Spatial Computing"
-      },
-      {
-        "id": "urn:ngm:class:spatial-computing-paradigm",
-        "label": "Spatial Computing Paradigm"
       }
     ]
   },
@@ -485,10 +449,6 @@
         "label": "Rendering Pipeline"
       },
       {
-        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
-        "label": "Simultaneous Localisation and Mapping"
-      },
-      {
         "id": "urn:ngm:class:depth-sensing",
         "label": "Depth Sensing"
       },
@@ -499,6 +459,10 @@
       {
         "id": "urn:ngm:class:real-time-rendering",
         "label": "Real-Time Rendering"
+      },
+      {
+        "id": "urn:ngm:class:cognitive-science",
+        "label": "Cognitive Science"
       }
     ],
     "enables": [
@@ -639,12 +603,12 @@
         "label": "System Integration"
       },
       {
-        "id": "urn:ngm:class:ai-inference",
-        "label": "AI Inference"
-      },
-      {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
+      },
+      {
+        "id": "urn:ngm:class:inference",
+        "label": "Inference"
       },
       {
         "id": "urn:ngm:class:metaverse",
@@ -1004,8 +968,8 @@
       "label": "Khronos OpenXR"
     },
     {
-      "slug": "khronos-open-xr-1-1-specification",
-      "label": "Khronos OpenXR 1.1 Specification"
+      "slug": "open-xr",
+      "label": "OpenXR"
     },
     {
       "slug": "klein-and-murray-2007-ptam",
@@ -1176,8 +1140,8 @@
       "label": "W3C WebXR"
     },
     {
-      "slug": "w3-c-web-xr-device-api",
-      "label": "W3C WebXR Device API"
+      "slug": "web-xr",
+      "label": "WebXR"
     },
     {
       "slug": "waveguide-optics",
@@ -1216,8 +1180,8 @@
       "label": "World-Facing Camera"
     },
     {
-      "slug": "ai-agent-system",
-      "label": "AI Agent System"
+      "slug": "ai-agent",
+      "label": "AI Agent"
     },
     {
       "slug": "application-layer",
@@ -1258,6 +1222,10 @@
   ],
   "backlinks": [
     {
+      "slug": "3-d-gaussian-splatting",
+      "label": "3D Gaussian Splatting"
+    },
+    {
       "slug": "ar-technology",
       "label": "AR Technology"
     },
@@ -1268,10 +1236,6 @@
     {
       "slug": "fashion",
       "label": "Fashion"
-    },
-    {
-      "slug": "gaussian-splatting",
-      "label": "Gaussian Splatting"
     },
     {
       "slug": "meeting-ai-assistant",
@@ -1290,5 +1254,137 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/1476589.1476686"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/HICSS.1992.183317"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.cs.unc.edu/~azuma/ARpresence.pdf"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.meta.com/blog/orion-ar-glasses-augmented-reality/"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.ledinside.com/intelligence/2024/9/2024_09_26_10"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.uploadvr.com/meta-connect-2024-orion-prototype-ar-glasses/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1502.00956"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2308.04079"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://extentos.com/docs/ecosystem/platforms/brilliant-labs"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.arcompare.com/ar-glasses/brilliant-labs-frame/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.arcompare.com/compare/brilliant-labs-frame-vs-brilliant-labs-halo/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://axis-intelligence.com/smart-glasses-statistics/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://counterpointresearch.com/en/insights/post-insight-research-briefs-blogs-global-smart-glasses-shipments-soared-110-yoy-in-h1-2025-with-meta-capturing-over-70-share"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://about.fb.com/news/2025/09/meta-ray-ban-display-ai-glasses-emg-wristband/"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.meta.com/blog/meta-ray-ban-display-ai-glasses-connect-2025/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.wired.com/story/google-samsung-intelligent-eyewear-launch-warby-parker-gentle-monster-smart-glasses/"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.seattletimes.com/business/google-and-samsung-to-release-ai-smart-glasses-in-december/"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://9to5google.com/guides/android-xr/"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://newsroom.snap.com/introducing-specs-augmented-reality-glasses"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://investor.snap.com/news/news-details/2026/SPECS-Make-Computing-More-Human-with-New-Experiences-Partnerships-and-SPECS-Intelligence/default.aspx"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.apple.com/newsroom/2025/10/apple-vision-pro-upgraded-with-the-m5-chip-and-dual-knit-band/"
+    },
+    {
+      "id": "22",
+      "rel": "standard",
+      "resource": "https://www.khronos.org/news/press/khronos-releases-openxr-1.1-to-further-streamline-cross-platform-xr-development"
+    },
+    {
+      "id": "23",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/webxr/"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://www.businesswire.com/news/home/20251112598783/en/Augmedics-Announces-FDA-Clearance-of-Its-Next-Generation-AR-Headset-X2"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://augmedics.com/xvision/"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    }
+  ]
 }

@@ -4,7 +4,7 @@ type: Class
 title: Bandwidth Adaptation
 resource: urn:ngm:class:bandwidth-adaptation
 domain: distributed-collaboration
-description: Bandwidth adaptation is the real-time, algorithmic process by which a media transmission system continuously measures available network capacity and dynamically adjusts encoding parameters — bitrate, resolution, frame rate, codec profile, and layer selection — to maintain the highest achievable [...
+description: Bandwidth adaptation is the set of techniques by which a media application measures or infers the capacity of a network path and changes its sending rate, encoding parameters or delivered quality to match it. It lets video, audio, game and extended-reality streams keep playing as throughput, delay and loss vary, trading picture quality against stalls, latency and quality switching rather than fail
 maturity: established
 quality: 0.52
 is-a:
@@ -39,8 +39,6 @@ enables:
   - urn:ngm:class:global-participation-across-networks
   - urn:ngm:class:mobile-collaboration
   - urn:ngm:class:emerging-market-accessibility
-  - urn:ngm:class:video-streaming
-  - urn:ngm:class:spatial-computing
 dependsOn:
   - urn:ngm:class:quic
   - urn:ngm:class:http3
@@ -54,12 +52,10 @@ implements:
   - urn:ngm:class:web-rtc
   - urn:ngm:class:dash-adaptive-streaming
   - urn:ngm:class:hls-adaptive-bitrate
-  - urn:ngm:class:web-rtc
   - urn:ngm:class:scalable-video-coding
   - urn:ngm:class:bola-algorithm
   - urn:ngm:class:mpc-algorithm
   - urn:ngm:class:pensieve-rl-policy
-  - urn:ngm:class:congestion-control
 contrastsWith:
   - urn:ngm:class:fixed-bitrate-streaming
   - urn:ngm:class:constant-bitrate-encoding
@@ -92,12 +88,6 @@ standardizedBy:
   - urn:ngm:class:itu-t
   - urn:ngm:class:iso
   - urn:ngm:class:web-rtc-w-3-c-specification
-  - urn:ngm:class:quic
-  - urn:ngm:class:iso
-  - urn:ngm:class:apple-inc-technology-corporation
-  - urn:ngm:class:web-rtc-w-3-c-specification
-  - urn:ngm:class:3-gpp
-  - urn:ngm:class:itu-t
 relatedTo:
   - urn:ngm:class:content-delivery-network
   - urn:ngm:class:forward-error-correction
@@ -106,9 +96,9 @@ relatedTo:
   - urn:ngm:class:packet-loss-recovery
   - urn:ngm:class:edge-computing
   - urn:ngm:class:web-rtc
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:45:00Z"}
 ---
 
 # Bandwidth Adaptation
 
-Bandwidth adaptation is the real-time, algorithmic process by which a media transmission system continuously measures available network capacity and dynamically adjusts encoding parameters — bitrate, resolution, frame rate, codec profile, and layer selection — to maintain the highest achievable [...
+Bandwidth adaptation is the set of techniques by which a media application measures or infers the capacity of a network path and changes its sending rate, encoding parameters or delivered quality to match it. It lets video, audio, game and extended-reality streams keep playing as throughput, delay and loss vary, trading picture quality against stalls, latency and quality switching rather than failing outright.

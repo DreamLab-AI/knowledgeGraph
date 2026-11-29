@@ -27,7 +27,7 @@ contrastsWith:
 bridgesTo:
   - urn:ngm:class:sc-governance-and-safety
   - urn:ngm:class:smart-contract
-  - urn:ngm:class:distributed-ledger-technology
+  - urn:ngm:class:distributed-ledger
 uses:
   - urn:ngm:class:cbdc-frameworks
   - urn:ngm:class:payment-system

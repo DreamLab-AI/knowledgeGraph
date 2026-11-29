@@ -8,7 +8,7 @@ description: "Concise Binary Object Representation (CBOR) is a binary data seria
 maturity: established
 quality: 0.72
 is-a:
-  - urn:ngm:class:data-serialization
+  - urn:ngm:class:serialisation
 requires:
   - urn:ngm:class:internet-of-things
 enables:
@@ -27,7 +27,7 @@ supports:
   - urn:ngm:class:verifiable-credentials
   - urn:ngm:class:decentralised-identity
 standardizedBy:
-  - urn:ngm:class:internet-engineering-task-force
+  - urn:ngm:class:ietf
   - urn:ngm:class:iso-iec-18013-5-m-dl
 relatedTo:
   - urn:ngm:class:json

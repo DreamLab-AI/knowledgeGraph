@@ -180,6 +180,10 @@
         "label": "Namespace"
       },
       {
+        "id": "urn:ngm:class:world-wide-web-consortium",
+        "label": "World Wide Web Consortium"
+      },
+      {
         "id": "urn:ngm:class:controlled-vocabulary",
         "label": "Controlled Vocabulary"
       },
@@ -314,10 +318,6 @@
         "label": "JSON-LD"
       },
       {
-        "id": "urn:ngm:class:rdfs",
-        "label": "RDFS"
-      },
-      {
         "id": "urn:ngm:class:sparql",
         "label": "SPARQL"
       },
@@ -340,6 +340,10 @@
       {
         "id": "urn:ngm:class:ontology",
         "label": "Ontology"
+      },
+      {
+        "id": "urn:ngm:class:semantic-network",
+        "label": "Semantic Network"
       }
     ],
     "supports": [
@@ -380,6 +384,10 @@
         "label": "Schema.org"
       },
       {
+        "id": "urn:ngm:class:technical-standard",
+        "label": "Technical Standard"
+      },
+      {
         "id": "urn:ngm:class:information-extraction",
         "label": "Information Extraction"
       },
@@ -398,10 +406,6 @@
       {
         "id": "urn:ngm:class:ai-technique",
         "label": "AI Technique"
-      },
-      {
-        "id": "urn:ngm:class:responsible-ai",
-        "label": "Responsible AI"
       }
     ]
   },

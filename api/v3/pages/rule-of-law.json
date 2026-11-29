@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "The constitutional and institutional principle that all persons, institutions, and entities\u2014including AI systems and their operators\u2014are accountable to laws that are publicly promulgated, equally enforced, independently adjudicated, and consistent with international human rights norms. Applied to AI governance, the rule of law requires legal certainty, non-arbitrary decision-making, procedural fairness, and effective remedies for AI-related harms.",
+  "definition": "The rule of law is the constitutional principle that public power and private conduct alike are governed by laws that are publicly known, prospective, equally applied and enforced through independent courts, rather than by arbitrary will. It ranges from thin, procedural accounts of legal form to thicker accounts that include human rights. In AI governance it demands legal certainty, reasoned and reviewable decisions, accountable operators and effective remedies for algorithmic harm.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:infra-legal-and-regulatory",
@@ -115,8 +115,8 @@
         "label": "GDPR Compliance"
       },
       {
-        "id": "urn:ngm:class:intellectual-property-rights-framework",
-        "label": "Intellectual Property Rights Framework"
+        "id": "urn:ngm:class:intellectual-property-rights",
+        "label": "Intellectual Property Rights"
       },
       {
         "id": "urn:ngm:class:legal-framework",
@@ -263,6 +263,12 @@
         "label": "Robotics"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:data-governance",
@@ -299,8 +305,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -333,8 +339,8 @@
         "label": "Edge Computing"
       },
       {
-        "id": "urn:ngm:class:microservices",
-        "label": "Microservices"
+        "id": "urn:ngm:class:infra-computing-and-cloud",
+        "label": "Computing and Cloud"
       }
     ]
   },
@@ -350,6 +356,10 @@
       "label": "Digital Constitution"
     },
     {
+      "slug": "enforcement",
+      "label": "Enforcement"
+    },
+    {
       "slug": "fundamental-rights",
       "label": "Fundamental Rights"
     }
@@ -358,5 +368,107 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://worldjusticeproject.org/about-us/overview/what-rule-of-law"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1017/CBO9781139161758"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://doi.org/10.7208/chicago/9780226320847.001.0001"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1093/acprof:oso/9780198253494.001.0001"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1093/acprof:oso/9780198262453.001.0001"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://binghamcentre.biicl.org/"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://www.venice.coe.int/webforms/documents/?pdf=CDL-AD(2016)007-e"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://oecd.ai/en/ai-principles"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://www.coe.int/en/web/artificial-intelligence/the-framework-convention-on-artificial-intelligence"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/news/ai-omnibus-enters-force"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.ucl.ac.uk/social-historical-sciences/constitution-unit/constitution-unit-publications/constitution-unit-briefings/rule-law-what-it-and-why-does-it-matter"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.lawsociety.org.uk/en/topics/human-rights/the-rule-of-law-what-does-it-really-mean"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.whitehouse.gov/presidential-actions/2025/08/guaranteeing-fair-banking-for-all-americans/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://occ.gov/news-issuances/news-releases/2026/nr-occ-2026-90a.pdf"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.sec.gov/files/rules/proposed/2026/ia-7023.pdf"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.sec.gov/rules-regulations/no-action-interpretive-exemptive-letters/division-investment-management-staff-no-action-interpretive-letters/simpsonthacherbartlett093025"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.sec.gov/newsroom/speeches-statements/peirce-statement-custody-crypto-assets-093025"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://worldjusticeproject.org/rule-of-law-index"
+    }
+  ]
 }

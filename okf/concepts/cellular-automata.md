@@ -8,9 +8,9 @@ description: A cellular automaton is a discrete computational model consisting o
 maturity: established
 quality: 0.55
 is-a:
-  - urn:ngm:class:computational-model
+  - urn:ngm:class:computational-modelling
 partOf:
-  - urn:ngm:class:computational-model
+  - urn:ngm:class:computational-modelling
 relatedTo:
   - urn:ngm:class:complex-adaptive-systems
   - urn:ngm:class:agent-based-modelling

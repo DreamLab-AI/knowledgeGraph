@@ -17,7 +17,6 @@ requires:
   - urn:ngm:class:sensor
   - urn:ngm:class:actuator
   - urn:ngm:class:real-time
-  - urn:ngm:class:real-time
 enables:
   - urn:ngm:class:kinematics
   - urn:ngm:class:inverse-kinematics
@@ -35,7 +34,6 @@ supports:
 partOf:
   - urn:ngm:class:robotic-system
 relatedTo:
-  - urn:ngm:class:control-system
   - urn:ngm:class:robot-operating-system
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---

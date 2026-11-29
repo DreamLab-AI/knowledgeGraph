@@ -11,10 +11,10 @@ is-a:
   - urn:ngm:class:authentication
 uses:
   - urn:ngm:class:message-authentication-code
-  - urn:ngm:class:asymmetric-cryptography
+  - urn:ngm:class:asymmetric-encryption
 supports:
   - urn:ngm:class:authentication-standards
-  - urn:ngm:class:bbs-signatures
+  - urn:ngm:class:bbs-signature
 relatedTo:
   - urn:ngm:class:authentication-protocol
   - urn:ngm:class:authentication-mechanism

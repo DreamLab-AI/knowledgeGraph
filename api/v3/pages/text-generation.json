@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Text Generation is the NLP task of producing coherent, contextually appropriate natural language text using neural language models, including applications such as story generation, article writing, code generation, and creative content production. Modern text generation employs transformer-based language models with autoregressive or sequence-to-sequence architectures, controllable generation techniques, and prompt engineering to produce human-quality text across diverse domains and styles.",
+  "definition": "Text generation is the task of producing natural-language text with a computational model, typically by predicting one token at a time conditioned on a prompt and on the text already produced. Since 2017 it has been dominated by neural, transformer-based language models trained on very large corpora and adapted with instruction tuning and human feedback. It underlies chat assistants, drafting, summarisation, translation, question answering and code generation, and is now subject to transparency regulation in the European Union.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:language-modeling",
@@ -42,8 +42,8 @@
         "label": "Large Language Model"
       },
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
         "id": "urn:ngm:class:neural-network",
@@ -175,16 +175,16 @@
         "label": "Encoder-Decoder"
       },
       {
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
+      },
+      {
         "id": "urn:ngm:class:coreference-resolution",
         "label": "Coreference Resolution"
       },
       {
         "id": "urn:ngm:class:machine-translation",
         "label": "Machine Translation"
-      },
-      {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
       },
       {
         "id": "urn:ngm:class:text-classification",
@@ -223,8 +223,8 @@
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:dialogue-systems",
-        "label": "Dialogue Systems"
+        "id": "urn:ngm:class:dialogue-system",
+        "label": "Dialogue System"
       },
       {
         "id": "urn:ngm:class:large-language-model",
@@ -267,12 +267,12 @@
     ],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:diffusion-models",
-        "label": "Diffusion Models"
+        "id": "urn:ngm:class:diffusion-model",
+        "label": "Diffusion Model"
       },
       {
-        "id": "urn:ngm:class:state-space-models",
-        "label": "State Space Models"
+        "id": "urn:ngm:class:state-space-model",
+        "label": "State Space Model"
       },
       {
         "id": "urn:ngm:class:rule-based-systems",
@@ -289,8 +289,8 @@
         "label": "Multimodal AI"
       },
       {
-        "id": "urn:ngm:class:knowledge-graphs",
-        "label": "Knowledge Graphs"
+        "id": "urn:ngm:class:knowledge-graph",
+        "label": "Knowledge Graph"
       },
       {
         "id": "urn:ngm:class:blockchain",
@@ -327,18 +327,14 @@
         "label": "Transformer Architecture"
       },
       {
-        "id": "urn:ngm:class:word-embeddings",
-        "label": "Word Embeddings"
+        "id": "urn:ngm:class:word-embedding",
+        "label": "Word Embedding"
       }
     ],
     "relatedTo": [
       {
         "id": "urn:ngm:class:emergent-capabilities",
         "label": "Emergent Abilities"
-      },
-      {
-        "id": "urn:ngm:class:natural-language-processing",
-        "label": "Natural Language Processing"
       },
       {
         "id": "urn:ngm:class:scaling-laws",
@@ -392,8 +388,8 @@
       "label": "Agent Frameworks"
     },
     {
-      "slug": "agents",
-      "label": "agents"
+      "slug": "agent",
+      "label": "Agent"
     },
     {
       "slug": "artificial-intelligence",
@@ -453,7 +449,7 @@
     },
     {
       "slug": "lo-ra-do-ra-etc",
-      "label": "LoRA DoRA etc"
+      "label": "Low-Rank Adaptation Variants"
     },
     {
       "slug": "metaverse",
@@ -514,6 +510,10 @@
       "label": "AI Art Generation"
     },
     {
+      "slug": "bertscore",
+      "label": "BERTScore"
+    },
+    {
       "slug": "back-translation",
       "label": "Back-Translation"
     },
@@ -562,17 +562,144 @@
       "label": "Text Summarisation"
     },
     {
-      "slug": "transformers",
-      "label": "Transformers"
+      "slug": "transformer-architecture",
+      "label": "Transformer Architecture"
     },
     {
-      "slug": "variational-autoencoders",
-      "label": "Variational Autoencoders"
+      "slug": "variational-autoencoder",
+      "label": "Variational Autoencoder"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.jmlr.org/papers/v3/bengio03a.html"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1409.3215"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1706.03762"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2005.14165"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2001.08361"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2203.15556"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2203.02155"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1910.10683"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2312.00752"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1701.06538"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1805.04833"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1904.09751"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2211.17192"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2307.09702"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2201.11903"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2005.11401"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2106.09685"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2501.12948"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://hai.stanford.edu/assets/files/ai_index_report_2026_chapter_2_technical.pdf"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2202.03629"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41586-024-07566-y"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2301.10226"
+    },
+    {
+      "id": "23",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "24",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act"
+    },
+    {
+      "id": "25",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/code-practice-transparency-ai-generated-content"
+    }
+  ]
 }

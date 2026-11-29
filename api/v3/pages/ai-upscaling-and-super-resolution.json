@@ -8,13 +8,14 @@
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
-    "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a"
+    "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "AI Upscaling and Super-Resolution is a family of deep learning techniques that synthesise plausible high-frequency detail when enlarging images or video frames beyond their native resolution. Methods range from convolutional neural network regressors (SRCNN, ESRGAN) and generative adversarial approaches to diffusion-based reconstruction, enabling applications from consumer photography enhancement to real-time game upscaling (DLSS, FSR) and medical imaging.",
+  "definition": "AI upscaling, also called learned or neural super-resolution, is the use of trained neural networks to turn a low-resolution image or video frame into a higher-resolution one by predicting the fine detail that enlargement alone cannot supply. It spans regression networks that optimise fidelity, adversarial and diffusion models that synthesise plausible texture, and real-time game reconstruction such as DLSS and FSR.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-application",
@@ -313,6 +314,10 @@
     ],
     "bridgesTo": [
       {
+        "id": "urn:ngm:class:copyright",
+        "label": "Copyright"
+      },
+      {
         "id": "urn:ngm:class:decentralised-storage",
         "label": "Decentralised Storage"
       },
@@ -339,16 +344,28 @@
       {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
-      },
-      {
-        "id": "urn:ngm:class:telecollaboration",
-        "label": "Telecollaboration"
       }
     ],
     "uses": [
       {
         "id": "urn:ngm:class:machine-learning",
         "label": "Machine Learning"
+      },
+      {
+        "id": "urn:ngm:class:fine-tuning",
+        "label": "Fine-Tuning"
+      },
+      {
+        "id": "urn:ngm:class:foundation-model",
+        "label": "Foundation Model"
+      },
+      {
+        "id": "urn:ngm:class:self-supervised-learning",
+        "label": "Self-Supervised Learning"
+      },
+      {
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
         "id": "urn:ngm:class:bayesian-inference",
@@ -361,28 +378,12 @@
       {
         "id": "urn:ngm:class:gradient-descent",
         "label": "Gradient Descent"
-      },
-      {
-        "id": "urn:ngm:class:neural-network",
-        "label": "Neural Network"
-      },
-      {
-        "id": "urn:ngm:class:probabilistic-model",
-        "label": "Probabilistic Model"
-      },
-      {
-        "id": "urn:ngm:class:cognitive-science",
-        "label": "Cognitive Science"
-      },
-      {
-        "id": "urn:ngm:class:hypothesis-testing",
-        "label": "Hypothesis Testing"
       }
     ],
     "supports": [
       {
-        "id": "urn:ngm:class:decentralized-ai",
-        "label": "Decentralized AI"
+        "id": "urn:ngm:class:decentralised-ai",
+        "label": "Decentralised Ai"
       },
       {
         "id": "urn:ngm:class:federated-learning",
@@ -423,8 +424,8 @@
         "label": "NIST AI Standards"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -455,24 +456,24 @@
         "label": "Machine Learning"
       },
       {
+        "id": "urn:ngm:class:deepfakes",
+        "label": "Deepfakes"
+      },
+      {
+        "id": "urn:ngm:class:hallucination",
+        "label": "Hallucination"
+      },
+      {
+        "id": "urn:ngm:class:model-collapse",
+        "label": "Model Collapse"
+      },
+      {
+        "id": "urn:ngm:class:multimodal-ai-architecture-ai",
+        "label": "Multimodal AI"
+      },
+      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
-      },
-      {
-        "id": "urn:ngm:class:ai-technique",
-        "label": "AI Technique"
-      },
-      {
-        "id": "urn:ngm:class:responsible-ai",
-        "label": "Responsible AI"
-      },
-      {
-        "id": "urn:ngm:class:attention-mechanism",
-        "label": "Attention Mechanism"
-      },
-      {
-        "id": "urn:ngm:class:convolutional-neural-network",
-        "label": "Convolutional Neural Network"
       }
     ]
   },
@@ -518,7 +519,7 @@
       "label": "ESRGAN"
     },
     {
-      "slug": "gan",
+      "slug": "generative-adversarial-network",
       "label": "GAN"
     },
     {
@@ -558,8 +559,8 @@
       "label": "MPV"
     },
     {
-      "slug": "ne-rf",
-      "label": "NeRF"
+      "slug": "neural-radiance-field",
+      "label": "Neural Radiance Field"
     },
     {
       "slug": "nvidia-shield",
@@ -714,7 +715,7 @@
       "label": "Stable Diffusion"
     },
     {
-      "slug": "transformer",
+      "slug": "transformer-architecture",
       "label": "Transformer"
     }
   ],
@@ -726,11 +727,162 @@
     {
       "slug": "comfy-ui-workflows",
       "label": "ComfyUI Workflows"
+    },
+    {
+      "slug": "visual-fidelity",
+      "label": "Visual Fidelity"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1801.03924"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1902.06068"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1501.00092"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1707.02921"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1807.02758"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1609.04802"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1809.00219"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2107.10833"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2108.10257"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2305.07015"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2401.13627"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2401.00877"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2406.08177"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2503.23580"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2511.17138"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2012.09161"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2011.06294"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2202.04901"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.nvidia.com/en-us/geforce/news/dlss-4-5-dynamic-multi-frame-gen-6x-2nd-gen-transformer-super-res/"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.nvidia.com/en-us/geforce/news/nvidia-app-dlss-4-5-dynamic-multi-frame-generation-available-now/"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://developer.nvidia.com/blog/nvidia-dlss-4-5-delivers-super-resolution-upgrades-and-new-dynamic-multi-frame-generation"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://gpuopen.com/learn/amd-fsr-redstone-developers-neural-rendering/"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://gpuopen.com/learn/amd-fsr-sdk-2-3-blog/"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://www.amd.com/en/products/graphics/technologies/fidelityfx/super-resolution.html"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://www.digitalfoundry.net/news/2026/02/its-official-resident-evil-requiem-uses-sonys-brand-new-pssr-upscaler"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://respawno.com/ai-gaming-news/ai-upscaling-news"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://www.topazlabs.com/news/the-next-gen-release---april-2026"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://www.magnific.com/ai/image-upscaler"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://www.piclumen.com/blog/best-ai-image-upscalers/"
+    }
+  ]
 }

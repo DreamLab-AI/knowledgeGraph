@@ -40,12 +40,16 @@
         "label": "Product Quantisation"
       },
       {
-        "id": "urn:ngm:class:inverted-index",
-        "label": "Inverted File Index"
-      },
-      {
         "id": "urn:ngm:class:metadata-filter",
         "label": "Metadata Filter"
+      },
+      {
+        "id": "urn:ngm:class:vector-index",
+        "label": "Vector Index"
+      },
+      {
+        "id": "urn:ngm:class:similarity-metric",
+        "label": "Similarity Metric"
       }
     ],
     "requires": [
@@ -54,16 +58,20 @@
         "label": "Embedding Model"
       },
       {
-        "id": "urn:ngm:class:vector-embedding",
-        "label": "Vector Embedding"
+        "id": "urn:ngm:class:embedding",
+        "label": "Embedding"
       },
       {
         "id": "urn:ngm:class:nearest-neighbor-search",
         "label": "Approximate Nearest Neighbour Search"
       },
       {
-        "id": "urn:ngm:class:nearest-neighbor-search",
-        "label": "Approximate Nearest Neighbour Search"
+        "id": "urn:ngm:class:embedding",
+        "label": "Embedding"
+      },
+      {
+        "id": "urn:ngm:class:vector-index",
+        "label": "Vector Index"
       }
     ],
     "enables": [
@@ -86,9 +94,22 @@
       {
         "id": "urn:ngm:class:anomaly-detection",
         "label": "Anomaly Detection"
+      },
+      {
+        "id": "urn:ngm:class:vector-search",
+        "label": "Vector Search"
       }
     ],
-    "dependsOn": [],
+    "dependsOn": [
+      {
+        "id": "urn:ngm:class:machine-learning",
+        "label": "Machine Learning"
+      },
+      {
+        "id": "urn:ngm:class:distributed-storage",
+        "label": "Distributed Storage"
+      }
+    ],
     "implements": [],
     "contrastsWith": [
       {
@@ -102,16 +123,32 @@
       {
         "id": "urn:ngm:class:document-database",
         "label": "Document Database"
+      },
+      {
+        "id": "urn:ngm:class:graph-database",
+        "label": "Graph Database"
       }
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:data-pipeline",
         "label": "Data Pipeline"
+      },
+      {
+        "id": "urn:ngm:class:infrastructure",
+        "label": "Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:data",
+        "label": "Data"
+      },
+      {
+        "id": "urn:ngm:class:semantic-search",
+        "label": "Semantic Search"
       }
     ],
     "uses": [
@@ -126,9 +163,26 @@
       {
         "id": "urn:ngm:class:hybrid-search",
         "label": "Hybrid Search"
+      },
+      {
+        "id": "urn:ngm:class:euclidean-distance",
+        "label": "Euclidean Distance"
+      },
+      {
+        "id": "urn:ngm:class:hnsw-index",
+        "label": "HNSW"
       }
     ],
-    "supports": [],
+    "supports": [
+      {
+        "id": "urn:ngm:class:large-language-model",
+        "label": "Large Language Model"
+      },
+      {
+        "id": "urn:ngm:class:multimodal-ai-architecture-ai",
+        "label": "Multimodal AI"
+      }
+    ],
     "standardizedBy": [],
     "partOf": [],
     "relatedTo": [
@@ -151,6 +205,14 @@
       {
         "id": "urn:ngm:class:knowledge-graph",
         "label": "Knowledge Graph"
+      },
+      {
+        "id": "urn:ngm:class:feature-store",
+        "label": "Feature Stores"
+      },
+      {
+        "id": "urn:ngm:class:neural-information-retrieval",
+        "label": "Neural Information Retrieval"
       }
     ]
   },
@@ -273,8 +335,8 @@
         "label": "Cloud Computing"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:orchestration",
@@ -349,10 +411,6 @@
         "label": "Telecollaboration"
       },
       {
-        "id": "urn:ngm:class:data",
-        "label": "Data"
-      },
-      {
         "id": "urn:ngm:class:governance",
         "label": "Governance"
       }
@@ -373,6 +431,10 @@
       {
         "id": "urn:ngm:class:serverless-architecture",
         "label": "Serverless Computing"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -423,8 +485,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -462,7 +524,24 @@
       }
     ]
   },
-  "wikilinks": [],
+  "wikilinks": [
+    {
+      "slug": "embedding",
+      "label": "Embeddings"
+    },
+    {
+      "slug": "vector-search",
+      "label": "Vector Search"
+    },
+    {
+      "slug": "retrieval-augmented-generation",
+      "label": "Retrieval-Augmented Generation"
+    },
+    {
+      "slug": "semantic-search",
+      "label": "Semantic Search"
+    }
+  ],
   "backlinks": [
     {
       "slug": "ai-agent",
@@ -493,6 +572,10 @@
       "label": "Agent Runtime"
     },
     {
+      "slug": "agent",
+      "label": "Agent"
+    },
+    {
       "slug": "agentic-ai",
       "label": "agentic ai"
     },
@@ -509,16 +592,16 @@
       "label": "Agentic Workflow"
     },
     {
-      "slug": "agents",
-      "label": "Agents"
-    },
-    {
       "slug": "autonomous-task-execution",
       "label": "Autonomous Task Execution"
     },
     {
       "slug": "bm25",
       "label": "BM25"
+    },
+    {
+      "slug": "bi-encoder",
+      "label": "Bi-Encoder"
     },
     {
       "slug": "cli-multi-agent-systems",
@@ -557,6 +640,10 @@
       "label": "Cross-Encoder Reranking"
     },
     {
+      "slug": "cross-encoder",
+      "label": "Cross-Encoder"
+    },
+    {
       "slug": "data-layer",
       "label": "Data Layer"
     },
@@ -569,16 +656,32 @@
       "label": "Graph Database"
     },
     {
-      "slug": "llm-application-frameworks",
-      "label": "LLM Application Frameworks"
+      "slug": "k-nearest-neighbours",
+      "label": "K-Nearest Neighbours"
+    },
+    {
+      "slug": "llm-application-framework",
+      "label": "LLM Application Framework"
     },
     {
       "slug": "lang-chain",
       "label": "LangChain"
     },
     {
+      "slug": "ms-marco",
+      "label": "MS MARCO"
+    },
+    {
       "slug": "meeting-ai-assistant",
       "label": "Meeting AI Assistant"
+    },
+    {
+      "slug": "neural-information-retrieval",
+      "label": "Neural Information Retrieval"
+    },
+    {
+      "slug": "parametric-knowledge",
+      "label": "Parametric Knowledge"
     },
     {
       "slug": "personal-agent-runtimes",
@@ -593,16 +696,28 @@
       "label": "Progressive Disclosure Harnesses"
     },
     {
-      "slug": "retrieval-augmented-generation-rag",
-      "label": "Retrieval Augmented Generation - RAG"
+      "slug": "retrieval-augmented-generation",
+      "label": "retrieval-augmented generation"
+    },
+    {
+      "slug": "splade",
+      "label": "SPLADE"
     },
     {
       "slug": "semantic-search",
       "label": "Semantic Search"
     },
     {
-      "slug": "vector-databases",
-      "label": "Vector Databases"
+      "slug": "sentence-transformers",
+      "label": "Sentence Transformers"
+    },
+    {
+      "slug": "similarity-function",
+      "label": "Similarity Function"
+    },
+    {
+      "slug": "state-persistence",
+      "label": "State Persistence"
     },
     {
       "slug": "vector-search",

@@ -48,10 +48,6 @@
         "label": "Light Source Model"
       },
       {
-        "id": "urn:ngm:class:bidirectional-reflectance-distribution-function",
-        "label": "BRDF Function"
-      },
-      {
         "id": "urn:ngm:class:shadow-computation",
         "label": "Shadow Computation"
       }
@@ -66,12 +62,8 @@
         "label": "Light Parameters"
       },
       {
-        "id": "urn:ngm:class:shader",
-        "label": "Shader Program"
-      },
-      {
-        "id": "urn:ngm:class:surface-normals",
-        "label": "Surface Normals"
+        "id": "urn:ngm:class:surface-normal",
+        "label": "Surface Normal"
       },
       {
         "id": "urn:ngm:class:material-properties",
@@ -92,18 +84,14 @@
         "label": "Photorealistic Rendering"
       },
       {
-        "id": "urn:ngm:class:global-illumination",
-        "label": "Realistic Illumination"
-      },
-      {
         "id": "urn:ngm:class:mood-and-atmosphere",
         "label": "Mood and Atmosphere"
       }
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:graphics-processing-unit",
-        "label": "Graphics Processing Unit"
+        "id": "urn:ngm:class:gpu",
+        "label": "GPU"
       },
       {
         "id": "urn:ngm:class:ray-tracing",
@@ -426,8 +414,8 @@
       "label": "Dynamic Lighting"
     },
     {
-      "slug": "graphics-processing-unit",
-      "label": "Graphics Processing Unit"
+      "slug": "gpu",
+      "label": "GPU"
     },
     {
       "slug": "light-source-model",

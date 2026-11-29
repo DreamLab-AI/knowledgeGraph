@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Reasoning Engine
 resource: urn:ngm:class:reasoning-engine
-domain: ai
+domain: artificial-intelligence
 description: A reasoning engine is a software component that derives new conclusions from a body of knowledge by applying logical inference rules, probabilistic methods, or learned heuristics. Classical reasoning engines operate over symbolic knowledge bases using forward or backward chaining, description-logic subsumption, or constraint solving, while modern neuro-symbolic and LLM-based engines combine learne
 maturity: established
 quality: 0.8

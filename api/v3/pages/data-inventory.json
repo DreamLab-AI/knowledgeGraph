@@ -86,6 +86,14 @@
         "label": "Metadata"
       },
       {
+        "id": "urn:ngm:class:metadata-management",
+        "label": "Metadata Management"
+      },
+      {
+        "id": "urn:ngm:class:schema-registry",
+        "label": "Schema Registry"
+      },
+      {
         "id": "urn:ngm:class:data-catalogue",
         "label": "Data Catalogue"
       },
@@ -96,17 +104,13 @@
       {
         "id": "urn:ngm:class:data-integration",
         "label": "Data Integration"
-      },
-      {
-        "id": "urn:ngm:class:data-lake",
-        "label": "Data Lake"
-      },
-      {
-        "id": "urn:ngm:class:data-pipeline",
-        "label": "Data Pipeline"
       }
     ],
     "requires": [
+      {
+        "id": "urn:ngm:class:data-governance",
+        "label": "Data Governance"
+      },
       {
         "id": "urn:ngm:class:metadata-management",
         "label": "Metadata Management"
@@ -134,13 +138,17 @@
       {
         "id": "urn:ngm:class:operating-system",
         "label": "Operating System"
-      },
-      {
-        "id": "urn:ngm:class:computational-infrastructure",
-        "label": "Computational Infrastructure"
       }
     ],
     "enables": [
+      {
+        "id": "urn:ngm:class:data-discovery",
+        "label": "Data Discovery"
+      },
+      {
+        "id": "urn:ngm:class:data-governance",
+        "label": "Data Governance"
+      },
       {
         "id": "urn:ngm:class:data-analytics",
         "label": "Data Analytics"
@@ -164,14 +172,12 @@
       {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
-      },
+      }
+    ],
+    "dependsOn": [
       {
-        "id": "urn:ngm:class:distributed-collaboration",
-        "label": "Distributed Collaboration"
-      },
-      {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
+        "id": "urn:ngm:class:metadata-management",
+        "label": "Metadata Management"
       }
     ],
     "contrastsWith": [
@@ -188,6 +194,10 @@
       {
         "id": "urn:ngm:class:data-lake",
         "label": "Data Lake"
+      },
+      {
+        "id": "urn:ngm:class:data-warehouse",
+        "label": "Data Warehouse"
       },
       {
         "id": "urn:ngm:class:earth-observation-data-discovery",
@@ -212,13 +222,13 @@
       {
         "id": "urn:ngm:class:earth-observation-data-archive",
         "label": "Earth Observation Data Archive"
-      },
-      {
-        "id": "urn:ngm:class:earth-observation-data-cube",
-        "label": "Earth Observation Data Cube"
       }
     ],
     "uses": [
+      {
+        "id": "urn:ngm:class:data-lineage",
+        "label": "Data Lineage"
+      },
       {
         "id": "urn:ngm:class:data-standards",
         "label": "Data Standards"
@@ -226,6 +236,14 @@
       {
         "id": "urn:ngm:class:dublin-core",
         "label": "Dublin Core"
+      },
+      {
+        "id": "urn:ngm:class:schema-registry",
+        "label": "Schema Registry"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -236,6 +254,10 @@
       {
         "id": "urn:ngm:class:data-governance",
         "label": "Data Governance"
+      },
+      {
+        "id": "urn:ngm:class:data-management",
+        "label": "Data Management"
       },
       {
         "id": "urn:ngm:class:data-quality",
@@ -256,10 +278,6 @@
       {
         "id": "urn:ngm:class:fault-tolerance",
         "label": "Fault Tolerance"
-      },
-      {
-        "id": "urn:ngm:class:high-availability",
-        "label": "High Availability"
       }
     ],
     "standardizedBy": [
@@ -276,8 +294,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -288,12 +306,20 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:data-fabric-architecture",
-        "label": "Data Fabric Architecture"
+        "id": "urn:ngm:class:data-discovery",
+        "label": "Data Discovery"
       },
       {
-        "id": "urn:ngm:class:data-management",
-        "label": "Data Management"
+        "id": "urn:ngm:class:data-fabric",
+        "label": "Data Fabric"
+      },
+      {
+        "id": "urn:ngm:class:data-quality",
+        "label": "Data Quality"
+      },
+      {
+        "id": "urn:ngm:class:master-data-management",
+        "label": "Master Data Management"
       },
       {
         "id": "urn:ngm:class:metadata-management",
@@ -310,14 +336,6 @@
       {
         "id": "urn:ngm:class:distributed-system",
         "label": "Distributed System"
-      },
-      {
-        "id": "urn:ngm:class:etl-pipeline",
-        "label": "ETL"
-      },
-      {
-        "id": "urn:ngm:class:information-management",
-        "label": "Information Management"
       }
     ]
   },

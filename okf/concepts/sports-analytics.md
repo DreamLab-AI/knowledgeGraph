@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Sports Analytics
 resource: urn:ngm:class:sports-analytics
-domain: ai
+domain: artificial-intelligence
 description: Sports analytics is the application of data capture, statistical modelling, and machine learning to athletic performance, tactics, and injury prevention, drawing on tracking data, biomechanics, and event logs. Computer-vision pipelines increasingly supply the underlying movement data by extracting player positions and body pose from video. It informs coaching decisions, talent evaluation, broadcas
 maturity: established
 quality: 0.72

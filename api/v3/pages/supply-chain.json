@@ -289,10 +289,6 @@
       {
         "id": "urn:ngm:class:data-management",
         "label": "Data Management"
-      },
-      {
-        "id": "urn:ngm:class:graph-databases",
-        "label": "Graph Databases"
       }
     ]
   },
@@ -316,10 +312,6 @@
       "label": "Blockchain Oracle"
     },
     {
-      "slug": "blockchain-oracle",
-      "label": "Blockchain Oracle"
-    },
-    {
       "slug": "carbon-footprint-measurement",
       "label": "Carbon Footprint Measurement"
     },
@@ -330,10 +322,6 @@
     {
       "slug": "circular-economy",
       "label": "Circular Economy"
-    },
-    {
-      "slug": "cold-chain-monitoring",
-      "label": "Cold Chain Monitoring"
     },
     {
       "slug": "cold-chain-monitoring",

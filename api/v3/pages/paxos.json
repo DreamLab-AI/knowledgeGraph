@@ -101,12 +101,12 @@
         "label": "Nakamoto Consensus"
       },
       {
-        "id": "urn:ngm:class:raft-consensus",
+        "id": "urn:ngm:class:raft",
         "label": "RAFT Consensus"
       },
       {
-        "id": "urn:ngm:class:hot-stuff-consensus",
-        "label": "HotStuff Consensus"
+        "id": "urn:ngm:class:hot-stuff",
+        "label": "HotStuff"
       }
     ],
     "bridgesTo": [
@@ -133,8 +133,8 @@
         "label": "CAP Theorem"
       },
       {
-        "id": "urn:ngm:class:total-order-broadcast",
-        "label": "Total Order Broadcast"
+        "id": "urn:ngm:class:atomic-broadcast",
+        "label": "Atomic Broadcast"
       }
     ]
   },
@@ -157,8 +157,8 @@
         "label": "Delegated Proof of Stake"
       },
       {
-        "id": "urn:ngm:class:practical-byzantine-fault-tolerance",
-        "label": "Practical Byzantine Fault Tolerance"
+        "id": "urn:ngm:class:pbft",
+        "label": "PBFT"
       },
       {
         "id": "urn:ngm:class:proof-of-stake",
@@ -209,6 +209,14 @@
       {
         "id": "urn:ngm:class:distributed-consensus",
         "label": "Distributed Consensus"
+      },
+      {
+        "id": "urn:ngm:class:immutability",
+        "label": "Immutability"
+      },
+      {
+        "id": "urn:ngm:class:network-node",
+        "label": "Network Node"
       }
     ],
     "enables": [
@@ -217,32 +225,32 @@
         "label": "Blockchain Transaction"
       },
       {
-        "id": "urn:ngm:class:transaction-finality",
-        "label": "Transaction Finality"
+        "id": "urn:ngm:class:finality",
+        "label": "Finality"
       },
       {
         "id": "urn:ngm:class:trustless-coordination",
         "label": "Trustless Coordination"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
-      },
-      {
         "id": "urn:ngm:class:immutability",
         "label": "Immutability"
+      },
+      {
+        "id": "urn:ngm:class:blockchain-provenance",
+        "label": "Blockchain Provenance"
       },
       {
         "id": "urn:ngm:class:cryptocurrency",
         "label": "Cryptocurrency"
       },
       {
-        "id": "urn:ngm:class:decentralised-finance",
-        "label": "Decentralised Finance"
+        "id": "urn:ngm:class:decentralised-autonomous-organisation",
+        "label": "Decentralised Autonomous Organisation"
       },
       {
-        "id": "urn:ngm:class:digital-asset",
-        "label": "Digital Asset"
+        "id": "urn:ngm:class:decentralised-finance",
+        "label": "Decentralised Finance"
       }
     ],
     "dependsOn": [
@@ -273,6 +281,10 @@
       {
         "id": "urn:ngm:class:two-phase-commit",
         "label": "Two-Phase Commit"
+      },
+      {
+        "id": "urn:ngm:class:traditional-financial-system",
+        "label": "Traditional Financial System"
       }
     ],
     "bridgesTo": [
@@ -285,16 +297,54 @@
         "label": "Multi-Agent System"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:ai-energy-optimisation",
         "label": "AI Energy Optimisation"
       },
       {
+        "id": "urn:ngm:class:digital-identity",
+        "label": "Digital Identity"
+      },
+      {
+        "id": "urn:ngm:class:federated-learning",
+        "label": "Federated Learning"
+      },
+      {
+        "id": "urn:ngm:class:supply-chain-management",
+        "label": "Supply Chain Management"
+      },
+      {
         "id": "urn:ngm:class:telecollaboration",
         "label": "Telecollaboration"
+      }
+    ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
+      },
+      {
+        "id": "urn:ngm:class:cryptographic-hash",
+        "label": "Cryptographic Hash"
+      },
+      {
+        "id": "urn:ngm:class:digital-signature",
+        "label": "Digital Signature"
+      },
+      {
+        "id": "urn:ngm:class:merkle-tree",
+        "label": "Merkle Tree"
+      },
+      {
+        "id": "urn:ngm:class:peer-to-peer-network",
+        "label": "Peer-to-Peer Network"
+      },
+      {
+        "id": "urn:ngm:class:public-key-cryptography",
+        "label": "Public Key Cryptography"
       }
     ],
     "supports": [
@@ -309,6 +359,12 @@
       {
         "id": "urn:ngm:class:smart-contract",
         "label": "Smart Contract"
+      }
+    ],
+    "standardizedBy": [
+      {
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
       }
     ],
     "relatedTo": [
@@ -335,6 +391,14 @@
       {
         "id": "urn:ngm:class:blockchain-scalability",
         "label": "Blockchain Scalability"
+      },
+      {
+        "id": "urn:ngm:class:bitcoin",
+        "label": "Bitcoin"
+      },
+      {
+        "id": "urn:ngm:class:blockchain-interoperability",
+        "label": "Blockchain Interoperability"
       }
     ]
   },
@@ -345,8 +409,16 @@
       "label": "Agreement Protocol"
     },
     {
+      "slug": "availability",
+      "label": "Availability"
+    },
+    {
       "slug": "consensus-mechanism",
       "label": "Consensus Mechanism"
+    },
+    {
+      "slug": "consistency-protocols",
+      "label": "Consistency Protocols"
     },
     {
       "slug": "distributed-computing",

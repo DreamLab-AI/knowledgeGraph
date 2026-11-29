@@ -18,7 +18,7 @@ requires:
   - urn:ngm:class:lightning
   - urn:ngm:class:payment-channel
   - urn:ngm:class:bitcoin
-  - urn:ngm:class:hashed-timelock-contract
+  - urn:ngm:class:hash-time-locked-contract
 enables:
   - urn:ngm:class:bolt-11
   - urn:ngm:class:bolt-12
@@ -26,16 +26,16 @@ enables:
   - urn:ngm:class:peer-to-peer-payment
 implements:
   - urn:ngm:class:payment-channel-network
-  - urn:ngm:class:layer-2-protocol
+  - urn:ngm:class:layer2
 contrastsWith:
   - urn:ngm:class:on-chain-transaction
   - urn:ngm:class:state-channel
 bridgesTo:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:cryptographic-protocol
   - urn:ngm:class:payment-channel
 standardizedBy:
-  - urn:ngm:class:lightning-network-specification
+  - urn:ngm:class:bolt-specifications
 partOf:
   - urn:ngm:class:lightning-network
   - urn:ngm:class:blockchain

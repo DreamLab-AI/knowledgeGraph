@@ -40,14 +40,14 @@ uses:
   - urn:ngm:class:structured-light
   - urn:ngm:class:time-of-flight
 supports:
-  - urn:ngm:class:slam
+  - urn:ngm:class:simultaneous-localisation-and-mapping
   - urn:ngm:class:augmented-reality
   - urn:ngm:class:robotics-perception
 standardizedBy:
   - urn:ngm:class:las-format
   - urn:ngm:class:e57-format
 partOf:
-  - urn:ngm:class:3-d-scene-representation
+  - urn:ngm:class:scene-representation
 relatedTo:
   - urn:ngm:class:structure-from-motion
   - urn:ngm:class:occupancy-mapping

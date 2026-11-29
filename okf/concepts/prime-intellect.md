@@ -4,7 +4,7 @@ type: Class
 title: Prime Intellect
 resource: urn:ngm:class:prime-intellect
 domain: artificial-intelligence
-description: Prime Intellect is an open-source decentralised AI research organisation and GPU compute marketplace founded by Vincent Weisser (CEO, formerly co-founder of VitaDAO and AI lead at Molecule biopharma) and Johannes Hagemann headquartered in San Francisco, operating on 4M total funding across three ...
+description: Prime Intellect is a San Francisco AI company and open research lab that began by showing that large language models can be trained over the public internet on independently owned GPUs, and has since broadened into a commercial platform for reinforcement-learning post-training, evaluation and inference. It publishes its models, training code and environments openly, including the INTELLECT series,
 maturity: established
 quality: 0.52
 is-a:
@@ -22,7 +22,6 @@ hasPart:
   - urn:ngm:class:toploc
   - urn:ngm:class:prime-framework
   - urn:ngm:class:opendiloco
-  - urn:ngm:class:elasticdevicemesh
   - urn:ngm:class:prime-rl
   - urn:ngm:class:gpu-marketplace
   - urn:ngm:class:compute-exchange
@@ -46,11 +45,7 @@ enables:
   - urn:ngm:class:open-science-ai
   - urn:ngm:class:pandemic-preparedness-ai
   - urn:ngm:class:permissionless-participation
-  - urn:ngm:class:model-training
-  - urn:ngm:class:permissionless-participation
-  - urn:ngm:class:reinforcement-learning
   - urn:ngm:class:compute-democratisation
-  - urn:ngm:class:collaborative-systems-modality
 dependsOn:
   - urn:ngm:class:py-torch
   - urn:ngm:class:nvidia-corporation-h-100
@@ -69,7 +64,6 @@ implements:
   - urn:ngm:class:int8-all-reduce
   - urn:ngm:class:locality-sensitive-hashing
   - urn:ngm:class:verifiable-inference
-  - urn:ngm:class:sharding
   - urn:ngm:class:sharding
 contrastsWith:
   - urn:ngm:class:centralised-training
@@ -91,10 +85,6 @@ uses:
   - urn:ngm:class:nvidia-corporation-h200
   - urn:ngm:class:qw-q-32-b
   - urn:ngm:class:distributed-computing
-  - urn:ngm:class:meta-llama-model-family
-  - urn:ngm:class:qwq-32b
-  - urn:ngm:class:distributed-computing
-  - urn:ngm:class:fineweb-edu-dataset
 supports:
   - urn:ngm:class:agentic-ai
   - urn:ngm:class:metagenomic-ai
@@ -107,22 +97,20 @@ supports:
 standardizedBy:
   - urn:ngm:class:apache-license-2-0
   - urn:ngm:class:fsdp
-  - urn:ngm:class:apache-license-2-0
   - urn:ngm:class:arxiv-preprint-standards
-  - urn:ngm:class:fsdp
 relatedTo:
   - urn:ngm:class:decentralised-science
   - urn:ngm:class:ai-adoption
-  - urn:ngm:class:ai-risks
+  - urn:ngm:class:ai-risk
   - urn:ngm:class:artificial-general-intelligence
   - urn:ngm:class:blockchain-network
   - urn:ngm:class:carbon-footprint-measurement
   - urn:ngm:class:carbon-neutral-blockchain
   - urn:ngm:class:cognitive-ai
   - urn:ngm:class:competition-in-ai
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:30:00Z"}
 ---
 
 # Prime Intellect
 
-Prime Intellect is an open-source decentralised AI research organisation and GPU compute marketplace founded by Vincent Weisser (CEO, formerly co-founder of VitaDAO and AI lead at Molecule biopharma) and Johannes Hagemann headquartered in San Francisco, operating on 4M total funding across three ...
+Prime Intellect is a San Francisco AI company and open research lab that began by showing that large language models can be trained over the public internet on independently owned GPUs, and has since broadened into a commercial platform for reinforcement-learning post-training, evaluation and inference. It publishes its models, training code and environments openly, including the INTELLECT series, and raised a $130 million Series A in July 2026.

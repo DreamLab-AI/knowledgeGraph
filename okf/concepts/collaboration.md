@@ -33,13 +33,12 @@ bridgesTo:
 uses:
   - urn:ngm:class:collaboration-platform
   - urn:ngm:class:groupware
-  - urn:ngm:class:conflict-free-replicated-data-type
+  - urn:ngm:class:crdt
   - urn:ngm:class:operational-transformation
 supports:
   - urn:ngm:class:organisational-learning
   - urn:ngm:class:team-formation
 standardizedBy:
-  - urn:ngm:class:ieee
   - urn:ngm:class:ieee
   - urn:ngm:class:world-wide-web-consortium
 relatedTo:

@@ -44,10 +44,6 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:astronomy",
-        "label": "Astronomy"
-      },
-      {
         "id": "urn:ngm:class:antenna-array",
         "label": "Antenna Array"
       },

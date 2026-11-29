@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Convolution is a mathematical operation that combines two functions by sliding one (the kernel or filter) over another (the input signal or image) and computing a weighted sum of overlapping values at each position, producing a third function that expresses how the shape of one modifies the other. In deep learning and signal processing it provides a translation-equivariant mechanism for local feature extraction with shared parameter weights. The discrete 2D form underpins convolutional neural networks; the continuous form via the Convolution Theorem connects to Fourier analysis and frequency-domain filtering.",
+  "definition": "Convolution is a mathematical operation that combines two functions by sliding one, the kernel or filter, across the other and summing the weighted overlap at each position to produce a third function. It is the defining operation of linear time-invariant systems in signal processing, and the building block of convolutional neural networks, where a small set of shared, learned weights is applied locally across an image, sequence, volume or graph.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:signal-processing",
@@ -290,6 +290,10 @@
     ],
     "enables": [
       {
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
+      },
+      {
         "id": "urn:ngm:class:depth-sensing",
         "label": "Depth Sensing"
       },
@@ -304,10 +308,6 @@
       {
         "id": "urn:ngm:class:spatial-audio",
         "label": "Spatial Audio"
-      },
-      {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
       },
       {
         "id": "urn:ngm:class:autonomous-system",
@@ -416,8 +416,8 @@
         "label": "Reconstruction"
       },
       {
-        "id": "urn:ngm:class:render-pipeline",
-        "label": "Render Pipeline"
+        "id": "urn:ngm:class:rendering-pipeline",
+        "label": "Rendering Pipeline"
       },
       {
         "id": "urn:ngm:class:speckle-filtering",
@@ -541,16 +541,16 @@
       "label": "AI Video"
     },
     {
-      "slug": "audio-signal-processing",
-      "label": "Audio Signal Processing"
+      "slug": "audio-processing",
+      "label": "Audio Processing"
     },
     {
       "slug": "feature-map",
       "label": "Feature Map"
     },
     {
-      "slug": "generative-adversarial-networks",
-      "label": "Generative Adversarial Networks"
+      "slug": "generative-adversarial-network",
+      "label": "Generative Adversarial Network"
     },
     {
       "slug": "u-net",
@@ -565,5 +565,222 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.ams.org/journals/mcom/1965-19-090/S0025-5718-1965-0178586-1/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://docs.pytorch.org/docs/stable/generated/torch.nn.Conv2d.html"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1704.05796"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1007/BF00344251"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://direct.mit.edu/neco/article/1/4/541/5515"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://ieeexplore.ieee.org/document/726791"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://papers.nips.cc/paper/4824-imagenet-classification-with-deep-convolutional-neural-networks"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1409.1556"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1512.03385"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1511.07122"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1704.04861"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1610.02357"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1611.05431"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1703.06211"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1602.07576"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1412.0767"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1705.07750"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1706.01307"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1609.03499"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1408.5882"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1609.02907"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1509.09308"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://docs.nvidia.com/cudnn/overview"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://docs.nvidia.com/deeplearning/cudnn/backend/v9.24.0/release-notes.html"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1905.11946"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2201.03545"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2301.00808"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2404.10518"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1802.02611"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1505.04597"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41592-020-01008-z"
+    },
+    {
+      "id": "32",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1511.06434"
+    },
+    {
+      "id": "33",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2006.11239"
+    },
+    {
+      "id": "34",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2112.10752"
+    },
+    {
+      "id": "35",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2403.03206"
+    },
+    {
+      "id": "36",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1709.01507"
+    },
+    {
+      "id": "37",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2010.11929"
+    },
+    {
+      "id": "38",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2111.11418"
+    },
+    {
+      "id": "39",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2302.10866"
+    },
+    {
+      "id": "40",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2312.00752"
+    },
+    {
+      "id": "41",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1811.12231"
+    },
+    {
+      "id": "42",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1412.6572"
+    },
+    {
+      "id": "43",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1810.03787"
+    }
+  ]
 }

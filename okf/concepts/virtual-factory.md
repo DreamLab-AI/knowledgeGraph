@@ -11,7 +11,7 @@ is-a:
   - urn:ngm:class:sc-platform-and-environment
   - urn:ngm:class:digital-twin
 requires:
-  - urn:ngm:class:digital-twin-technology
+  - urn:ngm:class:digital-twin
   - urn:ngm:class:simulation-engine
 enables:
   - urn:ngm:class:virtual-training

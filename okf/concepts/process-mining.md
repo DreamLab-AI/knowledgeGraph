@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Process Mining
 resource: urn:ngm:class:process-mining
-domain: ai
+domain: artificial-intelligence
 description: "Process mining is a family of data-driven techniques that reconstruct, analyse, and improve real business processes by extracting knowledge from event logs recorded in enterprise information systems. It encompasses process discovery, which infers a process model from observed event sequences; conformance checking, which compares the discovered behaviour against a reference model; and enhancement, "
 maturity: established
 quality: 0.62

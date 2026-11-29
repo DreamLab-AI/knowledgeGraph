@@ -4,7 +4,7 @@ type: Class
 title: Privacy Preserving Analytics
 resource: urn:ngm:class:privacy-preserving-analytics
 domain: artificial-intelligence
-description: Privacy Preserving Analytics (PPA) is a cross-disciplinary field at the intersection of cryptography, statistics, and data engineering concerned with enabling quantitative analysis of datasets containing sensitive personal or proprietary information without exposing the underlying individual-leve...
+description: Privacy preserving analytics is the body of techniques that let organisations compute statistics, train models or answer queries over sensitive personal or commercial data while limiting what anyone can learn about individual records. It combines formal privacy definitions such as differential privacy, distributed learning, cryptographic protocols for computing on hidden inputs, hardware isolation
 maturity: established
 quality: 0.52
 is-a:
@@ -24,13 +24,11 @@ hasPart:
   - urn:ngm:class:t-closeness
   - urn:ngm:class:differential-privacy
   - urn:ngm:class:federated-learning
-  - urn:ngm:class:secure-multi-party-computation
-  - urn:ngm:class:k-anonymity-in-datasets
-  - urn:ngm:class:privacy-budget-management
-  - urn:ngm:class:noise-mechanisms
+  - urn:ngm:class:multi-party-computation
+  - urn:ngm:class:synthetic-data-generation
 requires:
   - urn:ngm:class:cryptographic-primitive
-  - urn:ngm:class:data-governance-framework
+  - urn:ngm:class:data-governance
   - urn:ngm:class:sensitivity-analysis
   - urn:ngm:class:trusted-execution-environment
   - urn:ngm:class:cryptographic-primitive
@@ -56,7 +54,6 @@ implements:
   - urn:ngm:class:randomised-response
   - urn:ngm:class:secret-sharing
   - urn:ngm:class:fedavg-algorithm
-  - urn:ngm:class:encryption-scheme
 contrastsWith:
   - urn:ngm:class:raw-data-centralisation
   - urn:ngm:class:pseudonymisation
@@ -79,16 +76,11 @@ supports:
   - urn:ngm:class:statistics
   - urn:ngm:class:ai-governance
   - urn:ngm:class:healthcare-analytics
-  - urn:ngm:class:statistics
-  - urn:ngm:class:data-sharing
 standardizedBy:
   - urn:ngm:class:gdpr
   - urn:ngm:class:ietf
-  - urn:ngm:class:iso-iec-27701
+  - urn:ngm:class:iso-27701
   - urn:ngm:class:nist-privacy-framework
-  - urn:ngm:class:world-wide-web-consortium
-  - urn:ngm:class:gdpr
-  - urn:ngm:class:ietf
   - urn:ngm:class:world-wide-web-consortium
 relatedTo:
   - urn:ngm:class:algorithmic-fairness
@@ -96,9 +88,9 @@ relatedTo:
   - urn:ngm:class:data-minimisation
   - urn:ngm:class:explainable-ai
   - urn:ngm:class:federated-learning
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:59:51Z"}
 ---
 
 # Privacy Preserving Analytics
 
-Privacy Preserving Analytics (PPA) is a cross-disciplinary field at the intersection of cryptography, statistics, and data engineering concerned with enabling quantitative analysis of datasets containing sensitive personal or proprietary information without exposing the underlying individual-leve...
+Privacy preserving analytics is the body of techniques that let organisations compute statistics, train models or answer queries over sensitive personal or commercial data while limiting what anyone can learn about individual records. It combines formal privacy definitions such as differential privacy, distributed learning, cryptographic protocols for computing on hidden inputs, hardware isolation and synthetic data, and it is used where centralising or openly releasing raw data would be unlawful, unsafe or commercially unacceptable.

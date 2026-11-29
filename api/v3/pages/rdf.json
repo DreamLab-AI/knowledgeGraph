@@ -52,6 +52,10 @@
       {
         "id": "urn:ngm:class:namespace",
         "label": "Namespace"
+      },
+      {
+        "id": "urn:ngm:class:world-wide-web-consortium",
+        "label": "World Wide Web Consortium"
       }
     ],
     "enables": [
@@ -70,10 +74,6 @@
       {
         "id": "urn:ngm:class:federated-query",
         "label": "Federated Query"
-      },
-      {
-        "id": "urn:ngm:class:semantic-web",
-        "label": "Semantic Web"
       },
       {
         "id": "urn:ngm:class:ontological-reasoning",
@@ -127,10 +127,6 @@
       {
         "id": "urn:ngm:class:sparql",
         "label": "SPARQL"
-      },
-      {
-        "id": "urn:ngm:class:rdfs",
-        "label": "RDFS"
       }
     ],
     "supports": [
@@ -166,6 +162,10 @@
       {
         "id": "urn:ngm:class:provenance",
         "label": "Provenance"
+      },
+      {
+        "id": "urn:ngm:class:technical-standard",
+        "label": "Technical Standard"
       }
     ]
   },
@@ -381,7 +381,16 @@
       }
     ]
   },
-  "wikilinks": [],
+  "wikilinks": [
+    {
+      "slug": "w-3-c",
+      "label": "W3C"
+    },
+    {
+      "slug": "technical-standard",
+      "label": "Technical Standard"
+    }
+  ],
   "backlinks": [
     {
       "slug": "classification-rules",
@@ -396,24 +405,24 @@
       "label": "Domain Ontology"
     },
     {
+      "slug": "graph-database",
+      "label": "Graph Database"
+    },
+    {
       "slug": "json-ld",
       "label": "json-ld"
+    },
+    {
+      "slug": "knowledge-graph",
+      "label": "Knowledge Graph"
     },
     {
       "slug": "knowledge-graphing",
       "label": "Knowledge Graphing"
     },
     {
-      "slug": "knowledge-graphs",
-      "label": "Knowledge Graphs"
-    },
-    {
       "slug": "linked-data-platform",
       "label": "Linked Data Platform"
-    },
-    {
-      "slug": "metadata-management",
-      "label": "Metadata Management"
     },
     {
       "slug": "metadata-management",
@@ -436,12 +445,8 @@
       "label": "RDF Schema"
     },
     {
-      "slug": "rdf-store",
-      "label": "RDF Store"
-    },
-    {
-      "slug": "sparql-examples",
-      "label": "SPARQL EXAMPLES"
+      "slug": "sparql",
+      "label": "sparql"
     },
     {
       "slug": "solid-pod-storage",
@@ -450,6 +455,10 @@
     {
       "slug": "solid",
       "label": "Solid"
+    },
+    {
+      "slug": "triple-store",
+      "label": "Triple Store"
     }
   ],
   "reviewBinding": {

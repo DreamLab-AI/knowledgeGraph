@@ -4,7 +4,7 @@ type: Class
 title: Metaverse Ontology
 resource: urn:ngm:class:metaverse-ontology
 domain: metaverse
-description: "The Metaverse Ontology is a formal knowledge representation that classifies the entities, relationships, and properties constituting a metaverse ecosystem—including agents, scenes, digital assets, economies, governance structures, and communication protocols. It provides a shared semantic vocabulary enabling interoperability between platforms, AI systems, and toolchains operating within or around "
+description: "A metaverse ontology is a formal, machine-readable vocabulary that names the kinds of thing found in persistent, shared virtual environments (agents, scenes, objects, digital assets, economies, policies and the protocols that connect them) and defines how they relate. Its purpose is semantic interoperability: letting separate platforms, toolchains and AI agents exchange and reason over description"
 maturity: emerging
 quality: 0.7
 is-a:
@@ -38,7 +38,7 @@ uses:
   - urn:ngm:class:knowledge-graph
   - urn:ngm:class:json-data-interchange-format-ld
   - urn:ngm:class:ontology
-  - urn:ngm:class:nostr-protocol
+  - urn:ngm:class:nostr
   - urn:ngm:class:large-language-model
 supports:
   - urn:ngm:class:decentralised-identity
@@ -52,9 +52,9 @@ partOf:
 relatedTo:
   - urn:ngm:class:metaverse-ontology-schema
   - urn:ngm:class:universal-scene-description
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T01:00:00Z"}
 ---
 
 # Metaverse Ontology
 
-The Metaverse Ontology is a formal knowledge representation that classifies the entities, relationships, and properties constituting a metaverse ecosystem—including agents, scenes, digital assets, economies, governance structures, and communication protocols. It provides a shared semantic vocabulary enabling interoperability between platforms, AI systems, and toolchains operating within or around persistent immersive environments.
+A metaverse ontology is a formal, machine-readable vocabulary that names the kinds of thing found in persistent, shared virtual environments (agents, scenes, objects, digital assets, economies, policies and the protocols that connect them) and defines how they relate. Its purpose is semantic interoperability: letting separate platforms, toolchains and AI agents exchange and reason over descriptions of worlds without bespoke translation. It is a standards and knowledge-engineering artefact, not a single product.

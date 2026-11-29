@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Customer Service Automation (CSA) is the systematic application of artificial intelligence, rule-based logic, and workflow orchestration to resolve customer enquiries, execute transactions, and manage service interactions without requiring continuous human agent involvement. It integrates conversational AI, intent classification, sentiment analysis, and retrieval-augmented generation with CRM platforms, ticketing systems, and enterprise knowledge bases to deliver contextually accurate, personalised responses at scale. Modern CSA pipelines increasingly use large language models as the generation backbone, enabling coherent multi-turn dialogue capable of handling nuanced, composite, or cross-channel queries. Effectiveness is measured by containment rate, first-contact resolution, and customer satisfaction metrics, with human-in-the-loop escalation pathways ensuring quality and regulatory compliance.",
+  "definition": "Customer service automation is the use of software, increasingly generative AI, to answer customer enquiries and carry out service transactions without a human agent handling each contact. It combines language understanding, dialogue control, knowledge retrieval and links to back-end systems such as billing and order management, with escalation to people when a case is complex, sensitive or contested. Its success is judged by resolution, customer satisfaction and cost, and it is constrained by consumer, data-protection and AI regulation.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-application",
@@ -178,10 +178,6 @@
         "label": "Human Agent Assistance"
       },
       {
-        "id": "urn:ngm:class:automation",
-        "label": "Rule-Based Automation"
-      },
-      {
         "id": "urn:ngm:class:static-faq-system",
         "label": "Static FAQ System"
       }
@@ -234,8 +230,8 @@
         "label": "Active Learning"
       },
       {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       },
       {
         "id": "urn:ngm:class:text-to-speech",
@@ -260,7 +256,7 @@
         "label": "Robotic Process Automation"
       },
       {
-        "id": "urn:ngm:class:customer-relationship-management",
+        "id": "urn:ngm:class:crm",
         "label": "Customer Relationship Management"
       },
       {
@@ -299,10 +295,6 @@
       {
         "id": "urn:ngm:class:workflow-automation",
         "label": "Workflow Automation"
-      },
-      {
-        "id": "urn:ngm:class:ai-agent",
-        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:customer-support-automation",
@@ -429,6 +421,10 @@
     ],
     "requires": [
       {
+        "id": "urn:ngm:class:alignment-techniques",
+        "label": "Alignment Techniques"
+      },
+      {
         "id": "urn:ngm:class:context-management",
         "label": "Context Management"
       },
@@ -453,12 +449,8 @@
         "label": "Training Data"
       },
       {
-        "id": "urn:ngm:class:context-window",
-        "label": "Context Window"
-      },
-      {
-        "id": "urn:ngm:class:foundation-model",
-        "label": "Foundation Model"
+        "id": "urn:ngm:class:action-space",
+        "label": "Action Space"
       }
     ],
     "enables": [
@@ -487,12 +479,12 @@
         "label": "Virtual Assistant"
       },
       {
-        "id": "urn:ngm:class:automated-planning",
-        "label": "Automated Planning"
+        "id": "urn:ngm:class:adaptive-behaviour",
+        "label": "Adaptive Behavior"
       },
       {
-        "id": "urn:ngm:class:autonomous-decision-making",
-        "label": "Autonomous Decision Making"
+        "id": "urn:ngm:class:automated-planning",
+        "label": "Automated Planning"
       }
     ],
     "dependsOn": [
@@ -551,16 +543,16 @@
         "label": "Response Generation"
       },
       {
+        "id": "urn:ngm:class:active-learning",
+        "label": "Active Learning"
+      },
+      {
+        "id": "urn:ngm:class:autonomous-behavior",
+        "label": "Autonomous Behavior"
+      },
+      {
         "id": "urn:ngm:class:belief-desire-intention",
         "label": "Belief-Desire-Intention"
-      },
-      {
-        "id": "urn:ngm:class:plan-and-execute",
-        "label": "Plan and Execute"
-      },
-      {
-        "id": "urn:ngm:class:re-act-pattern",
-        "label": "ReAct Pattern"
       }
     ],
     "contrastsWith": [
@@ -593,8 +585,8 @@
         "label": "Robotic Process Automation"
       },
       {
-        "id": "urn:ngm:class:autonomous-agent",
-        "label": "Autonomous Agent"
+        "id": "urn:ngm:class:single-agent-system",
+        "label": "Single-Agent System"
       }
     ],
     "bridgesTo": [
@@ -611,24 +603,24 @@
         "label": "Spatial Computing"
       },
       {
-        "id": "urn:ngm:class:computer-use",
-        "label": "Computer Use"
+        "id": "urn:ngm:class:agentic-internet",
+        "label": "Agentic Internet"
       },
       {
-        "id": "urn:ngm:class:decentralised-autonomous-organisation",
-        "label": "Decentralised Autonomous Organisations"
+        "id": "urn:ngm:class:algorithmic-trading",
+        "label": "Algorithmic Trading"
       },
       {
-        "id": "urn:ngm:class:robotic-process-automation",
-        "label": "Robotic Process Automation"
+        "id": "urn:ngm:class:autonomous-economic-agent",
+        "label": "Autonomous Economic Agent"
       },
       {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
+        "id": "urn:ngm:class:bitcoin-proof-of-work-protocol",
+        "label": "Bitcoin Proof-of-Work Protocol"
       },
       {
-        "id": "urn:ngm:class:scientific-discovery",
-        "label": "Scientific Discovery"
+        "id": "urn:ngm:class:bitcoin-trading-bot",
+        "label": "Bitcoin Trading Bot"
       }
     ],
     "uses": [
@@ -639,10 +631,6 @@
       {
         "id": "urn:ngm:class:attention-mechanism",
         "label": "Attention Mechanism"
-      },
-      {
-        "id": "urn:ngm:class:automatic-speech-recognition",
-        "label": "Automatic Speech Recognition"
       },
       {
         "id": "urn:ngm:class:embedding",
@@ -663,6 +651,10 @@
       {
         "id": "urn:ngm:class:agent-communication-protocol",
         "label": "Agent Communication Protocol"
+      },
+      {
+        "id": "urn:ngm:class:chain-of-thought",
+        "label": "Chain of Thought"
       }
     ],
     "supports": [
@@ -729,8 +721,8 @@
         "label": "Model Context Protocol"
       },
       {
-        "id": "urn:ngm:class:bpmn",
-        "label": "BPMN"
+        "id": "urn:ngm:class:agent2-agent-protocol",
+        "label": "Agent2Agent Protocol"
       }
     ],
     "partOf": [
@@ -876,8 +868,8 @@
       "label": "Natural Language Understanding"
     },
     {
-      "slug": "speech-recognition",
-      "label": "Speech Recognition"
+      "slug": "automatic-speech-recognition",
+      "label": "Automatic Speech Recognition"
     },
     {
       "slug": "text-to-speech",
@@ -926,20 +918,20 @@
   ],
   "backlinks": [
     {
-      "slug": "agentic-internet",
-      "label": "Agentic Internet"
+      "slug": "agent",
+      "label": "Agent"
     },
     {
-      "slug": "agents",
-      "label": "Agents"
+      "slug": "agentic-internet",
+      "label": "Agentic Internet"
     },
     {
       "slug": "call-centres",
       "label": "Call Centres"
     },
     {
-      "slug": "chatbots",
-      "label": "Chatbots"
+      "slug": "chatbot",
+      "label": "Chatbot"
     },
     {
       "slug": "computer-use-and-browser-agents",
@@ -966,5 +958,172 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/JPROC.2012.2225812"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2005.11401"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/365153.365168"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/H90-1021/"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1712.05181"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1706.03762"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1810.04805"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1810.00278"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2004.06871"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2005.14165"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2406.12045"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2611.07203"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.customerexperiencedive.com/news/klarna-reinvests-human-talent-customer-service-AI-chatbot/747586/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.reuters.com/business/swedens-klarna-shifts-ai-focus-cost-cuts-growth-2025-09-10/"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.reuters.com/business/business-leaders-agree-ai-is-future-they-just-wish-it-worked-right-now-2025-12-16/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.gartner.com/en/newsroom/press-releases/2026-02-18-gartner-survey-finds-ninety-one-percent-of-customer-service-leaders-under-pressure-to-implement-ai-in-2026"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.gartner.com/en/newsroom/press-releases/2026-08-26-gartner-survey-finds-ai-spending-by-customer-service-leaders-has-surged-by-38-percent-despite-overall-service-and-support-function-budgets-rising-by-just-2-percent"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://emt.gartnerweb.com/ngw/globalassets/en/customer-service-support/documents/trends/the-current-state-of-agentic-ai-in-customer-service.pdf"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.gartner.com/en/newsroom/press-releases/2026-11-04-gartner-survey-reveals-just-4-percent-of-customer-service-leaders-have-achieved-the-expected-roi-of-their-ai-initiatives"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.gartner.com/en/newsroom/press-releases/2026-11-05-gartner-survey-finds-21-percent-of-service-and-support-leaders-have-reduced-human-agent-headcount-because-of-ai"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.gartner.com/en/newsroom/press-releases/2026-07-08-gartner-survey-finds-customers-are-three-times-more-likely-to-use-third-party-genai-than-company-provided-chatbots-for-customer-service"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://www.gartner.com/en/newsroom/press-releases/2026-08-04-gartner-survey-finds-87-percent-of-customers-say-companies-using-genai-for-customer-service-must-provide-access-to-a-human-agent0"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://investor.servicenow.com/news/news-details/2025/ServiceNow-completes-acquisition-of-Moveworks/"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://www.middletemple.org.uk/sites/default/files/civicrm/persist/contribute/files/2024bccrt149.pdf"
+    },
+    {
+      "id": "25",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act"
+    },
+    {
+      "id": "26",
+      "rel": "standard",
+      "resource": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/eu-ai-act-implementation-timeline"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://www.goodwinlaw.com/en/insights/publications/2026/08/alerts-technology-dpc-eu-ai-act-transparency-obligations-now-in-force"
+    },
+    {
+      "id": "28",
+      "rel": "standard",
+      "resource": "https://www.gov.uk/guidance/data-use-and-access-act-2025-data-protection-and-privacy-changes"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://www.kennedyslaw.com/en/thought-leadership/article/recent-uk-legal-and-regulatory-developments-on-ai-and-automated-decision-making"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/automated-decision-making/"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://www.fca.org.uk/firms/innovation/ai-approach"
+    },
+    {
+      "id": "32",
+      "rel": "reference",
+      "resource": "https://www.fca.org.uk/news/press-releases/mills-review-consider-how-ai-will-reshape-retail-financial-services"
+    },
+    {
+      "id": "33",
+      "rel": "reference",
+      "resource": "https://www.gartner.com/en/newsroom/press-releases/2025-03-05-gartner-predicts-agentic-ai-will-autonomously-resolve-80-percent-of-common-customer-service-issues-without-human-intervention-by-20290"
+    }
+  ]
 }

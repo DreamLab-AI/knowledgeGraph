@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Network Infrastructure is the integrated ensemble of physical hardware, logical software layers, and communication protocols that enable data transmission, interconnection, and service delivery across computing environments. It encompasses wired and wireless transmission media, routing and switching equipment, software-defined networking (SDN) control planes, and edge computing nodes that collectively form the backbone of digital communication. Modern network infrastructure is characterised by convergence across 5G/6G mobile networks, fibre optic backbones, satellite constellations, and multi-access edge computing (MEC) to deliver low-latency, high-throughput connectivity. It underpins virtually all digital services \u2014 from cloud computing and AI inference to immersive spatial experiences, autonomous systems, and distributed enterprise collaboration.",
+  "definition": "Network infrastructure is the combined physical equipment, software control systems and protocols that carry data between computing systems. It covers transmission media such as optical fibre, radio and satellite links, routers and switches, programmable control planes, name and traffic-distribution services, and the security and management layers around them. Every cloud, mobile and data-centre service depends on it, and its bandwidth, latency, reliability and security set the limits of what those services can do.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:infra-network-and-comms",
@@ -46,6 +46,18 @@
       {
         "id": "urn:ngm:class:network-protocol",
         "label": "Network Protocol"
+      },
+      {
+        "id": "urn:ngm:class:network-function-virtualization",
+        "label": "Network Function Virtualisation"
+      },
+      {
+        "id": "urn:ngm:class:load-balancer",
+        "label": "Load Balancer"
+      },
+      {
+        "id": "urn:ngm:class:dns",
+        "label": "DNS"
       }
     ],
     "requires": [
@@ -60,6 +72,14 @@
       {
         "id": "urn:ngm:class:identity-and-access-management",
         "label": "Identity and Access Management"
+      },
+      {
+        "id": "urn:ngm:class:quality-of-service",
+        "label": "Quality Of Service"
+      },
+      {
+        "id": "urn:ngm:class:traffic-engineering",
+        "label": "Traffic Engineering"
       }
     ],
     "enables": [
@@ -68,8 +88,8 @@
         "label": "Cloud Computing"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:real-time-communication",
@@ -78,6 +98,14 @@
       {
         "id": "urn:ngm:class:internet-of-things",
         "label": "Internet of Things"
+      },
+      {
+        "id": "urn:ngm:class:metaverse-infrastructure",
+        "label": "Metaverse Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:federated-learning",
+        "label": "Federated Learning"
       }
     ],
     "dependsOn": [
@@ -88,6 +116,22 @@
       {
         "id": "urn:ngm:class:power-infrastructure",
         "label": "Power Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:latency",
+        "label": "Latency"
+      },
+      {
+        "id": "urn:ngm:class:bandwidth-adaptation",
+        "label": "Bandwidth Adaptation"
+      },
+      {
+        "id": "urn:ngm:class:network-protocol",
+        "label": "Network Protocol"
+      },
+      {
+        "id": "urn:ngm:class:optical-fibre",
+        "label": "Optical Fibre"
       }
     ],
     "implements": [],
@@ -95,6 +139,14 @@
       {
         "id": "urn:ngm:class:overlay-network",
         "label": "Overlay Network"
+      },
+      {
+        "id": "urn:ngm:class:compute-infrastructure",
+        "label": "Compute Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:storage-infrastructure",
+        "label": "Storage Infrastructure"
       }
     ],
     "bridgesTo": [
@@ -105,6 +157,14 @@
       {
         "id": "urn:ngm:class:blockchain-network",
         "label": "Blockchain Network"
+      },
+      {
+        "id": "urn:ngm:class:decentralised-network",
+        "label": "Decentralised Network"
+      },
+      {
+        "id": "urn:ngm:class:inference-infrastructure",
+        "label": "AI Inference Infrastructure"
       }
     ],
     "uses": [],
@@ -122,8 +182,8 @@
         "label": "Autonomous Systems"
       },
       {
-        "id": "urn:ngm:class:autonomous-system",
-        "label": "Autonomous Systems"
+        "id": "urn:ngm:class:internet-of-things",
+        "label": "Internet of Things"
       }
     ],
     "standardizedBy": [
@@ -138,10 +198,6 @@
       {
         "id": "urn:ngm:class:3-gpp",
         "label": "3GPP"
-      },
-      {
-        "id": "urn:ngm:class:ieee-802-x",
-        "label": "IEEE 802 Standards"
       }
     ],
     "partOf": [
@@ -162,6 +218,10 @@
       {
         "id": "urn:ngm:class:quality-of-service",
         "label": "Quality Of Service"
+      },
+      {
+        "id": "urn:ngm:class:5-g-network",
+        "label": "5G Networks"
       }
     ]
   },
@@ -218,8 +278,8 @@
         "label": "Cloud Computing"
       },
       {
-        "id": "urn:ngm:class:data-storage",
-        "label": "Data Storage"
+        "id": "urn:ngm:class:containerisation",
+        "label": "Containerisation"
       }
     ],
     "requires": [
@@ -262,6 +322,10 @@
         "label": "Distributed Collaboration"
       },
       {
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
+      },
+      {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
       },
@@ -270,16 +334,12 @@
         "label": "Spatial Computing"
       },
       {
+        "id": "urn:ngm:class:technology-ecosystem",
+        "label": "Technology Ecosystem"
+      },
+      {
         "id": "urn:ngm:class:autonomous-system",
         "label": "Autonomous System"
-      },
-      {
-        "id": "urn:ngm:class:decision-support",
-        "label": "Decision Support"
-      },
-      {
-        "id": "urn:ngm:class:intelligent-automation",
-        "label": "Intelligent Automation"
       }
     ],
     "contrastsWith": [
@@ -314,6 +374,12 @@
         "label": "Telecollaboration"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:fault-tolerance",
@@ -334,8 +400,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -360,16 +426,16 @@
         "label": "Edge Computing"
       },
       {
-        "id": "urn:ngm:class:microservices",
-        "label": "Microservices"
+        "id": "urn:ngm:class:infra-computing-and-cloud",
+        "label": "Computing and Cloud"
       },
       {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
+        "id": "urn:ngm:class:infrastructure-as-code",
+        "label": "Infrastructure as Code"
       },
       {
-        "id": "urn:ngm:class:ai-technique",
-        "label": "AI Technique"
+        "id": "urn:ngm:class:kubernetes",
+        "label": "Kubernetes"
       }
     ]
   },
@@ -400,12 +466,12 @@
       "label": "Compute Layer"
     },
     {
-      "slug": "content-delivery-network-cdn",
-      "label": "Content Delivery Network (CDN)"
+      "slug": "content-delivery-network",
+      "label": "content delivery network"
     },
     {
-      "slug": "context-awareness-system",
-      "label": "Context Awareness System"
+      "slug": "context-awareness",
+      "label": "Context Awareness"
     },
     {
       "slug": "data-replication",
@@ -428,12 +494,8 @@
       "label": "Distributed Architecture"
     },
     {
-      "slug": "distributed-ledger-technology-dlt",
-      "label": "Distributed Ledger Technology (DLT)"
-    },
-    {
-      "slug": "etsi-domain-infrastructure",
-      "label": "ETSI_Domain_Infrastructure"
+      "slug": "distributed-ledger",
+      "label": "Distributed Ledger"
     },
     {
       "slug": "etsi-domain-infrastructure",
@@ -518,11 +580,72 @@
     {
       "slug": "virtual-production-volume",
       "label": "Virtual Production Volume"
+    },
+    {
+      "slug": "wide-area-network",
+      "label": "Wide Area Network"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://ieeexplore.ieee.org/abstract/document/11314616"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://www.3gpp.org/specifications-technologies/releases/release-19"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.3gpp.org/ftp/information/Highlights/3GPP_Highlights_Issue_11_WEB.pdf"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://www.nist.gov/news-events/news/2024/08/announcing-approval-three-federal-information-processing-standards-fips"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://ultraethernet.org/wp-content/uploads/sites/20/2025/06/UE-Specification-6.11.25.pdf"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.linuxfoundation.org/press/uec-launches-spec-1.0"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://ultraethernet.org/specification-history/"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://www.ieee802.org/email/stds-802-lmsc/msg01281.html"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.semiconductor-today.com/news_items/2025/sep/oif-260925.shtml"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://investor.nvidia.com/news/press-release-details/2025/NVIDIA-Announces-Spectrum-X-Photonics-Co-Packaged-Optics-Networking-Switches-to-Scale-AI-Factories-to-Millions-of-GPUs/default.aspx"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://www.3gpp.org/specifications-technologies/releases/release-21"
+    }
+  ]
 }

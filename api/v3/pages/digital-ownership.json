@@ -28,8 +28,8 @@
   "relationships": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:non-fungible-token",
-        "label": "Non-Fungible Token"
+        "id": "urn:ngm:class:nft",
+        "label": "NFT"
       },
       {
         "id": "urn:ngm:class:ownership-record",
@@ -46,8 +46,8 @@
         "label": "Digital Wallet"
       },
       {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       },
       {
         "id": "urn:ngm:class:cryptographic-key-management",
@@ -127,8 +127,8 @@
     "uses": [],
     "supports": [
       {
-        "id": "urn:ngm:class:tokenised-real-world-assets",
-        "label": "Tokenised Real World Assets"
+        "id": "urn:ngm:class:real-world-asset",
+        "label": "Real World Asset"
       },
       {
         "id": "urn:ngm:class:digital-rights-management",
@@ -225,10 +225,6 @@
         "label": "Legal Framework"
       },
       {
-        "id": "urn:ngm:class:smart-contract",
-        "label": "Smart Contract"
-      },
-      {
         "id": "urn:ngm:class:enforcement-mechanism",
         "label": "Enforcement Mechanism"
       },
@@ -247,6 +243,10 @@
       {
         "id": "urn:ngm:class:hardware",
         "label": "Hardware"
+      },
+      {
+        "id": "urn:ngm:class:operating-system",
+        "label": "Operating System"
       }
     ],
     "enables": [
@@ -369,6 +369,10 @@
       {
         "id": "urn:ngm:class:tokenization",
         "label": "Tokenization"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -399,8 +403,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -409,8 +413,8 @@
         "label": "Data Sovereignty"
       },
       {
-        "id": "urn:ngm:class:intellectual-property-rights-framework",
-        "label": "Intellectual Property Rights Framework"
+        "id": "urn:ngm:class:intellectual-property-rights",
+        "label": "Intellectual Property Rights"
       },
       {
         "id": "urn:ngm:class:land-registry",
@@ -502,12 +506,12 @@
       "label": "Metaverse"
     },
     {
-      "slug": "nft-minting",
-      "label": "NFT Minting"
+      "slug": "nft",
+      "label": "nft"
     },
     {
-      "slug": "non-fungible-token-nft",
-      "label": "Non-Fungible Token (NFT)"
+      "slug": "nft-minting",
+      "label": "NFT Minting"
     },
     {
       "slug": "virtual-asset",

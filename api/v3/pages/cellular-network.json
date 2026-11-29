@@ -60,8 +60,8 @@
         "label": "Wireless Connectivity"
       },
       {
-        "id": "urn:ngm:class:mesh-networking",
-        "label": "Mesh Networking"
+        "id": "urn:ngm:class:mesh-network",
+        "label": "Mesh Network"
       }
     ],
     "bridgesTo": [],
@@ -81,8 +81,8 @@
         "label": "Mobile Device"
       },
       {
-        "id": "urn:ngm:class:low-latency-networking",
-        "label": "Low-Latency Networking"
+        "id": "urn:ngm:class:low-latency-network",
+        "label": "Low-Latency Network"
       }
     ],
     "standardizedBy": [],
@@ -98,8 +98,8 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:networking-infrastructure",
-        "label": "Networking Infrastructure"
+        "id": "urn:ngm:class:network-infrastructure",
+        "label": "Network Infrastructure"
       }
     ]
   },
@@ -229,8 +229,8 @@
         "label": "Distributed Collaboration"
       },
       {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
       }
     ],
     "dependsOn": [
@@ -287,6 +287,12 @@
         "label": "Telecollaboration"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:cloud-computing",
@@ -297,8 +303,8 @@
         "label": "Content Delivery Network"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:latency-management-protocol",
@@ -335,8 +341,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -369,8 +375,8 @@
         "label": "Edge Computing"
       },
       {
-        "id": "urn:ngm:class:microservices",
-        "label": "Microservices"
+        "id": "urn:ngm:class:infra-computing-and-cloud",
+        "label": "Computing and Cloud"
       }
     ]
   },

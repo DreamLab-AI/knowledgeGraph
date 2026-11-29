@@ -38,10 +38,6 @@
       {
         "id": "urn:ngm:class:data-property",
         "label": "Data Property"
-      },
-      {
-        "id": "urn:ngm:class:owl-class-hierarchy",
-        "label": "Class Hierarchy"
       }
     ],
     "requires": [
@@ -114,19 +110,11 @@
       {
         "id": "urn:ngm:class:sparql",
         "label": "SPARQL"
-      },
-      {
-        "id": "urn:ngm:class:description-logic",
-        "label": "Description Logics"
       }
     ],
     "supports": [],
     "standardizedBy": [],
     "partOf": [
-      {
-        "id": "urn:ngm:class:semantic-web",
-        "label": "Semantic Web"
-      },
       {
         "id": "urn:ngm:class:semantic-web",
         "label": "Semantic Web"
@@ -136,10 +124,6 @@
       {
         "id": "urn:ngm:class:linked-data",
         "label": "Linked Data"
-      },
-      {
-        "id": "urn:ngm:class:knowledge-representation",
-        "label": "Knowledge Representation"
       },
       {
         "id": "urn:ngm:class:upper-ontology",
@@ -406,12 +390,20 @@
       "label": "Domain Ontology"
     },
     {
+      "slug": "etsi-isg-eni",
+      "label": "ETSI ISG ENI"
+    },
+    {
       "slug": "fipa-acl",
       "label": "FIPA ACL"
     },
     {
       "slug": "graph-database",
       "label": "Graph Database"
+    },
+    {
+      "slug": "imagenet",
+      "label": "ImageNet"
     },
     {
       "slug": "knowledge-graph",
@@ -422,8 +414,16 @@
       "label": "Knowledge Graphing"
     },
     {
+      "slug": "knowledge-grounding",
+      "label": "Knowledge Grounding"
+    },
+    {
       "slug": "knowledge-representation",
       "label": "Knowledge Representation"
+    },
+    {
+      "slug": "linguistics",
+      "label": "Linguistics"
     },
     {
       "slug": "metadata-management",
@@ -432,6 +432,10 @@
     {
       "slug": "metadata-standard",
       "label": "Metadata Standard"
+    },
+    {
+      "slug": "multi-label-classification",
+      "label": "Multi-Label Classification"
     },
     {
       "slug": "owl-2-web-ontology-language",
@@ -460,6 +464,10 @@
     {
       "slug": "terminology-playbook",
       "label": "Terminology Playbook"
+    },
+    {
+      "slug": "word-sense-disambiguation",
+      "label": "Word Sense Disambiguation"
     }
   ],
   "reviewBinding": {

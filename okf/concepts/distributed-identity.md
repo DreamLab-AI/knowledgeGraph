@@ -4,7 +4,7 @@ type: Class
 title: Distributed Identity
 resource: urn:ngm:class:distributed-identity
 domain: blockchain
-description: Distributed Identity (used interchangeably with decentralised identity and self-sovereign identity / SSI) is the architectural paradigm in which natural persons, legal entities, devices and digital objects own and present cryptographically-verifiable identifiers and attribute claims without depen...
+description: "Distributed identity is an architecture for digital identity in which people, organisations and devices hold their own cryptographic identifiers and attestations, and present them directly to relying parties instead of authenticating through a central or federated identity provider. It is built from decentralised identifiers, verifiable credentials and wallets, and is governed by trust frameworks "
 maturity: established
 quality: 0.52
 is-a:
@@ -12,7 +12,7 @@ is-a:
   - urn:ngm:class:digital-identity
   - urn:ngm:class:decentralised-web
   - urn:ngm:class:identity-management
-  - urn:ngm:class:privacy-preserving-technology
+  - urn:ngm:class:privacy-preserving
 hasPart:
   - urn:ngm:class:credential-schema
   - urn:ngm:class:did-document
@@ -23,7 +23,6 @@ hasPart:
   - urn:ngm:class:trust-framework
   - urn:ngm:class:verifiable-credentials
   - urn:ngm:class:verifiable-data-registry
-  - urn:ngm:class:selective-disclosure
   - urn:ngm:class:holder-issuer-verifier-triangle
 requires:
   - urn:ngm:class:wallet
@@ -33,8 +32,6 @@ requires:
   - urn:ngm:class:hash-function
   - urn:ngm:class:public-key-cryptography
   - urn:ngm:class:trust-framework
-  - urn:ngm:class:wallet
-  - urn:ngm:class:identity-resolution
 enables:
   - urn:ngm:class:privacy-preserving-authentication
   - urn:ngm:class:pseudonymity
@@ -56,17 +53,15 @@ dependsOn:
   - urn:ngm:class:decentralized-identity-foundation
 implements:
   - urn:ngm:class:anon-creds
-  - urn:ngm:class:bbs-signatures
+  - urn:ngm:class:bbs-signature
   - urn:ngm:class:didcomm
   - urn:ngm:class:iso-iec-18013-5-m-dl
   - urn:ngm:class:open-id4-vci
   - urn:ngm:class:open-id4-vp
   - urn:ngm:class:sd-jwt-vc
   - urn:ngm:class:siopv2
-  - urn:ngm:class:w3-c-did-specification
+  - urn:ngm:class:w3-c-did
   - urn:ngm:class:w-3-c-verifiable-credentials-data-model
-  - urn:ngm:class:bbs-signatures
-  - urn:ngm:class:iso-iec-18013-5-m-dl
 contrastsWith:
   - urn:ngm:class:centralized-identity-provider
   - urn:ngm:class:federated-identity
@@ -77,7 +72,7 @@ contrastsWith:
   - urn:ngm:class:social-login
 bridgesTo:
   - urn:ngm:class:decentralised-web
-  - urn:ngm:class:privacy-preserving-technology
+  - urn:ngm:class:privacy-preserving
 uses:
   - urn:ngm:class:cbor
   - urn:ngm:class:cryptographic-accumulator
@@ -90,7 +85,7 @@ supports:
   - urn:ngm:class:age-verification
   - urn:ngm:class:educational-credentials
   - urn:ngm:class:financial-inclusion
-  - urn:ngm:class:kyc-aml
+  - urn:ngm:class:aml-kyc-compliance
   - urn:ngm:class:supply-chain-transparency
   - urn:ngm:class:healthcare-records
   - urn:ngm:class:travel-documents
@@ -114,9 +109,9 @@ relatedTo:
   - urn:ngm:class:decentralised-autonomous-organisation
   - urn:ngm:class:web3
   - urn:ngm:class:keybase
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:00:00Z"}
 ---
 
 # Distributed Identity
 
-Distributed Identity (used interchangeably with decentralised identity and self-sovereign identity / SSI) is the architectural paradigm in which natural persons, legal entities, devices and digital objects own and present cryptographically-verifiable identifiers and attribute claims without depen...
+Distributed identity is an architecture for digital identity in which people, organisations and devices hold their own cryptographic identifiers and attestations, and present them directly to relying parties instead of authenticating through a central or federated identity provider. It is built from decentralised identifiers, verifiable credentials and wallets, and is governed by trust frameworks that say which issuers are accepted. It is closely related to self-sovereign identity, and in practice most deployments are hybrids with strong state issuance.

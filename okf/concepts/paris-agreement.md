@@ -22,7 +22,6 @@ enables:
   - urn:ngm:class:carbon-credits
   - urn:ngm:class:net-zero-targets
   - urn:ngm:class:carbon-offsetting
-  - urn:ngm:class:net-zero-targets
 implements:
   - urn:ngm:class:sustainability
   - urn:ngm:class:climate-governance

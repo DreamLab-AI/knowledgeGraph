@@ -5,7 +5,7 @@ title: M-Bridge
 resource: urn:ngm:class:m-bridge
 domain: blockchain
 description: mBridge (Project mBridge) is a multi-central-bank digital currency platform built on distributed ledger technology to enable real-time, cross-border, multi-currency payments and foreign-exchange settlement. Developed by the BIS Innovation Hub with central banks including those of China, Hong Kong, Thailand, and the UAE, it lets participating institutions transact wholesale CBDCs on a shared ledger
-maturity: experimental
+maturity: emerging
 quality: 0.72
 is-a:
   - urn:ngm:class:cross-chain-bridge

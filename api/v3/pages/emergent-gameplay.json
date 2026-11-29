@@ -4,18 +4,18 @@
   "slug": "emergent-gameplay",
   "public": true,
   "classIri": "urn:ngm:class:emergent-gameplay",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Emergent Gameplay refers to complex, often unanticipated play behaviours, strategies, and narratives that arise spontaneously from the interaction of relatively simple, well-defined game rules, systems, and player agency, rather than being explicitly scripted or designed by the game's creators. It occurs when the combinatorial space of game mechanics, physics simulations, AI agent behaviours, and player decisions produces outcomes that exceed the designers' explicit intentions, creating novel experiences from the bottom up. Emergent gameplay is a hallmark of open-world, sandbox, and simulation genres, and is increasingly studied in the context of AI game agents and procedural content generation.",
+  "definition": "Emergent gameplay is play behaviour, strategy or narrative that arises from the interaction of a game's rules, systems and players without having been explicitly scripted or anticipated by its designers. It is produced when a modest set of well-defined mechanics combines in a large space of possible states, and it is both a design goal of systemic and sandbox games and a research setting for studying adaptive, open-ended artificial agents.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:game-mechanics",
@@ -104,8 +104,8 @@
         "label": "Player Engagement"
       },
       {
-        "id": "urn:ngm:class:procedural-content-generation",
-        "label": "Procedural Content Generation"
+        "id": "urn:ngm:class:procedural-generation",
+        "label": "Procedural Generation"
       },
       {
         "id": "urn:ngm:class:open-world",
@@ -206,8 +206,8 @@
         "label": "Agent-Based Modelling"
       },
       {
-        "id": "urn:ngm:class:procedural-content-generation",
-        "label": "Procedural Content Generation"
+        "id": "urn:ngm:class:procedural-generation",
+        "label": "Procedural Generation"
       },
       {
         "id": "urn:ngm:class:state-machine",
@@ -265,16 +265,8 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:procedural-content-generation",
-        "label": "Procedural Content Generation"
-      },
-      {
         "id": "urn:ngm:class:procedural-generation",
         "label": "Procedural Generation"
-      },
-      {
-        "id": "urn:ngm:class:simulation",
-        "label": "Simulation"
       },
       {
         "id": "urn:ngm:class:open-world",
@@ -285,16 +277,8 @@
         "label": "AI Game Agent"
       },
       {
-        "id": "urn:ngm:class:complex-adaptive-systems",
-        "label": "Complex Adaptive Systems"
-      },
-      {
         "id": "urn:ngm:class:player-agency",
         "label": "Player Agency"
-      },
-      {
-        "id": "urn:ngm:class:systems-theory",
-        "label": "Systems Theory"
       },
       {
         "id": "urn:ngm:class:game-theory",
@@ -342,9 +326,9 @@
       "slug": "digital-twin"
     },
     {
-      "id": "urn:ngm:class:dynamical-systems-theory",
-      "label": "Dynamical Systems Theory",
-      "slug": "dynamical-systems-theory"
+      "id": "urn:ngm:class:dynamical-systems",
+      "label": "Dynamical Systems",
+      "slug": "dynamical-systems"
     },
     {
       "id": "urn:ngm:class:sc-interaction",
@@ -362,11 +346,6 @@
       "slug": "ai-research-area"
     },
     {
-      "id": "urn:ngm:class:applied-mathematics",
-      "label": "Applied Mathematics",
-      "slug": "applied-mathematics"
-    },
-    {
       "id": "urn:ngm:class:computer-science",
       "label": "Computer Science",
       "slug": "computer-science"
@@ -377,9 +356,9 @@
       "slug": "infra-software-engineering"
     },
     {
-      "id": "urn:ngm:class:mathematical-physics",
-      "label": "Mathematical Physics",
-      "slug": "mathematical-physics"
+      "id": "urn:ngm:class:mathematical-model",
+      "label": "Mathematical Model",
+      "slug": "mathematical-model"
     },
     {
       "id": "urn:ngm:class:sc-platform-and-environment",
@@ -412,24 +391,14 @@
       "slug": "infrastructure"
     },
     {
-      "id": "urn:ngm:class:mathematical-science",
-      "label": "Mathematical Science",
-      "slug": "mathematical-science"
-    },
-    {
-      "id": "urn:ngm:class:machine-learning",
-      "label": "Machine Learning",
-      "slug": "machine-learning"
+      "id": "urn:ngm:class:model",
+      "label": "Model",
+      "slug": "model"
     },
     {
       "id": "urn:ngm:class:ai-technique",
       "label": "AI Technique",
       "slug": "ai-technique"
-    },
-    {
-      "id": "urn:ngm:class:artificial-intelligence-core",
-      "label": "Artificial Intelligence Core",
-      "slug": "artificial-intelligence-core"
     }
   ],
   "inheritedRelations": {
@@ -485,8 +454,8 @@
         "label": "Systems Theory"
       },
       {
-        "id": "urn:ngm:class:computational-model",
-        "label": "Computational Model"
+        "id": "urn:ngm:class:computational-modelling",
+        "label": "Computational Modelling"
       },
       {
         "id": "urn:ngm:class:high-performance-computing",
@@ -537,8 +506,8 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:dynamical-systems-theory",
-        "label": "Dynamical Systems Theory"
+        "id": "urn:ngm:class:dynamical-systems",
+        "label": "Dynamical Systems"
       },
       {
         "id": "urn:ngm:class:feedback-loop",
@@ -583,6 +552,10 @@
         "label": "Swarm Intelligence"
       },
       {
+        "id": "urn:ngm:class:bifurcation-analysis",
+        "label": "Bifurcation Analysis"
+      },
+      {
         "id": "urn:ngm:class:bifurcation-theory",
         "label": "Bifurcation Theory"
       },
@@ -597,10 +570,6 @@
       {
         "id": "urn:ngm:class:lyapunov-stability-theory",
         "label": "Lyapunov Stability Theory"
-      },
-      {
-        "id": "urn:ngm:class:poincare-analysis",
-        "label": "Poincare Analysis"
       }
     ],
     "contrastsWith": [
@@ -629,18 +598,18 @@
         "label": "Physical Prototype"
       },
       {
-        "id": "urn:ngm:class:algebraic-topology",
-        "label": "Algebraic Topology"
+        "id": "urn:ngm:class:bim-virtual-model",
+        "label": "Building Information Modelling"
       },
       {
-        "id": "urn:ngm:class:equilibrium-analysis",
-        "label": "Equilibrium Analysis"
+        "id": "urn:ngm:class:simulation-modelling",
+        "label": "Simulation Modelling"
       }
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:procedural-content-generation",
-        "label": "Procedural Content Generation"
+        "id": "urn:ngm:class:procedural-generation",
+        "label": "Procedural Generation"
       },
       {
         "id": "urn:ngm:class:reinforcement-learning",
@@ -663,7 +632,7 @@
         "label": "Large Language Model"
       },
       {
-        "id": "urn:ngm:class:multi-agent-systems",
+        "id": "urn:ngm:class:multi-agent-system",
         "label": "Multi-Agent Systems"
       },
       {
@@ -731,8 +700,8 @@
         "label": "Epidemiology"
       },
       {
-        "id": "urn:ngm:class:multi-agent-systems",
-        "label": "Multi-Agent Systems"
+        "id": "urn:ngm:class:multi-agent-system",
+        "label": "Multi-Agent System"
       },
       {
         "id": "urn:ngm:class:policy-simulation",
@@ -743,6 +712,14 @@
       {
         "id": "urn:ngm:class:santa-fe-institute",
         "label": "Santa Fe Institute"
+      },
+      {
+        "id": "urn:ngm:class:industrial-internet-consortium",
+        "label": "Industrial Internet Consortium"
+      },
+      {
+        "id": "urn:ngm:class:iso-iec-jtc-1",
+        "label": "ISO/IEC JTC 1"
       },
       {
         "id": "urn:ngm:class:aleksandr-lyapunov",
@@ -757,30 +734,18 @@
         "label": "Henri Poincare"
       },
       {
-        "id": "urn:ngm:class:stephen-smale",
-        "label": "Stephen Smale"
+        "id": "urn:ngm:class:ieee-control-systems-society",
+        "label": "IEEE Control Systems Society"
       },
       {
-        "id": "urn:ngm:class:vladimir-arnold",
-        "label": "Vladimir Arnold"
-      },
-      {
-        "id": "urn:ngm:class:ieee-std-730",
-        "label": "IEEE Std 730"
-      },
-      {
-        "id": "urn:ngm:class:iso-iec-12207",
-        "label": "ISO/IEC 12207"
+        "id": "urn:ngm:class:ifac",
+        "label": "IFAC"
       }
     ],
     "partOf": [
       {
         "id": "urn:ngm:class:complexity-science",
         "label": "Complexity Science"
-      },
-      {
-        "id": "urn:ngm:class:artificial-intelligence",
-        "label": "Artificial Intelligence"
       }
     ],
     "relatedTo": [
@@ -809,12 +774,12 @@
         "label": "Cybernetics"
       },
       {
-        "id": "urn:ngm:class:dynamical-systems-theory",
-        "label": "Dynamical Systems Theory"
-      },
-      {
         "id": "urn:ngm:class:network-science",
         "label": "Network Science"
+      },
+      {
+        "id": "urn:ngm:class:network-theory",
+        "label": "Network Theory"
       }
     ]
   },
@@ -833,6 +798,10 @@
       "label": "Adaptive Virtual World"
     },
     {
+      "slug": "ieee-cig",
+      "label": "IEEE CIG"
+    },
+    {
       "slug": "open-world",
       "label": "Open World"
     }
@@ -841,5 +810,92 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://users.cs.northwestern.edu/~hunicke/MDA.pdf"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.theverge.com/24115898/tears-of-the-kingdom-physics-gameplay-design-gdc-2024"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.nintendo.com/us/whatsnew/ask-the-developer-vol-9-the-legend-of-zelda-tears-of-the-kingdom-part-4/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.eurogamer.net/zelda-tears-of-the-kingdom-devs-explain-why-it-was-a-much-bigger-overhaul-than-youd-think"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Dwarf_Fortress"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://deepmind.google/blog/alphastar-grandmaster-level-in-starcraft-ii-using-multi-agent-reinforcement-learning/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.science.org/doi/10.1126/science.aau6249"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1909.07528"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2305.16291"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2304.03442"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2006.13760"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2411.13543"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2508.08501"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2506.03610"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2406.04268"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://deepmind.google/blog/genie-3-a-new-frontier-for-world-models/"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/project-genie/"
+    }
+  ]
 }

@@ -9,7 +9,6 @@ maturity: established
 quality: 0.72
 is-a:
   - urn:ngm:class:financial-infrastructure
-  - urn:ngm:class:financial-infrastructure-domain
 hasPart:
   - urn:ngm:class:swift-messaging
   - urn:ngm:class:business-identifier-code
@@ -31,7 +30,6 @@ contrastsWith:
   - urn:ngm:class:ripple-net
   - urn:ngm:class:central-bank-digital-currency
 bridgesTo:
-  - urn:ngm:class:payment-systems-domain
   - urn:ngm:class:iso-20022
 supports:
   - urn:ngm:class:anti-money-laundering

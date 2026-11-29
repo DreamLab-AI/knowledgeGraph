@@ -39,10 +39,6 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:gpt",
-        "label": "GPT"
-      },
-      {
         "id": "urn:ngm:class:natural-language-processing",
         "label": "Natural Language Processing"
       }
@@ -270,7 +266,16 @@
     ]
   },
   "wikilinks": [],
-  "backlinks": [],
+  "backlinks": [
+    {
+      "slug": "apollo-research",
+      "label": "Apollo Research"
+    },
+    {
+      "slug": "repository-scale-refactoring",
+      "label": "Repository-Scale Refactoring"
+    }
+  ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,

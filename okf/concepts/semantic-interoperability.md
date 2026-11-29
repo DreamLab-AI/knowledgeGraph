@@ -25,7 +25,6 @@ contrastsWith:
 bridgesTo:
   - urn:ngm:class:knowledge-base
   - urn:ngm:class:digital-twin
-  - urn:ngm:class:knowledge-base
 uses:
   - urn:ngm:class:owl
   - urn:ngm:class:rdf
@@ -34,7 +33,6 @@ uses:
 standardizedBy:
   - urn:ngm:class:world-wide-web-consortium
   - urn:ngm:class:hl7-fhir
-  - urn:ngm:class:iso-11179
   - urn:ngm:class:iso-11179
 relatedTo:
   - urn:ngm:class:linked-data

@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A User Interface (UI) is the aggregate of visual, auditory, tactile, and interactive components through which a human perceives and controls a software system, forming the boundary between human cognition and computational logic. UIs span a spectrum from two-dimensional graphical desktop and web environments to three-dimensional spatial interfaces rendered in augmented and virtual reality, encompassing gesture, voice, gaze, and haptic modalities. Effective UI design integrates human-computer interaction principles \u2014 affordance, feedback, constraints, and error prevention \u2014 with visual design, accessibility requirements, and rendering performance budgets. In complex sociotechnical systems, the UI layer mediates trust, cognitive load, and task efficiency, making it a critical determinant of system adoption and usability.",
+  "definition": "A user interface (UI) is the set of visual, auditory and tactile elements, together with the input methods, through which a person perceives and controls a computing system. It sits between human intent and application logic, presenting system state in perceivable form and converting actions such as clicks, touches, speech, gestures or gaze into events the software can process. Interfaces range from text terminals and windowed desktops to touch, voice and spatial environments.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:human-computer-interaction",
@@ -97,8 +97,8 @@
     "implements": [],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:application-programming-interface",
-        "label": "Application Programming Interface"
+        "id": "urn:ngm:class:api",
+        "label": "API"
       },
       {
         "id": "urn:ngm:class:command-line-interface",
@@ -121,10 +121,6 @@
         "label": "Design System"
       },
       {
-        "id": "urn:ngm:class:design-systems",
-        "label": "Design System"
-      },
-      {
         "id": "urn:ngm:class:widget-toolkit",
         "label": "Widget Toolkit"
       }
@@ -141,12 +137,8 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:w-3-c-standards",
-        "label": "W3C Standards"
-      },
-      {
-        "id": "urn:ngm:class:wcag-2-2",
-        "label": "WCAG"
+        "id": "urn:ngm:class:w-3-c-standard",
+        "label": "W3C Standard"
       },
       {
         "id": "urn:ngm:class:wcag-2-2",
@@ -245,8 +237,8 @@
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",
@@ -395,5 +387,97 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/63500.html"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.nngroup.com/articles/ten-usability-heuristics/"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1037/h0055392"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/WCAG22/"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/wai-aria-1.2/"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/wcag-3.0/"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/dir/2019/882/oj"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.ucl.ac.uk/isd/services/digital-accessibility/statements-and-policy/european-accessibility-act-eaa"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.apple.com/newsroom/2025/06/visionos-26-introduces-powerful-new-spatial-experiences-for-apple-vision-pro/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://developer.android.com/design/ui/xr/guides/foundations"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://developer.android.com/blog/posts/giving-your-apps-a-new-home-on-samsung-galaxy-xr-the-first-device-powered-by-android-xr"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://developer.android.com/design/ui/xr/guides/visual-design"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://developer.android.com/design/ui/xr/guides/spatial-ui"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://android-developers.googleblog.com/2026/06/what-is-new-android-xr.html"
+    },
+    {
+      "id": "15",
+      "rel": "standard",
+      "resource": "https://www.khronos.org/news/press/khronos-releases-openxr-1.1-to-further-streamline-cross-platform-xr-development"
+    },
+    {
+      "id": "16",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/webxr/"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://vr.org/articles/webxr-interop-2026-cross-browser-standard"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://developers.meta.com/horizon/release-notes/web/"
+    }
+  ]
 }

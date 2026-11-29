@@ -11,7 +11,6 @@ is-a:
   - urn:ngm:class:sc-display-and-rendering
 hasPart:
   - urn:ngm:class:reference-frames
-  - urn:ngm:class:reference-frames
   - urn:ngm:class:basis-vector
   - urn:ngm:class:origin
 requires:
@@ -19,7 +18,7 @@ requires:
   - urn:ngm:class:homogeneous-transformation
 enables:
   - urn:ngm:class:pose-estimation
-  - urn:ngm:class:slam
+  - urn:ngm:class:simultaneous-localisation-and-mapping
   - urn:ngm:class:spatial-anchor
   - urn:ngm:class:3-d-rendering
   - urn:ngm:class:augmented-reality
@@ -33,8 +32,6 @@ bridgesTo:
   - urn:ngm:class:sensor-fusion
   - urn:ngm:class:world-model
 uses:
-  - urn:ngm:class:quaternion-math
-  - urn:ngm:class:coordinate-transformation
   - urn:ngm:class:quaternion-math
   - urn:ngm:class:coordinate-transformation
 supports:

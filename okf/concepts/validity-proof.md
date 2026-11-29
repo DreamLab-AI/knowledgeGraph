@@ -12,7 +12,6 @@ is-a:
 hasPart:
   - urn:ngm:class:zk-snark
   - urn:ngm:class:zk-starks
-  - urn:ngm:class:zk-starks
 enables:
   - urn:ngm:class:zk-rollup
   - urn:ngm:class:scalability

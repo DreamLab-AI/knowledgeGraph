@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A data catalogue is a centralised, searchable inventory of an organisation's data assets enriched with metadata, descriptions, lineage and usage information. It helps users discover, understand, trust and govern data by linking technical metadata with business context and policies. Modern catalogues often automate metadata harvesting and use collaboration features to capture institutional knowledge.",
+  "definition": "A data catalogue is a searchable inventory of an organisation's data assets, built from harvested technical metadata and enriched with business descriptions, ownership, classifications, lineage and usage information. It lets people find, understand and trust data, and gives governance teams a place to attach policy. Also called a metadata catalogue, it is a core component of modern data platforms and, increasingly, a source of context for AI agents.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:data-management",
@@ -38,16 +38,42 @@
       {
         "id": "urn:ngm:class:data-lineage",
         "label": "Data Lineage"
+      },
+      {
+        "id": "urn:ngm:class:metadata-management",
+        "label": "Metadata Management"
+      },
+      {
+        "id": "urn:ngm:class:schema-registry",
+        "label": "Schema Registry"
       }
     ],
     "requires": [
       {
         "id": "urn:ngm:class:metadata-management",
         "label": "Metadata Management"
+      },
+      {
+        "id": "urn:ngm:class:data-governance",
+        "label": "Data Governance"
       }
     ],
-    "enables": [],
-    "dependsOn": [],
+    "enables": [
+      {
+        "id": "urn:ngm:class:data-discovery",
+        "label": "Data Discovery"
+      },
+      {
+        "id": "urn:ngm:class:data-governance",
+        "label": "Data Governance"
+      }
+    ],
+    "dependsOn": [
+      {
+        "id": "urn:ngm:class:metadata-management",
+        "label": "Metadata Management"
+      }
+    ],
     "implements": [],
     "contrastsWith": [],
     "bridgesTo": [
@@ -66,6 +92,10 @@
       {
         "id": "urn:ngm:class:earth-observation-data-discovery",
         "label": "Earth Observation Data Discovery"
+      },
+      {
+        "id": "urn:ngm:class:data-warehouse",
+        "label": "Data Warehouse"
       }
     ],
     "uses": [
@@ -76,6 +106,14 @@
       {
         "id": "urn:ngm:class:data-standards",
         "label": "Data Standards"
+      },
+      {
+        "id": "urn:ngm:class:data-lineage",
+        "label": "Data Lineage"
+      },
+      {
+        "id": "urn:ngm:class:schema-registry",
+        "label": "Schema Registry"
       }
     ],
     "supports": [
@@ -90,6 +128,10 @@
       {
         "id": "urn:ngm:class:data-quality",
         "label": "Data Quality"
+      },
+      {
+        "id": "urn:ngm:class:data-management",
+        "label": "Data Management"
       }
     ],
     "standardizedBy": [],
@@ -101,16 +143,24 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:data-management",
-        "label": "Data Management"
-      },
-      {
         "id": "urn:ngm:class:metadata-management",
         "label": "Metadata Management"
       },
       {
-        "id": "urn:ngm:class:data-fabric-architecture",
-        "label": "Data Fabric Architecture"
+        "id": "urn:ngm:class:data-fabric",
+        "label": "Data Fabric"
+      },
+      {
+        "id": "urn:ngm:class:master-data-management",
+        "label": "Master Data Management"
+      },
+      {
+        "id": "urn:ngm:class:data-quality",
+        "label": "Data Quality"
+      },
+      {
+        "id": "urn:ngm:class:data-discovery",
+        "label": "Data Discovery"
       }
     ]
   },
@@ -168,8 +218,8 @@
         "label": "Data Storage"
       },
       {
-        "id": "urn:ngm:class:database-system",
-        "label": "Database System"
+        "id": "urn:ngm:class:database",
+        "label": "Database"
       },
       {
         "id": "urn:ngm:class:etl-pipeline",
@@ -240,8 +290,8 @@
         "label": "Distributed Collaboration"
       },
       {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
       }
     ],
     "contrastsWith": [
@@ -288,6 +338,12 @@
         "label": "Digital Twin"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:ai-infrastructure",
@@ -328,8 +384,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -372,11 +428,82 @@
     {
       "slug": "dataset",
       "label": "Dataset"
+    },
+    {
+      "slug": "shadow-it",
+      "label": "Shadow IT"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://datahubproject.io/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://open-metadata.org/"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/vocab-dcat-3/"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://openlineage.io/"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://iceberg.apache.org/docs/latest/rest-protocol/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://polaris.apache.org/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://polaris.apache.org/releases/1.0.1/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://github.com/unitycatalog/unitycatalog"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://docs.aws.amazon.com/glue/latest/dg/catalog-and-crawler.html"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://learn.microsoft.com/en-us/purview/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://cloud.google.com/dataplex"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://modelcontextprotocol.io/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://docs.datahub.com/docs/features/feature-guides/mcp"
+    }
+  ]
 }

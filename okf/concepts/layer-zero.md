@@ -10,7 +10,6 @@ quality: 0.72
 is-a:
   - urn:ngm:class:blockchain
   - urn:ngm:class:blockchain-interoperability
-  - urn:ngm:class:blockchain-domain
 requires:
   - urn:ngm:class:oracle
   - urn:ngm:class:relayer
@@ -24,17 +23,17 @@ dependsOn:
   - urn:ngm:class:evm-compatible-blockchain
   - urn:ngm:class:oracle-network
 implements:
-  - urn:ngm:class:cross-chain-interoperability
+  - urn:ngm:class:blockchain-interoperability
   - urn:ngm:class:message-passing-interface
 contrastsWith:
   - urn:ngm:class:wormhole
   - urn:ngm:class:axelar
-  - urn:ngm:class:ibc
+  - urn:ngm:class:inter-blockchain-communication
   - urn:ngm:class:polkadot-xcm
 bridgesTo:
   - urn:ngm:class:bridge
   - urn:ngm:class:interoperability
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
 uses:
   - urn:ngm:class:light-node
   - urn:ngm:class:transaction

@@ -3,8 +3,8 @@ okf_version: "0.2"
 type: Class
 title: Enterprise Automation
 resource: urn:ngm:class:enterprise-automation
-domain: ai
-description: Enterprise automation is the application of software and AI to execute repeatable business processes with minimal human intervention across an organisation. It combines techniques such as robotic process automation, workflow orchestration, business rules engines, and increasingly AI agents that handle unstructured tasks. The goal is to reduce cost, error rates, and cycle time while freeing human w
+domain: artificial-intelligence
+description: Enterprise automation is the use of software, increasingly including artificial intelligence, to carry out repeatable business processes across an organisation with little or no human intervention. It combines process modelling, workflow engines, rules, software robots, integration layers and AI agents under shared governance, with the aim of reducing cost, error and cycle time while leaving peopl
 maturity: established
 quality: 0.72
 is-a:
@@ -15,7 +15,7 @@ hasPart:
   - urn:ngm:class:workflow-automation
   - urn:ngm:class:business-rules-engine
   - urn:ngm:class:process-mining
-  - urn:ngm:class:ai-agents
+  - urn:ngm:class:ai-agent
   - urn:ngm:class:bot-orchestration
   - urn:ngm:class:audit-trail
   - urn:ngm:class:low-code-development
@@ -72,11 +72,11 @@ relatedTo:
   - urn:ngm:class:process-intelligence
   - urn:ngm:class:enterprise-search
   - urn:ngm:class:agentic-workflow
-  - urn:ngm:class:customer-relationship-management
-  - urn:ngm:class:multi-agent-systems
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:crm
+  - urn:ngm:class:multi-agent-system
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:59:51Z"}
 ---
 
 # Enterprise Automation
 
-Enterprise automation is the application of software and AI to execute repeatable business processes with minimal human intervention across an organisation. It combines techniques such as robotic process automation, workflow orchestration, business rules engines, and increasingly AI agents that handle unstructured tasks. The goal is to reduce cost, error rates, and cycle time while freeing human workers for higher-value activity.
+Enterprise automation is the use of software, increasingly including artificial intelligence, to carry out repeatable business processes across an organisation with little or no human intervention. It combines process modelling, workflow engines, rules, software robots, integration layers and AI agents under shared governance, with the aim of reducing cost, error and cycle time while leaving people to handle exceptions and judgement. It spans back-office, customer-facing and IT operations.

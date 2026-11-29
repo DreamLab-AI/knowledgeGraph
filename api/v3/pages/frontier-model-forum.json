@@ -79,10 +79,6 @@
       {
         "id": "urn:ngm:class:cybersecurity",
         "label": "Cybersecurity"
-      },
-      {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "International AI Governance"
       }
     ],
     "uses": [
@@ -118,10 +114,6 @@
       {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance Ecosystem"
-      },
-      {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance Ecosystem"
       }
     ],
     "relatedTo": [
@@ -150,7 +142,7 @@
         "label": "OECD AI Policy Observatory"
       },
       {
-        "id": "urn:ngm:class:g7-hiroshima-ai-process",
+        "id": "urn:ngm:class:hiroshima-ai-process",
         "label": "G7 Hiroshima AI Process"
       }
     ]
@@ -178,10 +170,6 @@
         "label": "AI Ethics"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
-      },
-      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
       },
@@ -200,6 +188,10 @@
       {
         "id": "urn:ngm:class:algorithmic-accountability",
         "label": "Algorithmic Accountability"
+      },
+      {
+        "id": "urn:ngm:class:algorithmic-bias",
+        "label": "Algorithmic Bias"
       }
     ],
     "requires": [
@@ -266,8 +258,8 @@
         "label": "AI Governance Framework"
       },
       {
-        "id": "urn:ngm:class:ai-transparency-framework",
-        "label": "Ai Transparency Framework"
+        "id": "urn:ngm:class:transparency",
+        "label": "Transparency"
       },
       {
         "id": "urn:ngm:class:ai-governance",
@@ -292,6 +284,10 @@
     {
       "slug": "anthropic",
       "label": "anthropic"
+    },
+    {
+      "slug": "metr",
+      "label": "METR"
     }
   ],
   "reviewBinding": {

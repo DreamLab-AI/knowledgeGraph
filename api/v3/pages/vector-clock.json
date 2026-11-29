@@ -27,7 +27,12 @@
   "maturity": "established",
   "relationships": {
     "hasPart": [],
-    "requires": [],
+    "requires": [
+      {
+        "id": "urn:ngm:class:distributed-computing",
+        "label": "Distributed Computing"
+      }
+    ],
     "enables": [
       {
         "id": "urn:ngm:class:crdt",
@@ -36,12 +41,21 @@
       {
         "id": "urn:ngm:class:operational-transformation",
         "label": "Operational Transformation"
+      },
+      {
+        "id": "urn:ngm:class:eventual-consistency",
+        "label": "Eventual Consistency"
       }
     ],
     "dependsOn": [],
     "implements": [],
     "contrastsWith": [],
-    "bridgesTo": [],
+    "bridgesTo": [
+      {
+        "id": "urn:ngm:class:time-synchronisation",
+        "label": "Time Synchronisation"
+      }
+    ],
     "uses": [],
     "supports": [],
     "standardizedBy": [],
@@ -50,6 +64,10 @@
       {
         "id": "urn:ngm:class:real-time-synchronisation",
         "label": "Real-Time Synchronisation"
+      },
+      {
+        "id": "urn:ngm:class:time-synchronisation",
+        "label": "Time Synchronisation"
       }
     ]
   },
@@ -75,8 +93,8 @@
         "label": "IPFS"
       },
       {
-        "id": "urn:ngm:class:nostr-protocol",
-        "label": "Nostr Protocol"
+        "id": "urn:ngm:class:nostr",
+        "label": "Nostr"
       },
       {
         "id": "urn:ngm:class:version-control",
@@ -157,8 +175,8 @@
         "label": "Decentralised Autonomous Organisation"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:spatial-computing",
@@ -171,7 +189,7 @@
         "label": "Decentralised Identifier"
       },
       {
-        "id": "urn:ngm:class:conflict-free-replicated-data-type",
+        "id": "urn:ngm:class:crdt",
         "label": "Conflict-Free Replicated Data Type"
       },
       {
@@ -232,8 +250,26 @@
       }
     ]
   },
-  "wikilinks": [],
-  "backlinks": [],
+  "wikilinks": [
+    {
+      "slug": "distributed-computing",
+      "label": "Distributed Computing"
+    },
+    {
+      "slug": "eventual-consistency",
+      "label": "Eventual Consistency"
+    },
+    {
+      "slug": "clock-synchronization",
+      "label": "Clock Synchronization"
+    }
+  ],
+  "backlinks": [
+    {
+      "slug": "consistency-protocols",
+      "label": "Consistency Protocols"
+    }
+  ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,

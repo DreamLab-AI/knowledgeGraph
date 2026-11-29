@@ -18,8 +18,7 @@ enables:
   - urn:ngm:class:tool-use
   - urn:ngm:class:agentic-ai
   - urn:ngm:class:function-calling
-  - urn:ngm:class:multi-agent-systems
-  - urn:ngm:class:planning
+  - urn:ngm:class:multi-agent-system
   - urn:ngm:class:planning
 dependsOn:
   - urn:ngm:class:natural-language-understanding
@@ -32,19 +31,17 @@ contrastsWith:
 bridgesTo:
   - urn:ngm:class:human-computer-interaction
   - urn:ngm:class:task-planning
-  - urn:ngm:class:task-planning
 uses:
-  - urn:ngm:class:chain-of-thought-reasoning
+  - urn:ngm:class:chain-of-thought
   - urn:ngm:class:structured-output
   - urn:ngm:class:system-prompt
   - urn:ngm:class:direct-preference-optimisation
 relatedTo:
   - urn:ngm:class:prompt-engineering
-  - urn:ngm:class:alignment
+  - urn:ngm:class:ai-alignment
   - urn:ngm:class:ifeval
   - urn:ngm:class:constitutional-ai
   - urn:ngm:class:helpfulness
-  - urn:ngm:class:constitutional-ai
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

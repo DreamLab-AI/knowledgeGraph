@@ -12,9 +12,6 @@ is-a:
 enables:
   - urn:ngm:class:creative-application-classification
   - urn:ngm:class:collaboration-tool-categorization
-dependsOn:
-  - urn:ngm:class:infrastructuredomain
-  - urn:ngm:class:creativemediadomain
 bridgesTo:
   - urn:ngm:class:computer-vision
 partOf:

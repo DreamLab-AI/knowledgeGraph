@@ -18,7 +18,6 @@ enables:
   - urn:ngm:class:protocol-upgrade
   - urn:ngm:class:decentralised-autonomous-organisation
   - urn:ngm:class:treasury-management
-  - urn:ngm:class:protocol-upgrade
 dependsOn:
   - urn:ngm:class:cross-chain-bridge
   - urn:ngm:class:relay-network
@@ -28,7 +27,7 @@ contrastsWith:
   - urn:ngm:class:off-chain-governance
   - urn:ngm:class:centralised-governance
 bridgesTo:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:multi-stakeholder-governance
 uses:
   - urn:ngm:class:dao-governance
@@ -40,7 +39,6 @@ relatedTo:
   - urn:ngm:class:cosmos-ibc
   - urn:ngm:class:optimistic-rollup
   - urn:ngm:class:zero-knowledge-proof
-  - urn:ngm:class:polkadot-parachains
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

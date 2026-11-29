@@ -17,7 +17,6 @@ enables:
   - urn:ngm:class:spectrum-allocation
   - urn:ngm:class:carbon-markets
   - urn:ngm:class:decentralised-exchange
-  - urn:ngm:class:carbon-markets
 dependsOn:
   - urn:ngm:class:information-theory
   - urn:ngm:class:behavioural-economics

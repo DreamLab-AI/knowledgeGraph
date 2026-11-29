@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "The Basel Committee on Banking Supervision (BCBS) is the primary global standard-setter for the prudential regulation of banks, operating under the auspices of the Bank for International Settlements in Basel, Switzerland. It develops minimum capital, liquidity, and leverage requirements \u2014 collectively the Basel Accords (Basel I, II, III, and the finalised Basel III framework completed in 2017) \u2014 that are adopted into national law by its 45-member jurisdictions. The Committee does not possess formal supranational authority; compliance is achieved through voluntary adoption by member central banks and supervisory agencies.",
+  "definition": "The Basel Committee on Banking Supervision (BCBS) is the international standard-setter for the prudential regulation of banks. Its secretariat is hosted by the Bank for International Settlements in Basel, Switzerland, and its members are central banks and bank supervisors from 28 jurisdictions. It writes minimum standards for bank capital, liquidity, leverage and supervision, known collectively as the Basel Framework. It has no treaty basis or enforcement power, so its standards take effect only when members adopt them in domestic law.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:regulatory-authority",
@@ -38,6 +38,18 @@
       {
         "id": "urn:ngm:class:liquidity-coverage-ratio",
         "label": "Liquidity Coverage Ratio"
+      },
+      {
+        "id": "urn:ngm:class:basel-i",
+        "label": "Basel I"
+      },
+      {
+        "id": "urn:ngm:class:basel-ii",
+        "label": "Basel II"
+      },
+      {
+        "id": "urn:ngm:class:basel-iii",
+        "label": "Basel III"
       }
     ],
     "requires": [
@@ -48,6 +60,14 @@
       {
         "id": "urn:ngm:class:common-equity-tier-1",
         "label": "Common Equity Tier 1"
+      },
+      {
+        "id": "urn:ngm:class:capital-adequacy",
+        "label": "Capital Adequacy Ratio"
+      },
+      {
+        "id": "urn:ngm:class:liquidity-coverage-ratio",
+        "label": "Liquidity Coverage Ratio"
       }
     ],
     "enables": [
@@ -86,6 +106,10 @@
       {
         "id": "urn:ngm:class:stress-testing",
         "label": "Stress Testing"
+      },
+      {
+        "id": "urn:ngm:class:capital-adequacy",
+        "label": "Minimum Capital Requirements"
       }
     ],
     "contrastsWith": [],
@@ -93,6 +117,14 @@
       {
         "id": "urn:ngm:class:cryptoasset-regulation",
         "label": "Cryptoasset Regulation"
+      },
+      {
+        "id": "urn:ngm:class:operational-resilience",
+        "label": "Operational Resilience"
+      },
+      {
+        "id": "urn:ngm:class:ai-model-risk",
+        "label": "AI Model Risk"
       }
     ],
     "uses": [],
@@ -108,13 +140,26 @@
       {
         "id": "urn:ngm:class:risk-management",
         "label": "Risk Management"
+      },
+      {
+        "id": "urn:ngm:class:financial-stability",
+        "label": "Financial Stability"
       }
     ],
-    "standardizedBy": [],
+    "standardizedBy": [
+      {
+        "id": "urn:ngm:class:bank-for-international-settlements",
+        "label": "Bank for International Settlements"
+      }
+    ],
     "partOf": [
       {
         "id": "urn:ngm:class:bank-for-international-settlements",
         "label": "Bank for International Settlements"
+      },
+      {
+        "id": "urn:ngm:class:international-financial-architecture",
+        "label": "International Financial Architecture"
       }
     ],
     "relatedTo": [
@@ -133,6 +178,30 @@
       {
         "id": "urn:ngm:class:financial-stability-board",
         "label": "Financial Stability Board"
+      },
+      {
+        "id": "urn:ngm:class:financial-regulation",
+        "label": "Financial Regulation"
+      },
+      {
+        "id": "urn:ngm:class:systemic-risk",
+        "label": "Systemic Risk"
+      },
+      {
+        "id": "urn:ngm:class:risk-management-framework",
+        "label": "Risk Management Framework"
+      },
+      {
+        "id": "urn:ngm:class:compliance-framework",
+        "label": "Compliance Framework"
+      },
+      {
+        "id": "urn:ngm:class:international-monetary-fund",
+        "label": "International Monetary Fund"
+      },
+      {
+        "id": "urn:ngm:class:central-bank",
+        "label": "Central Bank"
       }
     ]
   },
@@ -337,6 +406,10 @@
       {
         "id": "urn:ngm:class:regulatory-technology",
         "label": "Regulatory Technology"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -367,19 +440,11 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
-      {
-        "id": "urn:ngm:class:compliance-framework",
-        "label": "Compliance Framework"
-      },
-      {
-        "id": "urn:ngm:class:financial-regulation",
-        "label": "Financial Regulation"
-      },
       {
         "id": "urn:ngm:class:regulatory-compliance",
         "label": "Regulatory Compliance"
@@ -403,11 +468,27 @@
       {
         "id": "urn:ngm:class:public-administration",
         "label": "Public Administration"
+      },
+      {
+        "id": "urn:ngm:class:compliance-monitoring",
+        "label": "Compliance Monitoring"
+      },
+      {
+        "id": "urn:ngm:class:data-governance",
+        "label": "Data Governance"
       }
     ]
   },
   "wikilinks": [],
   "backlinks": [
+    {
+      "slug": "basel-ii",
+      "label": "Basel II"
+    },
+    {
+      "slug": "central-bank-digital-currency",
+      "label": "Central Bank Digital Currency"
+    },
     {
       "slug": "compliance-control",
       "label": "Compliance Control"
@@ -417,8 +498,16 @@
       "label": "Compliance Monitoring"
     },
     {
+      "slug": "cross-border-compliance",
+      "label": "Cross Border Compliance"
+    },
+    {
       "slug": "digital-asset-risks",
       "label": "Digital Asset Risks"
+    },
+    {
+      "slug": "licensing-requirements",
+      "label": "Licensing Requirements"
     },
     {
       "slug": "securities-regulation",
@@ -429,5 +518,77 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.bis.org/committees/bcbs/history"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://www.bis.org/committees/bcbs/charter"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.bis.org/committees/bcbs/rcap"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://stateintegrity.org.uk/global/basel-committee"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.bis.org/publications/202609-qis-basel-iii-monitoring-report_1.pdf"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://www.bis.org/committees/bcbs/basel-framework/standard/sco/60/inforce/2026-01-01/published/2024-11-27"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.bis.org/committees/bcbs/news"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.bis.org/media-releases/20261005-basel-iii-applicable-almost-all-member-jurisdictions-2027"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://finance.ec.europa.eu/news/eu-temporarily-amends-prudential-rules-banks-market-risk-2026-06-08_en"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/january/implementation-of-the-basel-3-1-final-rules-policy-statement."
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.forvismazars.com/uk/en/insights/industry-and-sector-insights/financial-services-insights/basel-iii-the-new-us-proposals"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.iif.com/LinkClick.aspx?fileticket=RoCkhWqkwJc=&portalid"
+    },
+    {
+      "id": "13",
+      "rel": "standard",
+      "resource": "https://www.bis.org/publications/202407-standards-cryptoasset-standard-amendments.pdf"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://cryptoslate.com/crypto-laws/basel-sco60-cryptoasset-prudential-standard/"
+    }
+  ]
 }

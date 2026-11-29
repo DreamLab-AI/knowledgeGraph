@@ -36,10 +36,6 @@
       {
         "id": "urn:ngm:class:metaverse",
         "label": "Unified Metaverse"
-      },
-      {
-        "id": "urn:ngm:class:metaverse",
-        "label": "Unified Metaverse"
       }
     ],
     "dependsOn": [],
@@ -165,12 +161,12 @@
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:distributed-system-architecture",
-        "label": "Distributed System Architecture"
+        "id": "urn:ngm:class:distributed-architecture",
+        "label": "Distributed Architecture"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:artificial-intelligence",
@@ -185,16 +181,16 @@
         "label": "Distributed Collaboration"
       },
       {
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
+      },
+      {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
       },
       {
         "id": "urn:ngm:class:spatial-computing",
         "label": "Spatial Computing"
-      },
-      {
-        "id": "urn:ngm:class:open-xr",
-        "label": "OpenXR"
       }
     ],
     "contrastsWith": [
@@ -247,6 +243,10 @@
     ],
     "uses": [
       {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      },
+      {
         "id": "urn:ngm:class:computer-vision",
         "label": "Computer Vision"
       },
@@ -273,10 +273,6 @@
       {
         "id": "urn:ngm:class:head-mounted-display",
         "label": "Head-Mounted Display"
-      },
-      {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
       }
     ],
     "supports": [
@@ -307,8 +303,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       },
       {
         "id": "urn:ngm:class:open-xr",
@@ -345,12 +341,12 @@
         "label": "Edge Computing"
       },
       {
-        "id": "urn:ngm:class:microservices",
-        "label": "Microservices"
+        "id": "urn:ngm:class:infra-computing-and-cloud",
+        "label": "Computing and Cloud"
       },
       {
-        "id": "urn:ngm:class:sc-display-and-rendering",
-        "label": "Display and Rendering"
+        "id": "urn:ngm:class:infrastructure-as-code",
+        "label": "Infrastructure as Code"
       }
     ]
   },

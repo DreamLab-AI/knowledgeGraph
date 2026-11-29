@@ -101,7 +101,7 @@
         "label": "Paxos"
       },
       {
-        "id": "urn:ngm:class:raft-consensus",
+        "id": "urn:ngm:class:raft",
         "label": "RAFT Consensus"
       },
       {
@@ -269,8 +269,8 @@
         "label": "Replicated State Machine"
       },
       {
-        "id": "urn:ngm:class:distributed-ai-training",
-        "label": "Distributed AI Training"
+        "id": "urn:ngm:class:distributed-training",
+        "label": "Distributed Training"
       },
       {
         "id": "urn:ngm:class:elastic-capacity",
@@ -303,8 +303,8 @@
         "label": "Two Generals Problem"
       },
       {
-        "id": "urn:ngm:class:vector-clocks",
-        "label": "Vector Clocks"
+        "id": "urn:ngm:class:vector-clock",
+        "label": "Vector Clock"
       }
     ],
     "implements": [
@@ -449,12 +449,12 @@
         "label": "Cloud Computing"
       },
       {
-        "id": "urn:ngm:class:distributed-ai-training",
-        "label": "Distributed AI Training"
-      },
-      {
         "id": "urn:ngm:class:distributed-databases",
         "label": "Distributed Databases"
+      },
+      {
+        "id": "urn:ngm:class:distributed-training",
+        "label": "Distributed Training"
       },
       {
         "id": "urn:ngm:class:microservices",

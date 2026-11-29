@@ -16,7 +16,7 @@ hasPart:
   - urn:ngm:class:speech-and-voice
 uses:
   - urn:ngm:class:deep-learning
-  - urn:ngm:class:transformer
+  - urn:ngm:class:transformer-architecture
   - urn:ngm:class:multimodal-ai-architecture-ai
   - urn:ngm:class:computer-vision
 relatedTo:

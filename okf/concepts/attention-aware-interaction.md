@@ -12,7 +12,6 @@ is-a:
   - urn:ngm:class:human-computer-interaction
 requires:
   - urn:ngm:class:eye-tracking
-  - urn:ngm:class:eye-tracking
   - urn:ngm:class:gaze-detection-algorithms
   - urn:ngm:class:attention-modeling
 enables:

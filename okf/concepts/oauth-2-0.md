@@ -4,7 +4,7 @@ type: Class
 title: OAuth 2.0
 resource: urn:ngm:class:oauth-2-0
 domain: infrastructure
-description: OAuth 2.0 is an open authorisation framework standardised as RFC 6749 (2012) that enables a resource owner to delegate scoped, time-limited access to their protected resources on a resource server to a third-party client application, without exposing credentials. The framework separates four distinct roles—resource owner, client, authorisation server, and resource server—and defines multiple grant
+description: OAuth 2.0 is the IETF authorisation framework that lets a client application obtain limited, revocable access to a resource owner's protected resources on a resource server, without ever handling the owner's credentials. An authorisation server issues scoped access tokens after the owner consents. Published as RFC 6749 in 2012, it is the base layer for API access, social login via OpenID Connect a
 maturity: mature
 quality: 0.74
 is-a:
@@ -14,13 +14,11 @@ hasPart:
   - urn:ngm:class:refresh-token
   - urn:ngm:class:access-token
   - urn:ngm:class:pkce
-  - urn:ngm:class:authorisation
   - urn:ngm:class:client-credentials-flow
 requires:
   - urn:ngm:class:authentication
   - urn:ngm:class:http
   - urn:ngm:class:json-data-interchange-format-web-token
-  - urn:ngm:class:http
 enables:
   - urn:ngm:class:single-sign-on
   - urn:ngm:class:identity-federation
@@ -31,7 +29,6 @@ implements:
 contrastsWith:
   - urn:ngm:class:oauth
   - urn:ngm:class:api-key-authentication
-  - urn:ngm:class:oauth
 bridgesTo:
   - urn:ngm:class:decentralised-identity
   - urn:ngm:class:verifiable-credentials
@@ -39,7 +36,6 @@ uses:
   - urn:ngm:class:bearer-token
   - urn:ngm:class:authorisation
   - urn:ngm:class:scope
-  - urn:ngm:class:authorisation
 supports:
   - urn:ngm:class:zero-trust-architecture
   - urn:ngm:class:least-privilege
@@ -50,9 +46,9 @@ relatedTo:
   - urn:ngm:class:open-id-connect
   - urn:ngm:class:saml
   - urn:ngm:class:federated-identity
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # OAuth 2.0
 
-OAuth 2.0 is an open authorisation framework standardised as RFC 6749 (2012) that enables a resource owner to delegate scoped, time-limited access to their protected resources on a resource server to a third-party client application, without exposing credentials. The framework separates four distinct roles—resource owner, client, authorisation server, and resource server—and defines multiple grant types (authorisation code, client credentials, device code, refresh token) suited to different trust levels and client profiles. Access tokens with explicit scopes enforce the principle of least privilege, while extensions such as PKCE (RFC 7636), JWT access tokens (RFC 9068), token introspection (RFC 7662), and token revocation (RFC 7009) complete the lifecycle. OAuth 2.0 serves as the foundation upon which OpenID Connect 1.0 adds federated authentication, together underpinning modern Identity and Access Management platforms and Zero Trust Architecture policies.
+OAuth 2.0 is the IETF authorisation framework that lets a client application obtain limited, revocable access to a resource owner's protected resources on a resource server, without ever handling the owner's credentials. An authorisation server issues scoped access tokens after the owner consents. Published as RFC 6749 in 2012, it is the base layer for API access, social login via OpenID Connect and most delegated-access schemes on the web.

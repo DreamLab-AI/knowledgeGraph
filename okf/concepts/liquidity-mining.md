@@ -13,7 +13,7 @@ requires:
   - urn:ngm:class:liquidity-pool
   - urn:ngm:class:automated-market-maker
   - urn:ngm:class:smart-contract
-  - urn:ngm:class:token-economics
+  - urn:ngm:class:tokenomics
 enables:
   - urn:ngm:class:yield-farming
   - urn:ngm:class:decentralised-exchange
@@ -27,7 +27,6 @@ contrastsWith:
   - urn:ngm:class:proof-of-work
   - urn:ngm:class:order-book-exchange
   - urn:ngm:class:market-making
-  - urn:ngm:class:market-making
 bridgesTo:
   - urn:ngm:class:mechanism-design
   - urn:ngm:class:game-theory
@@ -36,13 +35,11 @@ uses:
   - urn:ngm:class:lp-token
   - urn:ngm:class:token-bonding-curve
   - urn:ngm:class:vote-escrow
-  - urn:ngm:class:token-bonding-curve
 relatedTo:
   - urn:ngm:class:impermanent-loss
   - urn:ngm:class:staking
   - urn:ngm:class:emission-schedule
   - urn:ngm:class:concentrated-liquidity
-  - urn:ngm:class:emission-schedule
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

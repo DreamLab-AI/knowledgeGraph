@@ -172,10 +172,6 @@
         "label": "Distributed Tracing"
       },
       {
-        "id": "urn:ngm:class:logging",
-        "label": "Logging"
-      },
-      {
         "id": "urn:ngm:class:accelerated-life-testing",
         "label": "Accelerated Life Testing"
       },
@@ -194,6 +190,10 @@
       {
         "id": "urn:ngm:class:interface-management",
         "label": "Interface Management"
+      },
+      {
+        "id": "urn:ngm:class:requirements-engineering",
+        "label": "Requirements Engineering"
       }
     ],
     "requires": [
@@ -260,14 +260,14 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:system-of-systems",
-        "label": "System of Systems"
+        "id": "urn:ngm:class:infrastructure",
+        "label": "Infrastructure"
       }
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:microservices",
@@ -378,8 +378,8 @@
         "label": "Weibull Analysis"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:formal-methods",

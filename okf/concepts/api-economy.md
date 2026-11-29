@@ -16,7 +16,7 @@ enables:
   - urn:ngm:class:microservices
   - urn:ngm:class:platform-economy
 dependsOn:
-  - urn:ngm:class:application-programming-interface
+  - urn:ngm:class:api
 bridgesTo:
   - urn:ngm:class:open-banking
   - urn:ngm:class:digital-platform

@@ -48,10 +48,6 @@
         "label": "Earth Observation Data Product"
       },
       {
-        "id": "urn:ngm:class:earth-observation-processing",
-        "label": "Earth Observation Processing"
-      },
-      {
         "id": "urn:ngm:class:processing-lineage",
         "label": "Processing Lineage"
       }

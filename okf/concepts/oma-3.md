@@ -16,10 +16,9 @@ requires:
   - urn:ngm:class:blockchain
   - urn:ngm:class:decentralised-identity
 enables:
-  - urn:ngm:class:interoperability-standards
+  - urn:ngm:class:interoperability-standard
   - urn:ngm:class:asset-portability
   - urn:ngm:class:cross-platform-identity
-  - urn:ngm:class:asset-portability
 implements:
   - urn:ngm:class:web3
   - urn:ngm:class:open-standard
@@ -32,7 +31,7 @@ bridgesTo:
   - urn:ngm:class:digital-twin
 uses:
   - urn:ngm:class:smart-contract
-  - urn:ngm:class:non-fungible-token
+  - urn:ngm:class:nft
   - urn:ngm:class:decentralised-autonomous-organisation
 supports:
   - urn:ngm:class:metaverse

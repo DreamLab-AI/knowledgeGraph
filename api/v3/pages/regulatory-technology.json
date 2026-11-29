@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Regulatory Technology (RegTech) is the application of digital tools\u2014encompassing artificial intelligence, machine learning, natural language processing, distributed ledger technology, and cloud computing\u2014to automate, streamline, and improve the accuracy of regulatory compliance processes across financial services and adjacent sectors. Core functions include know-your-customer (KYC) and anti-money-laundering (AML) screening, real-time transaction monitoring, regulatory reporting, risk management, and consent lifecycle management. RegTech reduces the cost and latency of compliance obligations while providing regulators with higher-quality, machine-readable data through standardised reporting formats such as XBRL and ISO 20022. It operates at the intersection of legal obligation, data governance, and algorithmic automation, and is increasingly deployed in decentralised finance, open banking, and AI governance contexts.",
+  "definition": "Regulatory technology (RegTech) is the use of software, data and automation to help regulated organisations meet legal and supervisory obligations, and to help regulators receive and analyse the resulting information. It covers identity verification, financial-crime screening, transaction monitoring, regulatory reporting, risk management and the governance of automated systems. Born in financial services, it now extends to crypto-assets, data protection and artificial intelligence.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:compliance-framework",
@@ -60,8 +60,8 @@
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:automated-compliance",
-        "label": "Automated Compliance"
+        "id": "urn:ngm:class:compliance-automation",
+        "label": "Compliance Automation"
       },
       {
         "id": "urn:ngm:class:regulatory-sandbox",
@@ -70,19 +70,32 @@
       {
         "id": "urn:ngm:class:supervisory-technology",
         "label": "Supervisory Technology"
+      },
+      {
+        "id": "urn:ngm:class:know-your-customer",
+        "label": "Know Your Customer"
+      },
+      {
+        "id": "urn:ngm:class:anti-money-laundering",
+        "label": "Anti-Money Laundering"
       }
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:application-programming-interface",
-        "label": "Application Programming Interface"
+        "id": "urn:ngm:class:api",
+        "label": "API"
       },
       {
         "id": "urn:ngm:class:data-standardisation",
         "label": "Data Standardisation"
       }
     ],
-    "implements": [],
+    "implements": [
+      {
+        "id": "urn:ngm:class:prudential-regulation",
+        "label": "Prudential Regulation"
+      }
+    ],
     "contrastsWith": [
       {
         "id": "urn:ngm:class:legal-technology",
@@ -103,8 +116,12 @@
         "label": "AI Governance"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
+      },
+      {
+        "id": "urn:ngm:class:anti-money-laundering",
+        "label": "Anti-Money Laundering"
       }
     ],
     "uses": [
@@ -117,20 +134,24 @@
         "label": "Natural Language Processing"
       },
       {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       },
       {
         "id": "urn:ngm:class:cloud-computing",
         "label": "Cloud Computing"
       },
       {
-        "id": "urn:ngm:class:application-programming-interface",
-        "label": "Application Programming Interface"
+        "id": "urn:ngm:class:api",
+        "label": "API"
       },
       {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
+        "id": "urn:ngm:class:artificial-intelligence",
+        "label": "Artificial Intelligence"
+      },
+      {
+        "id": "urn:ngm:class:automation",
+        "label": "Automation"
       }
     ],
     "supports": [
@@ -149,10 +170,23 @@
       {
         "id": "urn:ngm:class:open-banking",
         "label": "Open Banking"
+      },
+      {
+        "id": "urn:ngm:class:compliance-verification",
+        "label": "Compliance Verification"
+      },
+      {
+        "id": "urn:ngm:class:regulatory-reporting",
+        "label": "Regulatory Reporting"
       }
     ],
     "standardizedBy": [],
-    "partOf": [],
+    "partOf": [
+      {
+        "id": "urn:ngm:class:regulatory-compliance",
+        "label": "Regulatory Compliance"
+      }
+    ],
     "relatedTo": [
       {
         "id": "urn:ngm:class:governance-framework",
@@ -165,6 +199,14 @@
       {
         "id": "urn:ngm:class:algorithmic-auditing",
         "label": "Algorithmic Auditing"
+      },
+      {
+        "id": "urn:ngm:class:risk-assessment",
+        "label": "Risk Assessment"
+      },
+      {
+        "id": "urn:ngm:class:data-governance",
+        "label": "Data Governance"
       }
     ]
   },
@@ -196,10 +238,6 @@
         "label": "AI Ethics"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
-      },
-      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
       },
@@ -218,6 +256,10 @@
       {
         "id": "urn:ngm:class:algorithmic-accountability",
         "label": "Algorithmic Accountability"
+      },
+      {
+        "id": "urn:ngm:class:algorithmic-bias",
+        "label": "Algorithmic Bias"
       }
     ],
     "requires": [
@@ -346,8 +388,8 @@
         "label": "ISO 27001"
       },
       {
-        "id": "urn:ngm:class:iso-42001",
-        "label": "ISO 42001"
+        "id": "urn:ngm:class:iso-iec-42001",
+        "label": "ISO IEC 42001"
       },
       {
         "id": "urn:ngm:class:nist-cybersecurity-framework",
@@ -360,12 +402,12 @@
         "label": "AI Governance"
       },
       {
-        "id": "urn:ngm:class:ai-model-card",
-        "label": "Model Card"
+        "id": "urn:ngm:class:ai-impact-assessment",
+        "label": "AI Impact Assessment"
       },
       {
-        "id": "urn:ngm:class:algorithmic-impact-assessment",
-        "label": "Algorithmic Impact Assessment"
+        "id": "urn:ngm:class:ai-model-card",
+        "label": "Model Card"
       },
       {
         "id": "urn:ngm:class:corporate-governance",
@@ -380,8 +422,8 @@
         "label": "AI Governance Framework"
       },
       {
-        "id": "urn:ngm:class:ai-transparency-framework",
-        "label": "Ai Transparency Framework"
+        "id": "urn:ngm:class:transparency",
+        "label": "Transparency"
       },
       {
         "id": "urn:ngm:class:ai-technique",
@@ -417,17 +459,96 @@
       "label": "Compliance Monitoring"
     },
     {
+      "slug": "cross-border-compliance",
+      "label": "Cross Border Compliance"
+    },
+    {
       "slug": "customs-trade-facilitation",
       "label": "Customs Trade Facilitation"
     },
     {
+      "slug": "enforcement",
+      "label": "Enforcement"
+    },
+    {
       "slug": "regulatory-reporting",
       "label": "Regulatory Reporting"
+    },
+    {
+      "slug": "supervisory-technology",
+      "label": "Supervisory Technology"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.grandviewresearch.com/industry-analysis/regulatory-technology-market"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.fca.org.uk/innovation/regtech/digital-regulatory-reporting"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.fca.org.uk/publication/discussion/digital-regulatory-reporting-pilot-phase-1-report.pdf"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/digital-operational-resilience-act-dora"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.esma.europa.eu/press-news/esma-news/esas-provide-roadmap-towards-designation-ctpps-under-dora"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://amlcft.bnm.gov.my/documents/6312201/6322755/2025-Targeted-Upate-VA-VASP+June+2025.pdf/8419fbc5-cfe7-1a1a-a51e-f061efc2e542?t"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://www.fatf-gafi.org/en/publications/Fatfrecommendations/update-Recommendation-16-payment-transparency-june-2025.html"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://rapidlei.com/lei-regulations/amlr/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.amla.europa.eu/document/download/5aa923cc-eece-4cff-a9dd-4f687e88962b_en"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.europarl.europa.eu/RegData/etudes/BRIE/2026/782651/EPRS_BRI(2026)782651_EN.pdf"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.fca.org.uk/firms/innovation/supercharged-sandbox"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.fca.org.uk/news/press-releases/fca-announces-second-cohort-ai-live-testing"
+    }
+  ]
 }

@@ -100,20 +100,20 @@
         "label": "Content Delivery Network"
       },
       {
+        "id": "urn:ngm:class:dns",
+        "label": "DNS"
+      },
+      {
         "id": "urn:ngm:class:edge-computing",
         "label": "Edge Computing"
       },
       {
+        "id": "urn:ngm:class:load-balancer",
+        "label": "Load Balancer"
+      },
+      {
         "id": "urn:ngm:class:network-component",
         "label": "Network Component"
-      },
-      {
-        "id": "urn:ngm:class:network-protocol",
-        "label": "Network Protocol"
-      },
-      {
-        "id": "urn:ngm:class:software-defined-networking",
-        "label": "Software-Defined Networking"
       }
     ],
     "requires": [
@@ -176,8 +176,8 @@
         "label": "Latency-Aware Edge AI"
       },
       {
-        "id": "urn:ngm:class:low-latency-networking",
-        "label": "Low-Latency Networking"
+        "id": "urn:ngm:class:low-latency-network",
+        "label": "Low-Latency Network"
       },
       {
         "id": "urn:ngm:class:real-time",
@@ -242,8 +242,16 @@
         "label": "Best-Effort Delivery"
       },
       {
+        "id": "urn:ngm:class:compute-infrastructure",
+        "label": "Compute Infrastructure"
+      },
+      {
         "id": "urn:ngm:class:overlay-network",
         "label": "Overlay Network"
+      },
+      {
+        "id": "urn:ngm:class:storage-infrastructure",
+        "label": "Storage Infrastructure"
       },
       {
         "id": "urn:ngm:class:application-layer",
@@ -268,6 +276,10 @@
         "label": "Inference Serving"
       },
       {
+        "id": "urn:ngm:class:memory-hierarchy",
+        "label": "Memory Hierarchy"
+      },
+      {
         "id": "urn:ngm:class:edge-computing",
         "label": "Edge Computing"
       },
@@ -276,12 +288,8 @@
         "label": "Blockchain Network"
       },
       {
-        "id": "urn:ngm:class:federated-learning",
-        "label": "Federated Learning"
-      },
-      {
-        "id": "urn:ngm:class:data",
-        "label": "Data"
+        "id": "urn:ngm:class:decentralised-network",
+        "label": "Decentralised Network"
       }
     ],
     "uses": [
@@ -296,6 +304,10 @@
       {
         "id": "urn:ngm:class:traffic-shaping",
         "label": "Traffic Shaping"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -328,8 +340,8 @@
         "label": "Autonomous Systems"
       },
       {
-        "id": "urn:ngm:class:spatial-computing",
-        "label": "Spatial Computing"
+        "id": "urn:ngm:class:internet-of-things",
+        "label": "Internet of Things"
       }
     ],
     "standardizedBy": [
@@ -350,8 +362,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -370,12 +382,24 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:caching",
+        "label": "Caching"
+      },
+      {
         "id": "urn:ngm:class:content-delivery-network",
         "label": "Content Delivery Network"
       },
       {
         "id": "urn:ngm:class:edge-computing",
         "label": "Edge Computing"
+      },
+      {
+        "id": "urn:ngm:class:latency-optimisation",
+        "label": "Latency Optimisation"
+      },
+      {
+        "id": "urn:ngm:class:load-balancing",
+        "label": "Load Balancing"
       },
       {
         "id": "urn:ngm:class:round-trip-time",
@@ -388,18 +412,6 @@
       {
         "id": "urn:ngm:class:internet-infrastructure",
         "label": "Internet Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:latency",
-        "label": "Latency"
-      },
-      {
-        "id": "urn:ngm:class:jitter",
-        "label": "Jitter"
-      },
-      {
-        "id": "urn:ngm:class:network-congestion",
-        "label": "Network Congestion"
       }
     ]
   },

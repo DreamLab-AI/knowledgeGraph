@@ -10,15 +10,18 @@ quality: 0.62
 is-a:
   - urn:ngm:class:middleware
 requires:
-  - urn:ngm:class:real-time-systems
+  - urn:ngm:class:real-time
   - urn:ngm:class:quality-of-service
+  - urn:ngm:class:network-protocol
 enables:
   - urn:ngm:class:autonomous-vehicle
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
+  - urn:ngm:class:robot-operating-system
 implements:
   - urn:ngm:class:middleware
 bridgesTo:
   - urn:ngm:class:robotics
+  - urn:ngm:class:distributed-system
 uses:
   - urn:ngm:class:quality-of-service
   - urn:ngm:class:message-broker
@@ -27,7 +30,7 @@ supports:
   - urn:ngm:class:robot-operating-system
   - urn:ngm:class:interoperability
 partOf:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
 relatedTo:
   - urn:ngm:class:robot-operating-system
   - urn:ngm:class:robot-control

@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Quadratic Funding (QF) is a mechanism-design method for subsidising public goods in which a matching pool is distributed proportionally to the square of the sum of square roots of individual contributions to each project, ensuring that projects with many small donors receive proportionally greater matching than projects with few large donors. Formalised by Vitalik Buterin, Zoe Hitzig, and E. Glen Weyl in the 2018 paper 'Liberal Radicalism', QF is derived from welfare-economics theory as an approximation to the socially optimal provision of public goods under privately observed preferences. It has been deployed on-chain via Gitcoin Grants, where smart contracts automate matching calculations against a community-funded subsidy pool, though it requires robust Sybil resistance mechanisms such as decentralised identity verification to prevent gaming.",
+  "definition": "Quadratic funding (QF) is a [[Mechanism Design|mechanism-design]] rule for financing [[Public Goods]] in which a matching pool tops up individual contributions according to the square of the sum of the square roots of what each project received. Because the subsidy rewards the number of distinct contributors more than the size of their gifts, projects with broad small-donor support outrank those backed by a few large donors. It was proposed in 2018 and has been run mainly through Gitcoin's grant rounds.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:mechanism-design",
@@ -57,10 +57,6 @@
       {
         "id": "urn:ngm:class:dao-governance",
         "label": "DAO Governance"
-      },
-      {
-        "id": "urn:ngm:class:decentralised-autonomous-organisation",
-        "label": "Decentralised Autonomous Organisation"
       },
       {
         "id": "urn:ngm:class:open-source-sustainability",
@@ -151,10 +147,6 @@
       {
         "id": "urn:ngm:class:liberal-radicalism",
         "label": "Liberal Radicalism"
-      },
-      {
-        "id": "urn:ngm:class:collective-action",
-        "label": "Collective Action Problem"
       }
     ]
   },
@@ -308,7 +300,7 @@
         "label": "Cryptoeconomics"
       },
       {
-        "id": "urn:ngm:class:multi-agent-systems",
+        "id": "urn:ngm:class:multi-agent-system",
         "label": "Multi-Agent Systems"
       },
       {
@@ -370,8 +362,8 @@
         "label": "Market Design"
       },
       {
-        "id": "urn:ngm:class:token-economics",
-        "label": "Token Economics"
+        "id": "urn:ngm:class:tokenomics",
+        "label": "Tokenomics"
       },
       {
         "id": "urn:ngm:class:voting-mechanism",
@@ -414,10 +406,6 @@
       "label": "Conviction Voting"
     },
     {
-      "slug": "conviction-voting",
-      "label": "Conviction Voting"
-    },
-    {
       "slug": "dao-analytics",
       "label": "DAO Analytics"
     },
@@ -454,5 +442,82 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/1809.06421v2"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/list/econ/2018-09"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.microsoft.com/en-us/research/publication/liberal-radicalism-a-flexible-design-for-philanthropic-matching-funds/?lang=fr-ca"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://gov.gitcoin.co/t/gg24-oss-quadratic-funding-results/24782"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://gitcoin.co/impact"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://docs.oso.xyz/blog/gitcoin-grants-impact/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://gitcoin.co/apps/gitcoin-grants-stack"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://regen-toolkit.superbenefit.dev/gitcoin-grants-qf/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://gov.gitcoin.co/t/passed-gg20-program-round-matching-results/18816"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://support.passport.human.tech/partner-campaigns/gitcoin-grants-22"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://ethresear.ch/t/three-fundamental-problems-in-ethereum-public-goods-funding-a-research-agenda/23474"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://gov.optimism.io/t/collective-year-4-budget-update-and-year-5-budget-outlook/10796"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://caper.network/wiki/dao-governance/concepts/treasury/retroactive-public-goods-funding"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://gitcoin.co/campaigns/gitcoin-grants-24-gg24"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.web3grant.com/grants/gitcoin-grants"
+    }
+  ]
 }

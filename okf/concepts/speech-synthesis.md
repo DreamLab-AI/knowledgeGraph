@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: SpeechSynthesis
 resource: urn:ngm:class:speech-synthesis
-domain: ai
+domain: artificial-intelligence
 description: Speech synthesis, or text-to-speech (TTS), is the artificial generation of human speech from text or linguistic representations using computational models that map phonetic, prosodic, and acoustic features to waveform output. Modern neural TTS systems use end-to-end deep learning pipelines—typically a text front-end, an acoustic model (Tacotron, FastSpeech, or diffusion-based), and a neural vocode
 maturity: established
 quality: 0.8
@@ -16,7 +16,7 @@ uses:
   - urn:ngm:class:deep-learning
   - urn:ngm:class:neural-network-architecture
 relatedTo:
-  - urn:ngm:class:speech-recognition
+  - urn:ngm:class:automatic-speech-recognition
   - urn:ngm:class:voice-cloning
   - urn:ngm:class:natural-language-processing
   - urn:ngm:class:audio-processing

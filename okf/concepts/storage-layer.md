@@ -14,7 +14,7 @@ hasPart:
   - urn:ngm:class:block-storage
   - urn:ngm:class:cache-layer
   - urn:ngm:class:object-storage
-  - urn:ngm:class:database-system
+  - urn:ngm:class:database
 requires:
   - urn:ngm:class:file-system
   - urn:ngm:class:network-connectivity

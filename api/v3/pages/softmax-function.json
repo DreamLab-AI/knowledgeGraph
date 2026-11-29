@@ -63,8 +63,8 @@
     "contrastsWith": [],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       }
     ],
     "uses": [
@@ -79,8 +79,8 @@
     ],
     "supports": [
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       }
     ],
     "standardizedBy": [],
@@ -253,10 +253,6 @@
       {
         "id": "urn:ngm:class:recurrent-neural-network",
         "label": "Recurrent Neural Network"
-      },
-      {
-        "id": "urn:ngm:class:transformer-architecture",
-        "label": "Transformer Architecture"
       }
     ],
     "standardizedBy": [
@@ -305,20 +301,20 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
+      },
+      {
+        "id": "urn:ngm:class:ai-governance",
+        "label": "AI Governance"
       }
     ]
   },
   "wikilinks": [],
   "backlinks": [
     {
-      "slug": "attention-mechanisms",
-      "label": "Attention Mechanisms"
+      "slug": "attention-mechanism",
+      "label": "Attention Mechanism"
     },
     {
       "slug": "attention-weight",
@@ -327,6 +323,18 @@
     {
       "slug": "cross-entropy-loss",
       "label": "Cross-Entropy Loss"
+    },
+    {
+      "slug": "logistic-regression",
+      "label": "Logistic Regression"
+    },
+    {
+      "slug": "negative-log-likelihood",
+      "label": "Negative Log-Likelihood"
+    },
+    {
+      "slug": "word2vec",
+      "label": "Word2Vec"
     }
   ],
   "reviewBinding": {

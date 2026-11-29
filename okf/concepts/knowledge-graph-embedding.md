@@ -23,7 +23,7 @@ implements:
 bridgesTo:
   - urn:ngm:class:knowledge-graph
 uses:
-  - urn:ngm:class:vector-embedding
+  - urn:ngm:class:embedding
   - urn:ngm:class:graph-neural-network
   - urn:ngm:class:embedding
 supports:

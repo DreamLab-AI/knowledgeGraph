@@ -94,6 +94,10 @@
   ],
   "backlinks": [
     {
+      "slug": "expert-elicitation",
+      "label": "Expert Elicitation"
+    },
+    {
       "slug": "supply-chain-performance-measure",
       "label": "Supply Chain Performance Measure"
     }

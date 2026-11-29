@@ -23,8 +23,8 @@ dependsOn:
   - urn:ngm:class:threat-intelligence-platform
   - urn:ngm:class:network-traffic-analysis
 contrastsWith:
-  - urn:ngm:class:security-information-and-event-management
-  - urn:ngm:class:intrusion-detection-system
+  - urn:ngm:class:siem
+  - urn:ngm:class:intrusion-detection
 uses:
   - urn:ngm:class:behavioural-analytics
   - urn:ngm:class:machine-learning
@@ -36,7 +36,6 @@ relatedTo:
   - urn:ngm:class:penetration-testing
   - urn:ngm:class:mitre-attack
   - urn:ngm:class:anomaly-detection
-  - urn:ngm:class:mitre-atlas
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

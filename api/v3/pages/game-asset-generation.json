@@ -18,8 +18,8 @@
   "definition": "Game asset generation is the automated or semi-automated production of digital resources \u2014 including 3D meshes, textures, animations, sound effects, and narrative content \u2014 used in interactive entertainment, employing procedural algorithms, machine learning models, or generative AI to reduce manual authoring costs, accelerate iteration cycles, and enable content scale impossible through purely human workflows.",
   "subClassOf": [
     {
-      "id": "urn:ngm:class:procedural-content-generation",
-      "label": "Procedural Content Generation"
+      "id": "urn:ngm:class:procedural-generation",
+      "label": "Procedural Generation"
     }
   ],
   "entityType": "Class",
@@ -117,6 +117,14 @@
         "label": "Grammar System"
       },
       {
+        "id": "urn:ngm:class:l-system",
+        "label": "L-System"
+      },
+      {
+        "id": "urn:ngm:class:noise-function",
+        "label": "Noise Function"
+      },
+      {
         "id": "urn:ngm:class:noise-function-library",
         "label": "Noise Function Library"
       },
@@ -125,16 +133,8 @@
         "label": "Rule-Based Generator"
       },
       {
-        "id": "urn:ngm:class:3-d-asset",
-        "label": "3D Asset"
-      },
-      {
-        "id": "urn:ngm:class:avatar",
-        "label": "Avatar"
-      },
-      {
-        "id": "urn:ngm:class:digital-asset",
-        "label": "Digital Asset"
+        "id": "urn:ngm:class:voronoi-diagram",
+        "label": "Voronoi Diagram"
       }
     ],
     "requires": [
@@ -145,6 +145,14 @@
       {
         "id": "urn:ngm:class:algorithmic-framework",
         "label": "Algorithmic Framework"
+      },
+      {
+        "id": "urn:ngm:class:game-engine",
+        "label": "Game Engine"
+      },
+      {
+        "id": "urn:ngm:class:rendering-pipeline",
+        "label": "Rendering Pipeline"
       },
       {
         "id": "urn:ngm:class:texture-generation-system",
@@ -161,14 +169,6 @@
       {
         "id": "urn:ngm:class:real-time-rendering",
         "label": "Real-Time Rendering"
-      },
-      {
-        "id": "urn:ngm:class:sensor-fusion",
-        "label": "Sensor Fusion"
-      },
-      {
-        "id": "urn:ngm:class:cognitive-science",
-        "label": "Cognitive Science"
       }
     ],
     "enables": [
@@ -181,28 +181,28 @@
         "label": "Dynamic Environments"
       },
       {
+        "id": "urn:ngm:class:infinite-world",
+        "label": "Infinite World"
+      },
+      {
         "id": "urn:ngm:class:infinite-world-generation",
         "label": "Infinite World Generation"
+      },
+      {
+        "id": "urn:ngm:class:level-design",
+        "label": "Level Design"
+      },
+      {
+        "id": "urn:ngm:class:procedural-terrain",
+        "label": "Procedural Terrain"
       },
       {
         "id": "urn:ngm:class:unique-content-variation",
         "label": "Unique Content Variation"
       },
       {
-        "id": "urn:ngm:class:immersive-entertainment",
-        "label": "Immersive Entertainment"
-      },
-      {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
-      },
-      {
-        "id": "urn:ngm:class:immersive-computing",
-        "label": "Immersive Computing"
-      },
-      {
-        "id": "urn:ngm:class:metaverse",
-        "label": "Metaverse"
+        "id": "urn:ngm:class:world-building",
+        "label": "World Building"
       }
     ],
     "dependsOn": [
@@ -215,15 +215,33 @@
         "label": "L-Systems"
       },
       {
-        "id": "urn:ngm:class:machine-learning-discipline-models",
-        "label": "Machine Learning Models"
+        "id": "urn:ngm:class:machine-learning-discipline-model",
+        "label": "Machine Learning Model"
       },
       {
         "id": "urn:ngm:class:perlin-noise",
         "label": "Perlin Noise"
       }
     ],
+    "implements": [
+      {
+        "id": "urn:ngm:class:parametric-design-methodology",
+        "label": "Parametric Design"
+      },
+      {
+        "id": "urn:ngm:class:stochastic-modelling",
+        "label": "Stochastic Modelling"
+      }
+    ],
     "contrastsWith": [
+      {
+        "id": "urn:ngm:class:hand-crafted-level-design",
+        "label": "Hand-Crafted Level Design"
+      },
+      {
+        "id": "urn:ngm:class:manual-content-authoring",
+        "label": "Manual Content Authoring"
+      },
       {
         "id": "urn:ngm:class:pervasive-computing",
         "label": "Pervasive Computing"
@@ -234,6 +252,18 @@
       }
     ],
     "bridgesTo": [
+      {
+        "id": "urn:ngm:class:generative-ai",
+        "label": "Generative AI"
+      },
+      {
+        "id": "urn:ngm:class:latent-diffusion",
+        "label": "Latent Diffusion Model"
+      },
+      {
+        "id": "urn:ngm:class:style-transfer",
+        "label": "Neural Style Transfer"
+      },
       {
         "id": "urn:ngm:class:3-d-reconstruction",
         "label": "3D Reconstruction"
@@ -253,21 +283,25 @@
       {
         "id": "urn:ngm:class:geodesy",
         "label": "Geodesy"
-      },
-      {
-        "id": "urn:ngm:class:gesture-recognition",
-        "label": "Gesture Recognition"
-      },
-      {
-        "id": "urn:ngm:class:location-based-service",
-        "label": "Location Based Service"
-      },
-      {
-        "id": "urn:ngm:class:augmented-reality",
-        "label": "Augmented Reality"
       }
     ],
     "uses": [
+      {
+        "id": "urn:ngm:class:3-d-content-generation",
+        "label": "3D Content Generation"
+      },
+      {
+        "id": "urn:ngm:class:noise-function-library",
+        "label": "Noise Function Library"
+      },
+      {
+        "id": "urn:ngm:class:random-seed",
+        "label": "Random Seed"
+      },
+      {
+        "id": "urn:ngm:class:spatial-index",
+        "label": "Spatial Indexing"
+      },
       {
         "id": "urn:ngm:class:computer-vision",
         "label": "Computer Vision"
@@ -283,25 +317,21 @@
       {
         "id": "urn:ngm:class:gpu-computing",
         "label": "GPU Computing"
-      },
-      {
-        "id": "urn:ngm:class:hand-tracking",
-        "label": "Hand Tracking"
-      },
-      {
-        "id": "urn:ngm:class:haptic-feedback",
-        "label": "Haptic Feedback"
-      },
-      {
-        "id": "urn:ngm:class:head-mounted-display",
-        "label": "Head-Mounted Display"
-      },
-      {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
       }
     ],
     "supports": [
+      {
+        "id": "urn:ngm:class:open-world-game",
+        "label": "Open-World Game"
+      },
+      {
+        "id": "urn:ngm:class:simulation",
+        "label": "Simulation"
+      },
+      {
+        "id": "urn:ngm:class:virtual-world",
+        "label": "Virtual World"
+      },
       {
         "id": "urn:ngm:class:ai-ethics",
         "label": "AI Ethics"
@@ -329,6 +359,22 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:computational-creativity",
+        "label": "Computational Creativity"
+      },
+      {
+        "id": "urn:ngm:class:content-creation",
+        "label": "Algorithmic Content Creation"
+      },
+      {
+        "id": "urn:ngm:class:generative-design",
+        "label": "Generative Design"
+      },
+      {
+        "id": "urn:ngm:class:metaverse-content-pipeline",
+        "label": "Metaverse Content Pipeline"
+      },
+      {
         "id": "urn:ngm:class:avatar-system",
         "label": "Avatar System"
       },
@@ -343,22 +389,6 @@
       {
         "id": "urn:ngm:class:extended-reality",
         "label": "Extended Reality"
-      },
-      {
-        "id": "urn:ngm:class:immersive-experience",
-        "label": "Immersive Experience"
-      },
-      {
-        "id": "urn:ngm:class:positioning-navigation-and-timing",
-        "label": "Positioning Navigation and Timing"
-      },
-      {
-        "id": "urn:ngm:class:affective-computing",
-        "label": "Affective Computing"
-      },
-      {
-        "id": "urn:ngm:class:conversational-ai",
-        "label": "Conversational AI"
       }
     ]
   },
@@ -373,8 +403,8 @@
       "label": "Concept Art"
     },
     {
-      "slug": "diffusion-models",
-      "label": "Diffusion Models"
+      "slug": "diffusion-model",
+      "label": "Diffusion Model"
     },
     {
       "slug": "proprietary-image-generation",

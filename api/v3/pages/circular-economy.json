@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Systemic economic model that eliminates waste and keeps materials, components, and products in use at their highest value for as long as possible through restorative and regenerative design, distinguished from the linear \"take-make-dispose\" paradigm by organising economic activity around three fo...",
+  "definition": "A circular economy is an economic system that decouples activity from the consumption of finite resources by designing out waste and pollution, keeping products, components and materials in use at their highest value through maintenance, reuse, refurbishment, remanufacture and recycling, and regenerating natural systems. It is the counter-model to the linear take-make-waste economy; ISO 59004:2024 standardises its vocabulary and principles and gives organisations guidance on implementing it.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:infra-legal-and-regulatory",
@@ -90,10 +90,6 @@
       {
         "id": "urn:ngm:class:product-as-a-service",
         "label": "Product-as-a-Service"
-      },
-      {
-        "id": "urn:ngm:class:waste-management",
-        "label": "Waste Hierarchy"
       }
     ],
     "requires": [
@@ -120,10 +116,6 @@
       {
         "id": "urn:ngm:class:waste-management",
         "label": "Waste Management"
-      },
-      {
-        "id": "urn:ngm:class:traceability",
-        "label": "Material Traceability"
       },
       {
         "id": "urn:ngm:class:stakeholder-collaboration",
@@ -254,6 +246,10 @@
       {
         "id": "urn:ngm:class:economic-model",
         "label": "Economic Model"
+      },
+      {
+        "id": "urn:ngm:class:circular-supply-chain",
+        "label": "Circular Supply Chain"
       }
     ],
     "uses": [
@@ -296,6 +292,10 @@
       {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twins"
+      },
+      {
+        "id": "urn:ngm:class:blockchain-provenance",
+        "label": "Blockchain Provenance"
       }
     ],
     "supports": [
@@ -326,10 +326,6 @@
       {
         "id": "urn:ngm:class:neural-network-text-tokenisation",
         "label": "Neural Network Text Tokenisation"
-      },
-      {
-        "id": "urn:ngm:class:sustainable-development-goals",
-        "label": "SDGs"
       }
     ],
     "standardizedBy": [
@@ -364,10 +360,6 @@
       {
         "id": "urn:ngm:class:iso-59004",
         "label": "ISO 59004"
-      },
-      {
-        "id": "urn:ngm:class:gs1-epcis",
-        "label": "EPCIS"
       }
     ],
     "partOf": [],
@@ -411,6 +403,10 @@
       {
         "id": "urn:ngm:class:waste-management",
         "label": "Waste Management"
+      },
+      {
+        "id": "urn:ngm:class:resource-efficiency",
+        "label": "Resource Efficiency"
       }
     ]
   },
@@ -446,9 +442,14 @@
       "slug": "infrastructure"
     },
     {
-      "id": "urn:ngm:class:mathematical-modelling",
-      "label": "Mathematical Modelling",
-      "slug": "mathematical-modelling"
+      "id": "urn:ngm:class:mathematical-model",
+      "label": "Mathematical Model",
+      "slug": "mathematical-model"
+    },
+    {
+      "id": "urn:ngm:class:systems-theory",
+      "label": "Systems Theory",
+      "slug": "systems-theory"
     },
     {
       "id": "urn:ngm:class:ai-research-area",
@@ -476,6 +477,11 @@
       "slug": "infra-computing-and-cloud"
     },
     {
+      "id": "urn:ngm:class:model",
+      "label": "Model",
+      "slug": "model"
+    },
+    {
       "id": "urn:ngm:class:scientific-machine-learning",
       "label": "Scientific Machine Learning",
       "slug": "scientific-machine-learning"
@@ -486,9 +492,29 @@
       "slug": "social-science"
     },
     {
+      "id": "urn:ngm:class:software-engineering",
+      "label": "Software Engineering",
+      "slug": "software-engineering"
+    },
+    {
+      "id": "urn:ngm:class:ai-technique",
+      "label": "AI Technique",
+      "slug": "ai-technique"
+    },
+    {
       "id": "urn:ngm:class:applied-mathematics",
       "label": "Applied Mathematics",
       "slug": "applied-mathematics"
+    },
+    {
+      "id": "urn:ngm:class:computer-science",
+      "label": "Computer Science",
+      "slug": "computer-science"
+    },
+    {
+      "id": "urn:ngm:class:infra-software-engineering",
+      "label": "Software Engineering (Infrastructure)",
+      "slug": "infra-software-engineering"
     },
     {
       "id": "urn:ngm:class:machine-learning",
@@ -499,11 +525,6 @@
       "id": "urn:ngm:class:scientific-discovery",
       "label": "Scientific Discovery",
       "slug": "scientific-discovery"
-    },
-    {
-      "id": "urn:ngm:class:ai-technique",
-      "label": "AI Technique",
-      "slug": "ai-technique"
     },
     {
       "id": "urn:ngm:class:artificial-intelligence-core",
@@ -535,8 +556,8 @@
         "label": "GDPR Compliance"
       },
       {
-        "id": "urn:ngm:class:intellectual-property-rights-framework",
-        "label": "Intellectual Property Rights Framework"
+        "id": "urn:ngm:class:intellectual-property-rights",
+        "label": "Intellectual Property Rights"
       },
       {
         "id": "urn:ngm:class:legal-framework",
@@ -645,7 +666,7 @@
         "label": "Econometrics"
       },
       {
-        "id": "urn:ngm:class:mathematical-modelling",
+        "id": "urn:ngm:class:mathematical-model",
         "label": "Mathematical Modelling"
       },
       {
@@ -683,8 +704,8 @@
         "label": "Service Level Agreement"
       },
       {
-        "id": "urn:ngm:class:bayesian-inference",
-        "label": "Bayesian Inference"
+        "id": "urn:ngm:class:algorithm",
+        "label": "Algorithm"
       }
     ],
     "contrastsWith": [
@@ -731,8 +752,8 @@
         "label": "Federated Learning"
       },
       {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       },
       {
         "id": "urn:ngm:class:behavioural-science",
@@ -865,6 +886,10 @@
       {
         "id": "urn:ngm:class:computing-infrastructure",
         "label": "Computing Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:simulation",
+        "label": "Simulation"
       },
       {
         "id": "urn:ngm:class:machine-learning",
@@ -1242,6 +1267,10 @@
       "label": "Supply Chain Traceability"
     },
     {
+      "slug": "systems-thinking",
+      "label": "Systems Thinking"
+    },
+    {
       "slug": "waste-management",
       "label": "Waste Management"
     },
@@ -1254,5 +1283,152 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "emf-overview",
+      "rel": "reference",
+      "resource": "https://www.ellenmacarthurfoundation.org/topics/circular-economy-introduction/overview"
+    },
+    {
+      "id": "emf-glossary",
+      "rel": "reference",
+      "resource": "https://www.ellenmacarthurfoundation.org/topics/circular-economy-introduction/glossary/"
+    },
+    {
+      "id": "iso-59004",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/80648.html"
+    },
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.ellenmacarthurfoundation.org/circular-economy-principles"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.ellenmacarthurfoundation.org/the-circular-economy-in-detail-deep-dive"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://gfhsforum.org/content?article_id=550"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.inexpeditions.com/en/immersion/kalundborg-symbiosis"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/j.resconrec.2017.09.005"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/80649.html"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/80650.html"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.iso.org/committee/7203984/x/catalogue/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://circulars.iclei.org/wp-content/uploads/2025/06/CGR-2025-Report-compressed.pdf"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Circular_economy_-_material_flows"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.itu.int/en/mediacentre/Pages/PR-2024-03-20-e-waste-recycling.aspx"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://enterprise.gov.ie/en/what-we-do/the-business-environment/ecodesign-for-sustainable-products/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://digital-link.com/guides/espr-working-plan-2025-2030/"
+    },
+    {
+      "id": "15",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2023/1542/oj/eng"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.element.com/resources/articles/eu-battery-regulation-compliance-deadlines"
+    },
+    {
+      "id": "17",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025R0040"
+    },
+    {
+      "id": "18",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/dir/2024/1799/2026-07-31/eng"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://environment.ec.europa.eu/strategy/circular-economy_en"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://data.consilium.europa.eu/doc/document/ST-5031-2026-INIT/en/pdf"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://erp-recycling.org/news-and-events/2026/11/circular-economy-act-proposal-expected-on-2-december/"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://www.europarl.europa.eu/RegData/etudes/BRIE/2026/782628/EPRS_BRI(2026)782628_EN.pdf"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/publications/uk-critical-minerals-strategy/vision-2035-critical-minerals-strategy"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/publications/deposit-return-scheme-for-drinks-containers-policy-statements/deposit-return-scheme-for-drinks-containers-joint-policy-statement"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://www.parliament.scot/~/media/committ/10647/Clerk_Paper_3"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/publications/extended-producer-responsibility-for-packaging-2025-base-fees/extended-producer-responsibility-for-packaging-2025-base-fees"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://questions-statements.parliament.uk/written-questions/detail/2026-10-20/36546"
+    }
+  ]
 }

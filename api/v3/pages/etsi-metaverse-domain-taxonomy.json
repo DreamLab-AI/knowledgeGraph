@@ -34,11 +34,7 @@
     "requires": [],
     "enables": [
       {
-        "id": "urn:ngm:class:interoperability-standards",
-        "label": "Standards Interoperability"
-      },
-      {
-        "id": "urn:ngm:class:interoperability-standards",
+        "id": "urn:ngm:class:interoperability-standard",
         "label": "Standards Interoperability"
       }
     ],
@@ -352,8 +348,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [

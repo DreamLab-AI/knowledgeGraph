@@ -29,7 +29,7 @@ contrastsWith:
 bridgesTo:
   - urn:ngm:class:data-structure
   - urn:ngm:class:zero-knowledge-proof
-  - urn:ngm:class:cross-chain-interoperability
+  - urn:ngm:class:blockchain-interoperability
 uses:
   - urn:ngm:class:cryptographic-hash-function
   - urn:ngm:class:content-identifier
@@ -41,7 +41,7 @@ partOf:
   - urn:ngm:class:ipld
 relatedTo:
   - urn:ngm:class:merkle-tree
-  - urn:ngm:class:distributed-ledger-technology
+  - urn:ngm:class:distributed-ledger
   - urn:ngm:class:git
   - urn:ngm:class:filecoin
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}

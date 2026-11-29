@@ -150,11 +150,6 @@
       "slug": "state-machine-replication"
     },
     {
-      "id": "urn:ngm:class:blockchain-technology",
-      "label": "Blockchain Technology",
-      "slug": "blockchain-technology"
-    },
-    {
       "id": "urn:ngm:class:cat-ai-infrastructure",
       "label": "AI Infrastructure (Artificial Intelligence)",
       "slug": "cat-ai-infrastructure"
@@ -165,9 +160,14 @@
       "slug": "communication-protocol"
     },
     {
-      "id": "urn:ngm:class:distributed-systems",
-      "label": "Distributed Systems",
-      "slug": "distributed-systems"
+      "id": "urn:ngm:class:distributed-ledger",
+      "label": "Distributed Ledger",
+      "slug": "distributed-ledger"
+    },
+    {
+      "id": "urn:ngm:class:distributed-system",
+      "label": "Distributed System",
+      "slug": "distributed-system"
     },
     {
       "id": "urn:ngm:class:infrastructure",
@@ -180,6 +180,11 @@
       "slug": "ai-research-area"
     },
     {
+      "id": "urn:ngm:class:append-only-log",
+      "label": "Append-Only Log",
+      "slug": "append-only-log"
+    },
+    {
       "id": "urn:ngm:class:artificial-intelligence",
       "label": "Artificial Intelligence",
       "slug": "artificial-intelligence"
@@ -190,14 +195,9 @@
       "slug": "communication-infrastructure"
     },
     {
-      "id": "urn:ngm:class:digital-infrastructure",
-      "label": "Digital Infrastructure",
-      "slug": "digital-infrastructure"
-    },
-    {
-      "id": "urn:ngm:class:distributed-ledger-technology",
-      "label": "Distributed Ledger Technology",
-      "slug": "distributed-ledger-technology"
+      "id": "urn:ngm:class:data-structure",
+      "label": "Data Structure",
+      "slug": "data-structure"
     },
     {
       "id": "urn:ngm:class:human-robot-interaction",
@@ -210,9 +210,29 @@
       "slug": "information-architecture"
     },
     {
+      "id": "urn:ngm:class:multi-party-database",
+      "label": "Multi-Party Database",
+      "slug": "multi-party-database"
+    },
+    {
+      "id": "urn:ngm:class:network-component",
+      "label": "Network Component",
+      "slug": "network-component"
+    },
+    {
       "id": "urn:ngm:class:ai-infrastructure",
       "label": "AI Infrastructure",
       "slug": "ai-infrastructure"
+    },
+    {
+      "id": "urn:ngm:class:bc-network-component",
+      "label": "Network Component (Blockchain)",
+      "slug": "bc-network-component"
+    },
+    {
+      "id": "urn:ngm:class:dc-protocol-and-infra",
+      "label": "Protocol and Infrastructure",
+      "slug": "dc-protocol-and-infra"
     },
     {
       "id": "urn:ngm:class:knowledge-organization-system",
@@ -220,19 +240,14 @@
       "slug": "knowledge-organization-system"
     },
     {
+      "id": "urn:ngm:class:network-architecture",
+      "label": "Network Architecture",
+      "slug": "network-architecture"
+    },
+    {
       "id": "urn:ngm:class:robotics",
       "label": "Robotics",
       "slug": "robotics"
-    },
-    {
-      "id": "urn:ngm:class:roboticsdomain",
-      "label": "RoboticsDomain",
-      "slug": "roboticsdomain"
-    },
-    {
-      "id": "urn:ngm:class:automation",
-      "label": "Automation",
-      "slug": "automation"
     },
     {
       "id": "urn:ngm:class:software-engineering",
@@ -240,9 +255,29 @@
       "slug": "software-engineering"
     },
     {
+      "id": "urn:ngm:class:ai-model-architecture",
+      "label": "AI Model Architecture",
+      "slug": "ai-model-architecture"
+    },
+    {
+      "id": "urn:ngm:class:automation",
+      "label": "Automation",
+      "slug": "automation"
+    },
+    {
       "id": "urn:ngm:class:computer-science",
       "label": "Computer Science",
       "slug": "computer-science"
+    },
+    {
+      "id": "urn:ngm:class:digital-infrastructure",
+      "label": "Digital Infrastructure",
+      "slug": "digital-infrastructure"
+    },
+    {
+      "id": "urn:ngm:class:distributed-collaboration",
+      "label": "Distributed Collaboration",
+      "slug": "distributed-collaboration"
     },
     {
       "id": "urn:ngm:class:infra-software-engineering",
@@ -287,8 +322,8 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:asic-hardware",
-        "label": "ASIC Hardware"
+        "id": "urn:ngm:class:asic",
+        "label": "ASIC"
       },
       {
         "id": "urn:ngm:class:cooling-system",
@@ -315,8 +350,8 @@
         "label": "Blockchain Network"
       },
       {
-        "id": "urn:ngm:class:cryptographic-hash",
-        "label": "Cryptographic Hash"
+        "id": "urn:ngm:class:consensus",
+        "label": "Consensus"
       }
     ],
     "enables": [
@@ -345,8 +380,8 @@
         "label": "Transaction Confirmation"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       },
       {
         "id": "urn:ngm:class:immutability",
@@ -371,8 +406,8 @@
         "label": "Power Purchase Agreement"
       },
       {
-        "id": "urn:ngm:class:semiconductor-fabrication",
-        "label": "Semiconductor Fabrication"
+        "id": "urn:ngm:class:semiconductor-manufacturing",
+        "label": "Semiconductor Manufacturing"
       },
       {
         "id": "urn:ngm:class:sha-256",
@@ -389,16 +424,16 @@
     ],
     "implements": [
       {
+        "id": "urn:ngm:class:bitcoin-proof-of-work-protocol-halving",
+        "label": "Bitcoin Halving"
+      },
+      {
         "id": "urn:ngm:class:coinbase-reward-distribution",
         "label": "Coinbase Reward Distribution"
       },
       {
         "id": "urn:ngm:class:difficulty-adjustment",
         "label": "Difficulty Adjustment Algorithm"
-      },
-      {
-        "id": "urn:ngm:class:halving-schedule",
-        "label": "Halving Schedule"
       },
       {
         "id": "urn:ngm:class:longest-chain-rule",
@@ -457,36 +492,36 @@
     ],
     "bridgesTo": [
       {
+        "id": "urn:ngm:class:energy-consumption",
+        "label": "Energy Consumption"
+      },
+      {
         "id": "urn:ngm:class:infra-security-and-identity",
         "label": "Security and Identity"
+      },
+      {
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
+      },
+      {
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
+      },
+      {
+        "id": "urn:ngm:class:consensus",
+        "label": "Consensus"
       },
       {
         "id": "urn:ngm:class:coordination-protocol",
         "label": "Coordination Protocol"
       },
       {
-        "id": "urn:ngm:class:semiconductor-manufacturing",
-        "label": "Semiconductor Manufacturing"
+        "id": "urn:ngm:class:governance",
+        "label": "Governance"
       },
       {
-        "id": "urn:ngm:class:practical-byzantine-fault-tolerance",
-        "label": "Practical Byzantine Fault Tolerance"
-      },
-      {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
-      },
-      {
-        "id": "urn:ngm:class:ai-energy-optimisation",
-        "label": "AI Energy Optimisation"
-      },
-      {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
-      },
-      {
-        "id": "urn:ngm:class:telecollaboration",
-        "label": "Telecollaboration"
+        "id": "urn:ngm:class:proof-of-stake",
+        "label": "Proof of Stake"
       }
     ],
     "uses": [
@@ -549,12 +584,12 @@
         "label": "Cross-Chain Bridge"
       },
       {
-        "id": "urn:ngm:class:cross-chain-bridges",
-        "label": "Cross-Chain Bridges"
-      },
-      {
         "id": "urn:ngm:class:data-availability",
         "label": "Data Availability"
+      },
+      {
+        "id": "urn:ngm:class:decentralised-finance",
+        "label": "Decentralised Finance"
       }
     ],
     "standardizedBy": [
@@ -593,8 +628,36 @@
     ],
     "partOf": [
       {
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
+      },
+      {
+        "id": "urn:ngm:class:computer-science",
+        "label": "Computer Science"
+      },
+      {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
+      },
+      {
+        "id": "urn:ngm:class:blockchain-network",
+        "label": "Blockchain Network"
+      },
+      {
+        "id": "urn:ngm:class:network-architecture",
+        "label": "Network Architecture"
+      },
+      {
+        "id": "urn:ngm:class:network-infrastructure",
+        "label": "Network Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:telecommunications-infrastructure",
+        "label": "Telecommunications Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:deep-learning",
+        "label": "Deep Learning System"
       }
     ],
     "relatedTo": [
@@ -611,24 +674,24 @@
         "label": "Bitcoin Proof-of-Work Protocol"
       },
       {
+        "id": "urn:ngm:class:bitcoin-proof-of-work-protocol-centralisation-risks",
+        "label": "Bitcoin Centralisation Risks"
+      },
+      {
+        "id": "urn:ngm:class:bitcoin-proof-of-work-protocol-environmental-issues",
+        "label": "Bitcoin Environmental Issues"
+      },
+      {
+        "id": "urn:ngm:class:bitcoin-proof-of-work-protocol-halving",
+        "label": "Bitcoin Halving"
+      },
+      {
         "id": "urn:ngm:class:demand-response",
         "label": "Demand Response"
       },
       {
-        "id": "urn:ngm:class:halving",
-        "label": "Halving"
-      },
-      {
-        "id": "urn:ngm:class:hash-rate",
-        "label": "Hash Rate"
-      },
-      {
-        "id": "urn:ngm:class:mining-pool",
-        "label": "Mining Pool"
-      },
-      {
-        "id": "urn:ngm:class:renewable-energy",
-        "label": "Renewable Energy"
+        "id": "urn:ngm:class:demand-response-mining",
+        "label": "Demand Response Mining"
       }
     ]
   },

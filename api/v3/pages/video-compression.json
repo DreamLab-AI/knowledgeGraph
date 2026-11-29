@@ -100,10 +100,6 @@
         "label": "H.265/HEVC"
       },
       {
-        "id": "urn:ngm:class:av1-codec",
-        "label": "AV1"
-      },
-      {
         "id": "urn:ngm:class:vp9-codec",
         "label": "VP9"
       }
@@ -332,12 +328,12 @@
     ],
     "supports": [
       {
-        "id": "urn:ngm:class:ai-inference",
-        "label": "Efficient Inference"
-      },
-      {
         "id": "urn:ngm:class:edge-ai",
         "label": "Edge AI"
+      },
+      {
+        "id": "urn:ngm:class:inference",
+        "label": "Efficient Inference"
       },
       {
         "id": "urn:ngm:class:tiny-ml",
@@ -368,10 +364,6 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
       },
@@ -382,6 +374,10 @@
       {
         "id": "urn:ngm:class:ai-technique",
         "label": "AI Technique"
+      },
+      {
+        "id": "urn:ngm:class:responsible-ai",
+        "label": "Responsible AI"
       }
     ]
   },
@@ -429,8 +425,8 @@
       "label": "SMPTE ST 2128"
     },
     {
-      "slug": "variational-autoencoders",
-      "label": "Variational Autoencoders"
+      "slug": "variational-autoencoder",
+      "label": "Variational Autoencoder"
     }
   ],
   "reviewBinding": {

@@ -90,8 +90,8 @@
     "standardizedBy": [],
     "partOf": [
       {
-        "id": "urn:ngm:class:database-system",
-        "label": "Database System"
+        "id": "urn:ngm:class:database",
+        "label": "Database"
       }
     ],
     "relatedTo": [
@@ -174,8 +174,8 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:database-system",
-        "label": "Database System"
+        "id": "urn:ngm:class:database",
+        "label": "Database"
       },
       {
         "id": "urn:ngm:class:file-system",
@@ -332,6 +332,10 @@
       {
         "id": "urn:ngm:class:lsm-tree",
         "label": "LSM Tree"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -344,8 +348,8 @@
         "label": "Event Driven Architecture"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:ai-infrastructure",
@@ -382,8 +386,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -402,16 +406,16 @@
         "label": "Backup and Recovery"
       },
       {
-        "id": "urn:ngm:class:data-serialization",
-        "label": "Data Serialisation"
-      },
-      {
         "id": "urn:ngm:class:distributed-computing",
         "label": "Distributed Computing"
       },
       {
-        "id": "urn:ngm:class:replication-system",
-        "label": "Replication System"
+        "id": "urn:ngm:class:replication",
+        "label": "Replication"
+      },
+      {
+        "id": "urn:ngm:class:serialisation",
+        "label": "Data Serialisation"
       },
       {
         "id": "urn:ngm:class:data-architecture",

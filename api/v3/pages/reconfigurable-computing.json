@@ -35,8 +35,8 @@
     "bridgesTo": [],
     "uses": [
       {
-        "id": "urn:ngm:class:field-programmable-gate-array",
-        "label": "Field-Programmable Gate Array"
+        "id": "urn:ngm:class:fpga",
+        "label": "FPGA"
       }
     ],
     "supports": [],
@@ -123,12 +123,12 @@
         "label": "Network Infrastructure"
       },
       {
-        "id": "urn:ngm:class:networking-infrastructure",
-        "label": "Networking Infrastructure"
-      },
-      {
         "id": "urn:ngm:class:storage-infrastructure",
         "label": "Storage Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:display-hardware",
+        "label": "Display Hardware"
       }
     ],
     "requires": [
@@ -343,8 +343,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [

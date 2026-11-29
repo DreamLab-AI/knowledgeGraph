@@ -4,15 +4,15 @@ type: Class
 title: RGB and Client Side Validation
 resource: urn:ngm:class:rgb-and-client-side-validation
 domain: blockchain
-description: RGB and Client-Side Validation (CSV) is a Bitcoin-native Layer 3 smart contract system and cryptographic architecture invented by Dr. Peter Todd (foundational client-side validation theory, 2016–2019) and brought to production implementation by Dr.
+description: RGB is a smart-contract and asset-issuance system for Bitcoin and the Lightning Network built on client-side validation, in which contract state and history are kept and checked off-chain by the parties concerned, while the blockchain supplies only a tamper-evident commitment that each piece of state can be advanced once. The approach descends from Peter Todd's single-use seal work and was develop
 maturity: established
 quality: 0.54
 is-a:
   - urn:ngm:class:bc-protocol-and-consensus
-  - urn:ngm:class:client-side-validation-theory
+  - urn:ngm:class:client-side-validation
   - urn:ngm:class:network-component
   - urn:ngm:class:bitcoin-proof-of-work-protocol
-  - urn:ngm:class:smart-contracts
+  - urn:ngm:class:smart-contract
   - urn:ngm:class:layer-3
   - urn:ngm:class:off-chain-protocol
   - urn:ngm:class:utxo-model
@@ -34,7 +34,6 @@ hasPart:
   - urn:ngm:class:single-use-seals
   - urn:ngm:class:strict-types
   - urn:ngm:class:tapret-commitment
-  - urn:ngm:class:opret-commitment
 requires:
   - urn:ngm:class:bitcoin-proof-of-work-protocol-network
   - urn:ngm:class:deterministic-commitment-scheme
@@ -53,7 +52,6 @@ enables:
   - urn:ngm:class:layer-3-scalability
   - urn:ngm:class:nft-issuance
   - urn:ngm:class:dao-governance
-  - urn:ngm:class:bitcoin-native-defi
   - urn:ngm:class:atomic-swap
   - urn:ngm:class:stablecoin-on-bitcoin
 dependsOn:
@@ -63,9 +61,10 @@ dependsOn:
   - urn:ngm:class:utxo-model
   - urn:ngm:class:cryptographic-hash-function
   - urn:ngm:class:merkle-tree-commitments
-  - urn:ngm:class:schnorr-signatures
+  - urn:ngm:class:schnorr-signature
+  - urn:ngm:class:bitcoin
 implements:
-  - urn:ngm:class:client-side-validation-theory
+  - urn:ngm:class:client-side-validation
   - urn:ngm:class:deterministic-bitcoin-commitment
   - urn:ngm:class:strict-encoding
   - urn:ngm:class:aluvm-validation
@@ -78,7 +77,7 @@ contrastsWith:
   - urn:ngm:class:counterparty-protocol
   - urn:ngm:class:rootstock
   - urn:ngm:class:liquid-network
-  - urn:ngm:class:evm
+  - urn:ngm:class:ethereum-smart-contract-platform-virtual-machine
   - urn:ngm:class:colored-coins
 uses:
   - urn:ngm:class:alu-vm
@@ -90,18 +89,13 @@ uses:
   - urn:ngm:class:strict-types
   - urn:ngm:class:tapret
   - urn:ngm:class:opret
-  - urn:ngm:class:pedersen-commitments
-  - urn:ngm:class:stark
   - urn:ngm:class:zk-aluvm
-  - urn:ngm:class:hash-time-locked-contracts
 supports:
   - urn:ngm:class:ai-agent-coordination
   - urn:ngm:class:asset-interoperability
   - urn:ngm:class:decentralised-exchange
   - urn:ngm:class:privacy-preserving
   - urn:ngm:class:bitcoin-layer-3-ecosystem
-  - urn:ngm:class:privacy-preserving
-  - urn:ngm:class:decentralised-exchange
   - urn:ngm:class:micropayment-infrastructure
 standardizedBy:
   - urn:ngm:class:alu-vm
@@ -109,13 +103,8 @@ standardizedBy:
   - urn:ngm:class:rgb
   - urn:ngm:class:rgb-protocol
   - urn:ngm:class:strict-types
-  - urn:ngm:class:lnp-bp-standards-association
   - urn:ngm:class:rgb-wg-github
-  - urn:ngm:class:rgb-protocol
-  - urn:ngm:class:rgb
   - urn:ngm:class:iacr-eprint-2025-1400
-  - urn:ngm:class:alu-vm
-  - urn:ngm:class:strict-types
 relatedTo:
   - urn:ngm:class:lnp-bp-standards-association
   - urn:ngm:class:peter-todd
@@ -124,13 +113,12 @@ relatedTo:
   - urn:ngm:class:mycitadel-wallet
   - urn:ngm:class:bitmask-wallet
   - urn:ngm:class:kaleidoswap
-  - urn:ngm:class:usdt
   - urn:ngm:class:rgb-working-group
   - urn:ngm:class:diba-inc
   - urn:ngm:class:bitmask
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T01:00:00Z"}
 ---
 
 # RGB and Client Side Validation
 
-RGB and Client-Side Validation (CSV) is a Bitcoin-native Layer 3 smart contract system and cryptographic architecture invented by Dr. Peter Todd (foundational client-side validation theory, 2016–2019) and brought to production implementation by Dr.
+RGB is a smart-contract and asset-issuance system for Bitcoin and the Lightning Network built on client-side validation, in which contract state and history are kept and checked off-chain by the parties concerned, while the blockchain supplies only a tamper-evident commitment that each piece of state can be advanced once. The approach descends from Peter Todd's single-use seal work and was developed by the LNP/BP Standards Association.

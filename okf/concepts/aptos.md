@@ -16,7 +16,7 @@ requires:
 enables:
   - urn:ngm:class:smart-contract
   - urn:ngm:class:decentralised-finance
-  - urn:ngm:class:non-fungible-token
+  - urn:ngm:class:nft
   - urn:ngm:class:digital-asset
 implements:
   - urn:ngm:class:layer-1

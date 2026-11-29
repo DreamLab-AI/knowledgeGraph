@@ -4,7 +4,7 @@ type: Class
 title: CLIP
 resource: urn:ngm:class:clip
 domain: artificial-intelligence
-description: CLIP (Contrastive Language-Image Pre-training) is a dual-encoder neural network architecture developed by OpenAI in which a vision encoder (Vision Transformer or CNN) and a text encoder (Transformer) are jointly trained on large-scale internet-sourced image-text pairs using an InfoNCE contrastive objective. The training maximises cosine similarity between embeddings of matched image-text pairs and
+description: "CLIP (Contrastive Language-Image Pre-training) is a dual-encoder vision-language model released by OpenAI in 2021. An image encoder and a text encoder are trained together on hundreds of millions of web image-caption pairs so that matching pairs land close together in a shared embedding space. Comparing an image with textual descriptions then allows zero-shot classification, retrieval and scoring "
 maturity: established
 quality: 0.74
 is-a:
@@ -17,11 +17,12 @@ hasPart:
   - urn:ngm:class:infonce-loss
   - urn:ngm:class:embedding-space
   - urn:ngm:class:cosine-similarity
+  - urn:ngm:class:text-encoder
+  - urn:ngm:class:prompt-template
 requires:
   - urn:ngm:class:large-scale-datasets
   - urn:ngm:class:self-supervised-learning
   - urn:ngm:class:embedding-space
-  - urn:ngm:class:large-scale-datasets
   - urn:ngm:class:contrastive-learning
 enables:
   - urn:ngm:class:zero-shot-learning
@@ -31,6 +32,7 @@ enables:
   - urn:ngm:class:image-text-retrieval
   - urn:ngm:class:multimodal-search
   - urn:ngm:class:text-to-image-generation
+  - urn:ngm:class:data-curation
 dependsOn:
   - urn:ngm:class:embedding-model
   - urn:ngm:class:transfer-learning
@@ -44,6 +46,8 @@ contrastsWith:
   - urn:ngm:class:coca
   - urn:ngm:class:siglip
   - urn:ngm:class:metaclip
+  - urn:ngm:class:convolutional-neural-network
+  - urn:ngm:class:supervised-learning
 bridgesTo:
   - urn:ngm:class:spatial-anchor
   - urn:ngm:class:augmented-reality
@@ -59,7 +63,6 @@ supports:
   - urn:ngm:class:text-to-image
   - urn:ngm:class:stable-diffusion
   - urn:ngm:class:multimodal-search
-  - urn:ngm:class:stable-diffusion
   - urn:ngm:class:text-to-image-generation
   - urn:ngm:class:vision-language-model
 standardizedBy:
@@ -71,15 +74,13 @@ partOf:
 relatedTo:
   - urn:ngm:class:vision-language-model
   - urn:ngm:class:prompt-engineering
-  - urn:ngm:class:multimodal-ai-architecture-ai
-  - urn:ngm:class:foundation-model
   - urn:ngm:class:augmented-reality
   - urn:ngm:class:spatial-anchor
   - urn:ngm:class:openclip
   - urn:ngm:class:zero-shot-learning
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # CLIP
 
-CLIP (Contrastive Language-Image Pre-training) is a dual-encoder neural network architecture developed by OpenAI in which a vision encoder (Vision Transformer or CNN) and a text encoder (Transformer) are jointly trained on large-scale internet-sourced image-text pairs using an InfoNCE contrastive objective. The training maximises cosine similarity between embeddings of matched image-text pairs and minimises it for unmatched pairs within a batch, yielding a shared multimodal embedding space where semantically related images and text are geometrically proximate. This shared space enables zero-shot image classification by comparing image embeddings to natural language class descriptions without task-specific fine-tuning, and has become a foundational component in text-to-image diffusion models, open-vocabulary object detection, and cross-modal retrieval systems.
+CLIP (Contrastive Language-Image Pre-training) is a dual-encoder vision-language model released by OpenAI in 2021. An image encoder and a text encoder are trained together on hundreds of millions of web image-caption pairs so that matching pairs land close together in a shared embedding space. Comparing an image with textual descriptions then allows zero-shot classification, retrieval and scoring without task-specific labels, and CLIP-style encoders became standard components of generative and multimodal systems.

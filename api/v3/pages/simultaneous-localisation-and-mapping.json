@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Simultaneous Localisation and Mapping (SLAM) is a computational technique by which a mobile robot or autonomous agent concurrently estimates its own pose and constructs a consistent map of a previously unknown environment from sequential sensor observations, resolving the fundamental circular dependency between localisation (which requires a map) and mapping (which requires a known pose). SLAM algorithms process data from sensors such as LiDAR, stereo cameras, RGB-D cameras, and inertial measurement units using probabilistic and optimisation-based frameworks \u2014 including extended Kalman filters, particle filters, and pose-graph optimisation \u2014 to maintain joint estimates of agent state and environmental structure. The problem is formulated as Bayesian inference over a high-dimensional joint distribution of robot trajectory and landmark positions, typically approximated through factor graphs. SLAM is foundational to autonomous vehicles, mobile robotics, augmented reality, and any system that must navigate without prior maps or GPS.",
+  "definition": "Simultaneous Localisation and Mapping (SLAM) is the problem of building a map of an unknown environment while estimating the position and orientation of the moving platform within it, using only onboard sensors such as cameras, lidar and inertial units. The two estimates depend on each other, so they are solved jointly, usually as probabilistic inference over a trajectory and a map. SLAM underpins mobile robots, driver assistance and augmented reality.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:robo-navigation-and-planning",
@@ -26,7 +26,16 @@
   "qualityScore": 0.74,
   "maturity": "established",
   "relationships": {
-    "hasPart": [],
+    "hasPart": [
+      {
+        "id": "urn:ngm:class:localisation",
+        "label": "Localization"
+      },
+      {
+        "id": "urn:ngm:class:occupancy-grid",
+        "label": "Occupancy Grid"
+      }
+    ],
     "requires": [
       {
         "id": "urn:ngm:class:sensor-fusion",
@@ -41,8 +50,8 @@
         "label": "Pose Estimation"
       },
       {
-        "id": "urn:ngm:class:loop-closure-detection",
-        "label": "Loop Closure"
+        "id": "urn:ngm:class:state-estimation",
+        "label": "Probabilistic State Estimation"
       }
     ],
     "enables": [
@@ -67,8 +76,12 @@
         "label": "Semantic Mapping"
       },
       {
-        "id": "urn:ngm:class:autonomous-vehicle",
-        "label": "Autonomous Vehicles"
+        "id": "urn:ngm:class:autonomous-robot",
+        "label": "Autonomous Robot"
+      },
+      {
+        "id": "urn:ngm:class:digital-twin",
+        "label": "Digital Twin"
       }
     ],
     "dependsOn": [
@@ -79,6 +92,14 @@
       {
         "id": "urn:ngm:class:non-linear-optimisation",
         "label": "Non-Linear Optimisation"
+      },
+      {
+        "id": "urn:ngm:class:inertial-measurement-unit",
+        "label": "Inertial Measurement Unit"
+      },
+      {
+        "id": "urn:ngm:class:point-cloud-processing",
+        "label": "Point Cloud Processing"
       }
     ],
     "implements": [],
@@ -104,6 +125,14 @@
       {
         "id": "urn:ngm:class:neural-radiance-field",
         "label": "Neural Radiance Field"
+      },
+      {
+        "id": "urn:ngm:class:metaverse",
+        "label": "Metaverse"
+      },
+      {
+        "id": "urn:ngm:class:virtual-environment",
+        "label": "Virtual Environment"
       }
     ],
     "uses": [
@@ -134,11 +163,28 @@
       {
         "id": "urn:ngm:class:point-cloud",
         "label": "Point Cloud"
+      },
+      {
+        "id": "urn:ngm:class:deep-learning",
+        "label": "Deep Learning"
+      },
+      {
+        "id": "urn:ngm:class:pose-estimation",
+        "label": "Pose Estimation"
+      },
+      {
+        "id": "urn:ngm:class:visual-odometry",
+        "label": "Visual Odometry"
       }
     ],
     "supports": [],
     "standardizedBy": [],
-    "partOf": [],
+    "partOf": [
+      {
+        "id": "urn:ngm:class:spatial-computing",
+        "label": "Spatial Computing"
+      }
+    ],
     "relatedTo": [
       {
         "id": "urn:ngm:class:localisation",
@@ -161,8 +207,12 @@
         "label": "Place Recognition"
       },
       {
-        "id": "urn:ngm:class:visual-place-recognition",
-        "label": "Place Recognition"
+        "id": "urn:ngm:class:spatial-mapping",
+        "label": "Spatial Mapping"
+      },
+      {
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
       }
     ]
   },
@@ -220,10 +270,6 @@
         "label": "Autonomous Navigation"
       },
       {
-        "id": "urn:ngm:class:localisation",
-        "label": "Localization"
-      },
-      {
         "id": "urn:ngm:class:motion-planning",
         "label": "Motion Planning"
       },
@@ -240,18 +286,22 @@
         "label": "Sensor Fusion"
       },
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
-      },
-      {
         "id": "urn:ngm:class:trajectory-planning",
         "label": "Trajectory Planning"
+      },
+      {
+        "id": "urn:ngm:class:collaborative-systems-modality-robotics",
+        "label": "Collaborative Robotics"
+      },
+      {
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
       }
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:actuators",
-        "label": "Actuators"
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
       },
       {
         "id": "urn:ngm:class:control-system",
@@ -262,8 +312,8 @@
         "label": "Kinematics"
       },
       {
-        "id": "urn:ngm:class:sensors",
-        "label": "Sensors"
+        "id": "urn:ngm:class:sensor",
+        "label": "Sensor"
       },
       {
         "id": "urn:ngm:class:agile-software-development",
@@ -350,11 +400,11 @@
         "label": "Computer Vision"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
-        "id": "urn:ngm:class:agents",
+        "id": "urn:ngm:class:agent",
         "label": "Intelligent Agents"
       },
       {
@@ -460,8 +510,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -482,7 +532,7 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
@@ -499,8 +549,129 @@
       }
     ]
   },
-  "wikilinks": [],
+  "wikilinks": [
+    {
+      "slug": "autonomous-vehicles",
+      "label": "AutonomousVehicles"
+    },
+    {
+      "slug": "builds-map",
+      "label": "buildsMap"
+    },
+    {
+      "slug": "dt-enables-for",
+      "label": "dt:enablesFor"
+    },
+    {
+      "slug": "dt-enhanced-by",
+      "label": "dt:enhancedBy"
+    },
+    {
+      "slug": "dt-optimized-by",
+      "label": "dt:optimizedBy"
+    },
+    {
+      "slug": "dt-used-in",
+      "label": "dt:usedIn"
+    },
+    {
+      "slug": "dt-validated-in",
+      "label": "dt:validatedIn"
+    },
+    {
+      "slug": "estimates-state",
+      "label": "estimatesState"
+    },
+    {
+      "slug": "graph-optimization",
+      "label": "GraphOptimization"
+    },
+    {
+      "slug": "implements-algorithm",
+      "label": "implementsAlgorithm"
+    },
+    {
+      "slug": "li-dar",
+      "label": "LiDAR"
+    },
+    {
+      "slug": "localization-technique",
+      "label": "LocalizationTechnique"
+    },
+    {
+      "slug": "loop-closure",
+      "label": "LoopClosure"
+    },
+    {
+      "slug": "map-construction",
+      "label": "MapConstruction"
+    },
+    {
+      "slug": "mapping",
+      "label": "Mapping"
+    },
+    {
+      "slug": "occupancy-grid",
+      "label": "OccupancyGrid"
+    },
+    {
+      "slug": "rgbdcamera",
+      "label": "RGBDCamera"
+    },
+    {
+      "slug": "uses-sensor",
+      "label": "usesSensor"
+    },
+    {
+      "slug": "visual-odometry",
+      "label": "VisualOdometry"
+    },
+    {
+      "slug": "augmented-reality",
+      "label": "AugmentedReality"
+    },
+    {
+      "slug": "autonomous-navigation",
+      "label": "AutonomousNavigation"
+    },
+    {
+      "slug": "autonomous-robot",
+      "label": "AutonomousRobot"
+    },
+    {
+      "slug": "deep-learning",
+      "label": "DeepLearning"
+    },
+    {
+      "slug": "localization",
+      "label": "Localization"
+    },
+    {
+      "slug": "metaverse",
+      "label": "MetaverseDomain"
+    },
+    {
+      "slug": "pose-estimation",
+      "label": "PoseEstimation"
+    },
+    {
+      "slug": "virtual-environment",
+      "label": "VirtualEnvironment"
+    }
+  ],
   "backlinks": [
+    {
+      "slug": "3-d-gaussian-splatting",
+      "label": "3D Gaussian Splatting"
+    },
+    {
+      "slug": "ar-registration",
+      "label": "AR Registration"
+    },
+    {
+      "slug": "augmented-reality",
+      "label": "Augmented Reality"
+    },
     {
       "slug": "autonomous-driving-perception",
       "label": "Autonomous Driving Perception"
@@ -510,28 +681,140 @@
       "label": "autonomous driving"
     },
     {
+      "slug": "autonomous-navigation",
+      "label": "Autonomous Navigation"
+    },
+    {
       "slug": "bayes-filter",
       "label": "Bayes Filter"
+    },
+    {
+      "slug": "bayes-filter",
+      "label": "Bayes Filter"
+    },
+    {
+      "slug": "boston-dynamics-spot",
+      "label": "Boston Dynamics Spot"
+    },
+    {
+      "slug": "camera",
+      "label": "Camera"
+    },
+    {
+      "slug": "covariance-matrix",
+      "label": "Covariance Matrix"
+    },
+    {
+      "slug": "depth-estimation",
+      "label": "Depth Estimation"
+    },
+    {
+      "slug": "drone-navigation",
+      "label": "Drone Navigation"
+    },
+    {
+      "slug": "exteroceptive-sensor",
+      "label": "Exteroceptive Sensor"
     },
     {
       "slug": "ground-robot",
       "label": "Ground Robot"
     },
     {
+      "slug": "ground-robot",
+      "label": "Ground Robot"
+    },
+    {
+      "slug": "humanoid-robot",
+      "label": "Humanoid Robot"
+    },
+    {
+      "slug": "kalman-filter",
+      "label": "Kalman Filter"
+    },
+    {
+      "slug": "lens-and-camera-calibration",
+      "label": "Lens and Camera Calibration"
+    },
+    {
+      "slug": "mixed-reality-mr",
+      "label": "Mixed Reality (MR)"
+    },
+    {
+      "slug": "mixed-reality",
+      "label": "Mixed Reality"
+    },
+    {
       "slug": "mobile-robot-platform",
       "label": "Mobile Robot Platform"
+    },
+    {
+      "slug": "mobile-robot-platform",
+      "label": "Mobile Robot Platform"
+    },
+    {
+      "slug": "monte-carlo-localization",
+      "label": "Monte Carlo Localization"
     },
     {
       "slug": "navigation",
       "label": "Navigation"
     },
     {
-      "slug": "topological-map",
-      "label": "Topological Map"
+      "slug": "navigation",
+      "label": "Navigation"
+    },
+    {
+      "slug": "odometry",
+      "label": "Odometry"
+    },
+    {
+      "slug": "optical-sensor-array",
+      "label": "Optical Sensor Array"
+    },
+    {
+      "slug": "particle-filter",
+      "label": "Particle Filter"
+    },
+    {
+      "slug": "probabilistic-robotics",
+      "label": "Probabilistic Robotics"
+    },
+    {
+      "slug": "robotics-perception",
+      "label": "Robotics Perception"
+    },
+    {
+      "slug": "robotics-platform",
+      "label": "Robotics Platform"
+    },
+    {
+      "slug": "robotics-core-concepts",
+      "label": "RoboticsCoreConcepts"
+    },
+    {
+      "slug": "scene-capture-and-reconstruction",
+      "label": "Scene Capture and Reconstruction"
+    },
+    {
+      "slug": "spatial-anchor",
+      "label": "Spatial Anchor"
     },
     {
       "slug": "topological-map",
       "label": "Topological Map"
+    },
+    {
+      "slug": "tracking",
+      "label": "Tracking"
+    },
+    {
+      "slug": "variational-autoencoder",
+      "label": "Variational Autoencoder"
+    },
+    {
+      "slug": "virtual-production",
+      "label": "Virtual Production"
     },
     {
       "slug": "rb-0069-lidar",
@@ -542,5 +825,107 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://ar5iv.labs.arxiv.org/html/1606.05830"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.aharshit123456.space/blog/niser-slam-bayes-filter"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://ptacts.uspto.gov/ptacts/public-informations/petitions/1554337/download-documents?artifactId=YIiULwTJ3R-7-jWj_XHy59lesFj2s-KrDYLQHwpJ6qUIfZQixc7rMEU"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://link.springer.com/article/10.1007/s12555-018-0130-x"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.cs.cmu.edu/~kaess/pub/Kaess08tro.pdf"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.cse.sc.edu/~yiannisr/774/2015/presentationList.html"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://research.google/pubs/real-time-loop-closure-in-2d-lidar-slam/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2007.00258"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2209.15397"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://ieeexplore.ieee.org/document/9440682/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://proceedings.neurips.cc/paper_files/paper/2021/hash/89fcd07f20b6785b92134bd6c1d0fa42-Abstract.html"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://ptacts.uspto.gov/ptacts/public-informations/petitions/1558559/download-documents?artifactId=2NnVmMcPjjt12VbHXHE71DFwLiX9GliJFbruFdmvdepY7lPcbSixRa0"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2312.02126"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2312.06741"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2503.08071"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2402.13255"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://openaccess.thecvf.com/content/CVPR2025/papers/Murai_MASt3R-SLAM_Real-Time_Dense_SLAM_with_3D_Reconstruction_Priors_CVPR_2025_paper.pdf"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2505.12549"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2601.19887"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://developer.apple.com/documentation/arkit/understanding-world-tracking"
+    }
+  ]
 }

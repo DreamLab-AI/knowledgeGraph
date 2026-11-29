@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A fine-tuning approach that updates all parameters of a pre-trained model during adaptation to a downstream task, requiring approximately four times the model's memory footprint to store weights, gradients, and optimiser states. Full fine-tuning provides maximum task-specific flexibility and sets the performance ceiling against which parameter-efficient alternatives such as LoRA are benchmarked, but creates a separate full-sized model copy per task.",
+  "definition": "Full fine-tuning is the adaptation of a pre-trained neural network to a new task or domain by continuing gradient-based training with every parameter trainable, rather than freezing most weights or training small added modules. It gives the most expressive update available and is the reference against which parameter-efficient methods such as low-rank adaptation are judged. Its costs are memory for gradients and optimiser state, a full-sized checkpoint per task, and a greater risk of forgetting.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-technique",
@@ -147,11 +147,6 @@
       "slug": "pre-trained-model"
     },
     {
-      "id": "urn:ngm:class:machine-learning-discipline-models",
-      "label": "Machine Learning Models",
-      "slug": "machine-learning-discipline-models"
-    },
-    {
       "id": "urn:ngm:class:mathematical-science",
       "label": "Mathematical Science",
       "slug": "mathematical-science"
@@ -223,12 +218,12 @@
         "label": "Compute Infrastructure"
       },
       {
-        "id": "urn:ngm:class:data-pipeline",
-        "label": "Data Pipeline"
+        "id": "urn:ngm:class:compute-resources",
+        "label": "Compute Resource"
       },
       {
-        "id": "urn:ngm:class:distributed-computing",
-        "label": "Distributed Computing"
+        "id": "urn:ngm:class:data-pipeline",
+        "label": "Data Pipeline"
       }
     ],
     "enables": [
@@ -283,20 +278,20 @@
         "label": "Transfer Learning"
       },
       {
-        "id": "urn:ngm:class:attention",
-        "label": "Attention"
+        "id": "urn:ngm:class:attention-mechanism",
+        "label": "Attention Mechanism"
       },
       {
         "id": "urn:ngm:class:graphical-model",
         "label": "Probabilistic Graphical Models"
       },
       {
-        "id": "urn:ngm:class:information-theory",
-        "label": "Information Theory"
+        "id": "urn:ngm:class:hyperparameter",
+        "label": "Hyperparameter"
       },
       {
-        "id": "urn:ngm:class:linear-algebra",
-        "label": "Linear Algebra"
+        "id": "urn:ngm:class:information-theory",
+        "label": "Information Theory"
       }
     ],
     "implements": [
@@ -314,11 +309,15 @@
       },
       {
         "id": "urn:ngm:class:lo-ra-do-ra-etc",
-        "label": "LoRA DoRA etc"
+        "label": "Low-Rank Adaptation Variants"
       },
       {
         "id": "urn:ngm:class:pipeline-parallelism",
         "label": "Pipeline Parallelism"
+      },
+      {
+        "id": "urn:ngm:class:proximal-policy-optimisation",
+        "label": "Proximal Policy Optimisation"
       },
       {
         "id": "urn:ngm:class:stochastic-gradient-descent",
@@ -327,10 +326,6 @@
       {
         "id": "urn:ngm:class:tensor-parallelism",
         "label": "Tensor Parallelism"
-      },
-      {
-        "id": "urn:ngm:class:ze-ro-optimisation",
-        "label": "ZeRO Optimisation"
       }
     ],
     "contrastsWith": [
@@ -363,8 +358,8 @@
         "label": "Imitation Learning"
       },
       {
-        "id": "urn:ngm:class:reinforcement-learning",
-        "label": "Reinforcement Learning"
+        "id": "urn:ngm:class:inference",
+        "label": "Inference"
       }
     ],
     "bridgesTo": [
@@ -393,12 +388,12 @@
         "label": "Telecollaboration"
       },
       {
-        "id": "urn:ngm:class:computer-vision",
-        "label": "Computer Vision"
+        "id": "urn:ngm:class:federated-learning",
+        "label": "Federated Learning"
       },
       {
-        "id": "urn:ngm:class:natural-language-processing",
-        "label": "Natural Language Processing"
+        "id": "urn:ngm:class:reinforcement-learning",
+        "label": "Reinforcement Learning"
       }
     ],
     "uses": [
@@ -415,6 +410,10 @@
         "label": "Low-Rank Adaptation"
       },
       {
+        "id": "urn:ngm:class:batch-normalisation",
+        "label": "Batch Normalisation"
+      },
+      {
         "id": "urn:ngm:class:checkpoints",
         "label": "Checkpoints"
       },
@@ -427,30 +426,26 @@
         "label": "DeepSpeed"
       },
       {
-        "id": "urn:ngm:class:flash-attention",
-        "label": "Flash Attention"
-      },
-      {
-        "id": "urn:ngm:class:foundation-model",
-        "label": "Foundation Model"
+        "id": "urn:ngm:class:dropout",
+        "label": "Dropout"
       }
     ],
     "supports": [
+      {
+        "id": "urn:ngm:class:agent",
+        "label": "Agent"
+      },
       {
         "id": "urn:ngm:class:agent-frameworks",
         "label": "Agent Frameworks"
       },
       {
-        "id": "urn:ngm:class:agents",
-        "label": "Agents"
+        "id": "urn:ngm:class:benchmark-evaluation",
+        "label": "Benchmark Evaluation"
       },
       {
         "id": "urn:ngm:class:constitutional-ai-training-methodology-language-model-family",
         "label": "Constitutional AI Language Model Family"
-      },
-      {
-        "id": "urn:ngm:class:evaluation-benchmarks-and-leaderboards",
-        "label": "Evaluation benchmarks and leaderboards"
       },
       {
         "id": "urn:ngm:class:google-ai-technology-corporation-deep-mind",
@@ -461,12 +456,12 @@
         "label": "Instruction-Following Conversational AI System"
       },
       {
-        "id": "urn:ngm:class:decentralized-ai",
-        "label": "Decentralized AI"
+        "id": "urn:ngm:class:multimodal-ai-architecture-learning",
+        "label": "Multimodal Learning"
       },
       {
-        "id": "urn:ngm:class:federated-learning",
-        "label": "Federated Learning"
+        "id": "urn:ngm:class:decentralised-ai",
+        "label": "Decentralised Ai"
       }
     ],
     "standardizedBy": [
@@ -479,6 +474,14 @@
         "label": "EU AI Act"
       },
       {
+        "id": "urn:ngm:class:iso-iec-22989-2022",
+        "label": "ISO/IEC 22989"
+      },
+      {
+        "id": "urn:ngm:class:nist-ai-risk-management-framework",
+        "label": "NIST AI Risk Management Framework"
+      },
+      {
         "id": "urn:ngm:class:responsible-scaling-policy",
         "label": "Responsible Scaling Policy"
       },
@@ -487,26 +490,18 @@
         "label": "Chinchilla Scaling Laws"
       },
       {
-        "id": "urn:ngm:class:iso-iec-22989-2022",
-        "label": "ISO/IEC 22989:2022"
-      },
-      {
         "id": "urn:ngm:class:nist-ai-standards",
         "label": "NIST AI Standards"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
-      },
-      {
-        "id": "urn:ngm:class:nist-ai-risk-management-framework",
-        "label": "NIST AI Risk Management Framework"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       }
     ],
     "partOf": [
       {
-        "id": "urn:ngm:class:model-training-pipeline",
-        "label": "Model Training Pipeline"
+        "id": "urn:ngm:class:training-pipeline",
+        "label": "Training Pipeline"
       },
       {
         "id": "urn:ngm:class:artificial-intelligence",
@@ -531,10 +526,6 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
       },
@@ -557,6 +548,10 @@
       {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
+      },
+      {
+        "id": "urn:ngm:class:ai-technique",
+        "label": "AI Technique"
       }
     ]
   },
@@ -573,7 +568,7 @@
     },
     {
       "slug": "lo-ra-do-ra-etc",
-      "label": "LoRA DoRA etc"
+      "label": "Low-Rank Adaptation Variants"
     },
     {
       "slug": "ms-phi-models",
@@ -588,5 +583,87 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1801.06146"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1810.04805"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://jmlr.org/papers/v21/20-074.html"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1910.02054"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1412.6980"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2106.09685"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2405.09673"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2410.21228"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://thinkingmachines.ai/blog/lora/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2305.14314"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2104.08691"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2304.11277"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2101.06840"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2406.02290"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2203.02155"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2310.18313"
+    }
+  ]
 }

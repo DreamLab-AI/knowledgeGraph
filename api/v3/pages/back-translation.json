@@ -4,18 +4,18 @@
   "slug": "back-translation",
   "public": true,
   "classIri": "urn:ngm:class:back-translation",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Back-translation is a data augmentation and quality-assurance technique in machine translation where text translated into a target language is translated back into the source language. As an augmentation method, monolingual target-language data is translated into the source language to create synthetic parallel pairs that improve translation models. As a QA method, the round-trip output is compared with the original to detect meaning drift.",
+  "definition": "Back-translation is a technique in machine translation in which text is translated from one language into another and then, or in the opposite direction first, translated back again. In its training form, a reverse model translates genuine monolingual target-language text into synthetic source sentences, which are paired with the originals to enlarge the training set of a forward model. In its quality-assurance form, the round-trip output is compared with the original to detect meaning drift.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:natural-language-processing",
@@ -66,7 +66,7 @@
         "label": "Monolingual Data"
       },
       {
-        "id": "urn:ngm:class:sequence-to-sequence-model",
+        "id": "urn:ngm:class:sequence-to-sequence-learning",
         "label": "Sequence-to-Sequence Model"
       },
       {
@@ -249,16 +249,16 @@
   "inheritedRelations": {
     "hasPart": [
       {
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
+      },
+      {
         "id": "urn:ngm:class:coreference-resolution",
         "label": "Coreference Resolution"
       },
       {
         "id": "urn:ngm:class:machine-translation",
         "label": "Machine Translation"
-      },
-      {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
       },
       {
         "id": "urn:ngm:class:text-classification",
@@ -449,8 +449,8 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:knowledge-graphs",
-        "label": "Knowledge Graphs"
+        "id": "urn:ngm:class:knowledge-graph",
+        "label": "Knowledge Graph"
       },
       {
         "id": "urn:ngm:class:multimodal-ai-architecture-ai",
@@ -459,6 +459,10 @@
       {
         "id": "urn:ngm:class:association-rule-learning",
         "label": "Association Rule Learning"
+      },
+      {
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
       },
       {
         "id": "urn:ngm:class:data-governance",
@@ -475,10 +479,6 @@
       {
         "id": "urn:ngm:class:smart-grid",
         "label": "Smart Grid"
-      },
-      {
-        "id": "urn:ngm:class:supply-chain-optimisation",
-        "label": "Supply Chain Optimisation"
       }
     ],
     "uses": [
@@ -499,16 +499,16 @@
         "label": "Transformer Architecture"
       },
       {
-        "id": "urn:ngm:class:word-embeddings",
-        "label": "Word Embeddings"
+        "id": "urn:ngm:class:word-embedding",
+        "label": "Word Embedding"
       },
       {
         "id": "urn:ngm:class:diffusion-model",
         "label": "Diffusion Model"
       },
       {
-        "id": "urn:ngm:class:generative-adversarial-networks",
-        "label": "Generative Adversarial Networks"
+        "id": "urn:ngm:class:generative-adversarial-network",
+        "label": "Generative Adversarial Network"
       },
       {
         "id": "urn:ngm:class:neural-architecture-search",
@@ -516,6 +516,10 @@
       }
     ],
     "supports": [
+      {
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
+      },
       {
         "id": "urn:ngm:class:computer-vision",
         "label": "Computer Vision"
@@ -541,18 +545,14 @@
         "label": "Semi-Supervised Learning"
       },
       {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
-      },
-      {
         "id": "urn:ngm:class:supervised-learning",
         "label": "Supervised Learning"
       }
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -599,12 +599,12 @@
         "label": "Object Detection"
       },
       {
-        "id": "urn:ngm:class:regularisation",
-        "label": "Regularisation"
-      },
-      {
         "id": "urn:ngm:class:synthetic-data",
         "label": "Synthetic Data"
+      },
+      {
+        "id": "urn:ngm:class:ai-governance",
+        "label": "AI Governance"
       }
     ]
   },
@@ -646,8 +646,8 @@
       "label": "BLEU Score"
     },
     {
-      "slug": "sequence-to-sequence-model",
-      "label": "Sequence-to-Sequence Model"
+      "slug": "sequence-to-sequence-learning",
+      "label": "Sequence To Sequence Learning"
     },
     {
       "slug": "encoder-decoder-architecture",
@@ -744,6 +744,10 @@
   ],
   "backlinks": [
     {
+      "slug": "cross-lingual-transfer",
+      "label": "Cross-Lingual Transfer"
+    },
+    {
       "slug": "quality-estimation",
       "label": "Quality Estimation"
     },
@@ -756,5 +760,142 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/P16-1009/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1409.3215"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1409.0473"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1706.03762"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/D18-1045/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/W19-5206/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/2020.acl-main.532/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/W18-2703/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1711.00043"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1710.11041"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1804.07755"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2207.04672"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1611.00179"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/P16-1162/"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/D16-1139/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/2020.emnlp-main.213/"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/P02-1040/"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/W18-6319/"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1804.00344"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1904.01038"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1712.05690"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/2020.eamt-1.61/"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2001.08210"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1904.12848"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2505.02463"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/2025.wmt-1.22/"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/2025.wmt-1.24/"
+    }
+  ]
 }

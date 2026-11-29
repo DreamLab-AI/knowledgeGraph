@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Healthcare
 resource: urn:ngm:class:healthcare
-domain: ai
+domain: artificial-intelligence
 description: "Healthcare is the organised provision of medical services, preventive care, diagnostics, treatment, and rehabilitation to individuals and populations. It encompasses clinical practice, health informatics, medical devices, pharmaceutical supply chains, and public health systems. As an application domain for AI and spatial computing, healthcare is distinguished by stringent regulatory requirements, "
 maturity: established
 quality: 0.62

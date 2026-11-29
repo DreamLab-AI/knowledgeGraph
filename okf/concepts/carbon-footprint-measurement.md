@@ -4,7 +4,7 @@ type: Class
 title: Carbon Footprint Measurement
 resource: urn:ngm:class:carbon-footprint-measurement
 domain: infrastructure
-description: Systematic quantitative modology for calculating the total greenhouse gas (GHG) emissions attributable to an organisation, product, service, or activity across its full operational and value-chain scope, expressed in tonnes of carbon dioxide equivalent (tCO₂e), applying IPCC Sixth Assessment Repo...
+description: "Carbon Footprint Measurement is the practice of quantifying the greenhouse gas emissions attributable to an organisation, product, service or activity, expressed in tonnes of carbon dioxide equivalent (tCO₂e). It works by multiplying activity data by emission factors within a defined boundary; for organisational inventories, the GHG Protocol classifies the results into direct emissions (Scope 1), "
 maturity: established
 quality: 0.52
 is-a:
@@ -22,8 +22,6 @@ hasPart:
   - urn:ngm:class:satellite-monitoring
   - urn:ngm:class:verification
   - urn:ngm:class:scope-classification
-  - urn:ngm:class:life-cycle-assessment
-  - urn:ngm:class:verification
   - urn:ngm:class:boundary-setting
   - urn:ngm:class:emission-inventory
 requires:
@@ -33,7 +31,6 @@ requires:
   - urn:ngm:class:iso-14064
   - urn:ngm:class:iso-14067
   - urn:ngm:class:supply-chain-data
-  - urn:ngm:class:emission-factors
   - urn:ngm:class:organisational-boundary-definition
 enables:
   - urn:ngm:class:carbon-credits
@@ -43,7 +40,6 @@ enables:
   - urn:ngm:class:esg-investing
   - urn:ngm:class:net-zero-target-setting
   - urn:ngm:class:science-based-targets
-  - urn:ngm:class:decarbonisation
 dependsOn:
   - urn:ngm:class:emission-factors
   - urn:ngm:class:activity-data
@@ -58,7 +54,6 @@ implements:
   - urn:ngm:class:scope-1-emissions
   - urn:ngm:class:scope-2-emissions
   - urn:ngm:class:scope-3-emissions
-  - urn:ngm:class:carbon-footprint
 contrastsWith:
   - urn:ngm:class:carbon-offsetting
   - urn:ngm:class:greenwashing
@@ -70,7 +65,6 @@ uses:
   - urn:ngm:class:remote-sensing
   - urn:ngm:class:blockchain
   - urn:ngm:class:machine-learning
-  - urn:ngm:class:life-cycle-assessment
   - urn:ngm:class:ai
   - urn:ngm:class:satellite-data
 supports:
@@ -82,6 +76,8 @@ supports:
   - urn:ngm:class:circular-economy
   - urn:ngm:class:regulatory-technology
   - urn:ngm:class:sustainability-reporting
+  - urn:ngm:class:supply-chain-management
+  - urn:ngm:class:regulatory-compliance
 standardizedBy:
   - urn:ngm:class:ghg-protocol
   - urn:ngm:class:iso-14040
@@ -99,10 +95,12 @@ relatedTo:
   - urn:ngm:class:circular-economy
   - urn:ngm:class:regulatory-technology
   - urn:ngm:class:sustainability
-  - urn:ngm:class:digital-product-passport
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:carbon-accounting
+  - urn:ngm:class:carbon-footprint-assessment
+  - urn:ngm:class:greenhouse-gas-emissions
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Carbon Footprint Measurement
 
-Systematic quantitative modology for calculating the total greenhouse gas (GHG) emissions attributable to an organisation, product, service, or activity across its full operational and value-chain scope, expressed in tonnes of carbon dioxide equivalent (tCO₂e), applying IPCC Sixth Assessment Repo...
+Carbon Footprint Measurement is the practice of quantifying the greenhouse gas emissions attributable to an organisation, product, service or activity, expressed in tonnes of carbon dioxide equivalent (tCO₂e). It works by multiplying activity data by emission factors within a defined boundary; for organisational inventories, the GHG Protocol classifies the results into direct emissions (Scope 1), indirect emissions from purchased energy (Scope 2) and all other value-chain emissions (Scope 3).

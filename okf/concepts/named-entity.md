@@ -22,7 +22,7 @@ uses:
 relatedTo:
   - urn:ngm:class:vocabulary
   - urn:ngm:class:token
-  - urn:ngm:class:transformer
+  - urn:ngm:class:transformer-architecture
   - urn:ngm:class:deep-learning
   - urn:ngm:class:feature-engineering
   - urn:ngm:class:pattern-recognition

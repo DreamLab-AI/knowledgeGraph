@@ -104,12 +104,20 @@
   "inheritedRelations": {
     "hasPart": [
       {
+        "id": "urn:ngm:class:all-reduce",
+        "label": "All-Reduce"
+      },
+      {
         "id": "urn:ngm:class:all-reduce-algorithm",
         "label": "All-Reduce Algorithm"
       },
       {
         "id": "urn:ngm:class:data-parallelism",
         "label": "Data Parallelism"
+      },
+      {
+        "id": "urn:ngm:class:gradient-compression",
+        "label": "Gradient Compression"
       },
       {
         "id": "urn:ngm:class:gradient-synchronisation",
@@ -124,26 +132,30 @@
         "label": "Pipeline Parallelism"
       },
       {
-        "id": "urn:ngm:class:tensor-parallelism",
-        "label": "Tensor Parallelism"
-      },
-      {
-        "id": "urn:ngm:class:zero-redundancy-optimiser",
-        "label": "ZeRO Redundancy Optimiser"
-      },
-      {
-        "id": "urn:ngm:class:data-pipeline",
-        "label": "Data Pipeline"
+        "id": "urn:ngm:class:sequence-parallelism",
+        "label": "Sequence Parallelism"
       }
     ],
     "requires": [
+      {
+        "id": "urn:ngm:class:backpropagation",
+        "label": "Backpropagation"
+      },
       {
         "id": "urn:ngm:class:collective-communication",
         "label": "Collective Communication"
       },
       {
+        "id": "urn:ngm:class:gpu-cluster",
+        "label": "GPU Cluster"
+      },
+      {
         "id": "urn:ngm:class:gpu-compute",
         "label": "GPU Compute"
+      },
+      {
+        "id": "urn:ngm:class:gradient-descent",
+        "label": "Gradient Descent"
       },
       {
         "id": "urn:ngm:class:gradient-synchronisation",
@@ -154,23 +166,15 @@
         "label": "High-Speed Interconnect"
       },
       {
-        "id": "urn:ngm:class:mixed-precision-training",
-        "label": "Mixed Precision Training"
-      },
-      {
-        "id": "urn:ngm:class:distributed-storage",
-        "label": "Distributed Storage"
-      },
-      {
-        "id": "urn:ngm:class:high-performance-computing",
-        "label": "High-Performance Computing"
-      },
-      {
-        "id": "urn:ngm:class:networking-fabric",
-        "label": "Networking Fabric"
+        "id": "urn:ngm:class:loss-function",
+        "label": "Loss Function"
       }
     ],
     "enables": [
+      {
+        "id": "urn:ngm:class:deep-learning",
+        "label": "Deep Learning"
+      },
       {
         "id": "urn:ngm:class:foundation-model",
         "label": "Foundation Model"
@@ -188,20 +192,16 @@
         "label": "Model Scaling"
       },
       {
+        "id": "urn:ngm:class:model-training",
+        "label": "Model Training"
+      },
+      {
+        "id": "urn:ngm:class:neural-architecture-search",
+        "label": "Neural Architecture Search"
+      },
+      {
         "id": "urn:ngm:class:reinforcement-learning-from-human-feedback",
         "label": "Reinforcement Learning from Human Feedback"
-      },
-      {
-        "id": "urn:ngm:class:scientific-machine-learning",
-        "label": "Scientific Machine Learning"
-      },
-      {
-        "id": "urn:ngm:class:federated-learning",
-        "label": "Federated Learning"
-      },
-      {
-        "id": "urn:ngm:class:real-time-inference",
-        "label": "Real-Time Inference"
       }
     ],
     "dependsOn": [
@@ -214,6 +214,10 @@
         "label": "Collective Communication"
       },
       {
+        "id": "urn:ngm:class:deep-speed",
+        "label": "DeepSpeed"
+      },
+      {
         "id": "urn:ngm:class:distributed-computing",
         "label": "Distributed Computing"
       },
@@ -222,26 +226,34 @@
         "label": "Gradient Descent"
       },
       {
+        "id": "urn:ngm:class:infiniband",
+        "label": "InfiniBand"
+      },
+      {
+        "id": "urn:ngm:class:megatron-lm",
+        "label": "Megatron-LM"
+      },
+      {
         "id": "urn:ngm:class:mixed-precision-training",
         "label": "Mixed Precision Training"
-      },
-      {
-        "id": "urn:ngm:class:cloud-computing",
-        "label": "Cloud Computing"
-      },
-      {
-        "id": "urn:ngm:class:data-centre",
-        "label": "Data Centre"
-      },
-      {
-        "id": "urn:ngm:class:compute-infrastructure",
-        "label": "Compute Infrastructure"
       }
     ],
     "implements": [
       {
         "id": "urn:ngm:class:all-reduce-algorithm",
         "label": "All-Reduce Algorithm"
+      },
+      {
+        "id": "urn:ngm:class:data-parallelism",
+        "label": "Data Parallelism"
+      },
+      {
+        "id": "urn:ngm:class:di-lo-co",
+        "label": "DiLoCo"
+      },
+      {
+        "id": "urn:ngm:class:federated-learning",
+        "label": "Federated Learning"
       },
       {
         "id": "urn:ngm:class:flash-attention",
@@ -252,27 +264,19 @@
         "label": "Gradient Checkpointing"
       },
       {
-        "id": "urn:ngm:class:ring-allreduce",
-        "label": "Ring-Allreduce"
+        "id": "urn:ngm:class:model-parallelism",
+        "label": "Model Parallelism"
       },
       {
-        "id": "urn:ngm:class:sequence-parallelism",
-        "label": "Sequence Parallelism"
-      },
-      {
-        "id": "urn:ngm:class:active-learning",
-        "label": "Active Learning"
-      },
-      {
-        "id": "urn:ngm:class:attention-mechanism",
-        "label": "Attention Mechanism"
-      },
-      {
-        "id": "urn:ngm:class:backpropagation",
-        "label": "Backpropagation"
+        "id": "urn:ngm:class:pipeline-parallelism",
+        "label": "Pipeline Parallelism"
       }
     ],
     "contrastsWith": [
+      {
+        "id": "urn:ngm:class:edge-ai-training",
+        "label": "Edge AI Training"
+      },
       {
         "id": "urn:ngm:class:federated-learning",
         "label": "Federated Learning"
@@ -300,10 +304,6 @@
       {
         "id": "urn:ngm:class:symbolic-ai",
         "label": "Symbolic AI"
-      },
-      {
-        "id": "urn:ngm:class:application-layer",
-        "label": "Application Layer"
       }
     ],
     "bridgesTo": [
@@ -324,6 +324,10 @@
         "label": "Association Rule Learning"
       },
       {
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
+      },
+      {
         "id": "urn:ngm:class:data-governance",
         "label": "Data Governance"
       },
@@ -334,16 +338,24 @@
       {
         "id": "urn:ngm:class:responsible-ai",
         "label": "Responsible AI"
-      },
-      {
-        "id": "urn:ngm:class:smart-grid",
-        "label": "Smart Grid"
       }
     ],
     "uses": [
       {
+        "id": "urn:ngm:class:activation-recomputation",
+        "label": "Activation Recomputation"
+      },
+      {
         "id": "urn:ngm:class:deep-speed",
         "label": "DeepSpeed"
+      },
+      {
+        "id": "urn:ngm:class:fsdp",
+        "label": "FSDP"
+      },
+      {
+        "id": "urn:ngm:class:gradient-checkpointing",
+        "label": "Gradient Checkpointing"
       },
       {
         "id": "urn:ngm:class:jax",
@@ -354,24 +366,12 @@
         "label": "Megatron-LM"
       },
       {
-        "id": "urn:ngm:class:nvidia-nccl",
+        "id": "urn:ngm:class:mixed-precision-training",
+        "label": "Mixed Precision Training"
+      },
+      {
+        "id": "urn:ngm:class:nccl",
         "label": "NVIDIA NCCL"
-      },
-      {
-        "id": "urn:ngm:class:py-torch",
-        "label": "PyTorch"
-      },
-      {
-        "id": "urn:ngm:class:torchtitan",
-        "label": "TorchTitan"
-      },
-      {
-        "id": "urn:ngm:class:containerisation",
-        "label": "Containerisation"
-      },
-      {
-        "id": "urn:ngm:class:gpu-computing",
-        "label": "Accelerated Computing"
       }
     ],
     "supports": [
@@ -380,8 +380,20 @@
         "label": "Computer Vision"
       },
       {
+        "id": "urn:ngm:class:convolutional-neural-network",
+        "label": "Convolutional Neural Network"
+      },
+      {
         "id": "urn:ngm:class:deep-learning",
         "label": "Deep Learning"
+      },
+      {
+        "id": "urn:ngm:class:diffusion-model",
+        "label": "Diffusion Model"
+      },
+      {
+        "id": "urn:ngm:class:mixture-of-experts",
+        "label": "Mixture of Experts"
       },
       {
         "id": "urn:ngm:class:natural-language-processing",
@@ -392,20 +404,8 @@
         "label": "Reinforcement Learning from Human Feedback"
       },
       {
-        "id": "urn:ngm:class:artificial-intelligence",
-        "label": "Artificial Intelligence"
-      },
-      {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
-      },
-      {
-        "id": "urn:ngm:class:decision-support",
-        "label": "Decision Support"
-      },
-      {
-        "id": "urn:ngm:class:intelligent-automation",
-        "label": "Intelligent Automation"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       }
     ],
     "standardizedBy": [
@@ -414,12 +414,24 @@
         "label": "MLCommons"
       },
       {
+        "id": "urn:ngm:class:mlperf-training-benchmark",
+        "label": "MLPerf Training Benchmark"
+      },
+      {
+        "id": "urn:ngm:class:mlsys-conference",
+        "label": "MLSys Conference"
+      },
+      {
         "id": "urn:ngm:class:mpi-standard",
         "label": "MPI Standard"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:neurips-systems-track",
+        "label": "NeurIPS Systems Track"
+      },
+      {
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -428,18 +440,6 @@
       {
         "id": "urn:ngm:class:alan-turing-institute",
         "label": "Alan Turing Institute"
-      },
-      {
-        "id": "urn:ngm:class:cloud-native-computing-foundation",
-        "label": "Cloud Native Computing Foundation"
-      },
-      {
-        "id": "urn:ngm:class:ieee",
-        "label": "IEEE"
-      },
-      {
-        "id": "urn:ngm:class:ietf",
-        "label": "IETF"
       }
     ],
     "partOf": [
@@ -458,6 +458,14 @@
         "label": "Cloud Computing"
       },
       {
+        "id": "urn:ngm:class:di-lo-co",
+        "label": "DiLoCo"
+      },
+      {
+        "id": "urn:ngm:class:distributed-computing",
+        "label": "Distributed Computing"
+      },
+      {
         "id": "urn:ngm:class:hpc-cluster",
         "label": "HPC Cluster"
       },
@@ -466,20 +474,12 @@
         "label": "Megatron-LM"
       },
       {
+        "id": "urn:ngm:class:mlops",
+        "label": "MLOps"
+      },
+      {
         "id": "urn:ngm:class:mlperf",
         "label": "MLPerf"
-      },
-      {
-        "id": "urn:ngm:class:scaling-laws",
-        "label": "Scaling Laws"
-      },
-      {
-        "id": "urn:ngm:class:zero-redundancy-optimiser",
-        "label": "ZeRO Redundancy Optimiser"
-      },
-      {
-        "id": "urn:ngm:class:cloud-infrastructure",
-        "label": "Cloud Infrastructure"
       }
     ]
   },

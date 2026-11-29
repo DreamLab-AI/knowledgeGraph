@@ -4,7 +4,7 @@ type: Class
 title: Algorithm Layer
 resource: urn:ngm:class:algorithm-layer
 domain: machine-learning
-description: The Algorithm Layer is the architectural stratum that defines the computational methods, procedures, and decision logic operating above the data and protocol layers. It encompasses the design, selection, and composition of algorithms — sorting, search, optimisation, consensus, cryptographic, and learning algorithms — that transform inputs into outputs under defined correctness and complexity guara
+description: "The Algorithm Layer is the tier of a computing or AI stack that specifies how a computation proceeds: the sequence of operations, the conditions for termination, the correctness criteria and the time, space and communication bounds. It sits between the [[Data Layer]], which says what is processed, and the [[Compute Layer]], which says what hardware executes it, so correctness and complexity can be"
 maturity: established
 quality: 0.88
 is-a:
@@ -86,9 +86,9 @@ relatedTo:
   - urn:ngm:class:algorithmic-layer
   - urn:ngm:class:backpropagation
   - urn:ngm:class:attention-mechanism
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:21:15Z"}
 ---
 
 # Algorithm Layer
 
-The Algorithm Layer is the architectural stratum that defines the computational methods, procedures, and decision logic operating above the data and protocol layers. It encompasses the design, selection, and composition of algorithms — sorting, search, optimisation, consensus, cryptographic, and learning algorithms — that transform inputs into outputs under defined correctness and complexity guarantees.
+The Algorithm Layer is the tier of a computing or AI stack that specifies how a computation proceeds: the sequence of operations, the conditions for termination, the correctness criteria and the time, space and communication bounds. It sits between the [[Data Layer]], which says what is processed, and the [[Compute Layer]], which says what hardware executes it, so correctness and complexity can be reasoned about before an implementation is chosen.

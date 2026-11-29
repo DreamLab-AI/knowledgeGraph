@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A smart grid is a modernised electricity distribution and transmission network that integrates digital communication, real-time sensing, automated control, and distributed intelligence to improve efficiency, reliability, resilience, and sustainability relative to the traditional centralised grid. It enables bidirectional power and information flows, accommodating distributed generation from renewable sources, battery energy storage systems, demand-side flexibility, and vehicle-to-grid interactions. Advanced metering infrastructure, distribution automation, phasor measurement units, and AI-driven optimisation allow operators to balance supply and demand dynamically across thousands of grid-edge resources. Smart grids are a foundational component of low-carbon energy infrastructure and are governed by a set of interoperability standards spanning communications, cybersecurity, and market protocols.",
+  "definition": "A smart grid is an electricity network that overlays the physical transmission and distribution system with digital sensing, two-way communication and automated control. It allows operators to monitor conditions in near real time, coordinate distributed generation, storage and flexible demand, and exchange data with customers. Its purpose is to maintain reliability and efficiency while absorbing variable renewable generation, electrified transport and heating, and new large loads such as data centres.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:cyber-physical-systems",
@@ -42,10 +42,6 @@
       {
         "id": "urn:ngm:class:phasor-measurement-unit",
         "label": "Phasor Measurement Unit"
-      },
-      {
-        "id": "urn:ngm:class:energy-management",
-        "label": "Energy Management System"
       }
     ],
     "requires": [
@@ -561,8 +557,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       },
       {
         "id": "urn:ngm:class:ieee-std-730",
@@ -643,11 +639,132 @@
     {
       "slug": "io-t-sensor-network",
       "label": "IoT Sensor Network"
+    },
+    {
+      "slug": "lyapunov-stability-theory",
+      "label": "Lyapunov Stability Theory"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.nist.gov/publications/nist-framework-and-roadmap-smart-grid-interoperability-standards-release-40"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.nist.gov/news-events/news/2010/10/nist-identifies-five-foundational-smart-grid-standards"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.ofgem.gov.uk/sites/default/files/2026-04/Smart-Meter-Communication-Licence-DCC2.pdf"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://syc-se.iec.ch/deliveries/cybersecurity-guidelines/security-standards-and-best-practices/iec-62351/"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://www.openadr.org/faq"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://efiling.energy.ca.gov/GetDocument.aspx?tn=273691&DocumentContentId=121516"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://sagroups.ieee.org/scc21/ieee-1547-series/"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://standards.ieee.org/ieee/2800.2/10616/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/statistics/smart-meters-in-great-britain-quarterly-update-september-2026/smart-meters-in-great-britain-quarterly-update-september-2026-statistical-bulletin"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/publications/clean-flexibility-roadmap/clean-flexibility-roadmap-july-2026-update-accessible-webpage"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.ofgem.gov.uk/sites/default/files/2026-03/Energy-price-cap-technical-approach-to-MHHS.pdf"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.federalregister.gov/d/2025-14304"
+    },
+    {
+      "id": "13",
+      "rel": "standard",
+      "resource": "https://www.nerc.com/globalassets/programs/compliance/compliance-guidance/implementation/prc-029-1-inverter-based-resource-ride-through-design-evaluation-implementation-guidance.pdf"
+    },
+    {
+      "id": "14",
+      "rel": "standard",
+      "resource": "https://www.nerc.com/globalassets/standards/projects/2025-05/formal-posting-1/project-2025-05-implementation-plan_041626.pdf"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://unificonsortium.org/unifi-version-3-gfm-specifications-released/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.acer.europa.eu/sites/default/files/documents/Recommendations/ACER_Recommendation_03-2023_NC_RfG_DC.pdf"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.acer.europa.eu/sites/default/files/documents/Recommendations_annex/ACER_Recommendation_03-2023_Annex_4_NC_RfG_reasoning.pdf"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://ec.europa.eu/transparency/expert-groups-register/core/api/front/document/136339/download"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.entsoe.eu/publications/blackout/28-april-2025-iberian-blackout/"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.ferc.gov/rm26-4"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.ferc.gov/news-events/news/ferc-launches-aggressive-targeted-action-speed-large-load-integration"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://www.cisa.gov/news-events/ics-alerts/ir-alert-h-16-056-01"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://media.kasperskycontenthub.com/wp-content/uploads/sites/80/2016/05/21075832/E-ISAC_SANS_Ukraine_DUC_5.pdf"
+    }
+  ]
 }

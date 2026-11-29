@@ -21,7 +21,7 @@ requires:
   - urn:ngm:class:image-processing
   - urn:ngm:class:sensor-fusion
 enables:
-  - urn:ngm:class:environmental-mapping
+  - urn:ngm:class:environment-mapping
   - urn:ngm:class:point-cloud-generation
   - urn:ngm:class:digital-twin
   - urn:ngm:class:augmented-reality

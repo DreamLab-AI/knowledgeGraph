@@ -4,7 +4,7 @@ type: Class
 title: Collaborative Whiteboard
 resource: urn:ngm:class:collaborative-systems-modality-whiteboard
 domain: distributed-collaboration
-description: A Collaborative Whiteboard is a shared infinite-canvas digital workspace enabling real-time multi-user drawing, diagramming, sticky-note placement, voting, and structured ideation, delivered through web or native applications with CRDT-based (Conflict-free Replicated Data Type) or Operational...
+description: A collaborative whiteboard is a shared digital canvas on which several people draw, write, place sticky notes, connect shapes and vote at the same time or asynchronously, from web or native applications. Board state is kept consistent across participants by server-ordered synchronisation or by conflict-free replicated data types, and boards persist between sessions, which distinguishes them from s
 maturity: established
 quality: 0.52
 is-a:
@@ -20,12 +20,11 @@ hasPart:
   - urn:ngm:class:mind-map
   - urn:ngm:class:sticky-notes
   - urn:ngm:class:timer
-  - urn:ngm:class:voting-systems
+  - urn:ngm:class:voting-system
   - urn:ngm:class:crdt
   - urn:ngm:class:infinite-canvas
   - urn:ngm:class:shape-library
   - urn:ngm:class:freehand-drawing
-  - urn:ngm:class:voting-system
   - urn:ngm:class:template-library
   - urn:ngm:class:real-time-cursors
   - urn:ngm:class:frame
@@ -42,6 +41,7 @@ requires:
   - urn:ngm:class:web-socket
   - urn:ngm:class:crdt
   - urn:ngm:class:browser-graphics-rendering
+  - urn:ngm:class:identity-provider
 enables:
   - urn:ngm:class:collaborative-systems-modality-design
   - urn:ngm:class:design-sprint
@@ -84,7 +84,6 @@ uses:
   - urn:ngm:class:large-language-model
   - urn:ngm:class:canvas-api
   - urn:ngm:class:svg
-  - urn:ngm:class:json
   - urn:ngm:class:sentence-transformers
 supports:
   - urn:ngm:class:design-thinking
@@ -98,7 +97,6 @@ standardizedBy:
   - urn:ngm:class:wcag-2-2
   - urn:ngm:class:web-rtc
   - urn:ngm:class:w3c-pointer-events
-  - urn:ngm:class:web-rtc
   - urn:ngm:class:crdt-academic-literature
   - urn:ngm:class:iso-9241-usability
 relatedTo:
@@ -114,12 +112,11 @@ relatedTo:
   - urn:ngm:class:breakout-room
   - urn:ngm:class:screen-sharing
   - urn:ngm:class:video-conferencing
-  - urn:ngm:class:collaboration-platform
   - urn:ngm:class:design-tools
   - urn:ngm:class:mural
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T01:15:00Z"}
 ---
 
 # Collaborative Whiteboard
 
-A Collaborative Whiteboard is a shared infinite-canvas digital workspace enabling real-time multi-user drawing, diagramming, sticky-note placement, voting, and structured ideation, delivered through web or native applications with CRDT-based (Conflict-free Replicated Data Type) or Operational...
+A collaborative whiteboard is a shared digital canvas on which several people draw, write, place sticky notes, connect shapes and vote at the same time or asynchronously, from web or native applications. Board state is kept consistent across participants by server-ordered synchronisation or by conflict-free replicated data types, and boards persist between sessions, which distinguishes them from static diagramming tools, presentation software and screen sharing.

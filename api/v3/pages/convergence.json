@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Technological Convergence is the macro-level process by which previously distinct technologies, disciplines, and sociotechnical systems merge, overlap, and mutually reinforce to produce qualitatively new capabilities, applications, and social configurations that none of the converging components ...",
+  "definition": "Technological convergence is the process by which previously separate technologies, scientific disciplines and industries merge or become tightly coupled, producing capabilities, products and institutional arrangements that none of the components could deliver alone. It is distinguished from simple adoption by mutual influence between the converging fields, by emergent capabilities, by platform concentration and by regulatory friction where established sector boundaries dissolve. Since the early 2020s, artificial intelligence has acted as the main integrating layer.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-technique",
@@ -34,8 +34,8 @@
       "label": "Innovation Systems"
     },
     {
-      "id": "urn:ngm:class:sociotechnical-systems",
-      "label": "Sociotechnical Systems"
+      "id": "urn:ngm:class:sociotechnical-system",
+      "label": "Sociotechnical System"
     },
     {
       "id": "urn:ngm:class:general-purpose-technology",
@@ -88,10 +88,6 @@
         "label": "AI and Blockchain"
       },
       {
-        "id": "urn:ngm:class:spatial-computing-paradigm",
-        "label": "Spatial Computing Paradigm"
-      },
-      {
         "id": "urn:ngm:class:biocomputing",
         "label": "Biocomputing"
       }
@@ -110,20 +106,20 @@
         "label": "Open Standard"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
-      },
-      {
-        "id": "urn:ngm:class:interoperability-protocols",
-        "label": "Interoperability Protocols"
-      },
-      {
         "id": "urn:ngm:class:cross-domain-research-infrastructure",
         "label": "Cross-Domain Research Infrastructure"
       },
       {
         "id": "urn:ngm:class:regulatory-coordination",
         "label": "Regulatory Coordination"
+      },
+      {
+        "id": "urn:ngm:class:interoperability",
+        "label": "Interoperability"
+      },
+      {
+        "id": "urn:ngm:class:open-xr",
+        "label": "OpenXR"
       }
     ],
     "enables": [
@@ -140,8 +136,8 @@
         "label": "Industry 4.0"
       },
       {
-        "id": "urn:ngm:class:smart-cities",
-        "label": "Smart Cities"
+        "id": "urn:ngm:class:smart-city",
+        "label": "Smart City"
       },
       {
         "id": "urn:ngm:class:singularity",
@@ -156,12 +152,16 @@
         "label": "Precision Medicine"
       },
       {
-        "id": "urn:ngm:class:singularity",
-        "label": "Technological Singularity"
-      },
-      {
         "id": "urn:ngm:class:autonomous-system",
         "label": "Autonomous Systems"
+      },
+      {
+        "id": "urn:ngm:class:telecollaboration",
+        "label": "Telecollaboration"
+      },
+      {
+        "id": "urn:ngm:class:digital-twin",
+        "label": "Digital Twin"
       }
     ],
     "dependsOn": [
@@ -170,7 +170,7 @@
         "label": "Machine Learning"
       },
       {
-        "id": "urn:ngm:class:semiconductor-fabrication",
+        "id": "urn:ngm:class:semiconductor-manufacturing",
         "label": "Semiconductor Technology"
       },
       {
@@ -184,6 +184,10 @@
       {
         "id": "urn:ngm:class:quantum-mechanics",
         "label": "Quantum Mechanics"
+      },
+      {
+        "id": "urn:ngm:class:spatial-computing",
+        "label": "Spatial Computing"
       }
     ],
     "implements": [
@@ -226,7 +230,16 @@
         "label": "Silo Innovation"
       }
     ],
-    "bridgesTo": [],
+    "bridgesTo": [
+      {
+        "id": "urn:ngm:class:collaboration",
+        "label": "Collaboration"
+      },
+      {
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
+      }
+    ],
     "uses": [
       {
         "id": "urn:ngm:class:internet-of-things",
@@ -269,10 +282,6 @@
       {
         "id": "urn:ngm:class:spatial-computing",
         "label": "Spatial Computing"
-      },
-      {
-        "id": "urn:ngm:class:spatial-computing-paradigm",
-        "label": "Spatial Computing Paradigm"
       }
     ],
     "standardizedBy": [
@@ -322,6 +331,14 @@
       {
         "id": "urn:ngm:class:disruptive-innovation",
         "label": "Disruptive Innovation"
+      },
+      {
+        "id": "urn:ngm:class:infra-computing-and-cloud",
+        "label": "Computing and Cloud"
+      },
+      {
+        "id": "urn:ngm:class:cross-domain-bridge",
+        "label": "Cross Domain Bridge"
       }
     ]
   },
@@ -332,6 +349,11 @@
       "slug": "artificial-intelligence"
     },
     {
+      "id": "urn:ngm:class:complex-systems",
+      "label": "Complex Systems",
+      "slug": "complex-systems"
+    },
+    {
       "id": "urn:ngm:class:organizational-change",
       "label": "Organizational Change",
       "slug": "organizational-change"
@@ -340,6 +362,11 @@
       "id": "urn:ngm:class:software-engineering",
       "label": "Software Engineering",
       "slug": "software-engineering"
+    },
+    {
+      "id": "urn:ngm:class:systems-theory",
+      "label": "Systems Theory",
+      "slug": "systems-theory"
     },
     {
       "id": "urn:ngm:class:computer-science",
@@ -427,8 +454,8 @@
         "label": "Training Data"
       },
       {
-        "id": "urn:ngm:class:governance",
-        "label": "Governance"
+        "id": "urn:ngm:class:dynamical-systems",
+        "label": "Dynamical Systems"
       }
     ],
     "enables": [
@@ -465,7 +492,21 @@
         "label": "Predictive Analytics"
       }
     ],
+    "dependsOn": [
+      {
+        "id": "urn:ngm:class:information-theory",
+        "label": "Information Theory"
+      },
+      {
+        "id": "urn:ngm:class:statistical-mechanics",
+        "label": "Statistical Mechanics"
+      }
+    ],
     "contrastsWith": [
+      {
+        "id": "urn:ngm:class:sociotechnical-harm",
+        "label": "Sociotechnical Harm"
+      },
       {
         "id": "urn:ngm:class:enterprise-architecture",
         "label": "Enterprise Architecture"
@@ -489,10 +530,6 @@
         "label": "Metaverse"
       },
       {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
-      },
-      {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
       },
@@ -505,12 +542,16 @@
         "label": "Telecollaboration"
       },
       {
-        "id": "urn:ngm:class:machine-learning-engineering",
-        "label": "Machine Learning Engineering"
+        "id": "urn:ngm:class:artificial-intelligence",
+        "label": "Artificial Intelligence"
       },
       {
-        "id": "urn:ngm:class:security-engineering",
-        "label": "Security Engineering"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
+      },
+      {
+        "id": "urn:ngm:class:ecology",
+        "label": "Ecology"
       }
     ],
     "uses": [
@@ -527,6 +568,10 @@
         "label": "Robotic Process Automation"
       },
       {
+        "id": "urn:ngm:class:organisational-theory",
+        "label": "Organisational Theory"
+      },
+      {
         "id": "urn:ngm:class:containerisation",
         "label": "Containerisation"
       },
@@ -541,13 +586,17 @@
       {
         "id": "urn:ngm:class:static-analysis",
         "label": "Static Analysis"
-      },
-      {
-        "id": "urn:ngm:class:formal-methods",
-        "label": "Formal Methods"
       }
     ],
     "supports": [
+      {
+        "id": "urn:ngm:class:adaptive-systems",
+        "label": "Adaptive Systems"
+      },
+      {
+        "id": "urn:ngm:class:swarm-intelligence",
+        "label": "Swarm Intelligence"
+      },
       {
         "id": "urn:ngm:class:fault-tolerance",
         "label": "Fault Tolerance"
@@ -587,18 +636,14 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
       {
         "id": "urn:ngm:class:ai-application",
         "label": "AI Application"
-      },
-      {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
       },
       {
         "id": "urn:ngm:class:neural-network",
@@ -623,6 +668,10 @@
       {
         "id": "urn:ngm:class:industry-4-0",
         "label": "Industry 4.0"
+      },
+      {
+        "id": "urn:ngm:class:human-factors",
+        "label": "Human Factors"
       }
     ]
   },
@@ -632,24 +681,8 @@
       "label": "AI and Blockchain"
     },
     {
-      "slug": "ai-and-blockchain",
-      "label": "AI and Blockchain"
-    },
-    {
-      "slug": "ai-and-blockchain",
-      "label": "AI and Blockchain"
-    },
-    {
-      "slug": "ai-and-blockchain",
-      "label": "AI and Blockchain"
-    },
-    {
       "slug": "autonomous-systems",
       "label": "Autonomous Systems"
-    },
-    {
-      "slug": "biocomputing",
-      "label": "Biocomputing"
     },
     {
       "slug": "biocomputing",
@@ -712,14 +745,6 @@
       "label": "Internet of Things"
     },
     {
-      "slug": "internet-of-things",
-      "label": "Internet of Things"
-    },
-    {
-      "slug": "internet-of-things",
-      "label": "Internet of Things"
-    },
-    {
       "slug": "interoperability-protocols",
       "label": "Interoperability Protocols"
     },
@@ -754,10 +779,6 @@
     {
       "slug": "physical-ai",
       "label": "Physical AI"
-    },
-    {
-      "slug": "platform-economy",
-      "label": "Platform Economy"
     },
     {
       "slug": "platform-economy",
@@ -836,14 +857,6 @@
       "label": "Artificial General Intelligence"
     },
     {
-      "slug": "artificial-general-intelligence",
-      "label": "Artificial General Intelligence"
-    },
-    {
-      "slug": "artificial-general-intelligence",
-      "label": "Artificial General Intelligence"
-    },
-    {
       "slug": "blockchain",
       "label": "Blockchain"
     },
@@ -856,32 +869,8 @@
       "label": "ConceptualLayer"
     },
     {
-      "slug": "convergence",
-      "label": "Convergence"
-    },
-    {
       "slug": "digital-transformation",
       "label": "Digital Transformation"
-    },
-    {
-      "slug": "digital-transformation",
-      "label": "Digital Transformation"
-    },
-    {
-      "slug": "digital-transformation",
-      "label": "Digital Transformation"
-    },
-    {
-      "slug": "digital-twin",
-      "label": "Digital Twin"
-    },
-    {
-      "slug": "digital-twin",
-      "label": "Digital Twin"
-    },
-    {
-      "slug": "digital-twin",
-      "label": "Digital Twin"
     },
     {
       "slug": "digital-twin",
@@ -916,8 +905,16 @@
       "label": "Spatial Computing"
     },
     {
-      "slug": "spatial-computing",
-      "label": "Spatial Computing"
+      "slug": "acm-queue",
+      "label": "ACM Queue"
+    },
+    {
+      "slug": "ieee-future-networks",
+      "label": "IEEE Future Networks"
+    },
+    {
+      "slug": "xr-association",
+      "label": "XR Association"
     }
   ],
   "backlinks": [
@@ -942,6 +939,14 @@
       "label": "Human in the Loop"
     },
     {
+      "slug": "metaverse-telepresence-bridge",
+      "label": "Metaverse-Telepresence Bridge"
+    },
+    {
+      "slug": "robotics-telepresence-bridge",
+      "label": "Robotics-Telepresence Bridge"
+    },
+    {
       "slug": "suggested-reading-order",
       "label": "Suggested Reading Order"
     }
@@ -950,5 +955,132 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.wtec.org/ConvergingTechnologies/Report/NBIC_report.pdf"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/0304-4076(94)01598-T"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1007/s11192-018-2776-9"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.cs.cmu.edu/~18742/papers/Moore1965.pdf"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/d42473-026-00049-w"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.202312825"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.nobelprize.org/prizes/chemistry/2024/press-release/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1038/s41586-024-07487-w"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.isomorphiclabs.com/press/isomorphic-labs-funding"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.isomorphiclabs.com/articles/isomorphic-labs-announces-series-c-investment-round"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41586-023-06735-9"
+    },
+    {
+      "id": "11a",
+      "rel": "reference",
+      "resource": "https://ifr.org/ifr-press-releases/news/top-5-global-robotics-trends-2026"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.deloitte.com/us/en/insights/topics/technology-management/tech-trends/2026/physical-ai-humanoid-robots.html"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41586-024-08449-y"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://research.google/blog/a-verifiable-quantum-advantage/"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1038/s41586-025-09526-6"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.ibm.com/roadmaps/quantum/"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa21-131a"
+    },
+    {
+      "id": "18",
+      "rel": "standard",
+      "resource": "https://spec.c2pa.org/specifications/specifications/2.2/specs/C2PA_Specification"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.consilium.europa.eu/en/press/press-releases/2026/06/29/artificial-intelligence-council-gives-final-green-light-to-simplify-and-streamline-rules/"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/news/tackling-ai-security-risks-to-unleash-growth-and-deliver-plan-for-change"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://www.oecd.org/en/publications/oecd-science-technology-and-innovation-outlook-2025_5fe57b90-en/full-report/technology-convergence-trends-prospects-and-policies_5902a07e.html"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://www.imperial.ac.uk/school-of-convergence-science/"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://www.iea.org/reports/energy-and-ai/energy-demand-from-ai"
+    }
+  ]
 }

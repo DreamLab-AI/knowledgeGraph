@@ -10,7 +10,6 @@ quality: 0.72
 is-a:
   - urn:ngm:class:robotics
   - urn:ngm:class:robo-navigation-and-planning
-  - urn:ngm:class:robotics-domain
 hasPart:
   - urn:ngm:class:state-estimation
   - urn:ngm:class:uncertainty-quantification
@@ -21,7 +20,7 @@ requires:
   - urn:ngm:class:motion-model
 enables:
   - urn:ngm:class:localisation
-  - urn:ngm:class:slam
+  - urn:ngm:class:simultaneous-localisation-and-mapping
   - urn:ngm:class:robot-navigation
   - urn:ngm:class:autonomous-mobile-robots
 dependsOn:
@@ -41,7 +40,7 @@ uses:
   - urn:ngm:class:markov-decision-process
 relatedTo:
   - urn:ngm:class:simultaneous-localisation-and-mapping
-  - urn:ngm:class:robot-perception
+  - urn:ngm:class:robotics-perception
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

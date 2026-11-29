@@ -14,8 +14,13 @@ hasPart:
 enables:
   - urn:ngm:class:immersive-entertainment
   - urn:ngm:class:virtual-world
+  - urn:ngm:class:game-narratives
+  - urn:ngm:class:immersive-experience
 uses:
   - urn:ngm:class:character-model
+  - urn:ngm:class:game-mechanics
+partOf:
+  - urn:ngm:class:game-development
 relatedTo:
   - urn:ngm:class:interactive-storytelling
   - urn:ngm:class:immersive-experience

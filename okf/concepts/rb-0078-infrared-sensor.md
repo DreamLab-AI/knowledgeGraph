@@ -18,7 +18,7 @@ supports:
   - urn:ngm:class:rb-0052-collision-avoidance
   - urn:ngm:class:rb-0095-safety-zone
 relatedTo:
-  - urn:ngm:class:rb-0066-robot-sensor
+  - urn:ngm:class:robot-sensor
   - urn:ngm:class:rb-0069-lidar
   - urn:ngm:class:rb-0075-range-finder
   - urn:ngm:class:proximity-sensor

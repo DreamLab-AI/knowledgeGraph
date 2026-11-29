@@ -67,10 +67,6 @@
         "label": "AI Ethics"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
-      },
-      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
       },
@@ -89,6 +85,10 @@
       {
         "id": "urn:ngm:class:algorithmic-accountability",
         "label": "Algorithmic Accountability"
+      },
+      {
+        "id": "urn:ngm:class:algorithmic-bias",
+        "label": "Algorithmic Bias"
       }
     ],
     "requires": [
@@ -123,16 +123,16 @@
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:ai-transparency-framework",
-        "label": "AI Transparency"
-      },
-      {
         "id": "urn:ngm:class:algorithmic-accountability",
         "label": "Algorithmic Accountability"
       },
       {
         "id": "urn:ngm:class:public-trust-in-ai",
         "label": "Public Trust in AI"
+      },
+      {
+        "id": "urn:ngm:class:transparency",
+        "label": "AI Transparency"
       },
       {
         "id": "urn:ngm:class:autonomous-system",
@@ -277,8 +277,8 @@
         "label": "AI Governance Framework"
       },
       {
-        "id": "urn:ngm:class:ai-transparency-framework",
-        "label": "Ai Transparency Framework"
+        "id": "urn:ngm:class:transparency",
+        "label": "Transparency"
       },
       {
         "id": "urn:ngm:class:ai-governance",
@@ -289,8 +289,12 @@
   "wikilinks": [],
   "backlinks": [
     {
-      "slug": "ai-risks",
-      "label": "AI Risks"
+      "slug": "ai-risk",
+      "label": "AI Risk"
+    },
+    {
+      "slug": "proprietary-ai",
+      "label": "Proprietary AI"
     }
   ],
   "reviewBinding": {

@@ -8,13 +8,14 @@
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
-    "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a"
+    "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Trust and Safety (T&S) is the professional discipline, operational infrastructure, and regulatory framework that governs the detection, review, enforcement, and remediation of harmful content and abusive behaviour across digital platforms, encompassing the full spectrum from child sexual abuse ma...",
+  "definition": "Trust and Safety is the set of teams, policies, processes and technologies that online platforms and service providers use to protect users from harmful and unwanted experiences and to reduce abuse of their services. It covers policy development, content moderation, enforcement, investigations, fraud and account-abuse prevention and incident response, and is broader than content moderation, which is one of its operational functions.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-governance-and-ethics",
@@ -89,8 +90,8 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:ai-risks",
-        "label": "AI Risks"
+        "id": "urn:ngm:class:ai-risk",
+        "label": "AI Risk"
       },
       {
         "id": "urn:ngm:class:bias-in-large-language-models",
@@ -111,8 +112,8 @@
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:access-control-system",
-        "label": "Access Control System"
+        "id": "urn:ngm:class:access-control",
+        "label": "Access Control"
       },
       {
         "id": "urn:ngm:class:agentic-internet",
@@ -137,12 +138,12 @@
         "label": "Foundation Model"
       },
       {
-        "id": "urn:ngm:class:transformers",
-        "label": "Transformers"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
-        "id": "urn:ngm:class:evaluation-benchmarks-and-leaderboards",
-        "label": "Evaluation benchmarks and leaderboards"
+        "id": "urn:ngm:class:benchmark-evaluation",
+        "label": "Benchmark Evaluation"
       },
       {
         "id": "urn:ngm:class:constitutional-ai-training-methodology-language-model-family",
@@ -193,7 +194,12 @@
         "label": "Death of the Internet"
       }
     ],
-    "bridgesTo": [],
+    "bridgesTo": [
+      {
+        "id": "urn:ngm:class:digital-trust",
+        "label": "Digital Trust"
+      }
+    ],
     "uses": [
       {
         "id": "urn:ngm:class:deepfakes-and-fraudulent-content",
@@ -226,8 +232,8 @@
         "label": "AI Liability"
       },
       {
-        "id": "urn:ngm:class:ai-risks",
-        "label": "AI Risks"
+        "id": "urn:ngm:class:ai-risk",
+        "label": "AI Risk"
       },
       {
         "id": "urn:ngm:class:competition-in-ai",
@@ -287,10 +293,6 @@
         "label": "Deepfakes and fraudulent content"
       },
       {
-        "id": "urn:ngm:class:digital-society-harms",
-        "label": "Digital Society Harms"
-      },
-      {
         "id": "urn:ngm:class:jailbreaking",
         "label": "Jailbreaking"
       },
@@ -303,8 +305,16 @@
         "label": "Safety and alignment"
       },
       {
-        "id": "urn:ngm:class:meta",
-        "label": "Meta Platforms"
+        "id": "urn:ngm:class:fraud-detection",
+        "label": "Fraud Detection"
+      },
+      {
+        "id": "urn:ngm:class:community-standards",
+        "label": "Community Standards"
+      },
+      {
+        "id": "urn:ngm:class:digital-safety",
+        "label": "Digital Safety"
       }
     ]
   },
@@ -315,9 +325,9 @@
       "slug": "ai-research-area"
     },
     {
-      "id": "urn:ngm:class:ai-risks",
-      "label": "AI Risks",
-      "slug": "ai-risks"
+      "id": "urn:ngm:class:ai-risk",
+      "label": "AI Risk",
+      "slug": "ai-risk"
     },
     {
       "id": "urn:ngm:class:artificial-intelligence",
@@ -370,11 +380,6 @@
       "slug": "ai-governance"
     },
     {
-      "id": "urn:ngm:class:ai-risk",
-      "label": "AI Risk",
-      "slug": "ai-risk"
-    },
-    {
       "id": "urn:ngm:class:bc-governance-and-regulation",
       "label": "Governance and Regulation",
       "slug": "bc-governance-and-regulation"
@@ -390,9 +395,9 @@
       "slug": "common-pool-resources"
     },
     {
-      "id": "urn:ngm:class:distributed-systems",
-      "label": "Distributed Systems",
-      "slug": "distributed-systems"
+      "id": "urn:ngm:class:distributed-system",
+      "label": "Distributed System",
+      "slug": "distributed-system"
     },
     {
       "id": "urn:ngm:class:governance",
@@ -405,16 +410,6 @@
       "slug": "governance-framework"
     },
     {
-      "id": "urn:ngm:class:governance-object",
-      "label": "Governance Object",
-      "slug": "governance-object"
-    },
-    {
-      "id": "urn:ngm:class:harm-taxonomy",
-      "label": "Harm Taxonomy",
-      "slug": "harm-taxonomy"
-    },
-    {
       "id": "urn:ngm:class:human-centred-values",
       "label": "Human Centred Values",
       "slug": "human-centred-values"
@@ -423,6 +418,11 @@
       "id": "urn:ngm:class:institutional-economics",
       "label": "Institutional Economics",
       "slug": "institutional-economics"
+    },
+    {
+      "id": "urn:ngm:class:risk-management",
+      "label": "Risk Management",
+      "slug": "risk-management"
     },
     {
       "id": "urn:ngm:class:spatial-computing",
@@ -435,16 +435,6 @@
       "slug": "system-architecture"
     },
     {
-      "id": "urn:ngm:class:systemic-risk",
-      "label": "Systemic Risk",
-      "slug": "systemic-risk"
-    },
-    {
-      "id": "urn:ngm:class:technology-risk",
-      "label": "Technology Risk",
-      "slug": "technology-risk"
-    },
-    {
       "id": "urn:ngm:class:blockchain",
       "label": "Blockchain",
       "slug": "blockchain"
@@ -455,11 +445,6 @@
       "slug": "coordination-mechanisms"
     },
     {
-      "id": "urn:ngm:class:digital-infrastructure",
-      "label": "Digital Infrastructure",
-      "slug": "digital-infrastructure"
-    },
-    {
       "id": "urn:ngm:class:economics",
       "label": "Economics",
       "slug": "economics"
@@ -468,6 +453,11 @@
       "id": "urn:ngm:class:human-computer-interaction",
       "label": "Human Computer Interaction",
       "slug": "human-computer-interaction"
+    },
+    {
+      "id": "urn:ngm:class:infra-computing-and-cloud",
+      "label": "Computing and Cloud",
+      "slug": "infra-computing-and-cloud"
     },
     {
       "id": "urn:ngm:class:infra-legal-and-regulatory",
@@ -488,11 +478,6 @@
       "id": "urn:ngm:class:resource-management",
       "label": "Resource Management",
       "slug": "resource-management"
-    },
-    {
-      "id": "urn:ngm:class:risk-management",
-      "label": "Risk Management",
-      "slug": "risk-management"
     },
     {
       "id": "urn:ngm:class:software-architecture",
@@ -525,11 +510,6 @@
       "slug": "information-theory"
     },
     {
-      "id": "urn:ngm:class:infra-computing-and-cloud",
-      "label": "Computing and Cloud",
-      "slug": "infra-computing-and-cloud"
-    },
-    {
       "id": "urn:ngm:class:infrastructure",
       "label": "Infrastructure",
       "slug": "infrastructure"
@@ -543,6 +523,11 @@
       "id": "urn:ngm:class:applied-mathematics",
       "label": "Applied Mathematics",
       "slug": "applied-mathematics"
+    },
+    {
+      "id": "urn:ngm:class:digital-infrastructure",
+      "label": "Digital Infrastructure",
+      "slug": "digital-infrastructure"
     },
     {
       "id": "urn:ngm:class:mathematical-science",
@@ -576,10 +561,6 @@
         "label": "AI Ethics"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
-      },
-      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
       },
@@ -598,6 +579,10 @@
       {
         "id": "urn:ngm:class:algorithmic-accountability",
         "label": "Algorithmic Accountability"
+      },
+      {
+        "id": "urn:ngm:class:algorithmic-bias",
+        "label": "Algorithmic Bias"
       }
     ],
     "requires": [
@@ -936,8 +921,8 @@
         "label": "Security Framework"
       },
       {
-        "id": "urn:ngm:class:decentralisation",
-        "label": "Decentralisation"
+        "id": "urn:ngm:class:ai-governance-and-ethics",
+        "label": "AI Governance and Ethics"
       }
     ],
     "relatedTo": [
@@ -950,8 +935,8 @@
         "label": "AI Governance Framework"
       },
       {
-        "id": "urn:ngm:class:ai-transparency-framework",
-        "label": "Ai Transparency Framework"
+        "id": "urn:ngm:class:transparency",
+        "label": "Transparency"
       },
       {
         "id": "urn:ngm:class:ai-regulation",
@@ -1033,8 +1018,8 @@
       "label": "TechnicalInfrastructureLayer"
     },
     {
-      "slug": "access-control-system",
-      "label": "Access Control System"
+      "slug": "access-control",
+      "label": "Access Control"
     },
     {
       "slug": "agentic-internet",
@@ -1145,8 +1130,8 @@
       "label": "EU AI Act"
     },
     {
-      "slug": "evaluation-benchmarks-and-leaderboards",
-      "label": "Evaluation benchmarks and leaderboards"
+      "slug": "benchmark-evaluation",
+      "label": "Benchmark Evaluation"
     },
     {
       "slug": "foundation-models",
@@ -1209,7 +1194,7 @@
       "label": "Self Sovereign Identity"
     },
     {
-      "slug": "transformers",
+      "slug": "transformer-architecture",
       "label": "Transformers"
     }
   ],
@@ -1229,6 +1214,10 @@
     {
       "slug": "death-of-the-internet",
       "label": "Death of the Internet"
+    },
+    {
+      "slug": "online-safety",
+      "label": "Online Safety"
     },
     {
       "slug": "privacy",
@@ -1251,5 +1240,182 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "tspa-about",
+      "rel": "reference",
+      "resource": "https://www.tspa.org/about-tspa/"
+    },
+    {
+      "id": "tspa-team-elements",
+      "rel": "reference",
+      "resource": "https://www.tspa.org/curriculum/ts-fundamentals/industry-overview/ts-team-elements/"
+    },
+    {
+      "id": "tspa-moderation-simulation",
+      "rel": "reference",
+      "resource": "https://www.tspa.org/curriculum/ts-curriculum/content-moderation-simulation/"
+    },
+    {
+      "id": "wikipedia-trust-safety",
+      "rel": "reference",
+      "resource": "https://library.futurelabz.dev/content/wikipedia_en_all_maxi_2026-02/Trust_and_safety"
+    },
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://roost.tools/blog/roost-announces-coop-and-osprey-free-open-source-trust-and-safety-infrastructure-for-the-ai-era/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://harvardlawreview.org/print/vol-131/the-new-governors-the-people-rules-and-processes-governing-online-speech/"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.tspa.org/2020/06/17/new-organizations-dedicated-to-online-trust-and-safety/"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://news.microsoft.com/source/2009/12/15/microsoft-and-national-center-for-missing-exploited-children-push-for-action-to-fight-child-pornography/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://news.microsoft.com/features/microsofts-photodna-protecting-children-and-businesses-in-the-cloud/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.microsoft.com/en-us/photodna"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://technologycoalition.org/news/announcing-lantern/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://technologycoalition.org/programs/lantern/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://roost.tools/blog/meet-coop-v-0/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://roost.tools/blog/coop-1-0-world-s-first-free-open-source-child-safety-infrastructure-for-every-platform/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://roost.tools/blog/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://roost.tools/blog/roost-in-review-a-look-back-on-2025/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://ncmec.org/blog/2025/ncmec-releases-new-data-2024-in-numbers"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://ncmec.org/gethelpnow/cybertipline/cybertiplinedata"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.congress.gov/119/meeting/house/118066/witnesses/HHRG-119-IF17-Wstate-SourasY-20250326.pdf"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://ncmec.org/theissues/generative-ai"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://publications.parliament.uk/pa/cm5901/cmselect/cmsctech/441/report.html"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://new.kenyalaw.org/akn/ke/judgment/keca/2024/1262/eng@2024-09-20"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.reuters.com/world/africa/kenya-court-rules-meta-can-be-sued-over-layoffs-by-contractor-2024-09-20/"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/dsa-vlops"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/digital-services-act-questions-and-answers"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/dsa-enforcement"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/news/commission-fines-x-eu120-million-under-digital-services-act"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_203/IP_26_203_EN.pdf"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/signing-code-practice-transparency-ai-generated-content"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://www.bakerbotts.com/thought-leadership/publications/2026/september/eu-ai-act-article-50-transparency-obligations-go-live"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://www.ofcom.org.uk/online-safety/illegal-and-harmful-content/making-life-safer-online-our-priorities-for-the-year-ahead"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://www.ofcom.org.uk/online-safety/illegal-and-harmful-content/online-safety-industry-bulletins/online-safety-industry-bulletin-march-2026"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://www.ofcom.org.uk/cy/online-safety/protecting-children/online-safety-industry-bulletin-october-2026"
+    },
+    {
+      "id": "32",
+      "rel": "reference",
+      "resource": "https://www.ofcom.org.uk/online-safety/illegal-and-harmful-content/register-of-categorised-services-and-list-emerging-category-1-services"
+    }
+  ]
 }

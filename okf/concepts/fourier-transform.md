@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Fourier Transform
 resource: urn:ngm:class:fourier-transform
-domain: ai
+domain: artificial-intelligence
 description: The Fourier Transform is a mathematical operation that decomposes a function of time or space into its constituent frequency components, expressing the function as a sum of sinusoids weighted by complex amplitudes. It establishes a bijective mapping between the time domain and the frequency domain, enabling analysis, filtering, compression, and convolution of signals. The Discrete Fourier Transfor
 maturity: mature
 quality: 0.62

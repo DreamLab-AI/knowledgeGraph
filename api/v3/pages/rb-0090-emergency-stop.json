@@ -244,7 +244,7 @@
         "label": "Force Torque Sensing"
       },
       {
-        "id": "urn:ngm:class:real-time-systems",
+        "id": "urn:ngm:class:real-time",
         "label": "Real-Time Systems"
       },
       {
@@ -385,7 +385,7 @@
       },
       {
         "id": "urn:ngm:class:ros-industrial",
-        "label": "ROS Industrial"
+        "label": "ROS-Industrial"
       },
       {
         "id": "urn:ngm:class:self-certification",
@@ -422,11 +422,11 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
-        "id": "urn:ngm:class:agents",
+        "id": "urn:ngm:class:agent",
         "label": "Intelligent Agents"
       },
       {
@@ -448,6 +448,10 @@
         "label": "Machine Learning"
       },
       {
+        "id": "urn:ngm:class:fault-tree-analysis",
+        "label": "Fault Tree Analysis"
+      },
+      {
         "id": "urn:ngm:class:force-torque-sensor",
         "label": "Force Torque Sensing"
       },
@@ -462,10 +466,6 @@
       {
         "id": "urn:ngm:class:opc-ua",
         "label": "OPC UA"
-      },
-      {
-        "id": "urn:ngm:class:owl-2-web-ontology-language",
-        "label": "OWL 2 DL"
       }
     ],
     "supports": [
@@ -498,8 +498,8 @@
         "label": "Exoskeleton"
       },
       {
-        "id": "urn:ngm:class:exoskeletons",
-        "label": "Exoskeletons"
+        "id": "urn:ngm:class:industrial-robot",
+        "label": "Industrial Robot"
       }
     ],
     "standardizedBy": [
@@ -546,8 +546,8 @@
         "label": "Robotics"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [

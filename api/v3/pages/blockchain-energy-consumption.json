@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "The electrical power and computational resources consumed by blockchain networks during transaction validation, block creation, and network security operations, varying significantly across consensus mechanisms from energy-intensive Proof-of-Work (Bitcoin: ~140 TWh/year, 0.65% of global electricity) to energy-efficient Proof-of-Stake (Ethereum post-Merge: 99.95% reduction), with ongoing research into sustainable consensus algorithms, renewable energy mining, carbon credit tokenization, and environmental impact measurement frameworks.",
+  "definition": "Blockchain energy consumption is the electricity that distributed-ledger networks use to validate transactions, produce blocks and keep their records secure against tampering. It differs by orders of magnitude between consensus designs: proof-of-work networks such as Bitcoin turn electricity into security through competitive hashing, while proof-of-stake networks secure the ledger with locked capital and consume little more than ordinary server hardware. Measurement, emissions, hardware turnover and disclosure rules are the main concerns.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:bc-governance-and-regulation",
@@ -50,10 +50,6 @@
       {
         "id": "urn:ngm:class:e-waste",
         "label": "E-Waste"
-      },
-      {
-        "id": "urn:ngm:class:electricityconsumption",
-        "label": "ElectricityConsumption"
       },
       {
         "id": "urn:ngm:class:computationalpower",
@@ -97,10 +93,6 @@
         "label": "NetworkSize"
       },
       {
-        "id": "urn:ngm:class:mininghardware",
-        "label": "MiningHardware"
-      },
-      {
         "id": "urn:ngm:class:energysource",
         "label": "EnergySource"
       }
@@ -136,7 +128,7 @@
         "label": "Proof of Stake"
       },
       {
-        "id": "urn:ngm:class:application-specific-integrated-circuit",
+        "id": "urn:ngm:class:asic",
         "label": "Application-Specific Integrated Circuit"
       }
     ],
@@ -147,8 +139,8 @@
         "label": "ISO 14064"
       },
       {
-        "id": "urn:ngm:class:greenhouse-gas-protocol",
-        "label": "Greenhouse Gas Protocol"
+        "id": "urn:ngm:class:ghg-protocol",
+        "label": "GHG Protocol"
       },
       {
         "id": "urn:ngm:class:crypto-climate-accord",
@@ -257,6 +249,10 @@
         "label": "Life Cycle Assessment"
       },
       {
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
+      },
+      {
         "id": "urn:ngm:class:cryptographic-hash-function",
         "label": "Cryptographic Hash Function"
       },
@@ -265,16 +261,12 @@
         "label": "Distributed Consensus"
       },
       {
-        "id": "urn:ngm:class:peer-to-peer-network",
-        "label": "Peer-to-Peer Network"
+        "id": "urn:ngm:class:immutability",
+        "label": "Immutability"
       },
       {
-        "id": "urn:ngm:class:enforcement-mechanism",
-        "label": "Enforcement Mechanism"
-      },
-      {
-        "id": "urn:ngm:class:institutional-trust",
-        "label": "Institutional Trust"
+        "id": "urn:ngm:class:network-node",
+        "label": "Network Node"
       }
     ],
     "enables": [
@@ -287,8 +279,16 @@
         "label": "Green Computing"
       },
       {
+        "id": "urn:ngm:class:blockchain-provenance",
+        "label": "Blockchain Provenance"
+      },
+      {
         "id": "urn:ngm:class:cryptocurrency",
         "label": "Cryptocurrency"
+      },
+      {
+        "id": "urn:ngm:class:decentralised-autonomous-organisation",
+        "label": "Decentralised Autonomous Organisation"
       },
       {
         "id": "urn:ngm:class:decentralised-finance",
@@ -299,16 +299,8 @@
         "label": "Digital Asset"
       },
       {
-        "id": "urn:ngm:class:supply-chain-transparency",
-        "label": "Supply Chain Transparency"
-      },
-      {
-        "id": "urn:ngm:class:token-economics",
-        "label": "Token Economics"
-      },
-      {
-        "id": "urn:ngm:class:collective-action",
-        "label": "Collective Action"
+        "id": "urn:ngm:class:nft",
+        "label": "NFT"
       }
     ],
     "dependsOn": [
@@ -343,6 +335,14 @@
         "label": "Rebound Effect"
       },
       {
+        "id": "urn:ngm:class:centralised-database",
+        "label": "Centralised Database"
+      },
+      {
+        "id": "urn:ngm:class:traditional-financial-system",
+        "label": "Traditional Financial System"
+      },
+      {
         "id": "urn:ngm:class:anarchy",
         "label": "Anarchy"
       },
@@ -365,28 +365,58 @@
         "label": "Federated Learning"
       },
       {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
+      },
+      {
+        "id": "urn:ngm:class:digital-identity",
+        "label": "Digital Identity"
       },
       {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
       },
       {
+        "id": "urn:ngm:class:supply-chain-management",
+        "label": "Supply Chain Management"
+      },
+      {
         "id": "urn:ngm:class:telecollaboration",
         "label": "Telecollaboration"
+      }
+    ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
       },
       {
-        "id": "urn:ngm:class:ai-governance-and-ethics",
-        "label": "AI Governance and Ethics"
+        "id": "urn:ngm:class:cryptographic-hash",
+        "label": "Cryptographic Hash"
       },
       {
-        "id": "urn:ngm:class:data-governance",
-        "label": "Data Governance"
+        "id": "urn:ngm:class:digital-signature",
+        "label": "Digital Signature"
+      },
+      {
+        "id": "urn:ngm:class:merkle-tree",
+        "label": "Merkle Tree"
+      },
+      {
+        "id": "urn:ngm:class:peer-to-peer-network",
+        "label": "Peer-to-Peer Network"
+      },
+      {
+        "id": "urn:ngm:class:public-key-cryptography",
+        "label": "Public Key Cryptography"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -417,16 +447,16 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:ghg-protocol",
-        "label": "GHG Protocol"
-      },
-      {
         "id": "urn:ngm:class:iso-14001",
         "label": "ISO 14001"
       },
       {
         "id": "urn:ngm:class:w3c-sustainable-web-design",
         "label": "W3C Sustainable Web Design"
+      },
+      {
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
       },
       {
         "id": "urn:ngm:class:iso-iec-38500",
@@ -441,8 +471,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -475,8 +505,8 @@
         "label": "Scope 3 Emissions"
       },
       {
-        "id": "urn:ngm:class:algorithmic-accountability",
-        "label": "Algorithmic Accountability"
+        "id": "urn:ngm:class:bitcoin",
+        "label": "Bitcoin"
       }
     ]
   },
@@ -567,5 +597,57 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://ccaf.io/cbnsi/cbeci"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.jbs.cam.ac.uk/2025/cambridge-study-sustainable-energy-rising-in-bitcoin-mining/"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.iea.org/reports/electricity-2024"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://ethereum.org/roadmap/merge/"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://ethereum.org/energy-consumption/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://extapps.dec.ny.gov/docs/legal_protection_pdf/greenidgeir.pdf"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.jbs.cam.ac.uk/faculty-research/centres/alternative-finance/publications/3rd-global-cryptoasset-benchmarking-study/"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://www.esma.europa.eu/publications-and-data/interactive-single-rulebook/mica/article-6-content-and-form-crypto-asset"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://data.consilium.europa.eu/doc/document/ST-17034-2024-INIT/en/pdf"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.commerzbank.com/ms/documents/en/regulatory-disclosure-sustainability-indicators-for-crypto-assets.pdf"
+    }
+  ]
 }

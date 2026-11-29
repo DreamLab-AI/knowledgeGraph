@@ -8,18 +8,18 @@ description: Chainlink Cross-Chain Interoperability Protocol (CCIP) is a cross-c
 maturity: emerging
 quality: 0.75
 is-a:
-  - urn:ngm:class:cross-chain-interoperability
+  - urn:ngm:class:blockchain-interoperability
 requires:
   - urn:ngm:class:evm-compatible-blockchain
 enables:
   - urn:ngm:class:cross-chain-asset-transfer
   - urn:ngm:class:cross-chain-messaging
-  - urn:ngm:class:tokenised-real-world-assets
+  - urn:ngm:class:real-world-asset
 contrastsWith:
   - urn:ngm:class:cross-chain-bridge
   - urn:ngm:class:layer-zero
   - urn:ngm:class:wormhole
-  - urn:ngm:class:ibc
+  - urn:ngm:class:inter-blockchain-communication
 bridgesTo:
   - urn:ngm:class:traditional-finance
   - urn:ngm:class:swift-messaging
@@ -30,7 +30,6 @@ uses:
   - urn:ngm:class:oracle-network
   - urn:ngm:class:merkle-tree
 relatedTo:
-  - urn:ngm:class:blockchain-interoperability
   - urn:ngm:class:oracle-network
   - urn:ngm:class:decentralised-finance
   - urn:ngm:class:token-bridge

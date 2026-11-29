@@ -16,7 +16,7 @@ hasPart:
   - urn:ngm:class:threat-surface-map
   - urn:ngm:class:security-layer
 requires:
-  - urn:ngm:class:zero-trust-architecture-zta
+  - urn:ngm:class:zero-trust-architecture
   - urn:ngm:class:privacy-enhancing-computation-pec
 relatedTo:
   - urn:ngm:class:etsi-domain-identity-and-trust

@@ -4,18 +4,18 @@
   "slug": "enterprise-automation",
   "public": true,
   "classIri": "urn:ngm:class:enterprise-automation",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Enterprise automation is the application of software and AI to execute repeatable business processes with minimal human intervention across an organisation. It combines techniques such as robotic process automation, workflow orchestration, business rules engines, and increasingly AI agents that handle unstructured tasks. The goal is to reduce cost, error rates, and cycle time while freeing human workers for higher-value activity.",
+  "definition": "Enterprise automation is the use of software, increasingly including artificial intelligence, to carry out repeatable business processes across an organisation with little or no human intervention. It combines process modelling, workflow engines, rules, software robots, integration layers and AI agents under shared governance, with the aim of reducing cost, error and cycle time while leaving people to handle exceptions and judgement. It spans back-office, customer-facing and IT operations.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-application",
@@ -48,8 +48,8 @@
         "label": "Process Mining"
       },
       {
-        "id": "urn:ngm:class:ai-agents",
-        "label": "AI Agents"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:bot-orchestration",
@@ -260,12 +260,12 @@
         "label": "Agentic Workflow"
       },
       {
-        "id": "urn:ngm:class:customer-relationship-management",
+        "id": "urn:ngm:class:crm",
         "label": "Customer Relationship Management"
       },
       {
-        "id": "urn:ngm:class:multi-agent-systems",
-        "label": "Multi-Agent Systems"
+        "id": "urn:ngm:class:multi-agent-system",
+        "label": "Multi-Agent System"
       }
     ]
   },
@@ -412,11 +412,142 @@
     {
       "slug": "ai-companies",
       "label": "AI Companies"
+    },
+    {
+      "slug": "shadow-it",
+      "label": "Shadow IT"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.gartner.com/en/newsroom/press-releases/2019-10-21-gartner-identifies-the-top-10-strategic-technology-trends-for-2020"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.gartner.com/reviews/market/business-orchestration-and-automation-technologies"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.gartner.com/en/documents/8381781"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://standards.ieee.org/ieee/1849/6134/"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.signavio.com/news/sap-acquisition-signavio/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://dealmatrix.com/deals/celonis-rakes-in-1-billion-at-13-billion-valuation-to-combat-supply-chain-challenges/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.uipath.com/blog/product-and-updates/orchestrating-the-agentic-enterprise-whats-new-in-uipath-2025-10"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://www.omg.org/spec/BPMN/2.0.2/PDF"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.prnewswire.com/news-releases/ssc-completes-acquisition-of-blue-prism-group-plc-301503933.html"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2210.03629"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.salesforce.com/news/press-releases/2024/10/29/agentforce-general-availability-announcement/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://newsroom.servicenow.com/press-releases/details/2025/ServiceNow-completes-acquisition-of-Moveworks/default.aspx"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.uipath.com/platform/agentic-automation"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://docs.uipath.com/maestro-automate/automation-cloud/latest/user-guide/node-agent"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.linuxfoundation.org/press/agentic-ai-foundation-announces-four-new-projects-agent-skills-open-responses-openenv-and-opensandbox"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://transform.england.nhs.uk/key-tools-and-info/guidance-for-designing-delivering-and-sustaining-rpa-within-the-nhs/"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.consilium.europa.eu/en/press/press-releases/2026/06/29/artificial-intelligence-council-gives-final-green-light-to-simplify-and-streamline-rules/"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.terralex.org/insights-cross-border-guides/terralex-ai-guide/united-kingdom-ai-guide"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/news/tackling-ai-security-risks-to-unleash-growth-and-deliver-plan-for-change"
+    },
+    {
+      "id": "22",
+      "rel": "standard",
+      "resource": "https://www.legislation.gov.uk/ukpga/2025/18/section/80/2026-11-09?view=plain"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://bratby.law/data-use-and-access-act-2025-commencement/"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://www.gartner.com/en/newsroom/press-releases/2025-08-26-gartner-predicts-40-percent-of-enterprise-apps-will-feature-task-specific-ai-agents-by-2026-up-from-less-than-5-percent-in-2025"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027"
+    }
+  ]
 }

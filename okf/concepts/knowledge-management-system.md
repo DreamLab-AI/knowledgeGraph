@@ -23,7 +23,6 @@ enables:
   - urn:ngm:class:knowledge-representation
   - urn:ngm:class:organisational-learning
   - urn:ngm:class:decision-support
-  - urn:ngm:class:decision-support
 contrastsWith:
   - urn:ngm:class:database-management-system
   - urn:ngm:class:document-management-system

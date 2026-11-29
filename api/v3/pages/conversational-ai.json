@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Conversational AI encompasses systems that engage in natural-language dialogue with humans, including chatbots, voice assistants, and large-language-model-powered interfaces. It applies natural language processing, language modeling, dialogue management, and speech recognition to understand intent and generate contextually appropriate responses.",
+  "definition": "Conversational AI is the family of software systems that hold natural-language dialogue with people, by text or speech, and use the exchange to answer questions, complete tasks or provide company. It covers rule-driven chatbots, statistical task-oriented dialogue systems, voice assistants and the general-purpose assistants built on large language models, and it is distinguished from one-shot search or command interfaces by its handling of context across turns.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:natural-language-processing",
@@ -36,8 +36,8 @@
   "relationships": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:chatbots",
-        "label": "Chatbots"
+        "id": "urn:ngm:class:chatbot",
+        "label": "Chatbot"
       },
       {
         "id": "urn:ngm:class:dialogue-system",
@@ -60,16 +60,12 @@
         "label": "Intent Recognition"
       },
       {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       },
       {
         "id": "urn:ngm:class:text-to-speech",
         "label": "Text-to-Speech"
-      },
-      {
-        "id": "urn:ngm:class:chatbot",
-        "label": "Chatbot"
       },
       {
         "id": "urn:ngm:class:dialogue-state-tracking",
@@ -108,6 +104,10 @@
       {
         "id": "urn:ngm:class:tokenization",
         "label": "Tokenisation"
+      },
+      {
+        "id": "urn:ngm:class:alignment-techniques",
+        "label": "Alignment Techniques"
       }
     ],
     "enables": [
@@ -194,10 +194,6 @@
         "label": "Batch Data Processing"
       },
       {
-        "id": "urn:ngm:class:batch-processing",
-        "label": "Batch Data Processing"
-      },
-      {
         "id": "urn:ngm:class:form-based-interface",
         "label": "Form-Based Interface"
       },
@@ -230,8 +226,8 @@
         "label": "Transformer Architecture"
       },
       {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       },
       {
         "id": "urn:ngm:class:text-to-speech",
@@ -244,10 +240,6 @@
       {
         "id": "urn:ngm:class:retrieval-augmented-generation",
         "label": "Retrieval-Augmented Generation"
-      },
-      {
-        "id": "urn:ngm:class:automatic-speech-recognition",
-        "label": "Automatic Speech Recognition"
       },
       {
         "id": "urn:ngm:class:speech-processing",
@@ -442,8 +434,8 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:knowledge-graphs",
-        "label": "Knowledge Graphs"
+        "id": "urn:ngm:class:knowledge-graph",
+        "label": "Knowledge Graph"
       },
       {
         "id": "urn:ngm:class:multimodal-ai-architecture-ai",
@@ -476,8 +468,8 @@
         "label": "Transfer Learning"
       },
       {
-        "id": "urn:ngm:class:word-embeddings",
-        "label": "Word Embeddings"
+        "id": "urn:ngm:class:word-embedding",
+        "label": "Word Embedding"
       },
       {
         "id": "urn:ngm:class:computer-vision",
@@ -567,8 +559,8 @@
       "label": "Reinforcement Learning from Human Feedback"
     },
     {
-      "slug": "speech-recognition",
-      "label": "Speech Recognition"
+      "slug": "automatic-speech-recognition",
+      "label": "Automatic Speech Recognition"
     },
     {
       "slug": "intent-recognition",
@@ -637,10 +629,6 @@
       "label": "Chatbot"
     },
     {
-      "slug": "chatbots",
-      "label": "Chatbots"
-    },
-    {
       "slug": "claude",
       "label": "Claude"
     },
@@ -673,8 +661,8 @@
       "label": "Dialogue State Tracking"
     },
     {
-      "slug": "dialogue-systems",
-      "label": "Dialogue Systems"
+      "slug": "dialogue-system",
+      "label": "Dialogue System"
     },
     {
       "slug": "education-and-ai",
@@ -685,16 +673,24 @@
       "label": "Empathetic AI"
     },
     {
-      "slug": "hri",
-      "label": "HRI"
+      "slug": "form-based-interface",
+      "label": "Form-Based Interface"
     },
     {
       "slug": "hallucination",
       "label": "Hallucination"
     },
     {
+      "slug": "healthcare-triage",
+      "label": "Healthcare Triage"
+    },
+    {
       "slug": "human-computer-interaction",
       "label": "Human Computer Interaction"
+    },
+    {
+      "slug": "human-robot-interaction",
+      "label": "Human Robot Interaction"
     },
     {
       "slug": "hyper-personalisation",
@@ -713,6 +709,10 @@
       "label": "Model Optimisation and Performance"
     },
     {
+      "slug": "response-generation",
+      "label": "Response Generation"
+    },
+    {
       "slug": "speech-and-voice",
       "label": "Speech and Voice"
     },
@@ -729,5 +729,117 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1093/mind/LIX.236.433"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/365153.365168"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/JPROC.2012.2225812"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1712.05181"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1506.05869"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1809.08267"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1706.03762"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2203.02155"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2305.18290"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2212.08073"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2005.11401"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2212.04356"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2410.21276"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://techcrunch.com/2026/02/04/alexa-amazons-ai-assistant-is-now-available-to-everyone-in-the-u-s/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://openai.com/index/gpt-5-system-card/"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://9to5mac.com/2025/08/07/openai-gpt-5-chatgpt-announcement/"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2202.03629"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/3442188.3445922"
+    },
+    {
+      "id": "20",
+      "rel": "standard",
+      "resource": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50"
+    },
+    {
+      "id": "21",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://www.goodwinlaw.com/en/insights/publications/2026/08/alerts-technology-dpc-eu-ai-act-transparency-obligations-now-in-force"
+    }
+  ]
 }

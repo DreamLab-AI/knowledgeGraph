@@ -79,6 +79,14 @@
   "inheritedRelations": {
     "hasPart": [
       {
+        "id": "urn:ngm:class:http-header",
+        "label": "HTTP Header"
+      },
+      {
+        "id": "urn:ngm:class:http-status-code",
+        "label": "HTTP Status Code"
+      },
+      {
         "id": "urn:ngm:class:application-api",
         "label": "Application API"
       },
@@ -101,14 +109,6 @@
       {
         "id": "urn:ngm:class:game-engine",
         "label": "Game Engine"
-      },
-      {
-        "id": "urn:ngm:class:middleware",
-        "label": "Middleware"
-      },
-      {
-        "id": "urn:ngm:class:mixed-reality-platform",
-        "label": "Mixed Reality Platform"
       }
     ],
     "requires": [
@@ -119,6 +119,10 @@
       {
         "id": "urn:ngm:class:transport-layer-security",
         "label": "Transport Layer Security"
+      },
+      {
+        "id": "urn:ngm:class:client-server-architecture",
+        "label": "Client-Server Architecture"
       },
       {
         "id": "urn:ngm:class:dns",
@@ -139,10 +143,6 @@
       {
         "id": "urn:ngm:class:network-infrastructure",
         "label": "Network Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:depth-sensing",
-        "label": "Depth Sensing"
       }
     ],
     "enables": [
@@ -155,28 +155,28 @@
         "label": "API"
       },
       {
+        "id": "urn:ngm:class:api-gateway",
+        "label": "API Gateway"
+      },
+      {
         "id": "urn:ngm:class:content-delivery-network",
         "label": "Content Delivery Network"
+      },
+      {
+        "id": "urn:ngm:class:model-context-protocol",
+        "label": "Model Context Protocol"
+      },
+      {
+        "id": "urn:ngm:class:rest-api",
+        "label": "REST API"
       },
       {
         "id": "urn:ngm:class:restful-api",
         "label": "RESTful API"
       },
       {
-        "id": "urn:ngm:class:web-browser",
-        "label": "Web Browser"
-      },
-      {
-        "id": "urn:ngm:class:business-services",
-        "label": "Business Services"
-      },
-      {
-        "id": "urn:ngm:class:cross-platform-interoperability",
-        "label": "Cross-Platform Interoperability"
-      },
-      {
-        "id": "urn:ngm:class:domain-specific-applications",
-        "label": "Domain-Specific Applications"
+        "id": "urn:ngm:class:server-sent-events",
+        "label": "Server-Sent Events"
       }
     ],
     "dependsOn": [
@@ -189,16 +189,24 @@
         "label": "Transport Layer"
       },
       {
+        "id": "urn:ngm:class:tcp",
+        "label": "TCP"
+      },
+      {
         "id": "urn:ngm:class:content-delivery",
         "label": "Content Delivery"
       },
       {
-        "id": "urn:ngm:class:identity-services",
-        "label": "Identity Services"
+        "id": "urn:ngm:class:identity-service",
+        "label": "Identity Service"
       },
       {
-        "id": "urn:ngm:class:platform-services",
-        "label": "Platform Services"
+        "id": "urn:ngm:class:middleware",
+        "label": "Middleware"
+      },
+      {
+        "id": "urn:ngm:class:platform-service",
+        "label": "Platform Service"
       }
     ],
     "implements": [
@@ -209,6 +217,10 @@
       {
         "id": "urn:ngm:class:request-response-pattern",
         "label": "Request-Response Pattern"
+      },
+      {
+        "id": "urn:ngm:class:stateless-protocol",
+        "label": "Stateless Protocol"
       }
     ],
     "contrastsWith": [
@@ -225,6 +237,10 @@
         "label": "gRPC"
       },
       {
+        "id": "urn:ngm:class:tcp",
+        "label": "TCP"
+      },
+      {
         "id": "urn:ngm:class:pervasive-computing",
         "label": "Pervasive Computing"
       },
@@ -235,8 +251,12 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:communication-protocols",
-        "label": "Communication Protocols"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
+      },
+      {
+        "id": "urn:ngm:class:communication-protocol",
+        "label": "Communication Protocol"
       },
       {
         "id": "urn:ngm:class:microservices",
@@ -247,24 +267,20 @@
         "label": "Network Protocol"
       },
       {
+        "id": "urn:ngm:class:rest-api",
+        "label": "REST API"
+      },
+      {
         "id": "urn:ngm:class:service-mesh",
         "label": "Service Mesh"
       },
       {
+        "id": "urn:ngm:class:internet-protocol-suite",
+        "label": "Internet Protocol Suite"
+      },
+      {
         "id": "urn:ngm:class:telecollaboration",
         "label": "Telecollaboration"
-      },
-      {
-        "id": "urn:ngm:class:3-d-reconstruction",
-        "label": "3D Reconstruction"
-      },
-      {
-        "id": "urn:ngm:class:earth-observation-and-geospatial-sensing",
-        "label": "Earth Observation and Geospatial Sensing"
-      },
-      {
-        "id": "urn:ngm:class:extended-reality",
-        "label": "Extended Reality"
       }
     ],
     "uses": [
@@ -277,6 +293,10 @@
         "label": "Transport Layer"
       },
       {
+        "id": "urn:ngm:class:communication-protocol",
+        "label": "Communication Protocol"
+      },
+      {
         "id": "urn:ngm:class:http-header",
         "label": "HTTP Header"
       },
@@ -285,20 +305,16 @@
         "label": "HTTP Status Code"
       },
       {
+        "id": "urn:ngm:class:internet-protocol-suite",
+        "label": "Internet Protocol Suite"
+      },
+      {
+        "id": "urn:ngm:class:quic",
+        "label": "QUIC Protocol"
+      },
+      {
         "id": "urn:ngm:class:transport-layer-security",
         "label": "Transport Layer Security"
-      },
-      {
-        "id": "urn:ngm:class:computer-vision",
-        "label": "Computer Vision"
-      },
-      {
-        "id": "urn:ngm:class:eye-tracking",
-        "label": "Eye Tracking"
-      },
-      {
-        "id": "urn:ngm:class:geospatial-technology",
-        "label": "Geospatial Technology"
       }
     ],
     "supports": [
@@ -311,12 +327,20 @@
         "label": "GraphQL"
       },
       {
+        "id": "urn:ngm:class:rest-api",
+        "label": "REST API"
+      },
+      {
         "id": "urn:ngm:class:server-sent-events",
         "label": "Server-Sent Events"
       },
       {
         "id": "urn:ngm:class:web-socket",
         "label": "WebSocket"
+      },
+      {
+        "id": "urn:ngm:class:metaverse-application",
+        "label": "Metaverse Application"
       },
       {
         "id": "urn:ngm:class:ai-ethics",
@@ -333,6 +357,10 @@
         "label": "IETF"
       },
       {
+        "id": "urn:ngm:class:standards",
+        "label": "Standards"
+      },
+      {
         "id": "urn:ngm:class:world-wide-web-consortium",
         "label": "World Wide Web Consortium"
       },
@@ -347,8 +375,8 @@
     ],
     "partOf": [
       {
-        "id": "urn:ngm:class:metaverse-architecture-stack",
-        "label": "Metaverse Architecture Stack"
+        "id": "urn:ngm:class:application-layer",
+        "label": "Application Layer"
       },
       {
         "id": "urn:ngm:class:metaverse-stack",
@@ -365,28 +393,28 @@
         "label": "Application Layer"
       },
       {
-        "id": "urn:ngm:class:http",
-        "label": "HTTP"
-      },
-      {
         "id": "urn:ngm:class:rest",
         "label": "REST"
       },
       {
-        "id": "urn:ngm:class:communication-protocols",
-        "label": "Communication Protocols"
+        "id": "urn:ngm:class:caching",
+        "label": "Caching"
+      },
+      {
+        "id": "urn:ngm:class:communication-protocol",
+        "label": "Communication Protocol"
+      },
+      {
+        "id": "urn:ngm:class:graph-ql",
+        "label": "GraphQL"
       },
       {
         "id": "urn:ngm:class:http2",
         "label": "HTTP/2"
       },
       {
-        "id": "urn:ngm:class:http3",
-        "label": "HTTP/3"
-      },
-      {
-        "id": "urn:ngm:class:quic",
-        "label": "QUIC"
+        "id": "urn:ngm:class:load-balancer",
+        "label": "Load Balancer"
       }
     ]
   },

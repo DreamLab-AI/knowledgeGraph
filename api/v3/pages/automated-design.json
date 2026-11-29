@@ -4,18 +4,18 @@
   "slug": "automated-design",
   "public": true,
   "classIri": "urn:ngm:class:automated-design",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Automated Design is the application of computational algorithms, machine learning, and optimisation techniques \u2014 spanning combinatorial search, gradient-based topology optimisation, evolutionary algorithms, reinforcement learning, and deep generative modelling \u2014 to generate, evaluate, and iteratively refine design artefacts with minimal or no step-by-step human direction. The field encompasses electronic design automation (EDA) for integrated circuits and printed circuit boards, neural architecture search (NAS) for machine-learning model topologies, topology optimisation for structural engineering, generative architectural layout synthesis, and LLM-assisted hardware description language generation. The unifying abstraction is the design space traversal guided by evaluation functions encoding physical, functional, economic, or aesthetic criteria: the algorithm explores candidate designs, evaluates each against the specified criteria, and updates its search strategy to navigate toward regions of the space satisfying design objectives. Commercial impact has been transformative across semiconductor, aerospace, automotive, and construction sectors, where design cycles have been compressed from months to days whilst exploring solution spaces too large for human enumeration.",
+  "definition": "Automated design is the use of search, optimisation and machine learning to generate, evaluate and refine design artefacts with little step-by-step human direction. A design is represented as a searchable space, scored by simulation or learned models against physical, functional or economic criteria, and improved iteratively. It spans chip layout, structural topology optimisation, neural network architecture search, building layout and molecular design, and increasingly uses language-model agents to drive established engineering tools.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:generative-design",
@@ -210,10 +210,6 @@
       {
         "id": "urn:ngm:class:intellectual-property",
         "label": "Intellectual Property"
-      },
-      {
-        "id": "urn:ngm:class:generative-design",
-        "label": "Generative Design"
       },
       {
         "id": "urn:ngm:class:ai-safety",
@@ -670,8 +666,8 @@
         "label": "SIGGRAPH"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -915,5 +911,117 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/0045-7825(88)90086-2"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1007/s00158-013-0978-6"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1007/s00158-010-0594-7"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1611.01578"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1802.01548"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1806.09055"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1905.11946"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1908.09791"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1808.05377"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1902.09635"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1038/s41586-021-03544-w"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/3676845"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2411.10053"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2311.00176"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.tomshardware.com/tech-industry/semiconductors/the-state-of-agentic-ai-in-chip-design-tools-in-2026-cadence-synopsys-and-siemens-all-pitch-autonomous-engineers"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://futurumgroup.com/insights/cadence-and-synopsys-accelerate-agentic-eda-race-at-computex/"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2606.19795"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1038/s41591-025-03743-2"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://insilico.com/news/xmjsn4l091-insilico-initiates-phase-iii-clinical-tr"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.drugdiscoverytrends.com/insilicos-ai-designed-rentosertib-shows-promise-in-first-phase-2a-trial-results/"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.supremecourt.uk/cases/uksc-2021-0201"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://www.uspto.gov/subscription-center/2025/revised-inventorship-guidance-ai-assisted-inventions"
+    }
+  ]
 }

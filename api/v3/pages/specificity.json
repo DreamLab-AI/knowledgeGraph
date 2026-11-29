@@ -35,10 +35,6 @@
       {
         "id": "urn:ngm:class:classification",
         "label": "Binary Classification"
-      },
-      {
-        "id": "urn:ngm:class:classification",
-        "label": "Binary Classification"
       }
     ],
     "enables": [
@@ -79,10 +75,6 @@
       {
         "id": "urn:ngm:class:fraud-detection",
         "label": "Fraud Detection"
-      },
-      {
-        "id": "urn:ngm:class:medical-diagnosis-ai",
-        "label": "Medical Diagnostics"
       }
     ],
     "uses": [
@@ -247,10 +239,6 @@
       {
         "id": "urn:ngm:class:ai-application",
         "label": "AI Application"
-      },
-      {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
       },
       {
         "id": "urn:ngm:class:neural-network",

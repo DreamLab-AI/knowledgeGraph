@@ -76,10 +76,6 @@
       {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
-      },
-      {
-        "id": "urn:ngm:class:industrial-automation",
-        "label": "Industrial Automation"
       }
     ],
     "supports": [
@@ -213,32 +209,32 @@
         "label": "Cloud Computing"
       },
       {
+        "id": "urn:ngm:class:containerisation",
+        "label": "Containerisation"
+      },
+      {
+        "id": "urn:ngm:class:content-delivery-network",
+        "label": "Content Delivery Network"
+      },
+      {
         "id": "urn:ngm:class:data-storage",
         "label": "Data Storage"
+      },
+      {
+        "id": "urn:ngm:class:distributed-computing",
+        "label": "Distributed Computing"
+      },
+      {
+        "id": "urn:ngm:class:edge-computing",
+        "label": "Edge Computing"
       },
       {
         "id": "urn:ngm:class:identity-management",
         "label": "Identity Management"
       },
       {
-        "id": "urn:ngm:class:networking",
-        "label": "Networking"
-      },
-      {
-        "id": "urn:ngm:class:security",
-        "label": "Security"
-      },
-      {
-        "id": "urn:ngm:class:software-engineering",
-        "label": "Software Engineering"
-      },
-      {
-        "id": "urn:ngm:class:cnc-machining",
-        "label": "CNC Machining"
-      },
-      {
-        "id": "urn:ngm:class:control-system",
-        "label": "Control System"
+        "id": "urn:ngm:class:load-balancing",
+        "label": "Load Balancing"
       }
     ],
     "requires": [
@@ -289,6 +285,10 @@
         "label": "Distributed Collaboration"
       },
       {
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
+      },
+      {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
       },
@@ -297,16 +297,12 @@
         "label": "Spatial Computing"
       },
       {
+        "id": "urn:ngm:class:technology-ecosystem",
+        "label": "Technology Ecosystem"
+      },
+      {
         "id": "urn:ngm:class:cyber-physical-systems",
         "label": "Cyber Physical Systems"
-      },
-      {
-        "id": "urn:ngm:class:flexible-manufacturing",
-        "label": "Flexible Manufacturing"
-      },
-      {
-        "id": "urn:ngm:class:mass-customisation",
-        "label": "Mass Customisation"
       }
     ],
     "dependsOn": [
@@ -431,6 +427,10 @@
     ],
     "uses": [
       {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      },
+      {
         "id": "urn:ngm:class:actuator",
         "label": "Actuator"
       },
@@ -457,10 +457,6 @@
       {
         "id": "urn:ngm:class:model-predictive-control",
         "label": "Model Predictive Control"
-      },
-      {
-        "id": "urn:ngm:class:digital-signal-processor",
-        "label": "Digital Signal Processor"
       }
     ],
     "supports": [
@@ -503,8 +499,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       },
       {
         "id": "urn:ngm:class:isa-95",
@@ -555,28 +551,28 @@
         "label": "Edge Computing"
       },
       {
+        "id": "urn:ngm:class:infra-computing-and-cloud",
+        "label": "Computing and Cloud"
+      },
+      {
+        "id": "urn:ngm:class:infrastructure-as-code",
+        "label": "Infrastructure as Code"
+      },
+      {
+        "id": "urn:ngm:class:kubernetes",
+        "label": "Kubernetes"
+      },
+      {
         "id": "urn:ngm:class:microservices",
         "label": "Microservices"
       },
       {
-        "id": "urn:ngm:class:collaborative-systems-modality-robotics",
-        "label": "Collaborative Robotics"
+        "id": "urn:ngm:class:platform-engineering",
+        "label": "Platform Engineering"
       },
       {
-        "id": "urn:ngm:class:manufacturing-execution-system",
-        "label": "Manufacturing Execution System"
-      },
-      {
-        "id": "urn:ngm:class:precision-manufacturing",
-        "label": "Precision Manufacturing"
-      },
-      {
-        "id": "urn:ngm:class:smart-manufacturing",
-        "label": "Smart Manufacturing"
-      },
-      {
-        "id": "urn:ngm:class:collaborative-systems-modality-robot",
-        "label": "Collaborative Robot"
+        "id": "urn:ngm:class:site-reliability-engineering",
+        "label": "Site Reliability Engineering"
       }
     ]
   },

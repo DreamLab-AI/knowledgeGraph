@@ -64,10 +64,6 @@
         "label": "Transport Management System"
       },
       {
-        "id": "urn:ngm:class:logistics-optimisation",
-        "label": "Route Optimisation"
-      },
-      {
         "id": "urn:ngm:class:warehouse-slotting",
         "label": "Warehouse Slotting"
       }
@@ -94,16 +90,12 @@
         "label": "Cloud Computing"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
         "id": "urn:ngm:class:reinforcement-learning",
         "label": "Reinforcement Learning"
-      },
-      {
-        "id": "urn:ngm:class:io-t-sensors",
-        "label": "IoT Sensors"
       },
       {
         "id": "urn:ngm:class:real-time-data-streams",
@@ -142,10 +134,6 @@
       {
         "id": "urn:ngm:class:autonomous-warehousing",
         "label": "Autonomous Warehousing"
-      },
-      {
-        "id": "urn:ngm:class:supply-chain-resilience",
-        "label": "Resilient Supply Chains"
       }
     ],
     "dependsOn": [
@@ -158,8 +146,8 @@
         "label": "Linear Programming"
       },
       {
-        "id": "urn:ngm:class:stochastic-optimization",
-        "label": "Stochastic Optimization"
+        "id": "urn:ngm:class:stochastic-optimisation",
+        "label": "Stochastic Optimisation"
       },
       {
         "id": "urn:ngm:class:machine-learning",
@@ -196,7 +184,7 @@
         "label": "Simulated Annealing"
       },
       {
-        "id": "urn:ngm:class:transformer",
+        "id": "urn:ngm:class:transformer-architecture",
         "label": "Transformer Networks"
       },
       {
@@ -210,14 +198,6 @@
       {
         "id": "urn:ngm:class:vrptw-solver",
         "label": "VRPTW Solver"
-      },
-      {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer Networks"
-      },
-      {
-        "id": "urn:ngm:class:attention-mechanism",
-        "label": "Attention Model"
       },
       {
         "id": "urn:ngm:class:temporal-fusion-transformer",
@@ -316,14 +296,6 @@
         "label": "Cold Chain Monitoring"
       },
       {
-        "id": "urn:ngm:class:e-commerce",
-        "label": "E-Commerce Fulfilment"
-      },
-      {
-        "id": "urn:ngm:class:supply-chain",
-        "label": "Retail Supply Chain"
-      },
-      {
         "id": "urn:ngm:class:urban-freight",
         "label": "Urban Freight"
       },
@@ -356,10 +328,6 @@
       {
         "id": "urn:ngm:class:world-customs-organization",
         "label": "World Customs Organisation"
-      },
-      {
-        "id": "urn:ngm:class:gri-standards",
-        "label": "GRI Supply Chain Standards"
       },
       {
         "id": "urn:ngm:class:glec-framework",
@@ -405,8 +373,8 @@
         "label": "Robotics"
       },
       {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       },
       {
         "id": "urn:ngm:class:autonomous-vehicle",
@@ -533,10 +501,6 @@
       {
         "id": "urn:ngm:class:enterprise-resource-planning",
         "label": "Enterprise Resource Planning"
-      },
-      {
-        "id": "urn:ngm:class:iot-sensor",
-        "label": "IoT Sensor"
       }
     ],
     "enables": [
@@ -597,10 +561,6 @@
       {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
-      },
-      {
-        "id": "urn:ngm:class:blockchain-technology",
-        "label": "Blockchain Technology"
       },
       {
         "id": "urn:ngm:class:machine-learning",

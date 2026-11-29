@@ -25,8 +25,6 @@ enables:
   - urn:ngm:class:data-processing
   - urn:ngm:class:low-latency-computing
   - urn:ngm:class:real-time-analytics
-  - urn:ngm:class:low-latency-computing
-  - urn:ngm:class:data-processing
 partOf:
   - urn:ngm:class:edge-mesh-network
   - urn:ngm:class:edge-network

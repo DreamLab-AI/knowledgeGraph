@@ -11,7 +11,7 @@ is-a:
   - urn:ngm:class:sc-standards-and-interop
   - urn:ngm:class:technical-standard
 requires:
-  - urn:ngm:class:cryptographic-signing
+  - urn:ngm:class:cryptographic-signature
   - urn:ngm:class:trust-model
   - urn:ngm:class:metadata-framework
 enables:

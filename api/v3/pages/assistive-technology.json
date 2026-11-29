@@ -111,11 +111,6 @@
       "slug": "robotics"
     },
     {
-      "id": "urn:ngm:class:roboticsdomain",
-      "label": "RoboticsDomain",
-      "slug": "roboticsdomain"
-    },
-    {
       "id": "urn:ngm:class:ai-research-area",
       "label": "AI Research Area",
       "slug": "ai-research-area"
@@ -166,10 +161,6 @@
         "label": "Alternative Text"
       },
       {
-        "id": "urn:ngm:class:audio-description",
-        "label": "Audio Description"
-      },
-      {
         "id": "urn:ngm:class:focus-management",
         "label": "Focus Management"
       },
@@ -184,6 +175,10 @@
       {
         "id": "urn:ngm:class:operability",
         "label": "Operability"
+      },
+      {
+        "id": "urn:ngm:class:perceivability",
+        "label": "Perceivability"
       }
     ],
     "requires": [
@@ -272,8 +267,8 @@
         "label": "Operating System Accessibility APIs"
       },
       {
-        "id": "urn:ngm:class:web-standards",
-        "label": "Web Standards"
+        "id": "urn:ngm:class:web-standard",
+        "label": "Web Standard"
       },
       {
         "id": "urn:ngm:class:biomechanics",
@@ -370,16 +365,16 @@
         "label": "Augmented Reality"
       },
       {
+        "id": "urn:ngm:class:conversational-ai",
+        "label": "Conversational AI"
+      },
+      {
         "id": "urn:ngm:class:human-computer-interaction",
         "label": "Human Computer Interaction"
       },
       {
         "id": "urn:ngm:class:virtual-reality",
         "label": "Virtual Reality"
-      },
-      {
-        "id": "urn:ngm:class:multimodal-interaction",
-        "label": "Multimodal Interaction"
       }
     ],
     "uses": [
@@ -500,6 +495,10 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:cognitive-load",
+        "label": "Cognitive Load"
+      },
+      {
         "id": "urn:ngm:class:disability-rights",
         "label": "Disability Rights"
       },
@@ -526,10 +525,6 @@
       {
         "id": "urn:ngm:class:user-experience",
         "label": "User Experience"
-      },
-      {
-        "id": "urn:ngm:class:compliance-framework",
-        "label": "Compliance Framework"
       }
     ]
   },
@@ -551,6 +546,10 @@
     {
       "slug": "accessible-experience",
       "label": "Accessible Experience"
+    },
+    {
+      "slug": "alternative-text",
+      "label": "Alternative Text"
     },
     {
       "slug": "brain-computer-interfaces",

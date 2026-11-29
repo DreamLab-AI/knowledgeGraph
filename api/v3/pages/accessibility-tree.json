@@ -4,18 +4,18 @@
   "slug": "accessibility-tree",
   "public": true,
   "classIri": "urn:ngm:class:accessibility-tree",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "The Accessibility Tree is a structured, platform-independent semantic representation of a user interface that browsers and native application runtimes construct in parallel with the visual render tree, exposing each element's role, name, description, state, and value to platform accessibility APIs and programmatic automation clients. Derived from the Document Object Model by filtering out presentational and layout-only nodes, it is the authoritative conduit through which screen readers, braille displays, switch-access devices, voice-control systems, and AI browser agents perceive and interact with software interfaces without parsing raw pixels.",
+  "definition": "The accessibility tree is a hierarchical, platform-neutral model of a user interface that a browser or application runtime builds alongside its visual rendering. Each node carries a role, an accessible name and description, states and properties, and relationships to other nodes. Platform accessibility APIs expose the tree to assistive technology such as screen readers, braille displays, voice control and switch devices, and since the mid-2020s it has also served as a text-based view of pages for automated testing tools and AI browser agents.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:human-computer-interaction",
@@ -442,8 +442,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",
@@ -500,8 +500,8 @@
         "label": "Autonomous Agent"
       },
       {
-        "id": "urn:ngm:class:application-programming-interface",
-        "label": "Application Programming Interface"
+        "id": "urn:ngm:class:api",
+        "label": "API"
       },
       {
         "id": "urn:ngm:class:command-line-interface",
@@ -546,12 +546,12 @@
         "label": "Extended Reality"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
-      },
-      {
         "id": "urn:ngm:class:algorithmic-bias",
         "label": "Algorithmic Bias"
+      },
+      {
+        "id": "urn:ngm:class:fairness",
+        "label": "Fairness"
       },
       {
         "id": "urn:ngm:class:blockchain",
@@ -620,8 +620,8 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:w-3-c-standards",
-        "label": "W3C Standards"
+        "id": "urn:ngm:class:w-3-c-standard",
+        "label": "W3C Standard"
       },
       {
         "id": "urn:ngm:class:european-accessibility-act",
@@ -664,12 +664,12 @@
         "label": "Accessibility Standard"
       },
       {
-        "id": "urn:ngm:class:design-thinking",
-        "label": "Design Thinking"
-      },
-      {
         "id": "urn:ngm:class:digital-technology-access-equity",
         "label": "Digital Technology Access Equity"
+      },
+      {
+        "id": "urn:ngm:class:disability-rights",
+        "label": "Disability Rights"
       }
     ]
   },
@@ -831,10 +831,6 @@
       "label": "Autonomous Task Execution"
     },
     {
-      "slug": "human-computer-interaction",
-      "label": "Human Computer Interaction"
-    },
-    {
       "slug": "platform-accessibility-api",
       "label": "Platform Accessibility API"
     },
@@ -853,17 +849,156 @@
   ],
   "backlinks": [
     {
+      "slug": "alternative-text",
+      "label": "Alternative Text"
+    },
+    {
       "slug": "assistive-technology-integration",
       "label": "Assistive Technology Integration"
     },
     {
+      "slug": "chrome-devtools-protocol",
+      "label": "Chrome DevTools Protocol"
+    },
+    {
       "slug": "computer-use-and-browser-agents",
       "label": "Computer Use and Browser Agents"
+    },
+    {
+      "slug": "webdriver-bidi",
+      "label": "WebDriver BiDi"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://chromium.googlesource.com/chromium/src/+/refs/tags/110.0.5481.46/docs/accessibility/overview.md"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://developer.chrome.com/blog/full-accessibility-tree"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://chromium.googlesource.com/chromium/src/+/refs/tags/126.0.6447.0/docs/accessibility/browser/how_a11y_works.md"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/wai-aria-1.2/"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/accname-1.2/"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/core-aam-1.2/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.chromium.org/developers/design-documents/accessibility/"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://unpkg.com/devtools-protocol@0.0.1545402/pdl/domains/Accessibility.pdl"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://playwright.dev/docs/api/class-locator"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://playwright.dev/docs/aria-snapshots"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://github.com/microsoft/playwright-mcp"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2307.13854"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2507.00210v1"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2401.13919"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://webaim.org/projects/screenreadersurvey10/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://webaim.org/projects/screenreadersurvey11/"
+    },
+    {
+      "id": "17",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/wai-aria-1.3/"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://w3c.github.io/charter-drafts/2027/aria-wg.html"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.w3.org/WAI/update/"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.w3.org/groups/wg/aria/publications/"
+    },
+    {
+      "id": "21",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/WCAG22/"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://gotalt.com/laws/updates/"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/guidance/accessibility-monitoring-how-we-test"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://webaim.org/projects/million/"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/guidance/accessibility-requirements-for-public-sector-websites-and-apps"
+    }
+  ]
 }

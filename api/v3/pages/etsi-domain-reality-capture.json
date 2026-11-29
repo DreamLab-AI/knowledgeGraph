@@ -187,8 +187,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",
@@ -340,10 +340,6 @@
     {
       "slug": "digital-twin",
       "label": "Digital Twin"
-    },
-    {
-      "slug": "human-capture-and-recognition",
-      "label": "Human Capture & Recognition"
     },
     {
       "slug": "human-capture-and-recognition",

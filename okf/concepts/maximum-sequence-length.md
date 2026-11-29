@@ -12,7 +12,7 @@ is-a:
   - urn:ngm:class:natural-language-processing
 requires:
   - urn:ngm:class:positional-encoding
-  - urn:ngm:class:transformer
+  - urn:ngm:class:transformer-architecture
 enables:
   - urn:ngm:class:context-window
 dependsOn:

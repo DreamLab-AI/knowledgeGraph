@@ -75,10 +75,6 @@
       {
         "id": "urn:ngm:class:data-processing",
         "label": "Data Processing"
-      },
-      {
-        "id": "urn:ngm:class:machine-learning-discipline-model",
-        "label": "Machine Learning Model"
       }
     ],
     "standardizedBy": [],
@@ -427,8 +423,8 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -467,10 +463,6 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
       },
@@ -485,6 +477,10 @@
       {
         "id": "urn:ngm:class:semi-supervised-learning",
         "label": "Semi-Supervised Learning"
+      },
+      {
+        "id": "urn:ngm:class:transfer-learning",
+        "label": "Transfer Learning"
       }
     ]
   },
@@ -503,8 +499,20 @@
       "label": "Covariance Matrix"
     },
     {
+      "slug": "feature-representation",
+      "label": "Feature Representation"
+    },
+    {
+      "slug": "k-nearest-neighbours",
+      "label": "K-Nearest Neighbours"
+    },
+    {
       "slug": "linear-algebra",
       "label": "Linear Algebra"
+    },
+    {
+      "slug": "source-separation",
+      "label": "Source Separation"
     }
   ],
   "reviewBinding": {

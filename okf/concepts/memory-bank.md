@@ -9,19 +9,14 @@ maturity: emerging
 quality: 0.75
 is-a:
   - urn:ngm:class:agent-memory
-  - urn:ngm:class:agentmemory
 enables:
   - urn:ngm:class:agentic-workflow
-  - urn:ngm:class:agenticworkflow
 uses:
   - urn:ngm:class:data-persistence
-  - urn:ngm:class:datapersistence
 partOf:
   - urn:ngm:class:context-management
-  - urn:ngm:class:contextmanagement
 relatedTo:
   - urn:ngm:class:memory-store
-  - urn:ngm:class:memorystore
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:lcr-swarm/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

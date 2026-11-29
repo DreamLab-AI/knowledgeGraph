@@ -43,10 +43,6 @@
       {
         "id": "urn:ngm:class:design-data",
         "label": "Design Data"
-      },
-      {
-        "id": "urn:ngm:class:standards",
-        "label": "Modeling Standards"
       }
     ],
     "enables": [
@@ -61,10 +57,6 @@
       {
         "id": "urn:ngm:class:design-visualization",
         "label": "Design Visualization"
-      },
-      {
-        "id": "urn:ngm:class:simulation",
-        "label": "Construction Simulation"
       }
     ],
     "dependsOn": [],
@@ -256,6 +248,14 @@
       {
         "id": "urn:ngm:class:autonomous-agent",
         "label": "Autonomous Agent"
+      },
+      {
+        "id": "urn:ngm:class:centralised-database",
+        "label": "Centralised Database"
+      },
+      {
+        "id": "urn:ngm:class:traditional-financial-system",
+        "label": "Traditional Financial System"
       }
     ],
     "bridgesTo": [
@@ -368,6 +368,10 @@
       {
         "id": "urn:ngm:class:web-xr",
         "label": "WebXR"
+      },
+      {
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
       }
     ],
     "partOf": [

@@ -11,7 +11,7 @@ is-a:
   - urn:ngm:class:bc-protocol-and-consensus
 requires:
   - urn:ngm:class:consensus-mechanism
-  - urn:ngm:class:transaction-finality
+  - urn:ngm:class:finality
   - urn:ngm:class:distributed-ledger
   - urn:ngm:class:peer-to-peer-network
 enables:
@@ -31,6 +31,7 @@ bridgesTo:
 partOf:
   - urn:ngm:class:cybersecurity
   - urn:ngm:class:blockchain-security
+  - urn:ngm:class:blockchain
 relatedTo:
   - urn:ngm:class:sybil-attack
   - urn:ngm:class:selfish-mining
@@ -40,7 +41,7 @@ relatedTo:
   - urn:ngm:class:proof-of-stake
   - urn:ngm:class:block-confirmation
   - urn:ngm:class:payment-channel
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:owl-lift/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Double Spending

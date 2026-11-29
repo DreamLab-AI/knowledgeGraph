@@ -4,7 +4,7 @@ type: Class
 title: Model Optimisation and Performance
 resource: urn:ngm:class:model-optimisation-and-performance
 domain: artificial-intelligence
-description: Model Optimisation and Performance is the body of post-training techniques, inference-time systems, and hardware-aware transformations that reduce the computational cost, memory footprint, and latency of neural networks—particularly large language models (LLMs)—without unacceptable degradation of...
+description: Model optimisation and performance engineering is the set of techniques that make trained neural networks, above all large language models, cheaper and faster to run. It combines numerical compression (quantisation, pruning, distillation), memory-efficient attention and caching, batching and scheduling in serving systems, speculative generation, and hardware-aware kernels. Its aim is to meet laten
 maturity: established
 quality: 0.52
 is-a:
@@ -13,7 +13,7 @@ is-a:
   - urn:ngm:class:machine-learning
   - urn:ngm:class:systems-engineering
   - urn:ngm:class:computational-efficiency
-  - urn:ngm:class:neural-network-quantisation
+  - urn:ngm:class:quantisation
 hasPart:
   - urn:ngm:class:flash-attention
   - urn:ngm:class:gguf-format
@@ -25,7 +25,6 @@ hasPart:
   - urn:ngm:class:knowledge-distillation
   - urn:ngm:class:mixture-of-experts
   - urn:ngm:class:flash-attention
-  - urn:ngm:class:paged-attention
 requires:
   - urn:ngm:class:calibration
   - urn:ngm:class:cuda
@@ -33,8 +32,6 @@ requires:
   - urn:ngm:class:gpu-compute
   - urn:ngm:class:memory-hierarchy
   - urn:ngm:class:transformer-architecture
-  - urn:ngm:class:calibration
-  - urn:ngm:class:cuda
 enables:
   - urn:ngm:class:edge-deployment
   - urn:ngm:class:low-latency
@@ -42,7 +39,6 @@ enables:
   - urn:ngm:class:on-device-inference
   - urn:ngm:class:real-time-ai
   - urn:ngm:class:cost-effective-llm-serving
-  - urn:ngm:class:low-latency
 dependsOn:
   - urn:ngm:class:linear-algebra
   - urn:ngm:class:information-theory
@@ -69,10 +65,8 @@ uses:
   - urn:ngm:class:onnx
   - urn:ngm:class:tensor-core
   - urn:ngm:class:int8-arithmetic
-  - urn:ngm:class:tensor-core
   - urn:ngm:class:neon-simd
   - urn:ngm:class:sme2
-  - urn:ngm:class:onnx
 supports:
   - urn:ngm:class:autonomous-system
   - urn:ngm:class:code-generation
@@ -85,18 +79,15 @@ standardizedBy:
   - urn:ngm:class:mlperf-inference
   - urn:ngm:class:onnx-standard
   - urn:ngm:class:open-xla
-  - urn:ngm:class:openxla
   - urn:ngm:class:khronos-nnapi
 relatedTo:
-  - urn:ngm:class:transformers
+  - urn:ngm:class:transformer-architecture
   - urn:ngm:class:hyperparameter-optimisation
-  - urn:ngm:class:mlops
   - urn:ngm:class:neural-architecture-search
   - urn:ngm:class:auto-ml
-  - urn:ngm:class:transformers
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T01:00:00Z"}
 ---
 
 # Model Optimisation and Performance
 
-Model Optimisation and Performance is the body of post-training techniques, inference-time systems, and hardware-aware transformations that reduce the computational cost, memory footprint, and latency of neural networks—particularly large language models (LLMs)—without unacceptable degradation of...
+Model optimisation and performance engineering is the set of techniques that make trained neural networks, above all large language models, cheaper and faster to run. It combines numerical compression (quantisation, pruning, distillation), memory-efficient attention and caching, batching and scheduling in serving systems, speculative generation, and hardware-aware kernels. Its aim is to meet latency, throughput, memory, energy and cost targets while keeping output quality within an agreed tolerance of the original model.

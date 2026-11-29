@@ -142,8 +142,8 @@
         "label": "Lidar"
       },
       {
-        "id": "urn:ngm:class:gaussian-splatting",
-        "label": "Gaussian Splatting"
+        "id": "urn:ngm:class:3-d-gaussian-splatting",
+        "label": "3D Gaussian Splatting"
       },
       {
         "id": "urn:ngm:class:embodied-ai",
@@ -379,6 +379,10 @@
     ],
     "supports": [
       {
+        "id": "urn:ngm:class:skeletal-animation",
+        "label": "Skeletal Animation"
+      },
+      {
         "id": "urn:ngm:class:ai-ethics",
         "label": "AI Ethics"
       },
@@ -421,44 +425,44 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:avatar-system",
-        "label": "Avatar System"
+        "id": "urn:ngm:class:bounding-volume-hierarchy",
+        "label": "Bounding Volume Hierarchy"
       },
       {
-        "id": "urn:ngm:class:digital-asset-management",
-        "label": "Digital Asset Management"
+        "id": "urn:ngm:class:directed-acyclic-graph",
+        "label": "Directed Acyclic Graph"
       },
       {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
+        "id": "urn:ngm:class:scene-graph-format",
+        "label": "Scene Graph Format"
       },
       {
-        "id": "urn:ngm:class:extended-reality",
-        "label": "Extended Reality"
+        "id": "urn:ngm:class:scene-management",
+        "label": "Scene Management"
       },
       {
-        "id": "urn:ngm:class:immersive-experience",
-        "label": "Immersive Experience"
+        "id": "urn:ngm:class:scene-optimization",
+        "label": "Scene Optimization"
       },
       {
-        "id": "urn:ngm:class:positioning-navigation-and-timing",
-        "label": "Positioning Navigation and Timing"
+        "id": "urn:ngm:class:scene-representation",
+        "label": "Scene Representation"
       },
       {
-        "id": "urn:ngm:class:affective-computing",
-        "label": "Affective Computing"
+        "id": "urn:ngm:class:scene-understanding",
+        "label": "Scene Understanding"
       },
       {
-        "id": "urn:ngm:class:conversational-ai",
-        "label": "Conversational AI"
+        "id": "urn:ngm:class:spatial-computing",
+        "label": "Spatial Computing"
       }
     ]
   },
   "wikilinks": [],
   "backlinks": [
     {
-      "slug": "ai-agent-system",
-      "label": "AI Agent System"
+      "slug": "ai-agent",
+      "label": "AI Agent"
     },
     {
       "slug": "action-space",
@@ -467,10 +471,6 @@
     {
       "slug": "agent-based-modelling",
       "label": "Agent-Based Modelling"
-    },
-    {
-      "slug": "agent-based-models",
-      "label": "Agent-Based Models"
     },
     {
       "slug": "deep-reinforcement-learning",

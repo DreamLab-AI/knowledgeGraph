@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Texture mapping is the computer graphics technique of applying a 2D image (texture) to the surface of a 3D geometric model so as to simulate surface colour, roughness, reflectance, and fine structural detail without subdividing the underlying mesh. The process involves establishing a correspondence between 3D surface points and 2D texture coordinates (UV space), then sampling the texture through a pipeline that handles filtering, mipmapping, and perspective-correct interpolation. Modern pipelines extend the concept to multi-channel PBR texture sets (albedo, metalness, roughness, normal, ambient-occlusion, emissive) that together drive physically-based shading models, enabling photorealistic rendering in both real-time and offline contexts.",
+  "definition": "Texture mapping is the graphics technique of wrapping a 2D image, or a set of images, around a 3D model so that colour, reflectance and fine surface structure come from sampled data rather than from extra geometry. Each surface point is tied to coordinates in a texture, which is filtered and read during shading. Modern pipelines use several aligned maps per material, and since 2025 some also decode them with small neural networks.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:computer-graphics",
@@ -64,10 +64,6 @@
       {
         "id": "urn:ngm:class:gpu",
         "label": "GPU"
-      },
-      {
-        "id": "urn:ngm:class:rasterization",
-        "label": "Rasterisation"
       }
     ],
     "enables": [
@@ -94,10 +90,6 @@
       {
         "id": "urn:ngm:class:displacement-mapping",
         "label": "Displacement Mapping"
-      },
-      {
-        "id": "urn:ngm:class:procedural-texture",
-        "label": "Procedural Material"
       },
       {
         "id": "urn:ngm:class:procedural-texture",
@@ -170,10 +162,6 @@
       {
         "id": "urn:ngm:class:shader",
         "label": "Shader"
-      },
-      {
-        "id": "urn:ngm:class:material-definition",
-        "label": "Material Definition Language"
       }
     ]
   },
@@ -477,11 +465,67 @@
     {
       "slug": "pixel-shader",
       "label": "Pixel Shader"
+    },
+    {
+      "slug": "visual-fidelity",
+      "label": "Visual Fidelity"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.cs.cmu.edu/~ph/texsurv.pdf"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://www.khronos.org/gltf/"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://registry.khronos.org/KTX/specs/2.0/ktxspec.v2.html"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://github.com/KhronosGroup/glTF/blob/main/extensions/2.0/Khronos/KHR_texture_basisu/README.md"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://developer.nvidia.com/blog/nvidia-dlss-4-5-delivers-super-resolution-upgrades-and-new-dynamic-multi-frame-generation/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://github.com/NVIDIA-RTX/RTXNTC/releases"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://devblogs.microsoft.com/directx/cooperative-vector/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.techpowerup.com/news-tags/DXR"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2506.06040"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.ubisoft.com/en-us/news/ignt.58488/shipping-neural-texture-compression-in-assassin-s-creed-mirage"
+    }
+  ]
 }

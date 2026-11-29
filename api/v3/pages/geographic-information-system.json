@@ -263,8 +263,8 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:geospatial-information",
-        "label": "Geospatial Information"
+        "id": "urn:ngm:class:geospatial-data",
+        "label": "Geospatial Data"
       },
       {
         "id": "urn:ngm:class:sensor-fusion",

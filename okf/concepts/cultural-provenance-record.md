@@ -12,7 +12,6 @@ is-a:
 hasPart:
   - urn:ngm:class:ownership-transfer
   - urn:ngm:class:artifact-metadata
-  - urn:ngm:class:ownership-transfer
   - urn:ngm:class:authentication-record
   - urn:ngm:class:cultural-context
   - urn:ngm:class:condition-report
@@ -26,7 +25,6 @@ enables:
   - urn:ngm:class:cultural-heritage-preservation
   - urn:ngm:class:ownership-transfer
   - urn:ngm:class:provenance-verification
-  - urn:ngm:class:cultural-heritage-preservation
 dependsOn:
   - urn:ngm:class:museum-collection-system
   - urn:ngm:class:authentication-service

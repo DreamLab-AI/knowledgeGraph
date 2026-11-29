@@ -36,10 +36,6 @@
         "label": "Artifact Metadata"
       },
       {
-        "id": "urn:ngm:class:ownership-transfer",
-        "label": "Ownership Chain"
-      },
-      {
         "id": "urn:ngm:class:authentication-record",
         "label": "Authentication Record"
       },
@@ -86,10 +82,6 @@
       {
         "id": "urn:ngm:class:provenance-verification",
         "label": "Provenance Verification"
-      },
-      {
-        "id": "urn:ngm:class:cultural-heritage-preservation",
-        "label": "Cultural Heritage Tracking"
       }
     ],
     "dependsOn": [
@@ -250,8 +242,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",

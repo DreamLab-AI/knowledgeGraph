@@ -12,7 +12,7 @@ is-a:
 enables:
   - urn:ngm:class:text-generation
 dependsOn:
-  - urn:ngm:class:transformer
+  - urn:ngm:class:transformer-architecture
 contrastsWith:
   - urn:ngm:class:beam-search
   - urn:ngm:class:sampling

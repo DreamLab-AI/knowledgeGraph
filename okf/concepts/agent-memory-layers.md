@@ -3,8 +3,8 @@ okf_version: "0.2"
 type: Class
 title: Agent Memory Layers
 resource: urn:ngm:class:agent-memory-layers
-domain: ai
-description: Persistent memory systems for AI agents providing contextual recall across sessions through vector retrieval, automatic summarisation, and state management — includes Mem0, letta, claude-mem, and agentlog.
+domain: artificial-intelligence
+description: Agent memory layers are the storage, retrieval and management subsystems that give an otherwise stateless language-model agent persistent recall across turns and sessions. They split memory into tiers, typically a bounded in-context working buffer plus external episodic, semantic and procedural stores, and add a routing and consolidation machinery inside the agent harness that decides what to writ
 maturity: emerging
 quality: 0
 is-a:
@@ -22,7 +22,7 @@ hasPart:
   - urn:ngm:class:memory-router
 requires:
   - urn:ngm:class:vector-database
-  - urn:ngm:class:embeddings
+  - urn:ngm:class:embedding
   - urn:ngm:class:retrieval-augmented-generation
   - urn:ngm:class:context-window
   - urn:ngm:class:foundation-model
@@ -40,7 +40,7 @@ enables:
   - urn:ngm:class:multi-agent-system
   - urn:ngm:class:agentic-rag
 dependsOn:
-  - urn:ngm:class:embeddings
+  - urn:ngm:class:embedding
   - urn:ngm:class:vector-database
   - urn:ngm:class:knowledge-graph
   - urn:ngm:class:agent-loop
@@ -95,9 +95,9 @@ relatedTo:
   - urn:ngm:class:consolidation
   - urn:ngm:class:multi-agent-orchestration-frameworks
   - urn:ngm:class:agentic-ai
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T22:00:00Z"}
 ---
 
 # Agent Memory Layers
 
-Persistent memory systems for AI agents providing contextual recall across sessions through vector retrieval, automatic summarisation, and state management — includes Mem0, letta, claude-mem, and agentlog.
+Agent memory layers are the storage, retrieval and management subsystems that give an otherwise stateless language-model agent persistent recall across turns and sessions. They split memory into tiers, typically a bounded in-context working buffer plus external episodic, semantic and procedural stores, and add a routing and consolidation machinery inside the agent harness that decides what to write, what to retrieve, what to compress and what to forget.

@@ -39,10 +39,6 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:heliophysics",
-        "label": "Heliophysics"
-      },
-      {
         "id": "urn:ngm:class:time-series",
         "label": "Time Series"
       }

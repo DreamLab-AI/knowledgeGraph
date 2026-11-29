@@ -82,8 +82,8 @@
         "label": "AI Governance"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       }
     ],
     "uses": [
@@ -228,16 +228,16 @@
         "label": "Trust Infrastructure"
       },
       {
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
+      },
+      {
         "id": "urn:ngm:class:cryptographic-hash-function",
         "label": "Cryptographic Hash Function"
       },
       {
         "id": "urn:ngm:class:distributed-consensus",
         "label": "Distributed Consensus"
-      },
-      {
-        "id": "urn:ngm:class:peer-to-peer-network",
-        "label": "Peer-to-Peer Network"
       }
     ],
     "enables": [
@@ -308,6 +308,14 @@
       {
         "id": "urn:ngm:class:shadow-banking",
         "label": "Shadow Banking"
+      },
+      {
+        "id": "urn:ngm:class:centralised-database",
+        "label": "Centralised Database"
+      },
+      {
+        "id": "urn:ngm:class:traditional-financial-system",
+        "label": "Traditional Financial System"
       }
     ],
     "bridgesTo": [
@@ -336,8 +344,8 @@
         "label": "Tokenised Economy"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:ai-energy-optimisation",
@@ -364,6 +372,18 @@
       {
         "id": "urn:ngm:class:incentive-alignment",
         "label": "Incentive Alignment"
+      },
+      {
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
+      },
+      {
+        "id": "urn:ngm:class:cryptographic-hash",
+        "label": "Cryptographic Hash"
+      },
+      {
+        "id": "urn:ngm:class:digital-signature",
+        "label": "Digital Signature"
       }
     ],
     "supports": [
@@ -400,6 +420,10 @@
       {
         "id": "urn:ngm:class:basel-accords",
         "label": "Basel Accords"
+      },
+      {
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
       }
     ],
     "relatedTo": [
@@ -476,6 +500,10 @@
       "label": "FSMA 2023"
     },
     {
+      "slug": "federal-reserve",
+      "label": "Federal Reserve"
+    },
+    {
       "slug": "interoperability",
       "label": "Interoperability"
     },
@@ -490,6 +518,10 @@
     {
       "slug": "r3-corda",
       "label": "R3 Corda"
+    },
+    {
+      "slug": "supervisory-technology",
+      "label": "Supervisory Technology"
     }
   ],
   "reviewBinding": {

@@ -10,7 +10,7 @@ quality: 0.8
 is-a:
   - urn:ngm:class:governance-structure
 requires:
-  - urn:ngm:class:centralised-control
+  - urn:ngm:class:centralised-governance
 contrastsWith:
   - urn:ngm:class:decentralised-coordination
   - urn:ngm:class:decentralised-governance

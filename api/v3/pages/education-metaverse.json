@@ -48,10 +48,6 @@
         "label": "Assessment System"
       },
       {
-        "id": "urn:ngm:class:collaboration-tool",
-        "label": "Collaboration Tool"
-      },
-      {
         "id": "urn:ngm:class:content-authoring-system",
         "label": "Content Authoring System"
       }
@@ -80,12 +76,12 @@
         "label": "Remote Education"
       },
       {
-        "id": "urn:ngm:class:training",
+        "id": "urn:ngm:class:model-training",
         "label": "Skills Training"
       },
       {
-        "id": "urn:ngm:class:collaborative-systems-modality-learning",
-        "label": "Collaborative Learning"
+        "id": "urn:ngm:class:collective-learning",
+        "label": "Collective Learning"
       },
       {
         "id": "urn:ngm:class:immersive-learning",
@@ -94,10 +90,6 @@
       {
         "id": "urn:ngm:class:virtual-field-trip",
         "label": "Virtual Field Trip"
-      },
-      {
-        "id": "urn:ngm:class:training",
-        "label": "Skills Training"
       }
     ],
     "dependsOn": [
@@ -253,8 +245,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       }
     ],
     "contrastsWith": [
@@ -440,8 +432,8 @@
       "label": "Avatar System"
     },
     {
-      "slug": "collaborative-learning",
-      "label": "Collaborative Learning"
+      "slug": "collective-learning",
+      "label": "Collective Learning"
     },
     {
       "slug": "ai-application",

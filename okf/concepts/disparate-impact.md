@@ -9,7 +9,7 @@ maturity: established
 quality: 0
 is-a:
   - urn:ngm:class:ai-governance-and-ethics
-  - urn:ngm:class:ai-fairness
+  - urn:ngm:class:fairness
 requires:
   - urn:ngm:class:fairness-metrics
   - urn:ngm:class:bias-detection-methods

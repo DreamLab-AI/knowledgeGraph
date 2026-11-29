@@ -4,7 +4,7 @@ type: Class
 title: Latency
 resource: urn:ngm:class:latency
 domain: infrastructure
-description: Performance metric representing the time delay between a stimulus (user action, network request, or computation trigger) and the corresponding system response; a fundamental constraint in networked, real-time, and interactive systems spanning communication networks, distributed computing, and immersive environments.
+description: Latency is the elapsed time between a stimulus, such as a user action, a network request or a computation trigger, and the corresponding response or effect. It is a performance metric measured in time units and applies to communication networks, memory and storage, distributed services and interactive systems.
 maturity: established
 quality: 0.72
 is-a:
@@ -39,6 +39,7 @@ bridgesTo:
   - urn:ngm:class:consensus-mechanism
   - urn:ngm:class:inference-serving
   - urn:ngm:class:delay-tolerant-space-networking
+  - urn:ngm:class:memory-hierarchy
 partOf:
   - urn:ngm:class:network-performance-metrics
   - urn:ngm:class:quality-of-service
@@ -46,9 +47,12 @@ relatedTo:
   - urn:ngm:class:round-trip-time
   - urn:ngm:class:edge-computing
   - urn:ngm:class:content-delivery-network
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:latency-optimisation
+  - urn:ngm:class:caching
+  - urn:ngm:class:load-balancing
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T15:05:00Z"}
 ---
 
 # Latency
 
-Performance metric representing the time delay between a stimulus (user action, network request, or computation trigger) and the corresponding system response; a fundamental constraint in networked, real-time, and interactive systems spanning communication networks, distributed computing, and immersive environments.
+Latency is the elapsed time between a stimulus, such as a user action, a network request or a computation trigger, and the corresponding response or effect. It is a performance metric measured in time units and applies to communication networks, memory and storage, distributed services and interactive systems.

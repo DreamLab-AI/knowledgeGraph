@@ -11,7 +11,7 @@ is-a:
   - urn:ngm:class:distributed-consensus
 requires:
   - urn:ngm:class:failure-detector
-  - urn:ngm:class:network-partition-tolerance
+  - urn:ngm:class:partition-tolerance
 enables:
   - urn:ngm:class:distributed-system
   - urn:ngm:class:service-discovery

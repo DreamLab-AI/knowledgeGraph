@@ -23,7 +23,7 @@ enables:
   - urn:ngm:class:multi-factor-authentication
   - urn:ngm:class:secure-platform-access
 dependsOn:
-  - urn:ngm:class:asymmetric-cryptography
+  - urn:ngm:class:asymmetric-encryption
 implements:
   - urn:ngm:class:nist-sp-800-63
 contrastsWith:

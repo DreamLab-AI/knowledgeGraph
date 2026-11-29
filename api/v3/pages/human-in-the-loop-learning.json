@@ -191,10 +191,6 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
       },
@@ -258,6 +254,10 @@
     {
       "slug": "call-centres",
       "label": "Call Centres"
+    },
+    {
+      "slug": "manual-control",
+      "label": "Manual Control"
     }
   ],
   "reviewBinding": {

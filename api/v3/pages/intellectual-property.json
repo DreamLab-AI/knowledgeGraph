@@ -250,6 +250,12 @@
         "label": "Digital Twin"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:fault-tolerance",
@@ -278,8 +284,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -341,6 +347,10 @@
       "label": "Adobe Firefly"
     },
     {
+      "slug": "attribution",
+      "label": "Attribution"
+    },
+    {
       "slug": "audio-generation",
       "label": "Audio Generation"
     },
@@ -373,8 +383,16 @@
       "label": "erc-721"
     },
     {
+      "slug": "proprietary-ai",
+      "label": "Proprietary AI"
+    },
+    {
       "slug": "proprietary-video",
       "label": "Proprietary Video"
+    },
+    {
+      "slug": "technology-policy",
+      "label": "Technology Policy"
     }
   ],
   "reviewBinding": {

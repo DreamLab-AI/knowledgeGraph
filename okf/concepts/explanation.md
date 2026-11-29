@@ -14,7 +14,7 @@ hasPart:
   - urn:ngm:class:post-hoc-explanation
 requires:
   - urn:ngm:class:explainable-ai
-  - urn:ngm:class:model-interpretability
+  - urn:ngm:class:interpretability
 enables:
   - urn:ngm:class:transparency-and-explainability
   - urn:ngm:class:algorithmic-accountability

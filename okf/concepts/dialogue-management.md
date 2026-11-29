@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Dialogue Management
 resource: urn:ngm:class:dialogue-management
-domain: ai
+domain: artificial-intelligence
 description: Dialogue management is the component of a conversational system that tracks the evolving state of an interaction and decides the system's next action at each turn. It maintains context across utterances, integrates recognised user intents and slots, and selects responses or operations that move the conversation toward the user's goal. It is the control layer that connects language understanding to
 maturity: established
 quality: 0.62

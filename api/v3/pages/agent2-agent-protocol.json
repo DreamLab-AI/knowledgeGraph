@@ -4,18 +4,18 @@
   "slug": "agent2-agent-protocol",
   "public": true,
   "classIri": "urn:ngm:class:agent2-agent-protocol",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Agent2Agent Protocol (A2A) is an open specification developed by Google and partner organisations that enables heterogeneous AI agents to discover, communicate, and collaborate across organisational and platform boundaries. It defines a standardised messaging envelope, capability advertisement mechanism, and task-delegation schema so that agents built on different frameworks \u2014 such as LangChain, CrewAI, or custom enterprise systems \u2014 can interoperate without bespoke integration code. The protocol operates over HTTPS with JSON-RPC 2.0 and supports both synchronous request-response and asynchronous streaming via Server-Sent Events. Agent capability cards, analogous to service discovery manifests, allow an agent to advertise its skills so that orchestrating agents can route work appropriately.",
+  "definition": "The Agent2Agent Protocol (A2A) is an open, vendor-neutral specification that lets independently built AI agents discover one another, delegate tasks, exchange messages and artefacts, and report progress without sharing code, memory or runtime. Announced by Google in April 2025 and hosted by the Linux Foundation since June 2025, it runs over HTTP using JSON-RPC, gRPC or REST bindings, and complements tool-access protocols such as the Model Context Protocol.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:communication-protocol",
@@ -26,8 +26,66 @@
   "qualityScore": 0.8,
   "maturity": "established",
   "relationships": {
-    "hasPart": [],
-    "requires": [],
+    "hasPart": [
+      {
+        "id": "urn:ngm:class:agent-card",
+        "label": "Agent Card"
+      },
+      {
+        "id": "urn:ngm:class:task-lifecycle",
+        "label": "Task Lifecycle"
+      },
+      {
+        "id": "urn:ngm:class:capability-negotiation",
+        "label": "Capability Negotiation"
+      },
+      {
+        "id": "urn:ngm:class:streaming-api",
+        "label": "Streaming API"
+      },
+      {
+        "id": "urn:ngm:class:push-notification",
+        "label": "Push Notification"
+      },
+      {
+        "id": "urn:ngm:class:service-discovery",
+        "label": "Service Discovery"
+      }
+    ],
+    "requires": [
+      {
+        "id": "urn:ngm:class:http",
+        "label": "HTTP"
+      },
+      {
+        "id": "urn:ngm:class:json-data-interchange-format-rpc",
+        "label": "JSON-RPC"
+      },
+      {
+        "id": "urn:ngm:class:server-sent-events",
+        "label": "Server-Sent Events"
+      },
+      {
+        "id": "urn:ngm:class:oauth-2-0",
+        "label": "OAuth 2.0"
+      },
+      {
+        "id": "urn:ngm:class:json-data-interchange-format-schema",
+        "label": "JSON Schema"
+      },
+      {
+        "id": "urn:ngm:class:mutual-tls",
+        "label": "Mutual TLS"
+      },
+      {
+        "id": "urn:ngm:class:mutual-authentication",
+        "label": "Mutual Authentication"
+      },
+      {
+        "id": "urn:ngm:class:agent-identity",
+        "label": "Agent Identity"
+      }
+    ],
     "enables": [
       {
         "id": "urn:ngm:class:agentic-workflow",
@@ -36,15 +94,150 @@
       {
         "id": "urn:ngm:class:orchestration",
         "label": "Orchestration"
+      },
+      {
+        "id": "urn:ngm:class:multi-agent-orchestration",
+        "label": "Multi-Agent Orchestration"
+      },
+      {
+        "id": "urn:ngm:class:inter-agent-communication",
+        "label": "Inter-Agent Communication"
+      },
+      {
+        "id": "urn:ngm:class:task-delegation",
+        "label": "Task Delegation"
+      },
+      {
+        "id": "urn:ngm:class:enterprise-ai",
+        "label": "Enterprise AI"
+      },
+      {
+        "id": "urn:ngm:class:agent-marketplace",
+        "label": "Agent Marketplace"
+      },
+      {
+        "id": "urn:ngm:class:workflow-automation",
+        "label": "Workflow Automation"
+      },
+      {
+        "id": "urn:ngm:class:autonomous-task-execution",
+        "label": "Autonomous Task Execution"
+      },
+      {
+        "id": "urn:ngm:class:agentic-internet",
+        "label": "Agentic Internet"
+      },
+      {
+        "id": "urn:ngm:class:multi-agent-system",
+        "label": "Multi-Agent System"
       }
     ],
-    "dependsOn": [],
-    "implements": [],
-    "contrastsWith": [],
+    "dependsOn": [
+      {
+        "id": "urn:ngm:class:autonomous-agent",
+        "label": "Autonomous Agent"
+      },
+      {
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
+      },
+      {
+        "id": "urn:ngm:class:service-discovery",
+        "label": "Service Discovery"
+      },
+      {
+        "id": "urn:ngm:class:large-language-model",
+        "label": "Large Language Model"
+      },
+      {
+        "id": "urn:ngm:class:agent-identity",
+        "label": "Agent Identity"
+      },
+      {
+        "id": "urn:ngm:class:credential-management",
+        "label": "Credential Management"
+      },
+      {
+        "id": "urn:ngm:class:http",
+        "label": "HTTP"
+      },
+      {
+        "id": "urn:ngm:class:agent-runtime",
+        "label": "Agent Runtime"
+      }
+    ],
+    "implements": [
+      {
+        "id": "urn:ngm:class:json-data-interchange-format-rpc",
+        "label": "JSON-RPC"
+      },
+      {
+        "id": "urn:ngm:class:server-sent-events",
+        "label": "Server-Sent Events"
+      },
+      {
+        "id": "urn:ngm:class:json-web-signature",
+        "label": "JSON Web Signature"
+      },
+      {
+        "id": "urn:ngm:class:json-canonicalization-scheme",
+        "label": "JSON Canonicalization Scheme"
+      },
+      {
+        "id": "urn:ngm:class:json-data-interchange-format-schema",
+        "label": "JSON Schema"
+      }
+    ],
+    "contrastsWith": [
+      {
+        "id": "urn:ngm:class:remote-procedure-call",
+        "label": "Remote Procedure Call"
+      },
+      {
+        "id": "urn:ngm:class:model-context-protocol",
+        "label": "Model Context Protocol"
+      },
+      {
+        "id": "urn:ngm:class:openai-swarm",
+        "label": "OpenAI Swarm"
+      }
+    ],
     "bridgesTo": [
       {
         "id": "urn:ngm:class:interoperability-protocol",
         "label": "Interoperability Protocol"
+      },
+      {
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
+      },
+      {
+        "id": "urn:ngm:class:web-of-things",
+        "label": "Web of Things"
+      },
+      {
+        "id": "urn:ngm:class:semantic-web",
+        "label": "Semantic Web"
+      },
+      {
+        "id": "urn:ngm:class:peer-to-peer-network",
+        "label": "Peer-to-Peer Network"
+      },
+      {
+        "id": "urn:ngm:class:api-gateway",
+        "label": "API Gateway"
+      },
+      {
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
+      },
+      {
+        "id": "urn:ngm:class:enterprise-ai",
+        "label": "Enterprise AI"
+      },
+      {
+        "id": "urn:ngm:class:supply-chain-automation",
+        "label": "Supply Chain Automation"
       }
     ],
     "uses": [
@@ -55,14 +248,124 @@
       {
         "id": "urn:ngm:class:model-context-protocol",
         "label": "Model Context Protocol"
+      },
+      {
+        "id": "urn:ngm:class:agent-frameworks",
+        "label": "Agent Frameworks"
+      },
+      {
+        "id": "urn:ngm:class:agentic-ai",
+        "label": "Agentic AI"
+      },
+      {
+        "id": "urn:ngm:class:function-calling",
+        "label": "Function Calling"
+      },
+      {
+        "id": "urn:ngm:class:json-data-interchange-format-ld",
+        "label": "JSON-LD"
+      },
+      {
+        "id": "urn:ngm:class:protocol-buffer",
+        "label": "Protocol Buffers"
+      },
+      {
+        "id": "urn:ngm:class:g-rpc",
+        "label": "gRPC"
+      },
+      {
+        "id": "urn:ngm:class:service-discovery",
+        "label": "Service Discovery"
+      },
+      {
+        "id": "urn:ngm:class:message-passing",
+        "label": "Message Passing"
+      },
+      {
+        "id": "urn:ngm:class:json-data-interchange-format-rpc",
+        "label": "JSON-RPC"
+      },
+      {
+        "id": "urn:ngm:class:server-sent-events",
+        "label": "Server-Sent Events"
+      },
+      {
+        "id": "urn:ngm:class:http",
+        "label": "HTTP"
+      },
+      {
+        "id": "urn:ngm:class:oauth-2-0",
+        "label": "OAuth 2.0"
+      },
+      {
+        "id": "urn:ngm:class:json-web-signature",
+        "label": "JSON Web Signature"
+      },
+      {
+        "id": "urn:ngm:class:json-data-interchange-format-schema",
+        "label": "JSON Schema"
+      },
+      {
+        "id": "urn:ngm:class:well-known-uri",
+        "label": "Well-Known URI"
       }
     ],
-    "supports": [],
-    "standardizedBy": [],
+    "supports": [
+      {
+        "id": "urn:ngm:class:supply-chain-automation",
+        "label": "Supply Chain Automation"
+      },
+      {
+        "id": "urn:ngm:class:agent-orchestrator",
+        "label": "Agent Orchestrator"
+      },
+      {
+        "id": "urn:ngm:class:task-and-motion-planning",
+        "label": "Task Planner"
+      },
+      {
+        "id": "urn:ngm:class:cost-attribution",
+        "label": "Cost Attribution"
+      },
+      {
+        "id": "urn:ngm:class:human-in-the-loop",
+        "label": "Human-in-the-Loop"
+      },
+      {
+        "id": "urn:ngm:class:negotiation",
+        "label": "Negotiation"
+      },
+      {
+        "id": "urn:ngm:class:error-handling",
+        "label": "Error Handling"
+      },
+      {
+        "id": "urn:ngm:class:state-management",
+        "label": "State Management"
+      },
+      {
+        "id": "urn:ngm:class:access-control",
+        "label": "Access Control"
+      },
+      {
+        "id": "urn:ngm:class:rate-limiting",
+        "label": "Rate Limiting"
+      },
+      {
+        "id": "urn:ngm:class:capability-advertisement",
+        "label": "Capability Advertisement"
+      }
+    ],
+    "standardizedBy": [
+      {
+        "id": "urn:ngm:class:linux-foundation",
+        "label": "Linux Foundation"
+      }
+    ],
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:multi-agent-systems",
+        "id": "urn:ngm:class:multi-agent-system",
         "label": "Multi-Agent Systems"
       },
       {
@@ -72,6 +375,90 @@
       {
         "id": "urn:ngm:class:server-sent-events",
         "label": "Server-Sent Events"
+      },
+      {
+        "id": "urn:ngm:class:agent-communication-protocol",
+        "label": "Agent Communication Protocol"
+      },
+      {
+        "id": "urn:ngm:class:agent-to-agent-protocol",
+        "label": "Agent-to-Agent Protocol"
+      },
+      {
+        "id": "urn:ngm:class:model-context-protocol",
+        "label": "Model Context Protocol"
+      },
+      {
+        "id": "urn:ngm:class:fipa-acl",
+        "label": "FIPA-ACL"
+      },
+      {
+        "id": "urn:ngm:class:contract-net-protocol",
+        "label": "Contract Net Protocol"
+      },
+      {
+        "id": "urn:ngm:class:prompt-injection",
+        "label": "Prompt Injection"
+      },
+      {
+        "id": "urn:ngm:class:ai-safety",
+        "label": "AI Safety"
+      },
+      {
+        "id": "urn:ngm:class:ai-governance",
+        "label": "AI Governance"
+      },
+      {
+        "id": "urn:ngm:class:open-agent-network",
+        "label": "Open Agent Network"
+      },
+      {
+        "id": "urn:ngm:class:zero-trust-architecture",
+        "label": "Zero-Trust Security"
+      },
+      {
+        "id": "urn:ngm:class:rate-limiting",
+        "label": "Rate Limiting"
+      },
+      {
+        "id": "urn:ngm:class:open-source",
+        "label": "Open Source"
+      },
+      {
+        "id": "urn:ngm:class:api-integration",
+        "label": "API Integration"
+      },
+      {
+        "id": "urn:ngm:class:peer-to-peer-network",
+        "label": "Peer-to-Peer Network"
+      },
+      {
+        "id": "urn:ngm:class:digital-twin",
+        "label": "Digital Twin"
+      },
+      {
+        "id": "urn:ngm:class:coordination-protocol",
+        "label": "Coordination Protocol"
+      },
+      {
+        "id": "urn:ngm:class:agent-network-protocol",
+        "label": "Agent Network Protocol"
+      },
+      {
+        "id": "urn:ngm:class:multi-agent-orchestration",
+        "label": "Multi-Agent Orchestration"
+      },
+      {
+        "id": "urn:ngm:class:agent-communication-protocol-ibm-acp",
+        "label": "Agent Communication Protocol (IBM ACP)"
+      },
+      {
+        "id": "urn:ngm:class:swarm-intelligence",
+        "label": "Swarm Intelligence"
+      },
+      {
+        "id": "urn:ngm:class:trust-framework",
+        "label": "Trust Framework"
       }
     ]
   },
@@ -105,11 +492,6 @@
       "id": "urn:ngm:class:robotics",
       "label": "Robotics",
       "slug": "robotics"
-    },
-    {
-      "id": "urn:ngm:class:roboticsdomain",
-      "label": "RoboticsDomain",
-      "slug": "roboticsdomain"
     },
     {
       "id": "urn:ngm:class:automation",
@@ -169,8 +551,16 @@
         "label": "Addressing Scheme"
       },
       {
+        "id": "urn:ngm:class:application-layer",
+        "label": "Application Layer"
+      },
+      {
         "id": "urn:ngm:class:congestion-control",
         "label": "Congestion Control"
+      },
+      {
+        "id": "urn:ngm:class:data-link-layer",
+        "label": "Data Link Layer"
       },
       {
         "id": "urn:ngm:class:error-correction",
@@ -181,20 +571,12 @@
         "label": "Message Format"
       },
       {
-        "id": "urn:ngm:class:accessibility",
-        "label": "Accessibility"
+        "id": "urn:ngm:class:session-management",
+        "label": "Session Management"
       },
       {
-        "id": "urn:ngm:class:collaborative-systems-modality-robot",
-        "label": "Collaborative Robot"
-      },
-      {
-        "id": "urn:ngm:class:gesture-recognition",
-        "label": "Gesture Recognition"
-      },
-      {
-        "id": "urn:ngm:class:haptic-feedback",
-        "label": "Haptic Feedback"
+        "id": "urn:ngm:class:transport-layer",
+        "label": "Transport Layer"
       }
     ],
     "requires": [
@@ -203,8 +585,8 @@
         "label": "Bandwidth Constraints"
       },
       {
-        "id": "urn:ngm:class:data-serialization",
-        "label": "Data Serialisation"
+        "id": "urn:ngm:class:data-encoding",
+        "label": "Data Encoding"
       },
       {
         "id": "urn:ngm:class:fault-tolerance",
@@ -215,26 +597,38 @@
         "label": "Latency Tolerance"
       },
       {
+        "id": "urn:ngm:class:network-infrastructure",
+        "label": "Network Infrastructure"
+      },
+      {
         "id": "urn:ngm:class:physical-layer",
         "label": "Network Physical Layer"
       },
       {
+        "id": "urn:ngm:class:serialisation",
+        "label": "Data Serialisation"
+      },
+      {
         "id": "urn:ngm:class:synchronisation",
         "label": "Synchronisation Mechanism"
-      },
-      {
-        "id": "urn:ngm:class:safety-metrics",
-        "label": "Safety Metrics"
-      },
-      {
-        "id": "urn:ngm:class:safetymetrics",
-        "label": "SafetyMetrics"
       }
     ],
     "enables": [
       {
         "id": "urn:ngm:class:distributed-control",
         "label": "Distributed Control"
+      },
+      {
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
+      },
+      {
+        "id": "urn:ngm:class:interoperability",
+        "label": "Interoperability"
+      },
+      {
+        "id": "urn:ngm:class:real-time-communication",
+        "label": "Real-Time Communication"
       },
       {
         "id": "urn:ngm:class:sensor-fusion",
@@ -251,18 +645,6 @@
       {
         "id": "urn:ngm:class:cloud-computing",
         "label": "Cloud Computing"
-      },
-      {
-        "id": "urn:ngm:class:communication-tools",
-        "label": "Communication Tools"
-      },
-      {
-        "id": "urn:ngm:class:immersive-communication",
-        "label": "Immersive Communication"
-      },
-      {
-        "id": "urn:ngm:class:collaborative-systems-modality-robot",
-        "label": "Collaborative Robot"
       }
     ],
     "dependsOn": [
@@ -309,6 +691,14 @@
         "label": "Information Architecture"
       },
       {
+        "id": "urn:ngm:class:internet-protocol-suite",
+        "label": "Internet Protocol Suite"
+      },
+      {
+        "id": "urn:ngm:class:osi-model",
+        "label": "OSI Model"
+      },
+      {
         "id": "urn:ngm:class:containerisation",
         "label": "Containerisation"
       },
@@ -318,6 +708,10 @@
       }
     ],
     "contrastsWith": [
+      {
+        "id": "urn:ngm:class:proprietary-interface",
+        "label": "Proprietary Interface"
+      },
       {
         "id": "urn:ngm:class:autonomous-robot",
         "label": "Autonomous Robot"
@@ -349,12 +743,28 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:agent-communication-language",
+        "label": "Agent Communication Language"
+      },
+      {
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
+      },
+      {
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
+      },
+      {
+        "id": "urn:ngm:class:spatial-computing",
+        "label": "Spatial Computing"
       },
       {
         "id": "urn:ngm:class:augmented-reality",
         "label": "Augmented Reality"
+      },
+      {
+        "id": "urn:ngm:class:conversational-ai",
+        "label": "Conversational AI"
       },
       {
         "id": "urn:ngm:class:human-computer-interaction",
@@ -363,25 +773,21 @@
       {
         "id": "urn:ngm:class:virtual-reality",
         "label": "Virtual Reality"
-      },
-      {
-        "id": "urn:ngm:class:knowledge-graph",
-        "label": "Knowledge Graph"
-      },
-      {
-        "id": "urn:ngm:class:spatial-computing",
-        "label": "Spatial Computing"
-      },
-      {
-        "id": "urn:ngm:class:decentralised-ai",
-        "label": "Decentralised AI"
-      },
-      {
-        "id": "urn:ngm:class:artificial-intelligence",
-        "label": "Artificial Intelligence"
       }
     ],
     "uses": [
+      {
+        "id": "urn:ngm:class:cryptographic-handshake",
+        "label": "Cryptographic Handshake"
+      },
+      {
+        "id": "urn:ngm:class:error-correction",
+        "label": "Error Correction"
+      },
+      {
+        "id": "urn:ngm:class:flow-control",
+        "label": "Flow Control"
+      },
       {
         "id": "urn:ngm:class:5-g-network",
         "label": "5G Network"
@@ -401,21 +807,21 @@
       {
         "id": "urn:ngm:class:natural-language-processing",
         "label": "Natural Language Processing"
-      },
-      {
-        "id": "urn:ngm:class:faceted-classification",
-        "label": "Faceted Classification"
-      },
-      {
-        "id": "urn:ngm:class:ontology",
-        "label": "Ontology"
-      },
-      {
-        "id": "urn:ngm:class:semantic-web",
-        "label": "Semantic Web"
       }
     ],
     "supports": [
+      {
+        "id": "urn:ngm:class:cloud-computing",
+        "label": "Cloud Computing"
+      },
+      {
+        "id": "urn:ngm:class:edge-computing",
+        "label": "Edge Computing"
+      },
+      {
+        "id": "urn:ngm:class:internet-of-things",
+        "label": "Internet of Things"
+      },
       {
         "id": "urn:ngm:class:assistive-robotics",
         "label": "Assistive Robotics"
@@ -435,21 +841,21 @@
       {
         "id": "urn:ngm:class:deep-learning",
         "label": "Deep Learning"
-      },
-      {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
-      },
-      {
-        "id": "urn:ngm:class:business-process-management",
-        "label": "Business Process Management"
-      },
-      {
-        "id": "urn:ngm:class:edge-computing",
-        "label": "Edge Computing"
       }
     ],
     "standardizedBy": [
+      {
+        "id": "urn:ngm:class:ieee",
+        "label": "IEEE"
+      },
+      {
+        "id": "urn:ngm:class:ietf",
+        "label": "IETF"
+      },
+      {
+        "id": "urn:ngm:class:iso",
+        "label": "ISO"
+      },
       {
         "id": "urn:ngm:class:dublin-core",
         "label": "Dublin Core"
@@ -463,24 +869,12 @@
         "label": "Cloud Native Computing Foundation"
       },
       {
-        "id": "urn:ngm:class:ieee",
-        "label": "IEEE"
-      },
-      {
-        "id": "urn:ngm:class:ietf",
-        "label": "IETF"
-      },
-      {
         "id": "urn:ngm:class:ieee-std-730",
         "label": "IEEE Std 730"
       },
       {
         "id": "urn:ngm:class:iso-iec-12207",
         "label": "ISO/IEC 12207"
-      },
-      {
-        "id": "urn:ngm:class:swebok",
-        "label": "SWEBOK"
       }
     ],
     "partOf": [
@@ -491,44 +885,421 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:g-rpc",
+        "label": "gRPC"
+      },
+      {
+        "id": "urn:ngm:class:http",
+        "label": "HTTP"
+      },
+      {
+        "id": "urn:ngm:class:message-queue",
+        "label": "Message Queue"
+      },
+      {
+        "id": "urn:ngm:class:mqtt",
+        "label": "MQTT"
+      },
+      {
+        "id": "urn:ngm:class:network-protocol",
+        "label": "Network Protocol"
+      },
+      {
         "id": "urn:ngm:class:spacecraft-data-bus",
         "label": "Spacecraft Data Bus"
       },
       {
+        "id": "urn:ngm:class:web-socket",
+        "label": "WebSocket"
+      },
+      {
         "id": "urn:ngm:class:bandwidth-optimization",
         "label": "Bandwidth Optimization"
-      },
-      {
-        "id": "urn:ngm:class:network-communication",
-        "label": "Network Communication"
-      },
-      {
-        "id": "urn:ngm:class:cognitive-ergonomics",
-        "label": "Cognitive Ergonomics"
-      },
-      {
-        "id": "urn:ngm:class:intent-recognition",
-        "label": "Intent Recognition"
-      },
-      {
-        "id": "urn:ngm:class:robo-actuation-and-control",
-        "label": "Actuation and Control"
-      },
-      {
-        "id": "urn:ngm:class:robo-perception",
-        "label": "Perception and Sensing"
-      },
-      {
-        "id": "urn:ngm:class:robo-safety-and-standards",
-        "label": "Safety and Standards"
       }
     ]
   },
-  "wikilinks": [],
+  "wikilinks": [
+    {
+      "slug": "agent-to-agent-protocol",
+      "label": "Agent-to-Agent Protocol"
+    },
+    {
+      "slug": "model-context-protocol",
+      "label": "Model Context Protocol"
+    },
+    {
+      "slug": "multi-agent-system",
+      "label": "Multi-Agent System"
+    },
+    {
+      "slug": "multi-agent-orchestration",
+      "label": "Multi-Agent Orchestration"
+    },
+    {
+      "slug": "agentic-workflow",
+      "label": "Agentic Workflow"
+    },
+    {
+      "slug": "inter-agent-communication",
+      "label": "Inter-Agent Communication"
+    },
+    {
+      "slug": "agent-frameworks",
+      "label": "Agent Frameworks"
+    },
+    {
+      "slug": "agentic-ai",
+      "label": "Agentic AI"
+    },
+    {
+      "slug": "function-calling",
+      "label": "Function Calling"
+    },
+    {
+      "slug": "agent-communication-protocol",
+      "label": "Agent Communication Protocol"
+    },
+    {
+      "slug": "service-discovery",
+      "label": "Service Discovery"
+    },
+    {
+      "slug": "json-ld",
+      "label": "JSON-LD"
+    },
+    {
+      "slug": "http",
+      "label": "HTTP"
+    },
+    {
+      "slug": "json-data-interchange-format-rpc",
+      "label": "JSON-RPC"
+    },
+    {
+      "slug": "server-sent-events",
+      "label": "Server-Sent Events"
+    },
+    {
+      "slug": "oauth-2-0",
+      "label": "OAuth 2.0"
+    },
+    {
+      "slug": "mutual-tls",
+      "label": "Mutual TLS"
+    },
+    {
+      "slug": "json-schema",
+      "label": "JSON Schema"
+    },
+    {
+      "slug": "decentralised-identifier",
+      "label": "Decentralised Identifier"
+    },
+    {
+      "slug": "autonomous-agent",
+      "label": "Autonomous Agent"
+    },
+    {
+      "slug": "large-language-model",
+      "label": "Large Language Model"
+    },
+    {
+      "slug": "task-delegation",
+      "label": "Task Delegation"
+    },
+    {
+      "slug": "agent-identity",
+      "label": "Agent Identity"
+    },
+    {
+      "slug": "capability-negotiation",
+      "label": "Capability Negotiation"
+    },
+    {
+      "slug": "microservices",
+      "label": "Microservices"
+    },
+    {
+      "slug": "prompt-injection",
+      "label": "Prompt Injection"
+    },
+    {
+      "slug": "ai-safety",
+      "label": "AI Safety"
+    },
+    {
+      "slug": "distributed-systems",
+      "label": "Distributed Systems"
+    },
+    {
+      "slug": "message-passing",
+      "label": "Message Passing"
+    },
+    {
+      "slug": "agent-card",
+      "label": "Agent Card"
+    },
+    {
+      "slug": "protocol-buffers",
+      "label": "Protocol Buffers"
+    },
+    {
+      "slug": "grpc",
+      "label": "gRPC"
+    },
+    {
+      "slug": "linux-foundation",
+      "label": "Linux Foundation"
+    },
+    {
+      "slug": "agent-development-kit",
+      "label": "Agent Development Kit"
+    },
+    {
+      "slug": "langchain-agent-framework",
+      "label": "LangChain Agent Framework"
+    },
+    {
+      "slug": "crewai",
+      "label": "CrewAI"
+    },
+    {
+      "slug": "fipa-acl",
+      "label": "FIPA-ACL"
+    },
+    {
+      "slug": "web-of-things",
+      "label": "Web of Things"
+    },
+    {
+      "slug": "api-gateway",
+      "label": "API Gateway"
+    },
+    {
+      "slug": "task-lifecycle",
+      "label": "Task Lifecycle"
+    },
+    {
+      "slug": "enterprise-ai",
+      "label": "Enterprise AI"
+    },
+    {
+      "slug": "agent-marketplace",
+      "label": "Agent Marketplace"
+    },
+    {
+      "slug": "supply-chain-automation",
+      "label": "Supply Chain Automation"
+    },
+    {
+      "slug": "rate-limiting",
+      "label": "Rate Limiting"
+    },
+    {
+      "slug": "zero-trust-security",
+      "label": "Zero-Trust Security"
+    },
+    {
+      "slug": "open-agent-network",
+      "label": "Open Agent Network"
+    },
+    {
+      "slug": "semantic-web",
+      "label": "Semantic Web"
+    },
+    {
+      "slug": "workflow-automation",
+      "label": "Workflow Automation"
+    },
+    {
+      "slug": "cost-attribution",
+      "label": "Cost Attribution"
+    },
+    {
+      "slug": "ai-governance",
+      "label": "AI Governance"
+    },
+    {
+      "slug": "protocol-layer",
+      "label": "Protocol Layer"
+    },
+    {
+      "slug": "ai-domain",
+      "label": "AI Domain"
+    },
+    {
+      "slug": "agent-layer",
+      "label": "AgentLayer"
+    },
+    {
+      "slug": "agent-orchestrator",
+      "label": "Agent Orchestrator"
+    },
+    {
+      "slug": "credential-management",
+      "label": "Credential Management"
+    },
+    {
+      "slug": "streaming-api",
+      "label": "Streaming API"
+    },
+    {
+      "slug": "task-planner",
+      "label": "Task Planner"
+    },
+    {
+      "slug": "remote-procedure-call",
+      "label": "Remote Procedure Call"
+    },
+    {
+      "slug": "contract-net-protocol",
+      "label": "Contract Net Protocol"
+    },
+    {
+      "slug": "peer-to-peer-network",
+      "label": "Peer-to-Peer Network"
+    },
+    {
+      "slug": "digital-twin",
+      "label": "Digital Twin"
+    },
+    {
+      "slug": "human-in-the-loop",
+      "label": "Human-in-the-Loop"
+    },
+    {
+      "slug": "open-source",
+      "label": "Open Source"
+    },
+    {
+      "slug": "api-integration",
+      "label": "API Integration"
+    },
+    {
+      "slug": "vertex-ai",
+      "label": "Vertex AI"
+    },
+    {
+      "slug": "json-web-signature",
+      "label": "JSON Web Signature"
+    },
+    {
+      "slug": "autogen",
+      "label": "AutoGen"
+    },
+    {
+      "slug": "capability-advertisement",
+      "label": "Capability Advertisement"
+    },
+    {
+      "slug": "mutual-authentication",
+      "label": "Mutual Authentication"
+    },
+    {
+      "slug": "agentic-internet",
+      "label": "Agentic Internet"
+    },
+    {
+      "slug": "webhook",
+      "label": "Webhook"
+    },
+    {
+      "slug": "access-control",
+      "label": "Access Control"
+    },
+    {
+      "slug": "agent-network-protocol",
+      "label": "Agent Network Protocol"
+    },
+    {
+      "slug": "agent-communication-protocol-ibm",
+      "label": "Agent Communication Protocol (IBM ACP)"
+    },
+    {
+      "slug": "trust-framework",
+      "label": "Trust Framework"
+    },
+    {
+      "slug": "agent-payments-protocol",
+      "label": "Agent Payments Protocol"
+    },
+    {
+      "slug": "state-management",
+      "label": "State Management"
+    },
+    {
+      "slug": "error-handling",
+      "label": "Error Handling"
+    },
+    {
+      "slug": "negotiation",
+      "label": "Negotiation"
+    },
+    {
+      "slug": "coordination-protocol",
+      "label": "Coordination Protocol"
+    },
+    {
+      "slug": "agent-runtime",
+      "label": "Agent Runtime"
+    },
+    {
+      "slug": "autonomous-task-execution",
+      "label": "Autonomous Task Execution"
+    },
+    {
+      "slug": "openai-swarm",
+      "label": "OpenAI Swarm"
+    },
+    {
+      "slug": "context-window",
+      "label": "Context Window"
+    },
+    {
+      "slug": "push-notification",
+      "label": "Push Notification"
+    },
+    {
+      "slug": "well-known-uri",
+      "label": "Well-Known URI"
+    },
+    {
+      "slug": "json-canonicalization-scheme",
+      "label": "JSON Canonicalization Scheme"
+    },
+    {
+      "slug": "gemini-model",
+      "label": "Gemini Model"
+    },
+    {
+      "slug": "alan-turing-institute",
+      "label": "Alan Turing Institute"
+    },
+    {
+      "slug": "swarm-intelligence",
+      "label": "Swarm Intelligence"
+    }
+  ],
   "backlinks": [
     {
-      "slug": "agents",
-      "label": "Agents"
+      "slug": "agent-development-sdks",
+      "label": "Agent Development SDKs"
+    },
+    {
+      "slug": "agent-frameworks",
+      "label": "Agent Frameworks"
+    },
+    {
+      "slug": "agent-to-agent-protocol",
+      "label": "Agent-to-Agent Protocol"
+    },
+    {
+      "slug": "agent",
+      "label": "Agent"
+    },
+    {
+      "slug": "agentic-internet",
+      "label": "Agentic Internet"
     },
     {
       "slug": "cli-multi-agent-systems",
@@ -543,5 +1314,112 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://developers.googleblog.com/en/a2a-a-new-era-of-agent-interoperability/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://developers.googleblog.com/en/google-cloud-donates-a2a-to-linux-foundation/"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://a2a-protocol.org/latest/specification/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://a2a-protocol.org/v1.0.0/announcing-1.0/"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://a2a-protocol.org/latest/whats-new-v1/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.linuxfoundation.org/press/a2a-protocol-surpasses-150-organizations-lands-in-major-cloud-platforms-and-sees-enterprise-production-use-in-first-year"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://a2a-protocol.org/latest/roadmap/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://a2a-protocol.org/latest/blog/2026/08/27/a-new-chapter-for-a2a-joining-the-agentic-ai-foundation/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://github.com/a2aproject/A2A/releases"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://lfaidata.foundation/communityblog/2025/08/29/acp-joins-forces-with-a2a-under-the-linux-foundations-lf-ai-data/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://cloud.google.com/blog/products/ai-machine-learning/announcing-agents-to-payments-ap2-protocol"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://modelcontextprotocol.io/specification"
+    },
+    {
+      "id": "13",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc8615"
+    },
+    {
+      "id": "14",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc7515"
+    },
+    {
+      "id": "15",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc8785"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://a2a-protocol.org/latest/"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://aaif.io/blog/a2a-joins-aaif"
+    },
+    {
+      "id": "18",
+      "rel": "standard",
+      "resource": "http://www.fipa.org/specs/fipa00061/"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2505.02279"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://devblogs.microsoft.com/agent-framework/a2a-v1-is-here-cross-platform-agent-communication-in-microsoft-agent-framework-for-net/"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2602.11327"
+    }
+  ]
 }

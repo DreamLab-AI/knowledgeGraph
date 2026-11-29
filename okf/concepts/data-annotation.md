@@ -36,7 +36,7 @@ uses:
 supports:
   - urn:ngm:class:computer-vision
   - urn:ngm:class:natural-language-processing
-  - urn:ngm:class:speech-recognition
+  - urn:ngm:class:automatic-speech-recognition
 relatedTo:
   - urn:ngm:class:named-entity-recognition
   - urn:ngm:class:object-detection

@@ -28,12 +28,12 @@
   "relationships": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:sensors",
-        "label": "Sensors"
+        "id": "urn:ngm:class:sensor",
+        "label": "Sensor"
       },
       {
-        "id": "urn:ngm:class:actuators",
-        "label": "Actuators"
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
       },
       {
         "id": "urn:ngm:class:obstacle-avoidance",
@@ -56,6 +56,14 @@
       {
         "id": "urn:ngm:class:path-planning",
         "label": "Path Planning"
+      },
+      {
+        "id": "urn:ngm:class:perception-system",
+        "label": "Perception System"
+      },
+      {
+        "id": "urn:ngm:class:rb-0089-risk-assessment",
+        "label": "rb 0089 risk assessment"
       }
     ],
     "enables": [
@@ -134,18 +142,34 @@
         "label": "Deep Learning"
       },
       {
-        "id": "urn:ngm:class:robot-perception",
-        "label": "Robot Perception"
+        "id": "urn:ngm:class:robotics-perception",
+        "label": "Robotics Perception"
+      },
+      {
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning",
+        "label": "Machine Learning"
+      },
+      {
+        "id": "urn:ngm:class:rb-0049-motion-planning",
+        "label": "rb 0049 motion planning"
       }
     ],
     "supports": [
       {
-        "id": "urn:ngm:class:multi-agent-systems",
+        "id": "urn:ngm:class:multi-agent-system",
         "label": "Multi-Agent Systems"
       },
       {
         "id": "urn:ngm:class:human-robot-interaction",
         "label": "Human Robot Interaction"
+      },
+      {
+        "id": "urn:ngm:class:rb-0096-safeguarding",
+        "label": "rb 0096 safeguarding"
       }
     ],
     "standardizedBy": [],
@@ -160,8 +184,28 @@
         "label": "Swarm Robotics"
       },
       {
-        "id": "urn:ngm:class:multi-agent-systems",
-        "label": "Multi-Agent Systems"
+        "id": "urn:ngm:class:multi-agent-system",
+        "label": "Multi-Agent System"
+      },
+      {
+        "id": "urn:ngm:class:robo-robot-type",
+        "label": "Robot Type"
+      },
+      {
+        "id": "urn:ngm:class:autonomous-system",
+        "label": "Autonomous System"
+      },
+      {
+        "id": "urn:ngm:class:collaborative-systems-modality-robot",
+        "label": "Collaborative Robot"
+      },
+      {
+        "id": "urn:ngm:class:rb-0012-wheeled-mobile-robot",
+        "label": "rb 0012 wheeled mobile robot"
+      },
+      {
+        "id": "urn:ngm:class:autonomous-navigation",
+        "label": "Autonomous Navigation"
       }
     ]
   },
@@ -220,10 +264,6 @@
   "inheritedRelations": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:actuator",
-        "label": "Actuator"
-      },
-      {
         "id": "urn:ngm:class:end-effector",
         "label": "End Effector"
       },
@@ -250,6 +290,10 @@
       {
         "id": "urn:ngm:class:collaborative-systems-modality-robot",
         "label": "Collaborative Robot"
+      },
+      {
+        "id": "urn:ngm:class:humanoid-robot",
+        "label": "Humanoid Robot"
       }
     ],
     "requires": [
@@ -266,8 +310,8 @@
         "label": "Localisation and Mapping"
       },
       {
-        "id": "urn:ngm:class:actuators",
-        "label": "Actuators"
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
       },
       {
         "id": "urn:ngm:class:control-system",
@@ -278,8 +322,8 @@
         "label": "Kinematics"
       },
       {
-        "id": "urn:ngm:class:sensors",
-        "label": "Sensors"
+        "id": "urn:ngm:class:sensor",
+        "label": "Sensor"
       },
       {
         "id": "urn:ngm:class:agile-software-development",
@@ -370,11 +414,11 @@
         "label": "Computer Vision"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
-        "id": "urn:ngm:class:agents",
+        "id": "urn:ngm:class:agent",
         "label": "Intelligent Agents"
       },
       {
@@ -400,10 +444,6 @@
         "label": "Kinematics"
       },
       {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
-      },
-      {
         "id": "urn:ngm:class:path-planning",
         "label": "Path Planning"
       },
@@ -422,6 +462,10 @@
       {
         "id": "urn:ngm:class:observability",
         "label": "Observability"
+      },
+      {
+        "id": "urn:ngm:class:static-analysis",
+        "label": "Static Analysis"
       }
     ],
     "supports": [
@@ -480,8 +524,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -510,7 +554,7 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
@@ -521,7 +565,7 @@
   },
   "wikilinks": [
     {
-      "slug": "actuators",
+      "slug": "actuator",
       "label": "Actuators"
     },
     {
@@ -577,11 +621,11 @@
       "label": "Real-time Control"
     },
     {
-      "slug": "robot-perception",
-      "label": "RobotPerception"
+      "slug": "robotics-perception",
+      "label": "Robotics Perception"
     },
     {
-      "slug": "sensors",
+      "slug": "sensor",
       "label": "Sensors"
     },
     {
@@ -603,10 +647,6 @@
     {
       "slug": "computer-vision",
       "label": "Computer Vision"
-    },
-    {
-      "slug": "computer-vision",
-      "label": "ComputerVision"
     },
     {
       "slug": "deep-learning",
@@ -651,8 +691,8 @@
       "label": "ADAS"
     },
     {
-      "slug": "ai-agent-system",
-      "label": "AI Agent System"
+      "slug": "ai-agent",
+      "label": "AI Agent"
     },
     {
       "slug": "ai-applications",
@@ -763,8 +803,8 @@
       "label": "Disparate Impact"
     },
     {
-      "slug": "distributed-system-architecture",
-      "label": "Distributed System Architecture"
+      "slug": "distributed-architecture",
+      "label": "Distributed Architecture"
     },
     {
       "slug": "documentation-generation",
@@ -795,20 +835,16 @@
       "label": "Edge AI Accelerator"
     },
     {
-      "slug": "edge-ai-accelerators",
-      "label": "Edge AI Accelerators"
-    },
-    {
       "slug": "edge-ai-security",
       "label": "Edge AI Security"
     },
     {
-      "slug": "edge-ai-system",
-      "label": "Edge AI System"
-    },
-    {
       "slug": "edge-ai-for-smart-cities",
       "label": "Edge AI for Smart Cities"
+    },
+    {
+      "slug": "edge-ai",
+      "label": "Edge AI"
     },
     {
       "slug": "embedded-ai-frameworks",
@@ -879,8 +915,8 @@
       "label": "RoboticsCoreConcepts"
     },
     {
-      "slug": "slam",
-      "label": "SLAM"
+      "slug": "simultaneous-localisation-and-mapping",
+      "label": "simultaneous localisation and mapping"
     },
     {
       "slug": "teleoperation",

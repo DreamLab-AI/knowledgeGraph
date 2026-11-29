@@ -215,8 +215,8 @@
         "label": "Linear Algebra"
       },
       {
-        "id": "urn:ngm:class:programming-paradigm",
-        "label": "Programming Paradigm"
+        "id": "urn:ngm:class:code-review",
+        "label": "Code Review"
       }
     ],
     "enables": [
@@ -255,12 +255,30 @@
     ],
     "dependsOn": [
       {
+        "id": "urn:ngm:class:agile-software-development",
+        "label": "Agile Development"
+      },
+      {
         "id": "urn:ngm:class:cloud-computing",
         "label": "Cloud Computing"
       },
       {
         "id": "urn:ngm:class:containerisation",
         "label": "Containerisation"
+      },
+      {
+        "id": "urn:ngm:class:project-management",
+        "label": "Project Management"
+      }
+    ],
+    "implements": [
+      {
+        "id": "urn:ngm:class:devops",
+        "label": "DevOps"
+      },
+      {
+        "id": "urn:ngm:class:mlops",
+        "label": "MLOps"
       }
     ],
     "contrastsWith": [
@@ -395,8 +413,8 @@
         "label": "Digital Transformation"
       },
       {
-        "id": "urn:ngm:class:software-supply-chain",
-        "label": "Software Supply Chain"
+        "id": "urn:ngm:class:reproducibility",
+        "label": "Reproducibility"
       }
     ],
     "standardizedBy": [

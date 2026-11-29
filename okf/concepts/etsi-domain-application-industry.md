@@ -12,9 +12,6 @@ is-a:
 enables:
   - urn:ngm:class:industrial-application-classification
   - urn:ngm:class:manufacturing-platform-categorization
-dependsOn:
-  - urn:ngm:class:infrastructuredomain
-  - urn:ngm:class:virtualeconomydomain
 bridgesTo:
   - urn:ngm:class:autonomous-robot
 partOf:

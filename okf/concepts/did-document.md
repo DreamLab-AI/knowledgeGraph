@@ -24,7 +24,6 @@ enables:
 contrastsWith:
   - urn:ngm:class:x-509-certificate
   - urn:ngm:class:centralized-identity-provider
-  - urn:ngm:class:centralized-identity-provider
 bridgesTo:
   - urn:ngm:class:zero-knowledge-proof
   - urn:ngm:class:agent-identity
@@ -34,7 +33,7 @@ uses:
   - urn:ngm:class:linked-data
   - urn:ngm:class:digital-signature
 standardizedBy:
-  - urn:ngm:class:w3-c-did-core
+  - urn:ngm:class:w3-c-did
   - urn:ngm:class:world-wide-web-consortium
 partOf:
   - urn:ngm:class:decentralised-identifier

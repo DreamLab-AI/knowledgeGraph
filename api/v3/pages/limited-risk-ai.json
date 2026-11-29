@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Under the EU AI Act (Article 50), Limited Risk AI denotes systems subject only to transparency obligations\u2014primarily chatbots and deepfake generators\u2014where providers must inform users they are interacting with AI or label synthetic content as artificially generated. These systems face no conformity assessment, but non-compliance attracts fines of up to \u20ac7.5 million or 1.5% of global annual turnover.",
+  "definition": "Limited Risk AI is the informal name for the tier of the European Union's risk-based AI regulatory scheme covering AI systems whose main danger is deception about their artificial nature or about the origin of content they produce. Rather than being barred or subjected to conformity assessment, such systems carry transparency duties under Article 50 of the AI Act: users must be told they are dealing with a machine, and synthetic output must be marked and, in defined cases, labelled.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-governance-and-ethics",
@@ -94,10 +94,6 @@
         "label": "AI Ethics"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
-      },
-      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
       },
@@ -116,6 +112,10 @@
       {
         "id": "urn:ngm:class:algorithmic-accountability",
         "label": "Algorithmic Accountability"
+      },
+      {
+        "id": "urn:ngm:class:algorithmic-bias",
+        "label": "Algorithmic Bias"
       }
     ],
     "requires": [
@@ -182,8 +182,8 @@
         "label": "AI Governance Framework"
       },
       {
-        "id": "urn:ngm:class:ai-transparency-framework",
-        "label": "Ai Transparency Framework"
+        "id": "urn:ngm:class:transparency",
+        "label": "Transparency"
       },
       {
         "id": "urn:ngm:class:ai-governance",
@@ -210,5 +210,67 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-99"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/code-practice-ai-generated-content"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/news/commission-publishes-code-practice-marking-and-labelling-ai-generated-content"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://publications.europa.eu/resource/cellar/caabe0cd-de39-11f1-ba80-01aa75ed71a1.0006.01/DOC_1"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/guidelines-ai-transparency-obligations"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://ai.intlaws.com/en/compliance/china/ai-generated-content-labelling-measures/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://artificial-intelligence.gi/jurisdictions/united-states-california/transparency-and-synthetic-content/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://usercentrics.com/knowledge-hub/eu-ai-act-high-risk-delay-article-50-transparency-consent/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.winstontaylor.com/insights/ai-act-rules-on-high-risk-ai-delayed-as-ai-digital-omnibus-agreed"
+    }
+  ]
 }

@@ -88,10 +88,6 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:industrial-automation",
-        "label": "IndustrialAutomation"
-      },
-      {
         "id": "urn:ngm:class:scada",
         "label": "SCADA"
       },
@@ -514,8 +510,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       },
       {
         "id": "urn:ngm:class:ieee-std-730",
@@ -576,6 +572,10 @@
     {
       "slug": "industrial-robot",
       "label": "Industrial Robot"
+    },
+    {
+      "slug": "manual-control",
+      "label": "Manual Control"
     }
   ],
   "reviewBinding": {

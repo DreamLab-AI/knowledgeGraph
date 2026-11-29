@@ -186,8 +186,8 @@
         "label": "Computational Infrastructure"
       },
       {
-        "id": "urn:ngm:class:optimisation-algorithm",
-        "label": "Optimisation Algorithm"
+        "id": "urn:ngm:class:neural-network-architecture",
+        "label": "Neural Network Architecture"
       }
     ],
     "enables": [
@@ -336,6 +336,10 @@
         "label": "Association Rule Learning"
       },
       {
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
+      },
+      {
         "id": "urn:ngm:class:data-governance",
         "label": "Data Governance"
       },
@@ -354,10 +358,6 @@
       {
         "id": "urn:ngm:class:supply-chain-optimisation",
         "label": "Supply Chain Optimisation"
-      },
-      {
-        "id": "urn:ngm:class:algorithmic-complexity",
-        "label": "Algorithmic Complexity"
       }
     ],
     "uses": [
@@ -438,8 +438,8 @@
         "label": "scikit-learn"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -494,10 +494,6 @@
         "label": "Contrastive Learning"
       },
       {
-        "id": "urn:ngm:class:data-mining",
-        "label": "Data Mining"
-      },
-      {
         "id": "urn:ngm:class:density-estimation",
         "label": "Density Estimation"
       },
@@ -508,6 +504,10 @@
       {
         "id": "urn:ngm:class:information-theory",
         "label": "Information Theory"
+      },
+      {
+        "id": "urn:ngm:class:natural-language-processing",
+        "label": "Natural Language Processing"
       }
     ]
   },

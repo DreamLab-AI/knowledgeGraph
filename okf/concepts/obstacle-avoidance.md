@@ -14,11 +14,9 @@ requires:
   - urn:ngm:class:real-time-processing
   - urn:ngm:class:sensor-fusion
   - urn:ngm:class:localisation
-  - urn:ngm:class:proximity-sensors
 enables:
   - urn:ngm:class:navigation
   - urn:ngm:class:autonomous-vehicle
-  - urn:ngm:class:navigation
   - urn:ngm:class:collision-free-motion
 dependsOn:
   - urn:ngm:class:path-planning

@@ -32,10 +32,6 @@
         "label": "Lattice-Based Cryptography"
       },
       {
-        "id": "urn:ngm:class:lattice-cryptography",
-        "label": "Lattice-Based Cryptography"
-      },
-      {
         "id": "urn:ngm:class:code-based-cryptography",
         "label": "Code-Based Cryptography"
       },
@@ -66,10 +62,6 @@
         "label": "Random Number Generation"
       },
       {
-        "id": "urn:ngm:class:algorithm",
-        "label": "Algorithm Implementation"
-      },
-      {
         "id": "urn:ngm:class:cryptographic-hash-function",
         "label": "Cryptographic Hash Function"
       }
@@ -80,24 +72,16 @@
         "label": "Secure Key Exchange"
       },
       {
-        "id": "urn:ngm:class:digital-signatures",
-        "label": "Digital Signatures"
+        "id": "urn:ngm:class:digital-signature",
+        "label": "Digital Signature"
       },
       {
         "id": "urn:ngm:class:quantum-resistant-encryption",
         "label": "Quantum-Resistant Encryption"
       },
       {
-        "id": "urn:ngm:class:key-exchange",
-        "label": "Secure Key Exchange"
-      },
-      {
         "id": "urn:ngm:class:long-term-data-protection",
         "label": "Long-Term Data Protection"
-      },
-      {
-        "id": "urn:ngm:class:digital-signature",
-        "label": "Digital Signature"
       },
       {
         "id": "urn:ngm:class:public-key-infrastructure",
@@ -166,8 +150,8 @@
         "label": "Zero-Knowledge Proof"
       },
       {
-        "id": "urn:ngm:class:blockchain-application",
-        "label": "Blockchain Application"
+        "id": "urn:ngm:class:decentralised-application",
+        "label": "Decentralised Application"
       },
       {
         "id": "urn:ngm:class:digital-signature-verification",
@@ -272,6 +256,10 @@
         "label": "Distributed Collaboration"
       },
       {
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
+      },
+      {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
       },
@@ -280,16 +268,12 @@
         "label": "Spatial Computing"
       },
       {
+        "id": "urn:ngm:class:technology-ecosystem",
+        "label": "Technology Ecosystem"
+      },
+      {
         "id": "urn:ngm:class:autonomous-system",
         "label": "Autonomous System"
-      },
-      {
-        "id": "urn:ngm:class:decision-support",
-        "label": "Decision Support"
-      },
-      {
-        "id": "urn:ngm:class:intelligent-automation",
-        "label": "Intelligent Automation"
       }
     ],
     "contrastsWith": [
@@ -332,6 +316,10 @@
       {
         "id": "urn:ngm:class:digital-certificate",
         "label": "Digital Certificate"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -354,8 +342,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -376,20 +364,20 @@
         "label": "Edge Computing"
       },
       {
+        "id": "urn:ngm:class:infra-computing-and-cloud",
+        "label": "Computing and Cloud"
+      },
+      {
+        "id": "urn:ngm:class:infrastructure-as-code",
+        "label": "Infrastructure as Code"
+      },
+      {
+        "id": "urn:ngm:class:kubernetes",
+        "label": "Kubernetes"
+      },
+      {
         "id": "urn:ngm:class:microservices",
         "label": "Microservices"
-      },
-      {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
-      },
-      {
-        "id": "urn:ngm:class:ai-technique",
-        "label": "AI Technique"
-      },
-      {
-        "id": "urn:ngm:class:responsible-ai",
-        "label": "Responsible AI"
       }
     ]
   },
@@ -519,6 +507,10 @@
     {
       "slug": "lattice-cryptography",
       "label": "Lattice Cryptography"
+    },
+    {
+      "slug": "mainframe-computing",
+      "label": "Mainframe Computing"
     },
     {
       "slug": "quantum-key-distribution",

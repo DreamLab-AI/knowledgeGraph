@@ -47,8 +47,8 @@
         "label": "Digital Marketplace"
       },
       {
-        "id": "urn:ngm:class:non-fungible-token-nft",
-        "label": "Non-Fungible Token (NFT)"
+        "id": "urn:ngm:class:nft",
+        "label": "NFT"
       }
     ],
     "dependsOn": [
@@ -253,8 +253,8 @@
         "label": "Content Licensing"
       },
       {
-        "id": "urn:ngm:class:decentralized-exchange-dex",
-        "label": "Decentralized Exchange (DEX)"
+        "id": "urn:ngm:class:decentralised-exchange",
+        "label": "Decentralised Exchange"
       },
       {
         "id": "urn:ngm:class:virtual-currency",
@@ -272,6 +272,14 @@
       }
     ],
     "bridgesTo": [
+      {
+        "id": "urn:ngm:class:attention-economy",
+        "label": "Attention Economy"
+      },
+      {
+        "id": "urn:ngm:class:copyright",
+        "label": "Copyright"
+      },
       {
         "id": "urn:ngm:class:3-d-reconstruction",
         "label": "3D Reconstruction"
@@ -295,17 +303,21 @@
       {
         "id": "urn:ngm:class:gesture-recognition",
         "label": "Gesture Recognition"
-      },
-      {
-        "id": "urn:ngm:class:location-based-service",
-        "label": "Location Based Service"
-      },
-      {
-        "id": "urn:ngm:class:augmented-reality",
-        "label": "Augmented Reality"
       }
     ],
     "uses": [
+      {
+        "id": "urn:ngm:class:advertising",
+        "label": "Advertising"
+      },
+      {
+        "id": "urn:ngm:class:content-discovery",
+        "label": "Content Discovery"
+      },
+      {
+        "id": "urn:ngm:class:content-monetisation",
+        "label": "Content Monetisation"
+      },
       {
         "id": "urn:ngm:class:computer-vision",
         "label": "Computer Vision"
@@ -325,18 +337,6 @@
       {
         "id": "urn:ngm:class:hand-tracking",
         "label": "Hand Tracking"
-      },
-      {
-        "id": "urn:ngm:class:haptic-feedback",
-        "label": "Haptic Feedback"
-      },
-      {
-        "id": "urn:ngm:class:head-mounted-display",
-        "label": "Head-Mounted Display"
-      },
-      {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
       }
     ],
     "supports": [
@@ -360,6 +360,10 @@
       }
     ],
     "relatedTo": [
+      {
+        "id": "urn:ngm:class:content-creation",
+        "label": "Content Creation"
+      },
       {
         "id": "urn:ngm:class:sc-display-and-rendering",
         "label": "Display and Rendering"
@@ -387,10 +391,6 @@
       {
         "id": "urn:ngm:class:user-experience-design",
         "label": "User Experience Design"
-      },
-      {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
       }
     ]
   },

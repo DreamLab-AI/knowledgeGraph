@@ -3,8 +3,8 @@ okf_version: "0.2"
 type: Class
 title: Agent Development SDKs
 resource: urn:ngm:class:agent-development-sdks
-domain: ai
-description: Official vendor SDKs and libraries for building custom AI agents with built-in tools, MCP support, session management, and deployment infrastructure — includes Claude Agent SDK, Google ADK, strands-agents, pydantic-ai, Composio, and SWE-agent.
+domain: artificial-intelligence
+description: "Agent development SDKs are software libraries, usually published by a model provider or cloud vendor, that package the agent loop around a large language model: model invocation, tool dispatch, permissions and approval, session and context management, and telemetry. They connect to external tools through the Model Context Protocol and to other agents through the Agent2Agent protocol. Examples incl"
 maturity: emerging
 quality: 0.9
 is-a:
@@ -52,7 +52,7 @@ dependsOn:
   - urn:ngm:class:model-context-protocol
 implements:
   - urn:ngm:class:re-act-pattern
-  - urn:ngm:class:a2-a-protocol
+  - urn:ngm:class:agent2-agent-protocol
   - urn:ngm:class:agent-communication-protocol
   - urn:ngm:class:plan-and-execute-pattern
   - urn:ngm:class:structured-output
@@ -78,7 +78,7 @@ supports:
   - urn:ngm:class:agentic-ai
 standardizedBy:
   - urn:ngm:class:model-context-protocol
-  - urn:ngm:class:a2-a-protocol
+  - urn:ngm:class:agent2-agent-protocol
   - urn:ngm:class:agent-communication-protocol
   - urn:ngm:class:linux-foundation
 relatedTo:
@@ -89,9 +89,9 @@ relatedTo:
   - urn:ngm:class:ai-agent-payments
   - urn:ngm:class:autonomous-ai-agents
   - urn:ngm:class:agent-orchestrator
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:30:00Z"}
 ---
 
 # Agent Development SDKs
 
-Official vendor SDKs and libraries for building custom AI agents with built-in tools, MCP support, session management, and deployment infrastructure — includes Claude Agent SDK, Google ADK, strands-agents, pydantic-ai, Composio, and SWE-agent.
+Agent development SDKs are software libraries, usually published by a model provider or cloud vendor, that package the agent loop around a large language model: model invocation, tool dispatch, permissions and approval, session and context management, and telemetry. They connect to external tools through the Model Context Protocol and to other agents through the Agent2Agent protocol. Examples include the Claude Agent SDK, OpenAI Agents SDK, Google ADK, Strands Agents and Pydantic AI.

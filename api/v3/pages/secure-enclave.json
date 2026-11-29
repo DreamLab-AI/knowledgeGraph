@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A secure enclave is a hardware-isolated execution environment embedded within a processor that maintains confidentiality and integrity guarantees for code and data even when the host operating system, hypervisor, or other privileged software is compromised. Implemented through technologies such as Intel SGX, ARM TrustZone, Apple Secure Enclave Processor, and AMD SEV-SNP, these environments use hardware memory encryption and access-control mechanisms enforced within the CPU package itself. Remote attestation allows a verifier to cryptographically confirm that specific code runs inside a genuine, unmodified enclave before transmitting sensitive data to it, without trusting the surrounding software stack. Secure enclaves are foundational to confidential computing, privacy-preserving machine learning, decentralised identity, and secure multi-party computation.",
+  "definition": "A secure enclave is a hardware-isolated execution environment, either a dedicated coprocessor or a protected region of a main processor, that keeps code, data and cryptographic keys confidential and tamper-evident even when the operating system or hypervisor is compromised. Its isolation is enforced in silicon, usually with memory encryption and measured boot, and it can prove its identity to remote parties through attestation. Apple's Secure Enclave, Intel SGX and AMD SEV-SNP are the best-known examples.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:trusted-execution-environment",
@@ -56,8 +56,8 @@
         "label": "Privacy-Preserving Machine Learning"
       },
       {
-        "id": "urn:ngm:class:secure-multi-party-computation",
-        "label": "Secure Multi-Party Computation"
+        "id": "urn:ngm:class:multi-party-computation",
+        "label": "Multi-Party Computation"
       },
       {
         "id": "urn:ngm:class:decentralised-identity",
@@ -181,6 +181,10 @@
   "inheritedRelations": {
     "hasPart": [
       {
+        "id": "urn:ngm:class:trusted-measurement",
+        "label": "Trusted Measurement"
+      },
+      {
         "id": "urn:ngm:class:access-control",
         "label": "Access Control"
       },
@@ -207,13 +211,13 @@
       {
         "id": "urn:ngm:class:digital-identity-management",
         "label": "Digital Identity Management"
-      },
-      {
-        "id": "urn:ngm:class:hardware-security-module",
-        "label": "Hardware Security Module"
       }
     ],
     "requires": [
+      {
+        "id": "urn:ngm:class:cryptographic-attestation",
+        "label": "Cryptographic Attestation"
+      },
       {
         "id": "urn:ngm:class:hardware",
         "label": "Hardware"
@@ -257,8 +261,16 @@
         "label": "Privacy-Enhancing Computation (PEC)"
       },
       {
+        "id": "urn:ngm:class:privacy-preserving-computation",
+        "label": "Privacy-Preserving Computation"
+      },
+      {
         "id": "urn:ngm:class:private-inference",
         "label": "Private Inference"
+      },
+      {
+        "id": "urn:ngm:class:verifiable-computation",
+        "label": "Verifiable Computation"
       },
       {
         "id": "urn:ngm:class:artificial-intelligence",
@@ -267,14 +279,6 @@
       {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
-      },
-      {
-        "id": "urn:ngm:class:distributed-collaboration",
-        "label": "Distributed Collaboration"
-      },
-      {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
       }
     ],
     "implements": [
@@ -289,12 +293,20 @@
     ],
     "contrastsWith": [
       {
+        "id": "urn:ngm:class:homomorphic-encryption",
+        "label": "Homomorphic Encryption"
+      },
+      {
         "id": "urn:ngm:class:hypervisor-isolation",
         "label": "Hypervisor Isolation"
       },
       {
         "id": "urn:ngm:class:software-sandboxing",
         "label": "Software Sandboxing"
+      },
+      {
+        "id": "urn:ngm:class:zero-knowledge-proof",
+        "label": "Zero-Knowledge Proofs"
       },
       {
         "id": "urn:ngm:class:application-layer",
@@ -305,6 +317,10 @@
       {
         "id": "urn:ngm:class:blockchain-oracle",
         "label": "Blockchain Oracle"
+      },
+      {
+        "id": "urn:ngm:class:decentralised-oracle",
+        "label": "Decentralised Oracle"
       },
       {
         "id": "urn:ngm:class:data",
@@ -329,12 +345,28 @@
     ],
     "uses": [
       {
+        "id": "urn:ngm:class:amd-sev",
+        "label": "AMD SEV"
+      },
+      {
+        "id": "urn:ngm:class:arm-trust-zone",
+        "label": "ARM TrustZone"
+      },
+      {
         "id": "urn:ngm:class:hardware-security-module",
         "label": "Hardware Security Module"
       },
       {
+        "id": "urn:ngm:class:intel-sgx",
+        "label": "Intel SGX"
+      },
+      {
         "id": "urn:ngm:class:public-key-infrastructure",
         "label": "Public Key Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:trusted-platform-module",
+        "label": "Trusted Platform Module"
       },
       {
         "id": "urn:ngm:class:cryptographic-primitive",
@@ -351,8 +383,20 @@
         "label": "Biometric Authentication"
       },
       {
+        "id": "urn:ngm:class:cloud-security",
+        "label": "Cloud Security"
+      },
+      {
         "id": "urn:ngm:class:digital-rights-management",
         "label": "Digital Rights Management"
+      },
+      {
+        "id": "urn:ngm:class:edge-computing",
+        "label": "Edge Computing"
+      },
+      {
+        "id": "urn:ngm:class:supply-chain-security",
+        "label": "Supply Chain Security"
       },
       {
         "id": "urn:ngm:class:fault-tolerance",
@@ -377,26 +421,38 @@
         "label": "GlobalPlatform Specification"
       },
       {
+        "id": "urn:ngm:class:globalplatform-standard",
+        "label": "GlobalPlatform Standard"
+      },
+      {
         "id": "urn:ngm:class:iso-iec",
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
+      {
+        "id": "urn:ngm:class:confidential-computing",
+        "label": "Confidential Computing"
+      },
+      {
+        "id": "urn:ngm:class:key-management",
+        "label": "Key Management"
+      },
       {
         "id": "urn:ngm:class:secure-element",
         "label": "Secure Element"
       },
       {
-        "id": "urn:ngm:class:trusted-platform-module",
-        "label": "Trusted Platform Module"
+        "id": "urn:ngm:class:side-channel-attack",
+        "label": "Side-Channel Attacks"
       },
       {
-        "id": "urn:ngm:class:confidential-computing",
-        "label": "Confidential Computing"
+        "id": "urn:ngm:class:trusted-platform-module",
+        "label": "Trusted Platform Module"
       },
       {
         "id": "urn:ngm:class:public-key-cryptography",
@@ -409,19 +465,15 @@
       {
         "id": "urn:ngm:class:edge-computing",
         "label": "Edge Computing"
-      },
-      {
-        "id": "urn:ngm:class:microservices",
-        "label": "Microservices"
-      },
-      {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
       }
     ]
   },
   "wikilinks": [],
   "backlinks": [
+    {
+      "slug": "credential-management",
+      "label": "Credential Management"
+    },
     {
       "slug": "cryptography-security-and-privacy",
       "label": "Cryptography Security and Privacy"
@@ -439,13 +491,110 @@
       "label": "Telecollaboration and Telepresence"
     },
     {
-      "slug": "trusted-execution-environments",
-      "label": "Trusted Execution Environments"
+      "slug": "trusted-execution-environment",
+      "label": "trusted execution environment"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://support.apple.com/guide/security/sec59b0b31ff/1/web/1"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc9334"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://ungovernable.tech/kb/confidential-computing/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.intel.com/content/dam/develop/external/us/en/documents/329298-002-629101.pdf"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://learn.microsoft.com/en-us/azure/confidential-computing/virtual-machine-solutions-sgx"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://security.apple.com/blog/secure-exclaves"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://csrc.nist.gov/pubs/fips/203/final"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://developer.apple.com/documentation/cryptokit/enhancing-your-app-s-privacy-and-security-with-quantum-secure-workflows"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://developer.apple.com/videos/play/wwdc2025/314/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.computerworld.com/article/4245310/ai-agent-security-concerns-kick-start-confidential-computing.html"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://tee.fail/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.azurepro.ae/dcsv2-series-azure-vms-retirement-what-you-need-to-know-and-how-to-migrate/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.techtimes.com/articles/328955/20261014/intel-ends-sgx-era-diamond-rapids-pivots-confidential-computing-fully-tdx.htm"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://cdrdv2-public.intel.com/671334/intel-sgx-developer-guide.pdf"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.wikiwand.com/en/articles/Intel_SGX"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://plundervolt.com/"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.bleepingcomputer.com/news/security/teefail-attack-breaks-confidential-computing-on-intel-amd-nvidia-cpus/"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arstechnica.com/security/2025/10/new-physical-attacks-are-quickly-diluting-secure-enclave-defenses-from-nvidia-amd-and-intel/"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.intel.com/content/www/us/en/security-center/announcement/intel-security-announcement-2025-10-28-001.html"
+    }
+  ]
 }

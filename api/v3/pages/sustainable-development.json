@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "AI should contribute to the United Nations Sustainable Development Goals by addressing global challenges including climate change, resource depletion, biodiversity loss, and environmental degradation whilst ensuring development meets present needs without compromising future generations' ability to meet their own needs. Grounded in the Brundtland Commission (1987) definition and operationalised through the 17 SDGs adopted in 2015, it encompasses economic, social, and environmental pillars requiring coordinated policy, governance, and technological action.",
+  "definition": "Sustainable development is a model of social and economic progress that seeks to meet present human needs without compromising the ability of future generations to meet their own. It joins economic, social and environmental objectives, was defined by the 1987 Brundtland Commission, and is now operationalised through the United Nations 2030 Agenda and its 17 Sustainable Development Goals, as well as national policy, corporate reporting and, increasingly, the governance of artificial intelligence.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:sc-governance-and-safety",
@@ -239,8 +239,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",
@@ -412,5 +412,67 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://leap.unep.org/en/knowledge/glossary/sustainable-development"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.un.org/en/observances/earth-day/background"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://unstats.un.org/sdgs/report/2025/The-Sustainable-Development-Goals-Report-2025.pdf"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://financing.desa.un.org/ffd4"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.europarl.europa.eu/legislative-train/package-simplification-business/file-first-omnibus-package-on-sustainability-proposal-amending-csrd-and-csddd"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601560"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://legalinstruments.oecd.org/en/instruments/oecd-legal-0449"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.oecd.org/en/about/news/press-releases/2024/05/oecd-updates-ai-principles-to-stay-abreast-of-rapid-technological-developments.html"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://one.oecd.org/document/C/MIN(2024)17/en"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.iea.org/reports/energy-and-ai/executive-summary"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://pubs.acs.org/doi/10.1021/acssuschemeng.3c05445"
+    }
+  ]
 }

@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Semantic Mapping
 resource: urn:ngm:class:semantic-mapping
-domain: ai
+domain: artificial-intelligence
 description: Semantic mapping is the process of establishing correspondences between concepts, terms, or schema elements across different knowledge representations so that their meanings align. It links source vocabularies to target ontologies, enabling data expressed under one model to be interpreted consistently under another. Semantic mapping underpins interoperability across heterogeneous knowledge graphs,
 maturity: established
 quality: 0.62
@@ -23,7 +23,7 @@ bridgesTo:
   - urn:ngm:class:data-integration
 uses:
   - urn:ngm:class:semantic-web
-  - urn:ngm:class:vector-embedding
+  - urn:ngm:class:embedding
 supports:
   - urn:ngm:class:linked-data
 partOf:

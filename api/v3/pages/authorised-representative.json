@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A natural or legal person located or established in the EU who has received and accepted a written mandate from a non-EU provider of an AI system or general-purpose AI model to perform regulatory tasks on its behalf, including maintaining technical documentation, cooperating with market surveillance authorities, and serving as the primary EU contact point under the EU AI Act.",
+  "definition": "An authorised representative, under the EU Artificial Intelligence Act, is a natural or legal person established in the European Union who has received and accepted a written mandate from a provider of an AI system or general-purpose AI model to carry out, on the provider's behalf, obligations and procedures set by the Regulation. The role gives regulators an EU-based contact for providers established in third countries.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:sc-governance-and-safety",
@@ -189,8 +189,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",
@@ -357,5 +357,42 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1910754"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_1024"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/j.clsr.2021.105567"
+    }
+  ]
 }

@@ -189,16 +189,16 @@
         "label": "CRDT"
       },
       {
+        "id": "urn:ngm:class:identity-provider",
+        "label": "Identity Provider"
+      },
+      {
         "id": "urn:ngm:class:operational-transformation",
         "label": "Operational Transformation"
       },
       {
         "id": "urn:ngm:class:web-gl",
         "label": "WebGL"
-      },
-      {
-        "id": "urn:ngm:class:web-socket",
-        "label": "WebSocket"
       }
     ],
     "enables": [
@@ -297,6 +297,10 @@
       {
         "id": "urn:ngm:class:web-rtc",
         "label": "WebRTC"
+      },
+      {
+        "id": "urn:ngm:class:apache-kafka",
+        "label": "Apache Kafka"
       }
     ],
     "contrastsWith": [
@@ -339,7 +343,7 @@
         "label": "Federated Learning"
       },
       {
-        "id": "urn:ngm:class:multi-agent-systems",
+        "id": "urn:ngm:class:multi-agent-system",
         "label": "Multi-Agent Systems"
       },
       {
@@ -351,8 +355,8 @@
         "label": "Decentralised Autonomous Organisation"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:spatial-computing",
@@ -467,6 +471,12 @@
       {
         "id": "urn:ngm:class:iso-iec",
         "label": "ISO/IEC"
+      }
+    ],
+    "partOf": [
+      {
+        "id": "urn:ngm:class:event-driven-architecture",
+        "label": "Event Driven Architecture"
       }
     ],
     "relatedTo": [

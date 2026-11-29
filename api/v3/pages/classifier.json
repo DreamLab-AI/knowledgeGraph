@@ -103,16 +103,24 @@
         "label": "AI Model Architecture"
       },
       {
+        "id": "urn:ngm:class:checkpoints",
+        "label": "Checkpoints"
+      },
+      {
+        "id": "urn:ngm:class:evaluation-metric",
+        "label": "Evaluation Metric"
+      },
+      {
         "id": "urn:ngm:class:loss-function",
         "label": "Loss Function"
       },
       {
-        "id": "urn:ngm:class:model-checkpoint",
-        "label": "Model Checkpoint"
-      },
-      {
         "id": "urn:ngm:class:model-weights",
         "label": "Model Weights"
+      },
+      {
+        "id": "urn:ngm:class:tokeniser",
+        "label": "Tokeniser"
       },
       {
         "id": "urn:ngm:class:autoencoder",
@@ -121,14 +129,6 @@
       {
         "id": "urn:ngm:class:convolutional-neural-network",
         "label": "Convolutional Neural Network"
-      },
-      {
-        "id": "urn:ngm:class:diffusion-model",
-        "label": "Diffusion Model"
-      },
-      {
-        "id": "urn:ngm:class:encoder-decoder",
-        "label": "Encoder-Decoder"
       }
     ],
     "requires": [
@@ -161,8 +161,8 @@
         "label": "Computational Infrastructure"
       },
       {
-        "id": "urn:ngm:class:optimisation-algorithm",
-        "label": "Optimisation Algorithm"
+        "id": "urn:ngm:class:neural-network-architecture",
+        "label": "Neural Network Architecture"
       }
     ],
     "enables": [
@@ -175,10 +175,6 @@
         "label": "AI Agent"
       },
       {
-        "id": "urn:ngm:class:ai-inference",
-        "label": "AI Inference"
-      },
-      {
         "id": "urn:ngm:class:computer-vision",
         "label": "Computer Vision"
       },
@@ -189,6 +185,10 @@
       {
         "id": "urn:ngm:class:in-context-learning",
         "label": "In-Context Learning"
+      },
+      {
+        "id": "urn:ngm:class:inference",
+        "label": "Inference"
       },
       {
         "id": "urn:ngm:class:natural-language-processing",
@@ -213,6 +213,10 @@
         "label": "Neural Network"
       },
       {
+        "id": "urn:ngm:class:backpropagation",
+        "label": "Backpropagation"
+      },
+      {
         "id": "urn:ngm:class:latent-space",
         "label": "Latent Space"
       },
@@ -227,10 +231,6 @@
       {
         "id": "urn:ngm:class:feature-engineering",
         "label": "Feature Engineering"
-      },
-      {
-        "id": "urn:ngm:class:active-learning",
-        "label": "Active Learning"
       }
     ],
     "implements": [
@@ -247,6 +247,10 @@
         "label": "Self-Supervised Learning"
       },
       {
+        "id": "urn:ngm:class:unsupervised-learning",
+        "label": "Unsupervised Learning"
+      },
+      {
         "id": "urn:ngm:class:active-learning",
         "label": "Active Learning"
       },
@@ -261,10 +265,6 @@
       {
         "id": "urn:ngm:class:bayesian-inference",
         "label": "Bayesian Inference"
-      },
-      {
-        "id": "urn:ngm:class:continual-learning",
-        "label": "Continual Learning"
       }
     ],
     "contrastsWith": [
@@ -311,20 +311,20 @@
         "label": "Model Deployment"
       },
       {
+        "id": "urn:ngm:class:artificial-intelligence",
+        "label": "Artificial Intelligence"
+      },
+      {
+        "id": "urn:ngm:class:c2-pa",
+        "label": "C2PA"
+      },
+      {
         "id": "urn:ngm:class:content-creation",
         "label": "Content Creation"
       },
       {
-        "id": "urn:ngm:class:synthetic-data",
-        "label": "Synthetic Data"
-      },
-      {
-        "id": "urn:ngm:class:association-rule-learning",
-        "label": "Association Rule Learning"
-      },
-      {
-        "id": "urn:ngm:class:data-governance",
-        "label": "Data Governance"
+        "id": "urn:ngm:class:copyright",
+        "label": "Copyright"
       }
     ],
     "uses": [
@@ -371,12 +371,12 @@
         "label": "Knowledge Distillation"
       },
       {
-        "id": "urn:ngm:class:neural-network-quantisation",
-        "label": "Model Quantisation"
-      },
-      {
         "id": "urn:ngm:class:prompt-engineering",
         "label": "Prompt Engineering"
+      },
+      {
+        "id": "urn:ngm:class:quantisation",
+        "label": "Quantisation"
       },
       {
         "id": "urn:ngm:class:retrieval-augmented-generation",
@@ -401,8 +401,8 @@
         "label": "EU AI Act"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -429,12 +429,12 @@
         "label": "AI Chips"
       },
       {
-        "id": "urn:ngm:class:ai-model-card",
-        "label": "Model Card"
+        "id": "urn:ngm:class:ai-development",
+        "label": "AI Development"
       },
       {
-        "id": "urn:ngm:class:ai-model-development",
-        "label": "AI Model Development"
+        "id": "urn:ngm:class:ai-model-card",
+        "label": "Model Card"
       },
       {
         "id": "urn:ngm:class:ai-safety",
@@ -480,6 +480,10 @@
     {
       "slug": "deep-generative-model",
       "label": "Deep Generative Model"
+    },
+    {
+      "slug": "logistic-regression",
+      "label": "Logistic Regression"
     }
   ],
   "reviewBinding": {

@@ -18,8 +18,8 @@
   "definition": "A network switch is a hardware device that connects devices within a local area network and forwards data frames between them based on MAC addresses at the data link layer. By learning which addresses sit on which ports, it forwards traffic only to its destination, improving efficiency over shared media. Switches are foundational building blocks of wired networks in offices, campuses and data centres.",
   "subClassOf": [
     {
-      "id": "urn:ngm:class:networking-infrastructure",
-      "label": "Networking Infrastructure"
+      "id": "urn:ngm:class:network-infrastructure",
+      "label": "Network Infrastructure"
     }
   ],
   "entityType": "Class",
@@ -77,15 +77,15 @@
         "label": "Network Topology"
       },
       {
-        "id": "urn:ngm:class:low-latency-networking",
-        "label": "Low-Latency Networking"
+        "id": "urn:ngm:class:low-latency-network",
+        "label": "Low-Latency Network"
       }
     ],
     "standardizedBy": [],
     "partOf": [
       {
-        "id": "urn:ngm:class:networking-infrastructure",
-        "label": "Networking Infrastructure"
+        "id": "urn:ngm:class:network-infrastructure",
+        "label": "Network Infrastructure"
       },
       {
         "id": "urn:ngm:class:data-centre",
@@ -137,8 +137,8 @@
         "label": "Content Delivery Network"
       },
       {
-        "id": "urn:ngm:class:domain-name-system",
-        "label": "Domain Name System"
+        "id": "urn:ngm:class:dns",
+        "label": "DNS"
       },
       {
         "id": "urn:ngm:class:edge-computing",
@@ -149,26 +149,34 @@
         "label": "Load Balancer"
       },
       {
+        "id": "urn:ngm:class:network-component",
+        "label": "Network Component"
+      },
+      {
         "id": "urn:ngm:class:network-function-virtualization",
         "label": "Network Function Virtualisation"
       },
       {
+        "id": "urn:ngm:class:network-protocol",
+        "label": "Network Protocol"
+      },
+      {
         "id": "urn:ngm:class:software-defined-networking",
         "label": "Software-Defined Networking"
-      },
-      {
-        "id": "urn:ngm:class:communication-protocol",
-        "label": "Communication Protocol"
-      },
-      {
-        "id": "urn:ngm:class:distributed-system",
-        "label": "Distributed System"
       }
     ],
     "requires": [
       {
+        "id": "urn:ngm:class:identity-and-access-management",
+        "label": "Identity and Access Management"
+      },
+      {
         "id": "urn:ngm:class:network-security",
         "label": "Network Security"
+      },
+      {
+        "id": "urn:ngm:class:physical-layer",
+        "label": "Physical Layer"
       },
       {
         "id": "urn:ngm:class:quality-of-service",
@@ -189,14 +197,6 @@
       {
         "id": "urn:ngm:class:operating-system",
         "label": "Operating System"
-      },
-      {
-        "id": "urn:ngm:class:computational-infrastructure",
-        "label": "Computational Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:neural-network",
-        "label": "Neural Network"
       }
     ],
     "enables": [
@@ -205,12 +205,16 @@
         "label": "Cloud Computing"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:federated-learning",
         "label": "Federated Learning"
+      },
+      {
+        "id": "urn:ngm:class:internet-of-things",
+        "label": "Internet of Things"
       },
       {
         "id": "urn:ngm:class:metaverse-infrastructure",
@@ -227,10 +231,6 @@
       {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
-      },
-      {
-        "id": "urn:ngm:class:distributed-collaboration",
-        "label": "Distributed Collaboration"
       }
     ],
     "dependsOn": [
@@ -249,12 +249,24 @@
       {
         "id": "urn:ngm:class:optical-fibre",
         "label": "Optical Fibre"
+      },
+      {
+        "id": "urn:ngm:class:power-infrastructure",
+        "label": "Power Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:telecommunications-infrastructure",
+        "label": "Telecommunications Infrastructure"
       }
     ],
     "contrastsWith": [
       {
         "id": "urn:ngm:class:compute-infrastructure",
         "label": "Compute Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:overlay-network",
+        "label": "Overlay Network"
       },
       {
         "id": "urn:ngm:class:storage-infrastructure",
@@ -267,12 +279,16 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:ai-inference-infrastructure",
-        "label": "AI Inference Infrastructure"
+        "id": "urn:ngm:class:blockchain-network",
+        "label": "Blockchain Network"
       },
       {
         "id": "urn:ngm:class:decentralised-network",
         "label": "Decentralised Network"
+      },
+      {
+        "id": "urn:ngm:class:federated-learning",
+        "label": "Federated Learning"
       },
       {
         "id": "urn:ngm:class:inference-infrastructure",
@@ -293,13 +309,19 @@
       {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
-      },
+      }
+    ],
+    "uses": [
       {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
+      {
+        "id": "urn:ngm:class:ai-infrastructure",
+        "label": "AI Infrastructure"
+      },
       {
         "id": "urn:ngm:class:autonomous-system",
         "label": "Autonomous Systems"
@@ -332,7 +354,7 @@
       },
       {
         "id": "urn:ngm:class:ieee-802-x",
-        "label": "IEEE 802"
+        "label": "IEEE 802 Standards"
       },
       {
         "id": "urn:ngm:class:ietf",
@@ -343,8 +365,14 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
+      }
+    ],
+    "partOf": [
+      {
+        "id": "urn:ngm:class:digital-infrastructure",
+        "label": "Digital Infrastructure"
       }
     ],
     "relatedTo": [
@@ -353,8 +381,16 @@
         "label": "5G Networks"
       },
       {
+        "id": "urn:ngm:class:cybersecurity",
+        "label": "Cybersecurity"
+      },
+      {
         "id": "urn:ngm:class:network-topology",
         "label": "Network Topology"
+      },
+      {
+        "id": "urn:ngm:class:quality-of-service",
+        "label": "Quality Of Service"
       },
       {
         "id": "urn:ngm:class:cloud-infrastructure",
@@ -371,19 +407,16 @@
       {
         "id": "urn:ngm:class:devops",
         "label": "DevOps"
-      },
-      {
-        "id": "urn:ngm:class:edge-computing",
-        "label": "Edge Computing"
-      },
-      {
-        "id": "urn:ngm:class:microservices",
-        "label": "Microservices"
       }
     ]
   },
   "wikilinks": [],
-  "backlinks": [],
+  "backlinks": [
+    {
+      "slug": "high-speed-interconnect",
+      "label": "High-Speed Interconnect"
+    }
+  ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,

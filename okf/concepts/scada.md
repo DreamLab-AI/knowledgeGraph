@@ -11,7 +11,7 @@ is-a:
   - urn:ngm:class:industrial-automation
 hasPart:
   - urn:ngm:class:real-time-monitoring
-  - urn:ngm:class:data-serialization
+  - urn:ngm:class:serialisation
   - urn:ngm:class:sensor
   - urn:ngm:class:actuator
 requires:
@@ -27,9 +27,8 @@ supports:
   - urn:ngm:class:manufacturing-automation
   - urn:ngm:class:energy-management
 standardizedBy:
-  - urn:ngm:class:standards-organization
+  - urn:ngm:class:standards-body
 relatedTo:
-  - urn:ngm:class:industrial-automation
   - urn:ngm:class:control-system
   - urn:ngm:class:process-control
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}

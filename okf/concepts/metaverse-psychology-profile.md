@@ -22,15 +22,12 @@ requires:
   - urn:ngm:class:analytics-engine
   - urn:ngm:class:consent-management
   - urn:ngm:class:privacy-framework
-  - urn:ngm:class:consent-management
-  - urn:ngm:class:analytics-engine
 enables:
   - urn:ngm:class:content-delivery
   - urn:ngm:class:mental-health-monitoring
   - urn:ngm:class:personalized-virtual-experiences
   - urn:ngm:class:psychological-research
   - urn:ngm:class:social-compatibility-matching
-  - urn:ngm:class:content-delivery
 dependsOn:
   - urn:ngm:class:virtual-interaction-logging
   - urn:ngm:class:sentiment-analysis

@@ -36,7 +36,6 @@ uses:
   - urn:ngm:class:open-xr
   - urn:ngm:class:universal-scene-description
   - urn:ngm:class:web-xr
-  - urn:ngm:class:gl-tf
 supports:
   - urn:ngm:class:spatial-computing
   - urn:ngm:class:extended-reality
@@ -46,8 +45,7 @@ standardizedBy:
   - urn:ngm:class:iso
   - urn:ngm:class:ieee
 partOf:
-  - urn:ngm:class:open-standards
-  - urn:ngm:class:open-standards
+  - urn:ngm:class:open-standard
 relatedTo:
   - urn:ngm:class:technical-standard
   - urn:ngm:class:web-standard

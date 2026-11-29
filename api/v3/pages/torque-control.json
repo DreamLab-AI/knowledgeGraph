@@ -243,9 +243,9 @@
       "slug": "cybernetics"
     },
     {
-      "id": "urn:ngm:class:dynamical-systems-theory",
-      "label": "Dynamical Systems Theory",
-      "slug": "dynamical-systems-theory"
+      "id": "urn:ngm:class:dynamical-systems",
+      "label": "Dynamical Systems",
+      "slug": "dynamical-systems"
     },
     {
       "id": "urn:ngm:class:infra-computing-and-cloud",
@@ -288,9 +288,9 @@
       "slug": "infrastructure"
     },
     {
-      "id": "urn:ngm:class:mathematical-physics",
-      "label": "Mathematical Physics",
-      "slug": "mathematical-physics"
+      "id": "urn:ngm:class:mathematical-model",
+      "label": "Mathematical Model",
+      "slug": "mathematical-model"
     },
     {
       "id": "urn:ngm:class:mathematical-science",
@@ -326,6 +326,11 @@
       "id": "urn:ngm:class:machine-learning",
       "label": "Machine Learning",
       "slug": "machine-learning"
+    },
+    {
+      "id": "urn:ngm:class:model",
+      "label": "Model",
+      "slug": "model"
     },
     {
       "id": "urn:ngm:class:robo-robot-type",
@@ -422,16 +427,16 @@
         "label": "Collaborative Robotics"
       },
       {
+        "id": "urn:ngm:class:manipulation",
+        "label": "Manipulation"
+      },
+      {
         "id": "urn:ngm:class:pick-and-place",
         "label": "Pick and Place Automation"
       },
       {
         "id": "urn:ngm:class:precision-manufacturing",
         "label": "Precision Manufacturing"
-      },
-      {
-        "id": "urn:ngm:class:robot-manipulation",
-        "label": "Robot Manipulation"
       },
       {
         "id": "urn:ngm:class:semiconductor-lithography",
@@ -612,8 +617,8 @@
         "label": "IEC 61131-3"
       },
       {
-        "id": "urn:ngm:class:plcopen",
-        "label": "PLCopen"
+        "id": "urn:ngm:class:linear-encoder",
+        "label": "Linear Encoder"
       }
     ],
     "supports": [
@@ -630,10 +635,6 @@
         "label": "Delta Robot"
       },
       {
-        "id": "urn:ngm:class:delta-robots",
-        "label": "Delta Robots"
-      },
-      {
         "id": "urn:ngm:class:gantry-systems",
         "label": "Gantry Systems"
       },
@@ -646,8 +647,12 @@
         "label": "SCARA Robot"
       },
       {
-        "id": "urn:ngm:class:scara-robots",
-        "label": "SCARA Robots"
+        "id": "urn:ngm:class:aerospace-engineering",
+        "label": "Aerospace Engineering"
+      },
+      {
+        "id": "urn:ngm:class:autonomous-vehicle",
+        "label": "Autonomous Vehicle"
       }
     ],
     "standardizedBy": [

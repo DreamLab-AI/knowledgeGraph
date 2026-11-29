@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Blockchain-powered systems enabling rapid, precise product recall execution through immutable supply chain traceability, reducing recall scope by 70\u201385% whilst accelerating contamination source identification from days to seconds. Deployed at scale by Walmart (6 days to 2.2 seconds mango tracing), MediLedger, and automotive consortia for food safety, pharmaceuticals, and vehicle component recalls.",
+  "definition": "Product recall management is the set of processes, records and legal duties by which a manufacturer, importer or retailer identifies an unsafe or defective product, locates every affected unit, notifies regulators and consumers, and retrieves, repairs or destroys the goods. Its effectiveness depends on how precisely lot, batch or serial identity can be traced through the supply chain, which is why traceability standards and, experimentally, shared ledgers feature in it.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:network-component",
@@ -158,6 +158,10 @@
     ],
     "requires": [
       {
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
+      },
+      {
         "id": "urn:ngm:class:cryptographic-hash-function",
         "label": "Cryptographic Hash Function"
       },
@@ -166,28 +170,24 @@
         "label": "Distributed Consensus"
       },
       {
+        "id": "urn:ngm:class:immutability",
+        "label": "Immutability"
+      },
+      {
+        "id": "urn:ngm:class:network-node",
+        "label": "Network Node"
+      },
+      {
+        "id": "urn:ngm:class:node",
+        "label": "Node"
+      },
+      {
         "id": "urn:ngm:class:peer-to-peer-network",
         "label": "Peer-to-Peer Network"
       },
       {
         "id": "urn:ngm:class:hyperparameter-tuning",
         "label": "Hyperparameter Tuning"
-      },
-      {
-        "id": "urn:ngm:class:training-data",
-        "label": "Training Data"
-      },
-      {
-        "id": "urn:ngm:class:communication-protocol",
-        "label": "Communication Protocol"
-      },
-      {
-        "id": "urn:ngm:class:identity-and-access-management",
-        "label": "Identity and Access Management"
-      },
-      {
-        "id": "urn:ngm:class:network-infrastructure",
-        "label": "Network Infrastructure"
       }
     ],
     "enables": [
@@ -216,12 +216,12 @@
         "label": "Internet of Things"
       },
       {
-        "id": "urn:ngm:class:cryptocurrency",
-        "label": "Cryptocurrency"
+        "id": "urn:ngm:class:blockchain-provenance",
+        "label": "Blockchain Provenance"
       },
       {
-        "id": "urn:ngm:class:decentralised-finance",
-        "label": "Decentralised Finance"
+        "id": "urn:ngm:class:cryptocurrency",
+        "label": "Cryptocurrency"
       }
     ],
     "dependsOn": [
@@ -260,11 +260,19 @@
         "label": "Recurrent Neural Network"
       },
       {
-        "id": "urn:ngm:class:transformers",
-        "label": "Transformers"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       }
     ],
     "contrastsWith": [
+      {
+        "id": "urn:ngm:class:centralised-database",
+        "label": "Centralised Database"
+      },
+      {
+        "id": "urn:ngm:class:traditional-financial-system",
+        "label": "Traditional Financial System"
+      },
       {
         "id": "urn:ngm:class:symbolic-ai",
         "label": "Symbolic AI"
@@ -284,32 +292,32 @@
         "label": "Network Infrastructure"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:ai-energy-optimisation",
         "label": "AI Energy Optimisation"
       },
       {
+        "id": "urn:ngm:class:digital-identity",
+        "label": "Digital Identity"
+      },
+      {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
       },
       {
+        "id": "urn:ngm:class:federated-learning",
+        "label": "Federated Learning"
+      },
+      {
+        "id": "urn:ngm:class:supply-chain-management",
+        "label": "Supply Chain Management"
+      },
+      {
         "id": "urn:ngm:class:telecollaboration",
         "label": "Telecollaboration"
-      },
-      {
-        "id": "urn:ngm:class:distributed-training",
-        "label": "Distributed Training"
-      },
-      {
-        "id": "urn:ngm:class:hardware-accelerator",
-        "label": "Hardware Accelerator"
-      },
-      {
-        "id": "urn:ngm:class:ai-assisted-collaboration",
-        "label": "AI-Assisted Collaboration"
       }
     ],
     "uses": [
@@ -322,28 +330,28 @@
         "label": "Network Protocol"
       },
       {
-        "id": "urn:ngm:class:decentralised-identifier",
-        "label": "Decentralised Identifier"
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
       },
       {
-        "id": "urn:ngm:class:loss-function",
-        "label": "Loss Function"
+        "id": "urn:ngm:class:cryptographic-hash",
+        "label": "Cryptographic Hash"
       },
       {
-        "id": "urn:ngm:class:model-weights",
-        "label": "Model Weights"
+        "id": "urn:ngm:class:digital-signature",
+        "label": "Digital Signature"
       },
       {
-        "id": "urn:ngm:class:conflict-free-replicated-data-type",
-        "label": "Conflict-Free Replicated Data Type"
+        "id": "urn:ngm:class:merkle-tree",
+        "label": "Merkle Tree"
       },
       {
-        "id": "urn:ngm:class:end-to-end-encryption",
-        "label": "End-to-End Encryption"
+        "id": "urn:ngm:class:peer-to-peer-network",
+        "label": "Peer-to-Peer Network"
       },
       {
-        "id": "urn:ngm:class:operational-transformation",
-        "label": "Operational Transformation"
+        "id": "urn:ngm:class:public-key-cryptography",
+        "label": "Public Key Cryptography"
       }
     ],
     "supports": [
@@ -362,6 +370,12 @@
       {
         "id": "urn:ngm:class:project-management",
         "label": "Project Management"
+      }
+    ],
+    "standardizedBy": [
+      {
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
       }
     ],
     "partOf": [
@@ -536,5 +550,92 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.nhtsa.gov/recalls"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2023/988/oj/eng"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.nhtsa.gov/vehicle-safety/takata-recall-spotlight"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.cpsc.gov/Recalls/2016/Samsung-Recalls-Galaxy-Note7-Smartphones"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://www.gs1.org/standards/traceability"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://ref.gs1.org/standards/epcis/"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/81227.html"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.fda.gov/food/food-safety-modernization-act-fsma/fsma-final-rule-requirements-additional-traceability-records-certain-foods"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.federalregister.gov/documents/full_text/html/2025/08/07/2025-14967.html"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.fda.gov/media/192696/download"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.fda.gov/drugs/drug-supply-chain-security-act-dscsa/exemptions-under-drug-supply-chain-security-act"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.fda.gov/media/194424/download"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://eur-lex.europa.eu/legal-content/EN/LSU/?uri=CELEX:32023R0988"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/publications/eu-regulation-2023988-on-general-product-safety/eu-regulation-on-general-product-safety-2023988"
+    },
+    {
+      "id": "15",
+      "rel": "standard",
+      "resource": "https://knowledge.bsigroup.com/products/product-recall-and-other-corrective-actions-code-of-practice"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.lfdecentralizedtrust.org/case-studies/walmart-case-study"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.maersk.com/news/articles/2022/11/29/maersk-and-ibm-to-discontinue-tradelens"
+    }
+  ]
 }

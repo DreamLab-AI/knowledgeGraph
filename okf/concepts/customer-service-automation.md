@@ -4,7 +4,7 @@ type: Class
 title: Customer Service Automation
 resource: urn:ngm:class:customer-service-automation
 domain: artificial-intelligence
-description: Customer Service Automation (CSA) is the systematic application of artificial intelligence, rule-based logic, and workflow orchestration to resolve customer enquiries, execute transactions, and manage service interactions without requiring continuous human agent involvement. It integrates conversational AI, intent classification, sentiment analysis, and retrieval-augmented generation with CRM plat
+description: Customer service automation is the use of software, increasingly generative AI, to answer customer enquiries and carry out service transactions without a human agent handling each contact. It combines language understanding, dialogue control, knowledge retrieval and links to back-end systems such as billing and order management, with escalation to people when a case is complex, sensitive or contes
 maturity: established
 quality: 0.9
 is-a:
@@ -50,7 +50,6 @@ implements:
 contrastsWith:
   - urn:ngm:class:automation
   - urn:ngm:class:human-agent-assistance
-  - urn:ngm:class:automation
   - urn:ngm:class:static-faq-system
 bridgesTo:
   - urn:ngm:class:business-process-automation
@@ -65,14 +64,14 @@ uses:
   - urn:ngm:class:transformer-architecture
   - urn:ngm:class:agentic-rag
   - urn:ngm:class:active-learning
-  - urn:ngm:class:speech-recognition
+  - urn:ngm:class:automatic-speech-recognition
   - urn:ngm:class:text-to-speech
   - urn:ngm:class:machine-learning
   - urn:ngm:class:reinforcement-learning
   - urn:ngm:class:information-retrieval
 supports:
   - urn:ngm:class:robotic-process-automation
-  - urn:ngm:class:customer-relationship-management
+  - urn:ngm:class:crm
   - urn:ngm:class:omnichannel
   - urn:ngm:class:active-learning
 standardizedBy:
@@ -83,16 +82,15 @@ standardizedBy:
 relatedTo:
   - urn:ngm:class:robotic-process-automation
   - urn:ngm:class:workflow-automation
-  - urn:ngm:class:ai-agent
   - urn:ngm:class:customer-support-automation
   - urn:ngm:class:multi-turn-dialogue
   - urn:ngm:class:reinforcement-learning
   - urn:ngm:class:dialogue-state-tracking
   - urn:ngm:class:natural-language-generation
   - urn:ngm:class:multimodal-ai-architecture-ai
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:30:00Z"}
 ---
 
 # Customer Service Automation
 
-Customer Service Automation (CSA) is the systematic application of artificial intelligence, rule-based logic, and workflow orchestration to resolve customer enquiries, execute transactions, and manage service interactions without requiring continuous human agent involvement. It integrates conversational AI, intent classification, sentiment analysis, and retrieval-augmented generation with CRM platforms, ticketing systems, and enterprise knowledge bases to deliver contextually accurate, personalised responses at scale. Modern CSA pipelines increasingly use large language models as the generation backbone, enabling coherent multi-turn dialogue capable of handling nuanced, composite, or cross-channel queries. Effectiveness is measured by containment rate, first-contact resolution, and customer satisfaction metrics, with human-in-the-loop escalation pathways ensuring quality and regulatory compliance.
+Customer service automation is the use of software, increasingly generative AI, to answer customer enquiries and carry out service transactions without a human agent handling each contact. It combines language understanding, dialogue control, knowledge retrieval and links to back-end systems such as billing and order management, with escalation to people when a case is complex, sensitive or contested. Its success is judged by resolution, customer satisfaction and cost, and it is constrained by consumer, data-protection and AI regulation.

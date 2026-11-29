@@ -150,8 +150,8 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:environmental-mapping",
-        "label": "Environmental Mapping"
+        "id": "urn:ngm:class:environment-mapping",
+        "label": "Environment Mapping"
       },
       {
         "id": "urn:ngm:class:point-cloud-generation",
@@ -232,7 +232,7 @@
         "label": "Change Detection"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       }
     ],

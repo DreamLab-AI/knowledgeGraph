@@ -14,11 +14,11 @@ requires:
   - urn:ngm:class:solid
 enables:
   - urn:ngm:class:self-sovereign-identity
-  - urn:ngm:class:decentralized-identity-did
+  - urn:ngm:class:decentralised-identity
 relatedTo:
   - urn:ngm:class:verifiable-credentials
   - urn:ngm:class:solid-pod
-  - urn:ngm:class:w3-c-did-core
+  - urn:ngm:class:w3-c-did
   - urn:ngm:class:personal-data-store
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---

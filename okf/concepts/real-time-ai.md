@@ -3,12 +3,12 @@ okf_version: "0.2"
 type: Class
 title: Real-Time AI
 resource: urn:ngm:class:real-time-ai
-domain: ai
+domain: artificial-intelligence
 description: Real-Time AI refers to the application of artificial intelligence inference within strict latency bounds — typically sub-second to sub-millisecond — required for time-sensitive tasks such as autonomous driving, robotics control, live speech processing, financial trading, and augmented reality. It integrates specialised hardware (NPUs, GPUs, FPGAs), optimised model representations (quantisation, pr
 maturity: established
 quality: 0.8
 is-a:
-  - urn:ngm:class:real-time-computation
+  - urn:ngm:class:real-time-computing
 enables:
   - urn:ngm:class:real-time-inference-at-edge
   - urn:ngm:class:real-time-monitoring
@@ -17,7 +17,7 @@ uses:
   - urn:ngm:class:hardware-acceleration
   - urn:ngm:class:edge-computing
   - urn:ngm:class:inference-engine
-  - urn:ngm:class:npu
+  - urn:ngm:class:neural-processing-unit
 relatedTo:
   - urn:ngm:class:latency
   - urn:ngm:class:real-time-processing

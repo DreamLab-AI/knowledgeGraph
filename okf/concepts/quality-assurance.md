@@ -37,8 +37,7 @@ supports:
   - urn:ngm:class:mlops
   - urn:ngm:class:devops
   - urn:ngm:class:ai-safety
-  - urn:ngm:class:ai-fairness
-  - urn:ngm:class:ai-fairness
+  - urn:ngm:class:fairness
 standardizedBy:
   - urn:ngm:class:iso-iec-25010
   - urn:ngm:class:iso-iec-42001

@@ -15,7 +15,7 @@
     "state": "pending",
     "keys": []
   },
-  "definition": "Intellectual property rights are the legally recognised exclusive entitlements granted to creators and owners over the products of human intellect, such as inventions, literary and artistic works, designs, symbols and names. They include patents, copyright, trademarks and trade secrets, each conferring time-bounded or perpetual control over use, reproduction and commercial exploitation. In blockchain contexts these rights are increasingly represented, transferred and enforced through tokenisation and on-chain licensing.",
+  "definition": "An Intellectual Property Rights Framework is the structured system of legal doctrines, statutes, treaties, and enforcement mechanisms that grant creators and innovators exclusive, time-limited rights over their intangible works \u2014 encompassing copyright, patent, trade mark, and trade secret regimes. The framework defines conditions of ownership, permissible use, licensing, and transfer of rights, balancing the incentive to create against the public interest in open knowledge. In the context of AI, spatial computing, and distributed digital environments, the framework is under active re-negotiation as autonomous generation, data-intensive training, and cross-jurisdictional virtual economies challenge foundational assumptions about authorship and originality.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:governance",
@@ -26,7 +26,28 @@
   "qualityScore": 0.62,
   "maturity": "mature",
   "relationships": {
-    "hasPart": [],
+    "hasPart": [
+      {
+        "id": "urn:ngm:class:copyright",
+        "label": "Copyright"
+      },
+      {
+        "id": "urn:ngm:class:patent",
+        "label": "Patent Law"
+      },
+      {
+        "id": "urn:ngm:class:licensing",
+        "label": "Licensing"
+      },
+      {
+        "id": "urn:ngm:class:trade-mark",
+        "label": "Trade Mark"
+      },
+      {
+        "id": "urn:ngm:class:trade-secret",
+        "label": "Trade Secret"
+      }
+    ],
     "requires": [
       {
         "id": "urn:ngm:class:licensing",
@@ -35,6 +56,14 @@
       {
         "id": "urn:ngm:class:regulation",
         "label": "Regulation"
+      },
+      {
+        "id": "urn:ngm:class:legal-compliance",
+        "label": "Legal Compliance"
+      },
+      {
+        "id": "urn:ngm:class:digital-rights-management",
+        "label": "Digital Rights Management"
       }
     ],
     "enables": [
@@ -45,6 +74,18 @@
       {
         "id": "urn:ngm:class:tokenization",
         "label": "Tokenization"
+      },
+      {
+        "id": "urn:ngm:class:open-source-licensing",
+        "label": "Open-Source Licensing"
+      },
+      {
+        "id": "urn:ngm:class:technology-transfer",
+        "label": "Technology Transfer"
+      },
+      {
+        "id": "urn:ngm:class:creative-commons",
+        "label": "Creative Commons"
       }
     ],
     "dependsOn": [
@@ -66,12 +107,36 @@
       {
         "id": "urn:ngm:class:creative-commons",
         "label": "Creative Commons"
+      },
+      {
+        "id": "urn:ngm:class:generative-ai",
+        "label": "Generative AI"
+      },
+      {
+        "id": "urn:ngm:class:open-data",
+        "label": "Open Data"
       }
     ],
     "bridgesTo": [
       {
         "id": "urn:ngm:class:smart-contract",
         "label": "Smart Contract"
+      },
+      {
+        "id": "urn:ngm:class:ai-governance",
+        "label": "AI Governance"
+      },
+      {
+        "id": "urn:ngm:class:decentralised-autonomous-organisation",
+        "label": "Decentralised Autonomous Organisation"
+      },
+      {
+        "id": "urn:ngm:class:nft",
+        "label": "NFT"
+      },
+      {
+        "id": "urn:ngm:class:data-governance",
+        "label": "Data Governance"
       }
     ],
     "uses": [
@@ -90,28 +155,74 @@
         "label": "Tokenization"
       },
       {
-        "id": "urn:ngm:class:non-fungible-token",
-        "label": "Non-Fungible Token"
+        "id": "urn:ngm:class:nft",
+        "label": "NFT"
       },
       {
         "id": "urn:ngm:class:digital-rights-management",
         "label": "Digital Rights Management"
+      },
+      {
+        "id": "urn:ngm:class:digital-rights",
+        "label": "Digital Rights"
+      },
+      {
+        "id": "urn:ngm:class:content-monetisation",
+        "label": "Content Monetisation"
+      },
+      {
+        "id": "urn:ngm:class:innovation-ecosystems",
+        "label": "Innovation Ecosystems"
       }
     ],
-    "standardizedBy": [],
-    "partOf": [],
+    "standardizedBy": [
+      {
+        "id": "urn:ngm:class:world-intellectual-property-organization",
+        "label": "World Intellectual Property Organization"
+      },
+      {
+        "id": "urn:ngm:class:trips-agreement",
+        "label": "TRIPS Agreement"
+      }
+    ],
+    "partOf": [
+      {
+        "id": "urn:ngm:class:legal-framework",
+        "label": "Legal Framework"
+      }
+    ],
     "relatedTo": [
       {
         "id": "urn:ngm:class:patent",
         "label": "Patent"
       },
       {
-        "id": "urn:ngm:class:non-fungible-token",
-        "label": "Non-Fungible Token"
+        "id": "urn:ngm:class:nft",
+        "label": "NFT"
       },
       {
         "id": "urn:ngm:class:tokenization",
         "label": "Tokenization"
+      },
+      {
+        "id": "urn:ngm:class:legal-framework",
+        "label": "Legal Framework"
+      },
+      {
+        "id": "urn:ngm:class:digital-rights",
+        "label": "Digital Rights"
+      },
+      {
+        "id": "urn:ngm:class:content-moderation",
+        "label": "Content Moderation"
+      },
+      {
+        "id": "urn:ngm:class:regulatory-compliance",
+        "label": "Regulatory Compliance"
+      },
+      {
+        "id": "urn:ngm:class:fair-use",
+        "label": "Fair Use"
       }
     ]
   },
@@ -275,14 +386,6 @@
         "label": "AI Governance and Ethics"
       },
       {
-        "id": "urn:ngm:class:data-governance",
-        "label": "Data Governance"
-      },
-      {
-        "id": "urn:ngm:class:decentralised-autonomous-organisation",
-        "label": "Decentralised Autonomous Organisation"
-      },
-      {
         "id": "urn:ngm:class:internet-governance",
         "label": "Internet Governance"
       },
@@ -301,6 +404,20 @@
       {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
+      },
+      {
+        "id": "urn:ngm:class:robotics",
+        "label": "Robotics"
+      },
+      {
+        "id": "urn:ngm:class:telecollaboration",
+        "label": "Telecollaboration"
+      }
+    ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -331,8 +448,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -371,7 +488,12 @@
     ]
   },
   "wikilinks": [],
-  "backlinks": [],
+  "backlinks": [
+    {
+      "slug": "creative-industries",
+      "label": "Creative Industries"
+    }
+  ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,

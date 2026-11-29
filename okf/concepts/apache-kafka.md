@@ -10,7 +10,7 @@ quality: 0.8
 is-a:
   - urn:ngm:class:distributed-system
 enables:
-  - urn:ngm:class:microservices-architecture
+  - urn:ngm:class:microservices
   - urn:ngm:class:data-lake
   - urn:ngm:class:etl-pipeline
   - urn:ngm:class:machine-learning-discipline-pipeline
@@ -27,7 +27,6 @@ supports:
   - urn:ngm:class:monitoring-dashboard
 relatedTo:
   - urn:ngm:class:event-driven-architecture
-  - urn:ngm:class:distributed-systems
   - urn:ngm:class:data-pipeline
   - urn:ngm:class:data-integration
   - urn:ngm:class:real-time-processing

@@ -3,14 +3,14 @@ okf_version: "0.2"
 type: Class
 title: Personal Agent Runtimes
 resource: urn:ngm:class:personal-agent-runtimes
-domain: ai
-description: Always-on self-hosted agent daemons that operate across chat platforms as persistent personal assistants with event loops, memory, and self-improving capabilities — includes OpenClaw, Hermes, Khoj, Eliza, Agent Zero, OpenHarness, and AIlice.
+domain: artificial-intelligence
+description: A personal agent runtime is a long-running, usually self-hosted program that wraps a large language model in a persistent harness so it can act as one individual's standing assistant. It keeps memory across sessions, listens on chat channels, runs scheduled and event-triggered jobs, and uses tools, files and browsers on the user's behalf. It differs from a task-bounded coding agent in being always
 maturity: emerging
 quality: 0.9
 is-a:
   - urn:ngm:class:agent-harness
   - urn:ngm:class:agent-frameworks
-  - urn:ngm:class:ai-agent-system
+  - urn:ngm:class:ai-agent
   - urn:ngm:class:agent-runtime
 hasPart:
   - urn:ngm:class:agent-memory-layers
@@ -69,9 +69,9 @@ relatedTo:
   - urn:ngm:class:agent-orchestrator
   - urn:ngm:class:progressive-disclosure-harnesses
   - urn:ngm:class:ai-infrastructure
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:48:39Z"}
 ---
 
 # Personal Agent Runtimes
 
-Always-on self-hosted agent daemons that operate across chat platforms as persistent personal assistants with event loops, memory, and self-improving capabilities — includes OpenClaw, Hermes, Khoj, Eliza, Agent Zero, OpenHarness, and AIlice.
+A personal agent runtime is a long-running, usually self-hosted program that wraps a large language model in a persistent harness so it can act as one individual's standing assistant. It keeps memory across sessions, listens on chat channels, runs scheduled and event-triggered jobs, and uses tools, files and browsers on the user's behalf. It differs from a task-bounded coding agent in being always on and oriented to the user's whole life, not one repository.

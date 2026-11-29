@@ -4,7 +4,7 @@ type: Class
 title: Mean Absolute Error
 resource: urn:ngm:class:mean-absolute-error
 domain: artificial-intelligence
-description: A regression performance metric representing the average magnitude of errors between predicted and actual values, calculated as the arithmetic mean of absolute differences between predictions and ground truth across all instances, providing an intuitive measure of prediction accuracy in the same units as the target variable. MAE treats all errors equally regardless of direction and is less sensiti
+description: "Mean absolute error (MAE) is a regression metric and loss function that reports the average size of the differences between predicted and observed values, ignoring their direction. It is the arithmetic mean of the absolute errors, expressed in the units of the target variable, and it weights every error in proportion to its size, so it is less dominated by large errors than squared-error measures "
 maturity: emerging
 quality: 0.5
 is-a:
@@ -21,9 +21,9 @@ supports:
   - urn:ngm:class:fairness
 partOf:
   - urn:ngm:class:model-performance
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:21:15Z"}
 ---
 
 # Mean Absolute Error
 
-A regression performance metric representing the average magnitude of errors between predicted and actual values, calculated as the arithmetic mean of absolute differences between predictions and ground truth across all instances, providing an intuitive measure of prediction accuracy in the same units as the target variable. MAE treats all errors equally regardless of direction and is less sensitive to outliers than squared error metrics such as RMSE.
+Mean absolute error (MAE) is a regression metric and loss function that reports the average size of the differences between predicted and observed values, ignoring their direction. It is the arithmetic mean of the absolute errors, expressed in the units of the target variable, and it weights every error in proportion to its size, so it is less dominated by large errors than squared-error measures such as root mean square error.

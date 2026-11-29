@@ -14,21 +14,30 @@ hasPart:
   - urn:ngm:class:service-discovery
   - urn:ngm:class:service-mesh
   - urn:ngm:class:circuit-breaker
+  - urn:ngm:class:container
+  - urn:ngm:class:message-broker
 requires:
   - urn:ngm:class:container-orchestration
   - urn:ngm:class:continuous-delivery
   - urn:ngm:class:observability
+  - urn:ngm:class:continuous-integration
+  - urn:ngm:class:distributed-tracing
 enables:
   - urn:ngm:class:devops
   - urn:ngm:class:scalability
   - urn:ngm:class:fault-tolerance
   - urn:ngm:class:persistence
-  - urn:ngm:class:persistence
+  - urn:ngm:class:scalable-applications
+dependsOn:
+  - urn:ngm:class:kubernetes
+  - urn:ngm:class:docker-containerisation-platform
+implements:
+  - urn:ngm:class:domain-driven-design
+  - urn:ngm:class:event-driven-architecture
 contrastsWith:
   - urn:ngm:class:monolithic-architecture
   - urn:ngm:class:service-oriented-architecture
 bridgesTo:
-  - urn:ngm:class:serverless-architecture
   - urn:ngm:class:serverless-architecture
   - urn:ngm:class:edge-computing
 uses:
@@ -38,14 +47,20 @@ uses:
   - urn:ngm:class:message-broker
   - urn:ngm:class:open-telemetry
   - urn:ngm:class:docker-containerisation-platform
-  - urn:ngm:class:docker-containerisation-platform
+  - urn:ngm:class:saga-pattern
+supports:
+  - urn:ngm:class:devops
+  - urn:ngm:class:observability
 partOf:
   - urn:ngm:class:cloud-native-applications
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
+  - urn:ngm:class:cloud-native
 relatedTo:
   - urn:ngm:class:domain-driven-design
   - urn:ngm:class:event-driven-architecture
   - urn:ngm:class:twelve-factor-app
+  - urn:ngm:class:system-architecture
+  - urn:ngm:class:circuit-breaker-pattern
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

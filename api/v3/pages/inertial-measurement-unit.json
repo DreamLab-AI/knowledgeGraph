@@ -15,7 +15,7 @@
     "state": "pending",
     "keys": []
   },
-  "definition": "An Inertial Measurement Unit (IMU) is an electronic device that integrates tri-axial accelerometers, tri-axial gyroscopes, and optionally tri-axial magnetometers to measure a rigid body's specific force, angular rate, and magnetic field, enabling computation of linear acceleration, orientation, and heading relative to an inertial reference frame. MEMS-based IMUs dominate consumer and robotics applications due to low cost, small form factor, and adequate noise performance, while tactical, navigation, and strategic grades using ring-laser or fibre-optic gyroscopes serve aerospace, defence, and surveying applications demanding higher accuracy and lower drift. The raw sensor data are fused through algorithms such as extended Kalman filters, complementary filters, or pre-integration on manifolds to produce robust pose and velocity estimates for autonomous systems. IMUs are foundational to visual-inertial odometry, SLAM pipelines, flight control, pedestrian dead reckoning, and augmented reality tracking.",
+  "definition": "An inertial measurement unit (IMU) is a self-contained sensor module that combines three-axis accelerometers and gyroscopes, sometimes with a magnetometer, to report a body's specific force and angular rate. Because it senses motion from inside the device, it needs no satellites, cameras or other external infrastructure. Its raw output must be integrated and fused with other data to yield orientation, velocity or position, and it is the core of inertial navigation, headset tracking, robot balance and drone stabilisation.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:robot-sensor",
@@ -38,6 +38,10 @@
       {
         "id": "urn:ngm:class:magnetometer",
         "label": "Magnetometer"
+      },
+      {
+        "id": "urn:ngm:class:digital-motion-processor",
+        "label": "Digital Motion Processor"
       }
     ],
     "requires": [
@@ -48,6 +52,14 @@
       {
         "id": "urn:ngm:class:imu-calibration",
         "label": "IMU Calibration"
+      },
+      {
+        "id": "urn:ngm:class:mems",
+        "label": "MEMS"
+      },
+      {
+        "id": "urn:ngm:class:analog-to-digital-converter",
+        "label": "Analogue-to-Digital Converter"
       }
     ],
     "enables": [
@@ -70,10 +82,40 @@
       {
         "id": "urn:ngm:class:visual-inertial-odometry",
         "label": "Visual-Inertial Odometry"
+      },
+      {
+        "id": "urn:ngm:class:motion-tracking",
+        "label": "Motion Tracking"
+      },
+      {
+        "id": "urn:ngm:class:6-do-f-tracking",
+        "label": "6-DoF Tracking"
+      },
+      {
+        "id": "urn:ngm:class:state-estimation",
+        "label": "State Estimation"
+      },
+      {
+        "id": "urn:ngm:class:localisation",
+        "label": "Localization"
       }
     ],
-    "dependsOn": [],
-    "implements": [],
+    "dependsOn": [
+      {
+        "id": "urn:ngm:class:real-time-operating-system",
+        "label": "Real-Time Operating System"
+      }
+    ],
+    "implements": [
+      {
+        "id": "urn:ngm:class:newton-euler-dynamics",
+        "label": "Newton-Euler Dynamics"
+      },
+      {
+        "id": "urn:ngm:class:strapdown-navigation",
+        "label": "Strapdown Navigation"
+      }
+    ],
     "contrastsWith": [
       {
         "id": "urn:ngm:class:wheel-odometry",
@@ -82,6 +124,14 @@
       {
         "id": "urn:ngm:class:optical-flow-sensor",
         "label": "Optical Flow Sensor"
+      },
+      {
+        "id": "urn:ngm:class:gps",
+        "label": "Gps"
+      },
+      {
+        "id": "urn:ngm:class:optical-tracking",
+        "label": "Optical Tracking"
       }
     ],
     "bridgesTo": [
@@ -96,6 +146,18 @@
       {
         "id": "urn:ngm:class:pedestrian-dead-reckoning",
         "label": "Pedestrian Dead Reckoning"
+      },
+      {
+        "id": "urn:ngm:class:autonomous-vehicle",
+        "label": "Autonomous Vehicle"
+      },
+      {
+        "id": "urn:ngm:class:motion-capture",
+        "label": "Human Motion Capture"
+      },
+      {
+        "id": "urn:ngm:class:robot-proprioception",
+        "label": "Robot Proprioception"
       }
     ],
     "uses": [
@@ -110,10 +172,56 @@
       {
         "id": "urn:ngm:class:complementary-filter",
         "label": "Complementary Filter"
+      },
+      {
+        "id": "urn:ngm:class:quaternion-math",
+        "label": "Quaternion"
+      },
+      {
+        "id": "urn:ngm:class:euler-angles",
+        "label": "Euler Angles"
+      },
+      {
+        "id": "urn:ngm:class:rotation-matrix",
+        "label": "Rotation Matrix"
       }
     ],
-    "supports": [],
-    "standardizedBy": [],
+    "supports": [
+      {
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
+      },
+      {
+        "id": "urn:ngm:class:pose-estimation",
+        "label": "Pose Estimation"
+      },
+      {
+        "id": "urn:ngm:class:visual-inertial-odometry",
+        "label": "Visual-Inertial Odometry"
+      },
+      {
+        "id": "urn:ngm:class:hand-tracking",
+        "label": "Hand Tracking"
+      },
+      {
+        "id": "urn:ngm:class:gait-analysis",
+        "label": "Gait Analysis"
+      },
+      {
+        "id": "urn:ngm:class:autonomous-navigation",
+        "label": "Autonomous Navigation"
+      }
+    ],
+    "standardizedBy": [
+      {
+        "id": "urn:ngm:class:ieee-1559",
+        "label": "IEEE 1559"
+      },
+      {
+        "id": "urn:ngm:class:ieee-952",
+        "label": "IEEE 952"
+      }
+    ],
     "partOf": [
       {
         "id": "urn:ngm:class:robot-hardware",
@@ -126,12 +234,28 @@
       {
         "id": "urn:ngm:class:autonomous-vehicle",
         "label": "Autonomous Vehicle"
+      },
+      {
+        "id": "urn:ngm:class:inertial-navigation-system",
+        "label": "Inertial Navigation System"
+      },
+      {
+        "id": "urn:ngm:class:xr-headset",
+        "label": "XR Headset"
+      },
+      {
+        "id": "urn:ngm:class:flight-controller",
+        "label": "Flight Controller"
+      },
+      {
+        "id": "urn:ngm:class:motion-capture-rig",
+        "label": "Motion Capture Rig"
       }
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
       },
       {
         "id": "urn:ngm:class:pose-estimation",
@@ -148,6 +272,34 @@
       {
         "id": "urn:ngm:class:allan-variance",
         "label": "Allan Variance"
+      },
+      {
+        "id": "urn:ngm:class:sensor",
+        "label": "Sensor"
+      },
+      {
+        "id": "urn:ngm:class:extended-reality",
+        "label": "Extended Reality"
+      },
+      {
+        "id": "urn:ngm:class:motion-sickness",
+        "label": "Motion Sickness"
+      },
+      {
+        "id": "urn:ngm:class:lens-and-camera-calibration",
+        "label": "Lens and Camera Calibration"
+      },
+      {
+        "id": "urn:ngm:class:robo-perception",
+        "label": "Perception and Sensing"
+      },
+      {
+        "id": "urn:ngm:class:sensor-fusion",
+        "label": "Sensor Fusion"
+      },
+      {
+        "id": "urn:ngm:class:rb-0072-encoder",
+        "label": "rb 0072 encoder"
       }
     ]
   },
@@ -210,12 +362,24 @@
         "label": "Analog To Digital Converter"
       },
       {
-        "id": "urn:ngm:class:sensor",
-        "label": "Sensor Transducer"
+        "id": "urn:ngm:class:rb-0067-force-torque-sensor",
+        "label": "rb 0067 force torque sensor"
       },
       {
-        "id": "urn:ngm:class:imu",
-        "label": "IMU"
+        "id": "urn:ngm:class:rb-0068-vision-system",
+        "label": "rb 0068 vision system"
+      },
+      {
+        "id": "urn:ngm:class:rb-0069-lidar",
+        "label": "rb 0069 lidar"
+      },
+      {
+        "id": "urn:ngm:class:rb-0072-encoder",
+        "label": "rb 0072 encoder"
+      },
+      {
+        "id": "urn:ngm:class:sensor",
+        "label": "Sensor Transducer"
       },
       {
         "id": "urn:ngm:class:lidar",
@@ -224,18 +388,6 @@
       {
         "id": "urn:ngm:class:object-detection",
         "label": "Object Detection"
-      },
-      {
-        "id": "urn:ngm:class:sensor-fusion",
-        "label": "Sensor Fusion"
-      },
-      {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
-      },
-      {
-        "id": "urn:ngm:class:stereo-camera",
-        "label": "Stereo Camera"
       }
     ],
     "requires": [
@@ -248,8 +400,8 @@
         "label": "Signal Conditioning"
       },
       {
-        "id": "urn:ngm:class:actuators",
-        "label": "Actuators"
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
       },
       {
         "id": "urn:ngm:class:control-system",
@@ -260,8 +412,8 @@
         "label": "Kinematics"
       },
       {
-        "id": "urn:ngm:class:sensors",
-        "label": "Sensors"
+        "id": "urn:ngm:class:sensor",
+        "label": "Sensor"
       },
       {
         "id": "urn:ngm:class:agile-software-development",
@@ -282,12 +434,16 @@
         "label": "Obstacle Avoidance"
       },
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
+        "id": "urn:ngm:class:rb-0052-collision-avoidance",
+        "label": "rb 0052 collision avoidance"
       },
       {
-        "id": "urn:ngm:class:localisation",
-        "label": "Localisation"
+        "id": "urn:ngm:class:rb-0105-speed-and-separation-monitoring",
+        "label": "rb 0105 speed and separation monitoring"
+      },
+      {
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
       },
       {
         "id": "urn:ngm:class:motion-planning",
@@ -300,10 +456,6 @@
       {
         "id": "urn:ngm:class:humanoid-robotics",
         "label": "Humanoid Robotics"
-      },
-      {
-        "id": "urn:ngm:class:industrial-automation",
-        "label": "IndustrialAutomation"
       }
     ],
     "dependsOn": [
@@ -352,6 +504,10 @@
         "label": "Machine Learning"
       },
       {
+        "id": "urn:ngm:class:sensor",
+        "label": "Sensor"
+      },
+      {
         "id": "urn:ngm:class:artificial-intelligence",
         "label": "Artificial Intelligence"
       },
@@ -360,20 +516,16 @@
         "label": "Computer Vision"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
-        "id": "urn:ngm:class:agents",
+        "id": "urn:ngm:class:agent",
         "label": "Intelligent Agents"
       },
       {
         "id": "urn:ngm:class:machine-learning-engineering",
         "label": "Machine Learning Engineering"
-      },
-      {
-        "id": "urn:ngm:class:security-engineering",
-        "label": "Security Engineering"
       }
     ],
     "uses": [
@@ -411,10 +563,6 @@
       }
     ],
     "supports": [
-      {
-        "id": "urn:ngm:class:autonomous-navigation",
-        "label": "Autonomous Navigation"
-      },
       {
         "id": "urn:ngm:class:human-robot-interaction",
         "label": "Human Robot Interaction"
@@ -523,11 +671,20 @@
       }
     ]
   },
-  "wikilinks": [],
+  "wikilinks": [
+    {
+      "slug": "robotics",
+      "label": "RoboticsDomain"
+    }
+  ],
   "backlinks": [
     {
       "slug": "ar-frame",
       "label": "AR Frame"
+    },
+    {
+      "slug": "ar-registration",
+      "label": "AR Registration"
     },
     {
       "slug": "accelerometer",
@@ -538,6 +695,10 @@
       "label": "Drone Navigation"
     },
     {
+      "slug": "exteroceptive-sensor",
+      "label": "Exteroceptive Sensor"
+    },
+    {
       "slug": "ground-robot",
       "label": "Ground Robot"
     },
@@ -546,8 +707,32 @@
       "label": "Gyroscope"
     },
     {
+      "slug": "lens-and-camera-calibration",
+      "label": "Lens and Camera Calibration"
+    },
+    {
       "slug": "mixed-reality",
       "label": "Mixed Reality"
+    },
+    {
+      "slug": "mobile-robot-platform",
+      "label": "Mobile Robot Platform"
+    },
+    {
+      "slug": "motion-capture-rig",
+      "label": "Motion Capture Rig"
+    },
+    {
+      "slug": "navigation",
+      "label": "Navigation"
+    },
+    {
+      "slug": "odometry",
+      "label": "Odometry"
+    },
+    {
+      "slug": "particle-filter",
+      "label": "Particle Filter"
     },
     {
       "slug": "proprioceptive-sensor",
@@ -560,11 +745,81 @@
     {
       "slug": "tele-157-predictive-tracking",
       "label": "TELE-157-predictive-tracking"
+    },
+    {
+      "slug": "tracking",
+      "label": "Tracking"
+    },
+    {
+      "slug": "rb-0069-lidar",
+      "label": "rb 0069 lidar"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://navi.ion.org/content/70/3/navi.563"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://standards.ieee.org/ieee/952/7496/"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://grouper.ieee.org/groups/gap/documents/GAP60.pdf"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7729766/"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://ar5iv.labs.arxiv.org/html/2601.07156"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/1512.02363v3"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://ieeexplore.ieee.org/abstract/document/8421746"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.bosch-sensortec.com/en/news/from-immersive-xr-to-advanced-robotics-and-wearables-bosch-sensortec-launches-bmi5-motion-sensor-platform.html"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.mouser.com/newsroom/publicrelations-stmicroelectronics-lsm6dsv80x-2025final/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.murata.com/en-global/news/sensor/gyro/2026/0526"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.honeywellaerospace.com/us/en/insights/articles/mems-the-word-meet-our-near-navigation-grade-tactical-imu"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2606.02996v1"
+    }
+  ]
 }

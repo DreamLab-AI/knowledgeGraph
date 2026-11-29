@@ -4,7 +4,7 @@ type: Class
 title: Data Breach
 resource: urn:ngm:class:data-breach
 domain: artificial-intelligence
-description: A Data Breach is a security incident in which sensitive, protected, or confidential data is accessed, disclosed, copied, transmitted, or destroyed by an unauthorised actor, whether through external attack, insider threat, or accidental exposure. In AI contexts, data breaches can compromise training datasets, model weights, inference outputs, or user interaction logs, triggering GDPR notification o
+description: A data breach is a security incident in which personal, confidential or otherwise protected data is accessed, disclosed, altered, lost or destroyed without authorisation, whether through deliberate attack, insider misuse or accidental exposure. Data protection law treats it as a failure of confidentiality, integrity or availability that can trigger notification duties and penalties. Machine-learni
 maturity: established
 quality: 0.9
 is-a:
@@ -25,15 +25,18 @@ requires:
   - urn:ngm:class:vulnerability
   - urn:ngm:class:access-control
   - urn:ngm:class:cybersecurity
+  - urn:ngm:class:security-monitoring
 enables:
   - urn:ngm:class:privacy
   - urn:ngm:class:incident-response
   - urn:ngm:class:regulatory-compliance
   - urn:ngm:class:risk-assessment
+  - urn:ngm:class:privacy-protection
 dependsOn:
   - urn:ngm:class:artificial-intelligence
   - urn:ngm:class:machine-learning
   - urn:ngm:class:adversarial-attack
+  - urn:ngm:class:cybersecurity-framework
 implements:
   - urn:ngm:class:risk-management
   - urn:ngm:class:threat-intelligence
@@ -70,9 +73,9 @@ relatedTo:
   - urn:ngm:class:healthcare-ai
   - urn:ngm:class:insider-threat
   - urn:ngm:class:vulnerability
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:30:00Z"}
 ---
 
 # Data Breach
 
-A Data Breach is a security incident in which sensitive, protected, or confidential data is accessed, disclosed, copied, transmitted, or destroyed by an unauthorised actor, whether through external attack, insider threat, or accidental exposure. In AI contexts, data breaches can compromise training datasets, model weights, inference outputs, or user interaction logs, triggering GDPR notification obligations (within 72 hours to supervisory authorities), regulatory penalties, and reputational damage. AI systems increase both the attack surface (by aggregating and processing large personal-data collections) and the potential for novel breach vectors such as model-inversion attacks and membership-inference attacks that reconstruct or identify individuals from model outputs without direct database access.
+A data breach is a security incident in which personal, confidential or otherwise protected data is accessed, disclosed, altered, lost or destroyed without authorisation, whether through deliberate attack, insider misuse or accidental exposure. Data protection law treats it as a failure of confidentiality, integrity or availability that can trigger notification duties and penalties. Machine-learning systems add breach routes of their own, because trained models, embeddings and interaction logs can reveal the data they were built from.

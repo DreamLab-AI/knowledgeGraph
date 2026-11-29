@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Set of policies and procedures ensuring responsible development and operation of AI components in the metaverse.",
+  "definition": "An AI governance framework is the set of structures, policies, processes and technical controls through which an organisation directs, constrains and evidences the development and use of its artificial intelligence systems. It assigns accountability to named roles, classifies systems by risk, requires documentation, testing and human oversight, and maps these controls onto laws and standards such as the EU AI Act, ISO/IEC 42001 and the NIST AI Risk Management Framework.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-governance-and-ethics",
@@ -116,7 +116,7 @@
         "label": "AI Accountability"
       },
       {
-        "id": "urn:ngm:class:ai-transparency-framework",
+        "id": "urn:ngm:class:transparency",
         "label": "AI Transparency"
       },
       {
@@ -126,14 +126,6 @@
       {
         "id": "urn:ngm:class:responsible-ai",
         "label": "Responsible AI"
-      },
-      {
-        "id": "urn:ngm:class:ethical-ai",
-        "label": "Ethical AI Operation"
-      },
-      {
-        "id": "urn:ngm:class:ai-transparency-framework",
-        "label": "AI Transparency"
       },
       {
         "id": "urn:ngm:class:trustworthy-ai",
@@ -204,8 +196,8 @@
         "label": "AI Governance"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:smart-contract",
@@ -310,8 +302,8 @@
         "label": "GDPR"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:explainability",
@@ -372,10 +364,6 @@
         "label": "AI Ethics"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
-      },
-      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
       },
@@ -394,6 +382,10 @@
       {
         "id": "urn:ngm:class:algorithmic-bias",
         "label": "Algorithmic Bias"
+      },
+      {
+        "id": "urn:ngm:class:fairness",
+        "label": "Fairness"
       }
     ],
     "requires": [
@@ -552,6 +544,12 @@
         "label": "Explainable AI"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:responsible-ai",
@@ -600,10 +598,6 @@
         "label": "ISO 27001"
       },
       {
-        "id": "urn:ngm:class:iso-42001",
-        "label": "ISO 42001"
-      },
-      {
         "id": "urn:ngm:class:nist-cybersecurity-framework",
         "label": "NIST Cybersecurity Framework"
       },
@@ -614,6 +608,10 @@
       {
         "id": "urn:ngm:class:iso-iec-38500",
         "label": "ISO-IEC 38500"
+      },
+      {
+        "id": "urn:ngm:class:itil",
+        "label": "ITIL"
       }
     ],
     "partOf": [
@@ -630,10 +628,6 @@
       {
         "id": "urn:ngm:class:accountability",
         "label": "Accountability"
-      },
-      {
-        "id": "urn:ngm:class:ai-transparency-framework",
-        "label": "Ai Transparency Framework"
       },
       {
         "id": "urn:ngm:class:ai-alignment",
@@ -658,6 +652,10 @@
       {
         "id": "urn:ngm:class:eu-ai-act",
         "label": "EU AI Act"
+      },
+      {
+        "id": "urn:ngm:class:nist-ai-risk-management-framework",
+        "label": "NIST AI Risk Management Framework"
       }
     ]
   },
@@ -703,8 +701,8 @@
       "label": "Access Control"
     },
     {
-      "slug": "ai-agent-system",
-      "label": "AI Agent System"
+      "slug": "ai-agent",
+      "label": "AI Agent"
     },
     {
       "slug": "ai-ethics-checklist",
@@ -753,6 +751,10 @@
       "label": "AI Adoption"
     },
     {
+      "slug": "ai-alignment",
+      "label": "AI Alignment"
+    },
+    {
       "slug": "ai-documentation-standards",
       "label": "AI Documentation Standards"
     },
@@ -797,12 +799,8 @@
       "label": "Algorithmic Transparency Index"
     },
     {
-      "slug": "alignment",
-      "label": "Alignment"
-    },
-    {
-      "slug": "community-governance-model",
-      "label": "Community Governance Model"
+      "slug": "community-governance",
+      "label": "Community Governance"
     },
     {
       "slug": "governance-model",
@@ -813,13 +811,138 @@
       "label": "Governance Structure"
     },
     {
+      "slug": "opaque-ai",
+      "label": "Opaque AI"
+    },
+    {
       "slug": "policy-enforcement",
       "label": "Policy Enforcement"
+    },
+    {
+      "slug": "unregulated-deployment",
+      "label": "Unregulated Deployment"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.fhi.ox.ac.uk/wp-content/uploads/GovAI-Agenda.pdf"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1007/s11023-018-9482-5"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/library/ethics-guidelines-trustworthy-ai"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1038/s42256-019-0088-2"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1038/s42256-019-0114-y"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0449"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/42001"
+    },
+    {
+      "id": "10",
+      "rel": "standard",
+      "resource": "https://www.iso.org/committee/6794475/x/catalogue/"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://doi.org/10.6028/NIST.AI.600-1"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.nist.gov/itl/ai-risk-management-framework"
+    },
+    {
+      "id": "13",
+      "rel": "standard",
+      "resource": "https://www.coe.int/en/web/artificial-intelligence/the-framework-convention-on-artificial-intelligence"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/consultations/ai-regulation-a-pro-innovation-approach-policy-proposals/outcome/a-pro-innovation-approach-to-ai-regulation-government-response"
+    },
+    {
+      "id": "15",
+      "rel": "standard",
+      "resource": "https://www.gov.uk/government/collections/algorithmic-transparency-recording-standard-hub"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.federalregister.gov/documents/2025/01/30/2025-01953/removing-barriers-to-american-leadership-in-artificial-intelligence"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.whitehouse.gov/ai-action-plan/"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1810.03993"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1803.09010"
+    },
+    {
+      "id": "20",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/eu-ai-act-implementation-timeline"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/news/ai-omnibus-enters-force"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://www.aisi.gov.uk/"
+    }
+  ]
 }

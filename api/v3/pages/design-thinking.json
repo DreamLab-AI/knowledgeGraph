@@ -315,6 +315,10 @@
     {
       "slug": "product-design",
       "label": "Product Design"
+    },
+    {
+      "slug": "systems-thinking",
+      "label": "Systems Thinking"
     }
   ],
   "reviewBinding": {

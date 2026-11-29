@@ -71,10 +71,6 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:astronomy",
-        "label": "Astronomy"
-      },
-      {
         "id": "urn:ngm:class:earth-observation-and-geospatial-sensing",
         "label": "Earth Observation and Geospatial Sensing"
       }

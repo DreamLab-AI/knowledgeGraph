@@ -12,7 +12,7 @@ is-a:
   - urn:ngm:class:lidar
 enables:
   - urn:ngm:class:point-cloud
-  - urn:ngm:class:slam
+  - urn:ngm:class:simultaneous-localisation-and-mapping
   - urn:ngm:class:simultaneous-localisation-and-mapping
   - urn:ngm:class:autonomous-navigation
 bridgesTo:

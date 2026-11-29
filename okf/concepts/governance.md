@@ -37,7 +37,6 @@ bridgesTo:
 standardizedBy:
   - urn:ngm:class:iso-iec-38500
   - urn:ngm:class:oecd-ai-principles
-  - urn:ngm:class:oecd-ai-principles
 relatedTo:
   - urn:ngm:class:corporate-governance
   - urn:ngm:class:multi-stakeholder-governance

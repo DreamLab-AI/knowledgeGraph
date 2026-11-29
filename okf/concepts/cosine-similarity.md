@@ -4,7 +4,7 @@ type: Class
 title: Cosine Similarity
 resource: urn:ngm:class:cosine-similarity
 domain: machine-learning
-description: Cosine Similarity is a metric that measures the cosine of the angle between two non-zero vectors in an inner product space, yielding a value in [−1, 1] that quantifies directional similarity independently of vector magnitude. It is the dominant similarity measure for comparing high-dimensional sparse and dense vector representations of text, images, and other data in information retrieval and mach
+description: Cosine similarity is a measure of how closely two non-zero vectors point in the same direction, computed as the cosine of the angle between them, or equivalently the dot product of the vectors after each is divided by its length. It ranges from -1 to 1, ignores magnitude, and is the default way to compare text, image and other learned embeddings in search, retrieval and recommendation systems.
 maturity: mature
 quality: 0.9
 is-a:
@@ -31,10 +31,12 @@ dependsOn:
   - urn:ngm:class:natural-language-processing
   - urn:ngm:class:transformer-architecture
   - urn:ngm:class:contrastive-learning
+  - urn:ngm:class:embedding-model
 implements:
   - urn:ngm:class:information-retrieval
   - urn:ngm:class:dense-retrieval
   - urn:ngm:class:semantic-search
+  - urn:ngm:class:hnsw-index
 contrastsWith:
   - urn:ngm:class:euclidean-distance
   - urn:ngm:class:cross-encoder-reranking
@@ -55,7 +57,6 @@ supports:
   - urn:ngm:class:vector-database
   - urn:ngm:class:nearest-neighbor-search
   - urn:ngm:class:bi-encoder
-  - urn:ngm:class:nearest-neighbor-search
   - urn:ngm:class:faiss
   - urn:ngm:class:representation-learning
 standardizedBy:
@@ -69,7 +70,6 @@ relatedTo:
   - urn:ngm:class:tf-idf
   - urn:ngm:class:representation-learning
   - urn:ngm:class:bm25
-  - urn:ngm:class:representation-learning
   - urn:ngm:class:knowledge-graph-embedding
   - urn:ngm:class:sentence-bert
   - urn:ngm:class:natural-language-processing
@@ -84,10 +84,9 @@ relatedTo:
   - urn:ngm:class:nearest-neighbor-search
   - urn:ngm:class:cross-encoder-reranking
   - urn:ngm:class:hybrid-search
-  - urn:ngm:class:information-retrieval
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Cosine Similarity
 
-Cosine Similarity is a metric that measures the cosine of the angle between two non-zero vectors in an inner product space, yielding a value in [−1, 1] that quantifies directional similarity independently of vector magnitude. It is the dominant similarity measure for comparing high-dimensional sparse and dense vector representations of text, images, and other data in information retrieval and machine learning systems.
+Cosine similarity is a measure of how closely two non-zero vectors point in the same direction, computed as the cosine of the angle between them, or equivalently the dot product of the vectors after each is divided by its length. It ranges from -1 to 1, ignores magnitude, and is the default way to compare text, image and other learned embeddings in search, retrieval and recommendation systems.

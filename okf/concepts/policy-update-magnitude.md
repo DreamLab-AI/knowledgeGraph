@@ -21,7 +21,6 @@ uses:
 partOf:
   - urn:ngm:class:reinforcement-learning-algorithm
 relatedTo:
-  - urn:ngm:class:reinforcement-learning-algorithm
   - urn:ngm:class:proximal-policy-optimisation
   - urn:ngm:class:reward-function
   - urn:ngm:class:loss-function

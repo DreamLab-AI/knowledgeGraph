@@ -51,16 +51,8 @@
         "label": "Live Notifications"
       },
       {
-        "id": "urn:ngm:class:real-time-streaming",
-        "label": "Real-Time Data Streaming"
-      },
-      {
         "id": "urn:ngm:class:token-streaming",
         "label": "Token Streaming"
-      },
-      {
-        "id": "urn:ngm:class:mentions-and-notifications",
-        "label": "Live Notifications"
       }
     ],
     "dependsOn": [],
@@ -106,10 +98,6 @@
       {
         "id": "urn:ngm:class:eventsource-api",
         "label": "EventSource API"
-      },
-      {
-        "id": "urn:ngm:class:http2",
-        "label": "HTTP/2"
       }
     ],
     "supports": [
@@ -249,6 +237,10 @@
         "label": "Distributed Collaboration"
       },
       {
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
+      },
+      {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
       },
@@ -257,16 +249,12 @@
         "label": "Spatial Computing"
       },
       {
+        "id": "urn:ngm:class:technology-ecosystem",
+        "label": "Technology Ecosystem"
+      },
+      {
         "id": "urn:ngm:class:autonomous-system",
         "label": "Autonomous System"
-      },
-      {
-        "id": "urn:ngm:class:decision-support",
-        "label": "Decision Support"
-      },
-      {
-        "id": "urn:ngm:class:intelligent-automation",
-        "label": "Intelligent Automation"
       }
     ],
     "contrastsWith": [
@@ -301,6 +289,12 @@
         "label": "Telecollaboration"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:fault-tolerance",
@@ -321,8 +315,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -347,25 +341,21 @@
         "label": "Edge Computing"
       },
       {
-        "id": "urn:ngm:class:microservices",
-        "label": "Microservices"
+        "id": "urn:ngm:class:infra-computing-and-cloud",
+        "label": "Computing and Cloud"
       },
       {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
+        "id": "urn:ngm:class:infrastructure-as-code",
+        "label": "Infrastructure as Code"
       },
       {
-        "id": "urn:ngm:class:ai-technique",
-        "label": "AI Technique"
+        "id": "urn:ngm:class:kubernetes",
+        "label": "Kubernetes"
       }
     ]
   },
   "wikilinks": [],
   "backlinks": [
-    {
-      "slug": "a2-a-protocol",
-      "label": "A2A Protocol"
-    },
     {
       "slug": "api-gateway",
       "label": "API Gateway"
@@ -379,8 +369,8 @@
       "label": "Agent-to-Agent Protocol"
     },
     {
-      "slug": "agent2-agent-protocol-google-2025",
-      "label": "Agent2Agent Protocol (Google 2025)"
+      "slug": "agent2-agent-protocol",
+      "label": "Agent2Agent Protocol"
     },
     {
       "slug": "agentic-internet",
@@ -397,6 +387,10 @@
     {
       "slug": "presence-indicator",
       "label": "Presence Indicator"
+    },
+    {
+      "slug": "whatwg",
+      "label": "WHATWG"
     }
   ],
   "reviewBinding": {

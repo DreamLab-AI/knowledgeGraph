@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Cross-Encoder Reranking is a two-stage information retrieval technique in which a cross-encoder transformer model receives a query and a candidate document concatenated as a single input sequence, performs full bidirectional self-attention across both, and outputs a relevance score used to re-order an initial candidate set retrieved by a faster but less accurate first-stage retriever. It typically yields substantially higher ranking quality than bi-encoder first-stage retrieval at the cost of higher computational latency.",
+  "definition": "Cross-encoder reranking is the second stage of a retrieve-then-rerank search pipeline. A fast first-stage retriever returns a shortlist of candidate documents, and a transformer then reads each query and candidate together as one input sequence, so every query token can attend to every document token, and outputs a relevance score. Sorting by these scores usually gives higher precision than the first stage alone, at much higher per-document cost.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:information-retrieval",
@@ -40,8 +40,8 @@
         "label": "Attention Mechanism"
       },
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       }
     ],
     "requires": [
@@ -50,11 +50,11 @@
         "label": "Semantic Search"
       },
       {
-        "id": "urn:ngm:class:transformer",
+        "id": "urn:ngm:class:transformer-architecture",
         "label": "Transformer Model"
       },
       {
-        "id": "urn:ngm:class:hybrid-retrieval",
+        "id": "urn:ngm:class:hybrid-search",
         "label": "First-Stage Retrieval"
       },
       {
@@ -104,10 +104,6 @@
       {
         "id": "urn:ngm:class:dense-passage-retrieval",
         "label": "Dense Passage Retrieval"
-      },
-      {
-        "id": "urn:ngm:class:nearest-neighbor-search",
-        "label": "Approximate Nearest Neighbour Search"
       },
       {
         "id": "urn:ngm:class:bert",
@@ -217,8 +213,8 @@
         "label": "Large Language Model"
       },
       {
-        "id": "urn:ngm:class:hybrid-retrieval",
-        "label": "Hybrid Retrieval"
+        "id": "urn:ngm:class:hybrid-search",
+        "label": "Hybrid Search"
       }
     ]
   },
@@ -254,16 +250,16 @@
         "label": "Relevance Ranking"
       },
       {
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
+      },
+      {
         "id": "urn:ngm:class:coreference-resolution",
         "label": "Coreference Resolution"
       },
       {
         "id": "urn:ngm:class:machine-translation",
         "label": "Machine Translation"
-      },
-      {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
       },
       {
         "id": "urn:ngm:class:text-classification",
@@ -380,8 +376,8 @@
         "label": "Spatial Search"
       },
       {
-        "id": "urn:ngm:class:knowledge-graphs",
-        "label": "Knowledge Graphs"
+        "id": "urn:ngm:class:knowledge-graph",
+        "label": "Knowledge Graph"
       },
       {
         "id": "urn:ngm:class:multimodal-ai-architecture-ai",
@@ -414,16 +410,16 @@
         "label": "Semantic Search"
       },
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
         "id": "urn:ngm:class:vector-database",
         "label": "Vector Database"
       },
       {
-        "id": "urn:ngm:class:word-embeddings",
-        "label": "Word Embeddings"
+        "id": "urn:ngm:class:word-embedding",
+        "label": "Word Embedding"
       },
       {
         "id": "urn:ngm:class:recurrent-neural-network",
@@ -432,10 +428,6 @@
       {
         "id": "urn:ngm:class:transfer-learning",
         "label": "Transfer Learning"
-      },
-      {
-        "id": "urn:ngm:class:transformer-architecture",
-        "label": "Transformer Architecture"
       }
     ],
     "partOf": [
@@ -493,7 +485,7 @@
       "label": "RAG Pipeline"
     },
     {
-      "slug": "transformer",
+      "slug": "transformer-architecture",
       "label": "Transformer"
     },
     {
@@ -595,6 +587,10 @@
       "label": "BM25"
     },
     {
+      "slug": "bi-encoder",
+      "label": "Bi-Encoder"
+    },
+    {
       "slug": "colbert",
       "label": "ColBERT"
     },
@@ -603,13 +599,159 @@
       "label": "Cosine Similarity"
     },
     {
+      "slug": "cross-encoder",
+      "label": "Cross-Encoder"
+    },
+    {
+      "slug": "ms-marco",
+      "label": "MS MARCO"
+    },
+    {
+      "slug": "neural-information-retrieval",
+      "label": "Neural Information Retrieval"
+    },
+    {
+      "slug": "splade",
+      "label": "SPLADE"
+    },
+    {
       "slug": "semantic-search",
       "label": "Semantic Search"
+    },
+    {
+      "slug": "sentence-transformers",
+      "label": "Sentence Transformers"
+    },
+    {
+      "slug": "trec-deep-learning-track",
+      "label": "TREC Deep Learning Track"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1908.10084"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1901.04085"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1611.09268"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2004.04906"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2107.05720"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2104.08663"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2003.06713"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2210.10634"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2304.09542"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2310.08319"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2312.02724"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2406.15657"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2004.12832"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2509.25085"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2602.16299"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2511.01386"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2510.02967"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://huggingface.co/BAAI/bge-reranker-v2-m3"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://huggingface.co/mixedbread-ai/mxbai-rerank-large-v2"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2506.05176"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://docs.cohere.com/changelog/rerank-v4.0"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://blog.voyageai.com/2025/08/11/rerank-2-5/"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2603.04816"
+    }
+  ]
 }

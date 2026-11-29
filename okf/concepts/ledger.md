@@ -8,7 +8,7 @@ description: A ledger is a structured, authoritative record of financial transac
 maturity: mature
 quality: 0.72
 is-a:
-  - urn:ngm:class:distributed-ledger-technology
+  - urn:ngm:class:distributed-ledger
 hasPart:
   - urn:ngm:class:transaction-record
   - urn:ngm:class:merkle-tree
@@ -21,7 +21,6 @@ enables:
   - urn:ngm:class:self-custody
   - urn:ngm:class:digital-asset
   - urn:ngm:class:smart-contract
-  - urn:ngm:class:tokenization
   - urn:ngm:class:tokenization
 dependsOn:
   - urn:ngm:class:peer-to-peer-network
@@ -52,4 +51,4 @@ generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e810
 
 # Ledger
 
-A ledger is a structured, authoritative record of financial transactions or state changes, historically maintained as a physical or centralised book of accounts and now realised as a distributed, cryptographically secured data structure in blockchain systems. In the distributed-ledger paradigm, every participating node holds a replica of the same append-only log, with consensus mechanisms ensuring that all copies remain consistent and tamper-evident. The concept spans traditional double-entry bookkeeping, centralised database ledgers (as in banking core systems), and fully decentralised [[Distributed Ledger Technology]] implementations such as [[Bitcoin]] and [[Ethereum]]. Ledger (the company, Ledger SAS) is a notable specific instantiation of hardware-wallet technology designed to protect the cryptographic keys that authorise writes to a blockchain ledger.
+A ledger is a structured, authoritative record of financial transactions or state changes, historically maintained as a physical or centralised book of accounts and now realised as a distributed, cryptographically secured data structure in blockchain systems. In the distributed-ledger paradigm, every participating node holds a replica of the same append-only log, with consensus mechanisms ensuring that all copies remain consistent and tamper-evident. The concept spans traditional double-entry bookkeeping, centralised database ledgers (as in banking core systems), and fully decentralised [[Distributed Ledger|Distributed Ledger Technology]] implementations such as [[Bitcoin]] and [[Ethereum]]. Ledger (the company, Ledger SAS) is a notable specific instantiation of hardware-wallet technology designed to protect the cryptographic keys that authorise writes to a blockchain ledger.

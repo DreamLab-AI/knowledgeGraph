@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Computational Imaging
 resource: urn:ngm:class:computational-imaging
-domain: ai
+domain: artificial-intelligence
 description: Computational imaging is the field that jointly designs image-capture hardware and reconstruction algorithms, using computation to recover visual information such as depth, motion, or scenes beyond conventional optics that a camera sensor alone cannot directly capture.
 maturity: emerging
 quality: 0

@@ -4,18 +4,18 @@
   "slug": "dev-sec-ops",
   "public": true,
   "classIri": "urn:ngm:class:dev-sec-ops",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "DevSecOps is a software engineering practice that integrates security controls, testing, and policy enforcement directly into the continuous integration and delivery pipeline, making security a shared responsibility across development, operations, and security teams. It applies the principle of shift-left security, automating vulnerability scanning, dependency auditing, and policy-as-code checks at every stage from code commit through production deployment.",
+  "definition": "DevSecOps is a software delivery practice that builds security into the same automated pipeline used to develop, test, release and operate software, rather than treating it as a separate review at the end. Development, operations and security teams share responsibility for it. Typical controls include secret detection, static and dynamic analysis, dependency and container scanning, signed build provenance and policy enforced as code, and each runs automatically on every change.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:agile-software-development",
@@ -56,8 +56,8 @@
         "label": "Policy as Code"
       },
       {
-        "id": "urn:ngm:class:vulnerability-scanner",
-        "label": "Vulnerability Scanner"
+        "id": "urn:ngm:class:vulnerability-scanning",
+        "label": "Vulnerability Scanning"
       },
       {
         "id": "urn:ngm:class:software-bill-of-materials",
@@ -78,12 +78,12 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:ci-cd-automation",
-        "label": "CI-CD Automation"
+        "id": "urn:ngm:class:ci-cd",
+        "label": "CI CD"
       },
       {
-        "id": "urn:ngm:class:vulnerability-scanner",
-        "label": "Vulnerability Scanner"
+        "id": "urn:ngm:class:vulnerability-scanning",
+        "label": "Vulnerability Scanning"
       },
       {
         "id": "urn:ngm:class:continuous-integration",
@@ -174,8 +174,8 @@
         "label": "Agile Software Development"
       },
       {
-        "id": "urn:ngm:class:ci-cd-automation",
-        "label": "CI-CD Automation"
+        "id": "urn:ngm:class:ci-cd",
+        "label": "CI CD"
       }
     ],
     "implements": [
@@ -241,8 +241,8 @@
         "label": "Software Bill of Materials"
       },
       {
-        "id": "urn:ngm:class:vulnerability-scanner",
-        "label": "Vulnerability Scanner"
+        "id": "urn:ngm:class:vulnerability-scanning",
+        "label": "Vulnerability Scanning"
       },
       {
         "id": "urn:ngm:class:penetration-testing",
@@ -399,11 +399,6 @@
       "slug": "infra-software-engineering"
     },
     {
-      "id": "urn:ngm:class:software-engineering-domain",
-      "label": "Software Engineering Domain",
-      "slug": "software-engineering-domain"
-    },
-    {
       "id": "urn:ngm:class:ai-governance-and-ethics",
       "label": "AI Governance and Ethics",
       "slug": "ai-governance-and-ethics"
@@ -525,12 +520,12 @@
         "label": "API Gateway"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:platform-engineering",
@@ -551,8 +546,8 @@
         "label": "Monitoring"
       },
       {
-        "id": "urn:ngm:class:testing",
-        "label": "Testing"
+        "id": "urn:ngm:class:software-testing",
+        "label": "Software Testing"
       },
       {
         "id": "urn:ngm:class:cloud-computing",
@@ -617,8 +612,8 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:mlops",
@@ -807,13 +802,105 @@
       "label": "CLI Multi-Agent Systems"
     },
     {
-      "slug": "identity-management-system",
-      "label": "Identity Management System"
+      "slug": "identity-management",
+      "label": "Identity Management"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://nvd.nist.gov/vuln/detail/CVE-2021-44228"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.cisa.gov/news-events/alerts/2024/03/29/reported-supply-chain-compromise-affecting-xz-utils-data-compression-library-cve-2024-3094"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://csrc.nist.gov/pubs/sp/800/218"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://csrc.nist.gov/pubs/sp/800/218/r1/ipd"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://csrc.nist.gov/pubs/sp/800/218/a/final"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://slsa.dev/spec/v1.2/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://slsa.dev/blog/2025/11/announce-slsa-v1.2"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://ecma-international.org/publications-and-standards/standards/ecma-424/"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://spdx.dev/specifications/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://top10.owasp.org/2025/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.federalregister.gov/documents/2021/05/17/2021-10460/improving-the-nations-cybersecurity"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.whitehouse.gov/wp-content/uploads/2026/01/M-26-05-Adopting-a-Risk-based-Approach-to-Software-and-Hardware-Security.pdf"
+    },
+    {
+      "id": "13",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2024/2847/oj"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.enisa.europa.eu/topics/cyber-resilience-act"
+    },
+    {
+      "id": "15",
+      "rel": "standard",
+      "resource": "https://www.pcisecuritystandards.org/standards/pci-dss/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.ncsc.gov.uk/collection/secure-development"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://atlas.mitre.org/"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/"
+    }
+  ]
 }

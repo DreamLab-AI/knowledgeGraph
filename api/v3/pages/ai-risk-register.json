@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "An AI Risk Register is a structured artefact that systematically documents, tracks, and manages identified risks associated with AI systems throughout their lifecycle. Each entry records a risk identifier, description, affected systems and stakeholders, likelihood and consequence ratings, overall risk level, assigned owner, current mitigation controls, residual risk, and review history. The register supports risk-based governance by enabling prioritisation of mitigation efforts, regulatory compliance demonstration, and continuous monitoring across technical, ethical, legal, operational, security, and societal risk categories.",
+  "definition": "An AI risk register is a structured, maintained record of the risks that an artificial intelligence system poses to people, to the organisation operating it and to wider society. Each entry names the risk, the affected system, its likelihood and consequence, the controls in place, the residual risk, an accountable owner and a review history. It adapts enterprise risk registers to the failure modes of learned models and underpins AI governance, audit and regulatory compliance.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-governance-and-ethics",
@@ -114,10 +114,6 @@
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
         "label": "NIST AI Risk Management Framework"
-      },
-      {
-        "id": "urn:ngm:class:iso-iec-23894",
-        "label": "ISO/IEC 23894:2023"
       }
     ],
     "contrastsWith": [],
@@ -134,10 +130,6 @@
       {
         "id": "urn:ngm:class:continuous-monitoring",
         "label": "Continuous Monitoring"
-      },
-      {
-        "id": "urn:ngm:class:bias-detection-methods",
-        "label": "Bias Detection"
       },
       {
         "id": "urn:ngm:class:bias-detection-methods",
@@ -224,10 +216,6 @@
         "label": "AI Ethics"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
-      },
-      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
       },
@@ -246,6 +234,10 @@
       {
         "id": "urn:ngm:class:algorithmic-accountability",
         "label": "Algorithmic Accountability"
+      },
+      {
+        "id": "urn:ngm:class:algorithmic-bias",
+        "label": "Algorithmic Bias"
       }
     ],
     "requires": [
@@ -306,12 +298,12 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:ai-transparency-framework",
-        "label": "AI Transparency"
-      },
-      {
         "id": "urn:ngm:class:threat-modelling",
         "label": "Threat Modeling"
+      },
+      {
+        "id": "urn:ngm:class:transparency",
+        "label": "AI Transparency"
       },
       {
         "id": "urn:ngm:class:risk-register",
@@ -380,10 +372,6 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:iso-42001",
-        "label": "ISO 42001"
-      },
-      {
         "id": "urn:ngm:class:eu-ai-act",
         "label": "EU AI Act"
       },
@@ -412,8 +400,8 @@
         "label": "AI Governance Framework"
       },
       {
-        "id": "urn:ngm:class:ai-transparency-framework",
-        "label": "Ai Transparency Framework"
+        "id": "urn:ngm:class:transparency",
+        "label": "Transparency"
       },
       {
         "id": "urn:ngm:class:bias-detection-methods",
@@ -587,7 +575,7 @@
       "label": "NIST AI Risk Management Framework"
     },
     {
-      "slug": "iso-42001",
+      "slug": "iso-iec-42001",
       "label": "ISO/IEC 42001"
     }
   ],
@@ -601,5 +589,132 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/65694.html"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1111/j.1539-6924.1981.tb01350.x"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/77304.html"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/81230.html"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://doi.org/10.6028/NIST.AI.100-1"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://doi.org/10.6028/NIST.AI.600-1"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://doi.org/10.48550/arXiv.2408.12622"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://airisk.mit.edu/risks"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://airisk.mit.edu/blog/new-version-of-the-ai-risk-repository-preprint-now-available"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://airisk.mit.edu/blog/repository-update-december-2025"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1606.06565"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1803.09010"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1810.03993"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2001.00973"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2108.07258"
+    },
+    {
+      "id": "16",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/eu-ai-act-implementation-timeline"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/navigating-ai-act"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.burges-salmon.com/articles/102oane/uk-ai-specific-legislation-government-responds-to-human-rights-committee-report/"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/ai-and-data-protection-risk-toolkit/"
+    },
+    {
+      "id": "22",
+      "rel": "standard",
+      "resource": "https://www.bankofengland.co.uk/prudential-regulation/publication/2023/may/model-risk-management-principles-for-banks-ss"
+    },
+    {
+      "id": "23",
+      "rel": "standard",
+      "resource": "https://www.gov.uk/government/collections/algorithmic-transparency-recording-standard-hub"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://www.ncsc.gov.uk/collection/guidelines-secure-ai-system-development"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://www.mcdermottlaw.com/insights/colorado-ai-law-in-flux-comprehensive-replacement-bill-signed-after-federal-court-blocks-predecessors-enforcement/"
+    }
+  ]
 }

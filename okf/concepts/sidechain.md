@@ -19,7 +19,7 @@ requires:
   - urn:ngm:class:layer-1
   - urn:ngm:class:smart-contract
 enables:
-  - urn:ngm:class:cross-chain-interoperability
+  - urn:ngm:class:blockchain-interoperability
   - urn:ngm:class:asset-portability
   - urn:ngm:class:transaction-throughput
 dependsOn:
@@ -32,7 +32,7 @@ contrastsWith:
   - urn:ngm:class:state-channel
   - urn:ngm:class:plasma
 bridgesTo:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
 uses:
   - urn:ngm:class:cross-chain-bridge
   - urn:ngm:class:multisignature

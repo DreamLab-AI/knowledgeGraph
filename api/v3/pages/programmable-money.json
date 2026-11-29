@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Programmable Money is a form of digital currency in which the conditions governing the creation, transfer, and use of monetary units are encoded as executable logic\u2014typically within smart contracts on a public or permissioned blockchain\u2014and enforced autonomously without requiring trusted intermediaries. This enables payment instruments that can embed compliance rules, spending constraints, vesting schedules, or multi-party approval workflows directly into the currency itself, transforming money from a passive bearer instrument into an active, self-enforcing contractual construct. Central bank digital currencies (CBDCs), tokenised commercial bank deposits, DeFi stablecoins, and protocol-native assets are all instances of programmable money at different points on the decentralisation and trust spectrum. The paradigm extends the concept of money from a static store of value and medium of exchange into a substrate for encoding and automating financial relationships.",
+  "definition": "Programmable money is digital money whose creation, transfer or redemption is governed by executable code rather than by an intermediary's manual processing. Conditions such as allow-lists, time locks, spending limits, escrow release or automated liquidation are checked by software at the moment of payment. It covers tokenised bank deposits, regulated stablecoins, decentralised-finance tokens and central bank digital currencies, and ranges from programmable payments to restrictions on the money itself.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:digital-currency",
@@ -56,16 +56,12 @@
       {
         "id": "urn:ngm:class:consensus-mechanism",
         "label": "Consensus Mechanism"
-      },
-      {
-        "id": "urn:ngm:class:tokenization",
-        "label": "Tokenisation"
       }
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:decentralized-finance-de-fi",
-        "label": "Decentralized Finance (DeFi)"
+        "id": "urn:ngm:class:decentralised-finance",
+        "label": "Decentralised Finance"
       },
       {
         "id": "urn:ngm:class:payment-system",
@@ -90,8 +86,8 @@
         "label": "Cryptographic Hash Function"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       },
       {
         "id": "urn:ngm:class:digital-identity",
@@ -111,10 +107,6 @@
       {
         "id": "urn:ngm:class:money",
         "label": "Electronic Money"
-      },
-      {
-        "id": "urn:ngm:class:money",
-        "label": "Electronic Money"
       }
     ],
     "bridgesTo": [
@@ -127,7 +119,7 @@
         "label": "Machine Economy"
       },
       {
-        "id": "urn:ngm:class:multi-agent-systems",
+        "id": "urn:ngm:class:multi-agent-system",
         "label": "Multi-Agent Systems"
       }
     ],
@@ -147,10 +139,6 @@
       {
         "id": "urn:ngm:class:liquidity",
         "label": "Liquidity"
-      },
-      {
-        "id": "urn:ngm:class:decentralised-autonomous-organisation",
-        "label": "Decentralized Autonomous Organisation"
       },
       {
         "id": "urn:ngm:class:decentralised-autonomous-organisation",
@@ -249,8 +237,12 @@
         "label": "Digital Wallet"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
+      },
+      {
+        "id": "urn:ngm:class:payment-network",
+        "label": "Payment Network"
       },
       {
         "id": "urn:ngm:class:security-infrastructure",
@@ -267,28 +259,32 @@
       {
         "id": "urn:ngm:class:data-privacy",
         "label": "Data Privacy"
-      },
-      {
-        "id": "urn:ngm:class:identity-management",
-        "label": "Identity Management"
       }
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:cross-border-remittances",
-        "label": "Cross-Border Remittance"
-      },
-      {
         "id": "urn:ngm:class:digital-payments",
         "label": "Digital Payments"
+      },
+      {
+        "id": "urn:ngm:class:electronic-payments",
+        "label": "Electronic Payments"
       },
       {
         "id": "urn:ngm:class:financial-inclusion",
         "label": "Financial Inclusion"
       },
       {
+        "id": "urn:ngm:class:instant-settlement",
+        "label": "Instant Settlement"
+      },
+      {
         "id": "urn:ngm:class:micropayment",
         "label": "Micropayment"
+      },
+      {
+        "id": "urn:ngm:class:remittances",
+        "label": "Cross-Border Remittance"
       },
       {
         "id": "urn:ngm:class:virtual-transactions",
@@ -297,14 +293,6 @@
       {
         "id": "urn:ngm:class:central-bank-digital-currency",
         "label": "Central Bank Digital Currency"
-      },
-      {
-        "id": "urn:ngm:class:digital-asset",
-        "label": "Digital Asset"
-      },
-      {
-        "id": "urn:ngm:class:creator-monetization",
-        "label": "Creator Monetisation"
       }
     ],
     "dependsOn": [
@@ -359,6 +347,10 @@
         "label": "Decentralised Finance"
       },
       {
+        "id": "urn:ngm:class:financial-instruments",
+        "label": "Financial Instruments"
+      },
+      {
         "id": "urn:ngm:class:financial-technology",
         "label": "Financial Technology"
       },
@@ -381,16 +373,12 @@
       {
         "id": "urn:ngm:class:regulatory-compliance",
         "label": "Regulatory Compliance"
-      },
-      {
-        "id": "urn:ngm:class:supply-chain-finance",
-        "label": "Supply Chain Finance"
       }
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:application-programming-interface",
-        "label": "Application Programming Interface"
+        "id": "urn:ngm:class:api",
+        "label": "API"
       },
       {
         "id": "urn:ngm:class:blockchain",
@@ -473,8 +461,16 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:financial-instruments",
+        "label": "Financial Instruments"
+      },
+      {
         "id": "urn:ngm:class:payment-system",
         "label": "Payment System"
+      },
+      {
+        "id": "urn:ngm:class:sc-platform-and-environment",
+        "label": "Platform and Environment"
       },
       {
         "id": "urn:ngm:class:tokenization",
@@ -489,20 +485,12 @@
         "label": "Cryptocurrency"
       },
       {
-        "id": "urn:ngm:class:digital-economy",
-        "label": "Digital Economy"
-      },
-      {
         "id": "urn:ngm:class:insurtech",
         "label": "InsurTech"
       },
       {
         "id": "urn:ngm:class:neobank",
         "label": "Neobank"
-      },
-      {
-        "id": "urn:ngm:class:regulatory-compliance",
-        "label": "Regulatory Compliance"
       }
     ]
   },
@@ -529,16 +517,12 @@
       "label": "Cryptocurrency"
     },
     {
-      "slug": "decentralized-finance-de-fi",
-      "label": "Decentralized Finance (DeFi)"
+      "slug": "decentralised-finance",
+      "label": "decentralised finance"
     },
     {
       "slug": "digital-currency",
       "label": "Digital Currency"
-    },
-    {
-      "slug": "digital-money",
-      "label": "Digital Money"
     },
     {
       "slug": "distributed-ledger",
@@ -551,15 +535,68 @@
     {
       "slug": "x402-and-l402-payment-protocols",
       "label": "x402 and l402 payment protocols"
-    },
-    {
-      "slug": "x402-and-l402-payment-protocols",
-      "label": "x402 and l402 payment protocols"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://ethereum.org/en/developers/docs/standards/tokens/"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://docs.erc3643.org/erc-3643"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://ethereum.org/en/developers/docs/smart-contracts/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.redbridgedta.com/market-intelligence/project-agora-2-3-agora-and-competing-initiatives/"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://www.congress.gov/119/plaws/publ27/PLAW-119publ27.htm"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.morganlewis.com/pubs/2026/04/genius-act-implementation-key-proposals-and-what-comes-next"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-50.html"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.federalregister.gov/documents/2026/09/29/2026-19860/implementing-the-federal-reserve-boards-responsibilities-under-the-genius-act"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.fdic.gov/news/financial-institution-letters/2026/notice-proposed-rulemaking-establish-genius-act"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.trmlabs.com/reports-and-whitepapers/global-crypto-policy-review-outlook-2025-26"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.ecb.europa.eu/paym/target/pontes/html/index.en.html"
+    }
+  ]
 }

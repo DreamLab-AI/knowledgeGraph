@@ -21,7 +21,7 @@ dependsOn:
 implements:
   - urn:ngm:class:gradient-aggregation
 uses:
-  - urn:ngm:class:mpi
+  - urn:ngm:class:message-passing-interface
   - urn:ngm:class:infiniband
 supports:
   - urn:ngm:class:parameter-server

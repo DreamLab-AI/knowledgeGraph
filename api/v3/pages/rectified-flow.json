@@ -205,8 +205,24 @@
   "wikilinks": [],
   "backlinks": [
     {
-      "slug": "diffusion-models",
-      "label": "Diffusion Models"
+      "slug": "canny-edge-detection",
+      "label": "Canny Edge Detection"
+    },
+    {
+      "slug": "conditional-image-generation",
+      "label": "Conditional Image Generation"
+    },
+    {
+      "slug": "diffusion-model",
+      "label": "Diffusion Model"
+    },
+    {
+      "slug": "latent-diffusion-pipeline",
+      "label": "Latent Diffusion Pipeline"
+    },
+    {
+      "slug": "latent-tensor",
+      "label": "Latent Tensor"
     },
     {
       "slug": "proprietary-image-generation",

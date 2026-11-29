@@ -25,23 +25,22 @@ enables:
   - urn:ngm:class:anomaly-detection
 contrastsWith:
   - urn:ngm:class:sensor-data
-  - urn:ngm:class:sensor-data
 bridgesTo:
   - urn:ngm:class:edge-inference
   - urn:ngm:class:digital-twin
 uses:
-  - urn:ngm:class:imu
+  - urn:ngm:class:inertial-measurement-unit
   - urn:ngm:class:digital-signal-processing
   - urn:ngm:class:fir-filter
   - urn:ngm:class:iir-filter
 supports:
-  - urn:ngm:class:slam
+  - urn:ngm:class:simultaneous-localisation-and-mapping
   - urn:ngm:class:robot-operating-system
   - urn:ngm:class:predictive-maintenance
 partOf:
   - urn:ngm:class:data-acquisition
   - urn:ngm:class:robo-perception
-  - urn:ngm:class:robot-perception
+  - urn:ngm:class:robotics-perception
 relatedTo:
   - urn:ngm:class:accelerometer
   - urn:ngm:class:force-torque-sensor

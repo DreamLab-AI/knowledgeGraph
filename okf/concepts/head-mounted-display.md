@@ -4,7 +4,7 @@ type: Class
 title: Head-Mounted Display
 resource: urn:ngm:class:head-mounted-display
 domain: spatial-computing
-description: A head-mounted display (HMD) is a wearable optoelectronic device worn on the head that positions one or more display panels or optical projectors in front of the user's eyes, delivering immersive visual content for virtual reality, augmented reality, or mixed reality applications. HMDs incorporate dedicated optics — ranging from Fresnel lenses and pancake optics to diffractive waveguides — to focu
+description: A head-mounted display (HMD) is a wearable display device that holds one or more screens or optical projectors in front of the user's eyes and tracks the movement of the head, so that the image shown changes with the viewpoint. It is the principal hardware for virtual, augmented and mixed reality. Designs range from sealed headsets that block out the surroundings to transparent optical glasses and
 maturity: established
 quality: 0.74
 is-a:
@@ -14,7 +14,6 @@ hasPart:
   - urn:ngm:class:inertial-measurement-unit
   - urn:ngm:class:eye-tracking
   - urn:ngm:class:passthrough-camera
-  - urn:ngm:class:optical-systems
 requires:
   - urn:ngm:class:display-technology
   - urn:ngm:class:simultaneous-localisation-and-mapping
@@ -31,10 +30,9 @@ dependsOn:
 contrastsWith:
   - urn:ngm:class:virtual-environment
   - urn:ngm:class:flat-panel-display
-  - urn:ngm:class:virtual-environment
 bridgesTo:
   - urn:ngm:class:digital-twin
-  - urn:ngm:class:ai-inference
+  - urn:ngm:class:inference
   - urn:ngm:class:metaverse
 uses:
   - urn:ngm:class:foveated-rendering
@@ -48,9 +46,9 @@ standardizedBy:
 partOf:
   - urn:ngm:class:extended-reality-xr
   - urn:ngm:class:spatial-computing
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T22:00:00Z"}
 ---
 
 # Head-Mounted Display
 
-A head-mounted display (HMD) is a wearable optoelectronic device worn on the head that positions one or more display panels or optical projectors in front of the user's eyes, delivering immersive visual content for virtual reality, augmented reality, or mixed reality applications. HMDs incorporate dedicated optics — ranging from Fresnel lenses and pancake optics to diffractive waveguides — to focus near-focal-plane displays at a perceptually comfortable vergence distance, alongside inertial and visual tracking systems that measure head orientation and six-degrees-of-freedom position in real time. The design space spans sealed VR systems that fully occlude the real world, optical see-through AR waveguide systems that superimpose digital graphics onto the physical environment, and video-passthrough mixed reality headsets that combine high-fidelity camera streams with real-time scene reconstruction. HMDs serve as the primary platform through which users perceive and interact with spatial computing environments.
+A head-mounted display (HMD) is a wearable display device that holds one or more screens or optical projectors in front of the user's eyes and tracks the movement of the head, so that the image shown changes with the viewpoint. It is the principal hardware for virtual, augmented and mixed reality. Designs range from sealed headsets that block out the surroundings to transparent optical glasses and camera-based passthrough headsets.

@@ -32,8 +32,8 @@
         "label": "Depth Sensor"
       },
       {
-        "id": "urn:ngm:class:lidar-sensor",
-        "label": "LiDAR Sensor"
+        "id": "urn:ngm:class:lidar",
+        "label": "Lidar"
       },
       {
         "id": "urn:ngm:class:point-cloud-processing",
@@ -54,10 +54,6 @@
       {
         "id": "urn:ngm:class:photogrammetry-camera",
         "label": "Photogrammetry Camera"
-      },
-      {
-        "id": "urn:ngm:class:point-cloud-processing",
-        "label": "Point Cloud Processor"
       }
     ],
     "requires": [
@@ -86,10 +82,6 @@
       {
         "id": "urn:ngm:class:digital-twin-creation",
         "label": "Digital Twin Creation"
-      },
-      {
-        "id": "urn:ngm:class:3-d-generation",
-        "label": "3D Model Generation"
       },
       {
         "id": "urn:ngm:class:environment-reconstruction",
@@ -241,8 +233,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",
@@ -408,8 +400,8 @@
       "label": "ISO/IEC 17820"
     },
     {
-      "slug": "lidar-sensor",
-      "label": "LIDAR Sensor"
+      "slug": "lidar",
+      "label": "Lidar"
     },
     {
       "slug": "photogrammetry-camera",

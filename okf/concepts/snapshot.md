@@ -9,9 +9,8 @@ maturity: established
 quality: 0.72
 is-a:
   - urn:ngm:class:decentralised-finance
-  - urn:ngm:class:decentralised-finance-domain
 hasPart:
-  - urn:ngm:class:voting-systems
+  - urn:ngm:class:voting-system
   - urn:ngm:class:governance-proposal
 requires:
   - urn:ngm:class:ipfs
@@ -24,7 +23,7 @@ enables:
   - urn:ngm:class:quadratic-voting
   - urn:ngm:class:token-weighted-voting
 dependsOn:
-  - urn:ngm:class:blockchain-wallet
+  - urn:ngm:class:cryptocurrency-wallet
   - urn:ngm:class:smart-contract
 contrastsWith:
   - urn:ngm:class:on-chain-voting
@@ -33,9 +32,8 @@ bridgesTo:
   - urn:ngm:class:distributed-storage
   - urn:ngm:class:decentralised-identity
   - urn:ngm:class:gnosis-safe
-  - urn:ngm:class:governance-domain
 uses:
-  - urn:ngm:class:multisignature-wallets
+  - urn:ngm:class:multi-signature-wallet
   - urn:ngm:class:gnosis-safe
 supports:
   - urn:ngm:class:decentralised-governance

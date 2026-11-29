@@ -33,7 +33,7 @@ bridgesTo:
   - urn:ngm:class:mechanism-design
   - urn:ngm:class:algorithmic-market-design
 uses:
-  - urn:ngm:class:smart-contracts
+  - urn:ngm:class:smart-contract
   - urn:ngm:class:governance-token
   - urn:ngm:class:ethereum
   - urn:ngm:class:erc-20

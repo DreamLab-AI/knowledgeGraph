@@ -16,12 +16,11 @@ requires:
 enables:
   - urn:ngm:class:real-time
   - urn:ngm:class:telecollaboration
-  - urn:ngm:class:low-latency-networking
+  - urn:ngm:class:low-latency-network
   - urn:ngm:class:service-level-agreement
 dependsOn:
   - urn:ngm:class:packet-switching
   - urn:ngm:class:routing-protocol
-  - urn:ngm:class:routing
 implements:
   - urn:ngm:class:differentiated-services
   - urn:ngm:class:integrated-services
@@ -40,7 +39,6 @@ supports:
   - urn:ngm:class:cloud-computing
 standardizedBy:
   - urn:ngm:class:ietf
-  - urn:ngm:class:ieee-802-x
   - urn:ngm:class:ieee-802-x
 relatedTo:
   - urn:ngm:class:latency

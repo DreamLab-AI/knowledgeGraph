@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Sustainability reporting is the structured, standardised practice through which organisations disclose their environmental, social, and governance (ESG) performance to investors, regulators, and other stakeholders. It encompasses the measurement, aggregation, and public presentation of data covering greenhouse gas emissions (Scope 1, 2, and 3), resource use, labour practices, board diversity, and supply chain impacts in conformance with frameworks such as GRI, ISSB IFRS S1/S2, TCFD, and the EU Corporate Sustainability Reporting Directive (CSRD). The discipline bridges quantitative carbon accounting, qualitative narrative disclosure, and third-party assurance to enable comparable, decision-useful ESG information. Emerging technologies including AI-assisted data collection, blockchain-based provenance, and real-time sensor integration are reshaping how organisations assemble and verify material sustainability data.",
+  "definition": "Sustainability reporting is the regular public disclosure by an organisation of its environmental, social and governance performance and risks, covering matters such as greenhouse gas emissions, resource use, labour practice and supply chain impacts. It is produced against voluntary frameworks or mandatory standards, relies on measurement methods such as the GHG Protocol, and is increasingly subject to independent assurance so that investors, regulators and other stakeholders can compare organisations.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:corporate-governance",
@@ -43,10 +43,6 @@
       {
         "id": "urn:ngm:class:audit",
         "label": "Audit and Assurance"
-      },
-      {
-        "id": "urn:ngm:class:audit",
-        "label": "Audit and Assurance"
       }
     ],
     "enables": [
@@ -65,20 +61,12 @@
       {
         "id": "urn:ngm:class:stakeholder-engagement",
         "label": "Stakeholder Engagement"
-      },
-      {
-        "id": "urn:ngm:class:esg-investing",
-        "label": "ESG Investment"
       }
     ],
     "dependsOn": [
       {
         "id": "urn:ngm:class:scope-3-emissions",
         "label": "Scope 3 Emissions"
-      },
-      {
-        "id": "urn:ngm:class:emission-factors",
-        "label": "Emission Factor Databases"
       },
       {
         "id": "urn:ngm:class:emission-factors",
@@ -97,14 +85,6 @@
       {
         "id": "urn:ngm:class:global-reporting-initiative",
         "label": "Global Reporting Initiative"
-      },
-      {
-        "id": "urn:ngm:class:csrd-compliance",
-        "label": "CSRD"
-      },
-      {
-        "id": "urn:ngm:class:esg",
-        "label": "ESG Framework"
       },
       {
         "id": "urn:ngm:class:csrd-compliance",
@@ -396,6 +376,10 @@
         "label": "Risk Management"
       },
       {
+        "id": "urn:ngm:class:ai-governance",
+        "label": "AI Governance"
+      },
+      {
         "id": "urn:ngm:class:ai-governance-and-ethics",
         "label": "AI Governance and Ethics"
       },
@@ -406,10 +390,12 @@
       {
         "id": "urn:ngm:class:decentralised-autonomous-organisation",
         "label": "Decentralised Autonomous Organisation"
-      },
+      }
+    ],
+    "uses": [
       {
-        "id": "urn:ngm:class:data",
-        "label": "Data"
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -456,8 +442,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -476,28 +462,28 @@
         "label": "Stewardship"
       },
       {
+        "id": "urn:ngm:class:ai-governance",
+        "label": "AI Governance"
+      },
+      {
         "id": "urn:ngm:class:change-management",
         "label": "Change Management"
       },
       {
-        "id": "urn:ngm:class:enterprise-architecture",
-        "label": "Enterprise Architecture"
-      },
-      {
-        "id": "urn:ngm:class:regulatory-compliance",
-        "label": "Regulatory Compliance"
-      },
-      {
-        "id": "urn:ngm:class:compliance-monitoring",
-        "label": "Compliance Monitoring"
+        "id": "urn:ngm:class:corporate-governance",
+        "label": "Corporate Governance"
       },
       {
         "id": "urn:ngm:class:data-governance",
         "label": "Data Governance"
       },
       {
-        "id": "urn:ngm:class:software-engineering",
-        "label": "Software Engineering"
+        "id": "urn:ngm:class:enterprise-architecture",
+        "label": "Enterprise Architecture"
+      },
+      {
+        "id": "urn:ngm:class:governance",
+        "label": "Governance"
       }
     ]
   },
@@ -536,5 +522,77 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://www.globalreporting.org/standards/"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://ghgprotocol.org/corporate-standard"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://ghgprotocol.org/standards/scope-3-standard"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://www.fsb-tcfd.org/recommendations/"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://finance.ec.europa.eu/capital-markets-union-and-financial-markets/company-reporting-and-auditing/company-reporting/corporate-sustainability-reporting_en"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.consilium.europa.eu/en/press/press-releases/2026/02/24/council-signs-off-simplification-of-sustainability-reporting-and-due-diligence-requirements-to-boost-eu-competitiveness/pdf/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.europarl.europa.eu/legislative-train/spotlight-Simplification%202024-2029/file-first-omnibus-package-on-sustainability-proposal-amending-csrd-and-csddd"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.dechert.com/knowledge/onpoint/2026/9/simplification-in-action---eu-csrd-and-csddd-after-the-omnibus-i.html"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.corefiling.com/2026/09/22/csrd-omnibus-simplification-project/"
+    },
+    {
+      "id": "10",
+      "rel": "standard",
+      "resource": "https://www.ifrs.org/news-and-events/news/2025/12/issb-issues-targeted-amendments-ifrs-s2/"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://www.ifrs.org/content/dam/ifrs/publications/amendments/english/2025/issb-2025-1-amendments-ifrs-s2.pdf"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.ifrs.org/content/dam/ifrs/meetings/2026/november/gpf/ap1b-issb-update.pdf"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.global-acc.bdo.global/getmedia/af39ef24-0c30-41de-9ff3-814639952e8e/ISRB_2025_04_-final.pdf"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.frc.org.uk/docs/8926/html/"
+    }
+  ]
 }

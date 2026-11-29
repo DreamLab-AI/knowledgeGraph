@@ -13,11 +13,9 @@ hasPart:
   - urn:ngm:class:hnsw-index
   - urn:ngm:class:locality-sensitive-hashing
   - urn:ngm:class:inverted-index
-  - urn:ngm:class:approximate-nearest-neighbor
-  - urn:ngm:class:hnsw-index
-  - urn:ngm:class:inverted-index
+  - urn:ngm:class:nearest-neighbor-search
 requires:
-  - urn:ngm:class:vector-embedding
+  - urn:ngm:class:embedding
   - urn:ngm:class:distance-metric
 enables:
   - urn:ngm:class:semantic-search
@@ -33,7 +31,6 @@ contrastsWith:
 bridgesTo:
   - urn:ngm:class:spatial-index
   - urn:ngm:class:knowledge-graph-embedding
-  - urn:ngm:class:spatial-index
 uses:
   - urn:ngm:class:cosine-similarity
   - urn:ngm:class:euclidean-distance

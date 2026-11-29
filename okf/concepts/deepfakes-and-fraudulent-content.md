@@ -4,7 +4,7 @@ type: Class
 title: Deepfakes and fraudulent content
 resource: urn:ngm:class:deepfakes-and-fraudulent-content
 domain: artificial-intelligence
-description: Deepfakes and fraudulent content denote synthetic audio, image, video and text artefacts produced by deep generative models (notably GAN-based face-swap pipelines DeepFaceLab/Faceswap/StyleGAN3, diffusion-based face-conditioning ReActor/Roop/InstantID/PhotoMaker/IP-Adapter-Face, lip-sync video ge...
+description: "Deepfakes are synthetic images, video and audio, produced by deep generative models, that depict a real person saying or doing something they did not. Used adversarially, they underpin fraud, impersonation, election interference and non-consensual intimate imagery. The term covers face swaps, lip-synced video, cloned voices and real-time avatars. The same techniques also serve consensual uses, so "
 maturity: established
 quality: 0.52
 is-a:
@@ -18,7 +18,6 @@ is-a:
 hasPart:
   - urn:ngm:class:voice-cloning
   - urn:ngm:class:face-swap
-  - urn:ngm:class:voice-cloning
   - urn:ngm:class:lip-sync-generation
   - urn:ngm:class:real-time-avatar
   - urn:ngm:class:synthetic-identity-document
@@ -30,6 +29,7 @@ requires:
   - urn:ngm:class:generative-ai
   - urn:ngm:class:training-data
   - urn:ngm:class:target-identity-reference
+  - urn:ngm:class:generative-model
 enables:
   - urn:ngm:class:market-manipulation
   - urn:ngm:class:social-engineering
@@ -40,8 +40,8 @@ enables:
   - urn:ngm:class:reputation-attack
   - urn:ngm:class:kyc-bypass
 dependsOn:
-  - urn:ngm:class:generative-adversarial-networks
-  - urn:ngm:class:diffusion-models
+  - urn:ngm:class:generative-adversarial-network
+  - urn:ngm:class:diffusion-model
   - urn:ngm:class:autoencoder
   - urn:ngm:class:text-to-speech
   - urn:ngm:class:face-recognition
@@ -53,7 +53,6 @@ implements:
   - urn:ngm:class:identity-impersonation
   - urn:ngm:class:audiovisual-forgery
   - urn:ngm:class:real-time-puppetry
-  - urn:ngm:class:voice-cloning
 contrastsWith:
   - urn:ngm:class:shallowfake
   - urn:ngm:class:cgi-vfx
@@ -66,7 +65,6 @@ uses:
   - urn:ngm:class:node-based-diffusion-pipeline-interface
   - urn:ngm:class:face-swap
   - urn:ngm:class:deepfacelab
-  - urn:ngm:class:face-swap
   - urn:ngm:class:reactor
   - urn:ngm:class:heygen
   - urn:ngm:class:synthesia
@@ -82,7 +80,7 @@ standardizedBy:
   - urn:ngm:class:c2-pa
   - urn:ngm:class:eu-ai-act-regulatory-instrument-article-50
   - urn:ngm:class:iso-22144
-  - urn:ngm:class:uk-online-safety-act
+  - urn:ngm:class:online-safety-act-2023
   - urn:ngm:class:take-it-down-act
   - urn:ngm:class:china-deep-synthesis-provisions
   - urn:ngm:class:cai-coalition-for-content-provenance-and-authenticity
@@ -90,13 +88,14 @@ relatedTo:
   - urn:ngm:class:content-authenticity
   - urn:ngm:class:media-forensics
   - urn:ngm:class:ai-liability
-  - urn:ngm:class:ai-risks
+  - urn:ngm:class:ai-risk
   - urn:ngm:class:algorithmic-bias-and-variance
   - urn:ngm:class:cyber-security-and-cryptography
   - urn:ngm:class:election-integrity
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:cybersecurity
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T22:00:00Z"}
 ---
 
 # Deepfakes and fraudulent content
 
-Deepfakes and fraudulent content denote synthetic audio, image, video and text artefacts produced by deep generative models (notably GAN-based face-swap pipelines DeepFaceLab/Faceswap/StyleGAN3, diffusion-based face-conditioning ReActor/Roop/InstantID/PhotoMaker/IP-Adapter-Face, lip-sync video ge...
+Deepfakes are synthetic images, video and audio, produced by deep generative models, that depict a real person saying or doing something they did not. Used adversarially, they underpin fraud, impersonation, election interference and non-consensual intimate imagery. The term covers face swaps, lip-synced video, cloned voices and real-time avatars. The same techniques also serve consensual uses, so consent and disclosure, not technique, separate legitimate synthetic media from abuse.

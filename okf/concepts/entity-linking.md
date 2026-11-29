@@ -4,7 +4,7 @@ type: Class
 title: Entity Linking
 resource: urn:ngm:class:entity-linking
 domain: artificial-intelligence
-description: Entity linking is the natural language processing task of mapping mentions of entities in unstructured text to their corresponding unique identifiers in a target knowledge base such as Wikidata or a domain ontology. It combines candidate generation, which retrieves plausible referents for a surface form, with entity disambiguation, which selects the correct referent using contextual, semantic, and
+description: Entity linking is the natural language processing task of mapping each mention of an entity in running text to a unique identifier in a target knowledge base, such as a Wikidata item or a domain ontology concept. It differs from recognising that a span names an entity by choosing which entity is meant, resolving the ambiguity of one name denoting many things and one thing carrying many names. It u
 maturity: established
 quality: 0.62
 is-a:
@@ -66,7 +66,7 @@ supports:
   - urn:ngm:class:text-mining
   - urn:ngm:class:information-retrieval
   - urn:ngm:class:biomedical-nlp
-  - urn:ngm:class:dialogue-systems
+  - urn:ngm:class:dialogue-system
   - urn:ngm:class:content-recommendation
 standardizedBy:
   - urn:ngm:class:w3c-rdf
@@ -80,9 +80,9 @@ relatedTo:
   - urn:ngm:class:relation-extraction
   - urn:ngm:class:event-extraction
   - urn:ngm:class:slot-filling
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:47:38Z"}
 ---
 
 # Entity Linking
 
-Entity linking is the natural language processing task of mapping mentions of entities in unstructured text to their corresponding unique identifiers in a target knowledge base such as Wikidata or a domain ontology. It combines candidate generation, which retrieves plausible referents for a surface form, with entity disambiguation, which selects the correct referent using contextual, semantic, and popularity signals. The task resolves ambiguity where one surface form may denote many entities and one entity may be expressed by many surface forms. Entity linking is a foundational step in transforming free text into structured, machine-readable knowledge.
+Entity linking is the natural language processing task of mapping each mention of an entity in running text to a unique identifier in a target knowledge base, such as a Wikidata item or a domain ontology concept. It differs from recognising that a span names an entity by choosing which entity is meant, resolving the ambiguity of one name denoting many things and one thing carrying many names. It underpins knowledge graph construction, question answering and semantic search.

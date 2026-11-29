@@ -26,7 +26,7 @@ enables:
   - urn:ngm:class:transaction-approval
 dependsOn:
   - urn:ngm:class:data-quality-metrics
-  - urn:ngm:class:statistical-models
+  - urn:ngm:class:statistical-model
   - urn:ngm:class:validation-rules
 partOf:
   - urn:ngm:class:trust-infrastructure

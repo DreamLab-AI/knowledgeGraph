@@ -39,10 +39,6 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:code-generation",
-        "label": "Code Generation"
-      },
-      {
         "id": "urn:ngm:class:text-to-image",
         "label": "Text-to-Image"
       },
@@ -134,11 +130,6 @@
       "slug": "pre-trained-model"
     },
     {
-      "id": "urn:ngm:class:machine-learning-discipline-models",
-      "label": "Machine Learning Models",
-      "slug": "machine-learning-discipline-models"
-    },
-    {
       "id": "urn:ngm:class:model",
       "label": "Model",
       "slug": "model"
@@ -151,8 +142,8 @@
         "label": "Attention Mechanism"
       },
       {
-        "id": "urn:ngm:class:chain-of-thought-prompting",
-        "label": "Chain-of-Thought Prompting"
+        "id": "urn:ngm:class:chain-of-thought",
+        "label": "Chain of Thought"
       },
       {
         "id": "urn:ngm:class:embedding",
@@ -167,16 +158,16 @@
         "label": "Prompt Engineering"
       },
       {
+        "id": "urn:ngm:class:prompt-template",
+        "label": "Prompt Template"
+      },
+      {
         "id": "urn:ngm:class:tokenization",
         "label": "Tokenization"
       },
       {
-        "id": "urn:ngm:class:training-data",
-        "label": "Training Data"
-      },
-      {
-        "id": "urn:ngm:class:transformer-architecture",
-        "label": "Transformer Architecture"
+        "id": "urn:ngm:class:training-corpus",
+        "label": "Training Corpus"
       }
     ],
     "requires": [
@@ -375,12 +366,12 @@
         "label": "Telecollaboration"
       },
       {
-        "id": "urn:ngm:class:decentralised-storage",
-        "label": "Decentralised Storage"
+        "id": "urn:ngm:class:copyright",
+        "label": "Copyright"
       },
       {
-        "id": "urn:ngm:class:lightning-network",
-        "label": "Lightning Network"
+        "id": "urn:ngm:class:decentralised-storage",
+        "label": "Decentralised Storage"
       }
     ],
     "uses": [
@@ -389,8 +380,8 @@
         "label": "Attention Mechanism"
       },
       {
-        "id": "urn:ngm:class:chain-of-thought-prompting",
-        "label": "Chain-of-Thought Prompting"
+        "id": "urn:ngm:class:chain-of-thought",
+        "label": "Chain of Thought"
       },
       {
         "id": "urn:ngm:class:distributed-training",
@@ -423,12 +414,12 @@
         "label": "Agentic AI"
       },
       {
-        "id": "urn:ngm:class:agile-software-development",
-        "label": "Agile Software Development"
+        "id": "urn:ngm:class:agentic-workflow",
+        "label": "Agentic Workflow"
       },
       {
-        "id": "urn:ngm:class:automated-testing",
-        "label": "Automated Testing"
+        "id": "urn:ngm:class:agile-software-development",
+        "label": "Agile Software Development"
       },
       {
         "id": "urn:ngm:class:dev-sec-ops",
@@ -443,12 +434,12 @@
         "label": "Software Architecture"
       },
       {
-        "id": "urn:ngm:class:decentralized-ai",
-        "label": "Decentralized AI"
+        "id": "urn:ngm:class:test-automation",
+        "label": "Test Automation"
       },
       {
-        "id": "urn:ngm:class:federated-learning",
-        "label": "Federated Learning"
+        "id": "urn:ngm:class:decentralised-ai",
+        "label": "Decentralised Ai"
       }
     ],
     "standardizedBy": [
@@ -473,8 +464,8 @@
         "label": "ISO/IEC 22989:2022"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -505,10 +496,6 @@
         "label": "Agentic AI"
       },
       {
-        "id": "urn:ngm:class:automated-testing",
-        "label": "Automated Testing"
-      },
-      {
         "id": "urn:ngm:class:cli-multi-agent-systems",
         "label": "CLI Multi-Agent Systems"
       },
@@ -531,6 +518,10 @@
       {
         "id": "urn:ngm:class:llm-agents",
         "label": "LLM Agents"
+      },
+      {
+        "id": "urn:ngm:class:model",
+        "label": "Model"
       }
     ]
   },

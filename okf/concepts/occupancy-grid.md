@@ -21,13 +21,13 @@ contrastsWith:
   - urn:ngm:class:topological-map
   - urn:ngm:class:feature-map
 uses:
-  - urn:ngm:class:lidar-sensor
+  - urn:ngm:class:lidar
   - urn:ngm:class:sensor-fusion
   - urn:ngm:class:bayesian-inference
 partOf:
   - urn:ngm:class:metric-map
 relatedTo:
-  - urn:ngm:class:slam
+  - urn:ngm:class:simultaneous-localisation-and-mapping
   - urn:ngm:class:point-cloud
   - urn:ngm:class:costmap
   - urn:ngm:class:voxel-grid

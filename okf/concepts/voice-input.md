@@ -10,9 +10,9 @@ quality: 0.62
 is-a:
   - urn:ngm:class:multimodal-interaction
 hasPart:
-  - urn:ngm:class:speech-recognition
+  - urn:ngm:class:automatic-speech-recognition
 requires:
-  - urn:ngm:class:speech-recognition
+  - urn:ngm:class:automatic-speech-recognition
   - urn:ngm:class:perception-system
 enables:
   - urn:ngm:class:voice-user-interface
@@ -24,7 +24,7 @@ contrastsWith:
 bridgesTo:
   - urn:ngm:class:spatial-computing
 uses:
-  - urn:ngm:class:speech-recognition
+  - urn:ngm:class:automatic-speech-recognition
   - urn:ngm:class:machine-learning
 supports:
   - urn:ngm:class:immersive-interface

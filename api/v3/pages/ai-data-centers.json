@@ -39,8 +39,8 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:ai-inference-infrastructure",
-        "label": "AI Inference Infrastructure"
+        "id": "urn:ngm:class:inference-infrastructure",
+        "label": "Inference Infrastructure"
       },
       {
         "id": "urn:ngm:class:data-center-power-demand",
@@ -373,8 +373,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       },
       {
         "id": "urn:ngm:class:cloud-native-computing-foundation",

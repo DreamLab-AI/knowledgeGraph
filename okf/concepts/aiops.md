@@ -27,11 +27,10 @@ uses:
   - urn:ngm:class:deep-learning
   - urn:ngm:class:event-driven-architecture
 supports:
-  - urn:ngm:class:microservices-architecture
+  - urn:ngm:class:microservices
   - urn:ngm:class:monitoring-dashboard
 relatedTo:
   - urn:ngm:class:edge-computing
-  - urn:ngm:class:artificial-intelligence
   - urn:ngm:class:cloud-native-applications
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---

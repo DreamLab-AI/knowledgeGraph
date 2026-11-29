@@ -15,7 +15,6 @@ hasPart:
 enables:
   - urn:ngm:class:spatial-computing
   - urn:ngm:class:xr-hardware
-  - urn:ngm:class:spatial-computing-paradigm
 bridgesTo:
   - urn:ngm:class:sensor-input
 supports:

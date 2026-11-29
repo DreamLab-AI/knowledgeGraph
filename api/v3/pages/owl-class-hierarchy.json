@@ -70,14 +70,6 @@
       {
         "id": "urn:ngm:class:consistency-checking",
         "label": "Consistency Checking"
-      },
-      {
-        "id": "urn:ngm:class:classification",
-        "label": "Ontology Classification"
-      },
-      {
-        "id": "urn:ngm:class:inference",
-        "label": "Knowledge Inference"
       }
     ],
     "dependsOn": [
@@ -91,14 +83,6 @@
       }
     ],
     "implements": [
-      {
-        "id": "urn:ngm:class:owl-2-web-ontology-language",
-        "label": "W3C OWL Standard"
-      },
-      {
-        "id": "urn:ngm:class:description-logic",
-        "label": "SHOIQ Description Logic"
-      },
       {
         "id": "urn:ngm:class:owl-2-web-ontology-language",
         "label": "W3C OWL Standard"
@@ -144,10 +128,6 @@
       {
         "id": "urn:ngm:class:manchester-syntax",
         "label": "Manchester Syntax"
-      },
-      {
-        "id": "urn:ngm:class:turtle",
-        "label": "Turtle Syntax"
       }
     ],
     "supports": [
@@ -162,10 +142,6 @@
       {
         "id": "urn:ngm:class:ontology-alignment",
         "label": "Ontology Alignment"
-      },
-      {
-        "id": "urn:ngm:class:semantic-web",
-        "label": "Semantic Web"
       }
     ],
     "standardizedBy": [
@@ -175,10 +151,6 @@
       }
     ],
     "partOf": [
-      {
-        "id": "urn:ngm:class:owl-2-web-ontology-language",
-        "label": "OWL Ontology"
-      },
       {
         "id": "urn:ngm:class:owl-2-web-ontology-language",
         "label": "OWL Ontology"
@@ -329,8 +301,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       }
     ],
     "contrastsWith": [

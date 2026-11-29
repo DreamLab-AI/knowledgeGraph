@@ -403,7 +403,12 @@
     ]
   },
   "wikilinks": [],
-  "backlinks": [],
+  "backlinks": [
+    {
+      "slug": "world-bank",
+      "label": "World Bank"
+    }
+  ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,

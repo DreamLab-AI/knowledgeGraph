@@ -14,7 +14,7 @@ hasPart:
   - urn:ngm:class:localisation
   - urn:ngm:class:obstacle-avoidance
 requires:
-  - urn:ngm:class:slam
+  - urn:ngm:class:simultaneous-localisation-and-mapping
   - urn:ngm:class:sensor
 enables:
   - urn:ngm:class:autonomous-vehicle

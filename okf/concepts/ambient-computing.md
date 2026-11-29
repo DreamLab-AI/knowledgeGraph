@@ -25,7 +25,7 @@ contrastsWith:
 bridgesTo:
   - urn:ngm:class:artificial-intelligence
   - urn:ngm:class:robotics
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
 uses:
   - urn:ngm:class:internet-of-things
   - urn:ngm:class:edge-computing

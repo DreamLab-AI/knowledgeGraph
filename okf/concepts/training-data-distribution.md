@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Training Data Distribution
 resource: urn:ngm:class:training-data-distribution
-domain: ai
+domain: artificial-intelligence
 description: "Training data distribution refers to the statistical properties and compositional characteristics of the dataset used to train a machine learning model, including the relative frequencies of classes, the coverage of input feature space, the presence of rare or tail events, and the demographic or domain balance of examples. The training data distribution determines what patterns a model can learn, "
 maturity: established
 quality: 0.8

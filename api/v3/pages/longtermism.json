@@ -341,8 +341,8 @@
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:algorithmic-impact-assessment",
-        "label": "Algorithmic Impact Assessment"
+        "id": "urn:ngm:class:ai-impact-assessment",
+        "label": "AI Impact Assessment"
       },
       {
         "id": "urn:ngm:class:ethical-ai",

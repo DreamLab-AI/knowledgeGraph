@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Stablecoin regulation is the corpus of statutory, administrative, and supervisory rules that national and supranational authorities apply to Cryptocurrency|cryptocurrency tokens designed to maintain stable value relative to fiat currencies, commodities, or baskets of assets, spanning five con...",
+  "definition": "Stablecoin regulation is the body of statutes, supervisory rules and international standards that governs tokens designed to hold a stable value against a fiat currency or other reference asset. It sets who may issue such tokens, what reserves must back them, how holders redeem them, and how issuers, intermediaries and banks are supervised, with the aim of protecting holders, payment systems and financial stability. Regimes in force or being finalised in late 2026 differ in scope and detail.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:bc-governance-and-regulation",
@@ -60,8 +60,8 @@
         "label": "AML KYC Compliance"
       },
       {
-        "id": "urn:ngm:class:reserve-requirement",
-        "label": "Reserve Requirement"
+        "id": "urn:ngm:class:reserve-requirements",
+        "label": "Reserve Requirements"
       },
       {
         "id": "urn:ngm:class:redemption-right",
@@ -152,10 +152,6 @@
         "label": "Payment Stablecoin Issuance"
       },
       {
-        "id": "urn:ngm:class:decentralised-finance",
-        "label": "DeFi Integration"
-      },
-      {
         "id": "urn:ngm:class:cross-border-payments",
         "label": "Cross-Border Payment"
       }
@@ -208,20 +204,12 @@
         "label": "AML KYC Compliance"
       },
       {
-        "id": "urn:ngm:class:mi-ca-regulation",
-        "label": "MiCA Regulation"
-      },
-      {
-        "id": "urn:ngm:class:eu-mi-ca-regulation",
-        "label": "EU MiCA Regulation"
+        "id": "urn:ngm:class:mi-ca",
+        "label": "MiCA"
       },
       {
         "id": "urn:ngm:class:mas-scs-framework",
         "label": "MAS SCS Framework"
-      },
-      {
-        "id": "urn:ngm:class:fca",
-        "label": "FCA Regulatory Regime"
       }
     ],
     "contrastsWith": [
@@ -304,8 +292,8 @@
         "label": "Digital Identity Wallet"
       },
       {
-        "id": "urn:ngm:class:micropayments",
-        "label": "Micropayments"
+        "id": "urn:ngm:class:micropayment",
+        "label": "Micropayment"
       }
     ],
     "standardizedBy": [
@@ -330,8 +318,8 @@
         "label": "IOSCO"
       },
       {
-        "id": "urn:ngm:class:mas",
-        "label": "MAS"
+        "id": "urn:ngm:class:multi-agent-system",
+        "label": "Multi-Agent System"
       },
       {
         "id": "urn:ngm:class:occ",
@@ -365,16 +353,12 @@
         "label": "Decentralised Exchange"
       },
       {
-        "id": "urn:ngm:class:mi-ca-regulation",
-        "label": "MiCA Regulation"
+        "id": "urn:ngm:class:mi-ca",
+        "label": "MiCA"
       },
       {
-        "id": "urn:ngm:class:micropayments",
-        "label": "Micropayments"
-      },
-      {
-        "id": "urn:ngm:class:eu-mi-ca-regulation",
-        "label": "EU MiCA Regulation"
+        "id": "urn:ngm:class:micropayment",
+        "label": "Micropayment"
       },
       {
         "id": "urn:ngm:class:circle",
@@ -477,9 +461,9 @@
       "slug": "common-pool-resources"
     },
     {
-      "id": "urn:ngm:class:distributed-systems",
-      "label": "Distributed Systems",
-      "slug": "distributed-systems"
+      "id": "urn:ngm:class:distributed-system",
+      "label": "Distributed System",
+      "slug": "distributed-system"
     },
     {
       "id": "urn:ngm:class:institutional-economics",
@@ -497,14 +481,14 @@
       "slug": "coordination-mechanisms"
     },
     {
-      "id": "urn:ngm:class:digital-infrastructure",
-      "label": "Digital Infrastructure",
-      "slug": "digital-infrastructure"
-    },
-    {
       "id": "urn:ngm:class:economics",
       "label": "Economics",
       "slug": "economics"
+    },
+    {
+      "id": "urn:ngm:class:infra-computing-and-cloud",
+      "label": "Computing and Cloud",
+      "slug": "infra-computing-and-cloud"
     },
     {
       "id": "urn:ngm:class:resource-management",
@@ -525,11 +509,6 @@
       "id": "urn:ngm:class:information-theory",
       "label": "Information Theory",
       "slug": "information-theory"
-    },
-    {
-      "id": "urn:ngm:class:infra-computing-and-cloud",
-      "label": "Computing and Cloud",
-      "slug": "infra-computing-and-cloud"
     },
     {
       "id": "urn:ngm:class:social-science",
@@ -615,8 +594,8 @@
         "label": "Licensing"
       },
       {
-        "id": "urn:ngm:class:regulatory-frameworks",
-        "label": "Regulatory Frameworks"
+        "id": "urn:ngm:class:regulatory-framework",
+        "label": "Regulatory Framework"
       },
       {
         "id": "urn:ngm:class:algorithmic-transparency",
@@ -657,7 +636,7 @@
         "label": "Market Fairness"
       },
       {
-        "id": "urn:ngm:class:redress-procedure",
+        "id": "urn:ngm:class:redress-mechanism",
         "label": "Consumer Redress"
       },
       {
@@ -675,8 +654,12 @@
         "label": "Supervisory Authority"
       },
       {
-        "id": "urn:ngm:class:financial-action-task-force",
-        "label": "Financial Action Task Force"
+        "id": "urn:ngm:class:cryptocurrency",
+        "label": "Cryptocurrency"
+      },
+      {
+        "id": "urn:ngm:class:fatf",
+        "label": "FATF"
       },
       {
         "id": "urn:ngm:class:ai-governance",
@@ -693,10 +676,6 @@
       {
         "id": "urn:ngm:class:contract-law",
         "label": "Contract Law"
-      },
-      {
-        "id": "urn:ngm:class:data-protection",
-        "label": "Data Protection"
       }
     ],
     "implements": [
@@ -777,12 +756,12 @@
         "label": "Decentralised Finance"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       },
       {
-        "id": "urn:ngm:class:regtech",
-        "label": "RegTech"
+        "id": "urn:ngm:class:regulatory-technology",
+        "label": "Regulatory Technology"
       },
       {
         "id": "urn:ngm:class:anti-money-laundering",
@@ -793,22 +772,18 @@
         "label": "Stablecoin"
       },
       {
-        "id": "urn:ngm:class:decentralised-autonomous-organisation",
-        "label": "Decentralised Autonomous Organisation"
+        "id": "urn:ngm:class:product-liability",
+        "label": "Product Liability"
       },
       {
-        "id": "urn:ngm:class:smart-contract",
-        "label": "Smart Contract"
+        "id": "urn:ngm:class:decentralised-autonomous-organisation",
+        "label": "Decentralised Autonomous Organisation"
       }
     ],
     "uses": [
       {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
-      },
-      {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
       },
       {
         "id": "urn:ngm:class:algorithmic-auditing",
@@ -833,6 +808,10 @@
       {
         "id": "urn:ngm:class:market-investigations",
         "label": "Market Investigations"
+      },
+      {
+        "id": "urn:ngm:class:synthetic-content-detection",
+        "label": "Synthetic Content Detection"
       }
     ],
     "supports": [
@@ -871,10 +850,6 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:basel-committee",
-        "label": "Basel Committee"
-      },
-      {
         "id": "urn:ngm:class:basel-committee-on-banking-supervision",
         "label": "Basel Committee on Banking Supervision"
       },
@@ -899,8 +874,12 @@
         "label": "EU Consumer Protection Cooperation Network"
       },
       {
-        "id": "urn:ngm:class:financial-conduct-authority",
-        "label": "Financial Conduct Authority"
+        "id": "urn:ngm:class:ftc",
+        "label": "FTC"
+      },
+      {
+        "id": "urn:ngm:class:initial-coin-offering",
+        "label": "Initial Coin Offering"
       }
     ],
     "partOf": [
@@ -967,8 +946,8 @@
         "label": "Cybersecurity"
       },
       {
-        "id": "urn:ngm:class:securities-law",
-        "label": "Securities Law"
+        "id": "urn:ngm:class:regulation",
+        "label": "Regulation"
       }
     ]
   },
@@ -988,10 +967,6 @@
     {
       "slug": "capital-adequacy",
       "label": "Capital Adequacy"
-    },
-    {
-      "slug": "circle",
-      "label": "Circle"
     },
     {
       "slug": "circle",
@@ -1042,20 +1017,8 @@
       "label": "Financial Regulation"
     },
     {
-      "slug": "financial-regulation",
-      "label": "FinancialRegulationDomain"
-    },
-    {
       "slug": "financial-stability",
       "label": "Financial Stability"
-    },
-    {
-      "slug": "financial-stability-board",
-      "label": "Financial Stability Board"
-    },
-    {
-      "slug": "financial-stability-board",
-      "label": "Financial Stability Board"
     },
     {
       "slug": "financial-stability-board",
@@ -1086,7 +1049,7 @@
       "label": "Licensing Regime"
     },
     {
-      "slug": "mas",
+      "slug": "multi-agent-system",
       "label": "MAS"
     },
     {
@@ -1174,24 +1137,8 @@
       "label": "Tether"
     },
     {
-      "slug": "tether",
-      "label": "Tether"
-    },
-    {
       "slug": "unregulated-crypto",
       "label": "Unregulated Crypto"
-    },
-    {
-      "slug": "aml-kyc-compliance",
-      "label": "AML KYC Compliance"
-    },
-    {
-      "slug": "aml-kyc-compliance",
-      "label": "AML KYC Compliance"
-    },
-    {
-      "slug": "aml-kyc-compliance",
-      "label": "AML KYC Compliance"
     },
     {
       "slug": "aml-kyc-compliance",
@@ -1226,16 +1173,8 @@
       "label": "Cryptocurrency"
     },
     {
-      "slug": "cryptocurrency",
-      "label": "Cryptocurrency"
-    },
-    {
       "slug": "cryptography-security-and-privacy",
       "label": "Cryptography Security and Privacy"
-    },
-    {
-      "slug": "decentralized-exchange",
-      "label": "Decentralized Exchange"
     },
     {
       "slug": "decentralized-exchange",
@@ -1254,16 +1193,8 @@
       "label": "Distributed Ledger"
     },
     {
-      "slug": "eu-mi-ca-regulation",
-      "label": "EU MiCA Regulation"
-    },
-    {
-      "slug": "eu-mi-ca-regulation",
-      "label": "EU MiCA Regulation"
-    },
-    {
-      "slug": "eu-mi-ca-regulation",
-      "label": "EU MiCA Regulation"
+      "slug": "mi-ca",
+      "label": "MiCA"
     },
     {
       "slug": "governance-framework",
@@ -1274,7 +1205,7 @@
       "label": "Hash Function"
     },
     {
-      "slug": "micropayments",
+      "slug": "micropayment",
       "label": "Micropayments"
     },
     {
@@ -1304,5 +1235,142 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.fsb.org/2025/10/fsb-finds-significant-gaps-and-inconsistencies-in-implementation-of-crypto-and-stablecoin-recommendations/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.fsb.org/uploads/P161025-1.pdf"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2023/1114/oj/eng"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.mas.gov.sg/news/media-releases/2026/mas-consults-on-legislative-amendments-to-implement-stablecoin-regulatory-framework"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://www.bis.org/committees/bcbs/basel-framework/standard/sco/60/inforce/2026-01-01/published/2024-07-17"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://www.congress.gov/bill/119/s/1582"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://www.congress.gov/bill/119th-congress/senate-bill/1582/text"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.occ.treas.gov/news-issuances/bulletins/2026/bulletin-2026-50.html"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://www.federalregister.gov/documents/full_text/html/2026/10/23/2026-21706.html"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://news.bloomberglaw.com/daily-labor-report/stablecoin-platforms-face-a-genius-act-test-in-january-not-2028"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.esma.europa.eu/sites/default/files/2026-04/ESMA75-113276571-1679_Statement_on_the_end_of_transitional_periods_under_MiCA.pdf"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.eba.europa.eu/sites/default/files/2026-02/3b8b6f18-ca26-4ce1-83eb-d060276f3301/Opinion%20on%20the%20end%20of%20the%20NAL%20transition%20period.pdf"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.esma.europa.eu/sites/default/files/2026-09/ESMA75-113276571-1721_Response_to_the_EC_consultation_MiCA_regulation_review.pdf"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.fca.org.uk/publications/policy-statements/cryptoasset-regime"
+    },
+    {
+      "id": "15",
+      "rel": "standard",
+      "resource": "https://www.fca.org.uk/publication/policy/ps26-10.pdf"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.bankofengland.co.uk/paper/2026/boe-and-fcas-approach-to-joint-regulation-of-systemic-stablecoin-issuers"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.bankofengland.co.uk/paper/2025/cp/proposed-regulatory-regime-for-sterling-denominated-systemic-stablecoins"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.bankofengland.co.uk/news/2026/june/boe-launches-policy-statement-and-draft-rules-on-regulating-systemic-stablecoins"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.bankofengland.co.uk/paper/2026/ps/sterling-denominated-systemic-stablecoin"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/04/20260410-4/"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.hkma.gov.hk/eng/news-and-media/insight/2026/04/20260410/"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://www.mas.gov.sg/publications/consultations/2026/consultation-on-proposed-amendments-to-the-payment-services-act-for-stablecoin-regulation"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://frame.xyz/insights/japan-stablecoin-regulation/"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://policy.4pillars.io/japan.md"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://www.bis.org/media-releases/20240717-basel-committee-publishes-final-disclosure-framework-banks-cryptoasset-exposures-and-targeted"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://www.fatf-gafi.org/en/publications/Fatfrecommendations/targeted-updated-virtualassets-vasps-2026.html"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://ag.ny.gov/press-release/2021/attorney-general-james-ends-virtual-currency-trading-platform-bitfinexs-illegal"
+    }
+  ]
 }

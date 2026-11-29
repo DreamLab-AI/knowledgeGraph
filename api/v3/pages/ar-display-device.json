@@ -57,18 +57,6 @@
       {
         "id": "urn:ngm:class:spatial-computing",
         "label": "Spatial Computing"
-      },
-      {
-        "id": "urn:ngm:class:augmented-reality",
-        "label": "Augmented Reality Experiences"
-      },
-      {
-        "id": "urn:ngm:class:mixed-reality",
-        "label": "Mixed Reality Interaction"
-      },
-      {
-        "id": "urn:ngm:class:spatial-computing-paradigm",
-        "label": "Spatial Computing Paradigm"
       }
     ],
     "dependsOn": [],
@@ -231,8 +219,8 @@
         "label": "GPU"
       },
       {
-        "id": "urn:ngm:class:semiconductor-fabrication",
-        "label": "Semiconductor Fabrication"
+        "id": "urn:ngm:class:semiconductor-manufacturing",
+        "label": "Semiconductor Manufacturing"
       },
       {
         "id": "urn:ngm:class:supply-chain",
@@ -466,8 +454,8 @@
   ],
   "backlinks": [
     {
-      "slug": "augmented-reality-ar",
-      "label": "Augmented Reality (AR)"
+      "slug": "augmented-reality",
+      "label": "Augmented Reality"
     }
   ],
   "reviewBinding": {

@@ -22,7 +22,6 @@ enables:
   - urn:ngm:class:consensus-mechanism
   - urn:ngm:class:finality
   - urn:ngm:class:decentralised-network
-  - urn:ngm:class:finality
 dependsOn:
   - urn:ngm:class:slashing
   - urn:ngm:class:peer-to-peer-network
@@ -32,7 +31,7 @@ contrastsWith:
   - urn:ngm:class:proof-of-work
   - urn:ngm:class:light-client
 bridgesTo:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:game-theory
   - urn:ngm:class:fault-tolerance
 relatedTo:

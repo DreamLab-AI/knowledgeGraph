@@ -66,8 +66,8 @@
         "label": "Distributed Computing"
       },
       {
-        "id": "urn:ngm:class:training",
-        "label": "Training"
+        "id": "urn:ngm:class:model-training",
+        "label": "Model Training"
       }
     ]
   },
@@ -190,8 +190,8 @@
         "label": "Cloud Computing"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:orchestration",
@@ -290,6 +290,10 @@
       {
         "id": "urn:ngm:class:serverless-architecture",
         "label": "Serverless Computing"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -340,8 +344,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -425,6 +429,10 @@
     {
       "slug": "hardware-security",
       "label": "Hardware Security"
+    },
+    {
+      "slug": "mainframe-computing",
+      "label": "Mainframe Computing"
     },
     {
       "slug": "memory-hierarchy",

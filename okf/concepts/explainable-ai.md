@@ -14,7 +14,7 @@ hasPart:
   - urn:ngm:class:intrinsic-interpretability
   - urn:ngm:class:feature-attribution
 requires:
-  - urn:ngm:class:model-interpretability
+  - urn:ngm:class:interpretability
   - urn:ngm:class:algorithmic-transparency
 enables:
   - urn:ngm:class:ai-governance

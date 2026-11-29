@@ -23,7 +23,6 @@ enables:
   - urn:ngm:class:data-warehouse
   - urn:ngm:class:lakehouse-architecture
   - urn:ngm:class:real-time-analytics
-  - urn:ngm:class:lakehouse-architecture
 dependsOn:
   - urn:ngm:class:data-quality
   - urn:ngm:class:interoperability
@@ -38,7 +37,6 @@ uses:
   - urn:ngm:class:api-gateway
   - urn:ngm:class:message-broker
   - urn:ngm:class:data-pipeline
-  - urn:ngm:class:data-catalogue
   - urn:ngm:class:data-catalogue
 standardizedBy:
   - urn:ngm:class:sql

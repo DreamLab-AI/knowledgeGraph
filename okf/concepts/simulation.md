@@ -4,7 +4,7 @@ type: Class
 title: Simulation
 resource: urn:ngm:class:simulation
 domain: spatial-computing
-description: "Simulation is the computational reproduction of real-world systems, physical phenomena, or abstract processes through mathematical models that evolve over time, enabling experimentation, training, and prediction without risk to personnel or infrastructure. Simulations span a fidelity spectrum from simplified discrete-event models to high-fidelity continuous-physics environments powered by physics "
+description: Simulation is the use of an executable model to imitate how a real or hypothetical system behaves over time, so that its behaviour can be studied, predicted or rehearsed without acting on the system itself. Models range from simple rule sets and event queues to coupled physical solvers and learned neural generators. A simulation is judged by whether its outputs, checked against measurement, are go
 maturity: mature
 quality: 0.72
 is-a:
@@ -14,7 +14,7 @@ hasPart:
   - urn:ngm:class:state-machine
   - urn:ngm:class:sensor-model
 requires:
-  - urn:ngm:class:computational-model
+  - urn:ngm:class:computational-modelling
   - urn:ngm:class:real-time-computing
   - urn:ngm:class:high-performance-computing
 enables:
@@ -38,19 +38,18 @@ bridgesTo:
   - urn:ngm:class:spacecraft-thermal-model
 uses:
   - urn:ngm:class:physics-engine
-  - urn:ngm:class:render-pipeline
-  - urn:ngm:class:procedural-content-generation
+  - urn:ngm:class:rendering-pipeline
+  - urn:ngm:class:procedural-generation
   - urn:ngm:class:monte-carlo-methods
   - urn:ngm:class:agent-based-modelling
 relatedTo:
   - urn:ngm:class:virtual-reality
   - urn:ngm:class:mixed-reality
-  - urn:ngm:class:digital-twin
   - urn:ngm:class:augmented-reality
   - urn:ngm:class:supply-chain
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Simulation
 
-Simulation is the computational reproduction of real-world systems, physical phenomena, or abstract processes through mathematical models that evolve over time, enabling experimentation, training, and prediction without risk to personnel or infrastructure. Simulations span a fidelity spectrum from simplified discrete-event models to high-fidelity continuous-physics environments powered by physics engines, rendering pipelines, and stochastic solvers. In spatial computing and metaverse contexts, real-time simulation underpins immersive training, digital twin synchronisation, and AI agent incubation. Simulation outputs are validated against empirical data and uncertainty quantified to ensure transferability of findings to the real world.
+Simulation is the use of an executable model to imitate how a real or hypothetical system behaves over time, so that its behaviour can be studied, predicted or rehearsed without acting on the system itself. Models range from simple rule sets and event queues to coupled physical solvers and learned neural generators. A simulation is judged by whether its outputs, checked against measurement, are good enough for the decision or training task it supports.

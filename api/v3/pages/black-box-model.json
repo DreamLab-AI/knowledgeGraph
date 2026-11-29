@@ -9,18 +9,14 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A black-box model is a predictive system whose internal decision logic is opaque or too complex for a human to inspect directly, so it can only be understood through its inputs and outputs. Many high-performing machine-learning systems, such as deep neural networks and large ensembles, are black-box in nature, trading interpretability for accuracy. This opacity motivates post-hoc explanation techniques and contrasts with inherently interpretable white-box models where the reasoning is transparent.",
+  "definition": "A black-box model is a predictive system whose internal reasoning cannot be directly inspected or understood by a human, so that it is characterised only by the relationship between its inputs and outputs. Deep neural networks, large tree ensembles and foundation models are typical examples. Opacity arises from scale and non-linear composition rather than secrecy alone, and it is managed through post-hoc explanation, interpretability research, documentation and regulation.",
   "subClassOf": [
-    {
-      "id": "urn:ngm:class:model-interpretability",
-      "label": "Model Interpretability"
-    },
     {
       "id": "urn:ngm:class:machine-learning-discipline-model",
       "label": "Machine Learning Model"
@@ -48,8 +44,8 @@
         "label": "Input-Output Mapping"
       },
       {
-        "id": "urn:ngm:class:model-parameters",
-        "label": "Model Parameters"
+        "id": "urn:ngm:class:parameter",
+        "label": "Parameter"
       },
       {
         "id": "urn:ngm:class:feature-representation",
@@ -70,8 +66,8 @@
         "label": "Explainable AI"
       },
       {
-        "id": "urn:ngm:class:model-interpretability",
-        "label": "Model Interpretability"
+        "id": "urn:ngm:class:interpretability",
+        "label": "Interpretability"
       },
       {
         "id": "urn:ngm:class:post-hoc-explanation",
@@ -100,6 +96,22 @@
       {
         "id": "urn:ngm:class:accountability",
         "label": "Accountability"
+      },
+      {
+        "id": "urn:ngm:class:performance-metrics",
+        "label": "Performance Metrics"
+      },
+      {
+        "id": "urn:ngm:class:conformity-assessment",
+        "label": "Conformity Assessment"
+      },
+      {
+        "id": "urn:ngm:class:technical-documentation",
+        "label": "Technical Documentation"
+      },
+      {
+        "id": "urn:ngm:class:human-oversight",
+        "label": "Human Oversight"
       }
     ],
     "enables": [
@@ -409,29 +421,9 @@
       "slug": "artificial-intelligence"
     },
     {
-      "id": "urn:ngm:class:explainable-ai",
-      "label": "Explainable AI",
-      "slug": "explainable-ai"
-    },
-    {
       "id": "urn:ngm:class:machine-learning",
       "label": "Machine Learning",
       "slug": "machine-learning"
-    },
-    {
-      "id": "urn:ngm:class:machine-learning-discipline-models",
-      "label": "Machine Learning Models",
-      "slug": "machine-learning-discipline-models"
-    },
-    {
-      "id": "urn:ngm:class:ai-governance-and-ethics",
-      "label": "AI Governance and Ethics",
-      "slug": "ai-governance-and-ethics"
-    },
-    {
-      "id": "urn:ngm:class:ai-model-architecture",
-      "label": "AI Model Architecture",
-      "slug": "ai-model-architecture"
     },
     {
       "id": "urn:ngm:class:ai-research-area",
@@ -452,28 +444,12 @@
   "inheritedRelations": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:feature-importance",
-        "label": "Feature Importance"
+        "id": "urn:ngm:class:decision-tree",
+        "label": "Decision Tree"
       },
       {
-        "id": "urn:ngm:class:global-explanation",
-        "label": "Global Explanation"
-      },
-      {
-        "id": "urn:ngm:class:intrinsic-interpretability",
-        "label": "Intrinsic Interpretability"
-      },
-      {
-        "id": "urn:ngm:class:local-explanation",
-        "label": "Local Explanation"
-      },
-      {
-        "id": "urn:ngm:class:post-hoc-explanation",
-        "label": "Post Hoc Explanation"
-      },
-      {
-        "id": "urn:ngm:class:surrogate-model",
-        "label": "Surrogate Model"
+        "id": "urn:ngm:class:ensemble-methods",
+        "label": "Ensemble Method"
       },
       {
         "id": "urn:ngm:class:model-architecture",
@@ -482,24 +458,40 @@
       {
         "id": "urn:ngm:class:model-weights",
         "label": "Model Weights"
+      },
+      {
+        "id": "urn:ngm:class:neural-network",
+        "label": "Neural Network"
+      },
+      {
+        "id": "urn:ngm:class:support-vector-machine",
+        "label": "Support Vector Machine"
+      },
+      {
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
+      },
+      {
+        "id": "urn:ngm:class:deep-learning",
+        "label": "Deep Learning"
       }
     ],
     "requires": [
-      {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
-      },
-      {
-        "id": "urn:ngm:class:predictive-model",
-        "label": "Predictive Model"
-      },
       {
         "id": "urn:ngm:class:compute-infrastructure",
         "label": "Compute Infrastructure"
       },
       {
+        "id": "urn:ngm:class:feature-engineering",
+        "label": "Feature Engineering"
+      },
+      {
         "id": "urn:ngm:class:loss-function",
         "label": "Loss Function"
+      },
+      {
+        "id": "urn:ngm:class:model-training",
+        "label": "Model Training"
       },
       {
         "id": "urn:ngm:class:computational-infrastructure",
@@ -510,26 +502,22 @@
         "label": "Neural Network"
       },
       {
-        "id": "urn:ngm:class:algorithmic-transparency",
-        "label": "Algorithmic Transparency"
-      },
-      {
         "id": "urn:ngm:class:ai-infrastructure",
         "label": "AI Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:neural-network-architecture",
+        "label": "Neural Network Architecture"
       }
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
+        "id": "urn:ngm:class:anomaly-detection",
+        "label": "Anomaly Detection"
       },
       {
-        "id": "urn:ngm:class:algorithmic-accountability",
-        "label": "Algorithmic Accountability"
-      },
-      {
-        "id": "urn:ngm:class:human-ai-collaboration",
-        "label": "Human-AI Collaboration"
+        "id": "urn:ngm:class:automated-decision-making",
+        "label": "Automated Decision Making"
       },
       {
         "id": "urn:ngm:class:computer-vision",
@@ -548,18 +536,22 @@
         "label": "Natural Language Processing"
       },
       {
-        "id": "urn:ngm:class:reinforcement-learning",
-        "label": "Reinforcement Learning"
+        "id": "urn:ngm:class:pattern-recognition",
+        "label": "Pattern Recognition"
+      },
+      {
+        "id": "urn:ngm:class:predictive-analytics",
+        "label": "Predictive Analytics"
       }
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:supervised-learning",
-        "label": "Supervised Learning"
+        "id": "urn:ngm:class:data-preprocessing",
+        "label": "Data Preprocessing"
       },
       {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
+        "id": "urn:ngm:class:supervised-learning",
+        "label": "Supervised Learning"
       },
       {
         "id": "urn:ngm:class:data-pipeline",
@@ -568,10 +560,6 @@
       {
         "id": "urn:ngm:class:feature-engineering",
         "label": "Feature Engineering"
-      },
-      {
-        "id": "urn:ngm:class:data-preprocessing",
-        "label": "Data Preprocessing"
       },
       {
         "id": "urn:ngm:class:active-learning",
@@ -584,24 +572,20 @@
       {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
+      },
+      {
+        "id": "urn:ngm:class:probability-theory",
+        "label": "Probability Theory"
       }
     ],
     "implements": [
       {
-        "id": "urn:ngm:class:statistical-learning-theory",
-        "label": "Statistical Learning Theory"
-      },
-      {
-        "id": "urn:ngm:class:lime",
-        "label": "LIME"
-      },
-      {
-        "id": "urn:ngm:class:shap",
-        "label": "SHAP"
-      },
-      {
         "id": "urn:ngm:class:reinforcement-learning",
         "label": "Reinforcement Learning"
+      },
+      {
+        "id": "urn:ngm:class:statistical-learning-theory",
+        "label": "Statistical Learning Theory"
       },
       {
         "id": "urn:ngm:class:supervised-learning",
@@ -618,12 +602,20 @@
       {
         "id": "urn:ngm:class:attention-mechanism",
         "label": "Attention Mechanism"
+      },
+      {
+        "id": "urn:ngm:class:backpropagation",
+        "label": "Backpropagation"
+      },
+      {
+        "id": "urn:ngm:class:bayesian-inference",
+        "label": "Bayesian Inference"
       }
     ],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:model-complexity",
-        "label": "Model Complexity"
+        "id": "urn:ngm:class:expert-systems",
+        "label": "Expert System"
       },
       {
         "id": "urn:ngm:class:rule-based-systems",
@@ -632,24 +624,24 @@
       {
         "id": "urn:ngm:class:symbolic-ai",
         "label": "Symbolic AI"
-      },
-      {
-        "id": "urn:ngm:class:expert-systems",
-        "label": "Expert System"
       }
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:ai-regulation",
-        "label": "AI Regulation"
+        "id": "urn:ngm:class:artificial-intelligence",
+        "label": "Artificial Intelligence"
       },
       {
-        "id": "urn:ngm:class:clinical-decision-support",
-        "label": "Medical Decision Support"
+        "id": "urn:ngm:class:data",
+        "label": "Data"
       },
       {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
+      },
+      {
+        "id": "urn:ngm:class:robotics",
+        "label": "Robotics"
       },
       {
         "id": "urn:ngm:class:spatial-computing",
@@ -660,26 +652,26 @@
         "label": "Blockchain"
       },
       {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
-      },
-      {
         "id": "urn:ngm:class:telecollaboration",
         "label": "Telecollaboration"
       },
       {
-        "id": "urn:ngm:class:gdpr-compliance",
-        "label": "GDPR Compliance"
+        "id": "urn:ngm:class:association-rule-learning",
+        "label": "Association Rule Learning"
       }
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:lime",
-        "label": "LIME"
+        "id": "urn:ngm:class:cross-validation",
+        "label": "Cross-Validation"
       },
       {
         "id": "urn:ngm:class:deep-learning",
         "label": "Deep Learning"
+      },
+      {
+        "id": "urn:ngm:class:gradient-descent",
+        "label": "Gradient Descent"
       },
       {
         "id": "urn:ngm:class:supervised-learning",
@@ -690,10 +682,6 @@
         "label": "Transformer Architecture"
       },
       {
-        "id": "urn:ngm:class:causal-inference",
-        "label": "Causal Inference"
-      },
-      {
         "id": "urn:ngm:class:bayesian-inference",
         "label": "Bayesian Inference"
       },
@@ -702,48 +690,48 @@
         "label": "Feature Engineering"
       },
       {
-        "id": "urn:ngm:class:gradient-descent",
-        "label": "Gradient Descent"
+        "id": "urn:ngm:class:neural-network",
+        "label": "Neural Network"
       }
     ],
     "supports": [
       {
-        "id": "urn:ngm:class:algorithmic-bias",
-        "label": "Algorithmic Bias Detection"
-      },
-      {
-        "id": "urn:ngm:class:fairness",
-        "label": "Fairness"
-      },
-      {
-        "id": "urn:ngm:class:regulatory-compliance",
-        "label": "Regulatory Compliance"
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
       },
       {
         "id": "urn:ngm:class:edge-deployment",
         "label": "Edge Deployment"
       },
       {
-        "id": "urn:ngm:class:model-inference",
-        "label": "Model Inference"
+        "id": "urn:ngm:class:inference",
+        "label": "Inference"
       },
       {
-        "id": "urn:ngm:class:ai-governance-framework",
-        "label": "AI Governance Framework"
-      },
-      {
-        "id": "urn:ngm:class:ai-safety",
-        "label": "AI Safety"
+        "id": "urn:ngm:class:natural-language-processing",
+        "label": "Natural Language Processing"
       },
       {
         "id": "urn:ngm:class:decision-support",
         "label": "Decision Support"
+      },
+      {
+        "id": "urn:ngm:class:intelligent-automation",
+        "label": "Intelligent Automation"
+      },
+      {
+        "id": "urn:ngm:class:robotics",
+        "label": "Robotics"
+      },
+      {
+        "id": "urn:ngm:class:ai-ethics",
+        "label": "AI Ethics"
       }
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -760,30 +748,22 @@
         "label": "Machine Learning Pipeline"
       },
       {
-        "id": "urn:ngm:class:responsible-ai",
-        "label": "Responsible AI"
-      },
-      {
-        "id": "urn:ngm:class:trustworthy-ai",
-        "label": "Trustworthy AI"
-      },
-      {
         "id": "urn:ngm:class:artificial-intelligence",
         "label": "Artificial Intelligence"
       }
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:causal-inference",
-        "label": "Causal Inference"
-      },
-      {
-        "id": "urn:ngm:class:interpretable-ai",
-        "label": "Interpretable AI"
+        "id": "urn:ngm:class:ai-model-architecture",
+        "label": "AI Model Architecture"
       },
       {
         "id": "urn:ngm:class:federated-learning",
         "label": "Federated Learning"
+      },
+      {
+        "id": "urn:ngm:class:model-deployment",
+        "label": "Model Deployment"
       },
       {
         "id": "urn:ngm:class:model-evaluation",
@@ -798,12 +778,12 @@
         "label": "Knowledge Representation"
       },
       {
-        "id": "urn:ngm:class:model-deployment",
-        "label": "Model Deployment"
+        "id": "urn:ngm:class:ai-technique",
+        "label": "AI Technique"
       },
       {
-        "id": "urn:ngm:class:ai-governance-framework",
-        "label": "AI Governance Framework"
+        "id": "urn:ngm:class:ai-application",
+        "label": "AI Application"
       }
     ]
   },
@@ -814,17 +794,170 @@
       "label": "Algorithmic Accountability"
     },
     {
+      "slug": "feature-representation",
+      "label": "Feature Representation"
+    },
+    {
       "slug": "interpretable-ai",
       "label": "Interpretable AI"
     },
     {
       "slug": "intrinsic-interpretability",
       "label": "Intrinsic Interpretability"
+    },
+    {
+      "slug": "logistic-regression",
+      "label": "Logistic Regression"
+    },
+    {
+      "slug": "mathematical-model",
+      "label": "Mathematical Model"
+    },
+    {
+      "slug": "opaque-ai",
+      "label": "Opaque AI"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1602.04938"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1705.07874"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1811.10154"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1703.01365"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1711.11279"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1711.00399"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1902.10186"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1702.08608"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2309.08600"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://transformer-circuits.pub/2024/scaling-monosemanticity/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://transformer-circuits.pub/2025/attribution-graphs/methods.html"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1909.09223"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2007.04612"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.propublica.org/article/machine-bias-risk-assessments-in-criminal-sentencing"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1712.04248"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1902.02918"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1810.03993"
+    },
+    {
+      "id": "18",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/81230.html"
+    },
+    {
+      "id": "19",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1910754&ref=apar.tv"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.consilium.europa.eu/en/press/press-releases/2026/06/29/artificial-intelligence-council-gives-final-green-light-to-simplify-and-streamline-rules/"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62021CJ0634"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62022CJ0203"
+    },
+    {
+      "id": "24",
+      "rel": "standard",
+      "resource": "https://www.legislation.gov.uk/ukpga/2025/18/contents"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/explaining-decisions-made-with-artificial-intelligence/"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://www.bankofengland.co.uk/prudential-regulation/publication/2023/may/model-risk-management-principles-for-banks-ss"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://www.federalreserve.gov/supervisionreg/srletters/sr1107.htm"
+    }
+  ]
 }

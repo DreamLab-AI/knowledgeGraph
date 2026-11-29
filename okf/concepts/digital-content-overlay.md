@@ -11,10 +11,9 @@ is-a:
   - urn:ngm:class:sc-display-and-rendering
   - urn:ngm:class:augmented-reality
 requires:
-  - urn:ngm:class:slam
+  - urn:ngm:class:simultaneous-localisation-and-mapping
   - urn:ngm:class:display-hardware
   - urn:ngm:class:camera-systems
-  - urn:ngm:class:slam
 enables:
   - urn:ngm:class:spatial-annotation
   - urn:ngm:class:information-display

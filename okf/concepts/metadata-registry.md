@@ -21,7 +21,6 @@ enables:
   - urn:ngm:class:data-consistency
   - urn:ngm:class:data-interoperability
   - urn:ngm:class:regulatory-compliance
-  - urn:ngm:class:data-consistency
 dependsOn:
   - urn:ngm:class:data-catalogue
   - urn:ngm:class:master-data-management

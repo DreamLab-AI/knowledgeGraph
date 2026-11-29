@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Data augmentation is a machine learning technique that expands a training dataset by applying label-preserving transformations or synthesising new examples from existing data. Typical methods include geometric and photometric image transforms, noise injection, and generative model sampling such as GAN-produced samples, diffusion-model synthesis, and mixing-based strategies such as Mixup and CutMix. It improves model generalisation and robustness, mitigating overfitting when labelled data is scarce. Modern automated augmentation pipelines such as AutoAugment and RandAugment use reinforcement learning or random search to discover optimal policies, while 2024-2026 diffusion-based approaches such as DiffuseMix enable label-preserving generation of high-fidelity training examples that improve performance on imbalanced and low-resource benchmarks.",
+  "definition": "Data augmentation is the practice of enlarging or diversifying a training set by applying transformations that are expected to leave the target label unchanged, or by synthesising new examples from existing ones. It acts as an implicit regulariser that encodes known invariances, reduces overfitting, and improves generalisation and robustness when labelled data is scarce. Methods range from hand-written image, text and audio transforms to learned policies and generative models.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:machine-learning-discipline-technique",
@@ -68,8 +68,8 @@
         "label": "Feature-Space Augmentation"
       },
       {
-        "id": "urn:ngm:class:generative-adversarial-networks",
-        "label": "Generative Adversarial Networks"
+        "id": "urn:ngm:class:generative-adversarial-network",
+        "label": "Generative Adversarial Network"
       },
       {
         "id": "urn:ngm:class:variational-autoencoder",
@@ -108,16 +108,16 @@
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:model-generalisation",
-        "label": "Model Generalisation"
+        "id": "urn:ngm:class:generalisation",
+        "label": "Generalisation"
       },
       {
         "id": "urn:ngm:class:overfitting-prevention",
         "label": "Overfitting Prevention"
       },
       {
-        "id": "urn:ngm:class:model-robustness",
-        "label": "Model Robustness"
+        "id": "urn:ngm:class:robustness",
+        "label": "Robustness"
       },
       {
         "id": "urn:ngm:class:class-imbalance-mitigation",
@@ -173,8 +173,8 @@
     "bridgesTo": [],
     "uses": [
       {
-        "id": "urn:ngm:class:generative-adversarial-networks",
-        "label": "Generative Adversarial Networks"
+        "id": "urn:ngm:class:generative-adversarial-network",
+        "label": "Generative Adversarial Network"
       },
       {
         "id": "urn:ngm:class:variational-autoencoder",
@@ -231,8 +231,8 @@
         "label": "Natural Language Processing"
       },
       {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       },
       {
         "id": "urn:ngm:class:medical-imaging",
@@ -242,10 +242,6 @@
     "standardizedBy": [],
     "partOf": [],
     "relatedTo": [
-      {
-        "id": "urn:ngm:class:regularisation",
-        "label": "Regularisation"
-      },
       {
         "id": "urn:ngm:class:dropout",
         "label": "Dropout"
@@ -347,6 +343,10 @@
         "label": "Computational Infrastructure"
       },
       {
+        "id": "urn:ngm:class:neural-network-architecture",
+        "label": "Neural Network Architecture"
+      },
+      {
         "id": "urn:ngm:class:optimisation-algorithm",
         "label": "Optimisation Algorithm"
       },
@@ -357,16 +357,12 @@
       {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
-      },
-      {
-        "id": "urn:ngm:class:dataset-curation",
-        "label": "Dataset Curation"
       }
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
+        "id": "urn:ngm:class:fairness",
+        "label": "Fairness"
       },
       {
         "id": "urn:ngm:class:federated-learning",
@@ -377,8 +373,8 @@
         "label": "Deep Learning"
       },
       {
-        "id": "urn:ngm:class:generalisation",
-        "label": "Generalisation"
+        "id": "urn:ngm:class:adaptive-npcs",
+        "label": "Adaptive NPCs"
       },
       {
         "id": "urn:ngm:class:autonomous-system",
@@ -389,12 +385,12 @@
         "label": "Computer Vision"
       },
       {
-        "id": "urn:ngm:class:generative-ai",
-        "label": "Generative AI"
+        "id": "urn:ngm:class:content-generation",
+        "label": "Content Generation"
       },
       {
-        "id": "urn:ngm:class:natural-language-processing",
-        "label": "Natural Language Processing"
+        "id": "urn:ngm:class:generative-ai",
+        "label": "Generative AI"
       }
     ],
     "dependsOn": [
@@ -501,6 +497,10 @@
         "label": "Association Rule Learning"
       },
       {
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
+      },
+      {
         "id": "urn:ngm:class:data-governance",
         "label": "Data Governance"
       },
@@ -515,10 +515,6 @@
       {
         "id": "urn:ngm:class:smart-grid",
         "label": "Smart Grid"
-      },
-      {
-        "id": "urn:ngm:class:supply-chain-optimisation",
-        "label": "Supply Chain Optimisation"
       }
     ],
     "uses": [
@@ -591,8 +587,8 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -635,8 +631,8 @@
         "label": "Model Complexity"
       },
       {
-        "id": "urn:ngm:class:training",
-        "label": "Training"
+        "id": "urn:ngm:class:model-training",
+        "label": "Model Training"
       },
       {
         "id": "urn:ngm:class:federated-learning",
@@ -754,8 +750,8 @@
       "label": "Neural Architecture Search"
     },
     {
-      "slug": "speech-recognition",
-      "label": "Speech Recognition"
+      "slug": "automatic-speech-recognition",
+      "label": "Automatic Speech Recognition"
     },
     {
       "slug": "medical-imaging",
@@ -766,8 +762,8 @@
       "label": "Class Imbalance"
     },
     {
-      "slug": "model-robustness",
-      "label": "Model Robustness"
+      "slug": "robustness",
+      "label": "Robustness"
     },
     {
       "slug": "data-collection",
@@ -812,6 +808,10 @@
       "label": "controlnet"
     },
     {
+      "slug": "cross-lingual-transfer",
+      "label": "Cross-Lingual Transfer"
+    },
+    {
       "slug": "cross-validation",
       "label": "Cross-Validation"
     },
@@ -824,8 +824,16 @@
       "label": "Deep Generative Model"
     },
     {
-      "slug": "generative-adversarial-networks",
-      "label": "Generative Adversarial Networks"
+      "slug": "distribution-shift",
+      "label": "Distribution Shift"
+    },
+    {
+      "slug": "empirical-risk-minimisation",
+      "label": "Empirical Risk Minimisation"
+    },
+    {
+      "slug": "generative-adversarial-network",
+      "label": "Generative Adversarial Network"
     },
     {
       "slug": "noise-injection",
@@ -844,5 +852,147 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1710.09412"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1186/s40537-019-0197-0"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://papers.nips.cc/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1511.06709"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1708.04552"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1708.04896"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1905.04899"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1805.09501"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1909.13719"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2103.10158"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2002.05709"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://openaccess.thecvf.com/content/CVPR2024/html/Islam_DiffuseMix_Label-Preserving_Data_Augmentation_with_Diffusion_Models_CVPR_2024_paper.html"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://link.springer.com/article/10.1007/s10462-025-11116-x"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1806.05236"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1909.12220"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://openaccess.thecvf.com/content/CVPR2024/supplemental/Islam_DiffuseMix_Label-Preserving_Data_CVPR_2024_supplemental.pdf"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1901.11196"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2105.03075"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1904.08779"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1106.1813"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2004.10934"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2012.07177"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1505.04597"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1809.06839"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://albumentations.ai/docs/license/"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2405.09591"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://techxplore.com/news/2026-01-framework-conditions-augmentation-robustness.html"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41586-024-07566-y"
+    }
+  ]
 }

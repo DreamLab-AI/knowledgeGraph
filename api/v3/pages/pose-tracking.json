@@ -183,7 +183,7 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
@@ -223,6 +223,10 @@
     {
       "slug": "ar-display-device",
       "label": "Ar Display Device"
+    },
+    {
+      "slug": "tracking",
+      "label": "Tracking"
     }
   ],
   "reviewBinding": {

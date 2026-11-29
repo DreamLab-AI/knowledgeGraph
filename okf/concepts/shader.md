@@ -17,7 +17,7 @@ hasPart:
   - urn:ngm:class:tessellation-shader
   - urn:ngm:class:ray-generation-shader
 requires:
-  - urn:ngm:class:graphics-processing-unit
+  - urn:ngm:class:gpu
   - urn:ngm:class:shader-language
   - urn:ngm:class:gpu-driver
 enables:
@@ -30,7 +30,6 @@ contrastsWith:
 bridgesTo:
   - urn:ngm:class:inference
   - urn:ngm:class:neural-rendering
-  - urn:ngm:class:inference
 uses:
   - urn:ngm:class:rasterization
   - urn:ngm:class:texture-mapping

@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Classical planning is a branch of automated planning that computes a sequence of deterministic actions transforming a fully observable initial state into a state satisfying a goal condition. It assumes a single agent, discrete states, instantaneous actions with deterministic effects, and complete knowledge of the world. Problems are typically expressed in formalisms such as STRIPS or PDDL and solved by heuristic state-space search.",
+  "definition": "Classical planning is the branch of [[Automated Planning]] that finds a finite sequence of actions leading from a known initial state to a state satisfying a goal, under strong simplifying assumptions: a single agent, a discrete and fully observable world, deterministic actions and no explicit time. Problems are written in languages such as STRIPS and PDDL and solved mainly by heuristic state-space search, SAT encodings or plan-space methods.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:automated-planning",
@@ -104,6 +104,10 @@
       {
         "id": "urn:ngm:class:formal-logic",
         "label": "Formal Logic"
+      },
+      {
+        "id": "urn:ngm:class:heuristic-function",
+        "label": "Heuristic Function"
       }
     ],
     "implements": [
@@ -271,10 +275,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:search-algorithms",
-        "label": "Search Algorithms"
-      },
-      {
         "id": "urn:ngm:class:computational-infrastructure",
         "label": "Computational Infrastructure"
       },
@@ -314,10 +314,6 @@
       }
     ],
     "dependsOn": [
-      {
-        "id": "urn:ngm:class:heuristic-function",
-        "label": "Heuristic Function"
-      },
       {
         "id": "urn:ngm:class:optimisation",
         "label": "Optimization"
@@ -411,10 +407,6 @@
         "label": "Markov Decision Process"
       },
       {
-        "id": "urn:ngm:class:planning-and-scheduling",
-        "label": "Scheduling"
-      },
-      {
         "id": "urn:ngm:class:temporal-reasoning",
         "label": "Temporal Reasoning"
       },
@@ -423,7 +415,7 @@
         "label": "Heuristic Search"
       },
       {
-        "id": "urn:ngm:class:multi-agent-systems",
+        "id": "urn:ngm:class:multi-agent-system",
         "label": "Multi-Agent Systems"
       },
       {
@@ -437,6 +429,10 @@
       {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
+      },
+      {
+        "id": "urn:ngm:class:ai-technique",
+        "label": "AI Technique"
       }
     ]
   },
@@ -580,5 +576,122 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://ijcai.org/proceedings/1971/63"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://www.cs.cmu.edu/afs/cs/project/jair/pub/volume20/fox03a.pdf"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://apice.unibo.it/bin/view/Publication/PlanningcomplexityAi69"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://ijcai.org/proceedings/1995/211"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://users.aalto.fi/~rintanj1/satplan.html"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.cs.toronto.edu/~sheila/2542/s14/A1/bonetgeffner-heusearch-aij01.pdf"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1106.0675"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://ai.dmi.unibas.ch/papers/helmert-domshlak-icaps2009.pdf"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/pdf/10.1613/jair.1.16869?download=true"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.jair.org/index.php/jair/article/download/10457/25068/19419"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://github.com/aibasel/downward/blob/main/CHANGES.md"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/pdf/1401.3839"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://aaai.org/papers/00333-13699-rosplan-planning-in-the-robot-operating-system/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://onlinelibrary.wiley.com/doi/abs/10.1002/aaai.12169"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://ipc2023-classical.github.io/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.icaps-conference.org/competitions/"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://ar5iv.labs.arxiv.org/html/2304.11477"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2206.10498v4"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://ar5iv.labs.arxiv.org/html/2511.09378"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2503.18809"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2501.18784v3"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2603.06064v1"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://icaps25.icaps-conference.org/program/ws_overview/"
+    }
+  ]
 }

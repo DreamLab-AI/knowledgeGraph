@@ -86,10 +86,6 @@
       {
         "id": "urn:ngm:class:query-optimization",
         "label": "Query Optimisation"
-      },
-      {
-        "id": "urn:ngm:class:optimisation",
-        "label": "Query Optimisation"
       }
     ],
     "standardizedBy": [],
@@ -101,10 +97,6 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:relational-database",
-        "label": "Relational Database"
-      },
-      {
         "id": "urn:ngm:class:database-management-system",
         "label": "Database Management System"
       },
@@ -114,10 +106,6 @@
       },
       {
         "id": "urn:ngm:class:query-optimization",
-        "label": "Query Optimisation"
-      },
-      {
-        "id": "urn:ngm:class:optimisation",
         "label": "Query Optimisation"
       }
     ]
@@ -166,6 +154,14 @@
         "label": "Transaction"
       },
       {
+        "id": "urn:ngm:class:query-optimiser",
+        "label": "Query Optimiser"
+      },
+      {
+        "id": "urn:ngm:class:query-processor",
+        "label": "Query Processor"
+      },
+      {
         "id": "urn:ngm:class:data-catalogue",
         "label": "Data Catalogue"
       },
@@ -184,14 +180,6 @@
       {
         "id": "urn:ngm:class:data-lineage",
         "label": "Data Lineage"
-      },
-      {
-        "id": "urn:ngm:class:data-pipeline",
-        "label": "Data Pipeline"
-      },
-      {
-        "id": "urn:ngm:class:data-quality",
-        "label": "Data Quality"
       }
     ],
     "requires": [
@@ -202,6 +190,10 @@
       {
         "id": "urn:ngm:class:sql",
         "label": "SQL"
+      },
+      {
+        "id": "urn:ngm:class:concurrency-control",
+        "label": "Concurrency Control"
       },
       {
         "id": "urn:ngm:class:access-control",
@@ -222,10 +214,6 @@
       {
         "id": "urn:ngm:class:hardware",
         "label": "Hardware"
-      },
-      {
-        "id": "urn:ngm:class:operating-system",
-        "label": "Operating System"
       }
     ],
     "enables": [
@@ -284,6 +272,10 @@
     ],
     "bridgesTo": [
       {
+        "id": "urn:ngm:class:access-control",
+        "label": "Access Control"
+      },
+      {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
       },
@@ -310,16 +302,24 @@
       {
         "id": "urn:ngm:class:governance",
         "label": "Governance"
-      },
-      {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
       }
     ],
     "uses": [
       {
         "id": "urn:ngm:class:sql",
         "label": "SQL"
+      },
+      {
+        "id": "urn:ngm:class:b-tree-index",
+        "label": "B-Tree Index"
+      },
+      {
+        "id": "urn:ngm:class:write-ahead-logging",
+        "label": "Write-Ahead Logging"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -330,6 +330,14 @@
       {
         "id": "urn:ngm:class:data-quality",
         "label": "Data Quality"
+      },
+      {
+        "id": "urn:ngm:class:acid-properties",
+        "label": "ACID Properties"
+      },
+      {
+        "id": "urn:ngm:class:data-integrity",
+        "label": "Data Integrity"
       },
       {
         "id": "urn:ngm:class:ai-infrastructure",
@@ -346,14 +354,6 @@
       {
         "id": "urn:ngm:class:fault-tolerance",
         "label": "Fault Tolerance"
-      },
-      {
-        "id": "urn:ngm:class:high-availability",
-        "label": "High Availability"
-      },
-      {
-        "id": "urn:ngm:class:scalability",
-        "label": "Scalability"
       }
     ],
     "standardizedBy": [
@@ -370,8 +370,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -394,6 +394,14 @@
         "label": "Digital Taxonomy Registry"
       },
       {
+        "id": "urn:ngm:class:distributed-databases",
+        "label": "Distributed Databases"
+      },
+      {
+        "id": "urn:ngm:class:triple-store",
+        "label": "Triple Store"
+      },
+      {
         "id": "urn:ngm:class:data-architecture",
         "label": "Data Architecture"
       },
@@ -404,14 +412,6 @@
       {
         "id": "urn:ngm:class:distributed-system",
         "label": "Distributed System"
-      },
-      {
-        "id": "urn:ngm:class:etl-pipeline",
-        "label": "ETL"
-      },
-      {
-        "id": "urn:ngm:class:information-management",
-        "label": "Information Management"
       }
     ]
   },

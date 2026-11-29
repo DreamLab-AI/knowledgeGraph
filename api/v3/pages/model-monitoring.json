@@ -42,8 +42,8 @@
         "label": "Model Deployment"
       },
       {
-        "id": "urn:ngm:class:model-inference",
-        "label": "Model Inference"
+        "id": "urn:ngm:class:inference",
+        "label": "Inference"
       }
     ],
     "enables": [
@@ -405,10 +405,6 @@
         "label": "CI/CD"
       },
       {
-        "id": "urn:ngm:class:ci-cd-automation",
-        "label": "CI/CD"
-      },
-      {
         "id": "urn:ngm:class:cloud-computing",
         "label": "Cloud Computing"
       },
@@ -431,6 +427,10 @@
       {
         "id": "urn:ngm:class:workflow-orchestration",
         "label": "Workflow Orchestration"
+      },
+      {
+        "id": "urn:ngm:class:density-estimation",
+        "label": "Density Estimation"
       }
     ],
     "supports": [
@@ -473,12 +473,12 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -563,6 +563,10 @@
     {
       "slug": "decision-engine",
       "label": "Decision Engine"
+    },
+    {
+      "slug": "distribution-shift",
+      "label": "Distribution Shift"
     }
   ],
   "reviewBinding": {

@@ -8,7 +8,7 @@ description: "The Academy Software Foundation (ASWF) is a neutral, vendor-indepe
 maturity: established
 quality: 0.62
 is-a:
-  - urn:ngm:class:standards-organization
+  - urn:ngm:class:standards-body
 hasPart:
   - urn:ngm:class:open-source-software
 enables:

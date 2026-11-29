@@ -254,8 +254,8 @@
         "label": "Smart Contract"
       },
       {
-        "id": "urn:ngm:class:decentralized-exchange-dex",
-        "label": "Decentralized Exchange (DEX)"
+        "id": "urn:ngm:class:decentralised-exchange",
+        "label": "Decentralised Exchange"
       },
       {
         "id": "urn:ngm:class:computer-vision",

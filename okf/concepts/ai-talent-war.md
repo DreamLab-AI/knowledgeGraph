@@ -3,8 +3,8 @@ okf_version: "0.2"
 type: Class
 title: AI Talent War
 resource: urn:ngm:class:ai-talent-war
-domain: ai
-description: The intensely competitive global contest among technology companies, research institutions, and nation-states to attract, retain, and concentrate the scarce pool of highly skilled AI researchers and engineers. The competition manifests through escalating compensation packages, aggressive academic recruitment, strategic immigration policy, and corporate acquisitions of talent-rich startups. Because
+domain: artificial-intelligence
+description: The AI talent war is the competition among technology companies, universities and governments to recruit and keep the small group of researchers and engineers able to build frontier artificial intelligence systems. It is fought through compensation, equity structures, acquisitions that are really hiring deals, immigration policy and research funding, and it matters beyond the labour market because
 maturity: established
 quality: 0.88
 is-a:
@@ -28,7 +28,7 @@ requires:
 enables:
   - urn:ngm:class:frontier-model-training
   - urn:ngm:class:technological-leadership
-  - urn:ngm:class:ai-model-development
+  - urn:ngm:class:ai-development
   - urn:ngm:class:national-security-advantage
   - urn:ngm:class:ai-sovereignty
   - urn:ngm:class:economic-competitiveness
@@ -39,7 +39,7 @@ dependsOn:
   - urn:ngm:class:geopolitics
   - urn:ngm:class:reinforcement-learning-from-human-feedback
 implements:
-  - urn:ngm:class:national-ai-strategies
+  - urn:ngm:class:national-ai-strategy
   - urn:ngm:class:ai-policy
   - urn:ngm:class:export-controls
   - urn:ngm:class:immigration-policy
@@ -60,22 +60,20 @@ supports:
   - urn:ngm:class:technological-leadership
 standardizedBy:
   - urn:ngm:class:ai-policy
-  - urn:ngm:class:national-ai-strategies
+  - urn:ngm:class:national-ai-strategy
 relatedTo:
   - urn:ngm:class:ai-talent
   - urn:ngm:class:frontier-ai
-  - urn:ngm:class:geopolitics
   - urn:ngm:class:anthropic
   - urn:ngm:class:google-ai-technology-corporation-deep-mind
   - urn:ngm:class:openai-research-organisation
   - urn:ngm:class:meta-ai
   - urn:ngm:class:ai-investment
   - urn:ngm:class:export-controls
-  - urn:ngm:class:technology-race
-  - urn:ngm:class:national-ai-strategies
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:national-ai-strategy
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:48:39Z"}
 ---
 
 # AI Talent War
 
-The intensely competitive global contest among technology companies, research institutions, and nation-states to attract, retain, and concentrate the scarce pool of highly skilled AI researchers and engineers. The competition manifests through escalating compensation packages, aggressive academic recruitment, strategic immigration policy, and corporate acquisitions of talent-rich startups. Because frontier AI capability is tightly coupled to the concentration of top research talent, this competition is simultaneously an economic, geopolitical, and strategic-security phenomenon.
+The AI talent war is the competition among technology companies, universities and governments to recruit and keep the small group of researchers and engineers able to build frontier artificial intelligence systems. It is fought through compensation, equity structures, acquisitions that are really hiring deals, immigration policy and research funding, and it matters beyond the labour market because frontier capability depends on scarce people as well as on compute and data.

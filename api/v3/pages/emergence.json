@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Emergence is the cross-disciplinary phenomenon in which qualitatively novel structures, behaviours, capabilities or properties arise at a higher level of organisation in a system as a non-trivial collective consequence of the interactions among its lower-level constituents, where the macro-level ...",
+  "definition": "Emergence is the arising of properties, patterns or behaviours at the level of a whole system that its components do not have on their own and that appear only through their interaction. It is usually divided into weak emergence, where the higher-level property is unexpected but can in principle be derived or simulated from the low-level rules, and strong emergence, where it cannot be deduced from the low-level facts even in principle.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:infra-computing-and-cloud",
@@ -142,8 +142,8 @@
         "label": "Network Theory"
       },
       {
-        "id": "urn:ngm:class:dynamical-systems-theory",
-        "label": "Dynamical Systems Theory"
+        "id": "urn:ngm:class:dynamical-systems",
+        "label": "Dynamical Systems"
       },
       {
         "id": "urn:ngm:class:information-theory",
@@ -154,8 +154,8 @@
         "label": "Non-Linear Dynamics"
       },
       {
-        "id": "urn:ngm:class:stochastic-processes",
-        "label": "Stochastic Processes"
+        "id": "urn:ngm:class:stochastic-process",
+        "label": "Stochastic Process"
       }
     ],
     "implements": [
@@ -214,8 +214,8 @@
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:agent-based-models",
-        "label": "Agent-Based Models"
+        "id": "urn:ngm:class:agent-based-modelling",
+        "label": "Agent-Based Modelling"
       },
       {
         "id": "urn:ngm:class:cellular-automata",
@@ -327,6 +327,10 @@
       {
         "id": "urn:ngm:class:supervenience",
         "label": "Supervenience"
+      },
+      {
+        "id": "urn:ngm:class:complex-adaptive-systems",
+        "label": "Complex Adaptive Systems"
       }
     ]
   },
@@ -379,8 +383,8 @@
         "label": "GPU Compute"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:quantum-computing",
@@ -427,6 +431,10 @@
         "label": "Distributed Collaboration"
       },
       {
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
+      },
+      {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
       },
@@ -435,16 +443,12 @@
         "label": "Spatial Computing"
       },
       {
+        "id": "urn:ngm:class:technology-ecosystem",
+        "label": "Technology Ecosystem"
+      },
+      {
         "id": "urn:ngm:class:autonomous-system",
         "label": "Autonomous System"
-      },
-      {
-        "id": "urn:ngm:class:decision-support",
-        "label": "Decision Support"
-      },
-      {
-        "id": "urn:ngm:class:intelligent-automation",
-        "label": "Intelligent Automation"
       }
     ],
     "contrastsWith": [
@@ -479,6 +483,12 @@
         "label": "Telecollaboration"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:fault-tolerance",
@@ -499,8 +509,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -525,16 +535,16 @@
         "label": "Edge Computing"
       },
       {
-        "id": "urn:ngm:class:microservices",
-        "label": "Microservices"
+        "id": "urn:ngm:class:infra-computing-and-cloud",
+        "label": "Computing and Cloud"
       },
       {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
+        "id": "urn:ngm:class:infrastructure-as-code",
+        "label": "Infrastructure as Code"
       },
       {
-        "id": "urn:ngm:class:ai-technique",
-        "label": "AI Technique"
+        "id": "urn:ngm:class:kubernetes",
+        "label": "Kubernetes"
       }
     ]
   },
@@ -546,10 +556,6 @@
     {
       "slug": "agent-based-modelling",
       "label": "Agent-Based Modelling"
-    },
-    {
-      "slug": "agent-based-models",
-      "label": "Agent-Based Models"
     },
     {
       "slug": "aggregative-property",
@@ -684,8 +690,8 @@
       "label": "Downward Causation"
     },
     {
-      "slug": "dynamical-systems-theory",
-      "label": "Dynamical Systems Theory"
+      "slug": "dynamical-systems",
+      "label": "Dynamical Systems"
     },
     {
       "slug": "energy-or-information-flow",
@@ -1038,8 +1044,8 @@
       "label": "Agent-Based Modelling"
     },
     {
-      "slug": "agent-based-models",
-      "label": "Agent-Based Models"
+      "slug": "artificial-life",
+      "label": "Artificial Life"
     },
     {
       "slug": "complex-adaptive-systems",
@@ -1062,8 +1068,16 @@
       "label": "Model Training"
     },
     {
+      "slug": "self-organised-criticality",
+      "label": "Self-Organised Criticality"
+    },
+    {
       "slug": "singularity",
       "label": "Singularity"
+    },
+    {
+      "slug": "social-simulation",
+      "label": "Social Simulation"
     },
     {
       "slug": "training-and-fine-tuning",
@@ -1074,5 +1088,222 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "chalmers-varieties",
+      "rel": "reference",
+      "resource": "https://www.consc.net/papers/granada.html"
+    },
+    {
+      "id": "wikipedia-emergence",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Emergence"
+    },
+    {
+      "id": "templeton-what-is-emergence",
+      "rel": "reference",
+      "resource": "https://www.templeton.org/news/what-is-emergence"
+    },
+    {
+      "id": "sebok-emergence",
+      "rel": "reference",
+      "resource": "https://sebokwiki.org/wiki/Emergence_(glossary)"
+    },
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://plato.stanford.edu/entries/properties-emergent/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.science.org/doi/10.1126/science.177.4047.393"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.nobelprize.org/prizes/physics/1982/wilson/facts/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.nobelprize.org/prizes/physics/2021/press-release/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1103/PhysRevLett.59.381"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/0706.1062"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1038/30918"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1126/science.286.5439.509"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1103/PhysRevLett.86.3200"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1086/225469"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Conway%27s_Game_of_Life"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/0167-2789(84)90245-8"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.complex-systems.com/abstracts/v15_i01_a01/"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1080/0022250X.1971.9989794"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1126/science.7466396"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1098/rstb.1952.0012"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/37402.37406"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1073/pnas.0711437105"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1126/science.1177894"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1073/pnas.0610172104"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1371/journal.pcbi.1011465"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1038/nrn2787"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41586-025-08888-1"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/d41586-025-01379-3"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2005.14165"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2201.11903"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2206.07682"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2203.15556"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2201.02177"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2301.05217"
+    },
+    {
+      "id": "32",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2304.15004"
+    },
+    {
+      "id": "33",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2502.17356"
+    },
+    {
+      "id": "34",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2606.25010"
+    },
+    {
+      "id": "35",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2503.05788"
+    },
+    {
+      "id": "36",
+      "rel": "reference",
+      "resource": "https://transformer-circuits.pub/2024/scaling-monosemanticity/"
+    },
+    {
+      "id": "37",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2503.14499"
+    },
+    {
+      "id": "38",
+      "rel": "reference",
+      "resource": "https://metr.org/blog/2026-01-29-time-horizon-1-1/"
+    },
+    {
+      "id": "39",
+      "rel": "reference",
+      "resource": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/"
+    },
+    {
+      "id": "40",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1073/pnas.1314922110"
+    }
+  ]
 }

@@ -110,8 +110,8 @@
         "label": "Photorealistic Rendering"
       },
       {
-        "id": "urn:ngm:class:color-grading",
-        "label": "Color Grading"
+        "id": "urn:ngm:class:colour-grading",
+        "label": "Colour Grading"
       },
       {
         "id": "urn:ngm:class:virtual-set-design",
@@ -128,10 +128,6 @@
       {
         "id": "urn:ngm:class:broadcast-production",
         "label": "Broadcast Production"
-      },
-      {
-        "id": "urn:ngm:class:virtual-production-workflow",
-        "label": "Film Production Workflow"
       },
       {
         "id": "urn:ngm:class:virtual-production-workflow",
@@ -199,8 +195,8 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:graphics-processing-unit",
-        "label": "Graphics Processing Unit"
+        "id": "urn:ngm:class:gpu",
+        "label": "GPU"
       },
       {
         "id": "urn:ngm:class:scene-graph",

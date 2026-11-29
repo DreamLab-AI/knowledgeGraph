@@ -16,11 +16,9 @@ hasPart:
   - urn:ngm:class:center-for-food-safety-and-applied-nutrition
 requires:
   - urn:ngm:class:clinical-trials
-  - urn:ngm:class:clinical-trials
   - urn:ngm:class:good-manufacturing-practice
   - urn:ngm:class:regulatory-submission
 enables:
-  - urn:ngm:class:regulatory-approval
   - urn:ngm:class:regulatory-approval
   - urn:ngm:class:medical-device-clearance
   - urn:ngm:class:public-health-protection
@@ -34,12 +32,10 @@ bridgesTo:
 uses:
   - urn:ngm:class:randomised-controlled-trial
   - urn:ngm:class:market-surveillance
-  - urn:ngm:class:market-surveillance
   - urn:ngm:class:pharmacovigilance
 supports:
   - urn:ngm:class:synthetic-biology
   - urn:ngm:class:digital-health
-  - urn:ngm:class:precision-medicine
   - urn:ngm:class:precision-medicine
 standardizedBy:
   - urn:ngm:class:federal-food-drug-and-cosmetic-act

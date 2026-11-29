@@ -18,11 +18,11 @@ dependsOn:
   - urn:ngm:class:internet-of-things
   - urn:ngm:class:model-compression-for-edge
 contrastsWith:
-  - urn:ngm:class:adversarial-attacks
+  - urn:ngm:class:adversarial-attack
 supports:
-  - urn:ngm:class:edge-ai-system
+  - urn:ngm:class:edge-ai
 relatedTo:
-  - urn:ngm:class:privacy-preserving-technology
+  - urn:ngm:class:privacy-preserving
   - urn:ngm:class:ai-safety
   - urn:ngm:class:cybersecurity
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}

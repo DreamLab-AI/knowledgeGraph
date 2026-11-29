@@ -36,10 +36,6 @@
       {
         "id": "urn:ngm:class:standards-body",
         "label": "Standards Body"
-      },
-      {
-        "id": "urn:ngm:class:standards-organization",
-        "label": "Standards Organization"
       }
     ],
     "uses": [],
@@ -129,10 +125,6 @@
     {
       "slug": "standards-body",
       "label": "Standards Body"
-    },
-    {
-      "slug": "standards-organization",
-      "label": "Standards Organization"
     }
   ],
   "backlinks": [

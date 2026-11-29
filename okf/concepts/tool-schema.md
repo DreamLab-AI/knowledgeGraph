@@ -22,7 +22,6 @@ enables:
 dependsOn:
   - urn:ngm:class:schema-registry
   - urn:ngm:class:inference-compute
-  - urn:ngm:class:inference-compute
 implements:
   - urn:ngm:class:openapi
   - urn:ngm:class:model-context-protocol
@@ -31,7 +30,7 @@ contrastsWith:
   - urn:ngm:class:prompt-engineering
 bridgesTo:
   - urn:ngm:class:restful-api
-  - urn:ngm:class:microservices-architecture
+  - urn:ngm:class:microservices
 uses:
   - urn:ngm:class:type-system
   - urn:ngm:class:natural-language-description
@@ -40,7 +39,6 @@ supports:
   - urn:ngm:class:multi-agent-system
   - urn:ngm:class:retrieval-augmented-generation
 partOf:
-  - urn:ngm:class:multi-agent-orchestration
   - urn:ngm:class:multi-agent-orchestration
   - urn:ngm:class:capability-manifest
 relatedTo:

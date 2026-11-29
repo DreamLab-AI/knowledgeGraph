@@ -15,7 +15,7 @@ hasPart:
   - urn:ngm:class:model-pruning-for-edge-deployment
   - urn:ngm:class:tiny-ml
 enables:
-  - urn:ngm:class:edge-ai-system
+  - urn:ngm:class:edge-ai
   - urn:ngm:class:embedded-ai-frameworks
   - urn:ngm:class:federated-edge-learning
 uses:

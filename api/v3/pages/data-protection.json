@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A comprehensive set of processes and technologies that safeguard personal and system data in virtual environments through encryption, access control, privacy preservation, and regulatory compliance mechanisms.",
+  "definition": "Data protection is the body of legal rules, organisational practices and technical safeguards that govern how personal data is collected, used, stored, shared and deleted, so that individuals keep control over information about them and that information is kept secure. In Europe and the UK it is anchored in the GDPR and its UK counterpart, and in virtual and spatial computing systems it is delivered through measures such as encryption, access control, data minimisation and auditing.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:sc-governance-and-safety",
@@ -48,12 +48,8 @@
         "label": "Privacy Policy Engine"
       },
       {
-        "id": "urn:ngm:class:access-control-system",
-        "label": "Access Control System"
-      },
-      {
-        "id": "urn:ngm:class:audit",
-        "label": "Audit System"
+        "id": "urn:ngm:class:access-control",
+        "label": "Access Control"
       }
     ],
     "requires": [
@@ -66,8 +62,8 @@
         "label": "Authorisation"
       },
       {
-        "id": "urn:ngm:class:cryptographic-keys",
-        "label": "Cryptographic Keys"
+        "id": "urn:ngm:class:cryptographic-key",
+        "label": "Cryptographic Key"
       },
       {
         "id": "urn:ngm:class:identity-management",
@@ -110,16 +106,43 @@
         "label": "Risk Assessment"
       }
     ],
-    "implements": [],
+    "implements": [
+      {
+        "id": "urn:ngm:class:privacy-by-design",
+        "label": "Privacy By Design"
+      }
+    ],
     "contrastsWith": [],
     "bridgesTo": [
       {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
+      },
+      {
+        "id": "urn:ngm:class:data-governance",
+        "label": "Data Governance"
       }
     ],
-    "uses": [],
-    "supports": [],
+    "uses": [
+      {
+        "id": "urn:ngm:class:encryption",
+        "label": "Encryption"
+      },
+      {
+        "id": "urn:ngm:class:pseudonymisation",
+        "label": "Pseudonymisation"
+      },
+      {
+        "id": "urn:ngm:class:data-minimisation",
+        "label": "Data Minimisation"
+      }
+    ],
+    "supports": [
+      {
+        "id": "urn:ngm:class:data-subject-rights",
+        "label": "Data Subject Rights"
+      }
+    ],
     "standardizedBy": [],
     "partOf": [
       {
@@ -221,12 +244,12 @@
         "label": "User Safety"
       },
       {
-        "id": "urn:ngm:class:access-control",
-        "label": "Access Control"
-      },
-      {
         "id": "urn:ngm:class:encryption",
         "label": "Encryption"
+      },
+      {
+        "id": "urn:ngm:class:identity-and-access-management",
+        "label": "Identity and Access Management"
       }
     ],
     "requires": [
@@ -431,12 +454,12 @@
         "label": "Firewall"
       },
       {
-        "id": "urn:ngm:class:intrusion-detection-system",
-        "label": "Intrusion Detection System"
+        "id": "urn:ngm:class:intrusion-detection",
+        "label": "Intrusion Detection"
       },
       {
-        "id": "urn:ngm:class:security-information-and-event-management",
-        "label": "Security Information and Event Management"
+        "id": "urn:ngm:class:siem",
+        "label": "SIEM"
       },
       {
         "id": "urn:ngm:class:computer-vision",
@@ -642,8 +665,8 @@
       "label": "User Trust"
     },
     {
-      "slug": "access-control-system",
-      "label": "Access Control System"
+      "slug": "access-control",
+      "label": "Access Control"
     },
     {
       "slug": "application-layer",
@@ -724,6 +747,10 @@
       "label": "Consumer Protection"
     },
     {
+      "slug": "credit-scoring",
+      "label": "Credit Scoring"
+    },
+    {
       "slug": "dicom",
       "label": "DICOM"
     },
@@ -752,12 +779,32 @@
       "label": "HIPAA"
     },
     {
+      "slug": "healthcare-triage",
+      "label": "Healthcare Triage"
+    },
+    {
+      "slug": "liability",
+      "label": "Liability"
+    },
+    {
+      "slug": "online-safety",
+      "label": "Online Safety"
+    },
+    {
       "slug": "privacy-filter",
       "label": "Privacy Filter"
     },
     {
       "slug": "privacy-law",
       "label": "Privacy Law"
+    },
+    {
+      "slug": "shadow-it",
+      "label": "Shadow IT"
+    },
+    {
+      "slug": "technology-policy",
+      "label": "Technology Policy"
     },
     {
       "slug": "trust-and-safety",
@@ -768,5 +815,37 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "eur-lex-gdpr",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng"
+    },
+    {
+      "id": "ec-gdpr-principles",
+      "rel": "reference",
+      "resource": "https://commission.europa.eu/law/law-topic/data-protection/information-business-and-organisations/principles-gdpr_en"
+    },
+    {
+      "id": "ico-principles-guide",
+      "rel": "reference",
+      "resource": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-protection-principles/a-guide-to-the-data-protection-principles/"
+    },
+    {
+      "id": "govuk-duaa-changes",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/guidance/data-use-and-access-act-2025-data-protection-and-privacy-changes"
+    },
+    {
+      "id": "govuk-duaa-commencement",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/guidance/data-use-and-access-act-2025-plans-for-commencement"
+    },
+    {
+      "id": "uksi-2026-82",
+      "rel": "evidence",
+      "resource": "https://www.legislation.gov.uk/uksi/2026/82/made"
+    }
+  ]
 }

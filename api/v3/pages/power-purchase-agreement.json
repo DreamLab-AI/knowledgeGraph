@@ -256,8 +256,12 @@
         "label": "AI Adoption"
       },
       {
-        "id": "urn:ngm:class:ai-data-centres",
-        "label": "AI Data Centres"
+        "id": "urn:ngm:class:ai-data-centers",
+        "label": "AI Data Centers"
+      },
+      {
+        "id": "urn:ngm:class:ai-training-infrastructure",
+        "label": "AI Training Infrastructure"
       },
       {
         "id": "urn:ngm:class:bitcoin-proof-of-work-protocol-mining",
@@ -270,10 +274,6 @@
       {
         "id": "urn:ngm:class:digital-economy",
         "label": "Digital Economy"
-      },
-      {
-        "id": "urn:ngm:class:electrification",
-        "label": "Electrification"
       }
     ],
     "dependsOn": [
@@ -328,10 +328,6 @@
         "label": "Demand Response"
       },
       {
-        "id": "urn:ngm:class:power-purchase-agreements",
-        "label": "Power Purchase Agreements"
-      },
-      {
         "id": "urn:ngm:class:renewable-energy-certificates",
         "label": "Renewable Energy Certificates"
       },
@@ -342,12 +338,16 @@
       {
         "id": "urn:ngm:class:containerisation",
         "label": "Containerisation"
+      },
+      {
+        "id": "urn:ngm:class:infrastructure-as-code",
+        "label": "Infrastructure as Code"
       }
     ],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:ai-risks",
-        "label": "AI Risks"
+        "id": "urn:ngm:class:ai-risk",
+        "label": "AI Risk"
       },
       {
         "id": "urn:ngm:class:bitcoin-proof-of-work-protocol-environmental-issues",
@@ -404,8 +404,8 @@
         "label": "Federated Learning"
       },
       {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       },
       {
         "id": "urn:ngm:class:blockchain",
@@ -476,8 +476,8 @@
         "label": "Instruction-Following Conversational AI System"
       },
       {
-        "id": "urn:ngm:class:fault-tolerance",
-        "label": "Fault Tolerance"
+        "id": "urn:ngm:class:renewable-energy-integration",
+        "label": "Renewable Energy Integration"
       }
     ],
     "standardizedBy": [

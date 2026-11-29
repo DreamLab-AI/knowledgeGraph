@@ -42,7 +42,7 @@ supports:
   - urn:ngm:class:metaverse
   - urn:ngm:class:data-privacy
 standardizedBy:
-  - urn:ngm:class:w3-c-did-specification
+  - urn:ngm:class:w3-c-did
   - urn:ngm:class:w-3-c-verifiable-credentials-data-model
 partOf:
   - urn:ngm:class:identity-and-access-management

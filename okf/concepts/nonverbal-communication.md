@@ -4,7 +4,7 @@ type: Class
 title: Nonverbal Communication
 resource: urn:ngm:class:nonverbal-communication
 domain: spatial-computing
-description: "Nonverbal communication is the transmission of meaning through cues other than words, including facial expression, gaze, gesture, posture, interpersonal distance, and tone of voice. It conveys emotion, regulates interaction, and signals social presence, and it is central to creating believable avatars and co-presence in virtual and augmented reality. Reproducing nonverbal channels faithfully is a "
+description: Nonverbal communication is the transmission of meaning through channels other than spoken or written words, including facial expression, gaze, gesture, posture, touch, interpersonal distance and the tone and rhythm of the voice. It signals feeling and attitude, regulates turn-taking and marks social closeness. In virtual, augmented and mixed reality it is the main target of avatar, tracking and te
 maturity: established
 quality: 0.62
 is-a:
@@ -48,9 +48,9 @@ relatedTo:
   - urn:ngm:class:gesture-recognition
   - urn:ngm:class:avatar
   - urn:ngm:class:social-presence
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T23:30:00Z"}
 ---
 
 # Nonverbal Communication
 
-Nonverbal communication is the transmission of meaning through cues other than words, including facial expression, gaze, gesture, posture, interpersonal distance, and tone of voice. It conveys emotion, regulates interaction, and signals social presence, and it is central to creating believable avatars and co-presence in virtual and augmented reality. Reproducing nonverbal channels faithfully is a core challenge for embodied and immersive collaboration.
+Nonverbal communication is the transmission of meaning through channels other than spoken or written words, including facial expression, gaze, gesture, posture, touch, interpersonal distance and the tone and rhythm of the voice. It signals feeling and attitude, regulates turn-taking and marks social closeness. In virtual, augmented and mixed reality it is the main target of avatar, tracking and telepresence design, because these cues largely determine whether remote interaction feels social.

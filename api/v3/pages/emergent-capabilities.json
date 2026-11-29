@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Emergent Capabilities are abilities that appear in large language models at scale but are absent or near-random in smaller models, seemingly arising abruptly as parameters, data, or compute increase. Examples include multi-step reasoning, in-context learning, and instruction following. Their unpredictability complicates capability forecasting and is central to debates about scaling and AI safety.",
+  "definition": "Emergent capabilities are abilities of large neural language models that are absent or near chance in smaller models of the same family and appear, apparently abruptly, once scale in parameters, data or training compute passes a threshold. Examples include multi-step arithmetic, few-shot task learning and step-by-step reasoning. The term, and the claim that such jumps cannot be extrapolated from smaller models, is contested: critics attribute many of them to the evaluation metric rather than to the model.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:large-language-model",
@@ -36,8 +36,8 @@
   "relationships": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:chain-of-thought-reasoning",
-        "label": "Chain-of-Thought Reasoning"
+        "id": "urn:ngm:class:chain-of-thought",
+        "label": "Chain of Thought"
       },
       {
         "id": "urn:ngm:class:in-context-learning",
@@ -84,7 +84,7 @@
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:chain-of-thought-reasoning",
+        "id": "urn:ngm:class:chain-of-thought",
         "label": "Chain-of-Thought Reasoning"
       },
       {
@@ -190,8 +190,8 @@
         "label": "Benchmark Evaluation"
       },
       {
-        "id": "urn:ngm:class:chain-of-thought-prompting",
-        "label": "Chain-of-Thought Prompting"
+        "id": "urn:ngm:class:chain-of-thought",
+        "label": "Chain of Thought"
       },
       {
         "id": "urn:ngm:class:big-bench",
@@ -208,8 +208,8 @@
         "label": "Capability Forecasting"
       },
       {
-        "id": "urn:ngm:class:frontier-models",
-        "label": "Frontier Models"
+        "id": "urn:ngm:class:frontier-ai",
+        "label": "Frontier AI"
       },
       {
         "id": "urn:ngm:class:agent-based-modelling",
@@ -237,12 +237,8 @@
         "label": "Model Training"
       },
       {
-        "id": "urn:ngm:class:frontier-models",
-        "label": "Frontier Models"
-      },
-      {
-        "id": "urn:ngm:class:scaling-laws",
-        "label": "Scaling Laws"
+        "id": "urn:ngm:class:frontier-ai",
+        "label": "Frontier AI"
       },
       {
         "id": "urn:ngm:class:capability-evaluation",
@@ -255,10 +251,6 @@
       {
         "id": "urn:ngm:class:grokking",
         "label": "Grokking"
-      },
-      {
-        "id": "urn:ngm:class:emergent-behavior",
-        "label": "Emergent Behavior"
       },
       {
         "id": "urn:ngm:class:ai-safety",
@@ -279,14 +271,18 @@
       {
         "id": "urn:ngm:class:instruction-tuning",
         "label": "Instruction Tuning"
+      },
+      {
+        "id": "urn:ngm:class:mechanistic-interpretability",
+        "label": "Mechanistic Interpretability"
       }
     ]
   },
   "inferredSuperClasses": [
     {
-      "id": "urn:ngm:class:ai-agent-system",
-      "label": "AI Agent System",
-      "slug": "ai-agent-system"
+      "id": "urn:ngm:class:ai-agent",
+      "label": "AI Agent",
+      "slug": "ai-agent"
     },
     {
       "id": "urn:ngm:class:ai-model-architecture",
@@ -304,9 +300,9 @@
       "slug": "complex-adaptive-systems"
     },
     {
-      "id": "urn:ngm:class:complex-systems-science",
-      "label": "Complex Systems Science",
-      "slug": "complex-systems-science"
+      "id": "urn:ngm:class:complexity-science",
+      "label": "Complexity Science",
+      "slug": "complexity-science"
     },
     {
       "id": "urn:ngm:class:deep-learning",
@@ -354,14 +350,19 @@
       "slug": "artificial-intelligence-core"
     },
     {
-      "id": "urn:ngm:class:complexity-science",
-      "label": "Complexity Science",
-      "slug": "complexity-science"
+      "id": "urn:ngm:class:autonomous-agent",
+      "label": "Autonomous Agent",
+      "slug": "autonomous-agent"
     },
     {
-      "id": "urn:ngm:class:dynamical-systems-theory",
-      "label": "Dynamical Systems Theory",
-      "slug": "dynamical-systems-theory"
+      "id": "urn:ngm:class:dynamical-systems",
+      "label": "Dynamical Systems",
+      "slug": "dynamical-systems"
+    },
+    {
+      "id": "urn:ngm:class:goal-directed-system",
+      "label": "Goal-Directed System",
+      "slug": "goal-directed-system"
     },
     {
       "id": "urn:ngm:class:machine-learning-discipline-model",
@@ -379,19 +380,14 @@
       "slug": "systems-theory"
     },
     {
-      "id": "urn:ngm:class:applied-mathematics",
-      "label": "Applied Mathematics",
-      "slug": "applied-mathematics"
+      "id": "urn:ngm:class:agent",
+      "label": "Agent",
+      "slug": "agent"
     },
     {
-      "id": "urn:ngm:class:machine-learning-discipline-models",
-      "label": "Machine Learning Models",
-      "slug": "machine-learning-discipline-models"
-    },
-    {
-      "id": "urn:ngm:class:mathematical-physics",
-      "label": "Mathematical Physics",
-      "slug": "mathematical-physics"
+      "id": "urn:ngm:class:mathematical-model",
+      "label": "Mathematical Model",
+      "slug": "mathematical-model"
     },
     {
       "id": "urn:ngm:class:model",
@@ -399,9 +395,19 @@
       "slug": "model"
     },
     {
+      "id": "urn:ngm:class:sc-platform-and-environment",
+      "label": "Platform and Environment",
+      "slug": "sc-platform-and-environment"
+    },
+    {
       "id": "urn:ngm:class:software-engineering",
       "label": "Software Engineering",
       "slug": "software-engineering"
+    },
+    {
+      "id": "urn:ngm:class:agent-entity",
+      "label": "Agent Entity",
+      "slug": "agent-entity"
     },
     {
       "id": "urn:ngm:class:computer-science",
@@ -414,14 +420,19 @@
       "slug": "infra-software-engineering"
     },
     {
-      "id": "urn:ngm:class:mathematical-science",
-      "label": "Mathematical Science",
-      "slug": "mathematical-science"
+      "id": "urn:ngm:class:spatial-computing",
+      "label": "Spatial Computing",
+      "slug": "spatial-computing"
     },
     {
       "id": "urn:ngm:class:cat-ai-infrastructure",
       "label": "AI Infrastructure (Artificial Intelligence)",
       "slug": "cat-ai-infrastructure"
+    },
+    {
+      "id": "urn:ngm:class:human-computer-interaction",
+      "label": "Human Computer Interaction",
+      "slug": "human-computer-interaction"
     },
     {
       "id": "urn:ngm:class:infrastructure",
@@ -444,12 +455,8 @@
         "label": "Embedding"
       },
       {
-        "id": "urn:ngm:class:embeddings",
-        "label": "Embeddings"
-      },
-      {
-        "id": "urn:ngm:class:model-parameters",
-        "label": "Model Parameters"
+        "id": "urn:ngm:class:parameter",
+        "label": "Parameter"
       },
       {
         "id": "urn:ngm:class:tokenization",
@@ -460,8 +467,12 @@
         "label": "Training Data"
       },
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
+      },
+      {
+        "id": "urn:ngm:class:collective-intelligence",
+        "label": "Collective Intelligence"
       }
     ],
     "requires": [
@@ -606,12 +617,12 @@
         "label": "Recurrent Neural Network"
       },
       {
-        "id": "urn:ngm:class:small-language-model",
-        "label": "Small Language Model"
+        "id": "urn:ngm:class:small-language-models",
+        "label": "Small Language Models"
       },
       {
-        "id": "urn:ngm:class:centralised-control",
-        "label": "Centralised Control"
+        "id": "urn:ngm:class:centralised-governance",
+        "label": "Centralised Governance"
       },
       {
         "id": "urn:ngm:class:top-down-design",
@@ -622,16 +633,16 @@
         "label": "Diminishing Returns"
       },
       {
-        "id": "urn:ngm:class:control-theory",
-        "label": "Control Theory"
+        "id": "urn:ngm:class:chatbot",
+        "label": "Chatbot"
       },
       {
-        "id": "urn:ngm:class:linear-systems",
-        "label": "Linear Systems"
+        "id": "urn:ngm:class:conversational-ai",
+        "label": "Conversational AI"
       },
       {
-        "id": "urn:ngm:class:shallow-machine-learning",
-        "label": "Shallow Machine Learning"
+        "id": "urn:ngm:class:robotic-process-automation",
+        "label": "Robotic Process Automation"
       }
     ],
     "bridgesTo": [
@@ -732,8 +743,8 @@
         "label": "Neural Architecture Search"
       },
       {
-        "id": "urn:ngm:class:epidemiology",
-        "label": "Epidemiology"
+        "id": "urn:ngm:class:ai-alignment",
+        "label": "AI Alignment"
       }
     ],
     "standardizedBy": [
@@ -746,28 +757,28 @@
         "label": "IEEE CIG"
       },
       {
+        "id": "urn:ngm:class:agent-communication-protocol",
+        "label": "Agent Communication Protocol"
+      },
+      {
+        "id": "urn:ngm:class:agent-to-agent-protocol",
+        "label": "Agent-to-Agent Protocol"
+      },
+      {
+        "id": "urn:ngm:class:eu-ai-act",
+        "label": "EU AI Act"
+      },
+      {
+        "id": "urn:ngm:class:model-context-protocol",
+        "label": "Model Context Protocol"
+      },
+      {
         "id": "urn:ngm:class:santa-fe-institute",
         "label": "Santa Fe Institute"
       },
       {
         "id": "urn:ngm:class:iso-iec-22989-2022",
         "label": "ISO/IEC 22989:2022"
-      },
-      {
-        "id": "urn:ngm:class:nist-ai-standards",
-        "label": "NIST AI Standards"
-      },
-      {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
-      },
-      {
-        "id": "urn:ngm:class:nist-ai-risk-management-framework",
-        "label": "NIST AI Risk Management Framework"
-      },
-      {
-        "id": "urn:ngm:class:alan-turing-institute",
-        "label": "Alan Turing Institute"
       }
     ],
     "partOf": [
@@ -780,12 +791,28 @@
         "label": "Artificial Intelligence"
       },
       {
+        "id": "urn:ngm:class:ai-system",
+        "label": "AI System"
+      },
+      {
+        "id": "urn:ngm:class:autonomous-system",
+        "label": "Autonomous System"
+      },
+      {
+        "id": "urn:ngm:class:intelligent-environment",
+        "label": "Intelligent Environment"
+      },
+      {
         "id": "urn:ngm:class:machine-learning-discipline-pipeline",
         "label": "Machine Learning Pipeline"
       },
       {
         "id": "urn:ngm:class:deep-learning",
         "label": "Deep Learning"
+      },
+      {
+        "id": "urn:ngm:class:multi-agent-system",
+        "label": "Multi-Agent System"
       }
     ],
     "relatedTo": [
@@ -834,6 +861,22 @@
       "label": "Grokking"
     },
     {
+      "slug": "helm",
+      "label": "HELM"
+    },
+    {
+      "slug": "metr",
+      "label": "METR"
+    },
+    {
+      "slug": "mmlu",
+      "label": "MMLU"
+    },
+    {
+      "slug": "model-scale",
+      "label": "Model Scale"
+    },
+    {
       "slug": "model-training",
       "label": "Model Training"
     }
@@ -842,5 +885,142 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2206.07682"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2206.04615"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2001.08361"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2203.15556"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2201.02177"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2301.05217"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2402.15175"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2209.11895"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2505.03997"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2304.15004"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2503.05788"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2502.17356"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2507.00885"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2309.01809"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2005.14165"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2201.11903"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2205.11916"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2305.10601"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2203.02155"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2107.03374"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2302.06590"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://openai.com/index/learning-to-reason-with-LLMs/"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://arcprize.org/blog/oai-o3-pub-breakthrough"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://www.aisi.gov.uk/frontier-ai-trends-report"
+    },
+    {
+      "id": "25",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/guidelines-gpai-providers"
+    },
+    {
+      "id": "26",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/general-purpose-ai-models-ai-act-questions-answers"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://transformer-circuits.pub/2024/scaling-monosemanticity/"
+    }
+  ]
 }

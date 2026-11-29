@@ -11,11 +11,26 @@ is-a:
   - urn:ngm:class:ai-infrastructure
   - urn:ngm:class:ai-hardware
   - urn:ngm:class:artificial-intelligence
+hasPart:
+  - urn:ngm:class:neural-processing-unit
+  - urn:ngm:class:tensor-processing-unit
+  - urn:ngm:class:fpga
+  - urn:ngm:class:gpu-compute
+requires:
+  - urn:ngm:class:inference
+  - urn:ngm:class:hardware-acceleration
 enables:
   - urn:ngm:class:inference
   - urn:ngm:class:autonomous-robot
   - urn:ngm:class:digital-twin
   - urn:ngm:class:object-detection
+  - urn:ngm:class:edge-computing
+  - urn:ngm:class:federated-learning
+  - urn:ngm:class:autonomous-vehicle
+  - urn:ngm:class:edge-ai
+dependsOn:
+  - urn:ngm:class:model-compression-for-edge
+  - urn:ngm:class:knowledge-distillation-for-edge
 bridgesTo:
   - urn:ngm:class:autonomous-robot
   - urn:ngm:class:digital-twin
@@ -23,6 +38,11 @@ uses:
   - urn:ngm:class:fpga
   - urn:ngm:class:neural-network
   - urn:ngm:class:deep-learning
+  - urn:ngm:class:model-pruning-for-edge-deployment
+  - urn:ngm:class:embedded-ai-frameworks
+supports:
+  - urn:ngm:class:autonomous-robot
+  - urn:ngm:class:digital-twin
 partOf:
   - urn:ngm:class:ai-hardware
   - urn:ngm:class:edge-computing
@@ -32,7 +52,8 @@ relatedTo:
   - urn:ngm:class:neuromorphic-computing
   - urn:ngm:class:computer-vision
   - urn:ngm:class:natural-language-processing
-  - urn:ngm:class:artificial-intelligence
+  - urn:ngm:class:inference-hardware
+  - urn:ngm:class:edge-ai-security
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

@@ -22,7 +22,6 @@ contrastsWith:
   - urn:ngm:class:a-star-algorithm
 bridgesTo:
   - urn:ngm:class:graph-search
-  - urn:ngm:class:spatial-computing-paradigm
 uses:
   - urn:ngm:class:graph-representation
   - urn:ngm:class:priority-queue

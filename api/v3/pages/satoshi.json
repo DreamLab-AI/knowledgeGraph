@@ -268,8 +268,8 @@
         "label": "Consensus Mechanism"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       },
       {
         "id": "urn:ngm:class:sound-money",
@@ -356,8 +356,8 @@
         "label": "Network Infrastructure"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       }
     ],
     "uses": [
@@ -408,8 +408,8 @@
         "label": "Neural Network Text Tokenisation"
       },
       {
-        "id": "urn:ngm:class:non-fungible-token",
-        "label": "Non-Fungible Token"
+        "id": "urn:ngm:class:nft",
+        "label": "NFT"
       },
       {
         "id": "urn:ngm:class:smart-contract",
@@ -420,12 +420,12 @@
         "label": "Stablecoin"
       },
       {
-        "id": "urn:ngm:class:web3",
-        "label": "Web3"
+        "id": "urn:ngm:class:tokenization",
+        "label": "Tokenization"
       },
       {
-        "id": "urn:ngm:class:model-compression",
-        "label": "Model Compression"
+        "id": "urn:ngm:class:web3",
+        "label": "Web3"
       }
     ],
     "standardizedBy": [
@@ -458,8 +458,8 @@
         "label": "ISO 24165 Digital Token Identifier"
       },
       {
-        "id": "urn:ngm:class:mi-ca-regulation",
-        "label": "MiCA Regulation"
+        "id": "urn:ngm:class:mi-ca",
+        "label": "MiCA"
       }
     ],
     "partOf": [
@@ -498,6 +498,10 @@
         "label": "Mining Pool"
       },
       {
+        "id": "urn:ngm:class:bitcoin",
+        "label": "Bitcoin"
+      },
+      {
         "id": "urn:ngm:class:bitcoin-proof-of-work-protocol",
         "label": "Bitcoin Proof-of-Work Protocol"
       },
@@ -506,16 +510,12 @@
         "label": "Centralised Exchange"
       },
       {
-        "id": "urn:ngm:class:decentralised-exchange",
-        "label": "Decentralised Exchange"
+        "id": "urn:ngm:class:crypto-regulation",
+        "label": "Crypto Regulation"
       },
       {
-        "id": "urn:ngm:class:ethereum",
-        "label": "Ethereum"
-      },
-      {
-        "id": "urn:ngm:class:micro-strategy",
-        "label": "MicroStrategy"
+        "id": "urn:ngm:class:cryptocurrency-mining",
+        "label": "Cryptocurrency Mining"
       }
     ]
   },

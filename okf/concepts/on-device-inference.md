@@ -18,7 +18,7 @@ enables:
   - urn:ngm:class:real-time-inference
   - urn:ngm:class:privacy-preserving-ai
 dependsOn:
-  - urn:ngm:class:npu
+  - urn:ngm:class:neural-processing-unit
   - urn:ngm:class:knowledge-distillation-for-edge
 implements:
   - urn:ngm:class:onnx

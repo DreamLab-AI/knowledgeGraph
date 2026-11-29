@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A Material System is an engineered assembly of two or more distinct materials \u2014 together with their interfaces, interphases, and boundary conditions \u2014 designed and optimised as a coherent unit to deliver a specified combination of mechanical, thermal, electrical, optical, or biological properties. The system perspective shifts analysis from isolated constituent properties to emergent behaviour arising from interactions between phases, microstructures, and interfaces under operational loading conditions. Material systems are specified through hierarchical design parameters spanning macro-, meso-, micro-, and nano-scales, and their performance is evaluated via multi-scale modelling, physical testing, and lifecycle assessment. Representative examples include continuous-fibre polymer matrix composites, thermal barrier coating systems, multi-layer semiconductor packages, gradient functional materials, and bioresorbable scaffold-tissue constructs.",
+  "definition": "A material system is an engineered assembly of two or more distinct materials, together with the interfaces between them, that is designed and evaluated as a single unit to deliver a required combination of mechanical, thermal, electrical, optical or biological behaviour. Analysis shifts from the properties of each constituent to the emergent behaviour of the whole under service conditions. Composite laminates, thermal barrier coatings, battery electrodes and coated implants are typical examples.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:material-science",
@@ -238,8 +238,8 @@
         "label": "DevOps"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       }
     ],
     "requires": [
@@ -298,12 +298,12 @@
         "label": "API Gateway"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:platform-engineering",
@@ -442,8 +442,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -525,5 +525,92 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/37456.html"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/38498.html"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/72FDF8FDDCD21040144D75579E3C1358/S0883769412002321a.pdf/thermal-barrier-coatings-for-more-efficient-gas-turbine-engines.pdf"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://www.astm.org/d3039_d3039m-17.html"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://nap.nationalacademies.org/catalog/12199"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.mgi.gov/about-materials-genome-initiative"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.mgi.gov/sites/mgi/files/MGI-2021-Strategic-Plan.pdf"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41586-025-08628-5"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2401.00096"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2405.04967"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41586-023-06735-9"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://research.strata2signal.com/where-new-knowledge-comes-from/index.html"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://newscenter.lbl.gov/2026/01/13/accelerating-discovery-how-the-materials-project-is-helping-to-usher-in-the-ai-revolution-for-materials-science/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41586-023-06734-w"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/d41586-023-03956-w"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.mgi.gov/sites/mgi/files/MGI_Autonomous_Materials_Innovation_Infrastructure_Workshop_Report.pdf"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2506.20743v1"
+    }
+  ]
 }

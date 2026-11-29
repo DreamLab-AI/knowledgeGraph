@@ -42,8 +42,8 @@
         "label": "Digital Infrastructure"
       },
       {
-        "id": "urn:ngm:class:application-programming-interface",
-        "label": "Application Programming Interface"
+        "id": "urn:ngm:class:api",
+        "label": "API"
       }
     ],
     "enables": [
@@ -414,12 +414,12 @@
       "label": "Convergence"
     },
     {
-      "slug": "convergence",
-      "label": "Convergence"
-    },
-    {
       "slug": "creative-industries",
       "label": "Creative Industries"
+    },
+    {
+      "slug": "labour-economics",
+      "label": "Labour Economics"
     },
     {
       "slug": "retailer",

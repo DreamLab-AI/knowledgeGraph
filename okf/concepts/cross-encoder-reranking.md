@@ -4,7 +4,7 @@ type: Class
 title: Cross-Encoder Reranking
 resource: urn:ngm:class:cross-encoder-reranking
 domain: machine-learning
-description: Cross-Encoder Reranking is a two-stage information retrieval technique in which a cross-encoder transformer model receives a query and a candidate document concatenated as a single input sequence, performs full bidirectional self-attention across both, and outputs a relevance score used to re-order an initial candidate set retrieved by a faster but less accurate first-stage retriever. It typically
+description: Cross-encoder reranking is the second stage of a retrieve-then-rerank search pipeline. A fast first-stage retriever returns a shortlist of candidate documents, and a transformer then reads each query and candidate together as one input sequence, so every query token can attend to every document token, and outputs a relevance score. Sorting by these scores usually gives higher precision than the fi
 maturity: established
 quality: 0.9
 is-a:
@@ -13,11 +13,11 @@ is-a:
 hasPart:
   - urn:ngm:class:self-attention
   - urn:ngm:class:attention-mechanism
-  - urn:ngm:class:transformer
+  - urn:ngm:class:transformer-architecture
 requires:
   - urn:ngm:class:semantic-search
-  - urn:ngm:class:transformer
-  - urn:ngm:class:hybrid-retrieval
+  - urn:ngm:class:transformer-architecture
+  - urn:ngm:class:hybrid-search
   - urn:ngm:class:dense-retrieval
   - urn:ngm:class:dense-passage-retrieval
 enables:
@@ -31,7 +31,6 @@ dependsOn:
   - urn:ngm:class:gpu-inference
   - urn:ngm:class:dense-retrieval
   - urn:ngm:class:dense-passage-retrieval
-  - urn:ngm:class:nearest-neighbor-search
   - urn:ngm:class:bert
   - urn:ngm:class:embedding-model
 implements:
@@ -62,10 +61,10 @@ relatedTo:
   - urn:ngm:class:knowledge-distillation
   - urn:ngm:class:reciprocal-rank-fusion
   - urn:ngm:class:large-language-model
-  - urn:ngm:class:hybrid-retrieval
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:hybrid-search
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Cross-Encoder Reranking
 
-Cross-Encoder Reranking is a two-stage information retrieval technique in which a cross-encoder transformer model receives a query and a candidate document concatenated as a single input sequence, performs full bidirectional self-attention across both, and outputs a relevance score used to re-order an initial candidate set retrieved by a faster but less accurate first-stage retriever. It typically yields substantially higher ranking quality than bi-encoder first-stage retrieval at the cost of higher computational latency.
+Cross-encoder reranking is the second stage of a retrieve-then-rerank search pipeline. A fast first-stage retriever returns a shortlist of candidate documents, and a transformer then reads each query and candidate together as one input sequence, so every query token can attend to every document token, and outputs a relevance score. Sorting by these scores usually gives higher precision than the first stage alone, at much higher per-document cost.

@@ -25,7 +25,7 @@ bridgesTo:
   - urn:ngm:class:artificial-intelligence
   - urn:ngm:class:spatial-computing
 uses:
-  - urn:ngm:class:slam
+  - urn:ngm:class:simultaneous-localisation-and-mapping
   - urn:ngm:class:path-planning
   - urn:ngm:class:sensor-fusion
   - urn:ngm:class:lidar

@@ -27,14 +27,14 @@ uses:
   - urn:ngm:class:access-control
 supports:
   - urn:ngm:class:cybersecurity
-  - urn:ngm:class:intrusion-detection-system
+  - urn:ngm:class:intrusion-detection
 partOf:
   - urn:ngm:class:network-security
   - urn:ngm:class:cybersecurity
 relatedTo:
   - urn:ngm:class:firewall
   - urn:ngm:class:load-balancer
-  - urn:ngm:class:intrusion-detection-system
+  - urn:ngm:class:intrusion-detection
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

@@ -4,7 +4,7 @@ type: Class
 title: Quadratic Voting
 resource: urn:ngm:class:quadratic-voting
 domain: blockchain
-description: Collective decision-making mechanism where the cost of casting n votes on any single proposal equals n² voice credits, formalising preference-intensity revelation whilst resisting plutocratic capture — developed by Steven Lalley and E.
+description: Quadratic voting (QV) is a collective decision rule in which each participant receives a budget of voice credits and may buy as many votes as they like on any issue, paying the square of the number of votes cast. Because the marginal price of each extra vote rises linearly, influence grows with the square root of spending. The rule lets strong preferences count for more than weak ones without lett
 maturity: established
 quality: 0.52
 is-a:
@@ -32,10 +32,9 @@ requires:
   - urn:ngm:class:sybil-resistance
   - urn:ngm:class:blockchain-oracle
   - urn:ngm:class:identity-verification
-  - urn:ngm:class:smart-contracts
+  - urn:ngm:class:smart-contract
   - urn:ngm:class:zero-knowledge-proof
   - urn:ngm:class:voice-credit-allocation
-  - urn:ngm:class:merkle-proofs
 enables:
   - urn:ngm:class:incentive-compatibility
   - urn:ngm:class:public-goods-funding
@@ -50,7 +49,7 @@ dependsOn:
   - urn:ngm:class:information-theory
   - urn:ngm:class:zero-knowledge-proof
   - urn:ngm:class:blockchain-infrastructure
-  - urn:ngm:class:zk-snarks
+  - urn:ngm:class:zk-snark
   - urn:ngm:class:circom
   - urn:ngm:class:groth-16
 implements:
@@ -61,7 +60,6 @@ implements:
   - urn:ngm:class:optimism-rpgf
   - urn:ngm:class:pairwise-qf
   - urn:ngm:class:lalley-weyl-qv-protocol
-  - urn:ngm:class:maci
   - urn:ngm:class:clr-fund-protocol
 contrastsWith:
   - urn:ngm:class:token-weighted-voting
@@ -81,9 +79,7 @@ uses:
   - urn:ngm:class:polygon-id
   - urn:ngm:class:worldcoin
   - urn:ngm:class:snapshot-voting
-  - urn:ngm:class:zk-snarks
-  - urn:ngm:class:merkle-proofs
-  - urn:ngm:class:ethereum
+  - urn:ngm:class:zk-snark
 supports:
   - urn:ngm:class:digital-democracy
   - urn:ngm:class:carbon-credit-tracking
@@ -109,9 +105,9 @@ relatedTo:
   - urn:ngm:class:harberger-tax
   - urn:ngm:class:public-goods
   - urn:ngm:class:radicalxchange
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Quadratic Voting
 
-Collective decision-making mechanism where the cost of casting n votes on any single proposal equals n² voice credits, formalising preference-intensity revelation whilst resisting plutocratic capture — developed by Steven Lalley and E.
+Quadratic voting (QV) is a collective decision rule in which each participant receives a budget of voice credits and may buy as many votes as they like on any issue, paying the square of the number of votes cast. Because the marginal price of each extra vote rises linearly, influence grows with the square root of spending. The rule lets strong preferences count for more than weak ones without letting wealth buy unlimited power.

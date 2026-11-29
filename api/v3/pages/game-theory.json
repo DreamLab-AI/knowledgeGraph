@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Game theory is the mathematical study of strategic interaction among rational agents, providing formal models for analysing decisions when outcomes depend on the choices of multiple actors with potentially conflicting interests. Founded by von Neumann and Morgenstern (1944) and extended by Nash's equilibrium concept (1950), it encompasses non-cooperative and cooperative game theory, mechanism design, and evolutionary dynamics. Its core solution concepts \u2014 Nash equilibrium, dominant strategy equilibrium, subgame-perfect equilibrium, and correlated equilibrium \u2014 are applied across economics, computer science, evolutionary biology, AI alignment research, and blockchain protocol design.",
+  "definition": "Game theory is the mathematical study of strategic interaction, in which the outcome for each decision-maker depends on the choices of the others. It supplies formal models built from players, strategies, information and payoffs, together with solution concepts such as the Nash equilibrium that predict or prescribe behaviour. Developed in economics and mathematics from the 1920s, it now underpins auction and market design, network and protocol analysis, evolutionary biology and multi-agent machine learning.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-research-area",
@@ -135,10 +135,6 @@
       {
         "id": "urn:ngm:class:social-choice-theory",
         "label": "Social Choice Theory"
-      },
-      {
-        "id": "urn:ngm:class:economics",
-        "label": "Information Economics"
       }
     ]
   },
@@ -276,10 +272,6 @@
       "label": "Agent-Based Modelling"
     },
     {
-      "slug": "agent-based-models",
-      "label": "Agent-Based Models"
-    },
-    {
       "slug": "applied-mathematics",
       "label": "Applied Mathematics"
     },
@@ -336,8 +328,8 @@
       "label": "Economics"
     },
     {
-      "slug": "generative-adversarial-networks",
-      "label": "Generative Adversarial Networks"
+      "slug": "generative-adversarial-network",
+      "label": "Generative Adversarial Network"
     },
     {
       "slug": "governance-token",
@@ -346,6 +338,18 @@
     {
       "slug": "institutional-economics",
       "label": "Institutional Economics"
+    },
+    {
+      "slug": "labour-economics",
+      "label": "Labour Economics"
+    },
+    {
+      "slug": "mathematical-model",
+      "label": "Mathematical Model"
+    },
+    {
+      "slug": "mathematics",
+      "label": "Mathematics"
     },
     {
       "slug": "multi-agent-coordination",
@@ -360,6 +364,14 @@
       "label": "Quadratic Voting"
     },
     {
+      "slug": "social-simulation",
+      "label": "Social Simulation"
+    },
+    {
+      "slug": "statistical-decision-theory",
+      "label": "Statistical Decision Theory"
+    },
+    {
       "slug": "task-allocation",
       "label": "Task Allocation"
     },
@@ -372,5 +384,62 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.pnas.org/doi/10.1073/pnas.36.1.48"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://ideas.repec.org/p/cla/levarc/572.html"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.mathunion.org/fileadmin/IMU/Prizes/Nevanlinna/daskalakis-final.pdf"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.nobelprize.org/prizes/economic-sciences/2020/press-release/"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://cacm.acm.org/research/the-complexity-of-computing-a-nash-equilibrium/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://papers.neurips.cc/paper_files/paper/2025/file/5e460d0374fea1e9f83febeb45a1d287-Paper-Conference.pdf"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/506147.506153"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/3212998"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1406.2661"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Noam_Brown"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.science.org/doi/abs/10.1126/science.ade9097"
+    }
+  ]
 }

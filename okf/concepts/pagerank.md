@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: PageRank
 resource: urn:ngm:class:pagerank
-domain: ai
+domain: artificial-intelligence
 description: PageRank is a link-analysis algorithm that assigns a numerical importance score to each node in a directed graph based on the structure of incoming links, modelling importance as the stationary distribution of a random walk that occasionally teleports to a random node. Originally devised to rank web pages by treating hyperlinks as votes whose weight depends on the ranking of the linking page, it g
 maturity: established
 quality: 0.62
@@ -25,7 +25,6 @@ partOf:
   - urn:ngm:class:search-engine
   - urn:ngm:class:information-retrieval
 relatedTo:
-  - urn:ngm:class:network-analysis
   - urn:ngm:class:graph-theory
   - urn:ngm:class:recommendation-system
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}

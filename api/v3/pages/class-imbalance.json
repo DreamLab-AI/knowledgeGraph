@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Class imbalance is the condition in a classification dataset where the number of examples in one class greatly exceeds that of another, causing learning algorithms to favour the majority class. It is common in problems such as fraud detection, medical diagnosis, and anomaly detection, where the events of interest are rare. Class imbalance undermines naive accuracy as an evaluation metric and motivates remedies such as resampling, cost-sensitive learning, and the use of precision-recall-oriented metrics.",
+  "definition": "Class imbalance is the condition in a classification dataset where one class has far more examples than another, so that standard learning algorithms and evaluation measures are dominated by the majority class. It arises wherever the event of interest is rare, as in fraud, disease screening, intrusion and fault detection, and in long-tailed label sets. It is handled through resampling, cost-sensitive weighting, adjusted losses, ensembles, threshold selection and imbalance-aware metrics.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:classification",
@@ -100,8 +100,12 @@
         "label": "Predictive Maintenance"
       },
       {
-        "id": "urn:ngm:class:intrusion-detection-system",
-        "label": "Intrusion Detection System"
+        "id": "urn:ngm:class:intrusion-detection",
+        "label": "Intrusion Detection"
+      },
+      {
+        "id": "urn:ngm:class:intrusion-detection",
+        "label": "Intrusion Detection"
       }
     ],
     "dependsOn": [
@@ -271,6 +275,10 @@
       {
         "id": "urn:ngm:class:concept-drift",
         "label": "Concept Drift"
+      },
+      {
+        "id": "urn:ngm:class:algorithmic-fairness",
+        "label": "Algorithmic Fairness"
       }
     ]
   },
@@ -299,12 +307,12 @@
   "inheritedRelations": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:classification",
-        "label": "Binary Classification"
-      },
-      {
         "id": "urn:ngm:class:classification-threshold",
         "label": "Classification Threshold"
+      },
+      {
+        "id": "urn:ngm:class:evaluation-metric",
+        "label": "Evaluation Metric"
       },
       {
         "id": "urn:ngm:class:hierarchical-classification",
@@ -571,10 +579,6 @@
     ],
     "supports": [
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
-      },
-      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
       },
@@ -585,6 +589,10 @@
       {
         "id": "urn:ngm:class:explainable-ai",
         "label": "Explainable AI"
+      },
+      {
+        "id": "urn:ngm:class:fairness",
+        "label": "Fairness"
       },
       {
         "id": "urn:ngm:class:knowledge-graph",
@@ -619,10 +627,6 @@
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
         "label": "NIST AI Risk Management Framework"
-      },
-      {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
       },
       {
         "id": "urn:ngm:class:alan-turing-institute",
@@ -679,11 +683,122 @@
     {
       "slug": "data-augmentation",
       "label": "Data Augmentation"
+    },
+    {
+      "slug": "empirical-risk-minimisation",
+      "label": "Empirical Risk Minimisation"
+    },
+    {
+      "slug": "k-nearest-neighbours",
+      "label": "K-Nearest Neighbours"
+    },
+    {
+      "slug": "logistic-regression",
+      "label": "Logistic Regression"
+    },
+    {
+      "slug": "multi-label-classification",
+      "label": "Multi-Label Classification"
+    },
+    {
+      "slug": "spam-filtering",
+      "label": "Spam Filtering"
+    },
+    {
+      "slug": "statistical-decision-theory",
+      "label": "Statistical Decision Theory"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.jair.org/index.php/jair/article/view/10302"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://ijcai.org/proceedings/2001/133"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/1143844.1143874"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://ieeexplore.ieee.org/document/5128907"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1708.02002"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://imbalanced-learn.org/stable/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://imbalanced-learn.org/stable/zzz_references.html"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://scikit-learn.org/0.23/_downloads/scikit-learn-docs.pdf"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://xgboost.readthedocs.io/en/stable/parameter.html"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1901.05555"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2007.07314"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/1910.09217v2"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4349800/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.ncbi.nlm.nih.gov/pmc/articles/6941312/"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://academic.oup.com/jamia/article/29/9/1525/6605096"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://github.com/scikit-learn-contrib/imbalanced-learn/releases/tag/0.14.2"
+    }
+  ]
 }

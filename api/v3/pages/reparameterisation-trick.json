@@ -157,6 +157,10 @@
   "inheritedRelations": {
     "hasPart": [
       {
+        "id": "urn:ngm:class:decoder",
+        "label": "Decoder"
+      },
+      {
         "id": "urn:ngm:class:decoder-network",
         "label": "Decoder Network"
       },
@@ -183,20 +187,12 @@
       {
         "id": "urn:ngm:class:generative-adversarial-network",
         "label": "Generative Adversarial Network"
-      },
-      {
-        "id": "urn:ngm:class:latent-diffusion-model",
-        "label": "Latent Diffusion Model"
       }
     ],
     "requires": [
       {
         "id": "urn:ngm:class:autoencoder",
         "label": "Autoencoder"
-      },
-      {
-        "id": "urn:ngm:class:kl-divergence",
-        "label": "KL Divergence"
       },
       {
         "id": "urn:ngm:class:kullback-leibler-divergence",
@@ -221,6 +217,10 @@
       {
         "id": "urn:ngm:class:training-data",
         "label": "Training Data"
+      },
+      {
+        "id": "urn:ngm:class:deep-learning-framework",
+        "label": "Deep Learning Framework"
       }
     ],
     "enables": [
@@ -241,20 +241,20 @@
         "label": "Drug Discovery"
       },
       {
+        "id": "urn:ngm:class:embedding-model",
+        "label": "Embedding Model"
+      },
+      {
+        "id": "urn:ngm:class:generative-ai",
+        "label": "Generative AI"
+      },
+      {
         "id": "urn:ngm:class:image-generation",
         "label": "Image Generation"
       },
       {
         "id": "urn:ngm:class:latent-diffusion",
         "label": "Latent Diffusion"
-      },
-      {
-        "id": "urn:ngm:class:representation-learning",
-        "label": "Representation Learning"
-      },
-      {
-        "id": "urn:ngm:class:dimensionality-reduction",
-        "label": "Dimensionality Reduction"
       }
     ],
     "dependsOn": [
@@ -395,6 +395,10 @@
     ],
     "uses": [
       {
+        "id": "urn:ngm:class:bayesian-inference",
+        "label": "Bayesian Inference"
+      },
+      {
         "id": "urn:ngm:class:evidence-lower-bound",
         "label": "Evidence Lower Bound"
       },
@@ -407,6 +411,10 @@
         "label": "Neural Network"
       },
       {
+        "id": "urn:ngm:class:variational-inference",
+        "label": "Variational Inference"
+      },
+      {
         "id": "urn:ngm:class:gradient-descent",
         "label": "Gradient Descent"
       },
@@ -417,14 +425,6 @@
       {
         "id": "urn:ngm:class:unsupervised-learning",
         "label": "Unsupervised Learning"
-      },
-      {
-        "id": "urn:ngm:class:attention-mechanism",
-        "label": "Attention Mechanism"
-      },
-      {
-        "id": "urn:ngm:class:backpropagation",
-        "label": "Backpropagation"
       }
     ],
     "supports": [
@@ -441,8 +441,8 @@
         "label": "Spatial Computing"
       },
       {
-        "id": "urn:ngm:class:decentralized-ai",
-        "label": "Decentralized AI"
+        "id": "urn:ngm:class:decentralised-ai",
+        "label": "Decentralised Ai"
       },
       {
         "id": "urn:ngm:class:federated-learning",
@@ -479,8 +479,8 @@
         "label": "NIST AI Standards"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -507,36 +507,36 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:ai-model-architecture",
+        "label": "AI Model Architecture"
+      },
+      {
         "id": "urn:ngm:class:beta-vae",
         "label": "Beta-VAE"
       },
       {
-        "id": "urn:ngm:class:hierarchical-vae",
-        "label": "Hierarchical VAE"
+        "id": "urn:ngm:class:diffusion-model",
+        "label": "Diffusion Model"
       },
       {
-        "id": "urn:ngm:class:unsupervised-learning",
-        "label": "Unsupervised Learning"
-      },
-      {
-        "id": "urn:ngm:class:vq-vae",
-        "label": "VQ-VAE"
-      },
-      {
-        "id": "urn:ngm:class:feature-extraction",
-        "label": "Feature Extraction"
+        "id": "urn:ngm:class:generative-adversarial-network",
+        "label": "Generative Adversarial Network"
       },
       {
         "id": "urn:ngm:class:generative-model",
         "label": "Generative Model"
       },
       {
-        "id": "urn:ngm:class:transfer-learning",
-        "label": "Transfer Learning"
+        "id": "urn:ngm:class:hierarchical-vae",
+        "label": "Hierarchical VAE"
       },
       {
-        "id": "urn:ngm:class:variational-autoencoders",
-        "label": "Variational Autoencoders"
+        "id": "urn:ngm:class:latent-diffusion",
+        "label": "Latent Diffusion"
+      },
+      {
+        "id": "urn:ngm:class:unsupervised-learning",
+        "label": "Unsupervised Learning"
       }
     ]
   },

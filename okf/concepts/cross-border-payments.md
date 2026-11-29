@@ -12,13 +12,11 @@ is-a:
 requires:
   - urn:ngm:class:aml-kyc-compliance
   - urn:ngm:class:correspondent-banking
-  - urn:ngm:class:aml-kyc-compliance
   - urn:ngm:class:currency-exchange
 enables:
   - urn:ngm:class:remittances
   - urn:ngm:class:trade-finance
   - urn:ngm:class:financial-inclusion
-  - urn:ngm:class:remittances
 dependsOn:
   - urn:ngm:class:payment-infrastructure
   - urn:ngm:class:regulatory-compliance
@@ -29,7 +27,6 @@ contrastsWith:
 bridgesTo:
   - urn:ngm:class:blockchain
   - urn:ngm:class:consensus-mechanism
-  - urn:ngm:class:tokenization
   - urn:ngm:class:tokenization
 uses:
   - urn:ngm:class:stablecoin

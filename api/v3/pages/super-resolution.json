@@ -180,8 +180,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",
@@ -331,10 +331,6 @@
       "label": "computer vision"
     },
     {
-      "slug": "computer-vision",
-      "label": "Computer Vision"
-    },
-    {
       "slug": "convolutional-neural-network",
       "label": "Convolutional Neural Network"
     },
@@ -365,12 +361,16 @@
       "label": "Computational Photography"
     },
     {
-      "slug": "diffusion-models",
-      "label": "Diffusion Models"
+      "slug": "conditional-image-generation",
+      "label": "Conditional Image Generation"
     },
     {
-      "slug": "generative-adversarial-networks",
-      "label": "Generative Adversarial Networks"
+      "slug": "diffusion-model",
+      "label": "Diffusion Model"
+    },
+    {
+      "slug": "generative-adversarial-network",
+      "label": "Generative Adversarial Network"
     },
     {
       "slug": "inpainting",

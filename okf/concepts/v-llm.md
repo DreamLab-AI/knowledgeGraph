@@ -28,7 +28,7 @@ contrastsWith:
   - urn:ngm:class:triton-inference-server
 bridgesTo:
   - urn:ngm:class:infrastructure
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:large-language-model
   - urn:ngm:class:latency
 uses:

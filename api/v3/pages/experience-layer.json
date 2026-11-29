@@ -46,10 +46,6 @@
       {
         "id": "urn:ngm:class:rendering-engine",
         "label": "Rendering Engine"
-      },
-      {
-        "id": "urn:ngm:class:presence",
-        "label": "Presence System"
       }
     ],
     "requires": [
@@ -96,10 +92,6 @@
       {
         "id": "urn:ngm:class:content-delivery",
         "label": "Content Delivery"
-      },
-      {
-        "id": "urn:ngm:class:spatial-computing-paradigm",
-        "label": "Spatial Computing Paradigm"
       },
       {
         "id": "urn:ngm:class:display-technology",
@@ -245,8 +237,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       }
     ],
     "contrastsWith": [

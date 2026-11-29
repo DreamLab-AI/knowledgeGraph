@@ -16,7 +16,6 @@ hasPart:
   - urn:ngm:class:emergent-behavior
   - urn:ngm:class:local-decision-logic
   - urn:ngm:class:neighbourhood-communication
-  - urn:ngm:class:emergent-behavior
   - urn:ngm:class:agent-autonomy
 requires:
   - urn:ngm:class:asynchronous-coordination
@@ -27,12 +26,11 @@ enables:
   - urn:ngm:class:adaptive-behaviour
   - urn:ngm:class:scalability
   - urn:ngm:class:fault-tolerance
-  - urn:ngm:class:adaptive-behaviour
   - urn:ngm:class:emergent-task-performance
 bridgesTo:
-  - urn:ngm:class:ai-agent-system
+  - urn:ngm:class:ai-agent
   - urn:ngm:class:biologically-inspired-robotics
-  - urn:ngm:class:multi-agent-systems
+  - urn:ngm:class:multi-agent-system
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

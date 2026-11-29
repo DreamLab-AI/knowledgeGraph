@@ -21,8 +21,8 @@ enables:
   - urn:ngm:class:transfer-learning
   - urn:ngm:class:few-shot-learning
   - urn:ngm:class:parameter-efficient-fine-tuning
-  - urn:ngm:class:lo-ra-fine-tuning
-  - urn:ngm:class:neural-network-quantisation
+  - urn:ngm:class:low-rank-adaptation
+  - urn:ngm:class:quantisation
 dependsOn:
   - urn:ngm:class:model-training
   - urn:ngm:class:representation-learning

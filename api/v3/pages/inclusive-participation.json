@@ -65,8 +65,8 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:xr-accessibility-standards",
-        "label": "XR Accessibility Standards"
+        "id": "urn:ngm:class:accessibility-standard",
+        "label": "Accessibility Standard"
       },
       {
         "id": "urn:ngm:class:governance-framework",
@@ -209,6 +209,10 @@
         "label": "Inclusive Decision Making"
       },
       {
+        "id": "urn:ngm:class:regulatory-compliance",
+        "label": "Regulatory Compliance"
+      },
+      {
         "id": "urn:ngm:class:resource-management",
         "label": "Resource Management"
       },
@@ -231,10 +235,6 @@
       {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
-      },
-      {
-        "id": "urn:ngm:class:immersive-computing",
-        "label": "Immersive Computing"
       }
     ],
     "implements": [
@@ -275,6 +275,10 @@
         "label": "Governance Framework"
       },
       {
+        "id": "urn:ngm:class:ai-governance",
+        "label": "AI Governance"
+      },
+      {
         "id": "urn:ngm:class:ai-governance-and-ethics",
         "label": "AI Governance and Ethics"
       },
@@ -297,10 +301,6 @@
       {
         "id": "urn:ngm:class:extended-reality",
         "label": "Extended Reality"
-      },
-      {
-        "id": "urn:ngm:class:extended-reality-xr",
-        "label": "Extended Reality (XR)"
       }
     ],
     "uses": [
@@ -389,18 +389,34 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
+      {
+        "id": "urn:ngm:class:ai-governance",
+        "label": "AI Governance"
+      },
       {
         "id": "urn:ngm:class:change-management",
         "label": "Change Management"
       },
       {
+        "id": "urn:ngm:class:corporate-governance",
+        "label": "Corporate Governance"
+      },
+      {
+        "id": "urn:ngm:class:data-governance",
+        "label": "Data Governance"
+      },
+      {
         "id": "urn:ngm:class:enterprise-architecture",
         "label": "Enterprise Architecture"
+      },
+      {
+        "id": "urn:ngm:class:governance",
+        "label": "Governance"
       },
       {
         "id": "urn:ngm:class:regulatory-compliance",
@@ -409,22 +425,6 @@
       {
         "id": "urn:ngm:class:compliance-framework",
         "label": "Compliance Framework"
-      },
-      {
-        "id": "urn:ngm:class:regulatory-framework",
-        "label": "Regulatory Framework"
-      },
-      {
-        "id": "urn:ngm:class:sc-platform-and-environment",
-        "label": "Platform and Environment"
-      },
-      {
-        "id": "urn:ngm:class:sc-standards-and-interop",
-        "label": "Standards and Interoperability"
-      },
-      {
-        "id": "urn:ngm:class:compliance-monitoring",
-        "label": "Compliance Monitoring"
       }
     ]
   },

@@ -22,8 +22,8 @@
       "label": "Extended Reality"
     },
     {
-      "id": "urn:ngm:class:augmented-reality-ar",
-      "label": "Augmented Reality (AR)"
+      "id": "urn:ngm:class:augmented-reality",
+      "label": "Augmented Reality"
     }
   ],
   "entityType": "Class",
@@ -86,10 +86,6 @@
       {
         "id": "urn:ngm:class:industrial-guidance",
         "label": "Industrial Guidance"
-      },
-      {
-        "id": "urn:ngm:class:spatial-computing",
-        "label": "Spatial Computing Applications"
       }
     ],
     "dependsOn": [],
@@ -166,11 +162,6 @@
       "slug": "extended-reality-xr"
     },
     {
-      "id": "urn:ngm:class:sc-platform-and-environment",
-      "label": "Platform and Environment",
-      "slug": "sc-platform-and-environment"
-    },
-    {
       "id": "urn:ngm:class:spatial-computing",
       "label": "Spatial Computing",
       "slug": "spatial-computing"
@@ -184,6 +175,11 @@
       "id": "urn:ngm:class:immersive-technology",
       "label": "Immersive Technology",
       "slug": "immersive-technology"
+    },
+    {
+      "id": "urn:ngm:class:sc-platform-and-environment",
+      "label": "Platform and Environment",
+      "slug": "sc-platform-and-environment"
     },
     {
       "id": "urn:ngm:class:ai-research-area",
@@ -232,8 +228,8 @@
         "label": "Environmental Sensor"
       },
       {
-        "id": "urn:ngm:class:spatial-tracking-system",
-        "label": "Spatial Tracking System"
+        "id": "urn:ngm:class:marker-based-tracking",
+        "label": "Marker Tracking"
       }
     ],
     "requires": [
@@ -254,6 +250,10 @@
         "label": "Device Camera"
       },
       {
+        "id": "urn:ngm:class:inertial-measurement-unit",
+        "label": "Inertial Measurement Unit"
+      },
+      {
         "id": "urn:ngm:class:spatial-mapping",
         "label": "Spatial Mapping"
       },
@@ -264,10 +264,6 @@
       {
         "id": "urn:ngm:class:input-device",
         "label": "Input Device"
-      },
-      {
-        "id": "urn:ngm:class:depth-sensing",
-        "label": "Depth Sensing"
       }
     ],
     "enables": [
@@ -288,20 +284,20 @@
         "label": "Spatial Audio"
       },
       {
+        "id": "urn:ngm:class:contextual-information-display",
+        "label": "Contextual Information Display"
+      },
+      {
         "id": "urn:ngm:class:contextual-information-overlay",
         "label": "Contextual Information Overlay"
       },
       {
+        "id": "urn:ngm:class:industrial-maintenance",
+        "label": "Industrial Maintenance"
+      },
+      {
         "id": "urn:ngm:class:interactive-holograms",
         "label": "Interactive Holograms"
-      },
-      {
-        "id": "urn:ngm:class:object-recognition",
-        "label": "Object Recognition"
-      },
-      {
-        "id": "urn:ngm:class:spatial-anchoring",
-        "label": "Spatial Anchoring"
       }
     ],
     "dependsOn": [
@@ -314,12 +310,20 @@
         "label": "Depth Sensing"
       },
       {
+        "id": "urn:ngm:class:edge-computing",
+        "label": "Edge Computing"
+      },
+      {
         "id": "urn:ngm:class:environmental-understanding",
         "label": "Environmental Understanding"
       },
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
+        "id": "urn:ngm:class:gpu",
+        "label": "GPU"
+      },
+      {
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
       },
       {
         "id": "urn:ngm:class:computer-vision",
@@ -328,20 +332,16 @@
       {
         "id": "urn:ngm:class:graphics-processing",
         "label": "Graphics Processing"
-      },
-      {
-        "id": "urn:ngm:class:human-computer-interaction",
-        "label": "Human-Computer Interaction"
-      },
-      {
-        "id": "urn:ngm:class:sensor-fusion",
-        "label": "Sensor Fusion"
       }
     ],
     "contrastsWith": [
       {
         "id": "urn:ngm:class:two-dimensional-interface",
         "label": "Two-Dimensional Interface"
+      },
+      {
+        "id": "urn:ngm:class:mixed-reality",
+        "label": "Mixed Reality"
       },
       {
         "id": "urn:ngm:class:pervasive-computing",
@@ -366,6 +366,10 @@
         "label": "Metaverse"
       },
       {
+        "id": "urn:ngm:class:artificial-intelligence",
+        "label": "Artificial Intelligence"
+      },
+      {
         "id": "urn:ngm:class:3-d-reconstruction",
         "label": "3D Reconstruction"
       },
@@ -384,10 +388,6 @@
       {
         "id": "urn:ngm:class:geodesy",
         "label": "Geodesy"
-      },
-      {
-        "id": "urn:ngm:class:gesture-recognition",
-        "label": "Gesture Recognition"
       }
     ],
     "uses": [
@@ -408,23 +408,31 @@
         "label": "Simultaneous Localisation and Mapping"
       },
       {
+        "id": "urn:ngm:class:depth-sensor",
+        "label": "Depth Sensor"
+      },
+      {
+        "id": "urn:ngm:class:head-mounted-display",
+        "label": "Head-Mounted Display"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning",
+        "label": "Machine Learning"
+      },
+      {
         "id": "urn:ngm:class:computer-vision",
         "label": "Computer Vision"
-      },
-      {
-        "id": "urn:ngm:class:geospatial-technology",
-        "label": "Geospatial Technology"
-      },
-      {
-        "id": "urn:ngm:class:gpu-computing",
-        "label": "GPU Computing"
-      },
-      {
-        "id": "urn:ngm:class:haptic-feedback",
-        "label": "Haptic Feedback"
       }
     ],
     "supports": [
+      {
+        "id": "urn:ngm:class:digital-twin",
+        "label": "Digital Twin"
+      },
+      {
+        "id": "urn:ngm:class:remote-collaboration",
+        "label": "Remote Collaboration"
+      },
       {
         "id": "urn:ngm:class:ai-ethics",
         "label": "AI Ethics"
@@ -436,10 +444,6 @@
       {
         "id": "urn:ngm:class:enterprise-training",
         "label": "Enterprise Training"
-      },
-      {
-        "id": "urn:ngm:class:remote-collaboration",
-        "label": "Remote Collaboration"
       }
     ],
     "standardizedBy": [
@@ -448,12 +452,8 @@
         "label": "OpenXR"
       },
       {
-        "id": "urn:ngm:class:w-3-c-web-xr-device-api",
-        "label": "WebXR Device API"
-      },
-      {
         "id": "urn:ngm:class:web-xr",
-        "label": "WebXR"
+        "label": "WebXR Device API"
       }
     ],
     "partOf": [
@@ -462,12 +462,12 @@
         "label": "Extended Reality (XR)"
       },
       {
-        "id": "urn:ngm:class:spatial-computing",
-        "label": "Spatial Computing"
+        "id": "urn:ngm:class:metaverse",
+        "label": "Metaverse"
       },
       {
-        "id": "urn:ngm:class:spatial-computing-paradigm",
-        "label": "Spatial Computing Paradigm"
+        "id": "urn:ngm:class:spatial-computing",
+        "label": "Spatial Computing"
       },
       {
         "id": "urn:ngm:class:immersive-technology",
@@ -492,16 +492,16 @@
         "label": "Presence"
       },
       {
-        "id": "urn:ngm:class:sc-display-and-rendering",
-        "label": "Display and Rendering"
+        "id": "urn:ngm:class:gesture-recognition",
+        "label": "Gesture Recognition"
       },
       {
-        "id": "urn:ngm:class:sc-interaction",
-        "label": "Interaction Technology"
+        "id": "urn:ngm:class:sc-platform-and-environment",
+        "label": "Platform and Environment"
       },
       {
-        "id": "urn:ngm:class:sc-standards-and-interop",
-        "label": "Standards and Interoperability"
+        "id": "urn:ngm:class:scene-understanding",
+        "label": "Scene Understanding"
       },
       {
         "id": "urn:ngm:class:positioning-navigation-and-timing",
@@ -561,12 +561,12 @@
   ],
   "backlinks": [
     {
-      "slug": "ar-registration",
-      "label": "AR Registration"
+      "slug": "3-d-gaussian-splatting",
+      "label": "3D Gaussian Splatting"
     },
     {
-      "slug": "gaussian-splatting",
-      "label": "Gaussian Splatting"
+      "slug": "ar-registration",
+      "label": "AR Registration"
     },
     {
       "slug": "optical-sensor-array",
@@ -577,8 +577,8 @@
       "label": "Scene Capture and Reconstruction"
     },
     {
-      "slug": "spatial-anchors",
-      "label": "Spatial Anchors"
+      "slug": "spatial-anchor",
+      "label": "Spatial Anchor"
     },
     {
       "slug": "visual-marker",

@@ -78,8 +78,8 @@
         "label": "Cloud Computing"
       },
       {
-        "id": "urn:ngm:class:real-time-data-processing",
-        "label": "Real-Time Data Processing"
+        "id": "urn:ngm:class:real-time-processing",
+        "label": "Real-time Processing"
       }
     ],
     "implements": [
@@ -569,8 +569,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -633,8 +633,12 @@
       "label": "Industrial Metaverse"
     },
     {
-      "slug": "io-t-sensors",
-      "label": "Io T Sensors"
+      "slug": "iot-sensor",
+      "label": "IoT Sensor"
+    },
+    {
+      "slug": "offline-operation",
+      "label": "Offline Operation"
     },
     {
       "slug": "robotics",

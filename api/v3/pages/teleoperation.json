@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Teleoperation is the remote control of robots and physical systems by human operators in real-time, enabling task execution in hazardous, distant, or inaccessible environments whilst maintaining human supervision and decision-making authority.",
+  "definition": "Teleoperation is the control of a robot or other machine at a distance by a human operator, who issues commands through a local interface and receives sensory feedback (usually video, sometimes sound and force) from the remote site. It keeps human judgement in the loop for work in hazardous, remote or inaccessible environments, and ranges from direct manual control to supervisory and shared-autonomy schemes in which the machine handles part of the task.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:human-robot-interaction",
@@ -34,6 +34,14 @@
       {
         "id": "urn:ngm:class:control-loop",
         "label": "Control Loop"
+      },
+      {
+        "id": "urn:ngm:class:haptic-feedback",
+        "label": "Haptic Feedback"
+      },
+      {
+        "id": "urn:ngm:class:haptic-feedback-telepresence",
+        "label": "Haptic Feedback Telepresence"
       }
     ],
     "requires": [
@@ -58,6 +66,14 @@
       {
         "id": "urn:ngm:class:surgical-robotics",
         "label": "Surgical Robotics"
+      },
+      {
+        "id": "urn:ngm:class:presence",
+        "label": "Presence"
+      },
+      {
+        "id": "urn:ngm:class:social-presence",
+        "label": "Social Presence"
       }
     ],
     "dependsOn": [
@@ -99,6 +115,18 @@
       {
         "id": "urn:ngm:class:spatial-audio",
         "label": "Spatial Audio"
+      },
+      {
+        "id": "urn:ngm:class:feedback-control",
+        "label": "Feedback Control"
+      },
+      {
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
+      },
+      {
+        "id": "urn:ngm:class:human-robot-interaction",
+        "label": "Human Robot Interaction"
       }
     ],
     "supports": [],
@@ -112,6 +140,26 @@
       {
         "id": "urn:ngm:class:planetary-rover",
         "label": "Planetary Rover"
+      },
+      {
+        "id": "urn:ngm:class:telepresence",
+        "label": "Telepresence"
+      },
+      {
+        "id": "urn:ngm:class:robotic-telepresence",
+        "label": "Robotic Telepresence"
+      },
+      {
+        "id": "urn:ngm:class:robotics-telepresence-bridge",
+        "label": "Robotics-Telepresence Bridge"
+      },
+      {
+        "id": "urn:ngm:class:haptics",
+        "label": "Haptics"
+      },
+      {
+        "id": "urn:ngm:class:encoder",
+        "label": "Encoder"
       }
     ]
   },
@@ -120,11 +168,6 @@
       "id": "urn:ngm:class:robotics",
       "label": "Robotics",
       "slug": "robotics"
-    },
-    {
-      "id": "urn:ngm:class:roboticsdomain",
-      "label": "RoboticsDomain",
-      "slug": "roboticsdomain"
     },
     {
       "id": "urn:ngm:class:automation",
@@ -174,16 +217,16 @@
         "label": "Accessibility"
       },
       {
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
+      },
+      {
         "id": "urn:ngm:class:collaborative-systems-modality-robot",
         "label": "Collaborative Robot"
       },
       {
         "id": "urn:ngm:class:gesture-recognition",
         "label": "Gesture Recognition"
-      },
-      {
-        "id": "urn:ngm:class:haptic-feedback",
-        "label": "Haptic Feedback"
       },
       {
         "id": "urn:ngm:class:human-computer-interaction",
@@ -194,12 +237,12 @@
         "label": "Social Robotics"
       },
       {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
-      },
-      {
         "id": "urn:ngm:class:teach-pendant",
         "label": "Teach Pendant"
+      },
+      {
+        "id": "urn:ngm:class:user-interface",
+        "label": "User Interface"
       }
     ],
     "requires": [
@@ -208,20 +251,16 @@
         "label": "Safety Metrics"
       },
       {
-        "id": "urn:ngm:class:safetymetrics",
-        "label": "SafetyMetrics"
-      },
-      {
         "id": "urn:ngm:class:shared-workspace",
         "label": "Shared Workspace"
       },
       {
-        "id": "urn:ngm:class:sharedworkspace",
-        "label": "SharedWorkspace"
+        "id": "urn:ngm:class:user-experience",
+        "label": "User Experience"
       },
       {
-        "id": "urn:ngm:class:actuators",
-        "label": "Actuators"
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
       },
       {
         "id": "urn:ngm:class:control-system",
@@ -232,8 +271,12 @@
         "label": "Kinematics"
       },
       {
-        "id": "urn:ngm:class:sensors",
-        "label": "Sensors"
+        "id": "urn:ngm:class:sensor",
+        "label": "Sensor"
+      },
+      {
+        "id": "urn:ngm:class:agile-software-development",
+        "label": "Agile Methodology"
       }
     ],
     "enables": [
@@ -242,12 +285,12 @@
         "label": "Collaborative Robot"
       },
       {
-        "id": "urn:ngm:class:safety-metrics",
-        "label": "Safety Metrics"
+        "id": "urn:ngm:class:robot-control",
+        "label": "Robot Control"
       },
       {
-        "id": "urn:ngm:class:safetymetrics",
-        "label": "SafetyMetrics"
+        "id": "urn:ngm:class:safety-metrics",
+        "label": "Safety Metrics"
       },
       {
         "id": "urn:ngm:class:autonomous-manufacturing",
@@ -308,6 +351,10 @@
         "label": "Augmented Reality"
       },
       {
+        "id": "urn:ngm:class:conversational-ai",
+        "label": "Conversational AI"
+      },
+      {
         "id": "urn:ngm:class:human-computer-interaction",
         "label": "Human Computer Interaction"
       },
@@ -324,16 +371,12 @@
         "label": "Computer Vision"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
-        "id": "urn:ngm:class:agents",
+        "id": "urn:ngm:class:agent",
         "label": "Intelligent Agents"
-      },
-      {
-        "id": "urn:ngm:class:machine-learning-engineering",
-        "label": "Machine Learning Engineering"
       }
     ],
     "uses": [
@@ -430,8 +473,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -587,6 +630,26 @@
     {
       "slug": "virtual-reality",
       "label": "VirtualReality"
+    },
+    {
+      "slug": "da-vinci",
+      "label": "da Vinci"
+    },
+    {
+      "slug": "tele-200-robotic-telepresence",
+      "label": "TELE-200-robotic-telepresence"
+    },
+    {
+      "slug": "tele-203-haptic-feedback-telepresence",
+      "label": "TELE-203-haptic-feedback-telepresence"
+    },
+    {
+      "slug": "robotic-telepresence",
+      "label": "Robotic Telepresence"
+    },
+    {
+      "slug": "robotics-telepresence-bridge",
+      "label": "Robotics-Telepresence Bridge"
     }
   ],
   "backlinks": [
@@ -615,8 +678,16 @@
       "label": "Imitation Learning"
     },
     {
+      "slug": "industrial-robot",
+      "label": "Industrial Robot"
+    },
+    {
       "slug": "kinematics-model",
       "label": "Kinematics Model"
+    },
+    {
+      "slug": "manual-control",
+      "label": "Manual Control"
     },
     {
       "slug": "mobile-robot-platform",
@@ -639,6 +710,10 @@
       "label": "RoboticsCoreConcepts"
     },
     {
+      "slug": "supervised-automation",
+      "label": "Supervised Automation"
+    },
+    {
       "slug": "telecollaboration-and-telepresence",
       "label": "Telecollaboration and Telepresence"
     },
@@ -651,5 +726,12 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://acta.uni-obuda.hu/Muradore_Fiorini_65.pdf"
+    }
+  ]
 }

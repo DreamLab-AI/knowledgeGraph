@@ -142,7 +142,7 @@
         "label": "Net Neutrality"
       },
       {
-        "id": "urn:ngm:class:intellectual-property-rights-framework",
+        "id": "urn:ngm:class:intellectual-property-rights",
         "label": "Intellectual Property"
       }
     ]
@@ -283,8 +283,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       }
     ],
     "dependsOn": [
@@ -317,10 +317,6 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:blockchain-technology",
-        "label": "Blockchain Technology"
-      },
-      {
         "id": "urn:ngm:class:self-sovereign-identity",
         "label": "Self Sovereign Identity"
       },
@@ -347,6 +343,10 @@
       {
         "id": "urn:ngm:class:geodesy",
         "label": "Geodesy"
+      },
+      {
+        "id": "urn:ngm:class:gesture-recognition",
+        "label": "Gesture Recognition"
       }
     ],
     "uses": [
@@ -439,8 +439,8 @@
         "label": "Algorithmic Bias"
       },
       {
-        "id": "urn:ngm:class:blockchain-technology",
-        "label": "Blockchain Technology"
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
       },
       {
         "id": "urn:ngm:class:informed-consent",
@@ -542,6 +542,10 @@
     {
       "slug": "human-rights",
       "label": "Human Rights"
+    },
+    {
+      "slug": "online-safety",
+      "label": "Online Safety"
     },
     {
       "slug": "open-rights-group",

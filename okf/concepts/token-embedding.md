@@ -4,7 +4,7 @@ type: Class
 title: Token Embedding
 resource: urn:ngm:class:token-embedding
 domain: artificial-intelligence
-description: A learnable lookup table that maps each discrete token in a vocabulary to a dense continuous vector, providing the initial semantic encoding fed into transformer model layers. Embeddings are trained end-to-end and combined with positional encodings; they may be tied with the output un-embedding matrix to reduce parameter count and improve training stability.
+description: A token embedding is a learned mapping from each discrete token in a model's vocabulary to a dense, continuous vector. It is the first layer of a transformer language model, implemented as a lookup table whose rows are trained by gradient descent together with the rest of the network. The resulting vectors give the later layers a numerical representation of tokens that is context-free at input and
 maturity: emerging
 quality: 0.68
 is-a:
@@ -34,7 +34,7 @@ supports:
   - urn:ngm:class:transfer-learning
   - urn:ngm:class:fine-tuning
 partOf:
-  - urn:ngm:class:transformer
+  - urn:ngm:class:transformer-architecture
   - urn:ngm:class:encoder-decoder
   - urn:ngm:class:large-language-model
 relatedTo:
@@ -42,9 +42,9 @@ relatedTo:
   - urn:ngm:class:neural-network-layer
   - urn:ngm:class:contextual-embedding
   - urn:ngm:class:hidden-state
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:21:15Z"}
 ---
 
 # Token Embedding
 
-A learnable lookup table that maps each discrete token in a vocabulary to a dense continuous vector, providing the initial semantic encoding fed into transformer model layers. Embeddings are trained end-to-end and combined with positional encodings; they may be tied with the output un-embedding matrix to reduce parameter count and improve training stability.
+A token embedding is a learned mapping from each discrete token in a model's vocabulary to a dense, continuous vector. It is the first layer of a transformer language model, implemented as a lookup table whose rows are trained by gradient descent together with the rest of the network. The resulting vectors give the later layers a numerical representation of tokens that is context-free at input and becomes contextual as it passes through the model.

@@ -20,13 +20,11 @@ enables:
 implements:
   - urn:ngm:class:eu-ai-act
   - urn:ngm:class:data-protection-regulation
-  - urn:ngm:class:eu-ai-act
   - urn:ngm:class:data-act
-  - urn:ngm:class:data-protection-regulation
 bridgesTo:
   - urn:ngm:class:machine-learning
   - urn:ngm:class:blockchain
-  - urn:ngm:class:distributed-ledger-technology
+  - urn:ngm:class:distributed-ledger
 uses:
   - urn:ngm:class:horizon-europe
   - urn:ngm:class:european-blockchain-services-infrastructure
@@ -35,7 +33,6 @@ supports:
   - urn:ngm:class:regulatory-compliance
   - urn:ngm:class:eu-digital-single-market
   - urn:ngm:class:open-data
-  - urn:ngm:class:eu-digital-single-market
 standardizedBy:
   - urn:ngm:class:cen-cenelec
   - urn:ngm:class:etsi

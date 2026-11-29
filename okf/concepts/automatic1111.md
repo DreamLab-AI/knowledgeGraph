@@ -3,8 +3,8 @@ okf_version: "0.2"
 type: Class
 title: Automatic1111
 resource: urn:ngm:class:automatic1111
-domain: ai
-description: An open-source, browser-based graphical user interface for Stable Diffusion and compatible diffusion models, providing extensive control over image-generation parameters, model loading, and an extensible plugin architecture. Automatic1111 (AUTOMATIC1111/stable-diffusion-webui on GitHub) became the dominant community-facing inference frontend for locally hosted image-generation models from 2022 onw
+domain: artificial-intelligence
+description: Automatic1111 is the community name for the Stable Diffusion web UI, an open-source, browser-based front end for running diffusion image-generation models locally. Written in Python on the Gradio library and published on GitHub by a developer using the handle AUTOMATIC1111, it wraps text-to-image, image-to-image, inpainting and upscaling in a single interface with an extension system and an HTTP A
 maturity: established
 quality: 0.9
 is-a:
@@ -51,6 +51,7 @@ implements:
   - urn:ngm:class:denoising-diffusion-probabilistic-models
   - urn:ngm:class:classifier-free-guidance
   - urn:ngm:class:textual-inversion
+  - urn:ngm:class:rest-api
 contrastsWith:
   - urn:ngm:class:comfy-ui
   - urn:ngm:class:stable-diffusion-webui-forge
@@ -83,16 +84,14 @@ relatedTo:
   - urn:ngm:class:sdxl
   - urn:ngm:class:civitai
   - urn:ngm:class:prompt-engineering
-  - urn:ngm:class:open-source-software
   - urn:ngm:class:comfy-ui
   - urn:ngm:class:control-net
   - urn:ngm:class:stable-diffusion
-  - urn:ngm:class:generative-ai
   - urn:ngm:class:black-forest-labs
   - urn:ngm:class:stable-diffusion-3
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Automatic1111
 
-An open-source, browser-based graphical user interface for Stable Diffusion and compatible diffusion models, providing extensive control over image-generation parameters, model loading, and an extensible plugin architecture. Automatic1111 (AUTOMATIC1111/stable-diffusion-webui on GitHub) became the dominant community-facing inference frontend for locally hosted image-generation models from 2022 onwards.
+Automatic1111 is the community name for the Stable Diffusion web UI, an open-source, browser-based front end for running diffusion image-generation models locally. Written in Python on the Gradio library and published on GitHub by a developer using the handle AUTOMATIC1111, it wraps text-to-image, image-to-image, inpainting and upscaling in a single interface with an extension system and an HTTP API. It became the default way to run Stable Diffusion at home from 2022, and is now largely a legacy tool.

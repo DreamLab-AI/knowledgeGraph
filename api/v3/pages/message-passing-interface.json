@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Message Passing Interface (MPI) is a standardised communication protocol and application programming interface for parallel and distributed computing. It defines primitives for point-to-point and collective communication between processes running across multiple compute nodes, enabling tightly coupled high-performance computing workloads. MPI is the de facto standard for scientific computing, numerical simulations, and distributed AI training at supercomputer scale.",
+  "definition": "The Message Passing Interface (MPI) is a portable, language-independent specification for message-passing parallel programming, defining library routines through which independent processes with private memory exchange data and coordinate. Maintained by the MPI Forum, it standardises point-to-point, collective, one-sided and parallel input/output operations with C and Fortran bindings. Open MPI, MPICH and other implementations map it onto cluster hardware, and it remains the dominant programming model for distributed-memory high-performance computing.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:infrastructure",
@@ -31,7 +31,16 @@
   "maturity": "mature",
   "relationships": {
     "hasPart": [],
-    "requires": [],
+    "requires": [
+      {
+        "id": "urn:ngm:class:interconnect",
+        "label": "Interconnect"
+      },
+      {
+        "id": "urn:ngm:class:computing-infrastructure",
+        "label": "Computing Infrastructure"
+      }
+    ],
     "enables": [
       {
         "id": "urn:ngm:class:distributed-training",
@@ -40,6 +49,18 @@
       {
         "id": "urn:ngm:class:numerical-simulation",
         "label": "Numerical Simulation"
+      },
+      {
+        "id": "urn:ngm:class:parallel-processing",
+        "label": "Parallel Processing"
+      },
+      {
+        "id": "urn:ngm:class:high-performance-computing",
+        "label": "High-Performance Computing"
+      },
+      {
+        "id": "urn:ngm:class:collective-communication",
+        "label": "Collective Communication"
       }
     ],
     "dependsOn": [
@@ -60,6 +81,10 @@
       {
         "id": "urn:ngm:class:collective-communication",
         "label": "Collective Communication"
+      },
+      {
+        "id": "urn:ngm:class:message-passing",
+        "label": "Message Passing"
       }
     ],
     "contrastsWith": [
@@ -81,6 +106,14 @@
       {
         "id": "urn:ngm:class:infiniband",
         "label": "InfiniBand"
+      },
+      {
+        "id": "urn:ngm:class:interconnect",
+        "label": "Interconnect"
+      },
+      {
+        "id": "urn:ngm:class:network-topology",
+        "label": "Network Topology"
       }
     ],
     "supports": [
@@ -91,15 +124,32 @@
       {
         "id": "urn:ngm:class:data-parallelism",
         "label": "Data Parallelism"
+      },
+      {
+        "id": "urn:ngm:class:distributed-computing",
+        "label": "Distributed Computing"
+      },
+      {
+        "id": "urn:ngm:class:scalability",
+        "label": "Scalability"
       }
     ],
     "standardizedBy": [
       {
         "id": "urn:ngm:class:mpi-forum",
         "label": "MPI Forum"
+      },
+      {
+        "id": "urn:ngm:class:standards-body",
+        "label": "Standards Body"
       }
     ],
-    "partOf": [],
+    "partOf": [
+      {
+        "id": "urn:ngm:class:high-performance-computing",
+        "label": "High-Performance Computing"
+      }
+    ],
     "relatedTo": [
       {
         "id": "urn:ngm:class:openmp",
@@ -116,6 +166,10 @@
       {
         "id": "urn:ngm:class:supercomputing",
         "label": "Supercomputing"
+      },
+      {
+        "id": "urn:ngm:class:message-passing",
+        "label": "Message Passing"
       }
     ]
   },
@@ -153,32 +207,32 @@
         "label": "Cloud Computing"
       },
       {
+        "id": "urn:ngm:class:containerisation",
+        "label": "Containerisation"
+      },
+      {
+        "id": "urn:ngm:class:content-delivery-network",
+        "label": "Content Delivery Network"
+      },
+      {
         "id": "urn:ngm:class:data-storage",
         "label": "Data Storage"
+      },
+      {
+        "id": "urn:ngm:class:distributed-computing",
+        "label": "Distributed Computing"
+      },
+      {
+        "id": "urn:ngm:class:edge-computing",
+        "label": "Edge Computing"
       },
       {
         "id": "urn:ngm:class:identity-management",
         "label": "Identity Management"
       },
       {
-        "id": "urn:ngm:class:networking",
-        "label": "Networking"
-      },
-      {
-        "id": "urn:ngm:class:security",
-        "label": "Security"
-      },
-      {
-        "id": "urn:ngm:class:software-engineering",
-        "label": "Software Engineering"
-      },
-      {
-        "id": "urn:ngm:class:data-parallelism",
-        "label": "Data Parallelism"
-      },
-      {
-        "id": "urn:ngm:class:pipeline-parallelism",
-        "label": "Pipeline Parallelism"
+        "id": "urn:ngm:class:load-balancing",
+        "label": "Load Balancing"
       }
     ],
     "requires": [
@@ -229,6 +283,10 @@
         "label": "Distributed Collaboration"
       },
       {
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
+      },
+      {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
       },
@@ -237,16 +295,12 @@
         "label": "Spatial Computing"
       },
       {
+        "id": "urn:ngm:class:technology-ecosystem",
+        "label": "Technology Ecosystem"
+      },
+      {
         "id": "urn:ngm:class:deep-learning",
         "label": "Deep Learning Training"
-      },
-      {
-        "id": "urn:ngm:class:large-language-model",
-        "label": "Large Language Model"
-      },
-      {
-        "id": "urn:ngm:class:pipeline-parallelism",
-        "label": "Pipeline Parallelism"
       }
     ],
     "dependsOn": [
@@ -305,6 +359,10 @@
     ],
     "uses": [
       {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      },
+      {
         "id": "urn:ngm:class:cuda",
         "label": "CUDA"
       },
@@ -333,10 +391,6 @@
       {
         "id": "urn:ngm:class:high-availability",
         "label": "High Availability"
-      },
-      {
-        "id": "urn:ngm:class:scalability",
-        "label": "Scalability"
       }
     ],
     "standardizedBy": [
@@ -345,8 +399,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       },
       {
         "id": "urn:ngm:class:acm",
@@ -355,12 +409,6 @@
       {
         "id": "urn:ngm:class:ieee",
         "label": "IEEE"
-      }
-    ],
-    "partOf": [
-      {
-        "id": "urn:ngm:class:high-performance-computing",
-        "label": "High-Performance Computing"
       }
     ],
     "relatedTo": [
@@ -373,33 +421,37 @@
         "label": "Edge Computing"
       },
       {
+        "id": "urn:ngm:class:infra-computing-and-cloud",
+        "label": "Computing and Cloud"
+      },
+      {
+        "id": "urn:ngm:class:infrastructure-as-code",
+        "label": "Infrastructure as Code"
+      },
+      {
+        "id": "urn:ngm:class:kubernetes",
+        "label": "Kubernetes"
+      },
+      {
         "id": "urn:ngm:class:microservices",
         "label": "Microservices"
       },
       {
-        "id": "urn:ngm:class:concurrency",
-        "label": "Concurrency"
+        "id": "urn:ngm:class:platform-engineering",
+        "label": "Platform Engineering"
       },
       {
-        "id": "urn:ngm:class:distributed-computing",
-        "label": "Distributed Computing"
-      },
-      {
-        "id": "urn:ngm:class:load-balancing",
-        "label": "Load Balancing"
-      },
-      {
-        "id": "urn:ngm:class:human-computer-interaction",
-        "label": "Human Computer Interaction"
-      },
-      {
-        "id": "urn:ngm:class:information-theory",
-        "label": "Information Theory"
+        "id": "urn:ngm:class:site-reliability-engineering",
+        "label": "Site Reliability Engineering"
       }
     ]
   },
   "wikilinks": [],
   "backlinks": [
+    {
+      "slug": "nccl",
+      "label": "NCCL"
+    },
     {
       "slug": "openmp",
       "label": "OpenMP"
@@ -409,5 +461,67 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://www.mpi-forum.org/docs/mpi-5.0/mpi50-report/mpi50-report.htm"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.mpi-forum.org/docs/"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.mpi-forum.org/bofs/2025-06-MPI-BOF-ISC25.pdf"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.hlrs.de/news/detail/mpi-forum-meets-at-hlrs-on-path-to-mpi-5"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://docs.open-mpi.org/en/v5.0.x/release-notes/changelog/v5.0.x.html"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://docs.open-mpi.org/en/v5.0.4/release-notes/mpi.html"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://docs.open-mpi.org/en/main/release-notes/changelog/v6.0.x.html"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://fossies.org/linux/misc/openmpi-6.0.0rc2.tar.bz2/openmpi-6.0.0rc2/docs/html/building-apps/mpi-forum-abi.html"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.mpich.org/about/news/"
+    },
+    {
+      "id": "10",
+      "rel": "standard",
+      "resource": "https://www.mpi-forum.org/docs/mpi-4.1/mpi41-report/mpi41-report.htm"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.open-mpi.org/software/ompi/major-changes.php"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://www.mpi-forum.org/docs/mpi-4.1/mpi41-report.pdf"
+    }
+  ]
 }

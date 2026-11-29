@@ -43,8 +43,8 @@
         "label": "Deep Learning"
       },
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
         "id": "urn:ngm:class:backpropagation",
@@ -79,8 +79,8 @@
         "label": "Tensor Processing Unit"
       },
       {
-        "id": "urn:ngm:class:tpu",
-        "label": "TPU"
+        "id": "urn:ngm:class:tensor-processing-unit",
+        "label": "Tensor Processing Unit"
       },
       {
         "id": "urn:ngm:class:gpu",
@@ -181,10 +181,6 @@
         "label": "Computer Vision"
       },
       {
-        "id": "urn:ngm:class:computer-vision-domain",
-        "label": "Computer Vision Domain"
-      },
-      {
         "id": "urn:ngm:class:dimensionality-reduction",
         "label": "Dimensionality Reduction"
       },
@@ -207,6 +203,10 @@
       {
         "id": "urn:ngm:class:decision-support",
         "label": "Decision Support"
+      },
+      {
+        "id": "urn:ngm:class:intelligent-automation",
+        "label": "Intelligent Automation"
       }
     ],
     "bridgesTo": [
@@ -293,12 +293,12 @@
   "wikilinks": [],
   "backlinks": [
     {
-      "slug": "attention-weight",
-      "label": "Attention Weight"
+      "slug": "attention-mechanism",
+      "label": "Attention Mechanism"
     },
     {
-      "slug": "attention",
-      "label": "Attention"
+      "slug": "attention-weight",
+      "label": "Attention Weight"
     },
     {
       "slug": "convolution",

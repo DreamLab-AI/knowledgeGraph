@@ -4,7 +4,7 @@
   "slug": "precision-medicine",
   "public": true,
   "classIri": "urn:ngm:class:precision-medicine",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
@@ -47,8 +47,8 @@
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:drug-discovery-ai",
-        "label": "Drug Discovery AI"
+        "id": "urn:ngm:class:drug-discovery",
+        "label": "Drug Discovery"
       },
       {
         "id": "urn:ngm:class:biomarker-discovery",
@@ -96,7 +96,7 @@
         "label": "Deep Learning"
       },
       {
-        "id": "urn:ngm:class:multi-modal-learning",
+        "id": "urn:ngm:class:multimodal-ai-architecture-learning",
         "label": "Multi-Modal Learning"
       },
       {
@@ -239,10 +239,6 @@
         "label": "Clinical Decision Support"
       },
       {
-        "id": "urn:ngm:class:drug-discovery",
-        "label": "Drug Discovery"
-      },
-      {
         "id": "urn:ngm:class:medical-imaging",
         "label": "Medical Imaging Analysis"
       },
@@ -265,6 +261,10 @@
       {
         "id": "urn:ngm:class:predictive-analytics",
         "label": "Predictive Analytics"
+      },
+      {
+        "id": "urn:ngm:class:healthcare-analytics",
+        "label": "Healthcare Analytics"
       }
     ],
     "dependsOn": [
@@ -442,8 +442,8 @@
       "label": "Genomics"
     },
     {
-      "slug": "drug-discovery-ai",
-      "label": "Drug Discovery AI"
+      "slug": "drug-discovery",
+      "label": "Drug Discovery"
     },
     {
       "slug": "medical-ai",
@@ -474,6 +474,18 @@
     {
       "slug": "medical-ai",
       "label": "Medical AI"
+    },
+    {
+      "slug": "proteomics",
+      "label": "Proteomics"
+    },
+    {
+      "slug": "sequence-alignment",
+      "label": "Sequence Alignment"
+    },
+    {
+      "slug": "systems-biology",
+      "label": "Systems Biology"
     }
   ],
   "reviewBinding": {

@@ -4,7 +4,7 @@ type: Class
 title: Dynamic Programming
 resource: urn:ngm:class:dynamic-programming
 domain: artificial-intelligence
-description: Dynamic programming is an algorithmic technique for solving problems by breaking them into overlapping subproblems whose solutions are stored and reused rather than recomputed. It applies to problems exhibiting optimal substructure, combining subproblem solutions to construct an optimal whole. By memoising or tabulating intermediate results it converts exponential brute-force searches into polynom
+description: Dynamic programming is a method for solving optimisation and counting problems by decomposing them into overlapping subproblems, solving each subproblem once and storing the result for reuse. It applies when an optimal solution is built from optimal solutions to smaller instances. Developed by Richard Bellman in the early 1950s, it turns many exponential searches into polynomial or pseudo-polynomi
 maturity: mature
 quality: 0.62
 is-a:
@@ -32,7 +32,7 @@ enables:
   - urn:ngm:class:value-iteration
   - urn:ngm:class:policy-iteration
   - urn:ngm:class:sequence-alignment
-  - urn:ngm:class:speech-recognition
+  - urn:ngm:class:automatic-speech-recognition
   - urn:ngm:class:natural-language-processing
   - urn:ngm:class:approximate-dynamic-programming
   - urn:ngm:class:combinatorial-optimisation
@@ -74,13 +74,13 @@ relatedTo:
   - urn:ngm:class:reinforcement-learning
   - urn:ngm:class:markov-decision-process
   - urn:ngm:class:bellman-equation
-  - urn:ngm:class:graph-algorithm
+  - urn:ngm:class:graph-algorithms
   - urn:ngm:class:combinatorial-optimisation
   - urn:ngm:class:approximate-dynamic-programming
-  - urn:ngm:class:dynamical-systems-theory
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:dynamical-systems
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Dynamic Programming
 
-Dynamic programming is an algorithmic technique for solving problems by breaking them into overlapping subproblems whose solutions are stored and reused rather than recomputed. It applies to problems exhibiting optimal substructure, combining subproblem solutions to construct an optimal whole. By memoising or tabulating intermediate results it converts exponential brute-force searches into polynomial-time algorithms.
+Dynamic programming is a method for solving optimisation and counting problems by decomposing them into overlapping subproblems, solving each subproblem once and storing the result for reuse. It applies when an optimal solution is built from optimal solutions to smaller instances. Developed by Richard Bellman in the early 1950s, it turns many exponential searches into polynomial or pseudo-polynomial computations and underlies sequence alignment, speech decoding, optimal control and reinforcement learning.

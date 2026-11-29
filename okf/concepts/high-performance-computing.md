@@ -21,7 +21,7 @@ uses:
   - urn:ngm:class:gpu-compute
   - urn:ngm:class:cuda
   - urn:ngm:class:fpga
-  - urn:ngm:class:tpu
+  - urn:ngm:class:tensor-processing-unit
   - urn:ngm:class:parallel-processing
   - urn:ngm:class:batch-processing
 relatedTo:

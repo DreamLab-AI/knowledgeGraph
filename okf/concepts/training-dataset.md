@@ -19,7 +19,7 @@ requires:
 enables:
   - urn:ngm:class:model-training
   - urn:ngm:class:machine-learning-discipline-model
-  - urn:ngm:class:evaluation-benchmarks-and-leaderboards
+  - urn:ngm:class:benchmark-evaluation
   - urn:ngm:class:transfer-learning
   - urn:ngm:class:foundation-model
 dependsOn:
@@ -30,7 +30,7 @@ contrastsWith:
   - urn:ngm:class:test-dataset
 bridgesTo:
   - urn:ngm:class:data-privacy
-  - urn:ngm:class:intellectual-property-rights-framework
+  - urn:ngm:class:intellectual-property-rights
   - urn:ngm:class:algorithmic-bias
 uses:
   - urn:ngm:class:synthetic-data

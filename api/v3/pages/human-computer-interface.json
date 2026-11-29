@@ -57,8 +57,8 @@
     "bridgesTo": [],
     "uses": [
       {
-        "id": "urn:ngm:class:spatial-tracking-technology",
-        "label": "Spatial Tracking Technology"
+        "id": "urn:ngm:class:spatial-tracking",
+        "label": "Spatial Tracking"
       }
     ],
     "supports": [],
@@ -196,8 +196,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       }
     ],
     "contrastsWith": [

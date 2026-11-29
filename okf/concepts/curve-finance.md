@@ -13,7 +13,6 @@ hasPart:
   - urn:ngm:class:vote-escrow
   - urn:ngm:class:liquidity-pool
   - urn:ngm:class:curve-dao-token
-  - urn:ngm:class:vote-escrow
 requires:
   - urn:ngm:class:ethereum
   - urn:ngm:class:smart-contract
@@ -38,8 +37,6 @@ uses:
   - urn:ngm:class:governance-token
   - urn:ngm:class:liquidity-mining
   - urn:ngm:class:decentralised-autonomous-organisation
-partOf:
-  - urn:ngm:class:decentralised-finance-domain
 relatedTo:
   - urn:ngm:class:impermanent-loss
   - urn:ngm:class:convex-finance

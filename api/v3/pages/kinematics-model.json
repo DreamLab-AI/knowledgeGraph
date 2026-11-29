@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "KinematicsModel is a mathematical representation of the geometric relationships between a robot's joint configuration space and its end-effector pose in Cartesian workspace coordinates, abstracting away forces and inertial effects to describe pure motion geometry.",
+  "definition": "A kinematics model is the geometric description of a robot's motion: it relates joint variables to the poses and velocities of its links and end-effector, using only the mechanism's geometry and ignoring forces, torques and inertia. It supports forward and inverse kinematics, Jacobians, singularity and workspace analysis, calibration, and the planning and control layers built on them, for serial arms, parallel mechanisms, legged and continuum robots.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:robo-actuation-and-control",
@@ -117,7 +117,7 @@
       },
       {
         "id": "urn:ngm:class:visual-servoing",
-        "label": "VisualServoing"
+        "label": "Visual Servoing"
       },
       {
         "id": "urn:ngm:class:force-control",
@@ -142,14 +142,6 @@
       {
         "id": "urn:ngm:class:visual-servoing",
         "label": "Visual Servoing"
-      },
-      {
-        "id": "urn:ngm:class:calibration",
-        "label": "Robot Calibration"
-      },
-      {
-        "id": "urn:ngm:class:impedance-control",
-        "label": "Cartesian Impedance Control"
       }
     ],
     "dependsOn": [
@@ -194,10 +186,6 @@
       {
         "id": "urn:ngm:class:closed-form-ik",
         "label": "Closed-Form IK"
-      },
-      {
-        "id": "urn:ngm:class:inverse-kinematics",
-        "label": "Neural Inverse Kinematics"
       }
     ],
     "contrastsWith": [
@@ -248,10 +236,6 @@
       {
         "id": "urn:ngm:class:pinocchio-library",
         "label": "Pinocchio Library"
-      },
-      {
-        "id": "urn:ngm:class:gazebo-simulator",
-        "label": "Gazebo"
       }
     ],
     "supports": [
@@ -292,14 +276,6 @@
       {
         "id": "urn:ngm:class:urdf",
         "label": "URDF Specification"
-      },
-      {
-        "id": "urn:ngm:class:ros-industrial",
-        "label": "ROS Industrial Consortium"
-      },
-      {
-        "id": "urn:ngm:class:urdf",
-        "label": "URDF Specification"
       }
     ],
     "partOf": [],
@@ -325,16 +301,21 @@
         "label": "Collision Detection"
       },
       {
-        "id": "urn:ngm:class:rb-0032-manipulability",
-        "label": "Manipulability Ellipsoid"
+        "id": "urn:ngm:class:contact-mechanics",
+        "label": "Contact Mechanics"
       }
     ]
   },
   "inferredSuperClasses": [
     {
-      "id": "urn:ngm:class:computational-model",
-      "label": "Computational Model",
-      "slug": "computational-model"
+      "id": "urn:ngm:class:computational-modelling",
+      "label": "Computational Modelling",
+      "slug": "computational-modelling"
+    },
+    {
+      "id": "urn:ngm:class:model",
+      "label": "Model",
+      "slug": "model"
     },
     {
       "id": "urn:ngm:class:physics-simulation",
@@ -347,6 +328,21 @@
       "slug": "robotics"
     },
     {
+      "id": "urn:ngm:class:ai-research-area",
+      "label": "AI Research Area",
+      "slug": "ai-research-area"
+    },
+    {
+      "id": "urn:ngm:class:ai-technique",
+      "label": "AI Technique",
+      "slug": "ai-technique"
+    },
+    {
+      "id": "urn:ngm:class:artificial-intelligence",
+      "label": "Artificial Intelligence",
+      "slug": "artificial-intelligence"
+    },
+    {
       "id": "urn:ngm:class:automation",
       "label": "Automation",
       "slug": "automation"
@@ -357,14 +353,19 @@
       "slug": "sc-platform-and-environment"
     },
     {
-      "id": "urn:ngm:class:simulation",
-      "label": "Simulation",
-      "slug": "simulation"
+      "id": "urn:ngm:class:scientific-machine-learning",
+      "label": "Scientific Machine Learning",
+      "slug": "scientific-machine-learning"
     },
     {
-      "id": "urn:ngm:class:digital-twin",
-      "label": "Digital Twin",
-      "slug": "digital-twin"
+      "id": "urn:ngm:class:machine-learning",
+      "label": "Machine Learning",
+      "slug": "machine-learning"
+    },
+    {
+      "id": "urn:ngm:class:scientific-discovery",
+      "label": "Scientific Discovery",
+      "slug": "scientific-discovery"
     },
     {
       "id": "urn:ngm:class:software-engineering",
@@ -375,6 +376,11 @@
       "id": "urn:ngm:class:spatial-computing",
       "label": "Spatial Computing",
       "slug": "spatial-computing"
+    },
+    {
+      "id": "urn:ngm:class:artificial-intelligence-core",
+      "label": "Artificial Intelligence Core",
+      "slug": "artificial-intelligence-core"
     },
     {
       "id": "urn:ngm:class:computer-science",
@@ -392,11 +398,6 @@
       "slug": "infra-software-engineering"
     },
     {
-      "id": "urn:ngm:class:ai-research-area",
-      "label": "AI Research Area",
-      "slug": "ai-research-area"
-    },
-    {
       "id": "urn:ngm:class:cat-ai-infrastructure",
       "label": "AI Infrastructure (Artificial Intelligence)",
       "slug": "cat-ai-infrastructure"
@@ -405,11 +406,6 @@
       "id": "urn:ngm:class:infrastructure",
       "label": "Infrastructure",
       "slug": "infrastructure"
-    },
-    {
-      "id": "urn:ngm:class:artificial-intelligence",
-      "label": "Artificial Intelligence",
-      "slug": "artificial-intelligence"
     }
   ],
   "inheritedRelations": {
@@ -473,12 +469,12 @@
         "label": "Computational Geometry"
       },
       {
-        "id": "urn:ngm:class:gpu-compute",
-        "label": "GPU Compute"
+        "id": "urn:ngm:class:differential-equations",
+        "label": "Differential Equations"
       },
       {
-        "id": "urn:ngm:class:numerical-integration",
-        "label": "Numerical Integration"
+        "id": "urn:ngm:class:discretisation",
+        "label": "Discretisation"
       }
     ],
     "enables": [
@@ -507,15 +503,39 @@
         "label": "Trajectory Tracking"
       },
       {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
+        "id": "urn:ngm:class:climate-modelling",
+        "label": "Climate Modelling"
       },
       {
-        "id": "urn:ngm:class:augmented-reality",
-        "label": "Augmented Reality"
+        "id": "urn:ngm:class:collaborative-systems-modality-simulation",
+        "label": "Collaborative Simulation"
       }
     ],
     "dependsOn": [
+      {
+        "id": "urn:ngm:class:gpu-acceleration",
+        "label": "GPU Acceleration"
+      },
+      {
+        "id": "urn:ngm:class:graph-neural-network",
+        "label": "Graph Neural Network"
+      },
+      {
+        "id": "urn:ngm:class:operator-learning",
+        "label": "Operator Learning"
+      },
+      {
+        "id": "urn:ngm:class:physics-informed-neural-network",
+        "label": "Physics-Informed Neural Network"
+      },
+      {
+        "id": "urn:ngm:class:surrogate-model",
+        "label": "Surrogate Model"
+      },
+      {
+        "id": "urn:ngm:class:transfer-learning",
+        "label": "Transfer Learning"
+      },
       {
         "id": "urn:ngm:class:feedback-loop",
         "label": "Feedback Loops"
@@ -523,14 +543,6 @@
       {
         "id": "urn:ngm:class:logic",
         "label": "Programmable Logic Controllers"
-      },
-      {
-        "id": "urn:ngm:class:data-validation",
-        "label": "Data Validation"
-      },
-      {
-        "id": "urn:ngm:class:mathematical-modelling",
-        "label": "Mathematical Modelling"
       }
     ],
     "implements": [
@@ -545,6 +557,26 @@
       {
         "id": "urn:ngm:class:algorithm",
         "label": "Algorithm"
+      },
+      {
+        "id": "urn:ngm:class:bayesian-inference",
+        "label": "Bayesian Inference"
+      },
+      {
+        "id": "urn:ngm:class:mathematical-optimisation",
+        "label": "Mathematical Optimisation"
+      },
+      {
+        "id": "urn:ngm:class:physics-informed-neural-network",
+        "label": "Physics-Informed Neural Network"
+      },
+      {
+        "id": "urn:ngm:class:probabilistic-modelling",
+        "label": "Probabilistic Modelling"
+      },
+      {
+        "id": "urn:ngm:class:surrogate-model",
+        "label": "Surrogate Model"
       }
     ],
     "contrastsWith": [
@@ -569,16 +601,16 @@
         "label": "Sensor Model"
       },
       {
+        "id": "urn:ngm:class:agent-based-modelling",
+        "label": "Agent-Based Modelling"
+      },
+      {
+        "id": "urn:ngm:class:simulation",
+        "label": "Simulation"
+      },
+      {
         "id": "urn:ngm:class:kinematic-animation",
         "label": "Kinematic Animation"
-      },
-      {
-        "id": "urn:ngm:class:human-in-the-loop",
-        "label": "Human in the Loop"
-      },
-      {
-        "id": "urn:ngm:class:emulation",
-        "label": "Emulation"
       }
     ],
     "bridgesTo": [
@@ -663,27 +695,39 @@
         "label": "Autonomous Vehicle Testing"
       },
       {
+        "id": "urn:ngm:class:complex-systems",
+        "label": "Complex Systems"
+      },
+      {
+        "id": "urn:ngm:class:computational-biology",
+        "label": "Computational Biology"
+      },
+      {
+        "id": "urn:ngm:class:deep-learning",
+        "label": "Deep Learning"
+      },
+      {
+        "id": "urn:ngm:class:optimisation",
+        "label": "Optimisation"
+      },
+      {
         "id": "urn:ngm:class:reinforcement-learning",
         "label": "Reinforcement Learning"
-      },
-      {
-        "id": "urn:ngm:class:robot-learning",
-        "label": "Robot Learning"
-      },
-      {
-        "id": "urn:ngm:class:business-process-management",
-        "label": "Business Process Management"
-      },
-      {
-        "id": "urn:ngm:class:edge-computing",
-        "label": "Edge Computing"
-      },
-      {
-        "id": "urn:ngm:class:supply-chain-management",
-        "label": "Supply Chain Management"
       }
     ],
     "standardizedBy": [
+      {
+        "id": "urn:ngm:class:siam",
+        "label": "SIAM"
+      },
+      {
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
+      },
+      {
+        "id": "urn:ngm:class:nist-ai-risk-management-framework",
+        "label": "NIST AI Risk Management Framework"
+      },
       {
         "id": "urn:ngm:class:ieee-std-730",
         "label": "IEEE Std 730"
@@ -703,18 +747,6 @@
       {
         "id": "urn:ngm:class:web-xr",
         "label": "WebXR"
-      },
-      {
-        "id": "urn:ngm:class:acm",
-        "label": "ACM"
-      },
-      {
-        "id": "urn:ngm:class:ieee",
-        "label": "IEEE"
-      },
-      {
-        "id": "urn:ngm:class:iso-iec",
-        "label": "ISO/IEC"
       }
     ],
     "partOf": [
@@ -737,6 +769,14 @@
       {
         "id": "urn:ngm:class:game-engine",
         "label": "Game Engine"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning",
+        "label": "Machine Learning"
+      },
+      {
+        "id": "urn:ngm:class:artificial-intelligence",
+        "label": "Artificial Intelligence"
       }
     ],
     "relatedTo": [
@@ -1058,6 +1098,10 @@
   ],
   "backlinks": [
     {
+      "slug": "mathematical-model",
+      "label": "Mathematical Model"
+    },
+    {
       "slug": "robot-hardware",
       "label": "Robot Hardware"
     }
@@ -1066,5 +1110,137 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://modernrobotics.northwestern.edu/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.cds.caltech.edu/~murray/books/MLS/pdf/mls94-complete.pdf"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "http://openrave.org/docs/latest_stable/openravepy/ikfast/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/HUMANOIDS.2015.7363472"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1115/1.3140702"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1812.07035"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1177/0278364910368147"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "http://wiki.ros.org/urdf/XML"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "http://sdformat.org/spec"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://mujoco.readthedocs.io/"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://openusd.org/release/api/usd_schemas.html"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://docs.isaacsim.omniverse.nvidia.com/latest/importer_exporter/ext_isaacsim_asset_importer_urdf.html"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://github.com/orocos/orocos_kinematics_dynamics"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://github.com/stack-of-tasks/pinocchio"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://drake.mit.edu/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://moveit.ai/"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://ompl.kavrakilab.org/"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://github.com/NVlabs/curobo"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://control.ros.org/"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://docs.ros.org/en/rolling/Releases.html"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://github.com/google-deepmind/mujoco/tree/main/mjx"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://github.com/google-deepmind/mujoco_warp"
+    },
+    {
+      "id": "23",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/81271.html"
+    },
+    {
+      "id": "24",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/73934.html"
+    },
+    {
+      "id": "25",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/62996.html"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2303.04137"
+    }
+  ]
 }

@@ -9,8 +9,7 @@ maturity: established
 quality: 0.6
 is-a:
   - urn:ngm:class:blockchain
-  - urn:ngm:class:layer-1-blockchain
-  - urn:ngm:class:blockchain-domain
+  - urn:ngm:class:layer-1
 requires:
   - urn:ngm:class:blockchain
 enables:

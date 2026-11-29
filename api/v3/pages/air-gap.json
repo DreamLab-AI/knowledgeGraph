@@ -95,8 +95,8 @@
         "label": "Self-Custody"
       },
       {
-        "id": "urn:ngm:class:threat-model",
-        "label": "Threat Model"
+        "id": "urn:ngm:class:threat-modelling",
+        "label": "Threat Modelling"
       },
       {
         "id": "urn:ngm:class:multisignature",
@@ -213,12 +213,8 @@
         "label": "Digital Asset ETF"
       },
       {
-        "id": "urn:ngm:class:institutional-digital-asset-custody",
-        "label": "Institutional Digital Asset Custody"
-      },
-      {
-        "id": "urn:ngm:class:tokenised-real-world-assets",
-        "label": "Tokenised Real World Assets"
+        "id": "urn:ngm:class:real-world-asset",
+        "label": "Real World Asset"
       },
       {
         "id": "urn:ngm:class:asset-transfer",
@@ -227,6 +223,10 @@
       {
         "id": "urn:ngm:class:regulatory-compliance",
         "label": "Regulatory Compliance"
+      },
+      {
+        "id": "urn:ngm:class:transaction-signing",
+        "label": "Transaction Signing"
       }
     ],
     "dependsOn": [
@@ -235,8 +235,8 @@
         "label": "Access Control"
       },
       {
-        "id": "urn:ngm:class:cryptographic-key-pair",
-        "label": "Cryptographic Key Pair"
+        "id": "urn:ngm:class:key-pair",
+        "label": "Key Pair"
       }
     ],
     "contrastsWith": [
@@ -263,6 +263,14 @@
       {
         "id": "urn:ngm:class:non-custodial-wallet",
         "label": "Non-Custodial Wallet"
+      },
+      {
+        "id": "urn:ngm:class:centralised-database",
+        "label": "Centralised Database"
+      },
+      {
+        "id": "urn:ngm:class:traditional-financial-system",
+        "label": "Traditional Financial System"
       }
     ],
     "bridgesTo": [
@@ -335,8 +343,8 @@
     ],
     "supports": [
       {
-        "id": "urn:ngm:class:multisignature-wallets",
-        "label": "Multisignature Wallets"
+        "id": "urn:ngm:class:multi-signature-wallet",
+        "label": "Multi-Signature Wallet"
       },
       {
         "id": "urn:ngm:class:partially-signed-bitcoin-transaction",
@@ -357,12 +365,16 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:mi-ca-regulation",
+        "id": "urn:ngm:class:mi-ca",
         "label": "MiCA Regulation"
       },
       {
         "id": "urn:ngm:class:occ-interpretive-letter",
         "label": "OCC Interpretive Letter"
+      },
+      {
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
       }
     ],
     "partOf": [
@@ -389,8 +401,8 @@
         "label": "Bitcoin Network"
       },
       {
-        "id": "urn:ngm:class:decentralized-finance-de-fi",
-        "label": "Decentralized Finance (DeFi)"
+        "id": "urn:ngm:class:decentralised-finance",
+        "label": "Decentralised Finance"
       },
       {
         "id": "urn:ngm:class:digital-asset-exchange",
@@ -419,7 +431,12 @@
     ]
   },
   "wikilinks": [],
-  "backlinks": [],
+  "backlinks": [
+    {
+      "slug": "offline-operation",
+      "label": "Offline Operation"
+    }
+  ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,

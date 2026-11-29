@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "The World Wide Web Consortium (W3C) is the principal international standards organisation for the World Wide Web, founded in 1994 by Tim Berners-Lee to develop interoperable technical specifications and guidelines. Through a consensus process its member organisations and working groups produce Recommendations covering core web technologies such as HTML, CSS, the Document Object Model, and accessibility, as well as Semantic Web standards including RDF, OWL, and SPARQL. The W3C promotes a single, open, royalty-free Web that is accessible, secure, and consistent across browsers and devices.",
+  "definition": "The World Wide Web Consortium (W3C) is the international public-interest non-profit standards organisation through which member organisations, a full-time staff and the public develop open standards for the Web. Founded in 1994 by Tim Berners-Lee, it publishes technical specifications as W3C Recommendations under a consensus-based process and a royalty-free patent policy. Its work covers the web platform, accessibility, privacy, the Semantic Web stack and decentralised identity and credentials.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:standards-body",
@@ -36,7 +36,7 @@
         "label": "Web Accessibility Initiative"
       },
       {
-        "id": "urn:ngm:class:w3-c-did-core",
+        "id": "urn:ngm:class:w3-c-did",
         "label": "W3C DID Core"
       },
       {
@@ -115,8 +115,8 @@
     ],
     "supports": [
       {
-        "id": "urn:ngm:class:web-standards",
-        "label": "Web Standards"
+        "id": "urn:ngm:class:web-standard",
+        "label": "Web Standard"
       },
       {
         "id": "urn:ngm:class:semantic-web",
@@ -137,8 +137,8 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:internet-engineering-task-force",
-        "label": "Internet Engineering Task Force"
+        "id": "urn:ngm:class:ietf",
+        "label": "IETF"
       },
       {
         "id": "urn:ngm:class:digital-identity-standards",
@@ -147,10 +147,6 @@
       {
         "id": "urn:ngm:class:web-standard",
         "label": "Web Standard"
-      },
-      {
-        "id": "urn:ngm:class:web-standards",
-        "label": "Web Standards"
       },
       {
         "id": "urn:ngm:class:semantic-web",
@@ -224,8 +220,8 @@
         "label": "GDPR Compliance"
       },
       {
-        "id": "urn:ngm:class:intellectual-property-rights-framework",
-        "label": "Intellectual Property Rights Framework"
+        "id": "urn:ngm:class:intellectual-property-rights",
+        "label": "Intellectual Property Rights"
       }
     ],
     "requires": [
@@ -292,8 +288,8 @@
         "label": "Distributed Collaboration"
       },
       {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
       }
     ],
     "dependsOn": [
@@ -307,6 +303,10 @@
       }
     ],
     "implements": [
+      {
+        "id": "urn:ngm:class:artificial-intelligence",
+        "label": "Artificial Intelligence"
+      },
       {
         "id": "urn:ngm:class:open-governance",
         "label": "Open Governance"
@@ -360,6 +360,12 @@
         "label": "Robotics"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:api-specification",
@@ -392,8 +398,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -412,6 +418,10 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:ai-governance-and-ethics",
+        "label": "AI Governance and Ethics"
+      },
+      {
         "id": "urn:ngm:class:certification-scheme",
         "label": "Certification Scheme"
       },
@@ -424,6 +434,10 @@
         "label": "Industry Consortium"
       },
       {
+        "id": "urn:ngm:class:khronos-group",
+        "label": "Khronos Group"
+      },
+      {
         "id": "urn:ngm:class:policy-framework",
         "label": "Policy Framework"
       },
@@ -434,14 +448,6 @@
       {
         "id": "urn:ngm:class:data-governance",
         "label": "Data Governance"
-      },
-      {
-        "id": "urn:ngm:class:software-engineering",
-        "label": "Software Engineering"
-      },
-      {
-        "id": "urn:ngm:class:devops",
-        "label": "DevOps"
       }
     ]
   },
@@ -452,6 +458,14 @@
       "label": "Agent Identity"
     },
     {
+      "slug": "chrome-devtools-protocol",
+      "label": "Chrome DevTools Protocol"
+    },
+    {
+      "slug": "whatwg",
+      "label": "WHATWG"
+    },
+    {
       "slug": "web-of-things",
       "label": "Web of Things"
     }
@@ -460,5 +474,137 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.w3.org/about/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.edgepedia.org/world-wide-web-consortium"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.w3.org/press-releases/2023/w3c-le-launched/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.w3.org/about/corporation/"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.w3.org/press-releases/2025/verifiable-credentials-2-0/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.w3.org/TR/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://randallb.com/organizational-intelligence/entries/w3c"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.w3.org/news/2025/w3c-updates-its-process-document/"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/rdf12-semantics/"
+    },
+    {
+      "id": "10",
+      "rel": "standard",
+      "resource": "https://www.w3.org/policies/patent-policy/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.w3.org/2003/12/22-pp-faq.html"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.w3.org/community/about/process/summary/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://webassembly.org/news/2025-09-17-wasm-3.0/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.w3.org/2019/04/WHATWG-W3C-MOU"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.w3.org/2019/06/htmlwg-charter.html"
+    },
+    {
+      "id": "16",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/wasm-core-2/"
+    },
+    {
+      "id": "17",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/webgpu/"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.w3.org/groups/wg/ag/publications/"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.w3.org/WAI/news/2/"
+    },
+    {
+      "id": "20",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/wcag-3.0/"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.w3.org/groups/wg/rdf-star/publications/"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://www.w3.org/news/2025/the-verifiable-credentials-2-0-family-of-specifications-is-now-a-w3c-recommendation/"
+    },
+    {
+      "id": "23",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/vc-data-model-2.0/"
+    },
+    {
+      "id": "24",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/did-1.1/"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://www.w3.org/TR/2026/NOTE-vc-overview-20260618/"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://www.w3.org/2025/06/w3c-2025-2028-strategic-objectives-and-initiatives/index.html"
+    }
+  ]
 }

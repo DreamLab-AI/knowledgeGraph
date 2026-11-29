@@ -34,8 +34,8 @@
     "requires": [],
     "enables": [
       {
-        "id": "urn:ngm:class:software-development-process",
-        "label": "Software Development Process"
+        "id": "urn:ngm:class:software-development",
+        "label": "Software Development"
       },
       {
         "id": "urn:ngm:class:rapid-ai-deployment",

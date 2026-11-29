@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Lens and Camera Calibration is the systematic metrology process of estimating the full set of geometric and photometric parameters that govern image formation in a camera-lens system, enabling precise bidirectional mapping between three-dimensional world coordinates and two-dimensional image pixe...",
+  "definition": "Lens and camera calibration is the estimation of the parameters that govern image formation in a camera and lens: focal length, principal point, lens distortion and, for multi-sensor systems, the rigid transforms and time offsets between devices. A calibrated camera maps three-dimensional scene points to pixel coordinates and each pixel back to a viewing ray, which turns images into metric measurements for photogrammetry, robotics and 3D reconstruction.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-technique",
@@ -90,10 +90,6 @@
       {
         "id": "urn:ngm:class:charuco-board",
         "label": "ChArUco Board"
-      },
-      {
-        "id": "urn:ngm:class:apriltag",
-        "label": "AprilTag"
       }
     ],
     "requires": [
@@ -124,10 +120,6 @@
       {
         "id": "urn:ngm:class:pose-estimation",
         "label": "Pose Estimation"
-      },
-      {
-        "id": "urn:ngm:class:optimisation",
-        "label": "Nonlinear Optimisation"
       }
     ],
     "enables": [
@@ -160,16 +152,16 @@
         "label": "Augmented Reality"
       },
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
-      },
-      {
-        "id": "urn:ngm:class:depth-estimation",
-        "label": "Stereo Depth Estimation"
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
       },
       {
         "id": "urn:ngm:class:metric-reconstruction",
         "label": "Metric Reconstruction"
+      },
+      {
+        "id": "urn:ngm:class:augmented-reality-tracking",
+        "label": "Augmented Reality Tracking"
       }
     ],
     "dependsOn": [
@@ -224,16 +216,8 @@
         "label": "Kannala-Brandt Fisheye Model"
       },
       {
-        "id": "urn:ngm:class:optimisation",
-        "label": "Levenberg-Marquardt Optimisation"
-      },
-      {
         "id": "urn:ngm:class:direct-linear-transform",
         "label": "Direct Linear Transform"
-      },
-      {
-        "id": "urn:ngm:class:calibration",
-        "label": "Dual Quaternion Hand-Eye Calibration"
       }
     ],
     "contrastsWith": [
@@ -270,8 +254,8 @@
         "label": "COLMAP"
       },
       {
-        "id": "urn:ngm:class:imu-sensors",
-        "label": "IMU Sensors"
+        "id": "urn:ngm:class:inertial-measurement-unit",
+        "label": "Inertial Measurement Unit"
       },
       {
         "id": "urn:ngm:class:open-cv",
@@ -286,8 +270,8 @@
         "label": "Deep Learning"
       },
       {
-        "id": "urn:ngm:class:fiducial-markers",
-        "label": "Fiducial Markers"
+        "id": "urn:ngm:class:fiducial-marker",
+        "label": "Fiducial Marker"
       },
       {
         "id": "urn:ngm:class:kalibr",
@@ -296,10 +280,6 @@
       {
         "id": "urn:ngm:class:aruco",
         "label": "ArUco"
-      },
-      {
-        "id": "urn:ngm:class:apriltag",
-        "label": "AprilTag"
       }
     ],
     "supports": [
@@ -336,12 +316,8 @@
         "label": "Autonomous Vehicles"
       },
       {
-        "id": "urn:ngm:class:machine-vision",
-        "label": "Industrial Machine Vision"
-      },
-      {
-        "id": "urn:ngm:class:photogrammetry",
-        "label": "Drone Photogrammetry"
+        "id": "urn:ngm:class:autonomous-driving",
+        "label": "Autonomous Driving"
       }
     ],
     "standardizedBy": [
@@ -360,22 +336,6 @@
       {
         "id": "urn:ngm:class:open-cv",
         "label": "OpenCV Documentation"
-      },
-      {
-        "id": "urn:ngm:class:ieee",
-        "label": "IEEE Transactions on Pattern Analysis and Machine Intelligence"
-      },
-      {
-        "id": "urn:ngm:class:open-cv",
-        "label": "OpenCV Documentation"
-      },
-      {
-        "id": "urn:ngm:class:iso-standards",
-        "label": "ISO 10110 Optics Standards"
-      },
-      {
-        "id": "urn:ngm:class:iso",
-        "label": "ISO TC172 Optics Standardisation"
       }
     ],
     "partOf": [],
@@ -385,7 +345,7 @@
         "label": "Bundle Adjustment"
       },
       {
-        "id": "urn:ngm:class:imu",
+        "id": "urn:ngm:class:inertial-measurement-unit",
         "label": "IMU Preintegration"
       },
       {
@@ -411,18 +371,6 @@
       {
         "id": "urn:ngm:class:depth-estimation",
         "label": "Depth Estimation"
-      },
-      {
-        "id": "urn:ngm:class:lidar",
-        "label": "Lidar Calibration"
-      },
-      {
-        "id": "urn:ngm:class:calibration",
-        "label": "Photometric Calibration"
-      },
-      {
-        "id": "urn:ngm:class:imu",
-        "label": "IMU Preintegration"
       }
     ]
   },
@@ -630,8 +578,8 @@
         "label": "Neural Networks"
       },
       {
-        "id": "urn:ngm:class:camera-models",
-        "label": "Camera Models"
+        "id": "urn:ngm:class:camera-model",
+        "label": "Camera Model"
       },
       {
         "id": "urn:ngm:class:computer-vision-algorithms",
@@ -724,7 +672,7 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
@@ -736,15 +684,31 @@
         "label": "Robotics"
       },
       {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
+        "id": "urn:ngm:class:geodesy",
+        "label": "Geodesy"
       },
       {
-        "id": "urn:ngm:class:spatial-computing",
-        "label": "Spatial Computing"
+        "id": "urn:ngm:class:lidar",
+        "label": "Lidar"
       }
     ],
     "uses": [
+      {
+        "id": "urn:ngm:class:bundle-adjustment",
+        "label": "Bundle Adjustment"
+      },
+      {
+        "id": "urn:ngm:class:epipolar-geometry",
+        "label": "Epipolar Geometry"
+      },
+      {
+        "id": "urn:ngm:class:ground-control-point",
+        "label": "Ground Control Point"
+      },
+      {
+        "id": "urn:ngm:class:multi-view-stereo",
+        "label": "Multi-View Stereo"
+      },
       {
         "id": "urn:ngm:class:allan-variance",
         "label": "Allan Variance"
@@ -760,22 +724,6 @@
       {
         "id": "urn:ngm:class:coordinate-transformation",
         "label": "Coordinate Transformation"
-      },
-      {
-        "id": "urn:ngm:class:levenberg-marquardt-algorithm",
-        "label": "Levenberg-Marquardt Algorithm"
-      },
-      {
-        "id": "urn:ngm:class:optimisation",
-        "label": "Least-Squares Optimisation"
-      },
-      {
-        "id": "urn:ngm:class:lidar",
-        "label": "Lidar"
-      },
-      {
-        "id": "urn:ngm:class:neural-radiance-field",
-        "label": "Neural Radiance Field"
       }
     ],
     "supports": [
@@ -796,12 +744,8 @@
         "label": "Smartphone"
       },
       {
-        "id": "urn:ngm:class:autonomous-driving",
-        "label": "Autonomous Driving"
-      },
-      {
-        "id": "urn:ngm:class:robotic-manipulation",
-        "label": "Robotic Manipulation"
+        "id": "urn:ngm:class:manipulation",
+        "label": "Manipulation"
       },
       {
         "id": "urn:ngm:class:machine-learning",
@@ -810,6 +754,10 @@
       {
         "id": "urn:ngm:class:motion-capture",
         "label": "Motion Capture"
+      },
+      {
+        "id": "urn:ngm:class:telecommunications",
+        "label": "Telecommunications"
       }
     ],
     "standardizedBy": [
@@ -882,12 +830,16 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
+      },
+      {
+        "id": "urn:ngm:class:3-d-gaussian-splatting",
+        "label": "3D Gaussian Splatting"
+      },
+      {
+        "id": "urn:ngm:class:neural-radiance-field",
+        "label": "Neural Radiance Field"
       },
       {
         "id": "urn:ngm:class:camera-calibration",
@@ -904,10 +856,6 @@
       {
         "id": "urn:ngm:class:spatial-computing",
         "label": "Spatial Computing"
-      },
-      {
-        "id": "urn:ngm:class:3-d-reconstruction",
-        "label": "3D Reconstruction"
       }
     ]
   },
@@ -1049,8 +997,8 @@
       "label": "IMU Preintegration"
     },
     {
-      "slug": "imu-sensors",
-      "label": "IMU Sensors"
+      "slug": "inertial-measurement-unit",
+      "label": "Inertial Measurement Unit"
     },
     {
       "slug": "industrial-machine-vision",
@@ -1301,10 +1249,6 @@
       "label": "Calibration Target"
     },
     {
-      "slug": "computer-vision",
-      "label": "Computer Vision"
-    },
-    {
       "slug": "deep-learning",
       "label": "Deep Learning"
     },
@@ -1329,7 +1273,7 @@
       "label": "Robotics"
     },
     {
-      "slug": "slam",
+      "slug": "simultaneous-localisation-and-mapping",
       "label": "SLAM"
     }
   ],
@@ -1347,5 +1291,122 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/34.888718"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1093/mnras/79.5.384"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://docs.opencv.org/4.x/d9/d0c/group__calib3d.html"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/TPAMI.2006.153"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://github.com/opencv/opencv/wiki/OpenCV-Change-Logs/aa6310e0494910357ffde6c101cf73a0695fe7a6"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/JRA.1987.1087109"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1007/3-540-44480-7_21"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/j.patcog.2014.01.005"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/ICRA.2011.5979561"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://github.com/opencv/opencv/wiki/OpenCV-Change-Logs/5b95fe7372f2f4d9d1f3dca9d2c337e654e01840"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://opencv.org/blog/opencv-5/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://github.com/opencv/opencv/wiki/OpenCV-5"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://github.com/ethz-asl/kalibr"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/70.34770"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/70.326576"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1177/02783649922066213"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/IROS.2013.6696514"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/ICRA.2012.6224570"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://openaccess.thecvf.com/content_cvpr_2016/html/Schonberger_Structure-From-Motion_Revisited_CVPR_2016_paper.html"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://github.com/colmap/colmap/blob/main/CHANGELOG.rst"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/3278471.3278479"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/5636_ECCV_2024_paper.php"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2503.11651"
+    }
+  ]
 }

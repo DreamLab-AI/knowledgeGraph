@@ -10,8 +10,8 @@ quality: 0
 is-a:
   - urn:ngm:class:bc-defi-and-economics
 dependsOn:
-  - urn:ngm:class:decentralized-finance-de-fi
-  - urn:ngm:class:micropayments
+  - urn:ngm:class:decentralised-finance
+  - urn:ngm:class:micropayment
 bridgesTo:
   - urn:ngm:class:agentic-internet
   - urn:ngm:class:ai-application

@@ -107,11 +107,6 @@
       "slug": "economics"
     },
     {
-      "id": "urn:ngm:class:economics-domain",
-      "label": "Economics Domain",
-      "slug": "economics-domain"
-    },
-    {
       "id": "urn:ngm:class:ai-research-area",
       "label": "AI Research Area",
       "slug": "ai-research-area"
@@ -347,8 +342,8 @@
         "label": "Pure Engineering"
       },
       {
-        "id": "urn:ngm:class:technical-standards",
-        "label": "Technical Standards"
+        "id": "urn:ngm:class:technical-standard",
+        "label": "Technical Standard"
       },
       {
         "id": "urn:ngm:class:mathematical-hard-problems",
@@ -403,8 +398,8 @@
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:agent-based-models",
-        "label": "Agent-Based Models"
+        "id": "urn:ngm:class:agent-based-modelling",
+        "label": "Agent-Based Modelling"
       },
       {
         "id": "urn:ngm:class:causal-inference",
@@ -471,16 +466,16 @@
     ],
     "standardizedBy": [
       {
+        "id": "urn:ngm:class:bank-for-international-settlements",
+        "label": "Bank for International Settlements"
+      },
+      {
         "id": "urn:ngm:class:bank-of-england",
         "label": "Bank of England"
       },
       {
-        "id": "urn:ngm:class:bis",
-        "label": "BIS"
-      },
-      {
-        "id": "urn:ngm:class:financial-conduct-authority",
-        "label": "Financial Conduct Authority"
+        "id": "urn:ngm:class:fca",
+        "label": "FCA"
       },
       {
         "id": "urn:ngm:class:hm-treasury",
@@ -511,16 +506,16 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:agents",
-        "label": "Agents"
+        "id": "urn:ngm:class:agent",
+        "label": "Agent"
       },
       {
         "id": "urn:ngm:class:ai-liability",
         "label": "AI Liability"
       },
       {
-        "id": "urn:ngm:class:ai-risks",
-        "label": "AI Risks"
+        "id": "urn:ngm:class:ai-risk",
+        "label": "AI Risk"
       },
       {
         "id": "urn:ngm:class:aml-kyc-compliance",
@@ -547,8 +542,8 @@
   "wikilinks": [],
   "backlinks": [
     {
-      "slug": "ai-agent-system",
-      "label": "AI Agent System"
+      "slug": "ai-agent",
+      "label": "AI Agent"
     }
   ],
   "reviewBinding": {

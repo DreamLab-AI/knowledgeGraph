@@ -256,6 +256,10 @@
       {
         "id": "urn:ngm:class:data-pipeline",
         "label": "Data Pipeline"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -310,8 +314,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -320,16 +324,12 @@
         "label": "Data Integration"
       },
       {
-        "id": "urn:ngm:class:data-management",
-        "label": "Data Management"
-      },
-      {
         "id": "urn:ngm:class:satellite-communication",
         "label": "Satellite Communication"
       },
       {
-        "id": "urn:ngm:class:time-series-data",
-        "label": "Time Series Data"
+        "id": "urn:ngm:class:time-series",
+        "label": "Time Series"
       },
       {
         "id": "urn:ngm:class:data-architecture",
@@ -346,6 +346,10 @@
       {
         "id": "urn:ngm:class:etl-pipeline",
         "label": "ETL"
+      },
+      {
+        "id": "urn:ngm:class:information-management",
+        "label": "Information Management"
       }
     ]
   },

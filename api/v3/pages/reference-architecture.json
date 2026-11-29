@@ -60,8 +60,8 @@
         "label": "Scalable Systems"
       },
       {
-        "id": "urn:ngm:class:system-interoperability",
-        "label": "System Interoperability"
+        "id": "urn:ngm:class:interoperability",
+        "label": "Interoperability"
       },
       {
         "id": "urn:ngm:class:best-practice",
@@ -80,8 +80,8 @@
     ],
     "implements": [
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:event-driven-architecture",
@@ -486,8 +486,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -559,8 +559,8 @@
       "label": "Distributed Architecture"
     },
     {
-      "slug": "metaverse-architecture-stack",
-      "label": "Metaverse Architecture Stack"
+      "slug": "metaverse-stack",
+      "label": "Metaverse Stack"
     }
   ],
   "reviewBinding": {

@@ -35,10 +35,6 @@
       {
         "id": "urn:ngm:class:schema-validation",
         "label": "Schema Validation"
-      },
-      {
-        "id": "urn:ngm:class:json",
-        "label": "JSON"
       }
     ],
     "enables": [
@@ -72,14 +68,6 @@
       {
         "id": "urn:ngm:class:constraint-specification",
         "label": "Declarative Constraint Specification"
-      },
-      {
-        "id": "urn:ngm:class:ietf",
-        "label": "IETF Standard"
-      },
-      {
-        "id": "urn:ngm:class:constraint-specification",
-        "label": "Declarative Constraint Specification"
       }
     ],
     "contrastsWith": [
@@ -90,10 +78,6 @@
       {
         "id": "urn:ngm:class:apache-avro",
         "label": "Apache Avro"
-      },
-      {
-        "id": "urn:ngm:class:protocol-buffer",
-        "label": "Protocol Buffers"
       },
       {
         "id": "urn:ngm:class:protocol-buffer",
@@ -140,10 +124,6 @@
       {
         "id": "urn:ngm:class:kubernetes",
         "label": "Kubernetes"
-      },
-      {
-        "id": "urn:ngm:class:openapi",
-        "label": "OpenAPI"
       }
     ],
     "standardizedBy": [],
@@ -293,8 +273,8 @@
         "label": "Distributed Collaboration"
       },
       {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
       }
     ],
     "contrastsWith": [
@@ -341,6 +321,12 @@
         "label": "Digital Twin"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:ai-infrastructure",
@@ -381,8 +367,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -423,10 +409,6 @@
   "wikilinks": [],
   "backlinks": [
     {
-      "slug": "a2-a-protocol",
-      "label": "A2A Protocol"
-    },
-    {
       "slug": "action-executor",
       "label": "Action Executor"
     },
@@ -435,8 +417,8 @@
       "label": "Agent Frameworks"
     },
     {
-      "slug": "agent2-agent-protocol-google-2025",
-      "label": "Agent2Agent Protocol (Google 2025)"
+      "slug": "agent2-agent-protocol",
+      "label": "Agent2Agent Protocol"
     },
     {
       "slug": "context-engineering",
@@ -445,6 +427,10 @@
     {
       "slug": "diagrams-as-code",
       "label": "Diagrams as Code"
+    },
+    {
+      "slug": "form-based-interface",
+      "label": "Form-Based Interface"
     },
     {
       "slug": "function-calling",
@@ -465,6 +451,14 @@
     {
       "slug": "model-control-protocols-like-mcp",
       "label": "Model Control Protocols like MCP"
+    },
+    {
+      "slug": "workflow-json-format",
+      "label": "Workflow JSON Format"
+    },
+    {
+      "slug": "workflow-serialisation",
+      "label": "Workflow Serialisation"
     },
     {
       "slug": "gl-tf-3-d-file-format",

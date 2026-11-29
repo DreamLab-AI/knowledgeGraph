@@ -89,10 +89,6 @@
         "label": "Storytelling"
       },
       {
-        "id": "urn:ngm:class:digital-marketing",
-        "label": "Digital Marketing"
-      },
-      {
         "id": "urn:ngm:class:digital-economy",
         "label": "Digital Economy"
       },
@@ -301,6 +297,10 @@
       {
         "id": "urn:ngm:class:recommendation-engine",
         "label": "Recommendation Engine"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -343,8 +343,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [

@@ -34,9 +34,9 @@ bridgesTo:
   - urn:ngm:class:infrastructure
   - urn:ngm:class:governance
 uses:
-  - urn:ngm:class:intrusion-detection-system
+  - urn:ngm:class:intrusion-detection
   - urn:ngm:class:firewall
-  - urn:ngm:class:security-information-and-event-management
+  - urn:ngm:class:siem
 supports:
   - urn:ngm:class:privacy
   - urn:ngm:class:audit-and-accountability

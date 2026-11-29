@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Conviction Voting is a continuous-time, conviction-weighted decentralised governance mechanism \u2014 originally formalised by Block Science researchers Jeff Emmett, Michael Zargham and Jessica Zartler in the 2019 working paper Conviction Voting: A Novel Continuous Decision Making Alternative to G...",
+  "definition": "Conviction voting is a continuous governance and treasury-allocation mechanism for decentralised organisations in which members stake governance tokens on proposals, and the weight of that support, called conviction, grows the longer the stake stays in place and decays when it is withdrawn. A proposal executes without a ballot or deadline once its accumulated conviction crosses a threshold scaled to the share of the treasury it requests.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:bc-governance-and-regulation",
@@ -100,17 +100,9 @@
       {
         "id": "urn:ngm:class:proposal-registry",
         "label": "Proposal Registry"
-      },
-      {
-        "id": "urn:ngm:class:settlement-layer",
-        "label": "On-Chain or Off-Chain Settlement Layer"
       }
     ],
     "enables": [
-      {
-        "id": "urn:ngm:class:public-goods-funding",
-        "label": "Continuous Public Goods Funding"
-      },
       {
         "id": "urn:ngm:class:public-goods-funding",
         "label": "Continuous Public Goods Funding"
@@ -225,10 +217,6 @@
         "label": "Token Stake Locking"
       },
       {
-        "id": "urn:ngm:class:solidity",
-        "label": "Solidity Smart Contracts"
-      },
-      {
         "id": "urn:ngm:class:lazy-conviction-evaluation",
         "label": "Lazy Conviction Evaluation"
       }
@@ -245,10 +233,6 @@
       {
         "id": "urn:ngm:class:regenerative-cryptoeconomics",
         "label": "Regenerative Cryptoeconomics"
-      },
-      {
-        "id": "urn:ngm:class:common-pool-resources",
-        "label": "Common-Pool Resource Management"
       },
       {
         "id": "urn:ngm:class:dao-treasury-operations",
@@ -395,6 +379,10 @@
     ],
     "requires": [
       {
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
+      },
+      {
         "id": "urn:ngm:class:cryptographic-hash-function",
         "label": "Cryptographic Hash Function"
       },
@@ -403,31 +391,39 @@
         "label": "Distributed Consensus"
       },
       {
+        "id": "urn:ngm:class:immutability",
+        "label": "Immutability"
+      },
+      {
+        "id": "urn:ngm:class:network-node",
+        "label": "Network Node"
+      },
+      {
+        "id": "urn:ngm:class:node",
+        "label": "Node"
+      },
+      {
         "id": "urn:ngm:class:peer-to-peer-network",
         "label": "Peer-to-Peer Network"
       },
       {
         "id": "urn:ngm:class:enforcement-mechanism",
         "label": "Enforcement Mechanism"
-      },
-      {
-        "id": "urn:ngm:class:institutional-trust",
-        "label": "Institutional Trust"
-      },
-      {
-        "id": "urn:ngm:class:stakeholder-participation",
-        "label": "Stakeholder Participation"
-      },
-      {
-        "id": "urn:ngm:class:data-centre",
-        "label": "Data Center"
-      },
-      {
-        "id": "urn:ngm:class:hardware",
-        "label": "Hardware"
       }
     ],
     "enables": [
+      {
+        "id": "urn:ngm:class:decentralised-autonomous-organisation",
+        "label": "Decentralised Autonomous Organisation"
+      },
+      {
+        "id": "urn:ngm:class:on-chain-governance",
+        "label": "On-chain Governance"
+      },
+      {
+        "id": "urn:ngm:class:blockchain-provenance",
+        "label": "Blockchain Provenance"
+      },
       {
         "id": "urn:ngm:class:cryptocurrency",
         "label": "Cryptocurrency"
@@ -441,24 +437,12 @@
         "label": "Digital Asset"
       },
       {
-        "id": "urn:ngm:class:supply-chain-transparency",
-        "label": "Supply Chain Transparency"
+        "id": "urn:ngm:class:nft",
+        "label": "NFT"
       },
       {
-        "id": "urn:ngm:class:token-economics",
-        "label": "Token Economics"
-      },
-      {
-        "id": "urn:ngm:class:collective-action",
-        "label": "Collective Action"
-      },
-      {
-        "id": "urn:ngm:class:coordination",
-        "label": "Coordination"
-      },
-      {
-        "id": "urn:ngm:class:legitimacy",
-        "label": "Legitimacy"
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       }
     ],
     "dependsOn": [
@@ -472,6 +456,14 @@
       }
     ],
     "contrastsWith": [
+      {
+        "id": "urn:ngm:class:centralised-database",
+        "label": "Centralised Database"
+      },
+      {
+        "id": "urn:ngm:class:traditional-financial-system",
+        "label": "Traditional Financial System"
+      },
       {
         "id": "urn:ngm:class:anarchy",
         "label": "Anarchy"
@@ -487,36 +479,70 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:governance-frameworks",
-        "label": "Governance Frameworks"
+        "id": "urn:ngm:class:governance-framework",
+        "label": "Governance Framework"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:ai-energy-optimisation",
         "label": "AI Energy Optimisation"
       },
       {
+        "id": "urn:ngm:class:digital-identity",
+        "label": "Digital Identity"
+      },
+      {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
       },
       {
+        "id": "urn:ngm:class:federated-learning",
+        "label": "Federated Learning"
+      },
+      {
+        "id": "urn:ngm:class:supply-chain-management",
+        "label": "Supply Chain Management"
+      },
+      {
         "id": "urn:ngm:class:telecollaboration",
         "label": "Telecollaboration"
+      }
+    ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:self-sovereign-identity",
+        "label": "Self Sovereign Identity"
       },
       {
-        "id": "urn:ngm:class:ai-governance-and-ethics",
-        "label": "AI Governance and Ethics"
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       },
       {
-        "id": "urn:ngm:class:data-governance",
-        "label": "Data Governance"
+        "id": "urn:ngm:class:zero-knowledge-proof",
+        "label": "Zero-Knowledge Proof"
       },
       {
-        "id": "urn:ngm:class:decentralised-autonomous-organisation",
-        "label": "Decentralised Autonomous Organisation"
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
+      },
+      {
+        "id": "urn:ngm:class:cryptographic-hash",
+        "label": "Cryptographic Hash"
+      },
+      {
+        "id": "urn:ngm:class:digital-signature",
+        "label": "Digital Signature"
+      },
+      {
+        "id": "urn:ngm:class:merkle-tree",
+        "label": "Merkle Tree"
+      },
+      {
+        "id": "urn:ngm:class:peer-to-peer-network",
+        "label": "Peer-to-Peer Network"
       }
     ],
     "supports": [
@@ -535,6 +561,10 @@
     ],
     "standardizedBy": [
       {
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
+      },
+      {
         "id": "urn:ngm:class:iso-iec-38500",
         "label": "ISO-IEC 38500"
       },
@@ -547,8 +577,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -565,24 +595,24 @@
         "label": "Regulatory Technology"
       },
       {
-        "id": "urn:ngm:class:algorithmic-accountability",
-        "label": "Algorithmic Accountability"
+        "id": "urn:ngm:class:bc-governance-and-regulation",
+        "label": "Governance and Regulation"
       },
       {
-        "id": "urn:ngm:class:corporate-governance",
-        "label": "Corporate Governance"
+        "id": "urn:ngm:class:blockchain-governance",
+        "label": "Blockchain Governance"
       },
       {
-        "id": "urn:ngm:class:multi-stakeholder-governance",
-        "label": "Multi-Stakeholder Governance"
+        "id": "urn:ngm:class:governance-token",
+        "label": "Governance Token"
       },
       {
-        "id": "urn:ngm:class:public-administration",
-        "label": "Public Administration"
+        "id": "urn:ngm:class:privacy",
+        "label": "Privacy"
       },
       {
-        "id": "urn:ngm:class:compliance-monitoring",
-        "label": "Compliance Monitoring"
+        "id": "urn:ngm:class:bitcoin",
+        "label": "Bitcoin"
       }
     ]
   },
@@ -760,10 +790,6 @@
       "label": "delegated voting"
     },
     {
-      "slug": "delegated-voting",
-      "label": "Delegated Voting"
-    },
-    {
       "slug": "dynamic-spending-limit",
       "label": "Dynamic Spending Limit"
     },
@@ -798,10 +824,6 @@
     {
       "slug": "futarchy",
       "label": "futarchy"
-    },
-    {
-      "slug": "futarchy",
-      "label": "Futarchy"
     },
     {
       "slug": "gardens",
@@ -878,10 +900,6 @@
     {
       "slug": "liquid-democracy",
       "label": "liquid democracy"
-    },
-    {
-      "slug": "liquid-democracy",
-      "label": "Liquid Democracy"
     },
     {
       "slug": "mechanism-design",
@@ -962,10 +980,6 @@
     {
       "slug": "quadratic-funding",
       "label": "quadratic funding"
-    },
-    {
-      "slug": "quadratic-funding",
-      "label": "Quadratic Funding"
     },
     {
       "slug": "radicalx-change",
@@ -1130,10 +1144,6 @@
     {
       "slug": "quadratic-voting",
       "label": "quadratic voting"
-    },
-    {
-      "slug": "quadratic-voting",
-      "label": "Quadratic Voting"
     }
   ],
   "backlinks": [
@@ -1174,5 +1184,62 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://blog.block.science/a-brief-history-of-conviction-voting/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://mechanism.institute/library/conviction-voting/"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://gitcoin.co/mechanisms/conviction-voting"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://github.com/BlockScience/conviction"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://caper.network/wiki/dao-governance/tooling/frameworks/gardens"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://caper.network/wiki/dao-governance/concepts/voting/conviction-voting/history"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.onchainatlas.org/1hive-gardens/history/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.gardens.fund/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.convictionvoting.xyz/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://blog.block.science/computer-aided-governance-in-action-steering-complex-systems-using-the-cag-map/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://developers.polkadot.com/wiki/learn/learn-polkadot-opengov/"
+    }
+  ]
 }

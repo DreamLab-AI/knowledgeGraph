@@ -19,7 +19,7 @@ uses:
   - urn:ngm:class:erc1155-standard
 relatedTo:
   - urn:ngm:class:fungible-token
-  - urn:ngm:class:non-fungible-token-nft
+  - urn:ngm:class:nft
   - urn:ngm:class:security-token
   - urn:ngm:class:nft-marketplace
   - urn:ngm:class:digital-asset

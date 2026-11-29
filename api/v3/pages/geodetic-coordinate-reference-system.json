@@ -178,6 +178,10 @@
         "label": "Disaster Response"
       },
       {
+        "id": "urn:ngm:class:geospatial-engine",
+        "label": "Geospatial Engine"
+      },
+      {
         "id": "urn:ngm:class:logistics-optimisation",
         "label": "Logistics Optimization"
       },
@@ -192,10 +196,6 @@
       {
         "id": "urn:ngm:class:urban-planning",
         "label": "Urban Planning"
-      },
-      {
-        "id": "urn:ngm:class:data-analytics",
-        "label": "Data Analytics"
       }
     ],
     "dependsOn": [
@@ -262,8 +262,24 @@
         "label": "GPS"
       },
       {
+        "id": "urn:ngm:class:coordinate-system",
+        "label": "Coordinate System"
+      },
+      {
+        "id": "urn:ngm:class:lidar",
+        "label": "Lidar"
+      },
+      {
+        "id": "urn:ngm:class:point-cloud",
+        "label": "Point Cloud"
+      },
+      {
         "id": "urn:ngm:class:spatial-index",
         "label": "Spatial Index"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -322,8 +338,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -346,8 +362,8 @@
         "label": "Spatial Computing"
       },
       {
-        "id": "urn:ngm:class:geodesy",
-        "label": "Geodesy"
+        "id": "urn:ngm:class:geospatial-technology",
+        "label": "Geospatial Technology"
       },
       {
         "id": "urn:ngm:class:lidar",
@@ -362,12 +378,12 @@
         "label": "Point Cloud Generation"
       },
       {
-        "id": "urn:ngm:class:data-architecture",
-        "label": "Data Architecture"
+        "id": "urn:ngm:class:sc-standards-and-interop",
+        "label": "Standards and Interoperability"
       },
       {
-        "id": "urn:ngm:class:data-product-version",
-        "label": "Data Product Version"
+        "id": "urn:ngm:class:spatial-data-structure",
+        "label": "Spatial Data Structure"
       }
     ]
   },

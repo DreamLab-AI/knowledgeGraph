@@ -38,8 +38,8 @@
         "label": "Spatial Mapping"
       },
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
       },
       {
         "id": "urn:ngm:class:embodied-ai",
@@ -81,8 +81,8 @@
         "label": "Spatial Computing"
       },
       {
-        "id": "urn:ngm:class:spatial-mapping-technology",
-        "label": "Spatial Mapping Technology"
+        "id": "urn:ngm:class:spatial-mapping",
+        "label": "Spatial Mapping"
       },
       {
         "id": "urn:ngm:class:neural-radiance-field",

@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A cryptographic hash function is a deterministic, one-way algorithm that maps an input of arbitrary length to a fixed-size digest (typically 160\u2013512 bits), satisfying three core security properties: preimage resistance (infeasibility of recovering input from digest), second-preimage resistance (infeasibility of finding a distinct input that maps to the same digest as a known input), and collision resistance (infeasibility of finding any two distinct inputs that share a digest). These properties make hash functions foundational primitives for data integrity verification, digital signatures, message authentication codes, and proof-of-work consensus. Widely deployed algorithms include SHA-256 (Bitcoin), Keccak-256 (Ethereum), BLAKE2, and SHA-3 (NIST FIPS 202); Grover's algorithm on quantum hardware reduces effective security by half, motivating ongoing standardisation of quantum-resistant alternatives by NIST.",
+  "definition": "A cryptographic hash function is a deterministic algorithm that maps input of any length to a fixed-length digest and is designed so that finding an input for a given digest, a second input matching a given input's digest, or any two inputs with the same digest is computationally infeasible. It is a keyless building block of integrity checking, signatures, message authentication, key derivation, commitments and content addressing.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:cryptographic-primitive",
@@ -104,10 +104,6 @@
       {
         "id": "urn:ngm:class:decentralised-identifier",
         "label": "Decentralised Identifier"
-      },
-      {
-        "id": "urn:ngm:class:verifiable-credentials",
-        "label": "Verifiable Credential"
       }
     ],
     "uses": [
@@ -267,8 +263,24 @@
     ],
     "requires": [
       {
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
+      },
+      {
         "id": "urn:ngm:class:distributed-consensus",
         "label": "Distributed Consensus"
+      },
+      {
+        "id": "urn:ngm:class:immutability",
+        "label": "Immutability"
+      },
+      {
+        "id": "urn:ngm:class:network-node",
+        "label": "Network Node"
+      },
+      {
+        "id": "urn:ngm:class:node",
+        "label": "Node"
       },
       {
         "id": "urn:ngm:class:peer-to-peer-network",
@@ -281,22 +293,6 @@
       {
         "id": "urn:ngm:class:encryption-scheme",
         "label": "Encryption Scheme"
-      },
-      {
-        "id": "urn:ngm:class:hash-function",
-        "label": "Hash-Function"
-      },
-      {
-        "id": "urn:ngm:class:key-management",
-        "label": "Key Management"
-      },
-      {
-        "id": "urn:ngm:class:hardware-security-module",
-        "label": "Hardware Security Module"
-      },
-      {
-        "id": "urn:ngm:class:public-key-infrastructure",
-        "label": "Public Key Infrastructure"
       }
     ],
     "enables": [
@@ -313,24 +309,24 @@
         "label": "Cryptographic Protocol"
       },
       {
+        "id": "urn:ngm:class:multi-party-computation",
+        "label": "Multi-Party Computation"
+      },
+      {
         "id": "urn:ngm:class:public-key-infrastructure",
         "label": "Public Key Infrastructure"
       },
       {
-        "id": "urn:ngm:class:secure-multi-party-computation",
-        "label": "Secure Multi-Party Computation"
+        "id": "urn:ngm:class:blockchain-provenance",
+        "label": "Blockchain Provenance"
       },
       {
         "id": "urn:ngm:class:cryptocurrency",
         "label": "Cryptocurrency"
       },
       {
-        "id": "urn:ngm:class:decentralised-finance",
-        "label": "Decentralised Finance"
-      },
-      {
-        "id": "urn:ngm:class:digital-asset",
-        "label": "Digital Asset"
+        "id": "urn:ngm:class:decentralised-autonomous-organisation",
+        "label": "Decentralised Autonomous Organisation"
       }
     ],
     "dependsOn": [
@@ -375,6 +371,14 @@
     ],
     "contrastsWith": [
       {
+        "id": "urn:ngm:class:centralised-database",
+        "label": "Centralised Database"
+      },
+      {
+        "id": "urn:ngm:class:traditional-financial-system",
+        "label": "Traditional Financial System"
+      },
+      {
         "id": "urn:ngm:class:steganography",
         "label": "Steganography"
       },
@@ -397,20 +401,12 @@
       {
         "id": "urn:ngm:class:anarchy",
         "label": "Anarchy"
-      },
-      {
-        "id": "urn:ngm:class:self-organisation",
-        "label": "Self-Organisation"
-      },
-      {
-        "id": "urn:ngm:class:application-layer",
-        "label": "Application Layer"
       }
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:cryptography",
@@ -421,24 +417,24 @@
         "label": "AI Energy Optimisation"
       },
       {
+        "id": "urn:ngm:class:digital-identity",
+        "label": "Digital Identity"
+      },
+      {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
       },
       {
+        "id": "urn:ngm:class:federated-learning",
+        "label": "Federated Learning"
+      },
+      {
+        "id": "urn:ngm:class:supply-chain-management",
+        "label": "Supply Chain Management"
+      },
+      {
         "id": "urn:ngm:class:telecollaboration",
         "label": "Telecollaboration"
-      },
-      {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
-      },
-      {
-        "id": "urn:ngm:class:quantum-computing",
-        "label": "Quantum Computing"
-      },
-      {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
       }
     ],
     "uses": [
@@ -447,12 +443,32 @@
         "label": "Cryptographic Protocol"
       },
       {
-        "id": "urn:ngm:class:cryptographic-primitive",
-        "label": "Cryptographic Primitive"
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
       },
       {
-        "id": "urn:ngm:class:digital-certificate",
-        "label": "Digital Certificate"
+        "id": "urn:ngm:class:cryptographic-hash",
+        "label": "Cryptographic Hash"
+      },
+      {
+        "id": "urn:ngm:class:digital-signature",
+        "label": "Digital Signature"
+      },
+      {
+        "id": "urn:ngm:class:merkle-tree",
+        "label": "Merkle Tree"
+      },
+      {
+        "id": "urn:ngm:class:peer-to-peer-network",
+        "label": "Peer-to-Peer Network"
+      },
+      {
+        "id": "urn:ngm:class:public-key-cryptography",
+        "label": "Public Key Cryptography"
+      },
+      {
+        "id": "urn:ngm:class:cryptographic-primitive",
+        "label": "Cryptographic Primitive"
       }
     ],
     "supports": [
@@ -491,6 +507,10 @@
     ],
     "standardizedBy": [
       {
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
+      },
+      {
         "id": "urn:ngm:class:iso-iec",
         "label": "ISO/IEC"
       },
@@ -511,8 +531,8 @@
         "label": "OECD Principles on AI"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -559,8 +579,8 @@
         "label": "Public Key Infrastructure"
       },
       {
-        "id": "urn:ngm:class:multi-party-computation",
-        "label": "Multi-Party Computation"
+        "id": "urn:ngm:class:bitcoin",
+        "label": "Bitcoin"
       }
     ]
   },
@@ -595,10 +615,6 @@
       "label": "Cryptocurrency"
     },
     {
-      "slug": "cryptocurrency",
-      "label": "Cryptocurrency"
-    },
-    {
       "slug": "cryptographic-system",
       "label": "Cryptographic System"
     },
@@ -609,10 +625,6 @@
     {
       "slug": "decentralised-file-storage",
       "label": "Decentralised file storage"
-    },
-    {
-      "slug": "distributed-ledger-technology-dlt",
-      "label": "Distributed Ledger Technology (DLT)"
     },
     {
       "slug": "distributed-ledger",
@@ -655,10 +667,6 @@
       "label": "Smart Contract"
     },
     {
-      "slug": "smart-contracts",
-      "label": "Smart Contracts"
-    },
-    {
       "slug": "utxo",
       "label": "UTXO"
     },
@@ -667,13 +675,90 @@
       "label": "Virtual Notary Service"
     },
     {
-      "slug": "zero-knowledge-proof-zkp",
-      "label": "Zero-Knowledge Proof (ZKP)"
+      "slug": "zero-knowledge-proof",
+      "label": "Zero-Knowledge Proof"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://csrc.nist.gov/pubs/ir/8547/final"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://csrc.nist.gov/pubs/fips/180-4/upd1/final"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc2104"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://www.nist.gov/publications/sha-3-standard-permutation-based-hash-and-extendable-output-functions"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc6234"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.nist.gov/news-events/news/2015/08/nist-releases-sha-3-cryptographic-hash-standard"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://github.com/BLAKE3-team/BLAKE3"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://shattered.io"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://eprint.iacr.org/2020/014"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.nist.gov/news-events/news/2022/12/nist-retires-sha-1-cryptographic-algorithm"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc5869"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc9106"
+    },
+    {
+      "id": "13",
+      "rel": "standard",
+      "resource": "https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8547.pdf"
+    },
+    {
+      "id": "14",
+      "rel": "standard",
+      "resource": "https://csrc.nist.gov/pubs/fips/205/final"
+    },
+    {
+      "id": "15",
+      "rel": "standard",
+      "resource": "https://csrc.nist.gov/pubs/sp/800/131/a/r3/ipd"
+    }
+  ]
 }

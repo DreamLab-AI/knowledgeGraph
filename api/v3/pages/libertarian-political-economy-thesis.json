@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "The Libertarian Thesis, as represented here by Hans-Hermann Hoppe's 'Democracy: The God That Failed', argues that democratic governance systematically expands state power and erodes individual liberties relative to private property-based natural order, and that radical decentralisation, covenant communities, and privatisation of public goods offer a more consistent path to a free society.",
+  "definition": "The Libertarian Political Economy Thesis, in the form set out by Hans-Hermann Hoppe in \"Democracy: The God That Failed\" (2001), holds that democratic government systematically expands state power and consumes private capital, and that a society of privately owned property, covenant communities, secession and privately supplied security would protect liberty and prosperity better. It is a contested argument within Austrian-school libertarianism and political economy.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:infra-legal-and-regulatory",
@@ -99,8 +99,8 @@
         "label": "GDPR Compliance"
       },
       {
-        "id": "urn:ngm:class:intellectual-property-rights-framework",
-        "label": "Intellectual Property Rights Framework"
+        "id": "urn:ngm:class:intellectual-property-rights",
+        "label": "Intellectual Property Rights"
       },
       {
         "id": "urn:ngm:class:legal-framework",
@@ -163,16 +163,16 @@
         "label": "Distributed Collaboration"
       },
       {
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
+      },
+      {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
       },
       {
         "id": "urn:ngm:class:spatial-computing",
         "label": "Spatial Computing"
-      },
-      {
-        "id": "urn:ngm:class:autonomous-system",
-        "label": "Autonomous System"
       }
     ],
     "contrastsWith": [
@@ -207,6 +207,12 @@
         "label": "Telecollaboration"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:fault-tolerance",
@@ -227,8 +233,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -253,16 +259,16 @@
         "label": "Edge Computing"
       },
       {
-        "id": "urn:ngm:class:microservices",
-        "label": "Microservices"
+        "id": "urn:ngm:class:infra-computing-and-cloud",
+        "label": "Computing and Cloud"
       },
       {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
+        "id": "urn:ngm:class:infrastructure-as-code",
+        "label": "Infrastructure as Code"
       },
       {
-        "id": "urn:ngm:class:ai-technique",
-        "label": "AI Technique"
+        "id": "urn:ngm:class:kubernetes",
+        "label": "Kubernetes"
       }
     ]
   },
@@ -272,5 +278,127 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Democracy:_The_God_That_Failed"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://mises.org/library/book/democracy-god-failed"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://hanshoppe.com/publications/sel-topics/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://mises.freecapitalists.org//daily/5322/"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://fee.org/articles/book-review-the-economics-and-ethics-of-private-property-studies-in-political-economy-and-philosophy-by-hans-hermann-hoppe/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://bazhum.muzhp.pl/media/texts/zagadnienia-filozoficzne-w-nauce-0867-8286/2024-numer-76/zfn76_11art_slenzok.pdf"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://revistas.ucm.es/index.php/RPUB/en/article/view/53878"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://cdn.mises.org/16_1_5.pdf"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://mises.org/austrian/hoppe-depth-interview"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.nobelprize.org/prizes/economic-sciences/1986/press-release/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://mises.org/immigration-roundtable/immigration-roundtable-hans-hermann-hoppe"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://academic.oup.com/ajcl/article/73/1/76/8231735"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://link.springer.com/chapter/10.1007/978-3-030-97258-5_10"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.ifo.de/DocDL/dicereport114-forum2.pdf"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.state.gov/wp-content/uploads/2026/06/United-States-Investment-in-Prospera-ZEDE-Accessible-HRC1399978.pdf"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C11037/DS20407_En.pdf"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C11037/DS21561_En.pdf"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C11037/DS22084_En.pdf"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C11037/DS21490_En.pdf"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://theconversation.com/radical-economic-policies-in-argentina-offer-lessons-but-not-a-blueprint-for-south-africa-292915"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.ft.com/content/bba22699-a32b-4c1e-bc19-8a53de122fc9"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://www.courthousenews.com/argentina-enters-recession-as-milei-defends-libertarian-policies/"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://hanshoppe.com/2026/04/hoppe-removed-as-mises-institute-senior-distinguished-fellow/"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://hanshoppe.com/democracy/"
+    }
+  ]
 }

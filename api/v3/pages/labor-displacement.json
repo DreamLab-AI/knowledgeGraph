@@ -39,16 +39,28 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:ai-adoption",
-        "label": "AI Adoption"
-      },
-      {
         "id": "urn:ngm:class:ai-talent",
         "label": "AI Talent"
       },
       {
         "id": "urn:ngm:class:economic-growth",
         "label": "Economic Growth"
+      },
+      {
+        "id": "urn:ngm:class:artificial-intelligence",
+        "label": "Artificial Intelligence"
+      },
+      {
+        "id": "urn:ngm:class:bc-defi-and-economics",
+        "label": "DeFi and Economics"
+      },
+      {
+        "id": "urn:ngm:class:labor-market-impact",
+        "label": "Labor Market Impact"
+      },
+      {
+        "id": "urn:ngm:class:social-policy",
+        "label": "Social Policy"
       }
     ]
   },
@@ -69,9 +81,9 @@
       "slug": "innovation-diffusion"
     },
     {
-      "id": "urn:ngm:class:organisational-change",
-      "label": "Organisational Change",
-      "slug": "organisational-change"
+      "id": "urn:ngm:class:organizational-change",
+      "label": "Organizational Change",
+      "slug": "organizational-change"
     },
     {
       "id": "urn:ngm:class:socio-technical-process",
@@ -99,16 +111,6 @@
       "slug": "dc-protocol-and-infra"
     },
     {
-      "id": "urn:ngm:class:organizational-change",
-      "label": "Organizational Change",
-      "slug": "organizational-change"
-    },
-    {
-      "id": "urn:ngm:class:distributed-collaboration",
-      "label": "Distributed Collaboration",
-      "slug": "distributed-collaboration"
-    },
-    {
       "id": "urn:ngm:class:software-engineering",
       "label": "Software Engineering",
       "slug": "software-engineering"
@@ -117,6 +119,11 @@
       "id": "urn:ngm:class:computer-science",
       "label": "Computer Science",
       "slug": "computer-science"
+    },
+    {
+      "id": "urn:ngm:class:distributed-collaboration",
+      "label": "Distributed Collaboration",
+      "slug": "distributed-collaboration"
     },
     {
       "id": "urn:ngm:class:infra-software-engineering",
@@ -303,7 +310,7 @@
         "label": "Build-Internally-Only Posture"
       },
       {
-        "id": "urn:ngm:class:manual-operation",
+        "id": "urn:ngm:class:manual-control",
         "label": "Manual Operation"
       },
       {
@@ -319,12 +326,12 @@
         "label": "Enterprise Architecture"
       },
       {
-        "id": "urn:ngm:class:centralised-workflow",
-        "label": "Centralised Workflow"
+        "id": "urn:ngm:class:hardware-engineering",
+        "label": "Hardware Engineering"
       },
       {
-        "id": "urn:ngm:class:co-located-collaboration",
-        "label": "Co-Located Collaboration"
+        "id": "urn:ngm:class:centralised-workflow",
+        "label": "Centralised Workflow"
       }
     ],
     "bridgesTo": [
@@ -435,8 +442,8 @@
         "label": "EU AI Act"
       },
       {
-        "id": "urn:ngm:class:iso-iec-42001-ai-management-system",
-        "label": "ISO IEC 42001 AI Management System"
+        "id": "urn:ngm:class:iso-iec-42001",
+        "label": "ISO IEC 42001"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -499,7 +506,12 @@
     ]
   },
   "wikilinks": [],
-  "backlinks": [],
+  "backlinks": [
+    {
+      "slug": "labour-economics",
+      "label": "Labour Economics"
+    }
+  ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,

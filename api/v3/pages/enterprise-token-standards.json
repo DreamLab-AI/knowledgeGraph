@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Enterprise Token Standards are the family of blockchain token specifications engineered to represent regulated financial instruments \u2014 equities, bonds, money-market fund units, real estate, private-equity interests, structured products, regulated stablecoins and central-bank-backed deposit tokens...",
+  "definition": "Enterprise token standards are technical specifications for blockchain tokens that represent regulated financial instruments such as shares, bonds, fund units and bank deposits. They embed identity checks, transfer restrictions and issuer controls (freezing, recovery, forced transfer) in the token or ledger itself, so that only eligible holders can receive or move the asset. Examples include Ethereum's ERC-3643 and ERC-1400, ERC-7943, CMTAT, and native frameworks on Polymesh, Algorand, Stellar, Hedera and Solana.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:bc-token-and-asset",
@@ -64,10 +64,6 @@
         "label": "Transfer Restriction"
       },
       {
-        "id": "urn:ngm:class:compliance",
-        "label": "Compliance Module"
-      },
-      {
         "id": "urn:ngm:class:partition-manager",
         "label": "Partition Manager"
       },
@@ -86,10 +82,6 @@
       {
         "id": "urn:ngm:class:trusted-issuer-registry",
         "label": "Trusted Issuer Registry"
-      },
-      {
-        "id": "urn:ngm:class:on-chain-identity",
-        "label": "On-Chain Identity ONCHAINID"
       }
     ],
     "requires": [
@@ -140,10 +132,6 @@
         "label": "Programmable Compliance"
       },
       {
-        "id": "urn:ngm:class:securities-settlement",
-        "label": "24-7 Securities Settlement"
-      },
-      {
         "id": "urn:ngm:class:cross-border-asset-distribution",
         "label": "Cross-Border Asset Distribution"
       },
@@ -180,8 +168,8 @@
     ],
     "implements": [
       {
-        "id": "urn:ngm:class:kyc-aml-compliance",
-        "label": "KYC/AML Compliance"
+        "id": "urn:ngm:class:aml-kyc-compliance",
+        "label": "AML KYC Compliance"
       },
       {
         "id": "urn:ngm:class:selective-disclosure",
@@ -280,10 +268,6 @@
       {
         "id": "urn:ngm:class:erc-725",
         "label": "ERC-725"
-      },
-      {
-        "id": "urn:ngm:class:open-zeppelin",
-        "label": "OpenZeppelin Libraries"
       }
     ],
     "supports": [
@@ -308,10 +292,6 @@
         "label": "Tokenised Private Equity"
       },
       {
-        "id": "urn:ngm:class:real-estate-tokenization",
-        "label": "Tokenised Real Estate"
-      },
-      {
         "id": "urn:ngm:class:permissioned-defi",
         "label": "Permissioned DeFi"
       },
@@ -326,8 +306,8 @@
         "label": "Global Digital Finance"
       },
       {
-        "id": "urn:ngm:class:isda-cdm",
-        "label": "ISDA CDM"
+        "id": "urn:ngm:class:isda-common-domain-model",
+        "label": "ISDA Common Domain Model"
       },
       {
         "id": "urn:ngm:class:iso-tc-307",
@@ -538,8 +518,8 @@
         "label": "Financial Regulation"
       },
       {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
       },
       {
         "id": "urn:ngm:class:cryptographic-hash-function",
@@ -634,20 +614,20 @@
         "label": "Real Assets"
       },
       {
+        "id": "urn:ngm:class:centralised-database",
+        "label": "Centralised Database"
+      },
+      {
+        "id": "urn:ngm:class:traditional-financial-system",
+        "label": "Traditional Financial System"
+      },
+      {
         "id": "urn:ngm:class:decentralised-finance",
         "label": "Decentralised Finance"
       },
       {
         "id": "urn:ngm:class:shadow-banking",
         "label": "Shadow Banking"
-      },
-      {
-        "id": "urn:ngm:class:pervasive-computing",
-        "label": "Pervasive Computing"
-      },
-      {
-        "id": "urn:ngm:class:autonomous-agent",
-        "label": "Autonomous Agent"
       }
     ],
     "bridgesTo": [
@@ -664,24 +644,24 @@
         "label": "Decentralised Finance"
       },
       {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       },
       {
         "id": "urn:ngm:class:tokenization",
         "label": "Tokenization"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:ai-energy-optimisation",
         "label": "AI Energy Optimisation"
       },
       {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
+        "id": "urn:ngm:class:digital-identity",
+        "label": "Digital Identity"
       }
     ],
     "uses": [
@@ -702,20 +682,20 @@
         "label": "Event Log"
       },
       {
-        "id": "urn:ngm:class:api-economy",
-        "label": "API Economy"
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
       },
       {
-        "id": "urn:ngm:class:cryptography",
-        "label": "Cryptography"
+        "id": "urn:ngm:class:cryptographic-hash",
+        "label": "Cryptographic Hash"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:digital-signature",
+        "label": "Digital Signature"
       },
       {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
+        "id": "urn:ngm:class:merkle-tree",
+        "label": "Merkle Tree"
       }
     ],
     "supports": [
@@ -754,6 +734,10 @@
         "label": "Securities Regulation"
       },
       {
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
+      },
+      {
         "id": "urn:ngm:class:basel-iii",
         "label": "Basel III"
       },
@@ -768,10 +752,6 @@
       {
         "id": "urn:ngm:class:3-d-asset-standard",
         "label": "3D Asset Standard"
-      },
-      {
-        "id": "urn:ngm:class:open-xr",
-        "label": "OpenXR"
       }
     ],
     "partOf": [
@@ -822,8 +802,8 @@
         "label": "Wallet"
       },
       {
-        "id": "urn:ngm:class:nft-standards",
-        "label": "NFT Standards"
+        "id": "urn:ngm:class:nft-standard",
+        "label": "NFT Standard"
       }
     ]
   },
@@ -961,7 +941,7 @@
       "label": "Bidchain"
     },
     {
-      "slug": "bis",
+      "slug": "bank-for-international-settlements",
       "label": "BIS"
     },
     {
@@ -1373,7 +1353,7 @@
       "label": "Freshfields"
     },
     {
-      "slug": "fsb",
+      "slug": "financial-stability-board",
       "label": "FSB"
     },
     {
@@ -1497,16 +1477,12 @@
       "label": "ISDA"
     },
     {
-      "slug": "isda-cdm",
-      "label": "ISDA CDM"
+      "slug": "isda-common-domain-model",
+      "label": "ISDA Common Domain Model"
     },
     {
       "slug": "iso-tc-307",
       "label": "ISO TC 307"
-    },
-    {
-      "slug": "iso-tc-307",
-      "label": "ISO/TC 307"
     },
     {
       "slug": "itsa",
@@ -1527,10 +1503,6 @@
     {
       "slug": "joey-santoro",
       "label": "Joey Santoro"
-    },
-    {
-      "slug": "jp-morgan-onyx",
-      "label": "JP Morgan Onyx"
     },
     {
       "slug": "jpm-onyx",
@@ -1557,8 +1529,8 @@
       "label": "Komainu"
     },
     {
-      "slug": "kyc-aml-compliance",
-      "label": "KYC AML Compliance"
+      "slug": "aml-kyc-compliance",
+      "label": "AML KYC Compliance"
     },
     {
       "slug": "lambert-et-al",
@@ -1621,7 +1593,7 @@
       "label": "Marketnode"
     },
     {
-      "slug": "mas",
+      "slug": "multi-agent-system",
       "label": "MAS"
     },
     {
@@ -1853,10 +1825,6 @@
       "label": "Solana token-2022"
     },
     {
-      "slug": "solana-token-2022",
-      "label": "Solana Token 2022"
-    },
-    {
       "slug": "solidity",
       "label": "Solidity"
     },
@@ -1957,7 +1925,7 @@
       "label": "Trusted Issuer Registry"
     },
     {
-      "slug": "ucl",
+      "slug": "university-college-london",
       "label": "UCL"
     },
     {
@@ -2051,5 +2019,182 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://github.com/ethereum/ERCs/blob/master/ERCS/erc-3643.md"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://github.com/SecurityTokenStandard/EIP-Spec/blob/master/eip/eip-1400.md"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://growthturbine.com/blogs/erc-3643-vs-erc-1400-vs-erc-20-security-token-standards-compared"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.erc3643.org/the-standard"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://t-rex.network/erc-3643"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://eips.ethereum.org/EIPS/eip-3525"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://eips.ethereum.org/EIPS/eip-4626"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://eips.ethereum.org/EIPS/eip-7540"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://eipsinsight.com/ercs/7540"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.globenewswire.com/news-release/2026/05/27/3301737/0/en/erc-7943-achieves-final-status-as-ethereum-s-standard-for-real-world-asset-tokenization.html"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://cmta.ch/standards/cmta-token-cmtat"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://developers.polymesh.network/compliance/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://dev.algorand.co/concepts/assets/overview/"
+    },
+    {
+      "id": "14",
+      "rel": "standard",
+      "resource": "https://github.com/stellar/stellar-protocol/blob/master/ecosystem/sep-0008.md"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://developers.stellar.org/docs/tokens/asset-issuance-stack"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://docs.hedera.com/learn/core-concepts/tokens/hts-overview"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://solana.com/docs/tokens/extensions"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://securitize.io/blackrock/buidl"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://dune.com/markets/rwa/buidl"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://app.rwa.xyz/platforms"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.jpmorgan.com/payments/newsroom/jpm-coin-live-on-ethereum"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://www.bis.org/media-releases/20260527-project-agora-shows-how-tokenisation-can-improve-wholesale-cross-border-payments-work-will"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://www.dtcc.com/press-releases/2026/dtcc-tokenization-service-goes-live"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://www.sec.gov/files/tm/no-action/dtc-nal-121125.pdf"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://www.sec.gov/files/rules/sro/24x/2026/34-105697.pdf"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://app.rwa.xyz/"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://www.esma.europa.eu/sites/default/files/2026-04/ESMA75-113276571-1679_Statement_on_the_end_of_transitional_periods_under_MiCA.pdf"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://data.consilium.europa.eu/doc/document/ST-13779-2026-REV-1/en/pdf"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://www.esma.europa.eu/sites/default/files/2025-06/ESMA75-117376770-460_Report_on_the_functioning_and_review_of_the_DLTR_-_Art.14.pdf"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://data.consilium.europa.eu/doc/document/WK-2365-2026-INIT/en/pdf"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://occ.gov/news-issuances/bulletins/2026/bulletin-2026-50.html"
+    },
+    {
+      "id": "32",
+      "rel": "reference",
+      "resource": "https://www.bankofengland.co.uk/financial-stability/digital-securities-sandbox/digital-securities-sandbox-dashboard"
+    },
+    {
+      "id": "33",
+      "rel": "reference",
+      "resource": "https://www.bankofengland.co.uk/news/2026/may/fca-and-boe-set-out-shared-vision-for-tokenisation-in-uk-wholesale-markets"
+    },
+    {
+      "id": "34",
+      "rel": "reference",
+      "resource": "https://www.fca.org.uk/publication/policy/ps26-7.pdf"
+    },
+    {
+      "id": "35",
+      "rel": "reference",
+      "resource": "https://www.fca.org.uk/publications/feedback-statements/fs26-1-tokenisation-wholesale-markets"
+    }
+  ]
 }

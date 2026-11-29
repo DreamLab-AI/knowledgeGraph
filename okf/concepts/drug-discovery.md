@@ -4,7 +4,7 @@ type: Class
 title: Drug Discovery
 resource: urn:ngm:class:drug-discovery
 domain: artificial-intelligence
-description: Drug discovery is the multidisciplinary scientific process of identifying and validating novel therapeutic compounds that modulate disease-relevant biological targets, spanning target identification, hit discovery, lead optimisation, and preclinical candidate nomination. The modern discipline applies machine learning, deep learning, graph neural networks, and generative modelling to predict molecu
+description: "Drug discovery is the process of finding and validating chemical or biological agents that modulate a disease-relevant target and can be nominated as candidates for clinical testing. It runs from target identification through hit finding, lead optimisation and preclinical profiling. Since the mid-2010s it has increasingly combined experimental screening with machine learning, structure prediction "
 maturity: emerging
 quality: 0.92
 is-a:
@@ -33,9 +33,9 @@ enables:
   - urn:ngm:class:clinical-trials
   - urn:ngm:class:precision-medicine
   - urn:ngm:class:biomarker-discovery
-  - urn:ngm:class:precision-medicine
   - urn:ngm:class:retrosynthesis
   - urn:ngm:class:repurposing
+  - urn:ngm:class:treatment-planning-ai
 dependsOn:
   - urn:ngm:class:active-learning
   - urn:ngm:class:protein-structure-prediction
@@ -54,10 +54,11 @@ contrastsWith:
 bridgesTo:
   - urn:ngm:class:regulatory-compliance
   - urn:ngm:class:federated-learning
+  - urn:ngm:class:computer-vision
 uses:
   - urn:ngm:class:graph-neural-network
   - urn:ngm:class:generative-model
-  - urn:ngm:class:transformer
+  - urn:ngm:class:transformer-architecture
   - urn:ngm:class:reinforcement-learning
   - urn:ngm:class:variational-autoencoder
   - urn:ngm:class:diffusion-model
@@ -67,6 +68,7 @@ uses:
   - urn:ngm:class:federated-learning
   - urn:ngm:class:causal-inference
   - urn:ngm:class:transfer-learning
+  - urn:ngm:class:deep-learning
 supports:
   - urn:ngm:class:oncology
   - urn:ngm:class:infectious-disease-research
@@ -78,6 +80,8 @@ standardizedBy:
   - urn:ngm:class:ema
   - urn:ngm:class:mhra
   - urn:ngm:class:ich
+partOf:
+  - urn:ngm:class:medical-ai
 relatedTo:
   - urn:ngm:class:simulation
   - urn:ngm:class:genomics
@@ -88,9 +92,10 @@ relatedTo:
   - urn:ngm:class:systems-biology
   - urn:ngm:class:pharmacokinetics
   - urn:ngm:class:regulatory-compliance
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:computer-vision
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Drug Discovery
 
-Drug discovery is the multidisciplinary scientific process of identifying and validating novel therapeutic compounds that modulate disease-relevant biological targets, spanning target identification, hit discovery, lead optimisation, and preclinical candidate nomination. The modern discipline applies machine learning, deep learning, graph neural networks, and generative modelling to predict molecular properties such as binding affinity, selectivity, and ADMET profiles — dramatically accelerating virtual screening and de novo molecular design. Structural biology tools including protein structure prediction (e.g. AlphaFold) underpin structure-based drug design by supplying accurate 3D target models at proteome scale. The field sits at the intersection of cheminformatics, structural biology, computational chemistry, and clinical informatics, with AI methods increasingly embedded throughout the entire development pipeline from target discovery through biomarker identification and patient stratification.
+Drug discovery is the process of finding and validating chemical or biological agents that modulate a disease-relevant target and can be nominated as candidates for clinical testing. It runs from target identification through hit finding, lead optimisation and preclinical profiling. Since the mid-2010s it has increasingly combined experimental screening with machine learning, structure prediction and physics-based simulation, and the first drugs whose targets or structures were designed computationally are now in late-stage trials or regulatory review.

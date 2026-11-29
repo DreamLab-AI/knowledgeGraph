@@ -14,7 +14,6 @@ requires:
   - urn:ngm:class:interoperability-standard
   - urn:ngm:class:blockchain-infrastructure
   - urn:ngm:class:digital-wallet
-  - urn:ngm:class:interoperability-standards
 enables:
   - urn:ngm:class:asset-portability
   - urn:ngm:class:cross-platform-trading

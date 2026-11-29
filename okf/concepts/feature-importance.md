@@ -4,7 +4,7 @@ type: Class
 title: Feature Importance
 resource: urn:ngm:class:feature-importance
 domain: artificial-intelligence
-description: Quantitative measures indicating the relative contribution or influence of individual input features on a machine learning model's predictions, enabling identification of the most critical variables driving model outputs. Methods include permutation importance, SHAP (SHapley Additive exPlanations) values, and tree-based Gini impurity scores, each providing global or local views of feature influenc
+description: Feature importance is a family of techniques that score how much each input variable contributes to a trained machine-learning model's predictions or predictive performance, so that variables can be ranked. Scores may come from the model's own structure, such as tree impurity reductions, or from model-agnostic probing such as permutation or Shapley-value attribution. They describe the behaviour of
 maturity: emerging
 quality: 0
 is-a:
@@ -15,7 +15,7 @@ requires:
   - urn:ngm:class:trained-model
   - urn:ngm:class:validation-dataset
 enables:
-  - urn:ngm:class:model-interpretability
+  - urn:ngm:class:interpretability
   - urn:ngm:class:global-explanation
   - urn:ngm:class:feature-selection
   - urn:ngm:class:model-debugging
@@ -38,9 +38,9 @@ supports:
 relatedTo:
   - urn:ngm:class:model-evaluation
   - urn:ngm:class:overfitting
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Feature Importance
 
-Quantitative measures indicating the relative contribution or influence of individual input features on a machine learning model's predictions, enabling identification of the most critical variables driving model outputs. Methods include permutation importance, SHAP (SHapley Additive exPlanations) values, and tree-based Gini impurity scores, each providing global or local views of feature influence that support model debugging, data selection, and regulatory explainability requirements.
+Feature importance is a family of techniques that score how much each input variable contributes to a trained machine-learning model's predictions or predictive performance, so that variables can be ranked. Scores may come from the model's own structure, such as tree impurity reductions, or from model-agnostic probing such as permutation or Shapley-value attribution. They describe the behaviour of a particular model, not causal effects in the world.

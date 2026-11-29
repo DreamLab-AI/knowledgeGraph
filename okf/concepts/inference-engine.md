@@ -3,8 +3,8 @@ okf_version: "0.2"
 type: Class
 title: Inference Engine
 resource: urn:ngm:class:inference-engine
-domain: ai
-description: An Inference Engine is a specialised software runtime optimised for executing trained machine learning models in production environments, transforming input data into predictions, classifications, embeddings, or generated content with primary objectives of minimising latency, maximising throughput, and efficiently utilising hardware accelerators such as GPUs, TPUs, and NPUs. Inference engines appl
+domain: artificial-intelligence
+description: An inference engine is the component of a system that applies a trained or declared body of knowledge to new inputs to produce conclusions or outputs. In classical artificial intelligence it is the rule-applying half of an expert system, deducing new facts from a knowledge base. In modern machine learning it is a runtime that executes a trained model efficiently on target hardware, optimising late
 maturity: established
 quality: 0.75
 is-a:
@@ -21,7 +21,6 @@ enables:
   - urn:ngm:class:real-time-inference-at-edge
   - urn:ngm:class:model-serving
   - urn:ngm:class:ai-deployment
-  - urn:ngm:class:model-serving
 dependsOn:
   - urn:ngm:class:gpu-computing
   - urn:ngm:class:tensor-processing-unit
@@ -45,9 +44,9 @@ relatedTo:
   - urn:ngm:class:model-compression
   - urn:ngm:class:neural-processing-unit
   - urn:ngm:class:kv-cache
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Inference Engine
 
-An Inference Engine is a specialised software runtime optimised for executing trained machine learning models in production environments, transforming input data into predictions, classifications, embeddings, or generated content with primary objectives of minimising latency, maximising throughput, and efficiently utilising hardware accelerators such as GPUs, TPUs, and NPUs. Inference engines apply techniques including operator fusion, kernel auto-tuning, mixed-precision quantisation, and memory layout optimisation to close the performance gap between a training-time model representation and optimal hardware utilisation. They typically accept models in portable interchange formats such as ONNX or TensorRT engine plans, decoupling model architecture from the serving runtime, and are deployed within MLOps pipelines to serve AI applications at production scale. Modern inference engines address both traditional deep learning models (CNNs, transformers for classification and detection) and large language model serving, where techniques such as continuous batching, paged KV-cache management, and speculative decoding are critical to economic viability.
+An inference engine is the component of a system that applies a trained or declared body of knowledge to new inputs to produce conclusions or outputs. In classical artificial intelligence it is the rule-applying half of an expert system, deducing new facts from a knowledge base. In modern machine learning it is a runtime that executes a trained model efficiently on target hardware, optimising latency and throughput.

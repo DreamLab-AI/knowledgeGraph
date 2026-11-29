@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "ControlAlgorithm is a formalised mathematical and computational procedure that generates actuator commands to drive a dynamic system from its current state toward a desired target state, exploiting feedback from sensors, an internal model of the plant, or learned approximations of system dynamics...",
+  "definition": "A control algorithm is a defined computational procedure that turns measurements of a dynamic system, together with a desired target, into commands for its actuators so that the system's behaviour follows the target despite disturbances and uncertainty. It may be a few lines of arithmetic, such as a proportional-integral-derivative law, or an optimisation solved many times a second, or a learned neural policy. Most are built on feedback, though some use only a model of the plant.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-technique",
@@ -86,6 +86,10 @@
       {
         "id": "urn:ngm:class:pid-controller",
         "label": "Pid Controller"
+      },
+      {
+        "id": "urn:ngm:class:feedback-loop",
+        "label": "Feedback Loop"
       }
     ],
     "requires": [
@@ -146,6 +150,18 @@
       {
         "id": "urn:ngm:class:autonomous-system",
         "label": "Autonomous Systems"
+      },
+      {
+        "id": "urn:ngm:class:autonomous-navigation",
+        "label": "Autonomous Navigation"
+      },
+      {
+        "id": "urn:ngm:class:precision-manufacturing",
+        "label": "Precision Manufacturing"
+      },
+      {
+        "id": "urn:ngm:class:energy-optimization",
+        "label": "Energy Optimisation"
       }
     ],
     "dependsOn": [
@@ -166,7 +182,7 @@
         "label": "Differential Equations"
       },
       {
-        "id": "urn:ngm:class:lyapunov-stability",
+        "id": "urn:ngm:class:lyapunov-stability-theory",
         "label": "Lyapunov Stability"
       },
       {
@@ -328,16 +344,16 @@
         "label": "Safety-Critical Systems"
       },
       {
-        "id": "urn:ngm:class:control-theory",
-        "label": "Control Theory"
-      },
-      {
         "id": "urn:ngm:class:kinematics",
         "label": "Kinematics"
       },
       {
         "id": "urn:ngm:class:machine-learning",
         "label": "Machine Learning"
+      },
+      {
+        "id": "urn:ngm:class:simulation-environment",
+        "label": "Simulation Environment"
       }
     ]
   },
@@ -356,11 +372,6 @@
       "id": "urn:ngm:class:applied-mathematics",
       "label": "Applied Mathematics",
       "slug": "applied-mathematics"
-    },
-    {
-      "id": "urn:ngm:class:applied-mathematics-domain",
-      "label": "Applied Mathematics Domain",
-      "slug": "applied-mathematics-domain"
     },
     {
       "id": "urn:ngm:class:artificial-intelligence",
@@ -388,14 +399,9 @@
       "slug": "cybernetics"
     },
     {
-      "id": "urn:ngm:class:dynamical-systems-theory",
-      "label": "Dynamical Systems Theory",
-      "slug": "dynamical-systems-theory"
-    },
-    {
-      "id": "urn:ngm:class:mathematical-modelling",
-      "label": "Mathematical Modelling",
-      "slug": "mathematical-modelling"
+      "id": "urn:ngm:class:mathematical-model",
+      "label": "Mathematical Model",
+      "slug": "mathematical-model"
     },
     {
       "id": "urn:ngm:class:robo-actuation-and-control",
@@ -433,14 +439,14 @@
       "slug": "machine-learning"
     },
     {
-      "id": "urn:ngm:class:mathematical-physics",
-      "label": "Mathematical Physics",
-      "slug": "mathematical-physics"
-    },
-    {
       "id": "urn:ngm:class:mathematical-science",
       "label": "Mathematical Science",
       "slug": "mathematical-science"
+    },
+    {
+      "id": "urn:ngm:class:model",
+      "label": "Model",
+      "slug": "model"
     },
     {
       "id": "urn:ngm:class:robotic-system",
@@ -524,6 +530,10 @@
         "label": "Calculus"
       },
       {
+        "id": "urn:ngm:class:differential-equations",
+        "label": "Differential Equations"
+      },
+      {
         "id": "urn:ngm:class:linear-algebra",
         "label": "Linear Algebra"
       },
@@ -536,20 +546,16 @@
         "label": "Probability Theory"
       },
       {
+        "id": "urn:ngm:class:topology",
+        "label": "Topology"
+      },
+      {
         "id": "urn:ngm:class:backpropagation",
         "label": "Backpropagation"
       },
       {
         "id": "urn:ngm:class:fitness-function",
         "label": "Fitness Function"
-      },
-      {
-        "id": "urn:ngm:class:membership-function",
-        "label": "Membership Function"
-      },
-      {
-        "id": "urn:ngm:class:optimisation-algorithm",
-        "label": "Optimization Algorithm"
       }
     ],
     "enables": [
@@ -558,38 +564,46 @@
         "label": "Chaos Theory"
       },
       {
+        "id": "urn:ngm:class:complex-systems",
+        "label": "Complex Systems"
+      },
+      {
         "id": "urn:ngm:class:control-theory",
         "label": "Control Theory"
       },
       {
-        "id": "urn:ngm:class:neural-ode",
-        "label": "Neural ODE"
+        "id": "urn:ngm:class:dynamic-programming",
+        "label": "Dynamic Programming"
       },
       {
-        "id": "urn:ngm:class:population-dynamics",
-        "label": "Population Dynamics"
+        "id": "urn:ngm:class:ergodic-theory",
+        "label": "Ergodic Theory"
       },
       {
-        "id": "urn:ngm:class:reinforcement-learning",
-        "label": "Reinforcement Learning"
+        "id": "urn:ngm:class:koopman-operator",
+        "label": "Koopman Operator"
       },
       {
-        "id": "urn:ngm:class:state-estimation",
-        "label": "State Estimation"
+        "id": "urn:ngm:class:neural-ordinary-differential-equation",
+        "label": "Neural Ordinary Differential Equation"
       },
       {
-        "id": "urn:ngm:class:system-identification",
-        "label": "System Identification"
-      },
-      {
-        "id": "urn:ngm:class:control-system",
-        "label": "Control Systems"
+        "id": "urn:ngm:class:optimal-control",
+        "label": "Optimal Control"
       }
     ],
     "dependsOn": [
       {
+        "id": "urn:ngm:class:calculus",
+        "label": "Calculus"
+      },
+      {
         "id": "urn:ngm:class:numerical-integration",
         "label": "Numerical Integration"
+      },
+      {
+        "id": "urn:ngm:class:topology",
+        "label": "Topology"
       },
       {
         "id": "urn:ngm:class:backpropagation",
@@ -610,20 +624,20 @@
       {
         "id": "urn:ngm:class:training-data",
         "label": "Training Data"
-      },
-      {
-        "id": "urn:ngm:class:hamilton-jacobi-bellman-equation",
-        "label": "Hamilton-Jacobi-Bellman Equation"
-      },
-      {
-        "id": "urn:ngm:class:laplace-transform",
-        "label": "Laplace Transform"
       }
     ],
     "implements": [
       {
         "id": "urn:ngm:class:bifurcation-analysis",
         "label": "Bifurcation Analysis"
+      },
+      {
+        "id": "urn:ngm:class:bifurcation-theory",
+        "label": "Bifurcation Theory"
+      },
+      {
+        "id": "urn:ngm:class:ergodic-theory",
+        "label": "Ergodic Theory"
       },
       {
         "id": "urn:ngm:class:floquet-theory",
@@ -642,60 +656,64 @@
         "label": "Poincar\u00e9 Map"
       },
       {
-        "id": "urn:ngm:class:convolutional-neural-network",
-        "label": "Convolutional Neural Network"
-      },
-      {
-        "id": "urn:ngm:class:deep-learning",
-        "label": "Deep Learning"
-      },
-      {
-        "id": "urn:ngm:class:deep-neural-network",
-        "label": "Deep Neural Network"
+        "id": "urn:ngm:class:poincare-analysis",
+        "label": "Poincare Analysis"
       }
     ],
     "contrastsWith": [
       {
+        "id": "urn:ngm:class:algebraic-topology",
+        "label": "Algebraic Topology"
+      },
+      {
         "id": "urn:ngm:class:discrete-event-simulation",
         "label": "Discrete Event Simulation"
+      },
+      {
+        "id": "urn:ngm:class:equilibrium-analysis",
+        "label": "Equilibrium Analysis"
+      },
+      {
+        "id": "urn:ngm:class:static-optimisation",
+        "label": "Static Optimisation"
       },
       {
         "id": "urn:ngm:class:statistical-learning-theory",
         "label": "Statistical Learning"
       },
       {
+        "id": "urn:ngm:class:stochastic-process",
+        "label": "Stochastic Process"
+      },
+      {
         "id": "urn:ngm:class:symbolic-ai",
         "label": "Symbolic AI"
       },
       {
-        "id": "urn:ngm:class:classical-ai",
-        "label": "Classical AI"
-      },
-      {
         "id": "urn:ngm:class:ai-without-dynamics-models",
         "label": "AI Without Dynamics Models"
-      },
-      {
-        "id": "urn:ngm:class:classical-optimisation-without-feedback",
-        "label": "Classical Optimisation Without Feedback"
-      },
-      {
-        "id": "urn:ngm:class:model-free-heuristic-tuning",
-        "label": "Model-Free Heuristic Tuning"
-      },
-      {
-        "id": "urn:ngm:class:open-loop-scheduling",
-        "label": "Open-Loop Scheduling"
       }
     ],
     "bridgesTo": [
+      {
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
+      },
+      {
+        "id": "urn:ngm:class:robotics",
+        "label": "Robotics"
+      },
+      {
+        "id": "urn:ngm:class:spatial-computing",
+        "label": "Spatial Computing"
+      },
       {
         "id": "urn:ngm:class:attitude-control",
         "label": "Attitude Control"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:digital-twin",
@@ -706,30 +724,34 @@
         "label": "Reinforcement Learning"
       },
       {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
-      },
-      {
-        "id": "urn:ngm:class:functional-analysis",
-        "label": "Functional Analysis"
-      },
-      {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
-      },
-      {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
+        "id": "urn:ngm:class:hamiltonian-dynamics",
+        "label": "Hamiltonian Dynamics"
       }
     ],
     "uses": [
+      {
+        "id": "urn:ngm:class:feedback-loop",
+        "label": "Feedback Loop"
+      },
+      {
+        "id": "urn:ngm:class:jacobian-matrix",
+        "label": "Jacobian Matrix"
+      },
       {
         "id": "urn:ngm:class:koopman-operator",
         "label": "Koopman Operator"
       },
       {
+        "id": "urn:ngm:class:lyapunov-exponent",
+        "label": "Lyapunov Exponent"
+      },
+      {
         "id": "urn:ngm:class:lyapunov-function",
         "label": "Lyapunov Function"
+      },
+      {
+        "id": "urn:ngm:class:numerical-methods",
+        "label": "Numerical Methods"
       },
       {
         "id": "urn:ngm:class:poincar-map",
@@ -738,22 +760,6 @@
       {
         "id": "urn:ngm:class:state-space-model",
         "label": "State-Space Model"
-      },
-      {
-        "id": "urn:ngm:class:transfer-function",
-        "label": "Transfer Function"
-      },
-      {
-        "id": "urn:ngm:class:attention-mechanism",
-        "label": "Attention Mechanism"
-      },
-      {
-        "id": "urn:ngm:class:convolutional-neural-network",
-        "label": "Convolutional Neural Network"
-      },
-      {
-        "id": "urn:ngm:class:deep-neural-network",
-        "label": "Deep Neural Network"
       }
     ],
     "supports": [
@@ -778,22 +784,42 @@
         "label": "Epidemiological Modelling"
       },
       {
+        "id": "urn:ngm:class:fluid-dynamics",
+        "label": "Fluid Dynamics"
+      },
+      {
+        "id": "urn:ngm:class:neuroscience",
+        "label": "Neuroscience"
+      },
+      {
         "id": "urn:ngm:class:physics-simulation-engine",
         "label": "Physics Simulation Engine"
-      },
-      {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
-      },
-      {
-        "id": "urn:ngm:class:applied-machine-learning",
-        "label": "Applied Machine Learning"
       }
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:society-for-industrial-and-applied-mathematics",
+        "id": "urn:ngm:class:aleksandr-lyapunov",
+        "label": "Aleksandr Lyapunov"
+      },
+      {
+        "id": "urn:ngm:class:george-birkhoff",
+        "label": "George Birkhoff"
+      },
+      {
+        "id": "urn:ngm:class:henri-poincare",
+        "label": "Henri Poincare"
+      },
+      {
+        "id": "urn:ngm:class:siam",
         "label": "Society for Industrial and Applied Mathematics"
+      },
+      {
+        "id": "urn:ngm:class:stephen-smale",
+        "label": "Stephen Smale"
+      },
+      {
+        "id": "urn:ngm:class:vladimir-arnold",
+        "label": "Vladimir Arnold"
       },
       {
         "id": "urn:ngm:class:eu-ai-act",
@@ -802,26 +828,6 @@
       {
         "id": "urn:ngm:class:iso-iec-22989-2022",
         "label": "ISO/IEC 22989:2022"
-      },
-      {
-        "id": "urn:ngm:class:arp4754-a",
-        "label": "ARP4754A"
-      },
-      {
-        "id": "urn:ngm:class:iec-61131-3",
-        "label": "IEC 61131-3"
-      },
-      {
-        "id": "urn:ngm:class:iec-61508",
-        "label": "IEC 61508 Functional Safety"
-      },
-      {
-        "id": "urn:ngm:class:isa-95",
-        "label": "ISA-95"
-      },
-      {
-        "id": "urn:ngm:class:iso-13849",
-        "label": "ISO 13849"
       }
     ],
     "partOf": [
@@ -852,32 +858,32 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
       },
       {
+        "id": "urn:ngm:class:applied-mathematics",
+        "label": "Applied Mathematics"
+      },
+      {
+        "id": "urn:ngm:class:attractor",
+        "label": "Attractor"
+      },
+      {
+        "id": "urn:ngm:class:bifurcation",
+        "label": "Bifurcation"
+      },
+      {
+        "id": "urn:ngm:class:chaos-theory",
+        "label": "Chaos Theory"
+      },
+      {
+        "id": "urn:ngm:class:complex-systems",
+        "label": "Complex Systems"
+      },
+      {
         "id": "urn:ngm:class:computational-biology",
         "label": "Computational Biology"
-      },
-      {
-        "id": "urn:ngm:class:computational-complexity-theory",
-        "label": "Complexity Theory"
-      },
-      {
-        "id": "urn:ngm:class:fluid-dynamics",
-        "label": "Fluid Dynamics"
-      },
-      {
-        "id": "urn:ngm:class:game-theory",
-        "label": "Game Theory"
-      },
-      {
-        "id": "urn:ngm:class:numerical-methods",
-        "label": "Numerical Analysis"
       }
     ]
   },
@@ -1225,5 +1231,77 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.damtp.cam.ac.uk/user/gold/pdfs/teaching/old_literature/Maxwell1868.pdf"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://skoge.folk.ntnu.no/puublications_others/1942_ziegler-nichols.pdf"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://asmedigitalcollection.asme.org/fluidsengineering/article-abstract/82/1/35/397706/A-New-Approach-to-Linear-Filtering-and-Prediction"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://docs.acados.org/"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2505.01353v3"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2507.21259"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41586-021-04301-9"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10468397/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2404.16879"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2512.11908"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/68383.html"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/90020.html"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Functional_safety"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://hivebook.wiki/wiki/acados-fast-embedded-solvers-for-real-time-mpc"
+    }
+  ]
 }

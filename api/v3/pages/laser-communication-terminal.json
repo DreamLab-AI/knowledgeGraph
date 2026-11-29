@@ -74,22 +74,22 @@
   },
   "sources": [
     {
-      "id": "reference",
+      "id": "1",
       "rel": "reference",
       "resource": "https://www.nasa.gov/goddard/esc/lcrd/"
     },
     {
-      "id": "reference",
+      "id": "2",
       "rel": "reference",
       "resource": "https://www.nasa.gov/missions/tech-demonstration/laser-communications-relay/how-nasa-points-laser-beams-to-earth-to-transmit-data/"
     },
     {
-      "id": "reference",
+      "id": "3",
       "rel": "reference",
       "resource": "https://resilience.esa.int/archives/projects/patrol"
     },
     {
-      "id": "reference",
+      "id": "4",
       "rel": "reference",
       "resource": "https://www.esa.int/Applications/Connectivity_and_Secure_Communications/Alphasat/Optical_Communication"
     }

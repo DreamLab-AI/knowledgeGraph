@@ -4,18 +4,18 @@
   "slug": "autonomous-driving-perception",
   "public": true,
   "classIri": "urn:ngm:class:autonomous-driving-perception",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "The subsystem of an autonomous vehicle responsible for interpreting sensor data to construct a structured understanding of the vehicle's immediate environment, including the detection, classification, and tracking of objects, lane geometry, road surfaces, traffic signage, and dynamic actors. Autonomous driving perception fuses inputs from cameras, LiDAR, radar, and ultrasonic sensors to produce a real-time scene representation sufficient for safe navigation decisions.",
+  "definition": "Autonomous driving perception is the part of a self-driving or driver-assistance system that turns raw readings from cameras, lidar, radar and other sensors into a structured, real-time model of the road scene: detected and tracked road users, free space and obstacles, lane geometry, traffic signs and signals. Planning and control software acts on that model, so its accuracy, latency and failure behaviour largely determine how safe the vehicle can be.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:perception-system",
@@ -52,10 +52,6 @@
         "label": "Bird's Eye View"
       },
       {
-        "id": "urn:ngm:class:bird-s-eye-view",
-        "label": "Bird's Eye View"
-      },
-      {
         "id": "urn:ngm:class:lane-detection",
         "label": "Lane Detection"
       },
@@ -84,6 +80,10 @@
       {
         "id": "urn:ngm:class:camera-sensor",
         "label": "Camera Sensor"
+      },
+      {
+        "id": "urn:ngm:class:sensor-calibration",
+        "label": "Sensor Calibration"
       }
     ],
     "enables": [
@@ -345,8 +345,8 @@
         "label": "Autonomous Navigation"
       },
       {
-        "id": "urn:ngm:class:environmental-mapping",
-        "label": "Environmental Mapping"
+        "id": "urn:ngm:class:environment-mapping",
+        "label": "Environment Mapping"
       },
       {
         "id": "urn:ngm:class:object-recognition",
@@ -395,8 +395,8 @@
         "label": "Intelligent Virtual Entity"
       },
       {
-        "id": "urn:ngm:class:smart-cities",
-        "label": "Smart Cities"
+        "id": "urn:ngm:class:smart-city",
+        "label": "Smart City"
       },
       {
         "id": "urn:ngm:class:artificial-intelligence",
@@ -411,7 +411,7 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
@@ -421,12 +421,6 @@
       {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
-      }
-    ],
-    "uses": [
-      {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
       }
     ],
     "standardizedBy": [
@@ -441,8 +435,8 @@
     ],
     "partOf": [
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:autonomous-system",
@@ -477,10 +471,6 @@
       {
         "id": "urn:ngm:class:ai-application",
         "label": "AI Application"
-      },
-      {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
       },
       {
         "id": "urn:ngm:class:neural-network",
@@ -584,5 +574,167 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://proceedings.neurips.cc/paper/1988/hash/812b4ba287f5ee0bc9d43bbf5bbe87fb-Abstract.html"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.cvlibs.net/datasets/kitti/"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1612.00593"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1711.06396"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1812.05784"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2006.11275"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1903.11027"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1912.04838"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2008.05711"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2203.17270"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2205.13542"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2205.13790"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2303.09551"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2405.05173"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2208.14437"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2212.10156"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://waymo.com/blog/2024/08/meet-the-6th-generation-waymo-driver/"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://waymo.com/blog/2026/02/ro-on-6th-gen-waymo-driver/"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://axis-intelligence.com/waymo-statistics/"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://thedynamics.ai/articles/tesla-fsd"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://wayve.ai/press/series-d/"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2406.15349"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1703.04977"
+    },
+    {
+      "id": "24",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/77490.html"
+    },
+    {
+      "id": "25",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/68383.html"
+    },
+    {
+      "id": "26",
+      "rel": "standard",
+      "resource": "https://www.sae.org/standards/content/j3016_202104/"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://www.rand.org/pubs/research_reports/RR1478.html"
+    },
+    {
+      "id": "28",
+      "rel": "standard",
+      "resource": "https://www.legislation.gov.uk/ukpga/2024/10/contents"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/speeches/automated-vehicles-act-2024-implementation"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/consultations/automated-vehicles-statement-of-safety-principles"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2309.17080"
+    },
+    {
+      "id": "32",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/93071.html"
+    }
+  ]
 }

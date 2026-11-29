@@ -18,10 +18,13 @@ requires:
   - urn:ngm:class:sensor
   - urn:ngm:class:error-measurement
   - urn:ngm:class:actuator-response
+  - urn:ngm:class:sensor-fusion
 enables:
   - urn:ngm:class:disturbance-rejection
   - urn:ngm:class:trajectory-tracking
   - urn:ngm:class:robust-operation
+  - urn:ngm:class:adaptive-control
+  - urn:ngm:class:robot-control
 dependsOn:
   - urn:ngm:class:plant-model
   - urn:ngm:class:state-estimation
@@ -31,12 +34,14 @@ contrastsWith:
   - urn:ngm:class:open-loop-control
   - urn:ngm:class:feedforward-control
 bridgesTo:
-  - urn:ngm:class:ai-agent-system
+  - urn:ngm:class:ai-agent
   - urn:ngm:class:reinforcement-learning
   - urn:ngm:class:digital-twin
   - urn:ngm:class:attitude-control
 uses:
   - urn:ngm:class:transfer-function
+  - urn:ngm:class:pid-control
+  - urn:ngm:class:robot-sensor
 supports:
   - urn:ngm:class:adaptive-control
 standardizedBy:
@@ -44,11 +49,14 @@ standardizedBy:
   - urn:ngm:class:iec-61508
 partOf:
   - urn:ngm:class:motion-control
-  - urn:ngm:class:motion-control
   - urn:ngm:class:stabilisation-architecture
 relatedTo:
   - urn:ngm:class:model-predictive-control
   - urn:ngm:class:optimal-control
+  - urn:ngm:class:robo-actuation-and-control
+  - urn:ngm:class:closed-loop-control
+  - urn:ngm:class:robotics-control
+  - urn:ngm:class:teleoperation
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

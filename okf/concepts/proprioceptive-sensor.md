@@ -4,7 +4,7 @@ type: Class
 title: Proprioceptive Sensor
 resource: urn:ngm:class:proprioceptive-sensor
 domain: robotics
-description: ProprioceptiveSensor is a transducer or sensing system that measures a robot's internal physical state — encompassing joint angle, angular velocity, linear and angular acceleration, motor torque, drive current, strain, and contact force — without reference to external landmarks or environmental f...
+description: "A proprioceptive sensor measures the internal mechanical state of a robot or machine, such as joint angle, joint velocity, motor current, joint torque, strain or body acceleration, rather than features of the external environment. The term borrows from physiology, where proprioception is the sense of one's own body position and effort. Encoders, inertial units, torque and current sensors form the "
 maturity: established
 quality: 0.52
 is-a:
@@ -40,7 +40,6 @@ enables:
   - urn:ngm:class:sensor-fusion
   - urn:ngm:class:state-estimation
   - urn:ngm:class:torque-control
-  - urn:ngm:class:safe-human-robot-interaction
 dependsOn:
   - urn:ngm:class:signal-processing
   - urn:ngm:class:kalman-filter
@@ -52,9 +51,8 @@ implements:
   - urn:ngm:class:gyroscope
   - urn:ngm:class:photometric-stereo
   - urn:ngm:class:quadrature-encoding
-  - urn:ngm:class:series-elastic-actuation
+  - urn:ngm:class:series-elastic-actuator
   - urn:ngm:class:wheatstone-bridge-measurement
-  - urn:ngm:class:gyroscope
 contrastsWith:
   - urn:ngm:class:exteroceptive-sensor
   - urn:ngm:class:camera
@@ -64,11 +62,10 @@ contrastsWith:
 uses:
   - urn:ngm:class:can-bus
   - urn:ngm:class:ether-cat
-  - urn:ngm:class:self-sovereign-identity-ssi
+  - urn:ngm:class:self-sovereign-identity
   - urn:ngm:class:spi
   - urn:ngm:class:i2c
   - urn:ngm:class:biss-c-protocol
-  - urn:ngm:class:self-sovereign-identity-ssi
 supports:
   - urn:ngm:class:exoskeleton-control
   - urn:ngm:class:legged-locomotion
@@ -78,19 +75,16 @@ supports:
 standardizedBy:
   - urn:ngm:class:iec-61800-adjustable-speed-electrical-power-drive-systems
   - urn:ngm:class:ieee-1451
-  - urn:ngm:class:iso-9283-manipulating-industrial-robots-performance-criteria
-  - urn:ngm:class:ieee-1451
-  - urn:ngm:class:iso-9283-manipulating-industrial-robots-performance-criteria
-  - urn:ngm:class:iec-61800-adjustable-speed-electrical-power-drive-systems
+  - urn:ngm:class:iso-9283
 relatedTo:
   - urn:ngm:class:model-predictive-control
   - urn:ngm:class:reinforcement-learning-for-robotics
   - urn:ngm:class:whole-body-control
   - urn:ngm:class:digital-twin
   - urn:ngm:class:robot-operating-system
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:59:51Z"}
 ---
 
 # Proprioceptive Sensor
 
-ProprioceptiveSensor is a transducer or sensing system that measures a robot's internal physical state — encompassing joint angle, angular velocity, linear and angular acceleration, motor torque, drive current, strain, and contact force — without reference to external landmarks or environmental f...
+A proprioceptive sensor measures the internal mechanical state of a robot or machine, such as joint angle, joint velocity, motor current, joint torque, strain or body acceleration, rather than features of the external environment. The term borrows from physiology, where proprioception is the sense of one's own body position and effort. Encoders, inertial units, torque and current sensors form the feedback layer on which motion control and state estimation depend.

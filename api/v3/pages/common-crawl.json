@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Common Crawl is a California 501(c)3 non-profit organisation founded in 2008 by Gil Elbaz that maintains a petabyte-scale, freely accessible archive of web crawl data stored on Amazon S3 under the AWS Open Data Sponsorship Programme. The dataset \u2014 distributed as WARC, WAT, and WET files \u2014 underpins virtually every major open pre-training corpus including C4, FineWeb, RedPajama, Dolma, and DCLM, and has been cited by the Mozilla Foundation (2024) as essential to the emergence of modern generative AI.",
+  "definition": "Common Crawl is a United States non-profit foundation, founded by Gil Elbaz, that crawls the public web every month and publishes the raw results as a free, openly licensed archive hosted on Amazon Web Services. Its snapshots, distributed as WARC, WAT and WET files with accompanying indexes, are the largest single source of text for open pre-training corpora such as C4, RefinedWeb, FineWeb and DCLM, and are central to the supply chain of modern language models.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:training-data",
@@ -498,10 +498,6 @@
         "label": "Annotation Standards"
       },
       {
-        "id": "urn:ngm:class:data-deduplication",
-        "label": "Data Deduplication"
-      },
-      {
         "id": "urn:ngm:class:data-governance",
         "label": "Data Governance"
       },
@@ -524,6 +520,10 @@
       {
         "id": "urn:ngm:class:distributed-storage",
         "label": "Distributed Storage"
+      },
+      {
+        "id": "urn:ngm:class:high-performance-computing",
+        "label": "High-Performance Computing"
       }
     ],
     "enables": [
@@ -562,10 +562,6 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:commoncrawl",
-        "label": "CommonCrawl"
-      },
-      {
         "id": "urn:ngm:class:compute-infrastructure",
         "label": "Compute Infrastructure"
       },
@@ -592,6 +588,10 @@
       {
         "id": "urn:ngm:class:data-centre",
         "label": "Data Centre"
+      },
+      {
+        "id": "urn:ngm:class:data-architecture",
+        "label": "Data Architecture"
       }
     ],
     "implements": [
@@ -668,6 +668,10 @@
         "label": "Data Management"
       },
       {
+        "id": "urn:ngm:class:datasheets-for-datasets",
+        "label": "Datasheets for Datasets"
+      },
+      {
         "id": "urn:ngm:class:decentralised-identifier",
         "label": "Decentralised Identifier"
       },
@@ -690,10 +694,6 @@
       {
         "id": "urn:ngm:class:decentralised-ai",
         "label": "Decentralised AI"
-      },
-      {
-        "id": "urn:ngm:class:spatial-computing",
-        "label": "Spatial Computing"
       }
     ],
     "uses": [
@@ -722,15 +722,19 @@
         "label": "Synthetic Data"
       },
       {
-        "id": "urn:ngm:class:linked-data",
-        "label": "Linked Data"
+        "id": "urn:ngm:class:api",
+        "label": "API"
       },
       {
-        "id": "urn:ngm:class:rdf",
-        "label": "RDF"
+        "id": "urn:ngm:class:data-catalogue",
+        "label": "Data Catalogue"
       }
     ],
     "supports": [
+      {
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
+      },
       {
         "id": "urn:ngm:class:code-generation",
         "label": "Code Generation"
@@ -740,8 +744,8 @@
         "label": "Computer Vision"
       },
       {
-        "id": "urn:ngm:class:diffusion-models",
-        "label": "Diffusion Models"
+        "id": "urn:ngm:class:diffusion-model",
+        "label": "Diffusion Model"
       },
       {
         "id": "urn:ngm:class:large-language-model",
@@ -750,10 +754,6 @@
       {
         "id": "urn:ngm:class:multimodal-ai-architecture-ai",
         "label": "Multimodal AI"
-      },
-      {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
       },
       {
         "id": "urn:ngm:class:data-sovereignty",
@@ -812,6 +812,10 @@
         "label": "Artificial Intelligence"
       },
       {
+        "id": "urn:ngm:class:simulation",
+        "label": "Simulation"
+      },
+      {
         "id": "urn:ngm:class:enterprise-architecture",
         "label": "Enterprise Architecture"
       },
@@ -826,10 +830,6 @@
       {
         "id": "urn:ngm:class:machine-learning",
         "label": "Machine Learning"
-      },
-      {
-        "id": "urn:ngm:class:software-engineering",
-        "label": "Software Engineering"
       }
     ],
     "relatedTo": [
@@ -838,32 +838,32 @@
         "label": "AI Liability"
       },
       {
-        "id": "urn:ngm:class:ai-risks",
-        "label": "AI Risks"
+        "id": "urn:ngm:class:ai-risk",
+        "label": "AI Risk"
+      },
+      {
+        "id": "urn:ngm:class:benchmark-evaluation",
+        "label": "Benchmark Evaluation"
       },
       {
         "id": "urn:ngm:class:competition-in-ai",
         "label": "Competition in AI"
       },
       {
-        "id": "urn:ngm:class:evaluation-benchmarks-and-leaderboards",
-        "label": "Evaluation benchmarks and leaderboards"
+        "id": "urn:ngm:class:data-curation",
+        "label": "Data Curation"
       },
       {
-        "id": "urn:ngm:class:intellectual-property-rights-framework",
-        "label": "Intellectual Property Rights Framework"
+        "id": "urn:ngm:class:data-labelling",
+        "label": "Data Labelling"
       },
       {
-        "id": "urn:ngm:class:model-optimisation-and-performance",
-        "label": "Model Optimisation and Performance"
+        "id": "urn:ngm:class:intellectual-property-rights",
+        "label": "Intellectual Property Rights"
       },
       {
-        "id": "urn:ngm:class:privacy",
-        "label": "Privacy"
-      },
-      {
-        "id": "urn:ngm:class:climate-data-record",
-        "label": "Climate Data Record"
+        "id": "urn:ngm:class:labelled-data",
+        "label": "Labelled Data"
       }
     ]
   },
@@ -1031,6 +1031,10 @@
       "label": "Bias in Large Language Models"
     },
     {
+      "slug": "imagenet",
+      "label": "ImageNet"
+    },
+    {
       "slug": "training-data",
       "label": "Training Data"
     }
@@ -1039,5 +1043,132 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.commoncrawl.org/blog/november-2026-crawl-archive-now-available"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.mozillafoundation.org/en/research/library/generative-ai-training-data/common-crawl/"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://commoncrawl.org"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://commoncrawl.github.io/cc-crawl-statistics/"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/68004.html"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2502.14907"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://brightdata.com/blog/web-data/internet-archive-vs-common-crawl-vs-web-archive"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1911.00359"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1910.10683"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2306.01116"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2101.00027"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2402.00159"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2402.00838"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2406.17557"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2506.20920"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/pdf/2502.14907"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2406.11794"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2005.14165"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2203.15556"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2009.11462"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://brightdata.com/blog/web-data/internet-archive-vs-common-crawl-vs-web-archive#crawl-size"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://pressgazette.co.uk/media_law/common-crawl-ai-news-publishers-scraping-cease-and-desist-letter/"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://www.searchenginejournal.com/us-publishers-demand-common-crawl-stop-scraping-their-content/578532/"
+    },
+    {
+      "id": "24",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/library/explanatory-notice-and-template-public-summary-training-content-general-purpose-ai-models"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/guidelines-gpai-providers"
+    }
+  ]
 }

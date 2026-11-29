@@ -36,7 +36,6 @@ bridgesTo:
 supports:
   - urn:ngm:class:financial-regulation
   - urn:ngm:class:aml-kyc-compliance
-  - urn:ngm:class:aml-kyc-compliance
 partOf:
   - urn:ngm:class:uk-government
   - urn:ngm:class:public-sector

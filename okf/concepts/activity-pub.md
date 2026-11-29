@@ -27,7 +27,7 @@ bridgesTo:
 uses:
   - urn:ngm:class:json-data-interchange-format-ld
   - urn:ngm:class:linked-data
-  - urn:ngm:class:digital-signatures
+  - urn:ngm:class:digital-signature
 standardizedBy:
   - urn:ngm:class:world-wide-web-consortium
 relatedTo:

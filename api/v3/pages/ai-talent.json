@@ -4,18 +4,18 @@
   "slug": "ai-talent",
   "public": true,
   "classIri": "urn:ngm:class:ai-talent",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "The human capital pool comprising individuals with specialised skills in machine learning research, AI engineering, data science, and related disciplines who design, build, evaluate, and govern artificial intelligence systems. AI talent is a scarce and strategically contested resource, with demand from frontier laboratories, technology companies, and public-sector institutions consistently outpacing the supply produced by academic programmes. The composition of the talent pool\u2014including its geographic distribution, diversity, and specialisation\u2014directly shapes the pace and direction of AI progress.",
+  "definition": "AI talent is the pool of people with the specialised skills needed to research, build, evaluate, deploy and govern artificial intelligence systems, including machine learning researchers, engineers, data scientists, safety and evaluation specialists and AI-literate domain professionals. It is a scarce, mobile and strategically contested form of human capital whose size, geography and composition influence the pace and direction of AI progress, and which governments, laboratories and employers compete to educate, attract and retain.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:workforce-development",
@@ -88,8 +88,8 @@
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:ai-model-development",
-        "label": "AI Model Development"
+        "id": "urn:ngm:class:ai-development",
+        "label": "AI Development"
       },
       {
         "id": "urn:ngm:class:ai-safety-research",
@@ -140,8 +140,8 @@
     ],
     "implements": [
       {
-        "id": "urn:ngm:class:national-ai-strategies",
-        "label": "National AI Strategies"
+        "id": "urn:ngm:class:national-ai-strategy",
+        "label": "National Ai Strategy"
       },
       {
         "id": "urn:ngm:class:ai-policy",
@@ -213,8 +213,8 @@
         "label": "AI Policy"
       },
       {
-        "id": "urn:ngm:class:national-ai-strategies",
-        "label": "National AI Strategies"
+        "id": "urn:ngm:class:national-ai-strategy",
+        "label": "National Ai Strategy"
       }
     ],
     "partOf": [],
@@ -526,8 +526,8 @@
         "label": "Pure Engineering"
       },
       {
-        "id": "urn:ngm:class:technical-standards",
-        "label": "Technical Standards"
+        "id": "urn:ngm:class:technical-standard",
+        "label": "Technical Standard"
       },
       {
         "id": "urn:ngm:class:pervasive-computing",
@@ -590,8 +590,8 @@
         "label": "Simulation"
       },
       {
-        "id": "urn:ngm:class:agent-based-models",
-        "label": "Agent-Based Models"
+        "id": "urn:ngm:class:agent-based-modelling",
+        "label": "Agent-Based Modelling"
       },
       {
         "id": "urn:ngm:class:causal-inference",
@@ -650,16 +650,16 @@
     ],
     "standardizedBy": [
       {
+        "id": "urn:ngm:class:bank-for-international-settlements",
+        "label": "Bank for International Settlements"
+      },
+      {
         "id": "urn:ngm:class:bank-of-england",
         "label": "Bank of England"
       },
       {
-        "id": "urn:ngm:class:bis",
-        "label": "BIS"
-      },
-      {
-        "id": "urn:ngm:class:financial-conduct-authority",
-        "label": "Financial Conduct Authority"
+        "id": "urn:ngm:class:fca",
+        "label": "FCA"
       },
       {
         "id": "urn:ngm:class:hm-treasury",
@@ -690,16 +690,16 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:agents",
-        "label": "Agents"
+        "id": "urn:ngm:class:agent",
+        "label": "Agent"
       },
       {
         "id": "urn:ngm:class:ai-liability",
         "label": "AI Liability"
       },
       {
-        "id": "urn:ngm:class:ai-risks",
-        "label": "AI Risks"
+        "id": "urn:ngm:class:ai-risk",
+        "label": "AI Risk"
       },
       {
         "id": "urn:ngm:class:aml-kyc-compliance",
@@ -733,8 +733,8 @@
       "label": "Education and AI"
     },
     {
-      "slug": "ai-model-development",
-      "label": "AI Model Development"
+      "slug": "ai-development",
+      "label": "AI Development"
     },
     {
       "slug": "ai-safety-research",
@@ -899,5 +899,122 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2203.15556"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1312.6114"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.pwc.com/gx/en/issues/artificial-intelligence/job-barometer/2026/2026-global-ai-jobs-barometer-global-findings.pdf"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.pwc.com/id/en/media-centre/press-release/2026/english/ai-jobs-barometer-en.html"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.wired.com/story/mark-zuckerberg-meta-offer-top-ai-talent-300-million/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://techcrunch.com/2025/06/27/meta-is-offering-multimillion-dollar-pay-for-ai-researchers-but-not-100m-signing-bonuses/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.deeplearning.ai/the-batch/metas-hiring-spree-raised-compensation-for-top-ai-engineers-and-executives"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.jstor.org/stable/1803469"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.signalfire.com/blog/signalfire-state-of-talent-report-2025"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.whitehouse.gov/releases/2025/09/h-1b-faq/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.uscis.gov/working-in-the-united-states/h-1b-specialty-occupations"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://thebulletin.org/2025/10/how-trumps-new-h-1b-fee-will-hurt-silicon-valley-and-ai-startups"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://cset.georgetown.edu/publication/keeping-top-ai-talent-in-the-united-states/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/news/uk-launches-global-talent-drive-to-attract-world-leading-researchers-and-innovators"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.ukri.org/what-we-do/browse-our-areas-of-investment-and-support/global-talent-fund/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/news/reeves-tells-davos-britain-is-the-best-place-in-the-world-to-invest"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/news/global-talent-visa-expanded-to-attract-worlds-brightest-researchers-to-power-british-innovation"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/news/tackling-ai-security-risks-to-unleash-growth-and-deliver-plan-for-change"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://questions-statements.parliament.uk/written-questions/detail/2025-07-07/65257"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/ai-literacy-questions-answers"
+    },
+    {
+      "id": "21",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://hai.stanford.edu/ai-index/2026-ai-index-report/research-and-development"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://hai.stanford.edu/assets/files/ai_index_report_2026_chapter_4_economy.pdf"
+    }
+  ]
 }

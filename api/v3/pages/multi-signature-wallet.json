@@ -34,6 +34,14 @@
       {
         "id": "urn:ngm:class:timelock-controller",
         "label": "Timelock Controller"
+      },
+      {
+        "id": "urn:ngm:class:digital-signature",
+        "label": "Digital Signature"
+      },
+      {
+        "id": "urn:ngm:class:key-management",
+        "label": "Key Management"
       }
     ],
     "requires": [
@@ -44,6 +52,10 @@
       {
         "id": "urn:ngm:class:transaction-signing",
         "label": "Transaction Signing"
+      },
+      {
+        "id": "urn:ngm:class:key-management",
+        "label": "Key Management"
       }
     ],
     "enables": [
@@ -66,6 +78,18 @@
       {
         "id": "urn:ngm:class:social-recovery",
         "label": "Social Recovery"
+      },
+      {
+        "id": "urn:ngm:class:blockchain-governance",
+        "label": "Blockchain Governance"
+      },
+      {
+        "id": "urn:ngm:class:cold-storage",
+        "label": "Cold Storage"
+      },
+      {
+        "id": "urn:ngm:class:self-custody",
+        "label": "Self-Custody"
       }
     ],
     "dependsOn": [
@@ -80,6 +104,10 @@
       {
         "id": "urn:ngm:class:consensus-mechanism",
         "label": "Consensus Mechanism"
+      },
+      {
+        "id": "urn:ngm:class:cryptocurrency-wallet",
+        "label": "Cryptocurrency Wallet"
       }
     ],
     "implements": [
@@ -104,6 +132,10 @@
       {
         "id": "urn:ngm:class:custodial-wallet",
         "label": "Custodial Wallet"
+      },
+      {
+        "id": "urn:ngm:class:hot-wallet",
+        "label": "Hot Wallet"
       }
     ],
     "bridgesTo": [
@@ -114,6 +146,10 @@
       {
         "id": "urn:ngm:class:account-abstraction",
         "label": "Account Abstraction"
+      },
+      {
+        "id": "urn:ngm:class:bitcoin",
+        "label": "Bitcoin"
       }
     ],
     "uses": [
@@ -132,6 +168,26 @@
       {
         "id": "urn:ngm:class:public-key-cryptography",
         "label": "Public Key Cryptography"
+      },
+      {
+        "id": "urn:ngm:class:asymmetric-encryption",
+        "label": "Asymmetric Encryption"
+      },
+      {
+        "id": "urn:ngm:class:cryptographic-key-management",
+        "label": "Cryptographic Key Management"
+      },
+      {
+        "id": "urn:ngm:class:bls-signature",
+        "label": "BLS Signature"
+      },
+      {
+        "id": "urn:ngm:class:threshold-cryptography",
+        "label": "Threshold Cryptography"
+      },
+      {
+        "id": "urn:ngm:class:digital-signature",
+        "label": "Digital Signature"
       }
     ],
     "supports": [
@@ -142,6 +198,14 @@
       {
         "id": "urn:ngm:class:exchange-custody",
         "label": "Exchange Custody"
+      },
+      {
+        "id": "urn:ngm:class:decentralised-autonomous-organisation",
+        "label": "Decentralised Autonomous Organisation"
+      },
+      {
+        "id": "urn:ngm:class:custody",
+        "label": "Custody"
       }
     ],
     "standardizedBy": [],
@@ -166,6 +230,30 @@
       {
         "id": "urn:ngm:class:hardware-security-module",
         "label": "Hardware Security Module"
+      },
+      {
+        "id": "urn:ngm:class:blockchain-entity",
+        "label": "Blockchain Entity"
+      },
+      {
+        "id": "urn:ngm:class:cryptocurrency-storage",
+        "label": "Cryptocurrency Storage"
+      },
+      {
+        "id": "urn:ngm:class:cryptocurrency-wallet",
+        "label": "Cryptocurrency Wallet"
+      },
+      {
+        "id": "urn:ngm:class:on-chain-governance",
+        "label": "On-Chain Governance"
+      },
+      {
+        "id": "urn:ngm:class:custody",
+        "label": "Custody"
+      },
+      {
+        "id": "urn:ngm:class:ethereum",
+        "label": "Ethereum"
       }
     ]
   },
@@ -278,16 +366,16 @@
         "label": "Cryptographic Key Management"
       },
       {
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
+      },
+      {
         "id": "urn:ngm:class:cryptographic-hash-function",
         "label": "Cryptographic Hash Function"
       },
       {
         "id": "urn:ngm:class:distributed-consensus",
         "label": "Distributed Consensus"
-      },
-      {
-        "id": "urn:ngm:class:peer-to-peer-network",
-        "label": "Peer-to-Peer Network"
       }
     ],
     "enables": [
@@ -372,14 +460,22 @@
         "label": "Recurrent Neural Network"
       },
       {
-        "id": "urn:ngm:class:transformers",
-        "label": "Transformers"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       }
     ],
     "contrastsWith": [
       {
         "id": "urn:ngm:class:centralised-exchange",
         "label": "Centralised Exchange"
+      },
+      {
+        "id": "urn:ngm:class:centralised-database",
+        "label": "Centralised Database"
+      },
+      {
+        "id": "urn:ngm:class:traditional-financial-system",
+        "label": "Traditional Financial System"
       },
       {
         "id": "urn:ngm:class:symbolic-ai",
@@ -396,8 +492,8 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:payment-system",
@@ -416,16 +512,16 @@
         "label": "AI Energy Optimisation"
       },
       {
+        "id": "urn:ngm:class:digital-identity",
+        "label": "Digital Identity"
+      },
+      {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:telecollaboration",
-        "label": "Telecollaboration"
-      },
-      {
-        "id": "urn:ngm:class:distributed-training",
-        "label": "Distributed Training"
+        "id": "urn:ngm:class:federated-learning",
+        "label": "Federated Learning"
       }
     ],
     "uses": [
@@ -450,21 +546,21 @@
         "label": "Network Protocol"
       },
       {
-        "id": "urn:ngm:class:decentralised-identifier",
-        "label": "Decentralised Identifier"
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
       },
       {
-        "id": "urn:ngm:class:loss-function",
-        "label": "Loss Function"
+        "id": "urn:ngm:class:cryptographic-hash",
+        "label": "Cryptographic Hash"
       },
       {
-        "id": "urn:ngm:class:model-weights",
-        "label": "Model Weights"
+        "id": "urn:ngm:class:merkle-tree",
+        "label": "Merkle Tree"
       }
     ],
     "supports": [
       {
-        "id": "urn:ngm:class:cross-chain-interoperability",
+        "id": "urn:ngm:class:blockchain-interoperability",
         "label": "Multi-Chain Interoperability"
       },
       {
@@ -486,6 +582,12 @@
       {
         "id": "urn:ngm:class:project-management",
         "label": "Project Management"
+      }
+    ],
+    "standardizedBy": [
+      {
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
       }
     ],
     "partOf": [
@@ -516,10 +618,6 @@
         "label": "Zero-Knowledge Proof"
       },
       {
-        "id": "urn:ngm:class:blockchain-entity",
-        "label": "Blockchain Entity"
-      },
-      {
         "id": "urn:ngm:class:blockchain-network",
         "label": "Blockchain Network"
       },
@@ -542,6 +640,10 @@
       {
         "id": "urn:ngm:class:network-latency",
         "label": "Network Latency"
+      },
+      {
+        "id": "urn:ngm:class:peer-to-peer-network",
+        "label": "Peer-to-Peer Network"
       }
     ]
   },
@@ -562,6 +664,10 @@
     {
       "slug": "token-custody-service",
       "label": "Token Custody Service"
+    },
+    {
+      "slug": "treasury-management",
+      "label": "Treasury Management"
     }
   ],
   "reviewBinding": {

@@ -8,13 +8,14 @@
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
-    "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a"
+    "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Artificial Intelligence is a artificial intelligence concept and a type of owl:Thing. that enables Autonomous Systems, Decision Support. comprising Computer Vision, Deep Learning.",
+  "definition": "Artificial intelligence is the field of computer science concerned with building engineered systems that produce outputs such as predictions, content, recommendations or decisions for human-defined objectives, by inferring from data rather than following only hand-written rules. It spans symbolic reasoning, statistical machine learning and, since the 2010s, deep neural networks. Its current commercial centre of gravity is large generative and agentic models, which are also the focus of new regulation.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:thing",
@@ -154,16 +155,16 @@
       "label": "ISO/IEC 22989:2022"
     },
     {
-      "slug": "iso-iec-23053-2022",
-      "label": "ISO/IEC 23053:2022"
+      "slug": "iso-iec-23053",
+      "label": "ISO-IEC 23053"
     },
     {
       "slug": "iso-iec-23894-2023",
       "label": "ISO/IEC 23894:2023"
     },
     {
-      "slug": "iso-iec-42001-2023",
-      "label": "ISO/IEC 42001:2023"
+      "slug": "iso-iec-42001",
+      "label": "ISO IEC 42001"
     },
     {
       "slug": "mark-zuckerberg",
@@ -180,10 +181,6 @@
     {
       "slug": "oecd",
       "label": "OECD"
-    },
-    {
-      "slug": "oecd",
-      "label": "oecd"
     },
     {
       "slug": "personalisation",
@@ -206,18 +203,6 @@
       "label": "Artificial General Intelligence"
     },
     {
-      "slug": "artificial-intelligence",
-      "label": "artificial intelligence"
-    },
-    {
-      "slug": "artificial-intelligence",
-      "label": "Artificial Intelligence"
-    },
-    {
-      "slug": "artificial-intelligence",
-      "label": "ArtificialIntelligenceDomain"
-    },
-    {
       "slug": "blockchain",
       "label": "Blockchain"
     },
@@ -234,16 +219,8 @@
       "label": "Computer Vision"
     },
     {
-      "slug": "computer-vision",
-      "label": "computer vision"
-    },
-    {
       "slug": "deep-learning",
       "label": "Deep Learning"
-    },
-    {
-      "slug": "deep-learning",
-      "label": "deep learning"
     },
     {
       "slug": "digital-twin",
@@ -280,10 +257,6 @@
     {
       "slug": "machine-learning",
       "label": "Machine Learning"
-    },
-    {
-      "slug": "machine-learning",
-      "label": "machine learning"
     },
     {
       "slug": "natural-language-processing",
@@ -364,10 +337,6 @@
       "label": "AI Ethics"
     },
     {
-      "slug": "ai-fairness",
-      "label": "AI Fairness"
-    },
-    {
       "slug": "ai-group-formation",
       "label": "AI Group Formation"
     },
@@ -444,12 +413,8 @@
       "label": "Agent Identity"
     },
     {
-      "slug": "agents",
-      "label": "Agents"
-    },
-    {
-      "slug": "ai-machine-learning",
-      "label": "Ai Machine Learning"
+      "slug": "agent",
+      "label": "Agent"
     },
     {
       "slug": "alan-turing-institute",
@@ -480,8 +445,8 @@
       "label": "Artificial Intelligence Research"
     },
     {
-      "slug": "artificial-superintelligence-theory",
-      "label": "Artificial Superintelligence Theory"
+      "slug": "artificial-life",
+      "label": "Artificial Life"
     },
     {
       "slug": "attack-vector",
@@ -542,6 +507,10 @@
     {
       "slug": "behavioral-modeling",
       "label": "Behavioral Modeling"
+    },
+    {
+      "slug": "benchmark-evaluation",
+      "label": "Benchmark Evaluation"
     },
     {
       "slug": "bias",
@@ -768,6 +737,10 @@
       "label": "ETL Pipeline"
     },
     {
+      "slug": "etsi-isg-ai",
+      "label": "ETSI ISG AI"
+    },
+    {
       "slug": "edge-ai-accelerator",
       "label": "Edge AI Accelerator"
     },
@@ -808,10 +781,6 @@
       "label": "Ethan Mollick"
     },
     {
-      "slug": "evaluation-benchmarks-and-leaderboards",
-      "label": "Evaluation benchmarks and leaderboards"
-    },
-    {
       "slug": "explainable-ai",
       "label": "Explainable AI"
     },
@@ -826,6 +795,10 @@
     {
       "slug": "exploration-exploitation-tradeoff",
       "label": "Exploration Exploitation Tradeoff"
+    },
+    {
+      "slug": "fairness",
+      "label": "Fairness"
     },
     {
       "slug": "feature-store",
@@ -888,12 +861,12 @@
       "label": "Human Robot Interaction"
     },
     {
-      "slug": "human-robot-interaction",
-      "label": "Human Robot Interaction"
-    },
-    {
       "slug": "human-in-the-loop-learning",
       "label": "Human-in-the-Loop Learning"
+    },
+    {
+      "slug": "ieee-cig",
+      "label": "IEEE CIG"
     },
     {
       "slug": "identification-system",
@@ -914,6 +887,10 @@
     {
       "slug": "intelligent-system",
       "label": "Intelligent System"
+    },
+    {
+      "slug": "interpretability",
+      "label": "Interpretability"
     },
     {
       "slug": "key-vector",
@@ -944,8 +921,16 @@
       "label": "Legal Research"
     },
     {
+      "slug": "liability",
+      "label": "Liability"
+    },
+    {
       "slug": "lightning-and-similar-l2",
       "label": "Lightning and Similar L2"
+    },
+    {
+      "slug": "linguistics",
+      "label": "Linguistics"
     },
     {
       "slug": "logic-programming",
@@ -964,10 +949,6 @@
       "label": "Machine Learning Model"
     },
     {
-      "slug": "machine-learning-models",
-      "label": "Machine Learning Models"
-    },
-    {
       "slug": "machine-learning-technique",
       "label": "Machine Learning Technique"
     },
@@ -978,6 +959,14 @@
     {
       "slug": "machine-translation",
       "label": "Machine Translation"
+    },
+    {
+      "slug": "mainframe-computing",
+      "label": "Mainframe Computing"
+    },
+    {
+      "slug": "mathematics",
+      "label": "Mathematics"
     },
     {
       "slug": "medical-ai",
@@ -1020,20 +1009,8 @@
       "label": "Model Extraction"
     },
     {
-      "slug": "model-interpretability",
-      "label": "Model Interpretability"
-    },
-    {
       "slug": "model-inversion",
       "label": "Model Inversion"
-    },
-    {
-      "slug": "model-parameters",
-      "label": "Model Parameters"
-    },
-    {
-      "slug": "model-parameters",
-      "label": "Model Parameters"
     },
     {
       "slug": "model-performance",
@@ -1046,10 +1023,6 @@
     {
       "slug": "model-property",
       "label": "Model Property"
-    },
-    {
-      "slug": "model-robustness",
-      "label": "Model Robustness"
     },
     {
       "slug": "model-weights",
@@ -1088,14 +1061,6 @@
       "label": "NLPTask"
     },
     {
-      "slug": "npu",
-      "label": "NPU"
-    },
-    {
-      "slug": "npu",
-      "label": "NPU"
-    },
-    {
       "slug": "named-entity",
       "label": "Named Entity"
     },
@@ -1114,6 +1079,10 @@
     {
       "slug": "neural-network-text-tokenisation",
       "label": "Neural Network Text Tokenisation"
+    },
+    {
+      "slug": "neural-processing-unit",
+      "label": "Neural Processing Unit"
     },
     {
       "slug": "neural-radiance-field",
@@ -1228,10 +1197,6 @@
       "label": "Recurrent Neural Network"
     },
     {
-      "slug": "recurrent-neural-network",
-      "label": "Recurrent Neural Network"
-    },
-    {
       "slug": "reinforcement-learning-from-human-feedback",
       "label": "Reinforcement Learning from Human Feedback"
     },
@@ -1268,6 +1233,10 @@
       "label": "Robotics"
     },
     {
+      "slug": "robustness",
+      "label": "Robustness"
+    },
+    {
       "slug": "rule-based-systems",
       "label": "Rule-Based Systems"
     },
@@ -1284,8 +1253,8 @@
       "label": "Safety Vulnerability"
     },
     {
-      "slug": "search-algorithms",
-      "label": "Search Algorithms"
+      "slug": "search-algorithm",
+      "label": "Search Algorithm"
     },
     {
       "slug": "self-improvement",
@@ -1294,6 +1263,10 @@
     {
       "slug": "semantic-segmentation",
       "label": "Semantic Segmentation"
+    },
+    {
+      "slug": "sequential-decision-making",
+      "label": "Sequential Decision Making"
     },
     {
       "slug": "social-contract",
@@ -1320,8 +1293,16 @@
       "label": "Style Transfer"
     },
     {
+      "slug": "superintelligence",
+      "label": "Superintelligence"
+    },
+    {
       "slug": "supervised-fine-tuning",
       "label": "Supervised Fine Tuning"
+    },
+    {
+      "slug": "supervisory-technology",
+      "label": "Supervisory Technology"
     },
     {
       "slug": "symbolic-ai",
@@ -1338,14 +1319,6 @@
     {
       "slug": "system",
       "label": "System"
-    },
-    {
-      "slug": "tpu",
-      "label": "TPU"
-    },
-    {
-      "slug": "tpu",
-      "label": "TPU"
     },
     {
       "slug": "task-adaptation",
@@ -1366,6 +1339,10 @@
     {
       "slug": "telecollaboration",
       "label": "Telecollaboration"
+    },
+    {
+      "slug": "tensor-processing-unit",
+      "label": "Tensor Processing Unit"
     },
     {
       "slug": "text-generation",
@@ -1408,16 +1385,8 @@
       "label": "Training Method"
     },
     {
-      "slug": "training-methods",
-      "label": "Training Methods"
-    },
-    {
       "slug": "transformer-architecture",
       "label": "Transformer Architecture"
-    },
-    {
-      "slug": "transformers",
-      "label": "Transformers"
     },
     {
       "slug": "university-college-london",
@@ -1436,8 +1405,8 @@
       "label": "Value"
     },
     {
-      "slug": "variational-autoencoders",
-      "label": "Variational Autoencoders"
+      "slug": "variational-autoencoder",
+      "label": "Variational Autoencoder"
     },
     {
       "slug": "weight-decay",
@@ -1452,5 +1421,137 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/74296.html"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1706.03762"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2001.08361"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://academic.oup.com/mind/article/LIX/236/433/986238"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "http://jmc.stanford.edu/articles/dartmouth/dartmouth.pdf"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.nobelprize.org/prizes/physics/2024/press-release/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.nobelprize.org/prizes/chemistry/2024/press-release/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2112.10752"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://hai.stanford.edu/ai-index/2026-ai-index-report"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2404.19756"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://hai.stanford.edu/news/inside-the-ai-index-12-takeaways-from-the-2026-report?locale=en"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://hai.stanford.edu/ai-index/2026-ai-index-report/economy"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2303.10130"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://cgaig.fudan.edu.cn/d9/c5/c54667a776645/page.htm"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://hai.stanford.edu/ai-index/2026-ai-index-report/research-and-development"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.iea.org/reports/energy-and-ai/energy-demand-from-ai"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.iea.org/reports/energy-and-ai/energy-supply-for-ai"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.aisi.gov.uk/frontier-ai-trends-report"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/publications/ai-security-institute-frontier-ai-trends-report-factsheet/ai-security-institute-frontier-ai-trends-report-factsheet"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/eu-ai-act-implementation-timeline"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://research.europarl.europa.eu/EPRS_ATA(2025)772906"
+    },
+    {
+      "id": "24",
+      "rel": "standard",
+      "resource": "https://doi.org/10.6028/NIST.AI.100-1"
+    },
+    {
+      "id": "25",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/81230.html"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://www.burges-salmon.com/articles/102oand/does-the-uk-need-an-ai-safety-bill/"
+    }
+  ]
 }

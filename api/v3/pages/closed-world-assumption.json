@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "The Closed World Assumption (CWA) is the presumption that any statement not known to be true is false, treating the knowledge base as a complete description of the world. It is foundational to database query semantics, logic programming, and negation as failure, where the absence of a fact licenses inferring its negation. CWA simplifies reasoning over finite, curated domains but breaks down where information is incomplete.",
+  "definition": "The Closed World Assumption (CWA) is a convention in knowledge representation and database theory under which any statement that cannot be shown to follow from a knowledge base is taken to be false. It lets a system treat its stored facts as a complete description of its domain, so that failing to find a fact licenses a negative conclusion. It underlies relational query answering, negation as failure in logic programming, and constraint validation in RDF.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:knowledge-representation",
@@ -748,10 +748,97 @@
       "label": "Artificial Intelligence"
     }
   ],
-  "backlinks": [],
+  "backlinks": [
+    {
+      "slug": "answer-set-programming",
+      "label": "Answer Set Programming"
+    }
+  ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://link.springer.com/chapter/10.1007/978-1-4684-3384-5_3"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.doc.ic.ac.uk/~klc/NegAsFailure.pdf"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/0743-1066(84)90023-2"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/116825.116838"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.postgresql.org/docs/current/functions-subquery.html"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/owl2-overview/"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/shacl/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2507.12286"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://proceedings.kr.org/2024/1/"
+    },
+    {
+      "id": "10",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/sparql11-query/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/0004-3702(80)90014-4"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/0004-3702(80)90011-9"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://potassco.org/clingo/"
+    },
+    {
+      "id": "14",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/shacl12-core/"
+    },
+    {
+      "id": "15",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/sparql12-query/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    }
+  ]
 }

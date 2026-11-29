@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Jailbreaking of large language models (LLMs) is the practice of crafting inputs\u2014prompts, instruction sequences, encoded payloads, or multi-turn conversational strategies\u2014that cause a model to produce outputs that circumvent its safety training, content policies, or alignment objectives.",
+  "definition": "Jailbreaking is the practice of crafting inputs, such as role-play prompts, optimised token suffixes, encoded or translated text, long in-context demonstrations or multi-turn conversations, that cause a safety-trained large language model to produce output that its developer's training and policies are meant to prevent. The term borrows from device jailbreaking but describes a statistical failure of learned refusal behaviour rather than a breach of a privilege boundary, and it is studied both as an attack and as a method of red teaming.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-technique",
@@ -30,8 +30,8 @@
       "label": "Adversarial Machine Learning"
     },
     {
-      "id": "urn:ngm:class:ai-risks",
-      "label": "AI Risks"
+      "id": "urn:ngm:class:ai-risk",
+      "label": "AI Risk"
     }
   ],
   "entityType": "Class",
@@ -106,10 +106,6 @@
       {
         "id": "urn:ngm:class:policy-circumvention",
         "label": "Policy Circumvention"
-      },
-      {
-        "id": "urn:ngm:class:adversarial-testing",
-        "label": "Adversarial Evaluation"
       }
     ],
     "dependsOn": [
@@ -122,8 +118,8 @@
         "label": "In-Context Learning"
       },
       {
-        "id": "urn:ngm:class:chain-of-thought-reasoning",
-        "label": "Chain-of-Thought Reasoning"
+        "id": "urn:ngm:class:chain-of-thought",
+        "label": "Chain of Thought"
       },
       {
         "id": "urn:ngm:class:reinforcement-learning-from-human-feedback",
@@ -192,6 +188,10 @@
       {
         "id": "urn:ngm:class:classifier-models",
         "label": "Classifier Models"
+      },
+      {
+        "id": "urn:ngm:class:multi-turn-dialogue",
+        "label": "Multi-Turn Dialogue"
       }
     ],
     "supports": [
@@ -212,8 +212,8 @@
         "label": "Content Moderation"
       },
       {
-        "id": "urn:ngm:class:red-teaming",
-        "label": "AI Red Teaming"
+        "id": "urn:ngm:class:regulatory-compliance",
+        "label": "Regulatory Compliance"
       }
     ],
     "standardizedBy": [
@@ -245,8 +245,8 @@
         "label": "Agentic Internet"
       },
       {
-        "id": "urn:ngm:class:agents",
-        "label": "Agents"
+        "id": "urn:ngm:class:agent",
+        "label": "Agent"
       },
       {
         "id": "urn:ngm:class:ai-companies",
@@ -282,19 +282,9 @@
       "slug": "ai-application"
     },
     {
-      "id": "urn:ngm:class:ai-governance-and-ethics",
-      "label": "AI Governance and Ethics",
-      "slug": "ai-governance-and-ethics"
-    },
-    {
       "id": "urn:ngm:class:ai-research-area",
       "label": "AI Research Area",
       "slug": "ai-research-area"
-    },
-    {
-      "id": "urn:ngm:class:ai-safety",
-      "label": "AI Safety",
-      "slug": "ai-safety"
     },
     {
       "id": "urn:ngm:class:ai-security",
@@ -312,14 +302,9 @@
       "slug": "artificial-intelligence"
     },
     {
-      "id": "urn:ngm:class:governance-object",
-      "label": "Governance Object",
-      "slug": "governance-object"
-    },
-    {
-      "id": "urn:ngm:class:harm-taxonomy",
-      "label": "Harm Taxonomy",
-      "slug": "harm-taxonomy"
+      "id": "urn:ngm:class:generative-ai-engineering",
+      "label": "Generative AI Engineering",
+      "slug": "generative-ai-engineering"
     },
     {
       "id": "urn:ngm:class:human-computer-interaction",
@@ -347,24 +332,19 @@
       "slug": "natural-language-processing"
     },
     {
-      "id": "urn:ngm:class:sociotechnical-risk",
-      "label": "Sociotechnical Risk",
-      "slug": "sociotechnical-risk"
+      "id": "urn:ngm:class:risk-management",
+      "label": "Risk Management",
+      "slug": "risk-management"
     },
     {
-      "id": "urn:ngm:class:systemic-risk",
-      "label": "Systemic Risk",
-      "slug": "systemic-risk"
+      "id": "urn:ngm:class:ai-governance-and-ethics",
+      "label": "AI Governance and Ethics",
+      "slug": "ai-governance-and-ethics"
     },
     {
-      "id": "urn:ngm:class:technology-risk",
-      "label": "Technology Risk",
-      "slug": "technology-risk"
-    },
-    {
-      "id": "urn:ngm:class:ai-risk",
-      "label": "AI Risk",
-      "slug": "ai-risk"
+      "id": "urn:ngm:class:ai-safety",
+      "label": "AI Safety",
+      "slug": "ai-safety"
     },
     {
       "id": "urn:ngm:class:artificial-intelligence-core",
@@ -390,11 +370,6 @@
       "id": "urn:ngm:class:machine-learning-discipline-technique",
       "label": "Machine Learning Technique",
       "slug": "machine-learning-discipline-technique"
-    },
-    {
-      "id": "urn:ngm:class:risk-management",
-      "label": "Risk Management",
-      "slug": "risk-management"
     },
     {
       "id": "urn:ngm:class:infra-security-and-identity",
@@ -449,8 +424,8 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:attention",
-        "label": "Attention"
+        "id": "urn:ngm:class:attention-mechanism",
+        "label": "Attention Mechanism"
       },
       {
         "id": "urn:ngm:class:instruction-following",
@@ -469,30 +444,30 @@
         "label": "RLHF"
       },
       {
+        "id": "urn:ngm:class:tokenization",
+        "label": "Tokenization"
+      },
+      {
         "id": "urn:ngm:class:machine-learning",
         "label": "Machine Learning"
       },
       {
         "id": "urn:ngm:class:threat-modelling",
         "label": "Threat Modelling"
-      },
-      {
-        "id": "urn:ngm:class:algorithmic-auditing",
-        "label": "Algorithmic Auditing"
       }
     ],
     "enables": [
+      {
+        "id": "urn:ngm:class:agent",
+        "label": "Agent"
+      },
       {
         "id": "urn:ngm:class:agentic-internet",
         "label": "Agentic Internet"
       },
       {
-        "id": "urn:ngm:class:agents",
-        "label": "Agents"
-      },
-      {
-        "id": "urn:ngm:class:chatbots",
-        "label": "Chatbots"
+        "id": "urn:ngm:class:chatbot",
+        "label": "Chatbot"
       },
       {
         "id": "urn:ngm:class:cli-multi-agent-systems",
@@ -507,12 +482,12 @@
         "label": "Reasoning"
       },
       {
-        "id": "urn:ngm:class:retrieval-augmented-generation",
-        "label": "Retrieval-Augmented Generation"
+        "id": "urn:ngm:class:reasoning-trace",
+        "label": "Reasoning Trace"
       },
       {
-        "id": "urn:ngm:class:structured-output",
-        "label": "Structured Output"
+        "id": "urn:ngm:class:retrieval-augmented-generation",
+        "label": "Retrieval-Augmented Generation"
       }
     ],
     "dependsOn": [
@@ -521,12 +496,16 @@
         "label": "Artificial General Intelligence"
       },
       {
-        "id": "urn:ngm:class:attention",
-        "label": "Attention"
+        "id": "urn:ngm:class:attention-mechanism",
+        "label": "Attention Mechanism"
       },
       {
         "id": "urn:ngm:class:context-window",
         "label": "Context Window"
+      },
+      {
+        "id": "urn:ngm:class:instruction-tuning",
+        "label": "Instruction Tuning"
       },
       {
         "id": "urn:ngm:class:large-language-model",
@@ -543,10 +522,6 @@
       {
         "id": "urn:ngm:class:cybersecurity",
         "label": "Cybersecurity"
-      },
-      {
-        "id": "urn:ngm:class:formal-verification",
-        "label": "Formal Verification"
       }
     ],
     "implements": [
@@ -571,16 +546,16 @@
         "label": "Instruction Following"
       },
       {
+        "id": "urn:ngm:class:prompt-caching",
+        "label": "Prompt Caching"
+      },
+      {
         "id": "urn:ngm:class:re-act",
         "label": "ReAct"
       },
       {
         "id": "urn:ngm:class:self-consistency",
         "label": "Self-Consistency"
-      },
-      {
-        "id": "urn:ngm:class:defence-in-depth",
-        "label": "Defence in Depth"
       }
     ],
     "contrastsWith": [
@@ -591,6 +566,10 @@
       {
         "id": "urn:ngm:class:model-optimisation-and-performance",
         "label": "Model Optimisation and Performance"
+      },
+      {
+        "id": "urn:ngm:class:prompt-tuning",
+        "label": "Prompt Tuning"
       },
       {
         "id": "urn:ngm:class:reinforcement-learning-from-human-feedback",
@@ -611,10 +590,6 @@
       {
         "id": "urn:ngm:class:ai-capabilities",
         "label": "AI Capabilities"
-      },
-      {
-        "id": "urn:ngm:class:ai-for-good",
-        "label": "AI for Good"
       }
     ],
     "bridgesTo": [
@@ -623,8 +598,16 @@
         "label": "Artificial Intelligence"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:cybersecurity",
+        "label": "Cybersecurity"
+      },
+      {
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
+      },
+      {
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:ai-governance",
@@ -635,16 +618,8 @@
         "label": "Ethics"
       },
       {
-        "id": "urn:ngm:class:autonomous-robot",
-        "label": "Autonomous Robot"
-      },
-      {
-        "id": "urn:ngm:class:security",
-        "label": "Cyber Security"
-      },
-      {
-        "id": "urn:ngm:class:smart-contract",
-        "label": "Smart Contract"
+        "id": "urn:ngm:class:human-oversight",
+        "label": "Human Oversight"
       },
       {
         "id": "urn:ngm:class:blockchain",
@@ -681,8 +656,8 @@
         "label": "Stable Diffusion"
       },
       {
-        "id": "urn:ngm:class:adversarial-attacks",
-        "label": "Adversarial Attacks"
+        "id": "urn:ngm:class:adversarial-attack",
+        "label": "Adversarial Attack"
       }
     ],
     "supports": [
@@ -699,6 +674,10 @@
         "label": "AI Alignment"
       },
       {
+        "id": "urn:ngm:class:benchmark-evaluation",
+        "label": "Benchmark Evaluation"
+      },
+      {
         "id": "urn:ngm:class:code-generation",
         "label": "Code Generation"
       },
@@ -707,16 +686,12 @@
         "label": "Cognitive AI"
       },
       {
-        "id": "urn:ngm:class:evaluation-benchmarks-and-leaderboards",
-        "label": "Evaluation benchmarks and leaderboards"
+        "id": "urn:ngm:class:multimodal-ai-architecture-reasoning",
+        "label": "Multimodal Reasoning"
       },
       {
         "id": "urn:ngm:class:retrieval-augmented-generation",
         "label": "Retrieval-Augmented Generation"
-      },
-      {
-        "id": "urn:ngm:class:ai-policy",
-        "label": "AI Policy"
       }
     ],
     "standardizedBy": [
@@ -729,12 +704,12 @@
         "label": "AI Technology Skills Curriculum"
       },
       {
-        "id": "urn:ngm:class:constitutional-ai-training-methodology-language-model-family",
-        "label": "Constitutional AI Language Model Family"
+        "id": "urn:ngm:class:benchmark-evaluation",
+        "label": "Benchmark Evaluation"
       },
       {
-        "id": "urn:ngm:class:evaluation-benchmarks-and-leaderboards",
-        "label": "Evaluation benchmarks and leaderboards"
+        "id": "urn:ngm:class:constitutional-ai-training-methodology-language-model-family",
+        "label": "Constitutional AI Language Model Family"
       },
       {
         "id": "urn:ngm:class:openai-research-organisation",
@@ -749,8 +724,8 @@
         "label": "Council of Europe AI Convention"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23894",
-        "label": "ISO-IEC 23894"
+        "id": "urn:ngm:class:gdpr",
+        "label": "GDPR"
       }
     ],
     "partOf": [
@@ -763,8 +738,8 @@
         "label": "AI Safety"
       },
       {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
+        "id": "urn:ngm:class:ai-safety-research",
+        "label": "AI Safety Research"
       },
       {
         "id": "urn:ngm:class:cybersecurity",
@@ -779,12 +754,12 @@
         "label": "Artificial Intelligence"
       },
       {
-        "id": "urn:ngm:class:ai-regulation",
-        "label": "General-Purpose AI Regulation"
+        "id": "urn:ngm:class:enterprise-risk-management",
+        "label": "Enterprise Risk Management"
       },
       {
-        "id": "urn:ngm:class:risk-management",
-        "label": "Risk Management"
+        "id": "urn:ngm:class:ai-governance",
+        "label": "AI Governance"
       }
     ],
     "relatedTo": [
@@ -793,20 +768,20 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
+      },
+      {
+        "id": "urn:ngm:class:agentic-ai",
+        "label": "Agentic AI"
       },
       {
         "id": "urn:ngm:class:ai-adoption",
         "label": "AI Adoption"
       },
       {
-        "id": "urn:ngm:class:ai-risks",
-        "label": "AI Risks"
+        "id": "urn:ngm:class:ai-risk",
+        "label": "AI Risk"
       },
       {
         "id": "urn:ngm:class:ai-scrapers",
@@ -864,8 +839,8 @@
       "label": "Best-of-N Jailbreaking"
     },
     {
-      "slug": "chain-of-thought-reasoning",
-      "label": "Chain-of-Thought Reasoning"
+      "slug": "chain-of-thought",
+      "label": "Chain of Thought"
     },
     {
       "slug": "classifier-models",
@@ -960,7 +935,7 @@
       "label": "Agentic Internet"
     },
     {
-      "slug": "agents",
+      "slug": "agent",
       "label": "Agents"
     },
     {
@@ -982,10 +957,6 @@
     {
       "slug": "ai-risks",
       "label": "AI Risks"
-    },
-    {
-      "slug": "ai-safety",
-      "label": "AI Safety"
     },
     {
       "slug": "anthropic-claude",
@@ -1040,10 +1011,6 @@
       "label": "Red Teaming"
     },
     {
-      "slug": "reinforcement-learning-from-human-feedback",
-      "label": "Reinforcement Learning from Human Feedback"
-    },
-    {
       "slug": "responsible-ai",
       "label": "Responsible AI"
     },
@@ -1062,5 +1029,152 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2307.02483"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://owasp.github.io/www-project-top-10-for-large-language-model-applications/2_0_vulns/LLM01_PromptInjection.html"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2211.09527"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2308.03825"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2302.12173"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2307.15043"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2310.08419"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2404.01833"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.anthropic.com/research/many-shot-jailbreaking"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.microsoft.com/en-us/security/blog/2024/06/26/mitigating-skeleton-key-a-new-type-of-generative-ai-jailbreak-technique/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2412.03556"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2402.11753"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2310.02446"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2310.06474"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2310.03693"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2406.11717"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2212.08073"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2308.14132"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2309.00614"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2312.06674"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2501.18837"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2601.04603"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://www.aisi.gov.uk/research/boundary-point-jailbreaking-of-black-box-llms"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://www.aisi.gov.uk/frontier-ai-trends-report"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2402.04249"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2311.17035"
+    },
+    {
+      "id": "27",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/guidelines-obligations-general-purpose-ai-providers"
+    },
+    {
+      "id": "28",
+      "rel": "standard",
+      "resource": "https://csrc.nist.gov/pubs/ai/100/2/e2025/final"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://atlas.mitre.org/"
+    }
+  ]
 }

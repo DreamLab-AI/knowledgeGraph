@@ -9,21 +9,21 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Function Calling (also termed tool use or tool invocation) is the capability of large language models to emit structured requests selecting and parameterising external functions described to them via JSON-Schema tool definitions, with the application layer executing the selected tools and returni...",
+  "definition": "Function calling (also called tool calling) is a capability of large language models in which the model, given a set of functions described by JSON Schema, emits a structured request naming a function and its arguments. The model does not run the function itself: the application executes it and returns the result, so the model can continue or give a final answer.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-technique",
       "label": "AI Technique"
     },
     {
-      "id": "urn:ngm:class:ai-agent-system",
-      "label": "AI Agent System"
+      "id": "urn:ngm:class:ai-agent",
+      "label": "AI Agent"
     },
     {
       "id": "urn:ngm:class:tool-use",
@@ -54,14 +54,6 @@
       {
         "id": "urn:ngm:class:tool-schema",
         "label": "Tool Schema"
-      },
-      {
-        "id": "urn:ngm:class:tool-use",
-        "label": "Tool Use Block"
-      },
-      {
-        "id": "urn:ngm:class:tool-definition",
-        "label": "Tool Choice Parameter"
       },
       {
         "id": "urn:ngm:class:tool-use",
@@ -102,16 +94,8 @@
         "label": "Large Language Model"
       },
       {
-        "id": "urn:ngm:class:large-language-model",
-        "label": "Large Language Model"
-      },
-      {
         "id": "urn:ngm:class:conversation-context",
         "label": "Conversation Context"
-      },
-      {
-        "id": "urn:ngm:class:metaverse-application-platform",
-        "label": "Application Runtime"
       },
       {
         "id": "urn:ngm:class:tool-implementation",
@@ -150,18 +134,6 @@
       {
         "id": "urn:ngm:class:tool-augmented-reasoning",
         "label": "Tool-Augmented Reasoning"
-      },
-      {
-        "id": "urn:ngm:class:code-execution",
-        "label": "Code Execution by LLMs"
-      },
-      {
-        "id": "urn:ngm:class:browser-automation",
-        "label": "Browser Automation by LLMs"
-      },
-      {
-        "id": "urn:ngm:class:computer-use-and-browser-agents",
-        "label": "Computer Use Agents"
       }
     ],
     "dependsOn": [
@@ -204,16 +176,8 @@
         "label": "Structured Outputs Strict Mode"
       },
       {
-        "id": "urn:ngm:class:toolformer-paradigm",
-        "label": "Toolformer Paradigm"
-      },
-      {
         "id": "urn:ngm:class:parallel-tool-calls",
         "label": "Parallel Tool Calls"
-      },
-      {
-        "id": "urn:ngm:class:structured-output",
-        "label": "Structured Outputs Strict Mode"
       },
       {
         "id": "urn:ngm:class:streaming-tool-calls",
@@ -245,8 +209,8 @@
     "bridgesTo": [],
     "uses": [
       {
-        "id": "urn:ngm:class:json-data-interchange-format-rpc-2-0",
-        "label": "JSON-RPC 2.0"
+        "id": "urn:ngm:class:json-data-interchange-format-rpc",
+        "label": "JSON-RPC"
       },
       {
         "id": "urn:ngm:class:json-data-interchange-format-schema",
@@ -293,22 +257,6 @@
       {
         "id": "urn:ngm:class:workflow-orchestration",
         "label": "Workflow Orchestration"
-      },
-      {
-        "id": "urn:ngm:class:code-generation",
-        "label": "Code Generation Agents"
-      },
-      {
-        "id": "urn:ngm:class:data-analysis",
-        "label": "Data Analysis Agents"
-      },
-      {
-        "id": "urn:ngm:class:personal-assistance",
-        "label": "Personal AI Assistants"
-      },
-      {
-        "id": "urn:ngm:class:scientific-discovery",
-        "label": "Scientific Discovery Agents"
       }
     ],
     "standardizedBy": [
@@ -317,7 +265,7 @@
         "label": "Anthropic Tool Use API"
       },
       {
-        "id": "urn:ngm:class:google-ai-technology-corporation-gemini",
+        "id": "urn:ngm:class:gemini-multimodal-language-model",
         "label": "Google Gemini Function Declarations"
       },
       {
@@ -335,26 +283,6 @@
       {
         "id": "urn:ngm:class:model-context-protocol",
         "label": "Model Context Protocol"
-      },
-      {
-        "id": "urn:ngm:class:function-calling",
-        "label": "OpenAI Function Calling API"
-      },
-      {
-        "id": "urn:ngm:class:tool-use",
-        "label": "Anthropic Tool Use API"
-      },
-      {
-        "id": "urn:ngm:class:google-ai-technology-corporation-gemini",
-        "label": "Google Gemini Function Declarations"
-      },
-      {
-        "id": "urn:ngm:class:openapi",
-        "label": "OpenAPI 3.1"
-      },
-      {
-        "id": "urn:ngm:class:json-data-interchange-format-schema",
-        "label": "JSON Schema Draft 2020-12"
       }
     ],
     "partOf": [],
@@ -364,8 +292,8 @@
         "label": "Agent-to-Agent Protocol"
       },
       {
-        "id": "urn:ngm:class:chain-of-thought-prompting",
-        "label": "Chain-of-Thought Prompting"
+        "id": "urn:ngm:class:chain-of-thought",
+        "label": "Chain of Thought"
       },
       {
         "id": "urn:ngm:class:code-execution",
@@ -388,8 +316,8 @@
         "label": "Model Context Protocol"
       },
       {
-        "id": "urn:ngm:class:code-execution",
-        "label": "Code Interpreter"
+        "id": "urn:ngm:class:prompt-injection",
+        "label": "Prompt Injection"
       }
     ]
   },
@@ -410,9 +338,39 @@
       "slug": "artificial-intelligence"
     },
     {
-      "id": "urn:ngm:class:artificial-intelligence-core",
-      "label": "Artificial Intelligence Core",
-      "slug": "artificial-intelligence-core"
+      "id": "urn:ngm:class:autonomous-agent",
+      "label": "Autonomous Agent",
+      "slug": "autonomous-agent"
+    },
+    {
+      "id": "urn:ngm:class:goal-directed-system",
+      "label": "Goal-Directed System",
+      "slug": "goal-directed-system"
+    },
+    {
+      "id": "urn:ngm:class:agent",
+      "label": "Agent",
+      "slug": "agent"
+    },
+    {
+      "id": "urn:ngm:class:sc-platform-and-environment",
+      "label": "Platform and Environment",
+      "slug": "sc-platform-and-environment"
+    },
+    {
+      "id": "urn:ngm:class:agent-entity",
+      "label": "Agent Entity",
+      "slug": "agent-entity"
+    },
+    {
+      "id": "urn:ngm:class:spatial-computing",
+      "label": "Spatial Computing",
+      "slug": "spatial-computing"
+    },
+    {
+      "id": "urn:ngm:class:human-computer-interaction",
+      "label": "Human Computer Interaction",
+      "slug": "human-computer-interaction"
     }
   ],
   "inheritedRelations": {
@@ -464,30 +422,38 @@
         "label": "Authentication System"
       },
       {
+        "id": "urn:ngm:class:context-window",
+        "label": "Context Window"
+      },
+      {
         "id": "urn:ngm:class:environment-model",
         "label": "Environment Model"
       },
       {
-        "id": "urn:ngm:class:resource-budget",
-        "label": "Resource Budget"
+        "id": "urn:ngm:class:foundation-model",
+        "label": "Foundation Model"
       },
       {
-        "id": "urn:ngm:class:reward-function",
-        "label": "Reward Function"
+        "id": "urn:ngm:class:goal-specification",
+        "label": "Goal Specification"
       },
       {
-        "id": "urn:ngm:class:sensor-input",
-        "label": "Sensor Input"
-      },
-      {
-        "id": "urn:ngm:class:orchestration-layer",
-        "label": "Orchestration Layer"
+        "id": "urn:ngm:class:memory",
+        "label": "Memory"
       }
     ],
     "enables": [
       {
         "id": "urn:ngm:class:adaptive-behaviour",
         "label": "Adaptive Behavior"
+      },
+      {
+        "id": "urn:ngm:class:automated-planning",
+        "label": "Automated Planning"
+      },
+      {
+        "id": "urn:ngm:class:autonomous-decision-making",
+        "label": "Autonomous Decision Making"
       },
       {
         "id": "urn:ngm:class:autonomous-operation",
@@ -502,54 +468,46 @@
         "label": "Database Interaction"
       },
       {
+        "id": "urn:ngm:class:emergent-behavior",
+        "label": "Emergent Behaviour"
+      },
+      {
         "id": "urn:ngm:class:file-system",
         "label": "File System Access"
-      },
-      {
-        "id": "urn:ngm:class:goal-achievement",
-        "label": "Goal Achievement"
-      },
-      {
-        "id": "urn:ngm:class:multi-agent-coordination",
-        "label": "Multi-Agent Coordination"
-      },
-      {
-        "id": "urn:ngm:class:autonomous-agent",
-        "label": "Autonomous Agent"
       }
     ],
     "dependsOn": [
+      {
+        "id": "urn:ngm:class:agent-frameworks",
+        "label": "Agent Frameworks"
+      },
+      {
+        "id": "urn:ngm:class:api",
+        "label": "API Interface"
+      },
+      {
+        "id": "urn:ngm:class:cognitive-architecture",
+        "label": "Cognitive Architecture"
+      },
+      {
+        "id": "urn:ngm:class:foundation-model",
+        "label": "Foundation Model"
+      },
+      {
+        "id": "urn:ngm:class:task-planning",
+        "label": "Task Planning"
+      },
+      {
+        "id": "urn:ngm:class:vector-database",
+        "label": "Vector Database"
+      },
       {
         "id": "urn:ngm:class:inference-time-computation",
         "label": "Inference-Time Computation"
       },
       {
-        "id": "urn:ngm:class:active-learning",
-        "label": "Active Learning"
-      },
-      {
-        "id": "urn:ngm:class:gpu-compute",
-        "label": "GPU Compute"
-      },
-      {
-        "id": "urn:ngm:class:neural-network",
-        "label": "Neural Network"
-      },
-      {
-        "id": "urn:ngm:class:probability-theory",
-        "label": "Probability Theory"
-      },
-      {
-        "id": "urn:ngm:class:supervised-learning",
-        "label": "Supervised Learning"
-      },
-      {
-        "id": "urn:ngm:class:transfer-learning",
-        "label": "Transfer Learning"
-      },
-      {
-        "id": "urn:ngm:class:unsupervised-learning",
-        "label": "Unsupervised Learning"
+        "id": "urn:ngm:class:ai-framework",
+        "label": "AI Framework"
       }
     ],
     "implements": [
@@ -560,6 +518,10 @@
       {
         "id": "urn:ngm:class:autonomous-behavior",
         "label": "Autonomous Behavior"
+      },
+      {
+        "id": "urn:ngm:class:belief-desire-intention",
+        "label": "Belief-Desire-Intention"
       },
       {
         "id": "urn:ngm:class:decision-making",
@@ -574,19 +536,31 @@
         "label": "Meta-Learning"
       },
       {
+        "id": "urn:ngm:class:plan-and-execute",
+        "label": "Plan and Execute"
+      },
+      {
         "id": "urn:ngm:class:planning-algorithm",
         "label": "Planning Algorithm"
-      },
-      {
-        "id": "urn:ngm:class:reinforcement-learning",
-        "label": "Reinforcement Learning"
-      },
-      {
-        "id": "urn:ngm:class:transfer-learning",
-        "label": "Transfer Learning"
       }
     ],
     "contrastsWith": [
+      {
+        "id": "urn:ngm:class:chatbot",
+        "label": "Chatbot"
+      },
+      {
+        "id": "urn:ngm:class:conversational-ai",
+        "label": "Conversational AI"
+      },
+      {
+        "id": "urn:ngm:class:rule-based-systems",
+        "label": "Rule-Based System"
+      },
+      {
+        "id": "urn:ngm:class:single-agent-system",
+        "label": "Single-Agent System"
+      },
       {
         "id": "urn:ngm:class:fine-tuning",
         "label": "Fine-Tuning"
@@ -596,15 +570,19 @@
         "label": "Retrieval-Augmented Generation"
       },
       {
-        "id": "urn:ngm:class:expert-systems",
-        "label": "Expert System"
+        "id": "urn:ngm:class:digital-assistant-siri-alexa",
+        "label": "Digital Assistant (Siri/Alexa)"
       },
       {
-        "id": "urn:ngm:class:symbolic-ai",
-        "label": "Symbolic AI"
+        "id": "urn:ngm:class:static-inference-pipeline",
+        "label": "Static Inference Pipeline"
       }
     ],
     "bridgesTo": [
+      {
+        "id": "urn:ngm:class:agentic-internet",
+        "label": "Agentic Internet"
+      },
       {
         "id": "urn:ngm:class:algorithmic-trading",
         "label": "Algorithmic Trading"
@@ -630,49 +608,61 @@
         "label": "Blockchain"
       },
       {
-        "id": "urn:ngm:class:cryptocurrency",
-        "label": "Cryptocurrency"
-      },
-      {
-        "id": "urn:ngm:class:decentralized-finance-de-fi",
-        "label": "Decentralized Finance (DeFi)"
+        "id": "urn:ngm:class:computer-use",
+        "label": "Computer Use"
       }
     ],
     "uses": [
       {
+        "id": "urn:ngm:class:agent-communication-protocol",
+        "label": "Agent Communication Protocol"
+      },
+      {
+        "id": "urn:ngm:class:chain-of-thought",
+        "label": "Chain of Thought"
+      },
+      {
+        "id": "urn:ngm:class:orchestration",
+        "label": "Orchestration"
+      },
+      {
+        "id": "urn:ngm:class:prompt-engineering",
+        "label": "Prompt Engineering"
+      },
+      {
+        "id": "urn:ngm:class:retrieval-augmented-generation",
+        "label": "Retrieval-Augmented Generation"
+      },
+      {
+        "id": "urn:ngm:class:sandboxing",
+        "label": "Sandboxing"
+      },
+      {
+        "id": "urn:ngm:class:vector-database",
+        "label": "Vector Database"
+      },
+      {
         "id": "urn:ngm:class:context-window",
         "label": "Context Window"
-      },
-      {
-        "id": "urn:ngm:class:large-language-model",
-        "label": "Large Language Model"
-      },
-      {
-        "id": "urn:ngm:class:structured-output",
-        "label": "Structured Output"
-      },
-      {
-        "id": "urn:ngm:class:deep-learning",
-        "label": "Deep Learning"
-      },
-      {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
-      },
-      {
-        "id": "urn:ngm:class:cognitive-science",
-        "label": "Cognitive Science"
-      },
-      {
-        "id": "urn:ngm:class:hypothesis-testing",
-        "label": "Hypothesis Testing"
-      },
-      {
-        "id": "urn:ngm:class:information-theory",
-        "label": "Information Theory"
       }
     ],
     "supports": [
+      {
+        "id": "urn:ngm:class:ai-alignment",
+        "label": "AI Alignment"
+      },
+      {
+        "id": "urn:ngm:class:ai-safety",
+        "label": "AI Safety"
+      },
+      {
+        "id": "urn:ngm:class:explainability",
+        "label": "Explainability"
+      },
+      {
+        "id": "urn:ngm:class:human-in-the-loop",
+        "label": "Human-in-the-Loop"
+      },
       {
         "id": "urn:ngm:class:access-control",
         "label": "Access Control"
@@ -682,34 +672,64 @@
         "label": "Audit Logging"
       },
       {
-        "id": "urn:ngm:class:human-in-the-loop",
-        "label": "Human in the Loop"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
-        "id": "urn:ngm:class:ai-ethics",
-        "label": "AI Ethics"
-      },
-      {
-        "id": "urn:ngm:class:ai-policy",
-        "label": "AI Policy"
-      },
-      {
-        "id": "urn:ngm:class:ai-research",
-        "label": "AI Research"
-      },
-      {
-        "id": "urn:ngm:class:ai-safety-research",
-        "label": "AI Safety Research"
-      },
-      {
-        "id": "urn:ngm:class:alignment-research",
-        "label": "Alignment Research"
+        "id": "urn:ngm:class:customer-service-automation",
+        "label": "Customer Service Automation"
       }
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:alan-turing-institute",
-        "label": "Alan Turing Institute"
+        "id": "urn:ngm:class:agent-communication-protocol",
+        "label": "Agent Communication Protocol"
+      },
+      {
+        "id": "urn:ngm:class:agent-to-agent-protocol",
+        "label": "Agent-to-Agent Protocol"
+      },
+      {
+        "id": "urn:ngm:class:eu-ai-act",
+        "label": "EU AI Act"
+      },
+      {
+        "id": "urn:ngm:class:agent2-agent-protocol",
+        "label": "Agent2Agent Protocol"
+      },
+      {
+        "id": "urn:ngm:class:fipa-acl-2002",
+        "label": "FIPA-ACL (2002)"
+      },
+      {
+        "id": "urn:ngm:class:owasp-llm-top-10-2025",
+        "label": "OWASP LLM Top 10 2025"
+      },
+      {
+        "id": "urn:ngm:class:open-xr",
+        "label": "OpenXR"
+      },
+      {
+        "id": "urn:ngm:class:web-xr",
+        "label": "WebXR"
+      }
+    ],
+    "partOf": [
+      {
+        "id": "urn:ngm:class:ai-system",
+        "label": "AI System"
+      },
+      {
+        "id": "urn:ngm:class:autonomous-system",
+        "label": "Autonomous System"
+      },
+      {
+        "id": "urn:ngm:class:intelligent-environment",
+        "label": "Intelligent Environment"
+      },
+      {
+        "id": "urn:ngm:class:multi-agent-system",
+        "label": "Multi-Agent System"
       }
     ],
     "relatedTo": [
@@ -718,32 +738,32 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
       },
       {
-        "id": "urn:ngm:class:chain-of-thought",
-        "label": "Chain of Thought"
+        "id": "urn:ngm:class:agentic-ai",
+        "label": "Agentic AI"
       },
       {
-        "id": "urn:ngm:class:multi-agent-system",
-        "label": "Multi-Agent System"
+        "id": "urn:ngm:class:ai-safety",
+        "label": "AI Safety"
       },
       {
-        "id": "urn:ngm:class:planning",
-        "label": "Planning"
+        "id": "urn:ngm:class:artificial-intelligence-core",
+        "label": "Artificial Intelligence Core"
       },
       {
-        "id": "urn:ngm:class:react-prompting",
-        "label": "ReAct Prompting"
+        "id": "urn:ngm:class:coordination-protocol",
+        "label": "Coordination Protocol"
       },
       {
-        "id": "urn:ngm:class:ai-infrastructure",
-        "label": "AI Infrastructure"
+        "id": "urn:ngm:class:deep-reinforcement-learning",
+        "label": "Deep Reinforcement Learning"
+      },
+      {
+        "id": "urn:ngm:class:digital-twin",
+        "label": "Digital Twin"
       }
     ]
   },
@@ -797,8 +817,8 @@
       "label": "Browser Automation by LLMs"
     },
     {
-      "slug": "chain-of-thought-prompting",
-      "label": "Chain-of-Thought Prompting"
+      "slug": "chain-of-thought",
+      "label": "Chain of Thought"
     },
     {
       "slug": "code-execution-by-llms",
@@ -881,8 +901,8 @@
       "label": "instructor Library Liu 2023"
     },
     {
-      "slug": "json-rpc-2-0",
-      "label": "JSON-RPC 2.0"
+      "slug": "json-data-interchange-format-rpc",
+      "label": "JSON-RPC"
     },
     {
       "slug": "json-schema",
@@ -939,10 +959,6 @@
     {
       "slug": "open-ai-august-2024-structured-outputs-strict-mode",
       "label": "OpenAI August 2024 Structured Outputs Strict Mode"
-    },
-    {
-      "slug": "open-ai-function-calling-api",
-      "label": "OpenAI Function Calling API"
     },
     {
       "slug": "open-api-3-1",
@@ -1151,16 +1167,8 @@
   ],
   "backlinks": [
     {
-      "slug": "a2-a-protocol",
-      "label": "A2A Protocol"
-    },
-    {
       "slug": "ai-agent",
       "label": "AI Agent"
-    },
-    {
-      "slug": "ai-agents",
-      "label": "ai agents"
     },
     {
       "slug": "ai-search",
@@ -1195,6 +1203,14 @@
       "label": "Agent Runtime"
     },
     {
+      "slug": "agent",
+      "label": "Agent"
+    },
+    {
+      "slug": "agent2-agent-protocol",
+      "label": "Agent2Agent Protocol"
+    },
+    {
       "slug": "agentic-ai",
       "label": "agentic ai"
     },
@@ -1209,10 +1225,6 @@
     {
       "slug": "agentic-workflow",
       "label": "Agentic Workflow"
-    },
-    {
-      "slug": "agents",
-      "label": "Agents"
     },
     {
       "slug": "auto-gen",
@@ -1251,6 +1263,10 @@
       "label": "CrewAI"
     },
     {
+      "slug": "form-based-interface",
+      "label": "Form-Based Interface"
+    },
+    {
       "slug": "gpts-and-custom-assistants",
       "label": "GPTs and Custom Assistants"
     },
@@ -1271,8 +1287,12 @@
       "label": "Internal AI Harness"
     },
     {
-      "slug": "llm-application-frameworks",
-      "label": "LLM Application Frameworks"
+      "slug": "knowledge-grounding",
+      "label": "Knowledge Grounding"
+    },
+    {
+      "slug": "llm-application-framework",
+      "label": "LLM Application Framework"
     },
     {
       "slug": "local-llm-runtime-platform",
@@ -1307,8 +1327,16 @@
       "label": "Proprietary AI Video"
     },
     {
-      "slug": "retrieval-augmented-generation-rag",
-      "label": "Retrieval Augmented Generation - RAG"
+      "slug": "response-generation",
+      "label": "Response Generation"
+    },
+    {
+      "slug": "retrieval-augmented-generation",
+      "label": "retrieval-augmented generation"
+    },
+    {
+      "slug": "static-inference-pipeline",
+      "label": "Static Inference Pipeline"
     },
     {
       "slug": "terminal-coding-agents",
@@ -1323,5 +1351,147 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "openai-function-calling-guide",
+      "rel": "reference",
+      "resource": "https://developers.openai.com/api/docs/guides/function-calling"
+    },
+    {
+      "id": "openai-cookbook-function-calls",
+      "rel": "reference",
+      "resource": "https://developers.openai.com/cookbook/examples/how_to_call_functions_with_chat_models"
+    },
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://openai.com/index/function-calling-and-other-api-updates/"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://ai.google.dev/gemini-api/docs/function-calling"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://json-schema.org/draft/2020-12"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://openai.com/index/new-models-and-developer-products-announced-at-devday/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://openai.com/index/introducing-structured-outputs-in-the-api"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://developers.openai.com/api/docs/guides/structured-outputs"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.sanity.io/glossary/agent2agent-protocol"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2210.03629"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2302.04761"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2305.15334"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2307.16789"
+    },
+    {
+      "id": "13",
+      "rel": "standard",
+      "resource": "https://modelcontextprotocol.io/specification/2025-11-25"
+    },
+    {
+      "id": "14",
+      "rel": "standard",
+      "resource": "https://modelcontextprotocol.io/specification/2025-11-25/basic/transports"
+    },
+    {
+      "id": "15",
+      "rel": "standard",
+      "resource": "https://www.jsonrpc.org/specification"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "http://blog.modelcontextprotocol.io/posts/2025-11-25-first-mcp-anniversary/"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://aaif.io/blog/a2a-joins-aaif"
+    },
+    {
+      "id": "18",
+      "rel": "standard",
+      "resource": "https://a2a-protocol.org/v1.0.0/"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.anthropic.com/engineering/advanced-tool-use"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/tool-search-tool"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/programmatic-tool-calling"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://gorilla.cs.berkeley.edu/leaderboard.html"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://www.honeyhive.ai/learn/bfcl"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2302.12173"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://genai.owasp.org/llmrisk/llm01-prompt-injection/"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://genai.owasp.org/llmrisk/llm062025-excessive-agency/"
+    }
+  ]
 }

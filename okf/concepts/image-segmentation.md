@@ -4,7 +4,7 @@ type: Class
 title: Image Segmentation
 resource: urn:ngm:class:image-segmentation
 domain: artificial-intelligence
-description: Image Segmentation is a foundational computer vision task that partitions a digital image into multiple discrete, semantically meaningful regions or segments, assigning each pixel (or group of pixels) a label that represents its category, instance identity, or both, enabling downstream systems to...
+description: Image Segmentation is the computer vision task of dividing a digital image into regions by assigning every pixel to a semantic class, an object instance, or both, producing masks that follow object boundaries rather than the bounding boxes of object detection. Its main variants are semantic, instance, panoptic and promptable segmentation, and it is applied in autonomous driving, medical imaging, r
 maturity: established
 quality: 0.52
 is-a:
@@ -21,8 +21,6 @@ hasPart:
   - urn:ngm:class:attention-mechanism
   - urn:ngm:class:encoder-decoder
   - urn:ngm:class:skip-connections
-  - urn:ngm:class:convolution
-  - urn:ngm:class:task-specific-head
   - urn:ngm:class:pixel-classifier
 requires:
   - urn:ngm:class:convolutional-neural-network
@@ -31,8 +29,6 @@ requires:
   - urn:ngm:class:annotated-dataset
   - urn:ngm:class:loss-function
   - urn:ngm:class:convolutional-neural-network
-  - urn:ngm:class:annotated-dataset
-  - urn:ngm:class:loss-functions
   - urn:ngm:class:evaluation-metric
 enables:
   - urn:ngm:class:autonomous-vehicle
@@ -42,12 +38,14 @@ enables:
   - urn:ngm:class:robotics
   - urn:ngm:class:autonomous-vehicle
   - urn:ngm:class:satellite-imagery-analysis
+  - urn:ngm:class:medical-imaging-ai
 dependsOn:
-  - urn:ngm:class:transformers
-  - urn:ngm:class:vision-transformers
+  - urn:ngm:class:transformer-architecture
+  - urn:ngm:class:vision-transformer
   - urn:ngm:class:convolutional-neural-network
   - urn:ngm:class:object-detection
   - urn:ngm:class:transfer-learning
+  - urn:ngm:class:data-augmentation
 implements:
   - urn:ngm:class:instance-segmentation
   - urn:ngm:class:panoptic-segmentation
@@ -67,7 +65,6 @@ uses:
   - urn:ngm:class:panoptic-segmentation
   - urn:ngm:class:mean-intersection-over-union
   - urn:ngm:class:dice-coefficient
-  - urn:ngm:class:panoptic-segmentation
 supports:
   - urn:ngm:class:autonomous-driving
   - urn:ngm:class:remote-sensing
@@ -86,10 +83,9 @@ relatedTo:
   - urn:ngm:class:optical-flow
   - urn:ngm:class:3-d-reconstruction
   - urn:ngm:class:foundation-model
-  - urn:ngm:class:multi-modal-learning
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Image Segmentation
 
-Image Segmentation is a foundational computer vision task that partitions a digital image into multiple discrete, semantically meaningful regions or segments, assigning each pixel (or group of pixels) a label that represents its category, instance identity, or both, enabling downstream systems to...
+Image Segmentation is the computer vision task of dividing a digital image into regions by assigning every pixel to a semantic class, an object instance, or both, producing masks that follow object boundaries rather than the bounding boxes of object detection. Its main variants are semantic, instance, panoptic and promptable segmentation, and it is applied in autonomous driving, medical imaging, remote sensing and augmented reality.

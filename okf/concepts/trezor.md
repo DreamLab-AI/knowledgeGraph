@@ -4,7 +4,7 @@ type: Class
 title: Trezor
 resource: urn:ngm:class:trezor
 domain: blockchain
-description: Trezor is a line of hardware wallets developed by SatoshiLabs that store cryptocurrency private keys in a tamper-resistant, air-gapped physical device, preventing key exposure to internet-connected hosts. Transactions are signed entirely within the secure element of the device, meaning the private key never leaves the hardware even during active use. Trezor devices implement BIP32 hierarchical det
+description: "Trezor is a family of hardware wallets made by the Czech company SatoshiLabs, first shipped in 2014 and widely described as the first commercial cryptocurrency hardware wallet. A Trezor generates and holds the private keys for a user's coins on a dedicated device and signs transactions internally, so that signing keys never reach a connected computer. Its firmware is published as open source, and "
 maturity: mature
 quality: 0.75
 is-a:
@@ -17,7 +17,6 @@ requires:
   - urn:ngm:class:private-key
   - urn:ngm:class:bip39
   - urn:ngm:class:usb-interface
-  - urn:ngm:class:bip39
 enables:
   - urn:ngm:class:self-custody
   - urn:ngm:class:transaction-signing
@@ -26,7 +25,6 @@ enables:
 dependsOn:
   - urn:ngm:class:key-derivation-function
   - urn:ngm:class:elliptic-curve-cryptography
-  - urn:ngm:class:key-derivation-function
 implements:
   - urn:ngm:class:bip44
   - urn:ngm:class:open-source-firmware
@@ -50,12 +48,11 @@ partOf:
   - urn:ngm:class:self-custody
 relatedTo:
   - urn:ngm:class:key-management
-  - urn:ngm:class:cryptographic-signing
+  - urn:ngm:class:cryptographic-signature
   - urn:ngm:class:wallet-connect
-  - urn:ngm:class:walletconnect
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T01:00:00Z"}
 ---
 
 # Trezor
 
-Trezor is a line of hardware wallets developed by SatoshiLabs that store cryptocurrency private keys in a tamper-resistant, air-gapped physical device, preventing key exposure to internet-connected hosts. Transactions are signed entirely within the secure element of the device, meaning the private key never leaves the hardware even during active use. Trezor devices implement BIP32 hierarchical deterministic (HD) wallet derivation, BIP39 mnemonic seed phrases, and BIP44 multi-account structures, making them a foundational reference implementation for open-source hardware wallet design. As a mature consumer product launched in 2014, Trezor represents the established category of cold-storage self-custody devices that underpin non-custodial asset management in decentralised finance.
+Trezor is a family of hardware wallets made by the Czech company SatoshiLabs, first shipped in 2014 and widely described as the first commercial cryptocurrency hardware wallet. A Trezor generates and holds the private keys for a user's coins on a dedicated device and signs transactions internally, so that signing keys never reach a connected computer. Its firmware is published as open source, and the current range is the Safe series, led by the Bluetooth-enabled Safe 7.

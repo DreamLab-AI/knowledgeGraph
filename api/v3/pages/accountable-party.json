@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "An Accountable Party is an individual, organisation, or role that bears defined responsibility for specific aspects of an AI system's development, deployment, operation, or outcomes, with corresponding obligations to ensure compliance with governance principles, regulatory requirements, and ethical standards. Accountability addresses the foundational question of who bears responsibility when AI systems cause harm or produce unfair outcomes, requiring that identifiable parties possess the authority, resources, and monitoring capacity commensurate with their obligations. Accountable parties span the AI value chain\u2014from data providers and model developers to deploying organisations, system operators, and governance bodies\u2014each with lifecycle-specific duties enforced through formal reporting structures and consequence mechanisms.",
+  "definition": "An accountable party is the person, organisation or role that bears defined responsibility for a stage of an AI system's development, deployment, operation or outcomes, and that must answer for it to regulators, affected people or its own governance structures. The concept turns abstract principles into named obligations. It requires authority, resources, monitoring and enforceable consequences, so that responsibility does not dissolve across a long chain of contributors.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-governance-and-ethics",
@@ -128,10 +128,6 @@
         "label": "AI Ethics"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
-      },
-      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
       },
@@ -150,6 +146,10 @@
       {
         "id": "urn:ngm:class:algorithmic-accountability",
         "label": "Algorithmic Accountability"
+      },
+      {
+        "id": "urn:ngm:class:algorithmic-bias",
+        "label": "Algorithmic Bias"
       }
     ],
     "requires": [
@@ -330,7 +330,7 @@
         "label": "EU AI Act"
       },
       {
-        "id": "urn:ngm:class:g7-hiroshima-ai-process",
+        "id": "urn:ngm:class:hiroshima-ai-process",
         "label": "G7 Hiroshima AI Process"
       },
       {
@@ -356,8 +356,8 @@
         "label": "AI Governance Framework"
       },
       {
-        "id": "urn:ngm:class:ai-transparency-framework",
-        "label": "Ai Transparency Framework"
+        "id": "urn:ngm:class:transparency",
+        "label": "Transparency"
       },
       {
         "id": "urn:ngm:class:ai-alignment",
@@ -411,8 +411,8 @@
       "label": "Governance Body"
     },
     {
-      "slug": "ieee-7000-model-process",
-      "label": "IEEE 7000 Model Process"
+      "slug": "ieee-7000",
+      "label": "IEEE 7000"
     },
     {
       "slug": "iso-iec-42001",
@@ -456,5 +456,57 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/navigating-ai-act"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "http://publications.europa.eu/resource/cellar/b459c07f-86fb-11f1-bf5e-01aa75ed71a1.0006.01/DOC_1"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/news/ai-omnibus-enters-force"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.europarl.europa.eu/RegData/etudes/BRIE/2026/782651/EPRS_BRI(2026)782651_EN.pdf"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://docs.modulos.ai/frameworks/comparison/iso-42001-vs-nist-ai-rmf"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2608.07515"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://airc.nist.gov/docs/NIST_AI_RMF_to_ISO_IEC_42001_Crosswalk.pdf"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.senseon.io/blog/ai-governance-framework"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.sim.ai/library/iso-42001-nist-ai-rmf-ai-agent-governance-controls"
+    }
+  ]
 }

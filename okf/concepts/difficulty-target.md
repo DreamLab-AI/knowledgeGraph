@@ -21,7 +21,7 @@ enables:
   - urn:ngm:class:consensus-mechanism
   - urn:ngm:class:blockchain-network
 dependsOn:
-  - urn:ngm:class:network-hash-rate
+  - urn:ngm:class:hash-rate
   - urn:ngm:class:consensus-rule
 relatedTo:
   - urn:ngm:class:halving

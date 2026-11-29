@@ -28,10 +28,10 @@ bridgesTo:
   - urn:ngm:class:central-bank-digital-currency
 supports:
   - urn:ngm:class:financial-technology
-  - urn:ngm:class:regtech
+  - urn:ngm:class:regulatory-technology
   - urn:ngm:class:open-banking
 standardizedBy:
-  - urn:ngm:class:financial-conduct-authority
+  - urn:ngm:class:fca
   - urn:ngm:class:bank-for-international-settlements
 relatedTo:
   - urn:ngm:class:asia-pacific-regulation

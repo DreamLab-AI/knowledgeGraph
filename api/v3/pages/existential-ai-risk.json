@@ -4,18 +4,18 @@
   "slug": "existential-ai-risk",
   "public": true,
   "classIri": "urn:ngm:class:existential-ai-risk",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Existential AI risk is the class of scenarios in which advanced artificial intelligence systems could cause human extinction or permanently and drastically curtail humanity's long-term potential, in ways that are irreversible at civilisational scale. These risks arise from misalignment between AI objectives and human values, from insufficient human oversight of increasingly capable systems, or from deliberate misuse enabling catastrophic outcomes. The concept motivates foundational research in AI alignment, corrigibility, and interpretability, as well as international governance frameworks aimed at preventing unrecoverable failure modes. It is distinguished from near-term harms by its emphasis on trajectories toward transformative, hard-to-reverse states rather than localised or recoverable damage.",
+  "definition": "Existential AI risk is the possibility that advanced artificial intelligence could cause human extinction or permanently and drastically curtail humanity's long-term potential. The concern covers misaligned goals in highly capable systems, loss of human control over autonomous agents, deliberate misuse such as biological or cyber attack, and competitive dynamics that erode safety. It differs from near-term AI harms in its emphasis on irreversibility and civilisational scale, and it motivates both technical alignment research and international governance.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:existential-risk",
@@ -174,8 +174,8 @@
         "label": "Algorithmic Discrimination"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
+        "id": "urn:ngm:class:fairness",
+        "label": "Fairness"
       }
     ],
     "bridgesTo": [
@@ -288,10 +288,6 @@
       {
         "id": "urn:ngm:class:mesa-optimisation",
         "label": "Mesa-Optimisation"
-      },
-      {
-        "id": "urn:ngm:class:value-alignment",
-        "label": "Value Alignment Problem"
       },
       {
         "id": "urn:ngm:class:power-seeking-behaviour",
@@ -470,6 +466,10 @@
         "label": "Pandemic Risk"
       },
       {
+        "id": "urn:ngm:class:accident-risks",
+        "label": "Accident Risks"
+      },
+      {
         "id": "urn:ngm:class:ai-safety",
         "label": "AI Safety"
       },
@@ -480,10 +480,6 @@
       {
         "id": "urn:ngm:class:algorithmic-bias",
         "label": "Algorithmic Bias"
-      },
-      {
-        "id": "urn:ngm:class:risk",
-        "label": "Technical Risk"
       }
     ],
     "requires": [
@@ -500,24 +496,24 @@
         "label": "AI Risk Management"
       },
       {
-        "id": "urn:ngm:class:capability-forecasting",
-        "label": "Capability Forecasting"
+        "id": "urn:ngm:class:algorithmic-auditing",
+        "label": "Algorithmic Auditing"
       },
       {
-        "id": "urn:ngm:class:dangerous-capability-evaluation",
-        "label": "Dangerous Capability Evaluation"
+        "id": "urn:ngm:class:capability-evaluation",
+        "label": "Capability Evaluations"
       },
       {
-        "id": "urn:ngm:class:expert-elicitation",
-        "label": "Expert Elicitation"
+        "id": "urn:ngm:class:incident-reporting",
+        "label": "Incident Reporting"
       },
       {
-        "id": "urn:ngm:class:foundation-model",
-        "label": "Foundation Model"
+        "id": "urn:ngm:class:red-teaming",
+        "label": "Red Teaming"
       },
       {
-        "id": "urn:ngm:class:model-evaluation",
-        "label": "Model Evaluation"
+        "id": "urn:ngm:class:risk-assessment-methodology",
+        "label": "Risk Assessment Methodology"
       }
     ],
     "enables": [
@@ -534,30 +530,46 @@
         "label": "Pandemic Preparedness"
       },
       {
-        "id": "urn:ngm:class:ai-incident",
-        "label": "AI Incident"
-      },
-      {
-        "id": "urn:ngm:class:ai-risk-assessment",
-        "label": "AI Risk Assessment"
-      },
-      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
       },
       {
-        "id": "urn:ngm:class:ai-regulation",
-        "label": "AI Regulation"
+        "id": "urn:ngm:class:ai-impact-assessment",
+        "label": "Algorithmic Impact Assessments"
       },
       {
-        "id": "urn:ngm:class:biosecurity",
-        "label": "Biosecurity"
+        "id": "urn:ngm:class:ai-incident",
+        "label": "AI Incident"
+      },
+      {
+        "id": "urn:ngm:class:ai-liability",
+        "label": "AI Liability Frameworks"
+      },
+      {
+        "id": "urn:ngm:class:ai-risk-assessment",
+        "label": "AI Risk Assessment"
       }
     ],
     "dependsOn": [
       {
         "id": "urn:ngm:class:longtermism",
         "label": "Longtermism"
+      },
+      {
+        "id": "urn:ngm:class:compute-infrastructure",
+        "label": "Compute Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:deployment-context",
+        "label": "Deployment Context"
+      },
+      {
+        "id": "urn:ngm:class:foundation-model",
+        "label": "Foundation Model"
+      },
+      {
+        "id": "urn:ngm:class:frontier-ai-systems",
+        "label": "Frontier AI Systems"
       },
       {
         "id": "urn:ngm:class:high-risk-ai-system",
@@ -568,27 +580,15 @@
         "label": "Large Language Model"
       },
       {
-        "id": "urn:ngm:class:ai-safety",
-        "label": "AI Safety"
-      },
-      {
-        "id": "urn:ngm:class:capability-forecasting",
-        "label": "Capability Forecasting"
-      },
-      {
-        "id": "urn:ngm:class:expert-elicitation",
-        "label": "Expert Elicitation"
-      },
-      {
-        "id": "urn:ngm:class:foundation-model",
-        "label": "Foundation Model"
-      },
-      {
-        "id": "urn:ngm:class:model-evaluation",
-        "label": "Model Evaluation"
+        "id": "urn:ngm:class:machine-learning",
+        "label": "Machine Learning"
       }
     ],
     "implements": [
+      {
+        "id": "urn:ngm:class:defence-in-depth",
+        "label": "Defence in Depth"
+      },
       {
         "id": "urn:ngm:class:iso-iec-23894",
         "label": "ISO-IEC 23894"
@@ -598,34 +598,46 @@
         "label": "NIST AI Risk Management Framework"
       },
       {
+        "id": "urn:ngm:class:precautionary-principle",
+        "label": "Precautionary Principle"
+      },
+      {
+        "id": "urn:ngm:class:risk-based-regulation",
+        "label": "Risk-Based Regulation"
+      },
+      {
+        "id": "urn:ngm:class:sociotechnical-analysis",
+        "label": "Sociotechnical Analysis"
+      },
+      {
+        "id": "urn:ngm:class:tiered-capability-thresholds",
+        "label": "Tiered Capability Thresholds"
+      },
+      {
         "id": "urn:ngm:class:failure-mode-effects-analysis",
         "label": "Failure Mode Effects Analysis"
-      },
-      {
-        "id": "urn:ngm:class:fault-tree-analysis",
-        "label": "Fault Tree Analysis"
-      },
-      {
-        "id": "urn:ngm:class:probabilistic-risk-assessment",
-        "label": "Probabilistic Risk Assessment"
-      },
-      {
-        "id": "urn:ngm:class:red-teaming",
-        "label": "Red Teaming"
-      },
-      {
-        "id": "urn:ngm:class:threat-modelling",
-        "label": "Threat Modelling"
-      },
-      {
-        "id": "urn:ngm:class:constitutional-ai",
-        "label": "Constitutional AI"
       }
     ],
     "contrastsWith": [
       {
+        "id": "urn:ngm:class:ai-benefits",
+        "label": "AI Benefits"
+      },
+      {
+        "id": "urn:ngm:class:ai-capabilities",
+        "label": "AI Capabilities"
+      },
+      {
+        "id": "urn:ngm:class:ai-for-good",
+        "label": "AI for Good"
+      },
+      {
         "id": "urn:ngm:class:ai-safety",
         "label": "AI Safety"
+      },
+      {
+        "id": "urn:ngm:class:beneficial-ai",
+        "label": "Beneficial AI"
       },
       {
         "id": "urn:ngm:class:ai-ethics",
@@ -638,22 +650,6 @@
       {
         "id": "urn:ngm:class:narrow-ai-risk",
         "label": "Narrow AI Risk"
-      },
-      {
-        "id": "urn:ngm:class:near-term-ai-risk",
-        "label": "Near-Term AI Risk"
-      },
-      {
-        "id": "urn:ngm:class:ai-capabilities-research",
-        "label": "AI Capabilities Research"
-      },
-      {
-        "id": "urn:ngm:class:mesa-optimisation",
-        "label": "Mesa-Optimisation"
-      },
-      {
-        "id": "urn:ngm:class:reward-hacking",
-        "label": "Reward Hacking"
       }
     ],
     "bridgesTo": [
@@ -692,36 +688,36 @@
     ],
     "uses": [
       {
+        "id": "urn:ngm:class:adversarial-robustness",
+        "label": "Adversarial Robustness Testing"
+      },
+      {
+        "id": "urn:ngm:class:benchmarks",
+        "label": "Benchmarks"
+      },
+      {
+        "id": "urn:ngm:class:capability-elicitation",
+        "label": "Capability Elicitation"
+      },
+      {
+        "id": "urn:ngm:class:evaluation-frameworks",
+        "label": "Evaluation Frameworks"
+      },
+      {
         "id": "urn:ngm:class:explainable-ai",
         "label": "Explainable AI"
       },
       {
-        "id": "urn:ngm:class:adversarial-machine-learning",
-        "label": "Adversarial Machine Learning"
+        "id": "urn:ngm:class:mechanistic-interpretability",
+        "label": "Mechanistic Interpretability"
       },
       {
-        "id": "urn:ngm:class:capability-forecasting",
-        "label": "Capability Forecasting"
+        "id": "urn:ngm:class:risk-register",
+        "label": "Risk Registers"
       },
       {
-        "id": "urn:ngm:class:dangerous-capability-evaluation",
-        "label": "Dangerous Capability Evaluation"
-      },
-      {
-        "id": "urn:ngm:class:evaluation-benchmarks-and-leaderboards",
-        "label": "Evaluation benchmarks and leaderboards"
-      },
-      {
-        "id": "urn:ngm:class:expert-elicitation",
-        "label": "Expert Elicitation"
-      },
-      {
-        "id": "urn:ngm:class:harmbench",
-        "label": "HarmBench"
-      },
-      {
-        "id": "urn:ngm:class:wmdp",
-        "label": "WMDP"
+        "id": "urn:ngm:class:threat-intelligence",
+        "label": "Threat Intelligence"
       }
     ],
     "supports": [
@@ -734,62 +730,62 @@
         "label": "AI Ethics"
       },
       {
+        "id": "urn:ngm:class:ai-policy",
+        "label": "AI Policy"
+      },
+      {
+        "id": "urn:ngm:class:ai-safety-research",
+        "label": "AI Safety Research"
+      },
+      {
         "id": "urn:ngm:class:ai-trustworthiness",
         "label": "AI Trustworthiness"
       },
       {
-        "id": "urn:ngm:class:alignment",
-        "label": "Alignment"
+        "id": "urn:ngm:class:insurance-underwriting",
+        "label": "Insurance Underwriting"
       },
       {
-        "id": "urn:ngm:class:biosecurity",
-        "label": "Biosecurity"
+        "id": "urn:ngm:class:international-coordination",
+        "label": "International Coordination"
       },
       {
-        "id": "urn:ngm:class:catastrophic-risk-reduction",
-        "label": "Catastrophic Risk Reduction"
-      },
-      {
-        "id": "urn:ngm:class:eu-ai-act",
-        "label": "EU AI Act"
-      },
-      {
-        "id": "urn:ngm:class:existential-risk",
-        "label": "Existential Risk"
+        "id": "urn:ngm:class:knowledge-graph-publication-classifier",
+        "label": "Public Awareness"
       }
     ],
     "standardizedBy": [
+      {
+        "id": "urn:ngm:class:council-of-europe-ai-convention",
+        "label": "Council of Europe AI Convention"
+      },
       {
         "id": "urn:ngm:class:gdpr",
         "label": "GDPR"
       },
       {
-        "id": "urn:ngm:class:california-sb53",
-        "label": "California SB53"
+        "id": "urn:ngm:class:iso-iec-23894",
+        "label": "ISO-IEC 23894"
       },
       {
         "id": "urn:ngm:class:iso-iec-42001",
         "label": "ISO IEC 42001"
       },
       {
+        "id": "urn:ngm:class:mit-ai-risk-repository",
+        "label": "MIT AI Risk Repository"
+      },
+      {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
         "label": "NIST AI Risk Management Framework"
       },
       {
-        "id": "urn:ngm:class:iso-31000",
-        "label": "ISO 31000"
+        "id": "urn:ngm:class:oecd-ai-principles",
+        "label": "OECD AI Principles"
       },
       {
-        "id": "urn:ngm:class:basel-iii",
-        "label": "Basel III"
-      },
-      {
-        "id": "urn:ngm:class:fca-ps21-3",
-        "label": "FCA PS21/3"
-      },
-      {
-        "id": "urn:ngm:class:fsb",
-        "label": "FSB"
+        "id": "urn:ngm:class:seoul-declaration",
+        "label": "Seoul Declaration"
       }
     ],
     "partOf": [
@@ -840,16 +836,16 @@
         "label": "Model Alignment"
       },
       {
-        "id": "urn:ngm:class:ai-regulation",
-        "label": "AI Regulation"
+        "id": "urn:ngm:class:ai-ethics",
+        "label": "AI Ethics"
       },
       {
-        "id": "urn:ngm:class:responsible-ai",
-        "label": "Responsible AI"
+        "id": "urn:ngm:class:ai-governance",
+        "label": "AI Governance"
       },
       {
-        "id": "urn:ngm:class:ai-safety-level",
-        "label": "AI Safety Level"
+        "id": "urn:ngm:class:ai-governance-and-ethics",
+        "label": "AI Governance and Ethics"
       }
     ]
   },
@@ -869,8 +865,8 @@
   ],
   "backlinks": [
     {
-      "slug": "ai-risks",
-      "label": "AI Risks"
+      "slug": "ai-risk",
+      "label": "AI Risk"
     },
     {
       "slug": "ai-safety-institute",
@@ -893,5 +889,142 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://publicism.info/philosophy/superintelligence/8.html"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://safe.ai/work/statement-on-ai-extinction-risk?223bcc0a_page=11"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://internationalaisafetyreport.org/publication/2026-report-extended-summary-policymakers"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://repo.darmajaya.ac.id/5339/1/Superintelligence_%20Paths,%20Dangers,%20Strategies%20(%20PDFDrive%20).pdf"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/1912.01683v10"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1906.01820"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://internationalaisafetyreport.org/sites/default/files/2026-02/international-ai-safety-report-2026-executive-summary_1.pdf"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://internationalaisafetyreport.org/sites/default/files/2026-02/ai-safety-report-2026-extended-summary-for-policymakers.pdf"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2412.04984"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2412.14093"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2401.02843"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://internationalaisafetyreport.org/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://internationalaisafetyreport.org/sites/default/files/2026-02/international-ai-safety-report-2026.pdf"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.anthropic.com/news/activating-asl3-protections"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.anthropic.com/news/responsible-scaling-policy-v3?utm"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://futureoflife.org/ai-safety-index-winter-2025/"
+    },
+    {
+      "id": "17",
+      "rel": "standard",
+      "resource": "https://www.gov.uk/government/publications/ai-safety-summit-2023-the-bletchley-declaration/the-bletchley-declaration-by-countries-attending-the-ai-safety-summit-1-2-november-2023"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://wheresthe.ai/d/intl-ai-safety-institutes-network-launch-2024-11/"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/news/efforts-to-share-best-practices-on-ai-measurement-and-evaluations-driven-forward-through-the-international-network-for-advanced-ai-measurement-evalua"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.reuters.com/technology/us-britain-have-not-signed-paris-ai-summit-declaration-2025-02-11"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2231208"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/news/tackling-ai-security-risks-to-unleash-growth-and-deliver-plan-for-change"
+    },
+    {
+      "id": "23",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "24",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/guidelines-obligations-general-purpose-ai-providers"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://www.aei.org/research-products/report/regulating-the-frontier-how-california-new-york-and-illinois-are-governing-the-most-powerful-ai-models/"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://futureoflife.org/wp-content/uploads/2025/12/AI-Safety-Index-Report_131225_Full_Report_Digital.pdf"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://www.fhi.ox.ac.uk/"
+    }
+  ]
 }

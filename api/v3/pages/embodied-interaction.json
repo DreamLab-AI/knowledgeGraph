@@ -45,8 +45,8 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:proprioceptive-sensing",
-        "label": "Proprioceptive Sensing"
+        "id": "urn:ngm:class:proprioception",
+        "label": "Proprioception"
       }
     ],
     "implements": [
@@ -183,8 +183,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",
@@ -295,7 +295,12 @@
     ]
   },
   "wikilinks": [],
-  "backlinks": [],
+  "backlinks": [
+    {
+      "slug": "situated-cognition",
+      "label": "Situated Cognition"
+    }
+  ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,

@@ -58,20 +58,12 @@
         "label": "Actuator Output"
       },
       {
-        "id": "urn:ngm:class:real-time-computation",
-        "label": "Real-Time Computation"
+        "id": "urn:ngm:class:real-time-computing",
+        "label": "Real-Time Computing"
       },
       {
         "id": "urn:ngm:class:sensor-input",
         "label": "Sensor Input"
-      },
-      {
-        "id": "urn:ngm:class:time-synchronisation",
-        "label": "Timing Synchronisation"
-      },
-      {
-        "id": "urn:ngm:class:actuator",
-        "label": "Actuator Output"
       },
       {
         "id": "urn:ngm:class:time-synchronisation",
@@ -118,8 +110,8 @@
         "label": "Robotic System"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       }
     ],
     "uses": [],
@@ -229,16 +221,12 @@
         "label": "Localisation and Mapping"
       },
       {
-        "id": "urn:ngm:class:actuators",
-        "label": "Actuators"
-      },
-      {
         "id": "urn:ngm:class:kinematics",
         "label": "Kinematics"
       },
       {
-        "id": "urn:ngm:class:sensors",
-        "label": "Sensors"
+        "id": "urn:ngm:class:sensor",
+        "label": "Sensor"
       },
       {
         "id": "urn:ngm:class:agile-software-development",
@@ -247,6 +235,10 @@
       {
         "id": "urn:ngm:class:code-review",
         "label": "Code Review"
+      },
+      {
+        "id": "urn:ngm:class:version-control",
+        "label": "Version Control"
       }
     ],
     "enables": [
@@ -341,11 +333,11 @@
         "label": "Computer Vision"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
-        "id": "urn:ngm:class:agents",
+        "id": "urn:ngm:class:agent",
         "label": "Intelligent Agents"
       },
       {
@@ -447,8 +439,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -500,7 +492,7 @@
       "label": "Actuator Output"
     },
     {
-      "slug": "actuators",
+      "slug": "actuator",
       "label": "Actuators"
     },
     {
@@ -532,16 +524,16 @@
       "label": "PID Control"
     },
     {
-      "slug": "real-time-computation",
-      "label": "Real-Time Computation"
+      "slug": "real-time-computing",
+      "label": "Real-Time Computing"
     },
     {
       "slug": "real-time-operating-systems",
       "label": "Real-Time Operating Systems"
     },
     {
-      "slug": "robot-perception",
-      "label": "Robot Perception"
+      "slug": "robotics-perception",
+      "label": "Robotics Perception"
     },
     {
       "slug": "robotic-systems",
@@ -568,8 +560,8 @@
       "label": "Timing Synchronisation"
     },
     {
-      "slug": "ai-agent-system",
-      "label": "AI Agent System"
+      "slug": "ai-agent",
+      "label": "AI Agent"
     },
     {
       "slug": "communication-protocol",
@@ -618,12 +610,20 @@
       "label": "Closed-Loop Control"
     },
     {
+      "slug": "manual-control",
+      "label": "Manual Control"
+    },
+    {
       "slug": "open-loop-control",
       "label": "Open-Loop Control"
     },
     {
       "slug": "robotics-platform",
       "label": "Robotics Platform"
+    },
+    {
+      "slug": "supervised-automation",
+      "label": "Supervised Automation"
     }
   ],
   "reviewBinding": {

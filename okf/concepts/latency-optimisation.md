@@ -21,7 +21,7 @@ dependsOn:
   - urn:ngm:class:content-delivery-network
 bridgesTo:
   - urn:ngm:class:bandwidth-adaptation
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
 uses:
   - urn:ngm:class:caching
   - urn:ngm:class:content-delivery-network

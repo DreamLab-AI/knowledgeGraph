@@ -43,8 +43,8 @@
         "label": "Procedural and Hybrid 4D"
       },
       {
-        "id": "urn:ngm:class:particle-systems",
-        "label": "Particle Systems"
+        "id": "urn:ngm:class:particle-system",
+        "label": "Particle System"
       }
     ]
   },
@@ -161,8 +161,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",
@@ -309,8 +309,8 @@
   "wikilinks": [],
   "backlinks": [
     {
-      "slug": "particle-systems",
-      "label": "Particle Systems"
+      "slug": "particle-system",
+      "label": "Particle System"
     },
     {
       "slug": "procedural-and-hybrid-4-d",

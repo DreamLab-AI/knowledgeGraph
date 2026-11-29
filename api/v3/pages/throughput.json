@@ -262,17 +262,13 @@
         "label": "Cloud Computing"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       }
     ],
     "dependsOn": [
       {
         "id": "urn:ngm:class:audit-logging",
-        "label": "Logging"
-      },
-      {
-        "id": "urn:ngm:class:logging",
         "label": "Logging"
       },
       {
@@ -292,12 +288,16 @@
         "label": "Open Source Software"
       },
       {
+        "id": "urn:ngm:class:large-language-model",
+        "label": "Large Language Model"
+      },
+      {
         "id": "urn:ngm:class:machine-learning-discipline-pipeline",
         "label": "Machine Learning Pipeline"
       },
       {
-        "id": "urn:ngm:class:training-data",
-        "label": "Training Data"
+        "id": "urn:ngm:class:reinforcement-learning-from-human-feedback",
+        "label": "Reinforcement Learning from Human Feedback"
       }
     ],
     "implements": [
@@ -310,28 +310,28 @@
         "label": "Infrastructure as Code"
       },
       {
+        "id": "urn:ngm:class:adversarial-testing",
+        "label": "Adversarial Evaluation"
+      },
+      {
+        "id": "urn:ngm:class:bradley-terry-model",
+        "label": "Bradley-Terry Model"
+      },
+      {
+        "id": "urn:ngm:class:dynamic-evaluation",
+        "label": "Dynamic Evaluation"
+      },
+      {
+        "id": "urn:ngm:class:elo-rating",
+        "label": "ELO Rating"
+      },
+      {
+        "id": "urn:ngm:class:uncertainty-quantification",
+        "label": "Uncertainty Quantification"
+      },
+      {
         "id": "urn:ngm:class:active-learning",
         "label": "Active Learning"
-      },
-      {
-        "id": "urn:ngm:class:attention-mechanism",
-        "label": "Attention Mechanism"
-      },
-      {
-        "id": "urn:ngm:class:backpropagation",
-        "label": "Backpropagation"
-      },
-      {
-        "id": "urn:ngm:class:bayesian-inference",
-        "label": "Bayesian Inference"
-      },
-      {
-        "id": "urn:ngm:class:continual-learning",
-        "label": "Continual Learning"
-      },
-      {
-        "id": "urn:ngm:class:data-driven-learning",
-        "label": "Data-Driven Learning"
       }
     ],
     "contrastsWith": [
@@ -348,24 +348,24 @@
         "label": "General-Purpose Computing"
       },
       {
+        "id": "urn:ngm:class:benchmark-contamination",
+        "label": "Benchmark Contamination"
+      },
+      {
+        "id": "urn:ngm:class:benchmark-saturation",
+        "label": "Benchmark Saturation"
+      },
+      {
+        "id": "urn:ngm:class:goodhart-s-law",
+        "label": "Goodhart's Law"
+      },
+      {
         "id": "urn:ngm:class:model-training",
         "label": "Model Training"
       },
       {
         "id": "urn:ngm:class:overfitting",
         "label": "Overfitting"
-      },
-      {
-        "id": "urn:ngm:class:expert-systems",
-        "label": "Expert System"
-      },
-      {
-        "id": "urn:ngm:class:rule-based-systems",
-        "label": "Rule-Based System"
-      },
-      {
-        "id": "urn:ngm:class:symbolic-ai",
-        "label": "Symbolic AI"
       }
     ],
     "bridgesTo": [
@@ -428,12 +428,12 @@
         "label": "Serverless Computing"
       },
       {
-        "id": "urn:ngm:class:benchmarks",
-        "label": "Benchmarks"
+        "id": "urn:ngm:class:aime",
+        "label": "AIME"
       },
       {
-        "id": "urn:ngm:class:confusion-matrix",
-        "label": "Confusion Matrix"
+        "id": "urn:ngm:class:arena-hard",
+        "label": "Arena-Hard"
       }
     ],
     "supports": [
@@ -466,8 +466,8 @@
         "label": "Distributed Collaboration"
       },
       {
-        "id": "urn:ngm:class:responsible-ai",
-        "label": "Responsible AI"
+        "id": "urn:ngm:class:ai-benchmark-epistemological-critique",
+        "label": "AI Benchmark Epistemological Critique"
       }
     ],
     "standardizedBy": [
@@ -484,8 +484,8 @@
         "label": "IETF"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -500,8 +500,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [

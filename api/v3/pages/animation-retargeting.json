@@ -69,14 +69,6 @@
       {
         "id": "urn:ngm:class:real-time-animation",
         "label": "Real-Time Animation"
-      },
-      {
-        "id": "urn:ngm:class:character-animation",
-        "label": "Character Animation Reuse"
-      },
-      {
-        "id": "urn:ngm:class:motion-capture",
-        "label": "Motion Capture Workflows"
       }
     ],
     "dependsOn": [

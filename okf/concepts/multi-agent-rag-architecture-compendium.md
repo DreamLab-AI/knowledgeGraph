@@ -11,7 +11,7 @@ is-a:
   - urn:ngm:class:ai-application
 requires:
   - urn:ngm:class:ontology
-  - urn:ngm:class:multi-agent-systems
+  - urn:ngm:class:multi-agent-system
 uses:
   - urn:ngm:class:retrieval-augmented-generation
   - urn:ngm:class:knowledge-graph

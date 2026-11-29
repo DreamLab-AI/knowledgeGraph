@@ -76,9 +76,9 @@
       "slug": "cybernetics"
     },
     {
-      "id": "urn:ngm:class:dynamical-systems-theory",
-      "label": "Dynamical Systems Theory",
-      "slug": "dynamical-systems-theory"
+      "id": "urn:ngm:class:dynamical-systems",
+      "label": "Dynamical Systems",
+      "slug": "dynamical-systems"
     },
     {
       "id": "urn:ngm:class:robo-actuation-and-control",
@@ -106,9 +106,9 @@
       "slug": "feedback-systems"
     },
     {
-      "id": "urn:ngm:class:mathematical-physics",
-      "label": "Mathematical Physics",
-      "slug": "mathematical-physics"
+      "id": "urn:ngm:class:mathematical-model",
+      "label": "Mathematical Model",
+      "slug": "mathematical-model"
     },
     {
       "id": "urn:ngm:class:mathematical-science",
@@ -144,6 +144,11 @@
       "id": "urn:ngm:class:machine-learning",
       "label": "Machine Learning",
       "slug": "machine-learning"
+    },
+    {
+      "id": "urn:ngm:class:model",
+      "label": "Model",
+      "slug": "model"
     },
     {
       "id": "urn:ngm:class:robo-robot-type",
@@ -190,6 +195,10 @@
         "label": "Disturbance Model"
       },
       {
+        "id": "urn:ngm:class:optimal-control",
+        "label": "Optimal Control"
+      },
+      {
         "id": "urn:ngm:class:plant-model",
         "label": "Plant Model"
       },
@@ -198,12 +207,8 @@
         "label": "Reference Signal"
       },
       {
-        "id": "urn:ngm:class:stability-analysis",
-        "label": "Stability Analysis"
-      },
-      {
-        "id": "urn:ngm:class:state-estimation",
-        "label": "State Estimation"
+        "id": "urn:ngm:class:robust-control",
+        "label": "Robust Control"
       }
     ],
     "requires": [
@@ -224,6 +229,10 @@
         "label": "Sensor"
       },
       {
+        "id": "urn:ngm:class:sensor-fusion",
+        "label": "Sensor Fusion"
+      },
+      {
         "id": "urn:ngm:class:actuator",
         "label": "Actuator"
       },
@@ -234,13 +243,17 @@
       {
         "id": "urn:ngm:class:linear-algebra",
         "label": "Linear Algebra"
-      },
-      {
-        "id": "urn:ngm:class:optimisation",
-        "label": "Optimisation"
       }
     ],
     "enables": [
+      {
+        "id": "urn:ngm:class:adaptive-control",
+        "label": "Adaptive Control"
+      },
+      {
+        "id": "urn:ngm:class:robot-control",
+        "label": "Robot Control"
+      },
       {
         "id": "urn:ngm:class:robust-operation",
         "label": "Robust Operation"
@@ -264,14 +277,6 @@
       {
         "id": "urn:ngm:class:predictive-maintenance",
         "label": "Predictive Maintenance"
-      },
-      {
-        "id": "urn:ngm:class:process-regulation",
-        "label": "Process Regulation"
-      },
-      {
-        "id": "urn:ngm:class:robust-performance",
-        "label": "Robust Performance"
       }
     ],
     "dependsOn": [
@@ -378,8 +383,8 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:attitude-control",
@@ -402,7 +407,7 @@
         "label": "Computer Vision"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
@@ -411,6 +416,14 @@
       }
     ],
     "uses": [
+      {
+        "id": "urn:ngm:class:pid-control",
+        "label": "PID Control"
+      },
+      {
+        "id": "urn:ngm:class:robot-sensor",
+        "label": "Robot Sensor"
+      },
       {
         "id": "urn:ngm:class:transfer-function",
         "label": "Transfer Function"
@@ -434,14 +447,6 @@
       {
         "id": "urn:ngm:class:root-locus",
         "label": "Root Locus"
-      },
-      {
-        "id": "urn:ngm:class:state-space-model",
-        "label": "State Space Model"
-      },
-      {
-        "id": "urn:ngm:class:fourier-analysis",
-        "label": "Fourier Analysis"
       }
     ],
     "supports": [
@@ -528,6 +533,10 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:closed-loop-control",
+        "label": "Closed-Loop Control"
+      },
+      {
         "id": "urn:ngm:class:model-predictive-control",
         "label": "Model Predictive Control"
       },
@@ -536,28 +545,24 @@
         "label": "Optimal Control"
       },
       {
+        "id": "urn:ngm:class:robo-actuation-and-control",
+        "label": "Actuation and Control"
+      },
+      {
+        "id": "urn:ngm:class:robotics-control",
+        "label": "Robotics Control"
+      },
+      {
+        "id": "urn:ngm:class:teleoperation",
+        "label": "Teleoperation"
+      },
+      {
         "id": "urn:ngm:class:estimation-theory",
         "label": "Estimation Theory"
       },
       {
         "id": "urn:ngm:class:game-theory",
         "label": "Game Theory"
-      },
-      {
-        "id": "urn:ngm:class:operations-research",
-        "label": "Operations Research"
-      },
-      {
-        "id": "urn:ngm:class:reinforcement-learning",
-        "label": "Reinforcement Learning"
-      },
-      {
-        "id": "urn:ngm:class:signal-processing",
-        "label": "Signal Processing"
-      },
-      {
-        "id": "urn:ngm:class:system-identification",
-        "label": "System Identification"
       }
     ]
   },

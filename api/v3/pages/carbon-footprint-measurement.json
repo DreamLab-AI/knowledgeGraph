@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Systematic quantitative modology for calculating the total greenhouse gas (GHG) emissions attributable to an organisation, product, service, or activity across its full operational and value-chain scope, expressed in tonnes of carbon dioxide equivalent (tCO\u2082e), applying IPCC Sixth Assessment Repo...",
+  "definition": "Carbon Footprint Measurement is the practice of quantifying the greenhouse gas emissions attributable to an organisation, product, service or activity, expressed in tonnes of carbon dioxide equivalent (tCO\u2082e). It works by multiplying activity data by emission factors within a defined boundary; for organisational inventories, the GHG Protocol classifies the results into direct emissions (Scope 1), indirect emissions from purchased energy (Scope 2) and all other value-chain emissions (Scope 3).",
   "subClassOf": [
     {
       "id": "urn:ngm:class:infra-legal-and-regulatory",
@@ -76,14 +76,6 @@
         "label": "Scope Classification"
       },
       {
-        "id": "urn:ngm:class:life-cycle-assessment",
-        "label": "Life Cycle Assessment"
-      },
-      {
-        "id": "urn:ngm:class:verification",
-        "label": "Verification and Assurance"
-      },
-      {
         "id": "urn:ngm:class:boundary-setting",
         "label": "Boundary Setting"
       },
@@ -118,10 +110,6 @@
         "label": "Supply Chain Data"
       },
       {
-        "id": "urn:ngm:class:emission-factors",
-        "label": "Emission Factor Databases"
-      },
-      {
         "id": "urn:ngm:class:organisational-boundary-definition",
         "label": "Organisational Boundary Definition"
       }
@@ -154,10 +142,6 @@
       {
         "id": "urn:ngm:class:science-based-targets",
         "label": "Science Based Targets"
-      },
-      {
-        "id": "urn:ngm:class:decarbonisation",
-        "label": "Decarbonisation Strategy"
       }
     ],
     "dependsOn": [
@@ -210,10 +194,6 @@
       {
         "id": "urn:ngm:class:scope-3-emissions",
         "label": "Scope 3 Emissions"
-      },
-      {
-        "id": "urn:ngm:class:carbon-footprint",
-        "label": "Product Carbon Footprint"
       }
     ],
     "contrastsWith": [
@@ -257,10 +237,6 @@
         "label": "Machine Learning"
       },
       {
-        "id": "urn:ngm:class:life-cycle-assessment",
-        "label": "Life Cycle Assessment"
-      },
-      {
         "id": "urn:ngm:class:ai",
         "label": "AI"
       },
@@ -301,6 +277,14 @@
       {
         "id": "urn:ngm:class:sustainability-reporting",
         "label": "Sustainability Reporting"
+      },
+      {
+        "id": "urn:ngm:class:supply-chain-management",
+        "label": "Supply Chain Management"
+      },
+      {
+        "id": "urn:ngm:class:regulatory-compliance",
+        "label": "Regulatory Compliance"
       }
     ],
     "standardizedBy": [
@@ -368,8 +352,16 @@
         "label": "Sustainability"
       },
       {
-        "id": "urn:ngm:class:digital-product-passport",
-        "label": "Digital Product Passport"
+        "id": "urn:ngm:class:carbon-accounting",
+        "label": "Carbon Accounting"
+      },
+      {
+        "id": "urn:ngm:class:carbon-footprint-assessment",
+        "label": "Carbon Footprint Assessment"
+      },
+      {
+        "id": "urn:ngm:class:greenhouse-gas-emissions",
+        "label": "Greenhouse Gas Emissions"
       }
     ]
   },
@@ -429,8 +421,8 @@
         "label": "GDPR Compliance"
       },
       {
-        "id": "urn:ngm:class:intellectual-property-rights-framework",
-        "label": "Intellectual Property Rights Framework"
+        "id": "urn:ngm:class:intellectual-property-rights",
+        "label": "Intellectual Property Rights"
       },
       {
         "id": "urn:ngm:class:legal-framework",
@@ -641,6 +633,10 @@
       {
         "id": "urn:ngm:class:greenhouse-gas-inventory",
         "label": "Greenhouse Gas Inventory"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -695,8 +691,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -978,10 +974,6 @@
       "label": "Blockchain"
     },
     {
-      "slug": "carbon-footprint-measurement",
-      "label": "Carbon Footprint Measurement"
-    },
-    {
       "slug": "circular-economy",
       "label": "Circular Economy"
     },
@@ -1060,5 +1052,117 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "ghgp-scope3-standard",
+      "rel": "standard",
+      "resource": "https://ghgprotocol.org/sites/default/files/standards/Corporate-Value-Chain-Accounting-Reporing-Standard_041613_2.pdf"
+    },
+    {
+      "id": "ghgp-corporate-faq",
+      "rel": "reference",
+      "resource": "https://ghgprotocol.org/corporate-standard-frequently-asked-questions"
+    },
+    {
+      "id": "ghgp-corporate-standard",
+      "rel": "standard",
+      "resource": "https://ghgprotocol.org/sites/default/files/ghgp/standards/ghg-protocol-revised.pdf"
+    },
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://unfccc.int/sites/default/files/resource/IPCC%20Workshop%20on%20Emission%20Metrics%20-%20WGI%20perspectives.pdf"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://assets.publishing.service.gov.uk/media/6846b0870392ed9b784c0187/2025-GHG-CF-methodology-paper.pdf"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/37456.html"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/71206.html"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/66453.html"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://www.legislation.gov.uk/uksi/2018/1155/contents"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.gibsondunn.com/gibson-dunn-esg-monthly-update-february-2026/"
+    },
+    {
+      "id": "10",
+      "rel": "standard",
+      "resource": "https://www.fca.org.uk/publications/policy-statements/ps26-19-aligning-listed-issuers-sustainability-disclosures-international-standards"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/dir/2022/2464/oj"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.dlapiper.com/en/insights/publications/horizon/2026/horizon-news-and-trends-in-sustainability-law"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.amf-france.org/en/news-publications/news/corporate-sustainability-reporting-entry-force-simplified-esrs"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://uniqus.com/sustainability-climate-pulse-november-2026/"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.pulsora.com/blog/esg-regulations-and-framework-updates-q3-2026"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://sustainablefutures.linklaters.com/post/102l458/esg-quick-guide-california-climate-disclosure-laws"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://earth.esa.int/eogateway/missions/ghgsat"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.eoportal.org/satellite-missions/methane-sat"
+    },
+    {
+      "id": "19",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2024/1781/oj"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://ghgprotocol.org/blog/ghg-protocol-announces-key-standard-development-updates"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://ghgprotocol.org/sites/default/files/2026-07/Consolidated-StandardDevelopmentPlan(SDP)-2026.07.29.pdf"
+    }
+  ]
 }

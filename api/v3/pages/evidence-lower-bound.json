@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "The evidence lower bound (ELBO) is a tractable lower bound on the log marginal likelihood of observed data under a probabilistic model with latent variables. Maximising the ELBO is equivalent to minimising the divergence between an approximate posterior and the true posterior, making intractable inference tractable. It is the training objective of variational autoencoders and a cornerstone of variational inference.",
+  "definition": "The evidence lower bound (ELBO) is a tractable lower bound on the log marginal likelihood, or evidence, of observed data under a latent-variable probabilistic model. It is the objective that variational inference maximises: raising it tightens the bound and, equivalently, brings an approximate posterior closer to the true posterior in Kullback-Leibler divergence. It is the training loss of variational autoencoders and underlies the standard objectives of diffusion models.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:variational-inference",
@@ -190,8 +190,8 @@
         "label": "Mean-Field Approximation"
       },
       {
-        "id": "urn:ngm:class:normalising-flows",
-        "label": "Normalising Flows"
+        "id": "urn:ngm:class:normalising-flow",
+        "label": "Normalising Flow"
       }
     ],
     "supports": [
@@ -407,8 +407,8 @@
         "label": "Automatic Differentiation"
       },
       {
-        "id": "urn:ngm:class:computational-graph",
-        "label": "Computational Graph"
+        "id": "urn:ngm:class:computation-graph",
+        "label": "Computation Graph"
       },
       {
         "id": "urn:ngm:class:measure-theory",
@@ -483,8 +483,8 @@
         "label": "Information Theory"
       },
       {
-        "id": "urn:ngm:class:stochastic-processes",
-        "label": "Stochastic Processes"
+        "id": "urn:ngm:class:stochastic-process",
+        "label": "Stochastic Process"
       }
     ],
     "implements": [
@@ -581,12 +581,12 @@
         "label": "Minimum Description Length"
       },
       {
-        "id": "urn:ngm:class:content-creation",
-        "label": "Content Creation"
+        "id": "urn:ngm:class:artificial-intelligence",
+        "label": "Artificial Intelligence"
       },
       {
-        "id": "urn:ngm:class:synthetic-data",
-        "label": "Synthetic Data"
+        "id": "urn:ngm:class:c2-pa",
+        "label": "C2PA"
       }
     ],
     "uses": [
@@ -755,17 +755,167 @@
       "label": "Deep Generative Model"
     },
     {
+      "slug": "marginal-likelihood",
+      "label": "Marginal Likelihood"
+    },
+    {
+      "slug": "negative-log-likelihood",
+      "label": "Negative Log-Likelihood"
+    },
+    {
       "slug": "probabilistic-model",
       "label": "Probabilistic Model"
     },
     {
-      "slug": "variational-autoencoders",
-      "label": "Variational Autoencoders"
+      "slug": "variational-autoencoder",
+      "label": "Variational Autoencoder"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1080/01621459.2017.1285773"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/168304.168306"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1007/978-94-011-5014-9_12"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://jmlr.org/papers/v14/hoffman13a.html"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1401.0118"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://jmlr.org/papers/v18/16-107.html"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1312.6114"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1401.4082"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1611.01144"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1611.00712"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1509.00519"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1802.04537"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1505.05770"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1605.08803"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1807.03039"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://openreview.net/forum?id=Sy2fchgb"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://jmlr.org/papers/v3/blei03a.html"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1505.05424"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://jmlr.org/papers/v20/18-403.html"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1912.11554"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1021/acscentsci.7b00572"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1912.01603"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2006.11239"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2107.00630"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2303.00848"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2511.19664"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2112.10752"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1038/nrn2787"
+    }
+  ]
 }

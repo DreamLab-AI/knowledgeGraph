@@ -258,8 +258,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",
@@ -401,8 +401,8 @@
   },
   "wikilinks": [
     {
-      "slug": "blockchain-technology",
-      "label": "BlockchainTechnology"
+      "slug": "blockchain",
+      "label": "Blockchain"
     },
     {
       "slug": "collectible",
@@ -413,7 +413,7 @@
       "label": "createdBy"
     },
     {
-      "slug": "dex",
+      "slug": "decentralised-exchange",
       "label": "DEX"
     },
     {
@@ -461,20 +461,12 @@
       "label": "NFT"
     },
     {
-      "slug": "nft",
-      "label": "NFT"
-    },
-    {
       "slug": "used-in-world",
       "label": "usedInWorld"
     },
     {
       "slug": "virtual-asset-taxation",
       "label": "VirtualAssetTaxation"
-    },
-    {
-      "slug": "virtual-real-estate",
-      "label": "VirtualRealEstate"
     },
     {
       "slug": "virtual-real-estate",
@@ -531,8 +523,8 @@
       "label": "Loyalty Token"
     },
     {
-      "slug": "non-fungible-token-nft",
-      "label": "Non-Fungible Token (NFT)"
+      "slug": "nft",
+      "label": "nft"
     },
     {
       "slug": "metaverse-core-concepts",

@@ -4,7 +4,7 @@ type: Class
 title: Self-Custody
 resource: urn:ngm:class:self-custody
 domain: blockchain
-description: Self-custody is the security model and operational practice whereby an individual or entity retains exclusive, unmediated control of the private cryptographic keys that authorise transactions over their digital assets, entirely without delegating that custody to a centralised exchange, broker, or financial institution. The axiom underpinning self-custody — 'not your keys, not your coins' — reflect
+description: Self-custody is the practice of holding the private keys that authorise transactions over [[Digital Asset|digital assets]] yourself, rather than leaving them with an exchange, broker or other intermediary. Whoever can produce a valid signature controls the asset on the ledger, so the holder gains freedom from counterparty failure and account freezes, and takes on sole responsibility for generating
 maturity: established
 quality: 0.74
 is-a:
@@ -12,7 +12,6 @@ is-a:
 requires:
   - urn:ngm:class:private-key
   - urn:ngm:class:seed-phrase
-  - urn:ngm:class:random-number-generation
   - urn:ngm:class:random-number-generation
 enables:
   - urn:ngm:class:financial-sovereignty
@@ -24,7 +23,6 @@ contrastsWith:
   - urn:ngm:class:third-party-custody
 bridgesTo:
   - urn:ngm:class:self-sovereign-identity
-  - urn:ngm:class:verifiable-credentials
   - urn:ngm:class:verifiable-credentials
 uses:
   - urn:ngm:class:wallet
@@ -39,10 +37,9 @@ relatedTo:
   - urn:ngm:class:decentralised-identity
   - urn:ngm:class:social-recovery
   - urn:ngm:class:air-gap
-  - urn:ngm:class:social-recovery
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Self-Custody
 
-Self-custody is the security model and operational practice whereby an individual or entity retains exclusive, unmediated control of the private cryptographic keys that authorise transactions over their digital assets, entirely without delegating that custody to a centralised exchange, broker, or financial institution. The axiom underpinning self-custody — 'not your keys, not your coins' — reflects the fact that whoever controls the private key controls the asset on-chain; counterparty risk from exchange insolvency, fraud, or regulatory asset freezes is therefore eliminated, but operational responsibility for key generation, backup, and signing security is transferred fully to the key holder. Self-custody is realised through software wallets (hot wallets), dedicated hardware security devices (cold wallets), multi-signature threshold schemes that distribute key material across several signatories, and advanced constructions such as threshold signature schemes (TSS) and social recovery wallets. Loss or compromise of the controlling private key or seed phrase results in permanent, irrecoverable loss of the associated assets with no recourse.
+Self-custody is the practice of holding the private keys that authorise transactions over [[Digital Asset|digital assets]] yourself, rather than leaving them with an exchange, broker or other intermediary. Whoever can produce a valid signature controls the asset on the ledger, so the holder gains freedom from counterparty failure and account freezes, and takes on sole responsibility for generating, backing up and protecting the keys. It ranges from a single hardware-held key to distributed multi-party signing arrangements.

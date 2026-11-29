@@ -18,7 +18,7 @@ implements:
   - urn:ngm:class:variational-inference
   - urn:ngm:class:markov-chain-monte-carlo
 bridgesTo:
-  - urn:ngm:class:normalising-flows
+  - urn:ngm:class:normalising-flow
   - urn:ngm:class:deep-learning
 uses:
   - urn:ngm:class:probabilistic-model

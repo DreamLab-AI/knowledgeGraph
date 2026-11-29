@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Autoscaling is the automated adjustment of computing resources allocated to an application in response to observed demand, scaling capacity up under load and down when demand falls. It monitors metrics such as utilisation, request rate or queue depth and triggers provisioning or removal of compute instances or containers against defined policies. Autoscaling improves cost efficiency and availability by matching supply to demand without manual intervention.",
+  "definition": "Autoscaling is the automatic adjustment of the computing capacity allocated to an application as demand changes. A controller compares observed signals such as CPU utilisation, request rate or queue depth with a target, then adds or removes instances, containers or nodes, or resizes existing ones, so that performance is maintained while idle capacity is kept small. It is a core mechanism of elastic cloud platforms and container orchestrators.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:resource-management",
@@ -245,8 +245,8 @@
         "label": "Data Partitioning"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:stateless-architecture",
@@ -299,8 +299,8 @@
         "label": "API Gateway"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       }
     ],
     "dependsOn": [
@@ -405,8 +405,8 @@
         "label": "Message Queuing"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:containerisation",
@@ -431,16 +431,12 @@
         "label": "Microservices"
       },
       {
-        "id": "urn:ngm:class:ai-inference",
-        "label": "AI Inference"
-      },
-      {
-        "id": "urn:ngm:class:cloud-native-architecture",
-        "label": "Cloud-Native Architecture"
-      },
-      {
         "id": "urn:ngm:class:edge-computing",
         "label": "Edge Computing"
+      },
+      {
+        "id": "urn:ngm:class:inference",
+        "label": "Inference"
       },
       {
         "id": "urn:ngm:class:power-management",
@@ -453,6 +449,10 @@
       {
         "id": "urn:ngm:class:fault-tolerance",
         "label": "Fault Tolerance"
+      },
+      {
+        "id": "urn:ngm:class:scalability",
+        "label": "Scalability"
       }
     ],
     "standardizedBy": [
@@ -481,8 +481,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -541,5 +541,57 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://kubernetes.io/docs/concepts/workloads/autoscaling/horizontal-pod-autoscale/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://kubernetes.io/docs/reference/kubernetes-api/autoscaling/horizontal-pod-autoscaler-v2/"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://aws.amazon.com/blogs/aws/new-aws-load-balancing-automatic-scaling-and-cloud-monitoring-services/"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.cncf.io/announcements/2023/08/22/cloud-native-computing-foundation-announces-graduation-of-kubernetes-autoscaler-keda/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://kubernetes.io/docs/concepts/workloads/autoscaling/vertical-pod-autoscale/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://kubernetes.io/blog/2025/12/19/kubernetes-v1-35-in-place-pod-resize-ga/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://docs.aws.amazon.com/autoscaling/ec2/userguide/as-scaling-target-tracking.html"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://docs.aws.amazon.com/autoscaling/ec2/userguide/predictive-scaling-policy-overview.html"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://keda.sh/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://kubernetes.io/docs/concepts/cluster-administration/node-autoscaling/"
+    }
+  ]
 }

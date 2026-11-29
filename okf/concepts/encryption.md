@@ -4,7 +4,7 @@ type: Class
 title: Encryption
 resource: urn:ngm:class:encryption
 domain: security
-description: Encryption is the cryptographic process of transforming plaintext data into ciphertext using a defined algorithm and secret key, rendering the data unintelligible to any party that does not possess the corresponding decryption key, thereby ensuring confidentiality. Symmetric schemes such as AES-GCM use a single shared secret for both encryption and decryption, providing authenticated encryption wi
+description: Encryption is the transformation of readable data (plaintext) into unintelligible ciphertext using an algorithm and a secret key, so that only a holder of the correct key can recover the original. It protects confidentiality, and in its authenticated forms integrity as well, for data stored on disk, sent over networks or exchanged between users. Modern schemes rest on computational hardness rather
 maturity: mature
 quality: 0.74
 is-a:
@@ -37,8 +37,7 @@ uses:
   - urn:ngm:class:key-exchange
 supports:
   - urn:ngm:class:transport-layer-security
-  - urn:ngm:class:secure-multi-party-computation
-  - urn:ngm:class:secure-multi-party-computation
+  - urn:ngm:class:multi-party-computation
 standardizedBy:
   - urn:ngm:class:nist
   - urn:ngm:class:iso-iec-18033
@@ -46,9 +45,9 @@ relatedTo:
   - urn:ngm:class:zero-knowledge
   - urn:ngm:class:access-control
   - urn:ngm:class:homomorphic-encryption
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Encryption
 
-Encryption is the cryptographic process of transforming plaintext data into ciphertext using a defined algorithm and secret key, rendering the data unintelligible to any party that does not possess the corresponding decryption key, thereby ensuring confidentiality. Symmetric schemes such as AES-GCM use a single shared secret for both encryption and decryption, providing authenticated encryption with associated data (AEAD) in a single pass; asymmetric schemes such as RSA-OAEP and ECDH use mathematically linked key pairs where the public key encrypts and the private key decrypts. Hybrid constructions combine both paradigms — using asymmetric key exchange to establish a shared session key and then symmetric ciphers for bulk data — as exemplified by TLS 1.3. Encryption is foundational to data-at-rest protection, data-in-transit security, end-to-end encrypted messaging, confidential computing, and post-quantum cryptography.
+Encryption is the transformation of readable data (plaintext) into unintelligible ciphertext using an algorithm and a secret key, so that only a holder of the correct key can recover the original. It protects confidentiality, and in its authenticated forms integrity as well, for data stored on disk, sent over networks or exchanged between users. Modern schemes rest on computational hardness rather than on keeping the algorithm secret.

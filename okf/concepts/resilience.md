@@ -23,7 +23,7 @@ enables:
   - urn:ngm:class:high-availability
   - urn:ngm:class:graceful-degradation
 dependsOn:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:monitoring
 contrastsWith:
   - urn:ngm:class:blockchain-scalability

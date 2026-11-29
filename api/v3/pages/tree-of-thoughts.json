@@ -38,10 +38,6 @@
       {
         "id": "urn:ngm:class:thought-evaluator",
         "label": "Thought Evaluator"
-      },
-      {
-        "id": "urn:ngm:class:search-algorithm",
-        "label": "Tree Search Algorithm"
       }
     ],
     "requires": [
@@ -84,7 +80,7 @@
         "label": "Self-Consistency"
       },
       {
-        "id": "urn:ngm:class:react-prompting",
+        "id": "urn:ngm:class:re-act",
         "label": "ReAct Prompting"
       }
     ],
@@ -119,14 +115,6 @@
     "supports": [],
     "standardizedBy": [],
     "partOf": [
-      {
-        "id": "urn:ngm:class:inference-compute",
-        "label": "Inference-Time Compute"
-      },
-      {
-        "id": "urn:ngm:class:reasoning",
-        "label": "Deliberate Reasoning"
-      },
       {
         "id": "urn:ngm:class:inference-compute",
         "label": "Inference-Time Compute"
@@ -266,10 +254,6 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
       },
@@ -294,16 +278,12 @@
       "label": "AI Agent"
     },
     {
-      "slug": "ai-agents",
-      "label": "ai agents"
-    },
-    {
       "slug": "agent-frameworks",
       "label": "Agent Frameworks"
     },
     {
-      "slug": "agents",
-      "label": "Agents"
+      "slug": "agent",
+      "label": "Agent"
     },
     {
       "slug": "automatic-prompt-optimisation",
@@ -324,6 +304,10 @@
     {
       "slug": "reasoning",
       "label": "Reasoning"
+    },
+    {
+      "slug": "self-reflection",
+      "label": "Self-Reflection"
     }
   ],
   "reviewBinding": {

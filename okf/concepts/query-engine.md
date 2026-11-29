@@ -8,7 +8,7 @@ description: A query engine is the software component that parses, plans, optimi
 maturity: established
 quality: 0.62
 is-a:
-  - urn:ngm:class:database-system
+  - urn:ngm:class:database
 hasPart:
   - urn:ngm:class:indexing
 requires:
@@ -26,7 +26,7 @@ uses:
 supports:
   - urn:ngm:class:data-warehouse
 partOf:
-  - urn:ngm:class:database-system
+  - urn:ngm:class:database
 relatedTo:
   - urn:ngm:class:olap
   - urn:ngm:class:columnar-storage

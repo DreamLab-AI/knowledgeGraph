@@ -12,7 +12,6 @@ is-a:
 hasPart:
   - urn:ngm:class:bootloader
   - urn:ngm:class:device-drivers
-  - urn:ngm:class:device-drivers
 requires:
   - urn:ngm:class:microcontroller
   - urn:ngm:class:non-volatile-memory

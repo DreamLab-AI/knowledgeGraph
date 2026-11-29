@@ -4,7 +4,7 @@ type: Class
 title: OpenAPI
 resource: urn:ngm:class:openapi
 domain: infrastructure
-description: OpenAPI is a language-agnostic, machine-readable specification for describing HTTP-based RESTful APIs. An OpenAPI document defines available endpoints, operations, parameters, request and response schemas, and authentication mechanisms in a single structured file written in YAML or JSON. It enables automated generation of documentation, client SDKs, server stubs, and validation logic, decoupling a
+description: OpenAPI, formally the OpenAPI Specification (OAS), is a vendor-neutral, machine-readable format for describing HTTP APIs in a single YAML or JSON document. It records servers, paths, operations, parameters, request and response schemas and security requirements, so that documentation, client libraries, server stubs, tests and gateway configuration can be generated from one contract. It descends fr
 maturity: established
 quality: 0.62
 is-a:
@@ -14,7 +14,7 @@ hasPart:
   - urn:ngm:class:json-data-interchange-format-schema
   - urn:ngm:class:yaml
 requires:
-  - urn:ngm:class:http-protocol
+  - urn:ngm:class:http
   - urn:ngm:class:rest
 enables:
   - urn:ngm:class:interoperability
@@ -56,9 +56,9 @@ relatedTo:
   - urn:ngm:class:api-gateway
   - urn:ngm:class:api-versioning
   - urn:ngm:class:api-management
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T23:30:00Z"}
 ---
 
 # OpenAPI
 
-OpenAPI is a language-agnostic, machine-readable specification for describing HTTP-based RESTful APIs. An OpenAPI document defines available endpoints, operations, parameters, request and response schemas, and authentication mechanisms in a single structured file written in YAML or JSON. It enables automated generation of documentation, client SDKs, server stubs, and validation logic, decoupling an API's contract from its implementation.
+OpenAPI, formally the OpenAPI Specification (OAS), is a vendor-neutral, machine-readable format for describing HTTP APIs in a single YAML or JSON document. It records servers, paths, operations, parameters, request and response schemas and security requirements, so that documentation, client libraries, server stubs, tests and gateway configuration can be generated from one contract. It descends from Swagger and is governed by the OpenAPI Initiative under the Linux Foundation.

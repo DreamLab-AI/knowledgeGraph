@@ -9,7 +9,7 @@ maturity: established
 quality: 0
 is-a:
   - urn:ngm:class:bc-protocol-and-consensus
-  - urn:ngm:class:practical-byzantine-fault-tolerance
+  - urn:ngm:class:pbft
 requires:
   - urn:ngm:class:byzantine-fault-tolerance
   - urn:ngm:class:fault-tolerance
@@ -22,7 +22,7 @@ relatedTo:
   - urn:ngm:class:tendermint-consensus
   - urn:ngm:class:gasper-consensus
   - urn:ngm:class:validator-node
-  - urn:ngm:class:byzantine-fault-tolerant-system
+  - urn:ngm:class:byzantine-fault-tolerance
   - urn:ngm:class:double-spending
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---

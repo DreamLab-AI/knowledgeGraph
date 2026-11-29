@@ -10,7 +10,7 @@ quality: 0.7
 is-a:
   - urn:ngm:class:infra-computing-and-cloud
 enables:
-  - urn:ngm:class:microservices-architecture
+  - urn:ngm:class:microservices
   - urn:ngm:class:cloud-native-applications
 contrastsWith:
   - urn:ngm:class:computing-infrastructure

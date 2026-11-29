@@ -340,6 +340,10 @@
     {
       "slug": "central-bank-digital-currency",
       "label": "Central Bank Digital Currency"
+    },
+    {
+      "slug": "federal-reserve",
+      "label": "Federal Reserve"
     }
   ],
   "reviewBinding": {

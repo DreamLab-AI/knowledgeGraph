@@ -132,7 +132,7 @@
         "label": "Camera Calibration"
       },
       {
-        "id": "urn:ngm:class:time-of-flight-sensor",
+        "id": "urn:ngm:class:time-of-flight",
         "label": "Time-of-Flight Sensing"
       }
     ]
@@ -197,7 +197,7 @@
   "inheritedRelations": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:imu",
+        "id": "urn:ngm:class:inertial-measurement-unit",
         "label": "IMU"
       },
       {
@@ -221,8 +221,8 @@
         "label": "Sensor Fusion"
       },
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
       },
       {
         "id": "urn:ngm:class:stereo-camera",
@@ -255,8 +255,8 @@
         "label": "Radar"
       },
       {
-        "id": "urn:ngm:class:actuators",
-        "label": "Actuators"
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
       },
       {
         "id": "urn:ngm:class:control-system",
@@ -281,8 +281,8 @@
         "label": "Point Cloud"
       },
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
       },
       {
         "id": "urn:ngm:class:autonomous-vehicle",
@@ -363,7 +363,7 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       }
     ],
@@ -381,8 +381,8 @@
         "label": "Stereo Camera"
       },
       {
-        "id": "urn:ngm:class:time-of-flight-sensor",
-        "label": "Time-of-Flight Sensor"
+        "id": "urn:ngm:class:time-of-flight",
+        "label": "Time Of Flight"
       },
       {
         "id": "urn:ngm:class:deep-learning",
@@ -461,8 +461,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [

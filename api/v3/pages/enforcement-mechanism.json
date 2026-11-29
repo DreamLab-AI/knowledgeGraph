@@ -456,8 +456,8 @@
         "label": "Financial Risk Management"
       },
       {
-        "id": "urn:ngm:class:ai-governance-and-ethics",
-        "label": "AI Governance and Ethics"
+        "id": "urn:ngm:class:ai-governance",
+        "label": "AI Governance"
       }
     ],
     "uses": [
@@ -578,12 +578,12 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:access-control-system",
-        "label": "Access Control System"
+        "id": "urn:ngm:class:access-control",
+        "label": "Access Control"
       },
       {
-        "id": "urn:ngm:class:ai-risks",
-        "label": "AI Risks"
+        "id": "urn:ngm:class:ai-risk",
+        "label": "AI Risk"
       },
       {
         "id": "urn:ngm:class:algorithmic-bias-and-variance",
@@ -602,12 +602,12 @@
         "label": "Continuous Controls Monitoring"
       },
       {
-        "id": "urn:ngm:class:corporate-governance",
-        "label": "Corporate Governance"
-      },
-      {
         "id": "urn:ngm:class:coso",
         "label": "COSO"
+      },
+      {
+        "id": "urn:ngm:class:cyber-risk-management",
+        "label": "Cyber Risk Management"
       }
     ]
   },
@@ -620,6 +620,10 @@
     {
       "slug": "digital-jurisdiction",
       "label": "Digital Jurisdiction"
+    },
+    {
+      "slug": "enforcement",
+      "label": "Enforcement"
     },
     {
       "slug": "governance-structure",

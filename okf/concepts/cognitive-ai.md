@@ -4,7 +4,7 @@ type: Class
 title: Cognitive AI
 resource: urn:ngm:class:cognitive-ai
 domain: artificial-intelligence
-description: Cognitive AI is the family of artificial-intelligence systems built around cognitively-plausible architectures that explicitly model the components and information-flow of human cognition — working memory, declarative and procedural long-term memory, perception-action loops, attention, production...
+description: "Cognitive AI is artificial intelligence modelled on human mental processes such as reasoning, memory and learning from experience, most precisely realised as cognitive architectures (for example Soar and ACT-R) that fix a set of memories, a knowledge representation, a decision cycle and learning mechanisms, then add task knowledge on top. The term has no single standard definition: it is also used"
 maturity: established
 quality: 0.52
 is-a:
@@ -37,7 +37,6 @@ enables:
   - urn:ngm:class:explainable-reasoning
   - urn:ngm:class:human-machine-teaming
   - urn:ngm:class:intelligent-tutoring-system
-  - urn:ngm:class:decision-support
 dependsOn:
   - urn:ngm:class:cognitive-psychology
   - urn:ngm:class:computational-neuroscience
@@ -65,8 +64,7 @@ uses:
   - urn:ngm:class:production-system
   - urn:ngm:class:semantic-network
   - urn:ngm:class:spreading-activation
-  - urn:ngm:class:vector-embedding
-  - urn:ngm:class:large-language-model
+  - urn:ngm:class:embedding
 supports:
   - urn:ngm:class:cognitive-engineering
   - urn:ngm:class:defence-decision-support
@@ -79,7 +77,6 @@ standardizedBy:
   - urn:ngm:class:aaai-cognitive-systems
   - urn:ngm:class:advances-in-cognitive-systems-journal
   - urn:ngm:class:cognitive-science-society
-  - urn:ngm:class:soar
 relatedTo:
   - urn:ngm:class:commonsense-reasoning
   - urn:ngm:class:embodied-ai
@@ -87,9 +84,9 @@ relatedTo:
   - urn:ngm:class:predictive-processing
   - urn:ngm:class:artificial-general-intelligence
   - urn:ngm:class:neuromorphic-computing
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Cognitive AI
 
-Cognitive AI is the family of artificial-intelligence systems built around cognitively-plausible architectures that explicitly model the components and information-flow of human cognition — working memory, declarative and procedural long-term memory, perception-action loops, attention, production...
+Cognitive AI is artificial intelligence modelled on human mental processes such as reasoning, memory and learning from experience, most precisely realised as cognitive architectures (for example Soar and ACT-R) that fix a set of memories, a knowledge representation, a decision cycle and learning mechanisms, then add task knowledge on top. The term has no single standard definition: it is also used as a commercial label and for research on reasoning, common sense and causal models that deep learning alone is argued to lack.

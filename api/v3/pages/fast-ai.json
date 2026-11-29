@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "fast.ai is a research lab, online course series, and open-source Python deep learning library founded by Jeremy Howard (former president and chief scientist of Kaggle, founder of FastMail and Optimal Decisions Group) and Rachel Thomas (UCSF / University of San Francisco data ics researcher), buil...",
+  "definition": "fast.ai is an independent research and education organisation, founded in 2016 by Jeremy Howard and Rachel Thomas, that aims to make deep learning usable by people without specialist academic training. It is known for its free Practical Deep Learning for Coders courses, the open-source fastai library built on PyTorch, the nbdev notebook-driven development system, and the ULMFiT transfer-learning method. Since November 2024 it has operated as part of the applied research company Answer.AI.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-application",
@@ -180,20 +180,12 @@
         "label": "Label Smoothing"
       },
       {
-        "id": "urn:ngm:class:learning-rate-schedule",
-        "label": "1cycle Learning Rate Schedule"
-      },
-      {
         "id": "urn:ngm:class:discriminative-learning-rates",
         "label": "Discriminative Learning Rates"
       },
       {
         "id": "urn:ngm:class:frozen-unfrozen-fine-tuning",
         "label": "Frozen-Unfrozen Fine-Tuning"
-      },
-      {
-        "id": "urn:ngm:class:mixup",
-        "label": "Mixup Augmentation"
       },
       {
         "id": "urn:ngm:class:test-time-augmentation",
@@ -214,7 +206,7 @@
         "label": "PyTorch Lightning"
       },
       {
-        "id": "urn:ngm:class:transformers",
+        "id": "urn:ngm:class:transformer-architecture",
         "label": "Hugging Face Transformers"
       },
       {
@@ -262,7 +254,7 @@
         "label": "Convolutional Neural Networks"
       },
       {
-        "id": "urn:ngm:class:resnet",
+        "id": "urn:ngm:class:residual-network",
         "label": "ResNet"
       },
       {
@@ -866,10 +858,6 @@
       "label": "Transfer Learning"
     },
     {
-      "slug": "transfer-learning",
-      "label": "Transfer Learning"
-    },
-    {
       "slug": "transfer-learning-workflows",
       "label": "Transfer Learning Workflows"
     },
@@ -944,5 +932,112 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://latent.space/wiki/jeremy-howard/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.fast.ai/posts/2023-12-12-launch.html"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://course.fast.ai/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://course.fast.ai/Lessons/part2.html"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1801.06146"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1810.04805"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2002.04688"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1803.09820"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1710.09412"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1512.00567"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.fast.ai/posts/2019-11-27-nbdev.html"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://nbdev.fast.ai/blog/posts/2022-07-28-nbdev2/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://pypi.org/project/fastai/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://latent.space/wiki/answer-ai-d23c3a77/"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.answer.ai/posts/2024-03-06-fsdp-qlora"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2305.14314"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://fastht.ml/about/"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.answer.ai/"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.fast.ai/posts/2024-11-07-solveit.html"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.answer.ai/posts/2025-10-01-solveit-full.html"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.fast.ai/posts/2026-11-16-solveit-launch/"
+    }
+  ]
 }

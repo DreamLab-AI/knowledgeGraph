@@ -12,7 +12,7 @@ is-a:
 hasPart:
   - urn:ngm:class:path-planning
   - urn:ngm:class:motion-planning
-  - urn:ngm:class:slam
+  - urn:ngm:class:simultaneous-localisation-and-mapping
   - urn:ngm:class:simultaneous-localisation-and-mapping
   - urn:ngm:class:localisation
   - urn:ngm:class:obstacle-avoidance

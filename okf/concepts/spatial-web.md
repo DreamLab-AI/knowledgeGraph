@@ -9,12 +9,16 @@ maturity: emerging
 quality: 0.62
 is-a:
   - urn:ngm:class:spatial-computing
-  - urn:ngm:class:semantic-spatial-web-layer
 hasPart:
   - urn:ngm:class:spatial-anchor
   - urn:ngm:class:geospatial-data
+requires:
+  - urn:ngm:class:spatial-anchor
+  - urn:ngm:class:internet-of-things
 enables:
   - urn:ngm:class:internet-of-things
+  - urn:ngm:class:augmented-reality
+  - urn:ngm:class:immersive-experience
 dependsOn:
   - urn:ngm:class:standards
 bridgesTo:
@@ -25,10 +29,10 @@ uses:
   - urn:ngm:class:knowledge-graph
   - urn:ngm:class:decentralised-identifier
 relatedTo:
-  - urn:ngm:class:spatial-computing
   - urn:ngm:class:augmented-reality
   - urn:ngm:class:mixed-reality
   - urn:ngm:class:digital-twin
+  - urn:ngm:class:sc-platform-and-environment
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

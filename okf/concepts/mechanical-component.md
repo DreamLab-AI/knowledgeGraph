@@ -4,7 +4,7 @@ type: Class
 title: Mechanical Component
 resource: urn:ngm:class:mechanical-component
 domain: robotics
-description: MechanicalComponent is the ontological superclass for all physical structural, kinematic, and power-transmission elements constituting robotic hardware systems.
+description: "A mechanical component in robotics is any physical part that carries load, constrains motion, transmits force or torque, or interfaces with the environment: links and frames, bearings, gear reducers, screws, couplings, springs, cable drives, housings and end-effectors. Unlike software or electronics, its behaviour is bounded by material strength, wear, friction, stiffness and thermal expansion, so"
 maturity: established
 quality: 0.52
 is-a:
@@ -43,7 +43,7 @@ enables:
   - urn:ngm:class:payload-capacity
   - urn:ngm:class:positional-accuracy
   - urn:ngm:class:quasi-direct-drive
-  - urn:ngm:class:series-elastic-actuation
+  - urn:ngm:class:series-elastic-actuator
   - urn:ngm:class:force-control
   - urn:ngm:class:impedance-control
   - urn:ngm:class:robot-dynamics
@@ -64,7 +64,7 @@ implements:
   - urn:ngm:class:harmonic-drive
   - urn:ngm:class:planetary-gearbox
   - urn:ngm:class:quasi-direct-drive
-  - urn:ngm:class:series-elastic-actuation
+  - urn:ngm:class:series-elastic-actuator
   - urn:ngm:class:strain-wave-gearing
 contrastsWith:
   - urn:ngm:class:electronic-component
@@ -94,9 +94,6 @@ supports:
   - urn:ngm:class:surgical-robotics
   - urn:ngm:class:delta-robot
   - urn:ngm:class:soft-robotics
-  - urn:ngm:class:collaborative-systems-modality-robot
-  - urn:ngm:class:industrial-robot
-  - urn:ngm:class:humanoid-robots
 standardizedBy:
   - urn:ngm:class:din-3960-gear-standards
   - urn:ngm:class:ieee-robotics-standards
@@ -107,15 +104,15 @@ standardizedBy:
 relatedTo:
   - urn:ngm:class:additive-manufacturing
   - urn:ngm:class:force-sensing
-  - urn:ngm:class:proprioceptive-sensing
+  - urn:ngm:class:proprioception
   - urn:ngm:class:robot-design
   - urn:ngm:class:topology-optimisation
   - urn:ngm:class:digital-twin
   - urn:ngm:class:human-robot-interaction
   - urn:ngm:class:predictive-maintenance
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:12:19Z"}
 ---
 
 # Mechanical Component
 
-MechanicalComponent is the ontological superclass for all physical structural, kinematic, and power-transmission elements constituting robotic hardware systems.
+A mechanical component in robotics is any physical part that carries load, constrains motion, transmits force or torque, or interfaces with the environment: links and frames, bearings, gear reducers, screws, couplings, springs, cable drives, housings and end-effectors. Unlike software or electronics, its behaviour is bounded by material strength, wear, friction, stiffness and thermal expansion, so it fixes the achievable speed, precision, efficiency, safety and service life of a robot.

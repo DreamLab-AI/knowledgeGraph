@@ -9,7 +9,7 @@ maturity: established
 quality: 0.6
 is-a:
   - urn:ngm:class:telepresence
-  - urn:ngm:class:convergence-concept
+  - urn:ngm:class:convergence
 requires:
   - urn:ngm:class:haptic-feedback-telepresence
   - urn:ngm:class:haptic-feedback-telepresence

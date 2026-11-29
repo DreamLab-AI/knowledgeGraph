@@ -3,8 +3,8 @@ okf_version: "0.2"
 type: Class
 title: Inter-Agent Communication
 resource: urn:ngm:class:inter-agent-communication
-domain: ai
-description: Inter-Agent Communication (IAC) is the set of protocols, message formats, and transport mechanisms through which autonomous software agents exchange information, coordinate tasks, delegate subtasks, share observations, and negotiate commitments in multi-agent systems. It spans classical symbolic AI frameworks (FIPA ACL, KQML) and contemporary LLM-based architectures (Model Context Protocol, Agent2
+domain: artificial-intelligence
+description: "Inter-agent communication is the exchange of messages between autonomous software agents so that they can share information, delegate tasks and coordinate action in a multi-agent system. It is defined by three layers: a content language that says what is expressed, an interaction protocol that sequences exchanges, and a transport that carries them. Early work relied on symbolic agent communication"
 maturity: emerging
 quality: 0.72
 is-a:
@@ -42,12 +42,12 @@ supports:
 relatedTo:
   - urn:ngm:class:agent2-agent-protocol
   - urn:ngm:class:message-passing
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:speech-act-theory
   - urn:ngm:class:semantic-interoperability
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:47:38Z"}
 ---
 
 # Inter-Agent Communication
 
-Inter-Agent Communication (IAC) is the set of protocols, message formats, and transport mechanisms through which autonomous software agents exchange information, coordinate tasks, delegate subtasks, share observations, and negotiate commitments in multi-agent systems. It spans classical symbolic AI frameworks (FIPA ACL, KQML) and contemporary LLM-based architectures (Model Context Protocol, Agent2Agent Protocol, tool-calling schemas), defining the content language (what is expressed), the interaction protocol (how exchanges are sequenced), and the transport layer (how messages are delivered). Effective IAC enables heterogeneous agents built on different underlying models to collaborate without shared internal state, encompassing message authentication, semantic interoperability, context propagation, and trust boundaries between agents of differing capability and provenance.
+Inter-agent communication is the exchange of messages between autonomous software agents so that they can share information, delegate tasks and coordinate action in a multi-agent system. It is defined by three layers: a content language that says what is expressed, an interaction protocol that sequences exchanges, and a transport that carries them. Early work relied on symbolic agent communication languages; current systems use open protocols for agent-to-tool and agent-to-agent traffic between language-model agents.

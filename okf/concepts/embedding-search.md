@@ -3,8 +3,8 @@ okf_version: "0.2"
 type: Class
 title: Embedding Search
 resource: urn:ngm:class:embedding-search
-domain: ai
-description: Embedding search is a retrieval paradigm in which queries and documents are encoded into dense vector representations in a shared semantic space, and similarity—typically measured by cosine distance or dot product—is used to rank and retrieve the most relevant items. Unlike keyword-based search, embedding search captures semantic relatedness, enabling matches on meaning rather than exact lexical o
+domain: artificial-intelligence
+description: Embedding search is a retrieval method in which a neural encoder maps queries and documents (text, images or other media) to dense vectors in a shared space, and results are ranked by vector similarity, usually cosine similarity or inner product. Because relevance is judged on meaning rather than shared words, it finds matches that keyword search misses. Practical systems pair it with an approxima
 maturity: established
 quality: 0.8
 is-a:
@@ -22,7 +22,7 @@ hasPart:
   - urn:ngm:class:vector-store
 requires:
   - urn:ngm:class:vector-search
-  - urn:ngm:class:vector-embedding
+  - urn:ngm:class:embedding
   - urn:ngm:class:vector-database
   - urn:ngm:class:cosine-similarity
   - urn:ngm:class:training-data
@@ -40,9 +40,9 @@ dependsOn:
   - urn:ngm:class:transformer-architecture
   - urn:ngm:class:bert
   - urn:ngm:class:contrastive-learning
-  - urn:ngm:class:embeddings
+  - urn:ngm:class:embedding
 implements:
-  - urn:ngm:class:bi-encoder-architecture
+  - urn:ngm:class:bi-encoder
   - urn:ngm:class:dense-retrieval
   - urn:ngm:class:nearest-neighbor-search
   - urn:ngm:class:reciprocal-rank-fusion
@@ -50,12 +50,12 @@ implements:
 contrastsWith:
   - urn:ngm:class:keyword-search
   - urn:ngm:class:bm25
-  - urn:ngm:class:tf-idf-retrieval
+  - urn:ngm:class:tf-idf
   - urn:ngm:class:boolean-retrieval
   - urn:ngm:class:sparse-representation
   - urn:ngm:class:inverted-index-search
 uses:
-  - urn:ngm:class:vector-embedding
+  - urn:ngm:class:embedding
   - urn:ngm:class:vector-store
   - urn:ngm:class:cosine-similarity
   - urn:ngm:class:inner-product
@@ -81,16 +81,16 @@ standardizedBy:
   - urn:ngm:class:trec
 relatedTo:
   - urn:ngm:class:dense-retrieval
-  - urn:ngm:class:hybrid-retrieval
+  - urn:ngm:class:hybrid-search
   - urn:ngm:class:colbert-late-interaction
   - urn:ngm:class:cross-encoder-reranking
   - urn:ngm:class:reciprocal-rank-fusion
   - urn:ngm:class:knowledge-retrieval
   - urn:ngm:class:large-language-model
   - urn:ngm:class:multimodal-ai-architecture-ai
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:59:51Z"}
 ---
 
 # Embedding Search
 
-Embedding search is a retrieval paradigm in which queries and documents are encoded into dense vector representations in a shared semantic space, and similarity—typically measured by cosine distance or dot product—is used to rank and retrieve the most relevant items. Unlike keyword-based search, embedding search captures semantic relatedness, enabling matches on meaning rather than exact lexical overlap.
+Embedding search is a retrieval method in which a neural encoder maps queries and documents (text, images or other media) to dense vectors in a shared space, and results are ranked by vector similarity, usually cosine similarity or inner product. Because relevance is judged on meaning rather than shared words, it finds matches that keyword search misses. Practical systems pair it with an approximate nearest-neighbour index so that very large collections can be searched in milliseconds.

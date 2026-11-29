@@ -4,7 +4,7 @@ type: Class
 title: Convex Optimisation
 resource: urn:ngm:class:convex-optimisation
 domain: machine-learning
-description: Convex optimisation is the mathematical discipline concerned with minimising convex objective functions over convex feasible sets, exploiting the fundamental property that every local minimum is also a global minimum. This structural guarantee enables the design of polynomial-time algorithms — such as interior-point methods, subgradient descent, and proximal methods — that reliably find exact or n
+description: Convex optimisation is the branch of mathematical optimisation concerned with minimising a convex function over a convex set. Because every local minimum of such a problem is a global minimum, and because duality supplies checkable certificates of optimality, many convex problems can be solved reliably and in polynomial time. Linear, quadratic, second-order cone and semidefinite programmes are its
 maturity: mature
 quality: 0.9
 is-a:
@@ -91,9 +91,9 @@ relatedTo:
   - urn:ngm:class:information-theory
   - urn:ngm:class:statistics
   - urn:ngm:class:control-theory
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T22:00:00Z"}
 ---
 
 # Convex Optimisation
 
-Convex optimisation is the mathematical discipline concerned with minimising convex objective functions over convex feasible sets, exploiting the fundamental property that every local minimum is also a global minimum. This structural guarantee enables the design of polynomial-time algorithms — such as interior-point methods, subgradient descent, and proximal methods — that reliably find exact or near-exact solutions. The field is grounded in convex analysis and duality theory (Lagrangian and Fenchel duality), and underpins a vast range of applications spanning machine learning, signal processing, control systems, finance, and operations research. Canonical problem classes include linear programming, quadratic programming, second-order cone programming, and semidefinite programming.
+Convex optimisation is the branch of mathematical optimisation concerned with minimising a convex function over a convex set. Because every local minimum of such a problem is a global minimum, and because duality supplies checkable certificates of optimality, many convex problems can be solved reliably and in polynomial time. Linear, quadratic, second-order cone and semidefinite programmes are its standard classes, and the framework underlies much of statistics, signal processing, control and machine learning.

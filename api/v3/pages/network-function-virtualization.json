@@ -100,8 +100,8 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:edge-ai",
@@ -114,8 +114,8 @@
         "label": "Container Orchestration"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:openstack",
@@ -123,10 +123,6 @@
       }
     ],
     "supports": [
-      {
-        "id": "urn:ngm:class:5-g-network",
-        "label": "5G Networks"
-      },
       {
         "id": "urn:ngm:class:5-g-network",
         "label": "5G Networks"
@@ -234,8 +230,8 @@
         "label": "Deep Learning"
       },
       {
-        "id": "urn:ngm:class:model-inference",
-        "label": "Model Inference"
+        "id": "urn:ngm:class:inference",
+        "label": "Inference"
       },
       {
         "id": "urn:ngm:class:transfer-learning",
@@ -290,8 +286,8 @@
         "label": "Recurrent Neural Network"
       },
       {
-        "id": "urn:ngm:class:transformers",
-        "label": "Transformers"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       }
     ],
     "contrastsWith": [
@@ -401,7 +397,16 @@
       "label": "Network Architecture"
     }
   ],
-  "backlinks": [],
+  "backlinks": [
+    {
+      "slug": "etsi-isg-ai",
+      "label": "ETSI ISG AI"
+    },
+    {
+      "slug": "etsi-isg-eni",
+      "label": "ETSI ISG ENI"
+    }
+  ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,

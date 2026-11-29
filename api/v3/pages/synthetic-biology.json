@@ -20,10 +20,6 @@
     {
       "id": "urn:ngm:class:ai-research-area",
       "label": "AI Research Area"
-    },
-    {
-      "id": "urn:ngm:class:owl-thing",
-      "label": "owl:Thing"
     }
   ],
   "entityType": "Class",
@@ -183,6 +179,10 @@
       "label": "Adoption of Convergent Technologies"
     },
     {
+      "slug": "artificial-life",
+      "label": "Artificial Life"
+    },
+    {
       "slug": "bio-terror",
       "label": "Bio Terror"
     },
@@ -197,6 +197,10 @@
     {
       "slug": "fda",
       "label": "FDA"
+    },
+    {
+      "slug": "systems-biology",
+      "label": "Systems Biology"
     }
   ],
   "reviewBinding": {

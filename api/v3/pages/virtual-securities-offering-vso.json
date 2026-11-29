@@ -54,7 +54,7 @@
         "label": "Custody Solution"
       },
       {
-        "id": "urn:ngm:class:kyc-aml",
+        "id": "urn:ngm:class:aml-kyc-compliance",
         "label": "KYC/AML System"
       },
       {
@@ -68,20 +68,12 @@
       {
         "id": "urn:ngm:class:smart-contract-platform",
         "label": "Smart Contract Platform"
-      },
-      {
-        "id": "urn:ngm:class:kyc-aml",
-        "label": "KYC/AML System"
-      },
-      {
-        "id": "urn:ngm:class:custody",
-        "label": "Custody Solution"
       }
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:automated-compliance",
-        "label": "Automated Compliance"
+        "id": "urn:ngm:class:compliance-automation",
+        "label": "Compliance Automation"
       },
       {
         "id": "urn:ngm:class:fractional-ownership",
@@ -249,8 +241,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",
@@ -400,8 +392,8 @@
       "label": "24/7 Trading"
     },
     {
-      "slug": "automated-compliance",
-      "label": "Automated Compliance"
+      "slug": "compliance-automation",
+      "label": "Compliance Automation"
     },
     {
       "slug": "compliance-validation-engine",

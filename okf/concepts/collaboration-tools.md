@@ -11,7 +11,7 @@ is-a:
   - urn:ngm:class:software-development
 hasPart:
   - urn:ngm:class:version-control
-  - urn:ngm:class:tc-0002-collaborative-document-editing
+  - urn:ngm:class:collaborative-editing
   - urn:ngm:class:video-conferencing
 requires:
   - urn:ngm:class:network-architecture

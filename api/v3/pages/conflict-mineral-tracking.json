@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Conflict Mineral Tracking denotes the use of blockchain technology to record and verify the provenance of 3TG minerals (tin, tantalum, tungsten, gold) through complex supply chains, ensuring they do not finance armed conflict or human rights abuses in the Democratic Republic of Congo and adjoining regions. Implementations combine immutable custody chains, cryptographic material fingerprinting, and smart-contract-enforced compliance checks to satisfy regulatory obligations including Dodd-Frank Section 1502 and the EU Conflict Minerals Regulation while enabling premium pricing for verified responsible sourcing.",
+  "definition": "Conflict mineral tracking is the practice of recording where tin, tantalum, tungsten and gold (the 3TG minerals) were mined and who handled them, so that buyers can show their purchases did not finance armed groups or human rights abuses in the Democratic Republic of Congo and neighbouring countries. It combines legal due diligence duties, industry audit schemes, physical tagging and, in some programmes, shared digital ledgers.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:network-component",
@@ -70,8 +70,8 @@
         "label": "Permissioned Blockchain"
       },
       {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       },
       {
         "id": "urn:ngm:class:internet-of-things",
@@ -187,6 +187,10 @@
     ],
     "requires": [
       {
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
+      },
+      {
         "id": "urn:ngm:class:cryptographic-hash-function",
         "label": "Cryptographic Hash Function"
       },
@@ -195,28 +199,24 @@
         "label": "Distributed Consensus"
       },
       {
+        "id": "urn:ngm:class:immutability",
+        "label": "Immutability"
+      },
+      {
+        "id": "urn:ngm:class:network-node",
+        "label": "Network Node"
+      },
+      {
+        "id": "urn:ngm:class:node",
+        "label": "Node"
+      },
+      {
         "id": "urn:ngm:class:peer-to-peer-network",
         "label": "Peer-to-Peer Network"
       },
       {
         "id": "urn:ngm:class:hyperparameter-tuning",
         "label": "Hyperparameter Tuning"
-      },
-      {
-        "id": "urn:ngm:class:training-data",
-        "label": "Training Data"
-      },
-      {
-        "id": "urn:ngm:class:communication-protocol",
-        "label": "Communication Protocol"
-      },
-      {
-        "id": "urn:ngm:class:identity-and-access-management",
-        "label": "Identity and Access Management"
-      },
-      {
-        "id": "urn:ngm:class:network-infrastructure",
-        "label": "Network Infrastructure"
       }
     ],
     "enables": [
@@ -245,12 +245,12 @@
         "label": "Internet of Things"
       },
       {
-        "id": "urn:ngm:class:cryptocurrency",
-        "label": "Cryptocurrency"
+        "id": "urn:ngm:class:blockchain-provenance",
+        "label": "Blockchain Provenance"
       },
       {
-        "id": "urn:ngm:class:decentralised-finance",
-        "label": "Decentralised Finance"
+        "id": "urn:ngm:class:cryptocurrency",
+        "label": "Cryptocurrency"
       }
     ],
     "dependsOn": [
@@ -289,11 +289,19 @@
         "label": "Recurrent Neural Network"
       },
       {
-        "id": "urn:ngm:class:transformers",
-        "label": "Transformers"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       }
     ],
     "contrastsWith": [
+      {
+        "id": "urn:ngm:class:centralised-database",
+        "label": "Centralised Database"
+      },
+      {
+        "id": "urn:ngm:class:traditional-financial-system",
+        "label": "Traditional Financial System"
+      },
       {
         "id": "urn:ngm:class:symbolic-ai",
         "label": "Symbolic AI"
@@ -313,32 +321,32 @@
         "label": "Network Infrastructure"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:ai-energy-optimisation",
         "label": "AI Energy Optimisation"
       },
       {
+        "id": "urn:ngm:class:digital-identity",
+        "label": "Digital Identity"
+      },
+      {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
       },
       {
+        "id": "urn:ngm:class:federated-learning",
+        "label": "Federated Learning"
+      },
+      {
+        "id": "urn:ngm:class:supply-chain-management",
+        "label": "Supply Chain Management"
+      },
+      {
         "id": "urn:ngm:class:telecollaboration",
         "label": "Telecollaboration"
-      },
-      {
-        "id": "urn:ngm:class:distributed-training",
-        "label": "Distributed Training"
-      },
-      {
-        "id": "urn:ngm:class:hardware-accelerator",
-        "label": "Hardware Accelerator"
-      },
-      {
-        "id": "urn:ngm:class:ai-assisted-collaboration",
-        "label": "AI-Assisted Collaboration"
       }
     ],
     "uses": [
@@ -351,28 +359,28 @@
         "label": "Network Protocol"
       },
       {
-        "id": "urn:ngm:class:decentralised-identifier",
-        "label": "Decentralised Identifier"
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
       },
       {
-        "id": "urn:ngm:class:loss-function",
-        "label": "Loss Function"
+        "id": "urn:ngm:class:cryptographic-hash",
+        "label": "Cryptographic Hash"
       },
       {
-        "id": "urn:ngm:class:model-weights",
-        "label": "Model Weights"
+        "id": "urn:ngm:class:digital-signature",
+        "label": "Digital Signature"
       },
       {
-        "id": "urn:ngm:class:conflict-free-replicated-data-type",
-        "label": "Conflict-Free Replicated Data Type"
+        "id": "urn:ngm:class:merkle-tree",
+        "label": "Merkle Tree"
       },
       {
-        "id": "urn:ngm:class:end-to-end-encryption",
-        "label": "End-to-End Encryption"
+        "id": "urn:ngm:class:peer-to-peer-network",
+        "label": "Peer-to-Peer Network"
       },
       {
-        "id": "urn:ngm:class:operational-transformation",
-        "label": "Operational Transformation"
+        "id": "urn:ngm:class:public-key-cryptography",
+        "label": "Public Key Cryptography"
       }
     ],
     "supports": [
@@ -391,6 +399,12 @@
       {
         "id": "urn:ngm:class:project-management",
         "label": "Project Management"
+      }
+    ],
+    "standardizedBy": [
+      {
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
       }
     ],
     "partOf": [
@@ -525,5 +539,122 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.sec.gov/Archives/edgar/data/65270/000006527026000020/2026_form_sd.htm"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.sec.gov/Archives/edgar/data/1707925/000162828026038750/a123125exhibit101.htm"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.sec.gov/Archives/edgar/data/39020/000118518526002169/feimsd052726.htm"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.sec.gov/Archives/edgar/data/8858/000000885826000050/avt-20260529xex1d01.htm"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2017/821"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://www.oecd.org/en/publications/2016/04/oecd-due-diligence-guidance-for-responsible-supply-chains-of-minerals-from-conflict-affected-and-high-risk-areas_g1g65996.html"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://legalinstruments.oecd.org/public/doc/268/268.en.pdf"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.responsiblemineralsinitiative.org/responsible-minerals-assurance-process/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.responsiblemineralsinitiative.org/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.responsiblemineralsinitiative.org/media/docs/Mineral%20Due%20Diligence%20FAQs%20&%20Resources.pdf"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.bbc.com/news/articles/cn01k8948v1o"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.lfdecentralizedtrust.org/blog/2020/01/17/conflict-minerals-and-child-labour-enabling-better-business-with-blockchain-traceability"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://emag.directindustry.com/2024/12/13/how-circulor-aims-to-revolutionize-supply-chain-transparency/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.volvocars.com/us/media/press-releases/DEA8C9B27F9A30D5/"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.volvocars.com/intl/media/press-releases/694015D900D5CAE4/"
+    },
+    {
+      "id": "16",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2025/1561"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.lw.com/en/insights/2026/02/eu-sustainability-omnibus-published-in-the-official-journal"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.theafricareport.com/375904/drc-rwanda-rubaya-coltan-mine-at-the-heart-of-m23-financing/"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://impacttransform.org/knowledge-hub/news/suspend-sourcing-minerals-armed-groups-congo/"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://allafrica.com/stories/202504280598.html"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.amnesty.nl/content/uploads/2026/09/DRC-We-didnt-come-to-play-M23-abuses-at-artisanal-mines-and-the-trafficking-of-gold-and-coltan-to-Rwanda.pdf"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://news.metal.com/newscontent/2SZRWF26BIIAT2NY4JYLSCD25FHUTODKCCQ46JQ-smm-analysis-rubaya-ownership-conflict-and-the-global-tantalum-trade"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://iima.ac.in/sites/default/files/2022-11/RMI%20slides%20OECD%20IPC%20Responsible%20Gold%20Meeting%202019eac8.pdf"
+    }
+  ]
 }

@@ -32,7 +32,6 @@ standardizedBy:
   - urn:ngm:class:tcfd
 partOf:
   - urn:ngm:class:sustainability-reporting
-  - urn:ngm:class:sustainability-reporting
 relatedTo:
   - urn:ngm:class:esg
   - urn:ngm:class:carbon-accounting

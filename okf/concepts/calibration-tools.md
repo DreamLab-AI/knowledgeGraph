@@ -15,7 +15,7 @@ enables:
   - urn:ngm:class:mixed-reality
   - urn:ngm:class:augmented-reality
 uses:
-  - urn:ngm:class:imu
+  - urn:ngm:class:inertial-measurement-unit
   - urn:ngm:class:photogrammetry
 supports:
   - urn:ngm:class:optical-tracking

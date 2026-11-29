@@ -11,7 +11,7 @@ is-a:
   - urn:ngm:class:robo-actuation-and-control
   - urn:ngm:class:robotics
 dependsOn:
-  - urn:ngm:class:rb-0048-pid-controller
+  - urn:ngm:class:pid-controller
 contrastsWith:
   - urn:ngm:class:rb-0034-repeatability
   - urn:ngm:class:rb-0036-resolution
@@ -20,8 +20,8 @@ bridgesTo:
 standardizedBy:
   - urn:ngm:class:rb-0087-safety-standard
 relatedTo:
-  - urn:ngm:class:rb-0021-robot-kinematics
-  - urn:ngm:class:rb-0029-inverse-kinematics
+  - urn:ngm:class:robot-kinematics
+  - urn:ngm:class:inverse-kinematics
   - urn:ngm:class:calibration
   - urn:ngm:class:precision
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}

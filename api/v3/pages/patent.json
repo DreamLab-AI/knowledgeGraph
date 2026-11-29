@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A time-limited exclusive right granted by a sovereign authority to an inventor for a novel, inventive, and industrially applicable invention, in exchange for public disclosure of the invention. In the AI and spatial computing landscape, patents protect novel model architectures, training methods, compression algorithms, and hardware accelerators, with global filings exceeding 3.7 million applications annually as of 2024.",
+  "definition": "A patent is a time-limited exclusive right granted by a national or regional authority to an inventor, or their assignee, over a new, inventive and industrially applicable invention, in return for a written public disclosure of how it works. The right allows the owner to stop others making, using, selling or importing the claimed invention without consent. Patents are territorial, so protection must be sought and maintained jurisdiction by jurisdiction.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:infra-legal-and-regulatory",
@@ -48,8 +48,8 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:intellectual-property-rights-framework",
-        "label": "Intellectual Property Rights Framework"
+        "id": "urn:ngm:class:intellectual-property-rights",
+        "label": "Intellectual Property Rights"
       },
       {
         "id": "urn:ngm:class:ai-regulation",
@@ -102,8 +102,8 @@
         "label": "GDPR Compliance"
       },
       {
-        "id": "urn:ngm:class:intellectual-property-rights-framework",
-        "label": "Intellectual Property Rights Framework"
+        "id": "urn:ngm:class:intellectual-property-rights",
+        "label": "Intellectual Property Rights"
       },
       {
         "id": "urn:ngm:class:legal-framework",
@@ -166,16 +166,16 @@
         "label": "Distributed Collaboration"
       },
       {
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
+      },
+      {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
       },
       {
         "id": "urn:ngm:class:spatial-computing",
         "label": "Spatial Computing"
-      },
-      {
-        "id": "urn:ngm:class:autonomous-system",
-        "label": "Autonomous System"
       }
     ],
     "contrastsWith": [
@@ -210,6 +210,12 @@
         "label": "Telecollaboration"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:fault-tolerance",
@@ -230,8 +236,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -256,16 +262,16 @@
         "label": "Edge Computing"
       },
       {
-        "id": "urn:ngm:class:microservices",
-        "label": "Microservices"
+        "id": "urn:ngm:class:infra-computing-and-cloud",
+        "label": "Computing and Cloud"
       },
       {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
+        "id": "urn:ngm:class:infrastructure-as-code",
+        "label": "Infrastructure as Code"
       },
       {
-        "id": "urn:ngm:class:ai-technique",
-        "label": "AI Technique"
+        "id": "urn:ngm:class:kubernetes",
+        "label": "Kubernetes"
       }
     ]
   },
@@ -375,10 +381,6 @@
       "label": "attention mechanisms"
     },
     {
-      "slug": "attention-mechanisms",
-      "label": "Attention mechanisms"
-    },
-    {
       "slug": "autonomous-systems",
       "label": "Autonomous Systems"
     },
@@ -411,8 +413,8 @@
       "label": "Blockchain Patents"
     },
     {
-      "slug": "blockchain-technology",
-      "label": "Blockchain Technology"
+      "slug": "blockchain",
+      "label": "Blockchain"
     },
     {
       "slug": "broadcasting",
@@ -523,10 +525,6 @@
       "label": "Cross-Licensing"
     },
     {
-      "slug": "cross-licensing",
-      "label": "Cross-licensing"
-    },
-    {
       "slug": "decoding",
       "label": "decoding"
     },
@@ -559,8 +557,8 @@
       "label": "distortion"
     },
     {
-      "slug": "distributed-ledger-technology",
-      "label": "Distributed Ledger Technology"
+      "slug": "distributed-ledger",
+      "label": "Distributed Ledger"
     },
     {
       "slug": "doctrine-of-equivalents",
@@ -655,7 +653,7 @@
       "label": "Freedom to Operate Analysis"
     },
     {
-      "slug": "gan",
+      "slug": "generative-adversarial-network",
       "label": "GAN"
     },
     {
@@ -719,10 +717,6 @@
       "label": "image compression"
     },
     {
-      "slug": "image-compression",
-      "label": "Image Compression"
-    },
-    {
       "slug": "image-compression-patents",
       "label": "Image Compression Patents"
     },
@@ -753,10 +747,6 @@
     {
       "slug": "image-transmission",
       "label": "image transmission"
-    },
-    {
-      "slug": "image-transmission",
-      "label": "Image transmission"
     },
     {
       "slug": "image-transmission-patents",
@@ -899,10 +889,6 @@
       "label": "low bitrate transmission"
     },
     {
-      "slug": "low-bitrate-transmission",
-      "label": "low-bitrate transmission"
-    },
-    {
       "slug": "low-bitrates",
       "label": "low bitrates"
     },
@@ -965,10 +951,6 @@
     {
       "slug": "neural-networks",
       "label": "Neural Networks"
-    },
-    {
-      "slug": "neural-networks",
-      "label": "neural networks"
     },
     {
       "slug": "neural-representation-patents",
@@ -1231,8 +1213,8 @@
       "label": "raw image"
     },
     {
-      "slug": "real-time-systems",
-      "label": "real-time systems"
+      "slug": "real-time",
+      "label": "Real Time"
     },
     {
       "slug": "reciprocal-patent-enforcement",
@@ -1295,10 +1277,6 @@
       "label": "Semantic Communication"
     },
     {
-      "slug": "semantic-communication",
-      "label": "semantic communication"
-    },
-    {
       "slug": "semantic-communication-patents",
       "label": "Semantic Communication Patents"
     },
@@ -1357,10 +1335,6 @@
     {
       "slug": "semantic-video-processing",
       "label": "Semantic Video Processing"
-    },
-    {
-      "slug": "semantic-video-processing",
-      "label": "semantic video processing"
     },
     {
       "slug": "settlement-and-licensing-deals",
@@ -1615,20 +1589,12 @@
       "label": "Deep Learning"
     },
     {
-      "slug": "deep-learning",
-      "label": "deep learning"
-    },
-    {
       "slug": "distributed-systems",
       "label": "distributed systems"
     },
     {
       "slug": "edge-computing",
       "label": "Edge Computing"
-    },
-    {
-      "slug": "edge-computing",
-      "label": "edge computing"
     },
     {
       "slug": "federated-learning",
@@ -1645,10 +1611,6 @@
     {
       "slug": "machine-learning",
       "label": "Machine Learning"
-    },
-    {
-      "slug": "machine-learning",
-      "label": "machine learning"
     },
     {
       "slug": "machine-translation",
@@ -1673,10 +1635,6 @@
     {
       "slug": "reinforcement-learning",
       "label": "Reinforcement Learning"
-    },
-    {
-      "slug": "reinforcement-learning",
-      "label": "Reinforcement learning"
     },
     {
       "slug": "signal-processing",
@@ -1712,5 +1670,107 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://www.wto.org/english/docs_e/legal_e/27-trips_01_e.htm"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://www.epo.org/en/legal/epc"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://www.law.cornell.edu/uscode/text/35/101"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://www.law.cornell.edu/uscode/text/35/102"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://www.wipo.int/treaties/en/ip/paris/"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://www.wipo.int/pct/en/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.wipo.int/web-publications/world-intellectual-property-indicators-2025-highlights/en/patents-highlights.html"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.wipo.int/web-publications/pct-yearly-review-executive-summary-2025/en/pct-yearly-review-2025-executive-summary.html"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://supreme.justia.com/cases/federal/us/573/208/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.uspto.gov/sites/default/files/documents/202400567Ex_parte_Desjardins_arp_rehearing_decision.pdf"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.uspto.gov/sites/default/files/documents/smeds-corps.pdf"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.congress.gov/bill/119th-congress/senate-bill/1546"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://supremecourt.uk/uploads/uksc_2024_0131_judgment_1da6c10a83.pdf"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.supremecourt.uk/cases/uksc-2021-0201"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.uspto.gov/sites/default/files/documents/guidance_memo_on_interim_procedure_recission_20250324.pdf"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.uspto.gov/patents/ptab/interim-director-discretionary-process"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.govinfo.gov/content/pkg/FR-2025-10-17/html/2025-19580.htm"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://link.epo.org/web/news-events/news/operation-unitary-patent-system.pdf"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.epo.org/en/news-events/news/select-committee-commends-strong-unitary-patent-uptake-and-sme-engagement"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.dyoung.com/en/knowledgebank/articles/up-upc-statistics-jun2025"
+    }
+  ]
 }

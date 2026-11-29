@@ -4,18 +4,18 @@
   "slug": "adaptive-behaviour",
   "public": true,
   "classIri": "urn:ngm:class:adaptive-behaviour",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Adaptive behaviour refers to the capacity of an agent, system, or organism to modify its actions, strategies, or responses in real time based on feedback from its environment, internal state, or prior experience. In computational and robotics contexts, it describes dynamic adjustment of policies or control laws to optimise performance under changing conditions. The concept underpins reinforcement learning, autonomous agents, and self-organising systems.",
+  "definition": "Adaptive behaviour is the capacity of an organism, agent or engineered system to change its actions, strategies or control rules in response to feedback from its environment, its own state or its past experience, so that performance is maintained or improved under changing conditions. It is studied in cybernetics, ethology and cognitive science, and is realised computationally through feedback control, reinforcement learning, meta-learning and, more recently, in-context adaptation in foundation models.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-research-area",
@@ -104,8 +104,8 @@
         "label": "Agentic AI"
       },
       {
-        "id": "urn:ngm:class:robotic-manipulation",
-        "label": "Robotic Manipulation"
+        "id": "urn:ngm:class:manipulation",
+        "label": "Manipulation"
       },
       {
         "id": "urn:ngm:class:game-ai",
@@ -241,8 +241,8 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:ieee-ras",
-        "label": "IEEE RAS"
+        "id": "urn:ngm:class:ieee-robotics-and-automation-society",
+        "label": "IEEE Robotics And Automation Society"
       },
       {
         "id": "urn:ngm:class:openai-research-organisation",
@@ -256,20 +256,16 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:multi-agent-systems",
+        "id": "urn:ngm:class:multi-agent-system",
         "label": "Multi-Agent Systems"
       },
       {
-        "id": "urn:ngm:class:agent-based-models",
-        "label": "Agent-Based Models"
+        "id": "urn:ngm:class:agent-based-modelling",
+        "label": "Agent-Based Modelling"
       },
       {
         "id": "urn:ngm:class:swarm-intelligence",
         "label": "Swarm Intelligence"
-      },
-      {
-        "id": "urn:ngm:class:cybernetics",
-        "label": "Cybernetics"
       },
       {
         "id": "urn:ngm:class:cognitive-science",
@@ -402,8 +398,8 @@
         "label": "Reward Signal"
       },
       {
-        "id": "urn:ngm:class:dynamical-systems-theory",
-        "label": "Dynamical Systems Theory"
+        "id": "urn:ngm:class:dynamical-systems",
+        "label": "Dynamical Systems"
       },
       {
         "id": "urn:ngm:class:information-theory",
@@ -610,8 +606,8 @@
         "label": "Chaos Theory"
       },
       {
-        "id": "urn:ngm:class:dynamical-systems-theory",
-        "label": "Dynamical Systems Theory"
+        "id": "urn:ngm:class:dynamical-systems",
+        "label": "Dynamical Systems"
       },
       {
         "id": "urn:ngm:class:feedback-control",
@@ -644,8 +640,8 @@
         "label": "Cognitive Architecture"
       },
       {
-        "id": "urn:ngm:class:multi-agent-systems",
-        "label": "Multi-Agent Systems"
+        "id": "urn:ngm:class:multi-agent-system",
+        "label": "Multi-Agent System"
       },
       {
         "id": "urn:ngm:class:neural-network",
@@ -674,8 +670,8 @@
         "label": "International Federation of Automatic Control"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -726,10 +722,6 @@
         "label": "Imitation Learning"
       },
       {
-        "id": "urn:ngm:class:multi-agent-system",
-        "label": "Multi-Agent System"
-      },
-      {
         "id": "urn:ngm:class:reinforcement-learning-from-human-feedback",
         "label": "Reinforcement Learning from Human Feedback"
       },
@@ -740,6 +732,10 @@
       {
         "id": "urn:ngm:class:complex-adaptive-systems",
         "label": "Complex Adaptive Systems"
+      },
+      {
+        "id": "urn:ngm:class:emergence",
+        "label": "Emergence"
       }
     ]
   },
@@ -765,12 +761,8 @@
       "label": "Embodied AI"
     },
     {
-      "slug": "multi-agent-systems",
-      "label": "Multi-Agent Systems"
-    },
-    {
-      "slug": "agent-based-models",
-      "label": "Agent-Based Models"
+      "slug": "agent-based-modelling",
+      "label": "Agent-Based Modelling"
     },
     {
       "slug": "reinforcement-learning",
@@ -809,8 +801,8 @@
       "label": "Autonomous Navigation"
     },
     {
-      "slug": "robotic-manipulation",
-      "label": "Robotic Manipulation"
+      "slug": "manipulation",
+      "label": "Manipulation"
     },
     {
       "slug": "meta-learning",
@@ -975,6 +967,10 @@
       "label": "Control System"
     },
     {
+      "slug": "distribution-shift",
+      "label": "Distribution Shift"
+    },
+    {
       "slug": "emergence",
       "label": "Emergence"
     }
@@ -983,5 +979,167 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://mitpress.mit.edu/9780262730099/cybernetics-or-control-and-communication-in-the-animal-and-the-machine/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1111/j.1439-0310.1963.tb01161.x"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1007/BF00115009"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "http://incompleteideas.net/book/the-book-2nd.html"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1007/BF00992698"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1126/science.275.5306.1593"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1038/nature14236"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1710.02298"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1707.06347"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1801.01290"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/S0004-3702(99)00052-1"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1911.08265"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2301.04104"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1703.03400"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2106.01345"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2210.14215"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1712.01815"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1038/s41586-019-1724-z"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1912.06680"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1910.07113"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1703.06907"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2307.15818"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2205.06175"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://deepmind.google/discover/blog/deepmind-ai-reduces-google-data-centre-cooling-bill-by-40/"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1038/s41586-021-03544-w"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2203.02155"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2501.12948"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2512.16301"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2006.10726"
+    },
+    {
+      "id": "30",
+      "rel": "standard",
+      "resource": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/eu-ai-act-implementation-timeline"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1705.10528"
+    },
+    {
+      "id": "32",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1612.00796"
+    }
+  ]
 }

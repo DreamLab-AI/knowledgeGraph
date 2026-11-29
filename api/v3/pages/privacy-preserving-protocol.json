@@ -53,8 +53,8 @@
         "label": "Pedersen Commitment"
       },
       {
-        "id": "urn:ngm:class:schnorr-signatures",
-        "label": "Schnorr Signatures"
+        "id": "urn:ngm:class:schnorr-signature",
+        "label": "Schnorr Signature"
       }
     ],
     "supports": [
@@ -80,8 +80,8 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:zero-knowledge-proof-zkp",
-        "label": "Zero-Knowledge Proof (ZKP)"
+        "id": "urn:ngm:class:zero-knowledge-proof",
+        "label": "Zero-Knowledge Proof"
       },
       {
         "id": "urn:ngm:class:homomorphic-encryption",
@@ -156,8 +156,20 @@
         "label": "Commitment Scheme"
       },
       {
+        "id": "urn:ngm:class:diffie-hellman-key-exchange",
+        "label": "Diffie-Hellman Key Exchange"
+      },
+      {
+        "id": "urn:ngm:class:ipsec",
+        "label": "IPsec"
+      },
+      {
         "id": "urn:ngm:class:key-exchange",
         "label": "Key Exchange Protocol"
+      },
+      {
+        "id": "urn:ngm:class:transport-layer-security",
+        "label": "TLS (Transport Layer Security)"
       },
       {
         "id": "urn:ngm:class:asymmetric-encryption",
@@ -166,24 +178,20 @@
       {
         "id": "urn:ngm:class:digital-signature",
         "label": "Digital Signature"
-      },
-      {
-        "id": "urn:ngm:class:hash-function",
-        "label": "Hash Function"
-      },
-      {
-        "id": "urn:ngm:class:symmetric-encryption",
-        "label": "Symmetric Encryption"
-      },
-      {
-        "id": "urn:ngm:class:zero-knowledge-proof",
-        "label": "Zero-Knowledge Proof"
       }
     ],
     "requires": [
       {
+        "id": "urn:ngm:class:cryptographic-hash-function",
+        "label": "Cryptographic Hash Functions"
+      },
+      {
         "id": "urn:ngm:class:digital-signature",
         "label": "Digital Signature"
+      },
+      {
+        "id": "urn:ngm:class:encryption",
+        "label": "Encryption"
       },
       {
         "id": "urn:ngm:class:encryption-scheme",
@@ -204,17 +212,13 @@
       {
         "id": "urn:ngm:class:key-management",
         "label": "Key Management"
-      },
-      {
-        "id": "urn:ngm:class:hardware-security-module",
-        "label": "Hardware Security Module"
-      },
-      {
-        "id": "urn:ngm:class:random-number-generation",
-        "label": "Random Number Generation"
       }
     ],
     "enables": [
+      {
+        "id": "urn:ngm:class:authentication",
+        "label": "Authentication"
+      },
       {
         "id": "urn:ngm:class:blockchain-security",
         "label": "Blockchain Security"
@@ -224,28 +228,24 @@
         "label": "Consensus Protocol"
       },
       {
+        "id": "urn:ngm:class:kerberos",
+        "label": "Kerberos"
+      },
+      {
+        "id": "urn:ngm:class:key-exchange",
+        "label": "Key Exchange"
+      },
+      {
+        "id": "urn:ngm:class:non-repudiation",
+        "label": "Non-Repudiation"
+      },
+      {
         "id": "urn:ngm:class:privacy-preservation",
         "label": "Privacy Preservation"
       },
       {
         "id": "urn:ngm:class:zero-knowledge-proof",
         "label": "Zero-Knowledge Proof"
-      },
-      {
-        "id": "urn:ngm:class:authentication",
-        "label": "Authentication"
-      },
-      {
-        "id": "urn:ngm:class:cryptographic-protocol",
-        "label": "Cryptographic Protocol"
-      },
-      {
-        "id": "urn:ngm:class:digital-asset",
-        "label": "Digital Asset"
-      },
-      {
-        "id": "urn:ngm:class:digital-identity",
-        "label": "Digital Identity"
       }
     ],
     "dependsOn": [
@@ -284,12 +284,20 @@
     ],
     "implements": [
       {
+        "id": "urn:ngm:class:message-authentication-code",
+        "label": "Message Authentication Codes"
+      },
+      {
         "id": "urn:ngm:class:security-framework",
         "label": "Security Framework"
       },
       {
         "id": "urn:ngm:class:trust-model",
         "label": "Trust Model"
+      },
+      {
+        "id": "urn:ngm:class:zero-knowledge-proof",
+        "label": "Zero-Knowledge Proofs"
       },
       {
         "id": "urn:ngm:class:blockchain",
@@ -301,6 +309,10 @@
       }
     ],
     "contrastsWith": [
+      {
+        "id": "urn:ngm:class:obfuscation",
+        "label": "Obfuscation"
+      },
       {
         "id": "urn:ngm:class:post-quantum-cryptography",
         "label": "Post-Quantum Cryptography"
@@ -328,16 +340,24 @@
       {
         "id": "urn:ngm:class:self-organisation",
         "label": "Self-Organisation"
-      },
-      {
-        "id": "urn:ngm:class:application-layer",
-        "label": "Application Layer"
       }
     ],
     "bridgesTo": [
       {
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
+      },
+      {
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
+      },
+      {
         "id": "urn:ngm:class:multi-party-computation",
         "label": "Multi-Party Computation"
+      },
+      {
+        "id": "urn:ngm:class:network-security",
+        "label": "Network Security"
       },
       {
         "id": "urn:ngm:class:post-quantum-cryptography",
@@ -352,23 +372,15 @@
         "label": "Machine Learning"
       },
       {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
-      },
-      {
         "id": "urn:ngm:class:decentralised-identity",
         "label": "Decentralised Identity"
-      },
-      {
-        "id": "urn:ngm:class:federated-learning",
-        "label": "Federated Learning"
-      },
-      {
-        "id": "urn:ngm:class:ai-governance-law-and-privacy",
-        "label": "AI Governance Law and Privacy"
       }
     ],
     "uses": [
+      {
+        "id": "urn:ngm:class:asymmetric-encryption",
+        "label": "Asymmetric Key Cryptography"
+      },
       {
         "id": "urn:ngm:class:ecdsa",
         "label": "ECDSA"
@@ -382,8 +394,8 @@
         "label": "HMAC"
       },
       {
-        "id": "urn:ngm:class:schnorr-signature",
-        "label": "Schnorr Signature"
+        "id": "urn:ngm:class:symmetric-encryption",
+        "label": "Symmetric Key Cryptography"
       },
       {
         "id": "urn:ngm:class:cryptographic-primitive",
@@ -392,12 +404,24 @@
       {
         "id": "urn:ngm:class:digital-certificate",
         "label": "Digital Certificate"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
       {
+        "id": "urn:ngm:class:data-integrity",
+        "label": "Data Integrity"
+      },
+      {
         "id": "urn:ngm:class:digital-asset",
         "label": "Digital Asset"
+      },
+      {
+        "id": "urn:ngm:class:network-security",
+        "label": "Network Security"
       },
       {
         "id": "urn:ngm:class:smart-contract",
@@ -418,17 +442,17 @@
       {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
-      },
-      {
-        "id": "urn:ngm:class:decentralised-application",
-        "label": "Decentralised Application"
-      },
-      {
-        "id": "urn:ngm:class:privacy-framework",
-        "label": "Privacy Framework"
       }
     ],
     "standardizedBy": [
+      {
+        "id": "urn:ngm:class:ietf",
+        "label": "IETF"
+      },
+      {
+        "id": "urn:ngm:class:nist",
+        "label": "NIST"
+      },
       {
         "id": "urn:ngm:class:nist-post-quantum-cryptography",
         "label": "NIST Post-Quantum Cryptography"
@@ -440,14 +464,6 @@
       {
         "id": "urn:ngm:class:iso-iec",
         "label": "ISO/IEC"
-      },
-      {
-        "id": "urn:ngm:class:nist",
-        "label": "NIST"
-      },
-      {
-        "id": "urn:ngm:class:ietf",
-        "label": "IETF"
       },
       {
         "id": "urn:ngm:class:iso-27001",
@@ -482,6 +498,14 @@
         "label": "Digital Infrastructure"
       },
       {
+        "id": "urn:ngm:class:formal-verification",
+        "label": "Formal Verification"
+      },
+      {
+        "id": "urn:ngm:class:post-quantum-cryptography",
+        "label": "Post-Quantum Cryptography"
+      },
+      {
         "id": "urn:ngm:class:multi-party-computation",
         "label": "Multi-Party Computation"
       },
@@ -496,22 +520,14 @@
       {
         "id": "urn:ngm:class:network-security",
         "label": "Network Security"
-      },
-      {
-        "id": "urn:ngm:class:threat-model",
-        "label": "Threat Model"
-      },
-      {
-        "id": "urn:ngm:class:supply-chain-security",
-        "label": "Supply Chain Security"
       }
     ]
   },
   "wikilinks": [],
   "backlinks": [
     {
-      "slug": "zero-knowledge-proof-zkp",
-      "label": "Zero-Knowledge Proof (ZKP)"
+      "slug": "zero-knowledge-proof",
+      "label": "Zero-Knowledge Proof"
     }
   ],
   "reviewBinding": {

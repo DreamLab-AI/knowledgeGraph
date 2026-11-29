@@ -4,7 +4,7 @@
   "slug": "mind-uploading",
   "public": true,
   "classIri": "urn:ngm:class:mind-uploading",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
@@ -28,7 +28,7 @@
   ],
   "entityType": "Class",
   "qualityScore": 0.72,
-  "maturity": "experimental",
+  "maturity": "emerging",
   "relationships": {
     "hasPart": [],
     "requires": [],
@@ -103,11 +103,6 @@
       "id": "urn:ngm:class:machine-learning",
       "label": "Machine Learning",
       "slug": "machine-learning"
-    },
-    {
-      "id": "urn:ngm:class:machine-learning-discipline-models",
-      "label": "Machine Learning Models",
-      "slug": "machine-learning-discipline-models"
     },
     {
       "id": "urn:ngm:class:model",
@@ -259,7 +254,7 @@
     ],
     "implements": [
       {
-        "id": "urn:ngm:class:chain-of-thought-reasoning",
+        "id": "urn:ngm:class:chain-of-thought",
         "label": "Chain-of-Thought Reasoning"
       },
       {
@@ -283,12 +278,12 @@
         "label": "Scaling Hypothesis"
       },
       {
-        "id": "urn:ngm:class:statistical-learning-theory",
-        "label": "Statistical Learning Theory"
-      },
-      {
         "id": "urn:ngm:class:reinforcement-learning",
         "label": "Reinforcement Learning"
+      },
+      {
+        "id": "urn:ngm:class:statistical-learning-theory",
+        "label": "Statistical Learning Theory"
       }
     ],
     "contrastsWith": [
@@ -317,12 +312,12 @@
         "label": "Edge AI"
       },
       {
-        "id": "urn:ngm:class:task-specific-model",
-        "label": "Task-Specific Model"
+        "id": "urn:ngm:class:open-source-ai",
+        "label": "Open-Source AI Models"
       },
       {
-        "id": "urn:ngm:class:rule-based-systems",
-        "label": "Rule-Based System"
+        "id": "urn:ngm:class:small-language-models",
+        "label": "Small Language Models"
       }
     ],
     "bridgesTo": [
@@ -343,20 +338,20 @@
         "label": "Telecollaboration"
       },
       {
+        "id": "urn:ngm:class:ai-governance",
+        "label": "AI Governance"
+      },
+      {
+        "id": "urn:ngm:class:international-ai-cooperation",
+        "label": "International AI Cooperation"
+      },
+      {
         "id": "urn:ngm:class:ai-alignment",
         "label": "AI Alignment"
       },
       {
         "id": "urn:ngm:class:compute-governance",
         "label": "Compute Governance"
-      },
-      {
-        "id": "urn:ngm:class:generative-ai",
-        "label": "Generative AI"
-      },
-      {
-        "id": "urn:ngm:class:self-supervised-learning",
-        "label": "Self-Supervised Learning"
       }
     ],
     "uses": [
@@ -415,16 +410,16 @@
         "label": "Existential Risk Studies"
       },
       {
+        "id": "urn:ngm:class:ai-alignment",
+        "label": "AI Alignment"
+      },
+      {
         "id": "urn:ngm:class:ai-safety",
         "label": "AI Safety"
       },
       {
-        "id": "urn:ngm:class:agentic-workflow",
-        "label": "Agentic Workflow"
-      },
-      {
-        "id": "urn:ngm:class:multimodal-ai-architecture-ai",
-        "label": "Multimodal AI"
+        "id": "urn:ngm:class:frontier-model-evaluation",
+        "label": "Frontier Model Evaluation"
       }
     ],
     "standardizedBy": [
@@ -453,8 +448,8 @@
         "label": "Frontier Model Forum"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:alan-turing-institute",
@@ -477,8 +472,24 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:agi-timelines",
+        "label": "AGI Timelines"
+      },
+      {
         "id": "urn:ngm:class:ai-alignment",
         "label": "AI Alignment"
+      },
+      {
+        "id": "urn:ngm:class:ai-safety",
+        "label": "AI Safety"
+      },
+      {
+        "id": "urn:ngm:class:autonomous-system",
+        "label": "Autonomous System"
+      },
+      {
+        "id": "urn:ngm:class:cognitive-science",
+        "label": "Cognitive Science"
       },
       {
         "id": "urn:ngm:class:existential-risk",
@@ -489,24 +500,8 @@
         "label": "Foundation Model"
       },
       {
-        "id": "urn:ngm:class:frontier-ai",
-        "label": "Frontier AI"
-      },
-      {
-        "id": "urn:ngm:class:recursive-self-improvement",
-        "label": "Recursive Self-Improvement"
-      },
-      {
-        "id": "urn:ngm:class:superintelligence",
-        "label": "Superintelligence"
-      },
-      {
-        "id": "urn:ngm:class:transformative-ai",
-        "label": "Transformative AI"
-      },
-      {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
+        "id": "urn:ngm:class:intelligence-explosion",
+        "label": "Intelligence Explosion"
       }
     ]
   },

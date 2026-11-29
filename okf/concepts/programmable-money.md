@@ -4,7 +4,7 @@ type: Class
 title: Programmable Money
 resource: urn:ngm:class:programmable-money
 domain: blockchain
-description: Programmable Money is a form of digital currency in which the conditions governing the creation, transfer, and use of monetary units are encoded as executable logic—typically within smart contracts on a public or permissioned blockchain—and enforced autonomously without requiring trusted intermediaries. This enables payment instruments that can embed compliance rules, spending constraints, vesting
+description: "Programmable money is digital money whose creation, transfer or redemption is governed by executable code rather than by an intermediary's manual processing. Conditions such as allow-lists, time locks, spending limits, escrow release or automated liquidation are checked by software at the moment of payment. It covers tokenised bank deposits, regulated stablecoins, decentralised-finance tokens and "
 maturity: emerging
 quality: 0.73
 is-a:
@@ -18,36 +18,33 @@ requires:
   - urn:ngm:class:blockchain
   - urn:ngm:class:tokenization
   - urn:ngm:class:consensus-mechanism
-  - urn:ngm:class:tokenization
 enables:
-  - urn:ngm:class:decentralized-finance-de-fi
+  - urn:ngm:class:decentralised-finance
   - urn:ngm:class:payment-system
   - urn:ngm:class:automated-market-maker
   - urn:ngm:class:atomic-swap
   - urn:ngm:class:delivery-versus-payment
 dependsOn:
   - urn:ngm:class:cryptographic-hash-function
-  - urn:ngm:class:distributed-ledger-technology
+  - urn:ngm:class:distributed-ledger
   - urn:ngm:class:digital-identity
 contrastsWith:
   - urn:ngm:class:fiat-currency
   - urn:ngm:class:commodity-money
   - urn:ngm:class:money
-  - urn:ngm:class:money
 bridgesTo:
   - urn:ngm:class:algorithmic-governance
   - urn:ngm:class:machine-economy
-  - urn:ngm:class:multi-agent-systems
+  - urn:ngm:class:multi-agent-system
 relatedTo:
   - urn:ngm:class:monetary-policy
   - urn:ngm:class:financial-regulation
   - urn:ngm:class:liquidity
   - urn:ngm:class:decentralised-autonomous-organisation
-  - urn:ngm:class:decentralised-autonomous-organisation
   - urn:ngm:class:supply-chain-finance
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Programmable Money
 
-Programmable Money is a form of digital currency in which the conditions governing the creation, transfer, and use of monetary units are encoded as executable logic—typically within smart contracts on a public or permissioned blockchain—and enforced autonomously without requiring trusted intermediaries. This enables payment instruments that can embed compliance rules, spending constraints, vesting schedules, or multi-party approval workflows directly into the currency itself, transforming money from a passive bearer instrument into an active, self-enforcing contractual construct. Central bank digital currencies (CBDCs), tokenised commercial bank deposits, DeFi stablecoins, and protocol-native assets are all instances of programmable money at different points on the decentralisation and trust spectrum. The paradigm extends the concept of money from a static store of value and medium of exchange into a substrate for encoding and automating financial relationships.
+Programmable money is digital money whose creation, transfer or redemption is governed by executable code rather than by an intermediary's manual processing. Conditions such as allow-lists, time locks, spending limits, escrow release or automated liquidation are checked by software at the moment of payment. It covers tokenised bank deposits, regulated stablecoins, decentralised-finance tokens and central bank digital currencies, and ranges from programmable payments to restrictions on the money itself.

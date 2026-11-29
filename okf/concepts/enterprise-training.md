@@ -8,9 +8,9 @@ description: Enterprise Training in spatial computing is the use of immersive vi
 maturity: emerging
 quality: 0.62
 is-a:
-  - urn:ngm:class:immersive-experiences
+  - urn:ngm:class:immersive-experience
 requires:
-  - urn:ngm:class:immersive-experiences
+  - urn:ngm:class:immersive-experience
   - urn:ngm:class:simulation
 enables:
   - urn:ngm:class:workforce-development
@@ -30,7 +30,7 @@ supports:
   - urn:ngm:class:workforce-development
   - urn:ngm:class:learning-management-system
 partOf:
-  - urn:ngm:class:immersive-experiences
+  - urn:ngm:class:immersive-experience
 relatedTo:
   - urn:ngm:class:digital-twin
   - urn:ngm:class:learning-management-system

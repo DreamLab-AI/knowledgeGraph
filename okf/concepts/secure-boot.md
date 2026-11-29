@@ -32,7 +32,6 @@ supports:
 standardizedBy:
   - urn:ngm:class:standards
 relatedTo:
-  - urn:ngm:class:security
   - urn:ngm:class:firmware
   - urn:ngm:class:cryptography
   - urn:ngm:class:hardware

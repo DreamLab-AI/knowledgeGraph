@@ -213,8 +213,8 @@
     ],
     "partOf": [
       {
-        "id": "urn:ngm:class:model-training-pipeline",
-        "label": "Model Training Pipeline"
+        "id": "urn:ngm:class:training-pipeline",
+        "label": "Training Pipeline"
       }
     ],
     "relatedTo": [
@@ -235,10 +235,6 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
       },
@@ -249,14 +245,18 @@
       {
         "id": "urn:ngm:class:ai-technique",
         "label": "AI Technique"
+      },
+      {
+        "id": "urn:ngm:class:responsible-ai",
+        "label": "Responsible AI"
       }
     ]
   },
   "wikilinks": [],
   "backlinks": [
     {
-      "slug": "gaussian-splatting",
-      "label": "Gaussian Splatting"
+      "slug": "3-d-gaussian-splatting",
+      "label": "3D Gaussian Splatting"
     }
   ],
   "reviewBinding": {

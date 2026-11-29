@@ -14,7 +14,6 @@ is-a:
 requires:
   - urn:ngm:class:assistive-technology-integration
   - urn:ngm:class:user-research
-  - urn:ngm:class:user-research
 enables:
   - urn:ngm:class:inclusive-participation
   - urn:ngm:class:regulatory-compliance

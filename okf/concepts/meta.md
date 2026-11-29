@@ -9,7 +9,6 @@ maturity: established
 quality: 0.6
 is-a:
   - urn:ngm:class:sc-platform-and-environment
-  - urn:ngm:class:owl-thing
 enables:
   - urn:ngm:class:metaverse
 bridgesTo:

@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "OpenAPI is a language-agnostic, machine-readable specification for describing HTTP-based RESTful APIs. An OpenAPI document defines available endpoints, operations, parameters, request and response schemas, and authentication mechanisms in a single structured file written in YAML or JSON. It enables automated generation of documentation, client SDKs, server stubs, and validation logic, decoupling an API's contract from its implementation.",
+  "definition": "OpenAPI, formally the OpenAPI Specification (OAS), is a vendor-neutral, machine-readable format for describing HTTP APIs in a single YAML or JSON document. It records servers, paths, operations, parameters, request and response schemas and security requirements, so that documentation, client libraries, server stubs, tests and gateway configuration can be generated from one contract. It descends from Swagger and is governed by the OpenAPI Initiative under the Linux Foundation.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:api",
@@ -42,8 +42,8 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:http-protocol",
-        "label": "HTTP Protocol"
+        "id": "urn:ngm:class:http",
+        "label": "HTTP"
       },
       {
         "id": "urn:ngm:class:rest",
@@ -239,6 +239,10 @@
   "inheritedRelations": {
     "hasPart": [
       {
+        "id": "urn:ngm:class:rest-api",
+        "label": "REST API"
+      },
+      {
         "id": "urn:ngm:class:versioning-system",
         "label": "Versioning"
       },
@@ -265,10 +269,6 @@
       {
         "id": "urn:ngm:class:distributed-system",
         "label": "Distributed System"
-      },
-      {
-        "id": "urn:ngm:class:edge-computing",
-        "label": "Edge Computing"
       }
     ],
     "requires": [
@@ -277,11 +277,11 @@
         "label": "Authentication"
       },
       {
-        "id": "urn:ngm:class:communication-protocols",
-        "label": "Communication Protocols"
+        "id": "urn:ngm:class:communication-protocol",
+        "label": "Communication Protocol"
       },
       {
-        "id": "urn:ngm:class:data-serialization",
+        "id": "urn:ngm:class:serialisation",
         "label": "Data Serialisation"
       },
       {
@@ -307,6 +307,10 @@
     ],
     "enables": [
       {
+        "id": "urn:ngm:class:rest-api",
+        "label": "REST API"
+      },
+      {
         "id": "urn:ngm:class:service-integration",
         "label": "Service Integration"
       },
@@ -315,20 +319,12 @@
         "label": "Component Integration"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
-      },
-      {
-        "id": "urn:ngm:class:system-interoperability",
-        "label": "System Interoperability"
-      },
-      {
         "id": "urn:ngm:class:api-gateway",
         "label": "API Gateway"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:platform-engineering",
@@ -337,9 +333,21 @@
       {
         "id": "urn:ngm:class:system-integration",
         "label": "System Integration"
+      },
+      {
+        "id": "urn:ngm:class:testing-infrastructure",
+        "label": "Testing Infrastructure"
       }
     ],
     "dependsOn": [
+      {
+        "id": "urn:ngm:class:http",
+        "label": "HTTP"
+      },
+      {
+        "id": "urn:ngm:class:network-protocol",
+        "label": "Network Protocol"
+      },
       {
         "id": "urn:ngm:class:identity-and-access-management",
         "label": "Identity and Access Management"
@@ -359,11 +367,19 @@
         "label": "GraphQL"
       },
       {
+        "id": "urn:ngm:class:interface",
+        "label": "Interface"
+      },
+      {
         "id": "urn:ngm:class:rest",
         "label": "REST"
       }
     ],
     "contrastsWith": [
+      {
+        "id": "urn:ngm:class:graphics-pipeline",
+        "label": "Graphics Pipeline"
+      },
       {
         "id": "urn:ngm:class:proprietary-interface",
         "label": "Proprietary Interface"
@@ -383,8 +399,8 @@
         "label": "HTTP"
       },
       {
-        "id": "urn:ngm:class:interoperability-standards",
-        "label": "Interoperability Standards"
+        "id": "urn:ngm:class:interoperability-standard",
+        "label": "Interoperability Standard"
       },
       {
         "id": "urn:ngm:class:smart-contract",
@@ -395,8 +411,8 @@
         "label": "Spatial Computing"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:spatial-computing-runtime",
@@ -421,8 +437,8 @@
         "label": "OAuth"
       },
       {
-        "id": "urn:ngm:class:http-protocol",
-        "label": "HTTP Protocol"
+        "id": "urn:ngm:class:software-engineering",
+        "label": "Software Engineering"
       },
       {
         "id": "urn:ngm:class:containerisation",
@@ -447,6 +463,10 @@
     ],
     "supports": [
       {
+        "id": "urn:ngm:class:edge-computing",
+        "label": "Edge Computing"
+      },
+      {
         "id": "urn:ngm:class:api-gateway",
         "label": "API Gateway"
       },
@@ -469,8 +489,8 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:interoperability-standards",
-        "label": "Interoperability Standards"
+        "id": "urn:ngm:class:interoperability-standard",
+        "label": "Interoperability Standard"
       },
       {
         "id": "urn:ngm:class:etsi",
@@ -501,14 +521,28 @@
         "label": "ACM"
       }
     ],
+    "partOf": [
+      {
+        "id": "urn:ngm:class:software-architecture",
+        "label": "Software Architecture"
+      }
+    ],
     "relatedTo": [
       {
         "id": "urn:ngm:class:geospatial-interface-protocol",
         "label": "Geospatial Interface Protocol"
       },
       {
+        "id": "urn:ngm:class:interface",
+        "label": "Interface"
+      },
+      {
         "id": "urn:ngm:class:rate-limiting",
         "label": "Rate Limiting"
+      },
+      {
+        "id": "urn:ngm:class:scalability",
+        "label": "Scalability"
       },
       {
         "id": "urn:ngm:class:software-architecture",
@@ -525,14 +559,6 @@
       {
         "id": "urn:ngm:class:data-management",
         "label": "Data Management"
-      },
-      {
-        "id": "urn:ngm:class:infra-security-and-identity",
-        "label": "Security and Identity"
-      },
-      {
-        "id": "urn:ngm:class:distributed-system",
-        "label": "Distributed System"
       }
     ]
   },
@@ -547,5 +573,72 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://spec.openapis.org/oas/v3.2.0.html"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://spec.openapis.org/oas/"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://cloudparts.dev/technologies/openapi/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/OpenAPI_Specification"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.linuxfoundation.org/press/press-release/new-collaborative-project-to-extend-swagger-specification-for-building-connected-applications-and-services"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://openapis.org/faq/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://openapis.org/blog/2025/10/01/openapi-initiative-newsletter-september-2025/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://openapis.org/blog/2025/09/23/announcing-openapi-v3-2/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://openapis.org/blog/2025/12/04/openapi-initiative-newsletter-december-2025/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://cloudparts.dev/foundations/openapi-initiative/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://openapis.org/blog/2026/06/09/openapi-initiative-newsletter-june-2026/"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://spec.openapis.org/arazzo/latest.html"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://openapis.org/blog/2026/02/10/openapi-initiative-newsletter-february-2026/"
+    }
+  ]
 }

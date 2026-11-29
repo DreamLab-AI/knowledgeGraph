@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "BM25 (Best Match 25) is a probabilistic bag-of-words ranking function used in information retrieval to score documents against a query based on term frequency saturation, document length normalisation, and inverse document frequency weighting. Derived from the BM family of retrieval functions developed at the Robertson-Sp\u00e4rck Jones framework in the 1970s-1990s, BM25 extends TF-IDF by applying a saturation parameter (k1) that prevents very high term frequencies from dominating relevance scores and a length normalisation parameter (b) that adjusts for document verbosity. It remains the dominant sparse lexical retrieval baseline in modern information retrieval systems.",
+  "definition": "BM25 (Best Match 25, also Okapi BM25) is a bag-of-words ranking function from probabilistic information retrieval. It scores each document against a query by summing, over the query terms, an inverse-document-frequency weight multiplied by a saturating, length-normalised term-frequency component. It needs no training data, runs over an inverted index, and is the default lexical scorer in Lucene-based engines and the standard baseline for retrieval research.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:search-algorithm",
@@ -74,10 +74,6 @@
         "label": "Document Corpus"
       },
       {
-        "id": "urn:ngm:class:tokenization",
-        "label": "Tokenisation"
-      },
-      {
         "id": "urn:ngm:class:natural-language-processing",
         "label": "Natural Language Processing"
       },
@@ -88,16 +84,16 @@
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:retrieval-augmented-generation-rag",
-        "label": "Retrieval Augmented Generation - RAG"
+        "id": "urn:ngm:class:retrieval-augmented-generation",
+        "label": "Retrieval-Augmented Generation"
       },
       {
         "id": "urn:ngm:class:enterprise-search",
         "label": "Enterprise Search"
       },
       {
-        "id": "urn:ngm:class:hybrid-retrieval",
-        "label": "Hybrid Retrieval"
+        "id": "urn:ngm:class:hybrid-search",
+        "label": "Hybrid Search"
       },
       {
         "id": "urn:ngm:class:keyword-search",
@@ -162,8 +158,8 @@
         "label": "Dense Retrieval"
       },
       {
-        "id": "urn:ngm:class:embeddings",
-        "label": "Embeddings"
+        "id": "urn:ngm:class:embedding",
+        "label": "Embedding"
       },
       {
         "id": "urn:ngm:class:dense-passage-retrieval",
@@ -196,10 +192,6 @@
       {
         "id": "urn:ngm:class:inverted-index",
         "label": "Inverted Index"
-      },
-      {
-        "id": "urn:ngm:class:tokenization",
-        "label": "Tokenisation"
       },
       {
         "id": "urn:ngm:class:tf-idf",
@@ -253,10 +245,6 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:information-retrieval",
-        "label": "Information Retrieval"
-      },
-      {
         "id": "urn:ngm:class:search-index",
         "label": "Search Index"
       },
@@ -297,10 +285,6 @@
         "label": "Vector Database"
       },
       {
-        "id": "urn:ngm:class:keyword-search",
-        "label": "Keyword Search"
-      },
-      {
         "id": "urn:ngm:class:ai-search",
         "label": "AI Search"
       },
@@ -335,8 +319,28 @@
   "inheritedRelations": {
     "hasPart": [
       {
+        "id": "urn:ngm:class:a-star-algorithm",
+        "label": "A-Star Algorithm"
+      },
+      {
+        "id": "urn:ngm:class:breadth-first-search",
+        "label": "Breadth-First Search"
+      },
+      {
+        "id": "urn:ngm:class:depth-first-search",
+        "label": "Depth-First Search"
+      },
+      {
         "id": "urn:ngm:class:informed-search",
         "label": "Informed Search"
+      },
+      {
+        "id": "urn:ngm:class:minimax-algorithm",
+        "label": "Minimax Algorithm"
+      },
+      {
+        "id": "urn:ngm:class:monte-carlo-tree-search",
+        "label": "Monte Carlo Tree Search"
       },
       {
         "id": "urn:ngm:class:query-processing",
@@ -345,29 +349,17 @@
       {
         "id": "urn:ngm:class:relevance-ranking",
         "label": "Relevance Ranking"
-      },
-      {
-        "id": "urn:ngm:class:computer-vision",
-        "label": "Computer Vision"
-      },
-      {
-        "id": "urn:ngm:class:deep-learning",
-        "label": "Deep Learning"
-      },
-      {
-        "id": "urn:ngm:class:federated-learning",
-        "label": "Federated Learning"
-      },
-      {
-        "id": "urn:ngm:class:generative-ai",
-        "label": "Generative AI"
-      },
-      {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
       }
     ],
     "requires": [
+      {
+        "id": "urn:ngm:class:graph-theory",
+        "label": "Graph Theory"
+      },
+      {
+        "id": "urn:ngm:class:heuristic-methods",
+        "label": "Heuristic Functions"
+      },
       {
         "id": "urn:ngm:class:state-space",
         "label": "State Space"
@@ -391,10 +383,6 @@
       {
         "id": "urn:ngm:class:computational-infrastructure",
         "label": "Computational Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:neural-network",
-        "label": "Neural Network"
       }
     ],
     "enables": [
@@ -415,23 +403,31 @@
         "label": "Navigation"
       },
       {
+        "id": "urn:ngm:class:pathfinding",
+        "label": "Pathfinding"
+      },
+      {
         "id": "urn:ngm:class:planning",
         "label": "Planning"
       },
       {
+        "id": "urn:ngm:class:planning-and-scheduling",
+        "label": "Planning and Scheduling"
+      },
+      {
         "id": "urn:ngm:class:question-answering",
         "label": "Question Answering"
-      },
-      {
-        "id": "urn:ngm:class:recommendation-system",
-        "label": "Recommendation System"
-      },
-      {
-        "id": "urn:ngm:class:retrieval-augmented-generation",
-        "label": "Retrieval-Augmented Generation"
       }
     ],
     "dependsOn": [
+      {
+        "id": "urn:ngm:class:optimisation",
+        "label": "Optimization"
+      },
+      {
+        "id": "urn:ngm:class:state-space-representation",
+        "label": "State Space Representation"
+      },
       {
         "id": "urn:ngm:class:corpus",
         "label": "Corpus"
@@ -465,6 +461,10 @@
       {
         "id": "urn:ngm:class:depth-first-search",
         "label": "Depth-First Search"
+      },
+      {
+        "id": "urn:ngm:class:dynamic-programming",
+        "label": "Dynamic Programming"
       },
       {
         "id": "urn:ngm:class:full-text-search",
@@ -507,6 +507,10 @@
         "label": "Information Retrieval"
       },
       {
+        "id": "urn:ngm:class:robotics",
+        "label": "Robotics"
+      },
+      {
         "id": "urn:ngm:class:route-planning",
         "label": "Route Planning"
       },
@@ -523,19 +527,19 @@
         "label": "Hybrid Search"
       },
       {
-        "id": "urn:ngm:class:knowledge-graphs",
-        "label": "Knowledge Graphs"
+        "id": "urn:ngm:class:knowledge-graph",
+        "label": "Knowledge Graph"
       },
       {
         "id": "urn:ngm:class:multimodal-ai-architecture-ai",
         "label": "Multimodal AI"
-      },
-      {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
       }
     ],
     "uses": [
+      {
+        "id": "urn:ngm:class:data-structure",
+        "label": "Data Structures"
+      },
       {
         "id": "urn:ngm:class:dynamic-programming",
         "label": "Dynamic Programming"
@@ -561,15 +565,19 @@
         "label": "Semantic Search"
       },
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
-      },
-      {
-        "id": "urn:ngm:class:vector-database",
-        "label": "Vector Database"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       }
     ],
     "supports": [
+      {
+        "id": "urn:ngm:class:machine-learning",
+        "label": "Machine Learning"
+      },
+      {
+        "id": "urn:ngm:class:natural-language-processing",
+        "label": "Natural Language Processing"
+      },
       {
         "id": "urn:ngm:class:document-retrieval",
         "label": "Document Retrieval"
@@ -586,6 +594,10 @@
       }
     ],
     "relatedTo": [
+      {
+        "id": "urn:ngm:class:artificial-intelligence",
+        "label": "Artificial Intelligence"
+      },
       {
         "id": "urn:ngm:class:combinatorial-optimisation",
         "label": "Combinatorial Optimisation"
@@ -613,10 +625,6 @@
       {
         "id": "urn:ngm:class:nearest-neighbor-search",
         "label": "Approximate Nearest Neighbour"
-      },
-      {
-        "id": "urn:ngm:class:full-text-search",
-        "label": "Full-Text Search"
       }
     ]
   },
@@ -646,8 +654,8 @@
       "label": "Hybrid Retrieval"
     },
     {
-      "slug": "retrieval-augmented-generation-rag",
-      "label": "Retrieval Augmented Generation - RAG"
+      "slug": "retrieval-augmented-generation",
+      "label": "Retrieval-Augmented Generation"
     },
     {
       "slug": "enterprise-search",
@@ -674,7 +682,7 @@
       "label": "Tokenisation"
     },
     {
-      "slug": "embeddings",
+      "slug": "embedding",
       "label": "Embeddings"
     },
     {
@@ -720,6 +728,10 @@
       "label": "BEIR Benchmark"
     },
     {
+      "slug": "bi-encoder",
+      "label": "Bi-Encoder"
+    },
+    {
       "slug": "cosine-similarity",
       "label": "Cosine Similarity"
     },
@@ -728,25 +740,134 @@
       "label": "Cross-Encoder Reranking"
     },
     {
+      "slug": "cross-encoder",
+      "label": "Cross-Encoder"
+    },
+    {
       "slug": "gpts-and-custom-assistants",
       "label": "GPTs and Custom Assistants"
     },
     {
-      "slug": "retrieval-augmented-generation-rag",
-      "label": "Retrieval Augmented Generation - RAG"
+      "slug": "knowledge-grounding",
+      "label": "Knowledge Grounding"
+    },
+    {
+      "slug": "ms-marco",
+      "label": "MS MARCO"
+    },
+    {
+      "slug": "neural-information-retrieval",
+      "label": "Neural Information Retrieval"
+    },
+    {
+      "slug": "retrieval-augmented-generation",
+      "label": "retrieval-augmented generation"
+    },
+    {
+      "slug": "splade",
+      "label": "SPLADE"
+    },
+    {
+      "slug": "swe-bench",
+      "label": "SWE-bench"
     },
     {
       "slug": "semantic-search",
       "label": "Semantic Search"
     },
     {
+      "slug": "sentence-transformers",
+      "label": "Sentence Transformers"
+    },
+    {
       "slug": "tf-idf",
       "label": "TF-IDF"
+    },
+    {
+      "slug": "trec-deep-learning-track",
+      "label": "TREC Deep Learning Track"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1561/1500000019"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://pages.nist.gov/trec-browser/trec3/proceedings/"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://lucene.apache.org/core/10_3_1/core/org/apache/lucene/search/similarities/BM25Similarity.html"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://2017.berlinbuzzwords.de/sites/2017.berlinbuzzwords.de/files/media/documents/bm25_buzzwords_britta_weber.pdf"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://discuss.elastic.co/t/elasticseach-default-similairty-algorithm-and-bm25-giving-same-results/152470"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/2063576.2063584"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2407.03618v1"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2104.08663"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/abs/10.1145/1571941.1572114"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.elastic.co/search-labs/blog/hybrid-search-multi-field-query-retrievers-elasticsearch"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.elastic.co/search-labs/blog/vector-search-best-practices-elasticsearch"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.tigerdata.com/blog/introducing-pg_textsearch-true-bm25-ranking-hybrid-retrieval-postgres"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.tigerdata.com/blog/hybrid-search-postgres-you-probably-should"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2004.04906"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2107.05720"
+    }
+  ]
 }

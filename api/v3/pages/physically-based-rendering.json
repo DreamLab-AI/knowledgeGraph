@@ -46,10 +46,6 @@
       {
         "id": "urn:ngm:class:image-based-lighting",
         "label": "Image-Based Lighting"
-      },
-      {
-        "id": "urn:ngm:class:environment-mapping",
-        "label": "Environment Map"
       }
     ],
     "requires": [
@@ -116,10 +112,6 @@
       {
         "id": "urn:ngm:class:rasterization",
         "label": "Rasterisation"
-      },
-      {
-        "id": "urn:ngm:class:rasterization",
-        "label": "Rasterisation"
       }
     ],
     "bridgesTo": [
@@ -140,10 +132,6 @@
       {
         "id": "urn:ngm:class:monte-carlo-integration",
         "label": "Monte Carlo Integration"
-      },
-      {
-        "id": "urn:ngm:class:gl-tf",
-        "label": "glTF"
       },
       {
         "id": "urn:ngm:class:hdri",
@@ -245,10 +233,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:graphics-processing-unit",
-        "label": "Graphics Processing Unit"
-      },
-      {
         "id": "urn:ngm:class:scene-graph",
         "label": "Scene Graph"
       },
@@ -275,6 +259,10 @@
       {
         "id": "urn:ngm:class:user-research",
         "label": "User Research"
+      },
+      {
+        "id": "urn:ngm:class:computational-infrastructure",
+        "label": "Computational Infrastructure"
       }
     ],
     "enables": [
@@ -473,8 +461,8 @@
   "wikilinks": [],
   "backlinks": [
     {
-      "slug": "gaussian-splatting",
-      "label": "Gaussian Splatting"
+      "slug": "3-d-gaussian-splatting",
+      "label": "3D Gaussian Splatting"
     },
     {
       "slug": "global-illumination",
@@ -503,6 +491,10 @@
     {
       "slug": "rendering-pipeline",
       "label": "Rendering Pipeline"
+    },
+    {
+      "slug": "visual-fidelity",
+      "label": "Visual Fidelity"
     }
   ],
   "reviewBinding": {

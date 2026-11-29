@@ -12,11 +12,11 @@ is-a:
   - urn:ngm:class:machine-learning
 requires:
   - urn:ngm:class:data-collection
-  - urn:ngm:class:machine-learning-discipline-models
+  - urn:ngm:class:machine-learning-discipline-model
   - urn:ngm:class:pattern-recognition
 enables:
   - urn:ngm:class:predictive-analytics
-  - urn:ngm:class:personalization
+  - urn:ngm:class:personalisation
   - urn:ngm:class:user-experience-optimization
 bridgesTo:
   - urn:ngm:class:machine-learning

@@ -4,7 +4,7 @@ type: Class
 title: Object Detection
 resource: urn:ngm:class:object-detection
 domain: machine-learning
-description: Object Detection is the computer vision task of identifying and localising multiple objects within an image or video frame by predicting bounding boxes and class labels for each detected instance, combining spatial localisation with categorical classification in a single forward pass.
+description: Object detection is the computer vision task of finding every instance of a set of object categories in an image or video frame and reporting, for each, a location (usually an axis-aligned bounding box) and a class label with a confidence score. It sits between whole-image classification and pixel-level segmentation, and is the perceptual front end of systems such as driver assistance, robotics, i
 maturity: emerging
 quality: 0.72
 is-a:
@@ -43,9 +43,9 @@ relatedTo:
   - urn:ngm:class:neural-network
   - urn:ngm:class:transfer-learning
   - urn:ngm:class:real-time-inference
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Object Detection
 
-Object Detection is the computer vision task of identifying and localising multiple objects within an image or video frame by predicting bounding boxes and class labels for each detected instance, combining spatial localisation with categorical classification in a single forward pass.
+Object detection is the computer vision task of finding every instance of a set of object categories in an image or video frame and reporting, for each, a location (usually an axis-aligned bounding box) and a class label with a confidence score. It sits between whole-image classification and pixel-level segmentation, and is the perceptual front end of systems such as driver assistance, robotics, inspection and augmented reality.

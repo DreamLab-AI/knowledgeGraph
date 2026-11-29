@@ -4,7 +4,7 @@
   "slug": "kqml",
   "public": true,
   "classIri": "urn:ngm:class:kqml",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
@@ -111,12 +111,20 @@
         "label": "Message Passing"
       },
       {
+        "id": "urn:ngm:class:agent-communication-language",
+        "label": "Agent Communication Language"
+      },
+      {
         "id": "urn:ngm:class:agent-environment",
         "label": "Agent Environment"
       },
       {
         "id": "urn:ngm:class:autonomous-agent",
         "label": "Autonomous Agent"
+      },
+      {
+        "id": "urn:ngm:class:coordination-mechanisms",
+        "label": "Coordination Mechanism"
       },
       {
         "id": "urn:ngm:class:coordination-protocol",
@@ -129,14 +137,6 @@
       {
         "id": "urn:ngm:class:ai-alignment",
         "label": "AI Alignment"
-      },
-      {
-        "id": "urn:ngm:class:ai-safety",
-        "label": "AI Safety"
-      },
-      {
-        "id": "urn:ngm:class:computer-vision",
-        "label": "Computer Vision"
       }
     ],
     "requires": [
@@ -153,20 +153,24 @@
         "label": "Agent Communication Language"
       },
       {
+        "id": "urn:ngm:class:communication-protocol",
+        "label": "Communication Protocol"
+      },
+      {
+        "id": "urn:ngm:class:concurrency",
+        "label": "Concurrency"
+      },
+      {
+        "id": "urn:ngm:class:distributed-computing",
+        "label": "Distributed Computing"
+      },
+      {
         "id": "urn:ngm:class:message-passing",
         "label": "Message Passing"
       },
       {
         "id": "urn:ngm:class:computational-infrastructure",
         "label": "Computational Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:neural-network",
-        "label": "Neural Network"
-      },
-      {
-        "id": "urn:ngm:class:training-data",
-        "label": "Training Data"
       }
     ],
     "enables": [
@@ -175,32 +179,32 @@
         "label": "Interoperability"
       },
       {
+        "id": "urn:ngm:class:agentic-ai",
+        "label": "Agentic AI"
+      },
+      {
         "id": "urn:ngm:class:collective-decision-making",
         "label": "Collective Decision Making"
+      },
+      {
+        "id": "urn:ngm:class:collective-intelligence",
+        "label": "Collective Intelligence"
+      },
+      {
+        "id": "urn:ngm:class:decentralized-swarm-control",
+        "label": "Decentralized Swarm Control"
       },
       {
         "id": "urn:ngm:class:emergent-behavior",
         "label": "Emergent Behaviour"
       },
       {
+        "id": "urn:ngm:class:participant-coordination",
+        "label": "Participant Coordination"
+      },
+      {
         "id": "urn:ngm:class:software-engineering-agents",
         "label": "Autonomous Software Engineering"
-      },
-      {
-        "id": "urn:ngm:class:swarm-robotics",
-        "label": "Swarm Robotics"
-      },
-      {
-        "id": "urn:ngm:class:autonomous-system",
-        "label": "Autonomous System"
-      },
-      {
-        "id": "urn:ngm:class:decision-support",
-        "label": "Decision Support"
-      },
-      {
-        "id": "urn:ngm:class:intelligent-automation",
-        "label": "Intelligent Automation"
       }
     ],
     "dependsOn": [
@@ -209,8 +213,16 @@
         "label": "Concurrency"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
+      },
+      {
+        "id": "urn:ngm:class:game-theory",
+        "label": "Game Theory"
+      },
+      {
+        "id": "urn:ngm:class:mechanism-design",
+        "label": "Mechanism Design"
       }
     ],
     "implements": [
@@ -219,12 +231,28 @@
         "label": "FIPA"
       },
       {
+        "id": "urn:ngm:class:belief-desire-intention",
+        "label": "Belief-Desire-Intention"
+      },
+      {
         "id": "urn:ngm:class:contract-net-protocol",
         "label": "Contract Net Protocol"
       },
       {
         "id": "urn:ngm:class:fipa-acl",
         "label": "FIPA-ACL"
+      },
+      {
+        "id": "urn:ngm:class:fipa-standard",
+        "label": "FIPA Standard"
+      },
+      {
+        "id": "urn:ngm:class:game-theory",
+        "label": "Game Theory"
+      },
+      {
+        "id": "urn:ngm:class:reactive-agents",
+        "label": "Reactive Agents"
       }
     ],
     "contrastsWith": [
@@ -235,6 +263,18 @@
       {
         "id": "urn:ngm:class:centralised-ai",
         "label": "Centralised AI"
+      },
+      {
+        "id": "urn:ngm:class:control-system",
+        "label": "Centralised Control System"
+      },
+      {
+        "id": "urn:ngm:class:monolithic-ai",
+        "label": "Monolithic AI"
+      },
+      {
+        "id": "urn:ngm:class:single-agent-system",
+        "label": "Single-Agent Systems"
       }
     ],
     "bridgesTo": [
@@ -247,8 +287,20 @@
         "label": "Decentralised Autonomous Organisation"
       },
       {
+        "id": "urn:ngm:class:digital-twin",
+        "label": "Digital Twins"
+      },
+      {
         "id": "urn:ngm:class:formation-flying",
         "label": "Formation Flying"
+      },
+      {
+        "id": "urn:ngm:class:iot-networks",
+        "label": "IoT Networks"
+      },
+      {
+        "id": "urn:ngm:class:large-language-model",
+        "label": "Large Language Model"
       },
       {
         "id": "urn:ngm:class:peer-to-peer-network",
@@ -257,24 +309,28 @@
       {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
-      },
-      {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
-      },
-      {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
-      },
-      {
-        "id": "urn:ngm:class:telecollaboration",
-        "label": "Telecollaboration"
       }
     ],
     "uses": [
       {
         "id": "urn:ngm:class:api",
         "label": "API"
+      },
+      {
+        "id": "urn:ngm:class:agent-frameworks",
+        "label": "Agent Frameworks"
+      },
+      {
+        "id": "urn:ngm:class:belief-desire-intention",
+        "label": "Belief-Desire-Intention"
+      },
+      {
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
+      },
+      {
+        "id": "urn:ngm:class:contract-net-protocol",
+        "label": "Contract Net Protocol"
       },
       {
         "id": "urn:ngm:class:game-theory",
@@ -285,12 +341,8 @@
         "label": "Large Language Model"
       },
       {
-        "id": "urn:ngm:class:multi-agent-reinforcement-learning",
-        "label": "Multi-Agent Reinforcement Learning"
-      },
-      {
-        "id": "urn:ngm:class:reinforcement-learning",
-        "label": "Reinforcement Learning"
+        "id": "urn:ngm:class:message-passing",
+        "label": "Message Passing"
       }
     ],
     "supports": [
@@ -299,16 +351,32 @@
         "label": "Decision Making"
       },
       {
+        "id": "urn:ngm:class:agentic-pipeline",
+        "label": "Agentic Pipeline"
+      },
+      {
         "id": "urn:ngm:class:algorithmic-trading",
         "label": "Algorithmic Trading"
+      },
+      {
+        "id": "urn:ngm:class:multi-agent-reinforcement-learning",
+        "label": "Multi-Agent Reinforcement Learning"
+      },
+      {
+        "id": "urn:ngm:class:reinforcement-learning",
+        "label": "Reinforcement Learning"
+      },
+      {
+        "id": "urn:ngm:class:robotics",
+        "label": "Robotics"
       },
       {
         "id": "urn:ngm:class:smart-grid",
         "label": "Smart Grid"
       },
       {
-        "id": "urn:ngm:class:warehouse-automation",
-        "label": "Warehouse Automation"
+        "id": "urn:ngm:class:swarm-intelligence",
+        "label": "Swarm Intelligence"
       }
     ],
     "standardizedBy": [
@@ -341,20 +409,20 @@
         "label": "Agent-Based Modelling"
       },
       {
-        "id": "urn:ngm:class:emergence",
-        "label": "Emergence"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
-        "id": "urn:ngm:class:swarm-intelligence",
-        "label": "Swarm Intelligence"
+        "id": "urn:ngm:class:ai-safety",
+        "label": "AI Safety"
       },
       {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
+        "id": "urn:ngm:class:distributed-artificial-intelligence",
+        "label": "Distributed Artificial Intelligence"
       },
       {
-        "id": "urn:ngm:class:ai-technique",
-        "label": "AI Technique"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       }
     ]
   },

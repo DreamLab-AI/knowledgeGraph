@@ -48,10 +48,6 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:earth-observation-data-quality",
-        "label": "Earth Observation Data Quality"
-      },
-      {
         "id": "urn:ngm:class:earth-observation-processing",
         "label": "Earth Observation Processing"
       },

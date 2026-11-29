@@ -206,10 +206,6 @@
   "wikilinks": [],
   "backlinks": [
     {
-      "slug": "ai-inference",
-      "label": "AI Inference"
-    },
-    {
       "slug": "ai-model",
       "label": "AI Model"
     },
@@ -218,8 +214,8 @@
       "label": "AI Video"
     },
     {
-      "slug": "attention-mechanisms",
-      "label": "Attention Mechanisms"
+      "slug": "attention-mechanism",
+      "label": "Attention Mechanism"
     },
     {
       "slug": "attention-weight",
@@ -238,16 +234,20 @@
       "label": "ControlNet and Similar Spatial Conditioning Systems"
     },
     {
-      "slug": "diffusion-models",
-      "label": "Diffusion Models"
+      "slug": "diffusion-model",
+      "label": "Diffusion Model"
     },
     {
       "slug": "face-swap",
       "label": "Face Swap"
     },
     {
-      "slug": "generative-adversarial-networks",
-      "label": "Generative Adversarial Networks"
+      "slug": "generative-adversarial-network",
+      "label": "Generative Adversarial Network"
+    },
+    {
+      "slug": "inference",
+      "label": "Inference"
     },
     {
       "slug": "inpainting",

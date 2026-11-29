@@ -270,8 +270,8 @@
         "label": "Safe Physical Interaction"
       },
       {
-        "id": "urn:ngm:class:motion-planning",
-        "label": "Motion Planning"
+        "id": "urn:ngm:class:force-torque-control",
+        "label": "Force Torque Control"
       }
     ],
     "dependsOn": [
@@ -300,12 +300,12 @@
         "label": "Thermodynamics"
       },
       {
-        "id": "urn:ngm:class:embedded-system",
-        "label": "Embedded System"
+        "id": "urn:ngm:class:control-system",
+        "label": "Control System"
       },
       {
-        "id": "urn:ngm:class:encoder",
-        "label": "Encoder"
+        "id": "urn:ngm:class:embedded-system",
+        "label": "Embedded System"
       }
     ],
     "implements": [
@@ -332,6 +332,10 @@
       {
         "id": "urn:ngm:class:pneunet-architecture",
         "label": "PneuNet Architecture"
+      },
+      {
+        "id": "urn:ngm:class:robot-actuator",
+        "label": "Robot Actuator"
       }
     ],
     "contrastsWith": [
@@ -374,6 +378,10 @@
         "label": "Digital Twin"
       },
       {
+        "id": "urn:ngm:class:extended-reality",
+        "label": "Extended Reality"
+      },
+      {
         "id": "urn:ngm:class:internet-of-things",
         "label": "Internet of Things"
       },
@@ -386,7 +394,7 @@
         "label": "Computer Vision"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
@@ -394,12 +402,8 @@
         "label": "Biomedical Engineering"
       },
       {
-        "id": "urn:ngm:class:agents",
+        "id": "urn:ngm:class:agent",
         "label": "Intelligent Agents"
-      },
-      {
-        "id": "urn:ngm:class:machine-learning-engineering",
-        "label": "Machine Learning Engineering"
       }
     ],
     "uses": [
@@ -526,6 +530,10 @@
         "label": "Cyber-Physical System"
       },
       {
+        "id": "urn:ngm:class:humanoid-robot",
+        "label": "Humanoid Robot"
+      },
+      {
         "id": "urn:ngm:class:mechatronic-system",
         "label": "Mechatronic System"
       },
@@ -548,10 +556,6 @@
         "label": "Kinematics"
       },
       {
-        "id": "urn:ngm:class:actuator",
-        "label": "Actuator"
-      },
-      {
         "id": "urn:ngm:class:amrc-sheffield",
         "label": "AMRC Sheffield"
       },
@@ -566,6 +570,10 @@
       {
         "id": "urn:ngm:class:bsi-bs-en-iso-15552-2021",
         "label": "BSI BS EN ISO 15552:2021"
+      },
+      {
+        "id": "urn:ngm:class:compressed-air-supply",
+        "label": "Compressed Air Supply"
       }
     ]
   },

@@ -4,18 +4,18 @@
   "slug": "automatic1111",
   "public": true,
   "classIri": "urn:ngm:class:automatic1111",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "An open-source, browser-based graphical user interface for Stable Diffusion and compatible diffusion models, providing extensive control over image-generation parameters, model loading, and an extensible plugin architecture. Automatic1111 (AUTOMATIC1111/stable-diffusion-webui on GitHub) became the dominant community-facing inference frontend for locally hosted image-generation models from 2022 onwards.",
+  "definition": "Automatic1111 is the community name for the Stable Diffusion web UI, an open-source, browser-based front end for running diffusion image-generation models locally. Written in Python on the Gradio library and published on GitHub by a developer using the handle AUTOMATIC1111, it wraps text-to-image, image-to-image, inpainting and upscaling in a single interface with an extension system and an HTTP API. It became the default way to run Stable Diffusion at home from 2022, and is now largely a legacy tool.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:image-generation",
@@ -182,6 +182,10 @@
       {
         "id": "urn:ngm:class:textual-inversion",
         "label": "Textual Inversion"
+      },
+      {
+        "id": "urn:ngm:class:rest-api",
+        "label": "REST API"
       }
     ],
     "contrastsWith": [
@@ -304,10 +308,6 @@
         "label": "Prompt Engineering"
       },
       {
-        "id": "urn:ngm:class:open-source-software",
-        "label": "Open Source Software"
-      },
-      {
         "id": "urn:ngm:class:comfy-ui",
         "label": "ComfyUI"
       },
@@ -318,10 +318,6 @@
       {
         "id": "urn:ngm:class:stable-diffusion",
         "label": "Stable Diffusion"
-      },
-      {
-        "id": "urn:ngm:class:generative-ai",
-        "label": "Generative AI"
       },
       {
         "id": "urn:ngm:class:black-forest-labs",
@@ -410,12 +406,12 @@
         "label": "Stable Diffusion"
       },
       {
-        "id": "urn:ngm:class:diffusion-models",
-        "label": "Diffusion Models"
+        "id": "urn:ngm:class:diffusion-model",
+        "label": "Diffusion Model"
       },
       {
-        "id": "urn:ngm:class:gan",
-        "label": "GAN"
+        "id": "urn:ngm:class:generative-adversarial-network",
+        "label": "Generative Adversarial Network"
       },
       {
         "id": "urn:ngm:class:large-language-model",
@@ -610,6 +606,10 @@
         "label": "Metaverse"
       },
       {
+        "id": "urn:ngm:class:copyright",
+        "label": "Copyright"
+      },
+      {
         "id": "urn:ngm:class:decentralised-storage",
         "label": "Decentralised Storage"
       },
@@ -628,10 +628,6 @@
       {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
-      },
-      {
-        "id": "urn:ngm:class:federated-learning",
-        "label": "Federated Learning"
       }
     ],
     "uses": [
@@ -652,20 +648,20 @@
         "label": "Prompt Engineering"
       },
       {
-        "id": "urn:ngm:class:variational-autoencoders",
-        "label": "Variational Autoencoders"
+        "id": "urn:ngm:class:fine-tuning",
+        "label": "Fine-Tuning"
       },
       {
-        "id": "urn:ngm:class:continuous-integration",
-        "label": "Continuous Integration"
+        "id": "urn:ngm:class:foundation-model",
+        "label": "Foundation Model"
       },
       {
-        "id": "urn:ngm:class:package-manager",
-        "label": "Package Manager"
+        "id": "urn:ngm:class:self-supervised-learning",
+        "label": "Self-Supervised Learning"
       },
       {
-        "id": "urn:ngm:class:software-library",
-        "label": "Software Library"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       }
     ],
     "supports": [
@@ -690,8 +686,8 @@
         "label": "Open Source Framework"
       },
       {
-        "id": "urn:ngm:class:decentralized-ai",
-        "label": "Decentralized AI"
+        "id": "urn:ngm:class:decentralised-ai",
+        "label": "Decentralised Ai"
       },
       {
         "id": "urn:ngm:class:federated-learning",
@@ -716,8 +712,8 @@
         "label": "NIST AI Standards"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -752,28 +748,28 @@
         "label": "Copyright"
       },
       {
-        "id": "urn:ngm:class:free-software-movement",
-        "label": "Free Software Movement"
-      },
-      {
-        "id": "urn:ngm:class:inner-source",
-        "label": "Inner Source"
-      },
-      {
-        "id": "urn:ngm:class:software-commons",
-        "label": "Software Commons"
-      },
-      {
-        "id": "urn:ngm:class:ai-infrastructure",
-        "label": "AI Infrastructure"
+        "id": "urn:ngm:class:generative-model",
+        "label": "Generative Model"
       },
       {
         "id": "urn:ngm:class:ai-safety",
         "label": "AI Safety"
       },
       {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
+        "id": "urn:ngm:class:deepfakes",
+        "label": "Deepfakes"
+      },
+      {
+        "id": "urn:ngm:class:hallucination",
+        "label": "Hallucination"
+      },
+      {
+        "id": "urn:ngm:class:model-collapse",
+        "label": "Model Collapse"
+      },
+      {
+        "id": "urn:ngm:class:multimodal-ai-architecture-ai",
+        "label": "Multimodal AI"
       }
     ]
   },
@@ -885,6 +881,10 @@
   ],
   "backlinks": [
     {
+      "slug": "conditioning-preprocessor",
+      "label": "Conditioning Preprocessor"
+    },
+    {
       "slug": "control-net-conditioning",
       "label": "ControlNet Conditioning"
     },
@@ -897,8 +897,20 @@
       "label": "DWPose"
     },
     {
+      "slug": "face-detection",
+      "label": "Face Detection"
+    },
+    {
       "slug": "kohya-dreambooth-and-similar",
       "label": "KOHYA Dreambooth and similar"
+    },
+    {
+      "slug": "midas-depth-estimation",
+      "label": "MiDaS Depth Estimation"
+    },
+    {
+      "slug": "spatial-conditioning",
+      "label": "Spatial Conditioning"
     },
     {
       "slug": "stable-diffusion",
@@ -909,5 +921,132 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://github.com/AUTOMATIC1111/stable-diffusion-webui/tree/v1.10.1"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2112.10752"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2207.12598"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2010.02502"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2206.00927"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2310.04378"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2208.01618"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2106.09685"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2208.12242"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/API"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://stability.ai/blog/stable-diffusion-public-release"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://repoquarry.dev/projects/stable-diffusion-webui"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2302.05543"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2307.01952"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://github.com/AUTOMATIC1111/stable-diffusion-webui/blob/dev/CHANGELOG.md"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://github.com/AUTOMATIC1111/stable-diffusion-webui/releases"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://troiana.net/guides/automatic/"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://github.com/AUTOMATIC1111/stable-diffusion-webui/issues/17112"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.promptquorum.com/power-local-llm/automatic1111-review"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://blackforestlabs.ai/announcing-black-forest-labs/"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://bfl.ai/blog/flux-2"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://docs.bfl.ai/release-notes"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2403.03206"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://github.com/lllyasviel/stable-diffusion-webui-forge"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://freakyjolly.com/forge-webui-guide/"
+    }
+  ]
 }

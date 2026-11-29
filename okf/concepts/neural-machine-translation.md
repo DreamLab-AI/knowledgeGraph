@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Neural Machine Translation
 resource: urn:ngm:class:neural-machine-translation
-domain: ai
+domain: artificial-intelligence
 description: Neural Machine Translation (NMT) is an approach to automated language translation in which end-to-end neural networks — typically based on encoder-decoder architectures with attention mechanisms — learn to map source-language sequences directly to target-language sequences from parallel corpora. Unlike earlier statistical phrase-based methods, NMT systems capture long-range dependencies and global
 maturity: established
 quality: 0.8

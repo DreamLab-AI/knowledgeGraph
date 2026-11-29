@@ -76,7 +76,7 @@
     "bridgesTo": [],
     "uses": [
       {
-        "id": "urn:ngm:class:model-parameters",
+        "id": "urn:ngm:class:parameter",
         "label": "Learnable Parameters"
       }
     ],
@@ -99,10 +99,6 @@
       {
         "id": "urn:ngm:class:transformer-architecture",
         "label": "Transformer Architecture"
-      },
-      {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
       }
     ],
     "relatedTo": [
@@ -268,16 +264,12 @@
       "label": "Architecture"
     },
     {
-      "slug": "attention-mechanisms",
-      "label": "Attention Mechanisms"
+      "slug": "attention-mechanism",
+      "label": "Attention Mechanism"
     },
     {
       "slug": "attention-weight",
       "label": "Attention Weight"
-    },
-    {
-      "slug": "attention",
-      "label": "Attention"
     },
     {
       "slug": "automatic-speech-recognition",
@@ -296,8 +288,8 @@
       "label": "Telecollaboration and Telepresence"
     },
     {
-      "slug": "transformers",
-      "label": "Transformers"
+      "slug": "transformer-architecture",
+      "label": "Transformer Architecture"
     }
   ],
   "reviewBinding": {

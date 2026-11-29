@@ -29,7 +29,7 @@ contrastsWith:
 bridgesTo:
   - urn:ngm:class:reinforcement-learning
   - urn:ngm:class:tokenomics
-  - urn:ngm:class:procedural-content-generation
+  - urn:ngm:class:procedural-generation
 uses:
   - urn:ngm:class:smart-contract
   - urn:ngm:class:economic-parameters

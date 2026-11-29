@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Access control is a fundamental security mechanism that regulates which users, systems, or processes can view, use, or modify resources within a computing environment. It encompasses the policies, procedures, and technologies that govern the granting and restricting of access rights, ensuring that only authorised entities can perform specific actions on protected resources based on their identity, role, or attributes.",
+  "definition": "Access control is the set of policies, mechanisms and records by which a computing or physical system decides whether a subject, such as a person, service, device or software agent, may perform an operation on a protected resource. It combines identity establishment, policy evaluation, enforcement and audit, and is realised through formal models such as discretionary, mandatory, role-based, attribute-based and relationship-based control.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:infra-security-and-identity",
@@ -46,6 +46,42 @@
       {
         "id": "urn:ngm:class:identity-and-access-management",
         "label": "Permission Management"
+      },
+      {
+        "id": "urn:ngm:class:identity-system",
+        "label": "Identity Store"
+      },
+      {
+        "id": "urn:ngm:class:policy-administration-point",
+        "label": "Policy Administration Point"
+      },
+      {
+        "id": "urn:ngm:class:policy-decision-point",
+        "label": "Policy Decision Point"
+      },
+      {
+        "id": "urn:ngm:class:policy-enforcement-point",
+        "label": "Policy Enforcement Point"
+      },
+      {
+        "id": "urn:ngm:class:policy-information-point",
+        "label": "Policy Information Point"
+      },
+      {
+        "id": "urn:ngm:class:session-manager",
+        "label": "Session Manager"
+      },
+      {
+        "id": "urn:ngm:class:token-service",
+        "label": "Token Service"
+      },
+      {
+        "id": "urn:ngm:class:policy-engine",
+        "label": "Policy Engine"
+      },
+      {
+        "id": "urn:ngm:class:attribute-evaluation",
+        "label": "Attribute Evaluation"
       }
     ],
     "requires": [
@@ -56,6 +92,34 @@
       {
         "id": "urn:ngm:class:cryptography",
         "label": "Cryptography"
+      },
+      {
+        "id": "urn:ngm:class:authentication",
+        "label": "Authentication"
+      },
+      {
+        "id": "urn:ngm:class:cryptographic-primitive",
+        "label": "Cryptographic Primitive"
+      },
+      {
+        "id": "urn:ngm:class:trusted-timestamping",
+        "label": "Trusted Time Source"
+      },
+      {
+        "id": "urn:ngm:class:api-gateway",
+        "label": "API Gateway"
+      },
+      {
+        "id": "urn:ngm:class:identity-provider",
+        "label": "Identity Provider"
+      },
+      {
+        "id": "urn:ngm:class:metadata-management",
+        "label": "Metadata Management"
+      },
+      {
+        "id": "urn:ngm:class:cryptographic-primitive",
+        "label": "Cryptographic Primitives"
       }
     ],
     "enables": [
@@ -80,11 +144,56 @@
         "label": "Separation of Duties"
       },
       {
-        "id": "urn:ngm:class:security",
-        "label": "System Security"
+        "id": "urn:ngm:class:information-security",
+        "label": "Information Security"
+      },
+      {
+        "id": "urn:ngm:class:auditability",
+        "label": "Auditability"
+      },
+      {
+        "id": "urn:ngm:class:accountability",
+        "label": "Accountability"
+      },
+      {
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
+      },
+      {
+        "id": "urn:ngm:class:quality-assurance",
+        "label": "Quality Assurance"
+      },
+      {
+        "id": "urn:ngm:class:regulatory-compliance",
+        "label": "Regulatory Compliance"
+      },
+      {
+        "id": "urn:ngm:class:risk-assessment",
+        "label": "Risk Assessment"
       }
     ],
-    "dependsOn": [],
+    "dependsOn": [
+      {
+        "id": "urn:ngm:class:public-key-infrastructure",
+        "label": "Public Key Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:directory-service",
+        "label": "Directory Service"
+      },
+      {
+        "id": "urn:ngm:class:cryptography",
+        "label": "Cryptography"
+      },
+      {
+        "id": "urn:ngm:class:secure-logging",
+        "label": "Secure Logging"
+      },
+      {
+        "id": "urn:ngm:class:time-synchronisation",
+        "label": "Time Synchronisation"
+      }
+    ],
     "implements": [
       {
         "id": "urn:ngm:class:role-based-access-control",
@@ -105,12 +214,60 @@
       {
         "id": "urn:ngm:class:identity-and-access-management",
         "label": "Permission Management"
+      },
+      {
+        "id": "urn:ngm:class:rbac",
+        "label": "RBAC"
+      },
+      {
+        "id": "urn:ngm:class:abac",
+        "label": "ABAC"
+      },
+      {
+        "id": "urn:ngm:class:rebac",
+        "label": "ReBAC"
+      },
+      {
+        "id": "urn:ngm:class:dac",
+        "label": "DAC"
+      },
+      {
+        "id": "urn:ngm:class:mac",
+        "label": "MAC"
+      },
+      {
+        "id": "urn:ngm:class:pbac",
+        "label": "PBAC"
+      },
+      {
+        "id": "urn:ngm:class:capability-based-security",
+        "label": "Capability-Based Security"
       }
     ],
     "contrastsWith": [
       {
         "id": "urn:ngm:class:open-access",
         "label": "Open Access"
+      },
+      {
+        "id": "urn:ngm:class:capability-based-security",
+        "label": "Capability-Based Security"
+      },
+      {
+        "id": "urn:ngm:class:self-sovereign-identity",
+        "label": "Self-Sovereign Identity"
+      },
+      {
+        "id": "urn:ngm:class:decentralised-identifier",
+        "label": "Decentralised Identifier"
+      },
+      {
+        "id": "urn:ngm:class:verifiable-credentials",
+        "label": "Verifiable Credential"
+      },
+      {
+        "id": "urn:ngm:class:passwordless-authentication",
+        "label": "Passwordless Authentication"
       }
     ],
     "bridgesTo": [
@@ -125,6 +282,18 @@
       {
         "id": "urn:ngm:class:cryptography",
         "label": "Cryptography"
+      },
+      {
+        "id": "urn:ngm:class:identity-management",
+        "label": "Identity Management"
+      },
+      {
+        "id": "urn:ngm:class:training-data",
+        "label": "Training Data"
+      },
+      {
+        "id": "urn:ngm:class:control-theory",
+        "label": "Control Theory"
       }
     ],
     "uses": [
@@ -139,6 +308,42 @@
       {
         "id": "urn:ngm:class:access-control-list",
         "label": "Access Control List"
+      },
+      {
+        "id": "urn:ngm:class:kerberos",
+        "label": "Kerberos"
+      },
+      {
+        "id": "urn:ngm:class:ldap",
+        "label": "LDAP"
+      },
+      {
+        "id": "urn:ngm:class:oauth-2-0",
+        "label": "OAuth 2.0"
+      },
+      {
+        "id": "urn:ngm:class:open-id-connect",
+        "label": "OpenID Connect"
+      },
+      {
+        "id": "urn:ngm:class:open-policy-agent",
+        "label": "Open Policy Agent"
+      },
+      {
+        "id": "urn:ngm:class:saml",
+        "label": "SAML"
+      },
+      {
+        "id": "urn:ngm:class:web-authn",
+        "label": "WebAuthn"
+      },
+      {
+        "id": "urn:ngm:class:xacml",
+        "label": "XACML"
+      },
+      {
+        "id": "urn:ngm:class:zanzibar",
+        "label": "Zanzibar"
       }
     ],
     "supports": [
@@ -149,6 +354,22 @@
       {
         "id": "urn:ngm:class:regulatory-compliance",
         "label": "Regulatory Compliance"
+      },
+      {
+        "id": "urn:ngm:class:forensic-investigation",
+        "label": "Forensic Investigation"
+      },
+      {
+        "id": "urn:ngm:class:incident-response",
+        "label": "Incident Response"
+      },
+      {
+        "id": "urn:ngm:class:privileged-access-management",
+        "label": "Privileged Access Management"
+      },
+      {
+        "id": "urn:ngm:class:compliance-framework",
+        "label": "Compliance Framework"
       }
     ],
     "standardizedBy": [
@@ -157,8 +378,40 @@
         "label": "NIST SP 800-53"
       },
       {
-        "id": "urn:ngm:class:iso-iec-27001",
-        "label": "ISO/IEC 27001"
+        "id": "urn:ngm:class:iso-27001",
+        "label": "ISO 27001"
+      },
+      {
+        "id": "urn:ngm:class:ansi-incits-359",
+        "label": "ANSI INCITS 359"
+      },
+      {
+        "id": "urn:ngm:class:ietf",
+        "label": "IETF RFC 4120"
+      },
+      {
+        "id": "urn:ngm:class:iso-iec-27002",
+        "label": "ISO IEC 27002"
+      },
+      {
+        "id": "urn:ngm:class:nist",
+        "label": "NIST SP 800-162"
+      },
+      {
+        "id": "urn:ngm:class:nist-sp-800-207",
+        "label": "NIST SP 800-207"
+      },
+      {
+        "id": "urn:ngm:class:oasis",
+        "label": "OASIS XACML"
+      },
+      {
+        "id": "urn:ngm:class:web-authn",
+        "label": "W3C WebAuthn"
+      },
+      {
+        "id": "urn:ngm:class:ietf-rfc-6749",
+        "label": "IETF RFC 6749"
       }
     ],
     "partOf": [],
@@ -174,6 +427,46 @@
       {
         "id": "urn:ngm:class:security",
         "label": "Security Mechanism"
+      },
+      {
+        "id": "urn:ngm:class:authorisation",
+        "label": "Authorisation"
+      },
+      {
+        "id": "urn:ngm:class:security-control",
+        "label": "Security Control"
+      },
+      {
+        "id": "urn:ngm:class:authorisation-mechanism",
+        "label": "Authorisation Mechanism"
+      },
+      {
+        "id": "urn:ngm:class:information-security-system",
+        "label": "Information Security System"
+      },
+      {
+        "id": "urn:ngm:class:governance-control",
+        "label": "Governance Control"
+      },
+      {
+        "id": "urn:ngm:class:identity-and-access-management",
+        "label": "Customer Identity and Access Management"
+      },
+      {
+        "id": "urn:ngm:class:privileged-access-management",
+        "label": "Privileged Access Management"
+      },
+      {
+        "id": "urn:ngm:class:secrets-management",
+        "label": "Secrets Management"
+      },
+      {
+        "id": "urn:ngm:class:single-sign-on",
+        "label": "Single Sign-On"
+      },
+      {
+        "id": "urn:ngm:class:identity-management",
+        "label": "Identity Management"
       }
     ]
   },
@@ -246,10 +539,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:authentication",
-        "label": "Authentication"
-      },
-      {
         "id": "urn:ngm:class:cryptographic-key-management",
         "label": "Cryptographic Key Management"
       },
@@ -276,6 +565,10 @@
       {
         "id": "urn:ngm:class:stakeholder-participation",
         "label": "Stakeholder Participation"
+      },
+      {
+        "id": "urn:ngm:class:data-centre",
+        "label": "Data Center"
       }
     ],
     "enables": [
@@ -316,10 +609,6 @@
       {
         "id": "urn:ngm:class:hardware-security-module",
         "label": "Hardware Security Module"
-      },
-      {
-        "id": "urn:ngm:class:public-key-infrastructure",
-        "label": "Public Key Infrastructure"
       },
       {
         "id": "urn:ngm:class:secure-boot",
@@ -402,6 +691,10 @@
       {
         "id": "urn:ngm:class:digital-certificate",
         "label": "Digital Certificate"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -424,10 +717,6 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:iso-27001",
-        "label": "ISO 27001"
-      },
-      {
         "id": "urn:ngm:class:nist-cybersecurity-framework",
         "label": "NIST Cybersecurity Framework"
       },
@@ -444,8 +733,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -515,12 +804,596 @@
     {
       "slug": "data-protection",
       "label": "Data Protection"
+    },
+    {
+      "slug": "authentication",
+      "label": "Authentication"
+    },
+    {
+      "slug": "information-security",
+      "label": "Information Security"
+    },
+    {
+      "slug": "identity-management",
+      "label": "Identity Management"
+    },
+    {
+      "slug": "https-csrc-nist-gov-glossary-term-access-control",
+      "label": "https://csrc.nist.gov/glossary/term/access_control"
+    },
+    {
+      "slug": "https-en-wikipedia-org-wiki-access-control",
+      "label": "https://en.wikipedia.org/wiki/Access_control"
+    },
+    {
+      "slug": "abac",
+      "label": "ABAC"
+    },
+    {
+      "slug": "active-directory",
+      "label": "Active Directory"
+    },
+    {
+      "slug": "anderson-2020-security-engineering-third-edition",
+      "label": "Anderson 2020 Security Engineering Third Edition"
+    },
+    {
+      "slug": "ansi-incits-359",
+      "label": "ANSI INCITS 359"
+    },
+    {
+      "slug": "ansi-incits-359-2012-rbac-standard",
+      "label": "ANSI INCITS 359-2012 RBAC Standard"
+    },
+    {
+      "slug": "attribute-evaluation",
+      "label": "Attribute Evaluation"
+    },
+    {
+      "slug": "audit-logging",
+      "label": "Audit Logging"
+    },
+    {
+      "slug": "auditability",
+      "label": "Auditability"
+    },
+    {
+      "slug": "auth0",
+      "label": "Auth0"
+    },
+    {
+      "slug": "authorisation-mechanism",
+      "label": "Authorisation Mechanism"
+    },
+    {
+      "slug": "aws-iam",
+      "label": "AWS IAM"
+    },
+    {
+      "slug": "aws-iam-identity-center",
+      "label": "AWS IAM Identity Center"
+    },
+    {
+      "slug": "azure-rbac",
+      "label": "Azure RBAC"
+    },
+    {
+      "slug": "backes-et-al-2018-zelkova-smt-aws-access-policies",
+      "label": "Backes et al 2018 Zelkova SMT AWS Access Policies"
+    },
+    {
+      "slug": "bell-la-padula-1973-secure-computer-systems-mathematical-foundations",
+      "label": "Bell-LaPadula 1973 Secure Computer Systems Mathematical Foundations"
+    },
+    {
+      "slug": "bell-la-padula-model",
+      "label": "Bell-LaPadula Model"
+    },
+    {
+      "slug": "biba-1977-integrity-considerations",
+      "label": "Biba 1977 Integrity Considerations"
+    },
+    {
+      "slug": "biba-model",
+      "label": "Biba Model"
+    },
+    {
+      "slug": "blue-diamond",
+      "label": "BlueDiamond"
+    },
+    {
+      "slug": "brewer-nash-1989-chinese-wall-security-policy",
+      "label": "Brewer-Nash 1989 Chinese Wall Security Policy"
+    },
+    {
+      "slug": "brewer-nash-model",
+      "label": "Brewer-Nash Model"
+    },
+    {
+      "slug": "capability-based-security",
+      "label": "Capability-Based Security"
+    },
+    {
+      "slug": "carminati-et-al-2009-semantic-web-framework-social-network-access-control",
+      "label": "Carminati et al 2009 Semantic Web Framework Social Network Access Control"
+    },
+    {
+      "slug": "cedar",
+      "label": "Cedar"
+    },
+    {
+      "slug": "cerbos",
+      "label": "Cerbos"
+    },
+    {
+      "slug": "cisa-zero-trust-maturity-model-v2-0",
+      "label": "CISA Zero Trust Maturity Model v2.0"
+    },
+    {
+      "slug": "clark-wilson-1987-commercial-and-military-security-policies",
+      "label": "Clark-Wilson 1987 Commercial and Military Security Policies"
+    },
+    {
+      "slug": "clark-wilson-model",
+      "label": "Clark-Wilson Model"
+    },
+    {
+      "slug": "cryptographic-primitives",
+      "label": "Cryptographic Primitives"
+    },
+    {
+      "slug": "customer-identity-and-access-management",
+      "label": "Customer Identity and Access Management"
+    },
+    {
+      "slug": "dac",
+      "label": "DAC"
+    },
+    {
+      "slug": "decentralised-identifier",
+      "label": "Decentralised Identifier"
+    },
+    {
+      "slug": "dennis-van-horn-1966-programming-semantics-for-multiprogrammed-computations",
+      "label": "Dennis Van Horn 1966 Programming Semantics for Multiprogrammed Computations"
+    },
+    {
+      "slug": "directory-service",
+      "label": "Directory Service"
+    },
+    {
+      "slug": "fido-alliance-passkey-adoption-metrics-2026",
+      "label": "FIDO Alliance Passkey Adoption Metrics 2026"
+    },
+    {
+      "slug": "forensic-investigation",
+      "label": "Forensic Investigation"
+    },
+    {
+      "slug": "forge-rock",
+      "label": "ForgeRock"
+    },
+    {
+      "slug": "gartner-2025-magic-quadrant-access-management",
+      "label": "Gartner 2025 Magic Quadrant Access Management"
+    },
+    {
+      "slug": "gcp-iam",
+      "label": "GCP IAM"
+    },
+    {
+      "slug": "genode",
+      "label": "Genode"
+    },
+    {
+      "slug": "governance-control",
+      "label": "Governance Control"
+    },
+    {
+      "slug": "governance",
+      "label": "GovernanceDomain"
+    },
+    {
+      "slug": "hardy-1988-confused-deputy",
+      "label": "Hardy 1988 Confused Deputy"
+    },
+    {
+      "slug": "harrison-ruzzo-ullman-1976-protection-in-operating-systems",
+      "label": "Harrison Ruzzo Ullman 1976 Protection in Operating Systems"
+    },
+    {
+      "slug": "iam-access-analyzer",
+      "label": "IAM Access Analyzer"
+    },
+    {
+      "slug": "identity-store",
+      "label": "Identity Store"
+    },
+    {
+      "slug": "ietf-rfc-4120",
+      "label": "IETF RFC 4120"
+    },
+    {
+      "slug": "ietf-rfc-4120-kerberos-v5",
+      "label": "IETF RFC 4120 Kerberos v5"
+    },
+    {
+      "slug": "ietf-rfc-6749",
+      "label": "IETF RFC 6749"
+    },
+    {
+      "slug": "ietf-rfc-6749-oauth-2-0",
+      "label": "IETF RFC 6749 OAuth 2.0"
+    },
+    {
+      "slug": "incident-response",
+      "label": "Incident Response"
+    },
+    {
+      "slug": "indie-auth",
+      "label": "IndieAuth"
+    },
+    {
+      "slug": "information-security-system",
+      "label": "Information Security System"
+    },
+    {
+      "slug": "iso-iec-27002",
+      "label": "ISO IEC 27002"
+    },
+    {
+      "slug": "iso-iec-27002-2022",
+      "label": "ISO IEC 27002 2022"
+    },
+    {
+      "slug": "istio",
+      "label": "Istio"
+    },
+    {
+      "slug": "jump-cloud",
+      "label": "JumpCloud"
+    },
+    {
+      "slug": "kerberos",
+      "label": "Kerberos"
+    },
+    {
+      "slug": "kubernetes-rbac",
+      "label": "Kubernetes RBAC"
+    },
+    {
+      "slug": "lampson-1971-protection-matrix",
+      "label": "Lampson 1971 Protection Matrix"
+    },
+    {
+      "slug": "ldap",
+      "label": "LDAP"
+    },
+    {
+      "slug": "least-privilege",
+      "label": "Least Privilege"
+    },
+    {
+      "slug": "linkerd",
+      "label": "Linkerd"
+    },
+    {
+      "slug": "mac",
+      "label": "MAC"
+    },
+    {
+      "slug": "mcp",
+      "label": "MCP"
+    },
+    {
+      "slug": "microsoft-entra-id",
+      "label": "Microsoft Entra ID"
+    },
+    {
+      "slug": "multi-factor-authentication",
+      "label": "Multi-Factor Authentication"
+    },
+    {
+      "slug": "nist-sp-800-162",
+      "label": "NIST SP 800-162"
+    },
+    {
+      "slug": "nist-sp-800-162-abac-guide",
+      "label": "NIST SP 800-162 ABAC Guide"
+    },
+    {
+      "slug": "nist-sp-800-207",
+      "label": "NIST SP 800-207"
+    },
+    {
+      "slug": "nist-sp-800-207-zero-trust-architecture",
+      "label": "NIST SP 800-207 Zero Trust Architecture"
+    },
+    {
+      "slug": "oasis-saml-2-0",
+      "label": "OASIS SAML 2.0"
+    },
+    {
+      "slug": "oasis-xacml",
+      "label": "OASIS XACML"
+    },
+    {
+      "slug": "oasis-xacml-3-0",
+      "label": "OASIS XACML 3.0"
+    },
+    {
+      "slug": "oauth-2-0",
+      "label": "OAuth 2.0"
+    },
+    {
+      "slug": "okta",
+      "label": "Okta"
+    },
+    {
+      "slug": "opa-gatekeeper",
+      "label": "OPA Gatekeeper"
+    },
+    {
+      "slug": "open-fga",
+      "label": "OpenFGA"
+    },
+    {
+      "slug": "open-id-connect",
+      "label": "OpenID Connect"
+    },
+    {
+      "slug": "open-policy-agent",
+      "label": "Open Policy Agent"
+    },
+    {
+      "slug": "pang-et-al-2019-zanzibar-google-consistent-global-authorization",
+      "label": "Pang et al 2019 Zanzibar Google Consistent Global Authorization"
+    },
+    {
+      "slug": "passkey",
+      "label": "Passkey"
+    },
+    {
+      "slug": "passwordless-authentication",
+      "label": "Passwordless Authentication"
+    },
+    {
+      "slug": "pbac",
+      "label": "PBAC"
+    },
+    {
+      "slug": "ping-identity",
+      "label": "Ping Identity"
+    },
+    {
+      "slug": "policy-administration-point",
+      "label": "Policy Administration Point"
+    },
+    {
+      "slug": "policy-decision-point",
+      "label": "Policy Decision Point"
+    },
+    {
+      "slug": "policy-enforcement-point",
+      "label": "Policy Enforcement Point"
+    },
+    {
+      "slug": "policy-information-point",
+      "label": "Policy Information Point"
+    },
+    {
+      "slug": "privileged-access-management",
+      "label": "Privileged Access Management"
+    },
+    {
+      "slug": "radius",
+      "label": "RADIUS"
+    },
+    {
+      "slug": "rbac",
+      "label": "RBAC"
+    },
+    {
+      "slug": "re-bac",
+      "label": "ReBAC"
+    },
+    {
+      "slug": "saltzer-and-schroeder-1975-protection-of-information-in-computer-systems",
+      "label": "Saltzer & Schroeder 1975 Protection of Information in Computer Systems"
+    },
+    {
+      "slug": "saml",
+      "label": "SAML"
+    },
+    {
+      "slug": "sandhu-coyne-feinstein-youman-1996-rbac-models",
+      "label": "Sandhu Coyne Feinstein Youman 1996 RBAC Models"
+    },
+    {
+      "slug": "secrets-management",
+      "label": "Secrets Management"
+    },
+    {
+      "slug": "secure-logging",
+      "label": "Secure Logging"
+    },
+    {
+      "slug": "security-control",
+      "label": "Security Control"
+    },
+    {
+      "slug": "security",
+      "label": "SecurityDomain"
+    },
+    {
+      "slug": "separation-of-duties",
+      "label": "Separation of Duties"
+    },
+    {
+      "slug": "session-manager",
+      "label": "Session Manager"
+    },
+    {
+      "slug": "single-sign-on",
+      "label": "Single Sign-On"
+    },
+    {
+      "slug": "spice-db",
+      "label": "SpiceDB"
+    },
+    {
+      "slug": "time-synchronisation",
+      "label": "Time Synchronisation"
+    },
+    {
+      "slug": "token-service",
+      "label": "Token Service"
+    },
+    {
+      "slug": "topaz",
+      "label": "Topaz"
+    },
+    {
+      "slug": "trusted-time-source",
+      "label": "Trusted Time Source"
+    },
+    {
+      "slug": "uk-ncsc-cloud-security-principles",
+      "label": "UK NCSC Cloud Security Principles"
+    },
+    {
+      "slug": "uk-ncsc-zero-trust-architecture-design-principles",
+      "label": "UK NCSC Zero Trust Architecture Design Principles"
+    },
+    {
+      "slug": "verifiable-credential",
+      "label": "Verifiable Credential"
+    },
+    {
+      "slug": "w3-c-web-authn",
+      "label": "W3C WebAuthn"
+    },
+    {
+      "slug": "w3-c-web-authn-level-3",
+      "label": "W3C WebAuthn Level 3"
+    },
+    {
+      "slug": "ward-beyer-2014-beyond-corp",
+      "label": "Ward Beyer 2014 BeyondCorp"
+    },
+    {
+      "slug": "warrant",
+      "label": "Warrant"
+    },
+    {
+      "slug": "web-authn",
+      "label": "WebAuthn"
+    },
+    {
+      "slug": "xacml",
+      "label": "XACML"
+    },
+    {
+      "slug": "zanzibar",
+      "label": "Zanzibar"
+    },
+    {
+      "slug": "zelkova",
+      "label": "Zelkova"
+    },
+    {
+      "slug": "zero-trust-architecture",
+      "label": "Zero Trust Architecture"
+    },
+    {
+      "slug": "accountability",
+      "label": "Accountability"
+    },
+    {
+      "slug": "api-gateway",
+      "label": "API Gateway"
+    },
+    {
+      "slug": "application-layer",
+      "label": "ApplicationLayer"
+    },
+    {
+      "slug": "compliance-framework",
+      "label": "Compliance Framework"
+    },
+    {
+      "slug": "control-theory",
+      "label": "Control Theory"
+    },
+    {
+      "slug": "distributed-system",
+      "label": "Distributed System"
+    },
+    {
+      "slug": "identity-provider",
+      "label": "Identity Provider"
+    },
+    {
+      "slug": "infrastructure",
+      "label": "InfrastructureDomain"
+    },
+    {
+      "slug": "metadata-management",
+      "label": "Metadata Management"
+    },
+    {
+      "slug": "network-layer",
+      "label": "NetworkLayer"
+    },
+    {
+      "slug": "physical-layer",
+      "label": "PhysicalLayer"
+    },
+    {
+      "slug": "platform-layer",
+      "label": "PlatformLayer"
+    },
+    {
+      "slug": "policy-engine",
+      "label": "Policy Engine"
+    },
+    {
+      "slug": "public-key-infrastructure",
+      "label": "Public Key Infrastructure"
+    },
+    {
+      "slug": "quality-assurance",
+      "label": "Quality Assurance"
+    },
+    {
+      "slug": "regulatory-compliance",
+      "label": "Regulatory Compliance"
+    },
+    {
+      "slug": "risk-assessment",
+      "label": "Risk Assessment"
+    },
+    {
+      "slug": "self-sovereign-identity",
+      "label": "Self-Sovereign Identity"
+    },
+    {
+      "slug": "smart-contract",
+      "label": "Smart Contract"
+    },
+    {
+      "slug": "training-data",
+      "label": "Training Data"
     }
   ],
   "backlinks": [
     {
       "slug": "ai-governance-framework",
       "label": "AI Governance Framework"
+    },
+    {
+      "slug": "api-gateway",
+      "label": "API Gateway"
     },
     {
       "slug": "agent-identity",
@@ -531,12 +1404,16 @@
       "label": "Agent-to-Agent Protocol"
     },
     {
-      "slug": "agent2-agent-protocol-google-2025",
-      "label": "Agent2Agent Protocol (Google 2025)"
+      "slug": "agent2-agent-protocol",
+      "label": "Agent2Agent Protocol"
     },
     {
       "slug": "arc-face",
       "label": "ArcFace"
+    },
+    {
+      "slug": "asset-registry",
+      "label": "Asset Registry"
     },
     {
       "slug": "authentication-protocol",
@@ -547,16 +1424,24 @@
       "label": "Biometric Binding Mechanism"
     },
     {
-      "slug": "collaborative-document-editing",
-      "label": "Collaborative Document Editing"
+      "slug": "collaborative-editing",
+      "label": "Collaborative Editing"
     },
     {
-      "slug": "community-governance-model",
-      "label": "Community Governance Model"
+      "slug": "collective-memory-archive",
+      "label": "Collective Memory Archive"
+    },
+    {
+      "slug": "community-governance",
+      "label": "Community Governance"
     },
     {
       "slug": "compliance-audit-trail",
       "label": "Compliance Audit Trail"
+    },
+    {
+      "slug": "compliance-control",
+      "label": "Compliance Control"
     },
     {
       "slug": "cybersecurity-standard",
@@ -569,6 +1454,10 @@
     {
       "slug": "data-breach",
       "label": "Data Breach"
+    },
+    {
+      "slug": "data-protection",
+      "label": "Data Protection"
     },
     {
       "slug": "decision-engine",
@@ -587,8 +1476,16 @@
       "label": "Digital Evidence Chain of Custody"
     },
     {
+      "slug": "digital-ontology-repository",
+      "label": "Digital Ontology Repository"
+    },
+    {
       "slug": "digital-rights-management",
       "label": "Digital Rights Management"
+    },
+    {
+      "slug": "digital-society-surveillance",
+      "label": "Digital Society Surveillance"
     },
     {
       "slug": "etsi-domain-data-management-cultural-heritage",
@@ -599,24 +1496,60 @@
       "label": "ETSI Domain: Data Management + Security"
     },
     {
+      "slug": "enforcement",
+      "label": "Enforcement"
+    },
+    {
       "slug": "governance-model",
       "label": "Governance Model"
+    },
+    {
+      "slug": "hook-system",
+      "label": "Hook System"
     },
     {
       "slug": "hyperledger-fabric",
       "label": "Hyperledger Fabric"
     },
     {
-      "slug": "identity-provider-id-p",
-      "label": "Identity Provider (IdP)"
+      "slug": "identity-management",
+      "label": "Identity Management"
+    },
+    {
+      "slug": "identity-provider",
+      "label": "Identity Provider"
     },
     {
       "slug": "identity-system",
       "label": "Identity System"
     },
     {
+      "slug": "knowledge-grounding",
+      "label": "Knowledge Grounding"
+    },
+    {
+      "slug": "meeting-recording",
+      "label": "Meeting Recording"
+    },
+    {
+      "slug": "model-control-protocols-like-mcp",
+      "label": "Model Control Protocols like MCP"
+    },
+    {
+      "slug": "multi-sig-governance",
+      "label": "Multi Sig Governance"
+    },
+    {
+      "slug": "non-repudiation",
+      "label": "Non-Repudiation"
+    },
+    {
       "slug": "oauth",
       "label": "OAuth"
+    },
+    {
+      "slug": "openreview",
+      "label": "OpenReview"
     },
     {
       "slug": "policy-enforcement",
@@ -635,21 +1568,198 @@
       "label": "Private Channels"
     },
     {
+      "slug": "process-isolation",
+      "label": "Process Isolation"
+    },
+    {
+      "slug": "remote-pair-programming",
+      "label": "Remote Pair Programming"
+    },
+    {
       "slug": "reputation-data",
       "label": "Reputation Data"
+    },
+    {
+      "slug": "sandboxing",
+      "label": "Sandboxing"
+    },
+    {
+      "slug": "self-sovereign-identity",
+      "label": "Self Sovereign Identity"
+    },
+    {
+      "slug": "smart-contract",
+      "label": "Smart Contract"
+    },
+    {
+      "slug": "token-custody-service",
+      "label": "Token Custody Service"
+    },
+    {
+      "slug": "trust-framework",
+      "label": "Trust Framework"
     },
     {
       "slug": "trust-infrastructure",
       "label": "Trust Infrastructure"
     },
     {
+      "slug": "trust-and-safety",
+      "label": "Trust and Safety"
+    },
+    {
       "slug": "user-agreement-compliance",
       "label": "User Agreement Compliance"
+    },
+    {
+      "slug": "verifiable-credential",
+      "label": "Verifiable Credential"
+    },
+    {
+      "slug": "zero-trust-architecture",
+      "label": "zero trust architecture"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "nist-sp-800-162m",
+      "rel": "standard",
+      "resource": "https://csrc.nist.gov/pubs/sp/800/162/upd1/final"
+    },
+    {
+      "id": "nist-sp-800-205m",
+      "rel": "reference",
+      "resource": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=928043"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://www.oasis-open.org/standard/xacml/"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://kubernetes.io/docs/reference/access-authn-authz/rbac/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.postgresql.org/docs/9.5/release-9-5.html"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.cs.virginia.edu/~evans/cs551/saltzer/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/360303.360333"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://csrc.nist.gov/projects/role-based-access-control"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.usenix.org/conference/atc19/presentation/pang"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://research.google/pubs/beyondcorp-a-new-approach-to-enterprise-security/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.cedarpolicy.com/"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc4120"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc6749"
+    },
+    {
+      "id": "13",
+      "rel": "standard",
+      "resource": "https://pages.nist.gov/800-63-4/"
+    },
+    {
+      "id": "14",
+      "rel": "standard",
+      "resource": "https://csrc.nist.gov/pubs/sp/800/207/final"
+    },
+    {
+      "id": "15",
+      "rel": "standard",
+      "resource": "https://csrc.nist.gov/pubs/sp/1800/35/final"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://media.defense.gov/2026/Jan/30/2003868302/-1/-1/0/CTR_ZIG_PHASE_TWO.PDF"
+    },
+    {
+      "id": "17",
+      "rel": "standard",
+      "resource": "https://openid.net/authorization-api-1-0-final-specification-approved/"
+    },
+    {
+      "id": "18",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/webauthn-3/"
+    },
+    {
+      "id": "19",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc8705"
+    },
+    {
+      "id": "20",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc9449"
+    },
+    {
+      "id": "21",
+      "rel": "standard",
+      "resource": "https://modelcontextprotocol.io/specification/2025-06-18/basic/authorization"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://www.csoonline.com/article/4148282/6-key-trends-reshaping-the-iam-market.html"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://www.microsoft.com/en-us/security/blog/2025/11/21/microsoft-named-a-leader-in-the-gartner-magic-quadrant-for-access-management-for-the-ninth-consecutive-year/"
+    },
+    {
+      "id": "24",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/dir/2022/2555/oj"
+    },
+    {
+      "id": "25",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://owasp.org/Top10/A01_2021-Broken_Access_Control/"
+    }
+  ]
 }

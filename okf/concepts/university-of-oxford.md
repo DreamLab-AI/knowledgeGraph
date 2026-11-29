@@ -23,7 +23,6 @@ bridgesTo:
   - urn:ngm:class:blockchain-governance
   - urn:ngm:class:spatial-computing
   - urn:ngm:class:quantum-computing
-  - urn:ngm:class:quantum-computing
 supports:
   - urn:ngm:class:open-source-software
   - urn:ngm:class:ai-governance

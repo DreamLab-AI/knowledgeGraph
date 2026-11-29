@@ -25,13 +25,11 @@ enables:
   - urn:ngm:class:latency-management-protocol
   - urn:ngm:class:network-resilience
   - urn:ngm:class:message-delivery
-  - urn:ngm:class:latency-management-protocol
   - urn:ngm:class:bandwidth-allocation
 dependsOn:
   - urn:ngm:class:infrastructure
   - urn:ngm:class:ip-addressing
   - urn:ngm:class:physical-layer
-  - urn:ngm:class:technology-infrastructure-domain-layer
 implements:
   - urn:ngm:class:internet-protocol
 contrastsWith:
@@ -39,7 +37,7 @@ contrastsWith:
   - urn:ngm:class:application-layer
 bridgesTo:
   - urn:ngm:class:architectural-layer
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:software-defined-networking
   - urn:ngm:class:physical-layer
   - urn:ngm:class:middleware-layer

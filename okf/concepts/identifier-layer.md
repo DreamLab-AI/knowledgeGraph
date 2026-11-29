@@ -9,7 +9,6 @@ maturity: emerging
 quality: 0.6
 is-a:
   - urn:ngm:class:infra-security-and-identity
-  - urn:ngm:class:owl-thing
 requires:
   - urn:ngm:class:data-layer
   - urn:ngm:class:cryptographic-layer

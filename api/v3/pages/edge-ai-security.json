@@ -59,24 +59,24 @@
     "implements": [],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:adversarial-attacks",
-        "label": "Adversarial Attacks"
+        "id": "urn:ngm:class:adversarial-attack",
+        "label": "Adversarial Attack"
       }
     ],
     "bridgesTo": [],
     "uses": [],
     "supports": [
       {
-        "id": "urn:ngm:class:edge-ai-system",
-        "label": "Edge AI System"
+        "id": "urn:ngm:class:edge-ai",
+        "label": "Edge AI"
       }
     ],
     "standardizedBy": [],
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:privacy-preserving-technology",
-        "label": "Privacy Preserving Technology"
+        "id": "urn:ngm:class:privacy-preserving",
+        "label": "Privacy-Preserving"
       },
       {
         "id": "urn:ngm:class:ai-safety",
@@ -111,10 +111,6 @@
         "label": "AI Ethics"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
-      },
-      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
       },
@@ -133,6 +129,10 @@
       {
         "id": "urn:ngm:class:algorithmic-accountability",
         "label": "Algorithmic Accountability"
+      },
+      {
+        "id": "urn:ngm:class:algorithmic-bias",
+        "label": "Algorithmic Bias"
       }
     ],
     "requires": [
@@ -199,8 +199,8 @@
         "label": "AI Governance Framework"
       },
       {
-        "id": "urn:ngm:class:ai-transparency-framework",
-        "label": "Ai Transparency Framework"
+        "id": "urn:ngm:class:transparency",
+        "label": "Transparency"
       },
       {
         "id": "urn:ngm:class:ai-governance",

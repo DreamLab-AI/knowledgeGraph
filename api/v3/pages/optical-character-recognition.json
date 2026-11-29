@@ -4,7 +4,7 @@
   "slug": "optical-character-recognition",
   "public": true,
   "classIri": "urn:ngm:class:optical-character-recognition",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
@@ -78,10 +78,6 @@
       {
         "id": "urn:ngm:class:knowledge-graph",
         "label": "Knowledge Graph"
-      },
-      {
-        "id": "urn:ngm:class:accessibility",
-        "label": "Digital Accessibility"
       }
     ],
     "dependsOn": [],
@@ -282,7 +278,7 @@
         "label": "Change Detection"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
@@ -337,6 +333,10 @@
   ],
   "backlinks": [
     {
+      "slug": "alternative-text",
+      "label": "Alternative Text"
+    },
+    {
       "slug": "asynchronous-video",
       "label": "Asynchronous Video"
     },
@@ -355,6 +355,10 @@
     {
       "slug": "legal-research",
       "label": "Legal Research"
+    },
+    {
+      "slug": "onboarding",
+      "label": "Onboarding"
     }
   ],
   "reviewBinding": {

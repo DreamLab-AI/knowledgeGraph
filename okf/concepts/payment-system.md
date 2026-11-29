@@ -35,7 +35,6 @@ standardizedBy:
   - urn:ngm:class:iso-20022
   - urn:ngm:class:pci-dss
   - urn:ngm:class:swift
-  - urn:ngm:class:swift
 relatedTo:
   - urn:ngm:class:tokenomics
   - urn:ngm:class:financial-regulation

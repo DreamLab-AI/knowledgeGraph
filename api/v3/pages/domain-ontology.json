@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A Domain Ontology is a formal, explicit, machine-readable specification of a shared conceptualisation restricted to a delimited subject domain (clinical medicine, financial instruments, cultural heritage, manufacturing robotics, gene products, scholarly publications, e-commerce products), followi...",
+  "definition": "A domain ontology is a formal, explicit, machine-readable specification of the concepts, relations, constraints and identifiers that make up a shared understanding of one delimited subject area, such as clinical medicine, finance, cultural heritage or gene biology. Written in a logic-based language such as OWL, it lets software exchange data consistently and compute classifications and entailments, and it is narrower in scope than an upper ontology.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:software-engineering",
@@ -62,10 +62,6 @@
       {
         "id": "urn:ngm:class:object-property",
         "label": "Object Property"
-      },
-      {
-        "id": "urn:ngm:class:owl-class-hierarchy",
-        "label": "Class Hierarchy"
       },
       {
         "id": "urn:ngm:class:axiom-set",
@@ -168,20 +164,12 @@
         "label": "Open-World Assumption"
       },
       {
-        "id": "urn:ngm:class:w-3-c-owl-2",
+        "id": "urn:ngm:class:owl",
         "label": "OWL 2 Semantics"
       },
       {
         "id": "urn:ngm:class:rdf-schema",
         "label": "RDF Schema"
-      },
-      {
-        "id": "urn:ngm:class:skos-vocabulary",
-        "label": "SKOS Concept Scheme"
-      },
-      {
-        "id": "urn:ngm:class:w-3-c-owl-2",
-        "label": "OWL 2 Semantics"
       },
       {
         "id": "urn:ngm:class:skos-vocabulary",
@@ -217,7 +205,7 @@
     "bridgesTo": [],
     "uses": [
       {
-        "id": "urn:ngm:class:w-3-c-owl-2",
+        "id": "urn:ngm:class:owl",
         "label": "OWL 2"
       },
       {
@@ -235,14 +223,6 @@
       {
         "id": "urn:ngm:class:sparql",
         "label": "SPARQL"
-      },
-      {
-        "id": "urn:ngm:class:w-3-c-owl-2",
-        "label": "OWL 2"
-      },
-      {
-        "id": "urn:ngm:class:rdf",
-        "label": "RDF/RDFS"
       },
       {
         "id": "urn:ngm:class:tableaux-reasoning",
@@ -285,16 +265,16 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:w-3-c-owl-2",
-        "label": "W3C OWL 2"
+        "id": "urn:ngm:class:owl",
+        "label": "OWL"
       },
       {
-        "id": "urn:ngm:class:w-3-c-rdf-1-1",
-        "label": "W3C RDF 1.1"
+        "id": "urn:ngm:class:rdf",
+        "label": "RDF"
       },
       {
-        "id": "urn:ngm:class:w-3-c-sparql-1-1",
-        "label": "W3C SPARQL 1.1"
+        "id": "urn:ngm:class:sparql",
+        "label": "SPARQL"
       },
       {
         "id": "urn:ngm:class:w3c-skos",
@@ -435,8 +415,8 @@
         "label": "DevOps"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:programming-language",
@@ -495,12 +475,12 @@
         "label": "API Gateway"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:platform-engineering",
@@ -1136,16 +1116,12 @@
       "label": "Upper Ontology"
     },
     {
-      "slug": "w3-c-owl-2",
-      "label": "W3C OWL 2"
+      "slug": "owl",
+      "label": "OWL"
     },
     {
       "slug": "w3-c-owl-2-recommendation-2012",
       "label": "W3C OWL 2 Recommendation 2012"
-    },
-    {
-      "slug": "w3-c-rdf-1-1",
-      "label": "W3C RDF 1.1"
     },
     {
       "slug": "w3-c-rdf-1-1-recommendation-2014",
@@ -1158,10 +1134,6 @@
     {
       "slug": "w3-c-skos-recommendation-2009",
       "label": "W3C SKOS Recommendation 2009"
-    },
-    {
-      "slug": "w3-c-sparql-1-1",
-      "label": "W3C SPARQL 1.1"
     },
     {
       "slug": "w3-c-sparql-1-1-recommendation-2013",
@@ -1222,8 +1194,8 @@
       "label": "Cortex Agent"
     },
     {
-      "slug": "retrieval-augmented-generation-rag",
-      "label": "Retrieval Augmented Generation - RAG"
+      "slug": "retrieval-augmented-generation",
+      "label": "retrieval-augmented generation"
     },
     {
       "slug": "robotics-core-concepts",
@@ -1234,5 +1206,127 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1006/knac.1993.1008"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/S0169-023X(97)00056-6"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/owl2-overview/"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/rdf11-concepts/"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/sparql11-query/"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/skos-reference/"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/shacl/"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/74572.html"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://cidoc-crm.org/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1038/75556"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12807639/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.ebi.ac.uk/ols4/api/ontologies/snomed"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://obofoundry.org/newsletter/2026/04/13/10th-issue-newsletter.html"
+    },
+    {
+      "id": "14",
+      "rel": "standard",
+      "resource": "https://spec.edmcouncil.org/fibo/"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.w3.org/DesignIssues/LinkedData.html"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1038/sdata.2016.18"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/3447772"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1093/bioinformatics/btae104"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2404.16130"
+    },
+    {
+      "id": "20",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/rdf12-concepts/"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.w3.org/groups/wg/rdf-star/publications/"
+    },
+    {
+      "id": "22",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/shacl12-core/"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://www.europarl.europa.eu/RegData/etudes/BRIE/2026/782651/EPRS_BRI(2026)782651_EN.pdf"
+    }
+  ]
 }

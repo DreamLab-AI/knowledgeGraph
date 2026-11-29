@@ -306,6 +306,10 @@
       {
         "id": "urn:ngm:class:recommendation-engine",
         "label": "Recommendation Engine"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -348,8 +352,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -390,12 +394,20 @@
   "wikilinks": [],
   "backlinks": [
     {
+      "slug": "alternative-text",
+      "label": "Alternative Text"
+    },
+    {
       "slug": "content-creation",
       "label": "Content Creation"
     },
     {
       "slug": "content-discovery",
       "label": "Content Discovery"
+    },
+    {
+      "slug": "human-authored-content",
+      "label": "Human-Authored Content"
     }
   ],
   "reviewBinding": {

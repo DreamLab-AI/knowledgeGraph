@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "The OECD AI Principle (1.2) requiring that AI systems do not create or reinforce unfair bias, discrimination, or disparate impacts on individuals or groups based on protected characteristics. Fairness mandates proactive safeguards\u2014pre-processing reweighting, in-processing constraints, post-processing calibration\u2014ensuring equitable treatment whilst respecting legitimate, evidence-based differentiation.",
+  "definition": "Fairness (OECD) is the expectation, set out in Principle 1.2 of the OECD Recommendation on Artificial Intelligence, that AI actors respect non-discrimination, equality, diversity, fairness and social justice, together with other human rights and democratic values, throughout the AI system lifecycle. It is a non-binding intergovernmental standard. It names no technical test, so governments, regulators and standards bodies supply the operational meaning.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-governance-and-ethics",
@@ -94,10 +94,6 @@
         "label": "AI Ethics"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
-      },
-      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
       },
@@ -116,6 +112,10 @@
       {
         "id": "urn:ngm:class:algorithmic-accountability",
         "label": "Algorithmic Accountability"
+      },
+      {
+        "id": "urn:ngm:class:algorithmic-bias",
+        "label": "Algorithmic Bias"
       }
     ],
     "requires": [
@@ -182,8 +182,8 @@
         "label": "AI Governance Framework"
       },
       {
-        "id": "urn:ngm:class:ai-transparency-framework",
-        "label": "Ai Transparency Framework"
+        "id": "urn:ngm:class:transparency",
+        "label": "Transparency"
       },
       {
         "id": "urn:ngm:class:ai-governance",
@@ -215,5 +215,87 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://one.oecd.org/document/C/MIN(2024)16/FINAL/en/pdf"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2024/06/ai-data-governance-and-privacy_2ac13a42/2476b1a4-en.pdf"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://legalinstruments.oecd.org/public/doc/648/648.en.pdf"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://legalinstruments.oecd.org/public/doc/648/1df51f15-53fc-43ef-9f13-ee9f957076bc.htm"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1038/s42256-019-0088-2"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "http://proceedings.mlr.press/v81/binns18a.html"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1104.3913"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1610.02413"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1609.05807"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1703.00056"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://doi.org/10.15779/Z38BG31"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/77607.html"
+    },
+    {
+      "id": "13",
+      "rel": "standard",
+      "resource": "https://standards.ieee.org/ieee/7003/11357/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://standards.ieee.org/wp-content/uploads/2026/10/IEEE_SA_7000_series_IGs_7003.pdf"
+    },
+    {
+      "id": "15",
+      "rel": "standard",
+      "resource": "http://publications.europa.eu/resource/cellar/b459c07f-86fb-11f1-bf5e-01aa75ed71a1.0006.01/DOC_1"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.europarl.europa.eu/RegData/etudes/BRIE/2026/782651/EPRS_BRI(2026)782651_EN.pdf"
+    }
+  ]
 }

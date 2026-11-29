@@ -248,11 +248,6 @@
       "slug": "control-system"
     },
     {
-      "id": "urn:ngm:class:cyber-physical-system",
-      "label": "Cyber Physical System",
-      "slug": "cyber-physical-system"
-    },
-    {
       "id": "urn:ngm:class:cyber-physical-systems",
       "label": "Cyber Physical Systems",
       "slug": "cyber-physical-systems"
@@ -393,11 +388,6 @@
       "slug": "simulation"
     },
     {
-      "id": "urn:ngm:class:technology-domain",
-      "label": "Technology Domain",
-      "slug": "technology-domain"
-    },
-    {
       "id": "urn:ngm:class:ai-technique",
       "label": "AI Technique",
       "slug": "ai-technique"
@@ -460,8 +450,8 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:actuators",
-        "label": "Actuators"
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
       },
       {
         "id": "urn:ngm:class:control-system",
@@ -586,7 +576,7 @@
         "label": "Quasi-Direct Drive"
       },
       {
-        "id": "urn:ngm:class:series-elastic-actuation",
+        "id": "urn:ngm:class:series-elastic-actuator",
         "label": "Series Elastic Actuation"
       },
       {
@@ -638,7 +628,7 @@
         "label": "Computer Vision"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
@@ -646,7 +636,7 @@
         "label": "Software Engineering"
       },
       {
-        "id": "urn:ngm:class:agents",
+        "id": "urn:ngm:class:agent",
         "label": "Intelligent Agents"
       },
       {
@@ -710,10 +700,6 @@
         "label": "Humanoid Robot"
       },
       {
-        "id": "urn:ngm:class:humanoid-robots",
-        "label": "Humanoid Robots"
-      },
-      {
         "id": "urn:ngm:class:industrial-robot",
         "label": "Industrial Manipulators"
       },
@@ -728,6 +714,10 @@
       {
         "id": "urn:ngm:class:soft-robotics",
         "label": "Soft Robotics"
+      },
+      {
+        "id": "urn:ngm:class:space-robotics",
+        "label": "Space Robotics"
       }
     ],
     "standardizedBy": [
@@ -820,7 +810,7 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
@@ -899,14 +889,6 @@
     {
       "slug": "industrial-robot",
       "label": "Industrial Robot"
-    },
-    {
-      "slug": "mechanical-component",
-      "label": "Mechanical Component"
-    },
-    {
-      "slug": "mechanical-component",
-      "label": "Mechanical Component"
     },
     {
       "slug": "mechanical-component",

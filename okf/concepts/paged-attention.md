@@ -18,7 +18,7 @@ enables:
   - urn:ngm:class:model-serving
   - urn:ngm:class:throughput
 dependsOn:
-  - urn:ngm:class:transformer
+  - urn:ngm:class:transformer-architecture
 implements:
   - urn:ngm:class:memory-management
   - urn:ngm:class:continuous-batching

@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Multimodal AI refers to machine learning systems that process and integrate information from multiple data modalities \u2014 including text, images, audio, and video \u2014 simultaneously to produce contextually richer outputs than single-modality systems. These architectures employ specialised neural network fusion techniques to replicate the human brain's capacity to synthesise diverse sensory inputs, enabling applications in healthcare diagnostics, human-computer interaction, and cross-modal content generation.",
+  "definition": "Multimodal AI is the branch of artificial intelligence concerned with models that take in, relate or produce more than one kind of data, such as text, images, audio and video, within a single system. Rather than keeping a separate model for each channel, these systems learn representations that align the modalities, so that a photograph, a caption and a spoken description can be compared, combined or converted into one another.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-research-area",
@@ -40,15 +40,24 @@
         "label": "Natural Language Processing"
       },
       {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       },
       {
         "id": "urn:ngm:class:multimodal-ai-architecture-understanding",
         "label": "Multimodal Understanding"
       }
     ],
-    "requires": [],
+    "requires": [
+      {
+        "id": "urn:ngm:class:large-language-model",
+        "label": "Large Language Model"
+      },
+      {
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
+      }
+    ],
     "enables": [
       {
         "id": "urn:ngm:class:image-generation",
@@ -61,6 +70,10 @@
       {
         "id": "urn:ngm:class:generative-ai",
         "label": "Generative AI"
+      },
+      {
+        "id": "urn:ngm:class:text-to-speech",
+        "label": "Text-to-Speech"
       }
     ],
     "dependsOn": [],
@@ -83,10 +96,6 @@
       {
         "id": "urn:ngm:class:feature-extraction",
         "label": "Feature Extraction"
-      },
-      {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
       }
     ],
     "supports": [],
@@ -104,6 +113,18 @@
       {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
+      },
+      {
+        "id": "urn:ngm:class:ai-model-architecture",
+        "label": "AI Model Architecture"
+      },
+      {
+        "id": "urn:ngm:class:diffusion-model",
+        "label": "Diffusion Model"
+      },
+      {
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       }
     ]
   },
@@ -222,7 +243,7 @@
       "label": "Artificial Intelligence"
     },
     {
-      "slug": "transformer",
+      "slug": "transformer-architecture",
       "label": "Transformer"
     },
     {
@@ -232,6 +253,18 @@
     {
       "slug": "neural-network",
       "label": "Neural Network"
+    },
+    {
+      "slug": "apple",
+      "label": "Apple"
+    },
+    {
+      "slug": "large-language-models",
+      "label": "Large Language Models"
+    },
+    {
+      "slug": "multimodal",
+      "label": "Multimodal"
     }
   ],
   "backlinks": [
@@ -384,5 +417,112 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1706.03762"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2103.00020"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1711.00937"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1312.6114"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2102.12092"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2112.10752"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2010.11929"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2204.14198"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2304.08485"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2310.07704"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2312.11805"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2410.21276"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2304.06939"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://github.com/huggingface/OBELICS"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2212.04356"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://ai.meta.com/blog/llama-4-multimodal-intelligence"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2511.21631"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://blog.google/products-and-platforms/products/gemini/gemini-3/"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://help.openai.com/en/articles/20001051-retiring-gpt-4o-and-other-chatgpt-models"
+    },
+    {
+      "id": "20",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://cdp.cooley.com/digital-ai-omnibus-delays-key-deadlines-introduces-new-rules/"
+    }
+  ]
 }

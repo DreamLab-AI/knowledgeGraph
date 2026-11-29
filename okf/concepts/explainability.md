@@ -4,7 +4,7 @@ type: Class
 title: Explainability
 resource: urn:ngm:class:explainability
 domain: artificial-intelligence
-description: The extent to which an AI system's decision-making processes, outputs, and behaviors can be understood and articulated in human-comprehensible terms, enabling stakeholders to grasp how and why specific outcomes were produced.
+description: Explainability is the property of an automated decision system whereby the reasons for a particular output, or for its behaviour in general, can be expressed in terms a human audience can understand and act on. It is pursued either by building models that are transparent by design or by attaching post-hoc explanation methods to opaque ones, and it is increasingly a legal, regulatory and audit requ
 maturity: draft
 quality: 0.65
 is-a:
@@ -23,7 +23,7 @@ enables:
   - urn:ngm:class:contestability-ai-0043
 dependsOn:
   - urn:ngm:class:machine-learning
-  - urn:ngm:class:model-interpretability
+  - urn:ngm:class:interpretability
 implements:
   - urn:ngm:class:shap
   - urn:ngm:class:lime
@@ -51,9 +51,9 @@ relatedTo:
   - urn:ngm:class:fairness
   - urn:ngm:class:gdpr
   - urn:ngm:class:causal-inference
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Explainability
 
-The extent to which an AI system's decision-making processes, outputs, and behaviors can be understood and articulated in human-comprehensible terms, enabling stakeholders to grasp how and why specific outcomes were produced.
+Explainability is the property of an automated decision system whereby the reasons for a particular output, or for its behaviour in general, can be expressed in terms a human audience can understand and act on. It is pursued either by building models that are transparent by design or by attaching post-hoc explanation methods to opaque ones, and it is increasingly a legal, regulatory and audit requirement as well as a technical goal.

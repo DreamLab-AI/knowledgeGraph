@@ -16,7 +16,7 @@ hasPart:
   - urn:ngm:class:visualisation-pipeline
   - urn:ngm:class:data-logger
 requires:
-  - urn:ngm:class:computational-model
+  - urn:ngm:class:computational-modelling
   - urn:ngm:class:high-performance-computing
   - urn:ngm:class:numerical-solver
 enables:
@@ -38,7 +38,6 @@ uses:
   - urn:ngm:class:finite-element-analysis
   - urn:ngm:class:monte-carlo-methods
   - urn:ngm:class:discrete-event-simulation
-  - urn:ngm:class:monte-carlo-methods
 supports:
   - urn:ngm:class:autonomous-vehicle-testing
   - urn:ngm:class:climate-modelling

@@ -56,8 +56,8 @@
         "label": "Haptic Feedback Telepresence"
       },
       {
-        "id": "urn:ngm:class:teleoperation-systems",
-        "label": "Teleoperation Systems"
+        "id": "urn:ngm:class:teleoperation",
+        "label": "Teleoperation"
       },
       {
         "id": "urn:ngm:class:social-presence",
@@ -78,8 +78,8 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:low-latency-networking",
-        "label": "Low-Latency Networking"
+        "id": "urn:ngm:class:low-latency-network",
+        "label": "Low-Latency Network"
       },
       {
         "id": "urn:ngm:class:real-time-communication",
@@ -120,10 +120,6 @@
       {
         "id": "urn:ngm:class:web-rtc",
         "label": "WebRTC"
-      },
-      {
-        "id": "urn:ngm:class:5-g-network",
-        "label": "5G Networks"
       }
     ],
     "implements": [],
@@ -145,10 +141,6 @@
       {
         "id": "urn:ngm:class:metaverse",
         "label": "Metaverse"
-      },
-      {
-        "id": "urn:ngm:class:robotic-system",
-        "label": "Robotic Systems"
       },
       {
         "id": "urn:ngm:class:metaverse-telepresence-bridge",
@@ -324,8 +316,8 @@
         "label": "Decentralised Autonomous Organisation"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:spatial-computing",
@@ -334,7 +326,7 @@
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:conflict-free-replicated-data-type",
+        "id": "urn:ngm:class:crdt",
         "label": "Conflict-Free Replicated Data Type"
       },
       {
@@ -406,6 +398,10 @@
       "label": "Embodied Presence"
     },
     {
+      "slug": "microsoft-mesh",
+      "label": "Microsoft Mesh"
+    },
+    {
       "slug": "mixed-reality",
       "label": "Mixed Reality"
     },
@@ -416,10 +412,6 @@
     {
       "slug": "presence-indicator",
       "label": "Presence Indicator"
-    },
-    {
-      "slug": "tele-026-microsoft-mesh",
-      "label": "TELE-026-microsoft-mesh"
     },
     {
       "slug": "tele-027-spatial-platform",

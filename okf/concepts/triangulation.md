@@ -28,7 +28,7 @@ uses:
 supports:
   - urn:ngm:class:stereo-vision
   - urn:ngm:class:photogrammetry
-  - urn:ngm:class:slam
+  - urn:ngm:class:simultaneous-localisation-and-mapping
 relatedTo:
   - urn:ngm:class:structured-light
   - urn:ngm:class:lidar

@@ -4,18 +4,18 @@
   "slug": "behaviour-tree",
   "public": true,
   "classIri": "urn:ngm:class:behaviour-tree",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A Behaviour Tree (BT) is a hierarchical, directed acyclic graph structure used to model the decision-making logic of autonomous agents, non-player characters (NPCs), and robots. Internal nodes represent control-flow composites \u2014 Sequence, Selector, Parallel, and Decorator \u2014 while leaf nodes represent atomic Actions or Conditions; execution propagates through the tree and each node returns Success, Failure, or Running to its parent. Behaviour Trees superseded Finite State Machines (FSMs) in many game and robotics contexts because they offer superior modularity, reusability, and comprehensibility: sub-trees encapsulate coherent behaviours that can be composed without explicit inter-state transition wiring. First popularised in the game-development community circa 2005 and later formalised in robotics frameworks such as BehaviorTree.CPP, BTs are now a standard control architecture in both real-time interactive media and autonomous robotic systems.",
+  "definition": "A behaviour tree (BT) is a hierarchical control structure for deciding what an autonomous agent does next. Internal nodes direct the flow of control, and leaf nodes carry out actions or test conditions. The tree is evaluated repeatedly from its root, and every node reports success, failure or running to its parent. Developed in computer-game AI and later analysed formally in robotics, behaviour trees are a modular alternative to finite state machines for non-player characters, robots and, more recently, language-model agents.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:automated-planning",
@@ -146,6 +146,10 @@
       {
         "id": "urn:ngm:class:concurrent-task-execution",
         "label": "Concurrent Task Execution"
+      },
+      {
+        "id": "urn:ngm:class:task-and-motion-planning",
+        "label": "Task and Motion Planning"
       }
     ],
     "dependsOn": [
@@ -254,7 +258,7 @@
         "label": "Pathfinding Algorithm"
       },
       {
-        "id": "urn:ngm:class:ai-agents",
+        "id": "urn:ngm:class:ai-agent",
         "label": "AI Agents"
       },
       {
@@ -345,10 +349,6 @@
         "label": "AI Game Agent"
       },
       {
-        "id": "urn:ngm:class:automated-planning",
-        "label": "Automated Planning"
-      },
-      {
         "id": "urn:ngm:class:teleo-reactive-program",
         "label": "Teleo-Reactive Program"
       },
@@ -379,6 +379,10 @@
       {
         "id": "urn:ngm:class:formal-verification",
         "label": "Formal Verification"
+      },
+      {
+        "id": "urn:ngm:class:robot-control",
+        "label": "Robot Control"
       }
     ]
   },
@@ -874,10 +878,6 @@
         "label": "Markov Decision Process"
       },
       {
-        "id": "urn:ngm:class:planning-and-scheduling",
-        "label": "Scheduling"
-      },
-      {
         "id": "urn:ngm:class:temporal-reasoning",
         "label": "Temporal Reasoning"
       },
@@ -890,20 +890,41 @@
         "label": "Perception and Sensing"
       },
       {
-        "id": "urn:ngm:class:cognitive-science",
-        "label": "Cognitive Science"
-      },
-      {
         "id": "urn:ngm:class:control-theory",
         "label": "Control Theory"
       },
       {
         "id": "urn:ngm:class:decision-theory",
         "label": "Decision Theory"
+      },
+      {
+        "id": "urn:ngm:class:large-language-model",
+        "label": "Large Language Model"
+      },
+      {
+        "id": "urn:ngm:class:natural-language-processing",
+        "label": "Natural Language Processing"
       }
     ]
   },
-  "wikilinks": [],
+  "wikilinks": [
+    {
+      "slug": "task-and-motion-planning",
+      "label": "Task and Motion Planning"
+    },
+    {
+      "slug": "robot-control",
+      "label": "Robot Control"
+    },
+    {
+      "slug": "https-en-wikipedia-org-wiki-behavior-tree-artificial-intelligence-robotics-and-control",
+      "label": "https://en.wikipedia.org/wiki/Behavior_tree_(artificial_intelligence,_robotics_and_control)"
+    },
+    {
+      "slug": "https-www-behaviortree-dev",
+      "label": "https://www.behaviortree.dev"
+    }
+  ],
   "backlinks": [
     {
       "slug": "ai-game-agent",
@@ -918,8 +939,8 @@
       "label": "Action Executor"
     },
     {
-      "slug": "behaviour-trees",
-      "label": "Behaviour Trees"
+      "slug": "ieee-cig",
+      "label": "IEEE CIG"
     },
     {
       "slug": "mobile-robot-platform",
@@ -946,5 +967,122 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://kth.diva-portal.org/smash/get/diva2:1078931/FULLTEXT01"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.behaviortree.dev/"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://docs.ros.org/en/kilted/p/nav2_bt_navigator/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://github.com/BehaviorTree/BehaviorTree.CPP/releases/tag/4.11.0"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.gamedeveloper.com/programming/gdc-2005-proceeding-handling-complexity-in-the-i-halo-2-i-ai"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.csc.kth.se/~miccol/Michele_Colledanchise/Publications_files/IROS14_CO.pdf"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/j.robot.2022.104096"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/pdf/2208.04211"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/pdf/2104.07919"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://vcpkg.link/ports/behaviortree-cpp"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.behaviortree.dev/groot/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://docs.ros.org/en/humble/p/py_trees/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://dev.epicgames.com/documentation/en-us/unreal-engine/behavior-tree-in-unreal-engine---user-guide"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://dev.epicgames.com/documentation/en-us/unreal-engine/behavior-tree-in-unreal-engine---overview"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://docs.nav2.org/jazzy/getting_started/nav2_behavior_trees/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://docs.nav2.org/lyrical/configuration_and_development/migration_guides/jazzy/Jazzy/"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1809.10283"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2403.12761v1"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/pdf/2409.10444"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2409.09435v1"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/3815598.3815631"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2404.07439"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://arxiv.org/pdf/2308.08994"
+    }
+  ]
 }

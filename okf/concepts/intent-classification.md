@@ -29,7 +29,7 @@ bridgesTo:
   - urn:ngm:class:voice-user-interface
 uses:
   - urn:ngm:class:natural-language-processing
-  - urn:ngm:class:transformer
+  - urn:ngm:class:transformer-architecture
   - urn:ngm:class:text-classification
   - urn:ngm:class:word-embedding
 relatedTo:

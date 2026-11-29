@@ -12,7 +12,7 @@ is-a:
 requires:
   - urn:ngm:class:securities-regulation
 dependsOn:
-  - urn:ngm:class:distributed-ledger-technology
+  - urn:ngm:class:distributed-ledger
 uses:
   - urn:ngm:class:erc-1400
   - urn:ngm:class:erc-3643

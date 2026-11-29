@@ -9,7 +9,6 @@ maturity: established
 quality: 0.72
 is-a:
   - urn:ngm:class:network-component
-  - urn:ngm:class:blockchain-domain
 requires:
   - urn:ngm:class:smart-contract
   - urn:ngm:class:ethereum
@@ -21,7 +20,7 @@ enables:
   - urn:ngm:class:on-chain-governance
   - urn:ngm:class:spending-limit
   - urn:ngm:class:social-recovery
-  - urn:ngm:class:multisignature-wallets
+  - urn:ngm:class:multi-signature-wallet
 implements:
   - urn:ngm:class:erc-4337
 contrastsWith:

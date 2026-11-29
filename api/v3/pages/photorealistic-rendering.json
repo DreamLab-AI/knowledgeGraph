@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Photorealistic Rendering is the computational process of generating images from 3D scene descriptions that are visually indistinguishable from photographs, achieved through physically accurate simulation of light transport, material properties, camera optics, and atmospheric phenomena. Core algorithms include path tracing and bidirectional path tracing, which apply Monte Carlo integration over the rendering equation to compute global illumination, caustics, subsurface scattering, and volumetric effects. Modern implementations leverage GPU hardware ray-tracing acceleration, physically based rendering (PBR) material models such as the Cook-Torrance BRDF, and AI-driven denoising to make high-fidelity output feasible in interactive and real-time contexts. Photorealistic rendering underpins digital twin visualisation, cinematic virtual production, immersive XR experiences, and AI-generated synthetic training data.",
+  "definition": "Photorealistic rendering is the computation of images from a three-dimensional scene description that are intended to be indistinguishable from photographs. It does so by simulating how light is emitted, scattered and absorbed by surfaces, volumes and camera optics. Most modern systems solve the rendering equation by Monte Carlo sampling, use physically based material models, and rely on hardware ray tracing and learned denoising to reach interactive speeds.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:sc-display-and-rendering",
@@ -156,10 +156,6 @@
       {
         "id": "urn:ngm:class:denoising",
         "label": "Denoising"
-      },
-      {
-        "id": "urn:ngm:class:rasterization",
-        "label": "Rasterisation"
       }
     ]
   },
@@ -272,8 +268,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",
@@ -424,8 +420,8 @@
   "wikilinks": [],
   "backlinks": [
     {
-      "slug": "gaussian-splatting",
-      "label": "Gaussian Splatting"
+      "slug": "3-d-gaussian-splatting",
+      "label": "3D Gaussian Splatting"
     },
     {
       "slug": "ray-tracing",
@@ -442,11 +438,107 @@
     {
       "slug": "virtual-production-vp",
       "label": "Virtual Production (VP)"
+    },
+    {
+      "slug": "visual-fidelity",
+      "label": "Visual Fidelity"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/15922.15902"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://www.khronos.org/blog/vulkan-ray-tracing-final-specification-release"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2308.04079v1"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://aousd.org/news/core-spec-announcement/"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://www.khronos.org/news/press/gltf-gaussian-splatting-press-release"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://github.com/KhronosGroup/glTF/tree/main/extensions/2.0/Khronos/KHR_gaussian_splatting"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://academysoftwarefoundation.github.io/OpenPBR/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.aswf.io/blog/academy-software-foundation-releases-openpbr-1-0/"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://docs.vulkan.org/guide/latest/extensions/ray_tracing.html"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.openimagedenoise.org/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.nvidia.com/en-us/geforce/news/dlss-4-5-ray-reconstruction-1000-rtx-games-apps-out-now/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://dev.epicgames.com/documentation/unreal-engine/unreal-engine-5-6-release-notes?application_version=5.7"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://dev.epicgames.com/documentation/unreal-engine/megalights-in-unreal-engine"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://radiancefields.com/starlightgs-relights-gaussian-splats-inside-unreal-engine"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.nvidia.com/en-us/geforce/news/dlss-4-5-dynamic-multi-frame-gen-6x-2nd-gen-transformer-super-res/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.nvidia.com/en-us/geforce/news/gdc-2026-nvidia-geforce-rtx-announcements/"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://developer.nvidia.com/blog/nvidia-dlss-4-5-delivers-super-resolution-upgrades-and-new-dynamic-multi-frame-generation"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://dev.epicgames.com/documentation/unreal-engine/ray-tracing-performance-guide-in-unreal-engine?lang=en-US"
+    }
+  ]
 }

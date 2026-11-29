@@ -138,8 +138,8 @@
         "label": "Level Design"
       },
       {
-        "id": "urn:ngm:class:content-creation-tools",
-        "label": "Content Creation Tools"
+        "id": "urn:ngm:class:content-creation-tool",
+        "label": "Content Creation Tool"
       }
     ],
     "implements": [],
@@ -272,8 +272,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       }
     ],
     "contrastsWith": [

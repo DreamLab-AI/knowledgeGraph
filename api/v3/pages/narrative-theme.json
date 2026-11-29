@@ -145,6 +145,14 @@
         "label": "Immersive Entertainment"
       },
       {
+        "id": "urn:ngm:class:game-narratives",
+        "label": "Game Narratives"
+      },
+      {
+        "id": "urn:ngm:class:immersive-experience",
+        "label": "Immersive Experience"
+      },
+      {
         "id": "urn:ngm:class:virtual-world",
         "label": "Virtual World"
       },
@@ -163,14 +171,6 @@
       {
         "id": "urn:ngm:class:scene-understanding",
         "label": "Scene Understanding"
-      },
-      {
-        "id": "urn:ngm:class:accessibility",
-        "label": "Accessibility"
-      },
-      {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
       }
     ],
     "contrastsWith": [
@@ -223,6 +223,10 @@
         "label": "Character Model"
       },
       {
+        "id": "urn:ngm:class:game-mechanics",
+        "label": "Game Mechanics"
+      },
+      {
         "id": "urn:ngm:class:computer-vision",
         "label": "Computer Vision"
       },
@@ -245,10 +249,6 @@
       {
         "id": "urn:ngm:class:haptic-feedback",
         "label": "Haptic Feedback"
-      },
-      {
-        "id": "urn:ngm:class:head-mounted-display",
-        "label": "Head-Mounted Display"
       }
     ],
     "supports": [
@@ -269,6 +269,12 @@
       {
         "id": "urn:ngm:class:web-xr",
         "label": "WebXR"
+      }
+    ],
+    "partOf": [
+      {
+        "id": "urn:ngm:class:game-development",
+        "label": "Game Development"
       }
     ],
     "relatedTo": [

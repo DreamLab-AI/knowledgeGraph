@@ -53,6 +53,14 @@
       {
         "id": "urn:ngm:class:dexterous-grasping",
         "label": "Dexterous Grasping"
+      },
+      {
+        "id": "urn:ngm:class:rb-0092-protective-stop",
+        "label": "rb 0092 protective stop"
+      },
+      {
+        "id": "urn:ngm:class:collaborative-systems-modality-operation",
+        "label": "Collaborative Operation"
       }
     ],
     "dependsOn": [
@@ -122,7 +130,12 @@
         "label": "Prosthetics"
       }
     ],
-    "standardizedBy": [],
+    "standardizedBy": [
+      {
+        "id": "urn:ngm:class:iso-ts-15066",
+        "label": "ISO TS 15066"
+      }
+    ],
     "partOf": [
       {
         "id": "urn:ngm:class:robotic-system",
@@ -133,6 +146,22 @@
       {
         "id": "urn:ngm:class:grasp-planning",
         "label": "Grasp Planning"
+      },
+      {
+        "id": "urn:ngm:class:robo-perception",
+        "label": "Perception and Sensing"
+      },
+      {
+        "id": "urn:ngm:class:tactile-sensor",
+        "label": "Tactile Sensor"
+      },
+      {
+        "id": "urn:ngm:class:sensor-fusion",
+        "label": "Sensor Fusion"
+      },
+      {
+        "id": "urn:ngm:class:force-control",
+        "label": "Force Control"
       }
     ]
   },
@@ -216,8 +245,8 @@
         "label": "Autonomous Navigation"
       },
       {
-        "id": "urn:ngm:class:environmental-mapping",
-        "label": "Environmental Mapping"
+        "id": "urn:ngm:class:environment-mapping",
+        "label": "Environment Mapping"
       },
       {
         "id": "urn:ngm:class:object-recognition",
@@ -258,8 +287,8 @@
         "label": "Intelligent Virtual Entity"
       },
       {
-        "id": "urn:ngm:class:smart-cities",
-        "label": "Smart Cities"
+        "id": "urn:ngm:class:smart-city",
+        "label": "Smart City"
       },
       {
         "id": "urn:ngm:class:blockchain",
@@ -288,8 +317,8 @@
         "label": "Deep Learning"
       },
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       }
     ],
     "standardizedBy": [
@@ -308,8 +337,8 @@
     ],
     "partOf": [
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:autonomous-system",
@@ -334,10 +363,6 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
       },
@@ -355,7 +380,12 @@
       }
     ]
   },
-  "wikilinks": [],
+  "wikilinks": [
+    {
+      "slug": "robotics",
+      "label": "RoboticsDomain"
+    }
+  ],
   "backlinks": [
     {
       "slug": "exteroceptive-sensor",

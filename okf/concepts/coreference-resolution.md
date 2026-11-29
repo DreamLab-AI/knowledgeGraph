@@ -4,7 +4,7 @@ type: Class
 title: Coreference Resolution
 resource: urn:ngm:class:coreference-resolution
 domain: artificial-intelligence
-description: Coreference resolution is the natural language processing task of identifying all expressions in a text that refer to the same real-world entity, grouping noun phrases, pronouns, definite descriptions, and other referring expressions into coreference clusters so that downstream systems can maintain coherent entity representations across sentences and documents. It is a foundational subtask of info
+description: Coreference resolution is the task in [[Natural Language Processing]] of finding every expression in a text that refers to the same real-world entity and grouping those expressions into clusters. Names, pronouns, definite descriptions and other referring expressions are linked so that later processing can follow an entity across sentences and documents. It underpins information extraction, questio
 maturity: established
 quality: 0.91
 is-a:
@@ -21,7 +21,7 @@ requires:
   - urn:ngm:class:semantic-parsing
   - urn:ngm:class:dependency-parsing
   - urn:ngm:class:span-representation
-  - urn:ngm:class:word-embeddings
+  - urn:ngm:class:word-embedding
 enables:
   - urn:ngm:class:information-extraction
   - urn:ngm:class:question-answering
@@ -33,6 +33,7 @@ dependsOn:
   - urn:ngm:class:transformer-architecture
   - urn:ngm:class:bert
   - urn:ngm:class:named-entity-recognition
+  - urn:ngm:class:tokenization
 implements:
   - urn:ngm:class:entity-tracking
   - urn:ngm:class:discourse-coherence
@@ -45,7 +46,7 @@ uses:
   - urn:ngm:class:transformer-architecture
   - urn:ngm:class:large-language-model
   - urn:ngm:class:bert
-  - urn:ngm:class:word-embeddings
+  - urn:ngm:class:word-embedding
   - urn:ngm:class:part-of-speech-tagging
 supports:
   - urn:ngm:class:entity-resolution
@@ -59,16 +60,14 @@ partOf:
   - urn:ngm:class:natural-language-understanding
   - urn:ngm:class:information-extraction
 relatedTo:
-  - urn:ngm:class:natural-language-processing
-  - urn:ngm:class:natural-language-understanding
   - urn:ngm:class:relation-extraction
   - urn:ngm:class:part-of-speech-tagging
   - urn:ngm:class:dependency-parsing
   - urn:ngm:class:knowledge-graph
   - urn:ngm:class:entity-linking
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Coreference Resolution
 
-Coreference resolution is the natural language processing task of identifying all expressions in a text that refer to the same real-world entity, grouping noun phrases, pronouns, definite descriptions, and other referring expressions into coreference clusters so that downstream systems can maintain coherent entity representations across sentences and documents. It is a foundational subtask of information extraction, question answering, summarisation, and knowledge graph population, enabling models to track entities without re-identifying them from scratch at each mention.
+Coreference resolution is the task in [[Natural Language Processing]] of finding every expression in a text that refers to the same real-world entity and grouping those expressions into clusters. Names, pronouns, definite descriptions and other referring expressions are linked so that later processing can follow an entity across sentences and documents. It underpins information extraction, question answering, summarisation and knowledge graph construction, and is evaluated mainly on the OntoNotes and CorefUD benchmarks.

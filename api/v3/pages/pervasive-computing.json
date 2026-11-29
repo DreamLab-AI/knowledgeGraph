@@ -188,8 +188,8 @@
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:distributed-ai-training",
-        "label": "Distributed AI Training"
+        "id": "urn:ngm:class:distributed-training",
+        "label": "Distributed Training"
       },
       {
         "id": "urn:ngm:class:elastic-capacity",
@@ -246,8 +246,8 @@
         "label": "Two Generals Problem"
       },
       {
-        "id": "urn:ngm:class:vector-clocks",
-        "label": "Vector Clocks"
+        "id": "urn:ngm:class:vector-clock",
+        "label": "Vector Clock"
       }
     ],
     "implements": [
@@ -268,10 +268,6 @@
         "label": "MapReduce"
       },
       {
-        "id": "urn:ngm:class:mapreduce",
-        "label": "MapReduce"
-      },
-      {
         "id": "urn:ngm:class:paxos",
         "label": "Paxos"
       },
@@ -282,6 +278,10 @@
       {
         "id": "urn:ngm:class:raft",
         "label": "Raft"
+      },
+      {
+        "id": "urn:ngm:class:saga-pattern",
+        "label": "Saga Pattern"
       }
     ],
     "contrastsWith": [
@@ -376,12 +376,12 @@
         "label": "Cloud Computing"
       },
       {
-        "id": "urn:ngm:class:distributed-ai-training",
-        "label": "Distributed AI Training"
-      },
-      {
         "id": "urn:ngm:class:distributed-databases",
         "label": "Distributed Databases"
+      },
+      {
+        "id": "urn:ngm:class:distributed-training",
+        "label": "Distributed Training"
       },
       {
         "id": "urn:ngm:class:microservices",
@@ -430,14 +430,18 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
       {
         "id": "urn:ngm:class:cloud-native",
         "label": "Cloud Native"
+      },
+      {
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:edge-computing",
@@ -462,10 +466,6 @@
       {
         "id": "urn:ngm:class:compute-infrastructure",
         "label": "Compute Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:data-management",
-        "label": "Data Management"
       }
     ]
   },

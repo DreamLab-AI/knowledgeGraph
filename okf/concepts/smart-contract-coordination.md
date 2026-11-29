@@ -18,7 +18,7 @@ enables:
   - urn:ngm:class:verifiable-credentials
 uses:
   - urn:ngm:class:blockchain-infrastructure
-  - urn:ngm:class:distributed-ledger-technology
+  - urn:ngm:class:distributed-ledger
   - urn:ngm:class:cryptography
 relatedTo:
   - urn:ngm:class:dao-governance

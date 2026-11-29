@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Prompt Template
 resource: urn:ngm:class:prompt-template
-domain: ai
+domain: artificial-intelligence
 description: A Prompt Template is a reusable, parameterised text structure that combines static instructional scaffolding with dynamic variable slots to produce consistent, well-formed inputs for large language models. Templates encode best-practice prompt engineering patterns — role declarations, task specifications, output format constraints, and chain-of-thought scaffolding — in a form that can be instantia
 maturity: established
 quality: 0.8

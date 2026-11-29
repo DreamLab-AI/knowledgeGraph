@@ -108,10 +108,6 @@
         "label": "NFT Marketplace"
       },
       {
-        "id": "urn:ngm:class:token-economics",
-        "label": "Token Economics"
-      },
-      {
         "id": "urn:ngm:class:tokenomics",
         "label": "Tokenomics"
       },
@@ -126,6 +122,10 @@
       {
         "id": "urn:ngm:class:middleware",
         "label": "Middleware"
+      },
+      {
+        "id": "urn:ngm:class:mixed-reality-platform",
+        "label": "Mixed Reality Platform"
       }
     ],
     "requires": [
@@ -142,10 +142,6 @@
         "label": "Digital Payments"
       },
       {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
-      },
-      {
         "id": "urn:ngm:class:smart-contract",
         "label": "Smart Contract"
       },
@@ -160,6 +156,10 @@
       {
         "id": "urn:ngm:class:real-time-rendering",
         "label": "Real-Time Rendering"
+      },
+      {
+        "id": "urn:ngm:class:sensor-fusion",
+        "label": "Sensor Fusion"
       }
     ],
     "enables": [
@@ -176,8 +176,8 @@
         "label": "Play-to-Earn"
       },
       {
-        "id": "urn:ngm:class:token-economics",
-        "label": "Token Economics"
+        "id": "urn:ngm:class:tokenomics",
+        "label": "Tokenomics"
       },
       {
         "id": "urn:ngm:class:virtual-commerce",

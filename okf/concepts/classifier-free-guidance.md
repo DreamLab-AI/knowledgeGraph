@@ -4,7 +4,7 @@ type: Class
 title: Classifier-Free Guidance
 resource: urn:ngm:class:classifier-free-guidance
 domain: artificial-intelligence
-description: Classifier-Free Guidance (CFG) is a conditional generation technique for diffusion models that steers the denoising trajectory towards a specified condition by computing a weighted extrapolation between a conditional score estimate and an unconditional score estimate produced by the same single model. Unlike classifier guidance, which requires a separately trained differentiable classifier, CFG tr
+description: Classifier-free guidance (CFG) is a sampling technique for conditional diffusion and flow-based generative models. A single network is trained both with and without its conditioning input, and at inference the unconditional prediction is subtracted from the conditional one and the difference is amplified by a guidance weight. This sharpens adherence to a prompt or label at the cost of sample diver
 maturity: established
 quality: 0.9
 is-a:
@@ -22,7 +22,6 @@ hasPart:
 requires:
   - urn:ngm:class:probabilistic-model
   - urn:ngm:class:conditioning-signal
-  - urn:ngm:class:probabilistic-model
   - urn:ngm:class:score-based-generative-model
   - urn:ngm:class:noise-schedule
   - urn:ngm:class:u-net
@@ -93,8 +92,6 @@ relatedTo:
   - urn:ngm:class:content-authentication
   - urn:ngm:class:conditioning-signal
   - urn:ngm:class:multimodal-ai-architecture-learning
-  - urn:ngm:class:generative-ai
-  - urn:ngm:class:stable-diffusion
   - urn:ngm:class:reinforcement-learning-from-human-feedback
   - urn:ngm:class:reward-model
   - urn:ngm:class:stochastic-differential-equation
@@ -107,9 +104,9 @@ relatedTo:
   - urn:ngm:class:score-distillation-sampling
   - urn:ngm:class:energy-based-model
   - urn:ngm:class:bayesian-inference
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Classifier-Free Guidance
 
-Classifier-Free Guidance (CFG) is a conditional generation technique for diffusion models that steers the denoising trajectory towards a specified condition by computing a weighted extrapolation between a conditional score estimate and an unconditional score estimate produced by the same single model. Unlike classifier guidance, which requires a separately trained differentiable classifier, CFG trains one network jointly on conditional and unconditional objectives by randomly replacing conditioning inputs with a null embedding during training. At inference, the guided score is: score_guided = score_unconditional + w * (score_conditional - score_unconditional), where w is the guidance scale hyperparameter controlling the trade-off between sample diversity and condition alignment. CFG has become the dominant conditioning mechanism across text-to-image, text-to-video, and audio generation systems.
+Classifier-free guidance (CFG) is a sampling technique for conditional diffusion and flow-based generative models. A single network is trained both with and without its conditioning input, and at inference the unconditional prediction is subtracted from the conditional one and the difference is amplified by a guidance weight. This sharpens adherence to a prompt or label at the cost of sample diversity, and it removes the need for a separate classifier.

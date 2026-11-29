@@ -248,8 +248,8 @@
         "label": "Conformal Prediction"
       },
       {
-        "id": "urn:ngm:class:diffusion-models",
-        "label": "Diffusion Models"
+        "id": "urn:ngm:class:diffusion-model",
+        "label": "Diffusion Model"
       },
       {
         "id": "urn:ngm:class:financial-mathematics",
@@ -364,6 +364,18 @@
       "label": "Covariance Matrix"
     },
     {
+      "slug": "distribution-shift",
+      "label": "Distribution Shift"
+    },
+    {
+      "slug": "energy-based-model",
+      "label": "Energy-Based Model"
+    },
+    {
+      "slug": "expert-elicitation",
+      "label": "Expert Elicitation"
+    },
+    {
       "slug": "random-variable",
       "label": "Random Variable"
     },
@@ -376,8 +388,8 @@
       "label": "Variance"
     },
     {
-      "slug": "variational-autoencoders",
-      "label": "Variational Autoencoders"
+      "slug": "variational-autoencoder",
+      "label": "Variational Autoencoder"
     }
   ],
   "reviewBinding": {

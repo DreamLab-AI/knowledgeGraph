@@ -4,18 +4,18 @@
   "slug": "multi-agent-orchestration-frameworks",
   "public": true,
   "classIri": "urn:ngm:class:multi-agent-orchestration-frameworks",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Frameworks enabling multiple AI agents to collaborate on complex tasks through role assignment, structured conversations, handoffs, and coordinated workflows \u2014 includes openai-agents-python, crewAI, autogen, MetaGPT, ChatDev, PraisonAI, and agent-squad.",
+  "definition": "Multi-agent orchestration frameworks are software libraries and runtimes that coordinate several language-model agents on one task. They supply the machinery around the models: role definitions, message passing, routing or handoff, shared state, persistence, guardrails and tracing. They differ from single-agent harnesses by treating delegation, supervision and recovery between agents as first-class concerns, and increasingly interoperate through open protocols rather than bespoke integrations.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:agent-harness",
@@ -26,8 +26,8 @@
       "label": "Agent Frameworks"
     },
     {
-      "id": "urn:ngm:class:ai-agent-system",
-      "label": "AI Agent System"
+      "id": "urn:ngm:class:ai-agent",
+      "label": "AI Agent"
     },
     {
       "id": "urn:ngm:class:external-ai-harness",
@@ -244,8 +244,8 @@
         "label": "Progressive Disclosure Harnesses"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:reinforcement-learning",
@@ -274,11 +274,6 @@
       "slug": "ai-infrastructure"
     },
     {
-      "id": "urn:ngm:class:artificial-intelligence-core",
-      "label": "Artificial Intelligence Core",
-      "slug": "artificial-intelligence-core"
-    },
-    {
       "id": "urn:ngm:class:autonomous-agent",
       "label": "Autonomous Agent",
       "slug": "autonomous-agent"
@@ -289,14 +284,19 @@
       "slug": "autonomous-system"
     },
     {
-      "id": "urn:ngm:class:distributed-systems",
-      "label": "Distributed Systems",
-      "slug": "distributed-systems"
+      "id": "urn:ngm:class:distributed-system",
+      "label": "Distributed System",
+      "slug": "distributed-system"
     },
     {
       "id": "urn:ngm:class:evaluation-harness",
       "label": "Evaluation Harness",
       "slug": "evaluation-harness"
+    },
+    {
+      "id": "urn:ngm:class:goal-directed-system",
+      "label": "Goal-Directed System",
+      "slug": "goal-directed-system"
     },
     {
       "id": "urn:ngm:class:llm-orchestration",
@@ -319,24 +319,9 @@
       "slug": "agent-based-modelling"
     },
     {
-      "id": "urn:ngm:class:ai-agents",
-      "label": "AI Agents",
-      "slug": "ai-agents"
-    },
-    {
-      "id": "urn:ngm:class:ai-evaluation",
-      "label": "AI Evaluation",
-      "slug": "ai-evaluation"
-    },
-    {
       "id": "urn:ngm:class:ai-research-area",
       "label": "AI Research Area",
       "slug": "ai-research-area"
-    },
-    {
-      "id": "urn:ngm:class:ai-technique",
-      "label": "AI Technique",
-      "slug": "ai-technique"
     },
     {
       "id": "urn:ngm:class:artificial-intelligence",
@@ -362,6 +347,11 @@
       "id": "urn:ngm:class:digital-infrastructure",
       "label": "Digital Infrastructure",
       "slug": "digital-infrastructure"
+    },
+    {
+      "id": "urn:ngm:class:infra-computing-and-cloud",
+      "label": "Computing and Cloud",
+      "slug": "infra-computing-and-cloud"
     },
     {
       "id": "urn:ngm:class:large-language-model",
@@ -399,14 +389,14 @@
       "slug": "ai-model-architecture"
     },
     {
-      "id": "urn:ngm:class:ai-safety",
-      "label": "AI Safety",
-      "slug": "ai-safety"
+      "id": "urn:ngm:class:ai-technique",
+      "label": "AI Technique",
+      "slug": "ai-technique"
     },
     {
-      "id": "urn:ngm:class:complex-systems-science",
-      "label": "Complex Systems Science",
-      "slug": "complex-systems-science"
+      "id": "urn:ngm:class:benchmark-evaluation",
+      "label": "Benchmark Evaluation",
+      "slug": "benchmark-evaluation"
     },
     {
       "id": "urn:ngm:class:complexity-science",
@@ -424,11 +414,6 @@
       "slug": "deep-learning"
     },
     {
-      "id": "urn:ngm:class:evaluation-benchmarks-and-leaderboards",
-      "label": "Evaluation benchmarks and leaderboards",
-      "slug": "evaluation-benchmarks-and-leaderboards"
-    },
-    {
       "id": "urn:ngm:class:foundation-model",
       "label": "Foundation Model",
       "slug": "foundation-model"
@@ -439,14 +424,9 @@
       "slug": "foundation-model-layer"
     },
     {
-      "id": "urn:ngm:class:goal-directed-system",
-      "label": "Goal-Directed System",
-      "slug": "goal-directed-system"
-    },
-    {
-      "id": "urn:ngm:class:infra-computing-and-cloud",
-      "label": "Computing and Cloud",
-      "slug": "infra-computing-and-cloud"
+      "id": "urn:ngm:class:infrastructure",
+      "label": "Infrastructure",
+      "slug": "infrastructure"
     },
     {
       "id": "urn:ngm:class:machine-learning",
@@ -484,9 +464,9 @@
       "slug": "spatial-computing"
     },
     {
-      "id": "urn:ngm:class:ai-governance-and-ethics",
-      "label": "AI Governance and Ethics",
-      "slug": "ai-governance-and-ethics"
+      "id": "urn:ngm:class:artificial-intelligence-core",
+      "label": "Artificial Intelligence Core",
+      "slug": "artificial-intelligence-core"
     },
     {
       "id": "urn:ngm:class:automation",
@@ -494,9 +474,9 @@
       "slug": "automation"
     },
     {
-      "id": "urn:ngm:class:capability-assessment",
-      "label": "Capability Assessment",
-      "slug": "capability-assessment"
+      "id": "urn:ngm:class:benchmarking",
+      "label": "Benchmarking",
+      "slug": "benchmarking"
     },
     {
       "id": "urn:ngm:class:digital-twin",
@@ -504,29 +484,14 @@
       "slug": "digital-twin"
     },
     {
-      "id": "urn:ngm:class:empirical-methodology",
-      "label": "Empirical Methodology",
-      "slug": "empirical-methodology"
-    },
-    {
       "id": "urn:ngm:class:human-computer-interaction",
       "label": "Human Computer Interaction",
       "slug": "human-computer-interaction"
     },
     {
-      "id": "urn:ngm:class:infrastructure",
-      "label": "Infrastructure",
-      "slug": "infrastructure"
-    },
-    {
       "id": "urn:ngm:class:machine-learning-discipline-model",
       "label": "Machine Learning Model",
       "slug": "machine-learning-discipline-model"
-    },
-    {
-      "id": "urn:ngm:class:measurement",
-      "label": "Measurement",
-      "slug": "measurement"
     },
     {
       "id": "urn:ngm:class:pre-trained-model",
@@ -544,11 +509,6 @@
       "slug": "software-engineering"
     },
     {
-      "id": "urn:ngm:class:standardised-testing",
-      "label": "Standardised Testing",
-      "slug": "standardised-testing"
-    },
-    {
       "id": "urn:ngm:class:computer-science",
       "label": "Computer Science",
       "slug": "computer-science"
@@ -559,19 +519,24 @@
       "slug": "infra-software-engineering"
     },
     {
-      "id": "urn:ngm:class:machine-learning-discipline-models",
-      "label": "Machine Learning Models",
-      "slug": "machine-learning-discipline-models"
-    },
-    {
       "id": "urn:ngm:class:model",
       "label": "Model",
       "slug": "model"
     },
     {
+      "id": "urn:ngm:class:performance-optimization",
+      "label": "Performance Optimization",
+      "slug": "performance-optimization"
+    },
+    {
       "id": "urn:ngm:class:scientific-discovery",
       "label": "Scientific Discovery",
       "slug": "scientific-discovery"
+    },
+    {
+      "id": "urn:ngm:class:optimization-technique",
+      "label": "Optimization Technique",
+      "slug": "optimization-technique"
     }
   ],
   "inheritedRelations": {
@@ -657,7 +622,7 @@
         "label": "Durable Execution"
       },
       {
-        "id": "urn:ngm:class:multi-agent-systems",
+        "id": "urn:ngm:class:multi-agent-system",
         "label": "Multi-Agent Systems"
       },
       {
@@ -695,8 +660,8 @@
         "label": "Credential Management"
       },
       {
-        "id": "urn:ngm:class:sandboxed-code-execution",
-        "label": "Sandboxed Code Execution"
+        "id": "urn:ngm:class:sandboxed-execution",
+        "label": "Sandboxed Execution"
       },
       {
         "id": "urn:ngm:class:state-persistence",
@@ -775,8 +740,8 @@
         "label": "Rule-Based Expert System"
       },
       {
-        "id": "urn:ngm:class:on-device-ai",
-        "label": "On-Device AI"
+        "id": "urn:ngm:class:chatbot",
+        "label": "Chatbot"
       }
     ],
     "bridgesTo": [
@@ -787,6 +752,10 @@
       {
         "id": "urn:ngm:class:workflow-engine",
         "label": "Workflow Engine"
+      },
+      {
+        "id": "urn:ngm:class:agentic-internet",
+        "label": "Agentic Internet"
       },
       {
         "id": "urn:ngm:class:algorithmic-trading",
@@ -807,10 +776,6 @@
       {
         "id": "urn:ngm:class:bitcoin-trading-bot",
         "label": "Bitcoin Trading Bot"
-      },
-      {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
       }
     ],
     "uses": [
@@ -835,16 +800,16 @@
         "label": "Rate Limiting"
       },
       {
-        "id": "urn:ngm:class:sandboxed-code-execution",
-        "label": "Sandboxed Code Execution"
-      },
-      {
-        "id": "urn:ngm:class:a2-a-protocol",
-        "label": "A2A Protocol"
+        "id": "urn:ngm:class:sandboxed-execution",
+        "label": "Sandboxed Execution"
       },
       {
         "id": "urn:ngm:class:acp-protocol",
         "label": "ACP Protocol"
+      },
+      {
+        "id": "urn:ngm:class:agent2-agent-protocol",
+        "label": "Agent2Agent Protocol"
       }
     ],
     "supports": [
@@ -907,12 +872,12 @@
         "label": "NIST AI Risk Management Framework"
       },
       {
-        "id": "urn:ngm:class:alan-turing-institute",
-        "label": "Alan Turing Institute"
-      },
-      {
         "id": "urn:ngm:class:iso-iec-42010",
         "label": "ISO/IEC 42010"
+      },
+      {
+        "id": "urn:ngm:class:sae-j-3016",
+        "label": "SAE Levels of Driving Automation"
       }
     ],
     "partOf": [
@@ -937,12 +902,12 @@
         "label": "Artificial Intelligence"
       },
       {
-        "id": "urn:ngm:class:complex-systems-science",
-        "label": "Complex Systems Science"
-      },
-      {
         "id": "urn:ngm:class:complexity-science",
         "label": "Complexity Science"
+      },
+      {
+        "id": "urn:ngm:class:computational-intelligence",
+        "label": "Computational Intelligence"
       },
       {
         "id": "urn:ngm:class:computational-social-science",
@@ -963,10 +928,6 @@
         "label": "Agent Runtime"
       },
       {
-        "id": "urn:ngm:class:agentic-ai",
-        "label": "Agentic AI"
-      },
-      {
         "id": "urn:ngm:class:aws-bedrock-agentcore",
         "label": "AWS Bedrock AgentCore"
       },
@@ -975,12 +936,16 @@
         "label": "LangGraph"
       },
       {
-        "id": "urn:ngm:class:prompt-injection",
-        "label": "Prompt Injection"
+        "id": "urn:ngm:class:large-language-model",
+        "label": "Large Language Model"
       },
       {
-        "id": "urn:ngm:class:temporal",
-        "label": "Temporal"
+        "id": "urn:ngm:class:model",
+        "label": "Model"
+      },
+      {
+        "id": "urn:ngm:class:prompt-injection",
+        "label": "Prompt Injection"
       }
     ]
   },
@@ -1030,8 +995,8 @@
       "label": "Agent Memory Layers"
     },
     {
-      "slug": "ai-agent-system",
-      "label": "AI Agent System"
+      "slug": "ai-agent",
+      "label": "AI Agent"
     },
     {
       "slug": "agentic-ai",
@@ -1102,8 +1067,8 @@
       "label": "AI Infrastructure"
     },
     {
-      "slug": "microservices-architecture",
-      "label": "Microservices Architecture"
+      "slug": "microservices",
+      "label": "Microservices"
     },
     {
       "slug": "event-driven-architecture",
@@ -1172,8 +1137,8 @@
       "label": "IDE Coding Agents"
     },
     {
-      "slug": "llm-application-frameworks",
-      "label": "LLM Application Frameworks"
+      "slug": "llm-application-framework",
+      "label": "LLM Application Framework"
     },
     {
       "slug": "personal-agent-runtimes",
@@ -1184,6 +1149,10 @@
       "label": "Progressive Disclosure Harnesses"
     },
     {
+      "slug": "state-persistence",
+      "label": "State Persistence"
+    },
+    {
       "slug": "terminal-coding-agents",
       "label": "Terminal Coding Agents"
     }
@@ -1192,5 +1161,117 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1017/S0269888900008122"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://docs.crewai.com/llms-full.txt"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.langchain.com/blog/langchain-langgraph-1dot0"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2308.08155"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.microsoft.com/en-us/research/wp-content/uploads/2024/11/MagenticOne.pdf"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://openai.github.io/openai-agents-python/llms.txt"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.anthropic.com/research/multi-agent-research-system"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2308.00352"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2307.07924"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://devblogs.microsoft.com/foundry/introducing-microsoft-agent-framework-the-open-source-engine-for-agentic-ai-apps/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://devblogs.microsoft.com/agent-framework/microsoft-agent-framework-version-1-0/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://developers.googleblog.com/agents-adk-agent-engine-a2a-enhancements-google-io/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://aaif.io/blog/a2a-joins-aaif"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://docs.langchain.com/oss/python/releases/langgraph-v1"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://openai.github.io/openai-agents-python/tracing/"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://adk.dev/a2a/"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://raw.githubusercontent.com/awslabs/multi-agent-orchestrator/main/README.md"
+    },
+    {
+      "id": "19",
+      "rel": "standard",
+      "resource": "https://a2a-protocol.org/v1.0.0/"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://developers.googleblog.com/build-cross-language-multi-agent-team-with-google-agent-development-kit-and-a2a/"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2503.13657"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://www.europarl.europa.eu/legislative-train/spotlight-Simplification%202024-2029/file-digital-omnibus-on-ai"
+    }
+  ]
 }

@@ -4,7 +4,7 @@ type: Class
 title: Algorithmic Bias and Variance
 resource: urn:ngm:class:algorithmic-bias-and-variance
 domain: artificial-intelligence
-description: Algorithmic Bias and Variance denotes the canonical decomposition of supervised-learning generalisation error into three orthogonal components — squared bias, variance, and irreducible noise — formalised by Geman, Bienenstock & Doursat (1992) as Err(x) = E[(y − f̂(x))²] = (E[f̂(x)] − f(x))² + E[(...
+description: Algorithmic bias and variance, in the statistical sense, is the decomposition of a supervised learner's expected prediction error into squared bias (systematic departure of the average fitted function from the truth), variance (sensitivity to the particular training sample) and irreducible noise. It underlies model selection, regularisation, resampling and ensemble design, and is distinct from the
 maturity: established
 quality: 0.52
 is-a:
@@ -18,7 +18,6 @@ hasPart:
   - urn:ngm:class:bias
   - urn:ngm:class:hypothesis-class
   - urn:ngm:class:mean-squared-error
-  - urn:ngm:class:bias
   - urn:ngm:class:variance-component
   - urn:ngm:class:irreducible-error
   - urn:ngm:class:validation-curve
@@ -27,7 +26,6 @@ requires:
   - urn:ngm:class:training-data-distribution
   - urn:ngm:class:loss-function
   - urn:ngm:class:hypothesis-space
-  - urn:ngm:class:training-data-distribution
   - urn:ngm:class:sample-complexity
   - urn:ngm:class:resampling-method
 enables:
@@ -48,14 +46,13 @@ implements:
   - urn:ngm:class:sampling
   - urn:ngm:class:k-fold
   - urn:ngm:class:loocv
-  - urn:ngm:class:sampling
   - urn:ngm:class:holdout-method
   - urn:ngm:class:bootstrap
 contrastsWith:
   - urn:ngm:class:bayesian-decision-theory
   - urn:ngm:class:no-free-lunch-theorem
   - urn:ngm:class:frequentist-bayesian-divide
-  - urn:ngm:class:ai-fairness
+  - urn:ngm:class:fairness
 uses:
   - urn:ngm:class:concentration-inequalities
   - urn:ngm:class:expectation-operator
@@ -69,7 +66,6 @@ supports:
   - urn:ngm:class:early-stopping
   - urn:ngm:class:regularisation
   - urn:ngm:class:stacking
-  - urn:ngm:class:ensemble-methods
 standardizedBy:
   - urn:ngm:class:py-torch
   - urn:ngm:class:scikit-learn
@@ -83,10 +79,9 @@ relatedTo:
   - urn:ngm:class:overfitting
   - urn:ngm:class:underfitting
   - urn:ngm:class:double-descent
-  - urn:ngm:class:scaling-laws
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:00:00Z"}
 ---
 
 # Algorithmic Bias and Variance
 
-Algorithmic Bias and Variance denotes the canonical decomposition of supervised-learning generalisation error into three orthogonal components — squared bias, variance, and irreducible noise — formalised by Geman, Bienenstock & Doursat (1992) as Err(x) = E[(y − f̂(x))²] = (E[f̂(x)] − f(x))² + E[(...
+Algorithmic bias and variance, in the statistical sense, is the decomposition of a supervised learner's expected prediction error into squared bias (systematic departure of the average fitted function from the truth), variance (sensitivity to the particular training sample) and irreducible noise. It underlies model selection, regularisation, resampling and ensemble design, and is distinct from the fairness sense of "algorithmic bias". Modern overparameterised models extend the classical trade-off.

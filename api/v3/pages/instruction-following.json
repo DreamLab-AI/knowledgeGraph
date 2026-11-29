@@ -59,12 +59,8 @@
         "label": "Function Calling"
       },
       {
-        "id": "urn:ngm:class:multi-agent-systems",
+        "id": "urn:ngm:class:multi-agent-system",
         "label": "Multi-Agent Systems"
-      },
-      {
-        "id": "urn:ngm:class:planning",
-        "label": "Autonomous Planning"
       },
       {
         "id": "urn:ngm:class:planning",
@@ -108,15 +104,11 @@
       {
         "id": "urn:ngm:class:task-planning",
         "label": "Robotic Task Planning"
-      },
-      {
-        "id": "urn:ngm:class:task-planning",
-        "label": "Robotic Task Planning"
       }
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:chain-of-thought-reasoning",
+        "id": "urn:ngm:class:chain-of-thought",
         "label": "Chain-of-Thought Reasoning"
       },
       {
@@ -141,8 +133,8 @@
         "label": "Prompt Engineering"
       },
       {
-        "id": "urn:ngm:class:alignment",
-        "label": "Alignment"
+        "id": "urn:ngm:class:ai-alignment",
+        "label": "AI Alignment"
       },
       {
         "id": "urn:ngm:class:ifeval",
@@ -155,10 +147,6 @@
       {
         "id": "urn:ngm:class:helpfulness",
         "label": "Helpfulness"
-      },
-      {
-        "id": "urn:ngm:class:constitutional-ai",
-        "label": "Constitutional AI"
       }
     ]
   },
@@ -269,10 +257,6 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
       },
@@ -299,6 +283,10 @@
     {
       "slug": "dspy",
       "label": "DSPy"
+    },
+    {
+      "slug": "helm",
+      "label": "HELM"
     },
     {
       "slug": "model-training",

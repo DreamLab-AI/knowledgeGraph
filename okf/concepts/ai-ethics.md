@@ -22,15 +22,15 @@ enables:
 contrastsWith:
   - urn:ngm:class:algorithmic-bias
   - urn:ngm:class:surveillance-capitalism
-  - urn:ngm:class:artificial-superintelligence-theory
+  - urn:ngm:class:superintelligence
 bridgesTo:
   - urn:ngm:class:smart-contract
   - urn:ngm:class:digital-rights
   - urn:ngm:class:data-governance
-  - urn:ngm:class:ai-agent-system
+  - urn:ngm:class:ai-agent
 uses:
   - urn:ngm:class:bias-mitigation-techniques
-  - urn:ngm:class:algorithmic-impact-assessment
+  - urn:ngm:class:ai-impact-assessment
   - urn:ngm:class:value-sensitive-design
 supports:
   - urn:ngm:class:ai-governance

@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Identity management refers to the systems, protocols, and policies enabling individuals and organisations to create, control, and verify digital identities. In decentralised contexts this encompasses DID architectures, verifiable credentials, and self-sovereign identity models that eliminate reliance on centralised authorities through cryptographic proofs and distributed ledger infrastructure.",
+  "definition": "Identity management is the set of processes, protocols and technology used to establish and record digital identities, prove them to other systems, and control what each identity may do. It spans identity proofing, authentication, authorisation, federation, provisioning and governance, for people, organisations, devices, workloads and software agents. Deployment models range from centralised directories and identity providers to decentralised wallets holding verifiable credentials.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:infra-security-and-identity",
@@ -38,6 +38,46 @@
       {
         "id": "urn:ngm:class:digital-wallet",
         "label": "Digital Wallet"
+      },
+      {
+        "id": "urn:ngm:class:directory-service",
+        "label": "Directory Service"
+      },
+      {
+        "id": "urn:ngm:class:policy-decision-point",
+        "label": "Policy Decision Point"
+      },
+      {
+        "id": "urn:ngm:class:privileged-access-management",
+        "label": "Privilege Access Management"
+      },
+      {
+        "id": "urn:ngm:class:session-manager",
+        "label": "Session Manager"
+      },
+      {
+        "id": "urn:ngm:class:audit-trail",
+        "label": "Audit Trail"
+      },
+      {
+        "id": "urn:ngm:class:authentication-service",
+        "label": "Authentication Service"
+      },
+      {
+        "id": "urn:ngm:class:identity-provider",
+        "label": "Identity Provider"
+      },
+      {
+        "id": "urn:ngm:class:authorisation-engine",
+        "label": "Authorisation Engine"
+      },
+      {
+        "id": "urn:ngm:class:provisioning-engine",
+        "label": "Provisioning Engine"
+      },
+      {
+        "id": "urn:ngm:class:mfa-service",
+        "label": "MFA Service"
       }
     ],
     "requires": [
@@ -48,6 +88,26 @@
       {
         "id": "urn:ngm:class:cryptographic-key-management",
         "label": "Cryptographic Key Management"
+      },
+      {
+        "id": "urn:ngm:class:directory-service",
+        "label": "Directory Service"
+      },
+      {
+        "id": "urn:ngm:class:hardware-security-module",
+        "label": "Hardware Security Module"
+      },
+      {
+        "id": "urn:ngm:class:api-gateway",
+        "label": "API Gateway"
+      },
+      {
+        "id": "urn:ngm:class:cryptographic-protocol",
+        "label": "Cryptographic Protocol"
+      },
+      {
+        "id": "urn:ngm:class:risk-assessment",
+        "label": "Risk Assessment"
       }
     ],
     "enables": [
@@ -62,6 +122,38 @@
       {
         "id": "urn:ngm:class:zero-knowledge-proof",
         "label": "Zero-Knowledge Proof"
+      },
+      {
+        "id": "urn:ngm:class:federated-identity",
+        "label": "Federated Identity"
+      },
+      {
+        "id": "urn:ngm:class:passwordless-authentication",
+        "label": "Passwordless Authentication"
+      },
+      {
+        "id": "urn:ngm:class:privileged-access-management",
+        "label": "Privileged Access Management"
+      },
+      {
+        "id": "urn:ngm:class:single-sign-on",
+        "label": "Single Sign-On"
+      },
+      {
+        "id": "urn:ngm:class:zero-trust-architecture",
+        "label": "Zero Trust Architecture"
+      },
+      {
+        "id": "urn:ngm:class:audit-trail",
+        "label": "Audit Trail"
+      },
+      {
+        "id": "urn:ngm:class:regulatory-compliance",
+        "label": "Regulatory Compliance"
+      },
+      {
+        "id": "urn:ngm:class:user-lifecycle-management",
+        "label": "User Lifecycle Management"
       }
     ],
     "dependsOn": [
@@ -70,18 +162,70 @@
         "label": "Blockchain"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
+      },
+      {
+        "id": "urn:ngm:class:cryptographic-protocol",
+        "label": "Cryptographic Protocol"
+      },
+      {
+        "id": "urn:ngm:class:public-key-infrastructure",
+        "label": "Public Key Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:graph-database",
+        "label": "Graph Database"
+      },
+      {
+        "id": "urn:ngm:class:api-gateway",
+        "label": "API Gateway"
+      },
+      {
+        "id": "urn:ngm:class:metadata-management",
+        "label": "Metadata Management"
+      },
+      {
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       }
     ],
     "implements": [
       {
-        "id": "urn:ngm:class:w3-c-did-specification",
-        "label": "W3C DID Specification"
+        "id": "urn:ngm:class:w3-c-did",
+        "label": "W3C DID"
       },
       {
         "id": "urn:ngm:class:open-id-connect",
         "label": "OpenID Connect"
+      },
+      {
+        "id": "urn:ngm:class:fido2",
+        "label": "FIDO2"
+      },
+      {
+        "id": "urn:ngm:class:ldap",
+        "label": "LDAP"
+      },
+      {
+        "id": "urn:ngm:class:oauth-2-0",
+        "label": "OAuth 2.0"
+      },
+      {
+        "id": "urn:ngm:class:saml",
+        "label": "SAML"
+      },
+      {
+        "id": "urn:ngm:class:web-authn",
+        "label": "WebAuthn"
+      },
+      {
+        "id": "urn:ngm:class:scim-2-0",
+        "label": "SCIM 2.0"
+      },
+      {
+        "id": "urn:ngm:class:fapi-2-0",
+        "label": "FAPI 2.0"
       }
     ],
     "contrastsWith": [
@@ -92,6 +236,18 @@
       {
         "id": "urn:ngm:class:federated-identity",
         "label": "Federated Identity"
+      },
+      {
+        "id": "urn:ngm:class:decentralised-identity",
+        "label": "Decentralised Identity"
+      },
+      {
+        "id": "urn:ngm:class:self-sovereign-identity",
+        "label": "Self-Sovereign Identity"
+      },
+      {
+        "id": "urn:ngm:class:perimeter-security",
+        "label": "Perimeter Security"
       }
     ],
     "bridgesTo": [
@@ -112,6 +268,26 @@
       {
         "id": "urn:ngm:class:sidetree-protocol",
         "label": "Sidetree Protocol"
+      },
+      {
+        "id": "urn:ngm:class:audit-trail",
+        "label": "Audit Trail"
+      },
+      {
+        "id": "urn:ngm:class:graph-database",
+        "label": "Graph Database"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning",
+        "label": "Machine Learning"
+      },
+      {
+        "id": "urn:ngm:class:metadata-management",
+        "label": "Metadata Management"
+      },
+      {
+        "id": "urn:ngm:class:risk-assessment",
+        "label": "Risk Assessment"
       }
     ],
     "supports": [
@@ -122,6 +298,26 @@
       {
         "id": "urn:ngm:class:regulatory-compliance",
         "label": "Regulatory Compliance"
+      },
+      {
+        "id": "urn:ngm:class:decentralised-identity",
+        "label": "Decentralised Identity"
+      },
+      {
+        "id": "urn:ngm:class:dev-sec-ops",
+        "label": "DevSecOps"
+      },
+      {
+        "id": "urn:ngm:class:zero-trust-architecture",
+        "label": "Zero Trust Architecture"
+      },
+      {
+        "id": "urn:ngm:class:cloud-computing",
+        "label": "Cloud Computing"
+      },
+      {
+        "id": "urn:ngm:class:digital-identity",
+        "label": "Digital Identity"
       }
     ],
     "standardizedBy": [
@@ -132,6 +328,26 @@
       {
         "id": "urn:ngm:class:iso-iec-24760",
         "label": "ISO-IEC 24760"
+      },
+      {
+        "id": "urn:ngm:class:fido-alliance",
+        "label": "FIDO Alliance"
+      },
+      {
+        "id": "urn:ngm:class:ietf",
+        "label": "IETF"
+      },
+      {
+        "id": "urn:ngm:class:nist",
+        "label": "NIST"
+      },
+      {
+        "id": "urn:ngm:class:oasis",
+        "label": "OASIS"
+      },
+      {
+        "id": "urn:ngm:class:open-id-foundation",
+        "label": "OpenID Foundation"
       }
     ],
     "partOf": [],
@@ -147,6 +363,38 @@
       {
         "id": "urn:ngm:class:hyperledger-indy",
         "label": "Hyperledger Indy"
+      },
+      {
+        "id": "urn:ngm:class:zero-trust-architecture",
+        "label": "Zero Trust Architecture"
+      },
+      {
+        "id": "urn:ngm:class:governance-framework",
+        "label": "Governance Framework"
+      },
+      {
+        "id": "urn:ngm:class:security-architecture",
+        "label": "Security Architecture"
+      },
+      {
+        "id": "urn:ngm:class:digital-infrastructure",
+        "label": "Digital Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:blockchain-network",
+        "label": "Blockchain Network"
+      },
+      {
+        "id": "urn:ngm:class:digital-currency",
+        "label": "Digital Currency"
+      },
+      {
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
+      },
+      {
+        "id": "urn:ngm:class:verifiable-credentials",
+        "label": "Verifiable Credential"
       }
     ]
   },
@@ -247,6 +495,10 @@
         "label": "Distributed Collaboration"
       },
       {
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
+      },
+      {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
       },
@@ -255,16 +507,12 @@
         "label": "Spatial Computing"
       },
       {
+        "id": "urn:ngm:class:technology-ecosystem",
+        "label": "Technology Ecosystem"
+      },
+      {
         "id": "urn:ngm:class:autonomous-system",
         "label": "Autonomous System"
-      },
-      {
-        "id": "urn:ngm:class:decision-support",
-        "label": "Decision Support"
-      },
-      {
-        "id": "urn:ngm:class:intelligent-automation",
-        "label": "Intelligent Automation"
       }
     ],
     "contrastsWith": [
@@ -303,6 +551,10 @@
       {
         "id": "urn:ngm:class:digital-certificate",
         "label": "Digital Certificate"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -325,8 +577,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -351,16 +603,16 @@
         "label": "Edge Computing"
       },
       {
-        "id": "urn:ngm:class:microservices",
-        "label": "Microservices"
+        "id": "urn:ngm:class:infra-computing-and-cloud",
+        "label": "Computing and Cloud"
       },
       {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
+        "id": "urn:ngm:class:infrastructure-as-code",
+        "label": "Infrastructure as Code"
       },
       {
-        "id": "urn:ngm:class:ai-technique",
-        "label": "AI Technique"
+        "id": "urn:ngm:class:kubernetes",
+        "label": "Kubernetes"
       }
     ]
   },
@@ -372,6 +624,250 @@
     {
       "slug": "self-sovereign-identity",
       "label": "Self-Sovereign Identity"
+    },
+    {
+      "slug": "authorisation-engine",
+      "label": "Authorisation Engine"
+    },
+    {
+      "slug": "decentralised-identity",
+      "label": "Decentralised Identity"
+    },
+    {
+      "slug": "dev-sec-ops",
+      "label": "DevSecOps"
+    },
+    {
+      "slug": "directory-service",
+      "label": "Directory Service"
+    },
+    {
+      "slug": "entra-id",
+      "label": "Entra ID"
+    },
+    {
+      "slug": "fapi-2-0",
+      "label": "FAPI 2.0"
+    },
+    {
+      "slug": "federated-identity",
+      "label": "Federated Identity"
+    },
+    {
+      "slug": "fido-alliance",
+      "label": "FIDO Alliance"
+    },
+    {
+      "slug": "fido2",
+      "label": "FIDO2"
+    },
+    {
+      "slug": "governance",
+      "label": "GovernanceDomain"
+    },
+    {
+      "slug": "hardware-security-module",
+      "label": "Hardware Security Module"
+    },
+    {
+      "slug": "ietf",
+      "label": "IETF"
+    },
+    {
+      "slug": "keycloak",
+      "label": "Keycloak"
+    },
+    {
+      "slug": "ldap",
+      "label": "LDAP"
+    },
+    {
+      "slug": "mfa-service",
+      "label": "MFA Service"
+    },
+    {
+      "slug": "nist",
+      "label": "NIST"
+    },
+    {
+      "slug": "oasis",
+      "label": "OASIS"
+    },
+    {
+      "slug": "oauth-2-0",
+      "label": "OAuth 2.0"
+    },
+    {
+      "slug": "open-id-connect",
+      "label": "OpenID Connect"
+    },
+    {
+      "slug": "open-id-foundation",
+      "label": "OpenID Foundation"
+    },
+    {
+      "slug": "passwordless-authentication",
+      "label": "Passwordless Authentication"
+    },
+    {
+      "slug": "perimeter-security",
+      "label": "Perimeter Security"
+    },
+    {
+      "slug": "policy-decision-point",
+      "label": "Policy Decision Point"
+    },
+    {
+      "slug": "policy-layer",
+      "label": "PolicyLayer"
+    },
+    {
+      "slug": "privilege-access-management",
+      "label": "Privilege Access Management"
+    },
+    {
+      "slug": "privileged-access-management",
+      "label": "Privileged Access Management"
+    },
+    {
+      "slug": "provisioning-engine",
+      "label": "Provisioning Engine"
+    },
+    {
+      "slug": "saml",
+      "label": "SAML"
+    },
+    {
+      "slug": "scim-2-0",
+      "label": "SCIM 2.0"
+    },
+    {
+      "slug": "security",
+      "label": "SecurityDomain"
+    },
+    {
+      "slug": "session-manager",
+      "label": "Session Manager"
+    },
+    {
+      "slug": "single-sign-on",
+      "label": "Single Sign-On"
+    },
+    {
+      "slug": "user-lifecycle-management",
+      "label": "User Lifecycle Management"
+    },
+    {
+      "slug": "w3-c",
+      "label": "W3C"
+    },
+    {
+      "slug": "web-authn",
+      "label": "WebAuthn"
+    },
+    {
+      "slug": "zero-trust-architecture",
+      "label": "Zero Trust Architecture"
+    },
+    {
+      "slug": "access-control",
+      "label": "Access Control"
+    },
+    {
+      "slug": "api-gateway",
+      "label": "API Gateway"
+    },
+    {
+      "slug": "application-layer",
+      "label": "ApplicationLayer"
+    },
+    {
+      "slug": "audit-trail",
+      "label": "Audit Trail"
+    },
+    {
+      "slug": "authentication-service",
+      "label": "Authentication Service"
+    },
+    {
+      "slug": "blockchain-network",
+      "label": "Blockchain Network"
+    },
+    {
+      "slug": "cloud-computing",
+      "label": "Cloud Computing"
+    },
+    {
+      "slug": "cryptographic-protocol",
+      "label": "Cryptographic Protocol"
+    },
+    {
+      "slug": "digital-currency",
+      "label": "Digital Currency"
+    },
+    {
+      "slug": "digital-identity",
+      "label": "Digital Identity"
+    },
+    {
+      "slug": "digital-infrastructure",
+      "label": "Digital Infrastructure"
+    },
+    {
+      "slug": "distributed-system",
+      "label": "Distributed System"
+    },
+    {
+      "slug": "governance-framework",
+      "label": "Governance Framework"
+    },
+    {
+      "slug": "graph-database",
+      "label": "Graph Database"
+    },
+    {
+      "slug": "identity-provider",
+      "label": "Identity Provider"
+    },
+    {
+      "slug": "infrastructure",
+      "label": "InfrastructureDomain"
+    },
+    {
+      "slug": "infrastructure-layer",
+      "label": "InfrastructureLayer"
+    },
+    {
+      "slug": "machine-learning",
+      "label": "Machine Learning"
+    },
+    {
+      "slug": "metadata-management",
+      "label": "Metadata Management"
+    },
+    {
+      "slug": "public-key-infrastructure",
+      "label": "Public Key Infrastructure"
+    },
+    {
+      "slug": "regulatory-compliance",
+      "label": "Regulatory Compliance"
+    },
+    {
+      "slug": "risk-assessment",
+      "label": "Risk Assessment"
+    },
+    {
+      "slug": "security-architecture",
+      "label": "Security Architecture"
+    },
+    {
+      "slug": "smart-contracts",
+      "label": "Smart Contracts"
+    },
+    {
+      "slug": "verifiable-credentials",
+      "label": "Verifiable Credentials"
     }
   ],
   "backlinks": [
@@ -380,12 +876,8 @@
       "label": "AI Governance Framework"
     },
     {
-      "slug": "access-control-system",
-      "label": "Access Control System"
-    },
-    {
-      "slug": "access-controls",
-      "label": "Access Controls"
+      "slug": "access-control",
+      "label": "Access Control"
     },
     {
       "slug": "agent-identity",
@@ -400,6 +892,10 @@
       "label": "Azure"
     },
     {
+      "slug": "biometric-binding-mechanism",
+      "label": "Biometric Binding Mechanism"
+    },
+    {
       "slug": "centralized-identity-provider",
       "label": "Centralized Identity Provider"
     },
@@ -408,8 +904,12 @@
       "label": "Collaborative Whiteboard"
     },
     {
-      "slug": "community-governance-model",
-      "label": "Community Governance Model"
+      "slug": "community-governance",
+      "label": "Community Governance"
+    },
+    {
+      "slug": "consortium-blockchain",
+      "label": "Consortium Blockchain"
     },
     {
       "slug": "cross-platform-identity",
@@ -428,8 +928,8 @@
       "label": "Data Anonymization Pipeline"
     },
     {
-      "slug": "data-fabric-architecture",
-      "label": "Data Fabric Architecture"
+      "slug": "data-fabric",
+      "label": "Data Fabric"
     },
     {
       "slug": "data-protection",
@@ -444,12 +944,20 @@
       "label": "Decentralised Identifier"
     },
     {
+      "slug": "decentralised-identity",
+      "label": "decentralised identity"
+    },
+    {
       "slug": "digital-citizenship",
       "label": "Digital Citizenship"
     },
     {
       "slug": "digital-constitution",
       "label": "Digital Constitution"
+    },
+    {
+      "slug": "digital-identity-wallet",
+      "label": "Digital Identity Wallet"
     },
     {
       "slug": "digital-twin-interop-protocol",
@@ -492,8 +1000,20 @@
       "label": "Governance Model"
     },
     {
+      "slug": "graph-database",
+      "label": "Graph Database"
+    },
+    {
       "slug": "health-metaverse-application",
       "label": "Health Metaverse Application"
+    },
+    {
+      "slug": "identity-federation",
+      "label": "Identity Federation"
+    },
+    {
+      "slug": "identity-graph",
+      "label": "Identity Graph"
     },
     {
       "slug": "identity-provider",
@@ -504,8 +1024,12 @@
       "label": "Identity System"
     },
     {
-      "slug": "identity-verification-system",
-      "label": "Identity Verification System"
+      "slug": "identity-verification",
+      "label": "Identity Verification"
+    },
+    {
+      "slug": "meeting-recording",
+      "label": "Meeting Recording"
     },
     {
       "slug": "metaverse",
@@ -518,6 +1042,10 @@
     {
       "slug": "microsoft-teams",
       "label": "Microsoft Teams"
+    },
+    {
+      "slug": "non-repudiation",
+      "label": "Non-Repudiation"
     },
     {
       "slug": "onfido",
@@ -552,10 +1080,6 @@
       "label": "R3 Corda"
     },
     {
-      "slug": "saml-2-0",
-      "label": "SAML 2.0"
-    },
-    {
       "slug": "saml",
       "label": "SAML"
     },
@@ -576,5 +1100,187 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://csrc.nist.gov/pubs/sp/800/63/4/final"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc4511"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc4120"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://learn.microsoft.com/en-us/entra/fundamentals/new-name"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://fidoalliance.org/wp-content/uploads/2026/10/Passkey-Index-October-2026.pdf"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/SP.2012.44"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc7519"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc7636"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc9126"
+    },
+    {
+      "id": "10",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc9449"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc9396"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://openid.net/category/working-group/page/6/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://openid.net/wp-content/uploads/2026/04/OIDF_2025_Year_in_Review-1.pdf"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://sec.okta.com/articles/2023/11/unauthorized-access-oktas-support-case-management-system-root-cause/"
+    },
+    {
+      "id": "15",
+      "rel": "standard",
+      "resource": "https://csrc.nist.gov/pubs/sp/800/162/upd2/final"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.usenix.org/conference/atc19/presentation/pang"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://dev.to/kanywst/zanzibar-implementations-compared-late-2026-spicedb-openfga-permify-keto-topaz-warrant-43nf"
+    },
+    {
+      "id": "18",
+      "rel": "standard",
+      "resource": "https://openid.net/specs/authorization-api-1_0.html"
+    },
+    {
+      "id": "19",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc7644"
+    },
+    {
+      "id": "20",
+      "rel": "standard",
+      "resource": "https://csrc.nist.gov/pubs/sp/800/207/final"
+    },
+    {
+      "id": "21",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/did-core/"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://www.neteye-blog.com/blog/2026/08/11/decentralized-identity-systems-under-the-hood/"
+    },
+    {
+      "id": "23",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/vc-data-model-2.0/"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://openid.net/news/"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/eudi-regulation"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://www.legal500.com/intelligence/european-union/privacy/the-european-digital-identity-wallet-now-has-a-timetable-tasks-to-be-completed-by-december-2027"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://www.legislation.gov.uk/ukpga/2025/18/part/2"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/guidance/data-use-and-access-act-2025-plans-for-commencement"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/news/millions-of-people-to-benefit-from-simpler-more-secure-way-to-sign-in-to-government-services"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://roadmap-for-modern-digital-government.campaign.gov.uk/join-up-services/govuk-wallet/"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://arxiv.org/pdf/2604.23280.pdf"
+    },
+    {
+      "id": "32",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc8693"
+    },
+    {
+      "id": "33",
+      "rel": "reference",
+      "resource": "https://datatracker.ietf.org/doc/html/draft-klrc-aiagent-auth"
+    },
+    {
+      "id": "34",
+      "rel": "reference",
+      "resource": "https://openid.net/announcing-the-agent-auth-aauth-working-group/"
+    },
+    {
+      "id": "35",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1601.01229"
+    },
+    {
+      "id": "36",
+      "rel": "reference",
+      "resource": "https://csrc.nist.gov/projects/post-quantum-cryptography"
+    }
+  ]
 }

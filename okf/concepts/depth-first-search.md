@@ -4,7 +4,7 @@ type: Class
 title: Depth-First Search
 resource: urn:ngm:class:depth-first-search
 domain: artificial-intelligence
-description: Depth-first search (DFS) is a graph and tree traversal algorithm that explores as far as possible along each branch before backtracking, following one path to its end before considering alternatives. It is naturally expressed through recursion or an explicit last-in-first-out stack and runs in time linear in the number of vertices and edges. DFS underpins many algorithms including topological sort
+description: Depth-first search (DFS) is a graph and tree traversal algorithm that follows each branch as far as it can before backtracking to try the next. Implemented with recursion or an explicit last-in-first-out stack, it visits every vertex and edge once and so runs in time linear in the size of the graph. Its discovery and finish times classify edges, which makes it the basis of topological sorting, cyc
 maturity: mature
 quality: 0.62
 is-a:
@@ -60,7 +60,7 @@ supports:
   - urn:ngm:class:topological-sort
   - urn:ngm:class:ai-search
   - urn:ngm:class:constraint-satisfaction
-  - urn:ngm:class:compiler-optimisation
+  - urn:ngm:class:compiler-optimization
   - urn:ngm:class:formal-verification
   - urn:ngm:class:knowledge-graph
   - urn:ngm:class:pathfinding
@@ -71,7 +71,6 @@ standardizedBy:
 partOf:
   - urn:ngm:class:graph-algorithms
 relatedTo:
-  - urn:ngm:class:search-algorithms
   - urn:ngm:class:dijkstra-algorithm
   - urn:ngm:class:ai-search
   - urn:ngm:class:computer-science
@@ -85,9 +84,9 @@ relatedTo:
   - urn:ngm:class:ida-star
   - urn:ngm:class:tarjan-algorithm
   - urn:ngm:class:kosaraju-algorithm
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T01:00:00Z"}
 ---
 
 # Depth-First Search
 
-Depth-first search (DFS) is a graph and tree traversal algorithm that explores as far as possible along each branch before backtracking, following one path to its end before considering alternatives. It is naturally expressed through recursion or an explicit last-in-first-out stack and runs in time linear in the number of vertices and edges. DFS underpins many algorithms including topological sorting, cycle detection, finding connected components and solving maze and constraint problems through systematic backtracking.
+Depth-first search (DFS) is a graph and tree traversal algorithm that follows each branch as far as it can before backtracking to try the next. Implemented with recursion or an explicit last-in-first-out stack, it visits every vertex and edge once and so runs in time linear in the size of the graph. Its discovery and finish times classify edges, which makes it the basis of topological sorting, cycle detection, strongly connected components, biconnected components and many backtracking solvers.

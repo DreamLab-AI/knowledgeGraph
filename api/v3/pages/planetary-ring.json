@@ -37,12 +37,7 @@
     "supports": [],
     "standardizedBy": [],
     "partOf": [],
-    "relatedTo": [
-      {
-        "id": "urn:ngm:class:planetary-science",
-        "label": "Planetary Science"
-      }
-    ]
+    "relatedTo": []
   },
   "inferredSuperClasses": [
     {

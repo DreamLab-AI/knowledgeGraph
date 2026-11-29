@@ -17,7 +17,7 @@ enables:
   - urn:ngm:class:federated-learning
 uses:
   - urn:ngm:class:machine-learning
-  - urn:ngm:class:secure-multi-party-computation
+  - urn:ngm:class:multi-party-computation
 supports:
   - urn:ngm:class:data-protection
   - urn:ngm:class:privacy-preserving-data-mining

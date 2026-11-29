@@ -8,7 +8,7 @@ description: Speech Act Theory is a framework from the philosophy of language ho
 maturity: established
 quality: 0.62
 is-a:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
 enables:
   - urn:ngm:class:coordination-protocol
   - urn:ngm:class:negotiation
@@ -25,7 +25,7 @@ supports:
   - urn:ngm:class:conversational-ai
   - urn:ngm:class:intent-recognition
 partOf:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
 relatedTo:
   - urn:ngm:class:dialogue-system
   - urn:ngm:class:semantic-web

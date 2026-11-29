@@ -10,7 +10,7 @@ quality: 0
 is-a:
   - urn:ngm:class:ai-application
 requires:
-  - urn:ngm:class:multimodal-ai-architecture
+  - urn:ngm:class:multimodal-ai-architecture-ai
   - urn:ngm:class:tool-use
 enables:
   - urn:ngm:class:autonomous-agent

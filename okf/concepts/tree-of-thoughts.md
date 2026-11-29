@@ -13,7 +13,6 @@ hasPart:
   - urn:ngm:class:search-algorithm
   - urn:ngm:class:thought-generator
   - urn:ngm:class:thought-evaluator
-  - urn:ngm:class:search-algorithm
 requires:
   - urn:ngm:class:large-language-model
   - urn:ngm:class:prompt-engineering
@@ -25,7 +24,7 @@ enables:
 contrastsWith:
   - urn:ngm:class:chain-of-thought
   - urn:ngm:class:self-consistency
-  - urn:ngm:class:react-prompting
+  - urn:ngm:class:re-act
 bridgesTo:
   - urn:ngm:class:heuristic-search
   - urn:ngm:class:reinforcement-learning
@@ -35,8 +34,6 @@ uses:
   - urn:ngm:class:beam-search
   - urn:ngm:class:backtracking
 partOf:
-  - urn:ngm:class:inference-compute
-  - urn:ngm:class:reasoning
   - urn:ngm:class:inference-compute
   - urn:ngm:class:reasoning
 relatedTo:

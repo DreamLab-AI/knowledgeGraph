@@ -21,7 +21,7 @@ requires:
   - urn:ngm:class:cryptographic-hash-function
   - urn:ngm:class:timestamp-authority
   - urn:ngm:class:digital-signature
-  - urn:ngm:class:distributed-ledger-technology-dlt
+  - urn:ngm:class:distributed-ledger
   - urn:ngm:class:identity-verification
   - urn:ngm:class:public-key-infrastructure
 enables:

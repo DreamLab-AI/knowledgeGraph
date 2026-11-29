@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Real-time translation is the automatic conversion of spoken or written language content into one or more target languages with latency low enough to sustain live human communication, defined operationally as end-to-end processing delay below milliseconds for speech-to-speech pipelines and below 5...",
+  "definition": "Real-time translation is the automatic rendering of speech or text from one language into another quickly enough to keep pace with live communication, so that listeners receive the translation while the speaker is still talking or within a few seconds of finishing. It combines speech recognition, machine translation and speech synthesis, or a single end-to-end model, under a latency budget that forces the system to translate before a sentence is complete.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:dc-communication",
@@ -76,16 +76,8 @@
         "label": "Text-to-Speech Synthesis"
       },
       {
-        "id": "urn:ngm:class:text-to-speech",
-        "label": "Text-to-Speech Synthesis"
-      },
-      {
         "id": "urn:ngm:class:language-detection",
         "label": "Language Detection"
-      },
-      {
-        "id": "urn:ngm:class:machine-translation",
-        "label": "Simultaneous Machine Translation"
       },
       {
         "id": "urn:ngm:class:streaming-asr",
@@ -132,22 +124,6 @@
       {
         "id": "urn:ngm:class:transformer-architecture",
         "label": "Transformer Architecture"
-      },
-      {
-        "id": "urn:ngm:class:low-latency",
-        "label": "Low-latency ML Pipeline"
-      },
-      {
-        "id": "urn:ngm:class:language-model",
-        "label": "Multi-language Model"
-      },
-      {
-        "id": "urn:ngm:class:inference",
-        "label": "Streaming Inference"
-      },
-      {
-        "id": "urn:ngm:class:inference-hardware",
-        "label": "GPU Inference Hardware"
       }
     ],
     "enables": [
@@ -162,14 +138,6 @@
       {
         "id": "urn:ngm:class:video-conferencing",
         "label": "Multilingual Video Conferencing"
-      },
-      {
-        "id": "urn:ngm:class:video-conferencing",
-        "label": "Multilingual Video Conferencing"
-      },
-      {
-        "id": "urn:ngm:class:remote-work",
-        "label": "Inclusive Remote Work"
       },
       {
         "id": "urn:ngm:class:cross-language-collaboration",
@@ -306,20 +274,16 @@
         "label": "FLORES-200"
       },
       {
-        "id": "urn:ngm:class:benchmark-evaluation",
-        "label": "WMT Benchmark"
-      },
-      {
-        "id": "urn:ngm:class:parallel-corpus",
-        "label": "OPUS Corpus"
-      },
-      {
         "id": "urn:ngm:class:ccaligned-dataset",
         "label": "CCAligned Dataset"
       },
       {
         "id": "urn:ngm:class:average-lagging-metric",
         "label": "Average Lagging Metric"
+      },
+      {
+        "id": "urn:ngm:class:multi-head-attention",
+        "label": "Multi-Head Attention"
       }
     ],
     "supports": [
@@ -352,10 +316,6 @@
         "label": "Conference Interpreting"
       },
       {
-        "id": "urn:ngm:class:distributed-teams",
-        "label": "Multilingual Teams"
-      },
-      {
         "id": "urn:ngm:class:international-diplomacy",
         "label": "International Diplomacy"
       }
@@ -384,26 +344,6 @@
       {
         "id": "urn:ngm:class:w3-c-web-speech-api",
         "label": "W3C Web Speech API"
-      },
-      {
-        "id": "urn:ngm:class:w3c-webspeech-api",
-        "label": "W3C WebSpeech API"
-      },
-      {
-        "id": "urn:ngm:class:ietf",
-        "label": "IETF BCP 47"
-      },
-      {
-        "id": "urn:ngm:class:itu-t",
-        "label": "ITU-T G.711 Audio Codec"
-      },
-      {
-        "id": "urn:ngm:class:azure",
-        "label": "Microsoft Azure Cognitive Services"
-      },
-      {
-        "id": "urn:ngm:class:google-ai-technology-corporation-cloud",
-        "label": "Google Cloud Translation API"
       }
     ],
     "partOf": [],
@@ -429,12 +369,8 @@
         "label": "Natural Language Understanding"
       },
       {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
-      },
-      {
-        "id": "urn:ngm:class:dialogue-systems",
-        "label": "Dialogue Systems"
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       },
       {
         "id": "urn:ngm:class:code-switching",
@@ -443,6 +379,10 @@
       {
         "id": "urn:ngm:class:accent-adaptation",
         "label": "Accent Adaptation"
+      },
+      {
+        "id": "urn:ngm:class:accessibility",
+        "label": "Accessibility"
       }
     ]
   },
@@ -617,8 +557,8 @@
         "label": "Parallel Corpora"
       },
       {
-        "id": "urn:ngm:class:word-embeddings",
-        "label": "Word Embeddings"
+        "id": "urn:ngm:class:word-embedding",
+        "label": "Word Embedding"
       },
       {
         "id": "urn:ngm:class:deep-learning",
@@ -633,22 +573,34 @@
         "label": "Data Centre"
       },
       {
+        "id": "urn:ngm:class:audio-parameters",
+        "label": "Audio Parameters"
+      },
+      {
         "id": "urn:ngm:class:digital-signal-processing",
         "label": "Digital Signal Processing"
       },
       {
-        "id": "urn:ngm:class:fourier-analysis",
-        "label": "Fourier Analysis"
-      },
-      {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
+        "id": "urn:ngm:class:embedded-system",
+        "label": "Embedded System"
       }
     ],
     "implements": [
       {
-        "id": "urn:ngm:class:sequence-to-sequence-model",
+        "id": "urn:ngm:class:sequence-to-sequence-learning",
         "label": "Sequence-to-Sequence Model"
+      },
+      {
+        "id": "urn:ngm:class:convolution",
+        "label": "Convolution"
+      },
+      {
+        "id": "urn:ngm:class:fourier-transform",
+        "label": "Fourier Transform"
+      },
+      {
+        "id": "urn:ngm:class:psychoacoustics",
+        "label": "Psychoacoustics"
       },
       {
         "id": "urn:ngm:class:containerisation",
@@ -681,16 +633,16 @@
         "label": "Analogue Signal Processing"
       },
       {
+        "id": "urn:ngm:class:audio-synthesis",
+        "label": "Audio Synthesis"
+      },
+      {
         "id": "urn:ngm:class:image-processing",
         "label": "Image Processing"
       },
       {
         "id": "urn:ngm:class:centralised-workflow",
         "label": "Centralised Workflow"
-      },
-      {
-        "id": "urn:ngm:class:co-located-collaboration",
-        "label": "Co-Located Collaboration"
       }
     ],
     "bridgesTo": [
@@ -703,8 +655,8 @@
         "label": "Protocol Translation"
       },
       {
-        "id": "urn:ngm:class:knowledge-graphs",
-        "label": "Knowledge Graphs"
+        "id": "urn:ngm:class:knowledge-graph",
+        "label": "Knowledge Graph"
       },
       {
         "id": "urn:ngm:class:multimodal-ai-architecture-ai",
@@ -749,8 +701,8 @@
         "label": "Cross-Lingual Transfer Learning"
       },
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
         "id": "urn:ngm:class:attention-mechanism",
@@ -775,24 +727,24 @@
         "label": "Machine Learning"
       },
       {
+        "id": "urn:ngm:class:adaptive-music",
+        "label": "Adaptive Music"
+      },
+      {
+        "id": "urn:ngm:class:audio-engine",
+        "label": "Audio Engine"
+      },
+      {
         "id": "urn:ngm:class:audio-generation",
         "label": "Audio Generation"
       },
       {
-        "id": "urn:ngm:class:extended-reality",
-        "label": "Extended Reality"
+        "id": "urn:ngm:class:audio-system",
+        "label": "Audio System"
       },
       {
-        "id": "urn:ngm:class:human-computer-interaction",
-        "label": "Human Computer Interaction"
-      },
-      {
-        "id": "urn:ngm:class:music-information-retrieval",
-        "label": "Music Information Retrieval"
-      },
-      {
-        "id": "urn:ngm:class:natural-language-processing",
-        "label": "Natural Language Processing"
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       }
     ],
     "standardizedBy": [
@@ -803,6 +755,10 @@
       {
         "id": "urn:ngm:class:opus-codec",
         "label": "Opus Codec"
+      },
+      {
+        "id": "urn:ngm:class:telecommunications",
+        "label": "Telecommunications"
       },
       {
         "id": "urn:ngm:class:cloud-native-computing-foundation",
@@ -817,8 +773,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -978,10 +934,6 @@
     {
       "slug": "distributed-collaboration",
       "label": "Distributed Collaboration"
-    },
-    {
-      "slug": "distributed-collaboration",
-      "label": "DistributedCollaborationDomain"
     },
     {
       "slug": "distributed-collaboration-enablers",
@@ -1228,10 +1180,6 @@
       "label": "YouTube"
     },
     {
-      "slug": "accessibility",
-      "label": "Accessibility"
-    },
-    {
       "slug": "application-layer",
       "label": "ApplicationLayer"
     },
@@ -1260,16 +1208,8 @@
       "label": "Machine Translation"
     },
     {
-      "slug": "natural-language-processing",
-      "label": "Natural Language Processing"
-    },
-    {
       "slug": "service-layer",
       "label": "ServiceLayer"
-    },
-    {
-      "slug": "speech-recognition",
-      "label": "Speech Recognition"
     },
     {
       "slug": "subword-tokenisation",
@@ -1306,5 +1246,162 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1810.08398"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2009.09025"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc8825"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2212.04356"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1409.0473"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1706.03762"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1508.07909"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2106.06103"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1610.00388"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1906.05218"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1909.12406"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2312.05187"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://proceedings.mlr.press/v267/labiausse25a.html"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2602.11072"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Georgetown%E2%80%93IBM_experiment"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/N03-1017"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2010.11125"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2207.04672"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/N19-1202"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/P02-1040"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://iwslt.org/2025/simultaneous"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/2025.iwslt-1.44.pdf"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://learn.microsoft.com/en-us/microsoftteams/interpreter-agent-teams"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://workspaceupdates.googleblog.com/2026/02/speech-translation-meet-ga.html"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://workspaceupdates.googleblog.com/2026/10/real-time-speech-translation-in-google-Meet-expands-to-63-languages-with-automatic-language-detection.html"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://www.apple.com/newsroom/2025/09/new-apple-intelligence-features-are-available-today/"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://support.apple.com/en-us/123185"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://www.apple.com/ie/newsroom/2025/11/live-translation-on-airpods-expands-to-the-eu/"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-3-5-translate/"
+    },
+    {
+      "id": "30",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/63544.html"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://knowledge-centre-translation-interpretation.ec.europa.eu/de/node/38915"
+    }
+  ]
 }

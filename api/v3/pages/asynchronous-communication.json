@@ -43,8 +43,8 @@
         "label": "Asynchronous Execution"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:event-driven-architecture",
@@ -57,10 +57,31 @@
       {
         "id": "urn:ngm:class:distributed-collaboration",
         "label": "Distributed Collaboration"
+      },
+      {
+        "id": "urn:ngm:class:scalability",
+        "label": "Scalability"
+      },
+      {
+        "id": "urn:ngm:class:resilience",
+        "label": "Resilience"
+      },
+      {
+        "id": "urn:ngm:class:fault-tolerance",
+        "label": "Fault Tolerance"
       }
     ],
     "dependsOn": [],
-    "implements": [],
+    "implements": [
+      {
+        "id": "urn:ngm:class:rabbitmq",
+        "label": "Rabbitmq"
+      },
+      {
+        "id": "urn:ngm:class:apache-kafka",
+        "label": "Apache Kafka"
+      }
+    ],
     "contrastsWith": [
       {
         "id": "urn:ngm:class:synchronous-communication",
@@ -77,7 +98,7 @@
         "label": "Federated Learning"
       },
       {
-        "id": "urn:ngm:class:multi-agent-systems",
+        "id": "urn:ngm:class:multi-agent-system",
         "label": "Multi-Agent Systems"
       }
     ],
@@ -93,10 +114,6 @@
       {
         "id": "urn:ngm:class:publish-subscribe-pattern",
         "label": "Publish-Subscribe Pattern"
-      },
-      {
-        "id": "urn:ngm:class:protocol-buffer",
-        "label": "Protocol Buffers"
       },
       {
         "id": "urn:ngm:class:protocol-buffer",
@@ -119,6 +136,14 @@
       {
         "id": "urn:ngm:class:backpressure",
         "label": "Backpressure"
+      },
+      {
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
+      },
+      {
+        "id": "urn:ngm:class:webhook",
+        "label": "Webhook"
       }
     ],
     "standardizedBy": [
@@ -131,14 +156,19 @@
         "label": "MQTT"
       }
     ],
-    "partOf": [],
+    "partOf": [
+      {
+        "id": "urn:ngm:class:event-driven-architecture",
+        "label": "Event Driven Architecture"
+      }
+    ],
     "relatedTo": [
       {
         "id": "urn:ngm:class:ai-infrastructure",
         "label": "AI Infrastructure"
       },
       {
-        "id": "urn:ngm:class:cloud-native-architecture",
+        "id": "urn:ngm:class:cloud-native",
         "label": "Cloud Native Architecture"
       },
       {
@@ -148,6 +178,18 @@
       {
         "id": "urn:ngm:class:reactive-programming",
         "label": "Reactive Programming"
+      },
+      {
+        "id": "urn:ngm:class:message-queue",
+        "label": "Message Queue"
+      },
+      {
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
+      },
+      {
+        "id": "urn:ngm:class:rest-api",
+        "label": "REST API"
       }
     ]
   },
@@ -244,6 +286,10 @@
         "label": "Blockchain"
       },
       {
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
+      },
+      {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
       },
@@ -252,20 +298,16 @@
         "label": "Spatial Computing"
       },
       {
+        "id": "urn:ngm:class:technology-ecosystem",
+        "label": "Technology Ecosystem"
+      },
+      {
         "id": "urn:ngm:class:autonomous-system",
         "label": "Autonomous System"
       },
       {
         "id": "urn:ngm:class:decision-support",
         "label": "Decision Support"
-      },
-      {
-        "id": "urn:ngm:class:intelligent-automation",
-        "label": "Intelligent Automation"
-      },
-      {
-        "id": "urn:ngm:class:personalisation",
-        "label": "Personalisation"
       }
     ],
     "contrastsWith": [
@@ -300,6 +342,12 @@
         "label": "Telecollaboration"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:high-availability",
@@ -316,8 +364,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -342,16 +390,16 @@
         "label": "Edge Computing"
       },
       {
-        "id": "urn:ngm:class:microservices",
-        "label": "Microservices"
+        "id": "urn:ngm:class:infra-computing-and-cloud",
+        "label": "Computing and Cloud"
       },
       {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
+        "id": "urn:ngm:class:infrastructure-as-code",
+        "label": "Infrastructure as Code"
       },
       {
-        "id": "urn:ngm:class:ai-technique",
-        "label": "AI Technique"
+        "id": "urn:ngm:class:kubernetes",
+        "label": "Kubernetes"
       }
     ]
   },
@@ -362,8 +410,8 @@
       "label": "Asynchronous Video"
     },
     {
-      "slug": "collaborative-document-editing",
-      "label": "Collaborative Document Editing"
+      "slug": "collaborative-editing",
+      "label": "Collaborative Editing"
     },
     {
       "slug": "collaborative-whiteboard",

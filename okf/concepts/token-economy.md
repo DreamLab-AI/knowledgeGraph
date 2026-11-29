@@ -15,10 +15,10 @@ hasPart:
   - urn:ngm:class:reward-distribution
 enables:
   - urn:ngm:class:dao-governance
-  - urn:ngm:class:decentralized-finance-de-fi
+  - urn:ngm:class:decentralised-finance
   - urn:ngm:class:creator-economy
 dependsOn:
-  - urn:ngm:class:smart-contracts
+  - urn:ngm:class:smart-contract
   - urn:ngm:class:blockchain-protocol
 supports:
   - urn:ngm:class:nft

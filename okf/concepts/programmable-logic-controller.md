@@ -29,7 +29,6 @@ supports:
 standardizedBy:
   - urn:ngm:class:standards
 relatedTo:
-  - urn:ngm:class:industrial-automation
   - urn:ngm:class:scada
   - urn:ngm:class:robot
   - urn:ngm:class:automation

@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Visual Development
 resource: urn:ngm:class:visual-development
-domain: ai
+domain: artificial-intelligence
 description: Visual development is the pre-production creative process of exploring and defining the look, mood, characters, and environments of a visual project through concept sketches, colour studies, and design iteration before final production begins.
 maturity: emerging
 quality: 0

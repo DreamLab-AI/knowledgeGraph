@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Computational Linguistics is the interdisciplinary study of language from a computational perspective, developing formal models and algorithms that enable computers to analyse, generate and understand human language. It draws on theoretical linguistics, computer science and statistics to model phenomena such as syntax, semantics and discourse. The field underpins practical natural language processing systems and provides the scientific grounding for language technologies.",
+  "definition": "Computational linguistics is the scientific study of human language through computational models. It combines linguistics, computer science and statistics to build formal accounts of sound, word structure, syntax, meaning and discourse, and to test them by implementing algorithms that analyse or generate text and speech. It is the theoretical and empirical counterpart of natural language processing engineering, and its results underpin parsers, translators, speech systems and language models.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:natural-language-processing",
@@ -140,8 +140,8 @@
         "label": "Knowledge Graph"
       },
       {
-        "id": "urn:ngm:class:dialogue-systems",
-        "label": "Dialogue Systems"
+        "id": "urn:ngm:class:dialogue-system",
+        "label": "Dialogue System"
       },
       {
         "id": "urn:ngm:class:text-summarisation",
@@ -154,8 +154,8 @@
         "label": "Word Embedding"
       },
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
         "id": "urn:ngm:class:attention-mechanism",
@@ -238,8 +238,8 @@
         "label": "Word Embedding"
       },
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
         "id": "urn:ngm:class:attention-mechanism",
@@ -268,8 +268,8 @@
     ],
     "supports": [
       {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       },
       {
         "id": "urn:ngm:class:text-mining",
@@ -280,16 +280,12 @@
         "label": "Knowledge Graph"
       },
       {
-        "id": "urn:ngm:class:automatic-speech-recognition",
-        "label": "Automatic Speech Recognition"
-      },
-      {
         "id": "urn:ngm:class:information-retrieval",
         "label": "Information Retrieval"
       },
       {
-        "id": "urn:ngm:class:sequence-to-sequence-model",
-        "label": "Sequence-to-Sequence Model"
+        "id": "urn:ngm:class:sequence-to-sequence-learning",
+        "label": "Sequence To Sequence Learning"
       },
       {
         "id": "urn:ngm:class:uncertainty-quantification",
@@ -318,20 +314,12 @@
         "label": "Large Language Model"
       },
       {
-        "id": "urn:ngm:class:artificial-intelligence",
-        "label": "Artificial Intelligence"
-      },
-      {
         "id": "urn:ngm:class:psycholinguistics",
         "label": "Psycholinguistics"
       },
       {
         "id": "urn:ngm:class:corpus-linguistics",
         "label": "Corpus Linguistics"
-      },
-      {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
       },
       {
         "id": "urn:ngm:class:information-retrieval",
@@ -375,12 +363,12 @@
   "inheritedRelations": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:machine-translation",
-        "label": "Machine Translation"
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       },
       {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
+        "id": "urn:ngm:class:machine-translation",
+        "label": "Machine Translation"
       },
       {
         "id": "urn:ngm:class:computer-vision",
@@ -429,16 +417,16 @@
         "label": "AI Infrastructure"
       },
       {
+        "id": "urn:ngm:class:neural-network-architecture",
+        "label": "Neural Network Architecture"
+      },
+      {
         "id": "urn:ngm:class:optimisation-algorithm",
         "label": "Optimisation Algorithm"
       },
       {
-        "id": "urn:ngm:class:dataset-curation",
-        "label": "Dataset Curation"
-      },
-      {
-        "id": "urn:ngm:class:gpu-compute",
-        "label": "GPU Compute"
+        "id": "urn:ngm:class:data-curation",
+        "label": "Data Curation"
       }
     ],
     "enables": [
@@ -555,8 +543,8 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:knowledge-graphs",
-        "label": "Knowledge Graphs"
+        "id": "urn:ngm:class:knowledge-graph",
+        "label": "Knowledge Graph"
       },
       {
         "id": "urn:ngm:class:multimodal-ai-architecture-ai",
@@ -583,22 +571,14 @@
         "label": "Association Rule Learning"
       },
       {
-        "id": "urn:ngm:class:data-governance",
-        "label": "Data Governance"
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
       }
     ],
     "uses": [
       {
         "id": "urn:ngm:class:recurrent-neural-network",
         "label": "Recurrent Neural Networks"
-      },
-      {
-        "id": "urn:ngm:class:transformer-architecture",
-        "label": "Transformer Architecture"
-      },
-      {
-        "id": "urn:ngm:class:word-embeddings",
-        "label": "Word Embeddings"
       },
       {
         "id": "urn:ngm:class:bayesian-inference",
@@ -619,6 +599,14 @@
       {
         "id": "urn:ngm:class:probabilistic-model",
         "label": "Probabilistic Model"
+      },
+      {
+        "id": "urn:ngm:class:cognitive-science",
+        "label": "Cognitive Science"
+      },
+      {
+        "id": "urn:ngm:class:hypothesis-testing",
+        "label": "Hypothesis Testing"
       }
     ],
     "supports": [
@@ -657,8 +645,8 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -705,8 +693,8 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
+        "id": "urn:ngm:class:neural-network",
+        "label": "Neural Network"
       }
     ]
   },
@@ -748,7 +736,7 @@
       "label": "Word Embedding"
     },
     {
-      "slug": "transformer",
+      "slug": "transformer-architecture",
       "label": "Transformer"
     },
     {
@@ -764,8 +752,8 @@
       "label": "Question Answering"
     },
     {
-      "slug": "speech-recognition",
-      "label": "Speech Recognition"
+      "slug": "automatic-speech-recognition",
+      "label": "Automatic Speech Recognition"
     },
     {
       "slug": "text-mining",
@@ -876,12 +864,8 @@
       "label": "Deep Learning"
     },
     {
-      "slug": "sequence-to-sequence-model",
-      "label": "Sequence-to-Sequence Model"
-    },
-    {
-      "slug": "automatic-speech-recognition",
-      "label": "Automatic Speech Recognition"
+      "slug": "sequence-to-sequence-learning",
+      "label": "Sequence To Sequence Learning"
     },
     {
       "slug": "psycholinguistics",
@@ -890,17 +874,149 @@
   ],
   "backlinks": [
     {
+      "slug": "attribution",
+      "label": "Attribution"
+    },
+    {
       "slug": "cognitive-science",
       "label": "Cognitive Science"
     },
     {
+      "slug": "cross-lingual-transfer",
+      "label": "Cross-Lingual Transfer"
+    },
+    {
+      "slug": "linguistics",
+      "label": "Linguistics"
+    },
+    {
+      "slug": "semantic-role-labelling",
+      "label": "Semantic Role Labelling"
+    },
+    {
       "slug": "translation",
       "label": "Translation"
+    },
+    {
+      "slug": "word-sense-disambiguation",
+      "label": "Word Sense Disambiguation"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/J07-3004/"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/W13-2322/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/P97-1003/"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/J93-2003/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/J93-2004/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1301.3781"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1409.0473"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1706.03762"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1810.04805"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2005.14165"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://universaldependencies.org/download.html"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2212.04356"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/N19-1419/"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/2020.tacl-1.25/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2504.02768"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2401.06416"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1804.07461"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2207.04672"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://ai.meta.com/research/no-language-left-behind/"
+    },
+    {
+      "id": "21",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "22",
+      "rel": "standard",
+      "resource": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act"
+    }
+  ]
 }

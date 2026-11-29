@@ -9,18 +9,14 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A continuous process of recording and tracking the origin, lineage, and transformation history of data objects, enabling traceability, validation of data quality, and verification of authenticity throughout the data lifecycle.",
+  "definition": "Data provenance is the documented record of where a data object came from and the processes, agents and transformations that produced its present form. It makes the data traceable, so that its quality can be assessed, its authenticity checked and its results reproduced across the data lifecycle.",
   "subClassOf": [
-    {
-      "id": "urn:ngm:class:data-management",
-      "label": "Data Management"
-    },
     {
       "id": "urn:ngm:class:data-management",
       "label": "Data Management"
@@ -46,14 +42,6 @@
       {
         "id": "urn:ngm:class:audit-trail",
         "label": "Audit Trail"
-      },
-      {
-        "id": "urn:ngm:class:provenance",
-        "label": "Provenance Recorder"
-      },
-      {
-        "id": "urn:ngm:class:data-lineage-tracking",
-        "label": "Lineage Tracker"
       },
       {
         "id": "urn:ngm:class:signature-validator",
@@ -92,10 +80,6 @@
         "label": "Provenance Verification"
       },
       {
-        "id": "urn:ngm:class:data-quality",
-        "label": "Data Quality Assessment"
-      },
-      {
         "id": "urn:ngm:class:attribution",
         "label": "Attribution"
       }
@@ -120,11 +104,38 @@
       {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
+      },
+      {
+        "id": "urn:ngm:class:content-authenticity",
+        "label": "Content Authenticity"
+      },
+      {
+        "id": "urn:ngm:class:supply-chain-provenance",
+        "label": "Supply Chain Provenance"
+      },
+      {
+        "id": "urn:ngm:class:training-data",
+        "label": "Training Data"
       }
     ],
-    "uses": [],
-    "supports": [],
-    "standardizedBy": [],
+    "uses": [
+      {
+        "id": "urn:ngm:class:hash-function",
+        "label": "Hash Function"
+      }
+    ],
+    "supports": [
+      {
+        "id": "urn:ngm:class:fair-data-principles",
+        "label": "FAIR Data Principles"
+      }
+    ],
+    "standardizedBy": [
+      {
+        "id": "urn:ngm:class:provenance-ontology-prov-o",
+        "label": "Provenance Ontology (PROV-O)"
+      }
+    ],
     "partOf": [
       {
         "id": "urn:ngm:class:data-governance",
@@ -139,7 +150,12 @@
         "label": "Trust Framework"
       }
     ],
-    "relatedTo": []
+    "relatedTo": [
+      {
+        "id": "urn:ngm:class:data-lineage",
+        "label": "Data Lineage"
+      }
+    ]
   },
   "inferredSuperClasses": [
     {
@@ -267,8 +283,8 @@
         "label": "Distributed Collaboration"
       },
       {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
       }
     ],
     "contrastsWith": [
@@ -315,6 +331,12 @@
         "label": "Robotics"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:ai-infrastructure",
@@ -355,8 +377,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -444,8 +466,8 @@
       "label": "Timestamp Service"
     },
     {
-      "slug": "w3-c-prov-o",
-      "label": "W3C PROV-O"
+      "slug": "provenance-ontology-prov-o",
+      "label": "Provenance Ontology (PROV-O)"
     },
     {
       "slug": "audit-trail",
@@ -502,6 +524,10 @@
       "label": "Algorithmic Transparency Index"
     },
     {
+      "slug": "attribution",
+      "label": "Attribution"
+    },
+    {
       "slug": "audit-trail",
       "label": "Audit Trail"
     },
@@ -522,6 +548,10 @@
       "label": "Provenance"
     },
     {
+      "slug": "source-attribution",
+      "label": "Source Attribution"
+    },
+    {
       "slug": "traceability-mechanism",
       "label": "Traceability Mechanism"
     }
@@ -530,5 +560,42 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "buneman-why-where",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.5555/645504.656274"
+    },
+    {
+      "id": "glavic-categorization",
+      "rel": "reference",
+      "resource": "https://www.cs.uic.edu/~bglavic/dbgroup/assets/pdfpubls/GD07.pdf"
+    },
+    {
+      "id": "simmhan-survey",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/1084805.1084812"
+    },
+    {
+      "id": "w3c-prov-o",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/prov-o/"
+    },
+    {
+      "id": "c2pa-spec-2-5",
+      "rel": "standard",
+      "resource": "https://spec.c2pa.org/specifications/specifications/2.5/specs/C2PA_Specification.html"
+    },
+    {
+      "id": "dpi-nature-audit",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s42256-024-00878-8"
+    },
+    {
+      "id": "dpi-multimodal-audit",
+      "rel": "reference",
+      "resource": "https://arxiv.org/pdf/2412.17847"
+    }
+  ]
 }

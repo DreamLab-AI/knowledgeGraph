@@ -244,12 +244,20 @@
         "label": "Genome Assembly"
       },
       {
+        "id": "urn:ngm:class:machine-learning-discipline-pipeline",
+        "label": "Machine Learning Pipeline"
+      },
+      {
         "id": "urn:ngm:class:phylogenetic-analysis",
         "label": "Phylogenetic Analysis"
       },
       {
         "id": "urn:ngm:class:sequence-alignment",
         "label": "Sequence Alignment"
+      },
+      {
+        "id": "urn:ngm:class:statistical-model",
+        "label": "Statistical Model"
       },
       {
         "id": "urn:ngm:class:variant-calling",
@@ -418,8 +426,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -442,10 +450,6 @@
         "label": "Computational Biology"
       },
       {
-        "id": "urn:ngm:class:data-science",
-        "label": "Data Science"
-      },
-      {
         "id": "urn:ngm:class:large-language-model",
         "label": "Large Language Model"
       },
@@ -460,11 +464,20 @@
       {
         "id": "urn:ngm:class:deep-learning",
         "label": "Deep Learning"
+      },
+      {
+        "id": "urn:ngm:class:unsupervised-learning",
+        "label": "Unsupervised Learning"
       }
     ]
   },
   "wikilinks": [],
-  "backlinks": [],
+  "backlinks": [
+    {
+      "slug": "proteomics",
+      "label": "Proteomics"
+    }
+  ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,

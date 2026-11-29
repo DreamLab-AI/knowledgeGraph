@@ -62,8 +62,8 @@
     "bridgesTo": [],
     "uses": [
       {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       },
       {
         "id": "urn:ngm:class:speech-synthesis",
@@ -127,12 +127,12 @@
   "inheritedRelations": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:chatbot",
-        "label": "Chatbot"
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       },
       {
-        "id": "urn:ngm:class:chatbots",
-        "label": "Chatbots"
+        "id": "urn:ngm:class:chatbot",
+        "label": "Chatbot"
       },
       {
         "id": "urn:ngm:class:context-management",
@@ -161,6 +161,10 @@
     ],
     "requires": [
       {
+        "id": "urn:ngm:class:alignment-techniques",
+        "label": "Alignment Techniques"
+      },
+      {
         "id": "urn:ngm:class:context-management",
         "label": "Context Management"
       },
@@ -187,10 +191,6 @@
       {
         "id": "urn:ngm:class:computational-infrastructure",
         "label": "Computational Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:neural-network",
-        "label": "Neural Network"
       }
     ],
     "enables": [
@@ -331,18 +331,14 @@
         "label": "Augmented Reality"
       },
       {
-        "id": "urn:ngm:class:knowledge-graphs",
-        "label": "Knowledge Graphs"
+        "id": "urn:ngm:class:knowledge-graph",
+        "label": "Knowledge Graph"
       }
     ],
     "uses": [
       {
         "id": "urn:ngm:class:attention-mechanism",
         "label": "Attention Mechanism"
-      },
-      {
-        "id": "urn:ngm:class:automatic-speech-recognition",
-        "label": "Automatic Speech Recognition"
       },
       {
         "id": "urn:ngm:class:embedding",
@@ -367,6 +363,10 @@
       {
         "id": "urn:ngm:class:transformer-architecture",
         "label": "Transformer Architecture"
+      },
+      {
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
       }
     ],
     "supports": [
@@ -451,12 +451,16 @@
   "wikilinks": [],
   "backlinks": [
     {
-      "slug": "ai-agent-system",
-      "label": "AI Agent System"
+      "slug": "ai-agent",
+      "label": "AI Agent"
     },
     {
       "slug": "conversational-ai",
       "label": "Conversational AI"
+    },
+    {
+      "slug": "response-generation",
+      "label": "Response Generation"
     }
   ],
   "reviewBinding": {

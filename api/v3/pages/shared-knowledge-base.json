@@ -36,10 +36,6 @@
       {
         "id": "urn:ngm:class:collaborative-systems-modality",
         "label": "Collaborative Knowledge Discovery"
-      },
-      {
-        "id": "urn:ngm:class:collaborative-systems-modality",
-        "label": "Collaborative Knowledge Discovery"
       }
     ],
     "dependsOn": [],
@@ -352,8 +348,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [

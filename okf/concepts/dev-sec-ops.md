@@ -3,8 +3,8 @@ okf_version: "0.2"
 type: Class
 title: DevSecOps
 resource: urn:ngm:class:dev-sec-ops
-domain: ai
-description: DevSecOps is a software engineering practice that integrates security controls, testing, and policy enforcement directly into the continuous integration and delivery pipeline, making security a shared responsibility across development, operations, and security teams. It applies the principle of shift-left security, automating vulnerability scanning, dependency auditing, and policy-as-code checks a
+domain: artificial-intelligence
+description: DevSecOps is a software delivery practice that builds security into the same automated pipeline used to develop, test, release and operate software, rather than treating it as a separate review at the end. Development, operations and security teams share responsibility for it. Typical controls include secret detection, static and dynamic analysis, dependency and container scanning, signed build pr
 maturity: established
 quality: 0.95
 is-a:
@@ -17,14 +17,14 @@ hasPart:
   - urn:ngm:class:penetration-testing
   - urn:ngm:class:continuous-monitoring
   - urn:ngm:class:policy-as-code
-  - urn:ngm:class:vulnerability-scanner
+  - urn:ngm:class:vulnerability-scanning
   - urn:ngm:class:software-bill-of-materials
   - urn:ngm:class:container-security
   - urn:ngm:class:infrastructure-as-code
   - urn:ngm:class:cloud-security
 requires:
-  - urn:ngm:class:ci-cd-automation
-  - urn:ngm:class:vulnerability-scanner
+  - urn:ngm:class:ci-cd
+  - urn:ngm:class:vulnerability-scanning
   - urn:ngm:class:continuous-integration
   - urn:ngm:class:cloud-security
   - urn:ngm:class:continuous-deployment
@@ -48,7 +48,7 @@ dependsOn:
   - urn:ngm:class:cloud-security
   - urn:ngm:class:continuous-integration
   - urn:ngm:class:agile-software-development
-  - urn:ngm:class:ci-cd-automation
+  - urn:ngm:class:ci-cd
 implements:
   - urn:ngm:class:shift-left-security
   - urn:ngm:class:slsa-framework
@@ -66,7 +66,7 @@ uses:
   - urn:ngm:class:open-policy-agent
   - urn:ngm:class:sigstore
   - urn:ngm:class:software-bill-of-materials
-  - urn:ngm:class:vulnerability-scanner
+  - urn:ngm:class:vulnerability-scanning
   - urn:ngm:class:penetration-testing
   - urn:ngm:class:security-testing
   - urn:ngm:class:continuous-monitoring
@@ -101,9 +101,9 @@ relatedTo:
   - urn:ngm:class:continuous-training
   - urn:ngm:class:nist-ai-standards
   - urn:ngm:class:nist-cybersecurity-framework
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # DevSecOps
 
-DevSecOps is a software engineering practice that integrates security controls, testing, and policy enforcement directly into the continuous integration and delivery pipeline, making security a shared responsibility across development, operations, and security teams. It applies the principle of shift-left security, automating vulnerability scanning, dependency auditing, and policy-as-code checks at every stage from code commit through production deployment.
+DevSecOps is a software delivery practice that builds security into the same automated pipeline used to develop, test, release and operate software, rather than treating it as a separate review at the end. Development, operations and security teams share responsibility for it. Typical controls include secret detection, static and dynamic analysis, dependency and container scanning, signed build provenance and policy enforced as code, and each runs automatically on every change.

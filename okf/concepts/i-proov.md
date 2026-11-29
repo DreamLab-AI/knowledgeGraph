@@ -17,7 +17,7 @@ requires:
   - urn:ngm:class:liveness-detection
   - urn:ngm:class:camera-hardware
 enables:
-  - urn:ngm:class:identity-verification-system
+  - urn:ngm:class:identity-verification
   - urn:ngm:class:know-your-customer
   - urn:ngm:class:digital-onboarding
   - urn:ngm:class:remote-authentication

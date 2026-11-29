@@ -21,7 +21,7 @@ enables:
   - urn:ngm:class:fault-tolerance
   - urn:ngm:class:horizontal-scalability
 dependsOn:
-  - urn:ngm:class:tcp-ip
+  - urn:ngm:class:internet-protocol-suite
   - urn:ngm:class:dns
 implements:
   - urn:ngm:class:round-robin-scheduling

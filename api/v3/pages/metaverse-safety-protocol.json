@@ -42,18 +42,6 @@
       {
         "id": "urn:ngm:class:safety-guideline",
         "label": "Safety Guideline"
-      },
-      {
-        "id": "urn:ngm:class:risk-assessment",
-        "label": "Risk Assessment Procedure"
-      },
-      {
-        "id": "urn:ngm:class:incident-response",
-        "label": "Incident Response Protocol"
-      },
-      {
-        "id": "urn:ngm:class:user-protection",
-        "label": "User Protection Measure"
       }
     ],
     "requires": [
@@ -82,10 +70,6 @@
       {
         "id": "urn:ngm:class:safe-immersive-experience",
         "label": "Safe Immersive Experience"
-      },
-      {
-        "id": "urn:ngm:class:well-being",
-        "label": "User Well-being"
       }
     ],
     "dependsOn": [],
@@ -225,8 +209,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",

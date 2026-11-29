@@ -111,10 +111,6 @@
         "label": "Functional Safety"
       },
       {
-        "id": "urn:ngm:class:reliability-engineering",
-        "label": "Reliability Engineering"
-      },
-      {
         "id": "urn:ngm:class:risk-assessment",
         "label": "Risk Assessment"
       },
@@ -225,8 +221,8 @@
         "label": "Risk Assessment"
       },
       {
-        "id": "urn:ngm:class:actuators",
-        "label": "Actuators"
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
       },
       {
         "id": "urn:ngm:class:control-system",
@@ -375,8 +371,8 @@
         "label": "Weibull Analysis"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:formal-methods",
@@ -500,10 +496,6 @@
   },
   "wikilinks": [],
   "backlinks": [
-    {
-      "slug": "risk-assessment",
-      "label": "Risk Assessment"
-    },
     {
       "slug": "risk-assessment",
       "label": "Risk Assessment"

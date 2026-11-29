@@ -84,10 +84,6 @@
         "label": "Message Delivery"
       },
       {
-        "id": "urn:ngm:class:latency-management-protocol",
-        "label": "Latency Management"
-      },
-      {
         "id": "urn:ngm:class:bandwidth-allocation",
         "label": "Bandwidth Allocation"
       }
@@ -104,10 +100,6 @@
       {
         "id": "urn:ngm:class:physical-layer",
         "label": "Physical Layer"
-      },
-      {
-        "id": "urn:ngm:class:technology-infrastructure-domain-layer",
-        "label": "Infrastructure Layer"
       }
     ],
     "implements": [
@@ -132,8 +124,8 @@
         "label": "Architectural Layer"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:software-defined-networking",
@@ -315,8 +307,8 @@
         "label": "Hardware Abstraction"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:artificial-intelligence",
@@ -331,16 +323,16 @@
         "label": "Distributed Collaboration"
       },
       {
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
+      },
+      {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
       },
       {
         "id": "urn:ngm:class:spatial-computing",
         "label": "Spatial Computing"
-      },
-      {
-        "id": "urn:ngm:class:continuous-integration",
-        "label": "Continuous Integration"
       }
     ],
     "dependsOn": [
@@ -425,6 +417,10 @@
     ],
     "uses": [
       {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      },
+      {
         "id": "urn:ngm:class:message-queue",
         "label": "Message Queue"
       },
@@ -489,8 +485,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       },
       {
         "id": "urn:ngm:class:cloud-native-computing-foundation",
@@ -537,8 +533,8 @@
         "label": "Edge Computing"
       },
       {
-        "id": "urn:ngm:class:microservices",
-        "label": "Microservices"
+        "id": "urn:ngm:class:infra-computing-and-cloud",
+        "label": "Computing and Cloud"
       }
     ]
   },
@@ -606,12 +602,12 @@
       "label": "6G Network Slice"
     },
     {
-      "slug": "access-control-system",
-      "label": "Access Control System"
+      "slug": "access-control",
+      "label": "Access Control"
     },
     {
-      "slug": "augmented-reality-ar",
-      "label": "Augmented Reality (AR)"
+      "slug": "augmented-reality",
+      "label": "Augmented Reality"
     },
     {
       "slug": "behavioural-feedback-loop",
@@ -650,8 +646,8 @@
       "label": "Consortium Blockchain"
     },
     {
-      "slug": "content-delivery-network-cdn",
-      "label": "Content Delivery Network (CDN)"
+      "slug": "content-delivery-network",
+      "label": "content delivery network"
     },
     {
       "slug": "cryptography-security-and-privacy",
@@ -676,10 +672,6 @@
     {
       "slug": "distributed-computing",
       "label": "Distributed Computing"
-    },
-    {
-      "slug": "distributed-ledger",
-      "label": "Distributed Ledger"
     },
     {
       "slug": "distributed-ledger",
@@ -722,8 +714,8 @@
       "label": "Feedback Mechanism"
     },
     {
-      "slug": "hardware-abstraction-layer-hal",
-      "label": "Hardware Abstraction Layer (HAL)"
+      "slug": "hardware-abstraction-layer",
+      "label": "Hardware Abstraction Layer"
     },
     {
       "slug": "hardware-layer",
@@ -754,12 +746,12 @@
       "label": "Latency"
     },
     {
-      "slug": "metaverse-architecture-stack",
-      "label": "Metaverse Architecture Stack"
-    },
-    {
       "slug": "metaverse-safety-protocol",
       "label": "Metaverse Safety Protocol"
+    },
+    {
+      "slug": "metaverse-stack",
+      "label": "Metaverse Stack"
     },
     {
       "slug": "mixed-reality-mr",
@@ -818,8 +810,8 @@
       "label": "WebRTC"
     },
     {
-      "slug": "zero-trust-architecture-zta",
-      "label": "Zero-Trust Architecture (ZTA)"
+      "slug": "zero-trust-architecture",
+      "label": "zero trust architecture"
     }
   ],
   "reviewBinding": {

@@ -4,7 +4,7 @@ type: Class
 title: State Estimation
 resource: urn:ngm:class:state-estimation
 domain: robotics
-description: State Estimation is the computational discipline of inferring the latent, unobservable internal state of a dynamical system — such as position, velocity, orientation, and joint angles — from a sequence of noisy, incomplete sensor measurements, using probabilistic inference frameworks. Core algorithms include the Kalman Filter and its nonlinear extensions (EKF, UKF), particle filters, and factor-gr
+description: State estimation is the inference of a dynamical system's hidden internal state, such as position, velocity, orientation or joint angles, from noisy, partial and delayed measurements. It combines a model of how the state evolves with a model of how sensors observe it, and returns a probabilistic belief rather than a single value. Its main families are Kalman-type filters, sampling-based filters an
 maturity: mature
 quality: 0.74
 is-a:
@@ -16,19 +16,17 @@ hasPart:
   - urn:ngm:class:factor-graph
 requires:
   - urn:ngm:class:sensor-fusion
-  - urn:ngm:class:imu
+  - urn:ngm:class:inertial-measurement-unit
   - urn:ngm:class:probabilistic-model
   - urn:ngm:class:system-dynamics
-  - urn:ngm:class:probabilistic-model
 enables:
-  - urn:ngm:class:slam
+  - urn:ngm:class:simultaneous-localisation-and-mapping
   - urn:ngm:class:navigation
   - urn:ngm:class:robot-control
   - urn:ngm:class:autonomous-system
-  - urn:ngm:class:autonomous-system
 dependsOn:
   - urn:ngm:class:bayesian-inference
-  - urn:ngm:class:stochastic-processes
+  - urn:ngm:class:stochastic-process
   - urn:ngm:class:linear-algebra
 contrastsWith:
   - urn:ngm:class:open-loop-control
@@ -47,9 +45,9 @@ relatedTo:
   - urn:ngm:class:path-planning
   - urn:ngm:class:control-theory
   - urn:ngm:class:signal-processing
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # State Estimation
 
-State Estimation is the computational discipline of inferring the latent, unobservable internal state of a dynamical system — such as position, velocity, orientation, and joint angles — from a sequence of noisy, incomplete sensor measurements, using probabilistic inference frameworks. Core algorithms include the Kalman Filter and its nonlinear extensions (EKF, UKF), particle filters, and factor-graph optimisation methods that maintain a belief distribution over state variables over time. The field underpins autonomous navigation, robotic manipulation, aerospace guidance systems, and any cyber-physical system that must act on estimated rather than directly observed quantities. Modern formulations unify Bayesian filtering, maximum-a-posteriori smoothing, and deep-learning-based perception to achieve robust estimation under sensor failure, model mismatch, and adversarial environments.
+State estimation is the inference of a dynamical system's hidden internal state, such as position, velocity, orientation or joint angles, from noisy, partial and delayed measurements. It combines a model of how the state evolves with a model of how sensors observe it, and returns a probabilistic belief rather than a single value. Its main families are Kalman-type filters, sampling-based filters and smoothers that optimise over factor graphs. It underpins navigation, robot control and tracking.

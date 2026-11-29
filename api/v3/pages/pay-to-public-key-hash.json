@@ -81,8 +81,8 @@
     "standardizedBy": [],
     "partOf": [
       {
-        "id": "urn:ngm:class:unspent-transaction-output",
-        "label": "Unspent Transaction Output"
+        "id": "urn:ngm:class:utxo",
+        "label": "UTXO"
       }
     ],
     "relatedTo": [
@@ -165,8 +165,8 @@
         "label": "DevOps"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:programming-language",
@@ -229,7 +229,7 @@
         "label": "Lightning Network"
       },
       {
-        "id": "urn:ngm:class:multisignature-wallets",
+        "id": "urn:ngm:class:multi-signature-wallet",
         "label": "Multisignature Wallet"
       },
       {
@@ -385,8 +385,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -417,10 +417,6 @@
         "label": "Segregated Witness"
       },
       {
-        "id": "urn:ngm:class:software-engineering",
-        "label": "Software Engineering"
-      },
-      {
         "id": "urn:ngm:class:cloud-infrastructure",
         "label": "Cloud Infrastructure"
       },
@@ -435,6 +431,10 @@
       {
         "id": "urn:ngm:class:infra-legal-and-regulatory",
         "label": "Legal and Regulatory"
+      },
+      {
+        "id": "urn:ngm:class:refactoring",
+        "label": "Refactoring"
       }
     ]
   },

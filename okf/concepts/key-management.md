@@ -39,7 +39,7 @@ uses:
   - urn:ngm:class:public-key-infrastructure
 standardizedBy:
   - urn:ngm:class:nist-sp-800-57
-  - urn:ngm:class:iso-iec-27001
+  - urn:ngm:class:iso-27001
 relatedTo:
   - urn:ngm:class:transport-layer-security
   - urn:ngm:class:multi-party-computation

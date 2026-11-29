@@ -28,9 +28,8 @@ contrastsWith:
   - urn:ngm:class:neoclassical-economics
   - urn:ngm:class:behavioural-economics
 bridgesTo:
-  - urn:ngm:class:smart-contracts
+  - urn:ngm:class:smart-contract
   - urn:ngm:class:decentralised-autonomous-organisation
-  - urn:ngm:class:platform-governance
   - urn:ngm:class:platform-governance
 uses:
   - urn:ngm:class:game-theory

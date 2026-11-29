@@ -135,10 +135,6 @@
       {
         "id": "urn:ngm:class:artificial-intelligence",
         "label": "Artificial Intelligence"
-      },
-      {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
       }
     ],
     "relatedTo": [
@@ -218,6 +214,10 @@
         "label": "Computational Infrastructure"
       },
       {
+        "id": "urn:ngm:class:neural-network-architecture",
+        "label": "Neural Network Architecture"
+      },
+      {
         "id": "urn:ngm:class:optimisation-algorithm",
         "label": "Optimisation Algorithm"
       },
@@ -230,19 +230,19 @@
         "label": "Neural Network"
       },
       {
-        "id": "urn:ngm:class:dataset-curation",
-        "label": "Dataset Curation"
+        "id": "urn:ngm:class:data-curation",
+        "label": "Data Curation"
       },
       {
         "id": "urn:ngm:class:gpu-compute",
         "label": "GPU Compute"
-      },
-      {
-        "id": "urn:ngm:class:gradient-descent",
-        "label": "Gradient Descent"
       }
     ],
     "enables": [
+      {
+        "id": "urn:ngm:class:adaptive-npcs",
+        "label": "Adaptive NPCs"
+      },
       {
         "id": "urn:ngm:class:autonomous-system",
         "label": "Autonomous Systems"
@@ -250,6 +250,10 @@
       {
         "id": "urn:ngm:class:computer-vision",
         "label": "Computer Vision"
+      },
+      {
+        "id": "urn:ngm:class:content-generation",
+        "label": "Content Generation"
       },
       {
         "id": "urn:ngm:class:deep-learning",
@@ -264,16 +268,8 @@
         "label": "Natural Language Processing"
       },
       {
-        "id": "urn:ngm:class:predictive-analytics",
-        "label": "Predictive Analytics"
-      },
-      {
-        "id": "urn:ngm:class:decision-support",
-        "label": "Decision Support"
-      },
-      {
-        "id": "urn:ngm:class:intelligent-automation",
-        "label": "Intelligent Automation"
+        "id": "urn:ngm:class:personalized-experiences",
+        "label": "Personalized Experiences"
       }
     ],
     "dependsOn": [
@@ -360,6 +356,10 @@
         "label": "Association Rule Learning"
       },
       {
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
+      },
+      {
         "id": "urn:ngm:class:data-governance",
         "label": "Data Governance"
       },
@@ -382,10 +382,6 @@
       {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
-      },
-      {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
       }
     ],
     "uses": [
@@ -458,8 +454,8 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -484,10 +480,6 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
       },
@@ -502,6 +494,10 @@
       {
         "id": "urn:ngm:class:responsible-ai",
         "label": "Responsible AI"
+      },
+      {
+        "id": "urn:ngm:class:adversarial-machine-learning",
+        "label": "Adversarial Machine Learning"
       }
     ]
   },
@@ -565,24 +561,12 @@
       "label": "AI Agent Coordination"
     },
     {
-      "slug": "ai-agent-system",
-      "label": "AI Agent System"
-    },
-    {
       "slug": "ai-agent",
       "label": "AI Agent"
     },
     {
-      "slug": "ai-agents",
-      "label": "ai agents"
-    },
-    {
       "slug": "ai-applications",
       "label": "AI Applications"
-    },
-    {
-      "slug": "ai-ecosystem",
-      "label": "AI Ecosystem"
     },
     {
       "slug": "ai-ecosystem",
@@ -657,8 +641,8 @@
       "label": "Agent-Based Modelling"
     },
     {
-      "slug": "agent-based-models",
-      "label": "Agent-Based Models"
+      "slug": "agent",
+      "label": "Agent"
     },
     {
       "slug": "agentic-ai",
@@ -669,16 +653,16 @@
       "label": "Agentic Workflow"
     },
     {
-      "slug": "agents",
-      "label": "Agents"
-    },
-    {
       "slug": "algorithm",
       "label": "Algorithm"
     },
     {
       "slug": "algorithmic-framework",
       "label": "Algorithmic Framework"
+    },
+    {
+      "slug": "apollo-research",
+      "label": "Apollo Research"
     },
     {
       "slug": "applied-machine-learning",
@@ -763,6 +747,10 @@
     {
       "slug": "bayesian-optimisation",
       "label": "Bayesian Optimisation"
+    },
+    {
+      "slug": "behavioural-science",
+      "label": "Behavioural Science"
     },
     {
       "slug": "cli-multi-agent-systems",
@@ -929,8 +917,16 @@
       "label": "DeepMind"
     },
     {
+      "slug": "distribution-shift",
+      "label": "Distribution Shift"
+    },
+    {
       "slug": "embodied-minds",
       "label": "Embodied Minds"
+    },
+    {
+      "slug": "energy-based-model",
+      "label": "Energy-Based Model"
     },
     {
       "slug": "environment",
@@ -953,6 +949,10 @@
       "label": "Gaze Control"
     },
     {
+      "slug": "goodhart-s-law",
+      "label": "Goodhart's Law"
+    },
+    {
       "slug": "hardware-and-edge",
       "label": "Hardware and Edge"
     },
@@ -965,6 +965,10 @@
       "label": "Humanoid Robot"
     },
     {
+      "slug": "ieee-cig",
+      "label": "IEEE CIG"
+    },
+    {
       "slug": "imitation-learning",
       "label": "Imitation Learning"
     },
@@ -973,12 +977,20 @@
       "label": "Kinematics Model"
     },
     {
+      "slug": "lagrangian-mechanics",
+      "label": "Lagrangian Mechanics"
+    },
+    {
       "slug": "learning-from-demonstration",
       "label": "Learning from Demonstration"
     },
     {
       "slug": "learning",
       "label": "Learning"
+    },
+    {
+      "slug": "lyapunov-stability-theory",
+      "label": "Lyapunov Stability Theory"
     },
     {
       "slug": "manipulator-arm",
@@ -1019,10 +1031,6 @@
     {
       "slug": "offline-reinforcement-learning",
       "label": "Offline Reinforcement Learning"
-    },
-    {
-      "slug": "patent",
-      "label": "Patent"
     },
     {
       "slug": "patent",
@@ -1073,12 +1081,24 @@
       "label": "Safety and alignment"
     },
     {
-      "slug": "stochastic-process",
-      "label": "Stochastic Process"
+      "slug": "self-reflection",
+      "label": "Self-Reflection"
     },
     {
-      "slug": "stochastic-processes",
-      "label": "Stochastic Processes"
+      "slug": "sequential-decision-making",
+      "label": "Sequential Decision Making"
+    },
+    {
+      "slug": "situated-cognition",
+      "label": "Situated Cognition"
+    },
+    {
+      "slug": "statistical-decision-theory",
+      "label": "Statistical Decision Theory"
+    },
+    {
+      "slug": "stochastic-process",
+      "label": "Stochastic Process"
     },
     {
       "slug": "task-planning",
@@ -1093,24 +1113,20 @@
       "label": "Training and fine tuning"
     },
     {
-      "slug": "transformers",
-      "label": "Transformers"
+      "slug": "transformer-architecture",
+      "label": "Transformer Architecture"
     },
     {
-      "slug": "variational-autoencoders",
-      "label": "Variational Autoencoders"
+      "slug": "variational-autoencoder",
+      "label": "Variational Autoencoder"
     },
     {
       "slug": "vehicle-routing-problem",
       "label": "Vehicle Routing Problem"
     },
     {
-      "slug": "world-models",
-      "label": "World Models"
-    },
-    {
-      "slug": "ai-core-concepts",
-      "label": "ai core concepts"
+      "slug": "world-model",
+      "label": "World Model"
     },
     {
       "slug": "ai-core-concepts",

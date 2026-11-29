@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Distributed Identity (used interchangeably with decentralised identity and self-sovereign identity / SSI) is the architectural paradigm in which natural persons, legal entities, devices and digital objects own and present cryptographically-verifiable identifiers and attribute claims without depen...",
+  "definition": "Distributed identity is an architecture for digital identity in which people, organisations and devices hold their own cryptographic identifiers and attestations, and present them directly to relying parties instead of authenticating through a central or federated identity provider. It is built from decentralised identifiers, verifiable credentials and wallets, and is governed by trust frameworks that say which issuers are accepted. It is closely related to self-sovereign identity, and in practice most deployments are hybrids with strong state issuance.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:network-component",
@@ -34,8 +34,8 @@
       "label": "Identity Management"
     },
     {
-      "id": "urn:ngm:class:privacy-preserving-technology",
-      "label": "Privacy-Preserving Technology"
+      "id": "urn:ngm:class:privacy-preserving",
+      "label": "Privacy-Preserving"
     }
   ],
   "entityType": "Class",
@@ -80,10 +80,6 @@
         "label": "Verifiable Data Registry"
       },
       {
-        "id": "urn:ngm:class:selective-disclosure",
-        "label": "Selective Disclosure Mechanism"
-      },
-      {
         "id": "urn:ngm:class:holder-issuer-verifier-triangle",
         "label": "Holder Issuer Verifier Triangle"
       }
@@ -116,14 +112,6 @@
       {
         "id": "urn:ngm:class:trust-framework",
         "label": "Trust Framework"
-      },
-      {
-        "id": "urn:ngm:class:wallet",
-        "label": "Cryptographic Wallet"
-      },
-      {
-        "id": "urn:ngm:class:identity-resolution",
-        "label": "Identity Resolver"
       }
     ],
     "enables": [
@@ -204,7 +192,7 @@
         "label": "AnonCreds"
       },
       {
-        "id": "urn:ngm:class:bbs-signatures",
+        "id": "urn:ngm:class:bbs-signature",
         "label": "BBS Plus Signatures"
       },
       {
@@ -232,20 +220,12 @@
         "label": "SIOPv2"
       },
       {
-        "id": "urn:ngm:class:w3-c-did-specification",
-        "label": "W3C DID Specification"
+        "id": "urn:ngm:class:w3-c-did",
+        "label": "W3C DID"
       },
       {
         "id": "urn:ngm:class:w-3-c-verifiable-credentials-data-model",
         "label": "W3C Verifiable Credentials Data Model"
-      },
-      {
-        "id": "urn:ngm:class:bbs-signatures",
-        "label": "BBS Plus Signatures"
-      },
-      {
-        "id": "urn:ngm:class:iso-iec-18013-5-m-dl",
-        "label": "ISO 18013-5 mDL"
       }
     ],
     "contrastsWith": [
@@ -284,8 +264,8 @@
         "label": "Decentralised Web"
       },
       {
-        "id": "urn:ngm:class:privacy-preserving-technology",
-        "label": "Privacy Preserving Technology"
+        "id": "urn:ngm:class:privacy-preserving",
+        "label": "Privacy-Preserving"
       }
     ],
     "uses": [
@@ -332,8 +312,8 @@
         "label": "Financial Inclusion"
       },
       {
-        "id": "urn:ngm:class:kyc-aml",
-        "label": "KYC/AML"
+        "id": "urn:ngm:class:aml-kyc-compliance",
+        "label": "AML KYC Compliance"
       },
       {
         "id": "urn:ngm:class:supply-chain-transparency",
@@ -438,6 +418,11 @@
       "slug": "blockchain"
     },
     {
+      "id": "urn:ngm:class:cryptography",
+      "label": "Cryptography",
+      "slug": "cryptography"
+    },
+    {
       "id": "urn:ngm:class:dc-protocol-and-infra",
       "label": "Protocol and Infrastructure",
       "slug": "dc-protocol-and-infra"
@@ -508,6 +493,11 @@
       "slug": "complex-systems"
     },
     {
+      "id": "urn:ngm:class:cryptographic-security",
+      "label": "Cryptographic Security",
+      "slug": "cryptographic-security"
+    },
+    {
       "id": "urn:ngm:class:distributed-collaboration",
       "label": "Distributed Collaboration",
       "slug": "distributed-collaboration"
@@ -528,6 +518,11 @@
       "slug": "protocol"
     },
     {
+      "id": "urn:ngm:class:security",
+      "label": "Security",
+      "slug": "security"
+    },
+    {
       "id": "urn:ngm:class:ai-research-area",
       "label": "AI Research Area",
       "slug": "ai-research-area"
@@ -538,14 +533,19 @@
       "slug": "artificial-intelligence"
     },
     {
-      "id": "urn:ngm:class:blockchain-technology",
-      "label": "Blockchain Technology",
-      "slug": "blockchain-technology"
+      "id": "urn:ngm:class:distributed-ledger",
+      "label": "Distributed Ledger",
+      "slug": "distributed-ledger"
     },
     {
-      "id": "urn:ngm:class:open-standards",
-      "label": "Open Standards",
-      "slug": "open-standards"
+      "id": "urn:ngm:class:governance",
+      "label": "Governance",
+      "slug": "governance"
+    },
+    {
+      "id": "urn:ngm:class:open-standard",
+      "label": "Open Standard",
+      "slug": "open-standard"
     },
     {
       "id": "urn:ngm:class:systems-theory",
@@ -553,39 +553,24 @@
       "slug": "systems-theory"
     },
     {
-      "id": "urn:ngm:class:distributed-ledger-technology",
-      "label": "Distributed Ledger Technology",
-      "slug": "distributed-ledger-technology"
+      "id": "urn:ngm:class:append-only-log",
+      "label": "Append-Only Log",
+      "slug": "append-only-log"
     },
     {
-      "id": "urn:ngm:class:software-engineering",
-      "label": "Software Engineering",
-      "slug": "software-engineering"
+      "id": "urn:ngm:class:data-structure",
+      "label": "Data Structure",
+      "slug": "data-structure"
     },
     {
-      "id": "urn:ngm:class:standards",
-      "label": "Standards",
-      "slug": "standards"
+      "id": "urn:ngm:class:infra-legal-and-regulatory",
+      "label": "Legal and Regulatory",
+      "slug": "infra-legal-and-regulatory"
     },
     {
-      "id": "urn:ngm:class:computer-science",
-      "label": "Computer Science",
-      "slug": "computer-science"
-    },
-    {
-      "id": "urn:ngm:class:distributed-systems",
-      "label": "Distributed Systems",
-      "slug": "distributed-systems"
-    },
-    {
-      "id": "urn:ngm:class:infra-software-engineering",
-      "label": "Software Engineering (Infrastructure)",
-      "slug": "infra-software-engineering"
-    },
-    {
-      "id": "urn:ngm:class:metaverse",
-      "label": "Metaverse",
-      "slug": "metaverse"
+      "id": "urn:ngm:class:multi-party-database",
+      "label": "Multi-Party Database",
+      "slug": "multi-party-database"
     },
     {
       "id": "urn:ngm:class:sc-standards-and-interop",
@@ -593,19 +578,34 @@
       "slug": "sc-standards-and-interop"
     },
     {
-      "id": "urn:ngm:class:digital-infrastructure",
-      "label": "Digital Infrastructure",
-      "slug": "digital-infrastructure"
+      "id": "urn:ngm:class:software-engineering",
+      "label": "Software Engineering",
+      "slug": "software-engineering"
     },
     {
-      "id": "urn:ngm:class:multiverse",
-      "label": "Multiverse",
-      "slug": "multiverse"
+      "id": "urn:ngm:class:state-machine-replication",
+      "label": "State Machine Replication",
+      "slug": "state-machine-replication"
     },
     {
-      "id": "urn:ngm:class:sc-platform-and-environment",
-      "label": "Platform and Environment",
-      "slug": "sc-platform-and-environment"
+      "id": "urn:ngm:class:technical-standard",
+      "label": "Technical Standard",
+      "slug": "technical-standard"
+    },
+    {
+      "id": "urn:ngm:class:computer-science",
+      "label": "Computer Science",
+      "slug": "computer-science"
+    },
+    {
+      "id": "urn:ngm:class:distributed-computing",
+      "label": "Distributed Computing",
+      "slug": "distributed-computing"
+    },
+    {
+      "id": "urn:ngm:class:infra-software-engineering",
+      "label": "Software Engineering (Infrastructure)",
+      "slug": "infra-software-engineering"
     },
     {
       "id": "urn:ngm:class:spatial-computing",
@@ -613,14 +613,54 @@
       "slug": "spatial-computing"
     },
     {
+      "id": "urn:ngm:class:specification",
+      "label": "Specification",
+      "slug": "specification"
+    },
+    {
+      "id": "urn:ngm:class:concurrent-computing",
+      "label": "Concurrent Computing",
+      "slug": "concurrent-computing"
+    },
+    {
+      "id": "urn:ngm:class:coordination-systems",
+      "label": "Coordination Systems",
+      "slug": "coordination-systems"
+    },
+    {
       "id": "urn:ngm:class:human-computer-interaction",
       "label": "Human Computer Interaction",
       "slug": "human-computer-interaction"
     },
     {
-      "id": "urn:ngm:class:semantic-spatial-web-layer",
-      "label": "Semantic Spatial Web Layer",
-      "slug": "semantic-spatial-web-layer"
+      "id": "urn:ngm:class:networked-systems",
+      "label": "Networked Systems",
+      "slug": "networked-systems"
+    },
+    {
+      "id": "urn:ngm:class:technical-documentation",
+      "label": "Technical Documentation",
+      "slug": "technical-documentation"
+    },
+    {
+      "id": "urn:ngm:class:documentation",
+      "label": "Documentation",
+      "slug": "documentation"
+    },
+    {
+      "id": "urn:ngm:class:data",
+      "label": "Data",
+      "slug": "data"
+    },
+    {
+      "id": "urn:ngm:class:data-management",
+      "label": "Data Management",
+      "slug": "data-management"
+    },
+    {
+      "id": "urn:ngm:class:infra-data-management",
+      "label": "Data Management (Infrastructure)",
+      "slug": "infra-data-management"
     }
   ],
   "inheritedRelations": {
@@ -824,8 +864,8 @@
         "label": "Centralised Identity"
       },
       {
-        "id": "urn:ngm:class:anonymisation",
-        "label": "Data Anonymisation"
+        "id": "urn:ngm:class:decentralised-identity",
+        "label": "Decentralised Identity"
       }
     ],
     "bridgesTo": [
@@ -850,16 +890,16 @@
         "label": "Blockchain"
       },
       {
+        "id": "urn:ngm:class:data-sovereignty",
+        "label": "Data Sovereignty"
+      },
+      {
         "id": "urn:ngm:class:artificial-intelligence-ethics",
         "label": "Artificial Intelligence Ethics"
       },
       {
         "id": "urn:ngm:class:governance",
         "label": "Governance"
-      },
-      {
-        "id": "urn:ngm:class:federated-learning",
-        "label": "Federated Learning"
       }
     ],
     "uses": [
@@ -880,16 +920,16 @@
         "label": "OpenID Connect"
       },
       {
-        "id": "urn:ngm:class:bitcoin-proof-of-work-protocol-lightning-network",
-        "label": "Bitcoin Lightning Network"
-      },
-      {
-        "id": "urn:ngm:class:cid",
-        "label": "CID"
+        "id": "urn:ngm:class:content-identifier",
+        "label": "Content Identifier"
       },
       {
         "id": "urn:ngm:class:ed25519",
         "label": "Ed25519"
+      },
+      {
+        "id": "urn:ngm:class:lightning-network",
+        "label": "Lightning Network"
       },
       {
         "id": "urn:ngm:class:multihash",
@@ -914,7 +954,7 @@
         "label": "Decentralised Storage"
       },
       {
-        "id": "urn:ngm:class:knowledge-graphs",
+        "id": "urn:ngm:class:knowledge-graph",
         "label": "Open Knowledge Graphs"
       },
       {
@@ -936,8 +976,8 @@
         "label": "W3C Verifiable Credentials Data Model"
       },
       {
-        "id": "urn:ngm:class:w3-c-did-specification",
-        "label": "W3C DID Specification"
+        "id": "urn:ngm:class:w3-c-did",
+        "label": "W3C DID"
       },
       {
         "id": "urn:ngm:class:bluesky-pbc",
@@ -952,12 +992,12 @@
         "label": "OpenSats"
       },
       {
-        "id": "urn:ngm:class:opensats",
-        "label": "OpenSats"
-      },
-      {
         "id": "urn:ngm:class:protocol-labs",
         "label": "Protocol Labs"
+      },
+      {
+        "id": "urn:ngm:class:fido-alliance",
+        "label": "FIDO Alliance"
       },
       {
         "id": "urn:ngm:class:iso-iec-24760",
@@ -986,16 +1026,16 @@
         "label": "Identity and Access Management"
       },
       {
+        "id": "urn:ngm:class:digital-infrastructure",
+        "label": "Digital Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:security",
+        "label": "Security"
+      },
+      {
         "id": "urn:ngm:class:deep-learning",
         "label": "Deep Learning System"
-      },
-      {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
-      },
-      {
-        "id": "urn:ngm:class:standards",
-        "label": "Standards Ecosystem"
       }
     ],
     "relatedTo": [
@@ -1191,8 +1231,8 @@
       "label": "Keybase"
     },
     {
-      "slug": "kyc-aml",
-      "label": "KYC AML"
+      "slug": "aml-kyc-compliance",
+      "label": "AML KYC Compliance"
     },
     {
       "slug": "liu-et-al-2020-blockchain-identity-review",
@@ -1367,8 +1407,8 @@
       "label": "W3C DID Core 1.0 2022"
     },
     {
-      "slug": "w3-c-did-specification",
-      "label": "W3C DID Specification"
+      "slug": "w3-c-did",
+      "label": "W3C DID"
     },
     {
       "slug": "w3-c-vc-data-model-2-0-2025",
@@ -1401,10 +1441,6 @@
     {
       "slug": "blockchain",
       "label": "BlockchainDomain"
-    },
-    {
-      "slug": "cryptography",
-      "label": "Cryptography"
     },
     {
       "slug": "decentralised-web",
@@ -1459,8 +1495,8 @@
       "label": "Merkle Proof"
     },
     {
-      "slug": "privacy-preserving-technology",
-      "label": "Privacy-Preserving Technology"
+      "slug": "privacy-preserving",
+      "label": "Privacy-Preserving"
     },
     {
       "slug": "protocol-layer",
@@ -1557,5 +1593,262 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.identityblog.com/?p=352"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.lifewithalacrity.com/article/the-path-to-self-soverereign-identity/"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1007/3-540-36413-7_20"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1007/978-3-540-28628-8_3"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/vc-data-model-2.0/"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/did-core/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://trustoverip.org/"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/did-1.1/"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://identity.foundation/didwebvh/v1.0/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://atproto.com/blog/plc-directory-org"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://blog.plcred.org/3mwlphq42d227"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://learn.microsoft.com/en-us/entra/verified-id/whats-new"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://sovrin.org/the-sovrin-foundation-has-been-dissolved-but-sovrin-mainnet-remains/"
+    },
+    {
+      "id": "14",
+      "rel": "standard",
+      "resource": "https://www.w3.org/news/2025/the-verifiable-credentials-2-0-family-of-specifications-is-now-a-w3c-recommendation/"
+    },
+    {
+      "id": "15",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc9901.html"
+    },
+    {
+      "id": "16",
+      "rel": "standard",
+      "resource": "https://www.ietf.org/archive/id/draft-ietf-oauth-sd-jwt-vc-26.html"
+    },
+    {
+      "id": "17",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/69084.html"
+    },
+    {
+      "id": "18",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/91154.html"
+    },
+    {
+      "id": "19",
+      "rel": "standard",
+      "resource": "https://openid.net/openid-for-verifiable-credential-issuance-1-final-specification-approved/"
+    },
+    {
+      "id": "20",
+      "rel": "standard",
+      "resource": "https://openid.net/specs/openid-4-verifiable-presentations-1_0.html"
+    },
+    {
+      "id": "21",
+      "rel": "standard",
+      "resource": "https://openid.net/specs/openid4vc-high-assurance-interoperability-profile-1_0-final.html"
+    },
+    {
+      "id": "22",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/2026/WD-digital-credentials-20261020/"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://docs.walt.id/concepts/data-exchange-protocols/dc-api"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://developers.google.com/wallet/identity/verify"
+    },
+    {
+      "id": "25",
+      "rel": "standard",
+      "resource": "https://datatracker.ietf.org/doc/draft-irtf-cfrg-bbs-signatures/"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1007/978-3-031-30589-4_24"
+    },
+    {
+      "id": "27",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/vc-bitstring-status-list-1.1/"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://csrc.nist.gov/pubs/fips/204/final"
+    },
+    {
+      "id": "30",
+      "rel": "standard",
+      "resource": "https://csrc.nist.gov/pubs/sp/800/63/4/final"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/eudi-regulation"
+    },
+    {
+      "id": "32",
+      "rel": "reference",
+      "resource": "https://didit.me/blog/eudi-wallet-deadlines-2026-2027/"
+    },
+    {
+      "id": "33",
+      "rel": "reference",
+      "resource": "https://www.openideurope.eu/digital-identity/eudi-wallet-timeline/"
+    },
+    {
+      "id": "34",
+      "rel": "reference",
+      "resource": "https://startwithidentity.com/standards/eidas-2-eudi-wallet/"
+    },
+    {
+      "id": "35",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/news/commission-releases-enhanced-second-version-age-verification-blueprint"
+    },
+    {
+      "id": "36",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/eu-age-verification"
+    },
+    {
+      "id": "37",
+      "rel": "reference",
+      "resource": "https://www.eid.admin.ch/en/e-id-gesetz-an-der-urne-angenommen-e"
+    },
+    {
+      "id": "38",
+      "rel": "reference",
+      "resource": "https://www.eid.admin.ch/en/blog-e"
+    },
+    {
+      "id": "39",
+      "rel": "reference",
+      "resource": "https://enablingdigitalidentity.blog.gov.uk/2025/12/01/dvs-measures-in-the-data-act-have-come-into-force/"
+    },
+    {
+      "id": "40",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/publications/uk-digital-verification-services-trust-framework-1-0"
+    },
+    {
+      "id": "41",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/publications/office-for-digital-identities-and-attributes-2026-annual-report/ofdia-2026-annual-report-on-the-operation-of-part-2-of-data-use-and-access-act-2025"
+    },
+    {
+      "id": "42",
+      "rel": "reference",
+      "resource": "https://questions-statements.parliament.uk/written-questions/detail/2026-08-28/20945"
+    },
+    {
+      "id": "43",
+      "rel": "reference",
+      "resource": "https://commonslibrary.parliament.uk/research-briefings/cbp-10369/"
+    },
+    {
+      "id": "44",
+      "rel": "reference",
+      "resource": "https://www.bbc.com/news/articles/c3385zrrx73o"
+    },
+    {
+      "id": "45",
+      "rel": "reference",
+      "resource": "https://www.openideurope.eu/countries/united-kingdom/"
+    },
+    {
+      "id": "46",
+      "rel": "reference",
+      "resource": "https://www.ofcom.org.uk/online-safety/protecting-children/enforcement-bulletin-enforcement-programme-to-protect-children-from-harmful-content-through-the-use-of-age-assurance"
+    },
+    {
+      "id": "47",
+      "rel": "reference",
+      "resource": "https://learn.microsoft.com/en-us/entra/verified-id/decentralized-identifier-overview"
+    },
+    {
+      "id": "48",
+      "rel": "reference",
+      "resource": "https://www.openrightsgroup.org/campaign/say-no-to-digital-id/"
+    },
+    {
+      "id": "49",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1007/s12599-021-00722-y"
+    },
+    {
+      "id": "50",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/j.cosrev.2018.10.002"
+    },
+    {
+      "id": "51",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/j.jnca.2020.102731"
+    }
+  ]
 }

@@ -22,8 +22,8 @@
       "label": "AI Governance and Ethics"
     },
     {
-      "id": "urn:ngm:class:ai-fairness",
-      "label": "AI Fairness"
+      "id": "urn:ngm:class:fairness",
+      "label": "Fairness"
     }
   ],
   "entityType": "Class",
@@ -97,11 +97,6 @@
   },
   "inferredSuperClasses": [
     {
-      "id": "urn:ngm:class:ai-ethics",
-      "label": "AI Ethics",
-      "slug": "ai-ethics"
-    },
-    {
       "id": "urn:ngm:class:ai-research-area",
       "label": "AI Research Area",
       "slug": "ai-research-area"
@@ -123,10 +118,6 @@
         "label": "AI Ethics"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
-      },
-      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
       },
@@ -145,28 +136,20 @@
       {
         "id": "urn:ngm:class:algorithmic-accountability",
         "label": "Algorithmic Accountability"
+      },
+      {
+        "id": "urn:ngm:class:algorithmic-bias",
+        "label": "Algorithmic Bias"
       }
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:accountability",
-        "label": "Accountability"
+        "id": "urn:ngm:class:bias-mitigation-techniques",
+        "label": "Bias Mitigation"
       },
       {
-        "id": "urn:ngm:class:ai-governance-and-ethics",
-        "label": "AI Governance and Ethics"
-      },
-      {
-        "id": "urn:ngm:class:explainable-ai",
-        "label": "Explainable AI"
-      },
-      {
-        "id": "urn:ngm:class:fairness",
-        "label": "Fairness"
-      },
-      {
-        "id": "urn:ngm:class:transparency",
-        "label": "Transparency"
+        "id": "urn:ngm:class:protected-attributes",
+        "label": "Protected Attribute"
       },
       {
         "id": "urn:ngm:class:computational-infrastructure",
@@ -183,16 +166,16 @@
     ],
     "enables": [
       {
+        "id": "urn:ngm:class:equal-treatment",
+        "label": "Equal Treatment"
+      },
+      {
         "id": "urn:ngm:class:equitable-ai-systems",
         "label": "Equitable AI Systems"
       },
       {
-        "id": "urn:ngm:class:human-centered-ai",
-        "label": "Human-Centered AI"
-      },
-      {
-        "id": "urn:ngm:class:responsible-ai",
-        "label": "Responsible AI"
+        "id": "urn:ngm:class:non-discrimination",
+        "label": "Non-discrimination"
       },
       {
         "id": "urn:ngm:class:trustworthy-ai",
@@ -215,36 +198,48 @@
         "label": "Personalisation"
       }
     ],
+    "dependsOn": [
+      {
+        "id": "urn:ngm:class:explainability",
+        "label": "Explainability"
+      },
+      {
+        "id": "urn:ngm:class:representative-training-data",
+        "label": "Representative Training Data"
+      }
+    ],
+    "implements": [
+      {
+        "id": "urn:ngm:class:eu-ai-act",
+        "label": "EU AI Act"
+      },
+      {
+        "id": "urn:ngm:class:nist-ai-risk-management-framework",
+        "label": "NIST AI Risk Management Framework"
+      }
+    ],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:algorithmic-bias",
-        "label": "Algorithmic Bias"
+        "id": "urn:ngm:class:bias",
+        "label": "Bias"
       },
       {
-        "id": "urn:ngm:class:artificial-superintelligence-theory",
-        "label": "Artificial Superintelligence Theory"
-      },
-      {
-        "id": "urn:ngm:class:surveillance-capitalism",
-        "label": "Surveillance Capitalism"
+        "id": "urn:ngm:class:harmful-bias",
+        "label": "Harmful Bias"
       }
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:smart-contract",
-        "label": "Smart Contract"
-      },
-      {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-regulation",
+        "label": "AI Regulation"
       },
       {
         "id": "urn:ngm:class:data-governance",
         "label": "Data Governance"
       },
       {
-        "id": "urn:ngm:class:digital-rights",
-        "label": "Digital Rights"
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       },
       {
         "id": "urn:ngm:class:blockchain",
@@ -263,46 +258,24 @@
         "label": "Telecollaboration"
       }
     ],
-    "uses": [
-      {
-        "id": "urn:ngm:class:algorithmic-impact-assessment",
-        "label": "Algorithmic Impact Assessment"
-      },
-      {
-        "id": "urn:ngm:class:bias-mitigation-techniques",
-        "label": "Bias Mitigation Techniques"
-      },
-      {
-        "id": "urn:ngm:class:value-sensitive-design",
-        "label": "Value-Sensitive Design"
-      }
-    ],
     "supports": [
       {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
-      },
-      {
-        "id": "urn:ngm:class:data-privacy",
-        "label": "Data Privacy"
+        "id": "urn:ngm:class:accountability",
+        "label": "Accountability"
       },
       {
         "id": "urn:ngm:class:human-rights",
         "label": "Human Rights"
       },
       {
-        "id": "urn:ngm:class:responsible-ai",
-        "label": "Responsible AI"
+        "id": "urn:ngm:class:transparency",
+        "label": "Transparency"
       }
     ],
-    "standardizedBy": [
+    "partOf": [
       {
-        "id": "urn:ngm:class:ai-policy",
-        "label": "AI Regulatory Policy"
-      },
-      {
-        "id": "urn:ngm:class:compliance-framework",
-        "label": "Compliance Framework"
+        "id": "urn:ngm:class:responsible-ai",
+        "label": "Responsible AI"
       }
     ],
     "relatedTo": [
@@ -315,28 +288,28 @@
         "label": "AI Governance Framework"
       },
       {
-        "id": "urn:ngm:class:ai-transparency-framework",
-        "label": "Ai Transparency Framework"
+        "id": "urn:ngm:class:transparency",
+        "label": "Transparency"
       },
       {
-        "id": "urn:ngm:class:ai-risk",
-        "label": "AI Risk"
+        "id": "urn:ngm:class:ai-ethics",
+        "label": "AI Ethics"
       },
       {
-        "id": "urn:ngm:class:algorithmic-fairness",
-        "label": "Algorithmic Fairness"
+        "id": "urn:ngm:class:counterfactual-fairness",
+        "label": "Counterfactual Fairness"
       },
       {
-        "id": "urn:ngm:class:compliance-framework",
-        "label": "Compliance Framework"
+        "id": "urn:ngm:class:demographic-parity",
+        "label": "Demographic Parity"
       },
       {
-        "id": "urn:ngm:class:existential-risk",
-        "label": "Existential Risk"
+        "id": "urn:ngm:class:equalized-odds",
+        "label": "Equalized Odds"
       },
       {
-        "id": "urn:ngm:class:governance",
-        "label": "Governance"
+        "id": "urn:ngm:class:ai-governance",
+        "label": "AI Governance"
       }
     ]
   },

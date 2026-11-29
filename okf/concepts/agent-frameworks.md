@@ -4,13 +4,13 @@ type: Class
 title: Agent Frameworks
 resource: urn:ngm:class:agent-frameworks
 domain: artificial-intelligence
-description: Agent Frameworks are software libraries, runtimes, and orchestration platforms that compose large language models (LLMs) with tool-use, memory, planning, and inter-agent communication into autonomous or semi-autonomous systems capable of multi-step goal pursuit, encompassing single-agent harnesse...
+description: Agent frameworks are software libraries that provide reusable abstractions for building goal-directed systems in which a large language model calls tools and carries state across steps. Typical components are an agent loop, tool registration, memory or session state, handoffs between agents, human approval points, tracing and evaluation, as found in LangChain, CrewAI, the OpenAI Agents SDK, Google
 maturity: established
 quality: 0.52
 is-a:
   - urn:ngm:class:llm-orchestration
   - urn:ngm:class:software-framework
-  - urn:ngm:class:ai-agent-system
+  - urn:ngm:class:ai-agent
   - urn:ngm:class:autonomous-system
 hasPart:
   - urn:ngm:class:agent-runtime
@@ -29,9 +29,7 @@ requires:
   - urn:ngm:class:persistence-layer
   - urn:ngm:class:tool-use
   - urn:ngm:class:context-window
-  - urn:ngm:class:large-language-model
   - urn:ngm:class:inference-endpoint
-  - urn:ngm:class:observability
 enables:
   - urn:ngm:class:autonomous-coding
   - urn:ngm:class:browser-automation
@@ -57,9 +55,7 @@ implements:
   - urn:ngm:class:reflexion
   - urn:ngm:class:self-consistency
   - urn:ngm:class:tree-of-thoughts
-  - urn:ngm:class:reflexion
   - urn:ngm:class:toolformer-pattern
-  - urn:ngm:class:network-topology
   - urn:ngm:class:mesh-topology
 contrastsWith:
   - urn:ngm:class:workflow-engine
@@ -71,15 +67,13 @@ bridgesTo:
   - urn:ngm:class:workflow-engine
   - urn:ngm:class:ai-infrastructure
 uses:
-  - urn:ngm:class:a2-a-protocol
+  - urn:ngm:class:agent2-agent-protocol
   - urn:ngm:class:json-data-interchange-format-rpc
   - urn:ngm:class:model-control-protocols-like-mcp
   - urn:ngm:class:openapi
   - urn:ngm:class:server-sent-events
   - urn:ngm:class:function-calling
-  - urn:ngm:class:model-control-protocols-like-mcp
   - urn:ngm:class:acp-protocol
-  - urn:ngm:class:openapi
 supports:
   - urn:ngm:class:rag-pipeline
   - urn:ngm:class:workflow-automation
@@ -99,9 +93,13 @@ relatedTo:
   - urn:ngm:class:foundation-model
   - urn:ngm:class:prompt-engineering
   - urn:ngm:class:llm-evaluation
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:agent-harness
+  - urn:ngm:class:agent-handoff
+  - urn:ngm:class:lang-chain
+  - urn:ngm:class:lang-graph
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Agent Frameworks
 
-Agent Frameworks are software libraries, runtimes, and orchestration platforms that compose large language models (LLMs) with tool-use, memory, planning, and inter-agent communication into autonomous or semi-autonomous systems capable of multi-step goal pursuit, encompassing single-agent harnesse...
+Agent frameworks are software libraries that provide reusable abstractions for building goal-directed systems in which a large language model calls tools and carries state across steps. Typical components are an agent loop, tool registration, memory or session state, handoffs between agents, human approval points, tracing and evaluation, as found in LangChain, CrewAI, the OpenAI Agents SDK, Google ADK and LlamaIndex. They usually sit above agent runtimes such as LangGraph, which supply durable execution and persistence, and below agent harnesses, which add predefined tools, prompts and subagents.

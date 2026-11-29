@@ -4,7 +4,7 @@ type: Class
 title: Metadata Management
 resource: urn:ngm:class:metadata-management
 domain: infrastructure
-description: Metadata Management encompasses the discipline, tooling, standards, and governance processes required to systematically capture, store, classify, version, discover, and operationalise descriptive, structural, and administrative information about data assets, pipelines, models, and services ac...
+description: Metadata Management is the data management discipline of planning, implementing and controlling how metadata (data describing the content, structure, origin, meaning and use of other data) is created, stored, integrated and accessed, so that data can be found, understood, governed and trusted. It is typically organised around technical, business and operational metadata, and is realised through ca
 maturity: established
 quality: 0.52
 is-a:
@@ -58,9 +58,7 @@ implements:
   - urn:ngm:class:open-lineage
   - urn:ngm:class:open-metadata
   - urn:ngm:class:datahub
-  - urn:ngm:class:openmetadata
   - urn:ngm:class:unity-catalog
-  - urn:ngm:class:data-catalogue
   - urn:ngm:class:microsoft-purview
 contrastsWith:
   - urn:ngm:class:data-silo
@@ -69,6 +67,7 @@ contrastsWith:
   - urn:ngm:class:ungoverned-data-lake
 bridgesTo:
   - urn:ngm:class:enterprise-architecture
+  - urn:ngm:class:geospatial-metadata
 uses:
   - urn:ngm:class:apache-kafka
   - urn:ngm:class:json-data-interchange-format-ld
@@ -77,6 +76,10 @@ uses:
   - urn:ngm:class:rest-api
   - urn:ngm:class:sparql
   - urn:ngm:class:w3-c-prov
+  - urn:ngm:class:metadata-registry
+  - urn:ngm:class:metadata-repository
+  - urn:ngm:class:data-catalogue
+  - urn:ngm:class:data-dictionary
 supports:
   - urn:ngm:class:business-intelligence
   - urn:ngm:class:data-engineering
@@ -85,6 +88,8 @@ supports:
   - urn:ngm:class:artificial-intelligence
   - urn:ngm:class:machine-learning
   - urn:ngm:class:regulatory-compliance
+  - urn:ngm:class:data-quality-management
+  - urn:ngm:class:fair-data-principles
 standardizedBy:
   - urn:ngm:class:apache-atlas
   - urn:ngm:class:dcat
@@ -101,9 +106,10 @@ relatedTo:
   - urn:ngm:class:feature-store
   - urn:ngm:class:dataops
   - urn:ngm:class:active-metadata
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:master-data-management
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Metadata Management
 
-Metadata Management encompasses the discipline, tooling, standards, and governance processes required to systematically capture, store, classify, version, discover, and operationalise descriptive, structural, and administrative information about data assets, pipelines, models, and services ac...
+Metadata Management is the data management discipline of planning, implementing and controlling how metadata (data describing the content, structure, origin, meaning and use of other data) is created, stored, integrated and accessed, so that data can be found, understood, governed and trusted. It is typically organised around technical, business and operational metadata, and is realised through catalogues, registries, glossaries and lineage records.

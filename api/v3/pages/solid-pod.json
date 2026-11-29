@@ -58,24 +58,12 @@
       {
         "id": "urn:ngm:class:web-id-profile",
         "label": "WebID Profile"
-      },
-      {
-        "id": "urn:ngm:class:access-control",
-        "label": "WAC Access Control List"
-      },
-      {
-        "id": "urn:ngm:class:access-control-policy",
-        "label": "ACP Access Control Policy"
-      },
-      {
-        "id": "urn:ngm:class:rdf",
-        "label": "RDF Resource"
       }
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:http-protocol",
-        "label": "HTTP Protocol"
+        "id": "urn:ngm:class:http",
+        "label": "HTTP"
       },
       {
         "id": "urn:ngm:class:rdf-data-model",
@@ -88,10 +76,6 @@
       {
         "id": "urn:ngm:class:web-id",
         "label": "WebID"
-      },
-      {
-        "id": "urn:ngm:class:turtle",
-        "label": "Turtle Serialisation"
       }
     ],
     "enables": [
@@ -102,10 +86,6 @@
       {
         "id": "urn:ngm:class:decentralised-identity",
         "label": "Decentralised Identity"
-      },
-      {
-        "id": "urn:ngm:class:personal-data-store",
-        "label": "Interoperable Personal Data"
       },
       {
         "id": "urn:ngm:class:personal-data-store",
@@ -142,14 +122,6 @@
       {
         "id": "urn:ngm:class:web-access-control",
         "label": "W3C Web Access Control"
-      },
-      {
-        "id": "urn:ngm:class:solid",
-        "label": "W3C Solid Protocol"
-      },
-      {
-        "id": "urn:ngm:class:web-access-control",
-        "label": "W3C Web Access Control"
       }
     ],
     "contrastsWith": [],
@@ -163,8 +135,8 @@
         "label": "Verifiable Credential Surface"
       },
       {
-        "id": "urn:ngm:class:nostr-protocol",
-        "label": "Nostr Protocol"
+        "id": "urn:ngm:class:nostr",
+        "label": "Nostr"
       }
     ],
     "uses": [],
@@ -178,14 +150,6 @@
       {
         "id": "urn:ngm:class:solid",
         "label": "Solid Ecosystem"
-      },
-      {
-        "id": "urn:ngm:class:solid",
-        "label": "Solid Ecosystem"
-      },
-      {
-        "id": "urn:ngm:class:decentralised-web",
-        "label": "Decentralised Web Stack"
       }
     ],
     "relatedTo": []
@@ -392,6 +356,10 @@
       {
         "id": "urn:ngm:class:verifiable-credentials",
         "label": "Verifiable Credential"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -442,7 +410,7 @@
         "label": "W3C Solid"
       },
       {
-        "id": "urn:ngm:class:w3-c-did-core",
+        "id": "urn:ngm:class:w3-c-did",
         "label": "W3C DID Core"
       },
       {
@@ -450,8 +418,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -527,8 +495,8 @@
       "label": "DPoP"
     },
     {
-      "slug": "http-protocol",
-      "label": "HTTP Protocol"
+      "slug": "http",
+      "label": "HTTP"
     },
     {
       "slug": "identity-layer",
@@ -583,8 +551,8 @@
       "label": "Turtle Serialisation"
     },
     {
-      "slug": "w3-c-did-core",
-      "label": "W3C DID Core"
+      "slug": "w3-c-did",
+      "label": "W3C DID"
     },
     {
       "slug": "w3-c-linked-data-platform",
@@ -643,24 +611,12 @@
       "label": "NGM Domain"
     },
     {
-      "slug": "nostr-protocol",
-      "label": "Nostr Protocol"
-    },
-    {
       "slug": "personal-data-store",
       "label": "Personal Data Store"
     },
     {
       "slug": "telecollaboration",
       "label": "Telecollaboration Domain"
-    },
-    {
-      "slug": "verifiable-credential-surface",
-      "label": "Verifiable Credential Surface"
-    },
-    {
-      "slug": "verifiable-credential-surface",
-      "label": "Verifiable Credential Surface"
     },
     {
       "slug": "verifiable-credential-surface",
@@ -685,8 +641,8 @@
       "label": "Model Context Protocol"
     },
     {
-      "slug": "nostr-protocol",
-      "label": "Nostr Protocol"
+      "slug": "nostr",
+      "label": "Nostr"
     },
     {
       "slug": "vision-claw-agentic-container",

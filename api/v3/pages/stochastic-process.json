@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A stochastic process is a mathematically rigorous framework for describing the probabilistic evolution of a system over time (or another index set), defined formally as a collection of random variables {X_t : t \u2208 T} all defined on a common probability space (\u03a9, \u2131, \u2119) and indexed by a parameter se...",
+  "definition": "A stochastic process is a family of random variables {X_t : t \u2208 T} defined on a common probability space and taking values in a common measurable state space, where the index set T (often interpreted as time) may be discrete or continuous. Each outcome of the underlying experiment yields a sample path, and the process is characterised by the joint distributions of its values at finite sets of indices; Markov chains, Poisson processes, Gaussian processes, martingales and the Wiener process are standard examples.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-technique",
@@ -36,10 +36,6 @@
     {
       "id": "urn:ngm:class:time-series-analysis",
       "label": "Time Series Analysis"
-    },
-    {
-      "id": "urn:ngm:class:dynamical-system",
-      "label": "Dynamical System"
     },
     {
       "id": "urn:ngm:class:measure-theory",
@@ -90,6 +86,14 @@
       {
         "id": "urn:ngm:class:sample-path",
         "label": "Sample Path"
+      },
+      {
+        "id": "urn:ngm:class:brownian-motion",
+        "label": "Brownian Motion"
+      },
+      {
+        "id": "urn:ngm:class:random-walk",
+        "label": "Random Walk"
       }
     ],
     "requires": [
@@ -116,6 +120,10 @@
       {
         "id": "urn:ngm:class:stochastic-integration",
         "label": "Stochastic Integration"
+      },
+      {
+        "id": "urn:ngm:class:probability-theory",
+        "label": "Probability Theory"
       }
     ],
     "enables": [
@@ -132,8 +140,8 @@
         "label": "Uncertainty Quantification"
       },
       {
-        "id": "urn:ngm:class:diffusion-models",
-        "label": "Diffusion Models"
+        "id": "urn:ngm:class:diffusion-model",
+        "label": "Diffusion Model"
       },
       {
         "id": "urn:ngm:class:reinforcement-learning",
@@ -150,6 +158,18 @@
       {
         "id": "urn:ngm:class:neural-sde",
         "label": "Neural SDE"
+      },
+      {
+        "id": "urn:ngm:class:quantitative-finance",
+        "label": "Quantitative Finance"
+      },
+      {
+        "id": "urn:ngm:class:queueing-theory",
+        "label": "Queueing Theory"
+      },
+      {
+        "id": "urn:ngm:class:bayesian-inference",
+        "label": "Bayesian Inference"
       }
     ],
     "dependsOn": [
@@ -176,6 +196,14 @@
       {
         "id": "urn:ngm:class:real-analysis",
         "label": "Real Analysis"
+      },
+      {
+        "id": "urn:ngm:class:sigma-algebra",
+        "label": "Sigma-Algebra"
+      },
+      {
+        "id": "urn:ngm:class:filtration",
+        "label": "Filtration"
       }
     ],
     "implements": [
@@ -224,12 +252,36 @@
       {
         "id": "urn:ngm:class:autoregressive-model",
         "label": "Autoregressive Model"
+      },
+      {
+        "id": "urn:ngm:class:chaos-theory",
+        "label": "Chaos Theory"
       }
     ],
     "bridgesTo": [
       {
         "id": "urn:ngm:class:data-management",
         "label": "Data Management"
+      },
+      {
+        "id": "urn:ngm:class:time-series",
+        "label": "Time Series"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning",
+        "label": "Machine Learning"
+      },
+      {
+        "id": "urn:ngm:class:statistical-mechanics",
+        "label": "Statistical Mechanics"
+      },
+      {
+        "id": "urn:ngm:class:diffusion-model",
+        "label": "Diffusion Model"
+      },
+      {
+        "id": "urn:ngm:class:time-series-analysis",
+        "label": "Time Series Analysis"
       }
     ],
     "uses": [
@@ -258,8 +310,16 @@
         "label": "Stochastic Gradient Descent"
       },
       {
-        "id": "urn:ngm:class:it-calculus",
-        "label": "It\u00f4 Integral"
+        "id": "urn:ngm:class:random-variable",
+        "label": "Random Variable"
+      },
+      {
+        "id": "urn:ngm:class:time-series-analysis",
+        "label": "Time-Series Analysis"
+      },
+      {
+        "id": "urn:ngm:class:markov-decision-process",
+        "label": "Markov Decision Process"
       }
     ],
     "supports": [
@@ -282,10 +342,6 @@
       {
         "id": "urn:ngm:class:generative-ai",
         "label": "Generative AI"
-      },
-      {
-        "id": "urn:ngm:class:state-estimation",
-        "label": "Robotics State Estimation"
       },
       {
         "id": "urn:ngm:class:epidemiology-modelling",
@@ -329,12 +385,20 @@
         "label": "Deep Learning"
       },
       {
-        "id": "urn:ngm:class:diffusion-models",
-        "label": "Diffusion Models"
+        "id": "urn:ngm:class:diffusion-model",
+        "label": "Diffusion Model"
       },
       {
         "id": "urn:ngm:class:machine-learning",
         "label": "Machine Learning"
+      },
+      {
+        "id": "urn:ngm:class:ergodic-theory",
+        "label": "Ergodic Theory"
+      },
+      {
+        "id": "urn:ngm:class:gaussian-process",
+        "label": "Gaussian Processes"
       }
     ]
   },
@@ -343,11 +407,6 @@
       "id": "urn:ngm:class:ai-research-area",
       "label": "AI Research Area",
       "slug": "ai-research-area"
-    },
-    {
-      "id": "urn:ngm:class:applied-mathematics-domain",
-      "label": "Applied Mathematics Domain",
-      "slug": "applied-mathematics-domain"
     },
     {
       "id": "urn:ngm:class:artificial-intelligence",
@@ -360,9 +419,14 @@
       "slug": "data-analysis"
     },
     {
-      "id": "urn:ngm:class:mathematical-modelling",
-      "label": "Mathematical Modelling",
-      "slug": "mathematical-modelling"
+      "id": "urn:ngm:class:mathematical-model",
+      "label": "Mathematical Model",
+      "slug": "mathematical-model"
+    },
+    {
+      "id": "urn:ngm:class:model",
+      "label": "Model",
+      "slug": "model"
     },
     {
       "id": "urn:ngm:class:process",
@@ -441,6 +505,10 @@
         "label": "Calculus"
       },
       {
+        "id": "urn:ngm:class:differential-equations",
+        "label": "Differential Equations"
+      },
+      {
         "id": "urn:ngm:class:linear-algebra",
         "label": "Linear Algebra"
       },
@@ -449,8 +517,8 @@
         "label": "Numerical Methods"
       },
       {
-        "id": "urn:ngm:class:probability-theory",
-        "label": "Probability Theory"
+        "id": "urn:ngm:class:topology",
+        "label": "Topology"
       },
       {
         "id": "urn:ngm:class:real-analysis",
@@ -459,10 +527,6 @@
       {
         "id": "urn:ngm:class:set-theory",
         "label": "Set Theory"
-      },
-      {
-        "id": "urn:ngm:class:topology",
-        "label": "Topology"
       },
       {
         "id": "urn:ngm:class:computational-infrastructure",
@@ -475,46 +539,50 @@
         "label": "Chaos Theory"
       },
       {
+        "id": "urn:ngm:class:complex-systems",
+        "label": "Complex Systems"
+      },
+      {
         "id": "urn:ngm:class:control-theory",
         "label": "Control Theory"
       },
       {
-        "id": "urn:ngm:class:neural-ode",
-        "label": "Neural ODE"
+        "id": "urn:ngm:class:dynamic-programming",
+        "label": "Dynamic Programming"
       },
       {
-        "id": "urn:ngm:class:population-dynamics",
-        "label": "Population Dynamics"
+        "id": "urn:ngm:class:ergodic-theory",
+        "label": "Ergodic Theory"
       },
       {
-        "id": "urn:ngm:class:state-estimation",
-        "label": "State Estimation"
+        "id": "urn:ngm:class:koopman-operator",
+        "label": "Koopman Operator"
       },
       {
-        "id": "urn:ngm:class:system-identification",
-        "label": "System Identification"
+        "id": "urn:ngm:class:neural-ordinary-differential-equation",
+        "label": "Neural Ordinary Differential Equation"
       },
       {
-        "id": "urn:ngm:class:information-theory",
-        "label": "Information Theory"
-      },
-      {
-        "id": "urn:ngm:class:monte-carlo-methods",
-        "label": "Monte Carlo Methods"
+        "id": "urn:ngm:class:optimal-control",
+        "label": "Optimal Control"
       }
     ],
     "dependsOn": [
+      {
+        "id": "urn:ngm:class:calculus",
+        "label": "Calculus"
+      },
       {
         "id": "urn:ngm:class:numerical-integration",
         "label": "Numerical Integration"
       },
       {
-        "id": "urn:ngm:class:lebesgue-integration",
-        "label": "Lebesgue Integration"
+        "id": "urn:ngm:class:topology",
+        "label": "Topology"
       },
       {
-        "id": "urn:ngm:class:sigma-algebra",
-        "label": "Sigma-Algebra"
+        "id": "urn:ngm:class:lebesgue-integration",
+        "label": "Lebesgue Integration"
       },
       {
         "id": "urn:ngm:class:set-theory",
@@ -535,6 +603,14 @@
         "label": "Bifurcation Analysis"
       },
       {
+        "id": "urn:ngm:class:bifurcation-theory",
+        "label": "Bifurcation Theory"
+      },
+      {
+        "id": "urn:ngm:class:ergodic-theory",
+        "label": "Ergodic Theory"
+      },
+      {
         "id": "urn:ngm:class:floquet-theory",
         "label": "Floquet Theory"
       },
@@ -551,18 +627,26 @@
         "label": "Poincar\u00e9 Map"
       },
       {
-        "id": "urn:ngm:class:closed-world-assumption",
-        "label": "Closed World Assumption"
-      },
-      {
-        "id": "urn:ngm:class:open-world-assumption",
-        "label": "Open World Assumption"
+        "id": "urn:ngm:class:poincare-analysis",
+        "label": "Poincare Analysis"
       }
     ],
     "contrastsWith": [
       {
+        "id": "urn:ngm:class:algebraic-topology",
+        "label": "Algebraic Topology"
+      },
+      {
         "id": "urn:ngm:class:discrete-event-simulation",
         "label": "Discrete Event Simulation"
+      },
+      {
+        "id": "urn:ngm:class:equilibrium-analysis",
+        "label": "Equilibrium Analysis"
+      },
+      {
+        "id": "urn:ngm:class:static-optimisation",
+        "label": "Static Optimisation"
       },
       {
         "id": "urn:ngm:class:statistical-learning-theory",
@@ -579,28 +663,24 @@
       {
         "id": "urn:ngm:class:fuzzy-logic",
         "label": "Fuzzy Logic"
-      },
-      {
-        "id": "urn:ngm:class:property",
-        "label": "Property"
-      },
-      {
-        "id": "urn:ngm:class:relation",
-        "label": "Relation"
-      },
-      {
-        "id": "urn:ngm:class:application-layer",
-        "label": "Application Layer"
       }
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:conformal-prediction",
-        "label": "Conformal Prediction"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
-        "id": "urn:ngm:class:diffusion-models",
-        "label": "Diffusion Models"
+        "id": "urn:ngm:class:robotics",
+        "label": "Robotics"
+      },
+      {
+        "id": "urn:ngm:class:spatial-computing",
+        "label": "Spatial Computing"
+      },
+      {
+        "id": "urn:ngm:class:conformal-prediction",
+        "label": "Conformal Prediction"
       },
       {
         "id": "urn:ngm:class:financial-mathematics",
@@ -617,24 +697,32 @@
       {
         "id": "urn:ngm:class:quantitative-finance",
         "label": "Quantitative Finance"
-      },
-      {
-        "id": "urn:ngm:class:quantum-mechanics",
-        "label": "Quantum Mechanics"
-      },
-      {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
       }
     ],
     "uses": [
+      {
+        "id": "urn:ngm:class:feedback-loop",
+        "label": "Feedback Loop"
+      },
+      {
+        "id": "urn:ngm:class:jacobian-matrix",
+        "label": "Jacobian Matrix"
+      },
       {
         "id": "urn:ngm:class:koopman-operator",
         "label": "Koopman Operator"
       },
       {
+        "id": "urn:ngm:class:lyapunov-exponent",
+        "label": "Lyapunov Exponent"
+      },
+      {
         "id": "urn:ngm:class:lyapunov-function",
         "label": "Lyapunov Function"
+      },
+      {
+        "id": "urn:ngm:class:numerical-methods",
+        "label": "Numerical Methods"
       },
       {
         "id": "urn:ngm:class:poincar-map",
@@ -643,22 +731,6 @@
       {
         "id": "urn:ngm:class:state-space-model",
         "label": "State-Space Model"
-      },
-      {
-        "id": "urn:ngm:class:transfer-function",
-        "label": "Transfer Function"
-      },
-      {
-        "id": "urn:ngm:class:bayesian-inference",
-        "label": "Bayesian Inference"
-      },
-      {
-        "id": "urn:ngm:class:probabilistic-model",
-        "label": "Probabilistic Model"
-      },
-      {
-        "id": "urn:ngm:class:convergence",
-        "label": "Convergence Theorems"
       }
     ],
     "supports": [
@@ -683,19 +755,31 @@
         "label": "Epidemiological Modelling"
       },
       {
+        "id": "urn:ngm:class:fluid-dynamics",
+        "label": "Fluid Dynamics"
+      },
+      {
+        "id": "urn:ngm:class:neuroscience",
+        "label": "Neuroscience"
+      },
+      {
         "id": "urn:ngm:class:physics-simulation-engine",
         "label": "Physics Simulation Engine"
-      },
-      {
-        "id": "urn:ngm:class:power-systems",
-        "label": "Power Systems"
-      },
-      {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
       }
     ],
     "standardizedBy": [
+      {
+        "id": "urn:ngm:class:aleksandr-lyapunov",
+        "label": "Aleksandr Lyapunov"
+      },
+      {
+        "id": "urn:ngm:class:george-birkhoff",
+        "label": "George Birkhoff"
+      },
+      {
+        "id": "urn:ngm:class:henri-poincare",
+        "label": "Henri Poincare"
+      },
       {
         "id": "urn:ngm:class:ieee-control-systems-society",
         "label": "IEEE Control Systems Society"
@@ -705,16 +789,16 @@
         "label": "IFAC"
       },
       {
-        "id": "urn:ngm:class:society-for-industrial-and-applied-mathematics",
+        "id": "urn:ngm:class:siam",
         "label": "Society for Industrial and Applied Mathematics"
       },
       {
-        "id": "urn:ngm:class:iso-iec",
-        "label": "ISO/IEC"
+        "id": "urn:ngm:class:stephen-smale",
+        "label": "Stephen Smale"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:vladimir-arnold",
+        "label": "Vladimir Arnold"
       }
     ],
     "partOf": [
@@ -737,32 +821,32 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
       },
       {
+        "id": "urn:ngm:class:applied-mathematics",
+        "label": "Applied Mathematics"
+      },
+      {
+        "id": "urn:ngm:class:attractor",
+        "label": "Attractor"
+      },
+      {
+        "id": "urn:ngm:class:bifurcation",
+        "label": "Bifurcation"
+      },
+      {
+        "id": "urn:ngm:class:chaos-theory",
+        "label": "Chaos Theory"
+      },
+      {
+        "id": "urn:ngm:class:complex-systems",
+        "label": "Complex Systems"
+      },
+      {
         "id": "urn:ngm:class:computational-biology",
         "label": "Computational Biology"
-      },
-      {
-        "id": "urn:ngm:class:computational-complexity-theory",
-        "label": "Complexity Theory"
-      },
-      {
-        "id": "urn:ngm:class:fluid-dynamics",
-        "label": "Fluid Dynamics"
-      },
-      {
-        "id": "urn:ngm:class:game-theory",
-        "label": "Game Theory"
-      },
-      {
-        "id": "urn:ngm:class:numerical-methods",
-        "label": "Numerical Analysis"
       }
     ]
   },
@@ -1136,10 +1220,6 @@
       "label": "Deep Learning"
     },
     {
-      "slug": "diffusion-models",
-      "label": "Diffusion Models"
-    },
-    {
       "slug": "generative-ai",
       "label": "Generative AI"
     },
@@ -1154,16 +1234,20 @@
     {
       "slug": "stochastic-gradient-descent",
       "label": "Stochastic Gradient Descent"
+    },
+    {
+      "slug": "brownian-motion",
+      "label": "Brownian Motion"
+    },
+    {
+      "slug": "owl-thing",
+      "label": "owl:Thing"
     }
   ],
   "backlinks": [
     {
       "slug": "agent-based-modelling",
       "label": "Agent-Based Modelling"
-    },
-    {
-      "slug": "agent-based-models",
-      "label": "Agent-Based Models"
     },
     {
       "slug": "computational-modelling",
@@ -1174,13 +1258,273 @@
       "label": "Markov Chain"
     },
     {
+      "slug": "mathematical-model",
+      "label": "Mathematical Model"
+    },
+    {
       "slug": "random-variable",
       "label": "Random Variable"
+    },
+    {
+      "slug": "sequential-decision-making",
+      "label": "Sequential Decision Making"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "wikipedia-stochastic-process",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Stochastic_process"
+    },
+    {
+      "id": "mathworld-stochastic-process",
+      "rel": "reference",
+      "resource": "https://mathworld.wolfram.com/StochasticProcess.html"
+    },
+    {
+      "id": "rice-martingales-notes",
+      "rel": "reference",
+      "resource": "https://www.stat.rice.edu/~stat650/martingales.pdf"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Kolmogorov_extension_theorem"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://link.springer.com/book/10.1007/978-3-642-14394-6"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1002/andp.19053220806"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Martingale_(probability_theory)"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Markov_chain"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Random_walk"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Wiener_process"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Donsker%27s_theorem"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Poisson_point_process"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Hawkes_process"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/L%C3%A9vy_process"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://gaussianprocess.org/gpml/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://proceedings.mlr.press/v5/titsias09a.html"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://papers.nips.cc/paper_files/paper/2007/hash/013a006f03dbc5392effeb8f18fda755-Abstract.html"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1111/j.1467-9868.2011.00777.x"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Ornstein%E2%80%93Uhlenbeck_process"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Galton%E2%80%93Watson_process"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/It%C3%B4_calculus"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Feynman%E2%80%93Kac_formula"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Fokker%E2%80%93Planck_equation"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Euler%E2%80%93Maruyama_method"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1115/1.3662552"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Hamilton%E2%80%93Jacobi%E2%80%93Bellman_equation"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1063/1.1699114"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Metropolis%E2%80%93Hastings_algorithm"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1214/aoap/1034625254"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1412.7392"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://icml.cc/2011/papers/398_icmlpaper.pdf"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1111.4246"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1086/260062"
+    },
+    {
+      "id": "32",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/0304-405X(76)90022-2"
+    },
+    {
+      "id": "33",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1287/mnsc.48.8.1086.166"
+    },
+    {
+      "id": "34",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1093/rfs/6.2.327"
+    },
+    {
+      "id": "35",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1410.3394"
+    },
+    {
+      "id": "36",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2006.11239"
+    },
+    {
+      "id": "37",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2011.13456"
+    },
+    {
+      "id": "38",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/0304-4149(82)90051-5"
+    },
+    {
+      "id": "39",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2206.00364"
+    },
+    {
+      "id": "40",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2210.02747"
+    },
+    {
+      "id": "41",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2303.08797"
+    },
+    {
+      "id": "42",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2403.03206"
+    },
+    {
+      "id": "43",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2505.13447"
+    },
+    {
+      "id": "44",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2302.03660"
+    },
+    {
+      "id": "45",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2202.02435"
+    },
+    {
+      "id": "46",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2001.01328"
+    },
+    {
+      "id": "47",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1098/rspa.2015.0142"
+    },
+    {
+      "id": "48",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Entropy_rate"
+    }
+  ]
 }

@@ -54,8 +54,8 @@
         "label": "Head-Mounted Display"
       },
       {
-        "id": "urn:ngm:class:low-latency-networking",
-        "label": "Low-Latency Networking"
+        "id": "urn:ngm:class:low-latency-network",
+        "label": "Low-Latency Network"
       }
     ],
     "enables": [
@@ -80,8 +80,8 @@
     "implements": [],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:videoconferencing",
-        "label": "Videoconferencing"
+        "id": "urn:ngm:class:video-conferencing",
+        "label": "Video Conferencing"
       },
       {
         "id": "urn:ngm:class:text-based-communication",
@@ -122,8 +122,8 @@
     ],
     "supports": [
       {
-        "id": "urn:ngm:class:distributed-teamwork",
-        "label": "Distributed Teamwork"
+        "id": "urn:ngm:class:distributed-teams",
+        "label": "Distributed Teams"
       },
       {
         "id": "urn:ngm:class:virtual-education",
@@ -222,16 +222,16 @@
         "label": "Virtual Workspace"
       },
       {
-        "id": "urn:ngm:class:virtual-workspaces",
-        "label": "Virtual Workspaces"
-      },
-      {
         "id": "urn:ngm:class:asynchronous-communication",
         "label": "Asynchronous Communication"
       },
       {
         "id": "urn:ngm:class:communication-protocol",
         "label": "Communication Protocol"
+      },
+      {
+        "id": "urn:ngm:class:mqtt",
+        "label": "MQTT"
       }
     ],
     "requires": [
@@ -352,8 +352,8 @@
         "label": "Decentralised Autonomous Organisation"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:machine-learning-engineering",
@@ -382,7 +382,7 @@
         "label": "XR Meeting Space"
       },
       {
-        "id": "urn:ngm:class:conflict-free-replicated-data-type",
+        "id": "urn:ngm:class:crdt",
         "label": "Conflict-Free Replicated Data Type"
       },
       {
@@ -446,11 +446,19 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
+      {
+        "id": "urn:ngm:class:computer-supported-cooperative-work",
+        "label": "Computer-Supported Cooperative Work"
+      },
+      {
+        "id": "urn:ngm:class:social-presence-theory",
+        "label": "Social Presence Theory"
+      },
       {
         "id": "urn:ngm:class:collaboration-technology",
         "label": "Collaboration Technology"
@@ -472,16 +480,8 @@
         "label": "Virtual Collaboration"
       },
       {
-        "id": "urn:ngm:class:computer-supported-cooperative-work",
-        "label": "Computer-Supported Cooperative Work"
-      },
-      {
         "id": "urn:ngm:class:groupware",
         "label": "Groupware"
-      },
-      {
-        "id": "urn:ngm:class:social-software",
-        "label": "Social Software"
       }
     ]
   },

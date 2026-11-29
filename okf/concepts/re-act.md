@@ -4,7 +4,7 @@ type: Class
 title: ReAct
 resource: urn:ngm:class:re-act
 domain: artificial-intelligence
-description: ReAct (Reasoning and Acting) is a prompting paradigm for large language models that interleaves free-form reasoning traces (Thought steps) with structured external action calls in a single output sequence, enabling models to dynamically plan multi-step tasks, observe the results of tool invocations, and revise their reasoning accordingly. The framework produces an alternating Thought–Action–Observ
+description: "ReAct (Reasoning and Acting) is a prompting and agent-design pattern in which a [[Large Language Model]] alternates between written reasoning steps and calls to external tools or environments, reading each result before deciding what to do next. Introduced by Shunyu Yao and colleagues in 2022, it joins chain-of-thought reasoning to tool use in a single Thought, Action, Observation loop. That loop "
 maturity: established
 quality: 0
 is-a:
@@ -20,6 +20,8 @@ enables:
   - urn:ngm:class:tool-augmented-language-model
   - urn:ngm:class:human-in-the-loop
   - urn:ngm:class:interpretable-ai
+  - urn:ngm:class:autonomous-task-execution
+  - urn:ngm:class:tool-use
 dependsOn:
   - urn:ngm:class:external-knowledge-retrieval
   - urn:ngm:class:function-calling
@@ -38,15 +40,25 @@ uses:
   - urn:ngm:class:retrieval-augmented-generation
   - urn:ngm:class:in-context-learning
   - urn:ngm:class:scratchpad-reasoning
+  - urn:ngm:class:tool-use
+  - urn:ngm:class:large-language-model
+supports:
+  - urn:ngm:class:ai-agent
+partOf:
+  - urn:ngm:class:prompt-engineering
 relatedTo:
   - urn:ngm:class:reasoning
   - urn:ngm:class:planning-and-scheduling
   - urn:ngm:class:multi-agent-system
   - urn:ngm:class:reinforcement-learning
   - urn:ngm:class:prompting-technique
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:prompt-engineering
+  - urn:ngm:class:chain-of-thought
+  - urn:ngm:class:in-context-learning
+  - urn:ngm:class:few-shot-learning
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T22:00:00Z"}
 ---
 
 # ReAct
 
-ReAct (Reasoning and Acting) is a prompting paradigm for large language models that interleaves free-form reasoning traces (Thought steps) with structured external action calls in a single output sequence, enabling models to dynamically plan multi-step tasks, observe the results of tool invocations, and revise their reasoning accordingly. The framework produces an alternating Thought–Action–Observation loop that grounds model inference in real-world feedback, contrasting with pure chain-of-thought prompting (reasoning without action) and pure action-only agents (action without transparent reasoning). Originally demonstrated by Yao et al. (2022) on knowledge-intensive QA and interactive decision benchmarks, ReAct has become the foundational interaction primitive underpinning modern agentic AI systems, tool-augmented LLMs, and multi-agent orchestration frameworks.
+ReAct (Reasoning and Acting) is a prompting and agent-design pattern in which a [[Large Language Model]] alternates between written reasoning steps and calls to external tools or environments, reading each result before deciding what to do next. Introduced by Shunyu Yao and colleagues in 2022, it joins chain-of-thought reasoning to tool use in a single Thought, Action, Observation loop. That loop is now the default skeleton of most tool-calling AI agents.

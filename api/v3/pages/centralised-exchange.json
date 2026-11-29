@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A centralised exchange (CEX) is a custodial trading venue operated by a single company that matches buy and sell orders for cryptocurrencies and other assets through an internal order book. Users deposit funds into accounts the operator controls, and the exchange maintains the ledger of balances off-chain, settling trades internally rather than on a public blockchain. Centralised exchanges typically enforce identity verification and provide high liquidity and fast execution, at the cost of requiring trust in the operator.",
+  "definition": "A centralised exchange (CEX) is a digital-asset trading venue run by a single company that takes custody of customers' assets, keeps their balances on its own ledger and matches buy and sell orders in an internal order book. Only deposits and withdrawals touch the underlying blockchain. The model gives deep liquidity, fast execution and fiat access, but customers must trust the operator's solvency, security and conduct, and the operator is subject to licensing and financial-crime rules.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:financial-infrastructure",
@@ -54,10 +54,6 @@
         "label": "Order Book"
       },
       {
-        "id": "urn:ngm:class:know-your-customer",
-        "label": "Know Your Customer"
-      },
-      {
         "id": "urn:ngm:class:liquidity",
         "label": "Liquidity"
       }
@@ -76,10 +72,6 @@
       }
     ],
     "contrastsWith": [
-      {
-        "id": "urn:ngm:class:decentralised-exchange",
-        "label": "Decentralised Exchange"
-      },
       {
         "id": "urn:ngm:class:decentralised-exchange",
         "label": "Decentralised Exchange"
@@ -125,10 +117,6 @@
       {
         "id": "urn:ngm:class:coinbase",
         "label": "Coinbase"
-      },
-      {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
       },
       {
         "id": "urn:ngm:class:financial-services",
@@ -199,12 +187,12 @@
         "label": "Block"
       },
       {
-        "id": "urn:ngm:class:consensus-mechanism",
-        "label": "Consensus Mechanism"
+        "id": "urn:ngm:class:block-header",
+        "label": "Block Header"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger",
-        "label": "Distributed Ledger"
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
       }
     ],
     "requires": [
@@ -213,12 +201,16 @@
         "label": "Cryptographic Protocol"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       },
       {
         "id": "urn:ngm:class:network-security",
         "label": "Network Security"
+      },
+      {
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
       },
       {
         "id": "urn:ngm:class:cryptographic-hash-function",
@@ -229,16 +221,12 @@
         "label": "Distributed Consensus"
       },
       {
-        "id": "urn:ngm:class:peer-to-peer-network",
-        "label": "Peer-to-Peer Network"
+        "id": "urn:ngm:class:immutability",
+        "label": "Immutability"
       },
       {
-        "id": "urn:ngm:class:data-centre",
-        "label": "Data Center"
-      },
-      {
-        "id": "urn:ngm:class:hardware",
-        "label": "Hardware"
+        "id": "urn:ngm:class:network-node",
+        "label": "Network Node"
       }
     ],
     "enables": [
@@ -255,8 +243,16 @@
         "label": "Tokenisation"
       },
       {
+        "id": "urn:ngm:class:blockchain-provenance",
+        "label": "Blockchain Provenance"
+      },
+      {
         "id": "urn:ngm:class:cryptocurrency",
         "label": "Cryptocurrency"
+      },
+      {
+        "id": "urn:ngm:class:decentralised-autonomous-organisation",
+        "label": "Decentralised Autonomous Organisation"
       },
       {
         "id": "urn:ngm:class:decentralised-finance",
@@ -265,14 +261,6 @@
       {
         "id": "urn:ngm:class:digital-asset",
         "label": "Digital Asset"
-      },
-      {
-        "id": "urn:ngm:class:supply-chain-transparency",
-        "label": "Supply Chain Transparency"
-      },
-      {
-        "id": "urn:ngm:class:token-economics",
-        "label": "Token Economics"
       }
     ],
     "dependsOn": [
@@ -295,6 +283,14 @@
         "label": "Shadow Banking"
       },
       {
+        "id": "urn:ngm:class:centralised-database",
+        "label": "Centralised Database"
+      },
+      {
+        "id": "urn:ngm:class:traditional-financial-system",
+        "label": "Traditional Financial System"
+      },
+      {
         "id": "urn:ngm:class:application-layer",
         "label": "Application Layer"
       }
@@ -313,27 +309,51 @@
         "label": "Smart Contract"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:ai-energy-optimisation",
         "label": "AI Energy Optimisation"
       },
       {
+        "id": "urn:ngm:class:digital-identity",
+        "label": "Digital Identity"
+      },
+      {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:telecollaboration",
-        "label": "Telecollaboration"
-      },
-      {
-        "id": "urn:ngm:class:data",
-        "label": "Data"
+        "id": "urn:ngm:class:federated-learning",
+        "label": "Federated Learning"
       }
     ],
     "uses": [
+      {
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
+      },
+      {
+        "id": "urn:ngm:class:cryptographic-hash",
+        "label": "Cryptographic Hash"
+      },
+      {
+        "id": "urn:ngm:class:digital-signature",
+        "label": "Digital Signature"
+      },
+      {
+        "id": "urn:ngm:class:merkle-tree",
+        "label": "Merkle Tree"
+      },
+      {
+        "id": "urn:ngm:class:peer-to-peer-network",
+        "label": "Peer-to-Peer Network"
+      },
+      {
+        "id": "urn:ngm:class:public-key-cryptography",
+        "label": "Public Key Cryptography"
+      },
       {
         "id": "urn:ngm:class:cryptographic-commitment",
         "label": "Cryptographic Commitment"
@@ -383,19 +403,19 @@
         "label": "SWIFT Network"
       },
       {
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
+      },
+      {
         "id": "urn:ngm:class:iso-iec",
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
-      {
-        "id": "urn:ngm:class:economic-layer",
-        "label": "Economic Layer"
-      },
       {
         "id": "urn:ngm:class:financial-regulation",
         "label": "Financial Regulation"
@@ -405,24 +425,28 @@
         "label": "Systemic Risk"
       },
       {
-        "id": "urn:ngm:class:bc-protocol-and-consensus",
-        "label": "Protocol and Consensus"
+        "id": "urn:ngm:class:bitcoin",
+        "label": "Bitcoin"
       },
       {
-        "id": "urn:ngm:class:blockchain-governance",
-        "label": "Blockchain Governance"
+        "id": "urn:ngm:class:blockchain-interoperability",
+        "label": "Blockchain Interoperability"
       },
       {
-        "id": "urn:ngm:class:smart-contract",
-        "label": "Smart Contract"
+        "id": "urn:ngm:class:cryptocurrency",
+        "label": "Cryptocurrency"
       },
       {
-        "id": "urn:ngm:class:governance",
-        "label": "Governance"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       },
       {
-        "id": "urn:ngm:class:governance-framework",
-        "label": "Governance Framework"
+        "id": "urn:ngm:class:ethereum",
+        "label": "Ethereum"
+      },
+      {
+        "id": "urn:ngm:class:layer-2-scaling",
+        "label": "Layer 2 Scaling"
       }
     ]
   },
@@ -441,5 +465,57 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.justice.gov/archives/opa/pr/samuel-bankman-fried-sentenced-25-years-his-orchestration-multiple-fraudulent-schemes"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.justice.gov/usao-wdwa/pr/binance-and-ceo-plead-guilty-federal-charges-4b-resolution"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.cftc.gov/PressRoom/PressReleases/8825-23"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.reuters.com/sustainability/boards-policy-regulation/us-sec-voluntarily-dismisses-lawsuit-against-binance-2025-05-29/"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.sec.gov/newsroom/press-releases/2025-47"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2023/1114/oj"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.esma.europa.eu/sites/default/files/2026-04/ESMA75-113276571-1679_Statement_on_the_end_of_transitional_periods_under_MiCA.pdf"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://www.legislation.gov.uk/uksi/2026/102/made"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.fca.org.uk/firms/new-regime-cryptoasset-regulation/how-gateway-will-operate"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.fca.org.uk/firms/new-regime-cryptoasset-regulation"
+    }
+  ]
 }

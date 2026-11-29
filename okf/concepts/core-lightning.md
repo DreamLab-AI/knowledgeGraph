@@ -15,16 +15,13 @@ hasPart:
 requires:
   - urn:ngm:class:bitcoin
   - urn:ngm:class:payment-channel
-  - urn:ngm:class:hashed-timelock-contract
-  - urn:ngm:class:bolt-specifications
+  - urn:ngm:class:hash-time-locked-contract
   - urn:ngm:class:bolt-specifications
 enables:
   - urn:ngm:class:micropayment
   - urn:ngm:class:streaming-payment
   - urn:ngm:class:bitcoin-payment-routing
 implements:
-  - urn:ngm:class:lightning-network
-  - urn:ngm:class:bolt-specifications
   - urn:ngm:class:lightning-network
   - urn:ngm:class:bolt-specifications
 contrastsWith:
@@ -34,14 +31,12 @@ contrastsWith:
 bridgesTo:
   - urn:ngm:class:decentralised-finance
   - urn:ngm:class:machine-to-machine-payments
-  - urn:ngm:class:machine-to-machine-payments
 uses:
   - urn:ngm:class:onion-routing
   - urn:ngm:class:gossip-protocol
   - urn:ngm:class:schnorr-signature
   - urn:ngm:class:taproot
 standardizedBy:
-  - urn:ngm:class:bolt-specifications
   - urn:ngm:class:bolt-specifications
 relatedTo:
   - urn:ngm:class:blockstream

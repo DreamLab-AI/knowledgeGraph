@@ -20,7 +20,7 @@ dependsOn:
 implements:
   - urn:ngm:class:rfc-5280
 contrastsWith:
-  - urn:ngm:class:ocsp
+  - urn:ngm:class:online-certificate-status-protocol
 uses:
   - urn:ngm:class:digital-signature
 supports:
@@ -30,7 +30,6 @@ standardizedBy:
   - urn:ngm:class:ietf
 partOf:
   - urn:ngm:class:cryptographic-infrastructure
-  - urn:ngm:class:public-key-infrastructure
 relatedTo:
   - urn:ngm:class:certificate-transparency
   - urn:ngm:class:certificate-authority

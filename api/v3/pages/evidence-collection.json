@@ -76,8 +76,8 @@
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:audit-log",
-        "label": "Audit Log"
+        "id": "urn:ngm:class:audit-logging",
+        "label": "Audit Logging"
       },
       {
         "id": "urn:ngm:class:chain-of-custody",
@@ -219,12 +219,20 @@
     ],
     "requires": [
       {
+        "id": "urn:ngm:class:data-integrity",
+        "label": "Data Integrity"
+      },
+      {
         "id": "urn:ngm:class:evidence-integrity",
         "label": "Evidence Integrity"
       },
       {
         "id": "urn:ngm:class:forensic-readiness",
         "label": "Forensic Readiness"
+      },
+      {
+        "id": "urn:ngm:class:forensic-tools",
+        "label": "Forensic Tools"
       },
       {
         "id": "urn:ngm:class:identity-and-access-management",
@@ -241,14 +249,6 @@
       {
         "id": "urn:ngm:class:authorisation",
         "label": "Authorisation"
-      },
-      {
-        "id": "urn:ngm:class:threat-modelling",
-        "label": "Threat Modeling"
-      },
-      {
-        "id": "urn:ngm:class:computational-infrastructure",
-        "label": "Computational Infrastructure"
       }
     ],
     "enables": [
@@ -259,6 +259,14 @@
       {
         "id": "urn:ngm:class:e-discovery",
         "label": "E-Discovery"
+      },
+      {
+        "id": "urn:ngm:class:incident-investigation",
+        "label": "Incident Investigation"
+      },
+      {
+        "id": "urn:ngm:class:legal-documentation",
+        "label": "Legal Documentation"
       },
       {
         "id": "urn:ngm:class:ai-security",
@@ -275,14 +283,6 @@
       {
         "id": "urn:ngm:class:data-governance",
         "label": "Data Governance"
-      },
-      {
-        "id": "urn:ngm:class:regulatory-compliance",
-        "label": "Regulatory Compliance"
-      },
-      {
-        "id": "urn:ngm:class:trust",
-        "label": "Trust"
       }
     ],
     "dependsOn": [
@@ -325,6 +325,10 @@
     ],
     "bridgesTo": [
       {
+        "id": "urn:ngm:class:cybersecurity",
+        "label": "Cybersecurity"
+      },
+      {
         "id": "urn:ngm:class:data-analytics",
         "label": "Data Analytics"
       },
@@ -337,8 +341,8 @@
         "label": "AI Governance and Ethics"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:gnss-spoofing",
@@ -351,20 +355,12 @@
       {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
-      },
-      {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
       }
     ],
     "uses": [
       {
         "id": "urn:ngm:class:digital-evidence-chain-of-custody",
         "label": "Digital Evidence Chain of Custody"
-      },
-      {
-        "id": "urn:ngm:class:digital-forensics-framework",
-        "label": "Digital Forensics Framework"
       },
       {
         "id": "urn:ngm:class:disk-imaging",
@@ -387,8 +383,12 @@
         "label": "Firewall"
       },
       {
-        "id": "urn:ngm:class:intrusion-detection-system",
-        "label": "Intrusion Detection System"
+        "id": "urn:ngm:class:intrusion-detection",
+        "label": "Intrusion Detection"
+      },
+      {
+        "id": "urn:ngm:class:differential-privacy",
+        "label": "Differential Privacy"
       }
     ],
     "supports": [
@@ -439,16 +439,12 @@
         "label": "NIST Cybersecurity Framework"
       },
       {
-        "id": "urn:ngm:class:iso-iec-27001",
-        "label": "ISO/IEC 27001"
-      },
-      {
         "id": "urn:ngm:class:iso-iec",
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -475,12 +471,16 @@
         "label": "Penetration Testing"
       },
       {
+        "id": "urn:ngm:class:sc-governance-and-safety",
+        "label": "Governance and Safety"
+      },
+      {
         "id": "urn:ngm:class:threat-detection",
         "label": "Threat Detection"
       },
       {
-        "id": "urn:ngm:class:threat-model",
-        "label": "Threat Model"
+        "id": "urn:ngm:class:threat-modelling",
+        "label": "Threat Modelling"
       },
       {
         "id": "urn:ngm:class:access-control",
@@ -489,22 +489,22 @@
       {
         "id": "urn:ngm:class:ground-station",
         "label": "Ground Station"
-      },
-      {
-        "id": "urn:ngm:class:privacy",
-        "label": "Privacy"
       }
     ]
   },
   "wikilinks": [],
   "backlinks": [
     {
+      "slug": "attribution",
+      "label": "Attribution"
+    },
+    {
       "slug": "cross-platform-compliance-hub",
       "label": "Cross-Platform Compliance Hub"
     },
     {
-      "slug": "digital-forensics-framework",
-      "label": "Digital Forensics Framework"
+      "slug": "digital-forensics",
+      "label": "Digital Forensics"
     },
     {
       "slug": "metaverse-liability-model",

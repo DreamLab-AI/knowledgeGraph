@@ -70,17 +70,9 @@
       {
         "id": "urn:ngm:class:standards-body",
         "label": "Standards Body"
-      },
-      {
-        "id": "urn:ngm:class:standards-organization",
-        "label": "Standards Organization"
       }
     ],
     "relatedTo": [
-      {
-        "id": "urn:ngm:class:product-distributor",
-        "label": "Product Distributor"
-      },
       {
         "id": "urn:ngm:class:logistics",
         "label": "Logistics"

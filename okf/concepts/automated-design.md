@@ -3,8 +3,8 @@ okf_version: "0.2"
 type: Class
 title: Automated Design
 resource: urn:ngm:class:automated-design
-domain: ai
-description: Automated Design is the application of computational algorithms, machine learning, and optimisation techniques — spanning combinatorial search, gradient-based topology optimisation, evolutionary algorithms, reinforcement learning, and deep generative modelling — to generate, evaluate, and iteratively refine design artefacts with minimal or no step-by-step human direction. The field encompasses ele
+domain: artificial-intelligence
+description: Automated design is the use of search, optimisation and machine learning to generate, evaluate and refine design artefacts with little step-by-step human direction. A design is represented as a searchable space, scored by simulation or learned models against physical, functional or economic criteria, and improved iteratively. It spans chip layout, structural topology optimisation, neural network a
 maturity: established
 quality: 0.88
 is-a:
@@ -60,14 +60,13 @@ relatedTo:
   - urn:ngm:class:constraint-based-design
   - urn:ngm:class:additive-manufacturing
   - urn:ngm:class:intellectual-property
-  - urn:ngm:class:generative-design
   - urn:ngm:class:ai-safety
   - urn:ngm:class:agentic-ai
   - urn:ngm:class:foundation-model
   - urn:ngm:class:hardware-description-language
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:00:54Z"}
 ---
 
 # Automated Design
 
-Automated Design is the application of computational algorithms, machine learning, and optimisation techniques — spanning combinatorial search, gradient-based topology optimisation, evolutionary algorithms, reinforcement learning, and deep generative modelling — to generate, evaluate, and iteratively refine design artefacts with minimal or no step-by-step human direction. The field encompasses electronic design automation (EDA) for integrated circuits and printed circuit boards, neural architecture search (NAS) for machine-learning model topologies, topology optimisation for structural engineering, generative architectural layout synthesis, and LLM-assisted hardware description language generation. The unifying abstraction is the design space traversal guided by evaluation functions encoding physical, functional, economic, or aesthetic criteria: the algorithm explores candidate designs, evaluates each against the specified criteria, and updates its search strategy to navigate toward regions of the space satisfying design objectives. Commercial impact has been transformative across semiconductor, aerospace, automotive, and construction sectors, where design cycles have been compressed from months to days whilst exploring solution spaces too large for human enumeration.
+Automated design is the use of search, optimisation and machine learning to generate, evaluate and refine design artefacts with little step-by-step human direction. A design is represented as a searchable space, scored by simulation or learned models against physical, functional or economic criteria, and improved iteratively. It spans chip layout, structural topology optimisation, neural network architecture search, building layout and molecular design, and increasingly uses language-model agents to drive established engineering tools.

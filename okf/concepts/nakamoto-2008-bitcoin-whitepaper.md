@@ -10,7 +10,6 @@ quality: 0.72
 is-a:
   - urn:ngm:class:blockchain
   - urn:ngm:class:bitcoin
-  - urn:ngm:class:owl-thing
 hasPart:
   - urn:ngm:class:proof-of-work
   - urn:ngm:class:utxo
@@ -26,7 +25,6 @@ enables:
   - urn:ngm:class:cryptocurrency
   - urn:ngm:class:trustless-transaction
   - urn:ngm:class:proof-of-work
-  - urn:ngm:class:blockchain-domain
 implements:
   - urn:ngm:class:nakamoto-consensus
   - urn:ngm:class:longest-chain-rule
@@ -34,7 +32,7 @@ contrastsWith:
   - urn:ngm:class:centralised-payment-system
   - urn:ngm:class:trusted-third-party
 bridgesTo:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:cryptography
   - urn:ngm:class:game-theory
   - urn:ngm:class:utxo

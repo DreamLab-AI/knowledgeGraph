@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Privacy by Design is a proactive privacy framework and GDPR requirement (Article 25) mandating that data protection be embedded into system architecture, business practices, and technologies from inception rather than bolted on as afterthought, implementing privacy as the default setting. The framework comprises seven foundational principles articulated by Ann Cavoukian \u2014 including proactive prevention, privacy as default, full functionality (positive-sum), end-to-end lifecycle security, visibility and transparency, and respect for user privacy \u2014 requiring engineers and product teams to treat privacy as a core design constraint from the earliest specification stage.",
+  "definition": "Privacy by Design is an engineering and governance approach in which privacy protection is built into the architecture, business practices and default settings of a system from the earliest design stage, rather than added after deployment. Formulated by Ann Cavoukian as seven foundational principles, its core idea is enacted in law as data protection by design and by default under Article 25 of the GDPR, and set out as requirements in the international standard ISO 31700-1:2023.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:data-governance",
@@ -97,6 +97,18 @@
       {
         "id": "urn:ngm:class:federated-learning",
         "label": "Federated Learning"
+      },
+      {
+        "id": "urn:ngm:class:threat-modelling",
+        "label": "Threat Modelling"
+      },
+      {
+        "id": "urn:ngm:class:privacy-enhancing-technologies",
+        "label": "Privacy Enhancing Technologies"
+      },
+      {
+        "id": "urn:ngm:class:data-protection-impact-assessment",
+        "label": "Data Protection Impact Assessment"
       }
     ],
     "supports": [
@@ -132,6 +144,18 @@
       {
         "id": "urn:ngm:class:privacy-impact-assessment",
         "label": "Privacy Impact Assessment"
+      },
+      {
+        "id": "urn:ngm:class:privacy-engineering",
+        "label": "Privacy Engineering"
+      },
+      {
+        "id": "urn:ngm:class:security-by-design",
+        "label": "Security By Design"
+      },
+      {
+        "id": "urn:ngm:class:privacy-controls",
+        "label": "Privacy Controls"
       }
     ]
   },
@@ -170,8 +194,16 @@
   "inheritedRelations": {
     "hasPart": [
       {
+        "id": "urn:ngm:class:access-control",
+        "label": "Access Control"
+      },
+      {
         "id": "urn:ngm:class:data-catalogue",
         "label": "Data Catalogue"
+      },
+      {
+        "id": "urn:ngm:class:data-classification",
+        "label": "Data Classification"
       },
       {
         "id": "urn:ngm:class:data-lineage",
@@ -192,14 +224,6 @@
       {
         "id": "urn:ngm:class:data-governance",
         "label": "Data Governance"
-      },
-      {
-        "id": "urn:ngm:class:data-integration",
-        "label": "Data Integration"
-      },
-      {
-        "id": "urn:ngm:class:data-lake",
-        "label": "Data Lake"
       }
     ],
     "requires": [
@@ -208,12 +232,24 @@
         "label": "Access Control"
       },
       {
+        "id": "urn:ngm:class:data-catalogue",
+        "label": "Data Catalogue"
+      },
+      {
         "id": "urn:ngm:class:data-classification",
         "label": "Data Classification"
       },
       {
+        "id": "urn:ngm:class:data-lineage",
+        "label": "Data Lineage"
+      },
+      {
         "id": "urn:ngm:class:data-ownership",
         "label": "Data Ownership"
+      },
+      {
+        "id": "urn:ngm:class:metadata-registry",
+        "label": "Metadata Registry"
       },
       {
         "id": "urn:ngm:class:data-security",
@@ -222,21 +258,13 @@
       {
         "id": "urn:ngm:class:data-storage",
         "label": "Data Storage"
-      },
-      {
-        "id": "urn:ngm:class:data-centre",
-        "label": "Data Center"
-      },
-      {
-        "id": "urn:ngm:class:hardware",
-        "label": "Hardware"
-      },
-      {
-        "id": "urn:ngm:class:operating-system",
-        "label": "Operating System"
       }
     ],
     "enables": [
+      {
+        "id": "urn:ngm:class:compliance-monitoring",
+        "label": "Compliance Monitoring"
+      },
       {
         "id": "urn:ngm:class:data-analytics",
         "label": "Analytics"
@@ -250,24 +278,20 @@
         "label": "Machine Learning"
       },
       {
+        "id": "urn:ngm:class:privacy-and-data-governance",
+        "label": "Privacy and Data Governance"
+      },
+      {
         "id": "urn:ngm:class:regulatory-compliance",
         "label": "Regulatory Compliance"
       },
       {
+        "id": "urn:ngm:class:regulatory-reporting",
+        "label": "Regulatory Reporting"
+      },
+      {
         "id": "urn:ngm:class:federated-learning",
         "label": "Federated Learning"
-      },
-      {
-        "id": "urn:ngm:class:artificial-intelligence",
-        "label": "Artificial Intelligence"
-      },
-      {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
-      },
-      {
-        "id": "urn:ngm:class:distributed-collaboration",
-        "label": "Distributed Collaboration"
       }
     ],
     "dependsOn": [
@@ -300,12 +324,20 @@
         "label": "AI Governance and Ethics"
       },
       {
+        "id": "urn:ngm:class:artificial-intelligence",
+        "label": "Artificial Intelligence"
+      },
+      {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
       },
       {
         "id": "urn:ngm:class:federated-learning",
         "label": "Federated Learning"
+      },
+      {
+        "id": "urn:ngm:class:security",
+        "label": "Security"
       },
       {
         "id": "urn:ngm:class:data-archiving",
@@ -318,17 +350,35 @@
       {
         "id": "urn:ngm:class:earth-observation-data-cube",
         "label": "Earth Observation Data Cube"
+      }
+    ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:data-mesh",
+        "label": "Data Mesh"
       },
       {
-        "id": "urn:ngm:class:metaverse-technology",
-        "label": "Metaverse Technology"
+        "id": "urn:ngm:class:data-pipeline",
+        "label": "Data Pipeline"
       },
       {
-        "id": "urn:ngm:class:data",
-        "label": "Data"
+        "id": "urn:ngm:class:metadata-management",
+        "label": "Metadata Management"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
+      {
+        "id": "urn:ngm:class:data-sovereignty",
+        "label": "Data Sovereignty"
+      },
+      {
+        "id": "urn:ngm:class:trustworthy-ai",
+        "label": "Trustworthy AI"
+      },
       {
         "id": "urn:ngm:class:ai-infrastructure",
         "label": "AI Infrastructure"
@@ -368,18 +418,30 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
+      {
+        "id": "urn:ngm:class:ai-governance-framework",
+        "label": "AI Governance Framework"
+      },
       {
         "id": "urn:ngm:class:data-archiving",
         "label": "Data Archiving"
       },
       {
+        "id": "urn:ngm:class:data-ethics",
+        "label": "Data Ethics"
+      },
+      {
         "id": "urn:ngm:class:data-privacy",
         "label": "Data Privacy"
+      },
+      {
+        "id": "urn:ngm:class:data-protection",
+        "label": "Data Protection"
       },
       {
         "id": "urn:ngm:class:data-security",
@@ -392,18 +454,6 @@
       {
         "id": "urn:ngm:class:information-governance",
         "label": "Information Governance"
-      },
-      {
-        "id": "urn:ngm:class:master-data-management",
-        "label": "Master Data Management"
-      },
-      {
-        "id": "urn:ngm:class:data-architecture",
-        "label": "Data Architecture"
-      },
-      {
-        "id": "urn:ngm:class:data-product-version",
-        "label": "Data Product Version"
       }
     ]
   },
@@ -467,5 +517,32 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "wikipedia-pbd",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Privacy_by_design"
+    },
+    {
+      "id": "cavoukian-7-principles",
+      "rel": "reference",
+      "resource": "https://www.sfu.ca/~palys/Cavoukian-2011-PrivacyByDesign-7FoundationalPrinciples.pdf"
+    },
+    {
+      "id": "edpb-guidelines-4-2019",
+      "rel": "standard",
+      "resource": "https://www.edpb.europa.eu/system/files/documents/files/file1/edpb_guidelines_201904_dataprotection_by_design_and_by_default_v2.0_en.pdf"
+    },
+    {
+      "id": "iso-31700-1",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/84977.html"
+    },
+    {
+      "id": "iso-sc44-catalogue",
+      "rel": "reference",
+      "resource": "https://committee.iso.org/committee/10778243/x/catalogue/"
+    }
+  ]
 }

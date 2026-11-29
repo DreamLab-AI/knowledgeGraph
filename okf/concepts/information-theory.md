@@ -9,7 +9,6 @@ maturity: established
 quality: 0.72
 is-a:
   - urn:ngm:class:applied-mathematics
-  - urn:ngm:class:owl-thing
 hasPart:
   - urn:ngm:class:entropy
   - urn:ngm:class:channel-capacity
@@ -23,7 +22,6 @@ enables:
   - urn:ngm:class:data-compression
   - urn:ngm:class:error-correction
   - urn:ngm:class:cryptography
-  - urn:ngm:class:error-correction
 bridgesTo:
   - urn:ngm:class:thermodynamics
   - urn:ngm:class:quantum-information

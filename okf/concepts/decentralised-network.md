@@ -8,7 +8,7 @@ description: A Decentralised Network is a network architecture in which control,
 maturity: established
 quality: 0.62
 is-a:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
 requires:
   - urn:ngm:class:consensus-mechanism
   - urn:ngm:class:network-protocol
@@ -30,7 +30,7 @@ supports:
   - urn:ngm:class:resilience
   - urn:ngm:class:distributed-ledger
 partOf:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
 relatedTo:
   - urn:ngm:class:distributed-hash-table
   - urn:ngm:class:federation

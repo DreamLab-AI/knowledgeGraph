@@ -103,10 +103,6 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:decision-tree",
-        "label": "Decision Tree"
-      },
-      {
         "id": "urn:ngm:class:feature-importance",
         "label": "Feature Importance"
       },
@@ -397,8 +393,8 @@
         "label": "Association Rule Learning"
       },
       {
-        "id": "urn:ngm:class:data-governance",
-        "label": "Data Governance"
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
       }
     ],
     "uses": [
@@ -437,10 +433,6 @@
     ],
     "supports": [
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
-      },
-      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
       },
@@ -461,6 +453,10 @@
         "label": "Explainable AI"
       },
       {
+        "id": "urn:ngm:class:fairness",
+        "label": "Fairness"
+      },
+      {
         "id": "urn:ngm:class:interpretability",
         "label": "Interpretability"
       },
@@ -475,8 +471,8 @@
         "label": "IEEE P2976 (XAI)"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -511,10 +507,6 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
-      },
-      {
         "id": "urn:ngm:class:algorithmic-accountability",
         "label": "Algorithmic Accountability"
       },
@@ -541,6 +533,10 @@
       {
         "id": "urn:ngm:class:data-science",
         "label": "Data Science"
+      },
+      {
+        "id": "urn:ngm:class:ensemble-methods",
+        "label": "Ensemble Methods"
       }
     ]
   },
@@ -569,6 +565,18 @@
     {
       "slug": "ensemble-methods",
       "label": "Ensemble Methods"
+    },
+    {
+      "slug": "k-nearest-neighbours",
+      "label": "K-Nearest Neighbours"
+    },
+    {
+      "slug": "logistic-regression",
+      "label": "Logistic Regression"
+    },
+    {
+      "slug": "multi-label-classification",
+      "label": "Multi-Label Classification"
     }
   ],
   "reviewBinding": {

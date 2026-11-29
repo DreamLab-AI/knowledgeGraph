@@ -14,7 +14,6 @@ hasPart:
   - urn:ngm:class:quality-assurance
   - urn:ngm:class:standards-validation
   - urn:ngm:class:requirement-verification
-  - urn:ngm:class:quality-assurance
   - urn:ngm:class:test-execution
   - urn:ngm:class:results-analysis
 requires:

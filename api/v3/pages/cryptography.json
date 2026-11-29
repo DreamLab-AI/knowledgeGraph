@@ -298,12 +298,12 @@
         "label": "Digital Identity"
       },
       {
-        "id": "urn:ngm:class:privacy-preserving-computation",
-        "label": "Privacy-Preserving Computation"
+        "id": "urn:ngm:class:multi-party-computation",
+        "label": "Multi-Party Computation"
       },
       {
-        "id": "urn:ngm:class:secure-multi-party-computation",
-        "label": "Secure Multi-Party Computation"
+        "id": "urn:ngm:class:privacy-preserving-computation",
+        "label": "Privacy-Preserving Computation"
       },
       {
         "id": "urn:ngm:class:zero-knowledge-proof",
@@ -420,6 +420,10 @@
       {
         "id": "urn:ngm:class:digital-certificate",
         "label": "Digital Certificate"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -478,8 +482,8 @@
         "label": "OECD Principles on AI"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -492,8 +496,8 @@
         "label": "Network Security"
       },
       {
-        "id": "urn:ngm:class:threat-model",
-        "label": "Threat Model"
+        "id": "urn:ngm:class:threat-modelling",
+        "label": "Threat Modelling"
       },
       {
         "id": "urn:ngm:class:supply-chain-security",
@@ -547,10 +551,6 @@
       "label": "blockchain"
     },
     {
-      "slug": "blockchain",
-      "label": "Blockchain"
-    },
-    {
       "slug": "collaboration",
       "label": "Collaboration"
     },
@@ -565,10 +565,6 @@
     {
       "slug": "cryptographic-protocol",
       "label": "Cryptographic-Protocol"
-    },
-    {
-      "slug": "cryptography",
-      "label": "Cryptography"
     },
     {
       "slug": "digital-asset",
@@ -609,10 +605,6 @@
       "label": "AI Surveillance Deployment Case Study"
     },
     {
-      "slug": "access-control-system",
-      "label": "Access Control System"
-    },
-    {
       "slug": "access-control",
       "label": "Access Control"
     },
@@ -651,10 +643,6 @@
     {
       "slug": "bitcoin-mining",
       "label": "Bitcoin Mining"
-    },
-    {
-      "slug": "bitcoin-technical-overview",
-      "label": "Bitcoin Technical Overview"
     },
     {
       "slug": "bitcoin-technical-overview",
@@ -705,10 +693,6 @@
       "label": "Cryptocurrency"
     },
     {
-      "slug": "cryptocurrency",
-      "label": "Cryptocurrency"
-    },
-    {
       "slug": "cryptographic-key-management",
       "label": "Cryptographic Key Management"
     },
@@ -717,20 +701,12 @@
       "label": "Cryptographic Key"
     },
     {
-      "slug": "cryptographic-keys",
-      "label": "Cryptographic Keys"
-    },
-    {
       "slug": "cryptographic-primitive",
       "label": "Cryptographic Primitive"
     },
     {
       "slug": "cryptographic-protocol",
       "label": "Cryptographic Protocol"
-    },
-    {
-      "slug": "cryptographic-protocols",
-      "label": "Cryptographic Protocols"
     },
     {
       "slug": "cyber-security-and-cryptography",
@@ -769,10 +745,6 @@
       "label": "Digital Signature"
     },
     {
-      "slug": "digital-signatures",
-      "label": "Digital Signatures"
-    },
-    {
       "slug": "digital-society-surveillance",
       "label": "Digital Society Surveillance"
     },
@@ -781,12 +753,8 @@
       "label": "Distributed Identity"
     },
     {
-      "slug": "distributed-identity",
-      "label": "Distributed Identity"
-    },
-    {
-      "slug": "distributed-ledger-technology-dlt",
-      "label": "Distributed Ledger Technology (DLT)"
+      "slug": "distributed-ledger",
+      "label": "Distributed Ledger"
     },
     {
       "slug": "encryption-service",
@@ -807,14 +775,6 @@
     {
       "slug": "hash-function",
       "label": "Hash Function"
-    },
-    {
-      "slug": "hash-function",
-      "label": "Hash Function"
-    },
-    {
-      "slug": "hash-functions",
-      "label": "Hash Functions"
     },
     {
       "slug": "hyperledger-indy",
@@ -853,8 +813,16 @@
       "label": "Liquidity Provision"
     },
     {
-      "slug": "micropayments",
-      "label": "Micropayments"
+      "slug": "mainframe-computing",
+      "label": "Mainframe Computing"
+    },
+    {
+      "slug": "mathematics",
+      "label": "Mathematics"
+    },
+    {
+      "slug": "micropayment",
+      "label": "Micropayment"
     },
     {
       "slug": "mina-protocol",
@@ -873,8 +841,8 @@
       "label": "Multi Sig Governance"
     },
     {
-      "slug": "multisig",
-      "label": "Multisig"
+      "slug": "multisignature",
+      "label": "Multisignature"
     },
     {
       "slug": "non-repudiation",
@@ -939,10 +907,6 @@
     {
       "slug": "stark",
       "label": "STARK"
-    },
-    {
-      "slug": "self-sovereign-identity",
-      "label": "Self Sovereign Identity"
     },
     {
       "slug": "self-sovereign-identity",

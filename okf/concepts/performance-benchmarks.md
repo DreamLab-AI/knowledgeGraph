@@ -12,15 +12,12 @@ is-a:
 hasPart:
   - urn:ngm:class:latency
   - urn:ngm:class:resource-efficiency
-  - urn:ngm:class:latency
   - urn:ngm:class:throughput-measurement
-  - urn:ngm:class:resource-efficiency
   - urn:ngm:class:workload-profiling
 requires:
-  - urn:ngm:class:testing
+  - urn:ngm:class:software-testing
   - urn:ngm:class:observability
   - urn:ngm:class:profiling
-  - urn:ngm:class:testing
 enables:
   - urn:ngm:class:performance-optimization
   - urn:ngm:class:capacity-planning
@@ -31,16 +28,14 @@ dependsOn:
 implements:
   - urn:ngm:class:benchmarks
   - urn:ngm:class:mlperf
-  - urn:ngm:class:benchmarks
 contrastsWith:
   - urn:ngm:class:stress-testing
   - urn:ngm:class:unit-testing
 bridgesTo:
   - urn:ngm:class:model-evaluation
   - urn:ngm:class:hardware-acceleration
-  - urn:ngm:class:model-evaluation
 uses:
-  - urn:ngm:class:time-series-data
+  - urn:ngm:class:time-series
   - urn:ngm:class:reproducible-research
   - urn:ngm:class:reproducible-experiments
 standardizedBy:
@@ -53,7 +48,6 @@ partOf:
 relatedTo:
   - urn:ngm:class:service-level-objective
   - urn:ngm:class:continuous-integration
-  - urn:ngm:class:service-level-objective
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Cognitive AI is the family of artificial-intelligence systems built around cognitively-plausible architectures that explicitly model the components and information-flow of human cognition \u2014 working memory, declarative and procedural long-term memory, perception-action loops, attention, production...",
+  "definition": "Cognitive AI is artificial intelligence modelled on human mental processes such as reasoning, memory and learning from experience, most precisely realised as cognitive architectures (for example Soar and ACT-R) that fix a set of memories, a knowledge representation, a decision cycle and learning mechanisms, then add task knowledge on top. The term has no single standard definition: it is also used as a commercial label and for research on reasoning, common sense and causal models that deep learning alone is argued to lack.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-research-area",
@@ -130,10 +130,6 @@
       {
         "id": "urn:ngm:class:intelligent-tutoring-system",
         "label": "Intelligent Tutoring System"
-      },
-      {
-        "id": "urn:ngm:class:decision-support",
-        "label": "Decision Support System"
       }
     ],
     "dependsOn": [
@@ -237,12 +233,8 @@
         "label": "Spreading Activation"
       },
       {
-        "id": "urn:ngm:class:vector-embedding",
-        "label": "Vector Embedding"
-      },
-      {
-        "id": "urn:ngm:class:large-language-model",
-        "label": "Large Language Model"
+        "id": "urn:ngm:class:embedding",
+        "label": "Embedding"
       }
     ],
     "supports": [
@@ -287,10 +279,6 @@
       {
         "id": "urn:ngm:class:cognitive-science-society",
         "label": "Cognitive Science Society"
-      },
-      {
-        "id": "urn:ngm:class:soar",
-        "label": "Soar Workshop"
       }
     ],
     "partOf": [],
@@ -356,11 +344,6 @@
       "id": "urn:ngm:class:ai-technique",
       "label": "AI Technique",
       "slug": "ai-technique"
-    },
-    {
-      "id": "urn:ngm:class:complex-systems-science",
-      "label": "Complex Systems Science",
-      "slug": "complex-systems-science"
     },
     {
       "id": "urn:ngm:class:complexity-science",
@@ -503,11 +486,6 @@
       "slug": "pre-trained-model"
     },
     {
-      "id": "urn:ngm:class:machine-learning-discipline-models",
-      "label": "Machine Learning Models",
-      "slug": "machine-learning-discipline-models"
-    },
-    {
       "id": "urn:ngm:class:model",
       "label": "Model",
       "slug": "model"
@@ -642,12 +620,12 @@
         "label": "Psychology"
       },
       {
-        "id": "urn:ngm:class:knowledge-representation",
-        "label": "Knowledge Representation"
+        "id": "urn:ngm:class:constitutional-ai",
+        "label": "Constitutional AI"
       },
       {
-        "id": "urn:ngm:class:sensor",
-        "label": "Sensor"
+        "id": "urn:ngm:class:function-calling-api",
+        "label": "Function Calling API"
       }
     ],
     "implements": [
@@ -702,20 +680,20 @@
         "label": "Connectionism"
       },
       {
-        "id": "urn:ngm:class:discrete-event-simulation",
-        "label": "Discrete Event Simulation"
+        "id": "urn:ngm:class:chatbot",
+        "label": "Chatbot"
       },
       {
-        "id": "urn:ngm:class:equation-based-modelling",
-        "label": "Equation-Based Modelling"
+        "id": "urn:ngm:class:digital-assistant-siri-alexa",
+        "label": "Digital Assistant (Siri/Alexa)"
       },
       {
-        "id": "urn:ngm:class:system-dynamics",
-        "label": "System Dynamics"
+        "id": "urn:ngm:class:robotic-process-automation",
+        "label": "Robotic Process Automation"
       },
       {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
+        "id": "urn:ngm:class:static-inference-pipeline",
+        "label": "Static Inference Pipeline"
       }
     ],
     "bridgesTo": [
@@ -740,7 +718,7 @@
         "label": "Brain-Computer Interface"
       },
       {
-        "id": "urn:ngm:class:multi-agent-systems",
+        "id": "urn:ngm:class:multi-agent-system",
         "label": "Multi-Agent Systems"
       },
       {
@@ -830,28 +808,28 @@
         "label": "IEEE P7001"
       },
       {
+        "id": "urn:ngm:class:agent2-agent-protocol",
+        "label": "Agent2Agent Protocol"
+      },
+      {
+        "id": "urn:ngm:class:fipa-acl-2002",
+        "label": "FIPA-ACL (2002)"
+      },
+      {
+        "id": "urn:ngm:class:model-context-protocol",
+        "label": "Model Context Protocol"
+      },
+      {
+        "id": "urn:ngm:class:owasp-llm-top-10-2025",
+        "label": "OWASP LLM Top 10 2025"
+      },
+      {
         "id": "urn:ngm:class:siam",
         "label": "SIAM"
       },
       {
         "id": "urn:ngm:class:aime-benchmark",
         "label": "AIME Benchmark"
-      },
-      {
-        "id": "urn:ngm:class:arc-agi",
-        "label": "ARC-AGI"
-      },
-      {
-        "id": "urn:ngm:class:benchmarks",
-        "label": "Benchmarks"
-      },
-      {
-        "id": "urn:ngm:class:formal-verification",
-        "label": "Formal Verification"
-      },
-      {
-        "id": "urn:ngm:class:gpqa-benchmark",
-        "label": "GPQA Benchmark"
       }
     ],
     "partOf": [
@@ -864,16 +842,20 @@
         "label": "Artificial Intelligence"
       },
       {
-        "id": "urn:ngm:class:complex-systems-science",
-        "label": "Complex Systems Science"
-      },
-      {
         "id": "urn:ngm:class:complexity-science",
         "label": "Complexity Science"
       },
       {
+        "id": "urn:ngm:class:computational-intelligence",
+        "label": "Computational Intelligence"
+      },
+      {
         "id": "urn:ngm:class:computational-social-science",
         "label": "Computational Social Science"
+      },
+      {
+        "id": "urn:ngm:class:simulation",
+        "label": "Simulation"
       },
       {
         "id": "urn:ngm:class:machine-learning",
@@ -882,10 +864,6 @@
       {
         "id": "urn:ngm:class:machine-learning-discipline-pipeline",
         "label": "Machine Learning Pipeline"
-      },
-      {
-        "id": "urn:ngm:class:deep-learning",
-        "label": "Deep Learning"
       }
     ],
     "relatedTo": [
@@ -999,10 +977,6 @@
     {
       "slug": "cognitive-science",
       "label": "Cognitive Science"
-    },
-    {
-      "slug": "cognitive-science",
-      "label": "CognitiveScienceDomain"
     },
     {
       "slug": "cognitive-science-society",
@@ -1261,8 +1235,8 @@
       "label": "UK MOD Defence AI Strategy 2022"
     },
     {
-      "slug": "vector-embedding",
-      "label": "Vector Embedding"
+      "slug": "embedding",
+      "label": "Embedding"
     },
     {
       "slug": "wang-2013-non-axiomatic-logic",
@@ -1375,12 +1349,8 @@
       "label": "Knowledge Graphing"
     },
     {
-      "slug": "knowledge-graphing",
-      "label": "Knowledge Graphing"
-    },
-    {
       "slug": "lo-ra-do-ra-etc",
-      "label": "LoRA DoRA etc"
+      "label": "Low-Rank Adaptation Variants"
     },
     {
       "slug": "model-training",
@@ -1415,5 +1385,172 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "glossary-cognitive-ai",
+      "rel": "reference",
+      "resource": "https://glossary.cloud/terms/cognitive-ai/"
+    },
+    {
+      "id": "wikipedia-cognitive-architecture",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Cognitive_architecture"
+    },
+    {
+      "id": "wikipedia-soar",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Soar_(cognitive_architecture)"
+    },
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://books.google.com/books/about/Unified_theories_of_cognition.html?id=1lbY14DmV2cC"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/360018.360022"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://pubmed.ncbi.nlm.nih.gov/15482072/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.cambridge.org/core/journals/behavioral-and-brain-sciences/article/abs/newell-test-for-a-theory-of-cognition/DB5318910E0886E67118B829DBE67451"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://direct.mit.edu/books/monograph/2938/The-Soar-Cognitive-Architecture"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://github.com/SoarGroup/Soar/releases"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1609/aimag.v20i1.1438"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://act-r.psy.cmu.edu/software/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://academic.oup.com/edited-volume/34641/chapter-abstract/295173431?redirectedFrom=fulltext"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://psycnet.apa.org/fulltext/2015-45188-006.html"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://digitalcommons.memphis.edu/cgi/viewcontent.cgi?article=1099&context=ccrg_papers"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://ccrg.cs.memphis.edu/assets/papers/2012/LIDA-Foundational%20Architecture%20for%20AGI.pdf"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://cis.temple.edu/tagit/publications/PAGI-TR-11.pdf"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2310.18318"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/abs/10.1007/978-3-032-00686-8_18"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://web3.arxiv.org/pdf/2308.04445"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2309.02427"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2304.03442"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://ar5iv.labs.arxiv.org/html/2305.16291"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2310.08560"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "http://pact.cs.cmu.edu/koedinger/pubs/Ritter%20Anderson%20Koedinger%20Corbett%202007.pdf"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://www.rand.org/pubs/research_briefs/RB9746.html"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://www.carnegielearning.com/hubfs/PDFs/Marketing%20Collateral%20PDFs/2023-ESSA-Math-Research-Report.pdf?hsLang=en"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://www.darpa.mil/research/programs/machine-common-sense"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://cacm.acm.org/research/talking-about-large-language-models/"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/nrn2787"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://www.intel.com/content/www/us/en/newsroom/news/intel-builds-worlds-largest-neuromorphic-system.html"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://www.sandia.gov/news/publications/hpc-annual-reports/article/advancing-neuromorphic-computing-at-the-neural-exploration-and-research-lab/"
+    },
+    {
+      "id": "29",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://www.europarl.europa.eu/news/en/press-room/20260427IPR42011/ai-act-deal-on-simplification-measures-ban-on-nudifier-apps"
+    }
+  ]
 }

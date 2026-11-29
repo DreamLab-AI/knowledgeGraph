@@ -4,7 +4,7 @@ type: Class
 title: FSDP
 resource: urn:ngm:class:fsdp
 domain: machine-learning
-description: Fully Sharded Data Parallel (FSDP) is a distributed training technique implemented natively in PyTorch that shards a model's parameters, gradients, and optimizer states across multiple GPUs or nodes, enabling training of models too large for a single device's memory. Each worker holds only a fraction of every parameter tensor and gathers the full tensor on demand via all-gather collective operatio
+description: Fully Sharded Data Parallel (FSDP) is a memory-efficient form of data-parallel training in PyTorch. Instead of keeping a complete copy of a model's parameters, gradients and optimiser state on every GPU, it divides each of them across the data-parallel workers and reassembles a layer's parameters only for the moment they are needed. It implements the partitioning idea of ZeRO stage 3 and lets mode
 maturity: established
 quality: 0.89
 is-a:
@@ -25,8 +25,7 @@ requires:
   - urn:ngm:class:collective-communication
   - urn:ngm:class:gradient-synchronisation
   - urn:ngm:class:py-torch
-  - urn:ngm:class:py-torch
-  - urn:ngm:class:nvidia-nccl
+  - urn:ngm:class:nccl
   - urn:ngm:class:mixed-precision-training
 enables:
   - urn:ngm:class:large-language-model-training
@@ -62,8 +61,7 @@ uses:
   - urn:ngm:class:gradient-checkpointing
   - urn:ngm:class:mixed-precision-training
   - urn:ngm:class:safetensors
-  - urn:ngm:class:py-torch
-  - urn:ngm:class:nvidia-nccl
+  - urn:ngm:class:nccl
   - urn:ngm:class:distributed-training
 supports:
   - urn:ngm:class:deep-learning
@@ -84,13 +82,12 @@ relatedTo:
   - urn:ngm:class:pipeline-parallelism
   - urn:ngm:class:tensor-parallelism
   - urn:ngm:class:model-parallelism
-  - urn:ngm:class:distributed-training
   - urn:ngm:class:deep-speed
   - urn:ngm:class:gradient-checkpointing
   - urn:ngm:class:isambard-ai
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:09:53Z"}
 ---
 
 # FSDP
 
-Fully Sharded Data Parallel (FSDP) is a distributed training technique implemented natively in PyTorch that shards a model's parameters, gradients, and optimizer states across multiple GPUs or nodes, enabling training of models too large for a single device's memory. Each worker holds only a fraction of every parameter tensor and gathers the full tensor on demand via all-gather collective operations before each layer's forward computation, immediately discarding the assembled tensor after use so that only the local shard is persistently stored. FSDP implements the ZeRO Stage 3 memory partitioning algorithm as a first-class PyTorch primitive, and integrates with sharded Distributed Checkpointing (DCP) so that each rank writes and reads its own parameter shard independently, enabling checkpoint resharding across different cluster topologies at load time.
+Fully Sharded Data Parallel (FSDP) is a memory-efficient form of data-parallel training in PyTorch. Instead of keeping a complete copy of a model's parameters, gradients and optimiser state on every GPU, it divides each of them across the data-parallel workers and reassembles a layer's parameters only for the moment they are needed. It implements the partitioning idea of ZeRO stage 3 and lets models far larger than one device's memory be trained.

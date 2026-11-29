@@ -8,13 +8,14 @@
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
-    "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a"
+    "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Taproot Assets (formerly Taro, renamed mid-2022) is a Bitcoin-native asset-issuance and transfer protocol developed by Lightning Labs, formally specified in BIPs 327-330, that enables arbitrary fungible tokens, non-fungible tokens, and stablecoins to be issued on the Bitcoin base layer using ...",
+  "definition": "Taproot Assets (formerly Taro) is a protocol developed by Lightning Labs for issuing assets on the Bitcoin blockchain using Taproot transactions. Asset ownership and creation are committed in Merkle-sum sparse Merkle trees, and witness data is kept off-chain. Assets are held in ordinary Bitcoin UTXOs and can be moved on-chain or deposited into Lightning Network channels for fast, low-fee transfers; Lightning Labs has prioritised stablecoin use cases. The protocol is implemented by the tapd daemon and needs no change to Bitcoin consensus rules.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:bc-protocol-and-consensus",
@@ -47,6 +48,10 @@
     {
       "id": "urn:ngm:class:commitment-scheme",
       "label": "Cryptographic Commitment Scheme"
+    },
+    {
+      "id": "urn:ngm:class:blockchain-protocol",
+      "label": "Blockchain Protocol"
     }
   ],
   "entityType": "Class",
@@ -115,14 +120,6 @@
       {
         "id": "urn:ngm:class:utxo-model",
         "label": "UTXO Model"
-      },
-      {
-        "id": "urn:ngm:class:taproot",
-        "label": "Taproot Upgrade"
-      },
-      {
-        "id": "urn:ngm:class:schnorr-signatures",
-        "label": "Schnorr Signatures"
       }
     ],
     "enables": [
@@ -147,16 +144,8 @@
         "label": "Bitcoin-Native Stablecoins"
       },
       {
-        "id": "urn:ngm:class:tokenised-securities",
-        "label": "Tokenised Securities on Bitcoin"
-      },
-      {
         "id": "urn:ngm:class:nfts-on-bitcoin",
         "label": "NFTs on Bitcoin"
-      },
-      {
-        "id": "urn:ngm:class:atomic-swap",
-        "label": "Atomic Cross-Asset Swaps"
       }
     ],
     "dependsOn": [
@@ -173,8 +162,8 @@
         "label": "Taproot Upgrade"
       },
       {
-        "id": "urn:ngm:class:schnorr-signatures",
-        "label": "Schnorr Signatures"
+        "id": "urn:ngm:class:schnorr-signature",
+        "label": "Schnorr Signature"
       },
       {
         "id": "urn:ngm:class:mast",
@@ -209,14 +198,6 @@
       {
         "id": "urn:ngm:class:client-side-validation",
         "label": "Client-Side Validation"
-      },
-      {
-        "id": "urn:ngm:class:commitment-scheme",
-        "label": "MS-SMT Commitment Scheme"
-      },
-      {
-        "id": "urn:ngm:class:gossip-protocol",
-        "label": "Universe Gossip Protocol"
       },
       {
         "id": "urn:ngm:class:commitment-scheme",
@@ -271,7 +252,7 @@
         "label": "AI Agent Economies"
       },
       {
-        "id": "urn:ngm:class:stable-coins",
+        "id": "urn:ngm:class:stablecoin",
         "label": "Stablecoins"
       },
       {
@@ -285,8 +266,8 @@
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:htlc",
-        "label": "HTLC"
+        "id": "urn:ngm:class:hash-time-locked-contract",
+        "label": "Hash Time-Locked Contract"
       },
       {
         "id": "urn:ngm:class:schnorr-signature",
@@ -303,10 +284,6 @@
       {
         "id": "urn:ngm:class:taproot-transactions",
         "label": "Taproot Transactions"
-      },
-      {
-        "id": "urn:ngm:class:schnorr-signatures",
-        "label": "Schnorr Signatures"
       },
       {
         "id": "urn:ngm:class:lightning-channels",
@@ -341,10 +318,6 @@
       {
         "id": "urn:ngm:class:programmable-assets",
         "label": "Programmable Assets"
-      },
-      {
-        "id": "urn:ngm:class:decentralised-exchange",
-        "label": "Decentralised Exchange"
       }
     ],
     "standardizedBy": [
@@ -373,8 +346,8 @@
         "label": "BIP-342"
       },
       {
-        "id": "urn:ngm:class:lightning-network-specification",
-        "label": "Lightning Network Specification"
+        "id": "urn:ngm:class:bolt-specifications",
+        "label": "BOLT Specifications"
       }
     ],
     "partOf": [],
@@ -384,8 +357,8 @@
         "label": "Atomic Swap"
       },
       {
-        "id": "urn:ngm:class:l-402-protocol",
-        "label": "L402 Protocol"
+        "id": "urn:ngm:class:l-402",
+        "label": "L402"
       },
       {
         "id": "urn:ngm:class:lightning-labs",
@@ -408,10 +381,6 @@
         "label": "Atomic Swaps"
       },
       {
-        "id": "urn:ngm:class:x402-and-l402-payment-protocols",
-        "label": "X402 Protocol"
-      },
-      {
         "id": "urn:ngm:class:joltz-wallet",
         "label": "Joltz Wallet"
       },
@@ -422,10 +391,6 @@
       {
         "id": "urn:ngm:class:blockchain-network",
         "label": "Blockchain Network"
-      },
-      {
-        "id": "urn:ngm:class:client-side-validation",
-        "label": "Client-Side Validation"
       },
       {
         "id": "urn:ngm:class:lightning-network",
@@ -448,6 +413,11 @@
       "slug": "blockchain"
     },
     {
+      "id": "urn:ngm:class:consensus-algorithm",
+      "label": "Consensus Algorithm",
+      "slug": "consensus-algorithm"
+    },
+    {
       "id": "urn:ngm:class:cryptocurrency",
       "label": "Cryptocurrency",
       "slug": "cryptocurrency"
@@ -458,9 +428,34 @@
       "slug": "cryptographic-primitive"
     },
     {
+      "id": "urn:ngm:class:cryptographic-protocol",
+      "label": "Cryptographic Protocol",
+      "slug": "cryptographic-protocol"
+    },
+    {
       "id": "urn:ngm:class:data-integrity",
       "label": "Data Integrity",
       "slug": "data-integrity"
+    },
+    {
+      "id": "urn:ngm:class:distributed-protocol",
+      "label": "Distributed Protocol",
+      "slug": "distributed-protocol"
+    },
+    {
+      "id": "urn:ngm:class:network-protocol",
+      "label": "Network Protocol",
+      "slug": "network-protocol"
+    },
+    {
+      "id": "urn:ngm:class:peerto-peer-protocol",
+      "label": "Peerto Peer Protocol",
+      "slug": "peerto-peer-protocol"
+    },
+    {
+      "id": "urn:ngm:class:state-machine-replication",
+      "label": "State Machine Replication",
+      "slug": "state-machine-replication"
     },
     {
       "id": "urn:ngm:class:bc-cryptographic-primitive",
@@ -471,6 +466,11 @@
       "id": "urn:ngm:class:bearer-instrument",
       "label": "Bearer Instrument",
       "slug": "bearer-instrument"
+    },
+    {
+      "id": "urn:ngm:class:blockchain-entity",
+      "label": "Blockchain Entity",
+      "slug": "blockchain-entity"
     },
     {
       "id": "urn:ngm:class:cryptoasset",
@@ -493,9 +493,19 @@
       "slug": "digital-asset"
     },
     {
+      "id": "urn:ngm:class:distributed-computing",
+      "label": "Distributed Computing",
+      "slug": "distributed-computing"
+    },
+    {
       "id": "urn:ngm:class:distributed-ledger-native-token",
       "label": "Distributed Ledger Native Token",
       "slug": "distributed-ledger-native-token"
+    },
+    {
+      "id": "urn:ngm:class:infra-network-and-comms",
+      "label": "Network and Communication",
+      "slug": "infra-network-and-comms"
     },
     {
       "id": "urn:ngm:class:network-component",
@@ -513,6 +523,21 @@
       "slug": "bc-network-component"
     },
     {
+      "id": "urn:ngm:class:cat-ai-infrastructure",
+      "label": "AI Infrastructure (Artificial Intelligence)",
+      "slug": "cat-ai-infrastructure"
+    },
+    {
+      "id": "urn:ngm:class:concurrent-computing",
+      "label": "Concurrent Computing",
+      "slug": "concurrent-computing"
+    },
+    {
+      "id": "urn:ngm:class:coordination-systems",
+      "label": "Coordination Systems",
+      "slug": "coordination-systems"
+    },
+    {
       "id": "urn:ngm:class:cryptographic-security",
       "label": "Cryptographic Security",
       "slug": "cryptographic-security"
@@ -528,9 +553,29 @@
       "slug": "dc-protocol-and-infra"
     },
     {
+      "id": "urn:ngm:class:distributed-ledger",
+      "label": "Distributed Ledger",
+      "slug": "distributed-ledger"
+    },
+    {
+      "id": "urn:ngm:class:infra-computing-and-cloud",
+      "label": "Computing and Cloud",
+      "slug": "infra-computing-and-cloud"
+    },
+    {
+      "id": "urn:ngm:class:infrastructure",
+      "label": "Infrastructure",
+      "slug": "infrastructure"
+    },
+    {
       "id": "urn:ngm:class:network-architecture",
       "label": "Network Architecture",
       "slug": "network-architecture"
+    },
+    {
+      "id": "urn:ngm:class:networked-systems",
+      "label": "Networked Systems",
+      "slug": "networked-systems"
     },
     {
       "id": "urn:ngm:class:security",
@@ -543,9 +588,34 @@
       "slug": "ai-model-architecture"
     },
     {
+      "id": "urn:ngm:class:ai-research-area",
+      "label": "AI Research Area",
+      "slug": "ai-research-area"
+    },
+    {
+      "id": "urn:ngm:class:append-only-log",
+      "label": "Append-Only Log",
+      "slug": "append-only-log"
+    },
+    {
+      "id": "urn:ngm:class:artificial-intelligence",
+      "label": "Artificial Intelligence",
+      "slug": "artificial-intelligence"
+    },
+    {
+      "id": "urn:ngm:class:data-structure",
+      "label": "Data Structure",
+      "slug": "data-structure"
+    },
+    {
       "id": "urn:ngm:class:distributed-collaboration",
       "label": "Distributed Collaboration",
       "slug": "distributed-collaboration"
+    },
+    {
+      "id": "urn:ngm:class:distributed-system",
+      "label": "Distributed System",
+      "slug": "distributed-system"
     },
     {
       "id": "urn:ngm:class:governance",
@@ -563,29 +633,29 @@
       "slug": "infra-security-and-identity"
     },
     {
-      "id": "urn:ngm:class:infrastructure",
-      "label": "Infrastructure",
-      "slug": "infrastructure"
-    },
-    {
-      "id": "urn:ngm:class:ai-research-area",
-      "label": "AI Research Area",
-      "slug": "ai-research-area"
-    },
-    {
-      "id": "urn:ngm:class:artificial-intelligence",
-      "label": "Artificial Intelligence",
-      "slug": "artificial-intelligence"
-    },
-    {
-      "id": "urn:ngm:class:cat-ai-infrastructure",
-      "label": "AI Infrastructure (Artificial Intelligence)",
-      "slug": "cat-ai-infrastructure"
+      "id": "urn:ngm:class:multi-party-database",
+      "label": "Multi-Party Database",
+      "slug": "multi-party-database"
     },
     {
       "id": "urn:ngm:class:infra-legal-and-regulatory",
       "label": "Legal and Regulatory",
       "slug": "infra-legal-and-regulatory"
+    },
+    {
+      "id": "urn:ngm:class:software-engineering",
+      "label": "Software Engineering",
+      "slug": "software-engineering"
+    },
+    {
+      "id": "urn:ngm:class:computer-science",
+      "label": "Computer Science",
+      "slug": "computer-science"
+    },
+    {
+      "id": "urn:ngm:class:infra-software-engineering",
+      "label": "Software Engineering (Infrastructure)",
+      "slug": "infra-software-engineering"
     }
   ],
   "inheritedRelations": {
@@ -649,18 +719,18 @@
         "label": "Randomness"
       },
       {
-        "id": "urn:ngm:class:distributed-consensus",
-        "label": "Distributed Consensus"
+        "id": "urn:ngm:class:block-validation",
+        "label": "Block Validation"
       },
       {
-        "id": "urn:ngm:class:peer-to-peer-network",
-        "label": "Peer-to-Peer Network"
+        "id": "urn:ngm:class:consensus-algorithm",
+        "label": "Consensus Algorithm"
       }
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       },
       {
         "id": "urn:ngm:class:immutability",
@@ -697,32 +767,32 @@
         "label": "UTXO Model"
       },
       {
-        "id": "urn:ngm:class:cryptographic-hash-function",
-        "label": "Cryptographic Hash Function"
+        "id": "urn:ngm:class:database",
+        "label": "Database"
       },
       {
-        "id": "urn:ngm:class:elliptic-curve-cryptography",
-        "label": "Elliptic Curve Cryptography"
+        "id": "urn:ngm:class:digital-signature-scheme",
+        "label": "Digital Signature Scheme"
       },
       {
-        "id": "urn:ngm:class:internet",
-        "label": "Internet"
+        "id": "urn:ngm:class:economic-model",
+        "label": "Economic Model"
       },
       {
-        "id": "urn:ngm:class:mining-hardware",
-        "label": "Mining Hardware"
+        "id": "urn:ngm:class:hash-function",
+        "label": "Hash Function"
       },
       {
-        "id": "urn:ngm:class:node-operator",
-        "label": "Node Operator"
+        "id": "urn:ngm:class:merkle-tree",
+        "label": "Merkle Tree Structure"
       },
       {
-        "id": "urn:ngm:class:public-key-infrastructure",
-        "label": "Public-Key Infrastructure"
+        "id": "urn:ngm:class:networking-stack",
+        "label": "Networking Stack"
       },
       {
-        "id": "urn:ngm:class:validator-stake",
-        "label": "Validator Stake"
+        "id": "urn:ngm:class:public-key-cryptography",
+        "label": "Public Key Cryptography"
       }
     ],
     "implements": [
@@ -747,16 +817,16 @@
         "label": "Vector Commitment"
       },
       {
-        "id": "urn:ngm:class:cryptographic-ownership",
-        "label": "Cryptographic Ownership"
+        "id": "urn:ngm:class:bft-consensus",
+        "label": "BFT Consensus"
       },
       {
-        "id": "urn:ngm:class:double-spend-prevention",
-        "label": "Double-Spending Prevention"
+        "id": "urn:ngm:class:consensus-algorithm",
+        "label": "Consensus Algorithm"
       },
       {
-        "id": "urn:ngm:class:emission-schedule",
-        "label": "Predictable Issuance Schedule"
+        "id": "urn:ngm:class:fee-mechanism",
+        "label": "Fee Mechanism"
       }
     ],
     "contrastsWith": [
@@ -789,8 +859,8 @@
         "label": "Encryption Scheme"
       },
       {
-        "id": "urn:ngm:class:bank-deposit",
-        "label": "Bank Deposit"
+        "id": "urn:ngm:class:centralised-database",
+        "label": "Centralised Database"
       }
     ],
     "bridgesTo": [
@@ -811,20 +881,20 @@
         "label": "Smart Contract"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
+      },
+      {
+        "id": "urn:ngm:class:distributed-protocol",
+        "label": "Distributed Protocol"
       },
       {
         "id": "urn:ngm:class:ai-energy-optimisation",
         "label": "AI Energy Optimisation"
       },
       {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
-      },
-      {
-        "id": "urn:ngm:class:telecollaboration",
-        "label": "Telecollaboration"
+        "id": "urn:ngm:class:digital-identity",
+        "label": "Digital Identity"
       }
     ],
     "uses": [
@@ -879,23 +949,27 @@
         "label": "zkSTARK"
       },
       {
+        "id": "urn:ngm:class:decentralised-autonomous-organisation",
+        "label": "Decentralised Autonomous Organisation"
+      },
+      {
+        "id": "urn:ngm:class:decentralised-governance",
+        "label": "Decentralised Governance"
+      },
+      {
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
+      },
+      {
         "id": "urn:ngm:class:decentralised-finance",
         "label": "Decentralised Finance"
-      },
-      {
-        "id": "urn:ngm:class:depin",
-        "label": "DePIN"
-      },
-      {
-        "id": "urn:ngm:class:neural-network-text-tokenisation",
-        "label": "Neural Network Text Tokenisation"
-      },
-      {
-        "id": "urn:ngm:class:non-fungible-token",
-        "label": "Non-Fungible Token"
       }
     ],
     "standardizedBy": [
+      {
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
+      },
       {
         "id": "urn:ngm:class:bitcoin-proof-of-work-protocol-improvement-proposals",
         "label": "Bitcoin Improvement Proposals"
@@ -921,18 +995,18 @@
         "label": "ISO 24165 Digital Token Identifier"
       },
       {
-        "id": "urn:ngm:class:mi-ca-regulation",
-        "label": "MiCA Regulation"
-      },
-      {
-        "id": "urn:ngm:class:iso-27001",
-        "label": "ISO 27001"
+        "id": "urn:ngm:class:mi-ca",
+        "label": "MiCA"
       }
     ],
     "partOf": [
       {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
+      },
+      {
+        "id": "urn:ngm:class:cryptography",
+        "label": "Cryptography"
       },
       {
         "id": "urn:ngm:class:digital-infrastructure",
@@ -957,10 +1031,6 @@
       {
         "id": "urn:ngm:class:network-infrastructure",
         "label": "Network Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:telecommunications-infrastructure",
-        "label": "Telecommunications Infrastructure"
       }
     ],
     "relatedTo": [
@@ -1002,10 +1072,6 @@
     {
       "slug": "ai-agent-economies",
       "label": "AI Agent Economies"
-    },
-    {
-      "slug": "ai-agents",
-      "label": "AI agents"
     },
     {
       "slug": "amboss",
@@ -1128,7 +1194,7 @@
       "label": "Fireblocks"
     },
     {
-      "slug": "htlc",
+      "slug": "hash-time-locked-contract",
       "label": "HTLC"
     },
     {
@@ -1140,8 +1206,8 @@
       "label": "KaleidoSwap"
     },
     {
-      "slug": "l402-protocol",
-      "label": "L402 Protocol"
+      "slug": "l-402",
+      "label": "L402"
     },
     {
       "slug": "lightning-asset-channel",
@@ -1164,8 +1230,8 @@
       "label": "LightningNetworkLayer"
     },
     {
-      "slug": "lightning-network-specification",
-      "label": "Lightning Network Specification"
+      "slug": "bolt-specifications",
+      "label": "BOLT Specifications"
     },
     {
       "slug": "lightning-terminal",
@@ -1308,10 +1374,6 @@
       "label": "TLV Encoding"
     },
     {
-      "slug": "tlv-encoding",
-      "label": "TLV Encoding"
-    },
-    {
       "slug": "tokenised-securities-on-bitcoin",
       "label": "Tokenised Securities on Bitcoin"
     },
@@ -1406,5 +1468,87 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "ll-taproot-assets",
+      "rel": "reference",
+      "resource": "https://docs.lightning.engineering/the-lightning-network/taproot-assets"
+    },
+    {
+      "id": "ll-protocol",
+      "rel": "reference",
+      "resource": "https://docs.lightning.engineering/the-lightning-network/taproot-assets/taproot-assets-protocol"
+    },
+    {
+      "id": "ll-faq",
+      "rel": "reference",
+      "resource": "https://docs.lightning.engineering/the-lightning-network/taproot-assets/faq"
+    },
+    {
+      "id": "ll-tapd",
+      "rel": "reference",
+      "resource": "https://docs.lightning.engineering/lightning-network-tools/taproot-assets"
+    },
+    {
+      "id": "ll-v04-lightning",
+      "rel": "reference",
+      "resource": "https://lightning.engineering/posts/2024-07-23-taproot-assets-LN/index.html"
+    },
+    {
+      "id": "ll-tether",
+      "rel": "reference",
+      "resource": "https://lightning.engineering/posts/2025-01-30-Tether-on-Lightning/"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://github.com/Roasbeef/bips/blob/bip-tap/bip-tap.mediawiki"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://github.com/bitcoin/bips/blob/master/bip-0341.mediawiki"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://github.com/Roasbeef/bips/blob/bip-tap/bip-tap-addr.mediawiki"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://lightning.engineering/posts/2026-06-23-tapd-0.8-launch/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://newreleases.io/project/github/lightninglabs/taproot-assets/release/v0.8.9"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.spark.money/research/tokens-taproot-assets-mainnet-stablecoin-issuance"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.theblock.co/news/ecosystems/2024-07-23-lightning-labs-eyes-improving-stablecoin-settlement-with-launch-of-updated-taproot-assets-307084"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://github.com/bitcoin/bips/blob/master/bip-0327.mediawiki"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://tether.io/news/tether-brings-usdt-to-bitcoins-lightning-network-ushering-in-a-new-era-of-unstoppable-technology/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://apps.umbrel.com/app/lightning-terminal"
+    }
+  ]
 }

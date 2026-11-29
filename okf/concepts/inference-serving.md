@@ -4,7 +4,7 @@ type: Class
 title: Inference Serving
 resource: urn:ngm:class:inference-serving
 domain: machine-learning
-description: Inference serving is the end-to-end runtime discipline of deploying trained machine learning models as production services that respond to prediction requests at scale, with controlled latency and high throughput. It encompasses the inference engine, request routing, dynamic batching, accelerator scheduling, autoscaling, and observability infrastructure needed to meet service-level objectives. Unl
+description: Inference serving is the engineering practice of running trained machine-learning models as network services that answer prediction requests under defined latency, throughput and cost targets. It covers the inference engine that executes the model, request routing and queueing, batching, accelerator scheduling, autoscaling and monitoring. It differs from training in optimising for many concurrent,
 maturity: established
 quality: 0.75
 is-a:
@@ -35,10 +35,9 @@ bridgesTo:
   - urn:ngm:class:api-gateway
   - urn:ngm:class:edge-computing
 uses:
-  - urn:ngm:class:neural-network-quantisation
+  - urn:ngm:class:quantisation
   - urn:ngm:class:tensor-parallelism
   - urn:ngm:class:kv-cache
-  - urn:ngm:class:neural-network-quantisation
 partOf:
   - urn:ngm:class:mlops
   - urn:ngm:class:ai-infrastructure
@@ -48,9 +47,9 @@ relatedTo:
   - urn:ngm:class:service-level-objective
   - urn:ngm:class:triton-inference-server
   - urn:ngm:class:ray-serve
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T23:30:00Z"}
 ---
 
 # Inference Serving
 
-Inference serving is the end-to-end runtime discipline of deploying trained machine learning models as production services that respond to prediction requests at scale, with controlled latency and high throughput. It encompasses the inference engine, request routing, dynamic batching, accelerator scheduling, autoscaling, and observability infrastructure needed to meet service-level objectives. Unlike model training, inference serving must optimise for request-level latency, cost-per-query, and concurrent user load simultaneously. Modern inference serving platforms add specialised techniques such as continuous batching, quantisation, and KV-cache management to sustain high GPU utilisation across large language models and other deep neural network workloads.
+Inference serving is the engineering practice of running trained machine-learning models as network services that answer prediction requests under defined latency, throughput and cost targets. It covers the inference engine that executes the model, request routing and queueing, batching, accelerator scheduling, autoscaling and monitoring. It differs from training in optimising for many concurrent, latency-sensitive requests rather than one long job, and for large language models it centres on managing attention state in GPU memory.

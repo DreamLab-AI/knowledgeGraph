@@ -98,10 +98,6 @@
         "label": "Smart Grid"
       },
       {
-        "id": "urn:ngm:class:grid-infrastructure",
-        "label": "Grid Infrastructure"
-      },
-      {
         "id": "urn:ngm:class:heliophysics",
         "label": "Heliophysics"
       }
@@ -240,8 +236,8 @@
         "label": "AI Model Training"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:orchestration",
@@ -398,8 +394,8 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:iso-iec-27001",
-        "label": "ISO/IEC 27001"
+        "id": "urn:ngm:class:iso-27001",
+        "label": "ISO 27001"
       },
       {
         "id": "urn:ngm:class:tier-classification-standard",
@@ -422,8 +418,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -454,20 +450,20 @@
         "label": "Colocation Services"
       },
       {
+        "id": "urn:ngm:class:computational-infrastructure",
+        "label": "Computational Infrastructure"
+      },
+      {
         "id": "urn:ngm:class:content-delivery-network",
         "label": "Content Delivery Network"
       },
       {
+        "id": "urn:ngm:class:data-storage",
+        "label": "Data Storage"
+      },
+      {
         "id": "urn:ngm:class:geographic-distribution",
         "label": "Geographic Distribution"
-      },
-      {
-        "id": "urn:ngm:class:cybersecurity",
-        "label": "Cybersecurity"
-      },
-      {
-        "id": "urn:ngm:class:data-governance",
-        "label": "Data Governance"
       }
     ]
   },
@@ -476,6 +472,10 @@
     {
       "slug": "compute-infrastructure",
       "label": "Compute Infrastructure"
+    },
+    {
+      "slug": "lyapunov-stability-theory",
+      "label": "Lyapunov Stability Theory"
     }
   ],
   "reviewBinding": {

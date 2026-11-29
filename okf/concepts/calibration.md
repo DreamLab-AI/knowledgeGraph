@@ -17,11 +17,10 @@ hasPart:
 requires:
   - urn:ngm:class:reference-standard
   - urn:ngm:class:ground-truth-labels
-  - urn:ngm:class:ground-truth
   - urn:ngm:class:error-model
 enables:
   - urn:ngm:class:sensor-fusion
-  - urn:ngm:class:slam
+  - urn:ngm:class:simultaneous-localisation-and-mapping
   - urn:ngm:class:pose-estimation
   - urn:ngm:class:robot-control
   - urn:ngm:class:augmented-reality
@@ -31,7 +30,6 @@ dependsOn:
 contrastsWith:
   - urn:ngm:class:validation-process
   - urn:ngm:class:verification
-  - urn:ngm:class:validation-process
 bridgesTo:
   - urn:ngm:class:model-calibration
   - urn:ngm:class:uncertainty-quantification
@@ -39,13 +37,13 @@ bridgesTo:
   - urn:ngm:class:calibration-traceability
   - urn:ngm:class:observational-astronomy
 uses:
-  - urn:ngm:class:imu
+  - urn:ngm:class:inertial-measurement-unit
   - urn:ngm:class:lidar
   - urn:ngm:class:fiducial-marker
   - urn:ngm:class:checkerboard-pattern
 supports:
   - urn:ngm:class:autonomous-driving
-  - urn:ngm:class:robotic-manipulation
+  - urn:ngm:class:manipulation
   - urn:ngm:class:medical-imaging
 partOf:
   - urn:ngm:class:quality-assurance

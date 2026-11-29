@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "API Integration is the discipline of connecting disparate software systems, services, and data sources through Application Programming Interfaces to achieve seamless interoperability and automated data exchange. It encompasses the design, implementation, orchestration, and maintenance of integration layers \u2014 including synchronous REST and GraphQL calls, asynchronous message queues, webhook-based push notifications, and event-driven streams \u2014 that allow applications to communicate via standardised contracts while abstracting the complexity of underlying system differences. Effective API integration reduces manual data transfer, accelerates business workflows, and forms the structural backbone of modern microservices, cloud-native, and composable enterprise architectures. Integration governance concerns \u2014 versioning, rate limiting, authentication, observability, and schema evolution \u2014 are integral to sustaining reliable integrations at scale.",
+  "definition": "API integration is the practice of connecting separate software systems so that they exchange data and trigger one another's functions through application programming interfaces. It combines synchronous request-response calls, asynchronous messaging, webhooks and event streams with shared contracts, authorisation, versioning and monitoring. Organisations use it to link SaaS products, internal services, partners and, increasingly, AI agents without coupling the systems' internal implementations.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:software-engineering",
@@ -54,18 +54,14 @@
         "label": "Network Protocol"
       },
       {
-        "id": "urn:ngm:class:data-serialization",
-        "label": "Data Serialisation"
-      },
-      {
-        "id": "urn:ngm:class:data-serialization",
+        "id": "urn:ngm:class:serialisation",
         "label": "Data Serialisation"
       }
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:event-driven-architecture",
@@ -210,8 +206,8 @@
         "label": "DevOps"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:programming-language",
@@ -270,8 +266,8 @@
         "label": "API Gateway"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:platform-engineering",
@@ -366,6 +362,10 @@
       {
         "id": "urn:ngm:class:type-theory",
         "label": "Type Theory"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -408,8 +408,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -450,20 +450,16 @@
   "wikilinks": [],
   "backlinks": [
     {
-      "slug": "a2-a-protocol",
-      "label": "A2A Protocol"
-    },
-    {
-      "slug": "ai-agent-system",
-      "label": "AI Agent System"
-    },
-    {
-      "slug": "ai-agent-system",
-      "label": "AI Agent System"
+      "slug": "ai-agent",
+      "label": "AI Agent"
     },
     {
       "slug": "agent-runtime",
       "label": "Agent Runtime"
+    },
+    {
+      "slug": "agent2-agent-protocol",
+      "label": "Agent2Agent Protocol"
     },
     {
       "slug": "agentic-workflow",
@@ -474,8 +470,8 @@
       "label": "AutoGen"
     },
     {
-      "slug": "chatbots",
-      "label": "Chatbots"
+      "slug": "chatbot",
+      "label": "Chatbot"
     },
     {
       "slug": "comfy-ui-client",
@@ -490,8 +486,8 @@
       "label": "Cross Platform Digital Twins"
     },
     {
-      "slug": "llm-application-frameworks",
-      "label": "LLM Application Frameworks"
+      "slug": "llm-application-framework",
+      "label": "LLM Application Framework"
     },
     {
       "slug": "service-layer",
@@ -502,5 +498,92 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://spec.openapis.org/oas/v3.2.0.html"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/info/rfc6749/"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://spec.openapis.org/oas/"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://www.asyncapi.com/docs/reference/specification/v3.0.0"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://spec.openapis.org/arazzo/latest.html"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.graphql.org/blog/2025-09-08-september-edition/"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://spec.graphql.org/"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc9457.html"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc9728.html"
+    },
+    {
+      "id": "10",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc9700.html"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://oauth.net/2.1/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.europarl.europa.eu/legislative-train/theme-an-economy-that-works-for-people/file-revision-of-eu-rules-on-payment-services"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation"
+    },
+    {
+      "id": "14",
+      "rel": "standard",
+      "resource": "https://modelcontextprotocol.io/specification/2025-11-25"
+    },
+    {
+      "id": "15",
+      "rel": "standard",
+      "resource": "https://a2a-protocol.org/v1.0.0/specification/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://zuplo.com/blog/gartner-75-percent-api-gateways-mcp"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.mofo.com/resources/insights/260430-psd3-and-the-payment-services-regulation-key-developments"
+    }
+  ]
 }

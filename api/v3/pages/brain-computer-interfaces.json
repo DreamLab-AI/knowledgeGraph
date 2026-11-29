@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Brain-Computer Interfaces (BCIs), also termed brain-machine interfaces (BMIs) or direct neural interfaces, are biomedical and neurotechnological systems establishing a direct, real-time bidirectional or unidirectional communication channel between the central nervous system (predominantly the cer...",
+  "definition": "A brain-computer interface (BCI) is a system that records activity from the nervous system, usually the brain, decodes it computationally and uses the result to control an external device or to stimulate neural tissue, bypassing the muscles and peripheral nerves. BCIs use implanted electrodes, surface recordings or wearable sensors. They are used to restore communication and movement after paralysis, and are studied for rehabilitation, neuromodulation and human-computer interaction.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:infra-computing-and-cloud",
@@ -120,14 +120,6 @@
       {
         "id": "urn:ngm:class:neurosurgical-procedure",
         "label": "Neurosurgical Procedure"
-      },
-      {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning Decoder"
-      },
-      {
-        "id": "urn:ngm:class:clinical-trials",
-        "label": "Clinical Trial Infrastructure"
       }
     ],
     "enables": [
@@ -294,10 +286,6 @@
         "label": "Linear Discriminant Analysis"
       },
       {
-        "id": "urn:ngm:class:state-space-model",
-        "label": "Mamba State-Space Model"
-      },
-      {
         "id": "urn:ngm:class:common-spatial-patterns",
         "label": "Common Spatial Patterns"
       },
@@ -385,8 +373,8 @@
         "label": "Wearable Computing"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:augmented-reality",
@@ -472,11 +460,6 @@
       "slug": "robotics"
     },
     {
-      "id": "urn:ngm:class:roboticsdomain",
-      "label": "RoboticsDomain",
-      "slug": "roboticsdomain"
-    },
-    {
       "id": "urn:ngm:class:sc-governance-and-safety",
       "label": "Governance and Safety",
       "slug": "sc-governance-and-safety"
@@ -549,8 +532,8 @@
         "label": "GPU Compute"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:quantum-computing",
@@ -647,8 +630,8 @@
         "label": "Operating System Accessibility APIs"
       },
       {
-        "id": "urn:ngm:class:web-standards",
-        "label": "Web Standards"
+        "id": "urn:ngm:class:web-standard",
+        "label": "Web Standard"
       },
       {
         "id": "urn:ngm:class:computer-vision",
@@ -741,6 +724,10 @@
         "label": "Augmented Reality"
       },
       {
+        "id": "urn:ngm:class:conversational-ai",
+        "label": "Conversational AI"
+      },
+      {
         "id": "urn:ngm:class:human-computer-interaction",
         "label": "Human Computer Interaction"
       },
@@ -751,10 +738,6 @@
       {
         "id": "urn:ngm:class:data",
         "label": "Data"
-      },
-      {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
       }
     ],
     "uses": [
@@ -771,8 +754,8 @@
         "label": "Signal Processing"
       },
       {
-        "id": "urn:ngm:class:spatial-tracking-technology",
-        "label": "Spatial Tracking Technology"
+        "id": "urn:ngm:class:spatial-tracking",
+        "label": "Spatial Tracking"
       },
       {
         "id": "urn:ngm:class:axe-core",
@@ -851,8 +834,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       },
       {
         "id": "urn:ngm:class:open-xr",
@@ -899,16 +882,16 @@
         "label": "3D User Interface"
       },
       {
+        "id": "urn:ngm:class:cognitive-load",
+        "label": "Cognitive Load"
+      },
+      {
         "id": "urn:ngm:class:disability-rights",
         "label": "Disability Rights"
       },
       {
         "id": "urn:ngm:class:internationalisation",
         "label": "Internationalisation"
-      },
-      {
-        "id": "urn:ngm:class:localisation",
-        "label": "Localisation"
       }
     ]
   },
@@ -1354,8 +1337,8 @@
       "label": "Yuste et al. 2017 Four Ethical Priorities Neurotech"
     },
     {
-      "slug": "ai-agent-system",
-      "label": "AI Agent System"
+      "slug": "ai-agent",
+      "label": "AI Agent"
     },
     {
       "slug": "analog-to-digital-converter",
@@ -1484,5 +1467,267 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/S1388-2457(02)00057-3"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1146/annurev.bb.02.060173.001105"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/S0013-4694(96)95176-0"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/nature24636"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.globenewswire.com/news-release/2025/04/17/3063418/0/en/Precision-Neuroscience-Receives-FDA-Clearance-for-High-Resolution-Cortical-Electrode-Array.html"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/nbt.3428"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.ncbi.nlm.nih.gov/pmc/articles/9857731"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/0013-4694(88)90149-6"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://aria.org.uk/insights/2025/funding-world-leading-research-into-new-neurotechnologies"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41586-025-09255-w"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://aiwiki.ai/wiki/meta_neural_band"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1126/scitranslmed.aaf8083"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1002/ana.23951"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.nejm.org/doi/10.1056/NEJMoa2314132"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://mskcrft.com/en/stories/neuralink-telepathy-blindsight-2026/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41586-021-03506-2"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41586-023-06377-x"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2310.16046"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/nature04970"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/nature11076"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/S0140-6736(12)61816-9"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/nature17435"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1038/s41586-018-0649-2"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1038/s41591-021-01663-5"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://www.globenewswire.com/fr/news-release/2024/12/19/3000089/0/en/ONWARD-Medical-Receives-FDA-De-Novo-Classification-and-US-Market-Authorization-for-World-s-First-Non-Invasive-Spinal-Cord-Stimulation-System-for-People-with-Chronic-Spinal-Cord-Inj.html"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41586-023-06443-4"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41586-025-09127-3"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://beta.nih.gov/news-events/nih-research-matters/decoding-inner-speech-brain-signals"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://www.businesswire.com/news/home/20250513927084/en/Synchron-To-Achieve-First-Native-Brain-Computer-Interface-Integration-with-iPhone-iPad-and-Apple-Vision-Pro"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://www.techtimes.com/articles/331660/20261127/neuralink-fda-approval-als-only-pivotal-trial-leaves-enrollment-endpoints-sites-undisclosed.htm"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://tesorb.com/neuralink-clinical-trials-tracker/"
+    },
+    {
+      "id": "32",
+      "rel": "reference",
+      "resource": "https://www.techtimes.com/articles/317929/20260606/synchron-brain-implant-targets-2026-pivotal-trial-first-fda-approved-bci.htm"
+    },
+    {
+      "id": "33",
+      "rel": "reference",
+      "resource": "https://www.wired.com/story/synchron-pauses-trials-of-its-brain-implant-due-to-performance-issues/"
+    },
+    {
+      "id": "34",
+      "rel": "reference",
+      "resource": "https://www.biospace.com/press-releases/paradromics-receives-fda-approval-for-the-connect-one-clinical-study-with-the-connexus-brain-computer-interface"
+    },
+    {
+      "id": "35",
+      "rel": "reference",
+      "resource": "https://www.businesswire.com/news/home/20260617963732/en/Paradromics-and-University-of-Michigan-Complete-First-Connexus-BCI-Implantation-for-the-FDA-Approved-Connect-One-Clinical-Study"
+    },
+    {
+      "id": "36",
+      "rel": "reference",
+      "resource": "https://paradromics.com/news/paradromics-receives-fda-approval-to-expand-connexus-brain-computer-interface-clinical-study-recruitment-nationwide/"
+    },
+    {
+      "id": "37",
+      "rel": "reference",
+      "resource": "https://biospectrumasia.com/article/pdf/28439"
+    },
+    {
+      "id": "38",
+      "rel": "reference",
+      "resource": "https://arxiv.org/pdf/2607.07185"
+    },
+    {
+      "id": "39",
+      "rel": "reference",
+      "resource": "https://www.vcbeathealth.com/article/2143"
+    },
+    {
+      "id": "40",
+      "rel": "reference",
+      "resource": "https://aria.org.uk/opportunity-spaces/scalable-neural-interfaces/precision-neurotechnologies"
+    },
+    {
+      "id": "41",
+      "rel": "reference",
+      "resource": "https://www.ncl.ac.uk/press/articles/archive/2025/11/regulation-of-neurotechnologies/"
+    },
+    {
+      "id": "42",
+      "rel": "standard",
+      "resource": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/implanted-brain-computer-interface-bci-devices-patients-paralysis-or-amputation-non-clinical-testing"
+    },
+    {
+      "id": "43",
+      "rel": "standard",
+      "resource": "https://health.ec.europa.eu/medical-devices-new-regulations/overview_en"
+    },
+    {
+      "id": "44",
+      "rel": "standard",
+      "resource": "https://publications.europa.eu/resource/cellar/aeac54e6-dbdd-11f0-8da2-01aa75ed71a1.0001.02/DOC_1"
+    },
+    {
+      "id": "45",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/publications/the-innovative-devices-access-pathway-idap"
+    },
+    {
+      "id": "46",
+      "rel": "standard",
+      "resource": "https://brain.ieee.org/resources/standards/"
+    },
+    {
+      "id": "47",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/551159a"
+    },
+    {
+      "id": "48",
+      "rel": "reference",
+      "resource": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10929545/"
+    },
+    {
+      "id": "49",
+      "rel": "standard",
+      "resource": "https://www.unesco.org/en/legal-affairs/recommendation-ethics-neurotechnology"
+    },
+    {
+      "id": "50",
+      "rel": "reference",
+      "resource": "https://www.bakerlaw.com/insights/colorado-and-california-get-ahead-of-neural-data-regulation/"
+    },
+    {
+      "id": "51",
+      "rel": "reference",
+      "resource": "https://www.cooley.com/-/media/cooley/pdf/2025-12-22-neurotechnology-progress-fuels-urgency-of-neural-d.pdf"
+    },
+    {
+      "id": "52",
+      "rel": "reference",
+      "resource": "https://spectrum.ieee.org/bionic-eye-obsolete"
+    }
+  ]
 }

@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "The Travel Rule (formally Financial Action Task Force|FATF Recommendation 16) is an anti-money-laundering regulatory requirement mandating that Virtual Asset Service Provider|Virtual Asset Service Providers (VASPs) and custodial financial institutions collect, verify, and transmit origina...",
+  "definition": "The Travel Rule is the anti-money-laundering requirement, rooted in FATF Recommendation 16, that obliges financial institutions and virtual asset service providers to obtain, hold and transmit identifying information about the originator and beneficiary of a transfer, so that it travels with the payment. Applied to crypto-assets since 2019, it is implemented through national law, a common data model (IVMS 101) and competing messaging protocols.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:bc-governance-and-regulation",
@@ -38,8 +38,8 @@
       "label": "Payment Transparency Standard"
     },
     {
-      "id": "urn:ngm:class:fatf-recommendation",
-      "label": "FATF Recommendation"
+      "id": "urn:ngm:class:fatf-recommendations",
+      "label": "FATF Recommendations"
     },
     {
       "id": "urn:ngm:class:anti-money-laundering",
@@ -118,14 +118,6 @@
         "label": "Virtual Asset Service Provider"
       },
       {
-        "id": "urn:ngm:class:bc-0456-virtual-asset-service-providers",
-        "label": "Virtual Asset Service Provider"
-      },
-      {
-        "id": "urn:ngm:class:know-your-customer",
-        "label": "KYC Verification"
-      },
-      {
         "id": "urn:ngm:class:vasp-to-vasp-messaging",
         "label": "VASP-to-VASP Messaging"
       },
@@ -174,8 +166,8 @@
         "label": "Public Key Infrastructure"
       },
       {
-        "id": "urn:ngm:class:financial-action-task-force",
-        "label": "Financial Action Task Force"
+        "id": "urn:ngm:class:fatf",
+        "label": "FATF"
       },
       {
         "id": "urn:ngm:class:vasp-registration",
@@ -210,16 +202,12 @@
       {
         "id": "urn:ngm:class:transfer-of-funds-regulation",
         "label": "Transfer of Funds Regulation"
-      },
-      {
-        "id": "urn:ngm:class:anti-money-laundering",
-        "label": "Money Laundering Regulations"
       }
     ],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:privacy-coins",
-        "label": "Privacy Coins"
+        "id": "urn:ngm:class:privacy-coin",
+        "label": "Privacy Coin"
       },
       {
         "id": "urn:ngm:class:decentralised-finance",
@@ -322,8 +310,8 @@
         "label": "FinCEN"
       },
       {
-        "id": "urn:ngm:class:financial-action-task-force",
-        "label": "Financial Action Task Force"
+        "id": "urn:ngm:class:fatf",
+        "label": "FATF"
       },
       {
         "id": "urn:ngm:class:global-digital-finance",
@@ -349,8 +337,8 @@
         "label": "GDPR"
       },
       {
-        "id": "urn:ngm:class:mi-ca-regulation",
-        "label": "MiCA Regulation"
+        "id": "urn:ngm:class:mi-ca",
+        "label": "MiCA"
       },
       {
         "id": "urn:ngm:class:open-banking",
@@ -373,11 +361,7 @@
         "label": "Digital Identity"
       },
       {
-        "id": "urn:ngm:class:aml-kyc-compliance",
-        "label": "AML KYC Compliance"
-      },
-      {
-        "id": "urn:ngm:class:stable-coins",
+        "id": "urn:ngm:class:stablecoin",
         "label": "Stablecoins"
       }
     ]
@@ -392,6 +376,11 @@
       "id": "urn:ngm:class:blockchain",
       "label": "Blockchain",
       "slug": "blockchain"
+    },
+    {
+      "id": "urn:ngm:class:blockchain-compliance",
+      "label": "Blockchain Compliance",
+      "slug": "blockchain-compliance"
     },
     {
       "id": "urn:ngm:class:customer-onboarding-discipline",
@@ -651,8 +640,8 @@
         "label": "UK MLR 2017"
       },
       {
-        "id": "urn:ngm:class:iso-31000",
-        "label": "ISO 31000"
+        "id": "urn:ngm:class:data-protection",
+        "label": "Data Protection"
       }
     ],
     "contrastsWith": [
@@ -695,6 +684,10 @@
         "label": "Legal and Regulatory"
       },
       {
+        "id": "urn:ngm:class:regulatory-technology",
+        "label": "Regulatory Technology"
+      },
+      {
         "id": "urn:ngm:class:central-bank-digital-currency",
         "label": "Central Bank Digital Currency"
       },
@@ -703,12 +696,12 @@
         "label": "Decentralised Finance"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       },
       {
-        "id": "urn:ngm:class:regtech",
-        "label": "RegTech"
+        "id": "urn:ngm:class:know-your-customer",
+        "label": "Know Your Customer"
       },
       {
         "id": "urn:ngm:class:blockchain",
@@ -717,10 +710,6 @@
       {
         "id": "urn:ngm:class:federated-learning",
         "label": "Federated Learning"
-      },
-      {
-        "id": "urn:ngm:class:zero-knowledge-proof",
-        "label": "Zero-Knowledge Proof"
       }
     ],
     "uses": [
@@ -861,6 +850,10 @@
         "label": "AMLA"
       },
       {
+        "id": "urn:ngm:class:anti-money-laundering",
+        "label": "Anti-Money Laundering"
+      },
+      {
         "id": "urn:ngm:class:austrac",
         "label": "AUSTRAC"
       },
@@ -871,10 +864,6 @@
       {
         "id": "urn:ngm:class:binance-settlement-2023",
         "label": "Binance Settlement 2023"
-      },
-      {
-        "id": "urn:ngm:class:chainalysis",
-        "label": "Chainalysis"
       }
     ]
   },
@@ -964,12 +953,8 @@
       "label": "FinCEN"
     },
     {
-      "slug": "financial-action-task-force",
-      "label": "Financial Action Task Force"
-    },
-    {
-      "slug": "financial-action-task-force",
-      "label": "Financial Action Task Force"
+      "slug": "fatf",
+      "label": "FATF"
     },
     {
       "slug": "financial-crime-domain",
@@ -1028,8 +1013,8 @@
       "label": "Legal Entity Identifier"
     },
     {
-      "slug": "mi-ca-regulation",
-      "label": "MiCA Regulation"
+      "slug": "mi-ca",
+      "label": "MiCA"
     },
     {
       "slug": "mixer-services",
@@ -1120,10 +1105,6 @@
       "label": "Travel Rule Protocol"
     },
     {
-      "slug": "travel-rule-protocol",
-      "label": "Travel Rule Protocol"
-    },
-    {
       "slug": "trisa",
       "label": "TRISA"
     },
@@ -1142,10 +1123,6 @@
     {
       "slug": "veriscope",
       "label": "Veriscope"
-    },
-    {
-      "slug": "virtual-asset-service-provider",
-      "label": "Virtual Asset Service Provider"
     },
     {
       "slug": "virtual-asset-service-provider",
@@ -1172,20 +1149,8 @@
       "label": "Blockchain"
     },
     {
-      "slug": "blockchain",
-      "label": "BlockchainDomain"
-    },
-    {
       "slug": "blockchain-interoperability",
       "label": "Blockchain Interoperability"
-    },
-    {
-      "slug": "blockchain-interoperability",
-      "label": "Blockchain Interoperability"
-    },
-    {
-      "slug": "cbdc-frameworks",
-      "label": "CBDC Frameworks"
     },
     {
       "slug": "cbdc-frameworks",
@@ -1222,6 +1187,10 @@
       "label": "FATF Recommendations"
     },
     {
+      "slug": "permissionless-blockchain",
+      "label": "Permissionless Blockchain"
+    },
+    {
       "slug": "securities-regulation",
       "label": "Securities Regulation"
     }
@@ -1230,5 +1199,147 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://amlcft.bnm.gov.my/documents/6312201/6322755/2025-Targeted-Upate-VA-VASP+June+2025.pdf/8419fbc5-cfe7-1a1a-a51e-f061efc2e542?t=1751330158792"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.fatf-gafi.org/content/dam/fatf-gafi/recommendations/2024-Targeted-Update-VA-VASP.pdf.coredownload.inline.pdf"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://www.bnm.gov.my/documents/6312201/6753590/Updated-Guidance-VA-VASP.pdf/2c434e45-df15-9eb9-2e45-7d71d06338d1?t=1649304426556"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.fatf-gafi.org/content/dam/fatf-gafi/guidance/Quick-guide-RBA-VA-VASPS.pdf"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://eba.europa.eu/sites/default/files/2024-07/6de6e9b9-0ed9-49cd-985d-c0834b5b4356/Travel%20Rule%20Guidelines.pdf"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://www.intervasp.org/"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://github.com/TransactionAuthorizationProtocol/ivms101/blob/main/specs/ivms101-2023.md"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://beverified.org/glossary/ivms101/"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://gitlab.com/OpenVASP/travel-rule-protocol/-/blob/master/core/specification.md"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://notabene.id/travel-rule-messaging-protocols/openvasp"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.trisa.io/regulators-guide/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://trisa.dev/reference/faq/index.html"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://travelrule.io/"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.fatf-gafi.org/content/dam/fatf-gafi/recommendations/Best-Practices-Travel-Rule-Supervision.pdf"
+    },
+    {
+      "id": "16",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2023/1113/oj"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-issues-travel-rule-guidance-tackle-money-laundering-and-terrorist-financing-transfers-funds-and"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.fatf-gafi.org/en/news/targeted-updated-va-vasps-2026.html"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.fca.org.uk/news/statements/fca-sets-out-expectations-uk-cryptoasset-businesses-complying-travel-rule"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.elliptic.co/blockchain-basics/what-is-the-travel-rule/"
+    },
+    {
+      "id": "22",
+      "rel": "standard",
+      "resource": "https://www.legislation.gov.uk/uksi/2017/692/part/7A/2023-09-01?view=extent"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://www.learnsignal.com/blog/financial-crime-risk-in-cryptoassets/"
+    },
+    {
+      "id": "24",
+      "rel": "standard",
+      "resource": "https://www.federalregister.gov/documents/2026/11/09/2026-22809/threshold-for-the-requirement-to-collect-retain-and-transmit-information-on-funds-transfers-and"
+    },
+    {
+      "id": "25",
+      "rel": "standard",
+      "resource": "https://www.fatf-gafi.org/en/publications/Fatfrecommendations/update-Recommendation-16-payment-transparency-june-2025.html"
+    },
+    {
+      "id": "26",
+      "rel": "standard",
+      "resource": "https://www.fatf-gafi.org/content/dam/fatf-gafi/recommendations/Explanatory%20note%20for%20revised%20R.16.pdf.coredownload.pdf"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://www.fatf-gafi.org/en/publications/Fatfrecommendations/R16-Public-Consultation-June-2026.html"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://www.fatf-gafi.org/en/publications/Fatfrecommendations/targeted-updated-virtualassets-vasps-2026.html"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://www.fatf-gafi.org/en/publications/Fatfrecommendations/launch-targeted-review-standards-virtual-assets.html"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://www.eba.europa.eu/activities/single-rulebook/regulatory-activities/anti-money-laundering-and-countering-financing-terrorism/guidelines-information-requirements-relation-transfers-funds-and-certain-crypto-assets-transfers"
+    }
+  ]
 }

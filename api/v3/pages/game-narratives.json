@@ -36,10 +36,6 @@
       {
         "id": "urn:ngm:class:immersive-gaming",
         "label": "Immersive Gaming Experiences"
-      },
-      {
-        "id": "urn:ngm:class:immersive-gaming",
-        "label": "Immersive Gaming Experiences"
       }
     ],
     "dependsOn": [],

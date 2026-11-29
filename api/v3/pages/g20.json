@@ -73,12 +73,12 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:fsb",
-        "label": "FSB"
+        "id": "urn:ngm:class:financial-stability-board",
+        "label": "Financial Stability Board"
       },
       {
-        "id": "urn:ngm:class:basel-committee",
-        "label": "Basel Committee"
+        "id": "urn:ngm:class:basel-committee-on-banking-supervision",
+        "label": "Basel Committee on Banking Supervision"
       }
     ],
     "partOf": [
@@ -138,10 +138,6 @@
         "label": "AI Ethics"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
-      },
-      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
       },
@@ -156,6 +152,10 @@
       {
         "id": "urn:ngm:class:ai-safety",
         "label": "AI Safety"
+      },
+      {
+        "id": "urn:ngm:class:algorithmic-accountability",
+        "label": "Algorithmic Accountability"
       }
     ],
     "requires": [
@@ -238,8 +238,8 @@
         "label": "AI Governance Framework"
       },
       {
-        "id": "urn:ngm:class:ai-transparency-framework",
-        "label": "Ai Transparency Framework"
+        "id": "urn:ngm:class:transparency",
+        "label": "Transparency"
       },
       {
         "id": "urn:ngm:class:ai-governance",
@@ -252,7 +252,12 @@
     ]
   },
   "wikilinks": [],
-  "backlinks": [],
+  "backlinks": [
+    {
+      "slug": "world-bank",
+      "label": "World Bank"
+    }
+  ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,

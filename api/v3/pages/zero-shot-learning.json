@@ -97,10 +97,6 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:meta-learning",
-        "label": "Meta-Learning"
-      },
-      {
         "id": "urn:ngm:class:knowledge-transfer",
         "label": "Knowledge Transfer"
       },
@@ -242,12 +238,12 @@
         "label": "Parameter-Efficient Fine-Tuning"
       },
       {
-        "id": "urn:ngm:class:computer-vision",
-        "label": "Computer Vision"
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       },
       {
-        "id": "urn:ngm:class:object-detection",
-        "label": "Object Detection"
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
       }
     ],
     "dependsOn": [
@@ -320,8 +316,8 @@
     ],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:multitask-learning",
-        "label": "Multitask Learning"
+        "id": "urn:ngm:class:multi-task-learning",
+        "label": "Multi Task Learning"
       },
       {
         "id": "urn:ngm:class:training-from-scratch",
@@ -374,8 +370,8 @@
         "label": "Blockchain Validation"
       },
       {
-        "id": "urn:ngm:class:decentralized-ai",
-        "label": "Decentralized AI"
+        "id": "urn:ngm:class:decentralised-ai",
+        "label": "Decentralised Ai"
       },
       {
         "id": "urn:ngm:class:lightning-network",
@@ -418,8 +414,8 @@
     ],
     "supports": [
       {
-        "id": "urn:ngm:class:decentralized-ai",
-        "label": "Decentralized AI"
+        "id": "urn:ngm:class:decentralised-ai",
+        "label": "Decentralised Ai"
       },
       {
         "id": "urn:ngm:class:federated-learning",
@@ -460,8 +456,8 @@
         "label": "NIST AI Standards"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -482,6 +478,10 @@
       {
         "id": "urn:ngm:class:continual-learning",
         "label": "Continual Learning"
+      },
+      {
+        "id": "urn:ngm:class:meta-learning",
+        "label": "Meta-Learning"
       },
       {
         "id": "urn:ngm:class:model-compression",
@@ -506,10 +506,6 @@
       {
         "id": "urn:ngm:class:attention-mechanism",
         "label": "Attention Mechanism"
-      },
-      {
-        "id": "urn:ngm:class:convolutional-neural-network",
-        "label": "Convolutional Neural Network"
       }
     ]
   },
@@ -534,6 +530,10 @@
     {
       "slug": "code-generation",
       "label": "Code Generation"
+    },
+    {
+      "slug": "cross-lingual-transfer",
+      "label": "Cross-Lingual Transfer"
     },
     {
       "slug": "large-language-model",

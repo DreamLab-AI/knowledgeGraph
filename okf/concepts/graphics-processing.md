@@ -10,7 +10,6 @@ quality: 0.72
 is-a:
   - urn:ngm:class:spatial-computing
   - urn:ngm:class:sc-display-and-rendering
-  - urn:ngm:class:spatial-computing-domain
 hasPart:
   - urn:ngm:class:vertex-processing
   - urn:ngm:class:compute-shader

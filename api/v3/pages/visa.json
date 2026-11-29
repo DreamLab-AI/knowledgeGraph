@@ -139,8 +139,8 @@
         "label": "Cryptographic Protocol"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       },
       {
         "id": "urn:ngm:class:network-security",
@@ -165,8 +165,8 @@
         "label": "Machine to Machine Payments"
       },
       {
-        "id": "urn:ngm:class:micropayments",
-        "label": "Micropayments"
+        "id": "urn:ngm:class:micropayment",
+        "label": "Micropayment"
       },
       {
         "id": "urn:ngm:class:programmable-money",
@@ -283,6 +283,10 @@
       {
         "id": "urn:ngm:class:smart-contract",
         "label": "Smart Contract"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -333,8 +337,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -355,10 +359,6 @@
         "label": "Stablecoin"
       },
       {
-        "id": "urn:ngm:class:economic-layer",
-        "label": "Economic Layer"
-      },
-      {
         "id": "urn:ngm:class:financial-regulation",
         "label": "Financial Regulation"
       },
@@ -369,6 +369,10 @@
       {
         "id": "urn:ngm:class:governance",
         "label": "Governance"
+      },
+      {
+        "id": "urn:ngm:class:governance-framework",
+        "label": "Governance Framework"
       }
     ]
   },
@@ -404,8 +408,8 @@
       "label": "Enterprise Token Standards"
     },
     {
-      "slug": "layer2",
-      "label": "Layer2"
+      "slug": "layer-2",
+      "label": "Layer 2"
     },
     {
       "slug": "lightning-and-similar-l2",

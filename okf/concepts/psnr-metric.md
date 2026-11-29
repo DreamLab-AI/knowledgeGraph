@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: PSNR Metric
 resource: urn:ngm:class:psnr-metric
-domain: ai
+domain: artificial-intelligence
 description: Peak Signal-to-Noise Ratio (PSNR) is an objective image- and video-quality metric expressing the ratio between the maximum possible signal power and the power of distorting noise, computed from the mean squared error between a reference and a degraded signal. Measured in decibels, higher PSNR values indicate closer fidelity to the original. It is widely used to benchmark lossy compression, restora
 maturity: established
 quality: 0.72

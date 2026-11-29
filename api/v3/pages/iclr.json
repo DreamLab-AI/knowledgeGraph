@@ -4,7 +4,7 @@
   "slug": "iclr",
   "public": true,
   "classIri": "urn:ngm:class:iclr",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
@@ -74,8 +74,8 @@
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
         "id": "urn:ngm:class:attention-mechanism",
@@ -268,24 +268,24 @@
       "label": "Academic Conference"
     },
     {
-      "slug": "attention",
-      "label": "Attention"
+      "slug": "attention-mechanism",
+      "label": "Attention Mechanism"
     },
     {
       "slug": "cross-attention",
       "label": "Cross Attention"
     },
     {
-      "slug": "diffusion-models",
-      "label": "Diffusion Models"
+      "slug": "diffusion-model",
+      "label": "Diffusion Model"
     },
     {
       "slug": "feed-forward-network",
       "label": "Feed Forward Network"
     },
     {
-      "slug": "generative-adversarial-networks",
-      "label": "Generative Adversarial Networks"
+      "slug": "generative-adversarial-network",
+      "label": "Generative Adversarial Network"
     },
     {
       "slug": "history-and-path-to-agi",
@@ -294,6 +294,10 @@
     {
       "slug": "learning-algorithm",
       "label": "Learning Algorithm"
+    },
+    {
+      "slug": "openreview",
+      "label": "OpenReview"
     },
     {
       "slug": "fast-ai",

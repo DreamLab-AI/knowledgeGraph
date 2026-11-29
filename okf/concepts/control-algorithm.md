@@ -4,7 +4,7 @@ type: Class
 title: Control Algorithm
 resource: urn:ngm:class:control-algorithm
 domain: artificial-intelligence
-description: ControlAlgorithm is a formalised mathematical and computational procedure that generates actuator commands to drive a dynamic system from its current state toward a desired target state, exploiting feedback from sensors, an internal model of the plant, or learned approximations of system dynamics...
+description: A control algorithm is a defined computational procedure that turns measurements of a dynamic system, together with a desired target, into commands for its actuators so that the system's behaviour follows the target despite disturbances and uncertainty. It may be a few lines of arithmetic, such as a proportional-integral-derivative law, or an optimisation solved many times a second, or a learned n
 maturity: established
 quality: 0.52
 is-a:
@@ -25,6 +25,7 @@ hasPart:
   - urn:ngm:class:switching-surface
   - urn:ngm:class:kalman-filter
   - urn:ngm:class:pid-controller
+  - urn:ngm:class:feedback-loop
 requires:
   - urn:ngm:class:actuator-model
   - urn:ngm:class:constraint-specification
@@ -41,12 +42,15 @@ enables:
   - urn:ngm:class:motion-planning
   - urn:ngm:class:robotics
   - urn:ngm:class:autonomous-system
+  - urn:ngm:class:autonomous-navigation
+  - urn:ngm:class:precision-manufacturing
+  - urn:ngm:class:energy-optimization
 dependsOn:
   - urn:ngm:class:linear-algebra
   - urn:ngm:class:optimisation
   - urn:ngm:class:probability-theory
   - urn:ngm:class:differential-equations
-  - urn:ngm:class:lyapunov-stability
+  - urn:ngm:class:lyapunov-stability-theory
   - urn:ngm:class:convex-optimisation
   - urn:ngm:class:neural-network
 implements:
@@ -89,12 +93,12 @@ relatedTo:
   - urn:ngm:class:embedded-system
   - urn:ngm:class:formal-verification
   - urn:ngm:class:safety-critical-systems
-  - urn:ngm:class:control-theory
   - urn:ngm:class:kinematics
   - urn:ngm:class:machine-learning
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:simulation-environment
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:47:38Z"}
 ---
 
 # Control Algorithm
 
-ControlAlgorithm is a formalised mathematical and computational procedure that generates actuator commands to drive a dynamic system from its current state toward a desired target state, exploiting feedback from sensors, an internal model of the plant, or learned approximations of system dynamics...
+A control algorithm is a defined computational procedure that turns measurements of a dynamic system, together with a desired target, into commands for its actuators so that the system's behaviour follows the target despite disturbances and uncertainty. It may be a few lines of arithmetic, such as a proportional-integral-derivative law, or an optimisation solved many times a second, or a learned neural policy. Most are built on feedback, though some use only a model of the plant.

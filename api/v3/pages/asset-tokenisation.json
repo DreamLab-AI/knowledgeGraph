@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Asset tokenisation is the process of representing ownership, revenue rights, or access rights in a real-world or digital asset as a cryptographically secured blockchain token governed by a smart contract. The token encodes legally binding claims \u2014 to real estate, private equity, bonds, commodities, or intellectual property \u2014 while embedding compliance logic such as KYC whitelisting and transfer restrictions directly on-chain. Tokenisation enables fractional ownership, continuous secondary trading, and automated settlement without traditional intermediaries, sitting at the convergence of securities regulation, distributed ledger infrastructure, and programmable finance.",
+  "definition": "Asset tokenisation is the representation of ownership, revenue or redemption rights in a financial or physical asset as a token recorded on a blockchain or other distributed ledger and governed by a smart contract. The token is the digital form of a legal claim, usually held through an issuing vehicle, so it remains subject to securities, custody and anti-money-laundering law. Compliance rules can be encoded in the token, enabling fractional holdings, programmable income distribution and faster settlement.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:digital-asset",
@@ -128,20 +128,20 @@
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       },
       {
         "id": "urn:ngm:class:token-standard",
         "label": "Token Standard"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       },
       {
-        "id": "urn:ngm:class:non-fungible-token",
-        "label": "Non-Fungible Token"
+        "id": "urn:ngm:class:nft",
+        "label": "NFT"
       },
       {
         "id": "urn:ngm:class:digital-wallet",
@@ -151,8 +151,8 @@
     "supports": [],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:financial-action-task-force",
-        "label": "Financial Action Task Force"
+        "id": "urn:ngm:class:fatf",
+        "label": "FATF"
       },
       {
         "id": "urn:ngm:class:erc-20",
@@ -260,6 +260,10 @@
         "label": "Smart Contract"
       },
       {
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
+      },
+      {
         "id": "urn:ngm:class:cryptographic-hash-function",
         "label": "Cryptographic Hash Function"
       },
@@ -268,8 +272,8 @@
         "label": "Distributed Consensus"
       },
       {
-        "id": "urn:ngm:class:peer-to-peer-network",
-        "label": "Peer-to-Peer Network"
+        "id": "urn:ngm:class:immutability",
+        "label": "Immutability"
       }
     ],
     "enables": [
@@ -278,20 +282,32 @@
         "label": "Decentralised Exchange"
       },
       {
+        "id": "urn:ngm:class:blockchain-provenance",
+        "label": "Blockchain Provenance"
+      },
+      {
         "id": "urn:ngm:class:cryptocurrency",
         "label": "Cryptocurrency"
+      },
+      {
+        "id": "urn:ngm:class:decentralised-autonomous-organisation",
+        "label": "Decentralised Autonomous Organisation"
       },
       {
         "id": "urn:ngm:class:digital-asset",
         "label": "Digital Asset"
       },
       {
-        "id": "urn:ngm:class:supply-chain-transparency",
-        "label": "Supply Chain Transparency"
+        "id": "urn:ngm:class:nft",
+        "label": "NFT"
       },
       {
-        "id": "urn:ngm:class:token-economics",
-        "label": "Token Economics"
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
+      },
+      {
+        "id": "urn:ngm:class:supply-chain-transparency",
+        "label": "Supply Chain Transparency"
       }
     ],
     "dependsOn": [
@@ -304,6 +320,14 @@
       {
         "id": "urn:ngm:class:physical-asset",
         "label": "Physical Asset"
+      },
+      {
+        "id": "urn:ngm:class:centralised-database",
+        "label": "Centralised Database"
+      },
+      {
+        "id": "urn:ngm:class:traditional-financial-system",
+        "label": "Traditional Financial System"
       }
     ],
     "bridgesTo": [
@@ -316,12 +340,24 @@
         "label": "Metaverse Economy"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:ai-energy-optimisation",
         "label": "AI Energy Optimisation"
+      },
+      {
+        "id": "urn:ngm:class:digital-identity",
+        "label": "Digital Identity"
+      },
+      {
+        "id": "urn:ngm:class:federated-learning",
+        "label": "Federated Learning"
+      },
+      {
+        "id": "urn:ngm:class:supply-chain-management",
+        "label": "Supply Chain Management"
       },
       {
         "id": "urn:ngm:class:telecollaboration",
@@ -336,6 +372,32 @@
       {
         "id": "urn:ngm:class:blockchain-transaction",
         "label": "Blockchain Transaction"
+      },
+      {
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
+      },
+      {
+        "id": "urn:ngm:class:cryptographic-hash",
+        "label": "Cryptographic Hash"
+      },
+      {
+        "id": "urn:ngm:class:digital-signature",
+        "label": "Digital Signature"
+      },
+      {
+        "id": "urn:ngm:class:merkle-tree",
+        "label": "Merkle Tree"
+      },
+      {
+        "id": "urn:ngm:class:peer-to-peer-network",
+        "label": "Peer-to-Peer Network"
+      }
+    ],
+    "standardizedBy": [
+      {
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
       }
     ],
     "relatedTo": [
@@ -362,6 +424,14 @@
       {
         "id": "urn:ngm:class:erc-721",
         "label": "ERC-721"
+      },
+      {
+        "id": "urn:ngm:class:bitcoin",
+        "label": "Bitcoin"
+      },
+      {
+        "id": "urn:ngm:class:blockchain-interoperability",
+        "label": "Blockchain Interoperability"
       }
     ]
   },
@@ -428,5 +498,127 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.eib.org/en/press/all/2021-141-european-investment-bank-eib-issues-its-first-ever-digital-bond-on-a-public-blockchain"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.eib.org/en/press/all/2022-448-eib-innovates-further-with-project-venus-the-first-euro-denominated-digital-bond-on-a-private-blockchain"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.bis.org/media-releases/20220113-bis-snb-and-six-successfully-test-integration-wholesale-cbdc-settlement-commercial-banks"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.businesswire.com/news/home/20240320771318/en/BlackRock-Launches-Its-First-Tokenized-Fund-BUIDL-on-the-Ethereum-Network"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://blog.redduck.io/erc-3643-vs-erc-1400-complete-rwa-system"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://eips.ethereum.org/EIPS/eip-7943"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/85546.html"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.dtcc.com/press-releases/2025/paving-the-way-to-tokenized-dtc-custodied-assets"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.sec.gov/files/tm/no-action/dtc-nal-121125.pdf"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.bis.org/media-releases/20260527-project-agora-shows-how-tokenisation-can-improve-wholesale-cross-border-payments-work-will"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.sec.gov/newsroom/speeches-statements/corp-fin-statement-tokenized-securities-012826-statement-tokenized-securities"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://www.congress.gov/119/plaws/publ27/PLAW-119publ27.pdf"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.esma.europa.eu/sites/default/files/2026-04/ESMA75-113276571-1679_Statement_on_the_end_of_transitional_periods_under_MiCA.pdf"
+    },
+    {
+      "id": "14",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2022/858/oj/eng"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.esma.europa.eu/sites/default/files/2025-06/ESMA75-117376770-460_Report_on_the_functioning_and_review_of_the_DLTR_-_Art.14.pdf"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://data.consilium.europa.eu/doc/document/WK-2365-2026-REV-1/en/pdf"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.bankofengland.co.uk/financial-stability/digital-securities-sandbox"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.bankofengland.co.uk/news/2026/may/fca-and-boe-set-out-shared-vision-for-tokenisation-in-uk-wholesale-markets"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.fatf-gafi.org/en/news/targeted-updated-va-vasps-2026.html"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.iosco.org/library/pubdocs/pdf/IOSCOPD809.pdf"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://app.rwa.xyz/index"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://mobee.com/en/mobee-academy/blog/t-bills-dan-money-market-fund-rwa"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://www.spark.money/research/rwa-tokenization-treasury-concentration-risk"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://www.stobox.io/reports/state-of-rwa-2026"
+    }
+  ]
 }

@@ -40,8 +40,8 @@
         "label": "Inside-Out Tracking System"
       },
       {
-        "id": "urn:ngm:class:spatial-audio-system",
-        "label": "Spatial Audio System"
+        "id": "urn:ngm:class:spatial-audio",
+        "label": "Spatial Audio"
       }
     ],
     "requires": [
@@ -275,8 +275,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       }
     ],
     "contrastsWith": [
@@ -349,10 +349,6 @@
         "label": "Spatial Computing"
       },
       {
-        "id": "urn:ngm:class:spatial-computing-paradigm",
-        "label": "Spatial Computing Paradigm"
-      },
-      {
         "id": "urn:ngm:class:computer-vision",
         "label": "Computer Vision"
       },
@@ -363,6 +359,10 @@
       {
         "id": "urn:ngm:class:geospatial-technology",
         "label": "Geospatial Technology"
+      },
+      {
+        "id": "urn:ngm:class:gpu-computing",
+        "label": "GPU Computing"
       }
     ],
     "supports": [
@@ -415,10 +415,6 @@
         "label": "Human Computer Interaction"
       },
       {
-        "id": "urn:ngm:class:sc-display-and-rendering",
-        "label": "Display and Rendering"
-      },
-      {
         "id": "urn:ngm:class:wearable-computing",
         "label": "Wearable Computing"
       },
@@ -429,6 +425,10 @@
       {
         "id": "urn:ngm:class:affective-computing",
         "label": "Affective Computing"
+      },
+      {
+        "id": "urn:ngm:class:conversational-ai",
+        "label": "Conversational AI"
       }
     ]
   },

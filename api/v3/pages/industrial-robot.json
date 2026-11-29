@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Industrial Robot is a reprogrammable, automatically controlled manipulator programmable in three or more axes, fixed in place or mobile, for use in industrial automation applications as defined by ISO 8373:2012.",
+  "definition": "An industrial robot is an automatically controlled, reprogrammable, multipurpose manipulator with three or more programmable axes, fixed in place or mounted on a mobile platform, used for automation in industrial settings. Servo-driven joints, a real-time controller and an interchangeable end effector let one machine welding, handling, assembling or inspecting parts be redeployed to a new task by changing software and tooling rather than rebuilding hardware.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:robo-robot-type",
@@ -104,10 +104,6 @@
       {
         "id": "urn:ngm:class:robot-operating-system",
         "label": "Robot Operating System"
-      },
-      {
-        "id": "urn:ngm:class:safety-standards",
-        "label": "Safety Standards"
       }
     ],
     "enables": [
@@ -220,10 +216,6 @@
       {
         "id": "urn:ngm:class:ros-industrial",
         "label": "ROS-Industrial"
-      },
-      {
-        "id": "urn:ngm:class:mqtt",
-        "label": "MQTT Protocol"
       }
     ],
     "supports": [
@@ -285,8 +277,8 @@
         "label": "Hydraulic Actuator"
       },
       {
-        "id": "urn:ngm:class:teleoperation-systems",
-        "label": "Teleoperation Systems"
+        "id": "urn:ngm:class:teleoperation",
+        "label": "Teleoperation"
       },
       {
         "id": "urn:ngm:class:computer-numerical-control",
@@ -309,11 +301,6 @@
       "id": "urn:ngm:class:robotics",
       "label": "Robotics",
       "slug": "robotics"
-    },
-    {
-      "id": "urn:ngm:class:technology-domain",
-      "label": "Technology Domain",
-      "slug": "technology-domain"
     },
     {
       "id": "urn:ngm:class:automation",
@@ -706,8 +693,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -1005,8 +992,8 @@
       "label": "Servo Motor"
     },
     {
-      "slug": "teleoperation-systems",
-      "label": "Teleoperation Systems"
+      "slug": "teleoperation",
+      "label": "Teleoperation"
     },
     {
       "slug": "trajectory-planning",
@@ -1027,6 +1014,10 @@
       "label": "Delta Robot"
     },
     {
+      "slug": "manual-control",
+      "label": "Manual Control"
+    },
+    {
       "slug": "polar-robot",
       "label": "Polar Robot"
     },
@@ -1043,5 +1034,87 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/75539.html"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/73933.html"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://webstore.ansi.org/preview-pages/ISO/preview_ISO+10218-1-2025.pdf"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/73934.html"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://ifr.org/news/five-million-robots-now-operate-in-factories-globally"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://ifr.org/img/worldrobotics/Executive_Summary_WR_2025_Industrial_Robots.pdf"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://ifr.org/news/presidents-report-by-jane-heffner-3-2026/1st"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.businesswire.com/news/home/20261112562362/en/Robot-Density-Highest-in-South-Korea-Singapore-and-Germany---IFR-Reports"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://drivesncontrols.com/uk-industrial-robots-sales-slump-as-do-the-number-of-robots-in-use/"
+    },
+    {
+      "id": "10",
+      "rel": "standard",
+      "resource": "https://reference.opcfoundation.org/specs/OPC-40010-1/full"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://nvidianews.nvidia.com/news/nvidia-isaac-gr00t-n1-open-humanoid-robot-foundation-model-simulation-frameworks"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2304.13705"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2303.04137"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://techcrunch.com/2024/08/31/amazon-hires-the-founders-of-robotics-ai-startup-covariant/"
+    },
+    {
+      "id": "15",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2023/1230/en"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.nber.org/papers/w23285"
+    }
+  ]
 }

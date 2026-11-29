@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Process of representing real-world or virtual assets as digital tokens on a blockchain through cryptographic mechanisms and smart contract protocols.",
+  "definition": "Tokenization, in the sense used here, is the representation of rights in an asset as digital tokens recorded on a [[Distributed Ledger]]. A token is created and transferred by a [[Smart Contract]] or ledger protocol, and its holder is identified by a [[Cryptographic Key]]. The assets may be financial instruments, funds, property, commodities or native digital items. The process changes how a right is recorded and moved, but not necessarily the law that governs the underlying right.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-technique",
@@ -54,16 +54,12 @@
         "label": "Blockchain Network"
       },
       {
-        "id": "urn:ngm:class:cryptographic-keys",
-        "label": "Cryptographic Keys"
+        "id": "urn:ngm:class:cryptographic-key",
+        "label": "Cryptographic Key"
       },
       {
         "id": "urn:ngm:class:digital-wallet",
         "label": "Digital Wallet"
-      },
-      {
-        "id": "urn:ngm:class:token-standard",
-        "label": "Token Standard Protocol"
       }
     ],
     "enables": [
@@ -119,7 +115,20 @@
         "label": "Blockchain Economy"
       }
     ],
-    "relatedTo": []
+    "relatedTo": [
+      {
+        "id": "urn:ngm:class:bc-token-and-asset",
+        "label": "Token and Asset"
+      },
+      {
+        "id": "urn:ngm:class:fractionalized-nft",
+        "label": "Fractionalized NFT"
+      },
+      {
+        "id": "urn:ngm:class:crypto-token",
+        "label": "Crypto Token"
+      }
+    ]
   },
   "inferredSuperClasses": [
     {
@@ -226,10 +235,6 @@
       {
         "id": "urn:ngm:class:ai-application",
         "label": "AI Application"
-      },
-      {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
       },
       {
         "id": "urn:ngm:class:neural-network",
@@ -401,29 +406,126 @@
       "label": "Context Engineering"
     },
     {
+      "slug": "crypto-token",
+      "label": "Crypto Token"
+    },
+    {
       "slug": "etsi-domain-virtual-economy",
       "label": "ETSI_Domain_Virtual_Economy"
+    },
+    {
+      "slug": "fractionalized-nft",
+      "label": "Fractionalized NFT"
     },
     {
       "slug": "large-language-model",
       "label": "Large Language Model"
     },
     {
-      "slug": "smart-contracts",
-      "label": "Smart Contracts"
+      "slug": "linguistics",
+      "label": "Linguistics"
+    },
+    {
+      "slug": "smart-contract",
+      "label": "Smart Contract"
+    },
+    {
+      "slug": "spam-filtering",
+      "label": "Spam Filtering"
+    },
+    {
+      "slug": "static-inference-pipeline",
+      "label": "Static Inference Pipeline"
     },
     {
       "slug": "training-and-fine-tuning",
       "label": "Training and fine tuning"
     },
     {
-      "slug": "transformers",
-      "label": "Transformers"
+      "slug": "transformer-architecture",
+      "label": "Transformer Architecture"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.sec.gov/files/cft-written-wall-street-blockchain-august-2026.pdf"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://tokeny.com/the-eu-regulation-leads-the-way-in-digital-securities/"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/dlt-pilot-regime"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.esma.europa.eu/sites/default/files/2025-06/ESMA75-117376770-460_Report_on_the_functioning_and_review_of_the_DLTR_-_Art.14.pdf"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://data.consilium.europa.eu/doc/document/ST-15166-2024-INIT/en/pdf"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://www.esma.europa.eu/sites/default/files/2024-12/ESMA75453128700-1323_Final_Report_Guidelines_on_the_conditions_and_criteria_for_the_qualification_of_CAs_as_FIs.pdf"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://finance.ec.europa.eu/news/dlt-and-tokenisation-paving-way-internet-value-2026-04-21_en"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.marketsmedia.com/dtcc-tokenization-service-considers-adding-functionality/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://coinpaprika.com/education/rwa-regulation"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.buzko.legal/content-eng/legal-guide-to-real-world-assets-rwa-tokenization"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://assets.publishing.service.gov.uk/media/6a510e8b2467584757371d58/Digital_Markets_Champion_Report.pdf"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.freshfields.com/en/our-thinking/blogs/technology-quotient/tokenisation-at-scale-what-2026-will-deliver-102m2d0"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.sec.gov/files/ctf-written-input-salman-banaei-kimber-labs-inc-plume-march-2026-hfsc-tokenization-written-testimony.pdf"
+    },
+    {
+      "id": "14",
+      "rel": "standard",
+      "resource": "https://www.fca.org.uk/publications/policy-statements/ps26-7-progressing-fund-tokenisation"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://finreg.aoshearman.com/uk-fca-final-rules-on-progressing-fund-tokenisation"
+    }
+  ]
 }

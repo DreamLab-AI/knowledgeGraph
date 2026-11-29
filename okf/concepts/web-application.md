@@ -16,10 +16,10 @@ enables:
   - urn:ngm:class:rest-api
   - urn:ngm:class:user-interface
 dependsOn:
-  - urn:ngm:class:web-standards
+  - urn:ngm:class:web-standard
   - urn:ngm:class:http
 implements:
-  - urn:ngm:class:web-standards
+  - urn:ngm:class:web-standard
 bridgesTo:
   - urn:ngm:class:devops
 uses:

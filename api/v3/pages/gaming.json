@@ -118,8 +118,8 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:graphics-processing-unit",
-        "label": "Graphics Processing Unit"
+        "id": "urn:ngm:class:gpu",
+        "label": "GPU"
       },
       {
         "id": "urn:ngm:class:software-development-kit",
@@ -244,8 +244,8 @@
         "label": "Generative AI"
       },
       {
-        "id": "urn:ngm:class:procedural-content-generation",
-        "label": "Procedural Content Generation"
+        "id": "urn:ngm:class:procedural-generation",
+        "label": "Procedural Generation"
       },
       {
         "id": "urn:ngm:class:reinforcement-learning",
@@ -367,12 +367,8 @@
       "label": "GameFi"
     },
     {
-      "slug": "layer2",
-      "label": "Layer2"
-    },
-    {
-      "slug": "layer2",
-      "label": "Layer2"
+      "slug": "layer-2",
+      "label": "Layer 2"
     },
     {
       "slug": "x402-and-l402-payment-protocols",

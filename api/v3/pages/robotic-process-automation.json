@@ -4,18 +4,18 @@
   "slug": "robotic-process-automation",
   "public": true,
   "classIri": "urn:ngm:class:robotic-process-automation",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Robotic Process Automation (RPA) is a software technology that deploys configurable software robots to emulate human interactions with digital systems \u2014 clicking, typing, copy-pasting data, and navigating graphical user interfaces \u2014 in order to execute repetitive, rule-based business processes without modifying underlying applications. RPA robots operate at the presentation layer, integrating with legacy systems through their UI rather than through APIs, and are managed by an orchestration platform that schedules work items, monitors execution, handles exceptions, and maintains audit trails. Modern RPA platforms increasingly incorporate AI capabilities such as optical character recognition, natural language processing, and machine learning to extend automation to semi-structured and unstructured data, giving rise to the broader discipline of intelligent automation.",
+  "definition": "Robotic process automation (RPA) is a category of enterprise software in which configurable software robots operate other applications through their user interfaces, imitating a person's clicks, keystrokes and screen reads to carry out repetitive, rule-based business tasks. Because it works at the presentation layer, it can connect systems that offer no usable programming interface and needs no change to the underlying applications. Bots are scheduled, monitored and audited from a central orchestration platform.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:process-automation",
@@ -80,7 +80,7 @@
         "label": "API Integration"
       },
       {
-        "id": "urn:ngm:class:ai-agents",
+        "id": "urn:ngm:class:ai-agent",
         "label": "AI Agents"
       },
       {
@@ -257,7 +257,7 @@
         "label": "Business Process Management"
       },
       {
-        "id": "urn:ngm:class:multi-agent-systems",
+        "id": "urn:ngm:class:multi-agent-system",
         "label": "Multi-Agent Systems"
       },
       {
@@ -353,8 +353,8 @@
         "label": "Machine Learning"
       },
       {
-        "id": "urn:ngm:class:software-development-process",
-        "label": "Software Development Process"
+        "id": "urn:ngm:class:software-development",
+        "label": "Software Development"
       },
       {
         "id": "urn:ngm:class:agentic-ai",
@@ -447,12 +447,12 @@
       "label": "AI Agent"
     },
     {
-      "slug": "ai-agents",
-      "label": "ai agents"
-    },
-    {
       "slug": "agent-frameworks",
       "label": "Agent Frameworks"
+    },
+    {
+      "slug": "agent",
+      "label": "Agent"
     },
     {
       "slug": "agentic-ai",
@@ -461,10 +461,6 @@
     {
       "slug": "agentic-workflow",
       "label": "Agentic Workflow"
-    },
-    {
-      "slug": "agents",
-      "label": "Agents"
     },
     {
       "slug": "algorithm",
@@ -515,13 +511,82 @@
       "label": "Function Calling"
     },
     {
+      "slug": "onboarding",
+      "label": "Onboarding"
+    },
+    {
+      "slug": "shadow-it",
+      "label": "Shadow IT"
+    },
+    {
       "slug": "sovereign-mesh",
       "label": "Sovereign Mesh"
+    },
+    {
+      "slug": "supervised-automation",
+      "label": "Supervised Automation"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://emt.gartnerweb.com/ngw/globalassets/en/doc/documents/433853-move-beyond-rpa-to-deliver-hyperautomation.pdf"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.uipath.com/blog/rpa/gartner-magic-quadrant-rpa-report-2019-archives"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.uipath.com/newsroom/uipath-announces-ipo-pricing"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.nasdaq.com/press-release/ssc-completes-acquisition-of-blue-prism-group-plc-2022-03-16"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://standards.ieee.org/ieee/2755/6893/"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://standards.ieee.org/ieee/NESC/7518/"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://standards.ieee.org/beyond-standards/ieee-2755-standards-to-bring-clarity-and-objective-guidance-to-software-based-intelligent-process-automation-space/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.uipath.com/newsroom/uipath-named-leader-gartner-magic-quadrant-report"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.uipath.com/blog/rpa/gartner-magic-quadrant-rpa-report"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://ir.uipath.com/news/detail/466/uipath-recognized-as-a-leader-in-the-gartner-magic-quadrant-for-business-orchestration-and-automation-technology"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/computer-use"
+    }
+  ]
 }

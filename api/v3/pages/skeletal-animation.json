@@ -120,10 +120,6 @@
       {
         "id": "urn:ngm:class:gl-tf",
         "label": "glTF Specification"
-      },
-      {
-        "id": "urn:ngm:class:gl-tf",
-        "label": "glTF Specification"
       }
     ],
     "partOf": [],

@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Image Classification is the computer vision task of assigning a categorical label to an entire image from a predefined set of classes, determining what is depicted in the image as a whole. Modern image classification employs deep convolutional neural networks (ResNet, EfficientNet, Vision Transformers) trained on large-scale datasets such as ImageNet to achieve human-level or super-human performance on diverse visual recognition tasks.",
+  "definition": "Image classification is the computer vision task of assigning one or more categorical labels to a whole image from a fixed set of classes, answering what the image depicts rather than where things are. A classifier maps pixels to a probability distribution over labels. Since 2012 the dominant approach has been deep neural networks, first convolutional and now increasingly transformer-based, trained on large labelled or weakly labelled datasets.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-application",
@@ -312,10 +312,6 @@
       "label": "computer vision"
     },
     {
-      "slug": "computer-vision",
-      "label": "Computer Vision"
-    },
-    {
       "slug": "convolutional-neural-network",
       "label": "Convolutional Neural Network"
     },
@@ -362,6 +358,10 @@
       "label": "Image Segmentation"
     },
     {
+      "slug": "multi-label-classification",
+      "label": "Multi-Label Classification"
+    },
+    {
       "slug": "object-detection",
       "label": "Object Detection"
     },
@@ -378,5 +378,132 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1710.09412"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "http://yann.lecun.com/exdb/publis/pdf/lecun-98.pdf"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1409.0575"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://papers.nips.cc/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1409.1556"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1409.4842"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1512.03385"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1502.01852"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1905.11946"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2010.11929"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2012.12877"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2201.03545"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1805.08974"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1503.02531"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2111.06377"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2103.00020"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2502.14786"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2508.10104"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/nature21056"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1902.10811"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2006.07159"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1312.6199"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1811.12231"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "http://proceedings.mlr.press/v81/buolamwini18a/buolamwini18a.pdf"
+    },
+    {
+      "id": "25",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    }
+  ]
 }

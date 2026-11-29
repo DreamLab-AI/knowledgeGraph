@@ -401,6 +401,10 @@
     {
       "slug": "green-blockchain-initiatives",
       "label": "Green Blockchain Initiatives"
+    },
+    {
+      "slug": "world-bank",
+      "label": "World Bank"
     }
   ],
   "reviewBinding": {

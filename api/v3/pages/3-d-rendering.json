@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "3D rendering is the computational process of generating a two-dimensional image or animation from a three-dimensional scene description by simulating the interaction of light with surfaces, materials, and geometry. It encompasses techniques ranging from real-time rasterization used in interactive applications to physically-based ray tracing and path tracing used for photorealistic offline production. The pipeline converts geometric primitives, shader programs, texture maps, and lighting data into final pixel colours via a GPU compute pipeline or software renderer. Contemporary rendering also incorporates neural methods such as Neural Radiance Fields and 3D Gaussian Splatting, as well as AI-driven upscaling and denoising, blurring the boundary between classical computer graphics and machine learning.",
+  "definition": "3D rendering is the computation of a two-dimensional image or image sequence from a description of a three-dimensional scene: its geometry, materials, lights and camera. Implementations range from rasterisation, which projects triangles onto the screen at interactive rates, to ray and path tracing, which simulate light transport for photorealistic output. Learned representations and neural image reconstruction now sit alongside these classical methods in games, film, visualisation, simulation and immersive computing.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:computer-graphics",
@@ -48,14 +48,14 @@
         "label": "Compute Shader"
       },
       {
-        "id": "urn:ngm:class:render-pipeline",
-        "label": "Render Pipeline"
+        "id": "urn:ngm:class:rendering-pipeline",
+        "label": "Rendering Pipeline"
       }
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:graphics-processing-unit",
-        "label": "Graphics Processing Unit"
+        "id": "urn:ngm:class:gpu",
+        "label": "GPU"
       },
       {
         "id": "urn:ngm:class:virtual-lighting-model",
@@ -64,10 +64,6 @@
       {
         "id": "urn:ngm:class:depth-buffer",
         "label": "Depth Buffer"
-      },
-      {
-        "id": "urn:ngm:class:virtual-lighting-model",
-        "label": "Lighting Model"
       }
     ],
     "enables": [
@@ -124,10 +120,6 @@
       {
         "id": "urn:ngm:class:3-d-content-generation",
         "label": "Generative 3D"
-      },
-      {
-        "id": "urn:ngm:class:3-d-content-generation",
-        "label": "Generative 3D"
       }
     ],
     "uses": [
@@ -150,10 +142,6 @@
       {
         "id": "urn:ngm:class:scene-graph",
         "label": "Scene Graph"
-      },
-      {
-        "id": "urn:ngm:class:shader",
-        "label": "Shader Programming"
       }
     ],
     "supports": [],
@@ -221,10 +209,6 @@
         "label": "Global Illumination"
       },
       {
-        "id": "urn:ngm:class:rendering-pipeline",
-        "label": "Rendering Pipeline"
-      },
-      {
         "id": "urn:ngm:class:shader",
         "label": "Shader"
       },
@@ -247,16 +231,16 @@
       {
         "id": "urn:ngm:class:physically-based-rendering",
         "label": "Physically Based Rendering"
+      },
+      {
+        "id": "urn:ngm:class:real-time-rendering",
+        "label": "Real-Time Rendering"
       }
     ],
     "requires": [
       {
         "id": "urn:ngm:class:3-d-geometry",
         "label": "3D Geometry"
-      },
-      {
-        "id": "urn:ngm:class:gpu",
-        "label": "GPU"
       },
       {
         "id": "urn:ngm:class:linear-algebra",
@@ -281,6 +265,10 @@
       {
         "id": "urn:ngm:class:cognitive-science",
         "label": "Cognitive Science"
+      },
+      {
+        "id": "urn:ngm:class:user-research",
+        "label": "User Research"
       }
     ],
     "enables": [
@@ -501,5 +489,87 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/15922.15902"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://www.khronos.org/news/press/khronos-streamlines-development-and-deployment-of-gpu-accelerated-applications-with-vulkan-1.4"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://web.dev/blog/webgpu-supported-major-browsers/"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/webgpu/"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://devblogs.microsoft.com/directx/page/3/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.khronos.org/blog/boosting-ray-tracing-performance-with-shader-execution-reordering-introducing-vk-ext-ray-tracing-invocation-reorder"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://aousd.org/news/core-spec-announcement/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2003.08934"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2308.04079"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://openaccess.thecvf.com/content/CVPR2026/papers/Hahlbohm_Faster-GS_Analyzing_and_Improving_Gaussian_Splatting_Optimization_CVPR_2026_paper.pdf"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.khronos.org/news/press/gltf-gaussian-splatting-press-release"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://github.com/KhronosGroup/glTF/blob/main/extensions/2.0/Khronos/KHR_gaussian_splatting/README.md"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.nvidia.com/en-us/geforce/news/dlss-4-5-dynamic-multi-frame-gen-6x-2nd-gen-transformer-super-res/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.nvidia.com/en-us/geforce/news/dlss-4-5-dynamic-multi-frame-generation-6x-mode-released/"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://developer.nvidia.com/blog/nvidia-releases-rtx-neural-rendering-tech-for-unreal-engine-developers/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.digitalfoundry.net/news/2025/11/rtx-mega-geometry-in-our-hands-nvidias-new-ue5-path-tracing-demo"
+    }
+  ]
 }

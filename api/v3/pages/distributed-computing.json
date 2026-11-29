@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Distributed Computing is a computational paradigm in which networked autonomous nodes (processes, machines, datacentres or geographic regions) coordinate through message passing over partially synchronous networks to solve problems no single node can solve alone or to scale capacity beyond a sing...",
+  "definition": "Distributed computing is the field and practice of solving computational problems by dividing them into tasks run on multiple autonomous networked computers (nodes), each with its own local memory, which coordinate their actions by passing messages. It differs from parallel computing on shared memory in that nodes can fail independently, share no global clock and communicate over an unreliable network, so it must address fault tolerance, consistency and agreement among nodes.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:infra-computing-and-cloud",
@@ -74,14 +74,6 @@
       {
         "id": "urn:ngm:class:distributed-lock",
         "label": "Distributed Lock"
-      },
-      {
-        "id": "urn:ngm:class:coordination-layer",
-        "label": "Coordination Service"
-      },
-      {
-        "id": "urn:ngm:class:replication",
-        "label": "Replication Mechanism"
       }
     ],
     "requires": [
@@ -106,18 +98,14 @@
         "label": "Time Synchronisation"
       },
       {
-        "id": "urn:ngm:class:fault-tolerance",
-        "label": "Partial Failure Tolerance"
-      },
-      {
         "id": "urn:ngm:class:identity-and-naming",
         "label": "Identity and Naming"
       }
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:distributed-ai-training",
-        "label": "Distributed AI Training"
+        "id": "urn:ngm:class:distributed-training",
+        "label": "Distributed Training"
       },
       {
         "id": "urn:ngm:class:geographic-distribution",
@@ -146,8 +134,8 @@
         "label": "Lamport Timestamps"
       },
       {
-        "id": "urn:ngm:class:vector-clocks",
-        "label": "Vector Clocks"
+        "id": "urn:ngm:class:vector-clock",
+        "label": "Vector Clock"
       },
       {
         "id": "urn:ngm:class:flp-impossibility",
@@ -202,10 +190,6 @@
       {
         "id": "urn:ngm:class:crdt",
         "label": "CRDT"
-      },
-      {
-        "id": "urn:ngm:class:mapreduce",
-        "label": "MapReduce"
       },
       {
         "id": "urn:ngm:class:bulk-synchronous-parallel",
@@ -275,8 +259,8 @@
         "label": "Blockchain Consensus"
       },
       {
-        "id": "urn:ngm:class:distributed-ai-training",
-        "label": "Distributed AI Training"
+        "id": "urn:ngm:class:distributed-training",
+        "label": "Distributed Training"
       },
       {
         "id": "urn:ngm:class:distributed-databases",
@@ -317,14 +301,6 @@
         "label": "OpenTelemetry"
       },
       {
-        "id": "urn:ngm:class:quic",
-        "label": "IETF QUIC"
-      },
-      {
-        "id": "urn:ngm:class:g-rpc",
-        "label": "gRPC Specification"
-      },
-      {
         "id": "urn:ngm:class:mpi-forum",
         "label": "MPI Forum"
       }
@@ -352,12 +328,12 @@
         "label": "Federated Learning"
       },
       {
-        "id": "urn:ngm:class:peer-to-peer-network",
-        "label": "Peer-to-Peer Computing"
-      },
-      {
         "id": "urn:ngm:class:parallel-computing",
         "label": "Parallel Computing"
+      },
+      {
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       }
     ]
   },
@@ -406,8 +382,8 @@
         "label": "GPU Compute"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:quantum-computing",
@@ -458,6 +434,10 @@
         "label": "Distributed Collaboration"
       },
       {
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
+      },
+      {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
       },
@@ -466,16 +446,12 @@
         "label": "Spatial Computing"
       },
       {
+        "id": "urn:ngm:class:technology-ecosystem",
+        "label": "Technology Ecosystem"
+      },
+      {
         "id": "urn:ngm:class:autonomous-system",
         "label": "Autonomous System"
-      },
-      {
-        "id": "urn:ngm:class:decision-support",
-        "label": "Decision Support"
-      },
-      {
-        "id": "urn:ngm:class:intelligent-automation",
-        "label": "Intelligent Automation"
       }
     ],
     "contrastsWith": [
@@ -510,6 +486,12 @@
         "label": "Telecollaboration"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:fault-tolerance",
@@ -530,8 +512,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -560,12 +542,12 @@
         "label": "DevOps"
       },
       {
-        "id": "urn:ngm:class:microservices",
-        "label": "Microservices"
+        "id": "urn:ngm:class:infra-computing-and-cloud",
+        "label": "Computing and Cloud"
       },
       {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
+        "id": "urn:ngm:class:infrastructure-as-code",
+        "label": "Infrastructure as Code"
       }
     ]
   },
@@ -675,8 +657,8 @@
       "label": "Dean Ghemawat 2004 MapReduce"
     },
     {
-      "slug": "distributed-ai-training",
-      "label": "Distributed AI Training"
+      "slug": "distributed-training",
+      "label": "Distributed Training"
     },
     {
       "slug": "distributed-databases",
@@ -1057,6 +1039,10 @@
       "label": "Lightning Network"
     },
     {
+      "slug": "mainframe-computing",
+      "label": "Mainframe Computing"
+    },
+    {
       "slug": "meeting-recording",
       "label": "Meeting Recording"
     },
@@ -1089,21 +1075,233 @@
       "label": "Prime Intellect"
     },
     {
-      "slug": "smart-contracts",
-      "label": "Smart Contracts"
+      "slug": "smart-contract",
+      "label": "Smart Contract"
     },
     {
       "slug": "state-machine",
       "label": "State Machine"
     },
     {
-      "slug": "vector-clocks",
-      "label": "Vector Clocks"
+      "slug": "vector-clock",
+      "label": "Vector Clock"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "wikipedia-distributed-computing",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Distributed_computing"
+    },
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://lamport.azurewebsites.net/pubs/distributed-system.txt"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Fallacies_of_distributed_computing"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://lamport.azurewebsites.net/pubs/time-clocks.pdf"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Vector_clock"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://lamport.azurewebsites.net/pubs/byz.pdf"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/3149.214121"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/226643.226647"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/564585.564601"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/MC.2012.33"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://lamport.azurewebsites.net/pubs/lamport-paxos.pdf"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://raft.github.io/raft.pdf"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1608.06696"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://pmg.csail.mit.edu/papers/osdi99.pdf"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1803.05069"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/38713.38742"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://martin.kleppmann.com/2016/02/08/how-to-do-distributed-locking.html"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/78969.78972"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://inria.hal.science/inria-00555588"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.allthingsdistributed.com/files/amazon-dynamo-sosp2007.pdf"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.usenix.org/system/files/conference/osdi12/osdi12-final-16.pdf"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://research.google/pubs/mapreduce-simplified-data-processing-on-large-clusters/"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://www.usenix.org/system/files/conference/nsdi12/nsdi12-final138.pdf"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "http://sites.computer.org/debull/A15dec/p28.pdf"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/79173.79181"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/1807167.1807184"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://www.ijcai.org/Proceedings/73/Papers/027B.pdf"
+    },
+    {
+      "id": "27",
+      "rel": "standard",
+      "resource": "https://www.mpi-forum.org/docs/"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1602.05629"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1910.02054"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1909.08053"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1712.05889"
+    },
+    {
+      "id": "32",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2309.06180"
+    },
+    {
+      "id": "33",
+      "rel": "reference",
+      "resource": "https://kubernetes.io/docs/concepts/overview/components/"
+    },
+    {
+      "id": "34",
+      "rel": "reference",
+      "resource": "https://kubernetes.io/releases/"
+    },
+    {
+      "id": "35",
+      "rel": "reference",
+      "resource": "https://kafka.apache.org/blog/2025/03/18/apache-kafka-4.0.0-release-announcement/"
+    },
+    {
+      "id": "36",
+      "rel": "reference",
+      "resource": "https://spark.apache.org/releases/spark-release-4-0-0.html"
+    },
+    {
+      "id": "37",
+      "rel": "standard",
+      "resource": "https://csrc.nist.gov/pubs/fips/203/final"
+    },
+    {
+      "id": "38",
+      "rel": "standard",
+      "resource": "https://csrc.nist.gov/pubs/fips/204/final"
+    },
+    {
+      "id": "39",
+      "rel": "standard",
+      "resource": "https://csrc.nist.gov/pubs/fips/205/final"
+    },
+    {
+      "id": "40",
+      "rel": "reference",
+      "resource": "https://www.nist.gov/news-events/news/2025/03/nist-selects-hqc-fifth-algorithm-post-quantum-encryption"
+    },
+    {
+      "id": "41",
+      "rel": "reference",
+      "resource": "https://cacm.acm.org/research/how-amazon-web-services-uses-formal-methods/"
+    }
+  ]
 }

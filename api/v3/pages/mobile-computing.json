@@ -95,10 +95,6 @@
         "label": "Internet of Things"
       },
       {
-        "id": "urn:ngm:class:edge-computing",
-        "label": "Edge Computing"
-      },
-      {
         "id": "urn:ngm:class:latency",
         "label": "Latency"
       }
@@ -156,9 +152,9 @@
       "slug": "coordination-systems"
     },
     {
-      "id": "urn:ngm:class:distributed-systems",
-      "label": "Distributed Systems",
-      "slug": "distributed-systems"
+      "id": "urn:ngm:class:distributed-system",
+      "label": "Distributed System",
+      "slug": "distributed-system"
     },
     {
       "id": "urn:ngm:class:infrastructure",
@@ -189,15 +185,14 @@
       "id": "urn:ngm:class:artificial-intelligence",
       "label": "Artificial Intelligence",
       "slug": "artificial-intelligence"
-    },
-    {
-      "id": "urn:ngm:class:digital-infrastructure",
-      "label": "Digital Infrastructure",
-      "slug": "digital-infrastructure"
     }
   ],
   "inheritedRelations": {
     "hasPart": [
+      {
+        "id": "urn:ngm:class:content-delivery-network",
+        "label": "Content Delivery Network"
+      },
       {
         "id": "urn:ngm:class:data-aggregation",
         "label": "Data Aggregation"
@@ -225,16 +220,16 @@
       {
         "id": "urn:ngm:class:fallback-mechanism",
         "label": "Fallback Mechanism"
-      },
-      {
-        "id": "urn:ngm:class:local-processing",
-        "label": "Local Processing"
       }
     ],
     "requires": [
       {
         "id": "urn:ngm:class:5-g-network",
         "label": "5G Network"
+      },
+      {
+        "id": "urn:ngm:class:bandwidth",
+        "label": "Bandwidth"
       },
       {
         "id": "urn:ngm:class:container-runtime",
@@ -249,20 +244,16 @@
         "label": "Hardware Acceleration"
       },
       {
+        "id": "urn:ngm:class:latency-management-protocol",
+        "label": "Latency Management"
+      },
+      {
         "id": "urn:ngm:class:network-layer",
         "label": "Network Layer"
       },
       {
-        "id": "urn:ngm:class:technology-infrastructure-domain-layer",
-        "label": "Infrastructure Layer"
-      },
-      {
-        "id": "urn:ngm:class:time-synchronisation",
-        "label": "Time Synchronisation"
-      },
-      {
-        "id": "urn:ngm:class:data-centre",
-        "label": "Data Centre"
+        "id": "urn:ngm:class:real-time-processing",
+        "label": "Real-time Processing"
       }
     ],
     "enables": [
@@ -279,6 +270,10 @@
         "label": "Decentralised Processing"
       },
       {
+        "id": "urn:ngm:class:immersive-experience",
+        "label": "Immersive XR Experience"
+      },
+      {
         "id": "urn:ngm:class:low-latency",
         "label": "Reduced Latency"
       },
@@ -291,18 +286,22 @@
         "label": "Privacy-Preserving Computation"
       },
       {
-        "id": "urn:ngm:class:real-time-ai-inference",
-        "label": "Real-Time AI Inference"
-      },
-      {
-        "id": "urn:ngm:class:resilience",
-        "label": "Resilience"
+        "id": "urn:ngm:class:real-time-inference",
+        "label": "Real-Time Inference"
       }
     ],
     "dependsOn": [
       {
+        "id": "urn:ngm:class:5-g-network",
+        "label": "5G Network"
+      },
+      {
         "id": "urn:ngm:class:5g-core",
         "label": "5G Core"
+      },
+      {
+        "id": "urn:ngm:class:cloud-computing",
+        "label": "Cloud Computing"
       },
       {
         "id": "urn:ngm:class:containerisation",
@@ -323,14 +322,6 @@
       {
         "id": "urn:ngm:class:time-sensitive-networking",
         "label": "Time-Sensitive Networking"
-      },
-      {
-        "id": "urn:ngm:class:distributed-computing",
-        "label": "Distributed Computing"
-      },
-      {
-        "id": "urn:ngm:class:high-availability",
-        "label": "High Availability"
       }
     ],
     "implements": [
@@ -351,6 +342,10 @@
         "label": "Fog Computing"
       },
       {
+        "id": "urn:ngm:class:mobile-edge-computing",
+        "label": "Mobile Edge Computing"
+      },
+      {
         "id": "urn:ngm:class:multi-access-edge-computing",
         "label": "MultiAccessEdgeComputing"
       },
@@ -361,10 +356,6 @@
       {
         "id": "urn:ngm:class:actor-model",
         "label": "Actor Model"
-      },
-      {
-        "id": "urn:ngm:class:bulk-synchronous-parallel",
-        "label": "Bulk Synchronous Parallel"
       }
     ],
     "contrastsWith": [
@@ -403,8 +394,20 @@
     ],
     "bridgesTo": [
       {
+        "id": "urn:ngm:class:artificial-intelligence",
+        "label": "Artificial Intelligence"
+      },
+      {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
+      },
+      {
+        "id": "urn:ngm:class:distributed-collaboration",
+        "label": "Distributed Collaboration"
+      },
+      {
+        "id": "urn:ngm:class:spatial-computing",
+        "label": "Spatial Computing"
       },
       {
         "id": "urn:ngm:class:digital-twin",
@@ -415,24 +418,12 @@
         "label": "Federated Learning"
       },
       {
-        "id": "urn:ngm:class:spatial-computing",
-        "label": "Spatial Computing"
-      },
-      {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:edge-ai",
         "label": "Edge AI"
-      },
-      {
-        "id": "urn:ngm:class:decentralised-governance",
-        "label": "Decentralised Governance"
-      },
-      {
-        "id": "urn:ngm:class:data",
-        "label": "Data"
       }
     ],
     "uses": [
@@ -441,8 +432,16 @@
         "label": "Container Image"
       },
       {
+        "id": "urn:ngm:class:containerisation",
+        "label": "Containerisation"
+      },
+      {
         "id": "urn:ngm:class:gpu-acceleration",
         "label": "GPU Acceleration"
+      },
+      {
+        "id": "urn:ngm:class:gpu-computing",
+        "label": "GPU Accelerated Computing"
       },
       {
         "id": "urn:ngm:class:kubeedge",
@@ -453,20 +452,12 @@
         "label": "Kubernetes"
       },
       {
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
+      },
+      {
         "id": "urn:ngm:class:neural-processing-unit",
         "label": "Neural Processing Unit"
-      },
-      {
-        "id": "urn:ngm:class:openyurt",
-        "label": "OpenYurt"
-      },
-      {
-        "id": "urn:ngm:class:v8-isolates",
-        "label": "V8 Isolates"
-      },
-      {
-        "id": "urn:ngm:class:web-assembly",
-        "label": "WebAssembly"
       }
     ],
     "supports": [
@@ -491,16 +482,16 @@
         "label": "Industrial IoT"
       },
       {
+        "id": "urn:ngm:class:internet-of-things",
+        "label": "Internet of Things"
+      },
+      {
         "id": "urn:ngm:class:on-device-llm",
         "label": "On-Device LLM"
       },
       {
         "id": "urn:ngm:class:smart-city",
         "label": "Smart City"
-      },
-      {
-        "id": "urn:ngm:class:virtual-reality",
-        "label": "Virtual Reality"
       }
     ],
     "standardizedBy": [
@@ -533,11 +524,19 @@
         "label": "O-RAN Alliance"
       },
       {
-        "id": "urn:ngm:class:iso-iec-17788",
-        "label": "ISO/IEC 17788"
+        "id": "urn:ngm:class:openapi",
+        "label": "OpenAPI"
       }
     ],
     "partOf": [
+      {
+        "id": "urn:ngm:class:distributed-architecture",
+        "label": "Distributed Architecture"
+      },
+      {
+        "id": "urn:ngm:class:infrastructure",
+        "label": "Infrastructure"
+      },
       {
         "id": "urn:ngm:class:internet-infrastructure",
         "label": "Internet Infrastructure"
@@ -557,28 +556,28 @@
         "label": "6G"
       },
       {
-        "id": "urn:ngm:class:cloud-computing",
-        "label": "Cloud Computing"
-      },
-      {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
+      },
+      {
+        "id": "urn:ngm:class:distributed-architecture",
+        "label": "Distributed Architecture"
       },
       {
         "id": "urn:ngm:class:federated-learning",
         "label": "Federated Learning"
       },
       {
+        "id": "urn:ngm:class:network-slicing",
+        "label": "Network Slicing"
+      },
+      {
+        "id": "urn:ngm:class:sc-platform-and-environment",
+        "label": "Platform and Environment"
+      },
+      {
         "id": "urn:ngm:class:tiny-ml",
         "label": "TinyML"
-      },
-      {
-        "id": "urn:ngm:class:cloud-security",
-        "label": "Cloud Security"
-      },
-      {
-        "id": "urn:ngm:class:cost-optimisation",
-        "label": "Cost Optimisation"
       }
     ]
   },

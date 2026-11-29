@@ -15,7 +15,6 @@ hasPart:
   - urn:ngm:class:ux-framework
   - urn:ngm:class:immersive-interface
   - urn:ngm:class:rendering-engine
-  - urn:ngm:class:presence
 requires:
   - urn:ngm:class:graphics-pipeline
   - urn:ngm:class:input-system
@@ -29,7 +28,6 @@ enables:
 dependsOn:
   - urn:ngm:class:avatar-system
   - urn:ngm:class:content-delivery
-  - urn:ngm:class:spatial-computing-paradigm
   - urn:ngm:class:display-technology
 partOf:
   - urn:ngm:class:compute-layer

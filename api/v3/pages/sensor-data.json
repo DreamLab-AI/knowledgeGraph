@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Sensor data comprises the raw or pre-processed digital measurements produced by physical transducers\u2014including cameras, LiDAR scanners, inertial measurement units (IMUs), ultrasonic rangers, and microphones\u2014that encode observable properties of the environment such as geometry, colour, acceleration, and sound. In robotic, autonomous, and spatial computing systems, sensor data forms the primary input to perception pipelines responsible for state estimation, object detection, and scene understanding. Data quality characteristics\u2014including frame rate, resolution, noise floor, and synchronisation latency\u2014directly constrain the capabilities of downstream algorithms such as SLAM, sensor fusion, and learned perception models. Sensor data is collected, timestamped, and transmitted through data acquisition systems before being processed through calibration, fusion, and inference stages to produce actionable world representations.",
+  "definition": "Sensor data is the digital record of physical measurements made by transducers such as cameras, lidar scanners, radar, inertial units, satellite-navigation receivers and microphones. It encodes properties of the environment, including geometry, colour, motion, position and sound, together with timestamps and calibration context. In robotics, autonomous vehicles, wearables and spatial computing it is the raw input to perception, state estimation and mapping, and its quality sets a ceiling on what downstream algorithms can achieve.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:robo-perception",
@@ -32,7 +32,7 @@
         "label": "Lidar"
       },
       {
-        "id": "urn:ngm:class:imu",
+        "id": "urn:ngm:class:inertial-measurement-unit",
         "label": "IMU"
       },
       {
@@ -68,8 +68,8 @@
         "label": "Sensor Fusion"
       },
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
       },
       {
         "id": "urn:ngm:class:object-detection",
@@ -92,10 +92,6 @@
       {
         "id": "urn:ngm:class:real-time-operating-system",
         "label": "Real-Time Operating System"
-      },
-      {
-        "id": "urn:ngm:class:embedded-system",
-        "label": "Embedded System"
       }
     ],
     "implements": [],
@@ -103,10 +99,6 @@
       {
         "id": "urn:ngm:class:synthetic-data",
         "label": "Synthetic Data"
-      },
-      {
-        "id": "urn:ngm:class:annotated-dataset",
-        "label": "Annotated Dataset"
       },
       {
         "id": "urn:ngm:class:annotated-dataset",
@@ -121,10 +113,6 @@
       {
         "id": "urn:ngm:class:edge-computing",
         "label": "Edge Computing"
-      },
-      {
-        "id": "urn:ngm:class:internet-of-things",
-        "label": "Internet of Things"
       },
       {
         "id": "urn:ngm:class:internet-of-things",
@@ -243,8 +231,8 @@
         "label": "Sensor Fusion"
       },
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
       },
       {
         "id": "urn:ngm:class:stereo-camera",
@@ -263,14 +251,14 @@
         "label": "Computer Vision"
       },
       {
-        "id": "urn:ngm:class:humanoid-robots",
-        "label": "Humanoid Robots"
+        "id": "urn:ngm:class:humanoid-robot",
+        "label": "Humanoid Robot"
       }
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:actuators",
-        "label": "Actuators"
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
       },
       {
         "id": "urn:ngm:class:control-system",
@@ -281,8 +269,8 @@
         "label": "Kinematics"
       },
       {
-        "id": "urn:ngm:class:sensors",
-        "label": "Sensors"
+        "id": "urn:ngm:class:sensor",
+        "label": "Sensor"
       },
       {
         "id": "urn:ngm:class:agile-software-development",
@@ -373,11 +361,11 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
-        "id": "urn:ngm:class:agents",
+        "id": "urn:ngm:class:agent",
         "label": "Intelligent Agents"
       },
       {
@@ -479,8 +467,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -509,7 +497,7 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
@@ -549,5 +537,62 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://standards.ieee.org/ieee/1588/6825/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://docs.ros.org/en/rolling/p/sensor_msgs/"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://foxglove.dev/product/mcap"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://design.ros2.org/articles/ros_on_dds.html"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://cyclonedds.io/docs/cyclonedds/11.0.0/about_dds/eclipse_cyclone_dds.html"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/vocab-ssn/"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/vocab-ssn-2023/"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/77490.html"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/93071.html"
+    },
+    {
+      "id": "10",
+      "rel": "standard",
+      "resource": "https://www.khronos.org/blog/openxr-spatial-entities-extensions-released-for-developer-feedback"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://registry.khronos.org/OpenXR/specs/1.1-khr/html/xrspec.html"
+    }
+  ]
 }

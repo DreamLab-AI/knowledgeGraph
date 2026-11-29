@@ -37,12 +37,7 @@
     "supports": [],
     "standardizedBy": [],
     "partOf": [],
-    "relatedTo": [
-      {
-        "id": "urn:ngm:class:orbital-dynamics",
-        "label": "Orbital Dynamics"
-      }
-    ]
+    "relatedTo": []
   },
   "inferredSuperClasses": [
     {

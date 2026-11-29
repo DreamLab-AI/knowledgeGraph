@@ -10,7 +10,7 @@ quality: 0
 is-a:
   - urn:ngm:class:cryptographic-primitive
 enables:
-  - urn:ngm:class:decentralized-finance-de-fi
+  - urn:ngm:class:decentralised-finance
 dependsOn:
   - urn:ngm:class:zero-knowledge-proof
 bridgesTo:

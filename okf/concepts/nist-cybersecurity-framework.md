@@ -28,7 +28,7 @@ dependsOn:
 implements:
   - urn:ngm:class:cybersecurity-risk-management
 contrastsWith:
-  - urn:ngm:class:iso-iec-27001
+  - urn:ngm:class:iso-27001
   - urn:ngm:class:soc-2
   - urn:ngm:class:cis-controls
 bridgesTo:
@@ -44,7 +44,6 @@ supports:
 standardizedBy:
   - urn:ngm:class:nist
 partOf:
-  - urn:ngm:class:nist
   - urn:ngm:class:nist
 relatedTo:
   - urn:ngm:class:nist

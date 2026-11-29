@@ -4,7 +4,7 @@ type: Class
 title: Bioinformatics
 resource: urn:ngm:class:bioinformatics
 domain: machine-learning
-description: Bioinformatics is the interdisciplinary field that develops computational methods and software to acquire, store, analyse, and interpret biological data, especially molecular sequences and structures. It combines biology, computer science, statistics, and increasingly machine learning to address problems such as genome assembly, sequence alignment, protein structure prediction, and the inference o
+description: Bioinformatics is the interdisciplinary field that develops algorithms, statistical methods, databases and software to store, analyse and interpret biological data, above all molecular sequences, structures and expression measurements. It draws on biology, computer science and statistics, and increasingly on machine learning, to turn high-throughput sequencing and imaging output into testable hypo
 maturity: established
 quality: 0.62
 is-a:
@@ -42,6 +42,8 @@ implements:
   - urn:ngm:class:genome-assembly
   - urn:ngm:class:variant-calling
   - urn:ngm:class:phylogenetic-analysis
+  - urn:ngm:class:machine-learning-discipline-pipeline
+  - urn:ngm:class:statistical-model
 contrastsWith:
   - urn:ngm:class:wet-laboratory-biology
   - urn:ngm:class:experimental-biochemistry
@@ -74,11 +76,10 @@ relatedTo:
   - urn:ngm:class:computational-biology
   - urn:ngm:class:bert
   - urn:ngm:class:large-language-model
-  - urn:ngm:class:data-science
   - urn:ngm:class:scientific-machine-learning
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Bioinformatics
 
-Bioinformatics is the interdisciplinary field that develops computational methods and software to acquire, store, analyse, and interpret biological data, especially molecular sequences and structures. It combines biology, computer science, statistics, and increasingly machine learning to address problems such as genome assembly, sequence alignment, protein structure prediction, and the inference of biological networks. As high-throughput sequencing and imaging generate vast datasets, bioinformatics provides the algorithms and pipelines that turn raw measurements into testable biological insight.
+Bioinformatics is the interdisciplinary field that develops algorithms, statistical methods, databases and software to store, analyse and interpret biological data, above all molecular sequences, structures and expression measurements. It draws on biology, computer science and statistics, and increasingly on machine learning, to turn high-throughput sequencing and imaging output into testable hypotheses. Its core tasks include sequence alignment, genome assembly, variant calling, structure prediction and the analysis of biological networks.

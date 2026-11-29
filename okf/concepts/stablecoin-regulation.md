@@ -4,7 +4,7 @@ type: Class
 title: Stablecoin Regulation
 resource: urn:ngm:class:stablecoin-regulation
 domain: blockchain
-description: Stablecoin regulation is the corpus of statutory, administrative, and supervisory rules that national and supranational authorities apply to Cryptocurrency|cryptocurrency tokens designed to maintain stable value relative to fiat currencies, commodities, or baskets of assets, spanning five con...
+description: Stablecoin regulation is the body of statutes, supervisory rules and international standards that governs tokens designed to hold a stable value against a fiat currency or other reference asset. It sets who may issue such tokens, what reserves must back them, how holders redeem them, and how issuers, intermediaries and banks are supervised, with the aim of protecting holders, payment systems and f
 maturity: established
 quality: 0.52
 is-a:
@@ -18,7 +18,7 @@ is-a:
 hasPart:
   - urn:ngm:class:capital-adequacy
   - urn:ngm:class:aml-kyc-compliance
-  - urn:ngm:class:reserve-requirement
+  - urn:ngm:class:reserve-requirements
   - urn:ngm:class:redemption-right
   - urn:ngm:class:attestation-regime
   - urn:ngm:class:licensing-regime
@@ -42,7 +42,6 @@ enables:
   - urn:ngm:class:consumer-protection
   - urn:ngm:class:cross-border-compliance
   - urn:ngm:class:payment-stablecoin-issuance
-  - urn:ngm:class:decentralised-finance
   - urn:ngm:class:cross-border-payments
 dependsOn:
   - urn:ngm:class:electronic-money-regulation
@@ -57,10 +56,8 @@ implements:
   - urn:ngm:class:financial-stability-board
   - urn:ngm:class:genius-act
   - urn:ngm:class:aml-kyc-compliance
-  - urn:ngm:class:mi-ca-regulation
-  - urn:ngm:class:eu-mi-ca-regulation
+  - urn:ngm:class:mi-ca
   - urn:ngm:class:mas-scs-framework
-  - urn:ngm:class:fca
 contrastsWith:
   - urn:ngm:class:central-bank-digital-currency
   - urn:ngm:class:unregulated-crypto
@@ -83,14 +80,14 @@ supports:
   - urn:ngm:class:central-bank-digital-currency
   - urn:ngm:class:cross-border-compliance
   - urn:ngm:class:digital-identity-wallet
-  - urn:ngm:class:micropayments
+  - urn:ngm:class:micropayment
 standardizedBy:
   - urn:ngm:class:eba
   - urn:ngm:class:fca
   - urn:ngm:class:financial-stability-board
   - urn:ngm:class:hkma
   - urn:ngm:class:iosco
-  - urn:ngm:class:mas
+  - urn:ngm:class:multi-agent-system
   - urn:ngm:class:occ
 relatedTo:
   - urn:ngm:class:aml-kyc-compliance
@@ -99,15 +96,14 @@ relatedTo:
   - urn:ngm:class:central-bank-digital-currency
   - urn:ngm:class:cryptocurrency
   - urn:ngm:class:decentralised-exchange
-  - urn:ngm:class:mi-ca-regulation
-  - urn:ngm:class:micropayments
-  - urn:ngm:class:eu-mi-ca-regulation
+  - urn:ngm:class:mi-ca
+  - urn:ngm:class:micropayment
   - urn:ngm:class:circle
   - urn:ngm:class:tether
   - urn:ngm:class:financial-stability-board
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T01:15:00Z"}
 ---
 
 # Stablecoin Regulation
 
-Stablecoin regulation is the corpus of statutory, administrative, and supervisory rules that national and supranational authorities apply to Cryptocurrency|cryptocurrency tokens designed to maintain stable value relative to fiat currencies, commodities, or baskets of assets, spanning five con...
+Stablecoin regulation is the body of statutes, supervisory rules and international standards that governs tokens designed to hold a stable value against a fiat currency or other reference asset. It sets who may issue such tokens, what reserves must back them, how holders redeem them, and how issuers, intermediaries and banks are supervised, with the aim of protecting holders, payment systems and financial stability. Regimes in force or being finalised in late 2026 differ in scope and detail.

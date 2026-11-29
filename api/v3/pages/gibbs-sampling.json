@@ -4,7 +4,7 @@
   "slug": "gibbs-sampling",
   "public": true,
   "classIri": "urn:ngm:class:gibbs-sampling",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
@@ -244,8 +244,8 @@
     ],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:normalising-flows",
-        "label": "Normalising Flows"
+        "id": "urn:ngm:class:normalising-flow",
+        "label": "Normalising Flow"
       },
       {
         "id": "urn:ngm:class:sequential-monte-carlo",
@@ -360,13 +360,25 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
+        "id": "urn:ngm:class:ai-governance",
+        "label": "AI Governance"
       }
     ]
   },
   "wikilinks": [],
   "backlinks": [
+    {
+      "slug": "energy-based-model",
+      "label": "Energy-Based Model"
+    },
+    {
+      "slug": "marginal-likelihood",
+      "label": "Marginal Likelihood"
+    },
+    {
+      "slug": "numpyro",
+      "label": "NumPyro"
+    },
     {
       "slug": "sampling",
       "label": "Sampling"

@@ -66,8 +66,8 @@
         "label": "Digital Asset Management"
       },
       {
-        "id": "urn:ngm:class:metadata-standards",
-        "label": "Metadata Standards"
+        "id": "urn:ngm:class:metadata-standard",
+        "label": "Metadata Standard"
       },
       {
         "id": "urn:ngm:class:storage-infrastructure",
@@ -232,8 +232,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       }
     ],
     "contrastsWith": [

@@ -36,7 +36,7 @@ uses:
   - urn:ngm:class:hyperledger-fabric
   - urn:ngm:class:internet-of-things
   - urn:ngm:class:rfid
-  - urn:ngm:class:distributed-ledger-technology
+  - urn:ngm:class:distributed-ledger
 supports:
   - urn:ngm:class:circular-economy
   - urn:ngm:class:food-safety

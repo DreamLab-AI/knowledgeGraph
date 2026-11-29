@@ -26,12 +26,10 @@ contrastsWith:
   - urn:ngm:class:privacy-coin
   - urn:ngm:class:wallet
   - urn:ngm:class:decentralised-exchange
-  - urn:ngm:class:wallet
 bridgesTo:
   - urn:ngm:class:decentralised-identity
   - urn:ngm:class:verifiable-credentials
   - urn:ngm:class:zero-knowledge-proof
-  - urn:ngm:class:verifiable-credentials
 uses:
   - urn:ngm:class:trisa
   - urn:ngm:class:travel-rule-protocol
@@ -39,14 +37,13 @@ uses:
   - urn:ngm:class:openvasp
 standardizedBy:
   - urn:ngm:class:fatf
-  - urn:ngm:class:financial-action-task-force
+  - urn:ngm:class:fatf
 relatedTo:
   - urn:ngm:class:virtual-asset
   - urn:ngm:class:compliance-framework
   - urn:ngm:class:bc-0456-virtual-asset-service-providers
   - urn:ngm:class:transfer-of-funds-regulation
   - urn:ngm:class:sanctions-screening
-  - urn:ngm:class:bc-0456-virtual-asset-service-providers
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

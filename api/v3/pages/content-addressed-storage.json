@@ -47,8 +47,8 @@
         "label": "Cryptographic Verification"
       },
       {
-        "id": "urn:ngm:class:data-deduplication",
-        "label": "Data Deduplication"
+        "id": "urn:ngm:class:deduplication",
+        "label": "Deduplication"
       },
       {
         "id": "urn:ngm:class:tamper-evidence",
@@ -57,10 +57,6 @@
       {
         "id": "urn:ngm:class:reproducible-builds",
         "label": "Reproducible Builds"
-      },
-      {
-        "id": "urn:ngm:class:provenance",
-        "label": "Verifiable Provenance"
       },
       {
         "id": "urn:ngm:class:provenance",
@@ -108,14 +104,6 @@
       {
         "id": "urn:ngm:class:model-registry",
         "label": "Model Registry"
-      },
-      {
-        "id": "urn:ngm:class:data-layer",
-        "label": "Blockchain Data Layer"
-      },
-      {
-        "id": "urn:ngm:class:data-versioning",
-        "label": "Dataset Versioning"
       }
     ],
     "uses": [
@@ -496,8 +484,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       },
       {
         "id": "urn:ngm:class:cloud-native-computing-foundation",

@@ -15,7 +15,7 @@ enables:
   - urn:ngm:class:real-time-transcription
 uses:
   - urn:ngm:class:automatic-speech-recognition
-  - urn:ngm:class:speech-recognition
+  - urn:ngm:class:automatic-speech-recognition
   - urn:ngm:class:natural-language-processing
 partOf:
   - urn:ngm:class:asynchronous-collaboration

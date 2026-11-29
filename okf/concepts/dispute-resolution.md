@@ -8,22 +8,35 @@ description: Dispute Resolution encompasses the processes and mechanisms by whic
 maturity: established
 quality: 0.72
 is-a:
-  - urn:ngm:class:dispute-resolution-mechanism
+  - urn:ngm:class:legal-framework
 hasPart:
   - urn:ngm:class:negotiation
   - urn:ngm:class:mediation
   - urn:ngm:class:arbitration-process
+  - urn:ngm:class:conflict-resolution
+  - urn:ngm:class:e-contract-arbitration
+  - urn:ngm:class:mediation-process
+  - urn:ngm:class:evidence-submission-system
 requires:
   - urn:ngm:class:legal-framework
   - urn:ngm:class:evidence-collection
   - urn:ngm:class:procedural-fairness
+  - urn:ngm:class:identity-verification
+  - urn:ngm:class:smart-contract
+  - urn:ngm:class:evidence-management
 enables:
   - urn:ngm:class:e-contract-arbitration
   - urn:ngm:class:dao-governance
   - urn:ngm:class:contract-enforcement
+  - urn:ngm:class:conflict-resolution
+  - urn:ngm:class:fair-adjudication
+  - urn:ngm:class:participant-protection
+  - urn:ngm:class:automated-enforcement
 dependsOn:
   - urn:ngm:class:cryptoeconomic-incentive
   - urn:ngm:class:escrow-system
+  - urn:ngm:class:legal-framework
+  - urn:ngm:class:dispute-classification-system
 bridgesTo:
   - urn:ngm:class:artificial-intelligence
   - urn:ngm:class:blockchain
@@ -37,9 +50,13 @@ uses:
   - urn:ngm:class:verifiable-credentials
 supports:
   - urn:ngm:class:dao-legal-structures
+partOf:
+  - urn:ngm:class:governance-framework
+  - urn:ngm:class:trust-infrastructure
 relatedTo:
   - urn:ngm:class:conflict-resolution
   - urn:ngm:class:reputation-system
+  - urn:ngm:class:infra-legal-and-regulatory
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

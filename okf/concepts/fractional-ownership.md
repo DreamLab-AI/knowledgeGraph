@@ -14,12 +14,12 @@ hasPart:
   - urn:ngm:class:governance-rights
 requires:
   - urn:ngm:class:smart-contract
-  - urn:ngm:class:kyc-aml-compliance
+  - urn:ngm:class:aml-kyc-compliance
   - urn:ngm:class:securities-regulation
 enables:
   - urn:ngm:class:investment-management
   - urn:ngm:class:digital-asset-trading
-  - urn:ngm:class:decentralized-finance-de-fi
+  - urn:ngm:class:decentralised-finance
   - urn:ngm:class:liquidity-provision
 dependsOn:
   - urn:ngm:class:blockchain
@@ -35,7 +35,7 @@ uses:
   - urn:ngm:class:nft
   - urn:ngm:class:fractionalized-nft
   - urn:ngm:class:enterprise-smart-contracts
-  - urn:ngm:class:erc-20-tokens
+  - urn:ngm:class:erc-20
 partOf:
   - urn:ngm:class:asset-tokenisation
   - urn:ngm:class:alternative-investment

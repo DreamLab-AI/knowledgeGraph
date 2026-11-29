@@ -16,9 +16,7 @@ requires:
 enables:
   - urn:ngm:class:voice-assistant
   - urn:ngm:class:accessibility
-  - urn:ngm:class:voice-assistant
   - urn:ngm:class:audiobook-narration
-  - urn:ngm:class:accessibility
   - urn:ngm:class:audio-deepfake
 contrastsWith:
   - urn:ngm:class:voice-conversion
@@ -32,11 +30,11 @@ uses:
   - urn:ngm:class:neural-network
   - urn:ngm:class:speaker-embedding
   - urn:ngm:class:diffusion-model
-  - urn:ngm:class:transformer
+  - urn:ngm:class:transformer-architecture
   - urn:ngm:class:vocoder
 relatedTo:
   - urn:ngm:class:deepfakes
-  - urn:ngm:class:speech-recognition
+  - urn:ngm:class:automatic-speech-recognition
   - urn:ngm:class:natural-language-processing
   - urn:ngm:class:biometric-authentication
   - urn:ngm:class:generative-ai

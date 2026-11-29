@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Deep Reinforcement Learning (DRL) is a machine learning paradigm that combines deep neural networks with reinforcement learning, enabling agents to learn optimal policies for sequential decision-making tasks by interacting with an environment, receiving scalar reward signals, and updating neural network parameters through gradient-based optimisation. Grounded in the Markov Decision Process framework, DRL applies the Bellman equation recursively to approximate value functions or directly optimise policies using methods such as DQN, PPO, SAC, and MuZero, achieving superhuman performance in games, robotics control, chip design, and language model alignment.",
+  "definition": "Deep reinforcement learning (DRL) is the branch of machine learning in which an agent learns a decision-making policy by trial and error, using deep neural networks to represent the policy, the value of states and actions, or a model of the environment. It optimises cumulative scalar reward from raw, high-dimensional observations such as pixels or text, and it underlies game-playing systems, robot controllers, chip-layout tools and the reinforcement-learning stages of modern language-model training.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:deep-learning",
@@ -386,6 +386,10 @@
     ],
     "enables": [
       {
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
+      },
+      {
         "id": "urn:ngm:class:computer-vision",
         "label": "Computer Vision"
       },
@@ -404,10 +408,6 @@
       {
         "id": "urn:ngm:class:object-detection",
         "label": "Object Detection"
-      },
-      {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
       },
       {
         "id": "urn:ngm:class:ai-game-agent",
@@ -514,8 +514,8 @@
         "label": "Blockchain Validation"
       },
       {
-        "id": "urn:ngm:class:decentralized-ai",
-        "label": "Decentralized AI"
+        "id": "urn:ngm:class:decentralised-ai",
+        "label": "Decentralised Ai"
       },
       {
         "id": "urn:ngm:class:lightning-network",
@@ -578,8 +578,8 @@
     ],
     "supports": [
       {
-        "id": "urn:ngm:class:decentralized-ai",
-        "label": "Decentralized AI"
+        "id": "urn:ngm:class:decentralised-ai",
+        "label": "Decentralised Ai"
       },
       {
         "id": "urn:ngm:class:federated-learning",
@@ -620,8 +620,8 @@
         "label": "NIST AI Standards"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -833,10 +833,6 @@
       "label": "AI Agent"
     },
     {
-      "slug": "ai-agents",
-      "label": "ai agents"
-    },
-    {
       "slug": "action-space",
       "label": "Action Space"
     },
@@ -859,11 +855,281 @@
     {
       "slug": "ground-robot",
       "label": "Ground Robot"
+    },
+    {
+      "slug": "ieee-cig",
+      "label": "IEEE CIG"
+    },
+    {
+      "slug": "sequential-decision-making",
+      "label": "Sequential Decision Making"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "http://incompleteideas.net/book/the-book-2nd.html"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/nature14236"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1207.4708"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1502.05477"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1707.06347"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1602.01783"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1801.01290"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1802.09477"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.science.org/doi/10.1126/science.275.5306.1593"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/nature16961"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1712.01815"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1509.06461"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1511.06581"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1707.06887"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1710.02298"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2003.13350"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1912.06680"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41586-019-1724-z"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41586-020-03051-4"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2301.04104"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1812.02900"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2006.04779"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2110.06169"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2106.01345"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1909.07528"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1802.01561"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1910.07113"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1703.06907"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2106.13281"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2108.10470"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2303.04137"
+    },
+    {
+      "id": "32",
+      "rel": "reference",
+      "resource": "https://deepmind.google/discover/blog/deepmind-ai-reduces-google-data-centre-cooling-bill-by-40/"
+    },
+    {
+      "id": "33",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41586-021-03544-w"
+    },
+    {
+      "id": "34",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41586-024-08032-5"
+    },
+    {
+      "id": "35",
+      "rel": "reference",
+      "resource": "https://deepmind.google/blog/how-alphachip-transformed-computer-chip-design/"
+    },
+    {
+      "id": "36",
+      "rel": "reference",
+      "resource": "https://vighneshiyer.com/research/eda-cad-vlsi/machine-learning-for-macro-placement-alphachip-the-saga/"
+    },
+    {
+      "id": "37",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1706.03741"
+    },
+    {
+      "id": "38",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2203.02155"
+    },
+    {
+      "id": "39",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2212.08073"
+    },
+    {
+      "id": "40",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2411.15124"
+    },
+    {
+      "id": "41",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2402.03300"
+    },
+    {
+      "id": "42",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41586-025-09422-z"
+    },
+    {
+      "id": "43",
+      "rel": "reference",
+      "resource": "https://gymnasium.farama.org/"
+    },
+    {
+      "id": "44",
+      "rel": "reference",
+      "resource": "https://stable-baselines3.readthedocs.io/"
+    },
+    {
+      "id": "45",
+      "rel": "reference",
+      "resource": "https://huggingface.co/docs/trl"
+    },
+    {
+      "id": "46",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2504.13837"
+    },
+    {
+      "id": "47",
+      "rel": "reference",
+      "resource": "https://arxiv.org/pdf/2506.14245"
+    },
+    {
+      "id": "48",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1705.05363"
+    },
+    {
+      "id": "49",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1810.12894"
+    },
+    {
+      "id": "50",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1901.10995"
+    },
+    {
+      "id": "51",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1606.06565"
+    },
+    {
+      "id": "52",
+      "rel": "reference",
+      "resource": "https://openai.com/index/faulty-reward-functions/"
+    }
+  ]
 }

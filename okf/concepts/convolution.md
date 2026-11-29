@@ -4,7 +4,7 @@ type: Class
 title: Convolution
 resource: urn:ngm:class:convolution
 domain: machine-learning
-description: Convolution is a mathematical operation that combines two functions by sliding one (the kernel or filter) over another (the input signal or image) and computing a weighted sum of overlapping values at each position, producing a third function that expresses how the shape of one modifies the other. In deep learning and signal processing it provides a translation-equivariant mechanism for local feat
+description: Convolution is a mathematical operation that combines two functions by sliding one, the kernel or filter, across the other and summing the weighted overlap at each position to produce a third function. It is the defining operation of linear time-invariant systems in signal processing, and the building block of convolutional neural networks, where a small set of shared, learned weights is applied l
 maturity: established
 quality: 0.92
 is-a:
@@ -62,9 +62,9 @@ relatedTo:
   - urn:ngm:class:pooling-layer
   - urn:ngm:class:activation-function
   - urn:ngm:class:transfer-learning
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T01:00:00Z"}
 ---
 
 # Convolution
 
-Convolution is a mathematical operation that combines two functions by sliding one (the kernel or filter) over another (the input signal or image) and computing a weighted sum of overlapping values at each position, producing a third function that expresses how the shape of one modifies the other. In deep learning and signal processing it provides a translation-equivariant mechanism for local feature extraction with shared parameter weights. The discrete 2D form underpins convolutional neural networks; the continuous form via the Convolution Theorem connects to Fourier analysis and frequency-domain filtering.
+Convolution is a mathematical operation that combines two functions by sliding one, the kernel or filter, across the other and summing the weighted overlap at each position to produce a third function. It is the defining operation of linear time-invariant systems in signal processing, and the building block of convolutional neural networks, where a small set of shared, learned weights is applied locally across an image, sequence, volume or graph.

@@ -11,14 +11,13 @@ is-a:
   - urn:ngm:class:industrial-automation
 requires:
   - urn:ngm:class:ethernet
-  - urn:ngm:class:real-time-systems
+  - urn:ngm:class:real-time
 enables:
   - urn:ngm:class:deterministic-networking
   - urn:ngm:class:real-time-communication
 dependsOn:
   - urn:ngm:class:industrial-ethernet
 implements:
-  - urn:ngm:class:industrial-automation
   - urn:ngm:class:industrial-automation
 contrastsWith:
   - urn:ngm:class:fieldbus
@@ -30,10 +29,7 @@ uses:
 supports:
   - urn:ngm:class:industrial-automation
   - urn:ngm:class:sensor-networks
-  - urn:ngm:class:industrial-automation
-  - urn:ngm:class:sensor-networks
 partOf:
-  - urn:ngm:class:industrial-automation
   - urn:ngm:class:industrial-automation
 relatedTo:
   - urn:ngm:class:time-sensitive-networking

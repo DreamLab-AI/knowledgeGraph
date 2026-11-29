@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Product Design is the multidisciplinary creative and engineering practice of conceiving, planning, and producing goods, digital interfaces, and services that satisfy user needs, business objectives, and manufacturing or deployment constraints \u2014 integrating human-centred research mods, aesthetic j...",
+  "definition": "Product design is the discipline of deciding what a manufactured good, software interface or service should be, and how it will be made, used and maintained. It combines user research, form and interaction design, engineering and manufacturing constraints, accessibility and, increasingly, environmental regulation. Practitioners work through iterative cycles of research, definition, ideation, prototyping and testing, and increasingly share their decisions with engineers through design systems, design tokens and generative tools.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:sc-content-and-assets",
@@ -106,8 +106,8 @@
         "label": "Stakeholder Analysis"
       },
       {
-        "id": "urn:ngm:class:accessibility-standards",
-        "label": "Accessibility Standards"
+        "id": "urn:ngm:class:accessibility-standard",
+        "label": "Accessibility Standard"
       },
       {
         "id": "urn:ngm:class:user-research",
@@ -186,8 +186,8 @@
         "label": "Material Science"
       },
       {
-        "id": "urn:ngm:class:manufacturing-processes",
-        "label": "Manufacturing Processes"
+        "id": "urn:ngm:class:manufacturing-process",
+        "label": "Manufacturing Process"
       },
       {
         "id": "urn:ngm:class:cognitive-psychology",
@@ -401,10 +401,6 @@
         "label": "Design Operations"
       },
       {
-        "id": "urn:ngm:class:cad-software",
-        "label": "CAD"
-      },
-      {
         "id": "urn:ngm:class:digital-product-passport",
         "label": "Digital Product Passport"
       }
@@ -427,9 +423,39 @@
       "slug": "spatial-computing"
     },
     {
+      "id": "urn:ngm:class:systems-theory",
+      "label": "Systems Theory",
+      "slug": "systems-theory"
+    },
+    {
       "id": "urn:ngm:class:artificial-intelligence",
       "label": "Artificial Intelligence",
       "slug": "artificial-intelligence"
+    },
+    {
+      "id": "urn:ngm:class:software-engineering",
+      "label": "Software Engineering",
+      "slug": "software-engineering"
+    },
+    {
+      "id": "urn:ngm:class:computer-science",
+      "label": "Computer Science",
+      "slug": "computer-science"
+    },
+    {
+      "id": "urn:ngm:class:infra-software-engineering",
+      "label": "Software Engineering (Infrastructure)",
+      "slug": "infra-software-engineering"
+    },
+    {
+      "id": "urn:ngm:class:cat-ai-infrastructure",
+      "label": "AI Infrastructure (Artificial Intelligence)",
+      "slug": "cat-ai-infrastructure"
+    },
+    {
+      "id": "urn:ngm:class:infrastructure",
+      "label": "Infrastructure",
+      "slug": "infrastructure"
     }
   ],
   "inheritedRelations": {
@@ -515,8 +541,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",
@@ -561,6 +587,14 @@
       {
         "id": "urn:ngm:class:pervasive-computing",
         "label": "Pervasive Computing"
+      },
+      {
+        "id": "urn:ngm:class:hardware-engineering",
+        "label": "Hardware Engineering"
+      },
+      {
+        "id": "urn:ngm:class:application-layer",
+        "label": "Application Layer"
       }
     ],
     "bridgesTo": [
@@ -647,6 +681,18 @@
       {
         "id": "urn:ngm:class:natural-language-processing",
         "label": "Natural Language Processing"
+      },
+      {
+        "id": "urn:ngm:class:fault-tolerance",
+        "label": "Fault Tolerance"
+      },
+      {
+        "id": "urn:ngm:class:high-availability",
+        "label": "High Availability"
+      },
+      {
+        "id": "urn:ngm:class:scalability",
+        "label": "Scalability"
       }
     ],
     "standardizedBy": [
@@ -657,6 +703,30 @@
       {
         "id": "urn:ngm:class:web-xr",
         "label": "WebXR"
+      },
+      {
+        "id": "urn:ngm:class:ieee-std-730",
+        "label": "IEEE Std 730"
+      },
+      {
+        "id": "urn:ngm:class:iso-iec-12207",
+        "label": "ISO/IEC 12207"
+      },
+      {
+        "id": "urn:ngm:class:swebok",
+        "label": "SWEBOK"
+      },
+      {
+        "id": "urn:ngm:class:acm",
+        "label": "ACM"
+      },
+      {
+        "id": "urn:ngm:class:ieee",
+        "label": "IEEE"
+      },
+      {
+        "id": "urn:ngm:class:iso-iec",
+        "label": "ISO/IEC"
       }
     ],
     "relatedTo": [
@@ -1054,6 +1124,10 @@
       "label": "Object Detection and Tracking"
     },
     {
+      "slug": "systems-thinking",
+      "label": "Systems Thinking"
+    },
+    {
       "slug": "text-generation",
       "label": "Text Generation"
     }
@@ -1062,5 +1136,157 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.vitsoe.com/gb/about/good-design"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.designcouncil.org.uk/resources/the-double-diamond/"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://www.iso.org/es/contents/data/standard/07/75/77520.html"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://hbr.org/1984/01/designing-services-that-deliver"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://design-system.service.gov.uk/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://m3.material.io/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://blog.google/products-and-platforms/platforms/android/material-3-expressive-android-wearos-launch/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://developer.apple.com/videos/play/wwdc2025/219"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.w3.org/community/design-tokens/2025/10/28/design-tokens-specification-reaches-first-stable-version/"
+    },
+    {
+      "id": "10",
+      "rel": "standard",
+      "resource": "https://www.w3.org/community/reports/design-tokens/CG-FINAL-format-20251028/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://styledictionary.com/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://community.penpot.app/t/faq-penpots-journey-so-far-timeline/2961/1"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.airbus.com/en/newsroom/news/2016-03-pioneering-bionic-3d-printing"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.autodesk.com/customer-stories/general-motors-generative-design"
+    },
+    {
+      "id": "15",
+      "rel": "standard",
+      "resource": "https://www.w3.org/WAI/standards-guidelines/wcag/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.w3.org/WAI/news/all/"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://lavawall.com/wcag-3-readiness/"
+    },
+    {
+      "id": "18",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/EN/legal-content/summary/accessibility-of-products-and-services.html"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://ec.europa.eu/social/main.jsp?catId=1202&intPageId=5581"
+    },
+    {
+      "id": "20",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2024/1781/oj/eng"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex:52025DC0187"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://digital-link.com/guides/espr-working-plan-2025-2030/"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/cma-cases/adobe-slash-figma-merger-inquiry"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://news.adobe.com/news/news-details/2023/adobe-and-figma-mutually-agree-to-terminate-merger-agreement"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://www.reuters.com/technology/adobe-figma-terminate-20-bln-deal-2023-12-18/"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://findalternative.to/invision/about"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://investor.figma.com/news-events/news/default.aspx"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://vercel.com/blog/announcing-v0-generative-ui"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://aiwiki.ai/wiki/vercel_v0/raw"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://www.sec.gov/Archives/edgar/data/0001579878/000157987825000026/q225pressrelease.htm"
+    }
+  ]
 }

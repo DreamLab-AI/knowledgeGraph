@@ -15,7 +15,7 @@ requires:
   - urn:ngm:class:consensus-mechanism
   - urn:ngm:class:peer-to-peer-network
 enables:
-  - urn:ngm:class:transaction-finality
+  - urn:ngm:class:finality
   - urn:ngm:class:transaction-processing
 contrastsWith:
   - urn:ngm:class:probabilistic-finality

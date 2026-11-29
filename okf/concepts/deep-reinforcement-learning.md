@@ -4,7 +4,7 @@ type: Class
 title: Deep Reinforcement Learning
 resource: urn:ngm:class:deep-reinforcement-learning
 domain: machine-learning
-description: Deep Reinforcement Learning (DRL) is a machine learning paradigm that combines deep neural networks with reinforcement learning, enabling agents to learn optimal policies for sequential decision-making tasks by interacting with an environment, receiving scalar reward signals, and updating neural network parameters through gradient-based optimisation. Grounded in the Markov Decision Process framewo
+description: Deep reinforcement learning (DRL) is the branch of machine learning in which an agent learns a decision-making policy by trial and error, using deep neural networks to represent the policy, the value of states and actions, or a model of the environment. It optimises cumulative scalar reward from raw, high-dimensional observations such as pixels or text, and it underlies game-playing systems, robot
 maturity: established
 quality: 0.9
 is-a:
@@ -80,9 +80,9 @@ relatedTo:
   - urn:ngm:class:multi-agent-reinforcement-learning
   - urn:ngm:class:exploration-exploitation-tradeoff
   - urn:ngm:class:temporal-difference-learning
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Deep Reinforcement Learning
 
-Deep Reinforcement Learning (DRL) is a machine learning paradigm that combines deep neural networks with reinforcement learning, enabling agents to learn optimal policies for sequential decision-making tasks by interacting with an environment, receiving scalar reward signals, and updating neural network parameters through gradient-based optimisation. Grounded in the Markov Decision Process framework, DRL applies the Bellman equation recursively to approximate value functions or directly optimise policies using methods such as DQN, PPO, SAC, and MuZero, achieving superhuman performance in games, robotics control, chip design, and language model alignment.
+Deep reinforcement learning (DRL) is the branch of machine learning in which an agent learns a decision-making policy by trial and error, using deep neural networks to represent the policy, the value of states and actions, or a model of the environment. It optimises cumulative scalar reward from raw, high-dimensional observations such as pixels or text, and it underlies game-playing systems, robot controllers, chip-layout tools and the reinforcement-learning stages of modern language-model training.

@@ -3,8 +3,8 @@ okf_version: "0.2"
 type: Class
 title: Affective Computing System
 resource: urn:ngm:class:affective-computing-system
-domain: ai
-description: An Affective Computing System is a computational architecture that can recognise, interpret, simulate, or respond to human emotional and affective states through the integration of multimodal physiological and behavioural signals with machine learning models. Such systems aim to make human-computer interaction more natural and context-sensitive by treating emotion as a first-class computational va
+domain: artificial-intelligence
+description: An affective computing system is a computational system that senses signals associated with human emotion, such as facial movement, voice, language, physiology and behaviour, infers an affective state from them, and adapts its own behaviour or reports the inference. It is the engineered realisation of the field of affective computing, combining signal processing, machine learning and models of emo
 maturity: emerging
 quality: 0.87
 is-a:
@@ -18,12 +18,13 @@ hasPart:
   - urn:ngm:class:affective-response-module
   - urn:ngm:class:cognitive-feedback-interface
   - urn:ngm:class:emotional-analytics-engine
+  - urn:ngm:class:sensor-fusion-layer
 requires:
   - urn:ngm:class:annotated-dataset
   - urn:ngm:class:data-labelling
   - urn:ngm:class:machine-learning
-  - urn:ngm:class:annotated-dataset
   - urn:ngm:class:sensor-fusion
+  - urn:ngm:class:machine-learning-discipline-pipeline
 enables:
   - urn:ngm:class:adaptive-interfaces
   - urn:ngm:class:adaptive-learning
@@ -36,6 +37,8 @@ dependsOn:
   - urn:ngm:class:machine-learning
   - urn:ngm:class:data-labelling
   - urn:ngm:class:physiological-signal-processing
+implements:
+  - urn:ngm:class:facial-action-coding-system
 contrastsWith:
   - urn:ngm:class:rational-agent
   - urn:ngm:class:symbolic-ai
@@ -50,7 +53,7 @@ uses:
   - urn:ngm:class:behavioral-modeling
   - urn:ngm:class:computer-vision
   - urn:ngm:class:deep-learning
-  - urn:ngm:class:speech-recognition
+  - urn:ngm:class:automatic-speech-recognition
   - urn:ngm:class:physiological-signal-processing
   - urn:ngm:class:convolutional-neural-network
   - urn:ngm:class:transformer-architecture
@@ -75,9 +78,9 @@ relatedTo:
   - urn:ngm:class:transfer-learning
   - urn:ngm:class:privacy-by-design
   - urn:ngm:class:edge-computing
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:12:19Z"}
 ---
 
 # Affective Computing System
 
-An Affective Computing System is a computational architecture that can recognise, interpret, simulate, or respond to human emotional and affective states through the integration of multimodal physiological and behavioural signals with machine learning models. Such systems aim to make human-computer interaction more natural and context-sensitive by treating emotion as a first-class computational variable.
+An affective computing system is a computational system that senses signals associated with human emotion, such as facial movement, voice, language, physiology and behaviour, infers an affective state from them, and adapts its own behaviour or reports the inference. It is the engineered realisation of the field of affective computing, combining signal processing, machine learning and models of emotion, and it is now constrained as much by scientific validity and regulation as by technical capability.

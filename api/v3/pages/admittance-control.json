@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Force control strategy where robotic systems respond to external forces by producing proportional motion governed by virtual admittance parameters (mass, damping, stiffness), enabling compliant physical interaction with uncertain or variable environments by regulating position/velocity trajectori...",
+  "definition": "Admittance control is a robot interaction-control scheme in which a measured contact force or torque is the input and a motion command is the output. A virtual mass-damper-spring model converts the sensed wrench into a position or velocity correction, which an inner position or velocity servo then tracks. It suits stiffly geared, position-controlled manipulators and is the causal dual of impedance control.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:robo-actuation-and-control",
@@ -68,16 +68,8 @@
         "label": "Admittance Transfer Function"
       },
       {
-        "id": "urn:ngm:class:position-control",
-        "label": "Position Controller"
-      },
-      {
         "id": "urn:ngm:class:virtual-mechanical-system",
         "label": "Virtual Mechanical System"
-      },
-      {
-        "id": "urn:ngm:class:hyperparameter-tuning",
-        "label": "Parameter Tuning"
       }
     ],
     "requires": [
@@ -128,10 +120,6 @@
         "label": "Contact-Based Assembly"
       },
       {
-        "id": "urn:ngm:class:rb-0094-power-and-force-limiting",
-        "label": "Force-Limited Operation"
-      },
-      {
         "id": "urn:ngm:class:delicate-handling",
         "label": "Delicate Handling"
       }
@@ -174,10 +162,6 @@
       {
         "id": "urn:ngm:class:force-to-motion-mapping",
         "label": "Force-to-Motion Mapping"
-      },
-      {
-        "id": "urn:ngm:class:trajectory-generation",
-        "label": "Compliant Trajectory Generation"
       }
     ],
     "contrastsWith": [],
@@ -188,10 +172,28 @@
       }
     ],
     "uses": [],
-    "supports": [],
+    "supports": [
+      {
+        "id": "urn:ngm:class:collaborative-systems-modality-robotics",
+        "label": "Collaborative Robotics"
+      },
+      {
+        "id": "urn:ngm:class:surgical-robotics",
+        "label": "Surgical Robotics"
+      },
+      {
+        "id": "urn:ngm:class:assembly-automation",
+        "label": "Assembly Automation"
+      }
+    ],
     "standardizedBy": [],
     "partOf": [],
-    "relatedTo": []
+    "relatedTo": [
+      {
+        "id": "urn:ngm:class:impedance-control",
+        "label": "Impedance Control"
+      }
+    ]
   },
   "inferredSuperClasses": [
     {
@@ -325,9 +327,9 @@
       "slug": "cybernetics"
     },
     {
-      "id": "urn:ngm:class:dynamical-systems-theory",
-      "label": "Dynamical Systems Theory",
-      "slug": "dynamical-systems-theory"
+      "id": "urn:ngm:class:dynamical-systems",
+      "label": "Dynamical Systems",
+      "slug": "dynamical-systems"
     },
     {
       "id": "urn:ngm:class:governance-framework",
@@ -348,11 +350,6 @@
       "id": "urn:ngm:class:real-time-control",
       "label": "Real-Time Control",
       "slug": "real-time-control"
-    },
-    {
-      "id": "urn:ngm:class:roboticsdomain",
-      "label": "RoboticsDomain",
-      "slug": "roboticsdomain"
     },
     {
       "id": "urn:ngm:class:systems-engineering",
@@ -380,9 +377,9 @@
       "slug": "feedback-systems"
     },
     {
-      "id": "urn:ngm:class:mathematical-physics",
-      "label": "Mathematical Physics",
-      "slug": "mathematical-physics"
+      "id": "urn:ngm:class:mathematical-model",
+      "label": "Mathematical Model",
+      "slug": "mathematical-model"
     },
     {
       "id": "urn:ngm:class:mathematical-science",
@@ -418,6 +415,11 @@
       "id": "urn:ngm:class:machine-learning",
       "label": "Machine Learning",
       "slug": "machine-learning"
+    },
+    {
+      "id": "urn:ngm:class:model",
+      "label": "Model",
+      "slug": "model"
     },
     {
       "id": "urn:ngm:class:robo-robot-type",
@@ -488,8 +490,8 @@
         "label": "Inverse Kinematics"
       },
       {
-        "id": "urn:ngm:class:real-time-computation",
-        "label": "Real-Time Computation"
+        "id": "urn:ngm:class:real-time-computing",
+        "label": "Real-Time Computing"
       },
       {
         "id": "urn:ngm:class:robot-dynamics",
@@ -642,6 +644,10 @@
     ],
     "bridgesTo": [
       {
+        "id": "urn:ngm:class:haptics",
+        "label": "Haptics"
+      },
+      {
         "id": "urn:ngm:class:enterprise-risk-management",
         "label": "Enterprise Risk Management"
       },
@@ -650,8 +656,8 @@
         "label": "IndustrialAutomation"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:digital-twin",
@@ -668,10 +674,6 @@
       {
         "id": "urn:ngm:class:audit",
         "label": "Audit"
-      },
-      {
-        "id": "urn:ngm:class:esg",
-        "label": "ESG"
       }
     ],
     "uses": [
@@ -710,10 +712,6 @@
     ],
     "supports": [
       {
-        "id": "urn:ngm:class:collaborative-systems-modality-robotics",
-        "label": "Collaborative Robotics"
-      },
-      {
         "id": "urn:ngm:class:humanoid-locomotion",
         "label": "Humanoid Locomotion"
       },
@@ -730,16 +728,20 @@
         "label": "Robotic Polishing"
       },
       {
-        "id": "urn:ngm:class:surgical-robotics",
-        "label": "Surgical Robotics"
-      },
-      {
         "id": "urn:ngm:class:telerobotics",
         "label": "Telerobotics"
       },
       {
         "id": "urn:ngm:class:aml-kyc-compliance",
         "label": "AML KYC Compliance"
+      },
+      {
+        "id": "urn:ngm:class:cyber-risk-management",
+        "label": "Cyber Risk Management"
+      },
+      {
+        "id": "urn:ngm:class:data-protection",
+        "label": "Data Protection"
       }
     ],
     "standardizedBy": [
@@ -752,8 +754,8 @@
         "label": "ICRA"
       },
       {
-        "id": "urn:ngm:class:ieee-ras",
-        "label": "IEEE RAS"
+        "id": "urn:ngm:class:ieee-robotics-and-automation-society",
+        "label": "IEEE Robotics And Automation Society"
       },
       {
         "id": "urn:ngm:class:iros",
@@ -816,10 +818,6 @@
         "label": "Control Theory"
       },
       {
-        "id": "urn:ngm:class:impedance-control",
-        "label": "Impedance Control"
-      },
-      {
         "id": "urn:ngm:class:kinematics",
         "label": "Kinematics"
       },
@@ -842,6 +840,10 @@
       {
         "id": "urn:ngm:class:tactile-sensing",
         "label": "Tactile Sensing"
+      },
+      {
+        "id": "urn:ngm:class:teleoperation",
+        "label": "Teleoperation"
       }
     ]
   },
@@ -1033,6 +1035,10 @@
       "label": "Force Control"
     },
     {
+      "slug": "lagrangian-mechanics",
+      "label": "Lagrangian Mechanics"
+    },
+    {
       "slug": "motion-control",
       "label": "Motion Control"
     }
@@ -1041,5 +1047,72 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1115/1.3140702"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://control.ros.org/lyrical/doc/ros2_controllers/admittance_controller/doc/userdoc.html"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1115/1.3427095"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/TSMC.1981.4308708"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1115/1.3139652"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1080/00207178808906161"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1115/1.2897725"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://ieeexplore.ieee.org/document/5509861/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://summerschool.stiff-project.org/fileadmin/pdf/1804_C19.pdf"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://docs.universal-robots.com/Universal_Robots_ROS_Documentation/rolling/doc/ur_robot_driver/ur_robot_driver/doc/usage/force_torque_control.html"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/73933.html"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.spilma.com/en/guides/industrial-robotics-iso-10218-15066"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.ibf-solutions.com/en/seminars-and-news/news/new-standards-for-industrial-robots-en-iso-10218-1-and-2"
+    }
+  ]
 }

@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A systematic emodology for measuring, analyzing, and reporting the environmental consequences of blockchain network operations, encompassing energy consumption measurement (electricity usage per transaction, annual network consumption), carbon emissions calculation (CO\u2082e from electricity generati...",
+  "definition": "Blockchain environmental impact assessment is the practice of measuring and reporting the environmental burdens of distributed ledger networks, chiefly electricity use, greenhouse gas emissions, electronic waste and water consumption. It adapts life cycle assessment and greenhouse gas accounting to systems whose consumption depends on the consensus mechanism, mining hardware and the electricity grids that supply them, and it supports regulatory disclosure, investor due diligence and policy decisions.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:bc-governance-and-regulation",
@@ -56,24 +56,12 @@
         "label": "Scope Definition"
       },
       {
-        "id": "urn:ngm:class:energy-consumption",
-        "label": "EnergyConsumptionMeasurement"
-      },
-      {
-        "id": "urn:ngm:class:carbon-accounting",
-        "label": "CarbonEmissionsCalculation"
-      },
-      {
         "id": "urn:ngm:class:ewasteanalysis",
         "label": "EWasteAnalysis"
       },
       {
         "id": "urn:ngm:class:waterusagetracking",
         "label": "WaterUsageTracking"
-      },
-      {
-        "id": "urn:ngm:class:scopedefinition",
-        "label": "ScopeDefinition"
       }
     ],
     "requires": [
@@ -90,28 +78,12 @@
         "label": "Consensus Algorithm"
       },
       {
-        "id": "urn:ngm:class:network-hash-rate",
-        "label": "Network Hash Rate"
-      },
-      {
-        "id": "urn:ngm:class:network-hash-rate",
-        "label": "NetworkHashRate"
-      },
-      {
-        "id": "urn:ngm:class:energy-management",
-        "label": "EnergyMix"
-      },
-      {
-        "id": "urn:ngm:class:hardware",
-        "label": "HardwareInventory"
+        "id": "urn:ngm:class:hash-rate",
+        "label": "Hash Rate"
       },
       {
         "id": "urn:ngm:class:datacentermetrics",
         "label": "DataCenterMetrics"
-      },
-      {
-        "id": "urn:ngm:class:consensus-algorithm",
-        "label": "ConsensusAlgorithm"
       }
     ],
     "enables": [
@@ -130,18 +102,6 @@
       {
         "id": "urn:ngm:class:regulatory-compliance",
         "label": "Regulatory Compliance"
-      },
-      {
-        "id": "urn:ngm:class:regulatory-compliance",
-        "label": "RegulatoryCompliance"
-      },
-      {
-        "id": "urn:ngm:class:investordisclosure",
-        "label": "InvestorDisclosure"
-      },
-      {
-        "id": "urn:ngm:class:carbon-accounting",
-        "label": "CarbonAccounting"
       }
     ],
     "dependsOn": [],
@@ -194,9 +154,9 @@
       "slug": "sc-governance-and-safety"
     },
     {
-      "id": "urn:ngm:class:blockchain-technology",
-      "label": "Blockchain Technology",
-      "slug": "blockchain-technology"
+      "id": "urn:ngm:class:distributed-ledger",
+      "label": "Distributed Ledger",
+      "slug": "distributed-ledger"
     },
     {
       "id": "urn:ngm:class:spatial-computing",
@@ -209,9 +169,19 @@
       "slug": "sustainable-development"
     },
     {
-      "id": "urn:ngm:class:distributed-ledger-technology",
-      "label": "Distributed Ledger Technology",
-      "slug": "distributed-ledger-technology"
+      "id": "urn:ngm:class:append-only-log",
+      "label": "Append-Only Log",
+      "slug": "append-only-log"
+    },
+    {
+      "id": "urn:ngm:class:data-structure",
+      "label": "Data Structure",
+      "slug": "data-structure"
+    },
+    {
+      "id": "urn:ngm:class:distributed-system",
+      "label": "Distributed System",
+      "slug": "distributed-system"
     },
     {
       "id": "urn:ngm:class:human-computer-interaction",
@@ -219,24 +189,39 @@
       "slug": "human-computer-interaction"
     },
     {
+      "id": "urn:ngm:class:multi-party-database",
+      "label": "Multi-Party Database",
+      "slug": "multi-party-database"
+    },
+    {
+      "id": "urn:ngm:class:network-component",
+      "label": "Network Component",
+      "slug": "network-component"
+    },
+    {
+      "id": "urn:ngm:class:state-machine-replication",
+      "label": "State Machine Replication",
+      "slug": "state-machine-replication"
+    },
+    {
       "id": "urn:ngm:class:ai-research-area",
       "label": "AI Research Area",
       "slug": "ai-research-area"
     },
     {
-      "id": "urn:ngm:class:distributed-systems",
-      "label": "Distributed Systems",
-      "slug": "distributed-systems"
+      "id": "urn:ngm:class:bc-network-component",
+      "label": "Network Component (Blockchain)",
+      "slug": "bc-network-component"
     },
     {
-      "id": "urn:ngm:class:artificial-intelligence",
-      "label": "Artificial Intelligence",
-      "slug": "artificial-intelligence"
+      "id": "urn:ngm:class:dc-protocol-and-infra",
+      "label": "Protocol and Infrastructure",
+      "slug": "dc-protocol-and-infra"
     },
     {
-      "id": "urn:ngm:class:digital-infrastructure",
-      "label": "Digital Infrastructure",
-      "slug": "digital-infrastructure"
+      "id": "urn:ngm:class:distributed-computing",
+      "label": "Distributed Computing",
+      "slug": "distributed-computing"
     },
     {
       "id": "urn:ngm:class:infra-computing-and-cloud",
@@ -244,14 +229,69 @@
       "slug": "infra-computing-and-cloud"
     },
     {
+      "id": "urn:ngm:class:network-architecture",
+      "label": "Network Architecture",
+      "slug": "network-architecture"
+    },
+    {
+      "id": "urn:ngm:class:software-engineering",
+      "label": "Software Engineering",
+      "slug": "software-engineering"
+    },
+    {
+      "id": "urn:ngm:class:ai-model-architecture",
+      "label": "AI Model Architecture",
+      "slug": "ai-model-architecture"
+    },
+    {
+      "id": "urn:ngm:class:artificial-intelligence",
+      "label": "Artificial Intelligence",
+      "slug": "artificial-intelligence"
+    },
+    {
       "id": "urn:ngm:class:cat-ai-infrastructure",
       "label": "AI Infrastructure (Artificial Intelligence)",
       "slug": "cat-ai-infrastructure"
     },
     {
+      "id": "urn:ngm:class:computer-science",
+      "label": "Computer Science",
+      "slug": "computer-science"
+    },
+    {
+      "id": "urn:ngm:class:concurrent-computing",
+      "label": "Concurrent Computing",
+      "slug": "concurrent-computing"
+    },
+    {
+      "id": "urn:ngm:class:coordination-systems",
+      "label": "Coordination Systems",
+      "slug": "coordination-systems"
+    },
+    {
+      "id": "urn:ngm:class:distributed-collaboration",
+      "label": "Distributed Collaboration",
+      "slug": "distributed-collaboration"
+    },
+    {
+      "id": "urn:ngm:class:infra-network-and-comms",
+      "label": "Network and Communication",
+      "slug": "infra-network-and-comms"
+    },
+    {
+      "id": "urn:ngm:class:infra-software-engineering",
+      "label": "Software Engineering (Infrastructure)",
+      "slug": "infra-software-engineering"
+    },
+    {
       "id": "urn:ngm:class:infrastructure",
       "label": "Infrastructure",
       "slug": "infrastructure"
+    },
+    {
+      "id": "urn:ngm:class:networked-systems",
+      "label": "Networked Systems",
+      "slug": "networked-systems"
     }
   ],
   "inheritedRelations": {
@@ -311,16 +351,16 @@
         "label": "Carbon Accounting"
       },
       {
-        "id": "urn:ngm:class:functional-unit",
-        "label": "Functional Unit"
-      },
-      {
         "id": "urn:ngm:class:inventory-data",
         "label": "Inventory Data"
       },
       {
         "id": "urn:ngm:class:supply-chain",
         "label": "Supply Chain"
+      },
+      {
+        "id": "urn:ngm:class:system-boundary",
+        "label": "System Boundary"
       }
     ],
     "enables": [
@@ -359,8 +399,8 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:blockchain-technology",
-        "label": "Blockchain Technology"
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
       },
       {
         "id": "urn:ngm:class:distributed-ledger",
@@ -383,8 +423,12 @@
         "label": "Data Centre Infrastructure"
       },
       {
-        "id": "urn:ngm:class:open-source-software",
-        "label": "Open Source Software"
+        "id": "urn:ngm:class:cryptographic-hash-function",
+        "label": "Cryptographic Hash Function"
+      },
+      {
+        "id": "urn:ngm:class:cryptography",
+        "label": "Cryptography"
       }
     ],
     "implements": [
@@ -401,24 +445,24 @@
         "label": "Byzantine Fault Tolerance"
       },
       {
+        "id": "urn:ngm:class:channel-isolation-pattern",
+        "label": "Channel Isolation Pattern"
+      },
+      {
+        "id": "urn:ngm:class:consensus-algorithm",
+        "label": "Consensus Algorithm"
+      },
+      {
+        "id": "urn:ngm:class:cryptographic-commitment",
+        "label": "Cryptographic Commitment"
+      },
+      {
         "id": "urn:ngm:class:immutability",
         "label": "Immutability"
       },
       {
-        "id": "urn:ngm:class:cap-theorem",
-        "label": "CAP Theorem"
-      },
-      {
-        "id": "urn:ngm:class:eventual-consistency",
-        "label": "Eventual Consistency"
-      },
-      {
-        "id": "urn:ngm:class:containerisation",
-        "label": "Containerisation"
-      },
-      {
-        "id": "urn:ngm:class:infrastructure-as-code",
-        "label": "Infrastructure as Code"
+        "id": "urn:ngm:class:merkle-tree",
+        "label": "Merkle Tree Structure"
       }
     ],
     "contrastsWith": [
@@ -435,14 +479,6 @@
         "label": "Material Flow Analysis"
       },
       {
-        "id": "urn:ngm:class:traditional-corporation",
-        "label": "Traditional Corporation"
-      },
-      {
-        "id": "urn:ngm:class:bitcoin-proof-of-work-protocol-environmental-issues",
-        "label": "Bitcoin Environmental Issues"
-      },
-      {
         "id": "urn:ngm:class:centralised-database",
         "label": "Centralised Database"
       },
@@ -451,8 +487,16 @@
         "label": "Traditional Financial System"
       },
       {
-        "id": "urn:ngm:class:pervasive-computing",
-        "label": "Pervasive Computing"
+        "id": "urn:ngm:class:traditional-corporation",
+        "label": "Traditional Corporation"
+      },
+      {
+        "id": "urn:ngm:class:bitcoin-proof-of-work-protocol-environmental-issues",
+        "label": "Bitcoin Environmental Issues"
+      },
+      {
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
       }
     ],
     "bridgesTo": [
@@ -485,8 +529,8 @@
         "label": "Industrial Internet of Things"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       }
     ],
     "uses": [
@@ -503,8 +547,8 @@
         "label": "Cryptographic Proof"
       },
       {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       },
       {
         "id": "urn:ngm:class:token",
@@ -545,16 +589,16 @@
         "label": "UN Sustainable Development Goals"
       },
       {
-        "id": "urn:ngm:class:biodiversity-conservation",
-        "label": "Biodiversity Conservation"
+        "id": "urn:ngm:class:identity-management",
+        "label": "Identity Management"
       },
       {
-        "id": "urn:ngm:class:carbon-footprint-reduction",
-        "label": "Carbon Footprint Reduction"
+        "id": "urn:ngm:class:real-world-asset",
+        "label": "Real World Asset"
       },
       {
-        "id": "urn:ngm:class:ai-ethics",
-        "label": "AI Ethics"
+        "id": "urn:ngm:class:retail-cbdc",
+        "label": "Retail CBDC"
       }
     ],
     "standardizedBy": [
@@ -571,6 +615,10 @@
         "label": "Product Environmental Footprint"
       },
       {
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
+      },
+      {
         "id": "urn:ngm:class:eu-ai-act",
         "label": "EU AI Act"
       },
@@ -579,22 +627,46 @@
         "label": "OECD AI Principles"
       },
       {
-        "id": "urn:ngm:class:open-xr",
-        "label": "OpenXR"
+        "id": "urn:ngm:class:eu-dlt-pilot-regime",
+        "label": "EU DLT Pilot Regime"
       },
       {
-        "id": "urn:ngm:class:web-xr",
-        "label": "WebXR"
-      },
-      {
-        "id": "urn:ngm:class:iso-14001",
-        "label": "ISO 14001 Environmental Management"
+        "id": "urn:ngm:class:fatf-travel-rule",
+        "label": "FATF Travel Rule"
       }
     ],
     "partOf": [
       {
         "id": "urn:ngm:class:sustainability",
         "label": "Sustainability"
+      },
+      {
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
+      },
+      {
+        "id": "urn:ngm:class:computer-science",
+        "label": "Computer Science"
+      },
+      {
+        "id": "urn:ngm:class:blockchain-network",
+        "label": "Blockchain Network"
+      },
+      {
+        "id": "urn:ngm:class:network-architecture",
+        "label": "Network Architecture"
+      },
+      {
+        "id": "urn:ngm:class:network-infrastructure",
+        "label": "Network Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:telecommunications-infrastructure",
+        "label": "Telecommunications Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:deep-learning",
+        "label": "Deep Learning System"
       }
     ],
     "relatedTo": [
@@ -623,8 +695,8 @@
         "label": "Stakeholder Coordination"
       },
       {
-        "id": "urn:ngm:class:token-economics",
-        "label": "Token Economics"
+        "id": "urn:ngm:class:tokenomics",
+        "label": "Tokenomics"
       },
       {
         "id": "urn:ngm:class:carbon-accounting",
@@ -730,8 +802,8 @@
       "label": "EnvironmentalAssessment"
     },
     {
-      "slug": "network-hash-rate",
-      "label": "NetworkHashRate"
+      "slug": "hash-rate",
+      "label": "Hash Rate"
     },
     {
       "slug": "regulatory-compliance",
@@ -743,5 +815,137 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/37456.html"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/38498.html"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://ccaf.io/cbnsi/cbeci"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://digiconomist.net/bitcoin-energy-consumption"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.jbs.cam.ac.uk/2025/cambridge-study-sustainable-energy-rising-in-bitcoin-mining/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://theenergymag.com/news/market-news/bitcoin-energy-consumption-mix-cambridge-eif"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://ui.adsabs.harvard.edu/abs/2021RCR...17505901D"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.cell.com/cell-reports-sustainability/pdf/S2949-7906(23)00004-6.pdf"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/j.joule.2018.04.016"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/j.joule.2019.05.012"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1038/s41893-018-0152-7"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1021/acs.est.0c05991"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2109.03667"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://carbon-ratings.com/dl/eth-report-2022"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://ethereum.org/energy-consumption/"
+    },
+    {
+      "id": "16",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg_del/2025/422/oj/eng"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://skribi.consilium.europa.eu/en/press/press-releases/2026/02/24/council-signs-off-simplification-of-sustainability-reporting-and-due-diligence-requirements-to-boost-eu-competitiveness/"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.sec.gov/newsroom/press-releases/2025-58"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.sec.gov/newsroom/press-releases/2026-49-sec-proposes-rescission-climate-related-disclosure-rules"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://ww2.arb.ca.gov/news/carb-approves-climate-transparency-regulation-entities-doing-business-california"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://carbstage.arb.ca.gov/our-work/programs/corporate-ghg-reporting/corporate-disclosure-climate-data"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://www.publicpower.org/periodical/article/ny-governor-signs-bill-placing-two-year-moratorium-certain-types-cryptocurrency-mining"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://earthjustice.org/press/2024/another-decision-upholds-denial-of-cryptominer-greenidge-generations-air-permit-dec-case-closed"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://www.eia.gov/todayinenergy/detail.php?id=63344"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2606.00587"
+    },
+    {
+      "id": "26",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/75093.html"
+    }
+  ]
 }

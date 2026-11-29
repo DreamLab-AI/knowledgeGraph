@@ -74,10 +74,6 @@
       {
         "id": "urn:ngm:class:graph-search",
         "label": "Graph Search"
-      },
-      {
-        "id": "urn:ngm:class:spatial-computing-paradigm",
-        "label": "Spatial Computing Paradigm"
       }
     ],
     "uses": [
@@ -188,8 +184,8 @@
         "label": "Simultaneous Localisation and Mapping"
       },
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
+        "id": "urn:ngm:class:trajectory-planning",
+        "label": "Trajectory Planning"
       }
     ],
     "requires": [
@@ -368,7 +364,7 @@
         "label": "Computer Vision"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       }
     ],
@@ -382,28 +378,28 @@
         "label": "Navigation"
       },
       {
-        "id": "urn:ngm:class:probabilistic-roadmap",
-        "label": "Probabilistic Roadmap"
+        "id": "urn:ngm:class:a-star-algorithm",
+        "label": "A Star Algorithm"
       },
       {
-        "id": "urn:ngm:class:rrt-algorithm",
-        "label": "RRT Algorithm"
+        "id": "urn:ngm:class:collision-detection",
+        "label": "Collision Detection"
       },
       {
-        "id": "urn:ngm:class:search-algorithm",
-        "label": "A* Search"
+        "id": "urn:ngm:class:costmap",
+        "label": "Costmap"
       },
       {
-        "id": "urn:ngm:class:dynamic-programming",
-        "label": "Dynamic Programming"
+        "id": "urn:ngm:class:heuristic-search",
+        "label": "Heuristic Search"
       },
       {
-        "id": "urn:ngm:class:heuristic-function",
-        "label": "Heuristic Function"
+        "id": "urn:ngm:class:model-predictive-control",
+        "label": "Model Predictive Control"
       },
       {
-        "id": "urn:ngm:class:knowledge-graph",
-        "label": "Knowledge Graph"
+        "id": "urn:ngm:class:occupancy-grid",
+        "label": "Occupancy Grid"
       }
     ],
     "supports": [
@@ -466,8 +462,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -498,28 +494,28 @@
         "label": "Perception and Sensing"
       },
       {
+        "id": "urn:ngm:class:kinematics",
+        "label": "Kinematics"
+      },
+      {
         "id": "urn:ngm:class:multi-robot-coordination",
         "label": "Multi-Robot Coordination"
       },
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
+        "id": "urn:ngm:class:nav2",
+        "label": "Nav2"
+      },
+      {
+        "id": "urn:ngm:class:robot-operating-system",
+        "label": "Robot Operating System"
+      },
+      {
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
       },
       {
         "id": "urn:ngm:class:monte-carlo-tree-search",
         "label": "Monte Carlo Tree Search"
-      },
-      {
-        "id": "urn:ngm:class:satisfiability",
-        "label": "Satisfiability"
-      },
-      {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
-      },
-      {
-        "id": "urn:ngm:class:neural-network",
-        "label": "Neural Network"
       }
     ]
   },

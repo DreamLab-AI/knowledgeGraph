@@ -12,10 +12,10 @@ is-a:
 hasPart:
   - urn:ngm:class:lidar
   - urn:ngm:class:stereo-camera
-  - urn:ngm:class:imu
+  - urn:ngm:class:inertial-measurement-unit
   - urn:ngm:class:tactile-sensor
   - urn:ngm:class:sensor-fusion
-  - urn:ngm:class:slam
+  - urn:ngm:class:simultaneous-localisation-and-mapping
   - urn:ngm:class:object-detection
 enables:
   - urn:ngm:class:motion-planning

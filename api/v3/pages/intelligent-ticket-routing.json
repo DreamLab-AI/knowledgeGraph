@@ -157,8 +157,8 @@
         "label": "Virtual Agent"
       },
       {
-        "id": "urn:ngm:class:agent-loop",
-        "label": "Agent Loop"
+        "id": "urn:ngm:class:action-execution",
+        "label": "Action Execution"
       }
     ],
     "requires": [
@@ -187,12 +187,12 @@
         "label": "Task-Oriented Dialogue"
       },
       {
-        "id": "urn:ngm:class:context-window",
-        "label": "Context Window"
+        "id": "urn:ngm:class:action-space",
+        "label": "Action Space"
       },
       {
-        "id": "urn:ngm:class:foundation-model",
-        "label": "Foundation Model"
+        "id": "urn:ngm:class:api-access",
+        "label": "API Access"
       }
     ],
     "enables": [
@@ -221,12 +221,12 @@
         "label": "Self-Service Portal"
       },
       {
-        "id": "urn:ngm:class:automated-planning",
-        "label": "Automated Planning"
+        "id": "urn:ngm:class:adaptive-behaviour",
+        "label": "Adaptive Behavior"
       },
       {
-        "id": "urn:ngm:class:autonomous-decision-making",
-        "label": "Autonomous Decision Making"
+        "id": "urn:ngm:class:automated-planning",
+        "label": "Automated Planning"
       }
     ],
     "dependsOn": [
@@ -277,24 +277,24 @@
         "label": "Workflow Automation"
       },
       {
+        "id": "urn:ngm:class:active-learning",
+        "label": "Active Learning"
+      },
+      {
+        "id": "urn:ngm:class:autonomous-behavior",
+        "label": "Autonomous Behavior"
+      },
+      {
         "id": "urn:ngm:class:belief-desire-intention",
         "label": "Belief-Desire-Intention"
       },
       {
-        "id": "urn:ngm:class:plan-and-execute",
-        "label": "Plan and Execute"
+        "id": "urn:ngm:class:decision-making",
+        "label": "Decision Making"
       },
       {
-        "id": "urn:ngm:class:re-act-pattern",
-        "label": "ReAct Pattern"
-      },
-      {
-        "id": "urn:ngm:class:reflexion",
-        "label": "Reflexion Pattern"
-      },
-      {
-        "id": "urn:ngm:class:tree-of-thoughts",
-        "label": "Tree of Thoughts"
+        "id": "urn:ngm:class:imitation-learning",
+        "label": "Imitation Learning"
       }
     ],
     "contrastsWith": [
@@ -327,8 +327,8 @@
         "label": "Rule-Based System"
       },
       {
-        "id": "urn:ngm:class:batch-processing",
-        "label": "Batch Data Processing"
+        "id": "urn:ngm:class:single-agent-system",
+        "label": "Single-Agent System"
       }
     ],
     "bridgesTo": [
@@ -341,28 +341,28 @@
         "label": "Contact Centre AI"
       },
       {
-        "id": "urn:ngm:class:computer-use",
-        "label": "Computer Use"
+        "id": "urn:ngm:class:agentic-internet",
+        "label": "Agentic Internet"
       },
       {
-        "id": "urn:ngm:class:decentralised-autonomous-organisation",
-        "label": "Decentralised Autonomous Organisations"
+        "id": "urn:ngm:class:algorithmic-trading",
+        "label": "Algorithmic Trading"
       },
       {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
+        "id": "urn:ngm:class:autonomous-economic-agent",
+        "label": "Autonomous Economic Agent"
       },
       {
-        "id": "urn:ngm:class:robotic-process-automation",
-        "label": "Robotic Process Automation"
+        "id": "urn:ngm:class:autonomous-robot",
+        "label": "Autonomous Robot"
       },
       {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
+        "id": "urn:ngm:class:bitcoin-proof-of-work-protocol",
+        "label": "Bitcoin Proof-of-Work Protocol"
       },
       {
-        "id": "urn:ngm:class:scientific-discovery",
-        "label": "Scientific Discovery"
+        "id": "urn:ngm:class:bitcoin-trading-bot",
+        "label": "Bitcoin Trading Bot"
       }
     ],
     "uses": [
@@ -373,6 +373,10 @@
       {
         "id": "urn:ngm:class:agentic-rag",
         "label": "Agentic RAG"
+      },
+      {
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       },
       {
         "id": "urn:ngm:class:conversational-ai",
@@ -393,10 +397,6 @@
       {
         "id": "urn:ngm:class:machine-learning",
         "label": "Machine Learning"
-      },
-      {
-        "id": "urn:ngm:class:named-entity-recognition",
-        "label": "Named Entity Recognition"
       }
     ],
     "supports": [
@@ -405,7 +405,7 @@
         "label": "Active Learning"
       },
       {
-        "id": "urn:ngm:class:customer-relationship-management",
+        "id": "urn:ngm:class:crm",
         "label": "Customer Relationship Management"
       },
       {
@@ -487,10 +487,6 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:ai-agent",
-        "label": "AI Agent"
-      },
-      {
         "id": "urn:ngm:class:customer-support-automation",
         "label": "Customer Support Automation"
       },
@@ -517,6 +513,10 @@
       {
         "id": "urn:ngm:class:robotic-process-automation",
         "label": "Robotic Process Automation"
+      },
+      {
+        "id": "urn:ngm:class:workflow-automation",
+        "label": "Workflow Automation"
       }
     ]
   },

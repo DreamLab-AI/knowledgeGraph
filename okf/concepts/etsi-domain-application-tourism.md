@@ -13,9 +13,6 @@ is-a:
 enables:
   - urn:ngm:class:tourism-application-classification
   - urn:ngm:class:cultural-experience-categorization
-dependsOn:
-  - urn:ngm:class:infrastructuredomain
-  - urn:ngm:class:virtualsocietydomain
 bridgesTo:
   - urn:ngm:class:telecollaboration
 partOf:

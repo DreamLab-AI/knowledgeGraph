@@ -8,7 +8,7 @@ description: REST (Representational State Transfer) is an architectural style fo
 maturity: established
 quality: 0.72
 is-a:
-  - urn:ngm:class:web-standards
+  - urn:ngm:class:web-standard
 requires:
   - urn:ngm:class:http
 enables:

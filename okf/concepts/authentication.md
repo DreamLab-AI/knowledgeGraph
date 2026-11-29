@@ -4,7 +4,7 @@ type: Class
 title: Authentication
 resource: urn:ngm:class:authentication
 domain: security
-description: Authentication is the security process of verifying that a claimed identity of a user, device, application, or service is genuine before granting access to protected resources. It is fundamentally distinct from authorisation, which determines what permissions an authenticated principal possesses. Authentication evidence is categorised into knowledge factors (passwords, PINs, security questions), p
+description: Authentication is the process by which a system establishes that a person, device, application or service is the principal it claims to be, before granting access to protected resources. It is distinct from authorisation, which decides what an authenticated principal may do. Evidence takes the form of secrets the claimant knows, objects they hold or characteristics they have, increasingly replaced
 maturity: mature
 quality: 0.74
 is-a:
@@ -19,14 +19,13 @@ enables:
   - urn:ngm:class:authorisation
   - urn:ngm:class:session-management
 dependsOn:
-  - urn:ngm:class:digital-signatures
+  - urn:ngm:class:digital-signature
   - urn:ngm:class:secure-communication
   - urn:ngm:class:key-management
 implements:
   - urn:ngm:class:oauth-2-0
   - urn:ngm:class:open-id-connect
   - urn:ngm:class:saml
-  - urn:ngm:class:fido2
   - urn:ngm:class:fido2
 contrastsWith:
   - urn:ngm:class:authorisation
@@ -42,13 +41,13 @@ supports:
 relatedTo:
   - urn:ngm:class:multi-factor-authentication
   - urn:ngm:class:federation
-  - urn:ngm:class:threat-model
+  - urn:ngm:class:threat-modelling
   - urn:ngm:class:biometrics
   - urn:ngm:class:identity-provider
   - urn:ngm:class:gnss-spoofing
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Authentication
 
-Authentication is the security process of verifying that a claimed identity of a user, device, application, or service is genuine before granting access to protected resources. It is fundamentally distinct from authorisation, which determines what permissions an authenticated principal possesses. Authentication evidence is categorised into knowledge factors (passwords, PINs, security questions), possession factors (hardware security keys, TOTP devices, mobile authenticators), and inherence factors (biometrics such as fingerprint or facial recognition), with cryptographic proofs (digital signatures, TLS client certificates, FIDO2 passkeys) increasingly replacing shared-secret schemes. Modern secure systems combine multiple independent factors through multi-factor authentication to achieve strong resistance against credential theft, phishing, replay attacks, and session hijacking.
+Authentication is the process by which a system establishes that a person, device, application or service is the principal it claims to be, before granting access to protected resources. It is distinct from authorisation, which decides what an authenticated principal may do. Evidence takes the form of secrets the claimant knows, objects they hold or characteristics they have, increasingly replaced by cryptographic proofs of key possession.

@@ -4,7 +4,7 @@ type: Class
 title: Product Design
 resource: urn:ngm:class:product-design
 domain: spatial-computing
-description: Product Design is the multidisciplinary creative and engineering practice of conceiving, planning, and producing goods, digital interfaces, and services that satisfy user needs, business objectives, and manufacturing or deployment constraints — integrating human-centred research mods, aesthetic j...
+description: Product design is the discipline of deciding what a manufactured good, software interface or service should be, and how it will be made, used and maintained. It combines user research, form and interaction design, engineering and manufacturing constraints, accessibility and, increasingly, environmental regulation. Practitioners work through iterative cycles of research, definition, ideation, proto
 maturity: established
 quality: 0.52
 is-a:
@@ -30,7 +30,7 @@ hasPart:
 requires:
   - urn:ngm:class:design-systems
   - urn:ngm:class:stakeholder-analysis
-  - urn:ngm:class:accessibility-standards
+  - urn:ngm:class:accessibility-standard
   - urn:ngm:class:user-research
   - urn:ngm:class:prototyping-tools
   - urn:ngm:class:manufacturing-constraints
@@ -51,7 +51,7 @@ dependsOn:
   - urn:ngm:class:visual-design
   - urn:ngm:class:interaction-design
   - urn:ngm:class:material-science
-  - urn:ngm:class:manufacturing-processes
+  - urn:ngm:class:manufacturing-process
   - urn:ngm:class:cognitive-psychology
   - urn:ngm:class:ergonomics
 implements:
@@ -108,11 +108,10 @@ relatedTo:
   - urn:ngm:class:industrial-design
   - urn:ngm:class:design-research
   - urn:ngm:class:design-operations
-  - urn:ngm:class:cad-software
   - urn:ngm:class:digital-product-passport
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:00:00Z"}
 ---
 
 # Product Design
 
-Product Design is the multidisciplinary creative and engineering practice of conceiving, planning, and producing goods, digital interfaces, and services that satisfy user needs, business objectives, and manufacturing or deployment constraints — integrating human-centred research mods, aesthetic j...
+Product design is the discipline of deciding what a manufactured good, software interface or service should be, and how it will be made, used and maintained. It combines user research, form and interaction design, engineering and manufacturing constraints, accessibility and, increasingly, environmental regulation. Practitioners work through iterative cycles of research, definition, ideation, prototyping and testing, and increasingly share their decisions with engineers through design systems, design tokens and generative tools.

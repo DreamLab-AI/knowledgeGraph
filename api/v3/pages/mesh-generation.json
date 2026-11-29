@@ -380,6 +380,10 @@
     {
       "slug": "3-d-generation",
       "label": "3D Generation"
+    },
+    {
+      "slug": "physics-informed-neural-network",
+      "label": "Physics-Informed Neural Network"
     }
   ],
   "reviewBinding": {

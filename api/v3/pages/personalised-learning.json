@@ -4,7 +4,7 @@
   "slug": "personalised-learning",
   "public": true,
   "classIri": "urn:ngm:class:personalised-learning",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
@@ -99,8 +99,8 @@
         "label": "Spaced Repetition"
       },
       {
-        "id": "urn:ngm:class:recommendation-systems",
-        "label": "Recommendation Systems"
+        "id": "urn:ngm:class:recommendation-system",
+        "label": "Recommendation System"
       }
     ],
     "supports": [
@@ -112,10 +112,6 @@
     "standardizedBy": [],
     "partOf": [],
     "relatedTo": [
-      {
-        "id": "urn:ngm:class:education-technology",
-        "label": "Education Technology"
-      },
       {
         "id": "urn:ngm:class:curriculum-learning",
         "label": "Curriculum Learning"
@@ -202,8 +198,16 @@
         "label": "Accessibility"
       },
       {
+        "id": "urn:ngm:class:digital-identity",
+        "label": "Digital Identity"
+      },
+      {
         "id": "urn:ngm:class:digital-infrastructure",
         "label": "Digital Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:learning-management-system",
+        "label": "Learning Management System"
       },
       {
         "id": "urn:ngm:class:machine-learning",
@@ -214,22 +218,18 @@
         "label": "Natural Language Processing"
       },
       {
+        "id": "urn:ngm:class:network-infrastructure",
+        "label": "Network Infrastructure"
+      },
+      {
         "id": "urn:ngm:class:computational-infrastructure",
         "label": "Computational Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:neural-network",
-        "label": "Neural Network"
-      },
-      {
-        "id": "urn:ngm:class:training-data",
-        "label": "Training Data"
       }
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:collaborative-systems-modality-learning",
-        "label": "Collaborative Learning"
+        "id": "urn:ngm:class:collective-learning",
+        "label": "Collective Learning"
       },
       {
         "id": "urn:ngm:class:competency-based-education",
@@ -248,16 +248,16 @@
         "label": "Scalable Education"
       },
       {
+        "id": "urn:ngm:class:skills-assessment",
+        "label": "Skills Assessment"
+      },
+      {
         "id": "urn:ngm:class:autonomous-system",
         "label": "Autonomous System"
       },
       {
         "id": "urn:ngm:class:decision-support",
         "label": "Decision Support"
-      },
-      {
-        "id": "urn:ngm:class:intelligent-automation",
-        "label": "Intelligent Automation"
       }
     ],
     "dependsOn": [
@@ -332,6 +332,14 @@
         "label": "Large Language Model"
       },
       {
+        "id": "urn:ngm:class:machine-learning",
+        "label": "Machine Learning"
+      },
+      {
+        "id": "urn:ngm:class:natural-language-processing",
+        "label": "Natural Language Processing"
+      },
+      {
         "id": "urn:ngm:class:virtual-reality",
         "label": "Virtual Reality"
       },
@@ -342,13 +350,25 @@
       {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
-      },
-      {
-        "id": "urn:ngm:class:telecollaboration",
-        "label": "Telecollaboration"
       }
     ],
     "uses": [
+      {
+        "id": "urn:ngm:class:adaptive-learning",
+        "label": "Adaptive Learning"
+      },
+      {
+        "id": "urn:ngm:class:artificial-intelligence",
+        "label": "Artificial Intelligence"
+      },
+      {
+        "id": "urn:ngm:class:augmented-reality",
+        "label": "Augmented Reality"
+      },
+      {
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
+      },
       {
         "id": "urn:ngm:class:computer-vision",
         "label": "Computer Vision"
@@ -364,18 +384,6 @@
       {
         "id": "urn:ngm:class:machine-learning",
         "label": "Machine Learning"
-      },
-      {
-        "id": "urn:ngm:class:natural-language-processing",
-        "label": "Natural Language Processing"
-      },
-      {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
-      },
-      {
-        "id": "urn:ngm:class:deep-learning",
-        "label": "Deep Learning"
       }
     ],
     "supports": [
@@ -424,8 +432,20 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:accessibility",
+        "label": "Accessibility"
+      },
+      {
         "id": "urn:ngm:class:cognitive-science",
         "label": "Cognitive Science"
+      },
+      {
+        "id": "urn:ngm:class:digital-twin",
+        "label": "Digital Twin"
+      },
+      {
+        "id": "urn:ngm:class:extended-reality",
+        "label": "Extended Reality"
       },
       {
         "id": "urn:ngm:class:gamification",
@@ -442,18 +462,6 @@
       {
         "id": "urn:ngm:class:learning-science",
         "label": "Learning Science"
-      },
-      {
-        "id": "urn:ngm:class:open-educational-resources",
-        "label": "Open Educational Resources"
-      },
-      {
-        "id": "urn:ngm:class:ai-infrastructure",
-        "label": "AI Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:ai-safety",
-        "label": "AI Safety"
       }
     ]
   },
@@ -480,12 +488,20 @@
       "label": "Customer Experience"
     },
     {
+      "slug": "differentiated-instruction",
+      "label": "Differentiated Instruction"
+    },
+    {
       "slug": "education-and-ai",
       "label": "Education and AI"
     },
     {
       "slug": "educational-narrative",
       "label": "Educational Narrative"
+    },
+    {
+      "slug": "traditional-classroom-instruction",
+      "label": "Traditional Classroom Instruction"
     }
   ],
   "reviewBinding": {

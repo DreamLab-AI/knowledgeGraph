@@ -14,7 +14,7 @@ enables:
   - urn:ngm:class:decentralised-finance
 uses:
   - urn:ngm:class:cross-chain-messaging
-  - urn:ngm:class:cross-chain-interoperability
+  - urn:ngm:class:blockchain-interoperability
   - urn:ngm:class:blockchain-interoperability
 relatedTo:
   - urn:ngm:class:cross-chain-bridge

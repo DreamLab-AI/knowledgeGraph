@@ -8,7 +8,7 @@ description: Anoma is a protocol and architecture for intent-centric and privacy
 maturity: established
 quality: 0.6
 is-a:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
 requires:
   - urn:ngm:class:cryptography
 enables:

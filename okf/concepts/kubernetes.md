@@ -16,7 +16,7 @@ enables:
   - urn:ngm:class:platform-engineering
   - urn:ngm:class:machine-learning-discipline-infrastructure
 dependsOn:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:software-infrastructure
 uses:
   - urn:ngm:class:api-gateway
@@ -25,11 +25,11 @@ supports:
   - urn:ngm:class:cloud-computing
   - urn:ngm:class:distributed-training
 relatedTo:
-  - urn:ngm:class:microservices-architecture
+  - urn:ngm:class:microservices
   - urn:ngm:class:distributed-system
   - urn:ngm:class:cloud-native-applications
   - urn:ngm:class:software-platform
-  - urn:ngm:class:technology-infrastructure
+  - urn:ngm:class:infrastructure
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

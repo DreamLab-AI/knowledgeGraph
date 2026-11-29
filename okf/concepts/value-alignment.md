@@ -4,7 +4,7 @@ type: Class
 title: Value Alignment
 resource: urn:ngm:class:value-alignment
 domain: artificial-intelligence
-description: The challenge and process of ensuring AI systems pursue objectives that align with human values, even as those systems become more capable and autonomous. Value alignment addresses both technical and philosophical questions about encoding human preferences into AI behaviour.
+description: Value alignment is the problem, within artificial intelligence research, of ensuring that an AI system's goals and behaviour match the values, intentions and interests of the people it serves, and of society more widely, including as the system grows more capable and autonomous. It spans technical questions of specification and training, and philosophical questions about which values should be enc
 maturity: emerging
 quality: 0
 is-a:
@@ -40,9 +40,9 @@ relatedTo:
   - urn:ngm:class:fairness
   - urn:ngm:class:bias
   - urn:ngm:class:existential-risk
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T23:30:00Z"}
 ---
 
 # Value Alignment
 
-The challenge and process of ensuring AI systems pursue objectives that align with human values, even as those systems become more capable and autonomous. Value alignment addresses both technical and philosophical questions about encoding human preferences into AI behaviour.
+Value alignment is the problem, within artificial intelligence research, of ensuring that an AI system's goals and behaviour match the values, intentions and interests of the people it serves, and of society more widely, including as the system grows more capable and autonomous. It spans technical questions of specification and training, and philosophical questions about which values should be encoded and who decides. It is the central concern of the wider field of AI alignment.

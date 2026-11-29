@@ -14,7 +14,7 @@ hasPart:
   - urn:ngm:class:certificate-revocation-list
 requires:
   - urn:ngm:class:certificate-authority
-  - urn:ngm:class:cryptographic-keys
+  - urn:ngm:class:cryptographic-key
   - urn:ngm:class:public-key-infrastructure
   - urn:ngm:class:digital-signature
 enables:
@@ -41,7 +41,7 @@ supports:
   - urn:ngm:class:code-signing
 standardizedBy:
   - urn:ngm:class:ietf
-  - urn:ngm:class:web-standards
+  - urn:ngm:class:web-standard
 relatedTo:
   - urn:ngm:class:certificate-transparency
   - urn:ngm:class:online-certificate-status-protocol

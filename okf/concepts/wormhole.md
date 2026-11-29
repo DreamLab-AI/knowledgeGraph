@@ -21,9 +21,7 @@ enables:
 contrastsWith:
   - urn:ngm:class:layer-zero
   - urn:ngm:class:axelar
-  - urn:ngm:class:ibc
-  - urn:ngm:class:light-client
-  - urn:ngm:class:ibc
+  - urn:ngm:class:inter-blockchain-communication
   - urn:ngm:class:light-client
 bridgesTo:
   - urn:ngm:class:zero-knowledge-proof
@@ -33,12 +31,10 @@ uses:
   - urn:ngm:class:multisignature
   - urn:ngm:class:lock-and-mint-mechanism
   - urn:ngm:class:guardian-network
-  - urn:ngm:class:multisignature
 partOf:
   - urn:ngm:class:multichain-ecosystem
-  - urn:ngm:class:multi-chain-ecosystem
 relatedTo:
-  - urn:ngm:class:cross-chain-interoperability
+  - urn:ngm:class:blockchain-interoperability
   - urn:ngm:class:blockchain-interoperability
   - urn:ngm:class:decentralised-finance
   - urn:ngm:class:oracle-network

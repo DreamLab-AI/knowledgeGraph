@@ -8,14 +8,14 @@ description: Oblivious transfer is a foundational cryptographic protocol in whic
 maturity: established
 quality: 0.62
 is-a:
-  - urn:ngm:class:secure-multi-party-computation
+  - urn:ngm:class:multi-party-computation
 hasPart:
   - urn:ngm:class:public-key-cryptography
 requires:
   - urn:ngm:class:public-key-cryptography
   - urn:ngm:class:key-exchange
 enables:
-  - urn:ngm:class:secure-multi-party-computation
+  - urn:ngm:class:multi-party-computation
   - urn:ngm:class:secure-aggregation
 contrastsWith:
   - urn:ngm:class:homomorphic-encryption
@@ -26,7 +26,7 @@ uses:
 supports:
   - urn:ngm:class:differential-privacy
 partOf:
-  - urn:ngm:class:secure-multi-party-computation
+  - urn:ngm:class:multi-party-computation
 relatedTo:
   - urn:ngm:class:zero-knowledge-proof
   - urn:ngm:class:homomorphic-encryption

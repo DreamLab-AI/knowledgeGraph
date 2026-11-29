@@ -19,7 +19,7 @@ requires:
 enables:
   - urn:ngm:class:autonomous-vehicle
   - urn:ngm:class:autonomous-robot
-  - urn:ngm:class:robotic-manipulation
+  - urn:ngm:class:manipulation
   - urn:ngm:class:human-robot-interaction
 dependsOn:
   - urn:ngm:class:sensor-fusion

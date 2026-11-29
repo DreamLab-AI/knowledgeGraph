@@ -15,38 +15,52 @@ hasPart:
   - urn:ngm:class:mempool
   - urn:ngm:class:block
   - urn:ngm:class:native-token
+  - urn:ngm:class:consensus-mechanism
 requires:
   - urn:ngm:class:consensus-protocol
   - urn:ngm:class:cryptographic-hash-function
   - urn:ngm:class:peer-to-peer-network
   - urn:ngm:class:validator-node
+  - urn:ngm:class:consensus-mechanism
 enables:
-  - urn:ngm:class:layer-2-networks
+  - urn:ngm:class:layer2
   - urn:ngm:class:smart-contract
   - urn:ngm:class:decentralised-application
   - urn:ngm:class:tokenization
-  - urn:ngm:class:tokenization
+  - urn:ngm:class:layer-2-scaling
+dependsOn:
+  - urn:ngm:class:scalability
+implements:
+  - urn:ngm:class:distributed-ledger
 contrastsWith:
-  - urn:ngm:class:layer-2-networks
+  - urn:ngm:class:layer2
   - urn:ngm:class:sidechain
   - urn:ngm:class:centralised-database
+  - urn:ngm:class:layer-2-scaling
 bridgesTo:
   - urn:ngm:class:decentralised-finance
   - urn:ngm:class:digital-identity
   - urn:ngm:class:data-provenance
+  - urn:ngm:class:avalanche
+  - urn:ngm:class:cardano
+uses:
+  - urn:ngm:class:proof-of-stake
+  - urn:ngm:class:proof-of-work
+supports:
+  - urn:ngm:class:smart-contract
+  - urn:ngm:class:layer2
 standardizedBy:
   - urn:ngm:class:ethereum-improvement-proposal
   - urn:ngm:class:bitcoin-proof-of-work-protocol-improvement-proposals
-  - urn:ngm:class:bitcoin-proof-of-work-protocol-improvement-proposals
-partOf:
-  - urn:ngm:class:blockchain-domain
 relatedTo:
   - urn:ngm:class:proof-of-work
   - urn:ngm:class:proof-of-stake
   - urn:ngm:class:blockchain-scalability
   - urn:ngm:class:finality
   - urn:ngm:class:sharding
-  - urn:ngm:class:blockchain-scalability
+  - urn:ngm:class:blockchain-network
+  - urn:ngm:class:ethereum
+  - urn:ngm:class:bitcoin
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

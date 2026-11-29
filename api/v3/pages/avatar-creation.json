@@ -47,18 +47,6 @@
       {
         "id": "urn:ngm:class:avatar-customization",
         "label": "Customization Interfaces"
-      },
-      {
-        "id": "urn:ngm:class:3d-modelling",
-        "label": "3D Modeling Tools"
-      },
-      {
-        "id": "urn:ngm:class:ai-art-generation",
-        "label": "AI Generation Systems"
-      },
-      {
-        "id": "urn:ngm:class:avatar-customization",
-        "label": "Customization Interfaces"
       }
     ],
     "enables": [
@@ -73,14 +61,6 @@
       {
         "id": "urn:ngm:class:virtual-self-expression",
         "label": "Virtual Self-Expression"
-      },
-      {
-        "id": "urn:ngm:class:metaverse",
-        "label": "Metaverse Participation"
-      },
-      {
-        "id": "urn:ngm:class:persona",
-        "label": "Digital Persona Management"
       }
     ],
     "dependsOn": [],
@@ -219,8 +199,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       }
     ],
     "contrastsWith": [
@@ -392,8 +372,8 @@
   ],
   "backlinks": [
     {
-      "slug": "gaussian-splatting",
-      "label": "Gaussian Splatting"
+      "slug": "3-d-gaussian-splatting",
+      "label": "3D Gaussian Splatting"
     },
     {
       "slug": "human-capture-and-recognition",

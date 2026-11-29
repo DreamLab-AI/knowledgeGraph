@@ -12,7 +12,6 @@ is-a:
 enables:
   - urn:ngm:class:generative-ai
   - urn:ngm:class:metaverse
-  - urn:ngm:class:metaverse-domain
 dependsOn:
   - urn:ngm:class:neural-network
 bridgesTo:

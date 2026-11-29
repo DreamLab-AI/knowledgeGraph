@@ -10,16 +10,16 @@ quality: 0.7
 is-a:
   - urn:ngm:class:robo-perception
 hasPart:
-  - urn:ngm:class:rb-0077-depth-camera
-  - urn:ngm:class:rb-0066-robot-sensor
+  - urn:ngm:class:depth-camera
+  - urn:ngm:class:robot-sensor
 enables:
-  - urn:ngm:class:rb-0065-visual-servoing
+  - urn:ngm:class:visual-servoing
   - urn:ngm:class:human-robot-interaction
 uses:
   - urn:ngm:class:computer-vision
   - urn:ngm:class:object-detection
   - urn:ngm:class:point-cloud
-  - urn:ngm:class:slam
+  - urn:ngm:class:simultaneous-localisation-and-mapping
 relatedTo:
   - urn:ngm:class:rb-0069-lidar
   - urn:ngm:class:perception-system

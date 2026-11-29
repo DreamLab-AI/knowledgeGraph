@@ -4,7 +4,7 @@ type: Class
 title: Procedural and Hybrid 4D
 resource: urn:ngm:class:procedural-and-hybrid-4-d
 domain: spatial-computing
-description: "Procedural and Hybrid 4D is a compound domain in graphics and creative tooling that unifies two convergent paradigms: (1) procedural generation — the algorithmic, rule-driven construction of geometry, materials, animation, simulation, and environment data using mathematical operations rather than..."
+description: "Procedural and Hybrid 4D is the practice of building time-varying three-dimensional content by combining rule-driven procedural generation and simulation with learned neural or Gaussian-based scene representations. \"4D\" refers to the temporal axis: geometry, materials and motion are generated, simulated or reconstructed as they evolve. The field joins node-graph authoring tools, physics solvers, U"
 maturity: established
 quality: 0.52
 is-a:
@@ -16,18 +16,15 @@ is-a:
   - urn:ngm:class:simulation
   - urn:ngm:class:generative-ai
 hasPart:
-  - urn:ngm:class:gaussian-splatting
+  - urn:ngm:class:3-d-gaussian-splatting
   - urn:ngm:class:blender-3d-creation-suite
-  - urn:ngm:class:ne-rf
-  - urn:ngm:class:open-usd
+  - urn:ngm:class:neural-radiance-field
+  - urn:ngm:class:universal-scene-description
   - urn:ngm:class:unreal-engine
   - urn:ngm:class:houdini-sidefx
-  - urn:ngm:class:blender-3d-creation-suite
-  - urn:ngm:class:unreal-engine
   - urn:ngm:class:embergen
   - urn:ngm:class:cascadeur
   - urn:ngm:class:wonder-studio
-  - urn:ngm:class:gaussian-splatting
   - urn:ngm:class:sdf-hybrid-models
   - urn:ngm:class:infinigen
 requires:
@@ -47,7 +44,7 @@ enables:
   - urn:ngm:class:ai-animation
   - urn:ngm:class:4d-content-creation
 dependsOn:
-  - urn:ngm:class:open-usd
+  - urn:ngm:class:universal-scene-description
   - urn:ngm:class:cuda
   - urn:ngm:class:vulkan
   - urn:ngm:class:metal
@@ -56,7 +53,7 @@ dependsOn:
   - urn:ngm:class:machine-learning
 implements:
   - urn:ngm:class:signed-distance-function
-  - urn:ngm:class:gaussian-splatting
+  - urn:ngm:class:3-d-gaussian-splatting
   - urn:ngm:class:neural-radiance-field
   - urn:ngm:class:material-point-method
   - urn:ngm:class:flip-solver
@@ -84,26 +81,21 @@ supports:
   - urn:ngm:class:robotics-simulation
   - urn:ngm:class:xr-content
   - urn:ngm:class:virtual-production
-  - urn:ngm:class:film-vfx
-  - urn:ngm:class:training-data
 standardizedBy:
   - urn:ngm:class:academy-software-foundation
   - urn:ngm:class:khronos-group
-  - urn:ngm:class:open-usd
+  - urn:ngm:class:universal-scene-description
   - urn:ngm:class:siggraph
-  - urn:ngm:class:open-usd
 relatedTo:
   - urn:ngm:class:synthetic-data
   - urn:ngm:class:ai-video
   - urn:ngm:class:node-based-diffusion-pipeline-interface
   - urn:ngm:class:digital-twin
-  - urn:ngm:class:generative-ai
   - urn:ngm:class:metaverse
   - urn:ngm:class:spatial-computing
-  - urn:ngm:class:spatial-computing-paradigm
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:12:19Z"}
 ---
 
 # Procedural and Hybrid 4D
 
-Procedural and Hybrid 4D is a compound domain in graphics and creative tooling that unifies two convergent paradigms: (1) procedural generation — the algorithmic, rule-driven construction of geometry, materials, animation, simulation, and environment data using mathematical operations rather than...
+Procedural and Hybrid 4D is the practice of building time-varying three-dimensional content by combining rule-driven procedural generation and simulation with learned neural or Gaussian-based scene representations. "4D" refers to the temporal axis: geometry, materials and motion are generated, simulated or reconstructed as they evolve. The field joins node-graph authoring tools, physics solvers, Universal Scene Description pipelines and dynamic radiance-field methods for film, games, virtual production and synthetic data.

@@ -4,7 +4,7 @@ type: Class
 title: Experiment Tracking
 resource: urn:ngm:class:empirical-experimental-design-tracking
 domain: artificial-intelligence
-description: Experiment tracking is the practice of recording the configuration, code, data, and results of machine learning experiments so they can be compared and reproduced, enabling teams to audit, iterate, and roll back to prior model states. It is a core discipline within MLOps.
+description: Experiment tracking is the systematic recording of the code, data versions, configuration, environment, metrics and output artefacts of each machine learning training or evaluation run, so that runs can be compared, audited and reproduced. It is a core practice of MLOps and, since the arrival of large language model applications, also covers prompts, traces and automated evaluation scores alongsid
 maturity: established
 quality: 0.72
 is-a:
@@ -71,11 +71,11 @@ standardizedBy:
   - urn:ngm:class:eu-ai-act
 partOf:
   - urn:ngm:class:mlops
-  - urn:ngm:class:ai-model-development
+  - urn:ngm:class:ai-development
 relatedTo:
   - urn:ngm:class:feature-engineering
   - urn:ngm:class:hyperparameter-tuning
-  - urn:ngm:class:ci-cd-automation
+  - urn:ngm:class:ci-cd
   - urn:ngm:class:ci-cd
   - urn:ngm:class:feature-store
   - urn:ngm:class:model-serving
@@ -83,9 +83,9 @@ relatedTo:
   - urn:ngm:class:weights-and-biases
   - urn:ngm:class:dvc
   - urn:ngm:class:model-registry
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Experiment Tracking
 
-Experiment tracking is the practice of recording the configuration, code, data, and results of machine learning experiments so they can be compared and reproduced, enabling teams to audit, iterate, and roll back to prior model states. It is a core discipline within MLOps.
+Experiment tracking is the systematic recording of the code, data versions, configuration, environment, metrics and output artefacts of each machine learning training or evaluation run, so that runs can be compared, audited and reproduced. It is a core practice of MLOps and, since the arrival of large language model applications, also covers prompts, traces and automated evaluation scores alongside classical loss curves and hyperparameters.

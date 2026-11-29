@@ -12,9 +12,9 @@ is-a:
 uses:
   - urn:ngm:class:sensor-fusion
   - urn:ngm:class:ros-navigation-stack
-  - urn:ngm:class:slam
+  - urn:ngm:class:simultaneous-localisation-and-mapping
 partOf:
-  - urn:ngm:class:wheeled-mobile-robot
+  - urn:ngm:class:wheeled-robot
   - urn:ngm:class:mobile-robot-platform
 relatedTo:
   - urn:ngm:class:localisation

@@ -37,13 +37,13 @@ uses:
   - urn:ngm:class:differential-privacy
   - urn:ngm:class:federated-learning
   - urn:ngm:class:encryption
-  - urn:ngm:class:secure-multi-party-computation
+  - urn:ngm:class:multi-party-computation
 supports:
   - urn:ngm:class:privacy
   - urn:ngm:class:data-security
   - urn:ngm:class:ai-safety
 standardizedBy:
-  - urn:ngm:class:iso-iec-27001
+  - urn:ngm:class:iso-27001
   - urn:ngm:class:nist-cybersecurity-framework
 partOf:
   - urn:ngm:class:risk-management

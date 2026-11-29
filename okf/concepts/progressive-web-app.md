@@ -28,7 +28,6 @@ standardizedBy:
 partOf:
   - urn:ngm:class:web-technology
 relatedTo:
-  - urn:ngm:class:web-technology
   - urn:ngm:class:caching
   - urn:ngm:class:interoperability
   - urn:ngm:class:digital-economy

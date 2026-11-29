@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: OpenPose
 resource: urn:ngm:class:open-pose
-domain: ai
+domain: artificial-intelligence
 description: OpenPose is an open-source, real-time multi-person pose estimation library developed at Carnegie Mellon University that simultaneously detects body, hand, face, and foot keypoints from RGB images and video using convolutional neural networks. It employs Part Affinity Fields (PAFs) — a set of 2D vector fields encoding the location and orientation of limb connections — enabling association of detect
 maturity: established
 quality: 0.8

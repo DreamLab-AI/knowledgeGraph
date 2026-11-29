@@ -84,12 +84,12 @@
         "label": "Semantic Role Labelling"
       },
       {
-        "id": "urn:ngm:class:machine-translation",
-        "label": "Machine Translation"
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       },
       {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
+        "id": "urn:ngm:class:machine-translation",
+        "label": "Machine Translation"
       },
       {
         "id": "urn:ngm:class:text-classification",
@@ -194,8 +194,8 @@
         "label": "Multimodal AI"
       },
       {
-        "id": "urn:ngm:class:knowledge-graphs",
-        "label": "Knowledge Graphs"
+        "id": "urn:ngm:class:knowledge-graph",
+        "label": "Knowledge Graph"
       },
       {
         "id": "urn:ngm:class:blockchain",
@@ -224,8 +224,8 @@
         "label": "Knowledge Graph"
       },
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
         "id": "urn:ngm:class:word-embedding",
@@ -238,14 +238,6 @@
       {
         "id": "urn:ngm:class:transfer-learning",
         "label": "Transfer Learning"
-      },
-      {
-        "id": "urn:ngm:class:transformer-architecture",
-        "label": "Transformer Architecture"
-      },
-      {
-        "id": "urn:ngm:class:word-embeddings",
-        "label": "Word Embeddings"
       }
     ],
     "partOf": [
@@ -294,6 +286,10 @@
     {
       "slug": "embodied-minds",
       "label": "Embodied Minds"
+    },
+    {
+      "slug": "knowledge-grounding",
+      "label": "Knowledge Grounding"
     }
   ],
   "reviewBinding": {

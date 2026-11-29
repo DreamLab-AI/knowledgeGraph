@@ -4,7 +4,7 @@ type: Class
 title: Brain Computer Interfaces
 resource: urn:ngm:class:brain-computer-interfaces
 domain: infrastructure
-description: Brain-Computer Interfaces (BCIs), also termed brain-machine interfaces (BMIs) or direct neural interfaces, are biomedical and neurotechnological systems establishing a direct, real-time bidirectional or unidirectional communication channel between the central nervous system (predominantly the cer...
+description: A brain-computer interface (BCI) is a system that records activity from the nervous system, usually the brain, decodes it computationally and uses the result to control an external device or to stimulate neural tissue, bypassing the muscles and peripheral nerves. BCIs use implanted electrodes, surface recordings or wearable sensors. They are used to restore communication and movement after paralys
 maturity: established
 quality: 0.52
 is-a:
@@ -34,8 +34,6 @@ requires:
   - urn:ngm:class:biocompatible-materials
   - urn:ngm:class:low-noise-analog-electronics
   - urn:ngm:class:neurosurgical-procedure
-  - urn:ngm:class:machine-learning
-  - urn:ngm:class:clinical-trials
 enables:
   - urn:ngm:class:motor-restoration
   - urn:ngm:class:speech-restoration
@@ -80,7 +78,6 @@ uses:
   - urn:ngm:class:transformer-architecture
   - urn:ngm:class:wiener-filter
   - urn:ngm:class:linear-discriminant-analysis
-  - urn:ngm:class:state-space-model
   - urn:ngm:class:common-spatial-patterns
   - urn:ngm:class:independent-component-analysis
   - urn:ngm:class:riemannian-geometry
@@ -104,15 +101,15 @@ standardizedBy:
 relatedTo:
   - urn:ngm:class:neuroprosthetics
   - urn:ngm:class:wearable-computing
-  - urn:ngm:class:ai-agent-system
+  - urn:ngm:class:ai-agent
   - urn:ngm:class:augmented-reality
   - urn:ngm:class:neuromodulation
   - urn:ngm:class:cyborg
   - urn:ngm:class:neurorights
   - urn:ngm:class:cognitive-enhancement
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:30:00Z"}
 ---
 
 # Brain Computer Interfaces
 
-Brain-Computer Interfaces (BCIs), also termed brain-machine interfaces (BMIs) or direct neural interfaces, are biomedical and neurotechnological systems establishing a direct, real-time bidirectional or unidirectional communication channel between the central nervous system (predominantly the cer...
+A brain-computer interface (BCI) is a system that records activity from the nervous system, usually the brain, decodes it computationally and uses the result to control an external device or to stimulate neural tissue, bypassing the muscles and peripheral nerves. BCIs use implanted electrodes, surface recordings or wearable sensors. They are used to restore communication and movement after paralysis, and are studied for rehabilitation, neuromodulation and human-computer interaction.

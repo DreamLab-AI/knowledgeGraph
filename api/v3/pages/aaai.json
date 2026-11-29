@@ -4,18 +4,18 @@
   "slug": "aaai",
   "public": true,
   "classIri": "urn:ngm:class:aaai",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "AAAI (the Association for the Advancement of Artificial Intelligence), founded in 1979 under the original name 'American Association for Artificial Intelligence' and renamed in 2007, is the principal non-profit scientific society devoted to advancing research in and responsible use of artificial intelligence. It is best known for its flagship annual peer-reviewed conference \u2014 one of the most selective and broadly scoped venues in AI \u2014 alongside the AI, Ethics and Society (AIES) conference, symposia, workshops, and the journal AI Magazine. AAAI also engages in education, public communication, and policy discussion concerning AI; administers the AAAI Fellows Program recognising sustained contributions to the discipline; and maintains historical continuity as the first professional society dedicated exclusively to AI, founded by leaders including Allen Newell, Edward Feigenbaum, Marvin Minsky, and John McCarthy. AAAI 2026 \u2014 the 40th annual conference \u2014 received 23,680 submissions and accepted 4,167 papers at a 17.6% acceptance rate, making it the most competitive edition in the conference's history.",
+  "definition": "AAAI, the Association for the Advancement of Artificial Intelligence, is a US-based non-profit scientific society for the field of artificial intelligence. Founded in 1979 as the American Association for Artificial Intelligence, it runs the annual AAAI Conference on Artificial Intelligence, a large, broad and selective peer-reviewed meeting, together with smaller conferences, symposia and workshops. It also publishes AI Magazine and its proceedings series, and it elects AAAI Fellows and presents annual paper awards.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:academic-conference",
@@ -183,10 +183,6 @@
       {
         "id": "urn:ngm:class:scientific-conference",
         "label": "Scientific Conference"
-      },
-      {
-        "id": "urn:ngm:class:academic-conference",
-        "label": "Academic Conference"
       },
       {
         "id": "urn:ngm:class:research-institution",
@@ -498,8 +494,8 @@
         "label": "Decentralised Autonomous Organisation"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       }
     ],
     "uses": [
@@ -513,10 +509,6 @@
       },
       {
         "id": "urn:ngm:class:open-review",
-        "label": "OpenReview"
-      },
-      {
-        "id": "urn:ngm:class:openreview",
         "label": "OpenReview"
       },
       {
@@ -534,6 +526,10 @@
       {
         "id": "urn:ngm:class:machine-learning",
         "label": "Machine Learning"
+      },
+      {
+        "id": "urn:ngm:class:crdt",
+        "label": "Conflict-Free Replicated Data Type"
       }
     ],
     "supports": [
@@ -853,6 +849,14 @@
       "label": "History and Path to AGI"
     },
     {
+      "slug": "ieee-cig",
+      "label": "IEEE CIG"
+    },
+    {
+      "slug": "openreview",
+      "label": "OpenReview"
+    },
+    {
       "slug": "symbolic-ai",
       "label": "Symbolic AI"
     }
@@ -861,5 +865,92 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://aiwiki.ai/wiki/aaai"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.edgepedia.org/association-for-the-advancement-of-artificial-intelligence"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://shapeofintelligence.com/timeline/1979-aaai-founded/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Association_for_the_Advancement_of_Artificial_Intelligence"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://aaai.org/conference/aaai/aaai-27/review-process/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://aaai.org/wp-content/uploads/2026/01/The-AAAI-2026-AI-Assisted-Peer-Review-Pilot-Program.pdf"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://aip.riken.jp/news/aaai26/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://csconfstats.xoveexu.com/conferences/aaai/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.bohrium.com/en/blog/research-notes/aaai-2026-accepted-papers-highlights/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2604.13940"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://callforpaper.org/cfp/call-for-papers-aaai-2027.pdf"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://aaai.org/aaai-launches-ai-powered-peer-review-assessment-system/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://aaai.org/wp-content/uploads/2025/08/FAQ-for-the-AI-Assisted-Peer-Review-Process-Pilot-Program.pdf"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://aaai.org/conference/aaai/aaai-26/main-technical-track-call/"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2611.20608"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://aaai.org/conference/aaai/aaai-27/iaai-27-call/"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://aaai.org/conference/aaai/aaai-27/workshop-program/"
+    }
+  ]
 }

@@ -88,10 +88,6 @@
       {
         "id": "urn:ngm:class:spatial-computing",
         "label": "Spatial Computing"
-      },
-      {
-        "id": "urn:ngm:class:digital-content",
-        "label": "Digital Content"
       }
     ]
   },
@@ -221,8 +217,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       }
     ],
     "dependsOn": [
@@ -351,7 +347,7 @@
         "label": "Content Moderation"
       },
       {
-        "id": "urn:ngm:class:intellectual-property-rights-framework",
+        "id": "urn:ngm:class:intellectual-property-rights",
         "label": "Intellectual Property"
       },
       {
@@ -389,6 +385,10 @@
     {
       "slug": "content-discovery",
       "label": "Content Discovery"
+    },
+    {
+      "slug": "human-authored-content",
+      "label": "Human-Authored Content"
     },
     {
       "slug": "metaverse-content-pipeline",

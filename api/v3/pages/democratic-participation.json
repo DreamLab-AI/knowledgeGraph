@@ -41,8 +41,8 @@
         "label": "Identity Verification"
       },
       {
-        "id": "urn:ngm:class:voting-systems",
-        "label": "Voting Systems"
+        "id": "urn:ngm:class:voting-system",
+        "label": "Voting System"
       }
     ],
     "enables": [
@@ -57,10 +57,6 @@
       {
         "id": "urn:ngm:class:virtual-voting",
         "label": "Virtual Voting"
-      },
-      {
-        "id": "urn:ngm:class:civic-participation",
-        "label": "Civic Engagement"
       }
     ],
     "dependsOn": [],
@@ -264,8 +260,8 @@
         "label": "Decentralised Autonomous Organisation"
       },
       {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       },
       {
         "id": "urn:ngm:class:3-d-reconstruction",
@@ -435,8 +431,8 @@
   ],
   "backlinks": [
     {
-      "slug": "community-governance-model",
-      "label": "Community Governance Model"
+      "slug": "community-governance",
+      "label": "Community Governance"
     }
   ],
   "reviewBinding": {

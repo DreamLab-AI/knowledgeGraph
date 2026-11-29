@@ -259,6 +259,10 @@
     ],
     "enables": [
       {
+        "id": "urn:ngm:class:regulatory-compliance",
+        "label": "Regulatory Compliance"
+      },
+      {
         "id": "urn:ngm:class:resource-management",
         "label": "Resource Management"
       },
@@ -285,10 +289,6 @@
       {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
-      },
-      {
-        "id": "urn:ngm:class:distributed-collaboration",
-        "label": "Distributed Collaboration"
       }
     ],
     "implements": [
@@ -349,6 +349,12 @@
         "label": "Telecollaboration"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:fault-tolerance",
@@ -385,8 +391,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -395,8 +401,20 @@
         "label": "Change Management"
       },
       {
+        "id": "urn:ngm:class:corporate-governance",
+        "label": "Corporate Governance"
+      },
+      {
+        "id": "urn:ngm:class:data-governance",
+        "label": "Data Governance"
+      },
+      {
         "id": "urn:ngm:class:enterprise-architecture",
         "label": "Enterprise Architecture"
+      },
+      {
+        "id": "urn:ngm:class:governance",
+        "label": "Governance"
       },
       {
         "id": "urn:ngm:class:regulatory-compliance",
@@ -407,20 +425,8 @@
         "label": "Compliance Monitoring"
       },
       {
-        "id": "urn:ngm:class:data-governance",
-        "label": "Data Governance"
-      },
-      {
         "id": "urn:ngm:class:software-engineering",
         "label": "Software Engineering"
-      },
-      {
-        "id": "urn:ngm:class:devops",
-        "label": "DevOps"
-      },
-      {
-        "id": "urn:ngm:class:edge-computing",
-        "label": "Edge Computing"
       }
     ]
   },
@@ -456,10 +462,6 @@
   ],
   "backlinks": [
     {
-      "slug": "a2-a-protocol",
-      "label": "A2A Protocol"
-    },
-    {
       "slug": "aaai",
       "label": "AAAI"
     },
@@ -472,12 +474,20 @@
       "label": "AI Accountability"
     },
     {
+      "slug": "ai-alignment",
+      "label": "AI Alignment"
+    },
+    {
       "slug": "ai-applications",
       "label": "AI Applications"
     },
     {
       "slug": "ai-audit",
       "label": "AI Audit"
+    },
+    {
+      "slug": "ai-development",
+      "label": "AI Development"
     },
     {
       "slug": "ai-documentation-standards",
@@ -500,10 +510,6 @@
       "label": "AI Impact Assessment"
     },
     {
-      "slug": "ai-inference",
-      "label": "AI Inference"
-    },
-    {
       "slug": "ai-investment",
       "label": "AI Investment"
     },
@@ -522,10 +528,6 @@
     {
       "slug": "ai-metadata",
       "label": "AI Metadata"
-    },
-    {
-      "slug": "ai-model-development",
-      "label": "AI Model Development"
     },
     {
       "slug": "ai-model-inference-engine",
@@ -552,10 +554,6 @@
       "label": "AI Risk Register"
     },
     {
-      "slug": "ai-risks",
-      "label": "AI Risks"
-    },
-    {
       "slug": "ai-safety-research",
       "label": "ai safety research"
     },
@@ -580,12 +578,12 @@
       "label": "Adobe Firefly"
     },
     {
-      "slug": "ai-governance-principle",
-      "label": "Ai Governance Principle"
+      "slug": "agent2-agent-protocol",
+      "label": "Agent2Agent Protocol"
     },
     {
-      "slug": "ai-transparency-framework",
-      "label": "Ai Transparency Framework"
+      "slug": "ai-governance-principle",
+      "label": "Ai Governance Principle"
     },
     {
       "slug": "alan-turing-institute",
@@ -598,14 +596,6 @@
     {
       "slug": "algorithmic-bias",
       "label": "Algorithmic Bias"
-    },
-    {
-      "slug": "alignment",
-      "label": "Alignment"
-    },
-    {
-      "slug": "anthropic",
-      "label": "anthropic"
     },
     {
       "slug": "anthropic",
@@ -622,6 +612,10 @@
     {
       "slug": "assistive-technology-integration",
       "label": "Assistive Technology Integration"
+    },
+    {
+      "slug": "benchmark-evaluation",
+      "label": "Benchmark Evaluation"
     },
     {
       "slug": "bio-terror",
@@ -704,20 +698,20 @@
       "label": "Ethical AI"
     },
     {
-      "slug": "evaluation-benchmarks-and-leaderboards",
-      "label": "Evaluation benchmarks and leaderboards"
-    },
-    {
       "slug": "global-inequality",
       "label": "Global Inequality"
     },
     {
-      "slug": "governance-frameworks",
-      "label": "Governance Frameworks"
+      "slug": "governance-framework",
+      "label": "Governance Framework"
     },
     {
       "slug": "governance-structure",
       "label": "Governance Structure"
+    },
+    {
+      "slug": "helm",
+      "label": "HELM"
     },
     {
       "slug": "human-oversight",
@@ -728,12 +722,28 @@
       "label": "Human in the Loop"
     },
     {
+      "slug": "ieee-p2976-xai",
+      "label": "IEEE P2976 (XAI)"
+    },
+    {
+      "slug": "inference",
+      "label": "Inference"
+    },
+    {
       "slug": "international-ai-cooperation",
       "label": "International AI Cooperation"
     },
     {
       "slug": "jailbreaking",
       "label": "Jailbreaking"
+    },
+    {
+      "slug": "liability",
+      "label": "Liability"
+    },
+    {
+      "slug": "metr",
+      "label": "METR"
     },
     {
       "slug": "metadata-management",
@@ -752,12 +762,20 @@
       "label": "Policy Enforcement"
     },
     {
+      "slug": "post-market-monitoring",
+      "label": "Post-Market Monitoring"
+    },
+    {
       "slug": "privacy-preserving-analytics",
       "label": "Privacy Preserving Analytics"
     },
     {
       "slug": "privacy-preserving-ai",
       "label": "Privacy-Preserving AI"
+    },
+    {
+      "slug": "proprietary-ai",
+      "label": "Proprietary AI"
     },
     {
       "slug": "responsible-ai",
@@ -780,6 +798,10 @@
       "label": "Safety and alignment"
     },
     {
+      "slug": "shadow-it",
+      "label": "Shadow IT"
+    },
+    {
       "slug": "singularity",
       "label": "Singularity"
     },
@@ -788,8 +810,24 @@
       "label": "Stakeholder"
     },
     {
+      "slug": "supervised-automation",
+      "label": "Supervised Automation"
+    },
+    {
       "slug": "technology-adoption",
       "label": "Technology Adoption"
+    },
+    {
+      "slug": "technology-policy",
+      "label": "Technology Policy"
+    },
+    {
+      "slug": "transparency",
+      "label": "Transparency"
+    },
+    {
+      "slug": "unregulated-deployment",
+      "label": "Unregulated Deployment"
     }
   ],
   "reviewBinding": {

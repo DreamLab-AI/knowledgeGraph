@@ -4,7 +4,7 @@
   "slug": "mental-health-monitoring",
   "public": true,
   "classIri": "urn:ngm:class:mental-health-monitoring",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
@@ -100,7 +100,7 @@
         "label": "Emotional Analytics Engine"
       },
       {
-        "id": "urn:ngm:class:multimodal-ai-architecture",
+        "id": "urn:ngm:class:multimodal-ai-architecture-ai",
         "label": "Multimodal Fusion"
       },
       {
@@ -314,6 +314,10 @@
         "label": "Attention Mechanism"
       },
       {
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
+      },
+      {
         "id": "urn:ngm:class:computer-vision",
         "label": "Computer Vision"
       },
@@ -336,10 +340,6 @@
       {
         "id": "urn:ngm:class:large-language-model",
         "label": "Large Language Model"
-      },
-      {
-        "id": "urn:ngm:class:natural-language-processing",
-        "label": "Natural Language Processing"
       }
     ],
     "supports": [
@@ -412,16 +412,16 @@
         "label": "Cognitive Load"
       },
       {
-        "id": "urn:ngm:class:cognitive-science",
-        "label": "Cognitive Science"
-      },
-      {
         "id": "urn:ngm:class:dimensional-model-of-affect",
         "label": "Dimensional Model of Affect"
       },
       {
         "id": "urn:ngm:class:emotional-intelligence",
         "label": "Emotional Intelligence"
+      },
+      {
+        "id": "urn:ngm:class:explainable-ai",
+        "label": "Explainable AI"
       }
     ]
   },

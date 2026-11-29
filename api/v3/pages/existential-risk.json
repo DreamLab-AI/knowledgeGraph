@@ -507,16 +507,16 @@
         "label": "Adversarial Machine Learning"
       },
       {
+        "id": "urn:ngm:class:benchmark-evaluation",
+        "label": "Benchmark Evaluation"
+      },
+      {
         "id": "urn:ngm:class:capability-forecasting",
         "label": "Capability Forecasting"
       },
       {
         "id": "urn:ngm:class:dangerous-capability-evaluation",
         "label": "Dangerous Capability Evaluation"
-      },
-      {
-        "id": "urn:ngm:class:evaluation-benchmarks-and-leaderboards",
-        "label": "Evaluation benchmarks and leaderboards"
       },
       {
         "id": "urn:ngm:class:expert-elicitation",
@@ -537,12 +537,12 @@
     ],
     "supports": [
       {
-        "id": "urn:ngm:class:ai-safety",
-        "label": "AI Safety"
+        "id": "urn:ngm:class:ai-alignment",
+        "label": "AI Alignment"
       },
       {
-        "id": "urn:ngm:class:alignment",
-        "label": "Alignment"
+        "id": "urn:ngm:class:ai-safety",
+        "label": "AI Safety"
       },
       {
         "id": "urn:ngm:class:biosecurity",
@@ -599,8 +599,8 @@
         "label": "FCA PS21/3"
       },
       {
-        "id": "urn:ngm:class:fsb",
-        "label": "FSB"
+        "id": "urn:ngm:class:financial-stability-board",
+        "label": "Financial Stability Board"
       }
     ],
     "partOf": [
@@ -667,8 +667,12 @@
       "label": "AGI Timelines"
     },
     {
-      "slug": "ai-risks",
-      "label": "AI Risks"
+      "slug": "ai-alignment",
+      "label": "AI Alignment"
+    },
+    {
+      "slug": "ai-risk",
+      "label": "AI Risk"
     },
     {
       "slug": "ai-safety-research",
@@ -677,10 +681,6 @@
     {
       "slug": "ai-safety",
       "label": "AI Safety"
-    },
-    {
-      "slug": "alignment",
-      "label": "Alignment"
     },
     {
       "slug": "artificial-general-intelligence",
@@ -693,6 +693,10 @@
     {
       "slug": "existential-ai-risk",
       "label": "Existential AI Risk"
+    },
+    {
+      "slug": "expert-elicitation",
+      "label": "Expert Elicitation"
     },
     {
       "slug": "singularity",

@@ -3,8 +3,8 @@ okf_version: "0.2"
 type: Class
 title: Back-Translation
 resource: urn:ngm:class:back-translation
-domain: ai
-description: Back-translation is a data augmentation and quality-assurance technique in machine translation where text translated into a target language is translated back into the source language. As an augmentation method, monolingual target-language data is translated into the source language to create synthetic parallel pairs that improve translation models. As a QA method, the round-trip output is compare
+domain: artificial-intelligence
+description: Back-translation is a technique in machine translation in which text is translated from one language into another and then, or in the opposite direction first, translated back again. In its training form, a reverse model translates genuine monolingual target-language text into synthetic source sentences, which are paired with the originals to enlarge the training set of a forward model. In its qua
 maturity: established
 quality: 0.92
 is-a:
@@ -20,7 +20,7 @@ hasPart:
 requires:
   - urn:ngm:class:neural-machine-translation
   - urn:ngm:class:monolingual-data
-  - urn:ngm:class:sequence-to-sequence-model
+  - urn:ngm:class:sequence-to-sequence-learning
   - urn:ngm:class:beam-search
 enables:
   - urn:ngm:class:low-resource-language
@@ -59,9 +59,9 @@ relatedTo:
   - urn:ngm:class:text-generation
   - urn:ngm:class:data-augmentation-strategies
   - urn:ngm:class:multilingual-model
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:59:51Z"}
 ---
 
 # Back-Translation
 
-Back-translation is a data augmentation and quality-assurance technique in machine translation where text translated into a target language is translated back into the source language. As an augmentation method, monolingual target-language data is translated into the source language to create synthetic parallel pairs that improve translation models. As a QA method, the round-trip output is compared with the original to detect meaning drift.
+Back-translation is a technique in machine translation in which text is translated from one language into another and then, or in the opposite direction first, translated back again. In its training form, a reverse model translates genuine monolingual target-language text into synthetic source sentences, which are paired with the originals to enlarge the training set of a forward model. In its quality-assurance form, the round-trip output is compared with the original to detect meaning drift.

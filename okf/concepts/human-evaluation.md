@@ -3,15 +3,14 @@ okf_version: "0.2"
 type: Class
 title: Human Evaluation
 resource: urn:ngm:class:human-evaluation
-domain: ai
+domain: artificial-intelligence
 description: Human evaluation is the assessment of machine-learning system outputs by human judges against quality criteria such as relevance, fluency, helpfulness, factuality, or preference between alternatives. It complements automatic metrics by capturing nuanced, subjective, and context-dependent judgements that proxy measures miss, and is central to evaluating generative and conversational models. It cont
 maturity: established
 quality: 0.62
 is-a:
   - urn:ngm:class:model-evaluation
-  - urn:ngm:class:ai-evaluation
+  - urn:ngm:class:model-evaluation
 requires:
-  - urn:ngm:class:benchmarks
   - urn:ngm:class:benchmarks
 enables:
   - urn:ngm:class:reinforcement-learning-from-human-feedback

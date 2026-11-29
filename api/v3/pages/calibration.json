@@ -54,10 +54,6 @@
         "label": "Ground Truth"
       },
       {
-        "id": "urn:ngm:class:ground-truth",
-        "label": "Ground Truth"
-      },
-      {
         "id": "urn:ngm:class:error-model",
         "label": "Error Model"
       }
@@ -68,8 +64,8 @@
         "label": "Sensor Fusion"
       },
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
       },
       {
         "id": "urn:ngm:class:pose-estimation",
@@ -103,10 +99,6 @@
       {
         "id": "urn:ngm:class:verification",
         "label": "VERIFICATION"
-      },
-      {
-        "id": "urn:ngm:class:validation-process",
-        "label": "Validation"
       }
     ],
     "bridgesTo": [
@@ -133,7 +125,7 @@
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:imu",
+        "id": "urn:ngm:class:inertial-measurement-unit",
         "label": "IMU"
       },
       {
@@ -155,8 +147,8 @@
         "label": "Autonomous Driving"
       },
       {
-        "id": "urn:ngm:class:robotic-manipulation",
-        "label": "Robotic Manipulation"
+        "id": "urn:ngm:class:manipulation",
+        "label": "Manipulation"
       },
       {
         "id": "urn:ngm:class:medical-imaging",
@@ -243,7 +235,7 @@
   "inheritedRelations": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:imu",
+        "id": "urn:ngm:class:inertial-measurement-unit",
         "label": "IMU"
       },
       {
@@ -259,8 +251,8 @@
         "label": "Sensor Fusion"
       },
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
       },
       {
         "id": "urn:ngm:class:stereo-camera",
@@ -277,8 +269,8 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:actuators",
-        "label": "Actuators"
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
       },
       {
         "id": "urn:ngm:class:control-system",
@@ -289,8 +281,8 @@
         "label": "Kinematics"
       },
       {
-        "id": "urn:ngm:class:sensors",
-        "label": "Sensors"
+        "id": "urn:ngm:class:sensor",
+        "label": "Sensor"
       },
       {
         "id": "urn:ngm:class:agile-software-development",
@@ -381,11 +373,11 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
-        "id": "urn:ngm:class:agents",
+        "id": "urn:ngm:class:agent",
         "label": "Intelligent Agents"
       },
       {
@@ -487,8 +479,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -517,7 +509,7 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
@@ -529,12 +521,16 @@
   "wikilinks": [],
   "backlinks": [
     {
-      "slug": "ai-evaluation",
-      "label": "AI Evaluation"
-    },
-    {
       "slug": "conformal-prediction",
       "label": "Conformal Prediction"
+    },
+    {
+      "slug": "empirical-risk-minimisation",
+      "label": "Empirical Risk Minimisation"
+    },
+    {
+      "slug": "expert-elicitation",
+      "label": "Expert Elicitation"
     },
     {
       "slug": "exteroceptive-sensor",
@@ -543,6 +539,14 @@
     {
       "slug": "force-torque-sensor",
       "label": "Force Torque Sensor"
+    },
+    {
+      "slug": "helm",
+      "label": "HELM"
+    },
+    {
+      "slug": "healthcare-triage",
+      "label": "Healthcare Triage"
     },
     {
       "slug": "human-interface-device",
@@ -557,8 +561,20 @@
       "label": "Kinematics Model"
     },
     {
+      "slug": "measurement-instrument",
+      "label": "Measurement Instrument"
+    },
+    {
+      "slug": "model-evaluation",
+      "label": "Model Evaluation"
+    },
+    {
       "slug": "motion-capture",
       "label": "Motion Capture"
+    },
+    {
+      "slug": "multi-label-classification",
+      "label": "Multi-Label Classification"
     },
     {
       "slug": "position-control",

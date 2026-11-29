@@ -4,7 +4,7 @@ type: Class
 title: GPU Acceleration
 resource: urn:ngm:class:gpu-acceleration
 domain: infrastructure
-description: "GPU Acceleration is the use of graphics processing units to perform general-purpose computational workloads in a massively parallel fashion, exploiting thousands of shader cores arranged in a single-instruction-multiple-data (SIMD) architecture to achieve throughput orders of magnitude beyond conventional CPUs for data-parallel tasks such as matrix multiplication and tensor contraction. It is the "
+description: GPU acceleration is the use of graphics processing units to run general-purpose, data-parallel computation, offloading work such as matrix multiplication, simulation and rendering from a host CPU to thousands of parallel arithmetic units backed by high-bandwidth memory. It is the dominant execution model for training and serving modern machine-learning systems and is widely used in scientific comp
 maturity: mature
 quality: 0.75
 is-a:
@@ -24,7 +24,6 @@ enables:
   - urn:ngm:class:ray-tracing
   - urn:ngm:class:scientific-simulation
   - urn:ngm:class:large-language-model
-  - urn:ngm:class:ray-tracing
 dependsOn:
   - urn:ngm:class:compute-infrastructure
   - urn:ngm:class:memory-bandwidth
@@ -53,9 +52,9 @@ relatedTo:
   - urn:ngm:class:gpu-computing
   - urn:ngm:class:distributed-training
   - urn:ngm:class:quantisation
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # GPU Acceleration
 
-GPU Acceleration is the use of graphics processing units to perform general-purpose computational workloads in a massively parallel fashion, exploiting thousands of shader cores arranged in a single-instruction-multiple-data (SIMD) architecture to achieve throughput orders of magnitude beyond conventional CPUs for data-parallel tasks such as matrix multiplication and tensor contraction. It is the dominant execution paradigm for training and inference in modern deep learning, scientific simulation, and real-time rendering pipelines. The programming model is exposed through vendor APIs such as CUDA and ROCm, as well as cross-platform standards including OpenCL and SYCL. Hierarchical parallelism — threads grouped into warps, warps into thread blocks, blocks into grids dispatched across streaming multiprocessors — enables fine-grained exploitation of data parallelism at every level of the memory hierarchy.
+GPU acceleration is the use of graphics processing units to run general-purpose, data-parallel computation, offloading work such as matrix multiplication, simulation and rendering from a host CPU to thousands of parallel arithmetic units backed by high-bandwidth memory. It is the dominant execution model for training and serving modern machine-learning systems and is widely used in scientific computing, graphics and cryptographic workloads.

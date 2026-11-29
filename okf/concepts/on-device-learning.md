@@ -13,7 +13,7 @@ requires:
   - urn:ngm:class:model-compression-for-edge
 enables:
   - urn:ngm:class:ai-deployment
-  - urn:ngm:class:edge-ai-system
+  - urn:ngm:class:edge-ai
 uses:
   - urn:ngm:class:transfer-learning
   - urn:ngm:class:federated-learning

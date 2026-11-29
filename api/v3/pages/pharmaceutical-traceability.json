@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Blockchain-based pharmaceutical supply chain systems employing unit-level serialisation, immutable audit trails, and automated smart-contract verification to combat counterfeit medicines, enable DSCSA and EU FMD regulatory compliance, and deliver cold-chain monitoring and clinical-trial supply management across consortium networks such as MediLedger.",
+  "definition": "Pharmaceutical traceability is the practice of identifying individual medicine packs and recording their movement and ownership from manufacturer to dispenser, so that falsified, diverted or recalled product can be detected and removed. It rests on serialised product identifiers, shared data standards and regulatory verification schemes such as the US Drug Supply Chain Security Act and the EU Falsified Medicines Directive. Blockchain networks, notably MediLedger, have been piloted as one way to deliver it.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:network-component",
@@ -48,8 +48,8 @@
     "bridgesTo": [],
     "uses": [
       {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       },
       {
         "id": "urn:ngm:class:hyperledger-fabric",
@@ -181,6 +181,10 @@
     ],
     "requires": [
       {
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
+      },
+      {
         "id": "urn:ngm:class:cryptographic-hash-function",
         "label": "Cryptographic Hash Function"
       },
@@ -189,28 +193,24 @@
         "label": "Distributed Consensus"
       },
       {
+        "id": "urn:ngm:class:immutability",
+        "label": "Immutability"
+      },
+      {
+        "id": "urn:ngm:class:network-node",
+        "label": "Network Node"
+      },
+      {
+        "id": "urn:ngm:class:node",
+        "label": "Node"
+      },
+      {
         "id": "urn:ngm:class:peer-to-peer-network",
         "label": "Peer-to-Peer Network"
       },
       {
         "id": "urn:ngm:class:hyperparameter-tuning",
         "label": "Hyperparameter Tuning"
-      },
-      {
-        "id": "urn:ngm:class:training-data",
-        "label": "Training Data"
-      },
-      {
-        "id": "urn:ngm:class:communication-protocol",
-        "label": "Communication Protocol"
-      },
-      {
-        "id": "urn:ngm:class:identity-and-access-management",
-        "label": "Identity and Access Management"
-      },
-      {
-        "id": "urn:ngm:class:network-infrastructure",
-        "label": "Network Infrastructure"
       }
     ],
     "enables": [
@@ -239,12 +239,12 @@
         "label": "Internet of Things"
       },
       {
-        "id": "urn:ngm:class:cryptocurrency",
-        "label": "Cryptocurrency"
+        "id": "urn:ngm:class:blockchain-provenance",
+        "label": "Blockchain Provenance"
       },
       {
-        "id": "urn:ngm:class:decentralised-finance",
-        "label": "Decentralised Finance"
+        "id": "urn:ngm:class:cryptocurrency",
+        "label": "Cryptocurrency"
       }
     ],
     "dependsOn": [
@@ -283,11 +283,19 @@
         "label": "Recurrent Neural Network"
       },
       {
-        "id": "urn:ngm:class:transformers",
-        "label": "Transformers"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       }
     ],
     "contrastsWith": [
+      {
+        "id": "urn:ngm:class:centralised-database",
+        "label": "Centralised Database"
+      },
+      {
+        "id": "urn:ngm:class:traditional-financial-system",
+        "label": "Traditional Financial System"
+      },
       {
         "id": "urn:ngm:class:symbolic-ai",
         "label": "Symbolic AI"
@@ -307,32 +315,32 @@
         "label": "Network Infrastructure"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:ai-energy-optimisation",
         "label": "AI Energy Optimisation"
       },
       {
+        "id": "urn:ngm:class:digital-identity",
+        "label": "Digital Identity"
+      },
+      {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
       },
       {
+        "id": "urn:ngm:class:federated-learning",
+        "label": "Federated Learning"
+      },
+      {
+        "id": "urn:ngm:class:supply-chain-management",
+        "label": "Supply Chain Management"
+      },
+      {
         "id": "urn:ngm:class:telecollaboration",
         "label": "Telecollaboration"
-      },
-      {
-        "id": "urn:ngm:class:distributed-training",
-        "label": "Distributed Training"
-      },
-      {
-        "id": "urn:ngm:class:hardware-accelerator",
-        "label": "Hardware Accelerator"
-      },
-      {
-        "id": "urn:ngm:class:ai-assisted-collaboration",
-        "label": "AI-Assisted Collaboration"
       }
     ],
     "uses": [
@@ -345,28 +353,28 @@
         "label": "Network Protocol"
       },
       {
-        "id": "urn:ngm:class:decentralised-identifier",
-        "label": "Decentralised Identifier"
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
       },
       {
-        "id": "urn:ngm:class:loss-function",
-        "label": "Loss Function"
+        "id": "urn:ngm:class:cryptographic-hash",
+        "label": "Cryptographic Hash"
       },
       {
-        "id": "urn:ngm:class:model-weights",
-        "label": "Model Weights"
+        "id": "urn:ngm:class:digital-signature",
+        "label": "Digital Signature"
       },
       {
-        "id": "urn:ngm:class:conflict-free-replicated-data-type",
-        "label": "Conflict-Free Replicated Data Type"
+        "id": "urn:ngm:class:merkle-tree",
+        "label": "Merkle Tree"
       },
       {
-        "id": "urn:ngm:class:end-to-end-encryption",
-        "label": "End-to-End Encryption"
+        "id": "urn:ngm:class:peer-to-peer-network",
+        "label": "Peer-to-Peer Network"
       },
       {
-        "id": "urn:ngm:class:operational-transformation",
-        "label": "Operational Transformation"
+        "id": "urn:ngm:class:public-key-cryptography",
+        "label": "Public Key Cryptography"
       }
     ],
     "supports": [
@@ -385,6 +393,12 @@
       {
         "id": "urn:ngm:class:project-management",
         "label": "Project Management"
+      }
+    ],
+    "standardizedBy": [
+      {
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
       }
     ],
     "partOf": [
@@ -572,5 +586,112 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.who.int/news-room/fact-sheets/detail/substandard-and-falsified-medical-products"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.fda.gov/media/171666/download"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://ref.gs1.org/standards/epcis/2.0.0/"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/85557.html"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://ref.gs1.org/standards/digital-link/"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://documents.gs1us.org/adobe/assets/deliver/urn:aaid:aem:98200fef-69f9-4b9a-a7e3-8062f55f3dd7/Applying-GS1-System-of-Standards-for-DSCSA-and-Serialized-Interoperable-Traceability-R1-3.pdf"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.fda.gov/media/171592/download"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.fda.gov/drugs/drug-alerts-and-statements/dscsa-compliance-policies-establish-1-year-stabilization-period-implementing-electronic-systems"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.fda.gov/media/182584/download"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.fda.gov/media/194424/download"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "http://www.fda.gov/drugs/drug-supply-chain-security-act-dscsa/exemptions-under-drug-supply-chain-security-act"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://health.ec.europa.eu/medicinal-products/falsified-medicines_en"
+    },
+    {
+      "id": "13",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg_del/2016/161/oj/eng"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://emvo-medicines.eu/mission/emvs/"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.fda.gov/drugs/drug-supply-chain-security-act-dscsa/dscsa-pilot-project-program"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.fda.gov/media/168307/download"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.fda.gov/media/168283/download"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.fda.gov/media/168292/download"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.chronicled.com/ecosystems/pharmaceuticals"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://nabp.pharmacy/news/news-releases/nabp-acquires-patient-safety-tool-from-chronicled-inc/"
+    },
+    {
+      "id": "21",
+      "rel": "standard",
+      "resource": "https://ref.gs1.org/standards/epcis/archive"
+    }
+  ]
 }

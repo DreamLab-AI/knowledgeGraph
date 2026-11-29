@@ -63,8 +63,8 @@
         "label": "AI Governance"
       },
       {
-        "id": "urn:ngm:class:model-interpretability",
-        "label": "Model Interpretability"
+        "id": "urn:ngm:class:interpretability",
+        "label": "Interpretability"
       }
     ],
     "standardizedBy": [],
@@ -181,12 +181,12 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
+        "id": "urn:ngm:class:interpretability",
+        "label": "Interpretability"
       },
       {
-        "id": "urn:ngm:class:model-interpretability",
-        "label": "Model Interpretability"
+        "id": "urn:ngm:class:machine-learning",
+        "label": "Machine Learning"
       }
     ],
     "implements": [
@@ -285,10 +285,6 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
       },
@@ -311,6 +307,10 @@
       {
         "id": "urn:ngm:class:accountability",
         "label": "Accountability"
+      },
+      {
+        "id": "urn:ngm:class:ai-governance-framework",
+        "label": "AI Governance Framework"
       }
     ]
   },
@@ -360,8 +360,8 @@
       "label": "MetaverseDomain"
     },
     {
-      "slug": "model-interpretability",
-      "label": "Model Interpretability"
+      "slug": "interpretability",
+      "label": "Interpretability"
     },
     {
       "slug": "prompt-engineering",

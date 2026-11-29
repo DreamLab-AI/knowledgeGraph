@@ -37,12 +37,7 @@
     "supports": [],
     "standardizedBy": [],
     "partOf": [],
-    "relatedTo": [
-      {
-        "id": "urn:ngm:class:earth-observation-applications",
-        "label": "Earth Observation Applications"
-      }
-    ]
+    "relatedTo": []
   },
   "inferredSuperClasses": [
     {

@@ -14,7 +14,7 @@ enables:
   - urn:ngm:class:knowledge-graph
   - urn:ngm:class:pattern-matching
 dependsOn:
-  - urn:ngm:class:graph-databases
+  - urn:ngm:class:graph-database
 implements:
   - urn:ngm:class:query-language
   - urn:ngm:class:declarative-programming
@@ -23,7 +23,7 @@ contrastsWith:
   - urn:ngm:class:sql
   - urn:ngm:class:gremlin
 uses:
-  - urn:ngm:class:graph-databases
+  - urn:ngm:class:graph-database
   - urn:ngm:class:property-graph
 supports:
   - urn:ngm:class:recommendation-system

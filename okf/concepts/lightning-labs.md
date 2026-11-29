@@ -25,16 +25,14 @@ enables:
 implements:
   - urn:ngm:class:lightning-network
   - urn:ngm:class:bolt-specifications
-  - urn:ngm:class:bolt-specifications
 contrastsWith:
   - urn:ngm:class:blockstream
   - urn:ngm:class:spiral
 bridgesTo:
   - urn:ngm:class:machine-to-machine-payments
   - urn:ngm:class:internet-of-things
-  - urn:ngm:class:machine-to-machine-payments
 uses:
-  - urn:ngm:class:hashed-timelock-contract
+  - urn:ngm:class:hash-time-locked-contract
   - urn:ngm:class:taproot
   - urn:ngm:class:mu-sig-2
 supports:

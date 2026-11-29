@@ -384,16 +384,16 @@
         "label": "Computer Graphics"
       },
       {
+        "id": "urn:ngm:class:fluid-simulation",
+        "label": "Fluid Simulation"
+      },
+      {
         "id": "urn:ngm:class:gradient-descent",
         "label": "Gradient Descent"
       },
       {
         "id": "urn:ngm:class:motion-planning",
         "label": "Robotics Motion Planning"
-      },
-      {
-        "id": "urn:ngm:class:orbit-propagation",
-        "label": "Orbit Propagation"
       }
     ],
     "uses": [
@@ -478,8 +478,8 @@
         "label": "SIAM"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",

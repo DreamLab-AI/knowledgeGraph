@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "An open standard is a publicly accessible specification for a technology, protocol, format, or interface that is developed through a transparent, consensus-based process and can be implemented and used without discriminatory restrictions. Open standards enable interoperability between systems from different vendors by providing a shared, stable technical baseline. They are maintained by recognised standards bodies and are typically available royalty-free or under FRAND (Fair, Reasonable And Non-Discriminatory) licensing terms. Open standards contrast with proprietary specifications controlled by a single vendor and are foundational to open, competitive ecosystems.",
+  "definition": "An open standard is a publicly available technical specification, for a protocol, file format or interface, that is developed and maintained through a transparent, consensus-based process and can be implemented by anyone without discriminatory restrictions. Stewarded by a standards body rather than a single vendor, it is usually available royalty-free or under fair, reasonable and non-discriminatory licensing terms. Its purpose is to give independent implementations a stable shared baseline for interoperability.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:sc-standards-and-interop",
@@ -44,8 +44,8 @@
         "label": "Reference Implementation"
       },
       {
-        "id": "urn:ngm:class:standards-conformance-testing",
-        "label": "Conformance Test Suite"
+        "id": "urn:ngm:class:specification",
+        "label": "Specification"
       }
     ],
     "requires": [
@@ -56,6 +56,10 @@
       {
         "id": "urn:ngm:class:intellectual-property-policy",
         "label": "Intellectual Property Policy"
+      },
+      {
+        "id": "urn:ngm:class:open-governance",
+        "label": "Open Governance"
       }
     ],
     "enables": [
@@ -74,10 +78,36 @@
       {
         "id": "urn:ngm:class:ecosystem-competition",
         "label": "Ecosystem Competition"
+      },
+      {
+        "id": "urn:ngm:class:khronos-open-xr",
+        "label": "Khronos OpenXR"
+      },
+      {
+        "id": "urn:ngm:class:gl-tf",
+        "label": "glTF"
       }
     ],
-    "dependsOn": [],
-    "implements": [],
+    "dependsOn": [
+      {
+        "id": "urn:ngm:class:open-source",
+        "label": "Open Source"
+      },
+      {
+        "id": "urn:ngm:class:intellectual-property-rights",
+        "label": "Intellectual Property Rights"
+      }
+    ],
+    "implements": [
+      {
+        "id": "urn:ngm:class:frand-licensing",
+        "label": "FRAND Licensing"
+      },
+      {
+        "id": "urn:ngm:class:royalty-free-licensing",
+        "label": "Royalty-Free Licensing"
+      }
+    ],
     "contrastsWith": [
       {
         "id": "urn:ngm:class:proprietary-format",
@@ -90,6 +120,10 @@
       {
         "id": "urn:ngm:class:vendor-lock-in",
         "label": "Vendor Lock-in"
+      },
+      {
+        "id": "urn:ngm:class:proprietary-standard",
+        "label": "Proprietary Standard"
       }
     ],
     "bridgesTo": [
@@ -106,12 +140,42 @@
         "label": "WebXR"
       },
       {
-        "id": "urn:ngm:class:gl-tf",
-        "label": "glTF"
+        "id": "urn:ngm:class:onnx-standard",
+        "label": "ONNX Standard"
+      },
+      {
+        "id": "urn:ngm:class:decentralised-identity",
+        "label": "Decentralised Identity"
+      },
+      {
+        "id": "urn:ngm:class:federated-learning",
+        "label": "Federated Learning"
+      },
+      {
+        "id": "urn:ngm:class:spatiotemporal-asset-catalogue",
+        "label": "Spatiotemporal Asset Catalogue"
       }
     ],
-    "uses": [],
-    "supports": [],
+    "uses": [
+      {
+        "id": "urn:ngm:class:request-for-comments",
+        "label": "Request for Comments"
+      },
+      {
+        "id": "urn:ngm:class:technical-committee",
+        "label": "Technical Committee"
+      }
+    ],
+    "supports": [
+      {
+        "id": "urn:ngm:class:digital-sovereignty",
+        "label": "Digital Sovereignty"
+      },
+      {
+        "id": "urn:ngm:class:technology-transfer",
+        "label": "Technology Transfer"
+      }
+    ],
     "standardizedBy": [
       {
         "id": "urn:ngm:class:standards-development-organisation",
@@ -138,7 +202,12 @@
         "label": "Khronos Group"
       }
     ],
-    "partOf": [],
+    "partOf": [
+      {
+        "id": "urn:ngm:class:standards",
+        "label": "Standards Ecosystem"
+      }
+    ],
     "relatedTo": [
       {
         "id": "urn:ngm:class:open-source-software",
@@ -159,6 +228,18 @@
       {
         "id": "urn:ngm:class:digital-sovereignty",
         "label": "Digital Sovereignty"
+      },
+      {
+        "id": "urn:ngm:class:standards",
+        "label": "Standards"
+      },
+      {
+        "id": "urn:ngm:class:open-data",
+        "label": "Open Data"
+      },
+      {
+        "id": "urn:ngm:class:api-design",
+        "label": "API Design"
       }
     ]
   },
@@ -256,18 +337,26 @@
         "label": "glTF (3D File Format)"
       },
       {
-        "id": "urn:ngm:class:open-usd",
-        "label": "OpenUSD"
-      },
-      {
         "id": "urn:ngm:class:open-xr",
         "label": "OpenXR"
+      },
+      {
+        "id": "urn:ngm:class:universal-scene-description",
+        "label": "OpenUSD"
       }
     ],
     "requires": [
       {
         "id": "urn:ngm:class:governance-framework",
         "label": "Governance Framework"
+      },
+      {
+        "id": "urn:ngm:class:reference-implementation",
+        "label": "Reference Implementation"
+      },
+      {
+        "id": "urn:ngm:class:standards-conformance-testing",
+        "label": "Conformance Testing"
       },
       {
         "id": "urn:ngm:class:depth-sensing",
@@ -288,14 +377,6 @@
       {
         "id": "urn:ngm:class:cognitive-science",
         "label": "Cognitive Science"
-      },
-      {
-        "id": "urn:ngm:class:user-research",
-        "label": "User Research"
-      },
-      {
-        "id": "urn:ngm:class:data-centre",
-        "label": "Data Center"
       }
     ],
     "enables": [
@@ -304,8 +385,16 @@
         "label": "Compliance"
       },
       {
+        "id": "urn:ngm:class:cross-platform-interoperability",
+        "label": "Cross-Platform Interoperability"
+      },
+      {
         "id": "urn:ngm:class:market-access",
         "label": "Market Access"
+      },
+      {
+        "id": "urn:ngm:class:protocol-compatibility",
+        "label": "Protocol Compatibility"
       },
       {
         "id": "urn:ngm:class:quality-assurance",
@@ -322,14 +411,6 @@
       {
         "id": "urn:ngm:class:privacy-framework",
         "label": "Privacy Framework"
-      },
-      {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
-      },
-      {
-        "id": "urn:ngm:class:immersive-computing",
-        "label": "Immersive Computing"
       }
     ],
     "dependsOn": [
@@ -344,8 +425,8 @@
     ],
     "implements": [
       {
-        "id": "urn:ngm:class:best-practices",
-        "label": "Best Practices"
+        "id": "urn:ngm:class:best-practice",
+        "label": "Best Practice"
       },
       {
         "id": "urn:ngm:class:specification",
@@ -360,6 +441,10 @@
       {
         "id": "urn:ngm:class:de-facto-standard",
         "label": "De Facto Standard"
+      },
+      {
+        "id": "urn:ngm:class:proprietary-protocol",
+        "label": "Proprietary Protocol"
       },
       {
         "id": "urn:ngm:class:proprietary-specification",
@@ -396,8 +481,16 @@
         "label": "Data Format"
       },
       {
+        "id": "urn:ngm:class:governance",
+        "label": "Governance"
+      },
+      {
         "id": "urn:ngm:class:security-protocol",
         "label": "Security Protocol"
+      },
+      {
+        "id": "urn:ngm:class:security-standards",
+        "label": "Security Standard"
       },
       {
         "id": "urn:ngm:class:3-d-reconstruction",
@@ -410,14 +503,6 @@
       {
         "id": "urn:ngm:class:extended-reality",
         "label": "Extended Reality"
-      },
-      {
-        "id": "urn:ngm:class:extended-reality-xr",
-        "label": "Extended Reality (XR)"
-      },
-      {
-        "id": "urn:ngm:class:geodesy",
-        "label": "Geodesy"
       }
     ],
     "uses": [
@@ -494,6 +579,14 @@
         "label": "3D Asset Standard"
       },
       {
+        "id": "urn:ngm:class:ieee-standards-association",
+        "label": "IEEE Standards Association"
+      },
+      {
+        "id": "urn:ngm:class:interoperability-standard",
+        "label": "Interoperability Standard"
+      },
+      {
         "id": "urn:ngm:class:open-xr",
         "label": "OpenXR"
       },
@@ -506,26 +599,12 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
-      },
-      {
         "id": "urn:ngm:class:standards",
         "label": "Standards"
       },
       {
         "id": "urn:ngm:class:data-governance",
         "label": "Data Governance"
-      },
-      {
-        "id": "urn:ngm:class:dama-dmbok",
-        "label": "DAMA DMBOK"
-      }
-    ],
-    "partOf": [
-      {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
       }
     ],
     "relatedTo": [
@@ -542,32 +621,53 @@
         "label": "Universal Scene Description"
       },
       {
+        "id": "urn:ngm:class:3-d-file-format",
+        "label": "3D File Format"
+      },
+      {
+        "id": "urn:ngm:class:metaverse-standards-forum",
+        "label": "Metaverse Standards Forum"
+      },
+      {
+        "id": "urn:ngm:class:sc-standards-and-interop",
+        "label": "Standards and Interoperability"
+      },
+      {
         "id": "urn:ngm:class:compliance-monitoring",
         "label": "Compliance Monitoring"
       },
       {
         "id": "urn:ngm:class:data-governance",
         "label": "Data Governance"
-      },
-      {
-        "id": "urn:ngm:class:software-engineering",
-        "label": "Software Engineering"
-      },
-      {
-        "id": "urn:ngm:class:positioning-navigation-and-timing",
-        "label": "Positioning Navigation and Timing"
-      },
-      {
-        "id": "urn:ngm:class:standardisation",
-        "label": "Standardisation"
       }
     ]
   },
-  "wikilinks": [],
+  "wikilinks": [
+    {
+      "slug": "standards",
+      "label": "Standards"
+    },
+    {
+      "slug": "khronos-open-xr",
+      "label": "Khronos OpenXR"
+    },
+    {
+      "slug": "gl-tf",
+      "label": "glTF"
+    },
+    {
+      "slug": "onnx-standard",
+      "label": "ONNX Standard"
+    }
+  ],
   "backlinks": [
     {
       "slug": "3-d-scene-exchange-protocol-sxp",
       "label": "3D Scene Exchange Protocol (SXP)"
+    },
+    {
+      "slug": "ieee-ltsc",
+      "label": "IEEE LTSC"
     },
     {
       "slug": "open-xr",
@@ -582,5 +682,112 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://open-stand.org/about-us/principles/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/publications/open-standards-principles/open-standards-principles"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc2119"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc2026"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://www.w3.org/policies/process/"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://www.w3.org/policies/patent-policy/"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc8446"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc9114"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://www.khronos.org/openxr/"
+    },
+    {
+      "id": "10",
+      "rel": "standard",
+      "resource": "https://www.khronos.org/gltf/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://aousd.org/"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://onnx.ai/"
+    },
+    {
+      "id": "13",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2024/903/oj"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://commission.europa.eu/news-and-media/news/state-interoperability-union-2025-12-16_en"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://commission.europa.eu/news-and-media/news/commission-boosts-open-and-interoperable-digital-ecosystems-public-administrations-2026-06-03_en"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://single-market-economy.ec.europa.eu/sectors/electrical-and-electronic-engineering-industries-eei/radio-equipment-directive-red/one-common-charging-solution-all_en"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://data.consilium.europa.eu/doc/document/ST-11347-2026-INIT/en/pdf"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.prnewswire.com/news-releases/linux-foundation-announces-the-formation-of-the-agentic-ai-foundation-aaif-anchored-by-new-project-contributions-including-model-context-protocol-mcp-goose-and-agentsmd-302636897.html"
+    },
+    {
+      "id": "19",
+      "rel": "standard",
+      "resource": "https://modelcontextprotocol.io/specification/2025-11-25"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://interoperable-europe.ec.europa.eu/collection/rolling-plan-ict-standardisation/data-interoperability-rp-2026"
+    },
+    {
+      "id": "21",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc8996"
+    }
+  ]
 }

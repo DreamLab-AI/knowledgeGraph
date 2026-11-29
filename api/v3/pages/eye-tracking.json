@@ -8,13 +8,14 @@
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
-    "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a"
+    "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Physical sensor hardware that measures gaze direction, pupil dilation, and eye movements to enable foveated rendering, attention analytics, and natural interaction in XR devices.",
+  "definition": "Eye tracking is the sensing of where a person is looking and how their eyes move, usually by infrared illumination and small cameras that locate the pupil and corneal reflections and convert them into a gaze direction. In extended-reality headsets it supplies the gaze signal behind foveated rendering, gaze-based selection, avatar expression and attention research.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:sc-interaction",
@@ -105,8 +106,8 @@
         "label": "XR Headset"
       },
       {
-        "id": "urn:ngm:class:graphics-processing-unit",
-        "label": "Graphics Processing Unit"
+        "id": "urn:ngm:class:gpu",
+        "label": "GPU"
       },
       {
         "id": "urn:ngm:class:head-mounted-display",
@@ -119,8 +120,18 @@
     ],
     "implements": [],
     "contrastsWith": [],
-    "bridgesTo": [],
-    "uses": [],
+    "bridgesTo": [
+      {
+        "id": "urn:ngm:class:usability-testing",
+        "label": "Usability Testing"
+      }
+    ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
+      }
+    ],
     "supports": [],
     "standardizedBy": [],
     "partOf": [
@@ -131,13 +142,30 @@
       {
         "id": "urn:ngm:class:perceptual-computing-system",
         "label": "Perceptual Computing System"
-      },
-      {
-        "id": "urn:ngm:class:human-computer-interaction",
-        "label": "Human-Computer Interaction Framework"
       }
     ],
-    "relatedTo": []
+    "relatedTo": [
+      {
+        "id": "urn:ngm:class:hand-tracking",
+        "label": "Hand Tracking"
+      },
+      {
+        "id": "urn:ngm:class:gesture-recognition",
+        "label": "Gesture Recognition"
+      },
+      {
+        "id": "urn:ngm:class:spatial-computing",
+        "label": "Spatial Computing"
+      },
+      {
+        "id": "urn:ngm:class:open-xr",
+        "label": "OpenXR"
+      },
+      {
+        "id": "urn:ngm:class:apple-inc-technology-corporation-vision-pro",
+        "label": "Apple Vision Pro"
+      }
+    ]
   },
   "inferredSuperClasses": [
     {
@@ -315,10 +343,6 @@
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:computer-vision",
-        "label": "Computer Vision"
-      },
-      {
         "id": "urn:ngm:class:geospatial-technology",
         "label": "Geospatial Technology"
       },
@@ -343,8 +367,12 @@
         "label": "Sensor Fusion"
       },
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning",
+        "label": "Machine Learning"
       }
     ],
     "supports": [
@@ -436,8 +464,8 @@
       "label": "Gaze-Based Interaction"
     },
     {
-      "slug": "graphics-processing-unit",
-      "label": "Graphics Processing Unit"
+      "slug": "gpu",
+      "label": "GPU"
     },
     {
       "slug": "head-mounted-display",
@@ -540,11 +568,71 @@
     {
       "slug": "telecollaboration-and-telepresence",
       "label": "Telecollaboration and Telepresence"
+    },
+    {
+      "slug": "tracking",
+      "label": "Tracking"
+    },
+    {
+      "slug": "visual-fidelity",
+      "label": "Visual Fidelity"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "open-almanac-eye-gaze",
+      "rel": "reference",
+      "resource": "https://www.openalmanac.org/w/xr-extended-reality/eye-and-gaze-tracking"
+    },
+    {
+      "id": "webiano-eye-tracking",
+      "rel": "reference",
+      "resource": "https://webiano.digital/knowledge-base/extended-reality/tracking-interaction/eye-tracking/"
+    },
+    {
+      "id": "immersix-retinal",
+      "rel": "reference",
+      "resource": "https://immersix.com/"
+    },
+    {
+      "id": "vrarwiki-eye-tracking",
+      "rel": "reference",
+      "resource": "https://vrarwiki.com/wiki/Eye_tracking"
+    },
+    {
+      "id": "sony-gaze-patent",
+      "rel": "reference",
+      "resource": "https://patent.nweon.com/41198"
+    },
+    {
+      "id": "metavert-eye-tracking",
+      "rel": "reference",
+      "resource": "https://metavert.io/eye-tracking"
+    },
+    {
+      "id": "apple-vision-pro-privacy",
+      "rel": "reference",
+      "resource": "https://www.apple.com/privacy/docs/Apple_Vision_Pro_Privacy_Overview.pdf"
+    },
+    {
+      "id": "arxiv-hidden-in-plain-gaze",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2609.04592"
+    },
+    {
+      "id": "wired-gazeploit",
+      "rel": "reference",
+      "resource": "https://www.wired.com/story/apple-vision-pro-persona-eye-tracking-spy-typing/"
+    },
+    {
+      "id": "itrace-vision-pro",
+      "rel": "reference",
+      "resource": "https://link.springer.com/10.1007/s44230-026-00143-8"
+    }
+  ]
 }

@@ -44,10 +44,6 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:earth-observation-applications",
-        "label": "Earth Observation Applications"
-      },
-      {
         "id": "urn:ngm:class:carbon-accounting",
         "label": "Carbon Accounting"
       }

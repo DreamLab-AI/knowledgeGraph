@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Any form of monetary value that exists purely in electronic format, encompassing central bank digital currencies, cryptocurrencies, stablecoins, and virtual currencies used within metaverse economies for transactions, payments, and value exchange without physical representation.",
+  "definition": "Digital currency, also called digital money, is monetary value that exists only in electronic form and is held, transferred and settled through digital systems rather than as physical notes or coins. It covers bank-issued electronic money, privately issued cryptocurrencies and stablecoins, and central bank digital currencies, which are direct liabilities of a central bank. The forms differ in who issues them, what backs them and how they are regulated.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:financial-technology",
@@ -50,8 +50,8 @@
         "label": "Digital Wallet"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       },
       {
         "id": "urn:ngm:class:cryptographic-key-management",
@@ -60,6 +60,10 @@
       {
         "id": "urn:ngm:class:transaction-network",
         "label": "Transaction Network"
+      },
+      {
+        "id": "urn:ngm:class:payment-network",
+        "label": "Payment Network"
       }
     ],
     "enables": [
@@ -76,7 +80,7 @@
         "label": "Digital Payments"
       },
       {
-        "id": "urn:ngm:class:cross-border-remittances",
+        "id": "urn:ngm:class:remittances",
         "label": "Cross-Border Remittance"
       },
       {
@@ -86,6 +90,14 @@
       {
         "id": "urn:ngm:class:micropayment",
         "label": "Micropayment"
+      },
+      {
+        "id": "urn:ngm:class:instant-settlement",
+        "label": "Instant Settlement"
+      },
+      {
+        "id": "urn:ngm:class:electronic-payments",
+        "label": "Electronic Payments"
       }
     ],
     "dependsOn": [
@@ -122,6 +134,10 @@
       {
         "id": "urn:ngm:class:metaverse-economy",
         "label": "Metaverse Economy"
+      },
+      {
+        "id": "urn:ngm:class:financial-instruments",
+        "label": "Financial Instruments"
       }
     ],
     "uses": [],
@@ -146,6 +162,14 @@
       {
         "id": "urn:ngm:class:tokenization",
         "label": "Tokenisation"
+      },
+      {
+        "id": "urn:ngm:class:sc-platform-and-environment",
+        "label": "Platform and Environment"
+      },
+      {
+        "id": "urn:ngm:class:financial-instruments",
+        "label": "Financial Instruments"
       }
     ]
   },
@@ -217,8 +241,8 @@
         "label": "NFT Marketplace"
       },
       {
-        "id": "urn:ngm:class:token-economics",
-        "label": "Token Economics"
+        "id": "urn:ngm:class:tokenomics",
+        "label": "Tokenomics"
       }
     ],
     "requires": [
@@ -247,12 +271,12 @@
         "label": "Digital Payments"
       },
       {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
-      },
-      {
         "id": "urn:ngm:class:smart-contract",
         "label": "Smart Contract"
+      },
+      {
+        "id": "urn:ngm:class:depth-sensing",
+        "label": "Depth Sensing"
       }
     ],
     "enables": [
@@ -281,8 +305,8 @@
         "label": "Play-to-Earn"
       },
       {
-        "id": "urn:ngm:class:token-economics",
-        "label": "Token Economics"
+        "id": "urn:ngm:class:tokenomics",
+        "label": "Tokenomics"
       },
       {
         "id": "urn:ngm:class:virtual-commerce",
@@ -357,8 +381,8 @@
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:application-programming-interface",
-        "label": "Application Programming Interface"
+        "id": "urn:ngm:class:api",
+        "label": "API"
       },
       {
         "id": "urn:ngm:class:blockchain",
@@ -441,10 +465,6 @@
         "label": "Cryptocurrency"
       },
       {
-        "id": "urn:ngm:class:digital-economy",
-        "label": "Digital Economy"
-      },
-      {
         "id": "urn:ngm:class:insurtech",
         "label": "InsurTech"
       },
@@ -463,6 +483,10 @@
       {
         "id": "urn:ngm:class:open-banking",
         "label": "Open Banking"
+      },
+      {
+        "id": "urn:ngm:class:platform-economy",
+        "label": "Platform Economy"
       }
     ]
   },
@@ -502,6 +526,22 @@
     {
       "slug": "metaverse",
       "label": "metaverse"
+    },
+    {
+      "slug": "electronic-payments",
+      "label": "Electronic Payments"
+    },
+    {
+      "slug": "instant-settlement",
+      "label": "Instant Settlement"
+    },
+    {
+      "slug": "payment-network",
+      "label": "Payment Network"
+    },
+    {
+      "slug": "financial-instruments",
+      "label": "Financial Instruments"
     }
   ],
   "backlinks": [
@@ -510,12 +550,20 @@
       "label": "Bitcoin Technical Overview"
     },
     {
+      "slug": "cbdc-frameworks",
+      "label": "CBDC Frameworks"
+    },
+    {
       "slug": "central-bank-digital-currency",
       "label": "Central Bank Digital Currency"
     },
     {
-      "slug": "identity-management-system",
-      "label": "Identity Management System"
+      "slug": "identity-management",
+      "label": "Identity Management"
+    },
+    {
+      "slug": "money",
+      "label": "Money"
     },
     {
       "slug": "universal-scene-description",
@@ -534,5 +582,87 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://bitcoin.org/en/bitcoin-paper"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.atlanticcouncil.org/cbdctracker/"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://defillama.com/stablecoins"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://castlelabs.io/research/stablecoins"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.federalregister.gov/documents/2025/01/28/2025-02123/strengthening-american-leadership-in-digital-financial-technology"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://www.congress.gov/119/plaws/publ27/PLAW-119publ27.pdf"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2023/1114/oj/eng"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.fca.org.uk/publications/policy-statements/cryptoasset-regime"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.bankofengland.co.uk/paper/2026/boe-and-fcas-approach-to-joint-regulation-of-systemic-stablecoin-issuers"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://english.www.gov.cn/english.www.gov.cn/news/202512/29/content_WS69526d4ec6d00ca5f9a08511.html"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://en.ccpit.org/infoById/65f9db14d37711f1b59f0242ac1a0702/4"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.caixinglobal.com/2026-01-19/cover-story-digital-yuan-overhaul-targets-mass-adoption-cross-border-use-102405491.html"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.reuters.com/world/india/indias-rbi-plans-expansion-digital-rupee-through-welfare-schemes-cross-border-2026-05-29/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.rbi.org.in/commonman/Upload/English/FAQs/PDFs/DigitalRupee09012025.pdf"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp260218~e8cad0ec0f.en.pdf"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in260713~d928475792.en.html"
+    }
+  ]
 }

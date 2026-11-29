@@ -27,7 +27,6 @@ standardizedBy:
 partOf:
   - urn:ngm:class:macroeconomics
 relatedTo:
-  - urn:ngm:class:macroeconomics
   - urn:ngm:class:gross-domestic-product
   - urn:ngm:class:global-trade
   - urn:ngm:class:documentary-letter-of-credit

@@ -13,7 +13,7 @@ hasPart:
   - urn:ngm:class:homomorphic-encryption
   - urn:ngm:class:zero-knowledge-proof
   - urn:ngm:class:differential-privacy
-  - urn:ngm:class:secure-multi-party-computation
+  - urn:ngm:class:multi-party-computation
   - urn:ngm:class:zero-knowledge-proof
 requires:
   - urn:ngm:class:cryptographic-primitive

@@ -94,6 +94,14 @@
   "inheritedRelations": {
     "hasPart": [
       {
+        "id": "urn:ngm:class:oblivious-transfer",
+        "label": "Oblivious Transfer"
+      },
+      {
+        "id": "urn:ngm:class:secret-sharing",
+        "label": "Secret Sharing"
+      },
+      {
         "id": "urn:ngm:class:asymmetric-encryption",
         "label": "Asymmetric Encryption"
       },
@@ -116,17 +124,13 @@
       {
         "id": "urn:ngm:class:encryption",
         "label": "Encryption"
-      },
-      {
-        "id": "urn:ngm:class:key-management",
-        "label": "Key Management"
-      },
-      {
-        "id": "urn:ngm:class:message-authentication-code",
-        "label": "Message Authentication Code"
       }
     ],
     "requires": [
+      {
+        "id": "urn:ngm:class:cryptographic-primitive",
+        "label": "Cryptographic Primitive"
+      },
       {
         "id": "urn:ngm:class:cryptographic-protocol",
         "label": "Cryptographic Protocol"
@@ -140,6 +144,10 @@
         "label": "Secret Sharing"
       },
       {
+        "id": "urn:ngm:class:secure-channel",
+        "label": "Secure Channel"
+      },
+      {
         "id": "urn:ngm:class:digital-signature",
         "label": "Digital-Signature"
       },
@@ -150,17 +158,21 @@
       {
         "id": "urn:ngm:class:hash-function",
         "label": "Hash-Function"
-      },
-      {
-        "id": "urn:ngm:class:key-management",
-        "label": "Key Management"
-      },
-      {
-        "id": "urn:ngm:class:hardware-security-module",
-        "label": "Hardware Security Module"
       }
     ],
     "enables": [
+      {
+        "id": "urn:ngm:class:differential-privacy",
+        "label": "Differential Privacy"
+      },
+      {
+        "id": "urn:ngm:class:federated-learning",
+        "label": "Federated Learning"
+      },
+      {
+        "id": "urn:ngm:class:mpc-wallet",
+        "label": "Mpc Wallet"
+      },
       {
         "id": "urn:ngm:class:privacy-preserving-analytics",
         "label": "Privacy Preserving Analytics"
@@ -170,28 +182,16 @@
         "label": "Privacy Preserving Data Sharing"
       },
       {
+        "id": "urn:ngm:class:secure-aggregation",
+        "label": "Secure Aggregation"
+      },
+      {
         "id": "urn:ngm:class:verifiable-computation",
         "label": "Verifiable Computation"
       },
       {
         "id": "urn:ngm:class:authentication",
         "label": "Authentication"
-      },
-      {
-        "id": "urn:ngm:class:consensus-protocol",
-        "label": "Consensus Protocol"
-      },
-      {
-        "id": "urn:ngm:class:cryptographic-protocol",
-        "label": "Cryptographic Protocol"
-      },
-      {
-        "id": "urn:ngm:class:digital-asset",
-        "label": "Digital Asset"
-      },
-      {
-        "id": "urn:ngm:class:secure-communication",
-        "label": "Secure Communication"
       }
     ],
     "dependsOn": [
@@ -240,6 +240,14 @@
     ],
     "contrastsWith": [
       {
+        "id": "urn:ngm:class:homomorphic-encryption",
+        "label": "Fully Homomorphic Encryption"
+      },
+      {
+        "id": "urn:ngm:class:trusted-execution-environment",
+        "label": "Trusted Execution Environment"
+      },
+      {
         "id": "urn:ngm:class:trusted-third-party",
         "label": "Trusted Third Party"
       },
@@ -262,14 +270,6 @@
       {
         "id": "urn:ngm:class:threat-actor",
         "label": "Threat Actor"
-      },
-      {
-        "id": "urn:ngm:class:anarchy",
-        "label": "Anarchy"
-      },
-      {
-        "id": "urn:ngm:class:self-organisation",
-        "label": "Self-Organisation"
       }
     ],
     "bridgesTo": [
@@ -286,6 +286,10 @@
         "label": "Federated Learning"
       },
       {
+        "id": "urn:ngm:class:privacy-preserving-machine-learning",
+        "label": "Privacy-Preserving Machine Learning"
+      },
+      {
         "id": "urn:ngm:class:machine-learning",
         "label": "Machine Learning"
       },
@@ -300,10 +304,6 @@
       {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
-      },
-      {
-        "id": "urn:ngm:class:decentralised-identity",
-        "label": "Decentralised Identity"
       }
     ],
     "uses": [
@@ -312,20 +312,32 @@
         "label": "Arithmetic Circuit"
       },
       {
+        "id": "urn:ngm:class:cryptographic-protocol",
+        "label": "Cryptographic Protocol"
+      },
+      {
         "id": "urn:ngm:class:garbled-circuits",
         "label": "Garbled Circuits"
+      },
+      {
+        "id": "urn:ngm:class:homomorphic-encryption",
+        "label": "Homomorphic Encryption"
       },
       {
         "id": "urn:ngm:class:public-key-cryptography",
         "label": "Public-Key Cryptography"
       },
       {
-        "id": "urn:ngm:class:cryptographic-primitive",
-        "label": "Cryptographic Primitive"
+        "id": "urn:ngm:class:shamir-secret-sharing",
+        "label": "Shamir Secret Sharing"
       },
       {
-        "id": "urn:ngm:class:digital-certificate",
-        "label": "Digital Certificate"
+        "id": "urn:ngm:class:zero-knowledge-proof",
+        "label": "Zero-Knowledge Proof"
+      },
+      {
+        "id": "urn:ngm:class:cryptographic-primitive",
+        "label": "Cryptographic Primitive"
       }
     ],
     "supports": [
@@ -392,11 +404,15 @@
         "label": "OECD Principles on AI"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
+      {
+        "id": "urn:ngm:class:privacy-enhancing-computation-pec",
+        "label": "Privacy-Enhancing Computation (PEC)"
+      },
       {
         "id": "urn:ngm:class:digital-infrastructure",
         "label": "Digital Infrastructure"
@@ -408,6 +424,14 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
+      },
+      {
+        "id": "urn:ngm:class:confidential-computing",
+        "label": "Confidential Computing"
+      },
+      {
         "id": "urn:ngm:class:differential-privacy",
         "label": "Differential Privacy"
       },
@@ -416,28 +440,20 @@
         "label": "Homomorphic Encryption"
       },
       {
+        "id": "urn:ngm:class:privacy-enhancing-computation-pec",
+        "label": "Privacy-Enhancing Computation (PEC)"
+      },
+      {
+        "id": "urn:ngm:class:privacy-preserving",
+        "label": "Privacy-Preserving"
+      },
+      {
         "id": "urn:ngm:class:threshold-cryptography",
         "label": "Threshold Cryptography"
       },
       {
         "id": "urn:ngm:class:trusted-execution-environment",
         "label": "Trusted Execution Environment"
-      },
-      {
-        "id": "urn:ngm:class:zero-knowledge-proof",
-        "label": "Zero-Knowledge Proof"
-      },
-      {
-        "id": "urn:ngm:class:multi-party-computation",
-        "label": "Multi-Party Computation"
-      },
-      {
-        "id": "urn:ngm:class:access-control",
-        "label": "Access Control"
-      },
-      {
-        "id": "urn:ngm:class:network-security",
-        "label": "Network Security"
       }
     ]
   },

@@ -4,7 +4,7 @@ type: Class
 title: Artificial Intelligence
 resource: urn:ngm:class:artificial-intelligence
 domain: artificial-intelligence
-description: Artificial Intelligence is a artificial intelligence concept and a type of owl:Thing. that enables Autonomous Systems, Decision Support. comprising Computer Vision, Deep Learning.
+description: Artificial intelligence is the field of computer science concerned with building engineered systems that produce outputs such as predictions, content, recommendations or decisions for human-defined objectives, by inferring from data rather than following only hand-written rules. It spans symbolic reasoning, statistical machine learning and, since the 2010s, deep neural networks. Its current commer
 maturity: draft
 quality: 0.5
 is-a:
@@ -33,9 +33,9 @@ bridgesTo:
   - urn:ngm:class:blockchain
   - urn:ngm:class:digital-twin
   - urn:ngm:class:telecollaboration
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Artificial Intelligence
 
-Artificial Intelligence is a artificial intelligence concept and a type of owl:Thing. that enables Autonomous Systems, Decision Support. comprising Computer Vision, Deep Learning.
+Artificial intelligence is the field of computer science concerned with building engineered systems that produce outputs such as predictions, content, recommendations or decisions for human-defined objectives, by inferring from data rather than following only hand-written rules. It spans symbolic reasoning, statistical machine learning and, since the 2010s, deep neural networks. Its current commercial centre of gravity is large generative and agentic models, which are also the focus of new regulation.

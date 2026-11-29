@@ -11,7 +11,7 @@ is-a:
   - urn:ngm:class:cross-chain-bridge
 enables:
   - urn:ngm:class:cross-chain-asset-transfer
-  - urn:ngm:class:cross-chain-interoperability
+  - urn:ngm:class:blockchain-interoperability
 uses:
   - urn:ngm:class:smart-contract
   - urn:ngm:class:wrapped-token

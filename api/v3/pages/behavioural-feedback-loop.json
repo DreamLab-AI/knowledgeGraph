@@ -36,10 +36,6 @@
         "label": "Behavior Analysis"
       },
       {
-        "id": "urn:ngm:class:action-recognition",
-        "label": "Action Detection"
-      },
-      {
         "id": "urn:ngm:class:environment-response",
         "label": "Environment Response"
       },
@@ -78,10 +74,6 @@
       {
         "id": "urn:ngm:class:behavioral-learning",
         "label": "Behavioral Learning"
-      },
-      {
-        "id": "urn:ngm:class:adaptive-virtual-experience",
-        "label": "Adaptive Experience"
       },
       {
         "id": "urn:ngm:class:dynamic-adjustment",
@@ -232,8 +224,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       }
     ],
     "contrastsWith": [
@@ -447,7 +439,12 @@
       "label": "Real-time Processing"
     }
   ],
-  "backlinks": [],
+  "backlinks": [
+    {
+      "slug": "behavioural-science",
+      "label": "Behavioural Science"
+    }
+  ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,

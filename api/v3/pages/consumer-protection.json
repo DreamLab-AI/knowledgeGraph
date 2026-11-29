@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Body of law, regulation, and enforcement mechanisms protecting individuals from unfair, deceptive, or abusive commercial practices \u2014 spanning statutory rights, enforcement agencies, complaint and redress processes, and product liability standards \u2014 now substantially reshaped by digital markets, A...",
+  "definition": "Consumer protection is the body of law, regulation and enforcement practice that shields individuals acting outside their trade, business, craft or profession from unfair, deceptive, unsafe or abusive commercial conduct. It combines statutory rights, regulators with investigative and penalty powers, complaint and redress routes, and product liability and safety rules, and it is now being extended to digital markets, subscription contracts, dark patterns, algorithmic pricing and software and AI products.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:infra-legal-and-regulatory",
@@ -72,7 +72,7 @@
         "label": "Product Safety Standards"
       },
       {
-        "id": "urn:ngm:class:redress-procedure",
+        "id": "urn:ngm:class:redress-mechanism",
         "label": "Redress Mechanisms"
       },
       {
@@ -80,24 +80,8 @@
         "label": "Statutory Rights"
       },
       {
-        "id": "urn:ngm:class:enforcement-mechanism",
-        "label": "Enforcement Powers"
-      },
-      {
-        "id": "urn:ngm:class:redress-procedure",
-        "label": "Redress Mechanisms"
-      },
-      {
         "id": "urn:ngm:class:dark-pattern-prohibition",
         "label": "Dark Pattern Prohibition"
-      },
-      {
-        "id": "urn:ngm:class:algorithmic-accountability",
-        "label": "Algorithmic Accountability Rules"
-      },
-      {
-        "id": "urn:ngm:class:safety-standard",
-        "label": "Product Safety Standards"
       },
       {
         "id": "urn:ngm:class:adr-schemes",
@@ -140,16 +124,12 @@
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:redress-procedure",
+        "id": "urn:ngm:class:redress-mechanism",
         "label": "Consumer Redress"
       },
       {
         "id": "urn:ngm:class:trust-in-digital-platforms",
         "label": "Trust in Digital Platforms"
-      },
-      {
-        "id": "urn:ngm:class:redress-procedure",
-        "label": "Consumer Redress"
       },
       {
         "id": "urn:ngm:class:market-fairness",
@@ -230,10 +210,6 @@
       {
         "id": "urn:ngm:class:ai-act-product-safety",
         "label": "AI Act Product Safety"
-      },
-      {
-        "id": "urn:ngm:class:fca-consumer-duty",
-        "label": "Consumer Duty FCA"
       }
     ],
     "contrastsWith": [
@@ -258,7 +234,12 @@
         "label": "Sandbox Approaches"
       }
     ],
-    "bridgesTo": [],
+    "bridgesTo": [
+      {
+        "id": "urn:ngm:class:product-liability",
+        "label": "Product Liability"
+      }
+    ],
     "uses": [
       {
         "id": "urn:ngm:class:algorithmic-auditing",
@@ -321,12 +302,12 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:financial-conduct-authority",
-        "label": "Financial Conduct Authority"
+        "id": "urn:ngm:class:fca",
+        "label": "FCA"
       },
       {
-        "id": "urn:ngm:class:ico",
-        "label": "ICO"
+        "id": "urn:ngm:class:initial-coin-offering",
+        "label": "Initial Coin Offering"
       },
       {
         "id": "urn:ngm:class:ofcom",
@@ -368,8 +349,8 @@
         "label": "AI Liability"
       },
       {
-        "id": "urn:ngm:class:ai-risks",
-        "label": "AI Risks"
+        "id": "urn:ngm:class:ai-risk",
+        "label": "AI Risk"
       },
       {
         "id": "urn:ngm:class:algorithmic-bias-and-variance",
@@ -398,6 +379,10 @@
       {
         "id": "urn:ngm:class:eu-ai-act",
         "label": "EU AI Act"
+      },
+      {
+        "id": "urn:ngm:class:information-asymmetry",
+        "label": "Information Asymmetry"
       }
     ]
   },
@@ -453,9 +438,9 @@
       "slug": "common-pool-resources"
     },
     {
-      "id": "urn:ngm:class:distributed-systems",
-      "label": "Distributed Systems",
-      "slug": "distributed-systems"
+      "id": "urn:ngm:class:distributed-system",
+      "label": "Distributed System",
+      "slug": "distributed-system"
     },
     {
       "id": "urn:ngm:class:institutional-economics",
@@ -478,14 +463,14 @@
       "slug": "coordination-mechanisms"
     },
     {
-      "id": "urn:ngm:class:digital-infrastructure",
-      "label": "Digital Infrastructure",
-      "slug": "digital-infrastructure"
-    },
-    {
       "id": "urn:ngm:class:economics",
       "label": "Economics",
       "slug": "economics"
+    },
+    {
+      "id": "urn:ngm:class:infra-computing-and-cloud",
+      "label": "Computing and Cloud",
+      "slug": "infra-computing-and-cloud"
     },
     {
       "id": "urn:ngm:class:resource-management",
@@ -506,11 +491,6 @@
       "id": "urn:ngm:class:information-theory",
       "label": "Information Theory",
       "slug": "information-theory"
-    },
-    {
-      "id": "urn:ngm:class:infra-computing-and-cloud",
-      "label": "Computing and Cloud",
-      "slug": "infra-computing-and-cloud"
     },
     {
       "id": "urn:ngm:class:social-science",
@@ -562,8 +542,8 @@
         "label": "GDPR Compliance"
       },
       {
-        "id": "urn:ngm:class:intellectual-property-rights-framework",
-        "label": "Intellectual Property Rights Framework"
+        "id": "urn:ngm:class:intellectual-property-rights",
+        "label": "Intellectual Property Rights"
       },
       {
         "id": "urn:ngm:class:legal-framework",
@@ -600,8 +580,8 @@
         "label": "Regulatory Framework"
       },
       {
-        "id": "urn:ngm:class:quorum-mechanism",
-        "label": "Quorum Mechanism"
+        "id": "urn:ngm:class:quorum",
+        "label": "Quorum"
       },
       {
         "id": "urn:ngm:class:stakeholder-participation",
@@ -808,12 +788,12 @@
         "label": "Discourse Forums"
       },
       {
-        "id": "urn:ngm:class:erc-20-tokens",
-        "label": "ERC-20 Tokens"
+        "id": "urn:ngm:class:erc-20",
+        "label": "ERC-20"
       },
       {
-        "id": "urn:ngm:class:multisignature-wallets",
-        "label": "Multisignature Wallets"
+        "id": "urn:ngm:class:multi-signature-wallet",
+        "label": "Multi-Signature Wallet"
       }
     ],
     "supports": [
@@ -880,8 +860,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -1115,10 +1095,6 @@
       "label": "FCA"
     },
     {
-      "slug": "financial-conduct-authority",
-      "label": "Financial Conduct Authority"
-    },
-    {
       "slug": "financial-regulation",
       "label": "Financial Regulation"
     },
@@ -1131,7 +1107,7 @@
       "label": "FTC Unfair and Deceptive Practices"
     },
     {
-      "slug": "ico",
+      "slug": "initial-coin-offering",
       "label": "ICO"
     },
     {
@@ -1227,10 +1203,6 @@
       "label": "Regulation"
     },
     {
-      "slug": "regulation",
-      "label": "RegulationDomain"
-    },
-    {
       "slug": "regulatory-authority",
       "label": "Regulatory Authority"
     },
@@ -1311,10 +1283,6 @@
       "label": "Competition in AI"
     },
     {
-      "slug": "consumer-protection",
-      "label": "Consumer Protection"
-    },
-    {
       "slug": "data-protection",
       "label": "Data Protection"
     },
@@ -1393,5 +1361,132 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "dmcc-act-2024",
+      "rel": "standard",
+      "resource": "https://www.legislation.gov.uk/ukpga/2024/13/data.html"
+    },
+    {
+      "id": "cma200-direct-enforcement",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/publications/direct-consumer-enforcement-guidance-cma200"
+    },
+    {
+      "id": "dmcc-royal-assent",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/news/digital-markets-competition-and-consumers-act-receives-royal-assent"
+    },
+    {
+      "id": "eu-pld-2024-2853",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/dir/2024/2853/oj/eng"
+    },
+    {
+      "id": "eu-pld-summary",
+      "rel": "reference",
+      "resource": "https://eur-lex.europa.eu/legal-content/EN/LSU/?uri=CELEX:32024L2853"
+    },
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.jstor.org/stable/1879431"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://www.ftc.gov/legal-library/browse/statutes/federal-trade-commission-act"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/dir/2011/83/oj"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://www.legislation.gov.uk/ukpga/2015/15/contents"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/publications/subscription-contracts"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.fca.org.uk/firms/consumer-duty"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/dir/2019/2161/oj"
+    },
+    {
+      "id": "10",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2017/2394/oj"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2022/2065/oj"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://commission.europa.eu/strategy-and-policy/policies/consumers/consumer-protection-policy/digital-fairness_en"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1907.07032"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1093/jla/laaa006"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://commission.europa.eu/live-work-travel-consumer-rights/consumer-rights-and-complaints/enforcement-consumer-protection/coordinated-actions_en"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.ftc.gov/legal-library/browse/rules/negative-option-rule"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.ftc.gov/system/files/ftc_gov/pdf/p064202negativeoptionruleanprm.pdf"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1257/aer.20190623"
+    },
+    {
+      "id": "19",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.canlii.org/en/bc/bccrt/doc/2024/2024bccrt149/2024bccrt149.html"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://www.ftc.gov/news-events/news/press-releases/2024/09/ftc-announces-crackdown-deceptive-ai-claims-schemes"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/news/cma-confirms-apple-and-google-have-strategic-market-status-in-mobile-platforms"
+    }
+  ]
 }

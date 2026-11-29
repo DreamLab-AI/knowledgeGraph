@@ -4,7 +4,7 @@
   "slug": "social-interaction",
   "public": true,
   "classIri": "urn:ngm:class:social-interaction",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
@@ -52,8 +52,8 @@
         "label": "Social Network Graph"
       },
       {
-        "id": "urn:ngm:class:collaborative-systems-modality-learning",
-        "label": "Collaborative Learning"
+        "id": "urn:ngm:class:collective-learning",
+        "label": "Collective Learning"
       },
       {
         "id": "urn:ngm:class:trust-building",
@@ -254,8 +254,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       }
     ],
     "contrastsWith": [

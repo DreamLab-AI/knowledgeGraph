@@ -35,20 +35,12 @@
       {
         "id": "urn:ngm:class:third-party-certification",
         "label": "Third-Party Certification"
-      },
-      {
-        "id": "urn:ngm:class:audit",
-        "label": "Audit and Verification"
       }
     ],
     "enables": [
       {
         "id": "urn:ngm:class:regulatory-enforcement",
         "label": "Regulatory Enforcement"
-      },
-      {
-        "id": "urn:ngm:class:green-finance",
-        "label": "Green Finance Standards"
       },
       {
         "id": "urn:ngm:class:green-finance",
@@ -63,10 +55,6 @@
       {
         "id": "urn:ngm:class:information-asymmetry",
         "label": "Information Asymmetry"
-      },
-      {
-        "id": "urn:ngm:class:advertising-and-marketing",
-        "label": "Marketing Communications"
       }
     ],
     "implements": [],
@@ -96,10 +84,6 @@
       {
         "id": "urn:ngm:class:natural-language-processing",
         "label": "Natural Language Processing"
-      },
-      {
-        "id": "urn:ngm:class:data-analytics",
-        "label": "ESG Data Analytics"
       }
     ],
     "uses": [],
@@ -108,10 +92,6 @@
       {
         "id": "urn:ngm:class:eu-green-claims-directive",
         "label": "EU Green Claims Directive"
-      },
-      {
-        "id": "urn:ngm:class:iso",
-        "label": "ISO 14021"
       },
       {
         "id": "urn:ngm:class:iso",
@@ -343,8 +323,8 @@
         "label": "Federated Learning"
       },
       {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       },
       {
         "id": "urn:ngm:class:ai-governance-and-ethics",
@@ -365,6 +345,12 @@
       {
         "id": "urn:ngm:class:data",
         "label": "Data"
+      }
+    ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -419,8 +405,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -476,6 +462,10 @@
     {
       "slug": "climate-policy",
       "label": "Climate Policy"
+    },
+    {
+      "slug": "disclosure",
+      "label": "Disclosure"
     },
     {
       "slug": "esg-reporting",

@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Collision Detection is the computational discipline of determining when two or more geometric primitives, rigid bodies, deformable meshes, articulated kinematic chains, or volumetric fields occupy overlapping regions of a shared spatial domain, decomposed canonically into a broad phase that rapid...",
+  "definition": "Collision Detection is the computational process of determining whether, when and where two or more geometric objects (rigid bodies, deformable meshes or articulated chains) overlap in a shared space. It is usually organised as a pipeline: a conservative broad phase that discards pairs that cannot touch, an optional mid phase that narrows candidates using bounding volume hierarchies, and an exact narrow phase (for example GJK paired with EPA or MPR, or the separating axis test) that yields contact points, normals and penetration depth for use by physics simulation, graphics, robotics and CAD.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:sc-platform-and-environment",
@@ -24,10 +24,6 @@
     {
       "id": "urn:ngm:class:physics-simulation",
       "label": "Physics Simulation"
-    },
-    {
-      "id": "urn:ngm:class:spatial-computing-paradigm",
-      "label": "Spatial Computing Paradigm"
     },
     {
       "id": "urn:ngm:class:computational-geometry",
@@ -138,6 +134,10 @@
       {
         "id": "urn:ngm:class:ragdoll-animation",
         "label": "Ragdoll Animation"
+      },
+      {
+        "id": "urn:ngm:class:raycast-system",
+        "label": "Raycast System"
       }
     ],
     "dependsOn": [
@@ -146,8 +146,8 @@
         "label": "Linear Algebra"
       },
       {
-        "id": "urn:ngm:class:convex-optimization",
-        "label": "Convex Optimization"
+        "id": "urn:ngm:class:convex-optimisation",
+        "label": "Convex Optimisation"
       },
       {
         "id": "urn:ngm:class:minkowski-sum",
@@ -196,10 +196,6 @@
         "label": "Spatial Hashing"
       },
       {
-        "id": "urn:ngm:class:signed-distance-function",
-        "label": "Signed Distance Field"
-      },
-      {
         "id": "urn:ngm:class:continuous-collision-detection",
         "label": "Continuous Collision Detection"
       },
@@ -230,7 +226,12 @@
         "label": "Path Planning"
       }
     ],
-    "bridgesTo": [],
+    "bridgesTo": [
+      {
+        "id": "urn:ngm:class:robot-safety",
+        "label": "Robot Safety"
+      }
+    ],
     "uses": [
       {
         "id": "urn:ngm:class:box2-d",
@@ -285,20 +286,12 @@
         "label": "Rapier Physics"
       },
       {
-        "id": "urn:ngm:class:nvidia-physx",
-        "label": "NVIDIA PhysX"
+        "id": "urn:ngm:class:bounding-volume",
+        "label": "Bounding Volume"
       },
       {
-        "id": "urn:ngm:class:box2d",
-        "label": "Box2D"
-      },
-      {
-        "id": "urn:ngm:class:nvidia-warp",
-        "label": "NVIDIA Warp"
-      },
-      {
-        "id": "urn:ngm:class:nvidia-flex",
-        "label": "NVIDIA Flex"
+        "id": "urn:ngm:class:game-engine",
+        "label": "Game Engine"
       }
     ],
     "supports": [
@@ -341,6 +334,22 @@
       {
         "id": "urn:ngm:class:crash-simulation",
         "label": "Crash Simulation"
+      },
+      {
+        "id": "urn:ngm:class:virtual-reality",
+        "label": "Virtual Reality"
+      },
+      {
+        "id": "urn:ngm:class:physics-engine",
+        "label": "Physics Engine"
+      },
+      {
+        "id": "urn:ngm:class:game-engine",
+        "label": "Game Engine"
+      },
+      {
+        "id": "urn:ngm:class:robot-simulation",
+        "label": "Robot Simulation"
       }
     ],
     "standardizedBy": [
@@ -416,8 +425,12 @@
         "label": "Training Data"
       },
       {
-        "id": "urn:ngm:class:deepsdf",
-        "label": "DeepSDF"
+        "id": "urn:ngm:class:contact-mechanics",
+        "label": "Contact Mechanics"
+      },
+      {
+        "id": "urn:ngm:class:collaborative-systems-modality-simulation",
+        "label": "Collaborative Simulation"
       }
     ]
   },
@@ -438,9 +451,9 @@
       "slug": "ai-technique"
     },
     {
-      "id": "urn:ngm:class:computational-model",
-      "label": "Computational Model",
-      "slug": "computational-model"
+      "id": "urn:ngm:class:computational-modelling",
+      "label": "Computational Modelling",
+      "slug": "computational-modelling"
     },
     {
       "id": "urn:ngm:class:human-computer-interaction",
@@ -458,14 +471,24 @@
       "slug": "artificial-intelligence"
     },
     {
-      "id": "urn:ngm:class:simulation",
-      "label": "Simulation",
-      "slug": "simulation"
+      "id": "urn:ngm:class:scientific-machine-learning",
+      "label": "Scientific Machine Learning",
+      "slug": "scientific-machine-learning"
     },
     {
-      "id": "urn:ngm:class:digital-twin",
-      "label": "Digital Twin",
-      "slug": "digital-twin"
+      "id": "urn:ngm:class:machine-learning",
+      "label": "Machine Learning",
+      "slug": "machine-learning"
+    },
+    {
+      "id": "urn:ngm:class:scientific-discovery",
+      "label": "Scientific Discovery",
+      "slug": "scientific-discovery"
+    },
+    {
+      "id": "urn:ngm:class:artificial-intelligence-core",
+      "label": "Artificial Intelligence Core",
+      "slug": "artificial-intelligence-core"
     }
   ],
   "inheritedRelations": {
@@ -589,12 +612,20 @@
         "label": "Mathematical Logic"
       },
       {
-        "id": "urn:ngm:class:data-validation",
-        "label": "Data Validation"
+        "id": "urn:ngm:class:gpu-acceleration",
+        "label": "GPU Acceleration"
       },
       {
-        "id": "urn:ngm:class:mathematical-modelling",
-        "label": "Mathematical Modelling"
+        "id": "urn:ngm:class:graph-neural-network",
+        "label": "Graph Neural Network"
+      },
+      {
+        "id": "urn:ngm:class:operator-learning",
+        "label": "Operator Learning"
+      },
+      {
+        "id": "urn:ngm:class:physics-informed-neural-network",
+        "label": "Physics-Informed Neural Network"
       }
     ],
     "implements": [
@@ -605,6 +636,30 @@
       {
         "id": "urn:ngm:class:algorithm",
         "label": "Algorithm"
+      },
+      {
+        "id": "urn:ngm:class:bayesian-inference",
+        "label": "Bayesian Inference"
+      },
+      {
+        "id": "urn:ngm:class:mathematical-optimisation",
+        "label": "Mathematical Optimisation"
+      },
+      {
+        "id": "urn:ngm:class:physics-informed-neural-network",
+        "label": "Physics-Informed Neural Network"
+      },
+      {
+        "id": "urn:ngm:class:probabilistic-modelling",
+        "label": "Probabilistic Modelling"
+      },
+      {
+        "id": "urn:ngm:class:surrogate-model",
+        "label": "Surrogate Model"
+      },
+      {
+        "id": "urn:ngm:class:uncertainty-quantification",
+        "label": "Uncertainty Quantification"
       }
     ],
     "contrastsWith": [
@@ -621,16 +676,24 @@
         "label": "Pervasive Computing"
       },
       {
+        "id": "urn:ngm:class:agent-based-modelling",
+        "label": "Agent-Based Modelling"
+      },
+      {
+        "id": "urn:ngm:class:simulation",
+        "label": "Simulation"
+      },
+      {
         "id": "urn:ngm:class:autonomous-agent",
         "label": "Autonomous Agent"
       },
       {
-        "id": "urn:ngm:class:emulation",
-        "label": "Emulation"
+        "id": "urn:ngm:class:expert-systems",
+        "label": "Expert System"
       },
       {
-        "id": "urn:ngm:class:physical-prototype",
-        "label": "Physical Prototype"
+        "id": "urn:ngm:class:rule-based-systems",
+        "label": "Rule-Based System"
       }
     ],
     "bridgesTo": [
@@ -647,10 +710,6 @@
         "label": "Artificial Intelligence"
       },
       {
-        "id": "urn:ngm:class:computational-geometry",
-        "label": "Computational Geometry"
-      },
-      {
         "id": "urn:ngm:class:machine-learning",
         "label": "Machine Learning"
       },
@@ -665,6 +724,10 @@
       {
         "id": "urn:ngm:class:3-d-reconstruction",
         "label": "3D Reconstruction"
+      },
+      {
+        "id": "urn:ngm:class:earth-observation-and-geospatial-sensing",
+        "label": "Earth Observation and Geospatial Sensing"
       }
     ],
     "uses": [
@@ -751,6 +814,22 @@
       {
         "id": "urn:ngm:class:web-xr",
         "label": "WebXR"
+      },
+      {
+        "id": "urn:ngm:class:siam",
+        "label": "SIAM"
+      },
+      {
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
+      },
+      {
+        "id": "urn:ngm:class:nist-ai-risk-management-framework",
+        "label": "NIST AI Risk Management Framework"
+      },
+      {
+        "id": "urn:ngm:class:alan-turing-institute",
+        "label": "Alan Turing Institute"
       }
     ],
     "partOf": [
@@ -771,8 +850,8 @@
         "label": "Algorithmic Framework"
       },
       {
-        "id": "urn:ngm:class:computational-model",
-        "label": "Computational Model"
+        "id": "urn:ngm:class:computational-modelling",
+        "label": "Computational Modelling"
       },
       {
         "id": "urn:ngm:class:software-system",
@@ -781,6 +860,10 @@
       {
         "id": "urn:ngm:class:simulation",
         "label": "Simulation"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning",
+        "label": "Machine Learning"
       }
     ],
     "relatedTo": [
@@ -805,7 +888,7 @@
         "label": "Animation"
       },
       {
-        "id": "urn:ngm:class:real-time-systems",
+        "id": "urn:ngm:class:real-time",
         "label": "Real-Time Systems"
       },
       {
@@ -844,14 +927,6 @@
       "label": "Apple Vision Pro"
     },
     {
-      "slug": "apple-vision-pro",
-      "label": "Apple Vision Pro"
-    },
-    {
-      "slug": "autonomous-vehicles",
-      "label": "Autonomous Vehicles"
-    },
-    {
       "slug": "autonomous-vehicles",
       "label": "Autonomous Vehicles"
     },
@@ -876,14 +951,6 @@
       "label": "BSP Tree"
     },
     {
-      "slug": "bsp-tree",
-      "label": "BSP Tree"
-    },
-    {
-      "slug": "bullet-physics",
-      "label": "Bullet Physics"
-    },
-    {
       "slug": "bullet-physics",
       "label": "Bullet Physics"
     },
@@ -906,10 +973,6 @@
     {
       "slug": "cohen-lin-manocha-ponamgi-1995-i-collide",
       "label": "Cohen Lin Manocha Ponamgi 1995 I-COLLIDE"
-    },
-    {
-      "slug": "computational-geometry",
-      "label": "Computational Geometry"
     },
     {
       "slug": "computational-geometry",
@@ -972,24 +1035,12 @@
       "label": "Drake"
     },
     {
-      "slug": "drake",
-      "label": "Drake"
-    },
-    {
-      "slug": "epa-algorithm",
-      "label": "EPA Algorithm"
-    },
-    {
       "slug": "epa-algorithm",
       "label": "EPA Algorithm"
     },
     {
       "slug": "ericson-2004-real-time-collision-detection",
       "label": "Ericson 2004 Real-Time Collision Detection"
-    },
-    {
-      "slug": "fcl",
-      "label": "FCL"
     },
     {
       "slug": "fcl",
@@ -1022,10 +1073,6 @@
     {
       "slug": "gilbert-johnson-keerthi-1988-gjk",
       "label": "Gilbert Johnson Keerthi 1988 GJK"
-    },
-    {
-      "slug": "gjk-algorithm",
-      "label": "GJK Algorithm"
     },
     {
       "slug": "gjk-algorithm",
@@ -1164,10 +1211,6 @@
       "label": "Open Dynamics Engine"
     },
     {
-      "slug": "open-dynamics-engine",
-      "label": "Open Dynamics Engine"
-    },
-    {
       "slug": "open-rave",
       "label": "OpenRAVE"
     },
@@ -1208,10 +1251,6 @@
       "label": "Rapier Physics"
     },
     {
-      "slug": "rapier-physics",
-      "label": "Rapier Physics"
-    },
-    {
       "slug": "ray-casting",
       "label": "Ray Casting"
     },
@@ -1236,16 +1275,8 @@
       "label": "Separating Axis Theorem"
     },
     {
-      "slug": "separating-axis-theorem",
-      "label": "Separating Axis Theorem"
-    },
-    {
       "slug": "siemens-nx",
       "label": "Siemens NX"
-    },
-    {
-      "slug": "signed-distance-field",
-      "label": "Signed Distance Field"
     },
     {
       "slug": "signed-distance-field",
@@ -1300,10 +1331,6 @@
       "label": "Tesla Optimus"
     },
     {
-      "slug": "tesla-optimus",
-      "label": "Tesla Optimus"
-    },
-    {
       "slug": "time-of-impact",
       "label": "Time of Impact"
     },
@@ -1336,16 +1363,8 @@
       "label": "Video Games"
     },
     {
-      "slug": "video-games",
-      "label": "Video Games"
-    },
-    {
       "slug": "visibility-determination",
       "label": "Visibility Determination"
-    },
-    {
-      "slug": "vr-ar",
-      "label": "VR/AR"
     },
     {
       "slug": "vr-ar",
@@ -1376,10 +1395,6 @@
       "label": "Bounding Volume Hierarchy"
     },
     {
-      "slug": "bounding-volume-hierarchy",
-      "label": "Bounding Volume Hierarchy"
-    },
-    {
       "slug": "collision-avoidance",
       "label": "Collision Avoidance"
     },
@@ -1392,16 +1407,8 @@
       "label": "Digital Twin"
     },
     {
-      "slug": "digital-twin",
-      "label": "Digital Twin"
-    },
-    {
       "slug": "fluid-simulation",
       "label": "Fluid Simulation"
-    },
-    {
-      "slug": "haptic-feedback",
-      "label": "Haptic Feedback"
     },
     {
       "slug": "haptic-feedback",
@@ -1448,14 +1455,6 @@
       "label": "Robotics"
     },
     {
-      "slug": "robotics",
-      "label": "Robotics"
-    },
-    {
-      "slug": "robotics",
-      "label": "RoboticsDomain"
-    },
-    {
       "slug": "soft-body-dynamics",
       "label": "Soft Body Dynamics"
     },
@@ -1486,8 +1485,16 @@
       "label": "Open World"
     },
     {
+      "slug": "physics-engine",
+      "label": "Physics Engine"
+    },
+    {
       "slug": "physics-material",
       "label": "Physics Material"
+    },
+    {
+      "slug": "physics-based-animation",
+      "label": "Physics-Based Animation"
     },
     {
       "slug": "proprioceptive-sensor",
@@ -1514,5 +1521,162 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "fares-state-of-the-art",
+      "rel": "reference",
+      "resource": "https://www.graphicon.ru/html/2005/proceedings/papers/Fares.pdf"
+    },
+    {
+      "id": "igi-gjk-chapter",
+      "rel": "reference",
+      "resource": "https://www.igi-global.com/chapter/collision-detection-using-gjk-algorithm/66325"
+    },
+    {
+      "id": "newton-collisions",
+      "rel": "reference",
+      "resource": "https://newton-physics.github.io/newton/latest/concepts/collisions.html"
+    },
+    {
+      "id": "genesis-rigid-collision",
+      "rel": "reference",
+      "resource": "https://genesis-world.readthedocs.io/en/latest/user_guide/advanced_topics/collision_contacts_forces.html"
+    },
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/199404.199437"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/237170.237244"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/2945.675649"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://research.nvidia.com/sites/default/files/pubs/2012-06_Maximizing-Parallelism-in/karras2012hpg_paper.pdf"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1111/j.1467-8659.2005.00829.x"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://ieeexplore.ieee.org/document/2083/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1080/10867651.1999.10487502"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://mujoco.readthedocs.io/en/latest/computation/index.html"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://mujoco.readthedocs.io/en/latest/changelog.html"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1080/10867651.1997.10487472"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/CVPR.2019.00025"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://box2d.org/posts/2024/08/releasing-box2d-3.0/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/3386569.3392425"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/566654.566623"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/2994258.2994272"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://github.com/jrouwe/JoltPhysics/blob/master/README.md"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://rapier.rs/docs/"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://godotengine.org/releases/4.4/"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://godotengine.org/releases/4.6/"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://developer.nvidia.com/blog/open-source-simulation-expands-with-nvidia-physx-5-release/"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://github.com/bulletphysics/bullet3"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://drake.mit.edu/doxygen_cxx/group__hydroelastic__user__guide.html"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://github.com/flexible-collision-library/fcl"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://developer.nvidia.com/blog/announcing-newton-an-open-source-physics-engine-for-robotics-simulation/"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://developer.nvidia.com/blog/newton-adds-contact-rich-manipulation-and-locomotion-capabilities-for-industrial-robotics/"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://github.com/Genesis-Embodied-AI/genesis-world"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://github.com/erincatto/box2d/releases"
+    }
+  ]
 }

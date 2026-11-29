@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Query Interface
 resource: urn:ngm:class:query-interface
-domain: ai
+domain: artificial-intelligence
 description: A query interface is a defined boundary — programmatic, visual, or linguistic — through which users or systems express requests for data retrieval, graph traversal, or knowledge discovery against a data store or knowledge base, receiving structured results in return. Query interfaces range from formal declarative languages such as SQL and SPARQL to REST endpoints, vector similarity APIs, and natur
 maturity: established
 quality: 0.8

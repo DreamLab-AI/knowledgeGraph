@@ -39,7 +39,7 @@ dependsOn:
   - urn:ngm:class:collision-detection
   - urn:ngm:class:pathfinding
   - urn:ngm:class:level-design
-  - urn:ngm:class:content-creation-tools
+  - urn:ngm:class:content-creation-tool
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Ergodic theory is the branch of mathematics that studies the long-term statistical behaviour of dynamical systems that preserve a measure. Its central result, the ergodic theorem, gives conditions under which the time average of a quantity along a single trajectory equals its average over the whole state space. The theory provides the foundations for understanding when sampling a process over time yields the same information as sampling its underlying distribution, which is essential for Monte Carlo methods and statistical learning.",
+  "definition": "Ergodic theory is the branch of mathematics that studies the long-run statistical behaviour of dynamical systems equipped with an invariant measure. Its central results, the ergodic theorems, state when the average of an observable along a single trajectory converges to its average over the whole state space. It originated in Boltzmann's ergodic hypothesis in statistical mechanics and now underpins Markov chain sampling, time-series statistics, information theory and parts of number theory.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:dynamical-systems",
@@ -86,10 +86,6 @@
       {
         "id": "urn:ngm:class:sampling",
         "label": "Sampling"
-      },
-      {
-        "id": "urn:ngm:class:monte-carlo-methods",
-        "label": "Monte Carlo Method"
       },
       {
         "id": "urn:ngm:class:bayesian-inference",
@@ -229,8 +225,8 @@
         "label": "Hamiltonian Monte Carlo"
       },
       {
-        "id": "urn:ngm:class:diffusion-models",
-        "label": "Diffusion Models"
+        "id": "urn:ngm:class:diffusion-model",
+        "label": "Diffusion Model"
       },
       {
         "id": "urn:ngm:class:thermodynamics",
@@ -245,14 +241,14 @@
       "slug": "ai-research-area"
     },
     {
-      "id": "urn:ngm:class:applied-mathematics-domain",
-      "label": "Applied Mathematics Domain",
-      "slug": "applied-mathematics-domain"
+      "id": "urn:ngm:class:mathematical-model",
+      "label": "Mathematical Model",
+      "slug": "mathematical-model"
     },
     {
-      "id": "urn:ngm:class:mathematical-modelling",
-      "label": "Mathematical Modelling",
-      "slug": "mathematical-modelling"
+      "id": "urn:ngm:class:mathematical-science",
+      "label": "Mathematical Science",
+      "slug": "mathematical-science"
     },
     {
       "id": "urn:ngm:class:measure-theory",
@@ -263,6 +259,26 @@
       "id": "urn:ngm:class:artificial-intelligence",
       "label": "Artificial Intelligence",
       "slug": "artificial-intelligence"
+    },
+    {
+      "id": "urn:ngm:class:machine-learning",
+      "label": "Machine Learning",
+      "slug": "machine-learning"
+    },
+    {
+      "id": "urn:ngm:class:model",
+      "label": "Model",
+      "slug": "model"
+    },
+    {
+      "id": "urn:ngm:class:ai-technique",
+      "label": "AI Technique",
+      "slug": "ai-technique"
+    },
+    {
+      "id": "urn:ngm:class:artificial-intelligence-core",
+      "label": "Artificial Intelligence Core",
+      "slug": "artificial-intelligence-core"
     }
   ],
   "inheritedRelations": {
@@ -270,6 +286,14 @@
       {
         "id": "urn:ngm:class:attractor",
         "label": "Attractor"
+      },
+      {
+        "id": "urn:ngm:class:basin-of-attraction",
+        "label": "Basin of Attraction"
+      },
+      {
+        "id": "urn:ngm:class:bifurcation",
+        "label": "Bifurcation"
       },
       {
         "id": "urn:ngm:class:bifurcation-theory",
@@ -280,30 +304,26 @@
         "label": "Differential Equations"
       },
       {
+        "id": "urn:ngm:class:fixed-point",
+        "label": "Fixed Point"
+      },
+      {
+        "id": "urn:ngm:class:invariant-manifold",
+        "label": "Invariant Manifold"
+      },
+      {
         "id": "urn:ngm:class:koopman-operator",
         "label": "Koopman Operator"
-      },
-      {
-        "id": "urn:ngm:class:lyapunov-stability-theory",
-        "label": "Lyapunov Stability Theory"
-      },
-      {
-        "id": "urn:ngm:class:phase-space",
-        "label": "Phase Space"
-      },
-      {
-        "id": "urn:ngm:class:state-space-representation",
-        "label": "State-Space Representation"
-      },
-      {
-        "id": "urn:ngm:class:bayesian-inference",
-        "label": "Bayesian Inference"
       }
     ],
     "requires": [
       {
         "id": "urn:ngm:class:calculus",
         "label": "Calculus"
+      },
+      {
+        "id": "urn:ngm:class:differential-equations",
+        "label": "Differential Equations"
       },
       {
         "id": "urn:ngm:class:linear-algebra",
@@ -314,12 +334,12 @@
         "label": "Numerical Methods"
       },
       {
-        "id": "urn:ngm:class:set-theory",
-        "label": "Set Theory"
-      },
-      {
         "id": "urn:ngm:class:topology",
         "label": "Topology"
+      },
+      {
+        "id": "urn:ngm:class:set-theory",
+        "label": "Set Theory"
       },
       {
         "id": "urn:ngm:class:computational-infrastructure",
@@ -328,10 +348,6 @@
       {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
-      },
-      {
-        "id": "urn:ngm:class:training-data",
-        "label": "Training Data"
       }
     ],
     "enables": [
@@ -340,35 +356,39 @@
         "label": "Chaos Theory"
       },
       {
+        "id": "urn:ngm:class:complex-systems",
+        "label": "Complex Systems"
+      },
+      {
         "id": "urn:ngm:class:control-theory",
         "label": "Control Theory"
       },
       {
-        "id": "urn:ngm:class:neural-ode",
-        "label": "Neural ODE"
+        "id": "urn:ngm:class:dynamic-programming",
+        "label": "Dynamic Programming"
       },
       {
-        "id": "urn:ngm:class:population-dynamics",
-        "label": "Population Dynamics"
+        "id": "urn:ngm:class:koopman-operator",
+        "label": "Koopman Operator"
       },
       {
-        "id": "urn:ngm:class:reinforcement-learning",
-        "label": "Reinforcement Learning"
+        "id": "urn:ngm:class:neural-ordinary-differential-equation",
+        "label": "Neural Ordinary Differential Equation"
       },
       {
-        "id": "urn:ngm:class:state-estimation",
-        "label": "State Estimation"
+        "id": "urn:ngm:class:optimal-control",
+        "label": "Optimal Control"
       },
       {
-        "id": "urn:ngm:class:system-identification",
-        "label": "System Identification"
-      },
-      {
-        "id": "urn:ngm:class:information-theory",
-        "label": "Information Theory"
+        "id": "urn:ngm:class:physics-simulation",
+        "label": "Physics Simulation"
       }
     ],
     "dependsOn": [
+      {
+        "id": "urn:ngm:class:calculus",
+        "label": "Calculus"
+      },
       {
         "id": "urn:ngm:class:differential-equations",
         "label": "Differential Equations"
@@ -382,18 +402,30 @@
         "label": "Numerical Integration"
       },
       {
+        "id": "urn:ngm:class:topology",
+        "label": "Topology"
+      },
+      {
         "id": "urn:ngm:class:lebesgue-integration",
         "label": "Lebesgue Integration"
       },
       {
         "id": "urn:ngm:class:set-theory",
         "label": "Axiomatic Set Theory"
+      },
+      {
+        "id": "urn:ngm:class:data-pipeline",
+        "label": "Data Pipeline"
       }
     ],
     "implements": [
       {
         "id": "urn:ngm:class:bifurcation-analysis",
         "label": "Bifurcation Analysis"
+      },
+      {
+        "id": "urn:ngm:class:bifurcation-theory",
+        "label": "Bifurcation Theory"
       },
       {
         "id": "urn:ngm:class:floquet-theory",
@@ -410,16 +442,40 @@
       {
         "id": "urn:ngm:class:poincar-map",
         "label": "Poincar\u00e9 Map"
+      },
+      {
+        "id": "urn:ngm:class:poincare-analysis",
+        "label": "Poincare Analysis"
+      },
+      {
+        "id": "urn:ngm:class:active-learning",
+        "label": "Active Learning"
       }
     ],
     "contrastsWith": [
+      {
+        "id": "urn:ngm:class:algebraic-topology",
+        "label": "Algebraic Topology"
+      },
       {
         "id": "urn:ngm:class:discrete-event-simulation",
         "label": "Discrete Event Simulation"
       },
       {
+        "id": "urn:ngm:class:equilibrium-analysis",
+        "label": "Equilibrium Analysis"
+      },
+      {
+        "id": "urn:ngm:class:static-optimisation",
+        "label": "Static Optimisation"
+      },
+      {
         "id": "urn:ngm:class:statistical-learning-theory",
         "label": "Statistical Learning"
+      },
+      {
+        "id": "urn:ngm:class:stochastic-process",
+        "label": "Stochastic Process"
       },
       {
         "id": "urn:ngm:class:symbolic-ai",
@@ -428,20 +484,28 @@
       {
         "id": "urn:ngm:class:deterministic-computation",
         "label": "Deterministic Computation"
-      },
-      {
-        "id": "urn:ngm:class:fuzzy-logic",
-        "label": "Fuzzy Logic"
       }
     ],
     "bridgesTo": [
+      {
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
+      },
+      {
+        "id": "urn:ngm:class:robotics",
+        "label": "Robotics"
+      },
+      {
+        "id": "urn:ngm:class:spatial-computing",
+        "label": "Spatial Computing"
+      },
       {
         "id": "urn:ngm:class:conformal-prediction",
         "label": "Conformal Prediction"
       },
       {
-        "id": "urn:ngm:class:diffusion-models",
-        "label": "Diffusion Models"
+        "id": "urn:ngm:class:diffusion-model",
+        "label": "Diffusion Model"
       },
       {
         "id": "urn:ngm:class:financial-mathematics",
@@ -454,28 +518,32 @@
       {
         "id": "urn:ngm:class:quantitative-finance",
         "label": "Quantitative Finance"
-      },
-      {
-        "id": "urn:ngm:class:quantum-mechanics",
-        "label": "Quantum Mechanics"
-      },
-      {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
-      },
-      {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
       }
     ],
     "uses": [
+      {
+        "id": "urn:ngm:class:feedback-loop",
+        "label": "Feedback Loop"
+      },
+      {
+        "id": "urn:ngm:class:jacobian-matrix",
+        "label": "Jacobian Matrix"
+      },
       {
         "id": "urn:ngm:class:koopman-operator",
         "label": "Koopman Operator"
       },
       {
+        "id": "urn:ngm:class:lyapunov-exponent",
+        "label": "Lyapunov Exponent"
+      },
+      {
         "id": "urn:ngm:class:lyapunov-function",
         "label": "Lyapunov Function"
+      },
+      {
+        "id": "urn:ngm:class:numerical-methods",
+        "label": "Numerical Methods"
       },
       {
         "id": "urn:ngm:class:poincar-map",
@@ -484,14 +552,6 @@
       {
         "id": "urn:ngm:class:state-space-model",
         "label": "State-Space Model"
-      },
-      {
-        "id": "urn:ngm:class:transfer-function",
-        "label": "Transfer Function"
-      },
-      {
-        "id": "urn:ngm:class:convergence",
-        "label": "Convergence Theorems"
       }
     ],
     "supports": [
@@ -520,15 +580,27 @@
         "label": "Epidemiological Modelling"
       },
       {
-        "id": "urn:ngm:class:physics-simulation-engine",
-        "label": "Physics Simulation Engine"
+        "id": "urn:ngm:class:fluid-dynamics",
+        "label": "Fluid Dynamics"
       },
       {
-        "id": "urn:ngm:class:power-systems",
-        "label": "Power Systems"
+        "id": "urn:ngm:class:neuroscience",
+        "label": "Neuroscience"
       }
     ],
     "standardizedBy": [
+      {
+        "id": "urn:ngm:class:aleksandr-lyapunov",
+        "label": "Aleksandr Lyapunov"
+      },
+      {
+        "id": "urn:ngm:class:george-birkhoff",
+        "label": "George Birkhoff"
+      },
+      {
+        "id": "urn:ngm:class:henri-poincare",
+        "label": "Henri Poincare"
+      },
       {
         "id": "urn:ngm:class:ieee-control-systems-society",
         "label": "IEEE Control Systems Society"
@@ -538,17 +610,45 @@
         "label": "IFAC"
       },
       {
-        "id": "urn:ngm:class:society-for-industrial-and-applied-mathematics",
+        "id": "urn:ngm:class:siam",
         "label": "Society for Industrial and Applied Mathematics"
+      },
+      {
+        "id": "urn:ngm:class:stephen-smale",
+        "label": "Stephen Smale"
+      },
+      {
+        "id": "urn:ngm:class:vladimir-arnold",
+        "label": "Vladimir Arnold"
       }
     ],
     "partOf": [
       {
         "id": "urn:ngm:class:measure-theory",
         "label": "Measure Theory"
+      },
+      {
+        "id": "urn:ngm:class:artificial-intelligence",
+        "label": "Artificial Intelligence"
       }
     ],
     "relatedTo": [
+      {
+        "id": "urn:ngm:class:applied-mathematics",
+        "label": "Applied Mathematics"
+      },
+      {
+        "id": "urn:ngm:class:attractor",
+        "label": "Attractor"
+      },
+      {
+        "id": "urn:ngm:class:bifurcation",
+        "label": "Bifurcation"
+      },
+      {
+        "id": "urn:ngm:class:complex-systems",
+        "label": "Complex Systems"
+      },
       {
         "id": "urn:ngm:class:computational-biology",
         "label": "Computational Biology"
@@ -562,29 +662,21 @@
         "label": "Control Theory"
       },
       {
-        "id": "urn:ngm:class:fluid-dynamics",
-        "label": "Fluid Dynamics"
-      },
-      {
-        "id": "urn:ngm:class:game-theory",
-        "label": "Game Theory"
-      },
-      {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
-      },
-      {
-        "id": "urn:ngm:class:numerical-methods",
-        "label": "Numerical Analysis"
-      },
-      {
-        "id": "urn:ngm:class:optimisation",
-        "label": "Optimisation"
+        "id": "urn:ngm:class:differential-equations",
+        "label": "Differential Equations"
       }
     ]
   },
   "wikilinks": [],
   "backlinks": [
+    {
+      "slug": "fluid-dynamics",
+      "label": "Fluid Dynamics"
+    },
+    {
+      "slug": "mathematics",
+      "label": "Mathematics"
+    },
     {
       "slug": "sampling",
       "label": "Sampling"
@@ -594,5 +686,132 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.pnas.org/doi/10.1073/pnas.18.1.70"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.pnas.org/doi/10.1073/pnas.17.12.656"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1111/j.2517-6161.1968.tb00743.x"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/0001-8708(70)90029-0"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1007/BF02813304"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://doi.org/10.4007/annals.2008.167.481"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.mathunion.org/imu-awards/fields-medal/fields-medals-2010"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://abelprize.no/winners"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1017/CBO9780511626630"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/math/0404033"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1902.01224"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2402.10506"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1063/1.1699114"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/TPAMI.1984.4767596"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/0370-2693(87)91197-X"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1111.4246"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1701.02434"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1903.08008"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://icml.cc/2011/papers/398_icmlpaper.pdf"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1702.03849"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1503.03585"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2006.11239"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2011.13456"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1038/s41567-019-0732-0"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2411.00663"
+    }
+  ]
 }

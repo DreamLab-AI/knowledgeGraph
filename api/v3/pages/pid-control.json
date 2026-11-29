@@ -240,8 +240,8 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:actuators",
-        "label": "Actuators"
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
       },
       {
         "id": "urn:ngm:class:control-system",
@@ -250,10 +250,6 @@
       {
         "id": "urn:ngm:class:kinematics",
         "label": "Kinematics"
-      },
-      {
-        "id": "urn:ngm:class:sensors",
-        "label": "Sensors"
       },
       {
         "id": "urn:ngm:class:agile-software-development",
@@ -270,6 +266,10 @@
       {
         "id": "urn:ngm:class:discrete-mathematics",
         "label": "Discrete Mathematics"
+      },
+      {
+        "id": "urn:ngm:class:logic",
+        "label": "Logic"
       }
     ],
     "enables": [
@@ -344,11 +344,11 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
-        "id": "urn:ngm:class:agents",
+        "id": "urn:ngm:class:agent",
         "label": "Intelligent Agents"
       },
       {
@@ -450,8 +450,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -476,7 +476,7 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
@@ -514,6 +514,10 @@
     {
       "slug": "hydraulic-actuator",
       "label": "Hydraulic Actuator"
+    },
+    {
+      "slug": "manual-control",
+      "label": "Manual Control"
     },
     {
       "slug": "motion-control",

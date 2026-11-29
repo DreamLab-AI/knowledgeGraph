@@ -54,8 +54,8 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:graphics-processing-unit",
-        "label": "Graphics Processing Unit"
+        "id": "urn:ngm:class:gpu",
+        "label": "GPU"
       },
       {
         "id": "urn:ngm:class:shader-language",
@@ -100,10 +100,6 @@
       {
         "id": "urn:ngm:class:neural-rendering",
         "label": "Neural Rendering"
-      },
-      {
-        "id": "urn:ngm:class:inference",
-        "label": "Machine Learning Inference"
       }
     ],
     "uses": [
@@ -290,8 +286,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",
@@ -444,10 +440,6 @@
     {
       "slug": "graphics-pipeline",
       "label": "Graphics Pipeline"
-    },
-    {
-      "slug": "graphics-processing-unit",
-      "label": "Graphics Processing Unit"
     },
     {
       "slug": "material",

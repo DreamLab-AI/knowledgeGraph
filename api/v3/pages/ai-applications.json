@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Domain-specific deployments of artificial intelligence technologies delivering measurable value across industries including healthcare diagnostics, autonomous vehicles, industrial automation, financial services, and personal assistants. AI Applications translate research-level techniques\u2014machine learning models, natural language processing, computer vision\u2014into production systems operating within real-world constraints of safety, reliability, and regulatory compliance.",
+  "definition": "An AI application is a complete system that embeds a trained artificial-intelligence model, such as a classifier, forecaster, speech recogniser or language model, in data pipelines, interfaces, monitoring and human oversight so that it performs a defined task for real users. It differs from a research model in carrying operational responsibility: an owner, a service level, an audit trail and legal accountability for its outputs. Examples range from medical image triage and fraud screening to driverless taxis and coding assistants.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-application",
@@ -56,8 +56,8 @@
         "label": "Autonomous Navigation"
       },
       {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       },
       {
         "id": "urn:ngm:class:sentiment-analysis",
@@ -102,8 +102,8 @@
         "label": "NIST AI Risk Management Framework"
       },
       {
-        "id": "urn:ngm:class:iso-iec-42001-2023",
-        "label": "ISO/IEC 42001:2023"
+        "id": "urn:ngm:class:iso-iec-42001",
+        "label": "ISO IEC 42001"
       }
     ],
     "enables": [
@@ -230,20 +230,20 @@
         "label": "Generative AI"
       },
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
       },
       {
-        "id": "urn:ngm:class:diffusion-models",
-        "label": "Diffusion Models"
+        "id": "urn:ngm:class:diffusion-model",
+        "label": "Diffusion Model"
       },
       {
-        "id": "urn:ngm:class:generative-adversarial-networks",
-        "label": "Generative Adversarial Networks"
+        "id": "urn:ngm:class:generative-adversarial-network",
+        "label": "Generative Adversarial Network"
       },
       {
         "id": "urn:ngm:class:transfer-learning",
@@ -278,8 +278,8 @@
         "label": "NIST AI Risk Management Framework"
       },
       {
-        "id": "urn:ngm:class:iso-iec-42001-2023",
-        "label": "ISO/IEC 42001:2023"
+        "id": "urn:ngm:class:iso-iec-42001",
+        "label": "ISO IEC 42001"
       },
       {
         "id": "urn:ngm:class:gdpr",
@@ -328,10 +328,6 @@
       {
         "id": "urn:ngm:class:transfer-learning",
         "label": "Transfer Learning"
-      },
-      {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
       },
       {
         "id": "urn:ngm:class:generative-ai",
@@ -409,12 +405,16 @@
         "label": "AI Infrastructure"
       },
       {
+        "id": "urn:ngm:class:neural-network-architecture",
+        "label": "Neural Network Architecture"
+      },
+      {
         "id": "urn:ngm:class:optimisation-algorithm",
         "label": "Optimisation Algorithm"
       },
       {
-        "id": "urn:ngm:class:dataset-curation",
-        "label": "Dataset Curation"
+        "id": "urn:ngm:class:data-curation",
+        "label": "Data Curation"
       },
       {
         "id": "urn:ngm:class:gradient-descent",
@@ -423,10 +423,6 @@
       {
         "id": "urn:ngm:class:information-theory",
         "label": "Information Theory"
-      },
-      {
-        "id": "urn:ngm:class:loss-function",
-        "label": "Loss Function"
       }
     ],
     "enables": [
@@ -435,8 +431,16 @@
         "label": "Personalisation"
       },
       {
+        "id": "urn:ngm:class:adaptive-npcs",
+        "label": "Adaptive NPCs"
+      },
+      {
         "id": "urn:ngm:class:computer-vision",
         "label": "Computer Vision"
+      },
+      {
+        "id": "urn:ngm:class:content-generation",
+        "label": "Content Generation"
       },
       {
         "id": "urn:ngm:class:deep-learning",
@@ -451,16 +455,8 @@
         "label": "Natural Language Processing"
       },
       {
-        "id": "urn:ngm:class:recommendation-system",
-        "label": "Recommendation System"
-      },
-      {
-        "id": "urn:ngm:class:agentic-ai",
-        "label": "Agentic AI"
-      },
-      {
-        "id": "urn:ngm:class:agentic-workflow",
-        "label": "Agentic Workflow"
+        "id": "urn:ngm:class:personalized-experiences",
+        "label": "Personalized Experiences"
       }
     ],
     "dependsOn": [
@@ -563,16 +559,16 @@
         "label": "Association Rule Learning"
       },
       {
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
+      },
+      {
         "id": "urn:ngm:class:data-governance",
         "label": "Data Governance"
       },
       {
         "id": "urn:ngm:class:geospatial-feature-extraction",
         "label": "Geospatial Feature Extraction"
-      },
-      {
-        "id": "urn:ngm:class:responsible-ai",
-        "label": "Responsible AI"
       }
     ],
     "uses": [
@@ -645,8 +641,8 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:alan-turing-institute",
@@ -661,6 +657,10 @@
       {
         "id": "urn:ngm:class:ai-safety",
         "label": "AI Safety"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning",
+        "label": "Machine Learning"
       },
       {
         "id": "urn:ngm:class:federated-learning",
@@ -681,10 +681,6 @@
       {
         "id": "urn:ngm:class:responsible-ai",
         "label": "Responsible AI"
-      },
-      {
-        "id": "urn:ngm:class:ai-application",
-        "label": "AI Application"
       }
     ]
   },
@@ -750,7 +746,7 @@
       "label": "Large Language Models"
     },
     {
-      "slug": "transformer",
+      "slug": "transformer-architecture",
       "label": "Transformer"
     },
     {
@@ -814,8 +810,8 @@
       "label": "NIST AI RMF"
     },
     {
-      "slug": "iso-iec-42001-2023",
-      "label": "ISO/IEC 42001:2023"
+      "slug": "iso-iec-42001",
+      "label": "ISO IEC 42001"
     },
     {
       "slug": "gdpr",
@@ -834,8 +830,8 @@
       "label": "Robotics Perception"
     },
     {
-      "slug": "speech-recognition",
-      "label": "Speech Recognition"
+      "slug": "automatic-speech-recognition",
+      "label": "Automatic Speech Recognition"
     },
     {
       "slug": "sentiment-analysis",
@@ -864,10 +860,6 @@
     {
       "slug": "generative-adversarial-networks",
       "label": "Generative Adversarial Networks"
-    },
-    {
-      "slug": "diffusion-models",
-      "label": "Diffusion Models"
     },
     {
       "slug": "quality-control",
@@ -916,5 +908,147 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2001.08361"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1706.03762"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2010.11929"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2106.09685"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2005.11401"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1038/nature21056"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1001/jama.2016.17216"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1038/s41586-021-03819-2"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.nobelprize.org/prizes/chemistry/2024/press-release/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.science.org/doi/10.1126/science.adi2336"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "http://england.nhs.uk/2026/11/first-women-join-world-leading-ai-assisted-nhs-breast-screening-trial/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/publications/ai-opportunities-action-plan/ai-opportunities-action-plan"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://insideevs.com/news/791245/waymo-rides-per-week-2026-doubled/"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2302.06590"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2310.06770"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai-2025"
+    },
+    {
+      "id": "19",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.europarl.europa.eu/RegData/etudes/BRIE/2026/782651/EPRS_BRI(2026)782651_EN.pdf"
+    },
+    {
+      "id": "21",
+      "rel": "standard",
+      "resource": "https://www.nist.gov/itl/ai-risk-management-framework"
+    },
+    {
+      "id": "22",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/81230.html"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/news/tackling-ai-security-risks-to-unleash-growth-and-deliver-plan-for-change"
+    },
+    {
+      "id": "24",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2009.03300"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2211.09110"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2109.07958"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2311.12983"
+    }
+  ]
 }

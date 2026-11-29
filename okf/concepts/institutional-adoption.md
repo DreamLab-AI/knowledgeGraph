@@ -18,12 +18,10 @@ enables:
   - urn:ngm:class:asset-tokenisation
   - urn:ngm:class:liquidity
   - urn:ngm:class:price-discovery
-  - urn:ngm:class:liquidity
 dependsOn:
   - urn:ngm:class:regulatory-clarity
   - urn:ngm:class:settlement
   - urn:ngm:class:know-your-customer
-  - urn:ngm:class:settlement
 contrastsWith:
   - urn:ngm:class:retail-adoption
   - urn:ngm:class:speculative-investment
@@ -33,7 +31,7 @@ bridgesTo:
   - urn:ngm:class:enterprise-ai
 uses:
   - urn:ngm:class:smart-contract
-  - urn:ngm:class:distributed-ledger-technology
+  - urn:ngm:class:distributed-ledger
   - urn:ngm:class:exchange-traded-fund
 supports:
   - urn:ngm:class:traditional-finance

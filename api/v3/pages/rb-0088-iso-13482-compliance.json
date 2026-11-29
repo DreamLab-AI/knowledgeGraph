@@ -37,8 +37,8 @@
         "label": "rb 0089 risk assessment"
       },
       {
-        "id": "urn:ngm:class:rb-0100-safety-integrity-level",
-        "label": "rb 0100 safety integrity level"
+        "id": "urn:ngm:class:safety-integrity-level",
+        "label": "Safety Integrity Level"
       }
     ],
     "enables": [],
@@ -180,16 +180,12 @@
         "label": "Hazard Analysis"
       },
       {
-        "id": "urn:ngm:class:safety-integrity-level",
-        "label": "Safety Integrity Level"
-      },
-      {
         "id": "urn:ngm:class:testing-validation",
         "label": "Testing & Validation"
       },
       {
-        "id": "urn:ngm:class:actuators",
-        "label": "Actuators"
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
       },
       {
         "id": "urn:ngm:class:control-system",
@@ -198,6 +194,10 @@
       {
         "id": "urn:ngm:class:kinematics",
         "label": "Kinematics"
+      },
+      {
+        "id": "urn:ngm:class:sensor",
+        "label": "Sensor"
       }
     ],
     "enables": [
@@ -264,8 +264,8 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:ai-safety",
@@ -288,11 +288,11 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
-        "id": "urn:ngm:class:agents",
+        "id": "urn:ngm:class:agent",
         "label": "Intelligent Agents"
       }
     ],
@@ -434,7 +434,7 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       }
     ]

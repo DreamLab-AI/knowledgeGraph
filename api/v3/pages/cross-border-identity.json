@@ -44,10 +44,6 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:self-sovereign-identity",
-        "label": "Self Sovereign Identity"
-      },
-      {
         "id": "urn:ngm:class:trust-over-ip-foundation",
         "label": "Trust Over IP Foundation"
       }
@@ -145,9 +141,9 @@
       "slug": "policy-framework"
     },
     {
-      "id": "urn:ngm:class:privacy-preserving-technology",
-      "label": "Privacy Preserving Technology",
-      "slug": "privacy-preserving-technology"
+      "id": "urn:ngm:class:privacy-preserving",
+      "label": "Privacy-Preserving",
+      "slug": "privacy-preserving"
     },
     {
       "id": "urn:ngm:class:ai-model-architecture",
@@ -325,8 +321,8 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:blockchain-technology",
-        "label": "Blockchain Technology"
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
       },
       {
         "id": "urn:ngm:class:cbor",
@@ -349,12 +345,12 @@
         "label": "JSON-LD"
       },
       {
-        "id": "urn:ngm:class:public-key-infrastructure",
-        "label": "Public Key Infrastructure"
+        "id": "urn:ngm:class:privacy-preserving-identity",
+        "label": "Privacy-Preserving Identity"
       },
       {
-        "id": "urn:ngm:class:w-3-c-standards",
-        "label": "W3C Standards"
+        "id": "urn:ngm:class:public-key-infrastructure",
+        "label": "Public Key Infrastructure"
       }
     ],
     "implements": [
@@ -363,8 +359,8 @@
         "label": "AnonCreds"
       },
       {
-        "id": "urn:ngm:class:bbs-signatures",
-        "label": "BBS+ Signatures"
+        "id": "urn:ngm:class:bbs-signature",
+        "label": "BBS+ Signature"
       },
       {
         "id": "urn:ngm:class:didcomm-v2",
@@ -421,18 +417,34 @@
         "label": "X.509 PKI"
       },
       {
-        "id": "urn:ngm:class:post-quantum-cryptography",
-        "label": "Post-Quantum Cryptography"
+        "id": "urn:ngm:class:obfuscation",
+        "label": "Obfuscation"
       }
     ],
     "bridgesTo": [
+      {
+        "id": "urn:ngm:class:data-sovereignty",
+        "label": "Data Sovereignty"
+      },
       {
         "id": "urn:ngm:class:privacy-enhancing-technologies",
         "label": "Privacy Enhancing Technologies"
       },
       {
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
+      },
+      {
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
+      },
+      {
         "id": "urn:ngm:class:multi-party-computation",
         "label": "Multi-Party Computation"
+      },
+      {
+        "id": "urn:ngm:class:network-security",
+        "label": "Network Security"
       },
       {
         "id": "urn:ngm:class:post-quantum-cryptography",
@@ -441,28 +453,12 @@
       {
         "id": "urn:ngm:class:quantum-computing",
         "label": "Quantum Computing"
-      },
-      {
-        "id": "urn:ngm:class:access-control",
-        "label": "Access Control"
-      },
-      {
-        "id": "urn:ngm:class:ai-agent-identity",
-        "label": "AI Agent Identity"
-      },
-      {
-        "id": "urn:ngm:class:iot-device-authentication",
-        "label": "IoT Device Authentication"
-      },
-      {
-        "id": "urn:ngm:class:smart-contract",
-        "label": "Smart Contract"
       }
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:bbs-signatures",
-        "label": "BBS+ Signatures"
+        "id": "urn:ngm:class:bbs-signature",
+        "label": "BBS+ Signature"
       },
       {
         "id": "urn:ngm:class:bitstring-status-list",
@@ -481,16 +477,16 @@
         "label": "XChacha20Poly1305"
       },
       {
+        "id": "urn:ngm:class:decentralised-identifier",
+        "label": "Decentralised Identifier"
+      },
+      {
         "id": "urn:ngm:class:ecdh-1pu",
         "label": "ECDH-1PU"
       },
       {
         "id": "urn:ngm:class:ed-dsa",
         "label": "EdDSA"
-      },
-      {
-        "id": "urn:ngm:class:ipfs",
-        "label": "IPFS"
       }
     ],
     "supports": [
@@ -567,6 +563,10 @@
         "label": "Cryptography"
       },
       {
+        "id": "urn:ngm:class:identity-management",
+        "label": "Identity Management"
+      },
+      {
         "id": "urn:ngm:class:identity-and-access-management",
         "label": "Identity and Access Management"
       },
@@ -589,24 +589,20 @@
       {
         "id": "urn:ngm:class:digital-infrastructure",
         "label": "Digital Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:security",
-        "label": "Security"
       }
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:access-control-system",
-        "label": "Access Control System"
+        "id": "urn:ngm:class:access-control",
+        "label": "Access Control"
       },
       {
-        "id": "urn:ngm:class:agents",
-        "label": "Agents"
+        "id": "urn:ngm:class:agent",
+        "label": "Agent"
       },
       {
-        "id": "urn:ngm:class:ai-risks",
-        "label": "AI Risks"
+        "id": "urn:ngm:class:ai-risk",
+        "label": "AI Risk"
       },
       {
         "id": "urn:ngm:class:algorithmic-bias-and-variance",

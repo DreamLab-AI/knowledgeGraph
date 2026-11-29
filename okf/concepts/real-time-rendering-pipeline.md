@@ -9,7 +9,7 @@ maturity: established
 quality: 0.35
 is-a:
   - urn:ngm:class:sc-display-and-rendering
-  - urn:ngm:class:render-pipeline
+  - urn:ngm:class:rendering-pipeline
 hasPart:
   - urn:ngm:class:fragment-shading
   - urn:ngm:class:geometry-processing
@@ -20,15 +20,13 @@ hasPart:
   - urn:ngm:class:frame-buffer-operations
 requires:
   - urn:ngm:class:3-d-model
-  - urn:ngm:class:graphics-processing-unit
+  - urn:ngm:class:gpu
   - urn:ngm:class:shader
   - urn:ngm:class:scene-graph
-  - urn:ngm:class:3d-models
-  - urn:ngm:class:shaders
   - urn:ngm:class:textures
 enables:
   - urn:ngm:class:dynamic-lighting
-  - urn:ngm:class:immersive-experiences
+  - urn:ngm:class:immersive-experience
   - urn:ngm:class:interactive-3d-graphics
   - urn:ngm:class:real-time-visualization
 dependsOn:

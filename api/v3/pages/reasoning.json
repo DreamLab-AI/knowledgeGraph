@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Reasoning in artificial intelligence encompasses the computational processes by which systems derive conclusions, formulate plans, solve problems, and generate explanations from knowledge, data, and prior context. On this graph, unqualified reasoning names the symbolic form: a reasoner deriving entailments that necessarily follow from the ontology's axioms. LLM chain-of-thought is always qualified as such.",
+  "definition": "Reasoning, in artificial intelligence, is the set of computational processes by which a system moves from knowledge, data and context to conclusions, plans or explanations through multiple inferential steps rather than a single lookup or reflex. It covers classical symbolic inference such as logic, rule systems and theorem proving, and the learned, language-based reasoning of large language models that think through intermediate steps before answering. On this graph, unqualified \"reasoning\" means the symbolic form.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-technique",
@@ -52,8 +52,8 @@
         "label": "Beam Search"
       },
       {
-        "id": "urn:ngm:class:chain-of-thought-prompting",
-        "label": "Chain-of-Thought Prompting"
+        "id": "urn:ngm:class:chain-of-thought",
+        "label": "Chain of Thought"
       },
       {
         "id": "urn:ngm:class:reward-model",
@@ -86,10 +86,6 @@
       {
         "id": "urn:ngm:class:scratchpad-computation",
         "label": "Scratchpad Computation"
-      },
-      {
-        "id": "urn:ngm:class:reward-model",
-        "label": "Outcome Reward Model"
       }
     ],
     "requires": [
@@ -106,8 +102,8 @@
         "label": "Knowledge Graph"
       },
       {
-        "id": "urn:ngm:class:attention",
-        "label": "Attention"
+        "id": "urn:ngm:class:attention-mechanism",
+        "label": "Attention Mechanism"
       },
       {
         "id": "urn:ngm:class:large-language-model",
@@ -118,12 +114,8 @@
         "label": "Reinforcement Learning"
       },
       {
-        "id": "urn:ngm:class:transformers",
-        "label": "Transformers"
-      },
-      {
-        "id": "urn:ngm:class:knowledge-graphs",
-        "label": "Knowledge Graphs"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       }
     ],
     "enables": [
@@ -148,8 +140,8 @@
         "label": "Agent Frameworks"
       },
       {
-        "id": "urn:ngm:class:agents",
-        "label": "Agents"
+        "id": "urn:ngm:class:agent",
+        "label": "Agent"
       },
       {
         "id": "urn:ngm:class:artificial-general-intelligence",
@@ -162,12 +154,12 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:attention",
-        "label": "Attention"
+        "id": "urn:ngm:class:attention-mechanism",
+        "label": "Attention Mechanism"
       },
       {
-        "id": "urn:ngm:class:transformers",
-        "label": "Transformers"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
         "id": "urn:ngm:class:reinforcement-learning",
@@ -192,8 +184,8 @@
     ],
     "implements": [
       {
-        "id": "urn:ngm:class:chain-of-thought-prompting",
-        "label": "Chain-of-Thought Prompting"
+        "id": "urn:ngm:class:chain-of-thought",
+        "label": "Chain of Thought"
       },
       {
         "id": "urn:ngm:class:neuro-symbolic-ai",
@@ -276,10 +268,6 @@
       {
         "id": "urn:ngm:class:lean",
         "label": "Lean"
-      },
-      {
-        "id": "urn:ngm:class:knowledge-graphs",
-        "label": "Knowledge Graphs"
       }
     ],
     "supports": [
@@ -304,8 +292,8 @@
         "label": "Agentic Internet"
       },
       {
-        "id": "urn:ngm:class:agents",
-        "label": "Agents"
+        "id": "urn:ngm:class:agent",
+        "label": "Agent"
       },
       {
         "id": "urn:ngm:class:cli-multi-agent-systems",
@@ -349,8 +337,8 @@
         "label": "Agentic Internet"
       },
       {
-        "id": "urn:ngm:class:agents",
-        "label": "Agents"
+        "id": "urn:ngm:class:agent",
+        "label": "Agent"
       },
       {
         "id": "urn:ngm:class:algorithmic-bias-and-variance",
@@ -361,12 +349,8 @@
         "label": "Constitutional AI Language Model Family"
       },
       {
-        "id": "urn:ngm:class:artificial-general-intelligence",
-        "label": "Artificial General Intelligence"
-      },
-      {
-        "id": "urn:ngm:class:attention",
-        "label": "Attention"
+        "id": "urn:ngm:class:attention-mechanism",
+        "label": "Attention Mechanism"
       },
       {
         "id": "urn:ngm:class:instruction-following-conversational-ai-system",
@@ -468,11 +452,6 @@
       "slug": "pre-trained-model"
     },
     {
-      "id": "urn:ngm:class:machine-learning-discipline-models",
-      "label": "Machine Learning Models",
-      "slug": "machine-learning-discipline-models"
-    },
-    {
       "id": "urn:ngm:class:model",
       "label": "Model",
       "slug": "model"
@@ -543,8 +522,8 @@
         "label": "Computational Infrastructure"
       },
       {
-        "id": "urn:ngm:class:optimisation-algorithm",
-        "label": "Optimisation Algorithm"
+        "id": "urn:ngm:class:neural-network-architecture",
+        "label": "Neural Network Architecture"
       }
     ],
     "enables": [
@@ -569,16 +548,16 @@
         "label": "Transformative AI"
       },
       {
+        "id": "urn:ngm:class:adaptive-npcs",
+        "label": "Adaptive NPCs"
+      },
+      {
         "id": "urn:ngm:class:autonomous-system",
         "label": "Autonomous Systems"
       },
       {
         "id": "urn:ngm:class:computer-vision",
         "label": "Computer Vision"
-      },
-      {
-        "id": "urn:ngm:class:deep-learning",
-        "label": "Deep Learning"
       }
     ],
     "dependsOn": [
@@ -599,10 +578,6 @@
         "label": "Reinforcement Learning from Human Feedback"
       },
       {
-        "id": "urn:ngm:class:transformer-architecture",
-        "label": "Transformer Architecture"
-      },
-      {
         "id": "urn:ngm:class:data-pipeline",
         "label": "Data Pipeline"
       },
@@ -613,13 +588,13 @@
       {
         "id": "urn:ngm:class:deep-learning",
         "label": "Deep Learning"
+      },
+      {
+        "id": "urn:ngm:class:neural-network",
+        "label": "Neural Networks"
       }
     ],
     "implements": [
-      {
-        "id": "urn:ngm:class:chain-of-thought-reasoning",
-        "label": "Chain-of-Thought Reasoning"
-      },
       {
         "id": "urn:ngm:class:constitutional-ai",
         "label": "Constitutional AI"
@@ -647,6 +622,10 @@
       {
         "id": "urn:ngm:class:open-world-assumption",
         "label": "Open World Assumption"
+      },
+      {
+        "id": "urn:ngm:class:hoare-logic",
+        "label": "Hoare Logic"
       }
     ],
     "contrastsWith": [
@@ -689,6 +668,10 @@
         "label": "Association Rule Learning"
       },
       {
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
+      },
+      {
         "id": "urn:ngm:class:data-governance",
         "label": "Data Governance"
       },
@@ -711,10 +694,6 @@
       {
         "id": "urn:ngm:class:database-schema",
         "label": "Database Schema"
-      },
-      {
-        "id": "urn:ngm:class:linked-data",
-        "label": "Linked Data"
       }
     ],
     "uses": [
@@ -807,8 +786,8 @@
         "label": "OpenAI Charter"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:alan-turing-institute",
@@ -839,32 +818,32 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
+      },
+      {
+        "id": "urn:ngm:class:agi-timelines",
+        "label": "AGI Timelines"
       },
       {
         "id": "urn:ngm:class:ai-alignment",
         "label": "AI Alignment"
       },
       {
+        "id": "urn:ngm:class:ai-safety",
+        "label": "AI Safety"
+      },
+      {
+        "id": "urn:ngm:class:autonomous-system",
+        "label": "Autonomous System"
+      },
+      {
+        "id": "urn:ngm:class:cognitive-science",
+        "label": "Cognitive Science"
+      },
+      {
         "id": "urn:ngm:class:existential-risk",
         "label": "Existential Risk"
-      },
-      {
-        "id": "urn:ngm:class:foundation-model",
-        "label": "Foundation Model"
-      },
-      {
-        "id": "urn:ngm:class:frontier-ai",
-        "label": "Frontier AI"
-      },
-      {
-        "id": "urn:ngm:class:recursive-self-improvement",
-        "label": "Recursive Self-Improvement"
       }
     ]
   },
@@ -890,8 +869,8 @@
       "label": "Benchmarks"
     },
     {
-      "slug": "chain-of-thought-prompting",
-      "label": "Chain-of-Thought Prompting"
+      "slug": "chain-of-thought",
+      "label": "Chain of Thought"
     },
     {
       "slug": "cognitive-science",
@@ -994,7 +973,7 @@
       "label": "Agentic Internet"
     },
     {
-      "slug": "agents",
+      "slug": "agent",
       "label": "Agents"
     },
     {
@@ -1018,7 +997,7 @@
       "label": "Artificial General Intelligence"
     },
     {
-      "slug": "attention",
+      "slug": "attention-mechanism",
       "label": "Attention"
     },
     {
@@ -1046,10 +1025,6 @@
       "label": "Competition in AI"
     },
     {
-      "slug": "ai-research-area",
-      "label": "ComputationAndIntelligenceDomain"
-    },
-    {
       "slug": "knowledge-representation",
       "label": "Knowledge Representation"
     },
@@ -1074,7 +1049,7 @@
       "label": "Reinforcement Learning"
     },
     {
-      "slug": "transformers",
+      "slug": "transformer-architecture",
       "label": "Transformers"
     }
   ],
@@ -1088,8 +1063,8 @@
       "label": "AGI Timelines"
     },
     {
-      "slug": "ai-agents",
-      "label": "ai agents"
+      "slug": "ai-agent",
+      "label": "AI Agent"
     },
     {
       "slug": "arc-agi",
@@ -1136,8 +1111,8 @@
       "label": "DSPy"
     },
     {
-      "slug": "llm-application-frameworks",
-      "label": "LLM Application Frameworks"
+      "slug": "llm-application-framework",
+      "label": "LLM Application Framework"
     },
     {
       "slug": "large-language-model",
@@ -1204,5 +1179,152 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2201.11903"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2205.11916"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2203.11171"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2305.10601"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2210.03629"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2308.09687"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2305.20050"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2408.03314"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://openai.com/index/learning-to-reason-with-llms/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41586-025-09422-z"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2402.03300"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://platform.claude.com/docs/en/build-with-claude/adaptive-thinking"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://platform.claude.com/docs/en/build-with-claude/extended-thinking"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2505.05410"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2507.11473"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2305.04388"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://deepmind.google/blog/advanced-version-of-gemini-with-deep-think-officially-achieves-gold-medal-standard-at-the-international-mathematical-olympiad/"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://deepmind.google/discover/blog/ai-solves-imo-problems-at-silver-medal-level/"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41586-023-06747-5"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1911.01547"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arcprize.org/leaderboard"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2311.12022"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2103.03874"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2310.06770"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://www.reuters.com/world/asia-pacific/google-clinches-milestone-gold-global-math-competition-while-openai-also-claims-2025-07-22/"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2110.14168"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2312.08935"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2501.12948"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2305.14325"
+    }
+  ]
 }

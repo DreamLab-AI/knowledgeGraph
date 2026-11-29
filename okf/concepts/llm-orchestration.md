@@ -3,9 +3,9 @@ okf_version: "0.2"
 type: Class
 title: LLM Orchestration
 resource: urn:ngm:class:llm-orchestration
-domain: ai
+domain: artificial-intelligence
 description: The coordination of multiple calls to one or more large language models, together with tools, retrieval and control logic, to accomplish a task that a single prompt cannot reliably handle.
-maturity: growing
+maturity: emerging
 quality: 0.6
 is-a:
   - urn:ngm:class:large-language-model

@@ -4,7 +4,7 @@
   "slug": "speaker-diarisation",
   "public": true,
   "classIri": "urn:ngm:class:speaker-diarisation",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
@@ -42,10 +42,6 @@
       {
         "id": "urn:ngm:class:spectral-clustering",
         "label": "Spectral Clustering"
-      },
-      {
-        "id": "urn:ngm:class:feature-extraction",
-        "label": "Acoustic Feature Extraction"
       },
       {
         "id": "urn:ngm:class:overlap-detection",
@@ -181,32 +177,32 @@
         "label": "Audio Codec"
       },
       {
-        "id": "urn:ngm:class:audio-spatialisation",
-        "label": "Audio Spatialisation"
+        "id": "urn:ngm:class:audio-spatialization",
+        "label": "Audio Spatialization"
+      },
+      {
+        "id": "urn:ngm:class:beamforming",
+        "label": "Beamforming"
+      },
+      {
+        "id": "urn:ngm:class:digital-filter",
+        "label": "Digital Filter"
       },
       {
         "id": "urn:ngm:class:digital-signal-processing",
         "label": "Digital Signal Processing"
       },
       {
-        "id": "urn:ngm:class:noise-cancellation",
-        "label": "Noise Cancellation"
+        "id": "urn:ngm:class:dynamic-range-compression",
+        "label": "Dynamic Range Compression"
       },
       {
-        "id": "urn:ngm:class:source-separation",
-        "label": "Source Separation"
+        "id": "urn:ngm:class:echo-cancellation",
+        "label": "Echo Cancellation"
       },
       {
-        "id": "urn:ngm:class:spectrogram",
-        "label": "Spectrogram"
-      },
-      {
-        "id": "urn:ngm:class:waveform",
-        "label": "Waveform"
-      },
-      {
-        "id": "urn:ngm:class:data-compression",
-        "label": "Data Compression"
+        "id": "urn:ngm:class:equalisation",
+        "label": "Equalisation"
       }
     ],
     "requires": [
@@ -219,8 +215,16 @@
         "label": "Analogue-to-Digital Conversion"
       },
       {
+        "id": "urn:ngm:class:digital-signal-processor",
+        "label": "Digital Signal Processor"
+      },
+      {
         "id": "urn:ngm:class:fast-fourier-transform",
         "label": "Fast Fourier Transform"
+      },
+      {
+        "id": "urn:ngm:class:fourier-analysis",
+        "label": "Fourier Analysis"
       },
       {
         "id": "urn:ngm:class:nyquist-shannon-sampling-theorem",
@@ -231,60 +235,64 @@
         "label": "Psychoacoustics"
       },
       {
-        "id": "urn:ngm:class:spectrogram",
-        "label": "Spectrogram"
-      },
-      {
-        "id": "urn:ngm:class:algorithm",
-        "label": "Algorithm"
-      },
-      {
-        "id": "urn:ngm:class:algorithms",
-        "label": "Algorithms"
+        "id": "urn:ngm:class:pulse-code-modulation",
+        "label": "Pulse-Code Modulation"
       }
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       },
       {
         "id": "urn:ngm:class:text-to-speech",
         "label": "Text-to-Speech"
       },
       {
+        "id": "urn:ngm:class:audio-compression",
+        "label": "Audio Compression"
+      },
+      {
         "id": "urn:ngm:class:audio-generation",
         "label": "Audio Generation"
       },
       {
-        "id": "urn:ngm:class:immersive-audio-system",
-        "label": "Immersive Audio System"
+        "id": "urn:ngm:class:audio-spatialization",
+        "label": "Audio Spatialization"
+      },
+      {
+        "id": "urn:ngm:class:binaural-audio",
+        "label": "Binaural Audio"
+      },
+      {
+        "id": "urn:ngm:class:immersive-audio",
+        "label": "Immersive Audio"
       },
       {
         "id": "urn:ngm:class:music-generation",
         "label": "Music Generation"
-      },
-      {
-        "id": "urn:ngm:class:music-information-retrieval",
-        "label": "Music Information Retrieval"
-      },
-      {
-        "id": "urn:ngm:class:noise-cancellation",
-        "label": "Noise Cancellation"
-      },
-      {
-        "id": "urn:ngm:class:spatial-audio-system",
-        "label": "Spatial Audio System"
       }
     ],
     "dependsOn": [
+      {
+        "id": "urn:ngm:class:audio-parameters",
+        "label": "Audio Parameters"
+      },
       {
         "id": "urn:ngm:class:digital-signal-processing",
         "label": "Digital Signal Processing"
       },
       {
+        "id": "urn:ngm:class:embedded-system",
+        "label": "Embedded System"
+      },
+      {
         "id": "urn:ngm:class:fourier-analysis",
         "label": "Fourier Analysis"
+      },
+      {
+        "id": "urn:ngm:class:gpu-acceleration",
+        "label": "GPU Acceleration"
       },
       {
         "id": "urn:ngm:class:machine-learning",
@@ -297,20 +305,30 @@
       {
         "id": "urn:ngm:class:psychoacoustics",
         "label": "Psychoacoustics"
+      }
+    ],
+    "implements": [
+      {
+        "id": "urn:ngm:class:convolution",
+        "label": "Convolution"
       },
       {
-        "id": "urn:ngm:class:linear-algebra",
-        "label": "Linear Algebra"
+        "id": "urn:ngm:class:fourier-transform",
+        "label": "Fourier Transform"
       },
       {
-        "id": "urn:ngm:class:numerical-methods",
-        "label": "Numerical Methods"
+        "id": "urn:ngm:class:psychoacoustics",
+        "label": "Psychoacoustics"
       }
     ],
     "contrastsWith": [
       {
         "id": "urn:ngm:class:analogue-signal-processing",
         "label": "Analogue Signal Processing"
+      },
+      {
+        "id": "urn:ngm:class:audio-synthesis",
+        "label": "Audio Synthesis"
       },
       {
         "id": "urn:ngm:class:image-processing",
@@ -331,10 +349,6 @@
         "label": "Audio Generation"
       },
       {
-        "id": "urn:ngm:class:audio-spatialisation",
-        "label": "Audio Spatialisation"
-      },
-      {
         "id": "urn:ngm:class:audio-spatialization",
         "label": "Audio Spatialization"
       },
@@ -343,16 +357,20 @@
         "label": "Extended Reality"
       },
       {
+        "id": "urn:ngm:class:machine-learning",
+        "label": "Machine Learning"
+      },
+      {
         "id": "urn:ngm:class:spatial-audio",
         "label": "Spatial Audio"
       },
       {
-        "id": "urn:ngm:class:internet-of-things",
-        "label": "Internet of Things"
+        "id": "urn:ngm:class:spatial-computing",
+        "label": "Spatial Computing"
       },
       {
-        "id": "urn:ngm:class:radio-astronomy",
-        "label": "Radio Astronomy"
+        "id": "urn:ngm:class:internet-of-things",
+        "label": "Internet of Things"
       }
     ],
     "uses": [
@@ -363,6 +381,10 @@
       {
         "id": "urn:ngm:class:audio-parameters",
         "label": "Audio Parameters"
+      },
+      {
+        "id": "urn:ngm:class:convolution",
+        "label": "Convolution"
       },
       {
         "id": "urn:ngm:class:convolutional-neural-network",
@@ -377,50 +399,46 @@
         "label": "Diffusion Model"
       },
       {
-        "id": "urn:ngm:class:neural-network",
-        "label": "Neural Network"
+        "id": "urn:ngm:class:digital-signal-processing",
+        "label": "Digital Signal Processing"
       },
       {
-        "id": "urn:ngm:class:residual-vector-quantisation",
-        "label": "Residual Vector Quantisation"
-      },
-      {
-        "id": "urn:ngm:class:transformer-architecture",
-        "label": "Transformer Architecture"
+        "id": "urn:ngm:class:feature-extraction",
+        "label": "Feature Extraction"
       }
     ],
     "supports": [
       {
+        "id": "urn:ngm:class:adaptive-music",
+        "label": "Adaptive Music"
+      },
+      {
+        "id": "urn:ngm:class:audio-engine",
+        "label": "Audio Engine"
+      },
+      {
         "id": "urn:ngm:class:audio-generation",
         "label": "Audio Generation"
+      },
+      {
+        "id": "urn:ngm:class:audio-system",
+        "label": "Audio System"
+      },
+      {
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       },
       {
         "id": "urn:ngm:class:extended-reality",
         "label": "Extended Reality"
       },
       {
+        "id": "urn:ngm:class:hearing-aids",
+        "label": "Hearing Aids"
+      },
+      {
         "id": "urn:ngm:class:human-computer-interaction",
         "label": "Human Computer Interaction"
-      },
-      {
-        "id": "urn:ngm:class:music-information-retrieval",
-        "label": "Music Information Retrieval"
-      },
-      {
-        "id": "urn:ngm:class:natural-language-processing",
-        "label": "Natural Language Processing"
-      },
-      {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
-      },
-      {
-        "id": "urn:ngm:class:telecommunications",
-        "label": "Telecommunications"
-      },
-      {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
       }
     ],
     "standardizedBy": [
@@ -431,6 +449,10 @@
       {
         "id": "urn:ngm:class:opus-codec",
         "label": "Opus Codec"
+      },
+      {
+        "id": "urn:ngm:class:telecommunications",
+        "label": "Telecommunications"
       }
     ],
     "partOf": [
@@ -445,6 +467,14 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:audio-codec",
+        "label": "Audio Codec"
+      },
+      {
+        "id": "urn:ngm:class:audio-engine",
+        "label": "Audio Engine"
+      },
+      {
         "id": "urn:ngm:class:audio-generation",
         "label": "Audio Generation"
       },
@@ -453,28 +483,20 @@
         "label": "Audio Processing System"
       },
       {
+        "id": "urn:ngm:class:audio-technology",
+        "label": "Audio Technology"
+      },
+      {
         "id": "urn:ngm:class:deep-learning",
         "label": "Deep Learning"
       },
       {
+        "id": "urn:ngm:class:generative-ai",
+        "label": "Generative AI"
+      },
+      {
         "id": "urn:ngm:class:machine-learning",
         "label": "Machine Learning"
-      },
-      {
-        "id": "urn:ngm:class:music-information-retrieval",
-        "label": "Music Information Retrieval"
-      },
-      {
-        "id": "urn:ngm:class:psychoacoustics",
-        "label": "Psychoacoustics"
-      },
-      {
-        "id": "urn:ngm:class:waveform",
-        "label": "Waveform"
-      },
-      {
-        "id": "urn:ngm:class:image-processing",
-        "label": "Image Processing"
       }
     ]
   },
@@ -507,6 +529,10 @@
     {
       "slug": "real-time-translation",
       "label": "Real-time Translation"
+    },
+    {
+      "slug": "source-separation",
+      "label": "Source Separation"
     },
     {
       "slug": "spectral-clustering",

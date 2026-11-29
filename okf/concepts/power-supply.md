@@ -12,7 +12,7 @@ is-a:
 hasPart:
   - urn:ngm:class:voltage-regulator
   - urn:ngm:class:rectifier
-  - urn:ngm:class:transformer
+  - urn:ngm:class:transformer-architecture
 requires:
   - urn:ngm:class:mains-electricity
   - urn:ngm:class:cooling-system
@@ -20,7 +20,6 @@ enables:
   - urn:ngm:class:reliability
   - urn:ngm:class:high-availability
   - urn:ngm:class:continuous-operation
-  - urn:ngm:class:reliability
 dependsOn:
   - urn:ngm:class:power-distribution-unit
 contrastsWith:

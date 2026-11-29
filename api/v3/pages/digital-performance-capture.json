@@ -36,10 +36,6 @@
         "label": "Motion Capture System"
       },
       {
-        "id": "urn:ngm:class:motion-capture",
-        "label": "Motion Capture System"
-      },
-      {
         "id": "urn:ngm:class:voice-recording-system",
         "label": "Voice Recording System"
       },
@@ -234,8 +230,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",

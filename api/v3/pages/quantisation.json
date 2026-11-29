@@ -4,7 +4,7 @@
   "slug": "quantisation",
   "public": true,
   "classIri": "urn:ngm:class:quantisation",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
@@ -38,6 +38,10 @@
       {
         "id": "urn:ngm:class:mixed-precision-quantisation",
         "label": "Mixed-Precision Quantisation"
+      },
+      {
+        "id": "urn:ngm:class:mixed-precision-training",
+        "label": "Mixed Precision Training"
       }
     ],
     "requires": [
@@ -46,12 +50,16 @@
         "label": "Calibration Dataset"
       },
       {
-        "id": "urn:ngm:class:calibration",
-        "label": "Calibration Dataset"
-      },
-      {
         "id": "urn:ngm:class:scale-factor",
         "label": "Scale Factor"
+      },
+      {
+        "id": "urn:ngm:class:inference-hardware",
+        "label": "Inference Hardware"
+      },
+      {
+        "id": "urn:ngm:class:gpu",
+        "label": "GPU"
       }
     ],
     "enables": [
@@ -72,8 +80,12 @@
         "label": "Large Language Model Deployment"
       },
       {
-        "id": "urn:ngm:class:model-deployment",
-        "label": "Large Language Model Deployment"
+        "id": "urn:ngm:class:inference-hardware",
+        "label": "Inference Hardware"
+      },
+      {
+        "id": "urn:ngm:class:edge-computing",
+        "label": "Edge Computing"
       }
     ],
     "dependsOn": [
@@ -99,20 +111,12 @@
       {
         "id": "urn:ngm:class:low-rank-adaptation",
         "label": "Low-Rank Factorisation"
-      },
-      {
-        "id": "urn:ngm:class:low-rank-adaptation",
-        "label": "Low-Rank Factorisation"
       }
     ],
     "bridgesTo": [
       {
         "id": "urn:ngm:class:digital-signal-processing",
         "label": "Digital Signal Processing"
-      },
-      {
-        "id": "urn:ngm:class:floating-point-arithmetic",
-        "label": "Fixed-Point Arithmetic"
       },
       {
         "id": "urn:ngm:class:floating-point-arithmetic",
@@ -127,6 +131,22 @@
       {
         "id": "urn:ngm:class:tensor-decomposition",
         "label": "Tensor Decomposition"
+      },
+      {
+        "id": "urn:ngm:class:pre-trained-model",
+        "label": "Pre-Trained Model"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-model",
+        "label": "Machine Learning Model"
+      },
+      {
+        "id": "urn:ngm:class:neural-network",
+        "label": "Neural Network"
+      },
+      {
+        "id": "urn:ngm:class:deep-learning",
+        "label": "Deep Learning"
       }
     ],
     "supports": [],
@@ -139,6 +159,10 @@
       {
         "id": "urn:ngm:class:mlops",
         "label": "MLOps"
+      },
+      {
+        "id": "urn:ngm:class:model-optimization",
+        "label": "Model Optimization"
       }
     ],
     "relatedTo": [
@@ -147,8 +171,8 @@
         "label": "Model Compression for Edge"
       },
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
         "id": "urn:ngm:class:large-language-model",
@@ -161,6 +185,34 @@
       {
         "id": "urn:ngm:class:speculative-decoding",
         "label": "Speculative Decoding"
+      },
+      {
+        "id": "urn:ngm:class:model-compression",
+        "label": "Model Compression"
+      },
+      {
+        "id": "urn:ngm:class:knowledge-distillation",
+        "label": "Knowledge Distillation"
+      },
+      {
+        "id": "urn:ngm:class:model-pruning-for-edge-deployment",
+        "label": "Model Pruning for Edge Deployment"
+      },
+      {
+        "id": "urn:ngm:class:knowledge-distillation-for-edge",
+        "label": "Knowledge Distillation for Edge"
+      },
+      {
+        "id": "urn:ngm:class:fine-tuning",
+        "label": "Fine-Tuning"
+      },
+      {
+        "id": "urn:ngm:class:deep-speed",
+        "label": "DeepSpeed"
+      },
+      {
+        "id": "urn:ngm:class:model-optimization",
+        "label": "Model Optimization"
       }
     ]
   },
@@ -271,10 +323,6 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
       },
@@ -292,15 +340,36 @@
       }
     ]
   },
-  "wikilinks": [],
-  "backlinks": [
+  "wikilinks": [
     {
-      "slug": "ai-inference",
-      "label": "AI Inference"
+      "slug": "onnx-runtime",
+      "label": "ONNX Runtime"
     },
     {
-      "slug": "ai-model-development",
-      "label": "AI Model Development"
+      "slug": "tensor-flow-lite-quantization",
+      "label": "TensorFlow Lite Quantization"
+    },
+    {
+      "slug": "tensor-rt",
+      "label": "TensorRT"
+    },
+    {
+      "slug": "ai-governance-and-ethics",
+      "label": "AIEthicsDomain"
+    },
+    {
+      "slug": "conceptual-layer",
+      "label": "ConceptualLayer"
+    }
+  ],
+  "backlinks": [
+    {
+      "slug": "ai-development",
+      "label": "AI Development"
+    },
+    {
+      "slug": "ai-energy-optimisation",
+      "label": "AI Energy Optimisation"
     },
     {
       "slug": "ai-model-inference-engine",
@@ -319,6 +388,10 @@
       "label": "automatic speech recognition"
     },
     {
+      "slug": "batch-inference",
+      "label": "Batch Inference"
+    },
+    {
       "slug": "checkpoints",
       "label": "Checkpoints"
     },
@@ -327,24 +400,56 @@
       "label": "Continuous Batching"
     },
     {
+      "slug": "hardware-and-edge",
+      "label": "Hardware and Edge"
+    },
+    {
       "slug": "inference-layer",
       "label": "Inference Layer"
+    },
+    {
+      "slug": "inference",
+      "label": "Inference"
     },
     {
       "slug": "internal-ai-harness",
       "label": "Internal AI Harness"
     },
     {
+      "slug": "latent-diffusion-pipeline",
+      "label": "Latent Diffusion Pipeline"
+    },
+    {
       "slug": "lo-ra-do-ra-etc",
-      "label": "LoRA DoRA etc"
+      "label": "Low-Rank Adaptation Variants"
     },
     {
       "slug": "model-optimisation-and-performance",
       "label": "Model Optimisation and Performance"
     },
     {
+      "slug": "model-scale",
+      "label": "Model Scale"
+    },
+    {
+      "slug": "offline-operation",
+      "label": "Offline Operation"
+    },
+    {
       "slug": "open-generative-ai-tools",
       "label": "Open Generative AI tools"
+    },
+    {
+      "slug": "openvino",
+      "label": "OpenVINO"
+    },
+    {
+      "slug": "sentence-transformers",
+      "label": "Sentence Transformers"
+    },
+    {
+      "slug": "static-inference-pipeline",
+      "label": "Static Inference Pipeline"
     }
   ],
   "reviewBinding": {

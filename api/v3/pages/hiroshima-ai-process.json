@@ -185,10 +185,6 @@
         "label": "AI Safety"
       },
       {
-        "id": "urn:ngm:class:ai-transparency-framework",
-        "label": "AI Transparency"
-      },
-      {
         "id": "urn:ngm:class:ethical-ai",
         "label": "Ethical AI Operation"
       },
@@ -199,6 +195,10 @@
       {
         "id": "urn:ngm:class:responsible-ai",
         "label": "Responsible AI"
+      },
+      {
+        "id": "urn:ngm:class:transparency",
+        "label": "AI Transparency"
       },
       {
         "id": "urn:ngm:class:trustworthy-ai",
@@ -297,8 +297,8 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:ai-governance",
@@ -349,6 +349,10 @@
       {
         "id": "urn:ngm:class:red-teaming",
         "label": "Red Teaming"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -439,8 +443,8 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:ai-ethics",

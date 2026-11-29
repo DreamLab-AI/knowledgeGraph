@@ -4,7 +4,7 @@ type: Class
 title: Kullback-Leibler Divergence
 resource: urn:ngm:class:kullback-leibler-divergence
 domain: machine-learning
-description: The Kullback-Leibler (KL) divergence is a measure from information theory that quantifies how much one probability distribution differs from a second, reference distribution, expressed as the expected excess number of bits required to encode samples from the first using a code optimised for the second. It is non-negative, equal to zero only when the two distributions are identical, and is asymmetr
+description: Kullback-Leibler divergence, also called relative entropy, is a non-symmetric measure from information theory of how one probability distribution differs from a reference distribution. It is the expected logarithmic ratio of the two distributions under the first, and equals the expected extra code length incurred by coding with the wrong distribution. It is never negative and is zero only when the
 maturity: mature
 quality: 0.62
 is-a:
@@ -17,14 +17,23 @@ requires:
 enables:
   - urn:ngm:class:variational-inference
   - urn:ngm:class:model-training
+  - urn:ngm:class:direct-preference-optimisation
 implements:
   - urn:ngm:class:loss-function
+contrastsWith:
+  - urn:ngm:class:entropy
+bridgesTo:
+  - urn:ngm:class:variational-inference
 uses:
   - urn:ngm:class:probability-theory
+  - urn:ngm:class:probability-distribution
+  - urn:ngm:class:entropy
 supports:
   - urn:ngm:class:variational-autoencoder
   - urn:ngm:class:knowledge-distillation
   - urn:ngm:class:reinforcement-learning
+  - urn:ngm:class:loss-function
+  - urn:ngm:class:reinforcement-learning-from-human-feedback
 partOf:
   - urn:ngm:class:information-theory
 relatedTo:
@@ -33,9 +42,10 @@ relatedTo:
   - urn:ngm:class:gradient-descent
   - urn:ngm:class:deep-learning
   - urn:ngm:class:generative-model
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:entropy
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T21:00:00Z"}
 ---
 
 # Kullback-Leibler Divergence
 
-The Kullback-Leibler (KL) divergence is a measure from information theory that quantifies how much one probability distribution differs from a second, reference distribution, expressed as the expected excess number of bits required to encode samples from the first using a code optimised for the second. It is non-negative, equal to zero only when the two distributions are identical, and is asymmetric, so it is a divergence rather than a true metric. KL divergence is central to machine learning, appearing in cross-entropy loss, variational inference, the evidence lower bound of variational autoencoders, and regularisation of policy updates in reinforcement learning.
+Kullback-Leibler divergence, also called relative entropy, is a non-symmetric measure from information theory of how one probability distribution differs from a reference distribution. It is the expected logarithmic ratio of the two distributions under the first, and equals the expected extra code length incurred by coding with the wrong distribution. It is never negative and is zero only when the distributions coincide. It underlies maximum-likelihood training, variational inference and policy regularisation in reinforcement learning.

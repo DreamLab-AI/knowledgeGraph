@@ -4,7 +4,7 @@ type: Class
 title: Cyber Physical Systems
 resource: urn:ngm:class:cyber-physical-systems
 domain: infrastructure
-description: Cyber Physical Systems (CPS) are engineered systems in which computational elements and physical processes are tightly integrated and coordinated through networked sensing, actuation, and feedback control. They span safety-critical domains including autonomous vehicles, industrial automation, smart grids, medical devices, and aerospace, demanding real-time coordination between embedded computation
+description: Cyber-physical systems (CPS) are engineered systems in which computation, networking and physical processes are integrated so tightly that each cannot be designed or analysed without the other. Sensors measure the physical world, software decides, and actuators act on it, usually in closed feedback loops with timing and safety requirements. Examples range from a medical implant to a national power
 maturity: established
 quality: 0.73
 is-a:
@@ -15,7 +15,6 @@ hasPart:
   - urn:ngm:class:actuator
   - urn:ngm:class:real-time-operating-system
   - urn:ngm:class:control-loop
-  - urn:ngm:class:sensor-networks
 requires:
   - urn:ngm:class:real-time-computing
   - urn:ngm:class:wireless-communication
@@ -31,7 +30,6 @@ enables:
 dependsOn:
   - urn:ngm:class:internet-of-things
   - urn:ngm:class:edge-computing
-  - urn:ngm:class:network-protocol
   - urn:ngm:class:network-protocol
 implements:
   - urn:ngm:class:feedback-control
@@ -50,17 +48,15 @@ uses:
 supports:
   - urn:ngm:class:industrial-io-t
   - urn:ngm:class:robotics
-  - urn:ngm:class:industrial-io-t
 standardizedBy:
   - urn:ngm:class:iec-61508
   - urn:ngm:class:iso-26262
 relatedTo:
   - urn:ngm:class:scada
   - urn:ngm:class:security
-  - urn:ngm:class:security
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:00:00Z"}
 ---
 
 # Cyber Physical Systems
 
-Cyber Physical Systems (CPS) are engineered systems in which computational elements and physical processes are tightly integrated and coordinated through networked sensing, actuation, and feedback control. They span safety-critical domains including autonomous vehicles, industrial automation, smart grids, medical devices, and aerospace, demanding real-time coordination between embedded computation, heterogeneous communication networks, and physical plant dynamics. CPS extend traditional embedded and control systems by incorporating networked intelligence, adaptive autonomy, and large-scale coordination across geographically distributed components. Their design requires co-engineering of hardware, software, control, and communication layers under stringent timing, reliability, and safety constraints.
+Cyber-physical systems (CPS) are engineered systems in which computation, networking and physical processes are integrated so tightly that each cannot be designed or analysed without the other. Sensors measure the physical world, software decides, and actuators act on it, usually in closed feedback loops with timing and safety requirements. Examples range from a medical implant to a national power grid, and they are distinguished from ordinary information systems by the physical consequences of failure.

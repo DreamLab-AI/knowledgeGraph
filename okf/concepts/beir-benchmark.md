@@ -3,13 +3,13 @@ okf_version: "0.2"
 type: Class
 title: BEIR Benchmark
 resource: urn:ngm:class:beir-benchmark
-domain: ai
-description: "BEIR (Benchmarking IR) is a heterogeneous benchmark suite for evaluating the zero-shot generalisation of information retrieval models across eighteen diverse datasets spanning domains including biomedical, legal, financial, and Wikipedia text. It measures how well retrieval systems transfer across topic domains and retrieval task types without domain-specific fine-tuning, providing a standardised "
+domain: artificial-intelligence
+description: BEIR (Benchmarking Information Retrieval) is a heterogeneous evaluation suite for testing how well retrieval models perform on collections and tasks they were not trained on. Introduced in 2021 by researchers at TU Darmstadt, it bundles eighteen existing datasets spanning fact checking, question answering, argument retrieval, biomedical search and duplicate detection. Systems are scored zero-shot,
 maturity: established
 quality: 0.92
 is-a:
   - urn:ngm:class:information-retrieval
-  - urn:ngm:class:evaluation-benchmarks-and-leaderboards
+  - urn:ngm:class:benchmark-evaluation
   - urn:ngm:class:benchmark-evaluation
   - urn:ngm:class:natural-language-processing
 hasPart:
@@ -20,7 +20,6 @@ hasPart:
   - urn:ngm:class:arguana
   - urn:ngm:class:scifact
   - urn:ngm:class:hotpotqa
-  - urn:ngm:class:fiqa-2018
   - urn:ngm:class:natural-questions
   - urn:ngm:class:quora-question-pairs
   - urn:ngm:class:dbpedia-entity
@@ -43,7 +42,7 @@ enables:
 dependsOn:
   - urn:ngm:class:embedding-model
   - urn:ngm:class:bm25
-  - urn:ngm:class:transformer
+  - urn:ngm:class:transformer-architecture
   - urn:ngm:class:faiss
   - urn:ngm:class:inverted-index
 implements:
@@ -58,7 +57,7 @@ contrastsWith:
 uses:
   - urn:ngm:class:embedding-model
   - urn:ngm:class:bm25
-  - urn:ngm:class:transformer
+  - urn:ngm:class:transformer-architecture
   - urn:ngm:class:ndcg-metric
   - urn:ngm:class:recall-metric
   - urn:ngm:class:faiss
@@ -83,9 +82,9 @@ relatedTo:
   - urn:ngm:class:splade
   - urn:ngm:class:question-answering
   - urn:ngm:class:dense-passage-retrieval
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:45:00Z"}
 ---
 
 # BEIR Benchmark
 
-BEIR (Benchmarking IR) is a heterogeneous benchmark suite for evaluating the zero-shot generalisation of information retrieval models across eighteen diverse datasets spanning domains including biomedical, legal, financial, and Wikipedia text. It measures how well retrieval systems transfer across topic domains and retrieval task types without domain-specific fine-tuning, providing a standardised framework for comparing dense, sparse, and hybrid retrieval approaches.
+BEIR (Benchmarking Information Retrieval) is a heterogeneous evaluation suite for testing how well retrieval models perform on collections and tasks they were not trained on. Introduced in 2021 by researchers at TU Darmstadt, it bundles eighteen existing datasets spanning fact checking, question answering, argument retrieval, biomedical search and duplicate detection. Systems are scored zero-shot, chiefly by nDCG@10, making BEIR a standard test of retrieval generalisation.

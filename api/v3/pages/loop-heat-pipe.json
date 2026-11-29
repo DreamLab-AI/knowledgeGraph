@@ -65,10 +65,6 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:spacecraft-power-and-thermal-control",
-        "label": "Spacecraft Power and Thermal Control"
-      },
-      {
         "id": "urn:ngm:class:space-data-centers",
         "label": "Space Data Centers"
       },

@@ -9,7 +9,6 @@ maturity: emerging
 quality: 0.6
 is-a:
   - urn:ngm:class:infra-computing-and-cloud
-  - urn:ngm:class:owl-thing
 requires:
   - urn:ngm:class:network-layer
   - urn:ngm:class:hardware-layer

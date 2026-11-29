@@ -4,7 +4,7 @@ type: Class
 title: Closed World Assumption
 resource: urn:ngm:class:closed-world-assumption
 domain: artificial-intelligence
-description: "The Closed World Assumption (CWA) is the presumption that any statement not known to be true is false, treating the knowledge base as a complete description of the world. It is foundational to database query semantics, logic programming, and negation as failure, where the absence of a fact licenses inferring its negation. CWA simplifies reasoning over finite, curated domains but breaks down where "
+description: The Closed World Assumption (CWA) is a convention in knowledge representation and database theory under which any statement that cannot be shown to follow from a knowledge base is taken to be false. It lets a system treat its stored facts as a complete description of its domain, so that failing to find a fact licenses a negative conclusion. It underlies relational query answering, negation as fail
 maturity: established
 quality: 0.92
 is-a:
@@ -94,9 +94,9 @@ relatedTo:
   - urn:ngm:class:database-theory
   - urn:ngm:class:retrieval-augmented-generation
   - urn:ngm:class:large-language-model
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:27:59Z"}
 ---
 
 # Closed World Assumption
 
-The Closed World Assumption (CWA) is the presumption that any statement not known to be true is false, treating the knowledge base as a complete description of the world. It is foundational to database query semantics, logic programming, and negation as failure, where the absence of a fact licenses inferring its negation. CWA simplifies reasoning over finite, curated domains but breaks down where information is incomplete.
+The Closed World Assumption (CWA) is a convention in knowledge representation and database theory under which any statement that cannot be shown to follow from a knowledge base is taken to be false. It lets a system treat its stored facts as a complete description of its domain, so that failing to find a fact licenses a negative conclusion. It underlies relational query answering, negation as failure in logic programming, and constraint validation in RDF.

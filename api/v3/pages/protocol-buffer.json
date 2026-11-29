@@ -50,8 +50,8 @@
         "label": "Data Format"
       },
       {
-        "id": "urn:ngm:class:data-serialization",
-        "label": "Data Serialization"
+        "id": "urn:ngm:class:serialisation",
+        "label": "Serialisation"
       }
     ],
     "contrastsWith": [
@@ -77,10 +77,6 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:data-format",
-        "label": "Data Format"
-      },
-      {
         "id": "urn:ngm:class:xml",
         "label": "XML"
       },
@@ -89,8 +85,8 @@
         "label": "Schema Registry"
       },
       {
-        "id": "urn:ngm:class:data-serialization",
-        "label": "Data Serialization"
+        "id": "urn:ngm:class:serialisation",
+        "label": "Serialisation"
       }
     ]
   },
@@ -309,6 +305,10 @@
       {
         "id": "urn:ngm:class:data-validation",
         "label": "Data Validation"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -363,8 +363,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [

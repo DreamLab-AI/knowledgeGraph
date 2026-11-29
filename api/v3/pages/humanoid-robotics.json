@@ -133,8 +133,8 @@
         "label": "Embodied AI"
       },
       {
-        "id": "urn:ngm:class:robot-perception",
-        "label": "Robot Perception"
+        "id": "urn:ngm:class:robotics-perception",
+        "label": "Robotics Perception"
       },
       {
         "id": "urn:ngm:class:tactile-sensing",
@@ -245,8 +245,12 @@
         "label": "Vision System"
       },
       {
-        "id": "urn:ngm:class:proprioceptive-sensing",
-        "label": "Proprioceptive Sensing"
+        "id": "urn:ngm:class:proprioception",
+        "label": "Proprioception"
+      },
+      {
+        "id": "urn:ngm:class:proprioceptive-sensor",
+        "label": "Proprioceptive Sensor"
       },
       {
         "id": "urn:ngm:class:series-elastic-actuator",
@@ -263,10 +267,6 @@
       {
         "id": "urn:ngm:class:perception-module",
         "label": "Perception Module"
-      },
-      {
-        "id": "urn:ngm:class:planning-module",
-        "label": "Planning Module"
       }
     ],
     "requires": [
@@ -291,16 +291,16 @@
         "label": "Power Management"
       },
       {
+        "id": "urn:ngm:class:real-time-control-loop",
+        "label": "Real-Time Control Loop"
+      },
+      {
         "id": "urn:ngm:class:real-time-computing",
         "label": "Real-Time Computing"
       },
       {
         "id": "urn:ngm:class:sensor-fusion",
         "label": "Sensor Fusion"
-      },
-      {
-        "id": "urn:ngm:class:state-estimation",
-        "label": "State Estimation"
       }
     ],
     "enables": [
@@ -355,8 +355,8 @@
         "label": "Natural Language Processing"
       },
       {
-        "id": "urn:ngm:class:real-time-operating-systems",
-        "label": "Real-Time Operating Systems"
+        "id": "urn:ngm:class:real-time-operating-system",
+        "label": "Real-Time Operating System"
       },
       {
         "id": "urn:ngm:class:rigid-body-dynamics",
@@ -381,7 +381,7 @@
         "label": "Reinforcement Learning"
       },
       {
-        "id": "urn:ngm:class:series-elastic-actuation",
+        "id": "urn:ngm:class:series-elastic-actuator",
         "label": "Series Elastic Actuation"
       },
       {
@@ -469,8 +469,8 @@
         "label": "Association Rule Learning"
       },
       {
-        "id": "urn:ngm:class:data-governance",
-        "label": "Data Governance"
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
       }
     ],
     "uses": [
@@ -491,8 +491,8 @@
         "label": "Physics Simulation"
       },
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
       },
       {
         "id": "urn:ngm:class:transformer-architecture",
@@ -503,8 +503,8 @@
         "label": "Computer Vision"
       },
       {
-        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
-        "label": "Simultaneous Localisation and Mapping"
+        "id": "urn:ngm:class:contrastive-learning",
+        "label": "Contrastive Learning"
       }
     ],
     "supports": [
@@ -599,20 +599,20 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:agent-frameworks",
-        "label": "Agent Frameworks"
+        "id": "urn:ngm:class:agent",
+        "label": "Agent"
       },
       {
-        "id": "urn:ngm:class:agents",
-        "label": "Agents"
+        "id": "urn:ngm:class:agent-frameworks",
+        "label": "Agent Frameworks"
       },
       {
         "id": "urn:ngm:class:ai-adoption",
         "label": "AI Adoption"
       },
       {
-        "id": "urn:ngm:class:ai-risks",
-        "label": "AI Risks"
+        "id": "urn:ngm:class:ai-risk",
+        "label": "AI Risk"
       },
       {
         "id": "urn:ngm:class:brain-computer-interfaces",

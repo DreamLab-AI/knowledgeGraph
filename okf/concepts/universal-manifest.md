@@ -14,15 +14,12 @@ hasPart:
   - urn:ngm:class:asset-registry
   - urn:ngm:class:identity-credentials
   - urn:ngm:class:permission-grants
-  - urn:ngm:class:provenance
   - urn:ngm:class:relationship-graph
 requires:
   - urn:ngm:class:cryptographic-signature
   - urn:ngm:class:decentralised-identifier
   - urn:ngm:class:verifiable-credentials
   - urn:ngm:class:metadata-schema
-  - urn:ngm:class:decentralised-identifier
-  - urn:ngm:class:verifiable-credentials
 enables:
   - urn:ngm:class:asset-interoperability
   - urn:ngm:class:avatar-portability

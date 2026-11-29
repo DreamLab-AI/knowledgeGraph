@@ -30,7 +30,7 @@ bridgesTo:
   - urn:ngm:class:agentic-workflow
   - urn:ngm:class:autonomous-agent
 uses:
-  - urn:ngm:class:software-development-process
+  - urn:ngm:class:software-development
   - urn:ngm:class:machine-learning
   - urn:ngm:class:natural-language-processing
 supports:

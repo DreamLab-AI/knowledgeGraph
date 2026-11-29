@@ -4,7 +4,7 @@ type: Class
 title: Semantic Search
 resource: urn:ngm:class:semantic-search
 domain: artificial-intelligence
-description: Semantic search is a retrieval paradigm that understands the meaning and intent of queries and documents rather than relying solely on lexical keyword overlap, deploying continuous vector representations of text—produced by neural encoder models that compress sentences into dense embedding spaces...
+description: Semantic search is an information retrieval technique that returns results by the meaning and intent of a query rather than by literal word overlap. It typically encodes queries and documents as dense embedding vectors with a language model and ranks documents by vector similarity found through nearest-neighbour search. It handles synonyms and paraphrases well but can miss exact identifiers and ra
 maturity: established
 quality: 0.52
 is-a:
@@ -17,20 +17,18 @@ is-a:
 hasPart:
   - urn:ngm:class:nearest-neighbor-search
   - urn:ngm:class:embedding-model
-  - urn:ngm:class:hybrid-retrieval
+  - urn:ngm:class:hybrid-search
   - urn:ngm:class:inverted-index
   - urn:ngm:class:query-encoder
-  - urn:ngm:class:reranker
+  - urn:ngm:class:reranking
   - urn:ngm:class:vector-index
   - urn:ngm:class:document-encoder
-  - urn:ngm:class:nearest-neighbor-search
 requires:
   - urn:ngm:class:benchmark-evaluation
   - urn:ngm:class:language-model
   - urn:ngm:class:query-understanding
   - urn:ngm:class:text-embeddings
   - urn:ngm:class:vector-database
-  - urn:ngm:class:benchmark-evaluation
 enables:
   - urn:ngm:class:document-retrieval
   - urn:ngm:class:enterprise-search
@@ -42,7 +40,7 @@ dependsOn:
   - urn:ngm:class:transformer-architecture
   - urn:ngm:class:bert
   - urn:ngm:class:contrastive-learning
-  - urn:ngm:class:embeddings
+  - urn:ngm:class:embedding
   - urn:ngm:class:nearest-neighbor-search
 implements:
   - urn:ngm:class:bm25
@@ -50,14 +48,15 @@ implements:
   - urn:ngm:class:dense-retrieval
   - urn:ngm:class:hnsw-index
   - urn:ngm:class:reciprocal-rank-fusion
-  - urn:ngm:class:bi-encoder-architecture
+  - urn:ngm:class:bi-encoder
   - urn:ngm:class:colbert-late-interaction
 contrastsWith:
   - urn:ngm:class:keyword-search
   - urn:ngm:class:bm25
-  - urn:ngm:class:tf-idf-retrieval
+  - urn:ngm:class:tf-idf
   - urn:ngm:class:boolean-retrieval
   - urn:ngm:class:inverted-index-search
+  - urn:ngm:class:full-text-search
 bridgesTo:
   - urn:ngm:class:knowledge-retrieval
 uses:
@@ -75,7 +74,6 @@ supports:
   - urn:ngm:class:retrieval-augmented-generation
   - urn:ngm:class:question-answering
   - urn:ngm:class:e-commerce-search
-  - urn:ngm:class:information-retrieval
   - urn:ngm:class:legal-document-retrieval
 standardizedBy:
   - urn:ngm:class:beir-benchmark
@@ -90,10 +88,11 @@ relatedTo:
   - urn:ngm:class:large-language-model
   - urn:ngm:class:multimodal-ai-architecture-ai
   - urn:ngm:class:question-answering
-  - urn:ngm:class:knowledge-graphs
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:vector-search
+  - urn:ngm:class:hybrid-search
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Semantic Search
 
-Semantic search is a retrieval paradigm that understands the meaning and intent of queries and documents rather than relying solely on lexical keyword overlap, deploying continuous vector representations of text—produced by neural encoder models that compress sentences into dense embedding spaces...
+Semantic search is an information retrieval technique that returns results by the meaning and intent of a query rather than by literal word overlap. It typically encodes queries and documents as dense embedding vectors with a language model and ranks documents by vector similarity found through nearest-neighbour search. It handles synonyms and paraphrases well but can miss exact identifiers and rare terms, so it is often combined with keyword methods such as BM25 in hybrid retrieval.

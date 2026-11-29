@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Structured Output
 resource: urn:ngm:class:structured-output
-domain: ai
+domain: artificial-intelligence
 description: Structured output is a technique for constraining a language model to emit responses that conform to a predefined schema such as JSON, a regular grammar, or a typed object. It is enforced through prompt instructions, constrained decoding, or function-calling interfaces so that downstream systems can parse results reliably. Structured output bridges free-form generation and deterministic software b
 maturity: established
 quality: 0.72

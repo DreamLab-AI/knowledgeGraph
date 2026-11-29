@@ -11,7 +11,7 @@ is-a:
   - urn:ngm:class:neural-network-component
 requires:
   - urn:ngm:class:token-embedding
-  - urn:ngm:class:transformer
+  - urn:ngm:class:transformer-architecture
 enables:
   - urn:ngm:class:semantic-search
   - urn:ngm:class:vector-database

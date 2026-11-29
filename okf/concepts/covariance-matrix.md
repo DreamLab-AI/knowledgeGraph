@@ -4,7 +4,7 @@ type: Class
 title: Covariance Matrix
 resource: urn:ngm:class:covariance-matrix
 domain: machine-learning
-description: A covariance matrix is a square symmetric positive semi-definite matrix whose (i,j) entry is the covariance between the i-th and j-th components of a multivariate random variable, with variances on the main diagonal. It completely characterises the second-order statistics and linear dependence structure of a multivariate distribution, and — together with the mean vector — fully specifies a multiva
+description: "A covariance matrix is the square, symmetric, positive semi-definite matrix whose entry in row i and column j is the covariance between the i-th and j-th components of a random vector, with the variances on its diagonal. It captures the second-order structure of a multivariate distribution: the spread of each variable and the linear co-movement between pairs. Together with the mean vector it fully"
 maturity: established
 quality: 0.9
 is-a:
@@ -26,9 +26,11 @@ enables:
   - urn:ngm:class:whitening
   - urn:ngm:class:factor-analysis
   - urn:ngm:class:portfolio-optimisation
+  - urn:ngm:class:uncertainty-propagation
 dependsOn:
   - urn:ngm:class:gaussian-distribution
   - urn:ngm:class:random-variable
+  - urn:ngm:class:kernel-function
 implements:
   - urn:ngm:class:maximum-likelihood-estimation
   - urn:ngm:class:expectation-maximisation
@@ -49,7 +51,7 @@ supports:
   - urn:ngm:class:sensor-fusion
   - urn:ngm:class:state-estimation
   - urn:ngm:class:extended-kalman-filter
-  - urn:ngm:class:slam
+  - urn:ngm:class:simultaneous-localisation-and-mapping
 standardizedBy:
   - urn:ngm:class:iso-iec-22989-2022
 partOf:
@@ -65,9 +67,9 @@ relatedTo:
   - urn:ngm:class:variational-autoencoder
   - urn:ngm:class:signal-processing
   - urn:ngm:class:data-preprocessing
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:45:00Z"}
 ---
 
 # Covariance Matrix
 
-A covariance matrix is a square symmetric positive semi-definite matrix whose (i,j) entry is the covariance between the i-th and j-th components of a multivariate random variable, with variances on the main diagonal. It completely characterises the second-order statistics and linear dependence structure of a multivariate distribution, and — together with the mean vector — fully specifies a multivariate Gaussian. The covariance matrix is central to multivariate statistics, machine learning, state estimation, signal processing, and finance, serving as the fundamental data structure for representing and propagating uncertainty in high-dimensional systems.
+A covariance matrix is the square, symmetric, positive semi-definite matrix whose entry in row i and column j is the covariance between the i-th and j-th components of a random vector, with the variances on its diagonal. It captures the second-order structure of a multivariate distribution: the spread of each variable and the linear co-movement between pairs. Together with the mean vector it fully specifies a multivariate Gaussian, and it underlies principal component analysis, state estimation, anomaly detection and portfolio risk.

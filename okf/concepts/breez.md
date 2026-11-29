@@ -20,7 +20,6 @@ enables:
 dependsOn:
   - urn:ngm:class:lightning-network
   - urn:ngm:class:bitcoin
-  - urn:ngm:class:bitcoin
 implements:
   - urn:ngm:class:lightning-service-provider
   - urn:ngm:class:just-in-time-liquidity
@@ -36,7 +35,6 @@ uses:
   - urn:ngm:class:submarine-swap
   - urn:ngm:class:lnurl
   - urn:ngm:class:greenlight
-  - urn:ngm:class:bolt-12
 relatedTo:
   - urn:ngm:class:phoenix-wallet
   - urn:ngm:class:lnd

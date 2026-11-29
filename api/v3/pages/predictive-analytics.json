@@ -65,10 +65,6 @@
       {
         "id": "urn:ngm:class:decision-support",
         "label": "Decision Support System"
-      },
-      {
-        "id": "urn:ngm:class:decision-support",
-        "label": "Decision Support System"
       }
     ],
     "dependsOn": [],
@@ -121,10 +117,6 @@
       {
         "id": "urn:ngm:class:time-series-analysis",
         "label": "Time-Series Analysis"
-      },
-      {
-        "id": "urn:ngm:class:regression",
-        "label": "Regression Analysis"
       }
     ],
     "supports": [],
@@ -141,8 +133,8 @@
         "label": "Exploratory Data Analysis"
       },
       {
-        "id": "urn:ngm:class:model-inference",
-        "label": "Model Inference"
+        "id": "urn:ngm:class:inference",
+        "label": "Inference"
       },
       {
         "id": "urn:ngm:class:natural-language-processing",

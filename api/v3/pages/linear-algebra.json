@@ -20,10 +20,6 @@
     {
       "id": "urn:ngm:class:ai-research-area",
       "label": "AI Research Area"
-    },
-    {
-      "id": "urn:ngm:class:owl-thing",
-      "label": "owl:Thing"
     }
   ],
   "entityType": "Class",
@@ -86,10 +82,6 @@
       {
         "id": "urn:ngm:class:regression",
         "label": "Least Squares Regression"
-      },
-      {
-        "id": "urn:ngm:class:computer-vision-domain",
-        "label": "Computer Vision Domain"
       }
     ],
     "dependsOn": [],
@@ -301,12 +293,16 @@
   ],
   "backlinks": [
     {
+      "slug": "3-d-gaussian-splatting",
+      "label": "3D Gaussian Splatting"
+    },
+    {
       "slug": "applied-mathematics",
       "label": "Applied Mathematics"
     },
     {
-      "slug": "attention",
-      "label": "Attention"
+      "slug": "attention-mechanism",
+      "label": "Attention Mechanism"
     },
     {
       "slug": "clustering",
@@ -345,20 +341,20 @@
       "label": "Differential Equations"
     },
     {
-      "slug": "dynamical-systems-theory",
-      "label": "Dynamical Systems Theory"
+      "slug": "dynamical-systems",
+      "label": "Dynamical Systems"
     },
     {
       "slug": "feed-forward-network",
       "label": "Feed Forward Network"
     },
     {
-      "slug": "force-control",
-      "label": "Force Control"
+      "slug": "fluid-dynamics",
+      "label": "Fluid Dynamics"
     },
     {
-      "slug": "gaussian-splatting",
-      "label": "Gaussian Splatting"
+      "slug": "force-control",
+      "label": "Force Control"
     },
     {
       "slug": "graph-theory",
@@ -379,6 +375,14 @@
     {
       "slug": "linear",
       "label": "Linear"
+    },
+    {
+      "slug": "lyapunov-stability-theory",
+      "label": "Lyapunov Stability Theory"
+    },
+    {
+      "slug": "mathematics",
+      "label": "Mathematics"
     },
     {
       "slug": "model-based-control",
@@ -409,6 +413,10 @@
       "label": "Rendering Pipeline"
     },
     {
+      "slug": "siam",
+      "label": "SIAM"
+    },
+    {
       "slug": "scene-capture-and-reconstruction",
       "label": "Scene Capture and Reconstruction"
     },
@@ -417,8 +425,8 @@
       "label": "Stochastic Process"
     },
     {
-      "slug": "transformers",
-      "label": "Transformers"
+      "slug": "transformer-architecture",
+      "label": "Transformer Architecture"
     }
   ],
   "reviewBinding": {

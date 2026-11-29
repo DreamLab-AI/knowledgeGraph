@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Planning Module
 resource: urn:ngm:class:planning-module
-domain: ai
+domain: artificial-intelligence
 description: A planning module is a software component within an autonomous system or AI agent responsible for generating sequences of actions to achieve specified goals, given a model of the current world state, available actions, and constraints. It translates high-level objectives into concrete executable task sequences, integrating deliberative reasoning, motion planning, and contingency handling. Planning
 maturity: established
 quality: 0.8

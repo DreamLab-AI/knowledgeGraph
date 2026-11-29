@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Treasury management in Blockchain Network|blockchain and DAO|decentralised autonomous organisation (DAO) contexts encompasses the governance-directed custody, allocation, diversification, yield generation, and reporting of organisational funds held in Smart Contract|smart contract-con...",
+  "definition": "Treasury management is the oversight of an organisation's financial resources (cash, assets and liabilities) to meet its obligations and strategic objectives, covering liquidity, investment, borrowing and financial risk. In the blockchain domain the same function is applied to the reserves of DAOs, protocols and crypto-holding companies, where allocation and spending decisions run through token-holder governance and multisig custody, and holdings are visible on public ledgers.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:bc-governance-and-regulation",
@@ -60,8 +60,8 @@
         "label": "Grant Programs"
       },
       {
-        "id": "urn:ngm:class:multisig-wallet",
-        "label": "Multisig Wallet"
+        "id": "urn:ngm:class:multi-signature-wallet",
+        "label": "Multi-Signature Wallet"
       },
       {
         "id": "urn:ngm:class:protocol-owned-liquidity",
@@ -80,14 +80,6 @@
         "label": "Yield Strategy"
       },
       {
-        "id": "urn:ngm:class:grant-program",
-        "label": "Grant Program"
-      },
-      {
-        "id": "urn:ngm:class:yield-generation",
-        "label": "Yield Strategy"
-      },
-      {
         "id": "urn:ngm:class:rwa-allocation",
         "label": "RWA Allocation"
       },
@@ -98,6 +90,10 @@
       {
         "id": "urn:ngm:class:token-buyback",
         "label": "Token Buyback"
+      },
+      {
+        "id": "urn:ngm:class:liquidity-management",
+        "label": "Liquidity Management"
       }
     ],
     "requires": [
@@ -132,10 +128,6 @@
       {
         "id": "urn:ngm:class:token-valuation",
         "label": "Token Valuation"
-      },
-      {
-        "id": "urn:ngm:class:risk-management-framework",
-        "label": "Risk Framework"
       }
     ],
     "enables": [
@@ -228,14 +220,6 @@
         "label": "Tiered Governance Model"
       },
       {
-        "id": "urn:ngm:class:multisignature",
-        "label": "Multi-Signature Custody"
-      },
-      {
-        "id": "urn:ngm:class:governance-model",
-        "label": "Tiered Governance Model"
-      },
-      {
         "id": "urn:ngm:class:dollar-cost-averaging",
         "label": "Dollar-Cost Averaging"
       },
@@ -246,10 +230,6 @@
       {
         "id": "urn:ngm:class:rwa-integration",
         "label": "RWA Integration"
-      },
-      {
-        "id": "urn:ngm:class:protocol-owned-liquidity",
-        "label": "Protocol-Owned Liquidity Bonding"
       },
       {
         "id": "urn:ngm:class:delegated-treasury-management",
@@ -334,18 +314,6 @@
         "label": "Snapshot Voting"
       },
       {
-        "id": "urn:ngm:class:gnosis-safe",
-        "label": "Safe Multisig"
-      },
-      {
-        "id": "urn:ngm:class:pendle",
-        "label": "Pendle Finance"
-      },
-      {
-        "id": "urn:ngm:class:lido",
-        "label": "Lido Finance"
-      },
-      {
         "id": "urn:ngm:class:coinshift",
         "label": "Coinshift"
       },
@@ -380,10 +348,6 @@
         "label": "Protocol Sustainability"
       },
       {
-        "id": "urn:ngm:class:decentralised-finance",
-        "label": "DeFi Ecosystem"
-      },
-      {
         "id": "urn:ngm:class:ecosystem-grants",
         "label": "Ecosystem Grants"
       },
@@ -402,8 +366,8 @@
         "label": "FASB ASU 2023-08"
       },
       {
-        "id": "urn:ngm:class:mi-ca-regulation",
-        "label": "MiCA Regulation"
+        "id": "urn:ngm:class:mi-ca",
+        "label": "MiCA"
       },
       {
         "id": "urn:ngm:class:sec-form-8-k",
@@ -412,10 +376,6 @@
       {
         "id": "urn:ngm:class:gaap-fair-value-accounting",
         "label": "GAAP Fair Value Accounting"
-      },
-      {
-        "id": "urn:ngm:class:dao-legal-structures",
-        "label": "DAO Legal Frameworks"
       },
       {
         "id": "urn:ngm:class:aicpa-digital-asset-practice-aid-2022",
@@ -461,16 +421,16 @@
         "label": "MicroStrategy"
       },
       {
-        "id": "urn:ngm:class:olympusdao",
-        "label": "OlympusDAO"
-      },
-      {
         "id": "urn:ngm:class:enzyme-finance",
         "label": "Enzyme Finance"
       },
       {
         "id": "urn:ngm:class:metaplanet",
         "label": "Metaplanet"
+      },
+      {
+        "id": "urn:ngm:class:dao-treasury",
+        "label": "Dao Treasury"
       }
     ]
   },
@@ -526,9 +486,9 @@
       "slug": "common-pool-resources"
     },
     {
-      "id": "urn:ngm:class:distributed-systems",
-      "label": "Distributed Systems",
-      "slug": "distributed-systems"
+      "id": "urn:ngm:class:distributed-system",
+      "label": "Distributed System",
+      "slug": "distributed-system"
     },
     {
       "id": "urn:ngm:class:governance",
@@ -551,14 +511,14 @@
       "slug": "coordination-mechanisms"
     },
     {
-      "id": "urn:ngm:class:digital-infrastructure",
-      "label": "Digital Infrastructure",
-      "slug": "digital-infrastructure"
-    },
-    {
       "id": "urn:ngm:class:economics",
       "label": "Economics",
       "slug": "economics"
+    },
+    {
+      "id": "urn:ngm:class:infra-computing-and-cloud",
+      "label": "Computing and Cloud",
+      "slug": "infra-computing-and-cloud"
     },
     {
       "id": "urn:ngm:class:infra-legal-and-regulatory",
@@ -599,11 +559,6 @@
       "id": "urn:ngm:class:information-theory",
       "label": "Information Theory",
       "slug": "information-theory"
-    },
-    {
-      "id": "urn:ngm:class:infra-computing-and-cloud",
-      "label": "Computing and Cloud",
-      "slug": "infra-computing-and-cloud"
     },
     {
       "id": "urn:ngm:class:infrastructure",
@@ -695,6 +650,10 @@
         "label": "Governance Token"
       },
       {
+        "id": "urn:ngm:class:aml-kyc-compliance",
+        "label": "AML KYC Compliance"
+      },
+      {
         "id": "urn:ngm:class:analytics-tools",
         "label": "Analytics Tools"
       },
@@ -709,10 +668,6 @@
       {
         "id": "urn:ngm:class:fiduciary-duty",
         "label": "Fiduciary Duty"
-      },
-      {
-        "id": "urn:ngm:class:kyc-aml",
-        "label": "KYC/AML"
       }
     ],
     "enables": [
@@ -737,16 +692,16 @@
         "label": "Institutional Investment"
       },
       {
-        "id": "urn:ngm:class:portfolio-optimization",
-        "label": "Portfolio Optimization"
+        "id": "urn:ngm:class:portfolio-optimisation",
+        "label": "Portfolio Optimisation"
+      },
+      {
+        "id": "urn:ngm:class:blockchain-provenance",
+        "label": "Blockchain Provenance"
       },
       {
         "id": "urn:ngm:class:cryptocurrency",
         "label": "Cryptocurrency"
-      },
-      {
-        "id": "urn:ngm:class:decentralised-finance",
-        "label": "Decentralised Finance"
       }
     ],
     "dependsOn": [
@@ -767,20 +722,20 @@
         "label": "Regulatory Framework"
       },
       {
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
+      },
+      {
+        "id": "urn:ngm:class:coordination-mechanisms",
+        "label": "Coordination Mechanism"
+      },
+      {
         "id": "urn:ngm:class:legitimacy",
         "label": "Legitimacy"
       },
       {
-        "id": "urn:ngm:class:social-contract",
-        "label": "Social Contract"
-      },
-      {
-        "id": "urn:ngm:class:decentralised-finance",
-        "label": "Decentralised Finance"
-      },
-      {
-        "id": "urn:ngm:class:tokenomics",
-        "label": "Tokenomics"
+        "id": "urn:ngm:class:reputation-system",
+        "label": "Reputation System"
       }
     ],
     "implements": [
@@ -789,32 +744,32 @@
         "label": "Liquid Democracy"
       },
       {
-        "id": "urn:ngm:class:dao-governance",
-        "label": "DAO Governance"
-      },
-      {
-        "id": "urn:ngm:class:decentralisation",
-        "label": "Decentralisation"
+        "id": "urn:ngm:class:autonomous-governance",
+        "label": "Autonomous Governance"
       },
       {
         "id": "urn:ngm:class:conviction-voting",
         "label": "Conviction Voting"
       },
       {
-        "id": "urn:ngm:class:decentralised-autonomous-organisation",
-        "label": "Decentralised Autonomous Organisation"
+        "id": "urn:ngm:class:dao-governance-standards",
+        "label": "DAO Governance Standards"
+      },
+      {
+        "id": "urn:ngm:class:distributed-governance",
+        "label": "Distributed Governance"
       },
       {
         "id": "urn:ngm:class:futarchy",
         "label": "Futarchy"
       },
       {
-        "id": "urn:ngm:class:holographic-consensus",
-        "label": "Holographic Consensus"
+        "id": "urn:ngm:class:polycentric-governance",
+        "label": "Polycentric Governance"
       },
       {
-        "id": "urn:ngm:class:optimistic-governance",
-        "label": "Optimistic Governance"
+        "id": "urn:ngm:class:dao-governance",
+        "label": "DAO Governance"
       }
     ],
     "contrastsWith": [
@@ -831,24 +786,24 @@
         "label": "Self-Custody"
       },
       {
-        "id": "urn:ngm:class:centralised-control",
-        "label": "Centralised Control"
+        "id": "urn:ngm:class:centralised-database",
+        "label": "Centralised Database"
+      },
+      {
+        "id": "urn:ngm:class:traditional-financial-system",
+        "label": "Traditional Financial System"
+      },
+      {
+        "id": "urn:ngm:class:representative-democracy",
+        "label": "Representative Democracy"
+      },
+      {
+        "id": "urn:ngm:class:technocracy",
+        "label": "Technocracy"
       },
       {
         "id": "urn:ngm:class:traditional-corporation",
         "label": "Traditional Corporation"
-      },
-      {
-        "id": "urn:ngm:class:benevolent-dictatorship",
-        "label": "Benevolent Dictatorship"
-      },
-      {
-        "id": "urn:ngm:class:delegated-proof-of-stake",
-        "label": "Delegated Proof of Stake"
-      },
-      {
-        "id": "urn:ngm:class:hierarchical-organisation",
-        "label": "Hierarchical Organisation"
       }
     ],
     "bridgesTo": [
@@ -877,12 +832,12 @@
         "label": "Decentralised Autonomous Organisation"
       },
       {
-        "id": "urn:ngm:class:non-fungible-token",
-        "label": "Non-Fungible Token"
+        "id": "urn:ngm:class:nft",
+        "label": "NFT"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       }
     ],
     "uses": [
@@ -903,26 +858,42 @@
         "label": "Decentralised Finance"
       },
       {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       },
       {
         "id": "urn:ngm:class:tokenization",
         "label": "Tokenization"
       },
       {
-        "id": "urn:ngm:class:multisig-wallet",
-        "label": "Multisig Wallet"
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
       },
       {
-        "id": "urn:ngm:class:quadratic-voting",
-        "label": "Quadratic Voting"
+        "id": "urn:ngm:class:cryptographic-hash",
+        "label": "Cryptographic Hash"
       }
     ],
     "supports": [
       {
+        "id": "urn:ngm:class:ai-governance-framework",
+        "label": "AI Governance Framework"
+      },
+      {
+        "id": "urn:ngm:class:algorithmic-governance",
+        "label": "Algorithmic Governance"
+      },
+      {
+        "id": "urn:ngm:class:community-detection",
+        "label": "Community Detection"
+      },
+      {
         "id": "urn:ngm:class:decentralised-autonomous-organisation",
         "label": "Decentralised Autonomous Organisation"
+      },
+      {
+        "id": "urn:ngm:class:digital-public-infrastructure",
+        "label": "Digital Public Infrastructure"
       },
       {
         "id": "urn:ngm:class:open-source",
@@ -935,25 +906,25 @@
       {
         "id": "urn:ngm:class:distributed-collaboration",
         "label": "Distributed Collaboration"
-      },
-      {
-        "id": "urn:ngm:class:open-source-governance",
-        "label": "Open Source Governance"
-      },
-      {
-        "id": "urn:ngm:class:edge-computing",
-        "label": "Edge Computing"
-      },
-      {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
-      },
-      {
-        "id": "urn:ngm:class:stream-processing",
-        "label": "Stream Processing"
       }
     ],
     "standardizedBy": [
+      {
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
+      },
+      {
+        "id": "urn:ngm:class:dao-governance-standards",
+        "label": "DAO Governance Standards"
+      },
+      {
+        "id": "urn:ngm:class:iso-37001-anti-bribery-management",
+        "label": "ISO 37001 Anti-Bribery Management"
+      },
+      {
+        "id": "urn:ngm:class:w3c-decentralized-governance",
+        "label": "W3C Decentralized Governance"
+      },
       {
         "id": "urn:ngm:class:erc-20",
         "label": "ERC-20"
@@ -969,22 +940,6 @@
       {
         "id": "urn:ngm:class:oecd-ai-principles",
         "label": "OECD Principles on AI"
-      },
-      {
-        "id": "urn:ngm:class:cobit",
-        "label": "COBIT"
-      },
-      {
-        "id": "urn:ngm:class:itil",
-        "label": "ITIL"
-      },
-      {
-        "id": "urn:ngm:class:togaf",
-        "label": "TOGAF"
-      },
-      {
-        "id": "urn:ngm:class:cloud-native-computing-foundation",
-        "label": "Cloud Native Computing Foundation"
       }
     ],
     "partOf": [
@@ -997,8 +952,20 @@
         "label": "Decentralised Governance"
       },
       {
+        "id": "urn:ngm:class:digital-public-infrastructure",
+        "label": "Digital Public Infrastructure"
+      },
+      {
         "id": "urn:ngm:class:institutional-design",
         "label": "Institutional Design"
+      },
+      {
+        "id": "urn:ngm:class:platform-cooperative",
+        "label": "Platform Cooperative"
+      },
+      {
+        "id": "urn:ngm:class:virtual-community-platform",
+        "label": "Virtual Community Platform"
       },
       {
         "id": "urn:ngm:class:decentralisation",
@@ -1007,14 +974,6 @@
       {
         "id": "urn:ngm:class:cloud-computing",
         "label": "Cloud Computing"
-      },
-      {
-        "id": "urn:ngm:class:computing-infrastructure",
-        "label": "Computing Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:artificial-intelligence",
-        "label": "Artificial Intelligence"
       }
     ],
     "relatedTo": [
@@ -1035,8 +994,8 @@
         "label": "DeFi Protocol"
       },
       {
-        "id": "urn:ngm:class:token-economics",
-        "label": "Token Economics"
+        "id": "urn:ngm:class:tokenomics",
+        "label": "Tokenomics"
       },
       {
         "id": "urn:ngm:class:exchange-traded-fund",
@@ -1047,8 +1006,8 @@
         "label": "Staking"
       },
       {
-        "id": "urn:ngm:class:metagovernance",
-        "label": "Metagovernance"
+        "id": "urn:ngm:class:bitcoin",
+        "label": "Bitcoin"
       }
     ]
   },
@@ -1242,16 +1201,16 @@
       "label": "Metaplanet"
     },
     {
-      "slug": "mi-ca-regulation",
-      "label": "MiCA Regulation"
+      "slug": "mi-ca",
+      "label": "MiCA"
     },
     {
       "slug": "multi-signature-custody",
       "label": "Multi-Signature Custody"
     },
     {
-      "slug": "multisig-wallet",
-      "label": "Multisig Wallet"
+      "slug": "multi-signature-wallet",
+      "label": "Multi-Signature Wallet"
     },
     {
       "slug": "mutual-fund",
@@ -1418,10 +1377,6 @@
       "label": "DAO"
     },
     {
-      "slug": "decentralised-autonomous-organisation",
-      "label": "DAO"
-    },
-    {
       "slug": "dao-governance",
       "label": "DAO Governance"
     },
@@ -1454,10 +1409,6 @@
       "label": "Smart Contract"
     },
     {
-      "slug": "smart-contract",
-      "label": "Smart Contract"
-    },
-    {
       "slug": "snapshot-voting",
       "label": "Snapshot Voting"
     },
@@ -1472,8 +1423,8 @@
       "label": "Climate Action DAO"
     },
     {
-      "slug": "community-governance-model",
-      "label": "Community Governance Model"
+      "slug": "community-governance",
+      "label": "Community Governance"
     },
     {
       "slug": "dao-analytics",
@@ -1532,5 +1483,122 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "afp-treasury-management",
+      "rel": "reference",
+      "resource": "https://www.financialprofessionals.org/glossary/treasury-management"
+    },
+    {
+      "id": "afp-cash-management",
+      "rel": "reference",
+      "resource": "https://www.financialprofessionals.org/glossary/cash-management"
+    },
+    {
+      "id": "fasb-asu-2023-08",
+      "rel": "standard",
+      "resource": "https://asc.fasb.org/layoutComponents/getPdf?isSitesBucket=true&fileName=ASU_2023_08.pdf"
+    },
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://tdmm.io/insights/blog/crypto-treasury-management-best-practices-2026/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.panaprium.com/blogs/i/dao-treasury-diversification-beyond-native-token"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://discuss.ens.domains/t/endowment-monthly-reports/17614/42"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.onchainatlas.org/olympusdao/history/"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.onchainatlas.org/olympus-forks/history/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://discuss.ens.domains/t/karpatkey-2023-review-for-the-ens-endowment/18656"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://discuss.ens.domains/t/social-endowment-initial-conditions-required-steps/15684"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.karpatkey.com/projects/ens"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://docs.zodiac.eco/developers/roles"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://discuss.ens.domains/c/meta-governance/treasury-management/64"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://discuss.ens.domains/t/endowment-monthly-reports/17614/42?section=security"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/abs/10.1287/mnsc.2019.3337"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://narrativegoldmine.com/notes/pages/DAO-Tooling"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://vote.uniswapfoundation.org/proposals/93"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://cointelegraph.com/news/uniswap-executes-100m-uni-burn-after-fee-switch-approval"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://blockchainreporter.net/bitcoin-treasury-companies/"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://castlelabs.io/research/crypto-treasury-companies"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.galaxy.com/insights/research/digital-asset-treasury-companies"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://cryptobriefing.com/strategy-bitcoin-holdings-msci-index-removal/"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://iasplus.com/content/6ed7ffa5-cf68-4da6-ba0c-9776733988dc"
+    }
+  ]
 }

@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "System for recording and enforcing user permissions for data collection, processing, and sharing across metaverse platforms, ensuring compliance with privacy regulations and user autonomy.",
+  "definition": "Consent management is the set of processes and systems by which an organisation asks individuals for permission to collect and process their personal data, records the answer, enforces it in downstream processing, and lets the individual change or withdraw it. It turns the legal idea of consent into auditable records and runtime checks, so that each use of data can be traced to a valid, current permission.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:infra-legal-and-regulatory",
@@ -46,16 +46,12 @@
       {
         "id": "urn:ngm:class:permission-controller",
         "label": "Permission Controller"
-      },
-      {
-        "id": "urn:ngm:class:audit-logging",
-        "label": "Audit Logger"
       }
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:data-governance-framework",
-        "label": "Data Governance Framework"
+        "id": "urn:ngm:class:data-governance",
+        "label": "Data Governance"
       },
       {
         "id": "urn:ngm:class:privacy-policy",
@@ -99,18 +95,61 @@
       {
         "id": "urn:ngm:class:telecollaboration",
         "label": "Telecollaboration"
+      },
+      {
+        "id": "urn:ngm:class:access-control",
+        "label": "Access Control"
       }
     ],
     "uses": [],
-    "supports": [],
-    "standardizedBy": [],
+    "supports": [
+      {
+        "id": "urn:ngm:class:data-subject-rights",
+        "label": "Data Subject Rights"
+      },
+      {
+        "id": "urn:ngm:class:privacy-by-design",
+        "label": "Privacy By Design"
+      }
+    ],
+    "standardizedBy": [
+      {
+        "id": "urn:ngm:class:iso-29184",
+        "label": "ISO 29184"
+      }
+    ],
     "partOf": [
       {
         "id": "urn:ngm:class:etsi-domain-data-management-ethics",
         "label": "ETSI Domain: Data Management + Ethics"
       }
     ],
-    "relatedTo": []
+    "relatedTo": [
+      {
+        "id": "urn:ngm:class:informed-consent",
+        "label": "Informed Consent"
+      },
+      {
+        "id": "urn:ngm:class:granular-consent-control",
+        "label": "Granular Consent Control"
+      },
+      {
+        "id": "urn:ngm:class:user-consent-token",
+        "label": "User Consent Token"
+      },
+      {
+        "id": "urn:ngm:class:personal-data-store",
+        "label": "Personal Data Store"
+      },
+      {
+        "id": "urn:ngm:class:delegated-authorisation",
+        "label": "Delegated Authorisation"
+      },
+      {
+        "id": "urn:ngm:class:web-access-control",
+        "label": "Web Access Control"
+      }
+    ]
   },
   "inferredSuperClasses": [
     {
@@ -153,8 +192,8 @@
         "label": "GDPR Compliance"
       },
       {
-        "id": "urn:ngm:class:intellectual-property-rights-framework",
-        "label": "Intellectual Property Rights Framework"
+        "id": "urn:ngm:class:intellectual-property-rights",
+        "label": "Intellectual Property Rights"
       },
       {
         "id": "urn:ngm:class:legal-framework",
@@ -217,16 +256,16 @@
         "label": "Distributed Collaboration"
       },
       {
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
+      },
+      {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
       },
       {
         "id": "urn:ngm:class:spatial-computing",
         "label": "Spatial Computing"
-      },
-      {
-        "id": "urn:ngm:class:autonomous-system",
-        "label": "Autonomous System"
       }
     ],
     "contrastsWith": [
@@ -257,6 +296,12 @@
         "label": "Robotics"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:fault-tolerance",
@@ -277,8 +322,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -303,16 +348,16 @@
         "label": "Edge Computing"
       },
       {
-        "id": "urn:ngm:class:microservices",
-        "label": "Microservices"
+        "id": "urn:ngm:class:infra-computing-and-cloud",
+        "label": "Computing and Cloud"
       },
       {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
+        "id": "urn:ngm:class:infrastructure-as-code",
+        "label": "Infrastructure as Code"
       },
       {
-        "id": "urn:ngm:class:ai-technique",
-        "label": "AI Technique"
+        "id": "urn:ngm:class:kubernetes",
+        "label": "Kubernetes"
       }
     ]
   },
@@ -326,8 +371,8 @@
       "label": "Consent Registry"
     },
     {
-      "slug": "data-governance-framework",
-      "label": "Data Governance Framework"
+      "slug": "data-governance",
+      "label": "Data Governance"
     },
     {
       "slug": "data-privacy",
@@ -384,10 +429,6 @@
     {
       "slug": "right-to-be-forgotten",
       "label": "Right to be Forgotten"
-    },
-    {
-      "slug": "right-to-be-forgotten",
-      "label": "Right to Be Forgotten"
     },
     {
       "slug": "telecollaboration",
@@ -448,5 +489,37 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "gdpr-art7",
+      "rel": "standard",
+      "resource": "https://www.gdpr.org/regulation/article-7.html"
+    },
+    {
+      "id": "ec-legal-grounds",
+      "rel": "reference",
+      "resource": "https://commission.europa.eu/law/law-topic/data-protection/information-business-and-organisations/legal-grounds-processing-data_en"
+    },
+    {
+      "id": "ico-consent",
+      "rel": "reference",
+      "resource": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/lawful-basis/consent/how-should-we-obtain-record-and-manage-consent/"
+    },
+    {
+      "id": "iso-29184",
+      "rel": "standard",
+      "resource": "https://i2.saiglobal.com/mpc2v/preview/1201879877376.pdf?sku=1330326_SAIG_NSAI_NSAI_3280535"
+    },
+    {
+      "id": "kantara-consent-receipt",
+      "rel": "standard",
+      "resource": "https://kantara.atlassian.net/wiki/spaces/archive/pages/3508790/Consent+Receipt+Specification"
+    },
+    {
+      "id": "kuppingercole-consent",
+      "rel": "reference",
+      "resource": "https://www.kuppingercole.com/research/wp80425/technical-approaches-to-consent-management-and-dynamic-access-management-ping-identity"
+    }
+  ]
 }

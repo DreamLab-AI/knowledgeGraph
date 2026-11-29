@@ -4,7 +4,7 @@ type: Class
 title: Bias in Large Language Models
 resource: urn:ngm:class:bias-in-large-language-models
 domain: artificial-intelligence
-description: Bias in Large Language Models is the systematic skew in the outputs, representations, and decisions of transformer-based foundation models (GPT-4o/4.5, Claude 3.5/4 Sonnet/Opus, Gemini 1.5/2.0 Pro, Llama 3/4, Mistral Large, Qwen 2.5, DeepSeek-V3) toward particular social groups, viewpoints, langu...
+description: Bias in Large Language Models is the systematic skew in the outputs, representations and decisions of large language models towards or against particular social groups, viewpoints, languages and cultures, arising from the composition of training data, the pretraining objective, instruction tuning, preference-based fine-tuning and post-training filtering. It produces representational harms (stereot
 maturity: established
 quality: 0.52
 is-a:
@@ -13,7 +13,7 @@ is-a:
   - urn:ngm:class:sociotechnical-harm
   - urn:ngm:class:algorithmic-bias
   - urn:ngm:class:harmful-bias
-  - urn:ngm:class:ai-risks
+  - urn:ngm:class:ai-risk
   - urn:ngm:class:representational-harm
 hasPart:
   - urn:ngm:class:representational-bias
@@ -32,7 +32,6 @@ requires:
   - urn:ngm:class:tokeniser
   - urn:ngm:class:training-data-composition
   - urn:ngm:class:pretraining-corpus
-  - urn:ngm:class:reinforcement-learning-from-human-feedback
   - urn:ngm:class:instruction-tuning-dataset
   - urn:ngm:class:human-rater-pool
 enables:
@@ -48,6 +47,7 @@ dependsOn:
   - urn:ngm:class:reinforcement-learning-from-human-feedback
   - urn:ngm:class:supervised-fine-tuning
   - urn:ngm:class:neural-network-text-tokenisation
+  - urn:ngm:class:tokenization
 implements:
   - urn:ngm:class:preference-aggregation
   - urn:ngm:class:statistical-pattern-reproduction
@@ -81,23 +81,22 @@ standardizedBy:
   - urn:ngm:class:iso-iec-tr-24027
   - urn:ngm:class:neur-ips
   - urn:ngm:class:nist-ai-risk-management-framework
-  - urn:ngm:class:eu-ai-act
-  - urn:ngm:class:ico-ai-guidance
   - urn:ngm:class:facct
   - urn:ngm:class:aies
 relatedTo:
-  - urn:ngm:class:ai-fairness
+  - urn:ngm:class:fairness
   - urn:ngm:class:hallucination
   - urn:ngm:class:ai-alignment
   - urn:ngm:class:ai-ethics
-  - urn:ngm:class:ai-risks
   - urn:ngm:class:bias-detection-methods
   - urn:ngm:class:bias-mitigation-techniques
   - urn:ngm:class:constitutional-ai
-  - urn:ngm:class:ai-fairness
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:natural-language-processing
+  - urn:ngm:class:toxicity-detection
+  - urn:ngm:class:ai-model-card
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Bias in Large Language Models
 
-Bias in Large Language Models is the systematic skew in the outputs, representations, and decisions of transformer-based foundation models (GPT-4o/4.5, Claude 3.5/4 Sonnet/Opus, Gemini 1.5/2.0 Pro, Llama 3/4, Mistral Large, Qwen 2.5, DeepSeek-V3) toward particular social groups, viewpoints, langu...
+Bias in Large Language Models is the systematic skew in the outputs, representations and decisions of large language models towards or against particular social groups, viewpoints, languages and cultures, arising from the composition of training data, the pretraining objective, instruction tuning, preference-based fine-tuning and post-training filtering. It produces representational harms (stereotyping, denigration, erasure) and allocational harms (unequal treatment when the model feeds a decision), and is distinct from the statistical bias-variance trade-off.

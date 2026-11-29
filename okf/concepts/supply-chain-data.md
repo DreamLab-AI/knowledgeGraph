@@ -8,7 +8,7 @@ description: Supply chain data is the structured information captured as goods, 
 maturity: emerging
 quality: 0.62
 is-a:
-  - urn:ngm:class:blockchain-application
+  - urn:ngm:class:decentralised-application
 hasPart:
   - urn:ngm:class:provenance
   - urn:ngm:class:traceability
@@ -21,7 +21,6 @@ enables:
   - urn:ngm:class:asset-tracking
 dependsOn:
   - urn:ngm:class:data-integrity
-  - urn:ngm:class:sensor-networks
   - urn:ngm:class:sensor-networks
 bridgesTo:
   - urn:ngm:class:internet-of-things

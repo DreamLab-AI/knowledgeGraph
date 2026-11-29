@@ -4,18 +4,18 @@
   "slug": "agent-memory-layers",
   "public": true,
   "classIri": "urn:ngm:class:agent-memory-layers",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Persistent memory systems for AI agents providing contextual recall across sessions through vector retrieval, automatic summarisation, and state management \u2014 includes Mem0, letta, claude-mem, and agentlog.",
+  "definition": "Agent memory layers are the storage, retrieval and management subsystems that give an otherwise stateless language-model agent persistent recall across turns and sessions. They split memory into tiers, typically a bounded in-context working buffer plus external episodic, semantic and procedural stores, and add a routing and consolidation machinery inside the agent harness that decides what to write, what to retrieve, what to compress and what to forget.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:agent-harness",
@@ -74,8 +74,8 @@
         "label": "Vector Database"
       },
       {
-        "id": "urn:ngm:class:embeddings",
-        "label": "Embeddings"
+        "id": "urn:ngm:class:embedding",
+        "label": "Embedding"
       },
       {
         "id": "urn:ngm:class:retrieval-augmented-generation",
@@ -142,8 +142,8 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:embeddings",
-        "label": "Embeddings"
+        "id": "urn:ngm:class:embedding",
+        "label": "Embedding"
       },
       {
         "id": "urn:ngm:class:vector-database",
@@ -370,9 +370,9 @@
       "slug": "agentic-ai"
     },
     {
-      "id": "urn:ngm:class:ai-agent-system",
-      "label": "AI Agent System",
-      "slug": "ai-agent-system"
+      "id": "urn:ngm:class:ai-agent",
+      "label": "AI Agent",
+      "slug": "ai-agent"
     },
     {
       "id": "urn:ngm:class:ai-model-architecture",
@@ -405,11 +405,6 @@
       "slug": "agent-entity"
     },
     {
-      "id": "urn:ngm:class:ai-agents",
-      "label": "AI Agents",
-      "slug": "ai-agents"
-    },
-    {
       "id": "urn:ngm:class:ai-application",
       "label": "AI Application",
       "slug": "ai-application"
@@ -420,16 +415,6 @@
       "slug": "ai-research-area"
     },
     {
-      "id": "urn:ngm:class:artificial-intelligence-core",
-      "label": "Artificial Intelligence Core",
-      "slug": "artificial-intelligence-core"
-    },
-    {
-      "id": "urn:ngm:class:complex-systems-science",
-      "label": "Complex Systems Science",
-      "slug": "complex-systems-science"
-    },
-    {
       "id": "urn:ngm:class:complexity-science",
       "label": "Complexity Science",
       "slug": "complexity-science"
@@ -438,6 +423,11 @@
       "id": "urn:ngm:class:computational-modelling",
       "label": "Computational Modelling",
       "slug": "computational-modelling"
+    },
+    {
+      "id": "urn:ngm:class:goal-directed-system",
+      "label": "Goal-Directed System",
+      "slug": "goal-directed-system"
     },
     {
       "id": "urn:ngm:class:infra-computing-and-cloud",
@@ -455,19 +445,9 @@
       "slug": "simulation"
     },
     {
-      "id": "urn:ngm:class:ai-technique",
-      "label": "AI Technique",
-      "slug": "ai-technique"
-    },
-    {
       "id": "urn:ngm:class:digital-twin",
       "label": "Digital Twin",
       "slug": "digital-twin"
-    },
-    {
-      "id": "urn:ngm:class:goal-directed-system",
-      "label": "Goal-Directed System",
-      "slug": "goal-directed-system"
     },
     {
       "id": "urn:ngm:class:infrastructure",
@@ -498,6 +478,16 @@
       "id": "urn:ngm:class:scientific-discovery",
       "label": "Scientific Discovery",
       "slug": "scientific-discovery"
+    },
+    {
+      "id": "urn:ngm:class:ai-technique",
+      "label": "AI Technique",
+      "slug": "ai-technique"
+    },
+    {
+      "id": "urn:ngm:class:artificial-intelligence-core",
+      "label": "Artificial Intelligence Core",
+      "slug": "artificial-intelligence-core"
     }
   ],
   "inheritedRelations": {
@@ -583,10 +573,6 @@
         "label": "Durable Execution"
       },
       {
-        "id": "urn:ngm:class:multi-agent-systems",
-        "label": "Multi-Agent Systems"
-      },
-      {
         "id": "urn:ngm:class:software-engineering-automation",
         "label": "Software Engineering Automation"
       },
@@ -601,6 +587,10 @@
       {
         "id": "urn:ngm:class:large-language-model",
         "label": "Large Language Model"
+      },
+      {
+        "id": "urn:ngm:class:real-time-inference",
+        "label": "Real-Time Inference"
       }
     ],
     "dependsOn": [
@@ -621,8 +611,8 @@
         "label": "Credential Management"
       },
       {
-        "id": "urn:ngm:class:sandboxed-code-execution",
-        "label": "Sandboxed Code Execution"
+        "id": "urn:ngm:class:sandboxed-execution",
+        "label": "Sandboxed Execution"
       },
       {
         "id": "urn:ngm:class:state-persistence",
@@ -701,8 +691,8 @@
         "label": "Task-Specific Model"
       },
       {
-        "id": "urn:ngm:class:discrete-event-simulation",
-        "label": "Discrete Event Simulation"
+        "id": "urn:ngm:class:chatbot",
+        "label": "Chatbot"
       }
     ],
     "bridgesTo": [
@@ -719,7 +709,7 @@
         "label": "Brain-Computer Interface"
       },
       {
-        "id": "urn:ngm:class:multi-agent-systems",
+        "id": "urn:ngm:class:multi-agent-system",
         "label": "Multi-Agent Systems"
       },
       {
@@ -727,16 +717,16 @@
         "label": "Robotics"
       },
       {
+        "id": "urn:ngm:class:cognitive-architecture",
+        "label": "Cognitive Architecture"
+      },
+      {
+        "id": "urn:ngm:class:intelligent-system",
+        "label": "Intelligent System"
+      },
+      {
         "id": "urn:ngm:class:robotic-system",
         "label": "Robotic System"
-      },
-      {
-        "id": "urn:ngm:class:smart-contract",
-        "label": "Smart Contract"
-      },
-      {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
       }
     ],
     "uses": [
@@ -765,8 +755,8 @@
         "label": "Retrieval-Augmented Generation"
       },
       {
-        "id": "urn:ngm:class:sandboxed-code-execution",
-        "label": "Sandboxed Code Execution"
+        "id": "urn:ngm:class:sandboxed-execution",
+        "label": "Sandboxed Execution"
       },
       {
         "id": "urn:ngm:class:containerisation",
@@ -803,8 +793,8 @@
         "label": "Natural Language Processing"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       }
     ],
     "standardizedBy": [
@@ -829,16 +819,16 @@
         "label": "IEEE P7001"
       },
       {
-        "id": "urn:ngm:class:agent-frameworks",
-        "label": "Agent Frameworks"
+        "id": "urn:ngm:class:agent2-agent-protocol",
+        "label": "Agent2Agent Protocol"
       },
       {
-        "id": "urn:ngm:class:nist-ai-risk-management-framework",
-        "label": "NIST AI Risk Management Framework"
+        "id": "urn:ngm:class:fipa-acl-2002",
+        "label": "FIPA-ACL (2002)"
       },
       {
-        "id": "urn:ngm:class:cloud-native-computing-foundation",
-        "label": "Cloud Native Computing Foundation"
+        "id": "urn:ngm:class:owasp-llm-top-10-2025",
+        "label": "OWASP LLM Top 10 2025"
       }
     ],
     "partOf": [
@@ -851,12 +841,12 @@
         "label": "Artificial Intelligence"
       },
       {
-        "id": "urn:ngm:class:complex-systems-science",
-        "label": "Complex Systems Science"
-      },
-      {
         "id": "urn:ngm:class:complexity-science",
         "label": "Complexity Science"
+      },
+      {
+        "id": "urn:ngm:class:computational-intelligence",
+        "label": "Computational Intelligence"
       },
       {
         "id": "urn:ngm:class:computational-social-science",
@@ -897,16 +887,16 @@
         "label": "LangGraph"
       },
       {
+        "id": "urn:ngm:class:large-language-model",
+        "label": "Large Language Model"
+      },
+      {
+        "id": "urn:ngm:class:model",
+        "label": "Model"
+      },
+      {
         "id": "urn:ngm:class:prompt-injection",
         "label": "Prompt Injection"
-      },
-      {
-        "id": "urn:ngm:class:temporal",
-        "label": "Temporal"
-      },
-      {
-        "id": "urn:ngm:class:terminal-coding-agents",
-        "label": "Terminal Coding Agents"
       }
     ]
   },
@@ -932,7 +922,7 @@
       "label": "Vector Database"
     },
     {
-      "slug": "embeddings",
+      "slug": "embedding",
       "label": "Embeddings"
     },
     {
@@ -1140,11 +1130,117 @@
     {
       "slug": "progressive-disclosure-harnesses",
       "label": "Progressive Disclosure Harnesses"
+    },
+    {
+      "slug": "self-reflection",
+      "label": "Self-Reflection"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2307.03172"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "http://act-r.psy.cmu.edu/"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2309.02427"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2310.08560"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://docs.letta.com/guides/agents/memory-blocks"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2304.03442"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2501.13956"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2303.11366"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://latent.space/wiki/letta-ai-558a42a5/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2504.19413"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://techcrunch.com/2025/10/28/mem0-raises-24m-from-yc-peak-xv-and-basis-set-to-build-the-memory-layer-for-ai-apps/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.letta.com/blog/context-repositories/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.letta.com/blog/our-next-phase/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://docs.anthropic.com/en/docs/agents-and-tools/tool-use/memory-tool"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/memory.html"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://github.com/mem0ai/mem0"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://docs.mem0.ai/changelog/highlights"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2402.17753"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2410.10813"
+    },
+    {
+      "id": "20",
+      "rel": "standard",
+      "resource": "https://gdpr-info.eu/art-17-gdpr/"
+    }
+  ]
 }

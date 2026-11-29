@@ -14,11 +14,9 @@ hasPart:
   - urn:ngm:class:biometric-verification
   - urn:ngm:class:captcha
   - urn:ngm:class:challenge-response-protocol
-  - urn:ngm:class:behavior-analysis
 requires:
   - urn:ngm:class:verification
   - urn:ngm:class:digital-identity
-  - urn:ngm:class:verification
   - urn:ngm:class:challenge-protocol
 enables:
   - urn:ngm:class:fraud-prevention

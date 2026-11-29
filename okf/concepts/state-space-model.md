@@ -14,11 +14,13 @@ requires:
   - urn:ngm:class:recurrent-neural-network
   - urn:ngm:class:linear-algebra
   - urn:ngm:class:signal-processing
+  - urn:ngm:class:neural-network
 enables:
   - urn:ngm:class:language-model
   - urn:ngm:class:long-range-dependency-modelling
   - urn:ngm:class:time-series-forecasting
   - urn:ngm:class:audio-generation
+  - urn:ngm:class:generative-model
 dependsOn:
   - urn:ngm:class:probabilistic-model
   - urn:ngm:class:hidden-markov-model
@@ -26,23 +28,23 @@ implements:
   - urn:ngm:class:kalman-filter
   - urn:ngm:class:linear-time-invariant-system
 contrastsWith:
-  - urn:ngm:class:transformer
+  - urn:ngm:class:transformer-architecture
   - urn:ngm:class:self-attention
   - urn:ngm:class:convolutional-neural-network
 bridgesTo:
   - urn:ngm:class:robotics-control
   - urn:ngm:class:autonomous-system
-  - urn:ngm:class:autonomous-system
+  - urn:ngm:class:recurrent-neural-network
+  - urn:ngm:class:attention-mechanism
 uses:
   - urn:ngm:class:convolution
   - urn:ngm:class:selective-attention
   - urn:ngm:class:hippo-initialisation
 relatedTo:
-  - urn:ngm:class:sequence-model
   - urn:ngm:class:neural-network
   - urn:ngm:class:control-theory
   - urn:ngm:class:deep-learning
-  - urn:ngm:class:sequence-to-sequence-model
+  - urn:ngm:class:sequence-to-sequence-learning
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

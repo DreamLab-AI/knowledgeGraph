@@ -4,7 +4,7 @@ type: Class
 title: Query Key Value
 resource: urn:ngm:class:query-key-value
 domain: artificial-intelligence
-description: "The three fundamental components of the attention mechanism introduced by Vaswani et al. (2017): a Query vector representing the current information need, Key vectors representing available information descriptors, and Value vectors containing the content to retrieve. Attention weights are computed via scaled dot-product similarity between queries and keys, then applied to values to produce contex"
+description: Query, key and value (QKV) are the three vectors that an [[Attention Mechanism]] derives from each input position through learned [[Linear Projection|linear projections]]. A query describes what a position is looking for, a key describes what a position offers, and a value carries the content that is passed on. Query-key similarity yields weights, and the weights mix the values into a context-awar
 maturity: emerging
 quality: 0
 is-a:
@@ -21,9 +21,9 @@ partOf:
 relatedTo:
   - urn:ngm:class:model-capacity
   - urn:ngm:class:neural-network-architecture
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:00:54Z"}
 ---
 
 # Query Key Value
 
-The three fundamental components of the attention mechanism introduced by Vaswani et al. (2017): a Query vector representing the current information need, Key vectors representing available information descriptors, and Value vectors containing the content to retrieve. Attention weights are computed via scaled dot-product similarity between queries and keys, then applied to values to produce context-aware output representations.
+Query, key and value (QKV) are the three vectors that an [[Attention Mechanism]] derives from each input position through learned [[Linear Projection|linear projections]]. A query describes what a position is looking for, a key describes what a position offers, and a value carries the content that is passed on. Query-key similarity yields weights, and the weights mix the values into a context-aware output. The scheme was formulated in the Transformer of 2017 and underlies modern language models.

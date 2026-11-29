@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Inpainting is the computational task of plausibly reconstructing missing, occluded, masked or unwanted regions of an image or video so the completed output appears coherent with the surrounding (known) context, originally formalised in the digital domain by Bertalmio, Sapiro, Caselles and Ballest...",
+  "definition": "Inpainting is the image-processing and generative-modelling task of reconstructing missing, damaged, occluded or unwanted regions of an image or video, given a mask, so that the filled area is visually coherent with the surrounding known content. Introduced to digital imaging by Bertalmio, Sapiro, Caselles and Ballester in 2000 as a method that propagates isophote lines into the masked region, it now spans convolutional, transformer and diffusion-model methods used for object removal, photo restoration and generative fill.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-technique",
@@ -114,10 +114,6 @@
       {
         "id": "urn:ngm:class:object-removal",
         "label": "Object Removal"
-      },
-      {
-        "id": "urn:ngm:class:image-and-video-restoration",
-        "label": "Photo Restoration"
       },
       {
         "id": "urn:ngm:class:disocclusion",
@@ -228,10 +224,6 @@
       {
         "id": "urn:ngm:class:gated-convolution",
         "label": "Gated Convolution"
-      },
-      {
-        "id": "urn:ngm:class:convolution",
-        "label": "Fourier Convolution"
       }
     ],
     "supports": [
@@ -250,18 +242,6 @@
       {
         "id": "urn:ngm:class:video-production-pipeline",
         "label": "Video Post-Production"
-      },
-      {
-        "id": "urn:ngm:class:image-editing",
-        "label": "Photo Editing Software"
-      },
-      {
-        "id": "urn:ngm:class:video-production-pipeline",
-        "label": "Video Post-Production"
-      },
-      {
-        "id": "urn:ngm:class:cultural-heritage-preservation",
-        "label": "Cultural Heritage Restoration"
       },
       {
         "id": "urn:ngm:class:medical-image-reconstruction",
@@ -290,8 +270,8 @@
         "label": "SIGGRAPH"
       },
       {
-        "id": "urn:ngm:class:uk-online-safety-act",
-        "label": "UK Online Safety Act"
+        "id": "urn:ngm:class:online-safety-act-2023",
+        "label": "Online Safety Act 2023"
       },
       {
         "id": "urn:ngm:class:eu-ai-act",
@@ -313,16 +293,8 @@
         "label": "Deepfakes and fraudulent content"
       },
       {
-        "id": "urn:ngm:class:generative-ai",
-        "label": "Generative AI"
-      },
-      {
         "id": "urn:ngm:class:stable-diffusion",
         "label": "Stable Diffusion"
-      },
-      {
-        "id": "urn:ngm:class:apple-inc-technology-corporation",
-        "label": "Apple Intelligence"
       }
     ]
   },
@@ -447,8 +419,8 @@
         "label": "Pattern Recognition"
       },
       {
-        "id": "urn:ngm:class:graphics-processing-unit",
-        "label": "Graphics Processing Unit"
+        "id": "urn:ngm:class:gpu",
+        "label": "GPU"
       },
       {
         "id": "urn:ngm:class:generative-model",
@@ -531,8 +503,8 @@
         "label": "Natural Language Processing"
       },
       {
-        "id": "urn:ngm:class:recommendation-systems",
-        "label": "Recommendation Systems"
+        "id": "urn:ngm:class:recommendation-system",
+        "label": "Recommendation System"
       }
     ],
     "implements": [
@@ -617,7 +589,7 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
@@ -697,8 +669,8 @@
         "label": "Search Engine Optimisation"
       },
       {
-        "id": "urn:ngm:class:decentralized-ai",
-        "label": "Decentralized AI"
+        "id": "urn:ngm:class:decentralised-ai",
+        "label": "Decentralised Ai"
       },
       {
         "id": "urn:ngm:class:federated-learning",
@@ -719,8 +691,8 @@
         "label": "NIST AI Standards"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -763,10 +735,6 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
       },
@@ -789,6 +757,10 @@
       {
         "id": "urn:ngm:class:prompt-engineering",
         "label": "Prompt Engineering"
+      },
+      {
+        "id": "urn:ngm:class:multimodal-ai-architecture-ai",
+        "label": "Multimodal AI"
       }
     ]
   },
@@ -1082,8 +1054,8 @@
       "label": "UK CPS 2024 AI-CSAM Guidance"
     },
     {
-      "slug": "uk-online-safety-act",
-      "label": "UK Online Safety Act"
+      "slug": "online-safety-act-2023",
+      "label": "Online Safety Act 2023"
     },
     {
       "slug": "variational-inference",
@@ -1196,6 +1168,10 @@
       "label": "Automatic1111"
     },
     {
+      "slug": "civitai-workflow-sharing",
+      "label": "Civitai Workflow Sharing"
+    },
+    {
       "slug": "code-former",
       "label": "CodeFormer"
     },
@@ -1220,6 +1196,10 @@
       "label": "ComfyUI Workflows"
     },
     {
+      "slug": "conditional-image-generation",
+      "label": "Conditional Image Generation"
+    },
+    {
       "slug": "control-net-conditioning",
       "label": "ControlNet Conditioning"
     },
@@ -1228,8 +1208,8 @@
       "label": "ControlNet and Similar Spatial Conditioning Systems"
     },
     {
-      "slug": "diffusion-models",
-      "label": "Diffusion Models"
+      "slug": "diffusion-model",
+      "label": "Diffusion Model"
     },
     {
       "slug": "fooocus",
@@ -1238,11 +1218,222 @@
     {
       "slug": "image-to-image",
       "label": "Image-to-Image"
+    },
+    {
+      "slug": "ksampler",
+      "label": "KSampler"
+    },
+    {
+      "slug": "latent-diffusion-pipeline",
+      "label": "Latent Diffusion Pipeline"
+    },
+    {
+      "slug": "latent-tensor",
+      "label": "Latent Tensor"
+    },
+    {
+      "slug": "openart-workflow-registry",
+      "label": "OpenArt Workflow Registry"
+    },
+    {
+      "slug": "spatial-conditioning",
+      "label": "Spatial Conditioning"
+    },
+    {
+      "slug": "workflow-json-format",
+      "label": "Workflow JSON Format"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "bertalmio-2000-image-inpainting",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/344779.344972"
+    },
+    {
+      "id": "lugmayr-2022-repaint",
+      "rel": "reference",
+      "resource": "https://openaccess.thecvf.com/content/CVPR2022/html/Lugmayr_RePaint_Inpainting_Using_Denoising_Diffusion_Probabilistic_Models_CVPR_2022_paper.html"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/CVPR.2001.990497"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://docs.opencv.org/4.x/d7/d8b/group__photo__inpaint.html"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/TIP.2004.833105"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/1531326.1531330"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1604.07379"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/3072959.3073659"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1804.07723"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1801.07892"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1806.03589"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1901.00212"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2109.07161"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2203.15270"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2112.10752"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2302.05543"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2403.06976"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2312.03594"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://bfl.ai/blog/24-11-21-tools"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://bfl.ai/blog/flux-1-kontext"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2506.15742v1"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://bfl.ai/blog/flux-1-kontext-dev"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2007.10247"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2204.02663"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2309.03897"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://news.adobe.com/news/news-details/2023/adobe-unveils-future-of-creative-cloud-with-generative-ai-as-a-creative-co-pilot-in-photoshop"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://helpx.adobe.com/photoshop/desktop/create-open-import-images/create-images/edit-images-with-generative-fill.html"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://helpx.adobe.com/creative-cloud/apps/generative-ai/non-adobe-models-in-adobe-products.html"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://support.apple.com/en-us/121429"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2004.09484"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1801.03924"
+    },
+    {
+      "id": "32",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/C/2026/6005/oj/eng"
+    },
+    {
+      "id": "33",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act"
+    },
+    {
+      "id": "34",
+      "rel": "reference",
+      "resource": "https://www.bakerbotts.com/thought-leadership/publications/2026/september/eu-ai-act-article-50-transparency-obligations-go-live"
+    },
+    {
+      "id": "35",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/signing-code-practice-transparency-ai-generated-content"
+    },
+    {
+      "id": "36",
+      "rel": "standard",
+      "resource": "https://www.legislation.gov.uk/ukpga/2026/20/part/5/chapter/1"
+    },
+    {
+      "id": "37",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/publications/circular-0042026-crime-and-policing-act-2026/circular-0042026-crime-and-policing-act-2026-accessible"
+    }
+  ]
 }

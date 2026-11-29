@@ -26,7 +26,6 @@ supports:
 partOf:
   - urn:ngm:class:distributed-collaboration
 relatedTo:
-  - urn:ngm:class:remote-work
   - urn:ngm:class:distributed-team-collaboration
   - urn:ngm:class:collaboration
   - urn:ngm:class:project-management

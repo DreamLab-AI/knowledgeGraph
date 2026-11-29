@@ -4,7 +4,7 @@ type: Class
 title: Presence
 resource: urn:ngm:class:presence
 domain: spatial-computing
-description: Perceptual state in which a user feels located inside a virtual or mixed environment, experiencing spatial, social, and self presence as a unified phenomenological response to immersive sensory stimulation.
+description: Presence is the subjective sense of being located in a mediated or virtual environment, together with a readiness to respond to it as if it were real, even though the user knows it is technologically produced. It is a psychological response to immersive stimulation, distinct from the technical properties of the system that give rise to it.
 maturity: established
 quality: 0.68
 is-a:
@@ -28,6 +28,7 @@ dependsOn:
   - urn:ngm:class:field-of-view
   - urn:ngm:class:tracking-system
   - urn:ngm:class:frame-rate
+  - urn:ngm:class:haptic-feedback
 contrastsWith:
   - urn:ngm:class:immersion
   - urn:ngm:class:cybersickness
@@ -44,10 +45,14 @@ partOf:
   - urn:ngm:class:immersive-experience
   - urn:ngm:class:user-experience
 relatedTo:
-  - urn:ngm:class:attention
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:attention-mechanism
+  - urn:ngm:class:telepresence
+  - urn:ngm:class:virtual-reality
+  - urn:ngm:class:mixed-reality
+  - urn:ngm:class:augmented-reality
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T15:20:00Z"}
 ---
 
 # Presence
 
-Perceptual state in which a user feels located inside a virtual or mixed environment, experiencing spatial, social, and self presence as a unified phenomenological response to immersive sensory stimulation.
+Presence is the subjective sense of being located in a mediated or virtual environment, together with a readiness to respond to it as if it were real, even though the user knows it is technologically produced. It is a psychological response to immersive stimulation, distinct from the technical properties of the system that give rise to it.

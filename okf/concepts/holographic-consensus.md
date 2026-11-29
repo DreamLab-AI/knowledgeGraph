@@ -5,7 +5,7 @@ title: Holographic Consensus
 resource: urn:ngm:class:holographic-consensus
 domain: blockchain
 description: Holographic consensus is a DAO governance mechanism that uses a prediction market of staked tokens to surface which proposals reflect the collective will, allowing a small attentive subset to make decisions that represent the whole. Predictors stake on whether a proposal will pass, boosting promising proposals to a faster majority-vote track while filtering spam. It addresses scalability of decent
-maturity: experimental
+maturity: emerging
 quality: 0.72
 is-a:
   - urn:ngm:class:bc-governance-and-regulation

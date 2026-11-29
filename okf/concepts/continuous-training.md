@@ -4,15 +4,14 @@ type: Class
 title: Continuous Training
 resource: urn:ngm:class:continuous-training
 domain: artificial-intelligence
-description: Continuous training is an MLOps practice in which machine-learning models are automatically retrained on fresh data on a recurring or event-driven basis to maintain predictive accuracy over time. It extends continuous integration and delivery to the model lifecycle, triggering retraining when new data arrives or when monitoring detects data or model drift. The retrained model is validated and prom
+description: Continuous training is the MLOps practice of automatically retraining a machine-learning model on fresh data, on a schedule or in response to events such as new data arriving or measured drift, so that its predictive performance keeps pace with a changing world. A pipeline retrains, validates and registers each candidate model and, if it passes automated gates, promotes it to serving without manua
 maturity: emerging
 quality: 0.9
 is-a:
   - urn:ngm:class:mlops
-  - urn:ngm:class:mlops
   - urn:ngm:class:ai-lifecycle
 hasPart:
-  - urn:ngm:class:model-training-pipeline
+  - urn:ngm:class:training-pipeline
   - urn:ngm:class:drift-detection
   - urn:ngm:class:model-evaluation
   - urn:ngm:class:model-registry
@@ -43,7 +42,7 @@ dependsOn:
   - urn:ngm:class:data-pipeline
   - urn:ngm:class:feature-engineering
 implements:
-  - urn:ngm:class:ci-cd-automation
+  - urn:ngm:class:ci-cd
   - urn:ngm:class:devops
   - urn:ngm:class:automation
 contrastsWith:
@@ -53,7 +52,7 @@ contrastsWith:
   - urn:ngm:class:continual-learning
 uses:
   - urn:ngm:class:model-training
-  - urn:ngm:class:ci-cd-automation
+  - urn:ngm:class:ci-cd
   - urn:ngm:class:empirical-experimental-design-tracking
   - urn:ngm:class:data-pipeline
   - urn:ngm:class:kubeflow
@@ -93,9 +92,9 @@ relatedTo:
   - urn:ngm:class:feature-engineering
   - urn:ngm:class:large-language-model
   - urn:ngm:class:reinforcement-learning-from-human-feedback
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:30:00Z"}
 ---
 
 # Continuous Training
 
-Continuous training is an MLOps practice in which machine-learning models are automatically retrained on fresh data on a recurring or event-driven basis to maintain predictive accuracy over time. It extends continuous integration and delivery to the model lifecycle, triggering retraining when new data arrives or when monitoring detects data or model drift. The retrained model is validated and promoted through automated pipelines before deployment.
+Continuous training is the MLOps practice of automatically retraining a machine-learning model on fresh data, on a schedule or in response to events such as new data arriving or measured drift, so that its predictive performance keeps pace with a changing world. A pipeline retrains, validates and registers each candidate model and, if it passes automated gates, promotes it to serving without manual intervention.

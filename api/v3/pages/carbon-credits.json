@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Carbon credits are tradeable instruments, each representing the verified reduction or removal of one tonne of carbon dioxide equivalent (tCO\u2082e) from the atmosphere, used in both compliance and voluntary markets to incentivise greenhouse gas mitigation. In compliance cap-and-trade systems, regulators issue a capped total of allowances and require regulated emitters to surrender one allowance per tonne emitted, creating a price signal for abatement. Voluntary carbon markets allow organisations to purchase credits from validated offset projects \u2014 such as reforestation, renewable energy deployment, or methane capture \u2014 to offset residual emissions. Market integrity depends on independently certified additionality, permanence, and measurability, overseen by standards bodies such as Verra, Gold Standard, and the American Carbon Registry.",
+  "definition": "A carbon credit is a tradeable certificate representing one tonne of carbon dioxide, or its equivalent in other greenhouse gases, that has been reduced, avoided or removed. Credits are issued by a regulator or an independent crediting programme and recorded in a registry. They serve two purposes: as units of compliance in regulated emissions trading, and as voluntary instruments that organisations retire to compensate for emissions they have not eliminated.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:infra-legal-and-regulatory",
@@ -52,10 +52,6 @@
       {
         "id": "urn:ngm:class:additionality",
         "label": "Additionality"
-      },
-      {
-        "id": "urn:ngm:class:measurement-reporting-and-verification",
-        "label": "Measurement Reporting and Verification"
       }
     ],
     "enables": [
@@ -74,20 +70,12 @@
       {
         "id": "urn:ngm:class:scope-3-emissions",
         "label": "Scope 3 Emissions Reporting"
-      },
-      {
-        "id": "urn:ngm:class:net-zero-targets",
-        "label": "Net Zero Strategy"
-      },
-      {
-        "id": "urn:ngm:class:scope-3-emissions",
-        "label": "Scope 3 Emissions Reporting"
       }
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:greenhouse-gas-protocol",
-        "label": "Greenhouse Gas Protocol"
+        "id": "urn:ngm:class:ghg-protocol",
+        "label": "GHG Protocol"
       },
       {
         "id": "urn:ngm:class:third-party-verification",
@@ -125,16 +113,12 @@
         "label": "Satellite Monitoring"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
         "id": "urn:ngm:class:remote-sensing",
         "label": "Remote Sensing"
-      },
-      {
-        "id": "urn:ngm:class:io-t-sensors",
-        "label": "IoT Sensors"
       }
     ],
     "supports": [
@@ -163,10 +147,6 @@
       {
         "id": "urn:ngm:class:paris-agreement-article-6",
         "label": "Article 6 Paris Agreement"
-      },
-      {
-        "id": "urn:ngm:class:paris-agreement-article-6",
-        "label": "Article 6 Paris Agreement"
       }
     ],
     "partOf": [
@@ -177,10 +157,6 @@
       {
         "id": "urn:ngm:class:emissions-trading-scheme",
         "label": "Emissions Trading Scheme"
-      },
-      {
-        "id": "urn:ngm:class:carbon-markets",
-        "label": "Carbon Market"
       }
     ],
     "relatedTo": [
@@ -235,8 +211,8 @@
         "label": "GDPR Compliance"
       },
       {
-        "id": "urn:ngm:class:intellectual-property-rights-framework",
-        "label": "Intellectual Property Rights Framework"
+        "id": "urn:ngm:class:intellectual-property-rights",
+        "label": "Intellectual Property Rights"
       },
       {
         "id": "urn:ngm:class:legal-framework",
@@ -299,16 +275,16 @@
         "label": "Distributed Collaboration"
       },
       {
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
+      },
+      {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
       },
       {
         "id": "urn:ngm:class:spatial-computing",
         "label": "Spatial Computing"
-      },
-      {
-        "id": "urn:ngm:class:autonomous-system",
-        "label": "Autonomous System"
       }
     ],
     "contrastsWith": [
@@ -343,6 +319,12 @@
         "label": "Telecollaboration"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:fault-tolerance",
@@ -363,8 +345,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -389,16 +371,16 @@
         "label": "Edge Computing"
       },
       {
-        "id": "urn:ngm:class:microservices",
-        "label": "Microservices"
+        "id": "urn:ngm:class:infra-computing-and-cloud",
+        "label": "Computing and Cloud"
       },
       {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
+        "id": "urn:ngm:class:infrastructure-as-code",
+        "label": "Infrastructure as Code"
       },
       {
-        "id": "urn:ngm:class:ai-technique",
-        "label": "AI Technique"
+        "id": "urn:ngm:class:kubernetes",
+        "label": "Kubernetes"
       }
     ]
   },
@@ -461,5 +443,87 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://unfccc.int/process-and-meetings/the-kyoto-protocol"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://unfccc.int/process-and-meetings/the-kyoto-protocol/mechanisms-under-the-kyoto-protocol/the-clean-development-mechanism"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.europarl.europa.eu/RegData/etudes/ATAG/2026/795723/ECTI_ATA(2026)795723_EN.pdf"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://unfccc.int/news/un-carbon-market-approves-first-ever-issuance-of-credits-under-the-paris-agreement"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/cbam-definitive-regime_en"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://climate.ec.europa.eu/news-other-reads/news/negotiations-finalised-link-eu-and-uk-emissions-trading-systems-2026-11-20_en"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/publications/uk-eu-linking-agreement-explainer/uk-eu-linking-agreement-explainer"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://3298623.fs1.hubspotusercontent-na1.net/hubfs/3298623/SOVCM%202025/Ecosystem%20Marketplace%20State%20of%20the%20Voluntary%20Carbon%20Market%202025.pdf"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.sylvera.com/blog/sylvera-state-of-carbon-credits-2025-market-shifts-from-volume-to-value"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://icvcm.org/engagement-impact/ccp-impact-report-2025/"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://files.sciencebasedtargets.org/production/files/Corporate-Net-Zero-Standard-V2-Criteria.pdf"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.sylvera.com/blog/sbti-corporate-net-zero-standard-v2-what-does-it-mean-for-the-carbon-market"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.icao.int/sites/default/files/environmental-protection/CORSIA/Newsletter/CORSIA-Newsletter_October-2026.pdf"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.icao.int/sites/default/files/environmental-protection/CORSIA/Newsletter/CORSIAnewsletter_OCT2025.pdf"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://verra.org/patently-unreliable-verra-addresses-criticism-of-rainforest-offset-credits-with-detailed-technical-analysis/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "http://whogains.org/case/verra-phantom-credits/"
+    }
+  ]
 }

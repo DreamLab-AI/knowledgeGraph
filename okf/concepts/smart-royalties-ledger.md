@@ -15,20 +15,16 @@ hasPart:
   - urn:ngm:class:payment-tracking-engine
   - urn:ngm:class:royalty-calculator
   - urn:ngm:class:distribution-queue
-  - urn:ngm:class:settlement
   - urn:ngm:class:audit-record
 requires:
-  - urn:ngm:class:identity-systems
+  - urn:ngm:class:identity-system
   - urn:ngm:class:payment-gateway
   - urn:ngm:class:transaction-processing
   - urn:ngm:class:smart-royalty-contract
-  - urn:ngm:class:identity-system
-  - urn:ngm:class:transaction-processing
 enables:
   - urn:ngm:class:creator-compensation
   - urn:ngm:class:multi-party-royalties
   - urn:ngm:class:transparent-revenue-sharing
-  - urn:ngm:class:creator-compensation
   - urn:ngm:class:cross-platform-attribution
 dependsOn:
   - urn:ngm:class:blockchain-network

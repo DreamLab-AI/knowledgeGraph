@@ -18,8 +18,8 @@
   "definition": "Conflict Resolution encompasses the structured methods, protocols, and mechanisms used to identify, address, and settle disputes between parties \u2014 whether human individuals, organisations, autonomous agents, or distributed systems. In technical contexts it includes algorithmic approaches for reconciling inconsistencies in distributed data systems, consensus protocols that converge divergent states, and governance frameworks for mediating disagreements in decentralised organisations. In social and legal contexts it spans negotiation, mediation, arbitration, and adjudication, with increasing automation and AI-assisted facilitation. Across all domains, effective conflict resolution preserves relationships, maintains system integrity, and enables continued collaboration.",
   "subClassOf": [
     {
-      "id": "urn:ngm:class:dispute-resolution-mechanism",
-      "label": "Dispute Resolution Mechanism"
+      "id": "urn:ngm:class:dispute-resolution",
+      "label": "Dispute Resolution"
     }
   ],
   "entityType": "Class",
@@ -39,8 +39,8 @@
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:community-governance-model",
-        "label": "Community Governance Model"
+        "id": "urn:ngm:class:community-governance",
+        "label": "Community Governance"
       },
       {
         "id": "urn:ngm:class:decentralised-governance",
@@ -93,12 +93,12 @@
     ],
     "supports": [
       {
-        "id": "urn:ngm:class:multi-agent-systems",
+        "id": "urn:ngm:class:multi-agent-system",
         "label": "Multi-Agent Systems"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       },
       {
         "id": "urn:ngm:class:organisational-resilience",
@@ -108,8 +108,8 @@
     "standardizedBy": [],
     "partOf": [
       {
-        "id": "urn:ngm:class:dispute-resolution-mechanism",
-        "label": "Dispute Resolution Mechanism"
+        "id": "urn:ngm:class:dispute-resolution",
+        "label": "Dispute Resolution"
       }
     ],
     "relatedTo": [
@@ -137,14 +137,14 @@
   },
   "inferredSuperClasses": [
     {
-      "id": "urn:ngm:class:infra-legal-and-regulatory",
-      "label": "Legal and Regulatory",
-      "slug": "infra-legal-and-regulatory"
-    },
-    {
       "id": "urn:ngm:class:legal-framework",
       "label": "Legal Framework",
       "slug": "legal-framework"
+    },
+    {
+      "id": "urn:ngm:class:infra-legal-and-regulatory",
+      "label": "Legal and Regulatory",
+      "slug": "infra-legal-and-regulatory"
     },
     {
       "id": "urn:ngm:class:cat-ai-infrastructure",
@@ -182,24 +182,24 @@
         "label": "Evidence Submission System"
       },
       {
+        "id": "urn:ngm:class:mediation",
+        "label": "Mediation"
+      },
+      {
         "id": "urn:ngm:class:mediation-process",
         "label": "Mediation Process"
+      },
+      {
+        "id": "urn:ngm:class:negotiation",
+        "label": "Negotiation"
       },
       {
         "id": "urn:ngm:class:ai-regulation",
         "label": "AI Regulation"
       },
       {
-        "id": "urn:ngm:class:compliance-framework",
-        "label": "Compliance Framework"
-      },
-      {
-        "id": "urn:ngm:class:data-protection-regulation",
-        "label": "Data Protection Regulation"
-      },
-      {
-        "id": "urn:ngm:class:gdpr-compliance",
-        "label": "GDPR Compliance"
+        "id": "urn:ngm:class:breach-notification",
+        "label": "Breach Notification"
       }
     ],
     "requires": [
@@ -216,6 +216,14 @@
         "label": "Identity Verification"
       },
       {
+        "id": "urn:ngm:class:legal-framework",
+        "label": "Legal Framework"
+      },
+      {
+        "id": "urn:ngm:class:procedural-fairness",
+        "label": "Procedural Fairness"
+      },
+      {
         "id": "urn:ngm:class:smart-contract",
         "label": "Smart Contract"
       },
@@ -226,20 +234,24 @@
       {
         "id": "urn:ngm:class:data-protection-officer",
         "label": "Data Protection Officer"
-      },
-      {
-        "id": "urn:ngm:class:regulatory-framework",
-        "label": "Regulatory Framework"
-      },
-      {
-        "id": "urn:ngm:class:data-centre",
-        "label": "Data Center"
       }
     ],
     "enables": [
       {
         "id": "urn:ngm:class:automated-enforcement",
         "label": "Automated Enforcement"
+      },
+      {
+        "id": "urn:ngm:class:contract-enforcement",
+        "label": "Contract Enforcement"
+      },
+      {
+        "id": "urn:ngm:class:dao-governance",
+        "label": "DAO Governance"
+      },
+      {
+        "id": "urn:ngm:class:e-contract-arbitration",
+        "label": "E-Contract Arbitration"
       },
       {
         "id": "urn:ngm:class:fair-adjudication",
@@ -250,30 +262,26 @@
         "label": "Participant Protection"
       },
       {
-        "id": "urn:ngm:class:compliance-verification",
-        "label": "Compliance Verification"
-      },
-      {
-        "id": "urn:ngm:class:privacy-framework",
-        "label": "Privacy Framework"
-      },
-      {
         "id": "urn:ngm:class:accountability",
         "label": "Accountability"
       },
       {
         "id": "urn:ngm:class:data-subject-rights",
         "label": "Data Subject Rights"
-      },
-      {
-        "id": "urn:ngm:class:legal-compliance",
-        "label": "Legal Compliance"
       }
     ],
     "dependsOn": [
       {
+        "id": "urn:ngm:class:cryptoeconomic-incentive",
+        "label": "Cryptoeconomic Incentive"
+      },
+      {
         "id": "urn:ngm:class:dispute-classification-system",
         "label": "Dispute Classification System"
+      },
+      {
+        "id": "urn:ngm:class:escrow-system",
+        "label": "Escrow"
       },
       {
         "id": "urn:ngm:class:legal-framework",
@@ -310,8 +318,16 @@
     ],
     "bridgesTo": [
       {
+        "id": "urn:ngm:class:artificial-intelligence",
+        "label": "Artificial Intelligence"
+      },
+      {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
+      },
+      {
+        "id": "urn:ngm:class:distributed-collaboration",
+        "label": "Distributed Collaboration"
       },
       {
         "id": "urn:ngm:class:ai-ethics",
@@ -332,17 +348,43 @@
       {
         "id": "urn:ngm:class:governance",
         "label": "Governance"
+      }
+    ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:arbitration-decision-engine",
+        "label": "Arbitration Decision Engine"
       },
       {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
+        "id": "urn:ngm:class:decentralised-identity",
+        "label": "Decentralised Identity"
       },
       {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
+        "id": "urn:ngm:class:legal-compliance",
+        "label": "Legal Compliance"
+      },
+      {
+        "id": "urn:ngm:class:oracle",
+        "label": "Oracle"
+      },
+      {
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
+      },
+      {
+        "id": "urn:ngm:class:verifiable-credentials",
+        "label": "Verifiable Credential"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
+      {
+        "id": "urn:ngm:class:dao-legal-structures",
+        "label": "DAO Legal Structures"
+      },
       {
         "id": "urn:ngm:class:data-governance",
         "label": "Data Governance"
@@ -378,8 +420,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -394,6 +436,22 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:infra-legal-and-regulatory",
+        "label": "Legal and Regulatory"
+      },
+      {
+        "id": "urn:ngm:class:reputation-system",
+        "label": "Reputation System"
+      },
+      {
+        "id": "urn:ngm:class:audit-trail",
+        "label": "Audit Trail"
+      },
+      {
+        "id": "urn:ngm:class:consent-management",
+        "label": "Consent Management"
+      },
+      {
         "id": "urn:ngm:class:compliance-monitoring",
         "label": "Compliance Monitoring"
       },
@@ -406,24 +464,8 @@
         "label": "Software Engineering"
       },
       {
-        "id": "urn:ngm:class:audit-trail",
-        "label": "Audit Trail"
-      },
-      {
-        "id": "urn:ngm:class:consent-management",
-        "label": "Consent Management"
-      },
-      {
         "id": "urn:ngm:class:devops",
         "label": "DevOps"
-      },
-      {
-        "id": "urn:ngm:class:edge-computing",
-        "label": "Edge Computing"
-      },
-      {
-        "id": "urn:ngm:class:microservices",
-        "label": "Microservices"
       }
     ]
   },
@@ -438,8 +480,8 @@
       "label": "Collaborative Whiteboard"
     },
     {
-      "slug": "dispute-resolution-mechanism",
-      "label": "Dispute Resolution Mechanism"
+      "slug": "dispute-resolution",
+      "label": "Dispute Resolution"
     },
     {
       "slug": "distributed-decision-making",

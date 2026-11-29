@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Chain-of-Thought (CoT) prompting is a technique for eliciting explicit intermediate reasoning steps from autoregressive large language models before producing a final answer, substantially improving accuracy on arithmetic, symbolic, commonsense, and multi-hop reasoning tasks. The mechanism exploits the sequential token-generation process of transformer-based models: each generated reasoning token conditions all subsequent tokens, enabling multi-step deductions that single-pass prompting cannot reliably perform. CoT encompasses a family of variants \u2014 few-shot exemplar CoT, zero-shot CoT, self-consistency decoding, tree-of-thought search, and process reward modelling \u2014 collectively forming a foundational paradigm for inference-time compute scaling and complex reasoning in large language models.",
+  "definition": "Chain of thought (CoT) is the generation by a [[Large Language Model]] of intermediate natural-language reasoning steps between a question and its final answer, so that each step conditions the next. It began in 2022 as a prompting technique using worked examples or a short instruction, and has since become a trained-in behaviour of frontier reasoning models. The steps improve accuracy on multi-step problems and are open to inspection, though they do not always reflect what the model actually computed.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:prompt-engineering",
@@ -52,10 +52,6 @@
         "label": "Zero-Shot Chain of Thought"
       },
       {
-        "id": "urn:ngm:class:tree-of-thoughts",
-        "label": "Tree of Thought"
-      },
-      {
         "id": "urn:ngm:class:scratchpad-reasoning",
         "label": "Scratchpad Reasoning"
       },
@@ -64,8 +60,8 @@
         "label": "Least-to-Most Prompting"
       },
       {
-        "id": "urn:ngm:class:react-prompting",
-        "label": "ReAct Prompting"
+        "id": "urn:ngm:class:re-act",
+        "label": "ReAct"
       },
       {
         "id": "urn:ngm:class:programme-of-thought",
@@ -74,6 +70,38 @@
       {
         "id": "urn:ngm:class:graph-of-thought",
         "label": "Graph of Thought"
+      },
+      {
+        "id": "urn:ngm:class:zero-shot-prompting",
+        "label": "Zero-Shot Prompting"
+      },
+      {
+        "id": "urn:ngm:class:tree-of-thoughts",
+        "label": "Tree of Thought"
+      },
+      {
+        "id": "urn:ngm:class:automatic-chain-of-thought",
+        "label": "Automatic Chain of Thought"
+      },
+      {
+        "id": "urn:ngm:class:self-refinement",
+        "label": "Self-Refinement"
+      },
+      {
+        "id": "urn:ngm:class:process-reward-model",
+        "label": "Process Reward Models"
+      },
+      {
+        "id": "urn:ngm:class:step-level-verifier",
+        "label": "Step-Level Verifier"
+      },
+      {
+        "id": "urn:ngm:class:few-shot-exemplar",
+        "label": "Few-Shot Exemplar"
+      },
+      {
+        "id": "urn:ngm:class:reasoning-token",
+        "label": "Reasoning Token"
       }
     ],
     "requires": [
@@ -90,10 +118,6 @@
         "label": "Autoregressive Language Model"
       },
       {
-        "id": "urn:ngm:class:autoregressive-model",
-        "label": "Autoregressive Language Model"
-      },
-      {
         "id": "urn:ngm:class:emergent-capabilities",
         "label": "Emergent Capabilities"
       },
@@ -102,8 +126,28 @@
         "label": "Model Scale"
       },
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
+      },
+      {
+        "id": "urn:ngm:class:foundation-model",
+        "label": "Foundation Model"
+      },
+      {
+        "id": "urn:ngm:class:autoregressive-model",
+        "label": "Autoregressive Language Model"
+      },
+      {
+        "id": "urn:ngm:class:in-context-learning",
+        "label": "In-Context Learning"
+      },
+      {
+        "id": "urn:ngm:class:model-scaling",
+        "label": "Model Scaling"
+      },
+      {
+        "id": "urn:ngm:class:attention-mechanism",
+        "label": "Attention Mechanism"
       }
     ],
     "enables": [
@@ -138,6 +182,42 @@
       {
         "id": "urn:ngm:class:planning",
         "label": "Planning"
+      },
+      {
+        "id": "urn:ngm:class:symbolic-reasoning",
+        "label": "Symbolic Reasoning"
+      },
+      {
+        "id": "urn:ngm:class:autonomous-agent",
+        "label": "Autonomous Agents"
+      },
+      {
+        "id": "urn:ngm:class:self-consistency",
+        "label": "Self-Consistency"
+      },
+      {
+        "id": "urn:ngm:class:process-reward-model",
+        "label": "Process Reward Models"
+      },
+      {
+        "id": "urn:ngm:class:inference-compute",
+        "label": "Inference-Time Compute"
+      },
+      {
+        "id": "urn:ngm:class:formal-verification",
+        "label": "Formal Verification"
+      },
+      {
+        "id": "urn:ngm:class:code-generation",
+        "label": "Code Generation"
+      },
+      {
+        "id": "urn:ngm:class:scientific-reasoning",
+        "label": "Scientific Reasoning"
+      },
+      {
+        "id": "urn:ngm:class:educational-tutoring",
+        "label": "Educational Tutoring"
       }
     ],
     "dependsOn": [
@@ -156,6 +236,30 @@
       {
         "id": "urn:ngm:class:token-generation",
         "label": "Token Generation"
+      },
+      {
+        "id": "urn:ngm:class:large-language-model",
+        "label": "Large Language Model"
+      },
+      {
+        "id": "urn:ngm:class:in-context-learning",
+        "label": "In-Context Learning"
+      },
+      {
+        "id": "urn:ngm:class:model-scaling",
+        "label": "Model Scaling"
+      },
+      {
+        "id": "urn:ngm:class:attention-mechanism",
+        "label": "Attention Mechanism"
+      },
+      {
+        "id": "urn:ngm:class:residual-stream",
+        "label": "Residual Stream"
+      },
+      {
+        "id": "urn:ngm:class:backpropagation",
+        "label": "Backpropagation"
       }
     ],
     "implements": [
@@ -166,6 +270,30 @@
       {
         "id": "urn:ngm:class:reasoning",
         "label": "Deliberate Reasoning"
+      },
+      {
+        "id": "urn:ngm:class:step-by-step-decomposition",
+        "label": "Step-by-Step Decomposition"
+      },
+      {
+        "id": "urn:ngm:class:prompt-engineering",
+        "label": "Prompt Engineering"
+      },
+      {
+        "id": "urn:ngm:class:few-shot-learning",
+        "label": "Few-Shot Learning"
+      },
+      {
+        "id": "urn:ngm:class:zero-shot-prompting",
+        "label": "Zero-Shot Prompting"
+      },
+      {
+        "id": "urn:ngm:class:inference-time-scaling",
+        "label": "Inference-Time Scaling"
+      },
+      {
+        "id": "urn:ngm:class:reinforcement-learning",
+        "label": "Reinforcement Learning"
       }
     ],
     "contrastsWith": [
@@ -184,6 +312,18 @@
       {
         "id": "urn:ngm:class:fine-tuning",
         "label": "Fine-Tuning"
+      },
+      {
+        "id": "urn:ngm:class:zero-shot-learning",
+        "label": "Zero-Shot Learning"
+      },
+      {
+        "id": "urn:ngm:class:symbolic-ai",
+        "label": "Symbolic AI"
+      },
+      {
+        "id": "urn:ngm:class:system-1-thinking",
+        "label": "System 1 Thinking"
       }
     ],
     "bridgesTo": [
@@ -192,8 +332,8 @@
         "label": "Symbolic AI"
       },
       {
-        "id": "urn:ngm:class:search-algorithms",
-        "label": "Search Algorithms"
+        "id": "urn:ngm:class:search-algorithm",
+        "label": "Search Algorithm"
       },
       {
         "id": "urn:ngm:class:automated-reasoning",
@@ -202,12 +342,24 @@
       {
         "id": "urn:ngm:class:neuro-symbolic-ai",
         "label": "Neuro-Symbolic AI"
+      },
+      {
+        "id": "urn:ngm:class:explainable-ai",
+        "label": "Explainable AI"
+      },
+      {
+        "id": "urn:ngm:class:automated-theorem-proving",
+        "label": "Automated Theorem Proving"
+      },
+      {
+        "id": "urn:ngm:class:formal-verification",
+        "label": "Formal Verification"
       }
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
         "id": "urn:ngm:class:in-context-learning",
@@ -228,6 +380,38 @@
       {
         "id": "urn:ngm:class:foundation-model",
         "label": "Foundation Model"
+      },
+      {
+        "id": "urn:ngm:class:large-language-model",
+        "label": "Large Language Model"
+      },
+      {
+        "id": "urn:ngm:class:autoregressive-model",
+        "label": "Autoregressive Language Model"
+      },
+      {
+        "id": "urn:ngm:class:reinforcement-learning-from-human-feedback",
+        "label": "Reinforcement Learning from Human Feedback"
+      },
+      {
+        "id": "urn:ngm:class:prompt-engineering",
+        "label": "Prompt Engineering"
+      },
+      {
+        "id": "urn:ngm:class:zero-shot-prompting",
+        "label": "Zero-Shot Prompting"
+      },
+      {
+        "id": "urn:ngm:class:reinforcement-learning",
+        "label": "Reinforcement Learning"
+      },
+      {
+        "id": "urn:ngm:class:direct-preference-optimisation",
+        "label": "Direct Preference Optimisation"
+      },
+      {
+        "id": "urn:ngm:class:process-reward-model",
+        "label": "Process Reward Models"
       }
     ],
     "supports": [
@@ -246,6 +430,34 @@
       {
         "id": "urn:ngm:class:ai-safety",
         "label": "AI Safety"
+      },
+      {
+        "id": "urn:ngm:class:mechanistic-interpretability",
+        "label": "Mechanistic Interpretability"
+      },
+      {
+        "id": "urn:ngm:class:ai-alignment",
+        "label": "AI Alignment"
+      },
+      {
+        "id": "urn:ngm:class:natural-language-processing",
+        "label": "Natural Language Processing"
+      },
+      {
+        "id": "urn:ngm:class:code-generation",
+        "label": "Code Generation"
+      },
+      {
+        "id": "urn:ngm:class:automated-theorem-proving",
+        "label": "Automated Theorem Proving"
+      },
+      {
+        "id": "urn:ngm:class:legal-reasoning",
+        "label": "Legal Reasoning"
+      },
+      {
+        "id": "urn:ngm:class:medical-reasoning",
+        "label": "Medical Reasoning"
       }
     ],
     "standardizedBy": [
@@ -260,6 +472,26 @@
       {
         "id": "urn:ngm:class:acl",
         "label": "ACL"
+      },
+      {
+        "id": "urn:ngm:class:acl-anthology",
+        "label": "ACL Anthology"
+      },
+      {
+        "id": "urn:ngm:class:neurips-2022-proceedings",
+        "label": "NeurIPS 2022 Proceedings"
+      },
+      {
+        "id": "urn:ngm:class:openai-technical-reports",
+        "label": "OpenAI Technical Reports"
+      },
+      {
+        "id": "urn:ngm:class:anthropic-research",
+        "label": "Anthropic Research"
+      },
+      {
+        "id": "urn:ngm:class:deepseek-research",
+        "label": "DeepSeek Research"
       }
     ],
     "partOf": [],
@@ -281,20 +513,116 @@
         "label": "AI Agent"
       },
       {
-        "id": "urn:ngm:class:chain-of-thought-reasoning",
-        "label": "Chain-of-Thought Reasoning"
-      },
-      {
-        "id": "urn:ngm:class:chain-of-thought-prompting",
-        "label": "Chain-of-Thought Prompting"
-      },
-      {
         "id": "urn:ngm:class:neuro-symbolic-ai",
         "label": "Neuro-Symbolic AI"
       },
       {
         "id": "urn:ngm:class:automatic-prompt-optimisation",
         "label": "Automatic Prompt Optimisation"
+      },
+      {
+        "id": "urn:ngm:class:few-shot-prompting",
+        "label": "Few-Shot Prompting"
+      },
+      {
+        "id": "urn:ngm:class:reasoning-engine",
+        "label": "Reasoning Engine"
+      },
+      {
+        "id": "urn:ngm:class:re-act",
+        "label": "ReAct Prompting"
+      },
+      {
+        "id": "urn:ngm:class:llm-agents",
+        "label": "LLM Agents"
+      },
+      {
+        "id": "urn:ngm:class:ai-technique",
+        "label": "AI Technique"
+      },
+      {
+        "id": "urn:ngm:class:emergent-capabilities",
+        "label": "Emergent Capability"
+      },
+      {
+        "id": "urn:ngm:class:inference-protocol",
+        "label": "Inference Protocol"
+      },
+      {
+        "id": "urn:ngm:class:mechanistic-interpretability",
+        "label": "Mechanistic Interpretability"
+      },
+      {
+        "id": "urn:ngm:class:inference-compute",
+        "label": "Inference-Time Compute"
+      },
+      {
+        "id": "urn:ngm:class:natural-language-processing",
+        "label": "Natural Language Processing"
+      },
+      {
+        "id": "urn:ngm:class:automated-theorem-proving",
+        "label": "Automated Theorem Proving"
+      },
+      {
+        "id": "urn:ngm:class:formal-verification",
+        "label": "Formal Verification"
+      },
+      {
+        "id": "urn:ngm:class:backpropagation",
+        "label": "Backpropagation"
+      },
+      {
+        "id": "urn:ngm:class:neural-turing-machine",
+        "label": "Neural Turing Machine"
+      },
+      {
+        "id": "urn:ngm:class:agentic-ai",
+        "label": "Agentic AI"
+      },
+      {
+        "id": "urn:ngm:class:multi-agent-system",
+        "label": "Multi-Agent System"
+      },
+      {
+        "id": "urn:ngm:class:openai-o1",
+        "label": "OpenAI o1"
+      },
+      {
+        "id": "urn:ngm:class:openai-o3",
+        "label": "OpenAI o3"
+      },
+      {
+        "id": "urn:ngm:class:deepseek-r1",
+        "label": "DeepSeek-R1"
+      },
+      {
+        "id": "urn:ngm:class:anthropic-extended-thinking",
+        "label": "Anthropic Extended Thinking"
+      },
+      {
+        "id": "urn:ngm:class:google-gemini-thinking",
+        "label": "Google Gemini Thinking"
+      },
+      {
+        "id": "urn:ngm:class:gsm8k",
+        "label": "GSM8K"
+      },
+      {
+        "id": "urn:ngm:class:math-dataset",
+        "label": "MATH Dataset"
+      },
+      {
+        "id": "urn:ngm:class:big-bench-hard",
+        "label": "BIG-Bench Hard"
+      },
+      {
+        "id": "urn:ngm:class:humaneval",
+        "label": "HumanEval"
+      },
+      {
+        "id": "urn:ngm:class:aime",
+        "label": "AIME"
       }
     ]
   },
@@ -328,6 +656,11 @@
       "id": "urn:ngm:class:formal-verification",
       "label": "Formal Verification",
       "slug": "formal-verification"
+    },
+    {
+      "id": "urn:ngm:class:generative-ai-engineering",
+      "label": "Generative AI Engineering",
+      "slug": "generative-ai-engineering"
     },
     {
       "id": "urn:ngm:class:human-computer-interaction",
@@ -455,11 +788,6 @@
       "slug": "pre-trained-model"
     },
     {
-      "id": "urn:ngm:class:machine-learning-discipline-models",
-      "label": "Machine Learning Models",
-      "slug": "machine-learning-discipline-models"
-    },
-    {
       "id": "urn:ngm:class:model",
       "label": "Model",
       "slug": "model"
@@ -488,23 +816,19 @@
         "label": "Prompt Template"
       },
       {
-        "id": "urn:ngm:class:prompt-templates",
-        "label": "Prompt Templates"
-      },
-      {
-        "id": "urn:ngm:class:re-act",
-        "label": "ReAct"
-      },
-      {
         "id": "urn:ngm:class:structured-output",
         "label": "Structured Output"
+      },
+      {
+        "id": "urn:ngm:class:system-prompt",
+        "label": "System Prompt"
+      },
+      {
+        "id": "urn:ngm:class:beam-search",
+        "label": "Beam Search"
       }
     ],
     "requires": [
-      {
-        "id": "urn:ngm:class:attention",
-        "label": "Attention"
-      },
       {
         "id": "urn:ngm:class:instruction-following",
         "label": "Instruction Following"
@@ -522,8 +846,8 @@
         "label": "RLHF"
       },
       {
-        "id": "urn:ngm:class:transformer-architecture",
-        "label": "Transformer Architecture"
+        "id": "urn:ngm:class:tokenization",
+        "label": "Tokenization"
       },
       {
         "id": "urn:ngm:class:benchmarks",
@@ -532,28 +856,32 @@
       {
         "id": "urn:ngm:class:formal-verification",
         "label": "Formal Verification"
+      },
+      {
+        "id": "urn:ngm:class:knowledge-graph",
+        "label": "Knowledge Graph"
       }
     ],
     "enables": [
+      {
+        "id": "urn:ngm:class:agent",
+        "label": "Agent"
+      },
       {
         "id": "urn:ngm:class:agentic-internet",
         "label": "Agentic Internet"
       },
       {
-        "id": "urn:ngm:class:agents",
-        "label": "Agents"
-      },
-      {
-        "id": "urn:ngm:class:chatbots",
-        "label": "Chatbots"
+        "id": "urn:ngm:class:chatbot",
+        "label": "Chatbot"
       },
       {
         "id": "urn:ngm:class:cli-multi-agent-systems",
         "label": "CLI Multi-Agent Systems"
       },
       {
-        "id": "urn:ngm:class:code-generation",
-        "label": "Code Generation"
+        "id": "urn:ngm:class:reasoning-trace",
+        "label": "Reasoning Trace"
       },
       {
         "id": "urn:ngm:class:retrieval-augmented-generation",
@@ -574,16 +902,12 @@
         "label": "Artificial General Intelligence"
       },
       {
-        "id": "urn:ngm:class:attention",
-        "label": "Attention"
-      },
-      {
         "id": "urn:ngm:class:context-window",
         "label": "Context Window"
       },
       {
-        "id": "urn:ngm:class:large-language-model",
-        "label": "Large Language Model"
+        "id": "urn:ngm:class:instruction-tuning",
+        "label": "Instruction Tuning"
       },
       {
         "id": "urn:ngm:class:neural-network-text-tokenisation",
@@ -600,6 +924,10 @@
       {
         "id": "urn:ngm:class:formal-logic",
         "label": "Formal Logic"
+      },
+      {
+        "id": "urn:ngm:class:information-theory",
+        "label": "Information Theory"
       }
     ],
     "implements": [
@@ -620,16 +948,16 @@
         "label": "Instruction Following"
       },
       {
+        "id": "urn:ngm:class:prompt-caching",
+        "label": "Prompt Caching"
+      },
+      {
         "id": "urn:ngm:class:re-act",
         "label": "ReAct"
       },
       {
         "id": "urn:ngm:class:self-consistency",
         "label": "Self-Consistency"
-      },
-      {
-        "id": "urn:ngm:class:chain-of-thought-prompting",
-        "label": "Chain-of-Thought Prompting"
       },
       {
         "id": "urn:ngm:class:monte-carlo-tree-search",
@@ -644,6 +972,10 @@
       {
         "id": "urn:ngm:class:model-optimisation-and-performance",
         "label": "Model Optimisation and Performance"
+      },
+      {
+        "id": "urn:ngm:class:prompt-tuning",
+        "label": "Prompt Tuning"
       },
       {
         "id": "urn:ngm:class:reinforcement-learning-from-human-feedback",
@@ -664,17 +996,9 @@
       {
         "id": "urn:ngm:class:hallucination",
         "label": "Hallucination"
-      },
-      {
-        "id": "urn:ngm:class:pattern-matching",
-        "label": "Pattern Matching"
       }
     ],
     "bridgesTo": [
-      {
-        "id": "urn:ngm:class:formal-verification",
-        "label": "Formal Verification"
-      },
       {
         "id": "urn:ngm:class:agent-reasoning",
         "label": "Agent Reasoning"
@@ -684,8 +1008,8 @@
         "label": "Knowledge Graph"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:ai-governance",
@@ -694,6 +1018,10 @@
       {
         "id": "urn:ngm:class:ethics",
         "label": "Ethics"
+      },
+      {
+        "id": "urn:ngm:class:human-oversight",
+        "label": "Human Oversight"
       },
       {
         "id": "urn:ngm:class:decentralised-finance",
@@ -748,24 +1076,24 @@
         "label": "AI Adoption"
       },
       {
-        "id": "urn:ngm:class:ai-alignment",
-        "label": "AI Alignment"
-      },
-      {
-        "id": "urn:ngm:class:code-generation",
-        "label": "Code Generation"
+        "id": "urn:ngm:class:benchmark-evaluation",
+        "label": "Benchmark Evaluation"
       },
       {
         "id": "urn:ngm:class:cognitive-ai",
         "label": "Cognitive AI"
       },
       {
-        "id": "urn:ngm:class:evaluation-benchmarks-and-leaderboards",
-        "label": "Evaluation benchmarks and leaderboards"
+        "id": "urn:ngm:class:multimodal-ai-architecture-reasoning",
+        "label": "Multimodal Reasoning"
       },
       {
         "id": "urn:ngm:class:retrieval-augmented-generation",
         "label": "Retrieval-Augmented Generation"
+      },
+      {
+        "id": "urn:ngm:class:agent",
+        "label": "Agent"
       },
       {
         "id": "urn:ngm:class:agentic-internet",
@@ -782,12 +1110,12 @@
         "label": "AI Technology Skills Curriculum"
       },
       {
-        "id": "urn:ngm:class:constitutional-ai-training-methodology-language-model-family",
-        "label": "Constitutional AI Language Model Family"
+        "id": "urn:ngm:class:benchmark-evaluation",
+        "label": "Benchmark Evaluation"
       },
       {
-        "id": "urn:ngm:class:evaluation-benchmarks-and-leaderboards",
-        "label": "Evaluation benchmarks and leaderboards"
+        "id": "urn:ngm:class:constitutional-ai-training-methodology-language-model-family",
+        "label": "Constitutional AI Language Model Family"
       },
       {
         "id": "urn:ngm:class:openai-research-organisation",
@@ -820,6 +1148,10 @@
         "label": "AI Safety"
       },
       {
+        "id": "urn:ngm:class:ai-safety-research",
+        "label": "AI Safety Research"
+      },
+      {
         "id": "urn:ngm:class:artificial-intelligence",
         "label": "Artificial Intelligence"
       },
@@ -838,16 +1170,16 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:agents",
-        "label": "Agents"
+        "id": "urn:ngm:class:agent",
+        "label": "Agent"
       },
       {
         "id": "urn:ngm:class:ai-adoption",
         "label": "AI Adoption"
       },
       {
-        "id": "urn:ngm:class:ai-risks",
-        "label": "AI Risks"
+        "id": "urn:ngm:class:ai-risk",
+        "label": "AI Risk"
       },
       {
         "id": "urn:ngm:class:ai-scrapers",
@@ -862,8 +1194,8 @@
         "label": "Bias in Large Language Models"
       },
       {
-        "id": "urn:ngm:class:chatbots",
-        "label": "Chatbots"
+        "id": "urn:ngm:class:chatbot",
+        "label": "Chatbot"
       },
       {
         "id": "urn:ngm:class:cognitive-ai",
@@ -878,12 +1210,16 @@
       "label": "AI Agent"
     },
     {
-      "slug": "ai-agents",
-      "label": "ai agents"
+      "slug": "ai-companies",
+      "label": "AI Companies"
     },
     {
-      "slug": "ai-inference",
-      "label": "AI Inference"
+      "slug": "ai-search",
+      "label": "AI Search"
+    },
+    {
+      "slug": "arc-agi",
+      "label": "ARC-AGI"
     },
     {
       "slug": "action-executor",
@@ -914,6 +1250,10 @@
       "label": "Agent Orchestrator"
     },
     {
+      "slug": "agent",
+      "label": "Agent"
+    },
+    {
       "slug": "agentic-ai",
       "label": "agentic ai"
     },
@@ -926,8 +1266,12 @@
       "label": "Agentic Workflow"
     },
     {
-      "slug": "agents",
-      "label": "Agents"
+      "slug": "apollo-research",
+      "label": "Apollo Research"
+    },
+    {
+      "slug": "artificial-general-intelligence",
+      "label": "Artificial General Intelligence"
     },
     {
       "slug": "auto-gen",
@@ -940,6 +1284,10 @@
     {
       "slug": "autonomous-task-execution",
       "label": "Autonomous Task Execution"
+    },
+    {
+      "slug": "code-generation",
+      "label": "Code Generation"
     },
     {
       "slug": "cognitive-architecture",
@@ -958,8 +1306,16 @@
       "label": "CrewAI"
     },
     {
+      "slug": "dspy",
+      "label": "DSPy"
+    },
+    {
       "slug": "decision-engine",
       "label": "Decision Engine"
+    },
+    {
+      "slug": "function-calling",
+      "label": "Function Calling"
     },
     {
       "slug": "gpt-engineer",
@@ -974,16 +1330,32 @@
       "label": "IDE Coding Agents"
     },
     {
-      "slug": "llm-application-frameworks",
-      "label": "LLM Application Frameworks"
+      "slug": "inference",
+      "label": "Inference"
+    },
+    {
+      "slug": "jailbreaking",
+      "label": "Jailbreaking"
+    },
+    {
+      "slug": "llm-application-framework",
+      "label": "LLM Application Framework"
     },
     {
       "slug": "machine-translation",
       "label": "Machine Translation"
     },
     {
+      "slug": "model-scale",
+      "label": "Model Scale"
+    },
+    {
       "slug": "multi-layer-agentic-governance-framework",
       "label": "Multi-Layer Agentic Governance Framework"
+    },
+    {
+      "slug": "opaque-ai",
+      "label": "Opaque AI"
     },
     {
       "slug": "pretraining",
@@ -1002,12 +1374,28 @@
       "label": "Proprietary Large Language Models"
     },
     {
+      "slug": "reasoning",
+      "label": "Reasoning"
+    },
+    {
       "slug": "reflection",
       "label": "Reflection"
     },
     {
       "slug": "safety-and-alignment",
       "label": "Safety and alignment"
+    },
+    {
+      "slug": "self-reflection",
+      "label": "Self-Reflection"
+    },
+    {
+      "slug": "static-inference-pipeline",
+      "label": "Static Inference Pipeline"
+    },
+    {
+      "slug": "task-planning",
+      "label": "Task Planning"
     },
     {
       "slug": "terminal-coding-agents",
@@ -1018,5 +1406,197 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2201.11903"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2212.10001"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2409.12183"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2112.00114"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2211.14275"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2205.11916"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2210.03493"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2203.11171"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2205.10625"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2211.12588"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2210.03629"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2305.10601"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2308.09687"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2305.20050"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://openai.com/index/learning-to-reason-with-llms/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41586-025-09422-z"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://platform.claude.com/docs/en/build-with-claude/extended-thinking"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://platform.claude.com/docs/en/build-with-claude/thinking-steering-and-cost"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2304.15004"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2305.04388"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2505.05410"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2506.06941"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2507.11473"
+    },
+    {
+      "id": "24",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/guidelines-gpai-providers"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2305.15408"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2310.07923"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2110.14168"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2206.07682"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2211.10435"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2303.17651"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2210.00720"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2104.08786"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2408.03314"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2506.07142"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2103.03874"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2210.09261"
+    },
+    {
+      "id": "33",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2307.13702"
+    },
+    {
+      "id": "37",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2507.05246"
+    }
+  ]
 }

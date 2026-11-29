@@ -23,7 +23,7 @@ uses:
   - urn:ngm:class:zero-knowledge-proof
   - urn:ngm:class:verifiable-credentials
 supports:
-  - urn:ngm:class:uk-online-safety-act
+  - urn:ngm:class:online-safety-act-2023
   - urn:ngm:class:online-safety-act-2023
   - urn:ngm:class:data-minimisation
 standardizedBy:

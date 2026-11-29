@@ -9,7 +9,6 @@ maturity: emerging
 quality: 0.72
 is-a:
   - urn:ngm:class:infra-network-and-comms
-  - urn:ngm:class:owl-thing
 hasPart:
   - urn:ngm:class:congestion-control
   - urn:ngm:class:flow-control
@@ -28,7 +27,7 @@ dependsOn:
   - urn:ngm:class:packet-switching
   - urn:ngm:class:internet-protocol
 implements:
-  - urn:ngm:class:transmission-control-protocol
+  - urn:ngm:class:tcp
   - urn:ngm:class:user-datagram-protocol
   - urn:ngm:class:quic
   - urn:ngm:class:stream-control-transmission-protocol
@@ -36,10 +35,10 @@ contrastsWith:
   - urn:ngm:class:data-link-layer
   - urn:ngm:class:physical-layer
 bridgesTo:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:network-security
   - urn:ngm:class:transport-layer-security
-  - urn:ngm:class:transmission-control-protocol
+  - urn:ngm:class:tcp
   - urn:ngm:class:congestion-control
 uses:
   - urn:ngm:class:port-number

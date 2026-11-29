@@ -1,0 +1,386 @@
+{
+  "id": "urn:visionflow:page:4035c9d45dfd040db46a9682d433b6e412352eeda90c67ccc4755905e5c3324f",
+  "title": "Answer Set Programming",
+  "slug": "answer-set-programming",
+  "public": true,
+  "classIri": "urn:ngm:class:answer-set-programming",
+  "domain": "artificial-intelligence",
+  "provenance": {
+    "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
+    "label": "jjohare",
+    "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
+    "via": "agent:fill-mesh/1.0"
+  },
+  "certification": {
+    "state": "pending",
+    "keys": []
+  },
+  "definition": "Answer Set Programming (ASP) is a declarative programming paradigm, rooted in [[Logic Programming]] and non-monotonic reasoning, in which a problem is written as a logic program with default negation and its solutions are the stable models, called answer sets, of that program. A grounder and solver compute the answer sets, so the programmer states what a solution must satisfy rather than how to search for it.",
+  "subClassOf": [
+    {
+      "id": "urn:ngm:class:logic-programming",
+      "label": "Logic Programming"
+    }
+  ],
+  "entityType": "Class",
+  "qualityScore": 0.0,
+  "maturity": "emerging",
+  "relationships": {
+    "hasPart": [],
+    "requires": [],
+    "enables": [],
+    "dependsOn": [],
+    "implements": [],
+    "contrastsWith": [],
+    "bridgesTo": [],
+    "uses": [],
+    "supports": [],
+    "standardizedBy": [],
+    "partOf": [],
+    "relatedTo": []
+  },
+  "inferredSuperClasses": [
+    {
+      "id": "urn:ngm:class:ai-technique",
+      "label": "AI Technique",
+      "slug": "ai-technique"
+    },
+    {
+      "id": "urn:ngm:class:programming-paradigm",
+      "label": "Programming Paradigm",
+      "slug": "programming-paradigm"
+    },
+    {
+      "id": "urn:ngm:class:ai-research-area",
+      "label": "AI Research Area",
+      "slug": "ai-research-area"
+    },
+    {
+      "id": "urn:ngm:class:artificial-intelligence",
+      "label": "Artificial Intelligence",
+      "slug": "artificial-intelligence"
+    }
+  ],
+  "inheritedRelations": {
+    "hasPart": [
+      {
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
+      },
+      {
+        "id": "urn:ngm:class:deep-learning",
+        "label": "Deep Learning"
+      },
+      {
+        "id": "urn:ngm:class:federated-learning",
+        "label": "Federated Learning"
+      },
+      {
+        "id": "urn:ngm:class:generative-ai",
+        "label": "Generative AI"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning",
+        "label": "Machine Learning"
+      },
+      {
+        "id": "urn:ngm:class:natural-language-processing",
+        "label": "Natural Language Processing"
+      },
+      {
+        "id": "urn:ngm:class:reasoning",
+        "label": "Reasoning"
+      },
+      {
+        "id": "urn:ngm:class:reinforcement-learning",
+        "label": "Reinforcement Learning"
+      }
+    ],
+    "requires": [
+      {
+        "id": "urn:ngm:class:knowledge-representation",
+        "label": "Knowledge Representation"
+      },
+      {
+        "id": "urn:ngm:class:reasoning",
+        "label": "Reasoning"
+      },
+      {
+        "id": "urn:ngm:class:computational-infrastructure",
+        "label": "Computational Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:neural-network",
+        "label": "Neural Network"
+      },
+      {
+        "id": "urn:ngm:class:training-data",
+        "label": "Training Data"
+      }
+    ],
+    "enables": [
+      {
+        "id": "urn:ngm:class:expert-systems",
+        "label": "Expert Systems"
+      },
+      {
+        "id": "urn:ngm:class:formal-verification",
+        "label": "Formal Verification"
+      },
+      {
+        "id": "urn:ngm:class:knowledge-graph",
+        "label": "Knowledge Graph"
+      },
+      {
+        "id": "urn:ngm:class:ai-augmented-software-engineering",
+        "label": "AI-Augmented Software Engineering"
+      },
+      {
+        "id": "urn:ngm:class:deep-learning",
+        "label": "Deep Learning"
+      },
+      {
+        "id": "urn:ngm:class:autonomous-system",
+        "label": "Autonomous System"
+      },
+      {
+        "id": "urn:ngm:class:decision-support",
+        "label": "Decision Support"
+      },
+      {
+        "id": "urn:ngm:class:intelligent-automation",
+        "label": "Intelligent Automation"
+      }
+    ],
+    "bridgesTo": [
+      {
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
+      },
+      {
+        "id": "urn:ngm:class:digital-twin",
+        "label": "Digital Twin"
+      },
+      {
+        "id": "urn:ngm:class:robotics",
+        "label": "Robotics"
+      },
+      {
+        "id": "urn:ngm:class:telecollaboration",
+        "label": "Telecollaboration"
+      }
+    ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:database-query",
+        "label": "Database Query"
+      },
+      {
+        "id": "urn:ngm:class:logic-programming",
+        "label": "Logic Programming"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning",
+        "label": "Machine Learning"
+      }
+    ],
+    "relatedTo": [
+      {
+        "id": "urn:ngm:class:artificial-intelligence",
+        "label": "Artificial Intelligence"
+      },
+      {
+        "id": "urn:ngm:class:knowledge-base",
+        "label": "Knowledge Base"
+      },
+      {
+        "id": "urn:ngm:class:natural-language-processing",
+        "label": "Natural Language Processing"
+      },
+      {
+        "id": "urn:ngm:class:semantic-web",
+        "label": "Semantic Web"
+      },
+      {
+        "id": "urn:ngm:class:software-engineering",
+        "label": "Software Engineering"
+      },
+      {
+        "id": "urn:ngm:class:symbolic-ai",
+        "label": "Symbolic AI"
+      },
+      {
+        "id": "urn:ngm:class:ai-application",
+        "label": "AI Application"
+      },
+      {
+        "id": "urn:ngm:class:neural-network",
+        "label": "Neural Network"
+      }
+    ]
+  },
+  "wikilinks": [
+    {
+      "slug": "logic-programming",
+      "label": "Logic Programming"
+    },
+    {
+      "slug": "closed-world-assumption",
+      "label": "Closed World Assumption"
+    },
+    {
+      "slug": "sat-solving",
+      "label": "Sat Solving"
+    },
+    {
+      "slug": "knowledge-representation",
+      "label": "Knowledge Representation"
+    },
+    {
+      "slug": "constraint-satisfaction",
+      "label": "Constraint Satisfaction"
+    },
+    {
+      "slug": "automated-planning",
+      "label": "Automated Planning"
+    },
+    {
+      "slug": "constraint-based-design",
+      "label": "Constraint Based Design"
+    },
+    {
+      "slug": "constraint-solver",
+      "label": "Constraint Solver"
+    },
+    {
+      "slug": "integer-programming",
+      "label": "Integer Programming"
+    },
+    {
+      "slug": "combinatorial-optimisation",
+      "label": "Combinatorial Optimisation"
+    },
+    {
+      "slug": "neuro-symbolic-ai",
+      "label": "Neuro Symbolic Ai"
+    },
+    {
+      "slug": "large-language-model",
+      "label": "Large Language Model"
+    },
+    {
+      "slug": "automated-reasoning",
+      "label": "Automated Reasoning"
+    },
+    {
+      "slug": "explainable-ai",
+      "label": "Explainable AI"
+    },
+    {
+      "slug": "rule-based-systems",
+      "label": "Rule-Based Systems"
+    }
+  ],
+  "backlinks": [
+    {
+      "slug": "closed-world-assumption",
+      "label": "Closed World Assumption"
+    },
+    {
+      "slug": "constraint",
+      "label": "Constraint"
+    }
+  ],
+  "reviewBinding": {
+    "current": 0,
+    "stale": 0,
+    "unbound": 0
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.cs.utexas.edu/~ai-lab/?gel88"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/fullHtml/10.1145/2043174.2043195"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://ar5iv.labs.arxiv.org/html/2307.07699"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://potassco.org/clingo/"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1007/978-3-032-04587-4_19"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://www.cambridge.org/core/journals/theory-and-practice-of-logic-programming/article/abs/aspcore2-input-language-format/292E52334010C1F62E4469ABCD66228E"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://pdfs.semanticscholar.org/9e6b/10f80a3ec26966f5864c9aba8c6502392c01.pdf"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://resolve.cambridge.org/core/journals/theory-and-practice-of-logic-programming/issue/4F99A3E9ACA27E0EB1B7B5C4EB03C0FB"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://github.com/potassco/clingo/releases"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.cambridge.org/core/journals/theory-and-practice-of-logic-programming/article/winning-snake-design-choices-in-multishot-asp/3124BFDDB7726552C69D8E26EC15CB35"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://drops.dagstuhl.de/entities/document/10.4230/OASIcs.RW.2024/2025.8"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://academic.oup.com/jigpal/article/34/6/jzag055/9022402"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://ijcai.org/proceedings/2025/482"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2604.27960"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://link.springer.com/10.1007/s10844-025-01017-4"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/pdf/2512.17093"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://proceedings.kr.org/2026/103/kr2026-0103-reiners-et-al.pdf"
+    }
+  ]
+}

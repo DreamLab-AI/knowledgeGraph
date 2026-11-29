@@ -13,7 +13,7 @@ hasPart:
   - urn:ngm:class:parameter
 requires:
   - urn:ngm:class:gradient-descent
-  - urn:ngm:class:training
+  - urn:ngm:class:model-training
   - urn:ngm:class:optimisation
 enables:
   - urn:ngm:class:activation-function

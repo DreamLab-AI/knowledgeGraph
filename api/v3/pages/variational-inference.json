@@ -43,10 +43,6 @@
       {
         "id": "urn:ngm:class:graphical-model",
         "label": "Probabilistic Graphical Model"
-      },
-      {
-        "id": "urn:ngm:class:graphical-model",
-        "label": "Probabilistic Graphical Model"
       }
     ],
     "enables": [
@@ -69,10 +65,6 @@
       {
         "id": "urn:ngm:class:amortised-inference",
         "label": "Amortised Inference"
-      },
-      {
-        "id": "urn:ngm:class:latent-diffusion",
-        "label": "Latent Diffusion Model"
       }
     ],
     "dependsOn": [],
@@ -115,8 +107,8 @@
         "label": "Mean-Field Approximation"
       },
       {
-        "id": "urn:ngm:class:normalising-flows",
-        "label": "Normalising Flows"
+        "id": "urn:ngm:class:normalising-flow",
+        "label": "Normalising Flow"
       }
     ],
     "supports": [],
@@ -560,20 +552,36 @@
       "label": "cost function"
     },
     {
-      "slug": "diffusion-models",
-      "label": "Diffusion Models"
+      "slug": "diffusion-model",
+      "label": "Diffusion Model"
     },
     {
       "slug": "embodied-minds",
       "label": "Embodied Minds"
     },
     {
-      "slug": "generative-adversarial-networks",
-      "label": "Generative Adversarial Networks"
+      "slug": "generative-adversarial-network",
+      "label": "Generative Adversarial Network"
     },
     {
       "slug": "inpainting",
       "label": "Inpainting"
+    },
+    {
+      "slug": "laplace-approximation",
+      "label": "Laplace Approximation"
+    },
+    {
+      "slug": "marginal-likelihood",
+      "label": "Marginal Likelihood"
+    },
+    {
+      "slug": "negative-log-likelihood",
+      "label": "Negative Log-Likelihood"
+    },
+    {
+      "slug": "numpyro",
+      "label": "NumPyro"
     },
     {
       "slug": "probabilistic-inference",
@@ -582,6 +590,10 @@
     {
       "slug": "probabilistic-model",
       "label": "Probabilistic Model"
+    },
+    {
+      "slug": "pymc",
+      "label": "PyMC"
     },
     {
       "slug": "sampling",
@@ -594,10 +606,6 @@
     {
       "slug": "variational-autoencoder",
       "label": "Variational Autoencoder"
-    },
-    {
-      "slug": "variational-autoencoders",
-      "label": "Variational Autoencoders"
     }
   ],
   "reviewBinding": {

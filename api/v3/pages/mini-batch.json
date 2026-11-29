@@ -222,8 +222,8 @@
         "label": "Automatic Differentiation"
       },
       {
-        "id": "urn:ngm:class:computational-graph",
-        "label": "Computational Graph"
+        "id": "urn:ngm:class:computation-graph",
+        "label": "Computation Graph"
       },
       {
         "id": "urn:ngm:class:objective-function",

@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Data parallelism is a parallel computing strategy in which the same operation is applied simultaneously to different partitions of a dataset distributed across multiple processing units. In machine learning it is the dominant approach to scaling model training: the model is replicated on every worker, each worker computes gradients on a distinct mini-batch shard, and gradients are aggregated through collective communication such as all-reduce before the synchronised parameter update. This contrasts with model parallelism, which splits a single model across devices, and underpins large-scale training on GPU and TPU clusters.",
+  "definition": "Data parallelism is a way of scaling computation in which every worker holds the same program, or in machine learning the same model, and applies it to a different slice of the data. In neural network training each device computes gradients on its own share of a mini-batch, and the gradients are combined by a collective operation before a synchronised update. It is the outermost and most widely used axis of parallelism in large-scale training.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:parallel-processing",
@@ -26,8 +26,8 @@
       "label": "Distributed Training"
     },
     {
-      "id": "urn:ngm:class:distributed-ai-training",
-      "label": "Distributed AI Training"
+      "id": "urn:ngm:class:distributed-training",
+      "label": "Distributed Training"
     }
   ],
   "entityType": "Class",
@@ -74,8 +74,8 @@
         "label": "Synchronisation"
       },
       {
-        "id": "urn:ngm:class:network-bandwidth",
-        "label": "Network Bandwidth"
+        "id": "urn:ngm:class:bandwidth",
+        "label": "Bandwidth"
       },
       {
         "id": "urn:ngm:class:nccl",
@@ -114,6 +114,10 @@
       {
         "id": "urn:ngm:class:large-language-model",
         "label": "Large Language Model"
+      },
+      {
+        "id": "urn:ngm:class:fault-tolerance",
+        "label": "Fault Tolerance"
       }
     ],
     "dependsOn": [
@@ -206,8 +210,8 @@
         "label": "GPU Compute"
       },
       {
-        "id": "urn:ngm:class:tpu",
-        "label": "TPU"
+        "id": "urn:ngm:class:tensor-processing-unit",
+        "label": "Tensor Processing Unit"
       }
     ],
     "supports": [
@@ -331,11 +335,6 @@
       "slug": "computing-infrastructure"
     },
     {
-      "id": "urn:ngm:class:distributed-computing",
-      "label": "Distributed Computing",
-      "slug": "distributed-computing"
-    },
-    {
       "id": "urn:ngm:class:high-performance-computing",
       "label": "High-Performance Computing",
       "slug": "high-performance-computing"
@@ -371,16 +370,6 @@
       "slug": "cat-ai-infrastructure"
     },
     {
-      "id": "urn:ngm:class:concurrent-computing",
-      "label": "Concurrent Computing",
-      "slug": "concurrent-computing"
-    },
-    {
-      "id": "urn:ngm:class:coordination-systems",
-      "label": "Coordination Systems",
-      "slug": "coordination-systems"
-    },
-    {
       "id": "urn:ngm:class:digital-infrastructure",
       "label": "Digital Infrastructure",
       "slug": "digital-infrastructure"
@@ -389,16 +378,6 @@
       "id": "urn:ngm:class:infra-computing-and-cloud",
       "label": "Computing and Cloud",
       "slug": "infra-computing-and-cloud"
-    },
-    {
-      "id": "urn:ngm:class:infra-network-and-comms",
-      "label": "Network and Communication",
-      "slug": "infra-network-and-comms"
-    },
-    {
-      "id": "urn:ngm:class:networked-systems",
-      "label": "Networked Systems",
-      "slug": "networked-systems"
     },
     {
       "id": "urn:ngm:class:infrastructure",
@@ -433,12 +412,12 @@
         "label": "Model Parallelism"
       },
       {
-        "id": "urn:ngm:class:tensor-parallelism",
-        "label": "Tensor Parallelism"
+        "id": "urn:ngm:class:sequence-parallelism",
+        "label": "Sequence Parallelism"
       },
       {
-        "id": "urn:ngm:class:zero-redundancy-optimiser",
-        "label": "ZeRO Redundancy Optimiser"
+        "id": "urn:ngm:class:tensor-parallelism",
+        "label": "Tensor Parallelism"
       }
     ],
     "requires": [
@@ -451,8 +430,16 @@
         "label": "Memory Bandwidth"
       },
       {
+        "id": "urn:ngm:class:backpropagation",
+        "label": "Backpropagation"
+      },
+      {
         "id": "urn:ngm:class:gpu-compute",
         "label": "GPU Compute"
+      },
+      {
+        "id": "urn:ngm:class:gradient-descent",
+        "label": "Gradient Descent"
       },
       {
         "id": "urn:ngm:class:gradient-synchronisation",
@@ -463,16 +450,8 @@
         "label": "High-Speed Interconnect"
       },
       {
-        "id": "urn:ngm:class:mixed-precision-training",
-        "label": "Mixed Precision Training"
-      },
-      {
-        "id": "urn:ngm:class:backpropagation",
-        "label": "Backpropagation"
-      },
-      {
-        "id": "urn:ngm:class:gradient-descent",
-        "label": "Gradient Descent"
+        "id": "urn:ngm:class:loss-function",
+        "label": "Loss Function"
       }
     ],
     "enables": [
@@ -505,8 +484,8 @@
         "label": "Model Scaling"
       },
       {
-        "id": "urn:ngm:class:reinforcement-learning-from-human-feedback",
-        "label": "Reinforcement Learning from Human Feedback"
+        "id": "urn:ngm:class:model-training",
+        "label": "Model Training"
       }
     ],
     "dependsOn": [
@@ -523,16 +502,12 @@
         "label": "Collective Communication"
       },
       {
-        "id": "urn:ngm:class:distributed-computing",
-        "label": "Distributed Computing"
-      },
-      {
-        "id": "urn:ngm:class:mixed-precision-training",
-        "label": "Mixed Precision Training"
-      },
-      {
         "id": "urn:ngm:class:deep-speed",
         "label": "DeepSpeed"
+      },
+      {
+        "id": "urn:ngm:class:distributed-computing",
+        "label": "Distributed Computing"
       },
       {
         "id": "urn:ngm:class:infiniband",
@@ -541,28 +516,16 @@
       {
         "id": "urn:ngm:class:megatron-lm",
         "label": "Megatron-LM"
+      },
+      {
+        "id": "urn:ngm:class:mixed-precision-training",
+        "label": "Mixed Precision Training"
       }
     ],
     "implements": [
       {
         "id": "urn:ngm:class:all-reduce-algorithm",
         "label": "All-Reduce Algorithm"
-      },
-      {
-        "id": "urn:ngm:class:flash-attention",
-        "label": "Flash Attention"
-      },
-      {
-        "id": "urn:ngm:class:gradient-checkpointing",
-        "label": "Gradient Checkpointing"
-      },
-      {
-        "id": "urn:ngm:class:ring-allreduce",
-        "label": "Ring-Allreduce"
-      },
-      {
-        "id": "urn:ngm:class:sequence-parallelism",
-        "label": "Sequence Parallelism"
       },
       {
         "id": "urn:ngm:class:di-lo-co",
@@ -573,14 +536,34 @@
         "label": "Federated Learning"
       },
       {
+        "id": "urn:ngm:class:flash-attention",
+        "label": "Flash Attention"
+      },
+      {
+        "id": "urn:ngm:class:gradient-checkpointing",
+        "label": "Gradient Checkpointing"
+      },
+      {
         "id": "urn:ngm:class:model-parallelism",
         "label": "Model Parallelism"
+      },
+      {
+        "id": "urn:ngm:class:pipeline-parallelism",
+        "label": "Pipeline Parallelism"
+      },
+      {
+        "id": "urn:ngm:class:ring-allreduce",
+        "label": "Ring-Allreduce"
       }
     ],
     "contrastsWith": [
       {
         "id": "urn:ngm:class:sequential-computing",
         "label": "Sequential Computing"
+      },
+      {
+        "id": "urn:ngm:class:edge-ai-training",
+        "label": "Edge AI Training"
       },
       {
         "id": "urn:ngm:class:single-device-training",
@@ -591,24 +574,20 @@
         "label": "Transfer Learning"
       },
       {
-        "id": "urn:ngm:class:edge-ai-training",
-        "label": "Edge AI Training"
-      },
-      {
         "id": "urn:ngm:class:general-purpose-computing",
         "label": "General-Purpose Computing"
       },
       {
-        "id": "urn:ngm:class:centralised-computing",
-        "label": "Centralised Computing"
+        "id": "urn:ngm:class:expert-systems",
+        "label": "Expert System"
       },
       {
-        "id": "urn:ngm:class:embarrassingly-parallel-batch",
-        "label": "Embarrassingly Parallel Batch"
+        "id": "urn:ngm:class:rule-based-systems",
+        "label": "Rule-Based System"
       },
       {
-        "id": "urn:ngm:class:mainframe-computing",
-        "label": "Mainframe Computing"
+        "id": "urn:ngm:class:symbolic-ai",
+        "label": "Symbolic AI"
       }
     ],
     "bridgesTo": [
@@ -633,16 +612,16 @@
         "label": "Association Rule Learning"
       },
       {
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
+      },
+      {
         "id": "urn:ngm:class:data-governance",
         "label": "Data Governance"
       },
       {
         "id": "urn:ngm:class:geospatial-feature-extraction",
         "label": "Geospatial Feature Extraction"
-      },
-      {
-        "id": "urn:ngm:class:responsible-ai",
-        "label": "Responsible AI"
       }
     ],
     "uses": [
@@ -655,8 +634,20 @@
         "label": "Thread"
       },
       {
+        "id": "urn:ngm:class:activation-recomputation",
+        "label": "Activation Recomputation"
+      },
+      {
         "id": "urn:ngm:class:deep-speed",
         "label": "DeepSpeed"
+      },
+      {
+        "id": "urn:ngm:class:fsdp",
+        "label": "FSDP"
+      },
+      {
+        "id": "urn:ngm:class:gradient-checkpointing",
+        "label": "Gradient Checkpointing"
       },
       {
         "id": "urn:ngm:class:jax",
@@ -665,18 +656,6 @@
       {
         "id": "urn:ngm:class:megatron-lm",
         "label": "Megatron-LM"
-      },
-      {
-        "id": "urn:ngm:class:nvidia-nccl",
-        "label": "NVIDIA NCCL"
-      },
-      {
-        "id": "urn:ngm:class:py-torch",
-        "label": "PyTorch"
-      },
-      {
-        "id": "urn:ngm:class:torchtitan",
-        "label": "TorchTitan"
       }
     ],
     "supports": [
@@ -685,20 +664,20 @@
         "label": "Computer Vision"
       },
       {
+        "id": "urn:ngm:class:diffusion-model",
+        "label": "Diffusion Model"
+      },
+      {
+        "id": "urn:ngm:class:mixture-of-experts",
+        "label": "Mixture of Experts"
+      },
+      {
         "id": "urn:ngm:class:natural-language-processing",
         "label": "Natural Language Processing"
       },
       {
         "id": "urn:ngm:class:reinforcement-learning-from-human-feedback",
         "label": "Reinforcement Learning from Human Feedback"
-      },
-      {
-        "id": "urn:ngm:class:diffusion-models",
-        "label": "Diffusion Models"
-      },
-      {
-        "id": "urn:ngm:class:mixture-of-experts",
-        "label": "Mixture of Experts"
       },
       {
         "id": "urn:ngm:class:artificial-intelligence",
@@ -719,7 +698,7 @@
         "label": "CUDA"
       },
       {
-        "id": "urn:ngm:class:mpi",
+        "id": "urn:ngm:class:message-passing-interface",
         "label": "MPI"
       },
       {
@@ -731,16 +710,16 @@
         "label": "MLCommons"
       },
       {
-        "id": "urn:ngm:class:mpi-standard",
-        "label": "MPI Standard"
-      },
-      {
         "id": "urn:ngm:class:mlperf-training-benchmark",
         "label": "MLPerf Training Benchmark"
       },
       {
         "id": "urn:ngm:class:mlsys-conference",
         "label": "MLSys Conference"
+      },
+      {
+        "id": "urn:ngm:class:mpi-standard",
+        "label": "MPI Standard"
       },
       {
         "id": "urn:ngm:class:neurips-systems-track",
@@ -783,12 +762,12 @@
         "label": "Megatron-LM"
       },
       {
-        "id": "urn:ngm:class:mlperf",
-        "label": "MLPerf"
+        "id": "urn:ngm:class:mlops",
+        "label": "MLOps"
       },
       {
-        "id": "urn:ngm:class:zero-redundancy-optimiser",
-        "label": "ZeRO Redundancy Optimiser"
+        "id": "urn:ngm:class:mlperf",
+        "label": "MLPerf"
       }
     ]
   },
@@ -799,17 +778,141 @@
       "label": "FSDP"
     },
     {
+      "slug": "high-speed-interconnect",
+      "label": "High-Speed Interconnect"
+    },
+    {
       "slug": "large-scale-training",
       "label": "Large-Scale Training"
     },
     {
+      "slug": "nccl",
+      "label": "NCCL"
+    },
+    {
       "slug": "parameter-server",
       "label": "Parameter Server"
+    },
+    {
+      "slug": "zero-redundancy-optimiser",
+      "label": "ZeRO Redundancy Optimiser"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1802.05799"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://github.com/horovod/horovod"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://docs.nvidia.com/deeplearning/nccl/archives/nccl_2293/pdf/NCCL-Release-Notes.pdf"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2006.15704"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://research.google/pubs/large-scale-distributed-deep-networks/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.usenix.org/conference/osdi14/technical-sessions/presentation/li_mu"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1706.02677"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1609.04836"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1708.03888"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1910.02054"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2304.11277"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://docs.pytorch.org/docs/main/distributed/fsdp.html"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://docs.pytorch.org/tutorials/intermediate/FSDP_tutorial.html"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2104.04473"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2407.21783"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1710.03740"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1712.01887"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1905.13727"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2311.08105"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2501.18512"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1602.05629"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://aiwiki.ai/wiki/nccl"
+    }
+  ]
 }

@@ -37,10 +37,6 @@
         "label": "Correspondent Banking"
       },
       {
-        "id": "urn:ngm:class:aml-kyc-compliance",
-        "label": "AML/KYC"
-      },
-      {
         "id": "urn:ngm:class:currency-exchange",
         "label": "Currency Exchange"
       }
@@ -57,10 +53,6 @@
       {
         "id": "urn:ngm:class:financial-inclusion",
         "label": "Financial Inclusion"
-      },
-      {
-        "id": "urn:ngm:class:remittances",
-        "label": "Remittance"
       }
     ],
     "dependsOn": [
@@ -96,10 +88,6 @@
       {
         "id": "urn:ngm:class:consensus-mechanism",
         "label": "Consensus Mechanism"
-      },
-      {
-        "id": "urn:ngm:class:tokenization",
-        "label": "Tokenisation"
       },
       {
         "id": "urn:ngm:class:tokenization",
@@ -226,12 +214,12 @@
         "label": "Payment Systems"
       },
       {
-        "id": "urn:ngm:class:token-economics",
-        "label": "Token Economics"
-      },
-      {
         "id": "urn:ngm:class:tokenomics",
         "label": "Tokenomics"
+      },
+      {
+        "id": "urn:ngm:class:edge-computing",
+        "label": "Edge Computing"
       }
     ],
     "requires": [
@@ -242,10 +230,6 @@
       {
         "id": "urn:ngm:class:financial-regulation",
         "label": "Financial Regulation"
-      },
-      {
-        "id": "urn:ngm:class:kyc-aml",
-        "label": "KYC/AML"
       },
       {
         "id": "urn:ngm:class:smart-contract",
@@ -266,6 +250,10 @@
       {
         "id": "urn:ngm:class:sensor-fusion",
         "label": "Sensor Fusion"
+      },
+      {
+        "id": "urn:ngm:class:cognitive-science",
+        "label": "Cognitive Science"
       }
     ],
     "enables": [
@@ -330,8 +318,8 @@
         "label": "Cryptocurrency"
       },
       {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       },
       {
         "id": "urn:ngm:class:3-d-reconstruction",
@@ -364,8 +352,8 @@
         "label": "Cryptography"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       },
       {
         "id": "urn:ngm:class:machine-learning",

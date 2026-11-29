@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Reproducible Research
 resource: urn:ngm:class:reproducible-research
-domain: ai
+domain: artificial-intelligence
 description: Reproducible research is the practice of conducting and reporting scientific work so that an independent party can obtain the same results from the same data and code. It encompasses sharing datasets, source code, computational environments, and detailed methodology alongside published findings. In machine learning it is the discipline of making experiments verifiable through fixed seeds, versione
 maturity: established
 quality: 0.62

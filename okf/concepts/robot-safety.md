@@ -17,7 +17,7 @@ hasPart:
 requires:
   - urn:ngm:class:sensor-fusion
   - urn:ngm:class:collision-avoidance
-  - urn:ngm:class:real-time-systems
+  - urn:ngm:class:real-time
   - urn:ngm:class:force-torque-sensor
 enables:
   - urn:ngm:class:human-robot-interaction

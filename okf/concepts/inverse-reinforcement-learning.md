@@ -14,8 +14,7 @@ requires:
   - urn:ngm:class:markov-decision-process
 enables:
   - urn:ngm:class:apprenticeship-learning
-  - urn:ngm:class:robot-perception
-  - urn:ngm:class:robot-learning
+  - urn:ngm:class:robotics-perception
 dependsOn:
   - urn:ngm:class:markov-decision-process
 implements:

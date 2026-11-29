@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Digital Regulation is the body of law, policy instruments, technical standards, and enforcement mechanisms that govern the development, deployment, operation, and use of digital technologies \u2014 including artificial intelligence systems, online platforms, data-driven services, and digital communications infrastructure. It addresses algorithmic accountability, platform liability, data sovereignty, content moderation obligations, cybersecurity requirements, and cross-border regulatory harmonisation, aiming to balance innovation incentives with fundamental rights protections, market competition, and public safety objectives. Digital Regulation operates across multiple jurisdictional layers \u2014 supranational, national, and sector-specific \u2014 and increasingly relies on regulatory sandboxes, conformity assessments, and co-regulatory models that involve both government bodies and industry stakeholders. Its scope has expanded rapidly with the proliferation of AI, cloud computing, and large-scale data ecosystems, making it a central mechanism for translating societal values into enforceable technical and operational constraints.",
+  "definition": "Digital Regulation is the body of statute, regulatory instruments, technical standards and enforcement practice that governs how digital technologies are built, deployed and used, including online platforms, personal-data processing, cybersecurity, crypto-assets and artificial intelligence. It combines ex ante duties with ex post enforcement across supranational, national and sector layers, and aims to reconcile innovation with fundamental rights, competition and public safety.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:governance",
@@ -146,11 +146,7 @@
         "label": "Cybersecurity"
       },
       {
-        "id": "urn:ngm:class:intellectual-property-rights-framework",
-        "label": "Intellectual Property"
-      },
-      {
-        "id": "urn:ngm:class:intellectual-property",
+        "id": "urn:ngm:class:intellectual-property-rights",
         "label": "Intellectual Property"
       }
     ]
@@ -343,6 +339,12 @@
         "label": "Telecollaboration"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:fault-tolerance",
@@ -371,8 +373,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -430,17 +432,141 @@
       "label": "Digital Services Act"
     },
     {
+      "slug": "enforcement",
+      "label": "Enforcement"
+    },
+    {
       "slug": "governance-structure",
       "label": "Governance Structure"
     },
     {
+      "slug": "online-safety",
+      "label": "Online Safety"
+    },
+    {
       "slug": "policy-enforcement",
       "label": "Policy Enforcement"
+    },
+    {
+      "slug": "technology-policy",
+      "label": "Technology Policy"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://www.nist.gov/itl/ai-risk-management-framework"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/81230.html"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://oecd.ai/en/ai-principles"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2022/2065/oj"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2022/1925/oj"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/dir/2022/2555/oj"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2023/1114/oj"
+    },
+    {
+      "id": "10",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://digital-markets-act.ec.europa.eu/system/files/2026-04/DMA%20Review%20Report_COM_2026_178_1_EN.pdf"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.consilium.europa.eu/en/press/press-releases/2026/06/29/artificial-intelligence-council-gives-final-green-light-to-simplify-and-streamline-rules/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/news/eu-agrees-simplify-ai-rules-boost-innovation-and-ban-nudification-apps-protect-citizens"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://digital-markets-act.ec.europa.eu/commission-finds-apple-and-meta-breach-digital-markets-act-2025-04-23_en"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/news/commission-fines-x-eu120-million-under-digital-services-act"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_203/IP_26_203_EN.pdf"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://ppc.land/edpb-2025-annual-report-eur1-15bn-in-gdpr-fines-new-ai-and-dma-rules/"
+    },
+    {
+      "id": "20",
+      "rel": "standard",
+      "resource": "https://www.legislation.gov.uk/ukpga/2023/50/contents"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.ofcom.org.uk/online-safety/illegal-and-harmful-content/quick-guide-to-childrens-safety-codes"
+    },
+    {
+      "id": "22",
+      "rel": "standard",
+      "resource": "https://www.legislation.gov.uk/ukpga/2025/18/2025-11-17"
+    },
+    {
+      "id": "23",
+      "rel": "standard",
+      "resource": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB53"
+    }
+  ]
 }

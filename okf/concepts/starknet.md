@@ -8,7 +8,7 @@ description: A Layer 2 validity rollup for Ethereum that uses STARK proofs to ve
 maturity: emerging
 quality: 0.72
 is-a:
-  - urn:ngm:class:layer-2-networks
+  - urn:ngm:class:layer2
 hasPart:
   - urn:ngm:class:stark
   - urn:ngm:class:sequencer
@@ -26,7 +26,7 @@ implements:
 contrastsWith:
   - urn:ngm:class:optimistic-rollup
 bridgesTo:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:security
   - urn:ngm:class:rollup
 uses:

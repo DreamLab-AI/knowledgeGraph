@@ -93,8 +93,8 @@
         "label": "REST API"
       },
       {
-        "id": "urn:ngm:class:http-protocol",
-        "label": "HTTP Protocol"
+        "id": "urn:ngm:class:http",
+        "label": "HTTP"
       },
       {
         "id": "urn:ngm:class:storage-tiering",
@@ -444,8 +444,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       },
       {
         "id": "urn:ngm:class:cloud-native-computing-foundation",
@@ -510,6 +510,10 @@
     {
       "slug": "asynchronous-video",
       "label": "Asynchronous Video"
+    },
+    {
+      "slug": "consistency-protocols",
+      "label": "Consistency Protocols"
     },
     {
       "slug": "storage-infrastructure",

@@ -11,7 +11,7 @@ is-a:
   - urn:ngm:class:head-mounted-display
 requires:
   - urn:ngm:class:spatial-mesh
-  - urn:ngm:class:spatial-anchors
+  - urn:ngm:class:spatial-anchor
 enables:
   - urn:ngm:class:mixed-reality
 bridgesTo:

@@ -10,9 +10,8 @@ quality: 0.6
 is-a:
   - urn:ngm:class:blockchain
   - urn:ngm:class:bc-protocol-and-consensus
-  - urn:ngm:class:blockchain-domain
 requires:
-  - urn:ngm:class:distributed-ledger-technology
+  - urn:ngm:class:distributed-ledger
 enables:
   - urn:ngm:class:consensus-mechanism
 bridgesTo:

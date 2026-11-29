@@ -91,10 +91,6 @@
       {
         "id": "urn:ngm:class:mev",
         "label": "MEV"
-      },
-      {
-        "id": "urn:ngm:class:financial-trading",
-        "label": "Financial Trading"
       }
     ]
   },
@@ -280,8 +276,8 @@
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:decentralized-exchange-dex",
-        "label": "Decentralized Exchange (DEX)"
+        "id": "urn:ngm:class:decentralised-exchange",
+        "label": "Decentralised Exchange"
       },
       {
         "id": "urn:ngm:class:smart-contract",
@@ -370,8 +366,8 @@
   "wikilinks": [],
   "backlinks": [
     {
-      "slug": "ai-agent-system",
-      "label": "AI Agent System"
+      "slug": "ai-agent",
+      "label": "AI Agent"
     },
     {
       "slug": "agent-communication-protocol",

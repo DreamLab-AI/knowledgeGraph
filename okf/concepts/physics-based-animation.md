@@ -10,7 +10,7 @@ quality: 0.35
 is-a:
   - urn:ngm:class:sc-display-and-rendering
 hasPart:
-  - urn:ngm:class:collision-detection-system
+  - urn:ngm:class:collision-detection
   - urn:ngm:class:constraint-solver
   - urn:ngm:class:physics-simulation-engine
   - urn:ngm:class:force-integrator
@@ -22,7 +22,7 @@ enables:
   - urn:ngm:class:cloth-simulation
   - urn:ngm:class:ragdoll-physics
   - urn:ngm:class:dynamic-character-animation
-  - urn:ngm:class:particle-systems
+  - urn:ngm:class:particle-system
 dependsOn:
   - urn:ngm:class:numerical-integration
   - urn:ngm:class:rigid-body-dynamics

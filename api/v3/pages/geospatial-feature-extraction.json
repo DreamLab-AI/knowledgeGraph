@@ -50,12 +50,7 @@
     "supports": [],
     "standardizedBy": [],
     "partOf": [],
-    "relatedTo": [
-      {
-        "id": "urn:ngm:class:earth-observation-processing",
-        "label": "Earth Observation Processing"
-      }
-    ]
+    "relatedTo": []
   },
   "inferredSuperClasses": [
     {

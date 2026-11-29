@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Enterprise Search is the organisational capability to retrieve relevant information from heterogeneous internal data sources\u2014documents, databases, emails, intranets, wikis, and code repositories\u2014through a single unified query interface with access-control enforcement. Modern systems combine full-text inverted-index retrieval with dense vector embeddings and semantic search to surface contextually relevant results beyond simple keyword matching. The discipline integrates information retrieval, knowledge management, and applied AI, requiring content connectors, identity-aware access control, relevance tuning, and low-latency indexing pipelines at organisational scale. Retrieval-Augmented Generation (RAG) architectures have become a dominant deployment pattern, passing retrieved document chunks to large language models to synthesise grounded, cited answers.",
+  "definition": "Enterprise search is the retrieval of information from an organisation's own heterogeneous sources, such as documents, email, wikis, databases, chat and code repositories, through a single query interface that respects each user's access rights. It combines keyword indexing, semantic ranking and, increasingly, language-model answer generation. Unlike public web search, it must index private content, mirror source-system permissions and work over corpora with little link structure or click data.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:information-retrieval",
@@ -138,10 +138,6 @@
         "label": "Apache Lucene"
       },
       {
-        "id": "urn:ngm:class:data-ingestion",
-        "label": "Data Ingestion Pipeline"
-      },
-      {
         "id": "urn:ngm:class:natural-language-processing",
         "label": "Natural Language Processing"
       }
@@ -160,8 +156,8 @@
         "label": "Semantic Search"
       },
       {
-        "id": "urn:ngm:class:hybrid-retrieval",
-        "label": "Hybrid Retrieval"
+        "id": "urn:ngm:class:hybrid-search",
+        "label": "Hybrid Search"
       }
     ],
     "contrastsWith": [
@@ -240,7 +236,7 @@
         "label": "Compliance Management"
       },
       {
-        "id": "urn:ngm:class:customer-relationship-management",
+        "id": "urn:ngm:class:crm",
         "label": "Customer Relationship Management"
       },
       {
@@ -254,8 +250,8 @@
         "label": "OASIS CMIS"
       },
       {
-        "id": "urn:ngm:class:saml-2-0",
-        "label": "SAML 2.0"
+        "id": "urn:ngm:class:saml",
+        "label": "SAML"
       },
       {
         "id": "urn:ngm:class:oauth-2-0",
@@ -522,12 +518,8 @@
         "label": "Knowledge Graph"
       },
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
-      },
-      {
-        "id": "urn:ngm:class:word-embeddings",
-        "label": "Word Embeddings"
+        "id": "urn:ngm:class:word-embedding",
+        "label": "Word Embedding"
       },
       {
         "id": "urn:ngm:class:information-retrieval",
@@ -548,6 +540,10 @@
       {
         "id": "urn:ngm:class:transfer-learning",
         "label": "Transfer Learning"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -598,8 +594,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -654,8 +650,8 @@
       "label": "BM25"
     },
     {
-      "slug": "chatbots",
-      "label": "Chatbots"
+      "slug": "chatbot",
+      "label": "Chatbot"
     },
     {
       "slug": "cross-encoder-reranking",
@@ -674,17 +670,146 @@
       "label": "Knowledge Graphing"
     },
     {
-      "slug": "retrieval-augmented-generation-rag",
-      "label": "Retrieval Augmented Generation - RAG"
+      "slug": "knowledge-grounding",
+      "label": "Knowledge Grounding"
+    },
+    {
+      "slug": "knowledge-work-augmentation",
+      "label": "Knowledge Work Augmentation"
+    },
+    {
+      "slug": "retrieval-augmented-generation",
+      "label": "retrieval-augmented generation"
     },
     {
       "slug": "semantic-search",
       "label": "Semantic Search"
+    },
+    {
+      "slug": "source-attribution",
+      "label": "Source Attribution"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://docs.oasis-open.org/cmis/CMIS/v1.1/CMIS-v1.1.html"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1561/1500000019"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1301.3781"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1810.04805"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2004.04906"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2212.03533"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2104.08663"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/1571941.1572114"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1901.04085"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.sec.gov/Archives/edgar/data/47217/000110465911054593/a11-27333_1ex99d1.htm"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2005.11401"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2312.10997"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2404.16130"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.linuxfoundation.org/press/linux-foundation-announces-the-formation-of-the-agentic-ai-foundation"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/subject-access-requests/a-guide-to-subject-access/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.cnbc.com/2025/06/10/glean-gen-ai-search-startup-raises-150-million-at-7-billion-value.html"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.fortune.com/2025/12/08/exclusive-glean-hits-200-million-arr-up-from-100-million-nine-months-back/"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://ir.coveo.com/en/news-events/press-releases/detail/483/coveo-reports-fourth-quarter-and-fiscal-2026-financial"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.sec.gov/Archives/edgar/data/1707753/000170775326000008/a26q4erex991.htm"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://ir.elastic.co/News--Events/news/news-details/2024/Elastic-Announces-Open-Source-License-for-Elasticsearch-and-Kibana-Source-Code/default.aspx"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.linuxfoundation.org/press/linux-foundation-announces-opensearch-software-foundation-to-foster-open-collaboration-in-search-and-analytics"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://newsroom.servicenow.com/press-releases/details/2025/ServiceNow-completes-acquisition-of-Moveworks/default.aspx"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2309.15217"
+    }
+  ]
 }

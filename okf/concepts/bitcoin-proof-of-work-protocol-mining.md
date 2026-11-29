@@ -4,7 +4,7 @@ type: Class
 title: Bitcoin Mining
 resource: urn:ngm:class:bitcoin-proof-of-work-protocol-mining
 domain: blockchain
-description: Bitcoin Mining is the proof-of-work Nakamoto consensus process by which the Bitcoin blockchain is extended, secured, and monetised through competitive computation of SHA-256 double-hash preimages whose output, interpreted as a 256-bit unsigned integer, falls below a network-ad...
+description: Bitcoin Mining is the proof-of-work process by which participants assemble candidate blocks of transactions and repeatedly hash the 80-byte block header with double SHA-256, varying a nonce, until the result falls at or below the network's difficulty target. The first miner to find a valid header extends the Bitcoin blockchain and collects the block subsidy (3.125 BTC since the April 2024 halving)
 maturity: established
 quality: 0.52
 is-a:
@@ -26,13 +26,12 @@ hasPart:
   - urn:ngm:class:mining-pool
   - urn:ngm:class:nonce-search
 requires:
-  - urn:ngm:class:asic-hardware
+  - urn:ngm:class:asic
   - urn:ngm:class:full-node
   - urn:ngm:class:cooling-system
   - urn:ngm:class:network-connectivity
   - urn:ngm:class:stratum-protocol
   - urn:ngm:class:electricity
-  - urn:ngm:class:full-node
 enables:
   - urn:ngm:class:blockchain-security
   - urn:ngm:class:demand-response
@@ -40,20 +39,18 @@ enables:
   - urn:ngm:class:transaction-confirmation
   - urn:ngm:class:bitcoin-issuance
   - urn:ngm:class:permissionless-settlement
-  - urn:ngm:class:demand-response
 dependsOn:
   - urn:ngm:class:bitcoin-protocol
   - urn:ngm:class:sha-256
   - urn:ngm:class:electrical-grid
-  - urn:ngm:class:semiconductor-fabrication
+  - urn:ngm:class:semiconductor-manufacturing
   - urn:ngm:class:internet-infrastructure
   - urn:ngm:class:power-purchase-agreement
 implements:
   - urn:ngm:class:difficulty-adjustment
-  - urn:ngm:class:halving-schedule
+  - urn:ngm:class:bitcoin-proof-of-work-protocol-halving
   - urn:ngm:class:longest-chain-rule
   - urn:ngm:class:nakamoto-consensus
-  - urn:ngm:class:difficulty-adjustment
   - urn:ngm:class:coinbase-reward-distribution
 contrastsWith:
   - urn:ngm:class:proof-of-stake
@@ -65,13 +62,13 @@ contrastsWith:
   - urn:ngm:class:kaspa-mining
 bridgesTo:
   - urn:ngm:class:infra-security-and-identity
+  - urn:ngm:class:energy-consumption
 uses:
   - urn:ngm:class:immersion-cooling
   - urn:ngm:class:merkle-root
   - urn:ngm:class:stratum-v2
   - urn:ngm:class:sha-256
   - urn:ngm:class:double-hashing
-  - urn:ngm:class:merkle-root
   - urn:ngm:class:stratum-v1
   - urn:ngm:class:hashboards
 supports:
@@ -87,8 +84,6 @@ standardizedBy:
   - urn:ngm:class:bip-9
   - urn:ngm:class:bip-34
   - urn:ngm:class:bip-91
-  - urn:ngm:class:stratum-v2
-  - urn:ngm:class:bitcoin-proof-of-work-protocol-core
 relatedTo:
   - urn:ngm:class:demand-response
   - urn:ngm:class:hash-rate
@@ -99,9 +94,13 @@ relatedTo:
   - urn:ngm:class:asic-manufacturer
   - urn:ngm:class:stranded-gas
   - urn:ngm:class:ai-hpc-pivot
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:bitcoin-proof-of-work-protocol-environmental-issues
+  - urn:ngm:class:demand-response-mining
+  - urn:ngm:class:bitcoin-proof-of-work-protocol-centralisation-risks
+  - urn:ngm:class:bitcoin-proof-of-work-protocol-halving
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Bitcoin Mining
 
-Bitcoin Mining is the proof-of-work Nakamoto consensus process by which the Bitcoin blockchain is extended, secured, and monetised through competitive computation of SHA-256 double-hash preimages whose output, interpreted as a 256-bit unsigned integer, falls below a network-ad...
+Bitcoin Mining is the proof-of-work process by which participants assemble candidate blocks of transactions and repeatedly hash the 80-byte block header with double SHA-256, varying a nonce, until the result falls at or below the network's difficulty target. The first miner to find a valid header extends the Bitcoin blockchain and collects the block subsidy (3.125 BTC since the April 2024 halving) plus transaction fees, while the target is recalculated every 2016 blocks to hold the average block interval near ten minutes.

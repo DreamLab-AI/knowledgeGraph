@@ -65,10 +65,6 @@
       {
         "id": "urn:ngm:class:knowledge-graph",
         "label": "Knowledge Graph"
-      },
-      {
-        "id": "urn:ngm:class:quantum-computing",
-        "label": "Quantum Computing"
       }
     ],
     "dependsOn": [],
@@ -84,8 +80,8 @@
         "label": "Spatial Computing"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       }
     ],
     "uses": [],

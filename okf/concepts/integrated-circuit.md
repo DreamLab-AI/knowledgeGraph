@@ -16,7 +16,7 @@ dependsOn:
   - urn:ngm:class:semiconductor-manufacturing
   - urn:ngm:class:semiconductor
 relatedTo:
-  - urn:ngm:class:field-programmable-gate-array
+  - urn:ngm:class:fpga
   - urn:ngm:class:asic
   - urn:ngm:class:moore-s-law
   - urn:ngm:class:computer-hardware

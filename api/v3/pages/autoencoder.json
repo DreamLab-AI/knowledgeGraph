@@ -110,8 +110,8 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:variational-autoencoders",
-        "label": "Variational Autoencoders"
+        "id": "urn:ngm:class:variational-autoencoder",
+        "label": "Variational Autoencoder"
       },
       {
         "id": "urn:ngm:class:feature-extraction",
@@ -229,6 +229,10 @@
     ],
     "enables": [
       {
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
+      },
+      {
         "id": "urn:ngm:class:computer-vision",
         "label": "Computer Vision"
       },
@@ -247,10 +251,6 @@
       {
         "id": "urn:ngm:class:object-detection",
         "label": "Object Detection"
-      },
-      {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
       },
       {
         "id": "urn:ngm:class:autonomous-system",
@@ -353,8 +353,8 @@
         "label": "Blockchain Validation"
       },
       {
-        "id": "urn:ngm:class:decentralized-ai",
-        "label": "Decentralized AI"
+        "id": "urn:ngm:class:decentralised-ai",
+        "label": "Decentralised Ai"
       },
       {
         "id": "urn:ngm:class:lightning-network",
@@ -417,8 +417,8 @@
     ],
     "supports": [
       {
-        "id": "urn:ngm:class:decentralized-ai",
-        "label": "Decentralized AI"
+        "id": "urn:ngm:class:decentralised-ai",
+        "label": "Decentralised Ai"
       },
       {
         "id": "urn:ngm:class:federated-learning",
@@ -459,8 +459,8 @@
         "label": "NIST AI Standards"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -552,24 +552,28 @@
       "label": "Face Swap"
     },
     {
+      "slug": "feature-representation",
+      "label": "Feature Representation"
+    },
+    {
       "slug": "feed-forward-network",
       "label": "Feed Forward Network"
+    },
+    {
+      "slug": "latent-tensor",
+      "label": "Latent Tensor"
     },
     {
       "slug": "predictive-maintenance",
       "label": "Predictive Maintenance"
     },
     {
+      "slug": "residual-vector-quantisation",
+      "label": "Residual Vector Quantisation"
+    },
+    {
       "slug": "variational-autoencoder",
       "label": "Variational Autoencoder"
-    },
-    {
-      "slug": "variational-autoencoders",
-      "label": "Variational Autoencoders"
-    },
-    {
-      "slug": "variational-autoencoders",
-      "label": "Variational Autoencoders"
     }
   ],
   "reviewBinding": {

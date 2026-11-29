@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "The condition whereby an AI system operates without causing unacceptable risk of physical injury, harm to human health or well-being, damage to property, or harm to the environment, achieved through hazard identification, risk assessment, and implementation of appropriate safeguards.",
+  "definition": "Safety is the condition in which an artificial intelligence system operates without causing unacceptable risk of physical injury, harm to health or well-being, damage to property or harm to the environment. It is pursued through hazard identification, risk assessment and proportionate safeguards, and in AI it spans near-term failures such as bias and unreliability as well as debated catastrophic risks from highly capable systems. It is distinct from, though overlapping with, security.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:sc-governance-and-safety",
@@ -39,10 +39,6 @@
       {
         "id": "urn:ngm:class:human-oversight",
         "label": "Human Oversight"
-      },
-      {
-        "id": "urn:ngm:class:risk-assessment",
-        "label": "Risk Assessment (AI-0079)"
       }
     ],
     "enables": [
@@ -109,14 +105,6 @@
       {
         "id": "urn:ngm:class:iso-26262",
         "label": "ISO 26262"
-      },
-      {
-        "id": "urn:ngm:class:eu-ai-act",
-        "label": "EU AI Act"
-      },
-      {
-        "id": "urn:ngm:class:nist-ai-risk-management-framework",
-        "label": "NIST AI Risk Management Framework"
       },
       {
         "id": "urn:ngm:class:eu-ai-act",
@@ -252,8 +240,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",
@@ -481,5 +469,87 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://chats-lab.github.io/persuasive_jailbreaker/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://futureoflife.org/wp-content/uploads/2025/07/FLI-AI-Safety-Index-Report-Summer-2025.pdf"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://www.nist.gov/itl/ai-risk-management-framework"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/eu-ai-act-implementation-timeline"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.europarl.europa.eu/legislative-train/spotlight-Simplification%202024-2029/file-digital-omnibus-on-ai"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://leginfo.legislature.ca.gov/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.aisi.gov.uk/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arstechnica.com/tech-policy/2024/04/feds-appoint-ai-doomer-to-run-us-ai-safety-institute/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.nist.gov/artificial-intelligence"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://internationalaisafetyreport.org/publication/international-ai-safety-report-2026"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://impact.indiaai.gov.in/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2401.02843"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://ssi.inc/"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.anthropic.com/news/measuring-model-persuasiveness"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2403.18802"
+    }
+  ]
 }

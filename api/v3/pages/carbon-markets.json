@@ -81,12 +81,8 @@
         "label": "Carbon Credit Token"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
-      },
-      {
-        "id": "urn:ngm:class:environmental-monitoring",
-        "label": "IoT Environmental Monitoring"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       },
       {
         "id": "urn:ngm:class:environmental-monitoring",
@@ -120,10 +116,6 @@
       {
         "id": "urn:ngm:class:gold-standard",
         "label": "Gold Standard"
-      },
-      {
-        "id": "urn:ngm:class:icvcm-core-carbon-principles",
-        "label": "Core Carbon Principles"
       },
       {
         "id": "urn:ngm:class:icvcm-core-carbon-principles",
@@ -291,8 +283,8 @@
         "label": "Scene Understanding"
       },
       {
-        "id": "urn:ngm:class:cryptocurrency",
-        "label": "Cryptocurrency"
+        "id": "urn:ngm:class:blockchain-provenance",
+        "label": "Blockchain Provenance"
       }
     ],
     "dependsOn": [
@@ -309,6 +301,14 @@
       {
         "id": "urn:ngm:class:pervasive-computing",
         "label": "Pervasive Computing"
+      },
+      {
+        "id": "urn:ngm:class:centralised-database",
+        "label": "Centralised Database"
+      },
+      {
+        "id": "urn:ngm:class:traditional-financial-system",
+        "label": "Traditional Financial System"
       },
       {
         "id": "urn:ngm:class:autonomous-agent",
@@ -413,6 +413,10 @@
       {
         "id": "urn:ngm:class:web-xr",
         "label": "WebXR"
+      },
+      {
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
       }
     ],
     "partOf": [
@@ -471,6 +475,10 @@
       "label": "Carbon Neutral Blockchain"
     },
     {
+      "slug": "carbon-registry",
+      "label": "Carbon Registry"
+    },
+    {
       "slug": "carbon-tax",
       "label": "Carbon Tax"
     },
@@ -495,12 +503,8 @@
       "label": "Toucan Protocol"
     },
     {
-      "slug": "traditional-carbon-registry",
-      "label": "Traditional Carbon Registry"
-    },
-    {
-      "slug": "verra-vcs-standard",
-      "label": "Verra VCS Standard"
+      "slug": "verified-carbon-standard",
+      "label": "Verified Carbon Standard"
     }
   ],
   "reviewBinding": {

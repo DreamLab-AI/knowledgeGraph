@@ -4,13 +4,13 @@ type: Class
 title: DAO Legal Structures
 resource: urn:ngm:class:dao-legal-structures
 domain: blockchain
-description: DAO Legal Structures are the corpus of statutory wrappers, jurisdictional incorporation regimes, and bespoke entity forms — spanning US state limited-liability companies, US state unincorporated nonprofit associations, offshore foundation companies, Swiss associations and foundations, Liechtenste...
+description: "DAO legal structures are the entity forms, statutes and contractual arrangements through which a decentralised autonomous organisation obtains legal personality, limited liability for its participants and the capacity to hold assets and contract off-chain. They range from DAO-specific statutory overlays in US states and the Marshall Islands to foundations, associations and ordinary companies used "
 maturity: established
 quality: 0.52
 is-a:
   - urn:ngm:class:bc-governance-and-regulation
   - urn:ngm:class:legal-entity-wrappers
-  - urn:ngm:class:governance-structures
+  - urn:ngm:class:governance-structure
   - urn:ngm:class:corporate-forms
   - urn:ngm:class:liability-shield-mechanisms
   - urn:ngm:class:regulatory-compliance-frameworks
@@ -37,7 +37,6 @@ requires:
   - urn:ngm:class:operating-agreement
   - urn:ngm:class:bylaws
   - urn:ngm:class:tax-identification-number
-  - urn:ngm:class:anti-money-laundering
 enables:
   - urn:ngm:class:dispute-resolution
   - urn:ngm:class:liability-protection
@@ -47,12 +46,11 @@ enables:
   - urn:ngm:class:intellectual-property-ownership
   - urn:ngm:class:tax-treatment-clarity
   - urn:ngm:class:regulatory-engagement
-  - urn:ngm:class:dispute-resolution
 dependsOn:
   - urn:ngm:class:statutory-authorisation
   - urn:ngm:class:jurisdictional-recognition
-  - urn:ngm:class:smart-contracts
-  - urn:ngm:class:governance-tokens
+  - urn:ngm:class:smart-contract
+  - urn:ngm:class:governance-token
   - urn:ngm:class:off-chain-multisig
   - urn:ngm:class:beneficial-ownership-registers
 implements:
@@ -78,7 +76,6 @@ uses:
   - urn:ngm:class:on-chain-voting
   - urn:ngm:class:quadratic-voting
   - urn:ngm:class:snapshot-voting
-  - urn:ngm:class:multi-signature-wallets
   - urn:ngm:class:legal-wrapper-service-providers
 supports:
   - urn:ngm:class:dao-bank-account-opening
@@ -89,7 +86,7 @@ supports:
   - urn:ngm:class:regulatory-negotiation-capacity
 standardizedBy:
   - urn:ngm:class:fsma-2023
-  - urn:ngm:class:mi-ca-regulation
+  - urn:ngm:class:mi-ca
   - urn:ngm:class:wyoming-sf0038
   - urn:ngm:class:wyoming-duna-act-2024
   - urn:ngm:class:vermont-title-11-chapter-25
@@ -99,11 +96,10 @@ standardizedBy:
   - urn:ngm:class:liechtenstein-tvtg
   - urn:ngm:class:coala-model-dao-law
   - urn:ngm:class:uk-law-commission-report-414
-  - urn:ngm:class:mi-ca-regulation
 relatedTo:
   - urn:ngm:class:decentralised-autonomous-organisation
   - urn:ngm:class:howey-test
-  - urn:ngm:class:mi-ca-regulation
+  - urn:ngm:class:mi-ca
   - urn:ngm:class:securities-regulation
   - urn:ngm:class:decentralised-autonomous-organisation
   - urn:ngm:class:corporate-law
@@ -113,9 +109,9 @@ relatedTo:
   - urn:ngm:class:law-commission-dao-report
   - urn:ngm:class:otonomos
   - urn:ngm:class:midao
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:00:54Z"}
 ---
 
 # DAO Legal Structures
 
-DAO Legal Structures are the corpus of statutory wrappers, jurisdictional incorporation regimes, and bespoke entity forms — spanning US state limited-liability companies, US state unincorporated nonprofit associations, offshore foundation companies, Swiss associations and foundations, Liechtenste...
+DAO legal structures are the entity forms, statutes and contractual arrangements through which a decentralised autonomous organisation obtains legal personality, limited liability for its participants and the capacity to hold assets and contract off-chain. They range from DAO-specific statutory overlays in US states and the Marshall Islands to foundations, associations and ordinary companies used as wrappers. Without one, courts may treat token-holding participants as partners.

@@ -9,7 +9,6 @@ maturity: established
 quality: 0.35
 is-a:
   - urn:ngm:class:data-management
-  - urn:ngm:class:data-management
 hasPart:
   - urn:ngm:class:message-broker
   - urn:ngm:class:data-adapter
@@ -23,7 +22,6 @@ enables:
   - urn:ngm:class:data-federation
   - urn:ngm:class:real-time-synchronisation
   - urn:ngm:class:cross-platform-data-exchange
-  - urn:ngm:class:real-time-synchronisation
 dependsOn:
   - urn:ngm:class:metadata-registry
   - urn:ngm:class:data-governance

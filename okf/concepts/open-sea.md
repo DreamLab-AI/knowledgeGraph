@@ -11,7 +11,7 @@ is-a:
   - urn:ngm:class:nft-marketplace
 requires:
   - urn:ngm:class:nft
-  - urn:ngm:class:crypto-wallet
+  - urn:ngm:class:cryptocurrency-wallet
   - urn:ngm:class:smart-contract
 enables:
   - urn:ngm:class:digital-asset
@@ -28,7 +28,6 @@ contrastsWith:
 bridgesTo:
   - urn:ngm:class:digital-art
   - urn:ngm:class:metaverse
-  - urn:ngm:class:digital-real-estate
   - urn:ngm:class:digital-real-estate
 uses:
   - urn:ngm:class:ethereum

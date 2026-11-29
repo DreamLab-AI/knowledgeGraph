@@ -15,7 +15,6 @@ hasPart:
   - urn:ngm:class:domain-adaptation
   - urn:ngm:class:adapter-modules
   - urn:ngm:class:prompt-tuning
-  - urn:ngm:class:adapter-modules
 requires:
   - urn:ngm:class:pre-trained-model
   - urn:ngm:class:feature-representation
@@ -24,13 +23,12 @@ enables:
   - urn:ngm:class:few-shot-learning
   - urn:ngm:class:zero-shot-learning
   - urn:ngm:class:foundation-model
-  - urn:ngm:class:foundation-model
 dependsOn:
   - urn:ngm:class:supervised-learning
   - urn:ngm:class:representation-learning
 contrastsWith:
   - urn:ngm:class:training-from-scratch
-  - urn:ngm:class:multitask-learning
+  - urn:ngm:class:multi-task-learning
 bridgesTo:
   - urn:ngm:class:natural-language-processing
   - urn:ngm:class:computer-vision

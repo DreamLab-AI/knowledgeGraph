@@ -63,10 +63,6 @@
   "inheritedRelations": {
     "relatedTo": [
       {
-        "id": "urn:ngm:class:spacecraft-propulsion",
-        "label": "Spacecraft Propulsion"
-      },
-      {
         "id": "urn:ngm:class:earth-observation-and-geospatial-sensing",
         "label": "Earth Observation and Geospatial Sensing"
       }

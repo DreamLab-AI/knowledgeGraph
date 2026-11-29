@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Kqml
 resource: urn:ngm:class:kqml
-domain: ai
+domain: artificial-intelligence
 description: KQML, the Knowledge Query and Manipulation Language, is an early agent communication language and protocol for exchanging information and knowledge among software agents. It defines a set of performatives, message types grounded in speech-act theory, that express the intent of a communication such as ask, tell, subscribe or achieve. KQML influenced later standards including the FIPA Agent Communic
 maturity: mature
 quality: 0.62

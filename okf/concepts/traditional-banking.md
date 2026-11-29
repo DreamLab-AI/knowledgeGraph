@@ -13,7 +13,6 @@ hasPart:
   - urn:ngm:class:investment-banking
   - urn:ngm:class:correspondent-banking
   - urn:ngm:class:retail-banking
-  - urn:ngm:class:traditional-banking
 requires:
   - urn:ngm:class:financial-regulation
   - urn:ngm:class:capital-adequacy

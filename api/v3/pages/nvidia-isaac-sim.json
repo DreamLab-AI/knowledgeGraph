@@ -136,8 +136,8 @@
         "label": "Rendering Engine"
       },
       {
-        "id": "urn:ngm:class:computational-model",
-        "label": "Computational Model"
+        "id": "urn:ngm:class:computational-modelling",
+        "label": "Computational Modelling"
       },
       {
         "id": "urn:ngm:class:high-performance-computing",
@@ -152,12 +152,12 @@
         "label": "3D Visualisation"
       },
       {
-        "id": "urn:ngm:class:data-aggregation",
-        "label": "Data Aggregation"
+        "id": "urn:ngm:class:cloud-computing",
+        "label": "Cloud Computing"
       },
       {
-        "id": "urn:ngm:class:io-t-infrastructure",
-        "label": "IoT Infrastructure"
+        "id": "urn:ngm:class:cyber-physical-systems",
+        "label": "Cyber Physical Systems"
       }
     ],
     "enables": [
@@ -220,6 +220,14 @@
       {
         "id": "urn:ngm:class:physical-prototype",
         "label": "Physical Prototype"
+      },
+      {
+        "id": "urn:ngm:class:bim-virtual-model",
+        "label": "Building Information Modelling"
+      },
+      {
+        "id": "urn:ngm:class:simulation-modelling",
+        "label": "Simulation Modelling"
       },
       {
         "id": "urn:ngm:class:pervasive-computing",
@@ -286,16 +294,16 @@
         "label": "Physics Engine"
       },
       {
-        "id": "urn:ngm:class:procedural-content-generation",
-        "label": "Procedural Content Generation"
+        "id": "urn:ngm:class:procedural-generation",
+        "label": "Procedural Generation"
       },
       {
-        "id": "urn:ngm:class:render-pipeline",
-        "label": "Render Pipeline"
+        "id": "urn:ngm:class:rendering-pipeline",
+        "label": "Rendering Pipeline"
       },
       {
-        "id": "urn:ngm:class:computer-vision",
-        "label": "Computer Vision"
+        "id": "urn:ngm:class:3-d-rendering",
+        "label": "3D Rendering"
       }
     ],
     "supports": [
@@ -321,6 +329,14 @@
       }
     ],
     "standardizedBy": [
+      {
+        "id": "urn:ngm:class:industrial-internet-consortium",
+        "label": "Industrial Internet Consortium"
+      },
+      {
+        "id": "urn:ngm:class:iso-iec-jtc-1",
+        "label": "ISO/IEC JTC 1"
+      },
       {
         "id": "urn:ngm:class:open-xr",
         "label": "OpenXR"
@@ -348,10 +364,6 @@
         "label": "Augmented Reality"
       },
       {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
-      },
-      {
         "id": "urn:ngm:class:mixed-reality",
         "label": "Mixed Reality"
       },
@@ -362,6 +374,10 @@
       {
         "id": "urn:ngm:class:virtual-reality",
         "label": "Virtual Reality"
+      },
+      {
+        "id": "urn:ngm:class:asset-lifecycle-management",
+        "label": "Asset Lifecycle Management"
       }
     ]
   },

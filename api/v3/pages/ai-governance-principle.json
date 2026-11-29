@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A normative rule or guideline that shapes the design, development, deployment, and oversight of AI systems to ensure they remain safe, fair, transparent, and accountable. AI governance principles operationalise ethical commitments into actionable standards, informing policy frameworks such as the OECD AI Principles and the EU AI Act, and guiding organisational decision-making throughout the AI lifecycle.",
+  "definition": "An AI governance principle is a normative commitment, such as fairness, transparency, accountability, robustness or human oversight, that guides how artificial intelligence systems are designed, deployed and supervised. Principles are expressed in intergovernmental recommendations, statutes, technical standards and corporate policies, and they become enforceable only when translated into specific duties, tests and documentation. They supply the shared vocabulary on which most national AI regulation and organisational AI governance is built.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-governance-and-ethics",
@@ -217,7 +217,7 @@
         "label": "Bletchley Declaration"
       },
       {
-        "id": "urn:ngm:class:g7-hiroshima-ai-process",
+        "id": "urn:ngm:class:hiroshima-ai-process",
         "label": "G7 Hiroshima AI Process"
       }
     ],
@@ -272,10 +272,6 @@
         "label": "AI Ethics"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
-      },
-      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
       },
@@ -294,6 +290,10 @@
       {
         "id": "urn:ngm:class:algorithmic-bias",
         "label": "Algorithmic Bias"
+      },
+      {
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
       }
     ],
     "requires": [
@@ -360,8 +360,8 @@
         "label": "AI Governance Framework"
       },
       {
-        "id": "urn:ngm:class:ai-transparency-framework",
-        "label": "Ai Transparency Framework"
+        "id": "urn:ngm:class:transparency",
+        "label": "Transparency"
       },
       {
         "id": "urn:ngm:class:ai-governance",
@@ -561,8 +561,8 @@
       "label": "Ethical Framework"
     },
     {
-      "slug": "redress-procedure",
-      "label": "Redress Procedure"
+      "slug": "redress-mechanism",
+      "label": "Redress Mechanism"
     },
     {
       "slug": "regulatory-compliance",
@@ -577,5 +577,162 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://legalinstruments.oecd.org/en/instruments/oecd-legal-0449"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1906.11668"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.propublica.org/article/machine-bias-risk-assessments-in-criminal-sentencing"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://proceedings.mlr.press/v81/buolamwini18a.html"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.oecd.org/en/about/news/press-releases/2024/05/oecd-updates-ai-principles-to-stay-abreast-of-rapid-technological-developments.html"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1610.07524"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1609.05807"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1104.3913"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1810.03993"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1711.00399"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1702.08608"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2001.00973"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.europarl.europa.eu/RegData/etudes/BRIE/2026/782651/EPRS_BRI(2026)782651_EN.pdf"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/guidelines-gpai-providers"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/enforcement-ai-act"
+    },
+    {
+      "id": "17",
+      "rel": "standard",
+      "resource": "https://www.nist.gov/itl/ai-risk-management-framework"
+    },
+    {
+      "id": "18",
+      "rel": "standard",
+      "resource": "https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence"
+    },
+    {
+      "id": "19",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/42001"
+    },
+    {
+      "id": "20",
+      "rel": "standard",
+      "resource": "https://committee.iso.org/committee/6794475/x/catalogue/"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/publications/ai-safety-summit-2023-the-bletchley-declaration/the-bletchley-declaration-by-countries-attending-the-ai-safety-summit-1-2-november-2023"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://www.oecd.org/en/about/news/press-releases/2026/05/oecd-launches-streamlined-hiroshima-ai-process-reporting-framework-to-help-small-and-medium-sized-enterprises-participate.html"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://www.soumu.go.jp/hiroshimaaiprocess/en/report.html"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://www.coe.int/en/web/artificial-intelligence/the-framework-convention-on-artificial-intelligence"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=LEGISSUM:5058227"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2231208"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://www.un.org/global-dialogue-ai-governance/en"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://www.anthropic.com/news/responsible-scaling-policy-v3"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://artificialintelligenceregulations.com/jurisdictions/united-kingdom.html"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/publications/algorithmic-transparency-recording-standard-mandatory-scope-and-exemptions-policy"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://www.ebglaw.com/insights/publications/workplace-ai-regulation-in-2026-how-employers-can-navigate-the-changing-legal-landscape"
+    }
+  ]
 }

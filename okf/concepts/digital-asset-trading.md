@@ -20,8 +20,6 @@ requires:
   - urn:ngm:class:digital-wallet
   - urn:ngm:class:cryptographic-key-management
   - urn:ngm:class:exchange-platform
-  - urn:ngm:class:order-book
-  - urn:ngm:class:settlement
 enables:
   - urn:ngm:class:market-making
   - urn:ngm:class:liquidity-provision

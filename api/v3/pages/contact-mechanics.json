@@ -371,7 +371,7 @@
         "label": "Animation"
       },
       {
-        "id": "urn:ngm:class:real-time-systems",
+        "id": "urn:ngm:class:real-time",
         "label": "Real-Time Systems"
       },
       {
@@ -398,6 +398,10 @@
   },
   "wikilinks": [],
   "backlinks": [
+    {
+      "slug": "lagrangian-mechanics",
+      "label": "Lagrangian Mechanics"
+    },
     {
       "slug": "model-based-control",
       "label": "Model Based Control"

@@ -19,8 +19,6 @@ requires:
   - urn:ngm:class:key-storage
   - urn:ngm:class:secp256k1-elliptic-curve
   - urn:ngm:class:random-number-generator
-  - urn:ngm:class:random-number-generator
-  - urn:ngm:class:hardware-security-module
 enables:
   - urn:ngm:class:credential-issuance
   - urn:ngm:class:decentralised-trust
@@ -30,7 +28,7 @@ enables:
 implements:
   - urn:ngm:class:bip-340
   - urn:ngm:class:secp256k1
-  - urn:ngm:class:w3-c-did-core
+  - urn:ngm:class:w3-c-did
 bridgesTo:
   - urn:ngm:class:public-key-infrastructure
   - urn:ngm:class:blockchain-keypair

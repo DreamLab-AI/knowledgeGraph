@@ -17,7 +17,6 @@ uses:
   - urn:ngm:class:immersive-technology
   - urn:ngm:class:collaboration-platform
   - urn:ngm:class:spatial-computing
-  - urn:ngm:class:spatial-computing-paradigm
 relatedTo:
   - urn:ngm:class:social-vr
   - urn:ngm:class:virtual-event-platform

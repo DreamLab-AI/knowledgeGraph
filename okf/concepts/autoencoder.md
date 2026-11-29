@@ -33,7 +33,7 @@ uses:
   - urn:ngm:class:unsupervised-learning
   - urn:ngm:class:gradient-descent
 relatedTo:
-  - urn:ngm:class:variational-autoencoders
+  - urn:ngm:class:variational-autoencoder
   - urn:ngm:class:feature-extraction
   - urn:ngm:class:generative-model
   - urn:ngm:class:neural-network

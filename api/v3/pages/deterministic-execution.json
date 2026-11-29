@@ -193,16 +193,16 @@
     ],
     "requires": [
       {
+        "id": "urn:ngm:class:atomic-broadcast",
+        "label": "Atomic Broadcast"
+      },
+      {
         "id": "urn:ngm:class:consensus-mechanism",
         "label": "Consensus Mechanism"
       },
       {
         "id": "urn:ngm:class:fault-tolerance",
         "label": "Fault Tolerance"
-      },
-      {
-        "id": "urn:ngm:class:total-order-broadcast",
-        "label": "Total Order Broadcast"
       },
       {
         "id": "urn:ngm:class:identity-and-naming",
@@ -243,8 +243,8 @@
         "label": "Strong Consistency"
       },
       {
-        "id": "urn:ngm:class:distributed-ai-training",
-        "label": "Distributed AI Training"
+        "id": "urn:ngm:class:distributed-training",
+        "label": "Distributed Training"
       },
       {
         "id": "urn:ngm:class:elastic-capacity",
@@ -285,8 +285,8 @@
         "label": "Two Generals Problem"
       },
       {
-        "id": "urn:ngm:class:vector-clocks",
-        "label": "Vector Clocks"
+        "id": "urn:ngm:class:vector-clock",
+        "label": "Vector Clock"
       }
     ],
     "implements": [
@@ -299,11 +299,7 @@
         "label": "PBFT"
       },
       {
-        "id": "urn:ngm:class:practical-byzantine-fault-tolerance",
-        "label": "Practical Byzantine Fault Tolerance"
-      },
-      {
-        "id": "urn:ngm:class:raft-consensus",
+        "id": "urn:ngm:class:raft",
         "label": "RAFT Consensus"
       },
       {
@@ -321,6 +317,10 @@
       {
         "id": "urn:ngm:class:crdt",
         "label": "CRDT"
+      },
+      {
+        "id": "urn:ngm:class:map-reduce",
+        "label": "MapReduce"
       }
     ],
     "contrastsWith": [
@@ -355,8 +355,8 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:distributed-ai-training",
-        "label": "Distributed AI Training"
+        "id": "urn:ngm:class:distributed-training",
+        "label": "Distributed Training"
       },
       {
         "id": "urn:ngm:class:data",
@@ -439,8 +439,8 @@
         "label": "Cloud Computing"
       },
       {
-        "id": "urn:ngm:class:distributed-ai-training",
-        "label": "Distributed AI Training"
+        "id": "urn:ngm:class:distributed-training",
+        "label": "Distributed Training"
       },
       {
         "id": "urn:ngm:class:microservices",
@@ -481,8 +481,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -503,6 +503,10 @@
         "label": "Cloud Native"
       },
       {
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
+      },
+      {
         "id": "urn:ngm:class:edge-computing",
         "label": "Edge Computing"
       },
@@ -513,18 +517,14 @@
       {
         "id": "urn:ngm:class:high-performance-computing",
         "label": "High-Performance Computing"
-      },
-      {
-        "id": "urn:ngm:class:parallel-computing",
-        "label": "Parallel Computing"
       }
     ]
   },
   "wikilinks": [],
   "backlinks": [
     {
-      "slug": "layer2",
-      "label": "Layer2"
+      "slug": "layer-2",
+      "label": "Layer 2"
     }
   ],
   "reviewBinding": {

@@ -91,8 +91,8 @@
         "label": "AI Governance and Ethics"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:gnss-spoofing",
@@ -113,8 +113,8 @@
         "label": "Anomaly Detection"
       },
       {
-        "id": "urn:ngm:class:intrusion-detection-system",
-        "label": "Intrusion Detection System"
+        "id": "urn:ngm:class:intrusion-detection",
+        "label": "Intrusion Detection"
       },
       {
         "id": "urn:ngm:class:firewall",
@@ -215,12 +215,12 @@
         "label": "AI Ethics"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
-      },
-      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
+      },
+      {
+        "id": "urn:ngm:class:ai-regulation",
+        "label": "AI Regulation"
       }
     ],
     "requires": [
@@ -349,8 +349,8 @@
         "label": "Federated Learning"
       },
       {
-        "id": "urn:ngm:class:secure-multi-party-computation",
-        "label": "Secure Multi-Party Computation"
+        "id": "urn:ngm:class:multi-party-computation",
+        "label": "Multi-Party Computation"
       },
       {
         "id": "urn:ngm:class:cryptographic-primitive",
@@ -359,6 +359,10 @@
       {
         "id": "urn:ngm:class:digital-certificate",
         "label": "Digital Certificate"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -389,16 +393,12 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:iso-iec-27001",
-        "label": "ISO/IEC 27001"
-      },
-      {
         "id": "urn:ngm:class:iso-iec",
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -425,8 +425,8 @@
         "label": "AI Governance Framework"
       },
       {
-        "id": "urn:ngm:class:ai-transparency-framework",
-        "label": "Ai Transparency Framework"
+        "id": "urn:ngm:class:transparency",
+        "label": "Transparency"
       },
       {
         "id": "urn:ngm:class:confidential-computing",
@@ -450,8 +450,8 @@
   ],
   "backlinks": [
     {
-      "slug": "ai-risks",
-      "label": "AI Risks"
+      "slug": "ai-risk",
+      "label": "AI Risk"
     },
     {
       "slug": "ai-security",
@@ -462,6 +462,14 @@
       "label": "anomaly detection"
     },
     {
+      "slug": "attribution",
+      "label": "Attribution"
+    },
+    {
+      "slug": "behavioural-science",
+      "label": "Behavioural Science"
+    },
+    {
       "slug": "cryptography-security-and-privacy",
       "label": "Cryptography Security and Privacy"
     },
@@ -470,8 +478,8 @@
       "label": "Data Breach"
     },
     {
-      "slug": "digital-forensics-framework",
-      "label": "Digital Forensics Framework"
+      "slug": "digital-forensics",
+      "label": "Digital Forensics"
     },
     {
       "slug": "endpoint-security",
@@ -482,8 +490,24 @@
       "label": "NCSC"
     },
     {
+      "slug": "online-safety",
+      "label": "Online Safety"
+    },
+    {
+      "slug": "openreview",
+      "label": "OpenReview"
+    },
+    {
       "slug": "penetration-testing",
       "label": "Penetration Testing"
+    },
+    {
+      "slug": "shadow-it",
+      "label": "Shadow IT"
+    },
+    {
+      "slug": "technology-policy",
+      "label": "Technology Policy"
     },
     {
       "slug": "threat-intelligence",
@@ -494,8 +518,8 @@
       "label": "Vulnerability Management"
     },
     {
-      "slug": "vulnerability-scanner",
-      "label": "Vulnerability Scanner"
+      "slug": "vulnerability-scanning",
+      "label": "Vulnerability Scanning"
     }
   ],
   "reviewBinding": {

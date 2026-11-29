@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Voice Activity Detection
 resource: urn:ngm:class:voice-activity-detection
-domain: ai
+domain: artificial-intelligence
 description: "The automated process of classifying audio frames as containing human speech or non-speech (silence, background noise, music) in order to segment an audio stream before downstream processing. Voice activity detection (VAD) reduces computational load on speech-sensitive systems by forwarding only speech-active segments to recognition, enhancement, or analysis modules. Modern VAD systems use neural "
 maturity: established
 quality: 0.62
@@ -16,14 +16,14 @@ requires:
   - urn:ngm:class:audio-processing
   - urn:ngm:class:feature-extraction
 enables:
-  - urn:ngm:class:speech-recognition
+  - urn:ngm:class:automatic-speech-recognition
   - urn:ngm:class:speaker-recognition
   - urn:ngm:class:speaker-diarisation
 dependsOn:
   - urn:ngm:class:machine-learning
 contrastsWith:
   - urn:ngm:class:speaker-recognition
-  - urn:ngm:class:speech-recognition
+  - urn:ngm:class:automatic-speech-recognition
 uses:
   - urn:ngm:class:neural-network
   - urn:ngm:class:signal-processing

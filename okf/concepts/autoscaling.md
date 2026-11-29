@@ -4,7 +4,7 @@ type: Class
 title: Autoscaling
 resource: urn:ngm:class:autoscaling
 domain: infrastructure
-description: Autoscaling is the automated adjustment of computing resources allocated to an application in response to observed demand, scaling capacity up under load and down when demand falls. It monitors metrics such as utilisation, request rate or queue depth and triggers provisioning or removal of compute instances or containers against defined policies. Autoscaling improves cost efficiency and availabili
+description: Autoscaling is the automatic adjustment of the computing capacity allocated to an application as demand changes. A controller compares observed signals such as CPU utilisation, request rate or queue depth with a target, then adds or removes instances, containers or nodes, or resizes existing ones, so that performance is maintained while idle capacity is kept small. It is a core mechanism of elasti
 maturity: mature
 quality: 0.62
 is-a:
@@ -45,9 +45,9 @@ relatedTo:
   - urn:ngm:class:load-balancing
   - urn:ngm:class:orchestration
   - urn:ngm:class:cloud-computing
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T23:30:00Z"}
 ---
 
 # Autoscaling
 
-Autoscaling is the automated adjustment of computing resources allocated to an application in response to observed demand, scaling capacity up under load and down when demand falls. It monitors metrics such as utilisation, request rate or queue depth and triggers provisioning or removal of compute instances or containers against defined policies. Autoscaling improves cost efficiency and availability by matching supply to demand without manual intervention.
+Autoscaling is the automatic adjustment of the computing capacity allocated to an application as demand changes. A controller compares observed signals such as CPU utilisation, request rate or queue depth with a target, then adds or removes instances, containers or nodes, or resizes existing ones, so that performance is maintained while idle capacity is kept small. It is a core mechanism of elastic cloud platforms and container orchestrators.

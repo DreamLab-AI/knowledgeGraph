@@ -17,9 +17,9 @@ requires:
   - urn:ngm:class:working-group
 enables:
   - urn:ngm:class:interoperability-standard
-  - urn:ngm:class:technical-standards
+  - urn:ngm:class:technical-standard
 implements:
-  - urn:ngm:class:open-standards
+  - urn:ngm:class:open-standard
 bridgesTo:
   - urn:ngm:class:artificial-intelligence
   - urn:ngm:class:robotics
@@ -30,7 +30,7 @@ supports:
   - urn:ngm:class:autonomous-vehicle
   - urn:ngm:class:ai-ethics
 standardizedBy:
-  - urn:ngm:class:standards-organization
+  - urn:ngm:class:standards-body
 partOf:
   - urn:ngm:class:ieee
 relatedTo:

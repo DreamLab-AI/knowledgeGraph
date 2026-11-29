@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Cross-modal conditioning is a generative modelling technique in which a model producing output in one sensory or representational modality is guided at inference time by a conditioning signal derived from a different modality, typically via cross-attention or adapter mechanisms that inject encoded representations of the conditioning input into the backbone network's intermediate layers. It is the foundational mechanism enabling text-to-image synthesis, text-to-audio generation, audio-driven video synthesis, depth-conditioned inpainting, and other heterogeneous generation tasks where the semantic intent is expressed in one modality and realised in another.",
+  "definition": "Cross-modal conditioning is the practice of steering a generative model that produces output in one modality with a signal encoded from a different modality, such as text guiding an image, depth maps guiding a photograph, or video guiding a soundtrack. The conditioning input is encoded into embeddings and injected into the generating network, usually through cross-attention or lightweight adapters, so that intent stated in one medium is realised in another.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-technique",
@@ -256,10 +256,6 @@
         "label": "LoRA"
       },
       {
-        "id": "urn:ngm:class:stable-diffusion",
-        "label": "Stable Diffusion"
-      },
-      {
         "id": "urn:ngm:class:large-language-model",
         "label": "Large Language Model"
       },
@@ -271,11 +267,6 @@
   },
   "inferredSuperClasses": [
     {
-      "id": "urn:ngm:class:ai-machine-learning",
-      "label": "Ai Machine Learning",
-      "slug": "ai-machine-learning"
-    },
-    {
       "id": "urn:ngm:class:ai-research-area",
       "label": "AI Research Area",
       "slug": "ai-research-area"
@@ -286,9 +277,19 @@
       "slug": "artificial-intelligence"
     },
     {
+      "id": "urn:ngm:class:machine-learning",
+      "label": "Machine Learning",
+      "slug": "machine-learning"
+    },
+    {
       "id": "urn:ngm:class:neural-network-component",
       "label": "Neural Network Component",
       "slug": "neural-network-component"
+    },
+    {
+      "id": "urn:ngm:class:artificial-intelligence-core",
+      "label": "Artificial Intelligence Core",
+      "slug": "artificial-intelligence-core"
     }
   ],
   "inheritedRelations": {
@@ -328,35 +329,59 @@
     ],
     "requires": [
       {
+        "id": "urn:ngm:class:backpropagation",
+        "label": "Backpropagation"
+      },
+      {
+        "id": "urn:ngm:class:differentiable-architecture",
+        "label": "Differentiable Architecture"
+      },
+      {
+        "id": "urn:ngm:class:gpu-compute",
+        "label": "GPU Compute"
+      },
+      {
+        "id": "urn:ngm:class:gradient-descent",
+        "label": "Gradient Descent"
+      },
+      {
+        "id": "urn:ngm:class:linear-projection",
+        "label": "Linear Projection"
+      },
+      {
         "id": "urn:ngm:class:matrix-multiplication",
         "label": "Matrix Multiplication"
       },
       {
-        "id": "urn:ngm:class:positional-encoding",
-        "label": "Positional Encoding"
-      },
-      {
-        "id": "urn:ngm:class:computational-infrastructure",
-        "label": "Computational Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:neural-network-architecture",
-        "label": "Neural Network Architecture"
-      },
-      {
-        "id": "urn:ngm:class:neural-network-architectures",
-        "label": "Neural Network Architectures"
-      },
-      {
-        "id": "urn:ngm:class:training-data",
-        "label": "Training Data"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
+      },
+      {
+        "id": "urn:ngm:class:positional-encoding",
+        "label": "Positional Encoding"
       }
     ],
     "enables": [
+      {
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
+      },
+      {
+        "id": "urn:ngm:class:context-window",
+        "label": "Long Context Window"
+      },
+      {
+        "id": "urn:ngm:class:diffusion-transformer",
+        "label": "Diffusion Transformer"
+      },
+      {
+        "id": "urn:ngm:class:graph-attention-network",
+        "label": "Graph Attention Network"
+      },
+      {
+        "id": "urn:ngm:class:in-context-learning",
+        "label": "In-Context Learning"
+      },
       {
         "id": "urn:ngm:class:large-language-model",
         "label": "Large Language Model"
@@ -368,26 +393,6 @@
       {
         "id": "urn:ngm:class:machine-translation",
         "label": "Machine Translation"
-      },
-      {
-        "id": "urn:ngm:class:text-to-image-generation",
-        "label": "Text-to-Image Generation"
-      },
-      {
-        "id": "urn:ngm:class:vision-language-action-models",
-        "label": "Vision-Language-Action Models"
-      },
-      {
-        "id": "urn:ngm:class:visual-question-answering",
-        "label": "Visual Question Answering"
-      },
-      {
-        "id": "urn:ngm:class:adaptive-npcs",
-        "label": "Adaptive NPCs"
-      },
-      {
-        "id": "urn:ngm:class:content-generation",
-        "label": "Content Generation"
       }
     ],
     "dependsOn": [
@@ -396,14 +401,62 @@
         "label": "Backpropagation"
       },
       {
+        "id": "urn:ngm:class:deep-learning",
+        "label": "Deep Learning"
+      },
+      {
+        "id": "urn:ngm:class:feed-forward-network",
+        "label": "Feed Forward Network"
+      },
+      {
         "id": "urn:ngm:class:gradient-descent",
         "label": "Gradient Descent"
+      },
+      {
+        "id": "urn:ngm:class:information-theory",
+        "label": "Information Theory"
+      },
+      {
+        "id": "urn:ngm:class:linear-algebra",
+        "label": "Linear Algebra"
+      },
+      {
+        "id": "urn:ngm:class:lstm",
+        "label": "LSTM"
+      },
+      {
+        "id": "urn:ngm:class:positional-encoding",
+        "label": "Positional Encoding"
       }
     ],
     "implements": [
       {
+        "id": "urn:ngm:class:ai-model-architecture",
+        "label": "AI Model Architecture"
+      },
+      {
+        "id": "urn:ngm:class:content-addressing",
+        "label": "Content-Based Addressing"
+      },
+      {
+        "id": "urn:ngm:class:differentiable-lookup",
+        "label": "Differentiable Lookup"
+      },
+      {
+        "id": "urn:ngm:class:permutation-equivariance",
+        "label": "Permutation Equivariance"
+      },
+      {
         "id": "urn:ngm:class:sequence-to-sequence-learning",
         "label": "Sequence-to-Sequence Learning"
+      },
+      {
+        "id": "urn:ngm:class:soft-alignment",
+        "label": "Soft Alignment"
+      },
+      {
+        "id": "urn:ngm:class:weighted-aggregation",
+        "label": "Weighted Aggregation"
       },
       {
         "id": "urn:ngm:class:multimodal-model",
@@ -412,16 +465,36 @@
     ],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:long-short-term-memory",
-        "label": "Long Short Term Memory"
+        "id": "urn:ngm:class:convolutional-neural-network",
+        "label": "Convolutional Neural Network"
+      },
+      {
+        "id": "urn:ngm:class:gated-recurrent-unit",
+        "label": "Gated Recurrent Unit"
+      },
+      {
+        "id": "urn:ngm:class:lstm",
+        "label": "LSTM"
       },
       {
         "id": "urn:ngm:class:recurrent-neural-network",
         "label": "Recurrent Neural Network"
       },
       {
+        "id": "urn:ngm:class:state-space-model",
+        "label": "State Space Model"
+      },
+      {
         "id": "urn:ngm:class:self-supervised-learning",
         "label": "Self-Supervised Learning"
+      },
+      {
+        "id": "urn:ngm:class:expert-systems",
+        "label": "Expert System"
+      },
+      {
+        "id": "urn:ngm:class:rule-based-systems",
+        "label": "Rule-Based System"
       }
     ],
     "bridgesTo": [
@@ -460,36 +533,114 @@
     ],
     "uses": [
       {
+        "id": "urn:ngm:class:attention-mask",
+        "label": "Attention Mask"
+      },
+      {
+        "id": "urn:ngm:class:causal-mask",
+        "label": "Causal Mask"
+      },
+      {
+        "id": "urn:ngm:class:flash-attention",
+        "label": "Flash Attention"
+      },
+      {
+        "id": "urn:ngm:class:grouped-query-attention",
+        "label": "Grouped Query Attention"
+      },
+      {
+        "id": "urn:ngm:class:kv-cache",
+        "label": "KV Cache"
+      },
+      {
+        "id": "urn:ngm:class:mixture-of-experts",
+        "label": "Mixture of Experts"
+      },
+      {
+        "id": "urn:ngm:class:multi-head-attention",
+        "label": "Multi-Head Attention"
+      },
+      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
-      },
-      {
-        "id": "urn:ngm:class:attention-mechanism",
-        "label": "Attention Mechanism"
-      },
-      {
-        "id": "urn:ngm:class:transformer-architecture",
-        "label": "Transformer Architecture"
-      },
-      {
-        "id": "urn:ngm:class:vision-transformer",
-        "label": "Vision Transformer"
       }
     ],
     "supports": [
+      {
+        "id": "urn:ngm:class:attention-aware-interaction",
+        "label": "Attention Aware Interaction"
+      },
+      {
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
+      },
+      {
+        "id": "urn:ngm:class:code-generation",
+        "label": "Code Generation"
+      },
+      {
+        "id": "urn:ngm:class:diffusion-model",
+        "label": "Diffusion Model"
+      },
+      {
+        "id": "urn:ngm:class:explainable-ai",
+        "label": "Explainable AI"
+      },
+      {
+        "id": "urn:ngm:class:foundation-model",
+        "label": "Foundation Model"
+      },
       {
         "id": "urn:ngm:class:image-captioning",
         "label": "Image Captioning"
       },
       {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
+        "id": "urn:ngm:class:knowledge-distillation",
+        "label": "Knowledge Distillation"
+      }
+    ],
+    "standardizedBy": [
+      {
+        "id": "urn:ngm:class:acl",
+        "label": "ACL"
+      },
+      {
+        "id": "urn:ngm:class:cvpr",
+        "label": "CVPR"
+      },
+      {
+        "id": "urn:ngm:class:iclr",
+        "label": "ICLR"
+      },
+      {
+        "id": "urn:ngm:class:icml",
+        "label": "ICML"
+      },
+      {
+        "id": "urn:ngm:class:neur-ips",
+        "label": "NeurIPS"
+      },
+      {
+        "id": "urn:ngm:class:onnx-operator-set",
+        "label": "ONNX Operator Set"
+      },
+      {
+        "id": "urn:ngm:class:openai-triton",
+        "label": "OpenAI Triton"
+      },
+      {
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       }
     ],
     "partOf": [
       {
         "id": "urn:ngm:class:transformer-architecture",
         "label": "Transformer Architecture"
+      },
+      {
+        "id": "urn:ngm:class:artificial-intelligence",
+        "label": "Artificial Intelligence"
       }
     ],
     "relatedTo": [
@@ -498,32 +649,32 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
       },
       {
-        "id": "urn:ngm:class:explainable-ai",
-        "label": "Explainable AI"
+        "id": "urn:ngm:class:ai-model-architecture",
+        "label": "AI Model Architecture"
       },
       {
-        "id": "urn:ngm:class:graph-neural-network",
-        "label": "Graph Neural Network"
+        "id": "urn:ngm:class:backpropagation",
+        "label": "Backpropagation"
       },
       {
-        "id": "urn:ngm:class:grounding",
-        "label": "Grounding"
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
       },
       {
-        "id": "urn:ngm:class:transfer-learning",
-        "label": "Transfer Learning"
+        "id": "urn:ngm:class:cross-attention",
+        "label": "Cross Attention"
       },
       {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
+        "id": "urn:ngm:class:differentiable-memory",
+        "label": "Differentiable Memory"
+      },
+      {
+        "id": "urn:ngm:class:diffusion-transformer",
+        "label": "Diffusion Transformer"
       }
     ]
   },
@@ -675,8 +826,8 @@
   ],
   "backlinks": [
     {
-      "slug": "attention",
-      "label": "Attention"
+      "slug": "attention-mechanism",
+      "label": "Attention Mechanism"
     },
     {
       "slug": "modality-specific-encoder",
@@ -687,5 +838,147 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2205.11487"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1706.03762"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2112.10752"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2207.12598"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1409.0473"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2103.00020"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2102.05918"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2206.04769"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2305.05665"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2006.11239"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2307.01952"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2212.09748"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2403.03206"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2302.05543"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2308.06721"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2302.08453"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2106.09685"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2301.12503"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2311.15127"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2407.01494"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2510.01284"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2210.02747"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2505.21911"
+    },
+    {
+      "id": "24",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act"
+    },
+    {
+      "id": "25",
+      "rel": "standard",
+      "resource": "https://spec.c2pa.org/specifications/specifications/2.5/specs/C2PA_Specification.html"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2208.01626"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2301.13826"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2307.06350"
+    }
+  ]
 }

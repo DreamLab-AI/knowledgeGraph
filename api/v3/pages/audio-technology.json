@@ -32,8 +32,8 @@
         "label": "Spatial Audio"
       },
       {
-        "id": "urn:ngm:class:immersive-audio-technology",
-        "label": "Immersive Audio Technology"
+        "id": "urn:ngm:class:immersive-audio",
+        "label": "Immersive Audio"
       }
     ],
     "requires": [],
@@ -180,8 +180,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",
@@ -337,16 +337,16 @@
   ],
   "backlinks": [
     {
-      "slug": "audio-signal-processing",
-      "label": "Audio Signal Processing"
+      "slug": "audio-processing",
+      "label": "Audio Processing"
     },
     {
       "slug": "audio-synthesis",
       "label": "Audio Synthesis"
     },
     {
-      "slug": "immersive-audio-system",
-      "label": "Immersive Audio System"
+      "slug": "immersive-audio",
+      "label": "Immersive Audio"
     },
     {
       "slug": "spatial-audio",

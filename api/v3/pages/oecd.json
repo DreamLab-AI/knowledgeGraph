@@ -72,10 +72,6 @@
         "label": "Automatic Exchange of Information"
       },
       {
-        "id": "urn:ngm:class:corporate-tax-compliance-framework",
-        "label": "International Tax Compliance"
-      },
-      {
         "id": "urn:ngm:class:policy-harmonisation",
         "label": "Policy Harmonisation"
       }
@@ -123,10 +119,6 @@
       {
         "id": "urn:ngm:class:statistics",
         "label": "Comparative Statistics"
-      },
-      {
-        "id": "urn:ngm:class:statistics",
-        "label": "Comparative Statistics"
       }
     ],
     "supports": [
@@ -141,10 +133,6 @@
       {
         "id": "urn:ngm:class:digital-economy",
         "label": "Digital Economy"
-      },
-      {
-        "id": "urn:ngm:class:regulatory-domain",
-        "label": "Regulatory Domain"
       }
     ],
     "standardizedBy": [
@@ -175,10 +163,6 @@
       {
         "id": "urn:ngm:class:financial-stability-board",
         "label": "Financial Stability Board"
-      },
-      {
-        "id": "urn:ngm:class:eu-ai-act",
-        "label": "EU AI Act"
       }
     ]
   },
@@ -370,6 +354,12 @@
         "label": "Digital Twin"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:fault-tolerance",
@@ -398,8 +388,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -461,16 +451,8 @@
       "label": "Accountability"
     },
     {
-      "slug": "ai-transparency-framework",
-      "label": "Ai Transparency Framework"
-    },
-    {
       "slug": "anti-counterfeiting",
       "label": "Anti Counterfeiting"
-    },
-    {
-      "slug": "artificial-intelligence",
-      "label": "Artificial Intelligence"
     },
     {
       "slug": "artificial-intelligence",
@@ -507,6 +489,10 @@
     {
       "slug": "tax-treatment-crypto",
       "label": "Tax Treatment Crypto"
+    },
+    {
+      "slug": "transparency",
+      "label": "Transparency"
     },
     {
       "slug": "world-trade-organization",

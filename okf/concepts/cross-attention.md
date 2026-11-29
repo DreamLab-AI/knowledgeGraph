@@ -21,12 +21,12 @@ enables:
   - urn:ngm:class:multimodal-ai-architecture-understanding
   - urn:ngm:class:machine-translation
   - urn:ngm:class:image-captioning
-  - urn:ngm:class:speech-recognition
+  - urn:ngm:class:automatic-speech-recognition
 dependsOn:
   - urn:ngm:class:neural-network
   - urn:ngm:class:embedding
 implements:
-  - urn:ngm:class:sequence-to-sequence-model
+  - urn:ngm:class:sequence-to-sequence-learning
 contrastsWith:
   - urn:ngm:class:self-attention
 bridgesTo:

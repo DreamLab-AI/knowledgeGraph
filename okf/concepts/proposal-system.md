@@ -4,7 +4,7 @@ type: Class
 title: Proposal System
 resource: urn:ngm:class:proposal-system
 domain: blockchain
-description: Multi-stage governance workflow mechanism enabling DAO community members to initiate, discuss, deliberate, vote upon, and execute protocol changes through structured processes that combine off-chain deliberation (forums, governance calls), cryptographic signalling via off-chain snapshot votes, and binding on-chain execution through smart contracts, with threshold requirements (token holdings, quor
+description: A proposal system is the staged procedure by which members of a decentralised autonomous organisation submit, discuss, vote on and execute changes to a protocol or its treasury. It typically chains off-chain deliberation, a gasless signalling vote and a binding on-chain vote whose approved actions are carried out by smart contracts after a mandatory delay. Thresholds on proposing, quorum and deleg
 maturity: draft
 quality: 0.72
 is-a:
@@ -37,7 +37,7 @@ bridgesTo:
   - urn:ngm:class:collective-decision-making
 uses:
   - urn:ngm:class:tally
-  - urn:ngm:class:multisig-wallet
+  - urn:ngm:class:multi-signature-wallet
 supports:
   - urn:ngm:class:community-participation
 partOf:
@@ -45,9 +45,9 @@ partOf:
   - urn:ngm:class:dao-governance
 relatedTo:
   - urn:ngm:class:sybil-resistance
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:09:53Z"}
 ---
 
 # Proposal System
 
-Multi-stage governance workflow mechanism enabling DAO community members to initiate, discuss, deliberate, vote upon, and execute protocol changes through structured processes that combine off-chain deliberation (forums, governance calls), cryptographic signalling via off-chain snapshot votes, and binding on-chain execution through smart contracts, with threshold requirements (token holdings, quorum) balancing permissionless participation against governance efficiency.
+A proposal system is the staged procedure by which members of a decentralised autonomous organisation submit, discuss, vote on and execute changes to a protocol or its treasury. It typically chains off-chain deliberation, a gasless signalling vote and a binding on-chain vote whose approved actions are carried out by smart contracts after a mandatory delay. Thresholds on proposing, quorum and delegation balance open participation against spam, capture and decision speed.

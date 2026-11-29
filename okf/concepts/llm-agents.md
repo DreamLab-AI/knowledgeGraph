@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: LLM Agents
 resource: urn:ngm:class:llm-agents
-domain: ai
+domain: artificial-intelligence
 description: LLM Agents are autonomous software systems that use large language models as their core reasoning engine to perceive inputs, plan multi-step actions, invoke external tools, and pursue goals over extended horizons with minimal per-step human oversight. They extend base language models with memory, tool use, and feedback loops to accomplish tasks that require sequential decision-making.
 maturity: emerging
 quality: 0.8
@@ -12,7 +12,7 @@ is-a:
 requires:
   - urn:ngm:class:function-calling
   - urn:ngm:class:agent-memory
-  - urn:ngm:class:sandboxed-code-execution
+  - urn:ngm:class:sandboxed-execution
 enables:
   - urn:ngm:class:multi-agent-system
   - urn:ngm:class:agentic-workflow
@@ -34,7 +34,7 @@ uses:
   - urn:ngm:class:large-language-model
   - urn:ngm:class:tool-use
   - urn:ngm:class:retrieval-augmented-generation
-  - urn:ngm:class:chain-of-thought-prompting
+  - urn:ngm:class:chain-of-thought
   - urn:ngm:class:context-window
   - urn:ngm:class:vector-database
 supports:

@@ -4,7 +4,7 @@
   "slug": "russell-group",
   "public": true,
   "classIri": "urn:ngm:class:russell-group",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
@@ -78,10 +78,6 @@
       }
     ],
     "relatedTo": [
-      {
-        "id": "urn:ngm:class:education",
-        "label": "Education"
-      },
       {
         "id": "urn:ngm:class:governance",
         "label": "Governance"
@@ -221,8 +217,8 @@
         "label": "Decentralised Autonomous Organisation"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:spatial-computing",
@@ -231,7 +227,7 @@
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:conflict-free-replicated-data-type",
+        "id": "urn:ngm:class:crdt",
         "label": "Conflict-Free Replicated Data Type"
       },
       {

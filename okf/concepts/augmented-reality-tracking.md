@@ -11,7 +11,7 @@ is-a:
   - urn:ngm:class:pose-estimation
 requires:
   - urn:ngm:class:pose-estimation
-  - urn:ngm:class:slam
+  - urn:ngm:class:simultaneous-localisation-and-mapping
 enables:
   - urn:ngm:class:marker-based-tracking
   - urn:ngm:class:localisation

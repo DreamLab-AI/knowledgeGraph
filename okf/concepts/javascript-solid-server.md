@@ -31,7 +31,6 @@ uses:
   - urn:ngm:class:linked-data
   - urn:ngm:class:web-authn
   - urn:ngm:class:rust-systems-programming-language
-  - urn:ngm:class:rust-systems-programming-language
 relatedTo:
   - urn:ngm:class:at-protocol
   - urn:ngm:class:activity-pub

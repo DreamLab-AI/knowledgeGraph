@@ -28,8 +28,8 @@
   "relationships": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:audit-log",
-        "label": "Audit Log"
+        "id": "urn:ngm:class:audit-logging",
+        "label": "Audit Logging"
       },
       {
         "id": "urn:ngm:class:event-stream",
@@ -83,8 +83,8 @@
         "label": "Access Control"
       },
       {
-        "id": "urn:ngm:class:time-series-data",
-        "label": "Time Series Data"
+        "id": "urn:ngm:class:time-series",
+        "label": "Time Series"
       }
     ],
     "supports": [
@@ -105,7 +105,7 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:security-information-and-event-management",
+        "id": "urn:ngm:class:siem",
         "label": "Security Information And Event Management"
       },
       {
@@ -335,6 +335,12 @@
         "label": "Data"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:regulatory-compliance",
@@ -383,8 +389,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -431,6 +437,10 @@
     {
       "slug": "remote-pair-programming",
       "label": "Remote Pair Programming"
+    },
+    {
+      "slug": "state-persistence",
+      "label": "State Persistence"
     },
     {
       "slug": "telecollaboration-and-telepresence",

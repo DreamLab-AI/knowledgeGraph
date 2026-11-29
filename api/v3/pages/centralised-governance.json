@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Centralised governance is a model in which decision-making authority over a system, protocol, or organisation is concentrated in a single entity or a small controlling group. In contrast to distributed models, changes, upgrades, and policy are determined by this authority rather than by broad stakeholder consensus, which can deliver faster, more decisive action at the cost of reduced censorship resistance and a single point of control. It is the conventional baseline against which decentralised governance defines itself.",
+  "definition": "Centralised governance is an arrangement in which authority to set rules, allocate resources, approve changes and enforce outcomes for a system or organisation rests with a single entity or a small controlling group, rather than being spread across participants by voting or consensus. It underpins conventional companies, regulated financial institutions and permissioned ledgers, and is the baseline that decentralised and distributed governance models are defined against.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:governance-framework",
@@ -41,10 +41,24 @@
       {
         "id": "urn:ngm:class:audit",
         "label": "Audit"
+      },
+      {
+        "id": "urn:ngm:class:hierarchical-organisation",
+        "label": "Hierarchical Organisation"
       }
     ],
-    "dependsOn": [],
-    "implements": [],
+    "dependsOn": [
+      {
+        "id": "urn:ngm:class:single-point-of-failure",
+        "label": "Single Point Of Failure"
+      }
+    ],
+    "implements": [
+      {
+        "id": "urn:ngm:class:governance",
+        "label": "Governance"
+      }
+    ],
     "contrastsWith": [
       {
         "id": "urn:ngm:class:decentralised-governance",
@@ -57,14 +71,32 @@
       {
         "id": "urn:ngm:class:decentralisation",
         "label": "Decentralisation"
+      },
+      {
+        "id": "urn:ngm:class:distributed-governance",
+        "label": "Distributed Governance"
       }
     ],
-    "bridgesTo": [],
-    "uses": [],
+    "bridgesTo": [
+      {
+        "id": "urn:ngm:class:governance",
+        "label": "Governance"
+      }
+    ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:access-control",
+        "label": "Access Control"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:financial-services",
         "label": "Financial Services"
+      },
+      {
+        "id": "urn:ngm:class:hierarchical-organisation",
+        "label": "Hierarchical Organisation"
       }
     ],
     "standardizedBy": [],
@@ -86,6 +118,14 @@
       {
         "id": "urn:ngm:class:regulatory-compliance",
         "label": "Regulatory Compliance"
+      },
+      {
+        "id": "urn:ngm:class:community-governance",
+        "label": "Community Governance"
+      },
+      {
+        "id": "urn:ngm:class:multi-agent-coordination",
+        "label": "Multi-Agent Coordination"
       }
     ]
   },
@@ -192,6 +232,10 @@
     ],
     "enables": [
       {
+        "id": "urn:ngm:class:regulatory-compliance",
+        "label": "Regulatory Compliance"
+      },
+      {
         "id": "urn:ngm:class:resource-management",
         "label": "Resource Management"
       },
@@ -218,10 +262,6 @@
       {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
-      },
-      {
-        "id": "urn:ngm:class:distributed-collaboration",
-        "label": "Distributed Collaboration"
       }
     ],
     "implements": [
@@ -250,6 +290,10 @@
     ],
     "bridgesTo": [
       {
+        "id": "urn:ngm:class:ai-governance",
+        "label": "AI Governance"
+      },
+      {
         "id": "urn:ngm:class:ai-governance-and-ethics",
         "label": "AI Governance and Ethics"
       },
@@ -266,10 +310,6 @@
         "label": "Data"
       },
       {
-        "id": "urn:ngm:class:governance",
-        "label": "Governance"
-      },
-      {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
       },
@@ -280,6 +320,12 @@
       {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
+      }
+    ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -318,14 +364,22 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:ai-governance",
+        "label": "AI Governance"
+      },
+      {
         "id": "urn:ngm:class:change-management",
         "label": "Change Management"
+      },
+      {
+        "id": "urn:ngm:class:data-governance",
+        "label": "Data Governance"
       },
       {
         "id": "urn:ngm:class:enterprise-architecture",
@@ -334,10 +388,6 @@
       {
         "id": "urn:ngm:class:compliance-monitoring",
         "label": "Compliance Monitoring"
-      },
-      {
-        "id": "urn:ngm:class:data-governance",
-        "label": "Data Governance"
       },
       {
         "id": "urn:ngm:class:software-engineering",
@@ -350,10 +400,6 @@
       {
         "id": "urn:ngm:class:edge-computing",
         "label": "Edge Computing"
-      },
-      {
-        "id": "urn:ngm:class:microservices",
-        "label": "Microservices"
       }
     ]
   },
@@ -364,6 +410,10 @@
       "label": "Decentralised Governance"
     },
     {
+      "slug": "hierarchical-organisation",
+      "label": "Hierarchical Organisation"
+    },
+    {
       "slug": "on-chain-voting",
       "label": "On Chain Voting"
     }
@@ -372,5 +422,67 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://vitalik.eth.limo/general/2021/08/16/voting3.html"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://medium.com/@VitalikButerin/the-meaning-of-decentralization-a0c92b76a274"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://a16z.com/2020/01/09/progressive-decentralization-crypto-product-management/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.ibm.com/docs/en/blockchain-platform/2.5.2?topic=reference-hyperledger-fabric"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://hyperledger-fabric.readthedocs.io/en/latest/orderer/ordering_service.html"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://www.frc.org.uk/docs/6709/html/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.frc.org.uk/docs/9097/html/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.amf-france.org/en/news-publications/depth/mica"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://www.esma.europa.eu/publications-and-data/interactive-single-rulebook/mica/article-143-transitional-measures"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.fsma.be/en/news/crypto-assets-service-providers-end-transitional-period"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://docs.house.gov/meetings/BA/BA00/20221213/115246/HHRG-117-BA00-Wstate-RayJ-20221213.pdf"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://apnews.com/d2c2b881dc0eb0ec37b454674f446b52"
+    }
+  ]
 }

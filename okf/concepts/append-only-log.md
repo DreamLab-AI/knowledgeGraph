@@ -12,7 +12,7 @@ is-a:
 requires:
   - urn:ngm:class:data-integrity
 enables:
-  - urn:ngm:class:audit-log
+  - urn:ngm:class:audit-logging
   - urn:ngm:class:certificate-transparency
   - urn:ngm:class:non-repudiation
 implements:

@@ -23,7 +23,7 @@ bridgesTo:
   - urn:ngm:class:robotics
 uses:
   - urn:ngm:class:embedded-system
-  - urn:ngm:class:mesh-networking
+  - urn:ngm:class:mesh-network
 standardizedBy:
   - urn:ngm:class:bluetooth-sig
 relatedTo:

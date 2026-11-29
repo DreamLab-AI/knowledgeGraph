@@ -269,10 +269,6 @@
         "label": "Passthrough AR"
       },
       {
-        "id": "urn:ngm:class:spatial-computing-paradigm",
-        "label": "Spatial Computing Paradigm"
-      },
-      {
         "id": "urn:ngm:class:edge-computing",
         "label": "Edge Computing"
       },
@@ -291,6 +287,10 @@
       {
         "id": "urn:ngm:class:real-time-rendering",
         "label": "Real-Time Rendering"
+      },
+      {
+        "id": "urn:ngm:class:open-xr",
+        "label": "OpenXR"
       }
     ],
     "dependsOn": [
@@ -301,10 +301,6 @@
       {
         "id": "urn:ngm:class:gpu",
         "label": "GPU"
-      },
-      {
-        "id": "urn:ngm:class:semiconductor-fabrication",
-        "label": "Semiconductor Fabrication"
       },
       {
         "id": "urn:ngm:class:supply-chain",
@@ -523,6 +519,10 @@
     {
       "slug": "immersion",
       "label": "Immersion"
+    },
+    {
+      "slug": "visual-fidelity",
+      "label": "Visual Fidelity"
     }
   ],
   "reviewBinding": {

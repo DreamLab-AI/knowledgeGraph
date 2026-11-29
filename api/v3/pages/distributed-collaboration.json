@@ -84,10 +84,6 @@
       {
         "id": "urn:ngm:class:latency-management-protocol",
         "label": "Latency Management"
-      },
-      {
-        "id": "urn:ngm:class:latency-management-protocol",
-        "label": "Latency Management"
       }
     ],
     "implements": [],
@@ -111,8 +107,8 @@
         "label": "Decentralised Autonomous Organisation"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:ai-assisted-collaboration",
@@ -125,7 +121,7 @@
         "label": "Version Control"
       },
       {
-        "id": "urn:ngm:class:conflict-free-replicated-data-type",
+        "id": "urn:ngm:class:crdt",
         "label": "Conflict-Free Replicated Data Type"
       },
       {
@@ -175,10 +171,6 @@
     {
       "slug": "agent-communication-protocol",
       "label": "Agent Communication Protocol"
-    },
-    {
-      "slug": "asynchronous-video",
-      "label": "Asynchronous Video"
     },
     {
       "slug": "asynchronous-video",
@@ -235,10 +227,6 @@
     {
       "slug": "presence-indicator",
       "label": "Presence Indicator"
-    },
-    {
-      "slug": "real-time-translation",
-      "label": "Real-time Translation"
     },
     {
       "slug": "real-time-translation",

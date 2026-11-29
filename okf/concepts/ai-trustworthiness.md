@@ -20,12 +20,9 @@ requires:
   - urn:ngm:class:risk-management
   - urn:ngm:class:transparency
   - urn:ngm:class:human-oversight
-  - urn:ngm:class:risk-management
-  - urn:ngm:class:governance-framework
 enables:
   - urn:ngm:class:responsible-ai
   - urn:ngm:class:human-ai-collaboration
-  - urn:ngm:class:responsible-ai
   - urn:ngm:class:ai-assurance-ai-0102
 dependsOn:
   - urn:ngm:class:conformity-assessment
@@ -36,7 +33,7 @@ implements:
 contrastsWith:
   - urn:ngm:class:algorithmic-bias
 bridgesTo:
-  - urn:ngm:class:ai-agent-system
+  - urn:ngm:class:ai-agent
   - urn:ngm:class:cybersecurity-framework
 standardizedBy:
   - urn:ngm:class:eu-ai-act

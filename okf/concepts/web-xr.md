@@ -10,13 +10,13 @@ quality: 0.72
 is-a:
   - urn:ngm:class:spatial-computing
   - urn:ngm:class:sc-standards-and-interop
-  - urn:ngm:class:spatial-computing-domain
 requires:
   - urn:ngm:class:web-standard
   - urn:ngm:class:graphics-api
   - urn:ngm:class:web-gl
   - urn:ngm:class:webgpu
   - urn:ngm:class:xr-hardware
+  - urn:ngm:class:world-wide-web-consortium
 enables:
   - urn:ngm:class:virtual-reality
   - urn:ngm:class:augmented-reality
@@ -30,7 +30,6 @@ bridgesTo:
   - urn:ngm:class:metaverse
   - urn:ngm:class:spatial-computing
   - urn:ngm:class:web-platform
-  - urn:ngm:class:spatial-computing-paradigm
 uses:
   - urn:ngm:class:gl-tf
   - urn:ngm:class:pose-tracking
@@ -42,6 +41,7 @@ standardizedBy:
 relatedTo:
   - urn:ngm:class:three-js
   - urn:ngm:class:babylon-js
+  - urn:ngm:class:technical-standard
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

@@ -4,7 +4,7 @@ type: Class
 title: AI Deployment
 resource: urn:ngm:class:ai-deployment
 domain: artificial-intelligence
-description: "The phase of the AI lifecycle in which a developed and validated artificial intelligence system is integrated into operational environments, made available to end users, and transitioned from development to production use, encompassing activities such as system integration, infrastructure provisioning, release management, user training, documentation delivery, and the establishment of operational "
+description: AI deployment is the stage of the [[AI Lifecycle]] in which a developed and validated artificial intelligence system is released into a production environment and put in the hands of real users. It covers integration with existing systems, provisioning of infrastructure, controlled release, documentation and training, and the handover to operational support and monitoring. It differs from developm
 maturity: draft
 quality: 0.72
 is-a:
@@ -31,14 +31,14 @@ contrastsWith:
 bridgesTo:
   - urn:ngm:class:governance
   - urn:ngm:class:security
-  - urn:ngm:class:ai-agent-system
+  - urn:ngm:class:ai-agent
 uses:
-  - urn:ngm:class:ai-agent-system
+  - urn:ngm:class:ai-agent
   - urn:ngm:class:ai-provider
   - urn:ngm:class:ai-operator
   - urn:ngm:class:ai-user
 standardizedBy:
-  - urn:ngm:class:iso-iec-42001-2023
+  - urn:ngm:class:iso-iec-42001
   - urn:ngm:class:iso-iec-5338-2023
   - urn:ngm:class:nist-ai-risk-management-framework
   - urn:ngm:class:eu-ai-act
@@ -47,9 +47,9 @@ partOf:
 relatedTo:
   - urn:ngm:class:fda-software-as-medical-device
   - urn:ngm:class:iso-iec-25010
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:47:38Z"}
 ---
 
 # AI Deployment
 
-The phase of the AI lifecycle in which a developed and validated artificial intelligence system is integrated into operational environments, made available to end users, and transitioned from development to production use, encompassing activities such as system integration, infrastructure provisioning, release management, user training, documentation delivery, and the establishment of operational support structures to ensure reliable, safe, and effective system functioning in real-world conditions.
+AI deployment is the stage of the [[AI Lifecycle]] in which a developed and validated artificial intelligence system is released into a production environment and put in the hands of real users. It covers integration with existing systems, provisioning of infrastructure, controlled release, documentation and training, and the handover to operational support and monitoring. It differs from development in that the system meets live data, load, adversaries and legal obligations.

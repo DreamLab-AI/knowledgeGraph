@@ -30,13 +30,11 @@ bridgesTo:
   - urn:ngm:class:augmented-reality
   - urn:ngm:class:digital-twin
   - urn:ngm:class:5-g-network
-  - urn:ngm:class:5-g-network
 uses:
   - urn:ngm:class:computer-vision
   - urn:ngm:class:image-segmentation
   - urn:ngm:class:deep-learning
   - urn:ngm:class:simultaneous-localisation-and-mapping
-  - urn:ngm:class:force-torque-sensor
   - urn:ngm:class:force-torque-sensor
 standardizedBy:
   - urn:ngm:class:iec-62304

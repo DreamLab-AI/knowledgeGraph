@@ -4,7 +4,7 @@ type: Class
 title: Bitcoin ETF
 resource: urn:ngm:class:bitcoin-proof-of-work-protocol-etf
 domain: blockchain
-description: A Bitcoin ETF (Bitcoin Exchange-Traded Fund) is a regulated, exchange-listed pooled investment vehicle providing investors fungible share-based exposure to the spot price of Bitcoin (or, in the case of futures-based variants, to rolling CME Bitcoin futures contracts) through traditional broke...
+description: "A Bitcoin ETF is an exchange-traded investment fund whose shares give investors exposure to the price of [[Bitcoin]] through an ordinary brokerage account. Spot funds hold the coin itself with a regulated custodian, while futures-based funds hold derivatives contracts. Authorised participants create and redeem shares so that the market price stays close to net asset value. Funds of this kind were "
 maturity: established
 quality: 0.52
 is-a:
@@ -46,6 +46,7 @@ dependsOn:
   - urn:ngm:class:market-maker-network
   - urn:ngm:class:cme-bitcoin-reference-rate
   - urn:ngm:class:authorized-participant-network
+  - urn:ngm:class:bitcoin
 implements:
   - urn:ngm:class:investment-company-act-1940-wrapper
   - urn:ngm:class:daily-creation-redemption-mechanism
@@ -69,7 +70,6 @@ uses:
   - urn:ngm:class:multi-signature-wallet
   - urn:ngm:class:fidelity-digital-assets
   - urn:ngm:class:gemini-custody
-  - urn:ngm:class:multi-signature-wallets
   - urn:ngm:class:cme-brr
 supports:
   - urn:ngm:class:institutional-bitcoin-adoption
@@ -89,16 +89,15 @@ standardizedBy:
   - urn:ngm:class:fca-cryptoasset-promotions-regime
 relatedTo:
   - urn:ngm:class:spot-ethereum-etf
-  - urn:ngm:class:spot-ethereum-etf
   - urn:ngm:class:hong-kong-spot-bitcoin-etf
   - urn:ngm:class:purpose-bitcoin-etf
   - urn:ngm:class:monochrome-ibtc
   - urn:ngm:class:european-bitcoin-etp
   - urn:ngm:class:bitcoin-options
   - urn:ngm:class:grayscale-v-sec
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Bitcoin ETF
 
-A Bitcoin ETF (Bitcoin Exchange-Traded Fund) is a regulated, exchange-listed pooled investment vehicle providing investors fungible share-based exposure to the spot price of Bitcoin (or, in the case of futures-based variants, to rolling CME Bitcoin futures contracts) through traditional broke...
+A Bitcoin ETF is an exchange-traded investment fund whose shares give investors exposure to the price of [[Bitcoin]] through an ordinary brokerage account. Spot funds hold the coin itself with a regulated custodian, while futures-based funds hold derivatives contracts. Authorised participants create and redeem shares so that the market price stays close to net asset value. Funds of this kind were first listed in Canada in 2021 and in the United States in 2021 (futures) and 2024 (spot).

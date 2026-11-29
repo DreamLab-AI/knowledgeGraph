@@ -20,7 +20,7 @@ hasPart:
 requires:
   - urn:ngm:class:head-mounted-display
   - urn:ngm:class:real-time-rendering
-  - urn:ngm:class:graphics-processing-unit
+  - urn:ngm:class:gpu
 enables:
   - urn:ngm:class:immersive-collaboration
   - urn:ngm:class:digital-twin

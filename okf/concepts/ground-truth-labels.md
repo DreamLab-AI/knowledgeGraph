@@ -23,7 +23,6 @@ uses:
 supports:
   - urn:ngm:class:machine-learning-discipline-model
   - urn:ngm:class:deep-learning
-  - urn:ngm:class:machine-learning-discipline-model
 partOf:
   - urn:ngm:class:training-data
 relatedTo:

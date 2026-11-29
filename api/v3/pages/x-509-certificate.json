@@ -42,8 +42,8 @@
         "label": "Certificate Authority"
       },
       {
-        "id": "urn:ngm:class:asymmetric-cryptography",
-        "label": "Asymmetric Cryptography"
+        "id": "urn:ngm:class:asymmetric-encryption",
+        "label": "Asymmetric Encryption"
       },
       {
         "id": "urn:ngm:class:digital-signature",
@@ -205,8 +205,8 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:cryptographic-keys",
-        "label": "Cryptographic Keys"
+        "id": "urn:ngm:class:cryptographic-key",
+        "label": "Cryptographic Key"
       },
       {
         "id": "urn:ngm:class:cryptographic-security",
@@ -391,7 +391,7 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:web-standards",
+        "id": "urn:ngm:class:web-standard",
         "label": "W3C Web Standards"
       },
       {
@@ -468,6 +468,10 @@
     {
       "slug": "consortium-blockchain",
       "label": "Consortium Blockchain"
+    },
+    {
+      "slug": "credential-management",
+      "label": "Credential Management"
     },
     {
       "slug": "trust-framework",

@@ -1,553 +1,164 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr"><head><title>AI-Assisted Ontology Elicitation Method</title><meta charset="utf-8"/><link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com"/><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted Grotesk:wght@400;700&amp;family=Source Sans Pro:ital,wght@0,400;0,600;1,400;1,600&amp;family=IBM Plex Mono:wght@400;600&amp;display=swap"/><link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin="anonymous"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><meta name="og:site_name" content="Narrative Goldmine"/><meta property="og:title" content="AI-Assisted Ontology Elicitation Method"/><meta property="og:type" content="website"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="AI-Assisted Ontology Elicitation Method"/><meta name="twitter:description" content="A structured methodology for collaboratively building and refining formal knowledge representations by conducting iterative dialogues with AI systems."/><meta property="og:description" content="A structured methodology for collaboratively building and refining formal knowledge representations by conducting iterative dialogues with AI systems."/><meta property="og:image:alt" content="A structured methodology for collaboratively building and refining formal knowledge representations by conducting iterative dialogues with AI systems."/><meta property="og:image" content="https://narrativegoldmine.com/notes/static/og-image.png"/><meta property="og:image:url" content="https://narrativegoldmine.com/notes/static/og-image.png"/><meta name="twitter:image" content="https://narrativegoldmine.com/notes/static/og-image.png"/><meta property="og:image:type" content="image/.png"/><meta property="twitter:domain" content="narrativegoldmine.com/notes"/><meta property="og:url" content="https://narrativegoldmine.com/notes/pages/AI-Assisted-Ontology-Elicitation-Method"/><meta property="twitter:url" content="https://narrativegoldmine.com/notes/pages/AI-Assisted-Ontology-Elicitation-Method"/><link rel="icon" href="../static/icon.png"/><meta name="description" content="A structured methodology for collaboratively building and refining formal knowledge representations by conducting iterative dialogues with AI systems."/><meta name="generator" content="Quartz"/><link href="../index.css" rel="stylesheet" type="text/css" spa-preserve/><link href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" rel="stylesheet" type="text/css" spa-preserve/><script src="../prescript.js" type="application/javascript" spa-preserve></script><script type="application/javascript" spa-preserve>const fetchData = fetch("../static/contentIndex.json").then(data => data.json())</script><link rel="alternate" type="application/rss+xml" title="RSS Feed" href="https://narrativegoldmine.com/notes/index.xml"/></head><body data-slug="pages/AI-Assisted-Ontology-Elicitation-Method"><div id="quartz-root" class="page"><div id="quartz-body"><div class="left sidebar"><h2 class="page-title"><a href="..">Narrative Goldmine</a></h2><div class="spacer mobile-only"></div><div class="flex-component" style="flex-direction: row; flex-wrap: nowrap; gap: 1rem;"><div style="flex-grow: 1; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><div class="search"><button class="search-button"><svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 19.9 19.7"><title>Search</title><g class="search-path" fill="none"><path stroke-linecap="square" d="M18.5 18.3l-5.4-5.4"></path><circle cx="8" cy="8" r="7"></circle></g></svg><p>Search</p></button><div class="search-container"><div class="search-space"><input autocomplete="off" class="search-bar" name="search" type="text" aria-label="Search for something" placeholder="Search for something"/><div class="search-layout" data-preview="true"></div></div></div></div></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="darkmode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="dayIcon" x="0px" y="0px" viewBox="0 0 35 35" style="enable-background:new 0 0 35 35" xml:space="preserve" aria-label="Dark mode"><title>Dark mode</title><path d="M6,17.5C6,16.672,5.328,16,4.5,16h-3C0.672,16,0,16.672,0,17.5    S0.672,19,1.5,19h3C5.328,19,6,18.328,6,17.5z M7.5,26c-0.414,0-0.789,0.168-1.061,0.439l-2,2C4.168,28.711,4,29.086,4,29.5    C4,30.328,4.671,31,5.5,31c0.414,0,0.789-0.168,1.06-0.44l2-2C8.832,28.289,9,27.914,9,27.5C9,26.672,8.329,26,7.5,26z M17.5,6    C18.329,6,19,5.328,19,4.5v-3C19,0.672,18.329,0,17.5,0S16,0.672,16,1.5v3C16,5.328,16.671,6,17.5,6z M27.5,9    c0.414,0,0.789-0.168,1.06-0.439l2-2C30.832,6.289,31,5.914,31,5.5C31,4.672,30.329,4,29.5,4c-0.414,0-0.789,0.168-1.061,0.44    l-2,2C26.168,6.711,26,7.086,26,7.5C26,8.328,26.671,9,27.5,9z M6.439,8.561C6.711,8.832,7.086,9,7.5,9C8.328,9,9,8.328,9,7.5    c0-0.414-0.168-0.789-0.439-1.061l-2-2C6.289,4.168,5.914,4,5.5,4C4.672,4,4,4.672,4,5.5c0,0.414,0.168,0.789,0.439,1.06    L6.439,8.561z M33.5,16h-3c-0.828,0-1.5,0.672-1.5,1.5s0.672,1.5,1.5,1.5h3c0.828,0,1.5-0.672,1.5-1.5S34.328,16,33.5,16z     M28.561,26.439C28.289,26.168,27.914,26,27.5,26c-0.828,0-1.5,0.672-1.5,1.5c0,0.414,0.168,0.789,0.439,1.06l2,2    C28.711,30.832,29.086,31,29.5,31c0.828,0,1.5-0.672,1.5-1.5c0-0.414-0.168-0.789-0.439-1.061L28.561,26.439z M17.5,29    c-0.829,0-1.5,0.672-1.5,1.5v3c0,0.828,0.671,1.5,1.5,1.5s1.5-0.672,1.5-1.5v-3C19,29.672,18.329,29,17.5,29z M17.5,7    C11.71,7,7,11.71,7,17.5S11.71,28,17.5,28S28,23.29,28,17.5S23.29,7,17.5,7z M17.5,25c-4.136,0-7.5-3.364-7.5-7.5    c0-4.136,3.364-7.5,7.5-7.5c4.136,0,7.5,3.364,7.5,7.5C25,21.636,21.636,25,17.5,25z"></path></svg><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="nightIcon" x="0px" y="0px" viewBox="0 0 100 100" style="enable-background:new 0 0 100 100" xml:space="preserve" aria-label="Light mode"><title>Light mode</title><path d="M96.76,66.458c-0.853-0.852-2.15-1.064-3.23-0.534c-6.063,2.991-12.858,4.571-19.655,4.571  C62.022,70.495,50.88,65.88,42.5,57.5C29.043,44.043,25.658,23.536,34.076,6.47c0.532-1.08,0.318-2.379-0.534-3.23  c-0.851-0.852-2.15-1.064-3.23-0.534c-4.918,2.427-9.375,5.619-13.246,9.491c-9.447,9.447-14.65,22.008-14.65,35.369  c0,13.36,5.203,25.921,14.65,35.368s22.008,14.65,35.368,14.65c13.361,0,25.921-5.203,35.369-14.65  c3.872-3.871,7.064-8.328,9.491-13.246C97.826,68.608,97.611,67.309,96.76,66.458z"></path></svg></button></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="readermode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="readerIcon" fill="currentColor" stroke="currentColor" stroke-width="0.2" stroke-linecap="round" stroke-linejoin="round" width="64px" height="64px" viewBox="0 0 24 24" aria-label="Reader mode"><title>Reader mode</title><g transform="translate(-1.8, -1.8) scale(1.15, 1.2)"><path d="M8.9891247,2.5 C10.1384702,2.5 11.2209868,2.96705384 12.0049645,3.76669482 C12.7883914,2.96705384 13.8709081,2.5 15.0202536,2.5 L18.7549359,2.5 C19.1691495,2.5 19.5049359,2.83578644 19.5049359,3.25 L19.5046891,4.004 L21.2546891,4.00457396 C21.6343849,4.00457396 21.9481801,4.28672784 21.9978425,4.6528034 L22.0046891,4.75457396 L22.0046891,20.25 C22.0046891,20.6296958 21.7225353,20.943491 21.3564597,20.9931534 L21.2546891,21 L2.75468914,21 C2.37499337,21 2.06119817,20.7178461 2.01153575,20.3517706 L2.00468914,20.25 L2.00468914,4.75457396 C2.00468914,4.37487819 2.28684302,4.061083 2.65291858,4.01142057 L2.75468914,4.00457396 L4.50368914,4.004 L4.50444233,3.25 C4.50444233,2.87030423 4.78659621,2.55650904 5.15267177,2.50684662 L5.25444233,2.5 L8.9891247,2.5 Z M4.50368914,5.504 L3.50468914,5.504 L3.50468914,19.5 L10.9478955,19.4998273 C10.4513189,18.9207296 9.73864328,18.5588115 8.96709342,18.5065584 L8.77307039,18.5 L5.25444233,18.5 C4.87474657,18.5 4.56095137,18.2178461 4.51128895,17.8517706 L4.50444233,17.75 L4.50368914,5.504 Z M19.5049359,17.75 C19.5049359,18.1642136 19.1691495,18.5 18.7549359,18.5 L15.2363079,18.5 C14.3910149,18.5 13.5994408,18.8724714 13.0614828,19.4998273 L20.5046891,19.5 L20.5046891,5.504 L19.5046891,5.504 L19.5049359,17.75 Z M18.0059359,3.999 L15.0202536,4 L14.8259077,4.00692283 C13.9889509,4.06666544 13.2254227,4.50975805 12.7549359,5.212 L12.7549359,17.777 L12.7782651,17.7601316 C13.4923805,17.2719483 14.3447024,17 15.2363079,17 L18.0059359,16.999 L18.0056891,4.798 L18.0033792,4.75457396 L18.0056891,4.71 L18.0059359,3.999 Z M8.9891247,4 L6.00368914,3.999 L6.00599909,4.75457396 L6.00599909,4.75457396 L6.00368914,4.783 L6.00368914,16.999 L8.77307039,17 C9.57551536,17 10.3461406,17.2202781 11.0128313,17.6202194 L11.2536891,17.776 L11.2536891,5.211 C10.8200889,4.56369974 10.1361548,4.13636104 9.37521067,4.02745763 L9.18347055,4.00692283 L8.9891247,4 Z"></path></g></svg></button></div></div><div class="explorer" data-behavior="link" data-collapsed="collapsed" data-savestate="true" data-data-fns="{&quot;order&quot;:[&quot;filter&quot;,&quot;map&quot;,&quot;sort&quot;],&quot;sortFn&quot;:&quot;(a,b)=>!a.isFolder&amp;&amp;!b.isFolder||a.isFolder&amp;&amp;b.isFolder?a.displayName.localeCompare(b.displayName,void 0,{numeric:!0,sensitivity:\&quot;base\&quot;}):!a.isFolder&amp;&amp;b.isFolder?1:-1&quot;,&quot;filterFn&quot;:&quot;node=>node.slugSegment!==\&quot;tags\&quot;&quot;,&quot;mapFn&quot;:&quot;node=>node&quot;}"><button type="button" class="explorer-toggle mobile-explorer hide-until-loaded" data-mobile="true" aria-controls="explorer-499"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide-menu"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg></button><button type="button" class="title-button explorer-toggle desktop-explorer" data-mobile="false" aria-expanded="true"><h2>Explorer</h2><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><div id="explorer-499" class="explorer-content" aria-expanded="false" role="group"><ul class="explorer-ul overflow" id="list-0"><li class="overflow-end"></li></ul></div><template id="template-file"><li><a href="#"></a></li></template><template id="template-folder"><li><div class="folder-container"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="folder-icon"><polyline points="6 9 12 15 18 9"></polyline></svg><div><button class="folder-button"><span class="folder-title"></span></button></div></div><div class="folder-outer"><ul class="content"></ul></div></li></template></div></div><div class="center"><div class="page-header"><div class="popover-hint"><nav class="breadcrumb-container" aria-label="breadcrumbs"><div class="breadcrumb-element"><a href="../">Home</a><p> ❯ </p></div><div class="breadcrumb-element"><a href="../pages/">pages</a><p> ❯ </p></div><div class="breadcrumb-element"><a href>AI Assisted Ontology Elicitation Method</a></div></nav><h1 class="article-title">AI-Assisted Ontology Elicitation Method</h1><p show-comma="true" class="content-meta"><time datetime="2026-11-26T20:34:00.491Z">26 Nov 2026</time><span>24 min read</span></p><div class="properties"><h3 class="properties-title">Properties</h3><table class="properties-table"><tbody><tr><th scope="row">Type</th><td><ul class="properties-values"><li><span>Class</span></li></ul></td></tr><tr><th scope="row">Resource</th><td><ul class="properties-values"><li><span>urn:ngm:class:ai-assisted-ontology-elicitation-method</span></li></ul></td></tr><tr><th scope="row">Domain</th><td><ul class="properties-values"><li><span>infrastructure</span></li></ul></td></tr><tr><th scope="row">Status</th><td><ul class="properties-values"><li><span>stable</span></li></ul></td></tr><tr><th scope="row">Maturity</th><td><ul class="properties-values"><li><span>emerging</span></li></ul></td></tr><tr><th scope="row">Quality</th><td><ul class="properties-values"><li><span>0.5</span></li></ul></td></tr><tr><th scope="row">Is a</th><td><ul class="properties-values"><li><a href="../pages/Software-Engineering" class="internal">Software Engineering</a></li></ul></td></tr><tr><th scope="row">Enables</th><td><ul class="properties-values"><li><a href="../pages/Metaverse-Ontology" class="internal">Metaverse Ontology</a></li><li><a href="../pages/Interoperability" class="internal">Interoperability</a></li></ul></td></tr><tr><th scope="row">Generated</th><td><ul class="properties-values"><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">by:</span> <span>did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a</span></span><span class="properties-entry"> · <span class="properties-entry-key">via:</span> <span>agent:ontology-mesh/1</span></span><span class="properties-entry"> · <span class="properties-entry-key">process:</span> <span>process:vault-migrate/1.0</span></span><span class="properties-entry"> · <span class="properties-entry-key">at:</span> <span>2026-09-22T12:41:39.024503178Z</span></span></li></ul></td></tr><tr><th scope="row">Links</th><td><ul class="properties-values"><li><a href="../agentic-mycelia" class="internal">Agentic Mycelia</a></li></ul></td></tr><tr><th scope="row">Related to</th><td><ul class="properties-values"><li><a href="../pages/Multi-Layer-Agentic-Governance-Framework" class="internal">Multi-Layer Agentic Governance Framework</a></li></ul></td></tr><tr><th scope="row">Uses</th><td><ul class="properties-values"><li><a href="../pages/Knowledge-Graph" class="internal">Knowledge Graph</a></li><li><a href="../linked-data" class="internal">Linked Data</a></li><li><a href="../agentic-ai" class="internal">Agentic AI</a></li></ul></td></tr></tbody></table></div></div></div><article class="popover-hint"><p>A structured methodology for collaboratively building and refining formal knowledge representations by conducting iterative dialogues with AI systems. In these conversations, AI agents interpret, critique, and extend ontological schemas, producing machine-readable linked-data artefacts such as OWL classes and JSON-LD graphs that document both the resulting ontology and the reasoning process that produced it.</p>
-<h3 id="semantic-classification">Semantic Classification<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#semantic-classification" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
-<h3 id="content">Content<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#content" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<html lang="en" dir="ltr"><head><title>AI-Assisted Ontology Elicitation Method</title><meta charset="utf-8"/><link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com"/><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted Grotesk:wght@400;700&amp;family=Source Sans Pro:ital,wght@0,400;0,600;1,400;1,600&amp;family=IBM Plex Mono:wght@400;600&amp;display=swap"/><link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin="anonymous"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><meta name="og:site_name" content="Narrative Goldmine"/><meta property="og:title" content="AI-Assisted Ontology Elicitation Method"/><meta property="og:type" content="website"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="AI-Assisted Ontology Elicitation Method"/><meta name="twitter:description" content="AI-assisted ontology elicitation is a method of building formal domain models through structured, iterative dialogue between human experts and large language models."/><meta property="og:description" content="AI-assisted ontology elicitation is a method of building formal domain models through structured, iterative dialogue between human experts and large language models."/><meta property="og:image:alt" content="AI-assisted ontology elicitation is a method of building formal domain models through structured, iterative dialogue between human experts and large language models."/><meta property="og:image" content="https://narrativegoldmine.com/notes/static/og-image.png"/><meta property="og:image:url" content="https://narrativegoldmine.com/notes/static/og-image.png"/><meta name="twitter:image" content="https://narrativegoldmine.com/notes/static/og-image.png"/><meta property="og:image:type" content="image/.png"/><meta property="twitter:domain" content="narrativegoldmine.com/notes"/><meta property="og:url" content="https://narrativegoldmine.com/notes/pages/AI-Assisted-Ontology-Elicitation-Method"/><meta property="twitter:url" content="https://narrativegoldmine.com/notes/pages/AI-Assisted-Ontology-Elicitation-Method"/><link rel="icon" href="../static/icon.png"/><meta name="description" content="AI-assisted ontology elicitation is a method of building formal domain models through structured, iterative dialogue between human experts and large language models."/><meta name="generator" content="Quartz"/><link href="../index.css" rel="stylesheet" type="text/css" spa-preserve/><link href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" rel="stylesheet" type="text/css" spa-preserve/><script src="../prescript.js" type="application/javascript" spa-preserve></script><script type="application/javascript" spa-preserve>const fetchData = fetch("../static/contentIndex.json").then(data => data.json())</script><link rel="alternate" type="application/rss+xml" title="RSS Feed" href="https://narrativegoldmine.com/notes/index.xml"/></head><body data-slug="pages/AI-Assisted-Ontology-Elicitation-Method"><div id="quartz-root" class="page"><div id="quartz-body"><div class="left sidebar"><h2 class="page-title"><a href="..">Narrative Goldmine</a></h2><div class="spacer mobile-only"></div><div class="flex-component" style="flex-direction: row; flex-wrap: nowrap; gap: 1rem;"><div style="flex-grow: 1; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><div class="search"><button class="search-button"><svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 19.9 19.7"><title>Search</title><g class="search-path" fill="none"><path stroke-linecap="square" d="M18.5 18.3l-5.4-5.4"></path><circle cx="8" cy="8" r="7"></circle></g></svg><p>Search</p></button><div class="search-container"><div class="search-space"><input autocomplete="off" class="search-bar" name="search" type="text" aria-label="Search for something" placeholder="Search for something"/><div class="search-layout" data-preview="true"></div></div></div></div></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="darkmode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="dayIcon" x="0px" y="0px" viewBox="0 0 35 35" style="enable-background:new 0 0 35 35" xml:space="preserve" aria-label="Dark mode"><title>Dark mode</title><path d="M6,17.5C6,16.672,5.328,16,4.5,16h-3C0.672,16,0,16.672,0,17.5    S0.672,19,1.5,19h3C5.328,19,6,18.328,6,17.5z M7.5,26c-0.414,0-0.789,0.168-1.061,0.439l-2,2C4.168,28.711,4,29.086,4,29.5    C4,30.328,4.671,31,5.5,31c0.414,0,0.789-0.168,1.06-0.44l2-2C8.832,28.289,9,27.914,9,27.5C9,26.672,8.329,26,7.5,26z M17.5,6    C18.329,6,19,5.328,19,4.5v-3C19,0.672,18.329,0,17.5,0S16,0.672,16,1.5v3C16,5.328,16.671,6,17.5,6z M27.5,9    c0.414,0,0.789-0.168,1.06-0.439l2-2C30.832,6.289,31,5.914,31,5.5C31,4.672,30.329,4,29.5,4c-0.414,0-0.789,0.168-1.061,0.44    l-2,2C26.168,6.711,26,7.086,26,7.5C26,8.328,26.671,9,27.5,9z M6.439,8.561C6.711,8.832,7.086,9,7.5,9C8.328,9,9,8.328,9,7.5    c0-0.414-0.168-0.789-0.439-1.061l-2-2C6.289,4.168,5.914,4,5.5,4C4.672,4,4,4.672,4,5.5c0,0.414,0.168,0.789,0.439,1.06    L6.439,8.561z M33.5,16h-3c-0.828,0-1.5,0.672-1.5,1.5s0.672,1.5,1.5,1.5h3c0.828,0,1.5-0.672,1.5-1.5S34.328,16,33.5,16z     M28.561,26.439C28.289,26.168,27.914,26,27.5,26c-0.828,0-1.5,0.672-1.5,1.5c0,0.414,0.168,0.789,0.439,1.06l2,2    C28.711,30.832,29.086,31,29.5,31c0.828,0,1.5-0.672,1.5-1.5c0-0.414-0.168-0.789-0.439-1.061L28.561,26.439z M17.5,29    c-0.829,0-1.5,0.672-1.5,1.5v3c0,0.828,0.671,1.5,1.5,1.5s1.5-0.672,1.5-1.5v-3C19,29.672,18.329,29,17.5,29z M17.5,7    C11.71,7,7,11.71,7,17.5S11.71,28,17.5,28S28,23.29,28,17.5S23.29,7,17.5,7z M17.5,25c-4.136,0-7.5-3.364-7.5-7.5    c0-4.136,3.364-7.5,7.5-7.5c4.136,0,7.5,3.364,7.5,7.5C25,21.636,21.636,25,17.5,25z"></path></svg><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="nightIcon" x="0px" y="0px" viewBox="0 0 100 100" style="enable-background:new 0 0 100 100" xml:space="preserve" aria-label="Light mode"><title>Light mode</title><path d="M96.76,66.458c-0.853-0.852-2.15-1.064-3.23-0.534c-6.063,2.991-12.858,4.571-19.655,4.571  C62.022,70.495,50.88,65.88,42.5,57.5C29.043,44.043,25.658,23.536,34.076,6.47c0.532-1.08,0.318-2.379-0.534-3.23  c-0.851-0.852-2.15-1.064-3.23-0.534c-4.918,2.427-9.375,5.619-13.246,9.491c-9.447,9.447-14.65,22.008-14.65,35.369  c0,13.36,5.203,25.921,14.65,35.368s22.008,14.65,35.368,14.65c13.361,0,25.921-5.203,35.369-14.65  c3.872-3.871,7.064-8.328,9.491-13.246C97.826,68.608,97.611,67.309,96.76,66.458z"></path></svg></button></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="readermode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="readerIcon" fill="currentColor" stroke="currentColor" stroke-width="0.2" stroke-linecap="round" stroke-linejoin="round" width="64px" height="64px" viewBox="0 0 24 24" aria-label="Reader mode"><title>Reader mode</title><g transform="translate(-1.8, -1.8) scale(1.15, 1.2)"><path d="M8.9891247,2.5 C10.1384702,2.5 11.2209868,2.96705384 12.0049645,3.76669482 C12.7883914,2.96705384 13.8709081,2.5 15.0202536,2.5 L18.7549359,2.5 C19.1691495,2.5 19.5049359,2.83578644 19.5049359,3.25 L19.5046891,4.004 L21.2546891,4.00457396 C21.6343849,4.00457396 21.9481801,4.28672784 21.9978425,4.6528034 L22.0046891,4.75457396 L22.0046891,20.25 C22.0046891,20.6296958 21.7225353,20.943491 21.3564597,20.9931534 L21.2546891,21 L2.75468914,21 C2.37499337,21 2.06119817,20.7178461 2.01153575,20.3517706 L2.00468914,20.25 L2.00468914,4.75457396 C2.00468914,4.37487819 2.28684302,4.061083 2.65291858,4.01142057 L2.75468914,4.00457396 L4.50368914,4.004 L4.50444233,3.25 C4.50444233,2.87030423 4.78659621,2.55650904 5.15267177,2.50684662 L5.25444233,2.5 L8.9891247,2.5 Z M4.50368914,5.504 L3.50468914,5.504 L3.50468914,19.5 L10.9478955,19.4998273 C10.4513189,18.9207296 9.73864328,18.5588115 8.96709342,18.5065584 L8.77307039,18.5 L5.25444233,18.5 C4.87474657,18.5 4.56095137,18.2178461 4.51128895,17.8517706 L4.50444233,17.75 L4.50368914,5.504 Z M19.5049359,17.75 C19.5049359,18.1642136 19.1691495,18.5 18.7549359,18.5 L15.2363079,18.5 C14.3910149,18.5 13.5994408,18.8724714 13.0614828,19.4998273 L20.5046891,19.5 L20.5046891,5.504 L19.5046891,5.504 L19.5049359,17.75 Z M18.0059359,3.999 L15.0202536,4 L14.8259077,4.00692283 C13.9889509,4.06666544 13.2254227,4.50975805 12.7549359,5.212 L12.7549359,17.777 L12.7782651,17.7601316 C13.4923805,17.2719483 14.3447024,17 15.2363079,17 L18.0059359,16.999 L18.0056891,4.798 L18.0033792,4.75457396 L18.0056891,4.71 L18.0059359,3.999 Z M8.9891247,4 L6.00368914,3.999 L6.00599909,4.75457396 L6.00599909,4.75457396 L6.00368914,4.783 L6.00368914,16.999 L8.77307039,17 C9.57551536,17 10.3461406,17.2202781 11.0128313,17.6202194 L11.2536891,17.776 L11.2536891,5.211 C10.8200889,4.56369974 10.1361548,4.13636104 9.37521067,4.02745763 L9.18347055,4.00692283 L8.9891247,4 Z"></path></g></svg></button></div></div><div class="explorer" data-behavior="link" data-collapsed="collapsed" data-savestate="true" data-data-fns="{&quot;order&quot;:[&quot;filter&quot;,&quot;map&quot;,&quot;sort&quot;],&quot;sortFn&quot;:&quot;(a,b)=>!a.isFolder&amp;&amp;!b.isFolder||a.isFolder&amp;&amp;b.isFolder?a.displayName.localeCompare(b.displayName,void 0,{numeric:!0,sensitivity:\&quot;base\&quot;}):!a.isFolder&amp;&amp;b.isFolder?1:-1&quot;,&quot;filterFn&quot;:&quot;node=>node.slugSegment!==\&quot;tags\&quot;&quot;,&quot;mapFn&quot;:&quot;node=>node&quot;}"><button type="button" class="explorer-toggle mobile-explorer hide-until-loaded" data-mobile="true" aria-controls="explorer-405"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide-menu"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg></button><button type="button" class="title-button explorer-toggle desktop-explorer" data-mobile="false" aria-expanded="true"><h2>Explorer</h2><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><div id="explorer-405" class="explorer-content" aria-expanded="false" role="group"><ul class="explorer-ul overflow" id="list-0"><li class="overflow-end"></li></ul></div><template id="template-file"><li><a href="#"></a></li></template><template id="template-folder"><li><div class="folder-container"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="folder-icon"><polyline points="6 9 12 15 18 9"></polyline></svg><div><button class="folder-button"><span class="folder-title"></span></button></div></div><div class="folder-outer"><ul class="content"></ul></div></li></template></div></div><div class="center"><div class="page-header"><div class="popover-hint"><nav class="breadcrumb-container" aria-label="breadcrumbs"><div class="breadcrumb-element"><a href="../">Home</a><p> ❯ </p></div><div class="breadcrumb-element"><a href="../pages/">pages</a><p> ❯ </p></div><div class="breadcrumb-element"><a href>AI Assisted Ontology Elicitation Method</a></div></nav><h1 class="article-title">AI-Assisted Ontology Elicitation Method</h1><p show-comma="true" class="content-meta"><time datetime="2026-11-29T08:31:28.480Z">29 Nov 2026</time><span>15 min read</span></p><div class="properties"><h3 class="properties-title">Properties</h3><table class="properties-table"><tbody><tr><th scope="row">Type</th><td><ul class="properties-values"><li><span>Class</span></li></ul></td></tr><tr><th scope="row">Resource</th><td><ul class="properties-values"><li><span>urn:ngm:class:ai-assisted-ontology-elicitation-method</span></li></ul></td></tr><tr><th scope="row">Domain</th><td><ul class="properties-values"><li><span>infrastructure</span></li></ul></td></tr><tr><th scope="row">Status</th><td><ul class="properties-values"><li><span>stable</span></li></ul></td></tr><tr><th scope="row">Maturity</th><td><ul class="properties-values"><li><span>emerging</span></li></ul></td></tr><tr><th scope="row">Quality</th><td><ul class="properties-values"><li><span>0.5</span></li></ul></td></tr><tr><th scope="row">Is a</th><td><ul class="properties-values"><li><a href="../pages/Software-Engineering" class="internal">Software Engineering</a></li></ul></td></tr><tr><th scope="row">Enables</th><td><ul class="properties-values"><li><a href="../pages/Metaverse-Ontology" class="internal">Metaverse Ontology</a></li><li><a href="../pages/Interoperability" class="internal">Interoperability</a></li></ul></td></tr><tr><th scope="row">Sources</th><td><ul class="properties-values"><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">id:</span> <span>1</span></span><span class="properties-entry"> · <span class="properties-entry-key">resource:</span> <span>https://livrepository.liverpool.ac.uk/3200249/1/WOP2026_paper_14.pdf</span></span></li><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">id:</span> <span>2</span></span><span class="properties-entry"> · <span class="properties-entry-key">resource:</span> <span>https://journals.sagepub.com/doi/10.1177/22104968261465514</span></span></li><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">id:</span> <span>3</span></span><span class="properties-entry"> · <span class="properties-entry-key">resource:</span> <span>https://arxiv.org/html/2505.24554</span></span></li><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">id:</span> <span>4</span></span><span class="properties-entry"> · <span class="properties-entry-key">resource:</span> <span>https://arxiv.org/html/2403.05921</span></span></li><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">id:</span> <span>5</span></span><span class="properties-entry"> · <span class="properties-entry-key">resource:</span> <span>https://doi.org/10.1007/978-3-031-78952-6_4</span></span></li><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">id:</span> <span>6</span></span><span class="properties-entry"> · <span class="properties-entry-key">resource:</span> <span>https://arxiv.org/html/2503.05388</span></span></li><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">id:</span> <span>7</span></span><span class="properties-entry"> · <span class="properties-entry-key">resource:</span> <span>https://link.springer.com/content/pdf/10.1007/978-3-031-94575-5_18</span></span></li><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">id:</span> <span>8</span></span><span class="properties-entry"> · <span class="properties-entry-key">resource:</span> <span>https://eprints.soton.ac.uk/id/eprint/511839/1/neon_gpt_2_final.pdf</span></span></li><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">id:</span> <span>10</span></span><span class="properties-entry"> · <span class="properties-entry-key">resource:</span> <span>https://publications.tno.nl/publication/34645247/yqdBKmKY/garcia-fernandez-2025-ontology.pdf</span></span></li><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">id:</span> <span>11</span></span><span class="properties-entry"> · <span class="properties-entry-key">resource:</span> <span>https://d-nb.info/1382528000/34</span></span></li><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">id:</span> <span>12</span></span><span class="properties-entry"> · <span class="properties-entry-key">resource:</span> <span>https://sites.google.com/view/llms4ol2025</span></span></li><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">id:</span> <span>13</span></span><span class="properties-entry"> · <span class="properties-entry-key">resource:</span> <span>https://www.tib-op.org/ojs/index.php/ocp/article/download/2909/2923/52938</span></span></li><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">id:</span> <span>14</span></span><span class="properties-entry"> · <span class="properties-entry-key">resource:</span> <span>https://www.w3.org/TR/owl2-overview/</span></span><span class="properties-entry"> · <span class="properties-entry-key">rel:</span> <span>standard</span></span></li><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">id:</span> <span>15</span></span><span class="properties-entry"> · <span class="properties-entry-key">resource:</span> <span>https://www.w3.org/TR/shacl/</span></span><span class="properties-entry"> · <span class="properties-entry-key">rel:</span> <span>standard</span></span></li><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">id:</span> <span>16</span></span><span class="properties-entry"> · <span class="properties-entry-key">resource:</span> <span>https://www.w3.org/TR/shacl12-core/</span></span><span class="properties-entry"> · <span class="properties-entry-key">rel:</span> <span>standard</span></span></li><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">id:</span> <span>17</span></span><span class="properties-entry"> · <span class="properties-entry-key">resource:</span> <span>https://www.w3.org/TR/json-ld11/</span></span><span class="properties-entry"> · <span class="properties-entry-key">rel:</span> <span>standard</span></span></li><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">id:</span> <span>18</span></span><span class="properties-entry"> · <span class="properties-entry-key">resource:</span> <span>https://www.w3.org/TR/did-core/</span></span><span class="properties-entry"> · <span class="properties-entry-key">rel:</span> <span>standard</span></span></li><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">id:</span> <span>19</span></span><span class="properties-entry"> · <span class="properties-entry-key">resource:</span> <span>https://www.w3.org/TR/vc-data-model-2.0/</span></span><span class="properties-entry"> · <span class="properties-entry-key">rel:</span> <span>standard</span></span></li></ul></td></tr><tr><th scope="row">Generated</th><td><ul class="properties-values"><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">by:</span> <span>did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a</span></span><span class="properties-entry"> · <span class="properties-entry-key">via:</span> <span>agent:fill-mesh/1.0</span></span><span class="properties-entry"> · <span class="properties-entry-key">at:</span> <span>2026-11-28T19:48:39Z</span></span></li></ul></td></tr><tr><th scope="row">Links</th><td><ul class="properties-values"><li><a href="../agentic-mycelia" class="internal">Agentic Mycelia</a></li></ul></td></tr><tr><th scope="row">Related to</th><td><ul class="properties-values"><li><a href="../pages/Multi-Layer-Agentic-Governance-Framework" class="internal">Multi-Layer Agentic Governance Framework</a></li></ul></td></tr><tr><th scope="row">Uses</th><td><ul class="properties-values"><li><a href="../pages/Knowledge-Graph" class="internal">Knowledge Graph</a></li><li><a href="../linked-data" class="internal">Linked Data</a></li><li><a href="../agentic-ai" class="internal">Agentic AI</a></li></ul></td></tr></tbody></table></div></div></div><article class="popover-hint"><p>AI-assisted ontology elicitation is a method of building formal domain models through structured, iterative dialogue between human experts and large language models. The models help draw out requirements, propose classes and relations, critique drafts and produce machine-readable artefacts such as OWL ontologies, SHACL shapes and JSON-LD graphs, while people keep responsibility for scope, validation and acceptance. It adapts established ontology engineering methodologies to conversational, LLM-supported workflows.</p>
+<h2 id="how-it-works">How it works<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#how-it-works" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>Ontology elicitation is the early part of <a href="../pages/Ontology-Engineering" class="internal alias" data-slug="pages/Ontology-Engineering">Ontology Engineering</a>: finding out what a model must represent, for whom, and what questions it has to answer. Traditional methodologies such as METHONTOLOGY, NeOn and eXtreme Design organise this as a cycle of requirements specification, conceptualisation, formalisation, implementation and evaluation.<sup><a href="#user-content-fn-1" id="user-content-fnref-1" data-footnote-ref aria-describedby="footnote-label" class="internal alias">1</a></sup> The AI-assisted variant keeps that cycle but lets a <a href="../pages/Large-Language-Model" class="internal alias" data-slug="pages/Large-Language-Model">Large Language Model</a> take part in the conversation. The model plays the roles that would otherwise need extra people: interviewer, drafter, critic and tester.</p>
+<p>A systematic review of 49 task-level studies found that language models were being used in three functional roles: as ontology engineer, as domain expert and as human evaluator.<sup><a href="#user-content-fn-2" id="user-content-fnref-2" data-footnote-ref aria-describedby="footnote-label" class="internal alias">2</a></sup> The same review reports that most approaches rely on zero-shot and few-shot prompting over heterogeneous inputs, including OWL files, free text and competency questions, and produce outputs such as axioms, mappings and documentation.<sup><a href="#user-content-fn-2" id="user-content-fnref-2-2" data-footnote-ref aria-describedby="footnote-label" class="internal alias">2</a></sup> <a href="../pages/Few-Shot-Learning" class="internal alias" data-slug="pages/Few-Shot-Learning">Few-Shot Learning</a> and careful <a href="../pages/Prompt-Engineering" class="internal alias" data-slug="pages/Prompt-Engineering">Prompt Engineering</a> are therefore the working tools of the method, with <a href="../pages/Fine-Tuning" class="internal" data-slug="pages/Fine-Tuning">Fine-Tuning</a> and <a href="../pages/Retrieval-Augmented-Generation" class="internal alias" data-slug="pages/Retrieval-Augmented-Generation">Retrieval-Augmented Generation</a> added when a domain is specialised.</p>
+<p>A typical session has five steps.</p>
+<ol>
+<li>The participants state the purpose and scope of the ontology, usually as user stories or domain descriptions.</li>
+<li>The model derives competency questions, the natural-language questions that an ontology must be able to answer and which serve as its functional requirements.<sup><a href="#user-content-fn-3" id="user-content-fnref-3" data-footnote-ref aria-describedby="footnote-label" class="internal alias">3</a></sup></li>
+<li>The model proposes candidate classes, properties and relations for each question, and the human participants accept, reject or reshape them.</li>
+<li>The accepted structure is serialised into a formal language, normally <a href="../pages/OWL" class="internal" data-slug="pages/OWL">OWL</a> in <a href="../pages/Turtle" class="internal" data-slug="pages/Turtle">Turtle</a> syntax, and checked with a reasoner and with <a href="../pages/SPARQL" class="internal" data-slug="pages/SPARQL">SPARQL</a> queries that restate the competency questions.</li>
+<li>The results of that testing feed back into the next round of conversation.</li>
+</ol>
+<p>The pipeline is deliberately iterative. Each round leaves a record of requirements, decisions and revisions that can be kept beside the ontology as documentation of why it looks the way it does.</p>
+<h2 id="history">History<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#history" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>The method grew out of two earlier lines of work. The first was the requirements-driven ontology engineering tradition, in which competency questions have been used for decades to define scope and to test an ontology after construction. The second was ontology learning, the automatic extraction of terms, types and relations from text, which became a natural application for <a href="../pages/Natural-Language-Processing" class="internal alias" data-slug="pages/Natural-Language-Processing">Natural Language Processing</a> and, later, for large language models.</p>
+<p>The conversational form appeared as general-purpose chat models became widely available in 2023 and 2024. Three European Semantic Web Conference papers in 2024 mark the start of systematic work. OntoChat presented a conversational framework for requirements elicitation, analysis and testing.<sup><a href="#user-content-fn-4" id="user-content-fnref-4" data-footnote-ref aria-describedby="footnote-label" class="internal alias">4</a></sup> NeOn-GPT embedded the NeOn methodology in a sequence of prompts that turn a domain description into an OWL ontology.<sup><a href="#user-content-fn-5" id="user-content-fnref-5" data-footnote-ref aria-describedby="footnote-label" class="internal alias">5</a></sup> Ontogenia introduced metacognitive prompting grounded in the eXtreme Design methodology.<sup><a href="#user-content-fn-6" id="user-content-fnref-6" data-footnote-ref aria-describedby="footnote-label" class="internal alias">6</a></sup><sup><a href="#user-content-fn-7" id="user-content-fnref-7" data-footnote-ref aria-describedby="footnote-label" class="internal alias">7</a></sup> Since then the field has moved from demonstrations to benchmarks and shared tasks, and a systematic review published in 2026 now surveys the literature.<sup><a href="#user-content-fn-2" id="user-content-fnref-2-3" data-footnote-ref aria-describedby="footnote-label" class="internal alias">2</a></sup></p>
+<h2 id="representative-systems-and-methods">Representative systems and methods<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#representative-systems-and-methods" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>OntoChat supports three kinds of work. The first is elicitation: users steer the creation of user stories and the extraction of competency questions by refining the model’s suggestions. The second is analysis: redundant questions are reduced and the remainder clustered. The third is testing: early versions of an ontology are verbalised and checked through unit prompts.<sup><a href="#user-content-fn-4" id="user-content-fnref-4-2" data-footnote-ref aria-describedby="footnote-label" class="internal alias">4</a></sup> The published version used OpenAI’s API and was evaluated on models of the GPT-3.5 family, with code released openly.<sup><a href="#user-content-fn-4" id="user-content-fnref-4-3" data-footnote-ref aria-describedby="footnote-label" class="internal alias">4</a></sup> The systematic review reports 87.5% positive expert ratings for the competency questions it produced.<sup><a href="#user-content-fn-2" id="user-content-fnref-2-4" data-footnote-ref aria-describedby="footnote-label" class="internal alias">2</a></sup></p>
+<p>NeOn-GPT is a pipeline that follows the NeOn methodology from requirements specification through competency question generation, entity and relation extraction, and axiom enrichment. An extended version adds ontology population and links the generated artefacts to external OWL reasoners and modelling-pitfall detectors so that errors can be found and repaired iteratively.<sup><a href="#user-content-fn-8" id="user-content-fnref-8" data-footnote-ref aria-describedby="footnote-label" class="internal alias">8</a></sup> Its competency-question step uses few-shot prompting, showing the model six example questions before asking for new ones.<sup><a href="#user-content-fn-8" id="user-content-fnref-8-2" data-footnote-ref aria-describedby="footnote-label" class="internal alias">8</a></sup></p>
+<p>Ontogenia and the related Memoryless CQbyCQ technique generate OWL drafts from user stories and competency questions. In a benchmark of ten ontologies, 100 competency questions and 29 user stories, the OpenAI o1-preview model combined with Ontogenia produced ontologies that met the requirements of ontology engineers and outperformed novice engineers in modelling ability.<sup><a href="#user-content-fn-6" id="user-content-fnref-6-2" data-footnote-ref aria-describedby="footnote-label" class="internal alias">6</a></sup> Later work gives the model a library of content ontology design patterns and asks it to select the patterns that fit a set of competency questions, which constrains the output toward established modelling practice.<sup><a href="#user-content-fn-9" id="user-content-fnref-9" data-footnote-ref aria-describedby="footnote-label" class="internal alias">9</a></sup></p>
+<p>A human-LLM collaboration framework for extending an existing ontology, evaluated in a robotics case study, reached three conclusions. Models are useful for suggesting where and how to add concepts and properties. They cope well with complex syntax and repetitive tasks. They can also help check whether the extended ontology still satisfies the original requirements and competency questions.<sup><a href="#user-content-fn-10" id="user-content-fnref-10" data-footnote-ref aria-describedby="footnote-label" class="internal alias">10</a></sup></p>
+<h2 id="ontology-learning">Ontology learning<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#ontology-learning" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>A related but distinct strand treats the model as an extractor rather than a conversational partner. The LLMs4OL challenge series evaluates language models on ontology learning. Its 2025 round, held at the International Semantic Web Conference in Nara, had four tasks: Text2Onto (extracting terms and their types from raw text), term typing, <a href="../pages/Taxonomy" class="internal" data-slug="pages/Taxonomy">Taxonomy</a> discovery and non-taxonomic relation extraction.<sup><a href="#user-content-fn-11" id="user-content-fnref-11" data-footnote-ref aria-describedby="footnote-label" class="internal alias">11</a></sup><sup><a href="#user-content-fn-12" id="user-content-fnref-12" data-footnote-ref aria-describedby="footnote-label" class="internal alias">12</a></sup> Eleven teams took part.<sup><a href="#user-content-fn-13" id="user-content-fnref-13" data-footnote-ref aria-describedby="footnote-label" class="internal alias">13</a></sup> The organisers concluded that models already contribute meaningfully but that no single approach suffices across tasks. The strongest systems were hybrids that combined commercial models with domain-tuned embeddings, retrieval, ensembles and fine-tuning, and specialised domain models helped most on biomedical and technical datasets.<sup><a href="#user-content-fn-11" id="user-content-fnref-11-2" data-footnote-ref aria-describedby="footnote-label" class="internal alias">11</a></sup> Ontology learning supplies candidate terms and hierarchies that an elicitation dialogue can then test with domain experts, and it overlaps with <a href="../pages/Knowledge-Graph-Construction" class="internal alias" data-slug="pages/Knowledge-Graph-Construction">Knowledge Graph Construction</a> and <a href="../pages/Named-Entity-Recognition" class="internal alias" data-slug="pages/Named-Entity-Recognition">Named Entity Recognition</a>.</p>
+<h2 id="evaluating-competency-question-generation">Evaluating competency question generation<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#evaluating-competency-question-generation" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>Generating competency questions is the most mature application, and it has its own benchmark. Bench4KE compares systems such as OntoChat, NeOn-GPT and retrieval-based approaches on similarity to reference questions and on model-judged relevance, clarity and depth.<sup><a href="#user-content-fn-3" id="user-content-fnref-3-2" data-footnote-ref aria-describedby="footnote-label" class="internal alias">3</a></sup> Its authors observe that the area still lacks a common way of evaluating generated questions, which is why automatic similarity scores and LLM-as-a-judge ratings are reported side by side rather than as a single figure.<sup><a href="#user-content-fn-3" id="user-content-fnref-3-3" data-footnote-ref aria-describedby="footnote-label" class="internal alias">3</a></sup></p>
+<h2 id="worked-example-a-metaverse-ontology">Worked example: a metaverse ontology<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#worked-example-a-metaverse-ontology" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>The method has been applied in this vault to the design of a <a href="../pages/Metaverse-Ontology" class="internal alias" data-slug="pages/Metaverse-Ontology">Metaverse Ontology</a>. The work began with a human author describing a wider context in prose: a connected digital society made up of separate virtual spaces, each with its own social conventions, preferences, compliance rules, audiences and jurisdictions. The author asked several assistants to restate that vision, to identify shortfalls and extensions, and to draw it as a diagram written as code.</p>
+<p>Four kinds of agent emerged from the dialogue as the roles of the architecture.</p>
 <ul>
-<li>ok this is where we got to. I would like to set this discussion diagrammatically in a wider context and scope. Let’s decide that this ontology that we’ve been working on represents one notional domain of a wider connected digital society, with it’s emergent human/AI social constructs, preferences, compliances, audiences, jurisdictions, opt in rule sets etc. Here’s a way to start that conversation with you.</li>
-<li>Make a diagram for the metaverse mycelium</li>
-<li>onboarding agents at the interactive edge assist human actors in setting up their preferences, tolerances, limit choices (for instance but not limited to enforcing proximity of their avatar to others as a safeguarding feature). These interactions would be cryptographically verified between human and AI actors, with a single use seal based global commitment capability. The decisions at this onboarding stage would start to inform a living contract of sorts, which might (but would likely not) have consequence in law. This should be part of the T&amp;C of the system.</li>
-<li>Scene agents with a global view of a metaverse / space instance. These would handle access, governance, in group cryptography, warnings, reputation management, real time language translation, enforcement and recording and later auditable destruction of any and all interactions within it’s scope.
+<li>Onboarding agents at the interactive edge help people set preferences, tolerances and limits, for example the minimum distance other avatars may approach, and record these as a living contract.</li>
+<li>Scene agents hold a global view of one space and handle access, governance, reputation, translation and audit, publishing an up-to-date scene ontology in machine-readable linked data.</li>
+<li>Transfer agents sit between spaces and translate protocols, values, digital objects and reputation.</li>
+<li>Jurisdictional and legal agents at the edge read the public, non-private linked data that the transfer agents expose.</li>
+</ul>
+<p>This arrangement is the basis of the <a href="../pages/Agentic-Mycelia" class="internal alias" data-slug="pages/Agentic-Mycelia">Agentic Mycelia</a> concept and feeds the <a href="../pages/Multi-Layer-Agentic-Governance-Framework" class="internal alias" data-slug="pages/Multi-Layer-Agentic-Governance-Framework">Multi-Layer Agentic Governance Framework</a>. The exemplar spaces were refined over several turns: a digital twin built on <a href="../pages/Omniverse" class="internal" data-slug="pages/Omniverse">Omniverse</a>, an event on <a href="../pages/Roblox" class="internal" data-slug="pages/Roblox">Roblox</a>, a massively multiplayer game on <a href="../pages/Unreal-Engine" class="internal alias" data-slug="pages/Unreal-Engine">Unreal Engine</a>, a global business conference, and a support and advocacy community. The class model for the digital-twin instance was then expressed as linked data in <a href="../pages/JSON-LD" class="internal" data-slug="pages/JSON-LD">JSON-LD</a>, with agents, scenes, scene objects, digital assets and a virtual economy as its main classes.</p>
+<p>Several features of the dialogue illustrate the method more generally. The human steered each turn by correcting scope (“all instances must operate AI-scaffolded governance”) rather than by editing the diagram directly. Different models were played against one another, so that one assistant’s diagram was criticised by another. The human asked for a more readable form when the first diagram, a class diagram, proved too dense, and the assistants switched to a flowchart. Each output was also a testable artefact: the linked-data ontology could be validated and the diagrams checked against it. The suggestions that the assistants added unprompted, such as reputation portability through <a href="../pages/Zero-Knowledge-Proof" class="internal alias" data-slug="pages/Zero-Knowledge-Proof">Zero-Knowledge Proof</a>s, interoperable identity through <a href="../pages/Decentralised-Identifier" class="internal alias" data-slug="pages/Decentralised-Identifier">Decentralised Identifier</a>s, decentralised dispute resolution and incentive mechanisms, were treated as hypotheses for the human to accept or reject, not as findings.</p>
+<h2 id="standards-used-in-the-outputs">Standards used in the outputs<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#standards-used-in-the-outputs" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>The artefacts of an elicitation session are expressed in W3C standards. OWL 2 is the Recommendation for describing classes, properties and constraints; its Second Edition set was published on 11 December 2012.<sup><a href="#user-content-fn-14" id="user-content-fnref-14" data-footnote-ref aria-describedby="footnote-label" class="internal alias">14</a></sup> SHACL, a Recommendation of 20 July 2017, validates RDF graphs against shapes.<sup><a href="#user-content-fn-15" id="user-content-fnref-15" data-footnote-ref aria-describedby="footnote-label" class="internal alias">15</a></sup> Work on SHACL 1.2 is in draft on the Recommendation track.<sup><a href="#user-content-fn-16" id="user-content-fnref-16" data-footnote-ref aria-describedby="footnote-label" class="internal alias">16</a></sup> JSON-LD 1.1 became a Recommendation on 16 July 2020 and supplies the linked-data serialisation used for exchange between systems.<sup><a href="#user-content-fn-17" id="user-content-fnref-17" data-footnote-ref aria-describedby="footnote-label" class="internal alias">17</a></sup> Where an ontology describes identities and credentials, as the metaverse example does, the relevant specifications are Decentralized Identifiers v1.0 (19 July 2022)<sup><a href="#user-content-fn-18" id="user-content-fnref-18" data-footnote-ref aria-describedby="footnote-label" class="internal alias">18</a></sup> and the Verifiable Credentials Data Model v2.0 (15 May 2025).<sup><a href="#user-content-fn-19" id="user-content-fnref-19" data-footnote-ref aria-describedby="footnote-label" class="internal alias">19</a></sup> Together these let an elicited model be validated by machine (<a href="../pages/SHACL" class="internal" data-slug="pages/SHACL">SHACL</a>), reasoned over (<a href="../pages/OWL" class="internal" data-slug="pages/OWL">OWL</a>) and queried (<a href="../pages/SPARQL" class="internal" data-slug="pages/SPARQL">SPARQL</a>) in a <a href="../pages/Knowledge-Graph" class="internal alias" data-slug="pages/Knowledge-Graph">Knowledge Graph</a>, which supports <a href="../pages/Linked-Data" class="internal alias" data-slug="pages/Linked-Data">Linked Data</a> publication and <a href="../pages/Interoperability" class="internal" data-slug="pages/Interoperability">Interoperability</a> between systems.</p>
+<h2 id="applications">Applications<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#applications" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>The method suits situations in which a domain is poorly documented, the stakeholders have different vocabularies and the modelling effort is limited. Common uses include drafting an ontology from user stories, extending an existing ontology with new modules, generating and clustering competency questions, writing documentation and labels, translating between formal syntaxes, and checking an ontology against its requirements.<sup><a href="#user-content-fn-2" id="user-content-fnref-2-5" data-footnote-ref aria-describedby="footnote-label" class="internal alias">2</a></sup><sup><a href="#user-content-fn-10" id="user-content-fnref-10-2" data-footnote-ref aria-describedby="footnote-label" class="internal alias">10</a></sup> In agent-based systems it also gives each agent a shared, inspectable vocabulary, which matters for <a href="../pages/Multi-Agent-System" class="internal alias" data-slug="pages/Multi-Agent-System">Multi-Agent System</a> design and for <a href="../pages/Agentic-AI" class="internal alias" data-slug="pages/Agentic-AI">Agentic AI</a> that must negotiate meaning with other agents. Tool access protocols such as the <a href="../pages/Model-Context-Protocol" class="internal alias" data-slug="pages/Model-Context-Protocol">Model Context Protocol</a> allow the elicitation assistant to read and write ontology files directly. In a <a href="../pages/Digital-Twin" class="internal alias" data-slug="pages/Digital-Twin">Digital Twin</a> programme the same dialogue can align a site’s operational vocabulary with a formal model, a task related to <a href="../pages/Ontology-Alignment" class="internal alias" data-slug="pages/Ontology-Alignment">Ontology Alignment</a>.</p>
+<h2 id="limitations">Limitations<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#limitations" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>The reviewed literature is consistent about the need for human control. In the systematic review, model output is treated as a draft for expert evaluation, and the roles the models assume are assistive.<sup><a href="#user-content-fn-2" id="user-content-fnref-2-6" data-footnote-ref aria-describedby="footnote-label" class="internal alias">2</a></sup> Several weaknesses follow from the nature of the models.</p>
+<ul>
+<li>Models can produce plausible but wrong classes, relations or axioms, a form of <a href="../pages/Hallucination" class="internal" data-slug="pages/Hallucination">Hallucination</a>, so every output needs a reasoner check and expert review.</li>
+<li>Results depend on the model version and the prompt wording, so a session is not exactly reproducible unless the prompts, model identifiers and outputs are kept.</li>
+<li>Evaluation is unsettled. Benchmarks for competency questions combine similarity measures with model-based judgement, which is itself imperfect.<sup><a href="#user-content-fn-3" id="user-content-fnref-3-4" data-footnote-ref aria-describedby="footnote-label" class="internal alias">3</a></sup></li>
+<li>Evidence of effort saved is thin. The extended NeOn-GPT study, for instance, does not measure time or effort reductions.<sup><a href="#user-content-fn-8" id="user-content-fnref-8-3" data-footnote-ref aria-describedby="footnote-label" class="internal alias">8</a></sup></li>
+<li>Models tend to propose the commonest modelling choice, which may not suit a specialised or sensitive domain, and they add unrequested features that enlarge scope unless the human resists.</li>
+</ul>
+<p>Operational care is needed with private material. Elicitation transcripts can contain confidential requirements, so the choice between hosted and locally run models is a governance decision. Modelling choices also carry security consequences: an ontology should describe the existence of a key or wallet, not hold secret key material as a property.</p>
+<h2 id="outlook">Outlook<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#outlook" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>Three directions stand out. First, ontology learning and conversational elicitation are converging: extraction pipelines propose terms and hierarchies at scale, and dialogue tools let experts review them.<sup><a href="#user-content-fn-11" id="user-content-fnref-11-3" data-footnote-ref aria-describedby="footnote-label" class="internal alias">11</a></sup> Second, pattern- and methodology-guided generation is replacing free-form prompting, because grounding a model in design patterns and a named methodology improves the consistency of its output.<sup><a href="#user-content-fn-9" id="user-content-fnref-9-2" data-footnote-ref aria-describedby="footnote-label" class="internal alias">9</a></sup> Third, evaluation is becoming more systematic through shared tasks and benchmarks.<sup><a href="#user-content-fn-3" id="user-content-fnref-3-5" data-footnote-ref aria-describedby="footnote-label" class="internal alias">3</a></sup><sup><a href="#user-content-fn-11" id="user-content-fnref-11-4" data-footnote-ref aria-describedby="footnote-label" class="internal alias">11</a></sup> For the vault itself, the practical consequence is that elicitation sessions should end in governed, validated pages with recorded provenance, tying the method to <a href="../pages/Human-in-the-Loop-Learning" class="internal alias" data-slug="pages/Human-in-the-Loop-Learning">Human-in-the-Loop Learning</a>, <a href="../pages/Requirements-Engineering" class="internal alias" data-slug="pages/Requirements-Engineering">Requirements Engineering</a>, <a href="../pages/Stakeholder-Engagement" class="internal alias" data-slug="pages/Stakeholder-Engagement">Stakeholder Engagement</a> and wider <a href="../pages/Knowledge-Representation" class="internal alias" data-slug="pages/Knowledge-Representation">Knowledge Representation</a> practice within <a href="../pages/Software-Engineering" class="internal alias" data-slug="pages/Software-Engineering">Software Engineering</a>.</p>
+<h2 id="owners-notes">Owner’s notes<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#owners-notes" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ul>
+<li>
+<p>ok this is where we got to. I would like to set this discussion diagrammatically in a wider context and scope. Let’s decide that this ontology that we’ve been working on represents one notional domain of a wider connected digital society, with it’s emergent human/AI social constructs, preferences, compliances, audiences, jurisdictions, opt in rule sets etc. Here’s a way to start that conversation with you.</p>
+</li>
+<li>
+<p>Make a diagram for the metaverse mycelium</p>
+</li>
+<li>
+<p>onboarding agents at the interactive edge assist human actors in setting up their preferences, tolerances, limit choices (for instance but not limited to enforcing proximity of their avatar to others as a safeguarding feature). These interactions would be cryptographically verified between human and AI actors, with a single use seal based global commitment capability. The decisions at this onboarding stage would start to inform a living contract of sorts, which might (but would likely not) have consequence in law. This should be part of the T&amp;C of the system.</p>
+</li>
+<li>
+<p>Scene agents with a global view of a metaverse / space instance. These would handle access, governance, in group cryptography, warnings, reputation management, real time language translation, enforcement and recording and later auditable destruction of any and all interactions within it’s scope.</p>
 <ul>
 <li>Such scene AI agents should constantly make available an up-to-date scene ontology (like the one we have been working on) in machine and human readable Linked-JSON, reflecting the settings negotiated with the user base of the space. This knowledge graph and ontology feeds out to transfer agents</li>
 </ul>
 </li>
-<li>Transfer agents occupy the interstices between worlds and handle machine-machine translation, protocol translation, ingress, routing, egress, web2 and messenger interfaces, agentic routing (user agents can be given access to shopping web etc), reputation transfer and adaptation, token, digital object transfer and variations, and money swaps. These mycelial connective agents also communicate through pass through and translation with jurisdictional legal and enforcement agents and human on the edge, passing public linked-json schema and appropriate minimal metadata.
+<li>
+<p>Transfer agents occupy the interstices between worlds and handle machine-machine translation, protocol translation, ingress, routing, egress, web2 and messenger interfaces, agentic routing (user agents can be given access to shopping web etc), reputation transfer and adaptation, token, digital object transfer and variations, and money swaps. These mycelial connective agents also communicate through pass through and translation with jurisdictional legal and enforcement agents and human on the edge, passing public linked-json schema and appropriate minimal metadata.</p>
 <ul>
 <li>This Human and machine readable Linked-JSON automatic arbitration between end points, automatically translates at best effort between adjacent metaverse / space instances, each of which is providing a clear and automated obtological window into it’s own world, choices, and user styles.</li>
 </ul>
 </li>
-<li>Jurisdictional / Legal agents on the edge (provide continuous access to non private human readable transfer agent Linked-JSON)
-This is an example of my thinking, can you see what I am trying to do here? Give me a detailed diagram as code mermaid which shows a representation of the ontology we have been working on, interfacing with the mycelial network of agents, value, other automated ontological representations of spaces (use an industrial co-working space, a feminist support group metaverse, fortnite, and roblox as examples). Add in the edge interfaces as we have discussed. I don’t mind a large and detailed diagram but it should not be too crowded so choose an appropriate rendering platform and style and iterate until you are happy with the result we have engineered.</li>
-<li>first summarise back and explain your thinking. Try to identify shortfalls, extensions, expansions, important additional features, and justifications. Work methodically and step by step explaining the rationale, then make the diagram code.</li>
-<li>Thank you for the detailed description of your vision for the wider context and scope of the metaverse ontology. Your approach to creating a mycelial network of agents, value, and automated ontological representations of spaces is fascinating and has the potential to enable a more interconnected, interoperable, and governed digital society. Let me summarize my understanding of your proposal and offer some thoughts on its implications, potential extensions, and justifications.</li>
-<li>Summary:
-Your proposed diagram aims to situate the metaverse ontology we have been working on within a broader ecosystem of connected digital spaces, each with its own emergent social constructs, preferences, compliances, audiences, and rule sets. The key components of this ecosystem include:</li>
 <li>
-<ol>
-<li>Onboarding agents at the interactive edge, assisting users in setting up their preferences and enforcing safeguarding features.</li>
-<li>Scene agents with a global view of each metaverse instance, handling access, governance, cryptography, reputation management, language translation, and auditable record-keeping.</li>
-<li>Transfer agents occupying the interstices between worlds, facilitating machine-machine translation, protocol translation, ingress/egress, web2 and messenger interfaces, agentic routing, reputation transfer, token and digital object transfer, and money swaps.</li>
-<li>Jurisdictional/legal agents on the edge, providing continuous access to non-private, human-readable transfer agent Linked-JSON data.</li>
-</ol>
-</li>
-<li>The goal is to create a mycelial network where each metaverse instance provides a clear and automated ontological window into its world, choices, and user styles, with transfer agents automatically translating and mediating between adjacent spaces.</li>
-<li>Extensions and Expansions:
-<ol>
-<li>Reputation Portability: In addition to reputation transfer and adaptation between metaverse instances, consider implementing a decentralized reputation system that allows users to port their reputation across different spaces while maintaining privacy and security. This could be achieved through techniques like zero-knowledge proofs or homomorphic encryption.</li>
-</ol>
+<p>Jurisdictional / Legal agents on the edge (provide continuous access to non private human readable transfer agent Linked-JSON)
+This is an example of my thinking, can you see what I am trying to do here? Give me a detailed diagram as code mermaid which shows a representation of the ontology we have been working on, interfacing with the mycelial network of agents, value, other automated ontological representations of spaces (use an industrial co-working space, a feminist support group metaverse, fortnite, and roblox as examples). Add in the edge interfaces as we have discussed. I don’t mind a large and detailed diagram but it should not be too crowded so choose an appropriate rendering platform and style and iterate until you are happy with the result we have engineered.</p>
 </li>
 <li>
-<ol start="2">
-<li>Interoperable Identity: Develop a standard for interoperable digital identity that can be used across metaverse instances, enabling users to maintain a consistent identity while preserving their privacy and control over personal data. This could involve leveraging decentralized identity solutions like DID (Decentralized Identifiers) or SSI (Self-Sovereign Identity).</li>
-</ol>
+<p>first summarise back and explain your thinking. Try to identify shortfalls, extensions, expansions, important additional features, and justifications. Work methodically and step by step explaining the rationale, then make the diagram code.</p>
 </li>
 <li>
-<ol start="3">
-<li>Dispute Resolution: Incorporate a decentralized dispute resolution mechanism to handle conflicts that may arise between users, spaces, or agents. This could involve smart contracts, multi-signature escrow, or community-driven arbitration processes.</li>
-</ol>
+<p>Here I have a diagram as code which represents a formal Linked-JSON based ontology for a metaverse instance, with a defined but unknown purpose and usergroup.</p>
 </li>
 <li>
-<ol start="4">
-<li>Scalability and Performance: Address the scalability and performance challenges associated with a large-scale mycelial network by exploring techniques like sharding, layer 2 solutions, or federation. This will ensure that the ecosystem can handle increasing numbers of users, spaces, and interactions without compromising user experience or security.</li>
-</ol>
+<p>and this is my attempt to set this isolated metaverse instance within a side multi jurisdictional scope, extending the use of agents and decentralised technologies.</p>
 </li>
 <li>
-<ol start="5">
-<li>Incentive Mechanisms: Design incentive mechanisms to encourage positive behavior, content creation, and participation in the ecosystem. This could include token-based rewards, reputation-based privileges, or gamification elements that align with the values and goals of each metaverse instance.</li>
-</ol>
-</li>
-<li>Justifications:
-<ol>
-<li>Interoperability: The proposed mycelial network architecture promotes interoperability between disparate metaverse instances, enabling users to seamlessly navigate and interact across different spaces while maintaining their preferences and identity. This aligns with the vision of an open, interconnected metaverse that fosters collaboration and innovation.</li>
-</ol>
+<p>please attempt to unify these diagrams, treating the less detailed mycelial global mesh of agents and actors as the core, and the bitcoin base omniverse system as an important exemplar leaf with it’s own leaves. Extend out other exemplars similarly as appropriate. Use an appropriate diagram as code format of your choice.</p>
 </li>
 <li>
-<ol start="2">
-<li>Governance and Compliance: The inclusion of scene agents and jurisdictional/legal agents ensures that each metaverse instance can enforce its own governance models, rule sets, and compliance requirements, while still allowing for cross-instance interactions and value exchange. This respects the autonomy and diversity of different communities while providing a framework for cooperation and mutual benefit.</li>
-</ol>
+<p>i’d like something more visually human readable, try a different approach please</p>
 </li>
 <li>
-<ol start="3">
-<li>Scalability and Adaptability: The modular, agent-based architecture allows for scalability and adaptability as the ecosystem grows and evolves. New metaverse instances, features, and integrations can be added without disrupting the existing network, enabling a more resilient and future-proof ecosystem.</li>
-</ol>
+<p>s the integrated diagram attempt compatible and appropriate with the design we have been working on together? What would you change and/or improve?</p>
+<p>this is the Linked-JSON ontology we made for the instance that is now called Omniverse digital twin. Use the detail therein to expand the leaf with this example, but in our new diagrammatic notation. You can also do this job using a totally new and more appropriate approach if that is advantageous</p>
 </li>
-<li>
-<ol start="4">
-<li>User Empowerment and Privacy: The emphasis on user preferences, safeguarding features, and privacy-preserving techniques like zero-knowledge proofs and decentralized identity puts users in control of their digital lives and interactions. This aligns with the principles of user empowerment, self-sovereignty, and data privacy that are crucial for building trust and adoption in the metaverse.</li>
-</ol>
-</li>
-<li>Diagram Code (Mermaid):</li>
-<li>This diagram provides a high-level overview of the proposed mycelial network, highlighting the key components and their interactions. The onboarding agents connect users to the various metaverse instances, each with its own scene agent responsible for governance, reputation management, language translation, auditable record-keeping, and ontology representation. The transfer agents facilitate communication and value exchange between instances, while the jurisdictional/legal agents provide external oversight and access to non-private data.</li>
-<li>Of course, this is just a starting point, and the actual implementation would require further refinement, technical details, and community input. However, I believe this diagram captures the essential elements of your vision and provides a foundation for further discussion and development.</li>
-<li>ChatGPT</li>
-<li>Here I have a diagram as code which represents a formal Linked-JSON based ontology for a metaverse instance, with a defined but unknown purpose and usergroup.
-“mermaid
-classDiagram
-MetaverseEntity &lt;|— MetaverseAgent
-MetaverseEntity &lt;|— MetaverseScene
-MetaverseEntity &lt;|— SceneObject
-MetaverseEntity &lt;|— DigitalAsset
-MetaverseEntity &lt;|— VirtualEconomy
-MetaverseEntity &lt;|— OwnershipTransfer
-MetaverseEntity &lt;|— NostrEvent
-MetaverseEntity &lt;|— NostrTag
-MetaverseAgent &lt;|— HumanAgent
-MetaverseAgent &lt;|— AIAgent
-AIAgent *— AgentArchetype
-AIAgent *— LearningModel
-AIAgent *— EmotionalState
-MetaverseScene *— SceneObject
-MetaverseScene *— EnvironmentalConditions
-MetaverseScene *— Varset
-SceneObject *— PhysicalProperties
-SceneObject *— InteractionEvent
-DigitalAsset *— RGBschema
-DigitalAsset *— OwnershipTransfer
-OwnershipTransfer *— MetaverseAgent : from
-OwnershipTransfer *— MetaverseAgent : to
-NostrEvent *— NostrTag
-MetaverseAgent *— DigitalWallet : wallet
-MetaverseEntity *— string : publicKey
-MetaverseEntity *— string : privateKey
-MetaverseAgent *— string : bitcoinWallet
-MetaverseAgent *— string : lightningNode
-VirtualEconomy *— ComputerNetwork : bitcoinNetwork
-VirtualEconomy *— ComputerNetwork : lightningNetwork
-MetaverseScene *— anyURI : omniverseNucleusUrl
-MetaverseScene *— anyURI : usdFile</li>
-<li>and this is my attempt to set this isolated metaverse instance within a side multi jurisdictional scope, extending the use of agents and decentralised technologies.</li>
-<li>Diagram Code (Mermaid):</li>
-<li>please attempt to unify these diagrams, treating the less detailed mycelial global mesh of agents and actors as the core, and the bitcoin base omniverse system as an important exemplar leaf with it’s own leaves. Extend out other exemplars similarly as appropriate. Use an appropriate diagram as code format of your choice.</li>
-<li>The integration and unification of the diagrams provided involve the creation of a comprehensive class or entity-relationship diagram that captures the complex relationships and hierarchies across the metaverse instances, agents, and decentralized technologies, as illustrated in your varied metaverse configurations. We can use the Mermaid class diagram syntax to express this, as it allows for the representation of class hierarchies and relationships clearly.
-The unified diagram will:</li>
-<li>Integrate the core concepts of Metaverse entities and agents as specified in the initial diagrams.</li>
-<li>Incorporate the multi-instance metaverse configuration with the “Mycelial Network” as a top-level concept that connects various instances and their agents.</li>
-<li>Highlight the roles of transfer agents and jurisdictional/legal agents as cross-instance facilitators.</li>
-<li>Include the special role of the Bitcoin-based system as a specific instance, showing its unique features like Bitcoin and lightning network connections.
-Here’s the proposed unified diagram:
-This diagram encapsulates the overall structure you are aiming for, with a “Mycelial Network” acting as the core structure that ties multiple instances together, each having its agents and specialized roles, including a detailed representation of a Bitcoin-based system as a notable instance. This setup facilitates cross-instance functionalities and ensures compliance with jurisdictional and legal frameworks.</li>
-<li>i’d like something more visually human readable, try a different approach please
-<a href="https://chat.openai.com/c/53f748e3-bf62-43da-b50c-22af44347893" class="external">ChatGPT<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></li>
-<li>For a more visually human-readable and intuitive representation, we can utilize a flowchart diagram that focuses on the interaction between different metaverse instances and their functionalities within the mycelial network. This approach will make it easier to understand how various components interact across instances, and how transfer and legal agents facilitate operations. We will structure it to clearly delineate relationships and hierarchies while highlighting the special role of a Bitcoin-based system as a part of the network.
-Here’s a simplified and intuitive flowchart diagram using Mermaid’s graph syntax, which captures the essence of the Mycelial Network and its interconnections:</li>
-<li><strong>Mycelial Network (MN):</strong> This serves as the core node linking all instances. It reflects the overarching network structure and includes connections to all specific metaverse instances.</li>
-<li><strong>Instances (I1, I2, I3, I4):</strong>
-<ul>
-<li><strong>I1:</strong> A general metaverse instance with typical scene agents.</li>
-<li><strong>I2:</strong> A Bitcoin-based system featuring cryptocurrency-specific functionalities.</li>
-<li><strong>I3:</strong> An AI-driven governance system with AI ethics and policy management.</li>
-<li><strong>I4:</strong> A virtual reality commerce hub focusing on marketplace operations and commercial laws.</li>
 </ul>
+<section data-footnotes class="footnotes"><h2 class="sr-only" id="footnote-label">Footnotes<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#footnote-label" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ol>
+<li id="user-content-fn-1">
+<p>Pattern-Guided Ontology Generation with Large Language Models (University of Liverpool repository), WOP 2026 paper. <a href="https://livrepository.liverpool.ac.uk/3200249/1/WOP2026_paper_14.pdf" class="external">https://livrepository.liverpool.ac.uk/3200249/1/WOP2026_paper_14.pdf<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-1" data-footnote-backref aria-label="Back to reference 1" class="data-footnote-backref internal alias">↩</a></p>
 </li>
-<li><strong>Scene Agents in Each Instance:</strong> These agents handle specific functionalities like governance, reputation management, and additional features unique to their instance.</li>
-<li><strong>Transfer Agents (TA):</strong> These agents are responsible for facilitating interactions and transactions across different instances.</li>
-<li><strong>Legal/Jurisdictional Agents (LA):</strong> These agents ensure that operations across instances comply with legal and jurisdictional standards.
-This flowchart provides a clear and simplified view of how different components within the Mycelial Network interact and support the diverse functionalities of the metaverse. It makes the complex interactions more accessible and easier to grasp visually.</li>
-<li>Claude again</li>
-<li>s the integrated diagram attempt compatible and appropriate with the design we have been working on together? What would you change and/or improve?
-The integrated diagram attempt is indeed compatible and appropriate with the metaverse ontology design we have been working on together. It effectively captures the essence of the Mycelial Network concept and its role in connecting various metaverse instances while highlighting the specific functionalities and agents within each instance.
-The diagram successfully incorporates the key components we discussed, such as:</li>
-<li>The Mycelial Network as the overarching structure connecting multiple metaverse instances.</li>
-<li>Different types of metaverse instances, including a general metaverse, a Bitcoin-based system, an AI-driven governance system, and a virtual reality commerce hub.</li>
-<li>Scene Agents within each instance handling specific functionalities like governance, reputation management, and unique features of their respective instances.</li>
-<li>Transfer Agents facilitating interactions and transactions across instances.</li>
-<li>Legal/Jurisdictional Agents ensuring compliance with legal and jurisdictional standards.
-However, there are a few areas where the diagram could be further improved:</li>
-<li>Ontology Integration: While the diagram effectively captures the high-level structure and interactions, it could benefit from a more explicit integration of the ontology classes and properties we defined earlier. For example, you could include the <code>MetaverseEntity</code>, <code>MetaverseAgent</code>, <code>DigitalAsset</code>, and other relevant classes as part of the diagram to show how they fit into the overall structure.</li>
-<li>Instance-Specific Ontologies: The diagram could indicate that each metaverse instance has its own specific ontology (e.g., Linked-JSON) that defines its unique entities, properties, and relationships. This would reinforce the idea of interoperability and the role of Transfer Agents in translating between different ontologies.</li>
-<li>User Interaction: The diagram could include a representation of how users interact with the Mycelial Network and different metaverse instances. This could involve showing user avatars, user agents, or user interfaces that connect to the various components of the network.</li>
-<li>Data Flow: To enhance the understanding of how data and assets move within the network, the diagram could include arrows or paths indicating the flow of information, digital assets, and value between instances, Transfer Agents, and Legal/Jurisdictional Agents.</li>
-<li>Scalability and Extensibility: The diagram could suggest the potential for additional metaverse instances and agents to be added to the Mycelial Network, emphasizing its scalability and extensibility. This could be represented by using ellipses or dotted lines to imply the possibility of further expansion.
-Overall, the integrated diagram is a solid representation of the metaverse ontology design we have been working on. With some minor enhancements and the inclusion of more explicit ontology integration, it can effectively communicate the vision and structure of the Mycelial Network and its various components.
-Copy
-JO
-so, let’s modify this. ALL metaverse instances within this mycelia should be operating ai scaffolded governance, the virtual economy is also overarching but may require automatic real-time value translation by transfer agents. The edge agents must always provide onboarding which forms part of a living contract for the users with the network. Safeguarding, handshaking with law enforcement, PKI infrastructure, value transmission, thematic and digital object variations etc should also be handled by the transfer agents and their more isolated metaverse instance counterparts. This is a product framework, though open and extensible. See what you can do to fix the mistakes
-Thank you for the clarification and additional requirements. I’ll modify the diagram to address the points you mentioned and create a more accurate representation of the Mycelial Network and its components. Here’s the updated diagram using Mermaid’s graph syntax:
-<pre><code>Explanation of the modifications:
-- AI-Driven Governance: Each metaverse instance now includes a Scene Agent responsible for AI-driven governance, ensuring that all instances within the Mycelial Network operate under AI-scaffolded governance models.
-- Overarching Virtual Economy: The virtual economy is now represented as an overarching component, with each metaverse instance having its own virtual economy that connects to the Value Translation handled by Transfer Agents.
-- Onboarding Agents and Living Contract: Onboarding Agents are introduced as edge agents that facilitate user onboarding and create a Living Contract, which forms part of the users' agreement with the network.
-- Transfer Agent Responsibilities: Transfer Agents are now depicted as handling various critical tasks, including Value Translation, Digital Object Variations, Safeguarding, Law Enforcement Handshake, and PKI Infrastructure integration.
-- Interconnections: The diagram shows the interconnections between the Mycelial Network, metaverse instances, Onboarding Agents, and Transfer Agents, highlighting the flow of data and the interactions between different components.
-This updated diagram better represents the product framework you described, emphasizing the AI-driven governance, overarching virtual economy, onboarding process, and the expanded responsibilities of Transfer Agents. The open and extensible nature of the framework is implied by the modular structure and the potential for adding new metaverse instances and agents as needed.
-Copy
-Claude does not have the ability to run the code it generates yet.
-JO
-let's change the exemplar metaverse instance from those currently in the diagram to &quot;omniverse digital twin&quot;, &quot;roblox event&quot;, &quot;unreal based MMORG&quot;, &quot;Global Business conference&quot;, &quot;Feminist global advocacy and support metaverse&quot;.
-Absolutely! Here's the updated diagram with the new exemplar metaverse instances:
-</code></pre>
-Explanation of the new exemplar metaverse instances:</li>
-<li>Omniverse Digital Twin (I1): This instance focuses on creating digital twins of real-world objects, environments, or processes, with governance specific to digital twin applications.</li>
-<li>Roblox Event (I2): This instance represents a specific event within the Roblox platform, incorporating user-generated content and event-specific governance.</li>
-<li>Unreal-based MMORPG (I3): This instance showcases a massively multiplayer online role-playing game built using the Unreal Engine, featuring PvP interactions and MMORPG-specific governance.</li>
-<li>Global Business Conference (I4): This instance hosts a virtual global business conference, providing networking tools and conference-specific governance.</li>
-<li>Feminist Global Advocacy and Support (I5): This instance is dedicated to feminist global advocacy and support, prioritizing privacy, security, and advocacy-specific governance.
-The rest of the diagram remains the same, with Onboarding Agents, Transfer Agents, and the various responsibilities and interconnections as previously described. These new exemplar instances demonstrate the diversity and flexibility of the Mycelial Network, highlighting its ability to accommodate a wide range of metaverse applications and communities.
-Copy
-Claude does not have the ability to run the code it generates yet.
-[ { “@context”: [ { “@value”: ”{‘@context’: {‘schema’: ‘<a href="https://schema.org/" class="external">https://schema.org/<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a>’, ‘foaf’: ‘<a href="http://xmlns.com/foaf/0.1/" class="external">http://xmlns.com/foaf/0.1/<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a>’, ‘skos’: ‘<a href="http://www.w3.org/2004/02/skos/core#" class="external">http://www.w3.org/2004/02/skos/core#<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a>’, ‘narrativego
-PASTED
-JO
-this is the Linked-JSON ontology we made for the instance that is now called Omniverse digital twin. Use the detail therein to expand the leaf with this example, but in our new diagrammatic notation. You can also do this job using a totally new and more appropriate approach if that is advantageous
-Based on the provided Linked-JSON ontology and the updated diagram, here’s an expanded representation of the Omniverse Digital Twin instance within the Mycelial Network:
-<pre><code>In this expanded diagram, the Omniverse Digital Twin instance is represented with its specific components and relationships based on the provided Linked-JSON ontology. The key elements include:
-- MetaverseEntity and its subclasses: MetaverseAgent, MetaverseScene, SceneObject, DigitalAsset, and VirtualEconomy.
-- MetaverseAgent and its subclasses: HumanAgent and AIAgent, along with their associated properties like SkillProfile, PrivacySetting, and ReputationScore.
-- AIAgent and its properties: LearningModel and EmotionalState.
-- MetaverseScene and its relationships with SceneObject, GovernanceStructure, MetaversePolicy, EnvironmentalConditions, and Varset.
-- SceneObject and its properties: PhysicalProperties and InteractionEvent.
-- DigitalAsset and its relationships with Owner and Creator.
-- VirtualEconomy and its relationships with EconomicPolicy and Marketplace.
-The diagram also includes the Onboarding Agents, which facilitate user onboarding and create a Living Contract within the Omniverse Digital Twin instance. Transfer Agents handle various tasks such as Value Translation, Digital Object Variations, Safeguarding, PKI Infrastructure integration, and interactions with Law Enforcement.
-This expanded representation provides a more detailed view of the Omniverse Digital Twin instance within the context of the Mycelial Network, showcasing the specific entities, relationships, and functionalities derived from the Linked-JSON ontology.
-- Chatgpt
-- o, let's modify this. ALL metaverse instances within this mycelia should be operating ai scaffolded governance, the virtual economy is also overarching but may require automatic real-time value translation by transfer agents. The edge agents must always provide onboarding which forms part of a living contract for the users with the network. Safeguarding, handshaking with law enforcement, PKI infrastructure, value transmission, thematic and digital object variations etc should also be handled by the transfer agents and their more isolated metaverse instance counterparts. This is a product framework, though open and extensible. See what you can do to fix the mistakes
-let's change the exemplar metaverse instance from those currently 
-MN -->|contains| I1[Instance 1: Themed Metaverse]
-MN -->|contains| I2[Instance 2: Bitcoin-Based System]
-MN -->|contains| I3[Instance 3: AI-Driven Governance]
-MN -->|contains| I4[Instance 4: VR Commerce Hub]
-in the diagram to &quot;omniverse digital twin&quot;, &quot;roblox event&quot;, &quot;unreal based MMORG&quot;, &quot;Global Business conference&quot;, &quot;Feminist global advocacy and support metaverse&quot;.
-- use this linked JSON to inform the exemplar &quot;omniverse digital twin&quot; metaverse
-- Let's refine the Mermaid diagram based on your requirements, ensuring that all metaverse instances within the Mycelial Network operate under AI-scaffolded governance and connect to an overarching virtual economy facilitated by transfer agents. Here's the updated diagram with the new instance examples and links informed by the structured JSON-LD you provided, specifically focusing on &quot;omniverse digital twin&quot; and including the other specific examples:
-</code></pre>
+<li id="user-content-fn-2">
+<p>SAGE Publications, “Large Language Models for Ontology Engineering: A Systematic Literature Review”. <a href="https://journals.sagepub.com/doi/10.1177/22104968261465514" class="external">https://journals.sagepub.com/doi/10.1177/22104968261465514<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-2" data-footnote-backref aria-label="Back to reference 2" class="data-footnote-backref internal alias">↩</a> <a href="#user-content-fnref-2-2" data-footnote-backref aria-label="Back to reference 2-2" class="data-footnote-backref internal">↩<sup>2</sup></a> <a href="#user-content-fnref-2-3" data-footnote-backref aria-label="Back to reference 2-3" class="data-footnote-backref internal">↩<sup>3</sup></a> <a href="#user-content-fnref-2-4" data-footnote-backref aria-label="Back to reference 2-4" class="data-footnote-backref internal">↩<sup>4</sup></a> <a href="#user-content-fnref-2-5" data-footnote-backref aria-label="Back to reference 2-5" class="data-footnote-backref internal">↩<sup>5</sup></a> <a href="#user-content-fnref-2-6" data-footnote-backref aria-label="Back to reference 2-6" class="data-footnote-backref internal">↩<sup>6</sup></a></p>
 </li>
-<li><strong>Omniverse Digital Twin &amp; Other Instances:</strong> Each of these exemplar instances operates with AI-scaffolded governance. This means the governance structure is heavily reliant on AI technologies, suited to each instance’s thematic needs (omniverse, event-specific, gaming, business, and advocacy).</li>
-<li><strong>Virtual Economy:</strong> Managed across all instances by transfer agents. These agents are responsible for real-time value translation, ensuring fluid economic interaction across thematic boundaries within the metaverse.</li>
-<li><strong>Transfer Agents:</strong> Apart from handling value translations, they also manage digital object variations, PKI infrastructure (for security), safeguarding measures, and interactions with law enforcement, as required by the jurisdictional or operational needs.</li>
-<li><strong>Onboarding Agents:</strong> Play a crucial role in facilitating the introduction of users into the network and forming part of the living contract, which is likely a digital or blockchain-based contract that stipulates the terms of interaction, privacy, and economic transactions within the network.</li>
-<li><strong>Specific References to JSON-LD Structured Data:</strong> The JSON-LD you provided can inform the development of various features within the Omniverse Digital Twin, such as the implementation of AI governance, enforcement mechanisms, data access controls, and varsets for scene adaptability.
-This revised diagram should better reflect the operational dynamics of the Mycelial Network, emphasizing the integration of AI governance and the essential role of transfer agents in maintaining the network’s interconnected and dynamic virtual economy.</li>
-<li>Last claude diagram for <a href="../pages/Multi-Layer-Agentic-Governance-Framework" class="internal alias" data-slug="pages/Multi-Layer-Agentic-Governance-Framework">Multi-Layer Agentic Governance Framework</a></li>
-<li>graph TD
-A[Agentic Mycelia] <span>⇒</span> B(Interoperability)
-A <span>⇒</span> C(User Empowerment)
-A <span>⇒</span> D(Adaptable Governance)</li>
-<li>B <span>⇒</span> E(Standardized Protocols)
-B <span>⇒</span> F(Ontologies)
-B <span>⇒</span> G(Translation Mechanisms)</li>
-<li>C <span>⇒</span> H(Self-Sovereign Identity)
-C <span>⇒</span> I(Privacy-Preserving Technologies)
-C <span>⇒</span> J(User-Centric Governance)</li>
-<li>D <span>⇒</span> K(AI-Driven Governance Models)
-D <span>⇒</span> L(Adapts to Changing Needs)
-D <span>⇒</span> M(User Preference Driven)</li>
-<li>N[Metaverse Instances] <span>⇒</span> O(Omniverse Digital Twin)
-N <span>⇒</span> P(Roblox Event)
-N <span>⇒</span> Q(Unreal-based MMORPG)
-N <span>⇒</span> R(Global Business Conference)
-N <span>⇒</span> S(Feminist Global Advocacy and Support)</li>
-<li>T[Scene Agents] <span>⇒</span> U(AI Governance)
-T <span>⇒</span> V(Reputation Management)
-T <span>⇒</span> W(Environmental Conditions)
-T <span>⇒</span> X(Virtual Economy)</li>
-<li>Y[Transfer Agents] <span>⇒</span> Z(Machine-Machine Translation)
-Y <span>⇒</span> AA(Value Translation)
-Y <span>⇒</span> AB(Digital Object Variations)
-Y <span>⇒</span> AC(Safeguarding)
-Y <span>⇒</span> AD(Law Enforcement Handshake)
-Y <span>⇒</span> AE(PKI Infrastructure)</li>
-<li>AF[Onboarding Agents] <span>⇒</span> AG(Preference Setup)
-AF <span>⇒</span> AH(Living Contract Formation)</li>
-<li>AI[Jurisdictional/Legal Agents] <span>⇒</span> AJ(Monitoring Network Activity)
-AI <span>⇒</span> AK(Providing Transparency)
-AI <span>⇒</span> AL(Enforcing Legal Standards)</li>
-<li>AM[Interfaces and Interactions] <span>⇒</span> AN(Inter-Instance Communication)
-AM <span>⇒</span> AO(Value Exchange)
-AM <span>⇒</span> AP(User Interaction)
-AM <span>⇒</span> AQ(External Interface)</li>
-<li>AR[Implications for Human Users] <span>⇒</span> AS(Seamless Navigation)
-AR <span>⇒</span> AT(Enhanced Privacy and Security)
-AR <span>⇒</span> AU(Economic Opportunities)
-AR <span>⇒</span> AV(Community Governance)
-AR <span>⇒</span> AW(Safe and Secure Environment)</li>
-<li>style A fill:#FFD700,stroke:#333,stroke-width:4px
-style N fill:#87CEEB,stroke:#333,stroke-width:2px
-style T fill:#90EE90,stroke:#333,stroke-width:2px
-style Y fill:#FFA07A,stroke:#333,stroke-width:2px
-style AF fill:#ADD8E6,stroke:#333,stroke-width:2px
-style AI fill:#F08080,stroke:#333,stroke-width:2px
-style AM fill:#AFEEEE,stroke:#333,stroke-width:2px
-style AR fill:#20B2AA,stroke:#333,stroke-width:2px</li>
-</ul>
-<h3 id="explanation">Explanation:<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#explanation" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
-<pre><code>mermaid
-
-Copy code
-
-graph TD
-MN[Mycelial Network]
-MN -->|contains| I1[Instance 1: Themed Metaverse]
-MN -->|contains| I2[Instance 2: Bitcoin-Based System]
-MN -->|contains| I3[Instance 3: AI-Driven Governance]
-MN -->|contains| I4[Instance 4: VR Commerce Hub]
-
-subgraph I1
-  I1SA1[Scene Agent: AI Governance]
-  I1GO1[Governance: Theme-Specific]
-  I1RM1[Reputation Management]
-  I1VE1[Virtual Economy]
-end
-
-subgraph I2
-  I2SA2[Scene Agent: AI Governance]
-  I2BW[Bitcoin Wallet Integration]
-  I2LN[Lightning Network Services]
-  I2GO2[Governance: Crypto-Specific]
-  I2RM2[Reputation Management]
-  I2VE2[Virtual Economy]
-end
-
-subgraph I3
-  I3SA3[Scene Agent: AI Governance]
-  I3AI[AI Ethics Enforcement]
-  I3GO3[Governance: AI-Driven]
-  I3RM3[Reputation Management]
-  I3VE3[Virtual Economy]
-end
-
-subgraph I4
-  I4SA4[Scene Agent: AI Governance]
-  I4MR[Marketplace Regulations]
-  I4GO4[Governance: Commerce-Specific]
-  I4RM4[Reputation Management]
-  I4VE4[Virtual Economy]
-end
-
-OA[Onboarding Agents]
-LC[Living Contract]
-PKI[PKI Infrastructure]
-TA[Transfer Agents]
-VTR[Value Translation]
-DO[Digital Object Variations]
-SG[Safeguarding]
-LE[Law Enforcement Handshake]
-
-OA -->|facilitates| MN
-OA -->|creates| LC
-TA -->|facilitates| MN
-TA -->|handles| VTR
-TA -->|manages| DO
-TA -->|ensures| SG
-TA -->|integrates| PKI
-TA -->|interacts with| LE
-
-I1 --> TA
-I2 --> TA
-I3 --> TA
-I4 --> TA
-
-I1VE1 -->|connects to| VTR
-I2VE2 -->|connects to| VTR
-I3VE3 -->|connects to| VTR
-I4VE4 -->|connects to| VTR
-</code></pre>
-<p>mermaid</p>
-<p>Copy code</p>
-<p>graph TD
-MN[Mycelial Network]
-MN <span>⇒</span>|contains| I1[Instance 1: Omniverse Digital Twin]
-MN <span>⇒</span>|contains| I2[Instance 2: Roblox Event]
-MN <span>⇒</span>|contains| I3[Instance 3: Unreal-based MMORPG]
-MN <span>⇒</span>|contains| I4[Instance 4: Global Business Conference]
-MN <span>⇒</span>|contains| I5[Instance 5: Feminist Global Advocacy and Support]</p>
-<p>subgraph I1
-I1SA1[Scene Agent: AI Governance]
-I1GO1[Governance: Digital Twin-Specific]
-I1RM1[Reputation Management]
-I1VE1[Virtual Economy]
-end</p>
-<p>subgraph I2
-I2SA2[Scene Agent: AI Governance]
-I2GO2[Governance: Event-Specific]
-I2RM2[Reputation Management]
-I2VE2[Virtual Economy]
-I2UGC[User-Generated Content]
-end</p>
-<p>subgraph I3
-I3SA3[Scene Agent: AI Governance]
-I3GO3[Governance: MMORPG-Specific]
-I3RM3[Reputation Management]
-I3VE3[Virtual Economy]
-I3PVP[PvP Interactions]
-end</p>
-<p>subgraph I4
-I4SA4[Scene Agent: AI Governance]
-I4GO4[Governance: Conference-Specific]
-I4RM4[Reputation Management]
-I4VE4[Virtual Economy]
-I4NW[Networking Tools]
-end</p>
-<p>subgraph I5
-I5SA5[Scene Agent: AI Governance]
-I5GO5[Governance: Advocacy-Specific]
-I5RM5[Reputation Management]
-I5VE5[Virtual Economy]
-I5PS[Privacy and Security]
-end</p>
-<p>OA[Onboarding Agents]
-LC[Living Contract]
-PKI[PKI Infrastructure]
-TA[Transfer Agents]
-VTR[Value Translation]
-DO[Digital Object Variations]
-SG[Safeguarding]
-LE[Law Enforcement Handshake]</p>
-<p>OA <span>⇒</span>|facilitates| MN
-OA <span>⇒</span>|creates| LC
-TA <span>⇒</span>|facilitates| MN
-TA <span>⇒</span>|handles| VTR
-TA <span>⇒</span>|manages| DO
-TA <span>⇒</span>|ensures| SG
-TA <span>⇒</span>|integrates| PKI
-TA <span>⇒</span>|interacts with| LE</p>
-<p>I1 <span>⇒</span> TA
-I2 <span>⇒</span> TA
-I3 <span>⇒</span> TA
-I4 <span>⇒</span> TA
-I5 <span>⇒</span> TA</p>
-<p>I1VE1 <span>⇒</span>|connects to| VTR
-I2VE2 <span>⇒</span>|connects to| VTR
-I3VE3 <span>⇒</span>|connects to| VTR
-I4VE4 <span>⇒</span>|connects to| VTR
-I5VE5 <span>⇒</span>|connects to| VTR</p>
-<pre><code>mermaid
-
-Copy code
-
-graph TD
-MN[Mycelial Network]
-MN -->|contains| I1[Instance 1: Omniverse Digital Twin]
-
-subgraph I1 [Omniverse Digital Twin]
-  I1SA1[Scene Agent: AI Governance]
-  I1GO1[Governance: Digital Twin-Specific]
-  I1RM1[Reputation Management]
-  I1VE1[Virtual Economy]
-
-  I1ME1[MetaverseEntity]
-  I1ME1 -->|subclass of| I1MA[MetaverseAgent]
-  I1ME1 -->|subclass of| I1MS[MetaverseScene]
-  I1ME1 -->|subclass of| I1SO[SceneObject]
-  I1ME1 -->|subclass of| I1DA[DigitalAsset]
-  I1ME1 -->|subclass of| I1VE1
-
-  I1MA -->|subclass of| I1HA[HumanAgent]
-  I1MA -->|subclass of| I1AA[AIAgent]
-  I1MA -->|has| I1SP[SkillProfile]
-  I1MA -->|participates in| I1MS
-  I1MA -->|has| I1PS[PrivacySetting]
-  I1MA -->|has| I1RS[ReputationScore]
-
-  I1AA -->|has| I1LA[LearningModel]
-  I1AA -->|has| I1ES[EmotionalState]
-
-  I1MS -->|has| I1SO
-  I1MS -->|governed by| I1GS[GovernanceStructure]
-  I1MS -->|has policy| I1MP[MetaversePolicy]
-  I1MS -->|has| I1EC[EnvironmentalConditions]
-  I1MS -->|has| I1VS[Varset]
-
-  I1SO -->|has| I1PP[PhysicalProperties]
-  I1SO -->|has| I1IE[InteractionEvent]
-
-  I1DA -->|has| I1OW[Owner]
-  I1DA -->|has| I1CR[Creator]
-
-  I1VE1 -->|regulated by| I1EP[EconomicPolicy]
-  I1VE1 -->|has| I1MK[Marketplace]
-
-  I1OA[Onboarding Agents]
-  I1OA -->|facilitates| I1
-  I1OA -->|creates| I1LC[Living Contract]
-
-  I1TA[Transfer Agents]
-  I1TA -->|facilitates| I1
-  I1TA -->|handles| I1VTR[Value Translation]
-  I1TA -->|manages| I1DO[Digital Object Variations]
-  I1TA -->|ensures| I1SG[Safeguarding]
-  I1TA -->|integrates| I1PKI[PKI Infrastructure]
-  I1TA -->|interacts with| I1LE[Law Enforcement]
-end
-
-OA[Onboarding Agents]
-LC[Living Contract]
-PKI[PKI Infrastructure]
-TA[Transfer Agents]
-VTR[Value Translation]
-DO[Digital Object Variations]
-SG[Safeguarding]
-LE[Law Enforcement Handshake]
-
-OA -->|facilitates| MN
-OA -->|creates| LC
-TA -->|facilitates| MN
-TA -->|handles| VTR
-TA -->|manages| DO
-TA -->|ensures| SG
-TA -->|integrates| PKI
-TA -->|interacts with| LE
-
-I1 --> TA
-- ### Revised Mermaid Diagram
-</code></pre>
-<p>mermaidCopy code</p>
-<p>graph TD
-MN[Mycelial Network]
-MN <span>⇒</span>|contains| ODT[Omniverse Digital Twin]
-MN <span>⇒</span>|contains| RE[Roblox Event]
-MN <span>⇒</span>|contains| UMM[Unreal Based MMORG]
-MN <span>⇒</span>|contains| GBC[Global Business Conference]
-MN <span>⇒</span>|contains| FGAS[Feminist Global Advocacy and Support Metaverse]</p>
-<p>subgraph ODT
-ODTS[Scene Agent: AI Governance]
-ODTGO[Governance: Omniverse-Specific]
-ODTRM[Reputation Management]
-ODTVE[Virtual Economy]
-end</p>
-<p>subgraph RE
-RES[Scene Agent: AI Governance]
-REGO[Governance: Event-Specific]
-RERM[Reputation Management]
-REVE[Virtual Economy]
-end</p>
-<p>subgraph UMM
-UMMS[Scene Agent: AI Governance]
-UMMGO[Governance: Gaming-Specific]
-UMMRM[Reputation Management]
-UMMVE[Virtual Economy]
-end</p>
-<p>subgraph GBC
-GBCS[Scene Agent: AI Governance]
-GBCGO[Governance: Business-Specific]
-GBCRM[Reputation Management]
-GBCVE[Virtual Economy]
-end</p>
-<p>subgraph FGAS
-FGASS[Scene Agent: AI Governance]
-FGASGO[Governance: Advocacy-Specific]
-FGASRM[Reputation Management]
-FGASVE[Virtual Economy]
-end</p>
-<p>TA[Transfer Agents]
-TA <span>⇒</span>|facilitates real-time value translation| ODTVE
-TA <span>⇒</span>|facilitates real-time value translation| REVE
-TA <span>⇒</span>|facilitates real-time value translation| UMMVE
-TA <span>⇒</span>|facilitates real-time value translation| GBCVE
-TA <span>⇒</span>|facilitates real-time value translation| FGASVE</p>
-<p>TA <span>⇒</span>|handles digital object variations| MN
-TA <span>⇒</span>|integrates PKI infrastructure| MN
-TA <span>⇒</span>|manages safeguarding| MN
-TA <span>⇒</span>|interacts with law enforcement| MN</p>
-<p>OA[Onboarding Agents]
-OA <span>⇒</span>|facilitates| MN
-OA <span>⇒</span>|forms living contract| MN</p>
-<p>I1VE1 <span>⇒</span>|connects to| VTR
-I2VE2 <span>⇒</span>|connects to| VTR
-I3VE3 <span>⇒</span>|connects to| VTR
-I4VE4 <span>⇒</span>|connects to| VTR</p>
-<h3 id="key-components-and-features">Key Components and Features<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#key-components-and-features" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
-<h3 id="provenance">Provenance<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#provenance" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3></article><hr/><div class="page-footer"><div class="sidebar-fold"><button type="button" class="sidebar-fold-button" data-side="left" aria-label="Fold the left sidebar" title="Fold or unfold the left sidebar"><span class="when-open">«</span><span class="when-folded">»</span></button><button type="button" class="sidebar-fold-button" data-side="right" aria-label="Fold the right sidebar" title="Fold or unfold the right sidebar"><span class="when-open">»</span><span class="when-folded">«</span></button></div></div></div><div class="right sidebar"><div class="graph"><h3>Graph View</h3><div class="graph-outer"><div class="graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:1,&quot;scale&quot;:1.1,&quot;repelForce&quot;:0.5,&quot;centerForce&quot;:0.3,&quot;linkDistance&quot;:30,&quot;fontSize&quot;:0.6,&quot;opacityScale&quot;:1,&quot;showTags&quot;:true,&quot;removeTags&quot;:[],&quot;focusOnHover&quot;:false,&quot;enableRadial&quot;:false}"></div><button class="global-graph-icon" aria-label="Global Graph"><svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 55 55" fill="currentColor" xml:space="preserve"><path d="M49,0c-3.309,0-6,2.691-6,6c0,1.035,0.263,2.009,0.726,2.86l-9.829,9.829C32.542,17.634,30.846,17,29,17
+<li id="user-content-fn-3">
+<p>arXiv, “Bench4KE: Benchmarking Automated Competency Question Generation”. <a href="https://arxiv.org/html/2505.24554" class="external">https://arxiv.org/html/2505.24554<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-3" data-footnote-backref aria-label="Back to reference 3" class="data-footnote-backref internal alias">↩</a> <a href="#user-content-fnref-3-2" data-footnote-backref aria-label="Back to reference 3-2" class="data-footnote-backref internal">↩<sup>2</sup></a> <a href="#user-content-fnref-3-3" data-footnote-backref aria-label="Back to reference 3-3" class="data-footnote-backref internal">↩<sup>3</sup></a> <a href="#user-content-fnref-3-4" data-footnote-backref aria-label="Back to reference 3-4" class="data-footnote-backref internal">↩<sup>4</sup></a> <a href="#user-content-fnref-3-5" data-footnote-backref aria-label="Back to reference 3-5" class="data-footnote-backref internal">↩<sup>5</sup></a></p>
+</li>
+<li id="user-content-fn-4">
+<p>arXiv, “OntoChat: a Framework for Conversational Ontology Engineering using Language Models”. <a href="https://arxiv.org/html/2403.05921" class="external">https://arxiv.org/html/2403.05921<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-4" data-footnote-backref aria-label="Back to reference 4" class="data-footnote-backref internal alias">↩</a> <a href="#user-content-fnref-4-2" data-footnote-backref aria-label="Back to reference 4-2" class="data-footnote-backref internal">↩<sup>2</sup></a> <a href="#user-content-fnref-4-3" data-footnote-backref aria-label="Back to reference 4-3" class="data-footnote-backref internal">↩<sup>3</sup></a></p>
+</li>
+<li id="user-content-fn-5">
+<p>Springer, “NeOn-GPT: A Large Language Model-Powered Pipeline for Ontology Learning” (ESWC 2024). <a href="https://doi.org/10.1007/978-3-031-78952-6_4" class="external">https://doi.org/10.1007/978-3-031-78952-6_4<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-5" data-footnote-backref aria-label="Back to reference 5" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-6">
+<p>arXiv, “Ontology Generation using Large Language Models”. <a href="https://arxiv.org/html/2503.05388" class="external">https://arxiv.org/html/2503.05388<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-6" data-footnote-backref aria-label="Back to reference 6" class="data-footnote-backref internal alias">↩</a> <a href="#user-content-fnref-6-2" data-footnote-backref aria-label="Back to reference 6-2" class="data-footnote-backref internal">↩<sup>2</sup></a></p>
+</li>
+<li id="user-content-fn-7">
+<p>Springer, “Ontology Generation Using Large Language Models” (ESWC 2025 proceedings). <a href="https://link.springer.com/content/pdf/10.1007/978-3-031-94575-5_18" class="external">https://link.springer.com/content/pdf/10.1007/978-3-031-94575-5_18<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-7" data-footnote-backref aria-label="Back to reference 7" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-8">
+<p>University of Southampton ePrints, “Extended NeOn-GPT: Advancing LLM-Powered Ontology Engineering”. <a href="https://eprints.soton.ac.uk/id/eprint/511839/1/neon_gpt_2_final.pdf" class="external">https://eprints.soton.ac.uk/id/eprint/511839/1/neon_gpt_2_final.pdf<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-8" data-footnote-backref aria-label="Back to reference 8" class="data-footnote-backref internal alias">↩</a> <a href="#user-content-fnref-8-2" data-footnote-backref aria-label="Back to reference 8-2" class="data-footnote-backref internal">↩<sup>2</sup></a> <a href="#user-content-fnref-8-3" data-footnote-backref aria-label="Back to reference 8-3" class="data-footnote-backref internal">↩<sup>3</sup></a></p>
+</li>
+<li id="user-content-fn-9">
+<p>Pattern-Guided Ontology Generation with Large Language Models, WOP 2026 (pattern library and Ontogenia discussion). <a href="https://livrepository.liverpool.ac.uk/3200249/1/WOP2026_paper_14.pdf" class="external">https://livrepository.liverpool.ac.uk/3200249/1/WOP2026_paper_14.pdf<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-9" data-footnote-backref aria-label="Back to reference 9" class="data-footnote-backref internal alias">↩</a> <a href="#user-content-fnref-9-2" data-footnote-backref aria-label="Back to reference 9-2" class="data-footnote-backref internal">↩<sup>2</sup></a></p>
+</li>
+<li id="user-content-fn-10">
+<p>TNO, “Ontology Engineering with Large Language Models: Unveiling the potential of human-LLM collaboration in the ontology extension process”. <a href="https://publications.tno.nl/publication/34645247/yqdBKmKY/garcia-fernandez-2025-ontology.pdf" class="external">https://publications.tno.nl/publication/34645247/yqdBKmKY/garcia-fernandez-2025-ontology.pdf<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-10" data-footnote-backref aria-label="Back to reference 10" class="data-footnote-backref internal alias">↩</a> <a href="#user-content-fnref-10-2" data-footnote-backref aria-label="Back to reference 10-2" class="data-footnote-backref internal">↩<sup>2</sup></a></p>
+</li>
+<li id="user-content-fn-11">
+<p>TIB Open Publishing, “LLMs4OL 2025 Overview: The 2nd Large Language Models for Ontology Learning Challenge”. <a href="https://d-nb.info/1382528000/34" class="external">https://d-nb.info/1382528000/34<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-11" data-footnote-backref aria-label="Back to reference 11" class="data-footnote-backref internal alias">↩</a> <a href="#user-content-fnref-11-2" data-footnote-backref aria-label="Back to reference 11-2" class="data-footnote-backref internal">↩<sup>2</sup></a> <a href="#user-content-fnref-11-3" data-footnote-backref aria-label="Back to reference 11-3" class="data-footnote-backref internal">↩<sup>3</sup></a> <a href="#user-content-fnref-11-4" data-footnote-backref aria-label="Back to reference 11-4" class="data-footnote-backref internal">↩<sup>4</sup></a></p>
+</li>
+<li id="user-content-fn-12">
+<p>LLMs4OL 2025 challenge website, “LLMs4OL 2025: Large Language Models for Ontology Learning”. <a href="https://sites.google.com/view/llms4ol2025" class="external">https://sites.google.com/view/llms4ol2025<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-12" data-footnote-backref aria-label="Back to reference 12" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-13">
+<p>TIB Open Publishing, “Preface for LLMs4OL 2025”. <a href="https://www.tib-op.org/ojs/index.php/ocp/article/download/2909/2923/52938" class="external">https://www.tib-op.org/ojs/index.php/ocp/article/download/2909/2923/52938<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-13" data-footnote-backref aria-label="Back to reference 13" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-14">
+<p>W3C, “OWL 2 Web Ontology Language Document Overview (Second Edition)”. <a href="https://www.w3.org/TR/owl2-overview/" class="external">https://www.w3.org/TR/owl2-overview/<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-14" data-footnote-backref aria-label="Back to reference 14" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-15">
+<p>W3C, “Shapes Constraint Language (SHACL)”. <a href="https://www.w3.org/TR/shacl/" class="external">https://www.w3.org/TR/shacl/<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-15" data-footnote-backref aria-label="Back to reference 15" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-16">
+<p>W3C, “SHACL 1.2 Core”. <a href="https://www.w3.org/TR/shacl12-core/" class="external">https://www.w3.org/TR/shacl12-core/<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-16" data-footnote-backref aria-label="Back to reference 16" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-17">
+<p>W3C, “JSON-LD 1.1”. <a href="https://www.w3.org/TR/json-ld11/" class="external">https://www.w3.org/TR/json-ld11/<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-17" data-footnote-backref aria-label="Back to reference 17" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-18">
+<p>W3C, “Decentralized Identifiers (DIDs) v1.0”. <a href="https://www.w3.org/TR/did-core/" class="external">https://www.w3.org/TR/did-core/<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-18" data-footnote-backref aria-label="Back to reference 18" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-19">
+<p>W3C, “Verifiable Credentials Data Model v2.0”. <a href="https://www.w3.org/TR/vc-data-model-2.0/" class="external">https://www.w3.org/TR/vc-data-model-2.0/<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-19" data-footnote-backref aria-label="Back to reference 19" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+</ol>
+</section></article><hr/><div class="page-footer"><div class="sidebar-fold"><button type="button" class="sidebar-fold-button" data-side="left" aria-label="Fold the left sidebar" title="Fold or unfold the left sidebar"><span class="when-open">«</span><span class="when-folded">»</span></button><button type="button" class="sidebar-fold-button" data-side="right" aria-label="Fold the right sidebar" title="Fold or unfold the right sidebar"><span class="when-open">»</span><span class="when-folded">«</span></button></div></div></div><div class="right sidebar"><div class="graph"><h3>Graph View</h3><div class="graph-outer"><div class="graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:1,&quot;scale&quot;:1.1,&quot;repelForce&quot;:0.5,&quot;centerForce&quot;:0.3,&quot;linkDistance&quot;:30,&quot;fontSize&quot;:0.6,&quot;opacityScale&quot;:1,&quot;showTags&quot;:true,&quot;removeTags&quot;:[],&quot;focusOnHover&quot;:false,&quot;enableRadial&quot;:false}"></div><button class="global-graph-icon" aria-label="Global Graph"><svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 55 55" fill="currentColor" xml:space="preserve"><path d="M49,0c-3.309,0-6,2.691-6,6c0,1.035,0.263,2.009,0.726,2.86l-9.829,9.829C32.542,17.634,30.846,17,29,17
                 s-3.542,0.634-4.898,1.688l-7.669-7.669C16.785,10.424,17,9.74,17,9c0-2.206-1.794-4-4-4S9,6.794,9,9s1.794,4,4,4
                 c0.74,0,1.424-0.215,2.019-0.567l7.669,7.669C21.634,21.458,21,23.154,21,25s0.634,3.542,1.688,4.897L10.024,42.562
                 C8.958,41.595,7.549,41,6,41c-3.309,0-6,2.691-6,6s2.691,6,6,6s6-2.691,6-6c0-1.035-0.263-2.009-0.726-2.86l12.829-12.829
@@ -557,5 +168,5 @@ I4VE4 <span>⇒</span>|connects to| VTR</p>
                 C46.042,11.405,47.451,12,49,12c3.309,0,6-2.691,6-6S52.309,0,49,0z M11,9c0-1.103,0.897-2,2-2s2,0.897,2,2s-0.897,2-2,2
                 S11,10.103,11,9z M6,51c-2.206,0-4-1.794-4-4s1.794-4,4-4s4,1.794,4,4S8.206,51,6,51z M33,49c0,2.206-1.794,4-4,4s-4-1.794-4-4
                 s1.794-4,4-4S33,46.794,33,49z M29,31c-3.309,0-6-2.691-6-6s2.691-6,6-6s6,2.691,6,6S32.309,31,29,31z M47,41c0,1.103-0.897,2-2,2
-                s-2-0.897-2-2s0.897-2,2-2S47,39.897,47,41z M49,10c-2.206,0-4-1.794-4-4s1.794-4,4-4s4,1.794,4,4S51.206,10,49,10z"></path></svg></button></div><div class="global-graph-outer"><div class="global-graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:-1,&quot;scale&quot;:0.9,&quot;repelForce&quot;:0.5,&quot;centerForce&quot;:0.2,&quot;linkDistance&quot;:30,&quot;fontSize&quot;:0.6,&quot;opacityScale&quot;:1,&quot;showTags&quot;:true,&quot;removeTags&quot;:[],&quot;focusOnHover&quot;:true,&quot;enableRadial&quot;:true}"></div></div></div><div class="toc desktop-only"><button type="button" class="toc-header" aria-controls="toc-261" aria-expanded="true"><h3>Table of Contents</h3><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><ul id="list-1" class="toc-content overflow"><li class="depth-0"><a href="#semantic-classification" data-for="semantic-classification">Semantic Classification</a></li><li class="depth-0"><a href="#content" data-for="content">Content</a></li><li class="depth-0"><a href="#explanation" data-for="explanation">Explanation:</a></li><li class="depth-0"><a href="#key-components-and-features" data-for="key-components-and-features">Key Components and Features</a></li><li class="depth-0"><a href="#provenance" data-for="provenance">Provenance</a></li><li class="overflow-end"></li></ul></div><div class="backlinks"><h3>Backlinks</h3><ul id="list-2" class="overflow"><li><a href="../pages/Graph-Neural-Network" class="internal">Graph Neural Network</a></li><li><a href="../pages/Knowledge-Graphing" class="internal">Knowledge Graphing</a></li><li><a href="../pages/Metaverse-Ontology" class="internal">Metaverse Ontology</a></li><li class="overflow-end"></li></ul></div></div><footer class><p>Created with <a href="https://quartz.jzhao.xyz/">Quartz v4.5.2</a> © 2026</p><ul><li><a href="https://narrativegoldmine.com/data/ontology.ttl">Ontology (Turtle)</a></li><li><a href="https://narrativegoldmine.com/api/search-index.json">Search index</a></li><li><a href="https://narrativegoldmine.com/context/v2.jsonld">JSON-LD context</a></li><li><a href="https://narrativegoldmine.com/">Explorer</a></li><li><a href="https://narrativegoldmine.com/contact/">Contact</a></li></ul></footer></div></div></body><script type="application/javascript">function n(){let t=this.parentElement;t.classList.toggle("is-collapsed");let e=t.getElementsByClassName("callout-content")[0];if(!e)return;let l=t.classList.contains("is-collapsed");e.style.gridTemplateRows=l?"0fr":"1fr"}function c(){let t=document.getElementsByClassName("callout is-collapsible");for(let e of t){let l=e.getElementsByClassName("callout-title")[0],s=e.getElementsByClassName("callout-content")[0];if(!l||!s)continue;l.addEventListener("click",n),window.addCleanup(()=>l.removeEventListener("click",n));let o=e.classList.contains("is-collapsed");s.style.gridTemplateRows=o?"0fr":"1fr"}}document.addEventListener("nav",c);
+                s-2-0.897-2-2s0.897-2,2-2S47,39.897,47,41z M49,10c-2.206,0-4-1.794-4-4s1.794-4,4-4s4,1.794,4,4S51.206,10,49,10z"></path></svg></button></div><div class="global-graph-outer"><div class="global-graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:-1,&quot;scale&quot;:0.9,&quot;repelForce&quot;:0.5,&quot;centerForce&quot;:0.2,&quot;linkDistance&quot;:30,&quot;fontSize&quot;:0.6,&quot;opacityScale&quot;:1,&quot;showTags&quot;:true,&quot;removeTags&quot;:[],&quot;focusOnHover&quot;:true,&quot;enableRadial&quot;:true}"></div></div></div><div class="toc desktop-only"><button type="button" class="toc-header" aria-controls="toc-109" aria-expanded="true"><h3>Table of Contents</h3><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><ul id="list-1" class="toc-content overflow"><li class="depth-0"><a href="#how-it-works" data-for="how-it-works">How it works</a></li><li class="depth-0"><a href="#history" data-for="history">History</a></li><li class="depth-0"><a href="#representative-systems-and-methods" data-for="representative-systems-and-methods">Representative systems and methods</a></li><li class="depth-0"><a href="#ontology-learning" data-for="ontology-learning">Ontology learning</a></li><li class="depth-0"><a href="#evaluating-competency-question-generation" data-for="evaluating-competency-question-generation">Evaluating competency question generation</a></li><li class="depth-0"><a href="#worked-example-a-metaverse-ontology" data-for="worked-example-a-metaverse-ontology">Worked example: a metaverse ontology</a></li><li class="depth-0"><a href="#standards-used-in-the-outputs" data-for="standards-used-in-the-outputs">Standards used in the outputs</a></li><li class="depth-0"><a href="#applications" data-for="applications">Applications</a></li><li class="depth-0"><a href="#limitations" data-for="limitations">Limitations</a></li><li class="depth-0"><a href="#outlook" data-for="outlook">Outlook</a></li><li class="depth-0"><a href="#owners-notes" data-for="owners-notes">Owner’s notes</a></li><li class="overflow-end"></li></ul></div><div class="backlinks"><h3>Backlinks</h3><ul id="list-2" class="overflow"><li><a href="../pages/Graph-Neural-Network" class="internal">Graph Neural Network</a></li><li><a href="../pages/Metaverse-Ontology" class="internal">Metaverse Ontology</a></li><li class="overflow-end"></li></ul></div></div><footer class><p>Created with <a href="https://quartz.jzhao.xyz/">Quartz v4.5.2</a> © 2026</p><ul><li><a href="https://narrativegoldmine.com/data/ontology.ttl">Ontology (Turtle)</a></li><li><a href="https://narrativegoldmine.com/api/search-index.json">Search index</a></li><li><a href="https://narrativegoldmine.com/context/v2.jsonld">JSON-LD context</a></li><li><a href="https://narrativegoldmine.com/">Explorer</a></li><li><a href="https://narrativegoldmine.com/contact/">Contact</a></li></ul></footer></div></div></body><script type="application/javascript">function n(){let t=this.parentElement;t.classList.toggle("is-collapsed");let e=t.getElementsByClassName("callout-content")[0];if(!e)return;let l=t.classList.contains("is-collapsed");e.style.gridTemplateRows=l?"0fr":"1fr"}function c(){let t=document.getElementsByClassName("callout is-collapsible");for(let e of t){let l=e.getElementsByClassName("callout-title")[0],s=e.getElementsByClassName("callout-content")[0];if(!l||!s)continue;l.addEventListener("click",n),window.addCleanup(()=>l.removeEventListener("click",n));let o=e.classList.contains("is-collapsed");s.style.gridTemplateRows=o?"0fr":"1fr"}}document.addEventListener("nav",c);
 </script><script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/copy-tex.min.js" type="application/javascript"></script><script src="../postscript.js" type="module"></script></html>

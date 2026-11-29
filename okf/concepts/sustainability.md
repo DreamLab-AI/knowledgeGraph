@@ -30,13 +30,12 @@ contrastsWith:
   - urn:ngm:class:rebound-effect
 bridgesTo:
   - urn:ngm:class:federated-learning
-  - urn:ngm:class:smart-contracts
+  - urn:ngm:class:smart-contract
   - urn:ngm:class:deforestation-monitoring
 supports:
   - urn:ngm:class:accessibility
   - urn:ngm:class:carbon-aware-computing
   - urn:ngm:class:net-zero
-  - urn:ngm:class:accessibility
 standardizedBy:
   - urn:ngm:class:iso-14001
   - urn:ngm:class:ghg-protocol
@@ -44,7 +43,6 @@ standardizedBy:
 relatedTo:
   - urn:ngm:class:blockchain-energy-consumption
   - urn:ngm:class:scope-3-emissions
-  - urn:ngm:class:digital-technology-access-equity
   - urn:ngm:class:digital-technology-access-equity
   - urn:ngm:class:biodiversity-monitoring
   - urn:ngm:class:evapotranspiration-estimation

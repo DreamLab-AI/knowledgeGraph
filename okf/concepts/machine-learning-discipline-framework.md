@@ -18,7 +18,7 @@ requires:
   - urn:ngm:class:gpu-computing
   - urn:ngm:class:distributed-training
 enables:
-  - urn:ngm:class:ai-model-development
+  - urn:ngm:class:ai-development
   - urn:ngm:class:deep-learning
   - urn:ngm:class:transfer-learning
 dependsOn:
@@ -37,7 +37,7 @@ uses:
   - urn:ngm:class:tensor-data-structure
 supports:
   - urn:ngm:class:edge-deployment
-  - urn:ngm:class:neural-network-quantisation
+  - urn:ngm:class:quantisation
 partOf:
   - urn:ngm:class:ai-infrastructure
   - urn:ngm:class:mlops

@@ -44,10 +44,6 @@
         "label": "Connection Protocol"
       },
       {
-        "id": "urn:ngm:class:state-channel",
-        "label": "Channel Protocol"
-      },
-      {
         "id": "urn:ngm:class:packet-system",
         "label": "Packet System"
       }
@@ -68,14 +64,6 @@
       {
         "id": "urn:ngm:class:tendermint-consensus",
         "label": "Tendermint Consensus"
-      },
-      {
-        "id": "urn:ngm:class:light-client",
-        "label": "Blockchain Light Client"
-      },
-      {
-        "id": "urn:ngm:class:authentication",
-        "label": "Packet Authentication"
       }
     ],
     "enables": [
@@ -94,10 +82,6 @@
       {
         "id": "urn:ngm:class:decentralised-exchange",
         "label": "Decentralised Exchange"
-      },
-      {
-        "id": "urn:ngm:class:value-transfer",
-        "label": "Inter-Chain Value Transfer"
       },
       {
         "id": "urn:ngm:class:cosmos",
@@ -120,7 +104,7 @@
         "label": "Interoperability Protocol"
       },
       {
-        "id": "urn:ngm:class:ibc",
+        "id": "urn:ngm:class:inter-blockchain-communication",
         "label": "IBC Protocol"
       }
     ],
@@ -136,8 +120,8 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:network-protocol",
@@ -229,6 +213,11 @@
       "slug": "blockchain"
     },
     {
+      "id": "urn:ngm:class:blockchain-entity",
+      "label": "Blockchain Entity",
+      "slug": "blockchain-entity"
+    },
+    {
       "id": "urn:ngm:class:blockchain-infrastructure",
       "label": "Blockchain Infrastructure",
       "slug": "blockchain-infrastructure"
@@ -294,9 +283,19 @@
       "slug": "distributed-collaboration"
     },
     {
-      "id": "urn:ngm:class:distributed-systems",
-      "label": "Distributed Systems",
-      "slug": "distributed-systems"
+      "id": "urn:ngm:class:distributed-ledger",
+      "label": "Distributed Ledger",
+      "slug": "distributed-ledger"
+    },
+    {
+      "id": "urn:ngm:class:distributed-system",
+      "label": "Distributed System",
+      "slug": "distributed-system"
+    },
+    {
+      "id": "urn:ngm:class:append-only-log",
+      "label": "Append-Only Log",
+      "slug": "append-only-log"
     },
     {
       "id": "urn:ngm:class:cryptographic-security",
@@ -304,19 +303,9 @@
       "slug": "cryptographic-security"
     },
     {
-      "id": "urn:ngm:class:digital-infrastructure",
-      "label": "Digital Infrastructure",
-      "slug": "digital-infrastructure"
-    },
-    {
-      "id": "urn:ngm:class:security",
-      "label": "Security",
-      "slug": "security"
-    },
-    {
-      "id": "urn:ngm:class:governance",
-      "label": "Governance",
-      "slug": "governance"
+      "id": "urn:ngm:class:data-structure",
+      "label": "Data Structure",
+      "slug": "data-structure"
     },
     {
       "id": "urn:ngm:class:infra-computing-and-cloud",
@@ -324,14 +313,69 @@
       "slug": "infra-computing-and-cloud"
     },
     {
+      "id": "urn:ngm:class:multi-party-database",
+      "label": "Multi-Party Database",
+      "slug": "multi-party-database"
+    },
+    {
+      "id": "urn:ngm:class:security",
+      "label": "Security",
+      "slug": "security"
+    },
+    {
+      "id": "urn:ngm:class:state-machine-replication",
+      "label": "State Machine Replication",
+      "slug": "state-machine-replication"
+    },
+    {
+      "id": "urn:ngm:class:distributed-computing",
+      "label": "Distributed Computing",
+      "slug": "distributed-computing"
+    },
+    {
+      "id": "urn:ngm:class:governance",
+      "label": "Governance",
+      "slug": "governance"
+    },
+    {
       "id": "urn:ngm:class:infra-security-and-identity",
       "label": "Security and Identity",
       "slug": "infra-security-and-identity"
     },
     {
+      "id": "urn:ngm:class:software-engineering",
+      "label": "Software Engineering",
+      "slug": "software-engineering"
+    },
+    {
+      "id": "urn:ngm:class:computer-science",
+      "label": "Computer Science",
+      "slug": "computer-science"
+    },
+    {
+      "id": "urn:ngm:class:concurrent-computing",
+      "label": "Concurrent Computing",
+      "slug": "concurrent-computing"
+    },
+    {
+      "id": "urn:ngm:class:coordination-systems",
+      "label": "Coordination Systems",
+      "slug": "coordination-systems"
+    },
+    {
       "id": "urn:ngm:class:infra-legal-and-regulatory",
       "label": "Legal and Regulatory",
       "slug": "infra-legal-and-regulatory"
+    },
+    {
+      "id": "urn:ngm:class:infra-software-engineering",
+      "label": "Software Engineering (Infrastructure)",
+      "slug": "infra-software-engineering"
+    },
+    {
+      "id": "urn:ngm:class:networked-systems",
+      "label": "Networked Systems",
+      "slug": "networked-systems"
     }
   ],
   "inheritedRelations": {
@@ -553,24 +597,24 @@
         "label": "OpenXR"
       },
       {
+        "id": "urn:ngm:class:bridge",
+        "label": "Bridge"
+      },
+      {
         "id": "urn:ngm:class:cryptographic-protocol",
         "label": "Cryptographic Protocol"
       },
       {
+        "id": "urn:ngm:class:decentralised-identity",
+        "label": "Decentralised Identity"
+      },
+      {
+        "id": "urn:ngm:class:interoperability",
+        "label": "Interoperability"
+      },
+      {
         "id": "urn:ngm:class:network-interoperability",
         "label": "Network Interoperability"
-      },
-      {
-        "id": "urn:ngm:class:network-infrastructure",
-        "label": "Network Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
-      },
-      {
-        "id": "urn:ngm:class:ai-energy-optimisation",
-        "label": "AI Energy Optimisation"
       }
     ],
     "uses": [
@@ -671,8 +715,8 @@
         "label": "ERC-7683"
       },
       {
-        "id": "urn:ngm:class:ibc-specification",
-        "label": "IBC Specification"
+        "id": "urn:ngm:class:inter-blockchain-communication",
+        "label": "Inter-Blockchain Communication"
       }
     ],
     "partOf": [
@@ -693,7 +737,7 @@
         "label": "Telecommunications Infrastructure"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
+        "id": "urn:ngm:class:distributed-system",
         "label": "Distributed Systems Infrastructure"
       },
       {

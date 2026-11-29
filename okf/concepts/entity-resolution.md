@@ -20,7 +20,7 @@ enables:
   - urn:ngm:class:fraud-detection
   - urn:ngm:class:data-lineage
 contrastsWith:
-  - urn:ngm:class:data-deduplication
+  - urn:ngm:class:deduplication
   - urn:ngm:class:ontology-alignment
 bridgesTo:
   - urn:ngm:class:named-entity-recognition

@@ -4,18 +4,18 @@
   "slug": "large-language-model",
   "public": true,
   "classIri": "urn:ngm:class:large-language-model",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A large language model (LLM) is a deep neural network \u2014 almost universally based on the [[Transformer Architecture]] \u2014 trained via self-supervised next-token prediction on web-scale corpora of text (and often code, mathematics, and structured data), resulting in a system that assigns a probability distribution over token sequences and can generate coherent, contextually appropriate continuations. Scale \u2014 both in parameter count (billions to hundreds of billions) and training tokens (trillions) \u2014 is the defining characteristic that distinguishes LLMs from earlier, smaller language models, and is the proximate cause of qualitative capability jumps such as in-context learning, instruction following, chain-of-thought reasoning, and emergent generalisation across domains. LLMs are typically released as base pretrained models that are subsequently aligned to human preferences through supervised fine-tuning and reinforcement learning from human feedback, producing the instruction-following assistants widely deployed in consumer and enterprise applications. The paradigm has become the de facto foundation for natural language processing, code synthesis, autonomous agent planning, and multimodal AI systems.",
+  "definition": "A large language model (LLM) is a [[Neural Network]] language model, almost always built on the [[Transformer Architecture]], whose very large parameter count and training corpus let it predict token sequences well enough to generate, summarise, translate and reason over text, code and other modalities. It is first [[Pretraining|pretrained]] by self-supervised next-token prediction and then adapted to follow instructions, forming the basis of modern chat assistants and AI agents.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:foundation-model",
@@ -60,16 +60,12 @@
         "label": "Context Window"
       },
       {
-        "id": "urn:ngm:class:embeddings",
-        "label": "Embeddings"
-      },
-      {
         "id": "urn:ngm:class:embedding",
         "label": "Embedding"
       },
       {
-        "id": "urn:ngm:class:model-parameters",
-        "label": "Model Parameters"
+        "id": "urn:ngm:class:parameter",
+        "label": "Parameter"
       },
       {
         "id": "urn:ngm:class:tokenization",
@@ -78,10 +74,6 @@
       {
         "id": "urn:ngm:class:training-data",
         "label": "Training Data"
-      },
-      {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
       }
     ],
     "requires": [
@@ -202,8 +194,8 @@
         "label": "Recurrent Neural Network"
       },
       {
-        "id": "urn:ngm:class:small-language-model",
-        "label": "Small Language Model"
+        "id": "urn:ngm:class:small-language-models",
+        "label": "Small Language Models"
       }
     ],
     "bridgesTo": [
@@ -252,10 +244,6 @@
       {
         "id": "urn:ngm:class:prompt-engineering",
         "label": "Prompt Engineering"
-      },
-      {
-        "id": "urn:ngm:class:tokenization",
-        "label": "Tokenisation"
       }
     ],
     "supports": [],
@@ -285,14 +273,6 @@
       {
         "id": "urn:ngm:class:hallucination",
         "label": "Hallucination"
-      },
-      {
-        "id": "urn:ngm:class:mixture-of-experts",
-        "label": "Mixture of Experts"
-      },
-      {
-        "id": "urn:ngm:class:constitutional-ai",
-        "label": "Constitutional AI"
       }
     ]
   },
@@ -326,11 +306,6 @@
       "id": "urn:ngm:class:pre-trained-model",
       "label": "Pre-Trained Model",
       "slug": "pre-trained-model"
-    },
-    {
-      "id": "urn:ngm:class:machine-learning-discipline-models",
-      "label": "Machine Learning Models",
-      "slug": "machine-learning-discipline-models"
     },
     {
       "id": "urn:ngm:class:model",
@@ -587,7 +562,7 @@
         "label": "Domain Adaptation"
       },
       {
-        "id": "urn:ngm:class:lo-ra-fine-tuning",
+        "id": "urn:ngm:class:low-rank-adaptation",
         "label": "LoRA Fine-Tuning"
       },
       {
@@ -625,8 +600,8 @@
         "label": "Prompt Engineering"
       },
       {
-        "id": "urn:ngm:class:decentralized-ai",
-        "label": "Decentralized AI"
+        "id": "urn:ngm:class:decentralised-ai",
+        "label": "Decentralised Ai"
       },
       {
         "id": "urn:ngm:class:federated-learning",
@@ -655,8 +630,8 @@
         "label": "NIST AI Standards"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -838,10 +813,6 @@
       "label": "Gradient Descent"
     },
     {
-      "slug": "large-language-models",
-      "label": "Large Language Models"
-    },
-    {
       "slug": "lightning-network",
       "label": "Lightning Network"
     },
@@ -850,8 +821,8 @@
       "label": "Machine Learning"
     },
     {
-      "slug": "model-parameters",
-      "label": "Model Parameters"
+      "slug": "parameter",
+      "label": "Parameter"
     },
     {
       "slug": "multi-head-attention",
@@ -902,7 +873,7 @@
       "label": "Training Data"
     },
     {
-      "slug": "transformer",
+      "slug": "transformer-architecture",
       "label": "Transformer"
     },
     {
@@ -912,16 +883,16 @@
   ],
   "backlinks": [
     {
-      "slug": "a2-a-protocol",
-      "label": "A2A Protocol"
-    },
-    {
       "slug": "aaai",
       "label": "AAAI"
     },
     {
       "slug": "ai-agent-coordination",
       "label": "AI Agent Coordination"
+    },
+    {
+      "slug": "ai-alignment",
+      "label": "AI Alignment"
     },
     {
       "slug": "ai-diagram-tools",
@@ -992,28 +963,36 @@
       "label": "Agent-to-Agent Protocol"
     },
     {
-      "slug": "agent2-agent-protocol-google-2025",
-      "label": "Agent2Agent Protocol (Google 2025)"
+      "slug": "agent",
+      "label": "Agent"
+    },
+    {
+      "slug": "agent2-agent-protocol",
+      "label": "Agent2Agent Protocol"
     },
     {
       "slug": "agentic-internet",
       "label": "Agentic Internet"
     },
     {
-      "slug": "agents",
-      "label": "Agents"
+      "slug": "answer-set-programming",
+      "label": "Answer Set Programming"
     },
     {
-      "slug": "alignment",
-      "label": "Alignment"
+      "slug": "artificial-life",
+      "label": "Artificial Life"
     },
     {
-      "slug": "attention",
-      "label": "Attention"
+      "slug": "attention-mechanism",
+      "label": "Attention Mechanism"
     },
     {
       "slug": "audio-synthesis",
       "label": "Audio Synthesis"
+    },
+    {
+      "slug": "bertscore",
+      "label": "BERTScore"
     },
     {
       "slug": "blip-2-captioner",
@@ -1030,6 +1009,14 @@
     {
       "slug": "bayesian-optimisation",
       "label": "Bayesian Optimisation"
+    },
+    {
+      "slug": "behavioural-science",
+      "label": "Behavioural Science"
+    },
+    {
+      "slug": "bi-encoder",
+      "label": "Bi-Encoder"
     },
     {
       "slug": "bias-in-large-language-models",
@@ -1100,6 +1087,10 @@
       "label": "CrewAI"
     },
     {
+      "slug": "cross-lingual-transfer",
+      "label": "Cross-Lingual Transfer"
+    },
+    {
       "slug": "cross-modal-conditioning",
       "label": "Cross-Modal Conditioning"
     },
@@ -1136,24 +1127,76 @@
       "label": "Deep Reinforcement Learning"
     },
     {
+      "slug": "differentiated-instruction",
+      "label": "Differentiated Instruction"
+    },
+    {
+      "slug": "distribution-shift",
+      "label": "Distribution Shift"
+    },
+    {
+      "slug": "etsi-isg-eni",
+      "label": "ETSI ISG ENI"
+    },
+    {
+      "slug": "empirical-risk-minimisation",
+      "label": "Empirical Risk Minimisation"
+    },
+    {
+      "slug": "energy-based-model",
+      "label": "Energy-Based Model"
+    },
+    {
+      "slug": "feature-representation",
+      "label": "Feature Representation"
+    },
+    {
       "slug": "feed-forward-network",
       "label": "Feed Forward Network"
+    },
+    {
+      "slug": "form-based-interface",
+      "label": "Form-Based Interface"
     },
     {
       "slug": "function-calling",
       "label": "Function Calling"
     },
     {
-      "slug": "harness-configuration-packs",
-      "label": "Harness Configuration Packs"
+      "slug": "helm",
+      "label": "HELM"
     },
     {
       "slug": "harness-configuration-packs",
       "label": "Harness Configuration Packs"
+    },
+    {
+      "slug": "healthcare-triage",
+      "label": "Healthcare Triage"
+    },
+    {
+      "slug": "human-authored-content",
+      "label": "Human-Authored Content"
     },
     {
       "slug": "ide-coding-agents",
       "label": "IDE Coding Agents"
+    },
+    {
+      "slug": "ieee-cig",
+      "label": "IEEE CIG"
+    },
+    {
+      "slug": "knowledge-grounding",
+      "label": "Knowledge Grounding"
+    },
+    {
+      "slug": "knowledge-work-augmentation",
+      "label": "Knowledge Work Augmentation"
+    },
+    {
+      "slug": "kubeflow",
+      "label": "Kubeflow"
     },
     {
       "slug": "lang-chain",
@@ -1164,8 +1207,32 @@
       "label": "Language Modeling"
     },
     {
+      "slug": "laplace-approximation",
+      "label": "Laplace Approximation"
+    },
+    {
       "slug": "lightning-and-similar-l2",
       "label": "Lightning and Similar L2"
+    },
+    {
+      "slug": "linguistics",
+      "label": "Linguistics"
+    },
+    {
+      "slug": "metr",
+      "label": "METR"
+    },
+    {
+      "slug": "ms-marco",
+      "label": "MS MARCO"
+    },
+    {
+      "slug": "mainframe-computing",
+      "label": "Mainframe Computing"
+    },
+    {
+      "slug": "mathematics",
+      "label": "Mathematics"
     },
     {
       "slug": "meta-llama-model-family",
@@ -1174,6 +1241,10 @@
     {
       "slug": "microsoft-copilot",
       "label": "Microsoft Copilot"
+    },
+    {
+      "slug": "minizinc",
+      "label": "MiniZinc"
     },
     {
       "slug": "model-context-protocol",
@@ -1188,16 +1259,108 @@
       "label": "Multimodal Model"
     },
     {
-      "slug": "nostr-protocol",
-      "label": "Nostr Protocol"
+      "slug": "nccl",
+      "label": "NCCL"
+    },
+    {
+      "slug": "negative-log-likelihood",
+      "label": "Negative Log-Likelihood"
+    },
+    {
+      "slug": "neural-information-retrieval",
+      "label": "Neural Information Retrieval"
+    },
+    {
+      "slug": "nostr",
+      "label": "Nostr"
+    },
+    {
+      "slug": "opaque-ai",
+      "label": "Opaque AI"
+    },
+    {
+      "slug": "openreview",
+      "label": "OpenReview"
+    },
+    {
+      "slug": "openvino",
+      "label": "OpenVINO"
+    },
+    {
+      "slug": "parametric-knowledge",
+      "label": "Parametric Knowledge"
     },
     {
       "slug": "personal-agent-runtimes",
       "label": "Personal Agent Runtimes"
     },
     {
+      "slug": "rouge",
+      "label": "ROUGE"
+    },
+    {
+      "slug": "residual-vector-quantisation",
+      "label": "Residual Vector Quantisation"
+    },
+    {
+      "slug": "response-generation",
+      "label": "Response Generation"
+    },
+    {
       "slug": "robot-operating-system",
       "label": "Robot Operating System"
+    },
+    {
+      "slug": "swe-bench",
+      "label": "SWE-bench"
+    },
+    {
+      "slug": "self-reflection",
+      "label": "Self-Reflection"
+    },
+    {
+      "slug": "semantic-role-labelling",
+      "label": "Semantic Role Labelling"
+    },
+    {
+      "slug": "sentence-transformers",
+      "label": "Sentence Transformers"
+    },
+    {
+      "slug": "sequential-decision-making",
+      "label": "Sequential Decision Making"
+    },
+    {
+      "slug": "shadow-it",
+      "label": "Shadow IT"
+    },
+    {
+      "slug": "situated-cognition",
+      "label": "Situated Cognition"
+    },
+    {
+      "slug": "social-simulation",
+      "label": "Social Simulation"
+    },
+    {
+      "slug": "spam-filtering",
+      "label": "Spam Filtering"
+    },
+    {
+      "slug": "static-inference-pipeline",
+      "label": "Static Inference Pipeline"
+    },
+    {
+      "slug": "supervised-automation",
+      "label": "Supervised Automation"
+    },
+    {
+      "slug": "synthid",
+      "label": "SynthID"
+    },
+    {
+      "slug": "trec-deep-learning-track",
+      "label": "TREC Deep Learning Track"
     },
     {
       "slug": "text-generation",
@@ -1208,20 +1371,32 @@
       "label": "Token Cost"
     },
     {
-      "slug": "transformer",
-      "label": "Transformer"
+      "slug": "traditional-classroom-instruction",
+      "label": "Traditional Classroom Instruction"
     },
     {
-      "slug": "transformer",
-      "label": "Transformer"
-    },
-    {
-      "slug": "transformers",
-      "label": "Transformers"
+      "slug": "transformer-architecture",
+      "label": "Transformer Architecture"
     },
     {
       "slug": "web-assembly",
       "label": "WebAssembly"
+    },
+    {
+      "slug": "webdriver-bidi",
+      "label": "WebDriver BiDi"
+    },
+    {
+      "slug": "word-sense-disambiguation",
+      "label": "Word Sense Disambiguation"
+    },
+    {
+      "slug": "word2vec",
+      "label": "Word2Vec"
+    },
+    {
+      "slug": "zero-redundancy-optimiser",
+      "label": "ZeRO Redundancy Optimiser"
     },
     {
       "slug": "x402-and-l402-payment-protocols",
@@ -1232,5 +1407,152 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1706.03762"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1810.04805"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1910.10683"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2005.14165"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1508.07909"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2104.09864"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2309.06180"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2001.08361"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2203.15556"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2203.02155"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2305.18290"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2212.08073"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2106.09685"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2401.04088"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2201.11903"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2501.12948"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2206.07682"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2304.15004"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2005.11401"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://durabilitycurve.com/chart/releases/2026-11/"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://mungomash.com/ai/models/"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2202.03629"
+    },
+    {
+      "id": "24",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "25",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/guidelines-gpai-providers"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://www.progress.com/data-platform/insights/eu-ai-act"
+    },
+    {
+      "id": "27",
+      "rel": "standard",
+      "resource": "https://www.nist.gov/itl/ai-risk-management-framework"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1810.03993"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1803.09010"
+    }
+  ]
 }

@@ -58,16 +58,12 @@
         "label": "Digital Wallet"
       },
       {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       },
       {
         "id": "urn:ngm:class:spatial-computing",
         "label": "Spatial Computing"
-      },
-      {
-        "id": "urn:ngm:class:spatial-computing-paradigm",
-        "label": "Spatial Computing Paradigm"
       }
     ],
     "enables": [
@@ -90,8 +86,8 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:nft-standards",
-        "label": "NFT Standards"
+        "id": "urn:ngm:class:nft-standard",
+        "label": "NFT Standard"
       },
       {
         "id": "urn:ngm:class:land-registry",
@@ -246,8 +242,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       }
     ],
     "contrastsWith": [

@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Multi-stage governance workflow mechanism enabling DAO community members to initiate, discuss, deliberate, vote upon, and execute protocol changes through structured processes that combine off-chain deliberation (forums, governance calls), cryptographic signalling via off-chain snapshot votes, and binding on-chain execution through smart contracts, with threshold requirements (token holdings, quorum) balancing permissionless participation against governance efficiency.",
+  "definition": "A proposal system is the staged procedure by which members of a decentralised autonomous organisation submit, discuss, vote on and execute changes to a protocol or its treasury. It typically chains off-chain deliberation, a gasless signalling vote and a binding on-chain vote whose approved actions are carried out by smart contracts after a mandatory delay. Thresholds on proposing, quorum and delegation balance open participation against spam, capture and decision speed.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:bc-governance-and-regulation",
@@ -122,8 +122,8 @@
         "label": "Tally Governance"
       },
       {
-        "id": "urn:ngm:class:multisig-wallet",
-        "label": "Multisig Wallet"
+        "id": "urn:ngm:class:multi-signature-wallet",
+        "label": "Multi-Signature Wallet"
       }
     ],
     "supports": [
@@ -194,6 +194,10 @@
     ],
     "requires": [
       {
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
+      },
+      {
         "id": "urn:ngm:class:cryptographic-hash-function",
         "label": "Cryptographic Hash Function"
       },
@@ -202,14 +206,34 @@
         "label": "Distributed Consensus"
       },
       {
+        "id": "urn:ngm:class:immutability",
+        "label": "Immutability"
+      },
+      {
+        "id": "urn:ngm:class:network-node",
+        "label": "Network Node"
+      },
+      {
+        "id": "urn:ngm:class:node",
+        "label": "Node"
+      },
+      {
         "id": "urn:ngm:class:peer-to-peer-network",
         "label": "Peer-to-Peer Network"
       }
     ],
     "enables": [
       {
+        "id": "urn:ngm:class:blockchain-provenance",
+        "label": "Blockchain Provenance"
+      },
+      {
         "id": "urn:ngm:class:cryptocurrency",
         "label": "Cryptocurrency"
+      },
+      {
+        "id": "urn:ngm:class:decentralised-autonomous-organisation",
+        "label": "Decentralised Autonomous Organisation"
       },
       {
         "id": "urn:ngm:class:decentralised-finance",
@@ -220,30 +244,88 @@
         "label": "Digital Asset"
       },
       {
-        "id": "urn:ngm:class:supply-chain-transparency",
-        "label": "Supply Chain Transparency"
+        "id": "urn:ngm:class:nft",
+        "label": "NFT"
       },
       {
-        "id": "urn:ngm:class:token-economics",
-        "label": "Token Economics"
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
+      },
+      {
+        "id": "urn:ngm:class:supply-chain-transparency",
+        "label": "Supply Chain Transparency"
+      }
+    ],
+    "contrastsWith": [
+      {
+        "id": "urn:ngm:class:centralised-database",
+        "label": "Centralised Database"
+      },
+      {
+        "id": "urn:ngm:class:traditional-financial-system",
+        "label": "Traditional Financial System"
       }
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:ai-energy-optimisation",
         "label": "AI Energy Optimisation"
       },
       {
+        "id": "urn:ngm:class:digital-identity",
+        "label": "Digital Identity"
+      },
+      {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
       },
       {
+        "id": "urn:ngm:class:federated-learning",
+        "label": "Federated Learning"
+      },
+      {
+        "id": "urn:ngm:class:supply-chain-management",
+        "label": "Supply Chain Management"
+      },
+      {
         "id": "urn:ngm:class:telecollaboration",
         "label": "Telecollaboration"
+      }
+    ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
+      },
+      {
+        "id": "urn:ngm:class:cryptographic-hash",
+        "label": "Cryptographic Hash"
+      },
+      {
+        "id": "urn:ngm:class:digital-signature",
+        "label": "Digital Signature"
+      },
+      {
+        "id": "urn:ngm:class:merkle-tree",
+        "label": "Merkle Tree"
+      },
+      {
+        "id": "urn:ngm:class:peer-to-peer-network",
+        "label": "Peer-to-Peer Network"
+      },
+      {
+        "id": "urn:ngm:class:public-key-cryptography",
+        "label": "Public Key Cryptography"
+      }
+    ],
+    "standardizedBy": [
+      {
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
       }
     ],
     "relatedTo": [
@@ -258,6 +340,26 @@
       {
         "id": "urn:ngm:class:regulatory-technology",
         "label": "Regulatory Technology"
+      },
+      {
+        "id": "urn:ngm:class:bitcoin",
+        "label": "Bitcoin"
+      },
+      {
+        "id": "urn:ngm:class:blockchain-interoperability",
+        "label": "Blockchain Interoperability"
+      },
+      {
+        "id": "urn:ngm:class:cryptocurrency",
+        "label": "Cryptocurrency"
+      },
+      {
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
+      },
+      {
+        "id": "urn:ngm:class:ethereum",
+        "label": "Ethereum"
       }
     ]
   },
@@ -275,28 +377,12 @@
       "label": "BC-0142-smart-contract"
     },
     {
-      "slug": "bc-0142-smart-contract",
-      "label": "BC-0142-smart-contract"
-    },
-    {
-      "slug": "bc-0461-decentralized-autonomous-organization",
-      "label": "BC-0461-decentralized-autonomous-organization"
-    },
-    {
       "slug": "bc-0461-decentralized-autonomous-organization",
       "label": "BC-0461-decentralized-autonomous-organization"
     },
     {
       "slug": "bc-0462-on-chain-voting",
       "label": "BC-0462-on-chain-voting"
-    },
-    {
-      "slug": "bc-0462-on-chain-voting",
-      "label": "BC-0462-on-chain-voting"
-    },
-    {
-      "slug": "bc-0463-governance-token",
-      "label": "BC-0463-governance-token"
     },
     {
       "slug": "bc-0463-governance-token",
@@ -359,10 +445,6 @@
       "label": "OnChainVoting"
     },
     {
-      "slug": "on-chain-voting",
-      "label": "OnChainVoting"
-    },
-    {
       "slug": "smart-contract",
       "label": "SmartContract"
     }
@@ -397,5 +479,132 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://docs.openzeppelin.com/contracts/5.x/api/governance"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://docs.openzeppelin.com/contracts/4.x/governance"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://docs.compound.xyz/v2/governance/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://docs.snapshot.box/faq"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://github.com/snapshot-labs/snapshot-docs/tree/master"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://docs.ipfs.tech/case-studies/snapshot/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://developers.uniswap.org/docs/ecosystem/governance/governance-process"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.comp.xyz/t/governor-bravo-proposal/1384"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://caper.network/wiki/daos/lending/compound-dao"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://gov.uniswap.org/t/community-governance-process/7732"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://gov.uniswap.org/t/rfc-community-governance-process-changes/18060"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://gov.uniswap.org/t/rfc-governance-logistics-improvements/25737/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://vote.uniswapfoundation.org/proposals/93"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://bravenewcoin.com/insights/uniswap-executes-100-million-uni-token-burn-after-governance-approval"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://aave.com/docs/ecosystem/governance"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://github.com/aave-dao/aave-governance-v3/blob/main/docs/overview.md"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://governance.aave.com/t/bgd-aave-governance-v3-activation-plan/14993"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.sec.gov/Archives/edgar/data/1389545/000143774926031972/ex_1016832.htm"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://upgrademkrtosky.skyeco.com/"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://developers.skyeco.com/guides/sky/token-governance-upgrade/protocol-participants/"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://vote.sky.money/polling"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://gov.optimism.io/t/futarchy-v1-preliminary-findings/10062"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://gov.optimism.io/t/joint-house-community-calls-summaries-season-7/9650"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://www.merklescience.com/blog/hack-track-analysis-of-beanstalk-flash-loan-attack"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://www.certik.com/blog/revisiting-beanstalk-farms-exploit"
+    }
+  ]
 }

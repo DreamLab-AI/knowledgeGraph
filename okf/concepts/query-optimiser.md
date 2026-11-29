@@ -26,7 +26,6 @@ supports:
 partOf:
   - urn:ngm:class:database-management-system
 relatedTo:
-  - urn:ngm:class:query-engine
   - urn:ngm:class:database
   - urn:ngm:class:caching
   - urn:ngm:class:postgre-sql

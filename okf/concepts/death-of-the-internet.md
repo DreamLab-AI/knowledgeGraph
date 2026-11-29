@@ -4,7 +4,7 @@ type: Class
 title: Death of the Internet
 resource: urn:ngm:class:death-of-the-internet
 domain: artificial-intelligence
-description: Death of the Internet is a concept cluster in the ics-society and Media Theory domains capturing the convergent degradation of the public World Wide Web as a space for authentic human knowledge-exchange, discovery, and democratic discourse.
+description: Death of the Internet is an umbrella term for a cluster of mutually reinforcing trends that are said to be turning the public web from a space of human exchange into one dominated by automated traffic, synthetic content and extractive platform economics. It covers the dead internet theory, platform decay, model collapse, the closing of the open data commons and the retreat of human communities int
 maturity: established
 quality: 0.52
 is-a:
@@ -25,6 +25,7 @@ hasPart:
   - urn:ngm:class:bot-traffic
   - urn:ngm:class:dark-forest-theory
   - urn:ngm:class:background-tokens
+  - urn:ngm:class:api-monetisation
 requires:
   - urn:ngm:class:content-provenance
   - urn:ngm:class:platform-accountability
@@ -53,7 +54,6 @@ implements:
   - urn:ngm:class:c2-pa-content-credentials
   - urn:ngm:class:online-safety-act-2023
   - urn:ngm:class:c2-pa-standard
-  - urn:ngm:class:c2-pa-content-credentials
   - urn:ngm:class:robots-txt-enforcement
   - urn:ngm:class:api-rate-limiting
 contrastsWith:
@@ -68,13 +68,12 @@ bridgesTo:
   - urn:ngm:class:governance
 uses:
   - urn:ngm:class:programmatic-advertising
-  - urn:ngm:class:recommendation-systems
+  - urn:ngm:class:recommendation-system
   - urn:ngm:class:social-media-platform-infrastructure
-  - urn:ngm:class:agents
+  - urn:ngm:class:agent
   - urn:ngm:class:ai-scrapers
   - urn:ngm:class:deepfakes-and-fraudulent-content
   - urn:ngm:class:large-language-model
-  - urn:ngm:class:social-media-platform-infrastructure
 supports:
   - urn:ngm:class:activity-pub
   - urn:ngm:class:blockchain-attestation
@@ -88,14 +87,14 @@ standardizedBy:
   - urn:ngm:class:gdpr
   - urn:ngm:class:ietf
   - urn:ngm:class:ofcom
-  - urn:ngm:class:uk-online-safety-act
+  - urn:ngm:class:online-safety-act-2023
   - urn:ngm:class:world-wide-web-consortium
   - urn:ngm:class:eu-ai-act
   - urn:ngm:class:dsa
 relatedTo:
   - urn:ngm:class:agentic-internet
-  - urn:ngm:class:agents
-  - urn:ngm:class:ai-risks
+  - urn:ngm:class:agent
+  - urn:ngm:class:ai-risk
   - urn:ngm:class:ai-search
   - urn:ngm:class:bias-in-large-language-models
   - urn:ngm:class:competition-in-ai
@@ -105,20 +104,18 @@ relatedTo:
   - urn:ngm:class:traditional-mass-media-institution
   - urn:ngm:class:trust-and-safety
   - urn:ngm:class:traditional-mass-media-institution
-  - urn:ngm:class:latent-space
   - urn:ngm:class:ai-scrapers
   - urn:ngm:class:decentralised-web
   - urn:ngm:class:solid
-  - urn:ngm:class:digital-society-surveillance
   - urn:ngm:class:deepfakes-and-fraudulent-content
   - urn:ngm:class:foundation-model
   - urn:ngm:class:large-language-model
   - urn:ngm:class:ai-companions
-  - urn:ngm:class:surveillance-capitalism
   - urn:ngm:class:carbon-footprint-measurement
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:ai-governance
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Death of the Internet
 
-Death of the Internet is a concept cluster in the ics-society and Media Theory domains capturing the convergent degradation of the public World Wide Web as a space for authentic human knowledge-exchange, discovery, and democratic discourse.
+Death of the Internet is an umbrella term for a cluster of mutually reinforcing trends that are said to be turning the public web from a space of human exchange into one dominated by automated traffic, synthetic content and extractive platform economics. It covers the dead internet theory, platform decay, model collapse, the closing of the open data commons and the retreat of human communities into private spaces. It is a descriptive framework, not a settled technical or legal category.

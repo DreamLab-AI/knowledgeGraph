@@ -40,18 +40,6 @@
         "label": "Swap Smart Contract"
       },
       {
-        "id": "urn:ngm:class:smart-contract",
-        "label": "Swap Smart Contract"
-      },
-      {
-        "id": "urn:ngm:class:transaction",
-        "label": "Atomic Transaction"
-      },
-      {
-        "id": "urn:ngm:class:verification",
-        "label": "Asset Verification"
-      },
-      {
         "id": "urn:ngm:class:exchange-agreement",
         "label": "Exchange Agreement"
       }
@@ -72,10 +60,6 @@
       {
         "id": "urn:ngm:class:nft-ownership-proof",
         "label": "NFT Ownership Proof"
-      },
-      {
-        "id": "urn:ngm:class:gas-fee",
-        "label": "Gas Fee Payment"
       }
     ],
     "enables": [
@@ -258,8 +242,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       }
     ],
     "contrastsWith": [

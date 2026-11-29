@@ -18,10 +18,9 @@ requires:
 enables:
   - urn:ngm:class:energy-efficiency
   - urn:ngm:class:model-based-control
-  - urn:ngm:class:energy-efficiency
   - urn:ngm:class:wear-prediction
 bridgesTo:
-  - urn:ngm:class:ai-agent-system
+  - urn:ngm:class:ai-agent
 partOf:
   - urn:ngm:class:joint-mechanics
   - urn:ngm:class:energy-dissipation

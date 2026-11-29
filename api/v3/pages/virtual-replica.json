@@ -263,10 +263,6 @@
         "label": "Spatial Computing"
       },
       {
-        "id": "urn:ngm:class:spatial-computing-paradigm",
-        "label": "Spatial Computing Paradigm"
-      },
-      {
         "id": "urn:ngm:class:computer-vision",
         "label": "Computer Vision"
       },
@@ -285,6 +281,10 @@
       {
         "id": "urn:ngm:class:hand-tracking",
         "label": "Hand Tracking"
+      },
+      {
+        "id": "urn:ngm:class:haptic-feedback",
+        "label": "Haptic Feedback"
       }
     ],
     "supports": [

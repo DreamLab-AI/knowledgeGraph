@@ -4,7 +4,7 @@ type: Class
 title: Cryptographic Hash Function
 resource: urn:ngm:class:cryptographic-hash-function
 domain: security
-description: "A cryptographic hash function is a deterministic, one-way algorithm that maps an input of arbitrary length to a fixed-size digest (typically 160–512 bits), satisfying three core security properties: preimage resistance (infeasibility of recovering input from digest), second-preimage resistance (infeasibility of finding a distinct input that maps to the same digest as a known input), and collision "
+description: A cryptographic hash function is a deterministic algorithm that maps input of any length to a fixed-length digest and is designed so that finding an input for a given digest, a second input matching a given input's digest, or any two inputs with the same digest is computationally infeasible. It is a keyless building block of integrity checking, signatures, message authentication, key derivation, c
 maturity: mature
 quality: 0.75
 is-a:
@@ -31,7 +31,6 @@ bridgesTo:
   - urn:ngm:class:post-quantum-cryptography
   - urn:ngm:class:verifiable-credentials
   - urn:ngm:class:decentralised-identifier
-  - urn:ngm:class:verifiable-credentials
 uses:
   - urn:ngm:class:sha-256
   - urn:ngm:class:keccak-256
@@ -48,9 +47,9 @@ standardizedBy:
 relatedTo:
   - urn:ngm:class:hmac
   - urn:ngm:class:key-derivation-function
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Cryptographic Hash Function
 
-A cryptographic hash function is a deterministic, one-way algorithm that maps an input of arbitrary length to a fixed-size digest (typically 160–512 bits), satisfying three core security properties: preimage resistance (infeasibility of recovering input from digest), second-preimage resistance (infeasibility of finding a distinct input that maps to the same digest as a known input), and collision resistance (infeasibility of finding any two distinct inputs that share a digest). These properties make hash functions foundational primitives for data integrity verification, digital signatures, message authentication codes, and proof-of-work consensus. Widely deployed algorithms include SHA-256 (Bitcoin), Keccak-256 (Ethereum), BLAKE2, and SHA-3 (NIST FIPS 202); Grover's algorithm on quantum hardware reduces effective security by half, motivating ongoing standardisation of quantum-resistant alternatives by NIST.
+A cryptographic hash function is a deterministic algorithm that maps input of any length to a fixed-length digest and is designed so that finding an input for a given digest, a second input matching a given input's digest, or any two inputs with the same digest is computationally infeasible. It is a keyless building block of integrity checking, signatures, message authentication, key derivation, commitments and content addressing.

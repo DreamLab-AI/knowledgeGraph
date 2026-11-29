@@ -143,15 +143,7 @@
         "label": "Content Provenance"
       },
       {
-        "id": "urn:ngm:class:intellectual-property-rights-framework",
-        "label": "Intellectual Property"
-      },
-      {
-        "id": "urn:ngm:class:deepfakes",
-        "label": "Deepfake"
-      },
-      {
-        "id": "urn:ngm:class:intellectual-property",
+        "id": "urn:ngm:class:intellectual-property-rights",
         "label": "Intellectual Property"
       },
       {
@@ -304,6 +296,10 @@
     {
       "slug": "content-creation",
       "label": "Content Creation"
+    },
+    {
+      "slug": "human-authored-content",
+      "label": "Human-Authored Content"
     },
     {
       "slug": "unique-content-variation",

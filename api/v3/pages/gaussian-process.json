@@ -570,12 +570,28 @@
       "label": "Covariance Matrix"
     },
     {
+      "slug": "laplace-approximation",
+      "label": "Laplace Approximation"
+    },
+    {
+      "slug": "marginal-likelihood",
+      "label": "Marginal Likelihood"
+    },
+    {
+      "slug": "numpyro",
+      "label": "NumPyro"
+    },
+    {
       "slug": "particle-filter",
       "label": "Particle Filter"
     },
     {
       "slug": "probabilistic-model",
       "label": "Probabilistic Model"
+    },
+    {
+      "slug": "pymc",
+      "label": "PyMC"
     },
     {
       "slug": "stochastic-process",

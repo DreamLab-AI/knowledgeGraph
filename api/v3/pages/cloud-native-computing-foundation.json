@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "The Cloud Native Computing Foundation (CNCF) is a vendor-neutral, open-source foundation hosted by the Linux Foundation that stewards critical cloud-native projects such as Kubernetes, Prometheus and Envoy. It defines and promotes the cloud-native computing model based on containers, microservices and declarative orchestration. The CNCF maintains a graduated project lifecycle (sandbox, incubating, graduated) and coordinates the wider ecosystem through events, certification programmes and a technical oversight committee.",
+  "definition": "The Cloud Native Computing Foundation (CNCF) is a vendor-neutral open-source foundation, part of the Linux Foundation, that hosts cloud-native infrastructure projects such as Kubernetes, Prometheus, Envoy and OpenTelemetry. It provides neutral governance, trademark and legal stewardship, a staged project-maturity process, community events and certification programmes, so that competing vendors and end users can collaborate on shared software without any one company controlling its direction.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:linux-foundation",
@@ -63,8 +63,8 @@
         "label": "Cloud-Native Applications"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:open-source-software",
@@ -89,8 +89,8 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:standards-organization",
-        "label": "Standards Organization"
+        "id": "urn:ngm:class:standards-body",
+        "label": "Standards Body"
       },
       {
         "id": "urn:ngm:class:artificial-intelligence",
@@ -127,8 +127,8 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:standards-organization",
-        "label": "Standards Organization"
+        "id": "urn:ngm:class:standards-body",
+        "label": "Standards Body"
       }
     ],
     "partOf": [
@@ -323,6 +323,10 @@
         "label": "IP Stewardship"
       },
       {
+        "id": "urn:ngm:class:artificial-intelligence",
+        "label": "Artificial Intelligence"
+      },
+      {
         "id": "urn:ngm:class:open-governance",
         "label": "Open Governance"
       }
@@ -383,6 +387,12 @@
         "label": "Governance"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:linux-kernel",
@@ -427,8 +437,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -463,6 +473,10 @@
         "label": "Standardization Bodies"
       },
       {
+        "id": "urn:ngm:class:ai-governance-and-ethics",
+        "label": "AI Governance and Ethics"
+      },
+      {
         "id": "urn:ngm:class:certification-scheme",
         "label": "Certification Scheme"
       },
@@ -473,19 +487,11 @@
       {
         "id": "urn:ngm:class:industry-consortium",
         "label": "Industry Consortium"
-      },
-      {
-        "id": "urn:ngm:class:policy-framework",
-        "label": "Policy Framework"
       }
     ]
   },
   "wikilinks": [],
   "backlinks": [
-    {
-      "slug": "api-gateway",
-      "label": "API Gateway"
-    },
     {
       "slug": "api-gateway",
       "label": "API Gateway"
@@ -505,11 +511,72 @@
     {
       "slug": "edge-computing",
       "label": "Edge Computing"
+    },
+    {
+      "slug": "kubeflow",
+      "label": "Kubeflow"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.cncf.io/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.cncf.io/announcements/2026/03/24/cncf-nearly-doubles-certified-kubernetes-ai-platforms/"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.cncf.io/projects/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.cncf.io/projects/kubernetes/"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.cncf.io/wp-content/uploads/2026/03/cncf_ar25_033126a.pdf"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.cncf.io/announcements/2026/11/10/cncf-hits-major-milestones-with-global-community-growth-record-industry-investment-and-a-new-generation-of-projects-to-build-ai-systems-in-production/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.cncf.io/announcements/2026/08/17/cncf-announces-kubeflows-graduation-solidifying-the-standard-for-cloud-native-ai-operations/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.cncf.io/announcements/2026/11/10/cloud-native-computing-foundation-announces-kubevirt-graduation/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.cncf.io/wp-content/uploads/2026/04/KCEU26-Transparency-Report.pdf"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.cncf.io/wp-content/uploads/2025/04/cncf_annual_survey24_031225a.pdf"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.cncf.io/announcements/2026/01/20/kubernetes-established-as-the-de-facto-operating-system-for-ai-as-production-use-hits-82-in-2025-cncf-annual-cloud-native-survey/"
+    }
+  ]
 }

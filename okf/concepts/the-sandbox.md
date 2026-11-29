@@ -15,7 +15,7 @@ requires:
   - urn:ngm:class:ethereum
   - urn:ngm:class:smart-contract
   - urn:ngm:class:cryptocurrency-wallet
-  - urn:ngm:class:non-fungible-token
+  - urn:ngm:class:nft
 enables:
   - urn:ngm:class:asset-tokenisation
   - urn:ngm:class:blockchain-gaming

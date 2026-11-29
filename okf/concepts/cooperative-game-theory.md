@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Cooperative Game Theory
 resource: urn:ngm:class:cooperative-game-theory
-domain: ai
+domain: artificial-intelligence
 description: Cooperative game theory is the branch of game theory that studies how groups of agents can form coalitions and how the value they jointly create should be divided among members. Rather than focusing on individual strategies, it analyses solution concepts such as the core and the Shapley value that capture fair or stable allocations of collective payoff. Its allocation principles underpin applicati
 maturity: established
 quality: 0.62
@@ -31,7 +31,6 @@ supports:
 partOf:
   - urn:ngm:class:game-theory
 relatedTo:
-  - urn:ngm:class:game-theory
   - urn:ngm:class:social-choice-theory
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---

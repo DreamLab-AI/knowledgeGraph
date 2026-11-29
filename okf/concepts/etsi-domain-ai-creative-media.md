@@ -4,18 +4,16 @@ type: Class
 title: ETSI Domain AI + Creative Media
 resource: urn:ngm:class:etsi-domain-ai-creative-media
 domain: artificial-intelligence
-description: Cross-domain marker for metaverse components that combine artificial intelligence capabilities with creative media applications such as generative content, procedural generation, and AI-assisted authoring.
+description: "ETSI Domain AI + Creative Media is a cross-domain marker in the vault's ETSI metaverse taxonomy. It tags standards, specifications and technical reports that concern artificial intelligence generating, transforming, labelling or governing creative media such as images, video, audio, 3D assets and avatars. It sits between ETSI Domain AI and ETSI Domain: Creative Media, and its content is mostly ETS"
 maturity: established
 quality: 0.35
 is-a:
   - urn:ngm:class:ai-research-area
   - urn:ngm:class:etsi-domain-ai
-  - urn:ngm:class:creativemediadomain
-  - urn:ngm:class:computationandintelligencedomain
 hasPart:
   - urn:ngm:class:generative-content-classification
   - urn:ngm:class:ai-art-categorization
-  - urn:ngm:class:procedural-content-generation
+  - urn:ngm:class:procedural-generation
   - urn:ngm:class:ai-assisted-authoring
   - urn:ngm:class:digital-content-creation
 requires:
@@ -36,7 +34,6 @@ enables:
   - urn:ngm:class:audio-synthesis
 dependsOn:
   - urn:ngm:class:etsi-domain-ai
-  - urn:ngm:class:creativemediadomain
   - urn:ngm:class:generative-ai
   - urn:ngm:class:deep-learning
   - urn:ngm:class:computer-vision
@@ -84,9 +81,9 @@ relatedTo:
   - urn:ngm:class:prompt-engineering
   - urn:ngm:class:deep-generative-model
   - urn:ngm:class:metaverse
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # ETSI Domain AI + Creative Media
 
-Cross-domain marker for metaverse components that combine artificial intelligence capabilities with creative media applications such as generative content, procedural generation, and AI-assisted authoring.
+ETSI Domain AI + Creative Media is a cross-domain marker in the vault's ETSI metaverse taxonomy. It tags standards, specifications and technical reports that concern artificial intelligence generating, transforming, labelling or governing creative media such as images, video, audio, 3D assets and avatars. It sits between ETSI Domain AI and ETSI Domain: Creative Media, and its content is mostly ETSI's AI security work, the EU transparency rules for synthetic content, provenance standards and edge deployment.

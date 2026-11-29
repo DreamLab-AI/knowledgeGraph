@@ -20,10 +20,6 @@
     {
       "id": "urn:ngm:class:agent-memory",
       "label": "Agent Memory"
-    },
-    {
-      "id": "urn:ngm:class:agentmemory",
-      "label": "AgentMemory"
     }
   ],
   "entityType": "Class",
@@ -36,10 +32,6 @@
       {
         "id": "urn:ngm:class:agentic-workflow",
         "label": "Agentic Workflow"
-      },
-      {
-        "id": "urn:ngm:class:agenticworkflow",
-        "label": "AgenticWorkflow"
       }
     ],
     "dependsOn": [],
@@ -50,10 +42,6 @@
       {
         "id": "urn:ngm:class:data-persistence",
         "label": "Data Persistence"
-      },
-      {
-        "id": "urn:ngm:class:datapersistence",
-        "label": "DataPersistence"
       }
     ],
     "supports": [],
@@ -62,20 +50,12 @@
       {
         "id": "urn:ngm:class:context-management",
         "label": "Context Management"
-      },
-      {
-        "id": "urn:ngm:class:contextmanagement",
-        "label": "ContextManagement"
       }
     ],
     "relatedTo": [
       {
         "id": "urn:ngm:class:memory-store",
         "label": "Memory Store"
-      },
-      {
-        "id": "urn:ngm:class:memorystore",
-        "label": "MemoryStore"
       }
     ]
   },
@@ -144,11 +124,6 @@
       "id": "urn:ngm:class:ai-research-area",
       "label": "AI Research Area",
       "slug": "ai-research-area"
-    },
-    {
-      "id": "urn:ngm:class:complex-systems-science",
-      "label": "Complex Systems Science",
-      "slug": "complex-systems-science"
     },
     {
       "id": "urn:ngm:class:complexity-science",
@@ -258,12 +233,12 @@
         "label": "Working Memory"
       },
       {
-        "id": "urn:ngm:class:agent-loop",
-        "label": "Agent Loop"
+        "id": "urn:ngm:class:action-execution",
+        "label": "Action Execution"
       },
       {
-        "id": "urn:ngm:class:agent-memory",
-        "label": "Agent Memory"
+        "id": "urn:ngm:class:action-executor",
+        "label": "Action Executor"
       }
     ],
     "requires": [
@@ -272,8 +247,8 @@
         "label": "Context Window"
       },
       {
-        "id": "urn:ngm:class:embeddings",
-        "label": "Embeddings"
+        "id": "urn:ngm:class:embedding",
+        "label": "Embedding"
       },
       {
         "id": "urn:ngm:class:foundation-model",
@@ -292,12 +267,12 @@
         "label": "Vector Database"
       },
       {
-        "id": "urn:ngm:class:function-calling",
-        "label": "Function Calling"
+        "id": "urn:ngm:class:action-space",
+        "label": "Action Space"
       },
       {
-        "id": "urn:ngm:class:memory-management",
-        "label": "Memory Management"
+        "id": "urn:ngm:class:api-access",
+        "label": "API Access"
       }
     ],
     "enables": [
@@ -330,8 +305,8 @@
         "label": "Task Automation"
       },
       {
-        "id": "urn:ngm:class:automated-planning",
-        "label": "Automated Planning"
+        "id": "urn:ngm:class:adaptive-behaviour",
+        "label": "Adaptive Behavior"
       }
     ],
     "dependsOn": [
@@ -340,8 +315,8 @@
         "label": "Attention Mechanism"
       },
       {
-        "id": "urn:ngm:class:embeddings",
-        "label": "Embeddings"
+        "id": "urn:ngm:class:embedding",
+        "label": "Embedding"
       },
       {
         "id": "urn:ngm:class:knowledge-graph",
@@ -382,24 +357,24 @@
         "label": "Reflexion Pattern"
       },
       {
+        "id": "urn:ngm:class:active-learning",
+        "label": "Active Learning"
+      },
+      {
+        "id": "urn:ngm:class:autonomous-behavior",
+        "label": "Autonomous Behavior"
+      },
+      {
         "id": "urn:ngm:class:belief-desire-intention",
         "label": "Belief-Desire-Intention"
       },
       {
-        "id": "urn:ngm:class:plan-and-execute",
-        "label": "Plan and Execute"
+        "id": "urn:ngm:class:decision-making",
+        "label": "Decision Making"
       },
       {
-        "id": "urn:ngm:class:tree-of-thoughts",
-        "label": "Tree of Thoughts"
-      },
-      {
-        "id": "urn:ngm:class:agent-loop",
-        "label": "Agent Loop"
-      },
-      {
-        "id": "urn:ngm:class:global-workspace-theory",
-        "label": "Global Workspace Theory"
+        "id": "urn:ngm:class:imitation-learning",
+        "label": "Imitation Learning"
       }
     ],
     "contrastsWith": [
@@ -432,8 +407,8 @@
         "label": "Rule-Based System"
       },
       {
-        "id": "urn:ngm:class:deep-learning",
-        "label": "Deep Learning"
+        "id": "urn:ngm:class:single-agent-system",
+        "label": "Single-Agent System"
       }
     ],
     "bridgesTo": [
@@ -450,24 +425,24 @@
         "label": "Tool Use"
       },
       {
-        "id": "urn:ngm:class:computer-use",
-        "label": "Computer Use"
+        "id": "urn:ngm:class:agentic-internet",
+        "label": "Agentic Internet"
       },
       {
-        "id": "urn:ngm:class:decentralised-autonomous-organisation",
-        "label": "Decentralised Autonomous Organisations"
+        "id": "urn:ngm:class:algorithmic-trading",
+        "label": "Algorithmic Trading"
       },
       {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
+        "id": "urn:ngm:class:autonomous-economic-agent",
+        "label": "Autonomous Economic Agent"
       },
       {
-        "id": "urn:ngm:class:robotic-process-automation",
-        "label": "Robotic Process Automation"
+        "id": "urn:ngm:class:autonomous-robot",
+        "label": "Autonomous Robot"
       },
       {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
+        "id": "urn:ngm:class:bitcoin-proof-of-work-protocol",
+        "label": "Bitcoin Proof-of-Work Protocol"
       }
     ],
     "uses": [
@@ -564,12 +539,12 @@
         "label": "IEEE P7001"
       },
       {
-        "id": "urn:ngm:class:siam",
-        "label": "SIAM"
+        "id": "urn:ngm:class:agent2-agent-protocol",
+        "label": "Agent2Agent Protocol"
       },
       {
-        "id": "urn:ngm:class:open-xr",
-        "label": "OpenXR"
+        "id": "urn:ngm:class:fipa-acl-2002",
+        "label": "FIPA-ACL (2002)"
       }
     ],
     "partOf": [
@@ -586,12 +561,12 @@
         "label": "Artificial Intelligence"
       },
       {
-        "id": "urn:ngm:class:complex-systems-science",
-        "label": "Complex Systems Science"
-      },
-      {
         "id": "urn:ngm:class:complexity-science",
         "label": "Complexity Science"
+      },
+      {
+        "id": "urn:ngm:class:computational-intelligence",
+        "label": "Computational Intelligence"
       },
       {
         "id": "urn:ngm:class:computational-social-science",

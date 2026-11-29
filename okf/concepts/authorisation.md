@@ -4,7 +4,7 @@ type: Class
 title: Authorisation
 resource: urn:ngm:class:authorisation
 domain: security
-description: Authorisation is the process of determining and enforcing whether an authenticated principal—user, service, or device—has the right to perform a requested action on a protected resource. It operates downstream of authentication, translating verified identity claims into permitted operations according to configured access policies. Modern authorisation frameworks encompass role-based, attribute-bas
+description: Authorisation is the process of deciding, and then enforcing, whether an authenticated principal (a person, service, device or software agent) may perform a particular action on a particular resource. It follows authentication, converting verified identity into permitted operations under an access policy. Implementations range from role, attribute and relationship models to policy engines and toke
 maturity: established
 quality: 0.74
 is-a:
@@ -12,7 +12,6 @@ is-a:
 hasPart:
   - urn:ngm:class:role-based-access-control
   - urn:ngm:class:attribute-based-access-control
-  - urn:ngm:class:access-control
   - urn:ngm:class:access-control
   - urn:ngm:class:relationship-based-access-control
 requires:
@@ -51,7 +50,7 @@ standardizedBy:
   - urn:ngm:class:oauth-2-0
   - urn:ngm:class:open-id-connect
   - urn:ngm:class:xacml
-  - urn:ngm:class:iso-iec-27001
+  - urn:ngm:class:iso-27001
 relatedTo:
   - urn:ngm:class:identity-and-access-management
   - urn:ngm:class:data-governance
@@ -59,9 +58,9 @@ relatedTo:
   - urn:ngm:class:separation-of-duties
   - urn:ngm:class:zero-trust-architecture
   - urn:ngm:class:audit
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Authorisation
 
-Authorisation is the process of determining and enforcing whether an authenticated principal—user, service, or device—has the right to perform a requested action on a protected resource. It operates downstream of authentication, translating verified identity claims into permitted operations according to configured access policies. Modern authorisation frameworks encompass role-based, attribute-based, relationship-based, and policy-as-code access control models, each balancing expressiveness with enforcement performance. Robust authorisation design underpins regulatory compliance, auditability, and the principle of least privilege across distributed digital systems.
+Authorisation is the process of deciding, and then enforcing, whether an authenticated principal (a person, service, device or software agent) may perform a particular action on a particular resource. It follows authentication, converting verified identity into permitted operations under an access policy. Implementations range from role, attribute and relationship models to policy engines and token-based delegation protocols, and failures in it are among the most common causes of serious security breaches.

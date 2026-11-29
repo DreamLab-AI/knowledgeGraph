@@ -12,17 +12,16 @@ is-a:
   - urn:ngm:class:multiformats
 hasPart:
   - urn:ngm:class:multihash
-  - urn:ngm:class:cid
+  - urn:ngm:class:content-identifier
 requires:
-  - urn:ngm:class:data-serialization
-  - urn:ngm:class:data-serialization
+  - urn:ngm:class:serialisation
 enables:
   - urn:ngm:class:content-addressing
-  - urn:ngm:class:cid
+  - urn:ngm:class:content-identifier
 implements:
   - urn:ngm:class:identifier
 bridgesTo:
-  - urn:ngm:class:cid
+  - urn:ngm:class:content-identifier
 uses:
   - urn:ngm:class:multihash
   - urn:ngm:class:content-addressing
@@ -32,7 +31,6 @@ supports:
 partOf:
   - urn:ngm:class:multiformats
 relatedTo:
-  - urn:ngm:class:multiformats
   - urn:ngm:class:ipfs
   - urn:ngm:class:libp2p
   - urn:ngm:class:filecoin

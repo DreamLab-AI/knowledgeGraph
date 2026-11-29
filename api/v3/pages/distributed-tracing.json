@@ -92,12 +92,12 @@
         "label": "Service Mesh"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       }
     ]
   },
@@ -154,10 +154,6 @@
         "label": "Logging"
       },
       {
-        "id": "urn:ngm:class:logging",
-        "label": "Logging"
-      },
-      {
         "id": "urn:ngm:class:metrics",
         "label": "Metrics"
       },
@@ -176,6 +172,10 @@
       {
         "id": "urn:ngm:class:reliability-block-diagram",
         "label": "Reliability Block Diagram"
+      },
+      {
+        "id": "urn:ngm:class:interface-management",
+        "label": "Interface Management"
       }
     ],
     "requires": [
@@ -248,8 +248,8 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:microservices",
@@ -360,8 +360,8 @@
         "label": "Weibull Analysis"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:formal-methods",

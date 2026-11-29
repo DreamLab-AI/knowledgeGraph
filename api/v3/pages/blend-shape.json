@@ -81,10 +81,6 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:facial-animation",
-        "label": "Facial Animation"
-      },
-      {
         "id": "urn:ngm:class:character-animation",
         "label": "Character Animation"
       },

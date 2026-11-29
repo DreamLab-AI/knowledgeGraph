@@ -8,22 +8,21 @@ description: A Message Queue is a durable, ordered buffer that mediates asynchro
 maturity: mature
 quality: 0.74
 is-a:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
 hasPart:
   - urn:ngm:class:message-broker
   - urn:ngm:class:consumer-group
-  - urn:ngm:class:message-queue
 requires:
   - urn:ngm:class:message-broker
   - urn:ngm:class:persistence-layer
 enables:
   - urn:ngm:class:event-driven-architecture
-  - urn:ngm:class:microservices-architecture
+  - urn:ngm:class:microservices
   - urn:ngm:class:data-pipeline
   - urn:ngm:class:backpressure-management
   - urn:ngm:class:load-levelling
 dependsOn:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:network-protocol
 implements:
   - urn:ngm:class:producer-consumer-pattern

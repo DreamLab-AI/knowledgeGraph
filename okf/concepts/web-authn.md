@@ -15,7 +15,7 @@ enables:
   - urn:ngm:class:passwordless-authentication
   - urn:ngm:class:privacy-preserving-authentication
   - urn:ngm:class:multi-factor-authentication
-  - urn:ngm:class:phishing-resistant-authentication
+  - urn:ngm:class:phishing-resistance
   - urn:ngm:class:passkey
 implements:
   - urn:ngm:class:w3c-recommendation

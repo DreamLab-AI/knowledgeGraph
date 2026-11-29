@@ -72,10 +72,6 @@
         "label": "Dense Point Cloud"
       },
       {
-        "id": "urn:ngm:class:point-cloud",
-        "label": "Dense Point Cloud"
-      },
-      {
         "id": "urn:ngm:class:map-building",
         "label": "Map Building"
       }
@@ -90,24 +86,12 @@
       {
         "id": "urn:ngm:class:pose-graph",
         "label": "Pose Graph Optimisation"
-      },
-      {
-        "id": "urn:ngm:class:3-d-reconstruction",
-        "label": "Incremental Reconstruction"
-      },
-      {
-        "id": "urn:ngm:class:pose-graph",
-        "label": "Pose Graph Optimisation"
       }
     ],
     "bridgesTo": [
       {
         "id": "urn:ngm:class:augmented-reality",
         "label": "Augmented Reality"
-      },
-      {
-        "id": "urn:ngm:class:autonomous-vehicle",
-        "label": "Autonomous Vehicles"
       },
       {
         "id": "urn:ngm:class:autonomous-vehicle",
@@ -260,10 +244,6 @@
       {
         "id": "urn:ngm:class:ai-application",
         "label": "AI Application"
-      },
-      {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
       },
       {
         "id": "urn:ngm:class:neural-network",

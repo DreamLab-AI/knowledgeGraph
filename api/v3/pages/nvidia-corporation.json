@@ -50,8 +50,8 @@
         "label": "Hardware"
       },
       {
-        "id": "urn:ngm:class:semiconductor-fabrication",
-        "label": "Semiconductor Fabrication"
+        "id": "urn:ngm:class:semiconductor-manufacturing",
+        "label": "Semiconductor Manufacturing"
       }
     ],
     "enables": [
@@ -84,20 +84,12 @@
         "label": "Intel Corporation"
       },
       {
-        "id": "urn:ngm:class:tpu",
+        "id": "urn:ngm:class:tensor-processing-unit",
         "label": "Google TPU"
       },
       {
         "id": "urn:ngm:class:amd",
         "label": "AMD"
-      },
-      {
-        "id": "urn:ngm:class:intel",
-        "label": "Intel Corporation"
-      },
-      {
-        "id": "urn:ngm:class:tpu",
-        "label": "Google TPU"
       }
     ],
     "bridgesTo": [
@@ -238,16 +230,16 @@
         "label": "Network Infrastructure"
       },
       {
-        "id": "urn:ngm:class:networking-infrastructure",
-        "label": "Networking Infrastructure"
-      },
-      {
         "id": "urn:ngm:class:storage-infrastructure",
         "label": "Storage Infrastructure"
       },
       {
         "id": "urn:ngm:class:display-hardware",
         "label": "Display Hardware"
+      },
+      {
+        "id": "urn:ngm:class:foveated-rendering",
+        "label": "Foveated Rendering"
       }
     ],
     "requires": [
@@ -334,12 +326,8 @@
         "label": "CPU Computing"
       },
       {
-        "id": "urn:ngm:class:field-programmable-gate-array",
-        "label": "Field-Programmable Gate Array"
-      },
-      {
-        "id": "urn:ngm:class:tensor-processing-unit",
-        "label": "Tensor Processing Unit"
+        "id": "urn:ngm:class:fpga",
+        "label": "FPGA"
       },
       {
         "id": "urn:ngm:class:cpu-compute",
@@ -474,8 +462,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -496,8 +484,8 @@
         "label": "NVLink"
       },
       {
-        "id": "urn:ngm:class:render-pipeline",
-        "label": "Render Pipeline"
+        "id": "urn:ngm:class:rendering-pipeline",
+        "label": "Rendering Pipeline"
       },
       {
         "id": "urn:ngm:class:latency",

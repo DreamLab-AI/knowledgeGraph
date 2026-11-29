@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Proprietary Large Language Models (PLLMs) are closed-weight, commercially deployed Foundation Models trained on multi--token corpora by well-resourced AI laboratories, where model weights, training data composition, and architectural specifics are withheld from the public under commercial lic...",
+  "definition": "Proprietary large language models are transformer-based [[Large Language Model|language models]] whose weights are withheld by the developer and offered only through paid interfaces such as application programming interfaces, subscriptions and cloud marketplaces. Training data, exact architecture and post-training recipes are generally undisclosed beyond technical reports and system cards. The category contrasts with [[Open-Weight Models|open-weight models]], and includes the frontier families from OpenAI, Anthropic and Google DeepMind.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-model-architecture",
@@ -72,8 +72,8 @@
         "label": "API Gateway"
       },
       {
-        "id": "urn:ngm:class:attention",
-        "label": "Attention"
+        "id": "urn:ngm:class:attention-mechanism",
+        "label": "Attention Mechanism"
       },
       {
         "id": "urn:ngm:class:constitutional-ai",
@@ -118,10 +118,6 @@
         "label": "Supervised Fine Tuning"
       },
       {
-        "id": "urn:ngm:class:human-feedback",
-        "label": "Human Feedback Data"
-      },
-      {
         "id": "urn:ngm:class:safety-testing",
         "label": "Safety Testing"
       }
@@ -152,8 +148,8 @@
         "label": "AI Search"
       },
       {
-        "id": "urn:ngm:class:chatbots",
-        "label": "Chatbots"
+        "id": "urn:ngm:class:chatbot",
+        "label": "Chatbot"
       },
       {
         "id": "urn:ngm:class:cli-multi-agent-systems",
@@ -166,6 +162,22 @@
       {
         "id": "urn:ngm:class:prompt-engineering",
         "label": "Prompt Engineering"
+      },
+      {
+        "id": "urn:ngm:class:enterprise-ai-adoption",
+        "label": "Enterprise AI Adoption"
+      },
+      {
+        "id": "urn:ngm:class:agentic-workflow",
+        "label": "Agentic Workflow"
+      },
+      {
+        "id": "urn:ngm:class:multi-step-reasoning",
+        "label": "Multi-Step Reasoning"
+      },
+      {
+        "id": "urn:ngm:class:multimodal-ai-architecture-understanding",
+        "label": "Multimodal Understanding"
       }
     ],
     "dependsOn": [
@@ -212,16 +224,16 @@
         "label": "Tool Use"
       },
       {
-        "id": "urn:ngm:class:attention",
-        "label": "Attention"
+        "id": "urn:ngm:class:attention-mechanism",
+        "label": "Attention Mechanism"
       },
       {
         "id": "urn:ngm:class:constitutional-ai",
         "label": "Constitutional AI"
       },
       {
-        "id": "urn:ngm:class:multimodal-ai-architecture",
-        "label": "Multimodal AI Architecture"
+        "id": "urn:ngm:class:multimodal-ai-architecture-ai",
+        "label": "Multimodal AI"
       },
       {
         "id": "urn:ngm:class:reinforcement-learning",
@@ -232,7 +244,7 @@
         "label": "Supervised Fine Tuning"
       },
       {
-        "id": "urn:ngm:class:multimodal-ai-architecture",
+        "id": "urn:ngm:class:multimodal",
         "label": "Multimodal"
       }
     ],
@@ -285,20 +297,36 @@
         "label": "Tool Use"
       },
       {
-        "id": "urn:ngm:class:attention",
-        "label": "Attention"
+        "id": "urn:ngm:class:attention-mechanism",
+        "label": "Attention Mechanism"
       },
       {
         "id": "urn:ngm:class:constitutional-ai",
         "label": "Constitutional AI"
       },
       {
-        "id": "urn:ngm:class:multimodal-ai-architecture",
-        "label": "Multimodal AI Architecture"
+        "id": "urn:ngm:class:multimodal-ai-architecture-ai",
+        "label": "Multimodal AI"
       },
       {
-        "id": "urn:ngm:class:multimodal-ai-architecture",
+        "id": "urn:ngm:class:multimodal",
         "label": "Multimodal"
+      },
+      {
+        "id": "urn:ngm:class:scaled-dot-product-attention",
+        "label": "Scaled Dot Product Attention"
+      },
+      {
+        "id": "urn:ngm:class:speculative-decoding",
+        "label": "Speculative Decoding"
+      },
+      {
+        "id": "urn:ngm:class:grouped-query-attention",
+        "label": "Grouped Query Attention"
+      },
+      {
+        "id": "urn:ngm:class:mixture-of-experts",
+        "label": "Mixture of Experts"
       }
     ],
     "supports": [
@@ -337,6 +365,14 @@
       {
         "id": "urn:ngm:class:competition-in-ai",
         "label": "Competition in AI"
+      },
+      {
+        "id": "urn:ngm:class:customer-service-automation",
+        "label": "Customer Service Automation"
+      },
+      {
+        "id": "urn:ngm:class:code-generation",
+        "label": "Code Generation"
       }
     ],
     "standardizedBy": [
@@ -376,8 +412,8 @@
         "label": "AI Liability"
       },
       {
-        "id": "urn:ngm:class:ai-risks",
-        "label": "AI Risks"
+        "id": "urn:ngm:class:ai-risk",
+        "label": "AI Risk"
       },
       {
         "id": "urn:ngm:class:constitutional-ai-training-methodology-language-model-family",
@@ -388,8 +424,8 @@
         "label": "Artificial General Intelligence"
       },
       {
-        "id": "urn:ngm:class:artificial-superintelligence-theory",
-        "label": "Artificial Superintelligence Theory"
+        "id": "urn:ngm:class:superintelligence",
+        "label": "Superintelligence"
       },
       {
         "id": "urn:ngm:class:bias-in-large-language-models",
@@ -505,11 +541,6 @@
       "slug": "interdisciplinary-science"
     },
     {
-      "id": "urn:ngm:class:machine-learning-discipline-models",
-      "label": "Machine Learning Models",
-      "slug": "machine-learning-discipline-models"
-    },
-    {
       "id": "urn:ngm:class:model",
       "label": "Model",
       "slug": "model"
@@ -523,11 +554,6 @@
       "id": "urn:ngm:class:agent-entity",
       "label": "Agent Entity",
       "slug": "agent-entity"
-    },
-    {
-      "id": "urn:ngm:class:complex-systems-science",
-      "label": "Complex Systems Science",
-      "slug": "complex-systems-science"
     },
     {
       "id": "urn:ngm:class:complexity-science",
@@ -662,46 +688,46 @@
         "label": "Recurrent Neural Network"
       },
       {
-        "id": "urn:ngm:class:attention-mechanism",
-        "label": "Attention Mechanism"
-      },
-      {
         "id": "urn:ngm:class:feed-forward-network",
         "label": "Feed Forward Network"
+      },
+      {
+        "id": "urn:ngm:class:kv-cache",
+        "label": "KV Cache"
       }
     ],
     "requires": [
       {
+        "id": "urn:ngm:class:attention-mechanism",
+        "label": "Attention Mechanism"
+      },
+      {
+        "id": "urn:ngm:class:backpropagation",
+        "label": "Backpropagation"
+      },
+      {
+        "id": "urn:ngm:class:embedding-layer",
+        "label": "Embedding Layer"
+      },
+      {
+        "id": "urn:ngm:class:gpu-compute",
+        "label": "GPU Compute"
+      },
+      {
         "id": "urn:ngm:class:gpu-computing",
         "label": "GPU Accelerated Computing"
+      },
+      {
+        "id": "urn:ngm:class:gradient-descent",
+        "label": "Gradient Descent"
       },
       {
         "id": "urn:ngm:class:parallel-computing",
         "label": "Parallel Computation"
       },
       {
-        "id": "urn:ngm:class:conflict-resolution",
-        "label": "Conflict Resolution"
-      },
-      {
-        "id": "urn:ngm:class:inference-engine",
-        "label": "Inference Engine"
-      },
-      {
-        "id": "urn:ngm:class:knowledge-representation",
-        "label": "Knowledge Representation"
-      },
-      {
-        "id": "urn:ngm:class:memory-indexing",
-        "label": "Memory Indexing"
-      },
-      {
-        "id": "urn:ngm:class:symbol-grounding",
-        "label": "Symbol Grounding"
-      },
-      {
-        "id": "urn:ngm:class:common-crawl",
-        "label": "Common Crawl"
+        "id": "urn:ngm:class:tokenization",
+        "label": "Tokenization"
       }
     ],
     "enables": [
@@ -714,31 +740,55 @@
         "label": "Generative AI"
       },
       {
-        "id": "urn:ngm:class:large-language-model",
-        "label": "Large Language Model"
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       },
       {
-        "id": "urn:ngm:class:multimodal-ai-architecture-learning",
-        "label": "Multimodal Learning"
+        "id": "urn:ngm:class:bert",
+        "label": "BERT"
       },
       {
-        "id": "urn:ngm:class:natural-language-processing",
-        "label": "Natural Language Processing"
+        "id": "urn:ngm:class:code-generation",
+        "label": "Code Generation"
       },
       {
-        "id": "urn:ngm:class:transfer-learning",
-        "label": "Transfer Learning"
+        "id": "urn:ngm:class:foundation-model",
+        "label": "Foundation Model"
       },
       {
-        "id": "urn:ngm:class:cognitive-modelling",
-        "label": "Cognitive Modelling"
+        "id": "urn:ngm:class:gpt",
+        "label": "GPT"
       },
       {
-        "id": "urn:ngm:class:continual-learning",
-        "label": "Continual Learning"
+        "id": "urn:ngm:class:in-context-learning",
+        "label": "In-Context Learning"
       }
     ],
     "dependsOn": [
+      {
+        "id": "urn:ngm:class:backpropagation",
+        "label": "Backpropagation"
+      },
+      {
+        "id": "urn:ngm:class:cuda",
+        "label": "CUDA"
+      },
+      {
+        "id": "urn:ngm:class:information-theory",
+        "label": "Information Theory"
+      },
+      {
+        "id": "urn:ngm:class:linear-algebra",
+        "label": "Linear Algebra"
+      },
+      {
+        "id": "urn:ngm:class:softmax-function",
+        "label": "Softmax"
+      },
+      {
+        "id": "urn:ngm:class:transformer-training-infrastructure",
+        "label": "Transformer Training Infrastructure"
+      },
       {
         "id": "urn:ngm:class:cognitive-psychology",
         "label": "Cognitive Psychology"
@@ -746,64 +796,40 @@
       {
         "id": "urn:ngm:class:computational-neuroscience",
         "label": "Computational Neuroscience"
-      },
-      {
-        "id": "urn:ngm:class:logic-programming",
-        "label": "Logic Programming"
-      },
-      {
-        "id": "urn:ngm:class:probabilistic-inference",
-        "label": "Probabilistic Inference"
-      },
-      {
-        "id": "urn:ngm:class:reinforcement-learning",
-        "label": "Reinforcement Learning"
-      },
-      {
-        "id": "urn:ngm:class:deep-learning",
-        "label": "Deep Learning"
-      },
-      {
-        "id": "urn:ngm:class:large-language-model-training",
-        "label": "Large Language Model Training"
-      },
-      {
-        "id": "urn:ngm:class:transfer-learning",
-        "label": "Transfer Learning"
       }
     ],
     "implements": [
       {
-        "id": "urn:ngm:class:act-r",
-        "label": "ACT-R"
+        "id": "urn:ngm:class:flash-attention",
+        "label": "Flash Attention"
       },
       {
-        "id": "urn:ngm:class:clarion",
-        "label": "CLARION"
+        "id": "urn:ngm:class:grouped-query-attention",
+        "label": "Grouped Query Attention"
       },
       {
-        "id": "urn:ngm:class:coala",
-        "label": "CoALA"
+        "id": "urn:ngm:class:rmsnorm",
+        "label": "RMSNorm"
       },
       {
-        "id": "urn:ngm:class:companion-cognitive-architecture",
-        "label": "Companion Cognitive Architecture"
+        "id": "urn:ngm:class:rope",
+        "label": "RoPE"
       },
       {
-        "id": "urn:ngm:class:lida",
-        "label": "LIDA"
+        "id": "urn:ngm:class:rotary-position-embedding",
+        "label": "Rotary Position Embedding"
       },
       {
-        "id": "urn:ngm:class:nars",
-        "label": "NARS"
+        "id": "urn:ngm:class:scaled-dot-product-attention",
+        "label": "Scaled Dot Product Attention"
       },
       {
-        "id": "urn:ngm:class:sigma-architecture",
-        "label": "Sigma Architecture"
+        "id": "urn:ngm:class:sparse-mixture-of-experts",
+        "label": "Sparse Mixture of Experts"
       },
       {
-        "id": "urn:ngm:class:soar",
-        "label": "SOAR"
+        "id": "urn:ngm:class:swi-glu",
+        "label": "SwiGLU"
       }
     ],
     "contrastsWith": [
@@ -812,8 +838,20 @@
         "label": "Convolutional Neural Network"
       },
       {
+        "id": "urn:ngm:class:lstm",
+        "label": "LSTM"
+      },
+      {
+        "id": "urn:ngm:class:mamba",
+        "label": "Mamba"
+      },
+      {
         "id": "urn:ngm:class:recurrent-neural-network",
         "label": "Recurrent Neural Network"
+      },
+      {
+        "id": "urn:ngm:class:rwkv",
+        "label": "RWKV"
       },
       {
         "id": "urn:ngm:class:state-space-model",
@@ -826,24 +864,16 @@
       {
         "id": "urn:ngm:class:deep-learning",
         "label": "Deep Learning"
-      },
-      {
-        "id": "urn:ngm:class:end-to-end-neural-network",
-        "label": "End-to-End Neural Network"
-      },
-      {
-        "id": "urn:ngm:class:pure-symbolic-ai",
-        "label": "Pure Symbolic AI"
-      },
-      {
-        "id": "urn:ngm:class:statistical-nlp",
-        "label": "Statistical NLP"
       }
     ],
     "bridgesTo": [
       {
         "id": "urn:ngm:class:ai-agent",
         "label": "AI Agent"
+      },
+      {
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
       },
       {
         "id": "urn:ngm:class:ai-alignment",
@@ -868,16 +898,32 @@
       {
         "id": "urn:ngm:class:knowledge-graph",
         "label": "Knowledge Graph"
-      },
-      {
-        "id": "urn:ngm:class:l402-payment-protocol",
-        "label": "L402 Payment Protocol"
       }
     ],
     "uses": [
       {
+        "id": "urn:ngm:class:adam-optimiser",
+        "label": "Adam Optimizer"
+      },
+      {
+        "id": "urn:ngm:class:byte-pair-encoding",
+        "label": "Byte Pair Encoding"
+      },
+      {
+        "id": "urn:ngm:class:dropout",
+        "label": "Dropout"
+      },
+      {
         "id": "urn:ngm:class:embedding",
         "label": "Embedding"
+      },
+      {
+        "id": "urn:ngm:class:layer-normalisation",
+        "label": "Layer Normalisation"
+      },
+      {
+        "id": "urn:ngm:class:mixed-precision-training",
+        "label": "Mixed Precision Training"
       },
       {
         "id": "urn:ngm:class:neural-network",
@@ -886,63 +932,63 @@
       {
         "id": "urn:ngm:class:self-attention",
         "label": "Self Attention"
-      },
-      {
-        "id": "urn:ngm:class:bayesian-inference",
-        "label": "Bayesian Inference"
-      },
-      {
-        "id": "urn:ngm:class:large-language-model",
-        "label": "Large Language Model"
-      },
-      {
-        "id": "urn:ngm:class:production-system",
-        "label": "Production System"
-      },
-      {
-        "id": "urn:ngm:class:semantic-network",
-        "label": "Semantic Network"
-      },
-      {
-        "id": "urn:ngm:class:spreading-activation",
-        "label": "Spreading Activation"
       }
     ],
     "supports": [
       {
+        "id": "urn:ngm:class:audio-processing",
+        "label": "Audio Processing"
+      },
+      {
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
+      },
+      {
         "id": "urn:ngm:class:computer-vision",
         "label": "Computer Vision"
+      },
+      {
+        "id": "urn:ngm:class:drug-discovery",
+        "label": "Drug Discovery"
+      },
+      {
+        "id": "urn:ngm:class:natural-language-processing",
+        "label": "Natural Language Processing"
       },
       {
         "id": "urn:ngm:class:protein-structure-prediction",
         "label": "Protein Structure Prediction"
       },
       {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
+        "id": "urn:ngm:class:reinforcement-learning",
+        "label": "Reinforcement Learning"
       },
       {
-        "id": "urn:ngm:class:cognitive-engineering",
-        "label": "Cognitive Engineering"
-      },
-      {
-        "id": "urn:ngm:class:defence-decision-support",
-        "label": "Defence Decision Support"
-      },
-      {
-        "id": "urn:ngm:class:education-technology",
-        "label": "Education Technology"
-      },
-      {
-        "id": "urn:ngm:class:human-computer-interaction",
-        "label": "Human Computer Interaction"
-      },
-      {
-        "id": "urn:ngm:class:pilot-training",
-        "label": "Pilot Training"
+        "id": "urn:ngm:class:time-series-forecasting",
+        "label": "Time Series Forecasting"
       }
     ],
     "standardizedBy": [
+      {
+        "id": "urn:ngm:class:iso-iec-22989-2022",
+        "label": "ISO/IEC 22989"
+      },
+      {
+        "id": "urn:ngm:class:jax",
+        "label": "JAX"
+      },
+      {
+        "id": "urn:ngm:class:nist-ai-600-1",
+        "label": "NIST AI 600-1"
+      },
+      {
+        "id": "urn:ngm:class:onnx",
+        "label": "ONNX"
+      },
+      {
+        "id": "urn:ngm:class:py-torch",
+        "label": "PyTorch"
+      },
       {
         "id": "urn:ngm:class:aaai-cognitive-systems",
         "label": "AAAI Cognitive Systems"
@@ -954,26 +1000,6 @@
       {
         "id": "urn:ngm:class:cognitive-science-society",
         "label": "Cognitive Science Society"
-      },
-      {
-        "id": "urn:ngm:class:iccm-conference",
-        "label": "ICCM Conference"
-      },
-      {
-        "id": "urn:ngm:class:soar",
-        "label": "Soar Workshop"
-      },
-      {
-        "id": "urn:ngm:class:darpa-xai-programme",
-        "label": "DARPA XAI Programme"
-      },
-      {
-        "id": "urn:ngm:class:ieee-p7001",
-        "label": "IEEE P7001"
-      },
-      {
-        "id": "urn:ngm:class:iso-iec-22989-2022",
-        "label": "ISO/IEC 22989:2022"
       }
     ],
     "partOf": [
@@ -994,20 +1020,20 @@
         "label": "Multi-Agent System"
       },
       {
-        "id": "urn:ngm:class:complex-systems-science",
-        "label": "Complex Systems Science"
-      },
-      {
         "id": "urn:ngm:class:complexity-science",
         "label": "Complexity Science"
+      },
+      {
+        "id": "urn:ngm:class:computational-intelligence",
+        "label": "Computational Intelligence"
       },
       {
         "id": "urn:ngm:class:computational-social-science",
         "label": "Computational Social Science"
       },
       {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
+        "id": "urn:ngm:class:simulation",
+        "label": "Simulation"
       }
     ],
     "relatedTo": [
@@ -1028,20 +1054,20 @@
         "label": "Neural Network"
       },
       {
+        "id": "urn:ngm:class:alphafold",
+        "label": "AlphaFold"
+      },
+      {
         "id": "urn:ngm:class:bert",
         "label": "BERT"
       },
       {
-        "id": "urn:ngm:class:gpt",
-        "label": "GPT"
+        "id": "urn:ngm:class:claude",
+        "label": "Claude"
       },
       {
-        "id": "urn:ngm:class:mixture-of-experts",
-        "label": "Mixture of Experts"
-      },
-      {
-        "id": "urn:ngm:class:retrieval-augmented-generation",
-        "label": "Retrieval-Augmented Generation"
+        "id": "urn:ngm:class:foundation-model",
+        "label": "Foundation Model"
       }
     ]
   },
@@ -1215,7 +1241,7 @@
       "label": "Asia Pacific Regulation"
     },
     {
-      "slug": "attention",
+      "slug": "attention-mechanism",
       "label": "Attention"
     },
     {
@@ -1243,7 +1269,7 @@
       "label": "ChatGPT"
     },
     {
-      "slug": "chatbots",
+      "slug": "chatbot",
       "label": "Chatbots"
     },
     {
@@ -1365,6 +1391,10 @@
       "label": "Privacy"
     },
     {
+      "slug": "proprietary-ai",
+      "label": "Proprietary AI"
+    },
+    {
       "slug": "reward-model",
       "label": "Reward Model"
     },
@@ -1385,5 +1415,147 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1706.03762"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2005.14165"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2303.08774"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.anthropic.com/claude/opus"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2403.05530"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2307.03172"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2001.08361"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2203.15556"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2203.02155"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2305.18290"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2212.08073"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2309.00267"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2501.12948"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://openai.com/index/introducing-gpt-6-sol-and-luna/"
+    },
+    {
+      "id": "14b",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2412.19437"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://openai.com/index/gpt-6-astra/"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://openai.com/index/gpt-6-for-everyone/"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon/"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2306.05685"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.aisi.gov.uk/research/aisi-frontier-ai-trends-report-2025"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2401.05566"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/guidelines-obligations-general-purpose-ai-providers"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://www.europarl.europa.eu/RegData/etudes/ATAG/2025/772906/EPRS_ATA(2025)772906_EN.xml"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/news/tackling-ai-security-risks-to-unleash-growth-and-deliver-plan-for-change"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://www.gov.ca.gov/2025/09/29/governor-newsom-signs-sb-53-advancing-californias-world-leading-artificial-intelligence-industry/"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://www.gov.ca.gov/2026/09/09/governor-newsom-signs-first-in-the-nation-ai-safeguards-to-protect-californians-calls-on-the-federal-government-to-do-its-part/"
+    }
+  ]
 }

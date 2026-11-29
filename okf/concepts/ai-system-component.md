@@ -13,7 +13,7 @@ hasPart:
   - urn:ngm:class:data-pipeline
   - urn:ngm:class:machine-learning-discipline-pipeline
 uses:
-  - urn:ngm:class:microservices-architecture
+  - urn:ngm:class:microservices
   - urn:ngm:class:machine-learning-discipline-model
 supports:
   - urn:ngm:class:ai-lifecycle

@@ -47,8 +47,8 @@
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:data-serialization",
-        "label": "Data Serialization"
+        "id": "urn:ngm:class:serialisation",
+        "label": "Serialisation"
       },
       {
         "id": "urn:ngm:class:transmission-network",
@@ -57,10 +57,6 @@
       {
         "id": "urn:ngm:class:efficient-storage",
         "label": "Efficient Storage"
-      },
-      {
-        "id": "urn:ngm:class:transmission-network",
-        "label": "Network Transmission"
       }
     ],
     "dependsOn": [],
@@ -147,12 +143,12 @@
         "label": "glTF (3D File Format)"
       },
       {
-        "id": "urn:ngm:class:open-usd",
-        "label": "OpenUSD"
-      },
-      {
         "id": "urn:ngm:class:open-xr",
         "label": "OpenXR"
+      },
+      {
+        "id": "urn:ngm:class:universal-scene-description",
+        "label": "OpenUSD"
       }
     ],
     "requires": [
@@ -452,8 +448,8 @@
   },
   "wikilinks": [
     {
-      "slug": "data-serialization",
-      "label": "Data Serialization"
+      "slug": "serialisation",
+      "label": "Serialisation"
     },
     {
       "slug": "efficient-storage",

@@ -199,7 +199,12 @@
     ]
   },
   "wikilinks": [],
-  "backlinks": [],
+  "backlinks": [
+    {
+      "slug": "mathematics",
+      "label": "Mathematics"
+    }
+  ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,

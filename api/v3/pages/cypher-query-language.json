@@ -44,8 +44,8 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:graph-databases",
-        "label": "Graph Databases"
+        "id": "urn:ngm:class:graph-database",
+        "label": "Graph Database"
       }
     ],
     "implements": [
@@ -75,8 +75,8 @@
     "bridgesTo": [],
     "uses": [
       {
-        "id": "urn:ngm:class:graph-databases",
-        "label": "Graph Databases"
+        "id": "urn:ngm:class:graph-database",
+        "label": "Graph Database"
       },
       {
         "id": "urn:ngm:class:property-graph",
@@ -304,6 +304,10 @@
       {
         "id": "urn:ngm:class:data-pipeline",
         "label": "Data Pipeline"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -358,18 +362,14 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
       {
         "id": "urn:ngm:class:data-integration",
         "label": "Data Integration"
-      },
-      {
-        "id": "urn:ngm:class:data-management",
-        "label": "Data Management"
       },
       {
         "id": "urn:ngm:class:data-architecture",
@@ -394,6 +394,10 @@
       {
         "id": "urn:ngm:class:infra-computing-and-cloud",
         "label": "Computing and Cloud"
+      },
+      {
+        "id": "urn:ngm:class:software-engineering",
+        "label": "Software Engineering"
       }
     ]
   },

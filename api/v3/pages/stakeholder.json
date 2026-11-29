@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Any individual, group, organisation, or entity that has an interest in, is affected by, influences, or holds rights regarding an artificial intelligence system throughout its lifecycle, including those who develop, deploy, operate, use, regulate, are impacted by, or hold accountability for AI systems, as well as broader society and communities whose interests may be affected by AI system design, deployment, or outcomes, encompassing both direct participants in AI value chains and indirect parties with legitimate concerns about AI systems' societal implications.",
+  "definition": "A stakeholder, in the governance of artificial intelligence, is any individual, group or organisation that has an interest in an AI system, can influence it, or is affected by it at any point in its lifecycle. The category covers those who build, supply, deploy, use, regulate and audit systems, as well as people subject to their decisions and wider communities. The idea comes from management theory and now underpins standards, regulation and impact assessment.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:infra-legal-and-regulatory",
@@ -181,8 +181,8 @@
         "label": "GDPR Compliance"
       },
       {
-        "id": "urn:ngm:class:intellectual-property-rights-framework",
-        "label": "Intellectual Property Rights Framework"
+        "id": "urn:ngm:class:intellectual-property-rights",
+        "label": "Intellectual Property Rights"
       },
       {
         "id": "urn:ngm:class:legal-framework",
@@ -207,6 +207,10 @@
         "label": "Compliance"
       },
       {
+        "id": "urn:ngm:class:data-governance",
+        "label": "Data Governance"
+      },
+      {
         "id": "urn:ngm:class:know-your-customer",
         "label": "Know Your Customer"
       },
@@ -215,20 +219,16 @@
         "label": "Licensing"
       },
       {
+        "id": "urn:ngm:class:risk-assessment",
+        "label": "Risk Assessment"
+      },
+      {
         "id": "urn:ngm:class:data-centre",
         "label": "Data Center"
       },
       {
         "id": "urn:ngm:class:hardware",
         "label": "Hardware"
-      },
-      {
-        "id": "urn:ngm:class:operating-system",
-        "label": "Operating System"
-      },
-      {
-        "id": "urn:ngm:class:data-protection-officer",
-        "label": "Data Protection Officer"
       }
     ],
     "enables": [
@@ -239,6 +239,10 @@
       {
         "id": "urn:ngm:class:privacy-framework",
         "label": "Privacy Framework"
+      },
+      {
+        "id": "urn:ngm:class:accountability",
+        "label": "Accountability"
       },
       {
         "id": "urn:ngm:class:consumer-protection",
@@ -259,16 +263,20 @@
       {
         "id": "urn:ngm:class:artificial-intelligence",
         "label": "Artificial Intelligence"
-      },
-      {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
       }
     ],
     "dependsOn": [
       {
         "id": "urn:ngm:class:legal-jurisdiction",
         "label": "Legal Jurisdiction"
+      },
+      {
+        "id": "urn:ngm:class:legal-system",
+        "label": "Legal System"
+      },
+      {
+        "id": "urn:ngm:class:standards",
+        "label": "Standards"
       },
       {
         "id": "urn:ngm:class:supervisory-authority",
@@ -281,12 +289,20 @@
     ],
     "implements": [
       {
-        "id": "urn:ngm:class:eu-mi-ca-regulation",
-        "label": "EU MiCA Regulation"
-      },
-      {
         "id": "urn:ngm:class:genius-act",
         "label": "GENIUS Act"
+      },
+      {
+        "id": "urn:ngm:class:international-agreements",
+        "label": "International Agreements"
+      },
+      {
+        "id": "urn:ngm:class:mi-ca",
+        "label": "MiCA"
+      },
+      {
+        "id": "urn:ngm:class:policy",
+        "label": "Policy"
       },
       {
         "id": "urn:ngm:class:privacy-by-design",
@@ -303,6 +319,10 @@
     ],
     "contrastsWith": [
       {
+        "id": "urn:ngm:class:co-regulation",
+        "label": "Co-Regulation"
+      },
+      {
         "id": "urn:ngm:class:regulatory-arbitrage",
         "label": "Regulatory Arbitrage"
       },
@@ -317,12 +337,24 @@
     ],
     "bridgesTo": [
       {
+        "id": "urn:ngm:class:ai-governance",
+        "label": "AI Governance"
+      },
+      {
         "id": "urn:ngm:class:central-bank-digital-currency",
         "label": "Central Bank Digital Currency"
       },
       {
+        "id": "urn:ngm:class:data-protection",
+        "label": "Data Protection"
+      },
+      {
         "id": "urn:ngm:class:decentralised-finance",
         "label": "Decentralised Finance"
+      },
+      {
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       },
       {
         "id": "urn:ngm:class:data",
@@ -335,21 +367,23 @@
       {
         "id": "urn:ngm:class:ai-ethics",
         "label": "AI Ethics"
-      },
+      }
+    ],
+    "uses": [
       {
-        "id": "urn:ngm:class:cybersecurity-policy",
-        "label": "Cybersecurity Policy"
-      },
-      {
-        "id": "urn:ngm:class:smart-contract",
-        "label": "Smart Contract"
-      },
-      {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
+      {
+        "id": "urn:ngm:class:interoperability",
+        "label": "Interoperability"
+      },
+      {
+        "id": "urn:ngm:class:trust",
+        "label": "Trust"
+      },
       {
         "id": "urn:ngm:class:fault-tolerance",
         "label": "Fault Tolerance"
@@ -377,28 +411,42 @@
         "label": "Bank for International Settlements"
       },
       {
-        "id": "urn:ngm:class:financial-action-task-force",
-        "label": "Financial Action Task Force"
+        "id": "urn:ngm:class:fatf",
+        "label": "FATF"
       },
       {
         "id": "urn:ngm:class:international-organization-of-securities-commissions",
         "label": "International Organization of Securities Commissions"
       },
       {
+        "id": "urn:ngm:class:iso-standards",
+        "label": "Iso Standards"
+      },
+      {
+        "id": "urn:ngm:class:oecd-guidelines",
+        "label": "OECD Guidelines"
+      },
+      {
         "id": "urn:ngm:class:iso-iec",
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       },
       {
         "id": "urn:ngm:class:eu-ai-act",
         "label": "EU AI Act"
+      }
+    ],
+    "partOf": [
+      {
+        "id": "urn:ngm:class:governance",
+        "label": "Governance"
       },
       {
-        "id": "urn:ngm:class:gdpr",
-        "label": "GDPR"
+        "id": "urn:ngm:class:policy-infrastructure",
+        "label": "Policy Infrastructure"
       }
     ],
     "relatedTo": [
@@ -415,6 +463,10 @@
         "label": "Software Engineering"
       },
       {
+        "id": "urn:ngm:class:audit",
+        "label": "Audit"
+      },
+      {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
       },
@@ -423,16 +475,12 @@
         "label": "Cryptoasset"
       },
       {
-        "id": "urn:ngm:class:stablecoin",
-        "label": "Stablecoin"
+        "id": "urn:ngm:class:regulation",
+        "label": "Regulation"
       },
       {
-        "id": "urn:ngm:class:devops",
-        "label": "DevOps"
-      },
-      {
-        "id": "urn:ngm:class:edge-computing",
-        "label": "Edge Computing"
+        "id": "urn:ngm:class:risk-management",
+        "label": "Risk Management"
       }
     ]
   },
@@ -490,11 +538,57 @@
     {
       "slug": "ai-user",
       "label": "AI User"
+    },
+    {
+      "slug": "disclosure",
+      "label": "Disclosure"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/81230.html"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/42005.html"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://nvlpubs.nist.gov/nistpubs/ai/nist.ai.100-1.pdf"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0449"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1910754"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.europarl.europa.eu/legislative-train/spotlight-Simplification%202024-2029/file-digital-omnibus-on-ai"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://www.coe.int/en/web/artificial-intelligence/the-framework-convention-on-artificial-intelligence"
+    }
+  ]
 }

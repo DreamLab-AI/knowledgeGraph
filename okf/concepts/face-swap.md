@@ -4,7 +4,7 @@ type: Class
 title: Face Swap
 resource: urn:ngm:class:face-swap
 domain: artificial-intelligence
-description: Face Swap is the family of computer vision techniques that transfers the identity of a source face onto a target image, video frame, or live stream while preserving the target's pose, expression, illumination, occlusions, and surrounding scene context, formalised as the conditional generation pro...
+description: "Face swap is a computer-vision and generative-modelling technique that replaces the identity of the face in a target image, video or live stream with that of a source person, while keeping the target's pose, expression, lighting, occlusions and scene. It is implemented with autoencoders, generative adversarial networks or diffusion models, and is used in visual effects, anonymisation and avatars, "
 maturity: established
 quality: 0.52
 is-a:
@@ -28,10 +28,8 @@ requires:
   - urn:ngm:class:arc-face
   - urn:ngm:class:face-recognition
   - urn:ngm:class:gpu-compute
-  - urn:ngm:class:face-recognition
   - urn:ngm:class:source-image
   - urn:ngm:class:target-image
-  - urn:ngm:class:arc-face
   - urn:ngm:class:landmark-detector
 enables:
   - urn:ngm:class:anonymisation
@@ -41,17 +39,16 @@ enables:
   - urn:ngm:class:digital-double
   - urn:ngm:class:de-aging
   - urn:ngm:class:talking-head-synthesis
-  - urn:ngm:class:synthetic-data-generation
   - urn:ngm:class:entertainment-content
 dependsOn:
   - urn:ngm:class:convolutional-neural-network
-  - urn:ngm:class:generative-adversarial-networks
+  - urn:ngm:class:generative-adversarial-network
   - urn:ngm:class:diffusion-model
   - urn:ngm:class:stable-diffusion
   - urn:ngm:class:autoencoder
   - urn:ngm:class:variational-autoencoder
   - urn:ngm:class:u-net
-  - urn:ngm:class:transformer
+  - urn:ngm:class:transformer-architecture
 implements:
   - urn:ngm:class:encoder-decoder
   - urn:ngm:class:identity-disentanglement
@@ -100,9 +97,9 @@ relatedTo:
   - urn:ngm:class:deepfakes-and-fraudulent-content
   - urn:ngm:class:style-transfer
   - urn:ngm:class:synthetic-identity
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T01:15:00Z"}
 ---
 
 # Face Swap
 
-Face Swap is the family of computer vision techniques that transfers the identity of a source face onto a target image, video frame, or live stream while preserving the target's pose, expression, illumination, occlusions, and surrounding scene context, formalised as the conditional generation pro...
+Face swap is a computer-vision and generative-modelling technique that replaces the identity of the face in a target image, video or live stream with that of a source person, while keeping the target's pose, expression, lighting, occlusions and scene. It is implemented with autoencoders, generative adversarial networks or diffusion models, and is used in visual effects, anonymisation and avatars, and in fraud and non-consensual imagery.

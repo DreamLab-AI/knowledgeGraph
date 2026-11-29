@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Decision theory is the formal study of how a rational agent should choose among actions whose outcomes are uncertain, combining probabilities over states of the world with utilities over outcomes to select actions that maximise expected utility. Its normative branch prescribes optimal choice under axioms of rationality, while its descriptive branch studies how agents actually decide. It provides the foundational framework for rational action in artificial intelligence, economics, and operations research.",
+  "definition": "Decision theory is the formal study of rational choice under uncertainty. It models an agent's beliefs as probabilities over states of the world and its preferences as utilities over outcomes, and asks which action the agent should take. A normative branch prescribes choices from axioms of rationality, chiefly expected utility maximisation, while a descriptive branch records how people actually decide. It underlies economics, statistics, operations research and the design of artificial agents.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:artificial-intelligence",
@@ -196,10 +196,6 @@
     ],
     "partOf": [],
     "relatedTo": [
-      {
-        "id": "urn:ngm:class:operations-research",
-        "label": "Operations Research"
-      },
       {
         "id": "urn:ngm:class:bayesian-inference",
         "label": "Bayesian Inference"
@@ -577,8 +573,8 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -770,6 +766,10 @@
       "label": "Bayesian Decision Theory"
     },
     {
+      "slug": "behavioural-science",
+      "label": "Behavioural Science"
+    },
+    {
       "slug": "decision-making",
       "label": "Decision Making"
     },
@@ -780,11 +780,117 @@
     {
       "slug": "safety-and-alignment",
       "label": "Safety and alignment"
+    },
+    {
+      "slug": "statistical-decision-theory",
+      "label": "Statistical Decision Theory"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://plato.stanford.edu/entries/decision-theory/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.jstor.org/stable/1909829"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.jstor.org/stable/1907921"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.jstor.org/stable/1884324"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.nobelprize.org/prizes/economic-sciences/1978/summary/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.jstor.org/stable/1914185"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.nobelprize.org/prizes/economic-sciences/2002/summary/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.nobelprize.org/prizes/economic-sciences/2017/summary/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://plato.stanford.edu/entries/decision-causal/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://intelligence.org/files/DeathInDamascus.pdf"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://intelligence.org/files/TDT.pdf"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1609.03543"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "http://incompleteideas.net/book/the-book-2nd.html"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://aima.cs.berkeley.edu/"
+    },
+    {
+      "id": "15",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/65694.html"
+    },
+    {
+      "id": "16",
+      "rel": "standard",
+      "resource": "https://www.nist.gov/itl/ai-risk-management-framework"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1606.03137"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2512.15584"
+    },
+    {
+      "id": "19",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.europarl.europa.eu/legislative-train/spotlight-Simplification%202024-2029/file-digital-omnibus-on-ai"
+    }
+  ]
 }

@@ -11,7 +11,7 @@ is-a:
   - urn:ngm:class:mechanism-design
 enables:
   - urn:ngm:class:automated-market-maker
-  - urn:ngm:class:decentralized-finance-de-fi
+  - urn:ngm:class:decentralised-finance
 uses:
   - urn:ngm:class:smart-contract
 relatedTo:

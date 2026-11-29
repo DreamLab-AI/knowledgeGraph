@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Generative Design
 resource: urn:ngm:class:generative-design
-domain: ai
+domain: artificial-intelligence
 description: Generative Design is a computational design methodology in which algorithms autonomously explore a defined design space—bounded by performance constraints, manufacturing requirements, and material properties—to generate and evaluate large numbers of design candidates, surfacing options that meet objectives a human designer specifies but did not hand-craft. Implemented through topology optimisation
 maturity: emerging
 quality: 0.8

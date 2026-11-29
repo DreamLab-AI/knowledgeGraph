@@ -3,8 +3,8 @@ okf_version: "0.2"
 type: Class
 title: Beam Search
 resource: urn:ngm:class:beam-search
-domain: ai
-description: Beam search is a heuristic search algorithm that explores a graph by expanding the most promising nodes within a fixed-width frontier, called the beam, at each step. In sequence generation tasks it retains the top-k candidate sequences at each decoding step rather than pursuing a single greedy choice, balancing exploration against computational cost.
+domain: artificial-intelligence
+description: Beam search is a heuristic [[Search Algorithm|graph-search]] method that keeps only a fixed number of the best partial solutions, the beam, at each step and expands them in parallel. It sits between greedy search, which keeps one candidate, and exhaustive search, which keeps all of them. It originated in speech recognition and is now a standard way to decode output sequences from neural translatio
 maturity: mature
 quality: 0.95
 is-a:
@@ -28,7 +28,7 @@ requires:
 enables:
   - urn:ngm:class:text-generation
   - urn:ngm:class:machine-translation
-  - urn:ngm:class:speech-recognition
+  - urn:ngm:class:automatic-speech-recognition
   - urn:ngm:class:sequence-to-sequence-learning
   - urn:ngm:class:text-summarisation
   - urn:ngm:class:code-generation
@@ -50,6 +50,7 @@ implements:
   - urn:ngm:class:dynamic-programming
   - urn:ngm:class:heuristic-methods
   - urn:ngm:class:autoregressive-model
+  - urn:ngm:class:heuristic-search
 contrastsWith:
   - urn:ngm:class:greedy-decoding
   - urn:ngm:class:nucleus-sampling
@@ -93,9 +94,9 @@ relatedTo:
   - urn:ngm:class:diverse-beam-search
   - urn:ngm:class:coverage-penalty
   - urn:ngm:class:large-language-model-training
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Beam Search
 
-Beam search is a heuristic search algorithm that explores a graph by expanding the most promising nodes within a fixed-width frontier, called the beam, at each step. In sequence generation tasks it retains the top-k candidate sequences at each decoding step rather than pursuing a single greedy choice, balancing exploration against computational cost.
+Beam search is a heuristic [[Search Algorithm|graph-search]] method that keeps only a fixed number of the best partial solutions, the beam, at each step and expands them in parallel. It sits between greedy search, which keeps one candidate, and exhaustive search, which keeps all of them. It originated in speech recognition and is now a standard way to decode output sequences from neural translation, speech and language models.

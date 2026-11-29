@@ -18,11 +18,10 @@ hasPart:
 requires:
   - urn:ngm:class:api-design
   - urn:ngm:class:identity-federation
-  - urn:ngm:class:data-serialization
-  - urn:ngm:class:data-serialization
+  - urn:ngm:class:serialisation
 enables:
   - urn:ngm:class:interoperability
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:digital-twin
   - urn:ngm:class:composable-architecture
 dependsOn:

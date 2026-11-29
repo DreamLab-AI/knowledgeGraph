@@ -104,8 +104,8 @@
         "label": "Structured Light"
       },
       {
-        "id": "urn:ngm:class:time-of-flight-sensor",
-        "label": "Time-of-Flight Sensor"
+        "id": "urn:ngm:class:time-of-flight",
+        "label": "Time Of Flight"
       }
     ],
     "supports": [
@@ -130,8 +130,8 @@
         "label": "3D Perception"
       },
       {
-        "id": "urn:ngm:class:gaussian-splatting",
-        "label": "Gaussian Splatting"
+        "id": "urn:ngm:class:3-d-gaussian-splatting",
+        "label": "3D Gaussian Splatting"
       },
       {
         "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
@@ -250,8 +250,8 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:environmental-mapping",
-        "label": "Environmental Mapping"
+        "id": "urn:ngm:class:environment-mapping",
+        "label": "Environment Mapping"
       },
       {
         "id": "urn:ngm:class:point-cloud-generation",
@@ -332,7 +332,7 @@
         "label": "Change Detection"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       }
     ],

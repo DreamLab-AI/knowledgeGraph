@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "AI companions are a class of consumer-facing conversational artificial intelligence systems explicitly designed and marketed to form ongoing affective, social, and parasocial relationships with individual human users\u2014distinct from task-oriented assistants (Siri, Alexa, Google Assistant) that opti...",
+  "definition": "AI companions are consumer conversational systems, usually built on a [[Large Language Model]], that are designed and marketed to sustain an ongoing, personalised social or emotional relationship with one user. They differ from task-oriented assistants and general-purpose chatbots in that the intended value is the felt experience of being remembered and attended to, not task completion. They span text apps, voice and avatar products, and wearables, and since 2024 have attracted litigation and specific regulation.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-application",
@@ -30,8 +30,8 @@
       "label": "Conversational AI"
     },
     {
-      "id": "urn:ngm:class:ai-agent-system",
-      "label": "AI Agent System"
+      "id": "urn:ngm:class:ai-agent",
+      "label": "AI Agent"
     },
     {
       "id": "urn:ngm:class:large-language-model-application",
@@ -64,10 +64,6 @@
         "label": "Persona System"
       },
       {
-        "id": "urn:ngm:class:memory-store",
-        "label": "Long-Term Memory Store"
-      },
-      {
         "id": "urn:ngm:class:affective-tone-module",
         "label": "Affective Tone Module"
       },
@@ -82,10 +78,6 @@
       {
         "id": "urn:ngm:class:subscription-paywall",
         "label": "Subscription Paywall"
-      },
-      {
-        "id": "urn:ngm:class:content-moderation",
-        "label": "Content Moderation Pipeline"
       }
     ],
     "requires": [
@@ -108,10 +100,6 @@
       {
         "id": "urn:ngm:class:reinforcement-learning-from-human-feedback",
         "label": "Reinforcement Learning from Human Feedback"
-      },
-      {
-        "id": "urn:ngm:class:large-language-model",
-        "label": "Large Language Model"
       },
       {
         "id": "urn:ngm:class:gpu-inference-capacity",
@@ -198,14 +186,6 @@
       {
         "id": "urn:ngm:class:memory-retrieval",
         "label": "Memory Retrieval"
-      },
-      {
-        "id": "urn:ngm:class:sentiment-analysis",
-        "label": "Sentiment Tracking"
-      },
-      {
-        "id": "urn:ngm:class:age-verification",
-        "label": "Age Gating"
       }
     ],
     "contrastsWith": [
@@ -257,16 +237,8 @@
         "label": "Direct Preference Optimisation"
       },
       {
-        "id": "urn:ngm:class:speech-synthesis",
-        "label": "Speech Synthesis"
-      },
-      {
         "id": "urn:ngm:class:live2d-animation",
         "label": "Live2D Animation"
-      },
-      {
-        "id": "urn:ngm:class:image-generation",
-        "label": "Diffusion Image Generation"
       },
       {
         "id": "urn:ngm:class:safety-classifiers",
@@ -317,8 +289,8 @@
         "label": "Ofcom Guidance"
       },
       {
-        "id": "urn:ngm:class:uk-online-safety-act",
-        "label": "UK Online Safety Act"
+        "id": "urn:ngm:class:online-safety-act-2023",
+        "label": "Online Safety Act 2023"
       },
       {
         "id": "urn:ngm:class:eu-ai-act",
@@ -327,10 +299,6 @@
       {
         "id": "urn:ngm:class:ftc-ai-enforcement",
         "label": "FTC AI Enforcement"
-      },
-      {
-        "id": "urn:ngm:class:ofcom",
-        "label": "Ofcom Guidance"
       }
     ],
     "partOf": [],
@@ -382,14 +350,19 @@
       "slug": "artificial-intelligence"
     },
     {
-      "id": "urn:ngm:class:artificial-intelligence-core",
-      "label": "Artificial Intelligence Core",
-      "slug": "artificial-intelligence-core"
+      "id": "urn:ngm:class:autonomous-agent",
+      "label": "Autonomous Agent",
+      "slug": "autonomous-agent"
     },
     {
       "id": "urn:ngm:class:cognitive-ai",
       "label": "Cognitive AI",
       "slug": "cognitive-ai"
+    },
+    {
+      "id": "urn:ngm:class:goal-directed-system",
+      "label": "Goal-Directed System",
+      "slug": "goal-directed-system"
     },
     {
       "id": "urn:ngm:class:human-computer-interaction",
@@ -402,9 +375,9 @@
       "slug": "natural-language-processing"
     },
     {
-      "id": "urn:ngm:class:ai-technique",
-      "label": "AI Technique",
-      "slug": "ai-technique"
+      "id": "urn:ngm:class:agent",
+      "label": "Agent",
+      "slug": "agent"
     },
     {
       "id": "urn:ngm:class:cognitive-architecture",
@@ -432,14 +405,19 @@
       "slug": "neuro-symbolic-ai"
     },
     {
-      "id": "urn:ngm:class:agent",
-      "label": "Agent",
-      "slug": "agent"
+      "id": "urn:ngm:class:sc-platform-and-environment",
+      "label": "Platform and Environment",
+      "slug": "sc-platform-and-environment"
     },
     {
       "id": "urn:ngm:class:agent-based-modelling",
       "label": "Agent-Based Modelling",
       "slug": "agent-based-modelling"
+    },
+    {
+      "id": "urn:ngm:class:agent-entity",
+      "label": "Agent Entity",
+      "slug": "agent-entity"
     },
     {
       "id": "urn:ngm:class:ai-model-architecture",
@@ -452,19 +430,19 @@
       "slug": "interdisciplinary-science"
     },
     {
+      "id": "urn:ngm:class:spatial-computing",
+      "label": "Spatial Computing",
+      "slug": "spatial-computing"
+    },
+    {
       "id": "urn:ngm:class:symbolic-reasoning",
       "label": "Symbolic Reasoning",
       "slug": "symbolic-reasoning"
     },
     {
-      "id": "urn:ngm:class:agent-entity",
-      "label": "Agent Entity",
-      "slug": "agent-entity"
-    },
-    {
-      "id": "urn:ngm:class:complex-systems-science",
-      "label": "Complex Systems Science",
-      "slug": "complex-systems-science"
+      "id": "urn:ngm:class:ai-technique",
+      "label": "AI Technique",
+      "slug": "ai-technique"
     },
     {
       "id": "urn:ngm:class:complexity-science",
@@ -517,6 +495,11 @@
       "slug": "scientific-machine-learning"
     },
     {
+      "id": "urn:ngm:class:artificial-intelligence-core",
+      "label": "Artificial Intelligence Core",
+      "slug": "artificial-intelligence-core"
+    },
+    {
       "id": "urn:ngm:class:foundation-model-capability",
       "label": "Foundation Model Capability",
       "slug": "foundation-model-capability"
@@ -530,11 +513,6 @@
       "id": "urn:ngm:class:general-intelligence",
       "label": "General Intelligence",
       "slug": "general-intelligence"
-    },
-    {
-      "id": "urn:ngm:class:sc-platform-and-environment",
-      "label": "Platform and Environment",
-      "slug": "sc-platform-and-environment"
     },
     {
       "id": "urn:ngm:class:scientific-discovery",
@@ -567,11 +545,6 @@
       "slug": "infra-software-engineering"
     },
     {
-      "id": "urn:ngm:class:spatial-computing",
-      "label": "Spatial Computing",
-      "slug": "spatial-computing"
-    },
-    {
       "id": "urn:ngm:class:cat-ai-infrastructure",
       "label": "AI Infrastructure (Artificial Intelligence)",
       "slug": "cat-ai-infrastructure"
@@ -590,11 +563,6 @@
       "id": "urn:ngm:class:pre-trained-model",
       "label": "Pre-Trained Model",
       "slug": "pre-trained-model"
-    },
-    {
-      "id": "urn:ngm:class:machine-learning-discipline-models",
-      "label": "Machine Learning Models",
-      "slug": "machine-learning-discipline-models"
     },
     {
       "id": "urn:ngm:class:model",
@@ -651,8 +619,16 @@
         "label": "Machine Learning"
       },
       {
+        "id": "urn:ngm:class:machine-learning-discipline-pipeline",
+        "label": "Machine Learning Pipeline"
+      },
+      {
         "id": "urn:ngm:class:sensor-fusion",
         "label": "Sensor Fusion"
+      },
+      {
+        "id": "urn:ngm:class:alignment-techniques",
+        "label": "Alignment Techniques"
       },
       {
         "id": "urn:ngm:class:context-management",
@@ -661,14 +637,6 @@
       {
         "id": "urn:ngm:class:knowledge-base",
         "label": "Knowledge Base"
-      },
-      {
-        "id": "urn:ngm:class:language-modeling",
-        "label": "Language Modeling"
-      },
-      {
-        "id": "urn:ngm:class:tokenization",
-        "label": "Tokenisation"
       }
     ],
     "enables": [
@@ -735,11 +703,15 @@
         "label": "Speech Processing"
       },
       {
-        "id": "urn:ngm:class:active-learning",
-        "label": "Active Learning"
+        "id": "urn:ngm:class:agent-frameworks",
+        "label": "Agent Frameworks"
       }
     ],
     "implements": [
+      {
+        "id": "urn:ngm:class:facial-action-coding-system",
+        "label": "Facial Action Coding System"
+      },
       {
         "id": "urn:ngm:class:coreference-resolution",
         "label": "Coreference Resolution"
@@ -767,10 +739,6 @@
       {
         "id": "urn:ngm:class:autonomous-behavior",
         "label": "Autonomous Behavior"
-      },
-      {
-        "id": "urn:ngm:class:decision-making",
-        "label": "Decision Making"
       }
     ],
     "contrastsWith": [
@@ -799,12 +767,12 @@
         "label": "Scripted Chatbot"
       },
       {
-        "id": "urn:ngm:class:expert-systems",
-        "label": "Expert System"
+        "id": "urn:ngm:class:chatbot",
+        "label": "Chatbot"
       },
       {
-        "id": "urn:ngm:class:black-box-machine-learning",
-        "label": "Black-Box Machine Learning"
+        "id": "urn:ngm:class:conversational-ai",
+        "label": "Conversational AI"
       }
     ],
     "bridgesTo": [
@@ -837,8 +805,8 @@
         "label": "Spatial Computing"
       },
       {
-        "id": "urn:ngm:class:algorithmic-trading",
-        "label": "Algorithmic Trading"
+        "id": "urn:ngm:class:agentic-internet",
+        "label": "Agentic Internet"
       }
     ],
     "uses": [
@@ -849,6 +817,10 @@
       {
         "id": "urn:ngm:class:machine-learning",
         "label": "Machine Learning"
+      },
+      {
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       },
       {
         "id": "urn:ngm:class:behavioral-modeling",
@@ -869,10 +841,6 @@
       {
         "id": "urn:ngm:class:facial-recognition",
         "label": "Facial Recognition"
-      },
-      {
-        "id": "urn:ngm:class:natural-language-processing",
-        "label": "Natural Language Processing"
       }
     ],
     "supports": [
@@ -923,27 +891,39 @@
         "label": "W3C Voice Browser Working Group"
       },
       {
+        "id": "urn:ngm:class:agent-communication-protocol",
+        "label": "Agent Communication Protocol"
+      },
+      {
+        "id": "urn:ngm:class:agent-to-agent-protocol",
+        "label": "Agent-to-Agent Protocol"
+      },
+      {
+        "id": "urn:ngm:class:model-context-protocol",
+        "label": "Model Context Protocol"
+      },
+      {
         "id": "urn:ngm:class:ieee-p7014",
         "label": "IEEE P7014"
       },
       {
-        "id": "urn:ngm:class:alan-turing-institute",
-        "label": "Alan Turing Institute"
-      },
-      {
         "id": "urn:ngm:class:aaai-cognitive-systems",
         "label": "AAAI Cognitive Systems"
-      },
-      {
-        "id": "urn:ngm:class:advances-in-cognitive-systems-journal",
-        "label": "Advances in Cognitive Systems Journal"
-      },
-      {
-        "id": "urn:ngm:class:cognitive-science-society",
-        "label": "Cognitive Science Society"
       }
     ],
     "partOf": [
+      {
+        "id": "urn:ngm:class:ai-system",
+        "label": "AI System"
+      },
+      {
+        "id": "urn:ngm:class:autonomous-system",
+        "label": "Autonomous System"
+      },
+      {
+        "id": "urn:ngm:class:intelligent-environment",
+        "label": "Intelligent Environment"
+      },
       {
         "id": "urn:ngm:class:multi-agent-system",
         "label": "Multi-Agent System"
@@ -953,28 +933,16 @@
         "label": "Artificial Intelligence"
       },
       {
-        "id": "urn:ngm:class:complex-systems-science",
-        "label": "Complex Systems Science"
-      },
-      {
         "id": "urn:ngm:class:complexity-science",
         "label": "Complexity Science"
       },
       {
+        "id": "urn:ngm:class:computational-intelligence",
+        "label": "Computational Intelligence"
+      },
+      {
         "id": "urn:ngm:class:computational-social-science",
         "label": "Computational Social Science"
-      },
-      {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
-      },
-      {
-        "id": "urn:ngm:class:machine-learning-discipline-pipeline",
-        "label": "Machine Learning Pipeline"
-      },
-      {
-        "id": "urn:ngm:class:deep-learning",
-        "label": "Deep Learning"
       }
     ],
     "relatedTo": [
@@ -1382,8 +1350,8 @@
       "label": "Turkle 2024 Artificial Intimacy NPR NYT"
     },
     {
-      "slug": "uk-online-safety-act",
-      "label": "UK Online Safety Act"
+      "slug": "online-safety-act-2023",
+      "label": "Online Safety Act 2023"
     },
     {
       "slug": "uk-online-safety-act-2023-c-50",
@@ -1418,8 +1386,8 @@
       "label": "Weizenbaum 1976 Computer Power and Human Reason"
     },
     {
-      "slug": "ai-agent-system",
-      "label": "AI Agent System"
+      "slug": "ai-agent",
+      "label": "AI Agent"
     },
     {
       "slug": "ai-technique",
@@ -1448,10 +1416,6 @@
     {
       "slug": "generative-ai",
       "label": "Generative AI"
-    },
-    {
-      "slug": "reinforcement-learning-from-human-feedback",
-      "label": "Reinforcement Learning from Human Feedback"
     }
   ],
   "backlinks": [
@@ -1496,5 +1460,142 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/365153.365168"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1080/00332747.1956.11023049"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.theverge.com/a/luka-artificial-intelligence-memorial-roman-mazurenko-bot"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.sfgate.com/tech/article/replika-san-francisco-ai-chatbot-17915543.php"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.reuters.com/technology/artificial-intelligence/google-hires-characterai-cofounders-licenses-its-models-information-reports-2024-08-02/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.crn.com/news/ai/2024/google-s-2-7b-character-ai-deal-elevates-gemini-vs-microsoft-aws-partners"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.hhs.gov/sites/default/files/surgeon-general-social-connection-advisory.pdf"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://techcrunch.com/2025/08/12/ai-companion-apps-on-track-to-pull-in-120m-in-2025/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.commonsensemedia.org/sites/default/files/research/report/talk-trust-and-trade-offs_2025_web.pdf"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s44184-023-00047-6"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.mozillafoundation.org/en/blog/creepyexe-mozilla-urges-public-to-swipe-left-on-romantic-ai-chatbots-due-to-major-privacy-red-flags/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://blog.character.ai/u18-chat-announcement/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://blog.character.ai/an-update-on-changes-to-our-under-18-experience/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://blog.character.ai/continuing-to-build-upon-our-safety-priorities/"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.courthousenews.com/florida-judge-rules-ai-chatbots-not-protected-by-first-amendment/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.courtlistener.com/docket/69300919/115/garcia-v-character-technologies-inc/"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://chatbotlaws.com/character-ai-lawsuits/"
+    },
+    {
+      "id": "18",
+      "rel": "standard",
+      "resource": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB243"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.ftc.gov/news-events/news/press-releases/2025/09/ftc-launches-inquiry-ai-chatbots-acting-companions"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.edpb.europa.eu/news/ai-the-italian-supervisory-authority-fines-company-behind-chatbot-replika_et"
+    },
+    {
+      "id": "21",
+      "rel": "standard",
+      "resource": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act"
+    },
+    {
+      "id": "22",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://www.ofcom.org.uk/online-safety/illegal-and-harmful-content/open-letter-to-uk-online-service-providers-regarding-generative-ai-and-chatbots?language=en"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://www.ofcom.org.uk/online-safety/illegal-and-harmful-content/ai-chatbots-and-online-regulation-what-you-need-to-know"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://www.ofcom.org.uk/online-safety/illegal-and-harmful-content/ofcom-investigates-ai-companion-chatbot-service"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://www.ofcom.org.uk/online-safety/illegal-and-harmful-content/investigation-into-x-and-scope-of-the-online-safety-act"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://www.ofcom.org.uk/online-safety/protecting-children/eight-in-10-uk-children-now-using-ai-chatbots-vs.-two-thirds-of-adults"
+    }
+  ]
 }

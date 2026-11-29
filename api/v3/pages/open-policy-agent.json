@@ -170,8 +170,8 @@
         "label": "Identity Management"
       },
       {
-        "id": "urn:ngm:class:technical-standards",
-        "label": "Technical Standards"
+        "id": "urn:ngm:class:technical-standard",
+        "label": "Technical Standard"
       },
       {
         "id": "urn:ngm:class:privacy-framework",
@@ -406,8 +406,8 @@
       "label": "API Gateway"
     },
     {
-      "slug": "access-control-system",
-      "label": "Access Control System"
+      "slug": "access-control",
+      "label": "Access Control"
     }
   ],
   "reviewBinding": {

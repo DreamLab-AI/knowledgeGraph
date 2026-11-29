@@ -10,14 +10,14 @@ quality: 0.5
 is-a:
   - urn:ngm:class:ai-application
 hasPart:
-  - urn:ngm:class:agents
+  - urn:ngm:class:agent
   - urn:ngm:class:smart-contract
 requires:
   - urn:ngm:class:blockchain
 bridgesTo:
   - urn:ngm:class:blockchain
 uses:
-  - urn:ngm:class:nostr-protocol
+  - urn:ngm:class:nostr
   - urn:ngm:class:distributed-identity
   - urn:ngm:class:distributed-computing
 relatedTo:

@@ -4,7 +4,7 @@
   "slug": "markov-chain-monte-carlo",
   "public": true,
   "classIri": "urn:ngm:class:markov-chain-monte-carlo",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
@@ -80,8 +80,8 @@
         "label": "Variational Inference"
       },
       {
-        "id": "urn:ngm:class:normalising-flows",
-        "label": "Normalising Flows"
+        "id": "urn:ngm:class:normalising-flow",
+        "label": "Normalising Flow"
       },
       {
         "id": "urn:ngm:class:sequential-monte-carlo",
@@ -131,14 +131,6 @@
       {
         "id": "urn:ngm:class:gaussian-process",
         "label": "Gaussian Process"
-      },
-      {
-        "id": "urn:ngm:class:convergence",
-        "label": "Convergence Diagnostics"
-      },
-      {
-        "id": "urn:ngm:class:neural-network",
-        "label": "Bayesian Neural Network"
       },
       {
         "id": "urn:ngm:class:convergence",
@@ -336,10 +328,6 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
       },
@@ -360,12 +348,28 @@
       "label": "Bayes Theorem"
     },
     {
+      "slug": "energy-based-model",
+      "label": "Energy-Based Model"
+    },
+    {
       "slug": "gaussian-distribution",
       "label": "Gaussian Distribution"
     },
     {
+      "slug": "laplace-approximation",
+      "label": "Laplace Approximation"
+    },
+    {
+      "slug": "marginal-likelihood",
+      "label": "Marginal Likelihood"
+    },
+    {
       "slug": "markov-chain",
       "label": "Markov Chain"
+    },
+    {
+      "slug": "numpyro",
+      "label": "NumPyro"
     },
     {
       "slug": "probabilistic-inference",
@@ -374,6 +378,10 @@
     {
       "slug": "probabilistic-model",
       "label": "Probabilistic Model"
+    },
+    {
+      "slug": "pymc",
+      "label": "PyMC"
     },
     {
       "slug": "sampling",

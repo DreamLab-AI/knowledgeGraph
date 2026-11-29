@@ -14,35 +14,47 @@ requires:
   - urn:ngm:class:delivery-guarantees
 enables:
   - urn:ngm:class:asynchronous-execution
-  - urn:ngm:class:microservices-architecture
+  - urn:ngm:class:microservices
   - urn:ngm:class:event-driven-architecture
   - urn:ngm:class:stream-processing
   - urn:ngm:class:distributed-collaboration
+  - urn:ngm:class:scalability
+  - urn:ngm:class:resilience
+  - urn:ngm:class:fault-tolerance
+implements:
+  - urn:ngm:class:rabbitmq
+  - urn:ngm:class:apache-kafka
 contrastsWith:
   - urn:ngm:class:synchronous-communication
   - urn:ngm:class:remote-procedure-call
 bridgesTo:
   - urn:ngm:class:federated-learning
-  - urn:ngm:class:multi-agent-systems
+  - urn:ngm:class:multi-agent-system
 uses:
   - urn:ngm:class:message-queue
   - urn:ngm:class:message-broker
   - urn:ngm:class:publish-subscribe-pattern
-  - urn:ngm:class:protocol-buffer
   - urn:ngm:class:protocol-buffer
 supports:
   - urn:ngm:class:parallel-processing
   - urn:ngm:class:edge-computing
   - urn:ngm:class:fault-tolerance
   - urn:ngm:class:backpressure
+  - urn:ngm:class:microservices
+  - urn:ngm:class:webhook
 standardizedBy:
   - urn:ngm:class:amqp
   - urn:ngm:class:mqtt
+partOf:
+  - urn:ngm:class:event-driven-architecture
 relatedTo:
   - urn:ngm:class:ai-infrastructure
-  - urn:ngm:class:cloud-native-architecture
+  - urn:ngm:class:cloud-native
   - urn:ngm:class:eventual-consistency
   - urn:ngm:class:reactive-programming
+  - urn:ngm:class:message-queue
+  - urn:ngm:class:distributed-system
+  - urn:ngm:class:rest-api
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

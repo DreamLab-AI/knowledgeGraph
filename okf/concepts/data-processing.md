@@ -4,7 +4,7 @@ type: Class
 title: Data Processing
 resource: urn:ngm:class:data-processing
 domain: data
-description: Data Processing is the systematic application of operations — collection, validation, transformation, aggregation, enrichment, and storage — that convert raw, unstructured, or heterogeneous input data into organised, queryable, and semantically coherent representations suitable for analysis, machine learning, or real-time decision-making. It encompasses both batch and streaming paradigms, spanning
+description: "Data processing is the set of operations that turns collected data into a form fit for use: acquiring, validating, cleaning, transforming, aggregating, enriching and storing it so that it can be queried, analysed, used to train models or acted on in real time. It spans batch and streaming execution, runs on single machines or distributed clusters, and sits between data ingestion and analytical or "
 maturity: mature
 quality: 0.72
 is-a:
@@ -14,7 +14,6 @@ hasPart:
   - urn:ngm:class:etl-pipeline
   - urn:ngm:class:stream-processing
   - urn:ngm:class:batch-processing
-  - urn:ngm:class:etl-pipeline
 requires:
   - urn:ngm:class:data-ingestion
   - urn:ngm:class:data-storage
@@ -48,9 +47,9 @@ relatedTo:
   - urn:ngm:class:data-quality
   - urn:ngm:class:data-lake
   - urn:ngm:class:data-warehouse
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T01:15:00Z"}
 ---
 
 # Data Processing
 
-Data Processing is the systematic application of operations — collection, validation, transformation, aggregation, enrichment, and storage — that convert raw, unstructured, or heterogeneous input data into organised, queryable, and semantically coherent representations suitable for analysis, machine learning, or real-time decision-making. It encompasses both batch and streaming paradigms, spanning ETL/ELT pipelines, in-memory computation frameworks, and edge preprocessing workflows that must balance throughput, latency, fault-tolerance, and data quality. Architecturally, data processing sits between raw data ingestion and higher-order analytical or AI workloads, acting as the foundational substrate for knowledge extraction, model training, and operational intelligence. Mature implementations employ declarative query languages, distributed execution engines, schema registries, and lineage tracking to ensure reproducibility and governance across the full data lifecycle.
+Data processing is the set of operations that turns collected data into a form fit for use: acquiring, validating, cleaning, transforming, aggregating, enriching and storing it so that it can be queried, analysed, used to train models or acted on in real time. It spans batch and streaming execution, runs on single machines or distributed clusters, and sits between data ingestion and analytical or machine-learning workloads.

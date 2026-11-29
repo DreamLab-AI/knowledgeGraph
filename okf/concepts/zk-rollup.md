@@ -26,7 +26,7 @@ contrastsWith:
   - urn:ngm:class:sidechain
   - urn:ngm:class:state-channel
 bridgesTo:
-  - urn:ngm:class:layer-2-networks
+  - urn:ngm:class:layer2
 uses:
   - urn:ngm:class:smart-contract
 partOf:

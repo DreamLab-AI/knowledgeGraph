@@ -14,23 +14,22 @@ requires:
   - urn:ngm:class:fault-tolerance
 enables:
   - urn:ngm:class:consensus-mechanism
-  - urn:ngm:class:byzantine-fault-tolerant-system
+  - urn:ngm:class:byzantine-fault-tolerance
 implements:
   - urn:ngm:class:consensus-mechanism
 contrastsWith:
-  - urn:ngm:class:raft-consensus
+  - urn:ngm:class:raft
 bridgesTo:
   - urn:ngm:class:fault-tolerance
 uses:
   - urn:ngm:class:voting-mechanism
 supports:
   - urn:ngm:class:pbft
-  - urn:ngm:class:raft-consensus
+  - urn:ngm:class:raft
 partOf:
   - urn:ngm:class:distributed-consensus
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
 relatedTo:
-  - urn:ngm:class:distributed-consensus
   - urn:ngm:class:voting-mechanism
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---

@@ -14,7 +14,7 @@ requires:
   - urn:ngm:class:learning-management-system
   - urn:ngm:class:collaboration-platform
 enables:
-  - urn:ngm:class:collaborative-systems-modality-learning
+  - urn:ngm:class:collective-learning
   - urn:ngm:class:immersive-learning
 relatedTo:
   - urn:ngm:class:education-metaverse

@@ -4,7 +4,7 @@ type: Class
 title: Canary Deployment
 resource: urn:ngm:class:canary-deployment
 domain: machine-learning
-description: Canary deployment is a progressive release strategy in which a new version of a service or model is exposed to a small subset of traffic before being rolled out more widely. Operators monitor health, performance and quality metrics on the canary cohort, promoting the release only if it behaves acceptably and otherwise rolling back. It limits the blast radius of a faulty change and is widely used i
+description: Canary deployment is a progressive release technique in which a new version of a service, configuration or machine-learning model is first exposed to a small, instrumented share of production traffic while the rest continues to use the stable version. Operators or automation compare the canary's health and quality metrics with the baseline, then either widen the rollout in stages or revert, so tha
 maturity: established
 quality: 0.62
 is-a:
@@ -26,7 +26,7 @@ requires:
   - urn:ngm:class:continuous-integration
   - urn:ngm:class:ci-cd
   - urn:ngm:class:monitoring
-  - urn:ngm:class:automated-testing
+  - urn:ngm:class:test-automation
   - urn:ngm:class:version-control
   - urn:ngm:class:telemetry
   - urn:ngm:class:service-mesh
@@ -93,9 +93,9 @@ relatedTo:
   - urn:ngm:class:infrastructure-as-code
   - urn:ngm:class:gitops
   - urn:ngm:class:dora-metrics
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T22:00:00Z"}
 ---
 
 # Canary Deployment
 
-Canary deployment is a progressive release strategy in which a new version of a service or model is exposed to a small subset of traffic before being rolled out more widely. Operators monitor health, performance and quality metrics on the canary cohort, promoting the release only if it behaves acceptably and otherwise rolling back. It limits the blast radius of a faulty change and is widely used in continuous delivery pipelines and in serving machine-learning models.
+Canary deployment is a progressive release technique in which a new version of a service, configuration or machine-learning model is first exposed to a small, instrumented share of production traffic while the rest continues to use the stable version. Operators or automation compare the canary's health and quality metrics with the baseline, then either widen the rollout in stages or revert, so that a faulty change reaches few users.

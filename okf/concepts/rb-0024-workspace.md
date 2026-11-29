@@ -10,7 +10,7 @@ quality: 0.7
 is-a:
   - urn:ngm:class:robo-actuation-and-control
 dependsOn:
-  - urn:ngm:class:rb-0021-robot-kinematics
+  - urn:ngm:class:robot-kinematics
   - urn:ngm:class:rb-0026-robot-joint
 relatedTo:
   - urn:ngm:class:rb-0023-degrees-of-freedom

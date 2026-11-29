@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Resolution Bucketing
 resource: urn:ngm:class:resolution-bucketing
-domain: ai
+domain: artificial-intelligence
 description: Resolution bucketing is a training-data preparation technique for diffusion and other image-generation models that groups training images into a fixed set of aspect-ratio and size buckets rather than forcing every image to a single square resolution. Each batch is drawn from a single bucket so images share dimensions, avoiding distortion from cropping or stretching while preserving GPU batching ef
 maturity: established
 quality: 0.72

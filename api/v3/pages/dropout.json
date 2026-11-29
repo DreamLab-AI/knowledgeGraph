@@ -33,8 +33,8 @@
         "label": "Neural Network"
       },
       {
-        "id": "urn:ngm:class:training",
-        "label": "Training"
+        "id": "urn:ngm:class:model-training",
+        "label": "Model Training"
       },
       {
         "id": "urn:ngm:class:stochastic-gradient-descent",
@@ -55,8 +55,8 @@
         "label": "Generalisation"
       },
       {
-        "id": "urn:ngm:class:model-robustness",
-        "label": "Model Robustness"
+        "id": "urn:ngm:class:robustness",
+        "label": "Robustness"
       }
     ],
     "dependsOn": [],
@@ -125,8 +125,8 @@
         "label": "Regularisation"
       },
       {
-        "id": "urn:ngm:class:model-training-pipeline",
-        "label": "Model Training Pipeline"
+        "id": "urn:ngm:class:training-pipeline",
+        "label": "Training Pipeline"
       }
     ],
     "relatedTo": [
@@ -139,8 +139,8 @@
         "label": "Recurrent Neural Network"
       },
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
         "id": "urn:ngm:class:hyperparameter-tuning",
@@ -318,16 +318,12 @@
         "label": "Model Complexity"
       },
       {
-        "id": "urn:ngm:class:training",
-        "label": "Training"
+        "id": "urn:ngm:class:model-training",
+        "label": "Model Training"
       },
       {
         "id": "urn:ngm:class:ai-application",
         "label": "AI Application"
-      },
-      {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
       },
       {
         "id": "urn:ngm:class:neural-network",
@@ -340,6 +336,10 @@
       {
         "id": "urn:ngm:class:ai-technique",
         "label": "AI Technique"
+      },
+      {
+        "id": "urn:ngm:class:responsible-ai",
+        "label": "Responsible AI"
       }
     ]
   },
@@ -403,8 +403,8 @@
       "label": "Recurrent Neural Network"
     },
     {
-      "slug": "transformers",
-      "label": "Transformers"
+      "slug": "transformer-architecture",
+      "label": "Transformer Architecture"
     }
   ],
   "reviewBinding": {

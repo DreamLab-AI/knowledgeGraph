@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Sentiment Analysis is the NLP task of determining the emotional tone, attitude, or opinion expressed in text, classifying content as positive, negative, or neutral, and extracting fine-grained emotional attributes including aspect-level sentiment, emotion detection, and subjectivity classification.",
+  "definition": "Sentiment analysis is the task of automatically identifying the attitude, opinion or emotion that a piece of text expresses, usually by assigning a polarity such as positive, negative or neutral. It sits within natural language processing and spans document-level classification, aspect-level opinion extraction and emotion labelling, using lexicons, statistical classifiers, neural networks and, more recently, prompted large language models.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:natural-language-processing",
@@ -48,10 +48,6 @@
       {
         "id": "urn:ngm:class:tokenization",
         "label": "Tokenisation"
-      },
-      {
-        "id": "urn:ngm:class:tokenization",
-        "label": "Tokenisation"
       }
     ],
     "enables": [
@@ -70,10 +66,6 @@
       {
         "id": "urn:ngm:class:customer-feedback-analysis",
         "label": "Customer Feedback Analysis"
-      },
-      {
-        "id": "urn:ngm:class:reputation-system",
-        "label": "Brand Reputation Management"
       }
     ],
     "dependsOn": [
@@ -84,10 +76,6 @@
       {
         "id": "urn:ngm:class:feature-extraction",
         "label": "Feature Extraction"
-      },
-      {
-        "id": "urn:ngm:class:annotated-dataset",
-        "label": "Labelled Training Data"
       }
     ],
     "implements": [],
@@ -113,16 +101,16 @@
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
         "id": "urn:ngm:class:large-language-model",
         "label": "Large Language Model"
       },
       {
-        "id": "urn:ngm:class:word-embeddings",
-        "label": "Word Embeddings"
+        "id": "urn:ngm:class:word-embedding",
+        "label": "Word Embedding"
       },
       {
         "id": "urn:ngm:class:recurrent-neural-network",
@@ -139,8 +127,8 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       },
       {
         "id": "urn:ngm:class:subjectivity-analysis",
@@ -167,16 +155,16 @@
   "inheritedRelations": {
     "hasPart": [
       {
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
+      },
+      {
         "id": "urn:ngm:class:coreference-resolution",
         "label": "Coreference Resolution"
       },
       {
         "id": "urn:ngm:class:machine-translation",
         "label": "Machine Translation"
-      },
-      {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
       },
       {
         "id": "urn:ngm:class:text-classification",
@@ -273,8 +261,8 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:knowledge-graphs",
-        "label": "Knowledge Graphs"
+        "id": "urn:ngm:class:knowledge-graph",
+        "label": "Knowledge Graph"
       },
       {
         "id": "urn:ngm:class:multimodal-ai-architecture-ai",
@@ -305,10 +293,6 @@
       {
         "id": "urn:ngm:class:transfer-learning",
         "label": "Transfer Learning"
-      },
-      {
-        "id": "urn:ngm:class:transformer-architecture",
-        "label": "Transformer Architecture"
       }
     ],
     "relatedTo": [
@@ -378,8 +362,8 @@
       "label": "Classification"
     },
     {
-      "slug": "collaborative-document-editing",
-      "label": "Collaborative Document Editing"
+      "slug": "collaborative-editing",
+      "label": "Collaborative Editing"
     },
     {
       "slug": "computational-linguistics",
@@ -392,6 +376,10 @@
     {
       "slug": "coreference-resolution",
       "label": "Coreference Resolution"
+    },
+    {
+      "slug": "cross-lingual-transfer",
+      "label": "Cross-Lingual Transfer"
     },
     {
       "slug": "customer-experience-management",
@@ -442,17 +430,104 @@
       "label": "Recurrent Neural Network"
     },
     {
-      "slug": "recurrent-neural-network",
-      "label": "Recurrent Neural Network"
-    },
-    {
       "slug": "translation",
       "label": "Translation"
+    },
+    {
+      "slug": "word2vec",
+      "label": "Word2Vec"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1561/1500000011"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.2200/S00416ED1V01Y201204HLT016"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/W02-1011/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://sites.cc.gatech.edu/home/isbell/classes/reading/papers/Rish.pdf"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://ojs.aaai.org/index.php/ICWSM/article/view/14550"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://nlp.stanford.edu/~manning/papers/D13-1170.pdf"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1408.5882"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1801.07883"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1810.04805"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://scis.scichina.com/en/2025/200101.pdf"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.cs.jhu.edu/~kevinduh/t/naacl24/final_pdf/paper948.pdf"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2508.07959v1"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://link.springer.com/article/10.1007/s41060-025-00805-z"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2412.12564"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://doi.org/10.3389/frai.2026.1854873"
+    },
+    {
+      "id": "16",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "17",
+      "rel": "standard",
+      "resource": "https://ai-act-service-desk.ec.europa.eu/sites/default/files/2026-01/guide-prohibited_en.pdf"
+    }
+  ]
 }

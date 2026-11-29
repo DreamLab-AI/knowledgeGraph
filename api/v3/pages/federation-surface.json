@@ -50,8 +50,8 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:json-data-interchange-format-ld-1-1-standard",
-        "label": "JSON-LD 1.1 Standard"
+        "id": "urn:ngm:class:json-data-interchange-format-ld",
+        "label": "JSON-LD"
       },
       {
         "id": "urn:ngm:class:w-3-c-vocabulary",
@@ -80,14 +80,6 @@
         "label": "Linked Data Consumption"
       },
       {
-        "id": "urn:ngm:class:monitoring",
-        "label": "Automated Monitoring"
-      },
-      {
-        "id": "urn:ngm:class:blockchain-oracle",
-        "label": "Blockchain Oracle Integration"
-      },
-      {
         "id": "urn:ngm:class:knowledge-graph-federation",
         "label": "Knowledge Graph Federation"
       }
@@ -95,7 +87,7 @@
     "dependsOn": [],
     "implements": [
       {
-        "id": "urn:ngm:class:json-data-interchange-format-ld-1-1",
+        "id": "urn:ngm:class:json-data-interchange-format-ld",
         "label": "JSON-LD 1.1"
       },
       {
@@ -188,8 +180,8 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:application-programming-interface",
-        "label": "Application Programming Interface"
+        "id": "urn:ngm:class:api",
+        "label": "API"
       },
       {
         "id": "urn:ngm:class:network-protocol",
@@ -250,8 +242,8 @@
         "label": "Distributed Collaboration"
       },
       {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
       }
     ],
     "dependsOn": [
@@ -330,6 +322,10 @@
       {
         "id": "urn:ngm:class:remote-procedure-call",
         "label": "Remote Procedure Call"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -360,8 +356,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -455,20 +451,12 @@
       "label": "HTTP Endpoint"
     },
     {
-      "slug": "json-ld-1-1",
-      "label": "JSON-LD 1.1"
+      "slug": "json-data-interchange-format-ld",
+      "label": "JSON-LD"
     },
     {
       "slug": "json-ld-1-1-spec",
       "label": "JSON-LD 1.1 Spec"
-    },
-    {
-      "slug": "json-ld-1-1-standard",
-      "label": "JSON-LD 1.1 Standard"
-    },
-    {
-      "slug": "json-ld-context",
-      "label": "JSON-LD Context"
     },
     {
       "slug": "json-ld-context",
@@ -523,24 +511,8 @@
       "label": "Linked Data Encoder"
     },
     {
-      "slug": "linked-data-encoder",
-      "label": "Linked Data Encoder"
-    },
-    {
-      "slug": "linked-data-encoder",
-      "label": "Linked Data Encoder"
-    },
-    {
       "slug": "smart-contract",
       "label": "Smart Contract"
-    },
-    {
-      "slug": "smart-contract",
-      "label": "Smart Contract"
-    },
-    {
-      "slug": "uri-canonicaliser",
-      "label": "URI Canonicaliser"
     },
     {
       "slug": "uri-canonicaliser",

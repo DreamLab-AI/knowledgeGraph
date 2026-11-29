@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Bounding Box Regression is the supervised learning task within object detection of predicting the precise coordinates of axis-aligned rectangular boxes that tightly enclose detected objects. A model outputs four continuous values \u2014 typically centre x, centre y, width, and height relative to an anchor \u2014 and is trained using smooth-L1 or IoU-based loss functions that penalise deviation from ground-truth boxes. It is jointly trained with an object classification head and combined with [[Non Maximum Suppression]] to produce the final detections. Accurate regression is critical for downstream tasks such as instance segmentation and 3-D pose estimation that consume the predicted boxes.",
+  "definition": "Bounding box regression is the part of [[Object Detection]] that predicts the coordinates of an axis-aligned rectangle enclosing an object. A network outputs four continuous values, such as centre position, width and height or the distances to the four box edges, usually as offsets from a reference anchor, proposal or query. It is trained with a regression loss against ground-truth boxes, and the result is scored by intersection over union.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:object-detection",
@@ -58,10 +58,6 @@
       {
         "id": "urn:ngm:class:iou-loss",
         "label": "IoU Loss"
-      },
-      {
-        "id": "urn:ngm:class:risk-intensity-heatmap-regression",
-        "label": "Heatmap Regression"
       },
       {
         "id": "urn:ngm:class:roi-pooling",
@@ -210,10 +206,6 @@
         "label": "Semantic Segmentation"
       },
       {
-        "id": "urn:ngm:class:risk-intensity-heatmap-regression",
-        "label": "Heatmap Regression"
-      },
-      {
         "id": "urn:ngm:class:image-classification",
         "label": "Image Classification"
       },
@@ -259,8 +251,8 @@
     ],
     "supports": [
       {
-        "id": "urn:ngm:class:real-time-ai-inference",
-        "label": "Real-Time AI Inference"
+        "id": "urn:ngm:class:real-time-inference",
+        "label": "Real-Time Inference"
       },
       {
         "id": "urn:ngm:class:real-time-ai",
@@ -710,8 +702,8 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -782,5 +774,132 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1311.2524"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1504.08083"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1506.01497"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1703.06870"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1712.00726"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1506.02640"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1512.02325"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1708.02002"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1904.01355"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1904.07850"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2006.11275"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1608.01471"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1902.09630"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1911.08287"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/j.neunet.2023.11.041"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2410.13842"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2005.12872"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2010.04159"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2203.03605"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2304.08069"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2412.04234"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2511.09554"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://www.ultralytics.com/blog/meet-ultralytics-yolo26-a-better-faster-smaller-yolo-model"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://docs.ultralytics.com/models/yolo26"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1405.0312"
+    }
+  ]
 }

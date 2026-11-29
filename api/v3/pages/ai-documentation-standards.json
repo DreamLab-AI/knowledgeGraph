@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "AI Documentation Standards are structured frameworks and templates for comprehensively documenting AI systems, datasets, and models to ensure transparency, accountability, reproducibility, and informed stakeholder decision-making throughout the AI lifecycle.",
+  "definition": "AI documentation standards are the structured templates, schemas and regulatory requirements used to record what an AI system, model or dataset is, how it was built, how it was evaluated and where it should not be used. They include voluntary artefacts such as model cards and datasheets, management-system and risk standards, and legal obligations such as the technical documentation required of high-risk systems under the EU AI Act.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-governance-and-ethics",
@@ -222,8 +222,8 @@
         "label": "Documentation Standards"
       },
       {
-        "id": "urn:ngm:class:ai-transparency-framework",
-        "label": "AI Transparency Framework"
+        "id": "urn:ngm:class:transparency",
+        "label": "Transparency"
       }
     ],
     "supports": [
@@ -281,14 +281,6 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:documentation-standards",
-        "label": "Documentation Standards"
-      },
-      {
-        "id": "urn:ngm:class:ai-governance-framework",
-        "label": "AI Governance Framework"
-      },
-      {
         "id": "urn:ngm:class:eu-ai-act",
         "label": "EU AI Act"
       },
@@ -317,8 +309,8 @@
         "label": "Model Cards (Mitchell et al.)"
       },
       {
-        "id": "urn:ngm:class:ai-transparency-framework",
-        "label": "AI Transparency Framework"
+        "id": "urn:ngm:class:transparency",
+        "label": "Transparency"
       },
       {
         "id": "urn:ngm:class:ai-ecosystem",
@@ -365,9 +357,9 @@
       "slug": "policy-framework"
     },
     {
-      "id": "urn:ngm:class:technical-standards",
-      "label": "Technical Standards",
-      "slug": "technical-standards"
+      "id": "urn:ngm:class:technical-standard",
+      "label": "Technical Standard",
+      "slug": "technical-standard"
     },
     {
       "id": "urn:ngm:class:compliance-framework",
@@ -385,14 +377,9 @@
       "slug": "organisational-framework"
     },
     {
-      "id": "urn:ngm:class:sc-standards-and-interop",
-      "label": "Standards and Interoperability",
-      "slug": "sc-standards-and-interop"
-    },
-    {
-      "id": "urn:ngm:class:standards",
-      "label": "Standards",
-      "slug": "standards"
+      "id": "urn:ngm:class:specification",
+      "label": "Specification",
+      "slug": "specification"
     },
     {
       "id": "urn:ngm:class:cat-ai-infrastructure",
@@ -405,34 +392,29 @@
       "slug": "infrastructure"
     },
     {
-      "id": "urn:ngm:class:metaverse",
-      "label": "Metaverse",
-      "slug": "metaverse"
+      "id": "urn:ngm:class:technical-documentation",
+      "label": "Technical Documentation",
+      "slug": "technical-documentation"
     },
     {
-      "id": "urn:ngm:class:spatial-computing",
-      "label": "Spatial Computing",
-      "slug": "spatial-computing"
+      "id": "urn:ngm:class:documentation",
+      "label": "Documentation",
+      "slug": "documentation"
     },
     {
-      "id": "urn:ngm:class:human-computer-interaction",
-      "label": "Human Computer Interaction",
-      "slug": "human-computer-interaction"
+      "id": "urn:ngm:class:data",
+      "label": "Data",
+      "slug": "data"
     },
     {
-      "id": "urn:ngm:class:multiverse",
-      "label": "Multiverse",
-      "slug": "multiverse"
+      "id": "urn:ngm:class:data-management",
+      "label": "Data Management",
+      "slug": "data-management"
     },
     {
-      "id": "urn:ngm:class:sc-platform-and-environment",
-      "label": "Platform and Environment",
-      "slug": "sc-platform-and-environment"
-    },
-    {
-      "id": "urn:ngm:class:semantic-spatial-web-layer",
-      "label": "Semantic Spatial Web Layer",
-      "slug": "semantic-spatial-web-layer"
+      "id": "urn:ngm:class:infra-data-management",
+      "label": "Data Management (Infrastructure)",
+      "slug": "infra-data-management"
     }
   ],
   "inheritedRelations": {
@@ -444,10 +426,6 @@
       {
         "id": "urn:ngm:class:ai-ethics",
         "label": "AI Ethics"
-      },
-      {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
       },
       {
         "id": "urn:ngm:class:ai-governance",
@@ -468,6 +446,10 @@
       {
         "id": "urn:ngm:class:algorithmic-accountability",
         "label": "Algorithmic Accountability"
+      },
+      {
+        "id": "urn:ngm:class:algorithmic-bias",
+        "label": "Algorithmic Bias"
       }
     ],
     "requires": [
@@ -526,16 +508,16 @@
         "label": "AI Accountability"
       },
       {
-        "id": "urn:ngm:class:ai-transparency-framework",
-        "label": "AI Transparency"
-      },
-      {
         "id": "urn:ngm:class:ethical-ai",
         "label": "Ethical AI Operation"
       },
       {
         "id": "urn:ngm:class:explainable-ai",
         "label": "Explainable AI"
+      },
+      {
+        "id": "urn:ngm:class:transparency",
+        "label": "AI Transparency"
       }
     ],
     "dependsOn": [
@@ -568,8 +550,8 @@
         "label": "Stakeholder Agreement"
       },
       {
-        "id": "urn:ngm:class:cloud-computing",
-        "label": "Cloud Computing"
+        "id": "urn:ngm:class:data",
+        "label": "Data"
       }
     ],
     "implements": [
@@ -632,12 +614,12 @@
         "label": "Self-Regulation"
       },
       {
-        "id": "urn:ngm:class:proprietary-protocol",
-        "label": "Proprietary Protocol"
+        "id": "urn:ngm:class:de-facto-standard",
+        "label": "De Facto Standard"
       },
       {
-        "id": "urn:ngm:class:vendor-lock-in",
-        "label": "Vendor Lock-In"
+        "id": "urn:ngm:class:proprietary-protocol",
+        "label": "Proprietary Protocol"
       }
     ],
     "bridgesTo": [
@@ -654,8 +636,8 @@
         "label": "Decentralised Autonomous Organisation"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:ai-governance",
@@ -704,8 +686,8 @@
         "label": "Red Teaming"
       },
       {
-        "id": "urn:ngm:class:gl-tf",
-        "label": "glTF"
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -730,16 +712,16 @@
         "label": "Human Oversight"
       },
       {
-        "id": "urn:ngm:class:information-security",
-        "label": "Information Security"
+        "id": "urn:ngm:class:certification",
+        "label": "Certification"
       },
       {
-        "id": "urn:ngm:class:privacy-engineering",
-        "label": "Privacy Engineering"
+        "id": "urn:ngm:class:procurement",
+        "label": "Procurement"
       },
       {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
+        "id": "urn:ngm:class:regulatory-compliance",
+        "label": "Regulatory Compliance"
       }
     ],
     "standardizedBy": [
@@ -798,18 +780,18 @@
         "label": "Governance"
       },
       {
-        "id": "urn:ngm:class:multiverse",
-        "label": "Multiverse"
-      },
-      {
-        "id": "urn:ngm:class:semantic-spatial-web-layer",
-        "label": "Semantic Spatial Web Layer"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
       {
         "id": "urn:ngm:class:accountability",
         "label": "Accountability"
+      },
+      {
+        "id": "urn:ngm:class:ai-governance-framework",
+        "label": "AI Governance Framework"
       },
       {
         "id": "urn:ngm:class:api-standard",
@@ -834,10 +816,6 @@
       {
         "id": "urn:ngm:class:explainable-ai",
         "label": "Explainable AI"
-      },
-      {
-        "id": "urn:ngm:class:risk-management",
-        "label": "Risk Management"
       }
     ]
   },
@@ -967,8 +945,8 @@
       "label": "Documentation As Code"
     },
     {
-      "slug": "ai-transparency-framework",
-      "label": "Ai Transparency Framework"
+      "slug": "transparency",
+      "label": "Transparency"
     },
     {
       "slug": "ai-governance-framework",
@@ -1037,5 +1015,107 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1810.03993"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1803.09010"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://proceedings.mlr.press/v81/buolamwini18a.html"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/3442188.3445922"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1808.07261"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2204.01075"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://huggingface.co/docs/hub/model-cards"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://artificialintelligenceact.eu/annex/4/"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://artificialintelligenceact.eu/article/18/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/news/ai-omnibus-enters-force"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/ai-act-standardisation"
+    },
+    {
+      "id": "13",
+      "rel": "standard",
+      "resource": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf"
+    },
+    {
+      "id": "14",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/42001"
+    },
+    {
+      "id": "15",
+      "rel": "standard",
+      "resource": "https://standards.ieee.org/ieee/7001/6929/"
+    },
+    {
+      "id": "16",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/publications/algorithmic-transparency-recording-standard-mandatory-scope-and-exemptions-policy"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/algorithmic-transparency-records"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2402.05160"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2510.24383"
+    }
+  ]
 }

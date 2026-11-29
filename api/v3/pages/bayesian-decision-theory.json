@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Bayesian decision theory is a framework for making decisions under uncertainty by combining probabilities of outcomes with a loss or utility function to choose actions that minimise expected loss. It uses Bayesian updating to incorporate evidence.",
+  "definition": "Bayesian decision theory is the normative framework for choosing actions under uncertainty by combining a probability distribution over unknown states, updated by evidence with Bayes' theorem, with a loss or utility function that scores outcomes. The rational action is the one that minimises posterior expected loss, or equivalently maximises expected utility. It underlies optimal classification, estimation, sequential decision making, experimental design and value-of-information analysis.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:statistics",
@@ -232,10 +232,6 @@
         "label": "Information Theory"
       },
       {
-        "id": "urn:ngm:class:statistical-decision-theory",
-        "label": "Statistical Decision Theory"
-      },
-      {
         "id": "urn:ngm:class:gaussian-process",
         "label": "Gaussian Process"
       },
@@ -313,8 +309,20 @@
         "label": "Estimation Theory"
       },
       {
+        "id": "urn:ngm:class:exploratory-data-analysis",
+        "label": "Exploratory Data Analysis"
+      },
+      {
+        "id": "urn:ngm:class:hypothesis-testing",
+        "label": "Hypothesis Testing"
+      },
+      {
         "id": "urn:ngm:class:regression",
         "label": "Regression Analysis"
+      },
+      {
+        "id": "urn:ngm:class:statistical-inference",
+        "label": "Statistical Inference"
       },
       {
         "id": "urn:ngm:class:heuristics",
@@ -323,18 +331,6 @@
       {
         "id": "urn:ngm:class:markov-decision-process",
         "label": "Markov Decision Process"
-      },
-      {
-        "id": "urn:ngm:class:utility-theory",
-        "label": "Utility Theory"
-      },
-      {
-        "id": "urn:ngm:class:value-function",
-        "label": "Value Function"
-      },
-      {
-        "id": "urn:ngm:class:computer-vision",
-        "label": "Computer Vision"
       }
     ],
     "requires": [
@@ -543,6 +539,10 @@
     ],
     "uses": [
       {
+        "id": "urn:ngm:class:statistical-model",
+        "label": "Statistical Model"
+      },
+      {
         "id": "urn:ngm:class:causal-reasoning",
         "label": "Causal Reasoning"
       },
@@ -569,16 +569,16 @@
       {
         "id": "urn:ngm:class:optimisation-algorithm",
         "label": "Optimization Algorithm"
-      },
-      {
-        "id": "urn:ngm:class:stochastic-modelling",
-        "label": "Stochastic Modelling"
       }
     ],
     "supports": [
       {
         "id": "urn:ngm:class:causal-inference",
         "label": "Causal Inference"
+      },
+      {
+        "id": "urn:ngm:class:statistical-process-control",
+        "label": "Statistical Process Control"
       },
       {
         "id": "urn:ngm:class:ai-ethics",
@@ -603,10 +603,6 @@
       {
         "id": "urn:ngm:class:bayesian-inference",
         "label": "Bayesian Inference"
-      },
-      {
-        "id": "urn:ngm:class:monte-carlo-methods",
-        "label": "Monte Carlo Methods"
       }
     ],
     "standardizedBy": [
@@ -619,8 +615,8 @@
         "label": "Von Neumann-Morgenstern Axioms"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -651,8 +647,12 @@
         "label": "Data Science"
       },
       {
-        "id": "urn:ngm:class:stochastic-processes",
-        "label": "Stochastic Processes"
+        "id": "urn:ngm:class:econometrics",
+        "label": "Econometrics"
+      },
+      {
+        "id": "urn:ngm:class:stochastic-process",
+        "label": "Stochastic Process"
       },
       {
         "id": "urn:ngm:class:autonomous-agent",
@@ -673,10 +673,6 @@
       {
         "id": "urn:ngm:class:decision-making",
         "label": "Decision Making"
-      },
-      {
-        "id": "urn:ngm:class:knowledge-representation",
-        "label": "Knowledge Representation"
       }
     ]
   },
@@ -814,11 +810,111 @@
     {
       "slug": "probabilistic-model",
       "label": "Probabilistic Model"
+    },
+    {
+      "slug": "spam-filtering",
+      "label": "Spam Filtering"
+    },
+    {
+      "slug": "statistical-decision-theory",
+      "label": "Statistical Decision Theory"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://plato.stanford.edu/entries/decision-theory/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/S0004-3702(98)00023-X"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1609.04436"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1707.02038"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.sciencedirect.com/science/article/pii/S1098301520300279"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1162/neco.1992.4.4.590"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1112.5745"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1906.08158"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2302.14545"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2411.02064"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/JPROC.2015.2494218"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.york.ac.uk/che/pdf/claxtonnice.pdf"
+    },
+    {
+      "id": "13",
+      "rel": "standard",
+      "resource": "https://www.nice.org.uk/process/pmg36"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.sciencedirect.com/science/article/pii/S1098301523026177"
+    },
+    {
+      "id": "15",
+      "rel": "standard",
+      "resource": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/use-bayesian-methodology-clinical-trials-drug-and-biological-products"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2601.20031"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1805.03901"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2502.15657"
+    }
+  ]
 }

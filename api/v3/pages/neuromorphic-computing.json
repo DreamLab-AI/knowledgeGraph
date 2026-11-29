@@ -30,10 +30,6 @@
       {
         "id": "urn:ngm:class:neuromorphic-chip",
         "label": "Neuromorphic Chip"
-      },
-      {
-        "id": "urn:ngm:class:neuromorphic-chips",
-        "label": "Neuromorphic Chips"
       }
     ],
     "requires": [
@@ -48,8 +44,8 @@
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:edge-ai-system",
-        "label": "Edge AI System"
+        "id": "urn:ngm:class:edge-ai",
+        "label": "Edge AI"
       },
       {
         "id": "urn:ngm:class:edge-ai-accelerator",
@@ -225,8 +221,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       }
     ],
     "contrastsWith": [
@@ -398,12 +394,16 @@
       "label": "Recurrent Neural Network"
     },
     {
+      "slug": "self-organised-criticality",
+      "label": "Self-Organised Criticality"
+    },
+    {
       "slug": "telecollaboration-and-telepresence",
       "label": "Telecollaboration and Telepresence"
     },
     {
-      "slug": "variational-autoencoders",
-      "label": "Variational Autoencoders"
+      "slug": "variational-autoencoder",
+      "label": "Variational Autoencoder"
     }
   ],
   "reviewBinding": {

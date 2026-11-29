@@ -33,7 +33,7 @@
         "label": "Ethernet"
       },
       {
-        "id": "urn:ngm:class:real-time-systems",
+        "id": "urn:ngm:class:real-time",
         "label": "Real-Time Systems"
       }
     ],
@@ -54,10 +54,6 @@
       }
     ],
     "implements": [
-      {
-        "id": "urn:ngm:class:industrial-automation",
-        "label": "Industrial Automation"
-      },
       {
         "id": "urn:ngm:class:industrial-automation",
         "label": "Industrial Automation"
@@ -96,22 +92,10 @@
       {
         "id": "urn:ngm:class:sensor-networks",
         "label": "Sensor Network"
-      },
-      {
-        "id": "urn:ngm:class:industrial-automation",
-        "label": "Industrial Automation"
-      },
-      {
-        "id": "urn:ngm:class:sensor-networks",
-        "label": "Sensor Network"
       }
     ],
     "standardizedBy": [],
     "partOf": [
-      {
-        "id": "urn:ngm:class:industrial-automation",
-        "label": "Industrial Automation"
-      },
       {
         "id": "urn:ngm:class:industrial-automation",
         "label": "Industrial Automation"
@@ -541,8 +525,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       },
       {
         "id": "urn:ngm:class:ieee-std-730",

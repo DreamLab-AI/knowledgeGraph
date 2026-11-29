@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Dynamic programming is an algorithmic technique for solving problems by breaking them into overlapping subproblems whose solutions are stored and reused rather than recomputed. It applies to problems exhibiting optimal substructure, combining subproblem solutions to construct an optimal whole. By memoising or tabulating intermediate results it converts exponential brute-force searches into polynomial-time algorithms.",
+  "definition": "Dynamic programming is a method for solving optimisation and counting problems by decomposing them into overlapping subproblems, solving each subproblem once and storing the result for reuse. It applies when an optimal solution is built from optimal solutions to smaller instances. Developed by Richard Bellman in the early 1950s, it turns many exponential searches into polynomial or pseudo-polynomial computations and underlies sequence alignment, speech decoding, optimal control and reinforcement learning.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:programming-paradigm",
@@ -112,8 +112,8 @@
         "label": "Sequence Alignment"
       },
       {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       },
       {
         "id": "urn:ngm:class:natural-language-processing",
@@ -265,8 +265,8 @@
         "label": "Bellman Equation"
       },
       {
-        "id": "urn:ngm:class:graph-algorithm",
-        "label": "Graph Algorithm"
+        "id": "urn:ngm:class:graph-algorithms",
+        "label": "Graph Algorithms"
       },
       {
         "id": "urn:ngm:class:combinatorial-optimisation",
@@ -277,8 +277,8 @@
         "label": "Approximate Dynamic Programming"
       },
       {
-        "id": "urn:ngm:class:dynamical-systems-theory",
-        "label": "Dynamical Systems Theory"
+        "id": "urn:ngm:class:dynamical-systems",
+        "label": "Dynamical Systems"
       }
     ]
   },
@@ -311,6 +311,10 @@
         "label": "Adam Optimiser"
       },
       {
+        "id": "urn:ngm:class:backpropagation",
+        "label": "Backpropagation"
+      },
+      {
         "id": "urn:ngm:class:gradient-descent",
         "label": "Gradient Descent"
       },
@@ -333,10 +337,6 @@
       {
         "id": "urn:ngm:class:computer-vision",
         "label": "Computer Vision"
-      },
-      {
-        "id": "urn:ngm:class:deep-learning",
-        "label": "Deep Learning"
       }
     ],
     "requires": [
@@ -379,8 +379,16 @@
         "label": "Deep Learning"
       },
       {
+        "id": "urn:ngm:class:fine-tuning",
+        "label": "Fine-Tuning"
+      },
+      {
         "id": "urn:ngm:class:hyperparameter-optimisation",
         "label": "Hyperparameter Optimisation"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning",
+        "label": "Machine Learning"
       },
       {
         "id": "urn:ngm:class:machine-learning-discipline-model",
@@ -393,14 +401,6 @@
       {
         "id": "urn:ngm:class:neural-network-architecture",
         "label": "Neural Network Architecture"
-      },
-      {
-        "id": "urn:ngm:class:autonomous-system",
-        "label": "Autonomous System"
-      },
-      {
-        "id": "urn:ngm:class:decision-support",
-        "label": "Decision Support"
       }
     ],
     "dependsOn": [
@@ -477,6 +477,10 @@
         "label": "Mini-Batch"
       },
       {
+        "id": "urn:ngm:class:neural-network",
+        "label": "Neural Network"
+      },
+      {
         "id": "urn:ngm:class:regularisation",
         "label": "Regularisation"
       },
@@ -501,6 +505,10 @@
         "label": "Symbolic AI"
       },
       {
+        "id": "urn:ngm:class:ai-technique",
+        "label": "AI Technique"
+      },
+      {
         "id": "urn:ngm:class:convergence",
         "label": "Convergence"
       },
@@ -519,10 +527,6 @@
       {
         "id": "urn:ngm:class:hyperparameter-tuning",
         "label": "Hyperparameter Tuning"
-      },
-      {
-        "id": "urn:ngm:class:overfitting",
-        "label": "Overfitting"
       }
     ]
   },
@@ -563,11 +567,111 @@
     {
       "slug": "learning-algorithm",
       "label": "Learning Algorithm"
+    },
+    {
+      "slug": "sequence-alignment",
+      "label": "Sequence Alignment"
+    },
+    {
+      "slug": "sequential-decision-making",
+      "label": "Sequential Decision Making"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://pubsonline.informs.org/doi/pdf/10.1287/opre.50.1.48.17791"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.geschichte-der-informatik.de/articles/richard_bellman_and_dynamic_programming/"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://docs.python.org/3/library/functools.html"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "http://incompleteideas.net/book/RLbook2018trimmed-2.pdf"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/367766.368168"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1137/0110015"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/TIT.1967.1054010"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/0022-2836(70)90057-4"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/0022-2836(81)90087-5"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/321796.321811"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41586-021-03819-2"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://link.springer.com/article/10.1007/BF00992698"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/nature14236"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1707.06347"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.nobelprize.org/prizes/chemistry/2024/press-release/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41586-024-07487-w"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1802.03676"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2305.18290"
+    }
+  ]
 }

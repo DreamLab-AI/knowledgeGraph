@@ -37,12 +37,7 @@
     "supports": [],
     "standardizedBy": [],
     "partOf": [],
-    "relatedTo": [
-      {
-        "id": "urn:ngm:class:space-life-sciences",
-        "label": "Space Life Sciences"
-      }
-    ]
+    "relatedTo": []
   },
   "inferredSuperClasses": [
     {
@@ -64,7 +59,12 @@
     ]
   },
   "wikilinks": [],
-  "backlinks": [],
+  "backlinks": [
+    {
+      "slug": "fluid-dynamics",
+      "label": "Fluid Dynamics"
+    }
+  ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,

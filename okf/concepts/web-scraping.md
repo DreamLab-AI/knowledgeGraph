@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Web Scraping
 resource: urn:ngm:class:web-scraping
-domain: ai
+domain: artificial-intelligence
 description: Web scraping is the automated extraction of structured data from websites by programmatically fetching HTML documents and parsing their content to capture specific fields, tables, or text. It encompasses tools ranging from simple HTTP request libraries to headless browser automation frameworks capable of executing JavaScript and interacting with dynamic single-page applications. Web scraping is wi
 maturity: established
 quality: 0.8

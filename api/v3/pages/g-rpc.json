@@ -119,8 +119,8 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:api-standard",
@@ -166,11 +166,6 @@
       "id": "urn:ngm:class:robotics",
       "label": "Robotics",
       "slug": "robotics"
-    },
-    {
-      "id": "urn:ngm:class:roboticsdomain",
-      "label": "RoboticsDomain",
-      "slug": "roboticsdomain"
     },
     {
       "id": "urn:ngm:class:automation",
@@ -230,8 +225,16 @@
         "label": "Addressing Scheme"
       },
       {
+        "id": "urn:ngm:class:application-layer",
+        "label": "Application Layer"
+      },
+      {
         "id": "urn:ngm:class:congestion-control",
         "label": "Congestion Control"
+      },
+      {
+        "id": "urn:ngm:class:data-link-layer",
+        "label": "Data Link Layer"
       },
       {
         "id": "urn:ngm:class:error-correction",
@@ -242,20 +245,12 @@
         "label": "Message Format"
       },
       {
-        "id": "urn:ngm:class:accessibility",
-        "label": "Accessibility"
+        "id": "urn:ngm:class:session-management",
+        "label": "Session Management"
       },
       {
-        "id": "urn:ngm:class:collaborative-systems-modality-robot",
-        "label": "Collaborative Robot"
-      },
-      {
-        "id": "urn:ngm:class:gesture-recognition",
-        "label": "Gesture Recognition"
-      },
-      {
-        "id": "urn:ngm:class:haptic-feedback",
-        "label": "Haptic Feedback"
+        "id": "urn:ngm:class:transport-layer",
+        "label": "Transport Layer"
       }
     ],
     "requires": [
@@ -264,8 +259,8 @@
         "label": "Bandwidth Constraints"
       },
       {
-        "id": "urn:ngm:class:data-serialization",
-        "label": "Data Serialisation"
+        "id": "urn:ngm:class:data-encoding",
+        "label": "Data Encoding"
       },
       {
         "id": "urn:ngm:class:fault-tolerance",
@@ -276,26 +271,30 @@
         "label": "Latency Tolerance"
       },
       {
+        "id": "urn:ngm:class:network-infrastructure",
+        "label": "Network Infrastructure"
+      },
+      {
         "id": "urn:ngm:class:physical-layer",
         "label": "Network Physical Layer"
       },
       {
+        "id": "urn:ngm:class:serialisation",
+        "label": "Data Serialisation"
+      },
+      {
         "id": "urn:ngm:class:synchronisation",
         "label": "Synchronisation Mechanism"
-      },
-      {
-        "id": "urn:ngm:class:safety-metrics",
-        "label": "Safety Metrics"
-      },
-      {
-        "id": "urn:ngm:class:safetymetrics",
-        "label": "SafetyMetrics"
       }
     ],
     "enables": [
       {
         "id": "urn:ngm:class:distributed-control",
         "label": "Distributed Control"
+      },
+      {
+        "id": "urn:ngm:class:interoperability",
+        "label": "Interoperability"
       },
       {
         "id": "urn:ngm:class:sensor-fusion",
@@ -320,10 +319,6 @@
       {
         "id": "urn:ngm:class:immersive-communication",
         "label": "Immersive Communication"
-      },
-      {
-        "id": "urn:ngm:class:collaborative-systems-modality-robot",
-        "label": "Collaborative Robot"
       }
     ],
     "dependsOn": [
@@ -370,6 +365,14 @@
         "label": "Information Architecture"
       },
       {
+        "id": "urn:ngm:class:internet-protocol-suite",
+        "label": "Internet Protocol Suite"
+      },
+      {
+        "id": "urn:ngm:class:osi-model",
+        "label": "OSI Model"
+      },
+      {
         "id": "urn:ngm:class:containerisation",
         "label": "Containerisation"
       },
@@ -379,6 +382,10 @@
       }
     ],
     "contrastsWith": [
+      {
+        "id": "urn:ngm:class:proprietary-interface",
+        "label": "Proprietary Interface"
+      },
       {
         "id": "urn:ngm:class:autonomous-robot",
         "label": "Autonomous Robot"
@@ -410,12 +417,28 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:agent-communication-language",
+        "label": "Agent Communication Language"
+      },
+      {
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
+      },
+      {
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
+      },
+      {
+        "id": "urn:ngm:class:spatial-computing",
+        "label": "Spatial Computing"
       },
       {
         "id": "urn:ngm:class:augmented-reality",
         "label": "Augmented Reality"
+      },
+      {
+        "id": "urn:ngm:class:conversational-ai",
+        "label": "Conversational AI"
       },
       {
         "id": "urn:ngm:class:human-computer-interaction",
@@ -424,25 +447,21 @@
       {
         "id": "urn:ngm:class:virtual-reality",
         "label": "Virtual Reality"
-      },
-      {
-        "id": "urn:ngm:class:knowledge-graph",
-        "label": "Knowledge Graph"
-      },
-      {
-        "id": "urn:ngm:class:spatial-computing",
-        "label": "Spatial Computing"
-      },
-      {
-        "id": "urn:ngm:class:decentralised-ai",
-        "label": "Decentralised AI"
-      },
-      {
-        "id": "urn:ngm:class:artificial-intelligence",
-        "label": "Artificial Intelligence"
       }
     ],
     "uses": [
+      {
+        "id": "urn:ngm:class:cryptographic-handshake",
+        "label": "Cryptographic Handshake"
+      },
+      {
+        "id": "urn:ngm:class:error-correction",
+        "label": "Error Correction"
+      },
+      {
+        "id": "urn:ngm:class:flow-control",
+        "label": "Flow Control"
+      },
       {
         "id": "urn:ngm:class:5-g-network",
         "label": "5G Network"
@@ -462,21 +481,21 @@
       {
         "id": "urn:ngm:class:natural-language-processing",
         "label": "Natural Language Processing"
-      },
-      {
-        "id": "urn:ngm:class:faceted-classification",
-        "label": "Faceted Classification"
-      },
-      {
-        "id": "urn:ngm:class:ontology",
-        "label": "Ontology"
-      },
-      {
-        "id": "urn:ngm:class:semantic-web",
-        "label": "Semantic Web"
       }
     ],
     "supports": [
+      {
+        "id": "urn:ngm:class:cloud-computing",
+        "label": "Cloud Computing"
+      },
+      {
+        "id": "urn:ngm:class:edge-computing",
+        "label": "Edge Computing"
+      },
+      {
+        "id": "urn:ngm:class:internet-of-things",
+        "label": "Internet of Things"
+      },
       {
         "id": "urn:ngm:class:assistive-robotics",
         "label": "Assistive Robotics"
@@ -496,29 +515,9 @@
       {
         "id": "urn:ngm:class:deep-learning",
         "label": "Deep Learning"
-      },
-      {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
-      },
-      {
-        "id": "urn:ngm:class:business-process-management",
-        "label": "Business Process Management"
-      },
-      {
-        "id": "urn:ngm:class:edge-computing",
-        "label": "Edge Computing"
       }
     ],
     "standardizedBy": [
-      {
-        "id": "urn:ngm:class:dublin-core",
-        "label": "Dublin Core"
-      },
-      {
-        "id": "urn:ngm:class:iso-25964",
-        "label": "ISO 25964"
-      },
       {
         "id": "urn:ngm:class:ieee",
         "label": "IEEE"
@@ -526,6 +525,18 @@
       {
         "id": "urn:ngm:class:ietf",
         "label": "IETF"
+      },
+      {
+        "id": "urn:ngm:class:iso",
+        "label": "ISO"
+      },
+      {
+        "id": "urn:ngm:class:dublin-core",
+        "label": "Dublin Core"
+      },
+      {
+        "id": "urn:ngm:class:iso-25964",
+        "label": "ISO 25964"
       },
       {
         "id": "urn:ngm:class:ieee-std-730",
@@ -538,10 +549,6 @@
       {
         "id": "urn:ngm:class:swebok",
         "label": "SWEBOK"
-      },
-      {
-        "id": "urn:ngm:class:acm",
-        "label": "ACM"
       }
     ],
     "partOf": [
@@ -552,8 +559,28 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:http",
+        "label": "HTTP"
+      },
+      {
+        "id": "urn:ngm:class:message-queue",
+        "label": "Message Queue"
+      },
+      {
+        "id": "urn:ngm:class:mqtt",
+        "label": "MQTT"
+      },
+      {
+        "id": "urn:ngm:class:network-protocol",
+        "label": "Network Protocol"
+      },
+      {
         "id": "urn:ngm:class:spacecraft-data-bus",
         "label": "Spacecraft Data Bus"
+      },
+      {
+        "id": "urn:ngm:class:web-socket",
+        "label": "WebSocket"
       },
       {
         "id": "urn:ngm:class:bandwidth-optimization",
@@ -562,26 +589,6 @@
       {
         "id": "urn:ngm:class:network-communication",
         "label": "Network Communication"
-      },
-      {
-        "id": "urn:ngm:class:cognitive-ergonomics",
-        "label": "Cognitive Ergonomics"
-      },
-      {
-        "id": "urn:ngm:class:intent-recognition",
-        "label": "Intent Recognition"
-      },
-      {
-        "id": "urn:ngm:class:robo-actuation-and-control",
-        "label": "Actuation and Control"
-      },
-      {
-        "id": "urn:ngm:class:robo-perception",
-        "label": "Perception and Sensing"
-      },
-      {
-        "id": "urn:ngm:class:robo-safety-and-standards",
-        "label": "Safety and Standards"
       }
     ]
   },

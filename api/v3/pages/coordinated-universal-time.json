@@ -39,10 +39,6 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:space-reference-systems",
-        "label": "Space Reference Systems"
-      },
-      {
         "id": "urn:ngm:class:time-synchronisation",
         "label": "Time Synchronisation"
       }

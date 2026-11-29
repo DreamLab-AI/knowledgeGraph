@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Embodied AI is a research paradigm holding that intelligence emerges from the continuous sensorimotor interaction of an agent with its physical or simulated environment, rather than from purely symbolic or disembodied language-based reasoning. Embodied agents perceive the world through sensors \u2014 cameras, proprioceptive IMUs, force-torque sensors, tactile arrays \u2014 and act upon it through actuators, learning to navigate, manipulate objects, and cooperate via reinforcement learning or imitation learning in physics simulators. The field unifies robotics, cognitive science, and deep learning, with applications spanning household manipulation, autonomous navigation, humanoid motor control, and grounded natural language understanding. A central hypothesis is that richer, more transferable representations arise from interactive physical engagement with an environment rather than from passive statistical learning over corpora.",
+  "definition": "Embodied AI is the study and engineering of artificial agents that perceive and act through a body, physical or simulated, and learn from the consequences of their actions. Its premise is that competence in the physical world comes from closed-loop sensorimotor interaction, not from passive training on text or images alone. It joins robotics, machine learning and cognitive science, and has recently converged on pretrained foundation models used as robot control policies.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-research-area",
@@ -64,8 +64,12 @@
         "label": "Sensor Fusion"
       },
       {
-        "id": "urn:ngm:class:robotic-manipulation",
-        "label": "Robotic Manipulation"
+        "id": "urn:ngm:class:manipulation",
+        "label": "Manipulation"
+      },
+      {
+        "id": "urn:ngm:class:vision-language-action-models",
+        "label": "Vision-Language-Action Models"
       }
     ],
     "requires": [
@@ -104,8 +108,8 @@
         "label": "Autonomous Navigation"
       },
       {
-        "id": "urn:ngm:class:robotic-manipulation",
-        "label": "Robotic Manipulation"
+        "id": "urn:ngm:class:manipulation",
+        "label": "Manipulation"
       },
       {
         "id": "urn:ngm:class:grounded-language-understanding",
@@ -222,8 +226,8 @@
         "label": "Contrastive Learning"
       },
       {
-        "id": "urn:ngm:class:embeddings",
-        "label": "Embeddings"
+        "id": "urn:ngm:class:embedding",
+        "label": "Embedding"
       },
       {
         "id": "urn:ngm:class:reinforcement-learning-from-human-feedback",
@@ -236,8 +240,8 @@
         "label": "Autonomous Navigation"
       },
       {
-        "id": "urn:ngm:class:robotic-manipulation",
-        "label": "Robotic Manipulation"
+        "id": "urn:ngm:class:manipulation",
+        "label": "Manipulation"
       },
       {
         "id": "urn:ngm:class:surgical-robotics",
@@ -250,6 +254,10 @@
       {
         "id": "urn:ngm:class:autonomous-mobile-robots",
         "label": "Autonomous Mobile Robots"
+      },
+      {
+        "id": "urn:ngm:class:humanoid-robotics",
+        "label": "Humanoid Robotics"
       }
     ],
     "standardizedBy": [
@@ -271,10 +279,6 @@
       {
         "id": "urn:ngm:class:embodied-ai-simulation",
         "label": "Embodied AI Simulation"
-      },
-      {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
       },
       {
         "id": "urn:ngm:class:situated-cognition",
@@ -398,6 +402,10 @@
         "label": "Computational Infrastructure"
       },
       {
+        "id": "urn:ngm:class:neural-network-architecture",
+        "label": "Neural Network Architecture"
+      },
+      {
         "id": "urn:ngm:class:optimisation-algorithm",
         "label": "Optimisation Algorithm"
       },
@@ -406,8 +414,8 @@
         "label": "Training Data"
       },
       {
-        "id": "urn:ngm:class:actuators",
-        "label": "Actuators"
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
       },
       {
         "id": "urn:ngm:class:control-system",
@@ -416,13 +424,13 @@
       {
         "id": "urn:ngm:class:kinematics",
         "label": "Kinematics"
-      },
-      {
-        "id": "urn:ngm:class:neural-network",
-        "label": "Neural Network"
       }
     ],
     "enables": [
+      {
+        "id": "urn:ngm:class:adaptive-npcs",
+        "label": "Adaptive NPCs"
+      },
       {
         "id": "urn:ngm:class:autonomous-system",
         "label": "Autonomous Systems"
@@ -430,6 +438,10 @@
       {
         "id": "urn:ngm:class:computer-vision",
         "label": "Computer Vision"
+      },
+      {
+        "id": "urn:ngm:class:content-generation",
+        "label": "Content Generation"
       },
       {
         "id": "urn:ngm:class:deep-learning",
@@ -444,16 +456,8 @@
         "label": "Natural Language Processing"
       },
       {
-        "id": "urn:ngm:class:predictive-analytics",
-        "label": "Predictive Analytics"
-      },
-      {
-        "id": "urn:ngm:class:recommendation-system",
-        "label": "Recommendation System"
-      },
-      {
-        "id": "urn:ngm:class:autonomous-manufacturing",
-        "label": "Autonomous Manufacturing"
+        "id": "urn:ngm:class:personalized-experiences",
+        "label": "Personalized Experiences"
       }
     ],
     "dependsOn": [
@@ -552,6 +556,10 @@
         "label": "Association Rule Learning"
       },
       {
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
+      },
+      {
         "id": "urn:ngm:class:data-governance",
         "label": "Data Governance"
       },
@@ -574,10 +582,6 @@
       {
         "id": "urn:ngm:class:artificial-intelligence",
         "label": "Artificial Intelligence"
-      },
-      {
-        "id": "urn:ngm:class:computer-vision",
-        "label": "Computer Vision"
       }
     ],
     "uses": [
@@ -650,8 +654,8 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -714,7 +718,7 @@
         "label": "Artificial Intelligence"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
@@ -730,8 +734,12 @@
       "label": "Adaptive Behaviour"
     },
     {
-      "slug": "agents",
-      "label": "Agents"
+      "slug": "agent",
+      "label": "Agent"
+    },
+    {
+      "slug": "artificial-life",
+      "label": "Artificial Life"
     },
     {
       "slug": "autonomous-behavior",
@@ -776,11 +784,197 @@
     {
       "slug": "mobile-robot-platform",
       "label": "Mobile Robot Platform"
+    },
+    {
+      "slug": "situated-cognition",
+      "label": "Situated Cognition"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/JRA.1986.1087032"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/0004-3702(91)90053-M"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/nature14236"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/IROS.2012.6386109"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1707.06347"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1801.01290"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2310.16828"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2301.04104"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1011.0686"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2304.13705"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2303.04137"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1703.06907"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1808.00177"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2010.11251"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2201.08117"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2204.01691"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2212.06817"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2307.15818"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2310.08864"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2111.02767"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2406.09246"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2410.24164"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2504.16054"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://www.pi.website/blog/pistar06"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://www.insidedeeptech.com/physical-intelligence-pi0-robot-foundation-model-full-guide/"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2503.14734"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://github.com/NVIDIA/Isaac-GR00T"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2510.03342"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://deepmind.google/blog/gemini-robotics-15-brings-ai-agents-into-the-physical-world/"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://deepmind.google/models/model-cards/gemini-robotics-on-device-2/"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://design.ros2.org/articles/ros_on_dds.html"
+    },
+    {
+      "id": "32",
+      "rel": "reference",
+      "resource": "https://gymnasium.farama.org/"
+    },
+    {
+      "id": "33",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/73933.html"
+    },
+    {
+      "id": "34",
+      "rel": "standard",
+      "resource": "https://webstore.ansi.org/preview-pages/ISO/preview_ISO+10218-1-2025.pdf"
+    },
+    {
+      "id": "35",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2023/1230/2026-07-27/eng"
+    },
+    {
+      "id": "36",
+      "rel": "reference",
+      "resource": "https://www.taylorwessing.com/en/insights-and-events/insights/2026/11/machinery-regulation-status"
+    }
+  ]
 }

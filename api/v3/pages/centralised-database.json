@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A centralised database is a data management system in which all data is stored, administered, and accessed through a single physical or logical location under a single controlling authority. It provides a unified, authoritative view of data with strong consistency guarantees, simplified access control, and a single point of administration. All read and write operations are routed to this central node or cluster, making it the canonical source of truth for the entire system. The centralised model contrasts with distributed and decentralised architectures by sacrificing geographic fault-tolerance and autonomy in exchange for consistency, reduced coordination overhead, and operational simplicity.",
+  "definition": "A centralised database is a [[Database Management System|database management system]] in which data is stored, administered and accessed through a single logical location under one controlling authority. Typically a single server or a tightly coupled primary-and-standby cluster, it provides one authoritative copy of every record and a single write path. The design trades geographic fault tolerance and administrative autonomy for strong consistency, simple operation and uniform control, in contrast to distributed and decentralised architectures.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:database-management-system",
@@ -38,10 +38,6 @@
       {
         "id": "urn:ngm:class:access-control",
         "label": "Access Control"
-      },
-      {
-        "id": "urn:ngm:class:transaction-manager",
-        "label": "Transaction Management"
       },
       {
         "id": "urn:ngm:class:transaction-manager",
@@ -74,10 +70,6 @@
       {
         "id": "urn:ngm:class:access-control",
         "label": "Centralised Access Control"
-      },
-      {
-        "id": "urn:ngm:class:access-control",
-        "label": "Centralised Access Control"
       }
     ],
     "dependsOn": [
@@ -88,10 +80,6 @@
       {
         "id": "urn:ngm:class:operating-system",
         "label": "Operating System"
-      },
-      {
-        "id": "urn:ngm:class:infrastructure",
-        "label": "Server Infrastructure"
       }
     ],
     "implements": [
@@ -100,7 +88,7 @@
         "label": "SQL"
       },
       {
-        "id": "urn:ngm:class:acid-transactions",
+        "id": "urn:ngm:class:acid-properties",
         "label": "ACID Transactions"
       }
     ],
@@ -120,10 +108,6 @@
       {
         "id": "urn:ngm:class:peer-to-peer-network",
         "label": "Peer-to-Peer Network"
-      },
-      {
-        "id": "urn:ngm:class:distributed-databases",
-        "label": "Distributed Database"
       }
     ],
     "bridgesTo": [
@@ -152,10 +136,6 @@
       {
         "id": "urn:ngm:class:replication",
         "label": "Replication"
-      },
-      {
-        "id": "urn:ngm:class:optimisation",
-        "label": "Query Optimisation"
       }
     ],
     "supports": [
@@ -246,6 +226,14 @@
   "inheritedRelations": {
     "hasPart": [
       {
+        "id": "urn:ngm:class:query-optimiser",
+        "label": "Query Optimiser"
+      },
+      {
+        "id": "urn:ngm:class:query-processor",
+        "label": "Query Processor"
+      },
+      {
         "id": "urn:ngm:class:data-catalogue",
         "label": "Data Catalogue"
       },
@@ -268,17 +256,13 @@
       {
         "id": "urn:ngm:class:data-pipeline",
         "label": "Data Pipeline"
-      },
-      {
-        "id": "urn:ngm:class:data-quality",
-        "label": "Data Quality"
-      },
-      {
-        "id": "urn:ngm:class:data-storage",
-        "label": "Data Storage"
       }
     ],
     "requires": [
+      {
+        "id": "urn:ngm:class:concurrency-control",
+        "label": "Concurrency Control"
+      },
       {
         "id": "urn:ngm:class:access-control",
         "label": "Access Control"
@@ -306,10 +290,6 @@
       {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
-      },
-      {
-        "id": "urn:ngm:class:training-data",
-        "label": "Training Data"
       }
     ],
     "enables": [
@@ -342,8 +322,8 @@
         "label": "Distributed Collaboration"
       },
       {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
       }
     ],
     "contrastsWith": [
@@ -357,6 +337,10 @@
       }
     ],
     "bridgesTo": [
+      {
+        "id": "urn:ngm:class:access-control",
+        "label": "Access Control"
+      },
       {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
@@ -384,13 +368,35 @@
       {
         "id": "urn:ngm:class:governance",
         "label": "Governance"
+      }
+    ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:b-tree-index",
+        "label": "B-Tree Index"
       },
       {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
+        "id": "urn:ngm:class:sql",
+        "label": "SQL"
+      },
+      {
+        "id": "urn:ngm:class:write-ahead-logging",
+        "label": "Write-Ahead Logging"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
+      {
+        "id": "urn:ngm:class:acid-properties",
+        "label": "ACID Properties"
+      },
+      {
+        "id": "urn:ngm:class:data-integrity",
+        "label": "Data Integrity"
+      },
       {
         "id": "urn:ngm:class:ai-infrastructure",
         "label": "AI Infrastructure"
@@ -430,8 +436,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -442,6 +448,14 @@
       {
         "id": "urn:ngm:class:digital-taxonomy-registry",
         "label": "Digital Taxonomy Registry"
+      },
+      {
+        "id": "urn:ngm:class:distributed-databases",
+        "label": "Distributed Databases"
+      },
+      {
+        "id": "urn:ngm:class:triple-store",
+        "label": "Triple Store"
       },
       {
         "id": "urn:ngm:class:data-architecture",
@@ -458,14 +472,6 @@
       {
         "id": "urn:ngm:class:etl-pipeline",
         "label": "ETL"
-      },
-      {
-        "id": "urn:ngm:class:information-management",
-        "label": "Information Management"
-      },
-      {
-        "id": "urn:ngm:class:infra-computing-and-cloud",
-        "label": "Computing and Cloud"
       }
     ]
   },
@@ -505,5 +511,92 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/362384.362685"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/289.291"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.postgresql.org/docs/current/mvcc-intro.html"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.postgresql.org/docs/current/warm-standby.html"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.postgresql.org/docs/current/high-availability.html"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/76583.html"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://blogs.oracle.com/sql/general-availability-of-the-sql2023-standard"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/87342.html"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/564585.564601"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://survey.stackoverflow.co/2026/technology/data"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.postgresql.org/about/news/postgresql-18-released-3142/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.postgresql.org/docs/18/release-18.html"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.investors.com/news/technology/snowflake-stock-databricks-crunchy-data-purchase/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.cnbc.com/2025/06/02/snowflake-to-buy-crunchy-data-250-million.html"
+    },
+    {
+      "id": "15",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/data-act"
+    },
+    {
+      "id": "16",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/factpages/data-act-explained"
+    },
+    {
+      "id": "17",
+      "rel": "standard",
+      "resource": "https://commission.europa.eu/document/09579818-64a6-4dd5-9577-446ab6219113_en"
+    }
+  ]
 }

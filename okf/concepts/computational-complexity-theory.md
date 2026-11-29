@@ -4,14 +4,13 @@ type: Class
 title: Computational Complexity Theory
 resource: urn:ngm:class:computational-complexity-theory
 domain: artificial-intelligence
-description: The mathematical study of the resources — principally time and memory (space) — required to solve computational problems, and the classification of problems according to their inherent difficulty into complexity classes such as P, NP, PSPACE, BPP, and EXPTIME. It establishes which problems are tractable (solvable efficiently in polynomial time) and which are intractable, and investigates the relat
+description: Computational complexity theory is the branch of [[Theoretical Computer Science]] that classifies computational problems by the resources, chiefly time and memory, that any algorithm needs to solve them. Where [[Computability Theory]] asks whether a problem can be solved at all, complexity theory asks how efficiently, grouping problems into classes such as P, NP and PSPACE and relating the classes
 maturity: established
 quality: 0.9
 is-a:
   - urn:ngm:class:theoretical-computer-science
   - urn:ngm:class:ai-research-area
   - urn:ngm:class:mathematical-logic
-  - urn:ngm:class:owl-thing
 hasPart:
   - urn:ngm:class:circuit-complexity
   - urn:ngm:class:proof-complexity
@@ -49,7 +48,7 @@ dependsOn:
   - urn:ngm:class:graph-theory
 implements:
   - urn:ngm:class:boolean-satisfiability
-  - urn:ngm:class:graph-algorithm
+  - urn:ngm:class:graph-algorithms
   - urn:ngm:class:constraint-satisfaction
   - urn:ngm:class:graph-isomorphism
   - urn:ngm:class:integer-programming
@@ -77,7 +76,6 @@ supports:
   - urn:ngm:class:formal-verification
   - urn:ngm:class:cryptography
   - urn:ngm:class:machine-learning
-  - urn:ngm:class:ontology
   - urn:ngm:class:description-logic
   - urn:ngm:class:constraint-satisfaction-problem
   - urn:ngm:class:planning-and-scheduling
@@ -85,16 +83,15 @@ standardizedBy:
   - urn:ngm:class:clay-mathematics-institute
 relatedTo:
   - urn:ngm:class:information-theory
-  - urn:ngm:class:theoretical-computer-science
   - urn:ngm:class:coding-theory
   - urn:ngm:class:constraint-satisfaction
   - urn:ngm:class:knowledge-graph
   - urn:ngm:class:ontology
   - urn:ngm:class:algebraic-geometry
   - urn:ngm:class:kolmogorov-complexity
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T23:30:00Z"}
 ---
 
 # Computational Complexity Theory
 
-The mathematical study of the resources — principally time and memory (space) — required to solve computational problems, and the classification of problems according to their inherent difficulty into complexity classes such as P, NP, PSPACE, BPP, and EXPTIME. It establishes which problems are tractable (solvable efficiently in polynomial time) and which are intractable, and investigates the relationships between complexity classes, most famously the unresolved P vs NP question.
+Computational complexity theory is the branch of [[Theoretical Computer Science]] that classifies computational problems by the resources, chiefly time and memory, that any algorithm needs to solve them. Where [[Computability Theory]] asks whether a problem can be solved at all, complexity theory asks how efficiently, grouping problems into classes such as P, NP and PSPACE and relating the classes through reductions, hierarchy theorems and unresolved conjectures, above all the P versus NP question.

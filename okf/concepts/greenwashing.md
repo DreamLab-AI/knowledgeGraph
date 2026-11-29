@@ -12,15 +12,12 @@ is-a:
 requires:
   - urn:ngm:class:audit
   - urn:ngm:class:third-party-certification
-  - urn:ngm:class:audit
 enables:
   - urn:ngm:class:regulatory-enforcement
-  - urn:ngm:class:green-finance
   - urn:ngm:class:green-finance
 dependsOn:
   - urn:ngm:class:advertising-and-marketing
   - urn:ngm:class:information-asymmetry
-  - urn:ngm:class:advertising-and-marketing
 contrastsWith:
   - urn:ngm:class:sustainable-development
   - urn:ngm:class:carbon-neutrality
@@ -29,10 +26,8 @@ bridgesTo:
   - urn:ngm:class:data-analytics
   - urn:ngm:class:supply-chain-transparency
   - urn:ngm:class:natural-language-processing
-  - urn:ngm:class:data-analytics
 standardizedBy:
   - urn:ngm:class:eu-green-claims-directive
-  - urn:ngm:class:iso
   - urn:ngm:class:iso
   - urn:ngm:class:ftc-green-guides
 relatedTo:

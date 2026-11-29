@@ -32,10 +32,6 @@
         "label": "Rental Smart Contract"
       },
       {
-        "id": "urn:ngm:class:smart-contract",
-        "label": "Rental Smart Contract"
-      },
-      {
         "id": "urn:ngm:class:time-lock-mechanism",
         "label": "Time Lock Mechanism"
       },
@@ -64,10 +60,6 @@
       {
         "id": "urn:ngm:class:payment-system",
         "label": "Payment System"
-      },
-      {
-        "id": "urn:ngm:class:nft-ownership-proof",
-        "label": "NFT Ownership Verification"
       }
     ],
     "enables": [
@@ -245,8 +237,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       }
     ],
     "contrastsWith": [

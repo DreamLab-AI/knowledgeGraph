@@ -122,6 +122,14 @@
   "inheritedRelations": {
     "hasPart": [
       {
+        "id": "urn:ngm:class:digital-signature",
+        "label": "Digital Signature"
+      },
+      {
+        "id": "urn:ngm:class:key-management",
+        "label": "Key Management"
+      },
+      {
         "id": "urn:ngm:class:quorum",
         "label": "Signing Quorum"
       },
@@ -144,17 +152,13 @@
       {
         "id": "urn:ngm:class:archival-node",
         "label": "Archival Node"
-      },
-      {
-        "id": "urn:ngm:class:bootstrap-node",
-        "label": "Bootstrap Node"
-      },
-      {
-        "id": "urn:ngm:class:full-node",
-        "label": "Full Node"
       }
     ],
     "requires": [
+      {
+        "id": "urn:ngm:class:key-management",
+        "label": "Key Management"
+      },
       {
         "id": "urn:ngm:class:private-key",
         "label": "Private Key"
@@ -182,13 +186,17 @@
       {
         "id": "urn:ngm:class:cryptographic-key-management",
         "label": "Cryptographic Key Management"
-      },
-      {
-        "id": "urn:ngm:class:cryptographic-hash-function",
-        "label": "Cryptographic Hash Function"
       }
     ],
     "enables": [
+      {
+        "id": "urn:ngm:class:blockchain-governance",
+        "label": "Blockchain Governance"
+      },
+      {
+        "id": "urn:ngm:class:cold-storage",
+        "label": "Cold Storage"
+      },
       {
         "id": "urn:ngm:class:dao-governance",
         "label": "DAO Governance"
@@ -202,30 +210,26 @@
         "label": "Multi Sig Governance"
       },
       {
+        "id": "urn:ngm:class:self-custody",
+        "label": "Self-Custody"
+      },
+      {
         "id": "urn:ngm:class:social-recovery",
         "label": "Social Recovery"
       },
       {
         "id": "urn:ngm:class:treasury-management",
         "label": "Treasury Management"
-      },
-      {
-        "id": "urn:ngm:class:asset-management",
-        "label": "Asset Management"
-      },
-      {
-        "id": "urn:ngm:class:decentralised-identity",
-        "label": "Decentralised Identity"
-      },
-      {
-        "id": "urn:ngm:class:defi-access",
-        "label": "DeFi Access"
       }
     ],
     "dependsOn": [
       {
         "id": "urn:ngm:class:consensus-mechanism",
         "label": "Consensus Mechanism"
+      },
+      {
+        "id": "urn:ngm:class:cryptocurrency-wallet",
+        "label": "Cryptocurrency Wallet"
       },
       {
         "id": "urn:ngm:class:digital-signature",
@@ -250,10 +254,6 @@
       {
         "id": "urn:ngm:class:consensus-algorithm",
         "label": "Consensus Algorithm"
-      },
-      {
-        "id": "urn:ngm:class:latency-management-protocol",
-        "label": "Latency Management"
       }
     ],
     "implements": [
@@ -296,6 +296,10 @@
         "label": "Custodial Wallet"
       },
       {
+        "id": "urn:ngm:class:hot-wallet",
+        "label": "Hot Wallet"
+      },
+      {
         "id": "urn:ngm:class:single-key-wallet",
         "label": "Single-Key Wallet"
       },
@@ -304,16 +308,20 @@
         "label": "Centralised Exchange"
       },
       {
+        "id": "urn:ngm:class:centralised-database",
+        "label": "Centralised Database"
+      },
+      {
+        "id": "urn:ngm:class:traditional-financial-system",
+        "label": "Traditional Financial System"
+      },
+      {
         "id": "urn:ngm:class:symbolic-ai",
         "label": "Symbolic AI"
       },
       {
         "id": "urn:ngm:class:centralised-workflow",
         "label": "Centralised Workflow"
-      },
-      {
-        "id": "urn:ngm:class:co-located-collaboration",
-        "label": "Co-Located Collaboration"
       }
     ],
     "bridgesTo": [
@@ -322,12 +330,16 @@
         "label": "Account Abstraction"
       },
       {
+        "id": "urn:ngm:class:bitcoin",
+        "label": "Bitcoin"
+      },
+      {
         "id": "urn:ngm:class:multi-party-computation",
         "label": "Multi-Party Computation"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:payment-system",
@@ -344,13 +356,13 @@
       {
         "id": "urn:ngm:class:ai-energy-optimisation",
         "label": "AI Energy Optimisation"
-      },
-      {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
       }
     ],
     "uses": [
+      {
+        "id": "urn:ngm:class:asymmetric-encryption",
+        "label": "Asymmetric Encryption"
+      },
       {
         "id": "urn:ngm:class:bitcoin-script",
         "label": "Bitcoin Script"
@@ -360,31 +372,35 @@
         "label": "Blockchain"
       },
       {
+        "id": "urn:ngm:class:bls-signature",
+        "label": "BLS Signature"
+      },
+      {
+        "id": "urn:ngm:class:cryptographic-key-management",
+        "label": "Cryptographic Key Management"
+      },
+      {
+        "id": "urn:ngm:class:digital-signature",
+        "label": "Digital Signature"
+      },
+      {
         "id": "urn:ngm:class:public-key-cryptography",
         "label": "Public Key Cryptography"
       },
       {
         "id": "urn:ngm:class:smart-contract",
         "label": "Smart Contract"
-      },
-      {
-        "id": "urn:ngm:class:elliptic-curve-cryptography",
-        "label": "Elliptic Curve Cryptography"
-      },
-      {
-        "id": "urn:ngm:class:cryptographic-signature",
-        "label": "Cryptographic Signature"
-      },
-      {
-        "id": "urn:ngm:class:ecdsa",
-        "label": "ECDSA"
-      },
-      {
-        "id": "urn:ngm:class:communication-protocol",
-        "label": "Communication Protocol"
       }
     ],
     "supports": [
+      {
+        "id": "urn:ngm:class:custody",
+        "label": "Custody"
+      },
+      {
+        "id": "urn:ngm:class:decentralised-autonomous-organisation",
+        "label": "Decentralised Autonomous Organisation"
+      },
       {
         "id": "urn:ngm:class:decentralised-finance",
         "label": "Decentralised Finance"
@@ -394,7 +410,7 @@
         "label": "Exchange Custody"
       },
       {
-        "id": "urn:ngm:class:cross-chain-interoperability",
+        "id": "urn:ngm:class:blockchain-interoperability",
         "label": "Multi-Chain Interoperability"
       },
       {
@@ -408,14 +424,12 @@
       {
         "id": "urn:ngm:class:neural-architecture-search",
         "label": "Neural Architecture Search"
-      },
+      }
+    ],
+    "standardizedBy": [
       {
-        "id": "urn:ngm:class:knowledge-management",
-        "label": "Knowledge Management"
-      },
-      {
-        "id": "urn:ngm:class:project-management",
-        "label": "Project Management"
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
       }
     ],
     "partOf": [
@@ -442,36 +456,36 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:blockchain-entity",
+        "label": "Blockchain Entity"
+      },
+      {
         "id": "urn:ngm:class:blockchain-security",
         "label": "Blockchain Security"
+      },
+      {
+        "id": "urn:ngm:class:cryptocurrency-storage",
+        "label": "Cryptocurrency Storage"
+      },
+      {
+        "id": "urn:ngm:class:cryptocurrency-wallet",
+        "label": "Cryptocurrency Wallet"
       },
       {
         "id": "urn:ngm:class:cryptographic-key-management",
         "label": "Cryptographic Key Management"
       },
       {
+        "id": "urn:ngm:class:custody",
+        "label": "Custody"
+      },
+      {
+        "id": "urn:ngm:class:ethereum",
+        "label": "Ethereum"
+      },
+      {
         "id": "urn:ngm:class:hardware-security-module",
         "label": "Hardware Security Module"
-      },
-      {
-        "id": "urn:ngm:class:multisignature",
-        "label": "Multisignature"
-      },
-      {
-        "id": "urn:ngm:class:threshold-signature-scheme",
-        "label": "Threshold Signature Scheme"
-      },
-      {
-        "id": "urn:ngm:class:zero-knowledge-proof",
-        "label": "Zero-Knowledge Proof"
-      },
-      {
-        "id": "urn:ngm:class:blockchain-entity",
-        "label": "Blockchain Entity"
-      },
-      {
-        "id": "urn:ngm:class:blockchain-network",
-        "label": "Blockchain Network"
       }
     ]
   },

@@ -112,10 +112,6 @@
         "label": "Notification System"
       },
       {
-        "id": "urn:ngm:class:notification-systems",
-        "label": "Notification Systems"
-      },
-      {
         "id": "urn:ngm:class:presence-detection",
         "label": "Presence Detection"
       },
@@ -138,13 +134,13 @@
       {
         "id": "urn:ngm:class:sensor-fusion",
         "label": "Sensor Fusion"
+      },
+      {
+        "id": "urn:ngm:class:cognitive-science",
+        "label": "Cognitive Science"
       }
     ],
     "enables": [
-      {
-        "id": "urn:ngm:class:collaborative-presence",
-        "label": "Collaborative Presence"
-      },
       {
         "id": "urn:ngm:class:collaborative-systems-modality-presence",
         "label": "Collaborative Presence"
@@ -172,6 +168,10 @@
       {
         "id": "urn:ngm:class:immersive-computing",
         "label": "Immersive Computing"
+      },
+      {
+        "id": "urn:ngm:class:metaverse",
+        "label": "Metaverse"
       }
     ],
     "contrastsWith": [

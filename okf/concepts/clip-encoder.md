@@ -3,8 +3,8 @@ okf_version: "0.2"
 type: Class
 title: CLIP Encoder
 resource: urn:ngm:class:clip-encoder
-domain: ai
-description: A CLIP Encoder is either of the two paired neural network encoders — an image encoder and a text encoder — within the Contrastive Language-Image Pre-training (CLIP) framework developed by OpenAI. Each encoder maps its respective modality into a shared high-dimensional embedding space where semantically related image-text pairs are placed in proximity, enabling zero-shot image classification, cross
+domain: artificial-intelligence
+description: A CLIP encoder is one of the two neural networks, an image encoder or a text encoder, that make up a CLIP-style dual-encoder model. Trained jointly with a contrastive objective on large collections of image-caption pairs, the two towers map pictures and text into one shared vector space, so that matching pairs sit close together. The resulting embeddings support zero-shot classification, cross-mod
 maturity: established
 quality: 0.8
 is-a:
@@ -15,7 +15,7 @@ is-a:
   - urn:ngm:class:deep-learning
 hasPart:
   - urn:ngm:class:vision-transformer
-  - urn:ngm:class:transformer
+  - urn:ngm:class:transformer-architecture
   - urn:ngm:class:attention-mechanism
   - urn:ngm:class:multi-head-attention
   - urn:ngm:class:patch-embedding
@@ -69,19 +69,19 @@ contrastsWith:
 uses:
   - urn:ngm:class:contrastive-learning
   - urn:ngm:class:vision-transformer
-  - urn:ngm:class:transformer
+  - urn:ngm:class:transformer-architecture
   - urn:ngm:class:infonce-loss
   - urn:ngm:class:cosine-similarity
   - urn:ngm:class:byte-pair-encoding
   - urn:ngm:class:patch-embedding
-  - urn:ngm:class:resnet
+  - urn:ngm:class:residual-network
   - urn:ngm:class:attention-mechanism
 supports:
   - urn:ngm:class:text-to-image-generation
   - urn:ngm:class:image-text-retrieval
   - urn:ngm:class:multimodal-embedding
   - urn:ngm:class:safety-classifier
-  - urn:ngm:class:dataset-curation
+  - urn:ngm:class:data-curation
   - urn:ngm:class:deepfake-detection
   - urn:ngm:class:semantic-segmentation
 standardizedBy:
@@ -106,9 +106,9 @@ relatedTo:
   - urn:ngm:class:imagenet
   - urn:ngm:class:multimodal-ai-architecture-ai
   - urn:ngm:class:large-language-model
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # CLIP Encoder
 
-A CLIP Encoder is either of the two paired neural network encoders — an image encoder and a text encoder — within the Contrastive Language-Image Pre-training (CLIP) framework developed by OpenAI. Each encoder maps its respective modality into a shared high-dimensional embedding space where semantically related image-text pairs are placed in proximity, enabling zero-shot image classification, cross-modal retrieval, and semantic image search without task-specific fine-tuning. CLIP Encoders serve as foundational components in multimodal AI pipelines, diffusion model conditioning, and vision-language models.
+A CLIP encoder is one of the two neural networks, an image encoder or a text encoder, that make up a CLIP-style dual-encoder model. Trained jointly with a contrastive objective on large collections of image-caption pairs, the two towers map pictures and text into one shared vector space, so that matching pairs sit close together. The resulting embeddings support zero-shot classification, cross-modal retrieval and conditioning of generative and vision-language systems without task-specific training.

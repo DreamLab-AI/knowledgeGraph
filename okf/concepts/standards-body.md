@@ -13,10 +13,8 @@ hasPart:
   - urn:ngm:class:standards-conformance-testing
   - urn:ngm:class:specification-document
   - urn:ngm:class:technical-working-group
-  - urn:ngm:class:standards-conformance-testing
 requires:
   - urn:ngm:class:consensus-process
-  - urn:ngm:class:intellectual-property-licence-instrument
   - urn:ngm:class:intellectual-property-licence-instrument
 enables:
   - urn:ngm:class:interoperability
@@ -27,6 +25,7 @@ dependsOn:
   - urn:ngm:class:technical-expertise
 implements:
   - urn:ngm:class:open-governance
+  - urn:ngm:class:artificial-intelligence
 contrastsWith:
   - urn:ngm:class:de-facto-standard
   - urn:ngm:class:proprietary-specification
@@ -34,7 +33,6 @@ bridgesTo:
   - urn:ngm:class:ai-safety-framework
   - urn:ngm:class:spatial-computing
   - urn:ngm:class:blockchain-protocol
-  - urn:ngm:class:spatial-computing
 supports:
   - urn:ngm:class:protocol-specification
   - urn:ngm:class:data-format
@@ -48,6 +46,10 @@ relatedTo:
   - urn:ngm:class:policy-framework
   - urn:ngm:class:certification-scheme
   - urn:ngm:class:industry-consortium
+  - urn:ngm:class:ai-governance-and-ethics
+  - urn:ngm:class:world-wide-web-consortium
+  - urn:ngm:class:khronos-group
+  - urn:ngm:class:web-standard
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

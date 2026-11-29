@@ -18,8 +18,8 @@
   "definition": "Enterprise Training in spatial computing is the use of immersive virtual and augmented reality experiences to upskill, certify and onboard a workforce at organisational scale. It places learners in realistic, interactive simulations of equipment, procedures and hazardous scenarios that would be costly or dangerous to reproduce physically. By combining experiential learning with analytics and learning-management integration, it improves retention, standardises competency and reduces training risk.",
   "subClassOf": [
     {
-      "id": "urn:ngm:class:immersive-experiences",
-      "label": "Immersive Experiences"
+      "id": "urn:ngm:class:immersive-experience",
+      "label": "Immersive Experience"
     }
   ],
   "entityType": "Class",
@@ -29,8 +29,8 @@
     "hasPart": [],
     "requires": [
       {
-        "id": "urn:ngm:class:immersive-experiences",
-        "label": "Immersive Experiences"
+        "id": "urn:ngm:class:immersive-experience",
+        "label": "Immersive Experience"
       },
       {
         "id": "urn:ngm:class:simulation",
@@ -94,8 +94,8 @@
     "standardizedBy": [],
     "partOf": [
       {
-        "id": "urn:ngm:class:immersive-experiences",
-        "label": "Immersive Experiences"
+        "id": "urn:ngm:class:immersive-experience",
+        "label": "Immersive Experience"
       }
     ],
     "relatedTo": [
@@ -115,14 +115,9 @@
   },
   "inferredSuperClasses": [
     {
-      "id": "urn:ngm:class:digital-experience",
-      "label": "Digital Experience",
-      "slug": "digital-experience"
-    },
-    {
-      "id": "urn:ngm:class:sc-content-and-assets",
-      "label": "Content and Assets",
-      "slug": "sc-content-and-assets"
+      "id": "urn:ngm:class:sc-platform-and-environment",
+      "label": "Platform and Environment",
+      "slug": "sc-platform-and-environment"
     },
     {
       "id": "urn:ngm:class:spatial-computing",
@@ -160,30 +155,8 @@
         "label": "Mixed Reality"
       },
       {
-        "id": "urn:ngm:class:virtual-reality",
-        "label": "Virtual Reality"
-      },
-      {
-        "id": "urn:ngm:class:3-d-asset",
-        "label": "3D Asset"
-      },
-      {
-        "id": "urn:ngm:class:avatar",
-        "label": "Avatar"
-      },
-      {
-        "id": "urn:ngm:class:digital-asset",
-        "label": "Digital Asset"
-      },
-      {
-        "id": "urn:ngm:class:digital-content-creation",
-        "label": "Digital Content Creation"
-      }
-    ],
-    "requires": [
-      {
-        "id": "urn:ngm:class:head-mounted-display",
-        "label": "Head-Mounted Display"
+        "id": "urn:ngm:class:presence",
+        "label": "Presence"
       },
       {
         "id": "urn:ngm:class:real-time-rendering",
@@ -194,12 +167,34 @@
         "label": "Spatial Audio"
       },
       {
-        "id": "urn:ngm:class:user-experience",
-        "label": "User Experience"
+        "id": "urn:ngm:class:virtual-reality",
+        "label": "Virtual Reality"
       },
       {
-        "id": "urn:ngm:class:user-interface",
-        "label": "User Interface"
+        "id": "urn:ngm:class:edge-computing",
+        "label": "Edge Computing"
+      }
+    ],
+    "requires": [
+      {
+        "id": "urn:ngm:class:head-mounted-display",
+        "label": "Head-Mounted Display"
+      },
+      {
+        "id": "urn:ngm:class:motion-tracking",
+        "label": "Motion Tracking"
+      },
+      {
+        "id": "urn:ngm:class:real-time-rendering",
+        "label": "Real-Time Rendering"
+      },
+      {
+        "id": "urn:ngm:class:spatial-audio",
+        "label": "Spatial Audio"
+      },
+      {
+        "id": "urn:ngm:class:virtual-reality",
+        "label": "Virtual Reality"
       },
       {
         "id": "urn:ngm:class:depth-sensing",
@@ -216,6 +211,22 @@
     ],
     "enables": [
       {
+        "id": "urn:ngm:class:experiential-learning",
+        "label": "Experiential Learning"
+      },
+      {
+        "id": "urn:ngm:class:flow-state",
+        "label": "Flow State"
+      },
+      {
+        "id": "urn:ngm:class:simulation",
+        "label": "Simulation"
+      },
+      {
+        "id": "urn:ngm:class:telepresence",
+        "label": "Telepresence"
+      },
+      {
         "id": "urn:ngm:class:virtual-collaboration",
         "label": "Virtual Collaboration"
       },
@@ -224,34 +235,26 @@
         "label": "Virtual Presence"
       },
       {
-        "id": "urn:ngm:class:immersive-experience",
-        "label": "Immersive Experience"
+        "id": "urn:ngm:class:open-xr",
+        "label": "OpenXR"
       },
       {
-        "id": "urn:ngm:class:virtual-world",
-        "label": "Virtual World"
-      },
-      {
-        "id": "urn:ngm:class:immersive-entertainment",
-        "label": "Immersive Entertainment"
-      },
-      {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
-      },
-      {
-        "id": "urn:ngm:class:immersive-computing",
-        "label": "Immersive Computing"
-      },
-      {
-        "id": "urn:ngm:class:metaverse",
-        "label": "Metaverse"
+        "id": "urn:ngm:class:spatial-computing",
+        "label": "Spatial Computing"
       }
     ],
     "dependsOn": [
       {
         "id": "urn:ngm:class:6-do-f-tracking",
         "label": "6DoF Tracking"
+      },
+      {
+        "id": "urn:ngm:class:low-latency-network",
+        "label": "Low Latency Network"
+      },
+      {
+        "id": "urn:ngm:class:rendering-pipeline",
+        "label": "GPU Rendering Pipeline"
       },
       {
         "id": "urn:ngm:class:spatial-computing",
@@ -274,12 +277,12 @@
         "label": "Artificial Intelligence"
       },
       {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
       },
       {
-        "id": "urn:ngm:class:sensor-input",
-        "label": "Sensor Input"
+        "id": "urn:ngm:class:digital-twin",
+        "label": "Digital Twin"
       },
       {
         "id": "urn:ngm:class:3-d-reconstruction",
@@ -304,8 +307,16 @@
     ],
     "uses": [
       {
+        "id": "urn:ngm:class:digital-twin",
+        "label": "Digital Twin"
+      },
+      {
         "id": "urn:ngm:class:game-engine",
         "label": "Game Engine"
+      },
+      {
+        "id": "urn:ngm:class:mixed-reality",
+        "label": "Mixed Reality"
       },
       {
         "id": "urn:ngm:class:spatial-mapping",
@@ -314,10 +325,6 @@
       {
         "id": "urn:ngm:class:web-xr",
         "label": "WebXR"
-      },
-      {
-        "id": "urn:ngm:class:content-delivery-network",
-        "label": "Content Delivery Network"
       },
       {
         "id": "urn:ngm:class:computer-vision",
@@ -330,16 +337,16 @@
       {
         "id": "urn:ngm:class:geospatial-technology",
         "label": "Geospatial Technology"
-      },
-      {
-        "id": "urn:ngm:class:gpu-computing",
-        "label": "GPU Computing"
       }
     ],
     "supports": [
       {
         "id": "urn:ngm:class:experiential-learning",
         "label": "Experiential Learning"
+      },
+      {
+        "id": "urn:ngm:class:virtual-collaboration",
+        "label": "Virtual Collaboration"
       },
       {
         "id": "urn:ngm:class:ai-ethics",
@@ -364,6 +371,10 @@
       {
         "id": "urn:ngm:class:metaverse",
         "label": "Metaverse"
+      },
+      {
+        "id": "urn:ngm:class:spatial-computing",
+        "label": "Spatial Computing"
       }
     ],
     "relatedTo": [
@@ -372,28 +383,28 @@
         "label": "Avatar"
       },
       {
-        "id": "urn:ngm:class:user-generated-content",
-        "label": "User-Generated Content"
-      },
-      {
-        "id": "urn:ngm:class:digital-content",
-        "label": "Digital Content"
-      },
-      {
-        "id": "urn:ngm:class:avatar-system",
-        "label": "Avatar System"
-      },
-      {
-        "id": "urn:ngm:class:digital-asset-management",
-        "label": "Digital Asset Management"
+        "id": "urn:ngm:class:digital-experience",
+        "label": "Digital Experience"
       },
       {
         "id": "urn:ngm:class:extended-reality",
         "label": "Extended Reality"
       },
       {
-        "id": "urn:ngm:class:immersive-experience",
-        "label": "Immersive Experience"
+        "id": "urn:ngm:class:user-generated-content",
+        "label": "User-Generated Content"
+      },
+      {
+        "id": "urn:ngm:class:sc-display-and-rendering",
+        "label": "Display and Rendering"
+      },
+      {
+        "id": "urn:ngm:class:sc-interaction",
+        "label": "Interaction Technology"
+      },
+      {
+        "id": "urn:ngm:class:sc-standards-and-interop",
+        "label": "Standards and Interoperability"
       },
       {
         "id": "urn:ngm:class:positioning-navigation-and-timing",

@@ -24,12 +24,12 @@ supports:
   - urn:ngm:class:network-protocol
   - urn:ngm:class:interoperability
 standardizedBy:
-  - urn:ngm:class:standards-organization
+  - urn:ngm:class:standards-body
 partOf:
   - urn:ngm:class:internet-standard
 relatedTo:
   - urn:ngm:class:network-communication
-  - urn:ngm:class:tcp-ip
+  - urn:ngm:class:internet-protocol-suite
   - urn:ngm:class:b2b-integration
   - urn:ngm:class:electronic-data-interchange
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}

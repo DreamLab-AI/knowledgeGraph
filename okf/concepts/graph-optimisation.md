@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Graph Optimisation
 resource: urn:ngm:class:graph-optimisation
-domain: ai
+domain: artificial-intelligence
 description: Graph optimisation is the set of compiler transformations applied to a model's computation graph to reduce latency, memory footprint and energy use without altering the model's semantics. Typical passes include operator fusion, constant folding, dead-node elimination, layout reordering and kernel selection. It is performed by inference runtimes and ahead-of-time compilers as a precursor to deploym
 maturity: established
 quality: 0.62
@@ -13,7 +13,7 @@ is-a:
 requires:
   - urn:ngm:class:computation-graph
 enables:
-  - urn:ngm:class:model-inference
+  - urn:ngm:class:inference
   - urn:ngm:class:inference-serving
 dependsOn:
   - urn:ngm:class:compiler
@@ -21,7 +21,7 @@ implements:
   - urn:ngm:class:computation-graph
   - urn:ngm:class:compiler
 contrastsWith:
-  - urn:ngm:class:neural-network-quantisation
+  - urn:ngm:class:quantisation
 uses:
   - urn:ngm:class:optimisation
   - urn:ngm:class:convex-optimisation

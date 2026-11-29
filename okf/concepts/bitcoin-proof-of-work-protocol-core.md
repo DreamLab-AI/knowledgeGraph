@@ -13,7 +13,6 @@ hasPart:
   - urn:ngm:class:json-data-interchange-format-rpc
   - urn:ngm:class:bitcoin-wallet
   - urn:ngm:class:bitcoin-scripting-language
-  - urn:ngm:class:json-data-interchange-format-rpc
 requires:
   - urn:ngm:class:full-node
   - urn:ngm:class:distributed-ledger
@@ -33,7 +32,7 @@ contrastsWith:
   - urn:ngm:class:ethereum
   - urn:ngm:class:proof-of-stake
 bridgesTo:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:cryptography
 uses:
   - urn:ngm:class:cryptographic-hash-function

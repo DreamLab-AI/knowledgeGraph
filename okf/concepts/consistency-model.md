@@ -23,7 +23,7 @@ dependsOn:
 contrastsWith:
   - urn:ngm:class:partition-tolerance
 bridgesTo:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
 uses:
   - urn:ngm:class:vector-clock
   - urn:ngm:class:quorum

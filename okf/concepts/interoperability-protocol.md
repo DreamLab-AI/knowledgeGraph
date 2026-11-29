@@ -4,7 +4,7 @@ type: Class
 title: Interoperability Protocol
 resource: urn:ngm:class:interoperability-protocol
 domain: infrastructure
-description: An interoperability protocol is a formally specified set of rules, message formats, sequencing constraints, and coordination mechanisms that enable independently implemented systems, networks, or platforms to exchange information and invoke services without requiring shared internal architecture or governance. Such protocols define both syntactic structure and semantic contracts so that heterogene
+description: An interoperability protocol is a publicly specified set of message formats, sequencing rules and semantic contracts that lets independently built systems exchange data and invoke one another's services without sharing code, vendor or governance. Its defining property is an open, implementable specification, ideally with conformance tests, so that unrelated parties can build compatible software fr
 maturity: established
 quality: 0.74
 is-a:
@@ -25,7 +25,6 @@ implements:
 contrastsWith:
   - urn:ngm:class:api
   - urn:ngm:class:vendor-lock-in
-  - urn:ngm:class:api
 bridgesTo:
   - urn:ngm:class:agent-communication-language
   - urn:ngm:class:open-xr
@@ -49,11 +48,9 @@ relatedTo:
   - urn:ngm:class:semantic-web
   - urn:ngm:class:verifiable-credentials
   - urn:ngm:class:decentralised-identifier
-  - urn:ngm:class:semantic-web
-  - urn:ngm:class:verifiable-credentials
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:12:19Z"}
 ---
 
 # Interoperability Protocol
 
-An interoperability protocol is a formally specified set of rules, message formats, sequencing constraints, and coordination mechanisms that enable independently implemented systems, networks, or platforms to exchange information and invoke services without requiring shared internal architecture or governance. Such protocols define both syntactic structure and semantic contracts so that heterogeneous participants can interact predictably and verifiably. Interoperability protocols range from low-level wire formats to high-level semantic agreements, and form the foundational connective tissue of distributed computing ecosystems including blockchain networks, spatial computing platforms, AI service meshes, and cross-organisational data exchanges. Their design and governance determine whether digital infrastructure remains open and composable or becomes fragmented and extractive.
+An interoperability protocol is a publicly specified set of message formats, sequencing rules and semantic contracts that lets independently built systems exchange data and invoke one another's services without sharing code, vendor or governance. Its defining property is an open, implementable specification, ideally with conformance tests, so that unrelated parties can build compatible software from the text alone. Examples range from HTTP and OAuth to OpenXR, FHIR, the Model Context Protocol and cross-chain messaging systems.

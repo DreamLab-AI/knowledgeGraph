@@ -197,8 +197,20 @@
         "label": "Domain Expertise"
       },
       {
+        "id": "urn:ngm:class:governance",
+        "label": "Governance Process"
+      },
+      {
+        "id": "urn:ngm:class:metadata-standard",
+        "label": "Metadata Standard"
+      },
+      {
         "id": "urn:ngm:class:process",
         "label": "Maintenance Process"
+      },
+      {
+        "id": "urn:ngm:class:taxonomy",
+        "label": "Taxonomy Development"
       },
       {
         "id": "urn:ngm:class:term-governance",
@@ -211,18 +223,6 @@
       {
         "id": "urn:ngm:class:user-research",
         "label": "User Research"
-      },
-      {
-        "id": "urn:ngm:class:distributed-storage",
-        "label": "Distributed Storage"
-      },
-      {
-        "id": "urn:ngm:class:high-performance-computing",
-        "label": "High-Performance Computing"
-      },
-      {
-        "id": "urn:ngm:class:networking-fabric",
-        "label": "Networking Fabric"
       }
     ],
     "enables": [
@@ -239,6 +239,10 @@
         "label": "Faceted Classification"
       },
       {
+        "id": "urn:ngm:class:on-chain-data-indexing",
+        "label": "Consistent Indexing"
+      },
+      {
         "id": "urn:ngm:class:semantic-interoperability",
         "label": "Semantic Interoperability"
       },
@@ -253,10 +257,6 @@
       {
         "id": "urn:ngm:class:knowledge-graph",
         "label": "Knowledge Graph"
-      },
-      {
-        "id": "urn:ngm:class:semantic-search",
-        "label": "Semantic Search"
       }
     ],
     "dependsOn": [
@@ -335,6 +335,14 @@
         "label": "Blockchain"
       },
       {
+        "id": "urn:ngm:class:knowledge-organization",
+        "label": "Knowledge Organization"
+      },
+      {
+        "id": "urn:ngm:class:telecollaboration",
+        "label": "Telecollaboration"
+      },
+      {
         "id": "urn:ngm:class:knowledge-graph",
         "label": "Knowledge Graph"
       },
@@ -353,14 +361,6 @@
       {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
-      },
-      {
-        "id": "urn:ngm:class:telecollaboration",
-        "label": "Telecollaboration"
-      },
-      {
-        "id": "urn:ngm:class:data",
-        "label": "Data"
       }
     ],
     "uses": [
@@ -457,8 +457,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -477,6 +477,14 @@
         "label": "Information Retrieval"
       },
       {
+        "id": "urn:ngm:class:knowledge-organization",
+        "label": "Knowledge Organization"
+      },
+      {
+        "id": "urn:ngm:class:sc-standards-and-interop",
+        "label": "Standards and Interoperability"
+      },
+      {
         "id": "urn:ngm:class:content-management-system",
         "label": "Content Management System"
       },
@@ -489,16 +497,8 @@
         "label": "Library Science"
       },
       {
-        "id": "urn:ngm:class:knowledge-organization",
-        "label": "Knowledge Organization"
-      },
-      {
         "id": "urn:ngm:class:cloud-infrastructure",
         "label": "Cloud Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:empirical-experimental-design-tracking",
-        "label": "Experiment Tracking"
       }
     ]
   },

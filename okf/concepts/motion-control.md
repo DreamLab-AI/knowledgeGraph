@@ -4,7 +4,7 @@ type: Class
 title: Motion Control
 resource: urn:ngm:class:motion-control
 domain: robotics
-description: MotionControl is the discipline governing the coordinated generation and execution of actuator commands that transform high-level kinematic or task-space specifications into precise, smooth, and dynamically consistent robot motion through the integrated chain of trajectory generation, servo-loop ...
+description: Motion control is the engineering discipline of commanding actuators so that a machine axis or robot follows a specified position, velocity or acceleration profile, using trajectory generation, cascaded position, velocity and current loops, servo drives and encoder feedback. It is used in robot manipulators, CNC machine tools, gantries and other precision automation, and is commonly programmed thr
 maturity: established
 quality: 0.52
 is-a:
@@ -22,14 +22,12 @@ hasPart:
   - urn:ngm:class:encoder
   - urn:ngm:class:impedance-control
   - urn:ngm:class:trajectory-generation
-  - urn:ngm:class:motion-control
   - urn:ngm:class:cnc
   - urn:ngm:class:plc
 requires:
   - urn:ngm:class:dynamic-model
   - urn:ngm:class:kinematic-model
   - urn:ngm:class:real-time-operating-system
-  - urn:ngm:class:kinematic-model
   - urn:ngm:class:encoder-feedback
   - urn:ngm:class:drive-amplifier
   - urn:ngm:class:deterministic-network
@@ -38,8 +36,7 @@ enables:
   - urn:ngm:class:collaborative-systems-modality-robotics
   - urn:ngm:class:pick-and-place
   - urn:ngm:class:precision-manufacturing
-  - urn:ngm:class:robot-manipulation
-  - urn:ngm:class:pick-and-place
+  - urn:ngm:class:manipulation
   - urn:ngm:class:semiconductor-lithography
 dependsOn:
   - urn:ngm:class:classical-control-theory
@@ -53,7 +50,6 @@ implements:
   - urn:ngm:class:pid-control
   - urn:ngm:class:admittance-control
   - urn:ngm:class:impedance-control
-  - urn:ngm:class:pid-control
   - urn:ngm:class:friction-compensation
   - urn:ngm:class:time-optimal-trajectory
 contrastsWith:
@@ -73,15 +69,14 @@ uses:
   - urn:ngm:class:g-code
   - urn:ngm:class:plcopen
   - urn:ngm:class:heidenhain-endat
+  - urn:ngm:class:rotary-encoder
+  - urn:ngm:class:linear-encoder
 supports:
   - urn:ngm:class:collaborative-systems-modality-robot
   - urn:ngm:class:delta-robot
   - urn:ngm:class:scara-robot
   - urn:ngm:class:manufacturing-robots
   - urn:ngm:class:cnc-machine-tools
-  - urn:ngm:class:collaborative-systems-modality-robot
-  - urn:ngm:class:delta-robots
-  - urn:ngm:class:scara-robots
   - urn:ngm:class:gantry-systems
 standardizedBy:
   - urn:ngm:class:iec-61131-3
@@ -90,16 +85,17 @@ standardizedBy:
   - urn:ngm:class:ieee-1588-ptp
   - urn:ngm:class:plcopen-motion-control
   - urn:ngm:class:iso-6983
-  - urn:ngm:class:iec-61800-adjustable-speed-electrical-power-drive-systems
 relatedTo:
   - urn:ngm:class:learning-from-demonstration
   - urn:ngm:class:model-predictive-control
   - urn:ngm:class:adaptive-control
   - urn:ngm:class:digital-twin
   - urn:ngm:class:robot-operating-system
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:trajectory-planning
+  - urn:ngm:class:inverse-kinematics
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T01:00:00Z"}
 ---
 
 # Motion Control
 
-MotionControl is the discipline governing the coordinated generation and execution of actuator commands that transform high-level kinematic or task-space specifications into precise, smooth, and dynamically consistent robot motion through the integrated chain of trajectory generation, servo-loop ...
+Motion control is the engineering discipline of commanding actuators so that a machine axis or robot follows a specified position, velocity or acceleration profile, using trajectory generation, cascaded position, velocity and current loops, servo drives and encoder feedback. It is used in robot manipulators, CNC machine tools, gantries and other precision automation, and is commonly programmed through standard function-block interfaces such as the PLCopen motion control specification.

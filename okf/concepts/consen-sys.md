@@ -36,7 +36,7 @@ uses:
   - urn:ngm:class:solidity
 supports:
   - urn:ngm:class:ethereum-smart-contract-platform-virtual-machine
-  - urn:ngm:class:non-fungible-token
+  - urn:ngm:class:nft
   - urn:ngm:class:decentralised-identity
 relatedTo:
   - urn:ngm:class:ethereum-smart-contract-platform-foundation

@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Omnichannel
 resource: urn:ngm:class:omnichannel
-domain: ai
+domain: artificial-intelligence
 description: Omnichannel is a customer engagement strategy that unifies all interaction channels — physical stores, web, mobile, social media, telephone, and messaging — into a single, consistent experience in which customer context and history transfer seamlessly across channel boundaries. Unlike multichannel approaches that operate channels in silos, omnichannel architectures share a common data layer and or
 maturity: established
 quality: 0.8

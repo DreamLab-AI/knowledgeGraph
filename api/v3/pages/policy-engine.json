@@ -29,8 +29,8 @@
     "hasPart": [],
     "requires": [
       {
-        "id": "urn:ngm:class:technical-standards",
-        "label": "Technical Standards"
+        "id": "urn:ngm:class:technical-standard",
+        "label": "Technical Standard"
       },
       {
         "id": "urn:ngm:class:authentication",
@@ -252,8 +252,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",
@@ -409,8 +409,8 @@
   ],
   "backlinks": [
     {
-      "slug": "access-control-system",
-      "label": "Access Control System"
+      "slug": "access-control",
+      "label": "Access Control"
     },
     {
       "slug": "compliance-audit-trail",
@@ -425,28 +425,32 @@
       "label": "Consent Management"
     },
     {
-      "slug": "data-fabric-architecture",
-      "label": "Data Fabric Architecture"
+      "slug": "data-fabric",
+      "label": "Data Fabric"
     },
     {
       "slug": "decision-engine",
       "label": "Decision Engine"
     },
     {
+      "slug": "etsi-isg-eni",
+      "label": "ETSI ISG ENI"
+    },
+    {
       "slug": "ethics-and-law-layer",
       "label": "Ethics & Law Layer"
     },
     {
-      "slug": "identity-provider-id-p",
-      "label": "Identity Provider (IdP)"
+      "slug": "identity-provider",
+      "label": "Identity Provider"
     },
     {
       "slug": "multi-sig-governance",
       "label": "Multi Sig Governance"
     },
     {
-      "slug": "zero-trust-architecture-zta",
-      "label": "Zero-Trust Architecture (ZTA)"
+      "slug": "zero-trust-architecture",
+      "label": "zero trust architecture"
     }
   ],
   "reviewBinding": {

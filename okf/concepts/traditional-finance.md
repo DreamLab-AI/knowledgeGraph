@@ -14,31 +14,26 @@ hasPart:
   - urn:ngm:class:investment-banking
   - urn:ngm:class:central-banking
   - urn:ngm:class:clearing-house
-  - urn:ngm:class:traditional-banking
   - urn:ngm:class:securities-exchange
 requires:
   - urn:ngm:class:regulatory-compliance
   - urn:ngm:class:fiat-currency
-  - urn:ngm:class:kyc-aml
+  - urn:ngm:class:aml-kyc-compliance
 enables:
   - urn:ngm:class:institutional-adoption
   - urn:ngm:class:capital-markets
-  - urn:ngm:class:payment-system
   - urn:ngm:class:payment-system
 dependsOn:
   - urn:ngm:class:financial-infrastructure
   - urn:ngm:class:central-banking
 contrastsWith:
   - urn:ngm:class:decentralised-finance
-  - urn:ngm:class:decentralised-finance
   - urn:ngm:class:cryptocurrency
 bridgesTo:
   - urn:ngm:class:tokenization
   - urn:ngm:class:central-bank-digital-currency
   - urn:ngm:class:blockchain-interoperability
-  - urn:ngm:class:tokenised-real-world-assets
-  - urn:ngm:class:tokenization
-  - urn:ngm:class:tokenised-real-world-assets
+  - urn:ngm:class:real-world-asset
 relatedTo:
   - urn:ngm:class:asset-management
   - urn:ngm:class:risk-management

@@ -4,7 +4,7 @@ type: Class
 title: Light field
 resource: urn:ngm:class:light-field
 domain: spatial-computing
-description: Light field is a foundational concept in computational optics and computer graphics describing the complete distribution of light rays travelling through free space in all directions at all points, formalised by Adelson and Bergen (1991) as the 7-dimensional plenoptic function P(Vx, Vy, Vz, θ, φ,...
+description: A light field is a function describing the radiance of light travelling along every ray through a region of space. In free space the function reduces to four dimensions, so a ray is identified by where it crosses two reference planes. Sampling a light field with camera arrays or microlens cameras allows new viewpoints to be synthesised and focus to be changed after capture. Light field displays re
 maturity: established
 quality: 0.52
 is-a:
@@ -37,7 +37,6 @@ enables:
   - urn:ngm:class:6-dof-vr
   - urn:ngm:class:refocusing-post-capture
   - urn:ngm:class:parallax-rendering
-  - urn:ngm:class:spatial-computing-paradigm
 dependsOn:
   - urn:ngm:class:optics
   - urn:ngm:class:fourier-analysis
@@ -47,7 +46,7 @@ dependsOn:
   - urn:ngm:class:cuda
 implements:
   - urn:ngm:class:epipolar-geometry
-  - urn:ngm:class:neural-radiance-fields
+  - urn:ngm:class:neural-radiance-field
   - urn:ngm:class:4d-parameterisation
   - urn:ngm:class:ray-plane-intersection
   - urn:ngm:class:fourier-slice-theorem
@@ -64,7 +63,7 @@ uses:
   - urn:ngm:class:convolutional-neural-network
   - urn:ngm:class:structured-light
   - urn:ngm:class:volume-rendering
-  - urn:ngm:class:gaussian-splatting
+  - urn:ngm:class:3-d-gaussian-splatting
   - urn:ngm:class:convolutional-neural-network
   - urn:ngm:class:lenticular-lens
   - urn:ngm:class:wave-optics
@@ -83,15 +82,13 @@ standardizedBy:
   - urn:ngm:class:acm-tog
 relatedTo:
   - urn:ngm:class:holography
-  - urn:ngm:class:neural-radiance-fields
+  - urn:ngm:class:neural-radiance-field
   - urn:ngm:class:spatial-computing
-  - urn:ngm:class:spatial-computing-paradigm
-  - urn:ngm:class:holography
   - urn:ngm:class:integral-imaging
   - urn:ngm:class:plenoptic-camera
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:48:39Z"}
 ---
 
 # Light field
 
-Light field is a foundational concept in computational optics and computer graphics describing the complete distribution of light rays travelling through free space in all directions at all points, formalised by Adelson and Bergen (1991) as the 7-dimensional plenoptic function P(Vx, Vy, Vz, θ, φ,...
+A light field is a function describing the radiance of light travelling along every ray through a region of space. In free space the function reduces to four dimensions, so a ray is identified by where it crosses two reference planes. Sampling a light field with camera arrays or microlens cameras allows new viewpoints to be synthesised and focus to be changed after capture. Light field displays reverse the process to present viewpoint-dependent images without glasses.

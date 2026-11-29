@@ -320,6 +320,10 @@
   "wikilinks": [],
   "backlinks": [
     {
+      "slug": "disclosure",
+      "label": "Disclosure"
+    },
+    {
       "slug": "esg-reporting",
       "label": "ESG Reporting"
     }

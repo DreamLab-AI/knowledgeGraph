@@ -416,6 +416,10 @@
     {
       "slug": "3-d-scene-exchange-protocol-sxp",
       "label": "3D Scene Exchange Protocol (SXP)"
+    },
+    {
+      "slug": "conditioning-preprocessor",
+      "label": "Conditioning Preprocessor"
     }
   ],
   "reviewBinding": {

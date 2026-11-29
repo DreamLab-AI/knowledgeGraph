@@ -10,7 +10,7 @@ quality: 0.8
 is-a:
   - urn:ngm:class:credential-format-standard
 enables:
-  - urn:ngm:class:privacy-preserving-technology
+  - urn:ngm:class:privacy-preserving
   - urn:ngm:class:differential-privacy
 uses:
   - urn:ngm:class:zero-knowledge-proof

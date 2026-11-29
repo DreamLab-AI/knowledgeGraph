@@ -4,7 +4,7 @@ type: Class
 title: ComfyUI Client
 resource: urn:ngm:class:node-based-diffusion-pipeline-interface-client
 domain: artificial-intelligence
-description: ComfyUI Client refers collectively to the suite of client-side interfaces, API layers, and software components that communicate with a running ComfyUI server—the open-source, node-based diffusion model inference engine created by comfyanonymous (GitHub user) and released in January 2023—enabling ...
+description: A ComfyUI client is any program that drives a running ComfyUI server over its HTTP and WebSocket interfaces. ComfyUI is an open-source, node-based engine for running diffusion and other generative models, created by the developer known as comfyanonymous. Clients include the bundled browser editor, the Electron desktop application, scripts and libraries that submit JSON workflows, hosted services a
 maturity: established
 quality: 0.52
 is-a:
@@ -16,7 +16,6 @@ is-a:
   - urn:ngm:class:generative-ai-tool
 hasPart:
   - urn:ngm:class:node-based-diffusion-pipeline-interface-manager
-  - urn:ngm:class:node-based-editor
   - urn:ngm:class:node-based-editor
   - urn:ngm:class:websocket-client
   - urn:ngm:class:prompt-queue-manager
@@ -35,7 +34,7 @@ requires:
   - urn:ngm:class:web-socket
   - urn:ngm:class:stable-diffusion
   - urn:ngm:class:http-api
-  - urn:ngm:class:node-graph-visual-programming-interface
+  - urn:ngm:class:directed-acyclic-graph
 enables:
   - urn:ngm:class:api-integration
   - urn:ngm:class:control-net-conditioning
@@ -47,7 +46,6 @@ enables:
   - urn:ngm:class:latent-space-exploration
   - urn:ngm:class:model-chaining
   - urn:ngm:class:lora-application
-  - urn:ngm:class:control-net-conditioning
 dependsOn:
   - urn:ngm:class:stable-diffusion
   - urn:ngm:class:flux-1
@@ -64,8 +62,7 @@ implements:
   - urn:ngm:class:directed-acyclic-graph-execution
   - urn:ngm:class:observer-pattern
   - urn:ngm:class:rest-api
-  - urn:ngm:class:web-socket-protocol
-  - urn:ngm:class:rest-api
+  - urn:ngm:class:web-socket
   - urn:ngm:class:queue-management-pattern
   - urn:ngm:class:plugin-architecture
   - urn:ngm:class:json-workflow-serialisation
@@ -85,7 +82,6 @@ uses:
   - urn:ngm:class:vite
   - urn:ngm:class:electron
   - urn:ngm:class:aiohttp
-  - urn:ngm:class:json
 supports:
   - urn:ngm:class:3-d-generation
   - urn:ngm:class:control-net
@@ -98,10 +94,9 @@ supports:
   - urn:ngm:class:video-diffusion
 standardizedBy:
   - urn:ngm:class:node-based-diffusion-pipeline-interface-api-specification
-  - urn:ngm:class:web-socket-protocol
-  - urn:ngm:class:comfy-org
+  - urn:ngm:class:web-socket
+  - urn:ngm:class:comfy-org-github-organisation
   - urn:ngm:class:comfyui-node-registry
-  - urn:ngm:class:web-socket-protocol
 relatedTo:
   - urn:ngm:class:api
   - urn:ngm:class:gpu-computing
@@ -115,11 +110,10 @@ relatedTo:
   - urn:ngm:class:stable-diffusion
   - urn:ngm:class:runpod
   - urn:ngm:class:replicate
-  - urn:ngm:class:node-graph-visual-programming-interface
   - urn:ngm:class:lora
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:59:51Z"}
 ---
 
 # ComfyUI Client
 
-ComfyUI Client refers collectively to the suite of client-side interfaces, API layers, and software components that communicate with a running ComfyUI server—the open-source, node-based diffusion model inference engine created by comfyanonymous (GitHub user) and released in January 2023—enabling ...
+A ComfyUI client is any program that drives a running ComfyUI server over its HTTP and WebSocket interfaces. ComfyUI is an open-source, node-based engine for running diffusion and other generative models, created by the developer known as comfyanonymous. Clients include the bundled browser editor, the Electron desktop application, scripts and libraries that submit JSON workflows, hosted services and mobile front ends. All of them share one server-side protocol.

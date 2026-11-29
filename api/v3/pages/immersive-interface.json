@@ -36,10 +36,6 @@
       {
         "id": "urn:ngm:class:natural-interaction",
         "label": "Natural VR Interaction"
-      },
-      {
-        "id": "urn:ngm:class:natural-interaction",
-        "label": "Natural VR Interaction"
       }
     ],
     "dependsOn": [],
@@ -223,8 +219,8 @@
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:spatial-tracking-technology",
-        "label": "Spatial Tracking Technology"
+        "id": "urn:ngm:class:spatial-tracking",
+        "label": "Spatial Tracking"
       },
       {
         "id": "urn:ngm:class:computer-vision",

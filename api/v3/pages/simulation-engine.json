@@ -216,8 +216,8 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:computational-model",
-        "label": "Computational Model"
+        "id": "urn:ngm:class:computational-modelling",
+        "label": "Computational Modelling"
       },
       {
         "id": "urn:ngm:class:high-performance-computing",
@@ -278,8 +278,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       }
     ],
     "dependsOn": [

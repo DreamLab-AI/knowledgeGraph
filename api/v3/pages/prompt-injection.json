@@ -110,10 +110,6 @@
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
         "label": "NIST AI Risk Management Framework"
-      },
-      {
-        "id": "urn:ngm:class:owasp-llm-top-10-2025",
-        "label": "OWASP LLM Top 10"
       }
     ],
     "partOf": [
@@ -140,8 +136,8 @@
         "label": "Social Engineering"
       },
       {
-        "id": "urn:ngm:class:alignment",
-        "label": "Alignment"
+        "id": "urn:ngm:class:ai-alignment",
+        "label": "AI Alignment"
       },
       {
         "id": "urn:ngm:class:constitutional-ai",
@@ -150,10 +146,6 @@
       {
         "id": "urn:ngm:class:sql-injection",
         "label": "SQL Injection"
-      },
-      {
-        "id": "urn:ngm:class:constitutional-ai",
-        "label": "Constitutional AI"
       }
     ]
   },
@@ -205,18 +197,26 @@
         "label": "AI Ethics"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
+        "id": "urn:ngm:class:ai-governance",
+        "label": "AI Governance"
       }
     ],
     "requires": [
+      {
+        "id": "urn:ngm:class:crafted-perturbations",
+        "label": "Crafted Perturbations"
+      },
+      {
+        "id": "urn:ngm:class:knowledge-of-target-model",
+        "label": "Knowledge of Target Model"
+      },
       {
         "id": "urn:ngm:class:machine-learning-discipline-model",
         "label": "Machine Learning Model"
       },
       {
-        "id": "urn:ngm:class:threat-model",
-        "label": "Threat Model"
+        "id": "urn:ngm:class:threat-modelling",
+        "label": "Threat Modelling"
       },
       {
         "id": "urn:ngm:class:computational-infrastructure",
@@ -237,8 +237,16 @@
         "label": "Adversarial Robustness"
       },
       {
+        "id": "urn:ngm:class:model-evasion",
+        "label": "Model Evasion"
+      },
+      {
         "id": "urn:ngm:class:red-teaming",
         "label": "Red Team Testing"
+      },
+      {
+        "id": "urn:ngm:class:system-manipulation",
+        "label": "System Manipulation"
       },
       {
         "id": "urn:ngm:class:autonomous-system",
@@ -255,10 +263,6 @@
       {
         "id": "urn:ngm:class:personalisation",
         "label": "Personalisation"
-      },
-      {
-        "id": "urn:ngm:class:predictive-analytics",
-        "label": "Predictive Analytics"
       }
     ],
     "contrastsWith": [
@@ -279,6 +283,10 @@
       {
         "id": "urn:ngm:class:ai-risk-management",
         "label": "AI Risk Management"
+      },
+      {
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
       },
       {
         "id": "urn:ngm:class:cybersecurity",
@@ -317,6 +325,14 @@
         "label": "AI Safety"
       },
       {
+        "id": "urn:ngm:class:ai-security-threats",
+        "label": "AI Security Threats"
+      },
+      {
+        "id": "urn:ngm:class:ai-technique",
+        "label": "AI Technique"
+      },
+      {
         "id": "urn:ngm:class:computer-vision",
         "label": "Computer Vision"
       },
@@ -331,34 +347,18 @@
       {
         "id": "urn:ngm:class:ai-governance-framework",
         "label": "AI Governance Framework"
-      },
-      {
-        "id": "urn:ngm:class:ai-transparency-framework",
-        "label": "Ai Transparency Framework"
-      },
-      {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
       }
     ]
   },
   "wikilinks": [],
   "backlinks": [
     {
-      "slug": "a2-a-protocol",
-      "label": "A2A Protocol"
-    },
-    {
       "slug": "ai-agent",
       "label": "AI Agent"
     },
     {
-      "slug": "ai-agents",
-      "label": "ai agents"
-    },
-    {
-      "slug": "ai-risks",
-      "label": "AI Risks"
+      "slug": "ai-risk",
+      "label": "AI Risk"
     },
     {
       "slug": "ai-safety-research",
@@ -389,8 +389,8 @@
       "label": "Agent-to-Agent Protocol"
     },
     {
-      "slug": "agent2-agent-protocol-google-2025",
-      "label": "Agent2Agent Protocol (Google 2025)"
+      "slug": "agent2-agent-protocol",
+      "label": "Agent2Agent Protocol"
     },
     {
       "slug": "agentic-ai",
@@ -421,8 +421,16 @@
       "label": "Context Engineering"
     },
     {
+      "slug": "credential-management",
+      "label": "Credential Management"
+    },
+    {
       "slug": "crew-ai",
       "label": "CrewAI"
+    },
+    {
+      "slug": "form-based-interface",
+      "label": "Form-Based Interface"
     },
     {
       "slug": "gpts-and-custom-assistants",
@@ -433,8 +441,24 @@
       "label": "Jailbreaking"
     },
     {
-      "slug": "llm-application-frameworks",
-      "label": "LLM Application Frameworks"
+      "slug": "knowledge-grounding",
+      "label": "Knowledge Grounding"
+    },
+    {
+      "slug": "llm-application-framework",
+      "label": "LLM Application Framework"
+    },
+    {
+      "slug": "process-isolation",
+      "label": "Process Isolation"
+    },
+    {
+      "slug": "sandboxing",
+      "label": "Sandboxing"
+    },
+    {
+      "slug": "shadow-it",
+      "label": "Shadow IT"
     },
     {
       "slug": "terminal-coding-agents",

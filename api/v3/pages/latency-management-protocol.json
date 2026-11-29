@@ -46,10 +46,6 @@
       {
         "id": "urn:ngm:class:dynamic-routing",
         "label": "Dynamic Routing"
-      },
-      {
-        "id": "urn:ngm:class:quality-of-service",
-        "label": "Quality of Service Manager"
       }
     ],
     "requires": [
@@ -62,8 +58,8 @@
         "label": "Latency Measurement Tools"
       },
       {
-        "id": "urn:ngm:class:routing-algorithms",
-        "label": "Routing Algorithms"
+        "id": "urn:ngm:class:routing-algorithm",
+        "label": "Routing Algorithm"
       },
       {
         "id": "urn:ngm:class:priority-policies",
@@ -178,12 +174,12 @@
         "label": "glTF (3D File Format)"
       },
       {
-        "id": "urn:ngm:class:open-usd",
-        "label": "OpenUSD"
-      },
-      {
         "id": "urn:ngm:class:open-xr",
         "label": "OpenXR"
+      },
+      {
+        "id": "urn:ngm:class:universal-scene-description",
+        "label": "OpenUSD"
       }
     ],
     "requires": [
@@ -242,8 +238,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",

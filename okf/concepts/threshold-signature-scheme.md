@@ -12,7 +12,7 @@ is-a:
 requires:
   - urn:ngm:class:distributed-key-generation
   - urn:ngm:class:secret-sharing
-  - urn:ngm:class:secure-multi-party-computation
+  - urn:ngm:class:multi-party-computation
 enables:
   - urn:ngm:class:key-management
   - urn:ngm:class:threshold-cryptography
@@ -31,7 +31,7 @@ bridgesTo:
   - urn:ngm:class:trusted-execution-environment
   - urn:ngm:class:decentralised-finance
 uses:
-  - urn:ngm:class:cryptographic-keys
+  - urn:ngm:class:cryptographic-key
   - urn:ngm:class:elliptic-curve-cryptography
   - urn:ngm:class:schnorr-signature
   - urn:ngm:class:zero-knowledge-proof

@@ -18,14 +18,14 @@ enables:
   - urn:ngm:class:chatbot
   - urn:ngm:class:dialogue-system
 dependsOn:
-  - urn:ngm:class:transformer
+  - urn:ngm:class:transformer-architecture
 contrastsWith:
   - urn:ngm:class:natural-language-understanding
 bridgesTo:
   - urn:ngm:class:natural-language-understanding
 uses:
   - urn:ngm:class:large-language-model
-  - urn:ngm:class:transformer
+  - urn:ngm:class:transformer-architecture
   - urn:ngm:class:language-model
 supports:
   - urn:ngm:class:machine-translation

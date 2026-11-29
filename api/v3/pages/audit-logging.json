@@ -15,11 +15,11 @@
     "state": "pending",
     "keys": []
   },
-  "definition": "Audit logging is the systematic, tamper-evident recording of security-relevant events, user actions, and system operations to an immutable or append-only store, enabling retrospective forensic analysis, regulatory compliance, and incident response. Each log entry captures who performed an action, what was performed, when, from where, and the outcome, providing an authoritative chain of evidence. Audit logs are distinct from general application logs by their integrity guarantees and structured, queryable format.",
+  "definition": "An audit log is an immutable, chronologically ordered record of discrete system events that captures who performed an action, what action was performed, on which resource, at what time, and from what source context, providing an authoritative evidence trail for security investigation, regulatory compliance, and forensic analysis. Each entry is structured with a timestamp, actor identity, event type, affected object identifier, outcome status, and contextual metadata. Audit logs are foundational to accountability in information systems, distinguished from operational logs by their emphasis on human-actionable accountability and legal evidentiary weight rather than system diagnostics. In high-assurance environments, entries are cryptographically chained so that deletion or modification of any record invalidates all subsequent hashes, making tampering detectable.",
   "subClassOf": [
     {
-      "id": "urn:ngm:class:audit-log",
-      "label": "Audit Log"
+      "id": "urn:ngm:class:security-monitoring",
+      "label": "Security Monitoring"
     }
   ],
   "entityType": "Class",
@@ -35,6 +35,18 @@
       {
         "id": "urn:ngm:class:trusted-timestamping",
         "label": "Trusted Timestamping"
+      },
+      {
+        "id": "urn:ngm:class:identity-management",
+        "label": "Identity Management"
+      },
+      {
+        "id": "urn:ngm:class:time-synchronisation",
+        "label": "Time Synchronisation"
+      },
+      {
+        "id": "urn:ngm:class:tamper-evident-storage",
+        "label": "Tamper-Evident Storage"
       }
     ],
     "enables": [
@@ -57,6 +69,18 @@
       {
         "id": "urn:ngm:class:non-repudiation",
         "label": "Non-Repudiation"
+      },
+      {
+        "id": "urn:ngm:class:security-audit",
+        "label": "Security Audit"
+      },
+      {
+        "id": "urn:ngm:class:regulatory-reporting",
+        "label": "Regulatory Reporting"
+      },
+      {
+        "id": "urn:ngm:class:anomaly-detection",
+        "label": "Anomaly Detection"
       }
     ],
     "dependsOn": [
@@ -66,7 +90,16 @@
       }
     ],
     "implements": [],
-    "contrastsWith": [],
+    "contrastsWith": [
+      {
+        "id": "urn:ngm:class:operational-log",
+        "label": "Operational Log"
+      },
+      {
+        "id": "urn:ngm:class:debug-log",
+        "label": "Debug Log"
+      }
+    ],
     "bridgesTo": [
       {
         "id": "urn:ngm:class:data-provenance",
@@ -75,9 +108,38 @@
       {
         "id": "urn:ngm:class:blockchain-immutability",
         "label": "Blockchain Immutability"
+      },
+      {
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
+      },
+      {
+        "id": "urn:ngm:class:certificate-transparency",
+        "label": "Certificate Transparency"
       }
     ],
-    "uses": [],
+    "uses": [
+      {
+        "id": "urn:ngm:class:event-sourcing",
+        "label": "Event Sourcing"
+      },
+      {
+        "id": "urn:ngm:class:cryptographic-hash",
+        "label": "Cryptographic Hash"
+      },
+      {
+        "id": "urn:ngm:class:merkle-tree",
+        "label": "Merkle Tree"
+      },
+      {
+        "id": "urn:ngm:class:digital-signature",
+        "label": "Digital Signature"
+      },
+      {
+        "id": "urn:ngm:class:append-only-data-structure",
+        "label": "Append-Only Data Structure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:compliance-framework",
@@ -98,6 +160,22 @@
       {
         "id": "urn:ngm:class:regulatory-reporting",
         "label": "Regulatory Reporting"
+      },
+      {
+        "id": "urn:ngm:class:information-security",
+        "label": "Information Security"
+      },
+      {
+        "id": "urn:ngm:class:access-control",
+        "label": "Access Control"
+      },
+      {
+        "id": "urn:ngm:class:incident-response",
+        "label": "Incident Response"
+      },
+      {
+        "id": "urn:ngm:class:threat-detection",
+        "label": "Threat Detection"
       }
     ],
     "standardizedBy": [
@@ -106,18 +184,26 @@
         "label": "NIST SP 800-92"
       },
       {
-        "id": "urn:ngm:class:iso-iec-27001",
-        "label": "ISO/IEC 27001"
+        "id": "urn:ngm:class:iso-27001",
+        "label": "ISO 27001"
+      },
+      {
+        "id": "urn:ngm:class:common-event-format",
+        "label": "Common Event Format"
       }
     ],
     "partOf": [
       {
-        "id": "urn:ngm:class:security-information-and-event-management",
-        "label": "Security Information and Event Management"
+        "id": "urn:ngm:class:siem",
+        "label": "SIEM"
       },
       {
         "id": "urn:ngm:class:identity-and-access-management",
         "label": "Identity and Access Management"
+      },
+      {
+        "id": "urn:ngm:class:audit-trail",
+        "label": "Audit Trail"
       }
     ],
     "relatedTo": [
@@ -128,14 +214,48 @@
       {
         "id": "urn:ngm:class:cybersecurity",
         "label": "Cybersecurity"
+      },
+      {
+        "id": "urn:ngm:class:audit-trail",
+        "label": "Audit Trail"
+      },
+      {
+        "id": "urn:ngm:class:compliance-audit-trail",
+        "label": "Compliance Audit Trail"
+      },
+      {
+        "id": "urn:ngm:class:data-integrity",
+        "label": "Data Integrity"
+      },
+      {
+        "id": "urn:ngm:class:non-repudiation",
+        "label": "Non-Repudiation"
+      },
+      {
+        "id": "urn:ngm:class:forensic-analysis",
+        "label": "Forensic Analysis"
+      },
+      {
+        "id": "urn:ngm:class:siem",
+        "label": "SIEM"
       }
     ]
   },
   "inferredSuperClasses": [
     {
-      "id": "urn:ngm:class:audit-trail",
-      "label": "Audit Trail",
-      "slug": "audit-trail"
+      "id": "urn:ngm:class:threat-detection",
+      "label": "Threat Detection",
+      "slug": "threat-detection"
+    },
+    {
+      "id": "urn:ngm:class:cybersecurity",
+      "label": "Cybersecurity",
+      "slug": "cybersecurity"
+    },
+    {
+      "id": "urn:ngm:class:information-security",
+      "label": "Information Security",
+      "slug": "information-security"
     },
     {
       "id": "urn:ngm:class:ai-governance-and-ethics",
@@ -143,19 +263,9 @@
       "slug": "ai-governance-and-ethics"
     },
     {
-      "id": "urn:ngm:class:compliance-mechanism",
-      "label": "Compliance Mechanism",
-      "slug": "compliance-mechanism"
-    },
-    {
-      "id": "urn:ngm:class:governance-artifact",
-      "label": "Governance Artifact",
-      "slug": "governance-artifact"
-    },
-    {
-      "id": "urn:ngm:class:security-record",
-      "label": "Security Record",
-      "slug": "security-record"
+      "id": "urn:ngm:class:infra-security-and-identity",
+      "label": "Security and Identity",
+      "slug": "infra-security-and-identity"
     },
     {
       "id": "urn:ngm:class:ai-research-area",
@@ -166,175 +276,183 @@
       "id": "urn:ngm:class:artificial-intelligence",
       "label": "Artificial Intelligence",
       "slug": "artificial-intelligence"
+    },
+    {
+      "id": "urn:ngm:class:cat-ai-infrastructure",
+      "label": "AI Infrastructure (Artificial Intelligence)",
+      "slug": "cat-ai-infrastructure"
+    },
+    {
+      "id": "urn:ngm:class:infrastructure",
+      "label": "Infrastructure",
+      "slug": "infrastructure"
     }
   ],
   "inheritedRelations": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:access-logs",
-        "label": "Access Logs"
+        "id": "urn:ngm:class:endpoint-security",
+        "label": "Endpoint Security"
       },
       {
-        "id": "urn:ngm:class:cryptographic-hash-chain",
-        "label": "Cryptographic Hash Chain"
+        "id": "urn:ngm:class:incident-response",
+        "label": "Incident Response"
       },
       {
-        "id": "urn:ngm:class:digital-signature-record",
-        "label": "Digital Signature Record"
+        "id": "urn:ngm:class:network-security",
+        "label": "Network Security"
       },
       {
-        "id": "urn:ngm:class:event-log",
-        "label": "Event Logs"
+        "id": "urn:ngm:class:threat-intelligence",
+        "label": "Threat Intelligence"
       },
       {
-        "id": "urn:ngm:class:system-state-snapshots",
-        "label": "System State Snapshots"
+        "id": "urn:ngm:class:access-control",
+        "label": "Access Control"
       },
       {
-        "id": "urn:ngm:class:timestamp-records",
-        "label": "Timestamp Records"
+        "id": "urn:ngm:class:cryptography",
+        "label": "Cryptography"
       },
       {
-        "id": "urn:ngm:class:transaction-records",
-        "label": "Transaction Records"
+        "id": "urn:ngm:class:intrusion-detection",
+        "label": "Intrusion Detection"
       },
       {
-        "id": "urn:ngm:class:user-activity-logs",
-        "label": "User Activity Logs"
+        "id": "urn:ngm:class:vulnerability-management",
+        "label": "Vulnerability Management"
       }
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:identity-management",
-        "label": "Identity Management"
+        "id": "urn:ngm:class:metrics-collection",
+        "label": "Metrics Collection"
       },
       {
-        "id": "urn:ngm:class:tamper-evident-storage",
-        "label": "Tamper-Evident Storage"
+        "id": "urn:ngm:class:observability",
+        "label": "Observability"
       },
       {
-        "id": "urn:ngm:class:time-synchronisation",
-        "label": "Time Synchronisation"
+        "id": "urn:ngm:class:log-management",
+        "label": "Log Management"
       },
       {
-        "id": "urn:ngm:class:cryptographic-integrity-protection",
-        "label": "Cryptographic Integrity Protection"
-      },
-      {
-        "id": "urn:ngm:class:event-schema",
-        "label": "Event Schema"
-      },
-      {
-        "id": "urn:ngm:class:logging-infrastructure",
-        "label": "Logging Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:logging-protocol",
-        "label": "Logging Protocol"
-      },
-      {
-        "id": "urn:ngm:class:secure-storage",
-        "label": "Secure Storage"
-      }
-    ],
-    "enables": [
-      {
-        "id": "urn:ngm:class:anomaly-detection",
-        "label": "Anomaly Detection"
-      },
-      {
-        "id": "urn:ngm:class:regulatory-reporting",
-        "label": "Regulatory Reporting"
-      },
-      {
-        "id": "urn:ngm:class:security-audit",
-        "label": "Security Audit"
-      },
-      {
-        "id": "urn:ngm:class:accountability",
-        "label": "Accountability"
-      },
-      {
-        "id": "urn:ngm:class:breach-detection",
-        "label": "Breach Detection"
-      },
-      {
-        "id": "urn:ngm:class:data-provenance",
-        "label": "Data Provenance"
-      },
-      {
-        "id": "urn:ngm:class:incident-investigation",
-        "label": "Incident Investigation"
-      },
-      {
-        "id": "urn:ngm:class:regulatory-audit",
-        "label": "Regulatory Audit"
-      }
-    ],
-    "dependsOn": [
-      {
-        "id": "urn:ngm:class:event-schema",
-        "label": "Event Schema"
+        "id": "urn:ngm:class:telemetry",
+        "label": "Telemetry"
       },
       {
         "id": "urn:ngm:class:identity-and-access-management",
         "label": "Identity and Access Management"
       },
       {
-        "id": "urn:ngm:class:logging-protocol",
-        "label": "Logging Protocol"
+        "id": "urn:ngm:class:risk-management",
+        "label": "Risk Management"
       },
       {
-        "id": "urn:ngm:class:provenance-standard",
-        "label": "Provenance Standard"
+        "id": "urn:ngm:class:authentication",
+        "label": "Authentication"
       },
       {
-        "id": "urn:ngm:class:siem",
-        "label": "SIEM"
+        "id": "urn:ngm:class:authorisation",
+        "label": "Authorisation"
+      }
+    ],
+    "enables": [
+      {
+        "id": "urn:ngm:class:threat-detection",
+        "label": "Threat Detection"
       },
       {
-        "id": "urn:ngm:class:time-synchronization-service",
-        "label": "Time Synchronization Service"
+        "id": "urn:ngm:class:vulnerability-management",
+        "label": "Vulnerability Management"
+      },
+      {
+        "id": "urn:ngm:class:security-operations",
+        "label": "Security Operations Center"
+      },
+      {
+        "id": "urn:ngm:class:threat-hunting",
+        "label": "Threat Hunting"
+      },
+      {
+        "id": "urn:ngm:class:threat-surface-map",
+        "label": "Threat Surface Map"
+      },
+      {
+        "id": "urn:ngm:class:ai-security",
+        "label": "AI Security"
+      },
+      {
+        "id": "urn:ngm:class:data-protection",
+        "label": "Data Protection"
+      },
+      {
+        "id": "urn:ngm:class:digital-trust",
+        "label": "Digital Trust"
+      }
+    ],
+    "dependsOn": [
+      {
+        "id": "urn:ngm:class:cryptography",
+        "label": "Cryptography"
+      },
+      {
+        "id": "urn:ngm:class:public-key-infrastructure",
+        "label": "Public Key Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:secure-communication",
+        "label": "Secure Communication Protocols"
+      }
+    ],
+    "implements": [
+      {
+        "id": "urn:ngm:class:zero-trust-architecture",
+        "label": "Zero Trust Architecture"
       }
     ],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:debug-log",
-        "label": "Debug Log"
+        "id": "urn:ngm:class:intrusion-detection",
+        "label": "Intrusion Detection"
       },
       {
-        "id": "urn:ngm:class:operational-log",
-        "label": "Operational Log"
+        "id": "urn:ngm:class:vulnerability-scanning",
+        "label": "Vulnerability Scanning"
       },
       {
-        "id": "urn:ngm:class:application-debug-log",
-        "label": "Application Debug Log"
+        "id": "urn:ngm:class:adversarial-machine-learning",
+        "label": "Adversarial Machine Learning"
       },
       {
-        "id": "urn:ngm:class:mutable-log",
-        "label": "Mutable Log"
-      },
-      {
-        "id": "urn:ngm:class:volatile-telemetry",
-        "label": "Volatile Telemetry"
+        "id": "urn:ngm:class:application-layer",
+        "label": "Application Layer"
       }
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
+        "id": "urn:ngm:class:adversarial-machine-learning",
+        "label": "Adversarial Machine Learning"
       },
       {
-        "id": "urn:ngm:class:certificate-transparency",
-        "label": "Certificate Transparency"
+        "id": "urn:ngm:class:supply-chain-security",
+        "label": "Supply Chain Security"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:ai-governance-and-ethics",
+        "label": "AI Governance and Ethics"
       },
       {
-        "id": "urn:ngm:class:smart-contract",
-        "label": "Smart Contract"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
+      },
+      {
+        "id": "urn:ngm:class:gnss-spoofing",
+        "label": "GNSS Spoofing"
+      },
+      {
+        "id": "urn:ngm:class:distributed-systems-security",
+        "label": "Distributed Systems Security"
       },
       {
         "id": "urn:ngm:class:digital-twin",
@@ -343,180 +461,148 @@
       {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
-      },
-      {
-        "id": "urn:ngm:class:telecollaboration",
-        "label": "Telecollaboration"
       }
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:append-only-data-structure",
-        "label": "Append-Only Data Structure"
+        "id": "urn:ngm:class:anomaly-detection",
+        "label": "Anomaly Detection"
       },
       {
-        "id": "urn:ngm:class:cryptographic-hash",
-        "label": "Cryptographic Hash"
-      },
-      {
-        "id": "urn:ngm:class:digital-signature",
-        "label": "Digital Signature"
-      },
-      {
-        "id": "urn:ngm:class:event-sourcing",
-        "label": "Event Sourcing"
-      },
-      {
-        "id": "urn:ngm:class:merkle-tree",
-        "label": "Merkle Tree"
-      },
-      {
-        "id": "urn:ngm:class:append-only-database",
-        "label": "Append-Only Database"
-      },
-      {
-        "id": "urn:ngm:class:hash-function",
-        "label": "Hash Function"
-      },
-      {
-        "id": "urn:ngm:class:public-key-infrastructure",
-        "label": "Public Key Infrastructure"
-      }
-    ],
-    "supports": [
-      {
-        "id": "urn:ngm:class:access-control",
-        "label": "Access Control"
-      },
-      {
-        "id": "urn:ngm:class:incident-response",
-        "label": "Incident Response"
-      },
-      {
-        "id": "urn:ngm:class:information-security",
-        "label": "Information Security"
-      },
-      {
-        "id": "urn:ngm:class:threat-detection",
-        "label": "Threat Detection"
-      },
-      {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
-      },
-      {
-        "id": "urn:ngm:class:dora-compliance",
-        "label": "DORA Compliance"
-      },
-      {
-        "id": "urn:ngm:class:eu-ai-act",
-        "label": "EU AI Act"
-      },
-      {
-        "id": "urn:ngm:class:gdpr-compliance",
-        "label": "GDPR Compliance"
-      }
-    ],
-    "standardizedBy": [
-      {
-        "id": "urn:ngm:class:common-event-format",
-        "label": "Common Event Format"
-      },
-      {
-        "id": "urn:ngm:class:iso-27001",
-        "label": "ISO 27001"
-      },
-      {
-        "id": "urn:ngm:class:etsi-gr-arf-010",
-        "label": "ETSI GR ARF 010"
-      },
-      {
-        "id": "urn:ngm:class:eu-ai-act-article-12",
-        "label": "EU AI Act Article 12"
-      },
-      {
-        "id": "urn:ngm:class:nist-csf-2-0",
-        "label": "NIST CSF 2.0"
-      },
-      {
-        "id": "urn:ngm:class:pci-dss-v4-0",
-        "label": "PCI DSS v4.0"
-      }
-    ],
-    "partOf": [
-      {
-        "id": "urn:ngm:class:audit-trail",
-        "label": "Audit Trail"
-      },
-      {
-        "id": "urn:ngm:class:ai-governance-framework",
-        "label": "AI Governance Framework"
-      },
-      {
-        "id": "urn:ngm:class:algorithmic-transparency-index",
-        "label": "Algorithmic Transparency Index"
-      },
-      {
-        "id": "urn:ngm:class:compliance-framework",
-        "label": "Compliance Framework"
-      },
-      {
-        "id": "urn:ngm:class:data-provenance",
-        "label": "Data Provenance"
-      },
-      {
-        "id": "urn:ngm:class:governance-system",
-        "label": "Governance System"
-      },
-      {
-        "id": "urn:ngm:class:risk-management",
-        "label": "Risk Management"
-      },
-      {
-        "id": "urn:ngm:class:security-infrastructure",
-        "label": "Security Infrastructure"
-      }
-    ],
-    "relatedTo": [
-      {
-        "id": "urn:ngm:class:compliance-audit-trail",
-        "label": "Compliance Audit Trail"
-      },
-      {
-        "id": "urn:ngm:class:data-integrity",
-        "label": "Data Integrity"
-      },
-      {
-        "id": "urn:ngm:class:forensic-analysis",
-        "label": "Forensic Analysis"
-      },
-      {
-        "id": "urn:ngm:class:non-repudiation",
-        "label": "Non-Repudiation"
+        "id": "urn:ngm:class:logging",
+        "label": "Logging"
       },
       {
         "id": "urn:ngm:class:siem",
         "label": "SIEM"
       },
       {
-        "id": "urn:ngm:class:chain-of-custody",
-        "label": "Chain of Custody"
+        "id": "urn:ngm:class:ai-security",
+        "label": "AI Security"
       },
       {
-        "id": "urn:ngm:class:data-governance",
-        "label": "Data Governance"
+        "id": "urn:ngm:class:behavioural-analytics",
+        "label": "Behavioural Analytics"
       },
       {
-        "id": "urn:ngm:class:evidence-management",
-        "label": "Evidence Management"
+        "id": "urn:ngm:class:endpoint-detection-and-response",
+        "label": "Endpoint Detection and Response"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning",
+        "label": "Machine Learning"
+      },
+      {
+        "id": "urn:ngm:class:authentication",
+        "label": "Authentication"
+      }
+    ],
+    "supports": [
+      {
+        "id": "urn:ngm:class:security-operations-centre",
+        "label": "Security Operations Centre"
+      },
+      {
+        "id": "urn:ngm:class:threat-intelligence",
+        "label": "Threat Intelligence"
+      },
+      {
+        "id": "urn:ngm:class:network-security",
+        "label": "Network Security"
+      },
+      {
+        "id": "urn:ngm:class:vulnerability-management",
+        "label": "Vulnerability Management"
+      },
+      {
+        "id": "urn:ngm:class:ai-safety",
+        "label": "AI Safety"
+      },
+      {
+        "id": "urn:ngm:class:data-security",
+        "label": "Data Security"
+      },
+      {
+        "id": "urn:ngm:class:privacy",
+        "label": "Privacy"
+      },
+      {
+        "id": "urn:ngm:class:fault-tolerance",
+        "label": "Fault Tolerance"
+      }
+    ],
+    "standardizedBy": [
+      {
+        "id": "urn:ngm:class:nist-cybersecurity-framework",
+        "label": "NIST Cybersecurity Framework"
+      },
+      {
+        "id": "urn:ngm:class:iso-iec",
+        "label": "ISO/IEC"
+      },
+      {
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
+      }
+    ],
+    "partOf": [
+      {
+        "id": "urn:ngm:class:risk-management",
+        "label": "Risk Management"
+      }
+    ],
+    "relatedTo": [
+      {
+        "id": "urn:ngm:class:alerting",
+        "label": "Alerting"
+      },
+      {
+        "id": "urn:ngm:class:defence-in-depth",
+        "label": "Defence In Depth"
+      },
+      {
+        "id": "urn:ngm:class:anomaly-detection",
+        "label": "Anomaly Detection"
+      },
+      {
+        "id": "urn:ngm:class:attack-vector",
+        "label": "Attack Vector"
+      },
+      {
+        "id": "urn:ngm:class:intrusion-detection",
+        "label": "Intrusion Detection"
+      },
+      {
+        "id": "urn:ngm:class:threat-actor",
+        "label": "Threat Actor"
+      },
+      {
+        "id": "urn:ngm:class:threat-intelligence",
+        "label": "Threat Intelligence"
+      },
+      {
+        "id": "urn:ngm:class:threat-modelling",
+        "label": "Threat Modelling"
       }
     ]
   },
   "wikilinks": [],
   "backlinks": [
     {
+      "slug": "access-control",
+      "label": "Access Control"
+    },
+    {
+      "slug": "activity-data",
+      "label": "Activity Data"
+    },
+    {
       "slug": "cybersecurity-standard",
       "label": "Cybersecurity Standard"
+    },
+    {
+      "slug": "digital-evidence-chain-of-custody",
+      "label": "Digital Evidence Chain of Custody"
     },
     {
       "slug": "etsi-domain-data-management-ethics",
@@ -525,6 +611,18 @@
     {
       "slug": "ethics-and-law-layer",
       "label": "Ethics & Law Layer"
+    },
+    {
+      "slug": "hook-system",
+      "label": "Hook System"
+    },
+    {
+      "slug": "identity-provider",
+      "label": "Identity Provider"
+    },
+    {
+      "slug": "sandboxing",
+      "label": "Sandboxing"
     }
   ],
   "reviewBinding": {

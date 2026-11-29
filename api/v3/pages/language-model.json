@@ -4,18 +4,18 @@
   "slug": "language-model",
   "public": true,
   "classIri": "urn:ngm:class:language-model",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A language model is a probabilistic model of natural language that assigns a probability distribution over sequences of tokens \u2014 words, subwords, or characters \u2014 enabling both likelihood estimation of observed text and generation of new text via sampling from learned conditional distributions. Modern large language models are deep neural networks based on the transformer architecture, trained on vast corpora through a self-supervised next-token prediction objective. They acquire implicit representations of syntax, semantics, world knowledge, and reasoning patterns entirely from this training signal, and can be adapted to downstream tasks through fine-tuning, instruction tuning, or prompt engineering. The paradigm has displaced earlier n-gram and recurrent neural network approaches, becoming the dominant framework for natural language processing across virtually all applied domains.",
+  "definition": "A language model is a probabilistic model of text that assigns a probability to sequences of tokens, typically by predicting each token from the ones before it. The same distribution supports scoring existing text and generating new text by sampling. Modern language models are neural networks, almost always transformers, pretrained on very large corpora with a self-supervised objective and then adapted to follow instructions, use tools and reason step by step.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:generative-model",
@@ -120,8 +120,8 @@
         "label": "Attention Mechanism"
       },
       {
-        "id": "urn:ngm:class:embeddings",
-        "label": "Embeddings"
+        "id": "urn:ngm:class:embedding",
+        "label": "Embedding"
       },
       {
         "id": "urn:ngm:class:context-window",
@@ -134,10 +134,6 @@
       {
         "id": "urn:ngm:class:byte-pair-encoding",
         "label": "Byte Pair Encoding"
-      },
-      {
-        "id": "urn:ngm:class:tokenization",
-        "label": "Tokenisation"
       }
     ],
     "supports": [],
@@ -175,10 +171,6 @@
       {
         "id": "urn:ngm:class:quantisation",
         "label": "Quantisation"
-      },
-      {
-        "id": "urn:ngm:class:mixture-of-experts",
-        "label": "Mixture of Experts"
       }
     ]
   },
@@ -216,6 +208,10 @@
         "label": "Autoencoder"
       },
       {
+        "id": "urn:ngm:class:autoregressive-model",
+        "label": "Autoregressive Model"
+      },
+      {
         "id": "urn:ngm:class:deep-generative-model",
         "label": "Deep Generative Model"
       },
@@ -238,10 +234,6 @@
       {
         "id": "urn:ngm:class:normalising-flow",
         "label": "Normalising Flow"
-      },
-      {
-        "id": "urn:ngm:class:variational-autoencoder",
-        "label": "Variational Autoencoder"
       }
     ],
     "requires": [
@@ -262,20 +254,20 @@
         "label": "AI Infrastructure"
       },
       {
+        "id": "urn:ngm:class:neural-network-architecture",
+        "label": "Neural Network Architecture"
+      },
+      {
         "id": "urn:ngm:class:optimisation-algorithm",
         "label": "Optimisation Algorithm"
       },
       {
-        "id": "urn:ngm:class:dataset-curation",
-        "label": "Dataset Curation"
+        "id": "urn:ngm:class:data-curation",
+        "label": "Data Curation"
       },
       {
         "id": "urn:ngm:class:gpu-compute",
         "label": "GPU Compute"
-      },
-      {
-        "id": "urn:ngm:class:gradient-descent",
-        "label": "Gradient Descent"
       }
     ],
     "enables": [
@@ -288,16 +280,20 @@
         "label": "Data Augmentation"
       },
       {
+        "id": "urn:ngm:class:generative-ai",
+        "label": "Generative AI"
+      },
+      {
         "id": "urn:ngm:class:image-generation",
         "label": "Image Generation"
       },
       {
-        "id": "urn:ngm:class:fine-tuning",
-        "label": "Fine-Tuning"
+        "id": "urn:ngm:class:synthetic-data",
+        "label": "Synthetic Data"
       },
       {
-        "id": "urn:ngm:class:generative-ai",
-        "label": "Generative AI"
+        "id": "urn:ngm:class:fine-tuning",
+        "label": "Fine-Tuning"
       },
       {
         "id": "urn:ngm:class:autonomous-system",
@@ -306,13 +302,13 @@
       {
         "id": "urn:ngm:class:decision-support",
         "label": "Decision Support"
-      },
-      {
-        "id": "urn:ngm:class:intelligent-automation",
-        "label": "Intelligent Automation"
       }
     ],
     "dependsOn": [
+      {
+        "id": "urn:ngm:class:backpropagation",
+        "label": "Backpropagation"
+      },
       {
         "id": "urn:ngm:class:deep-learning",
         "label": "Deep Learning"
@@ -340,13 +336,17 @@
       {
         "id": "urn:ngm:class:gpu-compute",
         "label": "GPU Compute"
-      },
-      {
-        "id": "urn:ngm:class:neural-network",
-        "label": "Neural Network"
       }
     ],
     "implements": [
+      {
+        "id": "urn:ngm:class:self-supervised-learning",
+        "label": "Self-Supervised Learning"
+      },
+      {
+        "id": "urn:ngm:class:unsupervised-learning",
+        "label": "Unsupervised Learning"
+      },
       {
         "id": "urn:ngm:class:active-learning",
         "label": "Active Learning"
@@ -370,14 +370,6 @@
       {
         "id": "urn:ngm:class:data-driven-learning",
         "label": "Data-Driven Learning"
-      },
-      {
-        "id": "urn:ngm:class:reinforcement-learning",
-        "label": "Reinforcement Learning"
-      },
-      {
-        "id": "urn:ngm:class:transformer-architecture",
-        "label": "Transformer Architecture"
       }
     ],
     "contrastsWith": [
@@ -404,39 +396,43 @@
     ],
     "bridgesTo": [
       {
+        "id": "urn:ngm:class:artificial-intelligence",
+        "label": "Artificial Intelligence"
+      },
+      {
+        "id": "urn:ngm:class:c2-pa",
+        "label": "C2PA"
+      },
+      {
         "id": "urn:ngm:class:content-creation",
         "label": "Content Creation"
       },
       {
-        "id": "urn:ngm:class:synthetic-data",
-        "label": "Synthetic Data"
+        "id": "urn:ngm:class:copyright",
+        "label": "Copyright"
       },
       {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
+        "id": "urn:ngm:class:diffusion-model",
+        "label": "Diffusion Model"
       },
       {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
+        "id": "urn:ngm:class:eu-ai-act",
+        "label": "EU AI Act"
+      },
+      {
+        "id": "urn:ngm:class:generative-adversarial-network",
+        "label": "Generative Adversarial Network"
       },
       {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
-      },
-      {
-        "id": "urn:ngm:class:telecollaboration",
-        "label": "Telecollaboration"
-      },
-      {
-        "id": "urn:ngm:class:association-rule-learning",
-        "label": "Association Rule Learning"
-      },
-      {
-        "id": "urn:ngm:class:data-governance",
-        "label": "Data Governance"
       }
     ],
     "uses": [
+      {
+        "id": "urn:ngm:class:maximum-likelihood-estimation",
+        "label": "Maximum Likelihood Estimation"
+      },
       {
         "id": "urn:ngm:class:bayesian-inference",
         "label": "Bayesian Inference"
@@ -464,10 +460,6 @@
       {
         "id": "urn:ngm:class:hypothesis-testing",
         "label": "Hypothesis Testing"
-      },
-      {
-        "id": "urn:ngm:class:information-theory",
-        "label": "Information Theory"
       }
     ],
     "supports": [
@@ -506,8 +498,8 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -526,12 +518,24 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:density-estimation",
+        "label": "Density Estimation"
+      },
+      {
         "id": "urn:ngm:class:foundation-model",
         "label": "Foundation Model"
       },
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:generative-ai",
+        "label": "Generative AI"
+      },
+      {
+        "id": "urn:ngm:class:latent-variable-model",
+        "label": "Latent Variable Model"
+      },
+      {
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
         "id": "urn:ngm:class:attention-mechanism",
@@ -544,18 +548,6 @@
       {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
-      },
-      {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
-      },
-      {
-        "id": "urn:ngm:class:ai-technique",
-        "label": "AI Technique"
-      },
-      {
-        "id": "urn:ngm:class:responsible-ai",
-        "label": "Responsible AI"
       }
     ]
   },
@@ -606,6 +598,10 @@
       "label": "Computational Linguistics"
     },
     {
+      "slug": "cross-lingual-transfer",
+      "label": "Cross-Lingual Transfer"
+    },
+    {
       "slug": "dall-e-3",
       "label": "DALL-E 3"
     },
@@ -618,24 +614,56 @@
       "label": "LangGraph"
     },
     {
+      "slug": "linguistics",
+      "label": "Linguistics"
+    },
+    {
       "slug": "local-model",
       "label": "Local Model"
+    },
+    {
+      "slug": "mmlu",
+      "label": "MMLU"
     },
     {
       "slug": "mistral",
       "label": "Mistral"
     },
     {
+      "slug": "model-scale",
+      "label": "Model Scale"
+    },
+    {
+      "slug": "negative-log-likelihood",
+      "label": "Negative Log-Likelihood"
+    },
+    {
+      "slug": "neural-information-retrieval",
+      "label": "Neural Information Retrieval"
+    },
+    {
       "slug": "open-ai-agents-sdk",
       "label": "OpenAI Agents SDK"
+    },
+    {
+      "slug": "parametric-knowledge",
+      "label": "Parametric Knowledge"
     },
     {
       "slug": "real-time-translation",
       "label": "Real-time Translation"
     },
     {
+      "slug": "response-generation",
+      "label": "Response Generation"
+    },
+    {
       "slug": "semantic-search",
       "label": "Semantic Search"
+    },
+    {
+      "slug": "sequence-alignment",
+      "label": "Sequence Alignment"
     },
     {
       "slug": "state-space-model",
@@ -658,5 +686,172 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.jmlr.org/papers/v3/bengio03a.html"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1706.03762"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1810.04805"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1910.10683"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2005.14165"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1508.07909"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2104.09864"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://platform.claude.com/docs/en/models/opus-5/overview"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2001.08361"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2203.15556"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2203.02155"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2305.18290"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2106.09685"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2201.11903"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41586-025-09422-z"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2210.17323"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2306.00978"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2401.04088"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://openai.com/index/gpt-5-6/"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://openai.com/index/advancing-the-price-performance-frontier-with-gpt-5-6/"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://openai.com/index/introducing-gpt-oss/"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://www.anthropic.com/news/claude-opus-5"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://support.claude.com/en/articles/12138966-release-notes"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://blog.google/products-and-platforms/products/gemini/gemini-3/"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://blog.google/innovation-and-ai/technology/ai/google-io-2026-all-our-announcements/"
+    },
+    {
+      "id": "26",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_1714/IP_26_1714_EN.pdf"
+    },
+    {
+      "id": "29",
+      "rel": "standard",
+      "resource": "http://publications.europa.eu/resource/cellar/b459c07f-86fb-11f1-bf5e-01aa75ed71a1.0006.01/DOC_1"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/faq/when-does-enforcement-start"
+    },
+    {
+      "id": "31",
+      "rel": "standard",
+      "resource": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf"
+    },
+    {
+      "id": "32",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1810.03993"
+    },
+    {
+      "id": "33",
+      "rel": "reference",
+      "resource": "https://github.com/vectara/hallucination-leaderboard"
+    }
+  ]
 }

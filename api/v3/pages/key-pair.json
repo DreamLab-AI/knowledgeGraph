@@ -9,17 +9,17 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A Key Pair is the matched set of a public key and a corresponding private key used in asymmetric cryptography, where the two keys are mathematically related such that data encrypted or signed with one can only be processed with the other. The private key is kept secret by its owner, while the public key may be distributed openly, enabling encryption, digital signatures, and authentication without sharing a secret in advance. Key pairs underpin public-key infrastructure, blockchain wallets, secure messaging, and identity systems. Their security rests on the computational hardness of deriving the private key from the public key.",
+  "definition": "A key pair is a matched public key and private key used in asymmetric cryptography. The two keys are generated together and are mathematically related, so that an operation performed with one can be reversed or verified only with the other. The private key is kept secret and confers the ability to sign or decrypt; the public key can be published and lets anyone verify signatures or encrypt to the owner. Security rests on the difficulty of deriving the private key from the public key.",
   "subClassOf": [
     {
-      "id": "urn:ngm:class:asymmetric-cryptography",
-      "label": "Asymmetric Cryptography"
+      "id": "urn:ngm:class:asymmetric-encryption",
+      "label": "Asymmetric Encryption"
     }
   ],
   "entityType": "Class",
@@ -44,6 +44,10 @@
       {
         "id": "urn:ngm:class:elliptic-curve-cryptography",
         "label": "Elliptic Curve Cryptography"
+      },
+      {
+        "id": "urn:ngm:class:key-management",
+        "label": "Key Management"
       }
     ],
     "enables": [
@@ -64,16 +68,29 @@
       {
         "id": "urn:ngm:class:key-management",
         "label": "Key Management"
+      },
+      {
+        "id": "urn:ngm:class:asymmetric-encryption",
+        "label": "Asymmetric Encryption"
       }
     ],
     "implements": [
       {
-        "id": "urn:ngm:class:asymmetric-cryptography",
-        "label": "Asymmetric Cryptography"
+        "id": "urn:ngm:class:asymmetric-encryption",
+        "label": "Asymmetric Encryption"
+      },
+      {
+        "id": "urn:ngm:class:public-key-cryptography",
+        "label": "Public Key Cryptography"
       }
     ],
     "contrastsWith": [],
-    "bridgesTo": [],
+    "bridgesTo": [
+      {
+        "id": "urn:ngm:class:did-method",
+        "label": "DID Method"
+      }
+    ],
     "uses": [
       {
         "id": "urn:ngm:class:public-key-cryptography",
@@ -82,6 +99,10 @@
       {
         "id": "urn:ngm:class:cryptographic-key",
         "label": "Cryptographic Key"
+      },
+      {
+        "id": "urn:ngm:class:asymmetric-encryption",
+        "label": "Asymmetric Encryption"
       }
     ],
     "supports": [
@@ -92,6 +113,14 @@
       {
         "id": "urn:ngm:class:digital-wallet",
         "label": "Digital Wallet"
+      },
+      {
+        "id": "urn:ngm:class:digital-signature",
+        "label": "Digital Signature"
+      },
+      {
+        "id": "urn:ngm:class:did-method",
+        "label": "DID Method"
       }
     ],
     "standardizedBy": [],
@@ -99,6 +128,10 @@
       {
         "id": "urn:ngm:class:public-key-cryptography",
         "label": "Public-Key Cryptography"
+      },
+      {
+        "id": "urn:ngm:class:asymmetric-encryption",
+        "label": "Asymmetric Encryption"
       }
     ],
     "relatedTo": [
@@ -109,10 +142,41 @@
       {
         "id": "urn:ngm:class:hardware-security-module",
         "label": "Hardware Security Module"
+      },
+      {
+        "id": "urn:ngm:class:public-key-cryptography",
+        "label": "Public Key Cryptography"
+      },
+      {
+        "id": "urn:ngm:class:encryption",
+        "label": "Encryption"
+      },
+      {
+        "id": "urn:ngm:class:cryptography",
+        "label": "Cryptography"
+      },
+      {
+        "id": "urn:ngm:class:private-key",
+        "label": "Private Key"
       }
     ]
   },
   "inferredSuperClasses": [
+    {
+      "id": "urn:ngm:class:blockchain",
+      "label": "Blockchain",
+      "slug": "blockchain"
+    },
+    {
+      "id": "urn:ngm:class:cryptographic-primitive",
+      "label": "Cryptographic Primitive",
+      "slug": "cryptographic-primitive"
+    },
+    {
+      "id": "urn:ngm:class:bc-cryptographic-primitive",
+      "label": "Cryptographic Primitive (Blockchain)",
+      "slug": "bc-cryptographic-primitive"
+    },
     {
       "id": "urn:ngm:class:cryptography",
       "label": "Cryptography",
@@ -171,35 +235,39 @@
         "label": "Digital Signature"
       },
       {
-        "id": "urn:ngm:class:asymmetric-encryption",
-        "label": "Asymmetric Encryption"
+        "id": "urn:ngm:class:block",
+        "label": "Block"
       },
       {
-        "id": "urn:ngm:class:hash-function",
-        "label": "Hash Function"
+        "id": "urn:ngm:class:block-header",
+        "label": "Block Header"
       },
       {
-        "id": "urn:ngm:class:symmetric-encryption",
-        "label": "Symmetric Encryption"
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
       },
       {
-        "id": "urn:ngm:class:zero-knowledge-proof",
-        "label": "Zero-Knowledge Proof"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       },
       {
-        "id": "urn:ngm:class:encryption",
-        "label": "Encryption"
+        "id": "urn:ngm:class:genesis-block",
+        "label": "Genesis Block"
       },
       {
-        "id": "urn:ngm:class:key-management",
-        "label": "Key Management"
+        "id": "urn:ngm:class:mempool",
+        "label": "Transaction Mempool"
       },
       {
-        "id": "urn:ngm:class:message-authentication-code",
-        "label": "Message Authentication Code"
+        "id": "urn:ngm:class:mining",
+        "label": "Mining"
       }
     ],
     "requires": [
+      {
+        "id": "urn:ngm:class:computational-hardness-assumption",
+        "label": "Mathematical Hardness Assumption"
+      },
       {
         "id": "urn:ngm:class:random-number-generation",
         "label": "Random Number Generation"
@@ -209,31 +277,31 @@
         "label": "Trapdoor Function"
       },
       {
-        "id": "urn:ngm:class:digital-signature",
-        "label": "Digital-Signature"
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
       },
       {
-        "id": "urn:ngm:class:encryption-scheme",
-        "label": "Encryption Scheme"
+        "id": "urn:ngm:class:cryptographic-hash-function",
+        "label": "Cryptographic Hash Function"
       },
       {
-        "id": "urn:ngm:class:hash-function",
-        "label": "Hash-Function"
+        "id": "urn:ngm:class:distributed-consensus",
+        "label": "Distributed Consensus"
       },
       {
-        "id": "urn:ngm:class:key-management",
-        "label": "Key Management"
+        "id": "urn:ngm:class:immutability",
+        "label": "Immutability"
       },
       {
-        "id": "urn:ngm:class:hardware-security-module",
-        "label": "Hardware Security Module"
-      },
-      {
-        "id": "urn:ngm:class:public-key-infrastructure",
-        "label": "Public Key Infrastructure"
+        "id": "urn:ngm:class:network-node",
+        "label": "Network Node"
       }
     ],
     "enables": [
+      {
+        "id": "urn:ngm:class:key-exchange",
+        "label": "Secure Key Exchange"
+      },
       {
         "id": "urn:ngm:class:non-repudiation",
         "label": "Non-Repudiation"
@@ -247,24 +315,20 @@
         "label": "Transport Layer Security"
       },
       {
-        "id": "urn:ngm:class:consensus-protocol",
-        "label": "Consensus Protocol"
+        "id": "urn:ngm:class:zero-knowledge-proof",
+        "label": "Zero-Knowledge Proof"
       },
       {
-        "id": "urn:ngm:class:cryptographic-protocol",
-        "label": "Cryptographic Protocol"
+        "id": "urn:ngm:class:blockchain-provenance",
+        "label": "Blockchain Provenance"
       },
       {
-        "id": "urn:ngm:class:digital-asset",
-        "label": "Digital Asset"
+        "id": "urn:ngm:class:cryptocurrency",
+        "label": "Cryptocurrency"
       },
       {
-        "id": "urn:ngm:class:secure-communication",
-        "label": "Secure Communication"
-      },
-      {
-        "id": "urn:ngm:class:digital-identity",
-        "label": "Digital Identity"
+        "id": "urn:ngm:class:decentralised-autonomous-organisation",
+        "label": "Decentralised Autonomous Organisation"
       }
     ],
     "dependsOn": [
@@ -273,12 +337,12 @@
         "label": "Hardware Security Module"
       },
       {
-        "id": "urn:ngm:class:computational-complexity-theory",
-        "label": "Computational Complexity"
-      },
-      {
         "id": "urn:ngm:class:number-theory",
         "label": "Number Theory"
+      },
+      {
+        "id": "urn:ngm:class:computational-complexity-theory",
+        "label": "Computational Complexity"
       },
       {
         "id": "urn:ngm:class:public-key-infrastructure",
@@ -311,6 +375,14 @@
         "label": "RSA"
       },
       {
+        "id": "urn:ngm:class:rsa-cryptosystem",
+        "label": "RSA Cryptosystem"
+      },
+      {
+        "id": "urn:ngm:class:trapdoor-function",
+        "label": "Trapdoor Function"
+      },
+      {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
       },
@@ -325,8 +397,16 @@
         "label": "Post-Quantum Cryptography"
       },
       {
-        "id": "urn:ngm:class:symmetric-cryptography",
-        "label": "Symmetric Cryptography"
+        "id": "urn:ngm:class:symmetric-encryption",
+        "label": "Symmetric Encryption"
+      },
+      {
+        "id": "urn:ngm:class:centralised-database",
+        "label": "Centralised Database"
+      },
+      {
+        "id": "urn:ngm:class:traditional-financial-system",
+        "label": "Traditional Financial System"
       },
       {
         "id": "urn:ngm:class:steganography",
@@ -343,14 +423,6 @@
       {
         "id": "urn:ngm:class:threat-actor",
         "label": "Threat Actor"
-      },
-      {
-        "id": "urn:ngm:class:anarchy",
-        "label": "Anarchy"
-      },
-      {
-        "id": "urn:ngm:class:self-organisation",
-        "label": "Self-Organisation"
       }
     ],
     "bridgesTo": [
@@ -359,52 +431,88 @@
         "label": "Blockchain"
       },
       {
+        "id": "urn:ngm:class:did-nostr-identity",
+        "label": "DID Nostr Identity"
+      },
+      {
+        "id": "urn:ngm:class:threshold-signature-scheme",
+        "label": "Threshold Signature Scheme"
+      },
+      {
         "id": "urn:ngm:class:zero-knowledge-proof",
         "label": "Zero-Knowledge Proof"
       },
       {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
-        "id": "urn:ngm:class:post-quantum-cryptography",
-        "label": "Post-Quantum Cryptography"
+        "id": "urn:ngm:class:ai-energy-optimisation",
+        "label": "AI Energy Optimisation"
       },
       {
-        "id": "urn:ngm:class:quantum-computing",
-        "label": "Quantum Computing"
+        "id": "urn:ngm:class:digital-identity",
+        "label": "Digital Identity"
       },
       {
-        "id": "urn:ngm:class:decentralised-identity",
-        "label": "Decentralised Identity"
-      },
-      {
-        "id": "urn:ngm:class:federated-learning",
-        "label": "Federated Learning"
-      },
-      {
-        "id": "urn:ngm:class:ai-governance-law-and-privacy",
-        "label": "AI Governance Law and Privacy"
+        "id": "urn:ngm:class:digital-twin",
+        "label": "Digital Twin"
       }
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:cryptographic-primitive",
-        "label": "Cryptographic Primitive"
+        "id": "urn:ngm:class:hash-function",
+        "label": "Hash Function"
       },
       {
-        "id": "urn:ngm:class:digital-certificate",
-        "label": "Digital Certificate"
+        "id": "urn:ngm:class:key-derivation-function",
+        "label": "Key Derivation Function"
+      },
+      {
+        "id": "urn:ngm:class:random-number-generator",
+        "label": "Random Number Generator"
+      },
+      {
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
+      },
+      {
+        "id": "urn:ngm:class:cryptographic-hash",
+        "label": "Cryptographic Hash"
+      },
+      {
+        "id": "urn:ngm:class:digital-signature",
+        "label": "Digital Signature"
+      },
+      {
+        "id": "urn:ngm:class:merkle-tree",
+        "label": "Merkle Tree"
+      },
+      {
+        "id": "urn:ngm:class:peer-to-peer-network",
+        "label": "Peer-to-Peer Network"
       }
     ],
     "supports": [
+      {
+        "id": "urn:ngm:class:authentication",
+        "label": "Authentication"
+      },
       {
         "id": "urn:ngm:class:code-signing",
         "label": "Code Signing"
       },
       {
+        "id": "urn:ngm:class:data-confidentiality",
+        "label": "Confidentiality"
+      },
+      {
         "id": "urn:ngm:class:end-to-end-encryption",
         "label": "End-to-End Encryption"
+      },
+      {
+        "id": "urn:ngm:class:information-security",
+        "label": "Information Security"
       },
       {
         "id": "urn:ngm:class:access-control",
@@ -417,21 +525,13 @@
       {
         "id": "urn:ngm:class:digital-identity",
         "label": "Digital Identity"
-      },
-      {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
-      },
-      {
-        "id": "urn:ngm:class:decentralised-application",
-        "label": "Decentralised Application"
-      },
-      {
-        "id": "urn:ngm:class:privacy-framework",
-        "label": "Privacy Framework"
       }
     ],
     "standardizedBy": [
+      {
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
+      },
       {
         "id": "urn:ngm:class:iso-iec",
         "label": "ISO/IEC"
@@ -459,13 +559,17 @@
       {
         "id": "urn:ngm:class:oecd-ai-principles",
         "label": "OECD Principles on AI"
-      },
-      {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
       }
     ],
     "partOf": [
+      {
+        "id": "urn:ngm:class:public-key-infrastructure",
+        "label": "Public Key Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
+      },
       {
         "id": "urn:ngm:class:digital-infrastructure",
         "label": "Digital Infrastructure"
@@ -476,6 +580,10 @@
       }
     ],
     "relatedTo": [
+      {
+        "id": "urn:ngm:class:certificate-authority",
+        "label": "Certificate Authority"
+      },
       {
         "id": "urn:ngm:class:certificate-transparency",
         "label": "Certificate Transparency"
@@ -489,24 +597,20 @@
         "label": "Key Management"
       },
       {
-        "id": "urn:ngm:class:homomorphic-encryption",
-        "label": "Homomorphic Encryption"
+        "id": "urn:ngm:class:transport-layer-security",
+        "label": "Transport Layer Security"
       },
       {
-        "id": "urn:ngm:class:multi-party-computation",
-        "label": "Multi-Party Computation"
+        "id": "urn:ngm:class:bitcoin",
+        "label": "Bitcoin"
       },
       {
-        "id": "urn:ngm:class:threshold-cryptography",
-        "label": "Threshold Cryptography"
+        "id": "urn:ngm:class:blockchain-interoperability",
+        "label": "Blockchain Interoperability"
       },
       {
-        "id": "urn:ngm:class:access-control",
-        "label": "Access Control"
-      },
-      {
-        "id": "urn:ngm:class:network-security",
-        "label": "Network Security"
+        "id": "urn:ngm:class:cryptocurrency",
+        "label": "Cryptocurrency"
       }
     ]
   },
@@ -516,5 +620,87 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://ee.stanford.edu/~hellman/publications/24.pdf"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://people.csail.mit.edu/rivest/Rsapaper.pdf"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc8032"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://csrc.nist.gov/pubs/fips/186-5/final"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://github.com/nostr-protocol/nips/blob/master/01.md"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://www.secg.org/sec2-v2.pdf"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc8446"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://csrc.nist.gov/pubs/sp/800/57/pt1/r5/final"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki"
+    },
+    {
+      "id": "10",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc5280"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc4253"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/did-core/"
+    },
+    {
+      "id": "13",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/webauthn-2/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/quant-ph/9508027"
+    },
+    {
+      "id": "15",
+      "rel": "standard",
+      "resource": "https://csrc.nist.gov/pubs/fips/203/final"
+    },
+    {
+      "id": "16",
+      "rel": "standard",
+      "resource": "https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8547.pdf"
+    }
+  ]
 }

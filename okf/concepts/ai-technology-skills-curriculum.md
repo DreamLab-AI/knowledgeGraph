@@ -11,7 +11,7 @@ is-a:
   - urn:ngm:class:software-engineering
 enables:
   - urn:ngm:class:ai-development
-  - urn:ngm:class:software-development-process
+  - urn:ngm:class:software-development
 bridgesTo:
   - urn:ngm:class:blockchain
 uses:

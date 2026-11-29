@@ -11,15 +11,20 @@ is-a:
   - urn:ngm:class:hardware-abstraction
 hasPart:
   - urn:ngm:class:device-drivers
-  - urn:ngm:class:application-programming-interface
+  - urn:ngm:class:api
+  - urn:ngm:class:abstraction-modules
 requires:
   - urn:ngm:class:driver-software
   - urn:ngm:class:firmware
+  - urn:ngm:class:hardware-resources
+  - urn:ngm:class:operating-system
 enables:
   - urn:ngm:class:cross-platform-interoperability
   - urn:ngm:class:operating-system
   - urn:ngm:class:portability
   - urn:ngm:class:platform-independence
+  - urn:ngm:class:unified-hardware-access
+  - urn:ngm:class:device-portability
 dependsOn:
   - urn:ngm:class:architecture
   - urn:ngm:class:system-on-chip
@@ -41,9 +46,11 @@ supports:
 partOf:
   - urn:ngm:class:operating-system
   - urn:ngm:class:embedded-system
+  - urn:ngm:class:technology-infrastructure-domain-layer
 relatedTo:
   - urn:ngm:class:middleware
   - urn:ngm:class:embedded-system
+  - urn:ngm:class:sc-platform-and-environment
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

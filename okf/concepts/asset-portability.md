@@ -4,7 +4,7 @@ type: Class
 title: Asset Portability
 resource: urn:ngm:class:asset-portability
 domain: spatial-computing
-description: Asset portability is the technical and standards-based capability to transfer, import, and faithfully render digital assets — including 3D models, textures, avatars, animations, and environments — across different rendering engines, platforms, and virtual world applications without loss of fidelity or functionality. It depends on open file formats, agreed semantic conventions for material properti
+description: Asset portability is the ability to move a digital asset, such as a 3D model, texture, avatar, animation or environment, between rendering engines, platforms and virtual-world applications while keeping its appearance, structure and behaviour intact. It rests on open file formats, shared conventions for materials and skeletons, and common runtime interfaces, and it is the technical precondition fo
 maturity: emerging
 quality: 0.72
 is-a:
@@ -19,17 +19,15 @@ enables:
   - urn:ngm:class:cross-platform-interoperability
   - urn:ngm:class:digital-property-rights
   - urn:ngm:class:open-metaverse
-  - urn:ngm:class:digital-property-rights
 dependsOn:
   - urn:ngm:class:gl-tf
   - urn:ngm:class:universal-scene-description
-  - urn:ngm:class:gl-tf
   - urn:ngm:class:runtime-api
 contrastsWith:
   - urn:ngm:class:vendor-lock-in
   - urn:ngm:class:proprietary-format
 bridgesTo:
-  - urn:ngm:class:non-fungible-token
+  - urn:ngm:class:nft
   - urn:ngm:class:data-portability
   - urn:ngm:class:decentralised-identity
 uses:
@@ -48,9 +46,9 @@ relatedTo:
   - urn:ngm:class:3-d-asset-standard
   - urn:ngm:class:content-pipeline
   - urn:ngm:class:scene-graph
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:00:54Z"}
 ---
 
 # Asset Portability
 
-Asset portability is the technical and standards-based capability to transfer, import, and faithfully render digital assets — including 3D models, textures, avatars, animations, and environments — across different rendering engines, platforms, and virtual world applications without loss of fidelity or functionality. It depends on open file formats, agreed semantic conventions for material properties and skeletal rigs, and runtime interoperability layers. Asset portability is a prerequisite for platform-neutral digital property ownership in the open metaverse, enabling creators and users to carry value across application boundaries. It intersects with data portability principles in broader digital-rights discourse and with blockchain-based ownership for non-fungible digital items.
+Asset portability is the ability to move a digital asset, such as a 3D model, texture, avatar, animation or environment, between rendering engines, platforms and virtual-world applications while keeping its appearance, structure and behaviour intact. It rests on open file formats, shared conventions for materials and skeletons, and common runtime interfaces, and it is the technical precondition for carrying creative work or purchased items across application boundaries.

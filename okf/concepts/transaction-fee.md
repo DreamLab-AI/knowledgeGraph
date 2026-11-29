@@ -18,10 +18,12 @@ hasPart:
 requires:
   - urn:ngm:class:digital-wallet
   - urn:ngm:class:cryptocurrency
+  - urn:ngm:class:bitcoin-proof-of-work-protocol-network
 enables:
   - urn:ngm:class:validator-node
   - urn:ngm:class:miner
   - urn:ngm:class:spam-prevention
+  - urn:ngm:class:transaction-validation
 dependsOn:
   - urn:ngm:class:mempool
   - urn:ngm:class:gas-limit
@@ -35,16 +37,18 @@ contrastsWith:
 bridgesTo:
   - urn:ngm:class:micropayment
   - urn:ngm:class:payment-processing
+  - urn:ngm:class:bitcoin-proof-of-work-protocol-mining
 partOf:
   - urn:ngm:class:consensus-mechanism
   - urn:ngm:class:blockchain
-  - urn:ngm:class:token-economics
+  - urn:ngm:class:tokenomics
 relatedTo:
   - urn:ngm:class:mining
   - urn:ngm:class:proof-of-work
   - urn:ngm:class:tokenomics
   - urn:ngm:class:proof-of-stake
   - urn:ngm:class:decentralised-finance
+  - urn:ngm:class:transaction
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

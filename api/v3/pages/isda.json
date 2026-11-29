@@ -123,12 +123,12 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:fiat-currency",
-        "label": "Fiat Currency"
+        "id": "urn:ngm:class:aml-kyc-compliance",
+        "label": "AML KYC Compliance"
       },
       {
-        "id": "urn:ngm:class:kyc-aml",
-        "label": "KYC/AML"
+        "id": "urn:ngm:class:fiat-currency",
+        "label": "Fiat Currency"
       },
       {
         "id": "urn:ngm:class:regulatory-compliance",
@@ -139,8 +139,8 @@
         "label": "Cryptographic Protocol"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       },
       {
         "id": "urn:ngm:class:network-security",
@@ -239,7 +239,7 @@
         "label": "Central Bank Digital Currency"
       },
       {
-        "id": "urn:ngm:class:tokenised-real-world-assets",
+        "id": "urn:ngm:class:real-world-asset",
         "label": "Real World Assets"
       },
       {
@@ -261,6 +261,12 @@
       {
         "id": "urn:ngm:class:governance",
         "label": "Governance"
+      }
+    ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -307,8 +313,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -329,10 +335,6 @@
         "label": "Risk Management"
       },
       {
-        "id": "urn:ngm:class:economic-layer",
-        "label": "Economic Layer"
-      },
-      {
         "id": "urn:ngm:class:systemic-risk",
         "label": "Systemic Risk"
       },
@@ -343,6 +345,10 @@
       {
         "id": "urn:ngm:class:governance-framework",
         "label": "Governance Framework"
+      },
+      {
+        "id": "urn:ngm:class:compute-infrastructure",
+        "label": "Compute Infrastructure"
       }
     ]
   },

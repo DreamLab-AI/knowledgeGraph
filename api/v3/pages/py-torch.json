@@ -4,7 +4,7 @@
   "slug": "py-torch",
   "public": true,
   "classIri": "urn:ngm:class:py-torch",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
@@ -150,8 +150,8 @@
         "label": "Foundation Model"
       },
       {
-        "id": "urn:ngm:class:model-inference",
-        "label": "Model Inference"
+        "id": "urn:ngm:class:inference",
+        "label": "Inference"
       }
     ]
   },
@@ -263,8 +263,8 @@
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:ai-model-development",
-        "label": "AI Model Development"
+        "id": "urn:ngm:class:ai-development",
+        "label": "AI Development"
       },
       {
         "id": "urn:ngm:class:federated-learning",
@@ -291,8 +291,8 @@
         "label": "Cloud Computing"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       }
     ],
     "dependsOn": [
@@ -419,8 +419,8 @@
         "label": "Edge Deployment"
       },
       {
-        "id": "urn:ngm:class:neural-network-quantisation",
-        "label": "Model Quantisation"
+        "id": "urn:ngm:class:quantisation",
+        "label": "Quantisation"
       },
       {
         "id": "urn:ngm:class:artificial-intelligence",
@@ -465,8 +465,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -528,10 +528,6 @@
       "label": "Machine Learning"
     },
     {
-      "slug": "nostr-protocol",
-      "label": "Nostr protocol"
-    },
-    {
       "slug": "python-and-py-torch",
       "label": "Python and PyTorch"
     }
@@ -587,7 +583,7 @@
     },
     {
       "slug": "lo-ra-do-ra-etc",
-      "label": "LoRA DoRA etc"
+      "label": "Low-Rank Adaptation Variants"
     },
     {
       "slug": "model-training",
@@ -610,16 +606,12 @@
       "label": "TensorFlow"
     },
     {
-      "slug": "transformer",
-      "label": "Transformer"
+      "slug": "transformer-architecture",
+      "label": "Transformer Architecture"
     },
     {
-      "slug": "transformers",
-      "label": "Transformers"
-    },
-    {
-      "slug": "variational-autoencoders",
-      "label": "Variational Autoencoders"
+      "slug": "variational-autoencoder",
+      "label": "Variational Autoencoder"
     },
     {
       "slug": "fast-ai",

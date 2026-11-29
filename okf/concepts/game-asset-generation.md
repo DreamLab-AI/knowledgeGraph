@@ -8,7 +8,7 @@ description: Game asset generation is the automated or semi-automated production
 maturity: emerging
 quality: 0.8
 is-a:
-  - urn:ngm:class:procedural-content-generation
+  - urn:ngm:class:procedural-generation
 enables:
   - urn:ngm:class:game-engine
   - urn:ngm:class:asset-pipeline

@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Financial inclusion is the policy objective and market condition in which individuals and businesses \u2014 particularly those in underserved, low-income, or geographically remote populations \u2014 have affordable, reliable access to a full range of financial services encompassing payments, credit, savings, insurance, and investment. It is pursued through regulatory reform, technology-led delivery (mobile money, digital wallets, open banking APIs), and identity infrastructure, aiming to integrate marginalised groups into the formal economy. Key enablers include tiered Know Your Customer frameworks, agent banking networks, interoperable payment rails, and programmable money mechanisms such as Central Bank Digital Currencies and regulated stablecoins. Progress is measured through account ownership rates, transaction volume among previously unbanked populations, and composite indices such as the World Bank Global Findex.",
+  "definition": "Financial inclusion is the condition in which individuals and businesses, including low-income, rural and otherwise marginalised people, can obtain useful, affordable financial services such as payments, savings, credit and insurance through regulated providers. It is pursued through account and payment infrastructure, identity systems, proportionate regulation and mobile delivery, and is tracked mainly through account ownership and usage surveys such as the World Bank's Global Findex.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:financial-services",
@@ -33,8 +33,8 @@
         "label": "Digital Identity"
       },
       {
-        "id": "urn:ngm:class:kyc-aml",
-        "label": "KYC/AML"
+        "id": "urn:ngm:class:aml-kyc-compliance",
+        "label": "AML KYC Compliance"
       },
       {
         "id": "urn:ngm:class:mobile-internet",
@@ -61,10 +61,6 @@
       {
         "id": "urn:ngm:class:economic-development",
         "label": "Economic Development"
-      },
-      {
-        "id": "urn:ngm:class:money",
-        "label": "Mobile Money"
       }
     ],
     "dependsOn": [
@@ -132,8 +128,8 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:financial-action-task-force",
-        "label": "Financial Action Task Force"
+        "id": "urn:ngm:class:fatf",
+        "label": "FATF"
       },
       {
         "id": "urn:ngm:class:g20-global-partnership-for-financial-inclusion",
@@ -157,10 +153,6 @@
       {
         "id": "urn:ngm:class:financial-technology",
         "label": "Financial Technology"
-      },
-      {
-        "id": "urn:ngm:class:remittances",
-        "label": "Remittance"
       }
     ]
   },
@@ -223,12 +215,12 @@
         "label": "Payment Systems"
       },
       {
-        "id": "urn:ngm:class:token-economics",
-        "label": "Token Economics"
-      },
-      {
         "id": "urn:ngm:class:tokenomics",
         "label": "Tokenomics"
+      },
+      {
+        "id": "urn:ngm:class:edge-computing",
+        "label": "Edge Computing"
       }
     ],
     "requires": [
@@ -327,8 +319,8 @@
         "label": "Cryptocurrency"
       },
       {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       },
       {
         "id": "urn:ngm:class:tokenization",
@@ -361,8 +353,8 @@
         "label": "Cryptography"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       },
       {
         "id": "urn:ngm:class:machine-learning",
@@ -479,6 +471,10 @@
       "label": "Central Bank Digital Currency"
     },
     {
+      "slug": "credit-scoring",
+      "label": "Credit Scoring"
+    },
+    {
       "slug": "cryptocurrency",
       "label": "Cryptocurrency"
     },
@@ -495,17 +491,93 @@
       "label": "Global Inequality"
     },
     {
-      "slug": "micropayments",
-      "label": "Micropayments"
+      "slug": "micropayment",
+      "label": "Micropayment"
     },
     {
       "slug": "money",
       "label": "Money"
+    },
+    {
+      "slug": "world-bank",
+      "label": "World Bank"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.worldbank.org/en/publication/globalfindex"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.worldbank.org/en/news/press-release/2025/07/16/mobile-phone-technology-powers-saving-surge-in-developing-economies"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://data.imf.org/-/media/iData/External-Storage/Documents/7FC05452C6C743D2BFB6188D2E248A38/en/2025-FAS-Annual-Report.pdf"
+    },
+    {
+      "id": "3b",
+      "rel": "reference",
+      "resource": "https://www.findevgateway.org/data/global-findex-database"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://blogs.worldbank.org/en/digital-development/global-progress-in-identification--3-findings-from-the-latest-da"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.gsma.com/sotir/wp-content/plugins/plugin_gsma_sotir/reports/The-State-of-the-Industry-Report-2026_English.pdf"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://www.fatf-gafi.org/en/publications/Fatfrecommendations/update-standards-promote-financial-conclusion-feb-2025.html"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://www.fatf-gafi.org/en/publications/Financialinclusionandnpoissues/guidance-financial-inclusion-aml-tf-measures.html"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2257087"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.orfonline.org/research/digital-public-infrastructure-and-the-future-of-digital-payments-lessons-from-pix-and-upi"
+    },
+    {
+      "id": "10",
+      "rel": "standard",
+      "resource": "https://www.fsb.org/work-of-the-fsb/financial-innovation-and-structural-change/cross-border-payments/g20-targets-for-enhancing-cross-border-payments-2/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.fsb.org/uploads/P091025-1.pdf"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://thedocs.worldbank.org/en/doc/a4aaae5a017a5bea7922686af0ed3636-0050022025/original/PolicyResearchTalk-GlobalFindex-September2025.pdf"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://openknowledge.worldbank.org/server/api/core/bitstreams/042c3272-9a73-43f3-b117-985482acd7f8/content"
+    }
+  ]
 }

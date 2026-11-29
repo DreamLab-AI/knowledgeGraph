@@ -10,7 +10,6 @@ quality: 0.6
 is-a:
   - urn:ngm:class:robotics
   - urn:ngm:class:robo-actuation-and-control
-  - urn:ngm:class:robotics-domain
 requires:
   - urn:ngm:class:multi-agent-system
 enables:

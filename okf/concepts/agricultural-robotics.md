@@ -4,7 +4,7 @@ type: Class
 title: Agricultural Robotics
 resource: urn:ngm:class:agricultural-robotics
 domain: robotics
-description: Agricultural robotics is the engineering discipline concerned with the design, deployment, and operation of autonomous and semi-autonomous robotic systems applied to crop and livestock farming tasks, including soil preparation, precision planting, selective harvesting, agrochemical application, irrigation management, and herd monitoring. These systems integrate computer vision, machine learning, G
+description: "Agricultural robotics is the branch of robotics that designs and operates autonomous and semi-autonomous machines for farming, covering tillage, seeding, weeding, spraying, harvesting, crop scouting, milking and feeding. Its machines work outdoors in variable light, weather, terrain and biology, so they combine satellite positioning, machine vision, learned perception and mechanical manipulation. "
 maturity: emerging
 quality: 0.74
 is-a:
@@ -42,9 +42,9 @@ relatedTo:
   - urn:ngm:class:remote-sensing
   - urn:ngm:class:swarm-robotics
   - urn:ngm:class:digital-twin
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:23:26Z"}
 ---
 
 # Agricultural Robotics
 
-Agricultural robotics is the engineering discipline concerned with the design, deployment, and operation of autonomous and semi-autonomous robotic systems applied to crop and livestock farming tasks, including soil preparation, precision planting, selective harvesting, agrochemical application, irrigation management, and herd monitoring. These systems integrate computer vision, machine learning, GNSS positioning, and mechatronic manipulation to function reliably in unstructured outdoor environments subject to variable terrain, lighting, weather, and biological variability. The field is a primary enabler of precision agriculture, supporting reductions in agrochemical inputs, labour dependency, and resource waste while maintaining or increasing yields. Commercial deployment spans ground-based field robots, unmanned aerial vehicles, and autonomous underwater and amphibious systems for aquaculture.
+Agricultural robotics is the branch of robotics that designs and operates autonomous and semi-autonomous machines for farming, covering tillage, seeding, weeding, spraying, harvesting, crop scouting, milking and feeding. Its machines work outdoors in variable light, weather, terrain and biology, so they combine satellite positioning, machine vision, learned perception and mechanical manipulation. The field supplies the machinery of precision agriculture and is driven by labour shortages and pressure to cut herbicide and other chemical inputs.

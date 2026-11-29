@@ -4,12 +4,12 @@ type: Class
 title: Bio Terror
 resource: urn:ngm:class:bio-terror
 domain: infrastructure
-description: Bioterrorism (biological terrorism) is the deliberate use, threat, or weaponisation of pathogenic microorganisms (bacteria, viruses, fungi, prions), biological toxins, or genetically engineered agents by state or non-state actors to cause mass casualties, generate fear, coerce governments, or des...
+description: "Bioterrorism is the deliberate release, or credible threat of release, of pathogenic micro-organisms, biological toxins or engineered biological agents by non-state actors, and sometimes states acting covertly, to cause illness and death, spread fear, coerce governments or disrupt society. It sits where arms control, public health, intelligence and law enforcement meet, and since 2022 it has also "
 maturity: established
 quality: 0.52
 is-a:
   - urn:ngm:class:infra-legal-and-regulatory
-  - urn:ngm:class:ai-risks
+  - urn:ngm:class:ai-risk
   - urn:ngm:class:biosecurity
   - urn:ngm:class:dual-use-research
   - urn:ngm:class:weapons-of-mass-destruction
@@ -81,7 +81,6 @@ standardizedBy:
   - urn:ngm:class:un-security-council-resolution-1540
   - urn:ngm:class:who-biosafety-guidelines
 relatedTo:
-  - urn:ngm:class:ai-risks
   - urn:ngm:class:constitutional-ai-training-methodology-language-model-family
   - urn:ngm:class:artificial-general-intelligence
   - urn:ngm:class:brain-computer-interfaces
@@ -113,14 +112,11 @@ relatedTo:
   - urn:ngm:class:ibbis
   - urn:ngm:class:nhs-syndromic-surveillance-system
   - urn:ngm:class:pandemic-preparedness
-  - urn:ngm:class:biosecurity
   - urn:ngm:class:synthetic-biology
   - urn:ngm:class:crispr-gene-editing
-  - urn:ngm:class:dual-use-research
-  - urn:ngm:class:global-catastrophic-risk
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:12:19Z"}
 ---
 
 # Bio Terror
 
-Bioterrorism (biological terrorism) is the deliberate use, threat, or weaponisation of pathogenic microorganisms (bacteria, viruses, fungi, prions), biological toxins, or genetically engineered agents by state or non-state actors to cause mass casualties, generate fear, coerce governments, or des...
+Bioterrorism is the deliberate release, or credible threat of release, of pathogenic micro-organisms, biological toxins or engineered biological agents by non-state actors, and sometimes states acting covertly, to cause illness and death, spread fear, coerce governments or disrupt society. It sits where arms control, public health, intelligence and law enforcement meet, and since 2022 it has also become a central concern of artificial-intelligence safety and governance.

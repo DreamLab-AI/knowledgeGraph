@@ -24,7 +24,7 @@ enables:
   - urn:ngm:class:surgical-robot
   - urn:ngm:class:domestic-robot
 dependsOn:
-  - urn:ngm:class:robot-perception
+  - urn:ngm:class:robotics-perception
   - urn:ngm:class:task-and-motion-planning
   - urn:ngm:class:force-control
 contrastsWith:

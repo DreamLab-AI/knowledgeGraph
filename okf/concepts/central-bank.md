@@ -29,13 +29,11 @@ contrastsWith:
   - urn:ngm:class:commercial-bank
   - urn:ngm:class:decentralised-finance
 bridgesTo:
-  - urn:ngm:class:distributed-ledger-technology
-  - urn:ngm:class:tokenization
+  - urn:ngm:class:distributed-ledger
   - urn:ngm:class:tokenization
 supports:
   - urn:ngm:class:monetary-sovereignty
   - urn:ngm:class:financial-stability
-  - urn:ngm:class:basel-committee-on-banking-supervision
   - urn:ngm:class:basel-committee-on-banking-supervision
 relatedTo:
   - urn:ngm:class:financial-regulation

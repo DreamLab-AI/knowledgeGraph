@@ -13,16 +13,12 @@ hasPart:
   - urn:ngm:class:verification
   - urn:ngm:class:transaction
   - urn:ngm:class:smart-contract
-  - urn:ngm:class:smart-contract
-  - urn:ngm:class:transaction
-  - urn:ngm:class:verification
   - urn:ngm:class:exchange-agreement
 requires:
   - urn:ngm:class:gas-fee
   - urn:ngm:class:blockchain-network
   - urn:ngm:class:digital-signature
   - urn:ngm:class:nft-ownership-proof
-  - urn:ngm:class:gas-fee
 enables:
   - urn:ngm:class:asset-liquidity
   - urn:ngm:class:peer-to-peer-trading

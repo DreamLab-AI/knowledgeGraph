@@ -3,14 +3,14 @@ okf_version: "0.2"
 type: Class
 title: Causal Language Modelling
 resource: urn:ngm:class:causal-language-modelling
-domain: ai
-description: Causal language modelling is a self-supervised pre-training objective in which a neural network learns to predict the next token in a sequence given all preceding tokens, modelling the joint probability of text as an autoregressive product of conditional distributions. The term 'causal' refers to the unidirectional (left-to-right) attention mask that enforces the temporal ordering of tokens, preve
+domain: artificial-intelligence
+description: Causal language modelling is the self-supervised training objective in which a neural network learns to predict each token of a sequence from the tokens that precede it, so that the probability of a whole text is factorised into a product of left-to-right conditional probabilities. A causal attention mask stops any position from seeing later ones. It is the pre-training objective of decoder-only t
 maturity: established
 quality: 0.8
 is-a:
   - urn:ngm:class:large-language-model-training
   - urn:ngm:class:self-supervised-learning
-  - urn:ngm:class:language-modelling
+  - urn:ngm:class:language-modeling
   - urn:ngm:class:pretraining
 hasPart:
   - urn:ngm:class:causal-attention
@@ -18,6 +18,7 @@ hasPart:
   - urn:ngm:class:teacher-forcing
   - urn:ngm:class:cross-entropy-loss
   - urn:ngm:class:perplexity-ai-search-platform
+  - urn:ngm:class:next-token-prediction
 requires:
   - urn:ngm:class:attention-mechanism
   - urn:ngm:class:transformer-architecture
@@ -28,13 +29,14 @@ requires:
 enables:
   - urn:ngm:class:large-language-model
   - urn:ngm:class:gpt
-  - urn:ngm:class:chain-of-thought-prompting
+  - urn:ngm:class:chain-of-thought
   - urn:ngm:class:meta-llama-model-family
   - urn:ngm:class:foundation-model
   - urn:ngm:class:code-generation
   - urn:ngm:class:in-context-learning
   - urn:ngm:class:text-generation
   - urn:ngm:class:reasoning
+  - urn:ngm:class:multimodal-ai-architecture-learning
 dependsOn:
   - urn:ngm:class:attention-mechanism
   - urn:ngm:class:self-attention
@@ -74,9 +76,9 @@ relatedTo:
   - urn:ngm:class:fill-in-the-middle
   - urn:ngm:class:mixture-of-experts
   - urn:ngm:class:retrieval-augmented-generation
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:00:54Z"}
 ---
 
 # Causal Language Modelling
 
-Causal language modelling is a self-supervised pre-training objective in which a neural network learns to predict the next token in a sequence given all preceding tokens, modelling the joint probability of text as an autoregressive product of conditional distributions. The term 'causal' refers to the unidirectional (left-to-right) attention mask that enforces the temporal ordering of tokens, preventing the model from attending to future context. This objective is the foundation of decoder-only transformer architectures such as GPT, LLaMA, and Claude, which power the majority of state-of-the-art large language models.
+Causal language modelling is the self-supervised training objective in which a neural network learns to predict each token of a sequence from the tokens that precede it, so that the probability of a whole text is factorised into a product of left-to-right conditional probabilities. A causal attention mask stops any position from seeing later ones. It is the pre-training objective of decoder-only transformers and of nearly all current general-purpose large language models.

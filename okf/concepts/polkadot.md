@@ -13,7 +13,6 @@ hasPart:
   - urn:ngm:class:polkadot-parachains
   - urn:ngm:class:xcm
   - urn:ngm:class:relay-chain
-  - urn:ngm:class:xcm-cross-consensus-message-format
   - urn:ngm:class:dot-token
 requires:
   - urn:ngm:class:nominated-proof-of-stake
@@ -25,10 +24,8 @@ enables:
   - urn:ngm:class:protocol-upgrade
   - urn:ngm:class:on-chain-governance
   - urn:ngm:class:shared-security
-  - urn:ngm:class:protocol-upgrade
 dependsOn:
-  - urn:ngm:class:distributed-ledger-technology
-  - urn:ngm:class:cryptographic-primitive
+  - urn:ngm:class:distributed-ledger
   - urn:ngm:class:cryptographic-primitive
 contrastsWith:
   - urn:ngm:class:cosmos-ibc
@@ -44,10 +41,10 @@ uses:
   - urn:ngm:class:babe-consensus
   - urn:ngm:class:grandpa-finality
 relatedTo:
-  - urn:ngm:class:cross-chain-interoperability
+  - urn:ngm:class:blockchain-interoperability
   - urn:ngm:class:web3
   - urn:ngm:class:decentralised-finance
-  - urn:ngm:class:smart-contracts
+  - urn:ngm:class:smart-contract
   - urn:ngm:class:kusama
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---

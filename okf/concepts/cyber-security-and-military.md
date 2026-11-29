@@ -4,14 +4,13 @@ type: Class
 title: Cyber Security and Military
 resource: urn:ngm:class:cyber-security-and-military
 domain: infrastructure
-description: Cyber Security and Military denotes the doctrinal, organisational, technical and operational fusion of cyberspace as a recognised warfighting domain alongside land, sea, air and space — codified by NATO at the 2016 Warsaw Summit declaration that cyberspace is "a domain of operations in which NATO...
+description: Cyber security and military is the field in which states use cyberspace as an instrument of national defence, intelligence and coercion. It covers the defence of military and national networks, the offensive and intelligence operations carried out through computer systems, and the doctrine, law and organisations that govern them. Although it shares techniques with civilian [[Cybersecurity]], its p
 maturity: established
 quality: 0.52
 is-a:
   - urn:ngm:class:infra-security-and-identity
   - urn:ngm:class:cyber-operations
   - urn:ngm:class:national-security-capability
-  - urn:ngm:class:warfighting-domain
   - urn:ngm:class:state-sponsored-activity
   - urn:ngm:class:defence-capability
 hasPart:
@@ -29,9 +28,7 @@ requires:
   - urn:ngm:class:cyber-doctrine
   - urn:ngm:class:sovereign-authority
   - urn:ngm:class:signals-intelligence
-  - urn:ngm:class:vulnerability
   - urn:ngm:class:attribution-capability
-  - urn:ngm:class:compute-infrastructure
   - urn:ngm:class:trained-cyber-operators
 enables:
   - urn:ngm:class:cyber-deterrence
@@ -90,7 +87,6 @@ standardizedBy:
   - urn:ngm:class:nato-ccdcoe
   - urn:ngm:class:tallinn-manual
   - urn:ngm:class:un-gge
-  - urn:ngm:class:mitre-atlas
 relatedTo:
   - urn:ngm:class:electronic-warfare
   - urn:ngm:class:information-warfare
@@ -98,9 +94,9 @@ relatedTo:
   - urn:ngm:class:drone-warfare
   - urn:ngm:class:counter-intelligence
   - urn:ngm:class:strategic-communication
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T01:15:00Z"}
 ---
 
 # Cyber Security and Military
 
-Cyber Security and Military denotes the doctrinal, organisational, technical and operational fusion of cyberspace as a recognised warfighting domain alongside land, sea, air and space — codified by NATO at the 2016 Warsaw Summit declaration that cyberspace is "a domain of operations in which NATO...
+Cyber security and military is the field in which states use cyberspace as an instrument of national defence, intelligence and coercion. It covers the defence of military and national networks, the offensive and intelligence operations carried out through computer systems, and the doctrine, law and organisations that govern them. Although it shares techniques with civilian [[Cybersecurity]], its purposes, authorities and legal basis differ, and NATO has treated cyberspace as a domain of operations since 2016.

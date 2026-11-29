@@ -25,7 +25,6 @@ supports:
 partOf:
   - urn:ngm:class:software-engineering
 relatedTo:
-  - urn:ngm:class:concurrency
   - urn:ngm:class:multithreading
   - urn:ngm:class:parallel-computing
   - urn:ngm:class:software-development

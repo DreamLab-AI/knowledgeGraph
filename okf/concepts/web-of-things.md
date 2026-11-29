@@ -8,7 +8,7 @@ description: A W3C standardisation effort that applies web architecture, protoco
 maturity: established
 quality: 0.8
 is-a:
-  - urn:ngm:class:web-standards
+  - urn:ngm:class:web-standard
 dependsOn:
   - urn:ngm:class:internet-of-things
 bridgesTo:

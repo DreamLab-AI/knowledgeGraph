@@ -13,7 +13,7 @@ is-a:
 hasPart:
   - urn:ngm:class:edge-computing
   - urn:ngm:class:cloud-infrastructure
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:real-time-rendering
   - urn:ngm:class:content-delivery-network
   - urn:ngm:class:network-protocol

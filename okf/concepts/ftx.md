@@ -9,7 +9,6 @@ maturity: established
 quality: 0.6
 is-a:
   - urn:ngm:class:bc-defi-and-economics
-  - urn:ngm:class:owl-thing
 bridgesTo:
   - urn:ngm:class:coinbase
 relatedTo:

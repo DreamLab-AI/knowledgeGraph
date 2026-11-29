@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: NVLink
 resource: urn:ngm:class:nvlink
-domain: ai
+domain: artificial-intelligence
 description: NVLink is NVIDIA's high-bandwidth, low-latency point-to-point interconnect that links GPUs directly to one another, and in some platforms to the CPU, providing far greater throughput than the PCIe bus it supplements. By creating a coherent, high-speed fabric between accelerators, NVLink enables fast peer-to-peer memory transfers and unified memory pooling across multiple GPUs. It is foundational t
 maturity: established
 quality: 0.62

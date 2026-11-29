@@ -58,10 +58,6 @@
         "label": "Principles of Securities Regulation"
       },
       {
-        "id": "urn:ngm:class:securities-regulation",
-        "label": "Principles of Securities Regulation"
-      },
-      {
         "id": "urn:ngm:class:iosco-objectives-and-principles",
         "label": "IOSCO Objectives and Principles"
       }
@@ -72,8 +68,8 @@
         "label": "FATF"
       },
       {
-        "id": "urn:ngm:class:bis",
-        "label": "BIS"
+        "id": "urn:ngm:class:bank-for-international-settlements",
+        "label": "Bank for International Settlements"
       }
     ],
     "bridgesTo": [
@@ -143,8 +139,8 @@
         "label": "G20"
       },
       {
-        "id": "urn:ngm:class:basel-committee",
-        "label": "Basel Committee"
+        "id": "urn:ngm:class:basel-committee-on-banking-supervision",
+        "label": "Basel Committee on Banking Supervision"
       },
       {
         "id": "urn:ngm:class:international-monetary-fund",
@@ -337,12 +333,12 @@
         "label": "Central Bank Digital Currency"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       },
       {
-        "id": "urn:ngm:class:regtech",
-        "label": "RegTech"
+        "id": "urn:ngm:class:regulatory-technology",
+        "label": "Regulatory Technology"
       },
       {
         "id": "urn:ngm:class:ai-governance-and-ethics",
@@ -365,6 +361,12 @@
         "label": "Data"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:fault-tolerance",
@@ -380,10 +382,6 @@
       }
     ],
     "standardizedBy": [
-      {
-        "id": "urn:ngm:class:basel-committee",
-        "label": "Basel Committee"
-      },
       {
         "id": "urn:ngm:class:basel-committee-on-banking-supervision",
         "label": "Basel Committee on Banking Supervision"
@@ -409,8 +407,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -481,6 +479,10 @@
     {
       "slug": "value-transfer",
       "label": "Value Transfer"
+    },
+    {
+      "slug": "world-bank",
+      "label": "World Bank"
     }
   ],
   "reviewBinding": {

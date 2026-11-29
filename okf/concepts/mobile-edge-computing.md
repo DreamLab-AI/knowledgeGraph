@@ -18,7 +18,7 @@ enables:
 dependsOn:
   - urn:ngm:class:cloud-computing
 implements:
-  - urn:ngm:class:edge-computing-architecture
+  - urn:ngm:class:edge-computing
   - urn:ngm:class:network-slicing
 contrastsWith:
   - urn:ngm:class:cloud-computing
@@ -30,7 +30,6 @@ supports:
   - urn:ngm:class:smart-city
   - urn:ngm:class:internet-of-things
   - urn:ngm:class:edge-ai
-  - urn:ngm:class:internet-of-things
 relatedTo:
   - urn:ngm:class:distributed-computing
   - urn:ngm:class:fog-computing

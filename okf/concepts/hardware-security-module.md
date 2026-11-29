@@ -33,20 +33,16 @@ uses:
   - urn:ngm:class:digital-signature
   - urn:ngm:class:random-number-generation
   - urn:ngm:class:symmetric-encryption
-  - urn:ngm:class:asymmetric-cryptography
+  - urn:ngm:class:asymmetric-encryption
   - urn:ngm:class:pkcs
-  - urn:ngm:class:symmetric-encryption
-  - urn:ngm:class:asymmetric-cryptography
 standardizedBy:
   - urn:ngm:class:fips-140-3
   - urn:ngm:class:pci-dss
-  - urn:ngm:class:fips-140-3
   - urn:ngm:class:common-criteria
 relatedTo:
   - urn:ngm:class:cryptography
   - urn:ngm:class:zero-trust-architecture
   - urn:ngm:class:secure-element
-  - urn:ngm:class:key-management
   - urn:ngm:class:key-management
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---

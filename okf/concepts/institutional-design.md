@@ -17,7 +17,6 @@ requires:
 enables:
   - urn:ngm:class:decentralised-autonomous-organisation
   - urn:ngm:class:decentralised-governance
-  - urn:ngm:class:decentralised-autonomous-organisation
 bridgesTo:
   - urn:ngm:class:strategic-planning
 uses:
@@ -29,7 +28,6 @@ partOf:
 relatedTo:
   - urn:ngm:class:tokenomics
   - urn:ngm:class:standards-body
-  - urn:ngm:class:institutional-economics
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

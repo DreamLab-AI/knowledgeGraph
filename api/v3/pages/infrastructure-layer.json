@@ -44,8 +44,8 @@
         "label": "Edge Computing"
       },
       {
-        "id": "urn:ngm:class:hardware-abstraction-layer-hal",
-        "label": "Hardware Abstraction Layer (HAL)"
+        "id": "urn:ngm:class:hardware-abstraction-layer",
+        "label": "Hardware Abstraction Layer"
       },
       {
         "id": "urn:ngm:class:spatial-computing",
@@ -56,8 +56,8 @@
         "label": "Storage Layer"
       },
       {
-        "id": "urn:ngm:class:data-centers",
-        "label": "Data Centers"
+        "id": "urn:ngm:class:data-centre",
+        "label": "Data Centre"
       },
       {
         "id": "urn:ngm:class:spatial-computing-layer",
@@ -103,12 +103,7 @@
     "uses": [],
     "supports": [],
     "standardizedBy": [],
-    "partOf": [
-      {
-        "id": "urn:ngm:class:infrastructuredomain",
-        "label": "InfrastructureDomain"
-      }
-    ],
+    "partOf": [],
     "relatedTo": []
   },
   "inferredSuperClasses": [
@@ -156,8 +151,8 @@
         "label": "GPU Compute"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:quantum-computing",
@@ -208,6 +203,10 @@
         "label": "Distributed Collaboration"
       },
       {
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
+      },
+      {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
       },
@@ -216,16 +215,12 @@
         "label": "Spatial Computing"
       },
       {
+        "id": "urn:ngm:class:technology-ecosystem",
+        "label": "Technology Ecosystem"
+      },
+      {
         "id": "urn:ngm:class:autonomous-system",
         "label": "Autonomous System"
-      },
-      {
-        "id": "urn:ngm:class:decision-support",
-        "label": "Decision Support"
-      },
-      {
-        "id": "urn:ngm:class:intelligent-automation",
-        "label": "Intelligent Automation"
       }
     ],
     "contrastsWith": [
@@ -260,6 +255,12 @@
         "label": "Telecollaboration"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:fault-tolerance",
@@ -280,8 +281,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -306,16 +307,16 @@
         "label": "Edge Computing"
       },
       {
-        "id": "urn:ngm:class:microservices",
-        "label": "Microservices"
+        "id": "urn:ngm:class:infra-computing-and-cloud",
+        "label": "Computing and Cloud"
       },
       {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
+        "id": "urn:ngm:class:infrastructure-as-code",
+        "label": "Infrastructure as Code"
       },
       {
-        "id": "urn:ngm:class:ai-technique",
-        "label": "AI Technique"
+        "id": "urn:ngm:class:kubernetes",
+        "label": "Kubernetes"
       }
     ]
   },
@@ -365,8 +366,8 @@
       "label": "Edge Computing"
     },
     {
-      "slug": "hardware-abstraction-layer-hal",
-      "label": "Hardware Abstraction Layer (HAL)"
+      "slug": "hardware-abstraction-layer",
+      "label": "Hardware Abstraction Layer"
     },
     {
       "slug": "infrastructure",
@@ -394,6 +395,10 @@
     }
   ],
   "backlinks": [
+    {
+      "slug": "3-d-gaussian-splatting",
+      "label": "3D Gaussian Splatting"
+    },
     {
       "slug": "ai-scrapers",
       "label": "AI Scrapers"
@@ -431,8 +436,8 @@
       "label": "DVC"
     },
     {
-      "slug": "distributed-ledger-technology-dlt",
-      "label": "Distributed Ledger Technology (DLT)"
+      "slug": "distributed-ledger",
+      "label": "Distributed Ledger"
     },
     {
       "slug": "etsi-domain-infrastructure",
@@ -447,10 +452,6 @@
       "label": "Edge Computing"
     },
     {
-      "slug": "gaussian-splatting",
-      "label": "Gaussian Splatting"
-    },
-    {
       "slug": "gazebo-simulator",
       "label": "Gazebo Simulator"
     },
@@ -459,12 +460,12 @@
       "label": "Green Blockchain Initiatives"
     },
     {
-      "slug": "hardware-abstraction-layer-hal",
-      "label": "Hardware Abstraction Layer (HAL)"
+      "slug": "hardware-abstraction-layer",
+      "label": "Hardware Abstraction Layer"
     },
     {
-      "slug": "identity-management-system",
-      "label": "Identity Management System"
+      "slug": "identity-management",
+      "label": "Identity Management"
     },
     {
       "slug": "identity-provider",
@@ -511,8 +512,8 @@
       "label": "Regulatory Reporting"
     },
     {
-      "slug": "retrieval-augmented-generation-rag",
-      "label": "Retrieval Augmented Generation - RAG"
+      "slug": "retrieval-augmented-generation",
+      "label": "retrieval-augmented generation"
     },
     {
       "slug": "semantic-search",

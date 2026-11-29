@@ -89,8 +89,8 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:peer-to-peer-network",
@@ -153,6 +153,10 @@
         "label": "Distributed Ledger"
       },
       {
+        "id": "urn:ngm:class:fault-tolerance",
+        "label": "Fault Tolerance"
+      },
+      {
         "id": "urn:ngm:class:message-passing",
         "label": "Message Passing"
       },
@@ -163,10 +167,6 @@
       {
         "id": "urn:ngm:class:replication",
         "label": "Replication"
-      },
-      {
-        "id": "urn:ngm:class:cloud-infrastructure",
-        "label": "Cloud Infrastructure"
       }
     ],
     "requires": [
@@ -191,16 +191,16 @@
         "label": "Network Protocol"
       },
       {
+        "id": "urn:ngm:class:time-synchronisation",
+        "label": "Clock Synchronisation"
+      },
+      {
         "id": "urn:ngm:class:data-centre",
         "label": "Data Center"
       },
       {
         "id": "urn:ngm:class:hardware",
         "label": "Hardware"
-      },
-      {
-        "id": "urn:ngm:class:operating-system",
-        "label": "Operating System"
       }
     ],
     "enables": [
@@ -279,6 +279,10 @@
         "label": "Unstructured Overlay Network"
       },
       {
+        "id": "urn:ngm:class:centralised-computing",
+        "label": "Centralised Computing"
+      },
+      {
         "id": "urn:ngm:class:centralised-system",
         "label": "Centralised System"
       },
@@ -309,20 +313,20 @@
         "label": "Decentralised Autonomous Organisation"
       },
       {
+        "id": "urn:ngm:class:decentralised-governance",
+        "label": "Decentralised Governance"
+      },
+      {
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
+      },
+      {
         "id": "urn:ngm:class:federated-learning",
         "label": "Federated Learning"
       },
       {
         "id": "urn:ngm:class:data",
         "label": "Data"
-      },
-      {
-        "id": "urn:ngm:class:governance",
-        "label": "Governance"
-      },
-      {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
       }
     ],
     "uses": [
@@ -339,12 +343,20 @@
         "label": "XOR Metric"
       },
       {
+        "id": "urn:ngm:class:consensus-algorithm",
+        "label": "Consensus Algorithm"
+      },
+      {
         "id": "urn:ngm:class:distributed-hash-table",
         "label": "Distributed Hash Table"
       },
       {
         "id": "urn:ngm:class:gossip-protocol",
         "label": "Gossip Protocol"
+      },
+      {
+        "id": "urn:ngm:class:leader-election",
+        "label": "Leader Election"
       },
       {
         "id": "urn:ngm:class:load-balancing",
@@ -365,16 +377,24 @@
         "label": "Filecoin"
       },
       {
+        "id": "urn:ngm:class:edge-computing",
+        "label": "Edge Computing"
+      },
+      {
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
+      },
+      {
+        "id": "urn:ngm:class:stream-processing",
+        "label": "Stream Processing"
+      },
+      {
         "id": "urn:ngm:class:fault-tolerance",
         "label": "Fault Tolerance"
       },
       {
         "id": "urn:ngm:class:high-availability",
         "label": "High Availability"
-      },
-      {
-        "id": "urn:ngm:class:scalability",
-        "label": "Scalability"
       }
     ],
     "standardizedBy": [
@@ -383,8 +403,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -415,25 +435,29 @@
         "label": "Sybil Attack"
       },
       {
-        "id": "urn:ngm:class:service-mesh",
-        "label": "Service Mesh"
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
       },
       {
-        "id": "urn:ngm:class:sharding",
-        "label": "Sharding"
+        "id": "urn:ngm:class:cloud-computing",
+        "label": "Cloud Computing"
       },
       {
-        "id": "urn:ngm:class:compute-infrastructure",
-        "label": "Compute Infrastructure"
+        "id": "urn:ngm:class:digital-infrastructure",
+        "label": "Digital Infrastructure"
       },
       {
-        "id": "urn:ngm:class:data-management",
-        "label": "Data Management"
+        "id": "urn:ngm:class:distributed-computing",
+        "label": "Distributed Computing"
       }
     ]
   },
   "wikilinks": [],
   "backlinks": [
+    {
+      "slug": "consistency-protocols",
+      "label": "Consistency Protocols"
+    },
     {
       "slug": "storage-infrastructure",
       "label": "Storage Infrastructure"

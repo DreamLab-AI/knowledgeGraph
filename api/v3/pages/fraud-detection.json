@@ -80,8 +80,8 @@
         "label": "Threat Intelligence"
       },
       {
-        "id": "urn:ngm:class:intrusion-detection-systems",
-        "label": "Intrusion Detection Systems"
+        "id": "urn:ngm:class:intrusion-detection",
+        "label": "Intrusion Detection"
       }
     ],
     "bridgesTo": [
@@ -120,16 +120,8 @@
         "label": "Anomaly Detection"
       },
       {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
-      },
-      {
         "id": "urn:ngm:class:behavioural-biometrics",
         "label": "Behavioural Biometrics"
-      },
-      {
-        "id": "urn:ngm:class:stream-processing",
-        "label": "Data Stream Processing"
       }
     ],
     "supports": [],
@@ -246,8 +238,8 @@
         "label": "AI Infrastructure"
       },
       {
-        "id": "urn:ngm:class:optimisation-algorithm",
-        "label": "Optimisation Algorithm"
+        "id": "urn:ngm:class:neural-network-architecture",
+        "label": "Neural Network Architecture"
       }
     ],
     "enables": [
@@ -256,8 +248,8 @@
         "label": "Cybersecurity"
       },
       {
-        "id": "urn:ngm:class:intrusion-detection-system",
-        "label": "Intrusion Detection System"
+        "id": "urn:ngm:class:intrusion-detection",
+        "label": "Intrusion Detection"
       },
       {
         "id": "urn:ngm:class:model-monitoring",
@@ -426,8 +418,8 @@
         "label": "LSTM"
       },
       {
-        "id": "urn:ngm:class:normalising-flows",
-        "label": "Normalising Flows"
+        "id": "urn:ngm:class:normalising-flow",
+        "label": "Normalising Flow"
       },
       {
         "id": "urn:ngm:class:pattern-recognition",
@@ -478,8 +470,8 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -562,6 +554,10 @@
       "label": "Compliance Monitoring"
     },
     {
+      "slug": "credit-scoring",
+      "label": "Credit Scoring"
+    },
+    {
       "slug": "decision-engine",
       "label": "Decision Engine"
     },
@@ -574,6 +570,10 @@
       "label": "Identity Graph"
     },
     {
+      "slug": "onboarding",
+      "label": "Onboarding"
+    },
+    {
       "slug": "quantexa",
       "label": "Quantexa"
     },
@@ -582,8 +582,12 @@
       "label": "Reputation Data"
     },
     {
-      "slug": "variational-autoencoders",
-      "label": "Variational Autoencoders"
+      "slug": "statistical-decision-theory",
+      "label": "Statistical Decision Theory"
+    },
+    {
+      "slug": "variational-autoencoder",
+      "label": "Variational Autoencoder"
     },
     {
       "slug": "x402-and-l402-payment-protocols",

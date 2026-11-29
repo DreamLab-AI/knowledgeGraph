@@ -4,7 +4,7 @@ type: Class
 title: Ethics & Law Layer
 resource: urn:ngm:class:ethics-and-law-layer
 domain: artificial-intelligence
-description: Framework layer defining norms, rights, and regulations for responsible conduct in metaverse environments through compliance mechanisms, ical AI governance, and legal frameworks.
+description: The Ethics & Law Layer is the governance stratum of a software architecture in which ethical principles, legal obligations and organisational policy are implemented as runtime components rather than applied only through review before deployment or audit afterwards. It typically comprises a policy engine, a machine-readable map of legal obligations, rights-handling workflows, tamper-evident audit l
 maturity: established
 quality: 0.35
 is-a:
@@ -14,9 +14,7 @@ hasPart:
   - urn:ngm:class:ethical-ai
   - urn:ngm:class:digital-rights-management
   - urn:ngm:class:compliance-framework
-  - urn:ngm:class:ethical-ai
   - urn:ngm:class:legal-regulation-schema
-  - urn:ngm:class:digital-rights-management
   - urn:ngm:class:policy-engine
   - urn:ngm:class:audit-logging
   - urn:ngm:class:identity-management
@@ -56,7 +54,7 @@ uses:
   - urn:ngm:class:audit-logging
   - urn:ngm:class:identity-management
   - urn:ngm:class:risk-management
-  - urn:ngm:class:algorithmic-impact-assessment
+  - urn:ngm:class:ai-impact-assessment
 supports:
   - urn:ngm:class:ai-safety
   - urn:ngm:class:fairness
@@ -82,9 +80,9 @@ relatedTo:
   - urn:ngm:class:digital-rights
   - urn:ngm:class:value-alignment
   - urn:ngm:class:trustworthy-ai
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:23:26Z"}
 ---
 
 # Ethics & Law Layer
 
-Framework layer defining norms, rights, and regulations for responsible conduct in metaverse environments through compliance mechanisms, ical AI governance, and legal frameworks.
+The Ethics & Law Layer is the governance stratum of a software architecture in which ethical principles, legal obligations and organisational policy are implemented as runtime components rather than applied only through review before deployment or audit afterwards. It typically comprises a policy engine, a machine-readable map of legal obligations, rights-handling workflows, tamper-evident audit logging and identity management, and it sits as middleware between applications and the systems they invoke.

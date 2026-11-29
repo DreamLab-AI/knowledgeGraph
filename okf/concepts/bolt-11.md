@@ -27,7 +27,7 @@ contrastsWith:
   - urn:ngm:class:on-chain-transaction
 bridgesTo:
   - urn:ngm:class:finance
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:bolt-12
 uses:
   - urn:ngm:class:secp256k1
@@ -36,7 +36,7 @@ supports:
   - urn:ngm:class:point-of-sale
   - urn:ngm:class:qr-code
 standardizedBy:
-  - urn:ngm:class:lightning-network-specification
+  - urn:ngm:class:bolt-specifications
 partOf:
   - urn:ngm:class:lightning-network
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}

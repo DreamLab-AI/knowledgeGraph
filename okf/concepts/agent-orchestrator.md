@@ -3,12 +3,12 @@ okf_version: "0.2"
 type: Class
 title: Agent Orchestrator
 resource: urn:ngm:class:agent-orchestrator
-domain: ai
-description: An Agent Orchestrator is the directive control component of a multi-agent architecture that decomposes high-level goals into directed acyclic graphs of sub-tasks, selects and dispatches those tasks to specialised sub-agents via a structured Agent Communication Protocol, monitors execution state, resolves inter-task data dependencies, handles timeouts and failures through retry or fallback logic, a
+domain: artificial-intelligence
+description: An agent orchestrator is the coordinating component of a multi-agent system. It receives a goal, breaks it into sub-tasks, assigns each to a suitable specialised agent or tool, tracks progress, checks and combines the results, and handles failures and escalation. In current practice the orchestrator is usually itself driven by a large language model that plans at run time, in contrast to classical
 maturity: emerging
 quality: 0.91
 is-a:
-  - urn:ngm:class:ai-agent-system
+  - urn:ngm:class:ai-agent
   - urn:ngm:class:intelligent-system
 hasPart:
   - urn:ngm:class:task-decomposition
@@ -53,16 +53,16 @@ standardizedBy:
   - urn:ngm:class:agent-to-agent-protocol
 relatedTo:
   - urn:ngm:class:coordination-mechanisms
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:workflow-engine
   - urn:ngm:class:bdi-architecture
   - urn:ngm:class:agent-frameworks
   - urn:ngm:class:agent-to-agent-protocol
   - urn:ngm:class:fipa-acl
   - urn:ngm:class:agentic-ai
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:30:00Z"}
 ---
 
 # Agent Orchestrator
 
-An Agent Orchestrator is the directive control component of a multi-agent architecture that decomposes high-level goals into directed acyclic graphs of sub-tasks, selects and dispatches those tasks to specialised sub-agents via a structured Agent Communication Protocol, monitors execution state, resolves inter-task data dependencies, handles timeouts and failures through retry or fallback logic, and assembles partial results into coherent outputs — operating atop an Agent Runtime that manages the lifecycle of individual agents and providing the coordination hub that transforms a pool of autonomous agents into a collaborative system capable of accomplishing complex, long-horizon objectives.
+An agent orchestrator is the coordinating component of a multi-agent system. It receives a goal, breaks it into sub-tasks, assigns each to a suitable specialised agent or tool, tracks progress, checks and combines the results, and handles failures and escalation. In current practice the orchestrator is usually itself driven by a large language model that plans at run time, in contrast to classical workflow engines that execute a fixed, hand-authored process.

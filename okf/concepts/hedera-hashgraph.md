@@ -8,7 +8,7 @@ description: Hedera is a public distributed ledger that uses the hashgraph conse
 maturity: established
 quality: 0.6
 is-a:
-  - urn:ngm:class:distributed-ledger-technology
+  - urn:ngm:class:distributed-ledger
 requires:
   - urn:ngm:class:consensus-algorithm
   - urn:ngm:class:byzantine-fault-tolerance

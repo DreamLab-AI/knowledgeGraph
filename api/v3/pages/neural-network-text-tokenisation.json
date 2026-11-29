@@ -8,13 +8,14 @@
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
-    "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a"
+    "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "The process of segmenting text into discrete units (tokens) \u2014 characters, subwords, or words \u2014 that serve as the atomic inputs to neural network language models, directly determining vocabulary size, out-of-vocabulary handling, and downstream model performance.",
+  "definition": "Neural network text tokenisation is the step that converts raw text into a sequence of discrete units, called tokens, drawn from a fixed vocabulary, so that a neural language model can map each unit to an integer index and an embedding vector. Tokens may be characters, subwords, words or bytes. The chosen scheme determines vocabulary size, the handling of unseen words, sequence length and, through them, a model's cost and behaviour across languages.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-technique",
@@ -29,10 +30,6 @@
       {
         "id": "urn:ngm:class:byte-pair-encoding",
         "label": "Byte Pair Encoding"
-      },
-      {
-        "id": "urn:ngm:class:subword-tokenisation",
-        "label": "WordPiece Tokenisation"
       },
       {
         "id": "urn:ngm:class:subword-tokenisation",
@@ -109,10 +106,6 @@
       {
         "id": "urn:ngm:class:asset-tokenisation",
         "label": "Digital Asset Tokenisation"
-      },
-      {
-        "id": "urn:ngm:class:asset-tokenisation",
-        "label": "Digital Asset Tokenisation"
       }
     ],
     "uses": [
@@ -123,10 +116,6 @@
       {
         "id": "urn:ngm:class:embedding-layer",
         "label": "Embedding Layer"
-      },
-      {
-        "id": "urn:ngm:class:language-model",
-        "label": "Statistical Language Model"
       },
       {
         "id": "urn:ngm:class:language-model",
@@ -276,10 +265,6 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
       },
@@ -303,10 +288,97 @@
       "label": "ArtificialIntelligenceDomain"
     }
   ],
-  "backlinks": [],
+  "backlinks": [
+    {
+      "slug": "word2vec",
+      "label": "Word2Vec"
+    }
+  ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2112.10508"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1508.07909"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://research.google/pubs/japanese-and-korean-voice-search/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1804.10959"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1808.06226"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1810.04805"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://github.com/openai/tiktoken"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2407.21783"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2408.00118"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2305.15425"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2412.09871"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2105.13626"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2103.06874"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2503.13423"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2405.05417"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://web.stanford.edu/~jurafsky/slp3/"
+    }
+  ]
 }

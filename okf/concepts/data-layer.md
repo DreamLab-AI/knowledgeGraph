@@ -4,7 +4,7 @@ type: Class
 title: Data Layer
 resource: urn:ngm:class:data-layer
 domain: infrastructure
-description: Data Layer is the architectural tier within a layered, n-tier, hexagonal, or modular system responsible for the durable persistence, transactional integrity, indexed retrieval, replication, and abstraction of stateful data — encompassing both the enterprise-architecture sense (the data access lay...
+description: Data Layer is the tier of a layered software architecture that handles durable storage, retrieval and consistency of application state, sitting beneath the domain or business logic layer and hiding the storage technology from it. In enterprise software it is also called the data access or data source layer; in modular blockchain stacks the comparable tier is the data availability layer, which is a
 maturity: established
 quality: 0.53
 is-a:
@@ -24,8 +24,6 @@ hasPart:
   - urn:ngm:class:query-processor
   - urn:ngm:class:schema-registry
   - urn:ngm:class:database-engine
-  - urn:ngm:class:on-chain-data-indexing
-  - urn:ngm:class:replication
   - urn:ngm:class:object-relational-mapper
   - urn:ngm:class:connection-pool
 requires:
@@ -35,7 +33,6 @@ requires:
   - urn:ngm:class:consensus-protocol
   - urn:ngm:class:network-layer
   - urn:ngm:class:storage-medium
-  - urn:ngm:class:backup-and-recovery
 enables:
   - urn:ngm:class:acid-properties
   - urn:ngm:class:data-availability
@@ -46,9 +43,6 @@ enables:
   - urn:ngm:class:retrieval-augmented-generation
   - urn:ngm:class:rollup
   - urn:ngm:class:semantic-query
-  - urn:ngm:class:horizontal-scalability
-  - urn:ngm:class:persistence
-  - urn:ngm:class:rollup
 dependsOn:
   - urn:ngm:class:physical-layer
   - urn:ngm:class:network-layer
@@ -84,6 +78,7 @@ uses:
   - urn:ngm:class:jdbc
   - urn:ngm:class:odbc
   - urn:ngm:class:orm-frameworks
+  - urn:ngm:class:database
 supports:
   - urn:ngm:class:business-logic-layer
   - urn:ngm:class:domain-model
@@ -96,11 +91,9 @@ standardizedBy:
   - urn:ngm:class:celestia
   - urn:ngm:class:eip-4844
   - urn:ngm:class:iso-iec-9075
-  - urn:ngm:class:iso-iec-9075
   - urn:ngm:class:jdbc-specification
   - urn:ngm:class:odbc-specification
   - urn:ngm:class:jpa-specification
-  - urn:ngm:class:celestia
   - urn:ngm:class:cidr-architecture
 relatedTo:
   - urn:ngm:class:avail
@@ -113,9 +106,10 @@ relatedTo:
   - urn:ngm:class:knowledge-graph
   - urn:ngm:class:clean-architecture
   - urn:ngm:class:eigenda
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:data-storage-layer
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:45:00Z"}
 ---
 
 # Data Layer
 
-Data Layer is the architectural tier within a layered, n-tier, hexagonal, or modular system responsible for the durable persistence, transactional integrity, indexed retrieval, replication, and abstraction of stateful data — encompassing both the enterprise-architecture sense (the data access lay...
+Data Layer is the tier of a layered software architecture that handles durable storage, retrieval and consistency of application state, sitting beneath the domain or business logic layer and hiding the storage technology from it. In enterprise software it is also called the data access or data source layer; in modular blockchain stacks the comparable tier is the data availability layer, which is a separate concept.

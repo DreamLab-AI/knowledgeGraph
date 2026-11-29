@@ -16,7 +16,6 @@ enables:
   - urn:ngm:class:byzantine-fault-tolerance
   - urn:ngm:class:blockchain-consensus
   - urn:ngm:class:deterministic-finality
-  - urn:ngm:class:consensus-mechanism
 implements:
   - urn:ngm:class:consensus-mechanism
 contrastsWith:

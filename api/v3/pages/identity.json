@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Identity is the complete, verifiable representation of a principal \u2014 person, organisation, device, or agent \u2014 within a digital system, constituted by a set of attributes, credentials, and cryptographically anchored claims that distinguish that principal from all others. Digital identity underpins authentication, authorisation, and accountability across networked systems, and increasingly extends to self-sovereign, decentralised forms in which control of the identity record rests with the subject rather than a centralised authority. In spatial computing and metaverse contexts, identity further encompasses persistent avatars, reputational history, and cross-platform portability anchored to decentralised identifiers (DIDs). The coherent management of identity is the foundation upon which access control, trust hierarchies, and privacy-preserving interactions are built.",
+  "definition": "Identity, in computing, is the set of attributes, identifiers and credentials by which a person, organisation, device or software agent is recognised within a digital system and distinguished from every other principal. It is the anchor for authentication, authorisation and accountability. Identity systems range from centralised directories through federated single sign-on to wallet-based decentralised models in which the subject holds the credentials and presents them selectively to those who need to verify them.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:infra-security-and-identity",
@@ -34,10 +34,6 @@
       {
         "id": "urn:ngm:class:decentralised-identifier",
         "label": "Decentralised Identifier"
-      },
-      {
-        "id": "urn:ngm:class:verifiable-credential-standard",
-        "label": "Credential"
       },
       {
         "id": "urn:ngm:class:verifiable-claim",
@@ -128,7 +124,7 @@
     "supports": [],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:w3-c-did-core",
+        "id": "urn:ngm:class:w3-c-did",
         "label": "W3C DID Core"
       },
       {
@@ -149,10 +145,6 @@
       {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
-      },
-      {
-        "id": "urn:ngm:class:reputation-system",
-        "label": "Reputation"
       },
       {
         "id": "urn:ngm:class:reputation-system",
@@ -261,6 +253,10 @@
         "label": "Distributed Collaboration"
       },
       {
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
+      },
+      {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
       },
@@ -269,16 +265,12 @@
         "label": "Spatial Computing"
       },
       {
+        "id": "urn:ngm:class:technology-ecosystem",
+        "label": "Technology Ecosystem"
+      },
+      {
         "id": "urn:ngm:class:autonomous-system",
         "label": "Autonomous System"
-      },
-      {
-        "id": "urn:ngm:class:decision-support",
-        "label": "Decision Support"
-      },
-      {
-        "id": "urn:ngm:class:intelligent-automation",
-        "label": "Intelligent Automation"
       }
     ],
     "contrastsWith": [
@@ -321,6 +313,10 @@
       {
         "id": "urn:ngm:class:digital-certificate",
         "label": "Digital Certificate"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -343,8 +339,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -369,16 +365,16 @@
         "label": "Edge Computing"
       },
       {
-        "id": "urn:ngm:class:microservices",
-        "label": "Microservices"
+        "id": "urn:ngm:class:infra-computing-and-cloud",
+        "label": "Computing and Cloud"
       },
       {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
+        "id": "urn:ngm:class:infrastructure-as-code",
+        "label": "Infrastructure as Code"
       },
       {
-        "id": "urn:ngm:class:ai-technique",
-        "label": "AI Technique"
+        "id": "urn:ngm:class:kubernetes",
+        "label": "Kubernetes"
       }
     ]
   },
@@ -410,8 +406,8 @@
       "label": "Distributed Identity"
     },
     {
-      "slug": "ethereum-name-service",
-      "label": "Ethereum Name Service"
+      "slug": "ens",
+      "label": "ens"
     },
     {
       "slug": "hyperledger-indy",
@@ -442,5 +438,87 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/did-core/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.w3.org/TR/"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/vc-data-model-2.0/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.w3.org/news/2025/the-verifiable-credentials-2-0-family-of-specifications-is-now-a-w3c-recommendation/"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://openid.net/specs/openid-4-verifiable-presentations-1_0.html"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://openid.net/openid-for-verifiable-credential-issuance-1-final-specification-approved/"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://openid.net/specs/openid4vc-high-assurance-interoperability-profile-1_0-final.xml"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/digital-credentials/"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://csrc.nist.gov/pubs/sp/800/63/4/final"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.openideurope.eu/digital-identity/eudi-wallet-timeline/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.intesa.it/en/eidas-2-0-implementing-acts-where-we-stand-and-what-changes-for-businesses/"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://www.legislation.gov.uk/ukpga/2025/18/part/2"
+    },
+    {
+      "id": "13",
+      "rel": "standard",
+      "resource": "https://www.gov.uk/government/publications/uk-digital-verification-services-trust-framework-1-0"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.nist.gov/news-events/news/2026/02/new-concept-paper-identity-and-authority-software-agents"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.nist.gov/blogs/cybersecurity-insights/back-future-why-agentic-ai-needs-strong-identity-foundation"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://startwithidentity.com/reports/agent-identity-standards-map-2026/"
+    }
+  ]
 }

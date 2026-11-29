@@ -146,11 +146,6 @@
       "slug": "robo-actuation-and-control"
     },
     {
-      "id": "urn:ngm:class:technology-domain",
-      "label": "Technology Domain",
-      "slug": "technology-domain"
-    },
-    {
       "id": "urn:ngm:class:robotics",
       "label": "Robotics",
       "slug": "robotics"
@@ -207,6 +202,14 @@
         "label": "Force Control"
       },
       {
+        "id": "urn:ngm:class:in-hand-manipulation",
+        "label": "In-Hand Manipulation"
+      },
+      {
+        "id": "urn:ngm:class:motion-planning",
+        "label": "Motion Planning"
+      },
+      {
         "id": "urn:ngm:class:trajectory-generation",
         "label": "Trajectory Generation"
       },
@@ -221,20 +224,16 @@
       {
         "id": "urn:ngm:class:manipulator",
         "label": "Manipulator"
-      },
-      {
-        "id": "urn:ngm:class:mobile-robot",
-        "label": "Mobile Robot"
-      },
-      {
-        "id": "urn:ngm:class:robot-control",
-        "label": "Robot Control"
       }
     ],
     "requires": [
       {
         "id": "urn:ngm:class:collision-detection",
         "label": "Collision Detection"
+      },
+      {
+        "id": "urn:ngm:class:contact-mechanics",
+        "label": "Contact Mechanics"
       },
       {
         "id": "urn:ngm:class:inverse-kinematics",
@@ -245,30 +244,38 @@
         "label": "Motion Planning"
       },
       {
+        "id": "urn:ngm:class:perception",
+        "label": "Perception"
+      },
+      {
         "id": "urn:ngm:class:pose-estimation",
         "label": "Object Pose Estimation"
       },
       {
-        "id": "urn:ngm:class:actuators",
-        "label": "Actuators"
+        "id": "urn:ngm:class:robotics-perception",
+        "label": "Robotics Perception"
       },
       {
-        "id": "urn:ngm:class:control-system",
-        "label": "Control System"
-      },
-      {
-        "id": "urn:ngm:class:kinematics",
-        "label": "Kinematics"
-      },
-      {
-        "id": "urn:ngm:class:sensors",
-        "label": "Sensors"
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
       }
     ],
     "enables": [
       {
         "id": "urn:ngm:class:assembly-automation",
         "label": "Assembly Automation"
+      },
+      {
+        "id": "urn:ngm:class:human-robot-interaction",
+        "label": "Human Robot Interaction"
+      },
+      {
+        "id": "urn:ngm:class:robot-learning",
+        "label": "Robot Learning"
+      },
+      {
+        "id": "urn:ngm:class:robotic-grasping",
+        "label": "Robotic Grasping"
       },
       {
         "id": "urn:ngm:class:surgical-robotics",
@@ -279,27 +286,23 @@
         "label": "Teleoperation"
       },
       {
+        "id": "urn:ngm:class:warehouse-automation",
+        "label": "Warehouse Automation"
+      },
+      {
         "id": "urn:ngm:class:autonomous-manufacturing",
         "label": "Autonomous Manufacturing"
-      },
-      {
-        "id": "urn:ngm:class:humanoid-robotics",
-        "label": "Humanoid Robotics"
-      },
-      {
-        "id": "urn:ngm:class:industrial-automation",
-        "label": "IndustrialAutomation"
-      },
-      {
-        "id": "urn:ngm:class:precision-manufacturing",
-        "label": "Precision Engineering"
-      },
-      {
-        "id": "urn:ngm:class:smart-manufacturing",
-        "label": "Smart Manufacturing"
       }
     ],
     "dependsOn": [
+      {
+        "id": "urn:ngm:class:depth-sensing",
+        "label": "Depth Sensing"
+      },
+      {
+        "id": "urn:ngm:class:robot",
+        "label": "Robot"
+      },
       {
         "id": "urn:ngm:class:robot-dynamics",
         "label": "Robot Dynamics"
@@ -307,6 +310,10 @@
       {
         "id": "urn:ngm:class:robot-kinematics",
         "label": "Robot Kinematics"
+      },
+      {
+        "id": "urn:ngm:class:robotic-arm",
+        "label": "Robotic Arm"
       },
       {
         "id": "urn:ngm:class:sensor-fusion",
@@ -327,6 +334,10 @@
         "label": "Locomotion"
       },
       {
+        "id": "urn:ngm:class:robot-locomotion",
+        "label": "Robot Locomotion"
+      },
+      {
         "id": "urn:ngm:class:human-in-the-loop",
         "label": "Human in the Loop"
       },
@@ -343,6 +354,10 @@
       {
         "id": "urn:ngm:class:imitation-learning",
         "label": "Imitation Learning"
+      },
+      {
+        "id": "urn:ngm:class:perception",
+        "label": "Perception"
       },
       {
         "id": "urn:ngm:class:artificial-intelligence",
@@ -365,12 +380,8 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
-      },
-      {
-        "id": "urn:ngm:class:agents",
-        "label": "Intelligent Agents"
       }
     ],
     "uses": [
@@ -383,6 +394,18 @@
         "label": "Impedance Control"
       },
       {
+        "id": "urn:ngm:class:inverse-kinematics",
+        "label": "Inverse Kinematics"
+      },
+      {
+        "id": "urn:ngm:class:point-cloud-processing",
+        "label": "Point Cloud Processing"
+      },
+      {
+        "id": "urn:ngm:class:sensor-fusion",
+        "label": "Sensor Fusion"
+      },
+      {
         "id": "urn:ngm:class:tactile-sensing",
         "label": "Tactile Sensing"
       },
@@ -393,21 +416,17 @@
       {
         "id": "urn:ngm:class:robo-perception",
         "label": "Perception and Sensing"
-      },
-      {
-        "id": "urn:ngm:class:encoder",
-        "label": "Encoder"
-      },
-      {
-        "id": "urn:ngm:class:servo-motor",
-        "label": "Servo Motor"
-      },
-      {
-        "id": "urn:ngm:class:computer-vision",
-        "label": "Computer Vision"
       }
     ],
     "supports": [
+      {
+        "id": "urn:ngm:class:autonomous-robot",
+        "label": "Autonomous Robot"
+      },
+      {
+        "id": "urn:ngm:class:industrial-robot",
+        "label": "Industrial Robot"
+      },
       {
         "id": "urn:ngm:class:business-process-management",
         "label": "Business Process Management"
@@ -459,42 +478,42 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:bimanual-manipulation",
+        "label": "Bimanual Manipulation"
+      },
+      {
         "id": "urn:ngm:class:haptics",
         "label": "Haptics"
+      },
+      {
+        "id": "urn:ngm:class:industrial-manipulation",
+        "label": "Industrial Manipulation"
+      },
+      {
+        "id": "urn:ngm:class:object-manipulation",
+        "label": "Object Manipulation"
+      },
+      {
+        "id": "urn:ngm:class:reinforcement-learning",
+        "label": "Reinforcement Learning"
       },
       {
         "id": "urn:ngm:class:task-and-motion-planning",
         "label": "Task and Motion Planning"
       },
       {
+        "id": "urn:ngm:class:teleoperation",
+        "label": "Teleoperation"
+      },
+      {
         "id": "urn:ngm:class:artificial-intelligence",
         "label": "Artificial Intelligence"
-      },
-      {
-        "id": "urn:ngm:class:human-robot-interaction",
-        "label": "Human Robot Interaction"
-      },
-      {
-        "id": "urn:ngm:class:robot-kinematics",
-        "label": "Robot Kinematics"
-      },
-      {
-        "id": "urn:ngm:class:control-theory",
-        "label": "Control Theory"
-      },
-      {
-        "id": "urn:ngm:class:impedance-control",
-        "label": "Impedance Control"
-      },
-      {
-        "id": "urn:ngm:class:kinematics",
-        "label": "Kinematics"
       }
     ]
   },

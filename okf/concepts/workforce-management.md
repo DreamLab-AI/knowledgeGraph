@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Workforce Management
 resource: urn:ngm:class:workforce-management
-domain: ai
+domain: artificial-intelligence
 description: Workforce Management (WFM) encompasses the integrated set of processes, technologies, and practices that organisations use to optimise employee productivity, schedule labour resources, track attendance and time, manage compliance with labour regulations, and forecast staffing requirements. Modern WFM systems combine real-time data on demand, skill availability, and operational constraints to gener
 maturity: established
 quality: 0.8
@@ -14,7 +14,7 @@ enables:
   - urn:ngm:class:customer-service-automation
 uses:
   - urn:ngm:class:machine-learning
-  - urn:ngm:class:automated-compliance
+  - urn:ngm:class:compliance-automation
 supports:
   - urn:ngm:class:ai-driven-workforce-displacement-registry
 relatedTo:

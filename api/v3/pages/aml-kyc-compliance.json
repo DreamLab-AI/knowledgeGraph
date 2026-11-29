@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "AML KYC Compliance is the composite regulatory and operational discipline by which obligated entities \u2014 banks, payment institutions, e-money issuers, brokers, insurers, accountants, lawyers, art dealers, casinos, real-estate agents, virtual-asset service providers (VASPs / crypto-asset service pr...",
+  "definition": "AML KYC Compliance is the compliance discipline by which a regulated firm, such as a bank, payment provider or crypto-asset service provider, prevents money laundering and terrorist financing: it identifies and verifies customers and their beneficial owners, assesses risk, screens against sanctions and politically exposed person lists, monitors transactions, and reports suspicious activity to a financial intelligence unit. It implements the FATF Recommendations, notably customer due diligence (Recommendation 10) and suspicious transaction reporting (Recommendation 20), and for crypto-assets Recommendation 15 on virtual asset service providers together with the travel rule of Recommendation 16, which must contend with the pseudonymity of blockchain addresses.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:bc-governance-and-regulation",
@@ -40,6 +40,10 @@
     {
       "id": "urn:ngm:class:anti-financial-crime-regime",
       "label": "Anti-Financial Crime Regime"
+    },
+    {
+      "id": "urn:ngm:class:blockchain-compliance",
+      "label": "Blockchain Compliance"
     }
   ],
   "entityType": "Class",
@@ -88,10 +92,6 @@
         "label": "Simplified Due Diligence"
       },
       {
-        "id": "urn:ngm:class:sanctions-screening",
-        "label": "PEP Screening"
-      },
-      {
         "id": "urn:ngm:class:adverse-media-screening",
         "label": "Adverse Media Screening"
       },
@@ -102,10 +102,6 @@
       {
         "id": "urn:ngm:class:source-of-wealth-verification",
         "label": "Source of Wealth Verification"
-      },
-      {
-        "id": "urn:ngm:class:travel-rule",
-        "label": "Travel Rule Compliance"
       }
     ],
     "requires": [
@@ -138,10 +134,6 @@
         "label": "Compliance Officer"
       },
       {
-        "id": "urn:ngm:class:audit-function",
-        "label": "Independent Audit Function"
-      },
-      {
         "id": "urn:ngm:class:staff-training-programme",
         "label": "Staff Training Programme"
       }
@@ -168,24 +160,12 @@
         "label": "Financial System Integrity"
       },
       {
-        "id": "urn:ngm:class:corporate-tax-compliance-framework",
-        "label": "Tax Evasion Detection"
-      },
-      {
-        "id": "urn:ngm:class:counter-terrorist-financing",
-        "label": "Terrorist Financing Disruption"
-      },
-      {
         "id": "urn:ngm:class:proceeds-of-crime-recovery",
         "label": "Proceeds of Crime Recovery"
       },
       {
         "id": "urn:ngm:class:vasp-market-access",
         "label": "VASP Market Access"
-      },
-      {
-        "id": "urn:ngm:class:correspondent-banking",
-        "label": "Banking Correspondent Relationships"
       },
       {
         "id": "urn:ngm:class:cross-border-payment-compliance",
@@ -262,10 +242,6 @@
       {
         "id": "urn:ngm:class:proceeds-of-crime-act-2002",
         "label": "Proceeds of Crime Act 2002"
-      },
-      {
-        "id": "urn:ngm:class:risk-based-approach",
-        "label": "Risk-Based Approach Methodology"
       }
     ],
     "contrastsWith": [
@@ -306,6 +282,10 @@
       {
         "id": "urn:ngm:class:infra-legal-and-regulatory",
         "label": "Legal and Regulatory"
+      },
+      {
+        "id": "urn:ngm:class:regulatory-technology",
+        "label": "Regulatory Technology"
       }
     ],
     "uses": [
@@ -334,10 +314,6 @@
         "label": "Verifiable Credential"
       },
       {
-        "id": "urn:ngm:class:identity-verification",
-        "label": "Electronic Identity Verification"
-      },
-      {
         "id": "urn:ngm:class:biometric-liveness-detection",
         "label": "Biometric Liveness Detection"
       },
@@ -352,10 +328,6 @@
       {
         "id": "urn:ngm:class:machine-learning-risk-scoring",
         "label": "Machine Learning Risk Scoring"
-      },
-      {
-        "id": "urn:ngm:class:sanctions-screening",
-        "label": "Sanctions Screening Engine"
       }
     ],
     "supports": [
@@ -366,10 +338,6 @@
       {
         "id": "urn:ngm:class:financial-inclusion",
         "label": "Financial Inclusion"
-      },
-      {
-        "id": "urn:ngm:class:licensing-requirements",
-        "label": "VASP Licensing"
       },
       {
         "id": "urn:ngm:class:licensing-requirements",
@@ -426,14 +394,6 @@
         "label": "W3C Verifiable Credentials Data Model"
       },
       {
-        "id": "urn:ngm:class:fatf-recommendations",
-        "label": "FATF Recommendation 15"
-      },
-      {
-        "id": "urn:ngm:class:fatf-travel-rule",
-        "label": "FATF Recommendation 16 Travel Rule"
-      },
-      {
         "id": "urn:ngm:class:eu-amlr-2024-1624",
         "label": "EU AMLR 2024/1624"
       },
@@ -448,14 +408,6 @@
       {
         "id": "urn:ngm:class:eccta-2023",
         "label": "ECCTA 2023"
-      },
-      {
-        "id": "urn:ngm:class:bank-secrecy-act",
-        "label": "Bank Secrecy Act 1970"
-      },
-      {
-        "id": "urn:ngm:class:iso-20022",
-        "label": "ISO 20022 Payment Messaging"
       },
       {
         "id": "urn:ngm:class:iso-iec-30107-3-pad",
@@ -493,8 +445,8 @@
         "label": "Jumio"
       },
       {
-        "id": "urn:ngm:class:mas",
-        "label": "MAS"
+        "id": "urn:ngm:class:multi-agent-system",
+        "label": "Multi-Agent System"
       },
       {
         "id": "urn:ngm:class:ofac",
@@ -535,6 +487,30 @@
       {
         "id": "urn:ngm:class:binance-settlement-2023",
         "label": "Binance Settlement 2023"
+      },
+      {
+        "id": "urn:ngm:class:know-your-customer",
+        "label": "Know Your Customer"
+      },
+      {
+        "id": "urn:ngm:class:anti-money-laundering",
+        "label": "Anti-Money Laundering"
+      },
+      {
+        "id": "urn:ngm:class:distributed-identity",
+        "label": "Distributed Identity"
+      },
+      {
+        "id": "urn:ngm:class:blockchain-analytics",
+        "label": "Blockchain Analytics"
+      },
+      {
+        "id": "urn:ngm:class:enterprise-token-standards",
+        "label": "Enterprise Token Standards"
+      },
+      {
+        "id": "urn:ngm:class:carbon-credit-tracking",
+        "label": "Carbon Credit Tracking"
       }
     ]
   },
@@ -635,8 +611,8 @@
         "label": "Risk Mitigation"
       },
       {
-        "id": "urn:ngm:class:interpretability",
-        "label": "Interpretability"
+        "id": "urn:ngm:class:anti-money-laundering",
+        "label": "Anti-Money Laundering"
       }
     ],
     "enables": [
@@ -653,6 +629,14 @@
         "label": "Compliance"
       },
       {
+        "id": "urn:ngm:class:institutional-adoption",
+        "label": "Institutional Adoption"
+      },
+      {
+        "id": "urn:ngm:class:regulatory-clarity",
+        "label": "Regulatory Clarity"
+      },
+      {
         "id": "urn:ngm:class:accountability",
         "label": "Accountability"
       },
@@ -663,17 +647,17 @@
       {
         "id": "urn:ngm:class:ai-regulation",
         "label": "AI Regulation"
-      },
-      {
-        "id": "urn:ngm:class:national-ai-strategy",
-        "label": "National AI Strategy"
-      },
-      {
-        "id": "urn:ngm:class:responsible-ai",
-        "label": "Responsible AI"
       }
     ],
     "dependsOn": [
+      {
+        "id": "urn:ngm:class:audit-trail",
+        "label": "Cryptographic Audit Trail"
+      },
+      {
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
+      },
       {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
@@ -713,6 +697,14 @@
         "label": "NIST Cybersecurity Framework"
       },
       {
+        "id": "urn:ngm:class:data-protection",
+        "label": "Data Protection"
+      },
+      {
+        "id": "urn:ngm:class:financial-regulation",
+        "label": "Financial Regulation"
+      },
+      {
         "id": "urn:ngm:class:ai-ethics",
         "label": "AI Ethics"
       },
@@ -723,17 +715,17 @@
       {
         "id": "urn:ngm:class:oecd-ai-principles",
         "label": "OECD AI Principles"
-      },
-      {
-        "id": "urn:ngm:class:value-alignment",
-        "label": "Value Alignment"
-      },
-      {
-        "id": "urn:ngm:class:iso-iec-23894",
-        "label": "ISO 23894"
       }
     ],
     "contrastsWith": [
+      {
+        "id": "urn:ngm:class:decentralised-finance",
+        "label": "Decentralised Finance"
+      },
+      {
+        "id": "urn:ngm:class:privacy-coin",
+        "label": "Privacy Coin"
+      },
       {
         "id": "urn:ngm:class:agentic-ai",
         "label": "Agentic AI"
@@ -741,6 +733,14 @@
       {
         "id": "urn:ngm:class:algorithmic-bias",
         "label": "Algorithmic Bias"
+      },
+      {
+        "id": "urn:ngm:class:centralised-database",
+        "label": "Centralised Database"
+      },
+      {
+        "id": "urn:ngm:class:traditional-financial-system",
+        "label": "Traditional Financial System"
       }
     ],
     "bridgesTo": [
@@ -757,24 +757,24 @@
         "label": "Supply Chain Risk Management"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:financial-crime-prevention",
+        "label": "Financial Crime Prevention"
       },
       {
-        "id": "urn:ngm:class:ai-energy-optimisation",
-        "label": "AI Energy Optimisation"
-      },
-      {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
+        "id": "urn:ngm:class:regulatory-compliance",
+        "label": "Regulatory Compliance"
       },
       {
         "id": "urn:ngm:class:telecollaboration",
         "label": "Telecollaboration"
       },
       {
-        "id": "urn:ngm:class:cybersecurity-risk-management",
-        "label": "Cybersecurity Risk Management"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
+      },
+      {
+        "id": "urn:ngm:class:ai-energy-optimisation",
+        "label": "AI Energy Optimisation"
       }
     ],
     "uses": [
@@ -803,12 +803,12 @@
         "label": "Threat Modelling"
       },
       {
-        "id": "urn:ngm:class:ai-impact-assessment",
-        "label": "AI Impact Assessment"
+        "id": "urn:ngm:class:blockchain-analytics",
+        "label": "Blockchain Analytics"
       },
       {
-        "id": "urn:ngm:class:interpretability",
-        "label": "Interpretability"
+        "id": "urn:ngm:class:decentralised-identity",
+        "label": "Decentralised Identity"
       }
     ],
     "supports": [
@@ -847,6 +847,14 @@
     ],
     "standardizedBy": [
       {
+        "id": "urn:ngm:class:bc-0484-markets-in-crypto-assets",
+        "label": "MiCA (Markets in Crypto-Assets)"
+      },
+      {
+        "id": "urn:ngm:class:fatf",
+        "label": "FATF (Financial Action Task Force)"
+      },
+      {
         "id": "urn:ngm:class:bletchley-declaration",
         "label": "Bletchley Declaration"
       },
@@ -855,7 +863,7 @@
         "label": "EU AI Act"
       },
       {
-        "id": "urn:ngm:class:g7-hiroshima-ai-process",
+        "id": "urn:ngm:class:hiroshima-ai-process",
         "label": "G7 Hiroshima AI Process"
       },
       {
@@ -869,10 +877,6 @@
       {
         "id": "urn:ngm:class:oecd-ai-principles",
         "label": "OECD AI Principles"
-      },
-      {
-        "id": "urn:ngm:class:iso-31000",
-        "label": "ISO 31000"
       }
     ],
     "partOf": [
@@ -903,6 +907,10 @@
         "label": "Regulatory Technology"
       },
       {
+        "id": "urn:ngm:class:ai-governance",
+        "label": "AI Governance"
+      },
+      {
         "id": "urn:ngm:class:ai-governance-framework",
         "label": "AI Governance Framework"
       },
@@ -911,16 +919,12 @@
         "label": "AI Risk Management"
       },
       {
+        "id": "urn:ngm:class:compliance",
+        "label": "Compliance"
+      },
+      {
         "id": "urn:ngm:class:data-protection",
         "label": "Data Protection"
-      },
-      {
-        "id": "urn:ngm:class:anti-money-laundering",
-        "label": "Anti-Money Laundering"
-      },
-      {
-        "id": "urn:ngm:class:know-your-customer",
-        "label": "Know Your Customer"
       }
     ]
   },
@@ -1298,7 +1302,7 @@
       "label": "Machine Learning Risk Scoring"
     },
     {
-      "slug": "mas",
+      "slug": "multi-agent-system",
       "label": "MAS"
     },
     {
@@ -1606,8 +1610,8 @@
       "label": "W3C Verifiable Credentials"
     },
     {
-      "slug": "w3-c-verifiable-credentials-data-model-v2-0",
-      "label": "W3C Verifiable Credentials Data Model v2.0"
+      "slug": "w-3-c-verifiable-credentials-data-model",
+      "label": "W3C Verifiable Credentials Data Model"
     },
     {
       "slug": "wise",
@@ -1660,6 +1664,14 @@
       "label": "Bitcoin Distribution"
     },
     {
+      "slug": "bitcoin-related-links",
+      "label": "Bitcoin related links"
+    },
+    {
+      "slug": "carbon-credit-tracking",
+      "label": "Carbon Credit Tracking"
+    },
+    {
       "slug": "central-bank-digital-currency",
       "label": "Central Bank Digital Currency"
     },
@@ -1680,16 +1692,24 @@
       "label": "Customs Trade Facilitation"
     },
     {
-      "slug": "decentralized-finance-de-fi",
-      "label": "Decentralized Finance (DeFi)"
+      "slug": "decentralised-finance",
+      "label": "decentralised finance"
     },
     {
       "slug": "digital-society-surveillance",
       "label": "Digital Society Surveillance"
     },
     {
+      "slug": "distributed-identity",
+      "label": "Distributed Identity"
+    },
+    {
       "slug": "economics",
       "label": "Economics"
+    },
+    {
+      "slug": "enterprise-token-standards",
+      "label": "Enterprise Token Standards"
     },
     {
       "slug": "fashion",
@@ -1720,8 +1740,8 @@
       "label": "Lightning Network"
     },
     {
-      "slug": "micropayments",
-      "label": "Micropayments"
+      "slug": "micropayment",
+      "label": "Micropayment"
     },
     {
       "slug": "model-control-protocols-like-mcp",
@@ -1752,36 +1772,12 @@
       "label": "Self Sovereign Identity"
     },
     {
-      "slug": "stable-coins",
-      "label": "Stable Coins"
-    },
-    {
-      "slug": "stable-coins",
-      "label": "Stable Coins"
-    },
-    {
-      "slug": "stable-coins",
-      "label": "Stable Coins"
-    },
-    {
-      "slug": "stable-coins",
-      "label": "Stable Coins"
-    },
-    {
       "slug": "stablecoin-regulation",
       "label": "Stablecoin Regulation"
     },
     {
-      "slug": "stablecoin-regulation",
-      "label": "Stablecoin Regulation"
-    },
-    {
-      "slug": "stablecoin-regulation",
-      "label": "Stablecoin Regulation"
-    },
-    {
-      "slug": "stablecoin-regulation",
-      "label": "Stablecoin Regulation"
+      "slug": "stablecoin",
+      "label": "Stablecoin"
     },
     {
       "slug": "travel-rule",
@@ -1804,5 +1800,207 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "fatf-va-vasp-guidance-2021",
+      "rel": "standard",
+      "resource": "https://www.fatf-gafi.org/content/dam/fatf-gafi/guidance/Updated-Guidance-VA-VASP.pdf.coredownload.inline.pdf"
+    },
+    {
+      "id": "fatf-virtual-assets",
+      "rel": "reference",
+      "resource": "https://www.fatf-gafi.org/en/topics/virtual-assets.html"
+    },
+    {
+      "id": "fatf-travel-rule-supervision",
+      "rel": "reference",
+      "resource": "https://www.fatf-gafi.org/content/dam/fatf-gafi/recommendations/Best-Practices-Travel-Rule-Supervision.pdf"
+    },
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://www.fatf-gafi.org/en/publications/Fatfrecommendations/Fatf-recommendations.html"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.fatf-gafi.org/en/publications/Fatfgeneral/outcomes-FATF-MONEYVAL-plenary-june-2025.html"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://www.fatf-gafi.org/content/dam/fatf-gafi/guidance/Guidance-on-Digital-Identity.pdf"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.fatf-gafi.org/content/dam/fatf-gafi/reports/Horizon%20Scan%20AI%20and%20Deepfakes.pdf.coredownload.inline.pdf"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.nationalcrimeagency.gov.uk/who-we-are/publications/786-sars-annual-report-2025/file"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.nationalcrimeagency.gov.uk/who-we-are/publications/747-sars-annual-report-2024/file"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://www.fatf-gafi.org/en/publications/Fatfrecommendations/update-Recommendation-16-payment-transparency-june-2025.html"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://amlcft.bnm.gov.my/media/gcsjfq3n/2025-targeted-upate-va-vasp-june-2025.pdf"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.fatf-gafi.org/content/fatf-gafi/en/publications/Fatfrecommendations/targeted-update-virtual-assets-vasps-2025.html"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.fatf-gafi.org/en/news/targeted-updated-va-vasps-2026.html"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.esma.europa.eu/sites/default/files/2026-04/ESMA75-113276571-1679_Statement_on_the_end_of_transitional_periods_under_MiCA.pdf"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.fca.org.uk/firms/new-regime-cryptoasset-regulation/printable/print"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.justice.gov/usao-wdwa/pr/binance-and-ceo-plead-guilty-federal-charges-4b-resolution"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://home.treasury.gov/news/press-releases/jy1925"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://statecraftencyclopedia.org/editions/2.0.46/entries/tornado-cash-designation-2022/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://tml.news/stories/tornado-cash-delisted-storm-retrial-2027/"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.justice.gov/usao-sdny/pr/founders-samourai-wallet-cryptocurrency-mixing-service-sentenced-five-and-four-years"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.amla.europa.eu/document/download/5aa923cc-eece-4cff-a9dd-4f687e88962b_en"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.amla.europa.eu/document/download/17839221-21b3-4420-8361-59866b0f699b_en?filename"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://rapidlei.com/lei-regulations/amlr/"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/news/identity-verification-is-making-the-uks-company-register-more-trustworthy"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/publications/offence-of-failure-to-prevent-fraud-introduced-by-eccta"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/consultations/reforming-anti-money-laundering-and-counter-terrorism-financing-supervision/outcome/reform-of-the-anti-money-laundering-and-counter-terrorism-financing-supervision-regime-consultation-response"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://www.fca.org.uk/firms/aml-supervisory-reform/printable/print"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://assets.publishing.service.gov.uk/media/6a33d34c6422bec01b117788/Powers_Consultation_Response.pdf"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://www.fincen.gov/news/news-releases/fincen-removes-beneficial-ownership-reporting-requirements-us-companies-and-us"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://www.austrac.gov.au/news-and-media/media-release/austrac-opens-enrolment-new-professions-next-step-aml-reforms"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://www.austrac.gov.au/news-and-media/article/newly-regulated-businesses-get-ready-reforms"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://www.justice.gov/usao-nj/pr/td-bank-pleads-guilty-bank-secrecy-act-and-money-laundering-conspiracy-violations-18b"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://www.justice.gov/archives/opa/speech/attorney-general-merrick-b-garland-delivers-remarks-announcing-td-banks-guilty-plea-bank"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://www.fca.org.uk/publication/final-notices/starling-bank-limited-2024.pdf"
+    },
+    {
+      "id": "32",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/eudi-regulation"
+    },
+    {
+      "id": "33",
+      "rel": "reference",
+      "resource": "https://www.legal500.com/intelligence/european-union/privacy/the-european-digital-identity-wallet-now-has-a-timetable-tasks-to-be-completed-by-december-2027"
+    },
+    {
+      "id": "34",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/vc-data-model-2.0/"
+    },
+    {
+      "id": "35",
+      "rel": "reference",
+      "resource": "https://lexisnexisrisk.com/en-us/business-services/press-room/2023/crime-compliance-costs"
+    },
+    {
+      "id": "36",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1080/25741292.2020.1725366"
+    },
+    {
+      "id": "37",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1093/jleo/ewp018"
+    }
+  ]
 }

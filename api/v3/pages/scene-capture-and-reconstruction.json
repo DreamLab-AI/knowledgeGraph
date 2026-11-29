@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Scene Capture and Reconstruction is a fundamental computer-vision and spatial-computing discipline concerned with recovering complete geometric, radiometric, and semantic representations of physical environments from sensor observations \u2014 primarily calibrated multi-view photographs, RGB-D frames,...",
+  "definition": "Scene capture and reconstruction is the recovery of a three-dimensional model of a real environment, including its geometry, appearance and sometimes semantics, from sensor observations such as overlapping photographs, video, depth frames or laser scans. It spans classical photogrammetry and multi-view stereo, learned depth estimation, and radiance-field methods such as neural radiance fields and 3D Gaussian splatting, and feeds mapping, heritage recording, visual effects, robotics and extended reality.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-technique",
@@ -32,10 +32,6 @@
     {
       "id": "urn:ngm:class:neural-rendering",
       "label": "Neural Rendering"
-    },
-    {
-      "id": "urn:ngm:class:spatial-computing-paradigm",
-      "label": "Spatial Computing Paradigm"
     },
     {
       "id": "urn:ngm:class:photogrammetry",
@@ -86,10 +82,6 @@
       {
         "id": "urn:ngm:class:mesh-extraction",
         "label": "Mesh Extraction"
-      },
-      {
-        "id": "urn:ngm:class:differentiable-rendering",
-        "label": "Differentiable Renderer"
       }
     ],
     "requires": [
@@ -192,7 +184,7 @@
         "label": "Differentiable Rendering"
       },
       {
-        "id": "urn:ngm:class:gaussian-splatting",
+        "id": "urn:ngm:class:3-d-gaussian-splatting",
         "label": "Gaussian Splatting Rasterisation"
       },
       {
@@ -206,14 +198,6 @@
       {
         "id": "urn:ngm:class:volume-rendering",
         "label": "Volume Rendering Integral"
-      },
-      {
-        "id": "urn:ngm:class:volume-rendering",
-        "label": "Volume Rendering Integral"
-      },
-      {
-        "id": "urn:ngm:class:gaussian-splatting",
-        "label": "Gaussian Splatting Rasterisation"
       },
       {
         "id": "urn:ngm:class:marching-cubes",
@@ -295,8 +279,8 @@
         "label": "Extended Reality (XR)"
       },
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
       },
       {
         "id": "urn:ngm:class:virtual-reality",
@@ -305,6 +289,10 @@
       {
         "id": "urn:ngm:class:3-d-content-pipeline",
         "label": "3DContentPipeline"
+      },
+      {
+        "id": "urn:ngm:class:extended-reality",
+        "label": "Extended Reality"
       }
     ],
     "standardizedBy": [
@@ -459,8 +447,8 @@
         "label": "Sensor Fusion"
       },
       {
-        "id": "urn:ngm:class:graphics-processing-unit",
-        "label": "Graphics Processing Unit"
+        "id": "urn:ngm:class:gpu",
+        "label": "GPU"
       },
       {
         "id": "urn:ngm:class:implicit-neural-representation",
@@ -493,8 +481,8 @@
         "label": "Augmented Reality"
       },
       {
-        "id": "urn:ngm:class:environmental-mapping",
-        "label": "Environmental Mapping"
+        "id": "urn:ngm:class:environment-mapping",
+        "label": "Environment Mapping"
       },
       {
         "id": "urn:ngm:class:point-cloud-generation",
@@ -519,8 +507,8 @@
         "label": "Ray Marching"
       },
       {
-        "id": "urn:ngm:class:camera-models",
-        "label": "Camera Models"
+        "id": "urn:ngm:class:camera-model",
+        "label": "Camera Model"
       },
       {
         "id": "urn:ngm:class:computer-vision-algorithms",
@@ -571,7 +559,7 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
@@ -621,8 +609,8 @@
         "label": "Volume Rendering"
       },
       {
-        "id": "urn:ngm:class:game-engine",
-        "label": "Game Engine"
+        "id": "urn:ngm:class:bundle-adjustment",
+        "label": "Bundle Adjustment"
       }
     ],
     "supports": [
@@ -669,10 +657,6 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
       },
@@ -693,8 +677,12 @@
         "label": "Point Cloud"
       },
       {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
+        "id": "urn:ngm:class:3-d-gaussian-splatting",
+        "label": "3D Gaussian Splatting"
+      },
+      {
+        "id": "urn:ngm:class:neural-radiance-field",
+        "label": "Neural Radiance Field"
       }
     ]
   },
@@ -1080,7 +1068,7 @@
       "label": "Procedural Generation"
     },
     {
-      "slug": "slam",
+      "slug": "simultaneous-localisation-and-mapping",
       "label": "SLAM"
     },
     {
@@ -1101,5 +1089,172 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://openaccess.thecvf.com/content_cvpr_2016/papers/Schonberger_Structure-From-Motion_Revisited_CVPR_2016_paper.pdf"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.microsoft.com/en-us/research/publication/kinectfusion-real-time-dense-surface-mapping-and-tracking/"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://phototour.cs.washington.edu/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://grail.cs.washington.edu/rome/"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1804.02505"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2003.08934"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2111.12077"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2304.06706"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2202.05263"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2201.05989"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2308.04131"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2106.10689"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/37402.37422"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2302.14859"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2403.17888"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2310.08528"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2311.12198"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2312.14132"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2406.09756"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://vgg-t.github.io/"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://cvpr.thecvf.com/Conferences/2025/News/Awards_Press"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://www.utsubo.com/blog/gaussian-splatting-guide"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/5646_ECCV_2024_paper.php"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://github.com/colmap/glomap"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://www.realityscan.com/news/realityscan-20-new-release-brings-powerful-new-features-to-a-rebranded-realitycapture?lang=en-US"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2302.04264"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://radiancefields.com/platforms/meta"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://www.khronos.org/news/press/gltf-gaussian-splatting-press-release"
+    },
+    {
+      "id": "29",
+      "rel": "standard",
+      "resource": "https://github.com/KhronosGroup/glTF/tree/main/extensions/2.0/Khronos/KHR_gaussian_splatting"
+    },
+    {
+      "id": "30",
+      "rel": "standard",
+      "resource": "https://aousd.org/blog/openusd-v26-03/"
+    },
+    {
+      "id": "31",
+      "rel": "standard",
+      "resource": "https://mpeg.expert/gsc/"
+    },
+    {
+      "id": "32",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2312.02126"
+    },
+    {
+      "id": "33",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2303.09553"
+    }
+  ]
 }

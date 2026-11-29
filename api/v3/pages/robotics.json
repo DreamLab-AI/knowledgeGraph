@@ -18,10 +18,6 @@
   "definition": "Robotics is the interdisciplinary field encompassing the design, construction, operation, and application of robots and automated systems.",
   "subClassOf": [
     {
-      "id": "urn:ngm:class:thing",
-      "label": "Thing"
-    },
-    {
       "id": "urn:ngm:class:automation",
       "label": "Automation"
     }
@@ -56,18 +52,18 @@
         "label": "Collaborative Robotics"
       },
       {
-        "id": "urn:ngm:class:humanoid-robots",
-        "label": "Humanoid Robots"
+        "id": "urn:ngm:class:humanoid-robot",
+        "label": "Humanoid Robot"
       },
       {
-        "id": "urn:ngm:class:industrial-robots",
-        "label": "Industrial Robots"
+        "id": "urn:ngm:class:industrial-robot",
+        "label": "Industrial Robot"
       }
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:actuators",
-        "label": "Actuators"
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
       },
       {
         "id": "urn:ngm:class:control-system",
@@ -110,10 +106,6 @@
       {
         "id": "urn:ngm:class:industrial-automation",
         "label": "Industrial Automation"
-      },
-      {
-        "id": "urn:ngm:class:precision-manufacturing",
-        "label": "Precision Engineering"
       }
     ],
     "dependsOn": [],
@@ -133,7 +125,7 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       }
     ],
@@ -151,7 +143,7 @@
         "label": "Machine Vision"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
@@ -228,14 +220,14 @@
         "label": "DevOps"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       }
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:sensors",
-        "label": "Sensors"
+        "id": "urn:ngm:class:sensor",
+        "label": "Sensor"
       },
       {
         "id": "urn:ngm:class:agile-software-development",
@@ -284,12 +276,12 @@
         "label": "API Gateway"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:platform-engineering",
@@ -326,7 +318,7 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:agents",
+        "id": "urn:ngm:class:agent",
         "label": "Intelligent Agents"
       },
       {
@@ -444,8 +436,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -485,7 +477,7 @@
   },
   "wikilinks": [
     {
-      "slug": "actuators",
+      "slug": "actuator",
       "label": "Actuators"
     },
     {
@@ -579,6 +571,10 @@
       "label": "2D LiDAR"
     },
     {
+      "slug": "3-d-gaussian-splatting",
+      "label": "3D Gaussian Splatting"
+    },
+    {
       "slug": "3-d-generation",
       "label": "3D Generation"
     },
@@ -599,20 +595,8 @@
       "label": "AAAI"
     },
     {
-      "slug": "ai-agent-system",
-      "label": "AI Agent System"
-    },
-    {
       "slug": "ai-agent",
       "label": "AI Agent"
-    },
-    {
-      "slug": "ai-agents",
-      "label": "ai agents"
-    },
-    {
-      "slug": "accelerometer",
-      "label": "Accelerometer"
     },
     {
       "slug": "accelerometer",
@@ -643,20 +627,12 @@
       "label": "Aerial Robot"
     },
     {
-      "slug": "aerial-robot",
-      "label": "Aerial Robot"
-    },
-    {
       "slug": "affective-computing",
       "label": "Affective Computing"
     },
     {
       "slug": "agent-communication-protocol",
       "label": "Agent Communication Protocol"
-    },
-    {
-      "slug": "agricultural-robot",
-      "label": "Agricultural Robot"
     },
     {
       "slug": "agricultural-robot",
@@ -679,6 +655,10 @@
       "label": "Artificial Intelligence"
     },
     {
+      "slug": "artificial-life",
+      "label": "Artificial Life"
+    },
+    {
       "slug": "auto-ml",
       "label": "AutoML"
     },
@@ -697,10 +677,6 @@
     {
       "slug": "autonomous-task-execution",
       "label": "Autonomous Task Execution"
-    },
-    {
-      "slug": "backlash",
-      "label": "Backlash"
     },
     {
       "slug": "backlash",
@@ -767,24 +743,12 @@
       "label": "Collaborative Robot"
     },
     {
-      "slug": "collaborative-robot",
-      "label": "Collaborative Robot"
-    },
-    {
       "slug": "collision-avoidance",
       "label": "Collision Avoidance"
     },
     {
       "slug": "collision-avoidance",
       "label": "Collision Avoidance"
-    },
-    {
-      "slug": "collision-detection",
-      "label": "Collision Detection"
-    },
-    {
-      "slug": "collision-detection",
-      "label": "Collision Detection"
     },
     {
       "slug": "collision-detection",
@@ -805,6 +769,10 @@
     {
       "slug": "computational-intelligence",
       "label": "Computational Intelligence"
+    },
+    {
+      "slug": "computed-torque-control",
+      "label": "Computed Torque Control"
     },
     {
       "slug": "computer-vision",
@@ -839,20 +807,12 @@
       "label": "Control Theory"
     },
     {
-      "slug": "control-theory",
-      "label": "Control Theory"
-    },
-    {
       "slug": "cost-function",
       "label": "cost function"
     },
     {
       "slug": "covariance-matrix",
       "label": "Covariance Matrix"
-    },
-    {
-      "slug": "current-sensor",
-      "label": "Current Sensor"
     },
     {
       "slug": "current-sensor",
@@ -879,16 +839,16 @@
       "label": "Decentralized Swarm Control"
     },
     {
-      "slug": "decentralized-swarm-control",
-      "label": "Decentralized Swarm Control"
-    },
-    {
       "slug": "deep-reinforcement-learning",
       "label": "Deep Reinforcement Learning"
     },
     {
       "slug": "delta-robot",
       "label": "Delta Robot"
+    },
+    {
+      "slug": "depth-camera",
+      "label": "Depth Camera"
     },
     {
       "slug": "derivative-control",
@@ -935,10 +895,6 @@
       "label": "Embodied Minds"
     },
     {
-      "slug": "embodied-minds",
-      "label": "Embodied Minds"
-    },
-    {
       "slug": "end-effector",
       "label": "End Effector"
     },
@@ -957,10 +913,6 @@
     {
       "slug": "exteroceptive-sensor",
       "label": "Exteroceptive Sensor"
-    },
-    {
-      "slug": "feedback-control",
-      "label": "Feedback Control"
     },
     {
       "slug": "feedback-control",
@@ -991,14 +943,6 @@
       "label": "Functional Safety"
     },
     {
-      "slug": "functional-safety",
-      "label": "Functional Safety"
-    },
-    {
-      "slug": "gaussian-splatting",
-      "label": "Gaussian Splatting"
-    },
-    {
       "slug": "gaze-control",
       "label": "Gaze Control"
     },
@@ -1025,14 +969,6 @@
     {
       "slug": "gyroscope",
       "label": "Gyroscope"
-    },
-    {
-      "slug": "gyroscope",
-      "label": "Gyroscope"
-    },
-    {
-      "slug": "hri",
-      "label": "HRI"
     },
     {
       "slug": "history-and-path-to-agi",
@@ -1087,10 +1023,6 @@
       "label": "Impedance Control"
     },
     {
-      "slug": "impedance-control",
-      "label": "Impedance Control"
-    },
-    {
       "slug": "industrial-robot",
       "label": "Industrial Robot"
     },
@@ -1105,6 +1037,10 @@
     {
       "slug": "inertia",
       "label": "Inertia"
+    },
+    {
+      "slug": "inertial-measurement-unit",
+      "label": "inertial measurement unit"
     },
     {
       "slug": "infrared-sensor",
@@ -1179,6 +1115,10 @@
       "label": "Lower Limb Exoskeleton"
     },
     {
+      "slug": "lyapunov-stability-theory",
+      "label": "Lyapunov Stability Theory"
+    },
+    {
       "slug": "manipulator-robot",
       "label": "Manipulator Robot"
     },
@@ -1223,16 +1163,16 @@
       "label": "Model Optimisation and Performance"
     },
     {
+      "slug": "model-predictive-control",
+      "label": "model predictive control"
+    },
+    {
       "slug": "monocular-camera",
       "label": "Monocular Camera"
     },
     {
       "slug": "monte-carlo-localization",
       "label": "Monte Carlo Localization"
-    },
-    {
-      "slug": "motion-control",
-      "label": "Motion Control"
     },
     {
       "slug": "motion-control",
@@ -1309,6 +1249,10 @@
     {
       "slug": "perception",
       "label": "Perception"
+    },
+    {
+      "slug": "pid-controller",
+      "label": "Pid Controller"
     },
     {
       "slug": "planning-and-scheduling",
@@ -1411,14 +1355,6 @@
       "label": "Rescue Robot"
     },
     {
-      "slug": "rescue-robot",
-      "label": "Rescue Robot"
-    },
-    {
-      "slug": "robot-control",
-      "label": "Robot Control"
-    },
-    {
       "slug": "robot-control",
       "label": "Robot Control"
     },
@@ -1439,10 +1375,6 @@
       "label": "Robot Kinematics"
     },
     {
-      "slug": "robot-kinematics",
-      "label": "Robot Kinematics"
-    },
-    {
       "slug": "robot-learning",
       "label": "Robot Learning"
     },
@@ -1455,20 +1387,12 @@
       "label": "Robot Operating System"
     },
     {
-      "slug": "robot-perception",
-      "label": "Robot Perception"
-    },
-    {
       "slug": "robot-safety",
       "label": "Robot Safety"
     },
     {
       "slug": "robot-safety",
       "label": "Robot Safety"
-    },
-    {
-      "slug": "robot-sensor",
-      "label": "Robot Sensor"
     },
     {
       "slug": "robot-sensor",
@@ -1487,6 +1411,10 @@
       "label": "Robot"
     },
     {
+      "slug": "robotics-perception",
+      "label": "Robotics Perception"
+    },
+    {
       "slug": "robotics-platform",
       "label": "Robotics Platform"
     },
@@ -1497,6 +1425,10 @@
     {
       "slug": "scara-robot",
       "label": "SCARA Robot"
+    },
+    {
+      "slug": "safety-integrity-level",
+      "label": "Safety Integrity Level"
     },
     {
       "slug": "safety-plc",
@@ -1515,8 +1447,12 @@
       "label": "Sensor Fusion"
     },
     {
-      "slug": "sensors",
-      "label": "Sensors"
+      "slug": "sensor",
+      "label": "Sensor"
+    },
+    {
+      "slug": "sequential-decision-making",
+      "label": "Sequential Decision Making"
     },
     {
       "slug": "service-robot",
@@ -1533,6 +1469,10 @@
     {
       "slug": "shape-memory-alloy-actuator",
       "label": "Shape Memory Alloy Actuator"
+    },
+    {
+      "slug": "situated-cognition",
+      "label": "Situated Cognition"
     },
     {
       "slug": "situational-awareness",
@@ -1611,16 +1551,16 @@
       "label": "Swarm Robotics"
     },
     {
+      "slug": "tactile-sensing",
+      "label": "Tactile Sensing"
+    },
+    {
       "slug": "tactile-sensor",
       "label": "Tactile Sensor"
     },
     {
       "slug": "task-execution",
       "label": "Task Execution"
-    },
-    {
-      "slug": "task-planning",
-      "label": "Task Planning"
     },
     {
       "slug": "task-planning",
@@ -1675,10 +1615,6 @@
       "label": "Trajectory Planning"
     },
     {
-      "slug": "trajectory-planning",
-      "label": "Trajectory Planning"
-    },
-    {
       "slug": "ultrasonic-sensor",
       "label": "Ultrasonic Sensor"
     },
@@ -1695,8 +1631,8 @@
       "label": "Variable Impedance Control"
     },
     {
-      "slug": "variational-autoencoders",
-      "label": "Variational Autoencoders"
+      "slug": "variational-autoencoder",
+      "label": "Variational Autoencoder"
     },
     {
       "slug": "velocity",
@@ -1705,6 +1641,10 @@
     {
       "slug": "velocity",
       "label": "Velocity"
+    },
+    {
+      "slug": "visual-servoing",
+      "label": "Visual Servoing"
     },
     {
       "slug": "web-assembly",
@@ -1715,32 +1655,16 @@
       "label": "WebRTC"
     },
     {
-      "slug": "wheeled-mobile-robot",
-      "label": "Wheeled Mobile Robot"
-    },
-    {
-      "slug": "wheeled-mobile-robot",
-      "label": "Wheeled Mobile Robot"
+      "slug": "wheeled-robot",
+      "label": "Wheeled Robot"
     },
     {
       "slug": "based-on",
       "label": "based on"
     },
     {
-      "slug": "rb-0007-collaborative-robot",
-      "label": "rb 0007 collaborative robot"
-    },
-    {
-      "slug": "rb-0008-autonomous-robot",
-      "label": "rb 0008 autonomous robot"
-    },
-    {
       "slug": "rb-0012-wheeled-mobile-robot",
       "label": "rb 0012 wheeled mobile robot"
-    },
-    {
-      "slug": "rb-0017-rescue-robot",
-      "label": "rb 0017 rescue robot"
     },
     {
       "slug": "rb-0018-inspection-robot",
@@ -1749,10 +1673,6 @@
     {
       "slug": "rb-0019-exoskeleton-robot",
       "label": "rb 0019 exoskeleton robot"
-    },
-    {
-      "slug": "rb-0021-robot-kinematics",
-      "label": "rb 0021 robot kinematics"
     },
     {
       "slug": "rb-0022-robot-dynamics",
@@ -1777,10 +1697,6 @@
     {
       "slug": "rb-0028-forward-kinematics",
       "label": "rb 0028 forward kinematics"
-    },
-    {
-      "slug": "rb-0029-inverse-kinematics",
-      "label": "rb 0029 inverse kinematics"
     },
     {
       "slug": "rb-0030-jacobian-matrix",
@@ -1847,24 +1763,12 @@
       "label": "rb 0045 acceleration"
     },
     {
-      "slug": "rb-0047-feedback-control",
-      "label": "rb 0047 feedback control"
-    },
-    {
-      "slug": "rb-0048-pid-controller",
-      "label": "rb 0048 pid controller"
-    },
-    {
       "slug": "rb-0049-motion-planning",
       "label": "rb 0049 motion planning"
     },
     {
       "slug": "rb-0049-motion-planning",
       "label": "rb 0049 motion planning"
-    },
-    {
-      "slug": "rb-0051-trajectory-planning",
-      "label": "rb 0051 trajectory planning"
     },
     {
       "slug": "rb-0052-collision-avoidance",
@@ -1883,10 +1787,6 @@
       "label": "rb 0055 velocity control"
     },
     {
-      "slug": "rb-0056-impedance-control",
-      "label": "rb 0056 impedance control"
-    },
-    {
       "slug": "rb-0057-admittance-control",
       "label": "rb 0057 admittance control"
     },
@@ -1899,24 +1799,8 @@
       "label": "rb 0061 nonlinear control"
     },
     {
-      "slug": "rb-0062-model-predictive-control",
-      "label": "rb 0062 model predictive control"
-    },
-    {
       "slug": "rb-0063-sliding-mode-control",
       "label": "rb 0063 sliding mode control"
-    },
-    {
-      "slug": "rb-0064-computed-torque-control",
-      "label": "rb 0064 computed torque control"
-    },
-    {
-      "slug": "rb-0065-visual-servoing",
-      "label": "rb 0065 visual servoing"
-    },
-    {
-      "slug": "rb-0066-robot-sensor",
-      "label": "rb 0066 robot sensor"
     },
     {
       "slug": "rb-0067-force-torque-sensor",
@@ -1931,28 +1815,16 @@
       "label": "rb 0069 lidar"
     },
     {
-      "slug": "rb-0070-tactile-sensing",
-      "label": "rb 0070 tactile sensing"
-    },
-    {
       "slug": "rb-0072-encoder",
       "label": "rb 0072 encoder"
     },
     {
       "slug": "rb-0072-encoder",
       "label": "rb 0072 encoder"
-    },
-    {
-      "slug": "rb-0073-imu",
-      "label": "rb 0073 imu"
     },
     {
       "slug": "rb-0075-range-finder",
       "label": "rb 0075 range finder"
-    },
-    {
-      "slug": "rb-0077-depth-camera",
-      "label": "rb 0077 depth camera"
     },
     {
       "slug": "rb-0078-infrared-sensor",
@@ -2001,10 +1873,6 @@
     {
       "slug": "rb-0096-safeguarding",
       "label": "rb 0096 safeguarding"
-    },
-    {
-      "slug": "rb-0100-safety-integrity-level",
-      "label": "rb 0100 safety integrity level"
     },
     {
       "slug": "rb-0101-performance-level",

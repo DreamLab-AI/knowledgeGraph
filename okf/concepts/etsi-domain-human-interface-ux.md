@@ -11,7 +11,7 @@ is-a:
   - urn:ngm:class:sc-interaction
 requires:
   - urn:ngm:class:virtual-environment
-  - urn:ngm:class:accessibility-standards
+  - urn:ngm:class:accessibility-standard
 enables:
   - urn:ngm:class:immersive-experience
   - urn:ngm:class:telecollaboration

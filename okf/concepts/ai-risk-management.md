@@ -21,7 +21,7 @@ enables:
   - urn:ngm:class:trustworthy-ai
   - urn:ngm:class:regulatory-compliance
 dependsOn:
-  - urn:ngm:class:ai-transparency-framework
+  - urn:ngm:class:transparency
   - urn:ngm:class:threat-modelling
 implements:
   - urn:ngm:class:nist-ai-risk-management-framework
@@ -36,7 +36,7 @@ supports:
   - urn:ngm:class:ai-safety
   - urn:ngm:class:responsible-ai
 standardizedBy:
-  - urn:ngm:class:iso-42001
+  - urn:ngm:class:iso-iec-42001
 partOf:
   - urn:ngm:class:ai-governance-and-ethics
   - urn:ngm:class:enterprise-risk-management

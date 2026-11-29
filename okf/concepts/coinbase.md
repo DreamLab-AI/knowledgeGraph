@@ -13,18 +13,16 @@ hasPart:
   - urn:ngm:class:base
   - urn:ngm:class:coinbase-wallet
   - urn:ngm:class:coinbase-custody
-  - urn:ngm:class:base
   - urn:ngm:class:coinbase-prime
 requires:
   - urn:ngm:class:regulatory-compliance
   - urn:ngm:class:cryptographic-key-management
-  - urn:ngm:class:blockchain-wallet
+  - urn:ngm:class:cryptocurrency-wallet
 enables:
   - urn:ngm:class:crypto-trading
   - urn:ngm:class:digital-asset-custody
   - urn:ngm:class:staking
   - urn:ngm:class:decentralised-finance
-  - urn:ngm:class:crypto-trading
 dependsOn:
   - urn:ngm:class:blockchain
   - urn:ngm:class:public-key-infrastructure

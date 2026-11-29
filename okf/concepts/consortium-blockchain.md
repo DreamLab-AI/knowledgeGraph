@@ -4,12 +4,12 @@ type: Class
 title: Consortium Blockchain
 resource: urn:ngm:class:consortium-blockchain
 domain: blockchain
-description: Consortium Blockchain is a permissioned distributed ledger architecture in which a pre-approved set of legally distinct organisations jointly operates the validator infrastructure, governs the protocol rules, and controls the read/write access matrix — occupying a deliberate middle position in th...
+description: A consortium blockchain is a permissioned distributed ledger operated jointly by a fixed group of legally distinct organisations. The members admit one another, run the validating nodes, agree the protocol and governance rules, and control who may read and write. It sits between a [[Public Blockchain|public blockchain]], which anyone can join, and a [[Private Blockchain|private ledger]] controlled
 maturity: established
 quality: 0.52
 is-a:
   - urn:ngm:class:network-component
-  - urn:ngm:class:distributed-ledger-technology
+  - urn:ngm:class:distributed-ledger
   - urn:ngm:class:permissioned-network
   - urn:ngm:class:enterprise-blockchain
   - urn:ngm:class:federated-system
@@ -26,7 +26,7 @@ hasPart:
   - urn:ngm:class:off-chain-data-store
 requires:
   - urn:ngm:class:byzantine-fault-tolerance
-  - urn:ngm:class:identity-management-system
+  - urn:ngm:class:identity-management
   - urn:ngm:class:public-key-infrastructure
   - urn:ngm:class:smart-contract-platform
   - urn:ngm:class:multi-party-governance
@@ -37,11 +37,9 @@ enables:
   - urn:ngm:class:selective-disclosure
   - urn:ngm:class:supply-chain-provenance
   - urn:ngm:class:tokenised-deposit
-  - urn:ngm:class:tokenised-real-world-assets
+  - urn:ngm:class:real-world-asset
   - urn:ngm:class:wholesale-cbdc
-  - urn:ngm:class:tokenised-real-world-assets
   - urn:ngm:class:trade-finance-digitisation
-  - urn:ngm:class:atomic-delivery-versus-payment
 dependsOn:
   - urn:ngm:class:public-key-infrastructure
   - urn:ngm:class:threshold-cryptography
@@ -53,7 +51,7 @@ dependsOn:
 implements:
   - urn:ngm:class:pbft
   - urn:ngm:class:qbft
-  - urn:ngm:class:raft-consensus
+  - urn:ngm:class:raft
   - urn:ngm:class:smart-bft
   - urn:ngm:class:proof-of-authority
   - urn:ngm:class:ibft
@@ -86,7 +84,6 @@ supports:
   - urn:ngm:class:project-agora
   - urn:ngm:class:project-m-bridge
   - urn:ngm:class:project-rosalind
-  - urn:ngm:class:project-agora
   - urn:ngm:class:jpmorgan-onyx
   - urn:ngm:class:kinexys
 standardizedBy:
@@ -97,12 +94,10 @@ standardizedBy:
   - urn:ngm:class:iso-24165
   - urn:ngm:class:lf-decentralized-trust
   - urn:ngm:class:iso-tr-23455
-  - urn:ngm:class:lf-decentralized-trust
   - urn:ngm:class:interwork-alliance-token-taxonomy
   - urn:ngm:class:ethtrust-security-levels
 relatedTo:
   - urn:ngm:class:central-bank-digital-currency
-  - urn:ngm:class:distributed-ledger-technology
   - urn:ngm:class:trade-finance
   - urn:ngm:class:blockchain-interoperability
   - urn:ngm:class:self-sovereign-identity
@@ -112,9 +107,10 @@ relatedTo:
   - urn:ngm:class:verifiable-credentials
   - urn:ngm:class:central-bank-digital-currency
   - urn:ngm:class:supply-chain
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:tokenization
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:09:53Z"}
 ---
 
 # Consortium Blockchain
 
-Consortium Blockchain is a permissioned distributed ledger architecture in which a pre-approved set of legally distinct organisations jointly operates the validator infrastructure, governs the protocol rules, and controls the read/write access matrix — occupying a deliberate middle position in th...
+A consortium blockchain is a permissioned distributed ledger operated jointly by a fixed group of legally distinct organisations. The members admit one another, run the validating nodes, agree the protocol and governance rules, and control who may read and write. It sits between a [[Public Blockchain|public blockchain]], which anyone can join, and a [[Private Blockchain|private ledger]] controlled by one entity, and it is typically used where competitors or regulated institutions must share a trusted record.

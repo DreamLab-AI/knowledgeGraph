@@ -42,6 +42,18 @@
       {
         "id": "urn:ngm:class:presence",
         "label": "Presence"
+      },
+      {
+        "id": "urn:ngm:class:virtual-reality",
+        "label": "Virtual Reality"
+      },
+      {
+        "id": "urn:ngm:class:augmented-reality",
+        "label": "Augmented Reality"
+      },
+      {
+        "id": "urn:ngm:class:mixed-reality",
+        "label": "Mixed Reality"
       }
     ],
     "requires": [
@@ -56,6 +68,14 @@
       {
         "id": "urn:ngm:class:motion-tracking",
         "label": "Motion Tracking"
+      },
+      {
+        "id": "urn:ngm:class:spatial-audio",
+        "label": "Spatial Audio"
+      },
+      {
+        "id": "urn:ngm:class:real-time-rendering",
+        "label": "Real-Time Rendering"
       }
     ],
     "enables": [
@@ -74,6 +94,14 @@
       {
         "id": "urn:ngm:class:flow-state",
         "label": "Flow State"
+      },
+      {
+        "id": "urn:ngm:class:virtual-presence",
+        "label": "Virtual Presence"
+      },
+      {
+        "id": "urn:ngm:class:virtual-collaboration",
+        "label": "Virtual Collaboration"
       }
     ],
     "dependsOn": [
@@ -84,6 +112,14 @@
       {
         "id": "urn:ngm:class:rendering-pipeline",
         "label": "GPU Rendering Pipeline"
+      },
+      {
+        "id": "urn:ngm:class:spatial-computing",
+        "label": "Spatial Computing"
+      },
+      {
+        "id": "urn:ngm:class:6-do-f-tracking",
+        "label": "6DoF Tracking"
       }
     ],
     "implements": [],
@@ -96,6 +132,10 @@
       {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
+      },
+      {
+        "id": "urn:ngm:class:digital-twin",
+        "label": "Digital Twin"
       }
     ],
     "uses": [
@@ -110,12 +150,32 @@
       {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
+      },
+      {
+        "id": "urn:ngm:class:game-engine",
+        "label": "Game Engine"
+      },
+      {
+        "id": "urn:ngm:class:web-xr",
+        "label": "WebXR"
+      },
+      {
+        "id": "urn:ngm:class:spatial-mapping",
+        "label": "3D Spatial Mapping"
       }
     ],
     "supports": [
       {
         "id": "urn:ngm:class:virtual-collaboration",
         "label": "Virtual Collaboration"
+      },
+      {
+        "id": "urn:ngm:class:experiential-learning",
+        "label": "Experiential Learning"
+      },
+      {
+        "id": "urn:ngm:class:enterprise-training",
+        "label": "Enterprise Training"
       }
     ],
     "standardizedBy": [
@@ -138,6 +198,18 @@
       {
         "id": "urn:ngm:class:extended-reality",
         "label": "Extended Reality"
+      },
+      {
+        "id": "urn:ngm:class:digital-experience",
+        "label": "Digital Experience"
+      },
+      {
+        "id": "urn:ngm:class:user-generated-content",
+        "label": "User-Generated Content"
+      },
+      {
+        "id": "urn:ngm:class:avatar",
+        "label": "Avatar"
       }
     ]
   },
@@ -208,10 +280,6 @@
         "label": "Low Latency"
       },
       {
-        "id": "urn:ngm:class:real-time-rendering",
-        "label": "Real-Time Rendering"
-      },
-      {
         "id": "urn:ngm:class:sensor-fusion",
         "label": "Sensor Fusion"
       },
@@ -230,6 +298,10 @@
       {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
+      },
+      {
+        "id": "urn:ngm:class:training-data",
+        "label": "Training Data"
       }
     ],
     "enables": [
@@ -262,8 +334,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       }
     ],
     "contrastsWith": [
@@ -399,6 +471,14 @@
     {
       "slug": "metaverse",
       "label": "MetaverseDomain"
+    },
+    {
+      "slug": "digital-experience",
+      "label": "Digital Experience"
+    },
+    {
+      "slug": "virtual-presence",
+      "label": "Virtual Presence"
     }
   ],
   "backlinks": [

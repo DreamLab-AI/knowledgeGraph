@@ -28,8 +28,8 @@
   "relationships": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:regulatory-frameworks",
-        "label": "Regulatory Frameworks"
+        "id": "urn:ngm:class:regulatory-framework",
+        "label": "Regulatory Framework"
       },
       {
         "id": "urn:ngm:class:supervisory-authority",
@@ -346,6 +346,12 @@
         "label": "Digital Twin"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:fault-tolerance",
@@ -374,8 +380,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -441,16 +447,12 @@
       "label": "Consumer Protection"
     },
     {
-      "slug": "consumer-protection",
-      "label": "Consumer Protection"
-    },
-    {
       "slug": "cross-border-compliance",
       "label": "Cross Border Compliance"
     },
     {
-      "slug": "cryptocurrency-regulation",
-      "label": "Cryptocurrency Regulation"
+      "slug": "crypto-regulation",
+      "label": "Crypto Regulation"
     },
     {
       "slug": "dataset",
@@ -461,12 +463,20 @@
       "label": "Decision Engine"
     },
     {
+      "slug": "disclosure",
+      "label": "Disclosure"
+    },
+    {
       "slug": "eu-ai-act",
       "label": "EU AI Act"
     },
     {
       "slug": "economics",
       "label": "Economics"
+    },
+    {
+      "slug": "enforcement",
+      "label": "Enforcement"
     },
     {
       "slug": "law-commission",
@@ -485,8 +495,8 @@
       "label": "Regulatory Capture"
     },
     {
-      "slug": "regulatory-frameworks",
-      "label": "Regulatory Frameworks"
+      "slug": "regulatory-framework",
+      "label": "Regulatory Framework"
     },
     {
       "slug": "regulatory-reporting",
@@ -495,6 +505,10 @@
     {
       "slug": "regulatory-requirements",
       "label": "Regulatory Requirements"
+    },
+    {
+      "slug": "technology-policy",
+      "label": "Technology Policy"
     },
     {
       "slug": "telecollaboration-and-telepresence",

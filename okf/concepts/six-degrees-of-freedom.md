@@ -26,7 +26,7 @@ bridgesTo:
 uses:
   - urn:ngm:class:inertial-measurement-unit
   - urn:ngm:class:sensor-fusion
-  - urn:ngm:class:slam
+  - urn:ngm:class:simultaneous-localisation-and-mapping
 supports:
   - urn:ngm:class:motion-tracking
   - urn:ngm:class:locomotion

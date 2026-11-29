@@ -39,10 +39,6 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:earth-system-phenomena",
-        "label": "Earth System Phenomena"
-      },
-      {
         "id": "urn:ngm:class:hydrosphere-feature",
         "label": "Hydrosphere Feature"
       }

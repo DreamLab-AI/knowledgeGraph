@@ -86,10 +86,6 @@
         "label": "Supplier Identification"
       },
       {
-        "id": "urn:ngm:class:third-party-verification",
-        "label": "Third-Party Audit"
-      },
-      {
         "id": "urn:ngm:class:worker-voice-mechanism",
         "label": "Worker Voice Mechanism"
       }
@@ -110,10 +106,6 @@
       {
         "id": "urn:ngm:class:worker-rights",
         "label": "Worker Rights"
-      },
-      {
-        "id": "urn:ngm:class:conflict-mineral-tracking",
-        "label": "Conflict-Free Minerals"
       },
       {
         "id": "urn:ngm:class:deforestation-free-commodities",
@@ -331,10 +323,6 @@
       {
         "id": "urn:ngm:class:rana-plaza",
         "label": "Rana Plaza"
-      },
-      {
-        "id": "urn:ngm:class:conflict-mineral-tracking",
-        "label": "Conflict Minerals"
       },
       {
         "id": "urn:ngm:class:apple-supplier-responsibility",

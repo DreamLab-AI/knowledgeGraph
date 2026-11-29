@@ -4,7 +4,7 @@
   "slug": "genomics",
   "public": true,
   "classIri": "urn:ngm:class:genomics",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
@@ -89,10 +89,6 @@
       {
         "id": "urn:ngm:class:bioinformatics",
         "label": "Bioinformatics"
-      },
-      {
-        "id": "urn:ngm:class:computational-biology",
-        "label": "Computational Biology"
       },
       {
         "id": "urn:ngm:class:protein-structure-prediction",
@@ -500,8 +496,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -514,10 +510,6 @@
       {
         "id": "urn:ngm:class:alphafold",
         "label": "AlphaFold"
-      },
-      {
-        "id": "urn:ngm:class:data-science",
-        "label": "Data Science"
       },
       {
         "id": "urn:ngm:class:drug-discovery",
@@ -542,6 +534,10 @@
       {
         "id": "urn:ngm:class:natural-language-processing",
         "label": "Natural Language Processing"
+      },
+      {
+        "id": "urn:ngm:class:scientific-machine-learning",
+        "label": "Scientific Machine Learning"
       }
     ]
   },
@@ -556,12 +552,24 @@
       "label": "Precision Medicine"
     },
     {
+      "slug": "proteomics",
+      "label": "Proteomics"
+    },
+    {
       "slug": "recurrent-neural-network",
       "label": "Recurrent Neural Network"
     },
     {
-      "slug": "variational-autoencoders",
-      "label": "Variational Autoencoders"
+      "slug": "sequence-alignment",
+      "label": "Sequence Alignment"
+    },
+    {
+      "slug": "systems-biology",
+      "label": "Systems Biology"
+    },
+    {
+      "slug": "variational-autoencoder",
+      "label": "Variational Autoencoder"
     }
   ],
   "reviewBinding": {

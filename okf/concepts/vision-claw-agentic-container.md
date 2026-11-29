@@ -9,7 +9,7 @@ maturity: established
 quality: 0.88
 is-a:
   - urn:ngm:class:ai-application
-  - urn:ngm:class:ai-agent-system
+  - urn:ngm:class:ai-agent
 hasPart:
   - urn:ngm:class:adapter-slot
   - urn:ngm:class:agent-event-stream
@@ -32,12 +32,12 @@ enables:
   - urn:ngm:class:verifiable-assertion
   - urn:ngm:class:content-addressing
 implements:
-  - urn:ngm:class:json-data-interchange-format-ld-1-1
+  - urn:ngm:class:json-data-interchange-format-ld
   - urn:ngm:class:sparc-architecture
-  - urn:ngm:class:w3-c-did-core
-  - urn:ngm:class:w-3-c-verifiable-credentials-2-0
+  - urn:ngm:class:w3-c-did
+  - urn:ngm:class:w-3-c-verifiable-credentials-data-model
 bridgesTo:
-  - urn:ngm:class:ai-agent-system
+  - urn:ngm:class:ai-agent
   - urn:ngm:class:smart-contract
   - urn:ngm:class:distributed-system
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}

@@ -36,7 +36,7 @@ supports:
 standardizedBy:
   - urn:ngm:class:iso-standards
 relatedTo:
-  - urn:ngm:class:software-development-process
+  - urn:ngm:class:software-development
   - urn:ngm:class:ai-model-architecture
   - urn:ngm:class:transformer-architecture
   - urn:ngm:class:compiler-optimization

@@ -9,7 +9,6 @@ maturity: established
 quality: 0.72
 is-a:
   - urn:ngm:class:bc-token-and-asset
-  - urn:ngm:class:blockchain-domain
 requires:
   - urn:ngm:class:zero-knowledge-proof
   - urn:ngm:class:proof-of-work

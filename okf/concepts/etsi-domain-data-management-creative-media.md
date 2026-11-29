@@ -21,8 +21,6 @@ enables:
   - urn:ngm:class:version-control
   - urn:ngm:class:collaborative-systems-modality
   - urn:ngm:class:content-distribution
-  - urn:ngm:class:version-control
-  - urn:ngm:class:collaborative-systems-modality
 dependsOn:
   - urn:ngm:class:distributed-storage
   - urn:ngm:class:metadata-management

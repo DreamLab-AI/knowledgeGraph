@@ -4,18 +4,18 @@
   "slug": "activity-data",
   "public": true,
   "classIri": "urn:ngm:class:activity-data",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Activity data is the structured or semi-structured record of actions, interactions, and events performed by users, devices, or systems over time, capturing what was done, when, by whom, and in what context. It encompasses clickstreams, application usage logs, sensor readings, transaction histories, and learning interaction records, and serves as the raw material for analytics, personalisation, compliance auditing, and behavioural modelling.",
+  "definition": "Activity data is the time-ordered record of actions and events performed by people, devices, software services or AI agents, capturing what happened, when, to what, and in what context. It includes clickstreams, application and server logs, sensor readings, transaction histories, learning-interaction statements and agent tool-call traces. It differs from declared or survey data because it records observed behaviour, and it is the raw input to analytics, personalisation, auditing, fraud detection and model training.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:data-collection",
@@ -56,8 +56,8 @@
         "label": "Session Recording"
       },
       {
-        "id": "urn:ngm:class:audit-log",
-        "label": "Audit Log"
+        "id": "urn:ngm:class:audit-logging",
+        "label": "Audit Logging"
       },
       {
         "id": "urn:ngm:class:sensor-telemetry",
@@ -104,8 +104,8 @@
         "label": "Analytics Engine"
       },
       {
-        "id": "urn:ngm:class:audit-log",
-        "label": "Audit Log"
+        "id": "urn:ngm:class:audit-logging",
+        "label": "Audit Logging"
       },
       {
         "id": "urn:ngm:class:behavioural-analytics",
@@ -336,16 +336,12 @@
         "label": "Purpose Limitation"
       },
       {
-        "id": "urn:ngm:class:time-series-analysis",
-        "label": "Time-Series Analysis"
-      },
-      {
         "id": "urn:ngm:class:learning-management-system",
         "label": "Learning Management System"
       },
       {
-        "id": "urn:ngm:class:audit-log",
-        "label": "Audit Log"
+        "id": "urn:ngm:class:audit-logging",
+        "label": "Audit Logging"
       },
       {
         "id": "urn:ngm:class:reinforcement-learning-from-human-feedback",
@@ -495,12 +491,12 @@
         "label": "Anomaly Detection"
       },
       {
-        "id": "urn:ngm:class:threat-detection",
-        "label": "Threat Detection"
+        "id": "urn:ngm:class:real-time-inference",
+        "label": "Real-Time Inference"
       },
       {
-        "id": "urn:ngm:class:user-profiling",
-        "label": "User Profiling"
+        "id": "urn:ngm:class:threat-detection",
+        "label": "Threat Detection"
       }
     ],
     "requires": [
@@ -533,8 +529,8 @@
         "label": "Feature Engineering"
       },
       {
-        "id": "urn:ngm:class:monitoring",
-        "label": "Monitoring"
+        "id": "urn:ngm:class:labelled-dataset",
+        "label": "Labelled Dataset"
       }
     ],
     "enables": [
@@ -615,6 +611,10 @@
         "label": "Immutability"
       },
       {
+        "id": "urn:ngm:class:behavioral-modeling",
+        "label": "Behavioral Modeling"
+      },
+      {
         "id": "urn:ngm:class:design-pattern",
         "label": "Design Pattern"
       },
@@ -633,10 +633,6 @@
       {
         "id": "urn:ngm:class:backpropagation",
         "label": "Backpropagation"
-      },
-      {
-        "id": "urn:ngm:class:bayesian-inference",
-        "label": "Bayesian Inference"
       }
     ],
     "contrastsWith": [
@@ -751,8 +747,16 @@
         "label": "Optimistic Concurrency Control"
       },
       {
+        "id": "urn:ngm:class:compliance-monitoring",
+        "label": "Compliance Monitoring"
+      },
+      {
         "id": "urn:ngm:class:risk-assessment",
         "label": "Risk Assessment"
+      },
+      {
+        "id": "urn:ngm:class:security-operations-centre",
+        "label": "Security Operations Centre"
       },
       {
         "id": "urn:ngm:class:ai-infrastructure",
@@ -765,14 +769,6 @@
       {
         "id": "urn:ngm:class:knowledge-graph",
         "label": "Knowledge Graph"
-      },
-      {
-        "id": "urn:ngm:class:decision-support",
-        "label": "Decision Support"
-      },
-      {
-        "id": "urn:ngm:class:intelligent-automation",
-        "label": "Intelligent Automation"
       }
     ],
     "standardizedBy": [
@@ -785,8 +781,8 @@
         "label": "GDPR"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -884,8 +880,8 @@
       "label": "Analytics Engine"
     },
     {
-      "slug": "audit-log",
-      "label": "Audit Log"
+      "slug": "audit-logging",
+      "label": "Audit Logging"
     },
     {
       "slug": "compliance",
@@ -1046,5 +1042,117 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/170035.170072"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/345124.345169"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1007/11787006_1"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://standards.ieee.org/ieee/9274.1.1/7321/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.cncf.io/announcements/2026/05/21/cloud-native-computing-foundation-announces-opentelemetrys-graduation-solidifying-status-as-the-de-facto-observability-standard/"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/trace-context/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://kafka.apache.org/blog/2025/03/18/apache-kafka-4.0.0-release-announcement/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://privacysandbox.google.com/blog/update-on-plans-for-privacy-sandbox-technologies"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/employment/monitoring-workers/data-protection-and-monitoring-workers"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2203.02155"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/3442188.3445922"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1607.00133"
+    },
+    {
+      "id": "14",
+      "rel": "standard",
+      "resource": "https://github.com/open-telemetry/semantic-conventions-genai/blob/main/docs/gen-ai/gen-ai-agent-spans.md"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.nist.gov/news-events/news/2026/02/announcing-ai-agent-standards-initiative-interoperable-and-secure"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.edpb.europa.eu/system/files/documents/2024-12/edpb_opinion_202428_ai-models_en.pdf"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://apnews.com/article/italy-privacy-authority-openai-chatgpt-fine-6760575ae7a29a1dd22cc666f49e605f"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://gdprfine.com/cases/openai-15-million-garante-2024"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.consilium.europa.eu/en/press/press-releases/2026/06/29/artificial-intelligence-council-gives-final-green-light-to-simplify-and-streamline-rules/"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://ico.org.uk/about-the-ico/what-we-do/legislation-we-cover/data-use-and-access-act-2025/the-data-use-and-access-act-2025-what-does-it-mean-for-organisations"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://privacymatters.dlapiper.com/2026/02/uk-commencement-of-the-data-protection-provisions-in-the-data-use-and-access-act/"
+    }
+  ]
 }

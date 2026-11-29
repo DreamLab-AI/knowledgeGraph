@@ -4,7 +4,7 @@ type: Class
 title: Encoder
 resource: urn:ngm:class:encoder
 domain: machine-learning
-description: The component in an encoder-decoder architecture that processes an input sequence and produces contextualised representations via stacked self-attention and position-wise feed-forward layers; used as the representation-learning backbone in transformer models such as BERT and T5.
+description: An encoder is the neural-network component that reads an input, such as a sequence of tokens, image patches or audio frames, and maps it to a set of contextualised vector representations. In the transformer it is a stack of layers combining self-attention with position-wise feed-forward networks. It can stand alone, as in BERT-style models used for classification and retrieval, or feed a decoder i
 maturity: emerging
 quality: 0.72
 is-a:
@@ -32,7 +32,7 @@ contrastsWith:
   - urn:ngm:class:recurrent-neural-network
 bridgesTo:
   - urn:ngm:class:multimodal-model
-  - urn:ngm:class:speech-recognition
+  - urn:ngm:class:automatic-speech-recognition
 uses:
   - urn:ngm:class:self-attention
   - urn:ngm:class:attention-mechanism
@@ -49,9 +49,9 @@ relatedTo:
   - urn:ngm:class:bert
   - urn:ngm:class:ro-berta
   - urn:ngm:class:t5-model
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Encoder
 
-The component in an encoder-decoder architecture that processes an input sequence and produces contextualised representations via stacked self-attention and position-wise feed-forward layers; used as the representation-learning backbone in transformer models such as BERT and T5.
+An encoder is the neural-network component that reads an input, such as a sequence of tokens, image patches or audio frames, and maps it to a set of contextualised vector representations. In the transformer it is a stack of layers combining self-attention with position-wise feed-forward networks. It can stand alone, as in BERT-style models used for classification and retrieval, or feed a decoder in sequence-to-sequence systems.

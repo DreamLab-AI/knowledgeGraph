@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Sampling is the family of computational and statistical procedures that draw representative or informative values from probability distributions \u2014 ranging from classical Markov chain Monte Carlo mods (Metropolis-Hastings, Gibbs, Hamiltonian Monte Carlo, NUTS) and sequential mods (Sequential Monte...",
+  "definition": "Sampling is the family of computational procedures that draw values from a probability distribution, either to approximate expectations and posteriors that cannot be computed in closed form or to generate new data from a model. It covers Monte Carlo methods such as Markov chain Monte Carlo, importance, rejection and sequential sampling, and the token and diffusion-step sampling used to generate outputs from large language models and diffusion models.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-technique",
@@ -26,8 +26,8 @@
       "label": "Numerical Methods"
     },
     {
-      "id": "urn:ngm:class:stochastic-processes",
-      "label": "Stochastic Processes"
+      "id": "urn:ngm:class:stochastic-process",
+      "label": "Stochastic Process"
     },
     {
       "id": "urn:ngm:class:probabilistic-model",
@@ -76,8 +76,8 @@
         "label": "Sequential Monte Carlo"
       },
       {
-        "id": "urn:ngm:class:diffusion-models",
-        "label": "Diffusion Models"
+        "id": "urn:ngm:class:diffusion-model",
+        "label": "Diffusion Model"
       }
     ],
     "requires": [
@@ -126,6 +126,10 @@
       {
         "id": "urn:ngm:class:stable-diffusion",
         "label": "Stable Diffusion"
+      },
+      {
+        "id": "urn:ngm:class:model-selection",
+        "label": "Model Selection"
       }
     ],
     "dependsOn": [
@@ -138,8 +142,8 @@
         "label": "Measure Theory"
       },
       {
-        "id": "urn:ngm:class:stochastic-processes",
-        "label": "Stochastic Processes"
+        "id": "urn:ngm:class:stochastic-process",
+        "label": "Stochastic Process"
       },
       {
         "id": "urn:ngm:class:numerical-methods",
@@ -148,6 +152,10 @@
       {
         "id": "urn:ngm:class:ergodic-theory",
         "label": "Ergodic Theory"
+      },
+      {
+        "id": "urn:ngm:class:stochastic-differential-equation",
+        "label": "Stochastic Differential Equation"
       }
     ],
     "implements": [
@@ -202,7 +210,12 @@
         "label": "Laplace Approximation"
       }
     ],
-    "bridgesTo": [],
+    "bridgesTo": [
+      {
+        "id": "urn:ngm:class:sampling-based-planning",
+        "label": "Sampling Based Planning"
+      }
+    ],
     "uses": [
       {
         "id": "urn:ngm:class:entropy",
@@ -227,6 +240,10 @@
       {
         "id": "urn:ngm:class:score-function",
         "label": "Score Function"
+      },
+      {
+        "id": "urn:ngm:class:markov-chain",
+        "label": "Markov Chain"
       }
     ],
     "supports": [
@@ -243,8 +260,8 @@
         "label": "ComfyUI Workflows"
       },
       {
-        "id": "urn:ngm:class:diffusion-models",
-        "label": "Diffusion Models"
+        "id": "urn:ngm:class:diffusion-model",
+        "label": "Diffusion Model"
       },
       {
         "id": "urn:ngm:class:large-language-model",
@@ -275,10 +292,6 @@
       {
         "id": "urn:ngm:class:numpyro",
         "label": "NumPyro"
-      },
-      {
-        "id": "urn:ngm:class:pymc",
-        "label": "PyMC"
       }
     ],
     "partOf": [],
@@ -288,8 +301,8 @@
         "label": "Monte Carlo Methods"
       },
       {
-        "id": "urn:ngm:class:attention",
-        "label": "Attention"
+        "id": "urn:ngm:class:attention-mechanism",
+        "label": "Attention Mechanism"
       },
       {
         "id": "urn:ngm:class:checkpoints",
@@ -308,10 +321,6 @@
         "label": "Model Optimisation and Performance"
       },
       {
-        "id": "urn:ngm:class:probabilistic-model",
-        "label": "Probabilistic Model"
-      },
-      {
         "id": "urn:ngm:class:reasoning",
         "label": "Reasoning"
       },
@@ -324,8 +333,32 @@
         "label": "Training Data"
       },
       {
-        "id": "urn:ngm:class:transformers",
-        "label": "Transformers"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
+      },
+      {
+        "id": "urn:ngm:class:sampling-theory",
+        "label": "Sampling Theory"
+      },
+      {
+        "id": "urn:ngm:class:random-sampling",
+        "label": "Random Sampling"
+      },
+      {
+        "id": "urn:ngm:class:resampling",
+        "label": "Resampling"
+      },
+      {
+        "id": "urn:ngm:class:sampling-bias",
+        "label": "Sampling Bias"
+      },
+      {
+        "id": "urn:ngm:class:sampling-procedure",
+        "label": "Sampling Procedure"
+      },
+      {
+        "id": "urn:ngm:class:active-learning",
+        "label": "Active Learning"
       }
     ]
   },
@@ -341,6 +374,11 @@
       "slug": "artificial-intelligence"
     },
     {
+      "id": "urn:ngm:class:dynamical-systems",
+      "label": "Dynamical Systems",
+      "slug": "dynamical-systems"
+    },
+    {
       "id": "urn:ngm:class:generative-model",
       "label": "Generative Model",
       "slug": "generative-model"
@@ -349,6 +387,16 @@
       "id": "urn:ngm:class:machine-learning",
       "label": "Machine Learning",
       "slug": "machine-learning"
+    },
+    {
+      "id": "urn:ngm:class:mathematical-statistics",
+      "label": "Mathematical Statistics",
+      "slug": "mathematical-statistics"
+    },
+    {
+      "id": "urn:ngm:class:measure-theory",
+      "label": "Measure Theory",
+      "slug": "measure-theory"
     },
     {
       "id": "urn:ngm:class:probabilistic-inference",
@@ -371,6 +419,11 @@
       "slug": "statistical-learning-theory"
     },
     {
+      "id": "urn:ngm:class:time-series-analysis",
+      "label": "Time-Series Analysis",
+      "slug": "time-series-analysis"
+    },
+    {
       "id": "urn:ngm:class:ai-model-architecture",
       "label": "AI Model Architecture",
       "slug": "ai-model-architecture"
@@ -381,14 +434,59 @@
       "slug": "artificial-intelligence-core"
     },
     {
-      "id": "urn:ngm:class:measure-theory",
-      "label": "Measure Theory",
-      "slug": "measure-theory"
+      "id": "urn:ngm:class:data-analysis",
+      "label": "Data Analysis",
+      "slug": "data-analysis"
+    },
+    {
+      "id": "urn:ngm:class:mathematical-model",
+      "label": "Mathematical Model",
+      "slug": "mathematical-model"
     },
     {
       "id": "urn:ngm:class:statistics",
       "label": "Statistics",
       "slug": "statistics"
+    },
+    {
+      "id": "urn:ngm:class:model",
+      "label": "Model",
+      "slug": "model"
+    },
+    {
+      "id": "urn:ngm:class:process",
+      "label": "Process",
+      "slug": "process"
+    },
+    {
+      "id": "urn:ngm:class:infra-computing-and-cloud",
+      "label": "Computing and Cloud",
+      "slug": "infra-computing-and-cloud"
+    },
+    {
+      "id": "urn:ngm:class:temporal-entity",
+      "label": "Temporal Entity",
+      "slug": "temporal-entity"
+    },
+    {
+      "id": "urn:ngm:class:cat-ai-infrastructure",
+      "label": "AI Infrastructure (Artificial Intelligence)",
+      "slug": "cat-ai-infrastructure"
+    },
+    {
+      "id": "urn:ngm:class:entity",
+      "label": "Entity",
+      "slug": "entity"
+    },
+    {
+      "id": "urn:ngm:class:infrastructure",
+      "label": "Infrastructure",
+      "slug": "infrastructure"
+    },
+    {
+      "id": "urn:ngm:class:knowledge-representation",
+      "label": "Knowledge Representation",
+      "slug": "knowledge-representation"
     }
   ],
   "inheritedRelations": {
@@ -444,20 +542,20 @@
         "label": "Linear Algebra"
       },
       {
+        "id": "urn:ngm:class:filtration",
+        "label": "Filtration"
+      },
+      {
+        "id": "urn:ngm:class:it-calculus",
+        "label": "It\u00f4 Calculus"
+      },
+      {
         "id": "urn:ngm:class:measure-theory",
         "label": "Measure Theory"
       },
       {
-        "id": "urn:ngm:class:probability-theory",
-        "label": "Probability Theory"
-      },
-      {
-        "id": "urn:ngm:class:automatic-differentiation",
-        "label": "Automatic Differentiation"
-      },
-      {
-        "id": "urn:ngm:class:computational-graph",
-        "label": "Computational Graph"
+        "id": "urn:ngm:class:probability-space",
+        "label": "Probability Space"
       }
     ],
     "enables": [
@@ -482,22 +580,42 @@
         "label": "Simulation"
       },
       {
-        "id": "urn:ngm:class:quantitative-finance",
-        "label": "Quantitative Finance"
+        "id": "urn:ngm:class:bayesian-optimisation",
+        "label": "Bayesian Optimisation"
       },
       {
-        "id": "urn:ngm:class:queueing-theory",
-        "label": "Queueing Theory"
+        "id": "urn:ngm:class:diffusion-model",
+        "label": "Diffusion Model"
       },
       {
-        "id": "urn:ngm:class:reinforcement-learning",
-        "label": "Reinforcement Learning"
+        "id": "urn:ngm:class:financial-derivatives-pricing",
+        "label": "Financial Derivatives Pricing"
       }
     ],
     "dependsOn": [
       {
+        "id": "urn:ngm:class:differential-equations",
+        "label": "Differential Equations"
+      },
+      {
         "id": "urn:ngm:class:filtration",
         "label": "Filtration"
+      },
+      {
+        "id": "urn:ngm:class:functional-analysis",
+        "label": "Functional Analysis"
+      },
+      {
+        "id": "urn:ngm:class:linear-algebra",
+        "label": "Linear Algebra"
+      },
+      {
+        "id": "urn:ngm:class:probability-theory",
+        "label": "Probability Theory"
+      },
+      {
+        "id": "urn:ngm:class:real-analysis",
+        "label": "Real Analysis"
       },
       {
         "id": "urn:ngm:class:sigma-algebra",
@@ -506,60 +624,40 @@
       {
         "id": "urn:ngm:class:computational-statistics",
         "label": "Computational Statistics"
-      },
-      {
-        "id": "urn:ngm:class:differential-geometry",
-        "label": "Differential Geometry"
-      },
-      {
-        "id": "urn:ngm:class:functional-analysis",
-        "label": "Functional Analysis"
-      },
-      {
-        "id": "urn:ngm:class:graphical-model-theory",
-        "label": "Graphical Model Theory"
-      },
-      {
-        "id": "urn:ngm:class:conditional-probability",
-        "label": "Conditional Probability"
-      },
-      {
-        "id": "urn:ngm:class:probability-theory",
-        "label": "Probability Theory"
       }
     ],
     "implements": [
       {
-        "id": "urn:ngm:class:bayes-theorem",
-        "label": "Bayes Theorem"
+        "id": "urn:ngm:class:chapman-kolmogorov-equation",
+        "label": "Chapman-Kolmogorov Equation"
       },
       {
-        "id": "urn:ngm:class:evidence-lower-bound",
-        "label": "Evidence Lower Bound"
+        "id": "urn:ngm:class:detailed-balance",
+        "label": "Detailed Balance"
       },
       {
-        "id": "urn:ngm:class:expectation-maximisation",
-        "label": "Expectation Maximisation"
+        "id": "urn:ngm:class:fokker-planck-equation",
+        "label": "Fokker-Planck Equation"
       },
       {
-        "id": "urn:ngm:class:markov-chain-monte-carlo",
-        "label": "Markov Chain Monte Carlo"
+        "id": "urn:ngm:class:it-lemma",
+        "label": "It\u00f4 Lemma"
       },
       {
-        "id": "urn:ngm:class:message-passing",
-        "label": "Message Passing"
+        "id": "urn:ngm:class:kolmogorov-backward-equation",
+        "label": "Kolmogorov Backward Equation"
+      },
+      {
+        "id": "urn:ngm:class:markov-property",
+        "label": "Markov Property"
       },
       {
         "id": "urn:ngm:class:score-matching",
         "label": "Score Matching"
       },
       {
-        "id": "urn:ngm:class:variational-inference",
-        "label": "Variational Inference"
-      },
-      {
-        "id": "urn:ngm:class:posterior-approximation",
-        "label": "Posterior Approximation"
+        "id": "urn:ngm:class:bayes-theorem",
+        "label": "Bayes Theorem"
       }
     ],
     "contrastsWith": [
@@ -568,32 +666,32 @@
         "label": "Symbolic Computation"
       },
       {
+        "id": "urn:ngm:class:autoregressive-model",
+        "label": "Autoregressive Model"
+      },
+      {
         "id": "urn:ngm:class:chaos-theory",
         "label": "Chaos Theory"
       },
       {
-        "id": "urn:ngm:class:deterministic-model",
-        "label": "Deterministic Model"
+        "id": "urn:ngm:class:deterministic-dynamical-system",
+        "label": "Deterministic Dynamical System"
       },
       {
         "id": "urn:ngm:class:frequentist-statistics",
         "label": "Frequentist Statistics"
       },
       {
+        "id": "urn:ngm:class:ordinary-differential-equation",
+        "label": "Ordinary Differential Equation"
+      },
+      {
+        "id": "urn:ngm:class:deterministic-model",
+        "label": "Deterministic Model"
+      },
+      {
         "id": "urn:ngm:class:maximum-likelihood-estimation",
         "label": "Maximum Likelihood Estimation"
-      },
-      {
-        "id": "urn:ngm:class:neural-network",
-        "label": "Neural Network"
-      },
-      {
-        "id": "urn:ngm:class:point-estimate",
-        "label": "Point Estimate"
-      },
-      {
-        "id": "urn:ngm:class:deep-learning",
-        "label": "Deep Learning"
       }
     ],
     "bridgesTo": [
@@ -604,6 +702,10 @@
       {
         "id": "urn:ngm:class:deep-learning",
         "label": "Deep Learning"
+      },
+      {
+        "id": "urn:ngm:class:fluid-simulation",
+        "label": "Fluid Simulation"
       },
       {
         "id": "urn:ngm:class:gradient-descent",
@@ -622,18 +724,30 @@
         "label": "Orbital Dynamics"
       },
       {
-        "id": "urn:ngm:class:diffusion-models",
-        "label": "Diffusion Models"
-      },
-      {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
+        "id": "urn:ngm:class:data-management",
+        "label": "Data Management"
       }
     ],
     "uses": [
       {
         "id": "urn:ngm:class:error-analysis",
         "label": "Error Analysis"
+      },
+      {
+        "id": "urn:ngm:class:singular-value-decomposition",
+        "label": "Singular Value Decomposition"
+      },
+      {
+        "id": "urn:ngm:class:sparse-matrix",
+        "label": "Sparse Matrix"
+      },
+      {
+        "id": "urn:ngm:class:it-calculus",
+        "label": "It\u00f4 Integral"
+      },
+      {
+        "id": "urn:ngm:class:kernel-methods",
+        "label": "Kernel Methods"
       },
       {
         "id": "urn:ngm:class:markov-decision-process",
@@ -644,24 +758,8 @@
         "label": "Monte Carlo Methods"
       },
       {
-        "id": "urn:ngm:class:time-series-analysis",
-        "label": "Time-Series Analysis"
-      },
-      {
-        "id": "urn:ngm:class:belief-propagation",
-        "label": "Belief Propagation"
-      },
-      {
-        "id": "urn:ngm:class:diffusion-model",
-        "label": "Diffusion Model"
-      },
-      {
-        "id": "urn:ngm:class:gaussian-process",
-        "label": "Gaussian Process"
-      },
-      {
-        "id": "urn:ngm:class:hamiltonian-monte-carlo",
-        "label": "Hamiltonian Monte Carlo"
+        "id": "urn:ngm:class:random-variable",
+        "label": "Random Variable"
       }
     ],
     "supports": [
@@ -674,31 +772,47 @@
         "label": "Physics Simulation"
       },
       {
-        "id": "urn:ngm:class:autonomous-system",
-        "label": "Autonomous System"
+        "id": "urn:ngm:class:bayesian-inference",
+        "label": "Bayesian Inference"
       },
       {
         "id": "urn:ngm:class:climate-modelling",
         "label": "Climate Modelling"
       },
       {
-        "id": "urn:ngm:class:drug-discovery",
-        "label": "Drug Discovery"
+        "id": "urn:ngm:class:epidemiology-modelling",
+        "label": "Epidemiology Modelling"
       },
       {
-        "id": "urn:ngm:class:financial-risk-modelling",
-        "label": "Financial Risk Modelling"
+        "id": "urn:ngm:class:generative-ai",
+        "label": "Generative AI"
       },
       {
-        "id": "urn:ngm:class:medical-imaging",
-        "label": "Medical Imaging"
+        "id": "urn:ngm:class:quantitative-finance",
+        "label": "Quantitative Finance"
       },
       {
-        "id": "urn:ngm:class:natural-language-processing",
-        "label": "Natural Language Processing"
+        "id": "urn:ngm:class:state-estimation",
+        "label": "Robotics State Estimation"
       }
     ],
     "standardizedBy": [
+      {
+        "id": "urn:ngm:class:annals-of-probability",
+        "label": "Annals of Probability"
+      },
+      {
+        "id": "urn:ngm:class:journal-of-the-royal-statistical-society",
+        "label": "Journal of the Royal Statistical Society"
+      },
+      {
+        "id": "urn:ngm:class:probability-theory-and-related-fields",
+        "label": "Probability Theory and Related Fields"
+      },
+      {
+        "id": "urn:ngm:class:stochastic-processes-and-their-applications",
+        "label": "Stochastic Processes and their Applications"
+      },
       {
         "id": "urn:ngm:class:aistats",
         "label": "AISTATS"
@@ -714,22 +828,6 @@
       {
         "id": "urn:ngm:class:journal-of-the-american-statistical-association",
         "label": "Journal of the American Statistical Association"
-      },
-      {
-        "id": "urn:ngm:class:neurips-probabilistic-track",
-        "label": "NeurIPS Probabilistic Track"
-      },
-      {
-        "id": "urn:ngm:class:uai-conference",
-        "label": "UAI Conference"
-      },
-      {
-        "id": "urn:ngm:class:iso-iec-22989-2022",
-        "label": "ISO/IEC 22989:2022"
-      },
-      {
-        "id": "urn:ngm:class:nist-ai-risk-management-framework",
-        "label": "NIST AI Risk Management Framework"
       }
     ],
     "partOf": [
@@ -744,6 +842,14 @@
       {
         "id": "urn:ngm:class:statistics",
         "label": "Statistics"
+      },
+      {
+        "id": "urn:ngm:class:ontology",
+        "label": "Ontology"
+      },
+      {
+        "id": "urn:ngm:class:world-model",
+        "label": "World Model"
       }
     ],
     "relatedTo": [
@@ -752,32 +858,32 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
+      },
+      {
+        "id": "urn:ngm:class:convex-optimisation",
+        "label": "Convex Optimisation"
       },
       {
         "id": "urn:ngm:class:parallel-computing",
         "label": "Parallel Computing"
       },
       {
+        "id": "urn:ngm:class:control-theory",
+        "label": "Control Theory"
+      },
+      {
+        "id": "urn:ngm:class:deep-learning",
+        "label": "Deep Learning"
+      },
+      {
+        "id": "urn:ngm:class:diffusion-model",
+        "label": "Diffusion Model"
+      },
+      {
         "id": "urn:ngm:class:ergodic-theory",
         "label": "Ergodic Theory"
-      },
-      {
-        "id": "urn:ngm:class:gaussian-process",
-        "label": "Gaussian Processes"
-      },
-      {
-        "id": "urn:ngm:class:bayesian-deep-learning",
-        "label": "Bayesian Deep Learning"
-      },
-      {
-        "id": "urn:ngm:class:causal-model",
-        "label": "Causal Model"
       }
     ]
   },
@@ -987,7 +1093,7 @@
       "label": "AI-GroundedDomain"
     },
     {
-      "slug": "attention",
+      "slug": "attention-mechanism",
       "label": "Attention"
     },
     {
@@ -1001,10 +1107,6 @@
     {
       "slug": "comfy-ui-workflows",
       "label": "ComfyUI Workflows"
-    },
-    {
-      "slug": "diffusion-models",
-      "label": "Diffusion Models"
     },
     {
       "slug": "foundation-models",
@@ -1039,7 +1141,7 @@
       "label": "Training Data"
     },
     {
-      "slug": "transformers",
+      "slug": "transformer-architecture",
       "label": "Transformers"
     }
   ],
@@ -1063,11 +1165,249 @@
     {
       "slug": "nucleus-sampling",
       "label": "Nucleus Sampling"
+    },
+    {
+      "slug": "particle-filter",
+      "label": "Particle Filter"
+    },
+    {
+      "slug": "pymc",
+      "label": "PyMC"
+    },
+    {
+      "slug": "static-inference-pipeline",
+      "label": "Static Inference Pipeline"
+    },
+    {
+      "slug": "synthid",
+      "label": "SynthID"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1063/1.1699114"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1093/biomet/57.1.97"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/TPAMI.1984.4767596"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1080/01621459.1990.10476213"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1214/aoap/1034625254"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/0370-2693(87)91197-X"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1206.1901"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1111.4246"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1903.08008"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/physics/9803008"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1214/aos/1056562461"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1111/j.1467-9868.2006.00553.x"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1214/06-BA127"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1502.01856"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1080/00401706.1979.10489755"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/0041-5553(67)90144-9"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://icml.cc/2011/papers/398_icmlpaper.pdf"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1608.04471"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1805.04833"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1904.09751"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2407.01082"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://iclr.cc/virtual/2025/events/oral"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2007.14966"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2210.15191"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2211.17192"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2302.01318"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://vllm.ai/blog/2026-05-26-eagle-3-1"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://vllm.ai/blog/2026-03-13-p-eagle"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2203.11171"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2408.03314"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2307.09702"
+    },
+    {
+      "id": "32",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2203.02155"
+    },
+    {
+      "id": "33",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2305.18290"
+    },
+    {
+      "id": "34",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2006.11239"
+    },
+    {
+      "id": "35",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2010.02502"
+    },
+    {
+      "id": "36",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2206.00927"
+    },
+    {
+      "id": "37",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2211.01095"
+    },
+    {
+      "id": "38",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2206.00364"
+    },
+    {
+      "id": "39",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2306.14878"
+    },
+    {
+      "id": "40",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2207.12598"
+    },
+    {
+      "id": "41",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2210.02747"
+    },
+    {
+      "id": "42",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2303.01469"
+    },
+    {
+      "id": "43",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1038/s41586-023-06415-8"
+    },
+    {
+      "id": "44",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2107.03006"
+    }
+  ]
 }

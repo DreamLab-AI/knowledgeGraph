@@ -31,12 +31,24 @@
       {
         "id": "urn:ngm:class:open-market-operations",
         "label": "Open Market Operations"
+      },
+      {
+        "id": "urn:ngm:class:central-bank",
+        "label": "Central Bank"
       }
     ],
     "enables": [
       {
         "id": "urn:ngm:class:digital-euro",
         "label": "Digital Euro"
+      },
+      {
+        "id": "urn:ngm:class:monetary-policy",
+        "label": "Monetary Policy"
+      },
+      {
+        "id": "urn:ngm:class:financial-stability",
+        "label": "Financial Stability"
       }
     ],
     "dependsOn": [
@@ -61,6 +73,10 @@
       {
         "id": "urn:ngm:class:digital-euro",
         "label": "Digital Euro"
+      },
+      {
+        "id": "urn:ngm:class:financial-system",
+        "label": "Financial System"
       }
     ],
     "uses": [
@@ -189,12 +205,12 @@
         "label": "Trust Infrastructure"
       },
       {
-        "id": "urn:ngm:class:cryptographic-hash-function",
-        "label": "Cryptographic Hash Function"
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
       },
       {
-        "id": "urn:ngm:class:distributed-consensus",
-        "label": "Distributed Consensus"
+        "id": "urn:ngm:class:cryptographic-hash-function",
+        "label": "Cryptographic Hash Function"
       }
     ],
     "enables": [
@@ -265,12 +281,20 @@
       {
         "id": "urn:ngm:class:shadow-banking",
         "label": "Shadow Banking"
+      },
+      {
+        "id": "urn:ngm:class:centralised-database",
+        "label": "Centralised Database"
+      },
+      {
+        "id": "urn:ngm:class:traditional-financial-system",
+        "label": "Traditional Financial System"
       }
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       },
       {
         "id": "urn:ngm:class:tokenization",
@@ -297,8 +321,8 @@
         "label": "Tokenised Economy"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       }
     ],
     "uses": [
@@ -321,6 +345,18 @@
       {
         "id": "urn:ngm:class:incentive-alignment",
         "label": "Incentive Alignment"
+      },
+      {
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
+      },
+      {
+        "id": "urn:ngm:class:cryptographic-hash",
+        "label": "Cryptographic Hash"
+      },
+      {
+        "id": "urn:ngm:class:digital-signature",
+        "label": "Digital Signature"
       }
     ],
     "supports": [
@@ -353,6 +389,10 @@
       {
         "id": "urn:ngm:class:financial-stability-board",
         "label": "Financial Stability Board"
+      },
+      {
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
       }
     ],
     "relatedTo": [
@@ -390,11 +430,52 @@
       }
     ]
   },
-  "wikilinks": [],
+  "wikilinks": [
+    {
+      "slug": "central-bank",
+      "label": "Central Bank"
+    },
+    {
+      "slug": "monetary-policy",
+      "label": "Monetary Policy"
+    },
+    {
+      "slug": "financial-stability",
+      "label": "Financial Stability"
+    },
+    {
+      "slug": "financial-system",
+      "label": "Financial System"
+    }
+  ],
   "backlinks": [
+    {
+      "slug": "cbdc-frameworks",
+      "label": "CBDC Frameworks"
+    },
+    {
+      "slug": "federal-reserve",
+      "label": "Federal Reserve"
+    },
+    {
+      "slug": "money",
+      "label": "Money"
+    },
     {
       "slug": "privacy-preserving-blockchain",
       "label": "Privacy Preserving Blockchain"
+    },
+    {
+      "slug": "private-blockchain",
+      "label": "Private Blockchain"
+    },
+    {
+      "slug": "supervisory-technology",
+      "label": "Supervisory Technology"
+    },
+    {
+      "slug": "value-transfer",
+      "label": "Value Transfer"
     }
   ],
   "reviewBinding": {

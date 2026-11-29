@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Perceptual state in which a user feels located inside a virtual or mixed environment, experiencing spatial, social, and self presence as a unified phenomenological response to immersive sensory stimulation.",
+  "definition": "Presence is the subjective sense of being located in a mediated or virtual environment, together with a readiness to respond to it as if it were real, even though the user knows it is technologically produced. It is a psychological response to immersive stimulation, distinct from the technical properties of the system that give rise to it.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:immersive-experience",
@@ -92,6 +92,10 @@
       {
         "id": "urn:ngm:class:frame-rate",
         "label": "Frame Rate"
+      },
+      {
+        "id": "urn:ngm:class:haptic-feedback",
+        "label": "Haptic Feedback"
       }
     ],
     "implements": [],
@@ -148,8 +152,24 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:attention",
-        "label": "Attention"
+        "id": "urn:ngm:class:attention-mechanism",
+        "label": "Attention Mechanism"
+      },
+      {
+        "id": "urn:ngm:class:telepresence",
+        "label": "Telepresence"
+      },
+      {
+        "id": "urn:ngm:class:virtual-reality",
+        "label": "Virtual Reality"
+      },
+      {
+        "id": "urn:ngm:class:mixed-reality",
+        "label": "Mixed Reality"
+      },
+      {
+        "id": "urn:ngm:class:augmented-reality",
+        "label": "Augmented Reality"
       }
     ]
   },
@@ -183,8 +203,16 @@
   "inheritedRelations": {
     "hasPart": [
       {
+        "id": "urn:ngm:class:augmented-reality",
+        "label": "Augmented Reality"
+      },
+      {
         "id": "urn:ngm:class:haptic-feedback",
         "label": "Haptic Feedback"
+      },
+      {
+        "id": "urn:ngm:class:mixed-reality",
+        "label": "Mixed Reality"
       },
       {
         "id": "urn:ngm:class:real-time-rendering",
@@ -195,30 +223,30 @@
         "label": "Spatial Audio"
       },
       {
+        "id": "urn:ngm:class:virtual-reality",
+        "label": "Virtual Reality"
+      },
+      {
         "id": "urn:ngm:class:edge-computing",
         "label": "Edge Computing"
       },
       {
         "id": "urn:ngm:class:game-engine",
         "label": "Game Engine"
-      },
-      {
-        "id": "urn:ngm:class:middleware",
-        "label": "Middleware"
-      },
-      {
-        "id": "urn:ngm:class:mixed-reality-platform",
-        "label": "Mixed Reality Platform"
-      },
-      {
-        "id": "urn:ngm:class:operating-system",
-        "label": "Operating System"
       }
     ],
     "requires": [
       {
         "id": "urn:ngm:class:motion-tracking",
         "label": "Motion Tracking"
+      },
+      {
+        "id": "urn:ngm:class:real-time-rendering",
+        "label": "Real-Time Rendering"
+      },
+      {
+        "id": "urn:ngm:class:spatial-audio",
+        "label": "Spatial Audio"
       },
       {
         "id": "urn:ngm:class:virtual-reality",
@@ -233,20 +261,12 @@
         "label": "Low Latency"
       },
       {
-        "id": "urn:ngm:class:real-time-rendering",
-        "label": "Real-Time Rendering"
-      },
-      {
         "id": "urn:ngm:class:sensor-fusion",
         "label": "Sensor Fusion"
       },
       {
         "id": "urn:ngm:class:cognitive-science",
         "label": "Cognitive Science"
-      },
-      {
-        "id": "urn:ngm:class:user-research",
-        "label": "User Research"
       }
     ],
     "enables": [
@@ -263,6 +283,14 @@
         "label": "Telepresence"
       },
       {
+        "id": "urn:ngm:class:virtual-collaboration",
+        "label": "Virtual Collaboration"
+      },
+      {
+        "id": "urn:ngm:class:virtual-presence",
+        "label": "Virtual Presence"
+      },
+      {
         "id": "urn:ngm:class:open-xr",
         "label": "OpenXR"
       },
@@ -273,17 +301,13 @@
       {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
-      },
-      {
-        "id": "urn:ngm:class:immersive-computing",
-        "label": "Immersive Computing"
-      },
-      {
-        "id": "urn:ngm:class:metaverse",
-        "label": "Metaverse"
       }
     ],
     "dependsOn": [
+      {
+        "id": "urn:ngm:class:6-do-f-tracking",
+        "label": "6DoF Tracking"
+      },
       {
         "id": "urn:ngm:class:low-latency-network",
         "label": "Low Latency Network"
@@ -291,6 +315,10 @@
       {
         "id": "urn:ngm:class:rendering-pipeline",
         "label": "GPU Rendering Pipeline"
+      },
+      {
+        "id": "urn:ngm:class:spatial-computing",
+        "label": "Spatial Computing"
       }
     ],
     "contrastsWith": [
@@ -313,6 +341,10 @@
         "label": "Blockchain"
       },
       {
+        "id": "urn:ngm:class:digital-twin",
+        "label": "Digital Twin"
+      },
+      {
         "id": "urn:ngm:class:3-d-reconstruction",
         "label": "3D Reconstruction"
       },
@@ -331,10 +363,6 @@
       {
         "id": "urn:ngm:class:geodesy",
         "label": "Geodesy"
-      },
-      {
-        "id": "urn:ngm:class:gesture-recognition",
-        "label": "Gesture Recognition"
       }
     ],
     "uses": [
@@ -347,8 +375,20 @@
         "label": "Digital Twin"
       },
       {
+        "id": "urn:ngm:class:game-engine",
+        "label": "Game Engine"
+      },
+      {
         "id": "urn:ngm:class:mixed-reality",
         "label": "Mixed Reality"
+      },
+      {
+        "id": "urn:ngm:class:spatial-mapping",
+        "label": "3D Spatial Mapping"
+      },
+      {
+        "id": "urn:ngm:class:web-xr",
+        "label": "WebXR"
       },
       {
         "id": "urn:ngm:class:computer-vision",
@@ -357,21 +397,17 @@
       {
         "id": "urn:ngm:class:eye-tracking",
         "label": "Eye Tracking"
-      },
-      {
-        "id": "urn:ngm:class:geospatial-technology",
-        "label": "Geospatial Technology"
-      },
-      {
-        "id": "urn:ngm:class:gpu-computing",
-        "label": "GPU Computing"
-      },
-      {
-        "id": "urn:ngm:class:hand-tracking",
-        "label": "Hand Tracking"
       }
     ],
     "supports": [
+      {
+        "id": "urn:ngm:class:enterprise-training",
+        "label": "Enterprise Training"
+      },
+      {
+        "id": "urn:ngm:class:experiential-learning",
+        "label": "Experiential Learning"
+      },
       {
         "id": "urn:ngm:class:virtual-collaboration",
         "label": "Virtual Collaboration"
@@ -407,8 +443,20 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:avatar",
+        "label": "Avatar"
+      },
+      {
+        "id": "urn:ngm:class:digital-experience",
+        "label": "Digital Experience"
+      },
+      {
         "id": "urn:ngm:class:extended-reality",
         "label": "Extended Reality"
+      },
+      {
+        "id": "urn:ngm:class:user-generated-content",
+        "label": "User-Generated Content"
       },
       {
         "id": "urn:ngm:class:sc-display-and-rendering",
@@ -425,18 +473,6 @@
       {
         "id": "urn:ngm:class:positioning-navigation-and-timing",
         "label": "Positioning Navigation and Timing"
-      },
-      {
-        "id": "urn:ngm:class:affective-computing",
-        "label": "Affective Computing"
-      },
-      {
-        "id": "urn:ngm:class:conversational-ai",
-        "label": "Conversational AI"
-      },
-      {
-        "id": "urn:ngm:class:user-experience-design",
-        "label": "User Experience Design"
       }
     ]
   },
@@ -534,11 +570,42 @@
     {
       "slug": "social-presence",
       "label": "Social Presence"
+    },
+    {
+      "slug": "visual-fidelity",
+      "label": "Visual Fidelity"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "witmer-singer-1998",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1162/105474698565686"
+    },
+    {
+      "id": "lombard-ditton-1997",
+      "rel": "reference",
+      "resource": "https://academic.oup.com/jcmc/article/3/2/JCMC321/4080403"
+    },
+    {
+      "id": "slater-2009",
+      "rel": "reference",
+      "resource": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2781884"
+    },
+    {
+      "id": "pouke-2022",
+      "rel": "reference",
+      "resource": "https://direct.mit.edu/pvar/article/doi/10.1162/pres_a_00397/117184/A-Qualitative-Case-Study-on-Deconstructing"
+    },
+    {
+      "id": "presence-research-questionnaires",
+      "rel": "reference",
+      "resource": "https://presence-research.org/Questionnaires.html"
+    }
+  ]
 }

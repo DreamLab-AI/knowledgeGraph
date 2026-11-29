@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "AI should enhance human and societal well-being by augmenting human capabilities, enriching quality of life, supporting physical and mental health, enabling meaningful work, strengthening social connections, and contributing to flourishing individuals and communities.",
+  "definition": "Well-being, in the context of artificial intelligence, is the principle that AI systems should be developed and used to improve the quality of people's lives and the health of societies, not merely to raise economic output. It forms part of the first principle of the OECD Recommendation on AI, and it draws on wider definitions of well-being from public health, statistics and psychology, together with assessment standards and regulation aimed at manipulation and harm.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:sc-governance-and-safety",
@@ -184,8 +184,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",
@@ -364,5 +364,137 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.who.int/activities/promoting-well-being/promoting-well-being"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://iris.who.int/bitstream/handle/10665/350161/9789240038349-eng.pdf"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://new-economicsf.files.svdcdn.com/production/files/five-ways-to-wellbeing-1.pdf"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://legalinstruments.oecd.org/public/doc/648/648.en.pdf"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://one.oecd.org/document/C/MIN(2024)17/en"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2020/03/how-s-life-2020_b547d82c/9870c393-en.pdf"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.oecd.org/en/data/tools/oecd-better-life-index.html"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://www.oecd.org/en/publications/oecd-guidelines-on-measuring-subjective-well-being-2025-update_9203632a-en.html"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://unece.org/sites/default/files/2025-06/Guidelines%20on%20measurement%20of%20well-being_2025.05.30.pdf"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://w3.unece.org/Stories/2025/09/wellbeing/webpage1.html"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.ons.gov.uk/peoplepopulationandcommunity/wellbeing/articles/ukmeasuresofnationalwellbeing/dashboard"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://cy.ons.gov.uk/peoplepopulationandcommunity/wellbeing/bulletins/measuringprogresswellbeingandbeyondgdpintheuk/september2026/pdf"
+    },
+    {
+      "id": "13",
+      "rel": "standard",
+      "resource": "https://ieeexplore.ieee.org/document/9084219/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2005.06620v3"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://standards.ieee.org/initiatives/autonomous-intelligence-systems/ead/timeline/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2503.17473"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://openai.com/index/affective-use-study/"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2509.19515"
+    },
+    {
+      "id": "19",
+      "rel": "standard",
+      "resource": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-5"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.bundesnetzagentur.de/EN/Areas/Digitalisation/AI/08_ProhibitedPractices/start.html"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://artificialintelligenceact.eu/prohibited-ai-practices-under-the-ai-act/"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://www.europarl.europa.eu/legislative-train/package-digital-omnibus/file-digital-omnibus-on-ai"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://www.consilium.europa.eu/en/press/press-releases/2026/06/29/artificial-intelligence-council-gives-final-green-light-to-simplify-and-streamline-rules/"
+    },
+    {
+      "id": "25",
+      "rel": "standard",
+      "resource": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB243"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://iris.who.int/server/api/core/bitstreams/e9e62c65-6045-481e-bd04-20e206bc5039/content"
+    }
+  ]
 }

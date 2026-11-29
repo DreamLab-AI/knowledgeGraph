@@ -31,7 +31,7 @@ contrastsWith:
   - urn:ngm:class:orphan-block
   - urn:ngm:class:uncle-block
 bridgesTo:
-  - urn:ngm:class:distributed-ledger-technology
+  - urn:ngm:class:distributed-ledger
   - urn:ngm:class:data-integrity
   - urn:ngm:class:telecollaboration
 uses:

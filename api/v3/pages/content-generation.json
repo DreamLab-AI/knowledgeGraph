@@ -4,18 +4,18 @@
   "slug": "content-generation",
   "public": true,
   "classIri": "urn:ngm:class:content-generation",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Content Generation is the application domain within [[Generative AI]] and [[AI Machine Learning]] concerned with automatically synthesising novel media artefacts \u2014 including text, images, code, audio, video, and mixed-modality outputs \u2014 from structured or natural-language inputs, using probabilistic generative models that have learned the distribution of training corpora. It encompasses [[Large Language Model]]-based text and code generation, [[Diffusion Model]]-based image and video synthesis, multimodal fusion pipelines, and the wider infrastructure for deployment, evaluation, and governance of such systems at scale.",
+  "definition": "Content generation is the use of trained generative models to synthesise new text, images, audio, video, code or other artefacts from a prompt, a schema or retrieved context. The models learn the statistical distribution of a training corpus and sample from it, most often with autoregressive transformers for sequences and diffusion models for images, video and audio. The term covers both the underlying techniques and the surrounding practice of deployment, evaluation, provenance labelling and regulation.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:generative-ai",
@@ -82,8 +82,8 @@
         "label": "GPU Compute"
       },
       {
-        "id": "urn:ngm:class:embeddings",
-        "label": "Embeddings"
+        "id": "urn:ngm:class:embedding",
+        "label": "Embedding"
       },
       {
         "id": "urn:ngm:class:training-data",
@@ -94,8 +94,8 @@
         "label": "Prompt Engineering"
       },
       {
-        "id": "urn:ngm:class:alignment",
-        "label": "Alignment"
+        "id": "urn:ngm:class:ai-alignment",
+        "label": "AI Alignment"
       },
       {
         "id": "urn:ngm:class:reinforcement-learning-from-human-feedback",
@@ -168,10 +168,6 @@
       {
         "id": "urn:ngm:class:scaling-laws",
         "label": "Scaling Laws"
-      },
-      {
-        "id": "urn:ngm:class:reinforcement-learning-from-human-feedback",
-        "label": "Reinforcement Learning from Human Feedback"
       }
     ],
     "implements": [
@@ -241,12 +237,12 @@
         "label": "Watermarking"
       },
       {
-        "id": "urn:ngm:class:alignment",
-        "label": "Alignment"
+        "id": "urn:ngm:class:ai-alignment",
+        "label": "AI Alignment"
       },
       {
-        "id": "urn:ngm:class:embeddings",
-        "label": "Embeddings"
+        "id": "urn:ngm:class:embedding",
+        "label": "Embedding"
       },
       {
         "id": "urn:ngm:class:gpu-compute",
@@ -348,8 +344,8 @@
         "label": "AI Safety"
       },
       {
-        "id": "urn:ngm:class:bias-in-ai",
-        "label": "Bias in AI"
+        "id": "urn:ngm:class:bias",
+        "label": "Bias"
       },
       {
         "id": "urn:ngm:class:model-collapse",
@@ -415,12 +411,12 @@
   "inheritedRelations": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:diffusion-models",
-        "label": "Diffusion Models"
+        "id": "urn:ngm:class:diffusion-model",
+        "label": "Diffusion Model"
       },
       {
-        "id": "urn:ngm:class:gan",
-        "label": "GAN"
+        "id": "urn:ngm:class:generative-adversarial-network",
+        "label": "Generative Adversarial Network"
       },
       {
         "id": "urn:ngm:class:large-language-model",
@@ -507,8 +503,8 @@
         "label": "Music Generation"
       },
       {
-        "id": "urn:ngm:class:procedural-content-generation",
-        "label": "Procedural Content Generation"
+        "id": "urn:ngm:class:procedural-generation",
+        "label": "Procedural Generation"
       },
       {
         "id": "urn:ngm:class:text-to-image",
@@ -619,6 +615,10 @@
     ],
     "bridgesTo": [
       {
+        "id": "urn:ngm:class:copyright",
+        "label": "Copyright"
+      },
+      {
         "id": "urn:ngm:class:decentralised-storage",
         "label": "Decentralised Storage"
       },
@@ -645,13 +645,25 @@
       {
         "id": "urn:ngm:class:metaverse",
         "label": "Metaverse"
-      },
-      {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
       }
     ],
     "uses": [
+      {
+        "id": "urn:ngm:class:fine-tuning",
+        "label": "Fine-Tuning"
+      },
+      {
+        "id": "urn:ngm:class:foundation-model",
+        "label": "Foundation Model"
+      },
+      {
+        "id": "urn:ngm:class:self-supervised-learning",
+        "label": "Self-Supervised Learning"
+      },
+      {
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
+      },
       {
         "id": "urn:ngm:class:deep-learning",
         "label": "Deep Learning"
@@ -667,22 +679,6 @@
       {
         "id": "urn:ngm:class:diffusion-model",
         "label": "Diffusion Model"
-      },
-      {
-        "id": "urn:ngm:class:foundation-model",
-        "label": "Foundation Model"
-      },
-      {
-        "id": "urn:ngm:class:generative-adversarial-network",
-        "label": "Generative Adversarial Network"
-      },
-      {
-        "id": "urn:ngm:class:large-language-model",
-        "label": "Large Language Model"
-      },
-      {
-        "id": "urn:ngm:class:latent-space",
-        "label": "Latent Space"
       }
     ],
     "supports": [
@@ -733,8 +729,8 @@
         "label": "NIST AI Standards"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:alan-turing-institute",
@@ -749,16 +745,20 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:deepfakes",
+        "label": "Deepfakes"
+      },
+      {
+        "id": "urn:ngm:class:multimodal-ai-architecture-ai",
+        "label": "Multimodal AI"
+      },
+      {
         "id": "urn:ngm:class:ai-infrastructure",
         "label": "AI Infrastructure"
       },
       {
         "id": "urn:ngm:class:machine-learning",
         "label": "Machine Learning"
-      },
-      {
-        "id": "urn:ngm:class:computational-creativity",
-        "label": "Computational Creativity"
       },
       {
         "id": "urn:ngm:class:creative-industries",
@@ -775,10 +775,6 @@
       {
         "id": "urn:ngm:class:prompt-engineering",
         "label": "Prompt Engineering"
-      },
-      {
-        "id": "urn:ngm:class:ai-technique",
-        "label": "AI Technique"
       }
     ]
   },
@@ -788,8 +784,8 @@
       "label": "Generative AI"
     },
     {
-      "slug": "ai-machine-learning",
-      "label": "AI Machine Learning"
+      "slug": "machine-learning",
+      "label": "Machine Learning"
     },
     {
       "slug": "large-language-model",
@@ -884,7 +880,7 @@
       "label": "Attention Mechanism"
     },
     {
-      "slug": "embeddings",
+      "slug": "embedding",
       "label": "Embeddings"
     },
     {
@@ -920,7 +916,7 @@
       "label": "Agentic AI"
     },
     {
-      "slug": "alignment",
+      "slug": "ai-alignment",
       "label": "Alignment"
     },
     {
@@ -950,10 +946,6 @@
   ],
   "backlinks": [
     {
-      "slug": "ai-machine-learning",
-      "label": "Ai Machine Learning"
-    },
-    {
       "slug": "audio-synthesis",
       "label": "Audio Synthesis"
     },
@@ -966,6 +958,14 @@
       "label": "Content Moderation"
     },
     {
+      "slug": "human-authored-content",
+      "label": "Human-Authored Content"
+    },
+    {
+      "slug": "machine-learning",
+      "label": "Machine Learning"
+    },
+    {
       "slug": "ai-core-concepts",
       "label": "ai core concepts"
     }
@@ -974,5 +974,177 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1706.03762"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2006.11239"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2011.13456"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2112.10752"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2212.09748"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2207.12598"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2203.02155"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2305.18290"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2212.08073"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2001.08361"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2203.15556"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2106.09685"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1312.6114"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1406.2661"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2005.14165"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2107.03374"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2105.05233"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2005.11401"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2404.16130"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2201.11903"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2211.17192"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://deepmind.google/models/veo/"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation"
+    },
+    {
+      "id": "24",
+      "rel": "standard",
+      "resource": "https://spec.c2pa.org/specifications/specifications/2.2/specs/C2PA_Specification"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://media.defense.gov/2025/Jan/29/2003634788/-1/-1/0/CSI-CONTENT-CREDENTIALS.PDF"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://blog.google/innovation-and-ai/products/google-synthid-ai-content-detector/"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://blog.google/innovation-and-ai/products/identifying-ai-generated-media-online/"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/code-practice-ai-generated-content"
+    },
+    {
+      "id": "30",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/C/2026/6005/oj/eng"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://www.morganlewis.com/pubs/2026/08/new-california-ai-disclosure-rules-become-operative"
+    },
+    {
+      "id": "32",
+      "rel": "standard",
+      "resource": "https://leginfo.legislature.ca.gov/faces/billCompareClient.xhtml?bill_id=202520260AB853&showamends=false"
+    },
+    {
+      "id": "33",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/publications/report-and-impact-assessment-on-copyright-and-artificial-intelligence"
+    },
+    {
+      "id": "34",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41586-024-07566-y"
+    }
+  ]
 }

@@ -34,10 +34,6 @@
       {
         "id": "urn:ngm:class:apple-inc-technology-corporation",
         "label": "Apple R1 Chip"
-      },
-      {
-        "id": "urn:ngm:class:apple-inc-technology-corporation-vision-pro",
-        "label": "visionOS"
       }
     ],
     "requires": [
@@ -48,6 +44,10 @@
       {
         "id": "urn:ngm:class:computer-vision",
         "label": "Computer Vision"
+      },
+      {
+        "id": "urn:ngm:class:spatial-computing",
+        "label": "Spatial Computing"
       }
     ],
     "enables": [
@@ -66,6 +66,10 @@
       {
         "id": "urn:ngm:class:spatial-user-interfaces",
         "label": "Spatial User Interface"
+      },
+      {
+        "id": "urn:ngm:class:augmented-reality",
+        "label": "Augmented Reality"
       }
     ],
     "dependsOn": [],
@@ -88,6 +92,10 @@
       {
         "id": "urn:ngm:class:metaverse",
         "label": "Metaverse"
+      },
+      {
+        "id": "urn:ngm:class:apple-inc-technology-corporation",
+        "label": "Apple Inc Technology Corporation"
       }
     ],
     "uses": [
@@ -132,6 +140,10 @@
       {
         "id": "urn:ngm:class:wearable-computing",
         "label": "Wearable Computing"
+      },
+      {
+        "id": "urn:ngm:class:mixed-reality",
+        "label": "Mixed Reality"
       }
     ]
   },
@@ -191,8 +203,8 @@
         "label": "Passthrough Camera"
       },
       {
-        "id": "urn:ngm:class:spatial-audio-system",
-        "label": "Spatial Audio System"
+        "id": "urn:ngm:class:spatial-audio",
+        "label": "Spatial Audio"
       },
       {
         "id": "urn:ngm:class:tracking-system",
@@ -243,10 +255,6 @@
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:augmented-reality",
-        "label": "Augmented Reality"
-      },
-      {
         "id": "urn:ngm:class:immersive-collaboration",
         "label": "Immersive Collaboration"
       },
@@ -273,6 +281,10 @@
       {
         "id": "urn:ngm:class:immersive-computing",
         "label": "Immersive Computing"
+      },
+      {
+        "id": "urn:ngm:class:metaverse",
+        "label": "Metaverse"
       }
     ],
     "dependsOn": [
@@ -327,12 +339,12 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:ai-inference",
-        "label": "AI Inference"
-      },
-      {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
+      },
+      {
+        "id": "urn:ngm:class:inference",
+        "label": "Inference"
       },
       {
         "id": "urn:ngm:class:artificial-intelligence",
@@ -389,8 +401,8 @@
         "label": "Spatial Computing"
       },
       {
-        "id": "urn:ngm:class:spatial-computing-paradigm",
-        "label": "Spatial Computing Paradigm"
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
       }
     ],
     "supports": [
@@ -469,25 +481,38 @@
         "label": "Human Computer Interaction"
       },
       {
-        "id": "urn:ngm:class:sc-display-and-rendering",
-        "label": "Display and Rendering"
-      },
-      {
         "id": "urn:ngm:class:positioning-navigation-and-timing",
         "label": "Positioning Navigation and Timing"
       },
       {
         "id": "urn:ngm:class:affective-computing",
         "label": "Affective Computing"
+      },
+      {
+        "id": "urn:ngm:class:conversational-ai",
+        "label": "Conversational AI"
       }
     ]
   },
-  "wikilinks": [],
-  "backlinks": [
+  "wikilinks": [
     {
-      "slug": "collision-detection",
-      "label": "Collision Detection"
+      "slug": "spatial-computing",
+      "label": "Spatial Computing"
     },
+    {
+      "slug": "augmented-reality",
+      "label": "Augmented Reality"
+    },
+    {
+      "slug": "apple",
+      "label": "Apple"
+    },
+    {
+      "slug": "mixed-reality",
+      "label": "Mixed Reality"
+    }
+  ],
+  "backlinks": [
     {
       "slug": "collision-detection",
       "label": "Collision Detection"
@@ -511,6 +536,10 @@
     {
       "slug": "vircadia",
       "label": "Vircadia"
+    },
+    {
+      "slug": "visual-fidelity",
+      "label": "Visual Fidelity"
     }
   ],
   "reviewBinding": {

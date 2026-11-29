@@ -4,30 +4,31 @@ type: Class
 title: Cold Chain Monitoring
 resource: urn:ngm:class:cold-chain-monitoring
 domain: infrastructure
-description: Cold chain monitoring is an integrated infrastructure discipline encompassing sensor networks, communication protocols, data management platforms, and provenance-recording systems that collectively maintain, verify, and audit temperature-controlled conditions for perishable goods across the entir...
+description: Cold chain monitoring is the continuous measurement, recording and verification of temperature, and often humidity, shock and location, for perishable goods such as medicines, vaccines, blood components and fresh food as they move through storage and transport. Sensors, data loggers and connected gateways feed software that raises alerts on excursions and keeps an auditable record, which regulator
 maturity: established
 quality: 0.52
 is-a:
   - urn:ngm:class:infra-legal-and-regulatory
-  - urn:ngm:class:monitoring-systems
+  - urn:ngm:class:monitoring-system
   - urn:ngm:class:sensor-networks
   - urn:ngm:class:traceability
   - urn:ngm:class:compliance-infrastructure
-  - urn:ngm:class:logistics-management
+  - urn:ngm:class:logistics
 hasPart:
   - urn:ngm:class:edge-gateway
   - urn:ngm:class:rfid
   - urn:ngm:class:asset-registry
   - urn:ngm:class:compliance-dashboard
   - urn:ngm:class:digital-twin
-  - urn:ngm:class:io-t-sensors
-  - urn:ngm:class:smart-contracts
-  - urn:ngm:class:io-t-sensors
+  - urn:ngm:class:iot-sensor
+  - urn:ngm:class:smart-contract
+  - urn:ngm:class:iot-sensor
   - urn:ngm:class:temperature-logger
   - urn:ngm:class:blockchain-records
   - urn:ngm:class:alert-system
   - urn:ngm:class:data-analytics-platform
   - urn:ngm:class:certificate-of-compliance
+  - urn:ngm:class:io-t-sensor-network
 requires:
   - urn:ngm:class:gs-1-standards
   - urn:ngm:class:internet-of-things
@@ -37,6 +38,7 @@ requires:
   - urn:ngm:class:calibration-standards
   - urn:ngm:class:cloud-computing
   - urn:ngm:class:refrigeration-technology
+  - urn:ngm:class:blockchain-network
 enables:
   - urn:ngm:class:compliance-evidence
   - urn:ngm:class:food-safety
@@ -47,7 +49,6 @@ enables:
   - urn:ngm:class:regulatory-reporting
   - urn:ngm:class:excursion-detection
   - urn:ngm:class:automated-lot-release
-  - urn:ngm:class:sustainability-reporting
 dependsOn:
   - urn:ngm:class:logistics
   - urn:ngm:class:refrigeration-technology
@@ -72,7 +73,7 @@ contrastsWith:
   - urn:ngm:class:centralised-data-silos
   - urn:ngm:class:periodic-checkpoint-monitoring
 bridgesTo:
-  - urn:ngm:class:logistics-management
+  - urn:ngm:class:logistics
   - urn:ngm:class:supply-chain
 uses:
   - urn:ngm:class:gs1-epcis
@@ -83,9 +84,10 @@ uses:
   - urn:ngm:class:blockchain
   - urn:ngm:class:digital-twin
   - urn:ngm:class:machine-learning
-  - urn:ngm:class:smart-contracts
+  - urn:ngm:class:smart-contract
   - urn:ngm:class:zero-knowledge-proof
   - urn:ngm:class:satellite-connectivity
+  - urn:ngm:class:permissioned-blockchain
 supports:
   - urn:ngm:class:food-safety
   - urn:ngm:class:pharmaceutical-supply-chain
@@ -93,7 +95,6 @@ supports:
   - urn:ngm:class:vaccine-distribution
   - urn:ngm:class:biologics-logistics
   - urn:ngm:class:chemical-logistics
-  - urn:ngm:class:sustainability-reporting
   - urn:ngm:class:insurance-claims-processing
 standardizedBy:
   - urn:ngm:class:codex-alimentarius
@@ -103,27 +104,23 @@ standardizedBy:
   - urn:ngm:class:iso-22000
   - urn:ngm:class:who-evm
   - urn:ngm:class:eu-gdp-guidelines
-  - urn:ngm:class:dscsa-compliance
   - urn:ngm:class:mhra-gdp-chapter-9
   - urn:ngm:class:uk-food-standards-agency
 relatedTo:
   - urn:ngm:class:food-safety
   - urn:ngm:class:internet-of-things
-  - urn:ngm:class:logistics
   - urn:ngm:class:pharmaceutical-supply-chain
   - urn:ngm:class:rfid
-  - urn:ngm:class:sensor-networks
   - urn:ngm:class:supply-chain
-  - urn:ngm:class:traceability
   - urn:ngm:class:asset-registry
   - urn:ngm:class:blockchain
   - urn:ngm:class:digital-twin
-  - urn:ngm:class:smart-contracts
+  - urn:ngm:class:smart-contract
   - urn:ngm:class:food-supply-chain
   - urn:ngm:class:pharmaceutical-logistics
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:00:00Z"}
 ---
 
 # Cold Chain Monitoring
 
-Cold chain monitoring is an integrated infrastructure discipline encompassing sensor networks, communication protocols, data management platforms, and provenance-recording systems that collectively maintain, verify, and audit temperature-controlled conditions for perishable goods across the entir...
+Cold chain monitoring is the continuous measurement, recording and verification of temperature, and often humidity, shock and location, for perishable goods such as medicines, vaccines, blood components and fresh food as they move through storage and transport. Sensors, data loggers and connected gateways feed software that raises alerts on excursions and keeps an auditable record, which regulators and trading partners use to judge whether a product remained fit for use.

@@ -10,7 +10,7 @@ quality: 0
 is-a:
   - urn:ngm:class:sc-content-and-assets
 enables:
-  - urn:ngm:class:procedural-content-generation
+  - urn:ngm:class:procedural-generation
   - urn:ngm:class:adaptive-virtual-world
 uses:
   - urn:ngm:class:procedural-generation

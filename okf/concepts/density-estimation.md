@@ -19,7 +19,6 @@ enables:
 implements:
   - urn:ngm:class:gaussian-mixture-model
   - urn:ngm:class:normalising-flow
-  - urn:ngm:class:normalising-flow
 contrastsWith:
   - urn:ngm:class:supervised-learning
 uses:

@@ -9,7 +9,6 @@ maturity: emerging
 quality: 0
 is-a:
   - urn:ngm:class:ai-technique
-  - urn:ngm:class:owl-thing
 enables:
   - urn:ngm:class:deep-learning
   - urn:ngm:class:ai-augmented-software-engineering

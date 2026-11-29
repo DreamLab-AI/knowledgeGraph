@@ -21,7 +21,7 @@ enables:
   - urn:ngm:class:algorithmic-accountability
 dependsOn:
   - urn:ngm:class:bias-mitigation-techniques
-  - urn:ngm:class:ai-fairness
+  - urn:ngm:class:fairness
   - urn:ngm:class:statistical-learning-theory
   - urn:ngm:class:protected-attributes
 contrastsWith:

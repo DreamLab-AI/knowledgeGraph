@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "ReAct (Reasoning and Acting) is a prompting paradigm for large language models that interleaves free-form reasoning traces (Thought steps) with structured external action calls in a single output sequence, enabling models to dynamically plan multi-step tasks, observe the results of tool invocations, and revise their reasoning accordingly. The framework produces an alternating Thought\u2013Action\u2013Observation loop that grounds model inference in real-world feedback, contrasting with pure chain-of-thought prompting (reasoning without action) and pure action-only agents (action without transparent reasoning). Originally demonstrated by Yao et al. (2022) on knowledge-intensive QA and interactive decision benchmarks, ReAct has become the foundational interaction primitive underpinning modern agentic AI systems, tool-augmented LLMs, and multi-agent orchestration frameworks.",
+  "definition": "ReAct (Reasoning and Acting) is a prompting and agent-design pattern in which a [[Large Language Model]] alternates between written reasoning steps and calls to external tools or environments, reading each result before deciding what to do next. Introduced by Shunyu Yao and colleagues in 2022, it joins chain-of-thought reasoning to tool use in a single Thought, Action, Observation loop. That loop is now the default skeleton of most tool-calling AI agents.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-technique",
@@ -65,6 +65,14 @@
       {
         "id": "urn:ngm:class:interpretable-ai",
         "label": "Interpretable AI"
+      },
+      {
+        "id": "urn:ngm:class:autonomous-task-execution",
+        "label": "Autonomous Task Execution"
+      },
+      {
+        "id": "urn:ngm:class:tool-use",
+        "label": "Tool Use"
       }
     ],
     "dependsOn": [
@@ -127,11 +135,29 @@
       {
         "id": "urn:ngm:class:scratchpad-reasoning",
         "label": "Scratchpad Reasoning"
+      },
+      {
+        "id": "urn:ngm:class:tool-use",
+        "label": "Tool Use"
+      },
+      {
+        "id": "urn:ngm:class:large-language-model",
+        "label": "Large Language Model"
       }
     ],
-    "supports": [],
+    "supports": [
+      {
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
+      }
+    ],
     "standardizedBy": [],
-    "partOf": [],
+    "partOf": [
+      {
+        "id": "urn:ngm:class:prompt-engineering",
+        "label": "Prompt Engineering"
+      }
+    ],
     "relatedTo": [
       {
         "id": "urn:ngm:class:reasoning",
@@ -152,6 +178,22 @@
       {
         "id": "urn:ngm:class:prompting-technique",
         "label": "Prompting Technique"
+      },
+      {
+        "id": "urn:ngm:class:prompt-engineering",
+        "label": "Prompt Engineering"
+      },
+      {
+        "id": "urn:ngm:class:chain-of-thought",
+        "label": "Chain-of-Thought Reasoning"
+      },
+      {
+        "id": "urn:ngm:class:in-context-learning",
+        "label": "In-Context Learning"
+      },
+      {
+        "id": "urn:ngm:class:few-shot-learning",
+        "label": "Few-Shot Learning"
       }
     ]
   },
@@ -262,10 +304,6 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
       },
@@ -286,12 +324,16 @@
   "wikilinks": [],
   "backlinks": [
     {
-      "slug": "agents",
-      "label": "Agents"
+      "slug": "agent",
+      "label": "Agent"
     },
     {
       "slug": "automatic-prompt-optimisation",
       "label": "Automatic Prompt Optimisation"
+    },
+    {
+      "slug": "autonomous-task-execution",
+      "label": "Autonomous Task Execution"
     },
     {
       "slug": "cli-multi-agent-systems",
@@ -318,5 +360,77 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2210.03629"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://iclr.cc/virtual/2023/poster/11003"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://github.com/ysymyth/ReAct/blob/master/README.md"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2201.11903"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2303.11366"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2305.10601"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2402.01030"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://docs.langchain.com/oss/python/migrate/langgraph-v1"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://docs.langchain.com/oss/python/migrate/langchain-v1"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/anthology-files/anthology-files/pdf/emnlp/2025.emnlp-main.1697.pdf"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/pdf/2505.09970.pdf"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2512.03560v1"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/pdf/2508.16279"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2405.13966v1"
+    }
+  ]
 }

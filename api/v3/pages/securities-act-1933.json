@@ -172,12 +172,12 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:compliance",
-        "label": "Compliance"
+        "id": "urn:ngm:class:aml-kyc-compliance",
+        "label": "AML KYC Compliance"
       },
       {
-        "id": "urn:ngm:class:kyc-aml",
-        "label": "KYC/AML"
+        "id": "urn:ngm:class:compliance",
+        "label": "Compliance"
       },
       {
         "id": "urn:ngm:class:capital-adequacy",
@@ -286,8 +286,8 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:ico",
-        "label": "ICO"
+        "id": "urn:ngm:class:initial-coin-offering",
+        "label": "Initial Coin Offering"
       },
       {
         "id": "urn:ngm:class:security-token-offering",
@@ -302,12 +302,12 @@
         "label": "Decentralised Finance"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       },
       {
-        "id": "urn:ngm:class:regtech",
-        "label": "RegTech"
+        "id": "urn:ngm:class:regulatory-technology",
+        "label": "Regulatory Technology"
       },
       {
         "id": "urn:ngm:class:ai-governance-and-ethics",
@@ -316,6 +316,12 @@
       {
         "id": "urn:ngm:class:data-governance",
         "label": "Data Governance"
+      }
+    ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -342,10 +348,6 @@
         "label": "SEC"
       },
       {
-        "id": "urn:ngm:class:basel-committee",
-        "label": "Basel Committee"
-      },
-      {
         "id": "urn:ngm:class:basel-committee-on-banking-supervision",
         "label": "Basel Committee on Banking Supervision"
       },
@@ -368,6 +370,10 @@
       {
         "id": "urn:ngm:class:oecd-ai-principles",
         "label": "OECD Principles on AI"
+      },
+      {
+        "id": "urn:ngm:class:iso-iec",
+        "label": "ISO/IEC"
       }
     ],
     "partOf": [
@@ -378,12 +384,8 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:financial-regulation",
-        "label": "Financial Regulation"
-      },
-      {
-        "id": "urn:ngm:class:ico",
-        "label": "ICO"
+        "id": "urn:ngm:class:initial-coin-offering",
+        "label": "Initial Coin Offering"
       },
       {
         "id": "urn:ngm:class:security-token-offering",
@@ -408,6 +410,10 @@
       {
         "id": "urn:ngm:class:corporate-governance",
         "label": "Corporate Governance"
+      },
+      {
+        "id": "urn:ngm:class:multi-stakeholder-governance",
+        "label": "Multi-Stakeholder Governance"
       }
     ]
   },

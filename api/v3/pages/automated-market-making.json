@@ -43,10 +43,6 @@
       {
         "id": "urn:ngm:class:liquidity-provision",
         "label": "Liquidity Provision"
-      },
-      {
-        "id": "urn:ngm:class:price-oracle",
-        "label": "Price Oracle Integration"
       }
     ],
     "enables": [
@@ -203,8 +199,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       }
     ],
     "contrastsWith": [

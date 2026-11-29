@@ -28,7 +28,7 @@ relatedTo:
   - urn:ngm:class:eip-1559
   - urn:ngm:class:miner
   - urn:ngm:class:transaction-fee
-  - urn:ngm:class:token-economics
+  - urn:ngm:class:tokenomics
   - urn:ngm:class:proof-of-work
   - urn:ngm:class:proof-of-stake
   - urn:ngm:class:mechanism-design

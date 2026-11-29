@@ -261,8 +261,8 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:camera-models",
-        "label": "Camera Models"
+        "id": "urn:ngm:class:camera-model",
+        "label": "Camera Model"
       },
       {
         "id": "urn:ngm:class:computer-vision-algorithms",
@@ -285,6 +285,14 @@
     ],
     "bridgesTo": [
       {
+        "id": "urn:ngm:class:geodesy",
+        "label": "Geodesy"
+      },
+      {
+        "id": "urn:ngm:class:lidar",
+        "label": "Lidar"
+      },
+      {
         "id": "urn:ngm:class:3-d-reconstruction",
         "label": "3D Reconstruction"
       },
@@ -301,23 +309,27 @@
         "label": "Extended Reality (XR)"
       },
       {
-        "id": "urn:ngm:class:geodesy",
-        "label": "Geodesy"
-      },
-      {
         "id": "urn:ngm:class:gesture-recognition",
         "label": "Gesture Recognition"
       },
       {
         "id": "urn:ngm:class:location-based-service",
         "label": "Location Based Service"
-      },
-      {
-        "id": "urn:ngm:class:augmented-reality",
-        "label": "Augmented Reality"
       }
     ],
     "uses": [
+      {
+        "id": "urn:ngm:class:bundle-adjustment",
+        "label": "Bundle Adjustment"
+      },
+      {
+        "id": "urn:ngm:class:epipolar-geometry",
+        "label": "Epipolar Geometry"
+      },
+      {
+        "id": "urn:ngm:class:ground-control-point",
+        "label": "Ground Control Point"
+      },
       {
         "id": "urn:ngm:class:computer-vision",
         "label": "Computer Vision"
@@ -337,18 +349,6 @@
       {
         "id": "urn:ngm:class:hand-tracking",
         "label": "Hand Tracking"
-      },
-      {
-        "id": "urn:ngm:class:haptic-feedback",
-        "label": "Haptic Feedback"
-      },
-      {
-        "id": "urn:ngm:class:head-mounted-display",
-        "label": "Head-Mounted Display"
-      },
-      {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
       }
     ],
     "supports": [
@@ -379,6 +379,14 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:3-d-gaussian-splatting",
+        "label": "3D Gaussian Splatting"
+      },
+      {
+        "id": "urn:ngm:class:neural-radiance-field",
+        "label": "Neural Radiance Field"
+      },
+      {
         "id": "urn:ngm:class:avatar-system",
         "label": "Avatar System"
       },
@@ -401,14 +409,6 @@
       {
         "id": "urn:ngm:class:positioning-navigation-and-timing",
         "label": "Positioning Navigation and Timing"
-      },
-      {
-        "id": "urn:ngm:class:affective-computing",
-        "label": "Affective Computing"
-      },
-      {
-        "id": "urn:ngm:class:conversational-ai",
-        "label": "Conversational AI"
       }
     ]
   },

@@ -4,7 +4,7 @@ type: Class
 title: Facial Action Coding System
 resource: urn:ngm:class:facial-action-coding-system
 domain: artificial-intelligence
-description: The Facial Action Coding System (FACS) is a comprehensive, anatomically grounded taxonomy for objectively describing and encoding visible facial movements by decomposing expressions into discrete Action Units (AUs), each corresponding to the contraction of one or more specific facial muscles. Developed originally by Swedish anatomist Carl-Herman Hjortsjö and systematised by psychologists Paul Ekma
+description: The Facial Action Coding System (FACS) is an anatomically based scheme for describing visible facial movement. Observers, or increasingly algorithms, record which numbered Action Units appear in a face, and at what intensity and timing, without deciding what emotion the movement means. Developed by Paul Ekman and Wallace Friesen from earlier anatomical work, it is the standard label vocabulary for
 maturity: established
 quality: 0.92
 is-a:
@@ -21,6 +21,7 @@ requires:
   - urn:ngm:class:facial-landmark-detection
   - urn:ngm:class:feature-extraction
   - urn:ngm:class:annotated-dataset
+  - urn:ngm:class:image-processing
 enables:
   - urn:ngm:class:emotion-recognition
   - urn:ngm:class:empathetic-ai
@@ -50,17 +51,14 @@ standardizedBy:
 relatedTo:
   - urn:ngm:class:emotion-recognition
   - urn:ngm:class:empathetic-ai
-  - urn:ngm:class:computer-vision
   - urn:ngm:class:multimodal-ai-architecture-ai
   - urn:ngm:class:transfer-learning
   - urn:ngm:class:cognitive-science
-  - urn:ngm:class:multimodal-ai-architecture-ai
-  - urn:ngm:class:facial-action-coding-system
   - urn:ngm:class:deepfake-detection
   - urn:ngm:class:motion-tracking
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T01:00:00Z"}
 ---
 
 # Facial Action Coding System
 
-The Facial Action Coding System (FACS) is a comprehensive, anatomically grounded taxonomy for objectively describing and encoding visible facial movements by decomposing expressions into discrete Action Units (AUs), each corresponding to the contraction of one or more specific facial muscles. Developed originally by Swedish anatomist Carl-Herman Hjortsjö and systematised by psychologists Paul Ekman and Wallace V. Friesen in 1978, FACS provides a muscle-based, observer-independent vocabulary for facial behaviour that separates objective biomechanical measurement from subjective emotional interpretation. It is the foundational measurement framework for automated Emotion Recognition, avatar facial animation, clinical pain and depression assessment, and affective computing research.
+The Facial Action Coding System (FACS) is an anatomically based scheme for describing visible facial movement. Observers, or increasingly algorithms, record which numbered Action Units appear in a face, and at what intensity and timing, without deciding what emotion the movement means. Developed by Paul Ekman and Wallace Friesen from earlier anatomical work, it is the standard label vocabulary for behavioural research, clinical pain measurement, facial animation and automated facial behaviour analysis.

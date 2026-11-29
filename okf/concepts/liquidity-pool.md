@@ -4,7 +4,7 @@ type: Class
 title: Liquidity Pool
 resource: urn:ngm:class:liquidity-pool
 domain: blockchain
-description: A smart contract-governed reserve of paired cryptocurrency tokens that enables decentralized trading through automated market-making algorithms, providing continuous liquidity without traditional order books.
+description: A liquidity pool is a smart contract that holds reserves of two or more tokens deposited by liquidity providers and lets anyone trade against those reserves at prices set by a fixed algorithm, in place of an order book. It is the core mechanism of automated market makers on decentralised exchanges, where pool depositors earn a share of swap fees in return for bearing price risk.
 maturity: established
 quality: 0.35
 is-a:
@@ -28,14 +28,29 @@ dependsOn:
   - urn:ngm:class:blockchain
   - urn:ngm:class:token-standard
   - urn:ngm:class:cryptographic-verification
+contrastsWith:
+  - urn:ngm:class:order-book
+bridgesTo:
+  - urn:ngm:class:market-maker
+  - urn:ngm:class:asset-liquidity
+uses:
+  - urn:ngm:class:constant-product-formula
 partOf:
   - urn:ngm:class:defi-protocol
   - urn:ngm:class:decentralised-exchange
-  - urn:ngm:class:decentralized-exchange-dex
-  - urn:ngm:class:defi-protocol
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+relatedTo:
+  - urn:ngm:class:impermanent-loss
+  - urn:ngm:class:concentrated-liquidity
+  - urn:ngm:class:slippage
+  - urn:ngm:class:uniswap
+  - urn:ngm:class:liquidity-mining
+  - urn:ngm:class:arbitrage
+  - urn:ngm:class:curve-finance
+  - urn:ngm:class:balancer
+  - urn:ngm:class:total-value-locked
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T15:20:00Z"}
 ---
 
 # Liquidity Pool
 
-A smart contract-governed reserve of paired cryptocurrency tokens that enables decentralized trading through automated market-making algorithms, providing continuous liquidity without traditional order books.
+A liquidity pool is a smart contract that holds reserves of two or more tokens deposited by liquidity providers and lets anyone trade against those reserves at prices set by a fixed algorithm, in place of an order book. It is the core mechanism of automated market makers on decentralised exchanges, where pool depositors earn a share of swap fees in return for bearing price risk.

@@ -115,6 +115,10 @@
         "label": "Asset Management"
       },
       {
+        "id": "urn:ngm:class:asset-management-system",
+        "label": "Asset Management System"
+      },
+      {
         "id": "urn:ngm:class:foundation-model",
         "label": "Foundation Model"
       },
@@ -137,10 +141,6 @@
       {
         "id": "urn:ngm:class:autonomous-system",
         "label": "Autonomous System"
-      },
-      {
-        "id": "urn:ngm:class:computer-vision",
-        "label": "Computer Vision"
       }
     ],
     "requires": [
@@ -251,6 +251,10 @@
         "label": "C2PA"
       },
       {
+        "id": "urn:ngm:class:c2-pa-standard",
+        "label": "C2PA Standard"
+      },
+      {
         "id": "urn:ngm:class:content-provenance",
         "label": "Content Provenance"
       },
@@ -273,10 +277,6 @@
       {
         "id": "urn:ngm:class:text-generation",
         "label": "Text Generation"
-      },
-      {
-        "id": "urn:ngm:class:video-generation",
-        "label": "Video Generation"
       }
     ],
     "contrastsWith": [
@@ -319,6 +319,10 @@
         "label": "Spatial Computing"
       },
       {
+        "id": "urn:ngm:class:copyright",
+        "label": "Copyright"
+      },
+      {
         "id": "urn:ngm:class:decentralised-storage",
         "label": "Decentralised Storage"
       },
@@ -333,10 +337,6 @@
       {
         "id": "urn:ngm:class:smart-contract",
         "label": "Smart Contract"
-      },
-      {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
       }
     ],
     "uses": [
@@ -369,8 +369,8 @@
         "label": "Prompt Engineering"
       },
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       }
     ],
     "supports": [
@@ -387,8 +387,8 @@
         "label": "Human Computer Interaction"
       },
       {
-        "id": "urn:ngm:class:decentralized-ai",
-        "label": "Decentralized AI"
+        "id": "urn:ngm:class:decentralised-ai",
+        "label": "Decentralised Ai"
       },
       {
         "id": "urn:ngm:class:federated-learning",
@@ -417,8 +417,8 @@
         "label": "NIST AI Standards"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -436,10 +436,6 @@
       }
     ],
     "relatedTo": [
-      {
-        "id": "urn:ngm:class:ai-application",
-        "label": "AI Application"
-      },
       {
         "id": "urn:ngm:class:c2-pa",
         "label": "C2PA"
@@ -461,12 +457,16 @@
         "label": "Human-AI Collaboration"
       },
       {
-        "id": "urn:ngm:class:intellectual-property",
+        "id": "urn:ngm:class:intellectual-property-rights",
         "label": "Intellectual Property"
       },
       {
-        "id": "urn:ngm:class:intellectual-property-rights-framework",
-        "label": "Intellectual Property"
+        "id": "urn:ngm:class:metaverse-content",
+        "label": "Metaverse Content"
+      },
+      {
+        "id": "urn:ngm:class:spatial-computing",
+        "label": "Spatial Computing"
       }
     ]
   },

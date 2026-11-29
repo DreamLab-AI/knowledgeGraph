@@ -19,8 +19,6 @@ enables:
   - urn:ngm:class:financial-technology
   - urn:ngm:class:cross-border-payments
   - urn:ngm:class:tokenized-asset
-  - urn:ngm:class:cross-border-payments
-  - urn:ngm:class:tokenized-asset
 implements:
   - urn:ngm:class:central-bank-digital-currency
   - urn:ngm:class:one-country-two-systems
@@ -31,7 +29,7 @@ bridgesTo:
   - urn:ngm:class:decentralised-finance
   - urn:ngm:class:renminbi-internationalisation
 uses:
-  - urn:ngm:class:distributed-ledger-technology
+  - urn:ngm:class:distributed-ledger
   - urn:ngm:class:real-time-gross-settlement
 supports:
   - urn:ngm:class:digital-asset

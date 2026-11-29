@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Cursor is an AI-native code editor developed by Anysphere, built on a Visual Studio Code foundation and deeply integrated with large language models to provide inline code completion, multi-file agentic editing, natural-language chat over the codebase, and autonomous background agents. As of 2026, Cursor is the leading independent AI coding assistant by revenue, having reached $2 billion ARR and a $29.3 billion Series D valuation, and is used by over 64% of Fortune 500 companies.",
+  "definition": "Cursor is an AI-native code editor and agent platform made by Anysphere, built as a fork of Visual Studio Code. It combines inline completion, natural-language editing, a codebase-wide semantic index and autonomous agents that run locally or in cloud sandboxes. Launched in 2023, it grew into one of the most widely used AI coding tools and, since August 2026, has been a wholly owned part of SpaceX.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:software-development",
@@ -68,10 +68,6 @@
       {
         "id": "urn:ngm:class:retrieval-augmented-generation",
         "label": "Retrieval-Augmented Generation"
-      },
-      {
-        "id": "urn:ngm:class:large-language-model",
-        "label": "Large Language Model"
       },
       {
         "id": "urn:ngm:class:natural-language-processing",
@@ -192,14 +188,6 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:generative-ai",
-        "label": "Generative AI"
-      },
-      {
-        "id": "urn:ngm:class:agentic-ai",
-        "label": "Agentic AI"
-      },
-      {
         "id": "urn:ngm:class:llm-agents",
         "label": "LLM Agents"
       },
@@ -220,9 +208,9 @@
       "slug": "agent-based-modelling"
     },
     {
-      "id": "urn:ngm:class:ai-agents",
-      "label": "AI Agents",
-      "slug": "ai-agents"
+      "id": "urn:ngm:class:ai-agent",
+      "label": "AI Agent",
+      "slug": "ai-agent"
     },
     {
       "id": "urn:ngm:class:ai-application",
@@ -283,11 +271,6 @@
       "id": "urn:ngm:class:autonomous-agent",
       "label": "Autonomous Agent",
       "slug": "autonomous-agent"
-    },
-    {
-      "id": "urn:ngm:class:complex-systems-science",
-      "label": "Complex Systems Science",
-      "slug": "complex-systems-science"
     },
     {
       "id": "urn:ngm:class:complexity-science",
@@ -372,6 +355,14 @@
         "label": "Code Review"
       },
       {
+        "id": "urn:ngm:class:continuous-deployment",
+        "label": "Continuous Deployment"
+      },
+      {
+        "id": "urn:ngm:class:continuous-integration",
+        "label": "Continuous Integration"
+      },
+      {
         "id": "urn:ngm:class:requirements-engineering",
         "label": "Requirements Engineering"
       },
@@ -384,23 +375,19 @@
         "label": "Software Testing"
       },
       {
-        "id": "urn:ngm:class:diffusion-models",
-        "label": "Diffusion Models"
+        "id": "urn:ngm:class:diffusion-model",
+        "label": "Diffusion Model"
       },
       {
-        "id": "urn:ngm:class:gan",
-        "label": "GAN"
-      },
-      {
-        "id": "urn:ngm:class:large-language-model",
-        "label": "Large Language Model"
-      },
-      {
-        "id": "urn:ngm:class:neural-network",
-        "label": "Neural Network"
+        "id": "urn:ngm:class:generative-adversarial-network",
+        "label": "Generative Adversarial Network"
       }
     ],
     "requires": [
+      {
+        "id": "urn:ngm:class:code-review",
+        "label": "Code Review"
+      },
       {
         "id": "urn:ngm:class:programming-paradigm",
         "label": "Programming Paradigm"
@@ -408,6 +395,14 @@
       {
         "id": "urn:ngm:class:software-design-pattern",
         "label": "Software Design Pattern"
+      },
+      {
+        "id": "urn:ngm:class:software-engineering",
+        "label": "Software Engineering"
+      },
+      {
+        "id": "urn:ngm:class:version-control",
+        "label": "Version Control"
       },
       {
         "id": "urn:ngm:class:gpu-compute",
@@ -420,24 +415,16 @@
       {
         "id": "urn:ngm:class:model-architecture",
         "label": "Model Architecture"
-      },
-      {
-        "id": "urn:ngm:class:neural-network-training",
-        "label": "Neural Network Training"
-      },
-      {
-        "id": "urn:ngm:class:foundation-model",
-        "label": "Foundation Model"
-      },
-      {
-        "id": "urn:ngm:class:memory-management",
-        "label": "Memory Management"
       }
     ],
     "enables": [
       {
         "id": "urn:ngm:class:ai-augmented-software-engineering",
         "label": "AI-Augmented Software Engineering"
+      },
+      {
+        "id": "urn:ngm:class:ai-deployment",
+        "label": "AI Deployment"
       },
       {
         "id": "urn:ngm:class:cloud-native-applications",
@@ -452,23 +439,23 @@
         "label": "Open Source Software"
       },
       {
+        "id": "urn:ngm:class:quality-assurance",
+        "label": "Quality Assurance"
+      },
+      {
         "id": "urn:ngm:class:ai-art-generation",
         "label": "AI Art"
       },
       {
         "id": "urn:ngm:class:automated-design",
         "label": "Automated Design"
-      },
-      {
-        "id": "urn:ngm:class:content-creation",
-        "label": "Content Creation"
-      },
-      {
-        "id": "urn:ngm:class:creative-ai",
-        "label": "Creative AI"
       }
     ],
     "dependsOn": [
+      {
+        "id": "urn:ngm:class:agile-software-development",
+        "label": "Agile Development"
+      },
       {
         "id": "urn:ngm:class:cloud-computing",
         "label": "Cloud Computing"
@@ -476,6 +463,10 @@
       {
         "id": "urn:ngm:class:containerisation",
         "label": "Containerisation"
+      },
+      {
+        "id": "urn:ngm:class:project-management",
+        "label": "Project Management"
       },
       {
         "id": "urn:ngm:class:embedding-model",
@@ -492,17 +483,17 @@
       {
         "id": "urn:ngm:class:vector-database",
         "label": "Vector Database"
-      },
-      {
-        "id": "urn:ngm:class:behavioral-modeling",
-        "label": "Behavioural Modelling"
-      },
-      {
-        "id": "urn:ngm:class:computational-modelling",
-        "label": "Computational Modelling"
       }
     ],
     "implements": [
+      {
+        "id": "urn:ngm:class:devops",
+        "label": "DevOps"
+      },
+      {
+        "id": "urn:ngm:class:mlops",
+        "label": "MLOps"
+      },
       {
         "id": "urn:ngm:class:audio-generation",
         "label": "Audio Generation"
@@ -526,14 +517,6 @@
       {
         "id": "urn:ngm:class:chain-of-thought",
         "label": "Chain of Thought"
-      },
-      {
-        "id": "urn:ngm:class:function-calling",
-        "label": "Function Calling"
-      },
-      {
-        "id": "urn:ngm:class:re-act-pattern",
-        "label": "ReAct Pattern"
       }
     ],
     "contrastsWith": [
@@ -572,16 +555,24 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:ai-code-generation",
-        "label": "AI Code Generation"
-      },
-      {
         "id": "urn:ngm:class:code-generation",
         "label": "AI Code Generation"
       },
       {
+        "id": "urn:ngm:class:data-governance",
+        "label": "Data Governance"
+      },
+      {
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
+      },
+      {
         "id": "urn:ngm:class:machine-learning-engineering",
         "label": "Machine Learning Engineering"
+      },
+      {
+        "id": "urn:ngm:class:copyright",
+        "label": "Copyright"
       },
       {
         "id": "urn:ngm:class:decentralised-storage",
@@ -594,48 +585,40 @@
       {
         "id": "urn:ngm:class:nft",
         "label": "NFT"
-      },
-      {
-        "id": "urn:ngm:class:smart-contract",
-        "label": "Smart Contract"
-      },
-      {
-        "id": "urn:ngm:class:agent-based-modelling",
-        "label": "Agent-Based Modelling"
       }
     ],
     "uses": [
       {
+        "id": "urn:ngm:class:ai-development-tools",
+        "label": "AI Development Tools"
+      },
+      {
         "id": "urn:ngm:class:continuous-integration",
         "label": "Continuous Integration"
+      },
+      {
+        "id": "urn:ngm:class:empirical-experimental-design-tracking",
+        "label": "Experiment Tracking"
       },
       {
         "id": "urn:ngm:class:integrated-development-environment",
         "label": "Integrated Development Environment"
       },
       {
-        "id": "urn:ngm:class:programming-language",
-        "label": "Programming Language"
+        "id": "urn:ngm:class:machine-learning-discipline-pipeline",
+        "label": "Machine Learning Pipeline"
       },
       {
-        "id": "urn:ngm:class:software-development-process",
-        "label": "Software Development Process"
+        "id": "urn:ngm:class:programming-language",
+        "label": "Programming Language"
       },
       {
         "id": "urn:ngm:class:version-control",
         "label": "Version Control"
       },
       {
-        "id": "urn:ngm:class:agent-communication-protocol",
-        "label": "Agent Communication Protocol"
-      },
-      {
-        "id": "urn:ngm:class:chain-of-thought",
-        "label": "Chain of Thought"
-      },
-      {
-        "id": "urn:ngm:class:function-calling",
-        "label": "Function Calling"
+        "id": "urn:ngm:class:fine-tuning",
+        "label": "Fine-Tuning"
       }
     ],
     "supports": [
@@ -644,8 +627,16 @@
         "label": "Digital Transformation"
       },
       {
+        "id": "urn:ngm:class:reproducibility",
+        "label": "Reproducibility"
+      },
+      {
         "id": "urn:ngm:class:software-supply-chain",
         "label": "Software Supply Chain"
+      },
+      {
+        "id": "urn:ngm:class:standards-conformance-testing",
+        "label": "Standards Conformance Testing"
       },
       {
         "id": "urn:ngm:class:ai-alignment",
@@ -662,14 +653,6 @@
       {
         "id": "urn:ngm:class:prompt-injection",
         "label": "Prompt Injection"
-      },
-      {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
-      },
-      {
-        "id": "urn:ngm:class:economic-model",
-        "label": "Economic Model"
       }
     ],
     "standardizedBy": [
@@ -716,12 +699,12 @@
         "label": "Artificial Intelligence"
       },
       {
-        "id": "urn:ngm:class:complex-systems-science",
-        "label": "Complex Systems Science"
-      },
-      {
         "id": "urn:ngm:class:complexity-science",
         "label": "Complexity Science"
+      },
+      {
+        "id": "urn:ngm:class:computational-intelligence",
+        "label": "Computational Intelligence"
       },
       {
         "id": "urn:ngm:class:computational-social-science",
@@ -746,32 +729,32 @@
         "label": "Agile Methodology"
       },
       {
+        "id": "urn:ngm:class:ai-infrastructure",
+        "label": "AI Infrastructure"
+      },
+      {
         "id": "urn:ngm:class:open-source-development",
         "label": "Open Source Development"
+      },
+      {
+        "id": "urn:ngm:class:software-architecture",
+        "label": "Software Architecture"
       },
       {
         "id": "urn:ngm:class:technical-debt",
         "label": "Technical Debt"
       },
       {
-        "id": "urn:ngm:class:agent-communication-protocol",
-        "label": "Agent Communication Protocol"
+        "id": "urn:ngm:class:ai-safety",
+        "label": "AI Safety"
       },
       {
-        "id": "urn:ngm:class:agent-identity",
-        "label": "Agent Identity"
+        "id": "urn:ngm:class:deepfakes",
+        "label": "Deepfakes"
       },
       {
-        "id": "urn:ngm:class:agent-to-agent-protocol",
-        "label": "Agent-to-Agent Protocol"
-      },
-      {
-        "id": "urn:ngm:class:ai-agent-payments",
-        "label": "AI Agent Payments"
-      },
-      {
-        "id": "urn:ngm:class:ai-agents",
-        "label": "AI Agents"
+        "id": "urn:ngm:class:hallucination",
+        "label": "Hallucination"
       }
     ]
   },
@@ -863,13 +846,188 @@
       "label": "GPT Engineer"
     },
     {
+      "slug": "hook-system",
+      "label": "Hook System"
+    },
+    {
       "slug": "remote-pair-programming",
       "label": "Remote Pair Programming"
+    },
+    {
+      "slug": "repository-scale-refactoring",
+      "label": "Repository-Scale Refactoring"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.taskade.com/blog/anysphere-cursor-history"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.cursor.com/en/changelog/2"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://cursor.com/docs/account/pricing/legacy-cursor-plans"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://cursor.com/blog/2-0"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://cursor.com/changelog/2-0"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://cursor.com/blog/cursor-3"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://cursor.com/changelog/3-0"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://prod.cursor.com/blog/secure-codebase-indexing"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://cursor.com/docs/rules"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://cursor.com/docs/cli/using"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://cursor.com/docs/customize-cursor"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Model_Context_Protocol"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Cursor_(company)"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://techcrunch.com/2026/04/17/sources-cursor-in-talks-to-raise-2b-at-50b-valuation-as-enterprise-growth-surges/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://a16z.com/cursor-spacexai-the-fastest-iterating-team-wins/"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://cursor.com/blog/joining-spacex"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://cursor.com/blog/composer-2"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://cursor.com/blog/composer-2-5"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://cursor.com/changelog/rss.xml"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://cursor.com/pricing"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://prod.cursor.com/docs/models-and-pricing"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://prod.cursor.com/help/account-and-billing/pricing"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://caprock.dev/guides/cursor-pricing/"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://remoteai.io/articles/cursor-pricing"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://www.itpro.com/software/development/openais-plan-to-acquire-ai-coding-startup-windsurf-ended-in-disaster-heres-how-the-deal-fell-apart"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://primo.ai/wiki/Windsurf"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1706.03762"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2107.03374"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2210.03629"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2310.06770"
+    },
+    {
+      "id": "32",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2405.15793"
+    },
+    {
+      "id": "33",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2507.09089"
+    }
+  ]
 }

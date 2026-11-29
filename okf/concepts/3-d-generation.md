@@ -4,7 +4,7 @@ type: Class
 title: 3D Generation
 resource: urn:ngm:class:3-d-generation
 domain: artificial-intelligence
-description: 3D Generation refers to the automated or semi-automated creation of three-dimensional geometry, appearance, and scene representations using machine learning models, procedural algorithms, or hybrid approaches. Techniques include text-to-3D, image-to-3D, and scene-level generation via neural radiance fields, Gaussian splatting, diffusion models, and large multi-modal networks. The field aims to dra
+description: 3D generation is the automated creation of three-dimensional geometry, materials and scenes by machine-learning models rather than manual modelling or hand-written procedural rules. Systems take text, one or more images, video or a rough layout as conditioning and output meshes, radiance fields, Gaussian splats, point clouds or whole navigable environments. It differs from 3D reconstruction, which
 maturity: emerging
 quality: 0.88
 is-a:
@@ -20,6 +20,7 @@ hasPart:
   - urn:ngm:class:scene-generation
   - urn:ngm:class:texture-synthesis
   - urn:ngm:class:point-cloud
+  - urn:ngm:class:neural-radiance-field
 requires:
   - urn:ngm:class:gpu-compute
   - urn:ngm:class:objaverse
@@ -48,13 +49,14 @@ implements:
   - urn:ngm:class:score-distillation-sampling
   - urn:ngm:class:novel-view-synthesis
   - urn:ngm:class:differentiable-rendering
+  - urn:ngm:class:neural-radiance-field
 contrastsWith:
   - urn:ngm:class:3-d-reconstruction
   - urn:ngm:class:image-generation
 uses:
   - urn:ngm:class:diffusion-model
-  - urn:ngm:class:ne-rf
-  - urn:ngm:class:gaussian-splatting
+  - urn:ngm:class:neural-radiance-field
+  - urn:ngm:class:3-d-gaussian-splatting
   - urn:ngm:class:score-distillation-sampling
   - urn:ngm:class:implicit-neural-representation
   - urn:ngm:class:triplane
@@ -73,6 +75,7 @@ supports:
   - urn:ngm:class:digital-twin
   - urn:ngm:class:robotics
   - urn:ngm:class:game-asset-generation
+  - urn:ngm:class:robotics-simulation
 standardizedBy:
   - urn:ngm:class:objaverse
 relatedTo:
@@ -84,13 +87,13 @@ relatedTo:
   - urn:ngm:class:novel-view-synthesis
   - urn:ngm:class:texture-synthesis
   - urn:ngm:class:instant-ngp
-  - urn:ngm:class:gaussian-splatting
+  - urn:ngm:class:3-d-gaussian-splatting
   - urn:ngm:class:neural-3-d-generation
   - urn:ngm:class:text-to-3-d
   - urn:ngm:class:latent-diffusion
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:59:51Z"}
 ---
 
 # 3D Generation
 
-3D Generation refers to the automated or semi-automated creation of three-dimensional geometry, appearance, and scene representations using machine learning models, procedural algorithms, or hybrid approaches. Techniques include text-to-3D, image-to-3D, and scene-level generation via neural radiance fields, Gaussian splatting, diffusion models, and large multi-modal networks. The field aims to dramatically reduce the time and skill threshold required to produce photorealistic or stylised 3D content for gaming, film, spatial computing, e-commerce, digital twins, and robotics simulation.
+3D generation is the automated creation of three-dimensional geometry, materials and scenes by machine-learning models rather than manual modelling or hand-written procedural rules. Systems take text, one or more images, video or a rough layout as conditioning and output meshes, radiance fields, Gaussian splats, point clouds or whole navigable environments. It differs from 3D reconstruction, which recovers what a camera saw, because it must invent unobserved structure.

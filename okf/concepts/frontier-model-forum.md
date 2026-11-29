@@ -24,7 +24,6 @@ bridgesTo:
   - urn:ngm:class:ai-governance
   - urn:ngm:class:biosecurity
   - urn:ngm:class:cybersecurity
-  - urn:ngm:class:ai-governance
 uses:
   - urn:ngm:class:red-teaming
   - urn:ngm:class:interpretability
@@ -35,7 +34,6 @@ supports:
   - urn:ngm:class:ai-policy
 partOf:
   - urn:ngm:class:ai-governance
-  - urn:ngm:class:ai-governance
 relatedTo:
   - urn:ngm:class:ai-alignment
   - urn:ngm:class:ai-regulation
@@ -43,7 +41,7 @@ relatedTo:
   - urn:ngm:class:ai-safety-institute
   - urn:ngm:class:global-partnership-on-ai
   - urn:ngm:class:oecd-ai-policy-observatory
-  - urn:ngm:class:g7-hiroshima-ai-process
+  - urn:ngm:class:hiroshima-ai-process
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

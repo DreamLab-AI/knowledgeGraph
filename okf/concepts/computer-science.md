@@ -13,15 +13,11 @@ hasPart:
   - urn:ngm:class:data-structure
   - urn:ngm:class:operating-system
   - urn:ngm:class:programming-language
-  - urn:ngm:class:database-systems
+  - urn:ngm:class:database
   - urn:ngm:class:computability-theory
   - urn:ngm:class:computational-complexity-theory
-  - urn:ngm:class:algorithms
-  - urn:ngm:class:data-structure
-  - urn:ngm:class:operating-system
-  - urn:ngm:class:programming-language
+  - urn:ngm:class:algorithm
   - urn:ngm:class:computer-networks
-  - urn:ngm:class:computational-complexity-theory
 requires:
   - urn:ngm:class:discrete-mathematics
   - urn:ngm:class:logic
@@ -29,7 +25,7 @@ enables:
   - urn:ngm:class:software-engineering
   - urn:ngm:class:artificial-intelligence
   - urn:ngm:class:cybersecurity
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
 bridgesTo:
   - urn:ngm:class:robotics
   - urn:ngm:class:spatial-computing

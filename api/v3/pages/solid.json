@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Solid (Social Linked Data) is an open-source, W3C-specification-grounded decentralised web architecture conceived by Sir Tim Berners-Lee at MIT CSAIL (Massachusetts Institute of Technology Computer Science and Artificial Intelligence Laboratory) commercialised through the startup Inrupt and steer...",
+  "definition": "Solid is a set of specifications from the W3C Solid Community Group that lets applications read and write permissioned data held in user-controlled storage servers called pods, so that data is separated from the applications that use it. It builds on HTTP, Linked Data and RDF, identifies agents with WebIDs, authenticates them with Solid-OIDC, and controls access through mechanisms such as Web Access Control. The Solid Protocol is a Community Group draft, not a W3C Standard.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:infra-network-and-comms",
@@ -26,8 +26,8 @@
       "label": "Data Sovereignty"
     },
     {
-      "id": "urn:ngm:class:decentralized-web",
-      "label": "Decentralized Web"
+      "id": "urn:ngm:class:decentralised-web",
+      "label": "Decentralised Web"
     },
     {
       "id": "urn:ngm:class:linked-data",
@@ -38,8 +38,8 @@
       "label": "Semantic Web"
     },
     {
-      "id": "urn:ngm:class:web-standards",
-      "label": "Web Standards"
+      "id": "urn:ngm:class:web-standard",
+      "label": "Web Standard"
     },
     {
       "id": "urn:ngm:class:privacy-by-design",
@@ -98,10 +98,6 @@
       {
         "id": "urn:ngm:class:web-id-profile",
         "label": "WebID Profile"
-      },
-      {
-        "id": "urn:ngm:class:solid-pod",
-        "label": "Pod"
       },
       {
         "id": "urn:ngm:class:solid-protocol-specification",
@@ -190,8 +186,8 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:w-3-c-standards",
-        "label": "W3C Standards"
+        "id": "urn:ngm:class:w-3-c-standard",
+        "label": "W3C Standard"
       },
       {
         "id": "urn:ngm:class:semantic-web",
@@ -314,16 +310,16 @@
         "label": "Turtle"
       },
       {
-        "id": "urn:ngm:class:web-sockets",
-        "label": "WebSockets"
-      },
-      {
-        "id": "urn:ngm:class:rest",
-        "label": "HTTP REST"
+        "id": "urn:ngm:class:web-socket",
+        "label": "WebSocket"
       },
       {
         "id": "urn:ngm:class:dpop-token",
         "label": "DPoP Token"
+      },
+      {
+        "id": "urn:ngm:class:sparql-endpoint",
+        "label": "SPARQL Endpoint"
       }
     ],
     "supports": [
@@ -348,14 +344,6 @@
         "label": "Digital Identity"
       },
       {
-        "id": "urn:ngm:class:data-management",
-        "label": "Health Data Management"
-      },
-      {
-        "id": "urn:ngm:class:open-data",
-        "label": "Government Open Data"
-      },
-      {
         "id": "urn:ngm:class:personal-data-management",
         "label": "Personal Data Management"
       },
@@ -366,10 +354,6 @@
       {
         "id": "urn:ngm:class:nhs-data-strategy",
         "label": "NHS Data Strategy"
-      },
-      {
-        "id": "urn:ngm:class:data-portability",
-        "label": "Financial Data Portability"
       }
     ],
     "standardizedBy": [
@@ -405,10 +389,6 @@
         "label": "GDPR"
       },
       {
-        "id": "urn:ngm:class:linked-data",
-        "label": "Linked Data"
-      },
-      {
         "id": "urn:ngm:class:open-data",
         "label": "Open Data"
       },
@@ -429,16 +409,16 @@
         "label": "Knowledge Graph"
       },
       {
-        "id": "urn:ngm:class:semantic-web",
-        "label": "Semantic Web"
-      },
-      {
         "id": "urn:ngm:class:verifiable-credentials",
         "label": "Verifiable Credential"
       },
       {
         "id": "urn:ngm:class:shape-trees",
         "label": "Shape Trees"
+      },
+      {
+        "id": "urn:ngm:class:personal-data-store",
+        "label": "Personal Data Store"
       }
     ]
   },
@@ -464,6 +444,11 @@
       "slug": "data-management"
     },
     {
+      "id": "urn:ngm:class:distributed-system",
+      "label": "Distributed System",
+      "slug": "distributed-system"
+    },
+    {
       "id": "urn:ngm:class:infrastructure",
       "label": "Infrastructure",
       "slug": "infrastructure"
@@ -474,9 +459,29 @@
       "slug": "knowledge-representation"
     },
     {
-      "id": "urn:ngm:class:sc-standards-and-interop",
-      "label": "Standards and Interoperability",
-      "slug": "sc-standards-and-interop"
+      "id": "urn:ngm:class:open-protocol",
+      "label": "Open Protocol",
+      "slug": "open-protocol"
+    },
+    {
+      "id": "urn:ngm:class:peer-to-peer-network",
+      "label": "Peer-to-Peer Network",
+      "slug": "peer-to-peer-network"
+    },
+    {
+      "id": "urn:ngm:class:sociotechnical-system",
+      "label": "Sociotechnical System",
+      "slug": "sociotechnical-system"
+    },
+    {
+      "id": "urn:ngm:class:technical-standard",
+      "label": "Technical Standard",
+      "slug": "technical-standard"
+    },
+    {
+      "id": "urn:ngm:class:web-architecture",
+      "label": "Web Architecture",
+      "slug": "web-architecture"
     },
     {
       "id": "urn:ngm:class:artificial-intelligence",
@@ -484,9 +489,149 @@
       "slug": "artificial-intelligence"
     },
     {
+      "id": "urn:ngm:class:blockchain-entity",
+      "label": "Blockchain Entity",
+      "slug": "blockchain-entity"
+    },
+    {
+      "id": "urn:ngm:class:complex-systems",
+      "label": "Complex Systems",
+      "slug": "complex-systems"
+    },
+    {
+      "id": "urn:ngm:class:infra-computing-and-cloud",
+      "label": "Computing and Cloud",
+      "slug": "infra-computing-and-cloud"
+    },
+    {
       "id": "urn:ngm:class:infra-data-management",
       "label": "Data Management (Infrastructure)",
       "slug": "infra-data-management"
+    },
+    {
+      "id": "urn:ngm:class:infra-legal-and-regulatory",
+      "label": "Legal and Regulatory",
+      "slug": "infra-legal-and-regulatory"
+    },
+    {
+      "id": "urn:ngm:class:network-component",
+      "label": "Network Component",
+      "slug": "network-component"
+    },
+    {
+      "id": "urn:ngm:class:protocol",
+      "label": "Protocol",
+      "slug": "protocol"
+    },
+    {
+      "id": "urn:ngm:class:specification",
+      "label": "Specification",
+      "slug": "specification"
+    },
+    {
+      "id": "urn:ngm:class:bc-network-component",
+      "label": "Network Component (Blockchain)",
+      "slug": "bc-network-component"
+    },
+    {
+      "id": "urn:ngm:class:blockchain",
+      "label": "Blockchain",
+      "slug": "blockchain"
+    },
+    {
+      "id": "urn:ngm:class:dc-protocol-and-infra",
+      "label": "Protocol and Infrastructure",
+      "slug": "dc-protocol-and-infra"
+    },
+    {
+      "id": "urn:ngm:class:distributed-ledger",
+      "label": "Distributed Ledger",
+      "slug": "distributed-ledger"
+    },
+    {
+      "id": "urn:ngm:class:network-architecture",
+      "label": "Network Architecture",
+      "slug": "network-architecture"
+    },
+    {
+      "id": "urn:ngm:class:open-standard",
+      "label": "Open Standard",
+      "slug": "open-standard"
+    },
+    {
+      "id": "urn:ngm:class:systems-theory",
+      "label": "Systems Theory",
+      "slug": "systems-theory"
+    },
+    {
+      "id": "urn:ngm:class:technical-documentation",
+      "label": "Technical Documentation",
+      "slug": "technical-documentation"
+    },
+    {
+      "id": "urn:ngm:class:ai-model-architecture",
+      "label": "AI Model Architecture",
+      "slug": "ai-model-architecture"
+    },
+    {
+      "id": "urn:ngm:class:append-only-log",
+      "label": "Append-Only Log",
+      "slug": "append-only-log"
+    },
+    {
+      "id": "urn:ngm:class:data-structure",
+      "label": "Data Structure",
+      "slug": "data-structure"
+    },
+    {
+      "id": "urn:ngm:class:distributed-collaboration",
+      "label": "Distributed Collaboration",
+      "slug": "distributed-collaboration"
+    },
+    {
+      "id": "urn:ngm:class:documentation",
+      "label": "Documentation",
+      "slug": "documentation"
+    },
+    {
+      "id": "urn:ngm:class:multi-party-database",
+      "label": "Multi-Party Database",
+      "slug": "multi-party-database"
+    },
+    {
+      "id": "urn:ngm:class:sc-standards-and-interop",
+      "label": "Standards and Interoperability",
+      "slug": "sc-standards-and-interop"
+    },
+    {
+      "id": "urn:ngm:class:software-engineering",
+      "label": "Software Engineering",
+      "slug": "software-engineering"
+    },
+    {
+      "id": "urn:ngm:class:state-machine-replication",
+      "label": "State Machine Replication",
+      "slug": "state-machine-replication"
+    },
+    {
+      "id": "urn:ngm:class:computer-science",
+      "label": "Computer Science",
+      "slug": "computer-science"
+    },
+    {
+      "id": "urn:ngm:class:data",
+      "label": "Data",
+      "slug": "data"
+    },
+    {
+      "id": "urn:ngm:class:distributed-computing",
+      "label": "Distributed Computing",
+      "slug": "distributed-computing"
+    },
+    {
+      "id": "urn:ngm:class:infra-software-engineering",
+      "label": "Software Engineering (Infrastructure)",
+      "slug": "infra-software-engineering"
     },
     {
       "id": "urn:ngm:class:spatial-computing",
@@ -494,9 +639,24 @@
       "slug": "spatial-computing"
     },
     {
+      "id": "urn:ngm:class:concurrent-computing",
+      "label": "Concurrent Computing",
+      "slug": "concurrent-computing"
+    },
+    {
+      "id": "urn:ngm:class:coordination-systems",
+      "label": "Coordination Systems",
+      "slug": "coordination-systems"
+    },
+    {
       "id": "urn:ngm:class:human-computer-interaction",
       "label": "Human Computer Interaction",
       "slug": "human-computer-interaction"
+    },
+    {
+      "id": "urn:ngm:class:networked-systems",
+      "label": "Networked Systems",
+      "slug": "networked-systems"
     }
   ],
   "inheritedRelations": {
@@ -552,20 +712,20 @@
         "label": "Regulatory Compliance"
       },
       {
-        "id": "urn:ngm:class:entity-linking",
-        "label": "Entity Linking"
+        "id": "urn:ngm:class:content-addressing",
+        "label": "Content Addressing"
       },
       {
-        "id": "urn:ngm:class:information-extraction",
-        "label": "Information Extraction"
+        "id": "urn:ngm:class:cryptographic-hash-function",
+        "label": "Cryptographic Hash Function"
       },
       {
-        "id": "urn:ngm:class:metadata",
-        "label": "Metadata"
+        "id": "urn:ngm:class:cryptographic-signature",
+        "label": "Cryptographic Signature"
       },
       {
-        "id": "urn:ngm:class:ontology",
-        "label": "Ontology"
+        "id": "urn:ngm:class:distributed-hash-table",
+        "label": "Distributed Hash Table"
       }
     ],
     "enables": [
@@ -582,24 +742,24 @@
         "label": "Sovereign Cloud"
       },
       {
-        "id": "urn:ngm:class:federated-query",
-        "label": "Federated Query"
+        "id": "urn:ngm:class:archive-permanence",
+        "label": "Archive Permanence"
       },
       {
-        "id": "urn:ngm:class:knowledge-graph-construction",
-        "label": "Knowledge Graph Construction"
+        "id": "urn:ngm:class:censorship-resistance",
+        "label": "Censorship Resistance"
       },
       {
-        "id": "urn:ngm:class:automated-reasoning",
-        "label": "Automated Reasoning"
+        "id": "urn:ngm:class:disintermediation",
+        "label": "Disintermediation"
       },
       {
-        "id": "urn:ngm:class:data-integration",
-        "label": "Data Integration"
+        "id": "urn:ngm:class:local-first-software",
+        "label": "Offline-First Applications"
       },
       {
-        "id": "urn:ngm:class:knowledge-representation",
-        "label": "Knowledge Representation"
+        "id": "urn:ngm:class:permissionless-innovation",
+        "label": "Permissionless Innovation"
       }
     ],
     "dependsOn": [
@@ -612,16 +772,28 @@
         "label": "Encryption"
       },
       {
-        "id": "urn:ngm:class:ontology-engineering",
-        "label": "Ontology Engineering"
+        "id": "urn:ngm:class:cryptography",
+        "label": "Cryptography"
       },
       {
-        "id": "urn:ngm:class:data-architecture",
-        "label": "Data Architecture"
+        "id": "urn:ngm:class:distributed-systems-theory",
+        "label": "Distributed Systems Theory"
       },
       {
-        "id": "urn:ngm:class:organisational-policy",
-        "label": "Organisational Policy"
+        "id": "urn:ngm:class:hashing",
+        "label": "Hashing"
+      },
+      {
+        "id": "urn:ngm:class:information-theory",
+        "label": "Information Theory"
+      },
+      {
+        "id": "urn:ngm:class:internet-protocol",
+        "label": "Internet Protocol"
+      },
+      {
+        "id": "urn:ngm:class:networking",
+        "label": "Networking"
       }
     ],
     "implements": [
@@ -634,28 +806,28 @@
         "label": "GDPR"
       },
       {
-        "id": "urn:ngm:class:five-star-data",
-        "label": "Five-Star Data"
+        "id": "urn:ngm:class:content-addressing",
+        "label": "Content Addressing"
       },
       {
-        "id": "urn:ngm:class:description-logic",
-        "label": "Description Logics"
+        "id": "urn:ngm:class:crdt",
+        "label": "CRDT Synchronisation"
       },
       {
-        "id": "urn:ngm:class:open-world-assumption",
-        "label": "Open World Assumption"
+        "id": "urn:ngm:class:federation-protocol",
+        "label": "Federation Protocol"
       },
       {
-        "id": "urn:ngm:class:spatial-computing",
-        "label": "Spatial Computing"
+        "id": "urn:ngm:class:gossip-protocol",
+        "label": "Gossip Protocol"
       },
       {
-        "id": "urn:ngm:class:gdpr-article-25",
-        "label": "GDPR Article 25"
+        "id": "urn:ngm:class:kademlia-dht",
+        "label": "Kademlia DHT"
       },
       {
-        "id": "urn:ngm:class:iso-29100",
-        "label": "ISO 29100"
+        "id": "urn:ngm:class:merkle-dag",
+        "label": "Merkle DAG"
       }
     ],
     "contrastsWith": [
@@ -668,28 +840,28 @@
         "label": "Data Free Flow"
       },
       {
-        "id": "urn:ngm:class:data-silo",
-        "label": "Data Silo"
+        "id": "urn:ngm:class:blockchain-only-web3",
+        "label": "Blockchain-only Web3"
       },
       {
-        "id": "urn:ngm:class:relational-database",
-        "label": "Relational Database"
+        "id": "urn:ngm:class:centralised-cloud",
+        "label": "Centralised Cloud"
       },
       {
-        "id": "urn:ngm:class:data-anarchy",
-        "label": "Data Anarchy"
+        "id": "urn:ngm:class:federated-network",
+        "label": "Federated Network"
       },
       {
-        "id": "urn:ngm:class:data-hoarding",
-        "label": "Data Hoarding"
+        "id": "urn:ngm:class:software-as-a-service",
+        "label": "Software as a Service"
       },
       {
-        "id": "urn:ngm:class:application-layer",
-        "label": "Application Layer"
+        "id": "urn:ngm:class:walled-garden",
+        "label": "Walled Garden"
       },
       {
-        "id": "urn:ngm:class:neural-network",
-        "label": "Neural Network"
+        "id": "urn:ngm:class:web-2-0",
+        "label": "Web 2.0"
       }
     ],
     "bridgesTo": [
@@ -706,6 +878,10 @@
         "label": "Zero Trust Architecture"
       },
       {
+        "id": "urn:ngm:class:data-sovereignty",
+        "label": "Data Sovereignty"
+      },
+      {
         "id": "urn:ngm:class:entity-linking",
         "label": "Entity Linking"
       },
@@ -720,10 +896,6 @@
       {
         "id": "urn:ngm:class:decentralised-identifier",
         "label": "Decentralised Identifier"
-      },
-      {
-        "id": "urn:ngm:class:knowledge-graph",
-        "label": "Knowledge Graph"
       }
     ],
     "uses": [
@@ -740,24 +912,24 @@
         "label": "Homomorphic Encryption"
       },
       {
-        "id": "urn:ngm:class:secure-multi-party-computation",
-        "label": "Secure Multi-Party Computation"
+        "id": "urn:ngm:class:multi-party-computation",
+        "label": "Multi-Party Computation"
       },
       {
-        "id": "urn:ngm:class:owl",
-        "label": "OWL"
+        "id": "urn:ngm:class:content-identifier",
+        "label": "Content Identifier"
       },
       {
-        "id": "urn:ngm:class:schema-org",
-        "label": "Schema.org"
+        "id": "urn:ngm:class:ed25519",
+        "label": "Ed25519"
       },
       {
-        "id": "urn:ngm:class:description-logic",
-        "label": "Description Logic"
+        "id": "urn:ngm:class:lightning-network",
+        "label": "Lightning Network"
       },
       {
-        "id": "urn:ngm:class:owl-2-web-ontology-language",
-        "label": "OWL Web Ontology Language"
+        "id": "urn:ngm:class:multihash",
+        "label": "Multihash"
       }
     ],
     "supports": [
@@ -774,24 +946,24 @@
         "label": "Privacy"
       },
       {
-        "id": "urn:ngm:class:inference",
-        "label": "Inference"
+        "id": "urn:ngm:class:decentralised-social-media",
+        "label": "Decentralised Social Media"
+      },
+      {
+        "id": "urn:ngm:class:decentralised-storage",
+        "label": "Decentralised Storage"
       },
       {
         "id": "urn:ngm:class:knowledge-graph",
-        "label": "Knowledge Graph"
+        "label": "Open Knowledge Graphs"
       },
       {
-        "id": "urn:ngm:class:reasoning",
-        "label": "Reasoning"
+        "id": "urn:ngm:class:peer-to-peer-messaging",
+        "label": "Peer-to-Peer Messaging"
       },
       {
-        "id": "urn:ngm:class:algorithmic-accountability",
-        "label": "Algorithmic Accountability"
-      },
-      {
-        "id": "urn:ngm:class:data-subject-rights",
-        "label": "Data Subject Rights"
+        "id": "urn:ngm:class:permanent-archives",
+        "label": "Permanent Archives"
       }
     ],
     "standardizedBy": [
@@ -800,38 +972,66 @@
         "label": "Cloud Security Alliance"
       },
       {
-        "id": "urn:ngm:class:iso-iec-27701",
-        "label": "ISO-IEC 27701"
+        "id": "urn:ngm:class:iso-27701",
+        "label": "ISO 27701"
+      },
+      {
+        "id": "urn:ngm:class:bluesky-pbc",
+        "label": "Bluesky PBC"
+      },
+      {
+        "id": "urn:ngm:class:internet-archive",
+        "label": "Internet Archive"
+      },
+      {
+        "id": "urn:ngm:class:open-sats",
+        "label": "OpenSats"
+      },
+      {
+        "id": "urn:ngm:class:protocol-labs",
+        "label": "Protocol Labs"
+      },
+      {
+        "id": "urn:ngm:class:trust-over-ip-foundation",
+        "label": "Trust Over IP Foundation"
       },
       {
         "id": "urn:ngm:class:rdf-schema",
         "label": "RDF Schema"
-      },
-      {
-        "id": "urn:ngm:class:gdpr",
-        "label": "GDPR"
-      },
-      {
-        "id": "urn:ngm:class:dama-dmbok",
-        "label": "DAMA DMBOK"
-      },
-      {
-        "id": "urn:ngm:class:iso-8000",
-        "label": "ISO 8000"
-      },
-      {
-        "id": "urn:ngm:class:iso-iec",
-        "label": "ISO/IEC"
-      },
-      {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
       }
     ],
     "partOf": [
       {
         "id": "urn:ngm:class:knowledge-representation",
         "label": "Knowledge Representation"
+      },
+      {
+        "id": "urn:ngm:class:blockchain-network",
+        "label": "Blockchain Network"
+      },
+      {
+        "id": "urn:ngm:class:network-architecture",
+        "label": "Network Architecture"
+      },
+      {
+        "id": "urn:ngm:class:network-infrastructure",
+        "label": "Network Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:telecommunications-infrastructure",
+        "label": "Telecommunications Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
+      },
+      {
+        "id": "urn:ngm:class:deep-learning",
+        "label": "Deep Learning System"
+      },
+      {
+        "id": "urn:ngm:class:standards",
+        "label": "Standards Ecosystem"
       }
     ],
     "relatedTo": [
@@ -864,8 +1064,8 @@
         "label": "Vendor Lock-In"
       },
       {
-        "id": "urn:ngm:class:dbpedia",
-        "label": "DBpedia"
+        "id": "urn:ngm:class:agentic-internet",
+        "label": "Agentic Internet"
       }
     ]
   },
@@ -1193,5 +1393,167 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "solid-protocol",
+      "rel": "standard",
+      "resource": "https://solidproject.org/TR/protocol"
+    },
+    {
+      "id": "solid-oidc",
+      "rel": "standard",
+      "resource": "https://solidproject.org/TR/oidc"
+    },
+    {
+      "id": "solid-technical-reports",
+      "rel": "reference",
+      "resource": "https://solid.github.io/specification/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.bbc.com/news/business-68286395"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.vlaanderen.be/digitaal-vlaanderen/athumi-het-vlaams-datanutsbedrijf/trust-by-design"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://solid.github.io/webid-profile/"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://solid.github.io/solid-oidc/"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/ldp/"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://www.w3.org/2024/09/linked-web-storage-wg-charter.html"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2601.18761"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.w3.org/groups/cg/solid/activity/2025/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.siliconrepublic.com/enterprise/tim-berners-lees-inrupt-solid-server-nhs-bbc"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://communitysolidserver.github.io/CommunitySolidServer/7.x/docs/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://content.iospress.com/articles/semantic-web/sw243726"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.inrupt.com/blog/inrupt-gives-support-as-the-open-data-institute-commits-to-the-solid-movement"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.w3.org/news/2026/first-public-working-draft-linked-web-storage-protocol-1-0/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.w3.org/groups/wg/lws/publications/"
+    },
+    {
+      "id": "17",
+      "rel": "standard",
+      "resource": "https://w3c.github.io/lws-wg-charter/"
+    },
+    {
+      "id": "18",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/2026/WD-lws10-core-20260821/"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://standards.apievangelist.com/store/linked-web-storage"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://github.com/jeswr/LinkedWebStorage"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.inrupt.com/release/ess-version-2-7-enhances-enterprise-grade-sharing-controls"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://docs.inrupt.com/ess/releases"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://raw.githubusercontent.com/api-evangelist/inrupt/refs/heads/main/changelog/inrupt-changelog.yml"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://docs.inrupt.com/support/supported-versions/ess"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://www.inrupt.com/blog"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://tech.eu/2024/07/23/inrupt-s-data-wallet-realises-sir-berners-lee-s-data-ownership-dream"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://www.inrupt.com/case-study/flanders-strengthens-trusted-data-economy"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://athumi.eu/en/blog/news/athumi-inrupt-and-cronos-groep-extend-partnership-cementing-flanders-as-a-leading-pioneer-in-the-next-generation-data-economy"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://athumi.eu/en/blog/news/athumi-levert-vlaamse-datakluistechnologie-in-nederland"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://www.natwest.com/corporates/sibos-2024/data-wallets-article.html"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://www.cimar.co.uk/nhs-personal-online-data-store-pilot-begins/"
+    }
+  ]
 }

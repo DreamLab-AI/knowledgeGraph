@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Asset portability is the technical and standards-based capability to transfer, import, and faithfully render digital assets \u2014 including 3D models, textures, avatars, animations, and environments \u2014 across different rendering engines, platforms, and virtual world applications without loss of fidelity or functionality. It depends on open file formats, agreed semantic conventions for material properties and skeletal rigs, and runtime interoperability layers. Asset portability is a prerequisite for platform-neutral digital property ownership in the open metaverse, enabling creators and users to carry value across application boundaries. It intersects with data portability principles in broader digital-rights discourse and with blockchain-based ownership for non-fungible digital items.",
+  "definition": "Asset portability is the ability to move a digital asset, such as a 3D model, texture, avatar, animation or environment, between rendering engines, platforms and virtual-world applications while keeping its appearance, structure and behaviour intact. It rests on open file formats, shared conventions for materials and skeletons, and common runtime interfaces, and it is the technical precondition for carrying creative work or purchased items across application boundaries.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:sc-content-and-assets",
@@ -61,10 +61,6 @@
       {
         "id": "urn:ngm:class:open-metaverse",
         "label": "Open Metaverse"
-      },
-      {
-        "id": "urn:ngm:class:digital-property-rights",
-        "label": "User-Owned Digital Property"
       }
     ],
     "dependsOn": [
@@ -75,10 +71,6 @@
       {
         "id": "urn:ngm:class:universal-scene-description",
         "label": "Universal Scene Description"
-      },
-      {
-        "id": "urn:ngm:class:gl-tf",
-        "label": "glTF"
       },
       {
         "id": "urn:ngm:class:runtime-api",
@@ -98,8 +90,8 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:non-fungible-token",
-        "label": "Non-Fungible Token"
+        "id": "urn:ngm:class:nft",
+        "label": "NFT"
       },
       {
         "id": "urn:ngm:class:data-portability",
@@ -285,8 +277,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",
@@ -457,5 +449,52 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.khronos.org/blog/building-bridges-in-3d-aousd-and-khronos-collaborate-on-openusd-and-gltf-interoperability"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://metaverse-standards.org/wp-content/uploads/glTF-USD-BOF-SIGGRAPH-Vancouver-Aug25-FINAL.pdf"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://github.com/vrm-c/vrm-specification/tree/master/specification/VRMC_vrm"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://portal.metaverse-standards.org/document/dl/7984"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://metaverse-standards.org/domain-groups/introduction-to-3d-asset-interoperability-working-group/"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://gdpr-info.eu/art-20-gdpr/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://streamoji.com/blog/ready-player-me-closed-what-now"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.khronos.org/news/press/gltf-interactivity-extension-submitted-for-ratification"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.khronos.org/news/press/gltf-gaussian-splatting-press-release"
+    }
+  ]
 }

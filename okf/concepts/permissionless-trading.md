@@ -8,7 +8,7 @@ description: Permissionless trading refers to the ability to execute financial t
 maturity: established
 quality: 0.8
 is-a:
-  - urn:ngm:class:decentralized-finance-de-fi
+  - urn:ngm:class:decentralised-finance
 requires:
   - urn:ngm:class:public-blockchain
   - urn:ngm:class:non-custodial-wallet
@@ -29,7 +29,7 @@ uses:
   - urn:ngm:class:automated-market-maker
   - urn:ngm:class:liquidity-pool
   - urn:ngm:class:smart-contract
-  - urn:ngm:class:blockchain-wallet
+  - urn:ngm:class:cryptocurrency-wallet
 relatedTo:
   - urn:ngm:class:decentralised-exchange
   - urn:ngm:class:token-swapping

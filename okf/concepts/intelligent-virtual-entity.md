@@ -27,7 +27,6 @@ enables:
   - urn:ngm:class:adaptive-interaction
   - urn:ngm:class:intelligent-assistance
   - urn:ngm:class:dynamic-storytelling
-  - urn:ngm:class:personalized-experiences
 dependsOn:
   - urn:ngm:class:machine-learning-discipline-platform
   - urn:ngm:class:natural-language-processing

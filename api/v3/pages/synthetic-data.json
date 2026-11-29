@@ -67,10 +67,6 @@
       {
         "id": "urn:ngm:class:model-evaluation",
         "label": "Fidelity Evaluation"
-      },
-      {
-        "id": "urn:ngm:class:model-evaluation",
-        "label": "Fidelity Evaluation"
       }
     ],
     "implements": [],
@@ -78,10 +74,6 @@
       {
         "id": "urn:ngm:class:real-world-data",
         "label": "Real-World Data"
-      },
-      {
-        "id": "urn:ngm:class:anonymisation",
-        "label": "Data Anonymisation"
       },
       {
         "id": "urn:ngm:class:anonymisation",
@@ -128,10 +120,6 @@
       {
         "id": "urn:ngm:class:drug-discovery",
         "label": "Drug Discovery"
-      },
-      {
-        "id": "urn:ngm:class:autonomous-system",
-        "label": "Autonomous Systems"
       }
     ],
     "standardizedBy": [],
@@ -150,12 +138,8 @@
         "label": "Data Governance"
       },
       {
-        "id": "urn:ngm:class:bias-in-ai",
-        "label": "Bias in AI"
-      },
-      {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
+        "id": "urn:ngm:class:bias",
+        "label": "Bias"
       }
     ]
   },
@@ -262,10 +246,6 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
       },
@@ -294,8 +274,8 @@
       "label": "Back-Translation"
     },
     {
-      "slug": "bias-in-ai",
-      "label": "Bias in AI"
+      "slug": "bias",
+      "label": "Bias"
     },
     {
       "slug": "common-crawl",
@@ -304,6 +284,14 @@
     {
       "slug": "computational-creativity",
       "label": "Computational Creativity"
+    },
+    {
+      "slug": "conditional-image-generation",
+      "label": "Conditional Image Generation"
+    },
+    {
+      "slug": "conditioning-preprocessor",
+      "label": "Conditioning Preprocessor"
     },
     {
       "slug": "control-net",
@@ -326,6 +314,10 @@
       "label": "Deep Generative Model"
     },
     {
+      "slug": "human-authored-content",
+      "label": "Human-Authored Content"
+    },
+    {
       "slug": "nvidia-isaac-sim",
       "label": "NVIDIA Isaac Sim"
     },
@@ -336,6 +328,10 @@
     {
       "slug": "procedural-and-hybrid-4-d",
       "label": "Procedural and Hybrid 4D"
+    },
+    {
+      "slug": "trec-deep-learning-track",
+      "label": "TREC Deep Learning Track"
     },
     {
       "slug": "training-data",

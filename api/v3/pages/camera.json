@@ -9,21 +9,21 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "An imaging sensor device that captures visual information in robotics and spatial-computing systems, enabling computer vision applications including object detection, SLAM, 3D reconstruction, visual servoing, and semantic scene understanding through various modalities (RGB, depth, thermal, event-based) and sensor technologies (CCD, CMOS, ToF, structured light).",
+  "definition": "A camera, in robotics and spatial computing, is an imaging sensor system that forms an image of a scene through optics and converts it into digital data for a machine to interpret. It combines a lens, an image sensor, a processing unit and a calibration model. Variants include monocular, stereo, depth, thermal and event-based designs, and its output feeds detection, mapping, reconstruction and control.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:sensor",
       "label": "Sensor"
     },
     {
-      "id": "urn:ngm:class:visualperception",
-      "label": "VisualPerception"
+      "id": "urn:ngm:class:visual-perception",
+      "label": "Visual Perception"
     }
   ],
   "entityType": "Class",
@@ -44,10 +44,6 @@
         "label": "Camera Calibration"
       },
       {
-        "id": "urn:ngm:class:imagesensor",
-        "label": "ImageSensor"
-      },
-      {
         "id": "urn:ngm:class:processingunit",
         "label": "ProcessingUnit"
       },
@@ -65,7 +61,7 @@
     "enables": [
       {
         "id": "urn:ngm:class:visual-servoing",
-        "label": "VisualServoing"
+        "label": "Visual Servoing"
       },
       {
         "id": "urn:ngm:class:3-d-reconstruction",
@@ -80,8 +76,8 @@
         "label": "Semantic Segmentation"
       },
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
       },
       {
         "id": "urn:ngm:class:visual-odometry",
@@ -94,10 +90,6 @@
       {
         "id": "urn:ngm:class:object-detection",
         "label": "ObjectDetection"
-      },
-      {
-        "id": "urn:ngm:class:3dreconstruction",
-        "label": "3DReconstruction"
       },
       {
         "id": "urn:ngm:class:semantic-segmentation",
@@ -159,7 +151,7 @@
     ],
     "partOf": [
       {
-        "id": "urn:ngm:class:robot-perception",
+        "id": "urn:ngm:class:robotics-perception",
         "label": "Robot Perception System"
       }
     ],
@@ -181,9 +173,24 @@
       "slug": "hardware-component"
     },
     {
+      "id": "urn:ngm:class:robo-perception",
+      "label": "Perception and Sensing",
+      "slug": "robo-perception"
+    },
+    {
       "id": "urn:ngm:class:infra-computing-and-cloud",
       "label": "Computing and Cloud",
       "slug": "infra-computing-and-cloud"
+    },
+    {
+      "id": "urn:ngm:class:robotics",
+      "label": "Robotics",
+      "slug": "robotics"
+    },
+    {
+      "id": "urn:ngm:class:automation",
+      "label": "Automation",
+      "slug": "automation"
     },
     {
       "id": "urn:ngm:class:cat-ai-infrastructure",
@@ -204,6 +211,21 @@
       "id": "urn:ngm:class:artificial-intelligence",
       "label": "Artificial Intelligence",
       "slug": "artificial-intelligence"
+    },
+    {
+      "id": "urn:ngm:class:software-engineering",
+      "label": "Software Engineering",
+      "slug": "software-engineering"
+    },
+    {
+      "id": "urn:ngm:class:computer-science",
+      "label": "Computer Science",
+      "slug": "computer-science"
+    },
+    {
+      "id": "urn:ngm:class:infra-software-engineering",
+      "label": "Software Engineering (Infrastructure)",
+      "slug": "infra-software-engineering"
     }
   ],
   "inheritedRelations": {
@@ -217,12 +239,16 @@
         "label": "Force Torque Sensor"
       },
       {
-        "id": "urn:ngm:class:imu",
+        "id": "urn:ngm:class:inertial-measurement-unit",
         "label": "IMU"
       },
       {
         "id": "urn:ngm:class:lidar",
         "label": "Lidar"
+      },
+      {
+        "id": "urn:ngm:class:radar",
+        "label": "Radar"
       },
       {
         "id": "urn:ngm:class:ultrasonic-sensor",
@@ -235,10 +261,6 @@
       {
         "id": "urn:ngm:class:memory-module",
         "label": "Memory Module"
-      },
-      {
-        "id": "urn:ngm:class:network-interface",
-        "label": "Network Interface"
       }
     ],
     "requires": [
@@ -263,16 +285,16 @@
         "label": "Power Supply"
       },
       {
-        "id": "urn:ngm:class:data-centre",
-        "label": "Data Center"
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
       },
       {
-        "id": "urn:ngm:class:hardware",
-        "label": "Hardware"
+        "id": "urn:ngm:class:control-system",
+        "label": "Control System"
       },
       {
-        "id": "urn:ngm:class:operating-system",
-        "label": "Operating System"
+        "id": "urn:ngm:class:kinematics",
+        "label": "Kinematics"
       }
     ],
     "enables": [
@@ -289,24 +311,24 @@
         "label": "Perception"
       },
       {
+        "id": "urn:ngm:class:perception-system",
+        "label": "Perception System"
+      },
+      {
+        "id": "urn:ngm:class:real-time-control",
+        "label": "Real-Time Control"
+      },
+      {
         "id": "urn:ngm:class:sensor-fusion",
         "label": "Sensor Fusion"
       },
       {
-        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
-        "label": "Simultaneous Localisation and Mapping"
+        "id": "urn:ngm:class:state-estimation",
+        "label": "State Estimation"
       },
       {
         "id": "urn:ngm:class:edge-inference",
         "label": "Edge Inference"
-      },
-      {
-        "id": "urn:ngm:class:haptic-feedback",
-        "label": "Haptic Feedback"
-      },
-      {
-        "id": "urn:ngm:class:real-time-processing",
-        "label": "Real-time Processing"
       }
     ],
     "dependsOn": [
@@ -319,12 +341,20 @@
         "label": "Power Management"
       },
       {
-        "id": "urn:ngm:class:semiconductor-fabrication",
-        "label": "Semiconductor Fabrication"
+        "id": "urn:ngm:class:semiconductor-manufacturing",
+        "label": "Semiconductor Manufacturing"
       },
       {
         "id": "urn:ngm:class:supply-chain-management",
         "label": "Supply Chain Management"
+      },
+      {
+        "id": "urn:ngm:class:feedback-loop",
+        "label": "Feedback Loops"
+      },
+      {
+        "id": "urn:ngm:class:logic",
+        "label": "Programmable Logic Controllers"
       }
     ],
     "contrastsWith": [
@@ -341,8 +371,16 @@
         "label": "Virtual Machine"
       },
       {
+        "id": "urn:ngm:class:human-in-the-loop",
+        "label": "Human in the Loop"
+      },
+      {
         "id": "urn:ngm:class:application-layer",
         "label": "Application Layer"
+      },
+      {
+        "id": "urn:ngm:class:hardware-engineering",
+        "label": "Hardware Engineering"
       }
     ],
     "bridgesTo": [
@@ -351,8 +389,20 @@
         "label": "Edge Computing"
       },
       {
+        "id": "urn:ngm:class:internet-of-things",
+        "label": "Internet of Things"
+      },
+      {
+        "id": "urn:ngm:class:lidar",
+        "label": "Lidar"
+      },
+      {
         "id": "urn:ngm:class:machine-learning",
         "label": "Machine Learning"
+      },
+      {
+        "id": "urn:ngm:class:radar",
+        "label": "Radar"
       },
       {
         "id": "urn:ngm:class:ai-accelerator",
@@ -365,24 +415,16 @@
       {
         "id": "urn:ngm:class:neuromorphic-chip",
         "label": "Neuromorphic Chip"
-      },
-      {
-        "id": "urn:ngm:class:data",
-        "label": "Data"
-      },
-      {
-        "id": "urn:ngm:class:governance",
-        "label": "Governance"
-      },
-      {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
       }
     ],
     "uses": [
       {
         "id": "urn:ngm:class:kalman-filter",
         "label": "Kalman Filter"
+      },
+      {
+        "id": "urn:ngm:class:point-cloud",
+        "label": "Point Cloud"
       },
       {
         "id": "urn:ngm:class:real-time-operating-system",
@@ -395,6 +437,18 @@
       {
         "id": "urn:ngm:class:communication-protocol",
         "label": "Communication Protocol"
+      },
+      {
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning",
+        "label": "Machine Learning"
+      },
+      {
+        "id": "urn:ngm:class:natural-language-processing",
+        "label": "Natural Language Processing"
       }
     ],
     "supports": [
@@ -407,6 +461,14 @@
         "label": "Digital Twin"
       },
       {
+        "id": "urn:ngm:class:object-detection",
+        "label": "Object Detection"
+      },
+      {
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
+      },
+      {
         "id": "urn:ngm:class:device-drivers",
         "label": "Device Driver"
       },
@@ -415,16 +477,12 @@
         "label": "Operating System"
       },
       {
-        "id": "urn:ngm:class:fault-tolerance",
-        "label": "Fault Tolerance"
+        "id": "urn:ngm:class:business-process-management",
+        "label": "Business Process Management"
       },
       {
-        "id": "urn:ngm:class:high-availability",
-        "label": "High Availability"
-      },
-      {
-        "id": "urn:ngm:class:scalability",
-        "label": "Scalability"
+        "id": "urn:ngm:class:edge-computing",
+        "label": "Edge Computing"
       }
     ],
     "standardizedBy": [
@@ -445,14 +503,34 @@
         "label": "JEDEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
+      },
+      {
+        "id": "urn:ngm:class:ieee-std-730",
+        "label": "IEEE Std 730"
+      },
+      {
+        "id": "urn:ngm:class:iso-iec-12207",
+        "label": "ISO/IEC 12207"
+      },
+      {
+        "id": "urn:ngm:class:swebok",
+        "label": "SWEBOK"
       }
     ],
     "partOf": [
       {
         "id": "urn:ngm:class:iot-device",
         "label": "IoT Device"
+      },
+      {
+        "id": "urn:ngm:class:perception-system",
+        "label": "Perception System"
+      },
+      {
+        "id": "urn:ngm:class:robotic-system",
+        "label": "Robotic System"
       },
       {
         "id": "urn:ngm:class:robotics-systems",
@@ -473,32 +551,32 @@
         "label": "Data Acquisition"
       },
       {
+        "id": "urn:ngm:class:machine-learning",
+        "label": "Machine Learning"
+      },
+      {
+        "id": "urn:ngm:class:robotics",
+        "label": "Robotics"
+      },
+      {
+        "id": "urn:ngm:class:sensor-technology",
+        "label": "Sensor Technology"
+      },
+      {
         "id": "urn:ngm:class:telemetry",
         "label": "Telemetry"
       },
       {
-        "id": "urn:ngm:class:field-programmable-gate-array",
-        "label": "Field-Programmable Gate Array"
+        "id": "urn:ngm:class:gaze-control",
+        "label": "Gaze Control"
+      },
+      {
+        "id": "urn:ngm:class:fpga",
+        "label": "FPGA"
       },
       {
         "id": "urn:ngm:class:printed-circuit-board",
         "label": "Printed Circuit Board"
-      },
-      {
-        "id": "urn:ngm:class:system-on-chip",
-        "label": "System-on-Chip"
-      },
-      {
-        "id": "urn:ngm:class:compute-infrastructure",
-        "label": "Compute Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:data-management",
-        "label": "Data Management"
-      },
-      {
-        "id": "urn:ngm:class:infra-network-and-comms",
-        "label": "Network and Communication"
       }
     ]
   },
@@ -568,7 +646,7 @@
       "label": "Sensor"
     },
     {
-      "slug": "slam",
+      "slug": "simultaneous-localisation-and-mapping",
       "label": "SLAM"
     }
   ],
@@ -618,5 +696,102 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1017/CBO9780511811685"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/34.888718"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://docs.ros.org/en/jazzy/p/image_pipeline/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.nobelprize.org/prizes/physics/2009/press-release/"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://szeliski.org/Book/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.neowin.net/news/microsoft-will-end-production-of-its-azure-kinect-developer-kit-sales-will-end-in-october/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.reuters.com/business/realsense-spins-out-intel-secures-50-million-drive-ai-vision-robotics-2025-07-11/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/TPAMI.2020.3008413"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.sony-semicon.com/en/products/is/industry/evs.html"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.prophesee.ai/event-based-sensor-imx636-sony-prophesee/"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://www.mipi.org/specifications/csi-2"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://www.emva.org/standards-technology/genicam/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.activesilicon.com/resources/computer-vision-video-interface-standards/"
+    },
+    {
+      "id": "14",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/88626.html"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/TRO.2021.3075644"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/3503250"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2308.04079v1"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.nvidia.com/en-gb/autonomous-machines/embedded-systems/jetson-orin/nano-super-developer-kit/"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2307.15818"
+    }
+  ]
 }

@@ -14,7 +14,7 @@ requires:
   - urn:ngm:class:rb-0072-encoder
   - urn:ngm:class:rb-0055-velocity-control
 supports:
-  - urn:ngm:class:rb-0007-collaborative-robot
+  - urn:ngm:class:collaborative-systems-modality-robot
 standardizedBy:
   - urn:ngm:class:iso-ts-15066
   - urn:ngm:class:rb-0087-safety-standard

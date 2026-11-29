@@ -173,10 +173,6 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
       },
@@ -204,6 +200,10 @@
     {
       "slug": "algorithmic-framework",
       "label": "Algorithmic Framework"
+    },
+    {
+      "slug": "siam",
+      "label": "SIAM"
     }
   ],
   "reviewBinding": {

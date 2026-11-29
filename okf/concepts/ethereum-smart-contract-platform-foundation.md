@@ -9,7 +9,6 @@ maturity: established
 quality: 0.72
 is-a:
   - urn:ngm:class:bc-governance-and-regulation
-  - urn:ngm:class:owl-thing
 requires:
   - urn:ngm:class:decentralised-governance
   - urn:ngm:class:validator-network
@@ -27,9 +26,7 @@ contrastsWith:
   - urn:ngm:class:bitcoin-proof-of-work-protocol-core
 bridgesTo:
   - urn:ngm:class:open-source-governance
-  - urn:ngm:class:distributed-systems
-  - urn:ngm:class:governance-domain
-  - urn:ngm:class:blockchain-domain
+  - urn:ngm:class:distributed-system
 uses:
   - urn:ngm:class:smart-contract
   - urn:ngm:class:public-blockchain

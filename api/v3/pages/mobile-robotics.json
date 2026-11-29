@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Mobile robotics is the engineering and scientific discipline concerned with the design, construction, and programming of robots capable of autonomous locomotion through unstructured or semi-structured physical environments. It integrates mechanical locomotion systems (wheeled, tracked, legged, aerial, aquatic), onboard sensor suites, simultaneous localisation and mapping (SLAM) for spatial state estimation, motion planning for collision-free trajectory generation, and control systems for execution \u2014 all without continuous human tele-operation. The field is fundamentally interdisciplinary, drawing on computer science, control theory, mechanical engineering, and artificial intelligence, and underpins major commercial domains including warehouse automation, autonomous vehicles, agricultural robotics, and planetary exploration.",
+  "definition": "Mobile robotics is the branch of [[Robotics]] concerned with machines that move through their environment under their own control rather than being fixed to a workcell. It combines a locomotion platform (wheeled, tracked, legged, aerial or aquatic), sensing, state estimation, mapping, motion planning and control, so that a robot can perceive an incompletely known space, decide where to go and get there safely without continuous human teleoperation.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:robotics",
@@ -203,12 +203,12 @@
         "label": "Computer Vision"
       },
       {
-        "id": "urn:ngm:class:humanoid-robots",
-        "label": "Humanoid Robots"
+        "id": "urn:ngm:class:humanoid-robot",
+        "label": "Humanoid Robot"
       },
       {
-        "id": "urn:ngm:class:industrial-robots",
-        "label": "Industrial Robots"
+        "id": "urn:ngm:class:industrial-robot",
+        "label": "Industrial Robot"
       },
       {
         "id": "urn:ngm:class:machine-learning",
@@ -229,8 +229,8 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:actuators",
-        "label": "Actuators"
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
       },
       {
         "id": "urn:ngm:class:control-system",
@@ -241,8 +241,8 @@
         "label": "Kinematics"
       },
       {
-        "id": "urn:ngm:class:sensors",
-        "label": "Sensors"
+        "id": "urn:ngm:class:sensor",
+        "label": "Sensor"
       },
       {
         "id": "urn:ngm:class:agile-software-development",
@@ -329,11 +329,11 @@
         "label": "Computer Vision"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
-        "id": "urn:ngm:class:agents",
+        "id": "urn:ngm:class:agent",
         "label": "Intelligent Agents"
       },
       {
@@ -439,8 +439,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -453,7 +453,7 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
@@ -505,6 +505,10 @@
       "label": "Odometry"
     },
     {
+      "slug": "situated-cognition",
+      "label": "Situated Cognition"
+    },
+    {
       "slug": "social-navigation",
       "label": "Social Navigation"
     }
@@ -513,5 +517,87 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://docs.ros.org/en/lyrical/Releases/Release-Lyrical-Luth.html"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://docs.ros.org/en/jazzy/Releases/Release-Kilted-Kaiju.html"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://docs.nav2.org/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2307.15236"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://docs.ros.org/en/kilted/Releases/Release-Jazzy-Jalisco.html"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.pi.website/blog/pi0"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2504.16054v1"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://nvidianews.nvidia.com/news/nvidia-isaac-gr00t-n1-open-humanoid-robot-foundation-model-simulation-frameworks"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-NVIDIA-Isaac-GR00T-Reference-Humanoid-Robot-for-Academic-Research/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://deepmind.google/blog/gemini-robotics-2-brings-whole-body-intelligence-to-robots/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://committee.iso.org/cms/live/live/es/sites/isoorg/contents/data/standard/08/35/83545.html"
+    },
+    {
+      "id": "13",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/73933.html"
+    },
+    {
+      "id": "14",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/73934.html"
+    },
+    {
+      "id": "15",
+      "rel": "standard",
+      "resource": "https://blog.ansi.org/ansi/ansi-a3-r15-08-1-2020-r2026-mobile-robot-safety"
+    },
+    {
+      "id": "16",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2023/1230/en"
+    }
+  ]
 }

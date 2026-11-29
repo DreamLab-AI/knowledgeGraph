@@ -11,10 +11,9 @@ is-a:
   - urn:ngm:class:decentralised-finance
 hasPart:
   - urn:ngm:class:gauge-voting
-  - urn:ngm:class:gauge-voting
   - urn:ngm:class:bribery-market
 requires:
-  - urn:ngm:class:vote-escrow-model
+  - urn:ngm:class:vote-escrow
   - urn:ngm:class:governance-token
 enables:
   - urn:ngm:class:liquidity-provision
@@ -25,7 +24,6 @@ dependsOn:
   - urn:ngm:class:decentralised-autonomous-organisation
 contrastsWith:
   - urn:ngm:class:proof-of-work
-  - urn:ngm:class:market-making
   - urn:ngm:class:market-making
 bridgesTo:
   - urn:ngm:class:mechanism-design
@@ -39,7 +37,7 @@ relatedTo:
   - urn:ngm:class:convex-finance
   - urn:ngm:class:liquid-staking
   - urn:ngm:class:tokenomics
-  - urn:ngm:class:miner-extractable-value
+  - urn:ngm:class:mev
   - urn:ngm:class:protocol-owned-liquidity
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---

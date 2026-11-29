@@ -22,7 +22,6 @@ enables:
 dependsOn:
   - urn:ngm:class:tokenization
   - urn:ngm:class:attention-mechanism
-  - urn:ngm:class:tokenization
 contrastsWith:
   - urn:ngm:class:fine-tuning
   - urn:ngm:class:retrieval-augmented-generation
@@ -40,7 +39,6 @@ relatedTo:
   - urn:ngm:class:self-consistency
   - urn:ngm:class:model-context-protocol
   - urn:ngm:class:ai-safety
-  - urn:ngm:class:constitutional-ai
   - urn:ngm:class:constitutional-ai
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---

@@ -10,7 +10,6 @@ quality: 0.6
 is-a:
   - urn:ngm:class:robotics
   - urn:ngm:class:robo-perception
-  - urn:ngm:class:robotics-domain
 requires:
   - urn:ngm:class:computer-vision
 enables:

@@ -14,22 +14,18 @@ hasPart:
   - urn:ngm:class:cold-storage
   - urn:ngm:class:key-management-system
   - urn:ngm:class:multi-signature-wallet
-  - urn:ngm:class:cold-storage
-  - urn:ngm:class:key-management-system
-  - urn:ngm:class:audit-trail
 requires:
   - urn:ngm:class:security-module
-  - urn:ngm:class:access-control-system
+  - urn:ngm:class:access-control
   - urn:ngm:class:cryptographic-key-management
 enables:
   - urn:ngm:class:asset-recovery
   - urn:ngm:class:secure-storage
   - urn:ngm:class:regulatory-compliance
-  - urn:ngm:class:secure-storage
   - urn:ngm:class:institutional-trading
 dependsOn:
   - urn:ngm:class:blockchain-network
-  - urn:ngm:class:identity-verification-system
+  - urn:ngm:class:identity-verification
   - urn:ngm:class:compliance-framework
 partOf:
   - urn:ngm:class:digital-asset-infrastructure

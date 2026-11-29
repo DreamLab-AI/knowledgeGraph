@@ -4,15 +4,14 @@ type: Class
 title: Selective Disclosure
 resource: urn:ngm:class:selective-disclosure
 domain: security
-description: Selective disclosure is a cryptographic capability that allows the holder of a verifiable credential to present only a chosen subset of the credential's claims to a verifier, without revealing the undisclosed fields or requiring re-issuance by the issuer. It is implemented through specialised signature schemes such as BBS+ signatures and SD-JWT, as well as zero-knowledge proof systems, enabling fi
+description: Selective disclosure is a privacy-engineering capability of credential systems that lets a holder reveal only chosen claims from a signed credential, or a derived statement about them, while the verifier can still check that the issuer vouched for what is shown. It is realised through salted-hash formats such as SD-JWT and ISO mdoc, through BBS signatures, and through zero-knowledge proofs, and it
 maturity: emerging
 quality: 0.74
 is-a:
-  - urn:ngm:class:privacy-preserving-technology
+  - urn:ngm:class:privacy-preserving
 requires:
   - urn:ngm:class:zero-knowledge-proof
   - urn:ngm:class:verifiable-credentials
-  - urn:ngm:class:commitment-scheme
   - urn:ngm:class:commitment-scheme
 enables:
   - urn:ngm:class:decentralised-identity
@@ -20,9 +19,9 @@ enables:
   - urn:ngm:class:attribute-based-access-control
   - urn:ngm:class:privacy-preserving-authentication
 implements:
-  - urn:ngm:class:bbs-signatures
+  - urn:ngm:class:bbs-signature
   - urn:ngm:class:sd-jwt
-  - urn:ngm:class:zk-snarks
+  - urn:ngm:class:zk-snark
 contrastsWith:
   - urn:ngm:class:bearer-token
   - urn:ngm:class:full-credential-presentation
@@ -42,15 +41,13 @@ standardizedBy:
   - urn:ngm:class:w-3-c-verifiable-credentials-data-model
   - urn:ngm:class:sd-jwt
   - urn:ngm:class:decentralized-identity-foundation
-  - urn:ngm:class:sd-jwt
-  - urn:ngm:class:decentralized-identity-foundation
 relatedTo:
   - urn:ngm:class:credential-format-standard
   - urn:ngm:class:decentralised-identifier
   - urn:ngm:class:digital-identity-wallet
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:00:00Z"}
 ---
 
 # Selective Disclosure
 
-Selective disclosure is a cryptographic capability that allows the holder of a verifiable credential to present only a chosen subset of the credential's claims to a verifier, without revealing the undisclosed fields or requiring re-issuance by the issuer. It is implemented through specialised signature schemes such as BBS+ signatures and SD-JWT, as well as zero-knowledge proof systems, enabling fine-grained data minimisation in decentralised identity architectures. As a core privacy-engineering primitive, selective disclosure satisfies regulatory requirements such as GDPR's data minimisation principle and supports the eIDAS 2.0 digital wallet framework. The concept bridges cryptographic credential security with practical privacy-preserving authentication across identity, finance, and access-control domains.
+Selective disclosure is a privacy-engineering capability of credential systems that lets a holder reveal only chosen claims from a signed credential, or a derived statement about them, while the verifier can still check that the issuer vouched for what is shown. It is realised through salted-hash formats such as SD-JWT and ISO mdoc, through BBS signatures, and through zero-knowledge proofs, and it underpins data minimisation in digital identity wallets.

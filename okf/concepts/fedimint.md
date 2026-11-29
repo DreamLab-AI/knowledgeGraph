@@ -13,14 +13,10 @@ requires:
   - urn:ngm:class:bitcoin
   - urn:ngm:class:multisignature
   - urn:ngm:class:consensus
-  - urn:ngm:class:multisignature
-  - urn:ngm:class:consensus
 enables:
   - urn:ngm:class:privacy-preserving
   - urn:ngm:class:custody
   - urn:ngm:class:financial-inclusion
-  - urn:ngm:class:privacy-preserving
-  - urn:ngm:class:custody
 contrastsWith:
   - urn:ngm:class:self-custody
   - urn:ngm:class:centralised-exchange

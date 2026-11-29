@@ -18,7 +18,7 @@ enables:
   - urn:ngm:class:autonomous-robot
   - urn:ngm:class:collaborative-systems-modality-robot
   - urn:ngm:class:multi-robot-systems
-  - urn:ngm:class:robot-manipulation
+  - urn:ngm:class:manipulation
   - urn:ngm:class:robot-locomotion
 dependsOn:
   - urn:ngm:class:real-time-computing

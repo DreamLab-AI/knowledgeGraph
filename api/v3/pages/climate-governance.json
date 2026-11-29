@@ -38,14 +38,6 @@
       {
         "id": "urn:ngm:class:sustainability-reporting",
         "label": "Sustainability Reporting"
-      },
-      {
-        "id": "urn:ngm:class:esg-reporting",
-        "label": "ESG Reporting System"
-      },
-      {
-        "id": "urn:ngm:class:sustainability-reporting",
-        "label": "Sustainability Reporting"
       }
     ],
     "requires": [
@@ -76,16 +68,12 @@
       {
         "id": "urn:ngm:class:decarbonisation",
         "label": "Decarbonisation Strategy"
-      },
-      {
-        "id": "urn:ngm:class:decarbonisation",
-        "label": "Decarbonisation Strategy"
       }
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:greenhouse-gas-protocol",
-        "label": "Greenhouse Gas Protocol"
+        "id": "urn:ngm:class:ghg-protocol",
+        "label": "GHG Protocol"
       },
       {
         "id": "urn:ngm:class:life-cycle-assessment",
@@ -100,10 +88,6 @@
       {
         "id": "urn:ngm:class:carbon-footprint",
         "label": "Carbon Footprint"
-      },
-      {
-        "id": "urn:ngm:class:decarbonisation",
-        "label": "Decarbonisation Strategy"
       }
     ],
     "standardizedBy": [],
@@ -316,6 +300,12 @@
         "label": "Digital Twin"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:fault-tolerance",
@@ -344,8 +334,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [

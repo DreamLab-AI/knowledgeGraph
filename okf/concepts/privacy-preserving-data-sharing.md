@@ -11,31 +11,27 @@ is-a:
   - urn:ngm:class:data-sharing
 hasPart:
   - urn:ngm:class:differential-privacy
-  - urn:ngm:class:secure-multi-party-computation
+  - urn:ngm:class:multi-party-computation
   - urn:ngm:class:homomorphic-encryption
   - urn:ngm:class:synthetic-data-generation
   - urn:ngm:class:federated-learning
 requires:
-  - urn:ngm:class:cryptographic-protocols
-  - urn:ngm:class:trust-models
+  - urn:ngm:class:cryptographic-protocol
+  - urn:ngm:class:trust-model
 enables:
-  - urn:ngm:class:distributed-ai-training
+  - urn:ngm:class:distributed-training
   - urn:ngm:class:collaborative-analytics
   - urn:ngm:class:data-clean-rooms
-  - urn:ngm:class:distributed-ai-training
 dependsOn:
   - urn:ngm:class:zero-knowledge-proof
-  - urn:ngm:class:trusted-execution-environments
-  - urn:ngm:class:zero-knowledge-proof
+  - urn:ngm:class:trusted-execution-environment
 implements:
   - urn:ngm:class:gdpr
   - urn:ngm:class:hipaa
 contrastsWith:
   - urn:ngm:class:anonymisation
   - urn:ngm:class:data-masking
-  - urn:ngm:class:anonymisation
 bridgesTo:
-  - urn:ngm:class:federated-learning
   - urn:ngm:class:federated-learning
   - urn:ngm:class:blockchain-data-sharing
 uses:

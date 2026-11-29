@@ -14,7 +14,7 @@ is-a:
 requires:
   - urn:ngm:class:camera-calibration
   - urn:ngm:class:feature-matching
-  - urn:ngm:class:imu
+  - urn:ngm:class:inertial-measurement-unit
   - urn:ngm:class:pose-estimation
 enables:
   - urn:ngm:class:persistent-content-anchoring

@@ -4,13 +4,13 @@ type: Class
 title: Checkpoints
 resource: urn:ngm:class:checkpoints
 domain: artificial-intelligence
-description: Checkpoints are serialised snapshots of a machine-learning model's complete trainable state — weight tensors, optimiser moment accumulators, learning-rate schedules, gradient scalers, random-number-generator seeds, and epoch/step counters — persisted to durable storage at regular intervals during...
+description: "A checkpoint is a serialised snapshot of the state of a machine-learning training run, written to durable storage so that the run can be resumed after interruption, evaluated at an intermediate point, or reused as the starting point for further training. It normally holds model weights and optimiser state, together with step counters and random-number state. The same word also names trusted block "
 maturity: established
 quality: 0.52
 is-a:
   - urn:ngm:class:ai-technique
   - urn:ngm:class:machine-learning
-  - urn:ngm:class:training
+  - urn:ngm:class:model-training
   - urn:ngm:class:model-serialisation
   - urn:ngm:class:fault-tolerance
   - urn:ngm:class:model-versioning
@@ -39,8 +39,6 @@ enables:
   - urn:ngm:class:fine-tuning
   - urn:ngm:class:training-resumption
   - urn:ngm:class:checkpoint-averaging
-  - urn:ngm:class:distributed-training
-  - urn:ngm:class:empirical-experimental-design
 dependsOn:
   - urn:ngm:class:distributed-training
   - urn:ngm:class:file-system
@@ -51,13 +49,12 @@ dependsOn:
 implements:
   - urn:ngm:class:deep-speed
   - urn:ngm:class:fsdp
-  - urn:ngm:class:hugging-face-hub
+  - urn:ngm:class:hugging-face-model-hub
   - urn:ngm:class:mlflow
   - urn:ngm:class:py-torch
   - urn:ngm:class:safetensors
   - urn:ngm:class:tensor-flow
   - urn:ngm:class:weights-and-biases
-  - urn:ngm:class:hugging-face-hub
 contrastsWith:
   - urn:ngm:class:inference
   - urn:ngm:class:on-the-fly-training
@@ -79,13 +76,11 @@ uses:
   - urn:ngm:class:safetensors
   - urn:ngm:class:ze-ro
   - urn:ngm:class:savedmodel
-  - urn:ngm:class:gguf-format
-  - urn:ngm:class:zero
 supports:
   - urn:ngm:class:mlops
   - urn:ngm:class:model-serving
   - urn:ngm:class:transfer-learning
-  - urn:ngm:class:diffusion-models
+  - urn:ngm:class:diffusion-model
   - urn:ngm:class:fine-tuning
   - urn:ngm:class:foundation-model
   - urn:ngm:class:large-language-model
@@ -96,11 +91,10 @@ standardizedBy:
   - urn:ngm:class:linux-foundation
   - urn:ngm:class:py-torch-foundation
   - urn:ngm:class:tensor-flow
-  - urn:ngm:class:pytorch-foundation
 relatedTo:
   - urn:ngm:class:dvc
   - urn:ngm:class:empirical-experimental-design-tracking
-  - urn:ngm:class:hugging-face-hub
+  - urn:ngm:class:hugging-face-model-hub
   - urn:ngm:class:mlflow
   - urn:ngm:class:model-registry
   - urn:ngm:class:onnx
@@ -109,12 +103,13 @@ relatedTo:
   - urn:ngm:class:py-torch
   - urn:ngm:class:weights-and-biases
   - urn:ngm:class:low-rank-adaptation
-  - urn:ngm:class:hugging-face-hub
-  - urn:ngm:class:py-torch
   - urn:ngm:class:lora
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:ai-infrastructure
+  - urn:ngm:class:safetensors
+  - urn:ngm:class:node-based-diffusion-pipeline-interface-workflows
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:47:38Z"}
 ---
 
 # Checkpoints
 
-Checkpoints are serialised snapshots of a machine-learning model's complete trainable state — weight tensors, optimiser moment accumulators, learning-rate schedules, gradient scalers, random-number-generator seeds, and epoch/step counters — persisted to durable storage at regular intervals during...
+A checkpoint is a serialised snapshot of the state of a machine-learning training run, written to durable storage so that the run can be resumed after interruption, evaluated at an intermediate point, or reused as the starting point for further training. It normally holds model weights and optimiser state, together with step counters and random-number state. The same word also names trusted block anchors in blockchain protocols.

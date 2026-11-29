@@ -30,13 +30,13 @@ contrastsWith:
   - urn:ngm:class:custodial-wallet
   - urn:ngm:class:centralised-exchange
 bridgesTo:
-  - urn:ngm:class:ai-agent-system
+  - urn:ngm:class:ai-agent
   - urn:ngm:class:payment-system
 uses:
   - urn:ngm:class:elliptic-curve-cryptography
   - urn:ngm:class:smart-contract
 supports:
-  - urn:ngm:class:cross-chain-interoperability
+  - urn:ngm:class:blockchain-interoperability
 relatedTo:
   - urn:ngm:class:hardware-security-module
   - urn:ngm:class:zero-knowledge-proof

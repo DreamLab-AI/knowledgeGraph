@@ -9,7 +9,6 @@ maturity: established
 quality: 0.72
 is-a:
   - urn:ngm:class:infra-computing-and-cloud
-  - urn:ngm:class:owl-thing
 hasPart:
   - urn:ngm:class:partition-tolerance
 requires:
@@ -26,7 +25,6 @@ contrastsWith:
 bridgesTo:
   - urn:ngm:class:blockchain-consensus
   - urn:ngm:class:federated-learning
-  - urn:ngm:class:distributed-systems-domain
   - urn:ngm:class:consensus
   - urn:ngm:class:eventual-consistency
 relatedTo:
@@ -34,7 +32,7 @@ relatedTo:
   - urn:ngm:class:strong-consistency
   - urn:ngm:class:linearizability
   - urn:ngm:class:two-phase-commit
-  - urn:ngm:class:raft-consensus
+  - urn:ngm:class:raft
   - urn:ngm:class:paxos
   - urn:ngm:class:nosql-database
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}

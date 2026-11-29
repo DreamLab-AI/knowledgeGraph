@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Threat modelling is a structured security engineering process that identifies, enumerates, and prioritises potential threats to a system by reasoning systematically about adversaries, attack vectors, and mitigations before or during design. It produces an explicit model of what can go wrong, enabling security controls to be allocated proportionally to risk, and is applied across software, hardware, and AI systems throughout the development lifecycle.",
+  "definition": "Threat modelling is a structured security engineering practice in which a team represents a system, identifies who might attack it and how, decides which of those threats matter, and plans mitigations. It is carried out during design and revisited as the system changes. Its output is an explicit, reviewable model of what can go wrong, so that security controls are matched to risk rather than applied uniformly or retrofitted after release.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:risk-assessment",
@@ -30,6 +30,10 @@
       {
         "id": "urn:ngm:class:trust-boundary",
         "label": "Trust Boundary"
+      },
+      {
+        "id": "urn:ngm:class:threat-surface-map",
+        "label": "Threat Surface Map"
       }
     ],
     "requires": [
@@ -40,6 +44,14 @@
       {
         "id": "urn:ngm:class:adversary-model",
         "label": "Adversary Model"
+      },
+      {
+        "id": "urn:ngm:class:asset-inventory",
+        "label": "Asset Inventory"
+      },
+      {
+        "id": "urn:ngm:class:data-flow-diagram",
+        "label": "Data Flow Diagram"
       }
     ],
     "enables": [
@@ -54,14 +66,35 @@
       {
         "id": "urn:ngm:class:risk-mitigation",
         "label": "Risk Mitigation"
+      },
+      {
+        "id": "urn:ngm:class:security-architecture",
+        "label": "Security Architecture"
+      },
+      {
+        "id": "urn:ngm:class:cybersecurity",
+        "label": "Cybersecurity"
       }
     ],
-    "dependsOn": [],
+    "dependsOn": [
+      {
+        "id": "urn:ngm:class:adversary-model",
+        "label": "Adversary Model"
+      }
+    ],
     "implements": [],
     "contrastsWith": [
       {
         "id": "urn:ngm:class:vulnerability-analysis",
         "label": "Vulnerability Analysis"
+      },
+      {
+        "id": "urn:ngm:class:penetration-testing",
+        "label": "Penetration Testing"
+      },
+      {
+        "id": "urn:ngm:class:security-audit",
+        "label": "Security Audit"
       }
     ],
     "bridgesTo": [
@@ -72,6 +105,18 @@
       {
         "id": "urn:ngm:class:supply-chain-risk-management",
         "label": "Supply Chain Risk Management"
+      },
+      {
+        "id": "urn:ngm:class:adversarial-robustness",
+        "label": "Adversarial Robustness"
+      },
+      {
+        "id": "urn:ngm:class:ai-risk-management",
+        "label": "AI Risk Management"
+      },
+      {
+        "id": "urn:ngm:class:formal-verification",
+        "label": "Formal Verification"
       }
     ],
     "uses": [
@@ -80,16 +125,20 @@
         "label": "Attack Vector"
       },
       {
-        "id": "urn:ngm:class:threat-model",
-        "label": "Threat Model"
-      },
-      {
         "id": "urn:ngm:class:data-flow-diagram",
         "label": "Data Flow Diagram"
       },
       {
         "id": "urn:ngm:class:cvss",
         "label": "CVSS"
+      },
+      {
+        "id": "urn:ngm:class:vulnerability",
+        "label": "Vulnerability"
+      },
+      {
+        "id": "urn:ngm:class:risk-assessment",
+        "label": "Risk Assessment"
       }
     ],
     "supports": [],
@@ -101,6 +150,14 @@
       {
         "id": "urn:ngm:class:iso-27001",
         "label": "ISO 27001"
+      },
+      {
+        "id": "urn:ngm:class:nist-cybersecurity-framework",
+        "label": "NIST Cybersecurity Framework"
+      },
+      {
+        "id": "urn:ngm:class:mitre-attck",
+        "label": "MITRE ATT&CK"
       }
     ],
     "partOf": [],
@@ -112,6 +169,22 @@
       {
         "id": "urn:ngm:class:penetration-testing",
         "label": "Penetration Testing"
+      },
+      {
+        "id": "urn:ngm:class:security-framework",
+        "label": "Security Framework"
+      },
+      {
+        "id": "urn:ngm:class:threat-surface-map",
+        "label": "Threat Surface Map"
+      },
+      {
+        "id": "urn:ngm:class:cryptographic-protocol",
+        "label": "Cryptographic Protocol"
+      },
+      {
+        "id": "urn:ngm:class:regulatory-compliance",
+        "label": "Regulatory Compliance"
       }
     ]
   },
@@ -280,10 +353,6 @@
         "label": "Stakeholder Analysis"
       },
       {
-        "id": "urn:ngm:class:threat-model",
-        "label": "Threat Model"
-      },
-      {
         "id": "urn:ngm:class:documentation",
         "label": "Documentation"
       },
@@ -294,6 +363,10 @@
       {
         "id": "urn:ngm:class:independence",
         "label": "Independence"
+      },
+      {
+        "id": "urn:ngm:class:professional-judgement",
+        "label": "Professional Judgement"
       }
     ],
     "enables": [
@@ -408,10 +481,6 @@
         "label": "Compliance Monitoring"
       },
       {
-        "id": "urn:ngm:class:penetration-testing",
-        "label": "Penetration Testing"
-      },
-      {
         "id": "urn:ngm:class:inspection",
         "label": "Inspection"
       },
@@ -430,6 +499,10 @@
       {
         "id": "urn:ngm:class:hardware-engineering",
         "label": "Hardware Engineering"
+      },
+      {
+        "id": "urn:ngm:class:application-layer",
+        "label": "Application Layer"
       }
     ],
     "bridgesTo": [
@@ -548,8 +621,8 @@
         "label": "FCA PS21/3"
       },
       {
-        "id": "urn:ngm:class:fsb",
-        "label": "FSB"
+        "id": "urn:ngm:class:financial-stability-board",
+        "label": "Financial Stability Board"
       },
       {
         "id": "urn:ngm:class:iso-31000",
@@ -588,8 +661,8 @@
         "label": "AI Liability"
       },
       {
-        "id": "urn:ngm:class:ai-risks",
-        "label": "AI Risks"
+        "id": "urn:ngm:class:ai-risk",
+        "label": "AI Risk"
       },
       {
         "id": "urn:ngm:class:bias-in-large-language-models",
@@ -624,21 +697,129 @@
       "label": "AI Risk Register"
     },
     {
-      "slug": "ai-risks",
-      "label": "AI Risks"
+      "slug": "ai-risk",
+      "label": "AI Risk"
     },
     {
       "slug": "cryptography-security-and-privacy",
       "label": "Cryptography Security and Privacy"
     },
     {
+      "slug": "cyber-security-and-cryptography",
+      "label": "Cyber Security and Cryptography"
+    },
+    {
       "slug": "cybersecurity-risk-management",
       "label": "Cybersecurity Risk Management"
+    },
+    {
+      "slug": "etsi-isg-ai",
+      "label": "ETSI ISG AI"
+    },
+    {
+      "slug": "risk-assessment",
+      "label": "Risk Assessment"
+    },
+    {
+      "slug": "threat-surface-map",
+      "label": "Threat Surface Map"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.threatmodelingmanifesto.org/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://learn.microsoft.com/en-au/training/modules/design-solutions-secure-applications/4-evaluate-application-threats-threat-modeling/"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://learn.microsoft.com/en-us/azure/security/develop/threat-modeling-tool"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://cheatsheetseries.owasp.org/cheatsheets/Threat_Modeling_Cheat_Sheet"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://csrc.nist.gov/pubs/sp/800/30/r1/final"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://socket.dev/glossary/threat-modeling"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.schneier.com/academic/archives/1999/12/attack_trees.html"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://link.springer.com/chapter/10.1007/978-3-031-74443-3_16"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2606.22214v1"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://ieeexplore.ieee.org/document/1056650/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://atlas.mitre.org/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.speakeasy.com/resources/mitre-atlas"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://genai.owasp.org/top-10-for-agentic-applications-2026/"
+    },
+    {
+      "id": "14",
+      "rel": "standard",
+      "resource": "https://nvlpubs.nist.gov/nistpubs/ai/nist.ai.100-1.pdf"
+    },
+    {
+      "id": "15",
+      "rel": "standard",
+      "resource": "https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/cra-reporting"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/cra-summary"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    }
+  ]
 }

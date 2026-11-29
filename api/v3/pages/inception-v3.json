@@ -277,6 +277,10 @@
     {
       "slug": "fid-benchmark-protocol",
       "label": "FID Benchmark Protocol"
+    },
+    {
+      "slug": "imagenet",
+      "label": "ImageNet"
     }
   ],
   "reviewBinding": {

@@ -4,7 +4,7 @@ type: Class
 title: MS Phi models
 resource: urn:ngm:class:ms-phi-models
 domain: artificial-intelligence
-description: MS Phi models is Microsoft Research's family of small language models (SLMs) demonstrating that carefully curated, textbook-quality synthetic training data can achieve state-of-the-art performance at parameter counts one to two orders of magnitude smaller than frontier large language models, esta...
+description: MS Phi models are Microsoft Research's family of [[Small Language Models]], introduced in 2023, built on the premise that carefully selected and synthetically generated "textbook-quality" training data can give compact transformers capabilities usually associated with much larger systems. The series runs from the 1.3-billion-parameter Phi-1 code model to the 14-billion-parameter Phi-4 and its reas
 maturity: established
 quality: 0.52
 is-a:
@@ -25,11 +25,12 @@ hasPart:
   - urn:ngm:class:mixture-of-experts
   - urn:ngm:class:multi-head-attention
   - urn:ngm:class:multimodal-ai-architecture-ai
+  - urn:ngm:class:process-reward-model
 requires:
   - urn:ngm:class:compute-infrastructure
   - urn:ngm:class:continued-pre-training
   - urn:ngm:class:curriculum-learning
-  - urn:ngm:class:evaluation-benchmarks-and-leaderboards
+  - urn:ngm:class:benchmark-evaluation
   - urn:ngm:class:model-training
   - urn:ngm:class:pretraining
   - urn:ngm:class:training-and-fine-tuning
@@ -37,15 +38,15 @@ enables:
   - urn:ngm:class:ai-deployment
   - urn:ngm:class:code-generation
   - urn:ngm:class:context-aware-computing
-  - urn:ngm:class:edge-ai-system
+  - urn:ngm:class:edge-ai
   - urn:ngm:class:edge-computing
   - urn:ngm:class:microsoft-copilot
   - urn:ngm:class:multimodal-ai-architecture-understanding
   - urn:ngm:class:on-device-learning
   - urn:ngm:class:reasoning
 dependsOn:
-  - urn:ngm:class:attention
-  - urn:ngm:class:transformer
+  - urn:ngm:class:attention-mechanism
+  - urn:ngm:class:transformer-architecture
   - urn:ngm:class:layer-normalisation
   - urn:ngm:class:positional-encoding
   - urn:ngm:class:activation-function
@@ -76,15 +77,15 @@ uses:
   - urn:ngm:class:model-compression-for-edge
   - urn:ngm:class:model-pruning-for-edge-deployment
   - urn:ngm:class:prompt-engineering
-  - urn:ngm:class:retrieval-augmented-generation-rag
+  - urn:ngm:class:retrieval-augmented-generation
 supports:
   - urn:ngm:class:ai-augmented-software-engineering
-  - urn:ngm:class:edge-computing-architecture
+  - urn:ngm:class:edge-computing
   - urn:ngm:class:embedded-ai-frameworks
   - urn:ngm:class:inference-hardware
   - urn:ngm:class:knowledge-distillation-for-edge
   - urn:ngm:class:model-optimisation-and-performance
-  - urn:ngm:class:npu
+  - urn:ngm:class:neural-processing-unit
 standardizedBy:
   - urn:ngm:class:ai-model-card
   - urn:ngm:class:eu-ai-act
@@ -97,11 +98,10 @@ relatedTo:
   - urn:ngm:class:bias-in-large-language-models
   - urn:ngm:class:competition-in-ai
   - urn:ngm:class:ethical-ai
-  - urn:ngm:class:foundation-model
   - urn:ngm:class:responsible-ai
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:12:19Z"}
 ---
 
 # MS Phi models
 
-MS Phi models is Microsoft Research's family of small language models (SLMs) demonstrating that carefully curated, textbook-quality synthetic training data can achieve state-of-the-art performance at parameter counts one to two orders of magnitude smaller than frontier large language models, esta...
+MS Phi models are Microsoft Research's family of [[Small Language Models]], introduced in 2023, built on the premise that carefully selected and synthetically generated "textbook-quality" training data can give compact transformers capabilities usually associated with much larger systems. The series runs from the 1.3-billion-parameter Phi-1 code model to the 14-billion-parameter Phi-4 and its reasoning and multimodal descendants, most released as open weights under the MIT licence.

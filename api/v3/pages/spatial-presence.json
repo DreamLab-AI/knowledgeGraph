@@ -169,8 +169,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       }
     ],
     "contrastsWith": [
@@ -322,8 +322,8 @@
   ],
   "backlinks": [
     {
-      "slug": "immersive-audio-system",
-      "label": "Immersive Audio System"
+      "slug": "immersive-audio",
+      "label": "Immersive Audio"
     },
     {
       "slug": "presence",

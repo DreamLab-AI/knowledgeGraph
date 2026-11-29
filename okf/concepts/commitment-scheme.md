@@ -14,7 +14,7 @@ requires:
 enables:
   - urn:ngm:class:zero-knowledge-proof
   - urn:ngm:class:blockchain-anchoring
-  - urn:ngm:class:secure-multi-party-computation
+  - urn:ngm:class:multi-party-computation
   - urn:ngm:class:verifiable-random-function
   - urn:ngm:class:coin-flipping-protocol
 implements:

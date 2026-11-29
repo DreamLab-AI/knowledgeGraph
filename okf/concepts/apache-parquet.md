@@ -16,16 +16,14 @@ enables:
   - urn:ngm:class:olap
   - urn:ngm:class:big-data
 dependsOn:
-  - urn:ngm:class:data-serialization
-  - urn:ngm:class:data-serialization
+  - urn:ngm:class:serialisation
 implements:
   - urn:ngm:class:columnar-storage
 bridgesTo:
   - urn:ngm:class:data-warehouse
 uses:
   - urn:ngm:class:columnar-storage
-  - urn:ngm:class:data-serialization
-  - urn:ngm:class:data-serialization
+  - urn:ngm:class:serialisation
 supports:
   - urn:ngm:class:apache-spark
   - urn:ngm:class:schema-evolution

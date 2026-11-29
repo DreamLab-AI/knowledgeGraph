@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A Collaborative Whiteboard is a shared infinite-canvas digital workspace enabling real-time multi-user drawing, diagramming, sticky-note placement, voting, and structured ideation, delivered through web or native applications with CRDT-based (Conflict-free Replicated Data Type) or Operational...",
+  "definition": "A collaborative whiteboard is a shared digital canvas on which several people draw, write, place sticky notes, connect shapes and vote at the same time or asynchronously, from web or native applications. Board state is kept consistent across participants by server-ordered synchronisation or by conflict-free replicated data types, and boards persist between sessions, which distinguishes them from static diagramming tools, presentation software and screen sharing.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:dc-workspace-tools",
@@ -68,8 +68,8 @@
         "label": "Timer"
       },
       {
-        "id": "urn:ngm:class:voting-systems",
-        "label": "Voting Systems"
+        "id": "urn:ngm:class:voting-system",
+        "label": "Voting System"
       },
       {
         "id": "urn:ngm:class:crdt",
@@ -86,10 +86,6 @@
       {
         "id": "urn:ngm:class:freehand-drawing",
         "label": "Freehand Drawing"
-      },
-      {
-        "id": "urn:ngm:class:voting-system",
-        "label": "Voting System"
       },
       {
         "id": "urn:ngm:class:template-library",
@@ -152,6 +148,10 @@
       {
         "id": "urn:ngm:class:browser-graphics-rendering",
         "label": "Browser Graphics Rendering"
+      },
+      {
+        "id": "urn:ngm:class:identity-provider",
+        "label": "Identity Provider"
       }
     ],
     "enables": [
@@ -313,10 +313,6 @@
         "label": "SVG"
       },
       {
-        "id": "urn:ngm:class:json",
-        "label": "JSON"
-      },
-      {
         "id": "urn:ngm:class:sentence-transformers",
         "label": "Sentence Transformers"
       }
@@ -363,10 +359,6 @@
       {
         "id": "urn:ngm:class:w3c-pointer-events",
         "label": "W3C Pointer Events"
-      },
-      {
-        "id": "urn:ngm:class:web-rtc",
-        "label": "WebRTC Standard"
       },
       {
         "id": "urn:ngm:class:crdt-academic-literature",
@@ -426,10 +418,6 @@
       {
         "id": "urn:ngm:class:video-conferencing",
         "label": "Video Conferencing"
-      },
-      {
-        "id": "urn:ngm:class:collaboration-platform",
-        "label": "Digital Collaboration Platform"
       },
       {
         "id": "urn:ngm:class:design-tools",
@@ -581,6 +569,16 @@
         "label": "Latency Management"
       }
     ],
+    "implements": [
+      {
+        "id": "urn:ngm:class:apache-kafka",
+        "label": "Apache Kafka"
+      },
+      {
+        "id": "urn:ngm:class:rabbitmq",
+        "label": "Rabbitmq"
+      }
+    ],
     "contrastsWith": [
       {
         "id": "urn:ngm:class:centralised-workflow",
@@ -613,8 +611,8 @@
         "label": "Decentralised Autonomous Organisation"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:spatial-computing",
@@ -625,7 +623,7 @@
         "label": "Federated Learning"
       },
       {
-        "id": "urn:ngm:class:multi-agent-systems",
+        "id": "urn:ngm:class:multi-agent-system",
         "label": "Multi-Agent Systems"
       },
       {
@@ -647,7 +645,7 @@
         "label": "Edge Computing"
       },
       {
-        "id": "urn:ngm:class:conflict-free-replicated-data-type",
+        "id": "urn:ngm:class:crdt",
         "label": "Conflict-Free Replicated Data Type"
       },
       {
@@ -689,16 +687,20 @@
         "label": "Fault Tolerance"
       },
       {
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
+      },
+      {
         "id": "urn:ngm:class:parallel-processing",
         "label": "Parallel Processing"
       },
       {
-        "id": "urn:ngm:class:high-availability",
-        "label": "High Availability"
+        "id": "urn:ngm:class:webhook",
+        "label": "Webhook"
       },
       {
-        "id": "urn:ngm:class:scalability",
-        "label": "Scalability"
+        "id": "urn:ngm:class:high-availability",
+        "label": "High Availability"
       }
     ],
     "standardizedBy": [
@@ -715,8 +717,14 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
+      }
+    ],
+    "partOf": [
+      {
+        "id": "urn:ngm:class:event-driven-architecture",
+        "label": "Event Driven Architecture"
       }
     ],
     "relatedTo": [
@@ -1128,11 +1136,137 @@
     {
       "slug": "screen-sharing",
       "label": "Screen Sharing"
+    },
+    {
+      "slug": "sentence-transformers",
+      "label": "Sentence Transformers"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/66926.66963"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://inria.hal.science/inria-00609399"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://miro.com/careers/our-story/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.figma.com/blog/how-figmas-multiplayer-technology-works/"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://tldraw.dev/sdk-features/collaboration"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://docs.yjs.dev/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://automerge.org/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "http://www.cse.buffalo.edu/tech-reports/2014-04.pdf"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1603.01529"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://support.microsoft.com/en-us/whiteboard/what-s-new-in-microsoft-whiteboard"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/pointerevents3/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1037/0022-3514.53.3.497"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.gv.com/sprint/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.liberatingstructures.com/"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://miro.com/newsroom/miro-puts-ai-where-teams-work/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://support.microsoft.com/en-us/whiteboard/welcome-to-copilot-in-whiteboard"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://cohesive.ai/resources/ai-canvas/"
+    },
+    {
+      "id": "18",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://github.com/excalidraw/excalidraw"
+    },
+    {
+      "id": "20",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/WCAG22/"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.sec.gov/Archives/edgar/data/2004711/000200471126000015/bsp_ex99-1.htm"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://www.sec.gov/Archives/edgar/data/2004711/000200471126000019/bsp_ex99-1.htm"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://tldraw.dev/blog/20-things-i-wish-ai-chatbots-knew-about-tldraw"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://www.inkandswitch.com/essay/local-first/"
+    }
+  ]
 }

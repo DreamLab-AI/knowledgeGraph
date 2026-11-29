@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "AI Safety is the interdisciplinary field of research and engineering practice dedicated to ensuring that artificial intelligence systems behave reliably, predictably, and in accordance with human values and intentions across their full operational lifecycle. It addresses near-term concerns such as robustness, distributional shift, and adversarial vulnerability, as well as longer-horizon concerns about advanced systems whose objectives may diverge from human welfare. Core techniques include formal verification of safety properties, interpretability methods that expose model internals, corrigibility mechanisms that preserve human oversight, and red-teaming to surface failure modes before deployment. AI Safety is increasingly embedded in regulatory frameworks and standard-setting processes governing high-risk AI applications.",
+  "definition": "AI safety is the field of research and engineering practice concerned with making artificial intelligence systems reliable, controllable and beneficial, and with preventing accidents, misuse and loss of human control as capabilities grow. It spans near-term engineering problems such as robustness, calibration and evaluation, and longer-horizon questions about advanced systems whose learned objectives may diverge from those of their developers. It overlaps with, but is distinct from, AI ethics and AI security.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-governance-and-ethics",
@@ -238,7 +238,7 @@
         "label": "Mesa-Optimisation"
       },
       {
-        "id": "urn:ngm:class:distributional-shift",
+        "id": "urn:ngm:class:distribution-shift",
         "label": "Distributional Shift"
       },
       {
@@ -286,10 +286,6 @@
         "label": "AI Ethics"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
-      },
-      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
       },
@@ -308,6 +304,10 @@
       {
         "id": "urn:ngm:class:algorithmic-bias",
         "label": "Algorithmic Bias"
+      },
+      {
+        "id": "urn:ngm:class:fairness",
+        "label": "Fairness"
       },
       {
         "id": "urn:ngm:class:computer-vision",
@@ -378,8 +378,8 @@
         "label": "AI Governance Framework"
       },
       {
-        "id": "urn:ngm:class:ai-transparency-framework",
-        "label": "Ai Transparency Framework"
+        "id": "urn:ngm:class:transparency",
+        "label": "Transparency"
       },
       {
         "id": "urn:ngm:class:ai-governance",
@@ -575,10 +575,6 @@
   ],
   "backlinks": [
     {
-      "slug": "a2-a-protocol",
-      "label": "A2A Protocol"
-    },
-    {
       "slug": "aaai",
       "label": "AAAI"
     },
@@ -603,8 +599,8 @@
       "label": "AI Agent"
     },
     {
-      "slug": "ai-agents",
-      "label": "ai agents"
+      "slug": "ai-alignment",
+      "label": "AI Alignment"
     },
     {
       "slug": "ai-documentation-standards",
@@ -613,10 +609,6 @@
     {
       "slug": "ai-ecosystem",
       "label": "AI Ecosystem"
-    },
-    {
-      "slug": "ai-evaluation",
-      "label": "AI Evaluation"
     },
     {
       "slug": "ai-liability",
@@ -637,14 +629,6 @@
     {
       "slug": "ai-risk",
       "label": "AI Risk"
-    },
-    {
-      "slug": "ai-risks",
-      "label": "AI Risks"
-    },
-    {
-      "slug": "ai-risks",
-      "label": "AI Risks"
     },
     {
       "slug": "ai-safety-institute",
@@ -707,8 +691,12 @@
       "label": "Agent-to-Agent Protocol"
     },
     {
-      "slug": "agent2-agent-protocol-google-2025",
-      "label": "Agent2Agent Protocol (Google 2025)"
+      "slug": "agent",
+      "label": "Agent"
+    },
+    {
+      "slug": "agent2-agent-protocol",
+      "label": "Agent2Agent Protocol"
     },
     {
       "slug": "agentic-ai",
@@ -717,10 +705,6 @@
     {
       "slug": "agentic-workflow",
       "label": "Agentic Workflow"
-    },
-    {
-      "slug": "agents",
-      "label": "Agents"
     },
     {
       "slug": "ai-governance-principle",
@@ -735,12 +719,12 @@
       "label": "Alignment Research"
     },
     {
-      "slug": "alignment",
-      "label": "Alignment"
-    },
-    {
       "slug": "anthropic",
       "label": "anthropic"
+    },
+    {
+      "slug": "apollo-research",
+      "label": "Apollo Research"
     },
     {
       "slug": "architecture",
@@ -769,6 +753,10 @@
     {
       "slug": "bayesian-decision-theory",
       "label": "Bayesian Decision Theory"
+    },
+    {
+      "slug": "benchmark-evaluation",
+      "label": "Benchmark Evaluation"
     },
     {
       "slug": "california-ai-bill",
@@ -819,12 +807,8 @@
       "label": "Cybersecurity Risk Management"
     },
     {
-      "slug": "evaluation-benchmarks-and-leaderboards",
-      "label": "Evaluation benchmarks and leaderboards"
-    },
-    {
-      "slug": "evaluation-benchmarks-and-leaderboards",
-      "label": "Evaluation benchmarks and leaderboards"
+      "slug": "distribution-shift",
+      "label": "Distribution Shift"
     },
     {
       "slug": "existential-ai-risk",
@@ -839,12 +823,24 @@
       "label": "Feature Attribution"
     },
     {
+      "slug": "goodhart-s-law",
+      "label": "Goodhart's Law"
+    },
+    {
       "slug": "ground-robot",
       "label": "Ground Robot"
     },
     {
       "slug": "guardrail",
       "label": "Guardrail"
+    },
+    {
+      "slug": "helm",
+      "label": "HELM"
+    },
+    {
+      "slug": "healthcare-triage",
+      "label": "Healthcare Triage"
     },
     {
       "slug": "internal-ai-harness",
@@ -855,12 +851,12 @@
       "label": "Jailbreaking"
     },
     {
-      "slug": "jailbreaking",
-      "label": "Jailbreaking"
+      "slug": "llm-application-framework",
+      "label": "LLM Application Framework"
     },
     {
-      "slug": "llm-application-frameworks",
-      "label": "LLM Application Frameworks"
+      "slug": "metr",
+      "label": "METR"
     },
     {
       "slug": "mitre-atlas",
@@ -875,8 +871,16 @@
       "label": "Mesa-Optimisation"
     },
     {
+      "slug": "model-evaluation",
+      "label": "Model Evaluation"
+    },
+    {
       "slug": "model-optimisation-and-performance",
       "label": "Model Optimisation and Performance"
+    },
+    {
+      "slug": "online-safety",
+      "label": "Online Safety"
     },
     {
       "slug": "product-liability-directive",
@@ -895,10 +899,6 @@
       "label": "Risk Assessment"
     },
     {
-      "slug": "risk-assessment",
-      "label": "Risk Assessment"
-    },
-    {
       "slug": "sociotechnical-risk",
       "label": "Sociotechnical Risk"
     },
@@ -911,13 +911,185 @@
       "label": "Training Data"
     },
     {
-      "slug": "transformers",
-      "label": "Transformers"
+      "slug": "transformer-architecture",
+      "label": "Transformer Architecture"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://internationalaisafetyreport.org/sites/default/files/2026-02/international-ai-safety-report-2026-executive-summary_1.pdf"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1606.06565"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1312.6199"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1706.06083"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1902.02918"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1706.03741"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2212.08073"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2305.18290"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/publications/ai-safety-summit-2023-the-bletchley-declaration/the-bletchley-declaration-by-countries-attending-the-ai-safety-summit-1-2-november-2023"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/news/tackling-ai-security-risks-to-unleash-growth-and-deliver-plan-for-change"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://deepmind.google/discover/blog/specification-gaming-the-flip-side-of-ai-ingenuity/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1805.00899"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1811.07871"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2312.09390"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://transformer-circuits.pub/2023/monosemantic-features"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://transformer-circuits.pub/2024/scaling-monosemanticity/"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2406.04093"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2408.05147"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1906.01820"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2412.14093"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2509.15541"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://openai.com/index/detecting-and-reducing-scheming-in-ai-models/"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2509.14260"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2312.06942"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2402.04249"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/news/inaugural-report-pioneered-by-ai-security-institute-gives-clearest-picture-yet-of-capabilities-of-most-advanced-ai"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://metr.org/common-elements"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://www.anthropic.com/news/responsible-scaling-policy-v3"
+    },
+    {
+      "id": "29",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://www.europarl.europa.eu/news/en/press-room/20260427IPR42011/ai-act-deal-on-simplification-measures-ban-on-nudifier-apps"
+    },
+    {
+      "id": "32",
+      "rel": "reference",
+      "resource": "https://www.aei.org/research-products/report/regulating-the-frontier-how-california-new-york-and-illinois-are-governing-the-most-powerful-ai-models/"
+    },
+    {
+      "id": "33",
+      "rel": "standard",
+      "resource": "https://www.nist.gov/itl/ai-risk-management-framework"
+    },
+    {
+      "id": "34",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/81230.html"
+    }
+  ]
 }

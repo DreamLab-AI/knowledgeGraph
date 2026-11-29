@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Permissioned blockchain framework enabling enterprise consortia to build modular, confidential distributed-ledger systems through private channels, chaincode (smart contracts), pluggable consensus mechanisms, and membership service providers enforcing identity and access control.",
+  "definition": "Hyperledger Fabric is a modular, open-source platform for deploying and operating permissioned blockchains, hosted by the Linux Foundation, in which known organisations run peers and ordering nodes and apply business logic through chaincode under an execute-order-validate transaction model. It targets consortium use where participants are identified and confidentiality is enforced through channels and membership services, rather than anonymous, open participation.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:permissioned-blockchain",
@@ -42,6 +42,10 @@
       {
         "id": "urn:ngm:class:ordering-service",
         "label": "Ordering Service"
+      },
+      {
+        "id": "urn:ngm:class:endorsement-policy",
+        "label": "Endorsement Policy"
       }
     ],
     "requires": [
@@ -68,7 +72,12 @@
         "label": "Confidential Transaction"
       }
     ],
-    "dependsOn": [],
+    "dependsOn": [
+      {
+        "id": "urn:ngm:class:x-509-certificate",
+        "label": "X.509 Certificate"
+      }
+    ],
     "implements": [
       {
         "id": "urn:ngm:class:smart-contract",
@@ -105,26 +114,26 @@
         "label": "Private Channels"
       },
       {
-        "id": "urn:ngm:class:raft-consensus",
+        "id": "urn:ngm:class:raft",
         "label": "RAFT Consensus"
       },
       {
-        "id": "urn:ngm:class:practical-byzantine-fault-tolerance",
-        "label": "Practical Byzantine Fault Tolerance"
+        "id": "urn:ngm:class:pbft",
+        "label": "PBFT"
       },
       {
         "id": "urn:ngm:class:gossip-protocol",
         "label": "Gossip Protocol"
-      },
-      {
-        "id": "urn:ngm:class:private-channels",
-        "label": "PrivateChannels"
       }
     ],
     "supports": [
       {
         "id": "urn:ngm:class:zero-knowledge-proof",
         "label": "Zero-Knowledge Proof"
+      },
+      {
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
       }
     ],
     "standardizedBy": [],
@@ -134,18 +143,34 @@
         "label": "Hyperledger Foundation"
       },
       {
-        "id": "urn:ngm:class:enterprise-blockchain-architecture",
-        "label": "Enterprise Blockchain Architecture"
-      },
-      {
-        "id": "urn:ngm:class:hyperledger-foundation",
-        "label": "HyperledgerFoundation"
+        "id": "urn:ngm:class:enterprise-blockchain",
+        "label": "Enterprise Blockchain"
       }
     ],
     "relatedTo": [
       {
         "id": "urn:ngm:class:consensus-mechanism",
         "label": "Consensus Mechanism"
+      },
+      {
+        "id": "urn:ngm:class:consortium-blockchain",
+        "label": "Consortium Blockchain"
+      },
+      {
+        "id": "urn:ngm:class:enterprise-blockchain",
+        "label": "Enterprise Blockchain"
+      },
+      {
+        "id": "urn:ngm:class:corda",
+        "label": "Corda"
+      },
+      {
+        "id": "urn:ngm:class:quorum-blockchain",
+        "label": "Quorum Blockchain"
+      },
+      {
+        "id": "urn:ngm:class:food-safety-blockchain",
+        "label": "Food Safety Blockchain"
       }
     ]
   },
@@ -288,32 +313,32 @@
         "label": "Smart Contract"
       },
       {
+        "id": "urn:ngm:class:block-structure",
+        "label": "Block Structure"
+      },
+      {
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
+      },
+      {
         "id": "urn:ngm:class:consensus-mechanism",
         "label": "Consensus Mechanism"
+      },
+      {
+        "id": "urn:ngm:class:consensus-protocol",
+        "label": "Consensus Protocol"
       },
       {
         "id": "urn:ngm:class:cryptographic-hash",
         "label": "Cryptographic Hash"
       },
       {
-        "id": "urn:ngm:class:notary-service",
-        "label": "Notary Service"
+        "id": "urn:ngm:class:cryptographic-hash-function",
+        "label": "Cryptographic Hash Function"
       },
       {
-        "id": "urn:ngm:class:peer-to-peer-network",
-        "label": "Peer-to-Peer Network"
-      },
-      {
-        "id": "urn:ngm:class:state-transition-function",
-        "label": "State Transition Function"
-      },
-      {
-        "id": "urn:ngm:class:transaction-pool",
-        "label": "Transaction Pool"
-      },
-      {
-        "id": "urn:ngm:class:validator-set",
-        "label": "Validator Set"
+        "id": "urn:ngm:class:distributed-network",
+        "label": "Distributed Network"
       }
     ],
     "requires": [
@@ -342,12 +367,12 @@
         "label": "Byzantine Fault Tolerance"
       },
       {
-        "id": "urn:ngm:class:cryptographic-primitive",
-        "label": "Cryptographic Primitive"
+        "id": "urn:ngm:class:cryptographic-algorithm",
+        "label": "Cryptographic Algorithm"
       },
       {
-        "id": "urn:ngm:class:digital-signatures",
-        "label": "Digital Signatures"
+        "id": "urn:ngm:class:cryptographic-primitive",
+        "label": "Cryptographic Primitive"
       }
     ],
     "enables": [
@@ -376,18 +401,30 @@
         "label": "Cross-Border Payments"
       },
       {
-        "id": "urn:ngm:class:immutable-record",
-        "label": "Immutable Record"
+        "id": "urn:ngm:class:cryptocurrency",
+        "label": "Cryptocurrency"
       },
       {
-        "id": "urn:ngm:class:neural-network-text-tokenisation",
-        "label": "Neural Network Text Tokenisation"
+        "id": "urn:ngm:class:decentralised-application",
+        "label": "Decentralised Application"
       }
     ],
     "dependsOn": [
       {
         "id": "urn:ngm:class:cryptographic-hash-function",
         "label": "Cryptographic Hash Function"
+      },
+      {
+        "id": "urn:ngm:class:cryptography",
+        "label": "Cryptography"
+      },
+      {
+        "id": "urn:ngm:class:data-replication",
+        "label": "Data Replication"
+      },
+      {
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:governance-framework",
@@ -398,24 +435,12 @@
         "label": "Network Connectivity"
       },
       {
+        "id": "urn:ngm:class:network-infrastructure",
+        "label": "Network Infrastructure"
+      },
+      {
         "id": "urn:ngm:class:node-operators",
         "label": "Node Operators"
-      },
-      {
-        "id": "urn:ngm:class:public-key-cryptography",
-        "label": "Public Key Cryptography"
-      },
-      {
-        "id": "urn:ngm:class:memory-allocation",
-        "label": "Memory Allocation"
-      },
-      {
-        "id": "urn:ngm:class:type-system",
-        "label": "Type System"
-      },
-      {
-        "id": "urn:ngm:class:byzantine-generals-problem",
-        "label": "Byzantine Generals Problem"
       }
     ],
     "implements": [
@@ -432,6 +457,10 @@
         "label": "R3 Corda"
       },
       {
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
+      },
+      {
         "id": "urn:ngm:class:channel-isolation-pattern",
         "label": "Channel Isolation Pattern"
       },
@@ -444,12 +473,8 @@
         "label": "Cryptographic Commitment"
       },
       {
-        "id": "urn:ngm:class:merkle-tree",
-        "label": "Merkle Tree Structure"
-      },
-      {
-        "id": "urn:ngm:class:notary-service",
-        "label": "Notary Validation Pattern"
+        "id": "urn:ngm:class:immutability",
+        "label": "Immutability"
       }
     ],
     "contrastsWith": [
@@ -460,6 +485,10 @@
       {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
+      },
+      {
+        "id": "urn:ngm:class:centralised-database",
+        "label": "Centralised Database"
       },
       {
         "id": "urn:ngm:class:centralised-ledger",
@@ -474,16 +503,12 @@
         "label": "Federated Database"
       },
       {
+        "id": "urn:ngm:class:payment-system",
+        "label": "Traditional Payment System"
+      },
+      {
         "id": "urn:ngm:class:traditional-database",
         "label": "Traditional Database"
-      },
-      {
-        "id": "urn:ngm:class:centralised-system",
-        "label": "Centralised System"
-      },
-      {
-        "id": "urn:ngm:class:monolithic-architecture",
-        "label": "Monolithic Architecture"
       }
     ],
     "bridgesTo": [
@@ -496,6 +521,18 @@
         "label": "Blockchain"
       },
       {
+        "id": "urn:ngm:class:federated-learning",
+        "label": "Federated Learning"
+      },
+      {
+        "id": "urn:ngm:class:internet-of-things",
+        "label": "Internet of Things"
+      },
+      {
+        "id": "urn:ngm:class:zero-knowledge-proof",
+        "label": "Zero-Knowledge Proof"
+      },
+      {
         "id": "urn:ngm:class:distributed-storage",
         "label": "Distributed Storage"
       },
@@ -506,18 +543,6 @@
       {
         "id": "urn:ngm:class:blockchain-network",
         "label": "Blockchain Network"
-      },
-      {
-        "id": "urn:ngm:class:decentralised-autonomous-organisation",
-        "label": "Decentralised Autonomous Organisation"
-      },
-      {
-        "id": "urn:ngm:class:federated-learning",
-        "label": "Federated Learning"
-      },
-      {
-        "id": "urn:ngm:class:network-infrastructure",
-        "label": "Network Infrastructure"
       }
     ],
     "uses": [
@@ -526,16 +551,16 @@
         "label": "Cryptographic Hashing"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       },
       {
         "id": "urn:ngm:class:public-key-infrastructure",
         "label": "Public Key Infrastructure"
       },
       {
-        "id": "urn:ngm:class:digital-signatures",
-        "label": "Digital Signatures"
+        "id": "urn:ngm:class:digital-signature",
+        "label": "Digital Signature"
       },
       {
         "id": "urn:ngm:class:hash-pointers",
@@ -568,6 +593,10 @@
         "label": "Identity Management"
       },
       {
+        "id": "urn:ngm:class:real-world-asset",
+        "label": "Real World Asset"
+      },
+      {
         "id": "urn:ngm:class:retail-cbdc",
         "label": "Retail CBDC"
       },
@@ -582,10 +611,6 @@
       {
         "id": "urn:ngm:class:tokenised-deposits",
         "label": "Tokenised Deposits"
-      },
-      {
-        "id": "urn:ngm:class:tokenised-real-world-assets",
-        "label": "Tokenised Real World Assets"
       }
     ],
     "standardizedBy": [
@@ -596,6 +621,10 @@
       {
         "id": "urn:ngm:class:fatf-travel-rule",
         "label": "FATF Travel Rule"
+      },
+      {
+        "id": "urn:ngm:class:ieee-blockchain-initiative",
+        "label": "IEEE Blockchain Initiative"
       },
       {
         "id": "urn:ngm:class:ieee-p2418",
@@ -616,10 +645,6 @@
       {
         "id": "urn:ngm:class:iso-tr-23244",
         "label": "ISO TR 23244"
-      },
-      {
-        "id": "urn:ngm:class:iso-ts-23258",
-        "label": "ISO TS 23258"
       }
     ],
     "partOf": [
@@ -670,20 +695,20 @@
         "label": "Atomic Swap"
       },
       {
+        "id": "urn:ngm:class:blockchain-governance",
+        "label": "Blockchain Governance"
+      },
+      {
+        "id": "urn:ngm:class:cbdc-frameworks",
+        "label": "CBDC Frameworks"
+      },
+      {
         "id": "urn:ngm:class:central-bank-digital-currency",
         "label": "Central Bank Digital Currency"
       },
       {
         "id": "urn:ngm:class:cross-chain-bridge",
         "label": "Cross-Chain Bridge"
-      },
-      {
-        "id": "urn:ngm:class:decentralised-finance",
-        "label": "Decentralised Finance"
-      },
-      {
-        "id": "urn:ngm:class:neural-network-text-tokenisation",
-        "label": "Neural Network Text Tokenisation"
       }
     ]
   },
@@ -733,8 +758,8 @@
       "label": "BlockchainDomain"
     },
     {
-      "slug": "practical-byzantine-fault-tolerance",
-      "label": "PracticalByzantineFaultTolerance"
+      "slug": "pbft",
+      "label": "PBFT"
     },
     {
       "slug": "private-channels",
@@ -783,8 +808,8 @@
       "label": "Distributed Ledger"
     },
     {
-      "slug": "enterprise-blockchain-architecture",
-      "label": "Enterprise Blockchain Architecture"
+      "slug": "enterprise-blockchain",
+      "label": "Enterprise Blockchain"
     },
     {
       "slug": "enterprise-smart-contracts",
@@ -823,16 +848,16 @@
       "label": "Permissioned Blockchain"
     },
     {
+      "slug": "permissionless-blockchain",
+      "label": "Permissionless Blockchain"
+    },
+    {
       "slug": "pharmaceutical-traceability",
       "label": "Pharmaceutical Traceability"
     },
     {
       "slug": "privacy-preserving-blockchain",
       "label": "Privacy Preserving Blockchain"
-    },
-    {
-      "slug": "private-blockchain",
-      "label": "Private Blockchain"
     },
     {
       "slug": "private-blockchain",
@@ -867,5 +892,42 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "fabric-eurosys-2018",
+      "rel": "reference",
+      "resource": "https://ar5iv.labs.arxiv.org/html/1801.10228"
+    },
+    {
+      "id": "lfdt-2024-year",
+      "rel": "reference",
+      "resource": "https://www.lfdecentralizedtrust.org/blog/a-year-of-milestones-lets-take-a-look-at-2024"
+    },
+    {
+      "id": "fabric-glossary",
+      "rel": "reference",
+      "resource": "https://hyperledger-fabric.readthedocs.io/en/latest/glossary.html"
+    },
+    {
+      "id": "fabric-ordering-service",
+      "rel": "reference",
+      "resource": "https://hyperledger-fabric.readthedocs.io/en/latest/orderer/ordering_service.html"
+    },
+    {
+      "id": "fabric-model",
+      "rel": "reference",
+      "resource": "https://hyperledger-fabric.readthedocs.io/en/latest/fabric_model.html"
+    },
+    {
+      "id": "lfdt-fabric-v3-announcement",
+      "rel": "reference",
+      "resource": "https://www.lfdecentralizedtrust.org/announcements/version-3.0-of-hyperledger-fabric-an-lf-decentralized-trust-project-now-available"
+    },
+    {
+      "id": "lfdt-fabric-v3-smartbft",
+      "rel": "reference",
+      "resource": "https://www.lfdecentralizedtrust.org/blog/hyperledger-fabric-v3-delivering-smart-byzantine-fault-tolerant-consensus"
+    }
+  ]
 }

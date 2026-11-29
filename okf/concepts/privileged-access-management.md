@@ -30,9 +30,9 @@ bridgesTo:
 uses:
   - urn:ngm:class:session-management
   - urn:ngm:class:behavioural-analytics
-  - urn:ngm:class:security-information-and-event-management
+  - urn:ngm:class:siem
 supports:
-  - urn:ngm:class:iso-iec-27001
+  - urn:ngm:class:iso-27001
   - urn:ngm:class:zero-trust-architecture
   - urn:ngm:class:sox-compliance
 partOf:

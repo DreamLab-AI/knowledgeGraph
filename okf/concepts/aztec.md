@@ -8,7 +8,7 @@ description: A privacy-focused Layer 2 network for Ethereum that uses zero-knowl
 maturity: emerging
 quality: 0.72
 is-a:
-  - urn:ngm:class:layer-2-networks
+  - urn:ngm:class:layer2
 hasPart:
   - urn:ngm:class:aztec-protocol
 requires:
@@ -33,7 +33,7 @@ contrastsWith:
   - urn:ngm:class:arbitrum
 bridgesTo:
   - urn:ngm:class:security
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:aztec-protocol
 uses:
   - urn:ngm:class:noir

@@ -26,12 +26,12 @@ contrastsWith:
 bridgesTo:
   - urn:ngm:class:post-quantum-cryptography
   - urn:ngm:class:decentralised-identity
-  - urn:ngm:class:secure-multi-party-computation
+  - urn:ngm:class:multi-party-computation
 uses:
   - urn:ngm:class:public-key-infrastructure
   - urn:ngm:class:key-management
   - urn:ngm:class:signal-protocol
-  - urn:ngm:class:asymmetric-cryptography
+  - urn:ngm:class:asymmetric-encryption
   - urn:ngm:class:diffie-hellman-key-exchange
 supports:
   - urn:ngm:class:zero-knowledge

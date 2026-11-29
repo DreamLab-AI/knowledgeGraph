@@ -22,7 +22,7 @@ contrastsWith:
   - urn:ngm:class:fungible-token
 bridgesTo:
   - urn:ngm:class:real-world-asset
-  - urn:ngm:class:non-fungible-token
+  - urn:ngm:class:nft
 uses:
   - urn:ngm:class:smart-contract
   - urn:ngm:class:erc-20

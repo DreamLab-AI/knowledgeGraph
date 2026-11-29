@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Tool Definition
 resource: urn:ngm:class:tool-definition
-domain: ai
+domain: artificial-intelligence
 description: A Tool Definition is a structured specification that describes a capability that an AI language model or agent can invoke at runtime, including the tool's name, a natural language description of its purpose, and a formal schema defining its input parameters and expected output format. Tool definitions are the primary mechanism through which AI systems access external functionality, enabling them t
 maturity: established
 quality: 0.8
@@ -16,7 +16,7 @@ uses:
   - urn:ngm:class:schema-definition
   - urn:ngm:class:function-calling
 supports:
-  - urn:ngm:class:multi-agent-systems
+  - urn:ngm:class:multi-agent-system
 relatedTo:
   - urn:ngm:class:function-calling
   - urn:ngm:class:tool-use

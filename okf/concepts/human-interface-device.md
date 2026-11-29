@@ -12,10 +12,8 @@ is-a:
 hasPart:
   - urn:ngm:class:communication-interface
   - urn:ngm:class:sensor-input
-  - urn:ngm:class:actuators
+  - urn:ngm:class:actuator
   - urn:ngm:class:haptics
-  - urn:ngm:class:sensor-input
-  - urn:ngm:class:actuators
   - urn:ngm:class:tracking-components
 requires:
   - urn:ngm:class:calibration

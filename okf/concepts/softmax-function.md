@@ -21,12 +21,12 @@ dependsOn:
 implements:
   - urn:ngm:class:cross-entropy-loss
 bridgesTo:
-  - urn:ngm:class:transformer
+  - urn:ngm:class:transformer-architecture
 uses:
   - urn:ngm:class:gradient-descent
   - urn:ngm:class:backpropagation
 supports:
-  - urn:ngm:class:transformer
+  - urn:ngm:class:transformer-architecture
 relatedTo:
   - urn:ngm:class:attention-mechanism
   - urn:ngm:class:deep-learning

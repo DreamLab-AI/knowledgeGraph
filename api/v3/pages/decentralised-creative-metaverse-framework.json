@@ -32,8 +32,8 @@
         "label": "Agent Frameworks"
       },
       {
-        "id": "urn:ngm:class:nostr-protocol",
-        "label": "Nostr Protocol"
+        "id": "urn:ngm:class:nostr",
+        "label": "Nostr"
       }
     ],
     "enables": [

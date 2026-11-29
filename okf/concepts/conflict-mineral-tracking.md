@@ -4,7 +4,7 @@ type: Class
 title: Conflict Mineral Tracking
 resource: urn:ngm:class:conflict-mineral-tracking
 domain: blockchain
-description: Conflict Mineral Tracking denotes the use of blockchain technology to record and verify the provenance of 3TG minerals (tin, tantalum, tungsten, gold) through complex supply chains, ensuring they do not finance armed conflict or human rights abuses in the Democratic Republic of Congo and adjoining regions. Implementations combine immutable custody chains, cryptographic material fingerprinting, and
+description: Conflict mineral tracking is the practice of recording where tin, tantalum, tungsten and gold (the 3TG minerals) were mined and who handled them, so that buyers can show their purchases did not finance armed groups or human rights abuses in the Democratic Republic of Congo and neighbouring countries. It combines legal due diligence duties, industry audit schemes, physical tagging and, in some prog
 maturity: established
 quality: 0
 is-a:
@@ -21,7 +21,7 @@ bridgesTo:
 uses:
   - urn:ngm:class:hyperledger-fabric
   - urn:ngm:class:permissioned-blockchain
-  - urn:ngm:class:smart-contracts
+  - urn:ngm:class:smart-contract
   - urn:ngm:class:internet-of-things
 relatedTo:
   - urn:ngm:class:supply-chain-blockchain
@@ -30,9 +30,9 @@ relatedTo:
   - urn:ngm:class:blockchain-compliance
   - urn:ngm:class:supply-chain
   - urn:ngm:class:corporate-sustainability-due-diligence-directive
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:21:15Z"}
 ---
 
 # Conflict Mineral Tracking
 
-Conflict Mineral Tracking denotes the use of blockchain technology to record and verify the provenance of 3TG minerals (tin, tantalum, tungsten, gold) through complex supply chains, ensuring they do not finance armed conflict or human rights abuses in the Democratic Republic of Congo and adjoining regions. Implementations combine immutable custody chains, cryptographic material fingerprinting, and smart-contract-enforced compliance checks to satisfy regulatory obligations including Dodd-Frank Section 1502 and the EU Conflict Minerals Regulation while enabling premium pricing for verified responsible sourcing.
+Conflict mineral tracking is the practice of recording where tin, tantalum, tungsten and gold (the 3TG minerals) were mined and who handled them, so that buyers can show their purchases did not finance armed groups or human rights abuses in the Democratic Republic of Congo and neighbouring countries. It combines legal due diligence duties, industry audit schemes, physical tagging and, in some programmes, shared digital ledgers.

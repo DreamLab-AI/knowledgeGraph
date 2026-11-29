@@ -197,8 +197,8 @@
         "label": "Medical Imaging Visualization"
       },
       {
-        "id": "urn:ngm:class:neural-radiance-fields",
-        "label": "Neural Radiance Fields"
+        "id": "urn:ngm:class:neural-radiance-field",
+        "label": "Neural Radiance Field"
       },
       {
         "id": "urn:ngm:class:scientific-visualisation",

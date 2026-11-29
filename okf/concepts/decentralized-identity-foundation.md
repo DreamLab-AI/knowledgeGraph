@@ -23,16 +23,13 @@ enables:
   - urn:ngm:class:self-sovereign-identity
   - urn:ngm:class:decentralised-identifier
 implements:
-  - urn:ngm:class:w3-c-did-core
-  - urn:ngm:class:w-3-c-verifiable-credentials-data-model
-  - urn:ngm:class:w3-c-did-core
+  - urn:ngm:class:w3-c-did
   - urn:ngm:class:w-3-c-verifiable-credentials-data-model
 contrastsWith:
   - urn:ngm:class:centralised-identity
   - urn:ngm:class:federated-identity
 bridgesTo:
   - urn:ngm:class:eudi-wallet
-  - urn:ngm:class:identity-verification
   - urn:ngm:class:identity-verification
 supports:
   - urn:ngm:class:identity

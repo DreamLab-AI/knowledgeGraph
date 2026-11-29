@@ -13,14 +13,11 @@ is-a:
 requires:
   - urn:ngm:class:blockchain
   - urn:ngm:class:technical-documentation
-  - urn:ngm:class:metadata-standards
-  - urn:ngm:class:blockchain
-  - urn:ngm:class:technical-documentation
+  - urn:ngm:class:metadata-standard
 enables:
   - urn:ngm:class:content-authenticity
   - urn:ngm:class:cultural-preservation
   - urn:ngm:class:provenance-verification
-  - urn:ngm:class:content-authenticity
 bridgesTo:
   - urn:ngm:class:data-management
   - urn:ngm:class:blockchain

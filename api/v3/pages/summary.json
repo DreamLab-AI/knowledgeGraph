@@ -52,8 +52,8 @@
         "label": "Blockchain"
       },
       {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       },
       {
         "id": "urn:ngm:class:spatial-computing",
@@ -187,8 +187,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",
@@ -330,8 +330,8 @@
   },
   "wikilinks": [
     {
-      "slug": "blockchain-technology",
-      "label": "BlockchainTechnology"
+      "slug": "blockchain",
+      "label": "Blockchain"
     },
     {
       "slug": "decentralized-identity",

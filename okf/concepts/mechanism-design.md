@@ -4,7 +4,7 @@ type: Class
 title: Mechanism Design
 resource: urn:ngm:class:mechanism-design
 domain: governance
-description: Mechanism design, sometimes called reverse game theory, is a field of economics and game theory concerned with constructing the rules, incentive structures, and institutional frameworks of strategic interactions so that self-interested participants collectively produce socially desirable outcomes. Starting from a target social choice function rather than from a given game, the designer works backw
+description: Mechanism design is the branch of economics and [[Game Theory]] that works backwards from a desired outcome to the rules of a strategic interaction. The designer chooses a game, such as an auction, a voting rule or a fee market, so that self-interested participants with private information reach that outcome when each acts in their own interest. It is sometimes called reverse game theory and under
 maturity: established
 quality: 0.74
 is-a:
@@ -30,9 +30,8 @@ implements:
 contrastsWith:
   - urn:ngm:class:algorithmic-game-theory
   - urn:ngm:class:behavioural-economics
-  - urn:ngm:class:behavioural-economics
 bridgesTo:
-  - urn:ngm:class:multi-agent-systems
+  - urn:ngm:class:multi-agent-system
   - urn:ngm:class:reinforcement-learning
   - urn:ngm:class:cryptoeconomics
 uses:
@@ -40,13 +39,13 @@ uses:
   - urn:ngm:class:bayesian-game
   - urn:ngm:class:contract-theory
 relatedTo:
-  - urn:ngm:class:token-economics
+  - urn:ngm:class:tokenomics
   - urn:ngm:class:voting-mechanism
   - urn:ngm:class:public-goods
   - urn:ngm:class:market-design
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Mechanism Design
 
-Mechanism design, sometimes called reverse game theory, is a field of economics and game theory concerned with constructing the rules, incentive structures, and institutional frameworks of strategic interactions so that self-interested participants collectively produce socially desirable outcomes. Starting from a target social choice function rather than from a given game, the designer works backwards to identify what game structure (the mechanism) would implement that function as an equilibrium for rational agents. Mechanism design underpins auction theory, voting systems, market design, and cryptoeconomic protocol engineering, and has been central to Nobel-Prize-recognised work by Hurwicz, Maskin, and Myerson. Its principles govern token incentive structures, automated market makers, governance protocols, and public-goods funding schemes across decentralised systems.
+Mechanism design is the branch of economics and [[Game Theory]] that works backwards from a desired outcome to the rules of a strategic interaction. The designer chooses a game, such as an auction, a voting rule or a fee market, so that self-interested participants with private information reach that outcome when each acts in their own interest. It is sometimes called reverse game theory and underpins auction, matching, regulatory and blockchain protocol design.

@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Chainlink is a decentralised oracle network and middleware layer that enables smart contracts on any blockchain to securely access off-chain data, computation, and cross-chain interoperability services. Founded in 2017 by Sergey Nazarov and Steve Ellis, it operates a network of independent node operators who retrieve, aggregate, and deliver external data \u2014 including price feeds, verifiable randomness, API responses, and event outcomes \u2014 to on-chain smart contracts, solving the oracle problem that prevents blockchains from natively interacting with real-world information. Its native token (LINK) provides cryptoeconomic incentives and collateral for node operators, whilst its Off-Chain Reporting protocol reduces on-chain costs through peer-to-peer consensus. Beyond data feeds, Chainlink has expanded into cross-chain messaging (CCIP), on-chain automation, and verifiable computation, positioning itself as general-purpose decentralised infrastructure for the entire blockchain ecosystem.",
+  "definition": "Chainlink is a decentralised oracle network and cross-chain infrastructure platform that lets smart contracts on many blockchains use data, computation and messaging from outside their own chain. Independent node operators fetch and aggregate external information, sign it, and deliver it on-chain, where it can be verified. Its LINK token is used to pay for services and, through staking, to provide economic security. The project began as an answer to the oracle problem and now also covers cross-chain token transfers and institutional settlement workflows.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:blockchain-oracle",
@@ -68,8 +68,8 @@
         "label": "Enterprise Smart Contracts"
       },
       {
-        "id": "urn:ngm:class:cross-chain-interoperability",
-        "label": "Cross-Chain Interoperability"
+        "id": "urn:ngm:class:blockchain-interoperability",
+        "label": "Blockchain Interoperability"
       },
       {
         "id": "urn:ngm:class:on-chain-automation",
@@ -133,10 +133,6 @@
         "label": "Threshold Signature"
       },
       {
-        "id": "urn:ngm:class:threshold-signature-scheme",
-        "label": "Threshold Signature"
-      },
-      {
         "id": "urn:ngm:class:decentralized-computing",
         "label": "Decentralized Computing"
       }
@@ -147,8 +143,8 @@
         "label": "DeFi Protocol"
       },
       {
-        "id": "urn:ngm:class:non-fungible-token",
-        "label": "Non-Fungible Token"
+        "id": "urn:ngm:class:nft",
+        "label": "NFT"
       },
       {
         "id": "urn:ngm:class:tokenization",
@@ -158,8 +154,8 @@
     "standardizedBy": [],
     "partOf": [
       {
-        "id": "urn:ngm:class:decentralized-finance-de-fi",
-        "label": "Decentralized Finance (DeFi)"
+        "id": "urn:ngm:class:decentralised-finance",
+        "label": "Decentralised Finance"
       }
     ],
     "relatedTo": [
@@ -170,10 +166,6 @@
       {
         "id": "urn:ngm:class:cross-chain-messaging",
         "label": "Cross-Chain Messaging"
-      },
-      {
-        "id": "urn:ngm:class:decentralised-autonomous-organisation",
-        "label": "Decentralised Autonomous Organisation"
       },
       {
         "id": "urn:ngm:class:decentralised-autonomous-organisation",
@@ -281,6 +273,10 @@
         "label": "Staking"
       },
       {
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
+      },
+      {
         "id": "urn:ngm:class:cryptographic-hash-function",
         "label": "Cryptographic Hash Function"
       },
@@ -289,22 +285,18 @@
         "label": "Distributed Consensus"
       },
       {
-        "id": "urn:ngm:class:hyperparameter-tuning",
-        "label": "Hyperparameter Tuning"
+        "id": "urn:ngm:class:immutability",
+        "label": "Immutability"
       },
       {
-        "id": "urn:ngm:class:training-data",
-        "label": "Training Data"
-      },
-      {
-        "id": "urn:ngm:class:communication-protocol",
-        "label": "Communication Protocol"
+        "id": "urn:ngm:class:network-node",
+        "label": "Network Node"
       }
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:decentralized-finance-de-fi",
-        "label": "Decentralized Finance (DeFi)"
+        "id": "urn:ngm:class:decentralised-finance",
+        "label": "Decentralised Finance"
       },
       {
         "id": "urn:ngm:class:parametric-insurance",
@@ -345,10 +337,6 @@
         "label": "External Data Source"
       },
       {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
-      },
-      {
         "id": "urn:ngm:class:backpropagation",
         "label": "Backpropagation"
       },
@@ -383,8 +371,8 @@
         "label": "Recurrent Neural Network"
       },
       {
-        "id": "urn:ngm:class:transformers",
-        "label": "Transformers"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       }
     ],
     "contrastsWith": [
@@ -395,6 +383,14 @@
       {
         "id": "urn:ngm:class:oracle",
         "label": "Centralized Oracle"
+      },
+      {
+        "id": "urn:ngm:class:centralised-database",
+        "label": "Centralised Database"
+      },
+      {
+        "id": "urn:ngm:class:traditional-financial-system",
+        "label": "Traditional Financial System"
       },
       {
         "id": "urn:ngm:class:symbolic-ai",
@@ -419,28 +415,28 @@
         "label": "Network Infrastructure"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:ai-energy-optimisation",
         "label": "AI Energy Optimisation"
       },
       {
+        "id": "urn:ngm:class:digital-identity",
+        "label": "Digital Identity"
+      },
+      {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
       },
       {
+        "id": "urn:ngm:class:federated-learning",
+        "label": "Federated Learning"
+      },
+      {
         "id": "urn:ngm:class:telecollaboration",
         "label": "Telecollaboration"
-      },
-      {
-        "id": "urn:ngm:class:distributed-training",
-        "label": "Distributed Training"
-      },
-      {
-        "id": "urn:ngm:class:hardware-accelerator",
-        "label": "Hardware Accelerator"
       }
     ],
     "uses": [
@@ -449,8 +445,8 @@
         "label": "Multi-Source Data Aggregation"
       },
       {
-        "id": "urn:ngm:class:digital-signatures",
-        "label": "Digital Signatures"
+        "id": "urn:ngm:class:digital-signature",
+        "label": "Digital Signature"
       },
       {
         "id": "urn:ngm:class:trusted-execution-environment",
@@ -469,12 +465,12 @@
         "label": "Network Protocol"
       },
       {
-        "id": "urn:ngm:class:decentralised-identifier",
-        "label": "Decentralised Identifier"
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
       },
       {
-        "id": "urn:ngm:class:loss-function",
-        "label": "Loss Function"
+        "id": "urn:ngm:class:cryptographic-hash",
+        "label": "Cryptographic Hash"
       }
     ],
     "supports": [
@@ -493,6 +489,12 @@
       {
         "id": "urn:ngm:class:project-management",
         "label": "Project Management"
+      }
+    ],
+    "standardizedBy": [
+      {
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
       }
     ],
     "partOf": [
@@ -559,10 +561,6 @@
       "label": "Asset Registry"
     },
     {
-      "slug": "blockchain-application",
-      "label": "Blockchain Application"
-    },
-    {
       "slug": "blockchain-as-a-service",
       "label": "Blockchain As A Service"
     },
@@ -579,8 +577,12 @@
       "label": "DAO Analytics"
     },
     {
-      "slug": "decentralized-finance-de-fi",
-      "label": "Decentralized Finance (DeFi)"
+      "slug": "decentralised-application",
+      "label": "Decentralised Application"
+    },
+    {
+      "slug": "decentralised-finance",
+      "label": "decentralised finance"
     },
     {
       "slug": "interoperability",
@@ -623,5 +625,92 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.coinmama.com/academy/what-is-chainlink"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://docs.chain.link/architecture-overview/off-chain-reporting"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://research.chain.link/ocr.pdf"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.galaxy.com/insights/research/chainlink-oracle-ccip-price-feeds"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://chain.link/blog/quarterly-review-q1-2025"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://chain.link/blog/chainlink-in-2025"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://chain.link/blog/quarterly-review-q2-2026"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://docs.chain.link/vrf"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://docs.chain.link/llms.txt"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://chain.link/blog/ccip-v-1-5-upgrade"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://chainlinktoday.com/january-2025-recap-ccip-v1-5-launches-on-mainnet-adoption-of-chainlink-standard-accelerates/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://matrixpro24.com/chainlink-market-analysis/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://chain.link/blog/quarterly-review-q3-2026"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://systemtotoken.com/assets/link/"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://everstake.com/resources/blog/chainlink-staking-multi-chain-guide"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://blockrelations.com/research/chainlink-link-asset-report-q4-2026/"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://defi-intel.com/guides/chainlink-link-oracle-network-2026-guide/"
+    }
+  ]
 }

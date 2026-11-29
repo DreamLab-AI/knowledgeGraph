@@ -11,7 +11,7 @@ is-a:
   - urn:ngm:class:ai-application
 requires:
   - urn:ngm:class:agent-frameworks
-  - urn:ngm:class:nostr-protocol
+  - urn:ngm:class:nostr
 enables:
   - urn:ngm:class:digital-twin
   - urn:ngm:class:metaverse

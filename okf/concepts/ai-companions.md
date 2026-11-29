@@ -4,14 +4,14 @@ type: Class
 title: AI companions
 resource: urn:ngm:class:ai-companions
 domain: artificial-intelligence
-description: AI companions are a class of consumer-facing conversational artificial intelligence systems explicitly designed and marketed to form ongoing affective, social, and parasocial relationships with individual human users—distinct from task-oriented assistants (Siri, Alexa, Google Assistant) that opti...
+description: "AI companions are consumer conversational systems, usually built on a [[Large Language Model]], that are designed and marketed to sustain an ongoing, personalised social or emotional relationship with one user. They differ from task-oriented assistants and general-purpose chatbots in that the intended value is the felt experience of being remembered and attended to, not task completion. They span "
 maturity: established
 quality: 0.52
 is-a:
   - urn:ngm:class:ai-application
   - urn:ngm:class:affective-computing-system
   - urn:ngm:class:conversational-ai
-  - urn:ngm:class:ai-agent-system
+  - urn:ngm:class:ai-agent
   - urn:ngm:class:large-language-model-application
   - urn:ngm:class:consumer-ai-product
 hasPart:
@@ -19,19 +19,16 @@ hasPart:
   - urn:ngm:class:memory-store
   - urn:ngm:class:safety-filter
   - urn:ngm:class:persona-system
-  - urn:ngm:class:memory-store
   - urn:ngm:class:affective-tone-module
   - urn:ngm:class:avatar-renderer
   - urn:ngm:class:voice-synthesis-module
   - urn:ngm:class:subscription-paywall
-  - urn:ngm:class:content-moderation
 requires:
   - urn:ngm:class:large-language-model
   - urn:ngm:class:persistent-storage
   - urn:ngm:class:retrieval-augmented-generation
   - urn:ngm:class:user-authentication
   - urn:ngm:class:reinforcement-learning-from-human-feedback
-  - urn:ngm:class:large-language-model
   - urn:ngm:class:gpu-inference-capacity
 enables:
   - urn:ngm:class:emotional-support
@@ -55,8 +52,6 @@ implements:
   - urn:ngm:class:content-moderation
   - urn:ngm:class:persona-conditioning
   - urn:ngm:class:memory-retrieval
-  - urn:ngm:class:sentiment-analysis
-  - urn:ngm:class:age-verification
 contrastsWith:
   - urn:ngm:class:ai-assistant
   - urn:ngm:class:therapy-chatbot
@@ -70,9 +65,7 @@ uses:
   - urn:ngm:class:reinforcement-learning-from-human-feedback
   - urn:ngm:class:speech-synthesis
   - urn:ngm:class:direct-preference-optimisation
-  - urn:ngm:class:speech-synthesis
   - urn:ngm:class:live2d-animation
-  - urn:ngm:class:image-generation
   - urn:ngm:class:safety-classifiers
 supports:
   - urn:ngm:class:mental-health-self-help
@@ -86,10 +79,9 @@ standardizedBy:
   - urn:ngm:class:c2-pa
   - urn:ngm:class:gdpr
   - urn:ngm:class:ofcom
-  - urn:ngm:class:uk-online-safety-act
+  - urn:ngm:class:online-safety-act-2023
   - urn:ngm:class:eu-ai-act
   - urn:ngm:class:ftc-ai-enforcement
-  - urn:ngm:class:ofcom
 relatedTo:
   - urn:ngm:class:affective-computing
   - urn:ngm:class:human-ai-interaction
@@ -98,9 +90,9 @@ relatedTo:
   - urn:ngm:class:parasocial-interaction
   - urn:ngm:class:loneliness-epidemic
   - urn:ngm:class:artificial-intimacy
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:00:00Z"}
 ---
 
 # AI companions
 
-AI companions are a class of consumer-facing conversational artificial intelligence systems explicitly designed and marketed to form ongoing affective, social, and parasocial relationships with individual human users—distinct from task-oriented assistants (Siri, Alexa, Google Assistant) that opti...
+AI companions are consumer conversational systems, usually built on a [[Large Language Model]], that are designed and marketed to sustain an ongoing, personalised social or emotional relationship with one user. They differ from task-oriented assistants and general-purpose chatbots in that the intended value is the felt experience of being remembered and attended to, not task completion. They span text apps, voice and avatar products, and wearables, and since 2024 have attracted litigation and specific regulation.

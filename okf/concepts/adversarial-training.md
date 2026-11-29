@@ -18,7 +18,7 @@ requires:
 enables:
   - urn:ngm:class:robustness
 implements:
-  - urn:ngm:class:model-robustness
+  - urn:ngm:class:robustness
 uses:
   - urn:ngm:class:gradient-descent
   - urn:ngm:class:neural-network

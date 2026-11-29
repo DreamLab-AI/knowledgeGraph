@@ -40,7 +40,6 @@ uses:
   - urn:ngm:class:verifiable-delay-function
   - urn:ngm:class:proof-of-stake
   - urn:ngm:class:rust-systems-programming-language
-  - urn:ngm:class:rust-systems-programming-language
 relatedTo:
   - urn:ngm:class:solana-program-library
   - urn:ngm:class:token-standard

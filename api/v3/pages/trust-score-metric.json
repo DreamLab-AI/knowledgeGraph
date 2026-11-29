@@ -86,8 +86,8 @@
         "label": "Data Quality Metrics"
       },
       {
-        "id": "urn:ngm:class:statistical-models",
-        "label": "Statistical Models"
+        "id": "urn:ngm:class:statistical-model",
+        "label": "Statistical Model"
       },
       {
         "id": "urn:ngm:class:validation-rules",
@@ -221,8 +221,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",

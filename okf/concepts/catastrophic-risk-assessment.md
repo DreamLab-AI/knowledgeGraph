@@ -3,8 +3,8 @@ okf_version: "0.2"
 type: Class
 title: Catastrophic Risk Assessment
 resource: urn:ngm:class:catastrophic-risk-assessment
-domain: ai
-description: Catastrophic risk assessment is the systematic evaluation of low-probability, high-severity hazards that could cause widespread harm, including the danger that advanced AI systems may enable mass casualties or societal-scale disruption. In AI governance it involves measuring a model's potential to contribute to chemical, biological, cyber, or autonomous-weapon threats before deployment. It matters
+domain: artificial-intelligence
+description: Catastrophic risk assessment is the structured evaluation of low-probability, high-severity hazards that could cause mass casualties or societal-scale disruption. In frontier artificial intelligence it asks whether a model gives malicious actors, or the model itself acting autonomously, a meaningful capability for chemical, biological, radiological, nuclear or cyber harm, and it combines capabilit
 maturity: emerging
 quality: 0.72
 is-a:
@@ -60,7 +60,7 @@ uses:
   - urn:ngm:class:red-teaming
   - urn:ngm:class:model-evaluation
   - urn:ngm:class:dangerous-capability-evaluation
-  - urn:ngm:class:evaluation-benchmarks-and-leaderboards
+  - urn:ngm:class:benchmark-evaluation
   - urn:ngm:class:expert-elicitation
   - urn:ngm:class:capability-forecasting
   - urn:ngm:class:wmdp
@@ -70,7 +70,7 @@ supports:
   - urn:ngm:class:ai-governance
   - urn:ngm:class:ai-safety
   - urn:ngm:class:existential-risk
-  - urn:ngm:class:alignment
+  - urn:ngm:class:ai-alignment
   - urn:ngm:class:responsible-ai
   - urn:ngm:class:catastrophic-risk-reduction
   - urn:ngm:class:biosecurity
@@ -100,9 +100,9 @@ relatedTo:
   - urn:ngm:class:ai-security-institute
   - urn:ngm:class:metr
   - urn:ngm:class:apollo-research
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:48:39Z"}
 ---
 
 # Catastrophic Risk Assessment
 
-Catastrophic risk assessment is the systematic evaluation of low-probability, high-severity hazards that could cause widespread harm, including the danger that advanced AI systems may enable mass casualties or societal-scale disruption. In AI governance it involves measuring a model's potential to contribute to chemical, biological, cyber, or autonomous-weapon threats before deployment. It matters because frontier-AI regulation, such as proposed state safety bills, conditions release on credible assessment and mitigation of these tail risks.
+Catastrophic risk assessment is the structured evaluation of low-probability, high-severity hazards that could cause mass casualties or societal-scale disruption. In frontier artificial intelligence it asks whether a model gives malicious actors, or the model itself acting autonomously, a meaningful capability for chemical, biological, radiological, nuclear or cyber harm, and it combines capability testing, adversarial elicitation and threat modelling to decide whether a system may be trained, deployed or released.

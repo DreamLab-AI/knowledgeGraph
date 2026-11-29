@@ -110,6 +110,18 @@
       {
         "id": "urn:ngm:class:automated-reasoning",
         "label": "Automated Reasoning"
+      },
+      {
+        "id": "urn:ngm:class:ai-technique",
+        "label": "AI Technique"
+      },
+      {
+        "id": "urn:ngm:class:task-planning",
+        "label": "Task Planning"
+      },
+      {
+        "id": "urn:ngm:class:ai-in-games",
+        "label": "AI in Games"
       }
     ]
   },
@@ -179,8 +191,8 @@
         "label": "Constraint Satisfaction"
       },
       {
-        "id": "urn:ngm:class:search-algorithms",
-        "label": "Search Algorithms"
+        "id": "urn:ngm:class:search-algorithm",
+        "label": "Search Algorithm"
       },
       {
         "id": "urn:ngm:class:computational-infrastructure",
@@ -349,10 +361,6 @@
         "label": "Markov Decision Process"
       },
       {
-        "id": "urn:ngm:class:planning-and-scheduling",
-        "label": "Scheduling"
-      },
-      {
         "id": "urn:ngm:class:temporal-reasoning",
         "label": "Temporal Reasoning"
       },
@@ -361,7 +369,7 @@
         "label": "Heuristic Search"
       },
       {
-        "id": "urn:ngm:class:multi-agent-systems",
+        "id": "urn:ngm:class:multi-agent-system",
         "label": "Multi-Agent Systems"
       },
       {
@@ -375,14 +383,30 @@
       {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
+      },
+      {
+        "id": "urn:ngm:class:responsible-ai",
+        "label": "Responsible AI"
       }
     ]
   },
   "wikilinks": [],
   "backlinks": [
     {
+      "slug": "ai-game-agent",
+      "label": "AI Game Agent"
+    },
+    {
+      "slug": "ai-in-games",
+      "label": "AI in Games"
+    },
+    {
       "slug": "classical-planning",
       "label": "Classical Planning"
+    },
+    {
+      "slug": "task-planning",
+      "label": "Task Planning"
     }
   ],
   "reviewBinding": {

@@ -22,7 +22,6 @@ enables:
   - urn:ngm:class:retroactive-public-goods-funding
   - urn:ngm:class:open-source-sustainability
   - urn:ngm:class:decentralised-governance
-  - urn:ngm:class:decentralised-governance
 dependsOn:
   - urn:ngm:class:open-source-software
   - urn:ngm:class:decentralised-finance
@@ -33,7 +32,6 @@ bridgesTo:
   - urn:ngm:class:self-sovereign-identity
   - urn:ngm:class:digital-identity
   - urn:ngm:class:coordination-mechanisms
-  - urn:ngm:class:coordination-mechanisms
 uses:
   - urn:ngm:class:verifiable-credentials
   - urn:ngm:class:decentralised-autonomous-organisation
@@ -43,11 +41,8 @@ uses:
 supports:
   - urn:ngm:class:web3
   - urn:ngm:class:ethereum
-  - urn:ngm:class:web3
-  - urn:ngm:class:ethereum
 relatedTo:
   - urn:ngm:class:quadratic-voting
-  - urn:ngm:class:retroactive-public-goods-funding
   - urn:ngm:class:retroactive-public-goods-funding
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---

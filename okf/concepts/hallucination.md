@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Hallucination
 resource: urn:ngm:class:hallucination
-domain: ai
+domain: artificial-intelligence
 description: Hallucination in artificial intelligence refers to the phenomenon whereby a generative model produces fluent, confident, and syntactically plausible output that is factually incorrect, unsupported by provided context, or entirely fabricated. It is a fundamental failure mode of large language models, vision-language models, and other neural generative systems that optimise for next-token probabilit
 maturity: established
 quality: 0.74
@@ -30,9 +30,8 @@ bridgesTo:
 uses:
   - urn:ngm:class:retrieval-augmented-generation
   - urn:ngm:class:tool-augmented-reasoning
-  - urn:ngm:class:chain-of-thought-prompting
+  - urn:ngm:class:chain-of-thought
 relatedTo:
-  - urn:ngm:class:ai-risk
   - urn:ngm:class:ai-alignment
   - urn:ngm:class:prompt-engineering
   - urn:ngm:class:conversational-ai

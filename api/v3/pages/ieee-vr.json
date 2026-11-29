@@ -92,10 +92,6 @@
         "label": "Human-Computer Interaction"
       },
       {
-        "id": "urn:ngm:class:academic-conference",
-        "label": "Academic Conference"
-      },
-      {
         "id": "urn:ngm:class:tracking-system",
         "label": "Tracking System"
       },
@@ -338,8 +334,8 @@
         "label": "Decentralised Autonomous Organisation"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       }
     ],
     "uses": [
@@ -353,10 +349,6 @@
       },
       {
         "id": "urn:ngm:class:open-review",
-        "label": "OpenReview"
-      },
-      {
-        "id": "urn:ngm:class:openreview",
         "label": "OpenReview"
       },
       {
@@ -374,6 +366,10 @@
       {
         "id": "urn:ngm:class:machine-learning",
         "label": "Machine Learning"
+      },
+      {
+        "id": "urn:ngm:class:crdt",
+        "label": "Conflict-Free Replicated Data Type"
       }
     ],
     "supports": [

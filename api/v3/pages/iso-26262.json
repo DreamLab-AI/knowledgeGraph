@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "ISO 26262 is the international functional safety standard for electrical and electronic (E/E) systems in road vehicles, first published in 2011 by ISO Technical Committee 22 and revised in a second edition in 2018 to extend coverage to motorcycles (Part 12) and semiconductor components (Part 11). The standard introduces the Automotive Safety Integrity Level (ASIL) classification system, ranging from ASIL A (lowest rigour) to ASIL D (highest rigour), derived from a Hazard Analysis and Risk Assessment (HARA) process that combines Severity, Exposure, and Controllability parameters for each hazardous event. Compliance requires evidence of a structured safety lifecycle encompassing concept phase, system design, hardware, software, production, and operation, providing automotive OEMs, Tier 1 suppliers, and semiconductor manufacturers with a shared framework for demonstrating that residual risk of hazardous E/E failure is acceptably low. The standard is widely mandated for ADAS, powertrain control, braking, and steering systems globally, and is increasingly complemented by SOTIF (ISO 21448) and the cybersecurity standard ISO/SAE 21434 for AI-enabled autonomous driving systems.",
+  "definition": "ISO 26262, \"Road vehicles \u2014 Functional safety\", is the international standard for the functional safety of electrical and electronic systems in series-production road vehicles other than mopeds. Adapted from IEC 61508 for the automotive sector, it prescribes a safety lifecycle and grades each safety goal by an Automotive Safety Integrity Level (ASIL A to D). Its aim is to keep the risk from malfunctioning electronics and software at an acceptable level.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:safety-standard",
@@ -42,10 +42,6 @@
       {
         "id": "urn:ngm:class:hazard-analysis-and-risk-assessment",
         "label": "Hazard Analysis and Risk Assessment"
-      },
-      {
-        "id": "urn:ngm:class:functional-safety",
-        "label": "Functional Safety Management"
       }
     ],
     "requires": [
@@ -82,10 +78,6 @@
       {
         "id": "urn:ngm:class:self-driving-car",
         "label": "Self Driving Car"
-      },
-      {
-        "id": "urn:ngm:class:embedded-system",
-        "label": "Automotive Embedded System"
       },
       {
         "id": "urn:ngm:class:embedded-system",
@@ -229,10 +221,6 @@
         "label": "AI Ethics"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
-      },
-      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
       },
@@ -251,6 +239,10 @@
       {
         "id": "urn:ngm:class:algorithmic-accountability",
         "label": "Algorithmic Accountability"
+      },
+      {
+        "id": "urn:ngm:class:algorithmic-bias",
+        "label": "Algorithmic Bias"
       }
     ],
     "requires": [
@@ -267,10 +259,6 @@
         "label": "Monitoring System"
       },
       {
-        "id": "urn:ngm:class:monitoring-systems",
-        "label": "Monitoring Systems"
-      },
-      {
         "id": "urn:ngm:class:regulatory-guidance",
         "label": "Regulatory Guidance"
       },
@@ -285,6 +273,10 @@
       {
         "id": "urn:ngm:class:compliance",
         "label": "Compliance"
+      },
+      {
+        "id": "urn:ngm:class:data-governance",
+        "label": "Data Governance"
       }
     ],
     "enables": [
@@ -317,8 +309,8 @@
         "label": "Trust and Safety"
       },
       {
-        "id": "urn:ngm:class:financial-stability",
-        "label": "Financial Stability"
+        "id": "urn:ngm:class:accountability",
+        "label": "Accountability"
       }
     ],
     "dependsOn": [
@@ -333,6 +325,14 @@
       {
         "id": "urn:ngm:class:legal-jurisdiction",
         "label": "Legal Jurisdiction"
+      },
+      {
+        "id": "urn:ngm:class:legal-system",
+        "label": "Legal System"
+      },
+      {
+        "id": "urn:ngm:class:standards",
+        "label": "Standards"
       },
       {
         "id": "urn:ngm:class:supervisory-authority",
@@ -357,30 +357,34 @@
         "label": "Regulatory Framework"
       },
       {
-        "id": "urn:ngm:class:eu-mi-ca-regulation",
-        "label": "EU MiCA Regulation"
-      },
-      {
         "id": "urn:ngm:class:genius-act",
         "label": "GENIUS Act"
       },
       {
+        "id": "urn:ngm:class:international-agreements",
+        "label": "International Agreements"
+      },
+      {
+        "id": "urn:ngm:class:mi-ca",
+        "label": "MiCA"
+      },
+      {
+        "id": "urn:ngm:class:policy",
+        "label": "Policy"
+      },
+      {
         "id": "urn:ngm:class:privacy-by-design",
         "label": "Data Protection by Design"
-      },
-      {
-        "id": "urn:ngm:class:privacy-requirements",
-        "label": "Privacy Requirements"
-      },
-      {
-        "id": "urn:ngm:class:security",
-        "label": "Security Obligations"
       }
     ],
     "contrastsWith": [
       {
         "id": "urn:ngm:class:self-regulation",
         "label": "Self-Regulation"
+      },
+      {
+        "id": "urn:ngm:class:co-regulation",
+        "label": "Co-Regulation"
       },
       {
         "id": "urn:ngm:class:regulatory-arbitrage",
@@ -401,8 +405,16 @@
         "label": "Smart Contract"
       },
       {
+        "id": "urn:ngm:class:ai-governance",
+        "label": "AI Governance"
+      },
+      {
         "id": "urn:ngm:class:central-bank-digital-currency",
         "label": "Central Bank Digital Currency"
+      },
+      {
+        "id": "urn:ngm:class:data-protection",
+        "label": "Data Protection"
       },
       {
         "id": "urn:ngm:class:decentralised-finance",
@@ -415,14 +427,6 @@
       {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
-      },
-      {
-        "id": "urn:ngm:class:telecollaboration",
-        "label": "Telecollaboration"
-      },
-      {
-        "id": "urn:ngm:class:ai-ethics",
-        "label": "AI Ethics"
       }
     ],
     "uses": [
@@ -437,6 +441,10 @@
       {
         "id": "urn:ngm:class:privacy-by-design",
         "label": "Privacy By Design"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -457,20 +465,20 @@
         "label": "Intellectual Property Law"
       },
       {
+        "id": "urn:ngm:class:interoperability",
+        "label": "Interoperability"
+      },
+      {
+        "id": "urn:ngm:class:trust",
+        "label": "Trust"
+      },
+      {
         "id": "urn:ngm:class:data-governance",
         "label": "Data Governance"
       },
       {
         "id": "urn:ngm:class:trust-framework",
         "label": "Trust Framework"
-      },
-      {
-        "id": "urn:ngm:class:fault-tolerance",
-        "label": "Fault Tolerance"
-      },
-      {
-        "id": "urn:ngm:class:high-availability",
-        "label": "High Availability"
       }
     ],
     "standardizedBy": [
@@ -487,12 +495,16 @@
         "label": "Bank for International Settlements"
       },
       {
-        "id": "urn:ngm:class:financial-action-task-force",
-        "label": "Financial Action Task Force"
+        "id": "urn:ngm:class:fatf",
+        "label": "FATF"
       },
       {
         "id": "urn:ngm:class:international-organization-of-securities-commissions",
         "label": "International Organization of Securities Commissions"
+      },
+      {
+        "id": "urn:ngm:class:oecd-guidelines",
+        "label": "OECD Guidelines"
       },
       {
         "id": "urn:ngm:class:eu-ai-act",
@@ -501,10 +513,16 @@
       {
         "id": "urn:ngm:class:gdpr",
         "label": "GDPR"
+      }
+    ],
+    "partOf": [
+      {
+        "id": "urn:ngm:class:governance",
+        "label": "Governance"
       },
       {
-        "id": "urn:ngm:class:iso-iec",
-        "label": "ISO/IEC"
+        "id": "urn:ngm:class:policy-infrastructure",
+        "label": "Policy Infrastructure"
       }
     ],
     "relatedTo": [
@@ -533,12 +551,12 @@
         "label": "AI Governance Framework"
       },
       {
-        "id": "urn:ngm:class:ai-transparency-framework",
-        "label": "Ai Transparency Framework"
+        "id": "urn:ngm:class:transparency",
+        "label": "Transparency"
       },
       {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
+        "id": "urn:ngm:class:audit",
+        "label": "Audit"
       }
     ]
   },
@@ -577,5 +595,92 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/ISO_26262"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://cdn.standards.iteh.ai/sist-preview/69604/b624f6aed11a4825b23ce88f41d0978a/ISO-26262-11-2018.pdf"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://blog.ansi.org/ansi/iso-26262-2018-road-vehicle-functional-safety/"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://www.kekaoxing.com/wp-content/uploads/standard/ISO26262-2018/ISO-26262-3-2018.pdf"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.jamasoftware.com/requirements-management-guide/automotive-engineering/asil/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://community.infineon.com/t5/Knowledge-Base-Articles/Failure-Modes-Effects-and-Diagnostic-Analysis-FMEDA-AURIX-MCU/ta-p/372906"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://www.kekaoxing.com/wp-content/uploads/standard/ISO26262-2018/ISO-26262-6-2018.pdf"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://gsasindia.com/compliance/iso-26262"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://reactive-systems.com/iso-26262-software-testing.msp"
+    },
+    {
+      "id": "10",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/69604.html"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/77490.html"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://www.iso.org/cms/live/live/en/sites/isoorg/contents/data/standard/07/09/70918.html"
+    },
+    {
+      "id": "13",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/83303.html"
+    },
+    {
+      "id": "14",
+      "rel": "standard",
+      "resource": "https://webstore.ansi.org/preview-pages/ISO/preview_ISO+PAS+8800-2024.pdf"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.spilma.com/en/guides/iso-26262-automotive-functional-safety"
+    },
+    {
+      "id": "16",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/90023.html"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.verifysoft.com/en_ISO_26262_Road_Vehicles_Functional_Safety.html"
+    }
+  ]
 }

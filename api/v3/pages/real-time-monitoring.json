@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Real-time monitoring is the continuous collection, processing, and presentation of operational telemetry \u2014 encompassing metrics, logs, and traces \u2014 with sufficiently low latency that resulting insights can drive immediate human decisions or automated responses without batch delay. It integrates instrumentation agents, stream-processing pipelines, and visualisation dashboards to maintain a live, actionable picture of system health across software, hardware, network, and physical domains. The discipline spans IT operations, industrial control, MLOps observability, and smart infrastructure, where the defining criterion is actionability: data must arrive within a window that permits meaningful intervention before a fault, breach, or degradation cascades. Real-time monitoring is architecturally distinct from batch analytics in its emphasis on bounded latency, stateful windowing, and continuous alerting over persistent connections.",
+  "definition": "Real-time monitoring is the continuous collection, processing and presentation of operational telemetry (metrics, logs and traces) with low enough latency that people or automated controllers can act before a fault, breach or degradation spreads. It spans IT operations, industrial control, machine-learning serving and smart infrastructure. It differs from batch analytics in its bounded latency, stateful windowing and continuous alerting, and its defining test is whether the data arrives while intervention is still useful.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:real-time-processing",
@@ -99,10 +99,6 @@
       {
         "id": "urn:ngm:class:data-analytics",
         "label": "Historical Analytics"
-      },
-      {
-        "id": "urn:ngm:class:data-analytics",
-        "label": "Historical Analytics"
       }
     ],
     "bridgesTo": [
@@ -148,10 +144,6 @@
       },
       {
         "id": "urn:ngm:class:model-ops",
-        "label": "MLOps"
-      },
-      {
-        "id": "urn:ngm:class:mlops",
         "label": "MLOps"
       }
     ],
@@ -258,6 +250,10 @@
         "label": "Message Queue"
       },
       {
+        "id": "urn:ngm:class:throughput",
+        "label": "Throughput"
+      },
+      {
         "id": "urn:ngm:class:computational-infrastructure",
         "label": "Computational Infrastructure"
       },
@@ -276,10 +272,6 @@
       {
         "id": "urn:ngm:class:data-storage",
         "label": "Data Storage"
-      },
-      {
-        "id": "urn:ngm:class:schema-management",
-        "label": "Schema Management"
       }
     ],
     "enables": [
@@ -288,8 +280,20 @@
         "label": "Anomaly Detection"
       },
       {
-        "id": "urn:ngm:class:intrusion-detection-system",
-        "label": "Intrusion Detection System"
+        "id": "urn:ngm:class:fraud-detection",
+        "label": "Fraud Detection"
+      },
+      {
+        "id": "urn:ngm:class:intrusion-detection",
+        "label": "Intrusion Detection"
+      },
+      {
+        "id": "urn:ngm:class:monitoring",
+        "label": "Monitoring"
+      },
+      {
+        "id": "urn:ngm:class:observability",
+        "label": "Observability"
       },
       {
         "id": "urn:ngm:class:real-time-analytics",
@@ -302,24 +306,20 @@
       {
         "id": "urn:ngm:class:decision-support",
         "label": "Decision Support"
-      },
-      {
-        "id": "urn:ngm:class:intelligent-automation",
-        "label": "Intelligent Automation"
-      },
-      {
-        "id": "urn:ngm:class:personalisation",
-        "label": "Personalisation"
-      },
-      {
-        "id": "urn:ngm:class:predictive-analytics",
-        "label": "Predictive Analytics"
       }
     ],
     "dependsOn": [
       {
         "id": "urn:ngm:class:event-driven-architecture",
         "label": "Event Driven Architecture"
+      },
+      {
+        "id": "urn:ngm:class:low-latency",
+        "label": "Low Latency"
+      },
+      {
+        "id": "urn:ngm:class:stream-processing",
+        "label": "Stream Processing"
       },
       {
         "id": "urn:ngm:class:data-governance",
@@ -406,6 +406,10 @@
       {
         "id": "urn:ngm:class:sql",
         "label": "SQL"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -414,12 +418,20 @@
         "label": "Autonomous Vehicles"
       },
       {
+        "id": "urn:ngm:class:data-management",
+        "label": "Data Management"
+      },
+      {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
       },
       {
         "id": "urn:ngm:class:high-frequency-trading",
         "label": "High-Frequency Trading"
+      },
+      {
+        "id": "urn:ngm:class:infrastructure",
+        "label": "Infrastructure"
       },
       {
         "id": "urn:ngm:class:data-lineage",
@@ -432,14 +444,6 @@
       {
         "id": "urn:ngm:class:ai-infrastructure",
         "label": "AI Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:business-intelligence",
-        "label": "Business Intelligence"
-      },
-      {
-        "id": "urn:ngm:class:knowledge-graph",
-        "label": "Knowledge Graph"
       }
     ],
     "standardizedBy": [
@@ -460,8 +464,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -480,8 +484,20 @@
         "label": "Backpressure"
       },
       {
+        "id": "urn:ngm:class:batch-processing",
+        "label": "Batch Processing"
+      },
+      {
+        "id": "urn:ngm:class:edge-computing",
+        "label": "Edge Computing"
+      },
+      {
         "id": "urn:ngm:class:fault-tolerance",
         "label": "Fault Tolerance"
+      },
+      {
+        "id": "urn:ngm:class:stream-processing",
+        "label": "Stream Processing"
       },
       {
         "id": "urn:ngm:class:time-series-database",
@@ -494,18 +510,6 @@
       {
         "id": "urn:ngm:class:data-quality",
         "label": "Data Quality"
-      },
-      {
-        "id": "urn:ngm:class:data-warehouse",
-        "label": "Data Warehouse"
-      },
-      {
-        "id": "urn:ngm:class:data-architecture",
-        "label": "Data Architecture"
-      },
-      {
-        "id": "urn:ngm:class:data-product-version",
-        "label": "Data Product Version"
       }
     ]
   },
@@ -532,5 +536,82 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://sre.google/sre-book/monitoring-distributed-systems/"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/trace-context/"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/trace-context-2/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.cncf.io/announcements/2026/05/21/cloud-native-computing-foundation-announces-opentelemetrys-graduation-solidifying-status-as-the-de-facto-observability-standard/"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://prometheus.io/blog/2024/11/14/prometheus-3-0/"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://prometheus.io/docs/specs/om/open_metrics_spec/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.cncf.io/blog/2024/09/18/openmetrics-is-archived-merged-into-prometheus/"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://prometheus.io/docs/specs/om/open_metrics_spec_2_0/"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://csrc.nist.gov/pubs/sp/800/137/final"
+    },
+    {
+      "id": "10",
+      "rel": "standard",
+      "resource": "https://www.isa.org/standards-and-publications/isa-standards/isa-iec-62443-series-of-standards"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://grafana.com/blog/opentelemetry-ebpf-instrumentation-beyla-donation/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://opentelemetry.io/blog/2025/obi-announcing-first-release/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://opentelemetry.io/blog/2026/obi-v1-release/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://opentelemetry.io/blog/2026/profiles-alpha/"
+    },
+    {
+      "id": "15",
+      "rel": "standard",
+      "resource": "https://github.com/open-telemetry/semantic-conventions-genai/blob/main/docs/gen-ai/client-inference.md"
+    }
+  ]
 }

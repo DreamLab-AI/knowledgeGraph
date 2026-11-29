@@ -263,6 +263,10 @@
       {
         "id": "urn:ngm:class:data-pipeline",
         "label": "Data Pipeline"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -321,8 +325,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -339,10 +343,6 @@
         "label": "Data Integration"
       },
       {
-        "id": "urn:ngm:class:data-management",
-        "label": "Data Management"
-      },
-      {
         "id": "urn:ngm:class:data-architecture",
         "label": "Data Architecture"
       },
@@ -357,6 +357,10 @@
       {
         "id": "urn:ngm:class:etl-pipeline",
         "label": "ETL"
+      },
+      {
+        "id": "urn:ngm:class:information-management",
+        "label": "Information Management"
       }
     ]
   },
@@ -365,6 +369,14 @@
     {
       "slug": "interoperability-framework",
       "label": "Interoperability Framework"
+    },
+    {
+      "slug": "opaque-ai",
+      "label": "Opaque AI"
+    },
+    {
+      "slug": "post-market-monitoring",
+      "label": "Post-Market Monitoring"
     },
     {
       "slug": "robot-standard",

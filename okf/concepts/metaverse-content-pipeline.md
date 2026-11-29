@@ -13,20 +13,18 @@ is-a:
 hasPart:
   - urn:ngm:class:asset-creation
   - urn:ngm:class:asset-optimization
-  - urn:ngm:class:content-delivery-network-cdn
+  - urn:ngm:class:content-delivery-network
   - urn:ngm:class:3d-modelling
-  - urn:ngm:class:render-pipeline
+  - urn:ngm:class:rendering-pipeline
   - urn:ngm:class:texture-baking
   - urn:ngm:class:lod-generation
   - urn:ngm:class:content-storage
-  - urn:ngm:class:content-delivery-network-cdn
   - urn:ngm:class:runtime-loading
 requires:
   - urn:ngm:class:authoring-tool
   - urn:ngm:class:asset-management-system
   - urn:ngm:class:content-delivery-network
   - urn:ngm:class:real-time-rendering-engine
-  - urn:ngm:class:authoring-tool
   - urn:ngm:class:asset-compression
   - urn:ngm:class:format-conversion
 enables:
@@ -40,7 +38,7 @@ dependsOn:
   - urn:ngm:class:usd-format
   - urn:ngm:class:material-system
   - urn:ngm:class:shader-pipeline
-  - urn:ngm:class:metadata-standards
+  - urn:ngm:class:metadata-standard
 partOf:
   - urn:ngm:class:creator-economy
   - urn:ngm:class:metaverse-infrastructure

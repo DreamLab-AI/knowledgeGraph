@@ -292,8 +292,8 @@
     ],
     "partOf": [
       {
-        "id": "urn:ngm:class:model-training-pipeline",
-        "label": "Model Training Pipeline"
+        "id": "urn:ngm:class:training-pipeline",
+        "label": "Training Pipeline"
       }
     ],
     "relatedTo": [
@@ -308,10 +308,6 @@
       {
         "id": "urn:ngm:class:ai-application",
         "label": "AI Application"
-      },
-      {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
       },
       {
         "id": "urn:ngm:class:ai-governance",
@@ -363,6 +359,10 @@
       "label": "Cross-Entropy Loss"
     },
     {
+      "slug": "empirical-risk-minimisation",
+      "label": "Empirical Risk Minimisation"
+    },
+    {
       "slug": "kalman-filter",
       "label": "Kalman Filter"
     },
@@ -371,12 +371,20 @@
       "label": "Mean Absolute Error"
     },
     {
+      "slug": "negative-log-likelihood",
+      "label": "Negative Log-Likelihood"
+    },
+    {
       "slug": "root-mean-square-error",
       "label": "Root Mean Square Error"
     },
     {
-      "slug": "variational-autoencoders",
-      "label": "Variational Autoencoders"
+      "slug": "statistical-decision-theory",
+      "label": "Statistical Decision Theory"
+    },
+    {
+      "slug": "variational-autoencoder",
+      "label": "Variational Autoencoder"
     }
   ],
   "reviewBinding": {

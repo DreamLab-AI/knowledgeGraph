@@ -16,7 +16,7 @@ requires:
   - urn:ngm:class:liquidity-pool
 enables:
   - urn:ngm:class:derivatives-trading
-  - urn:ngm:class:decentralized-finance-de-fi
+  - urn:ngm:class:decentralised-finance
   - urn:ngm:class:decentralised-exchange
 dependsOn:
   - urn:ngm:class:price-oracle

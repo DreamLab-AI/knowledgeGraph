@@ -11,7 +11,7 @@ is-a:
   - urn:ngm:class:bc-governance-and-regulation
 enables:
   - urn:ngm:class:blockchain-interoperability
-  - urn:ngm:class:enterprise-blockchain-architecture
+  - urn:ngm:class:enterprise-blockchain
   - urn:ngm:class:central-bank-digital-currency
 dependsOn:
   - urn:ngm:class:ethereum

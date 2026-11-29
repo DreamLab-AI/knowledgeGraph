@@ -13,10 +13,10 @@ hasPart:
   - urn:ngm:class:rb-0026-robot-joint
 supports:
   - urn:ngm:class:rb-0028-forward-kinematics
-  - urn:ngm:class:rb-0029-inverse-kinematics
+  - urn:ngm:class:inverse-kinematics
   - urn:ngm:class:rb-0036-resolution
 relatedTo:
-  - urn:ngm:class:rb-0021-robot-kinematics
+  - urn:ngm:class:robot-kinematics
   - urn:ngm:class:rb-0024-workspace
   - urn:ngm:class:rb-0037-dexterity
   - urn:ngm:class:rb-0031-singularity

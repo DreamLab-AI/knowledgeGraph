@@ -4,14 +4,14 @@ type: Class
 title: Control Theory
 resource: urn:ngm:class:control-theory
 domain: robotics
-description: Control Theory is the interdisciplinary mathematical framework for analysing and synthesising dynamical systems that automatically regulate themselves toward desired behaviour in the presence of disturbances, model uncertainty, sensor noise, and parameter variation, formalising the closed-loop fe...
+description: Control Theory is the branch of applied mathematics and control engineering that studies how to choose the inputs of a dynamical system so that its outputs follow a reference or settle at a desired state, using feedback and feedforward to limit delay, overshoot and steady-state error. It supplies the models, stability criteria and design methods (classical frequency-domain, state-space, optimal, r
 maturity: established
 quality: 0.52
 is-a:
   - urn:ngm:class:robo-actuation-and-control
   - urn:ngm:class:control-system
   - urn:ngm:class:applied-mathematics
-  - urn:ngm:class:dynamical-systems-theory
+  - urn:ngm:class:dynamical-systems
   - urn:ngm:class:systems-engineering
   - urn:ngm:class:cybernetics
   - urn:ngm:class:control-engineering
@@ -24,13 +24,15 @@ hasPart:
   - urn:ngm:class:state-estimation
   - urn:ngm:class:feedback-loop
   - urn:ngm:class:disturbance-model
+  - urn:ngm:class:optimal-control
+  - urn:ngm:class:robust-control
 requires:
   - urn:ngm:class:actuator
   - urn:ngm:class:differential-equations
   - urn:ngm:class:linear-algebra
   - urn:ngm:class:optimisation
   - urn:ngm:class:probability-theory
-  - urn:ngm:class:real-time-computation
+  - urn:ngm:class:real-time-computing
   - urn:ngm:class:sensor
 enables:
   - urn:ngm:class:closed-loop-control
@@ -39,7 +41,6 @@ enables:
   - urn:ngm:class:autonomous-navigation
   - urn:ngm:class:predictive-maintenance
   - urn:ngm:class:flight-stability
-  - urn:ngm:class:closed-loop-control
   - urn:ngm:class:robust-performance
 dependsOn:
   - urn:ngm:class:lyapunov-stability-theory
@@ -90,8 +91,6 @@ standardizedBy:
   - urn:ngm:class:ieee-control-systems-society
   - urn:ngm:class:ifac
   - urn:ngm:class:isa-95
-  - urn:ngm:class:iec-61508
-  - urn:ngm:class:do-178-c
 relatedTo:
   - urn:ngm:class:estimation-theory
   - urn:ngm:class:game-theory
@@ -99,9 +98,9 @@ relatedTo:
   - urn:ngm:class:system-identification
   - urn:ngm:class:reinforcement-learning
   - urn:ngm:class:signal-processing
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Control Theory
 
-Control Theory is the interdisciplinary mathematical framework for analysing and synthesising dynamical systems that automatically regulate themselves toward desired behaviour in the presence of disturbances, model uncertainty, sensor noise, and parameter variation, formalising the closed-loop fe...
+Control Theory is the branch of applied mathematics and control engineering that studies how to choose the inputs of a dynamical system so that its outputs follow a reference or settle at a desired state, using feedback and feedforward to limit delay, overshoot and steady-state error. It supplies the models, stability criteria and design methods (classical frequency-domain, state-space, optimal, robust, adaptive and predictive) that keep systems stable despite disturbances, noise and model uncertainty.

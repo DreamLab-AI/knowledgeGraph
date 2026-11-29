@@ -41,8 +41,8 @@
         "label": "Liquidation Systems"
       },
       {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       }
     ],
     "enables": [
@@ -57,10 +57,6 @@
       {
         "id": "urn:ngm:class:liquidity-provision",
         "label": "Liquidity Provision"
-      },
-      {
-        "id": "urn:ngm:class:leveraged-trading",
-        "label": "Leverage Trading"
       }
     ],
     "dependsOn": [],
@@ -151,10 +147,6 @@
         "label": "Blockchain"
       },
       {
-        "id": "urn:ngm:class:smart-contract",
-        "label": "Smart Contract"
-      },
-      {
         "id": "urn:ngm:class:blockchain-network",
         "label": "Blockchain Network"
       },
@@ -177,6 +169,10 @@
       {
         "id": "urn:ngm:class:low-latency",
         "label": "Low Latency"
+      },
+      {
+        "id": "urn:ngm:class:real-time-rendering",
+        "label": "Real-Time Rendering"
       }
     ],
     "enables": [
@@ -205,8 +201,8 @@
         "label": "Digital Ownership"
       },
       {
-        "id": "urn:ngm:class:non-fungible-token",
-        "label": "Non-Fungible Token"
+        "id": "urn:ngm:class:nft",
+        "label": "NFT"
       },
       {
         "id": "urn:ngm:class:digital-twin",
@@ -223,8 +219,8 @@
         "label": "Consensus Mechanism"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       },
       {
         "id": "urn:ngm:class:cybersecurity",

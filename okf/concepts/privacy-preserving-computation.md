@@ -11,7 +11,7 @@ is-a:
   - urn:ngm:class:cryptography
 hasPart:
   - urn:ngm:class:homomorphic-encryption
-  - urn:ngm:class:secure-multi-party-computation
+  - urn:ngm:class:multi-party-computation
   - urn:ngm:class:differential-privacy
   - urn:ngm:class:trusted-execution-environment
 requires:

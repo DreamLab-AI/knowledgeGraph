@@ -216,8 +216,8 @@
         "label": "Technical Documentation"
       },
       {
-        "id": "urn:ngm:class:actuators",
-        "label": "Actuators"
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
       }
     ],
     "enables": [
@@ -337,7 +337,7 @@
       },
       {
         "id": "urn:ngm:class:ros-industrial",
-        "label": "ROS Industrial"
+        "label": "ROS-Industrial"
       },
       {
         "id": "urn:ngm:class:self-certification",
@@ -348,12 +348,12 @@
         "label": "Voluntary Guideline"
       },
       {
-        "id": "urn:ngm:class:proprietary-specification",
-        "label": "Proprietary Specification"
+        "id": "urn:ngm:class:proprietary-protocol",
+        "label": "Proprietary Protocol"
       },
       {
-        "id": "urn:ngm:class:human-in-the-loop",
-        "label": "Human in the Loop"
+        "id": "urn:ngm:class:proprietary-specification",
+        "label": "Proprietary Specification"
       }
     ],
     "bridgesTo": [
@@ -370,7 +370,7 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
@@ -382,15 +382,19 @@
         "label": "Data Format"
       },
       {
-        "id": "urn:ngm:class:security-protocol",
-        "label": "Security Protocol"
+        "id": "urn:ngm:class:governance",
+        "label": "Governance"
       },
       {
-        "id": "urn:ngm:class:agents",
-        "label": "Intelligent Agents"
+        "id": "urn:ngm:class:security-protocol",
+        "label": "Security Protocol"
       }
     ],
     "uses": [
+      {
+        "id": "urn:ngm:class:fault-tree-analysis",
+        "label": "Fault Tree Analysis"
+      },
       {
         "id": "urn:ngm:class:force-torque-sensor",
         "label": "Force Torque Sensing"
@@ -418,10 +422,6 @@
       {
         "id": "urn:ngm:class:risk-graph-method",
         "label": "Risk Graph Method"
-      },
-      {
-        "id": "urn:ngm:class:safety-integrity-level",
-        "label": "Safety Integrity Level"
       }
     ],
     "supports": [
@@ -442,20 +442,20 @@
         "label": "Exoskeleton"
       },
       {
-        "id": "urn:ngm:class:exoskeletons",
-        "label": "Exoskeletons"
-      },
-      {
         "id": "urn:ngm:class:industrial-robot",
         "label": "Industrial Robot"
       },
       {
-        "id": "urn:ngm:class:industrial-robots",
-        "label": "Industrial Robots"
-      },
-      {
         "id": "urn:ngm:class:modular-robots",
         "label": "Modular Robots"
+      },
+      {
+        "id": "urn:ngm:class:personal-care-robots",
+        "label": "Personal Care Robots"
+      },
+      {
+        "id": "urn:ngm:class:surgical-robot",
+        "label": "Surgical Robot"
       }
     ],
     "standardizedBy": [
@@ -494,8 +494,8 @@
     ],
     "partOf": [
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -535,6 +535,10 @@
   },
   "wikilinks": [],
   "backlinks": [
+    {
+      "slug": "post-market-monitoring",
+      "label": "Post-Market Monitoring"
+    },
     {
       "slug": "robot-standard",
       "label": "Robot Standard"

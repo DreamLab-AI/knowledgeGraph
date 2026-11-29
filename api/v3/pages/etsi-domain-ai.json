@@ -9,21 +9,17 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Domain marker concept for categorising metaverse components related to artificial intelligence, machine learning, and computational intelligence capabilities.",
+  "definition": "ETSI Domain AI is the classification marker in the [[ETSI Domain Taxonomy]] that groups work items of the European Telecommunications Standards Institute whose defining characteristic is artificial intelligence. It is not a standard itself. It indexes the AI-related output of several ETSI groups, for network management, edge computing, AI security and automation, and connects that output to adjacent domains and to European regulation of AI.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-research-area",
       "label": "AI Research Area"
-    },
-    {
-      "id": "urn:ngm:class:computationandintelligencedomain",
-      "label": "ComputationAndIntelligenceDomain"
     },
     {
       "id": "urn:ngm:class:standardisation-domain-concept",
@@ -113,10 +109,6 @@
       }
     ],
     "dependsOn": [
-      {
-        "id": "urn:ngm:class:computationandintelligencedomain",
-        "label": "ComputationAndIntelligenceDomain"
-      },
       {
         "id": "urn:ngm:class:etsi-domain-taxonomy",
         "label": "ETSI Domain Taxonomy"
@@ -220,8 +212,8 @@
         "label": "EU AI Act"
       },
       {
-        "id": "urn:ngm:class:harmonised-standards",
-        "label": "Harmonised Standards"
+        "id": "urn:ngm:class:harmonised-standard",
+        "label": "Harmonised Standard"
       },
       {
         "id": "urn:ngm:class:ai-governance-framework",
@@ -282,8 +274,8 @@
         "label": "Federated Learning"
       },
       {
-        "id": "urn:ngm:class:etsi-arf-010",
-        "label": "ETSI ARF 010"
+        "id": "urn:ngm:class:etsi-gr-arf-010",
+        "label": "ETSI GR ARF 010"
       },
       {
         "id": "urn:ngm:class:etsi-gr-arf-012",
@@ -480,11 +472,112 @@
     {
       "slug": "etsi-domain-ai-human-interface",
       "label": "ETSI Domain AI + Human Interface"
+    },
+    {
+      "slug": "etsi-isg-eni",
+      "label": "ETSI ISG ENI"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.etsi.org/technical-groups/eni/"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=68751"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.etsi.org/technical-groups/zsm/"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://www.etsi.org/deliver/etsi_gs/ZSM/001_099/00901/01.01.01_60/gs_ZSM00901v010101p.pdf"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://www.etsi.org/deliver/etsi_gr/ZSM/001_099/00903/01.01.01_60/gr_ZSM00903v010101p.pdf"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.etsi.org/technical-groups/mec/"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://etsi.org/deliver/etsi_gs/MEC/001_099/003/04.01.01_60/gs_MEC003v040101p.pdf"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://www.etsi.org/deliver/etsi_gr/mec/001_099/047/04.01.01_60/gr_mec047v040101p.pdf"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.etsi.org/committee?id=2309"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.etsi.org/technical-groups/sai/"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://www.etsi.org/deliver/etsi_TS/104000_104099/104050/01.01.01_60/ts_104050v010101p.pdf"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://www.etsi.org/deliver/etsi_TS/104200_104299/104223/01.01.01_60/ts_104223v010101p.pdf"
+    },
+    {
+      "id": "13",
+      "rel": "standard",
+      "resource": "https://www.etsi.org/deliver/etsi_en/304200_304299/304223/02.01.01_60/en_304223v020101p.pdf"
+    },
+    {
+      "id": "14",
+      "rel": "standard",
+      "resource": "https://www.etsi.org/deliver/etsi_tr/104100_104199/104128/01.01.01_60/tr_104128v010101p.pdf"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://assets.publishing.service.gov.uk/media/679cae441d14e76535afb630/Implementation_Guide_for_the_AI_Cyber_Security_Code_of_Practice.pdf"
+    },
+    {
+      "id": "16",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    },
+    {
+      "id": "17",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://jtc21.eu/en-18286-becomes-the-first-harmonised-standard-under-the-eu-ai-act"
+    },
+    {
+      "id": "19",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg_impl/2026/2274/oj/eng"
+    }
+  ]
 }

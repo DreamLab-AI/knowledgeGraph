@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Multi-Agent Reinforcement Learning
 resource: urn:ngm:class:multi-agent-reinforcement-learning
-domain: ai
+domain: artificial-intelligence
 description: Multi-agent reinforcement learning (MARL) extends reinforcement learning to settings where several agents learn concurrently while interacting in a shared environment. Each agent optimises its own policy, but the environment is non-stationary from any single agent's perspective because the others are simultaneously adapting, which raises challenges of coordination, competition, credit assignment a
 maturity: established
 quality: 0.62

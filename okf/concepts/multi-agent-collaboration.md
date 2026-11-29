@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Multi-Agent Collaboration
 resource: urn:ngm:class:multi-agent-collaboration
-domain: ai
+domain: artificial-intelligence
 description: Multi-agent collaboration is the coordinated execution of a task by multiple AI agents that divide work, share intermediate results and reconcile conflicting outputs toward a common goal. It requires protocols for task allocation, message passing and conflict resolution so that agents with different roles or specialisations can operate concurrently without duplicating or contradicting each other's
 maturity: emerging
 quality: 0.55

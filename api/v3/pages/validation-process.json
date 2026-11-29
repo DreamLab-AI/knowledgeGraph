@@ -44,10 +44,6 @@
         "label": "Requirement Verification"
       },
       {
-        "id": "urn:ngm:class:quality-assurance",
-        "label": "Quality Assurance Workflows"
-      },
-      {
         "id": "urn:ngm:class:test-execution",
         "label": "Test Execution"
       },
@@ -244,8 +240,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",

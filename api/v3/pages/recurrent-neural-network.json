@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A neural network architecture that processes sequential data by maintaining a hidden state across time steps, allowing information from earlier inputs to influence later outputs. Key variants include Long Short-Term Memory networks and Gated Recurrent Units, which address vanishing gradient problems and underpin sequence modelling tasks such as speech recognition, language modelling, and time-series forecasting.",
+  "definition": "A recurrent neural network (RNN) is a neural network that processes a sequence one element at a time, feeding part of its own output back as input so that a fixed-size hidden state carries information from earlier steps to later ones. The same weights are reused at every step, which lets one model handle variable-length data such as text, speech and sensor streams. Gated variants such as LSTM and GRU dominated sequence modelling until attention-based models overtook them.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-model-architecture",
@@ -28,8 +28,8 @@
   "relationships": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:long-short-term-memory",
-        "label": "Long Short Term Memory"
+        "id": "urn:ngm:class:lstm",
+        "label": "LSTM"
       },
       {
         "id": "urn:ngm:class:gated-recurrent-unit",
@@ -105,8 +105,8 @@
         "label": "Feedforward Neural Network"
       },
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
         "id": "urn:ngm:class:convolutional-neural-network",
@@ -119,8 +119,8 @@
         "label": "Neuromorphic Computing"
       },
       {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       }
     ],
     "uses": [],
@@ -312,10 +312,6 @@
       "label": "Anomaly detection"
     },
     {
-      "slug": "anomaly-detection",
-      "label": "Anomaly Detection"
-    },
-    {
       "slug": "approximation-theory",
       "label": "Approximation Theory"
     },
@@ -388,10 +384,6 @@
       "label": "cost function"
     },
     {
-      "slug": "cost-function",
-      "label": "Cost function"
-    },
-    {
       "slug": "david-rumelhart",
       "label": "David Rumelhart"
     },
@@ -440,24 +432,12 @@
       "label": "exploding gradient problem"
     },
     {
-      "slug": "exploding-gradient-problem",
-      "label": "Exploding gradient problem"
-    },
-    {
-      "slug": "exploding-gradient-problem",
-      "label": "Exploding Gradient Problem"
-    },
-    {
       "slug": "feedforward-neural-networks",
       "label": "feedforward neural networks"
     },
     {
       "slug": "financial-forecasting",
       "label": "Financial forecasting"
-    },
-    {
-      "slug": "financial-forecasting",
-      "label": "Financial Forecasting"
     },
     {
       "slug": "fpga-based-rnns",
@@ -540,10 +520,6 @@
       "label": "Layer normalization"
     },
     {
-      "slug": "layer-normalization",
-      "label": "Layer Normalization"
-    },
-    {
       "slug": "leeds-digital-festival",
       "label": "Leeds Digital Festival"
     },
@@ -586,10 +562,6 @@
     {
       "slug": "medical-imaging",
       "label": "Medical imaging"
-    },
-    {
-      "slug": "medical-imaging",
-      "label": "medical imaging"
     },
     {
       "slug": "mnist-dataset",
@@ -712,8 +684,8 @@
       "label": "seq2seq models"
     },
     {
-      "slug": "sequence-to-sequence-model",
-      "label": "Sequence-to-Sequence Model"
+      "slug": "sequence-to-sequence-learning",
+      "label": "Sequence To Sequence Learning"
     },
     {
       "slug": "sequential-data",
@@ -776,10 +748,6 @@
       "label": "Teacher forcing"
     },
     {
-      "slug": "teacher-forcing",
-      "label": "Teacher Forcing"
-    },
-    {
       "slug": "temporal-convolutional-network",
       "label": "Temporal Convolutional Network"
     },
@@ -832,20 +800,8 @@
       "label": "vanishing gradient problem"
     },
     {
-      "slug": "vanishing-gradient-problem",
-      "label": "Vanishing gradient problem"
-    },
-    {
-      "slug": "vanishing-gradient-problem",
-      "label": "Vanishing Gradient Problem"
-    },
-    {
       "slug": "video-analysis",
       "label": "Video analysis"
-    },
-    {
-      "slug": "video-analysis",
-      "label": "Video Analysis"
     },
     {
       "slug": "wave-net",
@@ -868,16 +824,8 @@
       "label": "Activation function"
     },
     {
-      "slug": "activation-function",
-      "label": "Activation Function"
-    },
-    {
       "slug": "artificial-intelligence",
       "label": "ArtificialIntelligenceDomain"
-    },
-    {
-      "slug": "artificial-intelligence",
-      "label": "Artificial Intelligence Domain"
     },
     {
       "slug": "attention-mechanism",
@@ -886,10 +834,6 @@
     {
       "slug": "backpropagation",
       "label": "backpropagation"
-    },
-    {
-      "slug": "backpropagation",
-      "label": "Backpropagation"
     },
     {
       "slug": "computer-vision",
@@ -920,24 +864,12 @@
       "label": "Feedforward neural network"
     },
     {
-      "slug": "feedforward-neural-network",
-      "label": "Feedforward Neural Network"
-    },
-    {
       "slug": "gradient-clipping",
       "label": "Gradient clipping"
     },
     {
-      "slug": "gradient-clipping",
-      "label": "Gradient Clipping"
-    },
-    {
       "slug": "gradient-descent",
       "label": "gradient descent"
-    },
-    {
-      "slug": "gradient-descent",
-      "label": "Gradient Descent"
     },
     {
       "slug": "healthcare-analytics",
@@ -948,16 +880,8 @@
       "label": "hidden state"
     },
     {
-      "slug": "hidden-state",
-      "label": "Hidden State"
-    },
-    {
       "slug": "language-modeling",
       "label": "Language modeling"
-    },
-    {
-      "slug": "long-short-term-memory",
-      "label": "Long Short Term Memory"
     },
     {
       "slug": "loss-function",
@@ -968,76 +892,28 @@
       "label": "machine translation"
     },
     {
-      "slug": "machine-translation",
-      "label": "Machine translation"
-    },
-    {
-      "slug": "machine-translation",
-      "label": "Machine Translation"
-    },
-    {
       "slug": "named-entity-recognition",
       "label": "Named entity recognition"
-    },
-    {
-      "slug": "named-entity-recognition",
-      "label": "Named Entity Recognition"
     },
     {
       "slug": "natural-language-processing",
       "label": "natural language processing"
     },
     {
-      "slug": "natural-language-processing",
-      "label": "Natural Language Processing"
-    },
-    {
       "slug": "neural-network",
       "label": "neural network"
-    },
-    {
-      "slug": "neural-network",
-      "label": "Neural Network"
     },
     {
       "slug": "neuromorphic-computing",
       "label": "Neuromorphic Computing"
     },
     {
-      "slug": "recurrent-neural-network",
-      "label": "Recurrent Neural Network"
-    },
-    {
       "slug": "sentiment-analysis",
       "label": "Sentiment analysis"
     },
     {
-      "slug": "sentiment-analysis",
-      "label": "Sentiment Analysis"
-    },
-    {
-      "slug": "speech-recognition",
-      "label": "speech recognition"
-    },
-    {
-      "slug": "speech-recognition",
-      "label": "Speech recognition"
-    },
-    {
-      "slug": "speech-recognition",
-      "label": "Speech Recognition"
-    },
-    {
-      "slug": "transformer",
-      "label": "transformer"
-    },
-    {
-      "slug": "transformer",
-      "label": "Transformer"
-    },
-    {
-      "slug": "transformers",
-      "label": "transformers"
+      "slug": "transformer-architecture",
+      "label": "Transformer Architecture"
     }
   ],
   "backlinks": [
@@ -1058,20 +934,16 @@
       "label": "Architecture"
     },
     {
-      "slug": "attention-mechanisms",
-      "label": "Attention Mechanisms"
+      "slug": "attention-mechanism",
+      "label": "Attention Mechanism"
     },
     {
       "slug": "attention-weight",
       "label": "Attention Weight"
     },
     {
-      "slug": "attention",
-      "label": "Attention"
-    },
-    {
-      "slug": "audio-signal-processing",
-      "label": "Audio Signal Processing"
+      "slug": "audio-processing",
+      "label": "Audio Processing"
     },
     {
       "slug": "audio-synthesis",
@@ -1118,33 +990,191 @@
       "label": "Neural Network"
     },
     {
+      "slug": "response-generation",
+      "label": "Response Generation"
+    },
+    {
       "slug": "sequence-model",
       "label": "Sequence Model"
     },
     {
-      "slug": "state-space-models",
-      "label": "State Space Models"
+      "slug": "state-space-model",
+      "label": "State Space Model"
     },
     {
-      "slug": "transformer",
-      "label": "Transformer"
+      "slug": "transformer-architecture",
+      "label": "Transformer Architecture"
     },
     {
-      "slug": "transformers",
-      "label": "Transformers"
-    },
-    {
-      "slug": "variational-autoencoders",
-      "label": "Variational Autoencoders"
-    },
-    {
-      "slug": "variational-autoencoders",
-      "label": "Variational Autoencoders"
+      "slug": "variational-autoencoder",
+      "label": "Variational Autoencoder"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1207/s15516709cog1402_1"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/5.58337"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/72.279181"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1211.5063"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1073/pnas.79.8.2554"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1038/323533a0"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1162/neco.1997.9.8.1735"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1162/089976600300015015"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/78.650093"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1303.5778"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1406.1078"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1409.3215"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1409.0473"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1609.08144"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1706.03762"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1412.3555"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1006/jcss.1995.1013"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://docs.pytorch.org/docs/stable/generated/torch.nn.LSTM.html"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2111.00396"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2305.13048"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2312.00752"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2405.21060"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2405.04517"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2503.13427"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2410.01201"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2503.14456"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2603.15569"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2402.19427"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2404.07839"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2403.19887"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2504.03624"
+    },
+    {
+      "id": "32",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2501.00663"
+    }
+  ]
 }

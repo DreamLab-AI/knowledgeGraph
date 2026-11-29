@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A structured discipline for identifying, assessing, prioritising, and treating risks to information systems, data assets, and digital infrastructure arising from threats such as malicious actors, system vulnerabilities, and operational failures. Cybersecurity risk management integrates threat modelling, vulnerability assessment, control selection, and residual risk acceptance into a repeatable governance cycle aligned with organisational risk appetite. Frameworks such as NIST CSF, ISO 27005, and FAIR provide structured methodologies. It bridges technical security practice with executive governance and regulatory compliance.",
+  "definition": "Cybersecurity risk management is the organisational discipline of identifying, assessing, treating and monitoring risks to the confidentiality, integrity and availability of information systems and the data they hold. It turns technical findings about threats, vulnerabilities and controls into decisions that a named owner can accept, reduce, transfer or avoid, and it links security operations to board-level governance and regulatory obligations.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:artificial-intelligence",
@@ -130,6 +130,10 @@
       {
         "id": "urn:ngm:class:resilience",
         "label": "Resilience"
+      },
+      {
+        "id": "urn:ngm:class:regulatory-compliance",
+        "label": "Regulatory Compliance"
       }
     ],
     "dependsOn": [
@@ -156,6 +160,10 @@
       {
         "id": "urn:ngm:class:continuous-monitoring",
         "label": "Continuous Monitoring"
+      },
+      {
+        "id": "urn:ngm:class:threat-intelligence",
+        "label": "Threat Intelligence"
       }
     ],
     "implements": [
@@ -453,12 +461,12 @@
         "label": "AI Trustworthiness"
       },
       {
-        "id": "urn:ngm:class:regulatory-compliance",
-        "label": "Regulatory Compliance"
-      },
-      {
         "id": "urn:ngm:class:responsible-ai",
         "label": "Responsible AI"
+      },
+      {
+        "id": "urn:ngm:class:data-governance",
+        "label": "Data Governance"
       }
     ],
     "dependsOn": [
@@ -549,6 +557,10 @@
       {
         "id": "urn:ngm:class:digital-certificate",
         "label": "Digital Certificate"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -569,8 +581,8 @@
         "label": "Digital Identity"
       },
       {
-        "id": "urn:ngm:class:privacy-preserving-technology",
-        "label": "Privacy Preserving Technology"
+        "id": "urn:ngm:class:privacy-preserving",
+        "label": "Privacy-Preserving"
       },
       {
         "id": "urn:ngm:class:supply-chain-security",
@@ -599,16 +611,12 @@
         "label": "CIS Controls"
       },
       {
-        "id": "urn:ngm:class:iso-iec-27001",
-        "label": "ISO/IEC 27001"
-      },
-      {
         "id": "urn:ngm:class:iso-iec",
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -795,5 +803,107 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://csrc.nist.gov/pubs/cswp/29/the-nist-cybersecurity-framework-csf-20/final"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/80585.html"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.cl.cam.ac.uk/archive/rja14/Papers/econ.pdf"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://www.first.org/cvss/v4.0/specification-document"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.first.org/cvss/v4.0/implementation-guide"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.first.org/epss/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.ncsc.gov.uk/collection/ncsc-annual-review-2025/chapter-01-cyber-threat-to-the-uk/incident-management"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://csrc.nist.gov/pubs/sp/800/207/final"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/publications/cyber-governance-code-of-practice"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.sec.gov/newsroom/press-releases/2023-139"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/dir/2022/2555/oj/eng"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/digital-operational-resilience-act-dora"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://bills.parliament.uk/bills/4035/news"
+    },
+    {
+      "id": "14",
+      "rel": "standard",
+      "resource": "https://www.ncsc.gov.uk/collection/cyber-assessment-framework"
+    },
+    {
+      "id": "15",
+      "rel": "standard",
+      "resource": "https://csrc.nist.gov/pubs/ir/8596/iprd"
+    },
+    {
+      "id": "16",
+      "rel": "standard",
+      "resource": "https://www.nist.gov/itl/ai-risk-management-framework"
+    },
+    {
+      "id": "17",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/81230.html"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.europarl.europa.eu/legislative-train/spotlight-Simplification%202024-2029/file-digital-omnibus-on-ai"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.consilium.europa.eu/en/press/press-releases/2026/06/29/artificial-intelligence-council-gives-final-green-light-to-simplify-and-streamline-rules/"
+    },
+    {
+      "id": "20",
+      "rel": "standard",
+      "resource": "https://csrc.nist.gov/pubs/fips/203/final"
+    }
+  ]
 }

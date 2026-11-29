@@ -41,10 +41,6 @@
       {
         "id": "urn:ngm:class:earth-observation-collection",
         "label": "Earth Observation Collection"
-      },
-      {
-        "id": "urn:ngm:class:earth-observation-processing",
-        "label": "Earth Observation Processing"
       }
     ]
   },

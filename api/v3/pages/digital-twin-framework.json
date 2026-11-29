@@ -33,8 +33,8 @@
     "hasPart": [],
     "requires": [
       {
-        "id": "urn:ngm:class:data-models",
-        "label": "Data Models"
+        "id": "urn:ngm:class:data-model",
+        "label": "Data Model"
       },
       {
         "id": "urn:ngm:class:reference-architecture",
@@ -55,8 +55,8 @@
         "label": "Standards Compliance"
       },
       {
-        "id": "urn:ngm:class:system-interoperability",
-        "label": "System Interoperability"
+        "id": "urn:ngm:class:interoperability",
+        "label": "Interoperability"
       }
     ],
     "dependsOn": [],
@@ -200,8 +200,8 @@
         "label": "Container Orchestration"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       }
     ],
     "enables": [
@@ -222,10 +222,6 @@
         "label": "Enterprise Metaverse"
       },
       {
-        "id": "urn:ngm:class:interoperability",
-        "label": "Interoperability"
-      },
-      {
         "id": "urn:ngm:class:immersive-computing",
         "label": "Immersive Computing"
       },
@@ -236,6 +232,10 @@
       {
         "id": "urn:ngm:class:scene-understanding",
         "label": "Scene Understanding"
+      },
+      {
+        "id": "urn:ngm:class:autoscaling",
+        "label": "Autoscaling"
       }
     ],
     "dependsOn": [
@@ -468,8 +468,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -512,8 +512,8 @@
         "label": "Kubernetes"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       }
     ]
   },
@@ -559,8 +559,8 @@
       "label": "Standards Compliance"
     },
     {
-      "slug": "system-interoperability",
-      "label": "System Interoperability"
+      "slug": "interoperability",
+      "label": "Interoperability"
     }
   ],
   "backlinks": [

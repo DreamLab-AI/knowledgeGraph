@@ -10,7 +10,7 @@ quality: 0.74
 is-a:
   - urn:ngm:class:sensor
 hasPart:
-  - urn:ngm:class:time-of-flight-sensor
+  - urn:ngm:class:time-of-flight
   - urn:ngm:class:laser-emitter
   - urn:ngm:class:photodetector
   - urn:ngm:class:rotating-mirror
@@ -23,8 +23,7 @@ enables:
   - urn:ngm:class:3-d-scene-reconstruction
   - urn:ngm:class:autonomous-navigation
 dependsOn:
-  - urn:ngm:class:time-of-flight-sensor
-  - urn:ngm:class:time-of-flight-sensor
+  - urn:ngm:class:time-of-flight
 contrastsWith:
   - urn:ngm:class:radar
   - urn:ngm:class:camera-sensor
@@ -35,7 +34,6 @@ bridgesTo:
   - urn:ngm:class:geospatial-data
 uses:
   - urn:ngm:class:infrared-light-source
-  - urn:ngm:class:infrared-light-source
   - urn:ngm:class:avalanche-photodiode
 supports:
   - urn:ngm:class:sensor-fusion
@@ -44,13 +42,13 @@ supports:
 partOf:
   - urn:ngm:class:sensor-suite
   - urn:ngm:class:perception-system
-  - urn:ngm:class:perception-system
-  - urn:ngm:class:sensor-suite
 relatedTo:
-  - urn:ngm:class:slam
+  - urn:ngm:class:simultaneous-localisation-and-mapping
   - urn:ngm:class:inertial-measurement-unit
   - urn:ngm:class:global-navigation-satellite-system
   - urn:ngm:class:autonomous-driving
+  - urn:ngm:class:occupancy-grid
+  - urn:ngm:class:reality-capture-system
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

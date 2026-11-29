@@ -4,13 +4,13 @@ type: Class
 title: Digital Identity Wallet
 resource: urn:ngm:class:digital-identity-wallet
 domain: blockchain
-description: A Digital Identity Wallet is a software application — typically running on a smartphone, secure element, or cloud-hosted enclave — that stores, manages, and selectively presents cryptographically signed digital credentials (verifiable credentials, mobile driving licences, electronic identity atte...
+description: A Digital Identity Wallet is a holder-controlled software application, usually on a smartphone, that securely stores cryptographic keys and digitally signed credentials (such as identity attributes, mobile driving licences and attestations) and presents them to relying parties, disclosing only the attributes a transaction needs. In the European Union its regulated form is the European Digital Iden
 maturity: established
 quality: 0.52
 is-a:
   - urn:ngm:class:network-component
   - urn:ngm:class:bc-token-and-asset
-  - urn:ngm:class:identity-management-system
+  - urn:ngm:class:identity-management
   - urn:ngm:class:cryptographic-key-container
   - urn:ngm:class:mobile-application
   - urn:ngm:class:personal-data-store
@@ -21,7 +21,6 @@ hasPart:
   - urn:ngm:class:decentralised-identifier
   - urn:ngm:class:verifiable-credentials
   - urn:ngm:class:private-key-store
-  - urn:ngm:class:biometric-authentication
   - urn:ngm:class:credential-schema-registry
   - urn:ngm:class:revocation-status-cache
   - urn:ngm:class:presentation-definition-engine
@@ -47,7 +46,7 @@ dependsOn:
   - urn:ngm:class:public-key-cryptography
   - urn:ngm:class:elliptic-curve-cryptography
   - urn:ngm:class:decentralised-identifier
-  - urn:ngm:class:trust-frameworks
+  - urn:ngm:class:trust-framework
   - urn:ngm:class:hardware-security-module
   - urn:ngm:class:biometric-authentication
 implements:
@@ -81,7 +80,7 @@ supports:
   - urn:ngm:class:e-idas-2-0
   - urn:ngm:class:fatf-travel-rule
   - urn:ngm:class:gdpr
-  - urn:ngm:class:nist-800-63
+  - urn:ngm:class:nist-sp-800-63
   - urn:ngm:class:online-safety-act-2023
   - urn:ngm:class:uk-diatf
   - urn:ngm:class:psd2-strong-customer-authentication
@@ -102,10 +101,9 @@ relatedTo:
   - urn:ngm:class:trust-over-ip-foundation
   - urn:ngm:class:digital-identity
   - urn:ngm:class:self-sovereign-identity
-  - urn:ngm:class:wallet
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Digital Identity Wallet
 
-A Digital Identity Wallet is a software application — typically running on a smartphone, secure element, or cloud-hosted enclave — that stores, manages, and selectively presents cryptographically signed digital credentials (verifiable credentials, mobile driving licences, electronic identity atte...
+A Digital Identity Wallet is a holder-controlled software application, usually on a smartphone, that securely stores cryptographic keys and digitally signed credentials (such as identity attributes, mobile driving licences and attestations) and presents them to relying parties, disclosing only the attributes a transaction needs. In the European Union its regulated form is the European Digital Identity Wallet defined in Regulation (EU) 2024/1183, which requires each Member State to provide at least one wallet within 24 months of the entry into force of the Commission's implementing acts.

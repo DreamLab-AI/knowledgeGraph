@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Simulation is the computational reproduction of real-world systems, physical phenomena, or abstract processes through mathematical models that evolve over time, enabling experimentation, training, and prediction without risk to personnel or infrastructure. Simulations span a fidelity spectrum from simplified discrete-event models to high-fidelity continuous-physics environments powered by physics engines, rendering pipelines, and stochastic solvers. In spatial computing and metaverse contexts, real-time simulation underpins immersive training, digital twin synchronisation, and AI agent incubation. Simulation outputs are validated against empirical data and uncertainty quantified to ensure transferability of findings to the real world.",
+  "definition": "Simulation is the use of an executable model to imitate how a real or hypothetical system behaves over time, so that its behaviour can be studied, predicted or rehearsed without acting on the system itself. Models range from simple rule sets and event queues to coupled physical solvers and learned neural generators. A simulation is judged by whether its outputs, checked against measurement, are good enough for the decision or training task it supports.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:digital-twin",
@@ -42,8 +42,8 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:computational-model",
-        "label": "Computational Model"
+        "id": "urn:ngm:class:computational-modelling",
+        "label": "Computational Modelling"
       },
       {
         "id": "urn:ngm:class:real-time-computing",
@@ -129,12 +129,12 @@
         "label": "Physics Engine"
       },
       {
-        "id": "urn:ngm:class:render-pipeline",
-        "label": "Render Pipeline"
+        "id": "urn:ngm:class:rendering-pipeline",
+        "label": "Rendering Pipeline"
       },
       {
-        "id": "urn:ngm:class:procedural-content-generation",
-        "label": "Procedural Content Generation"
+        "id": "urn:ngm:class:procedural-generation",
+        "label": "Procedural Generation"
       },
       {
         "id": "urn:ngm:class:monte-carlo-methods",
@@ -156,10 +156,6 @@
       {
         "id": "urn:ngm:class:mixed-reality",
         "label": "Mixed Reality"
-      },
-      {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
       },
       {
         "id": "urn:ngm:class:augmented-reality",
@@ -209,6 +205,18 @@
         "label": "Control Interface"
       },
       {
+        "id": "urn:ngm:class:digital-twin-ecosystem",
+        "label": "Digital Twin Ecosystem"
+      },
+      {
+        "id": "urn:ngm:class:digital-twin-framework",
+        "label": "Digital Twin Framework"
+      },
+      {
+        "id": "urn:ngm:class:physics-simulation",
+        "label": "Physics-Based Simulation"
+      },
+      {
         "id": "urn:ngm:class:real-time-synchronisation",
         "label": "Real-Time Synchronisation"
       },
@@ -217,20 +225,8 @@
         "label": "IoT Sensor Data"
       },
       {
-        "id": "urn:ngm:class:simulation-engine",
-        "label": "Simulation Engine"
-      },
-      {
-        "id": "urn:ngm:class:virtual-replica",
-        "label": "Virtual Replica"
-      },
-      {
-        "id": "urn:ngm:class:edge-computing",
-        "label": "Edge Computing"
-      },
-      {
-        "id": "urn:ngm:class:game-engine",
-        "label": "Game Engine"
+        "id": "urn:ngm:class:sensor-fusion",
+        "label": "Sensor Fusion"
       }
     ],
     "requires": [
@@ -239,8 +235,20 @@
         "label": "3D Visualisation"
       },
       {
+        "id": "urn:ngm:class:cloud-computing",
+        "label": "Cloud Computing"
+      },
+      {
+        "id": "urn:ngm:class:cyber-physical-systems",
+        "label": "Cyber Physical Systems"
+      },
+      {
         "id": "urn:ngm:class:data-aggregation",
         "label": "Data Aggregation"
+      },
+      {
+        "id": "urn:ngm:class:internet-of-things",
+        "label": "Internet of Things"
       },
       {
         "id": "urn:ngm:class:io-t-infrastructure",
@@ -251,26 +259,26 @@
         "label": "Machine Learning"
       },
       {
-        "id": "urn:ngm:class:depth-sensing",
-        "label": "Depth Sensing"
-      },
-      {
-        "id": "urn:ngm:class:low-latency",
-        "label": "Low Latency"
-      },
-      {
-        "id": "urn:ngm:class:real-time-rendering",
-        "label": "Real-Time Rendering"
-      },
-      {
-        "id": "urn:ngm:class:sensor-fusion",
-        "label": "Sensor Fusion"
+        "id": "urn:ngm:class:real-time-streaming",
+        "label": "Real-Time Data Streaming"
       }
     ],
     "enables": [
       {
+        "id": "urn:ngm:class:autonomous-system",
+        "label": "Autonomous Systems"
+      },
+      {
         "id": "urn:ngm:class:collaborative-systems-modality-design",
         "label": "Collaborative Design"
+      },
+      {
+        "id": "urn:ngm:class:industrial-metaverse",
+        "label": "Industrial Metaverse"
+      },
+      {
+        "id": "urn:ngm:class:metaverse",
+        "label": "Metaverse"
       },
       {
         "id": "urn:ngm:class:predictive-maintenance",
@@ -285,23 +293,19 @@
         "label": "Remote Monitoring"
       },
       {
-        "id": "urn:ngm:class:virtual-commissioning",
-        "label": "Virtual Commissioning"
-      },
-      {
-        "id": "urn:ngm:class:open-xr",
-        "label": "OpenXR"
-      },
-      {
-        "id": "urn:ngm:class:spatial-computing",
-        "label": "Spatial Computing"
-      },
-      {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
+        "id": "urn:ngm:class:smart-city",
+        "label": "Smart City"
       }
     ],
     "contrastsWith": [
+      {
+        "id": "urn:ngm:class:bim-virtual-model",
+        "label": "Building Information Modelling"
+      },
+      {
+        "id": "urn:ngm:class:simulation-modelling",
+        "label": "Simulation Modelling"
+      },
       {
         "id": "urn:ngm:class:pervasive-computing",
         "label": "Pervasive Computing"
@@ -325,8 +329,12 @@
         "label": "Digital Twin Data Assimilation"
       },
       {
-        "id": "urn:ngm:class:digital-twin-technology",
-        "label": "Digital Twin Technology"
+        "id": "urn:ngm:class:extended-reality",
+        "label": "Extended Reality"
+      },
+      {
+        "id": "urn:ngm:class:spatial-computing",
+        "label": "Spatial Computing"
       },
       {
         "id": "urn:ngm:class:telecollaboration",
@@ -339,16 +347,24 @@
       {
         "id": "urn:ngm:class:earth-observation-and-geospatial-sensing",
         "label": "Earth Observation and Geospatial Sensing"
-      },
-      {
-        "id": "urn:ngm:class:extended-reality",
-        "label": "Extended Reality"
       }
     ],
     "uses": [
       {
+        "id": "urn:ngm:class:3-d-rendering",
+        "label": "3D Rendering"
+      },
+      {
         "id": "urn:ngm:class:computer-vision",
         "label": "Computer Vision"
+      },
+      {
+        "id": "urn:ngm:class:data-analytics",
+        "label": "Data Analytics"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning",
+        "label": "Machine Learning"
       },
       {
         "id": "urn:ngm:class:eye-tracking",
@@ -365,18 +381,6 @@
       {
         "id": "urn:ngm:class:hand-tracking",
         "label": "Hand Tracking"
-      },
-      {
-        "id": "urn:ngm:class:haptic-feedback",
-        "label": "Haptic Feedback"
-      },
-      {
-        "id": "urn:ngm:class:head-mounted-display",
-        "label": "Head-Mounted Display"
-      },
-      {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
       }
     ],
     "supports": [
@@ -391,6 +395,14 @@
     ],
     "standardizedBy": [
       {
+        "id": "urn:ngm:class:industrial-internet-consortium",
+        "label": "Industrial Internet Consortium"
+      },
+      {
+        "id": "urn:ngm:class:iso-iec-jtc-1",
+        "label": "ISO/IEC JTC 1"
+      },
+      {
         "id": "urn:ngm:class:open-xr",
         "label": "OpenXR"
       },
@@ -401,8 +413,20 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:asset-lifecycle-management",
+        "label": "Asset Lifecycle Management"
+      },
+      {
+        "id": "urn:ngm:class:cyber-physical-systems",
+        "label": "Cyber Physical Systems"
+      },
+      {
         "id": "urn:ngm:class:digital-elevation-model",
         "label": "Digital Elevation Model"
+      },
+      {
+        "id": "urn:ngm:class:model-based-engineering",
+        "label": "Model-Based Engineering"
       },
       {
         "id": "urn:ngm:class:sc-display-and-rendering",
@@ -419,18 +443,6 @@
       {
         "id": "urn:ngm:class:positioning-navigation-and-timing",
         "label": "Positioning Navigation and Timing"
-      },
-      {
-        "id": "urn:ngm:class:affective-computing",
-        "label": "Affective Computing"
-      },
-      {
-        "id": "urn:ngm:class:conversational-ai",
-        "label": "Conversational AI"
-      },
-      {
-        "id": "urn:ngm:class:user-experience-design",
-        "label": "User Experience Design"
       }
     ]
   },
@@ -439,10 +451,6 @@
     {
       "slug": "agent-based-modelling",
       "label": "Agent-Based Modelling"
-    },
-    {
-      "slug": "agent-based-models",
-      "label": "Agent-Based Models"
     },
     {
       "slug": "applied-mathematics",
@@ -473,6 +481,10 @@
       "label": "Economic Model"
     },
     {
+      "slug": "fluid-dynamics",
+      "label": "Fluid Dynamics"
+    },
+    {
       "slug": "innovation-diffusion",
       "label": "Innovation Diffusion"
     },
@@ -483,6 +495,10 @@
     {
       "slug": "material-system",
       "label": "Material System"
+    },
+    {
+      "slug": "mathematical-model",
+      "label": "Mathematical Model"
     },
     {
       "slug": "numerical-methods",
@@ -507,11 +523,96 @@
     {
       "slug": "supply-chain-simulation",
       "label": "Supply Chain Simulation"
+    },
+    {
+      "slug": "systems-biology",
+      "label": "Systems Biology"
+    },
+    {
+      "slug": "systems-thinking",
+      "label": "Systems Thinking"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/j.jcp.2018.10.045"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2010.08895"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://deepmind.google/blog/genie-3-a-new-frontier-for-world-models/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2511.00062"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Launches-Cosmos-3-the-Open-Frontier-Foundation-Model-for-Physical-AI/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://developer.nvidia.com/blog/develop-physical-ai-reasoning-world-and-action-models-with-nvidia-cosmos-3"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://investor.nvidia.com/news/press-release-details/2025/NVIDIA-Opens-Portals-to-World-of-Robotics-With-New-Omniverse-Libraries-Cosmos-Physical-AI-Models-and-AI-Computing-Infrastructure/default.aspx"
+    },
+    {
+      "id": "10",
+      "rel": "standard",
+      "resource": "https://www.linuxfoundation.org/press/alliance-for-openusd-announces-core-specification-1.0-the-universal-language-for-building-3d-worlds"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://aousd.org/blog/aousd-year-in-review-a-landmark-year-for-openusd-standardization-and-growth-in-2025/"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://github.com/aousd/specifications-public/blob/main/core/README.md"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://aousd.org/news/alliance-for-openusd-drives-global-3d-data-interoperability-and-agentic-ai-workflows-with-new-core-specification-milestones-and-members/"
+    },
+    {
+      "id": "14",
+      "rel": "standard",
+      "resource": "https://www.sisostandards.org/page/StandardsProducts"
+    },
+    {
+      "id": "15",
+      "rel": "standard",
+      "resource": "https://standards.ieee.org/ieee/1516/6687/"
+    }
+  ]
 }

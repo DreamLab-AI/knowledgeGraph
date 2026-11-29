@@ -27,7 +27,6 @@ dependsOn:
   - urn:ngm:class:consensus-process
 implements:
   - urn:ngm:class:fair-data-principles
-  - urn:ngm:class:fair-data-principles
 contrastsWith:
   - urn:ngm:class:data-silo
   - urn:ngm:class:proprietary-format
@@ -35,14 +34,12 @@ bridgesTo:
   - urn:ngm:class:knowledge-graph
   - urn:ngm:class:federated-learning
   - urn:ngm:class:semantic-web
-  - urn:ngm:class:semantic-web
   - urn:ngm:class:earth-observation-analysis-ready-data
   - urn:ngm:class:geospatial-metadata
 uses:
   - urn:ngm:class:xml
   - urn:ngm:class:json
   - urn:ngm:class:rdf
-  - urn:ngm:class:json
 supports:
   - urn:ngm:class:master-data-management
   - urn:ngm:class:data-catalogue

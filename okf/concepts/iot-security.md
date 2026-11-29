@@ -30,7 +30,7 @@ standardizedBy:
   - urn:ngm:class:standards
   - urn:ngm:class:iso
 relatedTo:
-  - urn:ngm:class:threat-model
+  - urn:ngm:class:threat-modelling
   - urn:ngm:class:attack-vector
   - urn:ngm:class:vulnerability
   - urn:ngm:class:iot-device

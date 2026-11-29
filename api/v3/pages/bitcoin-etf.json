@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A Bitcoin ETF (Bitcoin Exchange-Traded Fund) is a regulated, exchange-listed pooled investment vehicle providing investors fungible share-based exposure to the spot price of Bitcoin (or, in the case of futures-based variants, to rolling CME Bitcoin futures contracts) through traditional broke...",
+  "definition": "A Bitcoin ETF is an exchange-traded investment fund whose shares give investors exposure to the price of [[Bitcoin]] through an ordinary brokerage account. Spot funds hold the coin itself with a regulated custodian, while futures-based funds hold derivatives contracts. Authorised participants create and redeem shares so that the market price stays close to net asset value. Funds of this kind were first listed in Canada in 2021 and in the United States in 2021 (futures) and 2024 (spot).",
   "subClassOf": [
     {
       "id": "urn:ngm:class:bc-governance-and-regulation",
@@ -164,6 +164,10 @@
       {
         "id": "urn:ngm:class:authorized-participant-network",
         "label": "Authorized Participant Network"
+      },
+      {
+        "id": "urn:ngm:class:bitcoin",
+        "label": "Bitcoin"
       }
     ],
     "implements": [
@@ -253,10 +257,6 @@
         "label": "Gemini Custody"
       },
       {
-        "id": "urn:ngm:class:multi-signature-wallets",
-        "label": "Multi-Signature Wallets"
-      },
-      {
         "id": "urn:ngm:class:cme-brr",
         "label": "CME BRR"
       }
@@ -323,10 +323,6 @@
     ],
     "partOf": [],
     "relatedTo": [
-      {
-        "id": "urn:ngm:class:spot-ethereum-etf",
-        "label": "Spot Ether ETF"
-      },
       {
         "id": "urn:ngm:class:spot-ethereum-etf",
         "label": "Spot Ether ETF"
@@ -406,6 +402,10 @@
     ],
     "requires": [
       {
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
+      },
+      {
         "id": "urn:ngm:class:cryptographic-hash-function",
         "label": "Cryptographic Hash Function"
       },
@@ -414,30 +414,38 @@
         "label": "Distributed Consensus"
       },
       {
+        "id": "urn:ngm:class:immutability",
+        "label": "Immutability"
+      },
+      {
+        "id": "urn:ngm:class:network-node",
+        "label": "Network Node"
+      },
+      {
+        "id": "urn:ngm:class:node",
+        "label": "Node"
+      },
+      {
         "id": "urn:ngm:class:peer-to-peer-network",
         "label": "Peer-to-Peer Network"
       },
       {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
-      },
-      {
-        "id": "urn:ngm:class:cryptographic-key",
-        "label": "Cryptographic Key"
-      },
-      {
-        "id": "urn:ngm:class:digital-wallet",
-        "label": "Digital Wallet"
-      },
-      {
-        "id": "urn:ngm:class:smart-contract",
-        "label": "Smart Contract"
       }
     ],
     "enables": [
       {
+        "id": "urn:ngm:class:blockchain-provenance",
+        "label": "Blockchain Provenance"
+      },
+      {
         "id": "urn:ngm:class:cryptocurrency",
         "label": "Cryptocurrency"
+      },
+      {
+        "id": "urn:ngm:class:decentralised-autonomous-organisation",
+        "label": "Decentralised Autonomous Organisation"
       },
       {
         "id": "urn:ngm:class:decentralised-finance",
@@ -448,24 +456,16 @@
         "label": "Digital Asset"
       },
       {
+        "id": "urn:ngm:class:nft",
+        "label": "NFT"
+      },
+      {
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
+      },
+      {
         "id": "urn:ngm:class:supply-chain-transparency",
         "label": "Supply Chain Transparency"
-      },
-      {
-        "id": "urn:ngm:class:token-economics",
-        "label": "Token Economics"
-      },
-      {
-        "id": "urn:ngm:class:asset-tokenisation",
-        "label": "Asset Tokenisation"
-      },
-      {
-        "id": "urn:ngm:class:decentralised-exchange",
-        "label": "Decentralised Exchange"
-      },
-      {
-        "id": "urn:ngm:class:programmable-money",
-        "label": "Programmable Money"
       }
     ],
     "dependsOn": [
@@ -484,6 +484,14 @@
     ],
     "contrastsWith": [
       {
+        "id": "urn:ngm:class:centralised-database",
+        "label": "Centralised Database"
+      },
+      {
+        "id": "urn:ngm:class:traditional-financial-system",
+        "label": "Traditional Financial System"
+      },
+      {
         "id": "urn:ngm:class:central-bank-digital-currency",
         "label": "Central Bank Digital Currency"
       },
@@ -498,16 +506,28 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:ai-energy-optimisation",
         "label": "AI Energy Optimisation"
       },
       {
+        "id": "urn:ngm:class:digital-identity",
+        "label": "Digital Identity"
+      },
+      {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
+      },
+      {
+        "id": "urn:ngm:class:federated-learning",
+        "label": "Federated Learning"
+      },
+      {
+        "id": "urn:ngm:class:supply-chain-management",
+        "label": "Supply Chain Management"
       },
       {
         "id": "urn:ngm:class:telecollaboration",
@@ -516,20 +536,32 @@
       {
         "id": "urn:ngm:class:artificial-intelligence",
         "label": "Artificial Intelligence"
-      },
-      {
-        "id": "urn:ngm:class:decentralised-autonomous-organisation",
-        "label": "Decentralised Autonomous Organisation"
-      },
-      {
-        "id": "urn:ngm:class:metaverse-economy",
-        "label": "Metaverse Economy"
       }
     ],
     "uses": [
       {
         "id": "urn:ngm:class:blockchain-transaction",
         "label": "Blockchain Transaction"
+      },
+      {
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
+      },
+      {
+        "id": "urn:ngm:class:cryptographic-hash",
+        "label": "Cryptographic Hash"
+      },
+      {
+        "id": "urn:ngm:class:digital-signature",
+        "label": "Digital Signature"
+      },
+      {
+        "id": "urn:ngm:class:merkle-tree",
+        "label": "Merkle Tree"
+      },
+      {
+        "id": "urn:ngm:class:peer-to-peer-network",
+        "label": "Peer-to-Peer Network"
       },
       {
         "id": "urn:ngm:class:public-key-cryptography",
@@ -541,6 +573,10 @@
       }
     ],
     "standardizedBy": [
+      {
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
+      },
       {
         "id": "urn:ngm:class:erc-20",
         "label": "ERC-20"
@@ -807,10 +843,6 @@
       "label": "Grayscale Bitcoin Trust"
     },
     {
-      "slug": "grayscale-bitcoin-trust",
-      "label": "Grayscale Bitcoin Trust"
-    },
-    {
       "slug": "grayscale-bitcoin-trust-10-k-filings",
       "label": "Grayscale Bitcoin Trust 10-K Filings"
     },
@@ -929,10 +961,6 @@
     {
       "slug": "pro-shares-bitcoin-strategy-etf-prospectus-2021",
       "label": "ProShares Bitcoin Strategy ETF Prospectus 2021"
-    },
-    {
-      "slug": "pro-shares-bito",
-      "label": "ProShares BITO"
     },
     {
       "slug": "pro-shares-bito",
@@ -1083,18 +1111,6 @@
       "label": "MicroStrategy"
     },
     {
-      "slug": "micro-strategy",
-      "label": "MicroStrategy"
-    },
-    {
-      "slug": "micro-strategy",
-      "label": "MicroStrategy"
-    },
-    {
-      "slug": "micro-strategy",
-      "label": "MicroStrategy"
-    },
-    {
       "slug": "price-discovery",
       "label": "Price Discovery"
     },
@@ -1104,30 +1120,6 @@
     }
   ],
   "backlinks": [
-    {
-      "slug": "bitcoin-distribution",
-      "label": "Bitcoin Distribution"
-    },
-    {
-      "slug": "bitcoin-distribution",
-      "label": "Bitcoin Distribution"
-    },
-    {
-      "slug": "bitcoin-distribution",
-      "label": "Bitcoin Distribution"
-    },
-    {
-      "slug": "bitcoin-distribution",
-      "label": "Bitcoin Distribution"
-    },
-    {
-      "slug": "bitcoin-distribution",
-      "label": "Bitcoin Distribution"
-    },
-    {
-      "slug": "bitcoin-distribution",
-      "label": "Bitcoin Distribution"
-    },
     {
       "slug": "bitcoin-distribution",
       "label": "Bitcoin Distribution"
@@ -1149,13 +1141,110 @@
       "label": "Gold"
     },
     {
-      "slug": "micropayments",
-      "label": "Micropayments"
+      "slug": "micropayment",
+      "label": "Micropayment"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.sec.gov/newsroom/speeches-statements/gensler-statement-spot-bitcoin-011023"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.sec.gov/newsroom/speeches-statements/uyeda-statement-spot-bitcoin-011023"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.sec.gov/newsroom/speeches-statements/peirce-statement-spot-bitcoin-011023"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://www.sec.gov/rule-release/34-80206"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.reuters.com/technology/bitcoin-nears-record-high-ahead-futures-etf-listing-2021-10-19/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://media.cadc.uscourts.gov/opinions/docs/2023/08/22-1142-2014527.pdf"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.sec.gov/newsroom/press-releases/2025-101-sec-permits-kind-creations-redemptions-crypto-etps"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://www.sec.gov/rule-release/34-103571"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://www.sec.gov/newsroom/press-releases/2025-121-sec-approves-generic-listing-standards-commodity-based-trust-shares"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.sec.gov/newsroom/speeches-statements/peirce-statement-commodity-based-etps-091725"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://www.sec.gov/files/rules/sro/ise/2025/34-102682.pdf"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.reuters.com/world/americas/canadian-regulator-clears-launch-worlds-first-bitcoin-etf-investment-manager-2021-02-12/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.reuters.com/markets/currencies/hong-kong-gives-initial-approval-first-bitcoin-ether-spot-etfs-say-funds-2024-04-15/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.fca.org.uk/news/press-releases/fca-opens-retail-access-crypto-etns"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.fca.org.uk/news/statements/information-firms-offer-crypto-exchange-traded-notes"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://cointelegraph.com/markets/bitcoin-etf-assets-three-month-low-78-billion"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://finstreetwire.com/etfs/2026/11/spot-bitcoin-etfs-record-november-outflows-4-94-billion-ibit-share/"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://alphafinance.io/etf/bitcoin/"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.sec.gov/newsroom/press-releases"
+    }
+  ]
 }

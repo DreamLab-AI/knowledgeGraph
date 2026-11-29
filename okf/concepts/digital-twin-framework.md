@@ -11,13 +11,13 @@ is-a:
   - urn:ngm:class:sc-platform-and-environment
   - urn:ngm:class:enterprise-architecture
 requires:
-  - urn:ngm:class:data-models
+  - urn:ngm:class:data-model
   - urn:ngm:class:reference-architecture
   - urn:ngm:class:integration-standards
 enables:
   - urn:ngm:class:scalable-deployment
   - urn:ngm:class:standards-compliance
-  - urn:ngm:class:system-interoperability
+  - urn:ngm:class:interoperability
 bridgesTo:
   - urn:ngm:class:enterprise-architecture
   - urn:ngm:class:computer-vision

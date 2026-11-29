@@ -54,10 +54,6 @@
       {
         "id": "urn:ngm:class:economic-growth",
         "label": "Economic Growth"
-      },
-      {
-        "id": "urn:ngm:class:supply-chain",
-        "label": "Supply Chain"
       }
     ]
   },
@@ -312,8 +308,8 @@
         "label": "Pure Engineering"
       },
       {
-        "id": "urn:ngm:class:technical-standards",
-        "label": "Technical Standards"
+        "id": "urn:ngm:class:technical-standard",
+        "label": "Technical Standard"
       },
       {
         "id": "urn:ngm:class:mathematical-hard-problems",
@@ -380,8 +376,8 @@
         "label": "Interest Rate"
       },
       {
-        "id": "urn:ngm:class:agent-based-models",
-        "label": "Agent-Based Models"
+        "id": "urn:ngm:class:agent-based-modelling",
+        "label": "Agent-Based Modelling"
       },
       {
         "id": "urn:ngm:class:causal-inference",
@@ -436,16 +432,16 @@
         "label": "World Trade Organization"
       },
       {
+        "id": "urn:ngm:class:bank-for-international-settlements",
+        "label": "Bank for International Settlements"
+      },
+      {
         "id": "urn:ngm:class:bank-of-england",
         "label": "Bank of England"
       },
       {
-        "id": "urn:ngm:class:bis",
-        "label": "BIS"
-      },
-      {
-        "id": "urn:ngm:class:financial-conduct-authority",
-        "label": "Financial Conduct Authority"
+        "id": "urn:ngm:class:fca",
+        "label": "FCA"
       },
       {
         "id": "urn:ngm:class:hm-treasury",
@@ -496,10 +492,6 @@
         "label": "Incoterms"
       },
       {
-        "id": "urn:ngm:class:macroeconomics",
-        "label": "Macroeconomics"
-      },
-      {
         "id": "urn:ngm:class:open-account-trade",
         "label": "Open Account Trade"
       },
@@ -510,6 +502,10 @@
       {
         "id": "urn:ngm:class:trade-facilitation",
         "label": "Trade Facilitation"
+      },
+      {
+        "id": "urn:ngm:class:trade-payment-method",
+        "label": "Trade Payment Method"
       }
     ]
   },

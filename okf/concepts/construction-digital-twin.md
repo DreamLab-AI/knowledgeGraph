@@ -16,8 +16,6 @@ hasPart:
   - urn:ngm:class:energy-management
   - urn:ngm:class:maintenance-schedule
   - urn:ngm:class:io-t-sensor-network
-  - urn:ngm:class:bim-virtual-model
-  - urn:ngm:class:energy-management
 requires:
   - urn:ngm:class:cloud-platform
   - urn:ngm:class:io-t-infrastructure
@@ -28,7 +26,6 @@ enables:
   - urn:ngm:class:lifecycle-management
   - urn:ngm:class:space-planning
   - urn:ngm:class:predictive-maintenance
-  - urn:ngm:class:energy-optimization
 dependsOn:
   - urn:ngm:class:building-information-modelling
   - urn:ngm:class:construction-data

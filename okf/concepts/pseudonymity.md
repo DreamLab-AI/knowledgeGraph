@@ -4,7 +4,7 @@ type: Class
 title: Pseudonymity
 resource: urn:ngm:class:pseudonymity
 domain: security
-description: "Pseudonymity is the property of operating under a persistent, stable identifier that is not directly linked to a participant's real-world legal identity, enabling consistent reputation and accountability without exposing personal information. Unlike full anonymity — where individual actions cannot be attributed to any consistent actor — pseudonymity preserves linkability across interactions under "
+description: Pseudonymity is the use of a pseudonym, an identifier other than a person's real name, as the identifier under which that person acts. Unlike full anonymity, a pseudonym stays stable, so its actions can be linked to one another and can build reputation, while the link to the holder's legal identity is withheld. It underpins online handles, cryptographic keys, blockchain addresses and decentralised
 maturity: established
 quality: 0.73
 is-a:
@@ -20,7 +20,6 @@ enables:
 implements:
   - urn:ngm:class:decentralised-identifier
   - urn:ngm:class:verifiable-credentials
-  - urn:ngm:class:verifiable-credentials
 contrastsWith:
   - urn:ngm:class:anonymity
   - urn:ngm:class:identity-disclosure
@@ -29,14 +28,13 @@ bridgesTo:
   - urn:ngm:class:self-sovereign-identity
   - urn:ngm:class:blockchain
   - urn:ngm:class:tor
-  - urn:ngm:class:tor
 uses:
   - urn:ngm:class:public-key-cryptography
   - urn:ngm:class:zero-knowledge-proof
   - urn:ngm:class:ring-signature
   - urn:ngm:class:hash-function
 standardizedBy:
-  - urn:ngm:class:w3-c-did-core
+  - urn:ngm:class:w3-c-did
   - urn:ngm:class:gdpr
 partOf:
   - urn:ngm:class:privacy
@@ -46,9 +44,9 @@ relatedTo:
   - urn:ngm:class:deanonymisation
   - urn:ngm:class:identity-management
   - urn:ngm:class:contextual-integrity
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:47:38Z"}
 ---
 
 # Pseudonymity
 
-Pseudonymity is the property of operating under a persistent, stable identifier that is not directly linked to a participant's real-world legal identity, enabling consistent reputation and accountability without exposing personal information. Unlike full anonymity — where individual actions cannot be attributed to any consistent actor — pseudonymity preserves linkability across interactions under the chosen identifier while severing the mapping to biological or legal selfhood. The pseudonymous identifier may be a username, cryptographic public key, or blockchain address; its strength depends on the isolation of contextual signals that could enable de-anonymisation. Pseudonymity is foundational to privacy-preserving communication, decentralised identity systems, and selective-disclosure credential architectures.
+Pseudonymity is the use of a pseudonym, an identifier other than a person's real name, as the identifier under which that person acts. Unlike full anonymity, a pseudonym stays stable, so its actions can be linked to one another and can build reputation, while the link to the holder's legal identity is withheld. It underpins online handles, cryptographic keys, blockchain addresses and decentralised identity, and it is only as strong as the separation between contexts.

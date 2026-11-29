@@ -52,10 +52,6 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:space-life-sciences",
-        "label": "Space Life Sciences"
-      },
-      {
         "id": "urn:ngm:class:computational-biology",
         "label": "Computational Biology"
       },
@@ -85,7 +81,16 @@
     ]
   },
   "wikilinks": [],
-  "backlinks": [],
+  "backlinks": [
+    {
+      "slug": "proteomics",
+      "label": "Proteomics"
+    },
+    {
+      "slug": "systems-biology",
+      "label": "Systems Biology"
+    }
+  ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,

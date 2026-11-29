@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Digital Tax Compliance Node is a type of Virtual Economy Infrastructure in the artificial intelligence domain.",
+  "definition": "A Digital Tax Compliance Node is a middleware service that sits in the transaction path of a digital platform, payment system or ledger and works out, for each event, which taxes and reporting duties apply. It identifies the parties, maps the transaction to jurisdictions, calculates liabilities from versioned rule sets, records an auditable assessment, and assembles the periodic returns and information reports that tax authorities require.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-governance-and-ethics",
@@ -48,30 +48,22 @@
         "label": "Transaction Monitor"
       },
       {
-        "id": "urn:ngm:class:corporate-tax-compliance-framework",
-        "label": "Tax Calculation Engine"
-      },
-      {
         "id": "urn:ngm:class:jurisdiction-mapping-service",
         "label": "Jurisdiction Mapping Service"
-      },
-      {
-        "id": "urn:ngm:class:transaction-monitoring",
-        "label": "Transaction Monitor"
       },
       {
         "id": "urn:ngm:class:audit-trail",
         "label": "Audit Trail Generation"
       },
       {
-        "id": "urn:ngm:class:identity-verification-system",
-        "label": "Identity Verification System"
+        "id": "urn:ngm:class:identity-verification",
+        "label": "Identity Verification"
       }
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:identity-verification-system",
-        "label": "Identity Verification System"
+        "id": "urn:ngm:class:identity-verification",
+        "label": "Identity Verification"
       },
       {
         "id": "urn:ngm:class:transaction-ledger",
@@ -112,20 +104,16 @@
         "label": "Real-time Compliance"
       },
       {
-        "id": "urn:ngm:class:cross-border-settlement",
-        "label": "Cross-border Tax Settlement"
-      },
-      {
-        "id": "urn:ngm:class:audit-trail",
-        "label": "Audit Trail Generation"
-      },
-      {
         "id": "urn:ngm:class:regulatory-reporting-module",
         "label": "Regulatory Reporting Module"
       },
       {
         "id": "urn:ngm:class:corporate-tax-compliance-framework",
         "label": "Tax Calculation Engine"
+      },
+      {
+        "id": "urn:ngm:class:regulatory-reporting",
+        "label": "Regulatory Reporting"
       }
     ],
     "dependsOn": [
@@ -150,8 +138,8 @@
         "label": "Transaction Ledger"
       },
       {
-        "id": "urn:ngm:class:identity-verification-system",
-        "label": "Identity Verification System"
+        "id": "urn:ngm:class:identity-verification",
+        "label": "Identity Verification"
       }
     ],
     "implements": [
@@ -273,10 +261,6 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:regtech",
-        "label": "RegTech"
-      },
-      {
         "id": "urn:ngm:class:financial-technology",
         "label": "Financial Technology"
       },
@@ -360,10 +344,6 @@
         "label": "AI Ethics"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
-      },
-      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
       },
@@ -382,6 +362,10 @@
       {
         "id": "urn:ngm:class:algorithmic-accountability",
         "label": "Algorithmic Accountability"
+      },
+      {
+        "id": "urn:ngm:class:algorithmic-bias",
+        "label": "Algorithmic Bias"
       }
     ],
     "requires": [
@@ -428,8 +412,16 @@
         "label": "Virtual Currency"
       },
       {
-        "id": "urn:ngm:class:automated-compliance",
-        "label": "Automated Compliance"
+        "id": "urn:ngm:class:anti-money-laundering",
+        "label": "Anti-Money Laundering"
+      },
+      {
+        "id": "urn:ngm:class:compliance-automation",
+        "label": "Compliance Automation"
+      },
+      {
+        "id": "urn:ngm:class:know-your-customer",
+        "label": "Know Your Customer"
       },
       {
         "id": "urn:ngm:class:regulatory-sandbox",
@@ -442,28 +434,20 @@
       {
         "id": "urn:ngm:class:autonomous-system",
         "label": "Autonomous System"
-      },
-      {
-        "id": "urn:ngm:class:decision-support",
-        "label": "Decision Support"
-      },
-      {
-        "id": "urn:ngm:class:intelligent-automation",
-        "label": "Intelligent Automation"
       }
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:application-programming-interface",
-        "label": "Application Programming Interface"
+        "id": "urn:ngm:class:api",
+        "label": "API"
       },
       {
         "id": "urn:ngm:class:data-standardisation",
         "label": "Data Standardisation"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       },
       {
         "id": "urn:ngm:class:interoperability",
@@ -471,6 +455,10 @@
       }
     ],
     "implements": [
+      {
+        "id": "urn:ngm:class:prudential-regulation",
+        "label": "Prudential Regulation"
+      },
       {
         "id": "urn:ngm:class:eu-ai-act",
         "label": "EU AI Act"
@@ -508,6 +496,14 @@
       {
         "id": "urn:ngm:class:application-layer",
         "label": "Application Layer"
+      },
+      {
+        "id": "urn:ngm:class:centralised-database",
+        "label": "Centralised Database"
+      },
+      {
+        "id": "urn:ngm:class:traditional-financial-system",
+        "label": "Traditional Financial System"
       }
     ],
     "bridgesTo": [
@@ -520,12 +516,16 @@
         "label": "AI Governance"
       },
       {
+        "id": "urn:ngm:class:anti-money-laundering",
+        "label": "Anti-Money Laundering"
+      },
+      {
         "id": "urn:ngm:class:decentralised-finance",
         "label": "Decentralised Finance"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       },
       {
         "id": "urn:ngm:class:blockchain",
@@ -538,16 +538,20 @@
       {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
-      },
-      {
-        "id": "urn:ngm:class:telecollaboration",
-        "label": "Telecollaboration"
       }
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:application-programming-interface",
-        "label": "Application Programming Interface"
+        "id": "urn:ngm:class:api",
+        "label": "API"
+      },
+      {
+        "id": "urn:ngm:class:artificial-intelligence",
+        "label": "Artificial Intelligence"
+      },
+      {
+        "id": "urn:ngm:class:automation",
+        "label": "Automation"
       },
       {
         "id": "urn:ngm:class:cloud-computing",
@@ -562,26 +566,22 @@
         "label": "Natural Language Processing"
       },
       {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
-      },
-      {
         "id": "urn:ngm:class:auction-mechanism",
         "label": "Auction Mechanism"
       },
       {
         "id": "urn:ngm:class:decentralised-autonomous-organisation",
         "label": "Decentralised Autonomous Organisation"
-      },
-      {
-        "id": "urn:ngm:class:tokenomics",
-        "label": "Tokenomics"
       }
     ],
     "supports": [
       {
         "id": "urn:ngm:class:compliance-framework",
         "label": "Compliance Framework"
+      },
+      {
+        "id": "urn:ngm:class:compliance-verification",
+        "label": "Compliance Verification"
       },
       {
         "id": "urn:ngm:class:data-protection-regulation",
@@ -596,20 +596,16 @@
         "label": "Open Banking"
       },
       {
+        "id": "urn:ngm:class:regulatory-reporting",
+        "label": "Regulatory Reporting"
+      },
+      {
         "id": "urn:ngm:class:ai-ethics",
         "label": "AI Ethics"
       },
       {
         "id": "urn:ngm:class:information-security",
         "label": "Information Security"
-      },
-      {
-        "id": "urn:ngm:class:privacy-engineering",
-        "label": "Privacy Engineering"
-      },
-      {
-        "id": "urn:ngm:class:responsible-ai",
-        "label": "Responsible AI"
       }
     ],
     "standardizedBy": [
@@ -618,8 +614,8 @@
         "label": "ISO 27001"
       },
       {
-        "id": "urn:ngm:class:iso-42001",
-        "label": "ISO 42001"
+        "id": "urn:ngm:class:iso-iec-42001",
+        "label": "ISO IEC 42001"
       },
       {
         "id": "urn:ngm:class:nist-cybersecurity-framework",
@@ -630,8 +626,18 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
+      },
+      {
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
+      }
+    ],
+    "partOf": [
+      {
+        "id": "urn:ngm:class:regulatory-compliance",
+        "label": "Regulatory Compliance"
       }
     ],
     "relatedTo": [
@@ -644,8 +650,8 @@
         "label": "AI Governance Framework"
       },
       {
-        "id": "urn:ngm:class:ai-transparency-framework",
-        "label": "Ai Transparency Framework"
+        "id": "urn:ngm:class:transparency",
+        "label": "Transparency"
       },
       {
         "id": "urn:ngm:class:blockchain-governance",
@@ -656,16 +662,16 @@
         "label": "Algorithmic Auditing"
       },
       {
+        "id": "urn:ngm:class:data-governance",
+        "label": "Data Governance"
+      },
+      {
         "id": "urn:ngm:class:governance-framework",
         "label": "Governance Framework"
       },
       {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
-      },
-      {
-        "id": "urn:ngm:class:ai-technique",
-        "label": "AI Technique"
+        "id": "urn:ngm:class:risk-assessment",
+        "label": "Risk Assessment"
       }
     ]
   },
@@ -687,8 +693,8 @@
       "label": "EU DAC7"
     },
     {
-      "slug": "identity-verification-system",
-      "label": "Identity Verification System"
+      "slug": "identity-verification",
+      "label": "Identity Verification"
     },
     {
       "slug": "jurisdiction-mapping-service",
@@ -769,5 +775,67 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://www.oecd.org/en/topics/sub-issues/international-standards-on-tax-transparency/tax-transparency-resource-centre.html"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.lookuptax.com/docs/explainers/dac7-compliance"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://taxation-customs.ec.europa.eu/taxation/tax-transparency-cooperation/administrative-co-operation-and-mutual-assistance/directive-administrative-cooperation-dac/dac8_en"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://oecd.org/content/oecd/en/about/news/press-releases/2025/12/international-community-agrees-way-forward-on-global-minimum-tax-package.html"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://www.oecd.org/content/dam/oecd/en/topics/policy-sub-issues/global-minimum-tax/side-by-side-package.pdf"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "http://www.oecd.org/content/dam/oecd/en/events/2026/01/global-minimum-tax--understanding-the-side-by-side-package/presentation-side-by-side-package-webinar-january-2026.pdf"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.oecd.org/en/about/news/announcements/2026/09/global-minimum-tax-inclusive-framework-releases-a-package-to-strengthen-consistency-and-certainty-for-mnes-and-jurisdictions.html"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/news/act-now-864000-sole-traders-and-landlords-face-new-tax-rules-in-two-months"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/guidance/penalties-for-making-tax-digital-for-income-tax"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/guidance/check-if-you-need-to-register-for-digital-services-tax"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.dlapiper.com/en/insights/publications/2026/06/eu-tax-simplification-package"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://taxation-customs.ec.europa.eu/taxation/vat/vat-digital-age-vida_en"
+    }
+  ]
 }

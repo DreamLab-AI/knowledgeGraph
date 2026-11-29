@@ -4,7 +4,7 @@ type: Class
 title: Symbolic AI
 resource: urn:ngm:class:symbolic-ai
 domain: artificial-intelligence
-description: Symbolic AI (Good Old-Fashioned AI, GOFAI) is an approach to artificial intelligence based on explicit symbolic representations of knowledge, logical inference rules, and search algorithms. It underpins expert systems, automated planning, knowledge graphs, and formal reasoning systems, and is currently experiencing a renaissance as a complement to neural approaches in neurosymbolic AI.
+description: Symbolic AI, also called Good Old-Fashioned AI (GOFAI) or classical AI, is the family of artificial intelligence methods that represent problems as human-readable symbols and solve them by applying explicit logic, rules and search. It underlies expert systems, automated theorem proving, planning and ontologies, and it is distinguished from sub-symbolic approaches such as neural networks by its ins
 maturity: established
 quality: 0.72
 is-a:
@@ -36,18 +36,27 @@ contrastsWith:
 bridgesTo:
   - urn:ngm:class:neuro-symbolic-ai
   - urn:ngm:class:knowledge-graph
+  - urn:ngm:class:business-rules-engine
 uses:
   - urn:ngm:class:search-algorithm
   - urn:ngm:class:inference-engine
+  - urn:ngm:class:classical-planning
+  - urn:ngm:class:hierarchical-task-network
 partOf:
   - urn:ngm:class:artificial-intelligence
 relatedTo:
   - urn:ngm:class:bayesian-inference
   - urn:ngm:class:natural-language-processing
   - urn:ngm:class:cognitive-architecture
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:automated-reasoning
+  - urn:ngm:class:commonsense-reasoning
+  - urn:ngm:class:description-logic
+  - urn:ngm:class:large-language-model
+  - urn:ngm:class:fuzzy-logic
+  - urn:ngm:class:semantic-web
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Symbolic AI
 
-Symbolic AI (Good Old-Fashioned AI, GOFAI) is an approach to artificial intelligence based on explicit symbolic representations of knowledge, logical inference rules, and search algorithms. It underpins expert systems, automated planning, knowledge graphs, and formal reasoning systems, and is currently experiencing a renaissance as a complement to neural approaches in neurosymbolic AI.
+Symbolic AI, also called Good Old-Fashioned AI (GOFAI) or classical AI, is the family of artificial intelligence methods that represent problems as human-readable symbols and solve them by applying explicit logic, rules and search. It underlies expert systems, automated theorem proving, planning and ontologies, and it is distinguished from sub-symbolic approaches such as neural networks by its inspectable, rule-governed reasoning.

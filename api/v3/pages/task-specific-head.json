@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A Task-Specific Head is a shallow neural network module appended to a frozen or fine-tuned pre-trained model to adapt its representations for a particular downstream task. Architecturally it may be a single linear projection for classification, start/end span predictors for question answering, or a lightweight decoder for generation; it is randomly initialised and optimised during fine-tuning whilst the shared base model provides task-agnostic representations.",
+  "definition": "A task-specific head is a small neural network module attached to the output of a pre-trained model so that its general-purpose representations can be used for one downstream task, such as classification, token tagging or extractive question answering. The head is usually randomly initialised and trained during fine-tuning, while the shared base model is either frozen or updated more gently. The same base can therefore serve many tasks, each with its own head.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:sc-content-and-assets",
@@ -188,8 +188,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",
@@ -348,5 +348,67 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1810.04805"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://huggingface.co/docs/transformers/v4.53.3/en/training"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://huggingface.co/docs/peft/developer_guides/troubleshooting"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://cdn.openai.com/research-covers/language-unsupervised/language_understanding_paper.pdf"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://huggingface.co/docs/transformers/tasks/question_answering"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://huggingface.co/docs/transformers/en/model_doc/t5"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1703.06870"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/1706.05098"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/1801.06146"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/pdf/1610.01644"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2106.09685"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://huggingface.co/docs/peft/main/task_guides/image_classification_lora"
+    }
+  ]
 }

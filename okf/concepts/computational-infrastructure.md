@@ -14,7 +14,7 @@ hasPart:
   - urn:ngm:class:gpu-computing
   - urn:ngm:class:cloud-infrastructure
   - urn:ngm:class:storage-infrastructure
-  - urn:ngm:class:networking-infrastructure
+  - urn:ngm:class:network-infrastructure
   - urn:ngm:class:data-centre
 requires:
   - urn:ngm:class:cooling-system

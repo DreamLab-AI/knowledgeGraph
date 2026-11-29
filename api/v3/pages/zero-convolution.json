@@ -166,11 +166,6 @@
       "slug": "ai-infrastructure"
     },
     {
-      "id": "urn:ngm:class:machine-learning-discipline-models",
-      "label": "Machine Learning Models",
-      "slug": "machine-learning-discipline-models"
-    },
-    {
       "id": "urn:ngm:class:mathematical-science",
       "label": "Mathematical Science",
       "slug": "mathematical-science"
@@ -356,20 +351,20 @@
         "label": "Zero Initialisation Protocol"
       },
       {
-        "id": "urn:ngm:class:reinforcement-learning",
-        "label": "Reinforcement Learning"
-      },
-      {
         "id": "urn:ngm:class:self-supervised-learning",
         "label": "Self-Supervised Learning"
       },
       {
-        "id": "urn:ngm:class:supervised-learning",
-        "label": "Supervised Learning"
+        "id": "urn:ngm:class:unsupervised-learning",
+        "label": "Unsupervised Learning"
       },
       {
-        "id": "urn:ngm:class:transfer-learning",
-        "label": "Transfer Learning"
+        "id": "urn:ngm:class:reinforcement-learning",
+        "label": "Reinforcement Learning"
+      },
+      {
+        "id": "urn:ngm:class:supervised-learning",
+        "label": "Supervised Learning"
       }
     ],
     "contrastsWith": [
@@ -436,8 +431,8 @@
         "label": "Style Transfer"
       },
       {
-        "id": "urn:ngm:class:content-creation",
-        "label": "Content Creation"
+        "id": "urn:ngm:class:artificial-intelligence",
+        "label": "Artificial Intelligence"
       }
     ],
     "uses": [
@@ -476,10 +471,6 @@
     ],
     "supports": [
       {
-        "id": "urn:ngm:class:animatediff",
-        "label": "AnimateDiff"
-      },
-      {
         "id": "urn:ngm:class:automatic1111",
         "label": "Automatic1111"
       },
@@ -504,8 +495,12 @@
         "label": "SDXL"
       },
       {
-        "id": "urn:ngm:class:decentralized-ai",
-        "label": "Decentralized AI"
+        "id": "urn:ngm:class:temporal-motion-diffusion-adapter",
+        "label": "AnimateDiff"
+      },
+      {
+        "id": "urn:ngm:class:decentralised-ai",
+        "label": "Decentralised Ai"
       }
     ],
     "standardizedBy": [
@@ -522,8 +517,8 @@
         "label": "NIST AI Standards"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -548,8 +543,8 @@
         "label": "Cross-Modal Conditioning"
       },
       {
-        "id": "urn:ngm:class:model-training-pipeline",
-        "label": "Model Training Pipeline"
+        "id": "urn:ngm:class:training-pipeline",
+        "label": "Training Pipeline"
       },
       {
         "id": "urn:ngm:class:artificial-intelligence",
@@ -578,20 +573,12 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:adapter-tuning",
-        "label": "Adapter Tuning"
-      },
-      {
         "id": "urn:ngm:class:canny-edge-detection",
         "label": "Canny Edge Detection"
       },
       {
         "id": "urn:ngm:class:control-net-conditioning",
         "label": "ControlNet Conditioning"
-      },
-      {
-        "id": "urn:ngm:class:controlnet",
-        "label": "ControlNet++"
       },
       {
         "id": "urn:ngm:class:controlnet-xs",
@@ -608,11 +595,23 @@
       {
         "id": "urn:ngm:class:edge-detection",
         "label": "Edge Detection"
+      },
+      {
+        "id": "urn:ngm:class:flux-1",
+        "label": "Flux.1"
+      },
+      {
+        "id": "urn:ngm:class:foundation-model",
+        "label": "Foundation Model"
       }
     ]
   },
   "wikilinks": [],
   "backlinks": [
+    {
+      "slug": "conditional-image-generation",
+      "label": "Conditional Image Generation"
+    },
     {
       "slug": "control-net-conditioning",
       "label": "ControlNet Conditioning"
@@ -620,6 +619,14 @@
     {
       "slug": "control-net",
       "label": "controlnet"
+    },
+    {
+      "slug": "skip-connection-injection",
+      "label": "Skip Connection Injection"
+    },
+    {
+      "slug": "spatial-conditioning",
+      "label": "Spatial Conditioning"
     }
   ],
   "reviewBinding": {

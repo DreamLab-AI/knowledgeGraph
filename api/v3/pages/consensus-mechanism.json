@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A Consensus Mechanism is a Distributed Algorithm enabling a population of independent, potentially adversarial nodes communicating over an unreliable network to agree on a single, totally-ordered sequence of state transitions (a replicated log) such that all honest participants eventually...",
+  "definition": "A consensus mechanism is the set of rules and procedures by which the nodes of a distributed ledger or other replicated system agree that transactions are valid and on a single consistent ordering of them, despite faulty or adversarial participants and without relying on any one trusted party. Families include proof-of-work longest-chain protocols, stake-weighted voting and message-passing Byzantine fault tolerant protocols such as PBFT, Tendermint and HotStuff. Each trades off safety, liveness, throughput, latency and decentralisation under stated assumptions about network synchrony and the fraction of faulty nodes.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:bc-protocol-and-consensus",
@@ -82,6 +82,30 @@
       {
         "id": "urn:ngm:class:view-change",
         "label": "View Change"
+      },
+      {
+        "id": "urn:ngm:class:proof-of-work",
+        "label": "Proof of Work"
+      },
+      {
+        "id": "urn:ngm:class:proof-of-stake",
+        "label": "Proof of Stake"
+      },
+      {
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
+      },
+      {
+        "id": "urn:ngm:class:pbft",
+        "label": "PBFT"
+      },
+      {
+        "id": "urn:ngm:class:tendermint",
+        "label": "Tendermint"
+      },
+      {
+        "id": "urn:ngm:class:delegated-proof-of-stake",
+        "label": "Delegated Proof of Stake"
       }
     ],
     "requires": [
@@ -118,8 +142,12 @@
         "label": "Economic Incentive"
       },
       {
-        "id": "urn:ngm:class:time-synchronisation",
-        "label": "Synchronised Clock"
+        "id": "urn:ngm:class:consensus",
+        "label": "Consensus"
+      },
+      {
+        "id": "urn:ngm:class:fault-tolerance",
+        "label": "Fault Tolerance"
       }
     ],
     "enables": [
@@ -150,6 +178,22 @@
       {
         "id": "urn:ngm:class:censorship-resistance",
         "label": "Censorship Resistance"
+      },
+      {
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
+      },
+      {
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
+      },
+      {
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
+      },
+      {
+        "id": "urn:ngm:class:decentralised-finance",
+        "label": "Decentralised Finance"
       }
     ],
     "dependsOn": [
@@ -180,6 +224,18 @@
       {
         "id": "urn:ngm:class:network-synchrony-model",
         "label": "Network Synchrony Model"
+      },
+      {
+        "id": "urn:ngm:class:cryptography",
+        "label": "Cryptography"
+      },
+      {
+        "id": "urn:ngm:class:digital-signature",
+        "label": "Digital Signature"
+      },
+      {
+        "id": "urn:ngm:class:hash-function",
+        "label": "Hash Function"
       }
     ],
     "implements": [
@@ -212,8 +268,8 @@
         "label": "Nakamoto Consensus"
       },
       {
-        "id": "urn:ngm:class:practical-byzantine-fault-tolerance",
-        "label": "Practical Byzantine Fault Tolerance"
+        "id": "urn:ngm:class:pbft",
+        "label": "PBFT"
       },
       {
         "id": "urn:ngm:class:proof-of-authority",
@@ -230,10 +286,6 @@
       {
         "id": "urn:ngm:class:proof-of-work",
         "label": "Proof Of Work"
-      },
-      {
-        "id": "urn:ngm:class:hedera-hashgraph",
-        "label": "Hashgraph"
       }
     ],
     "contrastsWith": [
@@ -260,12 +312,44 @@
       {
         "id": "urn:ngm:class:coordinator-based-tangle",
         "label": "Coordinator-Based Tangle"
+      },
+      {
+        "id": "urn:ngm:class:leader-election",
+        "label": "Leader Election"
       }
     ],
     "bridgesTo": [
       {
         "id": "urn:ngm:class:coordination-protocol",
         "label": "Coordination Protocol"
+      },
+      {
+        "id": "urn:ngm:class:consensus",
+        "label": "Consensus"
+      },
+      {
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
+      },
+      {
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
+      },
+      {
+        "id": "urn:ngm:class:governance",
+        "label": "Governance"
+      },
+      {
+        "id": "urn:ngm:class:security",
+        "label": "Security"
+      },
+      {
+        "id": "urn:ngm:class:proof-of-stake",
+        "label": "Proof of Stake"
+      },
+      {
+        "id": "urn:ngm:class:tendermint",
+        "label": "Tendermint"
       }
     ],
     "uses": [
@@ -312,11 +396,11 @@
         "label": "Decentralised Finance"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       },
       {
-        "id": "urn:ngm:class:layer-2-solutions",
+        "id": "urn:ngm:class:layer2",
         "label": "Layer 2 Rollups"
       },
       {
@@ -324,12 +408,16 @@
         "label": "Smart Contract Execution"
       },
       {
-        "id": "urn:ngm:class:cross-chain-bridges",
-        "label": "Cross-Chain Bridges"
+        "id": "urn:ngm:class:decentralisation",
+        "label": "Decentralisation"
       },
       {
-        "id": "urn:ngm:class:layer-2-solutions",
-        "label": "Layer 2 Rollups"
+        "id": "urn:ngm:class:immutability",
+        "label": "Immutability"
+      },
+      {
+        "id": "urn:ngm:class:sybil-resistance",
+        "label": "Sybil Resistance"
       }
     ],
     "standardizedBy": [
@@ -356,30 +444,6 @@
       {
         "id": "urn:ngm:class:nist-post-quantum-cryptography",
         "label": "NIST FIPS 204 Post-Quantum"
-      },
-      {
-        "id": "urn:ngm:class:bitcoin-proof-of-work-protocol",
-        "label": "Bitcoin BIPs"
-      },
-      {
-        "id": "urn:ngm:class:ethereum",
-        "label": "Ethereum EIPs"
-      },
-      {
-        "id": "urn:ngm:class:cosmos",
-        "label": "Cosmos ICS Standards"
-      },
-      {
-        "id": "urn:ngm:class:nist-post-quantum-cryptography",
-        "label": "NIST FIPS 204 Post-Quantum"
-      },
-      {
-        "id": "urn:ngm:class:ietf",
-        "label": "IETF RFC 7574 BitTorrent-like Gossip"
-      },
-      {
-        "id": "urn:ngm:class:iso-tc-307-blockchain-standards",
-        "label": "ISO TC 307 Blockchain"
       }
     ],
     "partOf": [],
@@ -413,8 +477,12 @@
         "label": "MEV"
       },
       {
-        "id": "urn:ngm:class:scalability",
-        "label": "Throughput Scalability"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
+      },
+      {
+        "id": "urn:ngm:class:validator-node",
+        "label": "Validator Nodes"
       }
     ]
   },
@@ -435,9 +503,9 @@
       "slug": "distributed-computing"
     },
     {
-      "id": "urn:ngm:class:distributed-systems",
-      "label": "Distributed Systems",
-      "slug": "distributed-systems"
+      "id": "urn:ngm:class:distributed-system",
+      "label": "Distributed System",
+      "slug": "distributed-system"
     },
     {
       "id": "urn:ngm:class:communication-infrastructure",
@@ -453,11 +521,6 @@
       "id": "urn:ngm:class:coordination-systems",
       "label": "Coordination Systems",
       "slug": "coordination-systems"
-    },
-    {
-      "id": "urn:ngm:class:digital-infrastructure",
-      "label": "Digital Infrastructure",
-      "slug": "digital-infrastructure"
     },
     {
       "id": "urn:ngm:class:human-robot-interaction",
@@ -510,11 +573,6 @@
       "slug": "robotics"
     },
     {
-      "id": "urn:ngm:class:roboticsdomain",
-      "label": "RoboticsDomain",
-      "slug": "roboticsdomain"
-    },
-    {
       "id": "urn:ngm:class:ai-research-area",
       "label": "AI Research Area",
       "slug": "ai-research-area"
@@ -528,6 +586,11 @@
       "id": "urn:ngm:class:automation",
       "label": "Automation",
       "slug": "automation"
+    },
+    {
+      "id": "urn:ngm:class:digital-infrastructure",
+      "label": "Digital Infrastructure",
+      "slug": "digital-infrastructure"
     },
     {
       "id": "urn:ngm:class:software-engineering",
@@ -548,16 +611,8 @@
   "inheritedRelations": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:byzantine-fault-tolerance",
-        "label": "Byzantine Fault Tolerance"
-      },
-      {
         "id": "urn:ngm:class:consensus-algorithm",
         "label": "Consensus Algorithm"
-      },
-      {
-        "id": "urn:ngm:class:delegated-proof-of-stake",
-        "label": "Delegated Proof of Stake"
       },
       {
         "id": "urn:ngm:class:finality",
@@ -568,16 +623,24 @@
         "label": "Nakamoto Consensus"
       },
       {
-        "id": "urn:ngm:class:proof-of-stake",
-        "label": "Proof of Stake"
-      },
-      {
-        "id": "urn:ngm:class:proof-of-work",
-        "label": "Proof Of Work"
-      },
-      {
         "id": "urn:ngm:class:pure-proof-of-stake",
         "label": "Pure Proof of Stake"
+      },
+      {
+        "id": "urn:ngm:class:utxo-model",
+        "label": "UTXO Model"
+      },
+      {
+        "id": "urn:ngm:class:contract-net-protocol",
+        "label": "Contract Net Protocol"
+      },
+      {
+        "id": "urn:ngm:class:two-phase-commit",
+        "label": "Two-Phase Commit"
+      },
+      {
+        "id": "urn:ngm:class:log-replication",
+        "label": "Log Replication"
       }
     ],
     "requires": [
@@ -590,35 +653,31 @@
         "label": "Network Transport"
       },
       {
+        "id": "urn:ngm:class:atomic-broadcast",
+        "label": "Atomic Broadcast"
+      },
+      {
         "id": "urn:ngm:class:deterministic-execution",
         "label": "Deterministic Execution"
       },
       {
-        "id": "urn:ngm:class:fault-tolerance",
-        "label": "Fault Tolerance"
-      },
-      {
-        "id": "urn:ngm:class:total-order-broadcast",
-        "label": "Total Order Broadcast"
+        "id": "urn:ngm:class:leader-election",
+        "label": "Leader Election"
       },
       {
         "id": "urn:ngm:class:message-passing",
         "label": "Message Passing"
       },
       {
-        "id": "urn:ngm:class:cryptographic-hash-function",
-        "label": "Cryptographic Hash Function"
+        "id": "urn:ngm:class:quorum",
+        "label": "Quorum"
       },
       {
-        "id": "urn:ngm:class:distributed-consensus",
-        "label": "Distributed Consensus"
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
       }
     ],
     "enables": [
-      {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
-      },
       {
         "id": "urn:ngm:class:immutability",
         "label": "Immutability"
@@ -636,16 +695,20 @@
         "label": "Replicated State Machine"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger",
-        "label": "Distributed Ledger"
-      },
-      {
         "id": "urn:ngm:class:high-availability",
         "label": "High Availability"
       },
       {
         "id": "urn:ngm:class:linearizability",
         "label": "Linearizability"
+      },
+      {
+        "id": "urn:ngm:class:strong-consistency",
+        "label": "Strong Consistency"
+      },
+      {
+        "id": "urn:ngm:class:consensus",
+        "label": "Consensus"
       }
     ],
     "dependsOn": [
@@ -656,6 +719,10 @@
       {
         "id": "urn:ngm:class:formal-specification",
         "label": "Formal Specification"
+      },
+      {
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
       },
       {
         "id": "urn:ngm:class:distributed-system",
@@ -676,10 +743,6 @@
       {
         "id": "urn:ngm:class:two-generals-problem",
         "label": "Two Generals Problem"
-      },
-      {
-        "id": "urn:ngm:class:vector-clocks",
-        "label": "Vector Clocks"
       }
     ],
     "implements": [
@@ -696,16 +759,12 @@
         "label": "Speech Act Theory"
       },
       {
-        "id": "urn:ngm:class:pbft",
-        "label": "PBFT"
-      },
-      {
-        "id": "urn:ngm:class:raft-consensus",
-        "label": "RAFT Consensus"
-      },
-      {
         "id": "urn:ngm:class:viewstamped-replication",
         "label": "Viewstamped Replication"
+      },
+      {
+        "id": "urn:ngm:class:state-machine-replication",
+        "label": "State Machine Replication"
       },
       {
         "id": "urn:ngm:class:communication-infrastructure",
@@ -714,6 +773,10 @@
       {
         "id": "urn:ngm:class:information-architecture",
         "label": "Information Architecture"
+      },
+      {
+        "id": "urn:ngm:class:internet-protocol-suite",
+        "label": "Internet Protocol Suite"
       }
     ],
     "contrastsWith": [
@@ -738,16 +801,16 @@
         "label": "Byzantine Generals Problem"
       },
       {
-        "id": "urn:ngm:class:centralised-computing",
-        "label": "Centralised Computing"
+        "id": "urn:ngm:class:centralised-database",
+        "label": "Centralised Database"
       },
       {
-        "id": "urn:ngm:class:embarrassingly-parallel-batch",
-        "label": "Embarrassingly Parallel Batch"
+        "id": "urn:ngm:class:traditional-financial-system",
+        "label": "Traditional Financial System"
       },
       {
-        "id": "urn:ngm:class:mainframe-computing",
-        "label": "Mainframe Computing"
+        "id": "urn:ngm:class:proprietary-interface",
+        "label": "Proprietary Interface"
       }
     ],
     "bridgesTo": [
@@ -760,28 +823,28 @@
         "label": "Model Context Protocol"
       },
       {
-        "id": "urn:ngm:class:distributed-ai-training",
-        "label": "Distributed AI Training"
+        "id": "urn:ngm:class:distributed-training",
+        "label": "Distributed Training"
       },
       {
         "id": "urn:ngm:class:smart-contract",
         "label": "Smart Contract"
       },
       {
-        "id": "urn:ngm:class:practical-byzantine-fault-tolerance",
-        "label": "Practical Byzantine Fault Tolerance"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:pbft",
+        "label": "PBFT"
+      },
+      {
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:ai-energy-optimisation",
         "label": "AI Energy Optimisation"
-      },
-      {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
       }
     ],
     "uses": [
@@ -814,8 +877,8 @@
         "label": "Raft"
       },
       {
-        "id": "urn:ngm:class:apache-flink",
-        "label": "Apache Flink"
+        "id": "urn:ngm:class:cryptographic-hash",
+        "label": "Cryptographic Hash"
       }
     ],
     "supports": [
@@ -848,14 +911,26 @@
         "label": "Crash Fault Tolerance"
       },
       {
-        "id": "urn:ngm:class:blockchain-consensus",
-        "label": "Blockchain Consensus"
+        "id": "urn:ngm:class:cloud-computing",
+        "label": "Cloud Computing"
       }
     ],
     "standardizedBy": [
       {
         "id": "urn:ngm:class:fipa",
         "label": "FIPA"
+      },
+      {
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
+      },
+      {
+        "id": "urn:ngm:class:ieee",
+        "label": "IEEE"
+      },
+      {
+        "id": "urn:ngm:class:iso",
+        "label": "ISO"
       },
       {
         "id": "urn:ngm:class:apache-software-foundation",
@@ -872,18 +947,6 @@
       {
         "id": "urn:ngm:class:mpi-forum",
         "label": "MPI Forum"
-      },
-      {
-        "id": "urn:ngm:class:open-telemetry",
-        "label": "OpenTelemetry"
-      },
-      {
-        "id": "urn:ngm:class:quic",
-        "label": "IETF QUIC"
-      },
-      {
-        "id": "urn:ngm:class:ieee",
-        "label": "IEEE"
       }
     ],
     "partOf": [
@@ -906,7 +969,7 @@
         "label": "Blockchain Scalability"
       },
       {
-        "id": "urn:ngm:class:raft-consensus",
+        "id": "urn:ngm:class:raft",
         "label": "RAFT Consensus"
       },
       {
@@ -1025,8 +1088,8 @@
       "label": "CFT"
     },
     {
-      "slug": "conflict-free-replicated-data-type",
-      "label": "Conflict-free Replicated Data Type"
+      "slug": "crdt",
+      "label": "CRDT"
     },
     {
       "slug": "consensus-layer",
@@ -1089,8 +1152,8 @@
       "label": "Distributed Algorithm"
     },
     {
-      "slug": "distributed-ledger-technology",
-      "label": "Distributed Ledger Technology"
+      "slug": "distributed-ledger",
+      "label": "Distributed Ledger"
     },
     {
       "slug": "distributed-systems",
@@ -1425,24 +1488,12 @@
       "label": "Censorship Resistance"
     },
     {
-      "slug": "consensus-mechanism",
-      "label": "Consensus Mechanism"
-    },
-    {
-      "slug": "crdt",
-      "label": "CRDT"
-    },
-    {
       "slug": "cryptographic-hash",
       "label": "Cryptographic Hash"
     },
     {
       "slug": "digital-signature",
       "label": "Digital Signature"
-    },
-    {
-      "slug": "distributed-ledger",
-      "label": "Distributed Ledger"
     },
     {
       "slug": "finality",
@@ -1473,10 +1524,6 @@
       "label": "Peer-to-Peer Network"
     },
     {
-      "slug": "practical-byzantine-fault-tolerance",
-      "label": "Practical Byzantine Fault Tolerance"
-    },
-    {
       "slug": "proof-of-authority",
       "label": "Proof-of-Authority"
     },
@@ -1503,6 +1550,10 @@
     {
       "slug": "state-machine-replication",
       "label": "State Machine Replication"
+    },
+    {
+      "slug": "consensus",
+      "label": "Consensus"
     }
   ],
   "backlinks": [
@@ -1519,16 +1570,8 @@
       "label": "Bitcoin Mining"
     },
     {
-      "slug": "bitcoin-mining",
-      "label": "Bitcoin Mining"
-    },
-    {
       "slug": "bitcoin-technical-overview",
       "label": "Bitcoin Technical Overview"
-    },
-    {
-      "slug": "blockchain-application",
-      "label": "Blockchain Application"
     },
     {
       "slug": "blockchain-energy-consumption",
@@ -1575,8 +1618,8 @@
       "label": "Collective Intelligence System"
     },
     {
-      "slug": "community-governance-model",
-      "label": "Community Governance Model"
+      "slug": "community-governance",
+      "label": "Community Governance"
     },
     {
       "slug": "cross-chain-bridge",
@@ -1591,8 +1634,12 @@
       "label": "Cryptocurrency"
     },
     {
-      "slug": "decentralized-exchange-dex",
-      "label": "Decentralized Exchange (DEX)"
+      "slug": "decentralised-application",
+      "label": "Decentralised Application"
+    },
+    {
+      "slug": "decentralised-exchange",
+      "label": "Decentralised Exchange"
     },
     {
       "slug": "deterministic-finality",
@@ -1611,8 +1658,8 @@
       "label": "Distributed Protocol"
     },
     {
-      "slug": "enterprise-blockchain-architecture",
-      "label": "Enterprise Blockchain Architecture"
+      "slug": "enterprise-blockchain",
+      "label": "Enterprise Blockchain"
     },
     {
       "slug": "fault-tolerance-system",
@@ -1621,6 +1668,10 @@
     {
       "slug": "fault-tolerance",
       "label": "Fault Tolerance"
+    },
+    {
+      "slug": "finality",
+      "label": "Finality"
     },
     {
       "slug": "green-blockchain-initiatives",
@@ -1667,10 +1718,6 @@
       "label": "Proof Of Work"
     },
     {
-      "slug": "proof-of-work",
-      "label": "Proof Of Work"
-    },
-    {
       "slug": "proof-based-consensus",
       "label": "Proof-Based Consensus"
     },
@@ -1703,10 +1750,6 @@
       "label": "Tokenization"
     },
     {
-      "slug": "transaction-finality",
-      "label": "Transaction Finality"
-    },
-    {
       "slug": "transaction-standard",
       "label": "Transaction Standard"
     },
@@ -1727,5 +1770,207 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "iso-22739-2024",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/82208.html"
+    },
+    {
+      "id": "nist-ir-8202",
+      "rel": "reference",
+      "resource": "https://nvlpubs.nist.gov/nistpubs/ir/2018/NIST.IR.8202.pdf"
+    },
+    {
+      "id": "wikipedia-byzantine-fault",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Byzantine_fault"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/359545.359563"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://lamport.azurewebsites.net/pubs/byz.pdf"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/322186.322188"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://groups.csail.mit.edu/tds/papers/Lynch/jacm85.pdf"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/42282.42283"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/564585.564601"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://stellar.org/papers/stellar-consensus-protocol.pdf"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2003.03052"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/62546.62549"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://lamport.azurewebsites.net/pubs/lamport-paxos.pdf"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://raft.github.io/raft.pdf"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://ieeexplore.ieee.org/document/5958223"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/2517349.2517350"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://pmg.csail.mit.edu/papers/osdi99.pdf"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1807.04938"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1803.05069"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://eprint.iacr.org/2023/397"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://bitcoin.org/bitcoin.pdf"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1402.2009"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://eprint.iacr.org/2013/881"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://eprint.iacr.org/2018/104"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://eprint.iacr.org/2016/889"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/3132747.3132757"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1710.09437"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1906.08936"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2201.05677"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2310.14821"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://www.sui.io/blog/mysticeti-v2-sui-consensus.md"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://ethereum.org/roadmap/"
+    },
+    {
+      "id": "32",
+      "rel": "reference",
+      "resource": "https://ethereum.org/roadmap/pectra/"
+    },
+    {
+      "id": "33",
+      "rel": "standard",
+      "resource": "https://eips.ethereum.org/EIPS/eip-7594"
+    },
+    {
+      "id": "34",
+      "rel": "reference",
+      "resource": "https://ethereum.org/roadmap/fusaka/"
+    },
+    {
+      "id": "35",
+      "rel": "reference",
+      "resource": "https://blog.ethereum.org/en/2026/02/18/protocol-priorities-update-2026"
+    },
+    {
+      "id": "36",
+      "rel": "reference",
+      "resource": "https://github.com/solana-foundation/solana-com/blob/main/apps/media/content/upgrades/alpenglow.mdx"
+    },
+    {
+      "id": "37",
+      "rel": "standard",
+      "resource": "https://csrc.nist.gov/pubs/fips/204/final"
+    },
+    {
+      "id": "38",
+      "rel": "reference",
+      "resource": "https://ethereum.org/roadmap/security/quantum-resistance/"
+    },
+    {
+      "id": "39",
+      "rel": "reference",
+      "resource": "https://blog.ethereum.org/2026/11/23/pqai-0"
+    }
+  ]
 }

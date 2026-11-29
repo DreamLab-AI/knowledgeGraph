@@ -17,7 +17,6 @@ requires:
   - urn:ngm:class:map
 enables:
   - urn:ngm:class:localisation
-  - urn:ngm:class:localisation
   - urn:ngm:class:kidnapped-robot-problem
 contrastsWith:
   - urn:ngm:class:kalman-filter

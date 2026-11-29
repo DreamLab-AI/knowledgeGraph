@@ -4,7 +4,7 @@ type: Class
 title: Low Latency
 resource: urn:ngm:class:low-latency
 domain: infrastructure
-description: "Low latency is an engineering design property characterising systems in which the elapsed time between an input event and the corresponding system response is minimised to meet real-time interaction requirements. It is a cross-cutting concern spanning network topology, compute placement, operating-system scheduling, memory hierarchy, and hardware design. Achievable thresholds are domain-dependent "
+description: Low latency is the engineering property of a system in which the elapsed time between an input event and the corresponding response is kept small enough to meet a stated time budget. It spans network design, compute placement, operating-system scheduling and hardware, and is judged by tail behaviour as well as averages. Acceptable delay varies by orders of magnitude, from microseconds in accelerat
 maturity: mature
 quality: 0.74
 is-a:
@@ -15,12 +15,11 @@ requires:
   - urn:ngm:class:real-time-operating-system
 enables:
   - urn:ngm:class:real-time
-  - urn:ngm:class:real-time-ai-inference
+  - urn:ngm:class:real-time-inference
   - urn:ngm:class:extended-reality-xr
   - urn:ngm:class:high-frequency-trading
   - urn:ngm:class:robotics
   - urn:ngm:class:industrial-automation
-  - urn:ngm:class:robotics
   - urn:ngm:class:industrial-automation
 dependsOn:
   - urn:ngm:class:network-latency
@@ -48,9 +47,9 @@ relatedTo:
   - urn:ngm:class:web-rtc
   - urn:ngm:class:content-delivery-network
   - urn:ngm:class:network-slicing
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:48:39Z"}
 ---
 
 # Low Latency
 
-Low latency is an engineering design property characterising systems in which the elapsed time between an input event and the corresponding system response is minimised to meet real-time interaction requirements. It is a cross-cutting concern spanning network topology, compute placement, operating-system scheduling, memory hierarchy, and hardware design. Achievable thresholds are domain-dependent — sub-100 µs in high-frequency trading, under 20 ms for vestibulo-ocular reflex alignment in extended-reality headsets, and under 150 ms for interactive video — and are reached through a combination of edge computing, kernel-bypass networking, hardware acceleration, and optimised serialisation. As a foundational property of distributed infrastructure, low latency is a prerequisite for real-time AI inference, immersive spatial computing, autonomous robotics, and ultra-reliable industrial control.
+Low latency is the engineering property of a system in which the elapsed time between an input event and the corresponding response is kept small enough to meet a stated time budget. It spans network design, compute placement, operating-system scheduling and hardware, and is judged by tail behaviour as well as averages. Acceptable delay varies by orders of magnitude, from microseconds in accelerator interconnects to tens of milliseconds in immersive headsets.

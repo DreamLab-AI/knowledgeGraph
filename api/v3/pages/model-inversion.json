@@ -62,8 +62,8 @@
         "label": "Membership Inference"
       },
       {
-        "id": "urn:ngm:class:adversarial-attacks",
-        "label": "Adversarial Attacks"
+        "id": "urn:ngm:class:adversarial-attack",
+        "label": "Adversarial Attack"
       }
     ]
   },
@@ -174,10 +174,6 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
       },
@@ -201,8 +197,8 @@
       "label": "RGB"
     },
     {
-      "slug": "agents",
-      "label": "agents"
+      "slug": "agent",
+      "label": "Agent"
     },
     {
       "slug": "artificial-intelligence",
@@ -215,16 +211,12 @@
     {
       "slug": "death-of-the-internet",
       "label": "Death of the Internet"
-    },
-    {
-      "slug": "nostr-protocol",
-      "label": "Nostr protocol"
     }
   ],
   "backlinks": [
     {
-      "slug": "ai-risks",
-      "label": "AI Risks"
+      "slug": "ai-risk",
+      "label": "AI Risk"
     },
     {
       "slug": "data-breach",

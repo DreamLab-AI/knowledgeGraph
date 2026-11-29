@@ -40,18 +40,14 @@
         "label": "Load Balancing"
       },
       {
-        "id": "urn:ngm:class:horizontal-scalability",
-        "label": "Horizontal Scaling"
-      },
-      {
         "id": "urn:ngm:class:vertical-scaling",
         "label": "Vertical Scaling"
       }
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:data-partitioning",
@@ -113,8 +109,8 @@
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:kubernetes",
@@ -135,16 +131,16 @@
     ],
     "supports": [
       {
-        "id": "urn:ngm:class:cloud-native-architecture",
-        "label": "Cloud-Native Architecture"
+        "id": "urn:ngm:class:cloud-native",
+        "label": "Cloud Native"
       },
       {
         "id": "urn:ngm:class:edge-computing",
         "label": "Edge Computing"
       },
       {
-        "id": "urn:ngm:class:ai-inference",
-        "label": "AI Inference"
+        "id": "urn:ngm:class:inference",
+        "label": "Inference"
       }
     ],
     "standardizedBy": [],
@@ -219,8 +215,8 @@
         "label": "DevOps"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:programming-language",
@@ -279,12 +275,12 @@
         "label": "API Gateway"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:platform-engineering",
@@ -375,6 +371,10 @@
       {
         "id": "urn:ngm:class:type-theory",
         "label": "Type Theory"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -413,8 +413,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -463,6 +463,10 @@
       "label": "Algorithm Layer"
     },
     {
+      "slug": "availability",
+      "label": "Availability"
+    },
+    {
       "slug": "batch-inference",
       "label": "Batch Inference"
     },
@@ -499,12 +503,16 @@
       "label": "Infrastructure Layer"
     },
     {
-      "slug": "layer-2-networks",
-      "label": "Layer 2 Networks"
+      "slug": "layer-2",
+      "label": "Layer 2"
     },
     {
       "slug": "load-balancer",
       "label": "Load Balancer"
+    },
+    {
+      "slug": "mainframe-computing",
+      "label": "Mainframe Computing"
     },
     {
       "slug": "private-blockchain",
@@ -523,8 +531,8 @@
       "label": "Starknet"
     },
     {
-      "slug": "variational-autoencoders",
-      "label": "Variational Autoencoders"
+      "slug": "variational-autoencoder",
+      "label": "Variational Autoencoder"
     },
     {
       "slug": "vercel",

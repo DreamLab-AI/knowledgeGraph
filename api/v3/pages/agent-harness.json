@@ -4,18 +4,18 @@
   "slug": "agent-harness",
   "public": true,
   "classIri": "urn:ngm:class:agent-harness",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A runtime framework that turns model inference into agent action by managing the tool-call loop, approval gates, context routing, execution lifecycle, and failure recovery \u2014 the model thinks, the harness decides what that thinking is allowed to touch.",
+  "definition": "An agent harness is the runtime layer wrapped around a language model that turns its text output into governed action. It runs the tool-calling loop, manages what enters the context window, enforces permissions and approval gates, persists state, records telemetry and handles failure. The model proposes; the harness decides what a proposal may touch and what happens next. Harness design is distinct from both the model and the infrastructure beneath it.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-infrastructure",
@@ -30,8 +30,8 @@
       "label": "Autonomous Agent"
     },
     {
-      "id": "urn:ngm:class:ai-agent-system",
-      "label": "AI Agent System"
+      "id": "urn:ngm:class:ai-agent",
+      "label": "AI Agent"
     }
   ],
   "entityType": "Class",
@@ -124,7 +124,7 @@
         "label": "Software Engineering Automation"
       },
       {
-        "id": "urn:ngm:class:multi-agent-systems",
+        "id": "urn:ngm:class:multi-agent-system",
         "label": "Multi-Agent Systems"
       },
       {
@@ -162,8 +162,8 @@
         "label": "Credential Management"
       },
       {
-        "id": "urn:ngm:class:sandboxed-code-execution",
-        "label": "Sandboxed Code Execution"
+        "id": "urn:ngm:class:sandboxed-execution",
+        "label": "Sandboxed Execution"
       },
       {
         "id": "urn:ngm:class:agent-memory",
@@ -225,8 +225,8 @@
         "label": "Rate Limiting"
       },
       {
-        "id": "urn:ngm:class:sandboxed-code-execution",
-        "label": "Sandboxed Code Execution"
+        "id": "urn:ngm:class:sandboxed-execution",
+        "label": "Sandboxed Execution"
       },
       {
         "id": "urn:ngm:class:agent-memory",
@@ -296,10 +296,6 @@
         "label": "Agent Runtime"
       },
       {
-        "id": "urn:ngm:class:agentic-ai",
-        "label": "Agentic AI"
-      },
-      {
         "id": "urn:ngm:class:prompt-injection",
         "label": "Prompt Injection"
       },
@@ -318,6 +314,14 @@
       {
         "id": "urn:ngm:class:aws-bedrock-agentcore",
         "label": "AWS Bedrock AgentCore"
+      },
+      {
+        "id": "urn:ngm:class:model",
+        "label": "Model"
+      },
+      {
+        "id": "urn:ngm:class:large-language-model",
+        "label": "Large Language Model"
       }
     ]
   },
@@ -333,19 +337,9 @@
       "slug": "agent-based-modelling"
     },
     {
-      "id": "urn:ngm:class:ai-agents",
-      "label": "AI Agents",
-      "slug": "ai-agents"
-    },
-    {
       "id": "urn:ngm:class:ai-application",
       "label": "AI Application",
       "slug": "ai-application"
-    },
-    {
-      "id": "urn:ngm:class:artificial-intelligence-core",
-      "label": "Artificial Intelligence Core",
-      "slug": "artificial-intelligence-core"
     },
     {
       "id": "urn:ngm:class:cat-ai-infrastructure",
@@ -361,6 +355,11 @@
       "id": "urn:ngm:class:digital-infrastructure",
       "label": "Digital Infrastructure",
       "slug": "digital-infrastructure"
+    },
+    {
+      "id": "urn:ngm:class:goal-directed-system",
+      "label": "Goal-Directed System",
+      "slug": "goal-directed-system"
     },
     {
       "id": "urn:ngm:class:sc-platform-and-environment",
@@ -383,19 +382,9 @@
       "slug": "ai-research-area"
     },
     {
-      "id": "urn:ngm:class:ai-technique",
-      "label": "AI Technique",
-      "slug": "ai-technique"
-    },
-    {
       "id": "urn:ngm:class:artificial-intelligence",
       "label": "Artificial Intelligence",
       "slug": "artificial-intelligence"
-    },
-    {
-      "id": "urn:ngm:class:complex-systems-science",
-      "label": "Complex Systems Science",
-      "slug": "complex-systems-science"
     },
     {
       "id": "urn:ngm:class:complexity-science",
@@ -406,11 +395,6 @@
       "id": "urn:ngm:class:computational-modelling",
       "label": "Computational Modelling",
       "slug": "computational-modelling"
-    },
-    {
-      "id": "urn:ngm:class:goal-directed-system",
-      "label": "Goal-Directed System",
-      "slug": "goal-directed-system"
     },
     {
       "id": "urn:ngm:class:infra-computing-and-cloud",
@@ -456,6 +440,16 @@
       "id": "urn:ngm:class:scientific-discovery",
       "label": "Scientific Discovery",
       "slug": "scientific-discovery"
+    },
+    {
+      "id": "urn:ngm:class:ai-technique",
+      "label": "AI Technique",
+      "slug": "ai-technique"
+    },
+    {
+      "id": "urn:ngm:class:artificial-intelligence-core",
+      "label": "Artificial Intelligence Core",
+      "slug": "artificial-intelligence-core"
     }
   ],
   "inheritedRelations": {
@@ -553,12 +547,12 @@
         "label": "AI Agent Payments"
       },
       {
-        "id": "urn:ngm:class:multi-agent-system",
-        "label": "Multi-Agent System"
-      },
-      {
         "id": "urn:ngm:class:workflow-automation",
         "label": "Workflow Automation"
+      },
+      {
+        "id": "urn:ngm:class:autonomous-behavior",
+        "label": "Autonomous Behavior"
       }
     ],
     "dependsOn": [
@@ -613,6 +607,10 @@
         "label": "Autonomous Behavior"
       },
       {
+        "id": "urn:ngm:class:belief-desire-intention",
+        "label": "Belief-Desire-Intention"
+      },
+      {
         "id": "urn:ngm:class:decision-making",
         "label": "Decision Making"
       },
@@ -623,10 +621,6 @@
       {
         "id": "urn:ngm:class:meta-learning",
         "label": "Meta-Learning"
-      },
-      {
-        "id": "urn:ngm:class:planning-algorithm",
-        "label": "Planning Algorithm"
       }
     ],
     "contrastsWith": [
@@ -651,16 +645,16 @@
         "label": "Single-Turn Inference"
       },
       {
-        "id": "urn:ngm:class:discrete-event-simulation",
-        "label": "Discrete Event Simulation"
+        "id": "urn:ngm:class:chatbot",
+        "label": "Chatbot"
       },
       {
-        "id": "urn:ngm:class:equation-based-modelling",
-        "label": "Equation-Based Modelling"
+        "id": "urn:ngm:class:rule-based-systems",
+        "label": "Rule-Based System"
       },
       {
-        "id": "urn:ngm:class:system-dynamics",
-        "label": "System Dynamics"
+        "id": "urn:ngm:class:single-agent-system",
+        "label": "Single-Agent System"
       }
     ],
     "bridgesTo": [
@@ -693,8 +687,8 @@
         "label": "Autonomous Robot"
       },
       {
-        "id": "urn:ngm:class:algorithmic-trading",
-        "label": "Algorithmic Trading"
+        "id": "urn:ngm:class:reinforcement-learning",
+        "label": "Reinforcement Learning"
       }
     ],
     "uses": [
@@ -749,20 +743,20 @@
         "label": "Prompt Injection"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:explainability",
+        "label": "Explainability"
       },
       {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
-        "id": "urn:ngm:class:economic-model",
-        "label": "Economic Model"
+        "id": "urn:ngm:class:customer-service-automation",
+        "label": "Customer Service Automation"
       },
       {
-        "id": "urn:ngm:class:epidemiological-modelling",
-        "label": "Epidemiological Modelling"
+        "id": "urn:ngm:class:drug-discovery",
+        "label": "Drug Discovery"
       }
     ],
     "standardizedBy": [
@@ -779,8 +773,16 @@
         "label": "Agent Communication Protocol"
       },
       {
-        "id": "urn:ngm:class:alan-turing-institute",
-        "label": "Alan Turing Institute"
+        "id": "urn:ngm:class:agent2-agent-protocol",
+        "label": "Agent2Agent Protocol"
+      },
+      {
+        "id": "urn:ngm:class:fipa-acl-2002",
+        "label": "FIPA-ACL (2002)"
+      },
+      {
+        "id": "urn:ngm:class:owasp-llm-top-10-2025",
+        "label": "OWASP LLM Top 10 2025"
       },
       {
         "id": "urn:ngm:class:darpa-xai-programme",
@@ -789,14 +791,6 @@
       {
         "id": "urn:ngm:class:ieee-p7001",
         "label": "IEEE P7001"
-      },
-      {
-        "id": "urn:ngm:class:cloud-native-computing-foundation",
-        "label": "Cloud Native Computing Foundation"
-      },
-      {
-        "id": "urn:ngm:class:ieee",
-        "label": "IEEE"
       }
     ],
     "partOf": [
@@ -821,12 +815,12 @@
         "label": "Artificial Intelligence"
       },
       {
-        "id": "urn:ngm:class:complex-systems-science",
-        "label": "Complex Systems Science"
-      },
-      {
         "id": "urn:ngm:class:complexity-science",
         "label": "Complexity Science"
+      },
+      {
+        "id": "urn:ngm:class:computational-intelligence",
+        "label": "Computational Intelligence"
       },
       {
         "id": "urn:ngm:class:computational-social-science",
@@ -859,12 +853,12 @@
         "label": "AI Agent Payments"
       },
       {
-        "id": "urn:ngm:class:ai-agents",
-        "label": "AI Agents"
-      },
-      {
         "id": "urn:ngm:class:ai-alignment",
         "label": "AI Alignment"
+      },
+      {
+        "id": "urn:ngm:class:ai-system",
+        "label": "AI System"
       }
     ]
   },
@@ -950,8 +944,8 @@
       "label": "Prompt Injection"
     },
     {
-      "slug": "sandboxed-code-execution",
-      "label": "Sandboxed Code Execution"
+      "slug": "sandboxed-execution",
+      "label": "Sandboxed Execution"
     },
     {
       "slug": "agent-memory",
@@ -1038,10 +1032,6 @@
       "label": "EU AI Act"
     },
     {
-      "slug": "multi-agent-systems",
-      "label": "Multi-Agent Systems"
-    },
-    {
       "slug": "ai-technique",
       "label": "AI-GroundedDomain"
     },
@@ -1072,6 +1062,10 @@
       "label": "Agent Memory Layers"
     },
     {
+      "slug": "credential-management",
+      "label": "Credential Management"
+    },
+    {
       "slug": "external-ai-harness",
       "label": "External AI Harness"
     },
@@ -1088,8 +1082,8 @@
       "label": "Internal AI Harness"
     },
     {
-      "slug": "llm-application-frameworks",
-      "label": "LLM Application Frameworks"
+      "slug": "llm-application-framework",
+      "label": "LLM Application Framework"
     },
     {
       "slug": "multi-agent-orchestration-frameworks",
@@ -1104,6 +1098,10 @@
       "label": "Progressive Disclosure Harnesses"
     },
     {
+      "slug": "state-persistence",
+      "label": "State Persistence"
+    },
+    {
       "slug": "terminal-coding-agents",
       "label": "Terminal Coding Agents"
     }
@@ -1112,5 +1110,87 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2604.08224"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2603.05344v1"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2210.03629"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://modelcontextprotocol.io/"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://github.com/open-telemetry/semantic-conventions-genai/blob/main/docs/gen-ai/gen-ai-agent-spans.md"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "http://openai.com/index/harness-engineering/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://devblogs.microsoft.com/agent-framework/microsoft-agent-framework-at-build-2026-announce/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://devblogs.microsoft.com/agent-framework/the-microsoft-agent-framework-harness-is-now-released/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2603.25723"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.linuxfoundation.org/press/linux-foundation-announces-the-formation-of-the-Agentic-ai-foundation"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://blog.modelcontextprotocol.io/posts/2025-12-09-mcp-joins-agentic-ai-foundation/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.linuxfoundation.org/press/agentic-ai-foundation-announces-four-new-projects-agent-skills-open-responses-openenv-and-opensandbox"
+    },
+    {
+      "id": "13",
+      "rel": "standard",
+      "resource": "https://owasp.github.io/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2510.11977"
+    },
+    {
+      "id": "15",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "16",
+      "rel": "standard",
+      "resource": "https://www.europarl.europa.eu/legislative-train/spotlight-Simplification%202024-2029/file-digital-omnibus-on-ai"
+    }
+  ]
 }

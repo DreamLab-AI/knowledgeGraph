@@ -26,7 +26,6 @@ enables:
   - urn:ngm:class:exchange-rate-stability
 contrastsWith:
   - urn:ngm:class:decentralised-finance
-  - urn:ngm:class:decentralised-finance
   - urn:ngm:class:world-bank
   - urn:ngm:class:brics-payment-system
 bridgesTo:
@@ -34,7 +33,6 @@ bridgesTo:
   - urn:ngm:class:finternet
   - urn:ngm:class:central-bank-digital-currency
   - urn:ngm:class:digital-currency-multilateral-platform
-  - urn:ngm:class:central-bank-digital-currency
 uses:
   - urn:ngm:class:monetary-policy
 supports:
@@ -49,8 +47,8 @@ relatedTo:
   - urn:ngm:class:central-bank
   - urn:ngm:class:fiat-currency
   - urn:ngm:class:financial-stability
-  - urn:ngm:class:bis
-  - urn:ngm:class:fsb
+  - urn:ngm:class:bank-for-international-settlements
+  - urn:ngm:class:financial-stability-board
   - urn:ngm:class:world-trade-organization
   - urn:ngm:class:g20
   - urn:ngm:class:intergovernmental-organisation

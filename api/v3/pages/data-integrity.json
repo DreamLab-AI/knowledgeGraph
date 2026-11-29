@@ -61,7 +61,7 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:acid-transactions",
+        "id": "urn:ngm:class:acid-properties",
         "label": "ACID Transactions"
       },
       {
@@ -360,6 +360,10 @@
       {
         "id": "urn:ngm:class:statistical-process-control",
         "label": "Statistical Process Control"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -414,8 +418,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -466,6 +470,10 @@
       "label": "Consensus Algorithm"
     },
     {
+      "slug": "consistency-protocols",
+      "label": "Consistency Protocols"
+    },
+    {
       "slug": "cryptographic-hash",
       "label": "Cryptographic Hash"
     },
@@ -478,12 +486,12 @@
       "label": "Cyber Security and Cryptography"
     },
     {
-      "slug": "digital-forensics-framework",
-      "label": "Digital Forensics Framework"
+      "slug": "digital-forensics",
+      "label": "Digital Forensics"
     },
     {
-      "slug": "digital-signatures",
-      "label": "Digital Signatures"
+      "slug": "digital-signature",
+      "label": "Digital Signature"
     },
     {
       "slug": "hash-function",

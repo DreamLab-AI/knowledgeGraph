@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Research Institution
 resource: urn:ngm:class:research-institution
-domain: ai
+domain: artificial-intelligence
 description: A research institution is an organisation whose primary mission is the systematic production of new knowledge through investigation, experimentation and scholarship. It encompasses universities, dedicated research laboratories, government agencies and independent institutes that employ researchers, secure funding, and disseminate findings via peer-reviewed publication. Research institutions provid
 maturity: established
 quality: 0.62

@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Delegate Democracy (also known as liquid democracy, delegative democracy, or proxy democracy) is a hybrid political and organisational governance model \u2014 formalised in modern computer-mediated form by Bryan Ford in his 2002 paper Delegative Democracy (Yale, later Swiss EPFL) and intellectuall...",
+  "definition": "Delegate democracy, also called liquid democracy or delegative democracy, is a collective decision procedure in which every member keeps the right to vote directly on any question but may instead assign that vote to a trusted proxy, who may in turn pass it on. Delegations can be revoked at any time and, in full implementations, can differ by topic. It sits between direct and representative democracy and is used by political parties, civic platforms and blockchain-based organisations.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:bc-governance-and-regulation",
@@ -68,18 +68,6 @@
         "label": "Delegator"
       },
       {
-        "id": "urn:ngm:class:checkpoints",
-        "label": "Voting Power Checkpoints"
-      },
-      {
-        "id": "urn:ngm:class:vote-delegation",
-        "label": "Transitive Re-delegation"
-      },
-      {
-        "id": "urn:ngm:class:revocation-mechanism",
-        "label": "Instant Revocation"
-      },
-      {
         "id": "urn:ngm:class:domain-specific-delegation",
         "label": "Domain Specific Delegation"
       },
@@ -90,8 +78,8 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:quorum-mechanism",
-        "label": "Quorum Mechanism"
+        "id": "urn:ngm:class:quorum",
+        "label": "Quorum"
       },
       {
         "id": "urn:ngm:class:proposal-system",
@@ -122,14 +110,6 @@
       {
         "id": "urn:ngm:class:expert-aggregation",
         "label": "Expert Aggregation"
-      },
-      {
-        "id": "urn:ngm:class:vote-delegation",
-        "label": "Rational Delegation"
-      },
-      {
-        "id": "urn:ngm:class:accountability",
-        "label": "Continuous Accountability"
       },
       {
         "id": "urn:ngm:class:specialised-governance-domains",
@@ -238,28 +218,8 @@
         "label": "Tally Frontend"
       },
       {
-        "id": "urn:ngm:class:erc20-votes-standard",
-        "label": "ERC20Votes Extension"
-      },
-      {
-        "id": "urn:ngm:class:compound-governor-bravo",
-        "label": "Compound Bravo Governance"
-      },
-      {
-        "id": "urn:ngm:class:snapshot-off-chain-voting",
-        "label": "Snapshot Off-Chain Signed Voting"
-      },
-      {
-        "id": "urn:ngm:class:tally",
-        "label": "Tally Frontend"
-      },
-      {
         "id": "urn:ngm:class:karma-delegate-analytics",
         "label": "Karma Delegate Analytics"
-      },
-      {
-        "id": "urn:ngm:class:project-agora",
-        "label": "Agora Forum"
       },
       {
         "id": "urn:ngm:class:liquidfeedback-platform",
@@ -292,10 +252,6 @@
         "label": "Public Goods Funding"
       },
       {
-        "id": "urn:ngm:class:decentralised-autonomous-organisation",
-        "label": "DAO Operations"
-      },
-      {
         "id": "urn:ngm:class:subsidiarity",
         "label": "Subsidiarity"
       }
@@ -320,14 +276,6 @@
       {
         "id": "urn:ngm:class:erc-712-typed-structured-data-signing",
         "label": "ERC-712 Typed Structured Data Signing"
-      },
-      {
-        "id": "urn:ngm:class:compound-governor-bravo",
-        "label": "Compound Governor Bravo Reference Implementation"
-      },
-      {
-        "id": "urn:ngm:class:snapshot",
-        "label": "Snapshot Strategy Specification"
       }
     ],
     "partOf": [],
@@ -365,20 +313,8 @@
         "label": "Uniswap Governance"
       },
       {
-        "id": "urn:ngm:class:compound-governor-bravo",
-        "label": "Compound Bravo"
-      },
-      {
-        "id": "urn:ngm:class:optimism-collective",
-        "label": "Optimism Citizens House"
-      },
-      {
         "id": "urn:ngm:class:optimism-token-house",
         "label": "Optimism Token House"
-      },
-      {
-        "id": "urn:ngm:class:aragon",
-        "label": "Aragon Court"
       },
       {
         "id": "urn:ngm:class:liquidfeedback",
@@ -472,9 +408,9 @@
       "slug": "complexity-science"
     },
     {
-      "id": "urn:ngm:class:distributed-systems",
-      "label": "Distributed Systems",
-      "slug": "distributed-systems"
+      "id": "urn:ngm:class:distributed-system",
+      "label": "Distributed System",
+      "slug": "distributed-system"
     },
     {
       "id": "urn:ngm:class:governance",
@@ -512,9 +448,9 @@
       "slug": "coordination-mechanisms"
     },
     {
-      "id": "urn:ngm:class:digital-infrastructure",
-      "label": "Digital Infrastructure",
-      "slug": "digital-infrastructure"
+      "id": "urn:ngm:class:infra-computing-and-cloud",
+      "label": "Computing and Cloud",
+      "slug": "infra-computing-and-cloud"
     },
     {
       "id": "urn:ngm:class:infra-legal-and-regulatory",
@@ -540,11 +476,6 @@
       "id": "urn:ngm:class:computing-infrastructure",
       "label": "Computing Infrastructure",
       "slug": "computing-infrastructure"
-    },
-    {
-      "id": "urn:ngm:class:infra-computing-and-cloud",
-      "label": "Computing and Cloud",
-      "slug": "infra-computing-and-cloud"
     },
     {
       "id": "urn:ngm:class:infrastructure",
@@ -701,12 +632,12 @@
         "label": "Distributed Ledger"
       },
       {
-        "id": "urn:ngm:class:legitimacy",
-        "label": "Legitimacy"
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
       },
       {
-        "id": "urn:ngm:class:social-contract",
-        "label": "Social Contract"
+        "id": "urn:ngm:class:coordination-mechanisms",
+        "label": "Coordination Mechanism"
       }
     ],
     "implements": [
@@ -715,32 +646,32 @@
         "label": "Liquid Democracy"
       },
       {
-        "id": "urn:ngm:class:dao-governance",
-        "label": "DAO Governance"
-      },
-      {
-        "id": "urn:ngm:class:decentralisation",
-        "label": "Decentralisation"
+        "id": "urn:ngm:class:autonomous-governance",
+        "label": "Autonomous Governance"
       },
       {
         "id": "urn:ngm:class:conviction-voting",
         "label": "Conviction Voting"
       },
       {
-        "id": "urn:ngm:class:decentralised-autonomous-organisation",
-        "label": "Decentralised Autonomous Organisation"
+        "id": "urn:ngm:class:dao-governance-standards",
+        "label": "DAO Governance Standards"
+      },
+      {
+        "id": "urn:ngm:class:distributed-governance",
+        "label": "Distributed Governance"
       },
       {
         "id": "urn:ngm:class:futarchy",
         "label": "Futarchy"
       },
       {
-        "id": "urn:ngm:class:holographic-consensus",
-        "label": "Holographic Consensus"
+        "id": "urn:ngm:class:polycentric-governance",
+        "label": "Polycentric Governance"
       },
       {
-        "id": "urn:ngm:class:optimistic-governance",
-        "label": "Optimistic Governance"
+        "id": "urn:ngm:class:dao-governance",
+        "label": "DAO Governance"
       }
     ],
     "contrastsWith": [
@@ -761,20 +692,20 @@
         "label": "Corporate Board Governance"
       },
       {
-        "id": "urn:ngm:class:centralised-control",
-        "label": "Centralised Control"
+        "id": "urn:ngm:class:centralised-database",
+        "label": "Centralised Database"
+      },
+      {
+        "id": "urn:ngm:class:traditional-financial-system",
+        "label": "Traditional Financial System"
+      },
+      {
+        "id": "urn:ngm:class:technocracy",
+        "label": "Technocracy"
       },
       {
         "id": "urn:ngm:class:traditional-corporation",
         "label": "Traditional Corporation"
-      },
-      {
-        "id": "urn:ngm:class:individual-rationality",
-        "label": "Individual Rationality"
-      },
-      {
-        "id": "urn:ngm:class:market-mechanism",
-        "label": "Market Mechanism"
       }
     ],
     "bridgesTo": [
@@ -847,6 +778,22 @@
     ],
     "supports": [
       {
+        "id": "urn:ngm:class:ai-governance-framework",
+        "label": "AI Governance Framework"
+      },
+      {
+        "id": "urn:ngm:class:algorithmic-governance",
+        "label": "Algorithmic Governance"
+      },
+      {
+        "id": "urn:ngm:class:community-detection",
+        "label": "Community Detection"
+      },
+      {
+        "id": "urn:ngm:class:digital-public-infrastructure",
+        "label": "Digital Public Infrastructure"
+      },
+      {
         "id": "urn:ngm:class:open-source",
         "label": "Open-Source Project"
       },
@@ -861,56 +808,40 @@
       {
         "id": "urn:ngm:class:governance",
         "label": "Governance"
-      },
-      {
-        "id": "urn:ngm:class:public-choice-theory",
-        "label": "Public Choice Theory"
-      },
-      {
-        "id": "urn:ngm:class:distributed-collaboration",
-        "label": "Distributed Collaboration"
-      },
-      {
-        "id": "urn:ngm:class:open-source-governance",
-        "label": "Open Source Governance"
-      },
-      {
-        "id": "urn:ngm:class:agent-frameworks",
-        "label": "Agent Frameworks"
       }
     ],
     "standardizedBy": [
+      {
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
+      },
+      {
+        "id": "urn:ngm:class:dao-governance-standards",
+        "label": "DAO Governance Standards"
+      },
+      {
+        "id": "urn:ngm:class:iso-37001-anti-bribery-management",
+        "label": "ISO 37001 Anti-Bribery Management"
+      },
+      {
+        "id": "urn:ngm:class:w3c-decentralized-governance",
+        "label": "W3C Decentralized Governance"
+      },
+      {
+        "id": "urn:ngm:class:bank-for-international-settlements",
+        "label": "Bank for International Settlements"
+      },
       {
         "id": "urn:ngm:class:bank-of-england",
         "label": "Bank of England"
       },
       {
-        "id": "urn:ngm:class:bis",
-        "label": "BIS"
-      },
-      {
-        "id": "urn:ngm:class:financial-conduct-authority",
-        "label": "Financial Conduct Authority"
+        "id": "urn:ngm:class:fca",
+        "label": "FCA"
       },
       {
         "id": "urn:ngm:class:hm-treasury",
         "label": "UK HM Treasury"
-      },
-      {
-        "id": "urn:ngm:class:international-monetary-fund",
-        "label": "International Monetary Fund"
-      },
-      {
-        "id": "urn:ngm:class:oecd",
-        "label": "OECD"
-      },
-      {
-        "id": "urn:ngm:class:uk-competition-and-markets-authority",
-        "label": "UK Competition and Markets Authority"
-      },
-      {
-        "id": "urn:ngm:class:world-bank",
-        "label": "World Bank"
       }
     ],
     "partOf": [
@@ -927,24 +858,24 @@
         "label": "Decentralised Governance"
       },
       {
+        "id": "urn:ngm:class:digital-public-infrastructure",
+        "label": "Digital Public Infrastructure"
+      },
+      {
         "id": "urn:ngm:class:institutional-design",
         "label": "Institutional Design"
       },
       {
+        "id": "urn:ngm:class:platform-cooperative",
+        "label": "Platform Cooperative"
+      },
+      {
+        "id": "urn:ngm:class:virtual-community-platform",
+        "label": "Virtual Community Platform"
+      },
+      {
         "id": "urn:ngm:class:decentralisation",
         "label": "Decentralisation"
-      },
-      {
-        "id": "urn:ngm:class:cloud-computing",
-        "label": "Cloud Computing"
-      },
-      {
-        "id": "urn:ngm:class:computing-infrastructure",
-        "label": "Computing Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:artificial-intelligence",
-        "label": "Artificial Intelligence"
       }
     ],
     "relatedTo": [
@@ -1164,10 +1095,6 @@
       "label": "direct democracy"
     },
     {
-      "slug": "direct-democracy",
-      "label": "Direct Democracy"
-    },
-    {
       "slug": "domain-specific-delegation",
       "label": "Domain Specific Delegation"
     },
@@ -1214,10 +1141,6 @@
     {
       "slug": "futarchy",
       "label": "futarchy"
-    },
-    {
-      "slug": "futarchy",
-      "label": "Futarchy"
     },
     {
       "slug": "gitcoin",
@@ -1400,8 +1323,8 @@
       "label": "Public Goods Funding"
     },
     {
-      "slug": "quorum-mechanism",
-      "label": "Quorum Mechanism"
+      "slug": "quorum",
+      "label": "Quorum"
     },
     {
       "slug": "rational-delegation",
@@ -1414,10 +1337,6 @@
     {
       "slug": "representative-democracy",
       "label": "representative democracy"
-    },
-    {
-      "slug": "representative-democracy",
-      "label": "Representative Democracy"
     },
     {
       "slug": "sen-1970-impossibility-of-paretian-liberal",
@@ -1450,10 +1369,6 @@
     {
       "slug": "sortition",
       "label": "sortition"
-    },
-    {
-      "slug": "sortition",
-      "label": "Sortition"
     },
     {
       "slug": "sortition-foundation",
@@ -1540,10 +1455,6 @@
       "label": "quadratic voting"
     },
     {
-      "slug": "quadratic-voting",
-      "label": "Quadratic Voting"
-    },
-    {
       "slug": "robin-hanson",
       "label": "Robin Hanson"
     }
@@ -1566,5 +1477,157 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://bford.info/2014/11/16/deleg.html"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1707.08741"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://bford.info/deleg/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://liquid-democracy-journal.org/issue/1/The_Liquid_Democracy_Journal-Issue001-02-Five_years_of_Liquid_Democracy_in_Germany.html"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1503.07723"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://ajuntament.barcelona.cat/innovaciodemocratica/en/decidim"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://congress.crowd.law/case-better-reykjavik.html"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/VTaiwan"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.bbc.com/news/technology-50127713"
+    },
+    {
+      "id": "10",
+      "rel": "standard",
+      "resource": "https://eips.ethereum.org/EIPS/eip-5805"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://docs.openzeppelin.com/contracts/5.x/api/token/erc20"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://eips.ethereum.org/EIPS/eip-712"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://docs.snapshot.box/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://docs.cosmos.network/sdk/v0.53/build/modules/gov/README.md"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://developers.polkadot.com/wiki/learn/learn-polkadot-opengov.md"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://wiki.polkadot.com/learn/how-to/delegate-voting-power/"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://blog.lido.fi/dual-governance-overview/"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://lido.fi/governance"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://optimism.io/blog/governance-in-season-8-the-next-phase"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://gov.optimism.io/t/governance-update-12/10697"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.theblock.co/news/defi/2023-04-03-arbitrum-proposal-backlash-response-224459"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://newsletter.tally.xyz/p/tally-is-shutting-down"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://levex.com/en/blog/curve-wars"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://vitalik.eth.limo/general/2021/08/16/voting3.html"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://maci.pse.dev/docs/introduction"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://www.onchainatlas.org/ai16z-elizaos/history/"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://unchainedcrypto.com/ai16z-is-rebranding-as-elizaos-after-request-from-venture-firm-a16z/"
+    },
+    {
+      "id": "28",
+      "rel": "standard",
+      "resource": "https://www.wyoleg.gov/Legislation/2021/SF0038"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://www.cftc.gov/PressRoom/PressReleases/8590-22"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://cloud-platform-e218f50a4812967ba1215eaecede923f.s3.amazonaws.com/uploads/sites/30/2024/07/DAOs-scoping-paper-summary-110724.pdf"
+    }
+  ]
 }

@@ -21,7 +21,6 @@ enables:
   - urn:ngm:class:content-addressing
   - urn:ngm:class:distributed-storage
   - urn:ngm:class:peer-discovery
-  - urn:ngm:class:peer-discovery
   - urn:ngm:class:censorship-resistant-communication
 dependsOn:
   - urn:ngm:class:structured-overlay-network

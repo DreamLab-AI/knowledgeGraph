@@ -13,15 +13,14 @@ is-a:
   - urn:ngm:class:physics-simulator
   - urn:ngm:class:robotics-development-tool
 hasPart:
-  - urn:ngm:class:sensors
+  - urn:ngm:class:sensor
   - urn:ngm:class:gz-physics-plugin
-  - urn:ngm:class:sensors
   - urn:ngm:class:gz-rendering
   - urn:ngm:class:gz-transport
   - urn:ngm:class:sdf-world-model
   - urn:ngm:class:gazebo-plugin-api
 requires:
-  - urn:ngm:class:urdf-robot-model
+  - urn:ngm:class:urdf
   - urn:ngm:class:3-d-rendering-engine
   - urn:ngm:class:physics-engine
   - urn:ngm:class:sdf-robot-description
@@ -29,7 +28,6 @@ enables:
   - urn:ngm:class:hardware-in-the-loop-testing
   - urn:ngm:class:reinforcement-learning
   - urn:ngm:class:sensor-simulation
-  - urn:ngm:class:reinforcement-learning
   - urn:ngm:class:multi-robot-simulation
 dependsOn:
   - urn:ngm:class:ogre3d-rendering-engine
@@ -47,7 +45,6 @@ bridgesTo:
 partOf:
   - urn:ngm:class:sim-to-real-transfer
   - urn:ngm:class:robot-operating-system
-  - urn:ngm:class:sim-to-real-transfer
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

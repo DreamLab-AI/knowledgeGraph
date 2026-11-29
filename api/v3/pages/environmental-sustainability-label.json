@@ -50,7 +50,7 @@
         "label": "Energy Monitoring System"
       },
       {
-        "id": "urn:ngm:class:technology-infrastructure",
+        "id": "urn:ngm:class:infrastructure",
         "label": "Infrastructure Metrics"
       },
       {
@@ -60,14 +60,6 @@
       {
         "id": "urn:ngm:class:third-party-auditor",
         "label": "Third Party Auditor"
-      },
-      {
-        "id": "urn:ngm:class:monitoring-system",
-        "label": "Energy Monitoring System"
-      },
-      {
-        "id": "urn:ngm:class:technology-infrastructure",
-        "label": "Infrastructure Metrics"
       }
     ],
     "enables": [
@@ -90,10 +82,6 @@
       {
         "id": "urn:ngm:class:sustainability-reporting",
         "label": "Sustainability Reporting"
-      },
-      {
-        "id": "urn:ngm:class:trust-building",
-        "label": "User Trust Building"
       }
     ],
     "dependsOn": [
@@ -237,8 +225,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",

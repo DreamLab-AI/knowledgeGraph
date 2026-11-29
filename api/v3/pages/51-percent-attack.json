@@ -8,13 +8,14 @@
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
-    "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a"
+    "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A 51% Attack is a consensus-layer attack on a Proof-of-Work blockchain in which a single entity or coalition controls more than half of the network's hash rate, enabling double-spending, transaction censorship, and chain reorganisation. The attack exploits the longest-chain rule: the attacker mines a private fork containing fraudulent transactions and, once it exceeds the honest chain in cumulative work, broadcasts it to override confirmed history.",
+  "definition": "A 51 percent attack, also called a majority attack, is an attack on a proof-of-work blockchain in which one miner or coalition controls more than half of the network's hash rate. With that majority the attacker can out-mine the honest network, build a longer private chain and publish it to replace recent blocks. This allows double-spending and censorship of transactions, but not theft of coins or changes to protocol rules.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:bc-protocol-and-consensus",
@@ -167,6 +168,10 @@
     ],
     "requires": [
       {
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
+      },
+      {
         "id": "urn:ngm:class:cryptographic-hash-function",
         "label": "Cryptographic Hash Function"
       },
@@ -175,22 +180,42 @@
         "label": "Distributed Consensus"
       },
       {
+        "id": "urn:ngm:class:immutability",
+        "label": "Immutability"
+      },
+      {
+        "id": "urn:ngm:class:network-node",
+        "label": "Network Node"
+      },
+      {
+        "id": "urn:ngm:class:node",
+        "label": "Node"
+      },
+      {
         "id": "urn:ngm:class:peer-to-peer-network",
         "label": "Peer-to-Peer Network"
       }
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       },
       {
         "id": "urn:ngm:class:immutability",
         "label": "Immutability"
       },
       {
+        "id": "urn:ngm:class:blockchain-provenance",
+        "label": "Blockchain Provenance"
+      },
+      {
         "id": "urn:ngm:class:cryptocurrency",
         "label": "Cryptocurrency"
+      },
+      {
+        "id": "urn:ngm:class:decentralised-autonomous-organisation",
+        "label": "Decentralised Autonomous Organisation"
       },
       {
         "id": "urn:ngm:class:decentralised-finance",
@@ -201,26 +226,76 @@
         "label": "Digital Asset"
       },
       {
-        "id": "urn:ngm:class:supply-chain-transparency",
-        "label": "Supply Chain Transparency"
+        "id": "urn:ngm:class:nft",
+        "label": "NFT"
+      }
+    ],
+    "contrastsWith": [
+      {
+        "id": "urn:ngm:class:centralised-database",
+        "label": "Centralised Database"
       },
       {
-        "id": "urn:ngm:class:token-economics",
-        "label": "Token Economics"
+        "id": "urn:ngm:class:traditional-financial-system",
+        "label": "Traditional Financial System"
       }
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
+      },
+      {
+        "id": "urn:ngm:class:digital-identity",
+        "label": "Digital Identity"
       },
       {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
       },
       {
+        "id": "urn:ngm:class:federated-learning",
+        "label": "Federated Learning"
+      },
+      {
+        "id": "urn:ngm:class:supply-chain-management",
+        "label": "Supply Chain Management"
+      },
+      {
         "id": "urn:ngm:class:telecollaboration",
         "label": "Telecollaboration"
+      }
+    ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
+      },
+      {
+        "id": "urn:ngm:class:cryptographic-hash",
+        "label": "Cryptographic Hash"
+      },
+      {
+        "id": "urn:ngm:class:digital-signature",
+        "label": "Digital Signature"
+      },
+      {
+        "id": "urn:ngm:class:merkle-tree",
+        "label": "Merkle Tree"
+      },
+      {
+        "id": "urn:ngm:class:peer-to-peer-network",
+        "label": "Peer-to-Peer Network"
+      },
+      {
+        "id": "urn:ngm:class:public-key-cryptography",
+        "label": "Public Key Cryptography"
+      }
+    ],
+    "standardizedBy": [
+      {
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
       }
     ],
     "relatedTo": [
@@ -235,6 +310,26 @@
       {
         "id": "urn:ngm:class:blockchain-scalability",
         "label": "Blockchain Scalability"
+      },
+      {
+        "id": "urn:ngm:class:bitcoin",
+        "label": "Bitcoin"
+      },
+      {
+        "id": "urn:ngm:class:blockchain-interoperability",
+        "label": "Blockchain Interoperability"
+      },
+      {
+        "id": "urn:ngm:class:cryptocurrency",
+        "label": "Cryptocurrency"
+      },
+      {
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
+      },
+      {
+        "id": "urn:ngm:class:ethereum",
+        "label": "Ethereum"
       }
     ]
   },
@@ -260,10 +355,6 @@
       "label": "blockchain reorganization"
     },
     {
-      "slug": "blockchain-reorganization",
-      "label": "Blockchain Reorganization"
-    },
-    {
       "slug": "blockchain-security",
       "label": "blockchain security"
     },
@@ -274,10 +365,6 @@
     {
       "slug": "consensus",
       "label": "Consensus"
-    },
-    {
-      "slug": "consensus",
-      "label": "consensus"
     },
     {
       "slug": "consensus-attack",
@@ -310,10 +397,6 @@
     {
       "slug": "hash-rate",
       "label": "hash rate"
-    },
-    {
-      "slug": "hash-rate",
-      "label": "Hash Rate"
     },
     {
       "slug": "ieee-2418-1",
@@ -388,10 +471,6 @@
       "label": "Blockchain"
     },
     {
-      "slug": "blockchain",
-      "label": "blockchain"
-    },
-    {
       "slug": "byzantine-fault-tolerance",
       "label": "Byzantine Fault Tolerance"
     },
@@ -406,14 +485,6 @@
     {
       "slug": "double-spending",
       "label": "double-spending"
-    },
-    {
-      "slug": "double-spending",
-      "label": "Double-spending"
-    },
-    {
-      "slug": "double-spending",
-      "label": "Double-Spending"
     },
     {
       "slug": "ethereum",
@@ -432,10 +503,6 @@
       "label": "mining pool"
     },
     {
-      "slug": "mining-pool",
-      "label": "Mining Pool"
-    },
-    {
       "slug": "proof-of-stake",
       "label": "Proof-of-Stake"
     },
@@ -452,10 +519,107 @@
       "label": "transaction"
     }
   ],
-  "backlinks": [],
+  "backlinks": [
+    {
+      "slug": "permissionless-blockchain",
+      "label": "Permissionless Blockchain"
+    }
+  ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://bitcoin.org/bitcoin.pdf"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1311.0243"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://pcpraha.cz/en/blogs/mining-wiki/utok-51-procent"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://degreesofsatoshi.com/encyclopedia/51-percent-attack/index.md"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://degreesofsatoshi.com/encyclopedia/51-percent-attack/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://thenextweb.com/news/bitcoin-gold-51-percent-attack-blockchain-reorg-cryptocurrency-binance-exchange"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://pcpraha.cz/en/blogs/mining-wiki/utok-51-procent#real-attacks-in-history"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://plisio.net/crypto/ethereum-classic-etc"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://en.cryptonomist.ch/2025/08/27/attacco-51-su-monero-l11-agosto-2025-qubic-firma-63-blocchi-su-122-buyback-reorg-fino-a-6-blocchi-e-nuovo-bersaglio-dogecoin-2/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://cointelegraph.com/news/kraken-pause-monero-deposits-after-51-attack"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://xmrdaily.com/qubic-monero-selfish-mining-attack-timeline-aftermath/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2512.01437"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://cryptonews.com.au/news/monero-jumps-7-despite-18-block-reorg-and-security-concerns-130844/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "http://static.iohk.io/docs/etc/ecip-comparison-for-51-attack-resistance.pdf"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://plisio.net/crypto/ethereum-classic-etc#mess"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://link.springer.com/article/10.1007/s12083-026-02274-y"
+    },
+    {
+      "id": "17",
+      "rel": "standard",
+      "resource": "https://ethereum.org/en/roadmap/merge/"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.datawallet.com/crypto/zcash-vs-monero"
+    }
+  ]
 }

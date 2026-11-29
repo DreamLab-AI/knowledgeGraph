@@ -37,7 +37,7 @@ uses:
   - urn:ngm:class:blockchain-governance
   - urn:ngm:class:voting-mechanism
   - urn:ngm:class:attestation
-  - urn:ngm:class:multisig-wallet
+  - urn:ngm:class:multi-signature-wallet
 partOf:
   - urn:ngm:class:optimism
 relatedTo:

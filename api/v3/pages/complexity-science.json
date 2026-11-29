@@ -162,6 +162,10 @@
   "wikilinks": [],
   "backlinks": [
     {
+      "slug": "artificial-life",
+      "label": "Artificial Life"
+    },
+    {
       "slug": "complex-adaptive-systems",
       "label": "Complex Adaptive Systems"
     },
@@ -172,6 +176,14 @@
     {
       "slug": "emergence",
       "label": "Emergence"
+    },
+    {
+      "slug": "self-organised-criticality",
+      "label": "Self-Organised Criticality"
+    },
+    {
+      "slug": "systems-thinking",
+      "label": "Systems Thinking"
     }
   ],
   "reviewBinding": {

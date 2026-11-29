@@ -80,16 +80,8 @@
         "label": "Attention Aware Interaction"
       },
       {
-        "id": "urn:ngm:class:adaptive-interfaces",
-        "label": "Adaptive Information Display"
-      },
-      {
         "id": "urn:ngm:class:cognitive-load-management",
         "label": "Cognitive Load Management"
-      },
-      {
-        "id": "urn:ngm:class:personalized-experiences",
-        "label": "Personalized UX"
       }
     ],
     "dependsOn": [
@@ -241,8 +233,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:human-ai-collaboration",
+        "label": "Human-AI Collaboration"
       }
     ],
     "contrastsWith": [

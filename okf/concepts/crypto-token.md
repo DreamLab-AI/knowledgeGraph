@@ -12,7 +12,7 @@ is-a:
 hasPart:
   - urn:ngm:class:loyalty-token
   - urn:ngm:class:metadata-schema
-  - urn:ngm:class:non-fungible-token-nft
+  - urn:ngm:class:nft
   - urn:ngm:class:smart-contract
   - urn:ngm:class:stablecoin
   - urn:ngm:class:token-standard
@@ -29,9 +29,9 @@ dependsOn:
   - urn:ngm:class:consensus-mechanism
   - urn:ngm:class:cryptographic-key
 bridgesTo:
-  - urn:ngm:class:ai-agent-system
+  - urn:ngm:class:ai-agent
 partOf:
-  - urn:ngm:class:tokenization-system
+  - urn:ngm:class:tokenization
   - urn:ngm:class:blockchain-network
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---

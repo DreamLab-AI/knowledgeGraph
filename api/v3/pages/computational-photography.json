@@ -4,18 +4,18 @@
   "slug": "computational-photography",
   "public": true,
   "classIri": "urn:ngm:class:computational-photography",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A discipline that extends or supplants the optical and electromechanical capabilities of a camera system through digital computation, combining multiple sensor readings, learned priors, and algorithmic inference to produce images that no single physical exposure could yield. The field integrates optics, signal processing, machine learning, and human visual perception to reconstruct scene radiance, estimate scene geometry, and synthesise perceptually superior final images.",
+  "definition": "Computational photography is the use of digital computation, rather than optics alone, to form a photograph. A camera captures one or more raw sensor readings, often with varied exposure, focus, viewpoint or illumination, and software merges, restores or synthesises them into the final image. The approach lets small sensors and lenses, notably those in smartphones, reach dynamic range, low-light performance and zoom that a single conventional exposure could not.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:image-processing",
@@ -288,8 +288,8 @@
         "label": "Plenoptic Camera"
       },
       {
-        "id": "urn:ngm:class:ne-rf",
-        "label": "NeRF"
+        "id": "urn:ngm:class:neural-radiance-field",
+        "label": "Neural Radiance Field"
       },
       {
         "id": "urn:ngm:class:diffusion-model",
@@ -314,10 +314,6 @@
       {
         "id": "urn:ngm:class:3-d-reconstruction",
         "label": "3D Reconstruction"
-      },
-      {
-        "id": "urn:ngm:class:computational-imaging",
-        "label": "Computational Imaging"
       },
       {
         "id": "urn:ngm:class:image-noise-reduction",
@@ -705,7 +701,7 @@
       "label": "3D Reconstruction"
     },
     {
-      "slug": "nerf",
+      "slug": "neural-radiance-field",
       "label": "NeRF"
     },
     {
@@ -779,6 +775,10 @@
   ],
   "backlinks": [
     {
+      "slug": "face-detection",
+      "label": "Face Detection"
+    },
+    {
       "slug": "image-and-video-restoration",
       "label": "Image and Video Restoration"
     },
@@ -799,5 +799,107 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://research.google/blog/night-sight-seeing-in-the-dark-on-pixel-phones/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/2980179.2980254"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/258734.258884"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/2980179.2982399"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/3306346.3323024"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://research.google/blog/astrophotography-with-night-sight-on-pixel-phones/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2103.13413"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2401.10891"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/237170.237199"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://research.google/blog/experimental-nighttime-photography-with-nexus-and-pixel/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1805.01934"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2002.05509"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.apple.com/newsroom/2025/09/apple-unveils-iphone-17-pro-and-iphone-17-pro-max/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2003.08934"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2308.04079"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://blog.google/products-and-platforms/devices/pixel/pixel-10-camera-features/"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.theverge.com/hands-on/761817/google-pixel-10-pro-res-zoom-ai"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://blog.google/security/pixel-android-trusted-images-c2pa-content-credentials/"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Content_Credentials"
+    },
+    {
+      "id": "20",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act"
+    }
+  ]
 }

@@ -4,7 +4,7 @@ type: Class
 title: Bitcoin Centralisation Risks
 resource: urn:ngm:class:bitcoin-proof-of-work-protocol-centralisation-risks
 domain: blockchain
-description: Bitcoin Centralisation Risks refers to the ensemble of systemic vulnerabilities arising from the progressive concentration of economic power, computational control, physical infrastructure, custody arrangements, development authority, and payment routing within Bitcoin's nominally decentralised e...
+description: Bitcoin centralisation risks are the ways in which control over Bitcoin's block production, hardware supply, physical infrastructure, custody, payment routing and software development can concentrate in a small number of identifiable actors. Because the network's security model assumes that no single party commands a majority of hash power or can dictate protocol rules, concentration at any of the
 maturity: established
 quality: 0.52
 is-a:
@@ -46,11 +46,11 @@ dependsOn:
   - urn:ngm:class:lightning-network
   - urn:ngm:class:bitcoin-proof-of-work-protocol-core
   - urn:ngm:class:asic
+  - urn:ngm:class:bitcoin
 implements:
   - urn:ngm:class:gini-coefficient
   - urn:ngm:class:nakamoto-coefficient
   - urn:ngm:class:hashrate-distribution-analysis
-  - urn:ngm:class:gini-coefficient
   - urn:ngm:class:herfindahl-hirschman-index
   - urn:ngm:class:network-topology-analysis
 contrastsWith:
@@ -97,9 +97,9 @@ relatedTo:
   - urn:ngm:class:regulatory-risk
   - urn:ngm:class:exchange
   - urn:ngm:class:foundry-usa
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:48:39Z"}
 ---
 
 # Bitcoin Centralisation Risks
 
-Bitcoin Centralisation Risks refers to the ensemble of systemic vulnerabilities arising from the progressive concentration of economic power, computational control, physical infrastructure, custody arrangements, development authority, and payment routing within Bitcoin's nominally decentralised e...
+Bitcoin centralisation risks are the ways in which control over Bitcoin's block production, hardware supply, physical infrastructure, custody, payment routing and software development can concentrate in a small number of identifiable actors. Because the network's security model assumes that no single party commands a majority of hash power or can dictate protocol rules, concentration at any of these layers creates points of failure or legal coercion that weaken censorship resistance without any breach of the cryptography.

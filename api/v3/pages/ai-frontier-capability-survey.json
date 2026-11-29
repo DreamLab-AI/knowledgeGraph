@@ -224,7 +224,12 @@
       "label": "Trust and Safety"
     }
   ],
-  "backlinks": [],
+  "backlinks": [
+    {
+      "slug": "expert-elicitation",
+      "label": "Expert Elicitation"
+    }
+  ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,

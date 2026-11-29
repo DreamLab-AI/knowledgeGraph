@@ -76,8 +76,8 @@
     ],
     "supports": [
       {
-        "id": "urn:ngm:class:uk-online-safety-act",
-        "label": "UK Online Safety Act"
+        "id": "urn:ngm:class:online-safety-act-2023",
+        "label": "Online Safety Act 2023"
       },
       {
         "id": "urn:ngm:class:online-safety-act-2023",
@@ -133,9 +133,9 @@
       "slug": "compliance-monitoring"
     },
     {
-      "id": "urn:ngm:class:automated-compliance",
-      "label": "Automated Compliance",
-      "slug": "automated-compliance"
+      "id": "urn:ngm:class:compliance-automation",
+      "label": "Compliance Automation",
+      "slug": "compliance-automation"
     },
     {
       "id": "urn:ngm:class:continuous-control-monitoring",
@@ -186,6 +186,16 @@
       "id": "urn:ngm:class:infrastructure",
       "label": "Infrastructure",
       "slug": "infrastructure"
+    },
+    {
+      "id": "urn:ngm:class:regulatory-compliance",
+      "label": "Regulatory Compliance",
+      "slug": "regulatory-compliance"
+    },
+    {
+      "id": "urn:ngm:class:ai-governance-principle",
+      "label": "AI Governance Principle",
+      "slug": "ai-governance-principle"
     },
     {
       "id": "urn:ngm:class:ai-research-area",
@@ -263,18 +273,18 @@
         "label": "Regulatory Framework"
       },
       {
-        "id": "urn:ngm:class:security-information-and-event-management",
-        "label": "Security Information and Event Management"
+        "id": "urn:ngm:class:siem",
+        "label": "SIEM"
       }
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:audit-trail",
-        "label": "Audit Trail"
+        "id": "urn:ngm:class:aml-kyc-compliance",
+        "label": "KYC/AML Requirements"
       },
       {
-        "id": "urn:ngm:class:kyc-aml",
-        "label": "KYC/AML Requirements"
+        "id": "urn:ngm:class:audit-trail",
+        "label": "Audit Trail"
       },
       {
         "id": "urn:ngm:class:regulatory-reporting",
@@ -319,20 +329,20 @@
         "label": "Cryptographic Hashing"
       },
       {
-        "id": "urn:ngm:class:graph-databases",
-        "label": "Graph Databases"
+        "id": "urn:ngm:class:graph-database",
+        "label": "Graph Database"
       },
       {
         "id": "urn:ngm:class:machine-learning",
         "label": "Machine Learning"
       },
       {
-        "id": "urn:ngm:class:natural-language-processing",
-        "label": "Natural Language Processing"
+        "id": "urn:ngm:class:machine-learning-discipline-pipeline",
+        "label": "Machine Learning Pipeline"
       },
       {
-        "id": "urn:ngm:class:stream-processing",
-        "label": "Stream Processing"
+        "id": "urn:ngm:class:natural-language-processing",
+        "label": "Natural Language Processing"
       }
     ],
     "implements": [
@@ -409,8 +419,8 @@
         "label": "On-chain Governance"
       },
       {
-        "id": "urn:ngm:class:automated-compliance",
-        "label": "Automated Compliance"
+        "id": "urn:ngm:class:compliance-automation",
+        "label": "Compliance Automation"
       },
       {
         "id": "urn:ngm:class:artificial-intelligence",
@@ -429,12 +439,12 @@
         "label": "AI Governance"
       },
       {
-        "id": "urn:ngm:class:decentralised-finance",
-        "label": "Decentralised Finance"
+        "id": "urn:ngm:class:anti-money-laundering",
+        "label": "Anti-Money Laundering"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:decentralised-finance",
+        "label": "Decentralised Finance"
       }
     ],
     "uses": [
@@ -447,8 +457,8 @@
         "label": "Machine Learning"
       },
       {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       },
       {
         "id": "urn:ngm:class:bayesian-risk-models",
@@ -477,8 +487,8 @@
         "label": "DeFi Compliance"
       },
       {
-        "id": "urn:ngm:class:regtech",
-        "label": "RegTech"
+        "id": "urn:ngm:class:regulatory-technology",
+        "label": "Regulatory Technology"
       },
       {
         "id": "urn:ngm:class:data-protection",
@@ -497,18 +507,18 @@
         "label": "Operational Resilience"
       },
       {
-        "id": "urn:ngm:class:security-operations",
-        "label": "Security Operations"
+        "id": "urn:ngm:class:risk-management-framework",
+        "label": "Risk Management Framework"
       },
       {
-        "id": "urn:ngm:class:supply-chain-compliance",
-        "label": "Supply Chain Compliance"
+        "id": "urn:ngm:class:security-operations",
+        "label": "Security Operations"
       }
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:financial-action-task-force",
-        "label": "Financial Action Task Force"
+        "id": "urn:ngm:class:fatf",
+        "label": "FATF"
       },
       {
         "id": "urn:ngm:class:transfer-of-funds-regulation",
@@ -523,10 +533,6 @@
         "label": "EBA"
       },
       {
-        "id": "urn:ngm:class:fatf",
-        "label": "FATF"
-      },
-      {
         "id": "urn:ngm:class:fca",
         "label": "FCA"
       },
@@ -537,9 +543,17 @@
       {
         "id": "urn:ngm:class:iosco",
         "label": "IOSCO"
+      },
+      {
+        "id": "urn:ngm:class:iso-27001",
+        "label": "ISO 27001"
       }
     ],
     "partOf": [
+      {
+        "id": "urn:ngm:class:regulatory-compliance",
+        "label": "Regulatory Compliance"
+      },
       {
         "id": "urn:ngm:class:ai-governance-and-ethics",
         "label": "AI Governance and Ethics"
@@ -559,16 +573,16 @@
         "label": "Anti-Money Laundering"
       },
       {
+        "id": "urn:ngm:class:continuous-monitoring",
+        "label": "Continuous Monitoring"
+      },
+      {
         "id": "urn:ngm:class:digital-operational-resilience",
         "label": "Digital Operational Resilience"
       },
       {
         "id": "urn:ngm:class:fraud-detection",
         "label": "Fraud Detection"
-      },
-      {
-        "id": "urn:ngm:class:governance-risk-compliance",
-        "label": "Governance Risk Compliance"
       },
       {
         "id": "urn:ngm:class:know-your-customer",
@@ -587,6 +601,10 @@
   "wikilinks": [],
   "backlinks": [
     {
+      "slug": "civitai-workflow-sharing",
+      "label": "Civitai Workflow Sharing"
+    },
+    {
       "slug": "death-of-the-internet",
       "label": "Death of the Internet"
     },
@@ -601,6 +619,10 @@
     {
       "slug": "identity-verification",
       "label": "Identity Verification"
+    },
+    {
+      "slug": "online-safety",
+      "label": "Online Safety"
     },
     {
       "slug": "telecollaboration-and-telepresence",

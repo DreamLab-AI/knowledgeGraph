@@ -9,13 +9,12 @@ maturity: emerging
 quality: 0.72
 is-a:
   - urn:ngm:class:augmented-reality
-  - urn:ngm:class:environmental-mapping
+  - urn:ngm:class:environment-mapping
 hasPart:
   - urn:ngm:class:anchor-persistence
   - urn:ngm:class:localisation
-  - urn:ngm:class:localisation
 requires:
-  - urn:ngm:class:slam
+  - urn:ngm:class:simultaneous-localisation-and-mapping
   - urn:ngm:class:environment-mapping
   - urn:ngm:class:pose-estimation
 enables:
@@ -23,20 +22,18 @@ enables:
   - urn:ngm:class:persistent-ar-placement
   - urn:ngm:class:shared-ar-experiences
   - urn:ngm:class:indoor-navigation
-  - urn:ngm:class:persistent-ar-placement
 dependsOn:
   - urn:ngm:class:inertial-measurement-unit
   - urn:ngm:class:depth-sensing
 contrastsWith:
   - urn:ngm:class:world-locking
 bridgesTo:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
 uses:
   - urn:ngm:class:feature-extraction
   - urn:ngm:class:point-cloud
   - urn:ngm:class:coordinate-frame
   - urn:ngm:class:cloud-storage
-  - urn:ngm:class:feature-extraction
 supports:
   - urn:ngm:class:mixed-reality
   - urn:ngm:class:digital-twin
@@ -44,7 +41,6 @@ supports:
 relatedTo:
   - urn:ngm:class:spatial-computing
   - urn:ngm:class:computer-vision
-  - urn:ngm:class:coordinate-system
   - urn:ngm:class:coordinate-system
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---

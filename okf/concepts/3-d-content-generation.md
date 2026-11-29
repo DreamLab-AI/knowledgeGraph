@@ -17,7 +17,7 @@ hasPart:
 requires:
   - urn:ngm:class:deep-learning
   - urn:ngm:class:computer-graphics
-  - urn:ngm:class:3-d-scene-representation
+  - urn:ngm:class:scene-representation
 enables:
   - urn:ngm:class:digital-asset
   - urn:ngm:class:digital-twin

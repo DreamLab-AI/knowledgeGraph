@@ -40,16 +40,12 @@
   "relationships": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:sensors",
+        "id": "urn:ngm:class:sensor",
         "label": "Gz Sensors"
       },
       {
         "id": "urn:ngm:class:gz-physics-plugin",
         "label": "Gz Physics Plugin"
-      },
-      {
-        "id": "urn:ngm:class:sensors",
-        "label": "Gz Sensors"
       },
       {
         "id": "urn:ngm:class:gz-rendering",
@@ -70,8 +66,8 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:urdf-robot-model",
-        "label": "URDF Robot Model"
+        "id": "urn:ngm:class:urdf",
+        "label": "URDF"
       },
       {
         "id": "urn:ngm:class:3-d-rendering-engine",
@@ -98,10 +94,6 @@
       {
         "id": "urn:ngm:class:sensor-simulation",
         "label": "Sensor Simulation"
-      },
-      {
-        "id": "urn:ngm:class:reinforcement-learning",
-        "label": "Reinforcement Learning Training"
       },
       {
         "id": "urn:ngm:class:multi-robot-simulation",
@@ -166,10 +158,6 @@
       {
         "id": "urn:ngm:class:robot-operating-system",
         "label": "Robot Operating System"
-      },
-      {
-        "id": "urn:ngm:class:sim-to-real-transfer",
-        "label": "Sim-to-Real Transfer Workflow"
       }
     ],
     "relatedTo": []
@@ -253,8 +241,8 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:actuators",
-        "label": "Actuators"
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
       },
       {
         "id": "urn:ngm:class:control-system",
@@ -265,8 +253,8 @@
         "label": "Kinematics"
       },
       {
-        "id": "urn:ngm:class:sensors",
-        "label": "Sensors"
+        "id": "urn:ngm:class:sensor",
+        "label": "Sensor"
       },
       {
         "id": "urn:ngm:class:agile-software-development",
@@ -357,11 +345,11 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
-        "id": "urn:ngm:class:agents",
+        "id": "urn:ngm:class:agent",
         "label": "Intelligent Agents"
       },
       {
@@ -463,8 +451,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -489,7 +477,7 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
@@ -600,8 +588,8 @@
       "label": "SimulationLayer"
     },
     {
-      "slug": "urdf-robot-model",
-      "label": "URDF Robot Model"
+      "slug": "urdf",
+      "label": "URDF"
     },
     {
       "slug": "3-d-rendering-engine",
@@ -634,10 +622,6 @@
     {
       "slug": "physics-engine",
       "label": "Physics Engine"
-    },
-    {
-      "slug": "robot-operating-system",
-      "label": "Robot Operating System"
     },
     {
       "slug": "robot-operating-system",

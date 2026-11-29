@@ -61,14 +61,6 @@
       {
         "id": "urn:ngm:class:distributed-databases",
         "label": "Distributed Database"
-      },
-      {
-        "id": "urn:ngm:class:state-machine-replication",
-        "label": "Replicated State Machine"
-      },
-      {
-        "id": "urn:ngm:class:distributed-databases",
-        "label": "Distributed Database"
       }
     ],
     "dependsOn": [],
@@ -293,8 +285,8 @@
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:distributed-ai-training",
-        "label": "Distributed AI Training"
+        "id": "urn:ngm:class:distributed-training",
+        "label": "Distributed Training"
       },
       {
         "id": "urn:ngm:class:elastic-capacity",
@@ -351,8 +343,8 @@
         "label": "Two Generals Problem"
       },
       {
-        "id": "urn:ngm:class:vector-clocks",
-        "label": "Vector Clocks"
+        "id": "urn:ngm:class:vector-clock",
+        "label": "Vector Clock"
       }
     ],
     "implements": [
@@ -370,10 +362,6 @@
       },
       {
         "id": "urn:ngm:class:map-reduce",
-        "label": "MapReduce"
-      },
-      {
-        "id": "urn:ngm:class:mapreduce",
         "label": "MapReduce"
       },
       {
@@ -477,12 +465,12 @@
         "label": "Cloud Computing"
       },
       {
-        "id": "urn:ngm:class:distributed-ai-training",
-        "label": "Distributed AI Training"
-      },
-      {
         "id": "urn:ngm:class:distributed-databases",
         "label": "Distributed Databases"
+      },
+      {
+        "id": "urn:ngm:class:distributed-training",
+        "label": "Distributed Training"
       },
       {
         "id": "urn:ngm:class:microservices",
@@ -531,8 +519,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -579,6 +567,10 @@
     {
       "slug": "consensus-algorithm",
       "label": "Consensus Algorithm"
+    },
+    {
+      "slug": "consistency-protocols",
+      "label": "Consistency Protocols"
     },
     {
       "slug": "decentralised-autonomous-organisation",

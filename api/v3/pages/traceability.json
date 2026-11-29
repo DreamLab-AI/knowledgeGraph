@@ -101,8 +101,16 @@
       "label": "Cold Chain Monitoring"
     },
     {
+      "slug": "measurement-instrument",
+      "label": "Measurement Instrument"
+    },
+    {
       "slug": "traceability-and-product-identification",
       "label": "Traceability and Product Identification"
+    },
+    {
+      "slug": "tracking",
+      "label": "Tracking"
     }
   ],
   "reviewBinding": {

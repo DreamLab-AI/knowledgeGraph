@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Open standards framework enabling interoperable transfer of complete 3D scene graphs including geometric meshes (polygon topology vertex positions normals texture coordinates with indexed triangle lists optimized for GPU rendering), physically-based rendering (PBR) material systems (metallic-roug...",
+  "definition": "The 3D Scene Exchange Protocol (SXP) is a collective name for the open-standards practice of moving complete 3D scenes (geometry, physically based materials, skeletal animation, cameras, lights and metadata) between authoring tools, engines, browsers and devices. It is not a single published specification. In practice it rests on two complementary formats, Khronos glTF for delivery and OpenUSD for authoring and composition, linked by MaterialX and OpenPBR for materials.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:sc-standards-and-interop",
@@ -76,7 +76,7 @@
         "label": "Geometric Mesh"
       },
       {
-        "id": "urn:ngm:class:scene-hierarchy",
+        "id": "urn:ngm:class:scene-graph",
         "label": "Scene Hierarchy"
       },
       {
@@ -176,10 +176,6 @@
         "label": "AR/VR Experiences"
       },
       {
-        "id": "urn:ngm:class:e-commerce-3d",
-        "label": "E-Commerce 3D"
-      },
-      {
         "id": "urn:ngm:class:collaborative-workflows",
         "label": "Collaborative Workflows"
       }
@@ -271,11 +267,51 @@
         "label": "Computer Vision"
       }
     ],
-    "uses": [],
-    "supports": [],
-    "standardizedBy": [],
+    "uses": [
+      {
+        "id": "urn:ngm:class:texture-compression",
+        "label": "Texture Compression"
+      }
+    ],
+    "supports": [
+      {
+        "id": "urn:ngm:class:game-development",
+        "label": "Game Development"
+      },
+      {
+        "id": "urn:ngm:class:visual-effects",
+        "label": "Visual Effects"
+      },
+      {
+        "id": "urn:ngm:class:architectural-visualisation",
+        "label": "Architectural Visualisation"
+      }
+    ],
+    "standardizedBy": [
+      {
+        "id": "urn:ngm:class:khronos-group",
+        "label": "Khronos Group"
+      },
+      {
+        "id": "urn:ngm:class:academy-software-foundation",
+        "label": "Academy Software Foundation"
+      }
+    ],
     "partOf": [],
-    "relatedTo": []
+    "relatedTo": [
+      {
+        "id": "urn:ngm:class:virtual-world",
+        "label": "Virtual World"
+      },
+      {
+        "id": "urn:ngm:class:digital-twin",
+        "label": "Digital Twin"
+      },
+      {
+        "id": "urn:ngm:class:avatar-system",
+        "label": "Avatar System"
+      }
+    ]
   },
   "inferredSuperClasses": [
     {
@@ -401,12 +437,12 @@
         "label": "glTF (3D File Format)"
       },
       {
-        "id": "urn:ngm:class:open-usd",
-        "label": "OpenUSD"
-      },
-      {
         "id": "urn:ngm:class:open-xr",
         "label": "OpenXR"
+      },
+      {
+        "id": "urn:ngm:class:universal-scene-description",
+        "label": "OpenUSD"
       }
     ],
     "requires": [
@@ -435,8 +471,8 @@
         "label": "Distributed Computing"
       },
       {
-        "id": "urn:ngm:class:low-latency-networking",
-        "label": "Low-Latency Networking"
+        "id": "urn:ngm:class:low-latency-network",
+        "label": "Low-Latency Network"
       },
       {
         "id": "urn:ngm:class:consensus-process",
@@ -495,20 +531,20 @@
         "label": "Internet Backbone"
       },
       {
+        "id": "urn:ngm:class:intellectual-property-rights",
+        "label": "Intellectual Property Rights"
+      },
+      {
+        "id": "urn:ngm:class:open-source",
+        "label": "Open Source"
+      },
+      {
         "id": "urn:ngm:class:coordinate-system",
         "label": "Coordinate System"
       },
       {
         "id": "urn:ngm:class:graphics-api",
         "label": "Graphics API"
-      },
-      {
-        "id": "urn:ngm:class:rendering-pipeline",
-        "label": "Rendering Pipeline"
-      },
-      {
-        "id": "urn:ngm:class:data",
-        "label": "Data"
       }
     ],
     "implements": [
@@ -529,16 +565,20 @@
         "label": "Technical Specification"
       },
       {
-        "id": "urn:ngm:class:best-practices",
-        "label": "Best Practices"
+        "id": "urn:ngm:class:frand-licensing",
+        "label": "FRAND Licensing"
+      },
+      {
+        "id": "urn:ngm:class:royalty-free-licensing",
+        "label": "Royalty-Free Licensing"
+      },
+      {
+        "id": "urn:ngm:class:best-practice",
+        "label": "Best Practice"
       },
       {
         "id": "urn:ngm:class:specification",
         "label": "Specification"
-      },
-      {
-        "id": "urn:ngm:class:technical-requirements",
-        "label": "Technical Requirements"
       }
     ],
     "contrastsWith": [
@@ -559,6 +599,10 @@
         "label": "Proprietary Format"
       },
       {
+        "id": "urn:ngm:class:proprietary-standard",
+        "label": "Proprietary Standard"
+      },
+      {
         "id": "urn:ngm:class:vendor-lock-in",
         "label": "Vendor Lock-in"
       },
@@ -569,10 +613,6 @@
       {
         "id": "urn:ngm:class:pervasive-computing",
         "label": "Pervasive Computing"
-      },
-      {
-        "id": "urn:ngm:class:de-facto-standard",
-        "label": "De Facto Standard"
       }
     ],
     "bridgesTo": [
@@ -601,12 +641,12 @@
         "label": "Decentralised Storage"
       },
       {
-        "id": "urn:ngm:class:gl-tf",
-        "label": "glTF"
+        "id": "urn:ngm:class:decentralised-identity",
+        "label": "Decentralised Identity"
       },
       {
-        "id": "urn:ngm:class:open-xr",
-        "label": "OpenXR"
+        "id": "urn:ngm:class:federated-learning",
+        "label": "Federated Learning"
       }
     ],
     "uses": [
@@ -627,20 +667,20 @@
         "label": "WebXR"
       },
       {
+        "id": "urn:ngm:class:request-for-comments",
+        "label": "Request for Comments"
+      },
+      {
+        "id": "urn:ngm:class:technical-committee",
+        "label": "Technical Committee"
+      },
+      {
         "id": "urn:ngm:class:3-d-asset-standard",
         "label": "3D Asset Standard"
       },
       {
         "id": "urn:ngm:class:gl-tf",
         "label": "glTF"
-      },
-      {
-        "id": "urn:ngm:class:computer-vision",
-        "label": "Computer Vision"
-      },
-      {
-        "id": "urn:ngm:class:eye-tracking",
-        "label": "Eye Tracking"
       }
     ],
     "supports": [
@@ -661,20 +701,20 @@
         "label": "Virtual World"
       },
       {
+        "id": "urn:ngm:class:digital-sovereignty",
+        "label": "Digital Sovereignty"
+      },
+      {
+        "id": "urn:ngm:class:technology-transfer",
+        "label": "Technology Transfer"
+      },
+      {
         "id": "urn:ngm:class:3-d-model",
         "label": "3D Model"
       },
       {
         "id": "urn:ngm:class:rendering-pipeline",
         "label": "Rendering Pipeline"
-      },
-      {
-        "id": "urn:ngm:class:ai-infrastructure",
-        "label": "AI Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:business-intelligence",
-        "label": "Business Intelligence"
       }
     ],
     "standardizedBy": [
@@ -695,10 +735,6 @@
         "label": "World Wide Web Consortium"
       },
       {
-        "id": "urn:ngm:class:khronos-group",
-        "label": "Khronos Group"
-      },
-      {
         "id": "urn:ngm:class:ieee",
         "label": "IEEE"
       },
@@ -709,6 +745,10 @@
       {
         "id": "urn:ngm:class:dama-dmbok",
         "label": "DAMA DMBOK"
+      },
+      {
+        "id": "urn:ngm:class:gdpr",
+        "label": "GDPR"
       }
     ],
     "partOf": [
@@ -719,6 +759,10 @@
       {
         "id": "urn:ngm:class:data-standards",
         "label": "Data Standards"
+      },
+      {
+        "id": "urn:ngm:class:standards",
+        "label": "Standards Ecosystem"
       },
       {
         "id": "urn:ngm:class:3-d-engine",
@@ -739,10 +783,6 @@
       {
         "id": "urn:ngm:class:virtual-world",
         "label": "Virtual World"
-      },
-      {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
       }
     ],
     "relatedTo": [
@@ -1124,5 +1164,102 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/82196.html"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://openusd.org/docs/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://aousd.org/news/core-spec-announcement/"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://metaverse-standards.org/wp-content/uploads/Metaverse-Standards-Forum-USD-glTF-SIGGRAPH-30Jul24.pdf"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://members.khronos.org/document/dl/33075"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://github.com/KhronosGroup/glTF/blob/main/extensions/README.md"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.khronos.org/assets/uploads/developers/presentations/Optimizing_glTF_BOF_SIGGRAPH_Aug2023.pdf"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/237170.237216"
+    },
+    {
+      "id": "10",
+      "rel": "standard",
+      "resource": "https://openpbr.org/"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://materialx.org/"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://github.com/KhronosGroup/glTF/tree/main/extensions/2.0/Khronos/KHR_gaussian_splatting"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.khronos.org/news/press/gltf-gaussian-splatting-press-release"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.khronos.org/news/press/"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://web.dev/blog/webgpu-supported-major-browsers"
+    },
+    {
+      "id": "16",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/webgpu/"
+    },
+    {
+      "id": "17",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/webxr/"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://modelviewer.dev/"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.linuxfoundation.org/press/aousd_prmarch2026"
+    }
+  ]
 }

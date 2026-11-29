@@ -4,7 +4,7 @@ type: Class
 title: Stable Diffusion
 resource: urn:ngm:class:stable-diffusion
 domain: artificial-intelligence
-description: An open-weights family of latent diffusion models for text-to-image generation, first released by Stability AI, CompVis, and Runway in August 2022, which performs iterative denoising in a compressed VAE latent space conditioned on CLIP text embeddings, making photorealistic and stylised image synthesis feasible on consumer GPUs and seeding a vast open ecosystem of fine-tunes, LoRAs, and tooling.
+description: Stable Diffusion is a family of open-weights text-to-image models built on the latent diffusion architecture. It was first released publicly in August 2022 by Stability AI, working with CompVis and Runway. Rather than denoising full-resolution pixels, it runs the iterative denoising process in the compressed latent space of a variational autoencoder, conditioned on text embeddings. This made high-
 maturity: mature
 quality: 0.8
 is-a:
@@ -19,10 +19,8 @@ enables:
   - urn:ngm:class:style-transfer
 implements:
   - urn:ngm:class:latent-diffusion
-contrastsWith:
-  - urn:ngm:class:diffusion-models
 uses:
-  - urn:ngm:class:transformer
+  - urn:ngm:class:transformer-architecture
   - urn:ngm:class:cross-attention
   - urn:ngm:class:attention-mechanism
 partOf:
@@ -32,11 +30,10 @@ relatedTo:
   - urn:ngm:class:image-generation
   - urn:ngm:class:latent-diffusion
   - urn:ngm:class:generative-model
-  - urn:ngm:class:text-to-image
   - urn:ngm:class:inpainting
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:lcr-swarm/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T23:30:00Z"}
 ---
 
 # Stable Diffusion
 
-An open-weights family of latent diffusion models for text-to-image generation, first released by Stability AI, CompVis, and Runway in August 2022, which performs iterative denoising in a compressed VAE latent space conditioned on CLIP text embeddings, making photorealistic and stylised image synthesis feasible on consumer GPUs and seeding a vast open ecosystem of fine-tunes, LoRAs, and tooling.
+Stable Diffusion is a family of open-weights text-to-image models built on the latent diffusion architecture. It was first released publicly in August 2022 by Stability AI, working with CompVis and Runway. Rather than denoising full-resolution pixels, it runs the iterative denoising process in the compressed latent space of a variational autoencoder, conditioned on text embeddings. This made high-quality image synthesis practical on consumer GPUs and seeded a large ecosystem of fine-tunes, adapters and tools.

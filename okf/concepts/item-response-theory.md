@@ -10,7 +10,7 @@ quality: 0.62
 is-a:
   - urn:ngm:class:adaptive-learning
 requires:
-  - urn:ngm:class:educational-technology
+  - urn:ngm:class:education-technology
 enables:
   - urn:ngm:class:personalised-learning
   - urn:ngm:class:intelligent-tutoring-system
@@ -26,7 +26,7 @@ supports:
   - urn:ngm:class:personalised-learning
 partOf:
   - urn:ngm:class:adaptive-learning
-  - urn:ngm:class:educational-technology
+  - urn:ngm:class:education-technology
 relatedTo:
   - urn:ngm:class:bayesian-knowledge-tracing
   - urn:ngm:class:cognitive-science

@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Model Based Control (MBC) is a class of control-system design paradigms in which an explicit mathematical model of the plant's dynamics \u2014 encoding kinematics, inertia tensors, contact forces, aerodynamics, or learned neural representations \u2014 is embedded within the controller to predict, plan, and...",
+  "definition": "Model based control is a family of control-design methods in which an explicit mathematical model of the plant, whether derived from physics, identified from data or learned by a neural network, is embedded in the controller. The controller uses the model to predict how the system will respond to candidate inputs, so that it can plan ahead, enforce constraints and optimise a cost, rather than only reacting to measured error. It contrasts with reactive and model-free approaches.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:robo-actuation-and-control",
@@ -106,10 +106,6 @@
         "label": "State Estimator"
       },
       {
-        "id": "urn:ngm:class:state-estimation",
-        "label": "State Estimator"
-      },
-      {
         "id": "urn:ngm:class:optimisation-solver",
         "label": "Optimisation Solver"
       },
@@ -138,10 +134,6 @@
       {
         "id": "urn:ngm:class:real-time-motion-planning",
         "label": "Real Time Motion Planning"
-      },
-      {
-        "id": "urn:ngm:class:data-efficient-learning",
-        "label": "Sample Efficient Learning"
       },
       {
         "id": "urn:ngm:class:robust-locomotion",
@@ -233,10 +225,6 @@
         "label": "Pinocchio"
       },
       {
-        "id": "urn:ngm:class:drake",
-        "label": "Drake Toolbox"
-      },
-      {
         "id": "urn:ngm:class:osqp-solver",
         "label": "OSQP Solver"
       },
@@ -316,12 +304,8 @@
         "label": "Reinforcement Learning"
       },
       {
-        "id": "urn:ngm:class:gaussian-process",
-        "label": "Gaussian Processes"
-      },
-      {
-        "id": "urn:ngm:class:neural-odes",
-        "label": "Neural ODEs"
+        "id": "urn:ngm:class:neural-ordinary-differential-equation",
+        "label": "Neural Ordinary Differential Equation"
       }
     ]
   },
@@ -347,9 +331,9 @@
       "slug": "cybernetics"
     },
     {
-      "id": "urn:ngm:class:dynamical-systems-theory",
-      "label": "Dynamical Systems Theory",
-      "slug": "dynamical-systems-theory"
+      "id": "urn:ngm:class:dynamical-systems",
+      "label": "Dynamical Systems",
+      "slug": "dynamical-systems"
     },
     {
       "id": "urn:ngm:class:feedback-systems",
@@ -392,9 +376,9 @@
       "slug": "computer-science"
     },
     {
-      "id": "urn:ngm:class:mathematical-physics",
-      "label": "Mathematical Physics",
-      "slug": "mathematical-physics"
+      "id": "urn:ngm:class:mathematical-model",
+      "label": "Mathematical Model",
+      "slug": "mathematical-model"
     },
     {
       "id": "urn:ngm:class:mathematical-science",
@@ -430,6 +414,11 @@
       "id": "urn:ngm:class:machine-learning",
       "label": "Machine Learning",
       "slug": "machine-learning"
+    },
+    {
+      "id": "urn:ngm:class:model",
+      "label": "Model",
+      "slug": "model"
     },
     {
       "id": "urn:ngm:class:software-engineering",
@@ -498,8 +487,8 @@
         "label": "Actuator Output"
       },
       {
-        "id": "urn:ngm:class:real-time-computation",
-        "label": "Real-Time Computation"
+        "id": "urn:ngm:class:real-time-computing",
+        "label": "Real-Time Computing"
       },
       {
         "id": "urn:ngm:class:sensor-input",
@@ -664,8 +653,8 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:robotic-system",
@@ -684,16 +673,16 @@
         "label": "Attitude Control"
       },
       {
+        "id": "urn:ngm:class:hamiltonian-dynamics",
+        "label": "Hamiltonian Dynamics"
+      },
+      {
         "id": "urn:ngm:class:machine-learning",
         "label": "Machine Learning"
       },
       {
-        "id": "urn:ngm:class:reinforcement-learning",
-        "label": "Reinforcement Learning"
-      },
-      {
-        "id": "urn:ngm:class:functional-analysis",
-        "label": "Functional Analysis"
+        "id": "urn:ngm:class:markov-decision-process",
+        "label": "Markov Decision Process"
       }
     ],
     "uses": [
@@ -786,7 +775,7 @@
         "label": "ISA-95"
       },
       {
-        "id": "urn:ngm:class:iso-8373-2021",
+        "id": "urn:ngm:class:iso-8373",
         "label": "ISO 8373:2021"
       },
       {
@@ -1143,6 +1132,14 @@
       "label": "Friction"
     },
     {
+      "slug": "lagrangian-mechanics",
+      "label": "Lagrangian Mechanics"
+    },
+    {
+      "slug": "mathematical-model",
+      "label": "Mathematical Model"
+    },
+    {
       "slug": "robot-hardware",
       "label": "Robot Hardware"
     }
@@ -1151,5 +1148,162 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1115/1.3662552"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/0005-1098(78)90001-8"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/S0967-0661(02)00186-7"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/S0005-1098(99)00214-9"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://sites.engineering.ucsb.edu/~jbraw/mpc/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/JRA.1987.1087068"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1115/1.3140713"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/j.automatica.2004.08.019"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1711.08013"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://github.com/acados/acados"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/IROS.2012.6386025"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/ICRA40945.2020.9196673"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://github.com/stack-of-tasks/pinocchio"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1509.01149"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2212.09051"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/IROS.2001.973365"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/IROS.2018.8594448"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://github.com/leggedrobotics/ocs2"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1007/s00332-015-9258-5"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/TRO.2020.3038693"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://icml.cc/2011/papers/323_icmlpaper.pdf"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1805.12114"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1806.07366"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://doi.org/10.2514/1.27553"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1906.08253"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1708.02596"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2310.16828"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41586-025-08744-2"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://mujoco.readthedocs.io/en/latest/mjwarp/"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://developer.nvidia.com/blog/newton-adds-contact-rich-manipulation-and-locomotion-capabilities-for-industrial-robotics"
+    },
+    {
+      "id": "29b",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1146/annurev-control-090419-075625"
+    }
+  ]
 }

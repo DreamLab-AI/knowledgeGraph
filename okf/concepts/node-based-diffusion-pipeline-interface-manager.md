@@ -4,7 +4,7 @@ type: Class
 title: ComfyUI Manager
 resource: urn:ngm:class:node-based-diffusion-pipeline-interface-manager
 domain: artificial-intelligence
-description: ComfyUI Manager is a community-developed extension for the ComfyUI node-based image and video generation interface that provides an integrated package management system for discovering, installing, updating, and disabling custom nodes and their Python dependencies. It maintains a curated registry of available custom node repositories and model assets, resolves dependency conflicts, and enables rep
+description: ComfyUI Manager (ComfyUI-Manager) is the extension and Python package used to install, update, disable and remove custom nodes and models for the ComfyUI node-based generative-media interface. Created by the developer Dr.Lt.Data and now maintained by Comfy-Org, it provides a registry browser, missing-node detection for imported workflows, environment snapshots, a command-line tool and a tiered sec
 maturity: established
 quality: 0.9
 is-a:
@@ -19,7 +19,6 @@ requires:
   - urn:ngm:class:comfy-ui
   - urn:ngm:class:git
   - urn:ngm:class:python-package-management
-  - urn:ngm:class:comfy-ui
   - urn:ngm:class:python
 enables:
   - urn:ngm:class:workflow-portability
@@ -29,26 +28,22 @@ enables:
   - urn:ngm:class:video-generation
   - urn:ngm:class:content-creation-pipeline
 dependsOn:
-  - urn:ngm:class:diffusion-models
+  - urn:ngm:class:diffusion-model
   - urn:ngm:class:python
   - urn:ngm:class:hugging-face
   - urn:ngm:class:gpu-compute
   - urn:ngm:class:py-torch
-  - urn:ngm:class:diffusion-model
 implements:
   - urn:ngm:class:workflow-automation
   - urn:ngm:class:node-graph-visual-programming-interface
 contrastsWith:
   - urn:ngm:class:automatic-1111-web-ui
   - urn:ngm:class:pip
-  - urn:ngm:class:automatic-1111-web-ui
 uses:
   - urn:ngm:class:node-graph-visual-programming-interface
   - urn:ngm:class:workflow-automation
   - urn:ngm:class:civitai
-  - urn:ngm:class:hugging-face-hub
-  - urn:ngm:class:node-graph-visual-programming-interface
-  - urn:ngm:class:hugging-face-hub
+  - urn:ngm:class:hugging-face-model-hub
   - urn:ngm:class:pip
   - urn:ngm:class:uv-package-manager
   - urn:ngm:class:git
@@ -61,9 +56,8 @@ supports:
   - urn:ngm:class:inpainting
   - urn:ngm:class:image-upscaling
   - urn:ngm:class:face-restoration
-  - urn:ngm:class:lora
   - urn:ngm:class:real-esrgan
-  - urn:ngm:class:animatediff
+  - urn:ngm:class:temporal-motion-diffusion-adapter
   - urn:ngm:class:flux-1
   - urn:ngm:class:sdxl
   - urn:ngm:class:was-node-suite
@@ -80,13 +74,12 @@ relatedTo:
   - urn:ngm:class:ip-adapter
   - urn:ngm:class:node-based-diffusion-pipeline-interface-api-specification
   - urn:ngm:class:comfy-node-registry
-  - urn:ngm:class:stable-diffusion
   - urn:ngm:class:comfy-cli
   - urn:ngm:class:openart-workflow-registry
   - urn:ngm:class:civitai-workflow-sharing
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # ComfyUI Manager
 
-ComfyUI Manager is a community-developed extension for the ComfyUI node-based image and video generation interface that provides an integrated package management system for discovering, installing, updating, and disabling custom nodes and their Python dependencies. It maintains a curated registry of available custom node repositories and model assets, resolves dependency conflicts, and enables reproducible workflow sharing by exporting workflow snapshots that encode all required node specifications. The extension also integrates model management features for downloading checkpoint, LoRA, VAE, and ControlNet files from external repositories, and performs missing-node detection when importing workflows created on other machines. As the de facto package manager for the ComfyUI ecosystem, it substantially lowers the barrier to extending the platform with community-developed preprocessing, sampling, and post-processing nodes.
+ComfyUI Manager (ComfyUI-Manager) is the extension and Python package used to install, update, disable and remove custom nodes and models for the ComfyUI node-based generative-media interface. Created by the developer Dr.Lt.Data and now maintained by Comfy-Org, it provides a registry browser, missing-node detection for imported workflows, environment snapshots, a command-line tool and a tiered security policy. Since late 2025 it has been integrated into ComfyUI itself and ships by default with ComfyUI Desktop.

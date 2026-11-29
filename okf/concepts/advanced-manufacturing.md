@@ -23,7 +23,6 @@ uses:
   - urn:ngm:class:industrial-automation
   - urn:ngm:class:automation
   - urn:ngm:class:digital-twin
-  - urn:ngm:class:industrial-automation
 supports:
   - urn:ngm:class:uk-industrial-strategy
   - urn:ngm:class:supply-chain

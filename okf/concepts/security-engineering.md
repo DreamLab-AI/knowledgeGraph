@@ -19,7 +19,6 @@ requires:
 enables:
   - urn:ngm:class:defence-in-depth
   - urn:ngm:class:data-protection
-  - urn:ngm:class:defence-in-depth
 contrastsWith:
   - urn:ngm:class:privacy-engineering
 bridgesTo:
@@ -29,7 +28,6 @@ uses:
   - urn:ngm:class:authorisation
   - urn:ngm:class:access-control
   - urn:ngm:class:penetration-testing
-  - urn:ngm:class:authorisation
 supports:
   - urn:ngm:class:vulnerability-management
   - urn:ngm:class:incident-response

@@ -18,8 +18,8 @@
   "definition": "Data Mesh is a socio-technical paradigm for large-scale analytical data architecture, coined by Zhamak Dehghani (2020), that decentralises data ownership to domain-aligned teams who treat their analytical datasets as first-class products accessible via standardised interfaces. It rests on four principles: domain-oriented decentralised data ownership, data as a product, self-serve data infrastructure as a platform, and federated computational governance. Unlike monolithic data lakes or warehouses governed by a central data engineering team, a Data Mesh distributes accountability so that the teams who generate data also maintain its quality, documentation, and SLAs as discoverable data products. The model draws on domain-driven design and microservices thinking applied to analytical rather than operational data flows.",
   "subClassOf": [
     {
-      "id": "urn:ngm:class:data-governance-framework",
-      "label": "Data Governance Framework"
+      "id": "urn:ngm:class:data-governance",
+      "label": "Data Governance"
     }
   ],
   "entityType": "Class",
@@ -55,8 +55,8 @@
         "label": "Data Warehouse"
       },
       {
-        "id": "urn:ngm:class:data-fabric-architecture",
-        "label": "Data Fabric Architecture"
+        "id": "urn:ngm:class:data-fabric",
+        "label": "Data Fabric"
       }
     ],
     "bridgesTo": [
@@ -71,8 +71,8 @@
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:data-pipeline",
@@ -101,10 +101,6 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:data-governance",
-        "label": "Data Governance"
-      },
-      {
         "id": "urn:ngm:class:data-catalogue",
         "label": "Data Catalogue"
       },
@@ -115,11 +111,6 @@
     ]
   },
   "inferredSuperClasses": [
-    {
-      "id": "urn:ngm:class:data-governance",
-      "label": "Data Governance",
-      "slug": "data-governance"
-    },
     {
       "id": "urn:ngm:class:data-management",
       "label": "Data Management",
@@ -158,8 +149,16 @@
         "label": "Access Control"
       },
       {
+        "id": "urn:ngm:class:data-catalogue",
+        "label": "Data Catalogue"
+      },
+      {
         "id": "urn:ngm:class:data-classification",
         "label": "Data Classification"
+      },
+      {
+        "id": "urn:ngm:class:data-lineage",
+        "label": "Data Lineage"
       },
       {
         "id": "urn:ngm:class:data-quality-management",
@@ -168,14 +167,6 @@
       {
         "id": "urn:ngm:class:data-stewardship",
         "label": "Data Stewardship"
-      },
-      {
-        "id": "urn:ngm:class:data-catalogue",
-        "label": "Data Catalogue"
-      },
-      {
-        "id": "urn:ngm:class:data-lineage",
-        "label": "Data Lineage"
       },
       {
         "id": "urn:ngm:class:metadata-management",
@@ -188,28 +179,28 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:data-catalogue",
-        "label": "Data Catalogue"
-      },
-      {
-        "id": "urn:ngm:class:data-lineage",
-        "label": "Data Lineage"
-      },
-      {
-        "id": "urn:ngm:class:metadata-registry",
-        "label": "Metadata Registry"
-      },
-      {
         "id": "urn:ngm:class:access-control",
         "label": "Access Control"
+      },
+      {
+        "id": "urn:ngm:class:data-catalogue",
+        "label": "Data Catalogue"
       },
       {
         "id": "urn:ngm:class:data-classification",
         "label": "Data Classification"
       },
       {
+        "id": "urn:ngm:class:data-lineage",
+        "label": "Data Lineage"
+      },
+      {
         "id": "urn:ngm:class:data-ownership",
         "label": "Data Ownership"
+      },
+      {
+        "id": "urn:ngm:class:metadata-registry",
+        "label": "Metadata Registry"
       },
       {
         "id": "urn:ngm:class:data-security",
@@ -226,28 +217,28 @@
         "label": "Compliance Monitoring"
       },
       {
-        "id": "urn:ngm:class:gdpr-compliance",
-        "label": "GDPR Compliance"
-      },
-      {
-        "id": "urn:ngm:class:privacy-and-data-governance",
-        "label": "Privacy and Data Governance"
-      },
-      {
-        "id": "urn:ngm:class:regulatory-reporting",
-        "label": "Regulatory Reporting"
-      },
-      {
         "id": "urn:ngm:class:data-interoperability",
         "label": "Data Interoperability"
+      },
+      {
+        "id": "urn:ngm:class:gdpr-compliance",
+        "label": "GDPR Compliance"
       },
       {
         "id": "urn:ngm:class:machine-learning",
         "label": "Machine Learning"
       },
       {
+        "id": "urn:ngm:class:privacy-and-data-governance",
+        "label": "Privacy and Data Governance"
+      },
+      {
         "id": "urn:ngm:class:regulatory-compliance",
         "label": "Regulatory Compliance"
+      },
+      {
+        "id": "urn:ngm:class:regulatory-reporting",
+        "label": "Regulatory Reporting"
       },
       {
         "id": "urn:ngm:class:federated-learning",
@@ -280,20 +271,20 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:artificial-intelligence",
-        "label": "Artificial Intelligence"
-      },
-      {
-        "id": "urn:ngm:class:security",
-        "label": "Security"
-      },
-      {
         "id": "urn:ngm:class:ai-governance-and-ethics",
         "label": "AI Governance and Ethics"
       },
       {
+        "id": "urn:ngm:class:artificial-intelligence",
+        "label": "Artificial Intelligence"
+      },
+      {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
+      },
+      {
+        "id": "urn:ngm:class:security",
+        "label": "Security"
       },
       {
         "id": "urn:ngm:class:data-archiving",
@@ -316,6 +307,10 @@
       {
         "id": "urn:ngm:class:metadata-management",
         "label": "Metadata Management"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -355,23 +350,23 @@
     "standardizedBy": [
       {
         "id": "urn:ngm:class:dama-dmbok",
-        "label": "DAMA-DMBOK"
-      },
-      {
-        "id": "urn:ngm:class:iso-8000",
-        "label": "ISO 8000"
+        "label": "DAMA DMBOK"
       },
       {
         "id": "urn:ngm:class:gdpr",
         "label": "GDPR"
       },
       {
+        "id": "urn:ngm:class:iso-8000",
+        "label": "ISO 8000"
+      },
+      {
         "id": "urn:ngm:class:iso-iec",
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -380,24 +375,20 @@
         "label": "AI Governance Framework"
       },
       {
-        "id": "urn:ngm:class:data-ethics",
-        "label": "Data Ethics"
-      },
-      {
-        "id": "urn:ngm:class:data-protection",
-        "label": "Data Protection"
-      },
-      {
-        "id": "urn:ngm:class:master-data-management",
-        "label": "Master Data Management"
-      },
-      {
         "id": "urn:ngm:class:data-archiving",
         "label": "Data Archiving"
       },
       {
+        "id": "urn:ngm:class:data-ethics",
+        "label": "Data Ethics"
+      },
+      {
         "id": "urn:ngm:class:data-privacy",
         "label": "Data Privacy"
+      },
+      {
+        "id": "urn:ngm:class:data-protection",
+        "label": "Data Protection"
       },
       {
         "id": "urn:ngm:class:data-security",
@@ -406,6 +397,10 @@
       {
         "id": "urn:ngm:class:enterprise-architecture",
         "label": "Enterprise Architecture"
+      },
+      {
+        "id": "urn:ngm:class:information-governance",
+        "label": "Information Governance"
       }
     ]
   },

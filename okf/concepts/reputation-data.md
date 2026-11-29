@@ -14,7 +14,6 @@ hasPart:
   - urn:ngm:class:trust
   - urn:ngm:class:feedback-score
   - urn:ngm:class:behavioral-pattern
-  - urn:ngm:class:trust
 requires:
   - urn:ngm:class:timestamp-service
   - urn:ngm:class:data-storage
@@ -24,8 +23,6 @@ enables:
   - urn:ngm:class:fraud-detection
   - urn:ngm:class:trust
   - urn:ngm:class:access-control
-  - urn:ngm:class:trust
-  - urn:ngm:class:community
 dependsOn:
   - urn:ngm:class:verifiable-credentials
   - urn:ngm:class:cryptographic-signature
@@ -34,7 +31,6 @@ partOf:
   - urn:ngm:class:social-network-graph
   - urn:ngm:class:reputation-system
   - urn:ngm:class:trust-framework
-  - urn:ngm:class:social-network-graph
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

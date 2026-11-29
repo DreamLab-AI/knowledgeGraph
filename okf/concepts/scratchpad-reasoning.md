@@ -8,7 +8,7 @@ description: Scratchpad reasoning is a prompting and inference technique in whic
 maturity: emerging
 quality: 0.62
 is-a:
-  - urn:ngm:class:chain-of-thought-reasoning
+  - urn:ngm:class:chain-of-thought
 hasPart:
   - urn:ngm:class:reasoning
 enables:
@@ -25,7 +25,7 @@ uses:
 supports:
   - urn:ngm:class:interpretability
 partOf:
-  - urn:ngm:class:chain-of-thought-reasoning
+  - urn:ngm:class:chain-of-thought
 relatedTo:
   - urn:ngm:class:in-context-learning
   - urn:ngm:class:self-consistency

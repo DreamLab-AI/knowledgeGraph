@@ -42,12 +42,7 @@
     "supports": [],
     "standardizedBy": [],
     "partOf": [],
-    "relatedTo": [
-      {
-        "id": "urn:ngm:class:positioning-navigation-and-timing",
-        "label": "Positioning Navigation and Timing"
-      }
-    ]
+    "relatedTo": []
   },
   "inferredSuperClasses": [
     {

@@ -52,10 +52,6 @@
         "label": "Sleep Impact Assessment"
       },
       {
-        "id": "urn:ngm:class:cognitive-load-metric",
-        "label": "Cognitive Load Measurements"
-      },
-      {
         "id": "urn:ngm:class:emotional-wellness-scores",
         "label": "Emotional Wellness Scores"
       }
@@ -72,14 +68,6 @@
       {
         "id": "urn:ngm:class:usage-analytics",
         "label": "Usage Analytics"
-      },
-      {
-        "id": "urn:ngm:class:data-integration",
-        "label": "Health Data Integration"
-      },
-      {
-        "id": "urn:ngm:class:behavioural-analytics",
-        "label": "Behavioral Tracking"
       },
       {
         "id": "urn:ngm:class:temporal-analysis-tools",
@@ -145,14 +133,6 @@
       {
         "id": "urn:ngm:class:monitoring-system",
         "label": "User Health Monitoring System"
-      },
-      {
-        "id": "urn:ngm:class:monitoring-system",
-        "label": "User Health Monitoring System"
-      },
-      {
-        "id": "urn:ngm:class:platform-governance",
-        "label": "Platform Governance Framework"
       }
     ],
     "relatedTo": []
@@ -270,8 +250,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",

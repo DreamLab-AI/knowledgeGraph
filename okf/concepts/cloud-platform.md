@@ -14,7 +14,7 @@ hasPart:
   - urn:ngm:class:platform-layer
   - urn:ngm:class:technology-infrastructure-domain-component
   - urn:ngm:class:serverless-architecture
-  - urn:ngm:class:microservices-architecture
+  - urn:ngm:class:microservices
   - urn:ngm:class:container-orchestration
 requires:
   - urn:ngm:class:network-infrastructure
@@ -36,7 +36,6 @@ contrastsWith:
 bridgesTo:
   - urn:ngm:class:foundation-model
   - urn:ngm:class:inference-infrastructure
-  - urn:ngm:class:ai-inference-infrastructure
 uses:
   - urn:ngm:class:version-control
   - urn:ngm:class:data-pipeline

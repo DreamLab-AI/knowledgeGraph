@@ -44,8 +44,8 @@
     "bridgesTo": [],
     "uses": [
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
         "id": "urn:ngm:class:convolutional-neural-network",
@@ -207,12 +207,12 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:multimodal-model",
-        "label": "Multimodal Model"
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       },
       {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
+        "id": "urn:ngm:class:multimodal-model",
+        "label": "Multimodal Model"
       },
       {
         "id": "urn:ngm:class:blockchain",
@@ -314,7 +314,7 @@
       "label": "Cross-Modal Conditioning"
     },
     {
-      "slug": "transformer",
+      "slug": "transformer-architecture",
       "label": "Transformer"
     },
     {

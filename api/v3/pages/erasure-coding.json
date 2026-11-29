@@ -78,12 +78,8 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
-      },
-      {
-        "id": "urn:ngm:class:failure-domain",
-        "label": "Failure Domain"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       }
     ],
     "implements": [
@@ -104,10 +100,6 @@
       {
         "id": "urn:ngm:class:replication",
         "label": "Full Replication"
-      },
-      {
-        "id": "urn:ngm:class:replication",
-        "label": "Full Replication"
       }
     ],
     "bridgesTo": [
@@ -118,10 +110,6 @@
       {
         "id": "urn:ngm:class:danksharding",
         "label": "Danksharding"
-      },
-      {
-        "id": "urn:ngm:class:data-availability",
-        "label": "Data Availability Layer"
       },
       {
         "id": "urn:ngm:class:data-availability",
@@ -140,10 +128,6 @@
       {
         "id": "urn:ngm:class:linear-algebra",
         "label": "Linear Algebra"
-      },
-      {
-        "id": "urn:ngm:class:kzg-commitment",
-        "label": "KZG Commitments"
       }
     ],
     "supports": [
@@ -187,10 +171,6 @@
       {
         "id": "urn:ngm:class:secret-sharing",
         "label": "Secret Sharing"
-      },
-      {
-        "id": "urn:ngm:class:replication",
-        "label": "Replication Factor"
       }
     ]
   },
@@ -317,16 +297,16 @@
         "label": "Distributed Collaboration"
       },
       {
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
+      },
+      {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
       },
       {
         "id": "urn:ngm:class:spatial-computing",
         "label": "Spatial Computing"
-      },
-      {
-        "id": "urn:ngm:class:autonomous-system",
-        "label": "Autonomous System"
       }
     ],
     "dependsOn": [
@@ -385,6 +365,10 @@
       {
         "id": "urn:ngm:class:belief-propagation",
         "label": "Belief Propagation"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -415,8 +399,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -449,8 +433,8 @@
         "label": "Edge Computing"
       },
       {
-        "id": "urn:ngm:class:microservices",
-        "label": "Microservices"
+        "id": "urn:ngm:class:infra-computing-and-cloud",
+        "label": "Computing and Cloud"
       }
     ]
   },

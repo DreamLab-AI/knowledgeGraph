@@ -56,6 +56,10 @@
       {
         "id": "urn:ngm:class:identity-and-access-management",
         "label": "Identity and Access Management"
+      },
+      {
+        "id": "urn:ngm:class:virtual-world",
+        "label": "Virtual World"
       }
     ],
     "enables": [
@@ -76,8 +80,8 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:social-interaction",
-        "label": "Virtual Social Interaction"
+        "id": "urn:ngm:class:avatar-system",
+        "label": "Avatar System"
       }
     ],
     "dependsOn": [
@@ -110,12 +114,20 @@
       {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
+      },
+      {
+        "id": "urn:ngm:class:microsoft-mesh",
+        "label": "Microsoft Mesh"
+      },
+      {
+        "id": "urn:ngm:class:altspace-vr",
+        "label": "AltspaceVR"
       }
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:non-fungible-token",
-        "label": "Non-Fungible Token"
+        "id": "urn:ngm:class:nft",
+        "label": "NFT"
       },
       {
         "id": "urn:ngm:class:extended-reality",
@@ -151,6 +163,10 @@
       {
         "id": "urn:ngm:class:mixed-reality",
         "label": "Mixed Reality"
+      },
+      {
+        "id": "urn:ngm:class:metaverse",
+        "label": "Metaverse"
       }
     ]
   },
@@ -230,8 +246,8 @@
         "label": "Authentication Service"
       },
       {
-        "id": "urn:ngm:class:database-system",
-        "label": "Database System"
+        "id": "urn:ngm:class:database",
+        "label": "Database"
       },
       {
         "id": "urn:ngm:class:network-protocol",
@@ -300,6 +316,14 @@
     ],
     "contrastsWith": [
       {
+        "id": "urn:ngm:class:digital-twin",
+        "label": "Digital Twin"
+      },
+      {
+        "id": "urn:ngm:class:virtual-reality",
+        "label": "Virtual Reality"
+      },
+      {
         "id": "urn:ngm:class:pervasive-computing",
         "label": "Pervasive Computing"
       },
@@ -309,6 +333,10 @@
       }
     ],
     "bridgesTo": [
+      {
+        "id": "urn:ngm:class:social-platform",
+        "label": "Social Platform"
+      },
       {
         "id": "urn:ngm:class:3-d-reconstruction",
         "label": "3D Reconstruction"
@@ -336,13 +364,17 @@
       {
         "id": "urn:ngm:class:location-based-service",
         "label": "Location Based Service"
-      },
-      {
-        "id": "urn:ngm:class:augmented-reality",
-        "label": "Augmented Reality"
       }
     ],
     "uses": [
+      {
+        "id": "urn:ngm:class:avatar",
+        "label": "Avatar"
+      },
+      {
+        "id": "urn:ngm:class:game-engine",
+        "label": "Game Engine"
+      },
       {
         "id": "urn:ngm:class:computer-vision",
         "label": "Computer Vision"
@@ -366,14 +398,6 @@
       {
         "id": "urn:ngm:class:haptic-feedback",
         "label": "Haptic Feedback"
-      },
-      {
-        "id": "urn:ngm:class:head-mounted-display",
-        "label": "Head-Mounted Display"
-      },
-      {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
       }
     ],
     "supports": [
@@ -398,36 +422,36 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:sc-display-and-rendering",
-        "label": "Display and Rendering"
+        "id": "urn:ngm:class:adaptive-virtual-world",
+        "label": "Adaptive Virtual World"
       },
       {
-        "id": "urn:ngm:class:sc-interaction",
-        "label": "Interaction Technology"
+        "id": "urn:ngm:class:creator-economy",
+        "label": "Creator Economy"
       },
       {
-        "id": "urn:ngm:class:sc-standards-and-interop",
-        "label": "Standards and Interoperability"
+        "id": "urn:ngm:class:immersive-gaming",
+        "label": "Immersive Gaming"
       },
       {
-        "id": "urn:ngm:class:positioning-navigation-and-timing",
-        "label": "Positioning Navigation and Timing"
+        "id": "urn:ngm:class:metaverse-interoperability",
+        "label": "Metaverse Interoperability"
       },
       {
-        "id": "urn:ngm:class:affective-computing",
-        "label": "Affective Computing"
+        "id": "urn:ngm:class:open-metaverse",
+        "label": "Open Metaverse"
       },
       {
-        "id": "urn:ngm:class:conversational-ai",
-        "label": "Conversational AI"
+        "id": "urn:ngm:class:social-vr",
+        "label": "Social VR"
       },
       {
-        "id": "urn:ngm:class:user-experience-design",
-        "label": "User Experience Design"
+        "id": "urn:ngm:class:virtual-economy",
+        "label": "Virtual Economy"
       },
       {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
+        "id": "urn:ngm:class:virtual-environment",
+        "label": "Virtual Environment"
       }
     ]
   },
@@ -443,6 +467,18 @@
     {
       "slug": "virtual-world",
       "label": "Virtual World"
+    },
+    {
+      "slug": "avatar-system",
+      "label": "Avatar System"
+    },
+    {
+      "slug": "microsoft-mesh",
+      "label": "Microsoft Mesh"
+    },
+    {
+      "slug": "altspace-vr",
+      "label": "AltspaceVR"
     }
   ],
   "backlinks": [

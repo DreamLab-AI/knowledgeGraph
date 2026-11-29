@@ -4,7 +4,7 @@ type: Class
 title: ROC Curve
 resource: urn:ngm:class:roc-curve
 domain: machine-learning
-description: A graphical performance evaluation tool for binary classification models that plots the True Positive Rate (Recall/Sensitivity) against the False Positive Rate across all possible classification thresholds, visualising the trade-off between correctly identifying positive instances and incorrectly classifying negative instances as positive, enabling threshold selection, model comparison, and assess
+description: "A receiver operating characteristic (ROC) curve is a plot that shows how well a scoring classifier separates two classes, drawing the true positive rate against the false positive rate at every possible decision threshold. Developed in signal detection theory and later adopted in medicine and machine learning, it describes ranking quality independently of any single operating point and is usually "
 maturity: draft
 quality: 0.72
 is-a:
@@ -40,9 +40,9 @@ relatedTo:
   - urn:ngm:class:f1-score
   - urn:ngm:class:model-calibration
   - urn:ngm:class:cross-validation
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # ROC Curve
 
-A graphical performance evaluation tool for binary classification models that plots the True Positive Rate (Recall/Sensitivity) against the False Positive Rate across all possible classification thresholds, visualising the trade-off between correctly identifying positive instances and incorrectly classifying negative instances as positive, enabling threshold selection, model comparison, and assessment of a classifier's discriminative ability independent of class distribution or threshold choice.
+A receiver operating characteristic (ROC) curve is a plot that shows how well a scoring classifier separates two classes, drawing the true positive rate against the false positive rate at every possible decision threshold. Developed in signal detection theory and later adopted in medicine and machine learning, it describes ranking quality independently of any single operating point and is usually summarised by the area under the curve.

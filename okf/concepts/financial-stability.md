@@ -33,14 +33,12 @@ bridgesTo:
   - urn:ngm:class:decentralised-finance
   - urn:ngm:class:crypto-regulation
   - urn:ngm:class:central-bank-digital-currency
-  - urn:ngm:class:crypto-regulation
 standardizedBy:
   - urn:ngm:class:financial-stability-board
-  - urn:ngm:class:basel-committee
+  - urn:ngm:class:basel-committee-on-banking-supervision
   - urn:ngm:class:basel-committee-on-banking-supervision
   - urn:ngm:class:imf-financial-sector-assessment-programme
 relatedTo:
-  - urn:ngm:class:financial-regulation
   - urn:ngm:class:stablecoin
   - urn:ngm:class:anti-money-laundering
   - urn:ngm:class:prudential-supervision

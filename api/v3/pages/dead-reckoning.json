@@ -106,7 +106,7 @@
         "label": "Navigation"
       },
       {
-        "id": "urn:ngm:class:imu",
+        "id": "urn:ngm:class:inertial-measurement-unit",
         "label": "IMU"
       }
     ]
@@ -209,8 +209,8 @@
         "label": "Simultaneous Localisation and Mapping"
       },
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
+        "id": "urn:ngm:class:trajectory-planning",
+        "label": "Trajectory Planning"
       }
     ],
     "requires": [
@@ -231,7 +231,7 @@
         "label": "Sensor System"
       },
       {
-        "id": "urn:ngm:class:imu",
+        "id": "urn:ngm:class:inertial-measurement-unit",
         "label": "IMU"
       },
       {
@@ -277,8 +277,8 @@
         "label": "Robot Control"
       },
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
+        "id": "urn:ngm:class:bayesian-decision-theory",
+        "label": "Bayesian Decision Theory"
       }
     ],
     "dependsOn": [
@@ -303,8 +303,8 @@
         "label": "Linear Algebra"
       },
       {
-        "id": "urn:ngm:class:stochastic-processes",
-        "label": "Stochastic Processes"
+        "id": "urn:ngm:class:stochastic-process",
+        "label": "Stochastic Process"
       },
       {
         "id": "urn:ngm:class:bayes-theorem",
@@ -483,8 +483,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -495,14 +495,6 @@
       {
         "id": "urn:ngm:class:geolocation-accuracy",
         "label": "Geolocation Accuracy"
-      },
-      {
-        "id": "urn:ngm:class:global-navigation-satellite-system",
-        "label": "Global Navigation Satellite System"
-      },
-      {
-        "id": "urn:ngm:class:localisation",
-        "label": "Localization"
       },
       {
         "id": "urn:ngm:class:map-matching",
@@ -519,6 +511,14 @@
       {
         "id": "urn:ngm:class:robot-pose",
         "label": "Robot Pose"
+      },
+      {
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
+      },
+      {
+        "id": "urn:ngm:class:uncertainty",
+        "label": "Uncertainty"
       }
     ]
   },

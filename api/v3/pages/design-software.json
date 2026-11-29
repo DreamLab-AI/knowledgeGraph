@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Design software comprises applications used to create, edit, visualise, and publish visual, spatial, or interactive artefacts across disciplines including graphic design, user interface and user experience design, 3D modelling, architectural drafting, motion graphics, and industrial product design. These tools span 2D vector and raster editors, parametric and direct-modelling CAD environments, sculpting and procedural-generation suites, prototyping platforms, and real-time 3D authoring environments that feed directly into game engines and extended reality runtimes. Modern design software increasingly integrates generative AI assistance for layout suggestion, texture synthesis, mesh generation, and design-variant exploration. The category sits at the intersection of creative practice, software engineering, and spatial computing infrastructure, making it a foundational enabler of digital content pipelines across entertainment, architecture, manufacturing, and immersive media.",
+  "definition": "Design software is the family of applications used to create, edit, visualise and publish graphic, interface, spatial and engineering artefacts. It spans raster and vector editors, interface prototyping tools, 3D modelling, sculpting, animation and procedural suites, and parametric computer-aided design. It forms the authoring layer of digital content pipelines in media, architecture, manufacturing and immersive computing, and increasingly embeds generative AI assistants and agent interfaces.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:sc-platform-and-environment",
@@ -42,16 +42,12 @@
       {
         "id": "urn:ngm:class:vector-graphics-editor",
         "label": "Vector Graphics Editor"
-      },
-      {
-        "id": "urn:ngm:class:cad-software",
-        "label": "CAD Tool"
       }
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:graphics-processing-unit",
-        "label": "Graphics Processing Unit"
+        "id": "urn:ngm:class:gpu",
+        "label": "GPU"
       },
       {
         "id": "urn:ngm:class:file-format-standard",
@@ -118,10 +114,6 @@
       {
         "id": "urn:ngm:class:rasterization",
         "label": "Rasterisation"
-      },
-      {
-        "id": "urn:ngm:class:rasterization",
-        "label": "Rasterisation"
       }
     ],
     "supports": [
@@ -147,10 +139,6 @@
       {
         "id": "urn:ngm:class:content-pipeline",
         "label": "Content Pipeline"
-      },
-      {
-        "id": "urn:ngm:class:technology-stack",
-        "label": "Creative Technology Stack"
       }
     ],
     "relatedTo": [
@@ -285,8 +273,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",
@@ -450,5 +438,72 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://aousd.org/blog/aousd-year-in-review-a-landmark-year-for-openusd-standardization-and-growth-in-2025/"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://www.khronos.org/news/press/gltf-gaussian-splatting-press-release"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://radiancefields.com/platforms/aousd"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://www.khronos.org/blog/building-bridges-in-3d-aousd-and-khronos-collaborate-on-openusd-and-gltf-interoperability"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://blog.adobe.com/en/publish/2026/07/21/adobe-substance-3d-unveils-new-innovations-deliver-faster-workflows-openpbr-everywhere-digital-twins-scale"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://develop3d.com/visualisation/adobe-firefly-generative-ai-added-to-substance-3d/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.engineering.com/autodesk-introduces-neural-cad-at-au-2025/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.autodesk.com/products/fusion-360/blog/fusion-roadmap-2026/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://develop3d.com/ai/autodesks-most-ambitious-ai-play-yet/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.engineering.com/siemens-launches-solid-edge-2026-with-ai-design-copilot/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.engineering.com/autodesk-announces-fusion-mcp-servers-and-more-ai-updates/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://develop3d.com/ai/claude-for-cad-blender-autodesk-fusion"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.figma.com/blog/config-2026-recap/"
+    }
+  ]
 }

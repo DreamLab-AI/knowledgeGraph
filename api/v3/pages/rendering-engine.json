@@ -47,8 +47,8 @@
     "requires": [],
     "enables": [
       {
-        "id": "urn:ngm:class:virtual-reality-vr",
-        "label": "Virtual Reality (VR)"
+        "id": "urn:ngm:class:virtual-reality",
+        "label": "Virtual Reality"
       },
       {
         "id": "urn:ngm:class:immersive-experience",
@@ -98,8 +98,8 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:gaussian-splatting",
-        "label": "Gaussian Splatting"
+        "id": "urn:ngm:class:3-d-gaussian-splatting",
+        "label": "3D Gaussian Splatting"
       },
       {
         "id": "urn:ngm:class:game-engine",
@@ -232,16 +232,16 @@
         "label": "Scientific Visualisation"
       },
       {
-        "id": "urn:ngm:class:virtual-reality",
-        "label": "Virtual Reality"
-      },
-      {
         "id": "urn:ngm:class:immersive-computing",
         "label": "Immersive Computing"
       },
       {
         "id": "urn:ngm:class:metaverse",
         "label": "Metaverse"
+      },
+      {
+        "id": "urn:ngm:class:scene-understanding",
+        "label": "Scene Understanding"
       }
     ],
     "contrastsWith": [

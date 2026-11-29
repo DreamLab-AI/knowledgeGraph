@@ -9,7 +9,6 @@ maturity: established
 quality: 0.8
 is-a:
   - urn:ngm:class:sc-platform-and-environment
-  - urn:ngm:class:technology-domain
 hasPart:
   - urn:ngm:class:virtual-world
   - urn:ngm:class:augmented-reality
@@ -21,7 +20,7 @@ hasPart:
   - urn:ngm:class:metaverse-infrastructure
   - urn:ngm:class:extended-reality
 bridgesTo:
-  - urn:ngm:class:blockchain-technology
+  - urn:ngm:class:blockchain
   - urn:ngm:class:artificial-intelligence
   - urn:ngm:class:robotics-systems
   - urn:ngm:class:telecollaboration

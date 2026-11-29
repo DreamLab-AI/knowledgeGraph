@@ -23,14 +23,14 @@ enables:
   - urn:ngm:class:risk-assessment-engine
   - urn:ngm:class:enterprise-risk-management
 implements:
-  - urn:ngm:class:iso-31000-risk-management
+  - urn:ngm:class:iso-31000
   - urn:ngm:class:nist-cybersecurity-framework
 bridgesTo:
   - urn:ngm:class:ai-risk-management
   - urn:ngm:class:cybersecurity-risk-assessment
   - urn:ngm:class:supply-chain-risk-management
 standardizedBy:
-  - urn:ngm:class:iso-31000-risk-management
+  - urn:ngm:class:iso-31000
   - urn:ngm:class:nist-sp-800-30
 relatedTo:
   - urn:ngm:class:fault-tree-analysis

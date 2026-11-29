@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: OpenAI API
 resource: urn:ngm:class:openai-research-organisation-api
-domain: ai
+domain: artificial-intelligence
 description: The OpenAI API is a hosted programming interface that gives developers access to OpenAI's models for text generation, reasoning, embeddings, image generation, speech, and tool use over HTTP. Exposing capabilities through endpoints such as chat completions, responses, and embeddings, it abstracts model hosting, scaling, and inference behind a usage-priced REST interface with structured outputs, fun
 maturity: established
 quality: 0.8

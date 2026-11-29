@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Security Assertion Markup Language (SAML) is an XML-based open standard developed by OASIS that defines formats and protocols for exchanging authentication and authorisation data between an identity provider (IdP) and a service provider (SP). SAML 2.0, published in 2005, is the dominant version in enterprise deployments and enables web-based single sign-on by allowing the IdP to issue digitally signed XML assertions that service providers trust without requiring the user to re-authenticate. It decouples the identity layer from application services, enabling cross-domain federated identity across organisational and cloud boundaries.",
+  "definition": "Security Assertion Markup Language (SAML) is an open, XML-based standard from OASIS for exchanging authentication, attribute and authorisation information between an identity provider and a service provider. Version 2.0, approved in 2005, underpins browser-based single sign-on and identity federation in enterprises, universities and governments. An identity provider vouches for a user with a signed assertion that a service provider can trust without holding the user's credentials, so one login serves many organisations.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:federated-identity",
@@ -56,6 +56,14 @@
       {
         "id": "urn:ngm:class:identity-provider",
         "label": "Identity Provider"
+      },
+      {
+        "id": "urn:ngm:class:xml-encryption",
+        "label": "XML Encryption"
+      },
+      {
+        "id": "urn:ngm:class:xml-digital-signature",
+        "label": "XML Digital Signature"
       }
     ],
     "enables": [
@@ -99,6 +107,10 @@
       {
         "id": "urn:ngm:class:kerberos",
         "label": "Kerberos"
+      },
+      {
+        "id": "urn:ngm:class:ws-federation",
+        "label": "WS-Federation"
       }
     ],
     "bridgesTo": [
@@ -109,6 +121,10 @@
       {
         "id": "urn:ngm:class:cloud-identity",
         "label": "Cloud Identity"
+      },
+      {
+        "id": "urn:ngm:class:zero-trust-architecture",
+        "label": "Zero Trust Architecture"
       }
     ],
     "uses": [
@@ -127,6 +143,22 @@
       {
         "id": "urn:ngm:class:http-post-binding",
         "label": "HTTP POST Binding"
+      },
+      {
+        "id": "urn:ngm:class:xml",
+        "label": "XML"
+      },
+      {
+        "id": "urn:ngm:class:http",
+        "label": "HTTP"
+      },
+      {
+        "id": "urn:ngm:class:soap",
+        "label": "SOAP"
+      },
+      {
+        "id": "urn:ngm:class:transport-layer-security",
+        "label": "Transport Layer Security"
       }
     ],
     "supports": [],
@@ -151,12 +183,24 @@
         "label": "Zero Trust"
       },
       {
-        "id": "urn:ngm:class:identity-and-access-management",
-        "label": "Access Management"
+        "id": "urn:ngm:class:identity-provider",
+        "label": "Identity Provider"
       },
       {
-        "id": "urn:ngm:class:zero-trust",
-        "label": "Zero Trust"
+        "id": "urn:ngm:class:ai-provider",
+        "label": "Service Provider"
+      },
+      {
+        "id": "urn:ngm:class:access-control",
+        "label": "Access Control"
+      },
+      {
+        "id": "urn:ngm:class:attribute-based-access-control",
+        "label": "Attribute-Based Access Control"
+      },
+      {
+        "id": "urn:ngm:class:directory-service",
+        "label": "Directory Services"
       }
     ]
   },
@@ -195,12 +239,12 @@
   "inheritedRelations": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:identity-provider",
-        "label": "Identity Provider"
+        "id": "urn:ngm:class:ai-provider",
+        "label": "Service Provider"
       },
       {
-        "id": "urn:ngm:class:provider",
-        "label": "Service Provider"
+        "id": "urn:ngm:class:identity-provider",
+        "label": "Identity Provider"
       },
       {
         "id": "urn:ngm:class:security-assertion",
@@ -211,20 +255,20 @@
         "label": "Trust Framework"
       },
       {
+        "id": "urn:ngm:class:audit-trail",
+        "label": "Audit Trail"
+      },
+      {
+        "id": "urn:ngm:class:authentication-service",
+        "label": "Authentication Service"
+      },
+      {
+        "id": "urn:ngm:class:authorisation-engine",
+        "label": "Authorisation Engine"
+      },
+      {
         "id": "urn:ngm:class:decentralised-identifier",
         "label": "Decentralised Identifier"
-      },
-      {
-        "id": "urn:ngm:class:digital-wallet",
-        "label": "Digital Wallet"
-      },
-      {
-        "id": "urn:ngm:class:verifiable-credentials",
-        "label": "Verifiable Credential"
-      },
-      {
-        "id": "urn:ngm:class:access-control",
-        "label": "Access Control"
       }
     ],
     "requires": [
@@ -237,28 +281,28 @@
         "label": "Digital Certificates"
       },
       {
+        "id": "urn:ngm:class:api-gateway",
+        "label": "API Gateway"
+      },
+      {
         "id": "urn:ngm:class:cryptographic-key-management",
         "label": "Cryptographic Key Management"
       },
       {
-        "id": "urn:ngm:class:data-centre",
-        "label": "Data Center"
+        "id": "urn:ngm:class:cryptographic-protocol",
+        "label": "Cryptographic Protocol"
       },
       {
-        "id": "urn:ngm:class:hardware",
-        "label": "Hardware"
+        "id": "urn:ngm:class:directory-service",
+        "label": "Directory Service"
       },
       {
-        "id": "urn:ngm:class:operating-system",
-        "label": "Operating System"
+        "id": "urn:ngm:class:hardware-security-module",
+        "label": "Hardware Security Module"
       },
       {
-        "id": "urn:ngm:class:computational-infrastructure",
-        "label": "Computational Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:neural-network",
-        "label": "Neural Network"
+        "id": "urn:ngm:class:risk-assessment",
+        "label": "Risk Assessment"
       }
     ],
     "enables": [
@@ -271,48 +315,96 @@
         "label": "Zero Trust Architecture"
       },
       {
+        "id": "urn:ngm:class:audit-trail",
+        "label": "Audit Trail"
+      },
+      {
+        "id": "urn:ngm:class:passwordless-authentication",
+        "label": "Passwordless Authentication"
+      },
+      {
         "id": "urn:ngm:class:privacy-preserving-authentication",
         "label": "Privacy-Preserving Authentication"
       },
       {
+        "id": "urn:ngm:class:privileged-access-management",
+        "label": "Privileged Access Management"
+      },
+      {
+        "id": "urn:ngm:class:regulatory-compliance",
+        "label": "Regulatory Compliance"
+      },
+      {
         "id": "urn:ngm:class:self-sovereign-identity",
         "label": "Self Sovereign Identity"
-      },
-      {
-        "id": "urn:ngm:class:zero-knowledge-proof",
-        "label": "Zero-Knowledge Proof"
-      },
-      {
-        "id": "urn:ngm:class:artificial-intelligence",
-        "label": "Artificial Intelligence"
-      },
-      {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
-      },
-      {
-        "id": "urn:ngm:class:distributed-collaboration",
-        "label": "Distributed Collaboration"
       }
     ],
     "dependsOn": [
       {
+        "id": "urn:ngm:class:api-gateway",
+        "label": "API Gateway"
+      },
+      {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:cryptographic-protocol",
+        "label": "Cryptographic Protocol"
+      },
+      {
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
+      },
+      {
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
+      },
+      {
+        "id": "urn:ngm:class:graph-database",
+        "label": "Graph Database"
+      },
+      {
+        "id": "urn:ngm:class:metadata-management",
+        "label": "Metadata Management"
+      },
+      {
+        "id": "urn:ngm:class:public-key-infrastructure",
+        "label": "Public Key Infrastructure"
       }
     ],
     "implements": [
+      {
+        "id": "urn:ngm:class:fapi-2-0",
+        "label": "FAPI 2.0"
+      },
+      {
+        "id": "urn:ngm:class:fido2",
+        "label": "FIDO2"
+      },
+      {
+        "id": "urn:ngm:class:ldap",
+        "label": "LDAP"
+      },
+      {
+        "id": "urn:ngm:class:oauth-2-0",
+        "label": "OAuth 2.0"
+      },
       {
         "id": "urn:ngm:class:open-id-connect",
         "label": "OpenID Connect"
       },
       {
-        "id": "urn:ngm:class:w3-c-did-specification",
-        "label": "W3C DID Specification"
+        "id": "urn:ngm:class:scim-2-0",
+        "label": "SCIM 2.0"
+      },
+      {
+        "id": "urn:ngm:class:w3-c-did",
+        "label": "W3C DID"
+      },
+      {
+        "id": "urn:ngm:class:web-authn",
+        "label": "WebAuthn"
       }
     ],
     "contrastsWith": [
@@ -325,8 +417,20 @@
         "label": "Siloed Identity"
       },
       {
+        "id": "urn:ngm:class:decentralised-identity",
+        "label": "Decentralised Identity"
+      },
+      {
         "id": "urn:ngm:class:federated-identity",
         "label": "Federated Identity"
+      },
+      {
+        "id": "urn:ngm:class:perimeter-security",
+        "label": "Perimeter Security"
+      },
+      {
+        "id": "urn:ngm:class:self-sovereign-identity",
+        "label": "Self-Sovereign Identity"
       },
       {
         "id": "urn:ngm:class:application-layer",
@@ -385,20 +489,20 @@
         "label": "OpenID Connect"
       },
       {
-        "id": "urn:ngm:class:sidetree-protocol",
-        "label": "Sidetree Protocol"
+        "id": "urn:ngm:class:audit-trail",
+        "label": "Audit Trail"
       },
       {
-        "id": "urn:ngm:class:smart-contract",
-        "label": "Smart Contract"
+        "id": "urn:ngm:class:graph-database",
+        "label": "Graph Database"
       },
       {
-        "id": "urn:ngm:class:cryptographic-primitive",
-        "label": "Cryptographic Primitive"
+        "id": "urn:ngm:class:machine-learning",
+        "label": "Machine Learning"
       },
       {
-        "id": "urn:ngm:class:digital-certificate",
-        "label": "Digital Certificate"
+        "id": "urn:ngm:class:metadata-management",
+        "label": "Metadata Management"
       }
     ],
     "supports": [
@@ -419,20 +523,20 @@
         "label": "User Provisioning"
       },
       {
+        "id": "urn:ngm:class:cloud-computing",
+        "label": "Cloud Computing"
+      },
+      {
         "id": "urn:ngm:class:data-protection",
         "label": "Data Protection"
       },
       {
-        "id": "urn:ngm:class:regulatory-compliance",
-        "label": "Regulatory Compliance"
+        "id": "urn:ngm:class:decentralised-identity",
+        "label": "Decentralised Identity"
       },
       {
-        "id": "urn:ngm:class:fault-tolerance",
-        "label": "Fault Tolerance"
-      },
-      {
-        "id": "urn:ngm:class:high-availability",
-        "label": "High Availability"
+        "id": "urn:ngm:class:dev-sec-ops",
+        "label": "DevSecOps"
       }
     ],
     "standardizedBy": [
@@ -449,8 +553,16 @@
         "label": "OpenID Foundation"
       },
       {
+        "id": "urn:ngm:class:fido-alliance",
+        "label": "FIDO Alliance"
+      },
+      {
         "id": "urn:ngm:class:iso-iec-24760",
         "label": "ISO-IEC 24760"
+      },
+      {
+        "id": "urn:ngm:class:nist",
+        "label": "NIST"
       },
       {
         "id": "urn:ngm:class:world-wide-web-consortium",
@@ -459,10 +571,6 @@
       {
         "id": "urn:ngm:class:iso-iec",
         "label": "ISO/IEC"
-      },
-      {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
       }
     ],
     "partOf": [
@@ -473,8 +581,8 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:directory-service",
-        "label": "Directory Services"
+        "id": "urn:ngm:class:federated-credential-exchange",
+        "label": "Federated Credential Exchange"
       },
       {
         "id": "urn:ngm:class:privileged-access-management",
@@ -485,24 +593,24 @@
         "label": "SCIM"
       },
       {
-        "id": "urn:ngm:class:access-control",
-        "label": "Access Control"
+        "id": "urn:ngm:class:trust-framework-policy",
+        "label": "Trust Framework Policy"
       },
       {
-        "id": "urn:ngm:class:hyperledger-indy",
-        "label": "Hyperledger Indy"
+        "id": "urn:ngm:class:blockchain-network",
+        "label": "Blockchain Network"
       },
       {
-        "id": "urn:ngm:class:selective-disclosure",
-        "label": "Selective Disclosure"
+        "id": "urn:ngm:class:digital-currency",
+        "label": "Digital Currency"
       },
       {
-        "id": "urn:ngm:class:confidential-computing",
-        "label": "Confidential Computing"
+        "id": "urn:ngm:class:digital-infrastructure",
+        "label": "Digital Infrastructure"
       },
       {
-        "id": "urn:ngm:class:public-key-cryptography",
-        "label": "Public-Key Cryptography"
+        "id": "urn:ngm:class:governance-framework",
+        "label": "Governance Framework"
       }
     ]
   },
@@ -522,12 +630,28 @@
   ],
   "backlinks": [
     {
-      "slug": "access-control-system",
-      "label": "Access Control System"
+      "slug": "access-control",
+      "label": "Access Control"
+    },
+    {
+      "slug": "decentralised-identifier",
+      "label": "Decentralised Identifier"
+    },
+    {
+      "slug": "digital-workplace-platform",
+      "label": "Digital Workplace Platform"
     },
     {
       "slug": "distributed-identity",
       "label": "Distributed Identity"
+    },
+    {
+      "slug": "federated-credential-exchange",
+      "label": "Federated Credential Exchange"
+    },
+    {
+      "slug": "identity-management",
+      "label": "Identity Management"
     },
     {
       "slug": "identity-provider",
@@ -542,5 +666,102 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://docs.oasis-open.org/security/saml/v2.0/saml-core-2.0-os.pdf"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://docs.oasis-open.org/security/saml/Post2.0/sstc-saml-tech-overview-2.0.html"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://docs.oasis-open.org/security/saml/v2.0/saml-bindings-2.0-os.pdf"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://kantarainitiative.github.io/SAMLprofiles/saml2int.html"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://kantarainitiative.github.io/SAMLprofiles/eGovImplProfile.html"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.ukfederation.org.uk/library/uploads/Main/TechUpdate.pdf"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/migrate-adfs-saml-based-sso"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://docs.gitlab.com/tutorials/auth/saml_saas/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/publications/introducing-govuk-verify"
+    },
+    {
+      "id": "10",
+      "rel": "standard",
+      "resource": "https://ec.europa.eu/digital-building-blocks/sites/spaces/DIGITAL/pages/467109280/eIDAS+eID+Profile"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://ec.europa.eu/digital-building-blocks/sites/download/attachments/467109280/eIDAS%20SAML%20Message%20Format%20v.1.4.1_final.pdf"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://ec.europa.eu/digital-building-blocks/sites/download/attachments/467109280/eIDAS%20Interoperability%20Architecture%20v.1.4.1_final.pdf"
+    },
+    {
+      "id": "13",
+      "rel": "standard",
+      "resource": "https://csrc.nist.gov/pubs/sp/800/63/C/4/final"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.nist.gov/system/files/documents/2025/09/29/FINAL_PRESO_DIG_V4_For%20DISTRO.pdf"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://cheatsheetseries.owasp.org/cheatsheets/SAML_Security_Cheat_Sheet.html"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://nvd.nist.gov/vuln/detail/cve-2025-25291"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://portswigger.net/research/saml-roulette-the-hacker-always-wins"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://portswigger.net/research/the-fragile-lock"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "http://shibboleth.net/pipermail/announce/2024-September/000325.html"
+    }
+  ]
 }

@@ -88,10 +88,6 @@
         "label": "Neuromorphic Chip"
       },
       {
-        "id": "urn:ngm:class:neuromorphic-chips",
-        "label": "Neuromorphic Chips"
-      },
-      {
         "id": "urn:ngm:class:edge-computing",
         "label": "Edge Computing"
       },
@@ -114,6 +110,10 @@
       {
         "id": "urn:ngm:class:rendering-engine",
         "label": "Rendering Engine"
+      },
+      {
+        "id": "urn:ngm:class:runtime-environment",
+        "label": "Runtime Environment"
       }
     ],
     "requires": [
@@ -156,12 +156,12 @@
         "label": "Autonomous System"
       },
       {
-        "id": "urn:ngm:class:edge-ai-accelerator",
-        "label": "Edge AI Accelerator"
+        "id": "urn:ngm:class:edge-ai",
+        "label": "Edge AI"
       },
       {
-        "id": "urn:ngm:class:edge-ai-system",
-        "label": "Edge AI System"
+        "id": "urn:ngm:class:edge-ai-accelerator",
+        "label": "Edge AI Accelerator"
       },
       {
         "id": "urn:ngm:class:robotics",
@@ -345,8 +345,8 @@
       "label": "Telecollaboration and Telepresence"
     },
     {
-      "slug": "variational-autoencoders",
-      "label": "Variational Autoencoders"
+      "slug": "variational-autoencoder",
+      "label": "Variational Autoencoder"
     }
   ],
   "reviewBinding": {

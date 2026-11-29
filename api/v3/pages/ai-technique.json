@@ -84,10 +84,6 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:ai-application",
         "label": "AI Application"
       },
@@ -185,16 +181,8 @@
   "wikilinks": [],
   "backlinks": [
     {
-      "slug": "ai-agent-system",
-      "label": "AI Agent System"
-    },
-    {
       "slug": "ai-agent",
       "label": "AI Agent"
-    },
-    {
-      "slug": "ai-agents",
-      "label": "ai agents"
     },
     {
       "slug": "ai-companies",
@@ -217,8 +205,8 @@
       "label": "AI Liability"
     },
     {
-      "slug": "ai-risks",
-      "label": "AI Risks"
+      "slug": "ai-risk",
+      "label": "AI Risk"
     },
     {
       "slug": "ai-scrapers",
@@ -265,12 +253,12 @@
       "label": "Agent Harness"
     },
     {
-      "slug": "agentic-internet",
-      "label": "Agentic Internet"
+      "slug": "agent",
+      "label": "Agent"
     },
     {
-      "slug": "agents",
-      "label": "Agents"
+      "slug": "agentic-internet",
+      "label": "Agentic Internet"
     },
     {
       "slug": "algorithm",
@@ -293,12 +281,16 @@
       "label": "Asia Pacific Regulation"
     },
     {
-      "slug": "attention",
-      "label": "Attention"
+      "slug": "attention-mechanism",
+      "label": "Attention Mechanism"
     },
     {
       "slug": "bayes-filter",
       "label": "Bayes Filter"
+    },
+    {
+      "slug": "benchmark-evaluation",
+      "label": "Benchmark Evaluation"
     },
     {
       "slug": "bias-in-large-language-models",
@@ -313,8 +305,8 @@
       "label": "Call Centres"
     },
     {
-      "slug": "chatbots",
-      "label": "Chatbots"
+      "slug": "chatbot",
+      "label": "Chatbot"
     },
     {
       "slug": "checkpoints",
@@ -397,8 +389,8 @@
       "label": "Depth Estimation"
     },
     {
-      "slug": "diffusion-models",
-      "label": "Diffusion Models"
+      "slug": "diffusion-model",
+      "label": "Diffusion Model"
     },
     {
       "slug": "digital-society-harms",
@@ -415,10 +407,6 @@
     {
       "slug": "embodied-minds",
       "label": "Embodied Minds"
-    },
-    {
-      "slug": "evaluation-benchmarks-and-leaderboards",
-      "label": "Evaluation benchmarks and leaderboards"
     },
     {
       "slug": "fid-benchmark-protocol",
@@ -453,8 +441,8 @@
       "label": "Generative AI"
     },
     {
-      "slug": "generative-adversarial-networks",
-      "label": "Generative Adversarial Networks"
+      "slug": "generative-adversarial-network",
+      "label": "Generative Adversarial Network"
     },
     {
       "slug": "hand-tracking",
@@ -498,7 +486,7 @@
     },
     {
       "slug": "lo-ra-do-ra-etc",
-      "label": "LoRA DoRA etc"
+      "label": "Low-Rank Adaptation Variants"
     },
     {
       "slug": "ms-phi-models",
@@ -565,8 +553,8 @@
       "label": "Reasoning"
     },
     {
-      "slug": "retrieval-augmented-generation-rag",
-      "label": "Retrieval Augmented Generation - RAG"
+      "slug": "retrieval-augmented-generation",
+      "label": "retrieval-augmented generation"
     },
     {
       "slug": "safety-and-alignment",

@@ -41,16 +41,8 @@
         "label": "Evidence Authentication"
       },
       {
-        "id": "urn:ngm:class:authentication",
-        "label": "Evidence Authentication"
-      },
-      {
         "id": "urn:ngm:class:rule-encoding",
         "label": "Rule Encoding"
-      },
-      {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain Integration"
       }
     ],
     "enables": [
@@ -98,14 +90,14 @@
       "slug": "spatial-computing"
     },
     {
-      "id": "urn:ngm:class:dispute-resolution-mechanism",
-      "label": "Dispute Resolution Mechanism",
-      "slug": "dispute-resolution-mechanism"
-    },
-    {
       "id": "urn:ngm:class:human-computer-interaction",
       "label": "Human Computer Interaction",
       "slug": "human-computer-interaction"
+    },
+    {
+      "id": "urn:ngm:class:legal-framework",
+      "label": "Legal Framework",
+      "slug": "legal-framework"
     },
     {
       "id": "urn:ngm:class:ai-research-area",
@@ -116,11 +108,6 @@
       "id": "urn:ngm:class:infra-legal-and-regulatory",
       "label": "Legal and Regulatory",
       "slug": "infra-legal-and-regulatory"
-    },
-    {
-      "id": "urn:ngm:class:legal-framework",
-      "label": "Legal Framework",
-      "slug": "legal-framework"
     },
     {
       "id": "urn:ngm:class:artificial-intelligence",
@@ -187,6 +174,14 @@
         "label": "Evidence Collection"
       },
       {
+        "id": "urn:ngm:class:evidence-management",
+        "label": "Evidence Management"
+      },
+      {
+        "id": "urn:ngm:class:identity-verification",
+        "label": "Identity Verification"
+      },
+      {
         "id": "urn:ngm:class:legal-framework",
         "label": "Legal Framework"
       },
@@ -195,16 +190,8 @@
         "label": "Procedural Fairness"
       },
       {
-        "id": "urn:ngm:class:depth-sensing",
-        "label": "Depth Sensing"
-      },
-      {
-        "id": "urn:ngm:class:low-latency",
-        "label": "Low Latency"
-      },
-      {
-        "id": "urn:ngm:class:real-time-rendering",
-        "label": "Real-Time Rendering"
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       }
     ],
     "enables": [
@@ -215,6 +202,10 @@
       {
         "id": "urn:ngm:class:enforcement-mechanism",
         "label": "Enforcement Mechanism"
+      },
+      {
+        "id": "urn:ngm:class:automated-enforcement",
+        "label": "Automated Enforcement"
       },
       {
         "id": "urn:ngm:class:contract-enforcement",
@@ -229,16 +220,12 @@
         "label": "E-Contract Arbitration"
       },
       {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
+        "id": "urn:ngm:class:fair-adjudication",
+        "label": "Fair Adjudication"
       },
       {
-        "id": "urn:ngm:class:immersive-computing",
-        "label": "Immersive Computing"
-      },
-      {
-        "id": "urn:ngm:class:metaverse",
-        "label": "Metaverse"
+        "id": "urn:ngm:class:participant-protection",
+        "label": "Participant Protection"
       }
     ],
     "dependsOn": [
@@ -247,12 +234,12 @@
         "label": "Cryptoeconomic Incentive"
       },
       {
-        "id": "urn:ngm:class:escrow-system",
-        "label": "Escrow"
-      },
-      {
         "id": "urn:ngm:class:dispute-classification-system",
         "label": "Dispute Classification System"
+      },
+      {
+        "id": "urn:ngm:class:escrow-system",
+        "label": "Escrow"
       },
       {
         "id": "urn:ngm:class:legal-framework",
@@ -419,8 +406,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [

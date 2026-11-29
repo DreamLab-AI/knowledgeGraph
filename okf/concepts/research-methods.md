@@ -10,7 +10,7 @@ quality: 0.35
 is-a:
   - urn:ngm:class:sc-content-and-assets
 enables:
-  - urn:ngm:class:evaluation-benchmarks-and-leaderboards
+  - urn:ngm:class:benchmark-evaluation
 uses:
   - urn:ngm:class:user-research
 relatedTo:

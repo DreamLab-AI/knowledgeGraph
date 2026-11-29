@@ -17,11 +17,11 @@ requires:
   - urn:ngm:class:reprojection-error
 enables:
   - urn:ngm:class:sensor-fusion
-  - urn:ngm:class:slam
+  - urn:ngm:class:simultaneous-localisation-and-mapping
   - urn:ngm:class:localisation
   - urn:ngm:class:visual-inertial-odometry
   - urn:ngm:class:autonomous-driving-perception
-  - urn:ngm:class:robot-perception
+  - urn:ngm:class:robotics-perception
 dependsOn:
   - urn:ngm:class:sensor
 contrastsWith:
@@ -40,7 +40,7 @@ supports:
   - urn:ngm:class:autonomous-navigation
   - urn:ngm:class:3-d-reconstruction
 relatedTo:
-  - urn:ngm:class:imu
+  - urn:ngm:class:inertial-measurement-unit
   - urn:ngm:class:lidar
   - urn:ngm:class:camera-calibration
   - urn:ngm:class:spacecraft-magnetometer

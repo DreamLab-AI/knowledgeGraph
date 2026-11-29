@@ -8,7 +8,7 @@ description: Formal specifications and technical guidelines established by stand
 maturity: emerging
 quality: 0.68
 is-a:
-  - urn:ngm:class:technical-standards
+  - urn:ngm:class:technical-standard
 hasPart:
   - urn:ngm:class:data-format-standard
 requires:

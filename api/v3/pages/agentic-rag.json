@@ -4,18 +4,18 @@
   "slug": "agentic-rag",
   "public": true,
   "classIri": "urn:ngm:class:agentic-rag",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Agentic RAG is an architecture that augments retrieval-augmented generation with an autonomous agent loop, letting a language model plan, decide when and what to retrieve, issue multiple queries across heterogeneous sources, reflect on retrieved evidence quality, reformulate queries, and verify results before generating a final response. Unlike the single-pass retrieve-then-read pipeline of naive RAG, Agentic RAG treats retrieval as a first-class action in a multi-step reasoning cycle, enabling resolution of multi-hop questions, adaptive source selection, self-correction, and iterative evidence accumulation under agent-controlled stopping criteria.",
+  "definition": "Agentic RAG is a form of retrieval-augmented generation in which a language model acts as a controller over retrieval rather than receiving a fixed set of passages. The model decides whether to retrieve, rewrites queries, chooses among sources and tools, judges whether the evidence is sufficient, and loops until it can answer or reaches a budget. It trades extra latency and cost for better handling of multi-step questions.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:information-retrieval",
@@ -168,8 +168,8 @@
         "label": "Reranking"
       },
       {
-        "id": "urn:ngm:class:hybrid-retrieval",
-        "label": "Hybrid Retrieval"
+        "id": "urn:ngm:class:hybrid-search",
+        "label": "Hybrid Search"
       },
       {
         "id": "urn:ngm:class:adaptive-rag",
@@ -213,8 +213,8 @@
         "label": "Reranking"
       },
       {
-        "id": "urn:ngm:class:hybrid-retrieval",
-        "label": "Hybrid Retrieval"
+        "id": "urn:ngm:class:hybrid-search",
+        "label": "Hybrid Search"
       },
       {
         "id": "urn:ngm:class:embedding-search",
@@ -276,10 +276,6 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:retrieval-augmented-generation",
-        "label": "Retrieval-Augmented Generation"
-      },
-      {
         "id": "urn:ngm:class:rag-pipeline",
         "label": "RAG Pipeline"
       },
@@ -304,12 +300,8 @@
         "label": "Enterprise Search"
       },
       {
-        "id": "urn:ngm:class:agentic-workflow",
-        "label": "Agentic Workflow"
-      },
-      {
-        "id": "urn:ngm:class:ai-agents",
-        "label": "AI Agents"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:model-context-protocol",
@@ -371,24 +363,24 @@
         "label": "Relevance Ranking"
       },
       {
+        "id": "urn:ngm:class:chunking",
+        "label": "Chunking Strategy"
+      },
+      {
         "id": "urn:ngm:class:context-window-management",
         "label": "Context Window Management"
       },
       {
-        "id": "urn:ngm:class:agent-loop",
-        "label": "Agent Loop"
+        "id": "urn:ngm:class:document-store",
+        "label": "Document Store"
       },
       {
-        "id": "urn:ngm:class:plan-and-execute-pattern",
-        "label": "Plan and Execute Pattern"
+        "id": "urn:ngm:class:embedding-model",
+        "label": "Embedding Model"
       },
       {
-        "id": "urn:ngm:class:re-act-pattern",
-        "label": "ReAct Pattern"
-      },
-      {
-        "id": "urn:ngm:class:reflection-pattern",
-        "label": "Reflection Pattern"
+        "id": "urn:ngm:class:generator",
+        "label": "Generator"
       }
     ],
     "requires": [
@@ -401,28 +393,28 @@
         "label": "Tokenisation"
       },
       {
+        "id": "urn:ngm:class:attention-mechanism",
+        "label": "Attention Mechanism"
+      },
+      {
+        "id": "urn:ngm:class:data-preprocessing",
+        "label": "Corpus Preprocessing"
+      },
+      {
+        "id": "urn:ngm:class:dense-passage-retrieval",
+        "label": "Dense Passage Retrieval"
+      },
+      {
         "id": "urn:ngm:class:nearest-neighbor-search",
         "label": "Approximate Nearest Neighbour Search"
       },
       {
-        "id": "urn:ngm:class:agent-memory",
-        "label": "Agent Memory"
+        "id": "urn:ngm:class:text-embeddings",
+        "label": "Text Embeddings"
       },
       {
-        "id": "urn:ngm:class:context-window",
-        "label": "Context Window"
-      },
-      {
-        "id": "urn:ngm:class:function-calling",
-        "label": "Function Calling"
-      },
-      {
-        "id": "urn:ngm:class:tool-use",
-        "label": "Tool Use"
-      },
-      {
-        "id": "urn:ngm:class:computational-infrastructure",
-        "label": "Computational Infrastructure"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       }
     ],
     "enables": [
@@ -439,24 +431,24 @@
         "label": "Search Engine"
       },
       {
+        "id": "urn:ngm:class:citation-generation",
+        "label": "Citation Generation"
+      },
+      {
+        "id": "urn:ngm:class:domain-adaptation",
+        "label": "Domain Adaptation Without Fine-Tuning"
+      },
+      {
+        "id": "urn:ngm:class:factual-grounding",
+        "label": "Factual Grounding"
+      },
+      {
         "id": "urn:ngm:class:hallucination-reduction",
         "label": "Hallucination Mitigation"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
-      },
-      {
-        "id": "urn:ngm:class:ai-research-assistant",
-        "label": "AI Research Assistant"
-      },
-      {
-        "id": "urn:ngm:class:autonomous-agent",
-        "label": "Autonomous Agent"
-      },
-      {
-        "id": "urn:ngm:class:autonomous-coding",
-        "label": "Autonomous Coding"
+        "id": "urn:ngm:class:knowledge-currency",
+        "label": "Knowledge Currency"
       }
     ],
     "dependsOn": [
@@ -469,42 +461,62 @@
         "label": "Evaluation Metrics"
       },
       {
+        "id": "urn:ngm:class:attention-mechanism",
+        "label": "Attention Mechanism"
+      },
+      {
+        "id": "urn:ngm:class:information-theory",
+        "label": "Information Theory"
+      },
+      {
+        "id": "urn:ngm:class:knowledge-graphing",
+        "label": "Knowledge Graphing"
+      },
+      {
+        "id": "urn:ngm:class:vector-database",
+        "label": "Vector Database"
+      },
+      {
         "id": "urn:ngm:class:api-integration",
         "label": "API Integration"
       },
       {
         "id": "urn:ngm:class:inference",
         "label": "LLM Inference"
-      },
-      {
-        "id": "urn:ngm:class:orchestration",
-        "label": "Orchestration"
-      },
-      {
-        "id": "urn:ngm:class:deep-learning",
-        "label": "Deep Learning"
-      },
-      {
-        "id": "urn:ngm:class:neural-network",
-        "label": "Neural Networks"
-      },
-      {
-        "id": "urn:ngm:class:idempotency",
-        "label": "Idempotency"
       }
     ],
     "implements": [
       {
-        "id": "urn:ngm:class:plan-and-execute-pattern",
-        "label": "Plan-and-Execute Pattern"
+        "id": "urn:ngm:class:bm25",
+        "label": "BM25"
       },
       {
-        "id": "urn:ngm:class:re-act-pattern",
-        "label": "ReAct Pattern"
+        "id": "urn:ngm:class:colbertv2",
+        "label": "ColBERTv2"
       },
       {
-        "id": "urn:ngm:class:reflection-pattern",
-        "label": "Reflection Pattern"
+        "id": "urn:ngm:class:contextual-retrieval",
+        "label": "Contextual Retrieval"
+      },
+      {
+        "id": "urn:ngm:class:dense-passage-retrieval",
+        "label": "Dense Passage Retrieval"
+      },
+      {
+        "id": "urn:ngm:class:graph-rag",
+        "label": "GraphRAG"
+      },
+      {
+        "id": "urn:ngm:class:hyde",
+        "label": "HyDE"
+      },
+      {
+        "id": "urn:ngm:class:raptor",
+        "label": "RAPTOR"
+      },
+      {
+        "id": "urn:ngm:class:self-rag",
+        "label": "Self-RAG"
       }
     ],
     "contrastsWith": [
@@ -517,6 +529,18 @@
         "label": "Database Query"
       },
       {
+        "id": "urn:ngm:class:in-context-learning",
+        "label": "In-Context Learning"
+      },
+      {
+        "id": "urn:ngm:class:model-training",
+        "label": "Model Training"
+      },
+      {
+        "id": "urn:ngm:class:prompt-engineering",
+        "label": "Prompt Engineering"
+      },
+      {
         "id": "urn:ngm:class:robotic-process-automation",
         "label": "Robotic Process Automation"
       },
@@ -527,18 +551,6 @@
       {
         "id": "urn:ngm:class:traditional-workflow-orchestration",
         "label": "Traditional Workflow Orchestration"
-      },
-      {
-        "id": "urn:ngm:class:rule-based-systems",
-        "label": "Rule-Based Systems"
-      },
-      {
-        "id": "urn:ngm:class:symbolic-ai",
-        "label": "Symbolic AI"
-      },
-      {
-        "id": "urn:ngm:class:batch-processing",
-        "label": "Batch Processing"
       }
     ],
     "bridgesTo": [
@@ -581,35 +593,59 @@
         "label": "Semantic Search"
       },
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
         "id": "urn:ngm:class:vector-database",
         "label": "Vector Database"
       },
       {
-        "id": "urn:ngm:class:word-embeddings",
-        "label": "Word Embeddings"
+        "id": "urn:ngm:class:word-embedding",
+        "label": "Word Embedding"
       },
       {
-        "id": "urn:ngm:class:knowledge-base",
-        "label": "Knowledge Base"
+        "id": "urn:ngm:class:agent-frameworks",
+        "label": "Agent Frameworks"
       },
       {
-        "id": "urn:ngm:class:large-language-model",
-        "label": "Large Language Model"
+        "id": "urn:ngm:class:benchmark-evaluation",
+        "label": "Benchmark Evaluation"
       },
       {
-        "id": "urn:ngm:class:transformer-architecture",
-        "label": "Transformer Architecture"
+        "id": "urn:ngm:class:constitutional-ai-training-methodology-language-model-family",
+        "label": "Constitutional AI Language Model Family"
       },
       {
-        "id": "urn:ngm:class:model-context-protocol",
-        "label": "Model Context Protocol"
+        "id": "urn:ngm:class:cross-encoder-reranking",
+        "label": "Cross-Encoder Reranking"
       }
     ],
     "supports": [
+      {
+        "id": "urn:ngm:class:code-navigation",
+        "label": "Code Navigation"
+      },
+      {
+        "id": "urn:ngm:class:compliance-monitoring",
+        "label": "Compliance Monitoring"
+      },
+      {
+        "id": "urn:ngm:class:customer-support-automation",
+        "label": "Customer Support Automation"
+      },
+      {
+        "id": "urn:ngm:class:legal-ai",
+        "label": "Legal AI"
+      },
+      {
+        "id": "urn:ngm:class:medical-ai",
+        "label": "Medical AI"
+      },
+      {
+        "id": "urn:ngm:class:scientific-literature-mining",
+        "label": "Scientific Literature Mining"
+      },
       {
         "id": "urn:ngm:class:ai-alignment",
         "label": "AI Alignment"
@@ -617,17 +653,29 @@
       {
         "id": "urn:ngm:class:ai-safety",
         "label": "AI Safety"
-      },
-      {
-        "id": "urn:ngm:class:human-in-the-loop",
-        "label": "Human-in-the-Loop"
-      },
-      {
-        "id": "urn:ngm:class:robotic-process-automation",
-        "label": "Robotic Process Automation"
       }
     ],
     "standardizedBy": [
+      {
+        "id": "urn:ngm:class:ares-framework",
+        "label": "ARES Framework"
+      },
+      {
+        "id": "urn:ngm:class:beir-benchmark",
+        "label": "BEIR Benchmark"
+      },
+      {
+        "id": "urn:ngm:class:mteb-benchmark",
+        "label": "MTEB Benchmark"
+      },
+      {
+        "id": "urn:ngm:class:ragas-framework",
+        "label": "RAGAS Framework"
+      },
+      {
+        "id": "urn:ngm:class:trec-deep-learning-track",
+        "label": "TREC Deep Learning Track"
+      },
       {
         "id": "urn:ngm:class:bpmn",
         "label": "BPMN"
@@ -657,24 +705,24 @@
         "label": "Approximate Nearest Neighbour"
       },
       {
+        "id": "urn:ngm:class:agent",
+        "label": "Agent"
+      },
+      {
         "id": "urn:ngm:class:agentic-ai",
         "label": "Agentic AI"
       },
       {
-        "id": "urn:ngm:class:ai-inference",
-        "label": "AI Inference Architecture"
+        "id": "urn:ngm:class:agentic-internet",
+        "label": "Agentic Internet"
       },
       {
-        "id": "urn:ngm:class:information-retrieval",
-        "label": "Information Retrieval"
+        "id": "urn:ngm:class:ai-application",
+        "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:knowledge-graph",
-        "label": "Knowledge Graph"
-      },
-      {
-        "id": "urn:ngm:class:agent-frameworks",
-        "label": "Agent Frameworks"
+        "id": "urn:ngm:class:ai-search",
+        "label": "AI Search"
       }
     ]
   },
@@ -812,10 +860,6 @@
       "label": "Knowledge Grounding"
     },
     {
-      "slug": "ai-agents",
-      "label": "AI Agents"
-    },
-    {
       "slug": "agent-orchestrator",
       "label": "Agent Orchestrator"
     },
@@ -894,21 +938,175 @@
       "label": "Customer Support Automation"
     },
     {
-      "slug": "llm-application-frameworks",
-      "label": "LLM Application Frameworks"
+      "slug": "llm-application-framework",
+      "label": "LLM Application Framework"
+    },
+    {
+      "slug": "neural-information-retrieval",
+      "label": "Neural Information Retrieval"
+    },
+    {
+      "slug": "parametric-knowledge",
+      "label": "Parametric Knowledge"
     },
     {
       "slug": "progressive-disclosure-harnesses",
       "label": "Progressive Disclosure Harnesses"
     },
     {
-      "slug": "retrieval-augmented-generation-rag",
-      "label": "Retrieval Augmented Generation - RAG"
+      "slug": "retrieval-augmented-generation",
+      "label": "retrieval-augmented generation"
+    },
+    {
+      "slug": "source-attribution",
+      "label": "Source Attribution"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2005.11401"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2004.04906"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2007.01282"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2112.04426"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2208.03299"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1603.09320"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2210.03629"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2212.10509"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2305.06983"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2310.11511"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2401.15884"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2403.14403"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2501.09136"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2212.10496"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2304.09542"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2401.18059"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2310.04408"
+    },
+    {
+      "id": "18",
+      "rel": "standard",
+      "resource": "https://modelcontextprotocol.io/specification/2026-07-28"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://blog.modelcontextprotocol.io/posts/2026-07-28/"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2404.16130"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.microsoft.com/en-us/research/blog/lazygraphrag-setting-a-new-standard-for-quality-and-cost/"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2601.07711"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2309.15217"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2104.08663"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2210.07316"
+    },
+    {
+      "id": "26",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://www.europarl.europa.eu/legislative-train/spotlight-Simplification%202024-2029/file-digital-omnibus-on-ai"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://modelcontextprotocol.io/development/roadmap"
+    }
+  ]
 }

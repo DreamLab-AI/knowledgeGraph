@@ -4,7 +4,7 @@ type: Class
 title: Cross-Modal Conditioning
 resource: urn:ngm:class:cross-modal-conditioning
 domain: artificial-intelligence
-description: "Cross-modal conditioning is a generative modelling technique in which a model producing output in one sensory or representational modality is guided at inference time by a conditioning signal derived from a different modality, typically via cross-attention or adapter mechanisms that inject encoded representations of the conditioning input into the backbone network's intermediate layers. It is the "
+description: Cross-modal conditioning is the practice of steering a generative model that produces output in one modality with a signal encoded from a different modality, such as text guiding an image, depth maps guiding a photograph, or video guiding a soundtrack. The conditioning input is encoded into embeddings and injected into the generating network, usually through cross-attention or lightweight adapters
 maturity: established
 quality: 0.9
 is-a:
@@ -71,12 +71,11 @@ relatedTo:
   - urn:ngm:class:ip-adapter
   - urn:ngm:class:control-net
   - urn:ngm:class:lora
-  - urn:ngm:class:stable-diffusion
   - urn:ngm:class:large-language-model
   - urn:ngm:class:adapter-tuning
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:59:51Z"}
 ---
 
 # Cross-Modal Conditioning
 
-Cross-modal conditioning is a generative modelling technique in which a model producing output in one sensory or representational modality is guided at inference time by a conditioning signal derived from a different modality, typically via cross-attention or adapter mechanisms that inject encoded representations of the conditioning input into the backbone network's intermediate layers. It is the foundational mechanism enabling text-to-image synthesis, text-to-audio generation, audio-driven video synthesis, depth-conditioned inpainting, and other heterogeneous generation tasks where the semantic intent is expressed in one modality and realised in another.
+Cross-modal conditioning is the practice of steering a generative model that produces output in one modality with a signal encoded from a different modality, such as text guiding an image, depth maps guiding a photograph, or video guiding a soundtrack. The conditioning input is encoded into embeddings and injected into the generating network, usually through cross-attention or lightweight adapters, so that intent stated in one medium is realised in another.

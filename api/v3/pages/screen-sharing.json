@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Screen sharing is the real-time capture and transmission of a computing device's visual display output \u2014 encompassing full-desktop, application-window, browser-tab, and mobile-device viewports \u2014 to one or more remote participants over a network, enabling synchronous visual communication of interf...",
+  "definition": "Screen sharing is the real-time capture of a device's display, an application window or a browser tab, and its transmission to one or more remote viewers. It turns a private work surface into a shared one for demonstration, support, teaching and review. Implementations range from framebuffer protocols such as VNC and RDP, which can also pass input back, to browser-based capture over WebRTC and broadcast-grade LAN video such as NDI.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:dc-communication",
@@ -102,16 +102,16 @@
         "label": "Operating System Capture APIs"
       },
       {
-        "id": "urn:ngm:class:transport-protocol",
-        "label": "Real-time Transport Protocol"
-      },
-      {
         "id": "urn:ngm:class:network-device-interface",
         "label": "Network Device Interface"
       },
       {
         "id": "urn:ngm:class:session-signalling",
         "label": "Session Signalling"
+      },
+      {
+        "id": "urn:ngm:class:nat-traversal",
+        "label": "NAT Traversal"
       }
     ],
     "enables": [
@@ -134,10 +134,6 @@
       {
         "id": "urn:ngm:class:visual-design-review",
         "label": "Visual Design Review"
-      },
-      {
-        "id": "urn:ngm:class:remote-assistance",
-        "label": "Remote Technical Support"
       },
       {
         "id": "urn:ngm:class:live-code-demonstration",
@@ -196,10 +192,6 @@
         "label": "RFB Protocol"
       },
       {
-        "id": "urn:ngm:class:h-264",
-        "label": "H.264 Screen Content Coding"
-      },
-      {
         "id": "urn:ngm:class:ndi-protocol",
         "label": "NDI Protocol"
       }
@@ -243,10 +235,6 @@
       {
         "id": "urn:ngm:class:web-rtc",
         "label": "WebRTC"
-      },
-      {
-        "id": "urn:ngm:class:stun-and-turn",
-        "label": "STUN TURN Servers"
       },
       {
         "id": "urn:ngm:class:gpu-hardware-encoding",
@@ -297,24 +285,8 @@
         "label": "W3C Screen Capture API"
       },
       {
-        "id": "urn:ngm:class:screen-capture-api",
-        "label": "W3C Screen Capture API"
-      },
-      {
-        "id": "urn:ngm:class:web-rtc",
-        "label": "IETF WebRTC"
-      },
-      {
-        "id": "urn:ngm:class:h-264",
-        "label": "ITU-T H.264"
-      },
-      {
         "id": "urn:ngm:class:alliance-for-open-media-av1",
         "label": "Alliance for Open Media AV1"
-      },
-      {
-        "id": "urn:ngm:class:smpte-st-2128",
-        "label": "SMPTE NDI Standard"
       }
     ],
     "partOf": [],
@@ -407,11 +379,6 @@
       "slug": "robotics"
     },
     {
-      "id": "urn:ngm:class:roboticsdomain",
-      "label": "RoboticsDomain",
-      "slug": "roboticsdomain"
-    },
-    {
       "id": "urn:ngm:class:automation",
       "label": "Automation",
       "slug": "automation"
@@ -499,16 +466,16 @@
         "label": "Latency"
       },
       {
-        "id": "urn:ngm:class:nat-traversal",
-        "label": "NAT Traversal"
-      },
-      {
         "id": "urn:ngm:class:network-latency",
         "label": "Network Latency"
       },
       {
         "id": "urn:ngm:class:network-protocol",
         "label": "Network Protocol"
+      },
+      {
+        "id": "urn:ngm:class:network-synchronization",
+        "label": "Network Synchronization"
       }
     ],
     "enables": [
@@ -589,6 +556,14 @@
         "label": "Information Architecture"
       },
       {
+        "id": "urn:ngm:class:internet-protocol-suite",
+        "label": "Internet Protocol Suite"
+      },
+      {
+        "id": "urn:ngm:class:osi-model",
+        "label": "OSI Model"
+      },
+      {
         "id": "urn:ngm:class:containerisation",
         "label": "Containerisation"
       },
@@ -607,8 +582,8 @@
         "label": "Co-Located Collaboration"
       },
       {
-        "id": "urn:ngm:class:asynchronous-messaging",
-        "label": "Asynchronous Messaging"
+        "id": "urn:ngm:class:asynchronous-communication",
+        "label": "Asynchronous Communication"
       },
       {
         "id": "urn:ngm:class:batch-processing",
@@ -619,16 +594,16 @@
         "label": "Store and Forward"
       },
       {
+        "id": "urn:ngm:class:proprietary-interface",
+        "label": "Proprietary Interface"
+      },
+      {
         "id": "urn:ngm:class:autonomous-robot",
         "label": "Autonomous Robot"
       },
       {
         "id": "urn:ngm:class:data-architecture",
         "label": "Data Architecture"
-      },
-      {
-        "id": "urn:ngm:class:software-architecture",
-        "label": "Software Architecture"
       }
     ],
     "bridgesTo": [
@@ -641,8 +616,8 @@
         "label": "Decentralised Autonomous Organisation"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:spatial-computing",
@@ -675,7 +650,7 @@
         "label": "Edge Computing"
       },
       {
-        "id": "urn:ngm:class:conflict-free-replicated-data-type",
+        "id": "urn:ngm:class:crdt",
         "label": "Conflict-Free Replicated Data Type"
       },
       {
@@ -709,6 +684,18 @@
         "label": "Project Management"
       },
       {
+        "id": "urn:ngm:class:cloud-computing",
+        "label": "Cloud Computing"
+      },
+      {
+        "id": "urn:ngm:class:edge-computing",
+        "label": "Edge Computing"
+      },
+      {
+        "id": "urn:ngm:class:internet-of-things",
+        "label": "Internet of Things"
+      },
+      {
         "id": "urn:ngm:class:assistive-robotics",
         "label": "Assistive Robotics"
       },
@@ -719,18 +706,6 @@
       {
         "id": "urn:ngm:class:telepresence",
         "label": "Telepresence"
-      },
-      {
-        "id": "urn:ngm:class:fault-tolerance",
-        "label": "Fault Tolerance"
-      },
-      {
-        "id": "urn:ngm:class:high-availability",
-        "label": "High Availability"
-      },
-      {
-        "id": "urn:ngm:class:scalability",
-        "label": "Scalability"
       }
     ],
     "standardizedBy": [
@@ -741,6 +716,14 @@
       {
         "id": "urn:ngm:class:world-wide-web-consortium",
         "label": "World Wide Web Consortium"
+      },
+      {
+        "id": "urn:ngm:class:ieee",
+        "label": "IEEE"
+      },
+      {
+        "id": "urn:ngm:class:iso",
+        "label": "ISO"
       },
       {
         "id": "urn:ngm:class:dublin-core",
@@ -755,16 +738,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
-      },
-      {
-        "id": "urn:ngm:class:cloud-native-computing-foundation",
-        "label": "Cloud Native Computing Foundation"
-      },
-      {
-        "id": "urn:ngm:class:ieee",
-        "label": "IEEE"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -1116,5 +1091,107 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.cl.cam.ac.uk/research/dtg/attarchive/pub/docs/att/tr.98.1.pdf"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc6143.html"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://learn.microsoft.com/openspecs/windows_protocols/ms-rdpbcgr"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/2016/WD-screen-capture-20160714/"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/screen-capture/"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc8445.txt"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc8656.html"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/info/rfc3711"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.vizrt.com/wp-content/uploads/2024/11/NDI_Best_Practices_with_TriCaster__Final__1_-1.pdf"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://docs.ndi.video/brand/ndi-formats/understanding-ndi-formats/ndi-hx3"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://docs.ndi.video/all/~gitbook/pdf?limit=100"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://learn.microsoft.com/en-us/windows/apps/develop/media-authoring-processing/screen-capture"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://developer.apple.com/documentation/screencapturekit"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://developer.apple.com/documentation/screencapturekit/capturing-screen-content-on-ios"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://developer.android.com/media/grow/media-projection"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://flatpak.github.io/xdg-desktop-portal/docs/doc-org.freedesktop.portal.ScreenCast.html"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://flatpak.github.io/xdg-desktop-portal/docs/doc-org.freedesktop.portal.RemoteDesktop.html"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/pdf/2011.14068"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.jmvalin.ca/papers/AV1_tools.pdf"
+    },
+    {
+      "id": "20",
+      "rel": "standard",
+      "resource": "https://aomedia.org/docs/AV1_ToolDescription_v11-clean.pdf"
+    }
+  ]
 }

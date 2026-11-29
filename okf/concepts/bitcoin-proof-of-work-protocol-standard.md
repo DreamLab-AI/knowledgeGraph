@@ -17,11 +17,9 @@ enables:
   - urn:ngm:class:strategic-bitcoin-reserve
   - urn:ngm:class:sovereign-bitcoin-adoption
   - urn:ngm:class:bitcoin-proof-of-work-protocol-etf
-  - urn:ngm:class:strategic-bitcoin-reserve
 dependsOn:
   - urn:ngm:class:network-effects
   - urn:ngm:class:public-key-cryptography
-  - urn:ngm:class:network-effects
 contrastsWith:
   - urn:ngm:class:inflation
   - urn:ngm:class:fiat-currency

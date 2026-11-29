@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Tool-Augmented Reasoning
 resource: urn:ngm:class:tool-augmented-reasoning
-domain: ai
+domain: artificial-intelligence
 description: Tool-augmented reasoning is an approach in which a language model invokes external tools such as calculators, search or code execution to solve tasks beyond its parametric knowledge. The model interleaves reasoning steps with tool calls.
 maturity: established
 quality: 0.6

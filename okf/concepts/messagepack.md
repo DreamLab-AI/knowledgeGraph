@@ -8,14 +8,14 @@ description: "MessagePack is a binary data serialisation format that encodes str
 maturity: established
 quality: 0.62
 is-a:
-  - urn:ngm:class:data-serialization
+  - urn:ngm:class:serialisation
 requires:
   - urn:ngm:class:binary-encoding
 enables:
   - urn:ngm:class:message-queue
   - urn:ngm:class:embedded-system
 implements:
-  - urn:ngm:class:data-serialization
+  - urn:ngm:class:serialisation
 contrastsWith:
   - urn:ngm:class:json
   - urn:ngm:class:protocol-buffer
@@ -26,7 +26,7 @@ uses:
 supports:
   - urn:ngm:class:internet-of-things
 partOf:
-  - urn:ngm:class:data-serialization
+  - urn:ngm:class:serialisation
 relatedTo:
   - urn:ngm:class:json
   - urn:ngm:class:cbor

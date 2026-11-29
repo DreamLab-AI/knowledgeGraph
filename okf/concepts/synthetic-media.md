@@ -3,14 +3,13 @@ okf_version: "0.2"
 type: Class
 title: Synthetic Media
 resource: urn:ngm:class:synthetic-media
-domain: ai
+domain: artificial-intelligence
 description: Synthetic Media refers to audio, video, image, and text content that is wholly generated or substantially manipulated by computational systems — primarily AI models — rather than captured directly from reality. It encompasses outputs from generative adversarial networks, diffusion models, large language models, neural text-to-speech systems, and neural rendering pipelines, including deepfakes, AI-
 maturity: emerging
 quality: 0.72
 is-a:
   - urn:ngm:class:generative-ai
 hasPart:
-  - urn:ngm:class:text-to-speech
   - urn:ngm:class:text-to-speech
   - urn:ngm:class:synthetic-video
   - urn:ngm:class:ai-generated-text

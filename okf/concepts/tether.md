@@ -9,7 +9,6 @@ maturity: established
 quality: 0.72
 is-a:
   - urn:ngm:class:stablecoin
-  - urn:ngm:class:digital-asset-domain
 requires:
   - urn:ngm:class:blockchain
   - urn:ngm:class:fiat-currency
@@ -31,8 +30,6 @@ bridgesTo:
   - urn:ngm:class:infra-legal-and-regulatory
   - urn:ngm:class:financial-regulation
   - urn:ngm:class:systemic-risk
-  - urn:ngm:class:decentralised-finance-domain
-  - urn:ngm:class:regulatory-domain
 uses:
   - urn:ngm:class:smart-contract
   - urn:ngm:class:ethereum

@@ -1,0 +1,413 @@
+{
+  "id": "urn:visionflow:page:d3422ef8ce884a5577ae423ed0aaabbb82e5f6babfd92eae58dea28701ae9d4e",
+  "title": "Behavioural Science",
+  "slug": "behavioural-science",
+  "public": true,
+  "classIri": "urn:ngm:class:behavioural-science",
+  "domain": "artificial-intelligence",
+  "provenance": {
+    "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
+    "label": "jjohare",
+    "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
+    "via": "agent:fill-mesh/1.0"
+  },
+  "certification": {
+    "state": "pending",
+    "keys": []
+  },
+  "definition": "Behavioural science is the interdisciplinary empirical study of how people and other organisms act, decide and change their behaviour. It draws on psychology, neuroscience, economics, sociology and anthropology, and tests explanations of behaviour through observation and controlled experiment. Its applied branch, often called behavioural insights, uses the findings to design policies, products and services, and to measure whether the resulting interventions change what people do.",
+  "subClassOf": [
+    {
+      "id": "urn:ngm:class:psychology",
+      "label": "Psychology"
+    }
+  ],
+  "entityType": "Class",
+  "qualityScore": 0.0,
+  "maturity": "emerging",
+  "relationships": {
+    "hasPart": [],
+    "requires": [],
+    "enables": [],
+    "dependsOn": [],
+    "implements": [],
+    "contrastsWith": [],
+    "bridgesTo": [],
+    "uses": [],
+    "supports": [],
+    "standardizedBy": [],
+    "partOf": [],
+    "relatedTo": []
+  },
+  "inferredSuperClasses": [
+    {
+      "id": "urn:ngm:class:ai-research-area",
+      "label": "AI Research Area",
+      "slug": "ai-research-area"
+    },
+    {
+      "id": "urn:ngm:class:artificial-intelligence",
+      "label": "Artificial Intelligence",
+      "slug": "artificial-intelligence"
+    }
+  ],
+  "inheritedRelations": {
+    "hasPart": [
+      {
+        "id": "urn:ngm:class:ai-alignment",
+        "label": "AI Alignment"
+      },
+      {
+        "id": "urn:ngm:class:ai-safety",
+        "label": "AI Safety"
+      },
+      {
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
+      },
+      {
+        "id": "urn:ngm:class:deep-learning",
+        "label": "Deep Learning"
+      },
+      {
+        "id": "urn:ngm:class:generative-ai",
+        "label": "Generative AI"
+      },
+      {
+        "id": "urn:ngm:class:knowledge-graph-construction",
+        "label": "Knowledge Graph Construction"
+      },
+      {
+        "id": "urn:ngm:class:large-language-model",
+        "label": "Large Language Model"
+      },
+      {
+        "id": "urn:ngm:class:natural-language-processing",
+        "label": "Natural Language Processing"
+      }
+    ],
+    "requires": [
+      {
+        "id": "urn:ngm:class:computational-infrastructure",
+        "label": "Computational Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:neural-network",
+        "label": "Neural Network"
+      },
+      {
+        "id": "urn:ngm:class:training-data",
+        "label": "Training Data"
+      }
+    ],
+    "enables": [
+      {
+        "id": "urn:ngm:class:autonomous-system",
+        "label": "Autonomous System"
+      },
+      {
+        "id": "urn:ngm:class:decision-support",
+        "label": "Decision Support"
+      },
+      {
+        "id": "urn:ngm:class:intelligent-automation",
+        "label": "Intelligent Automation"
+      },
+      {
+        "id": "urn:ngm:class:personalisation",
+        "label": "Personalisation"
+      },
+      {
+        "id": "urn:ngm:class:predictive-analytics",
+        "label": "Predictive Analytics"
+      }
+    ],
+    "bridgesTo": [
+      {
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
+      },
+      {
+        "id": "urn:ngm:class:digital-twin",
+        "label": "Digital Twin"
+      },
+      {
+        "id": "urn:ngm:class:robotics",
+        "label": "Robotics"
+      },
+      {
+        "id": "urn:ngm:class:telecollaboration",
+        "label": "Telecollaboration"
+      }
+    ],
+    "relatedTo": [
+      {
+        "id": "urn:ngm:class:ai-governance",
+        "label": "AI Governance"
+      },
+      {
+        "id": "urn:ngm:class:ai-technique",
+        "label": "AI Technique"
+      },
+      {
+        "id": "urn:ngm:class:responsible-ai",
+        "label": "Responsible AI"
+      }
+    ]
+  },
+  "wikilinks": [
+    {
+      "slug": "psychology",
+      "label": "Psychology"
+    },
+    {
+      "slug": "neuroscience",
+      "label": "Neuroscience"
+    },
+    {
+      "slug": "cognitive-psychology",
+      "label": "Cognitive Psychology"
+    },
+    {
+      "slug": "behavioural-economics",
+      "label": "Behavioural Economics"
+    },
+    {
+      "slug": "behaviourism",
+      "label": "Behaviourism"
+    },
+    {
+      "slug": "cognitive-science",
+      "label": "Cognitive Science"
+    },
+    {
+      "slug": "bounded-rationality",
+      "label": "Bounded Rationality"
+    },
+    {
+      "slug": "expected-utility-theory",
+      "label": "Expected Utility Theory"
+    },
+    {
+      "slug": "heuristics",
+      "label": "Heuristics"
+    },
+    {
+      "slug": "experimental-design",
+      "label": "Experimental Design"
+    },
+    {
+      "slug": "randomised-controlled-trial",
+      "label": "Randomised Controlled Trial"
+    },
+    {
+      "slug": "statistics",
+      "label": "Statistics"
+    },
+    {
+      "slug": "causal-inference",
+      "label": "Causal Inference"
+    },
+    {
+      "slug": "public-health",
+      "label": "Public Health"
+    },
+    {
+      "slug": "user-experience",
+      "label": "User Experience"
+    },
+    {
+      "slug": "cybersecurity",
+      "label": "Cybersecurity"
+    },
+    {
+      "slug": "human-factors",
+      "label": "Human Factors"
+    },
+    {
+      "slug": "risk-assessment",
+      "label": "Risk Assessment"
+    },
+    {
+      "slug": "economic-model",
+      "label": "Economic Model"
+    },
+    {
+      "slug": "economics",
+      "label": "Economics"
+    },
+    {
+      "slug": "agent-based-modelling",
+      "label": "Agent-Based Modelling"
+    },
+    {
+      "slug": "decision-theory",
+      "label": "Decision Theory"
+    },
+    {
+      "slug": "reproducibility",
+      "label": "Reproducibility"
+    },
+    {
+      "slug": "ethics",
+      "label": "Ethics"
+    },
+    {
+      "slug": "informed-consent",
+      "label": "Informed Consent"
+    },
+    {
+      "slug": "privacy",
+      "label": "Privacy"
+    },
+    {
+      "slug": "automation-bias",
+      "label": "Automation Bias"
+    },
+    {
+      "slug": "large-language-model",
+      "label": "Large Language Model"
+    },
+    {
+      "slug": "algorithmic-bias",
+      "label": "Algorithmic Bias"
+    },
+    {
+      "slug": "behavioural-feedback-loop",
+      "label": "Behavioural Feedback Loop"
+    },
+    {
+      "slug": "behavioural-analytics",
+      "label": "Behavioural Analytics"
+    },
+    {
+      "slug": "reinforcement-learning",
+      "label": "Reinforcement Learning"
+    },
+    {
+      "slug": "incentive-alignment",
+      "label": "Incentive Alignment"
+    },
+    {
+      "slug": "mechanism-design",
+      "label": "Mechanism Design"
+    }
+  ],
+  "backlinks": [
+    {
+      "slug": "economics",
+      "label": "Economics"
+    },
+    {
+      "slug": "risk-assessment",
+      "label": "Risk Assessment"
+    }
+  ],
+  "reviewBinding": {
+    "current": 0,
+    "stale": 0,
+    "unbound": 0
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.britannica.com/science/behavioral-science"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.nobelprize.org/prizes/economic-sciences/2002/press-release/"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.nobelprize.org/prizes/economic-sciences/2017/press-release/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.pnas.org/doi/abs/10.1073/pnas.2115126119"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41586-024-07591-x"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.bi.team/about-us/our-history/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.instituteforgovernment.org.uk/article/explainer/nudge-unit"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/news/nudge-unit-forming-mutual-joint-venture"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/07/generative-ai-experimentation-in-government_706b6f2b/42815683-en.pdf"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.pnas.org/doi/10.1073/pnas.2107346118"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9351501/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.pnas.org/doi/10.1073/pnas.2202928119"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.nber.org/papers/w27594"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://link.springer.com/article/10.1038/s41586-025-10078-y"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://pubmed.ncbi.nlm.nih.gov/20550733/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41586-026-10742-x"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2602.15785"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.bi.team/wp-content/uploads/2025/10/BIT-AI-2025.pdf"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://journals.sagepub.com/doi/10.1177/23794607251344698"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "http://oecd.org/content/dam/oecd/en/publications/reports/2026/03/applying-behavioural-science-in-the-italian-public-administration_153ebe85/a7d9d7d9-en.pdf"
+    }
+  ]
+}

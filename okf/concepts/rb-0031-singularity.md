@@ -11,9 +11,9 @@ is-a:
   - urn:ngm:class:robo-actuation-and-control
 requires:
   - urn:ngm:class:rb-0030-jacobian-matrix
-  - urn:ngm:class:rb-0021-robot-kinematics
+  - urn:ngm:class:robot-kinematics
 dependsOn:
-  - urn:ngm:class:rb-0029-inverse-kinematics
+  - urn:ngm:class:inverse-kinematics
   - urn:ngm:class:differential-kinematics
 contrastsWith:
   - urn:ngm:class:rb-0037-dexterity

@@ -151,10 +151,6 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
       },
@@ -175,10 +171,6 @@
   "wikilinks": [],
   "backlinks": [
     {
-      "slug": "ai-inference",
-      "label": "AI Inference"
-    },
-    {
       "slug": "ai-investment",
       "label": "AI Investment"
     },
@@ -189,6 +181,10 @@
     {
       "slug": "continuous-batching",
       "label": "Continuous Batching"
+    },
+    {
+      "slug": "inference",
+      "label": "Inference"
     },
     {
       "slug": "throughput-optimisation",

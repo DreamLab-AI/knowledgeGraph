@@ -4,7 +4,7 @@ type: Class
 title: API Integration
 resource: urn:ngm:class:api-integration
 domain: infrastructure
-description: API Integration is the discipline of connecting disparate software systems, services, and data sources through Application Programming Interfaces to achieve seamless interoperability and automated data exchange. It encompasses the design, implementation, orchestration, and maintenance of integration layers — including synchronous REST and GraphQL calls, asynchronous message queues, webhook-based p
+description: API integration is the practice of connecting separate software systems so that they exchange data and trigger one another's functions through application programming interfaces. It combines synchronous request-response calls, asynchronous messaging, webhooks and event streams with shared contracts, authorisation, versioning and monitoring. Organisations use it to link SaaS products, internal serv
 maturity: established
 quality: 0.73
 is-a:
@@ -17,10 +17,9 @@ hasPart:
 requires:
   - urn:ngm:class:authentication-service
   - urn:ngm:class:network-protocol
-  - urn:ngm:class:data-serialization
-  - urn:ngm:class:data-serialization
+  - urn:ngm:class:serialisation
 enables:
-  - urn:ngm:class:microservices-architecture
+  - urn:ngm:class:microservices
   - urn:ngm:class:event-driven-architecture
   - urn:ngm:class:data-pipeline
   - urn:ngm:class:composable-architecture
@@ -46,9 +45,9 @@ relatedTo:
   - urn:ngm:class:cloud-computing
   - urn:ngm:class:service-mesh
   - urn:ngm:class:integration-platform-as-a-service
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:00:00Z"}
 ---
 
 # API Integration
 
-API Integration is the discipline of connecting disparate software systems, services, and data sources through Application Programming Interfaces to achieve seamless interoperability and automated data exchange. It encompasses the design, implementation, orchestration, and maintenance of integration layers — including synchronous REST and GraphQL calls, asynchronous message queues, webhook-based push notifications, and event-driven streams — that allow applications to communicate via standardised contracts while abstracting the complexity of underlying system differences. Effective API integration reduces manual data transfer, accelerates business workflows, and forms the structural backbone of modern microservices, cloud-native, and composable enterprise architectures. Integration governance concerns — versioning, rate limiting, authentication, observability, and schema evolution — are integral to sustaining reliable integrations at scale.
+API integration is the practice of connecting separate software systems so that they exchange data and trigger one another's functions through application programming interfaces. It combines synchronous request-response calls, asynchronous messaging, webhooks and event streams with shared contracts, authorisation, versioning and monitoring. Organisations use it to link SaaS products, internal services, partners and, increasingly, AI agents without coupling the systems' internal implementations.

@@ -41,10 +41,6 @@
       {
         "id": "urn:ngm:class:radiation-dosimetry",
         "label": "Radiation Dosimetry"
-      },
-      {
-        "id": "urn:ngm:class:space-life-sciences",
-        "label": "Space Life Sciences"
       }
     ]
   },

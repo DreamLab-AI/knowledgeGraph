@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Neural Network Inference
 resource: urn:ngm:class:neural-network-inference
-domain: ai
+domain: artificial-intelligence
 description: Neural network inference is the phase in which a trained neural-network model is applied to new input data to produce predictions, classifications or generations, as distinct from the training phase that learns the model's parameters. It is computationally dominated by forward-pass matrix and tensor operations and is frequently accelerated on GPUs and dedicated hardware. Inference efficiency, meas
 maturity: established
 quality: 0.62

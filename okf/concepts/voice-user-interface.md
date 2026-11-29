@@ -10,11 +10,10 @@ quality: 0.62
 is-a:
   - urn:ngm:class:user-interface
 hasPart:
-  - urn:ngm:class:speech-recognition
+  - urn:ngm:class:automatic-speech-recognition
   - urn:ngm:class:speech-synthesis
   - urn:ngm:class:intent-classification
   - urn:ngm:class:dialogue-system
-  - urn:ngm:class:speech-synthesis
 requires:
   - urn:ngm:class:automatic-speech-recognition
   - urn:ngm:class:natural-language-understanding
@@ -23,7 +22,7 @@ enables:
   - urn:ngm:class:conversational-ai
   - urn:ngm:class:voice-assistant
 dependsOn:
-  - urn:ngm:class:speech-recognition
+  - urn:ngm:class:automatic-speech-recognition
 bridgesTo:
   - urn:ngm:class:conversational-ai
 uses:

@@ -44,8 +44,6 @@ enables:
   - urn:ngm:class:decentralised-authentication
   - urn:ngm:class:zero-knowledge-proof
   - urn:ngm:class:identity-management
-  - urn:ngm:class:verifiable-credentials
-  - urn:ngm:class:verifiable-credentials
   - urn:ngm:class:pairwise-pseudonymous-identifiers
   - urn:ngm:class:passwordless-authentication
   - urn:ngm:class:portable-identity
@@ -54,7 +52,7 @@ enables:
   - urn:ngm:class:authentication
   - urn:ngm:class:key-agreement
 implements:
-  - urn:ngm:class:w3-c-did-core
+  - urn:ngm:class:w3-c-did
   - urn:ngm:class:uri-scheme
   - urn:ngm:class:uri
   - urn:ngm:class:did-cheqd
@@ -68,7 +66,6 @@ implements:
   - urn:ngm:class:did-web
   - urn:ngm:class:did-webvh
   - urn:ngm:class:did-method
-  - urn:ngm:class:w3-c-did-specification
 contrastsWith:
   - urn:ngm:class:federated-identity
   - urn:ngm:class:centralised-identifier
@@ -76,7 +73,7 @@ contrastsWith:
   - urn:ngm:class:oauth
   - urn:ngm:class:oauth-2-0
   - urn:ngm:class:open-id-connect
-  - urn:ngm:class:saml-2-0
+  - urn:ngm:class:saml
   - urn:ngm:class:x-509-public-key-infrastructure
   - urn:ngm:class:keybase
 bridgesTo:
@@ -84,7 +81,7 @@ bridgesTo:
   - urn:ngm:class:internet-of-things
   - urn:ngm:class:decentralised-identity
   - urn:ngm:class:identity-management
-  - urn:ngm:class:distributed-ledger-technology
+  - urn:ngm:class:distributed-ledger
   - urn:ngm:class:smart-contract
   - urn:ngm:class:infra-security-and-identity
   - urn:ngm:class:distributed-collaboration
@@ -92,19 +89,18 @@ bridgesTo:
   - urn:ngm:class:world-wide-web-consortium
   - urn:ngm:class:identity
 uses:
-  - urn:ngm:class:distributed-ledger-technology
+  - urn:ngm:class:distributed-ledger
   - urn:ngm:class:digital-signature
   - urn:ngm:class:json-data-interchange-format-ld
-  - urn:ngm:class:cryptographic-key-pair
+  - urn:ngm:class:key-pair
   - urn:ngm:class:did-method
-  - urn:ngm:class:bbs-signatures
+  - urn:ngm:class:bbs-signature
   - urn:ngm:class:content-addressed-storage
   - urn:ngm:class:ed25519
   - urn:ngm:class:merkle-logs
   - urn:ngm:class:multihash
   - urn:ngm:class:secp256k1
   - urn:ngm:class:public-key-infrastructure
-  - urn:ngm:class:distributed-ledger
 standardizedBy:
   - urn:ngm:class:world-wide-web-consortium
 partOf:
@@ -123,7 +119,6 @@ relatedTo:
   - urn:ngm:class:trust-over-ip-foundation
   - urn:ngm:class:digital-identity-wallet
   - urn:ngm:class:hyperledger-indy
-  - urn:ngm:class:self-sovereign-identity
   - urn:ngm:class:verifiable-credentials
   - urn:ngm:class:sovrin-network
   - urn:ngm:class:wallet

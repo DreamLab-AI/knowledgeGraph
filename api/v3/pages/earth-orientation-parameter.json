@@ -42,12 +42,7 @@
     "supports": [],
     "standardizedBy": [],
     "partOf": [],
-    "relatedTo": [
-      {
-        "id": "urn:ngm:class:space-reference-systems",
-        "label": "Space Reference Systems"
-      }
-    ]
+    "relatedTo": []
   },
   "inferredSuperClasses": [
     {

@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Hyperledger Indy is the purpose-built, permissioned, Byzantine-fault-tolerant distributed-ledger project hosted by the Linux Foundation-resident Hyperledger Foundation (now consolidated under the LF Decentralized Trust umbrella since June 2024) that provides the canonical reference implem...",
+  "definition": "Hyperledger Indy is an open-source, permissioned distributed ledger and supporting codebase built to act as a verifiable data registry for decentralised identity. Hosted by LF Decentralized Trust, it records public identifiers, credential schemas, credential definitions and revocation state, while personal data stays off-ledger. Indy underpins the AnonCreds credential format and the did:indy method. Its flagship public network, Sovrin MainNet, now survives only as a read-only archive.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:network-component",
@@ -38,8 +38,8 @@
       "label": "Decentralized Identifier Method"
     },
     {
-      "id": "urn:ngm:class:byzantine-fault-tolerant-system",
-      "label": "Byzantine Fault Tolerant System"
+      "id": "urn:ngm:class:byzantine-fault-tolerance",
+      "label": "Byzantine Fault Tolerance"
     },
     {
       "id": "urn:ngm:class:hyperledger-foundation",
@@ -148,10 +148,6 @@
         "label": "Issuer-Holder-Verifier Triangle"
       },
       {
-        "id": "urn:ngm:class:credential-verification",
-        "label": "Offline Credential Verification"
-      },
-      {
         "id": "urn:ngm:class:multi-tenant-identity-ledger",
         "label": "Multi-Tenant Identity Ledger"
       }
@@ -170,8 +166,8 @@
         "label": "Cryptographic Accumulator"
       },
       {
-        "id": "urn:ngm:class:practical-byzantine-fault-tolerance",
-        "label": "Practical Byzantine Fault Tolerance"
+        "id": "urn:ngm:class:pbft",
+        "label": "PBFT"
       },
       {
         "id": "urn:ngm:class:rbft-consensus",
@@ -196,7 +192,7 @@
         "label": "Trust over IP Stack"
       },
       {
-        "id": "urn:ngm:class:w3-c-did-specification",
+        "id": "urn:ngm:class:w3-c-did",
         "label": "W3C Decentralized Identifier Specification"
       },
       {
@@ -206,10 +202,6 @@
       {
         "id": "urn:ngm:class:self-sovereign-identity",
         "label": "Self Sovereign Identity"
-      },
-      {
-        "id": "urn:ngm:class:w3-c-did-specification",
-        "label": "W3C Decentralized Identifier Specification"
       },
       {
         "id": "urn:ngm:class:sovrin-trust-framework",
@@ -305,10 +297,6 @@
         "label": "ZeroMQ"
       },
       {
-        "id": "urn:ngm:class:python-3",
-        "label": "Python 3.6+"
-      },
-      {
         "id": "urn:ngm:class:indy-plenum",
         "label": "Indy Plenum"
       },
@@ -317,12 +305,8 @@
         "label": "Sovrin Token (deprecated)"
       },
       {
-        "id": "urn:ngm:class:multisignature",
-        "label": "Multi-Signature Cryptographic Schemes"
-      },
-      {
-        "id": "urn:ngm:class:distributed-hash-table",
-        "label": "Distributed Hash Table Routing"
+        "id": "urn:ngm:class:python",
+        "label": "Python"
       }
     ],
     "supports": [
@@ -343,16 +327,8 @@
         "label": "Verifiable Organizational Credentials"
       },
       {
-        "id": "urn:ngm:class:verifiable-credentials",
-        "label": "Verifiable Organizational Credentials"
-      },
-      {
         "id": "urn:ngm:class:cross-border-credential-recognition",
         "label": "Cross-Border Credential Recognition"
-      },
-      {
-        "id": "urn:ngm:class:data-minimisation",
-        "label": "GDPR Data Minimisation"
       },
       {
         "id": "urn:ngm:class:eidas-article-6a-wallet-trust-model",
@@ -377,16 +353,12 @@
         "label": "Trust over IP Technology Stack"
       },
       {
-        "id": "urn:ngm:class:w3-c-did-core",
-        "label": "W3C DID Core"
+        "id": "urn:ngm:class:w3-c-did",
+        "label": "W3C DID"
       },
       {
-        "id": "urn:ngm:class:w-3-c-verifiable-credentials-data-model-v-2-0",
-        "label": "W3C Verifiable Credentials Data Model v2.0"
-      },
-      {
-        "id": "urn:ngm:class:did-method",
-        "label": "did:indy Method Specification"
+        "id": "urn:ngm:class:w-3-c-verifiable-credentials-data-model",
+        "label": "W3C Verifiable Credentials Data Model"
       },
       {
         "id": "urn:ngm:class:did-sov-method-specification",
@@ -395,14 +367,6 @@
       {
         "id": "urn:ngm:class:sovrin-governance-framework-v2",
         "label": "Sovrin Governance Framework v2"
-      },
-      {
-        "id": "urn:ngm:class:trust-over-ip-stack",
-        "label": "Trust over IP Technology Stack"
-      },
-      {
-        "id": "urn:ngm:class:anon-creds",
-        "label": "AnonCreds Specification v1.0"
       }
     ],
     "partOf": [],
@@ -478,6 +442,11 @@
       "slug": "bc-network-component"
     },
     {
+      "id": "urn:ngm:class:consensus-mechanism",
+      "label": "Consensus Mechanism",
+      "slug": "consensus-mechanism"
+    },
+    {
       "id": "urn:ngm:class:data-registry",
       "label": "Data Registry",
       "slug": "data-registry"
@@ -493,14 +462,14 @@
       "slug": "dc-protocol-and-infra"
     },
     {
+      "id": "urn:ngm:class:distributed-agreement",
+      "label": "Distributed Agreement",
+      "slug": "distributed-agreement"
+    },
+    {
       "id": "urn:ngm:class:distributed-system",
       "label": "Distributed System",
       "slug": "distributed-system"
-    },
-    {
-      "id": "urn:ngm:class:infra-computing-and-cloud",
-      "label": "Computing and Cloud",
-      "slug": "infra-computing-and-cloud"
     },
     {
       "id": "urn:ngm:class:multi-party-database",
@@ -523,14 +492,29 @@
       "slug": "ai-model-architecture"
     },
     {
-      "id": "urn:ngm:class:cat-ai-infrastructure",
-      "label": "AI Infrastructure (Artificial Intelligence)",
-      "slug": "cat-ai-infrastructure"
+      "id": "urn:ngm:class:atomic-broadcast",
+      "label": "Atomic Broadcast",
+      "slug": "atomic-broadcast"
+    },
+    {
+      "id": "urn:ngm:class:bc-protocol-and-consensus",
+      "label": "Protocol and Consensus",
+      "slug": "bc-protocol-and-consensus"
+    },
+    {
+      "id": "urn:ngm:class:coordination-protocol",
+      "label": "Coordination Protocol",
+      "slug": "coordination-protocol"
     },
     {
       "id": "urn:ngm:class:data-management",
       "label": "Data Management",
       "slug": "data-management"
+    },
+    {
+      "id": "urn:ngm:class:distributed-algorithm",
+      "label": "Distributed Algorithm",
+      "slug": "distributed-algorithm"
     },
     {
       "id": "urn:ngm:class:distributed-collaboration",
@@ -543,9 +527,9 @@
       "slug": "distributed-computing"
     },
     {
-      "id": "urn:ngm:class:infrastructure",
-      "label": "Infrastructure",
-      "slug": "infrastructure"
+      "id": "urn:ngm:class:infra-computing-and-cloud",
+      "label": "Computing and Cloud",
+      "slug": "infra-computing-and-cloud"
     },
     {
       "id": "urn:ngm:class:software-engineering",
@@ -561,6 +545,16 @@
       "id": "urn:ngm:class:artificial-intelligence",
       "label": "Artificial Intelligence",
       "slug": "artificial-intelligence"
+    },
+    {
+      "id": "urn:ngm:class:cat-ai-infrastructure",
+      "label": "AI Infrastructure (Artificial Intelligence)",
+      "slug": "cat-ai-infrastructure"
+    },
+    {
+      "id": "urn:ngm:class:communication-protocol",
+      "label": "Communication Protocol",
+      "slug": "communication-protocol"
     },
     {
       "id": "urn:ngm:class:computer-science",
@@ -593,9 +587,54 @@
       "slug": "infra-software-engineering"
     },
     {
+      "id": "urn:ngm:class:infrastructure",
+      "label": "Infrastructure",
+      "slug": "infrastructure"
+    },
+    {
       "id": "urn:ngm:class:networked-systems",
       "label": "Networked Systems",
       "slug": "networked-systems"
+    },
+    {
+      "id": "urn:ngm:class:communication-infrastructure",
+      "label": "Communication Infrastructure",
+      "slug": "communication-infrastructure"
+    },
+    {
+      "id": "urn:ngm:class:human-robot-interaction",
+      "label": "Human Robot Interaction",
+      "slug": "human-robot-interaction"
+    },
+    {
+      "id": "urn:ngm:class:information-architecture",
+      "label": "Information Architecture",
+      "slug": "information-architecture"
+    },
+    {
+      "id": "urn:ngm:class:ai-infrastructure",
+      "label": "AI Infrastructure",
+      "slug": "ai-infrastructure"
+    },
+    {
+      "id": "urn:ngm:class:knowledge-organization-system",
+      "label": "Knowledge Organization System",
+      "slug": "knowledge-organization-system"
+    },
+    {
+      "id": "urn:ngm:class:robotics",
+      "label": "Robotics",
+      "slug": "robotics"
+    },
+    {
+      "id": "urn:ngm:class:automation",
+      "label": "Automation",
+      "slug": "automation"
+    },
+    {
+      "id": "urn:ngm:class:digital-infrastructure",
+      "label": "Digital Infrastructure",
+      "slug": "digital-infrastructure"
     }
   ],
   "inheritedRelations": {
@@ -635,6 +674,10 @@
     ],
     "requires": [
       {
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
+      },
+      {
         "id": "urn:ngm:class:cryptographic-hash-function",
         "label": "Cryptographic Hash Function"
       },
@@ -643,28 +686,24 @@
         "label": "Distributed Consensus"
       },
       {
+        "id": "urn:ngm:class:immutability",
+        "label": "Immutability"
+      },
+      {
+        "id": "urn:ngm:class:network-node",
+        "label": "Network Node"
+      },
+      {
+        "id": "urn:ngm:class:node",
+        "label": "Node"
+      },
+      {
         "id": "urn:ngm:class:peer-to-peer-network",
         "label": "Peer-to-Peer Network"
       },
       {
         "id": "urn:ngm:class:consensus-mechanism",
         "label": "Consensus Mechanism"
-      },
-      {
-        "id": "urn:ngm:class:decentralised-storage",
-        "label": "Decentralised Storage"
-      },
-      {
-        "id": "urn:ngm:class:byzantine-fault-tolerance",
-        "label": "Byzantine Fault Tolerance"
-      },
-      {
-        "id": "urn:ngm:class:cryptographic-primitive",
-        "label": "Cryptographic Primitive"
-      },
-      {
-        "id": "urn:ngm:class:digital-signatures",
-        "label": "Digital Signatures"
       }
     ],
     "enables": [
@@ -693,12 +732,12 @@
         "label": "Internet of Things"
       },
       {
-        "id": "urn:ngm:class:cryptocurrency",
-        "label": "Cryptocurrency"
+        "id": "urn:ngm:class:blockchain-provenance",
+        "label": "Blockchain Provenance"
       },
       {
-        "id": "urn:ngm:class:decentralised-finance",
-        "label": "Decentralised Finance"
+        "id": "urn:ngm:class:cryptocurrency",
+        "label": "Cryptocurrency"
       }
     ],
     "dependsOn": [
@@ -715,27 +754,31 @@
         "label": "Cryptographic Hash Function"
       },
       {
+        "id": "urn:ngm:class:cryptography",
+        "label": "Cryptography"
+      },
+      {
+        "id": "urn:ngm:class:data-replication",
+        "label": "Data Replication"
+      },
+      {
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
+      },
+      {
         "id": "urn:ngm:class:governance-framework",
         "label": "Governance Framework"
       },
       {
         "id": "urn:ngm:class:network-connectivity",
         "label": "Network Connectivity"
-      },
-      {
-        "id": "urn:ngm:class:node-operators",
-        "label": "Node Operators"
-      },
-      {
-        "id": "urn:ngm:class:public-key-cryptography",
-        "label": "Public Key Cryptography"
-      },
-      {
-        "id": "urn:ngm:class:cryptographic-signature",
-        "label": "Cryptographic Signature"
       }
     ],
     "implements": [
+      {
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
+      },
       {
         "id": "urn:ngm:class:channel-isolation-pattern",
         "label": "Channel Isolation Pattern"
@@ -749,6 +792,10 @@
         "label": "Cryptographic Commitment"
       },
       {
+        "id": "urn:ngm:class:immutability",
+        "label": "Immutability"
+      },
+      {
         "id": "urn:ngm:class:merkle-tree",
         "label": "Merkle Tree Structure"
       },
@@ -759,17 +806,17 @@
       {
         "id": "urn:ngm:class:state-machine-replication",
         "label": "State Replication Protocol"
-      },
-      {
-        "id": "urn:ngm:class:byzantine-fault-tolerance",
-        "label": "Byzantine Fault Tolerance"
-      },
-      {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
       }
     ],
     "contrastsWith": [
+      {
+        "id": "urn:ngm:class:centralised-database",
+        "label": "Centralised Database"
+      },
+      {
+        "id": "urn:ngm:class:traditional-financial-system",
+        "label": "Traditional Financial System"
+      },
       {
         "id": "urn:ngm:class:centralized-identity-provider",
         "label": "Centralized Identity Provider"
@@ -793,14 +840,6 @@
       {
         "id": "urn:ngm:class:federated-database",
         "label": "Federated Database"
-      },
-      {
-        "id": "urn:ngm:class:traditional-database",
-        "label": "Traditional Database"
-      },
-      {
-        "id": "urn:ngm:class:crash-fault-tolerant-system",
-        "label": "Crash Fault Tolerant System"
       }
     ],
     "bridgesTo": [
@@ -809,32 +848,32 @@
         "label": "Network Infrastructure"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:ai-energy-optimisation",
         "label": "AI Energy Optimisation"
       },
       {
+        "id": "urn:ngm:class:digital-identity",
+        "label": "Digital Identity"
+      },
+      {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
       },
       {
+        "id": "urn:ngm:class:federated-learning",
+        "label": "Federated Learning"
+      },
+      {
+        "id": "urn:ngm:class:supply-chain-management",
+        "label": "Supply Chain Management"
+      },
+      {
         "id": "urn:ngm:class:telecollaboration",
         "label": "Telecollaboration"
-      },
-      {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
-      },
-      {
-        "id": "urn:ngm:class:decentralised-finance",
-        "label": "Decentralised Finance"
-      },
-      {
-        "id": "urn:ngm:class:smart-contract-platform",
-        "label": "Smart Contract Platform"
       }
     ],
     "uses": [
@@ -847,28 +886,28 @@
         "label": "Network Protocol"
       },
       {
-        "id": "urn:ngm:class:cryptography",
-        "label": "Cryptography"
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger",
-        "label": "Distributed Ledger"
+        "id": "urn:ngm:class:cryptographic-hash",
+        "label": "Cryptographic Hash"
       },
       {
-        "id": "urn:ngm:class:smart-contract",
-        "label": "Smart Contract"
-      },
-      {
-        "id": "urn:ngm:class:digital-signatures",
-        "label": "Digital Signatures"
-      },
-      {
-        "id": "urn:ngm:class:hash-pointers",
-        "label": "Hash Pointers"
+        "id": "urn:ngm:class:digital-signature",
+        "label": "Digital Signature"
       },
       {
         "id": "urn:ngm:class:merkle-tree",
         "label": "Merkle Tree"
+      },
+      {
+        "id": "urn:ngm:class:peer-to-peer-network",
+        "label": "Peer-to-Peer Network"
+      },
+      {
+        "id": "urn:ngm:class:public-key-cryptography",
+        "label": "Public Key Cryptography"
       }
     ],
     "supports": [
@@ -885,6 +924,10 @@
         "label": "Identity Management"
       },
       {
+        "id": "urn:ngm:class:real-world-asset",
+        "label": "Real World Asset"
+      },
+      {
         "id": "urn:ngm:class:retail-cbdc",
         "label": "Retail CBDC"
       },
@@ -899,13 +942,13 @@
       {
         "id": "urn:ngm:class:tokenised-deposits",
         "label": "Tokenised Deposits"
-      },
-      {
-        "id": "urn:ngm:class:tokenised-real-world-assets",
-        "label": "Tokenised Real World Assets"
       }
     ],
     "standardizedBy": [
+      {
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
+      },
       {
         "id": "urn:ngm:class:decentralized-identity-foundation",
         "label": "Decentralized Identity Foundation"
@@ -923,20 +966,16 @@
         "label": "FATF Travel Rule"
       },
       {
+        "id": "urn:ngm:class:ieee-blockchain-initiative",
+        "label": "IEEE Blockchain Initiative"
+      },
+      {
         "id": "urn:ngm:class:ieee-p2418",
         "label": "IEEE P2418"
       },
       {
         "id": "urn:ngm:class:isda-common-domain-model",
         "label": "ISDA Common Domain Model"
-      },
-      {
-        "id": "urn:ngm:class:iso-22739",
-        "label": "ISO 22739"
-      },
-      {
-        "id": "urn:ngm:class:iso-tc-307",
-        "label": "ISO TC 307"
       }
     ],
     "partOf": [
@@ -961,16 +1000,16 @@
         "label": "Decentralized Identity Ecosystem"
       },
       {
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
+      },
+      {
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
+      },
+      {
         "id": "urn:ngm:class:linux-foundation",
         "label": "Linux Foundation"
-      },
-      {
-        "id": "urn:ngm:class:distributed-ledger",
-        "label": "Distributed Ledger"
-      },
-      {
-        "id": "urn:ngm:class:computer-science",
-        "label": "Computer Science"
       }
     ],
     "relatedTo": [
@@ -1034,10 +1073,6 @@
       "label": "Aries Cloud Agent Python"
     },
     {
-      "slug": "aries-cloud-agent-python",
-      "label": "Aries Cloud Agent Python"
-    },
-    {
       "slug": "atala-prism",
       "label": "Atala PRISM"
     },
@@ -1062,8 +1097,8 @@
       "label": "Boneh Boyen Shacham 2004 CRYPTO Short Group Signatures"
     },
     {
-      "slug": "byzantine-fault-tolerant-system",
-      "label": "Byzantine Fault Tolerant System"
+      "slug": "byzantine-fault-tolerance",
+      "label": "Byzantine Fault Tolerance"
     },
     {
       "slug": "camenisch-drijvers-lehmann-2016-trust-anonymous-attestation",
@@ -1298,14 +1333,6 @@
       "label": "ISO/IEC 18013-5 (mDL)"
     },
     {
-      "slug": "iso-iec-18013-5-m-dl",
-      "label": "ISO/IEC 18013-5 mDL"
-    },
-    {
-      "slug": "iso-m-dl-18013-5",
-      "label": "ISO mDL 18013-5"
-    },
-    {
       "slug": "iso-m-dl-18013-5",
       "label": "ISO mDL 18013-5"
     },
@@ -1486,10 +1513,6 @@
       "label": "Trust over IP Foundation"
     },
     {
-      "slug": "trust-over-ip-foundation",
-      "label": "Trust over IP Foundation"
-    },
-    {
       "slug": "trust-over-ip-foundation-technology-stack",
       "label": "Trust over IP Foundation Technology Stack"
     },
@@ -1546,10 +1569,6 @@
       "label": "W3C Verifiable Credentials Data Model"
     },
     {
-      "slug": "w3-c-verifiable-credentials-data-model-v2-0",
-      "label": "W3C Verifiable Credentials Data Model v2.0"
-    },
-    {
       "slug": "windley-2018-sovrin-protocol-token-white-paper",
       "label": "Windley 2018 Sovrin Protocol Token White Paper"
     },
@@ -1566,12 +1585,8 @@
       "label": "BlockchainDomain"
     },
     {
-      "slug": "practical-byzantine-fault-tolerance",
-      "label": "Practical Byzantine Fault Tolerance"
-    },
-    {
-      "slug": "practical-byzantine-fault-tolerance",
-      "label": "Practical Byzantine Fault Tolerance"
+      "slug": "pbft",
+      "label": "PBFT"
     },
     {
       "slug": "public-key-infrastructure",
@@ -1616,5 +1631,127 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://hyperledger.github.io/indy-did-method/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://github.com/anoncreds/anoncreds-spec"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://lf-decentralized-trust.github.io/governance/project-updates/2026/2026-annual-Hyperledger-Indy/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://lf-decentralized-trust.github.io/governance/project-updates/2024/2024-Q4-Hyperledger-Indy/"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.lfdecentralizedtrust.org/blog/why-hyperledger-indy-on-besu-matters-advancing-brazils-digital-identity-infrastructure"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://en.dsr-corporation.com/news/dsr-hyperledger-besu/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.usenix.org/legacy/events/osdi99/full_papers/castro/castro.pdf"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://link.springer.com/chapter/10.1007/3-540-36413-7_20"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://anoncreds.github.io/anoncreds-spec/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://github.com/anoncreds/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://digital.gov.bc.ca/2023/07/26/orgbook-bc/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://orgbook.gov.bc.ca/en/home"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://ketjuresearch.com/register/orgbook-bc/index.md"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://8112310.fs1.hubspotusercontent-na1.net/hubfs/8112310/Hyperledger/Case%20Studies/Hyperledger_CaseStudy_OrgBook_Printable_V1.pdf"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.trinsic.id/blog/trinsic-assumes-caretaker-role-for-the-sovrin-network-archive"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://en.dsr-corporation.com/news/dsr-hyperledger-besu/#poc"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://github.com/hyperledger-indy/indy-besu"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.lfdecentralizedtrust.org/blog/lf-decentralized-trusts-hyperledger-indy-on-besu-joins-the-didindy-method-six-months-of-progress"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://lf-decentralized-trust.github.io/governance/project-updates/2025/2025-Q3-Hyperledger-Indy/"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://lf-decentralized-trust.github.io/governance/project-updates/2025/2025-annual-Hyperledger-Indy/"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://lf-hyperledger.atlassian.net/wiki/spaces/indy/pages/415825921/2025-07-29+Indy+Contributors+Call"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://lf-hyperledger.atlassian.net/wiki/spaces/indy/pages/232882177/2025-04-08+Indy+Contributors+Call"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://sovrin.org/the-sovrin-foundation-has-been-dissolved-but-sovrin-mainnet-remains/"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://www.trinsic.id/blog/trinsic-assumes-caretaker-role-for-the-sovrin-network-archive#caretaker"
+    }
+  ]
 }

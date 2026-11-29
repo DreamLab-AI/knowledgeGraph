@@ -74,37 +74,37 @@
   },
   "sources": [
     {
-      "id": "reference",
+      "id": "1",
       "rel": "reference",
       "resource": "https://www.itu.int/dms_pub/itu-r/opb/hdb/R-HDB-41-2002-OAS-PDF-E.pdf"
     },
     {
-      "id": "reference",
+      "id": "2",
       "rel": "reference",
       "resource": "https://www.itu.int/en/ITU-R/space/Pages/FAQspace.aspx"
     },
     {
-      "id": "reference",
+      "id": "3",
       "rel": "reference",
       "resource": "https://www.ofcom.org.uk/spectrum/space-and-satellites/satellite-filings"
     },
     {
-      "id": "reference",
+      "id": "4",
       "rel": "reference",
       "resource": "https://www.ofcom.org.uk/siteassets/resources/documents/manage-your-licence/satellite-earth-stations/guidance/ngso-guidance.pdf?v=414938"
     },
     {
-      "id": "reference",
+      "id": "5",
       "rel": "reference",
       "resource": "https://www.ofcom.org.uk/siteassets/resources/documents/consultations/category-2-6-weeks/261233-satellite-earth-station-network-licences/associated-documents/esn-licence-condoc.pdf"
     },
     {
-      "id": "reference",
+      "id": "6",
       "rel": "reference",
       "resource": "https://www.ofcom.org.uk/spectrum/space-and-satellites/satellite-earth?language=en"
     },
     {
-      "id": "reference",
+      "id": "7",
       "rel": "reference",
       "resource": "https://www.ofcom.org.uk/spectrum/space-and-satellites/statement-amazon-kuiper-services-europe-sarl-application-for-a-non-geostationary-earth-station-network-licence"
     }

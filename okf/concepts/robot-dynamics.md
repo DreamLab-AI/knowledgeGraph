@@ -12,16 +12,13 @@ is-a:
 hasPart:
   - urn:ngm:class:dynamics
   - urn:ngm:class:newton-euler-dynamics
-  - urn:ngm:class:dynamics
   - urn:ngm:class:inverse-dynamics
   - urn:ngm:class:lagrangian-mechanics
-  - urn:ngm:class:newton-euler-dynamics
 requires:
   - urn:ngm:class:kinematics
   - urn:ngm:class:rigid-body-dynamics
   - urn:ngm:class:inertia-tensor
   - urn:ngm:class:differential-equations
-  - urn:ngm:class:rigid-body-dynamics
 enables:
   - urn:ngm:class:motion-planning
   - urn:ngm:class:robot-control

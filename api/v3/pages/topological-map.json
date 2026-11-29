@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Topological Map is a graph-structured spatial abstraction used in Mobile Robot Navigation and Autonomous Navigation, representing environments as discrete nodes (places, waypoints, landmarks) connected by edges (traversable paths, transitions) rather than storing explicit metric coord...",
+  "definition": "A topological map is a graph-based spatial representation used in robotics, in which nodes stand for distinctive places and edges for traversable connections between them, so that connectivity rather than precise geometry is the primary structure. Unlike an occupancy grid or point cloud, it stores little metric detail, which makes global route planning cheap, tolerates odometric drift, and suits human route descriptions. Modern systems usually pair the graph with local metric or semantic detail at each node.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:robo-navigation-and-planning",
@@ -70,10 +70,6 @@
       {
         "id": "urn:ngm:class:transition-edge",
         "label": "Transition Edge"
-      },
-      {
-        "id": "urn:ngm:class:visual-place-recognition",
-        "label": "Place Recognition Module"
       },
       {
         "id": "urn:ngm:class:graph-optimiser",
@@ -194,8 +190,8 @@
         "label": "Dense 3D Reconstruction"
       },
       {
-        "id": "urn:ngm:class:neural-radiance-fields",
-        "label": "Neural Radiance Fields"
+        "id": "urn:ngm:class:neural-radiance-field",
+        "label": "Neural Radiance Field"
       }
     ],
     "bridgesTo": [],
@@ -219,10 +215,6 @@
       {
         "id": "urn:ngm:class:convolutional-neural-network",
         "label": "Convolutional Neural Networks"
-      },
-      {
-        "id": "urn:ngm:class:graph-neural-network",
-        "label": "Graph Neural Network"
       },
       {
         "id": "urn:ngm:class:bag-of-words-model",
@@ -249,16 +241,12 @@
       {
         "id": "urn:ngm:class:autonomous-navigation",
         "label": "Autonomous Navigation"
-      },
-      {
-        "id": "urn:ngm:class:service-robots",
-        "label": "Service Robots"
       }
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:ieee-ras",
-        "label": "IEEE RAS"
+        "id": "urn:ngm:class:ieee-robotics-and-automation-society",
+        "label": "IEEE Robotics And Automation Society"
       },
       {
         "id": "urn:ngm:class:ros-navigation-stack",
@@ -272,10 +260,6 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
-        "label": "Simultaneous Localisation and Mapping"
-      },
-      {
         "id": "urn:ngm:class:spatial-cognition",
         "label": "Spatial Cognition"
       },
@@ -284,8 +268,8 @@
         "label": "Visual Odometry"
       },
       {
-        "id": "urn:ngm:class:gaussian-splatting",
-        "label": "Gaussian Splatting"
+        "id": "urn:ngm:class:3-d-gaussian-splatting",
+        "label": "3D Gaussian Splatting"
       },
       {
         "id": "urn:ngm:class:scene-understanding",
@@ -406,8 +390,8 @@
         "label": "Simultaneous Localisation and Mapping"
       },
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
+        "id": "urn:ngm:class:trajectory-planning",
+        "label": "Trajectory Planning"
       }
     ],
     "requires": [
@@ -420,6 +404,10 @@
         "label": "Sensor Fusion"
       },
       {
+        "id": "urn:ngm:class:state-estimation",
+        "label": "Probabilistic State Estimation"
+      },
+      {
         "id": "urn:ngm:class:algorithm",
         "label": "Indexing Algorithm"
       },
@@ -428,20 +416,16 @@
         "label": "Compute Infrastructure"
       },
       {
+        "id": "urn:ngm:class:graph-algorithms",
+        "label": "Graph Algorithms"
+      },
+      {
+        "id": "urn:ngm:class:graph-data-model",
+        "label": "Graph Data Model"
+      },
+      {
         "id": "urn:ngm:class:memory-management",
         "label": "Memory Management"
-      },
-      {
-        "id": "urn:ngm:class:persistent-storage",
-        "label": "Persistent Storage"
-      },
-      {
-        "id": "urn:ngm:class:query-parser",
-        "label": "Query Parser"
-      },
-      {
-        "id": "urn:ngm:class:access-control",
-        "label": "Access Control"
       }
     ],
     "enables": [
@@ -454,8 +438,16 @@
         "label": "Autonomous Navigation"
       },
       {
+        "id": "urn:ngm:class:autonomous-robot",
+        "label": "Autonomous Robot"
+      },
+      {
         "id": "urn:ngm:class:autonomous-vehicle",
         "label": "Autonomous Vehicles"
+      },
+      {
+        "id": "urn:ngm:class:digital-twin",
+        "label": "Digital Twin"
       },
       {
         "id": "urn:ngm:class:semantic-mapping",
@@ -468,20 +460,20 @@
       {
         "id": "urn:ngm:class:fraud-detection",
         "label": "Fraud Detection"
-      },
-      {
-        "id": "urn:ngm:class:graph-rag",
-        "label": "GraphRAG"
-      },
-      {
-        "id": "urn:ngm:class:identity-management-system",
-        "label": "Identity Management System"
       }
     ],
     "dependsOn": [
       {
+        "id": "urn:ngm:class:inertial-measurement-unit",
+        "label": "Inertial Measurement Unit"
+      },
+      {
         "id": "urn:ngm:class:non-linear-optimisation",
         "label": "Non-Linear Optimisation"
+      },
+      {
+        "id": "urn:ngm:class:point-cloud-processing",
+        "label": "Point Cloud Processing"
       },
       {
         "id": "urn:ngm:class:b-tree-indexing",
@@ -502,14 +494,6 @@
       {
         "id": "urn:ngm:class:hash-indexing",
         "label": "Hash Indexing"
-      },
-      {
-        "id": "urn:ngm:class:set-theory",
-        "label": "Set Theory"
-      },
-      {
-        "id": "urn:ngm:class:disaster-recovery",
-        "label": "Disaster Recovery"
       }
     ],
     "implements": [
@@ -538,12 +522,12 @@
         "label": "Property Graph Model"
       },
       {
-        "id": "urn:ngm:class:rdf-triple-store",
-        "label": "RDF Triple Store"
-      },
-      {
         "id": "urn:ngm:class:sparql",
         "label": "SPARQL"
+      },
+      {
+        "id": "urn:ngm:class:triple-store",
+        "label": "Triple Store"
       }
     ],
     "contrastsWith": [
@@ -560,6 +544,10 @@
         "label": "Columnar Database"
       },
       {
+        "id": "urn:ngm:class:columnar-databases",
+        "label": "Columnar Databases"
+      },
+      {
         "id": "urn:ngm:class:document-store",
         "label": "Document Store"
       },
@@ -574,16 +562,16 @@
       {
         "id": "urn:ngm:class:vector-database",
         "label": "Vector Database"
-      },
-      {
-        "id": "urn:ngm:class:data-hoarding",
-        "label": "Data Hoarding"
       }
     ],
     "bridgesTo": [
       {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
+      },
+      {
+        "id": "urn:ngm:class:metaverse",
+        "label": "Metaverse"
       },
       {
         "id": "urn:ngm:class:neural-radiance-field",
@@ -594,24 +582,20 @@
         "label": "Spatial Computing"
       },
       {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
+        "id": "urn:ngm:class:virtual-environment",
+        "label": "Virtual Environment"
       },
       {
-        "id": "urn:ngm:class:data-archiving",
-        "label": "Data Archiving"
+        "id": "urn:ngm:class:graph-neural-network",
+        "label": "Graph Neural Network"
       },
       {
-        "id": "urn:ngm:class:earth-observation-data-archive",
-        "label": "Earth Observation Data Archive"
+        "id": "urn:ngm:class:knowledge-representation",
+        "label": "Knowledge Representation"
       },
       {
-        "id": "urn:ngm:class:earth-observation-data-cube",
-        "label": "Earth Observation Data Cube"
-      },
-      {
-        "id": "urn:ngm:class:metaverse-technology",
-        "label": "Metaverse Technology"
+        "id": "urn:ngm:class:ontology-engineering",
+        "label": "Ontology Engineering"
       }
     ],
     "uses": [
@@ -628,6 +612,10 @@
         "label": "Bayesian Inference"
       },
       {
+        "id": "urn:ngm:class:deep-learning",
+        "label": "Deep Learning"
+      },
+      {
         "id": "urn:ngm:class:factor-graph",
         "label": "Factor Graph"
       },
@@ -642,10 +630,6 @@
       {
         "id": "urn:ngm:class:particle-filter",
         "label": "Particle Filter"
-      },
-      {
-        "id": "urn:ngm:class:point-cloud",
-        "label": "Point Cloud"
       }
     ],
     "supports": [
@@ -688,24 +672,20 @@
         "label": "Apache TinkerPop"
       },
       {
-        "id": "urn:ngm:class:apache-tinkerpop",
-        "label": "Apache TinkerPop"
-      },
-      {
         "id": "urn:ngm:class:iso-iec",
         "label": "ISO/IEC 39075:2024 GQL"
       },
       {
-        "id": "urn:ngm:class:w-3-c-owl-2",
-        "label": "W3C OWL 2"
+        "id": "urn:ngm:class:owl",
+        "label": "OWL"
       },
       {
-        "id": "urn:ngm:class:w-3-c-rdf-1-1",
-        "label": "W3C RDF 1.1"
+        "id": "urn:ngm:class:rdf",
+        "label": "RDF"
       },
       {
-        "id": "urn:ngm:class:w-3-c-sparql-1-1",
-        "label": "W3C SPARQL 1.1"
+        "id": "urn:ngm:class:sparql",
+        "label": "SPARQL"
       },
       {
         "id": "urn:ngm:class:world-wide-web-consortium",
@@ -714,9 +694,17 @@
       {
         "id": "urn:ngm:class:dama-dmbok",
         "label": "DAMA DMBOK"
+      },
+      {
+        "id": "urn:ngm:class:gdpr",
+        "label": "GDPR"
       }
     ],
     "partOf": [
+      {
+        "id": "urn:ngm:class:spatial-computing",
+        "label": "Spatial Computing"
+      },
       {
         "id": "urn:ngm:class:database-management-system",
         "label": "Database Management System"
@@ -744,16 +732,16 @@
         "label": "Safety and Standards"
       },
       {
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
+      },
+      {
         "id": "urn:ngm:class:localisation",
         "label": "Localisation"
       },
       {
         "id": "urn:ngm:class:occupancy-grid",
         "label": "Occupancy Grid"
-      },
-      {
-        "id": "urn:ngm:class:odometry",
-        "label": "Odometry"
       }
     ]
   },
@@ -765,10 +753,6 @@
     {
       "slug": "assistive-robotics",
       "label": "Assistive Robotics"
-    },
-    {
-      "slug": "bag-of-words-model",
-      "label": "Bag-of-Words Model"
     },
     {
       "slug": "bag-of-words-model",
@@ -795,10 +779,6 @@
       "label": "Convolutional Neural Networks"
     },
     {
-      "slug": "convolutional-neural-networks",
-      "label": "Convolutional Neural Networks"
-    },
-    {
       "slug": "dense-3-d-reconstruction",
       "label": "Dense 3D Reconstruction"
     },
@@ -809,10 +789,6 @@
     {
       "slug": "feature-descriptors",
       "label": "Feature Descriptors"
-    },
-    {
-      "slug": "graph-neural-networks",
-      "label": "Graph Neural Networks"
     },
     {
       "slug": "graph-neural-networks",
@@ -831,8 +807,8 @@
       "label": "Graph Theory"
     },
     {
-      "slug": "ieee-ras",
-      "label": "IEEE RAS"
+      "slug": "ieee-robotics-and-automation-society",
+      "label": "IEEE Robotics And Automation Society"
     },
     {
       "slug": "lifelong-mapping",
@@ -847,14 +823,6 @@
       "label": "Loop Closure Detection"
     },
     {
-      "slug": "loop-closure-detection",
-      "label": "Loop Closure Detection"
-    },
-    {
-      "slug": "metric-map",
-      "label": "Metric Map"
-    },
-    {
       "slug": "metric-map",
       "label": "Metric Map"
     },
@@ -865,18 +833,6 @@
     {
       "slug": "multi-robot-systems",
       "label": "Multi-Robot Systems"
-    },
-    {
-      "slug": "occupancy-grid",
-      "label": "Occupancy Grid"
-    },
-    {
-      "slug": "occupancy-grid",
-      "label": "Occupancy Grid"
-    },
-    {
-      "slug": "occupancy-grid",
-      "label": "Occupancy Grid"
     },
     {
       "slug": "occupancy-grid",
@@ -909,14 +865,6 @@
     {
       "slug": "point-cloud-map",
       "label": "Point Cloud Map"
-    },
-    {
-      "slug": "point-cloud-map",
-      "label": "Point Cloud Map"
-    },
-    {
-      "slug": "pose-graph",
-      "label": "Pose Graph"
     },
     {
       "slug": "pose-graph",
@@ -963,20 +911,12 @@
       "label": "Simultaneous Localisation and Mapping"
     },
     {
-      "slug": "simultaneous-localisation-and-mapping",
-      "label": "Simultaneous Localisation and Mapping"
-    },
-    {
       "slug": "spatial-cognition",
       "label": "Spatial Cognition"
     },
     {
       "slug": "spatial-cognition-domain",
       "label": "SpatialCognitionDomain"
-    },
-    {
-      "slug": "spatial-representation",
-      "label": "Spatial Representation"
     },
     {
       "slug": "spatial-representation",
@@ -995,18 +935,6 @@
       "label": "Visual Odometry"
     },
     {
-      "slug": "visual-odometry",
-      "label": "Visual Odometry"
-    },
-    {
-      "slug": "visual-place-recognition",
-      "label": "Visual Place Recognition"
-    },
-    {
-      "slug": "visual-place-recognition",
-      "label": "Visual Place Recognition"
-    },
-    {
       "slug": "visual-place-recognition",
       "label": "Visual Place Recognition"
     },
@@ -1015,20 +943,12 @@
       "label": "Warehouse Robotics"
     },
     {
-      "slug": "agents",
+      "slug": "agent",
       "label": "Agents"
     },
     {
       "slug": "autonomous-navigation",
       "label": "Autonomous Navigation"
-    },
-    {
-      "slug": "autonomous-navigation",
-      "label": "Autonomous Navigation"
-    },
-    {
-      "slug": "computer-vision",
-      "label": "Computer Vision"
     },
     {
       "slug": "feature-extraction",
@@ -1051,22 +971,6 @@
       "label": "Human-Robot Interaction"
     },
     {
-      "slug": "human-robot-interaction",
-      "label": "Human-Robot Interaction"
-    },
-    {
-      "slug": "human-robot-interaction",
-      "label": "Human-Robot Interaction"
-    },
-    {
-      "slug": "human-robot-interaction",
-      "label": "Human-Robot Interaction"
-    },
-    {
-      "slug": "large-language-models",
-      "label": "Large Language Models"
-    },
-    {
       "slug": "large-language-models",
       "label": "Large Language Models"
     },
@@ -1079,20 +983,12 @@
       "label": "Odometry"
     },
     {
-      "slug": "odometry",
-      "label": "Odometry"
-    },
-    {
       "slug": "path-planning",
       "label": "Path Planning"
     },
     {
       "slug": "scene-understanding",
       "label": "Scene Understanding"
-    },
-    {
-      "slug": "topological-map",
-      "label": "Topological Map"
     }
   ],
   "backlinks": [],
@@ -1100,5 +996,162 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1037/h0061626"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/S0004-3702(00)00017-5"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/0921-8890(91)90014-C"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.aaai.org/Papers/AAAI/1996/AAAI96-140.pdf"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1177/0278364908090961"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1177/0278364910385483"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/TRO.2012.2197158"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1511.07247"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1911.11763"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/IROS.2018.8593953"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/ICRA.2011.5979949"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1177/0278364911430419"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1002/rob.21831"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2007.11898"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1910.02490"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1910.02527"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2201.13360"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2402.13817"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2309.16650"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2005.12256"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2007.00643"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2207.04429"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2308.00688"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2502.17237"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2308.04079"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2312.02126"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2312.06741"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1038/s41586-018-0102-6"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1177/0278364916679498"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1804.09557"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://docs.nav2.org/"
+    }
+  ]
 }

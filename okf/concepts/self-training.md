@@ -4,7 +4,7 @@ type: Class
 title: Self Training
 resource: urn:ngm:class:self-training
 domain: artificial-intelligence
-description: A semi-supervised learning technique where a model is iteratively improved by training on its own high-confidence predictions on unlabelled data. Self-training enables learning from large amounts of unlabelled data by using the model's own predictions as pseudo-labels.
+description: Self-training is a semi-supervised learning method in which a model trained on a small labelled set predicts labels for a large unlabelled set, keeps the predictions it is most confident about as pseudo-labels, and is retrained on them. The cycle repeats, so the model improves using its own outputs. Variants add noise to the student, enforce consistency under augmentation, or filter generated reas
 maturity: emerging
 quality: 0
 is-a:
@@ -19,9 +19,9 @@ partOf:
   - urn:ngm:class:semi-supervised-learning
 relatedTo:
   - urn:ngm:class:knowledge-distillation
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:23:26Z"}
 ---
 
 # Self Training
 
-A semi-supervised learning technique where a model is iteratively improved by training on its own high-confidence predictions on unlabelled data. Self-training enables learning from large amounts of unlabelled data by using the model's own predictions as pseudo-labels.
+Self-training is a semi-supervised learning method in which a model trained on a small labelled set predicts labels for a large unlabelled set, keeps the predictions it is most confident about as pseudo-labels, and is retrained on them. The cycle repeats, so the model improves using its own outputs. Variants add noise to the student, enforce consistency under augmentation, or filter generated reasoning by verified correctness, and the idea now underlies much language-model post-training.

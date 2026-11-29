@@ -36,10 +36,6 @@
       {
         "id": "urn:ngm:class:environment-mapping",
         "label": "3D Environment Mapping"
-      },
-      {
-        "id": "urn:ngm:class:environment-mapping",
-        "label": "3D Environment Mapping"
       }
     ],
     "dependsOn": [],
@@ -223,8 +219,8 @@
         "label": "Point Cloud"
       },
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
       }
     ],
     "dependsOn": [
@@ -323,8 +319,8 @@
         "label": "Structured Light"
       },
       {
-        "id": "urn:ngm:class:time-of-flight-sensor",
-        "label": "Time-of-Flight Sensor"
+        "id": "urn:ngm:class:time-of-flight",
+        "label": "Time Of Flight"
       },
       {
         "id": "urn:ngm:class:computer-vision",

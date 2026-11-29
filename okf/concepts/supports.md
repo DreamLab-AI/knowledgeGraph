@@ -9,7 +9,6 @@ maturity: established
 quality: 0.6
 is-a:
   - urn:ngm:class:software-engineering
-  - urn:ngm:class:owl-thing
 bridgesTo:
   - urn:ngm:class:interoperability
 relatedTo:

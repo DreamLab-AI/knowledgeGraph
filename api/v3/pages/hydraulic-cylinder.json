@@ -306,8 +306,8 @@
         "label": "Tribology"
       },
       {
-        "id": "urn:ngm:class:embedded-system",
-        "label": "Embedded System"
+        "id": "urn:ngm:class:control-system",
+        "label": "Control System"
       }
     ],
     "implements": [
@@ -332,8 +332,12 @@
         "label": "Proportional Flow Control"
       },
       {
-        "id": "urn:ngm:class:series-elastic-actuation",
+        "id": "urn:ngm:class:series-elastic-actuator",
         "label": "Series Elastic Actuation"
+      },
+      {
+        "id": "urn:ngm:class:robot-actuator",
+        "label": "Robot Actuator"
       }
     ],
     "contrastsWith": [
@@ -376,6 +380,10 @@
         "label": "Digital Twin"
       },
       {
+        "id": "urn:ngm:class:extended-reality",
+        "label": "Extended Reality"
+      },
+      {
         "id": "urn:ngm:class:internet-of-things",
         "label": "Internet of Things"
       },
@@ -388,20 +396,16 @@
         "label": "Computer Vision"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
-        "id": "urn:ngm:class:agents",
+        "id": "urn:ngm:class:agent",
         "label": "Intelligent Agents"
       },
       {
         "id": "urn:ngm:class:machine-learning-engineering",
         "label": "Machine Learning Engineering"
-      },
-      {
-        "id": "urn:ngm:class:security-engineering",
-        "label": "Security Engineering"
       }
     ],
     "uses": [
@@ -512,6 +516,10 @@
         "label": "Cyber-Physical System"
       },
       {
+        "id": "urn:ngm:class:humanoid-robot",
+        "label": "Humanoid Robot"
+      },
+      {
         "id": "urn:ngm:class:mechatronic-system",
         "label": "Mechatronic System"
       },
@@ -534,8 +542,8 @@
         "label": "Kinematics"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:construction-robotics",

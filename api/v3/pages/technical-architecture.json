@@ -48,12 +48,12 @@
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:distributed-system-architecture",
-        "label": "Distributed System Architecture"
+        "id": "urn:ngm:class:distributed-architecture",
+        "label": "Distributed Architecture"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       }
     ],
     "dependsOn": [],
@@ -192,8 +192,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       }
     ],
     "contrastsWith": [

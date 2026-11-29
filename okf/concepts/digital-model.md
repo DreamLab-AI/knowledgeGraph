@@ -17,7 +17,6 @@ bridgesTo:
 uses:
   - urn:ngm:class:spatial-computing
   - urn:ngm:class:digital-modeling
-  - urn:ngm:class:spatial-computing-paradigm
 relatedTo:
   - urn:ngm:class:digital-asset
   - urn:ngm:class:immersive-experience

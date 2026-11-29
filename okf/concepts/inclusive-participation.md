@@ -18,7 +18,7 @@ uses:
   - urn:ngm:class:universal-design
   - urn:ngm:class:localisation
 relatedTo:
-  - urn:ngm:class:xr-accessibility-standards
+  - urn:ngm:class:accessibility-standard
   - urn:ngm:class:governance-framework
   - urn:ngm:class:social-impact
   - urn:ngm:class:diversity-non-discrimination-and-fairness

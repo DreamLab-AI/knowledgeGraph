@@ -41,10 +41,6 @@
       {
         "id": "urn:ngm:class:model",
         "label": "Model"
-      },
-      {
-        "id": "urn:ngm:class:model-performance",
-        "label": "Model Performance"
       }
     ]
   },
@@ -242,12 +238,12 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
+      },
+      {
+        "id": "urn:ngm:class:ai-governance",
+        "label": "AI Governance"
       }
     ]
   },

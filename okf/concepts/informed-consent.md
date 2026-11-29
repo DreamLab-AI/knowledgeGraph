@@ -16,7 +16,7 @@ enables:
   - urn:ngm:class:data-governance
   - urn:ngm:class:granular-consent-control
 bridgesTo:
-  - urn:ngm:class:ai-transparency-framework
+  - urn:ngm:class:transparency
   - urn:ngm:class:federated-learning
   - urn:ngm:class:synthetic-data
 standardizedBy:

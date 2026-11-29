@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Locality-Sensitive Hashing
 resource: urn:ngm:class:locality-sensitive-hashing
-domain: ai
+domain: artificial-intelligence
 description: Locality-sensitive hashing (LSH) is a family of hashing techniques that map similar high-dimensional inputs to the same hash bucket with high probability, enabling sub-linear approximate nearest-neighbour search. By trading exactness for speed, LSH makes similarity search and deduplication tractable over very large datasets. It is widely applied to embeddings, document near-duplicate detection, an
 maturity: established
 quality: 0.72

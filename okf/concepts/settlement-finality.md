@@ -10,7 +10,7 @@ quality: 0.62
 is-a:
   - urn:ngm:class:settlement
 hasPart:
-  - urn:ngm:class:transaction-finality
+  - urn:ngm:class:finality
   - urn:ngm:class:economic-finality
 requires:
   - urn:ngm:class:consensus-mechanism

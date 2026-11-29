@@ -8,7 +8,7 @@ description: An architecture in which autonomous systems or organisations intero
 maturity: established
 quality: 0.72
 is-a:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
 hasPart:
   - urn:ngm:class:federation-protocol
   - urn:ngm:class:trust-anchor

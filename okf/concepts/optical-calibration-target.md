@@ -12,7 +12,6 @@ is-a:
 hasPart:
   - urn:ngm:class:fiducial-marker
   - urn:ngm:class:colour-reference-chart
-  - urn:ngm:class:resolution-target
   - urn:ngm:class:grey-scale-step-wedge
 requires:
   - urn:ngm:class:controlled-illumination
@@ -22,7 +21,6 @@ enables:
   - urn:ngm:class:colour-management
   - urn:ngm:class:camera-calibration
   - urn:ngm:class:optical-system-accuracy
-  - urn:ngm:class:camera-calibration
   - urn:ngm:class:stereo-camera-calibration
 dependsOn:
   - urn:ngm:class:photometric-standards
@@ -34,7 +32,6 @@ bridgesTo:
   - urn:ngm:class:neural-radiance-field
 uses:
   - urn:ngm:class:checkerboard-pattern
-  - urn:ngm:class:visual-marker
   - urn:ngm:class:visual-marker
   - urn:ngm:class:sinusoidal-grating
 supports:
@@ -48,10 +45,7 @@ standardizedBy:
   - urn:ngm:class:nist-measurement-standards
 partOf:
   - urn:ngm:class:camera-calibration
-  - urn:ngm:class:camera-calibration
 relatedTo:
-  - urn:ngm:class:transfer-function
-  - urn:ngm:class:sensor-calibration
   - urn:ngm:class:transfer-function
   - urn:ngm:class:sensor-calibration
   - urn:ngm:class:icc-colour-profile

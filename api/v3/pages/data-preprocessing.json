@@ -4,18 +4,18 @@
   "slug": "data-preprocessing",
   "public": true,
   "classIri": "urn:ngm:class:data-preprocessing",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Data preprocessing is the stage of a machine learning workflow that transforms raw data into a clean, consistent form suitable for modelling. It encompasses cleaning, normalisation, encoding, imputation and feature engineering to remove noise and align scales and types. The quality of preprocessing strongly determines downstream model accuracy and is a prerequisite for reliable training.",
+  "definition": "Data preprocessing is the stage of a machine learning workflow that converts raw, heterogeneous data into a consistent, numerically usable form before a model is fitted. It covers cleaning, handling of missing values and outliers, scaling, encoding of categorical variables, tokenisation, dimensionality reduction, resampling and augmentation. Its transformations are learned from training data and then reapplied unchanged to new data, so errors in it distort both model quality and evaluation.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:machine-learning-discipline-technique",
@@ -118,6 +118,10 @@
       {
         "id": "urn:ngm:class:reinforcement-learning",
         "label": "Reinforcement Learning"
+      },
+      {
+        "id": "urn:ngm:class:generalisation",
+        "label": "Generalisation"
       }
     ],
     "dependsOn": [
@@ -209,6 +213,10 @@
       {
         "id": "urn:ngm:class:transfer-learning",
         "label": "Transfer Learning"
+      },
+      {
+        "id": "urn:ngm:class:recommendation-system",
+        "label": "Recommendation System"
       }
     ],
     "standardizedBy": [
@@ -414,8 +422,8 @@
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
+        "id": "urn:ngm:class:fairness",
+        "label": "Fairness"
       },
       {
         "id": "urn:ngm:class:federated-learning",
@@ -656,8 +664,8 @@
         "label": "GDPR"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -760,5 +768,117 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://scikit-learn.org/stable/modules/compose.html"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://scikit-learn.org/stable/modules/preprocessing.html"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "http://yann.lecun.com/exdb/publis/pdf/lecun-98b.pdf"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.jstatsoft.org/article/view/v045i03"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.TargetEncoder.html"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1106.1813"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://jmlr.org/papers/v18/16-365.html"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1508.07909"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1808.06226"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1502.03167"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2506.08274"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2007.04074"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2308.10915"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2303.10158"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2304.14108"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2406.11794"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41586-024-08328-6"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://scikit-learn.org/stable/whats_new/v1.9.html"
+    },
+    {
+      "id": "19",
+      "rel": "standard",
+      "resource": "https://www.legislation.gov.uk/ukpga/2025/18"
+    },
+    {
+      "id": "20",
+      "rel": "standard",
+      "resource": "https://www.legislation.gov.uk/uksi/2026/1015/made"
+    },
+    {
+      "id": "21",
+      "rel": "standard",
+      "resource": "https://artificialintelligenceact.eu/article/10/"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://www.europarl.europa.eu/RegData/etudes/STUD/2026/772641/ECTI_STU(2026)772641_EN.pdf"
+    }
+  ]
 }

@@ -3,8 +3,8 @@ okf_version: "0.2"
 type: Class
 title: AI System
 resource: urn:ngm:class:ai-system
-domain: ai
-description: An integrated assembly of software, hardware, data, and processes that employs machine learning or related techniques to perceive inputs, infer patterns or decisions, and produce outputs that affect its environment or users. AI systems range from narrow task-specific classifiers to general-purpose language models and autonomous agents, and they are characterised by behaviour that emerges from lear
+domain: artificial-intelligence
+description: "An AI system is a machine-based system that infers, from the inputs it receives, how to generate outputs such as predictions, content, recommendations or decisions that influence physical or virtual environments. It is the deployed whole, not just the trained [[AI Model]]: data pipelines, runtime, interfaces, monitoring, human roles and organisational processes all shape its behaviour. This system"
 maturity: established
 quality: 0.91
 is-a:
@@ -12,10 +12,9 @@ is-a:
   - urn:ngm:class:ai-infrastructure
 hasPart:
   - urn:ngm:class:ai-model
-  - urn:ngm:class:ai-inference
+  - urn:ngm:class:inference
   - urn:ngm:class:data-pipeline
   - urn:ngm:class:inference-runtime
-  - urn:ngm:class:monitoring
   - urn:ngm:class:monitoring
   - urn:ngm:class:machine-learning-discipline-model
   - urn:ngm:class:neural-network
@@ -24,7 +23,7 @@ requires:
   - urn:ngm:class:training-data
   - urn:ngm:class:machine-learning-discipline-framework
   - urn:ngm:class:learning-algorithm
-  - urn:ngm:class:ai-agent-system
+  - urn:ngm:class:ai-agent
 enables:
   - urn:ngm:class:ai-risk-assessment
   - urn:ngm:class:autonomous-decision-making
@@ -38,18 +37,16 @@ dependsOn:
   - urn:ngm:class:model-registry
 implements:
   - urn:ngm:class:learning-algorithm
-  - urn:ngm:class:learning-algorithm
   - urn:ngm:class:deep-learning
   - urn:ngm:class:neural-network
   - urn:ngm:class:transformer-architecture
   - urn:ngm:class:reinforcement-learning
 contrastsWith:
   - urn:ngm:class:rule-based-systems
-  - urn:ngm:class:rule-based-systems
 bridgesTo:
   - urn:ngm:class:digital-infrastructure
   - urn:ngm:class:regulatory-compliance
-  - urn:ngm:class:ai-agent-system
+  - urn:ngm:class:ai-agent
 uses:
   - urn:ngm:class:natural-language-processing
   - urn:ngm:class:computer-vision
@@ -62,18 +59,18 @@ supports:
 standardizedBy:
   - urn:ngm:class:iso-iec-42001
   - urn:ngm:class:eu-ai-act
-  - urn:ngm:class:eu-ai-act
   - urn:ngm:class:regulatory-compliance
+  - urn:ngm:class:nist-ai-risk-management-framework
 relatedTo:
   - urn:ngm:class:ai-system-eu-definition
-  - urn:ngm:class:edge-ai-system
+  - urn:ngm:class:edge-ai
   - urn:ngm:class:multi-agent-system
   - urn:ngm:class:large-language-model
   - urn:ngm:class:compound-ai-system
   - urn:ngm:class:agentic-ai
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:45:00Z"}
 ---
 
 # AI System
 
-An integrated assembly of software, hardware, data, and processes that employs machine learning or related techniques to perceive inputs, infer patterns or decisions, and produce outputs that affect its environment or users. AI systems range from narrow task-specific classifiers to general-purpose language models and autonomous agents, and they are characterised by behaviour that emerges from learned parameters rather than explicit programming. Regulatory definitions such as that codified in the EU AI Act emphasise the system-level perspective, encompassing the full sociotechnical context of deployment.
+An AI system is a machine-based system that infers, from the inputs it receives, how to generate outputs such as predictions, content, recommendations or decisions that influence physical or virtual environments. It is the deployed whole, not just the trained [[AI Model]]: data pipelines, runtime, interfaces, monitoring, human roles and organisational processes all shape its behaviour. This system-level view is the unit used by standards, risk management and regulation such as the EU AI Act.

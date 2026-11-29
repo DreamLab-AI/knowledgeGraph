@@ -21,14 +21,10 @@ enables:
   - urn:ngm:class:building-automation
   - urn:ngm:class:io-t-sensor-network
   - urn:ngm:class:smart-metering
-  - urn:ngm:class:automation
-  - urn:ngm:class:io-t-sensor-network
 dependsOn:
-  - urn:ngm:class:mesh-networking
+  - urn:ngm:class:mesh-network
   - urn:ngm:class:ism-band
 implements:
-  - urn:ngm:class:mesh-routing-software
-  - urn:ngm:class:routing-protocol
   - urn:ngm:class:mesh-routing-software
   - urn:ngm:class:routing-protocol
 contrastsWith:
@@ -39,7 +35,6 @@ contrastsWith:
 bridgesTo:
   - urn:ngm:class:cloud-platform
   - urn:ngm:class:ip-networking
-  - urn:ngm:class:cloud-platform
 uses:
   - urn:ngm:class:aes-encryption
   - urn:ngm:class:csma-ca
@@ -51,7 +46,6 @@ standardizedBy:
   - urn:ngm:class:ieee
   - urn:ngm:class:connectivity-standards-alliance
 partOf:
-  - urn:ngm:class:protocol-stack
   - urn:ngm:class:protocol-stack
 relatedTo:
   - urn:ngm:class:matter-protocol

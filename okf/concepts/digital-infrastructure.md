@@ -20,7 +20,7 @@ requires:
   - urn:ngm:class:power-grid
   - urn:ngm:class:cooling-system
 enables:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:orchestration
   - urn:ngm:class:cloud-computing
 dependsOn:

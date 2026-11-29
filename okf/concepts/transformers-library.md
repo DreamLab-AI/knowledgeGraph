@@ -15,7 +15,7 @@ hasPart:
   - urn:ngm:class:attention-mechanism
 enables:
   - urn:ngm:class:fine-tuning
-  - urn:ngm:class:model-inference
+  - urn:ngm:class:inference
 dependsOn:
   - urn:ngm:class:py-torch
   - urn:ngm:class:transformer-architecture
@@ -24,7 +24,7 @@ implements:
 bridgesTo:
   - urn:ngm:class:pretraining
 uses:
-  - urn:ngm:class:transformer
+  - urn:ngm:class:transformer-architecture
   - urn:ngm:class:multi-head-attention
 supports:
   - urn:ngm:class:natural-language-processing

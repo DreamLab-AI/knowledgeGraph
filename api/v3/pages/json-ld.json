@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "JSON-LD (JSON for Linking Data) is a W3C Recommendation (first published 2014, revised 1.1 in 2020) that defines a lightweight Linked Data serialisation syntax layered on top of JSON. A @context document maps compact JSON keys to full RDF IRIs, enabling any conformant JSON document to be interpreted as an RDF graph without abandoning existing JSON tooling. JSON-LD is the canonical syntax for W3C Verifiable Credentials, Schema.org structured data embedded in HTML, and the ActivityPub social protocol, making it the most widely deployed Linked Data technology on the open web.",
+  "definition": "JSON-LD (JavaScript Object Notation for Linked Data) is a W3C syntax for expressing Linked Data in ordinary JSON. A context document maps short JSON keys to full IRIs and datatypes, so a JSON document can be read as an RDF dataset without abandoning existing JSON parsers or tooling. It is the concrete syntax behind schema.org markup in web pages, W3C Verifiable Credentials, DID documents and ActivityPub.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:linked-data",
@@ -41,8 +41,8 @@
         "label": "JSON"
       },
       {
-        "id": "urn:ngm:class:json",
-        "label": "JSON"
+        "id": "urn:ngm:class:rdf",
+        "label": "RDF"
       }
     ],
     "enables": [
@@ -65,6 +65,18 @@
       {
         "id": "urn:ngm:class:data-integrity",
         "label": "Data Integrity"
+      },
+      {
+        "id": "urn:ngm:class:semantic-interoperability",
+        "label": "Semantic Interoperability"
+      },
+      {
+        "id": "urn:ngm:class:linked-data-platform",
+        "label": "Linked Data Platform"
+      },
+      {
+        "id": "urn:ngm:class:decentralised-identifier",
+        "label": "Decentralised Identifier"
       }
     ],
     "dependsOn": [],
@@ -82,8 +94,8 @@
         "label": "Semantic Web"
       },
       {
-        "id": "urn:ngm:class:semantic-web",
-        "label": "Semantic Web"
+        "id": "urn:ngm:class:owl2",
+        "label": "OWL2"
       }
     ],
     "contrastsWith": [
@@ -98,6 +110,10 @@
       {
         "id": "urn:ngm:class:rdf-xml",
         "label": "RDF/XML"
+      },
+      {
+        "id": "urn:ngm:class:n-triples",
+        "label": "N-Triples"
       }
     ],
     "bridgesTo": [
@@ -116,6 +132,18 @@
       {
         "id": "urn:ngm:class:schema-org",
         "label": "Schema.org"
+      },
+      {
+        "id": "urn:ngm:class:verifiable-credentials",
+        "label": "Verifiable Credential"
+      },
+      {
+        "id": "urn:ngm:class:decentralised-identifier",
+        "label": "Decentralised Identifier"
+      },
+      {
+        "id": "urn:ngm:class:knowledge-graph-embedding",
+        "label": "Knowledge Graph Embedding"
       }
     ],
     "uses": [
@@ -130,6 +158,14 @@
       {
         "id": "urn:ngm:class:json",
         "label": "JSON"
+      },
+      {
+        "id": "urn:ngm:class:context-document",
+        "label": "Context Document"
+      },
+      {
+        "id": "urn:ngm:class:rdf-dataset",
+        "label": "RDF Dataset"
       }
     ],
     "supports": [],
@@ -164,6 +200,26 @@
       {
         "id": "urn:ngm:class:semantic-web",
         "label": "Semantic Web"
+      },
+      {
+        "id": "urn:ngm:class:solid",
+        "label": "Solid Protocol"
+      },
+      {
+        "id": "urn:ngm:class:schema-org",
+        "label": "Schema.org"
+      },
+      {
+        "id": "urn:ngm:class:technical-standard",
+        "label": "Technical Standard"
+      },
+      {
+        "id": "urn:ngm:class:linked-data-encoder",
+        "label": "Linked Data Encoder"
+      },
+      {
+        "id": "urn:ngm:class:federation-surface",
+        "label": "Federation Surface"
       }
     ]
   },
@@ -240,10 +296,6 @@
         "label": "HTTP"
       },
       {
-        "id": "urn:ngm:class:rdf",
-        "label": "RDF"
-      },
-      {
         "id": "urn:ngm:class:uri",
         "label": "URI"
       },
@@ -266,6 +318,10 @@
       {
         "id": "urn:ngm:class:hardware",
         "label": "Hardware"
+      },
+      {
+        "id": "urn:ngm:class:operating-system",
+        "label": "Operating System"
       }
     ],
     "enables": [
@@ -376,6 +432,10 @@
       {
         "id": "urn:ngm:class:turtle",
         "label": "Turtle"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -422,8 +482,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -481,20 +541,20 @@
   ],
   "backlinks": [
     {
-      "slug": "a2-a-protocol",
-      "label": "A2A Protocol"
-    },
-    {
       "slug": "agent-communication-protocol",
       "label": "Agent Communication Protocol"
+    },
+    {
+      "slug": "agent2-agent-protocol",
+      "label": "Agent2Agent Protocol"
     },
     {
       "slug": "decentralised-identifier",
       "label": "Decentralised Identifier"
     },
     {
-      "slug": "decentralized-identity-did",
-      "label": "Decentralized Identity (DID)"
+      "slug": "decentralised-identity",
+      "label": "decentralised identity"
     },
     {
       "slug": "distributed-identity",
@@ -533,5 +593,87 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/json-ld11/"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/json-ld11-api/"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/json-ld11-framing/"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/2014/REC-json-ld-20140116/"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.w3.org/2026/01/json-ld-wg-charter.html"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.w3.org/groups/wg/json-ld/publications/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.w3.org/2026/02/04-json-ld-minutes.html"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/vc-data-model-2.0/"
+    },
+    {
+      "id": "10",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/vc-data-integrity/"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/rdf-canon/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://w3c.github.io/vc-overview/"
+    },
+    {
+      "id": "13",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/activitypub/"
+    },
+    {
+      "id": "14",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/did-core/"
+    },
+    {
+      "id": "15",
+      "rel": "standard",
+      "resource": "https://iiif.io/api/presentation/3.0/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2611.04461"
+    }
+  ]
 }

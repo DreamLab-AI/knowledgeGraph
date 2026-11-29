@@ -14,7 +14,7 @@ hasPart:
   - urn:ngm:class:rb-0072-encoder
   - urn:ngm:class:robot-actuator
 enables:
-  - urn:ngm:class:rb-0021-robot-kinematics
+  - urn:ngm:class:robot-kinematics
   - urn:ngm:class:rb-0054-position-control
 partOf:
   - urn:ngm:class:rb-0027-robot-link

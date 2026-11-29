@@ -4,7 +4,7 @@ type: Class
 title: Predictive Maintenance
 resource: urn:ngm:class:predictive-maintenance
 domain: artificial-intelligence
-description: Predictive Maintenance (PdM) is a condition-based maintenance strategy that uses continuous or periodic monitoring of physical asset health signals—vibration, temperature, acoustic emission, current draw, oil particle count, ultrasound, and corrosion metrics—combined with machine learning inf...
+description: Predictive maintenance (PdM) is a condition-based maintenance strategy that uses measured asset-health signals, such as vibration, temperature, acoustic emission and motor current, together with statistical or machine-learning models to estimate remaining useful life, so that an intervention is scheduled shortly before expected functional failure rather than at a fixed interval or after breakdown.
 maturity: established
 quality: 0.52
 is-a:
@@ -19,11 +19,10 @@ hasPart:
   - urn:ngm:class:cmms-integration
   - urn:ngm:class:fault-classification
   - urn:ngm:class:health-index
-  - urn:ngm:class:io-t-sensors
+  - urn:ngm:class:iot-sensor
   - urn:ngm:class:remaining-useful-life-estimation
   - urn:ngm:class:vibration-analysis
   - urn:ngm:class:digital-twin
-  - urn:ngm:class:io-t-sensors
 requires:
   - urn:ngm:class:sensor-data
   - urn:ngm:class:time-series-analysis
@@ -32,6 +31,8 @@ requires:
   - urn:ngm:class:edge-computing
   - urn:ngm:class:signal-processing
   - urn:ngm:class:training-data
+  - urn:ngm:class:sensor-calibration
+  - urn:ngm:class:edge-gateway
 enables:
   - urn:ngm:class:asset-life-extension
   - urn:ngm:class:maintenance-cost-optimisation
@@ -51,11 +52,10 @@ implements:
   - urn:ngm:class:boosting
   - urn:ngm:class:lstm
   - urn:ngm:class:autoencoder
-  - urn:ngm:class:transformer
+  - urn:ngm:class:transformer-architecture
   - urn:ngm:class:fft
   - urn:ngm:class:envelope-analysis
   - urn:ngm:class:convolutional-neural-network
-  - urn:ngm:class:boosting
 contrastsWith:
   - urn:ngm:class:reactive-maintenance
   - urn:ngm:class:preventive-maintenance
@@ -92,9 +92,12 @@ relatedTo:
   - urn:ngm:class:robotics
   - urn:ngm:class:prognostics-and-health-management
   - urn:ngm:class:non-destructive-evaluation
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:condition-monitoring
+  - urn:ngm:class:failure-mode-and-effects-analysis
+  - urn:ngm:class:operations-research
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Predictive Maintenance
 
-Predictive Maintenance (PdM) is a condition-based maintenance strategy that uses continuous or periodic monitoring of physical asset health signals—vibration, temperature, acoustic emission, current draw, oil particle count, ultrasound, and corrosion metrics—combined with machine learning inf...
+Predictive maintenance (PdM) is a condition-based maintenance strategy that uses measured asset-health signals, such as vibration, temperature, acoustic emission and motor current, together with statistical or machine-learning models to estimate remaining useful life, so that an intervention is scheduled shortly before expected functional failure rather than at a fixed interval or after breakdown. It extends condition monitoring and diagnostics with prognostics, and is framed by the ISO 17359 programme guidelines and the ISO 13374, ISO 13379 and ISO 13381 series on data processing, diagnostics and prognostics.

@@ -4,7 +4,7 @@ type: Class
 title: Ergodic Theory
 resource: urn:ngm:class:ergodic-theory
 domain: machine-learning
-description: Ergodic theory is the branch of mathematics that studies the long-term statistical behaviour of dynamical systems that preserve a measure. Its central result, the ergodic theorem, gives conditions under which the time average of a quantity along a single trajectory equals its average over the whole state space. The theory provides the foundations for understanding when sampling a process over time
+description: Ergodic theory is the branch of mathematics that studies the long-run statistical behaviour of dynamical systems equipped with an invariant measure. Its central results, the ergodic theorems, state when the average of an observable along a single trajectory converges to its average over the whole state space. It originated in Boltzmann's ergodic hypothesis in statistical mechanics and now underpin
 maturity: established
 quality: 0.62
 is-a:
@@ -26,7 +26,6 @@ enables:
   - urn:ngm:class:markov-chain-monte-carlo
   - urn:ngm:class:monte-carlo-methods
   - urn:ngm:class:sampling
-  - urn:ngm:class:monte-carlo-methods
   - urn:ngm:class:bayesian-inference
   - urn:ngm:class:statistical-mechanics
   - urn:ngm:class:stochastic-optimisation
@@ -65,11 +64,11 @@ relatedTo:
   - urn:ngm:class:chaos-theory
   - urn:ngm:class:lyapunov-exponent
   - urn:ngm:class:hamiltonian-monte-carlo
-  - urn:ngm:class:diffusion-models
+  - urn:ngm:class:diffusion-model
   - urn:ngm:class:thermodynamics
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:27:59Z"}
 ---
 
 # Ergodic Theory
 
-Ergodic theory is the branch of mathematics that studies the long-term statistical behaviour of dynamical systems that preserve a measure. Its central result, the ergodic theorem, gives conditions under which the time average of a quantity along a single trajectory equals its average over the whole state space. The theory provides the foundations for understanding when sampling a process over time yields the same information as sampling its underlying distribution, which is essential for Monte Carlo methods and statistical learning.
+Ergodic theory is the branch of mathematics that studies the long-run statistical behaviour of dynamical systems equipped with an invariant measure. Its central results, the ergodic theorems, state when the average of an observable along a single trajectory converges to its average over the whole state space. It originated in Boltzmann's ergodic hypothesis in statistical mechanics and now underpins Markov chain sampling, time-series statistics, information theory and parts of number theory.

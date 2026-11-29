@@ -82,10 +82,6 @@
       {
         "id": "urn:ngm:class:interaction-design",
         "label": "Interaction Design"
-      },
-      {
-        "id": "urn:ngm:class:human-computer-interaction",
-        "label": "Human-Computer Interaction"
       }
     ]
   },
@@ -164,8 +160,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",
@@ -288,6 +284,10 @@
     {
       "slug": "embodiment",
       "label": "Embodiment"
+    },
+    {
+      "slug": "situated-cognition",
+      "label": "Situated Cognition"
     },
     {
       "slug": "tc-0003-telepresence-robot",

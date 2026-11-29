@@ -23,7 +23,6 @@ enables:
   - urn:ngm:class:content-discovery
   - urn:ngm:class:navigation
   - urn:ngm:class:personalized-recommendations
-  - urn:ngm:class:navigation
   - urn:ngm:class:asset-browsing
 bridgesTo:
   - urn:ngm:class:telecollaboration

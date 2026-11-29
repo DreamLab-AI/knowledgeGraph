@@ -19,13 +19,13 @@ requires:
   - urn:ngm:class:technical-standard
 enables:
   - urn:ngm:class:scalable-systems
-  - urn:ngm:class:system-interoperability
+  - urn:ngm:class:interoperability
   - urn:ngm:class:best-practice
 dependsOn:
   - urn:ngm:class:domain-model
   - urn:ngm:class:api-design
 implements:
-  - urn:ngm:class:microservices-architecture
+  - urn:ngm:class:microservices
   - urn:ngm:class:event-driven-architecture
 bridgesTo:
   - urn:ngm:class:distributed-collaboration

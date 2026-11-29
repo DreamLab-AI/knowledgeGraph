@@ -10,11 +10,11 @@ quality: 0.35
 is-a:
   - urn:ngm:class:infra-computing-and-cloud
 enables:
-  - urn:ngm:class:ai-agents
+  - urn:ngm:class:ai-agent
   - urn:ngm:class:autonomous-ai-agents
 uses:
   - urn:ngm:class:large-language-model
-  - urn:ngm:class:multi-agent-systems
+  - urn:ngm:class:multi-agent-system
 relatedTo:
   - urn:ngm:class:agent-frameworks
   - urn:ngm:class:vector-database

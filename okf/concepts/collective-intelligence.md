@@ -26,9 +26,9 @@ uses:
   - urn:ngm:class:swarm-intelligence
   - urn:ngm:class:prediction-markets
 relatedTo:
-  - urn:ngm:class:multi-agent-systems
+  - urn:ngm:class:multi-agent-system
   - urn:ngm:class:governance
-  - urn:ngm:class:agent-based-models
+  - urn:ngm:class:agent-based-modelling
   - urn:ngm:class:ensemble-methods
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---

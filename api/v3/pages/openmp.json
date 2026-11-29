@@ -112,6 +112,10 @@
   "inheritedRelations": {
     "hasPart": [
       {
+        "id": "urn:ngm:class:rest-api",
+        "label": "REST API"
+      },
+      {
         "id": "urn:ngm:class:versioning-system",
         "label": "Versioning"
       },
@@ -128,8 +132,8 @@
         "label": "DevOps"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:programming-language",
@@ -138,10 +142,6 @@
       {
         "id": "urn:ngm:class:requirements-engineering",
         "label": "Requirements Engineering"
-      },
-      {
-        "id": "urn:ngm:class:software-architecture",
-        "label": "Software Architecture"
       }
     ],
     "requires": [
@@ -150,11 +150,11 @@
         "label": "Authentication"
       },
       {
-        "id": "urn:ngm:class:communication-protocols",
-        "label": "Communication Protocols"
+        "id": "urn:ngm:class:communication-protocol",
+        "label": "Communication Protocol"
       },
       {
-        "id": "urn:ngm:class:data-serialization",
+        "id": "urn:ngm:class:serialisation",
         "label": "Data Serialisation"
       },
       {
@@ -188,6 +188,10 @@
         "label": "Microservices"
       },
       {
+        "id": "urn:ngm:class:rest-api",
+        "label": "REST API"
+      },
+      {
         "id": "urn:ngm:class:service-integration",
         "label": "Service Integration"
       },
@@ -196,12 +200,8 @@
         "label": "API Gateway"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
-      },
-      {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:platform-engineering",
@@ -210,6 +210,16 @@
       {
         "id": "urn:ngm:class:system-integration",
         "label": "System Integration"
+      }
+    ],
+    "dependsOn": [
+      {
+        "id": "urn:ngm:class:http",
+        "label": "HTTP"
+      },
+      {
+        "id": "urn:ngm:class:network-protocol",
+        "label": "Network Protocol"
       }
     ],
     "implements": [
@@ -222,11 +232,19 @@
         "label": "GraphQL"
       },
       {
+        "id": "urn:ngm:class:interface",
+        "label": "Interface"
+      },
+      {
         "id": "urn:ngm:class:rest",
         "label": "REST"
       }
     ],
     "contrastsWith": [
+      {
+        "id": "urn:ngm:class:graphics-pipeline",
+        "label": "Graphics Pipeline"
+      },
       {
         "id": "urn:ngm:class:hardware-engineering",
         "label": "Hardware Engineering"
@@ -242,8 +260,8 @@
         "label": "HTTP"
       },
       {
-        "id": "urn:ngm:class:interoperability-standards",
-        "label": "Interoperability Standards"
+        "id": "urn:ngm:class:interoperability-standard",
+        "label": "Interoperability Standard"
       },
       {
         "id": "urn:ngm:class:smart-contract",
@@ -284,6 +302,10 @@
         "label": "OAuth"
       },
       {
+        "id": "urn:ngm:class:software-engineering",
+        "label": "Software Engineering"
+      },
+      {
         "id": "urn:ngm:class:containerisation",
         "label": "Containerisation"
       },
@@ -298,13 +320,13 @@
       {
         "id": "urn:ngm:class:static-analysis",
         "label": "Static Analysis"
-      },
-      {
-        "id": "urn:ngm:class:formal-methods",
-        "label": "Formal Methods"
       }
     ],
     "supports": [
+      {
+        "id": "urn:ngm:class:edge-computing",
+        "label": "Edge Computing"
+      },
       {
         "id": "urn:ngm:class:fault-tolerance",
         "label": "Fault Tolerance"
@@ -320,8 +342,8 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:interoperability-standards",
-        "label": "Interoperability Standards"
+        "id": "urn:ngm:class:interoperability-standard",
+        "label": "Interoperability Standard"
       },
       {
         "id": "urn:ngm:class:openapi",
@@ -352,14 +374,28 @@
         "label": "ISO/IEC"
       }
     ],
+    "partOf": [
+      {
+        "id": "urn:ngm:class:software-architecture",
+        "label": "Software Architecture"
+      }
+    ],
     "relatedTo": [
       {
         "id": "urn:ngm:class:geospatial-interface-protocol",
         "label": "Geospatial Interface Protocol"
       },
       {
+        "id": "urn:ngm:class:interface",
+        "label": "Interface"
+      },
+      {
         "id": "urn:ngm:class:rate-limiting",
         "label": "Rate Limiting"
+      },
+      {
+        "id": "urn:ngm:class:scalability",
+        "label": "Scalability"
       },
       {
         "id": "urn:ngm:class:software-architecture",
@@ -376,14 +412,6 @@
       {
         "id": "urn:ngm:class:domain-driven-design",
         "label": "Domain-Driven Design"
-      },
-      {
-        "id": "urn:ngm:class:infra-legal-and-regulatory",
-        "label": "Legal and Regulatory"
-      },
-      {
-        "id": "urn:ngm:class:refactoring",
-        "label": "Refactoring"
       }
     ]
   },

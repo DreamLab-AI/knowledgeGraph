@@ -4,7 +4,7 @@ type: Class
 title: Sustainable Development
 resource: urn:ngm:class:sustainable-development
 domain: governance
-description: AI should contribute to the United Nations Sustainable Development Goals by addressing global challenges including climate change, resource depletion, biodiversity loss, and environmental degradation whilst ensuring development meets present needs without compromising future generations' ability to meet their own needs. Grounded in the Brundtland Commission (1987) definition and operationalised th
+description: Sustainable development is a model of social and economic progress that seeks to meet present human needs without compromising the ability of future generations to meet their own. It joins economic, social and environmental objectives, was defined by the 1987 Brundtland Commission, and is now operationalised through the United Nations 2030 Agenda and its 17 Sustainable Development Goals, as well a
 maturity: draft
 quality: 0.72
 is-a:
@@ -36,9 +36,9 @@ standardizedBy:
 relatedTo:
   - urn:ngm:class:esg-reporting
   - urn:ngm:class:well-being
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:48:39Z"}
 ---
 
 # Sustainable Development
 
-AI should contribute to the United Nations Sustainable Development Goals by addressing global challenges including climate change, resource depletion, biodiversity loss, and environmental degradation whilst ensuring development meets present needs without compromising future generations' ability to meet their own needs. Grounded in the Brundtland Commission (1987) definition and operationalised through the 17 SDGs adopted in 2015, it encompasses economic, social, and environmental pillars requiring coordinated policy, governance, and technological action.
+Sustainable development is a model of social and economic progress that seeks to meet present human needs without compromising the ability of future generations to meet their own. It joins economic, social and environmental objectives, was defined by the 1987 Brundtland Commission, and is now operationalised through the United Nations 2030 Agenda and its 17 Sustainable Development Goals, as well as national policy, corporate reporting and, increasingly, the governance of artificial intelligence.

@@ -4,7 +4,7 @@ type: Class
 title: Safety and alignment
 resource: urn:ngm:class:safety-and-alignment
 domain: artificial-intelligence
-description: AI safety and alignment is the interdisciplinary research programme and engineering practice concerned with ensuring that artificial intelligence systems — particularly large language models and future general AI — behave in accordance with human intentions, values, and oversight mechanisms acros...
+description: "Safety and alignment is the research field and engineering practice concerned with making advanced artificial intelligence systems, above all large language models and the agents built on them, behave as their developers and users intend and remain open to human oversight and correction. It combines technical work on training objectives, interpretability and evaluation with institutional measures "
 maturity: established
 quality: 0.52
 is-a:
@@ -27,18 +27,15 @@ hasPart:
   - urn:ngm:class:red-teaming
   - urn:ngm:class:dangerous-capability-evaluations
 requires:
-  - urn:ngm:class:evaluation-benchmarks-and-leaderboards
+  - urn:ngm:class:benchmark-evaluation
   - urn:ngm:class:governance-framework
   - urn:ngm:class:interpretability
   - urn:ngm:class:human-feedback
   - urn:ngm:class:reward-model
-  - urn:ngm:class:evaluation-benchmarks-and-leaderboards
-  - urn:ngm:class:interpretability
-  - urn:ngm:class:governance-frameworks
 enables:
   - urn:ngm:class:catastrophic-risk-reduction
   - urn:ngm:class:safe-ai-deployment
-  - urn:ngm:class:trustworthy-ai-systems
+  - urn:ngm:class:trustworthy-ai
   - urn:ngm:class:human-oversight
   - urn:ngm:class:responsible-scaling
 dependsOn:
@@ -55,8 +52,6 @@ implements:
   - urn:ngm:class:direct-preference-optimisation
   - urn:ngm:class:reinforcement-learning-from-human-feedback
   - urn:ngm:class:debate-protocol
-  - urn:ngm:class:mechanistic-interpretability
-  - urn:ngm:class:red-teaming
 contrastsWith:
   - urn:ngm:class:ai-capabilities-research
   - urn:ngm:class:uncontrolled-deployment
@@ -77,21 +72,21 @@ supports:
   - urn:ngm:class:seoul-ai-summit
 standardizedBy:
   - urn:ngm:class:bletchley-declaration
-  - urn:ngm:class:iso-42001
+  - urn:ngm:class:iso-iec-42001
   - urn:ngm:class:nist-ai-risk-management-framework
   - urn:ngm:class:eu-ai-act
   - urn:ngm:class:uk-aisi-evaluation-protocols
 relatedTo:
-  - urn:ngm:class:agents
+  - urn:ngm:class:agent
   - urn:ngm:class:ai-liability
-  - urn:ngm:class:ai-risks
+  - urn:ngm:class:ai-risk
   - urn:ngm:class:constitutional-ai-training-methodology-language-model-family
   - urn:ngm:class:artificial-general-intelligence
   - urn:ngm:class:bias-in-large-language-models
   - urn:ngm:class:competition-in-ai
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:00:00Z"}
 ---
 
 # Safety and alignment
 
-AI safety and alignment is the interdisciplinary research programme and engineering practice concerned with ensuring that artificial intelligence systems — particularly large language models and future general AI — behave in accordance with human intentions, values, and oversight mechanisms acros...
+Safety and alignment is the research field and engineering practice concerned with making advanced artificial intelligence systems, above all large language models and the agents built on them, behave as their developers and users intend and remain open to human oversight and correction. It combines technical work on training objectives, interpretability and evaluation with institutional measures such as scaling policies, regulation and international coordination.

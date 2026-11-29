@@ -11,9 +11,9 @@ is-a:
   - urn:ngm:class:ai-governance-and-ethics
   - urn:ngm:class:content-authenticity
 requires:
-  - urn:ngm:class:cryptographic-signing
+  - urn:ngm:class:cryptographic-signature
   - urn:ngm:class:digital-watermarking
-  - urn:ngm:class:metadata-standards
+  - urn:ngm:class:metadata-standard
 enables:
   - urn:ngm:class:deepfake-detection
   - urn:ngm:class:trust-infrastructure

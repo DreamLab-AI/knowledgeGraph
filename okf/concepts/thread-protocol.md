@@ -23,7 +23,7 @@ dependsOn:
   - urn:ngm:class:symmetric-encryption
   - urn:ngm:class:dtls
 implements:
-  - urn:ngm:class:mesh-networking
+  - urn:ngm:class:mesh-network
 contrastsWith:
   - urn:ngm:class:zigbee
   - urn:ngm:class:z-wave

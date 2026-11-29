@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Economics, as applied to the digital and AI-driven era, is the systematic study of how scarce resources are allocated through markets, institutions, and mechanisms when the primary inputs and outputs are information goods, algorithmic capabilities, autonomous agents, and cryptographic assets.",
+  "definition": "Economics is the social science that studies how societies allocate scarce resources among competing uses, through markets, firms, governments and other institutions. Its core tools are models of incentives and choice, game theory, mechanism design and empirical methods for identifying cause and effect. Applied to digital and AI-driven economies, it analyses information goods, automation, platforms, autonomous agents and cryptographic assets, and informs competition, labour, monetary and technology policy.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-research-area",
@@ -234,8 +234,8 @@
         "label": "Pure Engineering"
       },
       {
-        "id": "urn:ngm:class:technical-standards",
-        "label": "Technical Standards"
+        "id": "urn:ngm:class:technical-standard",
+        "label": "Technical Standard"
       },
       {
         "id": "urn:ngm:class:legal-reasoning",
@@ -245,8 +245,8 @@
     "bridgesTo": [],
     "uses": [
       {
-        "id": "urn:ngm:class:agent-based-models",
-        "label": "Agent-Based Models"
+        "id": "urn:ngm:class:agent-based-modelling",
+        "label": "Agent-Based Modelling"
       },
       {
         "id": "urn:ngm:class:causal-inference",
@@ -325,12 +325,12 @@
         "label": "Bank of England"
       },
       {
-        "id": "urn:ngm:class:bis",
-        "label": "BIS"
+        "id": "urn:ngm:class:bank-for-international-settlements",
+        "label": "Bank for International Settlements"
       },
       {
-        "id": "urn:ngm:class:financial-conduct-authority",
-        "label": "Financial Conduct Authority"
+        "id": "urn:ngm:class:fca",
+        "label": "FCA"
       },
       {
         "id": "urn:ngm:class:international-monetary-fund",
@@ -349,10 +349,6 @@
         "label": "World Bank"
       },
       {
-        "id": "urn:ngm:class:hm-treasury",
-        "label": "UK HM Treasury"
-      },
-      {
         "id": "urn:ngm:class:uk-competition-and-markets-authority",
         "label": "UK Competition and Markets Authority"
       }
@@ -360,16 +356,16 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:agents",
-        "label": "Agents"
+        "id": "urn:ngm:class:agent",
+        "label": "Agent"
       },
       {
         "id": "urn:ngm:class:ai-liability",
         "label": "AI Liability"
       },
       {
-        "id": "urn:ngm:class:ai-risks",
-        "label": "AI Risks"
+        "id": "urn:ngm:class:ai-risk",
+        "label": "AI Risk"
       },
       {
         "id": "urn:ngm:class:aml-kyc-compliance",
@@ -732,14 +728,14 @@
         "label": "Bayesian Optimisation"
       },
       {
-        "id": "urn:ngm:class:diffusion-models",
-        "label": "Diffusion Models"
+        "id": "urn:ngm:class:diffusion-model",
+        "label": "Diffusion Model"
       }
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -793,8 +789,8 @@
   },
   "wikilinks": [
     {
-      "slug": "agent-based-models",
-      "label": "Agent-Based Models"
+      "slug": "agent-based-modelling",
+      "label": "Agent-Based Modelling"
     },
     {
       "slug": "antitrust-policy",
@@ -817,7 +813,7 @@
       "label": "Behavioural Science"
     },
     {
-      "slug": "bis",
+      "slug": "bank-for-international-settlements",
       "label": "BIS"
     },
     {
@@ -849,16 +845,12 @@
       "label": "Econometrics"
     },
     {
-      "slug": "economics",
-      "label": "EconomicsDomain"
-    },
-    {
       "slug": "empirical-io",
       "label": "Empirical IO"
     },
     {
-      "slug": "financial-conduct-authority",
-      "label": "Financial Conduct Authority"
+      "slug": "fca",
+      "label": "FCA"
     },
     {
       "slug": "game-theory",
@@ -1037,7 +1029,7 @@
       "label": "Agent Frameworks"
     },
     {
-      "slug": "agents",
+      "slug": "agent",
       "label": "Agents"
     },
     {
@@ -1167,6 +1159,10 @@
       "label": "Auction Theory"
     },
     {
+      "slug": "behavioural-science",
+      "label": "Behavioural Science"
+    },
+    {
       "slug": "cambridge-judge-business-school",
       "label": "Cambridge Judge Business School"
     },
@@ -1197,6 +1193,10 @@
     {
       "slug": "institutional-economics",
       "label": "Institutional Economics"
+    },
+    {
+      "slug": "labour-economics",
+      "label": "Labour Economics"
     },
     {
       "slug": "macroeconomics",
@@ -1233,11 +1233,127 @@
     {
       "slug": "supply-and-demand",
       "label": "Supply and Demand"
+    },
+    {
+      "slug": "world-bank",
+      "label": "World Bank"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1111/j.1468-0335.1937.tb00002.x"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.nobelprize.org/prizes/economic-sciences/2024/press-release/"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://doi.org/10.2307/1879431"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1086/261725"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.nobelprize.org/prizes/economic-sciences/2025/press-release/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1809.06421"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.nber.org/papers/w32487"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.aeaweb.org/articles?id=10.1257/mac.20180386"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.nber.org/papers/w24001"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.nber.org/papers/w25695"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://siepr.stanford.edu/publications/working-paper/canaries-coal-mine-six-facts-about-recent-employment-effects-artificial"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.imf.org/en/Publications/WP/Issues/2025/04/11/The-Global-Impact-of-AI-Mind-the-Gap-566129"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2012.00854"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://ethereum.org/en/energy-consumption/"
+    },
+    {
+      "id": "15",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2023/1114/oj/eng"
+    },
+    {
+      "id": "16",
+      "rel": "standard",
+      "resource": "https://www.congress.gov/119/plaws/publ27/PLAW-119publ27.pdf"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/eu-ai-act-implementation-timeline"
+    },
+    {
+      "id": "18",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/cma-cases/googles-general-search-and-search-advertising-services"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/cma-cases/apples-mobile-platform"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/news/cma-secures-fairer-deal-for-publishers-and-improves-google-search-services-in-uk"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/news/cma-consults-on-new-requirements-for-apple-and-googles-mobile-platforms"
+    }
+  ]
 }

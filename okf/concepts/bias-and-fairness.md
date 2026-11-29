@@ -3,8 +3,8 @@ okf_version: "0.2"
 type: Class
 title: Bias And Fairness
 resource: urn:ngm:class:bias-and-fairness
-domain: ai
-description: Bias and Fairness is the area of responsible AI concerned with detecting, measuring, and mitigating systematic disparities in how machine learning systems treat individuals and groups. It addresses biases that enter through training data, model design, and deployment context, and it formalises competing notions of fairness such as demographic parity, equalised odds, and individual fairness. The go
+domain: artificial-intelligence
+description: "Bias and fairness is the area of [[Responsible AI]] concerned with detecting, measuring and reducing systematic disparities in how automated decision systems treat individuals and groups. It covers the ways data, model design and deployment context produce unequal outcomes, the formal definitions of fairness used to measure them, the technical and organisational methods used to mitigate them, and "
 maturity: established
 quality: 0.62
 is-a:
@@ -34,9 +34,9 @@ enables:
   - urn:ngm:class:transparency
   - urn:ngm:class:algorithmic-accountability
   - urn:ngm:class:algorithmic-auditing
-  - urn:ngm:class:ai-fairness
+  - urn:ngm:class:fairness
   - urn:ngm:class:algorithmic-fairness
-  - urn:ngm:class:algorithmic-impact-assessment
+  - urn:ngm:class:ai-impact-assessment
   - urn:ngm:class:regulatory-compliance
 dependsOn:
   - urn:ngm:class:dataset
@@ -46,7 +46,7 @@ dependsOn:
   - urn:ngm:class:model-evaluation
 implements:
   - urn:ngm:class:fairness-assessment
-  - urn:ngm:class:algorithmic-impact-assessment
+  - urn:ngm:class:ai-impact-assessment
   - urn:ngm:class:diversity-non-discrimination-and-fairness
 contrastsWith:
   - urn:ngm:class:automation-bias
@@ -82,7 +82,6 @@ relatedTo:
   - urn:ngm:class:algorithmic-bias
   - urn:ngm:class:fairness
   - urn:ngm:class:bias
-  - urn:ngm:class:ai-ethics
   - urn:ngm:class:fairness-oecd
   - urn:ngm:class:bias-in-large-language-models
   - urn:ngm:class:fairness-accuracy-tradeoffs
@@ -93,9 +92,9 @@ relatedTo:
   - urn:ngm:class:ai-risk-management
   - urn:ngm:class:data-quality-management
   - urn:ngm:class:algorithmic-transparency
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T01:15:00Z"}
 ---
 
 # Bias And Fairness
 
-Bias and Fairness is the area of responsible AI concerned with detecting, measuring, and mitigating systematic disparities in how machine learning systems treat individuals and groups. It addresses biases that enter through training data, model design, and deployment context, and it formalises competing notions of fairness such as demographic parity, equalised odds, and individual fairness. The goal is to ensure that automated decisions do not unjustifiably disadvantage protected populations.
+Bias and fairness is the area of [[Responsible AI]] concerned with detecting, measuring and reducing systematic disparities in how automated decision systems treat individuals and groups. It covers the ways data, model design and deployment context produce unequal outcomes, the formal definitions of fairness used to measure them, the technical and organisational methods used to mitigate them, and the legal and regulatory duties that now apply to high-stakes uses of machine learning.

@@ -15,7 +15,7 @@ enables:
   - urn:ngm:class:social-vr
   - urn:ngm:class:telepresence
 dependsOn:
-  - urn:ngm:class:proprioceptive-sensing
+  - urn:ngm:class:proprioception
 implements:
   - urn:ngm:class:gesture-recognition
 bridgesTo:

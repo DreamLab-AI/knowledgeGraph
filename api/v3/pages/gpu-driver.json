@@ -77,8 +77,8 @@
     ],
     "supports": [
       {
-        "id": "urn:ngm:class:render-pipeline",
-        "label": "Render Pipeline"
+        "id": "urn:ngm:class:rendering-pipeline",
+        "label": "Rendering Pipeline"
       },
       {
         "id": "urn:ngm:class:compute-shader",
@@ -152,8 +152,12 @@
   "inheritedRelations": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:application-programming-interface",
-        "label": "Application Programming Interface"
+        "id": "urn:ngm:class:abstraction-modules",
+        "label": "Abstraction Modules"
+      },
+      {
+        "id": "urn:ngm:class:api",
+        "label": "API"
       },
       {
         "id": "urn:ngm:class:device-drivers",
@@ -164,8 +168,8 @@
         "label": "Firmware Interface"
       },
       {
-        "id": "urn:ngm:class:hardware-abstraction-layer-hal",
-        "label": "Hardware Abstraction Layer (HAL)"
+        "id": "urn:ngm:class:hardware-abstraction-layer",
+        "label": "Hardware Abstraction Layer"
       },
       {
         "id": "urn:ngm:class:code-generation",
@@ -178,16 +182,20 @@
       {
         "id": "urn:ngm:class:devops",
         "label": "DevOps"
-      },
-      {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
       }
     ],
     "requires": [
       {
         "id": "urn:ngm:class:driver-software",
         "label": "Driver Software"
+      },
+      {
+        "id": "urn:ngm:class:hardware-resources",
+        "label": "Hardware Resources"
+      },
+      {
+        "id": "urn:ngm:class:operating-system",
+        "label": "Operating System"
       },
       {
         "id": "urn:ngm:class:device-drivers",
@@ -208,20 +216,16 @@
       {
         "id": "urn:ngm:class:version-control",
         "label": "Version Control"
-      },
-      {
-        "id": "urn:ngm:class:discrete-mathematics",
-        "label": "Discrete Mathematics"
-      },
-      {
-        "id": "urn:ngm:class:logic",
-        "label": "Logic"
       }
     ],
     "enables": [
       {
         "id": "urn:ngm:class:cross-platform-interoperability",
         "label": "Cross-Platform Interoperability"
+      },
+      {
+        "id": "urn:ngm:class:device-portability",
+        "label": "Device Portability"
       },
       {
         "id": "urn:ngm:class:operating-system",
@@ -236,20 +240,16 @@
         "label": "Software Portability"
       },
       {
+        "id": "urn:ngm:class:unified-hardware-access",
+        "label": "Unified Hardware Access"
+      },
+      {
         "id": "urn:ngm:class:cross-platform-development",
         "label": "Cross-Platform Development"
       },
       {
         "id": "urn:ngm:class:virtualisation",
         "label": "Virtualisation"
-      },
-      {
-        "id": "urn:ngm:class:api-gateway",
-        "label": "API Gateway"
-      },
-      {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
       }
     ],
     "dependsOn": [
@@ -272,8 +272,8 @@
         "label": "Separation of Concerns"
       },
       {
-        "id": "urn:ngm:class:application-programming-interface",
-        "label": "Application Programming Interface"
+        "id": "urn:ngm:class:api",
+        "label": "API"
       },
       {
         "id": "urn:ngm:class:posix",
@@ -426,14 +426,18 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
       {
         "id": "urn:ngm:class:embedded-system",
         "label": "Embedded Software Stack"
+      },
+      {
+        "id": "urn:ngm:class:technology-infrastructure-domain-layer",
+        "label": "Infrastructure Layer"
       },
       {
         "id": "urn:ngm:class:operating-system-architecture",
@@ -454,6 +458,10 @@
         "label": "Middleware"
       },
       {
+        "id": "urn:ngm:class:sc-platform-and-environment",
+        "label": "Platform and Environment"
+      },
+      {
         "id": "urn:ngm:class:hardware",
         "label": "Hardware"
       },
@@ -472,10 +480,6 @@
       {
         "id": "urn:ngm:class:distributed-system",
         "label": "Distributed System"
-      },
-      {
-        "id": "urn:ngm:class:domain-driven-design",
-        "label": "Domain-Driven Design"
       }
     ]
   },

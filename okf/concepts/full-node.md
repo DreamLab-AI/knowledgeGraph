@@ -34,7 +34,7 @@ contrastsWith:
   - urn:ngm:class:mining-node
 bridgesTo:
   - urn:ngm:class:network-security
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
 supports:
   - urn:ngm:class:decentralisation
   - urn:ngm:class:censorship-resistance

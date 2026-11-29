@@ -4,26 +4,22 @@
   "slug": "dialogue-state-tracking",
   "public": true,
   "classIri": "urn:ngm:class:dialogue-state-tracking",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A component of conversational systems that maintains a structured representation of the user's goals and the context of a conversation across turns. It updates the dialogue state as new utterances are processed.",
+  "definition": "Dialogue state tracking (DST) is the component of a task-oriented dialogue system that maintains, turn by turn, a structured estimate of what the user wants, usually as a set of slot-value pairs grouped by domain. It reads the latest utterance together with the conversation so far and updates this belief state, which downstream modules use to query databases, call tools and choose the next system action. Accuracy is conventionally reported as joint goal accuracy.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:dialogue-system",
       "label": "Dialogue System"
-    },
-    {
-      "id": "urn:ngm:class:dialogue-systems",
-      "label": "Dialogue Systems"
     },
     {
       "id": "urn:ngm:class:natural-language-processing",
@@ -237,8 +233,8 @@
         "label": "Attention Mechanism"
       },
       {
-        "id": "urn:ngm:class:sequence-to-sequence-model",
-        "label": "Sequence-to-Sequence Model"
+        "id": "urn:ngm:class:sequence-to-sequence-learning",
+        "label": "Sequence To Sequence Learning"
       },
       {
         "id": "urn:ngm:class:in-context-learning",
@@ -304,10 +300,6 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:dialogue-systems",
-        "label": "Dialogue Systems"
-      },
-      {
         "id": "urn:ngm:class:dialogue-policy",
         "label": "Dialogue Policy"
       },
@@ -366,12 +358,8 @@
   "inheritedRelations": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:natural-language-generation",
-        "label": "Natural Language Generation"
-      },
-      {
-        "id": "urn:ngm:class:natural-language-understanding",
-        "label": "Natural Language Understanding"
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       },
       {
         "id": "urn:ngm:class:context-management",
@@ -382,12 +370,16 @@
         "label": "Dialogue Policy"
       },
       {
-        "id": "urn:ngm:class:response-selection",
-        "label": "Response Selection"
+        "id": "urn:ngm:class:natural-language-generation",
+        "label": "Natural Language Generation"
       },
       {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
+        "id": "urn:ngm:class:natural-language-understanding",
+        "label": "Natural Language Understanding"
+      },
+      {
+        "id": "urn:ngm:class:response-selection",
+        "label": "Response Selection"
       },
       {
         "id": "urn:ngm:class:text-to-speech",
@@ -400,20 +392,16 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:intent-recognition",
-        "label": "Intent Recognition"
-      },
-      {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
-      },
-      {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       },
       {
         "id": "urn:ngm:class:context-management",
         "label": "Context Management"
+      },
+      {
+        "id": "urn:ngm:class:intent-recognition",
+        "label": "Intent Recognition"
       },
       {
         "id": "urn:ngm:class:knowledge-base",
@@ -422,6 +410,10 @@
       {
         "id": "urn:ngm:class:language-modeling",
         "label": "Language Modeling"
+      },
+      {
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
         "id": "urn:ngm:class:language-model",
@@ -434,14 +426,6 @@
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:customer-service-automation",
-        "label": "Customer Service Automation"
-      },
-      {
-        "id": "urn:ngm:class:question-answering",
-        "label": "Question Answering"
-      },
-      {
         "id": "urn:ngm:class:agentic-ai-workflow",
         "label": "Agentic AI Workflow"
       },
@@ -450,8 +434,16 @@
         "label": "Chatbot"
       },
       {
+        "id": "urn:ngm:class:customer-service-automation",
+        "label": "Customer Service Automation"
+      },
+      {
         "id": "urn:ngm:class:human-robot-interaction",
         "label": "Human Robot Interaction"
+      },
+      {
+        "id": "urn:ngm:class:question-answering",
+        "label": "Question Answering"
       },
       {
         "id": "urn:ngm:class:information-extraction",
@@ -468,10 +460,6 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:reinforcement-learning",
-        "label": "Reinforcement Learning"
-      },
-      {
         "id": "urn:ngm:class:context-management",
         "label": "Context Management"
       },
@@ -482,6 +470,10 @@
       {
         "id": "urn:ngm:class:machine-learning",
         "label": "Machine Learning"
+      },
+      {
+        "id": "urn:ngm:class:reinforcement-learning",
+        "label": "Reinforcement Learning"
       },
       {
         "id": "urn:ngm:class:neural-network",
@@ -502,10 +494,6 @@
         "label": "Context Management"
       },
       {
-        "id": "urn:ngm:class:turn-taking",
-        "label": "Turn Taking"
-      },
-      {
         "id": "urn:ngm:class:dialogue-policy",
         "label": "Dialogue Policy"
       },
@@ -518,19 +506,15 @@
         "label": "Response Generation"
       },
       {
+        "id": "urn:ngm:class:turn-taking",
+        "label": "Turn Taking"
+      },
+      {
         "id": "urn:ngm:class:coreference-resolution",
         "label": "Coreference Resolution"
       }
     ],
     "contrastsWith": [
-      {
-        "id": "urn:ngm:class:rule-based-systems",
-        "label": "Rule-Based System"
-      },
-      {
-        "id": "urn:ngm:class:search-engine",
-        "label": "Search Engine"
-      },
       {
         "id": "urn:ngm:class:batch-processing",
         "label": "Batch Data Processing"
@@ -540,8 +524,16 @@
         "label": "Form-Based Interface"
       },
       {
+        "id": "urn:ngm:class:rule-based-systems",
+        "label": "Rule-Based System"
+      },
+      {
         "id": "urn:ngm:class:scripted-chatbot",
         "label": "Scripted Chatbot"
+      },
+      {
+        "id": "urn:ngm:class:search-engine",
+        "label": "Search Engine"
       },
       {
         "id": "urn:ngm:class:symbolic-ai",
@@ -558,6 +550,10 @@
         "label": "Human-Computer Interaction"
       },
       {
+        "id": "urn:ngm:class:robotics",
+        "label": "Robotics"
+      },
+      {
         "id": "urn:ngm:class:spatial-computing",
         "label": "Spatial Computing"
       },
@@ -566,12 +562,8 @@
         "label": "Telecollaboration"
       },
       {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
-      },
-      {
-        "id": "urn:ngm:class:knowledge-graphs",
-        "label": "Knowledge Graphs"
+        "id": "urn:ngm:class:knowledge-graph",
+        "label": "Knowledge Graph"
       },
       {
         "id": "urn:ngm:class:multimodal-ai-architecture-ai",
@@ -592,16 +584,16 @@
         "label": "Knowledge Graph"
       },
       {
-        "id": "urn:ngm:class:slot-filling",
-        "label": "Slot Filling"
-      },
-      {
         "id": "urn:ngm:class:large-language-model",
         "label": "Large Language Model"
       },
       {
         "id": "urn:ngm:class:reinforcement-learning-from-human-feedback",
         "label": "Reinforcement Learning from Human Feedback"
+      },
+      {
+        "id": "urn:ngm:class:slot-filling",
+        "label": "Slot Filling"
       },
       {
         "id": "urn:ngm:class:tool-augmented-reasoning",
@@ -666,16 +658,20 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:chatbots",
-        "label": "Chatbots"
-      },
-      {
-        "id": "urn:ngm:class:multimodal-ai-architecture-ai",
-        "label": "Multimodal AI"
+        "id": "urn:ngm:class:chatbot",
+        "label": "Chatbot"
       },
       {
         "id": "urn:ngm:class:conversational-ai",
         "label": "Conversational AI"
+      },
+      {
+        "id": "urn:ngm:class:human-computer-interaction",
+        "label": "Human Computer Interaction"
+      },
+      {
+        "id": "urn:ngm:class:multimodal-ai-architecture-ai",
+        "label": "Multimodal AI"
       },
       {
         "id": "urn:ngm:class:reinforcement-learning-from-human-feedback",
@@ -692,10 +688,6 @@
       {
         "id": "urn:ngm:class:retrieval-augmented-generation",
         "label": "Retrieval-Augmented Generation"
-      },
-      {
-        "id": "urn:ngm:class:ai-infrastructure",
-        "label": "AI Infrastructure"
       }
     ]
   },
@@ -719,8 +711,8 @@
       "label": "Call Centres"
     },
     {
-      "slug": "chatbots",
-      "label": "Chatbots"
+      "slug": "chatbot",
+      "label": "Chatbot"
     },
     {
       "slug": "customer-support-automation",
@@ -729,11 +721,150 @@
     {
       "slug": "customer-support",
       "label": "Customer Support"
+    },
+    {
+      "slug": "form-based-interface",
+      "label": "Form-Based Interface"
+    },
+    {
+      "slug": "healthcare-triage",
+      "label": "Healthcare Triage"
+    },
+    {
+      "slug": "response-generation",
+      "label": "Response Generation"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://ieeexplore.ieee.org/document/6407655"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/W13-4065/"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/W14-4337/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1606.03777"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1810.00278"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1905.08743"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1911.03906"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2005.02877"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2005.00796"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1909.05855"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2201.08904"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2203.08568"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2402.10466"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/2025.emnlp-main.85.pdf"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1907.01669"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2007.12720"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2104.00773"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2305.13040"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.isca-archive.org/interspeech_2025/sedlacek25_interspeech.pdf"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2506.10504"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2409.15861"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2503.08857"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2605.19077"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2605.04449"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2506.10504v1"
+    }
+  ]
 }

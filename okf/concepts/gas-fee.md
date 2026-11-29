@@ -34,7 +34,7 @@ uses:
   - urn:ngm:class:mempool
 supports:
   - urn:ngm:class:decentralised-finance
-  - urn:ngm:class:non-fungible-token
+  - urn:ngm:class:nft
   - urn:ngm:class:layer-2-scaling
 partOf:
   - urn:ngm:class:ethereum
@@ -42,7 +42,7 @@ partOf:
 relatedTo:
   - urn:ngm:class:base-fee
   - urn:ngm:class:priority-fee
-  - urn:ngm:class:miner-extractable-value
+  - urn:ngm:class:mev
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

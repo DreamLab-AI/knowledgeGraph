@@ -4,18 +4,18 @@
   "slug": "dall-e-3",
   "public": true,
   "classIri": "urn:ngm:class:dall-e-3",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "DALL-E 3 is a text-to-image generation model developed by OpenAI that produces images from natural language descriptions. It improves prompt adherence over earlier versions by reformulating user prompts with a language model.",
+  "definition": "DALL-E 3 is a text-to-image generation system released by OpenAI in autumn 2023. It is a latent diffusion model trained largely on synthetic, highly descriptive captions produced by a purpose-built image captioner, which markedly improved how closely images follow detailed prompts. In ChatGPT it was paired with a language model that rewrites user requests. Native GPT-4o image generation replaced it in ChatGPT in 2025, and its API model was shut down on 12 May 2026.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:text-to-image-generation",
@@ -92,6 +92,10 @@
       {
         "id": "urn:ngm:class:vision-transformer",
         "label": "Vision Transformer"
+      },
+      {
+        "id": "urn:ngm:class:reinforcement-learning-from-human-feedback",
+        "label": "Reinforcement Learning from Human Feedback"
       }
     ],
     "enables": [
@@ -158,6 +162,10 @@
       {
         "id": "urn:ngm:class:contrastive-learning",
         "label": "Contrastive Learning"
+      },
+      {
+        "id": "urn:ngm:class:classifier-free-guidance",
+        "label": "Classifier-Free Guidance"
       }
     ],
     "contrastsWith": [
@@ -172,10 +180,6 @@
       {
         "id": "urn:ngm:class:generative-adversarial-network",
         "label": "Generative Adversarial Network"
-      },
-      {
-        "id": "urn:ngm:class:generative-adversarial-networks",
-        "label": "Generative Adversarial Networks"
       }
     ],
     "bridgesTo": [
@@ -261,14 +265,6 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:generative-ai",
-        "label": "Generative AI"
-      },
-      {
-        "id": "urn:ngm:class:deep-generative-model",
-        "label": "Deep Generative Model"
-      },
-      {
         "id": "urn:ngm:class:image-generation",
         "label": "Image Generation"
       },
@@ -283,10 +279,6 @@
       {
         "id": "urn:ngm:class:latent-diffusion-model-training",
         "label": "Latent Diffusion Model Training"
-      },
-      {
-        "id": "urn:ngm:class:generative-model",
-        "label": "Generative Model"
       },
       {
         "id": "urn:ngm:class:generative-design-tool",
@@ -480,6 +472,14 @@
     ],
     "implements": [
       {
+        "id": "urn:ngm:class:self-supervised-learning",
+        "label": "Self-Supervised Learning"
+      },
+      {
+        "id": "urn:ngm:class:unsupervised-learning",
+        "label": "Unsupervised Learning"
+      },
+      {
         "id": "urn:ngm:class:audio-generation",
         "label": "Audio Generation"
       },
@@ -502,14 +502,6 @@
       {
         "id": "urn:ngm:class:reinforcement-learning",
         "label": "Reinforcement Learning"
-      },
-      {
-        "id": "urn:ngm:class:self-supervised-learning",
-        "label": "Self-Supervised Learning"
-      },
-      {
-        "id": "urn:ngm:class:supervised-learning",
-        "label": "Supervised Learning"
       }
     ],
     "contrastsWith": [
@@ -556,11 +548,7 @@
         "label": "C2PA"
       },
       {
-        "id": "urn:ngm:class:intellectual-property",
-        "label": "Intellectual Property"
-      },
-      {
-        "id": "urn:ngm:class:intellectual-property-rights-framework",
+        "id": "urn:ngm:class:intellectual-property-rights",
         "label": "Intellectual Property"
       },
       {
@@ -574,6 +562,10 @@
       {
         "id": "urn:ngm:class:privacy-preserving-machine-learning",
         "label": "Privacy-Preserving Machine Learning"
+      },
+      {
+        "id": "urn:ngm:class:artificial-intelligence",
+        "label": "Artificial Intelligence"
       },
       {
         "id": "urn:ngm:class:content-creation",
@@ -628,8 +620,8 @@
         "label": "Spatial Computing"
       },
       {
-        "id": "urn:ngm:class:decentralized-ai",
-        "label": "Decentralized AI"
+        "id": "urn:ngm:class:decentralised-ai",
+        "label": "Decentralised Ai"
       },
       {
         "id": "urn:ngm:class:federated-learning",
@@ -666,8 +658,8 @@
         "label": "NIST AI Standards"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -702,6 +694,10 @@
         "label": "Fine-Tuning"
       },
       {
+        "id": "urn:ngm:class:generative-ai",
+        "label": "Generative AI"
+      },
+      {
         "id": "urn:ngm:class:kohya-dreambooth-and-similar",
         "label": "DreamBooth"
       },
@@ -720,10 +716,6 @@
       {
         "id": "urn:ngm:class:density-estimation",
         "label": "Density Estimation"
-      },
-      {
-        "id": "urn:ngm:class:flow-matching",
-        "label": "Flow Matching"
       }
     ]
   },
@@ -815,6 +807,10 @@
       "label": "classifier-free guidance"
     },
     {
+      "slug": "conditional-image-generation",
+      "label": "Conditional Image Generation"
+    },
+    {
       "slug": "fooocus",
       "label": "Fooocus"
     },
@@ -831,5 +827,117 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2102.12092"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2204.06125"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2112.10752"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2207.12598"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://cdn.openai.com/papers/dall-e-3.pdf"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1910.10683"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://cdn.openai.com/papers/DALL_E_3_System_Card.pdf"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://openai.com/index/dall-e-3/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://blogs.microsoft.com/blog/2023/10/03/introducing-dall-e-3/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://openai.com/index/new-models-and-developer-products-announced-at-devday/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2210.04610"
+    },
+    {
+      "id": "13",
+      "rel": "standard",
+      "resource": "https://c2pa.org/specifications/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2212.09748"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2205.11487"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2411.05079"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://openai.com/index/introducing-4o-image-generation/"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://openai.com/index/new-chatgpt-images-is-here"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://developers.openai.com/api/docs/deprecations"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.judiciary.uk/judgments/getty-images-v-stability-ai/"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/code-practice-transparency-ai-generated-content"
+    }
+  ]
 }

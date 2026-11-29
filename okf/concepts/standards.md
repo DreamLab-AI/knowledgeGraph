@@ -11,7 +11,7 @@ is-a:
   - urn:ngm:class:sc-standards-and-interop
   - urn:ngm:class:metaverse
 hasPart:
-  - urn:ngm:class:technical-standards
+  - urn:ngm:class:technical-standard
   - urn:ngm:class:standards-compliance
   - urn:ngm:class:standards-conformance
 requires:

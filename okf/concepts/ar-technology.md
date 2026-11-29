@@ -9,7 +9,7 @@ maturity: draft
 quality: 0.65
 is-a:
   - urn:ngm:class:extended-reality
-  - urn:ngm:class:augmented-reality-ar
+  - urn:ngm:class:augmented-reality
 hasPart:
   - urn:ngm:class:3-d-rendering-engine
   - urn:ngm:class:simultaneous-localisation-and-mapping
@@ -26,7 +26,6 @@ enables:
   - urn:ngm:class:spatial-computing
   - urn:ngm:class:mixed-reality
   - urn:ngm:class:industrial-guidance
-  - urn:ngm:class:spatial-computing
 contrastsWith:
   - urn:ngm:class:virtual-reality
 bridgesTo:

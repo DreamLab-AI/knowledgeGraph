@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A structured methodology for collaboratively building and refining formal knowledge representations by conducting iterative dialogues with AI systems. In these conversations, AI agents interpret, critique, and extend ontological schemas, producing machine-readable linked-data artefacts such as OWL classes and JSON-LD graphs that document both the resulting ontology and the reasoning process that produced it.",
+  "definition": "AI-assisted ontology elicitation is a method of building formal domain models through structured, iterative dialogue between human experts and large language models. The models help draw out requirements, propose classes and relations, critique drafts and produce machine-readable artefacts such as OWL ontologies, SHACL shapes and JSON-LD graphs, while people keep responsibility for scope, validation and acceptance. It adapts established ontology engineering methodologies to conversational, LLM-supported workflows.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:software-engineering",
@@ -113,8 +113,8 @@
         "label": "DevOps"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:programming-language",
@@ -173,12 +173,12 @@
         "label": "API Gateway"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:platform-engineering",
@@ -269,6 +269,10 @@
       {
         "id": "urn:ngm:class:type-theory",
         "label": "Type Theory"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -311,8 +315,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -361,5 +365,97 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://livrepository.liverpool.ac.uk/3200249/1/WOP2026_paper_14.pdf"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://journals.sagepub.com/doi/10.1177/22104968261465514"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2505.24554"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2403.05921"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1007/978-3-031-78952-6_4"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2503.05388"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://link.springer.com/content/pdf/10.1007/978-3-031-94575-5_18"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://eprints.soton.ac.uk/id/eprint/511839/1/neon_gpt_2_final.pdf"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://publications.tno.nl/publication/34645247/yqdBKmKY/garcia-fernandez-2025-ontology.pdf"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://d-nb.info/1382528000/34"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://sites.google.com/view/llms4ol2025"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.tib-op.org/ojs/index.php/ocp/article/download/2909/2923/52938"
+    },
+    {
+      "id": "14",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/owl2-overview/"
+    },
+    {
+      "id": "15",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/shacl/"
+    },
+    {
+      "id": "16",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/shacl12-core/"
+    },
+    {
+      "id": "17",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/json-ld11/"
+    },
+    {
+      "id": "18",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/did-core/"
+    },
+    {
+      "id": "19",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/vc-data-model-2.0/"
+    }
+  ]
 }

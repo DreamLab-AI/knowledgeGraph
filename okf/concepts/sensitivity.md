@@ -9,12 +9,11 @@ maturity: established
 quality: 0.72
 is-a:
   - urn:ngm:class:model-evaluation
-  - urn:ngm:class:ai-evaluation
+  - urn:ngm:class:model-evaluation
 requires:
   - urn:ngm:class:parameter
   - urn:ngm:class:ground-truth-labels
   - urn:ngm:class:classification
-  - urn:ngm:class:ground-truth
 enables:
   - urn:ngm:class:robustness
   - urn:ngm:class:uncertainty-quantification

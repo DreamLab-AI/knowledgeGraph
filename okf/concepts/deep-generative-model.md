@@ -4,7 +4,7 @@ type: Class
 title: Deep Generative Model
 resource: urn:ngm:class:deep-generative-model
 domain: machine-learning
-description: A Deep Generative Model is a class of deep neural network trained to learn and approximate the underlying probability distribution of a dataset so that novel, statistically plausible samples can be drawn from it. The principal families — Generative Adversarial Networks (GANs), Variational Autoencoders (VAEs), normalising flows, and diffusion models — differ in how they parameterise and optimise th
+description: A deep generative model is a neural network trained to approximate the probability distribution of a dataset, so that new samples resembling the data can be drawn from it. Unlike a discriminative model, which predicts labels for inputs, it models the data itself, either through an explicit likelihood or through a sampling procedure. The main families are variational autoencoders, generative advers
 maturity: established
 quality: 0.9
 is-a:
@@ -24,7 +24,6 @@ requires:
   - urn:ngm:class:training-data
   - urn:ngm:class:probabilistic-inference
   - urn:ngm:class:backpropagation
-  - urn:ngm:class:latent-space
 enables:
   - urn:ngm:class:image-generation
   - urn:ngm:class:synthetic-data
@@ -75,9 +74,9 @@ relatedTo:
   - urn:ngm:class:flow-matching
   - urn:ngm:class:consistency-distillation
   - urn:ngm:class:spatial-computing
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Deep Generative Model
 
-A Deep Generative Model is a class of deep neural network trained to learn and approximate the underlying probability distribution of a dataset so that novel, statistically plausible samples can be drawn from it. The principal families — Generative Adversarial Networks (GANs), Variational Autoencoders (VAEs), normalising flows, and diffusion models — differ in how they parameterise and optimise the generative distribution, offering distinct trade-offs among sample fidelity, mode coverage, training stability, and latent-space interpretability. These models underpin modern generative AI capabilities across images, audio, video, text, and structured scientific data such as molecular graphs.
+A deep generative model is a neural network trained to approximate the probability distribution of a dataset, so that new samples resembling the data can be drawn from it. Unlike a discriminative model, which predicts labels for inputs, it models the data itself, either through an explicit likelihood or through a sampling procedure. The main families are variational autoencoders, generative adversarial networks, normalising flows, autoregressive models, diffusion models and flow-matching models. Together they produce images, audio, video, text and molecular structures.

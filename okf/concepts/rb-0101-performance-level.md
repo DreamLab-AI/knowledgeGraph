@@ -18,7 +18,7 @@ standardizedBy:
   - urn:ngm:class:iso-10218
   - urn:ngm:class:iec-61508
 relatedTo:
-  - urn:ngm:class:rb-0100-safety-integrity-level
+  - urn:ngm:class:safety-integrity-level
   - urn:ngm:class:functional-safety
   - urn:ngm:class:rb-0089-risk-assessment
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}

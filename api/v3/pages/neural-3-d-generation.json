@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "AI-powered creation of three-dimensional geometric models, volumetric representations, and 4D dynamic scenes using neural networks and machine learning techniques, including generative models, neural radiance fields, gaussian splatting, and diffusion-based 3D synthesis.",
+  "definition": "Neural 3D generation is the use of trained neural networks to synthesise three-dimensional content, such as textured meshes, point clouds, radiance fields and Gaussian-splat scenes, from text, images, sparse views or learned latent codes. It sits between generative AI and computer graphics, replacing or supplementing manual modelling and scan-based capture, and it covers both per-scene optimisation methods and feed-forward generative models trained on large 3D asset collections.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-application",
@@ -30,8 +30,8 @@
       "label": "3D Content Generation"
     },
     {
-      "id": "urn:ngm:class:procedural-content-generation",
-      "label": "Procedural Content Generation"
+      "id": "urn:ngm:class:procedural-generation",
+      "label": "Procedural Generation"
     }
   ],
   "entityType": "Class",
@@ -76,10 +76,6 @@
       {
         "id": "urn:ngm:class:training-data",
         "label": "Training Data"
-      },
-      {
-        "id": "urn:ngm:class:3-d-asset",
-        "label": "3D Asset Dataset"
       }
     ],
     "enables": [
@@ -96,12 +92,12 @@
         "label": "Digital Twin Generation"
       },
       {
-        "id": "urn:ngm:class:virtual-environment-creation",
-        "label": "Virtual Environment Creation"
+        "id": "urn:ngm:class:virtual-world-creation",
+        "label": "Virtual World Creation"
       },
       {
-        "id": "urn:ngm:class:3d-modelling",
-        "label": "Automated 3D Modeling"
+        "id": "urn:ngm:class:automated-modeling",
+        "label": "Automated Modeling"
       }
     ],
     "dependsOn": [],
@@ -111,16 +107,16 @@
         "label": "Diffusion Model"
       },
       {
-        "id": "urn:ngm:class:gan",
-        "label": "GAN"
+        "id": "urn:ngm:class:generative-adversarial-network",
+        "label": "Generative Adversarial Network"
       },
       {
         "id": "urn:ngm:class:variational-autoencoder",
         "label": "VAE"
       },
       {
-        "id": "urn:ngm:class:gaussian-splatting",
-        "label": "Gaussian Splatting"
+        "id": "urn:ngm:class:3-d-gaussian-splatting",
+        "label": "3D Gaussian Splatting"
       },
       {
         "id": "urn:ngm:class:neural-radiance-field",
@@ -248,16 +244,16 @@
         "label": "Neural Network Training"
       },
       {
-        "id": "urn:ngm:class:3-d-scene-representation",
-        "label": "3D Scene Representation"
-      },
-      {
         "id": "urn:ngm:class:computer-graphics",
         "label": "Computer Graphics"
       },
       {
         "id": "urn:ngm:class:deep-learning",
         "label": "Deep Learning"
+      },
+      {
+        "id": "urn:ngm:class:scene-representation",
+        "label": "Scene Representation"
       },
       {
         "id": "urn:ngm:class:3d-modelling",
@@ -316,8 +312,8 @@
         "label": "L-Systems"
       },
       {
-        "id": "urn:ngm:class:machine-learning-discipline-models",
-        "label": "Machine Learning Models"
+        "id": "urn:ngm:class:machine-learning-discipline-model",
+        "label": "Machine Learning Model"
       },
       {
         "id": "urn:ngm:class:perlin-noise",
@@ -358,16 +354,16 @@
         "label": "Video Generation"
       },
       {
+        "id": "urn:ngm:class:parametric-design-methodology",
+        "label": "Parametric Design"
+      },
+      {
+        "id": "urn:ngm:class:stochastic-modelling",
+        "label": "Stochastic Modelling"
+      },
+      {
         "id": "urn:ngm:class:reinforcement-learning",
         "label": "Reinforcement Learning"
-      },
-      {
-        "id": "urn:ngm:class:self-supervised-learning",
-        "label": "Self-Supervised Learning"
-      },
-      {
-        "id": "urn:ngm:class:supervised-learning",
-        "label": "Supervised Learning"
       }
     ],
     "contrastsWith": [
@@ -378,6 +374,14 @@
       {
         "id": "urn:ngm:class:photogrammetry",
         "label": "Photogrammetry"
+      },
+      {
+        "id": "urn:ngm:class:hand-crafted-level-design",
+        "label": "Hand-Crafted Level Design"
+      },
+      {
+        "id": "urn:ngm:class:manual-content-authoring",
+        "label": "Manual Content Authoring"
       },
       {
         "id": "urn:ngm:class:shallow-machine-learning",
@@ -394,17 +398,13 @@
       {
         "id": "urn:ngm:class:rule-based-systems",
         "label": "Rule-Based System"
-      },
-      {
-        "id": "urn:ngm:class:pervasive-computing",
-        "label": "Pervasive Computing"
-      },
-      {
-        "id": "urn:ngm:class:autonomous-agent",
-        "label": "Autonomous Agent"
       }
     ],
     "bridgesTo": [
+      {
+        "id": "urn:ngm:class:copyright",
+        "label": "Copyright"
+      },
       {
         "id": "urn:ngm:class:decentralised-storage",
         "label": "Decentralised Storage"
@@ -432,10 +432,6 @@
       {
         "id": "urn:ngm:class:extended-reality",
         "label": "Extended Reality"
-      },
-      {
-        "id": "urn:ngm:class:metaverse",
-        "label": "Metaverse"
       }
     ],
     "uses": [
@@ -448,34 +444,46 @@
         "label": "Machine Learning"
       },
       {
+        "id": "urn:ngm:class:fine-tuning",
+        "label": "Fine-Tuning"
+      },
+      {
+        "id": "urn:ngm:class:foundation-model",
+        "label": "Foundation Model"
+      },
+      {
+        "id": "urn:ngm:class:self-supervised-learning",
+        "label": "Self-Supervised Learning"
+      },
+      {
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
+      },
+      {
         "id": "urn:ngm:class:diffusion-model",
         "label": "Diffusion Model"
       },
       {
         "id": "urn:ngm:class:generative-adversarial-network",
         "label": "Generative Adversarial Network"
-      },
-      {
-        "id": "urn:ngm:class:neural-radiance-field",
-        "label": "Neural Radiance Field"
-      },
-      {
-        "id": "urn:ngm:class:neural-rendering",
-        "label": "Neural Rendering"
-      },
-      {
-        "id": "urn:ngm:class:procedural-generation",
-        "label": "Procedural Generation"
-      },
-      {
-        "id": "urn:ngm:class:bayesian-inference",
-        "label": "Bayesian Inference"
       }
     ],
     "supports": [
       {
-        "id": "urn:ngm:class:decentralized-ai",
-        "label": "Decentralized AI"
+        "id": "urn:ngm:class:open-world-game",
+        "label": "Open-World Game"
+      },
+      {
+        "id": "urn:ngm:class:simulation",
+        "label": "Simulation"
+      },
+      {
+        "id": "urn:ngm:class:virtual-world",
+        "label": "Virtual World"
+      },
+      {
+        "id": "urn:ngm:class:decentralised-ai",
+        "label": "Decentralised Ai"
       },
       {
         "id": "urn:ngm:class:federated-learning",
@@ -492,18 +500,6 @@
       {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
-      },
-      {
-        "id": "urn:ngm:class:ai-ethics",
-        "label": "AI Ethics"
-      },
-      {
-        "id": "urn:ngm:class:ai-policy",
-        "label": "AI Policy"
-      },
-      {
-        "id": "urn:ngm:class:ai-research",
-        "label": "AI Research"
       }
     ],
     "standardizedBy": [
@@ -516,8 +512,8 @@
         "label": "NIST AI Standards"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -560,24 +556,24 @@
         "label": "Machine Learning"
       },
       {
+        "id": "urn:ngm:class:deepfakes",
+        "label": "Deepfakes"
+      },
+      {
+        "id": "urn:ngm:class:hallucination",
+        "label": "Hallucination"
+      },
+      {
+        "id": "urn:ngm:class:model-collapse",
+        "label": "Model Collapse"
+      },
+      {
+        "id": "urn:ngm:class:multimodal-ai-architecture-ai",
+        "label": "Multimodal AI"
+      },
+      {
         "id": "urn:ngm:class:3-d-animation",
         "label": "3D Animation"
-      },
-      {
-        "id": "urn:ngm:class:3-d-asset",
-        "label": "3D Asset"
-      },
-      {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
-      },
-      {
-        "id": "urn:ngm:class:ai-technique",
-        "label": "AI Technique"
-      },
-      {
-        "id": "urn:ngm:class:responsible-ai",
-        "label": "Responsible AI"
       }
     ]
   },
@@ -607,7 +603,7 @@
       "label": "Extended Reality"
     },
     {
-      "slug": "gan",
+      "slug": "generative-adversarial-network",
       "label": "GAN"
     },
     {
@@ -627,8 +623,8 @@
       "label": "GPU Compute"
     },
     {
-      "slug": "ne-rf",
-      "label": "NeRF"
+      "slug": "neural-radiance-field",
+      "label": "Neural Radiance Field"
     },
     {
       "slug": "ne-rf-mildenhall-et-al",
@@ -735,10 +731,6 @@
       "label": "Neural Network"
     },
     {
-      "slug": "neural-radiance-field",
-      "label": "Neural Radiance Field"
-    },
-    {
       "slug": "procedural-content-generation",
       "label": "Procedural Content Generation"
     },
@@ -751,8 +743,8 @@
       "label": "Training Data"
     },
     {
-      "slug": "virtual-environment-creation",
-      "label": "Virtual Environment Creation"
+      "slug": "virtual-world-creation",
+      "label": "Virtual World Creation"
     },
     {
       "slug": "virtual-world",
@@ -769,5 +761,122 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2003.08934"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/3592433"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://research.nvidia.com/labs/toronto-ai/publication/2022_neurips_get3d/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2209.14988"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2212.08751"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2305.02463"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2212.08051"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2307.05663"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2405.14832"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://github.com/Microsoft/TRELLIS"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://github.com/microsoft/TRELLIS.2"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2501.12202"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://huggingface.co/tencent/Hunyuan3D-2/raw/refs%2Fpr%2F54/README.md"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2506.16504"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://supavoxel.com/it/models/hunyuan-3d-2-5"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://about.roblox.com/newsroom/2025/03/introducing-roblox-cube"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://github.com/Roblox/cube"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.autodesk.com/design-make/articles/neural-cad"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://aecmag.com/features/autodesk-shows-its-ai-hand/"
+    },
+    {
+      "id": "20",
+      "rel": "standard",
+      "resource": "https://www.khronos.org/blog/khronos-ogc-and-geospatial-leaders-add-3d-gaussian-splats-to-the-gltf-asset-standard"
+    },
+    {
+      "id": "21",
+      "rel": "standard",
+      "resource": "https://www.khronos.org/news/press/gltf-gaussian-splatting-press-release"
+    },
+    {
+      "id": "22",
+      "rel": "standard",
+      "resource": "https://github.com/KhronosGroup/glTF/tree/main/extensions/2.0/Khronos/KHR_gaussian_splatting"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2405.09431"
+    }
+  ]
 }

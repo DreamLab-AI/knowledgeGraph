@@ -17,7 +17,7 @@ contrastsWith:
   - urn:ngm:class:centralized-swarm-control
 uses:
   - urn:ngm:class:decentralized-swarm-control
-  - urn:ngm:class:multi-agent-systems
+  - urn:ngm:class:multi-agent-system
 relatedTo:
   - urn:ngm:class:robo-navigation-and-planning
   - urn:ngm:class:robo-safety-and-standards

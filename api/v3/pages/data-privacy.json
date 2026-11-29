@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Data Privacy is the governance and engineering discipline that ensures individuals retain meaningful control over their personal information through legal frameworks, technical safeguards, and organisational policies governing the appropriate collection, processing, storage, and sharing of personal data. It spans both the regulatory compliance dimension\u2014expressed in instruments such as GDPR, CCPA, PIPEDA, and sector-specific regulations\u2014and the engineering discipline of privacy-by-design that minimises data exposure through techniques such as anonymisation, pseudonymisation, differential privacy, federated learning, and consent management. As AI training practices, surveillance capitalism, and cross-border data flows intensify the stakes of personal information handling, data privacy functions as a core organisational risk management and trust-building domain. The field requires integration across legal, technical, and organisational layers to be effective, and is increasingly operationalised through dedicated Privacy-Enhancing Technologies (PETs).",
+  "definition": "Data privacy is the field concerned with how personal information about identifiable people is collected, used, stored, shared and deleted, and with the rules and engineering practices that let individuals keep meaningful control over it. It combines statute, regulator guidance, organisational accountability and technical safeguards such as anonymisation, encryption and privacy-preserving computation, and it is distinct from, though dependent on, information security.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:compliance-framework",
@@ -179,10 +179,6 @@
         "label": "AI Ethics"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
-      },
-      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
       },
@@ -201,6 +197,10 @@
       {
         "id": "urn:ngm:class:algorithmic-accountability",
         "label": "Algorithmic Accountability"
+      },
+      {
+        "id": "urn:ngm:class:algorithmic-bias",
+        "label": "Algorithmic Bias"
       }
     ],
     "requires": [
@@ -333,8 +333,8 @@
         "label": "ISO 27001"
       },
       {
-        "id": "urn:ngm:class:iso-42001",
-        "label": "ISO 42001"
+        "id": "urn:ngm:class:iso-iec-42001",
+        "label": "ISO IEC 42001"
       },
       {
         "id": "urn:ngm:class:nist-cybersecurity-framework",
@@ -347,12 +347,12 @@
         "label": "AI Governance"
       },
       {
-        "id": "urn:ngm:class:ai-model-card",
-        "label": "Model Card"
+        "id": "urn:ngm:class:ai-impact-assessment",
+        "label": "AI Impact Assessment"
       },
       {
-        "id": "urn:ngm:class:algorithmic-impact-assessment",
-        "label": "Algorithmic Impact Assessment"
+        "id": "urn:ngm:class:ai-model-card",
+        "label": "Model Card"
       },
       {
         "id": "urn:ngm:class:corporate-governance",
@@ -367,8 +367,8 @@
         "label": "AI Governance Framework"
       },
       {
-        "id": "urn:ngm:class:ai-transparency-framework",
-        "label": "Ai Transparency Framework"
+        "id": "urn:ngm:class:transparency",
+        "label": "Transparency"
       },
       {
         "id": "urn:ngm:class:ai-technique",
@@ -423,12 +423,20 @@
       "label": "Data Protection"
     },
     {
+      "slug": "differentiated-instruction",
+      "label": "Differentiated Instruction"
+    },
+    {
       "slug": "hipaa",
       "label": "HIPAA"
     },
     {
       "slug": "machine-unlearning",
       "label": "Machine Unlearning"
+    },
+    {
+      "slug": "offline-operation",
+      "label": "Offline Operation"
     },
     {
       "slug": "privacy-architecture",
@@ -443,5 +451,82 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/27701"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.nist.gov/news-events/news/2025/03/nist-finalizes-guidelines-evaluating-differential-privacy-guarantees-de"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www2.census.gov/library/publications/decennial/2020/2020-census-disclosure-avoidance-handbook.pdf"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.census.gov/programs-surveys/decennial-census/decade/2020/planning-management/process/disclosure-avoidance/differential-privacy.html"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://cppa.ca.gov/announcements/2025/20250923.html"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.europarl.europa.eu/legislative-train/spotlight-Simplification%202024-2029/file-digital-omnibus-on-ai"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://ppc.land/digital-omnibus/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://eaccny.com/news/nautadutilh-the-digital-omnibus-what-changed-what-survived-and-what-remains-open/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://elvingerhoss.lu/insights/publications/2025-data-protection-highlights"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://eur-lex.europa.eu/eli/C/2025/6610/oj/eng"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://www.legislation.gov.uk/ukpga/2025/18"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/guidance/data-use-and-access-act-2025-plans-for-commencement"
+    },
+    {
+      "id": "14",
+      "rel": "standard",
+      "resource": "https://csrc.nist.gov/pubs/cswp/40/nist-privacy-framework-11/ipd"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.nist.gov/blogs/cybersecurity-insights/celebrating-data-privacy-week-nists-privacy-engineering-program"
+    }
+  ]
 }

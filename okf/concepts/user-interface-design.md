@@ -13,7 +13,6 @@ is-a:
 hasPart:
   - urn:ngm:class:visual-design
   - urn:ngm:class:design-systems
-  - urn:ngm:class:design-systems
 requires:
   - urn:ngm:class:interaction-design
 enables:

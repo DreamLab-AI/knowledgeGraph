@@ -4,7 +4,7 @@ type: Class
 title: Cryptographic Security
 resource: urn:ngm:class:cryptographic-security
 domain: security
-description: Cryptographic Security is the discipline of applying mathematical cryptographic primitives and protocols — including symmetric encryption, asymmetric public-key cryptography, cryptographic hash functions, digital signatures, message authentication codes, and zero-knowledge proofs — to enforce confidentiality, integrity, authenticity, and non-repudiation of information and communications. It provid
+description: Cryptographic security is the use of mathematical primitives and protocols to protect information against adversaries who can read, alter or forge it. Built from symmetric ciphers, public-key schemes, hash functions, message authentication codes and digital signatures, it aims to deliver confidentiality, integrity, authenticity and non-repudiation. Its guarantees rest on computational hardness ass
 maturity: mature
 quality: 0.74
 is-a:
@@ -22,7 +22,7 @@ requires:
   - urn:ngm:class:hardware-security-module
 enables:
   - urn:ngm:class:zero-knowledge-proof
-  - urn:ngm:class:secure-multi-party-computation
+  - urn:ngm:class:multi-party-computation
   - urn:ngm:class:digital-identity
   - urn:ngm:class:privacy-preserving-computation
 contrastsWith:
@@ -43,10 +43,10 @@ standardizedBy:
 relatedTo:
   - urn:ngm:class:network-security
   - urn:ngm:class:access-control
-  - urn:ngm:class:threat-model
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:threat-modelling
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:47:38Z"}
 ---
 
 # Cryptographic Security
 
-Cryptographic Security is the discipline of applying mathematical cryptographic primitives and protocols — including symmetric encryption, asymmetric public-key cryptography, cryptographic hash functions, digital signatures, message authentication codes, and zero-knowledge proofs — to enforce confidentiality, integrity, authenticity, and non-repudiation of information and communications. It provides the formal security guarantees upon which trustless distributed systems, secure channels, identity frameworks, and privacy-preserving computation are constructed. The field spans both theoretical hardness assumptions (discrete logarithm, integer factorisation, lattice problems) and practical protocol engineering, encompassing key management, certificate infrastructure, and post-quantum cryptographic migration. In applied contexts it underpins everything from TLS transport security and blockchain transaction authorisation to hardware security modules and secure multi-party computation.
+Cryptographic security is the use of mathematical primitives and protocols to protect information against adversaries who can read, alter or forge it. Built from symmetric ciphers, public-key schemes, hash functions, message authentication codes and digital signatures, it aims to deliver confidentiality, integrity, authenticity and non-repudiation. Its guarantees rest on computational hardness assumptions and on sound key handling, and since 2024 the field has been reorganised around migrating to quantum-resistant algorithms.

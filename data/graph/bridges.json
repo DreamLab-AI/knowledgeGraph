@@ -1,7 +1,7 @@
 {
   "pipelineVersion": "ng-1.0.0",
   "note": "Classes bridging more than one taxonomy category or domain. Overlap is a design property of this corpus. The NGG1 node record carries a single u16 category (FORMAT-NGG1 3), so tiers keep the nearest one; the full membership is here. Indices match overview.json.",
-  "count": 1351,
+  "count": 1311,
   "bridges": [
     {
       "iri": "https://narrativegoldmine.com/class/2-d-li-dar",
@@ -207,7 +207,7 @@
       "iri": "https://narrativegoldmine.com/class/ade20-k",
       "label": "ADE20K",
       "categories": [
-        5,
+        0,
         4
       ],
       "domains": [
@@ -267,7 +267,7 @@
         "Technology Adoption",
         "Digital Transformation",
         "Innovation Diffusion",
-        "Organisational Change",
+        "Organizational Change",
         "Socio-Technical Process"
       ]
     },
@@ -284,24 +284,9 @@
         1
       ],
       "parents": [
-        "AI Agent System",
+        "AI Agent",
         "Multi-Agent System",
         "Decentralised Coordination"
-      ]
-    },
-    {
-      "iri": "https://narrativegoldmine.com/class/ai-agent-system",
-      "label": "AI Agent System",
-      "categories": [
-        2,
-        0
-      ],
-      "domains": [
-        0
-      ],
-      "parents": [
-        "AI Application",
-        "Artificial Intelligence Core"
       ]
     },
     {
@@ -318,23 +303,6 @@
       "parents": [
         "Autonomous Agent",
         "AI Application",
-        "Goal-Directed System"
-      ]
-    },
-    {
-      "iri": "https://narrativegoldmine.com/class/ai-agents",
-      "label": "AI Agents",
-      "categories": [
-        2,
-        15
-      ],
-      "domains": [
-        0,
-        2
-      ],
-      "parents": [
-        "AI Application",
-        "Autonomous Agent",
         "Goal-Directed System"
       ]
     },
@@ -450,7 +418,6 @@
       "label": "AI Documentation Standards",
       "categories": [
         3,
-        16,
         32
       ],
       "domains": [
@@ -511,38 +478,7 @@
       "parents": [
         "AI Governance and Ethics",
         "AI Governance Framework",
-        "TrustAndGovernanceDomain",
         "Responsible AI"
-      ]
-    },
-    {
-      "iri": "https://narrativegoldmine.com/class/ai-evaluation",
-      "label": "AI Evaluation",
-      "categories": [
-        5,
-        3
-      ],
-      "domains": [
-        0
-      ],
-      "parents": [
-        "AI Research Area",
-        "AI Safety"
-      ]
-    },
-    {
-      "iri": "https://narrativegoldmine.com/class/ai-fairness",
-      "label": "AI Fairness",
-      "categories": [
-        3
-      ],
-      "domains": [
-        0,
-        5
-      ],
-      "parents": [
-        "AI Governance and Ethics",
-        "AI Ethics"
       ]
     },
     {
@@ -558,7 +494,7 @@
       ],
       "parents": [
         "AI Application",
-        "AI Agent System",
+        "AI Agent",
         "Intelligent Virtual Entity"
       ]
     },
@@ -610,21 +546,6 @@
       "parents": [
         "Artificial Intelligence",
         "DeFi and Economics"
-      ]
-    },
-    {
-      "iri": "https://narrativegoldmine.com/class/ai-inference",
-      "label": "AI Inference",
-      "categories": [
-        0,
-        1
-      ],
-      "domains": [
-        0
-      ],
-      "parents": [
-        "Machine Learning",
-        "Neural Network"
       ]
     },
     {
@@ -694,21 +615,6 @@
       ]
     },
     {
-      "iri": "https://narrativegoldmine.com/class/ai-job-displacement",
-      "label": "AI Job Displacement",
-      "categories": [
-        9
-      ],
-      "domains": [
-        0,
-        1
-      ],
-      "parents": [
-        "Artificial Intelligence",
-        "DeFi and Economics"
-      ]
-    },
-    {
       "iri": "https://narrativegoldmine.com/class/ai-labor-market-impact",
       "label": "AI Labor Market Impact",
       "categories": [
@@ -759,21 +665,6 @@
       ]
     },
     {
-      "iri": "https://narrativegoldmine.com/class/ai-model-development",
-      "label": "AI Model Development",
-      "categories": [
-        4,
-        0
-      ],
-      "domains": [
-        0
-      ],
-      "parents": [
-        "AI System",
-        "Machine Learning"
-      ]
-    },
-    {
       "iri": "https://narrativegoldmine.com/class/ai-model-inference-engine",
       "label": "AI Model Inference Engine",
       "categories": [
@@ -787,7 +678,7 @@
       "parents": [
         "Inference Serving",
         "AI Infrastructure (Artificial Intelligence)",
-        "AI Inference",
+        "Inference",
         "Deep Learning Framework"
       ]
     },
@@ -805,6 +696,21 @@
         "Generative Model",
         "AI Model Architecture",
         "Machine Learning"
+      ]
+    },
+    {
+      "iri": "https://narrativegoldmine.com/class/ai-policy",
+      "label": "AI Policy",
+      "categories": [
+        3,
+        32
+      ],
+      "domains": [
+        0
+      ],
+      "parents": [
+        "AI Governance and Ethics",
+        "Technology Policy"
       ]
     },
     {
@@ -838,26 +744,6 @@
       ]
     },
     {
-      "iri": "https://narrativegoldmine.com/class/ai-risks",
-      "label": "AI Risks",
-      "categories": [
-        3
-      ],
-      "domains": [
-        0,
-        5
-      ],
-      "parents": [
-        "AI Governance and Ethics",
-        "AI Safety",
-        "Harm Taxonomy",
-        "Sociotechnical Risk",
-        "Technology Risk",
-        "Systemic Risk",
-        "Governance Object"
-      ]
-    },
-    {
       "iri": "https://narrativegoldmine.com/class/ai-scrapers",
       "label": "AI Scrapers",
       "categories": [
@@ -869,7 +755,7 @@
         5
       ],
       "parents": [
-        "AI Agent System",
+        "AI Agent",
         "Web Crawler",
         "Automated Agent",
         "Data Acquisition Pipeline",
@@ -986,21 +872,6 @@
       ]
     },
     {
-      "iri": "https://narrativegoldmine.com/class/ai-workforce-impact",
-      "label": "AI Workforce Impact",
-      "categories": [
-        9
-      ],
-      "domains": [
-        0,
-        1
-      ],
-      "parents": [
-        "Artificial Intelligence",
-        "DeFi and Economics"
-      ]
-    },
-    {
       "iri": "https://narrativegoldmine.com/class/ai-companions",
       "label": "AI companions",
       "categories": [
@@ -1014,7 +885,7 @@
         "AI Application",
         "Affective Computing System",
         "Conversational AI",
-        "AI Agent System",
+        "AI Agent",
         "Large Language Model Application",
         "Consumer AI Product"
       ]
@@ -1067,7 +938,7 @@
       ],
       "parents": [
         "AI Governance and Ethics",
-        "Ai Transparency Framework",
+        "Transparency",
         "AI Governance Framework",
         "AI Ethics"
       ]
@@ -1105,7 +976,8 @@
         "Financial Crime Compliance",
         "Risk Management Framework",
         "Customer Onboarding Discipline",
-        "Anti-Financial Crime Regime"
+        "Anti-Financial Crime Regime",
+        "Blockchain Compliance"
       ]
     },
     {
@@ -1185,9 +1057,8 @@
       "iri": "https://narrativegoldmine.com/class/arc-agi",
       "label": "ARC-AGI",
       "categories": [
-        5,
-        32,
-        0
+        0,
+        32
       ],
       "domains": [
         0,
@@ -1354,7 +1225,6 @@
       "label": "Account Model",
       "categories": [
         6,
-        28,
         10
       ],
       "domains": [
@@ -1404,21 +1274,6 @@
       ]
     },
     {
-      "iri": "https://narrativegoldmine.com/class/acoustic-model",
-      "label": "Acoustic Model",
-      "categories": [
-        5,
-        0
-      ],
-      "domains": [
-        0
-      ],
-      "parents": [
-        "Speech Recognition",
-        "Sequence Model"
-      ]
-    },
-    {
       "iri": "https://narrativegoldmine.com/class/action-executor",
       "label": "Action Executor",
       "categories": [
@@ -1431,7 +1286,7 @@
       ],
       "parents": [
         "Agentic AI",
-        "AI Agent System",
+        "AI Agent",
         "Autonomous Agent"
       ]
     },
@@ -1574,7 +1429,7 @@
       "label": "Address",
       "categories": [
         7,
-        28
+        10
       ],
       "domains": [
         1
@@ -1612,7 +1467,8 @@
       "categories": [
         3,
         27,
-        33
+        33,
+        32
       ],
       "domains": [
         0,
@@ -1644,22 +1500,6 @@
       ]
     },
     {
-      "iri": "https://narrativegoldmine.com/class/adversarial-attacks",
-      "label": "Adversarial Attacks",
-      "categories": [
-        0,
-        3
-      ],
-      "domains": [
-        0
-      ],
-      "parents": [
-        "AI Technique",
-        "AI Safety",
-        "AI Security Threats"
-      ]
-    },
-    {
       "iri": "https://narrativegoldmine.com/class/aerial-robot",
       "label": "Aerial Robot",
       "categories": [
@@ -1688,7 +1528,7 @@
       ],
       "parents": [
         "Coordination Protocol",
-        "Distributed Systems",
+        "Distributed System",
         "Interoperability"
       ]
     },
@@ -1773,7 +1613,7 @@
       "parents": [
         "LLM Orchestration",
         "Software Framework",
-        "AI Agent System",
+        "AI Agent",
         "Autonomous System"
       ]
     },
@@ -1794,7 +1634,7 @@
         "AI Infrastructure",
         "Agentic AI",
         "Autonomous Agent",
-        "AI Agent System"
+        "AI Agent"
       ]
     },
     {
@@ -1872,27 +1712,10 @@
       ]
     },
     {
-      "iri": "https://narrativegoldmine.com/class/agent-based-models",
-      "label": "Agent-Based Models",
-      "categories": [
-        5,
-        15
-      ],
-      "domains": [
-        0,
-        2
-      ],
-      "parents": [
-        "Computational Intelligence",
-        "Simulation",
-        "Complex Systems Science"
-      ]
-    },
-    {
       "iri": "https://narrativegoldmine.com/class/agent-to-agent-protocol",
       "label": "Agent-to-Agent Protocol",
       "categories": [
-        29,
+        28,
         4
       ],
       "domains": [
@@ -1902,23 +1725,6 @@
       "parents": [
         "Agent Communication Protocol",
         "Coordination Protocol"
-      ]
-    },
-    {
-      "iri": "https://narrativegoldmine.com/class/agent2-agent-protocol-google-2025",
-      "label": "Agent2Agent Protocol (Google 2025)",
-      "categories": [
-        29,
-        4
-      ],
-      "domains": [
-        0,
-        5
-      ],
-      "parents": [
-        "Agent-to-Agent Protocol",
-        "Coordination Protocol",
-        "Agent Communication Protocol"
       ]
     },
     {
@@ -1934,7 +1740,7 @@
       ],
       "parents": [
         "AI Application",
-        "AI Agents",
+        "AI Agent",
         "Cognitive Architecture",
         "Agent-Based Modelling"
       ]
@@ -1954,7 +1760,7 @@
       ],
       "parents": [
         "AI Research Area",
-        "AI Agent System",
+        "AI Agent",
         "Web Architecture",
         "Distributed Computing",
         "Agent-Oriented Computing",
@@ -1977,27 +1783,6 @@
         "Retrieval-Augmented Generation",
         "Agentic Workflow",
         "AI Application"
-      ]
-    },
-    {
-      "iri": "https://narrativegoldmine.com/class/agents",
-      "label": "Agents",
-      "categories": [
-        5,
-        20,
-        2,
-        1
-      ],
-      "domains": [
-        0,
-        3
-      ],
-      "parents": [
-        "AI Research Area",
-        "Artificial Intelligence",
-        "Autonomous System",
-        "Intelligent System",
-        "Cognitive Architecture"
       ]
     },
     {
@@ -2034,22 +1819,6 @@
       ]
     },
     {
-      "iri": "https://narrativegoldmine.com/class/ai-transparency-framework",
-      "label": "Ai Transparency Framework",
-      "categories": [
-        3,
-        32
-      ],
-      "domains": [
-        0,
-        5
-      ],
-      "parents": [
-        "AI Governance and Ethics",
-        "AI Governance"
-      ]
-    },
-    {
       "iri": "https://narrativegoldmine.com/class/airborne-remote-sensing",
       "label": "Airborne Remote Sensing",
       "categories": [
@@ -2070,15 +1839,14 @@
       "label": "Algorithm",
       "categories": [
         0,
-        15
+        5
       ],
       "domains": [
-        0,
-        2
+        0
       ],
       "parents": [
         "AI Technique",
-        "Computational Model"
+        "Computational Modelling"
       ]
     },
     {
@@ -2215,6 +1983,21 @@
       ]
     },
     {
+      "iri": "https://narrativegoldmine.com/class/anti-counterfeiting",
+      "label": "Anti Counterfeiting",
+      "categories": [
+        10,
+        28
+      ],
+      "domains": [
+        1
+      ],
+      "parents": [
+        "Network Component",
+        "Supply Chain Blockchain"
+      ]
+    },
+    {
       "iri": "https://narrativegoldmine.com/class/anti-money-laundering",
       "label": "Anti-Money Laundering",
       "categories": [
@@ -2228,6 +2011,22 @@
       "parents": [
         "Regulatory Compliance",
         "Financial Services"
+      ]
+    },
+    {
+      "iri": "https://narrativegoldmine.com/class/apache-airflow",
+      "label": "Apache Airflow",
+      "categories": [
+        33,
+        2
+      ],
+      "domains": [
+        5,
+        0
+      ],
+      "parents": [
+        "Workflow Engine",
+        "Workflow Orchestration"
       ]
     },
     {
@@ -2324,27 +2123,11 @@
       ]
     },
     {
-      "iri": "https://narrativegoldmine.com/class/archival-node",
-      "label": "Archival Node",
-      "categories": [
-        10,
-        28
-      ],
-      "domains": [
-        1
-      ],
-      "parents": [
-        "Network Component",
-        "Blockchain Entity",
-        "Network Component"
-      ]
-    },
-    {
       "iri": "https://narrativegoldmine.com/class/arkit",
       "label": "Arkit",
       "categories": [
         15,
-        14
+        21
       ],
       "domains": [
         2,
@@ -2352,7 +2135,7 @@
       ],
       "parents": [
         "Augmented Reality",
-        "Environmental Mapping"
+        "Environment Mapping"
       ]
     },
     {
@@ -2371,6 +2154,22 @@
         "Artificial Intelligence",
         "General Intelligence",
         "Foundation Model Capability"
+      ]
+    },
+    {
+      "iri": "https://narrativegoldmine.com/class/artificial-life",
+      "label": "Artificial Life",
+      "categories": [
+        5,
+        31
+      ],
+      "domains": [
+        5,
+        0
+      ],
+      "parents": [
+        "Complexity Science",
+        "Computational Biology"
       ]
     },
     {
@@ -2412,7 +2211,8 @@
       "iri": "https://narrativegoldmine.com/class/asset-format-standards",
       "label": "Asset Format Standards",
       "categories": [
-        16
+        16,
+        32
       ],
       "domains": [
         2,
@@ -2420,7 +2220,7 @@
       ],
       "parents": [
         "Standards and Interoperability",
-        "Technical Standards"
+        "Technical Standard"
       ]
     },
     {
@@ -2428,15 +2228,15 @@
       "label": "Asset Registry",
       "categories": [
         8,
-        10,
-        28
+        28,
+        10
       ],
       "domains": [
         1
       ],
       "parents": [
         "Token and Asset",
-        "Blockchain Application",
+        "Decentralised Application",
         "Distributed Ledger",
         "Ownership System",
         "Financial Infrastructure"
@@ -2526,41 +2326,6 @@
       ]
     },
     {
-      "iri": "https://narrativegoldmine.com/class/attention-mechanisms",
-      "label": "Attention Mechanisms",
-      "categories": [
-        0,
-        1
-      ],
-      "domains": [
-        0
-      ],
-      "parents": [
-        "Attention Mechanism",
-        "Neural Network Component",
-        "AI Model Architecture"
-      ]
-    },
-    {
-      "iri": "https://narrativegoldmine.com/class/attention",
-      "label": "Attention",
-      "categories": [
-        1,
-        0
-      ],
-      "domains": [
-        0
-      ],
-      "parents": [
-        "AI Model Architecture",
-        "Neural Network",
-        "Neural Network Mechanism",
-        "Differentiable Memory",
-        "Sequence Model",
-        "Representation Learning"
-      ]
-    },
-    {
       "iri": "https://narrativegoldmine.com/class/attitude-control-thruster",
       "label": "Attitude Control Thruster",
       "categories": [
@@ -2606,6 +2371,22 @@
       "parents": [
         "Governance and Safety",
         "Identity Management"
+      ]
+    },
+    {
+      "iri": "https://narrativegoldmine.com/class/attribution",
+      "label": "Attribution",
+      "categories": [
+        31,
+        32
+      ],
+      "domains": [
+        5,
+        0
+      ],
+      "parents": [
+        "Provenance",
+        "Accountability"
       ]
     },
     {
@@ -2691,10 +2472,26 @@
       ]
     },
     {
+      "iri": "https://narrativegoldmine.com/class/authentication-service",
+      "label": "Authentication Service",
+      "categories": [
+        30,
+        17
+      ],
+      "domains": [
+        5,
+        2
+      ],
+      "parents": [
+        "Security and Identity",
+        "Security Services"
+      ]
+    },
+    {
       "iri": "https://narrativegoldmine.com/class/auto-gen",
       "label": "AutoGen",
       "categories": [
-        28,
+        5,
         2
       ],
       "domains": [
@@ -2716,7 +2513,7 @@
         0
       ],
       "parents": [
-        "AI Agent System",
+        "AI Agent",
         "Machine Learning Pipeline",
         "Automated Optimisation System"
       ]
@@ -2836,7 +2633,7 @@
         "Deep Learning",
         "Natural Language Processing",
         "Machine Learning",
-        "Audio Signal Processing"
+        "Audio Processing"
       ]
     },
     {
@@ -3094,7 +2891,7 @@
       ],
       "parents": [
         "Information Retrieval",
-        "Evaluation benchmarks and leaderboards",
+        "Benchmark Evaluation",
         "Evaluation Benchmark",
         "Natural Language Processing"
       ]
@@ -3119,7 +2916,7 @@
       "label": "BLAKE2",
       "categories": [
         7,
-        28
+        10
       ],
       "domains": [
         1
@@ -3147,6 +2944,22 @@
       ]
     },
     {
+      "iri": "https://narrativegoldmine.com/class/blip-2-captioner",
+      "label": "BLIP-2 Captioner",
+      "categories": [
+        5,
+        0
+      ],
+      "domains": [
+        0
+      ],
+      "parents": [
+        "Computer Vision",
+        "Multimodal AI",
+        "Multimodal Learning"
+      ]
+    },
+    {
       "iri": "https://narrativegoldmine.com/class/bm25",
       "label": "BM25",
       "categories": [
@@ -3168,8 +2981,7 @@
       "label": "BTC Layer 3",
       "categories": [
         6,
-        10,
-        28
+        10
       ],
       "domains": [
         1
@@ -3181,7 +2993,7 @@
         "Application Layer Protocol",
         "Blockchain Scalability Solution",
         "Smart Contract Platform",
-        "Distributed Ledger Technology"
+        "Distributed Ledger"
       ]
     },
     {
@@ -3256,7 +3068,7 @@
       "label": "Base Fee",
       "categories": [
         6,
-        28,
+        10,
         9
       ],
       "domains": [
@@ -3265,8 +3077,7 @@
       "parents": [
         "Protocol and Consensus",
         "Blockchain Entity",
-        "Economic Mechanism",
-        "EconomicMechanism"
+        "Economic Mechanism"
       ]
     },
     {
@@ -3504,7 +3315,6 @@
       "label": "Benchmark Evaluation",
       "categories": [
         0,
-        5,
         28
       ],
       "domains": [
@@ -3513,7 +3323,6 @@
       ],
       "parents": [
         "Model Evaluation",
-        "AI Evaluation",
         "Benchmarking"
       ]
     },
@@ -3521,7 +3330,6 @@
       "iri": "https://narrativegoldmine.com/class/benchmarks",
       "label": "Benchmarks",
       "categories": [
-        5,
         0,
         33
       ],
@@ -3530,7 +3338,7 @@
         5
       ],
       "parents": [
-        "Evaluation benchmarks and leaderboards",
+        "Benchmark Evaluation",
         "Performance Metrics",
         "Reproducibility"
       ]
@@ -3619,7 +3427,7 @@
         "Sociotechnical Harm",
         "Algorithmic Bias",
         "Harmful Bias",
-        "AI Risks",
+        "AI Risk",
         "Representational Harm"
       ]
     },
@@ -3701,7 +3509,7 @@
       ],
       "parents": [
         "Legal and Regulatory",
-        "AI Risks",
+        "AI Risk",
         "Biosecurity",
         "Dual-Use Research",
         "Weapons of Mass Destruction",
@@ -3902,7 +3710,6 @@
       "categories": [
         6,
         10,
-        28,
         30
       ],
       "domains": [
@@ -3913,7 +3720,7 @@
         "Protocol and Consensus",
         "Peer-to-Peer Network",
         "Blockchain",
-        "Distributed Ledger Technology",
+        "Distributed Ledger",
         "Consensus Mechanism",
         "Cryptographic Protocol"
       ]
@@ -3974,22 +3781,6 @@
       ]
     },
     {
-      "iri": "https://narrativegoldmine.com/class/black-box-model",
-      "label": "Black-Box Model",
-      "categories": [
-        3,
-        0
-      ],
-      "domains": [
-        0
-      ],
-      "parents": [
-        "Model Interpretability",
-        "Machine Learning Model",
-        "Predictive Model"
-      ]
-    },
-    {
       "iri": "https://narrativegoldmine.com/class/bletchley-declaration",
       "label": "Bletchley Declaration",
       "categories": [
@@ -4012,7 +3803,6 @@
       "label": "Block Header",
       "categories": [
         6,
-        28,
         10
       ],
       "domains": [
@@ -4031,7 +3821,6 @@
       "label": "Block Height",
       "categories": [
         6,
-        28,
         10
       ],
       "domains": [
@@ -4050,7 +3839,6 @@
       "label": "Block Propagation Time",
       "categories": [
         6,
-        28,
         10
       ],
       "domains": [
@@ -4059,7 +3847,6 @@
       "parents": [
         "Protocol and Consensus",
         "Blockchain Entity",
-        "Network Component",
         "Network Component"
       ]
     },
@@ -4068,7 +3855,7 @@
       "label": "Block Propagation",
       "categories": [
         6,
-        28
+        10
       ],
       "domains": [
         1
@@ -4084,7 +3871,6 @@
       "label": "Block Reward",
       "categories": [
         9,
-        28,
         10
       ],
       "domains": [
@@ -4103,7 +3889,6 @@
       "label": "Block Size",
       "categories": [
         6,
-        28,
         10
       ],
       "domains": [
@@ -4122,7 +3907,6 @@
       "label": "Block Time",
       "categories": [
         6,
-        28,
         10
       ],
       "domains": [
@@ -4140,8 +3924,7 @@
       "iri": "https://narrativegoldmine.com/class/block",
       "label": "Block",
       "categories": [
-        10,
-        28
+        10
       ],
       "domains": [
         5,
@@ -4174,8 +3957,8 @@
       "label": "Blockchain As A Service",
       "categories": [
         10,
-        28,
-        33
+        33,
+        28
       ],
       "domains": [
         1,
@@ -4185,7 +3968,7 @@
         "Network Component",
         "Cloud Service Model",
         "Managed Service",
-        "Distributed Ledger Technology",
+        "Distributed Ledger",
         "Enterprise Software Platform",
         "Platform as a Service"
       ]
@@ -4265,7 +4048,7 @@
       "label": "Blockchain Governance",
       "categories": [
         11,
-        28
+        10
       ],
       "domains": [
         1
@@ -4310,7 +4093,8 @@
         "Distributed Systems Protocol",
         "Cryptographic Protocol",
         "Network Interoperability",
-        "Blockchain Infrastructure"
+        "Blockchain Infrastructure",
+        "Blockchain Entity"
       ]
     },
     {
@@ -4319,7 +4103,8 @@
       "categories": [
         10,
         28,
-        29
+        29,
+        6
       ],
       "domains": [
         1,
@@ -4331,7 +4116,7 @@
         "Distributed System",
         "Fault Tolerant System",
         "Overlay Network",
-        "Byzantine Fault Tolerant System"
+        "Byzantine Fault Tolerance"
       ]
     },
     {
@@ -4339,8 +4124,8 @@
       "label": "Blockchain Protocol",
       "categories": [
         6,
-        29,
         30,
+        29,
         28
       ],
       "domains": [
@@ -4350,9 +4135,8 @@
       "parents": [
         "Protocol and Consensus",
         "Peerto Peer Protocol",
-        "Distributed System Protocol",
+        "Distributed Protocol",
         "Consensus Algorithm",
-        "Peer-to-Peer Protocol",
         "Cryptographic Protocol",
         "Network Protocol",
         "State Machine Replication"
@@ -4363,6 +4147,7 @@
       "label": "Blockchain Scalability",
       "categories": [
         6,
+        10,
         28
       ],
       "domains": [
@@ -4519,7 +4304,7 @@
       "label": "Burning Mechanism",
       "categories": [
         9,
-        28
+        10
       ],
       "domains": [
         1
@@ -4556,15 +4341,14 @@
         28
       ],
       "domains": [
-        1,
-        2
+        1
       ],
       "parents": [
         "Governance and Regulation",
         "Monetary Policy Framework",
         "Payment System Standard",
         "Financial Regulation",
-        "Digital Money",
+        "Digital Currency",
         "Central Bank Infrastructure"
       ]
     },
@@ -4585,27 +4369,11 @@
       ]
     },
     {
-      "iri": "https://narrativegoldmine.com/class/cbeci",
-      "label": "CBECI",
-      "categories": [
-        0,
-        32
-      ],
-      "domains": [
-        0,
-        1
-      ],
-      "parents": [
-        "Benchmark Evaluation",
-        "Electricity Consumption"
-      ]
-    },
-    {
       "iri": "https://narrativegoldmine.com/class/cli-multi-agent-systems",
       "label": "CLI Multi-Agent Systems",
       "categories": [
         2,
-        28,
+        5,
         15,
         0
       ],
@@ -4742,7 +4510,8 @@
       "iri": "https://narrativegoldmine.com/class/california-ai-bill",
       "label": "California AI bill",
       "categories": [
-        3
+        3,
+        32
       ],
       "domains": [
         0,
@@ -4793,11 +4562,25 @@
       ]
     },
     {
+      "iri": "https://narrativegoldmine.com/class/camera",
+      "label": "Camera",
+      "categories": [
+        28,
+        18
+      ],
+      "domains": [
+        3
+      ],
+      "parents": [
+        "Sensor",
+        "Visual Perception"
+      ]
+    },
+    {
       "iri": "https://narrativegoldmine.com/class/capability-elicitation",
       "label": "Capability Elicitation",
       "categories": [
         0,
-        5,
         3
       ],
       "domains": [
@@ -4805,7 +4588,7 @@
       ],
       "parents": [
         "Model Evaluation",
-        "AI Evaluation",
+        "Model Evaluation",
         "Safety Evaluation",
         "AI Safety Research",
         "Benchmark Evaluation"
@@ -4850,7 +4633,8 @@
         10,
         8,
         17,
-        32
+        32,
+        28
       ],
       "domains": [
         1
@@ -4861,7 +4645,8 @@
         "Environmental Finance",
         "Distributed Ledger Application",
         "Carbon Markets",
-        "Green Finance"
+        "Green Finance",
+        "Decentralised Application"
       ]
     },
     {
@@ -4889,7 +4674,7 @@
       "label": "Carbon Neutral Blockchain",
       "categories": [
         11,
-        28,
+        10,
         17
       ],
       "domains": [
@@ -4899,7 +4684,7 @@
       "parents": [
         "Governance and Regulation",
         "Blockchain",
-        "Distributed Ledger Technology",
+        "Distributed Ledger",
         "Sustainable Technology",
         "Green Infrastructure",
         "Climate-Aligned Finance"
@@ -4934,10 +4719,9 @@
       "parents": [
         "Token and Asset",
         "Bitcoin Layer 2",
-        "ChaumianEcash",
+        "Chaumian Ecash",
         "BitcoinPrivacyTools",
         "LightningApplications",
-        "Chaumian Ecash",
         "Bearer Instrument",
         "Privacy Protocol",
         "Digital Cash"
@@ -5025,11 +4809,27 @@
       ]
     },
     {
+      "iri": "https://narrativegoldmine.com/class/causal-language-modelling",
+      "label": "Causal Language Modelling",
+      "categories": [
+        0,
+        5
+      ],
+      "domains": [
+        0
+      ],
+      "parents": [
+        "Large Language Model Training",
+        "Self-Supervised Learning",
+        "Language Modeling",
+        "Pre-Training"
+      ]
+    },
+    {
       "iri": "https://narrativegoldmine.com/class/censorship-resistance",
       "label": "Censorship Resistance",
       "categories": [
         6,
-        28,
         10
       ],
       "domains": [
@@ -5106,7 +4906,6 @@
       "label": "Chain Reorganization",
       "categories": [
         6,
-        28,
         10
       ],
       "domains": [
@@ -5124,7 +4923,6 @@
       "label": "Chain State",
       "categories": [
         6,
-        28,
         10
       ],
       "domains": [
@@ -5136,22 +4934,6 @@
         "Blockchain Entity",
         "Distributed Data Structure",
         "DistributedDataStructure"
-      ]
-    },
-    {
-      "iri": "https://narrativegoldmine.com/class/chain-of-thought-reasoning",
-      "label": "Chain-of-Thought Reasoning",
-      "categories": [
-        0,
-        1
-      ],
-      "domains": [
-        0
-      ],
-      "parents": [
-        "AI Technique",
-        "Emergent Capability",
-        "Inference Protocol"
       ]
     },
     {
@@ -5202,26 +4984,6 @@
       ]
     },
     {
-      "iri": "https://narrativegoldmine.com/class/chatbots",
-      "label": "Chatbots",
-      "categories": [
-        2,
-        5
-      ],
-      "domains": [
-        0
-      ],
-      "parents": [
-        "AI Application",
-        "Dialogue System",
-        "AI Agent System",
-        "Dialogue Systems",
-        "Conversational AI",
-        "Natural Language Processing",
-        "Human-Computer Interaction"
-      ]
-    },
-    {
       "iri": "https://narrativegoldmine.com/class/checkpoints",
       "label": "Checkpoints",
       "categories": [
@@ -5236,10 +4998,25 @@
       "parents": [
         "AI Technique",
         "Machine Learning",
-        "Training",
+        "Model Training",
         "Model Serialisation",
         "Fault Tolerance",
         "Model Versioning"
+      ]
+    },
+    {
+      "iri": "https://narrativegoldmine.com/class/chrome-devtools-protocol",
+      "label": "Chrome DevTools Protocol",
+      "categories": [
+        29,
+        32
+      ],
+      "domains": [
+        5
+      ],
+      "parents": [
+        "Network Protocol",
+        "Web Standard"
       ]
     },
     {
@@ -5248,7 +5025,8 @@
       "categories": [
         32,
         5,
-        28
+        28,
+        33
       ],
       "domains": [
         5,
@@ -5269,7 +5047,7 @@
       "label": "Circulating Supply",
       "categories": [
         9,
-        28
+        10
       ],
       "domains": [
         1
@@ -5312,6 +5090,24 @@
       ]
     },
     {
+      "iri": "https://narrativegoldmine.com/class/classification-threshold",
+      "label": "Classification Threshold",
+      "categories": [
+        0,
+        5
+      ],
+      "domains": [
+        0
+      ],
+      "parents": [
+        "Artificial Intelligence",
+        "AI Technique",
+        "Model Evaluation",
+        "Decision System",
+        "Statistical Decision Theory"
+      ]
+    },
+    {
       "iri": "https://narrativegoldmine.com/class/classifier-free-guidance",
       "label": "Classifier-Free Guidance",
       "categories": [
@@ -5342,7 +5138,6 @@
       "parents": [
         "Large Language Model",
         "Proprietary Large Language Models",
-        "Large Language Model",
         "Foundation Model",
         "Agentic AI"
       ]
@@ -5351,7 +5146,8 @@
       "iri": "https://narrativegoldmine.com/class/climate-action-dao",
       "label": "Climate Action DAO",
       "categories": [
-        11
+        11,
+        32
       ],
       "domains": [
         1,
@@ -5360,7 +5156,7 @@
       "parents": [
         "Governance and Regulation",
         "DecentralizedAutonomousOrganization",
-        "ClimateFinance",
+        "Climate Finance",
         "CollectiveGovernance",
         "ImpactInvestment"
       ]
@@ -5412,10 +5208,9 @@
         0
       ],
       "parents": [
-        "AI Agent System",
+        "AI Agent",
         "Tool Use",
         "Agentic Workflow",
-        "AI Agent Systems",
         "LLM Agents",
         "CLI Multi-Agent Systems"
       ]
@@ -5516,7 +5311,7 @@
       "label": "Coin",
       "categories": [
         8,
-        28,
+        10,
         9
       ],
       "domains": [
@@ -5525,8 +5320,7 @@
       "parents": [
         "Token and Asset",
         "Blockchain Entity",
-        "Economic Mechanism",
-        "EconomicMechanism"
+        "Economic Mechanism"
       ]
     },
     {
@@ -5534,7 +5328,7 @@
       "label": "Coinbase Transaction",
       "categories": [
         6,
-        28
+        10
       ],
       "domains": [
         1
@@ -5550,6 +5344,7 @@
       "label": "Cold Chain Monitoring",
       "categories": [
         32,
+        28,
         18,
         63,
         67
@@ -5561,30 +5356,11 @@
       ],
       "parents": [
         "Legal and Regulatory",
-        "Monitoring Systems",
+        "Monitoring System",
         "Sensor Networks",
         "Traceability",
         "Compliance Infrastructure",
-        "Logistics Management"
-      ]
-    },
-    {
-      "iri": "https://narrativegoldmine.com/class/tc-0002-collaborative-document-editing",
-      "label": "Collaborative Document Editing",
-      "categories": [
-        25,
-        26,
-        24
-      ],
-      "domains": [
-        4,
-        2
-      ],
-      "parents": [
-        "Workspace Tools",
-        "Telepresence",
-        "Knowledge Co-Creation",
-        "Remote Collaboration"
+        "Logistics"
       ]
     },
     {
@@ -5735,7 +5511,6 @@
       "parents": [
         "Platform and Environment",
         "Physics Simulation",
-        "Spatial Computing Paradigm",
         "Computational Geometry",
         "Geometric Algorithm",
         "Real-Time Algorithm"
@@ -5746,7 +5521,7 @@
       "label": "Collision Resistance",
       "categories": [
         7,
-        28
+        10
       ],
       "domains": [
         1
@@ -5781,7 +5556,8 @@
       "categories": [
         1,
         33,
-        2
+        2,
+        28
       ],
       "domains": [
         0,
@@ -5835,10 +5611,13 @@
       "label": "ComfyUI Workflows",
       "categories": [
         1,
-        2
+        2,
+        33,
+        28
       ],
       "domains": [
-        0
+        0,
+        5
       ],
       "parents": [
         "Generative Model",
@@ -5918,29 +5697,6 @@
       ]
     },
     {
-      "iri": "https://narrativegoldmine.com/class/community-governance-model",
-      "label": "Community Governance Model",
-      "categories": [
-        3,
-        11,
-        32,
-        5
-      ],
-      "domains": [
-        0,
-        5,
-        1
-      ],
-      "parents": [
-        "AI Governance and Ethics",
-        "AI Governance Framework",
-        "Collective Governance",
-        "Commons Governance",
-        "Institutional Framework",
-        "Participatory Democracy"
-      ]
-    },
-    {
       "iri": "https://narrativegoldmine.com/class/community-standards",
       "label": "Community Standards",
       "categories": [
@@ -5960,7 +5716,8 @@
       "iri": "https://narrativegoldmine.com/class/compatibility-standards",
       "label": "Compatibility Standards",
       "categories": [
-        16
+        16,
+        32
       ],
       "domains": [
         2,
@@ -5968,7 +5725,7 @@
       ],
       "parents": [
         "Standards and Interoperability",
-        "Technical Standards"
+        "Technical Standard"
       ]
     },
     {
@@ -6005,7 +5762,7 @@
       "parents": [
         "Complexity Science",
         "Systems Theory",
-        "Dynamical Systems Theory"
+        "Dynamical Systems"
       ]
     },
     {
@@ -6082,7 +5839,7 @@
         "Governance Risk Compliance",
         "Risk Management",
         "Continuous Control Monitoring",
-        "Automated Compliance"
+        "Compliance Automation"
       ]
     },
     {
@@ -6181,8 +5938,7 @@
       "parents": [
         "Theoretical Computer Science",
         "AI Research Area",
-        "Mathematical Logic",
-        "owl:Thing"
+        "Mathematical Logic"
       ]
     },
     {
@@ -6293,7 +6049,7 @@
       ],
       "parents": [
         "AI Application",
-        "Agents",
+        "Agent",
         "Multimodal AI",
         "Autonomous System",
         "Intelligent System",
@@ -6317,6 +6073,21 @@
         "Visual Development",
         "Creative Industries",
         "Creative Expression"
+      ]
+    },
+    {
+      "iri": "https://narrativegoldmine.com/class/conditional-image-generation",
+      "label": "Conditional Image Generation",
+      "categories": [
+        2,
+        1
+      ],
+      "domains": [
+        0
+      ],
+      "parents": [
+        "Image Generation",
+        "Generative Model"
       ]
     },
     {
@@ -6391,7 +6162,7 @@
       "label": "Consensus Rule",
       "categories": [
         6,
-        28
+        10
       ],
       "domains": [
         1
@@ -6400,6 +6171,21 @@
         "Protocol and Consensus",
         "Blockchain Entity",
         "Consensus Protocol"
+      ]
+    },
+    {
+      "iri": "https://narrativegoldmine.com/class/consistency-protocols",
+      "label": "Consistency Protocols",
+      "categories": [
+        28,
+        31
+      ],
+      "domains": [
+        5
+      ],
+      "parents": [
+        "Data Consistency",
+        "Data Replication"
       ]
     },
     {
@@ -6415,7 +6201,7 @@
       ],
       "parents": [
         "Network Component",
-        "Distributed Ledger Technology",
+        "Distributed Ledger",
         "Permissioned Network",
         "Enterprise Blockchain",
         "Federated System",
@@ -6492,15 +6278,17 @@
       "label": "Constraint",
       "categories": [
         0,
-        5
+        5,
+        33
       ],
       "domains": [
-        0
+        0,
+        1
       ],
       "parents": [
         "AI Technique",
         "Knowledge Representation",
-        "Formal Method"
+        "Formal Methods"
       ]
     },
     {
@@ -6648,7 +6436,7 @@
       ],
       "parents": [
         "AI Technique",
-        "AI Agent System",
+        "AI Agent",
         "AI Engineering",
         "LLM Application Engineering",
         "Agent Engineering",
@@ -6696,7 +6484,6 @@
         0
       ],
       "parents": [
-        "MLOps",
         "MLOps",
         "AI Lifecycle"
       ]
@@ -6771,7 +6558,7 @@
         "Actuation and Control",
         "Control System",
         "Applied Mathematics",
-        "Dynamical Systems Theory",
+        "Dynamical Systems",
         "Systems Engineering",
         "Cybernetics",
         "Control Engineering"
@@ -6839,22 +6626,6 @@
       ]
     },
     {
-      "iri": "https://narrativegoldmine.com/class/controlled-vocabularies",
-      "label": "Controlled Vocabularies",
-      "categories": [
-        16,
-        5
-      ],
-      "domains": [
-        2,
-        0
-      ],
-      "parents": [
-        "Standards and Interoperability",
-        "Knowledge Organization"
-      ]
-    },
-    {
       "iri": "https://narrativegoldmine.com/class/convergence",
       "label": "Convergence",
       "categories": [
@@ -6871,7 +6642,7 @@
         "AI Research Area",
         "Digital Transformation",
         "Innovation Systems",
-        "Sociotechnical Systems",
+        "Sociotechnical System",
         "General Purpose Technology",
         "Technology Management"
       ]
@@ -6910,7 +6681,7 @@
       "parents": [
         "AI Application",
         "Agentic Internet",
-        "Agents",
+        "Agent",
         "Agent Frameworks",
         "Foundation Model",
         "Cognitive AI"
@@ -7002,13 +6773,13 @@
       "label": "CrewAI",
       "categories": [
         2,
-        28
+        5
       ],
       "domains": [
         0
       ],
       "parents": [
-        "AI Agent System",
+        "AI Agent",
         "Multi-Agent Systems",
         "CLI Multi-Agent Systems",
         "Agent Frameworks",
@@ -7028,21 +6799,6 @@
       "parents": [
         "Platform and Environment",
         "Virtual Economy"
-      ]
-    },
-    {
-      "iri": "https://narrativegoldmine.com/class/cross-platform-digital-twins",
-      "label": "Cross Platform Digital Twins",
-      "categories": [
-        15,
-        28
-      ],
-      "domains": [
-        2
-      ],
-      "parents": [
-        "Platform and Environment",
-        "Digital Twin Technology"
       ]
     },
     {
@@ -7108,22 +6864,6 @@
       "parents": [
         "Loss Function",
         "Maximum Likelihood Estimation"
-      ]
-    },
-    {
-      "iri": "https://narrativegoldmine.com/class/cross-modal-conditioning",
-      "label": "Cross-Modal Conditioning",
-      "categories": [
-        0,
-        5
-      ],
-      "domains": [
-        0
-      ],
-      "parents": [
-        "AI Technique",
-        "Attention Mechanism",
-        "Multimodal Learning"
       ]
     },
     {
@@ -7201,31 +6941,14 @@
       "label": "Cryptographic Commitment",
       "categories": [
         7,
-        28
+        10
       ],
       "domains": [
         1
       ],
       "parents": [
         "Cryptographic Primitive",
-        "Blockchain Entity",
-        "CryptographicPrimitive"
-      ]
-    },
-    {
-      "iri": "https://narrativegoldmine.com/class/cryptographic-keys",
-      "label": "Cryptographic Keys",
-      "categories": [
-        7,
-        30
-      ],
-      "domains": [
-        1,
-        5
-      ],
-      "parents": [
-        "Cryptographic Primitive",
-        "Cryptography"
+        "Blockchain Entity"
       ]
     },
     {
@@ -7250,7 +6973,7 @@
       "label": "Cryptographic System",
       "categories": [
         7,
-        28
+        10
       ],
       "domains": [
         1
@@ -7533,8 +7256,7 @@
       "iri": "https://narrativegoldmine.com/class/dao-governance-for-telecollaboration",
       "label": "DAO Governance for Telecollaboration",
       "categories": [
-        27,
-        28
+        27
       ],
       "domains": [
         4,
@@ -7542,7 +7264,7 @@
       ],
       "parents": [
         "Protocol and Infrastructure",
-        "Blockchain Technology"
+        "Blockchain"
       ]
     },
     {
@@ -7558,6 +7280,26 @@
       "parents": [
         "Community Governance",
         "Decentralised Autonomous Organisation"
+      ]
+    },
+    {
+      "iri": "https://narrativegoldmine.com/class/dao-legal-structures",
+      "label": "DAO Legal Structures",
+      "categories": [
+        11,
+        32
+      ],
+      "domains": [
+        1,
+        5
+      ],
+      "parents": [
+        "Governance and Regulation",
+        "Legal Entity Wrappers",
+        "Governance Structure",
+        "Corporate Forms",
+        "Liability Shield Mechanisms",
+        "Regulatory Compliance Frameworks"
       ]
     },
     {
@@ -7694,7 +7436,7 @@
       "parents": [
         "Parallel Processing",
         "Distributed Training",
-        "Distributed AI Training"
+        "Distributed Training"
       ]
     },
     {
@@ -7758,7 +7500,7 @@
       ],
       "parents": [
         "Data Management",
-        "Distributed Systems"
+        "Distributed System"
       ]
     },
     {
@@ -7871,8 +7613,7 @@
       "label": "Decentralisation",
       "categories": [
         32,
-        10,
-        28
+        10
       ],
       "domains": [
         5,
@@ -7902,28 +7643,12 @@
       ]
     },
     {
-      "iri": "https://narrativegoldmine.com/class/decentralised-application",
-      "label": "Decentralised Application",
-      "categories": [
-        28,
-        10
-      ],
-      "domains": [
-        5,
-        1
-      ],
-      "parents": [
-        "Distributed System",
-        "Blockchain Application"
-      ]
-    },
-    {
       "iri": "https://narrativegoldmine.com/class/decentralised-exchange",
       "label": "Decentralised Exchange",
       "categories": [
         15,
         9,
-        10
+        28
       ],
       "domains": [
         2,
@@ -7934,7 +7659,7 @@
         "DeFi and Economics",
         "Marketplace",
         "Financial Protocol",
-        "Blockchain Application",
+        "Decentralised Application",
         "Decentralised Finance Primitive",
         "Trading Venue"
       ]
@@ -7956,7 +7681,7 @@
         "Governance Framework",
         "Governance and Regulation",
         "Governance",
-        "Distributed Systems",
+        "Distributed System",
         "Institutional Economics",
         "Collective Action",
         "Common Pool Resources"
@@ -7998,7 +7723,7 @@
         5
       ],
       "parents": [
-        "Distributed Systems",
+        "Distributed System",
         "Data Management"
       ]
     },
@@ -8044,44 +7769,6 @@
         "Peer-to-Peer Network",
         "Web3 Infrastructure",
         "Permissionless Protocol"
-      ]
-    },
-    {
-      "iri": "https://narrativegoldmine.com/class/decentralized-exchange-dex",
-      "label": "Decentralized Exchange (DEX)",
-      "categories": [
-        9,
-        10
-      ],
-      "domains": [
-        1
-      ],
-      "parents": [
-        "DeFi and Economics",
-        "Smart Contract"
-      ]
-    },
-    {
-      "iri": "https://narrativegoldmine.com/class/decentralized-finance-de-fi",
-      "label": "Decentralized Finance (DeFi)",
-      "categories": [
-        9,
-        5,
-        15,
-        10,
-        30
-      ],
-      "domains": [
-        1,
-        5
-      ],
-      "parents": [
-        "DeFi and Economics",
-        "Token Economy",
-        "Blockchain",
-        "Financial Technology",
-        "Smart Contracts",
-        "Cryptographic Protocols"
       ]
     },
     {
@@ -8165,7 +7852,7 @@
       ],
       "parents": [
         "AI Application",
-        "Agents",
+        "Agent",
         "Agentic Workflow"
       ]
     },
@@ -8183,7 +7870,7 @@
       ],
       "parents": [
         "Distributed Training",
-        "Distributed AI Training",
+        "Distributed Training",
         "Distributed Computing",
         "Machine Learning",
         "High Performance Computing"
@@ -8282,7 +7969,7 @@
       "label": "Deflationary Token",
       "categories": [
         8,
-        28,
+        10,
         9
       ],
       "domains": [
@@ -8291,8 +7978,7 @@
       "parents": [
         "Token and Asset",
         "Blockchain Entity",
-        "Economic Mechanism",
-        "EconomicMechanism"
+        "Economic Mechanism"
       ]
     },
     {
@@ -8399,7 +8085,7 @@
         "BGE-M3",
         "ANCE",
         "E5 Embedding",
-        "Hybrid Retrieval"
+        "Hybrid Search"
       ]
     },
     {
@@ -8502,7 +8188,7 @@
       ],
       "parents": [
         "Distributed Computing",
-        "Distributed AI Training",
+        "Distributed Training",
         "Federated Learning",
         "Distributed Training"
       ]
@@ -8519,7 +8205,6 @@
       ],
       "parents": [
         "Dialogue System",
-        "Dialogue Systems",
         "Natural Language Processing",
         "Task-Oriented Dialogue Systems",
         "Conversational AI"
@@ -8573,7 +8258,6 @@
       ],
       "parents": [
         "AI Research Area",
-        "owl:Thing",
         "Mathematics",
         "Applied Mathematics",
         "Scientific Computing"
@@ -8601,7 +8285,7 @@
       "label": "Difficulty Adjustment",
       "categories": [
         6,
-        28
+        10
       ],
       "domains": [
         1
@@ -8617,7 +8301,7 @@
       "label": "Difficulty Target",
       "categories": [
         6,
-        28
+        10
       ],
       "domains": [
         1
@@ -8633,15 +8317,14 @@
       "label": "Difficulty",
       "categories": [
         7,
-        28
+        10
       ],
       "domains": [
         1
       ],
       "parents": [
         "Cryptographic Primitive",
-        "Blockchain Entity",
-        "CryptographicPrimitive"
+        "Blockchain Entity"
       ]
     },
     {
@@ -8659,27 +8342,6 @@
         "AI Model Architecture",
         "Probabilistic Generative Model",
         "Deep Learning"
-      ]
-    },
-    {
-      "iri": "https://narrativegoldmine.com/class/diffusion-models",
-      "label": "Diffusion Models",
-      "categories": [
-        1,
-        2,
-        0
-      ],
-      "domains": [
-        0
-      ],
-      "parents": [
-        "AI Model Architecture",
-        "Generative Model",
-        "Deep Generative Model",
-        "Neural Network",
-        "Score-Based Model",
-        "Latent Variable Model",
-        "Markov Chain Model"
       ]
     },
     {
@@ -8805,34 +8467,18 @@
       ]
     },
     {
-      "iri": "https://narrativegoldmine.com/class/digital-forensics-framework",
-      "label": "Digital Forensics Framework",
-      "categories": [
-        17,
-        30
-      ],
-      "domains": [
-        2,
-        5
-      ],
-      "parents": [
-        "Governance and Safety",
-        "Cybersecurity"
-      ]
-    },
-    {
       "iri": "https://narrativegoldmine.com/class/digital-identity-standards",
       "label": "Digital Identity Standards",
       "categories": [
         30,
-        16
+        32
       ],
       "domains": [
         5
       ],
       "parents": [
         "Security and Identity",
-        "Technical Standards"
+        "Technical Standard"
       ]
     },
     {
@@ -8851,7 +8497,7 @@
       "parents": [
         "Network Component",
         "Token and Asset",
-        "Identity Management System",
+        "Identity Management",
         "Cryptographic Key Container",
         "Mobile Application",
         "Personal Data Store",
@@ -8871,21 +8517,6 @@
       "parents": [
         "Platform and Environment",
         "E-Commerce"
-      ]
-    },
-    {
-      "iri": "https://narrativegoldmine.com/class/digital-money",
-      "label": "Digital Money",
-      "categories": [
-        15
-      ],
-      "domains": [
-        2,
-        1
-      ],
-      "parents": [
-        "Platform and Environment",
-        "Financial Instruments"
       ]
     },
     {
@@ -8932,7 +8563,7 @@
       ],
       "parents": [
         "Cryptographic Primitive",
-        "Asymmetric Cryptography",
+        "Asymmetric Encryption",
         "Authentication Mechanism",
         "Public-Key Cryptosystem"
       ]
@@ -8953,7 +8584,7 @@
       "parents": [
         "AI Governance and Ethics",
         "Sociotechnical Risk",
-        "AI Risks",
+        "AI Risk",
         "Human Rights",
         "Digital Safety",
         "Platform Governance"
@@ -9132,7 +8763,7 @@
         0
       ],
       "parents": [
-        "Generative Adversarial Networks",
+        "Generative Adversarial Network",
         "Neural Network",
         "Binary Classifier",
         "Deep Generative Model"
@@ -9172,24 +8803,6 @@
       ]
     },
     {
-      "iri": "https://narrativegoldmine.com/class/distributed-ai-training",
-      "label": "Distributed AI Training",
-      "categories": [
-        4,
-        28,
-        0
-      ],
-      "domains": [
-        5,
-        0
-      ],
-      "parents": [
-        "AI Infrastructure",
-        "Distributed Computing",
-        "Machine Learning"
-      ]
-    },
-    {
       "iri": "https://narrativegoldmine.com/class/distributed-computing",
       "label": "Distributed Computing",
       "categories": [
@@ -9208,21 +8821,6 @@
       ]
     },
     {
-      "iri": "https://narrativegoldmine.com/class/distributed-data-structure",
-      "label": "Distributed Data Structure",
-      "categories": [
-        10,
-        28
-      ],
-      "domains": [
-        1
-      ],
-      "parents": [
-        "Network Component",
-        "Blockchain Entity"
-      ]
-    },
-    {
       "iri": "https://narrativegoldmine.com/class/distributed-decision-making",
       "label": "Distributed Decision Making",
       "categories": [
@@ -9238,7 +8836,7 @@
       "parents": [
         "Workspace Tools",
         "Organisational Governance",
-        "Distributed Systems",
+        "Distributed System",
         "Collective Intelligence",
         "Social Choice Theory",
         "Coordination Mechanisms"
@@ -9261,7 +8859,7 @@
         "Digital Identity",
         "Decentralised Web",
         "Identity Management",
-        "Privacy-Preserving Technology"
+        "Privacy-Preserving"
       ]
     },
     {
@@ -9278,21 +8876,6 @@
       "parents": [
         "Model Serving",
         "AI Infrastructure"
-      ]
-    },
-    {
-      "iri": "https://narrativegoldmine.com/class/distributed-ledger-technology-dlt",
-      "label": "Distributed Ledger Technology (DLT)",
-      "categories": [
-        28,
-        29
-      ],
-      "domains": [
-        5
-      ],
-      "parents": [
-        "Computing and Cloud",
-        "Network Infrastructure"
       ]
     },
     {
@@ -9322,7 +8905,7 @@
       "label": "Distributed Protocol",
       "categories": [
         6,
-        28
+        10
       ],
       "domains": [
         1
@@ -9330,22 +8913,6 @@
       "parents": [
         "Protocol and Consensus",
         "Blockchain Entity"
-      ]
-    },
-    {
-      "iri": "https://narrativegoldmine.com/class/distributed-system-architecture",
-      "label": "Distributed System Architecture",
-      "categories": [
-        15,
-        4
-      ],
-      "domains": [
-        2,
-        5
-      ],
-      "parents": [
-        "Platform and Environment",
-        "System Architecture"
       ]
     },
     {
@@ -9542,11 +9109,41 @@
       ]
     },
     {
+      "iri": "https://narrativegoldmine.com/class/dynamic-scalable-bft",
+      "label": "Dynamic Scalable BFT",
+      "categories": [
+        6
+      ],
+      "domains": [
+        1,
+        5
+      ],
+      "parents": [
+        "Protocol and Consensus",
+        "PBFT"
+      ]
+    },
+    {
+      "iri": "https://narrativegoldmine.com/class/dynamical-systems",
+      "label": "Dynamical Systems",
+      "categories": [
+        5,
+        0
+      ],
+      "domains": [
+        0
+      ],
+      "parents": [
+        "AI Research Area",
+        "Mathematical Modelling"
+      ]
+    },
+    {
       "iri": "https://narrativegoldmine.com/class/ecdsa",
       "label": "ECDSA",
       "categories": [
         30,
-        28,
+        10,
         7
       ],
       "domains": [
@@ -9557,21 +9154,6 @@
         "Security and Identity",
         "Blockchain Entity",
         "CryptographicPrimitive"
-      ]
-    },
-    {
-      "iri": "https://narrativegoldmine.com/class/erc721-token",
-      "label": "ERC721 Token",
-      "categories": [
-        8,
-        15
-      ],
-      "domains": [
-        1
-      ],
-      "parents": [
-        "Token and Asset",
-        "Non-Fungible Token (NFT)"
       ]
     },
     {
@@ -9627,8 +9209,7 @@
       "parents": [
         "AI Governance and Ethics",
         "ETSI Domain AI",
-        "AI Governance",
-        "TrustAndGovernanceDomain"
+        "AI Governance"
       ]
     },
     {
@@ -9821,7 +9402,6 @@
       "label": "Eclipse Attack",
       "categories": [
         6,
-        28,
         10
       ],
       "domains": [
@@ -9830,7 +9410,6 @@
       "parents": [
         "Protocol and Consensus",
         "Blockchain Entity",
-        "Network Component",
         "Network Component"
       ]
     },
@@ -9839,7 +9418,7 @@
       "label": "Economic Mechanism",
       "categories": [
         9,
-        28
+        10
       ],
       "domains": [
         1
@@ -9847,6 +9426,22 @@
       "parents": [
         "DeFi and Economics",
         "Blockchain Entity"
+      ]
+    },
+    {
+      "iri": "https://narrativegoldmine.com/class/economic-model",
+      "label": "Economic Model",
+      "categories": [
+        5,
+        0
+      ],
+      "domains": [
+        0
+      ],
+      "parents": [
+        "Economics",
+        "Computational Modelling",
+        "Mathematical Modelling"
       ]
     },
     {
@@ -9884,7 +9479,7 @@
       "label": "Economic Security",
       "categories": [
         9,
-        28
+        10
       ],
       "domains": [
         1
@@ -9892,8 +9487,7 @@
       "parents": [
         "DeFi and Economics",
         "Economic Mechanism",
-        "Blockchain Entity",
-        "EconomicMechanism"
+        "Blockchain Entity"
       ]
     },
     {
@@ -9927,23 +9521,6 @@
         "AI Infrastructure",
         "AI Hardware",
         "Artificial Intelligence"
-      ]
-    },
-    {
-      "iri": "https://narrativegoldmine.com/class/edge-ai-system",
-      "label": "Edge AI System",
-      "categories": [
-        4,
-        28
-      ],
-      "domains": [
-        5,
-        3
-      ],
-      "parents": [
-        "AI Infrastructure",
-        "Distributed Systems",
-        "Embedded System"
       ]
     },
     {
@@ -10021,7 +9598,8 @@
       "iri": "https://narrativegoldmine.com/class/edge-orchestration",
       "label": "Edge Orchestration",
       "categories": [
-        15
+        15,
+        28
       ],
       "domains": [
         2,
@@ -10029,26 +9607,7 @@
       ],
       "parents": [
         "Platform and Environment",
-        "Edge Computing Architecture"
-      ]
-    },
-    {
-      "iri": "https://narrativegoldmine.com/class/education-and-ai",
-      "label": "Education and AI",
-      "categories": [
-        2,
-        15
-      ],
-      "domains": [
-        0,
-        2
-      ],
-      "parents": [
-        "AI Application",
-        "Applied AI",
-        "Educational Technology",
-        "Human-Centred AI",
-        "Conversational AI Applications"
+        "Edge Computing"
       ]
     },
     {
@@ -10056,7 +9615,7 @@
       "label": "Educational Narrative",
       "categories": [
         14,
-        15
+        2
       ],
       "domains": [
         2
@@ -10086,7 +9645,8 @@
       "label": "ElevenLabs",
       "categories": [
         2,
-        0
+        0,
+        3
       ],
       "domains": [
         0
@@ -10094,7 +9654,7 @@
       "parents": [
         "Generative AI",
         "Speech Processing",
-        "AI Company"
+        "AI Companies"
       ]
     },
     {
@@ -10102,7 +9662,7 @@
       "label": "Elliptic Curve Cryptography",
       "categories": [
         7,
-        28
+        10
       ],
       "domains": [
         1
@@ -10128,7 +9688,7 @@
       "parents": [
         "AI Infrastructure",
         "Edge AI",
-        "AI Inference",
+        "Inference",
         "AI Model Inference Engine"
       ]
     },
@@ -10228,10 +9788,11 @@
         5
       ],
       "domains": [
-        0
+        0,
+        5
       ],
       "parents": [
-        "AI Agent System",
+        "AI Agent",
         "Complex Adaptive Systems",
         "Complex Systems Science"
       ]
@@ -10279,7 +9840,7 @@
       "label": "Emission Schedule",
       "categories": [
         9,
-        28
+        10
       ],
       "domains": [
         1
@@ -10323,6 +9884,21 @@
         "Human-Computer Interaction",
         "Conversational AI",
         "Multimodal AI"
+      ]
+    },
+    {
+      "iri": "https://narrativegoldmine.com/class/empirical-risk-minimisation",
+      "label": "Empirical Risk Minimisation",
+      "categories": [
+        5,
+        0
+      ],
+      "domains": [
+        0
+      ],
+      "parents": [
+        "Statistical Learning Theory",
+        "Machine Learning"
       ]
     },
     {
@@ -10374,6 +9950,40 @@
         "Infrastructure",
         "Sustainability",
         "Critical Infrastructure"
+      ]
+    },
+    {
+      "iri": "https://narrativegoldmine.com/class/energy-based-model",
+      "label": "Energy-Based Model",
+      "categories": [
+        0,
+        1
+      ],
+      "domains": [
+        0
+      ],
+      "parents": [
+        "Probabilistic Model",
+        "Generative Model"
+      ]
+    },
+    {
+      "iri": "https://narrativegoldmine.com/class/engagement-optimisation",
+      "label": "Engagement Optimisation",
+      "categories": [
+        0,
+        5
+      ],
+      "domains": [
+        0
+      ],
+      "parents": [
+        "AI Technique",
+        "Machine Learning",
+        "Reinforcement Learning",
+        "Personalized Interaction",
+        "Recommender System",
+        "Bayesian Optimisation"
       ]
     },
     {
@@ -10489,7 +10099,7 @@
       "label": "Environmental Standards",
       "categories": [
         17,
-        16
+        32
       ],
       "domains": [
         2,
@@ -10497,7 +10107,7 @@
       ],
       "parents": [
         "Governance and Safety",
-        "Technical Standards"
+        "Technical Standard"
       ]
     },
     {
@@ -10619,7 +10229,6 @@
       "label": "Evaluation Harness",
       "categories": [
         0,
-        5,
         33
       ],
       "domains": [
@@ -10628,7 +10237,7 @@
       ],
       "parents": [
         "Model Evaluation",
-        "AI Evaluation",
+        "Model Evaluation",
         "Benchmarks",
         "Reproducibility"
       ]
@@ -10796,6 +10405,21 @@
       ]
     },
     {
+      "iri": "https://narrativegoldmine.com/class/expert-elicitation",
+      "label": "Expert Elicitation",
+      "categories": [
+        5,
+        0
+      ],
+      "domains": [
+        0
+      ],
+      "parents": [
+        "Uncertainty Quantification",
+        "Probabilistic Forecasting"
+      ]
+    },
+    {
       "iri": "https://narrativegoldmine.com/class/expert-parallelism",
       "label": "Expert Parallelism",
       "categories": [
@@ -10858,7 +10482,7 @@
         "Agent Harness",
         "Evaluation Harness",
         "AI Infrastructure",
-        "Distributed Systems"
+        "Distributed System"
       ]
     },
     {
@@ -10893,6 +10517,24 @@
         "Anti-Money Laundering",
         "Governance and Regulation",
         "AML KYC Compliance"
+      ]
+    },
+    {
+      "iri": "https://narrativegoldmine.com/class/fid-benchmark-protocol",
+      "label": "FID Benchmark Protocol",
+      "categories": [
+        5,
+        0
+      ],
+      "domains": [
+        0
+      ],
+      "parents": [
+        "Evaluation Metric",
+        "Benchmarks",
+        "Benchmark",
+        "Image Quality Assessment",
+        "Distributional Similarity Metric"
       ]
     },
     {
@@ -11029,21 +10671,6 @@
       ]
     },
     {
-      "iri": "https://narrativegoldmine.com/class/fault-tolerance-system",
-      "label": "Fault Tolerance System",
-      "categories": [
-        10,
-        28
-      ],
-      "domains": [
-        1
-      ],
-      "parents": [
-        "Network Component",
-        "Blockchain Entity"
-      ]
-    },
-    {
       "iri": "https://narrativegoldmine.com/class/fault-tolerance",
       "label": "Fault Tolerance",
       "categories": [
@@ -11114,7 +10741,7 @@
       "label": "Fee Market",
       "categories": [
         9,
-        28
+        10
       ],
       "domains": [
         1
@@ -11179,7 +10806,6 @@
       "label": "Finality",
       "categories": [
         6,
-        28,
         10
       ],
       "domains": [
@@ -11294,7 +10920,7 @@
       "label": "Fork Choice Rule",
       "categories": [
         6,
-        28
+        10
       ],
       "domains": [
         1
@@ -11385,21 +11011,6 @@
       ]
     },
     {
-      "iri": "https://narrativegoldmine.com/class/full-node",
-      "label": "Full Node",
-      "categories": [
-        28,
-        10
-      ],
-      "domains": [
-        1
-      ],
-      "parents": [
-        "Blockchain Entity",
-        "Network Component"
-      ]
-    },
-    {
       "iri": "https://narrativegoldmine.com/class/function-calling",
       "label": "Function Calling",
       "categories": [
@@ -11411,7 +11022,7 @@
       ],
       "parents": [
         "AI Technique",
-        "AI Agent System",
+        "AI Agent",
         "Tool Use",
         "LLM Capability",
         "Agentic Capability",
@@ -11446,21 +11057,6 @@
       "parents": [
         "Artificial Intelligence",
         "Employment Social Contract Under Automation"
-      ]
-    },
-    {
-      "iri": "https://narrativegoldmine.com/class/gan",
-      "label": "GAN",
-      "categories": [
-        1,
-        2
-      ],
-      "domains": [
-        0
-      ],
-      "parents": [
-        "Generative Model",
-        "Deep Generative Model"
       ]
     },
     {
@@ -11527,7 +11123,7 @@
         "AI Adoption",
         "CLI Multi-Agent Systems",
         "Agent Frameworks",
-        "Agents",
+        "Agent",
         "Agentic Internet",
         "Cognitive AI"
       ]
@@ -11583,7 +11179,7 @@
       "label": "Gas Limit",
       "categories": [
         6,
-        28,
+        10,
         9
       ],
       "domains": [
@@ -11615,7 +11211,7 @@
       "label": "Gas Price",
       "categories": [
         9,
-        28
+        10
       ],
       "domains": [
         1
@@ -11631,15 +11227,14 @@
       "label": "Gas",
       "categories": [
         9,
-        28
+        10
       ],
       "domains": [
         1
       ],
       "parents": [
         "Economic Mechanism",
-        "Blockchain Entity",
-        "EconomicMechanism"
+        "Blockchain Entity"
       ]
     },
     {
@@ -11655,28 +11250,6 @@
       "parents": [
         "AI Technique",
         "Probability Theory"
-      ]
-    },
-    {
-      "iri": "https://narrativegoldmine.com/class/gaussian-splatting",
-      "label": "Gaussian Splatting",
-      "categories": [
-        12,
-        14,
-        5,
-        0
-      ],
-      "domains": [
-        2,
-        0
-      ],
-      "parents": [
-        "Display and Rendering",
-        "3D Scene Reconstruction",
-        "Neural Rendering",
-        "Novel View Synthesis",
-        "Differentiable Rendering",
-        "Computer Vision"
       ]
     },
     {
@@ -11729,27 +11302,6 @@
       ]
     },
     {
-      "iri": "https://narrativegoldmine.com/class/generative-adversarial-networks",
-      "label": "Generative Adversarial Networks",
-      "categories": [
-        1,
-        2,
-        0
-      ],
-      "domains": [
-        0
-      ],
-      "parents": [
-        "AI Model Architecture",
-        "Generative Model",
-        "Deep Generative Model",
-        "Neural Network",
-        "Unsupervised Learning",
-        "Implicit Density Model",
-        "Adversarial Learning System"
-      ]
-    },
-    {
       "iri": "https://narrativegoldmine.com/class/generative-model",
       "label": "Generative Model",
       "categories": [
@@ -11765,26 +11317,10 @@
       ]
     },
     {
-      "iri": "https://narrativegoldmine.com/class/generative-models",
-      "label": "Generative Models",
-      "categories": [
-        1,
-        2
-      ],
-      "domains": [
-        0
-      ],
-      "parents": [
-        "Generative Model",
-        "Generative AI"
-      ]
-    },
-    {
       "iri": "https://narrativegoldmine.com/class/genesis-block",
       "label": "Genesis Block",
       "categories": [
         6,
-        28,
         10
       ],
       "domains": [
@@ -11983,7 +11519,6 @@
       "label": "Gossip Protocol",
       "categories": [
         29,
-        28,
         10
       ],
       "domains": [
@@ -12117,7 +11652,6 @@
       "label": "Graphics API",
       "categories": [
         12,
-        10,
         33,
         15
       ],
@@ -12128,26 +11662,10 @@
       "parents": [
         "Display and Rendering",
         "Hardware Interface",
-        "Application Programming Interface",
+        "API",
         "Hardware Abstraction Layer",
         "System Software",
         "Rendering Interface"
-      ]
-    },
-    {
-      "iri": "https://narrativegoldmine.com/class/graphics-processing-unit",
-      "label": "Graphics Processing Unit",
-      "categories": [
-        12,
-        28
-      ],
-      "domains": [
-        2,
-        5
-      ],
-      "parents": [
-        "Graphics Processing",
-        "Computing Infrastructure"
       ]
     },
     {
@@ -12162,8 +11680,7 @@
       ],
       "parents": [
         "Spatial Computing",
-        "Display and Rendering",
-        "Spatial Computing Domain"
+        "Display and Rendering"
       ]
     },
     {
@@ -12172,8 +11689,7 @@
       "categories": [
         11,
         10,
-        32,
-        28
+        32
       ],
       "domains": [
         1,
@@ -12185,7 +11701,7 @@
         "ESG",
         "Sustainable Finance",
         "Environmental Technology",
-        "Distributed Ledger Technology"
+        "Distributed Ledger"
       ]
     },
     {
@@ -12262,7 +11778,7 @@
       "label": "Halving",
       "categories": [
         9,
-        28
+        10
       ],
       "domains": [
         1
@@ -12289,8 +11805,7 @@
         "Gesture Recognition",
         "Pose Estimation",
         "Computer Vision",
-        "Human-Computer Interaction",
-        "Spatial Computing Paradigm"
+        "Human-Computer Interaction"
       ]
     },
     {
@@ -12369,7 +11884,7 @@
       "label": "Hash Collision",
       "categories": [
         7,
-        28
+        10
       ],
       "domains": [
         1
@@ -12446,6 +11961,21 @@
       ]
     },
     {
+      "iri": "https://narrativegoldmine.com/class/high-speed-interconnect",
+      "label": "High-Speed Interconnect",
+      "categories": [
+        28,
+        29
+      ],
+      "domains": [
+        5
+      ],
+      "parents": [
+        "Interconnect",
+        "Networking Technology"
+      ]
+    },
+    {
       "iri": "https://narrativegoldmine.com/class/home-assistant",
       "label": "Home Assistant",
       "categories": [
@@ -12497,21 +12027,6 @@
       ]
     },
     {
-      "iri": "https://narrativegoldmine.com/class/hot-stuff-consensus",
-      "label": "HotStuff Consensus",
-      "categories": [
-        6
-      ],
-      "domains": [
-        1,
-        5
-      ],
-      "parents": [
-        "Protocol and Consensus",
-        "Byzantine Fault Tolerance"
-      ]
-    },
-    {
       "iri": "https://narrativegoldmine.com/class/human-capture-and-recognition",
       "label": "Human Capture & Recognition",
       "categories": [
@@ -12524,21 +12039,6 @@
       "parents": [
         "Interaction Technology",
         "Reality Capture"
-      ]
-    },
-    {
-      "iri": "https://narrativegoldmine.com/class/human-evaluation",
-      "label": "Human Evaluation",
-      "categories": [
-        0,
-        5
-      ],
-      "domains": [
-        0
-      ],
-      "parents": [
-        "Model Evaluation",
-        "AI Evaluation"
       ]
     },
     {
@@ -12607,7 +12107,7 @@
       ],
       "parents": [
         "AI Application",
-        "AI Agent System",
+        "AI Agent",
         "Machine Learning",
         "Recommender Systems",
         "Predictive Personalization",
@@ -12621,7 +12121,7 @@
       "categories": [
         10,
         31,
-        28,
+        6,
         11
       ],
       "domains": [
@@ -12634,7 +12134,7 @@
         "Verifiable Data Registry",
         "Permissioned Distributed Ledger",
         "Decentralized Identifier Method",
-        "Byzantine Fault Tolerant System",
+        "Byzantine Fault Tolerance",
         "Hyperledger Project"
       ]
     },
@@ -12643,7 +12143,7 @@
       "label": "Hyperledger Iroha",
       "categories": [
         10,
-        28,
+        6,
         11
       ],
       "domains": [
@@ -12655,7 +12155,7 @@
         "Blockchain",
         "Permissioned Blockchain",
         "Distributed Ledger",
-        "Byzantine Fault Tolerant System",
+        "Byzantine Fault Tolerance",
         "Hyperledger Project",
         "Enterprise Blockchain Framework"
       ]
@@ -12740,27 +12240,6 @@
       ]
     },
     {
-      "iri": "https://narrativegoldmine.com/class/identity-management-system",
-      "label": "Identity Management System",
-      "categories": [
-        30,
-        32,
-        17,
-        28
-      ],
-      "domains": [
-        5
-      ],
-      "parents": [
-        "Security and Identity",
-        "Zero Trust Architecture",
-        "Access Control System",
-        "Governance Framework",
-        "Security Architecture",
-        "Digital Infrastructure"
-      ]
-    },
-    {
       "iri": "https://narrativegoldmine.com/class/identity-verification",
       "label": "Identity Verification",
       "categories": [
@@ -12839,14 +12318,15 @@
       "label": "Imitation Learning",
       "categories": [
         0,
-        2
+        2,
+        5
       ],
       "domains": [
         0
       ],
       "parents": [
         "AI Technique",
-        "AI Agent System",
+        "AI Agent",
         "Machine Learning",
         "Sequential Decision Making",
         "Policy Learning"
@@ -12865,21 +12345,6 @@
       "parents": [
         "Platform and Environment",
         "Content Production Workflow"
-      ]
-    },
-    {
-      "iri": "https://narrativegoldmine.com/class/immutability",
-      "label": "Immutability",
-      "categories": [
-        28,
-        10
-      ],
-      "domains": [
-        1
-      ],
-      "parents": [
-        "Blockchain Entity",
-        "Network Component"
       ]
     },
     {
@@ -12918,7 +12383,7 @@
       "label": "Incentive Alignment",
       "categories": [
         9,
-        28
+        10
       ],
       "domains": [
         1
@@ -12949,7 +12414,7 @@
       "label": "Indoor Navigation",
       "categories": [
         5,
-        14
+        21
       ],
       "domains": [
         2,
@@ -12957,7 +12422,7 @@
       ],
       "parents": [
         "Spatial Computing",
-        "Environmental Mapping"
+        "Environment Mapping"
       ]
     },
     {
@@ -13013,6 +12478,22 @@
       ]
     },
     {
+      "iri": "https://narrativegoldmine.com/class/inference-orchestration-system",
+      "label": "Inference Orchestration System",
+      "categories": [
+        28,
+        1
+      ],
+      "domains": [
+        5,
+        0
+      ],
+      "parents": [
+        "Orchestration Layer",
+        "Model Serving"
+      ]
+    },
+    {
       "iri": "https://narrativegoldmine.com/class/inference-runtime",
       "label": "Inference Runtime",
       "categories": [
@@ -13063,15 +12544,14 @@
       "label": "Inflation",
       "categories": [
         9,
-        28
+        10
       ],
       "domains": [
         1
       ],
       "parents": [
         "Economic Mechanism",
-        "Blockchain Entity",
-        "EconomicMechanism"
+        "Blockchain Entity"
       ]
     },
     {
@@ -13079,7 +12559,7 @@
       "label": "Inflationary Token",
       "categories": [
         8,
-        28,
+        10,
         9
       ],
       "domains": [
@@ -13088,8 +12568,7 @@
       "parents": [
         "Token and Asset",
         "Blockchain Entity",
-        "Economic Mechanism",
-        "EconomicMechanism"
+        "Economic Mechanism"
       ]
     },
     {
@@ -13166,7 +12645,6 @@
       "label": "Input",
       "categories": [
         6,
-        28,
         10
       ],
       "domains": [
@@ -13202,15 +12680,14 @@
       "iri": "https://narrativegoldmine.com/class/intelligent-tutoring-system",
       "label": "Intelligent Tutoring System",
       "categories": [
-        15,
+        2,
         1
       ],
       "domains": [
-        2,
         0
       ],
       "parents": [
-        "Educational Technology",
+        "Education Technology",
         "Cognitive Architecture"
       ]
     },
@@ -13295,22 +12772,6 @@
       ]
     },
     {
-      "iri": "https://narrativegoldmine.com/class/io-t-sensors",
-      "label": "Io T Sensors",
-      "categories": [
-        18,
-        28
-      ],
-      "domains": [
-        3,
-        5
-      ],
-      "parents": [
-        "Perception and Sensing",
-        "Internet of Things"
-      ]
-    },
-    {
       "iri": "https://narrativegoldmine.com/class/io-t-sensor-network",
       "label": "IoT Sensor Network",
       "categories": [
@@ -13323,7 +12784,7 @@
       "parents": [
         "Network and Communication",
         "Pervasive Computing",
-        "Distributed Systems",
+        "Distributed System",
         "Cyber-Physical Systems",
         "Networked Embedded Systems"
       ]
@@ -13360,7 +12821,7 @@
         "AI Technique",
         "Prompt Engineering",
         "Adversarial Machine Learning",
-        "AI Risks"
+        "AI Risk"
       ]
     },
     {
@@ -13407,7 +12868,7 @@
       ],
       "parents": [
         "AI Model Architecture",
-        "Diffusion Models",
+        "Diffusion Model",
         "Parameter-Efficient Fine-Tuning",
         "Generative AI",
         "Machine Learning",
@@ -13435,15 +12896,14 @@
       "label": "Keccak-256",
       "categories": [
         7,
-        28
+        10
       ],
       "domains": [
         1
       ],
       "parents": [
         "Cryptographic Primitive",
-        "Blockchain Entity",
-        "CryptographicPrimitive"
+        "Blockchain Entity"
       ]
     },
     {
@@ -13458,8 +12918,7 @@
       ],
       "parents": [
         "Spatial Computing",
-        "Standards and Interoperability",
-        "Spatial Computing Domain"
+        "Standards and Interoperability"
       ]
     },
     {
@@ -13467,11 +12926,14 @@
       "label": "Kinematics Model",
       "categories": [
         19,
-        15
+        15,
+        0,
+        5
       ],
       "domains": [
         3,
-        2
+        2,
+        0
       ],
       "parents": [
         "Actuation and Control",
@@ -13528,12 +12990,27 @@
         "AI Technique",
         "Knowledge Representation",
         "Semantic Web",
-        "Graph Databases",
+        "Graph Database",
         "Information Retrieval",
         "Ontology Engineering",
         "Machine Learning",
         "Data Engineering",
         "Artificial General Intelligence"
+      ]
+    },
+    {
+      "iri": "https://narrativegoldmine.com/class/knowledge-grounding",
+      "label": "Knowledge Grounding",
+      "categories": [
+        2,
+        5
+      ],
+      "domains": [
+        0
+      ],
+      "parents": [
+        "Generative AI",
+        "Information Retrieval"
       ]
     },
     {
@@ -13553,18 +13030,18 @@
       ]
     },
     {
-      "iri": "https://narrativegoldmine.com/class/llm-evaluation",
-      "label": "LLM Evaluation",
+      "iri": "https://narrativegoldmine.com/class/kubeflow",
+      "label": "Kubeflow",
       "categories": [
         0,
-        5
+        4
       ],
       "domains": [
         0
       ],
       "parents": [
-        "Model Evaluation",
-        "AI Evaluation"
+        "MLOps",
+        "Machine Learning Platform"
       ]
     },
     {
@@ -13593,7 +13070,7 @@
         0
       ],
       "parents": [
-        "AI Agent System",
+        "AI Agent",
         "LLM Application Framework",
         "Agent Orchestration Framework"
       ]
@@ -13630,6 +13107,21 @@
       "parents": [
         "Generative Model",
         "Model Training"
+      ]
+    },
+    {
+      "iri": "https://narrativegoldmine.com/class/latent-tensor",
+      "label": "Latent Tensor",
+      "categories": [
+        5,
+        0
+      ],
+      "domains": [
+        0
+      ],
+      "parents": [
+        "Tensor",
+        "Latent Space"
       ]
     },
     {
@@ -13686,14 +13178,15 @@
       "label": "Learning Analytics",
       "categories": [
         14,
-        15
+        2
       ],
       "domains": [
-        2
+        2,
+        0
       ],
       "parents": [
         "Content and Assets",
-        "Educational Technology"
+        "Education Technology"
       ]
     },
     {
@@ -13701,14 +13194,15 @@
       "label": "Learning Component",
       "categories": [
         14,
-        15
+        2
       ],
       "domains": [
-        2
+        2,
+        0
       ],
       "parents": [
         "Content and Assets",
-        "Educational Technology"
+        "Education Technology"
       ]
     },
     {
@@ -13716,14 +13210,15 @@
       "label": "Learning Module",
       "categories": [
         14,
-        15
+        2
       ],
       "domains": [
-        2
+        2,
+        0
       ],
       "parents": [
         "Content and Assets",
-        "Educational Technology"
+        "Education Technology"
       ]
     },
     {
@@ -13731,14 +13226,15 @@
       "label": "Learning Resources",
       "categories": [
         14,
-        15
+        2
       ],
       "domains": [
-        2
+        2,
+        0
       ],
       "parents": [
         "Content and Assets",
-        "Educational Technology"
+        "Education Technology"
       ]
     },
     {
@@ -13778,7 +13274,7 @@
       ],
       "parents": [
         "Perception and Sensing",
-        "Spatial Mapping Technology"
+        "Spatial Mapping"
       ]
     },
     {
@@ -13881,26 +13377,6 @@
       ]
     },
     {
-      "iri": "https://narrativegoldmine.com/class/lo-ra-do-ra-etc",
-      "label": "LoRA DoRA etc",
-      "categories": [
-        0,
-        1
-      ],
-      "domains": [
-        0
-      ],
-      "parents": [
-        "AI Technique",
-        "Neural Network",
-        "Machine Learning",
-        "Transfer Learning",
-        "Fine-Tuning",
-        "Model Adaptation",
-        "Neural Networks"
-      ]
-    },
-    {
       "iri": "https://narrativegoldmine.com/class/localisation",
       "label": "Localisation",
       "categories": [
@@ -13967,7 +13443,7 @@
       "label": "Longest Chain Rule",
       "categories": [
         6,
-        28
+        10
       ],
       "domains": [
         1
@@ -13992,6 +13468,26 @@
       "parents": [
         "Infrastructure",
         "Network Topology"
+      ]
+    },
+    {
+      "iri": "https://narrativegoldmine.com/class/lo-ra-do-ra-etc",
+      "label": "Low-Rank Adaptation Variants",
+      "categories": [
+        0,
+        1
+      ],
+      "domains": [
+        0
+      ],
+      "parents": [
+        "AI Technique",
+        "Neural Network",
+        "Machine Learning",
+        "Transfer Learning",
+        "Fine-Tuning",
+        "Model Adaptation",
+        "Neural Networks"
       ]
     },
     {
@@ -14062,38 +13558,6 @@
       ]
     },
     {
-      "iri": "https://narrativegoldmine.com/class/machine-learning-discipline-model",
-      "label": "Machine Learning Model",
-      "categories": [
-        0,
-        1
-      ],
-      "domains": [
-        0
-      ],
-      "parents": [
-        "Machine Learning",
-        "Machine Learning Models",
-        "Artificial Intelligence"
-      ]
-    },
-    {
-      "iri": "https://narrativegoldmine.com/class/machine-learning-discipline-models",
-      "label": "Machine Learning Models",
-      "categories": [
-        1,
-        0
-      ],
-      "domains": [
-        0
-      ],
-      "parents": [
-        "AI Model Architecture",
-        "Machine Learning",
-        "Artificial Intelligence"
-      ]
-    },
-    {
       "iri": "https://narrativegoldmine.com/class/machine-learning-discipline-platform",
       "label": "Machine Learning Platform",
       "categories": [
@@ -14158,6 +13622,22 @@
       ]
     },
     {
+      "iri": "https://narrativegoldmine.com/class/mainframe-computing",
+      "label": "Mainframe Computing",
+      "categories": [
+        28,
+        4
+      ],
+      "domains": [
+        5,
+        0
+      ],
+      "parents": [
+        "Computing Infrastructure",
+        "Computer Hardware"
+      ]
+    },
+    {
       "iri": "https://narrativegoldmine.com/class/manipulator-arm",
       "label": "Manipulator Arm",
       "categories": [
@@ -14208,7 +13688,7 @@
       "label": "Market Capitalization",
       "categories": [
         9,
-        28
+        10
       ],
       "domains": [
         1
@@ -14216,8 +13696,7 @@
       "parents": [
         "DeFi and Economics",
         "Blockchain Entity",
-        "Economic Mechanism",
-        "EconomicMechanism"
+        "Economic Mechanism"
       ]
     },
     {
@@ -14411,22 +13890,21 @@
       "label": "Meeting Transcription",
       "categories": [
         2,
-        5
+        0
       ],
       "domains": [
         0
       ],
       "parents": [
         "AI Application",
-        "Speech Recognition"
+        "Automatic Speech Recognition"
       ]
     },
     {
       "iri": "https://narrativegoldmine.com/class/mempool",
       "label": "Mempool",
       "categories": [
-        10,
-        28
+        10
       ],
       "domains": [
         5,
@@ -14443,7 +13921,7 @@
       "label": "Merkle Proof",
       "categories": [
         7,
-        28
+        10
       ],
       "domains": [
         1
@@ -14459,7 +13937,7 @@
       "label": "Merkle Root",
       "categories": [
         7,
-        28
+        10
       ],
       "domains": [
         1
@@ -14475,7 +13953,7 @@
       "label": "Merkle Tree",
       "categories": [
         7,
-        28
+        10
       ],
       "domains": [
         1
@@ -14541,7 +14019,8 @@
       "iri": "https://narrativegoldmine.com/class/metadata-standard",
       "label": "Metadata Standard",
       "categories": [
-        16
+        16,
+        32
       ],
       "domains": [
         2,
@@ -14549,7 +14028,7 @@
       ],
       "parents": [
         "Standards and Interoperability",
-        "Technical Standards"
+        "Technical Standard"
       ]
     },
     {
@@ -14603,53 +14082,15 @@
       "label": "Metaverse-Telepresence Bridge",
       "categories": [
         26,
-        28
+        0
       ],
       "domains": [
         2,
-        5
-      ],
-      "parents": [
-        "Telepresence",
-        "ConvergenceConcept"
-      ]
-    },
-    {
-      "iri": "https://narrativegoldmine.com/class/mi-ca-regulation",
-      "label": "MiCA Regulation",
-      "categories": [
-        32,
-        3
-      ],
-      "domains": [
-        1,
         0
       ],
       "parents": [
-        "Financial Regulation",
-        "Regulatory Compliance"
-      ]
-    },
-    {
-      "iri": "https://narrativegoldmine.com/class/micropayments",
-      "label": "Micropayments",
-      "categories": [
-        28,
-        8,
-        10
-      ],
-      "domains": [
-        5,
-        1
-      ],
-      "parents": [
-        "Computing and Cloud",
-        "Payment Systems",
-        "Digital Finance",
-        "Bitcoin Proof-of-Work Protocol",
-        "Blockchain Network",
-        "Lightning and Similar L2",
-        "Money"
+        "Telepresence",
+        "Convergence"
       ]
     },
     {
@@ -14657,15 +14098,14 @@
       "label": "Microsoft",
       "categories": [
         28,
-        3
+        32
       ],
       "domains": [
-        5,
-        0
+        5
       ],
       "parents": [
-        "Distributed Systems",
-        "Standards Organization"
+        "Distributed System",
+        "Standards Body"
       ]
     },
     {
@@ -14689,7 +14129,7 @@
       "label": "Miner",
       "categories": [
         6,
-        28
+        10
       ],
       "domains": [
         1
@@ -14701,10 +14141,26 @@
       ]
     },
     {
+      "iri": "https://narrativegoldmine.com/class/minizinc",
+      "label": "MiniZinc",
+      "categories": [
+        0,
+        19
+      ],
+      "domains": [
+        0,
+        3
+      ],
+      "parents": [
+        "Programming Language",
+        "Constraint Specification"
+      ]
+    },
+    {
       "iri": "https://narrativegoldmine.com/class/mining-pool",
       "label": "Mining Pool",
       "categories": [
-        28,
+        10,
         6
       ],
       "domains": [
@@ -14720,7 +14176,7 @@
       "label": "Mining",
       "categories": [
         6,
-        28
+        10
       ],
       "domains": [
         1
@@ -14736,7 +14192,7 @@
       "label": "Minting",
       "categories": [
         8,
-        28,
+        10,
         9
       ],
       "domains": [
@@ -14763,7 +14219,6 @@
         "Platform and Environment",
         "Immersive Computing",
         "Extended Reality",
-        "Spatial Computing Paradigm",
         "Augmented Reality",
         "Human Computer Interaction",
         "Perceptual Computing"
@@ -14774,16 +14229,18 @@
       "label": "Mobile Robot Platform",
       "categories": [
         20,
+        28,
         5
       ],
       "domains": [
         3,
+        5,
         0
       ],
       "parents": [
         "Robot Type",
         "Autonomous System",
-        "Cyber Physical System",
+        "Cyber Physical Systems",
         "Unmanned Ground Vehicle",
         "Embodied AI",
         "Mobile Robot"
@@ -14845,7 +14302,6 @@
       "label": "Model Card",
       "categories": [
         3,
-        16,
         32
       ],
       "domains": [
@@ -14862,11 +14318,26 @@
       ]
     },
     {
+      "iri": "https://narrativegoldmine.com/class/model-comparison",
+      "label": "Model Comparison",
+      "categories": [
+        5,
+        0
+      ],
+      "domains": [
+        0
+      ],
+      "parents": [
+        "Evaluation Metric",
+        "Model Evaluation"
+      ]
+    },
+    {
       "iri": "https://narrativegoldmine.com/class/model-context-protocol",
       "label": "Model Context Protocol",
       "categories": [
         4,
-        29
+        28
       ],
       "domains": [
         5,
@@ -14897,7 +14368,7 @@
         "Agentic Internet",
         "API Gateway",
         "CLI Multi-Agent Systems",
-        "Agents"
+        "Agent"
       ]
     },
     {
@@ -14945,6 +14416,21 @@
       "parents": [
         "AI Technique",
         "ModelArchitecture"
+      ]
+    },
+    {
+      "iri": "https://narrativegoldmine.com/class/model-extraction",
+      "label": "Model Extraction",
+      "categories": [
+        0,
+        3
+      ],
+      "domains": [
+        0
+      ],
+      "parents": [
+        "AI Technique",
+        "Adversarial Attack"
       ]
     },
     {
@@ -15081,21 +14567,6 @@
       ]
     },
     {
-      "iri": "https://narrativegoldmine.com/class/monocular-camera",
-      "label": "Monocular Camera",
-      "categories": [
-        18,
-        28
-      ],
-      "domains": [
-        3
-      ],
-      "parents": [
-        "Perception and Sensing",
-        "Camera"
-      ]
-    },
-    {
       "iri": "https://narrativegoldmine.com/class/monte-carlo-localization",
       "label": "Monte Carlo Localization",
       "categories": [
@@ -15130,7 +14601,6 @@
         "Content and Assets",
         "Animation",
         "Computer Vision",
-        "Spatial Computing Paradigm",
         "Biomechanics",
         "Performance Capture"
       ]
@@ -15167,7 +14637,7 @@
       ],
       "parents": [
         "Interaction Technology",
-        "Motion Capture Technology"
+        "Motion Capture"
       ]
     },
     {
@@ -15197,8 +14667,7 @@
       ],
       "parents": [
         "Protocol and Consensus",
-        "Blockchain Transaction",
-        "Blockchain Transactions"
+        "Blockchain Transaction"
       ]
     },
     {
@@ -15217,7 +14686,7 @@
         "Governance and Regulation",
         "Blockchain Governance",
         "Cryptographic Protocol",
-        "Access Control System",
+        "Access Control",
         "Digital Signature",
         "Threshold Cryptography",
         "Committee Governance",
@@ -15237,23 +14706,8 @@
       "parents": [
         "Agent Harness",
         "Agent Frameworks",
-        "AI Agent System",
+        "AI Agent",
         "External AI Harness"
-      ]
-    },
-    {
-      "iri": "https://narrativegoldmine.com/class/multimodal-ai-architecture",
-      "label": "Multimodal AI Architecture",
-      "categories": [
-        5,
-        1
-      ],
-      "domains": [
-        0
-      ],
-      "parents": [
-        "AI Research Area",
-        "AI Model Architecture"
       ]
     },
     {
@@ -15275,7 +14729,6 @@
       "iri": "https://narrativegoldmine.com/class/multisignature",
       "label": "Multisignature",
       "categories": [
-        30,
         7
       ],
       "domains": [
@@ -15285,6 +14738,21 @@
       "parents": [
         "Cryptographic Signature",
         "Signature Scheme"
+      ]
+    },
+    {
+      "iri": "https://narrativegoldmine.com/class/multiverse",
+      "label": "Multiverse",
+      "categories": [
+        15,
+        5
+      ],
+      "domains": [
+        2
+      ],
+      "parents": [
+        "Platform and Environment",
+        "Spatial Web"
       ]
     },
     {
@@ -15304,9 +14772,25 @@
         "Creative AI",
         "Generative AI",
         "Foundation Model",
-        "Audio Signal Processing",
+        "Audio Processing",
         "Deep Learning",
         "Multimodal AI"
+      ]
+    },
+    {
+      "iri": "https://narrativegoldmine.com/class/nccl",
+      "label": "NCCL",
+      "categories": [
+        4,
+        33
+      ],
+      "domains": [
+        0,
+        5
+      ],
+      "parents": [
+        "Collective Communication",
+        "Software Library"
       ]
     },
     {
@@ -15321,22 +14805,6 @@
       ],
       "parents": [
         "Computing and Cloud",
-        "Artificial Intelligence"
-      ]
-    },
-    {
-      "iri": "https://narrativegoldmine.com/class/npu",
-      "label": "NPU",
-      "categories": [
-        4
-      ],
-      "domains": [
-        5,
-        0
-      ],
-      "parents": [
-        "AI Infrastructure",
-        "AI Hardware",
         "Artificial Intelligence"
       ]
     },
@@ -15360,7 +14828,7 @@
       "label": "Nakamoto Consensus",
       "categories": [
         6,
-        28
+        10
       ],
       "domains": [
         1
@@ -15376,7 +14844,7 @@
       "label": "Native Token",
       "categories": [
         8,
-        28,
+        10,
         9
       ],
       "domains": [
@@ -15431,39 +14899,6 @@
       ]
     },
     {
-      "iri": "https://narrativegoldmine.com/class/network-hash-rate",
-      "label": "Network Hash Rate",
-      "categories": [
-        6,
-        28
-      ],
-      "domains": [
-        1
-      ],
-      "parents": [
-        "Protocol and Consensus",
-        "Blockchain Entity",
-        "Consensus Protocol",
-        "ConsensusProtocol"
-      ]
-    },
-    {
-      "iri": "https://narrativegoldmine.com/class/network-latency",
-      "label": "Network Latency",
-      "categories": [
-        10,
-        28
-      ],
-      "domains": [
-        1
-      ],
-      "parents": [
-        "Network Component",
-        "Blockchain Entity",
-        "Network Component"
-      ]
-    },
-    {
       "iri": "https://narrativegoldmine.com/class/network-layer",
       "label": "Network Layer",
       "categories": [
@@ -15482,7 +14917,8 @@
       "iri": "https://narrativegoldmine.com/class/network-standards",
       "label": "Network Standards",
       "categories": [
-        16
+        16,
+        32
       ],
       "domains": [
         2,
@@ -15490,7 +14926,7 @@
       ],
       "parents": [
         "Standards and Interoperability",
-        "Technical Standards"
+        "Technical Standard"
       ]
     },
     {
@@ -15498,7 +14934,7 @@
       "label": "Network Synchronization",
       "categories": [
         6,
-        28
+        10
       ],
       "domains": [
         1
@@ -15508,22 +14944,6 @@
         "Blockchain Entity",
         "Consensus Protocol",
         "ConsensusProtocol"
-      ]
-    },
-    {
-      "iri": "https://narrativegoldmine.com/class/network-topology",
-      "label": "Network Topology",
-      "categories": [
-        10,
-        28
-      ],
-      "domains": [
-        1
-      ],
-      "parents": [
-        "Network Component",
-        "Blockchain Entity",
-        "Network Component"
       ]
     },
     {
@@ -15541,7 +14961,7 @@
         "AI Application",
         "Generative AI",
         "3D Content Generation",
-        "Procedural Content Generation"
+        "Procedural Generation"
       ]
     },
     {
@@ -15557,21 +14977,6 @@
       "parents": [
         "AI Model Architecture",
         "ModelArchitecture"
-      ]
-    },
-    {
-      "iri": "https://narrativegoldmine.com/class/neural-radiance-fields",
-      "label": "Neural Radiance Fields",
-      "categories": [
-        26,
-        12
-      ],
-      "domains": [
-        2
-      ],
-      "parents": [
-        "Telepresence",
-        "Real-Time Rendering Pipeline"
       ]
     },
     {
@@ -15605,21 +15010,6 @@
       ]
     },
     {
-      "iri": "https://narrativegoldmine.com/class/neuromorphic-chips",
-      "label": "Neuromorphic Chips",
-      "categories": [
-        4
-      ],
-      "domains": [
-        5,
-        0
-      ],
-      "parents": [
-        "AI Infrastructure",
-        "Inference Hardware"
-      ]
-    },
-    {
       "iri": "https://narrativegoldmine.com/class/nft-minting",
       "label": "NFT Minting",
       "categories": [
@@ -15641,19 +15031,18 @@
       ]
     },
     {
-      "iri": "https://narrativegoldmine.com/class/node",
-      "label": "Node",
+      "iri": "https://narrativegoldmine.com/class/node-independent-validation-pbft",
+      "label": "Node-Independent Validation PBFT",
       "categories": [
-        10,
-        28
+        6
       ],
       "domains": [
-        1
+        1,
+        5
       ],
       "parents": [
-        "Network Component",
-        "Blockchain Entity",
-        "Network Component"
+        "Protocol and Consensus",
+        "PBFT"
       ]
     },
     {
@@ -15703,39 +15092,6 @@
       "parents": [
         "Communication Theory",
         "Immersive Communication"
-      ]
-    },
-    {
-      "iri": "https://narrativegoldmine.com/class/nostr-protocol",
-      "label": "Nostr Protocol",
-      "categories": [
-        6,
-        30
-      ],
-      "domains": [
-        1,
-        5
-      ],
-      "parents": [
-        "Protocol and Consensus",
-        "Blockchain",
-        "Decentralised Communication Protocol",
-        "Cryptographic Identity System"
-      ]
-    },
-    {
-      "iri": "https://narrativegoldmine.com/class/nvidia-gpu",
-      "label": "Nvidia Gpu",
-      "categories": [
-        12,
-        28
-      ],
-      "domains": [
-        5
-      ],
-      "parents": [
-        "Graphics Processing Unit",
-        "Hardware Component"
       ]
     },
     {
@@ -15789,6 +15145,21 @@
       "parents": [
         "Perception",
         "Perception and Sensing"
+      ]
+    },
+    {
+      "iri": "https://narrativegoldmine.com/class/offline-operation",
+      "label": "Offline Operation",
+      "categories": [
+        33,
+        28
+      ],
+      "domains": [
+        5
+      ],
+      "parents": [
+        "Operational Resilience",
+        "Edge Computing"
       ]
     },
     {
@@ -15850,7 +15221,6 @@
       "label": "Opcodes",
       "categories": [
         6,
-        28,
         10
       ],
       "domains": [
@@ -15907,8 +15277,9 @@
       "iri": "https://narrativegoldmine.com/class/open-webui-and-pipelines",
       "label": "Open Webui and Pipelines",
       "categories": [
-        2,
+        0,
         1,
+        2,
         33
       ],
       "domains": [
@@ -15916,7 +15287,7 @@
         5
       ],
       "parents": [
-        "Retrieval Augmented Generation - RAG",
+        "Retrieval-Augmented Generation",
         "Large Language Model",
         "Agent Frameworks",
         "WebDev and Consumer Tooling"
@@ -15950,6 +15321,22 @@
       "parents": [
         "API",
         "API Standard"
+      ]
+    },
+    {
+      "iri": "https://narrativegoldmine.com/class/openreview",
+      "label": "OpenReview",
+      "categories": [
+        33,
+        28
+      ],
+      "domains": [
+        5,
+        4
+      ],
+      "parents": [
+        "Web Application",
+        "Collaboration Platform"
       ]
     },
     {
@@ -16024,24 +15411,6 @@
         "Hardware",
         "Robotics",
         "Imaging Parameters"
-      ]
-    },
-    {
-      "iri": "https://narrativegoldmine.com/class/output",
-      "label": "Output",
-      "categories": [
-        6,
-        28,
-        10
-      ],
-      "domains": [
-        1,
-        5
-      ],
-      "parents": [
-        "Protocol and Consensus",
-        "Blockchain Entity",
-        "Distributed Data Structure"
       ]
     },
     {
@@ -16176,7 +15545,6 @@
       "label": "Partition Attack",
       "categories": [
         6,
-        28,
         10
       ],
       "domains": [
@@ -16205,38 +15573,6 @@
       ]
     },
     {
-      "iri": "https://narrativegoldmine.com/class/peer-discovery",
-      "label": "Peer Discovery",
-      "categories": [
-        10,
-        28
-      ],
-      "domains": [
-        1
-      ],
-      "parents": [
-        "Network Component",
-        "Blockchain Entity",
-        "Network Component"
-      ]
-    },
-    {
-      "iri": "https://narrativegoldmine.com/class/peer-to-peer-network",
-      "label": "Peer-to-Peer Network",
-      "categories": [
-        10,
-        28
-      ],
-      "domains": [
-        1
-      ],
-      "parents": [
-        "Network Component",
-        "Blockchain Entity",
-        "Network Component"
-      ]
-    },
-    {
       "iri": "https://narrativegoldmine.com/class/perception",
       "label": "Perception",
       "categories": [
@@ -16252,38 +15588,6 @@
       ]
     },
     {
-      "iri": "https://narrativegoldmine.com/class/permissioned-network",
-      "label": "Permissioned Network",
-      "categories": [
-        10,
-        28
-      ],
-      "domains": [
-        1
-      ],
-      "parents": [
-        "Network Component",
-        "Blockchain Entity",
-        "Network Component"
-      ]
-    },
-    {
-      "iri": "https://narrativegoldmine.com/class/permissionless-network",
-      "label": "Permissionless Network",
-      "categories": [
-        10,
-        28
-      ],
-      "domains": [
-        1
-      ],
-      "parents": [
-        "Network Component",
-        "Blockchain Entity",
-        "Network Component"
-      ]
-    },
-    {
       "iri": "https://narrativegoldmine.com/class/personal-agent-runtimes",
       "label": "Personal Agent Runtimes",
       "categories": [
@@ -16296,7 +15600,7 @@
       "parents": [
         "Agent Harness",
         "Agent Frameworks",
-        "AI Agent System",
+        "AI Agent",
         "Agent Runtime"
       ]
     },
@@ -16370,6 +15674,21 @@
       ]
     },
     {
+      "iri": "https://narrativegoldmine.com/class/physics-informed-neural-network",
+      "label": "Physics-Informed Neural Network",
+      "categories": [
+        0,
+        1
+      ],
+      "domains": [
+        0
+      ],
+      "parents": [
+        "Scientific Machine Learning",
+        "Neural Network"
+      ]
+    },
+    {
       "iri": "https://narrativegoldmine.com/class/pid-controller",
       "label": "Pid Controller",
       "categories": [
@@ -16382,7 +15701,7 @@
       ],
       "parents": [
         "Interaction Technology",
-        "rb 0047 feedback control"
+        "Feedback Control"
       ]
     },
     {
@@ -16493,7 +15812,7 @@
       "label": "Pool Share",
       "categories": [
         6,
-        28
+        10
       ],
       "domains": [
         1
@@ -16520,7 +15839,6 @@
         "Perception",
         "Human Computer Interaction",
         "Computer Vision",
-        "Spatial Computing Paradigm",
         "Deep Learning"
       ]
     },
@@ -16630,7 +15948,7 @@
       "label": "Preimage Resistance",
       "categories": [
         7,
-        28
+        10
       ],
       "domains": [
         1
@@ -16724,7 +16042,7 @@
       "label": "Priority Fee",
       "categories": [
         9,
-        28
+        10
       ],
       "domains": [
         1
@@ -16779,8 +16097,7 @@
       "categories": [
         7,
         10,
-        30,
-        28
+        30
       ],
       "domains": [
         1,
@@ -16792,7 +16109,7 @@
         "Blockchain Network",
         "Cryptographic Protocol",
         "Privacy Technology",
-        "Distributed Ledger Technology",
+        "Distributed Ledger",
         "Zero-Knowledge System"
       ]
     },
@@ -16816,7 +16133,7 @@
       "label": "Private Key",
       "categories": [
         7,
-        28
+        10
       ],
       "domains": [
         1
@@ -16873,8 +16190,7 @@
       ],
       "parents": [
         "Robotics",
-        "Navigation and Planning",
-        "Robotics Domain"
+        "Navigation and Planning"
       ]
     },
     {
@@ -16898,6 +16214,21 @@
         "Visual Effects",
         "Simulation",
         "Generative AI"
+      ]
+    },
+    {
+      "iri": "https://narrativegoldmine.com/class/process-isolation",
+      "label": "Process Isolation",
+      "categories": [
+        28,
+        17
+      ],
+      "domains": [
+        5
+      ],
+      "parents": [
+        "Sandbox Environment",
+        "Security Architecture"
       ]
     },
     {
@@ -16935,7 +16266,8 @@
       "label": "Product Design",
       "categories": [
         14,
-        5
+        5,
+        33
       ],
       "domains": [
         2,
@@ -17021,7 +16353,8 @@
         "Machine Learning",
         "AI Alignment",
         "Instruction Following",
-        "Applied Artificial Intelligence"
+        "Applied Artificial Intelligence",
+        "Generative AI Engineering"
       ]
     },
     {
@@ -17046,15 +16379,14 @@
       "label": "Proof Of Work",
       "categories": [
         6,
-        28
+        10
       ],
       "domains": [
         1
       ],
       "parents": [
         "Consensus Protocol",
-        "Blockchain Entity",
-        "ConsensusProtocol"
+        "Blockchain Entity"
       ]
     },
     {
@@ -17075,8 +16407,23 @@
         "AI Video",
         "Generative AI",
         "Foundation Model",
-        "Diffusion Models",
+        "Diffusion Model",
         "Computer Vision"
+      ]
+    },
+    {
+      "iri": "https://narrativegoldmine.com/class/proprietary-ai",
+      "label": "Proprietary AI",
+      "categories": [
+        33
+      ],
+      "domains": [
+        4,
+        0
+      ],
+      "parents": [
+        "Proprietary Software",
+        "Artificial Intelligence"
       ]
     },
     {
@@ -17141,6 +16488,22 @@
         "Broadcast Standards",
         "Intellectual Property",
         "Patent Licensing"
+      ]
+    },
+    {
+      "iri": "https://narrativegoldmine.com/class/proprioception",
+      "label": "Proprioception",
+      "categories": [
+        5,
+        18
+      ],
+      "domains": [
+        2,
+        3
+      ],
+      "parents": [
+        "Robotics Perception",
+        "Perception and Sensing"
       ]
     },
     {
@@ -17210,22 +16573,6 @@
       ]
     },
     {
-      "iri": "https://narrativegoldmine.com/class/pruned-node",
-      "label": "Pruned Node",
-      "categories": [
-        10,
-        28
-      ],
-      "domains": [
-        1
-      ],
-      "parents": [
-        "Network Component",
-        "Blockchain Entity",
-        "Network Component"
-      ]
-    },
-    {
       "iri": "https://narrativegoldmine.com/class/psychoacoustics",
       "label": "Psychoacoustics",
       "categories": [
@@ -17262,7 +16609,7 @@
       "label": "Public Key",
       "categories": [
         7,
-        28
+        10
       ],
       "domains": [
         1
@@ -17278,7 +16625,7 @@
       "label": "Public-Key Cryptography",
       "categories": [
         7,
-        28
+        10
       ],
       "domains": [
         1
@@ -17302,6 +16649,22 @@
       "parents": [
         "Robotics",
         "Actuation and Control"
+      ]
+    },
+    {
+      "iri": "https://narrativegoldmine.com/class/pymc",
+      "label": "PyMC",
+      "categories": [
+        0,
+        33
+      ],
+      "domains": [
+        0,
+        5
+      ],
+      "parents": [
+        "Probabilistic Programming",
+        "Software Library"
       ]
     },
     {
@@ -17357,49 +16720,11 @@
       ]
     },
     {
-      "iri": "https://narrativegoldmine.com/class/quorum-blockchain",
-      "label": "Quorum Blockchain",
-      "categories": [
-        10,
-        28
-      ],
-      "domains": [
-        1
-      ],
-      "parents": [
-        "Network Component",
-        "Consortium Blockchain",
-        "Ethereum",
-        "Permissioned Blockchain",
-        "Enterprise Blockchain",
-        "Distributed Ledger"
-      ]
-    },
-    {
-      "iri": "https://narrativegoldmine.com/class/r3-corda",
-      "label": "R3 Corda",
-      "categories": [
-        10,
-        28
-      ],
-      "domains": [
-        1
-      ],
-      "parents": [
-        "Network Component",
-        "Blockchain",
-        "Distributed Ledger",
-        "Permissioned Blockchain",
-        "Enterprise Blockchain",
-        "Financial Services Technology",
-        "Smart Contract Platform"
-      ]
-    },
-    {
       "iri": "https://narrativegoldmine.com/class/rgb-and-client-side-validation",
       "label": "RGB and Client Side Validation",
       "categories": [
         6,
+        31,
         10,
         8
       ],
@@ -17408,10 +16733,10 @@
       ],
       "parents": [
         "Protocol and Consensus",
-        "Client-Side Validation Theory",
+        "Client-Side Validation",
         "Network Component",
         "Bitcoin Proof-of-Work Protocol",
-        "Smart Contracts",
+        "Smart Contract",
         "Layer 3",
         "Off-Chain Protocol",
         "UTXO Model"
@@ -17549,37 +16874,6 @@
       ]
     },
     {
-      "iri": "https://narrativegoldmine.com/class/real-time-digital-twin-synchronization",
-      "label": "Real Time Digital Twin Synchronization",
-      "categories": [
-        15,
-        28
-      ],
-      "domains": [
-        2
-      ],
-      "parents": [
-        "Platform and Environment",
-        "Digital Twin Technology"
-      ]
-    },
-    {
-      "iri": "https://narrativegoldmine.com/class/real-time-systems",
-      "label": "Real Time Systems",
-      "categories": [
-        28,
-        15
-      ],
-      "domains": [
-        3,
-        2
-      ],
-      "parents": [
-        "Embedded System",
-        "Platform and Environment"
-      ]
-    },
-    {
       "iri": "https://narrativegoldmine.com/class/real-time",
       "label": "Real Time",
       "categories": [
@@ -17599,22 +16893,6 @@
         "Operating Systems",
         "Control Systems",
         "Cyber Physical Systems"
-      ]
-    },
-    {
-      "iri": "https://narrativegoldmine.com/class/real-time-ai-inference",
-      "label": "Real-Time AI Inference",
-      "categories": [
-        0,
-        4
-      ],
-      "domains": [
-        0,
-        5
-      ],
-      "parents": [
-        "AI Inference",
-        "AI Infrastructure"
       ]
     },
     {
@@ -17737,21 +17015,6 @@
         "Knowledge Representation",
         "Natural Language Processing",
         "Formal Verification"
-      ]
-    },
-    {
-      "iri": "https://narrativegoldmine.com/class/recommendation-systems",
-      "label": "Recommendation Systems",
-      "categories": [
-        0,
-        2
-      ],
-      "domains": [
-        0
-      ],
-      "parents": [
-        "Machine Learning",
-        "AI Application"
       ]
     },
     {
@@ -17900,7 +17163,7 @@
         12,
         4,
         33,
-        15
+        28
       ],
       "domains": [
         2,
@@ -17912,9 +17175,43 @@
         "Rasterization",
         "GPU Compute",
         "Parallel Computing",
-        "Real-Time Systems",
+        "Real Time",
         "Computer Graphics",
         "Rasterisation"
+      ]
+    },
+    {
+      "iri": "https://narrativegoldmine.com/class/renewable-energy-certificates",
+      "label": "Renewable Energy Certificates",
+      "categories": [
+        8,
+        32
+      ],
+      "domains": [
+        1
+      ],
+      "parents": [
+        "Token and Asset",
+        "DigitalAsset",
+        "Carbon Credits",
+        "SustainabilityInstrument",
+        "EnvironmentalCommodity"
+      ]
+    },
+    {
+      "iri": "https://narrativegoldmine.com/class/repository-scale-refactoring",
+      "label": "Repository-Scale Refactoring",
+      "categories": [
+        33,
+        1
+      ],
+      "domains": [
+        5,
+        0
+      ],
+      "parents": [
+        "Refactoring",
+        "Agentic Coding"
       ]
     },
     {
@@ -17935,8 +17232,7 @@
         "Decentralised Governance",
         "Trust Networks",
         "Social Coordination",
-        "Decentralised Governance",
-        "Identity Systems",
+        "Identity System",
         "Feedback System"
       ]
     },
@@ -17986,6 +17282,21 @@
       ]
     },
     {
+      "iri": "https://narrativegoldmine.com/class/response-generation",
+      "label": "Response Generation",
+      "categories": [
+        5,
+        2
+      ],
+      "domains": [
+        0
+      ],
+      "parents": [
+        "Natural Language Generation",
+        "Dialogue System"
+      ]
+    },
+    {
       "iri": "https://narrativegoldmine.com/class/responsible-ai-principles",
       "label": "Responsible AI Principles",
       "categories": [
@@ -17998,27 +17309,6 @@
       "parents": [
         "AI Governance and Ethics",
         "AI Ethics"
-      ]
-    },
-    {
-      "iri": "https://narrativegoldmine.com/class/retrieval-augmented-generation-rag",
-      "label": "Retrieval Augmented Generation - RAG",
-      "categories": [
-        2,
-        5,
-        1
-      ],
-      "domains": [
-        0
-      ],
-      "parents": [
-        "AI Application",
-        "Natural Language Processing",
-        "Neural Information Retrieval",
-        "Generative AI",
-        "Knowledge-Intensive NLP",
-        "Open Domain Question Answering",
-        "Foundation Model"
       ]
     },
     {
@@ -18209,21 +17499,6 @@
       ]
     },
     {
-      "iri": "https://narrativegoldmine.com/class/robot-perception",
-      "label": "Robot Perception",
-      "categories": [
-        33,
-        18
-      ],
-      "domains": [
-        3
-      ],
-      "parents": [
-        "Robotics",
-        "Perception and Sensing"
-      ]
-    },
-    {
       "iri": "https://narrativegoldmine.com/class/robot-programming",
       "label": "Robot Programming",
       "categories": [
@@ -18364,15 +17639,15 @@
       "label": "Robotics-Telepresence Bridge",
       "categories": [
         26,
-        28
+        0
       ],
       "domains": [
         2,
-        5
+        0
       ],
       "parents": [
         "Telepresence",
-        "ConvergenceConcept"
+        "Convergence"
       ]
     },
     {
@@ -18394,6 +17669,22 @@
         "KnowledgeOrganizationSystem",
         "DomainOntology",
         "ConceptualHierarchy"
+      ]
+    },
+    {
+      "iri": "https://narrativegoldmine.com/class/robust-control",
+      "label": "Robust Control",
+      "categories": [
+        14,
+        0
+      ],
+      "domains": [
+        2,
+        0
+      ],
+      "parents": [
+        "Content and Assets",
+        "Control Algorithm"
       ]
     },
     {
@@ -18432,7 +17723,7 @@
       "label": "SHA-256",
       "categories": [
         7,
-        28
+        10
       ],
       "domains": [
         1
@@ -18457,6 +17748,21 @@
       "parents": [
         "Standards and Interoperability",
         "Data Access Interface"
+      ]
+    },
+    {
+      "iri": "https://narrativegoldmine.com/class/splade",
+      "label": "SPLADE",
+      "categories": [
+        5,
+        0
+      ],
+      "domains": [
+        0
+      ],
+      "parents": [
+        "Neural Information Retrieval",
+        "Sparse Representation"
       ]
     },
     {
@@ -18487,6 +17793,21 @@
       "parents": [
         "AI Technique",
         "Knowledge Representation"
+      ]
+    },
+    {
+      "iri": "https://narrativegoldmine.com/class/swe-bench",
+      "label": "SWE-bench",
+      "categories": [
+        4,
+        0
+      ],
+      "domains": [
+        0
+      ],
+      "parents": [
+        "Agent Evaluation Benchmarks",
+        "AI Benchmarks"
       ]
     },
     {
@@ -18566,16 +17887,30 @@
         5
       ],
       "domains": [
-        0,
-        5
+        0
       ],
       "parents": [
         "AI Technique",
         "Numerical Methods",
-        "Stochastic Processes",
+        "Stochastic Process",
         "Probabilistic Model",
         "Bayesian Inference",
         "Statistical Computing"
+      ]
+    },
+    {
+      "iri": "https://narrativegoldmine.com/class/sandboxing",
+      "label": "Sandboxing",
+      "categories": [
+        32,
+        17
+      ],
+      "domains": [
+        5
+      ],
+      "parents": [
+        "Agent Security",
+        "Security Architecture"
       ]
     },
     {
@@ -18643,7 +17978,6 @@
         "Computer Vision",
         "3D Reconstruction",
         "Neural Rendering",
-        "Spatial Computing Paradigm",
         "Photogrammetry"
       ]
     },
@@ -18683,7 +18017,7 @@
       "label": "Schnorr Signature",
       "categories": [
         7,
-        28
+        10
       ],
       "domains": [
         1
@@ -18750,7 +18084,6 @@
       "label": "Script",
       "categories": [
         6,
-        28,
         10
       ],
       "domains": [
@@ -18938,11 +18271,25 @@
       ]
     },
     {
+      "iri": "https://narrativegoldmine.com/class/self-organised-criticality",
+      "label": "Self-Organised Criticality",
+      "categories": [
+        33
+      ],
+      "domains": [
+        0,
+        5
+      ],
+      "parents": [
+        "Self-Organisation",
+        "Phase Transition"
+      ]
+    },
+    {
       "iri": "https://narrativegoldmine.com/class/selfish-mining",
       "label": "Selfish Mining",
       "categories": [
         6,
-        28,
         10
       ],
       "domains": [
@@ -18951,7 +18298,6 @@
       "parents": [
         "Protocol and Consensus",
         "Blockchain Entity",
-        "Network Component",
         "Network Component"
       ]
     },
@@ -18975,18 +18321,19 @@
       ]
     },
     {
-      "iri": "https://narrativegoldmine.com/class/sensitivity",
-      "label": "Sensitivity",
+      "iri": "https://narrativegoldmine.com/class/semantic-web-linked-data-standard-standards",
+      "label": "Semantic Web Standards",
       "categories": [
-        0,
-        5
+        16,
+        32
       ],
       "domains": [
-        0
+        2,
+        5
       ],
       "parents": [
-        "Model Evaluation",
-        "AI Evaluation"
+        "Standards and Interoperability",
+        "Web Standard"
       ]
     },
     {
@@ -19021,19 +18368,18 @@
       ]
     },
     {
-      "iri": "https://narrativegoldmine.com/class/sensors",
-      "label": "Sensors",
+      "iri": "https://narrativegoldmine.com/class/sensor-networks",
+      "label": "Sensor Networks",
       "categories": [
-        33,
+        28,
         18
       ],
       "domains": [
         3
       ],
       "parents": [
-        "Robotics",
-        "Sensor Technology",
-        "Robotics Domain"
+        "Sensor",
+        "Perception and Sensing"
       ]
     },
     {
@@ -19180,7 +18526,7 @@
       "label": "Signature Scheme",
       "categories": [
         7,
-        28
+        10
       ],
       "domains": [
         1
@@ -19244,6 +18590,21 @@
       ]
     },
     {
+      "iri": "https://narrativegoldmine.com/class/situated-cognition",
+      "label": "Situated Cognition",
+      "categories": [
+        5
+      ],
+      "domains": [
+        2,
+        0
+      ],
+      "parents": [
+        "Embodied Cognition",
+        "Cognitive Science"
+      ]
+    },
+    {
       "iri": "https://narrativegoldmine.com/class/situational-awareness",
       "label": "Situational Awareness",
       "categories": [
@@ -19255,8 +18616,7 @@
       ],
       "parents": [
         "Robotics",
-        "Perception and Sensing",
-        "Robotics Domain"
+        "Perception and Sensing"
       ]
     },
     {
@@ -19308,25 +18668,8 @@
         "Blockchain",
         "Digital Agreement",
         "Executable Code",
-        "Distributed Systems",
+        "Distributed System",
         "Protocol"
-      ]
-    },
-    {
-      "iri": "https://narrativegoldmine.com/class/smart-contracts",
-      "label": "Smart Contracts",
-      "categories": [
-        10,
-        28
-      ],
-      "domains": [
-        1,
-        5
-      ],
-      "parents": [
-        "Network Component",
-        "Distributed Computing",
-        "Blockchain"
       ]
     },
     {
@@ -19398,6 +18741,22 @@
       ]
     },
     {
+      "iri": "https://narrativegoldmine.com/class/social-simulation",
+      "label": "Social Simulation",
+      "categories": [
+        15,
+        5
+      ],
+      "domains": [
+        2,
+        0
+      ],
+      "parents": [
+        "Simulation",
+        "Computational Modelling"
+      ]
+    },
+    {
       "iri": "https://narrativegoldmine.com/class/societal-and-environmental-wellbeing",
       "label": "Societal and Environmental Wellbeing",
       "categories": [
@@ -19431,8 +18790,7 @@
       "iri": "https://narrativegoldmine.com/class/software-platform",
       "label": "Software Platform",
       "categories": [
-        15,
-        28
+        15
       ],
       "domains": [
         2,
@@ -19440,7 +18798,7 @@
       ],
       "parents": [
         "Platform and Environment",
-        "Technology Infrastructure"
+        "Infrastructure"
       ]
     },
     {
@@ -19467,20 +18825,19 @@
         29,
         31,
         5,
-        16
+        32
       ],
       "domains": [
         5,
-        0,
-        2
+        0
       ],
       "parents": [
         "Network and Communication",
         "Data Sovereignty",
-        "Decentralized Web",
+        "Decentralised Web",
         "Linked Data",
         "Semantic Web",
-        "Web Standards",
+        "Web Standard",
         "Privacy by Design",
         "Decentralised Protocol"
       ]
@@ -19490,7 +18847,7 @@
       "label": "Solo Mining",
       "categories": [
         6,
-        28
+        10
       ],
       "domains": [
         1
@@ -19631,7 +18988,7 @@
       "label": "Spatial Anchoring",
       "categories": [
         15,
-        14
+        21
       ],
       "domains": [
         2,
@@ -19639,7 +18996,7 @@
       ],
       "parents": [
         "Augmented Reality",
-        "Environmental Mapping"
+        "Environment Mapping"
       ]
     },
     {
@@ -19704,6 +19061,21 @@
       ]
     },
     {
+      "iri": "https://narrativegoldmine.com/class/spatial-metadata",
+      "label": "Spatial Metadata",
+      "categories": [
+        16,
+        31
+      ],
+      "domains": [
+        2
+      ],
+      "parents": [
+        "Standards and Interoperability",
+        "Geospatial Data"
+      ]
+    },
+    {
       "iri": "https://narrativegoldmine.com/class/spatial-queries",
       "label": "Spatial Queries",
       "categories": [
@@ -19720,21 +19092,6 @@
       ]
     },
     {
-      "iri": "https://narrativegoldmine.com/class/spatial-tracking-system",
-      "label": "Spatial Tracking System",
-      "categories": [
-        13,
-        5
-      ],
-      "domains": [
-        2
-      ],
-      "parents": [
-        "Interaction Technology",
-        "Motion Tracking"
-      ]
-    },
-    {
       "iri": "https://narrativegoldmine.com/class/spatial-tracking",
       "label": "Spatial Tracking",
       "categories": [
@@ -19747,21 +19104,6 @@
       "parents": [
         "Interaction Technology",
         "Motion Tracking"
-      ]
-    },
-    {
-      "iri": "https://narrativegoldmine.com/class/spatial-web",
-      "label": "Spatial Web",
-      "categories": [
-        5,
-        15
-      ],
-      "domains": [
-        2
-      ],
-      "parents": [
-        "Spatial Computing",
-        "Semantic Spatial Web Layer"
       ]
     },
     {
@@ -19781,28 +19123,6 @@
         "Audio Processing",
         "Machine Learning",
         "Conversational AI"
-      ]
-    },
-    {
-      "iri": "https://narrativegoldmine.com/class/stable-coins",
-      "label": "Stable Coins",
-      "categories": [
-        8,
-        10,
-        28,
-        15
-      ],
-      "domains": [
-        1,
-        5
-      ],
-      "parents": [
-        "Token and Asset",
-        "Digital Asset",
-        "Blockchain Network",
-        "Payments Infrastructure",
-        "Tokenised Asset",
-        "Financial Instrument"
       ]
     },
     {
@@ -19862,15 +19182,15 @@
       "label": "Standardization Bodies",
       "categories": [
         16,
-        3
+        32
       ],
       "domains": [
         2,
-        0
+        5
       ],
       "parents": [
         "Standards and Interoperability",
-        "Standards Organization"
+        "Standards Body"
       ]
     },
     {
@@ -20002,17 +19322,18 @@
       "categories": [
         28,
         33,
-        15
+        5
       ],
       "domains": [
         5,
-        2
+        0,
+        1
       ],
       "parents": [
         "Computing and Cloud",
         "Automata Theory",
-        "Computational Model",
-        "Formal Method",
+        "Computational Modelling",
+        "Formal Methods",
         "Concurrency Theory",
         "Distributed Computing"
       ]
@@ -20033,6 +19354,21 @@
       ]
     },
     {
+      "iri": "https://narrativegoldmine.com/class/statistical-decision-theory",
+      "label": "Statistical Decision Theory",
+      "categories": [
+        5
+      ],
+      "domains": [
+        0,
+        5
+      ],
+      "parents": [
+        "Decision Theory",
+        "Statistics"
+      ]
+    },
+    {
       "iri": "https://narrativegoldmine.com/class/statistical-learning-theory",
       "label": "Statistical Learning Theory",
       "categories": [
@@ -20045,21 +19381,6 @@
       "parents": [
         "Machine Learning",
         "AI Research Area"
-      ]
-    },
-    {
-      "iri": "https://narrativegoldmine.com/class/stereo-camera",
-      "label": "Stereo Camera",
-      "categories": [
-        18,
-        28
-      ],
-      "domains": [
-        3
-      ],
-      "parents": [
-        "Perception and Sensing",
-        "Camera"
       ]
     },
     {
@@ -20094,7 +19415,6 @@
         "Probability Theory",
         "Mathematical Statistics",
         "Time Series Analysis",
-        "Dynamical System",
         "Measure Theory"
       ]
     },
@@ -20131,7 +19451,7 @@
         "Infrastructure",
         "Cloud Computing",
         "Data Engineering",
-        "Distributed Systems",
+        "Distributed System",
         "Information Systems"
       ]
     },
@@ -20193,8 +19513,7 @@
       ],
       "parents": [
         "Robotics",
-        "Actuation and Control",
-        "Robotics Domain"
+        "Actuation and Control"
       ]
     },
     {
@@ -20214,11 +19533,26 @@
       ]
     },
     {
+      "iri": "https://narrativegoldmine.com/class/supervised-automation",
+      "label": "Supervised Automation",
+      "categories": [
+        33,
+        32
+      ],
+      "domains": [
+        5
+      ],
+      "parents": [
+        "Automation",
+        "Human Oversight"
+      ]
+    },
+    {
       "iri": "https://narrativegoldmine.com/class/supply-cap",
       "label": "Supply Cap",
       "categories": [
         9,
-        28
+        10
       ],
       "domains": [
         1
@@ -20275,8 +19609,7 @@
       ],
       "parents": [
         "Robotics",
-        "Actuation and Control",
-        "Robotics Domain"
+        "Actuation and Control"
       ]
     },
     {
@@ -20284,7 +19617,6 @@
       "label": "Sybil Attack",
       "categories": [
         30,
-        28,
         10
       ],
       "domains": [
@@ -20376,19 +19708,18 @@
       ]
     },
     {
-      "iri": "https://narrativegoldmine.com/class/tpu",
-      "label": "TPU",
+      "iri": "https://narrativegoldmine.com/class/trec-deep-learning-track",
+      "label": "TREC Deep Learning Track",
       "categories": [
-        4
+        4,
+        0
       ],
       "domains": [
-        5,
         0
       ],
       "parents": [
-        "AI Infrastructure",
-        "AI Hardware",
-        "Artificial Intelligence"
+        "Benchmark Dataset",
+        "Benchmark Evaluation"
       ]
     },
     {
@@ -20428,7 +19759,8 @@
         "Asset Issuance Protocol",
         "Client-Side Validation",
         "Lightning Network Extension",
-        "Cryptographic Commitment Scheme"
+        "Cryptographic Commitment Scheme",
+        "Blockchain Protocol"
       ]
     },
     {
@@ -20468,21 +19800,6 @@
       ]
     },
     {
-      "iri": "https://narrativegoldmine.com/class/technical-standards",
-      "label": "Technical Standards",
-      "categories": [
-        16
-      ],
-      "domains": [
-        2,
-        5
-      ],
-      "parents": [
-        "Standards and Interoperability",
-        "Standards"
-      ]
-    },
-    {
       "iri": "https://narrativegoldmine.com/class/technology-diffusion",
       "label": "Technology Diffusion",
       "categories": [
@@ -20511,21 +19828,6 @@
       "parents": [
         "Communication Technology",
         "DistributedWork"
-      ]
-    },
-    {
-      "iri": "https://narrativegoldmine.com/class/teleoperation-systems",
-      "label": "Teleoperation Systems",
-      "categories": [
-        26
-      ],
-      "domains": [
-        2,
-        4
-      ],
-      "parents": [
-        "Telepresence",
-        "Robotic Telepresence"
       ]
     },
     {
@@ -20664,21 +19966,6 @@
       ]
     },
     {
-      "iri": "https://narrativegoldmine.com/class/tezos",
-      "label": "Tezos",
-      "categories": [
-        6,
-        10
-      ],
-      "domains": [
-        1
-      ],
-      "parents": [
-        "Layer 1",
-        "Layer 1 Blockchain"
-      ]
-    },
-    {
       "iri": "https://narrativegoldmine.com/class/thermal-infrared-remote-sensing",
       "label": "Thermal Infrared Remote Sensing",
       "categories": [
@@ -20780,8 +20067,7 @@
       "iri": "https://narrativegoldmine.com/class/timestamp",
       "label": "Timestamp",
       "categories": [
-        10,
-        28
+        10
       ],
       "domains": [
         5,
@@ -20789,23 +20075,7 @@
       ],
       "parents": [
         "Distributed Data Structure",
-        "Blockchain Entity",
-        "DistributedDataStructure"
-      ]
-    },
-    {
-      "iri": "https://narrativegoldmine.com/class/token-economics",
-      "label": "Token Economics",
-      "categories": [
-        9,
-        5
-      ],
-      "domains": [
-        1
-      ],
-      "parents": [
-        "DeFi and Economics",
-        "Blockchain Economics"
+        "Blockchain Entity"
       ]
     },
     {
@@ -20813,7 +20083,7 @@
       "label": "Token",
       "categories": [
         8,
-        28
+        10
       ],
       "domains": [
         1
@@ -20904,7 +20174,7 @@
       "label": "Total Supply",
       "categories": [
         9,
-        28
+        10
       ],
       "domains": [
         1
@@ -21020,7 +20290,6 @@
       "label": "Transaction Confirmation",
       "categories": [
         6,
-        28,
         10
       ],
       "domains": [
@@ -21039,7 +20308,7 @@
       "label": "Transaction Fee",
       "categories": [
         9,
-        28
+        10
       ],
       "domains": [
         1
@@ -21069,8 +20338,7 @@
       "iri": "https://narrativegoldmine.com/class/transaction-pool",
       "label": "Transaction Pool",
       "categories": [
-        10,
-        28
+        10
       ],
       "domains": [
         1,
@@ -21088,7 +20356,6 @@
       "label": "Transaction",
       "categories": [
         6,
-        28,
         10
       ],
       "domains": [
@@ -21100,25 +20367,6 @@
         "Blockchain Entity",
         "Distributed Data Structure",
         "DistributedDataStructure"
-      ]
-    },
-    {
-      "iri": "https://narrativegoldmine.com/class/transformers",
-      "label": "Transformers",
-      "categories": [
-        1,
-        0
-      ],
-      "domains": [
-        0
-      ],
-      "parents": [
-        "AI Model Architecture",
-        "Neural Network",
-        "Attention Mechanism",
-        "Deep Learning",
-        "Sequence Modelling",
-        "Foundation Model"
       ]
     },
     {
@@ -21229,7 +20477,8 @@
         3
       ],
       "domains": [
-        1
+        1,
+        5
       ],
       "parents": [
         "Governance and Regulation",
@@ -21237,7 +20486,7 @@
         "Financial Regulation",
         "Counter-Terrorist Financing",
         "Payment Transparency Standard",
-        "FATF Recommendation",
+        "FATF Recommendations",
         "Anti-Money Laundering"
       ]
     },
@@ -21366,6 +20615,21 @@
       ]
     },
     {
+      "iri": "https://narrativegoldmine.com/class/trusted-execution-pbft",
+      "label": "Trusted Execution PBFT",
+      "categories": [
+        6
+      ],
+      "domains": [
+        1,
+        5
+      ],
+      "parents": [
+        "Protocol and Consensus",
+        "PBFT"
+      ]
+    },
+    {
       "iri": "https://narrativegoldmine.com/class/uk-tech-ecosystem",
       "label": "UK Tech Ecosystem",
       "categories": [
@@ -21382,21 +20646,6 @@
       ]
     },
     {
-      "iri": "https://narrativegoldmine.com/class/urdf-robot-model",
-      "label": "URDF Robot Model",
-      "categories": [
-        33,
-        19
-      ],
-      "domains": [
-        3
-      ],
-      "parents": [
-        "Robotics",
-        "Kinematics Model"
-      ]
-    },
-    {
       "iri": "https://narrativegoldmine.com/class/uri-canonicaliser",
       "label": "URI Canonicaliser",
       "categories": [
@@ -21408,7 +20657,7 @@
       ],
       "parents": [
         "Network and Communication",
-        "Identity Systems"
+        "Identity System"
       ]
     },
     {
@@ -21416,7 +20665,6 @@
       "label": "UTXO Model",
       "categories": [
         6,
-        28,
         10
       ],
       "domains": [
@@ -21466,6 +20714,7 @@
       "label": "Universal Scene Description",
       "categories": [
         16,
+        32,
         14,
         29,
         8
@@ -21499,21 +20748,6 @@
       "parents": [
         "Robotics",
         "Robot Type"
-      ]
-    },
-    {
-      "iri": "https://narrativegoldmine.com/class/unspent-transaction-output",
-      "label": "Unspent Transaction Output",
-      "categories": [
-        10,
-        6
-      ],
-      "domains": [
-        1
-      ],
-      "parents": [
-        "Blockchain Transaction",
-        "Transaction"
       ]
     },
     {
@@ -21639,6 +20873,21 @@
       ]
     },
     {
+      "iri": "https://narrativegoldmine.com/class/vrm-format",
+      "label": "VRM Format",
+      "categories": [
+        16,
+        32
+      ],
+      "domains": [
+        2
+      ],
+      "parents": [
+        "Standards and Interoperability",
+        "3D File Format"
+      ]
+    },
+    {
       "iri": "https://narrativegoldmine.com/class/validation-set",
       "label": "Validation Set",
       "categories": [
@@ -21651,21 +20900,6 @@
       "parents": [
         "Model Evaluation",
         "Dataset"
-      ]
-    },
-    {
-      "iri": "https://narrativegoldmine.com/class/validator-node",
-      "label": "Validator Node",
-      "categories": [
-        28,
-        10
-      ],
-      "domains": [
-        1
-      ],
-      "parents": [
-        "Blockchain Entity",
-        "Network Component"
       ]
     },
     {
@@ -21850,9 +21084,8 @@
         "Social VR",
         "Virtual World",
         "Metaverse",
-        "Spatial Computing Paradigm",
         "Open Source Software",
-        "Distributed Systems"
+        "Distributed System"
       ]
     },
     {
@@ -21938,7 +21171,7 @@
       "label": "Virtual Environment Specification",
       "categories": [
         15,
-        16
+        32
       ],
       "domains": [
         2,
@@ -21946,7 +21179,7 @@
       ],
       "parents": [
         "Platform and Environment",
-        "Technical Standards"
+        "Technical Standard"
       ]
     },
     {
@@ -21962,6 +21195,22 @@
       "parents": [
         "Distributed Collaboration",
         "Platform and Environment"
+      ]
+    },
+    {
+      "iri": "https://narrativegoldmine.com/class/virtual-field-trip",
+      "label": "Virtual Field Trip",
+      "categories": [
+        15,
+        2
+      ],
+      "domains": [
+        2,
+        0
+      ],
+      "parents": [
+        "Platform and Environment",
+        "Education Technology"
       ]
     },
     {
@@ -22305,18 +21554,17 @@
       ]
     },
     {
-      "iri": "https://narrativegoldmine.com/class/w3-c-did-core",
-      "label": "W3C DID Core",
+      "iri": "https://narrativegoldmine.com/class/w3-c-did",
+      "label": "W3C DID",
       "categories": [
         30,
         32
       ],
       "domains": [
-        1,
         5
       ],
       "parents": [
-        "Decentralised Identity",
+        "Digital Identity",
         "Technical Standard"
       ]
     },
@@ -22334,6 +21582,21 @@
       "parents": [
         "Technical Standard",
         "Verifiable Credential"
+      ]
+    },
+    {
+      "iri": "https://narrativegoldmine.com/class/whatwg",
+      "label": "WHATWG",
+      "categories": [
+        32,
+        16
+      ],
+      "domains": [
+        5
+      ],
+      "parents": [
+        "Standards Body",
+        "Open Standard"
       ]
     },
     {
@@ -22379,8 +21642,7 @@
       ],
       "parents": [
         "Spatial Computing",
-        "Wearable Device Integration",
-        "Spatial Computing Domain"
+        "Wearable Device Integration"
       ]
     },
     {
@@ -22463,7 +21725,22 @@
         "Peer-to-Peer Network",
         "Blockchain Network",
         "Digital Asset",
-        "Distributed Systems"
+        "Distributed System"
+      ]
+    },
+    {
+      "iri": "https://narrativegoldmine.com/class/webdriver-bidi",
+      "label": "WebDriver BiDi",
+      "categories": [
+        29,
+        32
+      ],
+      "domains": [
+        5
+      ],
+      "parents": [
+        "Network Protocol",
+        "Web Standard"
       ]
     },
     {
@@ -22493,24 +21770,23 @@
       ],
       "parents": [
         "Spatial Computing",
-        "Standards and Interoperability",
-        "Spatial Computing Domain"
+        "Standards and Interoperability"
       ]
     },
     {
-      "iri": "https://narrativegoldmine.com/class/wheeled-mobile-robot",
-      "label": "Wheeled Mobile Robot",
+      "iri": "https://narrativegoldmine.com/class/workflow-serialisation",
+      "label": "Workflow Serialisation",
       "categories": [
-        20,
-        33
+        32,
+        5
       ],
       "domains": [
-        3
+        5,
+        0
       ],
       "parents": [
-        "Robot Type",
-        "Robotics",
-        "Mobile Robot"
+        "Serialisation",
+        "Computation Graph"
       ]
     },
     {
@@ -22526,6 +21802,22 @@
       "parents": [
         "Cognitive Architecture",
         "AI Research Area"
+      ]
+    },
+    {
+      "iri": "https://narrativegoldmine.com/class/world-bank",
+      "label": "World Bank",
+      "categories": [
+        3,
+        5
+      ],
+      "domains": [
+        0,
+        1
+      ],
+      "parents": [
+        "Economic Governance",
+        "Finance"
       ]
     },
     {
@@ -22575,22 +21867,6 @@
       ]
     },
     {
-      "iri": "https://narrativegoldmine.com/class/zk-snarks",
-      "label": "ZK-SNARKs",
-      "categories": [
-        17,
-        7
-      ],
-      "domains": [
-        2,
-        5
-      ],
-      "parents": [
-        "Governance and Safety",
-        "Zero Knowledge Proof"
-      ]
-    },
-    {
       "iri": "https://narrativegoldmine.com/class/zk-starks",
       "label": "ZK-STARKs",
       "categories": [
@@ -22607,34 +21883,33 @@
       ]
     },
     {
+      "iri": "https://narrativegoldmine.com/class/zero-redundancy-optimiser",
+      "label": "ZeRO Redundancy Optimiser",
+      "categories": [
+        28,
+        5
+      ],
+      "domains": [
+        0
+      ],
+      "parents": [
+        "Data Parallelism",
+        "Optimisation Algorithm"
+      ]
+    },
+    {
       "iri": "https://narrativegoldmine.com/class/zero-knowledge-proof",
       "label": "Zero-Knowledge Proof",
       "categories": [
         7,
-        28
+        10
       ],
       "domains": [
         1
       ],
       "parents": [
         "Cryptographic Primitive",
-        "Blockchain Entity",
-        "CryptographicPrimitive"
-      ]
-    },
-    {
-      "iri": "https://narrativegoldmine.com/class/zero-trust-architecture-zta",
-      "label": "Zero-Trust Architecture (ZTA)",
-      "categories": [
-        17
-      ],
-      "domains": [
-        2,
-        5
-      ],
-      "parents": [
-        "Governance and Safety",
-        "Security Architecture"
+        "Blockchain Entity"
       ]
     },
     {
@@ -22657,8 +21932,8 @@
       "iri": "https://narrativegoldmine.com/class/gl-tf",
       "label": "glTF",
       "categories": [
-        16,
-        32
+        32,
+        16
       ],
       "domains": [
         2
@@ -22820,21 +22095,6 @@
       ]
     },
     {
-      "iri": "https://narrativegoldmine.com/class/rb-0029-inverse-kinematics",
-      "label": "rb 0029 inverse kinematics",
-      "categories": [
-        19,
-        21
-      ],
-      "domains": [
-        3
-      ],
-      "parents": [
-        "Actuation and Control",
-        "Kinematics"
-      ]
-    },
-    {
       "iri": "https://narrativegoldmine.com/class/rb-0030-jacobian-matrix",
       "label": "rb 0030 jacobian matrix",
       "categories": [
@@ -22895,21 +22155,6 @@
       ]
     },
     {
-      "iri": "https://narrativegoldmine.com/class/rb-0056-impedance-control",
-      "label": "rb 0056 impedance control",
-      "categories": [
-        19,
-        33
-      ],
-      "domains": [
-        3
-      ],
-      "parents": [
-        "Actuation and Control",
-        "Interaction Control"
-      ]
-    },
-    {
       "iri": "https://narrativegoldmine.com/class/rb-0057-admittance-control",
       "label": "rb 0057 admittance control",
       "categories": [
@@ -22922,21 +22167,6 @@
       "parents": [
         "Actuation and Control",
         "Interaction Control"
-      ]
-    },
-    {
-      "iri": "https://narrativegoldmine.com/class/rb-0065-visual-servoing",
-      "label": "rb 0065 visual servoing",
-      "categories": [
-        18,
-        19
-      ],
-      "domains": [
-        3
-      ],
-      "parents": [
-        "Perception and Sensing",
-        "Feedback Control"
       ]
     },
     {

@@ -4,7 +4,7 @@
   "slug": "weak-to-strong-generalisation",
   "public": true,
   "classIri": "urn:ngm:class:weak-to-strong-generalisation",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
@@ -24,7 +24,7 @@
   ],
   "entityType": "Class",
   "qualityScore": 0.72,
-  "maturity": "experimental",
+  "maturity": "emerging",
   "relationships": {
     "hasPart": [],
     "requires": [],
@@ -322,7 +322,7 @@
         "label": "Corrigibility"
       },
       {
-        "id": "urn:ngm:class:distributional-shift",
+        "id": "urn:ngm:class:distribution-shift",
         "label": "Distributional Shift"
       },
       {
@@ -338,8 +338,8 @@
   "wikilinks": [],
   "backlinks": [
     {
-      "slug": "alignment",
-      "label": "Alignment"
+      "slug": "ai-alignment",
+      "label": "AI Alignment"
     },
     {
       "slug": "safety-and-alignment",

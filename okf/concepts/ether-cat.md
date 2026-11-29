@@ -33,7 +33,6 @@ contrastsWith:
 bridgesTo:
   - urn:ngm:class:time-sensitive-networking
   - urn:ngm:class:industrial-io-t
-  - urn:ngm:class:industrial-io-t
 supports:
   - urn:ngm:class:industrial-robot
   - urn:ngm:class:servo-motor
@@ -41,7 +40,6 @@ supports:
   - urn:ngm:class:cnc-machining
 standardizedBy:
   - urn:ngm:class:iec
-  - urn:ngm:class:ether-cat
 relatedTo:
   - urn:ngm:class:industrial-automation
   - urn:ngm:class:functional-safety

@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Mapping
 resource: urn:ngm:class:mapping
-domain: ai
+domain: artificial-intelligence
 description: Mapping is the process of creating structured correspondences between two or more domains, spaces, or data representations — including cartographic, semantic, and data-schema contexts. In spatial computing it denotes the construction of environment models; in knowledge engineering it describes the alignment of ontologies, schemas, or concept hierarchies; in AI it encompasses learned transformation
 maturity: established
 quality: 0.75
@@ -30,7 +30,7 @@ bridgesTo:
   - urn:ngm:class:robotics
   - urn:ngm:class:data
 uses:
-  - urn:ngm:class:slam
+  - urn:ngm:class:simultaneous-localisation-and-mapping
   - urn:ngm:class:localisation
   - urn:ngm:class:lidar
   - urn:ngm:class:depth-camera

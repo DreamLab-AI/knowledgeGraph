@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Fooocus is an open-source desktop image-generation interface for Stable Diffusion XL released in August 2023 by Lvmin Zhang (GitHub handle lllyasviel, originator of ControlNet, IC-Light, Forge, Paints-Undo, FramePack and OmniControl), conceived as a deliberate philosophical and ergonomic reaction...",
+  "definition": "Fooocus is a free, open-source, locally run image-generation application built on Stable Diffusion XL. Released in August 2023 by Lvmin Zhang (GitHub handle lllyasviel), it replaces the long parameter panels of earlier web interfaces with a prompt box and a handful of choices, and applies sampler, refiner, prompt-rewriting and inpainting defaults automatically. It is now in bug-fix-only maintenance and remains tied to the SDXL model family.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-application",
@@ -76,16 +76,8 @@
         "label": "Inpaint Pipeline"
       },
       {
-        "id": "urn:ngm:class:ip-adapter",
-        "label": "Image Prompt IP-Adapter Module"
-      },
-      {
         "id": "urn:ngm:class:faceswap-module",
         "label": "Faceswap Module"
-      },
-      {
-        "id": "urn:ngm:class:control-net",
-        "label": "PyraCanny ControlNet"
       },
       {
         "id": "urn:ngm:class:automatic-freeu-module",
@@ -112,14 +104,6 @@
       {
         "id": "urn:ngm:class:stable-diffusion",
         "label": "Stable Diffusion XL"
-      },
-      {
-        "id": "urn:ngm:class:stable-diffusion",
-        "label": "Stable Diffusion XL"
-      },
-      {
-        "id": "urn:ngm:class:cuda",
-        "label": "CUDA Toolkit"
       },
       {
         "id": "urn:ngm:class:gradio-framework",
@@ -166,10 +150,6 @@
       {
         "id": "urn:ngm:class:face-swap",
         "label": "Faceswap"
-      },
-      {
-        "id": "urn:ngm:class:ai-art-generation",
-        "label": "Local AI Art Creation"
       }
     ],
     "dependsOn": [
@@ -216,20 +196,8 @@
         "label": "SDXL Refiner Handoff"
       },
       {
-        "id": "urn:ngm:class:latent-diffusion",
-        "label": "Latent Diffusion Sampling"
-      },
-      {
-        "id": "urn:ngm:class:sdxl",
-        "label": "SDXL Refiner Handoff"
-      },
-      {
         "id": "urn:ngm:class:prompt-expansion",
         "label": "Prompt Expansion"
-      },
-      {
-        "id": "urn:ngm:class:ip-adapter",
-        "label": "IP-Adapter Image Conditioning"
       },
       {
         "id": "urn:ngm:class:freeu-free-lunch-rebalancing",
@@ -268,6 +236,10 @@
       {
         "id": "urn:ngm:class:adobe-firefly",
         "label": "Adobe Firefly"
+      },
+      {
+        "id": "urn:ngm:class:comfy-ui",
+        "label": "Comfy Ui"
       }
     ],
     "bridgesTo": [
@@ -300,10 +272,6 @@
       {
         "id": "urn:ngm:class:gpt-2-prompt-expansion",
         "label": "GPT-2 Prompt Expansion"
-      },
-      {
-        "id": "urn:ngm:class:clip",
-        "label": "CLIP Skip"
       }
     ],
     "supports": [
@@ -318,14 +286,6 @@
       {
         "id": "urn:ngm:class:game-asset-generation",
         "label": "Indie Game Asset Creation"
-      },
-      {
-        "id": "urn:ngm:class:game-asset-generation",
-        "label": "Indie Game Asset Creation"
-      },
-      {
-        "id": "urn:ngm:class:concept-art",
-        "label": "Concept Art Workflows"
       },
       {
         "id": "urn:ngm:class:local-privacy-workflows",
@@ -344,10 +304,6 @@
       {
         "id": "urn:ngm:class:hugging-face-model-hub",
         "label": "Hugging Face Model Hub"
-      },
-      {
-        "id": "urn:ngm:class:open-rail",
-        "label": "CreativeML Open RAIL-M Licence"
       },
       {
         "id": "urn:ngm:class:gplv3-licence",
@@ -690,8 +646,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -1185,5 +1141,122 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://github.com/lllyasviel/Fooocus"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://github.com/lllyasviel/Fooocus/blob/main/readme.md"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2307.01952"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://github.com/lllyasviel/Fooocus/releases/"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://github.com/lllyasviel/Fooocus/releases/tag/v2.5.0"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://awesomerepos.com/lllyasviel/Fooocus"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.bestfreewebresources.com/fooocus-2026-still-worth-it"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://github.com/lllyasviel/Fooocus/discussions/3721"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2211.01095"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2306.14878"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2309.11497"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2310.04378"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2402.13929"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2404.13686"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2308.06721"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2302.05543"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://github.com/lllyasviel/stable-diffusion-webui-forge/"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://github.com/gi0baro/forge-neo"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://theproofdesk.com/fooocus-review"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://selfhostmap.com/apps/fooocus/"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://githot.net/projects/lllyasviel/Fooocus"
+    },
+    {
+      "id": "22",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://www.goodwinlaw.com/en/insights/publications/2026/08/alerts-technology-dpc-eu-ai-act-transparency-obligations-now-in-force"
+    }
+  ]
 }

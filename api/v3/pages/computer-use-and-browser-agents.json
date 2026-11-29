@@ -9,21 +9,21 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Computer Use and Browser Agents are a class of agentic AI systems that operate graphical user interfaces, web browsers, and operating systems by perceiving the screen through vision-language models (VLMs), planning actions in natural language, and emitting low-level input events (mouse coordinate...",
+  "definition": "Computer use and browser agents are AI systems that operate software through its human-facing interface rather than through a programmatic API. A multimodal model reads screenshots or an accessibility tree, decides on the next step, and issues mouse, keyboard and scroll events in a loop until a task is finished. The approach lets one agent drive desktop applications, legacy systems and the open web, at the cost of speed, reliability and exposure to hostile page content.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-application",
       "label": "AI Application"
     },
     {
-      "id": "urn:ngm:class:agents",
-      "label": "Agents"
+      "id": "urn:ngm:class:agent",
+      "label": "Agent"
     },
     {
       "id": "urn:ngm:class:multimodal-ai-architecture-ai",
@@ -122,10 +122,6 @@
         "label": "Operating System"
       },
       {
-        "id": "urn:ngm:class:foundation-model",
-        "label": "Foundation Model"
-      },
-      {
         "id": "urn:ngm:class:display-server",
         "label": "Display Server"
       }
@@ -158,10 +154,6 @@
       {
         "id": "urn:ngm:class:web-navigation",
         "label": "Web Navigation"
-      },
-      {
-        "id": "urn:ngm:class:automation",
-        "label": "Form Filling Automation"
       },
       {
         "id": "urn:ngm:class:visual-web-research",
@@ -268,8 +260,8 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:intelligent-systems",
-        "label": "Intelligent Systems"
+        "id": "urn:ngm:class:intelligent-system",
+        "label": "Intelligent System"
       },
       {
         "id": "urn:ngm:class:cognitive-architecture",
@@ -342,16 +334,12 @@
       {
         "id": "urn:ngm:class:accessibility",
         "label": "Accessibility"
-      },
-      {
-        "id": "urn:ngm:class:quality-assurance",
-        "label": "Quality Assurance Testing"
       }
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:agent2-agent-protocol-google-2025",
-        "label": "Agent2Agent Protocol (Google 2025)"
+        "id": "urn:ngm:class:agent2-agent-protocol",
+        "label": "Agent2Agent Protocol"
       },
       {
         "id": "urn:ngm:class:chrome-dev-tools-protocol",
@@ -362,8 +350,8 @@
         "label": "EU AI Act Article 50 (2024)"
       },
       {
-        "id": "urn:ngm:class:model-context-protocol-anthropic-2024",
-        "label": "Model Context Protocol Anthropic 2024"
+        "id": "urn:ngm:class:model-context-protocol",
+        "label": "Model Context Protocol"
       },
       {
         "id": "urn:ngm:class:owasp-llm-top-10-2025",
@@ -372,14 +360,6 @@
       {
         "id": "urn:ngm:class:webdriver-bidi-w3c-2024",
         "label": "WebDriver BiDi (W3C 2024)"
-      },
-      {
-        "id": "urn:ngm:class:chrome-devtools-protocol",
-        "label": "Chrome DevTools Protocol"
-      },
-      {
-        "id": "urn:ngm:class:eu-ai-act-regulatory-instrument-article-50",
-        "label": "EU AI Act Article 50 (2024)"
       }
     ],
     "partOf": [],
@@ -409,10 +389,6 @@
         "label": "Web Scraping"
       },
       {
-        "id": "urn:ngm:class:agents",
-        "label": "Agents"
-      },
-      {
         "id": "urn:ngm:class:ai-alignment",
         "label": "AI Alignment"
       },
@@ -424,14 +400,14 @@
   },
   "inferredSuperClasses": [
     {
-      "id": "urn:ngm:class:agent",
-      "label": "Agent",
-      "slug": "agent"
-    },
-    {
       "id": "urn:ngm:class:agent-based-modelling",
       "label": "Agent-Based Modelling",
       "slug": "agent-based-modelling"
+    },
+    {
+      "id": "urn:ngm:class:agent-entity",
+      "label": "Agent Entity",
+      "slug": "agent-entity"
     },
     {
       "id": "urn:ngm:class:ai-model-architecture",
@@ -452,16 +428,6 @@
       "id": "urn:ngm:class:robo-robot-type",
       "label": "Robot Type",
       "slug": "robo-robot-type"
-    },
-    {
-      "id": "urn:ngm:class:agent-entity",
-      "label": "Agent Entity",
-      "slug": "agent-entity"
-    },
-    {
-      "id": "urn:ngm:class:complex-systems-science",
-      "label": "Complex Systems Science",
-      "slug": "complex-systems-science"
     },
     {
       "id": "urn:ngm:class:complexity-science",
@@ -596,8 +562,28 @@
     ],
     "requires": [
       {
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
+      },
+      {
         "id": "urn:ngm:class:context-window",
         "label": "Context Window"
+      },
+      {
+        "id": "urn:ngm:class:environment",
+        "label": "Environment"
+      },
+      {
+        "id": "urn:ngm:class:goal",
+        "label": "Goal"
+      },
+      {
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
+      },
+      {
+        "id": "urn:ngm:class:large-language-model",
+        "label": "Large Language Model"
       },
       {
         "id": "urn:ngm:class:motion-planning",
@@ -606,26 +592,6 @@
       {
         "id": "urn:ngm:class:real-time-computing",
         "label": "Real-Time Computing"
-      },
-      {
-        "id": "urn:ngm:class:sensor-fusion",
-        "label": "Sensor Fusion"
-      },
-      {
-        "id": "urn:ngm:class:state-estimation",
-        "label": "State Estimation"
-      },
-      {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
-      },
-      {
-        "id": "urn:ngm:class:knowledge-representation",
-        "label": "Knowledge Representation"
-      },
-      {
-        "id": "urn:ngm:class:ontology",
-        "label": "Ontology"
       }
     ],
     "enables": [
@@ -634,12 +600,24 @@
         "label": "AI Software Engineering"
       },
       {
+        "id": "urn:ngm:class:autonomous-decision-making",
+        "label": "Autonomous Decision Making"
+      },
+      {
         "id": "urn:ngm:class:deep-research",
         "label": "Deep Research"
       },
       {
+        "id": "urn:ngm:class:emergent-behavior",
+        "label": "Emergent Behaviour"
+      },
+      {
         "id": "urn:ngm:class:multi-agent-orchestration",
         "label": "Multi-Agent Orchestration"
+      },
+      {
+        "id": "urn:ngm:class:task-automation",
+        "label": "Task Automation"
       },
       {
         "id": "urn:ngm:class:generative-ai",
@@ -648,18 +626,6 @@
       {
         "id": "urn:ngm:class:image-generation",
         "label": "Image Generation"
-      },
-      {
-        "id": "urn:ngm:class:text-to-image",
-        "label": "Text-to-Image"
-      },
-      {
-        "id": "urn:ngm:class:autonomous-agent",
-        "label": "Autonomous Agent"
-      },
-      {
-        "id": "urn:ngm:class:autonomous-robot",
-        "label": "Autonomous Robot"
       }
     ],
     "dependsOn": [
@@ -668,8 +634,16 @@
         "label": "Function Calling API"
       },
       {
+        "id": "urn:ngm:class:knowledge-representation",
+        "label": "Knowledge Representation"
+      },
+      {
         "id": "urn:ngm:class:retrieval-augmented-generation",
         "label": "Retrieval Augmented Generation"
+      },
+      {
+        "id": "urn:ngm:class:sensor",
+        "label": "Sensor"
       },
       {
         "id": "urn:ngm:class:vector-database",
@@ -686,20 +660,12 @@
       {
         "id": "urn:ngm:class:cognitive-psychology",
         "label": "Cognitive Psychology"
-      },
-      {
-        "id": "urn:ngm:class:cognitive-science",
-        "label": "Cognitive Science"
-      },
-      {
-        "id": "urn:ngm:class:computational-neuroscience",
-        "label": "Computational Neuroscience"
       }
     ],
     "implements": [
       {
         "id": "urn:ngm:class:bdi-model",
-        "label": "BDI Architecture"
+        "label": "BDI Model"
       },
       {
         "id": "urn:ngm:class:contract-net-protocol",
@@ -766,6 +732,14 @@
     ],
     "bridgesTo": [
       {
+        "id": "urn:ngm:class:robotic-system",
+        "label": "Robotic System"
+      },
+      {
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
+      },
+      {
         "id": "urn:ngm:class:ai-safety",
         "label": "AI Safety"
       },
@@ -786,16 +760,8 @@
         "label": "Brain-Computer Interface"
       },
       {
-        "id": "urn:ngm:class:multi-agent-systems",
+        "id": "urn:ngm:class:multi-agent-system",
         "label": "Multi-Agent Systems"
-      },
-      {
-        "id": "urn:ngm:class:robotic-system",
-        "label": "Robotic System"
-      },
-      {
-        "id": "urn:ngm:class:smart-contract",
-        "label": "Smart Contract"
       }
     ],
     "uses": [
@@ -808,8 +774,20 @@
         "label": "Machine Learning"
       },
       {
+        "id": "urn:ngm:class:agent-capability",
+        "label": "Agent Capability"
+      },
+      {
+        "id": "urn:ngm:class:bdi-model",
+        "label": "BDI Model"
+      },
+      {
         "id": "urn:ngm:class:chain-of-thought",
         "label": "Chain of Thought"
+      },
+      {
+        "id": "urn:ngm:class:cryptographic-key",
+        "label": "Cryptographic Key"
       },
       {
         "id": "urn:ngm:class:embedding-search",
@@ -818,24 +796,20 @@
       {
         "id": "urn:ngm:class:fipa-acl",
         "label": "FIPA-ACL"
-      },
-      {
-        "id": "urn:ngm:class:feature-extraction",
-        "label": "Feature Extraction"
-      },
-      {
-        "id": "urn:ngm:class:neural-network",
-        "label": "Neural Network"
-      },
-      {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
       }
     ],
     "supports": [
       {
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
+      },
+      {
         "id": "urn:ngm:class:drug-discovery",
         "label": "Drug Discovery"
+      },
+      {
+        "id": "urn:ngm:class:human-in-the-loop",
+        "label": "Human in the Loop"
       },
       {
         "id": "urn:ngm:class:robotics-control",
@@ -856,14 +830,6 @@
       {
         "id": "urn:ngm:class:ai-alignment",
         "label": "AI Alignment"
-      },
-      {
-        "id": "urn:ngm:class:ai-safety",
-        "label": "AI Safety"
-      },
-      {
-        "id": "urn:ngm:class:natural-language-processing",
-        "label": "Natural Language Processing"
       }
     ],
     "standardizedBy": [
@@ -892,12 +858,12 @@
         "label": "SIAM"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:industrial-internet-consortium",
+        "label": "Industrial Internet Consortium"
       },
       {
-        "id": "urn:ngm:class:nist-ai-risk-management-framework",
-        "label": "NIST AI Risk Management Framework"
+        "id": "urn:ngm:class:iso-iec-jtc-1",
+        "label": "ISO/IEC JTC 1"
       }
     ],
     "partOf": [
@@ -910,16 +876,20 @@
         "label": "Artificial Intelligence"
       },
       {
-        "id": "urn:ngm:class:complex-systems-science",
-        "label": "Complex Systems Science"
-      },
-      {
         "id": "urn:ngm:class:complexity-science",
         "label": "Complexity Science"
       },
       {
+        "id": "urn:ngm:class:computational-intelligence",
+        "label": "Computational Intelligence"
+      },
+      {
         "id": "urn:ngm:class:computational-social-science",
         "label": "Computational Social Science"
+      },
+      {
+        "id": "urn:ngm:class:simulation",
+        "label": "Simulation"
       },
       {
         "id": "urn:ngm:class:machine-learning",
@@ -936,28 +906,28 @@
         "label": "Machine Learning"
       },
       {
-        "id": "urn:ngm:class:cognitive-architecture",
-        "label": "Cognitive Architecture"
+        "id": "urn:ngm:class:agent-action",
+        "label": "Agent Action"
       },
       {
-        "id": "urn:ngm:class:reinforcement-learning",
-        "label": "Reinforcement Learning"
+        "id": "urn:ngm:class:agent-contract-set",
+        "label": "Agent Contract Set"
       },
       {
-        "id": "urn:ngm:class:large-language-model",
-        "label": "Large Language Model"
+        "id": "urn:ngm:class:agent-identity",
+        "label": "Agent Identity"
       },
       {
-        "id": "urn:ngm:class:neural-network",
-        "label": "Neural Network"
+        "id": "urn:ngm:class:agent-identity-set",
+        "label": "Agent Identity Set"
       },
       {
-        "id": "urn:ngm:class:sensor-fusion",
-        "label": "Sensor Fusion"
+        "id": "urn:ngm:class:agent-intent",
+        "label": "Agent Intent"
       },
       {
-        "id": "urn:ngm:class:cyber-physical-systems",
-        "label": "Cyber-Physical System"
+        "id": "urn:ngm:class:agent-lifecycle-record",
+        "label": "Agent Lifecycle Record"
       }
     ]
   },
@@ -977,10 +947,6 @@
     {
       "slug": "agent2-agent-protocol",
       "label": "Agent2Agent Protocol"
-    },
-    {
-      "slug": "agent2-agent-protocol-google-2025",
-      "label": "Agent2Agent Protocol (Google 2025)"
     },
     {
       "slug": "agentic-ai",
@@ -1183,8 +1149,8 @@
       "label": "Microsoft Magentic-One Nov 2024"
     },
     {
-      "slug": "model-context-protocol-anthropic-2024",
-      "label": "Model Context Protocol (Anthropic 2024)"
+      "slug": "model-context-protocol",
+      "label": "Model Context Protocol"
     },
     {
       "slug": "multi-agent-system",
@@ -1221,10 +1187,6 @@
     {
       "slug": "owasp-llm-top-10-2025",
       "label": "OWASP LLM Top 10 (2025)"
-    },
-    {
-      "slug": "owasp-llm-top-10-2025",
-      "label": "OWASP LLM Top 10 2025"
     },
     {
       "slug": "perception-action-layer",
@@ -1383,10 +1345,6 @@
       "label": "WebDriver BiDi (W3C 2024)"
     },
     {
-      "slug": "web-driver-bi-di-w3-c-2024",
-      "label": "WebDriver BiDi W3C 2024"
-    },
-    {
       "slug": "web-navigation",
       "label": "Web Navigation"
     },
@@ -1439,7 +1397,7 @@
       "label": "Agentic Internet"
     },
     {
-      "slug": "agents",
+      "slug": "agent",
       "label": "Agents"
     },
     {
@@ -1479,10 +1437,6 @@
       "label": "Human Oversight"
     },
     {
-      "slug": "model-context-protocol",
-      "label": "Model Context Protocol"
-    },
-    {
       "slug": "multimodal-ai",
       "label": "Multimodal AI"
     },
@@ -1505,13 +1459,252 @@
       "label": "Accessibility Tree"
     },
     {
+      "slug": "chrome-devtools-protocol",
+      "label": "Chrome DevTools Protocol"
+    },
+    {
       "slug": "cortex-agent",
       "label": "Cortex Agent"
+    },
+    {
+      "slug": "static-inference-pipeline",
+      "label": "Static Inference Pipeline"
+    },
+    {
+      "slug": "webdriver-bidi",
+      "label": "WebDriver BiDi"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://docs.anthropic.com/en/docs/build-with-claude/computer-use"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2210.03629"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2310.11441"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2312.08914"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2401.01614"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/webdriver-bidi/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://developer.chrome.com/blog/webdriver-bidi-2023/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://deepmind.google/discover/blog/introducing-the-gemini-2-5-computer-use-model"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.microsoft.com/en-us/research/articles/magentic-one-a-generalist-multi-agent-system-for-solving-complex-tasks/"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://w3c.github.io/charter-drafts/2026/charter-wg-btt.html"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2207.01206"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2306.06070"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2307.13854"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2401.13649"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2401.13919"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.adept.ai/blog/act-1"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://osworld-v1.xlang.ai/"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://openai.com/index/computer-using-agent/"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://openai.com/index/introducing-operator/"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/google-gemini-updates-io-2025/"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://ai.google.dev/gemini-api/docs/changelog"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://ai.google.dev/gemini-api/docs/models/gemini-2.5-computer-use-preview-10-2025"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://aiwiki.ai/wiki/anthropic_computer_use"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://presenc.ai/research/osworld-computer-use-leaderboard-2026"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://osworld-v2.xlang.ai/"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2606.29537"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://aiweekly.co/editors-blog"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2504.12516"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://aiwiki.ai/wiki/ai_browser_agent"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://ppc.land/agentic-browser/"
+    },
+    {
+      "id": "32",
+      "rel": "reference",
+      "resource": "https://wetheflywheel.com/en/comparisons/comet-vs-gemini-in-chrome-vs-claude-in-chrome/"
+    },
+    {
+      "id": "33",
+      "rel": "reference",
+      "resource": "https://www.searchviu.com/en/guides/ai-browsers-compared/"
+    },
+    {
+      "id": "34",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2302.12173"
+    },
+    {
+      "id": "35",
+      "rel": "reference",
+      "resource": "https://brave.com/blog/comet-prompt-injection/"
+    },
+    {
+      "id": "36",
+      "rel": "reference",
+      "resource": "https://brave.com/blog/unseeable-prompt-injections/"
+    },
+    {
+      "id": "37",
+      "rel": "reference",
+      "resource": "https://techcrunch.com/2025/12/22/openai-says-ai-browsers-may-always-be-vulnerable-to-prompt-injection-attacks/"
+    },
+    {
+      "id": "38",
+      "rel": "reference",
+      "resource": "https://www.ncsc.gov.uk/blog-post/prompt-injection-is-not-sql-injection"
+    },
+    {
+      "id": "39",
+      "rel": "reference",
+      "resource": "https://claude.com/resources/articles/best-practices-for-computer-and-browser-use-with-claude"
+    },
+    {
+      "id": "40",
+      "rel": "reference",
+      "resource": "https://assets.claude.com/037f06850df7fbe871e206dad004c3db5fd50340.pdf"
+    },
+    {
+      "id": "41",
+      "rel": "standard",
+      "resource": "https://genai.owasp.org/top-10-for-agentic-applications-2026/"
+    },
+    {
+      "id": "42",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act"
+    },
+    {
+      "id": "43",
+      "rel": "reference",
+      "resource": "https://www.bakerbotts.com/thought-leadership/publications/2026/september/eu-ai-act-article-50-transparency-obligations-go-live"
+    },
+    {
+      "id": "44",
+      "rel": "reference",
+      "resource": "https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation"
+    },
+    {
+      "id": "45",
+      "rel": "reference",
+      "resource": "https://www.forbes.com/sites/janakirammsv/2026/08/19/agent2agent-joins-the-agentic-ai-foundation-alongside-mcp/"
+    }
+  ]
 }

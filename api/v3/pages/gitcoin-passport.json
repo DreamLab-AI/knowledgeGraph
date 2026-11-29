@@ -9,17 +9,17 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Gitcoin Passport is a decentralised identity aggregation and sybil-resistance protocol that collects verifiable credential stamps from diverse identity providers\u2014including Web2 social platforms, biometric services, on-chain activity records, and professional attestation networks\u2014into a composable trust score attesting to the humanness and uniqueness of a wallet address. The system is built on W3C Decentralised Identifier and Verifiable Credential standards, storing credentials on the Ceramic Network to maintain user sovereignty over personal data without centralised custody. Its primary use case is protecting quadratic funding rounds and other public-goods allocation mechanisms from sybil attacks, where a single actor creates many accounts to multiply their influence. The stamp-based, configurable-weight architecture allows applications to set their own scoring thresholds according to their specific risk tolerance, and the open API enables Gitcoin Passport to function as a composable trust primitive across the broader Web3 ecosystem.",
+  "definition": "Gitcoin Passport, rebranded Human Passport in 2025, is a proof-of-personhood and sybil-resistance service for Ethereum addresses. Users collect \"Stamps\", credentials issued by Web2 and Web3 identity providers, and the service sums their weights into a Unique Humanity Score. Applications such as grant rounds, airdrops and governance systems compare that score with a threshold, by default 20, to decide whether an address plausibly belongs to a unique human rather than a bot or one actor's many wallets.",
   "subClassOf": [
     {
-      "id": "urn:ngm:class:decentralized-identity-did",
-      "label": "Decentralized Identity (DID)"
+      "id": "urn:ngm:class:decentralised-identity",
+      "label": "Decentralised Identity"
     }
   ],
   "entityType": "Class",
@@ -34,10 +34,6 @@
       {
         "id": "urn:ngm:class:did-document",
         "label": "DID Document"
-      },
-      {
-        "id": "urn:ngm:class:trust-score-metric",
-        "label": "Trust Score"
       },
       {
         "id": "urn:ngm:class:trust-score-metric",
@@ -82,8 +78,8 @@
         "label": "Ethereum"
       },
       {
-        "id": "urn:ngm:class:w3-c-did-specification",
-        "label": "W3C DID Specification"
+        "id": "urn:ngm:class:w3-c-did",
+        "label": "W3C DID"
       }
     ],
     "implements": [
@@ -114,10 +110,6 @@
       {
         "id": "urn:ngm:class:federated-identity",
         "label": "Federated Identity"
-      },
-      {
-        "id": "urn:ngm:class:content-authenticity",
-        "label": "AI Content Authenticity"
       }
     ],
     "uses": [
@@ -136,10 +128,6 @@
       {
         "id": "urn:ngm:class:bright-id",
         "label": "BrightID"
-      },
-      {
-        "id": "urn:ngm:class:ens",
-        "label": "ENS (Ethereum Name Service)"
       }
     ],
     "supports": [],
@@ -166,6 +154,16 @@
     ]
   },
   "inferredSuperClasses": [
+    {
+      "id": "urn:ngm:class:digital-identity",
+      "label": "Digital Identity",
+      "slug": "digital-identity"
+    },
+    {
+      "id": "urn:ngm:class:identity",
+      "label": "Identity",
+      "slug": "identity"
+    },
     {
       "id": "urn:ngm:class:infra-security-and-identity",
       "label": "Security and Identity",
@@ -195,6 +193,10 @@
   "inheritedRelations": {
     "hasPart": [
       {
+        "id": "urn:ngm:class:credential-verification",
+        "label": "Credential Verification"
+      },
+      {
         "id": "urn:ngm:class:did-method",
         "label": "DID Method"
       },
@@ -207,30 +209,38 @@
         "label": "DID URI"
       },
       {
+        "id": "urn:ngm:class:didcomm",
+        "label": "DIDComm"
+      },
+      {
+        "id": "urn:ngm:class:digital-identity-wallet",
+        "label": "Digital Identity Wallet"
+      },
+      {
         "id": "urn:ngm:class:verifiable-data-registry",
         "label": "Verifiable Data Registry"
       },
       {
-        "id": "urn:ngm:class:access-control",
-        "label": "Access Control"
-      },
-      {
-        "id": "urn:ngm:class:authentication",
-        "label": "Authentication"
-      },
-      {
-        "id": "urn:ngm:class:cryptographic-protocol",
-        "label": "Cryptographic Protocol"
-      },
-      {
-        "id": "urn:ngm:class:cryptography",
-        "label": "Cryptography"
+        "id": "urn:ngm:class:decentralised-identifier",
+        "label": "Decentralised Identifier"
       }
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:cryptographic-keys",
-        "label": "Cryptographic Keys"
+        "id": "urn:ngm:class:cryptographic-key",
+        "label": "Cryptographic Key"
+      },
+      {
+        "id": "urn:ngm:class:cryptographic-key-management",
+        "label": "Cryptographic Key Management"
+      },
+      {
+        "id": "urn:ngm:class:cryptographic-signature",
+        "label": "Cryptographic Signature"
+      },
+      {
+        "id": "urn:ngm:class:did-method",
+        "label": "DID Method"
       },
       {
         "id": "urn:ngm:class:distributed-ledger",
@@ -241,27 +251,19 @@
         "label": "Public Key Infrastructure"
       },
       {
-        "id": "urn:ngm:class:data-centre",
-        "label": "Data Center"
+        "id": "urn:ngm:class:verifiable-data-registry",
+        "label": "Verifiable Data Registry"
       },
       {
-        "id": "urn:ngm:class:hardware",
-        "label": "Hardware"
-      },
-      {
-        "id": "urn:ngm:class:operating-system",
-        "label": "Operating System"
-      },
-      {
-        "id": "urn:ngm:class:computational-infrastructure",
-        "label": "Computational Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:neural-network",
-        "label": "Neural Network"
+        "id": "urn:ngm:class:credential-storage",
+        "label": "Credential Storage"
       }
     ],
     "enables": [
+      {
+        "id": "urn:ngm:class:cross-border-authentication",
+        "label": "Cross-Border Authentication"
+      },
       {
         "id": "urn:ngm:class:cross-domain-identity",
         "label": "Cross-Domain Identity"
@@ -271,41 +273,91 @@
         "label": "Decentralised Authentication"
       },
       {
+        "id": "urn:ngm:class:digital-identity",
+        "label": "Cross-Border Digital Identity"
+      },
+      {
+        "id": "urn:ngm:class:privacy-by-design",
+        "label": "Privacy By Design"
+      },
+      {
+        "id": "urn:ngm:class:privacy-preserving-authentication",
+        "label": "Privacy-Preserving Authentication"
+      },
+      {
         "id": "urn:ngm:class:privacy-preserving-identity",
         "label": "Privacy-Preserving Identity"
       },
       {
-        "id": "urn:ngm:class:verifiable-credentials",
-        "label": "Verifiable Credential"
-      },
-      {
-        "id": "urn:ngm:class:artificial-intelligence",
-        "label": "Artificial Intelligence"
-      },
+        "id": "urn:ngm:class:selective-disclosure",
+        "label": "Selective Disclosure"
+      }
+    ],
+    "dependsOn": [
       {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
       },
       {
-        "id": "urn:ngm:class:distributed-collaboration",
-        "label": "Distributed Collaboration"
-      },
-      {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
-      }
-    ],
-    "dependsOn": [
-      {
-        "id": "urn:ngm:class:blockchain-technology",
-        "label": "Blockchain Technology"
-      },
-      {
         "id": "urn:ngm:class:json-data-interchange-format-ld",
         "label": "JSON-LD"
+      },
+      {
+        "id": "urn:ngm:class:zero-knowledge-proof",
+        "label": "Zero-Knowledge Proof"
+      },
+      {
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
+      }
+    ],
+    "implements": [
+      {
+        "id": "urn:ngm:class:openid-for-verifiable-credentials",
+        "label": "OpenID for Verifiable Credentials"
+      },
+      {
+        "id": "urn:ngm:class:w-3-c-verifiable-credentials-data-model",
+        "label": "Verifiable Credentials Data Model"
+      },
+      {
+        "id": "urn:ngm:class:w3-c-did",
+        "label": "W3C DID"
+      },
+      {
+        "id": "urn:ngm:class:did-nostr-identity",
+        "label": "DID Nostr Identity"
+      },
+      {
+        "id": "urn:ngm:class:self-sovereign-identity",
+        "label": "Self Sovereign Identity"
+      },
+      {
+        "id": "urn:ngm:class:federated-identity",
+        "label": "Federated Identity"
       }
     ],
     "contrastsWith": [
+      {
+        "id": "urn:ngm:class:centralized-identity-provider",
+        "label": "Centralised Identity Provider"
+      },
+      {
+        "id": "urn:ngm:class:federated-identity",
+        "label": "Federated Identity"
+      },
+      {
+        "id": "urn:ngm:class:oauth",
+        "label": "OAuth"
+      },
+      {
+        "id": "urn:ngm:class:anonymity",
+        "label": "Anonymity"
+      },
+      {
+        "id": "urn:ngm:class:pseudonymity",
+        "label": "Pseudonymity"
+      },
       {
         "id": "urn:ngm:class:application-layer",
         "label": "Application Layer"
@@ -313,45 +365,81 @@
     ],
     "bridgesTo": [
       {
+        "id": "urn:ngm:class:access-control",
+        "label": "Access Control"
+      },
+      {
+        "id": "urn:ngm:class:agent-identity",
+        "label": "AI Agent Identity"
+      },
+      {
         "id": "urn:ngm:class:did-nostr-identity",
         "label": "DID Nostr Identity"
       },
       {
-        "id": "urn:ngm:class:data",
-        "label": "Data"
+        "id": "urn:ngm:class:iot-device-authentication",
+        "label": "IoT Device Authentication"
       },
       {
-        "id": "urn:ngm:class:governance",
-        "label": "Governance"
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       },
+      {
+        "id": "urn:ngm:class:web3",
+        "label": "Web3"
+      },
+      {
+        "id": "urn:ngm:class:spatial-computing",
+        "label": "Spatial Computing"
+      },
+      {
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
+      }
+    ],
+    "uses": [
       {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
       },
       {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
+        "id": "urn:ngm:class:cryptographic-key",
+        "label": "Cryptographic Key"
       },
       {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
+        "id": "urn:ngm:class:did-document",
+        "label": "DID Document"
       },
       {
-        "id": "urn:ngm:class:telecollaboration",
-        "label": "Telecollaboration"
-      }
-    ],
-    "uses": [
-      {
-        "id": "urn:ngm:class:cryptographic-primitive",
-        "label": "Cryptographic Primitive"
+        "id": "urn:ngm:class:digital-identity-wallet",
+        "label": "Digital Identity Wallet"
       },
       {
-        "id": "urn:ngm:class:digital-certificate",
-        "label": "Digital Certificate"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
+      },
+      {
+        "id": "urn:ngm:class:public-key-cryptography",
+        "label": "Public Key Cryptography"
+      },
+      {
+        "id": "urn:ngm:class:public-key-infrastructure",
+        "label": "Public Key Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:verifiable-credentials",
+        "label": "Verifiable Credential"
       }
     ],
     "supports": [
+      {
+        "id": "urn:ngm:class:data-privacy",
+        "label": "Data Privacy"
+      },
+      {
+        "id": "urn:ngm:class:metaverse",
+        "label": "Metaverse"
+      },
       {
         "id": "urn:ngm:class:fault-tolerance",
         "label": "Fault Tolerance"
@@ -367,56 +455,80 @@
     ],
     "standardizedBy": [
       {
+        "id": "urn:ngm:class:open-id-foundation",
+        "label": "OpenID Foundation"
+      },
+      {
+        "id": "urn:ngm:class:world-wide-web-consortium",
+        "label": "World Wide Web Consortium"
+      },
+      {
+        "id": "urn:ngm:class:w-3-c-verifiable-credentials-data-model",
+        "label": "W3C Verifiable Credentials Data Model"
+      },
+      {
+        "id": "urn:ngm:class:w3-c-did",
+        "label": "W3C DID"
+      },
+      {
+        "id": "urn:ngm:class:verifiable-credentials",
+        "label": "Verifiable Credential"
+      },
+      {
         "id": "urn:ngm:class:iso-iec",
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
       {
-        "id": "urn:ngm:class:identity-management-system",
-        "label": "Identity Management System"
+        "id": "urn:ngm:class:identity-management",
+        "label": "Identity Management"
       },
       {
-        "id": "urn:ngm:class:self-sovereign-identity-ssi",
-        "label": "Self-Sovereign Identity (SSI)"
+        "id": "urn:ngm:class:self-sovereign-identity",
+        "label": "Self Sovereign Identity"
+      },
+      {
+        "id": "urn:ngm:class:identity-and-access-management",
+        "label": "Identity and Access Management"
       }
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:confidential-computing",
-        "label": "Confidential Computing"
+        "id": "urn:ngm:class:access-control",
+        "label": "Access Control"
       },
       {
-        "id": "urn:ngm:class:public-key-cryptography",
-        "label": "Public-Key Cryptography"
+        "id": "urn:ngm:class:credential-schema",
+        "label": "Credential Schema"
       },
       {
-        "id": "urn:ngm:class:zero-knowledge-proof",
-        "label": "Zero-Knowledge Proof"
+        "id": "urn:ngm:class:data-sovereignty",
+        "label": "Data Sovereignty"
       },
       {
-        "id": "urn:ngm:class:devops",
-        "label": "DevOps"
+        "id": "urn:ngm:class:federated-identity",
+        "label": "Federated Identity"
       },
       {
-        "id": "urn:ngm:class:edge-computing",
-        "label": "Edge Computing"
+        "id": "urn:ngm:class:infra-security-and-identity",
+        "label": "Security and Identity"
       },
       {
-        "id": "urn:ngm:class:microservices",
-        "label": "Microservices"
+        "id": "urn:ngm:class:oauth-2-0",
+        "label": "OAuth 2.0"
       },
       {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
+        "id": "urn:ngm:class:supply-chain-provenance",
+        "label": "Supply Chain Provenance"
       },
       {
-        "id": "urn:ngm:class:ai-technique",
-        "label": "AI Technique"
+        "id": "urn:ngm:class:trust-framework",
+        "label": "Trust Framework"
       }
     ]
   },
@@ -455,5 +567,92 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://support.passport.human.tech/stamps/stamp-weights"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://docs.passport.human.tech/building-with-passport/stamps/major-concepts/credential-map-and-weights"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://docs.passport.gitcoin.co/building-with-passport/major-concepts/scoring-mechanisms"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://support.passport.human.tech/using-passport/scoring-20"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://docs.passport.human.tech/building-with-passport/stamps/passport-api/data-dictionary"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://gov.gitcoin.co/t/lessons-learned-a-look-at-gitcoin-allo-alpha-rounds-and-the-path-forward-with-gitcoin-passport/13011"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://docs.passport.human.tech/building-with-passport/stamps/passport-api/introduction"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://docs.passport.xyz/building-with-passport/stamps/passport-api-v1/api-reference"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://docs.passport.human.tech/building-with-passport/stamps/passport-api/migrate"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://docs.passport.human.tech/building-with-passport/stamps/smart-contracts/contract-reference"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://gov.gitcoin.co/t/passport-scoring-as-a-service/12419"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://passport.human.tech/blog/holonym-foundation-acquires-gitcoin-passport-and-launches-human-tech"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://wallet.human.tech/blog/from-gitcoin-passport-to-human-passport-we-re-now-part-of-human-tech"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://cointelegraph.com/news/zk-identity-holonym-acquire-gitcoin-passport-10-million"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.coindesk.com/business/2025/02/10/digital-identity-startup-holonym-acquires-gitcoin-passport"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://passport.human.tech/blog/holonym-foundation-2025-wrapped"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://support.passport.human.tech/humn-points-program/score-20-start-collecting"
+    }
+  ]
 }

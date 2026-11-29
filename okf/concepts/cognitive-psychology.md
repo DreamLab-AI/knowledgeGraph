@@ -3,8 +3,8 @@ okf_version: "0.2"
 type: Class
 title: Cognitive Psychology
 resource: urn:ngm:class:cognitive-psychology
-domain: ai
-description: Cognitive psychology is the scientific discipline that investigates the internal mental processes underlying intelligent behaviour, including perception, attention, memory, language, problem-solving, reasoning, and decision-making, treating the mind as an information-processing system and using controlled experiments, computational models, and neuroimaging to reveal its representations and operati
+domain: artificial-intelligence
+description: Cognitive psychology is the branch of [[Psychology]] that studies internal mental processes such as perception, attention, memory, language, reasoning and decision-making. It treats the mind as a system that acquires, represents and transforms information, and tests theories of that system through controlled behavioural experiments, computational models and, increasingly, brain imaging. It arose i
 maturity: established
 quality: 0.88
 is-a:
@@ -33,7 +33,6 @@ enables:
   - urn:ngm:class:intelligent-tutoring-system
   - urn:ngm:class:behavioural-economics
   - urn:ngm:class:user-experience-design
-  - urn:ngm:class:intelligent-tutoring-system
   - urn:ngm:class:cognitive-rehabilitation
   - urn:ngm:class:clinical-assessment
 dependsOn:
@@ -54,10 +53,8 @@ uses:
   - urn:ngm:class:neuroimaging
   - urn:ngm:class:psychophysics
   - urn:ngm:class:reaction-time
-  - urn:ngm:class:reaction-time-methods
   - urn:ngm:class:signal-detection-theory
   - urn:ngm:class:eye-tracking
-  - urn:ngm:class:dual-task-paradigm
 supports:
   - urn:ngm:class:artificial-intelligence
   - urn:ngm:class:natural-language-processing
@@ -78,11 +75,11 @@ relatedTo:
   - urn:ngm:class:computational-linguistics
   - urn:ngm:class:large-language-model
   - urn:ngm:class:cognitive-ai
-  - urn:ngm:class:knowledge-graphs
+  - urn:ngm:class:knowledge-graph
   - urn:ngm:class:information-theory
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:00:00Z"}
 ---
 
 # Cognitive Psychology
 
-Cognitive psychology is the scientific discipline that investigates the internal mental processes underlying intelligent behaviour, including perception, attention, memory, language, problem-solving, reasoning, and decision-making, treating the mind as an information-processing system and using controlled experiments, computational models, and neuroimaging to reveal its representations and operations.
+Cognitive psychology is the branch of [[Psychology]] that studies internal mental processes such as perception, attention, memory, language, reasoning and decision-making. It treats the mind as a system that acquires, represents and transforms information, and tests theories of that system through controlled behavioural experiments, computational models and, increasingly, brain imaging. It arose in the 1950s as an alternative to behaviourism.

@@ -4,7 +4,7 @@ type: Class
 title: AI Video
 resource: urn:ngm:class:ai-video
 domain: artificial-intelligence
-description: AI Video, alternatively termed generative video, neural video synthesis, text-to-video (T2V), and image-to-video (I2V), denotes the class of deep generative models and engineering systems that synthesise temporally-coherent moving imagery conditioned on natural-language prompts, reference images,...
+description: "AI Video is the class of deep generative models and systems that synthesise temporally coherent moving imagery from text prompts, reference images or existing footage. Most current systems are latent diffusion models with transformer backbones: a video compression network encodes clips into a spatially and temporally compressed latent, which is split into spacetime patches; a diffusion transformer"
 maturity: established
 quality: 0.52
 is-a:
@@ -41,7 +41,7 @@ enables:
   - urn:ngm:class:deepfakes
 dependsOn:
   - urn:ngm:class:diffusion-model
-  - urn:ngm:class:transformer
+  - urn:ngm:class:transformer-architecture
   - urn:ngm:class:variational-autoencoder
   - urn:ngm:class:clip
   - urn:ngm:class:optical-flow
@@ -51,9 +51,7 @@ implements:
   - urn:ngm:class:classifier-free-guidance
   - urn:ngm:class:latent-diffusion
   - urn:ngm:class:rectified-flow
-  - urn:ngm:class:latent-diffusion
   - urn:ngm:class:spacetime-patch-tokenisation
-  - urn:ngm:class:rectified-flow
   - urn:ngm:class:score-based-generative-modelling
 contrastsWith:
   - urn:ngm:class:sora
@@ -71,8 +69,6 @@ uses:
   - urn:ngm:class:low-rank-adaptation
   - urn:ngm:class:cross-attention
   - urn:ngm:class:self-attention
-  - urn:ngm:class:variational-autoencoder
-  - urn:ngm:class:lora-adapter
 supports:
   - urn:ngm:class:accessibility-captioning
   - urn:ngm:class:advertising
@@ -81,7 +77,6 @@ supports:
   - urn:ngm:class:film-pre-visualisation
   - urn:ngm:class:corporate-training-video
   - urn:ngm:class:video-game-cinematic
-  - urn:ngm:class:social-media-platform-infrastructure
   - urn:ngm:class:video-dubbing
 standardizedBy:
   - urn:ngm:class:c2-pa
@@ -93,16 +88,14 @@ standardizedBy:
   - urn:ngm:class:fvd
 relatedTo:
   - urn:ngm:class:diffusion-model
-  - urn:ngm:class:synthetic-media
   - urn:ngm:class:world-model
   - urn:ngm:class:computer-vision
   - urn:ngm:class:digital-twin
-  - urn:ngm:class:generative-adversarial-networks
-  - urn:ngm:class:generative-ai
+  - urn:ngm:class:generative-adversarial-network
   - urn:ngm:class:stable-diffusion
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # AI Video
 
-AI Video, alternatively termed generative video, neural video synthesis, text-to-video (T2V), and image-to-video (I2V), denotes the class of deep generative models and engineering systems that synthesise temporally-coherent moving imagery conditioned on natural-language prompts, reference images,...
+AI Video is the class of deep generative models and systems that synthesise temporally coherent moving imagery from text prompts, reference images or existing footage. Most current systems are latent diffusion models with transformer backbones: a video compression network encodes clips into a spatially and temporally compressed latent, which is split into spacetime patches; a diffusion transformer denoises these patches under text conditioning; and a decoder maps the result back to pixel-space frames.

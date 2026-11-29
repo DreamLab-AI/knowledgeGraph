@@ -4,18 +4,18 @@
   "slug": "customer-experience-management",
   "public": true,
   "classIri": "urn:ngm:class:customer-experience-management",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Customer Experience Management (CEM or CXM) is the systematic discipline of designing, orchestrating, measuring, and continuously improving every interaction a customer has with an organisation across the full lifecycle \u2014 from initial brand awareness through purchase, onboarding, ongoing service, and eventual advocacy or churn. It encompasses the tools, processes, data infrastructure, and organisational culture required to engineer experience quality at scale, relying on journey mapping to document touchpoint sequences, voice-of-customer programmes to capture perception signals, omnichannel platforms to unify channel delivery, and analytics engines to translate interaction data into actionable improvement priorities.",
+  "definition": "Customer Experience Management (CEM or CXM) is the discipline and software category concerned with designing, delivering, measuring and improving every interaction a customer has with an organisation, from first awareness through purchase, service and renewal or churn. It combines journey design, feedback programmes, behavioural data, channel orchestration and, increasingly, machine learning and AI agents. It differs from customer relationship management, which records the relationship, in that it targets the perceived quality of the interaction itself.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:enterprise-software-platform",
@@ -288,10 +288,6 @@
         "label": "Data Governance"
       },
       {
-        "id": "urn:ngm:class:user-experience",
-        "label": "User Experience"
-      },
-      {
         "id": "urn:ngm:class:service-blueprint",
         "label": "Service Blueprint"
       },
@@ -434,8 +430,8 @@
         "label": "User Engagement"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",
@@ -450,8 +446,8 @@
         "label": "API Gateway"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       }
     ],
     "dependsOn": [
@@ -534,8 +530,8 @@
         "label": "Journey Mapping"
       },
       {
-        "id": "urn:ngm:class:personas",
-        "label": "Personas"
+        "id": "urn:ngm:class:persona",
+        "label": "Persona"
       },
       {
         "id": "urn:ngm:class:computer-vision",
@@ -839,5 +835,72 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://hbr.org/1998/07/welcome-to-the-experience-economy"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1509/jmkg.73.3.052"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://hbr.org/2003/12/the-one-number-you-need-to-grow"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://hbr.org/2010/07/stop-trying-to-delight-your-customers"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1509/jm.15.0420"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/j.jretai.2015.02.005"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.cmswire.com/customer-experience/salesforce-acquires-fin/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.qualtrics.com/news/qualtrics-acquires-press-ganey-forsta/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://cxm.world/customer-experience/customer-experience-news-roundup-august-28-2026"
+    },
+    {
+      "id": "10",
+      "rel": "standard",
+      "resource": "https://www.fca.org.uk/publications/policy-statements/ps22-9-new-consumer-duty"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://www.legislation.gov.uk/ukpga/2025/18/part/5/chapter/1/crossheading/automated-decisionmaking"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/automated-decision-making/"
+    },
+    {
+      "id": "13",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/navigating-ai-act"
+    }
+  ]
 }

@@ -16,10 +16,10 @@ requires:
 enables:
   - urn:ngm:class:named-entity-recognition
   - urn:ngm:class:natural-language-processing
-  - urn:ngm:class:speech-recognition
+  - urn:ngm:class:automatic-speech-recognition
 contrastsWith:
   - urn:ngm:class:recurrent-neural-network
-  - urn:ngm:class:transformer
+  - urn:ngm:class:transformer-architecture
   - urn:ngm:class:convolutional-neural-network
 uses:
   - urn:ngm:class:deep-learning

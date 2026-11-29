@@ -8,7 +8,7 @@ description: A permissionless, decentralised distributed ledger network in which
 maturity: emerging
 quality: 0
 is-a:
-  - urn:ngm:class:distributed-ledger-technology
+  - urn:ngm:class:distributed-ledger
 hasPart:
   - urn:ngm:class:consensus-mechanism
   - urn:ngm:class:smart-contract
@@ -24,7 +24,7 @@ enables:
   - urn:ngm:class:immutability
   - urn:ngm:class:cryptocurrency
   - urn:ngm:class:decentralised-finance
-  - urn:ngm:class:non-fungible-token
+  - urn:ngm:class:nft
   - urn:ngm:class:decentralised-autonomous-organisation
 contrastsWith:
   - urn:ngm:class:permissioned-blockchain
@@ -40,9 +40,8 @@ supports:
   - urn:ngm:class:user-sovereignty
   - urn:ngm:class:blockchain-governance
 relatedTo:
-  - urn:ngm:class:distributed-ledger-technology
   - urn:ngm:class:layer-2-scaling
-  - urn:ngm:class:cross-chain-interoperability
+  - urn:ngm:class:blockchain-interoperability
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

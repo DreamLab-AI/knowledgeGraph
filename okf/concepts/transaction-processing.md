@@ -13,7 +13,7 @@ requires:
   - urn:ngm:class:consensus-mechanism
   - urn:ngm:class:smart-contract
 enables:
-  - urn:ngm:class:transaction-finality
+  - urn:ngm:class:finality
   - urn:ngm:class:decentralised-finance
   - urn:ngm:class:payment-system
 bridgesTo:

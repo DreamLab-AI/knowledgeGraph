@@ -29,7 +29,6 @@ uses:
 partOf:
   - urn:ngm:class:digital-identity
 relatedTo:
-  - urn:ngm:class:digital-identity
   - urn:ngm:class:self-sovereign-identity
   - urn:ngm:class:biometric-authentication
   - urn:ngm:class:zero-knowledge-proof

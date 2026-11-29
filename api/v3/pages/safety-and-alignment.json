@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "AI safety and alignment is the interdisciplinary research programme and engineering practice concerned with ensuring that artificial intelligence systems \u2014 particularly large language models and future general AI \u2014 behave in accordance with human intentions, values, and oversight mechanisms acros...",
+  "definition": "Safety and alignment is the research field and engineering practice concerned with making advanced artificial intelligence systems, above all large language models and the agents built on them, behave as their developers and users intend and remain open to human oversight and correction. It combines technical work on training objectives, interpretability and evaluation with institutional measures such as scaling policies, regulation and international coordination.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-governance-and-ethics",
@@ -94,7 +94,7 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:evaluation-benchmarks-and-leaderboards",
+        "id": "urn:ngm:class:benchmark-evaluation",
         "label": "Evaluation Benchmarks"
       },
       {
@@ -112,18 +112,6 @@
       {
         "id": "urn:ngm:class:reward-model",
         "label": "Reward Model"
-      },
-      {
-        "id": "urn:ngm:class:evaluation-benchmarks-and-leaderboards",
-        "label": "Evaluation Benchmarks"
-      },
-      {
-        "id": "urn:ngm:class:interpretability",
-        "label": "Interpretability Tools"
-      },
-      {
-        "id": "urn:ngm:class:governance-frameworks",
-        "label": "Governance Frameworks"
       }
     ],
     "enables": [
@@ -136,8 +124,8 @@
         "label": "Safe AI Deployment"
       },
       {
-        "id": "urn:ngm:class:trustworthy-ai-systems",
-        "label": "Trustworthy AI Systems"
+        "id": "urn:ngm:class:trustworthy-ai",
+        "label": "Trustworthy AI"
       },
       {
         "id": "urn:ngm:class:human-oversight",
@@ -198,14 +186,6 @@
       {
         "id": "urn:ngm:class:debate-protocol",
         "label": "Debate Protocol"
-      },
-      {
-        "id": "urn:ngm:class:mechanistic-interpretability",
-        "label": "Mechanistic Circuits Analysis"
-      },
-      {
-        "id": "urn:ngm:class:red-teaming",
-        "label": "Adversarial Red Teaming"
       }
     ],
     "contrastsWith": [
@@ -281,8 +261,8 @@
         "label": "Bletchley Declaration"
       },
       {
-        "id": "urn:ngm:class:iso-42001",
-        "label": "ISO 42001"
+        "id": "urn:ngm:class:iso-iec-42001",
+        "label": "ISO IEC 42001"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -300,16 +280,16 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:agents",
-        "label": "Agents"
+        "id": "urn:ngm:class:agent",
+        "label": "Agent"
       },
       {
         "id": "urn:ngm:class:ai-liability",
         "label": "AI Liability"
       },
       {
-        "id": "urn:ngm:class:ai-risks",
-        "label": "AI Risks"
+        "id": "urn:ngm:class:ai-risk",
+        "label": "AI Risk"
       },
       {
         "id": "urn:ngm:class:constitutional-ai-training-methodology-language-model-family",
@@ -387,10 +367,6 @@
         "label": "AI Ethics"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
-      },
-      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
       },
@@ -409,6 +385,10 @@
       {
         "id": "urn:ngm:class:algorithmic-accountability",
         "label": "Algorithmic Accountability"
+      },
+      {
+        "id": "urn:ngm:class:algorithmic-bias",
+        "label": "Algorithmic Bias"
       }
     ],
     "requires": [
@@ -459,12 +439,12 @@
         "label": "Responsible AI"
       },
       {
-        "id": "urn:ngm:class:trustworthy-ai",
-        "label": "Trustworthy AI"
-      },
-      {
         "id": "urn:ngm:class:human-centered-ai",
         "label": "Human-Centered AI"
+      },
+      {
+        "id": "urn:ngm:class:adaptive-npcs",
+        "label": "Adaptive NPCs"
       },
       {
         "id": "urn:ngm:class:autonomous-system",
@@ -475,8 +455,8 @@
         "label": "Computer Vision"
       },
       {
-        "id": "urn:ngm:class:deep-learning",
-        "label": "Deep Learning"
+        "id": "urn:ngm:class:content-generation",
+        "label": "Content Generation"
       }
     ],
     "dependsOn": [
@@ -561,8 +541,8 @@
         "label": "Algorithmic Bias"
       },
       {
-        "id": "urn:ngm:class:artificial-superintelligence-theory",
-        "label": "Artificial Superintelligence Theory"
+        "id": "urn:ngm:class:superintelligence",
+        "label": "Superintelligence"
       },
       {
         "id": "urn:ngm:class:surveillance-capitalism",
@@ -595,8 +575,8 @@
         "label": "Smart Contract"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:data-governance",
@@ -611,8 +591,8 @@
         "label": "Association Rule Learning"
       },
       {
-        "id": "urn:ngm:class:geospatial-feature-extraction",
-        "label": "Geospatial Feature Extraction"
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
       }
     ],
     "uses": [
@@ -629,8 +609,8 @@
         "label": "Reinforcement Learning from Human Feedback"
       },
       {
-        "id": "urn:ngm:class:algorithmic-impact-assessment",
-        "label": "Algorithmic Impact Assessment"
+        "id": "urn:ngm:class:ai-impact-assessment",
+        "label": "AI Impact Assessment"
       },
       {
         "id": "urn:ngm:class:bias-mitigation-techniques",
@@ -685,10 +665,6 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:iso-iec-42001",
-        "label": "ISO IEC 42001"
-      },
-      {
         "id": "urn:ngm:class:ai-policy",
         "label": "AI Regulatory Policy"
       },
@@ -697,8 +673,8 @@
         "label": "Compliance Framework"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:oecd-ai-principles",
@@ -715,6 +691,10 @@
       {
         "id": "urn:ngm:class:iso-iec-38500",
         "label": "ISO-IEC 38500"
+      },
+      {
+        "id": "urn:ngm:class:itil",
+        "label": "ITIL"
       }
     ],
     "partOf": [
@@ -737,8 +717,8 @@
         "label": "AI Governance Framework"
       },
       {
-        "id": "urn:ngm:class:ai-transparency-framework",
-        "label": "Ai Transparency Framework"
+        "id": "urn:ngm:class:transparency",
+        "label": "Transparency"
       },
       {
         "id": "urn:ngm:class:ai-regulation",
@@ -844,8 +824,8 @@
       "label": "Interpretability Tools"
     },
     {
-      "slug": "iso-42001",
-      "label": "ISO 42001"
+      "slug": "iso-iec-42001",
+      "label": "ISO IEC 42001"
     },
     {
       "slug": "machine-learning-domain",
@@ -904,8 +884,8 @@
       "label": "Sparse Autoencoders"
     },
     {
-      "slug": "trustworthy-ai-systems",
-      "label": "Trustworthy AI Systems"
+      "slug": "trustworthy-ai",
+      "label": "Trustworthy AI"
     },
     {
       "slug": "uk-aisi-evaluation-protocols",
@@ -920,7 +900,7 @@
       "label": "Weak-to-Strong Generalisation"
     },
     {
-      "slug": "agents",
+      "slug": "agent",
       "label": "Agents"
     },
     {
@@ -1004,10 +984,6 @@
       "label": "Reinforcement Learning"
     },
     {
-      "slug": "reinforcement-learning-from-human-feedback",
-      "label": "Reinforcement Learning from Human Feedback"
-    },
-    {
       "slug": "reward-model",
       "label": "Reward Model"
     }
@@ -1054,5 +1030,212 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1606.06565"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://global.oup.com/academic/product/superintelligence-9780199678112"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1906.01820"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2105.14111"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1706.03741"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2203.02155"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2212.09251"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2305.18290"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2212.08073"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.anthropic.com/news/claudes-constitution"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1805.00899"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1810.08575"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2312.09390"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://transformer-circuits.pub/2021/framework/index.html"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://transformer-circuits.pub/2022/toy_model/index.html"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://transformer-circuits.pub/2024/scaling-monosemanticity/index.html"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2210.13382"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2202.05262"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2209.07858"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2202.03286"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.anthropic.com/research/many-shot-jailbreaking"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2501.18837"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2312.06674"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2412.04984"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://www.anthropic.com/research/alignment-faking"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2509.15541"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://www.anthropic.com/news/activating-asl3-protections"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://www.anthropic.com/responsible-scaling-policy"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://www.openai.com/index/updating-our-preparedness-framework/"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/organisations/ai-safety-institute"
+    },
+    {
+      "id": "31",
+      "rel": "standard",
+      "resource": "https://www.gov.uk/government/publications/ai-safety-summit-2023-the-bletchley-declaration"
+    },
+    {
+      "id": "32",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/publications/seoul-ai-summit-2024"
+    },
+    {
+      "id": "33",
+      "rel": "reference",
+      "resource": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2231208"
+    },
+    {
+      "id": "34",
+      "rel": "reference",
+      "resource": "https://internationalaisafetyreport.org/publication/international-ai-safety-report-2026"
+    },
+    {
+      "id": "35",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "36",
+      "rel": "standard",
+      "resource": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/eu-ai-act-implementation-timeline"
+    },
+    {
+      "id": "37",
+      "rel": "standard",
+      "resource": "https://www.europarl.europa.eu/legislative-train/theme-a-new-plan-for-europe-s-sustainable-prosperity-and-competitiveness/file-digital-omnibus-on-ai"
+    },
+    {
+      "id": "38",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/navigating-ai-act"
+    },
+    {
+      "id": "39",
+      "rel": "standard",
+      "resource": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB53"
+    },
+    {
+      "id": "40",
+      "rel": "reference",
+      "resource": "https://www.governor.ny.gov/news/governor-hochul-signs-nation-leading-legislation-require-ai-frameworks-ai-frontier-models"
+    },
+    {
+      "id": "41",
+      "rel": "reference",
+      "resource": "https://aiimpacts.org/wp-content/uploads/2023/04/Thousands_of_AI_authors_on_the_future_of_AI.pdf"
+    }
+  ]
 }

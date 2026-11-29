@@ -93,8 +93,8 @@
         "label": "Container Orchestration"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:platform-layer",
@@ -225,10 +225,6 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:ai-inference-infrastructure",
-        "label": "AI Inference Infrastructure"
-      },
-      {
         "id": "urn:ngm:class:foundation-model",
         "label": "Foundation Model"
       },
@@ -255,6 +251,10 @@
       {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
+      },
+      {
+        "id": "urn:ngm:class:robotics",
+        "label": "Robotics"
       }
     ],
     "uses": [
@@ -273,6 +273,10 @@
       {
         "id": "urn:ngm:class:version-control",
         "label": "Version Control"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -327,8 +331,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [

@@ -4,7 +4,7 @@ type: Class
 title: Verifiable Credential
 resource: urn:ngm:class:verifiable-credentials
 domain: blockchain
-description: Cryptographically secured, tamper-evident digital credentials standardised by the W3C Verifiable Credentials Data Model v2.0 (May 2025 REC) that encode machine-verifiable claims about subjects — enabling a holder/issuer/verifier triangle in which issuers sign claims with DIDs, holders selectively...
+description: A Verifiable Credential is a tamper-evident digital credential in which an issuer makes a set of claims about a subject and secures them with a cryptographic proof, so that a verifier can check who issued the claims and that they have not been altered. The W3C Verifiable Credentials Data Model v2.0 (Recommendation, 15 May 2025) defines it within a three-party ecosystem of issuers, holders and veri
 maturity: established
 quality: 0.52
 is-a:
@@ -20,23 +20,22 @@ hasPart:
   - urn:ngm:class:credential-status
   - urn:ngm:class:credential-subject
   - urn:ngm:class:verifiable-presentation
-  - urn:ngm:class:verifiable-credentials
   - urn:ngm:class:proof-method
   - urn:ngm:class:cryptographic-proof
   - urn:ngm:class:claim
   - urn:ngm:class:issuer-signature
   - urn:ngm:class:credential-metadata
+  - urn:ngm:class:holder-binding
 requires:
   - urn:ngm:class:decentralised-identifier
   - urn:ngm:class:did-document
   - urn:ngm:class:cryptography-security-and-privacy
   - urn:ngm:class:digital-signature
   - urn:ngm:class:trust-framework
-  - urn:ngm:class:decentralised-identifier
   - urn:ngm:class:digital-identity-wallet
-  - urn:ngm:class:decentralized-identity-did
+  - urn:ngm:class:decentralised-identity
   - urn:ngm:class:public-key-infrastructure
-  - urn:ngm:class:digital-identity-wallet
+  - urn:ngm:class:cryptographic-key-management
 enables:
   - urn:ngm:class:offline-verification
   - urn:ngm:class:privacy-preserving-identity
@@ -60,7 +59,6 @@ implements:
   - urn:ngm:class:iso-iec-18013-5-m-dl
   - urn:ngm:class:open-id4-vc
   - urn:ngm:class:sd-jwt
-  - urn:ngm:class:iso-iec-18013-5-m-dl
 contrastsWith:
   - urn:ngm:class:x-509-certificate
   - urn:ngm:class:saml-assertion
@@ -84,25 +82,25 @@ supports:
   - urn:ngm:class:aml-kyc-compliance
   - urn:ngm:class:digital-identity-wallet
   - urn:ngm:class:healthcare-data-interoperability
+  - urn:ngm:class:supply-chain-provenance
 standardizedBy:
   - urn:ngm:class:eidas-regulation
   - urn:ngm:class:ietf
   - urn:ngm:class:iso
   - urn:ngm:class:open-id-foundation
   - urn:ngm:class:world-wide-web-consortium
-  - urn:ngm:class:eidas-regulation
 partOf:
-  - urn:ngm:class:self-sovereign-identity-ssi
+  - urn:ngm:class:self-sovereign-identity
   - urn:ngm:class:trust-infrastructure
 relatedTo:
-  - urn:ngm:class:access-control-system
+  - urn:ngm:class:access-control
   - urn:ngm:class:blockchain-network
   - urn:ngm:class:digital-signature
   - urn:ngm:class:distributed-ledger
   - urn:ngm:class:hash-function
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Verifiable Credential
 
-Cryptographically secured, tamper-evident digital credentials standardised by the W3C Verifiable Credentials Data Model v2.0 (May 2025 REC) that encode machine-verifiable claims about subjects — enabling a holder/issuer/verifier triangle in which issuers sign claims with DIDs, holders selectively...
+A Verifiable Credential is a tamper-evident digital credential in which an issuer makes a set of claims about a subject and secures them with a cryptographic proof, so that a verifier can check who issued the claims and that they have not been altered. The W3C Verifiable Credentials Data Model v2.0 (Recommendation, 15 May 2025) defines it within a three-party ecosystem of issuers, holders and verifiers, and it can be secured by several mechanisms, including Data Integrity proofs and JOSE/COSE envelopes such as SD-JWT.

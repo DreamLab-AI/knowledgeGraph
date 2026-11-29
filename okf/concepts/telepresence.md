@@ -17,13 +17,13 @@ hasPart:
   - urn:ngm:class:video-conferencing
   - urn:ngm:class:robotic-telepresence
   - urn:ngm:class:haptic-feedback-telepresence
-  - urn:ngm:class:teleoperation-systems
+  - urn:ngm:class:teleoperation
   - urn:ngm:class:social-presence
   - urn:ngm:class:spatial-presence
   - urn:ngm:class:presence
   - urn:ngm:class:immersive-communication
 requires:
-  - urn:ngm:class:low-latency-networking
+  - urn:ngm:class:low-latency-network
   - urn:ngm:class:real-time-communication
   - urn:ngm:class:display-technology
 enables:
@@ -35,14 +35,12 @@ dependsOn:
   - urn:ngm:class:5-g-network
   - urn:ngm:class:edge-computing
   - urn:ngm:class:web-rtc
-  - urn:ngm:class:5-g-network
 contrastsWith:
   - urn:ngm:class:co-location
   - urn:ngm:class:asynchronous-communication
 bridgesTo:
   - urn:ngm:class:robotic-system
   - urn:ngm:class:metaverse
-  - urn:ngm:class:robotic-system
   - urn:ngm:class:metaverse-telepresence-bridge
 uses:
   - urn:ngm:class:virtual-reality

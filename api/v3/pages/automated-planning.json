@@ -4,7 +4,7 @@
   "slug": "automated-planning",
   "public": true,
   "classIri": "urn:ngm:class:automated-planning",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
@@ -145,10 +145,6 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:planning-and-scheduling",
-        "label": "Scheduling"
-      },
-      {
         "id": "urn:ngm:class:temporal-reasoning",
         "label": "Temporal Reasoning"
       },
@@ -211,8 +207,8 @@
         "label": "Constraint Satisfaction"
       },
       {
-        "id": "urn:ngm:class:search-algorithms",
-        "label": "Search Algorithms"
+        "id": "urn:ngm:class:search-algorithm",
+        "label": "Search Algorithm"
       },
       {
         "id": "urn:ngm:class:computational-infrastructure",
@@ -329,7 +325,7 @@
         "label": "Heuristic Search"
       },
       {
-        "id": "urn:ngm:class:multi-agent-systems",
+        "id": "urn:ngm:class:multi-agent-system",
         "label": "Multi-Agent Systems"
       },
       {
@@ -382,6 +378,10 @@
       "label": "Algorithmic Framework"
     },
     {
+      "slug": "answer-set-programming",
+      "label": "Answer Set Programming"
+    },
+    {
       "slug": "automated-reasoning",
       "label": "Automated Reasoning"
     },
@@ -412,6 +412,10 @@
     {
       "slug": "reactive-planning",
       "label": "Reactive Planning"
+    },
+    {
+      "slug": "sequential-decision-making",
+      "label": "Sequential Decision Making"
     },
     {
       "slug": "state-space-search",

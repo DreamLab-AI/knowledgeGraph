@@ -33,8 +33,7 @@ bridgesTo:
   - urn:ngm:class:equity-vesting
 uses:
   - urn:ngm:class:escrow-system
-  - urn:ngm:class:multisig-wallet
-  - urn:ngm:class:escrow-system
+  - urn:ngm:class:multi-signature-wallet
 supports:
   - urn:ngm:class:governance-token
   - urn:ngm:class:decentralised-autonomous-organisation

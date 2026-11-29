@@ -10,7 +10,6 @@ quality: 0
 is-a:
   - urn:ngm:class:cryptographic-primitive
   - urn:ngm:class:blockchain-entity
-  - urn:ngm:class:cryptographic-primitive
 hasPart:
   - urn:ngm:class:nonce
   - urn:ngm:class:difficulty-adjustment

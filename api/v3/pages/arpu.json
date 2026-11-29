@@ -39,10 +39,6 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:advertising",
-        "label": "Advertising"
-      },
-      {
         "id": "urn:ngm:class:programmatic-advertising",
         "label": "Programmatic Advertising"
       }
@@ -311,8 +307,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [

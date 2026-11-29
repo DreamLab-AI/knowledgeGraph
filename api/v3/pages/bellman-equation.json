@@ -206,6 +206,10 @@
         "label": "Approximate Dynamic Programming"
       },
       {
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
+      },
+      {
         "id": "urn:ngm:class:combinatorial-optimisation",
         "label": "Combinatorial Optimisation"
       },
@@ -220,10 +224,6 @@
       {
         "id": "urn:ngm:class:sequence-alignment",
         "label": "Sequence Alignment"
-      },
-      {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
       },
       {
         "id": "urn:ngm:class:value-iteration",
@@ -368,12 +368,12 @@
         "label": "Mini-Batch"
       },
       {
-        "id": "urn:ngm:class:regularisation",
-        "label": "Regularisation"
+        "id": "urn:ngm:class:neural-network",
+        "label": "Neural Network"
       },
       {
-        "id": "urn:ngm:class:statistics",
-        "label": "Statistics"
+        "id": "urn:ngm:class:regularisation",
+        "label": "Regularisation"
       }
     ],
     "supports": [
@@ -424,16 +424,16 @@
         "label": "Combinatorial Optimisation"
       },
       {
-        "id": "urn:ngm:class:dynamical-systems-theory",
-        "label": "Dynamical Systems Theory"
+        "id": "urn:ngm:class:dynamical-systems",
+        "label": "Dynamical Systems"
       },
       {
         "id": "urn:ngm:class:gradient-descent",
         "label": "Gradient Descent"
       },
       {
-        "id": "urn:ngm:class:graph-algorithm",
-        "label": "Graph Algorithm"
+        "id": "urn:ngm:class:graph-algorithms",
+        "label": "Graph Algorithms"
       },
       {
         "id": "urn:ngm:class:markov-decision-process",
@@ -444,8 +444,8 @@
         "label": "Reinforcement Learning"
       },
       {
-        "id": "urn:ngm:class:convergence",
-        "label": "Convergence"
+        "id": "urn:ngm:class:ai-technique",
+        "label": "AI Technique"
       }
     ]
   },
@@ -458,6 +458,14 @@
     {
       "slug": "exploration-exploitation-tradeoff",
       "label": "Exploration Exploitation Tradeoff"
+    },
+    {
+      "slug": "sequence-alignment",
+      "label": "Sequence Alignment"
+    },
+    {
+      "slug": "sequential-decision-making",
+      "label": "Sequential Decision Making"
     }
   ],
   "reviewBinding": {

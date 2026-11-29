@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "MotionControl is the discipline governing the coordinated generation and execution of actuator commands that transform high-level kinematic or task-space specifications into precise, smooth, and dynamically consistent robot motion through the integrated chain of trajectory generation, servo-loop ...",
+  "definition": "Motion control is the engineering discipline of commanding actuators so that a machine axis or robot follows a specified position, velocity or acceleration profile, using trajectory generation, cascaded position, velocity and current loops, servo drives and encoder feedback. It is used in robot manipulators, CNC machine tools, gantries and other precision automation, and is commonly programmed through standard function-block interfaces such as the PLCopen motion control specification.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:robo-actuation-and-control",
@@ -76,10 +76,6 @@
         "label": "Trajectory Generation"
       },
       {
-        "id": "urn:ngm:class:motion-control",
-        "label": "Motion Controller"
-      },
-      {
         "id": "urn:ngm:class:cnc",
         "label": "CNC"
       },
@@ -100,10 +96,6 @@
       {
         "id": "urn:ngm:class:real-time-operating-system",
         "label": "Real-Time Operating System"
-      },
-      {
-        "id": "urn:ngm:class:kinematic-model",
-        "label": "Kinematic Model"
       },
       {
         "id": "urn:ngm:class:encoder-feedback",
@@ -136,12 +128,8 @@
         "label": "Precision Manufacturing"
       },
       {
-        "id": "urn:ngm:class:robot-manipulation",
-        "label": "Robot Manipulation"
-      },
-      {
-        "id": "urn:ngm:class:pick-and-place",
-        "label": "Pick and Place Automation"
+        "id": "urn:ngm:class:manipulation",
+        "label": "Manipulation"
       },
       {
         "id": "urn:ngm:class:semiconductor-lithography",
@@ -190,10 +178,6 @@
       {
         "id": "urn:ngm:class:impedance-control",
         "label": "Impedance Control"
-      },
-      {
-        "id": "urn:ngm:class:pid-control",
-        "label": "PID Tuning"
       },
       {
         "id": "urn:ngm:class:friction-compensation",
@@ -264,6 +248,14 @@
       {
         "id": "urn:ngm:class:heidenhain-endat",
         "label": "Heidenhain EnDat"
+      },
+      {
+        "id": "urn:ngm:class:rotary-encoder",
+        "label": "Rotary Encoder"
+      },
+      {
+        "id": "urn:ngm:class:linear-encoder",
+        "label": "Linear Encoder"
       }
     ],
     "supports": [
@@ -286,18 +278,6 @@
       {
         "id": "urn:ngm:class:cnc-machine-tools",
         "label": "CNC Machine Tools"
-      },
-      {
-        "id": "urn:ngm:class:collaborative-systems-modality-robot",
-        "label": "Collaborative Robot"
-      },
-      {
-        "id": "urn:ngm:class:delta-robots",
-        "label": "Delta Robots"
-      },
-      {
-        "id": "urn:ngm:class:scara-robots",
-        "label": "SCARA Robots"
       },
       {
         "id": "urn:ngm:class:gantry-systems",
@@ -328,10 +308,6 @@
       {
         "id": "urn:ngm:class:iso-6983",
         "label": "ISO 6983"
-      },
-      {
-        "id": "urn:ngm:class:iec-61800-adjustable-speed-electrical-power-drive-systems",
-        "label": "IEC 61800-7"
       }
     ],
     "partOf": [],
@@ -355,6 +331,14 @@
       {
         "id": "urn:ngm:class:robot-operating-system",
         "label": "Robot Operating System"
+      },
+      {
+        "id": "urn:ngm:class:trajectory-planning",
+        "label": "Trajectory Planning"
+      },
+      {
+        "id": "urn:ngm:class:inverse-kinematics",
+        "label": "Inverse Kinematics"
       }
     ]
   },
@@ -390,9 +374,9 @@
       "slug": "cybernetics"
     },
     {
-      "id": "urn:ngm:class:dynamical-systems-theory",
-      "label": "Dynamical Systems Theory",
-      "slug": "dynamical-systems-theory"
+      "id": "urn:ngm:class:dynamical-systems",
+      "label": "Dynamical Systems",
+      "slug": "dynamical-systems"
     },
     {
       "id": "urn:ngm:class:infra-computing-and-cloud",
@@ -435,9 +419,9 @@
       "slug": "infrastructure"
     },
     {
-      "id": "urn:ngm:class:mathematical-physics",
-      "label": "Mathematical Physics",
-      "slug": "mathematical-physics"
+      "id": "urn:ngm:class:mathematical-model",
+      "label": "Mathematical Model",
+      "slug": "mathematical-model"
     },
     {
       "id": "urn:ngm:class:mathematical-science",
@@ -473,6 +457,11 @@
       "id": "urn:ngm:class:machine-learning",
       "label": "Machine Learning",
       "slug": "machine-learning"
+    },
+    {
+      "id": "urn:ngm:class:model",
+      "label": "Model",
+      "slug": "model"
     },
     {
       "id": "urn:ngm:class:robo-robot-type",
@@ -527,8 +516,8 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:actuators",
-        "label": "Actuators"
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
       },
       {
         "id": "urn:ngm:class:control-system",
@@ -537,10 +526,6 @@
       {
         "id": "urn:ngm:class:kinematics",
         "label": "Kinematics"
-      },
-      {
-        "id": "urn:ngm:class:actuator",
-        "label": "Actuator"
       },
       {
         "id": "urn:ngm:class:differential-equations",
@@ -557,6 +542,10 @@
       {
         "id": "urn:ngm:class:probability-theory",
         "label": "Probability Theory"
+      },
+      {
+        "id": "urn:ngm:class:real-time-computing",
+        "label": "Real-Time Computing"
       }
     ],
     "enables": [
@@ -709,7 +698,7 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
@@ -863,7 +852,7 @@
         "label": "Artificial Intelligence"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
@@ -1042,10 +1031,6 @@
       "label": "Model Predictive Control"
     },
     {
-      "slug": "motion-controller",
-      "label": "Motion Controller"
-    },
-    {
       "slug": "passive-dynamics",
       "label": "Passive Dynamics"
     },
@@ -1094,8 +1079,8 @@
       "label": "Real-Time Operating System"
     },
     {
-      "slug": "robot-manipulation",
-      "label": "Robot Manipulation"
+      "slug": "manipulation",
+      "label": "Manipulation"
     },
     {
       "slug": "s-curve-profiles",
@@ -1170,10 +1155,6 @@
       "label": "Robotics"
     },
     {
-      "slug": "robotics",
-      "label": "RoboticsDomain"
-    },
-    {
       "slug": "trajectory-generation",
       "label": "Trajectory Generation"
     }
@@ -1228,5 +1209,127 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "plcopen-motion-control",
+      "rel": "standard",
+      "resource": "https://www.plcopen.org/standards/motion-control/"
+    },
+    {
+      "id": "plcopen-part1-v2",
+      "rel": "standard",
+      "resource": "https://www.plcopen.org/application/files/2617/4246/7731/PLCopen_Motion_Control_Part_1_version_2.0.pdf"
+    },
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.damtp.cam.ac.uk/user/gold/pdfs/teaching/old_literature/Maxwell1868.pdf"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://skoge.folk.ntnu.no/puublications_others/1942_ziegler-nichols.pdf"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://www.iso.org/es/contents/data/standard/03/46/34608.html"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://ui.adsabs.harvard.edu/abs/1985ATJDS.107....1H/abstract"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2105.04830"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://www.can-cia.org/can-knowledge/cia-402-series-canopen-device-profile-for-drives-and-motion-control"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://webstore.iec.ch/en/publication/23752"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://www.plcopen.org/download_file/force/938d04f2-0c6e-44c1-bb24-d36ba0e12e9d/342/"
+    },
+    {
+      "id": "10",
+      "rel": "standard",
+      "resource": "https://webstore.iec.ch/en/publication/68533"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.beckhoff.com/en-us/products/i-o/ethercat/"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://www.ethercat.org/en/downloads/downloads_A02E436C7A97479F9261FDFA8A6D71E5.htm"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.ethercat.org/download/press/etg_052019_en.pdf"
+    },
+    {
+      "id": "14",
+      "rel": "standard",
+      "resource": "https://standards.ieee.org/ieee/1588/6825/"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.ti.com/lit/spry316"
+    },
+    {
+      "id": "16",
+      "rel": "standard",
+      "resource": "https://reference.opcfoundation.org/specs/OPC-10000-80/full"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://opcfoundation.org/about/working-groups/view/2"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.ti.com/de/lit/sprade9"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.ti.com/lit/ml/slyp896/slyp896.pdf"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://dc-mkt-prod.cloud.bosch.tech/cn/media/products/product_groups/frequency_converters/data_download/certification/tuv/tuv_sto_of_efc5610_20250526.pdf"
+    },
+    {
+      "id": "21",
+      "rel": "standard",
+      "resource": "https://webstore.ansi.org/preview-pages/ISO/preview_ISO+10218-1-2025.pdf"
+    },
+    {
+      "id": "22",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/73934.html"
+    },
+    {
+      "id": "23",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2023/1230/oj"
+    }
+  ]
 }

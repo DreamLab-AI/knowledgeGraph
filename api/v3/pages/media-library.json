@@ -137,6 +137,10 @@
     ],
     "requires": [
       {
+        "id": "urn:ngm:class:aml-kyc-compliance",
+        "label": "AML KYC Compliance"
+      },
+      {
         "id": "urn:ngm:class:analytics-tools",
         "label": "Analytics Tools"
       },
@@ -151,10 +155,6 @@
       {
         "id": "urn:ngm:class:fiduciary-duty",
         "label": "Fiduciary Duty"
-      },
-      {
-        "id": "urn:ngm:class:kyc-aml",
-        "label": "KYC/AML"
       },
       {
         "id": "urn:ngm:class:financial-regulation",
@@ -183,8 +183,8 @@
         "label": "Institutional Investment"
       },
       {
-        "id": "urn:ngm:class:portfolio-optimization",
-        "label": "Portfolio Optimization"
+        "id": "urn:ngm:class:portfolio-optimisation",
+        "label": "Portfolio Optimisation"
       },
       {
         "id": "urn:ngm:class:risk-management",
@@ -249,6 +249,14 @@
       {
         "id": "urn:ngm:class:autonomous-agent",
         "label": "Autonomous Agent"
+      },
+      {
+        "id": "urn:ngm:class:centralised-database",
+        "label": "Centralised Database"
+      },
+      {
+        "id": "urn:ngm:class:traditional-financial-system",
+        "label": "Traditional Financial System"
       }
     ],
     "bridgesTo": [
@@ -257,8 +265,8 @@
         "label": "Decentralised Autonomous Organisation"
       },
       {
-        "id": "urn:ngm:class:non-fungible-token",
-        "label": "Non-Fungible Token"
+        "id": "urn:ngm:class:nft",
+        "label": "NFT"
       },
       {
         "id": "urn:ngm:class:3-d-reconstruction",
@@ -295,8 +303,8 @@
         "label": "Decentralised Finance"
       },
       {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       },
       {
         "id": "urn:ngm:class:tokenization",
@@ -307,16 +315,16 @@
         "label": "Digital Asset"
       },
       {
-        "id": "urn:ngm:class:smart-contract",
-        "label": "Smart Contract"
-      },
-      {
         "id": "urn:ngm:class:computer-vision",
         "label": "Computer Vision"
       },
       {
         "id": "urn:ngm:class:eye-tracking",
         "label": "Eye Tracking"
+      },
+      {
+        "id": "urn:ngm:class:geospatial-technology",
+        "label": "Geospatial Technology"
       }
     ],
     "supports": [
@@ -345,6 +353,10 @@
       {
         "id": "urn:ngm:class:erc-721",
         "label": "ERC-721"
+      },
+      {
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
       }
     ],
     "relatedTo": [

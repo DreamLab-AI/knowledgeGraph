@@ -4,7 +4,7 @@
   "slug": "gpu-computing",
   "public": true,
   "classIri": "urn:ngm:class:gpu-computing",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
@@ -79,8 +79,8 @@
         "label": "CPU Computing"
       },
       {
-        "id": "urn:ngm:class:field-programmable-gate-array",
-        "label": "Field-Programmable Gate Array"
+        "id": "urn:ngm:class:fpga",
+        "label": "FPGA"
       }
     ],
     "bridgesTo": [
@@ -117,10 +117,6 @@
       {
         "id": "urn:ngm:class:mixed-precision-training",
         "label": "Mixed Precision Training"
-      },
-      {
-        "id": "urn:ngm:class:compiler",
-        "label": "Triton Compiler"
       }
     ],
     "supports": [],
@@ -136,8 +132,8 @@
         "label": "Inference Hardware"
       },
       {
-        "id": "urn:ngm:class:render-pipeline",
-        "label": "Render Pipeline"
+        "id": "urn:ngm:class:rendering-pipeline",
+        "label": "Rendering Pipeline"
       },
       {
         "id": "urn:ngm:class:model-parallelism",
@@ -223,12 +219,12 @@
         "label": "Network Infrastructure"
       },
       {
-        "id": "urn:ngm:class:networking-infrastructure",
-        "label": "Networking Infrastructure"
-      },
-      {
         "id": "urn:ngm:class:storage-infrastructure",
         "label": "Storage Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:display-hardware",
+        "label": "Display Hardware"
       }
     ],
     "requires": [
@@ -443,8 +439,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -529,6 +525,10 @@
       "label": "GPU Cluster"
     },
     {
+      "slug": "kubeflow",
+      "label": "Kubeflow"
+    },
+    {
       "slug": "memory-hierarchy",
       "label": "Memory Hierarchy"
     },
@@ -543,6 +543,10 @@
     {
       "slug": "parallel-computing",
       "label": "Parallel Computing"
+    },
+    {
+      "slug": "processor",
+      "label": "Processor"
     }
   ],
   "reviewBinding": {

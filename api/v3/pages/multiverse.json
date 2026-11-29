@@ -22,8 +22,8 @@
       "label": "Platform and Environment"
     },
     {
-      "id": "urn:ngm:class:semantic-spatial-web-layer",
-      "label": "Semantic Spatial Web Layer"
+      "id": "urn:ngm:class:spatial-web",
+      "label": "Spatial Web"
     }
   ],
   "entityType": "Class",
@@ -146,8 +146,8 @@
     "standardizedBy": [],
     "partOf": [
       {
-        "id": "urn:ngm:class:semantic-spatial-web-layer",
-        "label": "Semantic Spatial Web Layer"
+        "id": "urn:ngm:class:spatial-web",
+        "label": "Spatial Web"
       }
     ],
     "relatedTo": []
@@ -261,6 +261,10 @@
         "label": "Immersive Experience"
       },
       {
+        "id": "urn:ngm:class:internet-of-things",
+        "label": "Internet of Things"
+      },
+      {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
       },
@@ -271,10 +275,12 @@
       {
         "id": "urn:ngm:class:metaverse",
         "label": "Metaverse"
-      },
+      }
+    ],
+    "dependsOn": [
       {
-        "id": "urn:ngm:class:scene-understanding",
-        "label": "Scene Understanding"
+        "id": "urn:ngm:class:standards",
+        "label": "Standards"
       }
     ],
     "contrastsWith": [
@@ -288,6 +294,10 @@
       }
     ],
     "bridgesTo": [
+      {
+        "id": "urn:ngm:class:metaverse",
+        "label": "Metaverse"
+      },
       {
         "id": "urn:ngm:class:semantic-web",
         "label": "Semantic Web"
@@ -315,13 +325,17 @@
       {
         "id": "urn:ngm:class:geodesy",
         "label": "Geodesy"
-      },
-      {
-        "id": "urn:ngm:class:gesture-recognition",
-        "label": "Gesture Recognition"
       }
     ],
     "uses": [
+      {
+        "id": "urn:ngm:class:decentralised-identifier",
+        "label": "Decentralised Identifier"
+      },
+      {
+        "id": "urn:ngm:class:knowledge-graph",
+        "label": "Knowledge Graph"
+      },
       {
         "id": "urn:ngm:class:computer-vision",
         "label": "Computer Vision"
@@ -345,14 +359,6 @@
       {
         "id": "urn:ngm:class:haptic-feedback",
         "label": "Haptic Feedback"
-      },
-      {
-        "id": "urn:ngm:class:head-mounted-display",
-        "label": "Head-Mounted Display"
-      },
-      {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
       }
     ],
     "supports": [
@@ -389,24 +395,24 @@
         "label": "Standards and Interoperability"
       },
       {
+        "id": "urn:ngm:class:augmented-reality",
+        "label": "Augmented Reality"
+      },
+      {
+        "id": "urn:ngm:class:digital-twin",
+        "label": "Digital Twin"
+      },
+      {
+        "id": "urn:ngm:class:mixed-reality",
+        "label": "Mixed Reality"
+      },
+      {
+        "id": "urn:ngm:class:sc-platform-and-environment",
+        "label": "Platform and Environment"
+      },
+      {
         "id": "urn:ngm:class:positioning-navigation-and-timing",
         "label": "Positioning Navigation and Timing"
-      },
-      {
-        "id": "urn:ngm:class:affective-computing",
-        "label": "Affective Computing"
-      },
-      {
-        "id": "urn:ngm:class:conversational-ai",
-        "label": "Conversational AI"
-      },
-      {
-        "id": "urn:ngm:class:user-experience-design",
-        "label": "User Experience Design"
-      },
-      {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
       }
     ]
   },

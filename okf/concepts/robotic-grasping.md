@@ -12,7 +12,7 @@ is-a:
 requires:
   - urn:ngm:class:end-effector
   - urn:ngm:class:grasp-planning
-  - urn:ngm:class:robot-perception
+  - urn:ngm:class:robotics-perception
 uses:
   - urn:ngm:class:point-cloud
   - urn:ngm:class:tactile-sensing

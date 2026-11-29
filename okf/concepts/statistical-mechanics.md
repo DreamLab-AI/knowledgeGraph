@@ -13,7 +13,7 @@ bridgesTo:
   - urn:ngm:class:thermodynamics
   - urn:ngm:class:information-theory
 uses:
-  - urn:ngm:class:stochastic-processes
+  - urn:ngm:class:stochastic-process
 relatedTo:
   - urn:ngm:class:complex-systems
   - urn:ngm:class:entropy

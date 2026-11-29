@@ -35,7 +35,7 @@ bridgesTo:
   - urn:ngm:class:financial-regulation
   - urn:ngm:class:liquidity-pool
 uses:
-  - urn:ngm:class:erc-20-tokens
+  - urn:ngm:class:erc-20
   - urn:ngm:class:oracle-network
   - urn:ngm:class:automated-market-maker
 supports:

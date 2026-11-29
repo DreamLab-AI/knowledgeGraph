@@ -4,18 +4,18 @@
   "slug": "embedding",
   "public": true,
   "classIri": "urn:ngm:class:embedding",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "An embedding is a learned mapping from discrete or high-dimensional objects\u2014such as words, sentences, images, graphs, or code\u2014into a continuous, low-dimensional vector space, such that semantically or functionally similar inputs are mapped to geometrically proximate vectors. Embeddings are fundamental to modern machine learning, enabling downstream tasks including similarity search, classification, clustering, and retrieval through compact, transferable representations. The quality of an embedding space is typically measured by how well geometric proximity in the vector space reflects semantic or functional similarity in the original domain.",
+  "definition": "An embedding is a learned mapping from discrete or high-dimensional objects, such as words, sentences, images, code or graph nodes, to dense vectors in a continuous space. Training arranges the space so that geometric closeness reflects similarity of meaning or function in the source domain. Embeddings let similarity search, clustering, classification and retrieval run as arithmetic on vectors, and they form the representational layer beneath modern language models, search and recommendation systems.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:representation-learning",
@@ -48,8 +48,32 @@
         "label": "Latent Space"
       },
       {
-        "id": "urn:ngm:class:vector-embedding",
-        "label": "Vector Embedding"
+        "id": "urn:ngm:class:token-embedding",
+        "label": "Token Embedding"
+      },
+      {
+        "id": "urn:ngm:class:soft-prompt-embedding",
+        "label": "Soft Prompt Embedding"
+      },
+      {
+        "id": "urn:ngm:class:positional-encoding",
+        "label": "Positional Encoding"
+      },
+      {
+        "id": "urn:ngm:class:knowledge-graph-embedding",
+        "label": "Knowledge Graph Embedding"
+      },
+      {
+        "id": "urn:ngm:class:sentence-embedding",
+        "label": "Sentence Embedding"
+      },
+      {
+        "id": "urn:ngm:class:multimodal-embedding",
+        "label": "Multimodal Embedding"
+      },
+      {
+        "id": "urn:ngm:class:code-embedding",
+        "label": "Code Embedding"
       }
     ],
     "requires": [
@@ -68,6 +92,10 @@
       {
         "id": "urn:ngm:class:transformer-architecture",
         "label": "Transformer Architecture"
+      },
+      {
+        "id": "urn:ngm:class:gpu-computing",
+        "label": "GPU Accelerated Computing"
       }
     ],
     "enables": [
@@ -110,6 +138,22 @@
       {
         "id": "urn:ngm:class:anomaly-detection",
         "label": "Anomaly Detection"
+      },
+      {
+        "id": "urn:ngm:class:dense-retrieval",
+        "label": "Dense Retrieval"
+      },
+      {
+        "id": "urn:ngm:class:document-retrieval",
+        "label": "Document Retrieval"
+      },
+      {
+        "id": "urn:ngm:class:zero-shot-learning",
+        "label": "Zero Shot Learning"
+      },
+      {
+        "id": "urn:ngm:class:knowledge-graph",
+        "label": "Knowledge Graph"
       }
     ],
     "dependsOn": [
@@ -128,6 +172,14 @@
       {
         "id": "urn:ngm:class:contrastive-learning",
         "label": "Contrastive Learning"
+      },
+      {
+        "id": "urn:ngm:class:backpropagation",
+        "label": "Backpropagation"
+      },
+      {
+        "id": "urn:ngm:class:attention-mechanism",
+        "label": "Attention Mechanism"
       }
     ],
     "implements": [
@@ -146,6 +198,10 @@
       {
         "id": "urn:ngm:class:masked-language-modelling",
         "label": "Masked Language Modelling"
+      },
+      {
+        "id": "urn:ngm:class:distributional-hypothesis",
+        "label": "Distributional Hypothesis"
       }
     ],
     "contrastsWith": [
@@ -158,7 +214,7 @@
         "label": "Sparse Representation"
       },
       {
-        "id": "urn:ngm:class:tf-idf-retrieval",
+        "id": "urn:ngm:class:tf-idf",
         "label": "TF-IDF Retrieval"
       },
       {
@@ -168,6 +224,18 @@
       {
         "id": "urn:ngm:class:symbolic-ai",
         "label": "Symbolic AI"
+      },
+      {
+        "id": "urn:ngm:class:bag-of-words",
+        "label": "Bag of Words"
+      },
+      {
+        "id": "urn:ngm:class:symbolic-representation",
+        "label": "Symbolic Representation"
+      },
+      {
+        "id": "urn:ngm:class:sparse-vector",
+        "label": "Sparse Vector"
       }
     ],
     "bridgesTo": [
@@ -186,6 +254,18 @@
       {
         "id": "urn:ngm:class:vector-database",
         "label": "Vector Database"
+      },
+      {
+        "id": "urn:ngm:class:knowledge-graph-embedding",
+        "label": "Knowledge Graph Embedding"
+      },
+      {
+        "id": "urn:ngm:class:spatial-computing",
+        "label": "Spatial Computing"
+      },
+      {
+        "id": "urn:ngm:class:embodied-ai",
+        "label": "Embodied AI"
       }
     ],
     "uses": [
@@ -202,8 +282,8 @@
         "label": "Encoder"
       },
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
         "id": "urn:ngm:class:contrastive-learning",
@@ -216,6 +296,18 @@
       {
         "id": "urn:ngm:class:nearest-neighbor-search",
         "label": "Approximate Nearest Neighbour"
+      },
+      {
+        "id": "urn:ngm:class:natural-language-processing",
+        "label": "Natural Language Processing"
+      },
+      {
+        "id": "urn:ngm:class:word2vec",
+        "label": "Word2Vec"
+      },
+      {
+        "id": "urn:ngm:class:embedding-model",
+        "label": "Embedding Model"
       }
     ],
     "supports": [
@@ -238,6 +330,22 @@
       {
         "id": "urn:ngm:class:drug-discovery",
         "label": "Drug Discovery"
+      },
+      {
+        "id": "urn:ngm:class:large-language-model",
+        "label": "Large Language Model"
+      },
+      {
+        "id": "urn:ngm:class:knowledge-graph",
+        "label": "Knowledge Graph"
+      },
+      {
+        "id": "urn:ngm:class:multimodal-ai-architecture-learning",
+        "label": "Multimodal Learning"
+      },
+      {
+        "id": "urn:ngm:class:computational-biology",
+        "label": "Computational Biology"
       }
     ],
     "standardizedBy": [
@@ -252,6 +360,14 @@
       {
         "id": "urn:ngm:class:sts-benchmark",
         "label": "STS Benchmark"
+      },
+      {
+        "id": "urn:ngm:class:hugging-face-model-hub",
+        "label": "Hugging Face Model Hub"
+      },
+      {
+        "id": "urn:ngm:class:sentence-transformers",
+        "label": "Sentence Transformers"
       }
     ],
     "partOf": [],
@@ -259,10 +375,6 @@
       {
         "id": "urn:ngm:class:latent-space",
         "label": "Latent Space"
-      },
-      {
-        "id": "urn:ngm:class:feature-extraction",
-        "label": "Feature Extraction"
       },
       {
         "id": "urn:ngm:class:bert",
@@ -277,20 +389,8 @@
         "label": "Knowledge Graph Embedding"
       },
       {
-        "id": "urn:ngm:class:latent-space",
-        "label": "Latent Space"
-      },
-      {
-        "id": "urn:ngm:class:nearest-neighbor-search",
-        "label": "Approximate Nearest Neighbour"
-      },
-      {
         "id": "urn:ngm:class:word2vec",
         "label": "Word2Vec"
-      },
-      {
-        "id": "urn:ngm:class:representation-learning",
-        "label": "Representation Learning"
       },
       {
         "id": "urn:ngm:class:transfer-learning",
@@ -299,6 +399,38 @@
       {
         "id": "urn:ngm:class:foundation-model",
         "label": "Foundation Model"
+      },
+      {
+        "id": "urn:ngm:class:latent-space-model",
+        "label": "Latent Space Model"
+      },
+      {
+        "id": "urn:ngm:class:deep-learning",
+        "label": "Deep Learning"
+      },
+      {
+        "id": "urn:ngm:class:cosine-similarity",
+        "label": "Cosine Similarity"
+      },
+      {
+        "id": "urn:ngm:class:knowledge-graph",
+        "label": "Knowledge Graph"
+      },
+      {
+        "id": "urn:ngm:class:multimodal-ai-architecture-learning",
+        "label": "Multimodal Learning"
+      },
+      {
+        "id": "urn:ngm:class:latent-diffusion",
+        "label": "Latent Diffusion Model"
+      },
+      {
+        "id": "urn:ngm:class:fine-tuning",
+        "label": "Fine-Tuning"
+      },
+      {
+        "id": "urn:ngm:class:natural-language-processing",
+        "label": "Natural Language Processing"
       }
     ]
   },
@@ -374,12 +506,16 @@
         "label": "Computational Infrastructure"
       },
       {
+        "id": "urn:ngm:class:neural-network-architecture",
+        "label": "Neural Network Architecture"
+      },
+      {
         "id": "urn:ngm:class:optimisation-algorithm",
         "label": "Optimisation Algorithm"
       },
       {
-        "id": "urn:ngm:class:dataset-curation",
-        "label": "Dataset Curation"
+        "id": "urn:ngm:class:data-curation",
+        "label": "Data Curation"
       },
       {
         "id": "urn:ngm:class:gpu-compute",
@@ -392,10 +528,6 @@
       {
         "id": "urn:ngm:class:information-theory",
         "label": "Information Theory"
-      },
-      {
-        "id": "urn:ngm:class:optimisation",
-        "label": "Optimisation"
       }
     ],
     "enables": [
@@ -420,16 +552,16 @@
         "label": "Transfer Learning"
       },
       {
-        "id": "urn:ngm:class:zero-shot-learning",
-        "label": "Zero-Shot Learning"
-      },
-      {
         "id": "urn:ngm:class:dimensionality-reduction",
         "label": "Dimensionality Reduction"
       },
       {
         "id": "urn:ngm:class:machine-learning-discipline-pipeline",
         "label": "Machine Learning Pipeline"
+      },
+      {
+        "id": "urn:ngm:class:natural-language-processing",
+        "label": "Natural Language Processing"
       }
     ],
     "dependsOn": [
@@ -516,16 +648,16 @@
     ],
     "bridgesTo": [
       {
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
+      },
+      {
         "id": "urn:ngm:class:computer-vision",
         "label": "Computer Vision"
       },
       {
         "id": "urn:ngm:class:geospatial-feature-extraction",
         "label": "Geospatial Feature Extraction"
-      },
-      {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
       },
       {
         "id": "urn:ngm:class:association-rule-learning",
@@ -562,16 +694,8 @@
         "label": "Deep Learning"
       },
       {
-        "id": "urn:ngm:class:embeddings",
-        "label": "Embeddings"
-      },
-      {
         "id": "urn:ngm:class:latent-space",
         "label": "Latent Space"
-      },
-      {
-        "id": "urn:ngm:class:transformer-architecture",
-        "label": "Transformer Architecture"
       },
       {
         "id": "urn:ngm:class:recurrent-neural-network",
@@ -580,6 +704,14 @@
       {
         "id": "urn:ngm:class:bayesian-inference",
         "label": "Bayesian Inference"
+      },
+      {
+        "id": "urn:ngm:class:feature-engineering",
+        "label": "Feature Engineering"
+      },
+      {
+        "id": "urn:ngm:class:gradient-descent",
+        "label": "Gradient Descent"
       }
     ],
     "supports": [
@@ -618,8 +750,8 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -650,8 +782,8 @@
         "label": "Dimensionality Reduction"
       },
       {
-        "id": "urn:ngm:class:multimodal-ai-architecture-learning",
-        "label": "Multimodal Learning"
+        "id": "urn:ngm:class:feature-extraction",
+        "label": "Feature Extraction"
       },
       {
         "id": "urn:ngm:class:word-embedding",
@@ -686,6 +818,18 @@
       "label": "AI Group Formation"
     },
     {
+      "slug": "agent-memory-layers",
+      "label": "Agent Memory Layers"
+    },
+    {
+      "slug": "agent-memory",
+      "label": "Agent Memory"
+    },
+    {
+      "slug": "agentic-internet",
+      "label": "Agentic Internet"
+    },
+    {
       "slug": "arc-face",
       "label": "ArcFace"
     },
@@ -694,12 +838,16 @@
       "label": "Architecture"
     },
     {
+      "slug": "attention-mechanism",
+      "label": "Attention Mechanism"
+    },
+    {
       "slug": "attention-weight",
       "label": "Attention Weight"
     },
     {
-      "slug": "attention",
-      "label": "Attention"
+      "slug": "bm25",
+      "label": "BM25"
     },
     {
       "slug": "clustering",
@@ -710,12 +858,48 @@
       "label": "Code Generation"
     },
     {
+      "slug": "cognitive-ai",
+      "label": "Cognitive AI"
+    },
+    {
+      "slug": "cohere",
+      "label": "Cohere"
+    },
+    {
+      "slug": "collaborative-filtering",
+      "label": "Collaborative Filtering"
+    },
+    {
+      "slug": "content-generation",
+      "label": "Content Generation"
+    },
+    {
       "slug": "cosine-similarity",
       "label": "Cosine Similarity"
     },
     {
       "slug": "cross-modal-conditioning",
       "label": "Cross-Modal Conditioning"
+    },
+    {
+      "slug": "feature-representation",
+      "label": "Feature Representation"
+    },
+    {
+      "slug": "gpts-and-custom-assistants",
+      "label": "GPTs and Custom Assistants"
+    },
+    {
+      "slug": "graph-database",
+      "label": "Graph Database"
+    },
+    {
+      "slug": "hyper-personalisation",
+      "label": "Hyper personalisation"
+    },
+    {
+      "slug": "k-nearest-neighbours",
+      "label": "K-Nearest Neighbours"
     },
     {
       "slug": "large-language-model",
@@ -726,6 +910,42 @@
       "label": "Modality-Specific Encoder"
     },
     {
+      "slug": "parametric-knowledge",
+      "label": "Parametric Knowledge"
+    },
+    {
+      "slug": "pinecone",
+      "label": "Pinecone"
+    },
+    {
+      "slug": "progressive-disclosure-harnesses",
+      "label": "Progressive Disclosure Harnesses"
+    },
+    {
+      "slug": "residual-vector-quantisation",
+      "label": "Residual Vector Quantisation"
+    },
+    {
+      "slug": "sentence-transformers",
+      "label": "Sentence Transformers"
+    },
+    {
+      "slug": "vector-database",
+      "label": "vector database"
+    },
+    {
+      "slug": "vector-search",
+      "label": "Vector Search"
+    },
+    {
+      "slug": "weaviate",
+      "label": "Weaviate"
+    },
+    {
+      "slug": "word2vec",
+      "label": "Word2Vec"
+    },
+    {
       "slug": "x402-and-l402-payment-protocols",
       "label": "x402 and l402 payment protocols"
     }
@@ -734,5 +954,157 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1080/00437956.1954.11659520"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1002/(SICI)1097-4571(199009)41:6%3C391::AID-ASI1%3E3.0.CO;2-9"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://jmlr.org/papers/v3/bengio03a.html"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1301.3781"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/D14-1162/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1607.04606"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1802.05365"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1706.03762"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1810.04805"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1908.10084"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2104.08821"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2103.00020"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2004.04906"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2205.13147"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2210.07316"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2104.08663"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2502.13595"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2212.03533"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2401.00368"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2506.05176"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-embedding-2/"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-embedding-2-generally-available/"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2605.27295"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1603.09320"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://openai.com/index/new-embedding-models-and-api-updates/"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1607.06520"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2310.06816"
+    },
+    {
+      "id": "28",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2402.03216"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2004.12832"
+    }
+  ]
 }

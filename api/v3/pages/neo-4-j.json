@@ -44,8 +44,8 @@
     "contrastsWith": [],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:database-system",
-        "label": "Database System"
+        "id": "urn:ngm:class:database",
+        "label": "Database"
       }
     ],
     "uses": [],
@@ -122,8 +122,16 @@
         "label": "Graph Query Language"
       },
       {
+        "id": "urn:ngm:class:index-free-adjacency",
+        "label": "Index-Free Adjacency"
+      },
+      {
         "id": "urn:ngm:class:node-storage",
         "label": "Node Storage"
+      },
+      {
+        "id": "urn:ngm:class:property-graph-model",
+        "label": "Property Graph Model"
       },
       {
         "id": "urn:ngm:class:property-schema",
@@ -136,14 +144,6 @@
       {
         "id": "urn:ngm:class:relationship-indexing",
         "label": "Relationship Indexing"
-      },
-      {
-        "id": "urn:ngm:class:storage-engine",
-        "label": "Storage Engine"
-      },
-      {
-        "id": "urn:ngm:class:transaction-manager",
-        "label": "Transaction Manager"
       }
     ],
     "requires": [
@@ -154,6 +154,14 @@
       {
         "id": "urn:ngm:class:compute-infrastructure",
         "label": "Compute Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:graph-algorithms",
+        "label": "Graph Algorithms"
+      },
+      {
+        "id": "urn:ngm:class:graph-data-model",
+        "label": "Graph Data Model"
       },
       {
         "id": "urn:ngm:class:memory-management",
@@ -170,14 +178,6 @@
       {
         "id": "urn:ngm:class:access-control",
         "label": "Access Control"
-      },
-      {
-        "id": "urn:ngm:class:data-security",
-        "label": "Data Security"
-      },
-      {
-        "id": "urn:ngm:class:data-storage",
-        "label": "Data Storage"
       }
     ],
     "enables": [
@@ -190,8 +190,8 @@
         "label": "GraphRAG"
       },
       {
-        "id": "urn:ngm:class:identity-management-system",
-        "label": "Identity Management System"
+        "id": "urn:ngm:class:identity-management",
+        "label": "Identity Management"
       },
       {
         "id": "urn:ngm:class:network-analysis",
@@ -274,18 +274,22 @@
         "label": "Property Graph Model"
       },
       {
-        "id": "urn:ngm:class:rdf-triple-store",
-        "label": "RDF Triple Store"
-      },
-      {
         "id": "urn:ngm:class:sparql",
         "label": "SPARQL"
+      },
+      {
+        "id": "urn:ngm:class:triple-store",
+        "label": "Triple Store"
       }
     ],
     "contrastsWith": [
       {
         "id": "urn:ngm:class:columnar-database",
         "label": "Columnar Database"
+      },
+      {
+        "id": "urn:ngm:class:columnar-databases",
+        "label": "Columnar Databases"
       },
       {
         "id": "urn:ngm:class:document-store",
@@ -310,13 +314,21 @@
       {
         "id": "urn:ngm:class:caching",
         "label": "Caching"
-      },
-      {
-        "id": "urn:ngm:class:application-layer",
-        "label": "Application Layer"
       }
     ],
     "bridgesTo": [
+      {
+        "id": "urn:ngm:class:graph-neural-network",
+        "label": "Graph Neural Network"
+      },
+      {
+        "id": "urn:ngm:class:knowledge-representation",
+        "label": "Knowledge Representation"
+      },
+      {
+        "id": "urn:ngm:class:ontology-engineering",
+        "label": "Ontology Engineering"
+      },
       {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
@@ -336,18 +348,6 @@
       {
         "id": "urn:ngm:class:metaverse-technology",
         "label": "Metaverse Technology"
-      },
-      {
-        "id": "urn:ngm:class:data",
-        "label": "Data"
-      },
-      {
-        "id": "urn:ngm:class:governance",
-        "label": "Governance"
-      },
-      {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
       }
     ],
     "uses": [
@@ -364,24 +364,24 @@
         "label": "Bloom Filter"
       },
       {
+        "id": "urn:ngm:class:cypher-query-language",
+        "label": "Cypher Query Language"
+      },
+      {
+        "id": "urn:ngm:class:embedding",
+        "label": "Embedding"
+      },
+      {
+        "id": "urn:ngm:class:gremlin-traversal-language",
+        "label": "Gremlin Traversal Language"
+      },
+      {
         "id": "urn:ngm:class:lsm-tree",
         "label": "LSM Tree"
       },
       {
         "id": "urn:ngm:class:mvcc",
         "label": "MVCC"
-      },
-      {
-        "id": "urn:ngm:class:replication",
-        "label": "Replication"
-      },
-      {
-        "id": "urn:ngm:class:sharding",
-        "label": "Sharding"
-      },
-      {
-        "id": "urn:ngm:class:vector-embedding",
-        "label": "Vector Embedding"
       }
     ],
     "supports": [
@@ -424,24 +424,20 @@
         "label": "Apache TinkerPop"
       },
       {
-        "id": "urn:ngm:class:apache-tinkerpop",
-        "label": "Apache TinkerPop"
-      },
-      {
         "id": "urn:ngm:class:iso-iec",
         "label": "ISO/IEC 39075:2024 GQL"
       },
       {
-        "id": "urn:ngm:class:w-3-c-owl-2",
-        "label": "W3C OWL 2"
+        "id": "urn:ngm:class:owl",
+        "label": "OWL"
       },
       {
-        "id": "urn:ngm:class:w-3-c-rdf-1-1",
-        "label": "W3C RDF 1.1"
+        "id": "urn:ngm:class:rdf",
+        "label": "RDF"
       },
       {
-        "id": "urn:ngm:class:w-3-c-sparql-1-1",
-        "label": "W3C SPARQL 1.1"
+        "id": "urn:ngm:class:sparql",
+        "label": "SPARQL"
       },
       {
         "id": "urn:ngm:class:world-wide-web-consortium",
@@ -450,6 +446,10 @@
       {
         "id": "urn:ngm:class:dama-dmbok",
         "label": "DAMA DMBOK"
+      },
+      {
+        "id": "urn:ngm:class:gdpr",
+        "label": "GDPR"
       }
     ],
     "partOf": [
@@ -484,12 +484,12 @@
         "label": "Semantic Web"
       },
       {
-        "id": "urn:ngm:class:supply-chain",
-        "label": "Supply Chain"
+        "id": "urn:ngm:class:social-network-analysis",
+        "label": "Social Network Analysis"
       },
       {
-        "id": "urn:ngm:class:data-architecture",
-        "label": "Data Architecture"
+        "id": "urn:ngm:class:supply-chain",
+        "label": "Supply Chain"
       }
     ]
   },
@@ -503,8 +503,8 @@
       "label": "Knowledge Graph"
     },
     {
-      "slug": "database-system",
-      "label": "Database System"
+      "slug": "database",
+      "label": "Database"
     }
   ],
   "backlinks": [],

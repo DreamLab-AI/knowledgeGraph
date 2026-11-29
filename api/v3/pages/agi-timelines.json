@@ -4,18 +4,18 @@
   "slug": "agi-timelines",
   "public": true,
   "classIri": "urn:ngm:class:agi-timelines",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "AGI timelines are structured probabilistic forecasts estimating when artificial general intelligence \u2014 AI matching or exceeding human cognitive ability across most economically valuable tasks \u2014 might be achieved. Such forecasts aggregate expert surveys (AI Impacts ESPAI 2022/2023), compute-scaling extrapolations (biological anchors model, Cotra 2020/2022), benchmark-progress curves (Metaculus, Manifold Markets), and Bayesian models of research milestones to produce probability distributions over future dates. As of mid-2026, median estimates cluster in the 2030\u20132047 range depending on methodology. Timelines are inherently uncertain and contested, and they materially influence AI safety research prioritisation, alignment investment, compute governance thresholds, and public policy.",
+  "definition": "AGI timelines are probabilistic forecasts of when artificial general intelligence, broadly AI that matches or exceeds human performance across most cognitively demanding work, will exist. They are built from researcher surveys, compute-based models, benchmark and task-length trends, prediction markets and expert forecasting panels. Estimates depend heavily on how AGI is defined, range from the late 2020s to beyond 2050, and shape safety research priorities, compute governance and economic planning.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:time-series-forecasting",
@@ -50,6 +50,10 @@
       {
         "id": "urn:ngm:class:performance-benchmarks",
         "label": "Performance Benchmarks"
+      },
+      {
+        "id": "urn:ngm:class:uncertainty-quantification",
+        "label": "Uncertainty Quantification"
       }
     ],
     "requires": [
@@ -66,8 +70,8 @@
         "label": "Model Evaluation"
       },
       {
-        "id": "urn:ngm:class:evaluation-benchmarks-and-leaderboards",
-        "label": "Evaluation Benchmarks and Leaderboards"
+        "id": "urn:ngm:class:benchmark-evaluation",
+        "label": "Benchmark Evaluation"
       },
       {
         "id": "urn:ngm:class:reasoning",
@@ -122,6 +126,10 @@
       {
         "id": "urn:ngm:class:time-series-forecasting",
         "label": "Time-Series Forecasting"
+      },
+      {
+        "id": "urn:ngm:class:probabilistic-forecasting",
+        "label": "Probabilistic Forecasting"
       }
     ],
     "contrastsWith": [
@@ -199,8 +207,8 @@
         "label": "AISI Frontier AI Safety Framework"
       },
       {
-        "id": "urn:ngm:class:alignment",
-        "label": "Alignment"
+        "id": "urn:ngm:class:ai-alignment",
+        "label": "AI Alignment"
       },
       {
         "id": "urn:ngm:class:alignment-techniques",
@@ -236,8 +244,8 @@
         "label": "Existential Risk"
       },
       {
-        "id": "urn:ngm:class:alignment",
-        "label": "Alignment"
+        "id": "urn:ngm:class:ai-alignment",
+        "label": "AI Alignment"
       },
       {
         "id": "urn:ngm:class:cognitive-science",
@@ -586,12 +594,12 @@
         "label": "Statistical Inference"
       },
       {
-        "id": "urn:ngm:class:compute-budget",
-        "label": "Compute Budget"
+        "id": "urn:ngm:class:benchmark-evaluation",
+        "label": "Benchmark Evaluation"
       },
       {
-        "id": "urn:ngm:class:evaluation-benchmarks-and-leaderboards",
-        "label": "Evaluation benchmarks and leaderboards"
+        "id": "urn:ngm:class:compute-budget",
+        "label": "Compute Budget"
       },
       {
         "id": "urn:ngm:class:foundation-model",
@@ -616,16 +624,16 @@
         "label": "LSTM"
       },
       {
-        "id": "urn:ngm:class:normalising-flows",
-        "label": "Normalising Flows"
+        "id": "urn:ngm:class:normalising-flow",
+        "label": "Normalising Flow"
       },
       {
         "id": "urn:ngm:class:quantile-regression",
         "label": "Quantile Regression"
       },
       {
-        "id": "urn:ngm:class:state-space-models",
-        "label": "State Space Models"
+        "id": "urn:ngm:class:state-space-model",
+        "label": "State Space Model"
       },
       {
         "id": "urn:ngm:class:transformer-attention",
@@ -688,16 +696,16 @@
         "label": "Association Rule Learning"
       },
       {
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
+      },
+      {
         "id": "urn:ngm:class:data-governance",
         "label": "Data Governance"
       },
       {
         "id": "urn:ngm:class:geospatial-feature-extraction",
         "label": "Geospatial Feature Extraction"
-      },
-      {
-        "id": "urn:ngm:class:responsible-ai",
-        "label": "Responsible AI"
       }
     ],
     "uses": [
@@ -726,12 +734,12 @@
         "label": "Stationarity Testing"
       },
       {
-        "id": "urn:ngm:class:benchmark-trend-analysis",
-        "label": "Benchmark Trend Analysis"
+        "id": "urn:ngm:class:benchmark-evaluation",
+        "label": "Benchmark Evaluation"
       },
       {
-        "id": "urn:ngm:class:dangerous-capability-evaluation",
-        "label": "Dangerous Capability Evaluation"
+        "id": "urn:ngm:class:benchmark-trend-analysis",
+        "label": "Benchmark Trend Analysis"
       }
     ],
     "supports": [
@@ -760,12 +768,12 @@
         "label": "Traffic Prediction"
       },
       {
-        "id": "urn:ngm:class:ai-alignment",
-        "label": "AI Alignment"
-      },
-      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
+      },
+      {
+        "id": "urn:ngm:class:catastrophic-risk-assessment",
+        "label": "Catastrophic Risk Assessment"
       }
     ],
     "standardizedBy": [
@@ -941,8 +949,8 @@
       "label": "Model Evaluation"
     },
     {
-      "slug": "evaluation-benchmarks-and-leaderboards",
-      "label": "Evaluation Benchmarks and Leaderboards"
+      "slug": "benchmark-evaluation",
+      "label": "Benchmark Evaluation"
     },
     {
       "slug": "ai-governance",
@@ -963,10 +971,6 @@
     {
       "slug": "autonomous-reasoning",
       "label": "Autonomous Reasoning"
-    },
-    {
-      "slug": "alignment",
-      "label": "Alignment"
     },
     {
       "slug": "bayesian-inference",
@@ -1047,6 +1051,10 @@
   ],
   "backlinks": [
     {
+      "slug": "expert-elicitation",
+      "label": "Expert Elicitation"
+    },
+    {
       "slug": "singularity",
       "label": "Singularity"
     }
@@ -1055,5 +1063,127 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://wiki.aiimpacts.org/ai_timelines/predictions_of_human-level_ai_timelines/ai_timeline_surveys/2023_expert_survey_on_progress_in_ai"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://leap.forecastingresearch.org/reports/wave8"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://aiimpacts.org/wp-content/uploads/2023/04/Thousands_of_AI_authors_on_the_future_of_AI.pdf"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://library.sparai.org/attachments/reports/recbwX3eIng5dOcSn/expert-survey-on-progress-in-ai-5docsn.pdf"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.alignmentforum.org/posts/AfH2oPHCApdKicM4m/two-year-update-on-my-personal-ai-timelines"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.metaculus.com/questions/5121/when-will-the-first-general-ai-system-be-devised-tested-and-publicly-announced/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA4600/RRA4692-1/RAND_RRA4692-1.pdf"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://blog.aifutures.org/p/ai-futures-model-dec-2025-update"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://blog.aifutures.org/p/q25-2026-timelines-update-uplift"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://epoch.ai/publications/training-compute-of-frontier-ai-models-grows-by-4-5x-per-year"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://epoch.ai/trends"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://pdf.stafforini.com/epoch-2023-machine-learning-trends.pdf"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2001.08361"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2203.15556"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2206.07682"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1911.01547"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arcprize.org/results"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2503.14499"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.aisi.gov.uk/frontier-ai-trends-report"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.aisi.gov.uk/blog/5-key-findings-from-our-first-frontier-ai-trends-report"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://leap.forecastingresearch.org/reports/wave13"
+    },
+    {
+      "id": "22",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/general-purpose-ai-models-ai-act-questions-answers"
+    },
+    {
+      "id": "23",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/guidelines-gpai-providers"
+    },
+    {
+      "id": "24",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/navigating-ai-act"
+    }
+  ]
 }

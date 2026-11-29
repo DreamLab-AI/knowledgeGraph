@@ -4,7 +4,7 @@ type: Class
 title: W3C Verifiable Credentials Data Model
 resource: urn:ngm:class:w-3-c-verifiable-credentials-data-model
 domain: security
-description: The W3C Verifiable Credentials Data Model (VCDM) is a W3C Recommendation that defines a standardised, machine-readable data model for expressing and cryptographically verifying claims about subjects on the Web. It establishes a three-party trust triangle comprising an issuer that creates and signs credentials, a holder that stores and presents them, and a verifier that checks their authenticity an
+description: The W3C Verifiable Credentials Data Model (VCDM) is the World Wide Web Consortium's Recommendation for expressing credentials on the Web in a form that is cryptographically secure, privacy respecting and machine-verifiable. It defines a three-party ecosystem of issuers, holders and verifiers, a JSON-LD-based claim structure, and extension points for proof mechanisms, status checking and schemas. V
 maturity: established
 quality: 0.75
 is-a:
@@ -20,6 +20,7 @@ requires:
   - urn:ngm:class:json-data-interchange-format-ld
   - urn:ngm:class:public-key-infrastructure
   - urn:ngm:class:cryptographic-security
+  - urn:ngm:class:world-wide-web-consortium
 enables:
   - urn:ngm:class:selective-disclosure
   - urn:ngm:class:zero-knowledge-proof
@@ -37,17 +38,14 @@ implements:
 contrastsWith:
   - urn:ngm:class:saml
   - urn:ngm:class:centralized-identity-provider
-  - urn:ngm:class:centralized-identity-provider
   - urn:ngm:class:x-509-certificate
   - urn:ngm:class:saml-assertion
   - urn:ngm:class:oauth-token
 bridgesTo:
   - urn:ngm:class:blockchain
   - urn:ngm:class:digital-identity-wallet
-  - urn:ngm:class:digital-identity-wallet
-  - urn:ngm:class:ai-agent-identity
+  - urn:ngm:class:agent-identity
   - urn:ngm:class:supply-chain-provenance
-  - urn:ngm:class:decentralised-autonomous-organisation
   - urn:ngm:class:decentralised-autonomous-organisation
 uses:
   - urn:ngm:class:linked-data-proofs
@@ -59,7 +57,6 @@ uses:
   - urn:ngm:class:cryptographic-proof
   - urn:ngm:class:linked-data
   - urn:ngm:class:ed25519
-  - urn:ngm:class:ed25519
 standardizedBy:
   - urn:ngm:class:world-wide-web-consortium
 relatedTo:
@@ -67,16 +64,15 @@ relatedTo:
   - urn:ngm:class:open-id-connect
   - urn:ngm:class:bitstring-status-list
   - urn:ngm:class:trust-registry
-  - urn:ngm:class:verifiable-credentials
   - urn:ngm:class:credential-format-standard
-  - urn:ngm:class:decentralized-identity-did
+  - urn:ngm:class:decentralised-identity
   - urn:ngm:class:open-badges
   - urn:ngm:class:eidas-regulation
   - urn:ngm:class:zero-knowledge-proof
   - urn:ngm:class:supply-chain
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T23:30:00Z"}
 ---
 
 # W3C Verifiable Credentials Data Model
 
-The W3C Verifiable Credentials Data Model (VCDM) is a W3C Recommendation that defines a standardised, machine-readable data model for expressing and cryptographically verifying claims about subjects on the Web. It establishes a three-party trust triangle comprising an issuer that creates and signs credentials, a holder that stores and presents them, and a verifier that checks their authenticity and validity. Credentials are expressed as JSON or JSON-LD documents and may be signed using proof mechanisms such as Data Integrity Proofs or JWT/SD-JWT, enabling selective disclosure and privacy-preserving presentation. The model underpins decentralised identity systems and Self-Sovereign Identity architectures by separating identity assertion from centralised identity providers.
+The W3C Verifiable Credentials Data Model (VCDM) is the World Wide Web Consortium's Recommendation for expressing credentials on the Web in a form that is cryptographically secure, privacy respecting and machine-verifiable. It defines a three-party ecosystem of issuers, holders and verifiers, a JSON-LD-based claim structure, and extension points for proof mechanisms, status checking and schemas. Version 2.0 became a W3C Recommendation in May 2025, and version 2.1 is under development.

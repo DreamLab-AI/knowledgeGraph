@@ -20,14 +20,12 @@ requires:
   - urn:ngm:class:3d-modelling
   - urn:ngm:class:character-rigging
   - urn:ngm:class:texture-mapping
-  - urn:ngm:class:character-rigging
 enables:
   - urn:ngm:class:character-animation
   - urn:ngm:class:motion-graphics
   - urn:ngm:class:visual-effects
   - urn:ngm:class:virtual-production
   - urn:ngm:class:real-time-rendering
-  - urn:ngm:class:character-animation
 contrastsWith:
   - urn:ngm:class:game-engine
 bridgesTo:

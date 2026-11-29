@@ -94,6 +94,10 @@
         "label": "Adam Optimiser"
       },
       {
+        "id": "urn:ngm:class:backpropagation",
+        "label": "Backpropagation"
+      },
+      {
         "id": "urn:ngm:class:gradient-descent",
         "label": "Gradient Descent"
       },
@@ -104,10 +108,6 @@
       {
         "id": "urn:ngm:class:momentum",
         "label": "Momentum"
-      },
-      {
-        "id": "urn:ngm:class:stochastic-gradient-descent",
-        "label": "Stochastic Gradient Descent"
       }
     ],
     "requires": [
@@ -162,20 +162,20 @@
         "label": "Weight Update"
       },
       {
+        "id": "urn:ngm:class:fine-tuning",
+        "label": "Fine-Tuning"
+      },
+      {
         "id": "urn:ngm:class:hyperparameter-optimisation",
         "label": "Hyperparameter Optimisation"
       },
       {
+        "id": "urn:ngm:class:machine-learning",
+        "label": "Machine Learning"
+      },
+      {
         "id": "urn:ngm:class:machine-learning-discipline-model",
         "label": "Machine Learning Model"
-      },
-      {
-        "id": "urn:ngm:class:neural-network-architecture",
-        "label": "Neural Network Architecture"
-      },
-      {
-        "id": "urn:ngm:class:reinforcement-learning",
-        "label": "Reinforcement Learning"
       }
     ],
     "dependsOn": [
@@ -316,6 +316,10 @@
         "label": "Vanishing Gradient Problem"
       },
       {
+        "id": "urn:ngm:class:ai-technique",
+        "label": "AI Technique"
+      },
+      {
         "id": "urn:ngm:class:convergence",
         "label": "Convergence"
       },
@@ -326,10 +330,6 @@
       {
         "id": "urn:ngm:class:genetic-algorithm",
         "label": "Genetic Algorithm"
-      },
-      {
-        "id": "urn:ngm:class:hyperparameter",
-        "label": "Hyperparameter"
       }
     ]
   },

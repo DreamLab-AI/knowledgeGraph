@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Bitcoin is the first decentralised, permissionless, peer-to-peer electronic cash system, introduced by the pseudonymous Satoshi Nakamoto in a 2008 whitepaper and launched as open-source software in January 2009. It maintains a globally shared, tamper-evident ledger \u2014 the blockchain \u2014 through a proof-of-work consensus mechanism called Nakamoto Consensus, in which miners compete to extend the chain by finding nonces satisfying a difficulty-adjusted SHA-256 hash target, earning new bitcoin and transaction fees as reward. The monetary supply is strictly bounded by a 21 million coin cap enforced deterministically via a halving schedule that reduces the block subsidy approximately every four years, conferring programmatic scarcity and censorship-resistant value transfer without reliance on any trusted intermediary. Bitcoin's UTXO model, Script-based transaction authorisation, and secp256k1 elliptic-curve cryptography together form the foundational substrate upon which Lightning Network payment channels, Taproot smart contracting, and a growing ecosystem of Layer 2 protocols are built.",
+  "definition": "Bitcoin is a decentralised digital currency and payment network that records ownership on a shared public ledger, the blockchain, without a central issuer or intermediary. Pseudonymous developer Satoshi Nakamoto described it in 2008 and launched it in January 2009. Participants agree on the ledger through proof-of-work, and new coins are issued on a fixed, declining schedule capped at 21 million units.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:cryptocurrency",
@@ -94,8 +94,8 @@
         "label": "Consensus Mechanism"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       }
     ],
     "contrastsWith": [
@@ -457,16 +457,16 @@
         "label": "Tokenised Deposit"
       },
       {
-        "id": "urn:ngm:class:traditional-security",
-        "label": "Traditional Security"
+        "id": "urn:ngm:class:traditional-securities",
+        "label": "Traditional Securities"
       },
       {
         "id": "urn:ngm:class:physical-asset",
         "label": "Physical Asset"
       },
       {
-        "id": "urn:ngm:class:symbolic-ai",
-        "label": "Symbolic AI"
+        "id": "urn:ngm:class:centralised-database",
+        "label": "Centralised Database"
       }
     ],
     "bridgesTo": [
@@ -487,20 +487,20 @@
         "label": "Network Infrastructure"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:ai-energy-optimisation",
         "label": "AI Energy Optimisation"
       },
       {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
+        "id": "urn:ngm:class:digital-identity",
+        "label": "Digital Identity"
       },
       {
-        "id": "urn:ngm:class:telecollaboration",
-        "label": "Telecollaboration"
+        "id": "urn:ngm:class:digital-twin",
+        "label": "Digital Twin"
       }
     ],
     "uses": [
@@ -551,8 +551,8 @@
         "label": "Neural Network Text Tokenisation"
       },
       {
-        "id": "urn:ngm:class:non-fungible-token",
-        "label": "Non-Fungible Token"
+        "id": "urn:ngm:class:nft",
+        "label": "NFT"
       },
       {
         "id": "urn:ngm:class:smart-contract",
@@ -563,12 +563,12 @@
         "label": "Stablecoin"
       },
       {
-        "id": "urn:ngm:class:web3",
-        "label": "Web3"
+        "id": "urn:ngm:class:tokenization",
+        "label": "Tokenization"
       },
       {
-        "id": "urn:ngm:class:model-compression",
-        "label": "Model Compression"
+        "id": "urn:ngm:class:web3",
+        "label": "Web3"
       }
     ],
     "standardizedBy": [
@@ -593,8 +593,8 @@
         "label": "ISO 24165 Digital Token Identifier"
       },
       {
-        "id": "urn:ngm:class:mi-ca-regulation",
-        "label": "MiCA Regulation"
+        "id": "urn:ngm:class:mi-ca",
+        "label": "MiCA"
       },
       {
         "id": "urn:ngm:class:erc-20",
@@ -637,28 +637,28 @@
         "label": "Centralised Exchange"
       },
       {
+        "id": "urn:ngm:class:crypto-regulation",
+        "label": "Crypto Regulation"
+      },
+      {
+        "id": "urn:ngm:class:cryptocurrency-mining",
+        "label": "Cryptocurrency Mining"
+      },
+      {
+        "id": "urn:ngm:class:cryptocurrency-wallet",
+        "label": "Cryptocurrency Wallet"
+      },
+      {
         "id": "urn:ngm:class:decentralised-exchange",
         "label": "Decentralised Exchange"
       },
       {
+        "id": "urn:ngm:class:digital-currency",
+        "label": "Digital Currency"
+      },
+      {
         "id": "urn:ngm:class:ethereum",
         "label": "Ethereum"
-      },
-      {
-        "id": "urn:ngm:class:micro-strategy",
-        "label": "MicroStrategy"
-      },
-      {
-        "id": "urn:ngm:class:neural-network-text-tokenisation",
-        "label": "Neural Network Text Tokenisation"
-      },
-      {
-        "id": "urn:ngm:class:real-world-asset",
-        "label": "Real-World Asset"
-      },
-      {
-        "id": "urn:ngm:class:smart-contract",
-        "label": "Smart Contract"
       }
     ]
   },
@@ -673,8 +673,8 @@
       "label": "ACINQ"
     },
     {
-      "slug": "ai-agent-system",
-      "label": "AI Agent System"
+      "slug": "ai-agent",
+      "label": "AI Agent"
     },
     {
       "slug": "ai-upscaling-and-super-resolution",
@@ -739,10 +739,6 @@
     {
       "slug": "bitcoin-environmental-issues",
       "label": "Bitcoin Environmental Issues"
-    },
-    {
-      "slug": "bitcoin-lightning-network",
-      "label": "Bitcoin Lightning Network"
     },
     {
       "slug": "bitcoin-mining",
@@ -869,12 +865,12 @@
       "label": "LND"
     },
     {
-      "slug": "layer-normalisation",
-      "label": "Layer Normalisation"
+      "slug": "layer-2",
+      "label": "Layer 2"
     },
     {
-      "slug": "layer2",
-      "label": "Layer2"
+      "slug": "layer-normalisation",
+      "label": "Layer Normalisation"
     },
     {
       "slug": "lightning-labs",
@@ -905,8 +901,8 @@
       "label": "Metaverse Ontology"
     },
     {
-      "slug": "micropayments",
-      "label": "Micropayments"
+      "slug": "micropayment",
+      "label": "Micropayment"
     },
     {
       "slug": "model-inversion",
@@ -933,12 +929,16 @@
       "label": "Ordinals"
     },
     {
-      "slug": "payment-channels",
-      "label": "Payment Channels"
+      "slug": "payment-channel",
+      "label": "Payment Channel"
     },
     {
       "slug": "perception-system",
       "label": "Perception System"
+    },
+    {
+      "slug": "permissionless-blockchain",
+      "label": "Permissionless Blockchain"
     },
     {
       "slug": "privacy-preserving-blockchain",
@@ -1001,8 +1001,8 @@
       "label": "Satoshi Nakamoto"
     },
     {
-      "slug": "seg-wit",
-      "label": "SegWit"
+      "slug": "segregated-witness",
+      "label": "Segregated Witness"
     },
     {
       "slug": "self-sovereign-identity",
@@ -1057,8 +1057,8 @@
       "label": "Value Transfer"
     },
     {
-      "slug": "variational-autoencoders",
-      "label": "Variational Autoencoders"
+      "slug": "variational-autoencoder",
+      "label": "Variational Autoencoder"
     },
     {
       "slug": "wallet",
@@ -1077,5 +1077,82 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://bitcoin.org/bitcoin.pdf"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://github.com/bitcoin/bips/blob/master/bip-0141.mediawiki"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://github.com/bitcoin/bips/blob/master/bip-0341.mediawiki"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://github.com/bitcoin/bips/blob/master/bip-0340.mediawiki"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://bitcoin.org/en/releases/0.21.1/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://bitcoin.org/en/halving"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://bitcoin.org/en/releases/30.0/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.congress.gov/crs-product/IF12573"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.sec.gov/newsroom/press-releases/2025-121-sec-approves-generic-listing-standards-commodity-based-trust-shares"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.imf.org/-/media/files/publications/cr/2025/english/1slvea2025001-print-pdf.pdf"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.whitehouse.gov/fact-sheets/2025/07/fact-sheet-president-donald-j-trump-signs-genius-act-into-law/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.jbs.cam.ac.uk/2025/cambridge-study-sustainable-energy-rising-in-bitcoin-mining/"
+    },
+    {
+      "id": "14",
+      "rel": "standard",
+      "resource": "https://bitcoin.org/bip/360/"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://cointelegraph.com/news/bitcoin-core-v30-controversial-op-return-function-now-live"
+    },
+    {
+      "id": "16",
+      "rel": "standard",
+      "resource": "https://github.com/bitcoin/bips/blob/master/bip-0327.mediawiki"
+    }
+  ]
 }

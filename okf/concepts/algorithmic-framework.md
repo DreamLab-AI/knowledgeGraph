@@ -4,7 +4,7 @@ type: Class
 title: Algorithmic Framework
 resource: urn:ngm:class:algorithmic-framework
 domain: artificial-intelligence
-description: An Algorithmic Framework is a structured collection of algorithms, data structures, and design principles that together provide a reusable computational scaffold for solving a class of related problems. It abstracts common patterns of search, optimisation, inference, and decision-making into composable building blocks that can be instantiated and extended for specific applications. Algorithmic fra
+description: An Algorithmic Framework is a reusable computational scaffold that fixes the structure of a family of algorithms (its search strategy, update rule or inference procedure, and the guarantees that follow) while leaving problem-specific parts such as cost functions, transition models, heuristics and data representations to be supplied by the user. Because properties are proved once at the framework l
 maturity: emerging
 quality: 0.75
 is-a:
@@ -22,9 +22,8 @@ requires:
   - urn:ngm:class:computational-complexity-theory
   - urn:ngm:class:data-structure
   - urn:ngm:class:mathematical-logic
-  - urn:ngm:class:computational-complexity-theory
 enables:
-  - urn:ngm:class:procedural-content-generation
+  - urn:ngm:class:procedural-generation
   - urn:ngm:class:automated-planning
   - urn:ngm:class:inference
   - urn:ngm:class:reinforcement-learning
@@ -44,7 +43,7 @@ uses:
   - urn:ngm:class:monte-carlo-methods
   - urn:ngm:class:evolutionary-algorithm
   - urn:ngm:class:gradient-descent
-  - urn:ngm:class:evolutionary-algorithm
+  - urn:ngm:class:branch-and-bound
 supports:
   - urn:ngm:class:bayesian-inference
   - urn:ngm:class:optimization-technique
@@ -55,9 +54,9 @@ relatedTo:
   - urn:ngm:class:optimization-technique
   - urn:ngm:class:algorithmic-complexity
   - urn:ngm:class:machine-learning
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:23:26Z"}
 ---
 
 # Algorithmic Framework
 
-An Algorithmic Framework is a structured collection of algorithms, data structures, and design principles that together provide a reusable computational scaffold for solving a class of related problems. It abstracts common patterns of search, optimisation, inference, and decision-making into composable building blocks that can be instantiated and extended for specific applications. Algorithmic frameworks underpin fields such as machine learning, procedural content generation, automated planning, and symbolic reasoning by providing principled, reproducible computational architectures.
+An Algorithmic Framework is a reusable computational scaffold that fixes the structure of a family of algorithms (its search strategy, update rule or inference procedure, and the guarantees that follow) while leaving problem-specific parts such as cost functions, transition models, heuristics and data representations to be supplied by the user. Because properties are proved once at the framework level, they carry over to every conforming instantiation. Dynamic programming, branch and bound, Monte Carlo sampling, evolutionary search and gradient-based optimisation are the classic examples.

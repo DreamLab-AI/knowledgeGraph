@@ -26,7 +26,7 @@ bridgesTo:
   - urn:ngm:class:governance
 uses:
   - urn:ngm:class:digital-signature
-  - urn:ngm:class:cryptographic-keys
+  - urn:ngm:class:cryptographic-key
   - urn:ngm:class:public-key-cryptography
   - urn:ngm:class:x-509-certificate
 supports:

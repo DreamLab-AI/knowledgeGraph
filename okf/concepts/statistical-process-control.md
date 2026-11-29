@@ -29,7 +29,6 @@ uses:
 supports:
   - urn:ngm:class:industrial-automation
   - urn:ngm:class:process-control
-  - urn:ngm:class:industrial-automation
 partOf:
   - urn:ngm:class:quality-control
 relatedTo:

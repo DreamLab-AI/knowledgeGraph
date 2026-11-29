@@ -74,10 +74,6 @@
       {
         "id": "urn:ngm:class:real-time-analytics",
         "label": "Real-Time Analytics"
-      },
-      {
-        "id": "urn:ngm:class:lakehouse-architecture",
-        "label": "Data Lakehouse"
       }
     ],
     "dependsOn": [
@@ -127,10 +123,6 @@
       {
         "id": "urn:ngm:class:data-pipeline",
         "label": "Data Pipeline"
-      },
-      {
-        "id": "urn:ngm:class:data-catalogue",
-        "label": "Data Catalogue"
       },
       {
         "id": "urn:ngm:class:data-catalogue",
@@ -214,8 +206,8 @@
         "label": "Data Storage"
       },
       {
-        "id": "urn:ngm:class:database-system",
-        "label": "Database System"
+        "id": "urn:ngm:class:database",
+        "label": "Database"
       }
     ],
     "requires": [
@@ -282,8 +274,8 @@
         "label": "Distributed Collaboration"
       },
       {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
       }
     ],
     "contrastsWith": [
@@ -330,6 +322,12 @@
         "label": "Telecollaboration"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:ai-infrastructure",
@@ -370,8 +368,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -461,12 +459,16 @@
       "label": "Master Data Management"
     },
     {
-      "slug": "rdf-store",
-      "label": "RDF Store"
+      "slug": "proteomics",
+      "label": "Proteomics"
     },
     {
       "slug": "semantic-metadata-registry",
       "label": "Semantic Metadata Registry"
+    },
+    {
+      "slug": "triple-store",
+      "label": "Triple Store"
     }
   ],
   "reviewBinding": {

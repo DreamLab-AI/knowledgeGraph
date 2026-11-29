@@ -4,18 +4,18 @@
   "slug": "embedding-search",
   "public": true,
   "classIri": "urn:ngm:class:embedding-search",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Embedding search is a retrieval paradigm in which queries and documents are encoded into dense vector representations in a shared semantic space, and similarity\u2014typically measured by cosine distance or dot product\u2014is used to rank and retrieve the most relevant items. Unlike keyword-based search, embedding search captures semantic relatedness, enabling matches on meaning rather than exact lexical overlap.",
+  "definition": "Embedding search is a retrieval method in which a neural encoder maps queries and documents (text, images or other media) to dense vectors in a shared space, and results are ranked by vector similarity, usually cosine similarity or inner product. Because relevance is judged on meaning rather than shared words, it finds matches that keyword search misses. Practical systems pair it with an approximate nearest-neighbour index so that very large collections can be searched in milliseconds.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:semantic-search",
@@ -74,8 +74,8 @@
         "label": "Vector Search"
       },
       {
-        "id": "urn:ngm:class:vector-embedding",
-        "label": "Vector Embedding"
+        "id": "urn:ngm:class:embedding",
+        "label": "Embedding"
       },
       {
         "id": "urn:ngm:class:vector-database",
@@ -142,13 +142,13 @@
         "label": "Contrastive Learning"
       },
       {
-        "id": "urn:ngm:class:embeddings",
+        "id": "urn:ngm:class:embedding",
         "label": "Sentence Embeddings"
       }
     ],
     "implements": [
       {
-        "id": "urn:ngm:class:bi-encoder-architecture",
+        "id": "urn:ngm:class:bi-encoder",
         "label": "Bi-Encoder Architecture"
       },
       {
@@ -178,7 +178,7 @@
         "label": "BM25"
       },
       {
-        "id": "urn:ngm:class:tf-idf-retrieval",
+        "id": "urn:ngm:class:tf-idf",
         "label": "TF-IDF Retrieval"
       },
       {
@@ -197,8 +197,8 @@
     "bridgesTo": [],
     "uses": [
       {
-        "id": "urn:ngm:class:vector-embedding",
-        "label": "Vector Embedding"
+        "id": "urn:ngm:class:embedding",
+        "label": "Embedding"
       },
       {
         "id": "urn:ngm:class:vector-store",
@@ -296,8 +296,8 @@
         "label": "Dense Retrieval"
       },
       {
-        "id": "urn:ngm:class:hybrid-retrieval",
-        "label": "Hybrid Retrieval"
+        "id": "urn:ngm:class:hybrid-search",
+        "label": "Hybrid Search"
       },
       {
         "id": "urn:ngm:class:colbert-late-interaction",
@@ -360,16 +360,16 @@
   "inheritedRelations": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:hybrid-retrieval",
-        "label": "Hybrid Retrieval"
+        "id": "urn:ngm:class:hybrid-search",
+        "label": "Hybrid Search"
       },
       {
         "id": "urn:ngm:class:inverted-index",
         "label": "Inverted Index"
       },
       {
-        "id": "urn:ngm:class:reranker",
-        "label": "Reranker"
+        "id": "urn:ngm:class:reranking",
+        "label": "Reranking"
       },
       {
         "id": "urn:ngm:class:query-processing",
@@ -502,6 +502,10 @@
     ],
     "contrastsWith": [
       {
+        "id": "urn:ngm:class:full-text-search",
+        "label": "Full-Text Search"
+      },
+      {
         "id": "urn:ngm:class:data-mining",
         "label": "Data Mining"
       },
@@ -532,16 +536,12 @@
         "label": "Spatial Search"
       },
       {
-        "id": "urn:ngm:class:knowledge-graphs",
-        "label": "Knowledge Graphs"
+        "id": "urn:ngm:class:knowledge-graph",
+        "label": "Knowledge Graph"
       },
       {
         "id": "urn:ngm:class:multimodal-ai-architecture-ai",
         "label": "Multimodal AI"
-      },
-      {
-        "id": "urn:ngm:class:knowledge-graph",
-        "label": "Knowledge Graph"
       },
       {
         "id": "urn:ngm:class:blockchain",
@@ -550,6 +550,10 @@
       {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
+      },
+      {
+        "id": "urn:ngm:class:robotics",
+        "label": "Robotics"
       }
     ],
     "uses": [
@@ -562,16 +566,16 @@
         "label": "Semantic Search"
       },
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
         "id": "urn:ngm:class:vector-database",
         "label": "Vector Database"
       },
       {
-        "id": "urn:ngm:class:word-embeddings",
-        "label": "Word Embeddings"
+        "id": "urn:ngm:class:word-embedding",
+        "label": "Word Embedding"
       },
       {
         "id": "urn:ngm:class:deep-learning",
@@ -614,16 +618,16 @@
         "label": "Knowledge Graph"
       },
       {
-        "id": "urn:ngm:class:knowledge-graphs",
-        "label": "Knowledge Graphs"
-      },
-      {
         "id": "urn:ngm:class:ontology",
         "label": "Ontology"
       },
       {
         "id": "urn:ngm:class:question-answering",
         "label": "Question Answering"
+      },
+      {
+        "id": "urn:ngm:class:vector-search",
+        "label": "Vector Search"
       },
       {
         "id": "urn:ngm:class:machine-learning",
@@ -646,17 +650,177 @@
       "label": "AI companions"
     },
     {
+      "slug": "agent",
+      "label": "Agent"
+    },
+    {
       "slug": "agentic-rag",
       "label": "Agentic RAG"
     },
     {
-      "slug": "agents",
-      "label": "Agents"
+      "slug": "ms-marco",
+      "label": "MS MARCO"
+    },
+    {
+      "slug": "neural-information-retrieval",
+      "label": "Neural Information Retrieval"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://jmlr.org/papers/v3/bengio03a.html"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1301.3781"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/D14-1162/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1810.04805"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1908.10084"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2004.04906"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1603.09320"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1702.08734"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1908.10396"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2004.12832"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2112.01488"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2205.13147"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2212.03533"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2103.00020"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2104.08663"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2210.07316"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2502.13595"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2506.05176"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-embedding-2-generally-available/"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2605.27295"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://openai.com/index/new-embedding-models-and-api-updates/"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/1571941.1572114"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2508.21038"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2310.06816"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2107.05720"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2112.09118"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2404.12096"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2507.21989"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2309.07597"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://github.com/pgvector/pgvector"
+    }
+  ]
 }

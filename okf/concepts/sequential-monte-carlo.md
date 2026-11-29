@@ -20,7 +20,7 @@ enables:
   - urn:ngm:class:simultaneous-localisation-and-mapping
 dependsOn:
   - urn:ngm:class:probability-theory
-  - urn:ngm:class:stochastic-processes
+  - urn:ngm:class:stochastic-process
 implements:
   - urn:ngm:class:hidden-markov-model
   - urn:ngm:class:state-space-model

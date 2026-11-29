@@ -4,7 +4,7 @@ type: Class
 title: Prompt Tuning
 resource: urn:ngm:class:prompt-tuning
 domain: machine-learning
-description: Prompt Tuning is a parameter-efficient fine-tuning method that learns continuous soft prompt embeddings prepended to the input sequence, whilst keeping all pre-trained model weights frozen. It optimises task-specific prompts in the embedding space using gradient descent, requiring as little as 0.01% of model parameters and enabling efficient multi-task deployment from a single frozen backbone.
+description: "Prompt tuning is a parameter-efficient method for adapting a frozen pre-trained language model to a task by learning a short sequence of continuous vectors, called a soft prompt, that is prepended to the embedded input. Only the soft prompt is trained, by gradient descent on task data, so each task needs a very small file rather than a full copy of the model. The term was introduced for T5 models "
 maturity: emerging
 quality: 0.68
 is-a:
@@ -41,10 +41,10 @@ partOf:
 relatedTo:
   - urn:ngm:class:fine-tuning
   - urn:ngm:class:foundation-model
-  - urn:ngm:class:chain-of-thought-prompting
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:chain-of-thought
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:09:53Z"}
 ---
 
 # Prompt Tuning
 
-Prompt Tuning is a parameter-efficient fine-tuning method that learns continuous soft prompt embeddings prepended to the input sequence, whilst keeping all pre-trained model weights frozen. It optimises task-specific prompts in the embedding space using gradient descent, requiring as little as 0.01% of model parameters and enabling efficient multi-task deployment from a single frozen backbone.
+Prompt tuning is a parameter-efficient method for adapting a frozen pre-trained language model to a task by learning a short sequence of continuous vectors, called a soft prompt, that is prepended to the embedded input. Only the soft prompt is trained, by gradient descent on task data, so each task needs a very small file rather than a full copy of the model. The term was introduced for T5 models in 2021.

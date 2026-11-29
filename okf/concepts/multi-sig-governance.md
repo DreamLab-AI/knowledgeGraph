@@ -4,14 +4,14 @@ type: Class
 title: Multi Sig Governance
 resource: urn:ngm:class:multi-sig-governance
 domain: blockchain
-description: Multi-signature (multi-sig) governance is a cryptographic threshold-signature scheme requiring m-of-n authorised keyholders to co-sign a transaction or message before it executes, eliminating single points of failure in digital-asset control and enabling graduated, committee-based decision-making...
+description: "Multi-signature (multi-sig) governance is the practice of controlling an on-chain asset, contract or protocol so that no single key can act alone: an action takes effect only when at least m of n designated signers approve it. The rule is enforced by the signature-verification layer of a blockchain, a smart contract or a threshold-signing protocol, not by administrative policy. It underpins DAO tr"
 maturity: established
 quality: 0.52
 is-a:
   - urn:ngm:class:bc-governance-and-regulation
   - urn:ngm:class:blockchain-governance
   - urn:ngm:class:cryptographic-protocol
-  - urn:ngm:class:access-control-system
+  - urn:ngm:class:access-control
   - urn:ngm:class:digital-signature
   - urn:ngm:class:threshold-cryptography
   - urn:ngm:class:committee-governance
@@ -20,21 +20,16 @@ hasPart:
   - urn:ngm:class:hardware-wallet
   - urn:ngm:class:script
   - urn:ngm:class:quorum
-  - urn:ngm:class:cryptographic-signing
+  - urn:ngm:class:cryptographic-signature
   - urn:ngm:class:timelock
   - urn:ngm:class:transaction
   - urn:ngm:class:policy-engine
   - urn:ngm:class:threshold-cryptography
   - urn:ngm:class:digital-signature
-  - urn:ngm:class:cryptographic-signing
-  - urn:ngm:class:script
   - urn:ngm:class:threshold-parameter
-  - urn:ngm:class:quorum
   - urn:ngm:class:signer-ceremony
-  - urn:ngm:class:transaction
   - urn:ngm:class:guardian-set
   - urn:ngm:class:mpc-key-share
-  - urn:ngm:class:timelock
   - urn:ngm:class:nonce-commitment
 requires:
   - urn:ngm:class:distributed-key-generation
@@ -45,9 +40,6 @@ requires:
   - urn:ngm:class:ecdsa
   - urn:ngm:class:elliptic-curve-cryptography
   - urn:ngm:class:public-key-cryptography
-  - urn:ngm:class:secure-storage
-  - urn:ngm:class:coordination-protocol
-  - urn:ngm:class:schnorr-signatures
 enables:
   - urn:ngm:class:bitcoin-proof-of-work-protocol-etf-custody
   - urn:ngm:class:cross-chain-bridge
@@ -58,9 +50,8 @@ enables:
   - urn:ngm:class:treasury-management
   - urn:ngm:class:emergency-response-governance
   - urn:ngm:class:protocol-upgrade-control
-  - urn:ngm:class:cross-chain-bridge
 dependsOn:
-  - urn:ngm:class:schnorr-signatures
+  - urn:ngm:class:schnorr-signature
   - urn:ngm:class:bitcoin-script
   - urn:ngm:class:ethereum-smart-contract-platform-smart-contracts
   - urn:ngm:class:bip-340
@@ -77,9 +68,7 @@ implements:
   - urn:ngm:class:mu-sig-2
   - urn:ngm:class:pay-to-script-hash
   - urn:ngm:class:gnosis-safe
-  - urn:ngm:class:threshold-signature-scheme
   - urn:ngm:class:roast-protocol
-  - urn:ngm:class:gnosis-safe
   - urn:ngm:class:gg20-protocol
   - urn:ngm:class:cggmp21-protocol
 contrastsWith:
@@ -102,22 +91,15 @@ uses:
   - urn:ngm:class:trezor
   - urn:ngm:class:safe-wallet
   - urn:ngm:class:squads-protocol
-  - urn:ngm:class:fireblocks
-  - urn:ngm:class:argent
-  - urn:ngm:class:bit-go
-  - urn:ngm:class:copper-co
 supports:
   - urn:ngm:class:bitcoin-proof-of-work-protocol-etf-custody
   - urn:ngm:class:defi-protocol
-  - urn:ngm:class:institutional-digital-asset-custody
+  - urn:ngm:class:institutional-custody
   - urn:ngm:class:layer-2-security-council
   - urn:ngm:class:regulatory-compliance
   - urn:ngm:class:payment-system
   - urn:ngm:class:decentralised-autonomous-organisation
   - urn:ngm:class:lightning-network
-  - urn:ngm:class:defi-protocol
-  - urn:ngm:class:regulatory-compliance
-  - urn:ngm:class:payment-system
 standardizedBy:
   - urn:ngm:class:bip-11
   - urn:ngm:class:bip-16
@@ -131,20 +113,18 @@ standardizedBy:
   - urn:ngm:class:rfc-9591
   - urn:ngm:class:nist-ir-8214b
 relatedTo:
-  - urn:ngm:class:access-control-system
   - urn:ngm:class:bitcoin-proof-of-work-protocol-technical-overview
   - urn:ngm:class:blockchain-network
   - urn:ngm:class:cryptography-security-and-privacy
-  - urn:ngm:class:digital-signature
   - urn:ngm:class:ethereum
   - urn:ngm:class:governance-token
   - urn:ngm:class:lightning-network
   - urn:ngm:class:smart-contract
   - urn:ngm:class:taproot-assets
   - urn:ngm:class:treasury-management
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:59:51Z"}
 ---
 
 # Multi Sig Governance
 
-Multi-signature (multi-sig) governance is a cryptographic threshold-signature scheme requiring m-of-n authorised keyholders to co-sign a transaction or message before it executes, eliminating single points of failure in digital-asset control and enabling graduated, committee-based decision-making...
+Multi-signature (multi-sig) governance is the practice of controlling an on-chain asset, contract or protocol so that no single key can act alone: an action takes effect only when at least m of n designated signers approve it. The rule is enforced by the signature-verification layer of a blockchain, a smart contract or a threshold-signing protocol, not by administrative policy. It underpins DAO treasuries, exchange cold storage, institutional custody and the emergency powers of layer-2 networks.

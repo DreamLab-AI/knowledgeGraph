@@ -54,8 +54,8 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       }
     ],
     "implements": [
@@ -150,20 +150,20 @@
         "label": "Quantisation"
       },
       {
+        "id": "urn:ngm:class:batch-inference",
+        "label": "Batch Inference"
+      },
+      {
+        "id": "urn:ngm:class:continuous-batching",
+        "label": "Continuous Batching"
+      },
+      {
+        "id": "urn:ngm:class:flash-attention",
+        "label": "Flash Attention"
+      },
+      {
         "id": "urn:ngm:class:forward-pass",
         "label": "Forward Pass"
-      },
-      {
-        "id": "urn:ngm:class:post-processing",
-        "label": "Post Processing"
-      },
-      {
-        "id": "urn:ngm:class:token-generation",
-        "label": "Token Generation"
-      },
-      {
-        "id": "urn:ngm:class:computer-vision",
-        "label": "Computer Vision"
       }
     ],
     "requires": [
@@ -180,16 +180,24 @@
         "label": "Machine Learning Model"
       },
       {
-        "id": "urn:ngm:class:computational-infrastructure",
-        "label": "Computational Infrastructure"
+        "id": "urn:ngm:class:gpu-acceleration",
+        "label": "GPU Acceleration"
       },
       {
-        "id": "urn:ngm:class:neural-network",
-        "label": "Neural Network"
+        "id": "urn:ngm:class:hardware-accelerator",
+        "label": "Hardware Accelerator"
       },
       {
-        "id": "urn:ngm:class:training-data",
-        "label": "Training Data"
+        "id": "urn:ngm:class:inference-engine",
+        "label": "Inference Engine"
+      },
+      {
+        "id": "urn:ngm:class:inference-runtime",
+        "label": "Inference Runtime"
+      },
+      {
+        "id": "urn:ngm:class:model-training",
+        "label": "Model Training"
       }
     ],
     "enables": [
@@ -218,12 +226,12 @@
         "label": "Real-Time Inference at Edge"
       },
       {
-        "id": "urn:ngm:class:edge-ai",
-        "label": "Edge AI"
+        "id": "urn:ngm:class:autonomous-agent",
+        "label": "Autonomous Agents"
       },
       {
-        "id": "urn:ngm:class:real-time-ai",
-        "label": "Real-Time AI"
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
       }
     ],
     "dependsOn": [
@@ -256,8 +264,18 @@
         "label": "Compute Resource"
       },
       {
-        "id": "urn:ngm:class:model-training",
-        "label": "Model Training"
+        "id": "urn:ngm:class:deep-learning",
+        "label": "Deep Learning"
+      }
+    ],
+    "implements": [
+      {
+        "id": "urn:ngm:class:distributed-inference",
+        "label": "Distributed Inference"
+      },
+      {
+        "id": "urn:ngm:class:model-serving",
+        "label": "Model Serving"
       }
     ],
     "contrastsWith": [
@@ -282,8 +300,8 @@
         "label": "Fine-Tuning"
       },
       {
-        "id": "urn:ngm:class:training",
-        "label": "Training"
+        "id": "urn:ngm:class:model-training",
+        "label": "Model Training"
       }
     ],
     "bridgesTo": [
@@ -294,6 +312,14 @@
       {
         "id": "urn:ngm:class:virtual-memory-management",
         "label": "Virtual Memory Management"
+      },
+      {
+        "id": "urn:ngm:class:cloud-computing",
+        "label": "Cloud Computing"
+      },
+      {
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:edge-computing",
@@ -310,14 +336,6 @@
       {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
-      },
-      {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
-      },
-      {
-        "id": "urn:ngm:class:telecollaboration",
-        "label": "Telecollaboration"
       }
     ],
     "uses": [
@@ -350,8 +368,8 @@
         "label": "Speculative Decoding"
       },
       {
-        "id": "urn:ngm:class:inference-hardware",
-        "label": "Inference Hardware"
+        "id": "urn:ngm:class:ai-model",
+        "label": "AI Model"
       }
     ],
     "supports": [
@@ -364,8 +382,20 @@
         "label": "MLOps"
       },
       {
+        "id": "urn:ngm:class:ai-governance",
+        "label": "AI Governance"
+      },
+      {
+        "id": "urn:ngm:class:model-monitoring",
+        "label": "Model Monitoring"
+      },
+      {
         "id": "urn:ngm:class:model-serving",
         "label": "Model Serving"
+      },
+      {
+        "id": "urn:ngm:class:retrieval-augmented-generation",
+        "label": "Retrieval-Augmented Generation"
       }
     ],
     "standardizedBy": [
@@ -430,8 +460,8 @@
   "wikilinks": [],
   "backlinks": [
     {
-      "slug": "attention-mechanisms",
-      "label": "Attention Mechanisms"
+      "slug": "attention-mechanism",
+      "label": "Attention Mechanism"
     },
     {
       "slug": "continuous-batching",

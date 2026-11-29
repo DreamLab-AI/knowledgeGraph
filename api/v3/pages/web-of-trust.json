@@ -86,10 +86,6 @@
         "label": "Reputation System"
       },
       {
-        "id": "urn:ngm:class:trust-establishment",
-        "label": "Trust Establishment"
-      },
-      {
         "id": "urn:ngm:class:security",
         "label": "Security"
       }
@@ -432,8 +428,8 @@
         "label": "Firewall"
       },
       {
-        "id": "urn:ngm:class:intrusion-detection-system",
-        "label": "Intrusion Detection System"
+        "id": "urn:ngm:class:intrusion-detection",
+        "label": "Intrusion Detection"
       }
     ],
     "supports": [

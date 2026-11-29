@@ -4,7 +4,7 @@ type: Class
 title: GPTs and Custom Assistants
 resource: urn:ngm:class:gpts-and-custom-assistants
 domain: artificial-intelligence
-description: GPTs and Custom Assistants are a family of user-configured task-specific applications built on top of foundation large language models in which a vendor exposes a no-code or low-code authoring surface that lets a user, an enterprise administrator, or a third-party developer compose a persistent a...
+description: "GPTs and custom assistants are persistent, user-configured applications built on a general-purpose large language model. An author combines a written system prompt, a small set of reference files and optional connections to external tools or data, without changing the model's weights. Vendors including OpenAI, Anthropic, Google and Microsoft each offer an authoring surface for this pattern, which "
 maturity: established
 quality: 0.52
 is-a:
@@ -21,7 +21,6 @@ hasPart:
   - urn:ngm:class:system-prompt
   - urn:ngm:class:tool-definition
   - urn:ngm:class:vector-store
-  - urn:ngm:class:openapi
   - urn:ngm:class:conversation-starter
   - urn:ngm:class:visibility-setting
 requires:
@@ -30,7 +29,6 @@ requires:
   - urn:ngm:class:foundation-model
   - urn:ngm:class:context-window
   - urn:ngm:class:function-calling
-  - urn:ngm:class:foundation-model
 enables:
   - urn:ngm:class:enterprise-knowledge-surfacing
   - urn:ngm:class:personalised-ai
@@ -53,12 +51,12 @@ implements:
 contrastsWith:
   - urn:ngm:class:foundation-model
   - urn:ngm:class:fine-tuned-models
-  - urn:ngm:class:agents
+  - urn:ngm:class:agent
   - urn:ngm:class:rule-based-chatbots
 uses:
   - urn:ngm:class:bm25
   - urn:ngm:class:chunking
-  - urn:ngm:class:embeddings
+  - urn:ngm:class:embedding
   - urn:ngm:class:gpt-5
   - urn:ngm:class:claude
   - urn:ngm:class:gemini-multimodal-language-model
@@ -77,18 +75,17 @@ standardizedBy:
   - urn:ngm:class:oauth-2-0
   - urn:ngm:class:openapi
   - urn:ngm:class:model-context-protocol
-  - urn:ngm:class:openapi
 relatedTo:
-  - urn:ngm:class:google-ai-technology-corporation-gemini
+  - urn:ngm:class:gemini-multimodal-language-model
   - urn:ngm:class:agent-frameworks
   - urn:ngm:class:constitutional-ai-training-methodology-language-model-family
   - urn:ngm:class:instruction-following-conversational-ai-system
   - urn:ngm:class:microsoft-copilot
   - urn:ngm:class:prompt-engineering
   - urn:ngm:class:plugins
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:59:51Z"}
 ---
 
 # GPTs and Custom Assistants
 
-GPTs and Custom Assistants are a family of user-configured task-specific applications built on top of foundation large language models in which a vendor exposes a no-code or low-code authoring surface that lets a user, an enterprise administrator, or a third-party developer compose a persistent a...
+GPTs and custom assistants are persistent, user-configured applications built on a general-purpose large language model. An author combines a written system prompt, a small set of reference files and optional connections to external tools or data, without changing the model's weights. Vendors including OpenAI, Anthropic, Google and Microsoft each offer an authoring surface for this pattern, which sits between a raw model API and a fully autonomous agent.

@@ -3,8 +3,8 @@ okf_version: "0.2"
 type: Class
 title: AAAI
 resource: urn:ngm:class:aaai
-domain: ai
-description: AAAI (the Association for the Advancement of Artificial Intelligence), founded in 1979 under the original name 'American Association for Artificial Intelligence' and renamed in 2007, is the principal non-profit scientific society devoted to advancing research in and responsible use of artificial intelligence. It is best known for its flagship annual peer-reviewed conference — one of the most selec
+domain: artificial-intelligence
+description: AAAI, the Association for the Advancement of Artificial Intelligence, is a US-based non-profit scientific society for the field of artificial intelligence. Founded in 1979 as the American Association for Artificial Intelligence, it runs the annual AAAI Conference on Artificial Intelligence, a large, broad and selective peer-reviewed meeting, together with smaller conferences, symposia and workshop
 maturity: mature
 quality: 0.9
 is-a:
@@ -51,7 +51,6 @@ standardizedBy:
   - urn:ngm:class:double-blind-review
 relatedTo:
   - urn:ngm:class:scientific-conference
-  - urn:ngm:class:academic-conference
   - urn:ngm:class:research-institution
   - urn:ngm:class:knowledge-representation
   - urn:ngm:class:symbolic-ai
@@ -72,9 +71,9 @@ relatedTo:
   - urn:ngm:class:causal-inference
   - urn:ngm:class:human-computer-interaction
   - urn:ngm:class:open-review
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T01:00:00Z"}
 ---
 
 # AAAI
 
-AAAI (the Association for the Advancement of Artificial Intelligence), founded in 1979 under the original name 'American Association for Artificial Intelligence' and renamed in 2007, is the principal non-profit scientific society devoted to advancing research in and responsible use of artificial intelligence. It is best known for its flagship annual peer-reviewed conference — one of the most selective and broadly scoped venues in AI — alongside the AI, Ethics and Society (AIES) conference, symposia, workshops, and the journal AI Magazine. AAAI also engages in education, public communication, and policy discussion concerning AI; administers the AAAI Fellows Program recognising sustained contributions to the discipline; and maintains historical continuity as the first professional society dedicated exclusively to AI, founded by leaders including Allen Newell, Edward Feigenbaum, Marvin Minsky, and John McCarthy. AAAI 2026 — the 40th annual conference — received 23,680 submissions and accepted 4,167 papers at a 17.6% acceptance rate, making it the most competitive edition in the conference's history.
+AAAI, the Association for the Advancement of Artificial Intelligence, is a US-based non-profit scientific society for the field of artificial intelligence. Founded in 1979 as the American Association for Artificial Intelligence, it runs the annual AAAI Conference on Artificial Intelligence, a large, broad and selective peer-reviewed meeting, together with smaller conferences, symposia and workshops. It also publishes AI Magazine and its proceedings series, and it elects AAAI Fellows and presents annual paper awards.

@@ -8,7 +8,7 @@ description: Token issuance is the process by which a blockchain protocol or sma
 maturity: established
 quality: 0.62
 is-a:
-  - urn:ngm:class:token-economics
+  - urn:ngm:class:tokenomics
 hasPart:
   - urn:ngm:class:governance-token
   - urn:ngm:class:digital-asset
@@ -27,7 +27,7 @@ supports:
   - urn:ngm:class:validator
   - urn:ngm:class:treasury-management
 partOf:
-  - urn:ngm:class:token-economics
+  - urn:ngm:class:tokenomics
   - urn:ngm:class:tokenomics
 relatedTo:
   - urn:ngm:class:blockchain

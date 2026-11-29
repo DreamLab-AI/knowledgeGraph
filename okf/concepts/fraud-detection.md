@@ -24,7 +24,7 @@ dependsOn:
   - urn:ngm:class:explainable-ai
 contrastsWith:
   - urn:ngm:class:threat-intelligence
-  - urn:ngm:class:intrusion-detection-systems
+  - urn:ngm:class:intrusion-detection
 bridgesTo:
   - urn:ngm:class:blockchain-analytics
   - urn:ngm:class:federated-learning
@@ -35,9 +35,7 @@ uses:
   - urn:ngm:class:natural-language-processing
   - urn:ngm:class:stream-processing
   - urn:ngm:class:anomaly-detection
-  - urn:ngm:class:machine-learning
   - urn:ngm:class:behavioural-biometrics
-  - urn:ngm:class:stream-processing
 relatedTo:
   - urn:ngm:class:cybersecurity
   - urn:ngm:class:digital-identity

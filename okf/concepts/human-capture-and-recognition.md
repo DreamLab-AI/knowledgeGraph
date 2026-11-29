@@ -17,11 +17,10 @@ hasPart:
   - urn:ngm:class:biometric-analysis
   - urn:ngm:class:reality-modeling
 requires:
-  - urn:ngm:class:rb-0077-depth-camera
+  - urn:ngm:class:depth-camera
   - urn:ngm:class:optical-sensors
   - urn:ngm:class:computer-vision
-  - urn:ngm:class:machine-learning-discipline-models
-  - urn:ngm:class:rb-0077-depth-camera
+  - urn:ngm:class:machine-learning-discipline-model
 enables:
   - urn:ngm:class:avatar-creation
   - urn:ngm:class:digital-twin-generation

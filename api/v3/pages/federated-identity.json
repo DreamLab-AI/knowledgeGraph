@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Federated Identity is an architectural paradigm in which a user authenticates once with a trusted Identity Provider and receives a signed assertion that is accepted by multiple independent relying-party services across organisational or administrative boundaries, eliminating per-service credential stores. The federation relationship is governed by bilateral or multilateral trust agreements and implemented through standard protocols such as SAML 2.0, OpenID Connect, and OAuth 2.0, which define how authentication tokens are issued, transported, and cryptographically verified. Federated identity is foundational to enterprise single sign-on, cross-institutional academic collaboration, and consumer social-login ecosystems, and is actively converging with decentralised-identity models that replace central providers with holder-controlled cryptographic credentials.",
+  "definition": "Federated identity is an arrangement in which a user authenticates once with a trusted identity provider and that provider vouches for them, through a signed assertion or token, to independent services in other organisations or administrative domains. Trust between the parties is established through agreed protocols, cryptographic keys and, often, governing policy frameworks. The services never handle the user's primary credentials. It underpins enterprise single sign-on, research and education access, social login and national digital identity schemes.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:identity-management",
@@ -32,16 +32,12 @@
         "label": "Identity Provider"
       },
       {
-        "id": "urn:ngm:class:provider",
+        "id": "urn:ngm:class:ai-provider",
         "label": "Service Provider"
       },
       {
         "id": "urn:ngm:class:trust-framework",
         "label": "Trust Framework"
-      },
-      {
-        "id": "urn:ngm:class:provider",
-        "label": "Service Provider"
       },
       {
         "id": "urn:ngm:class:security-assertion",
@@ -60,10 +56,6 @@
       {
         "id": "urn:ngm:class:authentication-standards",
         "label": "Authentication Standards"
-      },
-      {
-        "id": "urn:ngm:class:digital-certificate",
-        "label": "Digital Certificates"
       }
     ],
     "enables": [
@@ -184,12 +176,12 @@
         "label": "SCIM"
       },
       {
-        "id": "urn:ngm:class:privileged-access-management",
-        "label": "Privilege Access Management"
+        "id": "urn:ngm:class:federated-credential-exchange",
+        "label": "Federated Credential Exchange"
       },
       {
-        "id": "urn:ngm:class:directory-service",
-        "label": "Directory Services"
+        "id": "urn:ngm:class:trust-framework-policy",
+        "label": "Trust Framework Policy"
       }
     ]
   },
@@ -223,6 +215,18 @@
   "inheritedRelations": {
     "hasPart": [
       {
+        "id": "urn:ngm:class:audit-trail",
+        "label": "Audit Trail"
+      },
+      {
+        "id": "urn:ngm:class:authentication-service",
+        "label": "Authentication Service"
+      },
+      {
+        "id": "urn:ngm:class:authorisation-engine",
+        "label": "Authorisation Engine"
+      },
+      {
         "id": "urn:ngm:class:decentralised-identifier",
         "label": "Decentralised Identifier"
       },
@@ -231,34 +235,42 @@
         "label": "Digital Wallet"
       },
       {
-        "id": "urn:ngm:class:verifiable-credentials",
-        "label": "Verifiable Credential"
+        "id": "urn:ngm:class:directory-service",
+        "label": "Directory Service"
       },
       {
-        "id": "urn:ngm:class:access-control",
-        "label": "Access Control"
+        "id": "urn:ngm:class:mfa-service",
+        "label": "MFA Service"
       },
       {
-        "id": "urn:ngm:class:authentication",
-        "label": "Authentication"
+        "id": "urn:ngm:class:policy-decision-point",
+        "label": "Policy Decision Point"
+      }
+    ],
+    "requires": [
+      {
+        "id": "urn:ngm:class:api-gateway",
+        "label": "API Gateway"
+      },
+      {
+        "id": "urn:ngm:class:cryptographic-key-management",
+        "label": "Cryptographic Key Management"
       },
       {
         "id": "urn:ngm:class:cryptographic-protocol",
         "label": "Cryptographic Protocol"
       },
       {
-        "id": "urn:ngm:class:cryptography",
-        "label": "Cryptography"
+        "id": "urn:ngm:class:directory-service",
+        "label": "Directory Service"
       },
       {
-        "id": "urn:ngm:class:cybersecurity",
-        "label": "Cybersecurity"
-      }
-    ],
-    "requires": [
+        "id": "urn:ngm:class:hardware-security-module",
+        "label": "Hardware Security Module"
+      },
       {
-        "id": "urn:ngm:class:cryptographic-key-management",
-        "label": "Cryptographic Key Management"
+        "id": "urn:ngm:class:risk-assessment",
+        "label": "Risk Assessment"
       },
       {
         "id": "urn:ngm:class:data-centre",
@@ -267,79 +279,123 @@
       {
         "id": "urn:ngm:class:hardware",
         "label": "Hardware"
-      },
-      {
-        "id": "urn:ngm:class:operating-system",
-        "label": "Operating System"
-      },
-      {
-        "id": "urn:ngm:class:computational-infrastructure",
-        "label": "Computational Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:neural-network",
-        "label": "Neural Network"
-      },
-      {
-        "id": "urn:ngm:class:training-data",
-        "label": "Training Data"
       }
     ],
     "enables": [
       {
+        "id": "urn:ngm:class:audit-trail",
+        "label": "Audit Trail"
+      },
+      {
+        "id": "urn:ngm:class:passwordless-authentication",
+        "label": "Passwordless Authentication"
+      },
+      {
         "id": "urn:ngm:class:privacy-preserving-authentication",
         "label": "Privacy-Preserving Authentication"
+      },
+      {
+        "id": "urn:ngm:class:privileged-access-management",
+        "label": "Privileged Access Management"
+      },
+      {
+        "id": "urn:ngm:class:regulatory-compliance",
+        "label": "Regulatory Compliance"
       },
       {
         "id": "urn:ngm:class:self-sovereign-identity",
         "label": "Self Sovereign Identity"
       },
       {
+        "id": "urn:ngm:class:user-lifecycle-management",
+        "label": "User Lifecycle Management"
+      },
+      {
         "id": "urn:ngm:class:zero-knowledge-proof",
         "label": "Zero-Knowledge Proof"
-      },
-      {
-        "id": "urn:ngm:class:artificial-intelligence",
-        "label": "Artificial Intelligence"
-      },
-      {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
-      },
-      {
-        "id": "urn:ngm:class:distributed-collaboration",
-        "label": "Distributed Collaboration"
-      },
-      {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
-      },
-      {
-        "id": "urn:ngm:class:spatial-computing",
-        "label": "Spatial Computing"
       }
     ],
     "dependsOn": [
       {
+        "id": "urn:ngm:class:api-gateway",
+        "label": "API Gateway"
+      },
+      {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:cryptographic-protocol",
+        "label": "Cryptographic Protocol"
+      },
+      {
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
+      },
+      {
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
+      },
+      {
+        "id": "urn:ngm:class:graph-database",
+        "label": "Graph Database"
+      },
+      {
+        "id": "urn:ngm:class:metadata-management",
+        "label": "Metadata Management"
+      },
+      {
+        "id": "urn:ngm:class:public-key-infrastructure",
+        "label": "Public Key Infrastructure"
       }
     ],
     "implements": [
+      {
+        "id": "urn:ngm:class:fapi-2-0",
+        "label": "FAPI 2.0"
+      },
+      {
+        "id": "urn:ngm:class:fido2",
+        "label": "FIDO2"
+      },
+      {
+        "id": "urn:ngm:class:ldap",
+        "label": "LDAP"
+      },
+      {
+        "id": "urn:ngm:class:oauth-2-0",
+        "label": "OAuth 2.0"
+      },
       {
         "id": "urn:ngm:class:open-id-connect",
         "label": "OpenID Connect"
       },
       {
-        "id": "urn:ngm:class:w3-c-did-specification",
-        "label": "W3C DID Specification"
+        "id": "urn:ngm:class:saml",
+        "label": "SAML"
+      },
+      {
+        "id": "urn:ngm:class:scim-2-0",
+        "label": "SCIM 2.0"
+      },
+      {
+        "id": "urn:ngm:class:w3-c-did",
+        "label": "W3C DID"
       }
     ],
     "contrastsWith": [
+      {
+        "id": "urn:ngm:class:decentralised-identity",
+        "label": "Decentralised Identity"
+      },
+      {
+        "id": "urn:ngm:class:perimeter-security",
+        "label": "Perimeter Security"
+      },
+      {
+        "id": "urn:ngm:class:self-sovereign-identity",
+        "label": "Self-Sovereign Identity"
+      },
       {
         "id": "urn:ngm:class:application-layer",
         "label": "Application Layer"
@@ -377,6 +433,26 @@
     ],
     "uses": [
       {
+        "id": "urn:ngm:class:audit-trail",
+        "label": "Audit Trail"
+      },
+      {
+        "id": "urn:ngm:class:graph-database",
+        "label": "Graph Database"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning",
+        "label": "Machine Learning"
+      },
+      {
+        "id": "urn:ngm:class:metadata-management",
+        "label": "Metadata Management"
+      },
+      {
+        "id": "urn:ngm:class:risk-assessment",
+        "label": "Risk Assessment"
+      },
+      {
         "id": "urn:ngm:class:sidetree-protocol",
         "label": "Sidetree Protocol"
       },
@@ -387,38 +463,58 @@
       {
         "id": "urn:ngm:class:cryptographic-primitive",
         "label": "Cryptographic Primitive"
-      },
-      {
-        "id": "urn:ngm:class:digital-certificate",
-        "label": "Digital Certificate"
       }
     ],
     "supports": [
       {
+        "id": "urn:ngm:class:cloud-computing",
+        "label": "Cloud Computing"
+      },
+      {
         "id": "urn:ngm:class:data-protection",
         "label": "Data Protection"
+      },
+      {
+        "id": "urn:ngm:class:decentralised-identity",
+        "label": "Decentralised Identity"
+      },
+      {
+        "id": "urn:ngm:class:dev-sec-ops",
+        "label": "DevSecOps"
+      },
+      {
+        "id": "urn:ngm:class:digital-identity",
+        "label": "Digital Identity"
       },
       {
         "id": "urn:ngm:class:regulatory-compliance",
         "label": "Regulatory Compliance"
       },
       {
+        "id": "urn:ngm:class:zero-trust-architecture",
+        "label": "Zero Trust Architecture"
+      },
+      {
         "id": "urn:ngm:class:fault-tolerance",
         "label": "Fault Tolerance"
-      },
-      {
-        "id": "urn:ngm:class:high-availability",
-        "label": "High Availability"
-      },
-      {
-        "id": "urn:ngm:class:scalability",
-        "label": "Scalability"
       }
     ],
     "standardizedBy": [
       {
+        "id": "urn:ngm:class:fido-alliance",
+        "label": "FIDO Alliance"
+      },
+      {
         "id": "urn:ngm:class:iso-iec-24760",
         "label": "ISO-IEC 24760"
+      },
+      {
+        "id": "urn:ngm:class:nist",
+        "label": "NIST"
+      },
+      {
+        "id": "urn:ngm:class:oasis",
+        "label": "OASIS"
       },
       {
         "id": "urn:ngm:class:world-wide-web-consortium",
@@ -429,8 +525,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -439,32 +535,32 @@
         "label": "Access Control"
       },
       {
+        "id": "urn:ngm:class:blockchain-network",
+        "label": "Blockchain Network"
+      },
+      {
+        "id": "urn:ngm:class:digital-currency",
+        "label": "Digital Currency"
+      },
+      {
+        "id": "urn:ngm:class:digital-infrastructure",
+        "label": "Digital Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:governance-framework",
+        "label": "Governance Framework"
+      },
+      {
         "id": "urn:ngm:class:hyperledger-indy",
         "label": "Hyperledger Indy"
       },
       {
+        "id": "urn:ngm:class:security-architecture",
+        "label": "Security Architecture"
+      },
+      {
         "id": "urn:ngm:class:selective-disclosure",
         "label": "Selective Disclosure"
-      },
-      {
-        "id": "urn:ngm:class:confidential-computing",
-        "label": "Confidential Computing"
-      },
-      {
-        "id": "urn:ngm:class:public-key-cryptography",
-        "label": "Public-Key Cryptography"
-      },
-      {
-        "id": "urn:ngm:class:zero-knowledge-proof",
-        "label": "Zero-Knowledge Proof"
-      },
-      {
-        "id": "urn:ngm:class:devops",
-        "label": "DevOps"
-      },
-      {
-        "id": "urn:ngm:class:edge-computing",
-        "label": "Edge Computing"
       }
     ]
   },
@@ -479,8 +575,12 @@
       "label": "Distributed Identity"
     },
     {
-      "slug": "identity-management-system",
-      "label": "Identity Management System"
+      "slug": "federated-credential-exchange",
+      "label": "Federated Credential Exchange"
+    },
+    {
+      "slug": "identity-management",
+      "label": "Identity Management"
     },
     {
       "slug": "identity-provider",
@@ -495,6 +595,10 @@
       "label": "Self Sovereign Identity"
     },
     {
+      "slug": "trust-framework-policy",
+      "label": "Trust Framework Policy"
+    },
+    {
       "slug": "verifiable-credential",
       "label": "Verifiable Credential"
     }
@@ -503,5 +607,122 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://www.oasis-open.org/standard/saml/"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc6749.html"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc7636.html"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc9126.html"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc9449.html"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc9700.html"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://openid.net/specs/openid-connect-backchannel-1_0-final.html"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc7643.html"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc7644.html"
+    },
+    {
+      "id": "10",
+      "rel": "standard",
+      "resource": "https://openid.net/specs/openid-federation-1_0.html"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://edugain.org/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.incommon.org/federation/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.eduroam.org/"
+    },
+    {
+      "id": "14",
+      "rel": "standard",
+      "resource": "https://openid.net/specs/openid-4-verifiable-presentations-1_0-final.html"
+    },
+    {
+      "id": "15",
+      "rel": "standard",
+      "resource": "https://openid.net/specs/openid-4-verifiable-credential-issuance-1_0-final.html"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://openid.net/oidf-completes-conformance-programme-for-widely-adopted-digital-identity-standards/"
+    },
+    {
+      "id": "17",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/did-1.0/"
+    },
+    {
+      "id": "18",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2024/1183/oj/eng"
+    },
+    {
+      "id": "19",
+      "rel": "standard",
+      "resource": "https://openid.net/specs/fapi-security-profile-2_0-final.html"
+    },
+    {
+      "id": "20",
+      "rel": "standard",
+      "resource": "https://pages.nist.gov/800-63-4/"
+    },
+    {
+      "id": "21",
+      "rel": "standard",
+      "resource": "https://pages.nist.gov/800-63-4/sp800-63c.html"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://fidoalliance.org/fido-alliance-launches-new-digital-credentials-initiative-to-accelerate-and-secure-an-interoperable-digital-identity-ecosystem/"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://www.edps.europa.eu/data-protection/our-work/publications/techdispatch/2025-12-15-techdispatch-32025-digital-identity-wallets_en"
+    }
+  ]
 }

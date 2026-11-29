@@ -29,8 +29,8 @@
     "hasPart": [],
     "requires": [
       {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       },
       {
         "id": "urn:ngm:class:natural-language-processing",
@@ -83,12 +83,12 @@
   "inheritedRelations": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:chatbot",
-        "label": "Chatbot"
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       },
       {
-        "id": "urn:ngm:class:chatbots",
-        "label": "Chatbots"
+        "id": "urn:ngm:class:chatbot",
+        "label": "Chatbot"
       },
       {
         "id": "urn:ngm:class:context-management",
@@ -117,6 +117,10 @@
     ],
     "requires": [
       {
+        "id": "urn:ngm:class:alignment-techniques",
+        "label": "Alignment Techniques"
+      },
+      {
         "id": "urn:ngm:class:context-management",
         "label": "Context Management"
       },
@@ -143,10 +147,6 @@
       {
         "id": "urn:ngm:class:computational-infrastructure",
         "label": "Computational Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:neural-network",
-        "label": "Neural Network"
       }
     ],
     "enables": [
@@ -287,8 +287,8 @@
         "label": "Augmented Reality"
       },
       {
-        "id": "urn:ngm:class:knowledge-graphs",
-        "label": "Knowledge Graphs"
+        "id": "urn:ngm:class:knowledge-graph",
+        "label": "Knowledge Graph"
       }
     ],
     "uses": [
@@ -321,8 +321,8 @@
         "label": "Speech Processing"
       },
       {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
+        "id": "urn:ngm:class:text-to-speech",
+        "label": "Text-to-Speech"
       }
     ],
     "supports": [
@@ -406,8 +406,8 @@
   },
   "wikilinks": [
     {
-      "slug": "speech-recognition",
-      "label": "Speech Recognition"
+      "slug": "automatic-speech-recognition",
+      "label": "Automatic Speech Recognition"
     },
     {
       "slug": "natural-language-processing",
@@ -440,8 +440,20 @@
       "label": "AI companions"
     },
     {
+      "slug": "form-based-interface",
+      "label": "Form-Based Interface"
+    },
+    {
+      "slug": "healthcare-triage",
+      "label": "Healthcare Triage"
+    },
+    {
       "slug": "home-assistant",
       "label": "Home Assistant"
+    },
+    {
+      "slug": "response-generation",
+      "label": "Response Generation"
     },
     {
       "slug": "voice-interaction",

@@ -54,10 +54,6 @@
       {
         "id": "urn:ngm:class:unique-identifier-system",
         "label": "Unique Identifier System"
-      },
-      {
-        "id": "urn:ngm:class:api",
-        "label": "API Interface"
       }
     ],
     "requires": [
@@ -80,14 +76,6 @@
       {
         "id": "urn:ngm:class:standards-documentation",
         "label": "Standards Documentation"
-      },
-      {
-        "id": "urn:ngm:class:change-management",
-        "label": "Change Management Process"
-      },
-      {
-        "id": "urn:ngm:class:quality-assurance",
-        "label": "Quality Assurance System"
       }
     ],
     "enables": [
@@ -191,12 +179,12 @@
         "label": "glTF (3D File Format)"
       },
       {
-        "id": "urn:ngm:class:open-usd",
-        "label": "OpenUSD"
-      },
-      {
         "id": "urn:ngm:class:open-xr",
         "label": "OpenXR"
+      },
+      {
+        "id": "urn:ngm:class:universal-scene-description",
+        "label": "OpenUSD"
       }
     ],
     "requires": [
@@ -413,8 +401,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [

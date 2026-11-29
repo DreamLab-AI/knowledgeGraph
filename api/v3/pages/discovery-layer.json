@@ -76,10 +76,6 @@
         "label": "Personalized Recommendations"
       },
       {
-        "id": "urn:ngm:class:navigation",
-        "label": "Experience Navigation"
-      },
-      {
         "id": "urn:ngm:class:asset-browsing",
         "label": "Asset Browsing"
       }
@@ -225,8 +221,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       }
     ],
     "contrastsWith": [

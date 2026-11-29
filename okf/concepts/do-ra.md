@@ -3,8 +3,8 @@ okf_version: "0.2"
 type: Class
 title: DoRA
 resource: urn:ngm:class:do-ra
-domain: ai
-description: DoRA (Weight-Decomposed Low-Rank Adaptation) is a parameter-efficient fine-tuning method that decomposes pretrained weights into separate magnitude and direction components, applying low-rank updates only to the directional component while learning the magnitude independently. By separating these two degrees of freedom, DoRA more closely mirrors the learning dynamics of full fine-tuning than stand
+domain: artificial-intelligence
+description: DoRA (Weight-Decomposed Low-Rank Adaptation) is a parameter-efficient fine-tuning method that splits each pretrained weight matrix into a magnitude vector and a direction matrix. It trains the magnitude directly and updates the direction with a low-rank LoRA-style adapter. Proposed by NVIDIA researchers in 2024, it aims to reproduce the learning behaviour of full fine-tuning more closely than plai
 maturity: emerging
 quality: 0.8
 is-a:
@@ -55,7 +55,7 @@ standardizedBy:
   - urn:ngm:class:hugging-face-peft
 relatedTo:
   - urn:ngm:class:deep-learning
-  - urn:ngm:class:transformer
+  - urn:ngm:class:transformer-architecture
   - urn:ngm:class:qdora
   - urn:ngm:class:dvora
   - urn:ngm:class:lora
@@ -63,12 +63,11 @@ relatedTo:
   - urn:ngm:class:ia3
   - urn:ngm:class:adapter-modules
   - urn:ngm:class:prefix-tuning
-  - urn:ngm:class:transformer-architecture
   - urn:ngm:class:foundation-model
   - urn:ngm:class:scaling-laws
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:00:00Z"}
 ---
 
 # DoRA
 
-DoRA (Weight-Decomposed Low-Rank Adaptation) is a parameter-efficient fine-tuning method that decomposes pretrained weights into separate magnitude and direction components, applying low-rank updates only to the directional component while learning the magnitude independently. By separating these two degrees of freedom, DoRA more closely mirrors the learning dynamics of full fine-tuning than standard LoRA, improving accuracy on many tasks at comparable parameter cost and without added inference latency once merged. It is used to adapt large language and vision models efficiently.
+DoRA (Weight-Decomposed Low-Rank Adaptation) is a parameter-efficient fine-tuning method that splits each pretrained weight matrix into a magnitude vector and a direction matrix. It trains the magnitude directly and updates the direction with a low-rank LoRA-style adapter. Proposed by NVIDIA researchers in 2024, it aims to reproduce the learning behaviour of full fine-tuning more closely than plain LoRA, and the learned update can be merged into the base weights so inference adds no cost.

@@ -9,7 +9,6 @@ maturity: established
 quality: 0.72
 is-a:
   - urn:ngm:class:cryptography
-  - urn:ngm:class:cryptography-domain
 requires:
   - urn:ngm:class:modular-arithmetic
   - urn:ngm:class:finite-field
@@ -17,7 +16,7 @@ requires:
 enables:
   - urn:ngm:class:threshold-cryptography
   - urn:ngm:class:key-management
-  - urn:ngm:class:secure-multi-party-computation
+  - urn:ngm:class:multi-party-computation
   - urn:ngm:class:key-recovery
 implements:
   - urn:ngm:class:secret-sharing
@@ -26,7 +25,7 @@ contrastsWith:
   - urn:ngm:class:multi-party-computation
   - urn:ngm:class:homomorphic-encryption
 bridgesTo:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:blockchain
   - urn:ngm:class:stark
   - urn:ngm:class:cryptography

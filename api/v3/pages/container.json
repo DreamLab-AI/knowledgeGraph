@@ -4,18 +4,18 @@
   "slug": "container",
   "public": true,
   "classIri": "urn:ngm:class:container",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A container is a lightweight, isolated runtime package that bundles an application together with its dependencies, libraries and configuration so it runs consistently across environments. Containers share the host operating system kernel while using namespaces and control groups for isolation, making them far more efficient than full virtual machines. They are the standard unit of deployment for machine-learning services and microservices.",
+  "definition": "A container is an isolated, packaged process, or group of processes, that runs an application together with its libraries and configuration on a shared host operating system kernel. Isolation comes from kernel features, chiefly namespaces for what a process can see and control groups for what it can consume, rather than from a hypervisor. Containers start quickly, use little memory and are built from standardised images, which makes them the usual unit of deployment for cloud services and machine-learning workloads.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:infrastructure",
@@ -76,10 +76,6 @@
       {
         "id": "urn:ngm:class:linux-kernel",
         "label": "Linux Kernel"
-      },
-      {
-        "id": "urn:ngm:class:containerisation",
-        "label": "Containerization"
       },
       {
         "id": "urn:ngm:class:open-container-initiative",
@@ -176,10 +172,6 @@
       {
         "id": "urn:ngm:class:serverless",
         "label": "Serverless"
-      },
-      {
-        "id": "urn:ngm:class:virtualisation",
-        "label": "Virtualization"
       }
     ],
     "bridgesTo": [],
@@ -199,14 +191,6 @@
       {
         "id": "urn:ngm:class:ebpf",
         "label": "eBPF"
-      },
-      {
-        "id": "urn:ngm:class:control-groups",
-        "label": "Control Groups"
-      },
-      {
-        "id": "urn:ngm:class:namespace",
-        "label": "Namespaces"
       },
       {
         "id": "urn:ngm:class:linux-kernel",
@@ -243,8 +227,8 @@
         "label": "Distributed System"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       }
     ],
     "standardizedBy": [
@@ -353,9 +337,9 @@
       "slug": "artificial-intelligence"
     },
     {
-      "id": "urn:ngm:class:distributed-systems",
-      "label": "Distributed Systems",
-      "slug": "distributed-systems"
+      "id": "urn:ngm:class:distributed-system",
+      "label": "Distributed System",
+      "slug": "distributed-system"
     },
     {
       "id": "urn:ngm:class:infra-computing-and-cloud",
@@ -370,32 +354,32 @@
         "label": "Cloud Computing"
       },
       {
+        "id": "urn:ngm:class:containerisation",
+        "label": "Containerisation"
+      },
+      {
+        "id": "urn:ngm:class:content-delivery-network",
+        "label": "Content Delivery Network"
+      },
+      {
         "id": "urn:ngm:class:data-storage",
         "label": "Data Storage"
+      },
+      {
+        "id": "urn:ngm:class:distributed-computing",
+        "label": "Distributed Computing"
+      },
+      {
+        "id": "urn:ngm:class:edge-computing",
+        "label": "Edge Computing"
       },
       {
         "id": "urn:ngm:class:identity-management",
         "label": "Identity Management"
       },
       {
-        "id": "urn:ngm:class:networking",
-        "label": "Networking"
-      },
-      {
-        "id": "urn:ngm:class:security",
-        "label": "Security"
-      },
-      {
-        "id": "urn:ngm:class:software-engineering",
-        "label": "Software Engineering"
-      },
-      {
-        "id": "urn:ngm:class:data-pipeline",
-        "label": "Data Pipeline"
-      },
-      {
-        "id": "urn:ngm:class:edge-computing",
-        "label": "Edge Computing"
+        "id": "urn:ngm:class:load-balancing",
+        "label": "Load Balancing"
       }
     ],
     "requires": [
@@ -424,12 +408,12 @@
         "label": "Networking Fabric"
       },
       {
-        "id": "urn:ngm:class:network-infrastructure",
-        "label": "Network Infrastructure"
+        "id": "urn:ngm:class:kubernetes",
+        "label": "Kubernetes"
       },
       {
-        "id": "urn:ngm:class:virtualisation",
-        "label": "Virtualisation"
+        "id": "urn:ngm:class:network-infrastructure",
+        "label": "Network Infrastructure"
       }
     ],
     "enables": [
@@ -446,6 +430,10 @@
         "label": "Distributed Collaboration"
       },
       {
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
+      },
+      {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
       },
@@ -454,16 +442,12 @@
         "label": "Spatial Computing"
       },
       {
+        "id": "urn:ngm:class:technology-ecosystem",
+        "label": "Technology Ecosystem"
+      },
+      {
         "id": "urn:ngm:class:federated-learning",
         "label": "Federated Learning"
-      },
-      {
-        "id": "urn:ngm:class:large-language-model",
-        "label": "Large Language Model"
-      },
-      {
-        "id": "urn:ngm:class:real-time-inference",
-        "label": "Real-Time Inference"
       }
     ],
     "dependsOn": [
@@ -474,6 +458,14 @@
       {
         "id": "urn:ngm:class:data-centre",
         "label": "Data Centre"
+      },
+      {
+        "id": "urn:ngm:class:infrastructure-as-code",
+        "label": "Infrastructure as Code"
+      },
+      {
+        "id": "urn:ngm:class:observability",
+        "label": "Observability"
       },
       {
         "id": "urn:ngm:class:distributed-computing",
@@ -498,6 +490,10 @@
         "label": "Infrastructure as Code"
       },
       {
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
+      },
+      {
         "id": "urn:ngm:class:cap-theorem",
         "label": "CAP Theorem"
       },
@@ -516,6 +512,10 @@
         "label": "General-Purpose Computing"
       },
       {
+        "id": "urn:ngm:class:service-oriented-architecture",
+        "label": "Service-Oriented Architecture"
+      },
+      {
         "id": "urn:ngm:class:mainframe-computing",
         "label": "Mainframe Computing"
       },
@@ -526,6 +526,10 @@
       {
         "id": "urn:ngm:class:centralised-computing",
         "label": "Centralised Computing"
+      },
+      {
+        "id": "urn:ngm:class:centralised-system",
+        "label": "Centralised System"
       },
       {
         "id": "urn:ngm:class:monolithic-architecture",
@@ -550,23 +554,27 @@
         "label": "Spatial Computing"
       },
       {
+        "id": "urn:ngm:class:service-mesh",
+        "label": "Service Mesh"
+      },
+      {
+        "id": "urn:ngm:class:twelve-factor-app",
+        "label": "Twelve-Factor App"
+      },
+      {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
       },
       {
         "id": "urn:ngm:class:federated-learning",
         "label": "Federated Learning"
-      },
-      {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
-      },
-      {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
       }
     ],
     "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      },
       {
         "id": "urn:ngm:class:containerisation",
         "label": "Containerisation"
@@ -580,6 +588,10 @@
         "label": "Kubernetes"
       },
       {
+        "id": "urn:ngm:class:devops",
+        "label": "DevOps"
+      },
+      {
         "id": "urn:ngm:class:microservices",
         "label": "Microservices"
       },
@@ -590,14 +602,6 @@
       {
         "id": "urn:ngm:class:content-delivery-network",
         "label": "Content Delivery Network"
-      },
-      {
-        "id": "urn:ngm:class:object-storage",
-        "label": "Object Storage"
-      },
-      {
-        "id": "urn:ngm:class:serverless-architecture",
-        "label": "Serverless Computing"
       }
     ],
     "supports": [
@@ -626,12 +630,12 @@
         "label": "Machine Learning"
       },
       {
-        "id": "urn:ngm:class:cloud-platform",
-        "label": "Cloud Platform"
+        "id": "urn:ngm:class:immutable-infrastructure",
+        "label": "Immutable Infrastructure"
       },
       {
-        "id": "urn:ngm:class:edge-computing",
-        "label": "Edge Computing"
+        "id": "urn:ngm:class:cloud-platform",
+        "label": "Cloud Platform"
       }
     ],
     "standardizedBy": [
@@ -640,8 +644,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       },
       {
         "id": "urn:ngm:class:iso-iec-17788",
@@ -649,10 +653,6 @@
       },
       {
         "id": "urn:ngm:class:nist-cloud-computing",
-        "label": "NIST Cloud Computing Definition"
-      },
-      {
-        "id": "urn:ngm:class:nist-cloud-computing-definition",
         "label": "NIST Cloud Computing Definition"
       },
       {
@@ -676,32 +676,32 @@
         "label": "Edge Computing"
       },
       {
+        "id": "urn:ngm:class:infra-computing-and-cloud",
+        "label": "Computing and Cloud"
+      },
+      {
+        "id": "urn:ngm:class:kubernetes",
+        "label": "Kubernetes"
+      },
+      {
         "id": "urn:ngm:class:microservices",
         "label": "Microservices"
       },
       {
-        "id": "urn:ngm:class:cloud-infrastructure",
-        "label": "Cloud Infrastructure"
+        "id": "urn:ngm:class:platform-engineering",
+        "label": "Platform Engineering"
       },
       {
-        "id": "urn:ngm:class:empirical-experimental-design-tracking",
-        "label": "Experiment Tracking"
+        "id": "urn:ngm:class:site-reliability-engineering",
+        "label": "Site Reliability Engineering"
       },
       {
-        "id": "urn:ngm:class:model-registry",
-        "label": "Model Registry"
+        "id": "urn:ngm:class:systems-engineering",
+        "label": "Systems Engineering"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
-      },
-      {
-        "id": "urn:ngm:class:cloud-security",
-        "label": "Cloud Security"
-      },
-      {
-        "id": "urn:ngm:class:cost-optimisation",
-        "label": "Cost Optimisation"
+        "id": "urn:ngm:class:technical-architecture-framework",
+        "label": "Technical Architecture Framework"
       }
     ]
   },
@@ -795,10 +795,6 @@
       "label": "Cloud Native"
     },
     {
-      "slug": "microservices-architecture",
-      "label": "Microservices Architecture"
-    },
-    {
       "slug": "service-mesh",
       "label": "Service Mesh"
     },
@@ -887,11 +883,106 @@
     {
       "slug": "container-image",
       "label": "Container Image"
+    },
+    {
+      "slug": "kubeflow",
+      "label": "Kubeflow"
+    },
+    {
+      "slug": "process-isolation",
+      "label": "Process Isolation"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://man7.org/linux/man-pages/man7/namespaces.7.html"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://docs.kernel.org/admin-guide/cgroup-v2.html"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.youtube.com/watch?v=wW9CAH9nSLs"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://opencontainers.org/about/overview/"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://opencontainers.org/release-notices/overview/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://kubernetes.io/blog/2022/02/17/dockershim-faq/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://containerd.io/releases/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://docs.podman.io/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://gvisor.dev/docs/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://katacontainers.io/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.cncf.io/projects/confidential-containers/"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://wasi.dev/releases/wasi-p2"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.cncf.io/announcements/2026/01/20/kubernetes-established-as-the-de-facto-operating-system-for-ai-as-production-use-hits-82-in-2025-cncf-annual-cloud-native-survey/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://kubernetes.io/blog/2025/04/23/kubernetes-v1-33-release/"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.ncsc.gov.uk/collection/cloud/using-containers-securely"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/cra-reporting"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/factpages/cyber-resilience-act-implementation"
+    }
+  ]
 }

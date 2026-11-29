@@ -13,7 +13,6 @@ is-a:
 requires:
   - urn:ngm:class:physics-engine
   - urn:ngm:class:robot-simulation
-  - urn:ngm:class:robot-simulation
 enables:
   - urn:ngm:class:robot-learning
   - urn:ngm:class:legged-locomotion
@@ -41,7 +40,6 @@ relatedTo:
   - urn:ngm:class:generative-adversarial-network
   - urn:ngm:class:photorealistic-rendering
   - urn:ngm:class:reality-gap
-  - urn:ngm:class:policy-gradient-methods
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

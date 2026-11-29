@@ -10,7 +10,7 @@ quality: 0.8
 is-a:
   - urn:ngm:class:reinforcement-learning
 enables:
-  - urn:ngm:class:recommendation-systems
+  - urn:ngm:class:recommendation-system
   - urn:ngm:class:a-b-testing
 dependsOn:
   - urn:ngm:class:exploration-exploitation-tradeoff

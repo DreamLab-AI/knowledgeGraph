@@ -23,7 +23,6 @@ contrastsWith:
   - urn:ngm:class:technology-stack
 partOf:
   - urn:ngm:class:infra-computing-and-cloud
-  - urn:ngm:class:disruptivetechdomain
 relatedTo:
   - urn:ngm:class:technology-disruption-dynamics
   - urn:ngm:class:technology-adoption

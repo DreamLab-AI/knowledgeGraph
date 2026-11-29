@@ -4,7 +4,7 @@ type: Class
 title: Bitcoin Network
 resource: urn:ngm:class:bitcoin-proof-of-work-protocol-network
 domain: blockchain
-description: The Bitcoin Network is the global, permissionless peer-to-peer infrastructure underpinning the Bitcoin cryptocurrency, comprising full nodes, mining nodes, and the gossip protocol that propagates signed transactions and mined blocks across the internet without central coordination. It employs the Nakamoto consensus mechanism—proof-of-work mining on the SHA-256 hash function—to achieve Byzantine-fa
+description: The Bitcoin Network is the global, permissionless peer-to-peer system of nodes that maintains the Bitcoin ledger. Participants relay signed transactions and mined blocks by gossip, and they agree on a single transaction history through proof-of-work Nakamoto consensus without any central coordinator. The protocol rules fix the issuance schedule at a maximum of 21 million bitcoin, and the network h
 maturity: mature
 quality: 0.75
 is-a:
@@ -17,7 +17,7 @@ hasPart:
   - urn:ngm:class:bitcoin-script
 requires:
   - urn:ngm:class:internet-protocol
-  - urn:ngm:class:distributed-ledger-technology
+  - urn:ngm:class:distributed-ledger
 enables:
   - urn:ngm:class:lightning-network
   - urn:ngm:class:cryptocurrency
@@ -29,11 +29,9 @@ dependsOn:
 implements:
   - urn:ngm:class:bitcoin-proof-of-work-protocol-improvement-proposals
   - urn:ngm:class:segregated-witness
-  - urn:ngm:class:bitcoin-proof-of-work-protocol-improvement-proposals
 contrastsWith:
   - urn:ngm:class:ethereum
   - urn:ngm:class:proof-of-stake
-  - urn:ngm:class:ethereum
 bridgesTo:
   - urn:ngm:class:financial-infrastructure
   - urn:ngm:class:central-bank-digital-currency
@@ -51,9 +49,9 @@ relatedTo:
   - urn:ngm:class:bitcoin-proof-of-work-protocol-technical-overview
   - urn:ngm:class:blockchain
   - urn:ngm:class:digital-currency
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T23:30:00Z"}
 ---
 
 # Bitcoin Network
 
-The Bitcoin Network is the global, permissionless peer-to-peer infrastructure underpinning the Bitcoin cryptocurrency, comprising full nodes, mining nodes, and the gossip protocol that propagates signed transactions and mined blocks across the internet without central coordination. It employs the Nakamoto consensus mechanism—proof-of-work mining on the SHA-256 hash function—to achieve Byzantine-fault-tolerant agreement on a single shared transaction ledger among mutually distrusting participants. The network enforces deterministic monetary policy through its protocol rules, automatically adjusting mining difficulty every 2,016 blocks to target a ten-minute inter-block interval and capping total issuance at 21 million BTC via a geometric halving schedule. Launched in January 2009, it is the longest-continuously-operated public blockchain and the foundational reference implementation for decentralised digital value transfer.
+The Bitcoin Network is the global, permissionless peer-to-peer system of nodes that maintains the Bitcoin ledger. Participants relay signed transactions and mined blocks by gossip, and they agree on a single transaction history through proof-of-work Nakamoto consensus without any central coordinator. The protocol rules fix the issuance schedule at a maximum of 21 million bitcoin, and the network has run continuously since January 2009.

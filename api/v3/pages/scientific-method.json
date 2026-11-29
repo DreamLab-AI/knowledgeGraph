@@ -222,8 +222,8 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:drug-discovery-ai",
-        "label": "Drug Discovery AI"
+        "id": "urn:ngm:class:drug-discovery",
+        "label": "Drug Discovery"
       },
       {
         "id": "urn:ngm:class:ai-governance",

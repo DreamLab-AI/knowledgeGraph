@@ -37,12 +37,7 @@
     "supports": [],
     "standardizedBy": [],
     "partOf": [],
-    "relatedTo": [
-      {
-        "id": "urn:ngm:class:autonomous-system",
-        "label": "Autonomous System"
-      }
-    ]
+    "relatedTo": []
   },
   "inferredSuperClasses": [
     {
@@ -149,8 +144,8 @@
         "label": "State Estimation"
       },
       {
-        "id": "urn:ngm:class:actuators",
-        "label": "Actuators"
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
       },
       {
         "id": "urn:ngm:class:control-system",
@@ -161,8 +156,8 @@
         "label": "Kinematics"
       },
       {
-        "id": "urn:ngm:class:sensors",
-        "label": "Sensors"
+        "id": "urn:ngm:class:sensor",
+        "label": "Sensor"
       }
     ],
     "enables": [
@@ -265,11 +260,11 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
-        "id": "urn:ngm:class:agents",
+        "id": "urn:ngm:class:agent",
         "label": "Intelligent Agents"
       }
     ],
@@ -412,6 +407,10 @@
   },
   "wikilinks": [],
   "backlinks": [
+    {
+      "slug": "manual-control",
+      "label": "Manual Control"
+    },
     {
       "slug": "task-planning",
       "label": "Task Planning"

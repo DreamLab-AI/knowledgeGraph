@@ -9,16 +9,15 @@ maturity: emerging
 quality: 0
 is-a:
   - urn:ngm:class:human-robot-interaction
-  - urn:ngm:class:human-robot-interaction
 requires:
   - urn:ngm:class:rb-0067-force-torque-sensor
-  - urn:ngm:class:rb-0056-impedance-control
+  - urn:ngm:class:impedance-control
 standardizedBy:
   - urn:ngm:class:iso-ts-15066
 partOf:
   - urn:ngm:class:rb-0103-collaborative-operation
 relatedTo:
-  - urn:ngm:class:rb-0007-collaborative-robot
+  - urn:ngm:class:collaborative-systems-modality-robot
   - urn:ngm:class:rb-0094-power-and-force-limiting
   - urn:ngm:class:rb-0105-speed-and-separation-monitoring
   - urn:ngm:class:end-effector

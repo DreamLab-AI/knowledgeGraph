@@ -48,10 +48,6 @@
         "label": "Virtual Factory"
       },
       {
-        "id": "urn:ngm:class:control-interface",
-        "label": "Remote Control Interface"
-      },
-      {
         "id": "urn:ngm:class:training-simulation",
         "label": "Training Simulation"
       },
@@ -68,10 +64,6 @@
       {
         "id": "urn:ngm:class:io-t-sensor-network",
         "label": "IoT Sensor Network"
-      },
-      {
-        "id": "urn:ngm:class:data-synchronization",
-        "label": "Real-Time Data Synchronization"
       },
       {
         "id": "urn:ngm:class:3d-cad-integration",

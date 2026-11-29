@@ -98,8 +98,8 @@
         "label": "GPU"
       },
       {
-        "id": "urn:ngm:class:tpu",
-        "label": "TPU"
+        "id": "urn:ngm:class:tensor-processing-unit",
+        "label": "Tensor Processing Unit"
       },
       {
         "id": "urn:ngm:class:nvidia-corporation",
@@ -178,8 +178,8 @@
         "label": "GPU"
       },
       {
-        "id": "urn:ngm:class:tpu",
-        "label": "TPU"
+        "id": "urn:ngm:class:tensor-processing-unit",
+        "label": "Tensor Processing Unit"
       },
       {
         "id": "urn:ngm:class:neural-processing-unit",
@@ -424,15 +424,11 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
-      {
-        "id": "urn:ngm:class:graphics-processing-unit",
-        "label": "Graphics Processing Unit"
-      },
       {
         "id": "urn:ngm:class:inference",
         "label": "Inference"
@@ -460,6 +456,10 @@
       {
         "id": "urn:ngm:class:edge-computing",
         "label": "Edge Computing"
+      },
+      {
+        "id": "urn:ngm:class:ai-upscaling-and-super-resolution",
+        "label": "AI Upscaling and Super-Resolution"
       }
     ]
   },
@@ -476,6 +476,10 @@
     {
       "slug": "nvidia-corporation-h200",
       "label": "NVIDIA H200"
+    },
+    {
+      "slug": "processor",
+      "label": "Processor"
     }
   ],
   "reviewBinding": {

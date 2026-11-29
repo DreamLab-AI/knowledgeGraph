@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "An evolutionary algorithm is a population-based, stochastic optimisation method inspired by biological evolution, in which a population of candidate solutions is iteratively improved through selection, recombination (crossover) and mutation guided by a fitness function. Because they require only the ability to evaluate a fitness score, evolutionary algorithms are derivative-free and well suited to non-differentiable, noisy, multimodal or black-box optimisation problems where gradient methods struggle.",
+  "definition": "An evolutionary algorithm is a population-based, stochastic search method that borrows its vocabulary from biological evolution. A set of candidate solutions is repeatedly scored by a fitness function, the better ones are selected and varied by recombination and mutation, and the resulting offspring replace weaker candidates. Because it needs only a way to evaluate candidates, not a gradient, it suits noisy, discontinuous, multimodal or black-box problems.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:optimisation",
@@ -358,20 +358,20 @@
         "label": "Linear Programming"
       },
       {
+        "id": "urn:ngm:class:a-star-algorithm",
+        "label": "A-Star Algorithm"
+      },
+      {
+        "id": "urn:ngm:class:breadth-first-search",
+        "label": "Breadth-First Search"
+      },
+      {
+        "id": "urn:ngm:class:depth-first-search",
+        "label": "Depth-First Search"
+      },
+      {
         "id": "urn:ngm:class:informed-search",
         "label": "Informed Search"
-      },
-      {
-        "id": "urn:ngm:class:ai-alignment",
-        "label": "AI Alignment"
-      },
-      {
-        "id": "urn:ngm:class:ai-safety",
-        "label": "AI Safety"
-      },
-      {
-        "id": "urn:ngm:class:computer-vision",
-        "label": "Computer Vision"
       }
     ],
     "requires": [
@@ -388,6 +388,14 @@
         "label": "Objective Function"
       },
       {
+        "id": "urn:ngm:class:graph-theory",
+        "label": "Graph Theory"
+      },
+      {
+        "id": "urn:ngm:class:heuristic-methods",
+        "label": "Heuristic Functions"
+      },
+      {
         "id": "urn:ngm:class:state-space",
         "label": "State Space"
       },
@@ -398,14 +406,6 @@
       {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
-      },
-      {
-        "id": "urn:ngm:class:training-data",
-        "label": "Training Data"
-      },
-      {
-        "id": "urn:ngm:class:ai-infrastructure",
-        "label": "AI Infrastructure"
       }
     ],
     "enables": [
@@ -444,6 +444,14 @@
     ],
     "dependsOn": [
       {
+        "id": "urn:ngm:class:optimisation",
+        "label": "Optimization"
+      },
+      {
+        "id": "urn:ngm:class:state-space-representation",
+        "label": "State Space Representation"
+      },
+      {
         "id": "urn:ngm:class:data-pipeline",
         "label": "Data Pipeline"
       },
@@ -466,14 +474,6 @@
       {
         "id": "urn:ngm:class:probability-theory",
         "label": "Probability Theory"
-      },
-      {
-        "id": "urn:ngm:class:supervised-learning",
-        "label": "Supervised Learning"
-      },
-      {
-        "id": "urn:ngm:class:transfer-learning",
-        "label": "Transfer Learning"
       }
     ],
     "implements": [
@@ -494,6 +494,10 @@
         "label": "Depth-First Search"
       },
       {
+        "id": "urn:ngm:class:dynamic-programming",
+        "label": "Dynamic Programming"
+      },
+      {
         "id": "urn:ngm:class:active-learning",
         "label": "Active Learning"
       },
@@ -504,10 +508,6 @@
       {
         "id": "urn:ngm:class:backpropagation",
         "label": "Backpropagation"
-      },
-      {
-        "id": "urn:ngm:class:bayesian-inference",
-        "label": "Bayesian Inference"
       }
     ],
     "contrastsWith": [
@@ -550,6 +550,10 @@
         "label": "Information Retrieval"
       },
       {
+        "id": "urn:ngm:class:robotics",
+        "label": "Robotics"
+      },
+      {
         "id": "urn:ngm:class:route-planning",
         "label": "Route Planning"
       },
@@ -560,10 +564,6 @@
       {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
-      },
-      {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
       },
       {
         "id": "urn:ngm:class:telecollaboration",
@@ -584,6 +584,10 @@
         "label": "Probability Theory"
       },
       {
+        "id": "urn:ngm:class:data-structure",
+        "label": "Data Structures"
+      },
+      {
         "id": "urn:ngm:class:dynamic-programming",
         "label": "Dynamic Programming"
       },
@@ -598,10 +602,6 @@
       {
         "id": "urn:ngm:class:priority-queue",
         "label": "Priority Queue"
-      },
-      {
-        "id": "urn:ngm:class:bayesian-inference",
-        "label": "Bayesian Inference"
       }
     ],
     "supports": [
@@ -622,6 +622,10 @@
         "label": "Supply Chain Management"
       },
       {
+        "id": "urn:ngm:class:natural-language-processing",
+        "label": "Natural Language Processing"
+      },
+      {
         "id": "urn:ngm:class:deep-learning",
         "label": "Deep Learning"
       },
@@ -632,16 +636,12 @@
       {
         "id": "urn:ngm:class:algorithm",
         "label": "Algorithm"
-      },
-      {
-        "id": "urn:ngm:class:cryptography",
-        "label": "Cryptography"
       }
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -680,6 +680,10 @@
         "label": "Gradient Descent"
       },
       {
+        "id": "urn:ngm:class:artificial-intelligence",
+        "label": "Artificial Intelligence"
+      },
+      {
         "id": "urn:ngm:class:computational-complexity-theory",
         "label": "Complexity Theory"
       },
@@ -690,10 +694,6 @@
       {
         "id": "urn:ngm:class:reinforcement-learning",
         "label": "Reinforcement Learning"
-      },
-      {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
       }
     ]
   },
@@ -702,6 +702,10 @@
     {
       "slug": "algorithm-layer",
       "label": "Algorithm Layer"
+    },
+    {
+      "slug": "artificial-life",
+      "label": "Artificial Life"
     },
     {
       "slug": "automated-design",
@@ -724,6 +728,10 @@
       "label": "Constraint Based Design"
     },
     {
+      "slug": "ieee-cig",
+      "label": "IEEE CIG"
+    },
+    {
       "slug": "swarm-robotics",
       "label": "Swarm Robotics"
     }
@@ -732,5 +740,92 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/4235.585893"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1604.00772"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/4235.996017"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1504.04909"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1162/106365602320169811"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1703.03864"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1802.01548"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/abs/10.1162/EVCO_a_00005"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10794145"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://deepmind.google/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2506.13131"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://cloud.google.com/blog/products/ai-machine-learning/alphaevolve-on-google-cloud"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://proceedings.iclr.cc/paper_files/paper/2026/file/7886b9bafe76c52fd568db10ff9772df-Paper-Conference.pdf"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2510.14150"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://scholarlypublications.universiteitleiden.nl/access/item:4294833/view"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s42256-024-00975-8"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2511.16652"
+    }
+  ]
 }

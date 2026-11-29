@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "ETSI_Domain_Virtual_Society is a standardisation domain within the European Telecommunications Standards Institute (ETSI) that addresses the technical foundations and interoperability requirements of virtual society infrastructures, including metaverse ecosystems, Extended Reality (XR) environments, decentralised digital identity, virtual economies, and interoperable virtual worlds. It produces technical reports and specifications that coordinate standardisation work across ETSI technical bodies, liaising with ISO/IEC, ITU-T, 3GPP, W3C, and the Metaverse Standards Forum to ensure coherent standards coverage. The domain spans immersive media, avatar portability, blockchain-based identity and ownership, privacy-preserving authentication, and the governance frameworks required for responsible virtual society deployment.",
+  "definition": "ETSI Domain: Virtual Society is the grouping under which the standards work of the European Telecommunications Standards Institute on virtual worlds, immersive media and their supporting identity, privacy and interoperability layers is collected. Its centre of gravity is the Industry Specification Group on the Augmented Reality Framework (ISG ARF), which publishes reference architectures and surveys of the virtual-world standards landscape and coordinates with Khronos, W3C, ISO/IEC, ITU-T, 3GPP and the Metaverse Standards Forum.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:sc-platform-and-environment",
@@ -101,8 +101,8 @@
         "label": "Metaverse Platform"
       },
       {
-        "id": "urn:ngm:class:decentralized-identity-did",
-        "label": "Decentralized Identity (DID)"
+        "id": "urn:ngm:class:decentralised-identity",
+        "label": "Decentralised Identity"
       },
       {
         "id": "urn:ngm:class:nft",
@@ -235,8 +235,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       }
     ],
     "contrastsWith": [
@@ -426,8 +426,8 @@
       "label": "Blockchain integration"
     },
     {
-      "slug": "blockchain-technology",
-      "label": "blockchain technology"
+      "slug": "blockchain",
+      "label": "Blockchain"
     },
     {
       "slug": "cloud-streaming",
@@ -452,10 +452,6 @@
     {
       "slug": "decentralized-identity",
       "label": "decentralized identity"
-    },
-    {
-      "slug": "decentralized-identity",
-      "label": "Decentralized Identity"
     },
     {
       "slug": "digital-health",
@@ -528,10 +524,6 @@
     {
       "slug": "immersive-media",
       "label": "immersive media"
-    },
-    {
-      "slug": "immersive-media",
-      "label": "Immersive Media"
     },
     {
       "slug": "immersive-training-simulations",
@@ -610,44 +602,24 @@
       "label": "Privacy-preserving identity"
     },
     {
-      "slug": "privacy-preserving-identity",
-      "label": "Privacy-preserving Identity"
-    },
-    {
       "slug": "privacy-preserving-identity-frameworks",
       "label": "privacy-preserving identity frameworks"
     },
     {
-      "slug": "self-sovereign-identity-ssi",
-      "label": "Self-Sovereign Identity (SSI)"
-    },
-    {
-      "slug": "self-sovereign-identity-ssi",
-      "label": "self-sovereign identity (SSI)"
+      "slug": "self-sovereign-identity",
+      "label": "Self Sovereign Identity"
     },
     {
       "slug": "virtual-economies",
       "label": "virtual economies"
     },
     {
-      "slug": "virtual-economies",
-      "label": "Virtual Economies"
-    },
-    {
       "slug": "virtual-worlds",
       "label": "virtual worlds"
     },
     {
-      "slug": "virtual-worlds",
-      "label": "Virtual worlds"
-    },
-    {
       "slug": "volumetric-video",
       "label": "volumetric video"
-    },
-    {
-      "slug": "volumetric-video",
-      "label": "Volumetric Video"
     },
     {
       "slug": "vrchat",
@@ -660,10 +632,6 @@
     {
       "slug": "world-graph",
       "label": "world graph"
-    },
-    {
-      "slug": "world-graph",
-      "label": "World Graph"
     },
     {
       "slug": "xr",
@@ -682,10 +650,6 @@
       "label": "zero-knowledge proofs"
     },
     {
-      "slug": "zero-knowledge-proofs",
-      "label": "Zero-Knowledge Proofs"
-    },
-    {
       "slug": "accessibility-standard",
       "label": "Accessibility Standard"
     },
@@ -696,14 +660,6 @@
     {
       "slug": "avatar",
       "label": "Avatar"
-    },
-    {
-      "slug": "blockchain",
-      "label": "Blockchain"
-    },
-    {
-      "slug": "blockchain",
-      "label": "blockchain"
     },
     {
       "slug": "collective-intelligence-system",
@@ -718,16 +674,8 @@
       "label": "Digital citizenship"
     },
     {
-      "slug": "digital-citizenship",
-      "label": "Digital Citizenship"
-    },
-    {
       "slug": "digital-identity",
       "label": "digital identity"
-    },
-    {
-      "slug": "digital-identity",
-      "label": "Digital Identity"
     },
     {
       "slug": "digital-rights-management",
@@ -740,10 +688,6 @@
     {
       "slug": "digital-twin",
       "label": "digital twin"
-    },
-    {
-      "slug": "digital-twin",
-      "label": "Digital Twin"
     },
     {
       "slug": "digital-twin-of-society-dto-s",
@@ -762,20 +706,8 @@
       "label": "interoperability"
     },
     {
-      "slug": "interoperability",
-      "label": "Interoperability"
-    },
-    {
       "slug": "metaverse",
       "label": "metaverse"
-    },
-    {
-      "slug": "metaverse",
-      "label": "Metaverse"
-    },
-    {
-      "slug": "metaverse",
-      "label": "MetaverseDomain"
     },
     {
       "slug": "mixed-reality",
@@ -784,10 +716,6 @@
     {
       "slug": "nft-standards",
       "label": "NFT standards"
-    },
-    {
-      "slug": "nft-standards",
-      "label": "NFT Standards"
     },
     {
       "slug": "open-xr",
@@ -806,10 +734,6 @@
       "label": "Scene Graph"
     },
     {
-      "slug": "self-sovereign-identity",
-      "label": "self-sovereign identity"
-    },
-    {
       "slug": "smart-contract",
       "label": "Smart contract"
     },
@@ -818,24 +742,8 @@
       "label": "Smart contracts"
     },
     {
-      "slug": "smart-contracts",
-      "label": "smart contracts"
-    },
-    {
-      "slug": "smart-contracts",
-      "label": "Smart Contracts"
-    },
-    {
       "slug": "spatial-anchors",
       "label": "Spatial anchors"
-    },
-    {
-      "slug": "spatial-anchors",
-      "label": "spatial anchors"
-    },
-    {
-      "slug": "spatial-anchors",
-      "label": "Spatial Anchors"
     },
     {
       "slug": "spatial-computing",
@@ -846,16 +754,8 @@
       "label": "tokenomics"
     },
     {
-      "slug": "tokenomics",
-      "label": "Tokenomics"
-    },
-    {
       "slug": "verifiable-credentials",
       "label": "verifiable credentials"
-    },
-    {
-      "slug": "verifiable-credentials",
-      "label": "Verifiable Credentials"
     },
     {
       "slug": "virtual-reality",
@@ -871,5 +771,102 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.etsi.org/technical-groups/arf/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.etsi.org/images/files/ETSITechnologyLeaflets/eXtended-Reality.pdf"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://portal.etsi.org/Portals/0/TBpages/ARF/Docs/ETSI_ISG_ARF_overview_December_2023_v1.pdf?ver=ttzeqUgF0KAtOxp3l7uXaw=="
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://www.etsi.org/deliver/etsi_gs/ARF/001_099/003/02.01.01_60/gs_ARF003v020101p.pdf"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://www.etsi.org/deliver/etsi_gr/ARF/001_099/007/01.01.01_60/gr_arf007v010101p.pdf"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://portal.etsi.org/Portals/0/TBpages/ARF/Docs/ISG_ARF_ToR_D-G_Approved_20251024.pdf?ver=eqXeIicv_BiJxJgyUmsBow=="
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://metaverse-standards.org/presentations-videos/"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://www.etsi.org/deliver/etsi_gr/ARF/001_099/010/01.01.01_60/gr_arf010v010101p.pdf"
+    },
+    {
+      "id": "10",
+      "rel": "standard",
+      "resource": "https://www.etsi.org/deliver/etsi_gr/ARF/001_099/012/01.01.01_60/gr_ARF012v010101p.pdf"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://members.khronos.org/document/dl/34658"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://research.academyimmersive.org/immersive-ecosystem/standards-bodies/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://metaverse-standards.org/wp-content/uploads/glTF-USD-BOF-SIGGRAPH-Vancouver-Aug25-FINAL.pdf"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://metaverse-standards.org/wp-content/uploads/OMBI-TPAC-Oct-26.pdf"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://interoperable-europe.ec.europa.eu/collection/rolling-plan-ict-standardisation/web-40-and-virtual-worlds-rp-2026"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/news/towards-next-technological-transition-commission-presents-eu-strategy-lead-web-40-and-virtual"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52023DC0442"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://commission.europa.eu/document/download/68237940-a9e3-460c-bf49-932d432a6bba_en"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.khronos.org/events/awe-2026"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://narrativegoldmine.com/notes/pages/Metaverse-Standards-Forum"
+    }
+  ]
 }

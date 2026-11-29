@@ -8,7 +8,7 @@ description: Strong consistency is a property of a distributed data system in wh
 maturity: established
 quality: 0.62
 is-a:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
 requires:
   - urn:ngm:class:consensus
   - urn:ngm:class:consensus-algorithm
@@ -17,11 +17,11 @@ enables:
   - urn:ngm:class:linearizability
   - urn:ngm:class:state-machine-replication
 dependsOn:
-  - urn:ngm:class:total-order-broadcast
+  - urn:ngm:class:atomic-broadcast
 contrastsWith:
   - urn:ngm:class:eventual-consistency
 bridgesTo:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
 uses:
   - urn:ngm:class:raft
   - urn:ngm:class:paxos

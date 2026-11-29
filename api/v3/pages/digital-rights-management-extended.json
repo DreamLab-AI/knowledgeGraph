@@ -46,20 +46,12 @@
       {
         "id": "urn:ngm:class:content-encryption-engine",
         "label": "Content Encryption Engine"
-      },
-      {
-        "id": "urn:ngm:class:intellectual-property-licence-instrument",
-        "label": "License Management System"
-      },
-      {
-        "id": "urn:ngm:class:tracking-system",
-        "label": "Usage Tracking System"
       }
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:identity-verification-system",
-        "label": "Identity Verification System"
+        "id": "urn:ngm:class:identity-verification",
+        "label": "Identity Verification"
       },
       {
         "id": "urn:ngm:class:payment-gateway",
@@ -86,10 +78,6 @@
       {
         "id": "urn:ngm:class:revenue-distribution",
         "label": "Revenue Distribution"
-      },
-      {
-        "id": "urn:ngm:class:digital-rights-management",
-        "label": "Usage Rights Enforcement"
       }
     ],
     "dependsOn": [
@@ -118,10 +106,6 @@
     "supports": [],
     "standardizedBy": [],
     "partOf": [
-      {
-        "id": "urn:ngm:class:content-protection",
-        "label": "Content Protection Infrastructure"
-      },
       {
         "id": "urn:ngm:class:content-protection",
         "label": "Content Protection Infrastructure"
@@ -242,8 +226,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",
@@ -409,8 +393,8 @@
       "label": "Content Protection Infrastructure"
     },
     {
-      "slug": "identity-verification-system",
-      "label": "Identity Verification System"
+      "slug": "identity-verification",
+      "label": "Identity Verification"
     },
     {
       "slug": "iso-iec-21000-mpeg-21",

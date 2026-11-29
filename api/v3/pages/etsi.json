@@ -40,10 +40,6 @@
         "label": "ETSI ENI"
       },
       {
-        "id": "urn:ngm:class:etsi-eni-008",
-        "label": "ETSI ENI"
-      },
-      {
         "id": "urn:ngm:class:etsi-isg",
         "label": "ETSI ISG"
       }
@@ -52,10 +48,6 @@
       {
         "id": "urn:ngm:class:technical-committee",
         "label": "Technical Committee"
-      },
-      {
-        "id": "urn:ngm:class:standards-conformance-testing",
-        "label": "Conformance Testing"
       },
       {
         "id": "urn:ngm:class:standards-conformance-testing",
@@ -93,10 +85,6 @@
       {
         "id": "urn:ngm:class:european-cybersecurity-act",
         "label": "European Cybersecurity Act"
-      },
-      {
-        "id": "urn:ngm:class:eu-ai-act",
-        "label": "EU AI Act"
       }
     ],
     "contrastsWith": [],
@@ -112,10 +100,6 @@
       {
         "id": "urn:ngm:class:post-quantum-cryptography",
         "label": "Post-Quantum Cryptography"
-      },
-      {
-        "id": "urn:ngm:class:network-function-virtualization",
-        "label": "Network Functions Virtualisation"
       }
     ],
     "uses": [],
@@ -135,10 +119,6 @@
       {
         "id": "urn:ngm:class:zero-trust-architecture",
         "label": "Zero Trust Architecture"
-      },
-      {
-        "id": "urn:ngm:class:post-quantum-cryptography",
-        "label": "Quantum-Safe Cryptography"
       }
     ],
     "standardizedBy": [],
@@ -228,8 +208,8 @@
         "label": "GDPR Compliance"
       },
       {
-        "id": "urn:ngm:class:intellectual-property-rights-framework",
-        "label": "Intellectual Property Rights Framework"
+        "id": "urn:ngm:class:intellectual-property-rights",
+        "label": "Intellectual Property Rights"
       }
     ],
     "requires": [
@@ -292,12 +272,12 @@
         "label": "Distributed Collaboration"
       },
       {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
       },
       {
-        "id": "urn:ngm:class:spatial-computing",
-        "label": "Spatial Computing"
+        "id": "urn:ngm:class:robotics",
+        "label": "Robotics"
       }
     ],
     "dependsOn": [
@@ -311,6 +291,10 @@
       }
     ],
     "implements": [
+      {
+        "id": "urn:ngm:class:artificial-intelligence",
+        "label": "Artificial Intelligence"
+      },
       {
         "id": "urn:ngm:class:open-governance",
         "label": "Open Governance"
@@ -364,6 +348,12 @@
         "label": "Robotics"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:api-specification",
@@ -396,8 +386,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -416,6 +406,10 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:ai-governance-and-ethics",
+        "label": "AI Governance and Ethics"
+      },
+      {
         "id": "urn:ngm:class:certification-scheme",
         "label": "Certification Scheme"
       },
@@ -428,24 +422,20 @@
         "label": "Industry Consortium"
       },
       {
+        "id": "urn:ngm:class:khronos-group",
+        "label": "Khronos Group"
+      },
+      {
         "id": "urn:ngm:class:policy-framework",
         "label": "Policy Framework"
       },
       {
-        "id": "urn:ngm:class:compliance-monitoring",
-        "label": "Compliance Monitoring"
+        "id": "urn:ngm:class:web-standard",
+        "label": "Web Standard"
       },
       {
-        "id": "urn:ngm:class:data-governance",
-        "label": "Data Governance"
-      },
-      {
-        "id": "urn:ngm:class:software-engineering",
-        "label": "Software Engineering"
-      },
-      {
-        "id": "urn:ngm:class:devops",
-        "label": "DevOps"
+        "id": "urn:ngm:class:world-wide-web-consortium",
+        "label": "World Wide Web Consortium"
       }
     ]
   },
@@ -462,10 +452,6 @@
     {
       "slug": "digital-signature",
       "label": "Digital Signature"
-    },
-    {
-      "slug": "etsi-arf-010",
-      "label": "ETSI ARF 010"
     },
     {
       "slug": "etsi-domain-identity-and-trust",
@@ -490,6 +476,14 @@
     {
       "slug": "etsi-gs-mec-003",
       "label": "ETSI GS MEC 003"
+    },
+    {
+      "slug": "etsi-isg-ai",
+      "label": "ETSI ISG AI"
+    },
+    {
+      "slug": "etsi-isg-eni",
+      "label": "ETSI ISG ENI"
     },
     {
       "slug": "etsi-domain-governance-economy",

@@ -4,7 +4,7 @@ type: Class
 title: Waste Management
 resource: urn:ngm:class:waste-management
 domain: blockchain
-description: The collection, transport, processing, and disposal of waste materials, increasingly augmented by blockchain-based distributed ledgers and smart contracts that create immutable records of waste generation, segregation, and recovery throughout the circular economy lifecycle. Blockchain-enabled systems enable verifiable recycling rates, incentivise responsible disposal, and prevent illegal dumping.
+description: Waste management is the set of activities by which discarded materials are collected, transported, sorted, treated, recovered and finally disposed of, governed by a priority order known as the waste hierarchy that favours prevention and reuse over recycling, energy recovery and landfill. It is shaped by municipal services, producer-responsibility rules and international controls on waste movements
 maturity: emerging
 quality: 0.4
 is-a:
@@ -18,9 +18,9 @@ supports:
 relatedTo:
   - urn:ngm:class:environmental-accounting
   - urn:ngm:class:blockchain-sustainability
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:21:15Z"}
 ---
 
 # Waste Management
 
-The collection, transport, processing, and disposal of waste materials, increasingly augmented by blockchain-based distributed ledgers and smart contracts that create immutable records of waste generation, segregation, and recovery throughout the circular economy lifecycle. Blockchain-enabled systems enable verifiable recycling rates, incentivise responsible disposal, and prevent illegal dumping.
+Waste management is the set of activities by which discarded materials are collected, transported, sorted, treated, recovered and finally disposed of, governed by a priority order known as the waste hierarchy that favours prevention and reuse over recycling, energy recovery and landfill. It is shaped by municipal services, producer-responsibility rules and international controls on waste movements, and is increasingly supported by sensors, data standards and distributed-ledger traceability systems.

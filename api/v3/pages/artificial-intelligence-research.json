@@ -4,18 +4,18 @@
   "slug": "artificial-intelligence-research",
   "public": true,
   "classIri": "urn:ngm:class:artificial-intelligence-research",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Artificial intelligence research is the scientific and engineering discipline concerned with understanding and building systems that exhibit intelligent behaviour, including perception, reasoning, learning, planning, and language. It spans theoretical foundations, algorithmic innovation, and empirical evaluation, and feeds discoveries into subfields such as machine learning, computer vision, and natural language processing. The field advances through hypothesis-driven inquiry using the scientific method, publication and peer review, standardised benchmarking, and reproducible experimentation, generating knowledge that flows into applied AI systems and deployed products across industry and government.",
+  "definition": "Artificial intelligence research is the scientific and engineering discipline that studies how to build machines that perceive, learn, reason, plan and use language, and that tests those systems empirically. It combines theory, algorithm design and large-scale experiment, and it is carried out in universities, public institutes and industrial laboratories. Its results feed machine learning, vision, language and robotics, and increasingly shape regulation and scientific practice.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:research-and-development",
@@ -40,8 +40,8 @@
         "label": "Hypothesis Testing"
       },
       {
-        "id": "urn:ngm:class:dataset-curation",
-        "label": "Dataset Curation"
+        "id": "urn:ngm:class:data-curation",
+        "label": "Data Curation"
       },
       {
         "id": "urn:ngm:class:peer-review",
@@ -70,8 +70,8 @@
         "label": "GPU Compute"
       },
       {
-        "id": "urn:ngm:class:dataset-curation",
-        "label": "Dataset Curation"
+        "id": "urn:ngm:class:data-curation",
+        "label": "Data Curation"
       },
       {
         "id": "urn:ngm:class:evaluation-metric",
@@ -146,8 +146,8 @@
         "label": "Research and Development"
       },
       {
-        "id": "urn:ngm:class:dataset-curation",
-        "label": "Dataset Curation"
+        "id": "urn:ngm:class:data-curation",
+        "label": "Data Curation"
       },
       {
         "id": "urn:ngm:class:gpu-compute",
@@ -502,12 +502,12 @@
         "label": "Digital Payments"
       },
       {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
-      },
-      {
         "id": "urn:ngm:class:smart-contract",
         "label": "Smart Contract"
+      },
+      {
+        "id": "urn:ngm:class:depth-sensing",
+        "label": "Depth Sensing"
       }
     ],
     "enables": [
@@ -540,8 +540,8 @@
         "label": "Play-to-Earn"
       },
       {
-        "id": "urn:ngm:class:token-economics",
-        "label": "Token Economics"
+        "id": "urn:ngm:class:tokenomics",
+        "label": "Tokenomics"
       }
     ],
     "dependsOn": [
@@ -696,10 +696,6 @@
         "label": "Artificial Intelligence"
       },
       {
-        "id": "urn:ngm:class:digital-economy",
-        "label": "Digital Economy"
-      },
-      {
         "id": "urn:ngm:class:governance",
         "label": "Governance"
       },
@@ -714,6 +710,10 @@
       {
         "id": "urn:ngm:class:platform-economy",
         "label": "Platform Economy"
+      },
+      {
+        "id": "urn:ngm:class:blockchain-economics",
+        "label": "Blockchain Economics"
       }
     ]
   },
@@ -875,8 +875,8 @@
       "label": "Attention Mechanism"
     },
     {
-      "slug": "dataset-curation",
-      "label": "Dataset Curation"
+      "slug": "data-curation",
+      "label": "Data Curation"
     },
     {
       "slug": "evaluation-metric",
@@ -965,5 +965,207 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://aima.cs.berkeley.edu/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1093/mind/LIX.236.433"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "http://jmc.stanford.edu/articles/dartmouth/dartmouth.pdf"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/1968.1972"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1038/323533a0"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.nobelprize.org/prizes/physics/2024/summary/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://papers.nips.cc/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1706.03762"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2005.14165"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2108.07258"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2001.08361"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2203.15556"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2203.02155"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2305.18290"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2212.08073"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41586-025-09422-z"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2106.09685"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2312.00752"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2210.03629"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2302.04761"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1038/s41586-021-03819-2"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://www.nobelprize.org/prizes/chemistry/2024/summary/"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1038/s41586-023-06735-9"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1126/science.adi2336"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://deepmind.google/blog/advanced-version-of-gemini-with-deep-think-officially-achieves-gold-medal-standard-at-the-international-mathematical-olympiad/"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://www.reuters.com/world/asia-pacific/google-clinches-milestone-gold-global-math-competition-while-openai-also-claims-2025-07-22/"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://hai.stanford.edu/ai-index/2026-ai-index-report"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://hai.stanford.edu/ai-index/2026-ai-index-report/research-and-development"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://hai.stanford.edu/news/inside-the-ai-index-12-takeaways-from-the-2026-report"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/news/tackling-ai-security-risks-to-unleash-growth-and-deliver-plan-for-change"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://internationalaisafetyreport.org/publication/international-ai-safety-report-2026"
+    },
+    {
+      "id": "32",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1805.00899"
+    },
+    {
+      "id": "33",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1811.07871"
+    },
+    {
+      "id": "34",
+      "rel": "reference",
+      "resource": "https://transformer-circuits.pub/2023/monosemantic-features"
+    },
+    {
+      "id": "35",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1911.01547"
+    },
+    {
+      "id": "36",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2501.14249"
+    },
+    {
+      "id": "37",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2002.06305"
+    },
+    {
+      "id": "38",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1002/aaai.70002"
+    },
+    {
+      "id": "39",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "40",
+      "rel": "standard",
+      "resource": "https://www.europarl.europa.eu/legislative-train/spotlight-Simplification%202024-2029/file-digital-omnibus-on-ai"
+    }
+  ]
 }

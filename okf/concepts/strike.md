@@ -18,35 +18,29 @@ requires:
 enables:
   - urn:ngm:class:remittances
   - urn:ngm:class:instant-settlement
-  - urn:ngm:class:micropayments
+  - urn:ngm:class:micropayment
   - urn:ngm:class:merchant-payments
-  - urn:ngm:class:remittances
 dependsOn:
   - urn:ngm:class:bitcoin
-  - urn:ngm:class:kyc-aml-compliance
-  - urn:ngm:class:bitcoin
+  - urn:ngm:class:aml-kyc-compliance
   - urn:ngm:class:node-operation
 contrastsWith:
   - urn:ngm:class:swift
   - urn:ngm:class:correspondent-banking
   - urn:ngm:class:pay-pal
-  - urn:ngm:class:western-union
-  - urn:ngm:class:swift
 bridgesTo:
   - urn:ngm:class:open-banking
   - urn:ngm:class:decentralised-finance
 uses:
-  - urn:ngm:class:hash-time-locked-contracts
+  - urn:ngm:class:hash-time-locked-contract
   - urn:ngm:class:bolt-specifications
   - urn:ngm:class:fiat-currency
   - urn:ngm:class:api-integration
-  - urn:ngm:class:bolt-specifications
 relatedTo:
   - urn:ngm:class:financial-inclusion
   - urn:ngm:class:central-bank-digital-currency
   - urn:ngm:class:cryptocurrency-exchange
   - urn:ngm:class:open-payments-protocol
-  - urn:ngm:class:central-bank-digital-currency
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

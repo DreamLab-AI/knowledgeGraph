@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Vision Language Model
 resource: urn:ngm:class:vision-language-model
-domain: ai
+domain: artificial-intelligence
 description: A Vision Language Model (VLM) is a multimodal neural architecture that jointly processes visual inputs (images or video) and natural language text, learning shared representations that enable cross-modal tasks such as image captioning, visual question answering, visual grounding, and instruction-following based on image context. VLMs typically pair a visual encoder with a large language model back
 maturity: emerging
 quality: 0.85

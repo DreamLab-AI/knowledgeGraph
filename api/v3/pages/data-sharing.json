@@ -202,12 +202,12 @@
         "label": "Distributed Collaboration"
       },
       {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
       },
       {
-        "id": "urn:ngm:class:spatial-computing",
-        "label": "Spatial Computing"
+        "id": "urn:ngm:class:robotics",
+        "label": "Robotics"
       }
     ],
     "contrastsWith": [
@@ -254,6 +254,12 @@
         "label": "Robotics"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:ai-infrastructure",
@@ -294,8 +300,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -345,12 +351,12 @@
   ],
   "backlinks": [
     {
-      "slug": "privacy-preserving-data-sharing",
-      "label": "Privacy Preserving Data Sharing"
+      "slug": "interoperability",
+      "label": "Interoperability"
     },
     {
-      "slug": "system-interoperability",
-      "label": "System Interoperability"
+      "slug": "privacy-preserving-data-sharing",
+      "label": "Privacy Preserving Data Sharing"
     }
   ],
   "reviewBinding": {

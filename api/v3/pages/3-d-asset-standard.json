@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A 3D Asset Standard is a formal specification defining the file formats, metadata schemas, coordinate systems, material models, animation encodings, and interoperability protocols required for consistent creation, exchange, and real-time rendering of three-dimensional digital content across diverse software platforms and runtime environments. Such standards normalise vertex data structures, physically based rendering (PBR) material pipelines, level-of-detail hierarchies, skeletal animation rigs, and compression algorithms so that assets created in one authoring tool function correctly in another without manual conversion or data loss. Prominent examples include the Khronos Group glTF 2.0 specification for web and mobile 3D delivery, Pixar's Universal Scene Description (USD/USDZ) for complex scene composition, and the Metaverse Standards Forum interoperability profiles. These specifications underpin spatial computing, extended reality, game engines, digital-twin platforms, and emerging metaverse ecosystems by ensuring deterministic visual fidelity and semantic asset identity across the entire content pipeline.",
+  "definition": "A 3D asset standard is a published specification that fixes how three-dimensional content (geometry, materials, textures, skeletons, animation and scene structure) is encoded so that models made in one authoring tool load and render consistently in another. The two dominant standards are glTF 2.0, a compact delivery format, and OpenUSD, an extensible framework for composing large scenes. Both are open and are extended through registered or schema-based mechanisms.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:interoperability-standard",
@@ -42,10 +42,6 @@
       {
         "id": "urn:ngm:class:level-of-detail",
         "label": "Level of Detail"
-      },
-      {
-        "id": "urn:ngm:class:gl-tf",
-        "label": "glTF"
       }
     ],
     "requires": [
@@ -103,12 +99,8 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:non-fungible-token",
-        "label": "Non-Fungible Token"
-      },
-      {
-        "id": "urn:ngm:class:semantic-web",
-        "label": "Semantic Web"
+        "id": "urn:ngm:class:nft",
+        "label": "NFT"
       },
       {
         "id": "urn:ngm:class:semantic-web",
@@ -127,10 +119,6 @@
       {
         "id": "urn:ngm:class:material-x",
         "label": "MaterialX"
-      },
-      {
-        "id": "urn:ngm:class:skeletal-animation",
-        "label": "Skeleton Animation"
       }
     ],
     "supports": [
@@ -242,8 +230,20 @@
   "inheritedRelations": {
     "hasPart": [
       {
+        "id": "urn:ngm:class:api-specification",
+        "label": "API Specification"
+      },
+      {
+        "id": "urn:ngm:class:data-format-standard",
+        "label": "Data Format Specification"
+      },
+      {
         "id": "urn:ngm:class:open-xr",
         "label": "OpenXR"
+      },
+      {
+        "id": "urn:ngm:class:standards-conformance-testing",
+        "label": "Conformance Testing"
       },
       {
         "id": "urn:ngm:class:web-xr",
@@ -260,24 +260,20 @@
       {
         "id": "urn:ngm:class:ai-regulation",
         "label": "AI Regulation"
-      },
-      {
-        "id": "urn:ngm:class:compliance-framework",
-        "label": "Compliance Framework"
-      },
-      {
-        "id": "urn:ngm:class:data-protection-regulation",
-        "label": "Data Protection Regulation"
-      },
-      {
-        "id": "urn:ngm:class:gdpr-compliance",
-        "label": "GDPR Compliance"
       }
     ],
     "requires": [
       {
+        "id": "urn:ngm:class:governance",
+        "label": "Governance"
+      },
+      {
         "id": "urn:ngm:class:protocol-specification",
         "label": "Protocol Specification"
+      },
+      {
+        "id": "urn:ngm:class:standards-body",
+        "label": "Standards Body"
       },
       {
         "id": "urn:ngm:class:standards-conformance-testing",
@@ -292,20 +288,12 @@
         "label": "Governance Framework"
       },
       {
+        "id": "urn:ngm:class:reference-implementation",
+        "label": "Reference Implementation"
+      },
+      {
         "id": "urn:ngm:class:data-centre",
         "label": "Data Center"
-      },
-      {
-        "id": "urn:ngm:class:hardware",
-        "label": "Hardware"
-      },
-      {
-        "id": "urn:ngm:class:operating-system",
-        "label": "Operating System"
-      },
-      {
-        "id": "urn:ngm:class:computational-infrastructure",
-        "label": "Computational Infrastructure"
       }
     ],
     "enables": [
@@ -318,28 +306,28 @@
         "label": "Cross-Platform Compatibility"
       },
       {
-        "id": "urn:ngm:class:compliance",
-        "label": "Compliance"
+        "id": "urn:ngm:class:data-exchange",
+        "label": "Data Exchange"
+      },
+      {
+        "id": "urn:ngm:class:federated-system",
+        "label": "Federated Systems"
       },
       {
         "id": "urn:ngm:class:interoperability",
         "label": "Interoperability"
       },
       {
-        "id": "urn:ngm:class:market-access",
-        "label": "Market Access"
+        "id": "urn:ngm:class:open-ecosystem",
+        "label": "Open Ecosystem"
       },
       {
-        "id": "urn:ngm:class:quality-assurance",
-        "label": "Quality Assurance"
+        "id": "urn:ngm:class:compliance",
+        "label": "Compliance"
       },
       {
-        "id": "urn:ngm:class:safety",
-        "label": "Safety"
-      },
-      {
-        "id": "urn:ngm:class:compliance-verification",
-        "label": "Compliance Verification"
+        "id": "urn:ngm:class:cross-platform-interoperability",
+        "label": "Cross-Platform Interoperability"
       }
     ],
     "dependsOn": [
@@ -362,6 +350,10 @@
     ],
     "implements": [
       {
+        "id": "urn:ngm:class:communication-protocol",
+        "label": "Communication Protocol"
+      },
+      {
         "id": "urn:ngm:class:khronos-group",
         "label": "Khronos Group"
       },
@@ -370,8 +362,12 @@
         "label": "Metaverse Standards Forum"
       },
       {
-        "id": "urn:ngm:class:best-practices",
-        "label": "Best Practices"
+        "id": "urn:ngm:class:semantic-web",
+        "label": "Semantic Web"
+      },
+      {
+        "id": "urn:ngm:class:best-practice",
+        "label": "Best Practice"
       },
       {
         "id": "urn:ngm:class:specification",
@@ -383,6 +379,14 @@
       }
     ],
     "contrastsWith": [
+      {
+        "id": "urn:ngm:class:proprietary-protocol",
+        "label": "Proprietary Protocol"
+      },
+      {
+        "id": "urn:ngm:class:vendor-lock-in",
+        "label": "Vendor Lock-in"
+      },
       {
         "id": "urn:ngm:class:de-facto-standard",
         "label": "De Facto Standard"
@@ -406,12 +410,24 @@
     ],
     "bridgesTo": [
       {
+        "id": "urn:ngm:class:ai-model-interoperability",
+        "label": "AI Model Interoperability"
+      },
+      {
+        "id": "urn:ngm:class:cross-chain-communication",
+        "label": "Cross-Chain Communication"
+      },
+      {
         "id": "urn:ngm:class:data-governance",
         "label": "Data Governance"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
+      },
+      {
+        "id": "urn:ngm:class:spatial-computing",
+        "label": "Spatial Computing"
       },
       {
         "id": "urn:ngm:class:communication-protocol",
@@ -422,20 +438,8 @@
         "label": "Data Format"
       },
       {
-        "id": "urn:ngm:class:security-protocol",
-        "label": "Security Protocol"
-      },
-      {
-        "id": "urn:ngm:class:data",
-        "label": "Data"
-      },
-      {
         "id": "urn:ngm:class:governance",
         "label": "Governance"
-      },
-      {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
       }
     ],
     "uses": [
@@ -446,6 +450,18 @@
       {
         "id": "urn:ngm:class:data-format-standard",
         "label": "Data Format Standard"
+      },
+      {
+        "id": "urn:ngm:class:ontology",
+        "label": "Ontology"
+      },
+      {
+        "id": "urn:ngm:class:schema-definition",
+        "label": "Schema Definition"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       },
       {
         "id": "urn:ngm:class:markdown",
@@ -462,8 +478,20 @@
     ],
     "supports": [
       {
+        "id": "urn:ngm:class:digital-identity",
+        "label": "Digital Identity"
+      },
+      {
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
+      },
+      {
         "id": "urn:ngm:class:metaverse",
         "label": "Metaverse"
+      },
+      {
+        "id": "urn:ngm:class:network-protocol",
+        "label": "Network Protocols"
       },
       {
         "id": "urn:ngm:class:virtual-reality",
@@ -480,25 +508,9 @@
       {
         "id": "urn:ngm:class:regulatory-compliance",
         "label": "Regulatory Compliance"
-      },
-      {
-        "id": "urn:ngm:class:fault-tolerance",
-        "label": "Fault Tolerance"
-      },
-      {
-        "id": "urn:ngm:class:high-availability",
-        "label": "High Availability"
-      },
-      {
-        "id": "urn:ngm:class:scalability",
-        "label": "Scalability"
       }
     ],
     "standardizedBy": [
-      {
-        "id": "urn:ngm:class:world-wide-web-consortium",
-        "label": "World Wide Web Consortium"
-      },
       {
         "id": "urn:ngm:class:ieee",
         "label": "IEEE"
@@ -512,60 +524,64 @@
         "label": "ISO"
       },
       {
+        "id": "urn:ngm:class:world-wide-web-consortium",
+        "label": "World Wide Web Consortium"
+      },
+      {
+        "id": "urn:ngm:class:ieee-standards-association",
+        "label": "IEEE Standards Association"
+      },
+      {
+        "id": "urn:ngm:class:interoperability-standard",
+        "label": "Interoperability Standard"
+      },
+      {
         "id": "urn:ngm:class:iso-iec",
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
-      },
-      {
-        "id": "urn:ngm:class:standards",
-        "label": "Standards"
-      },
-      {
-        "id": "urn:ngm:class:data-governance",
-        "label": "Data Governance"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
       {
-        "id": "urn:ngm:class:open-standards",
+        "id": "urn:ngm:class:open-standard",
         "label": "Open Standards Ecosystem"
       }
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:api",
+        "label": "API"
+      },
+      {
+        "id": "urn:ngm:class:data-portability",
+        "label": "Data Portability"
+      },
+      {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
+      },
+      {
+        "id": "urn:ngm:class:middleware",
+        "label": "Middleware"
       },
       {
         "id": "urn:ngm:class:spatial-computing",
         "label": "Spatial Computing"
       },
       {
-        "id": "urn:ngm:class:open-standard",
-        "label": "Open Standard"
+        "id": "urn:ngm:class:standards",
+        "label": "Standards"
       },
       {
-        "id": "urn:ngm:class:protocol",
-        "label": "Protocol"
+        "id": "urn:ngm:class:3-d-file-format",
+        "label": "3D File Format"
       },
       {
-        "id": "urn:ngm:class:compliance-monitoring",
-        "label": "Compliance Monitoring"
-      },
-      {
-        "id": "urn:ngm:class:data-governance",
-        "label": "Data Governance"
-      },
-      {
-        "id": "urn:ngm:class:software-engineering",
-        "label": "Software Engineering"
-      },
-      {
-        "id": "urn:ngm:class:standardisation",
-        "label": "Standardisation"
+        "id": "urn:ngm:class:metaverse-standards-forum",
+        "label": "Metaverse Standards Forum"
       }
     ]
   },
@@ -589,5 +605,82 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/83990.html"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://aousd.org/usd-core-specification/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.linuxfoundation.org/press/alliance-for-openusd-announces-core-specification-1.0-the-universal-language-for-building-3d-worlds"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.linuxfoundation.org/press/aousd_prmarch2026"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.khronos.org/news/press/gltf-gaussian-splatting-press-release"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://github.com/KhronosGroup/glTF/blob/main/extensions/2.0/Khronos/KHR_gaussian_splatting/README.md"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.khronos.org/news/press/gltf-interactivity-extension-submitted-for-ratification"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://academysoftwarefoundation.github.io/OpenPBR/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/3744199.3744632"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://cesium.com/blog/2026/04/27/3d-gaussian-splats-lod/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://metaverse-standards.org/wp-content/uploads/glTF-USD-BOF-SIGGRAPH-Vancouver-Aug25-FINAL.pdf"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.khronos.org/gltf/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.thefuture3d.com/blog/state-of-gaussian-splatting-2026/"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://aousd.org/blog/foundations-of-open-3d-development-introducing-aousd-core-specification-1-0/"
+    }
+  ]
 }

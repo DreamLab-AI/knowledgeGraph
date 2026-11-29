@@ -4,7 +4,7 @@ type: Class
 title: Physical Layer
 resource: urn:ngm:class:physical-layer
 domain: infrastructure
-description: The Physical Layer (OSI Layer 1) is the foundational stratum of the Open Systems Interconnection reference model defined in ISO/IEC 7498-1 and ITU-T X.200, responsible for raw transmission and reception of unstructured bit streams over a physical communication medium.
+description: The physical layer is the lowest layer of the OSI reference model. It converts a stream of bits into signals on a transmission medium (copper, optical fibre or radio spectrum) and recovers them at the receiver. Its specifications cover signal levels, modulation, line coding, timing, error correction and the mechanical and electrical interface, and they set the speed, reach and power consumption on
 maturity: established
 quality: 0.52
 is-a:
@@ -53,10 +53,9 @@ enables:
   - urn:ngm:class:optical-transport-network
   - urn:ngm:class:wi-fi
   - urn:ngm:class:network-layer
-  - urn:ngm:class:5-g
   - urn:ngm:class:hyperscale-data-centre
 dependsOn:
-  - urn:ngm:class:semiconductor-fabrication
+  - urn:ngm:class:semiconductor-manufacturing
   - urn:ngm:class:asic
   - urn:ngm:class:signal-integrity
   - urn:ngm:class:photonics
@@ -72,7 +71,6 @@ implements:
   - urn:ngm:class:itu-t-g-694-1
   - urn:ngm:class:oif-common-electrical-interface
   - urn:ngm:class:3gpp-nr
-  - urn:ngm:class:lo-ra-wan
   - urn:ngm:class:bluetooth-core-specification
 contrastsWith:
   - urn:ngm:class:data-link-layer
@@ -95,7 +93,7 @@ supports:
   - urn:ngm:class:high-performance-computing
   - urn:ngm:class:industrial-io-t
   - urn:ngm:class:quantum-key-distribution
-  - urn:ngm:class:smart-cities
+  - urn:ngm:class:smart-city
   - urn:ngm:class:cloud-infrastructure
   - urn:ngm:class:edge-computing
   - urn:ngm:class:autonomous-vehicle
@@ -119,9 +117,9 @@ relatedTo:
   - urn:ngm:class:switch-fabric
   - urn:ngm:class:propagation-loss
   - urn:ngm:class:dispersion-compensation
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T01:15:00Z"}
 ---
 
 # Physical Layer
 
-The Physical Layer (OSI Layer 1) is the foundational stratum of the Open Systems Interconnection reference model defined in ISO/IEC 7498-1 and ITU-T X.200, responsible for raw transmission and reception of unstructured bit streams over a physical communication medium.
+The physical layer is the lowest layer of the OSI reference model. It converts a stream of bits into signals on a transmission medium (copper, optical fibre or radio spectrum) and recovers them at the receiver. Its specifications cover signal levels, modulation, line coding, timing, error correction and the mechanical and electrical interface, and they set the speed, reach and power consumption on which every higher networking layer depends.

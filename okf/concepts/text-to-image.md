@@ -25,7 +25,7 @@ bridgesTo:
   - urn:ngm:class:virtual-world-generation
 uses:
   - urn:ngm:class:diffusion-model
-  - urn:ngm:class:transformer
+  - urn:ngm:class:transformer-architecture
   - urn:ngm:class:prompt-engineering
   - urn:ngm:class:clip
   - urn:ngm:class:text-encoder

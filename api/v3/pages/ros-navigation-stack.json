@@ -208,10 +208,6 @@
         "label": "colcon Build System"
       },
       {
-        "id": "urn:ngm:class:robot-operating-system",
-        "label": "ROS Node"
-      },
-      {
         "id": "urn:ngm:class:ros-action",
         "label": "ROS Action"
       },
@@ -228,12 +224,16 @@
         "label": "ROS Topic"
       },
       {
-        "id": "urn:ngm:class:urdf-robot-model",
-        "label": "URDF Robot Model"
+        "id": "urn:ngm:class:urdf",
+        "label": "URDF"
       },
       {
         "id": "urn:ngm:class:actuator",
         "label": "Actuator"
+      },
+      {
+        "id": "urn:ngm:class:adaptive-control",
+        "label": "Adaptive Control"
       }
     ],
     "requires": [
@@ -262,8 +262,8 @@
         "label": "Python 3"
       },
       {
-        "id": "urn:ngm:class:actuators",
-        "label": "Actuators"
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
       },
       {
         "id": "urn:ngm:class:control-system",
@@ -486,8 +486,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -510,8 +510,12 @@
         "label": "Motion Planning"
       },
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
+        "id": "urn:ngm:class:move-it-2",
+        "label": "MoveIt 2"
+      },
+      {
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
       },
       {
         "id": "urn:ngm:class:control-theory",
@@ -532,10 +536,6 @@
       {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
-      },
-      {
-        "id": "urn:ngm:class:io-t-sensors",
-        "label": "IoT Sensors"
       }
     ]
   },

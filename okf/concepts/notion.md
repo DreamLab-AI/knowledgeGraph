@@ -27,7 +27,7 @@ bridgesTo:
   - urn:ngm:class:artificial-intelligence
   - urn:ngm:class:enterprise-software-platform
 uses:
-  - urn:ngm:class:database-system
+  - urn:ngm:class:database
   - urn:ngm:class:api-integration
   - urn:ngm:class:block-based-editor
   - urn:ngm:class:rest-api

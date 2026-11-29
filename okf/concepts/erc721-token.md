@@ -9,7 +9,7 @@ maturity: established
 quality: 0
 is-a:
   - urn:ngm:class:bc-token-and-asset
-  - urn:ngm:class:non-fungible-token-nft
+  - urn:ngm:class:nft
 hasPart:
   - urn:ngm:class:nft-ownership-proof
   - urn:ngm:class:smart-contract
@@ -27,15 +27,14 @@ contrastsWith:
   - urn:ngm:class:erc-1155
   - urn:ngm:class:erc1155-token
 bridgesTo:
-  - urn:ngm:class:non-fungible-token-nft
+  - urn:ngm:class:nft
 standardizedBy:
   - urn:ngm:class:erc-721
   - urn:ngm:class:token-standard
 relatedTo:
-  - urn:ngm:class:nft
   - urn:ngm:class:digital-asset
   - urn:ngm:class:asset-tokenisation
-  - urn:ngm:class:smart-contracts
+  - urn:ngm:class:smart-contract
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

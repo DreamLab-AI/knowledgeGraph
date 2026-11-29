@@ -38,10 +38,6 @@
       {
         "id": "urn:ngm:class:retail-banking",
         "label": "Retail Banking"
-      },
-      {
-        "id": "urn:ngm:class:traditional-banking",
-        "label": "Commercial Banking"
       }
     ],
     "requires": [
@@ -220,12 +216,12 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:fiat-currency",
-        "label": "Fiat Currency"
+        "id": "urn:ngm:class:aml-kyc-compliance",
+        "label": "AML KYC Compliance"
       },
       {
-        "id": "urn:ngm:class:kyc-aml",
-        "label": "KYC/AML"
+        "id": "urn:ngm:class:fiat-currency",
+        "label": "Fiat Currency"
       },
       {
         "id": "urn:ngm:class:regulatory-compliance",
@@ -236,8 +232,8 @@
         "label": "Cryptographic Protocol"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       },
       {
         "id": "urn:ngm:class:network-security",
@@ -324,7 +320,7 @@
         "label": "Blockchain Interoperability"
       },
       {
-        "id": "urn:ngm:class:tokenised-real-world-assets",
+        "id": "urn:ngm:class:real-world-asset",
         "label": "Real World Assets"
       },
       {
@@ -350,6 +346,12 @@
       {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
+      }
+    ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -396,8 +398,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -418,10 +420,6 @@
         "label": "Risk Management"
       },
       {
-        "id": "urn:ngm:class:economic-layer",
-        "label": "Economic Layer"
-      },
-      {
         "id": "urn:ngm:class:governance",
         "label": "Governance"
       },
@@ -432,6 +430,10 @@
       {
         "id": "urn:ngm:class:compute-infrastructure",
         "label": "Compute Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:data-management",
+        "label": "Data Management"
       }
     ]
   },
@@ -459,12 +461,16 @@
       "label": "Bitcoin Value Proposition"
     },
     {
+      "slug": "credit-scoring",
+      "label": "Credit Scoring"
+    },
+    {
       "slug": "hsbc",
       "label": "HSBC"
     },
     {
-      "slug": "micropayments",
-      "label": "Micropayments"
+      "slug": "micropayment",
+      "label": "Micropayment"
     }
   ],
   "reviewBinding": {

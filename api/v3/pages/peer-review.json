@@ -30,20 +30,12 @@
       {
         "id": "urn:ngm:class:validation-process",
         "label": "Validation"
-      },
-      {
-        "id": "urn:ngm:class:validation-process",
-        "label": "Validation"
       }
     ],
     "requires": [
       {
         "id": "urn:ngm:class:scientific-method",
         "label": "Scientific Method"
-      },
-      {
-        "id": "urn:ngm:class:validation-process",
-        "label": "Validation"
       },
       {
         "id": "urn:ngm:class:validation-process",
@@ -175,8 +167,8 @@
         "label": "DevOps"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:programming-language",
@@ -239,12 +231,12 @@
         "label": "API Gateway"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:platform-engineering",
@@ -335,16 +327,16 @@
     ],
     "supports": [
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "Fairness in AI"
-      },
-      {
         "id": "urn:ngm:class:ai-safety",
         "label": "AI Safety"
       },
       {
         "id": "urn:ngm:class:devops",
         "label": "DevOps"
+      },
+      {
+        "id": "urn:ngm:class:fairness",
+        "label": "Fairness in AI"
       },
       {
         "id": "urn:ngm:class:mlops",
@@ -451,8 +443,16 @@
       "label": "Artificial Intelligence Research"
     },
     {
-      "slug": "collaborative-document-editing",
-      "label": "Collaborative Document Editing"
+      "slug": "collaborative-editing",
+      "label": "Collaborative Editing"
+    },
+    {
+      "slug": "openreview",
+      "label": "OpenReview"
+    },
+    {
+      "slug": "siam",
+      "label": "SIAM"
     }
   ],
   "reviewBinding": {

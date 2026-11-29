@@ -24,7 +24,7 @@ enables:
   - urn:ngm:class:disaster-response
   - urn:ngm:class:classification
 dependsOn:
-  - urn:ngm:class:geospatial-information
+  - urn:ngm:class:geospatial-data
   - urn:ngm:class:sensor-fusion
 bridgesTo:
   - urn:ngm:class:autonomous-vehicle

@@ -4,7 +4,7 @@ type: Class
 title: ControlNet
 resource: urn:ngm:class:control-net
 domain: artificial-intelligence
-description: ControlNet is a trainable adapter architecture that attaches conditional spatial control to pre-trained text-to-image diffusion models by duplicating the U-Net encoder into a locked copy and a trainable copy, connecting them through zero-convolution layers initialised to exactly zero weight and bias. The zero initialisation guarantees that at the start of training no gradient noise corrupts the pr
+description: ControlNet is a neural network architecture that adds spatial conditioning, such as edge maps, depth maps or body poses, to a large pretrained text-to-image diffusion model without retraining it. It locks the original model, trains a copy of its encoder on paired control and image data, and joins the two through zero-initialised convolutions so that training starts from the unmodified model's beha
 maturity: established
 quality: 0.9
 is-a:
@@ -36,7 +36,6 @@ enables:
   - urn:ngm:class:video-generation
   - urn:ngm:class:data-augmentation
   - urn:ngm:class:medical-imaging
-  - urn:ngm:class:image-synthesis
   - urn:ngm:class:spatially-guided-generation
   - urn:ngm:class:inpainting
   - urn:ngm:class:image-generation
@@ -46,7 +45,6 @@ dependsOn:
   - urn:ngm:class:diffusion-model
   - urn:ngm:class:convolutional-neural-network
   - urn:ngm:class:variational-autoencoder
-  - urn:ngm:class:diffusion-model
   - urn:ngm:class:classifier-free-guidance
   - urn:ngm:class:noise-schedule
 implements:
@@ -74,7 +72,6 @@ uses:
   - urn:ngm:class:classifier-free-guidance
   - urn:ngm:class:stable-diffusion
   - urn:ngm:class:attention-mechanism
-  - urn:ngm:class:stable-diffusion
   - urn:ngm:class:open-pose
   - urn:ngm:class:depth-estimation
   - urn:ngm:class:edge-detection
@@ -85,7 +82,7 @@ supports:
   - urn:ngm:class:automatic1111
   - urn:ngm:class:hugging-face-diffusers
   - urn:ngm:class:fooocus
-  - urn:ngm:class:animatediff
+  - urn:ngm:class:temporal-motion-diffusion-adapter
   - urn:ngm:class:sdxl
   - urn:ngm:class:node-based-diffusion-pipeline-interface
 standardizedBy:
@@ -95,13 +92,11 @@ relatedTo:
   - urn:ngm:class:depth-estimation
   - urn:ngm:class:edge-detection
   - urn:ngm:class:semantic-segmentation
-  - urn:ngm:class:adapter-tuning
   - urn:ngm:class:noise-schedule
   - urn:ngm:class:foundation-model
   - urn:ngm:class:multimodal-model
   - urn:ngm:class:synthetic-data
   - urn:ngm:class:control-net-conditioning
-  - urn:ngm:class:controlnet
   - urn:ngm:class:controlnet-xs
   - urn:ngm:class:flux-1
   - urn:ngm:class:canny-edge-detection
@@ -112,9 +107,9 @@ relatedTo:
   - urn:ngm:class:u-net
   - urn:ngm:class:stable-diffusion
   - urn:ngm:class:generative-ai
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # ControlNet
 
-ControlNet is a trainable adapter architecture that attaches conditional spatial control to pre-trained text-to-image diffusion models by duplicating the U-Net encoder into a locked copy and a trainable copy, connecting them through zero-convolution layers initialised to exactly zero weight and bias. The zero initialisation guarantees that at the start of training no gradient noise corrupts the pre-trained backbone, allowing fine-tuning on relatively small paired datasets of (control map, image) pairs. Input control maps include Canny edge maps, depth maps, human pose skeletons, semantic segmentation masks, surface normal maps, line-art, and scribbles, each producing spatially precise, prompt-steerable image generation. The result is a modular conditioning mechanism that can be composed — multiple ControlNets with weighted merging — and transplanted across base diffusion model checkpoints without retraining.
+ControlNet is a neural network architecture that adds spatial conditioning, such as edge maps, depth maps or body poses, to a large pretrained text-to-image diffusion model without retraining it. It locks the original model, trains a copy of its encoder on paired control and image data, and joins the two through zero-initialised convolutions so that training starts from the unmodified model's behaviour. Introduced by Lvmin Zhang, Anyi Rao and Maneesh Agrawala in 2023.

@@ -41,12 +41,7 @@
     "supports": [],
     "standardizedBy": [],
     "partOf": [],
-    "relatedTo": [
-      {
-        "id": "urn:ngm:class:space-reference-systems",
-        "label": "Space Reference Systems"
-      }
-    ]
+    "relatedTo": []
   },
   "inferredSuperClasses": [
     {
@@ -101,10 +96,6 @@
       }
     ],
     "relatedTo": [
-      {
-        "id": "urn:ngm:class:geodesy",
-        "label": "Geodesy"
-      },
       {
         "id": "urn:ngm:class:earth-observation-and-geospatial-sensing",
         "label": "Earth Observation and Geospatial Sensing"

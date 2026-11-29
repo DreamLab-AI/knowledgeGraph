@@ -4,7 +4,7 @@ type: Class
 title: Model Based Control
 resource: urn:ngm:class:model-based-control
 domain: robotics
-description: Model Based Control (MBC) is a class of control-system design paradigms in which an explicit mathematical model of the plant's dynamics — encoding kinematics, inertia tensors, contact forces, aerodynamics, or learned neural representations — is embedded within the controller to predict, plan, and...
+description: Model based control is a family of control-design methods in which an explicit mathematical model of the plant, whether derived from physics, identified from data or learned by a neural network, is embedded in the controller. The controller uses the model to predict how the system will respond to candidate inputs, so that it can plan ahead, enforce constraints and optimise a cost, rather than only
 maturity: established
 quality: 0.52
 is-a:
@@ -30,7 +30,6 @@ requires:
   - urn:ngm:class:dynamic-model
   - urn:ngm:class:inertia-tensor
   - urn:ngm:class:state-estimation
-  - urn:ngm:class:state-estimation
   - urn:ngm:class:optimisation-solver
   - urn:ngm:class:jacobian-computation
 enables:
@@ -39,7 +38,6 @@ enables:
   - urn:ngm:class:constraint-satisfaction
   - urn:ngm:class:data-efficient-learning
   - urn:ngm:class:real-time-motion-planning
-  - urn:ngm:class:data-efficient-learning
   - urn:ngm:class:robust-locomotion
 dependsOn:
   - urn:ngm:class:lagrangian-mechanics
@@ -64,7 +62,6 @@ uses:
   - urn:ngm:class:drake
   - urn:ngm:class:mu-jo-co
   - urn:ngm:class:pinocchio
-  - urn:ngm:class:drake
   - urn:ngm:class:osqp-solver
   - urn:ngm:class:hpipm
   - urn:ngm:class:casadi
@@ -86,11 +83,10 @@ relatedTo:
   - urn:ngm:class:digital-twin
   - urn:ngm:class:kalman-filter
   - urn:ngm:class:reinforcement-learning
-  - urn:ngm:class:gaussian-process
-  - urn:ngm:class:neural-odes
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:neural-ordinary-differential-equation
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:12:19Z"}
 ---
 
 # Model Based Control
 
-Model Based Control (MBC) is a class of control-system design paradigms in which an explicit mathematical model of the plant's dynamics — encoding kinematics, inertia tensors, contact forces, aerodynamics, or learned neural representations — is embedded within the controller to predict, plan, and...
+Model based control is a family of control-design methods in which an explicit mathematical model of the plant, whether derived from physics, identified from data or learned by a neural network, is embedded in the controller. The controller uses the model to predict how the system will respond to candidate inputs, so that it can plan ahead, enforce constraints and optimise a cost, rather than only reacting to measured error. It contrasts with reactive and model-free approaches.

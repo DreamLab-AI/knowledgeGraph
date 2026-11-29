@@ -4,7 +4,7 @@ type: Class
 title: Regulatory Reporting
 resource: urn:ngm:class:regulatory-reporting
 domain: infrastructure
-description: Regulatory Reporting is the structured, machine-readable submission of financial transaction data, prudential metrics, operational incidents, and suspicious-activity indicators to supervisory authorities under legally mandated frameworks, spanning the full spectrum from trade-level derivatives re...
+description: Regulatory Reporting is the legally mandated submission of structured financial, transaction, prudential, operational-incident and suspicious-activity data by regulated entities to supervisory authorities, financial intelligence units and designated intermediaries such as trade repositories, so that authorities can monitor systemic risk, market integrity and compliance. In the EU it covers prudent
 maturity: established
 quality: 0.52
 is-a:
@@ -20,9 +20,7 @@ hasPart:
   - urn:ngm:class:suspicious-activity-report
   - urn:ngm:class:transaction-reporting
   - urn:ngm:class:xbrl
-  - urn:ngm:class:suspicious-activity-report
   - urn:ngm:class:prudential-reporting
-  - urn:ngm:class:xbrl
   - urn:ngm:class:regulatory-data-model
 requires:
   - urn:ngm:class:data-quality-management
@@ -38,7 +36,6 @@ enables:
   - urn:ngm:class:prudential-capital-oversight
   - urn:ngm:class:systemic-risk-monitoring
   - urn:ngm:class:supervisory-analytics
-  - urn:ngm:class:cross-border-data-transfer
 dependsOn:
   - urn:ngm:class:financial-market-infrastructure
   - urn:ngm:class:api-gateway
@@ -53,9 +50,7 @@ implements:
   - urn:ngm:class:fatf-recommendations
   - urn:ngm:class:mi-fid-ii
   - urn:ngm:class:aml-kyc-compliance
-  - urn:ngm:class:mi-ca-regulation
-  - urn:ngm:class:mifid-ii
-  - urn:ngm:class:eu-mi-ca-regulation
+  - urn:ngm:class:mi-ca
 contrastsWith:
   - urn:ngm:class:self-regulation
   - urn:ngm:class:voluntary-disclosure
@@ -70,6 +65,7 @@ uses:
   - urn:ngm:class:rest-api
   - urn:ngm:class:sftp
   - urn:ngm:class:xbrl
+  - urn:ngm:class:natural-language-processing
 supports:
   - urn:ngm:class:anti-money-laundering
   - urn:ngm:class:capital-adequacy
@@ -78,14 +74,14 @@ supports:
   - urn:ngm:class:market-integrity
   - urn:ngm:class:operational-resilience
 standardizedBy:
-  - urn:ngm:class:bis
+  - urn:ngm:class:bank-for-international-settlements
   - urn:ngm:class:eba
   - urn:ngm:class:esma
   - urn:ngm:class:fatf
   - urn:ngm:class:fca
   - urn:ngm:class:gleif
   - urn:ngm:class:iosco
-  - urn:ngm:class:mas
+  - urn:ngm:class:multi-agent-system
   - urn:ngm:class:sec
 relatedTo:
   - urn:ngm:class:digital-tax-compliance-node
@@ -93,9 +89,9 @@ relatedTo:
   - urn:ngm:class:securities-regulation
   - urn:ngm:class:stablecoin-regulation
   - urn:ngm:class:compliance-monitoring
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:30:00Z"}
 ---
 
 # Regulatory Reporting
 
-Regulatory Reporting is the structured, machine-readable submission of financial transaction data, prudential metrics, operational incidents, and suspicious-activity indicators to supervisory authorities under legally mandated frameworks, spanning the full spectrum from trade-level derivatives re...
+Regulatory Reporting is the legally mandated submission of structured financial, transaction, prudential, operational-incident and suspicious-activity data by regulated entities to supervisory authorities, financial intelligence units and designated intermediaries such as trade repositories, so that authorities can monitor systemic risk, market integrity and compliance. In the EU it covers prudential returns such as COREP and FINREP and transaction reports under EMIR and MiFIR, typically submitted in standardised machine-readable formats such as XBRL and ISO 20022.

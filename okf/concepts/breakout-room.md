@@ -4,7 +4,7 @@ type: Class
 title: Breakout Room
 resource: urn:ngm:class:breakout-room
 domain: distributed-collaboration
-description: Breakout rooms are temporary, parallel sub-session spaces embedded within a primary virtual meeting or conferencing environment that partition a large group of participants into smaller, purpose-bounded clusters for focused collaborative work, deliberation, or learning activities, enabling concur...
+description: A breakout room is a temporary, smaller session split off from a larger online meeting, class or event, so that a host can divide participants into groups for discussion or collaborative work and then bring them back to the main session. Videoconferencing platforms provide it as a host-controlled feature with assignment, timing, monitoring and return controls, adapting the small-group formats long
 maturity: established
 quality: 0.52
 is-a:
@@ -39,6 +39,7 @@ enables:
   - urn:ngm:class:parallel-problem-solving
   - urn:ngm:class:participation-equity
   - urn:ngm:class:cross-functional-team-collaboration
+  - urn:ngm:class:cross-functional-collaboration
 dependsOn:
   - urn:ngm:class:videoconferencing-platform
   - urn:ngm:class:real-time-communication-protocol
@@ -64,7 +65,6 @@ uses:
   - urn:ngm:class:meeting-ai-assistant
   - urn:ngm:class:presence-indicator
   - urn:ngm:class:screen-sharing
-  - urn:ngm:class:instant-messaging
 supports:
   - urn:ngm:class:corporate-training
   - urn:ngm:class:distributed-team-collaboration
@@ -75,7 +75,6 @@ supports:
 standardizedBy:
   - urn:ngm:class:ieee-802-11
   - urn:ngm:class:web-rtc-w-3-c-specification
-  - urn:ngm:class:ieee-802-11
   - urn:ngm:class:ietf-rfc-3550-rtp
 relatedTo:
   - urn:ngm:class:learning-management-system
@@ -96,9 +95,9 @@ relatedTo:
   - urn:ngm:class:cooperative-learning
   - urn:ngm:class:collaborative-systems-modality-whiteboard
   - urn:ngm:class:team-communication-platform
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T01:00:00Z"}
 ---
 
 # Breakout Room
 
-Breakout rooms are temporary, parallel sub-session spaces embedded within a primary virtual meeting or conferencing environment that partition a large group of participants into smaller, purpose-bounded clusters for focused collaborative work, deliberation, or learning activities, enabling concur...
+A breakout room is a temporary, smaller session split off from a larger online meeting, class or event, so that a host can divide participants into groups for discussion or collaborative work and then bring them back to the main session. Videoconferencing platforms provide it as a host-controlled feature with assignment, timing, monitoring and return controls, adapting the small-group formats long used in physical workshops and classrooms.

@@ -14,7 +14,6 @@ hasPart:
   - urn:ngm:class:quantum-light-source
   - urn:ngm:class:single-photon-detector
   - urn:ngm:class:quantum-memory-unit
-  - urn:ngm:class:communication-interface
   - urn:ngm:class:optical-switch
   - urn:ngm:class:environmental-isolation-chamber
 requires:
@@ -28,11 +27,9 @@ enables:
   - urn:ngm:class:quantum-cryptography
   - urn:ngm:class:quantum-key-distribution
   - urn:ngm:class:secure-communication
-  - urn:ngm:class:secure-communication
 partOf:
   - urn:ngm:class:communication-network
   - urn:ngm:class:network-infrastructure
-  - urn:ngm:class:communication-network
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

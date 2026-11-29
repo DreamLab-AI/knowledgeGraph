@@ -242,8 +242,8 @@
         "label": "Cloud Computing"
       },
       {
-        "id": "urn:ngm:class:graphics-processing-unit",
-        "label": "Graphics Processing Unit"
+        "id": "urn:ngm:class:gpu",
+        "label": "GPU"
       }
     ],
     "contrastsWith": [
@@ -270,8 +270,8 @@
         "label": "Distributed Storage"
       },
       {
-        "id": "urn:ngm:class:non-fungible-token",
-        "label": "Non-Fungible Token"
+        "id": "urn:ngm:class:nft",
+        "label": "NFT"
       },
       {
         "id": "urn:ngm:class:3-d-reconstruction",
@@ -312,8 +312,8 @@
         "label": "Physically Based Rendering"
       },
       {
-        "id": "urn:ngm:class:rendering-technology",
-        "label": "Rendering Technology"
+        "id": "urn:ngm:class:rendering",
+        "label": "Rendering"
       },
       {
         "id": "urn:ngm:class:eye-tracking",
@@ -388,12 +388,12 @@
         "label": "Digital Content Layer"
       },
       {
-        "id": "urn:ngm:class:open-usd",
-        "label": "OpenUSD"
-      },
-      {
         "id": "urn:ngm:class:real-time-rendering",
         "label": "Real-Time Rendering"
+      },
+      {
+        "id": "urn:ngm:class:universal-scene-description",
+        "label": "OpenUSD"
       },
       {
         "id": "urn:ngm:class:avatar-system",
@@ -410,10 +410,6 @@
     {
       "slug": "360-video",
       "label": "360 Video"
-    },
-    {
-      "slug": "etsi-domain-virtual-society",
-      "label": "ETSI_Domain_Virtual_Society"
     },
     {
       "slug": "etsi-domain-virtual-society",

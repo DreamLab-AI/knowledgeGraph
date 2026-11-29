@@ -11,7 +11,7 @@ is-a:
   - urn:ngm:class:robo-robot-type
 hasPart:
   - urn:ngm:class:autonomous-robot
-  - urn:ngm:class:multi-agent-systems
+  - urn:ngm:class:multi-agent-system
   - urn:ngm:class:robot-sensor
   - urn:ngm:class:inter-robot-communication
 requires:
@@ -32,7 +32,7 @@ contrastsWith:
   - urn:ngm:class:centralized-robot-control
   - urn:ngm:class:single-robot-system
 bridgesTo:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:artificial-intelligence
 uses:
   - urn:ngm:class:robot-operating-system

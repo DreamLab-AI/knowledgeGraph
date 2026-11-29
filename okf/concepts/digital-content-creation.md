@@ -21,15 +21,15 @@ enables:
   - urn:ngm:class:immersive-experience
   - urn:ngm:class:interactive-media
 dependsOn:
-  - urn:ngm:class:graphics-processing-unit
+  - urn:ngm:class:gpu
   - urn:ngm:class:cloud-computing
 bridgesTo:
-  - urn:ngm:class:non-fungible-token
+  - urn:ngm:class:nft
   - urn:ngm:class:distributed-storage
   - urn:ngm:class:computer-vision
 uses:
   - urn:ngm:class:generative-ai
-  - urn:ngm:class:rendering-technology
+  - urn:ngm:class:rendering
   - urn:ngm:class:physically-based-rendering
   - urn:ngm:class:computer-vision
 supports:
@@ -39,7 +39,7 @@ partOf:
   - urn:ngm:class:content-production-workflow
 relatedTo:
   - urn:ngm:class:digital-content-layer
-  - urn:ngm:class:open-usd
+  - urn:ngm:class:universal-scene-description
   - urn:ngm:class:real-time-rendering
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---

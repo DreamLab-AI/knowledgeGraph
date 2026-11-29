@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Distributed training is a machine learning paradigm that partitions computation, data, and model parameters across multiple processors, accelerators, or networked nodes so that training jobs too large or too slow for a single device can complete at scale. The four primary parallelism axes are data parallelism (each worker processes a distinct data shard and aggregates gradients), model parallelism (layers assigned to different devices), tensor parallelism (individual weight matrices sharded across devices), and pipeline parallelism (the forward pass staged across devices as a micro-batch pipeline). These strategies are composed into multi-dimensional schemes \u2014 commonly called 3D parallelism \u2014 that balance compute, memory, and communication trade-offs for workloads ranging from fine-tuning to pre-training frontier models with hundreds of billions of parameters.",
+  "definition": "Distributed training is the technique of dividing the computation, data, optimiser state and parameters of a neural-network training job across many accelerators or machines, so that models too large or too slow for one device can be trained in practical time. It combines parallelism strategies, collective communication, memory-saving methods and fault tolerance, and underpins the pre-training and post-training of modern foundation models.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-infrastructure",
@@ -62,6 +62,22 @@
       {
         "id": "urn:ngm:class:all-reduce-algorithm",
         "label": "All-Reduce Algorithm"
+      },
+      {
+        "id": "urn:ngm:class:sequence-parallelism",
+        "label": "Sequence Parallelism"
+      },
+      {
+        "id": "urn:ngm:class:all-reduce",
+        "label": "All-Reduce"
+      },
+      {
+        "id": "urn:ngm:class:zero-optimiser",
+        "label": "ZeRO Optimiser"
+      },
+      {
+        "id": "urn:ngm:class:gradient-compression",
+        "label": "Gradient Compression"
       }
     ],
     "requires": [
@@ -84,6 +100,22 @@
       {
         "id": "urn:ngm:class:collective-communication",
         "label": "Collective Communication"
+      },
+      {
+        "id": "urn:ngm:class:gpu-cluster",
+        "label": "GPU Cluster"
+      },
+      {
+        "id": "urn:ngm:class:gradient-descent",
+        "label": "Gradient Descent"
+      },
+      {
+        "id": "urn:ngm:class:backpropagation",
+        "label": "Backpropagation"
+      },
+      {
+        "id": "urn:ngm:class:loss-function",
+        "label": "Loss Function"
       }
     ],
     "enables": [
@@ -110,6 +142,18 @@
       {
         "id": "urn:ngm:class:scientific-machine-learning",
         "label": "Scientific Machine Learning"
+      },
+      {
+        "id": "urn:ngm:class:deep-learning",
+        "label": "Deep Learning"
+      },
+      {
+        "id": "urn:ngm:class:model-training",
+        "label": "Model Training"
+      },
+      {
+        "id": "urn:ngm:class:neural-architecture-search",
+        "label": "Neural Architecture Search"
       }
     ],
     "dependsOn": [
@@ -132,6 +176,30 @@
       {
         "id": "urn:ngm:class:gradient-descent",
         "label": "Gradient Descent"
+      },
+      {
+        "id": "urn:ngm:class:nccl",
+        "label": "NCCL"
+      },
+      {
+        "id": "urn:ngm:class:infiniband",
+        "label": "InfiniBand"
+      },
+      {
+        "id": "urn:ngm:class:nvlink",
+        "label": "NVLink"
+      },
+      {
+        "id": "urn:ngm:class:py-torch",
+        "label": "PyTorch"
+      },
+      {
+        "id": "urn:ngm:class:deep-speed",
+        "label": "DeepSpeed"
+      },
+      {
+        "id": "urn:ngm:class:megatron-lm",
+        "label": "Megatron-LM"
       }
     ],
     "implements": [
@@ -154,6 +222,26 @@
       {
         "id": "urn:ngm:class:sequence-parallelism",
         "label": "Sequence Parallelism"
+      },
+      {
+        "id": "urn:ngm:class:data-parallelism",
+        "label": "Data Parallelism"
+      },
+      {
+        "id": "urn:ngm:class:model-parallelism",
+        "label": "Model Parallelism"
+      },
+      {
+        "id": "urn:ngm:class:pipeline-parallelism",
+        "label": "Pipeline Parallelism"
+      },
+      {
+        "id": "urn:ngm:class:federated-learning",
+        "label": "Federated Learning"
+      },
+      {
+        "id": "urn:ngm:class:di-lo-co",
+        "label": "DiLoCo"
       }
     ],
     "contrastsWith": [
@@ -168,6 +256,10 @@
       {
         "id": "urn:ngm:class:transfer-learning",
         "label": "Transfer Learning"
+      },
+      {
+        "id": "urn:ngm:class:edge-ai-training",
+        "label": "Edge AI Training"
       }
     ],
     "bridgesTo": [
@@ -186,11 +278,7 @@
         "label": "JAX"
       },
       {
-        "id": "urn:ngm:class:py-torch",
-        "label": "PyTorch"
-      },
-      {
-        "id": "urn:ngm:class:nvidia-nccl",
+        "id": "urn:ngm:class:nccl",
         "label": "NVIDIA NCCL"
       },
       {
@@ -204,6 +292,30 @@
       {
         "id": "urn:ngm:class:torchtitan",
         "label": "TorchTitan"
+      },
+      {
+        "id": "urn:ngm:class:zero-optimiser",
+        "label": "ZeRO Optimiser"
+      },
+      {
+        "id": "urn:ngm:class:fsdp",
+        "label": "FSDP"
+      },
+      {
+        "id": "urn:ngm:class:ring-allreduce",
+        "label": "Ring-AllReduce"
+      },
+      {
+        "id": "urn:ngm:class:mixed-precision-training",
+        "label": "Mixed Precision Training"
+      },
+      {
+        "id": "urn:ngm:class:gradient-checkpointing",
+        "label": "Gradient Checkpointing"
+      },
+      {
+        "id": "urn:ngm:class:activation-recomputation",
+        "label": "Activation Recomputation"
       }
     ],
     "supports": [
@@ -222,6 +334,22 @@
       {
         "id": "urn:ngm:class:computer-vision",
         "label": "Computer Vision"
+      },
+      {
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
+      },
+      {
+        "id": "urn:ngm:class:convolutional-neural-network",
+        "label": "Convolutional Neural Network"
+      },
+      {
+        "id": "urn:ngm:class:mixture-of-experts",
+        "label": "Mixture of Experts"
+      },
+      {
+        "id": "urn:ngm:class:diffusion-model",
+        "label": "Diffusion Model"
       }
     ],
     "standardizedBy": [
@@ -232,6 +360,18 @@
       {
         "id": "urn:ngm:class:mpi-standard",
         "label": "MPI Standard"
+      },
+      {
+        "id": "urn:ngm:class:mlperf-training-benchmark",
+        "label": "MLPerf Training Benchmark"
+      },
+      {
+        "id": "urn:ngm:class:neurips-systems-track",
+        "label": "NeurIPS Systems Track"
+      },
+      {
+        "id": "urn:ngm:class:mlsys-conference",
+        "label": "MLSys Conference"
       }
     ],
     "partOf": [],
@@ -263,6 +403,26 @@
       {
         "id": "urn:ngm:class:mlperf",
         "label": "MLPerf"
+      },
+      {
+        "id": "urn:ngm:class:distributed-computing",
+        "label": "Distributed Computing"
+      },
+      {
+        "id": "urn:ngm:class:di-lo-co",
+        "label": "DiLoCo"
+      },
+      {
+        "id": "urn:ngm:class:mlops",
+        "label": "MLOps"
+      },
+      {
+        "id": "urn:ngm:class:model-compression",
+        "label": "Model Compression"
+      },
+      {
+        "id": "urn:ngm:class:transfer-learning",
+        "label": "Transfer Learning"
       }
     ]
   },
@@ -370,16 +530,16 @@
         "label": "Computational Infrastructure"
       },
       {
+        "id": "urn:ngm:class:neural-network-architecture",
+        "label": "Neural Network Architecture"
+      },
+      {
         "id": "urn:ngm:class:optimisation-algorithm",
         "label": "Optimisation Algorithm"
       },
       {
         "id": "urn:ngm:class:training-data",
         "label": "Training Data"
-      },
-      {
-        "id": "urn:ngm:class:neural-network",
-        "label": "Neural Network"
       }
     ],
     "enables": [
@@ -392,6 +552,10 @@
         "label": "Real-Time Inference"
       },
       {
+        "id": "urn:ngm:class:adaptive-npcs",
+        "label": "Adaptive NPCs"
+      },
+      {
         "id": "urn:ngm:class:autonomous-system",
         "label": "Autonomous Systems"
       },
@@ -400,8 +564,8 @@
         "label": "Computer Vision"
       },
       {
-        "id": "urn:ngm:class:deep-learning",
-        "label": "Deep Learning"
+        "id": "urn:ngm:class:content-generation",
+        "label": "Content Generation"
       },
       {
         "id": "urn:ngm:class:generative-ai",
@@ -410,10 +574,6 @@
       {
         "id": "urn:ngm:class:natural-language-processing",
         "label": "Natural Language Processing"
-      },
-      {
-        "id": "urn:ngm:class:predictive-analytics",
-        "label": "Predictive Analytics"
       }
     ],
     "dependsOn": [
@@ -520,6 +680,10 @@
         "label": "Association Rule Learning"
       },
       {
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
+      },
+      {
         "id": "urn:ngm:class:data-governance",
         "label": "Data Governance"
       },
@@ -534,10 +698,6 @@
       {
         "id": "urn:ngm:class:smart-grid",
         "label": "Smart Grid"
-      },
-      {
-        "id": "urn:ngm:class:supply-chain-optimisation",
-        "label": "Supply Chain Optimisation"
       }
     ],
     "uses": [
@@ -610,8 +770,8 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -638,8 +798,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -678,8 +838,8 @@
         "label": "AI Infrastructure"
       },
       {
-        "id": "urn:ngm:class:distributed-computing",
-        "label": "Distributed Computing"
+        "id": "urn:ngm:class:edge-computing",
+        "label": "Edge Computing"
       }
     ]
   },
@@ -690,8 +850,8 @@
       "label": "AI Companies"
     },
     {
-      "slug": "ai-model-development",
-      "label": "AI Model Development"
+      "slug": "ai-development",
+      "label": "AI Development"
     },
     {
       "slug": "adam-optimiser",
@@ -722,6 +882,10 @@
       "label": "Deep Learning Framework"
     },
     {
+      "slug": "distributed-computing",
+      "label": "Distributed Computing"
+    },
+    {
       "slug": "fsdp",
       "label": "FSDP"
     },
@@ -734,8 +898,24 @@
       "label": "Gradient Compression"
     },
     {
+      "slug": "high-speed-interconnect",
+      "label": "High-Speed Interconnect"
+    },
+    {
+      "slug": "kubeflow",
+      "label": "Kubeflow"
+    },
+    {
       "slug": "large-language-model",
       "label": "Large Language Model"
+    },
+    {
+      "slug": "model-scale",
+      "label": "Model Scale"
+    },
+    {
+      "slug": "nccl",
+      "label": "NCCL"
     },
     {
       "slug": "open-generative-ai-tools",
@@ -746,13 +926,213 @@
       "label": "Prime Intellect"
     },
     {
+      "slug": "proprietary-ai",
+      "label": "Proprietary AI"
+    },
+    {
       "slug": "training-pipeline",
       "label": "Training Pipeline"
+    },
+    {
+      "slug": "zero-redundancy-optimiser",
+      "label": "ZeRO Redundancy Optimiser"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://papers.nips.cc/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://research.google/pubs/large-scale-distributed-deep-networks/"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://andrew.gibiansky.com/blog/machine-learning/baidu-allreduce/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1802.05799"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2006.15704"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1910.02054"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://docs.pytorch.org/docs/stable/distributed.fsdp.fully_shard.md"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2104.07857"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1909.08053"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1811.06965"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1806.03377"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2104.04473"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2205.05198"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2205.14135"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2310.01889"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2006.16668"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2412.19437"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2105.04663"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.nvidia.com/en-us/data-center/gb200-nvl72/"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1710.03740"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1604.06174"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2407.21783"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2402.15627"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2309.08125"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2402.03300"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2001.08361"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2203.15556"
+    },
+    {
+      "id": "28",
+      "rel": "standard",
+      "resource": "https://www.mpi-forum.org/docs/"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://mlcommons.org/2025/11/training-v5-1-results/"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://developer.nvidia.com/blog/nvidia-blackwell-architecture-sweeps-mlperf-training-v5-1-benchmarks/"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://mlcommons.org/2026/06/mlperf-training-v6-0-results/"
+    },
+    {
+      "id": "32",
+      "rel": "reference",
+      "resource": "https://blogs.nvidia.com/blog/blackwell-mlperf-training-6-0/"
+    },
+    {
+      "id": "33",
+      "rel": "reference",
+      "resource": "https://mlcommons.org/benchmarks/training/"
+    },
+    {
+      "id": "34",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2410.06511"
+    },
+    {
+      "id": "35",
+      "rel": "reference",
+      "resource": "https://www.bristol.ac.uk/research/centres/bristol-supercomputing/articles/2026/inside-isambard-ai.html"
+    },
+    {
+      "id": "36",
+      "rel": "reference",
+      "resource": "https://top500.org/system/180257/"
+    },
+    {
+      "id": "37",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2311.08105"
+    },
+    {
+      "id": "38",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2412.01152"
+    }
+  ]
 }

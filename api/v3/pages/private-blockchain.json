@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A private blockchain is a permissioned distributed ledger in which access, participation, and validation rights are restricted to a pre-approved set of known entities, typically operated by a single organisation or a closed consortium. Unlike public blockchains, private blockchains prioritise throughput, deterministic finality, and data confidentiality over open participation, relying on governance frameworks and identity management rather than anonymous proof-of-work mining to secure the network.",
+  "definition": "A private blockchain is a permissioned distributed ledger in which a single organisation or a defined group of known participants controls who may read data, submit transactions and validate blocks. Because validators are identified and accountable, these ledgers use voting-based or crash-tolerant consensus rather than mining, giving fast, deterministic finality and confidentiality at the cost of the open participation and censorship resistance of public chains.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:network-component",
@@ -192,6 +192,10 @@
     ],
     "requires": [
       {
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
+      },
+      {
         "id": "urn:ngm:class:cryptographic-hash-function",
         "label": "Cryptographic Hash Function"
       },
@@ -200,28 +204,24 @@
         "label": "Distributed Consensus"
       },
       {
+        "id": "urn:ngm:class:immutability",
+        "label": "Immutability"
+      },
+      {
+        "id": "urn:ngm:class:network-node",
+        "label": "Network Node"
+      },
+      {
+        "id": "urn:ngm:class:node",
+        "label": "Node"
+      },
+      {
         "id": "urn:ngm:class:peer-to-peer-network",
         "label": "Peer-to-Peer Network"
       },
       {
         "id": "urn:ngm:class:hyperparameter-tuning",
         "label": "Hyperparameter Tuning"
-      },
-      {
-        "id": "urn:ngm:class:training-data",
-        "label": "Training Data"
-      },
-      {
-        "id": "urn:ngm:class:communication-protocol",
-        "label": "Communication Protocol"
-      },
-      {
-        "id": "urn:ngm:class:identity-and-access-management",
-        "label": "Identity and Access Management"
-      },
-      {
-        "id": "urn:ngm:class:network-infrastructure",
-        "label": "Network Infrastructure"
       }
     ],
     "enables": [
@@ -250,12 +250,12 @@
         "label": "Internet of Things"
       },
       {
-        "id": "urn:ngm:class:cryptocurrency",
-        "label": "Cryptocurrency"
+        "id": "urn:ngm:class:blockchain-provenance",
+        "label": "Blockchain Provenance"
       },
       {
-        "id": "urn:ngm:class:decentralised-finance",
-        "label": "Decentralised Finance"
+        "id": "urn:ngm:class:cryptocurrency",
+        "label": "Cryptocurrency"
       }
     ],
     "dependsOn": [
@@ -294,11 +294,19 @@
         "label": "Recurrent Neural Network"
       },
       {
-        "id": "urn:ngm:class:transformers",
-        "label": "Transformers"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       }
     ],
     "contrastsWith": [
+      {
+        "id": "urn:ngm:class:centralised-database",
+        "label": "Centralised Database"
+      },
+      {
+        "id": "urn:ngm:class:traditional-financial-system",
+        "label": "Traditional Financial System"
+      },
       {
         "id": "urn:ngm:class:symbolic-ai",
         "label": "Symbolic AI"
@@ -318,32 +326,32 @@
         "label": "Network Infrastructure"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:ai-energy-optimisation",
         "label": "AI Energy Optimisation"
       },
       {
+        "id": "urn:ngm:class:digital-identity",
+        "label": "Digital Identity"
+      },
+      {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
       },
       {
+        "id": "urn:ngm:class:federated-learning",
+        "label": "Federated Learning"
+      },
+      {
+        "id": "urn:ngm:class:supply-chain-management",
+        "label": "Supply Chain Management"
+      },
+      {
         "id": "urn:ngm:class:telecollaboration",
         "label": "Telecollaboration"
-      },
-      {
-        "id": "urn:ngm:class:distributed-training",
-        "label": "Distributed Training"
-      },
-      {
-        "id": "urn:ngm:class:hardware-accelerator",
-        "label": "Hardware Accelerator"
-      },
-      {
-        "id": "urn:ngm:class:ai-assisted-collaboration",
-        "label": "AI-Assisted Collaboration"
       }
     ],
     "uses": [
@@ -356,28 +364,28 @@
         "label": "Network Protocol"
       },
       {
-        "id": "urn:ngm:class:decentralised-identifier",
-        "label": "Decentralised Identifier"
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
       },
       {
-        "id": "urn:ngm:class:loss-function",
-        "label": "Loss Function"
+        "id": "urn:ngm:class:cryptographic-hash",
+        "label": "Cryptographic Hash"
       },
       {
-        "id": "urn:ngm:class:model-weights",
-        "label": "Model Weights"
+        "id": "urn:ngm:class:digital-signature",
+        "label": "Digital Signature"
       },
       {
-        "id": "urn:ngm:class:conflict-free-replicated-data-type",
-        "label": "Conflict-Free Replicated Data Type"
+        "id": "urn:ngm:class:merkle-tree",
+        "label": "Merkle Tree"
       },
       {
-        "id": "urn:ngm:class:end-to-end-encryption",
-        "label": "End-to-End Encryption"
+        "id": "urn:ngm:class:peer-to-peer-network",
+        "label": "Peer-to-Peer Network"
       },
       {
-        "id": "urn:ngm:class:operational-transformation",
-        "label": "Operational Transformation"
+        "id": "urn:ngm:class:public-key-cryptography",
+        "label": "Public Key Cryptography"
       }
     ],
     "supports": [
@@ -396,6 +404,12 @@
       {
         "id": "urn:ngm:class:project-management",
         "label": "Project Management"
+      }
+    ],
+    "standardizedBy": [
+      {
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
       }
     ],
     "partOf": [
@@ -481,7 +495,7 @@
       "label": "Cosmos"
     },
     {
-      "slug": "dapp",
+      "slug": "decentralised-application",
       "label": "DApp"
     },
     {
@@ -501,7 +515,7 @@
       "label": "DigitalPound"
     },
     {
-      "slug": "ecb",
+      "slug": "european-central-bank",
       "label": "ECB"
     },
     {
@@ -509,7 +523,7 @@
       "label": "EnergyTrading"
     },
     {
-      "slug": "evm",
+      "slug": "ethereum-virtual-machine",
       "label": "EVM"
     },
     {
@@ -545,7 +559,7 @@
       "label": "IBM"
     },
     {
-      "slug": "ico",
+      "slug": "initial-coin-offering",
       "label": "ICO"
     },
     {
@@ -749,10 +763,6 @@
       "label": "Hyperledger Fabric"
     },
     {
-      "slug": "hyperledger-fabric",
-      "label": "Hyperledger Fabric"
-    },
-    {
       "slug": "identity-management",
       "label": "IdentityManagement"
     },
@@ -819,6 +829,10 @@
       "label": "Consortium Blockchain"
     },
     {
+      "slug": "permissionless-blockchain",
+      "label": "Permissionless Blockchain"
+    },
+    {
       "slug": "testnet",
       "label": "Testnet"
     }
@@ -827,5 +841,97 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://doi.org/10.6028/NIST.IR.8202"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://raft.github.io/raft.pdf"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://pmg.csail.mit.edu/papers/osdi99.pdf"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://besu.hyperledger.org/private-networks/how-to/configure/consensus/qbft"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://eips.ethereum.org/EIPS/eip-225"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.zurich.ibm.com/dccl/papers/cachin_dccl.pdf"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1801.10228"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.maersk.com/news/articles/2022/11/29/maersk-and-ibm-to-discontinue-tradelens"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://github.com/hyperledger/fabric/releases/tag/v3.0.0"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://github.com/Consensys/quorum"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://permissionedblockchain.ca/frameworks/other-options"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://github.com/corda/corda"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.canton.network/canton-network-press-releases/dtcc-and-digital-asset-partner-to-tokenize-dtc-custodied-u.s.-treasury-securities-on-the-canton-network"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260921~e754847a7b.en.html"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.bankofengland.co.uk/financial-stability/digital-securities-sandbox"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/BigDataCongress.2017.85"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/ACCESS.2022.3199331"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.edpb.europa.eu/our-work-tools/documents/public-consultations/2025/guidelines-022025-processing-personal-data-through_en"
+    }
+  ]
 }

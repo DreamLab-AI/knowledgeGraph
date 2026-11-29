@@ -14,7 +14,7 @@ requires:
 enables:
   - urn:ngm:class:head-mounted-display
 dependsOn:
-  - urn:ngm:class:graphics-processing-unit
+  - urn:ngm:class:gpu
 implements:
   - urn:ngm:class:display-technology
 contrastsWith:

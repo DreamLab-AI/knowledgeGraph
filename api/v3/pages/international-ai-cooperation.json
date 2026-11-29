@@ -53,8 +53,8 @@
         "label": "UK AI Safety Institute"
       },
       {
-        "id": "urn:ngm:class:frontier-models",
-        "label": "Frontier Models"
+        "id": "urn:ngm:class:frontier-ai",
+        "label": "Frontier AI"
       },
       {
         "id": "urn:ngm:class:compute-governance",
@@ -120,8 +120,8 @@
         "label": "AI Ethics"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
+        "id": "urn:ngm:class:ai-governance",
+        "label": "AI Governance"
       }
     ],
     "requires": [
@@ -264,8 +264,8 @@
         "label": "Decentralised Autonomous Organisation"
       },
       {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       },
       {
         "id": "urn:ngm:class:digital-twin",

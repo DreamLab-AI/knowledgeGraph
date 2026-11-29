@@ -10,7 +10,7 @@ quality: 0.5
 is-a:
   - urn:ngm:class:robo-perception
 enables:
-  - urn:ngm:class:slam
+  - urn:ngm:class:simultaneous-localisation-and-mapping
   - urn:ngm:class:point-cloud
   - urn:ngm:class:spatial-mapping
 uses:

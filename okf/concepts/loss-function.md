@@ -5,7 +5,7 @@ title: Loss Function
 resource: urn:ngm:class:loss-function
 domain: machine-learning
 description: A Loss Function is a mathematical function that quantifies the discrepancy between a model's predicted outputs and true target values, producing a scalar error measure that serves as the objective for optimisation algorithms during training.
-maturity: stable
+maturity: established
 quality: 0.72
 is-a:
   - urn:ngm:class:ai-technique
@@ -36,7 +36,7 @@ supports:
 standardizedBy:
   - urn:ngm:class:iso-iec-22989-2022
 partOf:
-  - urn:ngm:class:model-training-pipeline
+  - urn:ngm:class:training-pipeline
 relatedTo:
   - urn:ngm:class:artificial-intelligence
   - urn:ngm:class:regularisation

@@ -4,7 +4,7 @@ type: Class
 title: Compute Infrastructure
 resource: urn:ngm:class:compute-infrastructure
 domain: infrastructure
-description: Compute Infrastructure in the artificial intelligence era denotes the integrated stack of accelerated silicon, high-bandwidth interconnect fabrics, multi-megawatt power and cooling plant, and orchestration software that hosts the training and inference of frontier neural-network models at ind...
+description: Compute Infrastructure is the integrated physical and software stack that hosts large-scale computation, in the AI era comprising accelerators (GPUs and ASICs), high-bandwidth memory, low-latency interconnect and network fabrics, storage, power delivery, cooling and orchestration software. It differs from general-purpose IT infrastructure in being built for dense, parallel training and inference w
 maturity: established
 quality: 0.52
 is-a:
@@ -21,11 +21,13 @@ hasPart:
   - urn:ngm:class:nvlink
   - urn:ngm:class:orchestration-layer
   - urn:ngm:class:storage-systems
-  - urn:ngm:class:asic
   - urn:ngm:class:infiniband
   - urn:ngm:class:spectrum-x
   - urn:ngm:class:power-distribution
   - urn:ngm:class:datacentre-network
+  - urn:ngm:class:cooling-system
+  - urn:ngm:class:high-bandwidth-interconnect
+  - urn:ngm:class:ai-hardware
 requires:
   - urn:ngm:class:electrical-power
   - urn:ngm:class:high-bandwidth-memory
@@ -33,7 +35,6 @@ requires:
   - urn:ngm:class:semiconductor-supply-chain
   - urn:ngm:class:cooling-capacity
   - urn:ngm:class:skilled-operators
-  - urn:ngm:class:high-bandwidth-memory
   - urn:ngm:class:cowos-packaging
 enables:
   - urn:ngm:class:large-language-model-training
@@ -65,13 +66,14 @@ contrastsWith:
   - urn:ngm:class:edge-inference
   - urn:ngm:class:cpu-centric-datacentre
   - urn:ngm:class:fp64-optimised-hpc
+bridgesTo:
+  - urn:ngm:class:compute-governance
 uses:
   - urn:ngm:class:floating-point-arithmetic
   - urn:ngm:class:liquid-cooling
   - urn:ngm:class:rdma
   - urn:ngm:class:hbm3e
   - urn:ngm:class:fp8-arithmetic
-  - urn:ngm:class:floating-point-arithmetic
   - urn:ngm:class:gpudirect
   - urn:ngm:class:direct-current-distribution
 supports:
@@ -96,11 +98,13 @@ relatedTo:
   - urn:ngm:class:ai-companies
   - urn:ngm:class:cloud-computing
   - urn:ngm:class:hyperscaler
-  - urn:ngm:class:nuclear-energy
   - urn:ngm:class:ai-supply-chain
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:ai-data-center-infrastructure
+  - urn:ngm:class:compute-cluster
+  - urn:ngm:class:gpu-cluster
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Compute Infrastructure
 
-Compute Infrastructure in the artificial intelligence era denotes the integrated stack of accelerated silicon, high-bandwidth interconnect fabrics, multi-megawatt power and cooling plant, and orchestration software that hosts the training and inference of frontier neural-network models at ind...
+Compute Infrastructure is the integrated physical and software stack that hosts large-scale computation, in the AI era comprising accelerators (GPUs and ASICs), high-bandwidth memory, low-latency interconnect and network fabrics, storage, power delivery, cooling and orchestration software. It differs from general-purpose IT infrastructure in being built for dense, parallel training and inference workloads, which raise rack power and cooling demands well above those of CPU-centric servers.

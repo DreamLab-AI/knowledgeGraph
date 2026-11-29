@@ -73,8 +73,8 @@
         "label": "glTF"
       },
       {
-        "id": "urn:ngm:class:open-metaverse-interoperability",
-        "label": "Open Metaverse Interoperability"
+        "id": "urn:ngm:class:metaverse-interoperability",
+        "label": "Metaverse Interoperability"
       }
     ],
     "implements": [
@@ -95,8 +95,8 @@
         "label": "Token and Asset"
       },
       {
-        "id": "urn:ngm:class:non-fungible-token",
-        "label": "Non-Fungible Token"
+        "id": "urn:ngm:class:nft",
+        "label": "NFT"
       },
       {
         "id": "urn:ngm:class:self-sovereign-identity",
@@ -196,12 +196,12 @@
         "label": "glTF (3D File Format)"
       },
       {
-        "id": "urn:ngm:class:open-usd",
-        "label": "OpenUSD"
-      },
-      {
         "id": "urn:ngm:class:open-xr",
         "label": "OpenXR"
+      },
+      {
+        "id": "urn:ngm:class:universal-scene-description",
+        "label": "OpenUSD"
       }
     ],
     "requires": [

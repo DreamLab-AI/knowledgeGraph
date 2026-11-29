@@ -87,42 +87,42 @@
   },
   "sources": [
     {
-      "id": "reference",
+      "id": "1",
       "rel": "reference",
       "resource": "https://www.gov.uk/government/publications/uk-space-strategy/uk-space-strategy"
     },
     {
-      "id": "reference",
+      "id": "2",
       "rel": "reference",
       "resource": "https://www.gov.uk/government/collections/positioning-navigation-and-timing"
     },
     {
-      "id": "reference",
+      "id": "3",
       "rel": "reference",
       "resource": "https://www.gov.uk/government/publications/uk-space-agency-annual-report-and-accounts-2025-2026/uk-space-agency-annual-report-2025-2026"
     },
     {
-      "id": "reference",
+      "id": "4",
       "rel": "reference",
       "resource": "https://www.gov.uk/government/publications/space-based-pnt-technical-concepts/space-based-pnt-technical-concepts"
     },
     {
-      "id": "reference",
+      "id": "5",
       "rel": "reference",
       "resource": "https://www.euspa.europa.eu/eu-space-programme/galileo"
     },
     {
-      "id": "reference",
+      "id": "6",
       "rel": "reference",
       "resource": "https://www.euspa.europa.eu/eu-space-programme/galileo/faqs/what-status-galileo-services"
     },
     {
-      "id": "reference",
+      "id": "7",
       "rel": "reference",
       "resource": "https://joint-research-centre.ec.europa.eu/scientific-activities/position-navigation-and-time-services-eu_en"
     },
     {
-      "id": "reference",
+      "id": "8",
       "rel": "reference",
       "resource": "https://www.euspa.europa.eu/sites/default/files/documents/Galileo_Open_Service_Infographic.pdf"
     }

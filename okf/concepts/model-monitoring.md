@@ -14,7 +14,7 @@ hasPart:
   - urn:ngm:class:anomaly-detection
 requires:
   - urn:ngm:class:model-deployment
-  - urn:ngm:class:model-inference
+  - urn:ngm:class:inference
 enables:
   - urn:ngm:class:model-evaluation
   - urn:ngm:class:feedback-loop

@@ -14,10 +14,10 @@ enables:
   - urn:ngm:class:rb-0060-optimal-control
   - urn:ngm:class:rb-0053-force-control
 uses:
-  - urn:ngm:class:rb-0021-robot-kinematics
+  - urn:ngm:class:robot-kinematics
   - urn:ngm:class:rb-0023-degrees-of-freedom
 relatedTo:
-  - urn:ngm:class:rb-0029-inverse-kinematics
+  - urn:ngm:class:inverse-kinematics
   - urn:ngm:class:rb-0028-forward-kinematics
   - urn:ngm:class:rb-0031-singularity
   - urn:ngm:class:rb-0032-manipulability

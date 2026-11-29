@@ -4,7 +4,7 @@
   "slug": "homeostasis",
   "public": true,
   "classIri": "urn:ngm:class:homeostasis",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
@@ -115,6 +115,10 @@
         "label": "Closed-Loop Control"
       },
       {
+        "id": "urn:ngm:class:error-signal",
+        "label": "Error Signal"
+      },
+      {
         "id": "urn:ngm:class:feedback-control",
         "label": "Feedback Control"
       },
@@ -133,16 +137,12 @@
       {
         "id": "urn:ngm:class:code-generation",
         "label": "Code Generation"
-      },
-      {
-        "id": "urn:ngm:class:continuous-integration",
-        "label": "Continuous Integration"
       }
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:dynamical-systems-theory",
-        "label": "Dynamical Systems Theory"
+        "id": "urn:ngm:class:dynamical-systems",
+        "label": "Dynamical Systems"
       },
       {
         "id": "urn:ngm:class:information-theory",
@@ -289,8 +289,8 @@
         "label": "Chaos Theory"
       },
       {
-        "id": "urn:ngm:class:dynamical-systems-theory",
-        "label": "Dynamical Systems Theory"
+        "id": "urn:ngm:class:dynamical-systems",
+        "label": "Dynamical Systems"
       },
       {
         "id": "urn:ngm:class:information-theory",
@@ -331,8 +331,8 @@
         "label": "Cognitive Architecture"
       },
       {
-        "id": "urn:ngm:class:multi-agent-systems",
-        "label": "Multi-Agent Systems"
+        "id": "urn:ngm:class:multi-agent-system",
+        "label": "Multi-Agent System"
       },
       {
         "id": "urn:ngm:class:neural-network",
@@ -429,6 +429,10 @@
     {
       "slug": "feedback-loop",
       "label": "Feedback Loop"
+    },
+    {
+      "slug": "self-organised-criticality",
+      "label": "Self-Organised Criticality"
     }
   ],
   "reviewBinding": {

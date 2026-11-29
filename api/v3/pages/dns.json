@@ -42,6 +42,14 @@
       {
         "id": "urn:ngm:class:dns-record",
         "label": "DNS Record"
+      },
+      {
+        "id": "urn:ngm:class:caching",
+        "label": "Caching"
+      },
+      {
+        "id": "urn:ngm:class:name-resolution",
+        "label": "Name Resolution"
       }
     ],
     "requires": [
@@ -60,6 +68,10 @@
       {
         "id": "urn:ngm:class:ip-addressing",
         "label": "IP Addressing"
+      },
+      {
+        "id": "urn:ngm:class:ietf",
+        "label": "IETF"
       }
     ],
     "enables": [
@@ -82,9 +94,18 @@
       {
         "id": "urn:ngm:class:email-delivery",
         "label": "Email Delivery"
+      },
+      {
+        "id": "urn:ngm:class:load-balancing",
+        "label": "Load Balancing"
       }
     ],
-    "dependsOn": [],
+    "dependsOn": [
+      {
+        "id": "urn:ngm:class:network-protocol",
+        "label": "Network Protocol"
+      }
+    ],
     "implements": [
       {
         "id": "urn:ngm:class:dnssec",
@@ -107,6 +128,10 @@
       {
         "id": "urn:ngm:class:blockchain-naming",
         "label": "Blockchain Naming"
+      },
+      {
+        "id": "urn:ngm:class:ip-address",
+        "label": "IP Address"
       }
     ],
     "bridgesTo": [
@@ -115,12 +140,26 @@
         "label": "Zero-Knowledge Proof"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       }
     ],
-    "uses": [],
-    "supports": [],
+    "uses": [
+      {
+        "id": "urn:ngm:class:caching",
+        "label": "Caching"
+      }
+    ],
+    "supports": [
+      {
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
+      },
+      {
+        "id": "urn:ngm:class:availability",
+        "label": "Availability"
+      }
+    ],
     "standardizedBy": [
       {
         "id": "urn:ngm:class:ietf",
@@ -131,7 +170,12 @@
         "label": "ICANN"
       }
     ],
-    "partOf": [],
+    "partOf": [
+      {
+        "id": "urn:ngm:class:network-infrastructure",
+        "label": "Network Infrastructure"
+      }
+    ],
     "relatedTo": [
       {
         "id": "urn:ngm:class:load-balancing",
@@ -148,6 +192,18 @@
       {
         "id": "urn:ngm:class:caching",
         "label": "Caching"
+      },
+      {
+        "id": "urn:ngm:class:network-infrastructure",
+        "label": "Network Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:infrastructure",
+        "label": "Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:security",
+        "label": "Security"
       }
     ]
   },
@@ -287,12 +343,16 @@
         "label": "Content Delivery"
       },
       {
-        "id": "urn:ngm:class:identity-services",
-        "label": "Identity Services"
+        "id": "urn:ngm:class:identity-service",
+        "label": "Identity Service"
       },
       {
-        "id": "urn:ngm:class:platform-services",
-        "label": "Platform Services"
+        "id": "urn:ngm:class:middleware",
+        "label": "Middleware"
+      },
+      {
+        "id": "urn:ngm:class:platform-service",
+        "label": "Platform Service"
       }
     ],
     "contrastsWith": [
@@ -306,6 +366,10 @@
       }
     ],
     "bridgesTo": [
+      {
+        "id": "urn:ngm:class:internet-protocol-suite",
+        "label": "Internet Protocol Suite"
+      },
       {
         "id": "urn:ngm:class:telecollaboration",
         "label": "Telecollaboration"
@@ -333,13 +397,21 @@
       {
         "id": "urn:ngm:class:gesture-recognition",
         "label": "Gesture Recognition"
-      },
-      {
-        "id": "urn:ngm:class:location-based-service",
-        "label": "Location Based Service"
       }
     ],
     "uses": [
+      {
+        "id": "urn:ngm:class:api",
+        "label": "API"
+      },
+      {
+        "id": "urn:ngm:class:open-xr",
+        "label": "OpenXR"
+      },
+      {
+        "id": "urn:ngm:class:web-xr",
+        "label": "WebXR"
+      },
       {
         "id": "urn:ngm:class:computer-vision",
         "label": "Computer Vision"
@@ -359,21 +431,13 @@
       {
         "id": "urn:ngm:class:hand-tracking",
         "label": "Hand Tracking"
-      },
-      {
-        "id": "urn:ngm:class:haptic-feedback",
-        "label": "Haptic Feedback"
-      },
-      {
-        "id": "urn:ngm:class:head-mounted-display",
-        "label": "Head-Mounted Display"
-      },
-      {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
       }
     ],
     "supports": [
+      {
+        "id": "urn:ngm:class:metaverse-application",
+        "label": "Metaverse Application"
+      },
       {
         "id": "urn:ngm:class:ai-ethics",
         "label": "AI Ethics"
@@ -395,15 +459,27 @@
     ],
     "partOf": [
       {
-        "id": "urn:ngm:class:metaverse-architecture-stack",
-        "label": "Metaverse Architecture Stack"
-      },
-      {
         "id": "urn:ngm:class:metaverse-stack",
         "label": "Metaverse Stack"
       }
     ],
     "relatedTo": [
+      {
+        "id": "urn:ngm:class:http",
+        "label": "HTTP"
+      },
+      {
+        "id": "urn:ngm:class:osi-model",
+        "label": "OSI Model"
+      },
+      {
+        "id": "urn:ngm:class:presentation-layer",
+        "label": "Presentation Layer"
+      },
+      {
+        "id": "urn:ngm:class:spatial-computing",
+        "label": "Spatial Computing"
+      },
       {
         "id": "urn:ngm:class:sc-display-and-rendering",
         "label": "Display and Rendering"
@@ -419,22 +495,6 @@
       {
         "id": "urn:ngm:class:positioning-navigation-and-timing",
         "label": "Positioning Navigation and Timing"
-      },
-      {
-        "id": "urn:ngm:class:affective-computing",
-        "label": "Affective Computing"
-      },
-      {
-        "id": "urn:ngm:class:conversational-ai",
-        "label": "Conversational AI"
-      },
-      {
-        "id": "urn:ngm:class:user-experience-design",
-        "label": "User Experience Design"
-      },
-      {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
       }
     ]
   },
@@ -470,12 +530,20 @@
       "label": "Agentic Internet"
     },
     {
+      "slug": "availability",
+      "label": "Availability"
+    },
+    {
       "slug": "digital-objects",
       "label": "Digital Objects"
     },
     {
       "slug": "distributed-identity",
       "label": "Distributed Identity"
+    },
+    {
+      "slug": "resolver",
+      "label": "Resolver"
     }
   ],
   "reviewBinding": {

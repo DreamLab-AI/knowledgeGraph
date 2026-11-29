@@ -26,17 +26,111 @@
   "qualityScore": 0.72,
   "maturity": "emerging",
   "relationships": {
-    "hasPart": [],
-    "requires": [],
-    "enables": [],
-    "dependsOn": [],
+    "hasPart": [
+      {
+        "id": "urn:ngm:class:access-control",
+        "label": "Access Control Layer"
+      },
+      {
+        "id": "urn:ngm:class:data-catalogue",
+        "label": "Data Catalogue"
+      },
+      {
+        "id": "urn:ngm:class:data-integration",
+        "label": "Data Integration Service"
+      },
+      {
+        "id": "urn:ngm:class:data-virtualization",
+        "label": "Data Virtualization"
+      },
+      {
+        "id": "urn:ngm:class:governance-framework",
+        "label": "Governance Framework"
+      },
+      {
+        "id": "urn:ngm:class:metadata-management",
+        "label": "Metadata Management"
+      }
+    ],
+    "requires": [
+      {
+        "id": "urn:ngm:class:data-schema",
+        "label": "Data Schema"
+      },
+      {
+        "id": "urn:ngm:class:distributed-storage",
+        "label": "Distributed Storage"
+      },
+      {
+        "id": "urn:ngm:class:api-gateway",
+        "label": "API Gateway"
+      },
+      {
+        "id": "urn:ngm:class:identity-management",
+        "label": "Identity Management"
+      },
+      {
+        "id": "urn:ngm:class:metadata-repository",
+        "label": "Metadata Repository"
+      }
+    ],
+    "enables": [
+      {
+        "id": "urn:ngm:class:cross-domain-governance",
+        "label": "Cross-Domain Governance"
+      },
+      {
+        "id": "urn:ngm:class:data-lineage-tracking",
+        "label": "Data Lineage Tracking"
+      },
+      {
+        "id": "urn:ngm:class:federated-query",
+        "label": "Federated Queries"
+      },
+      {
+        "id": "urn:ngm:class:self-service-analytics",
+        "label": "Self-Service Analytics"
+      },
+      {
+        "id": "urn:ngm:class:unified-data-access",
+        "label": "Unified Data Access"
+      }
+    ],
+    "dependsOn": [
+      {
+        "id": "urn:ngm:class:knowledge-graph",
+        "label": "Knowledge Graph"
+      },
+      {
+        "id": "urn:ngm:class:semantic-layer",
+        "label": "Semantic Layer"
+      },
+      {
+        "id": "urn:ngm:class:policy-engine",
+        "label": "Policy Engine"
+      }
+    ],
     "implements": [],
     "contrastsWith": [],
-    "bridgesTo": [],
+    "bridgesTo": [
+      {
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
+      }
+    ],
     "uses": [],
     "supports": [],
     "standardizedBy": [],
-    "partOf": [],
+    "partOf": [
+      {
+        "id": "urn:ngm:class:data-management",
+        "label": "Data Management"
+      },
+      {
+        "id": "urn:ngm:class:enterprise-architecture",
+        "label": "Enterprise Architecture"
+      }
+    ],
     "relatedTo": [
       {
         "id": "urn:ngm:class:metadata-management",
@@ -74,16 +168,8 @@
   "inheritedRelations": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:data-catalogue",
-        "label": "Data Catalogue"
-      },
-      {
         "id": "urn:ngm:class:data-governance",
         "label": "Data Governance"
-      },
-      {
-        "id": "urn:ngm:class:data-integration",
-        "label": "Data Integration"
       },
       {
         "id": "urn:ngm:class:data-lake",
@@ -104,6 +190,14 @@
       {
         "id": "urn:ngm:class:data-storage",
         "label": "Data Storage"
+      },
+      {
+        "id": "urn:ngm:class:database",
+        "label": "Database"
+      },
+      {
+        "id": "urn:ngm:class:etl-pipeline",
+        "label": "ETL Pipeline"
       }
     ],
     "requires": [
@@ -170,8 +264,8 @@
         "label": "Distributed Collaboration"
       },
       {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
       }
     ],
     "contrastsWith": [
@@ -185,10 +279,6 @@
       }
     ],
     "bridgesTo": [
-      {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
-      },
       {
         "id": "urn:ngm:class:data-archiving",
         "label": "Data Archiving"
@@ -216,6 +306,16 @@
       {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
+      },
+      {
+        "id": "urn:ngm:class:robotics",
+        "label": "Robotics"
+      }
+    ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -258,8 +358,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -297,7 +397,124 @@
       }
     ]
   },
-  "wikilinks": [],
+  "wikilinks": [
+    {
+      "slug": "access-control-layer",
+      "label": "Access Control Layer"
+    },
+    {
+      "slug": "cross-domain-governance",
+      "label": "Cross-Domain Governance"
+    },
+    {
+      "slug": "data-catalog",
+      "label": "Data Catalog"
+    },
+    {
+      "slug": "data-integration-service",
+      "label": "Data Integration Service"
+    },
+    {
+      "slug": "data-lineage-tracking",
+      "label": "Data Lineage Tracking"
+    },
+    {
+      "slug": "data-schema",
+      "label": "Data Schema"
+    },
+    {
+      "slug": "distributed-storage",
+      "label": "Distributed Storage"
+    },
+    {
+      "slug": "fair-do",
+      "label": "FAIR DO"
+    },
+    {
+      "slug": "federated-queries",
+      "label": "Federated Queries"
+    },
+    {
+      "slug": "gartner-data-fabric-research",
+      "label": "Gartner Data Fabric Research"
+    },
+    {
+      "slug": "self-service-analytics",
+      "label": "Self-Service Analytics"
+    },
+    {
+      "slug": "semantic-layer",
+      "label": "Semantic Layer"
+    },
+    {
+      "slug": "unified-data-access",
+      "label": "Unified Data Access"
+    },
+    {
+      "slug": "w3-c-data-fabric-bp",
+      "label": "W3C Data Fabric BP"
+    },
+    {
+      "slug": "api-gateway",
+      "label": "API Gateway"
+    },
+    {
+      "slug": "blockchain",
+      "label": "Blockchain"
+    },
+    {
+      "slug": "ai-research-area",
+      "label": "Computation And Intelligence Domain"
+    },
+    {
+      "slug": "data-layer",
+      "label": "Data Layer"
+    },
+    {
+      "slug": "data-management",
+      "label": "Data Management"
+    },
+    {
+      "slug": "data-virtualization",
+      "label": "Data Virtualization"
+    },
+    {
+      "slug": "enterprise-architecture",
+      "label": "Enterprise Architecture"
+    },
+    {
+      "slug": "governance-framework",
+      "label": "Governance Framework"
+    },
+    {
+      "slug": "identity-management",
+      "label": "Identity Management"
+    },
+    {
+      "slug": "knowledge-graph",
+      "label": "Knowledge Graph"
+    },
+    {
+      "slug": "metadata-management",
+      "label": "Metadata Management"
+    },
+    {
+      "slug": "metadata-repository",
+      "label": "Metadata Repository"
+    },
+    {
+      "slug": "middleware-layer",
+      "label": "Middleware Layer"
+    },
+    {
+      "slug": "policy-engine",
+      "label": "Policy Engine"
+    },
+    {
+      "slug": "ai-governance-and-ethics",
+      "label": "Trust And Governance Domain"
+    }
+  ],
   "backlinks": [
     {
       "slug": "metadata-management",

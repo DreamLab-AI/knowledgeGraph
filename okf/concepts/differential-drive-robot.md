@@ -21,20 +21,15 @@ requires:
   - urn:ngm:class:motor-driver
   - urn:ngm:class:odometry
   - urn:ngm:class:independent-wheel-motors
-  - urn:ngm:class:odometry
-  - urn:ngm:class:motor-drivers
   - urn:ngm:class:power-battery
 enables:
   - urn:ngm:class:trajectory-tracking
   - urn:ngm:class:point-turning
   - urn:ngm:class:forward-locomotion
   - urn:ngm:class:in-place-rotation
-  - urn:ngm:class:trajectory-tracking
 dependsOn:
   - urn:ngm:class:kinematic-model
   - urn:ngm:class:velocity-control
-bridgesTo:
-  - urn:ngm:class:spatial-computing-paradigm
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

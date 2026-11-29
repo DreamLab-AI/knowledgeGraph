@@ -3,8 +3,8 @@ okf_version: "0.2"
 type: Class
 title: Data Preprocessing
 resource: urn:ngm:class:data-preprocessing
-domain: ai
-description: Data preprocessing is the stage of a machine learning workflow that transforms raw data into a clean, consistent form suitable for modelling. It encompasses cleaning, normalisation, encoding, imputation and feature engineering to remove noise and align scales and types. The quality of preprocessing strongly determines downstream model accuracy and is a prerequisite for reliable training.
+domain: artificial-intelligence
+description: Data preprocessing is the stage of a machine learning workflow that converts raw, heterogeneous data into a consistent, numerically usable form before a model is fitted. It covers cleaning, handling of missing values and outliers, scaling, encoding of categorical variables, tokenisation, dimensionality reduction, resampling and augmentation. Its transformations are learned from training data and t
 maturity: established
 quality: 0.9
 is-a:
@@ -34,6 +34,7 @@ enables:
   - urn:ngm:class:unsupervised-learning
   - urn:ngm:class:neural-network
   - urn:ngm:class:reinforcement-learning
+  - urn:ngm:class:generalisation
 dependsOn:
   - urn:ngm:class:data-distribution
   - urn:ngm:class:tabular-data
@@ -59,6 +60,7 @@ supports:
   - urn:ngm:class:time-series-analysis
   - urn:ngm:class:convolutional-neural-network
   - urn:ngm:class:transfer-learning
+  - urn:ngm:class:recommendation-system
 standardizedBy:
   - urn:ngm:class:iso-iec-22989-2022
   - urn:ngm:class:scikit-learn
@@ -77,9 +79,9 @@ relatedTo:
   - urn:ngm:class:differential-privacy
   - urn:ngm:class:federated-learning
   - urn:ngm:class:uk-gdpr
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:45:00Z"}
 ---
 
 # Data Preprocessing
 
-Data preprocessing is the stage of a machine learning workflow that transforms raw data into a clean, consistent form suitable for modelling. It encompasses cleaning, normalisation, encoding, imputation and feature engineering to remove noise and align scales and types. The quality of preprocessing strongly determines downstream model accuracy and is a prerequisite for reliable training.
+Data preprocessing is the stage of a machine learning workflow that converts raw, heterogeneous data into a consistent, numerically usable form before a model is fitted. It covers cleaning, handling of missing values and outliers, scaling, encoding of categorical variables, tokenisation, dimensionality reduction, resampling and augmentation. Its transformations are learned from training data and then reapplied unchanged to new data, so errors in it distort both model quality and evaluation.

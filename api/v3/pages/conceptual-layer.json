@@ -114,8 +114,8 @@
         "label": "DevOps"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:programming-language",
@@ -174,12 +174,12 @@
         "label": "API Gateway"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:platform-engineering",
@@ -270,6 +270,10 @@
       {
         "id": "urn:ngm:class:type-theory",
         "label": "Type Theory"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -312,8 +316,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -502,20 +506,20 @@
       "label": "Economics"
     },
     {
-      "slug": "edge-ai-accelerators",
-      "label": "Edge AI Accelerators"
+      "slug": "edge-ai-accelerator",
+      "label": "Edge AI Accelerator"
     },
     {
       "slug": "edge-ai-security",
       "label": "Edge AI Security"
     },
     {
-      "slug": "edge-ai-system",
-      "label": "Edge AI System"
-    },
-    {
       "slug": "edge-ai-for-smart-cities",
       "label": "Edge AI for Smart Cities"
+    },
+    {
+      "slug": "edge-ai",
+      "label": "Edge AI"
     },
     {
       "slug": "edge-cloud-collaboration",
@@ -614,8 +618,8 @@
       "label": "Model Pruning for Edge Deployment"
     },
     {
-      "slug": "model-quantisation",
-      "label": "Model Quantisation"
+      "slug": "multi-party-computation",
+      "label": "Multi-Party Computation"
     },
     {
       "slug": "on-device-learning",
@@ -624,10 +628,6 @@
     {
       "slug": "opcodes",
       "label": "Opcodes"
-    },
-    {
-      "slug": "output",
-      "label": "Output"
     },
     {
       "slug": "power-efficient-ai",
@@ -666,12 +666,16 @@
       "label": "Pseudonymisation"
     },
     {
+      "slug": "quantisation",
+      "label": "quantisation"
+    },
+    {
       "slug": "real-time-inference-at-edge",
       "label": "Real-Time Inference at Edge"
     },
     {
-      "slug": "redress-procedure",
-      "label": "Redress Procedure"
+      "slug": "redress-mechanism",
+      "label": "Redress Mechanism"
     },
     {
       "slug": "regulatory-compliance",
@@ -684,10 +688,6 @@
     {
       "slug": "script",
       "label": "Script"
-    },
-    {
-      "slug": "secure-multi-party-computation",
-      "label": "Secure Multi-Party Computation"
     },
     {
       "slug": "singularity",
@@ -730,6 +730,10 @@
       "label": "Transaction Confirmation"
     },
     {
+      "slug": "transaction-output",
+      "label": "Transaction Output"
+    },
+    {
       "slug": "transaction-pool",
       "label": "Transaction Pool"
     },
@@ -742,8 +746,8 @@
       "label": "Transparency and Explainability"
     },
     {
-      "slug": "trustworthy-ai-framework",
-      "label": "Trustworthy AI Framework"
+      "slug": "trustworthy-ai",
+      "label": "trustworthy ai"
     },
     {
       "slug": "unesco-recommendation-on-the-ethics-of-ai",

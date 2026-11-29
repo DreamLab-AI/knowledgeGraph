@@ -89,8 +89,8 @@
         "label": "Edge Mesh Network"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
-        "label": "Io T Sensors"
+        "id": "urn:ngm:class:iot-sensor",
+        "label": "IoT Sensor"
       }
     ]
   },
@@ -215,8 +215,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       }
     ],
     "contrastsWith": [

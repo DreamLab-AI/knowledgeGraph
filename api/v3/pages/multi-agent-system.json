@@ -4,18 +4,18 @@
   "slug": "multi-agent-system",
   "public": true,
   "classIri": "urn:ngm:class:multi-agent-system",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A Multi-Agent System (MAS) is a computational architecture in which multiple autonomous agents \u2014 each equipped with local perception, internal state, and independent decision-making capability \u2014 interact within a shared environment to accomplish individual or collective objectives. Coordination emerges from direct communication, environmental signalling, stigmergy, or market-like auction mechanisms, without requiring any single agent to hold global knowledge or exert centralised control. MAS formalises distributed problem-solving by composing heterogeneous or homogeneous agent populations whose aggregate behaviour frequently exhibits emergence \u2014 properties absent in any individual agent. The paradigm spans robotics swarms, AI orchestration pipelines, financial market simulation, smart-grid balancing, and autonomous software engineering.",
+  "definition": "A multi-agent system is a computational system in which several autonomous agents, each with its own perception, state and decision-making, act in a shared environment and interact to pursue individual or joint goals. No single agent needs global knowledge or central control. Coordination comes from messaging, negotiation, shared environments or learned conventions, and system-level behaviour often cannot be read off from any one agent. The term covers classical agent research, robot teams and, since 2023, cooperating networks of language-model agents.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-research-area",
@@ -42,6 +42,14 @@
       {
         "id": "urn:ngm:class:agent-environment",
         "label": "Agent Environment"
+      },
+      {
+        "id": "urn:ngm:class:agent-communication-language",
+        "label": "Agent Communication Language"
+      },
+      {
+        "id": "urn:ngm:class:coordination-mechanisms",
+        "label": "Coordination Mechanism"
       }
     ],
     "requires": [
@@ -56,6 +64,18 @@
       {
         "id": "urn:ngm:class:message-passing",
         "label": "Message Passing"
+      },
+      {
+        "id": "urn:ngm:class:distributed-computing",
+        "label": "Distributed Computing"
+      },
+      {
+        "id": "urn:ngm:class:concurrency",
+        "label": "Concurrency"
+      },
+      {
+        "id": "urn:ngm:class:communication-protocol",
+        "label": "Communication Protocol"
       }
     ],
     "enables": [
@@ -76,22 +96,42 @@
         "label": "Emergent Behaviour"
       },
       {
-        "id": "urn:ngm:class:software-engineering-agents",
-        "label": "Autonomous Software Engineering"
+        "id": "urn:ngm:class:agentic-ai",
+        "label": "Agentic AI"
       },
       {
-        "id": "urn:ngm:class:emergent-behavior",
-        "label": "Emergent Behaviour"
+        "id": "urn:ngm:class:task-planning",
+        "label": "Task Planning"
+      },
+      {
+        "id": "urn:ngm:class:collective-intelligence",
+        "label": "Collective Intelligence"
+      },
+      {
+        "id": "urn:ngm:class:decentralized-swarm-control",
+        "label": "Decentralized Swarm Control"
+      },
+      {
+        "id": "urn:ngm:class:participant-coordination",
+        "label": "Participant Coordination"
       }
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:concurrency",
         "label": "Concurrency"
+      },
+      {
+        "id": "urn:ngm:class:game-theory",
+        "label": "Game Theory"
+      },
+      {
+        "id": "urn:ngm:class:mechanism-design",
+        "label": "Mechanism Design"
       }
     ],
     "implements": [
@@ -102,6 +142,22 @@
       {
         "id": "urn:ngm:class:fipa-acl",
         "label": "FIPA-ACL"
+      },
+      {
+        "id": "urn:ngm:class:belief-desire-intention",
+        "label": "Belief-Desire-Intention"
+      },
+      {
+        "id": "urn:ngm:class:reactive-agents",
+        "label": "Reactive Agents"
+      },
+      {
+        "id": "urn:ngm:class:fipa-standard",
+        "label": "FIPA Standard"
+      },
+      {
+        "id": "urn:ngm:class:game-theory",
+        "label": "Game Theory"
       }
     ],
     "contrastsWith": [
@@ -114,8 +170,16 @@
         "label": "Monolithic Agent"
       },
       {
-        "id": "urn:ngm:class:agent",
-        "label": "Monolithic Agent"
+        "id": "urn:ngm:class:single-agent-system",
+        "label": "Single-Agent Systems"
+      },
+      {
+        "id": "urn:ngm:class:monolithic-ai",
+        "label": "Monolithic AI"
+      },
+      {
+        "id": "urn:ngm:class:control-system",
+        "label": "Centralised Control System"
       }
     ],
     "bridgesTo": [
@@ -130,6 +194,18 @@
       {
         "id": "urn:ngm:class:formation-flying",
         "label": "Formation Flying"
+      },
+      {
+        "id": "urn:ngm:class:digital-twin",
+        "label": "Digital Twins"
+      },
+      {
+        "id": "urn:ngm:class:iot-networks",
+        "label": "IoT Networks"
+      },
+      {
+        "id": "urn:ngm:class:large-language-model",
+        "label": "Large Language Model"
       }
     ],
     "uses": [
@@ -148,6 +224,30 @@
       {
         "id": "urn:ngm:class:game-theory",
         "label": "Game Theory"
+      },
+      {
+        "id": "urn:ngm:class:agent-frameworks",
+        "label": "Agent Frameworks"
+      },
+      {
+        "id": "urn:ngm:class:orchestration",
+        "label": "Orchestration"
+      },
+      {
+        "id": "urn:ngm:class:message-passing",
+        "label": "Message Passing"
+      },
+      {
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
+      },
+      {
+        "id": "urn:ngm:class:belief-desire-intention",
+        "label": "Belief-Desire-Intention"
+      },
+      {
+        "id": "urn:ngm:class:contract-net-protocol",
+        "label": "Contract Net Protocol"
       }
     ],
     "supports": [
@@ -162,6 +262,26 @@
       {
         "id": "urn:ngm:class:algorithmic-trading",
         "label": "Algorithmic Trading"
+      },
+      {
+        "id": "urn:ngm:class:reinforcement-learning",
+        "label": "Reinforcement Learning"
+      },
+      {
+        "id": "urn:ngm:class:swarm-intelligence",
+        "label": "Swarm Intelligence"
+      },
+      {
+        "id": "urn:ngm:class:robotics",
+        "label": "Robotics"
+      },
+      {
+        "id": "urn:ngm:class:multi-agent-reinforcement-learning",
+        "label": "Multi-Agent Reinforcement Learning"
+      },
+      {
+        "id": "urn:ngm:class:agentic-pipeline",
+        "label": "Agentic Pipeline"
       }
     ],
     "standardizedBy": [
@@ -183,6 +303,30 @@
       {
         "id": "urn:ngm:class:agent-based-modelling",
         "label": "Agent-Based Modelling"
+      },
+      {
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
+      },
+      {
+        "id": "urn:ngm:class:ai-safety",
+        "label": "AI Safety"
+      },
+      {
+        "id": "urn:ngm:class:explainability",
+        "label": "Explainability"
+      },
+      {
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
+      },
+      {
+        "id": "urn:ngm:class:swarm-robotics",
+        "label": "Swarm Robotics"
+      },
+      {
+        "id": "urn:ngm:class:distributed-artificial-intelligence",
+        "label": "Distributed Artificial Intelligence"
       }
     ]
   },
@@ -270,10 +414,6 @@
         "label": "Blockchain"
       },
       {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
-      },
-      {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
       },
@@ -300,10 +440,6 @@
   "wikilinks": [],
   "backlinks": [
     {
-      "slug": "a2-a-protocol",
-      "label": "A2A Protocol"
-    },
-    {
       "slug": "aaai",
       "label": "AAAI"
     },
@@ -312,12 +448,8 @@
       "label": "AI Agent Coordination"
     },
     {
-      "slug": "ai-agent-system",
-      "label": "AI Agent System"
-    },
-    {
-      "slug": "ai-agent-system",
-      "label": "AI Agent System"
+      "slug": "ai-agent",
+      "label": "AI Agent"
     },
     {
       "slug": "ai-group-formation",
@@ -326,6 +458,10 @@
     {
       "slug": "ai-system",
       "label": "AI System"
+    },
+    {
+      "slug": "aml-kyc-compliance",
+      "label": "AML KYC Compliance"
     },
     {
       "slug": "agent-communication-protocol",
@@ -368,8 +504,8 @@
       "label": "Agent"
     },
     {
-      "slug": "agent2-agent-protocol-google-2025",
-      "label": "Agent2Agent Protocol (Google 2025)"
+      "slug": "agent2-agent-protocol",
+      "label": "Agent2Agent Protocol"
     },
     {
       "slug": "agentic-ai",
@@ -380,8 +516,8 @@
       "label": "Agentic RAG"
     },
     {
-      "slug": "agents",
-      "label": "Agents"
+      "slug": "artificial-life",
+      "label": "Artificial Life"
     },
     {
       "slug": "autonomous-robot",
@@ -412,20 +548,48 @@
       "label": "Corrigibility"
     },
     {
+      "slug": "cross-border-compliance",
+      "label": "Cross Border Compliance"
+    },
+    {
+      "slug": "enterprise-token-standards",
+      "label": "Enterprise Token Standards"
+    },
+    {
       "slug": "fipa-acl",
       "label": "FIPA ACL"
+    },
+    {
+      "slug": "licensing-requirements",
+      "label": "Licensing Requirements"
     },
     {
       "slug": "progressive-disclosure-harnesses",
       "label": "Progressive Disclosure Harnesses"
     },
     {
+      "slug": "regulatory-reporting",
+      "label": "Regulatory Reporting"
+    },
+    {
+      "slug": "swe-bench",
+      "label": "SWE-bench"
+    },
+    {
       "slug": "single-agent-system",
       "label": "Single-Agent System"
     },
     {
+      "slug": "situated-cognition",
+      "label": "Situated Cognition"
+    },
+    {
       "slug": "situational-awareness",
       "label": "Situational Awareness"
+    },
+    {
+      "slug": "stablecoin-regulation",
+      "label": "Stablecoin Regulation"
     },
     {
       "slug": "subagent",
@@ -446,11 +610,82 @@
     {
       "slug": "swarm-robotics",
       "label": "Swarm Robotics"
+    },
+    {
+      "slug": "x402-and-l402-payment-protocols",
+      "label": "x402 and l402 payment protocols"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/TC.1980.1675516"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.aaai.org/Papers/ICMAS/1995/ICMAS95-042.pdf"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://www.fipa.org/repository/aclspecs.html"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.linuxfoundation.org/press/linux-foundation-announces-the-formation-of-the-Agentic-ai-foundation"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://blog.modelcontextprotocol.io/posts/2026-07-28/"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://a2a-protocol.org/v1.0.0/announcing-1.0/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://a2a-protocol.org/latest/blog/2026/08/27/a-new-chapter-for-a2a-joining-the-agentic-ai-foundation/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.linuxfoundation.org/press/agentic-ai-foundation-announces-four-new-projects-agent-skills-open-responses-openenv-and-opensandbox"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://devblogs.microsoft.com/agent-framework/microsoft-agent-framework-version-1-0/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.anthropic.com/research/multi-agent-research-system"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2503.13657"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/eu-ai-act-implementation-timeline"
+    }
+  ]
 }

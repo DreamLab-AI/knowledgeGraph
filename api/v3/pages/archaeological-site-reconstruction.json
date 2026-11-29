@@ -55,10 +55,6 @@
         "label": "Virtual Tourism"
       },
       {
-        "id": "urn:ngm:class:cultural-heritage-preservation",
-        "label": "Heritage Preservation"
-      },
-      {
         "id": "urn:ngm:class:educational-experiences",
         "label": "Educational Experiences"
       }
@@ -199,8 +195,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       }
     ],
     "contrastsWith": [
@@ -376,12 +372,12 @@
   ],
   "backlinks": [
     {
-      "slug": "cultural-heritage-xr-experience",
-      "label": "Cultural Heritage XR Experience"
+      "slug": "3-d-gaussian-splatting",
+      "label": "3D Gaussian Splatting"
     },
     {
-      "slug": "gaussian-splatting",
-      "label": "Gaussian Splatting"
+      "slug": "cultural-heritage-xr-experience",
+      "label": "Cultural Heritage XR Experience"
     }
   ],
   "reviewBinding": {

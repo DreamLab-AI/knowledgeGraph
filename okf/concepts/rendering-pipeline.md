@@ -4,7 +4,7 @@ type: Class
 title: Rendering Pipeline
 resource: urn:ngm:class:rendering-pipeline
 domain: spatial-computing
-description: The Rendering Pipeline is the ordered computational sequence by which a GPU transforms three-dimensional scene representations — vertex buffers, index buffers, textures, uniform data, and acceleration structures — into a two-dimensional raster image suitable for display or further processing.
+description: "A rendering pipeline is the ordered sequence of stages, some fixed-function and some programmable, that turns a description of a scene (geometry, materials, textures, lights and a camera) into an image. In real-time graphics it usually means the rasterisation pipeline that runs on a graphics processor and is exposed through an API such as Vulkan, DirectX 12, Metal or WebGPU, increasingly combined "
 maturity: established
 quality: 0.52
 is-a:
@@ -12,7 +12,7 @@ is-a:
   - urn:ngm:class:rasterization
   - urn:ngm:class:gpu-compute
   - urn:ngm:class:parallel-computing
-  - urn:ngm:class:real-time-systems
+  - urn:ngm:class:real-time
   - urn:ngm:class:computer-graphics
   - urn:ngm:class:rasterization
 hasPart:
@@ -25,11 +25,12 @@ hasPart:
   - urn:ngm:class:render-target
   - urn:ngm:class:vertex-shader
   - urn:ngm:class:tessellation-stage
-  - urn:ngm:class:pixel-shader
   - urn:ngm:class:mesh-shader
   - urn:ngm:class:ray-tracing-stage
   - urn:ngm:class:rasteriser
   - urn:ngm:class:visibility-buffer
+  - urn:ngm:class:shader
+  - urn:ngm:class:post-processing
 requires:
   - urn:ngm:class:gpu-resources
   - urn:ngm:class:index-buffer
@@ -38,6 +39,8 @@ requires:
   - urn:ngm:class:vertex-buffer
   - urn:ngm:class:graphics-api
   - urn:ngm:class:texture-sampler
+  - urn:ngm:class:gpu
+  - urn:ngm:class:scene-graph
 enables:
   - urn:ngm:class:augmented-reality
   - urn:ngm:class:global-illumination
@@ -49,7 +52,7 @@ enables:
   - urn:ngm:class:real-time-rendering
   - urn:ngm:class:spatial-computing
   - urn:ngm:class:virtual-reality
-  - urn:ngm:class:spatial-computing-paradigm
+  - urn:ngm:class:immersive-experience
 dependsOn:
   - urn:ngm:class:gpu-architecture
   - urn:ngm:class:simd-processing
@@ -57,6 +60,8 @@ dependsOn:
   - urn:ngm:class:shader-model
   - urn:ngm:class:linear-algebra
   - urn:ngm:class:bvh-acceleration-structure
+  - urn:ngm:class:memory-bandwidth
+  - urn:ngm:class:driver-model
 implements:
   - urn:ngm:class:deferred-rendering
   - urn:ngm:class:forward-rendering
@@ -73,6 +78,8 @@ contrastsWith:
   - urn:ngm:class:software-rasterisation
 bridgesTo:
   - urn:ngm:class:gpu-compute
+  - urn:ngm:class:machine-learning-accelerator
+  - urn:ngm:class:neural-rendering
 uses:
   - urn:ngm:class:dlss
   - urn:ngm:class:glsl
@@ -84,6 +91,9 @@ uses:
   - urn:ngm:class:wgsl
   - urn:ngm:class:directx-12
   - urn:ngm:class:fsr
+  - urn:ngm:class:metal-api
+  - urn:ngm:class:3-d-rendering-engine
+  - urn:ngm:class:physically-based-rendering
 supports:
   - urn:ngm:class:architectural-visualisation
   - urn:ngm:class:visual-effects
@@ -92,8 +102,6 @@ supports:
   - urn:ngm:class:game-development
   - urn:ngm:class:augmented-reality
   - urn:ngm:class:virtual-reality
-  - urn:ngm:class:game-development
-  - urn:ngm:class:visual-effects
 standardizedBy:
   - urn:ngm:class:ieee-754
   - urn:ngm:class:khronos-group
@@ -101,7 +109,7 @@ standardizedBy:
   - urn:ngm:class:microsoft-directx
   - urn:ngm:class:apple-metal
   - urn:ngm:class:w3c-webgpu
-  - urn:ngm:class:open-gl
+  - urn:ngm:class:world-wide-web-consortium
 relatedTo:
   - urn:ngm:class:3-d-rendering-engine
   - urn:ngm:class:compute-shader
@@ -110,14 +118,17 @@ relatedTo:
   - urn:ngm:class:physically-based-rendering
   - urn:ngm:class:pixel-shader
   - urn:ngm:class:real-time-rendering-pipeline
-  - urn:ngm:class:render-pipeline
   - urn:ngm:class:rendering-engine
   - urn:ngm:class:shader
   - urn:ngm:class:shader-language
   - urn:ngm:class:vertex-shader
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:signal-processing
+  - urn:ngm:class:physics-engine
+  - urn:ngm:class:level-of-detail
+  - urn:ngm:class:occlusion-culling
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T21:00:00Z"}
 ---
 
 # Rendering Pipeline
 
-The Rendering Pipeline is the ordered computational sequence by which a GPU transforms three-dimensional scene representations — vertex buffers, index buffers, textures, uniform data, and acceleration structures — into a two-dimensional raster image suitable for display or further processing.
+A rendering pipeline is the ordered sequence of stages, some fixed-function and some programmable, that turns a description of a scene (geometry, materials, textures, lights and a camera) into an image. In real-time graphics it usually means the rasterisation pipeline that runs on a graphics processor and is exposed through an API such as Vulkan, DirectX 12, Metal or WebGPU, increasingly combined with ray tracing and machine-learning stages.

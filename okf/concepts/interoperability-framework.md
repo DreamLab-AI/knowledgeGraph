@@ -13,17 +13,16 @@ hasPart:
   - urn:ngm:class:data-format
   - urn:ngm:class:data-integration-interface
   - urn:ngm:class:metadata-standard
-  - urn:ngm:class:technical-standards
+  - urn:ngm:class:technical-standard
   - urn:ngm:class:universal-manifest
-  - urn:ngm:class:api-specifications
+  - urn:ngm:class:api-specification
   - urn:ngm:class:protocol-definitions
-  - urn:ngm:class:data-formats
 requires:
   - urn:ngm:class:technical-documentation
   - urn:ngm:class:standardization-bodies
 enables:
   - urn:ngm:class:scalable-architecture
-  - urn:ngm:class:system-interoperability
+  - urn:ngm:class:interoperability
   - urn:ngm:class:cross-platform-integration
 partOf:
   - urn:ngm:class:metaverse-architecture

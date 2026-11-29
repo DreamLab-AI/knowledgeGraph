@@ -30,8 +30,8 @@
     "requires": [],
     "enables": [
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       }
     ],
     "dependsOn": [],
@@ -135,8 +135,8 @@
         "label": "API Management"
       },
       {
-        "id": "urn:ngm:class:data-models",
-        "label": "Data Models"
+        "id": "urn:ngm:class:data-model",
+        "label": "Data Model"
       },
       {
         "id": "urn:ngm:class:service-orchestration",
@@ -199,8 +199,8 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:database-systems",
-        "label": "Database Systems"
+        "id": "urn:ngm:class:database",
+        "label": "Database"
       },
       {
         "id": "urn:ngm:class:message-queue",

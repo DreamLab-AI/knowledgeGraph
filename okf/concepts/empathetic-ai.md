@@ -4,7 +4,7 @@ type: Class
 title: Empathetic AI
 resource: urn:ngm:class:empathetic-ai
 domain: artificial-intelligence
-description: Empathetic AI is a subfield of Affective Computing and Human-Computer Interaction concerned with computational systems that perceive, model, and respond to human affective states — including emotions, sentiment, stress, mood, and social cues — to produce contextually appropriate, emotiona...
+description: Empathetic AI is the family of computational systems that infer a person's emotional state from speech, text, facial movement or physiological signals and adapt their responses so that users experience them as attentive and supportive. It is the applied, interaction-facing branch of affective computing, and it now rests largely on large language models and speech-to-speech models. It is used in me
 maturity: established
 quality: 0.52
 is-a:
@@ -26,17 +26,12 @@ requires:
   - urn:ngm:class:training-data
   - urn:ngm:class:governance-framework
   - urn:ngm:class:informed-consent
-  - urn:ngm:class:multimodal-ai-architecture
-  - urn:ngm:class:multimodal-ai-architecture
-  - urn:ngm:class:training-data
+  - urn:ngm:class:multimodal-ai-architecture-ai
   - urn:ngm:class:affective-language-models
-  - urn:ngm:class:governance-framework
-  - urn:ngm:class:informed-consent
 enables:
   - urn:ngm:class:personalised-learning
   - urn:ngm:class:social-robotics
   - urn:ngm:class:mental-health-support
-  - urn:ngm:class:personalised-learning
   - urn:ngm:class:emotionally-aware-customer-service
   - urn:ngm:class:companion-ai
   - urn:ngm:class:therapeutic-chatbots
@@ -60,35 +55,32 @@ contrastsWith:
   - urn:ngm:class:surveillance-based-emotion-recognition
 uses:
   - urn:ngm:class:attention-mechanism
-  - urn:ngm:class:multimodal-ai-architecture
+  - urn:ngm:class:multimodal-ai-architecture-ai
   - urn:ngm:class:transformer-architecture
-  - urn:ngm:class:multimodal-ai-architecture
-  - urn:ngm:class:attention-mechanisms
   - urn:ngm:class:sentiment-lexicons
   - urn:ngm:class:facial-landmark-detection
 supports:
   - urn:ngm:class:adaptive-learning
   - urn:ngm:class:clinical-decision-support
   - urn:ngm:class:mental-health-care
-  - urn:ngm:class:adaptive-learning
   - urn:ngm:class:crisis-intervention
   - urn:ngm:class:elder-care-robots
 standardizedBy:
-  - urn:ngm:class:iso-iec-27001
+  - urn:ngm:class:iso-27001
   - urn:ngm:class:eu-ai-act
   - urn:ngm:class:ieee-p7014-standard-for-ethical-considerations-in-emulated-empathy
 relatedTo:
   - urn:ngm:class:ai-companions
   - urn:ngm:class:ai-liability
-  - urn:ngm:class:ai-risks
+  - urn:ngm:class:ai-risk
   - urn:ngm:class:artificial-general-intelligence
   - urn:ngm:class:bias-in-large-language-models
   - urn:ngm:class:call-centres
-  - urn:ngm:class:chatbots
+  - urn:ngm:class:chatbot
   - urn:ngm:class:social-robotics
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:45:00Z"}
 ---
 
 # Empathetic AI
 
-Empathetic AI is a subfield of Affective Computing and Human-Computer Interaction concerned with computational systems that perceive, model, and respond to human affective states — including emotions, sentiment, stress, mood, and social cues — to produce contextually appropriate, emotiona...
+Empathetic AI is the family of computational systems that infer a person's emotional state from speech, text, facial movement or physiological signals and adapt their responses so that users experience them as attentive and supportive. It is the applied, interaction-facing branch of affective computing, and it now rests largely on large language models and speech-to-speech models. It is used in mental health support, companionship, tutoring, customer service and robotics, and it is regulated as a source of manipulation, privacy and safety risk.

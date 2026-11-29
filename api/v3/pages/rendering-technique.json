@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A rendering technique is a specific algorithm or computational methodology for transforming a three-dimensional geometric scene description into a two-dimensional pixel image, inherently balancing image fidelity against computational cost and latency. The fundamental paradigms are rasterization (projecting geometry to screen space via edge-walking and interpolation), ray tracing (physically simulating light transport by casting rays from the virtual camera), and path tracing (extending ray tracing with Monte Carlo sampling for unbiased global illumination). Modern systems layer shading models (forward, deferred, clustered), global illumination approximations, and screen-space post-processing into hybrid pipelines that target real-time or offline quality budgets across hardware ranging from mobile GPUs to dedicated ray-tracing silicon.",
+  "definition": "A rendering technique is an algorithm or pipeline design that turns a three-dimensional scene description (geometry, materials, lights and a camera) into a two-dimensional image. The main families are rasterisation, ray tracing, path tracing and learned radiance-field methods, and shipping systems usually combine several of them. Each choice trades image fidelity against computational cost and latency, and so sets what is feasible in real-time games, headsets, film production and simulation.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:sc-display-and-rendering",
@@ -54,8 +54,8 @@
         "label": "Shader"
       },
       {
-        "id": "urn:ngm:class:graphics-processing-unit",
-        "label": "Graphics Processing Unit"
+        "id": "urn:ngm:class:gpu",
+        "label": "GPU"
       },
       {
         "id": "urn:ngm:class:scene-graph",
@@ -119,10 +119,6 @@
       {
         "id": "urn:ngm:class:texture-mapping",
         "label": "Texture Mapping"
-      },
-      {
-        "id": "urn:ngm:class:anti-aliasing",
-        "label": "Antialiasing"
       },
       {
         "id": "urn:ngm:class:anti-aliasing",
@@ -277,8 +273,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",
@@ -433,5 +429,107 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/15922.15902"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/357290.357293"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/358876.358882"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://microsoft.github.io/DirectX-Specs/d3d/Raytracing.html"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://www.khronos.org/blog/vulkan-ray-tracing-final-specification-release"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://dev.epicgames.com/documentation/en-us/unreal-engine/lumen-global-illumination-and-reflections-in-unreal-engine"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-engine-5-5-release-notes"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://dev.epicgames.com/documentation/unreal-engine/megalights-in-unreal-engine"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://advances.realtimerendering.com/s2025/index.html"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2003.08934"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2308.04079"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.khronos.org/news/press/gltf-gaussian-splatting-press-release"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://github.com/nianticlabs/spz"
+    },
+    {
+      "id": "14",
+      "rel": "standard",
+      "resource": "https://github.com/KhronosGroup/glTF/blob/main/extensions/2.0/Khronos/KHR_gaussian_splatting/README.md"
+    },
+    {
+      "id": "15",
+      "rel": "standard",
+      "resource": "https://www.mpeg.org/standards/Explorations/45/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.nvidia.com/en-us/on-demand/session/siggraph25-s07/"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.nvidia.com/en-us/geforce/news/dlss4-multi-frame-generation-ai-innovations/"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.nvidia.com/en-us/geforce/news/dlss-4-5-ray-reconstruction-1000-rtx-games-apps-out-now/"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.khronos.org/news/press/khronos-streamlines-development-and-deployment-of-gpu-accelerated-applications-with-vulkan-1.4"
+    },
+    {
+      "id": "20",
+      "rel": "standard",
+      "resource": "https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html"
+    }
+  ]
 }

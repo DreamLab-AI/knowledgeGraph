@@ -32,9 +32,8 @@ uses:
   - urn:ngm:class:regression
   - urn:ngm:class:gaussian-process-regression
   - urn:ngm:class:kalman-filter
-  - urn:ngm:class:neural-ode
+  - urn:ngm:class:neural-ordinary-differential-equation
   - urn:ngm:class:maximum-likelihood-estimation
-  - urn:ngm:class:regression
 relatedTo:
   - urn:ngm:class:reinforcement-learning
   - urn:ngm:class:observer-design

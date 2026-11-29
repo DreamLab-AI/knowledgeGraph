@@ -9,7 +9,6 @@ maturity: established
 quality: 0.72
 is-a:
   - urn:ngm:class:bc-protocol-and-consensus
-  - urn:ngm:class:blockchain-domain
 requires:
   - urn:ngm:class:ethereum
   - urn:ngm:class:rollup
@@ -18,7 +17,6 @@ requires:
   - urn:ngm:class:validator-node
 enables:
   - urn:ngm:class:decentralised-finance
-  - urn:ngm:class:decentralised-finance-domain
 dependsOn:
   - urn:ngm:class:data-availability
 implements:
@@ -30,7 +28,7 @@ contrastsWith:
   - urn:ngm:class:zk-sync
   - urn:ngm:class:zero-knowledge-rollup
 bridgesTo:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:finance
   - urn:ngm:class:optimism
   - urn:ngm:class:zk-sync

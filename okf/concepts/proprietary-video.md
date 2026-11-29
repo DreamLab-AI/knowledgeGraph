@@ -4,7 +4,7 @@ type: Class
 title: Proprietary Video
 resource: urn:ngm:class:proprietary-video
 domain: infrastructure
-description: Proprietary Video denotes the class of video coding formats, digital rights management (DRM) systems, adaptive bitrate streaming protocols, and broadcast transmission standards whose specification, licensing, or enforcement mechanism is controlled by a corporation, patent pool, or standards body ...
+description: Proprietary Video is the layered stack of video coding formats, content-protection (DRM) systems, streaming protocols and broadcast standards whose use depends on patent licences, vendor certification or contractual compliance rather than on freely implementable specifications. It spans codecs such as H.264, HEVC and VVC, the Widevine, FairPlay and PlayReady DRM systems, and broadcast systems such
 maturity: established
 quality: 0.52
 is-a:
@@ -45,7 +45,7 @@ requires:
   - urn:ngm:class:patent
   - urn:ngm:class:trusted-execution-environment
   - urn:ngm:class:hardware-and-edge
-  - urn:ngm:class:patent
+  - urn:ngm:class:key-management-system
 enables:
   - urn:ngm:class:advertising
   - urn:ngm:class:broadcast-television
@@ -56,8 +56,7 @@ enables:
   - urn:ngm:class:hdr-video
   - urn:ngm:class:pay-tv
   - urn:ngm:class:over-the-top-streaming
-  - urn:ngm:class:advertising
-  - urn:ngm:class:low-latency
+  - urn:ngm:class:adaptive-bitrate-streaming
 dependsOn:
   - urn:ngm:class:patent-pools
   - urn:ngm:class:hardware-security-module
@@ -72,9 +71,6 @@ implements:
   - urn:ngm:class:iso-iec
   - urn:ngm:class:itu-t
   - urn:ngm:class:mpeg-standards
-  - urn:ngm:class:itu-t
-  - urn:ngm:class:iso-iec
-  - urn:ngm:class:etsi
   - urn:ngm:class:atsc-standards
   - urn:ngm:class:dvb-standards
   - urn:ngm:class:blu-ray-disc-standards
@@ -84,7 +80,7 @@ contrastsWith:
   - urn:ngm:class:vp9-codec
   - urn:ngm:class:open-source-ai
   - urn:ngm:class:web-rtc
-  - urn:ngm:class:open-standards
+  - urn:ngm:class:open-standard
   - urn:ngm:class:royalty-free-codecs
   - urn:ngm:class:mpeg-5-evc-baseline
   - urn:ngm:class:avs3
@@ -99,8 +95,6 @@ uses:
   - urn:ngm:class:ofdm
   - urn:ngm:class:vp9-codec
   - urn:ngm:class:hardware-and-edge
-  - urn:ngm:class:av1-codec
-  - urn:ngm:class:vp9-codec
   - urn:ngm:class:fmp4
 supports:
   - urn:ngm:class:advertising-and-marketing
@@ -110,13 +104,10 @@ supports:
   - urn:ngm:class:you-tube
   - urn:ngm:class:disney-plus
   - urn:ngm:class:amazon-prime-video
-  - urn:ngm:class:apple-inc-technology-corporation
   - urn:ngm:class:bbc-iplayer
   - urn:ngm:class:itvx
   - urn:ngm:class:sky-glass
   - urn:ngm:class:bt-sport
-  - urn:ngm:class:youtube
-  - urn:ngm:class:regulatory-frameworks
 standardizedBy:
   - urn:ngm:class:alliance-for-open-media
   - urn:ngm:class:etsi
@@ -133,7 +124,6 @@ standardizedBy:
   - urn:ngm:class:dolby-laboratories
 relatedTo:
   - urn:ngm:class:advertising-and-marketing
-  - urn:ngm:class:content-delivery-network
   - urn:ngm:class:digital-cinema
   - urn:ngm:class:regulatory-framework
   - urn:ngm:class:ai-video
@@ -143,10 +133,9 @@ relatedTo:
   - urn:ngm:class:hardware-and-edge
   - urn:ngm:class:proprietary-ai-video
   - urn:ngm:class:streaming-services
-  - urn:ngm:class:regulatory-frameworks
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T01:15:00Z"}
 ---
 
 # Proprietary Video
 
-Proprietary Video denotes the class of video coding formats, digital rights management (DRM) systems, adaptive bitrate streaming protocols, and broadcast transmission standards whose specification, licensing, or enforcement mechanism is controlled by a corporation, patent pool, or standards body ...
+Proprietary Video is the layered stack of video coding formats, content-protection (DRM) systems, streaming protocols and broadcast standards whose use depends on patent licences, vendor certification or contractual compliance rather than on freely implementable specifications. It spans codecs such as H.264, HEVC and VVC, the Widevine, FairPlay and PlayReady DRM systems, and broadcast systems such as ATSC 3.0, and is contrasted with royalty-free alternatives such as AV1.

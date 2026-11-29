@@ -13,7 +13,7 @@ hasPart:
   - urn:ngm:class:play-to-earn-p2-e
   - urn:ngm:class:game-asset-generation
 requires:
-  - urn:ngm:class:crypto-wallet
+  - urn:ngm:class:cryptocurrency-wallet
   - urn:ngm:class:gas-fee
 enables:
   - urn:ngm:class:virtual-economy

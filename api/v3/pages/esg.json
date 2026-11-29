@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Environmental, social and governance criteria used to evaluate the sustainability and ethical impact of an organisation's operations and investments.",
+  "definition": "ESG (environmental, social and governance) is a set of non-financial criteria that investors, regulators and other stakeholders use to judge how an organisation manages environmental impacts, relationships with people, and the structures that oversee its conduct. It is applied through disclosure standards, third-party ratings and investment screens, and it informs assessments of risk, resilience and long-term value.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:sustainability",
@@ -54,13 +54,56 @@
       {
         "id": "urn:ngm:class:audit",
         "label": "Audit"
+      },
+      {
+        "id": "urn:ngm:class:green-finance",
+        "label": "Green Finance"
+      },
+      {
+        "id": "urn:ngm:class:supply-chain-due-diligence",
+        "label": "Supply Chain Due Diligence"
       }
     ],
-    "uses": [],
+    "uses": [
+      {
+        "id": "urn:ngm:class:ghg-protocol",
+        "label": "GHG Protocol"
+      },
+      {
+        "id": "urn:ngm:class:gri-standards",
+        "label": "GRI Standards"
+      }
+    ],
     "supports": [],
-    "standardizedBy": [],
+    "standardizedBy": [
+      {
+        "id": "urn:ngm:class:issb",
+        "label": "Issb"
+      }
+    ],
     "partOf": [],
-    "relatedTo": []
+    "relatedTo": [
+      {
+        "id": "urn:ngm:class:esg-reporting",
+        "label": "ESG Reporting"
+      },
+      {
+        "id": "urn:ngm:class:sustainable-finance",
+        "label": "Sustainable Finance"
+      },
+      {
+        "id": "urn:ngm:class:greenwashing",
+        "label": "Greenwashing"
+      },
+      {
+        "id": "urn:ngm:class:climate-risk",
+        "label": "Climate Risk"
+      },
+      {
+        "id": "urn:ngm:class:carbon-accounting",
+        "label": "Carbon Accounting"
+      }
+    ]
   },
   "inferredSuperClasses": [
     {
@@ -251,8 +294,8 @@
         "label": "Federated Learning"
       },
       {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       },
       {
         "id": "urn:ngm:class:ai-governance-and-ethics",
@@ -273,6 +316,12 @@
       {
         "id": "urn:ngm:class:data",
         "label": "Data"
+      }
+    ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -327,8 +376,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -394,6 +443,10 @@
       "label": "Carbon Neutral Blockchain"
     },
     {
+      "slug": "disclosure",
+      "label": "Disclosure"
+    },
+    {
       "slug": "ethical-sourcing",
       "label": "Ethical Sourcing"
     },
@@ -406,5 +459,47 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "workiva-what-is-esg",
+      "rel": "reference",
+      "resource": "https://www.workiva.com/resources/what-is-esg-environmental-social-governance"
+    },
+    {
+      "id": "usc-global-esg-disclosure",
+      "rel": "reference",
+      "resource": "https://lawforbusiness.usc.edu/the-global-esg-disclosure-shift-diverging-regulatory-models-and-asias-emerging-framework/"
+    },
+    {
+      "id": "ifrs-effects-analysis",
+      "rel": "standard",
+      "resource": "https://www.ifrs.org/content/dam/ifrs/project/general-sustainability-related-disclosures/effects-analysis.pdf"
+    },
+    {
+      "id": "sphera-ifrs-esrs",
+      "rel": "reference",
+      "resource": "https://sphera.com/resources/blog/the-future-of-sustainability-reporting-ifrs-s1-s2-and-esrs/"
+    },
+    {
+      "id": "esg-rating-divergence-review",
+      "rel": "reference",
+      "resource": "https://iejbti.com/index.php/1/article/download/163/137/779"
+    },
+    {
+      "id": "harvard-corpgov-2024-review",
+      "rel": "reference",
+      "resource": "https://corpgov.law.harvard.edu/2025/01/26/climate-and-sustainability-regulations-2024-end-of-year-review/"
+    },
+    {
+      "id": "fordham-federal-vacuum",
+      "rel": "reference",
+      "resource": "https://fordhamlawelr.org/?p=2152"
+    },
+    {
+      "id": "ecgi-wp-882",
+      "rel": "reference",
+      "resource": "https://www.ecgi.global/sites/default/files/2025-10/the-divergence-of-mandatory-climate-disclosure-in-the-us-and-eu.pdf"
+    }
+  ]
 }

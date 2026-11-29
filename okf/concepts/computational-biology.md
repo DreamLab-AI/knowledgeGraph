@@ -3,8 +3,8 @@ okf_version: "0.2"
 type: Class
 title: Computational Biology
 resource: urn:ngm:class:computational-biology
-domain: ai
-description: Computational biology is the application of computational methods, mathematical modelling, statistical inference, and data analysis to understand biological systems and processes at every scale of organisation, from individual molecules and cells through tissues, organisms, populations, and ecosystems. It develops algorithms and models to interpret molecular, cellular, and organismal data, spannin
+domain: artificial-intelligence
+description: Computational biology is the discipline that develops and applies algorithms, mathematical models, statistical inference and simulation to understand biological systems at scales from molecules and cells to organisms, populations and ecosystems. It turns sequencing, imaging, proteomic and clinical data into testable models and predictions, and increasingly relies on machine learning. Bioinformatic
 maturity: established
 quality: 0.9
 is-a:
@@ -107,7 +107,6 @@ standardizedBy:
 relatedTo:
   - urn:ngm:class:bioinformatics
   - urn:ngm:class:genomics
-  - urn:ngm:class:data-science
   - urn:ngm:class:drug-discovery
   - urn:ngm:class:synthetic-biology
   - urn:ngm:class:alphafold
@@ -121,9 +120,9 @@ relatedTo:
   - urn:ngm:class:uk-biobank
   - urn:ngm:class:human-cell-atlas
   - urn:ngm:class:spaceflight-omics
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:45:00Z"}
 ---
 
 # Computational Biology
 
-Computational biology is the application of computational methods, mathematical modelling, statistical inference, and data analysis to understand biological systems and processes at every scale of organisation, from individual molecules and cells through tissues, organisms, populations, and ecosystems. It develops algorithms and models to interpret molecular, cellular, and organismal data, spanning sequence analysis, structural prediction, systems modelling, and simulation. The discipline increasingly relies on machine learning and deep learning to extract patterns from large and complex biological datasets, and is the parent domain of bioinformatics.
+Computational biology is the discipline that develops and applies algorithms, mathematical models, statistical inference and simulation to understand biological systems at scales from molecules and cells to organisms, populations and ecosystems. It turns sequencing, imaging, proteomic and clinical data into testable models and predictions, and increasingly relies on machine learning. Bioinformatics, the analysis of sequence and other biological data, is its largest and oldest component.

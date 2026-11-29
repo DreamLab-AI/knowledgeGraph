@@ -39,8 +39,8 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:dispute-resolution-mechanism",
-        "label": "Dispute Resolution Mechanism"
+        "id": "urn:ngm:class:dispute-resolution",
+        "label": "Dispute Resolution"
       },
       {
         "id": "urn:ngm:class:e-contract-arbitration",
@@ -236,6 +236,12 @@
         "label": "Digital Twin"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:fault-tolerance",
@@ -264,8 +270,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -306,8 +312,8 @@
   "wikilinks": [],
   "backlinks": [
     {
-      "slug": "dispute-resolution-mechanism",
-      "label": "Dispute Resolution Mechanism"
+      "slug": "dispute-resolution",
+      "label": "Dispute Resolution"
     },
     {
       "slug": "e-contract-arbitration",

@@ -57,8 +57,8 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:field-programmable-gate-array",
-        "label": "Field-Programmable Gate Array"
+        "id": "urn:ngm:class:fpga",
+        "label": "FPGA"
       },
       {
         "id": "urn:ngm:class:asic",
@@ -205,10 +205,6 @@
       }
     ],
     "dependsOn": [
-      {
-        "id": "urn:ngm:class:semiconductor-fabrication",
-        "label": "Semiconductor Fabrication"
-      },
       {
         "id": "urn:ngm:class:supply-chain",
         "label": "Supply Chain"
@@ -393,11 +389,16 @@
       "label": "CPU Computing"
     },
     {
-      "slug": "field-programmable-gate-array",
-      "label": "Field-Programmable Gate Array"
+      "slug": "fpga",
+      "label": "FPGA"
     }
   ],
-  "backlinks": [],
+  "backlinks": [
+    {
+      "slug": "processor",
+      "label": "Processor"
+    }
+  ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,

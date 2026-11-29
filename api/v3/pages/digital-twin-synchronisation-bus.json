@@ -42,14 +42,6 @@
       {
         "id": "urn:ngm:class:event-stream-processor",
         "label": "Event Stream Processor"
-      },
-      {
-        "id": "urn:ngm:class:state-synchronisation",
-        "label": "State Synchronization Engine"
-      },
-      {
-        "id": "urn:ngm:class:conflict-resolution",
-        "label": "Conflict Resolution Module"
       }
     ],
     "requires": [
@@ -237,8 +229,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       }
     ],
     "contrastsWith": [

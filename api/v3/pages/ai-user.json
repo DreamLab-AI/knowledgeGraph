@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "An individual or entity who interacts with, relies upon, or is affected by the outputs, decisions, or recommendations of an AI system in order to accomplish tasks, obtain services, or achieve objectives\u2014either through direct interaction or indirect exposure to AI-mediated decisions. AI users are the primary experiencers of AI benefits and harms, encompassing diverse populations with varying technical literacy, accessibility needs, and degrees of voluntary engagement, making their rights and interests central to responsible AI governance.",
+  "definition": "An AI user is a person who interacts with, relies on, or is affected by the output of an artificial intelligence system, whether by choice, as with a chatbot or coding assistant, or without choosing, as when a model screens an application. The role is distinct from the provider that builds the system and the operator or deployer that puts it to work. Its study covers interaction design, trust and reliance, accessibility, consent, and the legal rights users hold.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-governance-and-ethics",
@@ -97,10 +97,6 @@
         "label": "AI Ethics"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
-      },
-      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
       },
@@ -119,6 +115,10 @@
       {
         "id": "urn:ngm:class:algorithmic-accountability",
         "label": "Algorithmic Accountability"
+      },
+      {
+        "id": "urn:ngm:class:algorithmic-bias",
+        "label": "Algorithmic Bias"
       }
     ],
     "requires": [
@@ -181,8 +181,8 @@
         "label": "AI Governance Framework"
       },
       {
-        "id": "urn:ngm:class:ai-transparency-framework",
-        "label": "Ai Transparency Framework"
+        "id": "urn:ngm:class:transparency",
+        "label": "Transparency"
       },
       {
         "id": "urn:ngm:class:ai-governance",
@@ -272,20 +272,16 @@
       "label": "user experience"
     },
     {
-      "slug": "user-experience",
-      "label": "User Experience"
-    },
-    {
       "slug": "accessibility",
       "label": "Accessibility"
     },
     {
-      "slug": "agents",
+      "slug": "agent",
       "label": "Agents"
     },
     {
-      "slug": "ai-agent-system",
-      "label": "AI Agent System"
+      "slug": "ai-agent",
+      "label": "AI Agent"
     },
     {
       "slug": "ai-operator",
@@ -298,10 +294,6 @@
     {
       "slug": "apple",
       "label": "Apple"
-    },
-    {
-      "slug": "apple",
-      "label": "apple"
     },
     {
       "slug": "artificial-intelligence",
@@ -372,10 +364,6 @@
       "label": "MetaverseDomain"
     },
     {
-      "slug": "nostr-protocol",
-      "label": "Nostr protocol"
-    },
-    {
       "slug": "nvidia-omniverse",
       "label": "NVIDIA Omniverse"
     },
@@ -418,5 +406,117 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://doi.org/10.6028/NIST.AI.100-1"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/80655.html"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1080/10447318.2020.1741118"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/3290605.3300233"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/365153.365168"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://modelcontextprotocol.io/specification"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1126/science.adh2586"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.nber.org/papers/w31161"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.hbs.edu/faculty/Pages/item.aspx?num=64700"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1518/001872097778543886"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1518/hfes.46.1.50_30392"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/3571730"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.canlii.org/en/bc/bccrt/doc/2024/2024bccrt149/2024bccrt149.html"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2310.13548"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2302.12173"
+    },
+    {
+      "id": "17",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.europarl.europa.eu/legislative-train/spotlight-Simplification%202024-2029/file-digital-omnibus-on-ai"
+    },
+    {
+      "id": "21",
+      "rel": "standard",
+      "resource": "https://c2pa.org/specifications/specifications/2.1/specs/C2PA_Specification.html"
+    },
+    {
+      "id": "22",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/WCAG22/"
+    }
+  ]
 }

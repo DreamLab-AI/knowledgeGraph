@@ -3,19 +3,18 @@ okf_version: "0.2"
 type: Class
 title: SHAP
 resource: urn:ngm:class:shap
-domain: ai
+domain: artificial-intelligence
 description: SHAP, short for SHapley Additive exPlanations, is a method for explaining the output of machine-learning models by attributing each prediction to its input features. It is grounded in Shapley values from cooperative game theory, which fairly distribute a payoff among contributors, treating each feature as a player and the prediction as the payoff. SHAP provides locally accurate, consistent feature
 maturity: established
 quality: 0.72
 is-a:
   - urn:ngm:class:explainable-ai
-  - urn:ngm:class:machine-learning-domain
 requires:
   - urn:ngm:class:shapley-value
   - urn:ngm:class:machine-learning-discipline-model
   - urn:ngm:class:cooperative-game-theory
 enables:
-  - urn:ngm:class:model-interpretability
+  - urn:ngm:class:interpretability
   - urn:ngm:class:feature-attribution
   - urn:ngm:class:algorithmic-auditing
   - urn:ngm:class:model-debugging

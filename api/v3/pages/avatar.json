@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A digital representation of a person or autonomous agent used to perceive, act, and interact within a virtual or mixed-reality environment, embodying identity, appearance, and behavioural state.",
+  "definition": "An avatar is a digital representation of a person or autonomous agent in a virtual or mixed-reality environment, comprising a visual body (in 3D, typically a mesh bound to an animation rig) and the behavioural and identity state through which its controller perceives, acts and is recognised by others.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:sc-content-and-assets",
@@ -86,6 +86,10 @@
       {
         "id": "urn:ngm:class:gl-tf",
         "label": "glTF/GLB"
+      },
+      {
+        "id": "urn:ngm:class:vrm-format",
+        "label": "VRM Format"
       }
     ],
     "contrastsWith": [
@@ -116,6 +120,18 @@
       {
         "id": "urn:ngm:class:level-of-detail",
         "label": "Level of Detail"
+      },
+      {
+        "id": "urn:ngm:class:skeletal-rig",
+        "label": "Skeletal Rig"
+      },
+      {
+        "id": "urn:ngm:class:animation-retargeting",
+        "label": "Animation Retargeting"
+      },
+      {
+        "id": "urn:ngm:class:facial-animation",
+        "label": "Facial Animation"
       }
     ],
     "supports": [
@@ -126,6 +142,14 @@
       {
         "id": "urn:ngm:class:personalisation",
         "label": "Personalisation"
+      },
+      {
+        "id": "urn:ngm:class:avatar-interoperability",
+        "label": "Avatar Interoperability"
+      },
+      {
+        "id": "urn:ngm:class:avatar-portability",
+        "label": "Avatar Portability"
       }
     ],
     "standardizedBy": [],
@@ -147,6 +171,38 @@
       {
         "id": "urn:ngm:class:augmented-reality",
         "label": "Augmented Reality"
+      },
+      {
+        "id": "urn:ngm:class:avatar-animation",
+        "label": "Avatar Animation"
+      },
+      {
+        "id": "urn:ngm:class:avatar-creation",
+        "label": "Avatar Creation"
+      },
+      {
+        "id": "urn:ngm:class:avatar-customization",
+        "label": "Avatar Customization"
+      },
+      {
+        "id": "urn:ngm:class:digital-humans",
+        "label": "Digital Humans"
+      },
+      {
+        "id": "urn:ngm:class:ai-avatars",
+        "label": "AI Avatars"
+      },
+      {
+        "id": "urn:ngm:class:telepresence",
+        "label": "Telepresence"
+      },
+      {
+        "id": "urn:ngm:class:digital-human-technology",
+        "label": "Digital Human Technology"
+      },
+      {
+        "id": "urn:ngm:class:spatial-embodiment-harm-taxonomy",
+        "label": "Spatial Embodiment Harm Taxonomy"
       }
     ]
   },
@@ -267,8 +323,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",
@@ -504,5 +560,57 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "edutech-avatar",
+      "rel": "reference",
+      "resource": "https://edutechwiki.unige.ch/en/Avatar"
+    },
+    {
+      "id": "iso-19774",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/33912.html"
+    },
+    {
+      "id": "hanim-concepts",
+      "rel": "standard",
+      "resource": "https://www.web3d.org/documents/specifications/19774/V1.0/HAnim/concepts.html"
+    },
+    {
+      "id": "khronos-vrm",
+      "rel": "reference",
+      "resource": "https://www.khronos.org/news/press/the-khronos-group-and-vrm-consortium-collaborate-to-advance-international-standardization-of-the-vrm-3d-avatar-file-format"
+    },
+    {
+      "id": "loc-vrm",
+      "rel": "reference",
+      "resource": "https://www.loc.gov/preservation/digital/formats/fdd/fdd000564.shtml"
+    },
+    {
+      "id": "chiariglione-avatars",
+      "rel": "reference",
+      "resource": "https://blog.chiariglione.org/communicating-avatars-in-worlds/"
+    },
+    {
+      "id": "meta-codec-avatars",
+      "rel": "reference",
+      "resource": "https://www.meta.com/emerging-tech/codec-avatars/"
+    },
+    {
+      "id": "meta-ava256",
+      "rel": "reference",
+      "resource": "https://www.meta.com/emerging-tech/codec-avatars/ava256/"
+    },
+    {
+      "id": "arxiv-audio-face",
+      "rel": "evidence",
+      "resource": "https://arxiv.org/html/2510.01176"
+    },
+    {
+      "id": "arxiv-lca",
+      "rel": "evidence",
+      "resource": "https://arxiv.org/html/2604.02320"
+    }
+  ]
 }

@@ -38,8 +38,8 @@
         "label": "Visual Odometry"
       },
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
       }
     ],
     "dependsOn": [],
@@ -231,7 +231,7 @@
         "label": "Change Detection"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
@@ -299,10 +299,6 @@
     {
       "slug": "virtual-production-volume",
       "label": "Virtual Production Volume"
-    },
-    {
-      "slug": "virtual-production",
-      "label": "Virtual Production"
     },
     {
       "slug": "virtual-production",

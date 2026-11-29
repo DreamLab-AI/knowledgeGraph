@@ -37,8 +37,8 @@
         "label": "Bitcoin Node"
       },
       {
-        "id": "urn:ngm:class:htlc",
-        "label": "HTLC"
+        "id": "urn:ngm:class:hash-time-locked-contract",
+        "label": "Hash Time-Locked Contract"
       }
     ],
     "enables": [
@@ -53,10 +53,6 @@
       {
         "id": "urn:ngm:class:payment-routing",
         "label": "Payment Routing"
-      },
-      {
-        "id": "urn:ngm:class:instant-settlement",
-        "label": "Instant Bitcoin Payment"
       }
     ],
     "dependsOn": [
@@ -65,19 +61,11 @@
         "label": "Bitcoin"
       },
       {
-        "id": "urn:ngm:class:seg-wit",
-        "label": "SegWit"
+        "id": "urn:ngm:class:segregated-witness",
+        "label": "Segregated Witness"
       }
     ],
     "implements": [
-      {
-        "id": "urn:ngm:class:bolt-specifications",
-        "label": "BOLT Specification"
-      },
-      {
-        "id": "urn:ngm:class:lightning-network",
-        "label": "Lightning Network Protocol"
-      },
       {
         "id": "urn:ngm:class:bolt-specifications",
         "label": "BOLT Specification"
@@ -119,20 +107,12 @@
       {
         "id": "urn:ngm:class:akka-framework",
         "label": "Akka Framework"
-      },
-      {
-        "id": "urn:ngm:class:programming-language",
-        "label": "Scala Programming Language"
       }
     ],
     "supports": [
       {
         "id": "urn:ngm:class:phoenix-wallet",
         "label": "Phoenix Wallet"
-      },
-      {
-        "id": "urn:ngm:class:payment-network",
-        "label": "Bitcoin Payment Network"
       },
       {
         "id": "urn:ngm:class:payment-network",
@@ -234,11 +214,6 @@
       "slug": "dc-protocol-and-infra"
     },
     {
-      "id": "urn:ngm:class:distributed-ledger-technology",
-      "label": "Distributed Ledger Technology",
-      "slug": "distributed-ledger-technology"
-    },
-    {
       "id": "urn:ngm:class:distributed-system",
       "label": "Distributed System",
       "slug": "distributed-system"
@@ -284,11 +259,6 @@
       "slug": "atomic-broadcast"
     },
     {
-      "id": "urn:ngm:class:blockchain-technology",
-      "label": "Blockchain Technology",
-      "slug": "blockchain-technology"
-    },
-    {
       "id": "urn:ngm:class:coordination-protocol",
       "label": "Coordination Protocol",
       "slug": "coordination-protocol"
@@ -312,11 +282,6 @@
       "id": "urn:ngm:class:distributed-computing",
       "label": "Distributed Computing",
       "slug": "distributed-computing"
-    },
-    {
-      "id": "urn:ngm:class:distributed-systems",
-      "label": "Distributed Systems",
-      "slug": "distributed-systems"
     },
     {
       "id": "urn:ngm:class:infra-computing-and-cloud",
@@ -367,11 +332,6 @@
       "id": "urn:ngm:class:cryptographic-security",
       "label": "Cryptographic Security",
       "slug": "cryptographic-security"
-    },
-    {
-      "id": "urn:ngm:class:digital-infrastructure",
-      "label": "Digital Infrastructure",
-      "slug": "digital-infrastructure"
     },
     {
       "id": "urn:ngm:class:infra-network-and-comms",
@@ -444,14 +404,14 @@
       "slug": "robotics"
     },
     {
-      "id": "urn:ngm:class:roboticsdomain",
-      "label": "RoboticsDomain",
-      "slug": "roboticsdomain"
-    },
-    {
       "id": "urn:ngm:class:automation",
       "label": "Automation",
       "slug": "automation"
+    },
+    {
+      "id": "urn:ngm:class:digital-infrastructure",
+      "label": "Digital Infrastructure",
+      "slug": "digital-infrastructure"
     }
   ],
   "inheritedRelations": {
@@ -473,23 +433,27 @@
         "label": "Hash Time-Locked Contract"
       },
       {
-        "id": "urn:ngm:class:hash-time-locked-contracts",
-        "label": "Hash Time-Locked Contracts"
-      },
-      {
         "id": "urn:ngm:class:lightning-service-provider",
         "label": "Lightning Service Provider"
       },
       {
-        "id": "urn:ngm:class:lightning-service-providers",
-        "label": "Lightning Service Providers"
-      },
-      {
         "id": "urn:ngm:class:onion-routing",
         "label": "Onion Routing"
+      },
+      {
+        "id": "urn:ngm:class:payment-channel",
+        "label": "Payment Channel"
+      },
+      {
+        "id": "urn:ngm:class:routing-algorithm",
+        "label": "Routing Algorithm"
       }
     ],
     "requires": [
+      {
+        "id": "urn:ngm:class:bitcoin-proof-of-work-protocol",
+        "label": "Bitcoin Proof-of-Work Protocol"
+      },
       {
         "id": "urn:ngm:class:bitcoin-proof-of-work-protocol-technical-overview",
         "label": "Bitcoin Technical Overview"
@@ -511,19 +475,19 @@
         "label": "Multisignature"
       },
       {
+        "id": "urn:ngm:class:segregated-witness",
+        "label": "Segregated Witness"
+      },
+      {
         "id": "urn:ngm:class:timelock",
         "label": "Timelock"
-      },
-      {
-        "id": "urn:ngm:class:digital-signatures",
-        "label": "Digital Signatures"
-      },
-      {
-        "id": "urn:ngm:class:elliptic-curve-cryptography",
-        "label": "Elliptic Curve Cryptography"
       }
     ],
     "enables": [
+      {
+        "id": "urn:ngm:class:atomic-swap",
+        "label": "Atomic Swap"
+      },
       {
         "id": "urn:ngm:class:cross-border-compliance",
         "label": "Cross Border Compliance"
@@ -541,26 +505,26 @@
         "label": "Machine Payments"
       },
       {
-        "id": "urn:ngm:class:micropayments",
-        "label": "Micropayments"
+        "id": "urn:ngm:class:remittances",
+        "label": "Remittances"
       },
       {
-        "id": "urn:ngm:class:stable-coins",
-        "label": "Stable Coins"
+        "id": "urn:ngm:class:stablecoin",
+        "label": "Stablecoin"
       },
       {
         "id": "urn:ngm:class:streaming-payment",
         "label": "Streaming Payment"
-      },
-      {
-        "id": "urn:ngm:class:taproot-assets",
-        "label": "Taproot Assets"
       }
     ],
     "dependsOn": [
       {
         "id": "urn:ngm:class:bitcoin-proof-of-work-protocol-technical-overview",
         "label": "Bitcoin Technical Overview"
+      },
+      {
+        "id": "urn:ngm:class:channel-liquidity",
+        "label": "Channel Liquidity"
       },
       {
         "id": "urn:ngm:class:cryptography-security-and-privacy",
@@ -579,16 +543,12 @@
         "label": "Hash Function"
       },
       {
-        "id": "urn:ngm:class:schnorr-signatures",
-        "label": "Schnorr Signatures"
+        "id": "urn:ngm:class:schnorr-signature",
+        "label": "Schnorr Signature"
       },
       {
-        "id": "urn:ngm:class:cryptographic-hash",
-        "label": "Cryptographic Hash"
-      },
-      {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:utxo-model",
+        "label": "UTXO Model"
       }
     ],
     "implements": [
@@ -605,10 +565,6 @@
         "label": "Hash Time-Locked Contract"
       },
       {
-        "id": "urn:ngm:class:hash-time-locked-contracts",
-        "label": "Hash Time-Locked Contracts"
-      },
-      {
         "id": "urn:ngm:class:lnurl-protocol",
         "label": "LNURL Protocol"
       },
@@ -621,11 +577,19 @@
         "label": "Onion Routing"
       },
       {
+        "id": "urn:ngm:class:source-routing",
+        "label": "Source Routing"
+      },
+      {
         "id": "urn:ngm:class:splicing",
         "label": "Splicing"
       }
     ],
     "contrastsWith": [
+      {
+        "id": "urn:ngm:class:bitcoin-proof-of-work-protocol",
+        "label": "Bitcoin Proof-of-Work Protocol"
+      },
       {
         "id": "urn:ngm:class:blockchain-network",
         "label": "Blockchain Network"
@@ -643,23 +607,31 @@
         "label": "Ethereum"
       },
       {
+        "id": "urn:ngm:class:state-channel",
+        "label": "Ethereum State Channels"
+      },
+      {
         "id": "urn:ngm:class:traditional-payment-systems",
         "label": "Traditional Payment Systems"
       },
       {
         "id": "urn:ngm:class:account-model",
         "label": "Account Model"
-      },
-      {
-        "id": "urn:ngm:class:central-bank-digital-currency",
-        "label": "Central Bank Digital Currency"
-      },
-      {
-        "id": "urn:ngm:class:permissioned-blockchain",
-        "label": "Permissioned Blockchain"
       }
     ],
     "bridgesTo": [
+      {
+        "id": "urn:ngm:class:bc-defi-and-economics",
+        "label": "DeFi and Economics"
+      },
+      {
+        "id": "urn:ngm:class:liquid-network",
+        "label": "Liquid Network"
+      },
+      {
+        "id": "urn:ngm:class:byzantine-generals-problem",
+        "label": "Byzantine Generals Problem"
+      },
       {
         "id": "urn:ngm:class:ai-energy-optimisation",
         "label": "AI Energy Optimisation"
@@ -677,23 +649,19 @@
         "label": "System Performance"
       },
       {
-        "id": "urn:ngm:class:cryptographic-commitment",
-        "label": "Cryptographic Commitment"
-      },
-      {
-        "id": "urn:ngm:class:distributed-computing",
-        "label": "Distributed Computing"
-      },
-      {
-        "id": "urn:ngm:class:network-infrastructure",
-        "label": "Network Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
       }
     ],
     "uses": [
+      {
+        "id": "urn:ngm:class:cryptographic-hash-function",
+        "label": "Cryptographic Hash Function"
+      },
+      {
+        "id": "urn:ngm:class:elliptic-curve-cryptography",
+        "label": "Elliptic Curve Cryptography"
+      },
       {
         "id": "urn:ngm:class:mu-sig-2",
         "label": "MuSig2"
@@ -707,10 +675,6 @@
         "label": "Schnorr Signature"
       },
       {
-        "id": "urn:ngm:class:schnorr-signatures",
-        "label": "Schnorr Signatures"
-      },
-      {
         "id": "urn:ngm:class:sphinx-protocol",
         "label": "Sphinx Protocol"
       },
@@ -721,10 +685,6 @@
       {
         "id": "urn:ngm:class:timelock",
         "label": "Timelock"
-      },
-      {
-        "id": "urn:ngm:class:bloom-filter",
-        "label": "Bloom Filter"
       }
     ],
     "supports": [
@@ -745,6 +705,10 @@
         "label": "Central Bank Digital Currency"
       },
       {
+        "id": "urn:ngm:class:financial-inclusion",
+        "label": "Financial Inclusion"
+      },
+      {
         "id": "urn:ngm:class:financial-infrastructure",
         "label": "Financial Infrastructure"
       },
@@ -753,12 +717,8 @@
         "label": "Global Inequality"
       },
       {
-        "id": "urn:ngm:class:micropayments",
-        "label": "Micropayments"
-      },
-      {
-        "id": "urn:ngm:class:stable-coins",
-        "label": "Stable Coins"
+        "id": "urn:ngm:class:micropayment",
+        "label": "Micropayment"
       }
     ],
     "standardizedBy": [
@@ -797,12 +757,16 @@
     ],
     "partOf": [
       {
-        "id": "urn:ngm:class:blockchain-technology",
-        "label": "Blockchain Technology"
+        "id": "urn:ngm:class:bitcoin",
+        "label": "Bitcoin"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
+      },
+      {
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       },
       {
         "id": "urn:ngm:class:blockchain-network",
@@ -821,22 +785,18 @@
         "label": "Telecommunications Infrastructure"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger",
-        "label": "Distributed Ledger"
-      },
-      {
         "id": "urn:ngm:class:cryptography",
         "label": "Cryptography"
       }
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:bitcoin-proof-of-work-protocol-mining",
-        "label": "Bitcoin Mining"
+        "id": "urn:ngm:class:bc-protocol-and-consensus",
+        "label": "Protocol and Consensus"
       },
       {
-        "id": "urn:ngm:class:bitcoin-proof-of-work-protocol-technical-overview",
-        "label": "Bitcoin Technical Overview"
+        "id": "urn:ngm:class:bitcoin-proof-of-work-protocol-mining",
+        "label": "Bitcoin Mining"
       },
       {
         "id": "urn:ngm:class:blockchain-interoperability",
@@ -859,8 +819,8 @@
         "label": "Distributed Identity"
       },
       {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
+        "id": "urn:ngm:class:routing-algorithm",
+        "label": "Routing Algorithm"
       }
     ]
   },

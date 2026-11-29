@@ -325,10 +325,6 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:knowledge-representation",
-        "label": "Knowledge Representation"
-      },
-      {
         "id": "urn:ngm:class:upper-ontology",
         "label": "Upper Ontology"
       },

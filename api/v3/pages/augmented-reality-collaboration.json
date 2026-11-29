@@ -163,8 +163,8 @@
         "label": "Display Technology"
       },
       {
-        "id": "urn:ngm:class:low-latency-networking",
-        "label": "Low-Latency Networking"
+        "id": "urn:ngm:class:low-latency-network",
+        "label": "Low-Latency Network"
       },
       {
         "id": "urn:ngm:class:real-time-communication",
@@ -445,12 +445,12 @@
         "label": "Spatial Computing"
       },
       {
-        "id": "urn:ngm:class:collaboration-technology",
-        "label": "Collaboration Technology"
+        "id": "urn:ngm:class:computer-supported-cooperative-work",
+        "label": "Computer-Supported Cooperative Work"
       },
       {
-        "id": "urn:ngm:class:social-presence",
-        "label": "Social Presence"
+        "id": "urn:ngm:class:social-presence-theory",
+        "label": "Social Presence Theory"
       }
     ]
   },
@@ -472,7 +472,7 @@
       "label": "TELE-025-microsoft-hololens"
     },
     {
-      "slug": "tele-026-microsoft-mesh",
+      "slug": "microsoft-mesh",
       "label": "TELE-026-microsoft-mesh"
     },
     {

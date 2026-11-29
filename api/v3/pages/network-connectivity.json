@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Network Connectivity is the capability of computing nodes, devices, or systems to establish, maintain, and exchange data across communication links spanning local area networks, wide area networks, and heterogeneous internet topologies. It encompasses the physical transmission medium (copper, fibre, radio), link-layer and network-layer addressing, routing protocols that guide packets across autonomous systems, and transport-layer mechanisms that provide reliability, ordering, and flow control. Together these layers enable end-to-end data delivery on which all higher-order distributed services \u2014 from cloud orchestration and edge computing to consensus protocols and collaborative applications \u2014 ultimately depend.",
+  "definition": "Network connectivity is the ability of computing nodes and devices to establish and maintain communication links and exchange data across local, wide-area and internetwork paths. It rests on layered mechanisms: physical transmission over copper, fibre or radio; link-layer framing; network-layer addressing and routing; and transport protocols that supply reliability, ordering and congestion control. Every distributed service, from cloud platforms to consensus systems, depends on it.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:network-infrastructure",
@@ -72,8 +72,8 @@
         "label": "Cloud Computing"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:real-time-communication",
@@ -88,10 +88,6 @@
       {
         "id": "urn:ngm:class:latency",
         "label": "Latency"
-      },
-      {
-        "id": "urn:ngm:class:reliability",
-        "label": "Network Reliability"
       },
       {
         "id": "urn:ngm:class:reliability",
@@ -146,10 +142,6 @@
       {
         "id": "urn:ngm:class:ietf-rfc",
         "label": "IETF RFC"
-      },
-      {
-        "id": "urn:ngm:class:ieee-802-x",
-        "label": "IEEE 802"
       }
     ],
     "partOf": [],
@@ -198,12 +190,24 @@
         "label": "Content Delivery Network"
       },
       {
+        "id": "urn:ngm:class:dns",
+        "label": "DNS"
+      },
+      {
         "id": "urn:ngm:class:edge-computing",
         "label": "Edge Computing"
       },
       {
+        "id": "urn:ngm:class:load-balancer",
+        "label": "Load Balancer"
+      },
+      {
         "id": "urn:ngm:class:network-component",
         "label": "Network Component"
+      },
+      {
+        "id": "urn:ngm:class:network-function-virtualization",
+        "label": "Network Function Virtualisation"
       },
       {
         "id": "urn:ngm:class:software-defined-networking",
@@ -212,18 +216,6 @@
       {
         "id": "urn:ngm:class:communication-protocol",
         "label": "Communication Protocol"
-      },
-      {
-        "id": "urn:ngm:class:distributed-system",
-        "label": "Distributed System"
-      },
-      {
-        "id": "urn:ngm:class:internet-of-things",
-        "label": "Internet of Things"
-      },
-      {
-        "id": "urn:ngm:class:latency",
-        "label": "Latency"
       }
     ],
     "requires": [
@@ -240,6 +232,14 @@
         "label": "Physical Layer"
       },
       {
+        "id": "urn:ngm:class:quality-of-service",
+        "label": "Quality Of Service"
+      },
+      {
+        "id": "urn:ngm:class:traffic-engineering",
+        "label": "Traffic Engineering"
+      },
+      {
         "id": "urn:ngm:class:data-centre",
         "label": "Data Center"
       },
@@ -250,20 +250,20 @@
       {
         "id": "urn:ngm:class:operating-system",
         "label": "Operating System"
-      },
-      {
-        "id": "urn:ngm:class:computational-infrastructure",
-        "label": "Computational Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:neural-network",
-        "label": "Neural Network"
       }
     ],
     "enables": [
       {
+        "id": "urn:ngm:class:federated-learning",
+        "label": "Federated Learning"
+      },
+      {
         "id": "urn:ngm:class:internet-of-things",
         "label": "Internet of Things"
+      },
+      {
+        "id": "urn:ngm:class:metaverse-infrastructure",
+        "label": "Metaverse Infrastructure"
       },
       {
         "id": "urn:ngm:class:artificial-intelligence",
@@ -278,23 +278,27 @@
         "label": "Distributed Collaboration"
       },
       {
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
+      },
+      {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
-      },
-      {
-        "id": "urn:ngm:class:spatial-computing",
-        "label": "Spatial Computing"
-      },
-      {
-        "id": "urn:ngm:class:autonomous-system",
-        "label": "Autonomous System"
-      },
-      {
-        "id": "urn:ngm:class:decision-support",
-        "label": "Decision Support"
       }
     ],
     "dependsOn": [
+      {
+        "id": "urn:ngm:class:bandwidth-adaptation",
+        "label": "Bandwidth Adaptation"
+      },
+      {
+        "id": "urn:ngm:class:network-protocol",
+        "label": "Network Protocol"
+      },
+      {
+        "id": "urn:ngm:class:optical-fibre",
+        "label": "Optical Fibre"
+      },
       {
         "id": "urn:ngm:class:power-infrastructure",
         "label": "Power Infrastructure"
@@ -306,8 +310,16 @@
     ],
     "contrastsWith": [
       {
+        "id": "urn:ngm:class:compute-infrastructure",
+        "label": "Compute Infrastructure"
+      },
+      {
         "id": "urn:ngm:class:overlay-network",
         "label": "Overlay Network"
+      },
+      {
+        "id": "urn:ngm:class:storage-infrastructure",
+        "label": "Storage Infrastructure"
       },
       {
         "id": "urn:ngm:class:application-layer",
@@ -318,6 +330,14 @@
       {
         "id": "urn:ngm:class:blockchain-network",
         "label": "Blockchain Network"
+      },
+      {
+        "id": "urn:ngm:class:decentralised-network",
+        "label": "Decentralised Network"
+      },
+      {
+        "id": "urn:ngm:class:inference-infrastructure",
+        "label": "AI Inference Infrastructure"
       },
       {
         "id": "urn:ngm:class:data",
@@ -338,10 +358,12 @@
       {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
-      },
+      }
+    ],
+    "uses": [
       {
-        "id": "urn:ngm:class:telecollaboration",
-        "label": "Telecollaboration"
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -384,8 +406,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -395,6 +417,10 @@
       }
     ],
     "relatedTo": [
+      {
+        "id": "urn:ngm:class:5-g-network",
+        "label": "5G Networks"
+      },
       {
         "id": "urn:ngm:class:cybersecurity",
         "label": "Cybersecurity"
@@ -422,10 +448,6 @@
       {
         "id": "urn:ngm:class:edge-computing",
         "label": "Edge Computing"
-      },
-      {
-        "id": "urn:ngm:class:microservices",
-        "label": "Microservices"
       }
     ]
   },
@@ -480,5 +502,82 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc791"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc8200"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc4271"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc9293"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc768"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc9000"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc9114"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://ethernetalliance.org/blog/2025/12/09/ethernet-alliance-2026-ethernet-roadmap-sets-a-new-course-for-connectivity/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://ofinno.com/standards-readout/2025-retrospective-on-cellular-wi-fi-and-video-compression-standards-and-what-were-watching-in-2026/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://link.springer.com/article/10.1134/S003294602502005X"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://research.samsung.com/blog/IEEE-802-11bn-Ultra-High-Reliability-UHR-Wi-Fi-8"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://techblog.comsoc.org/category/wifi-7/"
+    },
+    {
+      "id": "13",
+      "rel": "standard",
+      "resource": "https://www.3gpp.org/specifications-technologies/releases/release-21"
+    },
+    {
+      "id": "14",
+      "rel": "standard",
+      "resource": "https://www.3gpp.org/news-events/3gpp-news/rel21-timeline"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.itu.int/en/ITU-T/Workshops-and-Seminars/2026/0711/Documents/3-DAmbrosia-Bhaumik.pdf"
+    }
+  ]
 }

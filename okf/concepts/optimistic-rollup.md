@@ -22,7 +22,7 @@ enables:
   - urn:ngm:class:transaction-throughput
 dependsOn:
   - urn:ngm:class:base-layer
-  - urn:ngm:class:evm
+  - urn:ngm:class:ethereum-smart-contract-platform-virtual-machine
 implements:
   - urn:ngm:class:optimistic-execution
 contrastsWith:
@@ -32,7 +32,7 @@ contrastsWith:
 bridgesTo:
   - urn:ngm:class:cross-chain-bridge
   - urn:ngm:class:interoperability
-  - urn:ngm:class:evm
+  - urn:ngm:class:ethereum-smart-contract-platform-virtual-machine
   - urn:ngm:class:optimism
 uses:
   - urn:ngm:class:calldata

@@ -39,12 +39,8 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:gpt",
-        "label": "GPT"
-      },
-      {
-        "id": "urn:ngm:class:ai-safety-evaluation",
-        "label": "AI Safety Evaluation"
+        "id": "urn:ngm:class:safety-evaluation",
+        "label": "Safety Evaluation"
       }
     ]
   },

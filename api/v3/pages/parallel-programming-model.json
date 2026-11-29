@@ -90,8 +90,8 @@
         "label": "Task Parallelism"
       },
       {
-        "id": "urn:ngm:class:algorithms",
-        "label": "Algorithms"
+        "id": "urn:ngm:class:algorithm",
+        "label": "Algorithm"
       },
       {
         "id": "urn:ngm:class:computability-theory",
@@ -170,8 +170,8 @@
         "label": "Cybersecurity"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       }
     ],
     "dependsOn": [
@@ -252,6 +252,10 @@
       {
         "id": "urn:ngm:class:type-theory",
         "label": "Type Theory"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -282,8 +286,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [

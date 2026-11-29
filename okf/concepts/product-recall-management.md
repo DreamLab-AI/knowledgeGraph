@@ -4,7 +4,7 @@ type: Class
 title: Product Recall Management
 resource: urn:ngm:class:product-recall-management
 domain: blockchain
-description: Blockchain-powered systems enabling rapid, precise product recall execution through immutable supply chain traceability, reducing recall scope by 70–85% whilst accelerating contamination source identification from days to seconds. Deployed at scale by Walmart (6 days to 2.2 seconds mango tracing), MediLedger, and automotive consortia for food safety, pharmaceuticals, and vehicle component recalls.
+description: Product recall management is the set of processes, records and legal duties by which a manufacturer, importer or retailer identifies an unsafe or defective product, locates every affected unit, notifies regulators and consumers, and retrieves, repairs or destroys the goods. Its effectiveness depends on how precisely lot, batch or serial identity can be traced through the supply chain, which is why
 maturity: emerging
 quality: 0.4
 is-a:
@@ -22,9 +22,9 @@ relatedTo:
   - urn:ngm:class:pharmaceutical-traceability
   - urn:ngm:class:supply-chain-management
   - urn:ngm:class:supply-chain
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:21:15Z"}
 ---
 
 # Product Recall Management
 
-Blockchain-powered systems enabling rapid, precise product recall execution through immutable supply chain traceability, reducing recall scope by 70–85% whilst accelerating contamination source identification from days to seconds. Deployed at scale by Walmart (6 days to 2.2 seconds mango tracing), MediLedger, and automotive consortia for food safety, pharmaceuticals, and vehicle component recalls.
+Product recall management is the set of processes, records and legal duties by which a manufacturer, importer or retailer identifies an unsafe or defective product, locates every affected unit, notifies regulators and consumers, and retrieves, repairs or destroys the goods. Its effectiveness depends on how precisely lot, batch or serial identity can be traced through the supply chain, which is why traceability standards and, experimentally, shared ledgers feature in it.

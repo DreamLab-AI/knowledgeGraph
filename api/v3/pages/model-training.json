@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Model Training is the end-to-end computational process by which a neural network's parameters are iteratively adjusted through gradient-based optimisation over large corpora so that the network acquires generalisable representations, task-specific capabilities, and aligned behavioural policies su...",
+  "definition": "Model training is the iterative process of fitting a machine learning model's parameters to data by minimising a loss function (or, in reinforcement learning, maximising a reward) with an optimisation algorithm, most often a variant of gradient descent. In neural networks each cycle runs a forward pass, computes the loss, obtains gradients by backpropagation and updates the weights by a step size set by the learning rate; at large scale this is spread across GPU clusters using data, tensor and pipeline parallelism.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-technique",
@@ -94,6 +94,22 @@
       {
         "id": "urn:ngm:class:supervised-fine-tuning",
         "label": "Supervised Fine Tuning"
+      },
+      {
+        "id": "urn:ngm:class:forward-pass",
+        "label": "Forward Pass"
+      },
+      {
+        "id": "urn:ngm:class:backward-pass",
+        "label": "Backward Pass"
+      },
+      {
+        "id": "urn:ngm:class:validation-process",
+        "label": "Validation"
+      },
+      {
+        "id": "urn:ngm:class:hyperparameter-tuning",
+        "label": "Hyperparameter Tuning"
       }
     ],
     "requires": [
@@ -130,14 +146,22 @@
         "label": "Training Data"
       },
       {
-        "id": "urn:ngm:class:gpu-clusters",
-        "label": "GPU Clusters"
+        "id": "urn:ngm:class:gradient-descent",
+        "label": "Gradient Descent"
+      },
+      {
+        "id": "urn:ngm:class:labelled-dataset",
+        "label": "Labelled Dataset"
+      },
+      {
+        "id": "urn:ngm:class:compute-resources",
+        "label": "Compute Resource"
       }
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:alignment",
-        "label": "Alignment"
+        "id": "urn:ngm:class:ai-alignment",
+        "label": "AI Alignment"
       },
       {
         "id": "urn:ngm:class:emergent-capabilities",
@@ -162,6 +186,22 @@
       {
         "id": "urn:ngm:class:reasoning",
         "label": "Reasoning"
+      },
+      {
+        "id": "urn:ngm:class:inference",
+        "label": "Inference"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-model",
+        "label": "Machine Learning Model"
+      },
+      {
+        "id": "urn:ngm:class:fine-tuning",
+        "label": "Fine-Tuning"
+      },
+      {
+        "id": "urn:ngm:class:transfer-learning",
+        "label": "Transfer Learning"
       }
     ],
     "dependsOn": [
@@ -174,7 +214,7 @@
         "label": "Information Theory"
       },
       {
-        "id": "urn:ngm:class:numerical-computation",
+        "id": "urn:ngm:class:numerical-methods",
         "label": "Numerical Computation"
       },
       {
@@ -186,8 +226,20 @@
         "label": "Probabilistic Graphical Models"
       },
       {
-        "id": "urn:ngm:class:attention",
-        "label": "Attention"
+        "id": "urn:ngm:class:attention-mechanism",
+        "label": "Attention Mechanism"
+      },
+      {
+        "id": "urn:ngm:class:hyperparameter",
+        "label": "Hyperparameter"
+      },
+      {
+        "id": "urn:ngm:class:neural-network-architecture",
+        "label": "Neural Network Architecture"
+      },
+      {
+        "id": "urn:ngm:class:optimiser",
+        "label": "Optimiser"
       }
     ],
     "implements": [
@@ -217,19 +269,15 @@
       },
       {
         "id": "urn:ngm:class:lo-ra-do-ra-etc",
-        "label": "LoRA DoRA etc"
+        "label": "Low-Rank Adaptation Variants"
       },
       {
         "id": "urn:ngm:class:stochastic-gradient-descent",
         "label": "Stochastic Gradient Descent"
       },
       {
-        "id": "urn:ngm:class:adam-optimiser",
-        "label": "AdamW"
-      },
-      {
-        "id": "urn:ngm:class:zero-optimisation",
-        "label": "ZeRO Optimisation"
+        "id": "urn:ngm:class:proximal-policy-optimisation",
+        "label": "Proximal Policy Optimisation"
       }
     ],
     "contrastsWith": [
@@ -252,9 +300,26 @@
       {
         "id": "urn:ngm:class:algorithmic-bias-and-variance",
         "label": "Algorithmic Bias and Variance"
+      },
+      {
+        "id": "urn:ngm:class:inference",
+        "label": "Inference"
+      },
+      {
+        "id": "urn:ngm:class:overfitting",
+        "label": "Overfitting"
       }
     ],
-    "bridgesTo": [],
+    "bridgesTo": [
+      {
+        "id": "urn:ngm:class:federated-learning",
+        "label": "Federated Learning"
+      },
+      {
+        "id": "urn:ngm:class:reinforcement-learning",
+        "label": "Reinforcement Learning"
+      }
+    ],
     "uses": [
       {
         "id": "urn:ngm:class:deep-speed",
@@ -287,6 +352,38 @@
       {
         "id": "urn:ngm:class:foundation-model",
         "label": "Foundation Model"
+      },
+      {
+        "id": "urn:ngm:class:gradient-clipping",
+        "label": "Gradient Clipping"
+      },
+      {
+        "id": "urn:ngm:class:gradient-descent",
+        "label": "Gradient Descent"
+      },
+      {
+        "id": "urn:ngm:class:learning-rate",
+        "label": "Learning Rate"
+      },
+      {
+        "id": "urn:ngm:class:backpropagation",
+        "label": "Backpropagation"
+      },
+      {
+        "id": "urn:ngm:class:regularisation",
+        "label": "Regularisation"
+      },
+      {
+        "id": "urn:ngm:class:stochastic-gradient-descent",
+        "label": "Stochastic Gradient Descent"
+      },
+      {
+        "id": "urn:ngm:class:dropout",
+        "label": "Dropout"
+      },
+      {
+        "id": "urn:ngm:class:batch-normalisation",
+        "label": "Batch Normalisation"
       }
     ],
     "supports": [
@@ -295,8 +392,8 @@
         "label": "Agent Frameworks"
       },
       {
-        "id": "urn:ngm:class:agents",
-        "label": "Agents"
+        "id": "urn:ngm:class:agent",
+        "label": "Agent"
       },
       {
         "id": "urn:ngm:class:constitutional-ai-training-methodology-language-model-family",
@@ -307,12 +404,16 @@
         "label": "Instruction-Following Conversational AI System"
       },
       {
-        "id": "urn:ngm:class:evaluation-benchmarks-and-leaderboards",
-        "label": "Evaluation benchmarks and leaderboards"
+        "id": "urn:ngm:class:benchmark-evaluation",
+        "label": "Benchmark Evaluation"
       },
       {
         "id": "urn:ngm:class:google-ai-technology-corporation-deep-mind",
         "label": "Google DeepMind"
+      },
+      {
+        "id": "urn:ngm:class:multimodal-ai-architecture-learning",
+        "label": "Multimodal Learning"
       }
     ],
     "standardizedBy": [
@@ -333,12 +434,16 @@
         "label": "EU AI Act"
       },
       {
-        "id": "urn:ngm:class:scaling-laws",
-        "label": "Chinchilla Scaling Laws"
-      },
-      {
         "id": "urn:ngm:class:responsible-scaling-policy",
         "label": "Responsible Scaling Policies"
+      },
+      {
+        "id": "urn:ngm:class:iso-iec-22989-2022",
+        "label": "ISO/IEC 22989"
+      },
+      {
+        "id": "urn:ngm:class:nist-ai-risk-management-framework",
+        "label": "NIST AI Risk Management Framework"
       }
     ],
     "partOf": [],
@@ -364,12 +469,24 @@
         "label": "Emergence"
       },
       {
-        "id": "urn:ngm:class:evaluation-benchmarks-and-leaderboards",
-        "label": "Evaluation benchmarks and leaderboards"
+        "id": "urn:ngm:class:benchmark-evaluation",
+        "label": "Benchmark Evaluation"
       },
       {
         "id": "urn:ngm:class:hardware-and-edge",
         "label": "Hardware and Edge"
+      },
+      {
+        "id": "urn:ngm:class:fine-tuning",
+        "label": "Fine-Tuning"
+      },
+      {
+        "id": "urn:ngm:class:overfitting",
+        "label": "Overfitting"
+      },
+      {
+        "id": "urn:ngm:class:distributed-training",
+        "label": "Distributed Training"
       }
     ]
   },
@@ -408,11 +525,6 @@
       "id": "urn:ngm:class:pre-trained-model",
       "label": "Pre-Trained Model",
       "slug": "pre-trained-model"
-    },
-    {
-      "id": "urn:ngm:class:machine-learning-discipline-models",
-      "label": "Machine Learning Models",
-      "slug": "machine-learning-discipline-models"
     },
     {
       "id": "urn:ngm:class:mathematical-science",
@@ -462,10 +574,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:gradient-descent",
-        "label": "Gradient Descent"
-      },
-      {
         "id": "urn:ngm:class:constraint",
         "label": "Constraint"
       },
@@ -482,6 +590,10 @@
         "label": "Computational Infrastructure"
       },
       {
+        "id": "urn:ngm:class:neural-network-architecture",
+        "label": "Neural Network Architecture"
+      },
+      {
         "id": "urn:ngm:class:optimisation-algorithm",
         "label": "Optimisation Algorithm"
       },
@@ -495,6 +607,10 @@
       }
     ],
     "enables": [
+      {
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
+      },
       {
         "id": "urn:ngm:class:computer-vision",
         "label": "Computer Vision"
@@ -510,10 +626,6 @@
       {
         "id": "urn:ngm:class:pattern-recognition",
         "label": "Pattern Recognition"
-      },
-      {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
       },
       {
         "id": "urn:ngm:class:deep-learning",
@@ -538,10 +650,6 @@
         "label": "Feature Engineering"
       },
       {
-        "id": "urn:ngm:class:attention-mechanism",
-        "label": "Attention Mechanism"
-      },
-      {
         "id": "urn:ngm:class:backpropagation",
         "label": "Backpropagation"
       },
@@ -560,6 +668,10 @@
       {
         "id": "urn:ngm:class:large-language-model-training",
         "label": "Large Language Model Training"
+      },
+      {
+        "id": "urn:ngm:class:transfer-learning",
+        "label": "Transfer Learning"
       }
     ],
     "implements": [
@@ -652,35 +764,19 @@
         "label": "Association Rule Learning"
       },
       {
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
+      },
+      {
         "id": "urn:ngm:class:data-governance",
         "label": "Data Governance"
       },
       {
         "id": "urn:ngm:class:geospatial-feature-extraction",
         "label": "Geospatial Feature Extraction"
-      },
-      {
-        "id": "urn:ngm:class:responsible-ai",
-        "label": "Responsible AI"
       }
     ],
     "uses": [
-      {
-        "id": "urn:ngm:class:backpropagation",
-        "label": "Backpropagation"
-      },
-      {
-        "id": "urn:ngm:class:gradient-descent",
-        "label": "Gradient Descent"
-      },
-      {
-        "id": "urn:ngm:class:regularisation",
-        "label": "Regularisation"
-      },
-      {
-        "id": "urn:ngm:class:stochastic-gradient-descent",
-        "label": "Stochastic Gradient Descent"
-      },
       {
         "id": "urn:ngm:class:calculus",
         "label": "Calculus"
@@ -696,6 +792,22 @@
       {
         "id": "urn:ngm:class:bayesian-inference",
         "label": "Bayesian Inference"
+      },
+      {
+        "id": "urn:ngm:class:feature-engineering",
+        "label": "Feature Engineering"
+      },
+      {
+        "id": "urn:ngm:class:neural-network",
+        "label": "Neural Network"
+      },
+      {
+        "id": "urn:ngm:class:probabilistic-model",
+        "label": "Probabilistic Model"
+      },
+      {
+        "id": "urn:ngm:class:attention-mechanism",
+        "label": "Attention Mechanism"
       }
     ],
     "supports": [
@@ -728,22 +840,14 @@
         "label": "Robotics"
       },
       {
-        "id": "urn:ngm:class:decentralized-ai",
-        "label": "Decentralized AI"
+        "id": "urn:ngm:class:decentralised-ai",
+        "label": "Decentralised Ai"
       }
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
-      },
-      {
-        "id": "urn:ngm:class:nist-ai-risk-management-framework",
-        "label": "NIST AI Risk Management Framework"
-      },
-      {
-        "id": "urn:ngm:class:iso-iec-22989-2022",
-        "label": "ISO/IEC 22989:2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-standards",
@@ -778,10 +882,6 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
       },
@@ -802,8 +902,12 @@
         "label": "Recurrent Neural Network"
       },
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
+      },
+      {
+        "id": "urn:ngm:class:game-theory",
+        "label": "Game Theory"
       }
     ]
   },
@@ -825,7 +929,7 @@
       "label": "AlgorithmLayer"
     },
     {
-      "slug": "alignment",
+      "slug": "ai-alignment",
       "label": "Alignment"
     },
     {
@@ -1069,7 +1173,7 @@
       "label": "Agent Frameworks"
     },
     {
-      "slug": "agents",
+      "slug": "agent",
       "label": "Agents"
     },
     {
@@ -1089,7 +1193,7 @@
       "label": "Artificial General Intelligence"
     },
     {
-      "slug": "attention",
+      "slug": "attention-mechanism",
       "label": "Attention"
     },
     {
@@ -1161,8 +1265,8 @@
       "label": "EU AI Act"
     },
     {
-      "slug": "evaluation-benchmarks-and-leaderboards",
-      "label": "Evaluation benchmarks and leaderboards"
+      "slug": "benchmark-evaluation",
+      "label": "Benchmark Evaluation"
     },
     {
       "slug": "foundation-models",
@@ -1190,7 +1294,7 @@
     },
     {
       "slug": "lo-ra-do-ra-etc",
-      "label": "LoRA DoRA etc"
+      "label": "Low-Rank Adaptation Variants"
     },
     {
       "slug": "loss-function",
@@ -1235,12 +1339,16 @@
     {
       "slug": "training-data",
       "label": "Training Data"
+    },
+    {
+      "slug": "metaverse",
+      "label": "MetaverseDomain"
     }
   ],
   "backlinks": [
     {
-      "slug": "ai-inference",
-      "label": "AI Inference"
+      "slug": "3-d-and-4-d",
+      "label": "3D and 4D"
     },
     {
       "slug": "ai-model-inference-engine",
@@ -1251,12 +1359,24 @@
       "label": "AI Model"
     },
     {
+      "slug": "ai-operator",
+      "label": "AI Operator"
+    },
+    {
+      "slug": "accuracy",
+      "label": "Accuracy"
+    },
+    {
       "slug": "adam-optimiser",
       "label": "adam optimiser"
     },
     {
       "slug": "algorithm-layer",
       "label": "Algorithm Layer"
+    },
+    {
+      "slug": "apache-airflow",
+      "label": "Apache Airflow"
     },
     {
       "slug": "arc-face",
@@ -1269,6 +1389,10 @@
     {
       "slug": "benchmark-evaluation",
       "label": "Benchmark Evaluation"
+    },
+    {
+      "slug": "checkpoints",
+      "label": "Checkpoints"
     },
     {
       "slug": "common-crawl",
@@ -1303,6 +1427,14 @@
       "label": "Experiment Tracking"
     },
     {
+      "slug": "image-generation",
+      "label": "Image Generation"
+    },
+    {
+      "slug": "inference",
+      "label": "Inference"
+    },
+    {
       "slug": "large-scale-training",
       "label": "Large-Scale Training"
     },
@@ -1315,24 +1447,40 @@
       "label": "MS Phi models"
     },
     {
-      "slug": "model-retraining",
-      "label": "Model Retraining"
+      "slug": "model-performance",
+      "label": "Model Performance"
     },
     {
       "slug": "music-and-audio",
       "label": "Music and Audio"
     },
     {
+      "slug": "parameter",
+      "label": "Parameter"
+    },
+    {
+      "slug": "pretraining",
+      "label": "Pretraining"
+    },
+    {
       "slug": "proprietary-ai-video",
       "label": "Proprietary AI Video"
     },
     {
-      "slug": "retrieval-augmented-generation-rag",
-      "label": "Retrieval Augmented Generation - RAG"
+      "slug": "retraining",
+      "label": "Retraining"
+    },
+    {
+      "slug": "retrieval-augmented-generation",
+      "label": "retrieval-augmented generation"
     },
     {
       "slug": "synthetic-data-generator",
       "label": "Synthetic Data Generator"
+    },
+    {
+      "slug": "technology-adoption",
+      "label": "Technology Adoption"
     },
     {
       "slug": "training-data",
@@ -1347,5 +1495,217 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "ibm-model-training",
+      "rel": "reference",
+      "resource": "https://www.ibm.com/think/topics/model-training"
+    },
+    {
+      "id": "glossary-cloud-model-training",
+      "rel": "reference",
+      "resource": "https://glossary.cloud/terms/model-training/"
+    },
+    {
+      "id": "ibm-loss-function",
+      "rel": "reference",
+      "resource": "https://www.ibm.com/think/topics/loss-function"
+    },
+    {
+      "id": "ibm-gradient-descent",
+      "rel": "reference",
+      "resource": "https://www.ibm.com/think/topics/gradient-descent"
+    },
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1711.05101"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1710.03740"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2209.05433"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2203.03466"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1812.06162"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1706.03762"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2005.14165"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2406.17557"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2402.00159"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://github.com/togethercomputer/RedPajama-Data"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2305.10429"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2001.08361"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2203.15556"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2407.21783"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2305.11206"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2106.09685"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2305.14314"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2402.09353"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2009.01325"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2203.02155"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2305.18290"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2402.01306"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2212.08073"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2305.20050"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2402.03300"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41586-025-09422-z"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1612.00796"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1910.02054"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2304.11277"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1909.08053"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2104.04473"
+    },
+    {
+      "id": "32",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2205.14135"
+    },
+    {
+      "id": "33",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2307.08691"
+    },
+    {
+      "id": "34",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2412.19437"
+    },
+    {
+      "id": "35",
+      "rel": "reference",
+      "resource": "https://epoch.ai/trends"
+    },
+    {
+      "id": "36",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2024/1689/eng"
+    },
+    {
+      "id": "37",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex:52025PC0836"
+    },
+    {
+      "id": "38",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/organisations/ai-security-institute"
+    }
+  ]
 }

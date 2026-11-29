@@ -4,7 +4,7 @@ type: Class
 title: Anti-Money Laundering
 resource: urn:ngm:class:anti-money-laundering
 domain: finance
-description: Anti-Money Laundering (AML) encompasses the legislative frameworks, regulatory obligations, and operational procedures that financial institutions and other regulated entities must implement to detect, prevent, and report the concealment and integration of proceeds from criminal activity. AML programmes are built around customer due diligence (CDD), enhanced due diligence (EDD) for high-risk relat
+description: Anti-money laundering (AML) is the body of law, regulation and operating practice that obliges banks, payment firms and other designated businesses to identify their customers, watch for and report transactions that may disguise the proceeds of crime, and keep records for investigators. It is set internationally by the Financial Action Task Force and implemented through national statutes and super
 maturity: mature
 quality: 0.74
 is-a:
@@ -15,8 +15,6 @@ hasPart:
   - urn:ngm:class:transaction-monitoring
   - urn:ngm:class:suspicious-activity-report
   - urn:ngm:class:sanctions-screening
-  - urn:ngm:class:know-your-customer
-  - urn:ngm:class:suspicious-activity-report
   - urn:ngm:class:know-your-customer
 requires:
   - urn:ngm:class:fraud-detection
@@ -33,7 +31,6 @@ enables:
 contrastsWith:
   - urn:ngm:class:privacy-preserving-computation
   - urn:ngm:class:financial-privacy
-  - urn:ngm:class:financial-privacy
   - urn:ngm:class:fraud-detection
   - urn:ngm:class:sanctions-screening
 bridgesTo:
@@ -47,7 +44,7 @@ uses:
   - urn:ngm:class:machine-learning
   - urn:ngm:class:graph-analytics
 standardizedBy:
-  - urn:ngm:class:financial-action-task-force
+  - urn:ngm:class:fatf
   - urn:ngm:class:basel-committee-on-banking-supervision
 partOf:
   - urn:ngm:class:financial-crime-detection
@@ -55,13 +52,13 @@ relatedTo:
   - urn:ngm:class:blockchain-compliance
   - urn:ngm:class:counter-terrorist-financing
   - urn:ngm:class:financial-crime-detection
-  - urn:ngm:class:regtech
+  - urn:ngm:class:regulatory-technology
   - urn:ngm:class:financial-regulation
   - urn:ngm:class:explainability
   - urn:ngm:class:data-governance
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Anti-Money Laundering
 
-Anti-Money Laundering (AML) encompasses the legislative frameworks, regulatory obligations, and operational procedures that financial institutions and other regulated entities must implement to detect, prevent, and report the concealment and integration of proceeds from criminal activity. AML programmes are built around customer due diligence (CDD), enhanced due diligence (EDD) for high-risk relationships, continuous transaction monitoring, suspicious activity reporting (SAR), and sanctions screening against watch-lists maintained by bodies such as OFAC, the EU, and the UN. International standards are promulgated by the Financial Action Task Force (FATF) through its Forty Recommendations and transposed into national law by member jurisdictions, covering banks, virtual asset service providers (VASPs), lawyers, accountants, and real-estate agents. Modern AML increasingly relies on machine learning, graph analytics, and RegTech automation to surface complex layering schemes that evade traditional rule-based systems.
+Anti-money laundering (AML) is the body of law, regulation and operating practice that obliges banks, payment firms and other designated businesses to identify their customers, watch for and report transactions that may disguise the proceeds of crime, and keep records for investigators. It is set internationally by the Financial Action Task Force and implemented through national statutes and supervisors. In practice it combines customer due diligence, monitoring, reporting and sanctions controls, increasingly supported by data analytics.

@@ -4,7 +4,7 @@ type: Class
 title: Encoder-Decoder
 resource: urn:ngm:class:encoder-decoder
 domain: machine-learning
-description: The encoder-decoder is a neural network architecture pattern in which an encoder maps a variable-length input into an intermediate representation and a decoder generates a variable-length output conditioned on that representation. It underpins sequence-to-sequence learning for machine translation, speech recognition, and speech synthesis, and appears in both recurrent and transformer instantiation
+description: "An encoder-decoder is a neural network architecture made of two cooperating halves: an encoder that reads an input of arbitrary length and converts it into an internal representation, and a decoder that generates an output of a different, also arbitrary, length from that representation. It suits tasks where input and output differ in length or modality, such as translation, speech recognition, sum"
 maturity: mature
 quality: 0.8
 is-a:
@@ -21,12 +21,12 @@ requires:
   - urn:ngm:class:backpropagation
 enables:
   - urn:ngm:class:machine-translation
-  - urn:ngm:class:speech-recognition
+  - urn:ngm:class:automatic-speech-recognition
   - urn:ngm:class:natural-language-processing
   - urn:ngm:class:text-summarisation
   - urn:ngm:class:image-captioning
 implements:
-  - urn:ngm:class:transformer
+  - urn:ngm:class:transformer-architecture
   - urn:ngm:class:large-language-model
 contrastsWith:
   - urn:ngm:class:decoder-only-architecture
@@ -42,14 +42,14 @@ partOf:
   - urn:ngm:class:acoustic-model
   - urn:ngm:class:deep-learning
 relatedTo:
-  - urn:ngm:class:transformer
+  - urn:ngm:class:transformer-architecture
   - urn:ngm:class:recurrent-neural-network
   - urn:ngm:class:bert
   - urn:ngm:class:t5-model
   - urn:ngm:class:bart
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:lcr-swarm/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T21:00:00Z"}
 ---
 
 # Encoder-Decoder
 
-The encoder-decoder is a neural network architecture pattern in which an encoder maps a variable-length input into an intermediate representation and a decoder generates a variable-length output conditioned on that representation. It underpins sequence-to-sequence learning for machine translation, speech recognition, and speech synthesis, and appears in both recurrent and transformer instantiations, usually augmented with an attention mechanism so the decoder can consult the full encoded input at every generation step rather than a single fixed-size vector.
+An encoder-decoder is a neural network architecture made of two cooperating halves: an encoder that reads an input of arbitrary length and converts it into an internal representation, and a decoder that generates an output of a different, also arbitrary, length from that representation. It suits tasks where input and output differ in length or modality, such as translation, speech recognition, summarisation and image-to-text generation, and exists in recurrent, convolutional and transformer forms.

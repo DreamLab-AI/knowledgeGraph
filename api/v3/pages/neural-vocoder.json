@@ -36,10 +36,6 @@
       {
         "id": "urn:ngm:class:audio-generation",
         "label": "Audio Generation"
-      },
-      {
-        "id": "urn:ngm:class:speech-synthesis",
-        "label": "Speech Synthesis"
       }
     ],
     "dependsOn": [],
@@ -147,6 +143,10 @@
     ],
     "enables": [
       {
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
+      },
+      {
         "id": "urn:ngm:class:computer-vision",
         "label": "Computer Vision"
       },
@@ -161,10 +161,6 @@
       {
         "id": "urn:ngm:class:pattern-recognition",
         "label": "Pattern Recognition"
-      },
-      {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
       },
       {
         "id": "urn:ngm:class:fine-tuning",
@@ -261,8 +257,8 @@
         "label": "Recurrent Neural Network"
       },
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
         "id": "urn:ngm:class:attention-mechanism",
@@ -304,6 +300,10 @@
     {
       "slug": "audio-generation",
       "label": "Audio Generation"
+    },
+    {
+      "slug": "mel-spectrogram",
+      "label": "Mel-Spectrogram"
     },
     {
       "slug": "speech-and-voice",

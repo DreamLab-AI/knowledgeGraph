@@ -4,7 +4,7 @@ type: Class
 title: Model Card
 resource: urn:ngm:class:ai-model-card
 domain: artificial-intelligence
-description: A structured documentation format that describes an AI Model's purpose, Performance Metrics, limitations, ical Considerations, and appropriate Use Case|use cases to promote Transparency and Responsible AI Deployment|responsible deployment.
+description: A model card is a short, structured document that accompanies a trained machine-learning model and states what the model is for, how it was built and evaluated, how it performs for different groups and conditions, and where it should not be used. Introduced by researchers at Google in 2018 and 2019, it is now a routine disclosure format on model hubs, and a component of the documentation that regu
 maturity: established
 quality: 0.93
 is-a:
@@ -22,7 +22,6 @@ hasPart:
   - urn:ngm:class:limitations-section
   - urn:ngm:class:ethical-considerations
   - urn:ngm:class:use-case-descriptions
-  - urn:ngm:class:training-data
   - urn:ngm:class:bias-analysis
   - urn:ngm:class:security-considerations
   - urn:ngm:class:safety-testing-results
@@ -30,7 +29,6 @@ hasPart:
   - urn:ngm:class:fairness
   - urn:ngm:class:training-data-documentation
   - urn:ngm:class:intended-use-statement
-  - urn:ngm:class:fairness
 requires:
   - urn:ngm:class:model-evaluation-results
   - urn:ngm:class:performance-benchmarks
@@ -38,16 +36,14 @@ requires:
   - urn:ngm:class:demographic-performance-analysis
   - urn:ngm:class:safety-testing-results
   - urn:ngm:class:red-teaming
-  - urn:ngm:class:ai-safety-evaluation
+  - urn:ngm:class:safety-evaluation
   - urn:ngm:class:transparency
-  - urn:ngm:class:model-evaluation
-  - urn:ngm:class:metadata
   - urn:ngm:class:model-evaluation
   - urn:ngm:class:metadata
 enables:
   - urn:ngm:class:ai-accountability
   - urn:ngm:class:informed-decision-making
-  - urn:ngm:class:responsible-ai-deployment
+  - urn:ngm:class:responsible-deployment
   - urn:ngm:class:third-party-auditing
   - urn:ngm:class:model-transparency
   - urn:ngm:class:regulatory-compliance
@@ -65,6 +61,8 @@ dependsOn:
   - urn:ngm:class:industry-best-practices
   - urn:ngm:class:data-provenance
   - urn:ngm:class:explainability
+implements:
+  - urn:ngm:class:oecd-ai-principles
 contrastsWith:
   - urn:ngm:class:ai-impact-assessment
   - urn:ngm:class:datasheets-for-datasets
@@ -97,7 +95,6 @@ partOf:
   - urn:ngm:class:compliance-documentation
   - urn:ngm:class:ai-documentation-standards
   - urn:ngm:class:model-governance
-  - urn:ngm:class:ai-documentation
 relatedTo:
   - urn:ngm:class:eu-ai-act
   - urn:ngm:class:iso-iec-42001
@@ -111,9 +108,9 @@ relatedTo:
   - urn:ngm:class:explainability
   - urn:ngm:class:data-governance
   - urn:ngm:class:model-registry
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Model Card
 
-A structured documentation format that describes an AI Model's purpose, Performance Metrics, limitations, ical Considerations, and appropriate Use Case|use cases to promote Transparency and Responsible AI Deployment|responsible deployment.
+A model card is a short, structured document that accompanies a trained machine-learning model and states what the model is for, how it was built and evaluated, how it performs for different groups and conditions, and where it should not be used. Introduced by researchers at Google in 2018 and 2019, it is now a routine disclosure format on model hubs, and a component of the documentation that regulators expect from providers of general-purpose AI.

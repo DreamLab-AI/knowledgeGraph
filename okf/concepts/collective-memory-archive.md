@@ -10,7 +10,7 @@ quality: 0.35
 is-a:
   - urn:ngm:class:sc-content-and-assets
 hasPart:
-  - urn:ngm:class:access-control-system
+  - urn:ngm:class:access-control
   - urn:ngm:class:memory-records
   - urn:ngm:class:temporal-index
   - urn:ngm:class:community-contributions

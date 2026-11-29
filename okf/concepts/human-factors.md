@@ -16,7 +16,6 @@ hasPart:
   - urn:ngm:class:ergonomics
   - urn:ngm:class:safety-assessment
   - urn:ngm:class:usability-testing
-  - urn:ngm:class:cognitive-load-metric
   - urn:ngm:class:trust-calibration
 requires:
   - urn:ngm:class:interface-design
@@ -27,7 +26,6 @@ enables:
   - urn:ngm:class:collaboration
   - urn:ngm:class:intuitive-control
   - urn:ngm:class:operator-safety
-  - urn:ngm:class:collaboration
   - urn:ngm:class:user-acceptance
 dependsOn:
   - urn:ngm:class:cognitive-science

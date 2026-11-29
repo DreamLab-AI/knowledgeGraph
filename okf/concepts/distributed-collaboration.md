@@ -26,18 +26,17 @@ enables:
 dependsOn:
   - urn:ngm:class:consensus-algorithm
   - urn:ngm:class:latency-management-protocol
-  - urn:ngm:class:latency-management-protocol
 contrastsWith:
   - urn:ngm:class:co-located-collaboration
   - urn:ngm:class:centralised-workflow
 bridgesTo:
   - urn:ngm:class:spatial-computing
   - urn:ngm:class:decentralised-autonomous-organisation
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:ai-assisted-collaboration
 uses:
   - urn:ngm:class:version-control
-  - urn:ngm:class:conflict-free-replicated-data-type
+  - urn:ngm:class:crdt
   - urn:ngm:class:operational-transformation
   - urn:ngm:class:real-time-messaging
   - urn:ngm:class:end-to-end-encryption

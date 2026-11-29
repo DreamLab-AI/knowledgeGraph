@@ -16,7 +16,7 @@ requires:
   - urn:ngm:class:digital-signal-processor
   - urn:ngm:class:signal-processing
 enables:
-  - urn:ngm:class:speech-recognition
+  - urn:ngm:class:automatic-speech-recognition
   - urn:ngm:class:spatial-audio
 uses:
   - urn:ngm:class:digital-signal-processing

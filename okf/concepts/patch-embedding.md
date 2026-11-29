@@ -16,7 +16,7 @@ hasPart:
   - urn:ngm:class:classification-token
 requires:
   - urn:ngm:class:self-attention
-  - urn:ngm:class:transformer
+  - urn:ngm:class:transformer-architecture
 enables:
   - urn:ngm:class:image-classification
   - urn:ngm:class:object-detection

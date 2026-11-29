@@ -4,7 +4,7 @@ type: Class
 title: Domain Adaptation
 resource: urn:ngm:class:domain-adaptation
 domain: machine-learning
-description: "Domain adaptation is a sub-field of transfer learning that addresses the domain shift problem: a model trained on a labelled source distribution degrades when applied to a target distribution whose marginal or conditional statistics differ. Methods fall into feature-alignment approaches (learning domain-invariant representations via adversarial training, maximum mean discrepancy minimisation, or o"
+description: Domain adaptation is the branch of [[Transfer Learning]] concerned with keeping a model accurate when the data it meets in deployment (the target domain) is distributed differently from the data it was trained on (the source domain). Methods align source and target representations, re-weight source examples, exploit unlabelled target data through pseudo-labels, or adjust a pretrained model with fe
 maturity: established
 quality: 0
 is-a:
@@ -23,8 +23,6 @@ hasPart:
   - urn:ngm:class:pseudo-labelling
 requires:
   - urn:ngm:class:training-data
-  - urn:ngm:class:source-domain
-  - urn:ngm:class:target-domain
   - urn:ngm:class:representation-learning
   - urn:ngm:class:pretraining
 enables:
@@ -100,9 +98,9 @@ relatedTo:
   - urn:ngm:class:foundation-model
   - urn:ngm:class:federated-learning
   - urn:ngm:class:continual-learning
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T23:30:00Z"}
 ---
 
 # Domain Adaptation
 
-Domain adaptation is a sub-field of transfer learning that addresses the domain shift problem: a model trained on a labelled source distribution degrades when applied to a target distribution whose marginal or conditional statistics differ. Methods fall into feature-alignment approaches (learning domain-invariant representations via adversarial training, maximum mean discrepancy minimisation, or optimal transport), instance re-weighting schemes that correct for covariate shift, and self-training or pseudo-labelling strategies that exploit unlabelled target data. It spans unsupervised, semi-supervised, and multi-source settings and underpins practical deployment of models in NLP, computer vision, speech recognition, and scientific computing wherever labelled target data is scarce or costly.
+Domain adaptation is the branch of [[Transfer Learning]] concerned with keeping a model accurate when the data it meets in deployment (the target domain) is distributed differently from the data it was trained on (the source domain). Methods align source and target representations, re-weight source examples, exploit unlabelled target data through pseudo-labels, or adjust a pretrained model with few parameters. The task is usually the same in both domains; only the data distribution changes.

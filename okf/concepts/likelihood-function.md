@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Likelihood Function
 resource: urn:ngm:class:likelihood-function
-domain: ai
+domain: artificial-intelligence
 description: A likelihood function expresses the probability of observed data as a function of the parameters of a statistical model, treating the data as fixed and the parameters as variable. It is the central object in maximum-likelihood estimation and Bayesian inference, where it weights how well candidate parameter values explain the evidence. In sequential filtering it scores how consistent each hypothesi
 maturity: established
 quality: 0.72

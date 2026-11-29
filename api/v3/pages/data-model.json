@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A data model is an abstract specification of how data elements are structured, related and constrained within a domain or system. It defines entities, attributes, relationships and integrity rules at conceptual, logical or physical levels of abstraction. Data models are prerequisites for metadata standards and for designing storage, exchange and querying of data.",
+  "definition": "A data model is an abstract specification of how the data in a domain or system is structured, related and constrained, expressed through entities, attributes, relationships and integrity rules. It can be written at conceptual, logical or physical levels of abstraction, and it fixes the rules by which data is stored, validated, exchanged and queried.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:data-management",
@@ -28,13 +28,36 @@
   "relationships": {
     "hasPart": [],
     "requires": [],
-    "enables": [],
+    "enables": [
+      {
+        "id": "urn:ngm:class:data-interoperability",
+        "label": "Data Interoperability"
+      },
+      {
+        "id": "urn:ngm:class:data-integrity",
+        "label": "Data Integrity"
+      }
+    ],
     "dependsOn": [],
     "implements": [],
     "contrastsWith": [],
-    "bridgesTo": [],
+    "bridgesTo": [
+      {
+        "id": "urn:ngm:class:ontology",
+        "label": "Ontology"
+      }
+    ],
     "uses": [],
-    "supports": [],
+    "supports": [
+      {
+        "id": "urn:ngm:class:data-architecture",
+        "label": "Data Architecture"
+      },
+      {
+        "id": "urn:ngm:class:master-data-management",
+        "label": "Master Data Management"
+      }
+    ],
     "standardizedBy": [],
     "partOf": [],
     "relatedTo": [
@@ -43,8 +66,32 @@
         "label": "Metadata Standard"
       },
       {
-        "id": "urn:ngm:class:data-management",
-        "label": "Data Management"
+        "id": "urn:ngm:class:data-schema",
+        "label": "Data Schema"
+      },
+      {
+        "id": "urn:ngm:class:database-schema",
+        "label": "Database Schema"
+      },
+      {
+        "id": "urn:ngm:class:relational-database",
+        "label": "Relational Database"
+      },
+      {
+        "id": "urn:ngm:class:knowledge-graph",
+        "label": "Knowledge Graph"
+      },
+      {
+        "id": "urn:ngm:class:schema-evolution",
+        "label": "Schema Evolution"
+      },
+      {
+        "id": "urn:ngm:class:digital-twin-framework",
+        "label": "Digital Twin Framework"
+      },
+      {
+        "id": "urn:ngm:class:service-layer",
+        "label": "Service Layer"
       }
     ]
   },
@@ -174,8 +221,8 @@
         "label": "Distributed Collaboration"
       },
       {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
       }
     ],
     "contrastsWith": [
@@ -222,6 +269,12 @@
         "label": "Digital Twin"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:ai-infrastructure",
@@ -262,8 +315,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -308,6 +361,10 @@
       "label": "Database Schema"
     },
     {
+      "slug": "ieee-ltsc",
+      "label": "IEEE LTSC"
+    },
+    {
       "slug": "metadata-standard",
       "label": "Metadata Standard"
     }
@@ -316,5 +373,32 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "wikipedia-data-model",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Data_model"
+    },
+    {
+      "id": "wikipedia-ansi-sparc",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/ANSI-SPARC_Architecture"
+    },
+    {
+      "id": "ciopages-data-model-types",
+      "rel": "reference",
+      "resource": "https://www.ciopages.com/articles/understanding-different-types-of-data-models"
+    },
+    {
+      "id": "w3c-rdf11-concepts",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/rdf-concepts/"
+    },
+    {
+      "id": "kgnavigator-pg-vs-rdf",
+      "rel": "reference",
+      "resource": "https://www.knowledgegraphnavigator.com/concepts/property-graph-vs-rdf/"
+    }
+  ]
 }

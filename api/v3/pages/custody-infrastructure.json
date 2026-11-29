@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Custody infrastructure refers to the integrated technological, operational, and regulatory systems that enable the secure holding, management, and transfer of digital assets on behalf of third parties. It encompasses hardware security modules (HSMs), multi-signature and multi-party computation (MPC) key management schemes, cold and warm storage tiers, policy engines, and compliance workflows that satisfy fiduciary and regulatory obligations. As the institutional-grade equivalent of a traditional custodian bank applied to blockchain-native assets, custody infrastructure underpins every regulated digital asset vehicle\u2014from spot ETFs to tokenised real-world assets. Its design must simultaneously satisfy cryptographic security requirements, operational resilience, regulatory auditability, and the settlement latency demands of professional financial markets.",
+  "definition": "Custody infrastructure is the combined technology, operational procedure and regulatory framework that lets a licensed third party hold and move digital assets on behalf of clients. It centres on generating, storing and using private keys under controls such as hardware security modules, multi-party authorisation, tiered storage, policy enforcement and audit logging, so that no single person or system can move client assets and regulators can verify safekeeping.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:custody",
@@ -64,12 +64,12 @@
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:institutional-digital-asset-custody",
-        "label": "Institutional Digital Asset Custody"
+        "id": "urn:ngm:class:institutional-custody",
+        "label": "Institutional Custody"
       },
       {
-        "id": "urn:ngm:class:tokenised-real-world-assets",
-        "label": "Tokenised Real World Assets"
+        "id": "urn:ngm:class:real-world-asset",
+        "label": "Real World Asset"
       },
       {
         "id": "urn:ngm:class:digital-asset-etf",
@@ -92,10 +92,6 @@
       {
         "id": "urn:ngm:class:traditional-securities-custody",
         "label": "Traditional Securities Custody"
-      },
-      {
-        "id": "urn:ngm:class:key-management",
-        "label": "Distributed Key Management"
       },
       {
         "id": "urn:ngm:class:key-management",
@@ -128,11 +124,7 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:mi-ca-regulation",
-        "label": "MiCA Regulation"
-      },
-      {
-        "id": "urn:ngm:class:mi-ca-regulation",
+        "id": "urn:ngm:class:mi-ca",
         "label": "MiCA Regulation"
       },
       {
@@ -230,6 +222,10 @@
         "label": "Wallet"
       },
       {
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
+      },
+      {
         "id": "urn:ngm:class:cryptographic-hash-function",
         "label": "Cryptographic Hash Function"
       },
@@ -238,8 +234,8 @@
         "label": "Distributed Consensus"
       },
       {
-        "id": "urn:ngm:class:peer-to-peer-network",
-        "label": "Peer-to-Peer Network"
+        "id": "urn:ngm:class:immutability",
+        "label": "Immutability"
       }
     ],
     "enables": [
@@ -256,8 +252,16 @@
         "label": "Transaction Signing"
       },
       {
+        "id": "urn:ngm:class:blockchain-provenance",
+        "label": "Blockchain Provenance"
+      },
+      {
         "id": "urn:ngm:class:cryptocurrency",
         "label": "Cryptocurrency"
+      },
+      {
+        "id": "urn:ngm:class:decentralised-autonomous-organisation",
+        "label": "Decentralised Autonomous Organisation"
       },
       {
         "id": "urn:ngm:class:decentralised-finance",
@@ -266,14 +270,6 @@
       {
         "id": "urn:ngm:class:digital-asset",
         "label": "Digital Asset"
-      },
-      {
-        "id": "urn:ngm:class:supply-chain-transparency",
-        "label": "Supply Chain Transparency"
-      },
-      {
-        "id": "urn:ngm:class:token-economics",
-        "label": "Token Economics"
       }
     ],
     "dependsOn": [
@@ -282,8 +278,8 @@
         "label": "Access Control"
       },
       {
-        "id": "urn:ngm:class:cryptographic-key-pair",
-        "label": "Cryptographic Key Pair"
+        "id": "urn:ngm:class:key-pair",
+        "label": "Key Pair"
       }
     ],
     "contrastsWith": [
@@ -294,6 +290,14 @@
       {
         "id": "urn:ngm:class:non-custodial-wallet",
         "label": "Non-Custodial Wallet"
+      },
+      {
+        "id": "urn:ngm:class:centralised-database",
+        "label": "Centralised Database"
+      },
+      {
+        "id": "urn:ngm:class:traditional-financial-system",
+        "label": "Traditional Financial System"
       }
     ],
     "bridgesTo": [
@@ -318,22 +322,52 @@
         "label": "Self-Custody"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:ai-energy-optimisation",
         "label": "AI Energy Optimisation"
       },
       {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
+        "id": "urn:ngm:class:digital-identity",
+        "label": "Digital Identity"
       }
     ],
     "uses": [
       {
         "id": "urn:ngm:class:blockchain-transaction",
         "label": "Blockchain Transaction"
+      },
+      {
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
+      },
+      {
+        "id": "urn:ngm:class:cryptographic-hash",
+        "label": "Cryptographic Hash"
+      },
+      {
+        "id": "urn:ngm:class:digital-signature",
+        "label": "Digital Signature"
+      },
+      {
+        "id": "urn:ngm:class:merkle-tree",
+        "label": "Merkle Tree"
+      },
+      {
+        "id": "urn:ngm:class:peer-to-peer-network",
+        "label": "Peer-to-Peer Network"
+      },
+      {
+        "id": "urn:ngm:class:public-key-cryptography",
+        "label": "Public Key Cryptography"
+      }
+    ],
+    "standardizedBy": [
+      {
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
       }
     ],
     "partOf": [
@@ -370,6 +404,10 @@
       {
         "id": "urn:ngm:class:erc-721",
         "label": "ERC-721"
+      },
+      {
+        "id": "urn:ngm:class:bitcoin",
+        "label": "Bitcoin"
       }
     ]
   },
@@ -400,5 +438,92 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://csrc.nist.gov/projects/cryptographic-module-validation-program"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://csrc.nist.gov/pubs/ir/8214/c/final"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://www.fatf-gafi.org/en/publications/Fatfrecommendations/Fatf-recommendations.html"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.occ.treas.gov/topics/charters-and-licensing/interpretations-and-decisions/interpretations/jul-2020/int1170.pdf"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.occ.gov/news-issuances/news-releases/2021/nr-occ-2021-6.html"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.sec.gov/newsroom/speeches-statements/gensler-statement-spot-bitcoin-011023"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.sec.gov/rules-regulations/staff-guidance/staff-accounting-bulletins/staff-accounting-bulletin-122"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.sec.gov/rules-regulations/no-action-interpretive-exemptive-letters/division-investment-management-staff-no-action-interpretive-letters/simpsonthacherbartlett093025"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.occ.gov/news-issuances/news-releases/2025/nr-occ-2025-125.html"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.occ.gov/topics/charters-and-licensing/interpretations-and-decisions/2026/cd1385.pdf"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://www.congress.gov/bill/119th-congress/senate-bill/1582/text"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-50.html"
+    },
+    {
+      "id": "13",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2023/1114/oj"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.esma.europa.eu/sites/default/files/2026-04/ESMA75-113276571-1679_Statement_on_the_end_of_transitional_periods_under_MiCA.pdf"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.esma.europa.eu/sites/default/files/2026-06/ESMA75-113276571-1710_Public_Statement_MiCA_transitional_period_ends.pdf"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.bleepingcomputer.com/news/security/fbi-confirms-lazarus-hackers-were-behind-15b-bybit-crypto-heist/"
+    },
+    {
+      "id": "17",
+      "rel": "standard",
+      "resource": "https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8547.pdf"
+    }
+  ]
 }

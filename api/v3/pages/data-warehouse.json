@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A data warehouse is a centralised analytical repository that integrates cleansed, structured data from multiple operational sources into a subject-oriented, historical model optimised for querying and reporting. It supports business intelligence through schemas such as star and snowflake and columnar storage for fast aggregation. It is a core data-engineering asset enabling consistent enterprise analytics.",
+  "definition": "A data warehouse is a centralised analytical repository that integrates data from many operational sources into a subject-oriented, time-variant and largely non-volatile store, kept apart from transaction systems so that it can support reporting, analysis and management decisions. It is usually modelled dimensionally or in normalised form and queried with SQL, typically over columnar storage.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:data-management",
@@ -129,6 +129,18 @@
       {
         "id": "urn:ngm:class:lakehouse-architecture",
         "label": "Data Lakehouse"
+      },
+      {
+        "id": "urn:ngm:class:data-integration",
+        "label": "Data Integration"
+      },
+      {
+        "id": "urn:ngm:class:transaction-processing",
+        "label": "Transaction Processing"
+      },
+      {
+        "id": "urn:ngm:class:relational-database",
+        "label": "Relational Database"
       }
     ]
   },
@@ -258,8 +270,8 @@
         "label": "Distributed Collaboration"
       },
       {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
       }
     ],
     "contrastsWith": [
@@ -306,6 +318,12 @@
         "label": "Digital Twin"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:ai-infrastructure",
@@ -346,8 +364,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -388,6 +406,10 @@
   "wikilinks": [],
   "backlinks": [
     {
+      "slug": "apache-airflow",
+      "label": "Apache Airflow"
+    },
+    {
       "slug": "data-engineering",
       "label": "Data Engineering"
     },
@@ -404,5 +426,47 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "springer-dw",
+      "rel": "reference",
+      "resource": "https://link.springer.com/rwe/10.1007/978-1-4614-8265-9_882"
+    },
+    {
+      "id": "nus-dw",
+      "rel": "reference",
+      "resource": "https://www.comp.nus.edu.sg/~lingtw/cs4221/dw.pdf"
+    },
+    {
+      "id": "oracle-dw-concepts",
+      "rel": "reference",
+      "resource": "https://docs.oracle.com/cd/B28359_01/server.111/b28313/concept.htm"
+    },
+    {
+      "id": "keboola-kimball-inmon",
+      "rel": "reference",
+      "resource": "https://www.keboola.com/blog/kimball-vs-inmon"
+    },
+    {
+      "id": "kimball-techniques",
+      "rel": "reference",
+      "resource": "https://www.kimballgroup.com/wp-content/uploads/2013/08/2013.09-Kimball-Dimensional-Modeling-Techniques1.pdf"
+    },
+    {
+      "id": "kimball-bus",
+      "rel": "reference",
+      "resource": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/kimball-data-warehouse-bus-architecture/"
+    },
+    {
+      "id": "dbt-cloud-dw",
+      "rel": "reference",
+      "resource": "https://www.getdbt.com/discover/understanding-cloud-data-warehouses"
+    },
+    {
+      "id": "clickhouse-cdw",
+      "rel": "reference",
+      "resource": "https://clickhouse.com/resources/engineering/top-5-cloud-data-warehouses"
+    }
+  ]
 }

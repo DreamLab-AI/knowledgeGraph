@@ -85,10 +85,6 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:earth-observation-processing",
-        "label": "Earth Observation Processing"
-      },
-      {
         "id": "urn:ngm:class:observation-provenance",
         "label": "Observation Provenance"
       },

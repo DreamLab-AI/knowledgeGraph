@@ -224,8 +224,8 @@
         "label": "Immersive Experience"
       },
       {
-        "id": "urn:ngm:class:virtual-reality-vr",
-        "label": "Virtual Reality (VR)"
+        "id": "urn:ngm:class:virtual-reality",
+        "label": "Virtual Reality"
       },
       {
         "id": "urn:ngm:class:3-d-animation",
@@ -360,12 +360,12 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:game-engine",
-        "label": "Game Engine"
+        "id": "urn:ngm:class:3-d-gaussian-splatting",
+        "label": "3D Gaussian Splatting"
       },
       {
-        "id": "urn:ngm:class:gaussian-splatting",
-        "label": "Gaussian Splatting"
+        "id": "urn:ngm:class:game-engine",
+        "label": "Game Engine"
       },
       {
         "id": "urn:ngm:class:ray-tracing",

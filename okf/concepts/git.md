@@ -21,7 +21,7 @@ enables:
   - urn:ngm:class:code-review
   - urn:ngm:class:software-development
 dependsOn:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:cryptographic-hash-function
 implements:
   - urn:ngm:class:directed-acyclic-graph

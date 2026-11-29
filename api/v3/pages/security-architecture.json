@@ -113,16 +113,16 @@
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:intrusion-detection-system",
-        "label": "Intrusion Detection System"
+        "id": "urn:ngm:class:intrusion-detection",
+        "label": "Intrusion Detection"
       },
       {
         "id": "urn:ngm:class:firewall",
         "label": "Firewall"
       },
       {
-        "id": "urn:ngm:class:security-information-and-event-management",
-        "label": "Security Information and Event Management"
+        "id": "urn:ngm:class:siem",
+        "label": "SIEM"
       }
     ],
     "supports": [
@@ -267,8 +267,8 @@
         "label": "Container Orchestration"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:edge-computing",
@@ -527,8 +527,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -559,8 +559,8 @@
         "label": "Kubernetes"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:model-architecture",
@@ -596,8 +596,12 @@
       "label": "Cryptographic Key Management"
     },
     {
-      "slug": "identity-management-system",
-      "label": "Identity Management System"
+      "slug": "identity-management",
+      "label": "Identity Management"
+    },
+    {
+      "slug": "sandboxing",
+      "label": "Sandboxing"
     },
     {
       "slug": "threat-surface-map",
@@ -608,12 +612,8 @@
       "label": "Trust Architecture"
     },
     {
-      "slug": "zero-trust",
-      "label": "Zero Trust"
-    },
-    {
-      "slug": "zero-trust-architecture-zta",
-      "label": "Zero-Trust Architecture (ZTA)"
+      "slug": "zero-trust-architecture",
+      "label": "zero trust architecture"
     }
   ],
   "reviewBinding": {

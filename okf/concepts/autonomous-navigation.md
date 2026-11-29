@@ -13,7 +13,7 @@ hasPart:
   - urn:ngm:class:localisation
   - urn:ngm:class:obstacle-avoidance
 requires:
-  - urn:ngm:class:slam
+  - urn:ngm:class:simultaneous-localisation-and-mapping
   - urn:ngm:class:sensor-fusion
   - urn:ngm:class:odometry
   - urn:ngm:class:perception
@@ -28,7 +28,6 @@ dependsOn:
 implements:
   - urn:ngm:class:a-star-algorithm
   - urn:ngm:class:pid-controller
-  - urn:ngm:class:a-star-algorithm
 contrastsWith:
   - urn:ngm:class:teleoperation
 bridgesTo:

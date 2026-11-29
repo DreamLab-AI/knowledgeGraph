@@ -50,8 +50,8 @@
         "label": "Token-Weighted Voting"
       },
       {
-        "id": "urn:ngm:class:quorum-mechanism",
-        "label": "Quorum Mechanism"
+        "id": "urn:ngm:class:quorum",
+        "label": "Quorum"
       },
       {
         "id": "urn:ngm:class:stakeholder-participation",
@@ -175,9 +175,9 @@
       "slug": "common-pool-resources"
     },
     {
-      "id": "urn:ngm:class:distributed-systems",
-      "label": "Distributed Systems",
-      "slug": "distributed-systems"
+      "id": "urn:ngm:class:distributed-system",
+      "label": "Distributed System",
+      "slug": "distributed-system"
     },
     {
       "id": "urn:ngm:class:governance",
@@ -205,14 +205,14 @@
       "slug": "coordination-mechanisms"
     },
     {
-      "id": "urn:ngm:class:digital-infrastructure",
-      "label": "Digital Infrastructure",
-      "slug": "digital-infrastructure"
-    },
-    {
       "id": "urn:ngm:class:economics",
       "label": "Economics",
       "slug": "economics"
+    },
+    {
+      "id": "urn:ngm:class:infra-computing-and-cloud",
+      "label": "Computing and Cloud",
+      "slug": "infra-computing-and-cloud"
     },
     {
       "id": "urn:ngm:class:infra-legal-and-regulatory",
@@ -253,11 +253,6 @@
       "id": "urn:ngm:class:information-theory",
       "label": "Information Theory",
       "slug": "information-theory"
-    },
-    {
-      "id": "urn:ngm:class:infra-computing-and-cloud",
-      "label": "Computing and Cloud",
-      "slug": "infra-computing-and-cloud"
     },
     {
       "id": "urn:ngm:class:infrastructure",
@@ -345,28 +340,28 @@
         "label": "Consensus Mechanism"
       },
       {
-        "id": "urn:ngm:class:cryptographic-proofs",
-        "label": "Cryptographic Proofs"
+        "id": "urn:ngm:class:cryptographic-proof",
+        "label": "Cryptographic Proof"
       },
       {
-        "id": "urn:ngm:class:identity-systems",
-        "label": "Identity Systems"
+        "id": "urn:ngm:class:identity-system",
+        "label": "Identity System"
       },
       {
         "id": "urn:ngm:class:smart-contract",
         "label": "Smart Contract"
       },
       {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
-      },
-      {
         "id": "urn:ngm:class:sybil-resistance",
         "label": "Sybil Resistance"
       },
       {
-        "id": "urn:ngm:class:token-economics",
-        "label": "Token Economics"
+        "id": "urn:ngm:class:tokenomics",
+        "label": "Tokenomics"
+      },
+      {
+        "id": "urn:ngm:class:transparency",
+        "label": "Transparency"
       }
     ],
     "enables": [
@@ -405,12 +400,20 @@
     ],
     "dependsOn": [
       {
+        "id": "urn:ngm:class:blockchain-consensus",
+        "label": "Blockchain Consensus"
+      },
+      {
         "id": "urn:ngm:class:identity-verification",
         "label": "Identity Verification"
       },
       {
         "id": "urn:ngm:class:token",
         "label": "Token"
+      },
+      {
+        "id": "urn:ngm:class:token-standard",
+        "label": "Token Standard"
       },
       {
         "id": "urn:ngm:class:information-asymmetry",
@@ -427,14 +430,6 @@
       {
         "id": "urn:ngm:class:transaction-costs",
         "label": "Transaction Costs"
-      },
-      {
-        "id": "urn:ngm:class:communication-protocol",
-        "label": "Communication Protocol"
-      },
-      {
-        "id": "urn:ngm:class:distributed-ledger",
-        "label": "Distributed Ledger"
       }
     ],
     "implements": [
@@ -467,8 +462,8 @@
         "label": "Token-Weighted Voting"
       },
       {
-        "id": "urn:ngm:class:cap-theorem",
-        "label": "CAP Theorem"
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
       }
     ],
     "contrastsWith": [
@@ -501,8 +496,8 @@
         "label": "Centralised Computing"
       },
       {
-        "id": "urn:ngm:class:monolithic-architecture",
-        "label": "Monolithic Architecture"
+        "id": "urn:ngm:class:centralised-system",
+        "label": "Centralised System"
       }
     ],
     "bridgesTo": [
@@ -519,8 +514,8 @@
         "label": "Decentralised Autonomous Organisation"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:distributed-collaboration",
@@ -535,8 +530,8 @@
         "label": "Blockchain"
       },
       {
-        "id": "urn:ngm:class:decentralised-governance",
-        "label": "Decentralised Governance"
+        "id": "urn:ngm:class:blockchain-network",
+        "label": "Blockchain Network"
       }
     ],
     "uses": [
@@ -545,12 +540,12 @@
         "label": "Discourse Forums"
       },
       {
-        "id": "urn:ngm:class:erc-20-tokens",
-        "label": "ERC-20 Tokens"
+        "id": "urn:ngm:class:erc-20",
+        "label": "ERC-20"
       },
       {
-        "id": "urn:ngm:class:multisignature-wallets",
-        "label": "Multisignature Wallets"
+        "id": "urn:ngm:class:multi-signature-wallet",
+        "label": "Multi-Signature Wallet"
       },
       {
         "id": "urn:ngm:class:open-zeppelin-governor-contracts",
@@ -583,12 +578,16 @@
         "label": "Open Source Governance"
       },
       {
+        "id": "urn:ngm:class:public-goods-funding",
+        "label": "Public Goods Funding"
+      },
+      {
         "id": "urn:ngm:class:edge-computing",
         "label": "Edge Computing"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:stream-processing",
@@ -601,10 +600,6 @@
       {
         "id": "urn:ngm:class:political-economy",
         "label": "Political Economy"
-      },
-      {
-        "id": "urn:ngm:class:orchestration",
-        "label": "Orchestration"
       }
     ],
     "standardizedBy": [
@@ -629,16 +624,16 @@
         "label": "TOGAF"
       },
       {
-        "id": "urn:ngm:class:cloud-native-computing-foundation",
-        "label": "Cloud Native Computing Foundation"
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
       },
       {
-        "id": "urn:ngm:class:ieee",
-        "label": "IEEE"
+        "id": "urn:ngm:class:bank-for-international-settlements",
+        "label": "Bank for International Settlements"
       },
       {
-        "id": "urn:ngm:class:ietf",
-        "label": "IETF"
+        "id": "urn:ngm:class:bank-of-england",
+        "label": "Bank of England"
       }
     ],
     "partOf": [
@@ -660,10 +655,6 @@
       }
     ],
     "relatedTo": [
-      {
-        "id": "urn:ngm:class:common-pool-resources",
-        "label": "Common Pool Resources"
-      },
       {
         "id": "urn:ngm:class:compound",
         "label": "Compound Finance"
@@ -691,6 +682,10 @@
       {
         "id": "urn:ngm:class:tezos",
         "label": "Tezos"
+      },
+      {
+        "id": "urn:ngm:class:uniswap",
+        "label": "Uniswap"
       }
     ]
   },
@@ -705,6 +700,10 @@
     }
   ],
   "backlinks": [
+    {
+      "slug": "civitai-workflow-sharing",
+      "label": "Civitai Workflow Sharing"
+    },
     {
       "slug": "community-standards",
       "label": "Community Standards"
@@ -732,6 +731,10 @@
     {
       "slug": "governance-model",
       "label": "Governance Model"
+    },
+    {
+      "slug": "online-safety",
+      "label": "Online Safety"
     },
     {
       "slug": "trust-and-safety",

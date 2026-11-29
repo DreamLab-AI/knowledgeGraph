@@ -16,7 +16,7 @@ requires:
   - urn:ngm:class:data-governance
   - urn:ngm:class:verifiable-credentials
 enables:
-  - urn:ngm:class:distributed-ledger-technology-dlt
+  - urn:ngm:class:distributed-ledger
   - urn:ngm:class:edge-computing
 relatedTo:
   - urn:ngm:class:etsi-domain-infrastructure

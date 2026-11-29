@@ -3,12 +3,12 @@ okf_version: "0.2"
 type: Class
 title: AI Agent Coordination
 resource: urn:ngm:class:ai-agent-coordination
-domain: ai
-description: AI Agent Coordination is the set of mechanisms by which multiple autonomous AI agents align their actions, share state, allocate tasks, and resolve conflicts to achieve goals that exceed any single agent's capability. It covers communication protocols, role assignment, consensus, and negotiation, and may be centralized through an orchestrator or fully decentralized. Effective coordination is essen
+domain: artificial-intelligence
+description: AI agent coordination is the set of protocols, architectures and organisational patterns by which several autonomous software agents, increasingly ones built on large language models, divide work, share state, exchange messages and resolve conflicts so that together they achieve goals no single agent could reach alone. It spans classical multi-agent systems research, distributed-computing theory a
 maturity: emerging
 quality: 0.85
 is-a:
-  - urn:ngm:class:ai-agent-system
+  - urn:ngm:class:ai-agent
   - urn:ngm:class:multi-agent-system
   - urn:ngm:class:decentralised-coordination
 hasPart:
@@ -33,9 +33,8 @@ enables:
   - urn:ngm:class:load-balancing
   - urn:ngm:class:knowledge-sharing
   - urn:ngm:class:agentic-system
-  - urn:ngm:class:emergent-behavior
   - urn:ngm:class:dao-governance
-  - urn:ngm:class:ai-agent-system
+  - urn:ngm:class:ai-agent
 dependsOn:
   - urn:ngm:class:large-language-model
   - urn:ngm:class:planning-algorithm
@@ -70,7 +69,6 @@ supports:
   - urn:ngm:class:interoperability
   - urn:ngm:class:responsible-ai
 relatedTo:
-  - urn:ngm:class:decentralised-coordination
   - urn:ngm:class:rgb-and-client-side-validation
   - urn:ngm:class:game-theory
   - urn:ngm:class:dao-governance
@@ -80,9 +78,9 @@ relatedTo:
   - urn:ngm:class:knowledge-sharing
   - urn:ngm:class:reinforcement-learning
   - urn:ngm:class:natural-language-processing
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:09:53Z"}
 ---
 
 # AI Agent Coordination
 
-AI Agent Coordination is the set of mechanisms by which multiple autonomous AI agents align their actions, share state, allocate tasks, and resolve conflicts to achieve goals that exceed any single agent's capability. It covers communication protocols, role assignment, consensus, and negotiation, and may be centralized through an orchestrator or fully decentralized. Effective coordination is essential for multi-agent systems operating over shared resources or distributed ledgers.
+AI agent coordination is the set of protocols, architectures and organisational patterns by which several autonomous software agents, increasingly ones built on large language models, divide work, share state, exchange messages and resolve conflicts so that together they achieve goals no single agent could reach alone. It spans classical multi-agent systems research, distributed-computing theory and the agent protocols and frameworks that emerged after 2022.

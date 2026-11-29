@@ -24,14 +24,13 @@ dependsOn:
 contrastsWith:
   - urn:ngm:class:recurrent-neural-network
 uses:
-  - urn:ngm:class:model-parameters
+  - urn:ngm:class:parameter
 supports:
   - urn:ngm:class:large-language-model
   - urn:ngm:class:vision-transformer
   - urn:ngm:class:time-series-forecasting
 partOf:
   - urn:ngm:class:transformer-architecture
-  - urn:ngm:class:transformer
 relatedTo:
   - urn:ngm:class:word-embedding
   - urn:ngm:class:natural-language-processing

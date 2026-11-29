@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Drug discovery is the multidisciplinary scientific process of identifying and validating novel therapeutic compounds that modulate disease-relevant biological targets, spanning target identification, hit discovery, lead optimisation, and preclinical candidate nomination. The modern discipline applies machine learning, deep learning, graph neural networks, and generative modelling to predict molecular properties such as binding affinity, selectivity, and ADMET profiles \u2014 dramatically accelerating virtual screening and de novo molecular design. Structural biology tools including protein structure prediction (e.g. AlphaFold) underpin structure-based drug design by supplying accurate 3D target models at proteome scale. The field sits at the intersection of cheminformatics, structural biology, computational chemistry, and clinical informatics, with AI methods increasingly embedded throughout the entire development pipeline from target discovery through biomarker identification and patient stratification.",
+  "definition": "Drug discovery is the process of finding and validating chemical or biological agents that modulate a disease-relevant target and can be nominated as candidates for clinical testing. It runs from target identification through hit finding, lead optimisation and preclinical profiling. Since the mid-2010s it has increasingly combined experimental screening with machine learning, structure prediction and physics-based simulation, and the first drugs whose targets or structures were designed computationally are now in late-stage trials or regulatory review.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-application",
@@ -116,16 +116,16 @@
         "label": "Biomarker Discovery"
       },
       {
-        "id": "urn:ngm:class:precision-medicine",
-        "label": "Personalised Medicine"
-      },
-      {
         "id": "urn:ngm:class:retrosynthesis",
         "label": "Retrosynthesis"
       },
       {
         "id": "urn:ngm:class:repurposing",
         "label": "Repurposing"
+      },
+      {
+        "id": "urn:ngm:class:treatment-planning-ai",
+        "label": "Treatment Planning AI"
       }
     ],
     "dependsOn": [
@@ -190,6 +190,10 @@
       {
         "id": "urn:ngm:class:federated-learning",
         "label": "Federated Learning"
+      },
+      {
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
       }
     ],
     "uses": [
@@ -202,8 +206,8 @@
         "label": "Generative Model"
       },
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
         "id": "urn:ngm:class:reinforcement-learning",
@@ -240,6 +244,10 @@
       {
         "id": "urn:ngm:class:transfer-learning",
         "label": "Transfer Learning"
+      },
+      {
+        "id": "urn:ngm:class:deep-learning",
+        "label": "Deep Learning"
       }
     ],
     "supports": [
@@ -282,7 +290,12 @@
         "label": "ICH"
       }
     ],
-    "partOf": [],
+    "partOf": [
+      {
+        "id": "urn:ngm:class:medical-ai",
+        "label": "Medical AI"
+      }
+    ],
     "relatedTo": [
       {
         "id": "urn:ngm:class:simulation",
@@ -319,6 +332,10 @@
       {
         "id": "urn:ngm:class:regulatory-compliance",
         "label": "Regulatory Compliance"
+      },
+      {
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
       }
     ]
   },
@@ -620,15 +637,11 @@
         "label": "Telecollaboration"
       },
       {
-        "id": "urn:ngm:class:computer-vision",
-        "label": "Computer Vision"
+        "id": "urn:ngm:class:data-analysis-service",
+        "label": "Data Analysis Service"
       }
     ],
     "uses": [
-      {
-        "id": "urn:ngm:class:deep-learning",
-        "label": "Deep Learning"
-      },
       {
         "id": "urn:ngm:class:machine-learning",
         "label": "Machine Learning"
@@ -656,6 +669,10 @@
       {
         "id": "urn:ngm:class:large-language-model",
         "label": "Large Language Model"
+      },
+      {
+        "id": "urn:ngm:class:neural-network",
+        "label": "Neural Network"
       }
     ],
     "supports": [
@@ -722,8 +739,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -754,24 +771,53 @@
         "label": "Bioinformatics"
       },
       {
-        "id": "urn:ngm:class:data-science",
-        "label": "Data Science"
-      },
-      {
         "id": "urn:ngm:class:embl-ebi",
         "label": "EMBL-EBI"
       },
       {
         "id": "urn:ngm:class:francis-crick-institute",
         "label": "Francis Crick Institute"
+      },
+      {
+        "id": "urn:ngm:class:human-cell-atlas",
+        "label": "Human Cell Atlas"
       }
     ]
   },
-  "wikilinks": [],
+  "wikilinks": [
+    {
+      "slug": "generative-models",
+      "label": "Generative Models"
+    },
+    {
+      "slug": "molecular-design",
+      "label": "Molecular Design"
+    },
+    {
+      "slug": "computer-vision",
+      "label": "Computer Vision"
+    },
+    {
+      "slug": "graph-neural-network",
+      "label": "Graph Neural Network"
+    },
+    {
+      "slug": "infrastructure",
+      "label": "Infrastructure"
+    },
+    {
+      "slug": "medical-ai",
+      "label": "Medical AI"
+    },
+    {
+      "slug": "metaverse",
+      "label": "MetaverseDomain"
+    }
+  ],
   "backlinks": [
     {
-      "slug": "ai-agent-system",
-      "label": "AI Agent System"
+      "slug": "ai-agent",
+      "label": "AI Agent"
     },
     {
       "slug": "ai-applications",
@@ -782,8 +828,8 @@
       "label": "Acquisition Function"
     },
     {
-      "slug": "agents",
-      "label": "Agents"
+      "slug": "agent",
+      "label": "Agent"
     },
     {
       "slug": "alan-turing-institute",
@@ -834,12 +880,12 @@
       "label": "Deep Generative Model"
     },
     {
-      "slug": "diffusion-models",
-      "label": "Diffusion Models"
+      "slug": "diffusion-model",
+      "label": "Diffusion Model"
     },
     {
-      "slug": "generative-adversarial-networks",
-      "label": "Generative Adversarial Networks"
+      "slug": "generative-adversarial-network",
+      "label": "Generative Adversarial Network"
     },
     {
       "slug": "graph-database",
@@ -854,10 +900,6 @@
       "label": "Knowledge Graphing"
     },
     {
-      "slug": "knowledge-graphing",
-      "label": "Knowledge Graphing"
-    },
-    {
       "slug": "learning-algorithm",
       "label": "Learning Algorithm"
     },
@@ -866,25 +908,203 @@
       "label": "Medical AI"
     },
     {
+      "slug": "precision-medicine",
+      "label": "Precision Medicine"
+    },
+    {
       "slug": "probabilistic-model",
       "label": "Probabilistic Model"
+    },
+    {
+      "slug": "proteomics",
+      "label": "Proteomics"
     },
     {
       "slug": "recurrent-neural-network",
       "label": "Recurrent Neural Network"
     },
     {
-      "slug": "transformers",
-      "label": "Transformers"
+      "slug": "sequence-alignment",
+      "label": "Sequence Alignment"
     },
     {
-      "slug": "variational-autoencoders",
-      "label": "Variational Autoencoders"
+      "slug": "systems-biology",
+      "label": "Systems Biology"
+    },
+    {
+      "slug": "transformer-architecture",
+      "label": "Transformer Architecture"
+    },
+    {
+      "slug": "variational-autoencoder",
+      "label": "Variational Autoencoder"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41586-019-0917-9"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2210.01776"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1038/s41586-021-03819-2"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://alphafold.ebi.ac.uk/about"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.nobelprize.org/prizes/chemistry/2024/press-release/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1038/s41586-024-07487-w"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.biorxiv.org/content/10.1101/2025.06.14.659707v1"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.biopharmatrend.com/news/isomorphic-labs-presents-an-ai-drug-design-engine-that-goes-beyond-alphafold-3-1493/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1704.01212"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8349178/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11005050/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1021/acscentsci.7b00572"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41587-019-0224-x"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1038/s41586-023-06415-8"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://ftloscience.com/ai-early-drug-discovery-models-companies/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/S0140-6736(20)30304-4"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1056/NEJMoa2031994"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://ir.recursion.com/news-releases/news-release-details/recursion-and-exscientia-two-leaders-ai-drug-discovery-space"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://pubmed.ncbi.nlm.nih.gov/38692505/"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41591-025-03743-2"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://insilico.com/news/xmjsn4l091-insilico-initiates-phase-iii-clinical-tr"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://www.morningstar.com/news/pr-newswire/20260909cn43654/insilico-medicine-doses-first-patient-in-genesis-ipf-3-the-worlds-first-phase-iii-trial-of-a-generative-ai-driven-innovative-drug"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://ir.recursion.com/news-releases/news-release-details/new-phase-2-rec-4881-data-presented-cga-igc-show-deep-durable"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://postcutoff.com/e/2026-09-14-takeda-zasocitinib-fda-priority-review/"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://pharmaphorum.com/news/insilico-ends-2025-293m-hong-kong-ipo"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://www.techtimes.com/articles/330909/20261117/isomorphic-labs-raises-5-billion-discloses-no-human-trial-ai-drug-benchmarks-are-not-patient-data.htm"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://www.mpls.ox.ac.uk/latest/news/oxford-sciences-at-the-forefront-of-ai-driven-drug-discovery"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://www.ox.ac.uk/news/2026-05-12-openbind-releases-first-open-dataset-and-ai-model-for-drug-discovery"
+    },
+    {
+      "id": "29",
+      "rel": "standard",
+      "resource": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/considerations-use-artificial-intelligence-support-regulatory-decision-making-drug-and-biological"
+    },
+    {
+      "id": "30",
+      "rel": "standard",
+      "resource": "https://www.ema.europa.eu/en/news/ema-fda-set-common-principles-ai-medicine-development-0"
+    },
+    {
+      "id": "31",
+      "rel": "standard",
+      "resource": "https://www.ema.europa.eu/en/scientific-guidelines/use-artificial-intelligence-ai-medicinal-product-lifecycle"
+    },
+    {
+      "id": "32",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    }
+  ]
 }

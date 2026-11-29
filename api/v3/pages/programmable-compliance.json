@@ -260,16 +260,16 @@
     ],
     "implements": [
       {
+        "id": "urn:ngm:class:aml-kyc-compliance",
+        "label": "AML KYC Compliance"
+      },
+      {
         "id": "urn:ngm:class:financial-instruments",
         "label": "Regulated Financial Instrument"
       },
       {
         "id": "urn:ngm:class:investor-accreditation-verification",
         "label": "Investor Accreditation Verification"
-      },
-      {
-        "id": "urn:ngm:class:kyc-aml-compliance",
-        "label": "KYC/AML Compliance"
       },
       {
         "id": "urn:ngm:class:securities-regulation",
@@ -340,8 +340,8 @@
         "label": "Decentralised Finance"
       },
       {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       },
       {
         "id": "urn:ngm:class:tokenization",
@@ -352,8 +352,8 @@
         "label": "Data Schema"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:ai-energy-optimisation",
@@ -458,8 +458,8 @@
         "label": "InterWork Alliance Token Taxonomy Framework"
       },
       {
-        "id": "urn:ngm:class:isda-cdm",
-        "label": "ISDA CDM"
+        "id": "urn:ngm:class:isda-common-domain-model",
+        "label": "ISDA Common Domain Model"
       }
     ],
     "partOf": [

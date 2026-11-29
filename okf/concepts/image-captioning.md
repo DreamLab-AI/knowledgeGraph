@@ -26,13 +26,12 @@ bridgesTo:
 uses:
   - urn:ngm:class:deep-learning
   - urn:ngm:class:attention-mechanism
-  - urn:ngm:class:transformer
+  - urn:ngm:class:transformer-architecture
 supports:
   - urn:ngm:class:object-detection
 partOf:
   - urn:ngm:class:computer-vision
 relatedTo:
-  - urn:ngm:class:computer-vision
   - urn:ngm:class:object-detection
   - urn:ngm:class:generative-ai
   - urn:ngm:class:scene-understanding

@@ -91,12 +91,16 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:segregation-of-duties",
-        "label": "Segregation of Duties"
-      },
-      {
         "id": "urn:ngm:class:least-privilege",
         "label": "Least Privilege"
+      },
+      {
+        "id": "urn:ngm:class:regulatory-compliance",
+        "label": "Regulatory Compliance"
+      },
+      {
+        "id": "urn:ngm:class:compliance-control",
+        "label": "Compliance Control"
       }
     ]
   },
@@ -317,6 +321,12 @@
         "label": "Data"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:regulatory-compliance",
@@ -365,8 +375,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -407,8 +417,12 @@
   "wikilinks": [],
   "backlinks": [
     {
-      "slug": "access-control-system",
-      "label": "Access Control System"
+      "slug": "access-control",
+      "label": "Access Control"
+    },
+    {
+      "slug": "compliance-control",
+      "label": "Compliance Control"
     }
   ],
   "reviewBinding": {

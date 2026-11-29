@@ -150,8 +150,8 @@
         "label": "Generative AI"
       },
       {
-        "id": "urn:ngm:class:model-inference",
-        "label": "Model Inference"
+        "id": "urn:ngm:class:inference",
+        "label": "Inference"
       },
       {
         "id": "urn:ngm:class:transfer-learning",
@@ -202,8 +202,8 @@
         "label": "Recurrent Neural Network"
       },
       {
-        "id": "urn:ngm:class:transformers",
-        "label": "Transformers"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       }
     ],
     "contrastsWith": [
@@ -309,10 +309,6 @@
     {
       "slug": "architecture",
       "label": "Architecture"
-    },
-    {
-      "slug": "recurrent-neural-network",
-      "label": "Recurrent Neural Network"
     },
     {
       "slug": "recurrent-neural-network",

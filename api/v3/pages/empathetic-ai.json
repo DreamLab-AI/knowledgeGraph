@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Empathetic AI is a subfield of Affective Computing and Human-Computer Interaction concerned with computational systems that perceive, model, and respond to human affective states \u2014 including emotions, sentiment, stress, mood, and social cues \u2014 to produce contextually appropriate, emotiona...",
+  "definition": "Empathetic AI is the family of computational systems that infer a person's emotional state from speech, text, facial movement or physiological signals and adapt their responses so that users experience them as attentive and supportive. It is the applied, interaction-facing branch of affective computing, and it now rests largely on large language models and speech-to-speech models. It is used in mental health support, companionship, tutoring, customer service and robotics, and it is regulated as a source of manipulation, privacy and safety risk.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-application",
@@ -90,28 +90,12 @@
         "label": "Informed Consent Mechanism"
       },
       {
-        "id": "urn:ngm:class:multimodal-ai-architecture",
+        "id": "urn:ngm:class:multimodal-ai-architecture-ai",
         "label": "Multimodal Perception"
-      },
-      {
-        "id": "urn:ngm:class:multimodal-ai-architecture",
-        "label": "Multimodal Perception"
-      },
-      {
-        "id": "urn:ngm:class:training-data",
-        "label": "Emotional Training Data"
       },
       {
         "id": "urn:ngm:class:affective-language-models",
         "label": "Affective Language Models"
-      },
-      {
-        "id": "urn:ngm:class:governance-framework",
-        "label": "Ethical Governance Framework"
-      },
-      {
-        "id": "urn:ngm:class:informed-consent",
-        "label": "Informed Consent Mechanism"
       }
     ],
     "enables": [
@@ -126,10 +110,6 @@
       {
         "id": "urn:ngm:class:mental-health-support",
         "label": "Mental Health Support"
-      },
-      {
-        "id": "urn:ngm:class:personalised-learning",
-        "label": "Personalised Education"
       },
       {
         "id": "urn:ngm:class:emotionally-aware-customer-service",
@@ -217,20 +197,12 @@
         "label": "Attention Mechanism"
       },
       {
-        "id": "urn:ngm:class:multimodal-ai-architecture",
+        "id": "urn:ngm:class:multimodal-ai-architecture-ai",
         "label": "Multimodal Fusion"
       },
       {
         "id": "urn:ngm:class:transformer-architecture",
         "label": "Transformer Architecture"
-      },
-      {
-        "id": "urn:ngm:class:multimodal-ai-architecture",
-        "label": "Multimodal Fusion"
-      },
-      {
-        "id": "urn:ngm:class:attention-mechanisms",
-        "label": "Attention Mechanisms"
       },
       {
         "id": "urn:ngm:class:sentiment-lexicons",
@@ -255,10 +227,6 @@
         "label": "Mental Health Care"
       },
       {
-        "id": "urn:ngm:class:adaptive-learning",
-        "label": "Adaptive Learning Systems"
-      },
-      {
         "id": "urn:ngm:class:crisis-intervention",
         "label": "Crisis Intervention"
       },
@@ -269,8 +237,8 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:iso-iec-27001",
-        "label": "ISO/IEC 27001"
+        "id": "urn:ngm:class:iso-27001",
+        "label": "ISO 27001"
       },
       {
         "id": "urn:ngm:class:eu-ai-act",
@@ -292,8 +260,8 @@
         "label": "AI Liability"
       },
       {
-        "id": "urn:ngm:class:ai-risks",
-        "label": "AI Risks"
+        "id": "urn:ngm:class:ai-risk",
+        "label": "AI Risk"
       },
       {
         "id": "urn:ngm:class:artificial-general-intelligence",
@@ -308,8 +276,8 @@
         "label": "Call Centres"
       },
       {
-        "id": "urn:ngm:class:chatbots",
-        "label": "Chatbots"
+        "id": "urn:ngm:class:chatbot",
+        "label": "Chatbot"
       },
       {
         "id": "urn:ngm:class:social-robotics",
@@ -387,11 +355,6 @@
       "id": "urn:ngm:class:ai-technique",
       "label": "AI Technique",
       "slug": "ai-technique"
-    },
-    {
-      "id": "urn:ngm:class:complex-systems-science",
-      "label": "Complex Systems Science",
-      "slug": "complex-systems-science"
     },
     {
       "id": "urn:ngm:class:complexity-science",
@@ -522,11 +485,6 @@
       "id": "urn:ngm:class:pre-trained-model",
       "label": "Pre-Trained Model",
       "slug": "pre-trained-model"
-    },
-    {
-      "id": "urn:ngm:class:machine-learning-discipline-models",
-      "label": "Machine Learning Models",
-      "slug": "machine-learning-discipline-models"
     },
     {
       "id": "urn:ngm:class:model",
@@ -783,6 +741,10 @@
         "label": "Machine Learning"
       },
       {
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
+      },
+      {
         "id": "urn:ngm:class:computer-vision",
         "label": "Computer Vision"
       },
@@ -801,10 +763,6 @@
       {
         "id": "urn:ngm:class:large-language-model",
         "label": "Large Language Model"
-      },
-      {
-        "id": "urn:ngm:class:natural-language-processing",
-        "label": "Natural Language Processing"
       }
     ],
     "supports": [
@@ -885,16 +843,20 @@
         "label": "Artificial Intelligence"
       },
       {
-        "id": "urn:ngm:class:complex-systems-science",
-        "label": "Complex Systems Science"
-      },
-      {
         "id": "urn:ngm:class:complexity-science",
         "label": "Complexity Science"
       },
       {
+        "id": "urn:ngm:class:computational-intelligence",
+        "label": "Computational Intelligence"
+      },
+      {
         "id": "urn:ngm:class:computational-social-science",
         "label": "Computational Social Science"
+      },
+      {
+        "id": "urn:ngm:class:simulation",
+        "label": "Simulation"
       },
       {
         "id": "urn:ngm:class:machine-learning",
@@ -903,10 +865,6 @@
       {
         "id": "urn:ngm:class:machine-learning-discipline-pipeline",
         "label": "Machine Learning Pipeline"
-      },
-      {
-        "id": "urn:ngm:class:deep-learning",
-        "label": "Deep Learning"
       }
     ],
     "relatedTo": [
@@ -1086,8 +1044,8 @@
       "label": "Informed Consent Mechanism"
     },
     {
-      "slug": "iso-iec-27001",
-      "label": "ISO/IEC 27001"
+      "slug": "iso-27001",
+      "label": "ISO 27001"
     },
     {
       "slug": "koelstra-et-al-2012-deap-physiological-signals-ieee-trans",
@@ -1254,7 +1212,7 @@
       "label": "Call Centres"
     },
     {
-      "slug": "chatbots",
+      "slug": "chatbot",
       "label": "Chatbots"
     },
     {
@@ -1276,10 +1234,6 @@
     {
       "slug": "eu-ai-act",
       "label": "EU AI Act"
-    },
-    {
-      "slug": "human-computer-interaction",
-      "label": "Human-Computer Interaction"
     },
     {
       "slug": "large-language-models",
@@ -1324,5 +1278,162 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://mitpress.mit.edu/9780262661157/affective-computing/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.paulekman.com/facial-action-coding-system/"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1708.03985"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2005.00547"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1037/h0077714"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.pnas.org/doi/10.1073/pnas.1702247114"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://journals.sagepub.com/doi/full/10.1177/1529100619832930"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1811.00207"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2009.08441"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/2020.cl-1.2/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://mental.jmir.org/2017/2/e19"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://hlth.com/insights/news/woebot-health-is-shutting-down-its-app-2025-04-28/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://ai.nejm.org/doi/full/10.1056/AIoa2400802"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/3715275.3732039"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://ia-et-psychotherapie.com/en/resources/tools/wysa/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.reuters.com/sustainability/boards-policy-regulation/italys-data-watchdog-fines-ai-company-replikas-developer-56-million-2025-05-19/"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://techcrunch.com/2025/10/13/california-becomes-first-state-to-regulate-ai-companion-chatbots/"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.kqed.org/science/1999388/california-warns-families-to-watch-out-for-teens-as-character-ai-shuts-off-chatbot-access"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.wired.com/story/google-hires-hume-ai-ceo-licensing-deal-gemini/"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://ondalabs.app/blog/hume-ai-octave-review"
+    },
+    {
+      "id": "21",
+      "rel": "standard",
+      "resource": "https://ai-act-service-desk.ec.europa.eu/sites/default/files/2026-01/guide-prohibited_en.pdf"
+    },
+    {
+      "id": "22",
+      "rel": "standard",
+      "resource": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-5"
+    },
+    {
+      "id": "23",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/C/2026/6005/oj/eng"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://www.europarl.europa.eu/legislative-train/spotlight-Simplification%202024-2029/file-digital-omnibus-on-ai"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/navigating-ai-act"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://www.ofcom.org.uk/online-safety/illegal-and-harmful-content/ai-chatbots-and-online-regulation-what-you-need-to-know"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://www.ofcom.org.uk/online-safety/protecting-children/eight-in-10-uk-children-now-using-ai-chatbots-vs.-two-thirds-of-adults"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://idfpr.illinois.gov/news/2025/gov-pritzker-signs-state-leg-prohibiting-ai-therapy-in-il.html"
+    },
+    {
+      "id": "29",
+      "rel": "standard",
+      "resource": "https://standards.ieee.org/ieee/7014/7648/"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2503.17473"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://www.openai.com/index/affective-use-study/"
+    }
+  ]
 }

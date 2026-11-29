@@ -15,12 +15,12 @@ hasPart:
   - urn:ngm:class:texture-mapping
   - urn:ngm:class:level-of-detail
 requires:
-  - urn:ngm:class:graphics-processing-unit
+  - urn:ngm:class:gpu
   - urn:ngm:class:graphics-api
 enables:
   - urn:ngm:class:real-time-visualisation
   - urn:ngm:class:xr-applications
-  - urn:ngm:class:immersive-experiences
+  - urn:ngm:class:immersive-experience
   - urn:ngm:class:digital-twin
   - urn:ngm:class:foveated-rendering
 dependsOn:

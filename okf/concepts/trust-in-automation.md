@@ -17,7 +17,6 @@ enables:
   - urn:ngm:class:technology-adoption
   - urn:ngm:class:collaborative-systems-modality-robot
 relatedTo:
-  - urn:ngm:class:human-robot-interaction
   - urn:ngm:class:explainable-ai
   - urn:ngm:class:ai-trustworthiness
   - urn:ngm:class:safety

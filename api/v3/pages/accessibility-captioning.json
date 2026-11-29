@@ -35,8 +35,8 @@
     "bridgesTo": [],
     "uses": [
       {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       },
       {
         "id": "urn:ngm:class:natural-language-processing",
@@ -218,12 +218,12 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
-      },
-      {
         "id": "urn:ngm:class:algorithmic-bias",
         "label": "Algorithmic Bias"
+      },
+      {
+        "id": "urn:ngm:class:fairness",
+        "label": "Fairness"
       },
       {
         "id": "urn:ngm:class:spatial-computing",
@@ -310,10 +310,6 @@
         "label": "Accessibility Standard"
       },
       {
-        "id": "urn:ngm:class:design-thinking",
-        "label": "Design Thinking"
-      },
-      {
         "id": "urn:ngm:class:digital-technology-access-equity",
         "label": "Digital Technology Access Equity"
       },
@@ -336,6 +332,10 @@
       {
         "id": "urn:ngm:class:human-computer-interaction",
         "label": "Human Computer Interaction"
+      },
+      {
+        "id": "urn:ngm:class:information-architecture",
+        "label": "Information Architecture"
       }
     ]
   },
@@ -348,6 +348,10 @@
     {
       "slug": "ar-frame",
       "label": "AR Frame"
+    },
+    {
+      "slug": "alternative-text",
+      "label": "Alternative Text"
     },
     {
       "slug": "assistive-technology-integration",

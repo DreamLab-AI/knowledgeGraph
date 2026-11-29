@@ -10,7 +10,6 @@ quality: 0.72
 is-a:
   - urn:ngm:class:blockchain
   - urn:ngm:class:blockchain-entity
-  - urn:ngm:class:blockchain-domain
 hasPart:
   - urn:ngm:class:transaction-output
   - urn:ngm:class:unlocking-script
@@ -20,11 +19,16 @@ requires:
   - urn:ngm:class:digital-signature
   - urn:ngm:class:locking-script
   - urn:ngm:class:transaction-input
+  - urn:ngm:class:transaction-validation
 enables:
   - urn:ngm:class:bitcoin-proof-of-work-protocol
   - urn:ngm:class:transaction-validation
   - urn:ngm:class:coin-selection
   - urn:ngm:class:payment-channel
+  - urn:ngm:class:wallet
+dependsOn:
+  - urn:ngm:class:consensus-mechanism
+  - urn:ngm:class:transaction-validation
 implements:
   - urn:ngm:class:utxo-model
 contrastsWith:
@@ -37,17 +41,27 @@ bridgesTo:
 uses:
   - urn:ngm:class:merkle-tree
   - urn:ngm:class:script
+  - urn:ngm:class:digital-signature
 supports:
   - urn:ngm:class:privacy
   - urn:ngm:class:light-client-verification
   - urn:ngm:class:stateless-validation
+  - urn:ngm:class:transaction-validation
 partOf:
   - urn:ngm:class:blockchain-ledger
   - urn:ngm:class:bitcoin-transaction
+  - urn:ngm:class:blockchain-transaction
+  - urn:ngm:class:ledger
 relatedTo:
   - urn:ngm:class:cardano
   - urn:ngm:class:proof-of-work
   - urn:ngm:class:wallet
+  - urn:ngm:class:blockchain-transaction
+  - urn:ngm:class:transaction
+  - urn:ngm:class:bitcoin
+  - urn:ngm:class:double-spending
+  - urn:ngm:class:mining
+  - urn:ngm:class:cryptocurrency
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

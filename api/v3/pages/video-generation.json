@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Video generation is the AI-driven synthesis of temporally coherent video sequences from text prompts, reference images, or other conditioning signals using generative models such as latent diffusion, autoregressive transformers, or flow-matching networks. Unlike image generation, video synthesis must maintain temporal consistency across frames, model object trajectories and camera motion, and produce physically plausible dynamics across variable-length sequences. Contemporary approaches encode video into a compressed spatiotemporal latent space via a 3D variational autoencoder, apply a diffusion or flow-matching process in that space conditioned on text or visual embeddings, then decode to pixel space. Scaling laws, large curated training datasets, and architectural advances such as full spatiotemporal attention have driven rapid capability growth, enabling cinematic-quality outputs at multiple seconds of duration.",
+  "definition": "Video generation is the machine synthesis of moving images from text, still images, existing clips or other conditioning signals. Modern systems are trained generative models, most often diffusion or flow-matching transformers working in a compressed spatiotemporal latent space, and they must keep objects, lighting and camera motion consistent from frame to frame. Since 2025 the leading systems also produce synchronised speech, sound effects and music in the same pass as the pictures.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:generative-ai",
@@ -139,10 +139,6 @@
       {
         "id": "urn:ngm:class:variational-autoencoder",
         "label": "Video VAE"
-      },
-      {
-        "id": "urn:ngm:class:convolution",
-        "label": "3D Convolution"
       }
     ],
     "supports": [],
@@ -212,12 +208,12 @@
   "inheritedRelations": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:diffusion-models",
-        "label": "Diffusion Models"
+        "id": "urn:ngm:class:diffusion-model",
+        "label": "Diffusion Model"
       },
       {
-        "id": "urn:ngm:class:gan",
-        "label": "GAN"
+        "id": "urn:ngm:class:generative-adversarial-network",
+        "label": "Generative Adversarial Network"
       },
       {
         "id": "urn:ngm:class:large-language-model",
@@ -400,6 +396,10 @@
     ],
     "bridgesTo": [
       {
+        "id": "urn:ngm:class:copyright",
+        "label": "Copyright"
+      },
+      {
         "id": "urn:ngm:class:decentralised-storage",
         "label": "Decentralised Storage"
       },
@@ -426,13 +426,25 @@
       {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
-      },
-      {
-        "id": "urn:ngm:class:telecollaboration",
-        "label": "Telecollaboration"
       }
     ],
     "uses": [
+      {
+        "id": "urn:ngm:class:fine-tuning",
+        "label": "Fine-Tuning"
+      },
+      {
+        "id": "urn:ngm:class:foundation-model",
+        "label": "Foundation Model"
+      },
+      {
+        "id": "urn:ngm:class:self-supervised-learning",
+        "label": "Self-Supervised Learning"
+      },
+      {
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
+      },
       {
         "id": "urn:ngm:class:deep-learning",
         "label": "Deep Learning"
@@ -448,28 +460,12 @@
       {
         "id": "urn:ngm:class:feature-engineering",
         "label": "Feature Engineering"
-      },
-      {
-        "id": "urn:ngm:class:gradient-descent",
-        "label": "Gradient Descent"
-      },
-      {
-        "id": "urn:ngm:class:neural-network",
-        "label": "Neural Network"
-      },
-      {
-        "id": "urn:ngm:class:probabilistic-model",
-        "label": "Probabilistic Model"
-      },
-      {
-        "id": "urn:ngm:class:cognitive-science",
-        "label": "Cognitive Science"
       }
     ],
     "supports": [
       {
-        "id": "urn:ngm:class:decentralized-ai",
-        "label": "Decentralized AI"
+        "id": "urn:ngm:class:decentralised-ai",
+        "label": "Decentralised Ai"
       },
       {
         "id": "urn:ngm:class:federated-learning",
@@ -510,8 +506,8 @@
         "label": "NIST AI Standards"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -530,12 +526,28 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:ai-infrastructure",
-        "label": "AI Infrastructure"
-      },
-      {
         "id": "urn:ngm:class:ai-safety",
         "label": "AI Safety"
+      },
+      {
+        "id": "urn:ngm:class:deepfakes",
+        "label": "Deepfakes"
+      },
+      {
+        "id": "urn:ngm:class:hallucination",
+        "label": "Hallucination"
+      },
+      {
+        "id": "urn:ngm:class:model-collapse",
+        "label": "Model Collapse"
+      },
+      {
+        "id": "urn:ngm:class:multimodal-ai-architecture-ai",
+        "label": "Multimodal AI"
+      },
+      {
+        "id": "urn:ngm:class:ai-infrastructure",
+        "label": "AI Infrastructure"
       },
       {
         "id": "urn:ngm:class:machine-learning",
@@ -544,22 +556,6 @@
       {
         "id": "urn:ngm:class:attention-mechanism",
         "label": "Attention Mechanism"
-      },
-      {
-        "id": "urn:ngm:class:convolutional-neural-network",
-        "label": "Convolutional Neural Network"
-      },
-      {
-        "id": "urn:ngm:class:diffusion-model",
-        "label": "Diffusion Model"
-      },
-      {
-        "id": "urn:ngm:class:federated-learning",
-        "label": "Federated Learning"
-      },
-      {
-        "id": "urn:ngm:class:generative-adversarial-network",
-        "label": "Generative Adversarial Network"
       }
     ]
   },
@@ -574,8 +570,16 @@
       "label": "Adobe Firefly"
     },
     {
+      "slug": "civitai-workflow-sharing",
+      "label": "Civitai Workflow Sharing"
+    },
+    {
       "slug": "comfy-ui",
       "label": "Comfy Ui"
+    },
+    {
+      "slug": "comfy-org-github-organisation",
+      "label": "Comfy-Org GitHub Organisation"
     },
     {
       "slug": "comfy-ui-api-specification",
@@ -592,6 +596,10 @@
     {
       "slug": "comfy-ui-workflows",
       "label": "ComfyUI Workflows"
+    },
+    {
+      "slug": "conditional-image-generation",
+      "label": "Conditional Image Generation"
     },
     {
       "slug": "control-net-conditioning",
@@ -626,13 +634,143 @@
       "label": "Generative AI"
     },
     {
+      "slug": "inference-orchestration-system",
+      "label": "Inference Orchestration System"
+    },
+    {
+      "slug": "ksampler",
+      "label": "KSampler"
+    },
+    {
+      "slug": "latent-diffusion-pipeline",
+      "label": "Latent Diffusion Pipeline"
+    },
+    {
+      "slug": "latent-tensor",
+      "label": "Latent Tensor"
+    },
+    {
       "slug": "luma-ai",
       "label": "Luma AI"
+    },
+    {
+      "slug": "openart-workflow-registry",
+      "label": "OpenArt Workflow Registry"
+    },
+    {
+      "slug": "spatial-conditioning",
+      "label": "Spatial Conditioning"
+    },
+    {
+      "slug": "workflow-json-format",
+      "label": "Workflow JSON Format"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/pdf/2408.06072"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2503.20314"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://openai.com/index/video-generation-models-as-world-simulators/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2312.14125v4"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2204.03458"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2405.03150"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2311.15127"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://ltx.io/blog/ltx-2-is-now-open-source"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2511.18870"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://developers.googleblog.com/veo-3-now-available-gemini-api/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://cloud.google.com/blog/products/ai-machine-learning/veo-3-fast-available-for-everyone-on-vertex-ai?hl=en"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://developers.googleblog.com/en/introducing-veo-3-1-and-new-creative-capabilities-in-the-gemini-api/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2601.03233v1"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://help.openai.com/articles/20001152"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB853"
+    },
+    {
+      "id": "17",
+      "rel": "standard",
+      "resource": "https://spec.c2pa.org/specifications/specifications/2.5/specs/C2PA_Specification.html"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://aiwiki.ai/wiki/c2pa"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/1812.01717"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://github.com/Tencent-Hunyuan/HunyuanVideo-1.5"
+    }
+  ]
 }

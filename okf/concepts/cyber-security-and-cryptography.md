@@ -4,7 +4,7 @@ type: Class
 title: Cyber Security and Cryptography
 resource: urn:ngm:class:cyber-security-and-cryptography
 domain: infrastructure
-description: Cyber Security and Cryptography is the integrated discipline governing the confidentiality, integrity, availability, and authenticity of digital information systems through mathematical cryptographic primitives, protocol engineering, and systemic security architecture.
+description: "Cyber security and cryptography is the combined discipline of protecting digital systems and the information they hold. Cryptography supplies the mathematical building blocks: encryption, hashing, key exchange and digital signatures. Cyber security places those blocks in protocols, key and certificate infrastructure, identity systems and day-to-day operations, so that data stays confidential, unal"
 maturity: established
 quality: 0.52
 is-a:
@@ -28,16 +28,18 @@ hasPart:
   - urn:ngm:class:digital-signature
   - urn:ngm:class:post-quantum-cryptography
   - urn:ngm:class:public-key-infrastructure
-  - urn:ngm:class:secure-multi-party-computation
+  - urn:ngm:class:multi-party-computation
+  - urn:ngm:class:key-management-system
 requires:
   - urn:ngm:class:certificate-authority
   - urn:ngm:class:cryptographic-primitive
   - urn:ngm:class:entropy
   - urn:ngm:class:hardware-security-module
-  - urn:ngm:class:threat-model
+  - urn:ngm:class:threat-modelling
   - urn:ngm:class:trusted-execution-environment
   - urn:ngm:class:vulnerability-management
   - urn:ngm:class:cryptographic-primitive
+  - urn:ngm:class:entropy-source
 enables:
   - urn:ngm:class:authentication
   - urn:ngm:class:data-confidentiality
@@ -67,8 +69,7 @@ implements:
   - urn:ngm:class:zero-knowledge-proof
   - urn:ngm:class:zero-trust-architecture
   - urn:ngm:class:post-quantum-cryptography
-  - urn:ngm:class:secure-multi-party-computation
-  - urn:ngm:class:threshold-signature-scheme
+  - urn:ngm:class:multi-party-computation
   - urn:ngm:class:zero-knowledge-proof
 contrastsWith:
   - urn:ngm:class:obscurity-based-security
@@ -82,12 +83,12 @@ bridgesTo:
   - urn:ngm:class:blockchain
 uses:
   - urn:ngm:class:hardware-security-module
-  - urn:ngm:class:intrusion-detection-system
+  - urn:ngm:class:intrusion-detection
   - urn:ngm:class:siem
   - urn:ngm:class:soar
   - urn:ngm:class:threat-intelligence-platform
   - urn:ngm:class:trusted-execution-environment
-  - urn:ngm:class:vulnerability-scanner
+  - urn:ngm:class:vulnerability-scanning
 supports:
   - urn:ngm:class:critical-national-infrastructure
   - urn:ngm:class:financial-services
@@ -101,7 +102,7 @@ standardizedBy:
   - urn:ngm:class:bsi-germany
   - urn:ngm:class:etsi
   - urn:ngm:class:ietf
-  - urn:ngm:class:iso-iec-27001
+  - urn:ngm:class:iso-27001
   - urn:ngm:class:ncsc
   - urn:ngm:class:nist
   - urn:ngm:class:oasis
@@ -115,9 +116,9 @@ relatedTo:
   - urn:ngm:class:artificial-intelligence
   - urn:ngm:class:quantum-computing
   - urn:ngm:class:regulatory-compliance
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T01:00:00Z"}
 ---
 
 # Cyber Security and Cryptography
 
-Cyber Security and Cryptography is the integrated discipline governing the confidentiality, integrity, availability, and authenticity of digital information systems through mathematical cryptographic primitives, protocol engineering, and systemic security architecture.
+Cyber security and cryptography is the combined discipline of protecting digital systems and the information they hold. Cryptography supplies the mathematical building blocks: encryption, hashing, key exchange and digital signatures. Cyber security places those blocks in protocols, key and certificate infrastructure, identity systems and day-to-day operations, so that data stays confidential, unaltered, authentic and available despite deliberate attack. It is now being reshaped by the move to quantum-resistant algorithms.

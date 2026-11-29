@@ -10,10 +10,9 @@ quality: 0
 is-a:
   - urn:ngm:class:sc-platform-and-environment
   - urn:ngm:class:physics-simulation
-  - urn:ngm:class:spatial-computing-paradigm
 requires:
   - urn:ngm:class:sensor-fusion
-  - urn:ngm:class:slam
+  - urn:ngm:class:simultaneous-localisation-and-mapping
 enables:
   - urn:ngm:class:augmented-reality
   - urn:ngm:class:motion-capture

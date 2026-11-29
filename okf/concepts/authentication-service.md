@@ -9,7 +9,7 @@ maturity: emerging
 quality: 0.72
 is-a:
   - urn:ngm:class:infra-security-and-identity
-  - urn:ngm:class:security-service
+  - urn:ngm:class:security-services
 hasPart:
   - urn:ngm:class:identity-provider
   - urn:ngm:class:token-service

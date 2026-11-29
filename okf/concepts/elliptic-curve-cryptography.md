@@ -31,8 +31,8 @@ implements:
 contrastsWith:
   - urn:ngm:class:post-quantum-cryptography
 bridgesTo:
-  - urn:ngm:class:distributed-ledger-technology
-  - urn:ngm:class:secure-multi-party-computation
+  - urn:ngm:class:distributed-ledger
+  - urn:ngm:class:multi-party-computation
 uses:
   - urn:ngm:class:modular-arithmetic
 supports:
@@ -42,12 +42,13 @@ standardizedBy:
   - urn:ngm:class:ieee-2418-1
 partOf:
   - urn:ngm:class:public-key-cryptography
+  - urn:ngm:class:blockchain
 relatedTo:
   - urn:ngm:class:cryptographic-protocol
   - urn:ngm:class:cryptographic-security
   - urn:ngm:class:cryptographic-signature
   - urn:ngm:class:decentralisation
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:owl-lift/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Elliptic Curve Cryptography

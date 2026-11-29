@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "In artificial intelligence, a Model is a mathematical or computational structure learned from data that encodes a mapping from inputs to outputs (or latent representations). Models range from classical machine learning models (linear, tree-based) to deep neural networks, generative models, and large language models, and constitute the core artefact produced by training and consumed during inference.",
+  "definition": "In artificial intelligence, a model is a mathematical or computational construct whose parameters are fitted to data or encoded from expert knowledge, so that it maps inputs to outputs such as predictions, classifications, decisions or generated content. In machine learning it is the core artefact that training produces and that inference then uses.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-technique",
@@ -68,6 +68,10 @@
       {
         "id": "urn:ngm:class:deep-learning",
         "label": "Deep Learning"
+      },
+      {
+        "id": "urn:ngm:class:training-data",
+        "label": "Training Data"
       }
     ],
     "supports": [],
@@ -91,8 +95,48 @@
         "label": "Pre-Trained Model"
       },
       {
-        "id": "urn:ngm:class:model-interpretability",
-        "label": "Model Interpretability"
+        "id": "urn:ngm:class:interpretability",
+        "label": "Interpretability"
+      },
+      {
+        "id": "urn:ngm:class:ai-model",
+        "label": "AI Model"
+      },
+      {
+        "id": "urn:ngm:class:foundation-model",
+        "label": "Foundation Model"
+      },
+      {
+        "id": "urn:ngm:class:language-model",
+        "label": "Language Model"
+      },
+      {
+        "id": "urn:ngm:class:neural-network",
+        "label": "Neural Network"
+      },
+      {
+        "id": "urn:ngm:class:parameter",
+        "label": "Parameter"
+      },
+      {
+        "id": "urn:ngm:class:generalisation",
+        "label": "Generalisation"
+      },
+      {
+        "id": "urn:ngm:class:overfitting",
+        "label": "Overfitting"
+      },
+      {
+        "id": "urn:ngm:class:ai-model-card",
+        "label": "Model Card"
+      },
+      {
+        "id": "urn:ngm:class:model-governance",
+        "label": "Model Governance"
+      },
+      {
+        "id": "urn:ngm:class:model-monitoring",
+        "label": "Model Monitoring"
       }
     ]
   },
@@ -198,14 +242,6 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
-        "id": "urn:ngm:class:neural-network",
-        "label": "Neural Network"
-      },
-      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
       },
@@ -243,5 +279,42 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "iso-22989",
+      "rel": "standard",
+      "resource": "https://standards.iteh.ai/catalog/standards/cen/d2cdb808-7515-4841-b252-3518db2d6d99/en-iso-iec-22989-2023"
+    },
+    {
+      "id": "nist-csrc-ai-model",
+      "rel": "reference",
+      "resource": "https://csrc.nist.gov/glossary/term/artificial_intelligence_model"
+    },
+    {
+      "id": "arxiv-defining-ai-models",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2603.10023"
+    },
+    {
+      "id": "nist-ai-rmf-1",
+      "rel": "standard",
+      "resource": "https://nvlpubs.nist.gov/nistpubs/AI/NIST.AI.100-1.pdf"
+    },
+    {
+      "id": "fda-ai-glossary",
+      "rel": "reference",
+      "resource": "https://www.fda.gov/science-research/fda-and-super-intelligence/fda-digital-health-and-artificial-intelligence-glossary-educational-resource"
+    },
+    {
+      "id": "iso-42119-2",
+      "rel": "standard",
+      "resource": "https://www.iso.org/obp/ui?_escaped_fragment_=iso:std:iso-iec:ts:42119:-2:ed-1:v1:en"
+    },
+    {
+      "id": "nist-airc-measure",
+      "rel": "reference",
+      "resource": "https://airc.nist.gov/airmf-resources/playbook/measure/"
+    }
+  ]
 }

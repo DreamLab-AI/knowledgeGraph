@@ -9,7 +9,6 @@ maturity: established
 quality: 0.72
 is-a:
   - urn:ngm:class:bc-defi-and-economics
-  - urn:ngm:class:digital-asset-domain
 hasPart:
   - urn:ngm:class:order-book
   - urn:ngm:class:spot-trading
@@ -17,7 +16,7 @@ hasPart:
   - urn:ngm:class:staking
 requires:
   - urn:ngm:class:custody
-  - urn:ngm:class:kyc-aml
+  - urn:ngm:class:aml-kyc-compliance
   - urn:ngm:class:liquidity
   - urn:ngm:class:order-book
 enables:
@@ -37,8 +36,6 @@ bridgesTo:
   - urn:ngm:class:infra-legal-and-regulatory
   - urn:ngm:class:financial-infrastructure
   - urn:ngm:class:traditional-finance
-  - urn:ngm:class:regulatory-domain
-  - urn:ngm:class:financial-infrastructure-domain
 relatedTo:
   - urn:ngm:class:digital-asset
   - urn:ngm:class:crypto-asset-service-provider

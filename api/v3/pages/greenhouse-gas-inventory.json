@@ -200,10 +200,6 @@
         "label": "Emission Factors"
       },
       {
-        "id": "urn:ngm:class:greenhouse-gas-protocol",
-        "label": "Greenhouse Gas Protocol"
-      },
-      {
         "id": "urn:ngm:class:materiality-assessment",
         "label": "Materiality Assessment"
       },
@@ -222,6 +218,10 @@
       {
         "id": "urn:ngm:class:material-flow-analysis",
         "label": "Material Flow Analysis"
+      },
+      {
+        "id": "urn:ngm:class:audit",
+        "label": "Audit and Assurance"
       }
     ],
     "enables": [
@@ -394,6 +394,10 @@
       {
         "id": "urn:ngm:class:supply-chain-transparency",
         "label": "Supply Chain Transparency"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [

@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Universal Scene Description is an open-source, extensible framework originally developed by Pixar Animation Studios and released as open source under the Modified Apache 2.0 licence, providing a unified file format family and programmatic scene-graph API for describing, composing, simulating, and...",
+  "definition": "Universal Scene Description (USD) is an open-source framework and interchange format for describing, composing and exchanging 3D scenes assembled from many component assets. Created at Pixar Animation Studios and released as open source in 2016, it provides a composition engine that layers and overrides scene data through composition arcs (sublayers, references, variant sets, payloads, inherits and specializes), resolved into a composed scene graph called a stage. Its standardisation is coordinated by the Alliance for OpenUSD, founded in 2023 by Pixar and other technology companies together with the Joint Development Foundation, part of the Linux Foundation.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:sc-standards-and-interop",
@@ -88,12 +88,24 @@
         "label": "UsdSkel"
       },
       {
-        "id": "urn:ngm:class:serialisation-format",
-        "label": "Crate Format"
-      },
-      {
         "id": "urn:ngm:class:usdz",
         "label": "USDZ"
+      },
+      {
+        "id": "urn:ngm:class:usd-composition-arcs",
+        "label": "USD Composition Arcs"
+      },
+      {
+        "id": "urn:ngm:class:usd-schema-plugin",
+        "label": "USD Schema Plugin"
+      },
+      {
+        "id": "urn:ngm:class:usdz-package-format",
+        "label": "USDZ Package Format"
+      },
+      {
+        "id": "urn:ngm:class:usd-hydra-renderer",
+        "label": "USD Hydra Renderer"
       }
     ],
     "requires": [
@@ -124,6 +136,10 @@
       {
         "id": "urn:ngm:class:monetary-policy",
         "label": "Monetary Policy"
+      },
+      {
+        "id": "urn:ngm:class:hierarchical-data-model",
+        "label": "Hierarchical Data Model"
       }
     ],
     "enables": [
@@ -160,18 +176,6 @@
         "label": "Digital Twins"
       },
       {
-        "id": "urn:ngm:class:spatial-computing-paradigm",
-        "label": "Spatial Computing Paradigm"
-      },
-      {
-        "id": "urn:ngm:class:interoperability",
-        "label": "Cross-DCC Interoperability"
-      },
-      {
-        "id": "urn:ngm:class:collaborative-systems-modality",
-        "label": "Collaborative Scene Assembly"
-      },
-      {
         "id": "urn:ngm:class:usdc",
         "label": "USDC"
       },
@@ -182,6 +186,22 @@
       {
         "id": "urn:ngm:class:stablecoin",
         "label": "Stablecoin"
+      },
+      {
+        "id": "urn:ngm:class:3-d-content-pipeline",
+        "label": "3D Content Pipeline"
+      },
+      {
+        "id": "urn:ngm:class:physics-simulation",
+        "label": "Physics Simulation"
+      },
+      {
+        "id": "urn:ngm:class:collaborative-3d-editing",
+        "label": "Collaborative 3D Editing"
+      },
+      {
+        "id": "urn:ngm:class:augmented-reality-content",
+        "label": "Augmented Reality Content"
       }
     ],
     "dependsOn": [
@@ -218,10 +238,6 @@
       {
         "id": "urn:ngm:class:hydra-scene-delegate",
         "label": "Hydra Scene Delegate"
-      },
-      {
-        "id": "urn:ngm:class:material-x",
-        "label": "MaterialX Shading"
       },
       {
         "id": "urn:ngm:class:opensubdiv-refinement",
@@ -264,6 +280,10 @@
       {
         "id": "urn:ngm:class:central-bank-digital-currency",
         "label": "Central Bank Digital Currency"
+      },
+      {
+        "id": "urn:ngm:class:collada-format",
+        "label": "COLLADA Format"
       }
     ],
     "bridgesTo": [
@@ -282,6 +302,14 @@
       {
         "id": "urn:ngm:class:store-of-value",
         "label": "Store of Value"
+      },
+      {
+        "id": "urn:ngm:class:autonomous-vehicle-simulation",
+        "label": "Autonomous Vehicle Simulation"
+      },
+      {
+        "id": "urn:ngm:class:industrial-metaverse",
+        "label": "Industrial Metaverse"
       }
     ],
     "uses": [
@@ -306,12 +334,20 @@
         "label": "C++ API"
       },
       {
-        "id": "urn:ngm:class:glsl",
-        "label": "GLSL Shaders"
-      },
-      {
         "id": "urn:ngm:class:openvdb",
         "label": "OpenVDB"
+      },
+      {
+        "id": "urn:ngm:class:material-x",
+        "label": "MaterialX"
+      },
+      {
+        "id": "urn:ngm:class:skeletal-animation",
+        "label": "Skeletal Animation"
+      },
+      {
+        "id": "urn:ngm:class:mdl-material-definition-language",
+        "label": "MDL Material Definition Language"
       }
     ],
     "supports": [
@@ -340,8 +376,16 @@
         "label": "Industrial Simulation"
       },
       {
-        "id": "urn:ngm:class:metaverse-platforms",
-        "label": "Metaverse Platforms"
+        "id": "urn:ngm:class:non-destructive-editing",
+        "label": "Non-Destructive Workflow"
+      },
+      {
+        "id": "urn:ngm:class:level-of-detail",
+        "label": "Level of Detail"
+      },
+      {
+        "id": "urn:ngm:class:procedural-geometry",
+        "label": "Procedural Geometry"
       }
     ],
     "standardizedBy": [
@@ -360,6 +404,10 @@
       {
         "id": "urn:ngm:class:alliance-for-openusd",
         "label": "Alliance for OpenUSD"
+      },
+      {
+        "id": "urn:ngm:class:iso-iec-22886",
+        "label": "ISO/IEC 22886"
       }
     ],
     "partOf": [],
@@ -393,12 +441,36 @@
         "label": "AOUSD"
       },
       {
-        "id": "urn:ngm:class:money",
-        "label": "Money"
-      },
-      {
         "id": "urn:ngm:class:inflation",
         "label": "Inflation"
+      },
+      {
+        "id": "urn:ngm:class:metaverse-standards-forum",
+        "label": "Metaverse Standards Forum"
+      },
+      {
+        "id": "urn:ngm:class:3-d-gaussian-splatting",
+        "label": "3D Gaussian Splatting"
+      },
+      {
+        "id": "urn:ngm:class:usd-pipeline",
+        "label": "USD Pipeline"
+      },
+      {
+        "id": "urn:ngm:class:sc-content-and-assets",
+        "label": "Content and Assets"
+      },
+      {
+        "id": "urn:ngm:class:3-d-asset",
+        "label": "3D Asset"
+      },
+      {
+        "id": "urn:ngm:class:rendering-pipeline",
+        "label": "Rendering Pipeline"
+      },
+      {
+        "id": "urn:ngm:class:realitykit",
+        "label": "RealityKit"
       }
     ]
   },
@@ -509,11 +581,6 @@
       "slug": "specification"
     },
     {
-      "id": "urn:ngm:class:technical-standards",
-      "label": "Technical Standards",
-      "slug": "technical-standards"
-    },
-    {
       "id": "urn:ngm:class:ai-research-area",
       "label": "AI Research Area",
       "slug": "ai-research-area"
@@ -539,11 +606,6 @@
       "slug": "network-architecture"
     },
     {
-      "id": "urn:ngm:class:standards",
-      "label": "Standards",
-      "slug": "standards"
-    },
-    {
       "id": "urn:ngm:class:technical-documentation",
       "label": "Technical Documentation",
       "slug": "technical-documentation"
@@ -564,34 +626,14 @@
       "slug": "documentation"
     },
     {
-      "id": "urn:ngm:class:metaverse",
-      "label": "Metaverse",
-      "slug": "metaverse"
-    },
-    {
       "id": "urn:ngm:class:data",
       "label": "Data",
       "slug": "data"
     },
     {
-      "id": "urn:ngm:class:multiverse",
-      "label": "Multiverse",
-      "slug": "multiverse"
-    },
-    {
-      "id": "urn:ngm:class:sc-platform-and-environment",
-      "label": "Platform and Environment",
-      "slug": "sc-platform-and-environment"
-    },
-    {
       "id": "urn:ngm:class:data-management",
       "label": "Data Management",
       "slug": "data-management"
-    },
-    {
-      "id": "urn:ngm:class:semantic-spatial-web-layer",
-      "label": "Semantic Spatial Web Layer",
-      "slug": "semantic-spatial-web-layer"
     },
     {
       "id": "urn:ngm:class:infra-data-management",
@@ -626,12 +668,12 @@
         "label": "glTF (3D File Format)"
       },
       {
-        "id": "urn:ngm:class:open-usd",
-        "label": "OpenUSD"
-      },
-      {
         "id": "urn:ngm:class:open-xr",
         "label": "OpenXR"
+      },
+      {
+        "id": "urn:ngm:class:web-xr-api",
+        "label": "WebXR API"
       }
     ],
     "requires": [
@@ -724,16 +766,16 @@
         "label": "Rendering Pipeline"
       },
       {
+        "id": "urn:ngm:class:intellectual-property-rights",
+        "label": "Intellectual Property Rights"
+      },
+      {
+        "id": "urn:ngm:class:open-source",
+        "label": "Open Source"
+      },
+      {
         "id": "urn:ngm:class:data-governance",
         "label": "Data Governance"
-      },
-      {
-        "id": "urn:ngm:class:identity-management",
-        "label": "Identity Management"
-      },
-      {
-        "id": "urn:ngm:class:network-connectivity",
-        "label": "Network Connectivity"
       }
     ],
     "implements": [
@@ -742,32 +784,32 @@
         "label": "glTF"
       },
       {
+        "id": "urn:ngm:class:frand-licensing",
+        "label": "FRAND Licensing"
+      },
+      {
+        "id": "urn:ngm:class:royalty-free-licensing",
+        "label": "Royalty-Free Licensing"
+      },
+      {
+        "id": "urn:ngm:class:restful-api",
+        "label": "RESTful API"
+      },
+      {
+        "id": "urn:ngm:class:standard-protocols",
+        "label": "Standard Protocols"
+      },
+      {
+        "id": "urn:ngm:class:standardized-formats",
+        "label": "Common Data Formats"
+      },
+      {
         "id": "urn:ngm:class:cryptographic-ownership",
         "label": "Cryptographic Ownership"
       },
       {
         "id": "urn:ngm:class:double-spend-prevention",
         "label": "Double-Spending Prevention"
-      },
-      {
-        "id": "urn:ngm:class:emission-schedule",
-        "label": "Predictable Issuance Schedule"
-      },
-      {
-        "id": "urn:ngm:class:hard-money",
-        "label": "Hard Money Property"
-      },
-      {
-        "id": "urn:ngm:class:trustless-settlement",
-        "label": "Trustless Settlement"
-      },
-      {
-        "id": "urn:ngm:class:best-practices",
-        "label": "Best Practices"
-      },
-      {
-        "id": "urn:ngm:class:specification",
-        "label": "Specification"
       }
     ],
     "contrastsWith": [
@@ -780,8 +822,16 @@
         "label": "Proprietary Format"
       },
       {
+        "id": "urn:ngm:class:proprietary-standard",
+        "label": "Proprietary Standard"
+      },
+      {
         "id": "urn:ngm:class:vendor-lock-in",
         "label": "Vendor Lock-in"
+      },
+      {
+        "id": "urn:ngm:class:proprietary-protocol",
+        "label": "Proprietary Protocol"
       },
       {
         "id": "urn:ngm:class:commodity-money",
@@ -794,14 +844,6 @@
       {
         "id": "urn:ngm:class:gold-standard",
         "label": "Gold Standard"
-      },
-      {
-        "id": "urn:ngm:class:bank-deposit",
-        "label": "Bank Deposit"
-      },
-      {
-        "id": "urn:ngm:class:fiat-currency",
-        "label": "Fiat Currency"
       }
     ],
     "bridgesTo": [
@@ -834,8 +876,8 @@
         "label": "Supply Chain Provenance"
       },
       {
-        "id": "urn:ngm:class:gl-tf",
-        "label": "glTF"
+        "id": "urn:ngm:class:decentralised-identity",
+        "label": "Decentralised Identity"
       }
     ],
     "uses": [
@@ -864,19 +906,15 @@
         "label": "Shader"
       },
       {
-        "id": "urn:ngm:class:api-gateway",
-        "label": "API Gateway"
+        "id": "urn:ngm:class:request-for-comments",
+        "label": "Request for Comments"
       },
       {
-        "id": "urn:ngm:class:cross-chain-bridge",
-        "label": "Cross-Chain Bridge"
+        "id": "urn:ngm:class:technical-committee",
+        "label": "Technical Committee"
       }
     ],
     "supports": [
-      {
-        "id": "urn:ngm:class:level-of-detail",
-        "label": "Level of Detail"
-      },
       {
         "id": "urn:ngm:class:physics-simulation",
         "label": "Physics Simulation"
@@ -890,20 +928,24 @@
         "label": "Digital Rights Management"
       },
       {
+        "id": "urn:ngm:class:skeletal-animation",
+        "label": "Skeletal Animation"
+      },
+      {
+        "id": "urn:ngm:class:digital-sovereignty",
+        "label": "Digital Sovereignty"
+      },
+      {
+        "id": "urn:ngm:class:technology-transfer",
+        "label": "Technology Transfer"
+      },
+      {
         "id": "urn:ngm:class:decentralised-finance",
         "label": "Decentralised Finance"
       },
       {
         "id": "urn:ngm:class:multi-chain-ecosystem",
         "label": "Multi-Chain Ecosystem"
-      },
-      {
-        "id": "urn:ngm:class:content-creation",
-        "label": "Content Creation"
-      },
-      {
-        "id": "urn:ngm:class:digital-content-creation",
-        "label": "Digital Content Creation"
       }
     ],
     "standardizedBy": [
@@ -914,10 +956,6 @@
       {
         "id": "urn:ngm:class:khronos-group",
         "label": "Khronos Group"
-      },
-      {
-        "id": "urn:ngm:class:open-usd",
-        "label": "Pixar USD"
       },
       {
         "id": "urn:ngm:class:ieee",
@@ -938,6 +976,10 @@
       {
         "id": "urn:ngm:class:world-wide-web-consortium",
         "label": "World Wide Web Consortium"
+      },
+      {
+        "id": "urn:ngm:class:cosmos-ibc",
+        "label": "Cosmos IBC"
       }
     ],
     "partOf": [
@@ -966,19 +1008,15 @@
         "label": "Virtual World"
       },
       {
-        "id": "urn:ngm:class:monetary-system",
-        "label": "Monetary System"
+        "id": "urn:ngm:class:standards",
+        "label": "Standards Ecosystem"
       },
       {
-        "id": "urn:ngm:class:value-transfer",
-        "label": "Value Transfer"
+        "id": "urn:ngm:class:monetary-system",
+        "label": "Monetary System"
       }
     ],
     "relatedTo": [
-      {
-        "id": "urn:ngm:class:sc-content-and-assets",
-        "label": "Content and Assets"
-      },
       {
         "id": "urn:ngm:class:sc-platform-and-environment",
         "label": "Platform and Environment"
@@ -1004,8 +1042,12 @@
         "label": "VFX Tools"
       },
       {
-        "id": "urn:ngm:class:api",
-        "label": "API"
+        "id": "urn:ngm:class:bounding-volume-hierarchy",
+        "label": "Bounding Volume Hierarchy"
+      },
+      {
+        "id": "urn:ngm:class:directed-acyclic-graph",
+        "label": "Directed Acyclic Graph"
       }
     ]
   },
@@ -1313,6 +1355,14 @@
       "label": "3D Scene Exchange Protocol (SXP)"
     },
     {
+      "slug": "ai-in-games",
+      "label": "AI in Games"
+    },
+    {
+      "slug": "asset-format-standards",
+      "label": "Asset Format Standards"
+    },
+    {
       "slug": "cross-platform-digital-twins",
       "label": "Cross Platform Digital Twins"
     },
@@ -1329,12 +1379,20 @@
       "label": "Fiat Currency"
     },
     {
+      "slug": "language-modeling",
+      "label": "Language Modeling"
+    },
+    {
       "slug": "money",
       "label": "Money"
     },
     {
       "slug": "portability",
       "label": "Portability"
+    },
+    {
+      "slug": "procedural-and-hybrid-4-d",
+      "label": "Procedural and Hybrid 4D"
     },
     {
       "slug": "robotics-platform",
@@ -1365,5 +1423,117 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "openusd-intro",
+      "rel": "reference",
+      "resource": "https://openusd.org/release/intro.html"
+    },
+    {
+      "id": "pixar-openusd",
+      "rel": "reference",
+      "resource": "https://www.pixar.com/openusd"
+    },
+    {
+      "id": "lf-aousd-announcement",
+      "rel": "evidence",
+      "resource": "https://www.linuxfoundation.org/press/announcing-alliance-for-open-usd-aousd"
+    },
+    {
+      "id": "openusd-github",
+      "rel": "reference",
+      "resource": "https://github.com/PixarAnimationStudios/OpenUSD"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.apple.com/newsroom/2023/08/pixar-adobe-apple-autodesk-and-nvidia-form-alliance-for-openusd/"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://aousd.org/blog/foundations-of-open-3d-development-introducing-aousd-core-specification-1-0/"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://aousd.org/news/core-spec-announcement/"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://openusd.org/release/glossary.html"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://openusd.org/release/spec_usdz.html"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://openusd.org/release/api/hd_page_front.html"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://openusd.org/release/api/usd_physics_page_front.html"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://openusd.org/release/spec_usdpreviewsurface.html"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.linuxfoundation.org/press/aousd-drives-global-3d-data-interoperability-ai-workflows-with-core-spec-milestones-and-members"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://aousd.org/blog/aousd-year-in-review-a-landmark-year-for-openusd-standardization-and-growth-in-2025/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.khronos.org/assets/uploads/developers/presentations/State_of_3D_Asset_Interop_SIGGRAPH_2025.pdf"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://aousd.org/blog/announcing-openusd-v26-11-key-features-and-improvements/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://forum.aousd.org/t/openusd-v26-11-1-has-been-released/3063"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://docs.omniverse.nvidia.com/usd/latest/index.html"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://dev.epicgames.com/documentation/en-us/unreal-engine/universal-scene-description-in-unreal-engine"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://docs.blender.org/manual/en/latest/files/import_export/usd.html"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://developer.apple.com/documentation/usd"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://openpbr.org/"
+    }
+  ]
 }

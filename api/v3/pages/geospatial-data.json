@@ -62,6 +62,14 @@
       {
         "id": "urn:ngm:class:disaster-response",
         "label": "Disaster Response"
+      },
+      {
+        "id": "urn:ngm:class:geospatial-engine",
+        "label": "Geospatial Engine"
+      },
+      {
+        "id": "urn:ngm:class:venue-tethered-immersive-experience",
+        "label": "Venue-Tethered Immersive Experience"
       }
     ],
     "dependsOn": [
@@ -94,6 +102,18 @@
       {
         "id": "urn:ngm:class:spatial-index",
         "label": "Spatial Index"
+      },
+      {
+        "id": "urn:ngm:class:coordinate-system",
+        "label": "Coordinate System"
+      },
+      {
+        "id": "urn:ngm:class:lidar",
+        "label": "Lidar"
+      },
+      {
+        "id": "urn:ngm:class:point-cloud",
+        "label": "Point Cloud"
       }
     ],
     "supports": [],
@@ -125,6 +145,18 @@
       {
         "id": "urn:ngm:class:lidar",
         "label": "Lidar"
+      },
+      {
+        "id": "urn:ngm:class:sc-standards-and-interop",
+        "label": "Standards and Interoperability"
+      },
+      {
+        "id": "urn:ngm:class:spatial-data-structure",
+        "label": "Spatial Data Structure"
+      },
+      {
+        "id": "urn:ngm:class:geospatial-technology",
+        "label": "Geospatial Technology"
       }
     ]
   },
@@ -254,8 +286,8 @@
         "label": "Distributed Collaboration"
       },
       {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
       }
     ],
     "contrastsWith": [
@@ -302,6 +334,12 @@
         "label": "Robotics"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:ai-infrastructure",
@@ -342,8 +380,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -381,11 +419,20 @@
       }
     ]
   },
-  "wikilinks": [],
+  "wikilinks": [
+    {
+      "slug": "owl-thing",
+      "label": "owl:Thing"
+    }
+  ],
   "backlinks": [
     {
       "slug": "satellite-imagery",
       "label": "Satellite Imagery"
+    },
+    {
+      "slug": "spatial-metadata",
+      "label": "Spatial Metadata"
     }
   ],
   "reviewBinding": {

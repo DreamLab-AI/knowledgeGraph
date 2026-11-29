@@ -8,7 +8,7 @@ description: An Instruction Set Architecture (ISA) is the abstract contract betw
 maturity: mature
 quality: 0.62
 is-a:
-  - urn:ngm:class:cpu
+  - urn:ngm:class:central-processing-unit
 hasPart:
   - urn:ngm:class:compiler
 requires:
@@ -18,22 +18,22 @@ enables:
   - urn:ngm:class:virtual-machine
   - urn:ngm:class:compiler
 dependsOn:
-  - urn:ngm:class:cpu
+  - urn:ngm:class:central-processing-unit
 implements:
-  - urn:ngm:class:cpu
+  - urn:ngm:class:central-processing-unit
 contrastsWith:
   - urn:ngm:class:virtual-machine
 bridgesTo:
   - urn:ngm:class:compiler
 uses:
-  - urn:ngm:class:cpu
+  - urn:ngm:class:central-processing-unit
 supports:
   - urn:ngm:class:operating-system
   - urn:ngm:class:parallel-computing
 standardizedBy:
   - urn:ngm:class:open-source
 partOf:
-  - urn:ngm:class:cpu
+  - urn:ngm:class:central-processing-unit
 relatedTo:
   - urn:ngm:class:compiler
   - urn:ngm:class:virtual-machine

@@ -15,7 +15,7 @@ hasPart:
   - urn:ngm:class:io-t-infrastructure
 requires:
   - urn:ngm:class:iot-security
-  - urn:ngm:class:real-time-data-processing
+  - urn:ngm:class:real-time-processing
 enables:
   - urn:ngm:class:smart-city-infrastructure
   - urn:ngm:class:io-t-ai-integration

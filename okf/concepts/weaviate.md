@@ -10,7 +10,7 @@ quality: 0.6
 is-a:
   - urn:ngm:class:vector-database
 requires:
-  - urn:ngm:class:embeddings
+  - urn:ngm:class:embedding
 enables:
   - urn:ngm:class:semantic-search
   - urn:ngm:class:retrieval-augmented-generation

@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Optimisation is the mathematical and computational discipline concerned with finding the best solution \u2014 maximum or minimum \u2014 of an objective function subject to given constraints, across a search space of possible decisions or parameter configurations. It encompasses deterministic methods (linear programming, convex optimisation, gradient-based search), stochastic methods (simulated annealing, evolutionary algorithms, Monte Carlo sampling), and learned methods (differentiable optimisation, meta-learning, neural combinatorial solvers). Optimisation is the theoretical core of machine learning training, operations research, control engineering, signal processing, and resource scheduling. The choice of optimisation algorithm fundamentally determines convergence speed, solution quality, and computational cost across all application domains.",
+  "definition": "Optimisation is the mathematical and computational discipline of choosing, from a space of candidate decisions or parameter settings, the one that minimises or maximises an objective function, usually subject to constraints. It spans exact methods for structured problems, such as linear and convex programming, and approximate or stochastic methods for hard or black-box problems. It underpins the training of machine-learning models, operations research, control engineering and scientific computing.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:mathematical-foundations",
@@ -97,10 +97,6 @@
       }
     ],
     "bridgesTo": [
-      {
-        "id": "urn:ngm:class:quantum-computing",
-        "label": "Quantum Computing"
-      },
       {
         "id": "urn:ngm:class:quantum-computing",
         "label": "Quantum Computing"
@@ -245,6 +241,10 @@
         "label": "Computational Infrastructure"
       },
       {
+        "id": "urn:ngm:class:neural-network-architecture",
+        "label": "Neural Network Architecture"
+      },
+      {
         "id": "urn:ngm:class:optimisation-algorithm",
         "label": "Optimisation Algorithm"
       },
@@ -257,16 +257,12 @@
         "label": "Neural Network"
       },
       {
-        "id": "urn:ngm:class:dataset-curation",
-        "label": "Dataset Curation"
+        "id": "urn:ngm:class:data-curation",
+        "label": "Data Curation"
       },
       {
         "id": "urn:ngm:class:gpu-compute",
         "label": "GPU Compute"
-      },
-      {
-        "id": "urn:ngm:class:gradient-descent",
-        "label": "Gradient Descent"
       }
     ],
     "enables": [
@@ -287,6 +283,10 @@
         "label": "Neural Network"
       },
       {
+        "id": "urn:ngm:class:adaptive-npcs",
+        "label": "Adaptive NPCs"
+      },
+      {
         "id": "urn:ngm:class:autonomous-system",
         "label": "Autonomous Systems"
       },
@@ -295,12 +295,8 @@
         "label": "Computer Vision"
       },
       {
-        "id": "urn:ngm:class:generative-ai",
-        "label": "Generative AI"
-      },
-      {
-        "id": "urn:ngm:class:natural-language-processing",
-        "label": "Natural Language Processing"
+        "id": "urn:ngm:class:content-generation",
+        "label": "Content Generation"
       }
     ],
     "dependsOn": [
@@ -391,6 +387,10 @@
         "label": "Association Rule Learning"
       },
       {
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
+      },
+      {
         "id": "urn:ngm:class:data-governance",
         "label": "Data Governance"
       },
@@ -413,10 +413,6 @@
       {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
-      },
-      {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
       }
     ],
     "uses": [
@@ -489,8 +485,8 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -617,6 +613,14 @@
       "label": "Decision Theory"
     },
     {
+      "slug": "empirical-risk-minimisation",
+      "label": "Empirical Risk Minimisation"
+    },
+    {
+      "slug": "goodhart-s-law",
+      "label": "Goodhart's Law"
+    },
+    {
       "slug": "kinematics-model",
       "label": "Kinematics Model"
     },
@@ -645,5 +649,152 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://web.stanford.edu/~boyd/cvxbook/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/pdf/10.1145/87252.88081"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1007/BF02579150"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "http://stanford.edu/group/SOL/GBD/GBDandSOL.pdf"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://doi.org/10.2307/2975974"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1126/science.220.4598.671"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1412.6980"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1711.05101"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.cvxpy.org/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://docs.scipy.org/doc/scipy/reference/optimize.html"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1206.2944"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1907.10902"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://miplib.zib.de/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://developers.google.com/optimization"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/4235.996017"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1411.4028"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1304.3061"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://kellerjordan.github.io/posts/muon/"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://pytorch.org/blog/using-muon-optimizer-with-deepspeed/"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2502.16982"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2507.20534"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2602.15763"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2606.19348"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://developer.nvidia.com/blog/advancing-emerging-optimizers-for-accelerated-llm-training-with-nvidia-megatron/"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2502.15015"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2610.13036"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2509.02046"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://proceedings.neurips.cc/paper_files/paper/2025/file/bdcd9f6327db5877dee502cdec183159-Paper-Conference.pdf"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2606.21514"
+    }
+  ]
 }

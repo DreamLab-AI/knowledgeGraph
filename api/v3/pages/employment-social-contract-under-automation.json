@@ -63,10 +63,6 @@
         "label": "Workforce Transition"
       },
       {
-        "id": "urn:ngm:class:just-transition",
-        "label": "Workforce Transition"
-      },
-      {
         "id": "urn:ngm:class:social-cohesion",
         "label": "Social Cohesion"
       },
@@ -141,10 +137,6 @@
         "label": "Democratic Legitimacy"
       },
       {
-        "id": "urn:ngm:class:democratic-governance",
-        "label": "Democratic Legitimacy"
-      },
-      {
         "id": "urn:ngm:class:human-dignity",
         "label": "Human Dignity"
       },
@@ -175,10 +167,6 @@
       {
         "id": "urn:ngm:class:platform-economy",
         "label": "Platform Economy"
-      },
-      {
-        "id": "urn:ngm:class:ai-driven-workforce-displacement-registry",
-        "label": "Job Displacement"
       },
       {
         "id": "urn:ngm:class:reskilling",
@@ -217,10 +205,6 @@
         "label": "AI Ethics"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
-      },
-      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
       },
@@ -239,6 +223,10 @@
       {
         "id": "urn:ngm:class:algorithmic-accountability",
         "label": "Algorithmic Accountability"
+      },
+      {
+        "id": "urn:ngm:class:algorithmic-bias",
+        "label": "Algorithmic Bias"
       }
     ],
     "requires": [
@@ -301,8 +289,8 @@
         "label": "AI Governance Framework"
       },
       {
-        "id": "urn:ngm:class:ai-transparency-framework",
-        "label": "Ai Transparency Framework"
+        "id": "urn:ngm:class:transparency",
+        "label": "Transparency"
       },
       {
         "id": "urn:ngm:class:ai-governance",
@@ -336,7 +324,12 @@
       "label": "Governance Domain"
     }
   ],
-  "backlinks": [],
+  "backlinks": [
+    {
+      "slug": "labour-economics",
+      "label": "Labour Economics"
+    }
+  ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,

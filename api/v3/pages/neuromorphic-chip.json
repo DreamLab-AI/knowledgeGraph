@@ -15,7 +15,7 @@
     "state": "pending",
     "keys": []
   },
-  "definition": "A neuromorphic chip is a specialised integrated circuit designed to emulate the structure and dynamics of biological neural networks, employing analogue or mixed-signal circuits to implement spiking neuron models that process information through sparse, event-driven spikes rather than continuous clock-driven computation. This brain-inspired architecture achieves orders-of-magnitude improvements in energy efficiency for pattern recognition, sensory processing, and on-device inference compared with conventional von Neumann processors. Representative implementations include IBM TrueNorth and Intel Loihi.",
+  "definition": "Neuromorphic Chips is a artificial intelligence concept and a type of Inference Hardware. that enables Ultra-Low-Power AI.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-infrastructure",
@@ -44,6 +44,10 @@
       {
         "id": "urn:ngm:class:tiny-ml",
         "label": "TinyML"
+      },
+      {
+        "id": "urn:ngm:class:power-efficient-ai",
+        "label": "Ultra-Low-Power AI"
       }
     ],
     "dependsOn": [],
@@ -84,6 +88,10 @@
       {
         "id": "urn:ngm:class:tensor-processing-unit",
         "label": "Tensor Processing Unit"
+      },
+      {
+        "id": "urn:ngm:class:inference-hardware",
+        "label": "Inference Hardware"
       }
     ]
   },
@@ -301,6 +309,10 @@
       {
         "id": "urn:ngm:class:serverless-architecture",
         "label": "Serverless Computing"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -351,8 +363,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -410,12 +422,24 @@
     {
       "slug": "artificial-intelligence",
       "label": "ArtificialIntelligenceDomain"
+    },
+    {
+      "slug": "ultra-low-power-ai",
+      "label": "Ultra-Low-Power AI"
+    },
+    {
+      "slug": "inference-hardware",
+      "label": "Inference Hardware"
     }
   ],
   "backlinks": [
     {
       "slug": "intel-loihi",
       "label": "Intel Loihi"
+    },
+    {
+      "slug": "processor",
+      "label": "Processor"
     }
   ],
   "reviewBinding": {

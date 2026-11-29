@@ -4,7 +4,7 @@ type: Class
 title: Bitcoin As Money
 resource: urn:ngm:class:bitcoin-proof-of-work-protocol-as-money
 domain: blockchain
-description: "Bitcoin As Money is the analytical framework within monetary economics and philosophy that interrogates wher Bitcoin — the fixed-supply, decentralised, proof-of-work-secured digital commodity created by Satoshi Nakamoto — satisfies the classical three functions of money: medium of exchang..."
+description: "Bitcoin As Money is the body of monetary theory, empirical evidence and policy argument that tests whether bitcoin, a fixed-supply digital bearer asset secured by proof-of-work and issued by no central authority, performs the classical functions of money: store of value, medium of exchange and unit of account. The question bears on how regulators, accountants, banks and states classify and treat t"
 maturity: established
 quality: 0.52
 is-a:
@@ -37,11 +37,10 @@ enables:
   - urn:ngm:class:cross-border-payments
   - urn:ngm:class:censorship-resistant-payments
   - urn:ngm:class:financial-inclusion
-  - urn:ngm:class:micropayments
+  - urn:ngm:class:micropayment
   - urn:ngm:class:sovereign-reserve-asset
   - urn:ngm:class:circular-bitcoin-economy
   - urn:ngm:class:machine-commerce
-  - urn:ngm:class:cross-border-payments
 dependsOn:
   - urn:ngm:class:bitcoin-proof-of-work-protocol
   - urn:ngm:class:social-consensus
@@ -50,13 +49,13 @@ dependsOn:
   - urn:ngm:class:regulatory-clarity
   - urn:ngm:class:network-effects
   - urn:ngm:class:price-stability
+  - urn:ngm:class:bitcoin
 implements:
   - urn:ngm:class:austrian-hard-money-theory
   - urn:ngm:class:fixed-supply-monetary-policy
   - urn:ngm:class:programmable-money
   - urn:ngm:class:sound-money-principles
   - urn:ngm:class:commodity-money-model
-  - urn:ngm:class:programmable-money
 contrastsWith:
   - urn:ngm:class:fiat-money
   - urn:ngm:class:gold-standard
@@ -69,7 +68,7 @@ bridgesTo:
 uses:
   - urn:ngm:class:chivo-wallet
   - urn:ngm:class:fedimint
-  - urn:ngm:class:l-402-protocol
+  - urn:ngm:class:l-402
   - urn:ngm:class:rgb-protocol
   - urn:ngm:class:cashu
   - urn:ngm:class:lightning-network
@@ -88,23 +87,19 @@ standardizedBy:
   - urn:ngm:class:imf-crypto-asset-classification-framework
   - urn:ngm:class:bolt-specifications
   - urn:ngm:class:nakamoto-2008-bitcoin-whitepaper
-  - urn:ngm:class:nakamoto-2008-bitcoin-whitepaper
   - urn:ngm:class:bip32-hd-wallets
-  - urn:ngm:class:bolt-specifications
 relatedTo:
-  - urn:ngm:class:austrian-economics
   - urn:ngm:class:digital-gold
   - urn:ngm:class:el-salvador
   - urn:ngm:class:financial-inclusion
   - urn:ngm:class:hyperbitcoinization
   - urn:ngm:class:monetary-policy
   - urn:ngm:class:remittances
-  - urn:ngm:class:sound-money
   - urn:ngm:class:bitcoin-proof-of-work-protocol
   - urn:ngm:class:micro-strategy
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T01:00:00Z"}
 ---
 
 # Bitcoin As Money
 
-Bitcoin As Money is the analytical framework within monetary economics and philosophy that interrogates wher Bitcoin — the fixed-supply, decentralised, proof-of-work-secured digital commodity created by Satoshi Nakamoto — satisfies the classical three functions of money: medium of exchang...
+Bitcoin As Money is the body of monetary theory, empirical evidence and policy argument that tests whether bitcoin, a fixed-supply digital bearer asset secured by proof-of-work and issued by no central authority, performs the classical functions of money: store of value, medium of exchange and unit of account. The question bears on how regulators, accountants, banks and states classify and treat the asset.

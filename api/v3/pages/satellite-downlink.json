@@ -79,42 +79,42 @@
   },
   "sources": [
     {
-      "id": "reference",
+      "id": "1",
       "rel": "reference",
       "resource": "https://www.nasa.gov/smallsat-institute/sst-soa/soa-communications/"
     },
     {
-      "id": "reference",
+      "id": "2",
       "rel": "reference",
       "resource": "https://science.nasa.gov/learn/basics-of-space-flight/chapter10-1/"
     },
     {
-      "id": "reference",
+      "id": "3",
       "rel": "reference",
       "resource": "https://science.nasa.gov/learn/basics-of-space-flight/chapter18-3/"
     },
     {
-      "id": "reference",
+      "id": "4",
       "rel": "reference",
       "resource": "https://deepspace.jpl.nasa.gov/dsndocs/810-005/"
     },
     {
-      "id": "reference",
+      "id": "5",
       "rel": "reference",
       "resource": "https://ccsds.org/Pubs/401x0b32.pdf"
     },
     {
-      "id": "reference",
+      "id": "6",
       "rel": "reference",
       "resource": "https://www.itu.int/dms_pub/itu-r/opb/hdb/R-HDB-56-2011-PDF-E.pdf"
     },
     {
-      "id": "reference",
+      "id": "7",
       "rel": "reference",
       "resource": "https://science.nasa.gov/learn/basics-of-space-flight/chapter6-4/"
     },
     {
-      "id": "reference",
+      "id": "8",
       "rel": "reference",
       "resource": "https://www.nasa.gov/directorates/stmd/tech-demo-missions-program/laser-communications-relay-demonstration-lcrd-overview/"
     }

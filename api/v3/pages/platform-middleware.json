@@ -34,8 +34,8 @@
     "requires": [],
     "enables": [
       {
-        "id": "urn:ngm:class:system-interoperability",
-        "label": "System Interoperability"
+        "id": "urn:ngm:class:interoperability",
+        "label": "Interoperability"
       }
     ],
     "dependsOn": [],
@@ -179,8 +179,8 @@
         "label": "Spatial Computing"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:serverless-architecture",
@@ -191,8 +191,8 @@
         "label": "API Gateway"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:platform-engineering",
@@ -396,8 +396,8 @@
       "label": "Software Infrastructure"
     },
     {
-      "slug": "system-interoperability",
-      "label": "System Interoperability"
+      "slug": "interoperability",
+      "label": "Interoperability"
     }
   ],
   "backlinks": [

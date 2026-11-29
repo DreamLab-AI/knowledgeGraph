@@ -4,7 +4,7 @@ type: Class
 title: Economic Mechanism
 resource: urn:ngm:class:economic-mechanism
 domain: blockchain
-description: An Economic Mechanism is a structured system of incentives, penalties, and resource allocation rules designed to align participant behavior with desired network outcomes, drawing from mechanism design theory to create game-theoretic environments where rational self-interested actors produce collectively beneficial outcomes without central coordination.
+description: An economic mechanism is a rule set that allocates resources and shapes behaviour by attaching rewards, prices and penalties to participants' choices, so that self-interested agents produce an outcome the designer wants. Rooted in mechanism design, it is applied to auctions, matching markets and public policy, and in blockchain systems to block rewards, fee markets, staking and slashing that secur
 maturity: established
 quality: 0.72
 is-a:
@@ -39,11 +39,11 @@ supports:
 partOf:
   - urn:ngm:class:tokenomics
 relatedTo:
-  - urn:ngm:class:gas-mechanism
+  - urn:ngm:class:gas
   - urn:ngm:class:proof-of-stake
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:00:54Z"}
 ---
 
 # Economic Mechanism
 
-An Economic Mechanism is a structured system of incentives, penalties, and resource allocation rules designed to align participant behavior with desired network outcomes, drawing from mechanism design theory to create game-theoretic environments where rational self-interested actors produce collectively beneficial outcomes without central coordination.
+An economic mechanism is a rule set that allocates resources and shapes behaviour by attaching rewards, prices and penalties to participants' choices, so that self-interested agents produce an outcome the designer wants. Rooted in mechanism design, it is applied to auctions, matching markets and public policy, and in blockchain systems to block rewards, fee markets, staking and slashing that secure a network without a central authority.

@@ -20,7 +20,7 @@ uses:
   - urn:ngm:class:transaction
 relatedTo:
   - urn:ngm:class:smart-contract
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:digital-twin
   - urn:ngm:class:consensus-mechanism
   - urn:ngm:class:state-estimation

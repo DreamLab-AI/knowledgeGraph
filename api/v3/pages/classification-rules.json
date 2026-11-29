@@ -4,18 +4,18 @@
   "slug": "classification-rules",
   "public": true,
   "classIri": "urn:ngm:class:classification-rules",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Classification Rules are explicit logical statements, typically in an if-then form, that assign instances or entities to predefined categories based on the values of their attributes or the satisfaction of specified conditions. Derived from rule-learning algorithms, expert elicitation, or ontology reasoning, classification rules provide interpretable, auditable decision logic for categorising data points in machine learning, knowledge engineering, and regulatory compliance contexts. They contrast with black-box classifiers by exposing their decision rationale directly as symbolic propositions.",
+  "definition": "Classification rules are explicit conditional statements, usually of the form \"if these conditions hold, then assign this class\", that place an instance in one of a set of predefined categories. They may be written by experts, induced from labelled examples, mined from data or derived by a reasoner over an ontology. Because the decision logic is symbolic and readable, rule-based classifiers can be audited, which distinguishes them from opaque statistical models.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:inference-engine",
@@ -187,10 +187,6 @@
         "label": "Natural Language Processing"
       },
       {
-        "id": "urn:ngm:class:neuro-symbolic-ai",
-        "label": "Neurosymbolic AI"
-      },
-      {
         "id": "urn:ngm:class:knowledge-graph",
         "label": "Knowledge Graph"
       }
@@ -313,20 +309,20 @@
         "label": "Knowledge Representation"
       },
       {
-        "id": "urn:ngm:class:formal-language",
-        "label": "Formal Language"
+        "id": "urn:ngm:class:gpu-acceleration",
+        "label": "GPU Acceleration"
       },
       {
-        "id": "urn:ngm:class:proof-theory",
-        "label": "Proof Theory"
+        "id": "urn:ngm:class:hardware-accelerator",
+        "label": "Hardware Accelerator"
       },
       {
-        "id": "urn:ngm:class:computational-infrastructure",
-        "label": "Computational Infrastructure"
+        "id": "urn:ngm:class:inference-runtime",
+        "label": "Inference Runtime"
       },
       {
-        "id": "urn:ngm:class:neural-network",
-        "label": "Neural Network"
+        "id": "urn:ngm:class:model-training",
+        "label": "Model Training"
       }
     ],
     "enables": [
@@ -385,16 +381,16 @@
         "label": "Compute Resource"
       },
       {
+        "id": "urn:ngm:class:deep-learning",
+        "label": "Deep Learning"
+      },
+      {
+        "id": "urn:ngm:class:model-deployment",
+        "label": "Model Deployment"
+      },
+      {
         "id": "urn:ngm:class:model-training",
         "label": "Model Training"
-      },
-      {
-        "id": "urn:ngm:class:neural-network",
-        "label": "Neural Network"
-      },
-      {
-        "id": "urn:ngm:class:trained-model",
-        "label": "Trained Model"
       }
     ],
     "implements": [
@@ -409,6 +405,14 @@
       {
         "id": "urn:ngm:class:ontology",
         "label": "Ontology"
+      },
+      {
+        "id": "urn:ngm:class:distributed-inference",
+        "label": "Distributed Inference"
+      },
+      {
+        "id": "urn:ngm:class:model-serving",
+        "label": "Model Serving"
       },
       {
         "id": "urn:ngm:class:inference-engine",
@@ -437,8 +441,8 @@
         "label": "Fine-Tuning"
       },
       {
-        "id": "urn:ngm:class:training",
-        "label": "Training"
+        "id": "urn:ngm:class:model-training",
+        "label": "Model Training"
       },
       {
         "id": "urn:ngm:class:fuzzy-logic",
@@ -459,6 +463,14 @@
         "label": "Linked Data"
       },
       {
+        "id": "urn:ngm:class:cloud-computing",
+        "label": "Cloud Computing"
+      },
+      {
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
+      },
+      {
         "id": "urn:ngm:class:edge-computing",
         "label": "Edge Computing"
       },
@@ -473,14 +485,6 @@
       {
         "id": "urn:ngm:class:machine-learning",
         "label": "Machine Learning"
-      },
-      {
-        "id": "urn:ngm:class:natural-language-processing",
-        "label": "Natural Language Processing"
-      },
-      {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
       }
     ],
     "uses": [
@@ -513,8 +517,8 @@
         "label": "Reasoning"
       },
       {
-        "id": "urn:ngm:class:hardware-acceleration",
-        "label": "Hardware Acceleration"
+        "id": "urn:ngm:class:ai-model",
+        "label": "AI Model"
       }
     ],
     "supports": [
@@ -539,16 +543,16 @@
         "label": "Symbolic AI"
       },
       {
+        "id": "urn:ngm:class:ai-governance",
+        "label": "AI Governance"
+      },
+      {
+        "id": "urn:ngm:class:model-monitoring",
+        "label": "Model Monitoring"
+      },
+      {
         "id": "urn:ngm:class:model-serving",
         "label": "Model Serving"
-      },
-      {
-        "id": "urn:ngm:class:artificial-intelligence",
-        "label": "Artificial Intelligence"
-      },
-      {
-        "id": "urn:ngm:class:constraint-satisfaction",
-        "label": "Constraint Satisfaction"
       }
     ],
     "standardizedBy": [
@@ -734,5 +738,107 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1511.01644"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1007/BF00116835"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.cs.cmu.edu/~wcohen/postscript/ml-95-ripper.pdf"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1007/BF00116251"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/2488388.2488425"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/0004-3702(82)90020-0"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/owl2-overview/"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://www.w3.org/submissions/SWRL/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1007/s10817-013-9296-3"
+    },
+    {
+      "id": "10",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/shacl/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://spamassassin.apache.org/"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://www.legislation.gov.uk/ukpga/2023/50"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2501.03888"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2507.10546"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://docs.drools.org/latest/drools-docs/drools/rule-engine/index.html"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://kie.apache.org/"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.clipsrules.net/"
+    },
+    {
+      "id": "18",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/news/ai-omnibus-enters-force"
+    },
+    {
+      "id": "20",
+      "rel": "standard",
+      "resource": "https://www.legislation.gov.uk/ukpga/2025/18/part/5/chapter/1/crossheading/automated-decisionmaking"
+    }
+  ]
 }

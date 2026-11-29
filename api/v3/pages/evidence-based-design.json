@@ -39,10 +39,6 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:usability-testing",
-        "label": "Usability Testing"
-      },
-      {
         "id": "urn:ngm:class:user-research",
         "label": "User Research"
       }
@@ -172,8 +168,8 @@
         "label": "Interaction Design"
       },
       {
-        "id": "urn:ngm:class:evaluation-benchmarks-and-leaderboards",
-        "label": "Evaluation benchmarks and leaderboards"
+        "id": "urn:ngm:class:benchmark-evaluation",
+        "label": "Benchmark Evaluation"
       },
       {
         "id": "urn:ngm:class:immersive-entertainment",

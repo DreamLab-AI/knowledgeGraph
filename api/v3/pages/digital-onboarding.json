@@ -272,12 +272,20 @@
   "inheritedRelations": {
     "hasPart": [
       {
+        "id": "urn:ngm:class:audit-logging",
+        "label": "Audit Logging"
+      },
+      {
         "id": "urn:ngm:class:biometric-verification",
         "label": "Biometric Verification"
       },
       {
         "id": "urn:ngm:class:database-verification",
         "label": "Database Verification"
+      },
+      {
+        "id": "urn:ngm:class:document-authentication",
+        "label": "Document Authentication"
       },
       {
         "id": "urn:ngm:class:document-verification",
@@ -294,14 +302,6 @@
       {
         "id": "urn:ngm:class:mobile-network-operator-data",
         "label": "Mobile Network Operator Data"
-      },
-      {
-        "id": "urn:ngm:class:risk-scoring-engine",
-        "label": "Risk Scoring Engine"
-      },
-      {
-        "id": "urn:ngm:class:control-activity",
-        "label": "Control Activity"
       }
     ],
     "requires": [
@@ -322,23 +322,27 @@
         "label": "Consent Mechanism"
       },
       {
+        "id": "urn:ngm:class:database-lookup",
+        "label": "Database Lookup"
+      },
+      {
         "id": "urn:ngm:class:identity-evidence",
         "label": "Identity Evidence"
       },
       {
+        "id": "urn:ngm:class:optical-character-recognition",
+        "label": "Optical Character Recognition"
+      },
+      {
         "id": "urn:ngm:class:trusted-issuer",
         "label": "Trusted Issuer"
-      },
-      {
-        "id": "urn:ngm:class:audit-trail",
-        "label": "Audit Trail"
-      },
-      {
-        "id": "urn:ngm:class:business-process-management",
-        "label": "Business Process Management"
       }
     ],
     "enables": [
+      {
+        "id": "urn:ngm:class:access-control",
+        "label": "Access Control"
+      },
       {
         "id": "urn:ngm:class:account-opening",
         "label": "Account Opening"
@@ -366,10 +370,6 @@
       {
         "id": "urn:ngm:class:sanctions-compliance",
         "label": "Sanctions Compliance"
-      },
-      {
-        "id": "urn:ngm:class:verifiable-credentials",
-        "label": "Verifiable Credential"
       }
     ],
     "dependsOn": [
@@ -390,6 +390,10 @@
         "label": "Deep Learning"
       },
       {
+        "id": "urn:ngm:class:machine-learning",
+        "label": "Machine Learning"
+      },
+      {
         "id": "urn:ngm:class:optical-character-recognition",
         "label": "Optical Character Recognition"
       },
@@ -400,10 +404,6 @@
       {
         "id": "urn:ngm:class:business-process-management",
         "label": "Business Process Management"
-      },
-      {
-        "id": "urn:ngm:class:data-governance",
-        "label": "Data Governance"
       }
     ],
     "implements": [
@@ -420,6 +420,10 @@
         "label": "ICAO 9303"
       },
       {
+        "id": "urn:ngm:class:identity-proofing",
+        "label": "Identity Proofing"
+      },
+      {
         "id": "urn:ngm:class:iso-iec",
         "label": "ISO/IEC 30107"
       },
@@ -428,19 +432,19 @@
         "label": "ISO/IEC 19794"
       },
       {
-        "id": "urn:ngm:class:nist-800-63",
-        "label": "NIST 800-63"
+        "id": "urn:ngm:class:nist-sp-800-63",
+        "label": "NIST SP 800-63"
       },
       {
         "id": "urn:ngm:class:uk-diatf",
         "label": "UK DIATF"
-      },
-      {
-        "id": "urn:ngm:class:continuous-controls-monitoring",
-        "label": "Continuous Controls Monitoring"
       }
     ],
     "contrastsWith": [
+      {
+        "id": "urn:ngm:class:authentication",
+        "label": "Authentication"
+      },
       {
         "id": "urn:ngm:class:authorisation",
         "label": "Authorisation"
@@ -468,13 +472,21 @@
       {
         "id": "urn:ngm:class:detective-control",
         "label": "Detective Control"
-      },
-      {
-        "id": "urn:ngm:class:manual-control",
-        "label": "Manual Control"
       }
     ],
     "bridgesTo": [
+      {
+        "id": "urn:ngm:class:customer-due-diligence",
+        "label": "Customer Due Diligence"
+      },
+      {
+        "id": "urn:ngm:class:decentralised-identity",
+        "label": "Decentralised Identity"
+      },
+      {
+        "id": "urn:ngm:class:verifiable-credentials",
+        "label": "Verifiable Credential"
+      },
       {
         "id": "urn:ngm:class:enterprise-risk-management",
         "label": "Enterprise Risk Management"
@@ -494,18 +506,6 @@
       {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
-      },
-      {
-        "id": "urn:ngm:class:federated-identity",
-        "label": "Federated Identity"
-      },
-      {
-        "id": "urn:ngm:class:audit",
-        "label": "Audit"
-      },
-      {
-        "id": "urn:ngm:class:esg",
-        "label": "ESG"
       }
     ],
     "uses": [
@@ -514,12 +514,24 @@
         "label": "Convolutional Neural Network"
       },
       {
+        "id": "urn:ngm:class:cryptographic-signature",
+        "label": "Cryptographic Signature"
+      },
+      {
         "id": "urn:ngm:class:face-recognition",
         "label": "Face Match"
       },
       {
+        "id": "urn:ngm:class:facial-recognition",
+        "label": "Facial Recognition"
+      },
+      {
         "id": "urn:ngm:class:machine-readable-zone",
         "label": "Machine-Readable Zone"
+      },
+      {
+        "id": "urn:ngm:class:natural-language-processing",
+        "label": "Natural Language Processing"
       },
       {
         "id": "urn:ngm:class:near-field-communication",
@@ -528,24 +540,16 @@
       {
         "id": "urn:ngm:class:zero-knowledge-proof",
         "label": "Zero-Knowledge Proof"
-      },
-      {
-        "id": "urn:ngm:class:audit",
-        "label": "Audit Management System"
-      },
-      {
-        "id": "urn:ngm:class:data-loss-prevention",
-        "label": "Data Loss Prevention"
-      },
-      {
-        "id": "urn:ngm:class:grc-software",
-        "label": "GRC Software"
       }
     ],
     "supports": [
       {
         "id": "urn:ngm:class:financial-services",
         "label": "Financial Services Onboarding"
+      },
+      {
+        "id": "urn:ngm:class:fraud-detection",
+        "label": "Fraud Detection"
       },
       {
         "id": "urn:ngm:class:gambling-regulation",
@@ -560,23 +564,23 @@
         "label": "Online Safety Act"
       },
       {
+        "id": "urn:ngm:class:regulatory-compliance",
+        "label": "Regulatory Compliance"
+      },
+      {
         "id": "urn:ngm:class:telecommunications",
         "label": "Telecommunications"
       },
       {
         "id": "urn:ngm:class:travel-and-border-control",
         "label": "Travel and Border Control"
-      },
-      {
-        "id": "urn:ngm:class:web3-compliance",
-        "label": "Web3 Compliance"
-      },
-      {
-        "id": "urn:ngm:class:aml-kyc-compliance",
-        "label": "AML KYC Compliance"
       }
     ],
     "standardizedBy": [
+      {
+        "id": "urn:ngm:class:eidas-regulation",
+        "label": "eIDAS Regulation"
+      },
       {
         "id": "urn:ngm:class:etsi",
         "label": "ETSI"
@@ -594,23 +598,23 @@
         "label": "ICAO"
       },
       {
-        "id": "urn:ngm:class:ico",
-        "label": "ICO"
+        "id": "urn:ngm:class:initial-coin-offering",
+        "label": "Initial Coin Offering"
       },
       {
         "id": "urn:ngm:class:iso",
         "label": "ISO"
       },
       {
-        "id": "urn:ngm:class:nist",
-        "label": "NIST"
-      },
-      {
-        "id": "urn:ngm:class:ofcom",
-        "label": "Ofcom"
+        "id": "urn:ngm:class:iso-iec",
+        "label": "ISO/IEC 30107"
       }
     ],
     "partOf": [
+      {
+        "id": "urn:ngm:class:identity-management",
+        "label": "Identity Management"
+      },
       {
         "id": "urn:ngm:class:identity-verification",
         "label": "Identity Verification"
@@ -650,8 +654,16 @@
         "label": "Digital Identity Wallet"
       },
       {
+        "id": "urn:ngm:class:identity-management",
+        "label": "Identity Management"
+      },
+      {
         "id": "urn:ngm:class:presentation-attack-detection",
         "label": "Presentation Attack Detection"
+      },
+      {
+        "id": "urn:ngm:class:privacy-preserving-computation",
+        "label": "Privacy-Preserving Computation"
       },
       {
         "id": "urn:ngm:class:self-sovereign-identity",
@@ -660,14 +672,6 @@
       {
         "id": "urn:ngm:class:synthetic-identity-fraud",
         "label": "Synthetic Identity Fraud"
-      },
-      {
-        "id": "urn:ngm:class:access-control-system",
-        "label": "Access Control System"
-      },
-      {
-        "id": "urn:ngm:class:ai-risks",
-        "label": "AI Risks"
       }
     ]
   },
@@ -676,6 +680,10 @@
     {
       "slug": "digital-workplace-platform",
       "label": "Digital Workplace Platform"
+    },
+    {
+      "slug": "onboarding",
+      "label": "Onboarding"
     }
   ],
   "reviewBinding": {

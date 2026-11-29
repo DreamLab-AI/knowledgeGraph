@@ -17,14 +17,12 @@ hasPart:
   - urn:ngm:class:distribution-mechanism
 requires:
   - urn:ngm:class:custody
-  - urn:ngm:class:kyc-aml
+  - urn:ngm:class:aml-kyc-compliance
   - urn:ngm:class:digital-identity
   - urn:ngm:class:regulatory-framework
   - urn:ngm:class:smart-contract-platform
-  - urn:ngm:class:kyc-aml
-  - urn:ngm:class:custody
 enables:
-  - urn:ngm:class:automated-compliance
+  - urn:ngm:class:compliance-automation
   - urn:ngm:class:fractional-ownership
   - urn:ngm:class:global-capital-access
   - urn:ngm:class:24-7-trading

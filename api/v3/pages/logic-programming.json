@@ -216,10 +216,6 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
       },
@@ -256,6 +252,10 @@
     }
   ],
   "backlinks": [
+    {
+      "slug": "answer-set-programming",
+      "label": "Answer Set Programming"
+    },
     {
       "slug": "automated-reasoning",
       "label": "Automated Reasoning"

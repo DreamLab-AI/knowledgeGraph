@@ -4,7 +4,7 @@ type: Class
 title: "ETSI Domain: Data Management + AI"
 resource: urn:ngm:class:etsi-domain-data-management-ai
 domain: artificial-intelligence
-description: Crossover domain for ETSI metaverse categorisation addressing data infrastructure supporting AI/ML workflows, training data management, model versioning, and inference serving.
+description: "ETSI Domain: Data Management + AI is a crossover classification in the ETSI domain taxonomy for the data infrastructure that machine-learning systems depend on: training-data storage and versioning, feature management, experiment tracking, model registries, inference serving and monitoring. It groups the components of MLOps that are neither purely data management nor purely modelling, and it is cl"
 maturity: established
 quality: 0.35
 is-a:
@@ -16,10 +16,10 @@ hasPart:
   - urn:ngm:class:model-registry
   - urn:ngm:class:feature-store
   - urn:ngm:class:training-data-repository
-  - urn:ngm:class:data-pipelines
+  - urn:ngm:class:data-pipeline
   - urn:ngm:class:data-versioning
 requires:
-  - urn:ngm:class:ai-machine-learning
+  - urn:ngm:class:machine-learning
   - urn:ngm:class:data-management
   - urn:ngm:class:mlops
   - urn:ngm:class:data-storage
@@ -33,9 +33,8 @@ enables:
   - urn:ngm:class:inference-serving
 dependsOn:
   - urn:ngm:class:mlops
-  - urn:ngm:class:data-pipelines
-  - urn:ngm:class:distributed-systems
-  - urn:ngm:class:infrastructuredomain
+  - urn:ngm:class:data-pipeline
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:etsi-domain-ai-data-mgmt
 implements:
   - urn:ngm:class:etsi-domain-ai-data-mgmt
@@ -60,6 +59,7 @@ supports:
   - urn:ngm:class:conformity-assessment
   - urn:ngm:class:etsi-domain-taxonomy
   - urn:ngm:class:ai-governance-and-ethics
+  - urn:ngm:class:trustworthy-ai
 standardizedBy:
   - urn:ngm:class:etsi
   - urn:ngm:class:iso-iec-jtc-1-sc-42
@@ -74,9 +74,9 @@ relatedTo:
   - urn:ngm:class:continuous-integration
   - urn:ngm:class:continuous-deployment
   - urn:ngm:class:data-governance
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:00:00Z"}
 ---
 
 # ETSI Domain: Data Management + AI
 
-Crossover domain for ETSI metaverse categorisation addressing data infrastructure supporting AI/ML workflows, training data management, model versioning, and inference serving.
+ETSI Domain: Data Management + AI is a crossover classification in the ETSI domain taxonomy for the data infrastructure that machine-learning systems depend on: training-data storage and versioning, feature management, experiment tracking, model registries, inference serving and monitoring. It groups the components of MLOps that are neither purely data management nor purely modelling, and it is closely tied to the data-governance duties of the EU AI Act.

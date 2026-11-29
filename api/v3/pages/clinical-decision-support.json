@@ -485,6 +485,10 @@
       "label": "Evidence-Based Medicine"
     },
     {
+      "slug": "healthcare-triage",
+      "label": "Healthcare Triage"
+    },
+    {
       "slug": "knowledge-graphing",
       "label": "Knowledge Graphing"
     },
@@ -495,6 +499,10 @@
     {
       "slug": "medical-diagnosis-ai",
       "label": "Medical Diagnosis AI"
+    },
+    {
+      "slug": "statistical-decision-theory",
+      "label": "Statistical Decision Theory"
     },
     {
       "slug": "time-series-forecasting",

@@ -17,22 +17,21 @@ hasPart:
   - urn:ngm:class:devops
   - urn:ngm:class:continuous-integration
   - urn:ngm:class:software-design-patterns
-  - urn:ngm:class:software-development-process
+  - urn:ngm:class:software-development
   - urn:ngm:class:version-control
   - urn:ngm:class:testing-process
-  - urn:ngm:class:microservices-architecture
+  - urn:ngm:class:microservices
   - urn:ngm:class:code-generation
   - urn:ngm:class:programming-language
 requires:
   - urn:ngm:class:version-control
   - urn:ngm:class:agile-software-development
   - urn:ngm:class:code-review
-  - urn:ngm:class:agile-software-development
 enables:
   - urn:ngm:class:system-integration
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:platform-engineering
-  - urn:ngm:class:microservices-architecture
+  - urn:ngm:class:microservices
   - urn:ngm:class:api-gateway
   - urn:ngm:class:testing-infrastructure
 contrastsWith:

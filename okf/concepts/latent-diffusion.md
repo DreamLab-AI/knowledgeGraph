@@ -9,12 +9,10 @@ maturity: established
 quality: 0.73
 is-a:
   - urn:ngm:class:diffusion-model
-  - urn:ngm:class:diffusion-models
 hasPart:
   - urn:ngm:class:encoder-decoder
   - urn:ngm:class:denoising-score-matching
   - urn:ngm:class:noise-schedule
-  - urn:ngm:class:encoder-decoder
 requires:
   - urn:ngm:class:variational-autoencoder
   - urn:ngm:class:u-net
@@ -25,7 +23,6 @@ enables:
   - urn:ngm:class:inpainting
   - urn:ngm:class:image-to-image-translation
   - urn:ngm:class:video-generation
-  - urn:ngm:class:inpainting
 implements:
   - urn:ngm:class:score-based-generative-model
 contrastsWith:
@@ -34,7 +31,6 @@ contrastsWith:
 bridgesTo:
   - urn:ngm:class:augmented-reality-content-creation
   - urn:ngm:class:digital-twin
-  - urn:ngm:class:ar-content-creation
 uses:
   - urn:ngm:class:clip
   - urn:ngm:class:classifier-free-guidance
@@ -45,9 +41,8 @@ partOf:
 relatedTo:
   - urn:ngm:class:generative-model
   - urn:ngm:class:latent-space
-  - urn:ngm:class:transformer
+  - urn:ngm:class:transformer-architecture
   - urn:ngm:class:foundation-model
-  - urn:ngm:class:latent-space
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

@@ -24,14 +24,12 @@ implements:
   - urn:ngm:class:privacy-framework
   - urn:ngm:class:transparency-principle
   - urn:ngm:class:accountability
-  - urn:ngm:class:accountability
 contrastsWith:
   - urn:ngm:class:terms-of-service
   - urn:ngm:class:cookie-policy
 bridgesTo:
-  - urn:ngm:class:ai-transparency-framework
+  - urn:ngm:class:transparency
   - urn:ngm:class:automated-decision-making
-  - urn:ngm:class:ai-transparency-framework
 uses:
   - urn:ngm:class:data-privacy-vocabulary
   - urn:ngm:class:odrl

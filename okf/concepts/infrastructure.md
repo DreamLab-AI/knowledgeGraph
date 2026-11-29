@@ -4,7 +4,7 @@ type: Class
 title: Infrastructure
 resource: urn:ngm:class:infrastructure
 domain: infrastructure
-description: The Infrastructure domain encompasses the foundational computing, networking, storage, data-management, security, and software-engineering systems that underpin every other technology domain. It is the substrate on which artificial-intelligence, spatial-computing, blockchain, robotics, and distributed-collaboration applications operate, spanning cloud and compute platforms, communications networks
+description: Infrastructure is the foundational set of physical and organisational structures that an enterprise or society needs to operate. In information technology it means the compute, networking, storage, security and operating-software systems on which applications and services are built and run.
 maturity: established
 quality: 0.72
 is-a:
@@ -16,6 +16,12 @@ hasPart:
   - urn:ngm:class:identity-management
   - urn:ngm:class:security
   - urn:ngm:class:software-engineering
+  - urn:ngm:class:virtualisation
+  - urn:ngm:class:containerisation
+  - urn:ngm:class:content-delivery-network
+  - urn:ngm:class:load-balancing
+  - urn:ngm:class:edge-computing
+  - urn:ngm:class:distributed-computing
 requires:
   - urn:ngm:class:data-centre
   - urn:ngm:class:operating-system
@@ -26,25 +32,36 @@ enables:
   - urn:ngm:class:blockchain
   - urn:ngm:class:spatial-computing
   - urn:ngm:class:robotics
+  - urn:ngm:class:technology-ecosystem
+  - urn:ngm:class:metaverse-and-telecollaboration
 contrastsWith:
   - urn:ngm:class:application-layer
 bridgesTo:
   - urn:ngm:class:governance
   - urn:ngm:class:data
+uses:
+  - urn:ngm:class:machine-learning-discipline-infrastructure
 supports:
   - urn:ngm:class:scalability
   - urn:ngm:class:fault-tolerance
   - urn:ngm:class:high-availability
 standardizedBy:
-  - urn:ngm:class:open-standards
+  - urn:ngm:class:open-standard
   - urn:ngm:class:iso-iec
 relatedTo:
   - urn:ngm:class:devops
   - urn:ngm:class:edge-computing
   - urn:ngm:class:microservices
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:platform-engineering
+  - urn:ngm:class:site-reliability-engineering
+  - urn:ngm:class:kubernetes
+  - urn:ngm:class:infrastructure-as-code
+  - urn:ngm:class:infra-computing-and-cloud
+  - urn:ngm:class:systems-engineering
+  - urn:ngm:class:technical-architecture-framework
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T15:05:00Z"}
 ---
 
 # Infrastructure
 
-The Infrastructure domain encompasses the foundational computing, networking, storage, data-management, security, and software-engineering systems that underpin every other technology domain. It is the substrate on which artificial-intelligence, spatial-computing, blockchain, robotics, and distributed-collaboration applications operate, spanning cloud and compute platforms, communications networks, data and identity management, legal/regulatory frameworks, and software engineering practice.
+Infrastructure is the foundational set of physical and organisational structures that an enterprise or society needs to operate. In information technology it means the compute, networking, storage, security and operating-software systems on which applications and services are built and run.

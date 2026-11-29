@@ -16,8 +16,6 @@ requires:
 implements:
   - urn:ngm:class:rb-0094-power-and-force-limiting
   - urn:ngm:class:rb-0105-speed-and-separation-monitoring
-  - urn:ngm:class:rb-0094-power-and-force-limiting
-  - urn:ngm:class:rb-0105-speed-and-separation-monitoring
 bridgesTo:
   - urn:ngm:class:safety-standard
   - urn:ngm:class:telecollaboration

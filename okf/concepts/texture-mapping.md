@@ -4,7 +4,7 @@ type: Class
 title: Texture Mapping
 resource: urn:ngm:class:texture-mapping
 domain: spatial-computing
-description: Texture mapping is the computer graphics technique of applying a 2D image (texture) to the surface of a 3D geometric model so as to simulate surface colour, roughness, reflectance, and fine structural detail without subdividing the underlying mesh. The process involves establishing a correspondence between 3D surface points and 2D texture coordinates (UV space), then sampling the texture through a
+description: Texture mapping is the graphics technique of wrapping a 2D image, or a set of images, around a 3D model so that colour, reflectance and fine surface structure come from sampled data rather than from extra geometry. Each surface point is tied to coordinates in a texture, which is filtered and read during shading. Modern pipelines use several aligned maps per material, and since 2025 some also decod
 maturity: mature
 quality: 0.72
 is-a:
@@ -20,7 +20,6 @@ requires:
   - urn:ngm:class:rasterization
   - urn:ngm:class:pixel-shader
   - urn:ngm:class:gpu
-  - urn:ngm:class:rasterization
 enables:
   - urn:ngm:class:real-time-rendering
   - urn:ngm:class:physically-based-rendering
@@ -28,7 +27,6 @@ enables:
   - urn:ngm:class:differentiable-rendering
 contrastsWith:
   - urn:ngm:class:displacement-mapping
-  - urn:ngm:class:procedural-texture
   - urn:ngm:class:procedural-texture
 bridgesTo:
   - urn:ngm:class:neural-radiance-field
@@ -50,10 +48,9 @@ partOf:
 relatedTo:
   - urn:ngm:class:material-definition
   - urn:ngm:class:shader
-  - urn:ngm:class:material-definition
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Texture Mapping
 
-Texture mapping is the computer graphics technique of applying a 2D image (texture) to the surface of a 3D geometric model so as to simulate surface colour, roughness, reflectance, and fine structural detail without subdividing the underlying mesh. The process involves establishing a correspondence between 3D surface points and 2D texture coordinates (UV space), then sampling the texture through a pipeline that handles filtering, mipmapping, and perspective-correct interpolation. Modern pipelines extend the concept to multi-channel PBR texture sets (albedo, metalness, roughness, normal, ambient-occlusion, emissive) that together drive physically-based shading models, enabling photorealistic rendering in both real-time and offline contexts.
+Texture mapping is the graphics technique of wrapping a 2D image, or a set of images, around a 3D model so that colour, reflectance and fine surface structure come from sampled data rather than from extra geometry. Each surface point is tied to coordinates in a texture, which is filtered and read during shading. Modern pipelines use several aligned maps per material, and since 2025 some also decode them with small neural networks.

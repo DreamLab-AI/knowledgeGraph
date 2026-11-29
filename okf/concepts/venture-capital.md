@@ -19,7 +19,7 @@ enables:
 dependsOn:
   - urn:ngm:class:liquidity
 contrastsWith:
-  - urn:ngm:class:ico
+  - urn:ngm:class:initial-coin-offering
   - urn:ngm:class:initial-coin-offering
 bridgesTo:
   - urn:ngm:class:finance

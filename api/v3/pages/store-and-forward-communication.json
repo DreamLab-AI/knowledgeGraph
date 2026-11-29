@@ -82,22 +82,22 @@
   },
   "sources": [
     {
-      "id": "reference",
+      "id": "1",
       "rel": "reference",
       "resource": "https://ccsds.org/Pubs/130x0g4e1.pdf"
     },
     {
-      "id": "reference",
+      "id": "2",
       "rel": "reference",
       "resource": "https://ccsds.org/Pubs/901x1m1.pdf"
     },
     {
-      "id": "reference",
+      "id": "3",
       "rel": "reference",
       "resource": "https://ccsds.org/Pubs/734x2b1.pdf"
     },
     {
-      "id": "reference",
+      "id": "4",
       "rel": "reference",
       "resource": "https://ccsds.org/"
     }

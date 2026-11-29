@@ -28,7 +28,6 @@ supports:
   - urn:ngm:class:api-gateway
 standardizedBy:
   - urn:ngm:class:cloud-native-computing-foundation
-  - urn:ngm:class:cloud-native-computing-foundation
 partOf:
   - urn:ngm:class:service-mesh
 relatedTo:

@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Inference serving is the end-to-end runtime discipline of deploying trained machine learning models as production services that respond to prediction requests at scale, with controlled latency and high throughput. It encompasses the inference engine, request routing, dynamic batching, accelerator scheduling, autoscaling, and observability infrastructure needed to meet service-level objectives. Unlike model training, inference serving must optimise for request-level latency, cost-per-query, and concurrent user load simultaneously. Modern inference serving platforms add specialised techniques such as continuous batching, quantisation, and KV-cache management to sustain high GPU utilisation across large language models and other deep neural network workloads.",
+  "definition": "Inference serving is the engineering practice of running trained machine-learning models as network services that answer prediction requests under defined latency, throughput and cost targets. It covers the inference engine that executes the model, request routing and queueing, batching, accelerator scheduling, autoscaling and monitoring. It differs from training in optimising for many concurrent, latency-sensitive requests rather than one long job, and for large language models it centres on managing attention state in GPU memory.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:model-serving",
@@ -117,7 +117,7 @@
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:neural-network-quantisation",
+        "id": "urn:ngm:class:quantisation",
         "label": "Model Quantisation"
       },
       {
@@ -127,10 +127,6 @@
       {
         "id": "urn:ngm:class:kv-cache",
         "label": "KV Cache"
-      },
-      {
-        "id": "urn:ngm:class:neural-network-quantisation",
-        "label": "Model Quantisation"
       }
     ],
     "supports": [],
@@ -322,8 +318,8 @@
         "label": "Cloud Computing"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:orchestration",
@@ -556,12 +552,12 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -673,5 +669,82 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.usenix.org/conference/osdi22/presentation/yu"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2309.06180"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2609.23130"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://haoailab.com/blogs/distserve-retro/"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://developer.nvidia.com/blog/introducing-nvidia-dynamo-a-low-latency-distributed-inference-framework-for-scaling-reasoning-ai-models/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://cloud.google.com/blog/products/ai-machine-learning/enhancing-vllm-for-distributed-inference-with-llm-d"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.cncf.io/blog/2026/03/24/welcome-llm-d-to-the-cncf-evolving-kubernetes-into-sota-ai-infrastructure/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://developer.nvidia.com/blog/removing-the-guesswork-from-disaggregated-serving/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://developer.nvidia.com/dynamo-triton"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.cncf.io/blog/2025/11/11/kserve-becomes-a-cncf-incubating-project/"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://github.com/kserve/open-inference-protocol"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://huggingface.co/docs/text-generation-inference/index"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://mlcommons.org/2026/04/mlperf-inference-v6-0-results/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://developer.nvidia.com/blog/nvidia-platform-delivers-lowest-token-cost-enabled-by-extreme-co-design/"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://blogs.nvidia.com/blog/vera-rubin-nvl72-mlperf-inference/"
+    }
+  ]
 }

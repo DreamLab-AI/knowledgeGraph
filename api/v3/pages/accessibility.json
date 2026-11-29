@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Accessibility is the systematic property of digital products, services, environments and information systems being perceivable, operable, understandable and robust (POUR) for the widest possible range of users including those with permanent disabilities temporary impairments (broken arm, post-sur...",
+  "definition": "Accessibility is the quality of a digital product, service or environment that lets people across the widest range of abilities, whether they live with permanent disabilities, temporary impairments or situational limits, perceive, operate, understand and rely on it, directly or through assistive technologies. On the web it is organised around the four WCAG principles of perceivable, operable, understandable and robust content, and it is required by instruments such as the UK Equality Act 2010, the US Section 508 and the European standard EN 301 549.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:sc-governance-and-safety",
@@ -84,14 +84,6 @@
         "label": "Alternative Text"
       },
       {
-        "id": "urn:ngm:class:live-captions",
-        "label": "Captions"
-      },
-      {
-        "id": "urn:ngm:class:audio-description",
-        "label": "Audio Description"
-      },
-      {
         "id": "urn:ngm:class:accessibility-statement",
         "label": "Accessibility Statement"
       }
@@ -120,14 +112,6 @@
       {
         "id": "urn:ngm:class:keyboard-operability",
         "label": "Keyboard Operability"
-      },
-      {
-        "id": "urn:ngm:class:assistive-technology",
-        "label": "Assistive Technology Compatibility"
-      },
-      {
-        "id": "urn:ngm:class:user-research",
-        "label": "User Research with Disabled Users"
       }
     ],
     "enables": [
@@ -154,16 +138,12 @@
       {
         "id": "urn:ngm:class:regulatory-compliance",
         "label": "Regulatory Compliance"
-      },
-      {
-        "id": "urn:ngm:class:usability",
-        "label": "Universal Usability"
       }
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:web-standards",
-        "label": "Web Standards"
+        "id": "urn:ngm:class:web-standard",
+        "label": "Web Standard"
       },
       {
         "id": "urn:ngm:class:operating-system-accessibility-apis",
@@ -288,10 +268,6 @@
         "label": "Voice-Control Users"
       },
       {
-        "id": "urn:ngm:class:accessibility-captioning",
-        "label": "Captioning Users"
-      },
-      {
         "id": "urn:ngm:class:cognitively-diverse-users",
         "label": "Cognitively Diverse Users"
       }
@@ -347,6 +323,14 @@
       {
         "id": "urn:ngm:class:safety",
         "label": "Safety"
+      },
+      {
+        "id": "urn:ngm:class:cognitive-load",
+        "label": "Cognitive Load"
+      },
+      {
+        "id": "urn:ngm:class:user-interface-design",
+        "label": "User Interface Design"
       }
     ]
   },
@@ -385,11 +369,6 @@
       "id": "urn:ngm:class:robotics",
       "label": "Robotics",
       "slug": "robotics"
-    },
-    {
-      "id": "urn:ngm:class:roboticsdomain",
-      "label": "RoboticsDomain",
-      "slug": "roboticsdomain"
     },
     {
       "id": "urn:ngm:class:ai-research-area",
@@ -488,12 +467,12 @@
         "label": "Safety Metrics"
       },
       {
-        "id": "urn:ngm:class:safetymetrics",
-        "label": "SafetyMetrics"
-      },
-      {
         "id": "urn:ngm:class:shared-workspace",
         "label": "Shared Workspace"
+      },
+      {
+        "id": "urn:ngm:class:user-experience",
+        "label": "User Experience"
       }
     ],
     "enables": [
@@ -518,12 +497,12 @@
         "label": "Collaborative Robot"
       },
       {
-        "id": "urn:ngm:class:safety-metrics",
-        "label": "Safety Metrics"
+        "id": "urn:ngm:class:robot-control",
+        "label": "Robot Control"
       },
       {
-        "id": "urn:ngm:class:safetymetrics",
-        "label": "SafetyMetrics"
+        "id": "urn:ngm:class:safety-metrics",
+        "label": "Safety Metrics"
       },
       {
         "id": "urn:ngm:class:accessible-design",
@@ -612,6 +591,10 @@
         "label": "Augmented Reality"
       },
       {
+        "id": "urn:ngm:class:conversational-ai",
+        "label": "Conversational AI"
+      },
+      {
         "id": "urn:ngm:class:human-computer-interaction",
         "label": "Human Computer Interaction"
       },
@@ -622,10 +605,6 @@
       {
         "id": "urn:ngm:class:multimodal-interaction",
         "label": "Multimodal Interaction"
-      },
-      {
-        "id": "urn:ngm:class:natural-language-interface",
-        "label": "Natural Language Interface"
       }
     ],
     "uses": [
@@ -726,8 +705,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:ieee-std-730",
+        "label": "IEEE Std 730"
       }
     ],
     "partOf": [
@@ -1179,12 +1158,20 @@
       "label": "AI User"
     },
     {
+      "slug": "accessibility-standard",
+      "label": "Accessibility Standard"
+    },
+    {
       "slug": "accessibility-tree",
       "label": "Accessibility Tree"
     },
     {
       "slug": "adoption-of-convergent-technologies",
       "label": "Adoption of Convergent Technologies"
+    },
+    {
+      "slug": "alternative-text",
+      "label": "Alternative Text"
     },
     {
       "slug": "assistive-technology-integration",
@@ -1223,16 +1210,16 @@
       "label": "Empathetic AI"
     },
     {
+      "slug": "form-based-interface",
+      "label": "Form-Based Interface"
+    },
+    {
       "slug": "patent",
       "label": "Patent"
     },
     {
       "slug": "product-design",
       "label": "Product Design"
-    },
-    {
-      "slug": "real-time-translation",
-      "label": "Real-time Translation"
     },
     {
       "slug": "real-time-translation",
@@ -1261,15 +1248,168 @@
     {
       "slug": "voice-interaction",
       "label": "Voice Interaction"
-    },
-    {
-      "slug": "xr-accessibility-standards",
-      "label": "XR Accessibility Standards"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "wcag-2-2",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/WCAG22/"
+    },
+    {
+      "id": "wai-understanding-wcag-2-2",
+      "rel": "reference",
+      "resource": "https://www.w3.org/WAI/WCAG22/Understanding/intro"
+    },
+    {
+      "id": "wai-wcag-overview",
+      "rel": "reference",
+      "resource": "https://www.w3.org/WAI/standards-guidelines/wcag/"
+    },
+    {
+      "id": "govuk-understanding-wcag",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/service-manual/helping-people-to-use-your-service/understanding-wcag"
+    },
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.tpgi.com/ux-series-universal-design-and-digital-accessibility/"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.w3.org/WAI/standards-guidelines/wcag/new-in-22/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.levelaccess.com/blog/wcag-2-2-aa-summary-and-checklist-for-website-owners/"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/core-aam-1.2/"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/using-aria/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://pdfa.org/resource/tagged-pdf-q-a/"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/epub-a11y-11/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://webaim.org/projects/screenreadersurvey10/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.apple.com/newsroom/2025/05/apple-unveils-powerful-accessibility-features-coming-later-this-year/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.apple.com/in/accessibility/features/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://basicsof.ai/article/ai-and-accessibility"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.w3.org/TR/xaur/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://webaim.org/projects/million/"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://archivesit.org.uk/webaim-million-report-2026-highlights-worsening-accessibility/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://accessibility.build/blog/webaim-million-2026-accessibility-getting-worse"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.w3.org/WAI/news/all/"
+    },
+    {
+      "id": "18",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/2026/WD-wcag-3.0-20260226/"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.lavawall.com/wcag-3-readiness/"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://nda.ie/news/en301549-published"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://accessible-eu-centre.ec.europa.eu/document/download/7bf9cb97-8ccf-421f-9d2d-6d1283e602ef_en?filename"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://www.taylorwessing.com/en/insights-and-events/insights/2026/03/the-eaa-takes-shape"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/guidance/accessibility-requirements-for-public-sector-websites-and-apps"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/guidance/meet-the-requirements-of-equality-and-accessibility-regulations"
+    },
+    {
+      "id": "25",
+      "rel": "standard",
+      "resource": "https://www.legislation.gov.uk/ukpga/2010/15/section/20"
+    },
+    {
+      "id": "26",
+      "rel": "standard",
+      "resource": "https://www.federalregister.gov/documents/full_text/html/2026/04/20/2026-07663.html"
+    },
+    {
+      "id": "27",
+      "rel": "standard",
+      "resource": "https://www.federalregister.gov/documents/2026/05/11/2026-09266/extension-of-compliance-dates-for-nondiscrimination-on-the-basis-of-disability-accessibility-of-web"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://info.usablenet.com/2025-year-end-digital-accessibility-lawsuit-report-plain-text"
+    }
+  ]
 }

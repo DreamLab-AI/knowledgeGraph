@@ -20,7 +20,7 @@ requires:
   - urn:ngm:class:optimistic-rollup
 enables:
   - urn:ngm:class:decentralised-finance
-  - urn:ngm:class:erc-20-tokens
+  - urn:ngm:class:erc-20
 dependsOn:
   - urn:ngm:class:coinbase
   - urn:ngm:class:ethereum-proof-of-stake
@@ -37,7 +37,7 @@ uses:
   - urn:ngm:class:eip-4844
 supports:
   - urn:ngm:class:smart-contract
-  - urn:ngm:class:non-fungible-token
+  - urn:ngm:class:nft
   - urn:ngm:class:decentralised-exchange
 partOf:
   - urn:ngm:class:superchain

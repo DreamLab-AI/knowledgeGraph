@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A neural ordinary differential equation (Neural ODE) is a class of deep learning model that parameterises the derivative of a hidden state with a neural network and obtains outputs by numerically integrating this learned dynamics. Rather than stacking a fixed number of discrete layers, it treats the transformation of representations as a continuous trajectory governed by an ODE, with depth replaced by integration time. This continuous-depth formulation enables memory-efficient training via the adjoint method and natural modelling of time-series and continuous dynamics.",
+  "definition": "A neural ordinary differential equation (neural ODE) is a deep learning model in which a neural network parameterises the time derivative of a hidden state, and the output is obtained by passing that state through a numerical differential equation solver. Depth becomes continuous integration time rather than a fixed count of layers. Introduced in 2018 as a continuous limit of residual networks, the idea underpins continuous-time sequence models, continuous normalising flows and modern flow-based generative models.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:neural-network",
@@ -45,18 +45,30 @@
       {
         "id": "urn:ngm:class:simulation",
         "label": "Simulation"
+      },
+      {
+        "id": "urn:ngm:class:system-identification",
+        "label": "System Identification"
       }
     ],
     "dependsOn": [
       {
         "id": "urn:ngm:class:ordinary-differential-equation",
         "label": "Ordinary Differential Equation"
+      },
+      {
+        "id": "urn:ngm:class:backpropagation",
+        "label": "Backpropagation"
       }
     ],
     "implements": [
       {
         "id": "urn:ngm:class:ordinary-differential-equation",
         "label": "Ordinary Differential Equation"
+      },
+      {
+        "id": "urn:ngm:class:neural-network",
+        "label": "Neural Network"
       }
     ],
     "contrastsWith": [
@@ -77,6 +89,10 @@
       {
         "id": "urn:ngm:class:scientific-computing",
         "label": "Scientific Computing"
+      },
+      {
+        "id": "urn:ngm:class:system-identification",
+        "label": "System Identification"
       }
     ],
     "uses": [
@@ -91,6 +107,14 @@
       {
         "id": "urn:ngm:class:backpropagation",
         "label": "Backpropagation"
+      },
+      {
+        "id": "urn:ngm:class:neural-network",
+        "label": "Neural Network"
+      },
+      {
+        "id": "urn:ngm:class:gradient-descent",
+        "label": "Gradient Descent"
       }
     ],
     "supports": [
@@ -101,6 +125,10 @@
       {
         "id": "urn:ngm:class:optimisation",
         "label": "Optimisation"
+      },
+      {
+        "id": "urn:ngm:class:system-identification",
+        "label": "System Identification"
       }
     ],
     "standardizedBy": [],
@@ -122,6 +150,10 @@
       {
         "id": "urn:ngm:class:dynamical-systems",
         "label": "Dynamical Systems"
+      },
+      {
+        "id": "urn:ngm:class:differential-equations",
+        "label": "Differential Equations"
       }
     ]
   },
@@ -197,6 +229,10 @@
     ],
     "enables": [
       {
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
+      },
+      {
         "id": "urn:ngm:class:computer-vision",
         "label": "Computer Vision"
       },
@@ -211,10 +247,6 @@
       {
         "id": "urn:ngm:class:pattern-recognition",
         "label": "Pattern Recognition"
-      },
-      {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
       },
       {
         "id": "urn:ngm:class:fine-tuning",
@@ -277,10 +309,6 @@
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:gradient-descent",
-        "label": "Gradient Descent"
-      },
-      {
         "id": "urn:ngm:class:regularisation",
         "label": "Regularisation"
       },
@@ -303,8 +331,8 @@
         "label": "Recurrent Neural Network"
       },
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
         "id": "urn:ngm:class:attention-mechanism",
@@ -325,10 +353,109 @@
     ]
   },
   "wikilinks": [],
-  "backlinks": [],
+  "backlinks": [
+    {
+      "slug": "fluid-dynamics",
+      "label": "Fluid Dynamics"
+    },
+    {
+      "slug": "lyapunov-stability-theory",
+      "label": "Lyapunov Stability Theory"
+    },
+    {
+      "slug": "mathematical-model",
+      "label": "Mathematical Model"
+    },
+    {
+      "slug": "physics-informed-neural-network",
+      "label": "Physics-Informed Neural Network"
+    }
+  ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://ar5iv.labs.arxiv.org/html/1806.07366"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://neurips.cc/virtual/2018/oral/12596"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://github.com/rtqichen/torchdiffeq"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://github.com/patrick-kidger/diffrax"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://docs.kidger.site/diffrax/examples/latent_ode/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://docs.kidger.site/diffrax/examples/neural_cde/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2210.02747"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/1904.01681v3"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2403.03206"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1902.10298"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1906.01563"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2410.11648"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2002.08071"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/pdf/2302.00482v1"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1810.01367"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12385718/"
+    }
+  ]
 }

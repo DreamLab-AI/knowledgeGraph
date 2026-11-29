@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: PyTorch
 resource: urn:ngm:class:py-torch
-domain: ai
+domain: artificial-intelligence
 description: PyTorch is an open-source deep learning framework developed by Meta AI Research that provides a dynamic computation graph, automatic differentiation via autograd, and tight integration with Python for flexible model development and research. It has become the dominant framework in academic machine learning research and is widely used in production via TorchServe and TorchScript. PyTorch's tensor o
 maturity: established
 quality: 0.8
@@ -43,7 +43,7 @@ relatedTo:
   - urn:ngm:class:open-source-framework
   - urn:ngm:class:generative-ai
   - urn:ngm:class:foundation-model
-  - urn:ngm:class:model-inference
+  - urn:ngm:class:inference
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

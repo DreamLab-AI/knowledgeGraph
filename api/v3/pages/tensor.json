@@ -186,10 +186,6 @@
         "label": "Computer Vision"
       },
       {
-        "id": "urn:ngm:class:computer-vision-domain",
-        "label": "Computer Vision Domain"
-      },
-      {
         "id": "urn:ngm:class:dimensionality-reduction",
         "label": "Dimensionality Reduction"
       },
@@ -212,6 +208,10 @@
       {
         "id": "urn:ngm:class:autonomous-system",
         "label": "Autonomous System"
+      },
+      {
+        "id": "urn:ngm:class:decision-support",
+        "label": "Decision Support"
       }
     ],
     "bridgesTo": [

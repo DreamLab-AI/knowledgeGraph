@@ -72,8 +72,8 @@
     ],
     "implements": [
       {
-        "id": "urn:ngm:class:w3-c-did-specification",
-        "label": "W3C DID Specification"
+        "id": "urn:ngm:class:w3-c-did",
+        "label": "W3C DID"
       },
       {
         "id": "urn:ngm:class:w-3-c-verifiable-credentials-data-model",
@@ -334,6 +334,10 @@
       {
         "id": "urn:ngm:class:digital-identity",
         "label": "Digital Identity"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -384,8 +388,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -439,8 +443,8 @@
       "label": "Decentralised Identifier"
     },
     {
-      "slug": "decentralized-identity-did",
-      "label": "Decentralized Identity (DID)"
+      "slug": "decentralised-identity",
+      "label": "decentralised identity"
     },
     {
       "slug": "distributed-identity",

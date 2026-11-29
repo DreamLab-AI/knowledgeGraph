@@ -4,7 +4,7 @@ type: Class
 title: Image Classification
 resource: urn:ngm:class:image-classification
 domain: machine-learning
-description: Image Classification is the computer vision task of assigning a categorical label to an entire image from a predefined set of classes, determining what is depicted in the image as a whole. Modern image classification employs deep convolutional neural networks (ResNet, EfficientNet, Vision Transformers) trained on large-scale datasets such as ImageNet to achieve human-level or super-human performan
+description: Image classification is the computer vision task of assigning one or more categorical labels to a whole image from a fixed set of classes, answering what the image depicts rather than where things are. A classifier maps pixels to a probability distribution over labels. Since 2012 the dominant approach has been deep neural networks, first convolutional and now increasingly transformer-based, traine
 maturity: emerging
 quality: 0.72
 is-a:
@@ -44,9 +44,9 @@ partOf:
 relatedTo:
   - urn:ngm:class:vision-transformer
   - urn:ngm:class:benchmark-dataset
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Image Classification
 
-Image Classification is the computer vision task of assigning a categorical label to an entire image from a predefined set of classes, determining what is depicted in the image as a whole. Modern image classification employs deep convolutional neural networks (ResNet, EfficientNet, Vision Transformers) trained on large-scale datasets such as ImageNet to achieve human-level or super-human performance on diverse visual recognition tasks.
+Image classification is the computer vision task of assigning one or more categorical labels to a whole image from a fixed set of classes, answering what the image depicts rather than where things are. A classifier maps pixels to a probability distribution over labels. Since 2012 the dominant approach has been deep neural networks, first convolutional and now increasingly transformer-based, trained on large labelled or weakly labelled datasets.

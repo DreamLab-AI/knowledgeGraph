@@ -25,11 +25,10 @@ enables:
   - urn:ngm:class:de-fi-services
   - urn:ngm:class:digital-ownership
   - urn:ngm:class:cross-border-payments
-  - urn:ngm:class:non-fungible-token
-  - urn:ngm:class:de-fi-services
+  - urn:ngm:class:nft
 dependsOn:
   - urn:ngm:class:blockchain
-  - urn:ngm:class:distributed-ledger-technology
+  - urn:ngm:class:distributed-ledger
   - urn:ngm:class:consensus-mechanism
 contrastsWith:
   - urn:ngm:class:traditional-financial-system

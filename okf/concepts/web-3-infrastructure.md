@@ -11,12 +11,12 @@ is-a:
   - urn:ngm:class:blockchain
   - urn:ngm:class:decentralised-web
 hasPart:
-  - urn:ngm:class:blockchain-node
+  - urn:ngm:class:node
   - urn:ngm:class:decentralised-storage
   - urn:ngm:class:cross-chain-bridge
   - urn:ngm:class:blockchain-oracle
 requires:
-  - urn:ngm:class:distributed-ledger-technology
+  - urn:ngm:class:distributed-ledger
   - urn:ngm:class:peer-to-peer-network
   - urn:ngm:class:cryptographic-key-management
 enables:
@@ -39,7 +39,7 @@ uses:
   - urn:ngm:class:wallet
 supports:
   - urn:ngm:class:decentralised-finance
-  - urn:ngm:class:non-fungible-token
+  - urn:ngm:class:nft
   - urn:ngm:class:decentralised-autonomous-organisation
 partOf:
   - urn:ngm:class:decentralised-web

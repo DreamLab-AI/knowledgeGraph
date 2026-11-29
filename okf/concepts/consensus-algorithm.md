@@ -12,7 +12,7 @@ is-a:
 hasPart:
   - urn:ngm:class:proof-of-work
   - urn:ngm:class:proof-of-stake
-  - urn:ngm:class:practical-byzantine-fault-tolerance
+  - urn:ngm:class:pbft
   - urn:ngm:class:delegated-proof-of-stake
 requires:
   - urn:ngm:class:blockchain-network
@@ -22,7 +22,7 @@ requires:
 enables:
   - urn:ngm:class:blockchain-transaction
   - urn:ngm:class:distributed-ledger
-  - urn:ngm:class:transaction-finality
+  - urn:ngm:class:finality
   - urn:ngm:class:trustless-coordination
 dependsOn:
   - urn:ngm:class:cryptographic-hash-function

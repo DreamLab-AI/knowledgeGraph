@@ -10,7 +10,7 @@ quality: 0
 is-a:
   - urn:ngm:class:infra-computing-and-cloud
 enables:
-  - urn:ngm:class:agents
+  - urn:ngm:class:agent
   - urn:ngm:class:hardware-and-edge
 bridgesTo:
   - urn:ngm:class:user-interface

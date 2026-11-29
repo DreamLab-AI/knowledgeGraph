@@ -91,7 +91,7 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:multi-agent-systems",
+        "id": "urn:ngm:class:multi-agent-system",
         "label": "Multi-Agent Systems"
       },
       {
@@ -99,8 +99,8 @@
         "label": "Governance"
       },
       {
-        "id": "urn:ngm:class:agent-based-models",
-        "label": "Agent-Based Models"
+        "id": "urn:ngm:class:agent-based-modelling",
+        "label": "Agent-Based Modelling"
       },
       {
         "id": "urn:ngm:class:ensemble-methods",
@@ -211,12 +211,12 @@
         "label": "Shared Knowledge Base"
       },
       {
-        "id": "urn:ngm:class:message-passing",
-        "label": "Message Passing"
+        "id": "urn:ngm:class:concurrency",
+        "label": "Concurrency"
       },
       {
-        "id": "urn:ngm:class:ontology",
-        "label": "Ontology"
+        "id": "urn:ngm:class:distributed-computing",
+        "label": "Distributed Computing"
       }
     ],
     "enables": [
@@ -279,14 +279,22 @@
         "label": "Concurrency"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
+      },
+      {
+        "id": "urn:ngm:class:mechanism-design",
+        "label": "Mechanism Design"
       }
     ],
     "implements": [
       {
         "id": "urn:ngm:class:ant-colony-optimisation",
         "label": "Ant Colony Optimisation"
+      },
+      {
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
       },
       {
         "id": "urn:ngm:class:mixture-of-agents",
@@ -297,12 +305,20 @@
         "label": "Stigmergy"
       },
       {
+        "id": "urn:ngm:class:belief-desire-intention",
+        "label": "Belief-Desire-Intention"
+      },
+      {
         "id": "urn:ngm:class:contract-net-protocol",
         "label": "Contract Net Protocol"
       },
       {
         "id": "urn:ngm:class:fipa-acl",
         "label": "FIPA-ACL"
+      },
+      {
+        "id": "urn:ngm:class:fipa-standard",
+        "label": "FIPA Standard"
       }
     ],
     "contrastsWith": [
@@ -323,6 +339,18 @@
         "label": "Expert System"
       },
       {
+        "id": "urn:ngm:class:control-system",
+        "label": "Centralised Control System"
+      },
+      {
+        "id": "urn:ngm:class:monolithic-ai",
+        "label": "Monolithic AI"
+      },
+      {
+        "id": "urn:ngm:class:single-agent-system",
+        "label": "Single-Agent Systems"
+      },
+      {
         "id": "urn:ngm:class:application-layer",
         "label": "Application Layer"
       }
@@ -341,24 +369,24 @@
         "label": "Collaboration"
       },
       {
+        "id": "urn:ngm:class:digital-twin",
+        "label": "Digital Twins"
+      },
+      {
         "id": "urn:ngm:class:formation-flying",
         "label": "Formation Flying"
       },
       {
+        "id": "urn:ngm:class:iot-networks",
+        "label": "IoT Networks"
+      },
+      {
+        "id": "urn:ngm:class:large-language-model",
+        "label": "Large Language Model"
+      },
+      {
         "id": "urn:ngm:class:peer-to-peer-network",
         "label": "Peer-to-Peer Network"
-      },
-      {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
-      },
-      {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
-      },
-      {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
       }
     ],
     "uses": [
@@ -379,12 +407,20 @@
         "label": "Reinforcement Learning"
       },
       {
-        "id": "urn:ngm:class:game-theory",
-        "label": "Game Theory"
+        "id": "urn:ngm:class:agent-frameworks",
+        "label": "Agent Frameworks"
       },
       {
-        "id": "urn:ngm:class:multi-agent-reinforcement-learning",
-        "label": "Multi-Agent Reinforcement Learning"
+        "id": "urn:ngm:class:belief-desire-intention",
+        "label": "Belief-Desire-Intention"
+      },
+      {
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
+      },
+      {
+        "id": "urn:ngm:class:contract-net-protocol",
+        "label": "Contract Net Protocol"
       }
     ],
     "supports": [
@@ -409,16 +445,16 @@
         "label": "Scientific Collaboration"
       },
       {
+        "id": "urn:ngm:class:agentic-pipeline",
+        "label": "Agentic Pipeline"
+      },
+      {
         "id": "urn:ngm:class:algorithmic-trading",
         "label": "Algorithmic Trading"
       },
       {
-        "id": "urn:ngm:class:smart-grid",
-        "label": "Smart Grid"
-      },
-      {
-        "id": "urn:ngm:class:warehouse-automation",
-        "label": "Warehouse Automation"
+        "id": "urn:ngm:class:multi-agent-reinforcement-learning",
+        "label": "Multi-Agent Reinforcement Learning"
       }
     ],
     "standardizedBy": [
@@ -439,8 +475,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -458,14 +494,6 @@
       }
     ],
     "relatedTo": [
-      {
-        "id": "urn:ngm:class:agent-based-modelling",
-        "label": "Agent-Based Modelling"
-      },
-      {
-        "id": "urn:ngm:class:distributed-artificial-intelligence",
-        "label": "Distributed Artificial Intelligence"
-      },
       {
         "id": "urn:ngm:class:emergence",
         "label": "Emergence"
@@ -489,6 +517,14 @@
       {
         "id": "urn:ngm:class:responsible-ai",
         "label": "Responsible AI"
+      },
+      {
+        "id": "urn:ngm:class:collaborative-systems-modality-robot",
+        "label": "Collaborative Robot"
+      },
+      {
+        "id": "urn:ngm:class:distributed-collaboration",
+        "label": "Distributed Collaboration"
       }
     ]
   },
@@ -499,8 +535,8 @@
       "label": "Agent-Based Modelling"
     },
     {
-      "slug": "agent-based-models",
-      "label": "Agent-Based Models"
+      "slug": "artificial-life",
+      "label": "Artificial Life"
     },
     {
       "slug": "blockchain-governance",
@@ -511,8 +547,8 @@
       "label": "Commonsense Reasoning"
     },
     {
-      "slug": "community-governance-model",
-      "label": "Community Governance Model"
+      "slug": "community-governance",
+      "label": "Community Governance"
     },
     {
       "slug": "complex-adaptive-systems",
@@ -529,6 +565,10 @@
     {
       "slug": "emergence",
       "label": "Emergence"
+    },
+    {
+      "slug": "social-simulation",
+      "label": "Social Simulation"
     },
     {
       "slug": "swarm-robotics",

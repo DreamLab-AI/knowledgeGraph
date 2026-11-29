@@ -8,7 +8,7 @@ description: Synchronisation is the coordination of multiple processes, devices,
 maturity: established
 quality: 0.72
 is-a:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
 relatedTo:
   - urn:ngm:class:delta-robot
   - urn:ngm:class:edge-computing

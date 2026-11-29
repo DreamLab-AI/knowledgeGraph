@@ -4,18 +4,18 @@
   "slug": "detailed-balance",
   "public": true,
   "classIri": "urn:ngm:class:detailed-balance",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Detailed balance is a condition on a Markov chain stating that, in equilibrium, the probability flux between any two states is equal in both directions. When a transition kernel satisfies detailed balance with respect to a target distribution, that distribution is a stationary distribution of the chain. It is the central design principle behind most Markov chain Monte Carlo samplers, including Metropolis-Hastings.",
+  "definition": "Detailed balance is a symmetry condition on a Markov process stating that, in the stationary regime, the probability flow from any state x to any state y equals the flow from y back to x. A transition kernel that satisfies it with respect to a target distribution leaves that distribution invariant, which makes it the standard correctness criterion for reversible Markov chain Monte Carlo samplers and the statistical-mechanical signature of thermodynamic equilibrium.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:markov-chain-monte-carlo",
@@ -496,8 +496,8 @@
     ],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:normalising-flows",
-        "label": "Normalising Flows"
+        "id": "urn:ngm:class:normalising-flow",
+        "label": "Normalising Flow"
       },
       {
         "id": "urn:ngm:class:sequential-monte-carlo",
@@ -604,17 +604,21 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
+      },
+      {
+        "id": "urn:ngm:class:ai-technique",
+        "label": "AI Technique"
       }
     ]
   },
   "wikilinks": [],
   "backlinks": [
+    {
+      "slug": "energy-based-model",
+      "label": "Energy-Based Model"
+    },
     {
       "slug": "stochastic-process",
       "label": "Stochastic Process"
@@ -624,5 +628,132 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Detailed_balance"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1103/PhysRevE.60.2721"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1063/1.1699114"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1093/biomet/57.1.97"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1093/biomet/60.3.607"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1214/aoap/1034625254"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/TPAMI.1984.4767596"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1080/01621459.1990.10476213"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/0370-2693(87)91197-X"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1206.1901"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://jmlr.org/papers/v15/hoffman14a.html"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://mc-stan.org/docs/reference-manual/mcmc.html"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1214/aoap/1019487508"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/0903.2954"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://doi.org/10.3389/fphy.2021.663457"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1510.02451"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1607.03188"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2503.11479v1"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2602.05559v1"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1903.08008"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1162/089976602760128018"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1239/jap/1183667414"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2311.09207"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://blog.mc-stan.org/2025/09/02/release-of-cmdstan-2-37/"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://www.pymc.io/blog/pymc_v6_ecosystem_updates.html"
+    }
+  ]
 }

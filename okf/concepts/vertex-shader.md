@@ -12,7 +12,7 @@ is-a:
   - urn:ngm:class:metaverse
 requires:
   - urn:ngm:class:vertex-buffer
-  - urn:ngm:class:graphics-processing-unit
+  - urn:ngm:class:gpu
 enables:
   - urn:ngm:class:pixel-shader
   - urn:ngm:class:rasterization

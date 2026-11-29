@@ -21,19 +21,19 @@ implements:
 contrastsWith:
   - urn:ngm:class:layer-1
 bridgesTo:
-  - urn:ngm:class:ibc
+  - urn:ngm:class:inter-blockchain-communication
 uses:
   - urn:ngm:class:consensus
   - urn:ngm:class:validator-set
 supports:
   - urn:ngm:class:decentralised-finance
-  - urn:ngm:class:blockchain-application
+  - urn:ngm:class:decentralised-application
 partOf:
   - urn:ngm:class:cosmos
 relatedTo:
   - urn:ngm:class:rollup
   - urn:ngm:class:layer-3
-  - urn:ngm:class:ibc
+  - urn:ngm:class:inter-blockchain-communication
   - urn:ngm:class:polkadot
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---

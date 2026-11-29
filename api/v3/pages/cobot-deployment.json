@@ -126,11 +126,6 @@
       "slug": "software-engineering"
     },
     {
-      "id": "urn:ngm:class:technology-domain",
-      "label": "Technology Domain",
-      "slug": "technology-domain"
-    },
-    {
       "id": "urn:ngm:class:computer-science",
       "label": "Computer Science",
       "slug": "computer-science"
@@ -189,8 +184,8 @@
   "inheritedRelations": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:collision-detection-system",
-        "label": "Collision Detection System"
+        "id": "urn:ngm:class:collision-detection",
+        "label": "Collision Detection"
       },
       {
         "id": "urn:ngm:class:end-effector",
@@ -223,8 +218,8 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:actuators",
-        "label": "Actuators"
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
       },
       {
         "id": "urn:ngm:class:force-torque-sensor",
@@ -233,6 +228,10 @@
       {
         "id": "urn:ngm:class:iso-ts-15066",
         "label": "ISO/TS 15066 Compliance"
+      },
+      {
+        "id": "urn:ngm:class:rb-0089-risk-assessment",
+        "label": "rb 0089 risk assessment"
       },
       {
         "id": "urn:ngm:class:rb-0094-power-and-force-limiting",
@@ -247,12 +246,8 @@
         "label": "Safety Controller"
       },
       {
-        "id": "urn:ngm:class:sensors",
-        "label": "Sensors"
-      },
-      {
-        "id": "urn:ngm:class:calibration-system",
-        "label": "Calibration System"
+        "id": "urn:ngm:class:sensor",
+        "label": "Sensor"
       }
     ],
     "enables": [
@@ -311,7 +306,7 @@
         "label": "Servo Motor"
       },
       {
-        "id": "urn:ngm:class:communication-protocols",
+        "id": "urn:ngm:class:communication-protocol",
         "label": "Industrial Communication Protocols"
       },
       {
@@ -329,6 +324,18 @@
         "label": "ISO 10218 Safety Standard"
       },
       {
+        "id": "urn:ngm:class:rb-0093-speed-limitation",
+        "label": "rb 0093 speed limitation"
+      },
+      {
+        "id": "urn:ngm:class:rb-0094-power-and-force-limiting",
+        "label": "rb 0094 power and force limiting"
+      },
+      {
+        "id": "urn:ngm:class:rb-0103-collaborative-operation",
+        "label": "rb 0103 collaborative operation"
+      },
+      {
         "id": "urn:ngm:class:rb-0104-hand-guiding",
         "label": "Hand Guiding Mode"
       },
@@ -343,18 +350,6 @@
       {
         "id": "urn:ngm:class:forward-kinematics",
         "label": "Forward Kinematics"
-      },
-      {
-        "id": "urn:ngm:class:inverse-kinematics",
-        "label": "Inverse Kinematics"
-      },
-      {
-        "id": "urn:ngm:class:trajectory-planning",
-        "label": "Trajectory Planning"
-      },
-      {
-        "id": "urn:ngm:class:robot-operating-system",
-        "label": "Robot Operating System"
       }
     ],
     "contrastsWith": [
@@ -503,6 +498,14 @@
         "label": "ISO (International Organization for Standardization)"
       },
       {
+        "id": "urn:ngm:class:iso-ts-15066",
+        "label": "ISO TS 15066"
+      },
+      {
+        "id": "urn:ngm:class:rb-0087-safety-standard",
+        "label": "rb 0087 safety standard"
+      },
+      {
         "id": "urn:ngm:class:en-60204",
         "label": "EN 60204"
       },
@@ -517,14 +520,6 @@
       {
         "id": "urn:ngm:class:iso-9283",
         "label": "ISO 9283"
-      },
-      {
-        "id": "urn:ngm:class:iso-ts-15066",
-        "label": "ISO TS 15066"
-      },
-      {
-        "id": "urn:ngm:class:iec-61508",
-        "label": "IEC 61508"
       }
     ],
     "partOf": [
@@ -555,6 +550,22 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:human-robot-interaction",
+        "label": "Human-Robot Interaction"
+      },
+      {
+        "id": "urn:ngm:class:impedance-control",
+        "label": "Impedance Control"
+      },
+      {
+        "id": "urn:ngm:class:rb-0105-speed-and-separation-monitoring",
+        "label": "rb 0105 speed and separation monitoring"
+      },
+      {
+        "id": "urn:ngm:class:robo-robot-type",
+        "label": "Robot Type"
+      },
+      {
         "id": "urn:ngm:class:teleoperation",
         "label": "Teleoperation"
       },
@@ -569,22 +580,6 @@
       {
         "id": "urn:ngm:class:hydraulic-actuator",
         "label": "Hydraulic Actuator"
-      },
-      {
-        "id": "urn:ngm:class:machine-vision",
-        "label": "Machine Vision"
-      },
-      {
-        "id": "urn:ngm:class:teleoperation-systems",
-        "label": "Teleoperation Systems"
-      },
-      {
-        "id": "urn:ngm:class:autonomous-mobile-robots",
-        "label": "Autonomous Mobile Robots"
-      },
-      {
-        "id": "urn:ngm:class:human-robot-collaboration",
-        "label": "Human-Robot Collaboration"
       }
     ]
   },

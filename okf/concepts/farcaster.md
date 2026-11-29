@@ -22,7 +22,6 @@ enables:
   - urn:ngm:class:web3
   - urn:ngm:class:social-network-graph
   - urn:ngm:class:portable-identity
-  - urn:ngm:class:social-network-graph
 dependsOn:
   - urn:ngm:class:smart-contract
   - urn:ngm:class:peer-to-peer-network
@@ -39,14 +38,13 @@ bridgesTo:
   - urn:ngm:class:decentralised-autonomous-organisation
   - urn:ngm:class:ai-agent
 uses:
-  - urn:ngm:class:ethereum-smart-contract-platform-name-service
+  - urn:ngm:class:ens
   - urn:ngm:class:proof-of-work
   - urn:ngm:class:content-addressing
 relatedTo:
   - urn:ngm:class:lens-protocol
   - urn:ngm:class:decentralised-identifier
   - urn:ngm:class:data-availability
-  - urn:ngm:class:decentralised-identifier
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

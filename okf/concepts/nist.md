@@ -27,7 +27,6 @@ bridgesTo:
   - urn:ngm:class:responsible-ai
   - urn:ngm:class:algorithmic-auditing
   - urn:ngm:class:zero-trust-architecture
-  - urn:ngm:class:algorithmic-auditing
 supports:
   - urn:ngm:class:ai-safety
   - urn:ngm:class:information-security

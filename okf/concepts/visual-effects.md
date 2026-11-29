@@ -4,7 +4,7 @@ type: Class
 title: Visual Effects
 resource: urn:ngm:class:visual-effects
 domain: spatial-computing
-description: Visual Effects (VFX) are the computational and compositing techniques used to create, simulate, or augment imagery that cannot be practically captured in-camera, spanning both offline film/broadcast pipelines and real-time interactive applications. In offline production, VFX encompasses computer-generated imagery (CGI), digital compositing, matte painting, motion capture integration, and physicall
+description: Visual effects (VFX) are the techniques used to create, simulate or alter imagery that cannot practically be captured by a camera. They combine computer-generated elements, simulation, compositing and captured performance, and they are produced either offline for film and broadcast, where a frame may take hours to compute, or in real time for games, extended reality and live production, where each
 maturity: mature
 quality: 0.72
 is-a:
@@ -23,7 +23,7 @@ enables:
   - urn:ngm:class:virtual-production
   - urn:ngm:class:mixed-reality
 dependsOn:
-  - urn:ngm:class:graphics-processing-unit
+  - urn:ngm:class:gpu
   - urn:ngm:class:scene-graph
 contrastsWith:
   - urn:ngm:class:in-camera-vfx
@@ -32,10 +32,9 @@ bridgesTo:
   - urn:ngm:class:machine-learning
   - urn:ngm:class:neural-rendering
   - urn:ngm:class:generative-ai
-  - urn:ngm:class:machine-learning
 uses:
   - urn:ngm:class:shader
-  - urn:ngm:class:particle-systems
+  - urn:ngm:class:particle-system
   - urn:ngm:class:post-processing
   - urn:ngm:class:gpu-compute
   - urn:ngm:class:motion-capture
@@ -50,9 +49,9 @@ relatedTo:
   - urn:ngm:class:3d-modelling
   - urn:ngm:class:texture-mapping
   - urn:ngm:class:ray-tracing
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:47:38Z"}
 ---
 
 # Visual Effects
 
-Visual Effects (VFX) are the computational and compositing techniques used to create, simulate, or augment imagery that cannot be practically captured in-camera, spanning both offline film/broadcast pipelines and real-time interactive applications. In offline production, VFX encompasses computer-generated imagery (CGI), digital compositing, matte painting, motion capture integration, and physically accurate simulation of fluids, cloth, destruction, and crowds. In real-time and spatial-computing contexts, VFX includes particle systems, post-processing stacks (bloom, depth-of-field, ambient occlusion, screen-space reflections), procedural shaders, and GPU-accelerated simulation executed within physically-based rendering pipelines at interactive frame rates.
+Visual effects (VFX) are the techniques used to create, simulate or alter imagery that cannot practically be captured by a camera. They combine computer-generated elements, simulation, compositing and captured performance, and they are produced either offline for film and broadcast, where a frame may take hours to compute, or in real time for games, extended reality and live production, where each frame must be ready within milliseconds.

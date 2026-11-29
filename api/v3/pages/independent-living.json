@@ -166,8 +166,8 @@
         "label": "Localisation and Mapping"
       },
       {
-        "id": "urn:ngm:class:actuators",
-        "label": "Actuators"
+        "id": "urn:ngm:class:control-system",
+        "label": "Control System"
       }
     ],
     "enables": [
@@ -286,7 +286,7 @@
         "label": "Computer Vision"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       }
     ],

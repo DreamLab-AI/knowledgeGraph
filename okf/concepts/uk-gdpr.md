@@ -34,7 +34,7 @@ supports:
   - urn:ngm:class:information-security
 relatedTo:
   - urn:ngm:class:gdpr
-  - urn:ngm:class:ico
+  - urn:ngm:class:initial-coin-offering
   - urn:ngm:class:data-protection-law
   - urn:ngm:class:uk-data-protection-act-2018
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}

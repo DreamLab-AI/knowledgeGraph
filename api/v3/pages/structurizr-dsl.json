@@ -267,12 +267,12 @@
         "label": "Unicode"
       },
       {
-        "id": "urn:ngm:class:cloud-computing",
-        "label": "Cloud Computing"
+        "id": "urn:ngm:class:agile-software-development",
+        "label": "Agile Development"
       },
       {
-        "id": "urn:ngm:class:containerisation",
-        "label": "Containerisation"
+        "id": "urn:ngm:class:cloud-computing",
+        "label": "Cloud Computing"
       }
     ],
     "implements": [
@@ -311,7 +311,7 @@
     ],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:generative-models",
+        "id": "urn:ngm:class:generative-model",
         "label": "Generative Image Models"
       },
       {
@@ -365,16 +365,16 @@
         "label": "Spatial Computing"
       },
       {
-        "id": "urn:ngm:class:ai-code-generation",
-        "label": "AI Code Generation"
-      },
-      {
         "id": "urn:ngm:class:code-generation",
         "label": "AI Code Generation"
       },
       {
-        "id": "urn:ngm:class:data",
-        "label": "Data"
+        "id": "urn:ngm:class:data-governance",
+        "label": "Data Governance"
+      },
+      {
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       }
     ],
     "uses": [
@@ -503,12 +503,12 @@
         "label": "Diagrams.py"
       },
       {
-        "id": "urn:ngm:class:documentation-as-code",
-        "label": "Documentation As Code"
-      },
-      {
         "id": "urn:ngm:class:excalidraw",
         "label": "Excalidraw"
+      },
+      {
+        "id": "urn:ngm:class:infrastructure-as-code",
+        "label": "Infrastructure as Code"
       },
       {
         "id": "urn:ngm:class:kroki",

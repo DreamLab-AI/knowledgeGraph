@@ -60,7 +60,7 @@
         "label": "Confidential Computing"
       },
       {
-        "id": "urn:ngm:class:secure-multi-party-computation",
+        "id": "urn:ngm:class:multi-party-computation",
         "label": "Secure Multiparty Computation"
       }
     ],
@@ -136,7 +136,7 @@
         "label": "Zero-Knowledge Proof"
       },
       {
-        "id": "urn:ngm:class:secure-multi-party-computation",
+        "id": "urn:ngm:class:multi-party-computation",
         "label": "Secure Computation"
       }
     ],
@@ -196,6 +196,10 @@
         "label": "Memory Encryption"
       },
       {
+        "id": "urn:ngm:class:trusted-measurement",
+        "label": "Trusted Measurement"
+      },
+      {
         "id": "urn:ngm:class:access-control",
         "label": "Access Control"
       },
@@ -218,13 +222,13 @@
       {
         "id": "urn:ngm:class:decentralised-identity",
         "label": "Decentralised Identity"
-      },
-      {
-        "id": "urn:ngm:class:digital-identity-management",
-        "label": "Digital Identity Management"
       }
     ],
     "requires": [
+      {
+        "id": "urn:ngm:class:cryptographic-attestation",
+        "label": "Cryptographic Attestation"
+      },
       {
         "id": "urn:ngm:class:cryptographic-key-management",
         "label": "Cryptographic Key Management"
@@ -252,10 +256,6 @@
       {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
-      },
-      {
-        "id": "urn:ngm:class:training-data",
-        "label": "Training Data"
       }
     ],
     "enables": [
@@ -264,12 +264,24 @@
         "label": "Data Confidentiality"
       },
       {
+        "id": "urn:ngm:class:decentralised-identity",
+        "label": "Decentralised Identity"
+      },
+      {
         "id": "urn:ngm:class:privacy-enhancing-computation-pec",
         "label": "Privacy-Enhancing Computation (PEC)"
       },
       {
+        "id": "urn:ngm:class:privacy-preserving-computation",
+        "label": "Privacy-Preserving Computation"
+      },
+      {
         "id": "urn:ngm:class:private-inference",
         "label": "Private Inference"
+      },
+      {
+        "id": "urn:ngm:class:verifiable-computation",
+        "label": "Verifiable Computation"
       },
       {
         "id": "urn:ngm:class:artificial-intelligence",
@@ -278,18 +290,6 @@
       {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
-      },
-      {
-        "id": "urn:ngm:class:distributed-collaboration",
-        "label": "Distributed Collaboration"
-      },
-      {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
-      },
-      {
-        "id": "urn:ngm:class:spatial-computing",
-        "label": "Spatial Computing"
       }
     ],
     "implements": [
@@ -304,12 +304,20 @@
     ],
     "contrastsWith": [
       {
+        "id": "urn:ngm:class:homomorphic-encryption",
+        "label": "Homomorphic Encryption"
+      },
+      {
         "id": "urn:ngm:class:hypervisor-isolation",
         "label": "Hypervisor Isolation"
       },
       {
         "id": "urn:ngm:class:software-sandboxing",
         "label": "Software Sandboxing"
+      },
+      {
+        "id": "urn:ngm:class:zero-knowledge-proof",
+        "label": "Zero-Knowledge Proofs"
       },
       {
         "id": "urn:ngm:class:application-layer",
@@ -320,6 +328,10 @@
       {
         "id": "urn:ngm:class:blockchain-oracle",
         "label": "Blockchain Oracle"
+      },
+      {
+        "id": "urn:ngm:class:decentralised-oracle",
+        "label": "Decentralised Oracle"
       },
       {
         "id": "urn:ngm:class:federated-learning",
@@ -348,6 +360,14 @@
     ],
     "uses": [
       {
+        "id": "urn:ngm:class:amd-sev",
+        "label": "AMD SEV"
+      },
+      {
+        "id": "urn:ngm:class:arm-trust-zone",
+        "label": "ARM TrustZone"
+      },
+      {
         "id": "urn:ngm:class:hardware-security-module",
         "label": "Hardware Security Module"
       },
@@ -356,12 +376,20 @@
         "label": "Symmetric Encryption"
       },
       {
+        "id": "urn:ngm:class:trusted-platform-module",
+        "label": "Trusted Platform Module"
+      },
+      {
         "id": "urn:ngm:class:cryptographic-primitive",
         "label": "Cryptographic Primitive"
       },
       {
         "id": "urn:ngm:class:digital-certificate",
         "label": "Digital Certificate"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -370,8 +398,20 @@
         "label": "Biometric Authentication"
       },
       {
+        "id": "urn:ngm:class:cloud-security",
+        "label": "Cloud Security"
+      },
+      {
         "id": "urn:ngm:class:digital-rights-management",
         "label": "Digital Rights Management"
+      },
+      {
+        "id": "urn:ngm:class:edge-computing",
+        "label": "Edge Computing"
+      },
+      {
+        "id": "urn:ngm:class:supply-chain-security",
+        "label": "Supply Chain Security"
       },
       {
         "id": "urn:ngm:class:fault-tolerance",
@@ -396,15 +436,27 @@
         "label": "GlobalPlatform Specification"
       },
       {
+        "id": "urn:ngm:class:globalplatform-standard",
+        "label": "GlobalPlatform Standard"
+      },
+      {
         "id": "urn:ngm:class:iso-iec",
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
+      {
+        "id": "urn:ngm:class:confidential-computing",
+        "label": "Confidential Computing"
+      },
+      {
+        "id": "urn:ngm:class:key-management",
+        "label": "Key Management"
+      },
       {
         "id": "urn:ngm:class:secure-element",
         "label": "Secure Element"
@@ -412,10 +464,6 @@
       {
         "id": "urn:ngm:class:trusted-platform-module",
         "label": "Trusted Platform Module"
-      },
-      {
-        "id": "urn:ngm:class:confidential-computing",
-        "label": "Confidential Computing"
       },
       {
         "id": "urn:ngm:class:public-key-cryptography",
@@ -432,10 +480,6 @@
       {
         "id": "urn:ngm:class:edge-computing",
         "label": "Edge Computing"
-      },
-      {
-        "id": "urn:ngm:class:microservices",
-        "label": "Microservices"
       }
     ]
   },

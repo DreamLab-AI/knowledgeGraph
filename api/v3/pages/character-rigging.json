@@ -57,10 +57,6 @@
       {
         "id": "urn:ngm:class:skeletal-animation",
         "label": "Skeletal Animation"
-      },
-      {
-        "id": "urn:ngm:class:motion-capture",
-        "label": "Motion Capture Retargeting"
       }
     ],
     "dependsOn": [],
@@ -195,8 +191,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",

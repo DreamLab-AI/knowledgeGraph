@@ -51,9 +51,9 @@
       "slug": "benchmarks"
     },
     {
-      "id": "urn:ngm:class:evaluation-benchmarks-and-leaderboards",
-      "label": "Evaluation benchmarks and leaderboards",
-      "slug": "evaluation-benchmarks-and-leaderboards"
+      "id": "urn:ngm:class:benchmark-evaluation",
+      "label": "Benchmark Evaluation",
+      "slug": "benchmark-evaluation"
     },
     {
       "id": "urn:ngm:class:performance-metrics",
@@ -66,34 +66,14 @@
       "slug": "reproducibility"
     },
     {
-      "id": "urn:ngm:class:ai-evaluation",
-      "label": "AI Evaluation",
-      "slug": "ai-evaluation"
-    },
-    {
-      "id": "urn:ngm:class:ai-research-area",
-      "label": "AI Research Area",
-      "slug": "ai-research-area"
-    },
-    {
       "id": "urn:ngm:class:ai-technique",
       "label": "AI Technique",
       "slug": "ai-technique"
     },
     {
-      "id": "urn:ngm:class:capability-assessment",
-      "label": "Capability Assessment",
-      "slug": "capability-assessment"
-    },
-    {
-      "id": "urn:ngm:class:empirical-methodology",
-      "label": "Empirical Methodology",
-      "slug": "empirical-methodology"
-    },
-    {
-      "id": "urn:ngm:class:measurement",
-      "label": "Measurement",
-      "slug": "measurement"
+      "id": "urn:ngm:class:benchmarking",
+      "label": "Benchmarking",
+      "slug": "benchmarking"
     },
     {
       "id": "urn:ngm:class:model-evaluation",
@@ -106,14 +86,9 @@
       "slug": "quality-assurance"
     },
     {
-      "id": "urn:ngm:class:standardised-testing",
-      "label": "Standardised Testing",
-      "slug": "standardised-testing"
-    },
-    {
-      "id": "urn:ngm:class:ai-safety",
-      "label": "AI Safety",
-      "slug": "ai-safety"
+      "id": "urn:ngm:class:ai-research-area",
+      "label": "AI Research Area",
+      "slug": "ai-research-area"
     },
     {
       "id": "urn:ngm:class:artificial-intelligence",
@@ -126,14 +101,14 @@
       "slug": "machine-learning"
     },
     {
+      "id": "urn:ngm:class:performance-optimization",
+      "label": "Performance Optimization",
+      "slug": "performance-optimization"
+    },
+    {
       "id": "urn:ngm:class:software-engineering",
       "label": "Software Engineering",
       "slug": "software-engineering"
-    },
-    {
-      "id": "urn:ngm:class:ai-governance-and-ethics",
-      "label": "AI Governance and Ethics",
-      "slug": "ai-governance-and-ethics"
     },
     {
       "id": "urn:ngm:class:artificial-intelligence-core",
@@ -151,9 +126,19 @@
       "slug": "infra-software-engineering"
     },
     {
+      "id": "urn:ngm:class:optimization-technique",
+      "label": "Optimization Technique",
+      "slug": "optimization-technique"
+    },
+    {
       "id": "urn:ngm:class:cat-ai-infrastructure",
       "label": "AI Infrastructure (Artificial Intelligence)",
       "slug": "cat-ai-infrastructure"
+    },
+    {
+      "id": "urn:ngm:class:infra-computing-and-cloud",
+      "label": "Computing and Cloud",
+      "slug": "infra-computing-and-cloud"
     },
     {
       "id": "urn:ngm:class:infrastructure",
@@ -172,12 +157,12 @@
         "label": "Annotation Pipelines"
       },
       {
-        "id": "urn:ngm:class:datasets",
-        "label": "Datasets"
+        "id": "urn:ngm:class:benchmark-evaluation",
+        "label": "Leaderboards"
       },
       {
-        "id": "urn:ngm:class:evaluation-benchmarks-and-leaderboards",
-        "label": "Leaderboards"
+        "id": "urn:ngm:class:dataset",
+        "label": "Dataset"
       },
       {
         "id": "urn:ngm:class:evaluation-metric",
@@ -192,8 +177,8 @@
         "label": "Held-Out Test Sets"
       },
       {
-        "id": "urn:ngm:class:elo-rating-system",
-        "label": "Elo Rating System"
+        "id": "urn:ngm:class:benchmark-dataset",
+        "label": "Benchmark Dataset"
       }
     ],
     "requires": [
@@ -222,12 +207,12 @@
         "label": "Held-Out Test Sets"
       },
       {
-        "id": "urn:ngm:class:compute-infrastructure",
-        "label": "Compute Infrastructure"
+        "id": "urn:ngm:class:benchmark-dataset",
+        "label": "Benchmark Dataset"
       },
       {
-        "id": "urn:ngm:class:curated-dataset",
-        "label": "Curated Dataset"
+        "id": "urn:ngm:class:compute-infrastructure",
+        "label": "Compute Infrastructure"
       }
     ],
     "enables": [
@@ -244,7 +229,7 @@
         "label": "Panoptic Segmentation"
       },
       {
-        "id": "urn:ngm:class:evaluation-benchmarks-and-leaderboards",
+        "id": "urn:ngm:class:benchmark-evaluation",
         "label": "Leaderboards"
       },
       {
@@ -282,20 +267,20 @@
         "label": "Construct Validity"
       },
       {
-        "id": "urn:ngm:class:human-annotation",
-        "label": "Human Annotation"
+        "id": "urn:ngm:class:data-annotation",
+        "label": "Data Annotation"
       },
       {
-        "id": "urn:ngm:class:reproducibility",
-        "label": "Reproducibility"
+        "id": "urn:ngm:class:data-quality",
+        "label": "Data Quality"
       },
       {
-        "id": "urn:ngm:class:statistical-inference",
-        "label": "Statistical Inference"
+        "id": "urn:ngm:class:evaluation-harness",
+        "label": "Evaluation Harness"
       },
       {
-        "id": "urn:ngm:class:test-train-separation",
-        "label": "Test-Train Separation"
+        "id": "urn:ngm:class:ground-truth-labels",
+        "label": "Ground Truth Labels"
       }
     ],
     "implements": [
@@ -312,6 +297,14 @@
         "label": "Task Formulation"
       },
       {
+        "id": "urn:ngm:class:benchmark-standard",
+        "label": "Benchmark Standard"
+      },
+      {
+        "id": "urn:ngm:class:benchmarking",
+        "label": "Benchmarking"
+      },
+      {
         "id": "urn:ngm:class:bradley-terry-aggregation",
         "label": "Bradley-Terry Aggregation"
       },
@@ -322,14 +315,6 @@
       {
         "id": "urn:ngm:class:cross-validation",
         "label": "Cross-Validation"
-      },
-      {
-        "id": "urn:ngm:class:elo-rating-update",
-        "label": "Elo Rating Update"
-      },
-      {
-        "id": "urn:ngm:class:exact-match-scoring",
-        "label": "Exact Match Scoring"
       }
     ],
     "contrastsWith": [
@@ -350,20 +335,20 @@
         "label": "Academic Peer Review"
       },
       {
+        "id": "urn:ngm:class:ai-benchmark-epistemological-critique",
+        "label": "AI Benchmark Epistemological Critique"
+      },
+      {
+        "id": "urn:ngm:class:heuristic-evaluation",
+        "label": "Heuristic Evaluation"
+      },
+      {
         "id": "urn:ngm:class:real-world-deployment-evaluation",
         "label": "Real-World Deployment Evaluation"
       },
       {
         "id": "urn:ngm:class:red-teaming",
         "label": "Red-Teaming"
-      },
-      {
-        "id": "urn:ngm:class:third-party-verification",
-        "label": "Third-Party Audit"
-      },
-      {
-        "id": "urn:ngm:class:model-evaluation-results",
-        "label": "Model Evaluation Results"
       }
     ],
     "bridgesTo": [
@@ -410,8 +395,8 @@
         "label": "Data Annotation"
       },
       {
-        "id": "urn:ngm:class:datasets",
-        "label": "Datasets"
+        "id": "urn:ngm:class:dataset",
+        "label": "Dataset"
       },
       {
         "id": "urn:ngm:class:evaluation-metric",
@@ -486,6 +471,10 @@
         "label": "SPEC"
       },
       {
+        "id": "urn:ngm:class:benchmark-standard",
+        "label": "Benchmark Standard"
+      },
+      {
         "id": "urn:ngm:class:evaluation-harness",
         "label": "EleutherAI lm-evaluation-harness"
       },
@@ -496,10 +485,6 @@
       {
         "id": "urn:ngm:class:stanford-crfm-helm",
         "label": "Stanford CRFM HELM"
-      },
-      {
-        "id": "urn:ngm:class:uk-ai-safety-institute",
-        "label": "UK AI Safety Institute"
       }
     ],
     "partOf": [
@@ -514,10 +499,6 @@
       {
         "id": "urn:ngm:class:scientific-method",
         "label": "Scientific Method"
-      },
-      {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
       },
       {
         "id": "urn:ngm:class:artificial-intelligence",

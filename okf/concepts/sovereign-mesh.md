@@ -20,20 +20,16 @@ requires:
   - urn:ngm:class:bip-340-schnorr-keypair
   - urn:ngm:class:message-signing
   - urn:ngm:class:network-connectivity
-  - urn:ngm:class:nostr-protocol
+  - urn:ngm:class:nostr
 enables:
   - urn:ngm:class:decentralised-agent-coordination-initiative
   - urn:ngm:class:federation
   - urn:ngm:class:peer-to-peer-network
-  - urn:ngm:class:decentralised-agent-coordination-initiative
-  - urn:ngm:class:peer-to-peer-network
   - urn:ngm:class:work-distribution
 implements:
   - urn:ngm:class:gossip-protocol
-  - urn:ngm:class:nostr-protocol
-  - urn:ngm:class:w3-c-did-core
-  - urn:ngm:class:nostr-protocol
-  - urn:ngm:class:gossip-protocol
+  - urn:ngm:class:nostr
+  - urn:ngm:class:w3-c-did
 bridgesTo:
   - urn:ngm:class:blockchain-network
   - urn:ngm:class:distributed-system

@@ -3,8 +3,8 @@ okf_version: "0.2"
 type: Class
 title: Benign Overfitting
 resource: urn:ngm:class:benign-overfitting
-domain: ai
-description: Benign overfitting is the phenomenon, observed in heavily overparameterised models such as deep neural networks, where a model fits its training data exactly, including noise, yet still generalises well to unseen data. This contradicts the classical bias-variance trade-off, which predicts that interpolating noise should harm generalisation. It is closely associated with the double-descent risk cur
+domain: artificial-intelligence
+description: Benign overfitting is the phenomenon in which an overparameterised predictor fits noisy training data exactly, interpolating even mislabelled or random examples, yet still achieves test error close to the best attainable. It contradicts the classical expectation that fitting noise must harm generalisation. Rigorous results identify conditions on the data, the model and the optimiser under which it
 maturity: emerging
 quality: 0.72
 is-a:
@@ -67,7 +67,6 @@ relatedTo:
   - urn:ngm:class:cross-validation
   - urn:ngm:class:double-descent
   - urn:ngm:class:overparameterisation
-  - urn:ngm:class:statistical-learning-theory
   - urn:ngm:class:deep-learning
   - urn:ngm:class:regularisation
   - urn:ngm:class:grokking
@@ -77,7 +76,7 @@ relatedTo:
   - urn:ngm:class:benchmarks
   - urn:ngm:class:overfitting
   - urn:ngm:class:attention-mechanism
-  - urn:ngm:class:transformer
+  - urn:ngm:class:transformer-architecture
   - urn:ngm:class:kernel-methods
   - urn:ngm:class:empirical-risk-minimisation
   - urn:ngm:class:memorisation
@@ -88,9 +87,9 @@ relatedTo:
   - urn:ngm:class:lora
   - urn:ngm:class:differential-privacy
   - urn:ngm:class:neural-architecture-search
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:00:54Z"}
 ---
 
 # Benign Overfitting
 
-Benign overfitting is the phenomenon, observed in heavily overparameterised models such as deep neural networks, where a model fits its training data exactly, including noise, yet still generalises well to unseen data. This contradicts the classical bias-variance trade-off, which predicts that interpolating noise should harm generalisation. It is closely associated with the double-descent risk curve and is a central puzzle in modern statistical learning theory.
+Benign overfitting is the phenomenon in which an overparameterised predictor fits noisy training data exactly, interpolating even mislabelled or random examples, yet still achieves test error close to the best attainable. It contradicts the classical expectation that fitting noise must harm generalisation. Rigorous results identify conditions on the data, the model and the optimiser under which it occurs, and others under which interpolation is harmful.

@@ -13,10 +13,10 @@ enables:
   - urn:ngm:class:information-security
   - urn:ngm:class:ai-governance-framework
 standardizedBy:
-  - urn:ngm:class:technical-standards
+  - urn:ngm:class:technical-standard
   - urn:ngm:class:data-standards
 relatedTo:
-  - urn:ngm:class:iso-iec-27001
+  - urn:ngm:class:iso-27001
   - urn:ngm:class:iso-iec-42001
   - urn:ngm:class:cybersecurity-standard
   - urn:ngm:class:compliance-standards

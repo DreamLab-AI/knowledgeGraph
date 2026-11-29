@@ -4,7 +4,7 @@ type: Class
 title: RobotLink
 resource: urn:ngm:class:robot-link
 domain: robotics
-description: A rigid mechanical structural component in a robotic manipulator or kinematic chain that connects two consecutive joints and transmits motion and forces between them, characterized by fixed geometric and inertial properties including length, mass, center of mass location, and inertia tensor, desc...
+description: A robot link is the rigid body in a manipulator or other kinematic chain that joins two consecutive joints and carries motion and load between them. Its geometry fixes the reach and workspace of the machine, while its mass, centre of mass and inertia tensor govern the dynamics and the torque the actuators must supply. Link design trades stiffness against moving mass, using materials, structural op
 maturity: established
 quality: 0.5
 is-a:
@@ -20,24 +20,21 @@ hasPart:
   - urn:ngm:class:inertialframe
   - urn:ngm:class:materialcomposition
   - urn:ngm:class:surfacefinish
-  - urn:ngm:class:mountinginterface
 requires:
   - urn:ngm:class:thermal-management
   - urn:ngm:class:materialselection
   - urn:ngm:class:structuralanalysis
   - urn:ngm:class:dynamicbalancing
   - urn:ngm:class:vibrationdamping
-  - urn:ngm:class:thermal-management
 enables:
-  - urn:ngm:class:kinematic-chain
   - urn:ngm:class:kinematic-chain
   - urn:ngm:class:forcetransmission
   - urn:ngm:class:motionpropagation
   - urn:ngm:class:payloadsupport
   - urn:ngm:class:workspacereach
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:23:26Z"}
 ---
 
 # RobotLink
 
-A rigid mechanical structural component in a robotic manipulator or kinematic chain that connects two consecutive joints and transmits motion and forces between them, characterized by fixed geometric and inertial properties including length, mass, center of mass location, and inertia tensor, desc...
+A robot link is the rigid body in a manipulator or other kinematic chain that joins two consecutive joints and carries motion and load between them. Its geometry fixes the reach and workspace of the machine, while its mass, centre of mass and inertia tensor govern the dynamics and the torque the actuators must supply. Link design trades stiffness against moving mass, using materials, structural optimisation and increasingly embedded sensing.

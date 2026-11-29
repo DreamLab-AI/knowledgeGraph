@@ -11,7 +11,7 @@ is-a:
   - urn:ngm:class:infra-software-engineering
 hasPart:
   - urn:ngm:class:software-library
-  - urn:ngm:class:application-programming-interface
+  - urn:ngm:class:api
 enables:
   - urn:ngm:class:software-development
   - urn:ngm:class:game-development

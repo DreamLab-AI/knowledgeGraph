@@ -18,7 +18,7 @@ contrastsWith:
   - urn:ngm:class:encryption
   - urn:ngm:class:steganography
 uses:
-  - urn:ngm:class:cryptographic-protocols
+  - urn:ngm:class:cryptographic-protocol
   - urn:ngm:class:tokenization
 supports:
   - urn:ngm:class:privacy

@@ -25,11 +25,10 @@ bridgesTo:
   - urn:ngm:class:blockchain-consensus
   - urn:ngm:class:federated-learning
 uses:
-  - urn:ngm:class:vector-clocks
+  - urn:ngm:class:vector-clock
   - urn:ngm:class:gossip-protocol
   - urn:ngm:class:conflict-resolution
   - urn:ngm:class:merkle-tree
-  - urn:ngm:class:version-control
   - urn:ngm:class:version-control
 partOf:
   - urn:ngm:class:cap-theorem

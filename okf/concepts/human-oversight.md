@@ -4,7 +4,7 @@ type: Class
 title: Human Oversight
 resource: urn:ngm:class:human-oversight
 domain: governance
-description: The continuous or periodic involvement of competent human actors in the governance, development, deployment, and operation of artificial intelligence systems, exercising meaningful control, judgment, and intervention capabilities to ensure AI system decisions and actions remain aligned with human values, ethical principles, legal requirements, and intended purposes, with particular emphasis on pre
+description: "Human oversight is the arrangement by which competent people retain real authority over an artificial intelligence system: they can understand its behaviour, monitor it, interpret its outputs, and decide to override, interrupt or stop it. It is a design and organisational requirement rather than a single technique, and it now appears in binding law, voluntary frameworks and management standards fo"
 maturity: draft
 quality: 0.65
 is-a:
@@ -44,9 +44,9 @@ standardizedBy:
 relatedTo:
   - urn:ngm:class:ai-alignment
   - urn:ngm:class:decision-support
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Human Oversight
 
-The continuous or periodic involvement of competent human actors in the governance, development, deployment, and operation of artificial intelligence systems, exercising meaningful control, judgment, and intervention capabilities to ensure AI system decisions and actions remain aligned with human values, ethical principles, legal requirements, and intended purposes, with particular emphasis on preventing, detecting, and correcting harmful or inappropriate AI behaviours through informed human decision-making authority.
+Human oversight is the arrangement by which competent people retain real authority over an artificial intelligence system: they can understand its behaviour, monitor it, interpret its outputs, and decide to override, interrupt or stop it. It is a design and organisational requirement rather than a single technique, and it now appears in binding law, voluntary frameworks and management standards for AI.

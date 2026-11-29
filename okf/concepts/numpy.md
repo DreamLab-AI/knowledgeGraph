@@ -13,7 +13,6 @@ hasPart:
   - urn:ngm:class:ndarray
   - urn:ngm:class:broadcasting
   - urn:ngm:class:vectorisation
-  - urn:ngm:class:n-dimensional-array
 enables:
   - urn:ngm:class:pandas
   - urn:ngm:class:scipy

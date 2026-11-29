@@ -3,13 +3,13 @@ okf_version: "0.2"
 type: Class
 title: Model Comparison
 resource: urn:ngm:class:model-comparison
-domain: ai
+domain: artificial-intelligence
 description: Model comparison is the systematic process of evaluating and contrasting multiple machine learning or AI models against a common set of tasks, datasets, and metrics to determine their relative strengths, weaknesses, and suitability for deployment. It encompasses both quantitative benchmarking and qualitative assessment of factors such as computational cost, latency, robustness, and alignment prope
 maturity: established
 quality: 0.8
 is-a:
   - urn:ngm:class:evaluation-metric
-  - urn:ngm:class:ai-evaluation
+  - urn:ngm:class:model-evaluation
 requires:
   - urn:ngm:class:performance-metrics
 enables:
@@ -29,7 +29,7 @@ bridgesTo:
   - urn:ngm:class:ai-regulation
 uses:
   - urn:ngm:class:benchmarks
-  - urn:ngm:class:evaluation-benchmarks-and-leaderboards
+  - urn:ngm:class:benchmark-evaluation
   - urn:ngm:class:machine-learning-discipline-model
   - urn:ngm:class:statistical-testing
 relatedTo:

@@ -9,21 +9,17 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Techniques for obtaining approximate solutions to mathematical problems that cannot be solved exactly, using finite sequences of arithmetic operations; encompassing root-finding, interpolation, quadrature, linear-system solvers, ODE/PDE integrators, and optimisation routines with explicit control over accuracy, stability, and computational cost.",
+  "definition": "Numerical methods are algorithms that compute approximate solutions to problems of continuous mathematics, such as solving equations, evaluating integrals and integrating differential equations, using finite-precision arithmetic with explicit control of error, stability and computational cost. The field that designs and analyses them is numerical analysis.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-research-area",
       "label": "AI Research Area"
-    },
-    {
-      "id": "urn:ngm:class:owl-thing",
-      "label": "owl:Thing"
     }
   ],
   "entityType": "Class",
@@ -46,6 +42,14 @@
       {
         "id": "urn:ngm:class:numerical-linear-algebra",
         "label": "Numerical Linear Algebra"
+      },
+      {
+        "id": "urn:ngm:class:monte-carlo-integration",
+        "label": "Monte Carlo Integration"
+      },
+      {
+        "id": "urn:ngm:class:fast-fourier-transform",
+        "label": "Fast Fourier Transform"
       }
     ],
     "requires": [
@@ -120,12 +124,24 @@
       {
         "id": "urn:ngm:class:orbital-dynamics",
         "label": "Orbital Dynamics"
+      },
+      {
+        "id": "urn:ngm:class:fluid-simulation",
+        "label": "Fluid Simulation"
       }
     ],
     "uses": [
       {
         "id": "urn:ngm:class:error-analysis",
         "label": "Error Analysis"
+      },
+      {
+        "id": "urn:ngm:class:sparse-matrix",
+        "label": "Sparse Matrix"
+      },
+      {
+        "id": "urn:ngm:class:singular-value-decomposition",
+        "label": "Singular Value Decomposition"
       }
     ],
     "supports": [
@@ -144,6 +160,14 @@
       {
         "id": "urn:ngm:class:parallel-computing",
         "label": "Parallel Computing"
+      },
+      {
+        "id": "urn:ngm:class:monte-carlo-methods",
+        "label": "Monte Carlo Methods"
+      },
+      {
+        "id": "urn:ngm:class:convex-optimisation",
+        "label": "Convex Optimisation"
       }
     ]
   },
@@ -310,6 +334,10 @@
       "label": "Differential Equations"
     },
     {
+      "slug": "fluid-dynamics",
+      "label": "Fluid Dynamics"
+    },
+    {
       "slug": "inverse-kinematics",
       "label": "Inverse Kinematics"
     },
@@ -318,8 +346,20 @@
       "label": "Kinematics Model"
     },
     {
+      "slug": "mathematics",
+      "label": "Mathematics"
+    },
+    {
       "slug": "monte-carlo-integration",
       "label": "Monte Carlo Integration"
+    },
+    {
+      "slug": "physics-informed-neural-network",
+      "label": "Physics-Informed Neural Network"
+    },
+    {
+      "slug": "siam",
+      "label": "SIAM"
     },
     {
       "slug": "sampling",
@@ -334,5 +374,37 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "trefethen-na-essay",
+      "rel": "reference",
+      "resource": "https://people.maths.ox.ac.uk/trefethen/NAessay.pdf"
+    },
+    {
+      "id": "wikipedia-numerical-analysis",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Numerical_analysis"
+    },
+    {
+      "id": "scholarpedia-numerical-analysis",
+      "rel": "reference",
+      "resource": "http://www.scholarpedia.org/article/Numerical_analysis"
+    },
+    {
+      "id": "damtp-numerical-analysis",
+      "rel": "reference",
+      "resource": "https://www.damtp.cam.ac.uk/user/na/NA_papers/NA2012_01.pdf"
+    },
+    {
+      "id": "dlmf-arithmetics-error",
+      "rel": "standard",
+      "resource": "https://dlmf.nist.gov/3.1"
+    },
+    {
+      "id": "dlmf-numerical-methods",
+      "rel": "reference",
+      "resource": "https://dlmf.nist.gov/3"
+    }
+  ]
 }

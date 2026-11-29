@@ -13,9 +13,8 @@ is-a:
 requires:
   - urn:ngm:class:bim-virtual-model
   - urn:ngm:class:cloud-platform
-  - urn:ngm:class:io-t-sensors
-  - urn:ngm:class:bim-virtual-model
-  - urn:ngm:class:io-t-sensors
+  - urn:ngm:class:iot-sensor
+  - urn:ngm:class:iot-sensor
 enables:
   - urn:ngm:class:predictive-maintenance
   - urn:ngm:class:building-lifecycle-management

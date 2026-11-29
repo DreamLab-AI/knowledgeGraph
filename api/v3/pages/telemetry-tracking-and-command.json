@@ -78,32 +78,32 @@
   },
   "sources": [
     {
-      "id": "reference",
+      "id": "1",
       "rel": "reference",
       "resource": "https://www.esa.int/Enabling_Support/Space_Engineering_Technology/Radio_Frequency_Systems/TT_C_and_PDT_Systems_and_Techniques_section"
     },
     {
-      "id": "reference",
+      "id": "2",
       "rel": "reference",
       "resource": "https://www.esa.int/Enabling_Support/Space_Engineering_Technology/Onboard_Computers_and_Data_Handling/Telemetry_Telecommand"
     },
     {
-      "id": "reference",
+      "id": "3",
       "rel": "reference",
       "resource": "https://www.esa.int/Enabling_Support/Operations/ESA_Ground_Stations/Network_Operations_Centre"
     },
     {
-      "id": "reference",
+      "id": "4",
       "rel": "reference",
       "resource": "https://www.esa.int/Applications/Satellite_navigation/Galileo_s_ground_control_segment_contracted_for_upgrade"
     },
     {
-      "id": "reference",
+      "id": "5",
       "rel": "reference",
       "resource": "https://www.esa.int/About_Us/ESOC/Ground_segment_preparing_for_launch"
     },
     {
-      "id": "reference",
+      "id": "6",
       "rel": "reference",
       "resource": "https://www.esa.int/Enabling_Support/Operations/ESA_Ground_Stations/Estrack_ESA_s_global_ground_station_network"
     }

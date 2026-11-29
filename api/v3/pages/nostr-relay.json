@@ -18,8 +18,8 @@
   "definition": "A Nostr Relay is a server that implements the Nostr protocol, accepting signed event objects from clients, storing them, and forwarding them to subscribed clients according to filter criteria. Relays are the infrastructure backbone of the Nostr decentralised social network: because there is no central server or consensus chain, the network's availability and censorship-resistance derive entirely from the federated mesh of independently operated relays. Relays communicate with clients over persistent WebSocket connections using a simple JSON message format.",
   "subClassOf": [
     {
-      "id": "urn:ngm:class:nostr-protocol",
-      "label": "Nostr Protocol"
+      "id": "urn:ngm:class:nostr",
+      "label": "Nostr"
     }
   ],
   "entityType": "Class",
@@ -44,8 +44,8 @@
     "bridgesTo": [],
     "uses": [
       {
-        "id": "urn:ngm:class:web-socket-protocol",
-        "label": "WebSocket Protocol"
+        "id": "urn:ngm:class:web-socket",
+        "label": "WebSocket"
       },
       {
         "id": "urn:ngm:class:public-key-cryptography",
@@ -56,10 +56,6 @@
     "standardizedBy": [],
     "partOf": [],
     "relatedTo": [
-      {
-        "id": "urn:ngm:class:nostr",
-        "label": "Nostr"
-      },
       {
         "id": "urn:ngm:class:relayer",
         "label": "Relayer"
@@ -72,34 +68,9 @@
   },
   "inferredSuperClasses": [
     {
-      "id": "urn:ngm:class:bc-protocol-and-consensus",
-      "label": "Protocol and Consensus",
-      "slug": "bc-protocol-and-consensus"
-    },
-    {
-      "id": "urn:ngm:class:blockchain",
-      "label": "Blockchain",
-      "slug": "blockchain"
-    },
-    {
-      "id": "urn:ngm:class:decentralised-communication-protocol",
-      "label": "Decentralised Communication Protocol",
-      "slug": "decentralised-communication-protocol"
-    },
-    {
-      "id": "urn:ngm:class:identity-system",
-      "label": "Identity System",
-      "slug": "identity-system"
-    },
-    {
-      "id": "urn:ngm:class:identity-management",
-      "label": "Identity Management",
-      "slug": "identity-management"
-    },
-    {
-      "id": "urn:ngm:class:infra-security-and-identity",
-      "label": "Security and Identity",
-      "slug": "infra-security-and-identity"
+      "id": "urn:ngm:class:infra-network-and-comms",
+      "label": "Network and Communication",
+      "slug": "infra-network-and-comms"
     },
     {
       "id": "urn:ngm:class:cat-ai-infrastructure",
@@ -129,69 +100,73 @@
         "label": "NIP Architecture"
       },
       {
-        "id": "urn:ngm:class:nostr",
-        "label": "Nostr Client"
-      },
-      {
         "id": "urn:ngm:class:nostr-event",
         "label": "Nostr Event"
       },
       {
-        "id": "urn:ngm:class:schnorr-signature",
-        "label": "Schnorr Signature"
+        "id": "urn:ngm:class:nostr-improvement-proposal",
+        "label": "Nostr Improvement Proposal"
       },
       {
-        "id": "urn:ngm:class:schnorr-signatures",
-        "label": "Schnorr Signatures"
+        "id": "urn:ngm:class:schnorr-signature",
+        "label": "Schnorr Signature"
       },
       {
         "id": "urn:ngm:class:web-id-profile",
         "label": "WebID Profile"
       },
       {
-        "id": "urn:ngm:class:byzantine-fault-tolerance",
-        "label": "Byzantine Fault Tolerance"
+        "id": "urn:ngm:class:communication-protocol",
+        "label": "Communication Protocol"
       },
       {
-        "id": "urn:ngm:class:consensus-algorithm",
-        "label": "Consensus Algorithm"
+        "id": "urn:ngm:class:content-delivery-network",
+        "label": "Content Delivery Network"
+      },
+      {
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       }
     ],
     "requires": [
       {
+        "id": "urn:ngm:class:event-signing",
+        "label": "Event Signing"
+      },
+      {
         "id": "urn:ngm:class:json-data-interchange-format-serialisation",
         "label": "JSON Serialisation"
+      },
+      {
+        "id": "urn:ngm:class:relay-server",
+        "label": "Relay Server"
       },
       {
         "id": "urn:ngm:class:schnorr-signature",
         "label": "Schnorr Signature"
       },
       {
-        "id": "urn:ngm:class:schnorr-signatures",
-        "label": "Schnorr Signatures"
-      },
-      {
         "id": "urn:ngm:class:secp256k1-elliptic-curve",
         "label": "secp256k1 Elliptic Curve"
       },
       {
-        "id": "urn:ngm:class:web-socket-protocol",
-        "label": "WebSocket Protocol"
+        "id": "urn:ngm:class:web-socket",
+        "label": "WebSocket"
       },
       {
-        "id": "urn:ngm:class:cryptographic-hash-function",
-        "label": "Cryptographic Hash Function"
+        "id": "urn:ngm:class:data-centre",
+        "label": "Data Center"
       },
       {
-        "id": "urn:ngm:class:distributed-consensus",
-        "label": "Distributed Consensus"
-      },
-      {
-        "id": "urn:ngm:class:peer-to-peer-network",
-        "label": "Peer-to-Peer Network"
+        "id": "urn:ngm:class:hardware",
+        "label": "Hardware"
       }
     ],
     "enables": [
+      {
+        "id": "urn:ngm:class:censorship-resistance",
+        "label": "Censorship Resistance"
+      },
       {
         "id": "urn:ngm:class:censorship-resistant-messaging",
         "label": "Censorship-Resistant Messaging"
@@ -199,6 +174,10 @@
       {
         "id": "urn:ngm:class:data-vending-machine",
         "label": "Data Vending Machine"
+      },
+      {
+        "id": "urn:ngm:class:decentralised-web",
+        "label": "Decentralised Web"
       },
       {
         "id": "urn:ngm:class:inter-agent-communication",
@@ -209,42 +188,34 @@
         "label": "Lightning Zap Payments"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:micropayment",
+        "label": "Micropayment"
       },
       {
-        "id": "urn:ngm:class:immutability",
-        "label": "Immutability"
-      },
-      {
-        "id": "urn:ngm:class:cryptocurrency",
-        "label": "Cryptocurrency"
-      },
-      {
-        "id": "urn:ngm:class:decentralised-finance",
-        "label": "Decentralised Finance"
+        "id": "urn:ngm:class:social-network-graph",
+        "label": "Social Network Graph"
       }
     ],
     "dependsOn": [
       {
+        "id": "urn:ngm:class:bitcoin",
+        "label": "Bitcoin"
+      },
+      {
         "id": "urn:ngm:class:eprosima-fast-dds",
         "label": "eProsima Fast DDS"
+      },
+      {
+        "id": "urn:ngm:class:lightning-network",
+        "label": "Lightning Network"
       },
       {
         "id": "urn:ngm:class:secp256k1-library",
         "label": "secp256k1 Library"
       },
       {
-        "id": "urn:ngm:class:web-socket-protocol",
-        "label": "WebSocket Protocol"
-      },
-      {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
-      },
-      {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:web-socket",
+        "label": "WebSocket"
       }
     ],
     "implements": [
@@ -269,22 +240,26 @@
         "label": "NIP-90 Data Vending Machines"
       },
       {
-        "id": "urn:ngm:class:open-id-connect",
-        "label": "OpenID Connect"
+        "id": "urn:ngm:class:open-protocol",
+        "label": "Open Protocol"
       },
       {
-        "id": "urn:ngm:class:w3-c-did-specification",
-        "label": "W3C DID Specification"
+        "id": "urn:ngm:class:self-sovereign-identity",
+        "label": "Self Sovereign Identity"
       }
     ],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:centralised-identity",
-        "label": "Centralised Identity"
+        "id": "urn:ngm:class:activity-pub",
+        "label": "ActivityPub"
       },
       {
-        "id": "urn:ngm:class:federated-identity",
-        "label": "Federated Identity"
+        "id": "urn:ngm:class:federated-social-networks",
+        "label": "Federated Social Network"
+      },
+      {
+        "id": "urn:ngm:class:matrix-protocol",
+        "label": "Matrix Protocol"
       },
       {
         "id": "urn:ngm:class:application-layer",
@@ -293,65 +268,57 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:bitcoin-proof-of-work-protocol-lightning-network",
-        "label": "Bitcoin Lightning Network"
+        "id": "urn:ngm:class:block-trails",
+        "label": "Block Trails"
+      },
+      {
+        "id": "urn:ngm:class:decentralised-ai",
+        "label": "Decentralised AI"
+      },
+      {
+        "id": "urn:ngm:class:did-nostr",
+        "label": "did:nostr"
       },
       {
         "id": "urn:ngm:class:did-nostr-identity",
         "label": "DID Nostr Identity"
       },
       {
+        "id": "urn:ngm:class:inter-agent-communication",
+        "label": "Agent-to-Agent Communication"
+      },
+      {
+        "id": "urn:ngm:class:javascript-solid-server",
+        "label": "JavaScript Solid Server"
+      },
+      {
+        "id": "urn:ngm:class:lightning-network",
+        "label": "Lightning Network"
+      },
+      {
         "id": "urn:ngm:class:model-context-protocol",
         "label": "Model Context Protocol"
-      },
-      {
-        "id": "urn:ngm:class:solid-pod",
-        "label": "Solid Pod"
-      },
-      {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
-      },
-      {
-        "id": "urn:ngm:class:ai-energy-optimisation",
-        "label": "AI Energy Optimisation"
-      },
-      {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
-      },
-      {
-        "id": "urn:ngm:class:telecollaboration",
-        "label": "Telecollaboration"
       }
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:sidetree-protocol",
-        "label": "Sidetree Protocol"
+        "id": "urn:ngm:class:json",
+        "label": "JSON"
       },
       {
-        "id": "urn:ngm:class:smart-contract",
-        "label": "Smart Contract"
+        "id": "urn:ngm:class:schnorr-signature",
+        "label": "Schnorr Signature"
       },
       {
-        "id": "urn:ngm:class:cryptographic-primitive",
-        "label": "Cryptographic Primitive"
+        "id": "urn:ngm:class:secp256k1",
+        "label": "secp256k1"
       },
       {
-        "id": "urn:ngm:class:digital-certificate",
-        "label": "Digital Certificate"
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
-      {
-        "id": "urn:ngm:class:data-protection",
-        "label": "Data Protection"
-      },
-      {
-        "id": "urn:ngm:class:regulatory-compliance",
-        "label": "Regulatory Compliance"
-      },
       {
         "id": "urn:ngm:class:fault-tolerance",
         "label": "Fault Tolerance"
@@ -367,20 +334,12 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:iso-iec-24760",
-        "label": "ISO-IEC 24760"
-      },
-      {
-        "id": "urn:ngm:class:world-wide-web-consortium",
-        "label": "World Wide Web Consortium"
-      },
-      {
         "id": "urn:ngm:class:iso-iec",
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -395,36 +354,36 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:bc-defi-and-economics",
-        "label": "DeFi and Economics"
+        "id": "urn:ngm:class:bc-protocol-and-consensus",
+        "label": "Protocol and Consensus"
       },
       {
-        "id": "urn:ngm:class:blockchain-governance",
-        "label": "Blockchain Governance"
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
       },
       {
-        "id": "urn:ngm:class:blockchain-scalability",
-        "label": "Blockchain Scalability"
+        "id": "urn:ngm:class:decentralised-communication-protocol",
+        "label": "Decentralised Communication Protocol"
       },
       {
-        "id": "urn:ngm:class:access-control",
-        "label": "Access Control"
+        "id": "urn:ngm:class:did-nostr-identity",
+        "label": "DID Nostr Identity"
       },
       {
-        "id": "urn:ngm:class:hyperledger-indy",
-        "label": "Hyperledger Indy"
+        "id": "urn:ngm:class:identity-system",
+        "label": "Cryptographic Identity System"
       },
       {
-        "id": "urn:ngm:class:selective-disclosure",
-        "label": "Selective Disclosure"
+        "id": "urn:ngm:class:peer-to-peer-network",
+        "label": "Peer-to-Peer Network"
       },
       {
-        "id": "urn:ngm:class:confidential-computing",
-        "label": "Confidential Computing"
+        "id": "urn:ngm:class:value-for-value",
+        "label": "Value-for-Value"
       },
       {
-        "id": "urn:ngm:class:public-key-cryptography",
-        "label": "Public-Key Cryptography"
+        "id": "urn:ngm:class:cloud-infrastructure",
+        "label": "Cloud Infrastructure"
       }
     ]
   },
@@ -435,20 +394,12 @@
       "label": "Adapter Slot"
     },
     {
-      "slug": "adapter-slot",
-      "label": "Adapter Slot"
-    },
-    {
       "slug": "content-addressing",
       "label": "Content Addressing"
     },
     {
-      "slug": "nostr-protocol",
-      "label": "Nostr Protocol"
-    },
-    {
-      "slug": "privacy-filter",
-      "label": "Privacy Filter"
+      "slug": "nostr",
+      "label": "Nostr"
     },
     {
       "slug": "privacy-filter",
@@ -459,20 +410,8 @@
       "label": "Sovereign Keyset"
     },
     {
-      "slug": "sovereign-keyset",
-      "label": "Sovereign Keyset"
-    },
-    {
       "slug": "sovereign-mesh",
       "label": "Sovereign Mesh"
-    },
-    {
-      "slug": "sovereign-mesh",
-      "label": "Sovereign Mesh"
-    },
-    {
-      "slug": "vision-claw-agentic-container",
-      "label": "VisionClaw Agentic Container"
     },
     {
       "slug": "vision-claw-agentic-container",

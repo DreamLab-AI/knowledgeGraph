@@ -4,7 +4,7 @@ type: Class
 title: Spatial Audio
 resource: urn:ngm:class:spatial-audio
 domain: spatial-computing
-description: Three-dimensional sound technology that uses head-related transfer functions (HRTF) and object-based mixing to position audio sources in 3D space around the listener, creating immersive auditory experiences that replicate natural sound perception.
+description: Spatial audio is a family of recording, coding and rendering techniques that place sound sources at controllable positions in three-dimensional space around a listener, over loudspeaker arrays or headphones, so that direction, distance and height are perceived as they would be in a natural acoustic scene.
 maturity: draft
 quality: 0.72
 is-a:
@@ -18,8 +18,9 @@ requires:
   - urn:ngm:class:digital-signal-processing
   - urn:ngm:class:psychoacoustics
 enables:
-  - urn:ngm:class:immersive-experiences
+  - urn:ngm:class:immersive-experience
   - urn:ngm:class:virtual-presence
+  - urn:ngm:class:immersive-sound-experience
 dependsOn:
   - urn:ngm:class:audio-codec
 implements:
@@ -33,6 +34,7 @@ bridgesTo:
 supports:
   - urn:ngm:class:virtual-reality
   - urn:ngm:class:gaming
+  - urn:ngm:class:augmented-reality
 standardizedBy:
   - urn:ngm:class:3-gpp
   - urn:ngm:class:mpeg
@@ -41,9 +43,15 @@ partOf:
   - urn:ngm:class:extended-reality
 relatedTo:
   - urn:ngm:class:spatial-computing
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:audio-spatialization
+  - urn:ngm:class:binaural-rendering
+  - urn:ngm:class:immersive-gaming
+  - urn:ngm:class:audio-engine
+  - urn:ngm:class:immersive-audio
+  - urn:ngm:class:sc-display-and-rendering
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T15:20:00Z"}
 ---
 
 # Spatial Audio
 
-Three-dimensional sound technology that uses head-related transfer functions (HRTF) and object-based mixing to position audio sources in 3D space around the listener, creating immersive auditory experiences that replicate natural sound perception.
+Spatial audio is a family of recording, coding and rendering techniques that place sound sources at controllable positions in three-dimensional space around a listener, over loudspeaker arrays or headphones, so that direction, distance and height are perceived as they would be in a natural acoustic scene.

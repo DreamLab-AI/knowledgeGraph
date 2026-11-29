@@ -12,9 +12,8 @@ is-a:
   - urn:ngm:class:data-management
 requires:
   - urn:ngm:class:access-control
-  - urn:ngm:class:metadata-standards
+  - urn:ngm:class:metadata-standard
   - urn:ngm:class:storage-infrastructure
-  - urn:ngm:class:access-controls
 enables:
   - urn:ngm:class:digital-preservation
   - urn:ngm:class:metadata-management

@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A fine-tuning technique that trains language models to follow natural language instructions by learning from diverse instruction-response pairs. Instruction tuning enables models to generalise to new tasks described through instructions without task-specific training data, bridging raw language modelling and practical assistive behaviour.",
+  "definition": "Instruction tuning is a form of supervised fine-tuning in which a pretrained language model is trained on pairs of natural-language instructions and desired responses, so that it follows requests it has not seen before. It closes the gap between next-token prediction during pretraining and the goal of acting on a user's stated intent, and it is normally the first stage of post-training for assistant-style models.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:fine-tuning",
@@ -96,8 +96,8 @@
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:chain-of-thought-prompting",
-        "label": "Chain-of-Thought Prompting"
+        "id": "urn:ngm:class:chain-of-thought",
+        "label": "Chain of Thought"
       },
       {
         "id": "urn:ngm:class:parameter-efficient-fine-tuning",
@@ -202,11 +202,6 @@
       "slug": "pre-trained-model"
     },
     {
-      "id": "urn:ngm:class:machine-learning-discipline-models",
-      "label": "Machine Learning Models",
-      "slug": "machine-learning-discipline-models"
-    },
-    {
       "id": "urn:ngm:class:mathematical-science",
       "label": "Mathematical Science",
       "slug": "mathematical-science"
@@ -278,12 +273,12 @@
         "label": "Compute Infrastructure"
       },
       {
-        "id": "urn:ngm:class:data-pipeline",
-        "label": "Data Pipeline"
+        "id": "urn:ngm:class:compute-resources",
+        "label": "Compute Resource"
       },
       {
-        "id": "urn:ngm:class:distributed-computing",
-        "label": "Distributed Computing"
+        "id": "urn:ngm:class:data-pipeline",
+        "label": "Data Pipeline"
       }
     ],
     "enables": [
@@ -338,20 +333,20 @@
         "label": "Transfer Learning"
       },
       {
-        "id": "urn:ngm:class:attention",
-        "label": "Attention"
+        "id": "urn:ngm:class:attention-mechanism",
+        "label": "Attention Mechanism"
       },
       {
         "id": "urn:ngm:class:graphical-model",
         "label": "Probabilistic Graphical Models"
       },
       {
-        "id": "urn:ngm:class:information-theory",
-        "label": "Information Theory"
+        "id": "urn:ngm:class:hyperparameter",
+        "label": "Hyperparameter"
       },
       {
-        "id": "urn:ngm:class:linear-algebra",
-        "label": "Linear Algebra"
+        "id": "urn:ngm:class:information-theory",
+        "label": "Information Theory"
       }
     ],
     "implements": [
@@ -369,11 +364,15 @@
       },
       {
         "id": "urn:ngm:class:lo-ra-do-ra-etc",
-        "label": "LoRA DoRA etc"
+        "label": "Low-Rank Adaptation Variants"
       },
       {
         "id": "urn:ngm:class:pipeline-parallelism",
         "label": "Pipeline Parallelism"
+      },
+      {
+        "id": "urn:ngm:class:proximal-policy-optimisation",
+        "label": "Proximal Policy Optimisation"
       },
       {
         "id": "urn:ngm:class:stochastic-gradient-descent",
@@ -382,10 +381,6 @@
       {
         "id": "urn:ngm:class:tensor-parallelism",
         "label": "Tensor Parallelism"
-      },
-      {
-        "id": "urn:ngm:class:ze-ro-optimisation",
-        "label": "ZeRO Optimisation"
       }
     ],
     "contrastsWith": [
@@ -418,8 +413,8 @@
         "label": "Imitation Learning"
       },
       {
-        "id": "urn:ngm:class:reinforcement-learning",
-        "label": "Reinforcement Learning"
+        "id": "urn:ngm:class:inference",
+        "label": "Inference"
       }
     ],
     "bridgesTo": [
@@ -448,12 +443,12 @@
         "label": "Telecollaboration"
       },
       {
-        "id": "urn:ngm:class:computer-vision",
-        "label": "Computer Vision"
+        "id": "urn:ngm:class:federated-learning",
+        "label": "Federated Learning"
       },
       {
-        "id": "urn:ngm:class:natural-language-processing",
-        "label": "Natural Language Processing"
+        "id": "urn:ngm:class:reinforcement-learning",
+        "label": "Reinforcement Learning"
       }
     ],
     "uses": [
@@ -474,6 +469,10 @@
         "label": "Low-Rank Adaptation"
       },
       {
+        "id": "urn:ngm:class:batch-normalisation",
+        "label": "Batch Normalisation"
+      },
+      {
         "id": "urn:ngm:class:checkpoints",
         "label": "Checkpoints"
       },
@@ -484,28 +483,24 @@
       {
         "id": "urn:ngm:class:deep-speed",
         "label": "DeepSpeed"
-      },
-      {
-        "id": "urn:ngm:class:flash-attention",
-        "label": "Flash Attention"
       }
     ],
     "supports": [
+      {
+        "id": "urn:ngm:class:agent",
+        "label": "Agent"
+      },
       {
         "id": "urn:ngm:class:agent-frameworks",
         "label": "Agent Frameworks"
       },
       {
-        "id": "urn:ngm:class:agents",
-        "label": "Agents"
+        "id": "urn:ngm:class:benchmark-evaluation",
+        "label": "Benchmark Evaluation"
       },
       {
         "id": "urn:ngm:class:constitutional-ai-training-methodology-language-model-family",
         "label": "Constitutional AI Language Model Family"
-      },
-      {
-        "id": "urn:ngm:class:evaluation-benchmarks-and-leaderboards",
-        "label": "Evaluation benchmarks and leaderboards"
       },
       {
         "id": "urn:ngm:class:google-ai-technology-corporation-deep-mind",
@@ -516,12 +511,12 @@
         "label": "Instruction-Following Conversational AI System"
       },
       {
-        "id": "urn:ngm:class:decentralized-ai",
-        "label": "Decentralized AI"
+        "id": "urn:ngm:class:multimodal-ai-architecture-learning",
+        "label": "Multimodal Learning"
       },
       {
-        "id": "urn:ngm:class:federated-learning",
-        "label": "Federated Learning"
+        "id": "urn:ngm:class:decentralised-ai",
+        "label": "Decentralised Ai"
       }
     ],
     "standardizedBy": [
@@ -534,6 +529,14 @@
         "label": "EU AI Act"
       },
       {
+        "id": "urn:ngm:class:iso-iec-22989-2022",
+        "label": "ISO/IEC 22989"
+      },
+      {
+        "id": "urn:ngm:class:nist-ai-risk-management-framework",
+        "label": "NIST AI Risk Management Framework"
+      },
+      {
         "id": "urn:ngm:class:responsible-scaling-policy",
         "label": "Responsible Scaling Policy"
       },
@@ -542,26 +545,18 @@
         "label": "Chinchilla Scaling Laws"
       },
       {
-        "id": "urn:ngm:class:iso-iec-22989-2022",
-        "label": "ISO/IEC 22989:2022"
-      },
-      {
         "id": "urn:ngm:class:nist-ai-standards",
         "label": "NIST AI Standards"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
-      },
-      {
-        "id": "urn:ngm:class:nist-ai-risk-management-framework",
-        "label": "NIST AI Risk Management Framework"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       }
     ],
     "partOf": [
       {
-        "id": "urn:ngm:class:model-training-pipeline",
-        "label": "Model Training Pipeline"
+        "id": "urn:ngm:class:training-pipeline",
+        "label": "Training Pipeline"
       },
       {
         "id": "urn:ngm:class:artificial-intelligence",
@@ -606,12 +601,12 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
+      },
+      {
+        "id": "urn:ngm:class:ai-governance",
+        "label": "AI Governance"
       }
     ]
   },
@@ -651,6 +646,10 @@
       "label": "MS Phi models"
     },
     {
+      "slug": "response-generation",
+      "label": "Response Generation"
+    },
+    {
       "slug": "training-data",
       "label": "Training Data"
     },
@@ -663,5 +662,77 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2109.01652"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2110.08207"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2203.02155"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2212.10560"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2210.11416"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://proceedings.neurips.cc/paper_files/paper/2023/file/ac662d74829e4407ce1d126477f4a03a-Paper-Conference.pdf"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2411.15124"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41586-025-09422-z"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2305.18290"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2106.09685"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2308.10792"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2409.14254"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2311.07911"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://huggingface.co/datasets/allenai/tulu-3-sft-mixture"
+    }
+  ]
 }

@@ -34,7 +34,7 @@ uses:
 standardizedBy:
   - urn:ngm:class:cvss
 partOf:
-  - urn:ngm:class:threat-model
+  - urn:ngm:class:threat-modelling
 relatedTo:
   - urn:ngm:class:risk
   - urn:ngm:class:adversarial-robustness

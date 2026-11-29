@@ -3,8 +3,8 @@ okf_version: "0.2"
 type: Class
 title: In-Context Learning
 resource: urn:ngm:class:in-context-learning
-domain: ai
-description: In-Context Learning (ICL) is the capability of large language models to adapt their output distribution to a novel task at inference time by conditioning on a small number of labelled input-output demonstrations embedded directly within the prompt, without any gradient-based parameter updates. The model implicitly extracts task structure and decision boundaries from the provided examples and appli
+domain: artificial-intelligence
+description: In-context learning (ICL) is the ability of a pretrained language model to perform a new task at inference time by conditioning on instructions or labelled examples placed in its prompt, with no change to its weights. The task is specified entirely through the input text, and the adaptation lasts only as long as that text remains in the model's context. It was first demonstrated at scale with GPT-
 maturity: established
 quality: 0.74
 is-a:
@@ -27,7 +27,7 @@ bridgesTo:
   - urn:ngm:class:knowledge-graph
   - urn:ngm:class:agent-reasoning
 uses:
-  - urn:ngm:class:chain-of-thought-prompting
+  - urn:ngm:class:chain-of-thought
   - urn:ngm:class:natural-language-processing
   - urn:ngm:class:demonstration-selection
 partOf:
@@ -38,9 +38,9 @@ relatedTo:
   - urn:ngm:class:instruction-tuning
   - urn:ngm:class:mechanistic-interpretability
   - urn:ngm:class:context-window
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # In-Context Learning
 
-In-Context Learning (ICL) is the capability of large language models to adapt their output distribution to a novel task at inference time by conditioning on a small number of labelled input-output demonstrations embedded directly within the prompt, without any gradient-based parameter updates. The model implicitly extracts task structure and decision boundaries from the provided examples and applies that inferred structure to unseen queries, enabling rapid generalisation across domains. ICL is an emergent phenomenon that scales with model size and training-data diversity, and is theoretically framed as implicit Bayesian inference over a latent space of task hypotheses. It underpins the practical utility of modern large language models by eliminating the need for task-specific fine-tuning pipelines.
+In-context learning (ICL) is the ability of a pretrained language model to perform a new task at inference time by conditioning on instructions or labelled examples placed in its prompt, with no change to its weights. The task is specified entirely through the input text, and the adaptation lasts only as long as that text remains in the model's context. It was first demonstrated at scale with GPT-3 and is now a basic mode of using large language models.

@@ -18,10 +18,9 @@ requires:
   - urn:ngm:class:event-streaming
   - urn:ngm:class:data-pipeline
 enables:
-  - urn:ngm:class:multi-agent-systems
+  - urn:ngm:class:multi-agent-system
   - urn:ngm:class:business-process-management
   - urn:ngm:class:hyperautomation
-  - urn:ngm:class:intelligent-automation
   - urn:ngm:class:intelligent-automation
 dependsOn:
   - urn:ngm:class:planning-and-scheduling
@@ -45,7 +44,6 @@ standardizedBy:
 relatedTo:
   - urn:ngm:class:low-code-platform
   - urn:ngm:class:integration-platform-as-a-service
-  - urn:ngm:class:low-code-platform
   - urn:ngm:class:supply-chain
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---

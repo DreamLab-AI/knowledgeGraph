@@ -43,10 +43,6 @@
       {
         "id": "urn:ngm:class:spatial-mapping",
         "label": "Spatial Mapping"
-      },
-      {
-        "id": "urn:ngm:class:ar-display-devices",
-        "label": "AR Display Devices"
       }
     ],
     "enables": [
@@ -199,8 +195,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       }
     ],
     "contrastsWith": [

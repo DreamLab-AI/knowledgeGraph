@@ -37,10 +37,6 @@
         "label": "Eye Tracking Hardware"
       },
       {
-        "id": "urn:ngm:class:eye-tracking",
-        "label": "Eye Tracking Hardware"
-      },
-      {
         "id": "urn:ngm:class:gaze-detection-algorithms",
         "label": "Gaze Detection Algorithms"
       },
@@ -153,10 +149,6 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
-      },
-      {
         "id": "urn:ngm:class:human-ai-collaboration",
         "label": "Human-AI Collaboration"
       },
@@ -179,6 +171,10 @@
       {
         "id": "urn:ngm:class:personalisation",
         "label": "Personalisation"
+      },
+      {
+        "id": "urn:ngm:class:predictive-analytics",
+        "label": "Predictive Analytics"
       }
     ],
     "contrastsWith": [
@@ -316,8 +312,8 @@
   ],
   "backlinks": [
     {
-      "slug": "attention-mechanisms",
-      "label": "Attention Mechanisms"
+      "slug": "attention-mechanism",
+      "label": "Attention Mechanism"
     },
     {
       "slug": "cognitive-feedback-interface",

@@ -4,7 +4,7 @@
   "slug": "pagerank",
   "public": true,
   "classIri": "urn:ngm:class:pagerank",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
@@ -80,10 +80,6 @@
       }
     ],
     "relatedTo": [
-      {
-        "id": "urn:ngm:class:network-analysis",
-        "label": "Network Analysis"
-      },
       {
         "id": "urn:ngm:class:graph-theory",
         "label": "Graph Theory"
@@ -248,16 +244,16 @@
         "label": "Cryptography"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
-      },
-      {
-        "id": "urn:ngm:class:distributed-systems-domain",
-        "label": "Distributed Systems Domain"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:linear-algebra",
         "label": "Linear Algebra"
+      },
+      {
+        "id": "urn:ngm:class:digital-twin",
+        "label": "Digital Twin"
       }
     ],
     "uses": [

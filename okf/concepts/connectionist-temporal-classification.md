@@ -8,10 +8,10 @@ description: Connectionist Temporal Classification (CTC) is a sequence-modelling
 maturity: established
 quality: 0.62
 is-a:
-  - urn:ngm:class:speech-recognition
+  - urn:ngm:class:automatic-speech-recognition
 hasPart:
   - urn:ngm:class:loss-function
-  - urn:ngm:class:alignment
+  - urn:ngm:class:ai-alignment
 requires:
   - urn:ngm:class:recurrent-neural-network
   - urn:ngm:class:neural-network
@@ -26,13 +26,13 @@ implements:
   - urn:ngm:class:speech-to-text
 contrastsWith:
   - urn:ngm:class:attention-mechanism
-  - urn:ngm:class:transformer
+  - urn:ngm:class:transformer-architecture
 uses:
   - urn:ngm:class:lstm
   - urn:ngm:class:beam-search
   - urn:ngm:class:loss-function
 partOf:
-  - urn:ngm:class:speech-recognition
+  - urn:ngm:class:automatic-speech-recognition
 relatedTo:
   - urn:ngm:class:acoustic-model
   - urn:ngm:class:language-model

@@ -4,7 +4,7 @@ type: Class
 title: Computer Vision
 resource: urn:ngm:class:computer-vision
 domain: artificial-intelligence
-description: Computer Vision is the field of artificial intelligence concerned with enabling machines to interpret, understand, and process visual information from the world, emulating human visual perception capabilities.
+description: "Computer vision is the branch of artificial intelligence and engineering that enables machines to extract structured information from images and video, such as object identities, locations, boundaries, motion and three-dimensional shape. Since the early 2010s it has been dominated by learned representations: first convolutional networks, then transformers and large pretrained models that are adapt"
 maturity: draft
 quality: 0.5
 is-a:
@@ -24,7 +24,6 @@ enables:
   - urn:ngm:class:quality-control
   - urn:ngm:class:robotics-perception
   - urn:ngm:class:medical-imaging-ai
-  - urn:ngm:class:autonomous-navigation
   - urn:ngm:class:surveillance-systems
 dependsOn:
   - urn:ngm:class:convolutional-neural-network
@@ -34,12 +33,12 @@ bridgesTo:
   - urn:ngm:class:robotics
   - urn:ngm:class:digital-twin
   - urn:ngm:class:artificial-intelligence
-  - urn:ngm:class:io-t-sensors
+  - urn:ngm:class:iot-sensor
   - urn:ngm:class:change-detection
   - urn:ngm:class:optical-spacecraft-navigation
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Computer Vision
 
-Computer Vision is the field of artificial intelligence concerned with enabling machines to interpret, understand, and process visual information from the world, emulating human visual perception capabilities.
+Computer vision is the branch of artificial intelligence and engineering that enables machines to extract structured information from images and video, such as object identities, locations, boundaries, motion and three-dimensional shape. Since the early 2010s it has been dominated by learned representations: first convolutional networks, then transformers and large pretrained models that are adapted to many tasks and increasingly combined with language.

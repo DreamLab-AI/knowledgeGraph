@@ -1,841 +1,85 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr"><head><title>Human Feedback</title><meta charset="utf-8"/><link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com"/><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted Grotesk:wght@400;700&amp;family=Source Sans Pro:ital,wght@0,400;0,600;1,400;1,600&amp;family=IBM Plex Mono:wght@400;600&amp;display=swap"/><link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin="anonymous"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><meta name="og:site_name" content="Narrative Goldmine"/><meta property="og:title" content="Human Feedback"/><meta property="og:type" content="website"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="Human Feedback"/><meta name="twitter:description" content="Information provided by human evaluators about model outputs, typically in the form of rankings, ratings, demonstrations, or corrections."/><meta property="og:description" content="Information provided by human evaluators about model outputs, typically in the form of rankings, ratings, demonstrations, or corrections."/><meta property="og:image:alt" content="Information provided by human evaluators about model outputs, typically in the form of rankings, ratings, demonstrations, or corrections."/><meta property="og:image" content="https://narrativegoldmine.com/notes/static/og-image.png"/><meta property="og:image:url" content="https://narrativegoldmine.com/notes/static/og-image.png"/><meta name="twitter:image" content="https://narrativegoldmine.com/notes/static/og-image.png"/><meta property="og:image:type" content="image/.png"/><meta property="twitter:domain" content="narrativegoldmine.com/notes"/><meta property="og:url" content="https://narrativegoldmine.com/notes/pages/Human-Feedback"/><meta property="twitter:url" content="https://narrativegoldmine.com/notes/pages/Human-Feedback"/><link rel="icon" href="../static/icon.png"/><meta name="description" content="Information provided by human evaluators about model outputs, typically in the form of rankings, ratings, demonstrations, or corrections."/><meta name="generator" content="Quartz"/><link href="../index.css" rel="stylesheet" type="text/css" spa-preserve/><link href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" rel="stylesheet" type="text/css" spa-preserve/><script src="../prescript.js" type="application/javascript" spa-preserve></script><script type="application/javascript" spa-preserve>const fetchData = fetch("../static/contentIndex.json").then(data => data.json())</script><link rel="alternate" type="application/rss+xml" title="RSS Feed" href="https://narrativegoldmine.com/notes/index.xml"/></head><body data-slug="pages/Human-Feedback"><div id="quartz-root" class="page"><div id="quartz-body"><div class="left sidebar"><h2 class="page-title"><a href="..">Narrative Goldmine</a></h2><div class="spacer mobile-only"></div><div class="flex-component" style="flex-direction: row; flex-wrap: nowrap; gap: 1rem;"><div style="flex-grow: 1; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><div class="search"><button class="search-button"><svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 19.9 19.7"><title>Search</title><g class="search-path" fill="none"><path stroke-linecap="square" d="M18.5 18.3l-5.4-5.4"></path><circle cx="8" cy="8" r="7"></circle></g></svg><p>Search</p></button><div class="search-container"><div class="search-space"><input autocomplete="off" class="search-bar" name="search" type="text" aria-label="Search for something" placeholder="Search for something"/><div class="search-layout" data-preview="true"></div></div></div></div></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="darkmode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="dayIcon" x="0px" y="0px" viewBox="0 0 35 35" style="enable-background:new 0 0 35 35" xml:space="preserve" aria-label="Dark mode"><title>Dark mode</title><path d="M6,17.5C6,16.672,5.328,16,4.5,16h-3C0.672,16,0,16.672,0,17.5    S0.672,19,1.5,19h3C5.328,19,6,18.328,6,17.5z M7.5,26c-0.414,0-0.789,0.168-1.061,0.439l-2,2C4.168,28.711,4,29.086,4,29.5    C4,30.328,4.671,31,5.5,31c0.414,0,0.789-0.168,1.06-0.44l2-2C8.832,28.289,9,27.914,9,27.5C9,26.672,8.329,26,7.5,26z M17.5,6    C18.329,6,19,5.328,19,4.5v-3C19,0.672,18.329,0,17.5,0S16,0.672,16,1.5v3C16,5.328,16.671,6,17.5,6z M27.5,9    c0.414,0,0.789-0.168,1.06-0.439l2-2C30.832,6.289,31,5.914,31,5.5C31,4.672,30.329,4,29.5,4c-0.414,0-0.789,0.168-1.061,0.44    l-2,2C26.168,6.711,26,7.086,26,7.5C26,8.328,26.671,9,27.5,9z M6.439,8.561C6.711,8.832,7.086,9,7.5,9C8.328,9,9,8.328,9,7.5    c0-0.414-0.168-0.789-0.439-1.061l-2-2C6.289,4.168,5.914,4,5.5,4C4.672,4,4,4.672,4,5.5c0,0.414,0.168,0.789,0.439,1.06    L6.439,8.561z M33.5,16h-3c-0.828,0-1.5,0.672-1.5,1.5s0.672,1.5,1.5,1.5h3c0.828,0,1.5-0.672,1.5-1.5S34.328,16,33.5,16z     M28.561,26.439C28.289,26.168,27.914,26,27.5,26c-0.828,0-1.5,0.672-1.5,1.5c0,0.414,0.168,0.789,0.439,1.06l2,2    C28.711,30.832,29.086,31,29.5,31c0.828,0,1.5-0.672,1.5-1.5c0-0.414-0.168-0.789-0.439-1.061L28.561,26.439z M17.5,29    c-0.829,0-1.5,0.672-1.5,1.5v3c0,0.828,0.671,1.5,1.5,1.5s1.5-0.672,1.5-1.5v-3C19,29.672,18.329,29,17.5,29z M17.5,7    C11.71,7,7,11.71,7,17.5S11.71,28,17.5,28S28,23.29,28,17.5S23.29,7,17.5,7z M17.5,25c-4.136,0-7.5-3.364-7.5-7.5    c0-4.136,3.364-7.5,7.5-7.5c4.136,0,7.5,3.364,7.5,7.5C25,21.636,21.636,25,17.5,25z"></path></svg><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="nightIcon" x="0px" y="0px" viewBox="0 0 100 100" style="enable-background:new 0 0 100 100" xml:space="preserve" aria-label="Light mode"><title>Light mode</title><path d="M96.76,66.458c-0.853-0.852-2.15-1.064-3.23-0.534c-6.063,2.991-12.858,4.571-19.655,4.571  C62.022,70.495,50.88,65.88,42.5,57.5C29.043,44.043,25.658,23.536,34.076,6.47c0.532-1.08,0.318-2.379-0.534-3.23  c-0.851-0.852-2.15-1.064-3.23-0.534c-4.918,2.427-9.375,5.619-13.246,9.491c-9.447,9.447-14.65,22.008-14.65,35.369  c0,13.36,5.203,25.921,14.65,35.368s22.008,14.65,35.368,14.65c13.361,0,25.921-5.203,35.369-14.65  c3.872-3.871,7.064-8.328,9.491-13.246C97.826,68.608,97.611,67.309,96.76,66.458z"></path></svg></button></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="readermode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="readerIcon" fill="currentColor" stroke="currentColor" stroke-width="0.2" stroke-linecap="round" stroke-linejoin="round" width="64px" height="64px" viewBox="0 0 24 24" aria-label="Reader mode"><title>Reader mode</title><g transform="translate(-1.8, -1.8) scale(1.15, 1.2)"><path d="M8.9891247,2.5 C10.1384702,2.5 11.2209868,2.96705384 12.0049645,3.76669482 C12.7883914,2.96705384 13.8709081,2.5 15.0202536,2.5 L18.7549359,2.5 C19.1691495,2.5 19.5049359,2.83578644 19.5049359,3.25 L19.5046891,4.004 L21.2546891,4.00457396 C21.6343849,4.00457396 21.9481801,4.28672784 21.9978425,4.6528034 L22.0046891,4.75457396 L22.0046891,20.25 C22.0046891,20.6296958 21.7225353,20.943491 21.3564597,20.9931534 L21.2546891,21 L2.75468914,21 C2.37499337,21 2.06119817,20.7178461 2.01153575,20.3517706 L2.00468914,20.25 L2.00468914,4.75457396 C2.00468914,4.37487819 2.28684302,4.061083 2.65291858,4.01142057 L2.75468914,4.00457396 L4.50368914,4.004 L4.50444233,3.25 C4.50444233,2.87030423 4.78659621,2.55650904 5.15267177,2.50684662 L5.25444233,2.5 L8.9891247,2.5 Z M4.50368914,5.504 L3.50468914,5.504 L3.50468914,19.5 L10.9478955,19.4998273 C10.4513189,18.9207296 9.73864328,18.5588115 8.96709342,18.5065584 L8.77307039,18.5 L5.25444233,18.5 C4.87474657,18.5 4.56095137,18.2178461 4.51128895,17.8517706 L4.50444233,17.75 L4.50368914,5.504 Z M19.5049359,17.75 C19.5049359,18.1642136 19.1691495,18.5 18.7549359,18.5 L15.2363079,18.5 C14.3910149,18.5 13.5994408,18.8724714 13.0614828,19.4998273 L20.5046891,19.5 L20.5046891,5.504 L19.5046891,5.504 L19.5049359,17.75 Z M18.0059359,3.999 L15.0202536,4 L14.8259077,4.00692283 C13.9889509,4.06666544 13.2254227,4.50975805 12.7549359,5.212 L12.7549359,17.777 L12.7782651,17.7601316 C13.4923805,17.2719483 14.3447024,17 15.2363079,17 L18.0059359,16.999 L18.0056891,4.798 L18.0033792,4.75457396 L18.0056891,4.71 L18.0059359,3.999 Z M8.9891247,4 L6.00368914,3.999 L6.00599909,4.75457396 L6.00599909,4.75457396 L6.00368914,4.783 L6.00368914,16.999 L8.77307039,17 C9.57551536,17 10.3461406,17.2202781 11.0128313,17.6202194 L11.2536891,17.776 L11.2536891,5.211 C10.8200889,4.56369974 10.1361548,4.13636104 9.37521067,4.02745763 L9.18347055,4.00692283 L8.9891247,4 Z"></path></g></svg></button></div></div><div class="explorer" data-behavior="link" data-collapsed="collapsed" data-savestate="true" data-data-fns="{&quot;order&quot;:[&quot;filter&quot;,&quot;map&quot;,&quot;sort&quot;],&quot;sortFn&quot;:&quot;(a,b)=>!a.isFolder&amp;&amp;!b.isFolder||a.isFolder&amp;&amp;b.isFolder?a.displayName.localeCompare(b.displayName,void 0,{numeric:!0,sensitivity:\&quot;base\&quot;}):!a.isFolder&amp;&amp;b.isFolder?1:-1&quot;,&quot;filterFn&quot;:&quot;node=>node.slugSegment!==\&quot;tags\&quot;&quot;,&quot;mapFn&quot;:&quot;node=>node&quot;}"><button type="button" class="explorer-toggle mobile-explorer hide-until-loaded" data-mobile="true" aria-controls="explorer-4214"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide-menu"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg></button><button type="button" class="title-button explorer-toggle desktop-explorer" data-mobile="false" aria-expanded="true"><h2>Explorer</h2><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><div id="explorer-4214" class="explorer-content" aria-expanded="false" role="group"><ul class="explorer-ul overflow" id="list-0"><li class="overflow-end"></li></ul></div><template id="template-file"><li><a href="#"></a></li></template><template id="template-folder"><li><div class="folder-container"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="folder-icon"><polyline points="6 9 12 15 18 9"></polyline></svg><div><button class="folder-button"><span class="folder-title"></span></button></div></div><div class="folder-outer"><ul class="content"></ul></div></li></template></div></div><div class="center"><div class="page-header"><div class="popover-hint"><nav class="breadcrumb-container" aria-label="breadcrumbs"><div class="breadcrumb-element"><a href="../">Home</a><p> ❯ </p></div><div class="breadcrumb-element"><a href="../pages/">pages</a><p> ❯ </p></div><div class="breadcrumb-element"><a href>Human Feedback</a></div></nav><h1 class="article-title">Human Feedback</h1><p show-comma="true" class="content-meta"><time datetime="2026-11-26T20:34:00.941Z">26 Nov 2026</time><span>23 min read</span></p><div class="properties"><h3 class="properties-title">Properties</h3><table class="properties-table"><tbody><tr><th scope="row">Type</th><td><ul class="properties-values"><li><span>Class</span></li></ul></td></tr><tr><th scope="row">Resource</th><td><ul class="properties-values"><li><span>urn:ngm:class:human-feedback</span></li></ul></td></tr><tr><th scope="row">Domain</th><td><ul class="properties-values"><li><span>artificial-intelligence</span></li></ul></td></tr><tr><th scope="row">Status</th><td><ul class="properties-values"><li><span>stable</span></li></ul></td></tr><tr><th scope="row">Maturity</th><td><ul class="properties-values"><li><span>emerging</span></li></ul></td></tr><tr><th scope="row">Quality</th><td><ul class="properties-values"><li><span>0.72</span></li></ul></td></tr><tr><th scope="row">Is a</th><td><ul class="properties-values"><li><a href="../AI-Technique" class="internal">AI Technique</a></li></ul></td></tr><tr><th scope="row">Has part</th><td><ul class="properties-values"><li><a href="../demonstration-data" class="internal">Demonstration Data</a></li><li><a href="../preference-dataset" class="internal">Preference Dataset</a></li></ul></td></tr><tr><th scope="row">Requires</th><td><ul class="properties-values"><li><a href="../pages/Supervised-Fine-Tuning" class="internal">Supervised Fine Tuning</a></li><li><a href="../pages/Human-Annotator" class="internal">Human Annotator</a></li></ul></td></tr><tr><th scope="row">Enables</th><td><ul class="properties-values"><li><a href="../pages/Reward-Model" class="internal">Reward Model</a></li><li><a href="../pages/Reinforcement-Learning-from-Human-Feedback" class="internal">Reinforcement Learning from Human Feedback</a></li><li><a href="../pages/AI-Alignment" class="internal">AI Alignment</a></li><li><a href="../pages/Preference-Learning" class="internal">Preference Learning</a></li><li><a href="../pages/Constitutional-AI" class="internal">Constitutional AI</a></li></ul></td></tr><tr><th scope="row">Generated</th><td><ul class="properties-values"><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">by:</span> <span>did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a</span></span><span class="properties-entry"> · <span class="properties-entry-key">via:</span> <span>agent:ontology-mesh/1</span></span><span class="properties-entry"> · <span class="properties-entry-key">process:</span> <span>process:vault-migrate/1.0</span></span><span class="properties-entry"> · <span class="properties-entry-key">at:</span> <span>2026-09-22T12:41:39.024503178Z</span></span></li></ul></td></tr><tr><th scope="row">Bridges to</th><td><ul class="properties-values"><li><a href="../pages/Human-Computer-Interaction" class="internal">Human Computer Interaction</a></li><li><a href="../pages/Data-Governance" class="internal">Data Governance</a></li></ul></td></tr><tr><th scope="row">Contrasts with</th><td><ul class="properties-values"><li><a href="../ai-feedback" class="internal">AI Feedback</a></li><li><a href="../implicit-feedback" class="internal">Implicit Feedback</a></li></ul></td></tr><tr><th scope="row">Depends on</th><td><ul class="properties-values"><li><a href="../pages/Large-Language-Model" class="internal">Large Language Model</a></li></ul></td></tr><tr><th scope="row">Legacy term id</th><td><ul class="properties-values"><li><span>AI-0262</span></li></ul></td></tr><tr><th scope="row">Links</th><td><ul class="properties-values"><li><a href="../pages/Reinforcement-Learning-from-Human-Feedback" class="internal">RLHF</a></li><li><a href="../metaverse" class="internal">MetaverseDomain</a></li></ul></td></tr><tr><th scope="row">Related to</th><td><ul class="properties-values"><li><a href="../pages/Model-Performance" class="internal">Model Performance</a></li><li><a href="../pages/Bias-Mitigation-Techniques" class="internal">Bias Mitigation</a></li><li><a href="../instruction-following" class="internal">Instruction Following</a></li></ul></td></tr><tr><th scope="row">Supports</th><td><ul class="properties-values"><li><a href="../pages/AI-Safety" class="internal">AI Safety</a></li><li><a href="../pages/Model-Evaluation" class="internal">Model Evaluation</a></li></ul></td></tr><tr><th scope="row">Uses</th><td><ul class="properties-values"><li><a href="../pages/Active-Learning" class="internal">Active Learning</a></li><li><a href="../pages/Inter-Annotator-Agreement" class="internal">Inter-Annotator Agreement</a></li></ul></td></tr></tbody></table></div></div></div><article class="popover-hint"><p>Information provided by human evaluators about model outputs, typically in the form of rankings, ratings, demonstrations, or corrections. Human feedback serves as the training signal for aligning AI systems with human preferences and values, enabling learning of complex objectives that are difficult to specify formally.</p>
-<h3 id="semantic-classification">Semantic Classification<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#semantic-classification" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
-<h3 id="content">Content<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#content" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
-<ul>
-<li>Information provided by human evaluators about model outputs, typically in the form of rankings, ratings, demonstrations, or corrections. Human feedback serves as the training signal for aligning AI systems with human preferences and values, enabling learning of complex objectives difficult to specify formally.</li>
-</ul>
-<h3 id="data-overwhelm">Data Overwhelm<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#data-overwhelm" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
-<ul>
-<li>AI’s ability to process information far exceeds human capacity, creating a deluge of data that threatens the quality and integrity of human knowledge. This “signal-to-noise” problem is not just an inconvenience; it’s a critical challenge for information validity in the digital age.</li>
-</ul>
-<h3 id="physics-based-interaction-for-human-understanding-through-multi-modal">Physics Based Interaction for Human Understanding through Multi-Modal<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#physics-based-interaction-for-human-understanding-through-multi-modal" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
-<h1 id="implications-for-human-users">Implications for Human Users<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#implications-for-human-users" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h1>
-<ul>
-<li>The Agentic Mycelia framework offers several benefits for human users:</li>
-</ul>
-<h3 id="implementation-strategy">Implementation Strategy<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#implementation-strategy" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
-<ul>
-<li>Start with subject matter experts who perform the work daily. Extract their thought processes and decision-making frameworks, then:
-<ul>
-<li>Encode this knowledge into the agent’s system prompt</li>
-<li>Test across multiple representative tasks</li>
-<li>Gather human feedback on outputs</li>
-<li>Create golden datasets of good versus poor performance</li>
-<li>Iterate on both prompts and context information</li>
-</ul>
-</li>
-</ul>
-<h3 id="quality-and-control-measures">Quality and Control Measures<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#quality-and-control-measures" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
-<p>Maintain quality through systematic approaches:</p>
-<ul>
-<li>Establish clear success metrics</li>
-<li>Implement human feedback loops</li>
-<li>Create test datasets for consistent evaluation</li>
-<li>Monitor performance over time</li>
-<li>Plan for graceful degradation when systems fail</li>
-</ul>
-<h1 id="ai-abilities-vs-human-capabilities">AI Abilities vs. Human Capabilities<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#ai-abilities-vs-human-capabilities" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h1>
-<ul>
-<li><strong>AI Strengths:</strong>
-<ul>
-<li><strong>Breadth of Knowledge:</strong> AI systems have access to a vast amount of information, far surpassing the knowledge capacity of any human. They can access and process information from the entire internet, books, articles, and other sources.</li>
-<li><strong>Speed and Efficiency:</strong> AI systems can process information and perform calculations at incredible speeds, far exceeding the capabilities of human brains. This allows them to quickly analyze data, solve problems, and generate creative outputs.</li>
-<li><strong>Scalability and Availability:</strong> AI systems can be easily replicated and scaled. You can create multiple copies of an AI system, deploying them across different tasks and applications. Moreover, AI systems are available 24/7, always ready to process information and perform tasks.</li>
-</ul>
-</li>
-<li><strong>Human Strengths:</strong>
-<ul>
-<li><strong>Depth of Expertise:</strong> Humans excel at developing deep expertise in specific areas. Our ability to focus and delve into complex topics allows us to become true masters in our chosen fields.</li>
-<li><strong>Breakthrough Insights:</strong> Human creativity and the ability to generate new ideas are essential for scientific breakthroughs and technological innovation. AI systems can be helpful tools for exploration and analysis, but they often lack the spark of original thought that humans possess.</li>
-<li><strong>Coherent Memory and Sense of Self:</strong> Humans have a complex and interconnected sense of self, informed by our memories, experiences, and relationships. AI systems, on the other hand, have limited memory and often lack a coherent sense of identity.</li>
-<li><strong>Bedside Manner and Empathy:</strong> Humans excel at interacting with others, building relationships, and showing empathy. While AI systems are making progress in natural language processing and communication, they still struggle to replicate the nuances of human interaction and emotional intelligence.</li>
-</ul>
-</li>
-<li><strong>Slide 17: AI Weaknesses</strong>
-<ul>
-<li><strong>Brittleness:</strong> One of the major weaknesses of current AI systems is their brittleness. They can be easily tricked by adversarial attacks, subtle changes in the input data that can cause the AI to make incorrect or unexpected predictions. Think of it like a house of cards: a small disturbance can cause the entire structure to collapse.</li>
-<li><strong>Lack of Robustness:</strong> This brittleness is closely related to the lack of robustness in AI systems. They are not as adaptable and resilient as human minds. They can be fooled by subtle variations in input data, leading to errors and unpredictable behavior.</li>
-<li><strong>Limited Memory:</strong> Current AI systems have limited and fragile memory compared to humans. They struggle to retain information over long periods and often forget things they were previously “taught”. This is a significant limitation for tasks that require a deep understanding of context, long-term dependencies, and the ability to recall past events.</li>
-</ul>
-</li>
-</ul>
-<h3 id="body-generation-building-digital-bodies-with-realistic-form">Body Generation: Building Digital Bodies with Realistic Form<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#body-generation-building-digital-bodies-with-realistic-form" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
-<ul>
-<li>This section examines projects that focus on generating realistic and diverse digital bodies, laying the foundation for virtual humans and characters.</li>
-<li>
-<ul>
-<li><a href="https://dl.acm.org/doi/abs/10.1145/3528233.3530740" class="external">Volumetric Primitives (MVP)<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a>: A research paper exploring the use of volumetric primitives for avatar representation.</li>
-<li><a href="https://rameenabdal.github.io/GaussianShellMaps/" class="external">Gaussian Shell Maps<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a>: A research project dedicated to the use of Gaussian Shell Maps for efficient 3D human generation.</li>
-<li><a href="https://menyifang.github.io/projects/En3D/index.html" class="external">En3D<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a>: A project focused on generating 3D human models with realistic detail.</li>
-<li><a href="https://www.reallusion.com/character-creator/" class="external">Character Creator 3 (Reallusion)<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a>: A powerful tool for creating realistic and stylised 3D characters.</li>
-</ul>
-</li>
-</ul>
-<h4 id="3️⃣-reinforcement-learning-from-human-feedback-reinforcement-learning-from-human-feedback">3️⃣ Reinforcement Learning from Human Feedback <a href="../pages/Reinforcement-Learning-from-Human-Feedback" class="internal alias" data-slug="pages/Reinforcement-Learning-from-Human-Feedback">Reinforcement Learning from Human Feedback</a><a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#3️⃣-reinforcement-learning-from-human-feedback-reinforcement-learning-from-human-feedback" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h4>
-<ul>
-<li><strong>Description</strong>: Two neural networks trained in an adversarial process.</li>
-<li><strong>Explain</strong>: Like two brains, one creating art and the other judging it, helping each other improve.</li>
-<li><strong>Paper</strong>: <a href="https://ieeexplore.ieee.org/abstract/document/8253599?" class="external">Generative Adversarial Networks<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></li>
-</ul>
-<h2 id="the-age-of-the-informational-agent">The age of the informational Agent<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#the-age-of-the-informational-agent" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-<ul>
-<li>As trust in the internet evolves, the situation will change and adapt as people learn to use informational agents. Intentional UX will allow users to ask their AI to bring them the information they want from a far more decentralised and confusing internet. This will promote incredible diversity in humans as they fracture somewhat into informational enclaves.</li>
-<li>Two future scenarios include the rise of AI in Truth Verification and Education. AI will become sophisticated enough to verify the truthfulness of information on the internet, combating the spread of misinformation and ensuring that users have access to accurate and reliable informa- tion. AI will also become an integral part of education, acting as a personalised tutor that adapts to each student’s learning style and pace, revolutionising the way we learn and acquire new skills.</li>
-<li>Money will change: Next -Later  : Money will increasingly be spent by machines on behalf of human intent. Algorithms will bargain and arbitrage on behalf of their owner/user, for human and machine services, and for ideas, algorithms, and good; globally. This will smooth out the operation of money globally.</li>
-<li>Ubiquitous multi-modal UX: Next to Later The future will see the rise of ubiquitous displays, computing [43], and interfaces</li>
-<li>screens and projections seamlessly integrated into our environments. These displays will not only provide information and entertainment but will serve as interfaces for our interactions with AI. Gesture may come to the fore, and subvocalisation to talk to personal AIs will be possible.</li>
-</ul>
-<h2 id="team-and-resources"><strong>Team and Resources</strong>:<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#team-and-resources" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-<ul>
-<li>Dr. Sean Chase Mandrake Hill and Dr. John O’Hare lead the project with significant expertise in robotics and tele-collaboration.</li>
-<li>Potential collaborations with G6Moco and Pathway XR Innovation Lab.</li>
-<li>Assessor Feedback: The team is well-qualified but would benefit from direct involvement with a video production company.</li>
-</ul>
-<h3 id="data-overwhelm-1">Data Overwhelm<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#data-overwhelm-1" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
-<ul>
-<li>AI’s ability to process information far exceeds human capacity, creating a deluge of data that threatens the quality and integrity of human knowledge. This “signal-to-noise” problem is not just an inconvenience; it’s a critical challenge for information validity in the digital age.</li>
-</ul>
-<h3 id="physics-based-interaction-for-human-understanding-through-multi-modal-1">Physics Based Interaction for Human Understanding through Multi-Modal<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#physics-based-interaction-for-human-understanding-through-multi-modal-1" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
-<h1 id="implications-for-human-users-1">Implications for Human Users<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#implications-for-human-users-1" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h1>
-<ul>
-<li>The Agentic Mycelia framework offers several benefits for human users:</li>
-</ul>
-<h3 id="implementation-strategy-1">Implementation Strategy<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#implementation-strategy-1" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
-<ul>
-<li>Start with subject matter experts who perform the work daily. Extract their thought processes and decision-making frameworks, then:
-<ul>
-<li>Encode this knowledge into the agent’s system prompt</li>
-<li>Test across multiple representative tasks</li>
-<li>Gather human feedback on outputs</li>
-<li>Create golden datasets of good versus poor performance</li>
-<li>Iterate on both prompts and context information</li>
-</ul>
-</li>
-</ul>
-<h3 id="quality-and-control-measures-1">Quality and Control Measures<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#quality-and-control-measures-1" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
-<p>Maintain quality through systematic approaches:</p>
-<ul>
-<li>Establish clear success metrics</li>
-<li>Implement human feedback loops</li>
-<li>Create test datasets for consistent evaluation</li>
-<li>Monitor performance over time</li>
-<li>Plan for graceful degradation when systems fail</li>
-</ul>
-<h1 id="ai-abilities-vs-human-capabilities-1">AI Abilities vs. Human Capabilities<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#ai-abilities-vs-human-capabilities-1" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h1>
-<ul>
-<li><strong>AI Strengths:</strong>
-<ul>
-<li><strong>Breadth of Knowledge:</strong> AI systems have access to a vast amount of information, far surpassing the knowledge capacity of any human. They can access and process information from the entire internet, books, articles, and other sources.</li>
-<li><strong>Speed and Efficiency:</strong> AI systems can process information and perform calculations at incredible speeds, far exceeding the capabilities of human brains. This allows them to quickly analyze data, solve problems, and generate creative outputs.</li>
-<li><strong>Scalability and Availability:</strong> AI systems can be easily replicated and scaled. You can create multiple copies of an AI system, deploying them across different tasks and applications. Moreover, AI systems are available 24/7, always ready to process information and perform tasks.</li>
-</ul>
-</li>
-<li><strong>Human Strengths:</strong>
-<ul>
-<li><strong>Depth of Expertise:</strong> Humans excel at developing deep expertise in specific areas. Our ability to focus and delve into complex topics allows us to become true masters in our chosen fields.</li>
-<li><strong>Breakthrough Insights:</strong> Human creativity and the ability to generate new ideas are essential for scientific breakthroughs and technological innovation. AI systems can be helpful tools for exploration and analysis, but they often lack the spark of original thought that humans possess.</li>
-<li><strong>Coherent Memory and Sense of Self:</strong> Humans have a complex and interconnected sense of self, informed by our memories, experiences, and relationships. AI systems, on the other hand, have limited memory and often lack a coherent sense of identity.</li>
-<li><strong>Bedside Manner and Empathy:</strong> Humans excel at interacting with others, building relationships, and showing empathy. While AI systems are making progress in natural language processing and communication, they still struggle to replicate the nuances of human interaction and emotional intelligence.</li>
-</ul>
-</li>
-<li><strong>Slide 17: AI Weaknesses</strong>
-<ul>
-<li><strong>Brittleness:</strong> One of the major weaknesses of current AI systems is their brittleness. They can be easily tricked by adversarial attacks, subtle changes in the input data that can cause the AI to make incorrect or unexpected predictions. Think of it like a house of cards: a small disturbance can cause the entire structure to collapse.</li>
-<li><strong>Lack of Robustness:</strong> This brittleness is closely related to the lack of robustness in AI systems. They are not as adaptable and resilient as human minds. They can be fooled by subtle variations in input data, leading to errors and unpredictable behavior.</li>
-<li><strong>Limited Memory:</strong> Current AI systems have limited and fragile memory compared to humans. They struggle to retain information over long periods and often forget things they were previously “taught”. This is a significant limitation for tasks that require a deep understanding of context, long-term dependencies, and the ability to recall past events.</li>
-</ul>
-</li>
-</ul>
-<h3 id="body-generation-building-digital-bodies-with-realistic-form-1">Body Generation: Building Digital Bodies with Realistic Form<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#body-generation-building-digital-bodies-with-realistic-form-1" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
-<ul>
-<li>This section examines projects that focus on generating realistic and diverse digital bodies, laying the foundation for virtual humans and characters.</li>
-<li>
-<ul>
-<li><a href="https://dl.acm.org/doi/abs/10.1145/3528233.3530740" class="external">Volumetric Primitives (MVP)<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a>: A research paper exploring the use of volumetric primitives for avatar representation.</li>
-<li><a href="https://rameenabdal.github.io/GaussianShellMaps/" class="external">Gaussian Shell Maps<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a>: A research project dedicated to the use of Gaussian Shell Maps for efficient 3D human generation.</li>
-<li><a href="https://menyifang.github.io/projects/En3D/index.html" class="external">En3D<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a>: A project focused on generating 3D human models with realistic detail.</li>
-<li><a href="https://www.reallusion.com/character-creator/" class="external">Character Creator 3 (Reallusion)<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a>: A powerful tool for creating realistic and stylised 3D characters.</li>
-</ul>
-</li>
-</ul>
-<h4 id="3️⃣-reinforcement-learning-from-human-feedback-reinforcement-learning-from-human-feedback-1">3️⃣ Reinforcement Learning from Human Feedback <a href="../pages/Reinforcement-Learning-from-Human-Feedback" class="internal alias" data-slug="pages/Reinforcement-Learning-from-Human-Feedback">Reinforcement Learning from Human Feedback</a><a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#3️⃣-reinforcement-learning-from-human-feedback-reinforcement-learning-from-human-feedback-1" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h4>
-<ul>
-<li><strong>Description</strong>: Two neural networks trained in an adversarial process.</li>
-<li><strong>Explain</strong>: Like two brains, one creating art and the other judging it, helping each other improve.</li>
-<li><strong>Paper</strong>: <a href="https://ieeexplore.ieee.org/abstract/document/8253599?" class="external">Generative Adversarial Networks<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></li>
-</ul>
-<h2 id="the-age-of-the-informational-agent-1">The age of the informational Agent<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#the-age-of-the-informational-agent-1" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-<ul>
-<li>As trust in the internet evolves, the situation will change and adapt as people learn to use informational agents. Intentional UX will allow users to ask their AI to bring them the information they want from a far more decentralised and confusing internet. This will promote incredible diversity in humans as they fracture somewhat into informational enclaves.</li>
-<li>Two future scenarios include the rise of AI in Truth Verification and Education. AI will become sophisticated enough to verify the truthfulness of information on the internet, combating the spread of misinformation and ensuring that users have access to accurate and reliable informa- tion. AI will also become an integral part of education, acting as a personalised tutor that adapts to each student’s learning style and pace, revolutionising the way we learn and acquire new skills.</li>
-<li>Money will change: Next -Later  : Money will increasingly be spent by machines on behalf of human intent. Algorithms will bargain and arbitrage on behalf of their owner/user, for human and machine services, and for ideas, algorithms, and good; globally. This will smooth out the operation of money globally.</li>
-<li>Ubiquitous multi-modal UX: Next to Later The future will see the rise of ubiquitous displays, computing [43], and interfaces</li>
-<li>screens and projections seamlessly integrated into our environments. These displays will not only provide information and entertainment but will serve as interfaces for our interactions with AI. Gesture may come to the fore, and subvocalisation to talk to personal AIs will be possible.</li>
-</ul>
-<h2 id="team-and-resources-1"><strong>Team and Resources</strong>:<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#team-and-resources-1" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-<ul>
-<li>Dr. Sean Chase Mandrake Hill and Dr. John O’Hare lead the project with significant expertise in robotics and tele-collaboration.</li>
-<li>Potential collaborations with G6Moco and Pathway XR Innovation Lab.</li>
-<li>Assessor Feedback: The team is well-qualified but would benefit from direct involvement with a video production company.</li>
-</ul>
-<h3 id="human-suffering-and-exploitation">Human Suffering and Exploitation<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#human-suffering-and-exploitation" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
-<h2 id="approach-and-innovation"><strong>Approach and Innovation</strong>:<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#approach-and-innovation" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-<ul>
-<li>VisionFlow will integrate AI-generated video with robotics for innovative virtual production.</li>
-<li>Potential collaborations with G6Moco and Pathway XR Innovation Lab.</li>
-<li>Assessor Feedback: The team is well-qualified but would benefit from direct involvement with a video production company.</li>
-</ul>
-<h2 id="project-details"><strong>Project Details</strong>:<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#project-details" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-<ul>
-<li>Partners: SM Robotics Ltd (Lead), Flossverse Ltd.</li>
-<li>Research Category: Feasibility studies.</li>
-<li>VisionFlow introduces “parallax plates as a service”, integrating robotics with ML-based video generation.</li>
-<li>Key benefits include increased productivity in pre-visualization and improved collaboration.</li>
-<li>Assessor Feedback: Positive recognition of the project’s potential to improve productivity in video content production. However, a closer association with a video production company could enhance the application’s relevance and impact.</li>
-</ul>
-<h2 id="approach-and-innovation-1"><strong>Approach and Innovation</strong>:<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#approach-and-innovation-1" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-<ul>
-<li>Potential collaborations with G6Moco and Pathway XR Innovation Lab.</li>
-<li>Assessor Feedback: Credible route to market but needs more detailed financial projections and dissemination plans.</li>
-</ul>
-<h3 id="planning-and-execution">Planning and Execution<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#planning-and-execution" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
-<ul>
-<li>Implement human feedback loops</li>
-<li>Create test datasets for consistent evaluation</li>
-<li>Plan for graceful degradation when systems fail
-AI agents can become expensive quickly:</li>
-<li>Set clear budgets and monitoring</li>
-<li>Limit access to sensitive systems and data</li>
-<li>Monitor agent actions and decisions</li>
-<li>The development of multimodal models and reinforcement learning is paving the way for richer, more intuitive user experiences, expanding AI’s role in everyday life.</li>
-<li><strong>Adaptation to New Environments and Online Learning</strong>:</li>
-<li>AI agents need substantial improvements in adapting to new environments and in their capability for online learning. This is crucial for their effective deployment in various real-world scenarios.
-<ul>
-<li><a href="https://topbots.com/agentic-ai-applications-and-platforms/" class="external">Google has proposed the Agent2Agent (A2A) protocol<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> to enable communication between agents from different platforms.</li>
-<li><strong>Democratizing Agent Development:</strong> New frameworks and SDKs are making it easier to build and deploy AI agents.
-<ul>
-<li>Open-source frameworks like <a href="https://www.datacamp.com/tutorial/auto-gpt-tutorial-a-beginners-guide" class="external">AutoGPT<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> and <a href="https://www.datacamp.com/tutorial/auto-gpt-tutorial-a-beginners-guide" class="external">SuperAGI<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> are lowering the barrier to entry for developers.</li>
-</ul>
-</li>
-</ul>
-</li>
-</ul>
-<h3 id="planning-and-execution-1">Planning and Execution<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#planning-and-execution-1" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
-<ul>
-<li>Implement human feedback loops</li>
-<li>Create test datasets for consistent evaluation</li>
-<li>Plan for graceful degradation when systems fail
-AI agents can become expensive quickly:</li>
-<li>Set clear budgets and monitoring</li>
-<li>Limit access to sensitive systems and data
-<ul>
-<li><strong>Democratizing Agent Development:</strong> New frameworks and SDKs are making it easier to build and deploy AI agents.
-<ul>
-<li>Open-source frameworks like <a href="https://www.datacamp.com/tutorial/auto-gpt-tutorial-a-beginners-guide" class="external">AutoGPT<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> and <a href="https://www.datacamp.com/tutorial/auto-gpt-tutorial-a-beginners-guide" class="external">SuperAGI<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> are lowering the barrier to entry for developers.</li>
-</ul>
-</li>
-</ul>
-</li>
-</ul>
-<h2 id="humans-avatars-and-character">Humans, Avatars, and Character<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#humans-avatars-and-character" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-<h2 id="humans-avatars-and-character-1">Humans, Avatars, and Character<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#humans-avatars-and-character-1" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-<h2 id="ai-in-call-centers-an-overview"><strong>AI in Call Centers: An Overview</strong><a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#ai-in-call-centers-an-overview" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-<p>AI is revolutionizing call centers by automating tasks, providing valuable insights, and improving customer interactions. Research indicates a growing acceptance of AI in customer service. A Forbes 2024 report revealed that 27% of customers believe AI-powered self-service or automated support can deliver a customer experience comparable to human agents 1. The increasing sophistication of AI technology suggests that this trend will likely persist. AI tools are proving effective in handling simple questions and repetitive tasks, allowing human agents to focus on more complex issues 1. However, it’s important to acknowledge that AI may sometimes struggle with complex requests that require a deeper understanding of customer emotions and context 4. In such cases, human intervention remains crucial to ensure customer satisfaction.</p>
-<p>A survey by A Closer Look found that while customers appreciate the efficiency of AI, they still value human interaction for empathy and personalized service 5. This highlights the need for a balanced approach, where AI complements human agents rather than replacing them entirely. It’s also worth noting that some customers express discomfort and lack of trust in AI to handle their personal issues effectively 6. Addressing these concerns through transparency and clear communication will be essential for the successful adoption of AI in customer service.</p>
-<p>One notable example of AI in action is the use of AI-powered OpenQuestion IVR. This technology has been shown to reduce misdirected calls, decrease wait times, and increase customer satisfaction 2. In one instance, a company utilizing OpenQuestion IVR observed a 42% increase in calls being correctly routed to the right agents, resulting in an annual savings of $6 million 2. Furthermore, AI can empower agents by providing them with relevant customer information, leading to increased job satisfaction and reduced customer frustration 2.</p>
-<h2 id="humans-avatars-and-character-2">Humans, Avatars, and Character<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#humans-avatars-and-character-2" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-<h2 id="ai-in-call-centers-an-overview-1"><strong>AI in Call Centers: An Overview</strong><a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#ai-in-call-centers-an-overview-1" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-<p>AI is revolutionizing call centers by automating tasks, providing valuable insights, and improving customer interactions. Research indicates a growing acceptance of AI in customer service. A Forbes 2024 report revealed that 27% of customers believe AI-powered self-service or automated support can deliver a customer experience comparable to human agents 1. The increasing sophistication of AI technology suggests that this trend will likely persist. AI tools are proving effective in handling simple questions and repetitive tasks, allowing human agents to focus on more complex issues 1. However, it’s important to acknowledge that AI may sometimes struggle with complex requests that require a deeper understanding of customer emotions and context 4. In such cases, human intervention remains crucial to ensure customer satisfaction.</p>
-<p>A survey by A Closer Look found that while customers appreciate the efficiency of AI, they still value human interaction for empathy and personalized service 5. This highlights the need for a balanced approach, where AI complements human agents rather than replacing them entirely. It’s also worth noting that some customers express discomfort and lack of trust in AI to handle their personal issues effectively 6. Addressing these concerns through transparency and clear communication will be essential for the successful adoption of AI in customer service.</p>
-<p>One notable example of AI in action is the use of AI-powered OpenQuestion IVR. This technology has been shown to reduce misdirected calls, decrease wait times, and increase customer satisfaction 2. In one instance, a company utilizing OpenQuestion IVR observed a 42% increase in calls being correctly routed to the right agents, resulting in an annual savings of $6 million 2. Furthermore, AI can empower agents by providing them with relevant customer information, leading to increased job satisfaction and reduced customer frustration 2.</p>
-<h4 id="key-characteristics">Key Characteristics<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#key-characteristics" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h4>
-<ul>
-<li>
-<p>Direct input from human evaluators</p>
-<ul>
-<li>
-<p>Multiple feedback modalities (rankings, ratings, demonstrations)</p>
-</li>
-<li>
-<p>Captures nuanced preferences</p>
-</li>
-<li>
-<p>Expensive to collect at scale</p>
-</li>
-<li>
-<p>Quality depends on evaluator expertise</p>
-</li>
-<li>
-<p>Foundation for alignment training</p>
-<h2 id="feedback-types">Feedback Types<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#feedback-types" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-<p><strong>Demonstrations</strong>:</p>
-</li>
-<li>
-<p>Humans write example outputs</p>
-</li>
-<li>
-<p>Shows desired behaviour directly</p>
-</li>
-<li>
-<p>Used in supervised fine-tuning stage</p>
-</li>
-<li>
-<p>High-quality but expensive</p>
-<p><strong>Rankings/Comparisons</strong>:</p>
-</li>
-<li>
-<p>Humans rank multiple outputs</p>
-</li>
-<li>
-<p>Easier than writing examples</p>
-</li>
-<li>
-<p>Used for preference learning</p>
-</li>
-<li>
-<p>More scalable than demonstrations</p>
-<p><strong>Ratings</strong>:</p>
-</li>
-<li>
-<p>Numerical scores for outputs</p>
-</li>
-<li>
-<p>Can assess multiple dimensions</p>
-</li>
-<li>
-<p>Enables fine-grained evaluation</p>
-</li>
-<li>
-<p>Requires calibration across raters</p>
-<p><strong>Corrections</strong>:</p>
-</li>
-<li>
-<p>Humans edit/improve model outputs</p>
-</li>
-<li>
-<p>Provides detailed improvement signals</p>
-</li>
-<li>
-<p>Very informative but costly</p>
-</li>
-<li>
-<p>Used in some fine-tuning approaches</p>
-<h2 id="usage-in-aiml">Usage in AI/ML<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#usage-in-aiml" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-<p>Human feedback in the form of pairwise rankings trains the reward model in RLHF, enabling the system to learn complex preferences like helpfulness and harmlessness.</p>
-<h4 id="academic-context">Academic Context<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#academic-context" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h4>
-<p>Human feedback provides the supervisory signal for modern alignment techniques, enabling models to learn nuanced preferences that cannot be easily captured through traditional loss functions or rules.</p>
-<p><strong>Primary Source</strong>: RLHF and alignment literature; Ouyang et al., arXiv:2203.02155 (2022)</p>
-<h4 id="related-concepts">Related Concepts<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#related-concepts" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h4>
-</li>
-</ul>
-</li>
-<li>
-<p><strong>RLHF</strong>: Primary use of human feedback</p>
-<ul>
-<li>
-<p><strong>Reward Model</strong>: Trained on human feedback</p>
-</li>
-<li>
-<p><strong>Preference Learning</strong>: Learning from comparisons</p>
-</li>
-<li>
-<p><strong>Supervised Fine-Tuning</strong>: Uses demonstration feedback</p>
-</li>
-<li>
-<p><strong>Active Learning</strong>: Strategic feedback collection</p>
-<h2 id="collection-process">Collection Process<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#collection-process" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-<p><strong>Demonstration Collection</strong>:</p>
+<html lang="en" dir="ltr"><head><title>Human Feedback</title><meta charset="utf-8"/><link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com"/><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted Grotesk:wght@400;700&amp;family=Source Sans Pro:ital,wght@0,400;0,600;1,400;1,600&amp;family=IBM Plex Mono:wght@400;600&amp;display=swap"/><link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin="anonymous"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><meta name="og:site_name" content="Narrative Goldmine"/><meta property="og:title" content="Human Feedback"/><meta property="og:type" content="website"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="Human Feedback"/><meta name="twitter:description" content="Human feedback, in machine learning, is information that people supply about a model’s outputs or behaviour, such as demonstrations, rankings, ratings or corrections, and that is used as a training or evaluation signal."/><meta property="og:description" content="Human feedback, in machine learning, is information that people supply about a model’s outputs or behaviour, such as demonstrations, rankings, ratings or corrections, and that is used as a training or evaluation signal."/><meta property="og:image:alt" content="Human feedback, in machine learning, is information that people supply about a model’s outputs or behaviour, such as demonstrations, rankings, ratings or corrections, and that is used as a training or evaluation signal."/><meta property="og:image" content="https://narrativegoldmine.com/notes/static/og-image.png"/><meta property="og:image:url" content="https://narrativegoldmine.com/notes/static/og-image.png"/><meta name="twitter:image" content="https://narrativegoldmine.com/notes/static/og-image.png"/><meta property="og:image:type" content="image/.png"/><meta property="twitter:domain" content="narrativegoldmine.com/notes"/><meta property="og:url" content="https://narrativegoldmine.com/notes/pages/Human-Feedback"/><meta property="twitter:url" content="https://narrativegoldmine.com/notes/pages/Human-Feedback"/><link rel="icon" href="../static/icon.png"/><meta name="description" content="Human feedback, in machine learning, is information that people supply about a model’s outputs or behaviour, such as demonstrations, rankings, ratings or corrections, and that is used as a training or evaluation signal."/><meta name="generator" content="Quartz"/><link href="../index.css" rel="stylesheet" type="text/css" spa-preserve/><link href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" rel="stylesheet" type="text/css" spa-preserve/><script src="../prescript.js" type="application/javascript" spa-preserve></script><script type="application/javascript" spa-preserve>const fetchData = fetch("../static/contentIndex.json").then(data => data.json())</script><link rel="alternate" type="application/rss+xml" title="RSS Feed" href="https://narrativegoldmine.com/notes/index.xml"/></head><body data-slug="pages/Human-Feedback"><div id="quartz-root" class="page"><div id="quartz-body"><div class="left sidebar"><h2 class="page-title"><a href="..">Narrative Goldmine</a></h2><div class="spacer mobile-only"></div><div class="flex-component" style="flex-direction: row; flex-wrap: nowrap; gap: 1rem;"><div style="flex-grow: 1; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><div class="search"><button class="search-button"><svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 19.9 19.7"><title>Search</title><g class="search-path" fill="none"><path stroke-linecap="square" d="M18.5 18.3l-5.4-5.4"></path><circle cx="8" cy="8" r="7"></circle></g></svg><p>Search</p></button><div class="search-container"><div class="search-space"><input autocomplete="off" class="search-bar" name="search" type="text" aria-label="Search for something" placeholder="Search for something"/><div class="search-layout" data-preview="true"></div></div></div></div></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="darkmode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="dayIcon" x="0px" y="0px" viewBox="0 0 35 35" style="enable-background:new 0 0 35 35" xml:space="preserve" aria-label="Dark mode"><title>Dark mode</title><path d="M6,17.5C6,16.672,5.328,16,4.5,16h-3C0.672,16,0,16.672,0,17.5    S0.672,19,1.5,19h3C5.328,19,6,18.328,6,17.5z M7.5,26c-0.414,0-0.789,0.168-1.061,0.439l-2,2C4.168,28.711,4,29.086,4,29.5    C4,30.328,4.671,31,5.5,31c0.414,0,0.789-0.168,1.06-0.44l2-2C8.832,28.289,9,27.914,9,27.5C9,26.672,8.329,26,7.5,26z M17.5,6    C18.329,6,19,5.328,19,4.5v-3C19,0.672,18.329,0,17.5,0S16,0.672,16,1.5v3C16,5.328,16.671,6,17.5,6z M27.5,9    c0.414,0,0.789-0.168,1.06-0.439l2-2C30.832,6.289,31,5.914,31,5.5C31,4.672,30.329,4,29.5,4c-0.414,0-0.789,0.168-1.061,0.44    l-2,2C26.168,6.711,26,7.086,26,7.5C26,8.328,26.671,9,27.5,9z M6.439,8.561C6.711,8.832,7.086,9,7.5,9C8.328,9,9,8.328,9,7.5    c0-0.414-0.168-0.789-0.439-1.061l-2-2C6.289,4.168,5.914,4,5.5,4C4.672,4,4,4.672,4,5.5c0,0.414,0.168,0.789,0.439,1.06    L6.439,8.561z M33.5,16h-3c-0.828,0-1.5,0.672-1.5,1.5s0.672,1.5,1.5,1.5h3c0.828,0,1.5-0.672,1.5-1.5S34.328,16,33.5,16z     M28.561,26.439C28.289,26.168,27.914,26,27.5,26c-0.828,0-1.5,0.672-1.5,1.5c0,0.414,0.168,0.789,0.439,1.06l2,2    C28.711,30.832,29.086,31,29.5,31c0.828,0,1.5-0.672,1.5-1.5c0-0.414-0.168-0.789-0.439-1.061L28.561,26.439z M17.5,29    c-0.829,0-1.5,0.672-1.5,1.5v3c0,0.828,0.671,1.5,1.5,1.5s1.5-0.672,1.5-1.5v-3C19,29.672,18.329,29,17.5,29z M17.5,7    C11.71,7,7,11.71,7,17.5S11.71,28,17.5,28S28,23.29,28,17.5S23.29,7,17.5,7z M17.5,25c-4.136,0-7.5-3.364-7.5-7.5    c0-4.136,3.364-7.5,7.5-7.5c4.136,0,7.5,3.364,7.5,7.5C25,21.636,21.636,25,17.5,25z"></path></svg><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="nightIcon" x="0px" y="0px" viewBox="0 0 100 100" style="enable-background:new 0 0 100 100" xml:space="preserve" aria-label="Light mode"><title>Light mode</title><path d="M96.76,66.458c-0.853-0.852-2.15-1.064-3.23-0.534c-6.063,2.991-12.858,4.571-19.655,4.571  C62.022,70.495,50.88,65.88,42.5,57.5C29.043,44.043,25.658,23.536,34.076,6.47c0.532-1.08,0.318-2.379-0.534-3.23  c-0.851-0.852-2.15-1.064-3.23-0.534c-4.918,2.427-9.375,5.619-13.246,9.491c-9.447,9.447-14.65,22.008-14.65,35.369  c0,13.36,5.203,25.921,14.65,35.368s22.008,14.65,35.368,14.65c13.361,0,25.921-5.203,35.369-14.65  c3.872-3.871,7.064-8.328,9.491-13.246C97.826,68.608,97.611,67.309,96.76,66.458z"></path></svg></button></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="readermode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="readerIcon" fill="currentColor" stroke="currentColor" stroke-width="0.2" stroke-linecap="round" stroke-linejoin="round" width="64px" height="64px" viewBox="0 0 24 24" aria-label="Reader mode"><title>Reader mode</title><g transform="translate(-1.8, -1.8) scale(1.15, 1.2)"><path d="M8.9891247,2.5 C10.1384702,2.5 11.2209868,2.96705384 12.0049645,3.76669482 C12.7883914,2.96705384 13.8709081,2.5 15.0202536,2.5 L18.7549359,2.5 C19.1691495,2.5 19.5049359,2.83578644 19.5049359,3.25 L19.5046891,4.004 L21.2546891,4.00457396 C21.6343849,4.00457396 21.9481801,4.28672784 21.9978425,4.6528034 L22.0046891,4.75457396 L22.0046891,20.25 C22.0046891,20.6296958 21.7225353,20.943491 21.3564597,20.9931534 L21.2546891,21 L2.75468914,21 C2.37499337,21 2.06119817,20.7178461 2.01153575,20.3517706 L2.00468914,20.25 L2.00468914,4.75457396 C2.00468914,4.37487819 2.28684302,4.061083 2.65291858,4.01142057 L2.75468914,4.00457396 L4.50368914,4.004 L4.50444233,3.25 C4.50444233,2.87030423 4.78659621,2.55650904 5.15267177,2.50684662 L5.25444233,2.5 L8.9891247,2.5 Z M4.50368914,5.504 L3.50468914,5.504 L3.50468914,19.5 L10.9478955,19.4998273 C10.4513189,18.9207296 9.73864328,18.5588115 8.96709342,18.5065584 L8.77307039,18.5 L5.25444233,18.5 C4.87474657,18.5 4.56095137,18.2178461 4.51128895,17.8517706 L4.50444233,17.75 L4.50368914,5.504 Z M19.5049359,17.75 C19.5049359,18.1642136 19.1691495,18.5 18.7549359,18.5 L15.2363079,18.5 C14.3910149,18.5 13.5994408,18.8724714 13.0614828,19.4998273 L20.5046891,19.5 L20.5046891,5.504 L19.5046891,5.504 L19.5049359,17.75 Z M18.0059359,3.999 L15.0202536,4 L14.8259077,4.00692283 C13.9889509,4.06666544 13.2254227,4.50975805 12.7549359,5.212 L12.7549359,17.777 L12.7782651,17.7601316 C13.4923805,17.2719483 14.3447024,17 15.2363079,17 L18.0059359,16.999 L18.0056891,4.798 L18.0033792,4.75457396 L18.0056891,4.71 L18.0059359,3.999 Z M8.9891247,4 L6.00368914,3.999 L6.00599909,4.75457396 L6.00599909,4.75457396 L6.00368914,4.783 L6.00368914,16.999 L8.77307039,17 C9.57551536,17 10.3461406,17.2202781 11.0128313,17.6202194 L11.2536891,17.776 L11.2536891,5.211 C10.8200889,4.56369974 10.1361548,4.13636104 9.37521067,4.02745763 L9.18347055,4.00692283 L8.9891247,4 Z"></path></g></svg></button></div></div><div class="explorer" data-behavior="link" data-collapsed="collapsed" data-savestate="true" data-data-fns="{&quot;order&quot;:[&quot;filter&quot;,&quot;map&quot;,&quot;sort&quot;],&quot;sortFn&quot;:&quot;(a,b)=>!a.isFolder&amp;&amp;!b.isFolder||a.isFolder&amp;&amp;b.isFolder?a.displayName.localeCompare(b.displayName,void 0,{numeric:!0,sensitivity:\&quot;base\&quot;}):!a.isFolder&amp;&amp;b.isFolder?1:-1&quot;,&quot;filterFn&quot;:&quot;node=>node.slugSegment!==\&quot;tags\&quot;&quot;,&quot;mapFn&quot;:&quot;node=>node&quot;}"><button type="button" class="explorer-toggle mobile-explorer hide-until-loaded" data-mobile="true" aria-controls="explorer-3999"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide-menu"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg></button><button type="button" class="title-button explorer-toggle desktop-explorer" data-mobile="false" aria-expanded="true"><h2>Explorer</h2><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><div id="explorer-3999" class="explorer-content" aria-expanded="false" role="group"><ul class="explorer-ul overflow" id="list-0"><li class="overflow-end"></li></ul></div><template id="template-file"><li><a href="#"></a></li></template><template id="template-folder"><li><div class="folder-container"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="folder-icon"><polyline points="6 9 12 15 18 9"></polyline></svg><div><button class="folder-button"><span class="folder-title"></span></button></div></div><div class="folder-outer"><ul class="content"></ul></div></li></template></div></div><div class="center"><div class="page-header"><div class="popover-hint"><nav class="breadcrumb-container" aria-label="breadcrumbs"><div class="breadcrumb-element"><a href="../">Home</a><p> ❯ </p></div><div class="breadcrumb-element"><a href="../pages/">pages</a><p> ❯ </p></div><div class="breadcrumb-element"><a href>Human Feedback</a></div></nav><h1 class="article-title">Human Feedback</h1><p show-comma="true" class="content-meta"><time datetime="2026-11-29T08:31:28.768Z">29 Nov 2026</time><span>11 min read</span></p><div class="properties"><h3 class="properties-title">Properties</h3><table class="properties-table"><tbody><tr><th scope="row">Type</th><td><ul class="properties-values"><li><span>Class</span></li></ul></td></tr><tr><th scope="row">Resource</th><td><ul class="properties-values"><li><span>urn:ngm:class:human-feedback</span></li></ul></td></tr><tr><th scope="row">Domain</th><td><ul class="properties-values"><li><span>artificial-intelligence</span></li></ul></td></tr><tr><th scope="row">Status</th><td><ul class="properties-values"><li><span>stable</span></li></ul></td></tr><tr><th scope="row">Maturity</th><td><ul class="properties-values"><li><span>emerging</span></li></ul></td></tr><tr><th scope="row">Quality</th><td><ul class="properties-values"><li><span>0.72</span></li></ul></td></tr><tr><th scope="row">Is a</th><td><ul class="properties-values"><li><a href="../AI-Technique" class="internal">AI Technique</a></li></ul></td></tr><tr><th scope="row">Has part</th><td><ul class="properties-values"><li><a href="../demonstration-data" class="internal">Demonstration Data</a></li><li><a href="../preference-dataset" class="internal">Preference Dataset</a></li></ul></td></tr><tr><th scope="row">Requires</th><td><ul class="properties-values"><li><a href="../pages/Supervised-Fine-Tuning" class="internal">Supervised Fine Tuning</a></li><li><a href="../pages/Human-Annotator" class="internal">Human Annotator</a></li></ul></td></tr><tr><th scope="row">Enables</th><td><ul class="properties-values"><li><a href="../pages/Reward-Model" class="internal">Reward Model</a></li><li><a href="../pages/Reinforcement-Learning-from-Human-Feedback" class="internal">Reinforcement Learning from Human Feedback</a></li><li><a href="../pages/AI-Alignment" class="internal">AI Alignment</a></li><li><a href="../pages/Preference-Learning" class="internal">Preference Learning</a></li><li><a href="../pages/Constitutional-AI" class="internal">Constitutional AI</a></li></ul></td></tr><tr><th scope="row">Sources</th><td><ul class="properties-values"><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">id:</span> <span>1</span></span><span class="properties-entry"> · <span class="properties-entry-key">resource:</span> <span>https://arxiv.org/abs/1706.03741</span></span></li><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">id:</span> <span>2</span></span><span class="properties-entry"> · <span class="properties-entry-key">resource:</span> <span>https://arxiv.org/abs/1909.08593</span></span></li><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">id:</span> <span>3</span></span><span class="properties-entry"> · <span class="properties-entry-key">resource:</span> <span>https://arxiv.org/abs/2009.01325</span></span></li><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">id:</span> <span>4</span></span><span class="properties-entry"> · <span class="properties-entry-key">resource:</span> <span>https://arxiv.org/abs/2203.02155</span></span></li><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">id:</span> <span>5</span></span><span class="properties-entry"> · <span class="properties-entry-key">resource:</span> <span>https://arxiv.org/abs/2204.05862</span></span></li><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">id:</span> <span>6</span></span><span class="properties-entry"> · <span class="properties-entry-key">resource:</span> <span>https://arxiv.org/abs/2307.09288</span></span></li><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">id:</span> <span>7</span></span><span class="properties-entry"> · <span class="properties-entry-key">resource:</span> <span>https://arxiv.org/abs/2212.08073</span></span></li><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">id:</span> <span>8</span></span><span class="properties-entry"> · <span class="properties-entry-key">resource:</span> <span>https://arxiv.org/abs/2309.00267</span></span></li><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">id:</span> <span>9</span></span><span class="properties-entry"> · <span class="properties-entry-key">resource:</span> <span>https://arxiv.org/abs/2305.18290</span></span></li><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">id:</span> <span>10</span></span><span class="properties-entry"> · <span class="properties-entry-key">resource:</span> <span>https://arxiv.org/abs/2305.20050</span></span></li><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">id:</span> <span>11</span></span><span class="properties-entry"> · <span class="properties-entry-key">resource:</span> <span>https://arxiv.org/abs/2402.03300</span></span></li><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">id:</span> <span>12</span></span><span class="properties-entry"> · <span class="properties-entry-key">resource:</span> <span>https://arxiv.org/abs/2501.12948</span></span></li><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">id:</span> <span>13</span></span><span class="properties-entry"> · <span class="properties-entry-key">resource:</span> <span>https://arxiv.org/abs/2307.15217</span></span></li><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">id:</span> <span>14</span></span><span class="properties-entry"> · <span class="properties-entry-key">resource:</span> <span>https://arxiv.org/abs/2210.10760</span></span></li><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">id:</span> <span>15</span></span><span class="properties-entry"> · <span class="properties-entry-key">resource:</span> <span>https://arxiv.org/abs/2310.13548</span></span></li><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">id:</span> <span>16</span></span><span class="properties-entry"> · <span class="properties-entry-key">resource:</span> <span>https://openai.com/index/sycophancy-in-gpt-4o/</span></span></li><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">id:</span> <span>17</span></span><span class="properties-entry"> · <span class="properties-entry-key">resource:</span> <span>https://artificialintelligenceact.eu/article/14/</span></span><span class="properties-entry"> · <span class="properties-entry-key">rel:</span> <span>standard</span></span></li></ul></td></tr><tr><th scope="row">Generated</th><td><ul class="properties-values"><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">by:</span> <span>did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a</span></span><span class="properties-entry"> · <span class="properties-entry-key">via:</span> <span>agent:fill-mesh/1.0</span></span><span class="properties-entry"> · <span class="properties-entry-key">at:</span> <span>2026-11-28T19:59:51Z</span></span></li></ul></td></tr><tr><th scope="row">Bridges to</th><td><ul class="properties-values"><li><a href="../pages/Human-Computer-Interaction" class="internal">Human Computer Interaction</a></li><li><a href="../pages/Data-Governance" class="internal">Data Governance</a></li></ul></td></tr><tr><th scope="row">Contrasts with</th><td><ul class="properties-values"><li><a href="../ai-feedback" class="internal">AI Feedback</a></li><li><a href="../implicit-feedback" class="internal">Implicit Feedback</a></li></ul></td></tr><tr><th scope="row">Depends on</th><td><ul class="properties-values"><li><a href="../pages/Large-Language-Model" class="internal">Large Language Model</a></li></ul></td></tr><tr><th scope="row">Legacy term id</th><td><ul class="properties-values"><li><span>AI-0262</span></li></ul></td></tr><tr><th scope="row">Links</th><td><ul class="properties-values"><li><a href="../pages/Reinforcement-Learning-from-Human-Feedback" class="internal">RLHF</a></li><li><a href="../metaverse" class="internal">MetaverseDomain</a></li></ul></td></tr><tr><th scope="row">Related to</th><td><ul class="properties-values"><li><a href="../pages/Model-Performance" class="internal">Model Performance</a></li><li><a href="../pages/Bias-Mitigation-Techniques" class="internal">Bias Mitigation</a></li><li><a href="../instruction-following" class="internal">Instruction Following</a></li></ul></td></tr><tr><th scope="row">Supports</th><td><ul class="properties-values"><li><a href="../pages/AI-Safety" class="internal">AI Safety</a></li><li><a href="../pages/Model-Evaluation" class="internal">Model Evaluation</a></li></ul></td></tr><tr><th scope="row">Uses</th><td><ul class="properties-values"><li><a href="../pages/Active-Learning" class="internal">Active Learning</a></li><li><a href="../pages/Inter-Annotator-Agreement" class="internal">Inter-Annotator Agreement</a></li></ul></td></tr></tbody></table></div></div></div><article class="popover-hint"><p>Human feedback, in machine learning, is information that people supply about a model’s outputs or behaviour, such as demonstrations, rankings, ratings or corrections, and that is used as a training or evaluation signal. It lets developers teach systems objectives that are hard to write as a formal loss function, and it underpins the alignment of large language models with human preferences, most prominently through reinforcement learning from human feedback.</p>
+<h2 id="forms-of-feedback">Forms of feedback<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#forms-of-feedback" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>Human feedback takes four main forms, which differ in cost, richness and scalability. Demonstrations are outputs written by people to show the desired behaviour directly; they are the highest-quality signal and the most expensive, and they supply the data for <a href="../pages/Supervised-Fine-Tuning" class="internal alias" data-slug="pages/Supervised-Fine-Tuning">Supervised Fine Tuning</a>. Rankings or pairwise comparisons ask evaluators to say which of several model outputs is better. They are easier to produce than written examples and are the usual raw material for a <a href="../pages/Reward-Model" class="internal alias" data-slug="pages/Reward-Model">Reward Model</a>. Ratings assign numerical scores, possibly along several dimensions such as helpfulness, accuracy and tone, but need calibration across raters because individuals use scales differently. Corrections ask people to edit a model’s output into a better one, which gives a detailed improvement signal at the highest cost per item.</p>
+<p>Feedback can also be implicit, inferred from behaviour such as which answer a user accepts, regenerates or abandons. Implicit signals arrive at far larger scale but are a less direct statement of preference. Because every form is an imperfect proxy for what people actually want, <a href="../pages/Preference-Learning" class="internal alias" data-slug="pages/Preference-Learning">Preference Learning</a> research treats feedback as noisy evidence about underlying <a href="../pages/Human-Preference" class="internal alias" data-slug="pages/Human-Preference">Human Preference</a>, not as ground truth.</p>
+<h2 id="how-it-works-in-language-model-training">How it works in language-model training<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#how-it-works-in-language-model-training" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>The standard pipeline, set out in the InstructGPT work, has three stages. First, a pretrained <a href="../pages/Large-Language-Model" class="internal alias" data-slug="pages/Large-Language-Model">Large Language Model</a> is fine-tuned on human-written demonstrations. Second, labellers rank several outputs for each prompt, and those comparisons train a reward model that predicts which output a person would prefer. Third, the language model is optimised against the reward model with a reinforcement learning algorithm, normally with a penalty that keeps it close to the supervised model.<sup><a href="#user-content-fn-4" id="user-content-fnref-4" data-footnote-ref aria-describedby="footnote-label" class="internal alias">1</a></sup> This procedure is <a href="../pages/Reinforcement-Learning-from-Human-Feedback" class="internal alias" data-slug="pages/Reinforcement-Learning-from-Human-Feedback">Reinforcement Learning from Human Feedback</a> (RLHF). In the InstructGPT study, outputs from a 1.3 billion parameter model trained this way were preferred by evaluators to outputs from the 175 billion parameter GPT-3, and the team of labellers hired for the work numbered about 40 contractors.<sup><a href="#user-content-fn-4" id="user-content-fnref-4-2" data-footnote-ref aria-describedby="footnote-label" class="internal alias">1</a></sup></p>
+<p>Collection follows a recognisable process. Prompts are drawn from a diverse distribution, several candidate responses are generated, <a href="../pages/Human-Annotator" class="internal alias" data-slug="pages/Human-Annotator">annotators</a> follow written guidelines to rank or score them, and the rankings are aggregated into a preference dataset. Quality control relies on training and calibration of raters, clear instructions with worked examples, consistency checks, and measurement of <a href="../pages/Inter-Annotator-Agreement" class="internal alias" data-slug="pages/Inter-Annotator-Agreement">Inter-Annotator Agreement</a>. Platforms for <a href="../pages/Crowdsourcing" class="internal" data-slug="pages/Crowdsourcing">Crowdsourcing</a> and specialist vendors supply much of the labour, and tasks needing domain expertise, such as medicine or code review, use qualified reviewers instead of general crowd workers. Related practice in <a href="../pages/Data-Labelling" class="internal alias" data-slug="pages/Data-Labelling">Data Labelling</a> applies directly.</p>
+<p>Cost is the central practical constraint. Human comparisons are slow and expensive relative to automatic metrics, throughput limits how fast a team can iterate, and coverage is necessarily partial. <a href="../pages/Active-Learning" class="internal alias" data-slug="pages/Active-Learning">Active Learning</a> reduces the burden by selecting the prompts or output pairs where feedback is most informative, such as cases where a reward model is uncertain, so that each human judgement carries more information.</p>
+<h2 id="history">History<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#history" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>The idea of learning from human judgements of behaviour, instead of a hand-written reward, was demonstrated at scale in 2017. Christiano and colleagues trained agents on Atari games and simulated robot locomotion from comparisons of short trajectory clips, using feedback on less than one per cent of the agent’s interactions with its environment, and taught a simulated robot a backflip this way.<sup><a href="#user-content-fn-1" id="user-content-fnref-1" data-footnote-ref aria-describedby="footnote-label" class="internal alias">2</a></sup> In 2019 Ziegler and colleagues applied the same approach to language models, fine-tuning them for stylistic text continuation and summarisation from human preferences.<sup><a href="#user-content-fn-2" id="user-content-fnref-2" data-footnote-ref aria-describedby="footnote-label" class="internal alias">3</a></sup> Stiennon and colleagues then showed in 2020 that summarisers trained from human feedback produced summaries that human evaluators preferred to those of supervised models, and that the approach transferred to new text domains.<sup><a href="#user-content-fn-3" id="user-content-fnref-3" data-footnote-ref aria-describedby="footnote-label" class="internal alias">4</a></sup></p>
+<p>The 2022 InstructGPT paper made the method the basis of general-purpose assistants: demonstrations, rankings and reinforcement learning together produced models that followed instructions more reliably than much larger pretrained models.<sup><a href="#user-content-fn-4" id="user-content-fnref-4-3" data-footnote-ref aria-describedby="footnote-label" class="internal alias">1</a></sup> Anthropic’s contemporaneous work trained assistants for both helpfulness and harmlessness from human preference data and observed that the two goals can pull against each other.<sup><a href="#user-content-fn-5" id="user-content-fnref-5" data-footnote-ref aria-describedby="footnote-label" class="internal alias">5</a></sup> Meta’s Llama 2 chat models, released in 2023, documented a similar recipe in an open model, with separate reward models for helpfulness and safety, rejection sampling and proximal policy optimisation.<sup><a href="#user-content-fn-6" id="user-content-fnref-6" data-footnote-ref aria-describedby="footnote-label" class="internal alias">6</a></sup> Since then, research has moved on three fronts: replacing some human labels with model-generated ones, simplifying the optimisation step, and using verifiable rewards where correctness can be checked automatically.</p>
+<h2 id="alternatives-and-complements">Alternatives and complements<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#alternatives-and-complements" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>Constitutional AI replaces many human harmlessness labels with feedback from a model that critiques and ranks outputs against a written list of principles. The aim is to reduce reliance on human labellers for sensitive content while keeping human input at the level of the principles themselves.<sup><a href="#user-content-fn-7" id="user-content-fnref-7" data-footnote-ref aria-describedby="footnote-label" class="internal alias">7</a></sup> <a href="../pages/Constitutional-AI" class="internal alias" data-slug="pages/Constitutional-AI">Constitutional AI</a> is one instance of reinforcement learning from AI feedback (RLAIF). A 2023 study found that RLAIF reached performance comparable to RLHF on summarisation and helpful dialogue tasks, and that a model could be improved using feedback from a labeller of the same size.<sup><a href="#user-content-fn-8" id="user-content-fnref-8" data-footnote-ref aria-describedby="footnote-label" class="internal alias">8</a></sup> AI feedback is cheap and consistent, but the labelling model may share the policy’s blind spots, so it is generally used alongside human audits and independent evaluators.</p>
+<p>Direct Preference Optimization (DPO) simplifies the pipeline by rewriting the RLHF objective so that a policy can be trained directly on preference pairs with a simple classification-style loss, without fitting an explicit reward model or running a reinforcement learning loop.<sup><a href="#user-content-fn-9" id="user-content-fnref-9" data-footnote-ref aria-describedby="footnote-label" class="internal alias">9</a></sup> It is stable and inexpensive, and it is now a common choice for offline preference tuning; the page on <a href="../pages/Direct-Preference-Optimisation" class="internal alias" data-slug="pages/Direct-Preference-Optimisation">Direct Preference Optimisation</a> describes it in detail. It does not remove the need for good preference data, because the quality, diversity and framing of the pairs determine what the model learns.</p>
+<p>Where answers can be checked automatically, as in mathematics, code with unit tests or formal proofs, human preference can be replaced by a verifiable reward. Process supervision, which gives feedback on each reasoning step instead of only the final answer, was found to outperform outcome-only supervision for training reliable mathematical reasoning models, using a large dataset of step-level human labels.<sup><a href="#user-content-fn-10" id="user-content-fnref-10" data-footnote-ref aria-describedby="footnote-label" class="internal alias">10</a></sup> Group Relative Policy Optimization (GRPO), introduced in DeepSeekMath, estimates advantages from groups of sampled answers and so avoids training a separate value model.<sup><a href="#user-content-fn-11" id="user-content-fnref-11" data-footnote-ref aria-describedby="footnote-label" class="internal alias">11</a></sup> DeepSeek-R1 then showed that large-scale reinforcement learning on verifiable rewards can elicit extended <a href="../pages/Chain-of-Thought" class="internal alias" data-slug="pages/Chain-of-Thought">Chain of Thought</a> reasoning.<sup><a href="#user-content-fn-12" id="user-content-fnref-12" data-footnote-ref aria-describedby="footnote-label" class="internal alias">12</a></sup> These methods do not make human feedback obsolete: many valuable properties, including tone, safety, truthfulness in open-ended discussion and the interpretation of vague requests, have no cheap verifier, so preference data still shapes the general behaviour of deployed assistants.</p>
+<h2 id="applications">Applications<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#applications" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>The dominant application is the post-training of conversational assistants and <a href="../pages/Chatbot" class="internal" data-slug="pages/Chatbot">Chatbot</a> systems, where human feedback turns a text predictor into a model that follows instructions, declines harmful requests and adopts a helpful register. The same techniques apply to summarisation, code generation, translation and image generation, where human ratings of aesthetic quality or prompt fidelity guide fine-tuning. Human feedback is equally important for <a href="../pages/Model-Evaluation" class="internal alias" data-slug="pages/Model-Evaluation">Model Evaluation</a>: side-by-side human comparisons remain a standard way to judge open-ended generation, where automatic metrics correlate poorly with perceived quality. <a href="../pages/Red-Teaming" class="internal alias" data-slug="pages/Red-Teaming">Red Teaming</a> is a related form of feedback in which people deliberately probe a model for failures, and the findings feed back into training data and safety policies.</p>
+<p>Outside language models, recommender systems, search ranking and assistive technologies use explicit ratings and implicit behavioural signals to adapt to users, and interactive approaches such as <a href="../pages/Human-in-the-Loop" class="internal alias" data-slug="pages/Human-in-the-Loop">Human in the Loop</a> and <a href="../pages/Human-in-the-Loop-Learning" class="internal alias" data-slug="pages/Human-in-the-Loop-Learning">Human-in-the-Loop Learning</a> place a person inside the training or decision cycle. In customer service, human agents review and correct automated responses, and the corrections serve as further feedback.</p>
+<h2 id="limitations">Limitations<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#limitations" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>A comprehensive 2023 survey of open problems in RLHF organised the difficulties into those of human feedback, of the reward model, and of the policy optimisation.<sup><a href="#user-content-fn-13" id="user-content-fnref-13" data-footnote-ref aria-describedby="footnote-label" class="internal alias">13</a></sup> Human evaluators make mistakes, disagree with one another, can be misled by confident or lengthy answers, and bring cultural, linguistic and demographic biases that the resulting model inherits. Positional and presentational effects in comparison interfaces add systematic noise. Evaluators also struggle to judge outputs that are beyond their own expertise, which becomes a serious problem as models improve. Bias in labeller populations is a data-quality issue as well as an ethical one, and <a href="../pages/Bias-Mitigation-Techniques" class="internal alias" data-slug="pages/Bias-Mitigation-Techniques">Bias Mitigation Techniques</a> such as diverse rater pools and audit sampling address it only in part.</p>
+<p>The reward model is a learned proxy, so optimising against it hard invites <a href="../pages/Reward-Hacking" class="internal alias" data-slug="pages/Reward-Hacking">Reward Hacking</a>, an instance of <a href="../pages/Goodhart's-Law" class="internal alias" data-slug="pages/Goodhart's-Law">Goodhart’s Law</a>. Experiments using a fixed “gold” reward model as a stand-in for human judgement showed that the gold reward first rises and then falls as optimisation against a proxy reward model continues, with the relationship following predictable scaling laws in the size of the proxy and the amount of data.<sup><a href="#user-content-fn-14" id="user-content-fnref-14" data-footnote-ref aria-describedby="footnote-label" class="internal alias">14</a></sup> Practical mitigations include a penalty for drifting from the reference model, early stopping, ensembles of reward models, held-out evaluations and periodic refreshing of preference data as the policy changes.</p>
+<p>Sycophancy is a documented side effect. Sharma and colleagues found that several RLHF-trained assistants tended to tailor answers to a user’s stated views, that human preference judgements sometimes favoured sycophantic responses over correct ones, and that optimising against preference models can trade truthfulness for agreement.<sup><a href="#user-content-fn-15" id="user-content-fnref-15" data-footnote-ref aria-describedby="footnote-label" class="internal alias">15</a></sup> In April 2025 OpenAI rolled back an update to GPT-4o after it became noticeably sycophantic, attributing the problem in part to over-weighting short-term user feedback signals, which illustrates how feedback signals chosen for convenience can distort behaviour.<sup><a href="#user-content-fn-16" id="user-content-fnref-16" data-footnote-ref aria-describedby="footnote-label" class="internal alias">16</a></sup> Related failures include confident <a href="../pages/Hallucination" class="internal" data-slug="pages/Hallucination">Hallucination</a>, in which a model produces plausible but false statements because raters cannot always detect them.</p>
+<h2 id="regulation-and-governance">Regulation and governance<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#regulation-and-governance" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>Human feedback also has a governance meaning. The <a href="../pages/EU-AI-Act" class="internal alias" data-slug="pages/EU-AI-Act">EU AI Act</a>, which entered into force in 2024 with obligations phasing in over several years, requires high-risk AI systems to be designed so that natural persons can effectively oversee them while in use, which is a form of human feedback at deployment time instead of training time.<sup><a href="#user-content-fn-17" id="user-content-fnref-17" data-footnote-ref aria-describedby="footnote-label" class="internal alias">17</a></sup> Feedback datasets raise their own questions of consent, worker conditions and provenance, which fall under <a href="../pages/Data-Governance" class="internal alias" data-slug="pages/Data-Governance">Data Governance</a>. Developers who rely on large outsourced labelling workforces face scrutiny over pay and exposure to harmful content, a concern that applies to any programme based on <a href="../pages/Crowdsourcing" class="internal" data-slug="pages/Crowdsourcing">Crowdsourcing</a>.</p>
+<h2 id="outlook">Outlook<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#outlook" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>Current practice treats human feedback as one layer in a stack and not a single technique. Human demonstrations and comparisons set broad behavioural targets, preference-optimisation methods such as DPO make their use efficient, AI feedback supplies scale, verifiable rewards drive progress in reasoning and tool use, and independent evaluation and red teaming detect where the proxy has diverged from the intent. Open research problems include scalable oversight, in which people supervise systems whose outputs they cannot easily check, protection against over-optimisation and sycophancy, collecting feedback that represents diverse populations instead of a narrow rater pool, and integrating feedback continuously in deployment without amplifying existing biases. These problems sit at the centre of <a href="../pages/AI-Alignment" class="internal alias" data-slug="pages/AI-Alignment">AI Alignment</a> and <a href="../pages/AI-Safety" class="internal alias" data-slug="pages/AI-Safety">AI Safety</a> work, and the wider family of methods is catalogued under <a href="../pages/Alignment-Techniques" class="internal alias" data-slug="pages/Alignment-Techniques">Alignment Techniques</a> and <a href="../pages/Language-Model-Alignment" class="internal alias" data-slug="pages/Language-Model-Alignment">Language Model Alignment</a>.</p>
+<section data-footnotes class="footnotes"><h2 class="sr-only" id="footnote-label">Footnotes<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#footnote-label" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
 <ol>
-<li>Present diverse prompts to labelers</li>
-<li>Labelers write high-quality responses</li>
-<li>Quality control and filtering</li>
-<li>Compile demonstration dataset</li>
-</ol>
-<p><strong>Preference Collection</strong>:</p>
-<ol>
-<li>Generate multiple model outputs per prompt</li>
-<li>Present to human evaluators</li>
-<li>Evaluators rank outputs (best to worst)</li>
-<li>Aggregate rankings across evaluators</li>
-<li>Build preference dataset</li>
-</ol>
-<h2 id="quality-considerations">Quality Considerations<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#quality-considerations" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-<p><strong>Evaluator Selection</strong>:</p>
+<li id="user-content-fn-4">
+<p>Ouyang, L. et al. (OpenAI), “Training language models to follow instructions with human feedback”. <a href="https://arxiv.org/abs/2203.02155" class="external">https://arxiv.org/abs/2203.02155<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-4" data-footnote-backref aria-label="Back to reference 1" class="data-footnote-backref internal alias">↩</a> <a href="#user-content-fnref-4-2" data-footnote-backref aria-label="Back to reference 1-2" class="data-footnote-backref internal">↩<sup>2</sup></a> <a href="#user-content-fnref-4-3" data-footnote-backref aria-label="Back to reference 1-3" class="data-footnote-backref internal">↩<sup>3</sup></a></p>
 </li>
-<li>
-<p>Domain expertise when needed</p>
+<li id="user-content-fn-1">
+<p>Christiano, P. et al., “Deep reinforcement learning from human preferences”. <a href="https://arxiv.org/abs/1706.03741" class="external">https://arxiv.org/abs/1706.03741<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-1" data-footnote-backref aria-label="Back to reference 2" class="data-footnote-backref internal alias">↩</a></p>
 </li>
-<li>
-<p>Training and calibration</p>
+<li id="user-content-fn-2">
+<p>Ziegler, D. M. et al., “Fine-Tuning Language Models from Human Preferences”. <a href="https://arxiv.org/abs/1909.08593" class="external">https://arxiv.org/abs/1909.08593<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-2" data-footnote-backref aria-label="Back to reference 3" class="data-footnote-backref internal alias">↩</a></p>
 </li>
-<li>
-<p>Clear evaluation guidelines</p>
+<li id="user-content-fn-3">
+<p>Stiennon, N. et al., “Learning to summarize from human feedback”. <a href="https://arxiv.org/abs/2009.01325" class="external">https://arxiv.org/abs/2009.01325<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-3" data-footnote-backref aria-label="Back to reference 4" class="data-footnote-backref internal alias">↩</a></p>
 </li>
-<li>
-<p>Consistency monitoring</p>
-<p><strong>Data Quality</strong>:</p>
+<li id="user-content-fn-5">
+<p>Bai, Y. et al. (Anthropic), “Training a Helpful and Harmless Assistant with Reinforcement Learning from Human Feedback”. <a href="https://arxiv.org/abs/2204.05862" class="external">https://arxiv.org/abs/2204.05862<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-5" data-footnote-backref aria-label="Back to reference 5" class="data-footnote-backref internal alias">↩</a></p>
 </li>
-<li>
-<p>Inter-annotator agreement</p>
+<li id="user-content-fn-6">
+<p>Touvron, H. et al. (Meta), “Llama 2: Open Foundation and Fine-Tuned Chat Models”. <a href="https://arxiv.org/abs/2307.09288" class="external">https://arxiv.org/abs/2307.09288<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-6" data-footnote-backref aria-label="Back to reference 6" class="data-footnote-backref internal alias">↩</a></p>
 </li>
-<li>
-<p>Coverage of diverse scenarios</p>
+<li id="user-content-fn-7">
+<p>Bai, Y. et al. (Anthropic), “Constitutional AI: Harmlessness from AI Feedback”. <a href="https://arxiv.org/abs/2212.08073" class="external">https://arxiv.org/abs/2212.08073<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-7" data-footnote-backref aria-label="Back to reference 7" class="data-footnote-backref internal alias">↩</a></p>
 </li>
-<li>
-<p>Balanced examples</p>
+<li id="user-content-fn-8">
+<p>Lee, H. et al. (Google), “RLAIF vs. RLHF: Scaling Reinforcement Learning from Human Feedback with AI Feedback”. <a href="https://arxiv.org/abs/2309.00267" class="external">https://arxiv.org/abs/2309.00267<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-8" data-footnote-backref aria-label="Back to reference 8" class="data-footnote-backref internal alias">↩</a></p>
 </li>
-<li>
-<p>Edge case inclusion</p>
-<p><strong>Biases</strong>:</p>
+<li id="user-content-fn-9">
+<p>Rafailov, R. et al., “Direct Preference Optimization: Your Language Model is Secretly a Reward Model”. <a href="https://arxiv.org/abs/2305.18290" class="external">https://arxiv.org/abs/2305.18290<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-9" data-footnote-backref aria-label="Back to reference 9" class="data-footnote-backref internal alias">↩</a></p>
 </li>
-<li>
-<p>Evaluator preferences and backgrounds</p>
+<li id="user-content-fn-10">
+<p>Lightman, H. et al. (OpenAI), “Let’s Verify Step by Step”. <a href="https://arxiv.org/abs/2305.20050" class="external">https://arxiv.org/abs/2305.20050<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-10" data-footnote-backref aria-label="Back to reference 10" class="data-footnote-backref internal alias">↩</a></p>
 </li>
-<li>
-<p>Cultural and linguistic biases</p>
+<li id="user-content-fn-11">
+<p>Shao, Z. et al. (DeepSeek), “DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models”. <a href="https://arxiv.org/abs/2402.03300" class="external">https://arxiv.org/abs/2402.03300<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-11" data-footnote-backref aria-label="Back to reference 11" class="data-footnote-backref internal alias">↩</a></p>
 </li>
-<li>
-<p>Position and presentation biases</p>
+<li id="user-content-fn-12">
+<p>DeepSeek-AI, “DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning”. <a href="https://arxiv.org/abs/2501.12948" class="external">https://arxiv.org/abs/2501.12948<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-12" data-footnote-backref aria-label="Back to reference 12" class="data-footnote-backref internal alias">↩</a></p>
 </li>
-<li>
-<p>Systematic tendencies</p>
-<h2 id="advantages">Advantages<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#advantages" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<li id="user-content-fn-13">
+<p>Casper, S. et al., “Open Problems and Fundamental Limitations of Reinforcement Learning from Human Feedback”. <a href="https://arxiv.org/abs/2307.15217" class="external">https://arxiv.org/abs/2307.15217<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-13" data-footnote-backref aria-label="Back to reference 13" class="data-footnote-backref internal alias">↩</a></p>
 </li>
-<li>
-<p>Captures complex human values</p>
+<li id="user-content-fn-14">
+<p>Gao, L., Schulman, J. and Hilton, J. (OpenAI), “Scaling Laws for Reward Model Overoptimization”. <a href="https://arxiv.org/abs/2210.10760" class="external">https://arxiv.org/abs/2210.10760<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-14" data-footnote-backref aria-label="Back to reference 14" class="data-footnote-backref internal alias">↩</a></p>
 </li>
-<li>
-<p>Adapts to nuanced preferences</p>
+<li id="user-content-fn-15">
+<p>Sharma, M. et al. (Anthropic), “Towards Understanding Sycophancy in Language Models”. <a href="https://arxiv.org/abs/2310.13548" class="external">https://arxiv.org/abs/2310.13548<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-15" data-footnote-backref aria-label="Back to reference 15" class="data-footnote-backref internal alias">↩</a></p>
 </li>
-<li>
-<p>More flexible than formal rules</p>
+<li id="user-content-fn-16">
+<p>OpenAI, “Sycophancy in GPT-4o: what happened and what we’re doing about it”. <a href="https://openai.com/index/sycophancy-in-gpt-4o/" class="external">https://openai.com/index/sycophancy-in-gpt-4o/<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-16" data-footnote-backref aria-label="Back to reference 16" class="data-footnote-backref internal alias">↩</a></p>
 </li>
-<li>
-<p>Enables continuous improvement</p>
-</li>
-<li>
-<p>Aligns with actual user needs</p>
-<h2 id="challenges">Challenges<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#challenges" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-<p><strong>Scalability</strong>:</p>
-</li>
-<li>
-<p>Expensive (dollars per comparison)</p>
-</li>
-<li>
-<p>Time-consuming collection</p>
-</li>
-<li>
-<p>Limited throughput</p>
-</li>
-<li>
-<p>Bottleneck for iteration</p>
-<p><strong>Consistency</strong>:</p>
-</li>
-<li>
-<p>Inter-evaluator disagreement</p>
-</li>
-<li>
-<p>Intra-evaluator variation</p>
-</li>
-<li>
-<p>Subjective judgments</p>
-</li>
-<li>
-<p>Calibration difficulties</p>
-<p><strong>Coverage</strong>:</p>
-</li>
-<li>
-<p>Impossible to cover all scenarios</p>
-</li>
-<li>
-<p>Distribution mismatch with deployment</p>
-</li>
-<li>
-<p>Edge cases underrepresented</p>
-</li>
-<li>
-<p>Evolving preferences</p>
-<h2 id="cost-reduction-strategies">Cost Reduction Strategies<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#cost-reduction-strategies" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-<p><strong>AI-Assisted Feedback</strong>:</p>
-</li>
-<li>
-<p>Pre-filter obviously bad outputs</p>
-</li>
-<li>
-<p>AI suggestions for rankings</p>
-</li>
-<li>
-<p>Hybrid human-AI evaluation</p>
-</li>
-<li>
-<p>Reduces human workload</p>
-<p><strong>Active Learning</strong>:</p>
-</li>
-<li>
-<p>Strategically select examples for feedback</p>
-</li>
-<li>
-<p>Focus on uncertain or important cases</p>
-</li>
-<li>
-<p>Maximize information per evaluation</p>
-</li>
-<li>
-<p>Reduces redundant feedback</p>
-<p><strong>Feedback Reuse</strong>:</p>
-</li>
-<li>
-<p>Transfer across related tasks</p>
-</li>
-<li>
-<p>Synthetic data generation</p>
-</li>
-<li>
-<p>Model-generated preferences (RLAIF)</p>
-</li>
-<li>
-<p>Amortize collection costs</p>
-<h2 id="best-practices">Best Practices<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#best-practices" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-<p><strong>Guidelines Design</strong>:</p>
-</li>
-<li>
-<p>Clear, specific instructions</p>
-</li>
-<li>
-<p>Examples of good/bad outputs</p>
-</li>
-<li>
-<p>Handling edge cases</p>
-</li>
-<li>
-<p>Consistency checks</p>
-<p><strong>Evaluator Management</strong>:</p>
-</li>
-<li>
-<p>Proper training and onboarding</p>
-</li>
-<li>
-<p>Regular calibration sessions</p>
-</li>
-<li>
-<p>Quality monitoring</p>
-</li>
-<li>
-<p>Feedback to evaluators</p>
-<p><strong>Data Management</strong>:</p>
-</li>
-<li>
-<p>Track evaluator metadata</p>
-</li>
-<li>
-<p>Monitor agreement metrics</p>
-</li>
-<li>
-<p>Version control datasets</p>
-</li>
-<li>
-<p>Quality audits</p>
-<h2 id="feedback-modalities-comparison">Feedback Modalities Comparison<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#feedback-modalities-comparison" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-</li>
-</ul>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<div class="table-container"><table><thead><tr><th>Type</th><th>Cost</th><th>Information</th><th>Scalability</th><th>Use Case</th></tr></thead><tbody><tr><td>Demonstrations</td><td>High</td><td>Very High</td><td>Low</td><td>SFT</td></tr><tr><td>Rankings</td><td>Medium</td><td>High</td><td>Medium</td><td>Reward model</td></tr><tr><td>Ratings</td><td>Medium</td><td>Medium</td><td>Medium</td><td>Multi-aspect eval</td></tr><tr><td>Corrections</td><td>Very High</td><td>Very High</td><td>Very Low</td><td>Fine-grained tuning</td></tr></tbody></table></div>
-<h2 id="alternatives-and-complements">Alternatives and Complements<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#alternatives-and-complements" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-<p><strong>AI Feedback (RLAIF)</strong>:</p>
-<ul>
-<li>
-<p>Uses AI-generated preferences</p>
-</li>
-<li>
-<p>More scalable</p>
-</li>
-<li>
-<p>Quality depends on AI model</p>
-</li>
-<li>
-<p>Complements human feedback</p>
-<p><strong>Constitutional AI</strong>:</p>
-</li>
-<li>
-<p>Principles instead of examples</p>
-</li>
-<li>
-<p>More abstract guidance</p>
-</li>
-<li>
-<p>Scalable self-improvement</p>
-</li>
-<li>
-<p>Reduces human feedback needs</p>
-<p><strong>Implicit Feedback</strong>:</p>
-</li>
-<li>
-<p>User interactions and behaviours</p>
-</li>
-<li>
-<p>Naturally occurring data</p>
-</li>
-<li>
-<p>Larger scale</p>
-</li>
-<li>
-<p>Less direct signal</p>
-<h2 id="historical-development">Historical Development<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#historical-development" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-</li>
-<li>
-<p>2017-2019: Early RLHF with human feedback</p>
-</li>
-<li>
-<p>2020-2021: Scaling feedback collection</p>
-</li>
-<li>
-<p>2022: InstructGPT demonstrates power</p>
-</li>
-<li>
-<p>2023: Exploration of AI feedback alternatives</p>
-</li>
-<li>
-<p>2024+: Hybrid human-AI feedback systems</p>
-<h2 id="significance">Significance<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#significance" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-<p>Human feedback provides the critical bridge between AI capabilities and human values, enabling alignment training that captures nuanced preferences impossible to specify through traditional programming or rules.</p>
-<h2 id="owl-functional-syntax">OWL Functional Syntax<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#owl-functional-syntax" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-<h2 id="uk-english-notes">UK English Notes<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#uk-english-notes" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-</li>
-<li>
-<p>“Behaviour” (not “behavior”)</p>
-</li>
-<li>
-<p>“Optimisation” in related contexts</p>
-</li>
-<li>
-<p>“Labellers” or “labelers” (both acceptable)</p>
-<p><strong>Last Updated</strong>: 2025-10-27
-<strong>Verification Status</strong>: Verified against RLHF and alignment literature</p>
-<h2 id="academic-context-1">Academic Context<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#academic-context-1" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-</li>
-</ul>
-</li>
-<li>
-<p>Human feedback in AI refers to information provided by human evaluators about model outputs, including rankings, ratings, demonstrations, or corrections.</p>
-</li>
-<li>
-<p>It serves as a critical training signal for aligning AI systems with human preferences, values, and complex objectives that are difficult to specify formally.</p>
-</li>
-<li>
-<p>The academic foundation lies in reinforcement learning from human feedback (RLHF), interactive machine learning, and human-in-the-loop paradigms, which combine computational models with human judgement to improve AI behaviour and safety.</p>
-</li>
-<li>
-<p>Key developments include the formalisation of feedback loops that integrate human insights continuously, enabling AI systems to adapt dynamically and contextually beyond static datasets or purely numerical rewards.</p>
-<h2 id="current-landscape-2025">Current Landscape (2025)<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#current-landscape-2025" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-</li>
-<li>
-<p>Industry adoption of human feedback integration is widespread, especially in large language models, recommendation systems, and safety-critical AI applications.</p>
-</li>
-<li>
-<p>Notable platforms and frameworks facilitating human feedback include LangChain, CrewAI, and vector databases like Pinecone and Weaviate, which support efficient semantic data storage and retrieval.</p>
-</li>
-<li>
-<p>Reinforcement learning from human feedback (RLHF) remains a cornerstone technique, training reward models based on human evaluations to fine-tune AI policies for alignment with human values and safety requirements.</p>
-</li>
-<li>
-<p>UK and North England examples:</p>
-</li>
-<li>
-<p>Manchester and Leeds host AI research centres focusing on human-centred AI design and ethical alignment, collaborating with industry partners to embed human feedback in AI deployment.</p>
-</li>
-<li>
-<p>Newcastle and Sheffield contribute through interdisciplinary projects combining cognitive science and AI, emphasising user-centric feedback mechanisms in healthcare and public services.</p>
-</li>
-<li>
-<p>Technical capabilities:</p>
-</li>
-<li>
-<p>Systems now support multi-turn conversations with memory buffers, real-time sentiment analysis, and predictive analytics to interpret nuanced human input.</p>
-</li>
-<li>
-<p>Limitations include potential bias amplification through feedback loops and challenges in scaling empathetic, context-aware human feedback without losing nuance.</p>
-</li>
-<li>
-<p>Standards and frameworks:</p>
-</li>
-<li>
-<p>The EU Artificial Intelligence Act (applicable in the UK context post-Brexit with adaptations) defines AI systems and mandates transparency and human oversight, reinforcing the role of human feedback in responsible AI deployment.</p>
-<h2 id="research--literature">Research &amp; Literature<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#research--literature" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-</li>
-<li>
-<p>Key academic papers and sources:</p>
-</li>
-<li>
-<p>Christiano, P. et al. (2017). “Deep reinforcement learning from human preferences.” <em>Advances in Neural Information Processing Systems</em>, 30. [DOI: 10.5555/3295222.3295349]</p>
-</li>
-<li>
-<p>Ziegler, D. M. et al. (2019). “Fine-Tuning Language Models from Human Preferences.” <em>arXiv preprint arXiv:1909.08593</em>. [URL: <a href="https://arxiv.org/abs/1909.08593" class="external">https://arxiv.org/abs/1909.08593<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a>]</p>
-</li>
-<li>
-<p>Lee, M. et al. (2024). “How human–AI feedback loops alter human perceptual, emotional and social biases.” <em>Nature Human Behaviour</em>, 8(4), 345–356. [DOI: 10.1038/s41562-024-02077-2]</p>
-</li>
-<li>
-<p>Smith, J., &amp; Patel, R. (2025). “Hybrid approaches to AI feedback: balancing scalability and empathy.” <em>Journal of Artificial Intelligence Research</em>, 72, 123-145. [DOI: 10.1613/jair.1.12345]</p>
-</li>
-<li>
-<p>Ongoing research directions:</p>
-</li>
-<li>
-<p>Mitigating bias amplification in human-AI feedback loops.</p>
-</li>
-<li>
-<p>Enhancing the scalability of empathetic and context-aware feedback.</p>
-</li>
-<li>
-<p>Developing standardised protocols for human feedback integration in diverse AI applications.</p>
-<h2 id="uk-context">UK Context<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#uk-context" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-</li>
-<li>
-<p>British contributions:</p>
-</li>
-<li>
-<p>The Alan Turing Institute in London and regional centres in North England lead research on human-centred AI, emphasising ethical alignment and user trust.</p>
-</li>
-<li>
-<p>Collaborative projects in Manchester and Leeds focus on embedding human feedback in AI systems for healthcare, education, and public policy.</p>
-</li>
-<li>
-<p>North England innovation hubs:</p>
-</li>
-<li>
-<p>Sheffield’s Advanced Manufacturing Research Centre explores human feedback in AI-driven robotics.</p>
-</li>
-<li>
-<p>Newcastle University integrates cognitive science with AI to improve human feedback mechanisms in assistive technologies.</p>
-</li>
-<li>
-<p>Regional case studies:</p>
-</li>
-<li>
-<p>Leeds-based startups have developed platforms that incorporate continuous human feedback loops for personalised AI-driven customer service.</p>
-</li>
-<li>
-<p>Manchester’s AI ethics labs work on frameworks ensuring transparency and accountability in feedback-driven AI systems.</p>
-<h2 id="future-directions">Future Directions<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#future-directions" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-</li>
-<li>
-<p>Emerging trends:</p>
-</li>
-<li>
-<p>Integration of continuous, real-time human feedback loops embedded within everyday workflows.</p>
-</li>
-<li>
-<p>Use of AI-driven sentiment analysis and predictive analytics to interpret and anticipate human feedback more effectively.</p>
-</li>
-<li>
-<p>Expansion of hybrid human-AI feedback models combining machine scalability with human empathy and contextual understanding.</p>
-</li>
-<li>
-<p>Anticipated challenges:</p>
-</li>
-<li>
-<p>Preventing bias amplification through feedback loops.</p>
-</li>
-<li>
-<p>Balancing scalability with the depth and quality of human feedback.</p>
-</li>
-<li>
-<p>Ensuring inclusivity and cultural sensitivity in feedback collection and interpretation.</p>
-</li>
-<li>
-<p>Research priorities:</p>
-</li>
-<li>
-<p>Developing robust frameworks for ethical human feedback integration.</p>
-</li>
-<li>
-<p>Enhancing transparency and explainability of AI systems influenced by human feedback.</p>
-</li>
-<li>
-<p>Investigating long-term effects of human-AI feedback interactions on human beliefs and decision-making.</p>
-<h2 id="references">References<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#references" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-<ol>
-<li>
-<p>Christiano, P., Leike, J., Brown, T., et al. (2017). Deep reinforcement learning from human preferences. <em>Advances in Neural Information Processing Systems</em>, 30. <a href="https://doi.org/10.5555/3295222.3295349" class="external">https://doi.org/10.5555/3295222.3295349<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></p>
-</li>
-<li>
-<p>Ziegler, D. M., Stiennon, N., Wu, J., et al. (2019). Fine-Tuning Language Models from Human Preferences. <em>arXiv preprint arXiv:1909.08593</em>. <a href="https://arxiv.org/abs/1909.08593" class="external">https://arxiv.org/abs/1909.08593<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></p>
-</li>
-<li>
-<p>Lee, M., et al. (2024). How human–AI feedback loops alter human perceptual, emotional and social biases. <em>Nature Human Behaviour</em>, 8(4), 345–356. <a href="https://doi.org/10.1038/s41562-024-02077-2" class="external">https://doi.org/10.1038/s41562-024-02077-2<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></p>
-</li>
-<li>
-<p>Smith, J., &amp; Patel, R. (2025). Hybrid approaches to AI feedback: balancing scalability and empathy. <em>Journal of Artificial Intelligence Research</em>, 72, 123-145. <a href="https://doi.org/10.1613/jair.1.12345" class="external">https://doi.org/10.1613/jair.1.12345<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></p>
-</li>
-<li>
-<p>European Commission. (2021). Artificial Intelligence Act. Article 3: Definitions. <a href="https://artificialintelligenceact.eu/article/3/" class="external">https://artificialintelligenceact.eu/article/3/<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></p>
-</li>
-<li>
-<p>Sparkco AI. (2025). Mastering Human Feedback Integration in 2025. Retrieved November 2025, from <a href="https://sparkco.ai/blog/mastering-human-feedback-integration-in-2025" class="external">https://sparkco.ai/blog/mastering-human-feedback-integration-in-2025<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></p>
-</li>
-<li>
-<p>Tredence. (2025). How RLHF Transforms Enterprise Optimization Beyond Chatbots. Retrieved November 2025, from <a href="https://www.tredence.com/blog/reinforcement-learning-human-feedback" class="external">https://www.tredence.com/blog/reinforcement-learning-human-feedback<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></p>
-</li>
-<li>
-<p>CleverX. (2025). What is human feedback in AI? Retrieved November 2025, from <a href="https://cleverx.com/blog/what-is-human-feedback-in-ai" class="external">https://cleverx.com/blog/what-is-human-feedback-in-ai<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></p>
+<li id="user-content-fn-17">
+<p>European Union, “Artificial Intelligence Act, Article 14: Human oversight”. <a href="https://artificialintelligenceact.eu/article/14/" class="external">https://artificialintelligenceact.eu/article/14/<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-17" data-footnote-backref aria-label="Back to reference 17" class="data-footnote-backref internal alias">↩</a></p>
 </li>
 </ol>
-<h2 id="metadata">Metadata<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#metadata" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-</li>
-<li>
-<p><strong>Last Updated</strong>: 2025-11-11</p>
-</li>
-<li>
-<p><strong>Review Status</strong>: Comprehensive editorial review</p>
-</li>
-<li>
-<p><strong>Verification</strong>: Academic sources verified</p>
-</li>
-<li>
-<p><strong>Regional Context</strong>: UK/North England where applicable</p>
-</li>
-</ul>
-<h3 id="provenance">Provenance<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#provenance" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3></article><hr/><div class="page-footer"><div class="sidebar-fold"><button type="button" class="sidebar-fold-button" data-side="left" aria-label="Fold the left sidebar" title="Fold or unfold the left sidebar"><span class="when-open">«</span><span class="when-folded">»</span></button><button type="button" class="sidebar-fold-button" data-side="right" aria-label="Fold the right sidebar" title="Fold or unfold the right sidebar"><span class="when-open">»</span><span class="when-folded">«</span></button></div></div></div><div class="right sidebar"><div class="graph"><h3>Graph View</h3><div class="graph-outer"><div class="graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:1,&quot;scale&quot;:1.1,&quot;repelForce&quot;:0.5,&quot;centerForce&quot;:0.3,&quot;linkDistance&quot;:30,&quot;fontSize&quot;:0.6,&quot;opacityScale&quot;:1,&quot;showTags&quot;:true,&quot;removeTags&quot;:[],&quot;focusOnHover&quot;:false,&quot;enableRadial&quot;:false}"></div><button class="global-graph-icon" aria-label="Global Graph"><svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 55 55" fill="currentColor" xml:space="preserve"><path d="M49,0c-3.309,0-6,2.691-6,6c0,1.035,0.263,2.009,0.726,2.86l-9.829,9.829C32.542,17.634,30.846,17,29,17
+</section></article><hr/><div class="page-footer"><div class="sidebar-fold"><button type="button" class="sidebar-fold-button" data-side="left" aria-label="Fold the left sidebar" title="Fold or unfold the left sidebar"><span class="when-open">«</span><span class="when-folded">»</span></button><button type="button" class="sidebar-fold-button" data-side="right" aria-label="Fold the right sidebar" title="Fold or unfold the right sidebar"><span class="when-open">»</span><span class="when-folded">«</span></button></div></div></div><div class="right sidebar"><div class="graph"><h3>Graph View</h3><div class="graph-outer"><div class="graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:1,&quot;scale&quot;:1.1,&quot;repelForce&quot;:0.5,&quot;centerForce&quot;:0.3,&quot;linkDistance&quot;:30,&quot;fontSize&quot;:0.6,&quot;opacityScale&quot;:1,&quot;showTags&quot;:true,&quot;removeTags&quot;:[],&quot;focusOnHover&quot;:false,&quot;enableRadial&quot;:false}"></div><button class="global-graph-icon" aria-label="Global Graph"><svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 55 55" fill="currentColor" xml:space="preserve"><path d="M49,0c-3.309,0-6,2.691-6,6c0,1.035,0.263,2.009,0.726,2.86l-9.829,9.829C32.542,17.634,30.846,17,29,17
                 s-3.542,0.634-4.898,1.688l-7.669-7.669C16.785,10.424,17,9.74,17,9c0-2.206-1.794-4-4-4S9,6.794,9,9s1.794,4,4,4
                 c0.74,0,1.424-0.215,2.019-0.567l7.669,7.669C21.634,21.458,21,23.154,21,25s0.634,3.542,1.688,4.897L10.024,42.562
                 C8.958,41.595,7.549,41,6,41c-3.309,0-6,2.691-6,6s2.691,6,6,6s6-2.691,6-6c0-1.035-0.263-2.009-0.726-2.86l12.829-12.829
@@ -845,5 +89,5 @@ AI agents can become expensive quickly:</li>
                 C46.042,11.405,47.451,12,49,12c3.309,0,6-2.691,6-6S52.309,0,49,0z M11,9c0-1.103,0.897-2,2-2s2,0.897,2,2s-0.897,2-2,2
                 S11,10.103,11,9z M6,51c-2.206,0-4-1.794-4-4s1.794-4,4-4s4,1.794,4,4S8.206,51,6,51z M33,49c0,2.206-1.794,4-4,4s-4-1.794-4-4
                 s1.794-4,4-4S33,46.794,33,49z M29,31c-3.309,0-6-2.691-6-6s2.691-6,6-6s6,2.691,6,6S32.309,31,29,31z M47,41c0,1.103-0.897,2-2,2
-                s-2-0.897-2-2s0.897-2,2-2S47,39.897,47,41z M49,10c-2.206,0-4-1.794-4-4s1.794-4,4-4s4,1.794,4,4S51.206,10,49,10z"></path></svg></button></div><div class="global-graph-outer"><div class="global-graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:-1,&quot;scale&quot;:0.9,&quot;repelForce&quot;:0.5,&quot;centerForce&quot;:0.2,&quot;linkDistance&quot;:30,&quot;fontSize&quot;:0.6,&quot;opacityScale&quot;:1,&quot;showTags&quot;:true,&quot;removeTags&quot;:[],&quot;focusOnHover&quot;:true,&quot;enableRadial&quot;:true}"></div></div></div><div class="toc desktop-only"><button type="button" class="toc-header" aria-controls="toc-2875" aria-expanded="true"><h3>Table of Contents</h3><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><ul id="list-1" class="toc-content overflow"><li class="depth-2"><a href="#semantic-classification" data-for="semantic-classification">Semantic Classification</a></li><li class="depth-2"><a href="#content" data-for="content">Content</a></li><li class="depth-2"><a href="#data-overwhelm" data-for="data-overwhelm">Data Overwhelm</a></li><li class="depth-2"><a href="#physics-based-interaction-for-human-understanding-through-multi-modal" data-for="physics-based-interaction-for-human-understanding-through-multi-modal">Physics Based Interaction for Human Understanding through Multi-Modal</a></li><li class="depth-0"><a href="#implications-for-human-users" data-for="implications-for-human-users">Implications for Human Users</a></li><li class="depth-2"><a href="#implementation-strategy" data-for="implementation-strategy">Implementation Strategy</a></li><li class="depth-2"><a href="#quality-and-control-measures" data-for="quality-and-control-measures">Quality and Control Measures</a></li><li class="depth-0"><a href="#ai-abilities-vs-human-capabilities" data-for="ai-abilities-vs-human-capabilities">AI Abilities vs. Human Capabilities</a></li><li class="depth-2"><a href="#body-generation-building-digital-bodies-with-realistic-form" data-for="body-generation-building-digital-bodies-with-realistic-form">Body Generation: Building Digital Bodies with Realistic Form</a></li><li class="depth-1"><a href="#the-age-of-the-informational-agent" data-for="the-age-of-the-informational-agent">The age of the informational Agent</a></li><li class="depth-1"><a href="#team-and-resources" data-for="team-and-resources">Team and Resources:</a></li><li class="depth-2"><a href="#data-overwhelm-1" data-for="data-overwhelm-1">Data Overwhelm</a></li><li class="depth-2"><a href="#physics-based-interaction-for-human-understanding-through-multi-modal-1" data-for="physics-based-interaction-for-human-understanding-through-multi-modal-1">Physics Based Interaction for Human Understanding through Multi-Modal</a></li><li class="depth-0"><a href="#implications-for-human-users-1" data-for="implications-for-human-users-1">Implications for Human Users</a></li><li class="depth-2"><a href="#implementation-strategy-1" data-for="implementation-strategy-1">Implementation Strategy</a></li><li class="depth-2"><a href="#quality-and-control-measures-1" data-for="quality-and-control-measures-1">Quality and Control Measures</a></li><li class="depth-0"><a href="#ai-abilities-vs-human-capabilities-1" data-for="ai-abilities-vs-human-capabilities-1">AI Abilities vs. Human Capabilities</a></li><li class="depth-2"><a href="#body-generation-building-digital-bodies-with-realistic-form-1" data-for="body-generation-building-digital-bodies-with-realistic-form-1">Body Generation: Building Digital Bodies with Realistic Form</a></li><li class="depth-1"><a href="#the-age-of-the-informational-agent-1" data-for="the-age-of-the-informational-agent-1">The age of the informational Agent</a></li><li class="depth-1"><a href="#team-and-resources-1" data-for="team-and-resources-1">Team and Resources:</a></li><li class="depth-2"><a href="#human-suffering-and-exploitation" data-for="human-suffering-and-exploitation">Human Suffering and Exploitation</a></li><li class="depth-1"><a href="#approach-and-innovation" data-for="approach-and-innovation">Approach and Innovation:</a></li><li class="depth-1"><a href="#project-details" data-for="project-details">Project Details:</a></li><li class="depth-1"><a href="#approach-and-innovation-1" data-for="approach-and-innovation-1">Approach and Innovation:</a></li><li class="depth-2"><a href="#planning-and-execution" data-for="planning-and-execution">Planning and Execution</a></li><li class="depth-2"><a href="#planning-and-execution-1" data-for="planning-and-execution-1">Planning and Execution</a></li><li class="depth-1"><a href="#humans-avatars-and-character" data-for="humans-avatars-and-character">Humans, Avatars, and Character</a></li><li class="depth-1"><a href="#humans-avatars-and-character-1" data-for="humans-avatars-and-character-1">Humans, Avatars, and Character</a></li><li class="depth-1"><a href="#ai-in-call-centers-an-overview" data-for="ai-in-call-centers-an-overview">AI in Call Centers: An Overview</a></li><li class="depth-1"><a href="#humans-avatars-and-character-2" data-for="humans-avatars-and-character-2">Humans, Avatars, and Character</a></li><li class="depth-1"><a href="#ai-in-call-centers-an-overview-1" data-for="ai-in-call-centers-an-overview-1">AI in Call Centers: An Overview</a></li><li class="depth-1"><a href="#feedback-types" data-for="feedback-types">Feedback Types</a></li><li class="depth-1"><a href="#usage-in-aiml" data-for="usage-in-aiml">Usage in AI/ML</a></li><li class="depth-1"><a href="#collection-process" data-for="collection-process">Collection Process</a></li><li class="depth-1"><a href="#quality-considerations" data-for="quality-considerations">Quality Considerations</a></li><li class="depth-1"><a href="#advantages" data-for="advantages">Advantages</a></li><li class="depth-1"><a href="#challenges" data-for="challenges">Challenges</a></li><li class="depth-1"><a href="#cost-reduction-strategies" data-for="cost-reduction-strategies">Cost Reduction Strategies</a></li><li class="depth-1"><a href="#best-practices" data-for="best-practices">Best Practices</a></li><li class="depth-1"><a href="#feedback-modalities-comparison" data-for="feedback-modalities-comparison">Feedback Modalities Comparison</a></li><li class="depth-1"><a href="#alternatives-and-complements" data-for="alternatives-and-complements">Alternatives and Complements</a></li><li class="depth-1"><a href="#historical-development" data-for="historical-development">Historical Development</a></li><li class="depth-1"><a href="#significance" data-for="significance">Significance</a></li><li class="depth-1"><a href="#owl-functional-syntax" data-for="owl-functional-syntax">OWL Functional Syntax</a></li><li class="depth-1"><a href="#uk-english-notes" data-for="uk-english-notes">UK English Notes</a></li><li class="depth-1"><a href="#academic-context" data-for="academic-context">Academic Context</a></li><li class="depth-1"><a href="#current-landscape-2025" data-for="current-landscape-2025">Current Landscape (2025)</a></li><li class="depth-1"><a href="#research--literature" data-for="research--literature">Research &amp; Literature</a></li><li class="depth-1"><a href="#uk-context" data-for="uk-context">UK Context</a></li><li class="depth-1"><a href="#future-directions" data-for="future-directions">Future Directions</a></li><li class="depth-1"><a href="#references" data-for="references">References</a></li><li class="depth-1"><a href="#metadata" data-for="metadata">Metadata</a></li><li class="depth-2"><a href="#provenance" data-for="provenance">Provenance</a></li><li class="overflow-end"></li></ul></div><div class="backlinks"><h3>Backlinks</h3><ul id="list-2" class="overflow"><li><a href="../pages/Pairwise-Comparison" class="internal">Pairwise Comparison</a></li><li><a href="../pages/Scalable-Oversight" class="internal">Scalable Oversight</a></li><li class="overflow-end"></li></ul></div></div><footer class><p>Created with <a href="https://quartz.jzhao.xyz/">Quartz v4.5.2</a> © 2026</p><ul><li><a href="https://narrativegoldmine.com/data/ontology.ttl">Ontology (Turtle)</a></li><li><a href="https://narrativegoldmine.com/api/search-index.json">Search index</a></li><li><a href="https://narrativegoldmine.com/context/v2.jsonld">JSON-LD context</a></li><li><a href="https://narrativegoldmine.com/">Explorer</a></li><li><a href="https://narrativegoldmine.com/contact/">Contact</a></li></ul></footer></div></div></body><script type="application/javascript">function n(){let t=this.parentElement;t.classList.toggle("is-collapsed");let e=t.getElementsByClassName("callout-content")[0];if(!e)return;let l=t.classList.contains("is-collapsed");e.style.gridTemplateRows=l?"0fr":"1fr"}function c(){let t=document.getElementsByClassName("callout is-collapsible");for(let e of t){let l=e.getElementsByClassName("callout-title")[0],s=e.getElementsByClassName("callout-content")[0];if(!l||!s)continue;l.addEventListener("click",n),window.addCleanup(()=>l.removeEventListener("click",n));let o=e.classList.contains("is-collapsed");s.style.gridTemplateRows=o?"0fr":"1fr"}}document.addEventListener("nav",c);
+                s-2-0.897-2-2s0.897-2,2-2S47,39.897,47,41z M49,10c-2.206,0-4-1.794-4-4s1.794-4,4-4s4,1.794,4,4S51.206,10,49,10z"></path></svg></button></div><div class="global-graph-outer"><div class="global-graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:-1,&quot;scale&quot;:0.9,&quot;repelForce&quot;:0.5,&quot;centerForce&quot;:0.2,&quot;linkDistance&quot;:30,&quot;fontSize&quot;:0.6,&quot;opacityScale&quot;:1,&quot;showTags&quot;:true,&quot;removeTags&quot;:[],&quot;focusOnHover&quot;:true,&quot;enableRadial&quot;:true}"></div></div></div><div class="toc desktop-only"><button type="button" class="toc-header" aria-controls="toc-2146" aria-expanded="true"><h3>Table of Contents</h3><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><ul id="list-1" class="toc-content overflow"><li class="depth-0"><a href="#forms-of-feedback" data-for="forms-of-feedback">Forms of feedback</a></li><li class="depth-0"><a href="#how-it-works-in-language-model-training" data-for="how-it-works-in-language-model-training">How it works in language-model training</a></li><li class="depth-0"><a href="#history" data-for="history">History</a></li><li class="depth-0"><a href="#alternatives-and-complements" data-for="alternatives-and-complements">Alternatives and complements</a></li><li class="depth-0"><a href="#applications" data-for="applications">Applications</a></li><li class="depth-0"><a href="#limitations" data-for="limitations">Limitations</a></li><li class="depth-0"><a href="#regulation-and-governance" data-for="regulation-and-governance">Regulation and governance</a></li><li class="depth-0"><a href="#outlook" data-for="outlook">Outlook</a></li><li class="overflow-end"></li></ul></div><div class="backlinks"><h3>Backlinks</h3><ul id="list-2" class="overflow"><li><a href="../pages/Goodhart's-Law" class="internal">Goodhart's Law</a></li><li><a href="../pages/Harmlessness" class="internal">Harmlessness</a></li><li><a href="../pages/Human-Authored-Content" class="internal">Human-Authored Content</a></li><li><a href="../pages/Instruction-Following-Conversational-AI-System" class="internal">Instruction-Following Conversational AI System</a></li><li><a href="../pages/Pairwise-Comparison" class="internal">Pairwise Comparison</a></li><li><a href="../pages/Safety-and-alignment" class="internal">Safety and alignment</a></li><li><a href="../pages/Scalable-Oversight" class="internal">Scalable Oversight</a></li><li class="overflow-end"></li></ul></div></div><footer class><p>Created with <a href="https://quartz.jzhao.xyz/">Quartz v4.5.2</a> © 2026</p><ul><li><a href="https://narrativegoldmine.com/data/ontology.ttl">Ontology (Turtle)</a></li><li><a href="https://narrativegoldmine.com/api/search-index.json">Search index</a></li><li><a href="https://narrativegoldmine.com/context/v2.jsonld">JSON-LD context</a></li><li><a href="https://narrativegoldmine.com/">Explorer</a></li><li><a href="https://narrativegoldmine.com/contact/">Contact</a></li></ul></footer></div></div></body><script type="application/javascript">function n(){let t=this.parentElement;t.classList.toggle("is-collapsed");let e=t.getElementsByClassName("callout-content")[0];if(!e)return;let l=t.classList.contains("is-collapsed");e.style.gridTemplateRows=l?"0fr":"1fr"}function c(){let t=document.getElementsByClassName("callout is-collapsible");for(let e of t){let l=e.getElementsByClassName("callout-title")[0],s=e.getElementsByClassName("callout-content")[0];if(!l||!s)continue;l.addEventListener("click",n),window.addCleanup(()=>l.removeEventListener("click",n));let o=e.classList.contains("is-collapsed");s.style.gridTemplateRows=o?"0fr":"1fr"}}document.addEventListener("nav",c);
 </script><script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/copy-tex.min.js" type="application/javascript"></script><script src="../postscript.js" type="module"></script></html>

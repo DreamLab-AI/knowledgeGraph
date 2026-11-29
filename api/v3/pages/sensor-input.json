@@ -42,8 +42,8 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:real-time-computation",
-        "label": "Real-Time Computation"
+        "id": "urn:ngm:class:real-time-computing",
+        "label": "Real-Time Computing"
       },
       {
         "id": "urn:ngm:class:digital-signal-processing",
@@ -80,10 +80,6 @@
       {
         "id": "urn:ngm:class:embedded-system",
         "label": "Embedded System"
-      },
-      {
-        "id": "urn:ngm:class:embedded-system",
-        "label": "Embedded System"
       }
     ],
     "implements": [],
@@ -95,10 +91,6 @@
       {
         "id": "urn:ngm:class:synthetic-data",
         "label": "Synthetic Data"
-      },
-      {
-        "id": "urn:ngm:class:actuator",
-        "label": "Actuator Output"
       }
     ],
     "bridgesTo": [
@@ -220,12 +212,16 @@
         "label": "Force Torque Sensor"
       },
       {
-        "id": "urn:ngm:class:imu",
+        "id": "urn:ngm:class:inertial-measurement-unit",
         "label": "IMU"
       },
       {
         "id": "urn:ngm:class:lidar",
         "label": "Lidar"
+      },
+      {
+        "id": "urn:ngm:class:radar",
+        "label": "Radar"
       },
       {
         "id": "urn:ngm:class:ultrasonic-sensor",
@@ -234,10 +230,6 @@
       {
         "id": "urn:ngm:class:display-hardware",
         "label": "Display Hardware"
-      },
-      {
-        "id": "urn:ngm:class:memory-module",
-        "label": "Memory Module"
       }
     ],
     "requires": [
@@ -284,6 +276,14 @@
         "label": "Perception"
       },
       {
+        "id": "urn:ngm:class:perception-system",
+        "label": "Perception System"
+      },
+      {
+        "id": "urn:ngm:class:real-time-control",
+        "label": "Real-Time Control"
+      },
+      {
         "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
         "label": "Simultaneous Localisation and Mapping"
       },
@@ -298,14 +298,6 @@
       {
         "id": "urn:ngm:class:real-time-processing",
         "label": "Real-time Processing"
-      },
-      {
-        "id": "urn:ngm:class:spatial-computing",
-        "label": "Spatial Computing"
-      },
-      {
-        "id": "urn:ngm:class:artificial-intelligence",
-        "label": "Artificial Intelligence"
       }
     ],
     "dependsOn": [
@@ -314,8 +306,8 @@
         "label": "Power Management"
       },
       {
-        "id": "urn:ngm:class:semiconductor-fabrication",
-        "label": "Semiconductor Fabrication"
+        "id": "urn:ngm:class:semiconductor-manufacturing",
+        "label": "Semiconductor Manufacturing"
       },
       {
         "id": "urn:ngm:class:supply-chain-management",
@@ -338,12 +330,24 @@
     ],
     "bridgesTo": [
       {
+        "id": "urn:ngm:class:digital-twin",
+        "label": "Digital Twin"
+      },
+      {
         "id": "urn:ngm:class:edge-computing",
         "label": "Edge Computing"
       },
       {
+        "id": "urn:ngm:class:lidar",
+        "label": "Lidar"
+      },
+      {
         "id": "urn:ngm:class:machine-learning",
         "label": "Machine Learning"
+      },
+      {
+        "id": "urn:ngm:class:radar",
+        "label": "Radar"
       },
       {
         "id": "urn:ngm:class:ai-accelerator",
@@ -356,21 +360,13 @@
       {
         "id": "urn:ngm:class:neuromorphic-chip",
         "label": "Neuromorphic Chip"
-      },
-      {
-        "id": "urn:ngm:class:data",
-        "label": "Data"
-      },
-      {
-        "id": "urn:ngm:class:governance",
-        "label": "Governance"
-      },
-      {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
       }
     ],
     "uses": [
+      {
+        "id": "urn:ngm:class:point-cloud",
+        "label": "Point Cloud"
+      },
       {
         "id": "urn:ngm:class:real-time-operating-system",
         "label": "Real-Time Operating System"
@@ -382,6 +378,10 @@
       {
         "id": "urn:ngm:class:communication-protocol",
         "label": "Communication Protocol"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -392,6 +392,14 @@
       {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
+      },
+      {
+        "id": "urn:ngm:class:object-detection",
+        "label": "Object Detection"
+      },
+      {
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
       },
       {
         "id": "urn:ngm:class:device-drivers",
@@ -408,10 +416,6 @@
       {
         "id": "urn:ngm:class:high-availability",
         "label": "High Availability"
-      },
-      {
-        "id": "urn:ngm:class:scalability",
-        "label": "Scalability"
       }
     ],
     "standardizedBy": [
@@ -436,14 +440,18 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
       {
         "id": "urn:ngm:class:iot-device",
         "label": "IoT Device"
+      },
+      {
+        "id": "urn:ngm:class:robotic-system",
+        "label": "Robotic System"
       },
       {
         "id": "urn:ngm:class:robotics-systems",
@@ -460,12 +468,20 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:machine-learning",
+        "label": "Machine Learning"
+      },
+      {
+        "id": "urn:ngm:class:robotics",
+        "label": "Robotics"
+      },
+      {
         "id": "urn:ngm:class:telemetry",
         "label": "Telemetry"
       },
       {
-        "id": "urn:ngm:class:field-programmable-gate-array",
-        "label": "Field-Programmable Gate Array"
+        "id": "urn:ngm:class:fpga",
+        "label": "FPGA"
       },
       {
         "id": "urn:ngm:class:printed-circuit-board",
@@ -482,14 +498,6 @@
       {
         "id": "urn:ngm:class:data-management",
         "label": "Data Management"
-      },
-      {
-        "id": "urn:ngm:class:infra-network-and-comms",
-        "label": "Network and Communication"
-      },
-      {
-        "id": "urn:ngm:class:devops",
-        "label": "DevOps"
       }
     ]
   },
@@ -500,12 +508,8 @@
       "label": "3D User Interface"
     },
     {
-      "slug": "ai-agent-system",
-      "label": "AI Agent System"
-    },
-    {
-      "slug": "ai-agent-system",
-      "label": "AI Agent System"
+      "slug": "ai-agent",
+      "label": "AI Agent"
     },
     {
       "slug": "ar-registration",
@@ -536,8 +540,8 @@
       "label": "Audio Spatialization"
     },
     {
-      "slug": "augmented-reality-ar",
-      "label": "Augmented Reality (AR)"
+      "slug": "augmented-reality",
+      "label": "Augmented Reality"
     },
     {
       "slug": "cloud-native-applications",
@@ -558,10 +562,6 @@
     {
       "slug": "computing-hardware",
       "label": "Computing Hardware"
-    },
-    {
-      "slug": "context-awareness-system",
-      "label": "Context Awareness System"
     },
     {
       "slug": "context-awareness",

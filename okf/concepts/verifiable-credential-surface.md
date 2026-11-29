@@ -17,12 +17,10 @@ hasPart:
   - urn:ngm:class:jcs-canonicalisation
 requires:
   - urn:ngm:class:did-resolution
-  - urn:ngm:class:json-data-interchange-format-ld-1-1
+  - urn:ngm:class:json-data-interchange-format-ld
   - urn:ngm:class:schnorr-signature
   - urn:ngm:class:sha-256-hashing
-  - urn:ngm:class:w-3-c-verifiable-credentials-data-model-v-2-0
-  - urn:ngm:class:w-3-c-verifiable-credentials-data-model-v-2-0
-  - urn:ngm:class:schnorr-signatures
+  - urn:ngm:class:w-3-c-verifiable-credentials-data-model
 enables:
   - urn:ngm:class:blockchain-verification
   - urn:ngm:class:capability-attestation
@@ -32,8 +30,7 @@ enables:
 implements:
   - urn:ngm:class:rfc-8785-canonical-json
   - urn:ngm:class:w3-c-proof-types
-  - urn:ngm:class:w-3-c-verifiable-credentials-2-0
-  - urn:ngm:class:w3c-proof-types
+  - urn:ngm:class:w-3-c-verifiable-credentials-data-model
 bridgesTo:
   - urn:ngm:class:smart-contract-verification
   - urn:ngm:class:blockchain-oracle

@@ -4,18 +4,18 @@
   "slug": "bleu-score",
   "public": true,
   "classIri": "urn:ngm:class:bleu-score",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "BLEU Score (Bilingual Evaluation Understudy) is an automatic evaluation metric for machine translation and text generation quality that measures the overlap of n-gram sequences between a candidate output and one or more human reference translations, applying a brevity penalty to discourage pathologically short outputs. Scores range from 0 to 1 (or 0 to 100 in percentage form), with higher values indicating closer correspondence to the reference. BLEU correlates moderately with human judgement at the corpus level but is known to be unreliable for single-sentence evaluation and insufficient alone for capturing semantic adequacy.",
+  "definition": "BLEU (Bilingual Evaluation Understudy) is an automatic evaluation metric for machine translation and other text generation. It scores a candidate text by the proportion of its word n-grams that also appear in one or more human reference texts, combines the 1- to 4-gram precisions with a geometric mean, and multiplies the result by a brevity penalty. Introduced by IBM researchers in 2002, it is meaningful mainly at corpus level and is now a legacy baseline beside learned metrics.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:evaluation-metric",
@@ -146,14 +146,6 @@
         "label": "METEOR"
       },
       {
-        "id": "urn:ngm:class:bertscore",
-        "label": "BERTScore"
-      },
-      {
-        "id": "urn:ngm:class:meteor",
-        "label": "METEOR"
-      },
-      {
         "id": "urn:ngm:class:rouge",
         "label": "ROUGE"
       }
@@ -269,20 +261,8 @@
         "label": "WMT Benchmark"
       },
       {
-        "id": "urn:ngm:class:meteor",
-        "label": "METEOR"
-      },
-      {
-        "id": "urn:ngm:class:rouge",
-        "label": "ROUGE"
-      },
-      {
-        "id": "urn:ngm:class:bertscore",
-        "label": "BERTScore"
-      },
-      {
-        "id": "urn:ngm:class:evaluation-benchmarks-and-leaderboards",
-        "label": "Evaluation benchmarks and leaderboards"
+        "id": "urn:ngm:class:benchmark-evaluation",
+        "label": "Benchmark Evaluation"
       },
       {
         "id": "urn:ngm:class:bert",
@@ -447,20 +427,20 @@
         "label": "Logging"
       },
       {
-        "id": "urn:ngm:class:logging",
-        "label": "Logging"
-      },
-      {
         "id": "urn:ngm:class:observability",
         "label": "Observability"
+      },
+      {
+        "id": "urn:ngm:class:large-language-model",
+        "label": "Large Language Model"
       },
       {
         "id": "urn:ngm:class:machine-learning-discipline-pipeline",
         "label": "Machine Learning Pipeline"
       },
       {
-        "id": "urn:ngm:class:training-data",
-        "label": "Training Data"
+        "id": "urn:ngm:class:reinforcement-learning-from-human-feedback",
+        "label": "Reinforcement Learning from Human Feedback"
       }
     ],
     "implements": [
@@ -473,28 +453,28 @@
         "label": "Scientific Reproducibility"
       },
       {
+        "id": "urn:ngm:class:adversarial-testing",
+        "label": "Adversarial Evaluation"
+      },
+      {
+        "id": "urn:ngm:class:bradley-terry-model",
+        "label": "Bradley-Terry Model"
+      },
+      {
+        "id": "urn:ngm:class:dynamic-evaluation",
+        "label": "Dynamic Evaluation"
+      },
+      {
+        "id": "urn:ngm:class:elo-rating",
+        "label": "ELO Rating"
+      },
+      {
+        "id": "urn:ngm:class:uncertainty-quantification",
+        "label": "Uncertainty Quantification"
+      },
+      {
         "id": "urn:ngm:class:active-learning",
         "label": "Active Learning"
-      },
-      {
-        "id": "urn:ngm:class:attention-mechanism",
-        "label": "Attention Mechanism"
-      },
-      {
-        "id": "urn:ngm:class:backpropagation",
-        "label": "Backpropagation"
-      },
-      {
-        "id": "urn:ngm:class:bayesian-inference",
-        "label": "Bayesian Inference"
-      },
-      {
-        "id": "urn:ngm:class:continual-learning",
-        "label": "Continual Learning"
-      },
-      {
-        "id": "urn:ngm:class:data-driven-learning",
-        "label": "Data-Driven Learning"
       }
     ],
     "contrastsWith": [
@@ -519,16 +499,16 @@
         "label": "Qualitative Assessment"
       },
       {
-        "id": "urn:ngm:class:model-training",
-        "label": "Model Training"
+        "id": "urn:ngm:class:benchmark-contamination",
+        "label": "Benchmark Contamination"
       },
       {
-        "id": "urn:ngm:class:overfitting",
-        "label": "Overfitting"
+        "id": "urn:ngm:class:benchmark-saturation",
+        "label": "Benchmark Saturation"
       },
       {
-        "id": "urn:ngm:class:expert-systems",
-        "label": "Expert System"
+        "id": "urn:ngm:class:goodhart-s-law",
+        "label": "Goodhart's Law"
       }
     ],
     "bridgesTo": [
@@ -591,12 +571,12 @@
         "label": "Statistical Testing"
       },
       {
-        "id": "urn:ngm:class:benchmarks",
-        "label": "Benchmarks"
+        "id": "urn:ngm:class:aime",
+        "label": "AIME"
       },
       {
-        "id": "urn:ngm:class:cross-validation",
-        "label": "Cross-Validation"
+        "id": "urn:ngm:class:arena-hard",
+        "label": "Arena-Hard"
       }
     ],
     "supports": [
@@ -640,7 +620,7 @@
       },
       {
         "id": "urn:ngm:class:iso-iec-22989-2022",
-        "label": "ISO IEC 22989 2022"
+        "label": "ISO-IEC 22989 2022"
       },
       {
         "id": "urn:ngm:class:mlcommons",
@@ -651,8 +631,8 @@
         "label": "NIST AI Risk Management Framework"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:alan-turing-institute",
@@ -683,12 +663,8 @@
         "label": "Data Drift"
       },
       {
-        "id": "urn:ngm:class:distributional-shift",
+        "id": "urn:ngm:class:distribution-shift",
         "label": "Distributional Shift"
-      },
-      {
-        "id": "urn:ngm:class:goodhart-s-law",
-        "label": "Goodhart's Law"
       },
       {
         "id": "urn:ngm:class:goodharts-law",
@@ -697,11 +673,19 @@
       {
         "id": "urn:ngm:class:model-evaluation-results",
         "label": "Model Evaluation Results"
+      },
+      {
+        "id": "urn:ngm:class:model-performance",
+        "label": "Model Performance"
       }
     ]
   },
   "wikilinks": [],
   "backlinks": [
+    {
+      "slug": "bertscore",
+      "label": "BERTScore"
+    },
     {
       "slug": "back-translation",
       "label": "Back-Translation"
@@ -709,6 +693,10 @@
     {
       "slug": "quality-estimation",
       "label": "Quality Estimation"
+    },
+    {
+      "slug": "rouge",
+      "label": "ROUGE"
     },
     {
       "slug": "real-time-translation",
@@ -723,5 +711,167 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://aclanthology.org/P02-1040/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/P07-2045/"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/P03-1021/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/W18-6319/"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://pypi.org/project/sacrebleu/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/E06-1032/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1409.3215"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1409.0473"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1706.03762"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/P16-1159/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/J18-3002/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/2020.acl-main.448/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1603.08023"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/2022.wmt-1.2/"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/W05-0909/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/2006.amta-papers.25/"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/W15-3049/"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1904.09675"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/2020.emnlp-main.213/"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/2020.acl-main.704/"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2104.14478"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/W04-1013/"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2009.10297"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1411.5726"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2207.04672"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://www2.statmt.org/wmt25/pdf/2025.wmt-1.65.pdf"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://www2.statmt.org/wmt25/pdf/2025.wmt-1.22.pdf"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/2025.wmt-1.24/"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2302.14520"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/2025.wmt-1.23.pdf"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/2026.wmt-main.48.pdf"
+    },
+    {
+      "id": "32",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/2026.wmt-main.37.pdf"
+    }
+  ]
 }

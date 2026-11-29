@@ -4,7 +4,7 @@ type: Class
 title: Bletchley Declaration
 resource: urn:ngm:class:bletchley-declaration
 domain: artificial-intelligence
-description: The Bletchley Declaration is a multilateral political agreement signed in November 2023 by 28 nations and the European Union at the inaugural AI Safety Summit at Bletchley Park, UK, establishing the first intergovernmental consensus on the risks of frontier AI models. Signatories committed to international cooperation on safety evaluation, information sharing among national AI safety institutes, a
+description: "The Bletchley Declaration is a non-binding political statement agreed on 1 November 2023 by 28 countries and the European Union at the UK-convened AI Safety Summit at Bletchley Park. It records a shared view that highly capable general-purpose \"frontier\" AI systems carry serious risks that are international in nature, and commits the signatories to build a common scientific understanding of those "
 maturity: emerging
 quality: 0.74
 is-a:
@@ -22,7 +22,6 @@ hasPart:
   - urn:ngm:class:national-governance-guidance
 requires:
   - urn:ngm:class:frontier-ai
-  - urn:ngm:class:foundation-model
   - urn:ngm:class:foundation-model
   - urn:ngm:class:multilateral-diplomacy
   - urn:ngm:class:ai-safety-research
@@ -51,7 +50,6 @@ implements:
   - urn:ngm:class:norm-setting
   - urn:ngm:class:summit-diplomacy
 contrastsWith:
-  - urn:ngm:class:eu-ai-act
   - urn:ngm:class:eu-ai-act
   - urn:ngm:class:binding-regulation
   - urn:ngm:class:treaty-obligation
@@ -91,7 +89,7 @@ relatedTo:
   - urn:ngm:class:dual-use-technology
   - urn:ngm:class:oecd-ai-principles
   - urn:ngm:class:unesco-recommendation-on-the-ethics-of-ai
-  - urn:ngm:class:g7-hiroshima-ai-process
+  - urn:ngm:class:hiroshima-ai-process
   - urn:ngm:class:seoul-ai-safety-summit
   - urn:ngm:class:paris-ai-action-summit
   - urn:ngm:class:aisi-frontier-ai-safety-framework
@@ -103,9 +101,9 @@ relatedTo:
   - urn:ngm:class:foundation-model
   - urn:ngm:class:gdpr
   - urn:ngm:class:ai-ethics
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:00:00Z"}
 ---
 
 # Bletchley Declaration
 
-The Bletchley Declaration is a multilateral political agreement signed in November 2023 by 28 nations and the European Union at the inaugural AI Safety Summit at Bletchley Park, UK, establishing the first intergovernmental consensus on the risks of frontier AI models. Signatories committed to international cooperation on safety evaluation, information sharing among national AI safety institutes, and the development of governance frameworks to address potentially catastrophic risks from highly capable foundation models. The declaration catalysed the formation of AI safety institutes in the UK, United States, and other signatory nations, and set the precedent for government-coordinated pre-deployment evaluations of frontier AI systems. It was followed by the Seoul AI Safety Summit in 2024, which extended commitments toward operational safety testing requirements for frontier model developers.
+The Bletchley Declaration is a non-binding political statement agreed on 1 November 2023 by 28 countries and the European Union at the UK-convened AI Safety Summit at Bletchley Park. It records a shared view that highly capable general-purpose "frontier" AI systems carry serious risks that are international in nature, and commits the signatories to build a common scientific understanding of those risks, develop risk-based national policies and keep cooperating through later summits.

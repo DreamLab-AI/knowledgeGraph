@@ -49,7 +49,7 @@ supports:
   - urn:ngm:class:failover
 standardizedBy:
   - urn:ngm:class:tier-classification-standard
-  - urn:ngm:class:iso-iec-27001
+  - urn:ngm:class:iso-27001
 partOf:
   - urn:ngm:class:cloud-computing
 relatedTo:
@@ -57,6 +57,8 @@ relatedTo:
   - urn:ngm:class:colocation-services
   - urn:ngm:class:content-delivery-network
   - urn:ngm:class:geographic-distribution
+  - urn:ngm:class:data-storage
+  - urn:ngm:class:computational-infrastructure
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

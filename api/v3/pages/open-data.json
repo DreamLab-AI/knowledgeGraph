@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Open Data is data that is freely available for anyone to access, use, modify, and share, subject at most to attribution and share-alike requirements. It is typically published in machine-readable formats with open licenses to maximize reuse, transparency, and interoperability across organizations. Open Data underpins public-sector transparency, research reproducibility, and decentralized web ecosystems built on user-controlled data stores.",
+  "definition": "Open Data is data that anyone is free to access, use, modify and share for any purpose, subject at most to conditions that preserve provenance and openness. To count as open it must be published under an open licence, be obtainable at no more than a reasonable reproduction cost, and be provided in a machine-readable, non-proprietary format.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:data-management",
@@ -103,6 +103,14 @@
       {
         "id": "urn:ngm:class:rdf",
         "label": "RDF"
+      },
+      {
+        "id": "urn:ngm:class:data-catalogue",
+        "label": "Data Catalogue"
+      },
+      {
+        "id": "urn:ngm:class:api",
+        "label": "API"
       }
     ],
     "supports": [
@@ -143,6 +151,18 @@
       {
         "id": "urn:ngm:class:climate-data-record",
         "label": "Climate Data Record"
+      },
+      {
+        "id": "urn:ngm:class:linked-open-data",
+        "label": "Linked Open Data"
+      },
+      {
+        "id": "urn:ngm:class:open-access",
+        "label": "Open Access"
+      },
+      {
+        "id": "urn:ngm:class:open-source",
+        "label": "Open Source"
       }
     ]
   },
@@ -272,8 +292,8 @@
         "label": "Distributed Collaboration"
       },
       {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
       }
     ],
     "contrastsWith": [
@@ -320,6 +340,12 @@
         "label": "Robotics"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:ai-infrastructure",
@@ -360,8 +386,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -414,13 +440,58 @@
       "label": "Dataset"
     },
     {
+      "slug": "proteomics",
+      "label": "Proteomics"
+    },
+    {
       "slug": "solid",
       "label": "Solid"
+    },
+    {
+      "slug": "world-bank",
+      "label": "World Bank"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "open-definition",
+      "rel": "standard",
+      "resource": "https://opendefinition.org/"
+    },
+    {
+      "id": "open-definition-wikipedia",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/The_Open_Definition"
+    },
+    {
+      "id": "okfn-what-is-open",
+      "rel": "reference",
+      "resource": "https://okfn.org/en/library/what-is-open/"
+    },
+    {
+      "id": "uk-parliament-ogl",
+      "rel": "reference",
+      "resource": "https://questions-statements.parliament.uk/written-questions/detail/2020-07-14/73792"
+    },
+    {
+      "id": "five-star-data",
+      "rel": "reference",
+      "resource": "https://5stardata.info/en/"
+    },
+    {
+      "id": "w3c-five-star",
+      "rel": "reference",
+      "resource": "https://www.w3.org/2013/Talks/1003_phila_5star/"
+    },
+    {
+      "id": "eu-directive-2019-1024",
+      "rel": "standard",
+      "resource": "https://www.legislation.gov.uk/eudr/2019/1024/article/14/data.html"
+    }
+  ]
 }

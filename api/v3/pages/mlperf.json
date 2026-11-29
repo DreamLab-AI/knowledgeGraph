@@ -4,7 +4,7 @@
   "slug": "mlperf",
   "public": true,
   "classIri": "urn:ngm:class:mlperf",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
@@ -28,8 +28,8 @@
   "relationships": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:training",
-        "label": "Training"
+        "id": "urn:ngm:class:model-training",
+        "label": "Model Training"
       },
       {
         "id": "urn:ngm:class:inference",
@@ -52,10 +52,6 @@
       {
         "id": "urn:ngm:class:benchmark-standard",
         "label": "Benchmark Standard"
-      },
-      {
-        "id": "urn:ngm:class:benchmarks",
-        "label": "Benchmark"
       },
       {
         "id": "urn:ngm:class:benchmarks",
@@ -202,7 +198,7 @@
         "label": "Profiling"
       },
       {
-        "id": "urn:ngm:class:testing",
+        "id": "urn:ngm:class:software-testing",
         "label": "Load Testing"
       },
       {
@@ -256,8 +252,8 @@
         "label": "API Gateway"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       }
     ],
     "dependsOn": [
@@ -348,7 +344,7 @@
         "label": "Reproducible Research"
       },
       {
-        "id": "urn:ngm:class:time-series-data",
+        "id": "urn:ngm:class:time-series",
         "label": "Time-Series Data"
       },
       {
@@ -472,16 +468,16 @@
         "label": "Flight Software"
       },
       {
+        "id": "urn:ngm:class:reliability",
+        "label": "Reliability"
+      },
+      {
         "id": "urn:ngm:class:cloud-infrastructure",
         "label": "Cloud Infrastructure"
       },
       {
         "id": "urn:ngm:class:distributed-system",
         "label": "Distributed System"
-      },
-      {
-        "id": "urn:ngm:class:domain-driven-design",
-        "label": "Domain-Driven Design"
       }
     ]
   },

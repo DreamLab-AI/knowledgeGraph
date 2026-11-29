@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: MLOps
 resource: urn:ngm:class:mlops
-domain: ai
+domain: artificial-intelligence
 description: MLOps (Machine Learning Operations) is the set of practices, tools, and cultural norms that operationalise machine learning models at production scale by applying DevOps and Site Reliability Engineering principles to the full ML lifecycle. It covers end-to-end automation of ML pipelines — data ingestion, feature engineering, model training, evaluation, deployment, serving, and continuous retrainin
 maturity: established
 quality: 0.74
@@ -48,7 +48,6 @@ uses:
   - urn:ngm:class:kubernetes
   - urn:ngm:class:container
   - urn:ngm:class:workflow-orchestration
-  - urn:ngm:class:ci-cd-automation
   - urn:ngm:class:ci-cd
   - urn:ngm:class:continuous-integration
   - urn:ngm:class:feature-store
@@ -56,7 +55,6 @@ supports:
   - urn:ngm:class:explainability
   - urn:ngm:class:ai-governance
   - urn:ngm:class:reproducibility
-  - urn:ngm:class:explainability
 partOf:
   - urn:ngm:class:ai-lifecycle
 relatedTo:

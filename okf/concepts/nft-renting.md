@@ -11,7 +11,6 @@ is-a:
   - urn:ngm:class:sc-platform-and-environment
 hasPart:
   - urn:ngm:class:smart-contract
-  - urn:ngm:class:smart-contract
   - urn:ngm:class:time-lock-mechanism
   - urn:ngm:class:usage-rights-token
   - urn:ngm:class:rental-agreement-terms
@@ -20,7 +19,6 @@ requires:
   - urn:ngm:class:smart-contract-execution
   - urn:ngm:class:digital-wallet
   - urn:ngm:class:payment-system
-  - urn:ngm:class:nft-ownership-proof
 enables:
   - urn:ngm:class:collateral-management
   - urn:ngm:class:temporary-asset-access

@@ -12,7 +12,7 @@ is-a:
 enables:
   - urn:ngm:class:ai-safety
   - urn:ngm:class:ai-governance
-  - urn:ngm:class:ai-fairness
+  - urn:ngm:class:fairness
 uses:
   - urn:ngm:class:reward-function
   - urn:ngm:class:preference-learning

@@ -4,7 +4,7 @@ type: Class
 title: Hyperledger Iroha
 resource: urn:ngm:class:hyperledger-iroha
 domain: blockchain
-description: Hyperledger Iroha is a general-purpose permissioned Byzantine-fault-tolerant Distributed Ledger framework originally designed by Soramitsu (Tokyo, Japan) in collaboration with Hitachi, NTT Data and Colu, contributed to the Hyperledger Foundation (now Linux Foundation Decentralised Trust) ...
+description: Hyperledger Iroha is an open-source permissioned distributed ledger framework, created by the Japanese company Soramitsu and now hosted by LF Decentralized Trust. It offers a built-in domain model of accounts, assets, roles and permissions, executed deterministically by a small set of validating peers. It exists in two incompatible generations, a C++ original and a Rust rewrite, and underpins Camb
 maturity: established
 quality: 0.52
 is-a:
@@ -12,7 +12,7 @@ is-a:
   - urn:ngm:class:blockchain
   - urn:ngm:class:permissioned-blockchain
   - urn:ngm:class:distributed-ledger
-  - urn:ngm:class:byzantine-fault-tolerant-system
+  - urn:ngm:class:byzantine-fault-tolerance
   - urn:ngm:class:hyperledger-foundation
   - urn:ngm:class:enterprise-blockchain-framework
 hasPart:
@@ -31,19 +31,13 @@ requires:
   - urn:ngm:class:validator-set
   - urn:ngm:class:rust-systems-programming-language
   - urn:ngm:class:public-key-infrastructure
-  - urn:ngm:class:ed25519
   - urn:ngm:class:blake2b-hashing
-  - urn:ngm:class:g-rpc
-  - urn:ngm:class:rust-systems-programming-language
-  - urn:ngm:class:validator-set
 enables:
   - urn:ngm:class:asset-tokenisation
   - urn:ngm:class:cross-border-payments
   - urn:ngm:class:payment-system
   - urn:ngm:class:central-bank-digital-currency
   - urn:ngm:class:digital-identity
-  - urn:ngm:class:payment-system
-  - urn:ngm:class:cross-border-payments
   - urn:ngm:class:permissioned-smart-contracts
   - urn:ngm:class:atomic-multi-asset-transfer
 dependsOn:
@@ -59,7 +53,6 @@ implements:
   - urn:ngm:class:sumeragi-bft
   - urn:ngm:class:yet-another-consensus
   - urn:ngm:class:command-query-separation
-  - urn:ngm:class:multi-party-transactions
   - urn:ngm:class:atomic-batch-transactions
   - urn:ngm:class:webassembly-smart-contracts
 contrastsWith:
@@ -82,7 +75,6 @@ uses:
   - urn:ngm:class:blake2b
   - urn:ngm:class:protocol-buffer
   - urn:ngm:class:tokio
-  - urn:ngm:class:polkadot
 supports:
   - urn:ngm:class:bakong
   - urn:ngm:class:bokolo-cash
@@ -97,8 +89,6 @@ standardizedBy:
   - urn:ngm:class:iso-22739
   - urn:ngm:class:linux-foundation
   - urn:ngm:class:web-assembly
-  - urn:ngm:class:linux-foundation
-  - urn:ngm:class:web-assembly
   - urn:ngm:class:bsi-pas-19668
   - urn:ngm:class:hyperledger-tsc
 relatedTo:
@@ -110,10 +100,9 @@ relatedTo:
   - urn:ngm:class:tendermint
   - urn:ngm:class:hyperledger-indy
   - urn:ngm:class:hyperledger-sawtooth
-  - urn:ngm:class:mbridge
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:59:51Z"}
 ---
 
 # Hyperledger Iroha
 
-Hyperledger Iroha is a general-purpose permissioned Byzantine-fault-tolerant Distributed Ledger framework originally designed by Soramitsu (Tokyo, Japan) in collaboration with Hitachi, NTT Data and Colu, contributed to the Hyperledger Foundation (now Linux Foundation Decentralised Trust) ...
+Hyperledger Iroha is an open-source permissioned distributed ledger framework, created by the Japanese company Soramitsu and now hosted by LF Decentralized Trust. It offers a built-in domain model of accounts, assets, roles and permissions, executed deterministically by a small set of validating peers. It exists in two incompatible generations, a C++ original and a Rust rewrite, and underpins Cambodia's Bakong national payment system and several central bank digital currency pilots.

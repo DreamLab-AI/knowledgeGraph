@@ -243,7 +243,7 @@
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:model-parameters",
+        "id": "urn:ngm:class:parameter",
         "label": "Learnable Parameters"
       }
     ],
@@ -255,12 +255,6 @@
       {
         "id": "urn:ngm:class:vision-transformer",
         "label": "Vision Transformer"
-      }
-    ],
-    "partOf": [
-      {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
       }
     ],
     "relatedTo": [
@@ -301,8 +295,8 @@
   "wikilinks": [],
   "backlinks": [
     {
-      "slug": "attention",
-      "label": "Attention"
+      "slug": "attention-mechanism",
+      "label": "Attention Mechanism"
     }
   ],
   "reviewBinding": {

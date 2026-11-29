@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "NFT Minting is the on-chain or deferred off-chain process by which a unique, indivisible, and cryptographically authenticated digital token\u2014a non-fungible token\u2014is created and permanently recorded on a distributed ledger, establishing irrevocable provenance, ownership, and transferability for a l...",
+  "definition": "NFT minting is the process of creating a non-fungible token on a blockchain: a smart contract records a unique token identifier, assigns it to an owner's address and links it to metadata describing the asset. The token passes from non-existence to existence in the ledger's state, either immediately or, with lazy minting, when a buyer redeems a signed voucher. Minting underlies digital collectibles, in-game items, credentials and tokenised claims.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:bc-token-and-asset",
@@ -78,14 +78,6 @@
       {
         "id": "urn:ngm:class:smart-contract",
         "label": "Smart Contract"
-      },
-      {
-        "id": "urn:ngm:class:erc1155-standard",
-        "label": "ERC-1155 Standard"
-      },
-      {
-        "id": "urn:ngm:class:creator-royalty",
-        "label": "Creator Royalty"
       },
       {
         "id": "urn:ngm:class:token-uri",
@@ -162,10 +154,6 @@
       {
         "id": "urn:ngm:class:soulbound-tokens",
         "label": "Soulbound Token"
-      },
-      {
-        "id": "urn:ngm:class:blockchain-gaming",
-        "label": "Gaming Asset Ownership"
       }
     ],
     "dependsOn": [
@@ -174,16 +162,16 @@
         "label": "Ethereum"
       },
       {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       },
       {
         "id": "urn:ngm:class:ipfs",
         "label": "IPFS"
       },
       {
-        "id": "urn:ngm:class:gas-mechanism",
-        "label": "Gas Mechanism"
+        "id": "urn:ngm:class:gas",
+        "label": "Gas"
       },
       {
         "id": "urn:ngm:class:eip-1559",
@@ -216,20 +204,8 @@
         "label": "ERC-721"
       },
       {
-        "id": "urn:ngm:class:erc1155-standard",
-        "label": "ERC-1155 Standard"
-      },
-      {
-        "id": "urn:ngm:class:eip-2981",
-        "label": "EIP-2981 Royalty Standard"
-      },
-      {
         "id": "urn:ngm:class:eip-5192-locking-standard",
         "label": "EIP-5192 Locking Standard"
-      },
-      {
-        "id": "urn:ngm:class:eip-712",
-        "label": "EIP-712 Typed Signing"
       },
       {
         "id": "urn:ngm:class:lazy-minting",
@@ -242,8 +218,8 @@
     ],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:erc20-token",
-        "label": "ERC-20 Token"
+        "id": "urn:ngm:class:erc-20",
+        "label": "ERC-20"
       },
       {
         "id": "urn:ngm:class:fungible-token",
@@ -291,10 +267,6 @@
       {
         "id": "urn:ngm:class:merkle-tree",
         "label": "Merkle Tree"
-      },
-      {
-        "id": "urn:ngm:class:eip-712",
-        "label": "EIP-712 Signatures"
       }
     ],
     "supports": [
@@ -317,10 +289,6 @@
       {
         "id": "urn:ngm:class:digital-art-market",
         "label": "Digital Art Market"
-      },
-      {
-        "id": "urn:ngm:class:blockchain-gaming",
-        "label": "Gaming NFTs"
       },
       {
         "id": "urn:ngm:class:music-nfts",
@@ -392,12 +360,8 @@
         "label": "NFT Marketplace"
       },
       {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
-      },
-      {
-        "id": "urn:ngm:class:blockchain-gaming",
-        "label": "Gaming Assets"
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       }
     ]
   },
@@ -506,6 +470,10 @@
         "label": "Vocabulary"
       },
       {
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
+      },
+      {
         "id": "urn:ngm:class:cryptographic-hash-function",
         "label": "Cryptographic Hash Function"
       },
@@ -514,12 +482,8 @@
         "label": "Distributed Consensus"
       },
       {
-        "id": "urn:ngm:class:peer-to-peer-network",
-        "label": "Peer-to-Peer Network"
-      },
-      {
-        "id": "urn:ngm:class:computational-infrastructure",
-        "label": "Computational Infrastructure"
+        "id": "urn:ngm:class:immutability",
+        "label": "Immutability"
       }
     ],
     "enables": [
@@ -552,8 +516,8 @@
         "label": "Transformer Architecture"
       },
       {
-        "id": "urn:ngm:class:cryptocurrency",
-        "label": "Cryptocurrency"
+        "id": "urn:ngm:class:blockchain-provenance",
+        "label": "Blockchain Provenance"
       }
     ],
     "dependsOn": [
@@ -604,8 +568,8 @@
         "label": "Recurrent Neural Network"
       },
       {
-        "id": "urn:ngm:class:transformers",
-        "label": "Transformers"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       }
     ],
     "contrastsWith": [
@@ -616,6 +580,10 @@
       {
         "id": "urn:ngm:class:word-level-tokenisation",
         "label": "Word-Level Tokenisation"
+      },
+      {
+        "id": "urn:ngm:class:traditional-financial-system",
+        "label": "Traditional Financial System"
       },
       {
         "id": "urn:ngm:class:symbolic-ai",
@@ -644,24 +612,24 @@
         "label": "Computational Linguistics"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:ai-energy-optimisation",
         "label": "AI Energy Optimisation"
       },
       {
+        "id": "urn:ngm:class:digital-identity",
+        "label": "Digital Identity"
+      },
+      {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:telecollaboration",
-        "label": "Telecollaboration"
-      },
-      {
-        "id": "urn:ngm:class:network-infrastructure",
-        "label": "Network Infrastructure"
+        "id": "urn:ngm:class:federated-learning",
+        "label": "Federated Learning"
       }
     ],
     "uses": [
@@ -690,12 +658,12 @@
         "label": "Neural Network"
       },
       {
-        "id": "urn:ngm:class:communication-protocol",
-        "label": "Communication Protocol"
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
       },
       {
-        "id": "urn:ngm:class:network-protocol",
-        "label": "Network Protocol"
+        "id": "urn:ngm:class:cryptographic-hash",
+        "label": "Cryptographic Hash"
       }
     ],
     "supports": [
@@ -728,14 +696,16 @@
         "label": "Project Management"
       }
     ],
+    "standardizedBy": [
+      {
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
+      }
+    ],
     "partOf": [
       {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
-      },
-      {
-        "id": "urn:ngm:class:blockchain-domain",
-        "label": "Blockchain Domain"
       },
       {
         "id": "urn:ngm:class:natural-language-processing",
@@ -760,6 +730,10 @@
       {
         "id": "urn:ngm:class:telecommunications-infrastructure",
         "label": "Telecommunications Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:deep-learning",
+        "label": "Deep Learning System"
       }
     ],
     "relatedTo": [
@@ -792,8 +766,8 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
+        "id": "urn:ngm:class:neural-network",
+        "label": "Neural Network"
       }
     ]
   },
@@ -943,8 +917,8 @@
       "label": "Gas Fee"
     },
     {
-      "slug": "gas-mechanism",
-      "label": "Gas Mechanism"
+      "slug": "gas",
+      "label": "Gas"
     },
     {
       "slug": "ipfs",
@@ -1133,5 +1107,182 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://eips.ethereum.org/EIPS/eip-721"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://eips.ethereum.org/EIPS/eip-1155"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://eips.ethereum.org/EIPS/eip-1559"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://docs.openzeppelin.com/contracts/5.x/erc721"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://docs.opensea.io/docs/metadata-standards"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://docs.ipfs.tech/concepts/content-addressing/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://docs.arweave.org/"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://eips.ethereum.org/EIPS/eip-2309"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://github.com/chiru-labs/ERC721A"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://docs.openzeppelin.com/contracts/5.x/api/utils"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://eips.ethereum.org/EIPS/eip-2981"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://eips.ethereum.org/EIPS/eip-5192"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://ssrn.com/abstract=4105763"
+    },
+    {
+      "id": "14",
+      "rel": "standard",
+      "resource": "https://eips.ethereum.org/EIPS/eip-4907"
+    },
+    {
+      "id": "15",
+      "rel": "standard",
+      "resource": "https://eips.ethereum.org/EIPS/eip-6551"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://github.com/limitbreakinc/creator-token-standards"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://docs.openzeppelin.com/contracts/5.x/access-control"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://hardhat.org/docs"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://book.getfoundry.sh/"
+    },
+    {
+      "id": "20",
+      "rel": "standard",
+      "resource": "https://eips.ethereum.org/EIPS/eip-712"
+    },
+    {
+      "id": "21",
+      "rel": "standard",
+      "resource": "https://eips.ethereum.org/EIPS/eip-4844"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://ethereum.org/roadmap/fusaka/"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://docs.ordinals.com"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://docs.ordinals.com/runes.html"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1038/s41598-021-00053-8"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2105.07447"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://coinpaprika.com/education/best-nft-marketplaces-2026"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://greyarealabs.co/2026/11/04/are-nfts-dead/"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1093/jiplp/jpab149"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://www.repository.law.indiana.edu/ilj/vol97/iss4/2"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://itsartlaw.org/case-review/case-review-hermes-v-rothschild/"
+    },
+    {
+      "id": "32",
+      "rel": "reference",
+      "resource": "https://www.reuters.com/legal/litigation/metabirkins-nft-creator-hermes-square-off-us-trademark-appeal-2024-10-23/"
+    },
+    {
+      "id": "33",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2023/1114/oj"
+    },
+    {
+      "id": "34",
+      "rel": "reference",
+      "resource": "https://www.esma.europa.eu/sites/default/files/2025-03/ESMA75453128700-1323_Guidelines_on_the_conditions_and_criteria_for_the_qualification_of_CAs_as_FIs.pdf"
+    },
+    {
+      "id": "35",
+      "rel": "reference",
+      "resource": "https://ethereum.org/en/energy-consumption/"
+    }
+  ]
 }

@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Visual Representation
 resource: urn:ngm:class:visual-representation
-domain: ai
+domain: artificial-intelligence
 description: A visual representation is a learned encoding of image or video content into a feature vector or embedding that captures semantic and structural properties useful for downstream tasks. Such representations, produced by convolutional or transformer-based encoders, support classification, retrieval, detection, and multimodal alignment. The quality of a visual representation determines transferabilit
 maturity: established
 quality: 0.72

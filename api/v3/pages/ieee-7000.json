@@ -41,8 +41,8 @@
         "label": "Ethical Risk Assessment"
       },
       {
-        "id": "urn:ngm:class:risk-assessment",
-        "label": "Ethical Risk Assessment"
+        "id": "urn:ngm:class:ieee",
+        "label": "IEEE"
       }
     ],
     "enables": [
@@ -124,12 +124,7 @@
         "label": "IEEE"
       }
     ],
-    "partOf": [
-      {
-        "id": "urn:ngm:class:ieee-7000",
-        "label": "IEEE 7000 Series"
-      }
-    ],
+    "partOf": [],
     "relatedTo": [
       {
         "id": "urn:ngm:class:iso-iec-42001",
@@ -138,14 +133,6 @@
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
         "label": "NIST AI Risk Management Framework"
-      },
-      {
-        "id": "urn:ngm:class:eu-ai-act",
-        "label": "EU AI Act"
-      },
-      {
-        "id": "urn:ngm:class:ieee",
-        "label": "IEEE Ethically Aligned Design"
       },
       {
         "id": "urn:ngm:class:eu-ai-act",
@@ -217,12 +204,20 @@
   "inheritedRelations": {
     "hasPart": [
       {
+        "id": "urn:ngm:class:gl-tf",
+        "label": "glTF"
+      },
+      {
         "id": "urn:ngm:class:standards-conformance",
         "label": "Conformance Clause"
       },
       {
         "id": "urn:ngm:class:test-method",
         "label": "Test Method"
+      },
+      {
+        "id": "urn:ngm:class:web-xr",
+        "label": "WebXR"
       },
       {
         "id": "urn:ngm:class:ai-regulation",
@@ -239,14 +234,6 @@
       {
         "id": "urn:ngm:class:gdpr-compliance",
         "label": "GDPR Compliance"
-      },
-      {
-        "id": "urn:ngm:class:intellectual-property-rights-framework",
-        "label": "Intellectual Property Rights Framework"
-      },
-      {
-        "id": "urn:ngm:class:legal-framework",
-        "label": "Legal Framework"
       }
     ],
     "requires": [
@@ -257,6 +244,14 @@
       {
         "id": "urn:ngm:class:governance-framework",
         "label": "Governance Framework"
+      },
+      {
+        "id": "urn:ngm:class:reference-implementation",
+        "label": "Reference Implementation"
+      },
+      {
+        "id": "urn:ngm:class:standards-conformance-testing",
+        "label": "Conformance Testing"
       },
       {
         "id": "urn:ngm:class:data-centre",
@@ -273,20 +268,16 @@
       {
         "id": "urn:ngm:class:computational-infrastructure",
         "label": "Computational Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:neural-network",
-        "label": "Neural Network"
-      },
-      {
-        "id": "urn:ngm:class:training-data",
-        "label": "Training Data"
       }
     ],
     "enables": [
       {
         "id": "urn:ngm:class:compliance",
         "label": "Compliance"
+      },
+      {
+        "id": "urn:ngm:class:cross-platform-interoperability",
+        "label": "Cross-Platform Interoperability"
       },
       {
         "id": "urn:ngm:class:interoperability",
@@ -297,6 +288,10 @@
         "label": "Market Access"
       },
       {
+        "id": "urn:ngm:class:protocol-compatibility",
+        "label": "Protocol Compatibility"
+      },
+      {
         "id": "urn:ngm:class:quality-assurance",
         "label": "Quality Assurance"
       },
@@ -305,16 +300,8 @@
         "label": "Safety"
       },
       {
-        "id": "urn:ngm:class:compliance-verification",
-        "label": "Compliance Verification"
-      },
-      {
-        "id": "urn:ngm:class:privacy-framework",
-        "label": "Privacy Framework"
-      },
-      {
-        "id": "urn:ngm:class:artificial-intelligence",
-        "label": "Artificial Intelligence"
+        "id": "urn:ngm:class:vendor-neutrality",
+        "label": "Vendor Neutrality"
       }
     ],
     "dependsOn": [
@@ -329,8 +316,8 @@
     ],
     "implements": [
       {
-        "id": "urn:ngm:class:best-practices",
-        "label": "Best Practices"
+        "id": "urn:ngm:class:best-practice",
+        "label": "Best Practice"
       },
       {
         "id": "urn:ngm:class:specification",
@@ -347,8 +334,16 @@
         "label": "De Facto Standard"
       },
       {
+        "id": "urn:ngm:class:proprietary-protocol",
+        "label": "Proprietary Protocol"
+      },
+      {
         "id": "urn:ngm:class:proprietary-specification",
         "label": "Proprietary Specification"
+      },
+      {
+        "id": "urn:ngm:class:vendor-lock-in",
+        "label": "Vendor Lock-In"
       },
       {
         "id": "urn:ngm:class:application-layer",
@@ -373,16 +368,20 @@
         "label": "Data Format"
       },
       {
+        "id": "urn:ngm:class:governance",
+        "label": "Governance"
+      },
+      {
         "id": "urn:ngm:class:security-protocol",
         "label": "Security Protocol"
       },
       {
-        "id": "urn:ngm:class:data",
-        "label": "Data"
+        "id": "urn:ngm:class:security-standards",
+        "label": "Security Standard"
       },
       {
-        "id": "urn:ngm:class:governance",
-        "label": "Governance"
+        "id": "urn:ngm:class:data",
+        "label": "Data"
       },
       {
         "id": "urn:ngm:class:blockchain",
@@ -391,13 +390,13 @@
       {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
-      },
-      {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
       }
     ],
     "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      },
       {
         "id": "urn:ngm:class:markdown",
         "label": "Markdown"
@@ -447,12 +446,28 @@
     ],
     "standardizedBy": [
       {
+        "id": "urn:ngm:class:3-d-asset-standard",
+        "label": "3D Asset Standard"
+      },
+      {
+        "id": "urn:ngm:class:ieee-standards-association",
+        "label": "IEEE Standards Association"
+      },
+      {
         "id": "urn:ngm:class:ietf",
         "label": "IETF"
       },
       {
+        "id": "urn:ngm:class:interoperability-standard",
+        "label": "Interoperability Standard"
+      },
+      {
         "id": "urn:ngm:class:iso",
         "label": "ISO"
+      },
+      {
+        "id": "urn:ngm:class:khronos-group",
+        "label": "Khronos Group"
       },
       {
         "id": "urn:ngm:class:world-wide-web-consortium",
@@ -461,31 +476,23 @@
       {
         "id": "urn:ngm:class:iso-iec",
         "label": "ISO/IEC"
-      },
-      {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
-      },
-      {
-        "id": "urn:ngm:class:standards",
-        "label": "Standards"
-      },
-      {
-        "id": "urn:ngm:class:data-governance",
-        "label": "Data Governance"
-      },
-      {
-        "id": "urn:ngm:class:dama-dmbok",
-        "label": "DAMA DMBOK"
       }
     ],
     "partOf": [
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
+      {
+        "id": "urn:ngm:class:3-d-file-format",
+        "label": "3D File Format"
+      },
+      {
+        "id": "urn:ngm:class:metaverse-standards-forum",
+        "label": "Metaverse Standards Forum"
+      },
       {
         "id": "urn:ngm:class:open-standard",
         "label": "Open Standard"
@@ -495,28 +502,20 @@
         "label": "Protocol"
       },
       {
+        "id": "urn:ngm:class:sc-standards-and-interop",
+        "label": "Standards and Interoperability"
+      },
+      {
+        "id": "urn:ngm:class:standards",
+        "label": "Standards"
+      },
+      {
+        "id": "urn:ngm:class:universal-scene-description",
+        "label": "Universal Scene Description"
+      },
+      {
         "id": "urn:ngm:class:compliance-monitoring",
         "label": "Compliance Monitoring"
-      },
-      {
-        "id": "urn:ngm:class:data-governance",
-        "label": "Data Governance"
-      },
-      {
-        "id": "urn:ngm:class:software-engineering",
-        "label": "Software Engineering"
-      },
-      {
-        "id": "urn:ngm:class:standardisation",
-        "label": "Standardisation"
-      },
-      {
-        "id": "urn:ngm:class:devops",
-        "label": "DevOps"
-      },
-      {
-        "id": "urn:ngm:class:edge-computing",
-        "label": "Edge Computing"
       }
     ]
   },
@@ -544,8 +543,16 @@
       "label": "Accountability (OECD)"
     },
     {
+      "slug": "accountable-party",
+      "label": "Accountable Party"
+    },
+    {
       "slug": "digital-ethics",
       "label": "Digital Ethics"
+    },
+    {
+      "slug": "regulatory-compliance",
+      "label": "Regulatory Compliance"
     }
   ],
   "reviewBinding": {

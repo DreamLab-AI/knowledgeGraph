@@ -58,7 +58,7 @@
     ],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:ocsp",
+        "id": "urn:ngm:class:online-certificate-status-protocol",
         "label": "OCSP"
       }
     ],
@@ -88,10 +88,6 @@
     "partOf": [
       {
         "id": "urn:ngm:class:cryptographic-infrastructure",
-        "label": "Public Key Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:public-key-infrastructure",
         "label": "Public Key Infrastructure"
       }
     ],
@@ -261,8 +257,8 @@
         "label": "Decentralised Identifier"
       },
       {
-        "id": "urn:ngm:class:digital-signatures",
-        "label": "Digital Signatures"
+        "id": "urn:ngm:class:digital-signature",
+        "label": "Digital Signature"
       },
       {
         "id": "urn:ngm:class:key-management",
@@ -335,12 +331,12 @@
         "label": "Blockchain"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       },
       {
         "id": "urn:ngm:class:smart-contract",
@@ -389,8 +385,8 @@
         "label": "Cryptographic Verification"
       },
       {
-        "id": "urn:ngm:class:decentralized-identity-did",
-        "label": "Decentralized Identity (DID)"
+        "id": "urn:ngm:class:decentralised-identity",
+        "label": "Decentralised Identity"
       },
       {
         "id": "urn:ngm:class:zero-knowledge-proof",
@@ -445,8 +441,8 @@
         "label": "X.509 Certificate"
       },
       {
-        "id": "urn:ngm:class:iso-iec-27001",
-        "label": "ISO/IEC 27001"
+        "id": "urn:ngm:class:iso-27001",
+        "label": "ISO 27001"
       },
       {
         "id": "urn:ngm:class:nist-sp-800-53",
@@ -461,8 +457,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [

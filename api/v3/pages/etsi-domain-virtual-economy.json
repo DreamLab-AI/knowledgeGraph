@@ -36,8 +36,8 @@
         "label": "Creator Economy"
       },
       {
-        "id": "urn:ngm:class:non-fungible-token-nft",
-        "label": "Non-Fungible Token (NFT)"
+        "id": "urn:ngm:class:nft",
+        "label": "NFT"
       },
       {
         "id": "urn:ngm:class:smart-contract",
@@ -195,8 +195,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       }
     ],
     "contrastsWith": [
@@ -342,10 +342,6 @@
       "label": "CarbonCreditToken"
     },
     {
-      "slug": "carbon-credit-token",
-      "label": "Carbon Credit Token"
-    },
-    {
       "slug": "central-bank-digital-currency",
       "label": "CentralBankDigitalCurrency"
     },
@@ -358,28 +354,12 @@
       "label": "CreatorEconomy"
     },
     {
-      "slug": "creator-economy",
-      "label": "Creator Economy"
-    },
-    {
       "slug": "creator-royalty-token",
       "label": "CreatorRoyaltyToken"
     },
     {
-      "slug": "creator-royalty-token",
-      "label": "Creator Royalty Token"
-    },
-    {
       "slug": "crypto-token",
       "label": "CryptoToken"
-    },
-    {
-      "slug": "crypto-token",
-      "label": "Crypto Token"
-    },
-    {
-      "slug": "cryptocurrency",
-      "label": "Cryptocurrency"
     },
     {
       "slug": "cryptocurrency",
@@ -390,24 +370,16 @@
       "label": "DecentralizedExchange"
     },
     {
-      "slug": "decentralized-exchange-dex",
-      "label": "Decentralized Exchange (DEX)"
+      "slug": "decentralised-exchange",
+      "label": "Decentralised Exchange"
     },
     {
       "slug": "digital-asset",
       "label": "DigitalAsset"
     },
     {
-      "slug": "digital-asset",
-      "label": "Digital Asset"
-    },
-    {
       "slug": "digital-goods",
       "label": "DigitalGoods"
-    },
-    {
-      "slug": "digital-goods",
-      "label": "Digital Goods"
     },
     {
       "slug": "digital-goods-registry",
@@ -460,10 +432,6 @@
     {
       "slug": "nft-wrapping",
       "label": "NFT Wrapping"
-    },
-    {
-      "slug": "non-fungible-token-nft",
-      "label": "Non-Fungible Token (NFT)"
     },
     {
       "slug": "play-to-earn-p2-e",

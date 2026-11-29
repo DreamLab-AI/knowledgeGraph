@@ -8,12 +8,10 @@ description: The International Electrotechnical Commission (IEC) is the leading 
 maturity: mature
 quality: 0.62
 is-a:
-  - urn:ngm:class:standards-organization
+  - urn:ngm:class:standards-body
 enables:
   - urn:ngm:class:interoperability
   - urn:ngm:class:compliance
-contrastsWith:
-  - urn:ngm:class:standards-body
 bridgesTo:
   - urn:ngm:class:iso
 supports:
@@ -21,10 +19,9 @@ supports:
   - urn:ngm:class:compliance
   - urn:ngm:class:safety-standard
 standardizedBy:
-  - urn:ngm:class:standards-organization
+  - urn:ngm:class:standards-body
 relatedTo:
   - urn:ngm:class:iso
-  - urn:ngm:class:standards-body
   - urn:ngm:class:safety-standard
   - urn:ngm:class:robot-safety
   - urn:ngm:class:interoperability

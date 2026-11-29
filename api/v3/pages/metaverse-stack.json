@@ -30,23 +30,104 @@
   "qualityScore": 0.5,
   "maturity": "draft",
   "relationships": {
-    "hasPart": [],
-    "requires": [],
+    "hasPart": [
+      {
+        "id": "urn:ngm:class:application-layer",
+        "label": "Application Layer"
+      },
+      {
+        "id": "urn:ngm:class:compute-layer",
+        "label": "Compute Layer"
+      },
+      {
+        "id": "urn:ngm:class:data-layer",
+        "label": "Data Layer"
+      },
+      {
+        "id": "urn:ngm:class:network-layer",
+        "label": "Network Layer"
+      },
+      {
+        "id": "urn:ngm:class:physical-layer",
+        "label": "Physical Layer"
+      },
+      {
+        "id": "urn:ngm:class:interface-specifications",
+        "label": "Interface Specifications"
+      },
+      {
+        "id": "urn:ngm:class:component-definitions",
+        "label": "Component Definitions"
+      }
+    ],
+    "requires": [
+      {
+        "id": "urn:ngm:class:interoperability-protocol",
+        "label": "Interoperability Protocol"
+      },
+      {
+        "id": "urn:ngm:class:interface-standards",
+        "label": "Interface Standards"
+      },
+      {
+        "id": "urn:ngm:class:layering-principles",
+        "label": "Layering Principles"
+      }
+    ],
     "enables": [
       {
         "id": "urn:ngm:class:virtual-world-operation",
         "label": "Virtual World Operation"
+      },
+      {
+        "id": "urn:ngm:class:scalable-architecture",
+        "label": "Scalable Architecture"
+      },
+      {
+        "id": "urn:ngm:class:interoperability",
+        "label": "Interoperability"
+      },
+      {
+        "id": "urn:ngm:class:component-reusability",
+        "label": "Component Reusability"
+      },
+      {
+        "id": "urn:ngm:class:multi-vendor-integration",
+        "label": "Multi-vendor Integration"
       }
     ],
-    "dependsOn": [],
+    "dependsOn": [
+      {
+        "id": "urn:ngm:class:ieee-p2048-1",
+        "label": "IEEE P2048-1"
+      },
+      {
+        "id": "urn:ngm:class:etsi-eni-008",
+        "label": "ETSI ENI 008"
+      },
+      {
+        "id": "urn:ngm:class:osi-model",
+        "label": "OSI Model"
+      }
+    ],
     "implements": [],
     "contrastsWith": [],
     "bridgesTo": [],
     "uses": [],
     "supports": [],
     "standardizedBy": [],
-    "partOf": [],
-    "relatedTo": []
+    "partOf": [
+      {
+        "id": "urn:ngm:class:reference-architecture",
+        "label": "Reference Architecture"
+      }
+    ],
+    "relatedTo": [
+      {
+        "id": "urn:ngm:class:metaverse-architecture",
+        "label": "Metaverse Architecture"
+      }
+    ]
   },
   "inferredSuperClasses": [
     {
@@ -169,8 +250,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       }
     ],
     "dependsOn": [
@@ -328,6 +409,86 @@
     {
       "slug": "technology-stack",
       "label": "Technology Stack"
+    },
+    {
+      "slug": "component-definitions",
+      "label": "Component Definitions"
+    },
+    {
+      "slug": "component-reusability",
+      "label": "Component Reusability"
+    },
+    {
+      "slug": "etsi-eni-008",
+      "label": "ETSI ENI 008"
+    },
+    {
+      "slug": "ieee-p2048-1",
+      "label": "IEEE P2048-1"
+    },
+    {
+      "slug": "ieee-p2048-1-architecture-overview",
+      "label": "IEEE P2048-1 (Architecture Overview)"
+    },
+    {
+      "slug": "interface-specifications",
+      "label": "Interface Specifications"
+    },
+    {
+      "slug": "interoperability-protocols",
+      "label": "Interoperability Protocols"
+    },
+    {
+      "slug": "layering-principles",
+      "label": "Layering Principles"
+    },
+    {
+      "slug": "multi-vendor-integration",
+      "label": "Multi-vendor Integration"
+    },
+    {
+      "slug": "osi-model",
+      "label": "OSI Model"
+    },
+    {
+      "slug": "application-layer",
+      "label": "Application Layer"
+    },
+    {
+      "slug": "compute-layer",
+      "label": "Compute Layer"
+    },
+    {
+      "slug": "data-layer",
+      "label": "Data Layer"
+    },
+    {
+      "slug": "infrastructure",
+      "label": "InfrastructureDomain"
+    },
+    {
+      "slug": "interface-standards",
+      "label": "Interface Standards"
+    },
+    {
+      "slug": "network-layer",
+      "label": "Network Layer"
+    },
+    {
+      "slug": "physical-layer",
+      "label": "Physical Layer"
+    },
+    {
+      "slug": "reference-architecture",
+      "label": "Reference Architecture"
+    },
+    {
+      "slug": "scalable-architecture",
+      "label": "Scalable Architecture"
+    },
+    {
+      "slug": "interoperability",
+      "label": "Interoperability"
     }
   ],
   "backlinks": [
@@ -342,6 +503,10 @@
     {
       "slug": "data-storage-layer",
       "label": "Data Storage Layer"
+    },
+    {
+      "slug": "etsi-domain-infrastructure",
+      "label": "ETSI_Domain_Infrastructure"
     }
   ],
   "reviewBinding": {

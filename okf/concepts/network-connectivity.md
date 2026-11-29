@@ -4,7 +4,7 @@ type: Class
 title: Network Connectivity
 resource: urn:ngm:class:network-connectivity
 domain: infrastructure
-description: Network Connectivity is the capability of computing nodes, devices, or systems to establish, maintain, and exchange data across communication links spanning local area networks, wide area networks, and heterogeneous internet topologies. It encompasses the physical transmission medium (copper, fibre, radio), link-layer and network-layer addressing, routing protocols that guide packets across autono
+description: "Network connectivity is the ability of computing nodes and devices to establish and maintain communication links and exchange data across local, wide-area and internetwork paths. It rests on layered mechanisms: physical transmission over copper, fibre or radio; link-layer framing; network-layer addressing and routing; and transport protocols that supply reliability, ordering and congestion control"
 maturity: mature
 quality: 0.72
 is-a:
@@ -22,12 +22,11 @@ enables:
   - urn:ngm:class:peer-to-peer-network
   - urn:ngm:class:edge-computing
   - urn:ngm:class:cloud-computing
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:real-time-communication
 dependsOn:
   - urn:ngm:class:bandwidth
   - urn:ngm:class:latency
-  - urn:ngm:class:reliability
   - urn:ngm:class:reliability
 contrastsWith:
   - urn:ngm:class:air-gap
@@ -43,13 +42,12 @@ supports:
 standardizedBy:
   - urn:ngm:class:ieee-802-x
   - urn:ngm:class:ietf-rfc
-  - urn:ngm:class:ieee-802-x
 relatedTo:
   - urn:ngm:class:network-security
   - urn:ngm:class:quality-of-service
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:12:19Z"}
 ---
 
 # Network Connectivity
 
-Network Connectivity is the capability of computing nodes, devices, or systems to establish, maintain, and exchange data across communication links spanning local area networks, wide area networks, and heterogeneous internet topologies. It encompasses the physical transmission medium (copper, fibre, radio), link-layer and network-layer addressing, routing protocols that guide packets across autonomous systems, and transport-layer mechanisms that provide reliability, ordering, and flow control. Together these layers enable end-to-end data delivery on which all higher-order distributed services — from cloud orchestration and edge computing to consensus protocols and collaborative applications — ultimately depend.
+Network connectivity is the ability of computing nodes and devices to establish and maintain communication links and exchange data across local, wide-area and internetwork paths. It rests on layered mechanisms: physical transmission over copper, fibre or radio; link-layer framing; network-layer addressing and routing; and transport protocols that supply reliability, ordering and congestion control. Every distributed service, from cloud platforms to consensus systems, depends on it.

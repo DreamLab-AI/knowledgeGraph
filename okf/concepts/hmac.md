@@ -31,7 +31,6 @@ supports:
 standardizedBy:
   - urn:ngm:class:standards
 relatedTo:
-  - urn:ngm:class:cryptography
   - urn:ngm:class:sha-256
   - urn:ngm:class:transport-layer-security
   - urn:ngm:class:authentication

@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A database management system (DBMS) is software that defines, stores, retrieves, secures and manages structured data while enforcing integrity, concurrency and durability. It mediates all access to the underlying database through a query interface and transaction manager, supporting models such as relational, document, key-value and graph. It is the foundational platform for persistent data services including ontology repositories and taxonomy registries.",
+  "definition": "A database management system (DBMS) is software that defines, stores, retrieves, secures and administers a [[Database]] on behalf of applications and users, hiding physical storage behind a query interface while enforcing integrity, concurrent access and recovery after failure. Relational, document, key-value, graph and vector systems are all DBMSs; they differ in data model and workload, not in this role.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:data-management",
@@ -26,15 +26,56 @@
   "qualityScore": 0.72,
   "maturity": "established",
   "relationships": {
-    "hasPart": [],
-    "requires": [],
+    "hasPart": [
+      {
+        "id": "urn:ngm:class:query-processor",
+        "label": "Query Processor"
+      },
+      {
+        "id": "urn:ngm:class:query-optimiser",
+        "label": "Query Optimiser"
+      }
+    ],
+    "requires": [
+      {
+        "id": "urn:ngm:class:concurrency-control",
+        "label": "Concurrency Control"
+      }
+    ],
     "enables": [],
     "dependsOn": [],
     "implements": [],
     "contrastsWith": [],
-    "bridgesTo": [],
-    "uses": [],
-    "supports": [],
+    "bridgesTo": [
+      {
+        "id": "urn:ngm:class:access-control",
+        "label": "Access Control"
+      }
+    ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:b-tree-index",
+        "label": "B-Tree Index"
+      },
+      {
+        "id": "urn:ngm:class:sql",
+        "label": "SQL"
+      },
+      {
+        "id": "urn:ngm:class:write-ahead-logging",
+        "label": "Write-Ahead Logging"
+      }
+    ],
+    "supports": [
+      {
+        "id": "urn:ngm:class:acid-properties",
+        "label": "ACID Properties"
+      },
+      {
+        "id": "urn:ngm:class:data-integrity",
+        "label": "Data Integrity"
+      }
+    ],
     "standardizedBy": [],
     "partOf": [],
     "relatedTo": [
@@ -45,6 +86,14 @@
       {
         "id": "urn:ngm:class:digital-taxonomy-registry",
         "label": "Digital Taxonomy Registry"
+      },
+      {
+        "id": "urn:ngm:class:distributed-databases",
+        "label": "Distributed Databases"
+      },
+      {
+        "id": "urn:ngm:class:triple-store",
+        "label": "Triple Store"
       }
     ]
   },
@@ -174,8 +223,8 @@
         "label": "Distributed Collaboration"
       },
       {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
       }
     ],
     "contrastsWith": [
@@ -222,6 +271,12 @@
         "label": "Digital Twin"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:ai-infrastructure",
@@ -262,8 +317,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -320,5 +375,32 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "dbms-core-components",
+      "rel": "reference",
+      "resource": "https://databasesystemsauthority.com/database-management-systems-dbms/"
+    },
+    {
+      "id": "hellerstein-dbms-architecture",
+      "rel": "reference",
+      "resource": "https://www.cs.cmu.edu/~15721-f24/papers/DBMS_Architecture.pdf"
+    },
+    {
+      "id": "atlan-rdbms",
+      "rel": "reference",
+      "resource": "https://atlan.com/what-is-rdbms/"
+    },
+    {
+      "id": "iso-iec-19075-10",
+      "rel": "standard",
+      "resource": "https://www.standards.iteh.ai/catalog/standards/iso/31c7ecd4-b868-4133-a5be-85ba8388671c/iso-iec-19075-10-2024"
+    },
+    {
+      "id": "iso-iec-9075-wikipedia",
+      "rel": "standard",
+      "resource": "https://en.wikipedia.org/wiki/ISO/IEC_9075"
+    }
+  ]
 }

@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Documentation Generation is the automated production of human-readable technical documentation\u2014API references, code comments, user guides, and release notes\u2014using large language models and natural language generation pipelines. By coupling static analysis, code execution traces, and prompt engineering, these systems reduce the documentation burden on developers while improving consistency and coverage.",
+  "definition": "Documentation generation is the automated production of technical documentation from software artefacts such as source code, API specifications, commit histories and configuration. Modern systems combine syntactic parsing and program analysis with a [[Large Language Model]] that drafts docstrings, API references, release notes and repository-level guides. The aim is to keep documentation complete and current as code changes, and to serve readers that are increasingly software agents rather than people.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-application",
@@ -130,8 +130,8 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
         "id": "urn:ngm:class:natural-language-processing",
@@ -226,8 +226,8 @@
         "label": "Code Generation"
       },
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
         "id": "urn:ngm:class:abstract-syntax-tree",
@@ -320,10 +320,6 @@
       {
         "id": "urn:ngm:class:language-modeling",
         "label": "Language Modeling"
-      },
-      {
-        "id": "urn:ngm:class:generative-ai",
-        "label": "Generative AI"
       },
       {
         "id": "urn:ngm:class:code-generation",
@@ -582,6 +578,10 @@
     ],
     "bridgesTo": [
       {
+        "id": "urn:ngm:class:copyright",
+        "label": "Copyright"
+      },
+      {
         "id": "urn:ngm:class:decentralised-storage",
         "label": "Decentralised Storage"
       },
@@ -602,10 +602,6 @@
         "label": "Natural Language Understanding"
       },
       {
-        "id": "urn:ngm:class:knowledge-graphs",
-        "label": "Knowledge Graphs"
-      },
-      {
         "id": "urn:ngm:class:multimodal-ai-architecture-ai",
         "label": "Multimodal AI"
       },
@@ -624,6 +620,14 @@
         "label": "Machine Learning"
       },
       {
+        "id": "urn:ngm:class:foundation-model",
+        "label": "Foundation Model"
+      },
+      {
+        "id": "urn:ngm:class:self-supervised-learning",
+        "label": "Self-Supervised Learning"
+      },
+      {
         "id": "urn:ngm:class:language-model",
         "label": "Language Model"
       },
@@ -638,14 +642,6 @@
       {
         "id": "urn:ngm:class:transfer-learning",
         "label": "Transfer Learning"
-      },
-      {
-        "id": "urn:ngm:class:transformer-architecture",
-        "label": "Transformer Architecture"
-      },
-      {
-        "id": "urn:ngm:class:word-embeddings",
-        "label": "Word Embeddings"
       }
     ],
     "supports": [
@@ -654,8 +650,8 @@
         "label": "Machine Translation"
       },
       {
-        "id": "urn:ngm:class:decentralized-ai",
-        "label": "Decentralized AI"
+        "id": "urn:ngm:class:decentralised-ai",
+        "label": "Decentralised Ai"
       },
       {
         "id": "urn:ngm:class:federated-learning",
@@ -692,8 +688,8 @@
         "label": "NIST AI Standards"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -728,24 +724,24 @@
         "label": "Machine Learning"
       },
       {
+        "id": "urn:ngm:class:deepfakes",
+        "label": "Deepfakes"
+      },
+      {
+        "id": "urn:ngm:class:hallucination",
+        "label": "Hallucination"
+      },
+      {
+        "id": "urn:ngm:class:model-collapse",
+        "label": "Model Collapse"
+      },
+      {
+        "id": "urn:ngm:class:multimodal-ai-architecture-ai",
+        "label": "Multimodal AI"
+      },
+      {
         "id": "urn:ngm:class:gpt",
         "label": "GPT"
-      },
-      {
-        "id": "urn:ngm:class:prompt-engineering",
-        "label": "Prompt Engineering"
-      },
-      {
-        "id": "urn:ngm:class:machine-translation",
-        "label": "Machine Translation"
-      },
-      {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
-      },
-      {
-        "id": "urn:ngm:class:ai-technique",
-        "label": "AI Technique"
       }
     ]
   },
@@ -781,5 +777,112 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://tree-sitter.github.io/tree-sitter/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doc.rust-lang.org/rustdoc/write-documentation/documentation-tests.html"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/P16-1195/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1909.09436"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2002.08155"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2009.08366"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2109.00859"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2203.03850"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2107.03374"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2402.19173"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2504.08725"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2512.18748"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2402.16667"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2604.26523"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://openapis.org/blog/2025/09/23/announcing-openapi-v3-2/"
+    },
+    {
+      "id": "16",
+      "rel": "standard",
+      "resource": "https://spec.openapis.org/oas/latest.html"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://swimm.io/learn/code-documentation/reasons-continuous-integration-documentation-is-a-must"
+    },
+    {
+      "id": "18",
+      "rel": "standard",
+      "resource": "https://llmstxt.org/"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.mintlify.com/blog/state-of-docs-traffic"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.mintlify.com/blog/modern-docs-playbook"
+    }
+  ]
 }

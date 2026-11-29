@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A covariance matrix is a square symmetric positive semi-definite matrix whose (i,j) entry is the covariance between the i-th and j-th components of a multivariate random variable, with variances on the main diagonal. It completely characterises the second-order statistics and linear dependence structure of a multivariate distribution, and \u2014 together with the mean vector \u2014 fully specifies a multivariate Gaussian. The covariance matrix is central to multivariate statistics, machine learning, state estimation, signal processing, and finance, serving as the fundamental data structure for representing and propagating uncertainty in high-dimensional systems.",
+  "definition": "A covariance matrix is the square, symmetric, positive semi-definite matrix whose entry in row i and column j is the covariance between the i-th and j-th components of a random vector, with the variances on its diagonal. It captures the second-order structure of a multivariate distribution: the spread of each variable and the linear co-movement between pairs. Together with the mean vector it fully specifies a multivariate Gaussian, and it underlies principal component analysis, state estimation, anomaly detection and portfolio risk.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:linear-algebra",
@@ -86,6 +86,10 @@
       {
         "id": "urn:ngm:class:portfolio-optimisation",
         "label": "Portfolio Optimisation"
+      },
+      {
+        "id": "urn:ngm:class:uncertainty-propagation",
+        "label": "Uncertainty Propagation"
       }
     ],
     "dependsOn": [
@@ -96,6 +100,10 @@
       {
         "id": "urn:ngm:class:random-variable",
         "label": "Random Variable"
+      },
+      {
+        "id": "urn:ngm:class:kernel-function",
+        "label": "Kernel Function"
       }
     ],
     "implements": [
@@ -168,8 +176,8 @@
         "label": "Extended Kalman Filter"
       },
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
       }
     ],
     "standardizedBy": [
@@ -329,10 +337,6 @@
         "label": "Computer Vision"
       },
       {
-        "id": "urn:ngm:class:computer-vision-domain",
-        "label": "Computer Vision Domain"
-      },
-      {
         "id": "urn:ngm:class:machine-learning",
         "label": "Machine Learning"
       },
@@ -355,6 +359,10 @@
       {
         "id": "urn:ngm:class:experimental-design",
         "label": "Experimental Design"
+      },
+      {
+        "id": "urn:ngm:class:statistical-learning-theory",
+        "label": "Statistical Learning Theory"
       }
     ],
     "dependsOn": [
@@ -435,6 +443,10 @@
         "label": "Matrix Factorization"
       },
       {
+        "id": "urn:ngm:class:statistical-model",
+        "label": "Statistical Model"
+      },
+      {
         "id": "urn:ngm:class:convergence",
         "label": "Convergence Theorems"
       }
@@ -457,6 +469,10 @@
         "label": "Causal Inference"
       },
       {
+        "id": "urn:ngm:class:statistical-process-control",
+        "label": "Statistical Process Control"
+      },
+      {
         "id": "urn:ngm:class:bayesian-networks",
         "label": "Bayesian Networks"
       },
@@ -467,10 +483,6 @@
       {
         "id": "urn:ngm:class:machine-learning",
         "label": "Machine Learning"
-      },
-      {
-        "id": "urn:ngm:class:monte-carlo-methods",
-        "label": "Monte Carlo Methods"
       }
     ],
     "partOf": [
@@ -509,8 +521,8 @@
         "label": "Data Science"
       },
       {
-        "id": "urn:ngm:class:stochastic-processes",
-        "label": "Stochastic Processes"
+        "id": "urn:ngm:class:econometrics",
+        "label": "Econometrics"
       }
     ]
   },
@@ -620,7 +632,7 @@
       "label": "Extended Kalman Filter"
     },
     {
-      "slug": "slam",
+      "slug": "simultaneous-localisation-and-mapping",
       "label": "SLAM"
     },
     {
@@ -694,5 +706,112 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1080/14786440109462720"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.2307/2331939"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1070/SM1967v001n04ABEH001994"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/math/0403022"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/S0047-259X(03)00096-4"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/0907.4698"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/0708.3517"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1214/aos/1176350263"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/0803.1909"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1115/1.3662552"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://gaussianprocess.org/gpml/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1111/j.1540-6261.1952.tb01525.x"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1162/089976698300017746"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1503.05671"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1802.09568"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1809.11165"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2507.01545"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2603.28346"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://scikit-learn.org/stable/modules/covariance.html"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://numpy.org/doc/stable/reference/generated/numpy.cov.html"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://docs.pytorch.org/docs/stable/distributions.html"
+    }
+  ]
 }

@@ -74,10 +74,6 @@
       {
         "id": "urn:ngm:class:reliability",
         "label": "Software Reliability"
-      },
-      {
-        "id": "urn:ngm:class:reliability",
-        "label": "Software Reliability"
       }
     ],
     "dependsOn": [
@@ -173,12 +169,12 @@
         "label": "Agile Development"
       },
       {
-        "id": "urn:ngm:class:agile-software-development",
-        "label": "Agile Development"
-      },
-      {
         "id": "urn:ngm:class:flight-software",
         "label": "Flight Software"
+      },
+      {
+        "id": "urn:ngm:class:reliability",
+        "label": "Reliability"
       }
     ]
   },
@@ -229,8 +225,8 @@
         "label": "DevOps"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:programming-language",
@@ -289,12 +285,12 @@
         "label": "API Gateway"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:platform-engineering",
@@ -385,6 +381,10 @@
       {
         "id": "urn:ngm:class:type-theory",
         "label": "Type Theory"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -427,8 +427,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -474,6 +474,10 @@
   ],
   "backlinks": [
     {
+      "slug": "chrome-devtools-protocol",
+      "label": "Chrome DevTools Protocol"
+    },
+    {
       "slug": "code-generation",
       "label": "Code Generation"
     },
@@ -482,12 +486,24 @@
       "label": "Code Review"
     },
     {
+      "slug": "configuration-management",
+      "label": "Configuration Management"
+    },
+    {
       "slug": "penetration-testing",
       "label": "Penetration Testing"
     },
     {
       "slug": "performance-benchmarks",
       "label": "Performance Benchmarks"
+    },
+    {
+      "slug": "reliability",
+      "label": "Reliability"
+    },
+    {
+      "slug": "webdriver-bidi",
+      "label": "WebDriver BiDi"
     }
   ],
   "reviewBinding": {

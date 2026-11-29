@@ -17,7 +17,7 @@ hasPart:
   - urn:ngm:class:context-pinning
 requires:
   - urn:ngm:class:canonical-json
-  - urn:ngm:class:json-data-interchange-format-ld-1-1-standard
+  - urn:ngm:class:json-data-interchange-format-ld
   - urn:ngm:class:w-3-c-vocabulary
   - urn:ngm:class:uri-canonicaliser
 enables:
@@ -26,14 +26,13 @@ enables:
   - urn:ngm:class:linked-data-consumption
   - urn:ngm:class:semantic-federation
 implements:
-  - urn:ngm:class:json-data-interchange-format-ld-1-1
+  - urn:ngm:class:json-data-interchange-format-ld
   - urn:ngm:class:rdf-semantics
-  - urn:ngm:class:linked-data
   - urn:ngm:class:linked-data
 bridgesTo:
   - urn:ngm:class:knowledge-graph
   - urn:ngm:class:semantic-web
-  - urn:ngm:class:rdf-store
+  - urn:ngm:class:triple-store
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

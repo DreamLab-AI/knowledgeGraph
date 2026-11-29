@@ -54,8 +54,8 @@
         "label": "Consent Registry"
       },
       {
-        "id": "urn:ngm:class:cryptographic-keys",
-        "label": "Cryptographic Keys"
+        "id": "urn:ngm:class:cryptographic-key",
+        "label": "Cryptographic Key"
       },
       {
         "id": "urn:ngm:class:data-schema",
@@ -68,10 +68,6 @@
       {
         "id": "urn:ngm:class:digital-identity",
         "label": "Digital Identity"
-      },
-      {
-        "id": "urn:ngm:class:cryptographic-key",
-        "label": "Cryptographic Key"
       }
     ],
     "enables": [
@@ -121,10 +117,6 @@
     "supports": [],
     "standardizedBy": [],
     "partOf": [
-      {
-        "id": "urn:ngm:class:consent-management",
-        "label": "Consent Management Framework"
-      },
       {
         "id": "urn:ngm:class:consent-management",
         "label": "Consent Management Framework"
@@ -245,8 +237,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",
@@ -468,8 +460,8 @@
       "label": "Verifiable Credential"
     },
     {
-      "slug": "w3-c-did-core",
-      "label": "W3C DID Core"
+      "slug": "w3-c-did",
+      "label": "W3C DID"
     },
     {
       "slug": "digital-identity",

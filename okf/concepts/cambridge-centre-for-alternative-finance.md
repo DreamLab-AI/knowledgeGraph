@@ -16,31 +16,23 @@ hasPart:
 requires:
   - urn:ngm:class:research-methods
   - urn:ngm:class:data-collection
-  - urn:ngm:class:research-methods
-  - urn:ngm:class:data-collection
 enables:
-  - urn:ngm:class:cryptocurrency-regulation
-  - urn:ngm:class:cryptoasset-regulatory-framework
+  - urn:ngm:class:crypto-regulation
   - urn:ngm:class:cryptoasset-regulatory-framework
   - urn:ngm:class:fintech-benchmarking
 dependsOn:
   - urn:ngm:class:blockchain-network
   - urn:ngm:class:open-data
-  - urn:ngm:class:blockchain-network
-  - urn:ngm:class:open-data
 contrastsWith:
   - urn:ngm:class:traditional-banking
-  - urn:ngm:class:financial-system
   - urn:ngm:class:financial-system
 bridgesTo:
   - urn:ngm:class:bitcoin-proof-of-work-protocol-environmental-issues
   - urn:ngm:class:energy-consumption
   - urn:ngm:class:decentralised-finance
-  - urn:ngm:class:energy-consumption
 uses:
   - urn:ngm:class:proof-of-work
-  - urn:ngm:class:distributed-ledger-technology
-  - urn:ngm:class:peer-to-peer-trading
+  - urn:ngm:class:distributed-ledger
   - urn:ngm:class:peer-to-peer-trading
 supports:
   - urn:ngm:class:financial-regulation

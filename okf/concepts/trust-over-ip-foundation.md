@@ -19,11 +19,10 @@ enables:
   - urn:ngm:class:cross-border-identity
   - urn:ngm:class:governance-framework
 implements:
-  - urn:ngm:class:w3-c-did-core
+  - urn:ngm:class:w3-c-did
   - urn:ngm:class:w-3-c-verifiable-credentials-data-model
 contrastsWith:
   - urn:ngm:class:federated-identity
-  - urn:ngm:class:centralized-identity-provider
   - urn:ngm:class:centralized-identity-provider
 bridgesTo:
   - urn:ngm:class:zero-knowledge-proof
@@ -32,7 +31,6 @@ uses:
   - urn:ngm:class:did-document
   - urn:ngm:class:didcomm
   - urn:ngm:class:openid-for-verifiable-credentials
-  - urn:ngm:class:didcomm
 supports:
   - urn:ngm:class:self-sovereign-identity
   - urn:ngm:class:verifiable-credentials

@@ -10,7 +10,7 @@ quality: 0.75
 is-a:
   - urn:ngm:class:infra-computing-and-cloud
 hasPart:
-  - urn:ngm:class:microservices-architecture
+  - urn:ngm:class:microservices
   - urn:ngm:class:serverless-architecture
   - urn:ngm:class:api-gateway
   - urn:ngm:class:containerisation
@@ -41,7 +41,7 @@ standardizedBy:
   - urn:ngm:class:cloud-native-computing-foundation
   - urn:ngm:class:open-container-initiative
 relatedTo:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:technology-infrastructure-domain-architecture
   - urn:ngm:class:site-reliability-engineering
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}

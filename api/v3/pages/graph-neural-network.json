@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A Graph Neural Network (GNN) is a deep learning architecture that operates directly on graph-structured data by iteratively propagating and aggregating feature information across node neighbourhoods. GNNs generalise convolutional and attention mechanisms to non-Euclidean domains, learning node, edge, and graph-level representations suitable for tasks including node classification, link prediction, and graph classification across domains such as knowledge graphs, social networks, molecular modelling, and recommendation systems.",
+  "definition": "A graph neural network (GNN) is a neural network that takes a graph as input and learns from both node or edge features and the connections between them. Each layer updates a node's representation from those of its neighbours, so the model respects the graph's structure and does not depend on node ordering. GNNs produce predictions for single nodes, edges or whole graphs, and are used on molecules, road networks, recommendation graphs and knowledge graphs.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:neural-network",
@@ -82,10 +82,6 @@
       {
         "id": "urn:ngm:class:knowledge-graph",
         "label": "Knowledge Graph"
-      },
-      {
-        "id": "urn:ngm:class:recommendation-systems",
-        "label": "Recommendation Systems"
       }
     ],
     "dependsOn": [
@@ -118,8 +114,8 @@
         "label": "Recurrent Neural Network"
       },
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       }
     ],
     "bridgesTo": [
@@ -146,10 +142,6 @@
       {
         "id": "urn:ngm:class:supply-chain-optimisation",
         "label": "Supply Chain Optimisation"
-      },
-      {
-        "id": "urn:ngm:class:deep-learning-domain",
-        "label": "Deep Learning Domain"
       }
     ],
     "uses": [
@@ -197,8 +189,8 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
         "id": "urn:ngm:class:graph-rag",
@@ -290,6 +282,10 @@
     ],
     "enables": [
       {
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
+      },
+      {
         "id": "urn:ngm:class:computer-vision",
         "label": "Computer Vision"
       },
@@ -304,10 +300,6 @@
       {
         "id": "urn:ngm:class:pattern-recognition",
         "label": "Pattern Recognition"
-      },
-      {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
       },
       {
         "id": "urn:ngm:class:fine-tuning",
@@ -467,12 +459,8 @@
       "label": "Agentic Mycelia"
     },
     {
-      "slug": "agents",
-      "label": "agents"
-    },
-    {
-      "slug": "agents",
-      "label": "Agents"
+      "slug": "agent",
+      "label": "Agent"
     },
     {
       "slug": "chat-gpt",
@@ -491,8 +479,8 @@
       "label": "Diagrams as Code"
     },
     {
-      "slug": "evaluation-benchmarks-and-leaderboards",
-      "label": "Evaluation benchmarks and leaderboards"
+      "slug": "benchmark-evaluation",
+      "label": "Benchmark Evaluation"
     },
     {
       "slug": "gpt",
@@ -605,12 +593,12 @@
       "label": "Architecture"
     },
     {
-      "slug": "attention-weight",
-      "label": "Attention Weight"
+      "slug": "attention-mechanism",
+      "label": "Attention Mechanism"
     },
     {
-      "slug": "attention",
-      "label": "Attention"
+      "slug": "attention-weight",
+      "label": "Attention Weight"
     },
     {
       "slug": "automated-design",
@@ -657,8 +645,8 @@
       "label": "Convolution"
     },
     {
-      "slug": "drug-discovery-ai",
-      "label": "Drug Discovery AI"
+      "slug": "drug-discovery",
+      "label": "drug discovery"
     },
     {
       "slug": "feed-forward-network",
@@ -677,21 +665,114 @@
       "label": "Knowledge Graphing"
     },
     {
-      "slug": "knowledge-graphing",
-      "label": "Knowledge Graphing"
-    },
-    {
-      "slug": "knowledge-graphing",
-      "label": "Knowledge Graphing"
-    },
-    {
       "slug": "motion-capture",
       "label": "Motion Capture"
+    },
+    {
+      "slug": "systems-biology",
+      "label": "Systems Biology"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1704.01212"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/TNN.2008.2005605"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1609.02907"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1706.02216"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1710.10903"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://mlcommons.org/2025/04/rgat-inference-v5/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2205.12454"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2502.16533"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://docs.nvidia.com/deeplearning/frameworks/pyg-release-notes/rel-26-09.html"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1810.00826"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1806.01973"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://deepmind.google/blog/traffic-prediction-with-advanced-graph-neural-networks/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2108.11482"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1126/science.adi2336"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://github.com/pyg-team/pytorch_geometric/releases"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://blog.tensorflow.org/2024/02/graph-neural-networks-in-tensorflow.html"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.dgl.ai/index.html"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.bestaiweb.ai/glossary/deep-graph-library/"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1801.07606"
+    }
+  ]
 }

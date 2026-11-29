@@ -44,8 +44,8 @@
         "label": "Object Storage"
       },
       {
-        "id": "urn:ngm:class:database-system",
-        "label": "Database System"
+        "id": "urn:ngm:class:database",
+        "label": "Database"
       }
     ],
     "requires": [
@@ -279,6 +279,12 @@
         "label": "Digital Twin"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:ai-infrastructure",
@@ -319,14 +325,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
-      }
-    ],
-    "partOf": [
-      {
-        "id": "urn:ngm:class:infrastructuredomain",
-        "label": "InfrastructureDomain"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -414,8 +414,8 @@
       "label": "Data Management"
     },
     {
-      "slug": "database-system",
-      "label": "Database System"
+      "slug": "database",
+      "label": "Database"
     },
     {
       "slug": "infrastructure",

@@ -16,7 +16,7 @@ hasPart:
   - urn:ngm:class:colour-grading
 requires:
   - urn:ngm:class:image-processing
-  - urn:ngm:class:graphics-processing-unit
+  - urn:ngm:class:gpu
 enables:
   - urn:ngm:class:digital-content-creation
   - urn:ngm:class:content-creation-pipeline

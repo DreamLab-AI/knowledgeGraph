@@ -114,11 +114,6 @@
       "slug": "data-management"
     },
     {
-      "id": "urn:ngm:class:infrastructure-domain",
-      "label": "Infrastructure Domain",
-      "slug": "infrastructure-domain"
-    },
-    {
       "id": "urn:ngm:class:infra-data-management",
       "label": "Data Management (Infrastructure)",
       "slug": "infra-data-management"
@@ -185,12 +180,8 @@
         "label": "Data Modelling"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
-      },
-      {
-        "id": "urn:ngm:class:distributed-systems-domain",
-        "label": "Distributed Systems Domain"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:schema-management",
@@ -211,6 +202,10 @@
       {
         "id": "urn:ngm:class:data-centre",
         "label": "Data Center"
+      },
+      {
+        "id": "urn:ngm:class:hardware",
+        "label": "Hardware"
       }
     ],
     "enables": [
@@ -221,10 +216,6 @@
       {
         "id": "urn:ngm:class:machine-learning",
         "label": "Machine Learning"
-      },
-      {
-        "id": "urn:ngm:class:machine-learning-domain",
-        "label": "Machine Learning Domain"
       },
       {
         "id": "urn:ngm:class:real-time-analytics",
@@ -245,6 +236,10 @@
       {
         "id": "urn:ngm:class:artificial-intelligence",
         "label": "Artificial Intelligence"
+      },
+      {
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
       }
     ],
     "implements": [
@@ -317,6 +312,10 @@
       {
         "id": "urn:ngm:class:object-storage",
         "label": "Object Storage"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -367,8 +366,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [

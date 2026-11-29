@@ -40,8 +40,8 @@
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:ibc",
-        "label": "IBC"
+        "id": "urn:ngm:class:inter-blockchain-communication",
+        "label": "Inter-Blockchain Communication"
       },
       {
         "id": "urn:ngm:class:application-specific-blockchain",
@@ -80,8 +80,8 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:decentralised-finance",
@@ -108,8 +108,8 @@
         "label": "Blockchain Interoperability"
       },
       {
-        "id": "urn:ngm:class:token-economics",
-        "label": "Token Economics"
+        "id": "urn:ngm:class:tokenomics",
+        "label": "Tokenomics"
       }
     ],
     "standardizedBy": [],
@@ -132,9 +132,9 @@
       "slug": "blockchain-network"
     },
     {
-      "id": "urn:ngm:class:byzantine-fault-tolerant-system",
-      "label": "Byzantine Fault Tolerant System",
-      "slug": "byzantine-fault-tolerant-system"
+      "id": "urn:ngm:class:byzantine-fault-tolerance",
+      "label": "Byzantine Fault Tolerance",
+      "slug": "byzantine-fault-tolerance"
     },
     {
       "id": "urn:ngm:class:distributed-system",
@@ -177,9 +177,19 @@
       "slug": "blockchain-entity"
     },
     {
+      "id": "urn:ngm:class:consensus-mechanism",
+      "label": "Consensus Mechanism",
+      "slug": "consensus-mechanism"
+    },
+    {
       "id": "urn:ngm:class:dc-protocol-and-infra",
       "label": "Protocol and Infrastructure",
       "slug": "dc-protocol-and-infra"
+    },
+    {
+      "id": "urn:ngm:class:distributed-agreement",
+      "label": "Distributed Agreement",
+      "slug": "distributed-agreement"
     },
     {
       "id": "urn:ngm:class:infra-computing-and-cloud",
@@ -197,9 +207,9 @@
       "slug": "network-architecture"
     },
     {
-      "id": "urn:ngm:class:networking-infrastructure",
-      "label": "Networking Infrastructure",
-      "slug": "networking-infrastructure"
+      "id": "urn:ngm:class:network-infrastructure",
+      "label": "Network Infrastructure",
+      "slug": "network-infrastructure"
     },
     {
       "id": "urn:ngm:class:ai-model-architecture",
@@ -207,9 +217,14 @@
       "slug": "ai-model-architecture"
     },
     {
-      "id": "urn:ngm:class:blockchain-technology",
-      "label": "Blockchain Technology",
-      "slug": "blockchain-technology"
+      "id": "urn:ngm:class:atomic-broadcast",
+      "label": "Atomic Broadcast",
+      "slug": "atomic-broadcast"
+    },
+    {
+      "id": "urn:ngm:class:bc-protocol-and-consensus",
+      "label": "Protocol and Consensus",
+      "slug": "bc-protocol-and-consensus"
     },
     {
       "id": "urn:ngm:class:cat-ai-infrastructure",
@@ -217,9 +232,24 @@
       "slug": "cat-ai-infrastructure"
     },
     {
+      "id": "urn:ngm:class:coordination-protocol",
+      "label": "Coordination Protocol",
+      "slug": "coordination-protocol"
+    },
+    {
+      "id": "urn:ngm:class:distributed-algorithm",
+      "label": "Distributed Algorithm",
+      "slug": "distributed-algorithm"
+    },
+    {
       "id": "urn:ngm:class:distributed-collaboration",
       "label": "Distributed Collaboration",
       "slug": "distributed-collaboration"
+    },
+    {
+      "id": "urn:ngm:class:distributed-ledger",
+      "label": "Distributed Ledger",
+      "slug": "distributed-ledger"
     },
     {
       "id": "urn:ngm:class:infra-network-and-comms",
@@ -227,9 +257,19 @@
       "slug": "infra-network-and-comms"
     },
     {
+      "id": "urn:ngm:class:state-machine-replication",
+      "label": "State Machine Replication",
+      "slug": "state-machine-replication"
+    },
+    {
       "id": "urn:ngm:class:ai-research-area",
       "label": "AI Research Area",
       "slug": "ai-research-area"
+    },
+    {
+      "id": "urn:ngm:class:append-only-log",
+      "label": "Append-Only Log",
+      "slug": "append-only-log"
     },
     {
       "id": "urn:ngm:class:artificial-intelligence",
@@ -237,14 +277,89 @@
       "slug": "artificial-intelligence"
     },
     {
-      "id": "urn:ngm:class:distributed-ledger-technology",
-      "label": "Distributed Ledger Technology",
-      "slug": "distributed-ledger-technology"
+      "id": "urn:ngm:class:communication-protocol",
+      "label": "Communication Protocol",
+      "slug": "communication-protocol"
     },
     {
-      "id": "urn:ngm:class:distributed-systems",
-      "label": "Distributed Systems",
-      "slug": "distributed-systems"
+      "id": "urn:ngm:class:data-structure",
+      "label": "Data Structure",
+      "slug": "data-structure"
+    },
+    {
+      "id": "urn:ngm:class:distributed-computing",
+      "label": "Distributed Computing",
+      "slug": "distributed-computing"
+    },
+    {
+      "id": "urn:ngm:class:multi-party-database",
+      "label": "Multi-Party Database",
+      "slug": "multi-party-database"
+    },
+    {
+      "id": "urn:ngm:class:communication-infrastructure",
+      "label": "Communication Infrastructure",
+      "slug": "communication-infrastructure"
+    },
+    {
+      "id": "urn:ngm:class:concurrent-computing",
+      "label": "Concurrent Computing",
+      "slug": "concurrent-computing"
+    },
+    {
+      "id": "urn:ngm:class:coordination-systems",
+      "label": "Coordination Systems",
+      "slug": "coordination-systems"
+    },
+    {
+      "id": "urn:ngm:class:human-robot-interaction",
+      "label": "Human Robot Interaction",
+      "slug": "human-robot-interaction"
+    },
+    {
+      "id": "urn:ngm:class:information-architecture",
+      "label": "Information Architecture",
+      "slug": "information-architecture"
+    },
+    {
+      "id": "urn:ngm:class:networked-systems",
+      "label": "Networked Systems",
+      "slug": "networked-systems"
+    },
+    {
+      "id": "urn:ngm:class:software-engineering",
+      "label": "Software Engineering",
+      "slug": "software-engineering"
+    },
+    {
+      "id": "urn:ngm:class:ai-infrastructure",
+      "label": "AI Infrastructure",
+      "slug": "ai-infrastructure"
+    },
+    {
+      "id": "urn:ngm:class:computer-science",
+      "label": "Computer Science",
+      "slug": "computer-science"
+    },
+    {
+      "id": "urn:ngm:class:infra-software-engineering",
+      "label": "Software Engineering (Infrastructure)",
+      "slug": "infra-software-engineering"
+    },
+    {
+      "id": "urn:ngm:class:knowledge-organization-system",
+      "label": "Knowledge Organization System",
+      "slug": "knowledge-organization-system"
+    },
+    {
+      "id": "urn:ngm:class:robotics",
+      "label": "Robotics",
+      "slug": "robotics"
+    },
+    {
+      "id": "urn:ngm:class:automation",
+      "label": "Automation",
+      "slug": "automation"
     },
     {
       "id": "urn:ngm:class:digital-infrastructure",
@@ -255,16 +370,8 @@
   "inheritedRelations": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:cosmos",
-        "label": "Cosmos Hub"
-      },
-      {
         "id": "urn:ngm:class:cosmos-ibc",
         "label": "Cosmos IBC"
-      },
-      {
-        "id": "urn:ngm:class:interchain-security",
-        "label": "Interchain Security"
       },
       {
         "id": "urn:ngm:class:archive-node",
@@ -285,6 +392,14 @@
       {
         "id": "urn:ngm:class:full-node",
         "label": "Full Node"
+      },
+      {
+        "id": "urn:ngm:class:gossip-protocol",
+        "label": "Gossip Protocol"
+      },
+      {
+        "id": "urn:ngm:class:light-client",
+        "label": "Light Client"
       }
     ],
     "requires": [
@@ -331,10 +446,6 @@
         "label": "Cross Chain Asset Transfer"
       },
       {
-        "id": "urn:ngm:class:cross-chain-interoperability",
-        "label": "Cross-Chain Interoperability"
-      },
-      {
         "id": "urn:ngm:class:decentralised-finance",
         "label": "Decentralised Finance"
       },
@@ -347,12 +458,16 @@
         "label": "Censorship Resistance"
       },
       {
-        "id": "urn:ngm:class:decentralized-finance-de-fi",
-        "label": "Decentralized Finance (DeFi)"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:immutability",
+        "label": "Immutability"
+      },
+      {
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       }
     ],
     "dependsOn": [
@@ -369,16 +484,16 @@
         "label": "Game Theory"
       },
       {
+        "id": "urn:ngm:class:internet-protocol-suite",
+        "label": "Internet Protocol Suite"
+      },
+      {
         "id": "urn:ngm:class:network-theory",
         "label": "Network Theory"
       },
       {
         "id": "urn:ngm:class:quic",
         "label": "QUIC Protocol"
-      },
-      {
-        "id": "urn:ngm:class:tcp-ip",
-        "label": "TCP-IP"
       },
       {
         "id": "urn:ngm:class:cryptographic-signature",
@@ -415,12 +530,12 @@
         "label": "Proof Of Work"
       },
       {
-        "id": "urn:ngm:class:state-machine-replication",
-        "label": "State Machine Replication"
+        "id": "urn:ngm:class:hotstuff-protocol",
+        "label": "HotStuff Protocol"
       },
       {
-        "id": "urn:ngm:class:cap-theorem",
-        "label": "CAP Theorem"
+        "id": "urn:ngm:class:pbft",
+        "label": "PBFT"
       }
     ],
     "contrastsWith": [
@@ -453,8 +568,8 @@
         "label": "Traditional Financial Network"
       },
       {
-        "id": "urn:ngm:class:crash-fault-tolerant-system",
-        "label": "Crash Fault Tolerant System"
+        "id": "urn:ngm:class:crash-fault-tolerance",
+        "label": "Crash Fault Tolerance"
       }
     ],
     "bridgesTo": [
@@ -467,8 +582,20 @@
         "label": "Modular Blockchain"
       },
       {
+        "id": "urn:ngm:class:ai-energy-optimisation",
+        "label": "AI Energy Optimisation"
+      },
+      {
+        "id": "urn:ngm:class:multi-agent-system",
+        "label": "Multi-Agent Systems"
+      },
+      {
         "id": "urn:ngm:class:smart-contract-platform",
         "label": "Smart Contract Platform"
+      },
+      {
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
       },
       {
         "id": "urn:ngm:class:blockchain-network",
@@ -477,18 +604,6 @@
       {
         "id": "urn:ngm:class:decentralised-autonomous-organisation",
         "label": "Decentralised Autonomous Organisation"
-      },
-      {
-        "id": "urn:ngm:class:federated-learning",
-        "label": "Federated Learning"
-      },
-      {
-        "id": "urn:ngm:class:network-infrastructure",
-        "label": "Network Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:content-delivery-network",
-        "label": "Content Delivery Network"
       }
     ],
     "uses": [
@@ -527,6 +642,10 @@
     ],
     "supports": [
       {
+        "id": "urn:ngm:class:bitcoin",
+        "label": "Bitcoin"
+      },
+      {
         "id": "urn:ngm:class:bitcoin-proof-of-work-protocol",
         "label": "Bitcoin Proof-of-Work Protocol"
       },
@@ -543,8 +662,8 @@
         "label": "Hyperledger Fabric"
       },
       {
-        "id": "urn:ngm:class:layer-2-solutions",
-        "label": "Layer 2 Solutions"
+        "id": "urn:ngm:class:layer2",
+        "label": "Layer 2"
       },
       {
         "id": "urn:ngm:class:lightning-network",
@@ -553,10 +672,6 @@
       {
         "id": "urn:ngm:class:polkadot",
         "label": "Polkadot"
-      },
-      {
-        "id": "urn:ngm:class:solana",
-        "label": "Solana"
       }
     ],
     "standardizedBy": [
@@ -581,19 +696,23 @@
         "label": "NIST SP 800-188"
       },
       {
-        "id": "urn:ngm:class:iso-iec",
-        "label": "ISO/IEC"
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:bitcoin-proof-of-work-protocol",
+        "label": "Bitcoin BIPs"
       },
       {
-        "id": "urn:ngm:class:3-gpp",
-        "label": "3GPP"
+        "id": "urn:ngm:class:cosmos",
+        "label": "Cosmos ICS Standards"
       }
     ],
     "partOf": [
+      {
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
+      },
       {
         "id": "urn:ngm:class:blockchain-network",
         "label": "Blockchain Network"
@@ -611,12 +730,16 @@
         "label": "Telecommunications Infrastructure"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
-      },
-      {
         "id": "urn:ngm:class:deep-learning",
         "label": "Deep Learning System"
+      },
+      {
+        "id": "urn:ngm:class:digital-infrastructure",
+        "label": "Digital Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       }
     ],
     "relatedTo": [
@@ -625,8 +748,8 @@
         "label": "Application-Specific Blockchain"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       },
       {
         "id": "urn:ngm:class:liquid-staking",
@@ -637,20 +760,20 @@
         "label": "Blockchain"
       },
       {
+        "id": "urn:ngm:class:blockchain-ledger",
+        "label": "Blockchain Ledger"
+      },
+      {
+        "id": "urn:ngm:class:blockchain-protocol",
+        "label": "Blockchain Protocol"
+      },
+      {
         "id": "urn:ngm:class:eclipse-attack",
         "label": "Eclipse Attack"
       },
       {
         "id": "urn:ngm:class:finality",
         "label": "Finality"
-      },
-      {
-        "id": "urn:ngm:class:fork",
-        "label": "Fork"
-      },
-      {
-        "id": "urn:ngm:class:mining",
-        "label": "Mining"
       }
     ]
   },
@@ -660,7 +783,7 @@
       "label": "Tendermint"
     },
     {
-      "slug": "ibc",
+      "slug": "inter-blockchain-communication",
       "label": "IBC"
     },
     {
@@ -690,8 +813,8 @@
       "label": "Hyperledger Iroha"
     },
     {
-      "slug": "ibc",
-      "label": "IBC"
+      "slug": "inter-blockchain-communication",
+      "label": "Inter-Blockchain Communication"
     },
     {
       "slug": "interoperability",

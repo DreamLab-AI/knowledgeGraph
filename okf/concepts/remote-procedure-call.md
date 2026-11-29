@@ -18,7 +18,6 @@ enables:
 implements:
   - urn:ngm:class:synchronous-communication
   - urn:ngm:class:message-passing
-  - urn:ngm:class:message-passing
 contrastsWith:
   - urn:ngm:class:asynchronous-communication
   - urn:ngm:class:rest-api
@@ -29,7 +28,7 @@ supports:
   - urn:ngm:class:api-design
   - urn:ngm:class:service-mesh
 partOf:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:networking
 relatedTo:
   - urn:ngm:class:distributed-protocol

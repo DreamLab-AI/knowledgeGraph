@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Trust is a cognitive, relational, and institutional disposition in which an agent accepts vulnerability to the actions of another party based on a positive expectation that the trusted party will act competently, honestly, and benevolently toward the trusting party's interests. In sociotechnical and AI contexts, trust extends beyond interpersonal relationships to encompass institutional trust in organisations, systems trust in technological artefacts, and algorithmic trust in AI decision-making processes. Trust is simultaneously a psychological state, a social institution, and a design property of engineered systems; its calibration \u2014 whether systems are trusted appropriately, excessively, or insufficiently \u2014 carries profound implications for human welfare, democratic function, and the responsible deployment of AI. Across distributed and decentralised architectures, trust is increasingly operationalised via cryptographic attestation, verifiable credentials, and reputation mechanisms that replace reliance on a single central authority.",
+  "definition": "Trust is a willingness to accept vulnerability to the actions of another party, based on a positive expectation that the party will act competently, honestly and with regard for one's interests. It operates between individuals, towards institutions, and towards technical systems, and it is both a psychological state and a design property of engineered arrangements. In computing it is increasingly supported by cryptographic attestation, credentials and reputation mechanisms rather than by personal acquaintance.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:social-contract",
@@ -164,10 +164,6 @@
       {
         "id": "urn:ngm:class:legitimacy",
         "label": "Legitimacy"
-      },
-      {
-        "id": "urn:ngm:class:reputation-system",
-        "label": "Reputation"
       }
     ]
   },
@@ -325,6 +321,12 @@
         "label": "Governance"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:fault-tolerance",
@@ -345,8 +347,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -371,16 +373,16 @@
         "label": "Edge Computing"
       },
       {
-        "id": "urn:ngm:class:microservices",
-        "label": "Microservices"
+        "id": "urn:ngm:class:infra-computing-and-cloud",
+        "label": "Computing and Cloud"
       },
       {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
+        "id": "urn:ngm:class:infrastructure-as-code",
+        "label": "Infrastructure as Code"
       },
       {
-        "id": "urn:ngm:class:ai-technique",
-        "label": "AI Technique"
+        "id": "urn:ngm:class:kubernetes",
+        "label": "Kubernetes"
       }
     ]
   },
@@ -419,8 +421,16 @@
       "label": "Money"
     },
     {
+      "slug": "opaque-ai",
+      "label": "Opaque AI"
+    },
+    {
       "slug": "provenance",
       "label": "Provenance"
+    },
+    {
+      "slug": "source-attribution",
+      "label": "Source Attribution"
     },
     {
       "slug": "transparency-oecd",
@@ -431,5 +441,87 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://doi.org/10.5465/amr.1995.9508080335"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1518/hfes.46.1.50_30392"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc5280"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://doi.org/10.6028/NIST.SP.800-207"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/vc-data-model-2.0/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://trustoverip.org"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://www.nist.gov/itl/ai-risk-management-framework"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://oecd.ai/en/ai-principles"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/81230.html"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/news/ai-safety-institute-renamed-ai-security-institute"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/eu-ai-act-implementation-timeline"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.consilium.europa.eu/en/press/press-releases/2026/06/29/artificial-intelligence-council-gives-final-green-light-to-simplify-and-streamline-rules/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/news/ai-omnibus-enters-force"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.edelman.com/trust/2025/trust-barometer"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.oecd.org/en/publications/2025/06/government-at-a-glance-2025_70e14c6c/full-report/levels-of-trust-in-public-institutions_62a3b94e.html"
+    }
+  ]
 }

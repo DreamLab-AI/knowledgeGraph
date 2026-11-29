@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Compliance is the organisational practice of adhering to laws, regulations, standards, and internal policies that govern the conduct of systems, processes, and personnel. It encompasses the identification of applicable obligations, the implementation of controls to satisfy them, continuous monitoring to verify ongoing conformance, and documented evidence to demonstrate that conformance to internal and external stakeholders. Modern compliance programmes span regulatory domains including data protection, financial services, cybersecurity, environmental obligations, and increasingly AI-specific requirements.",
+  "definition": "Compliance is the organisational discipline of identifying the laws, regulations, standards, contracts and internal policies that bind an organisation, implementing controls to meet them, monitoring those controls, and keeping evidence that they work. It is a branch of governance that spans data protection, financial conduct, cybersecurity, sustainability reporting and, increasingly, artificial intelligence, and it is judged by regulators, auditors and counterparties.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:governance",
@@ -88,8 +88,8 @@
         "label": "Regulation"
       },
       {
-        "id": "urn:ngm:class:standard",
-        "label": "Standard"
+        "id": "urn:ngm:class:standards",
+        "label": "Standards"
       }
     ],
     "contrastsWith": [
@@ -338,6 +338,12 @@
         "label": "Digital Twin"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:fault-tolerance",
@@ -366,8 +372,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -440,6 +446,10 @@
       "label": "Cross Border Compliance"
     },
     {
+      "slug": "disclosure",
+      "label": "Disclosure"
+    },
+    {
       "slug": "fatf-recommendations",
       "label": "FATF Recommendations"
     },
@@ -450,6 +460,10 @@
     {
       "slug": "meeting-recording",
       "label": "Meeting Recording"
+    },
+    {
+      "slug": "onboarding",
+      "label": "Onboarding"
     },
     {
       "slug": "process-regulation",
@@ -468,8 +482,8 @@
       "label": "Regulatory Clarity"
     },
     {
-      "slug": "regulatory-frameworks",
-      "label": "Regulatory Frameworks"
+      "slug": "regulatory-framework",
+      "label": "Regulatory Framework"
     },
     {
       "slug": "regulatory-requirements",
@@ -480,12 +494,12 @@
       "label": "Self-Regulation"
     },
     {
-      "slug": "taxation",
-      "label": "Taxation"
+      "slug": "shadow-it",
+      "label": "Shadow IT"
     },
     {
-      "slug": "x402-and-l402-payment-protocols",
-      "label": "x402 and l402 payment protocols"
+      "slug": "taxation",
+      "label": "Taxation"
     },
     {
       "slug": "x402-and-l402-payment-protocols",
@@ -496,5 +510,117 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://www.govinfo.gov/content/pkg/PLAW-107publ204/html/PLAW-107publ204.htm"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://www.bis.org/bcbs/basel3.htm"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://www.fatf-gafi.org/en/topics/fatf-recommendations.html"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://iaf.nu/wp-content/uploads/2023/11/IAF_MD_26_2023.pdf"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://blog.pcisecuritystandards.org/now-is-the-time-for-organizations-to-adopt-the-future-dated-requirements-of-pci-dss-v4-x"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://www.aicpa-cima.com/topic/audit-assurance/audit-and-assurance-greater-than-soc-2"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://www.legislation.gov.uk/ukpga/2025/18/contents"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/dec_impl/2023/1795/oj"
+    },
+    {
+      "id": "10",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/dir/2022/2555/oj"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://bills.parliament.uk/bills/4035"
+    },
+    {
+      "id": "13",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2024/1623/oj"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/eu-ai-act-implementation-timeline"
+    },
+    {
+      "id": "16",
+      "rel": "standard",
+      "resource": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-99"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/publications/framework-for-developing-uk-sustainability-reporting-standards/framework-and-terms-of-reference-for-the-development-of-uk-sustainability-reporting-standards"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.europarl.europa.eu/legislative-train/package-simplification-business/file-first-omnibus-package-on-sustainability-proposal-amending-csrd-and-csddd"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.esma.europa.eu/esmas-activities/sustainable-finance/sustainability-reporting"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.fca.org.uk/publications/policy-statements/ps26-19-aligning-listed-issuers-sustainability-disclosures-international-standards"
+    },
+    {
+      "id": "21",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2023/1114/oj"
+    },
+    {
+      "id": "22",
+      "rel": "standard",
+      "resource": "https://www.fatf-gafi.org/en/publications/Fatfrecommendations/R16-update.html"
+    }
+  ]
 }

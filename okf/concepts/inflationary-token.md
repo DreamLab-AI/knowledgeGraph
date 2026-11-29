@@ -11,7 +11,6 @@ is-a:
   - urn:ngm:class:bc-token-and-asset
   - urn:ngm:class:blockchain-entity
   - urn:ngm:class:economic-mechanism
-  - urn:ngm:class:economic-mechanism
 requires:
   - urn:ngm:class:blockchain
   - urn:ngm:class:consensus-mechanism
@@ -20,10 +19,9 @@ enables:
   - urn:ngm:class:governance-token
 contrastsWith:
   - urn:ngm:class:deflationary-token
-  - urn:ngm:class:stablecoin-token
+  - urn:ngm:class:stablecoin
 uses:
   - urn:ngm:class:tokenomics
-  - urn:ngm:class:token-economics
 relatedTo:
   - urn:ngm:class:proof-of-stake
   - urn:ngm:class:proof-of-work

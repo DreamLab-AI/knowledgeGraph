@@ -12,11 +12,11 @@ is-a:
   - urn:ngm:class:control-system
 requires:
   - urn:ngm:class:rb-0067-force-torque-sensor
-  - urn:ngm:class:rb-0047-feedback-control
+  - urn:ngm:class:feedback-control
 contrastsWith:
   - urn:ngm:class:rb-0054-position-control
 relatedTo:
-  - urn:ngm:class:rb-0056-impedance-control
+  - urn:ngm:class:impedance-control
   - urn:ngm:class:rb-0057-admittance-control
   - urn:ngm:class:rb-0038-compliance
   - urn:ngm:class:rb-0094-power-and-force-limiting

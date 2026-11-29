@@ -32,7 +32,7 @@ supports:
   - urn:ngm:class:decentralised-autonomous-organisation
   - urn:ngm:class:consensus-mechanism
 relatedTo:
-  - urn:ngm:class:bitcoin-improvement-proposal
+  - urn:ngm:class:bitcoin-proof-of-work-protocol-improvement-proposals
   - urn:ngm:class:ethereum-improvement-proposal
   - urn:ngm:class:fork
   - urn:ngm:class:token-voting

@@ -26,7 +26,7 @@ uses:
   - urn:ngm:class:force-feedback
   - urn:ngm:class:real-time-rendering
 supports:
-  - urn:ngm:class:training
+  - urn:ngm:class:model-training
   - urn:ngm:class:medical-imaging
 partOf:
   - urn:ngm:class:medical-simulation

@@ -3,8 +3,8 @@ okf_version: "0.2"
 type: Class
 title: Academic Conference
 resource: urn:ngm:class:academic-conference
-domain: ai
-description: An academic conference is a periodic, structured gathering at which researchers present, discuss, and publish peer-reviewed work, serving as the primary mechanism for disseminating new findings, validating scientific claims, and setting research agendas in a discipline. Submissions are evaluated by a programme committee drawn from the research community, with accepted papers published in conferenc
+domain: artificial-intelligence
+description: "An academic conference is a recurring meeting at which researchers submit work for expert evaluation, present accepted results and discuss them with peers. In computer science and artificial intelligence the conference is itself the archival venue: peer-reviewed papers appear in published proceedings, and acceptance at a small number of flagship meetings carries much of the weight that journal pub"
 maturity: mature
 quality: 0.87
 is-a:
@@ -47,7 +47,6 @@ uses:
   - urn:ngm:class:peer-review
   - urn:ngm:class:open-review
   - urn:ngm:class:arxiv
-  - urn:ngm:class:openreview
   - urn:ngm:class:double-blind-review
 supports:
   - urn:ngm:class:artificial-intelligence-research
@@ -81,9 +80,9 @@ relatedTo:
   - urn:ngm:class:natural-language-processing
   - urn:ngm:class:computer-vision
   - urn:ngm:class:knowledge-graph
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:09:53Z"}
 ---
 
 # Academic Conference
 
-An academic conference is a periodic, structured gathering at which researchers present, discuss, and publish peer-reviewed work, serving as the primary mechanism for disseminating new findings, validating scientific claims, and setting research agendas in a discipline. Submissions are evaluated by a programme committee drawn from the research community, with accepted papers published in conference proceedings and delivered through oral presentations, poster sessions, and co-located workshops. In computer science and artificial intelligence specifically, leading venues such as NeurIPS, ICML, CVPR, and ICLR function as the primary records of scientific priority, where peer review, archival publication, and community exchange are tightly coupled rather than mediated solely through journal cycles — a structural feature that distinguishes the field from most traditional sciences and accelerates the pace at which novel results enter the community.
+An academic conference is a recurring meeting at which researchers submit work for expert evaluation, present accepted results and discuss them with peers. In computer science and artificial intelligence the conference is itself the archival venue: peer-reviewed papers appear in published proceedings, and acceptance at a small number of flagship meetings carries much of the weight that journal publication carries in other sciences.

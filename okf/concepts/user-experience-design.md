@@ -26,10 +26,8 @@ bridgesTo:
 uses:
   - urn:ngm:class:prototyping
   - urn:ngm:class:design-systems
-  - urn:ngm:class:design-systems
 supports:
   - urn:ngm:class:accessibility
-  - urn:ngm:class:user-centred-design
   - urn:ngm:class:user-centred-design
 partOf:
   - urn:ngm:class:product-design

@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: KTO
 resource: urn:ngm:class:kto
-domain: ai
+domain: artificial-intelligence
 description: "KTO (Kahneman-Tversky Optimization) is a method for aligning language models that learns from binary good or bad feedback on individual outputs rather than paired preference comparisons. Drawing on prospect theory, it defines a utility-based loss that down-weights losses relative to gains, simplifying data collection compared with preference-pair methods. It is an alternative to direct preference "
 maturity: emerging
 quality: 0.72

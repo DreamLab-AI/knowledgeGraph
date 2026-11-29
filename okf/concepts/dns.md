@@ -14,17 +14,23 @@ hasPart:
   - urn:ngm:class:authoritative-name-server
   - urn:ngm:class:dns-zone
   - urn:ngm:class:dns-record
+  - urn:ngm:class:caching
+  - urn:ngm:class:name-resolution
 requires:
   - urn:ngm:class:network-protocol
   - urn:ngm:class:udp
   - urn:ngm:class:tcp
   - urn:ngm:class:ip-addressing
+  - urn:ngm:class:ietf
 enables:
   - urn:ngm:class:http
   - urn:ngm:class:transport-layer-security
   - urn:ngm:class:content-delivery-network
   - urn:ngm:class:service-discovery
   - urn:ngm:class:email-delivery
+  - urn:ngm:class:load-balancing
+dependsOn:
+  - urn:ngm:class:network-protocol
 implements:
   - urn:ngm:class:dnssec
   - urn:ngm:class:dns-over-https
@@ -32,17 +38,28 @@ implements:
 contrastsWith:
   - urn:ngm:class:decentralised-naming
   - urn:ngm:class:blockchain-naming
+  - urn:ngm:class:ip-address
 bridgesTo:
   - urn:ngm:class:zero-knowledge-proof
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
+uses:
+  - urn:ngm:class:caching
+supports:
+  - urn:ngm:class:distributed-system
+  - urn:ngm:class:availability
 standardizedBy:
   - urn:ngm:class:ietf
   - urn:ngm:class:icann
+partOf:
+  - urn:ngm:class:network-infrastructure
 relatedTo:
   - urn:ngm:class:load-balancing
   - urn:ngm:class:anycast-routing
   - urn:ngm:class:network-security
   - urn:ngm:class:caching
+  - urn:ngm:class:network-infrastructure
+  - urn:ngm:class:infrastructure
+  - urn:ngm:class:security
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

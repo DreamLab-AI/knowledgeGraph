@@ -3,14 +3,14 @@ okf_version: "0.2"
 type: Class
 title: Mistral
 resource: urn:ngm:class:mistral
-domain: ai
+domain: artificial-intelligence
 description: Mistral is a family of language models from Mistral AI, several released as open weights. The line includes dense models and mixture-of-experts models for text generation and reasoning.
 maturity: established
 quality: 0.6
 is-a:
   - urn:ngm:class:large-language-model
 requires:
-  - urn:ngm:class:transformer
+  - urn:ngm:class:transformer-architecture
   - urn:ngm:class:attention-mechanism
 enables:
   - urn:ngm:class:retrieval-augmented-generation

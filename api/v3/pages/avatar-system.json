@@ -275,8 +275,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",
@@ -464,20 +464,16 @@
       "label": "Experience Layer"
     },
     {
+      "slug": "metaverse-platform",
+      "label": "Metaverse Platform"
+    },
+    {
       "slug": "metaverse-technology",
       "label": "Metaverse Technology"
     },
     {
-      "slug": "metaverse-platforms",
-      "label": "MetaversePlatforms"
-    },
-    {
       "slug": "microsoft-mesh",
       "label": "Microsoft Mesh"
-    },
-    {
-      "slug": "tele-026-microsoft-mesh",
-      "label": "TELE-026-microsoft-mesh"
     },
     {
       "slug": "tele-027-spatial-platform",

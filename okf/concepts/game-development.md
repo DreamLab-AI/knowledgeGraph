@@ -17,7 +17,7 @@ hasPart:
   - urn:ngm:class:audio-engineering
   - urn:ngm:class:game-physics
 requires:
-  - urn:ngm:class:graphics-processing-unit
+  - urn:ngm:class:gpu
   - urn:ngm:class:software-development-kit
 enables:
   - urn:ngm:class:simulation
@@ -33,12 +33,11 @@ bridgesTo:
   - urn:ngm:class:machine-learning
   - urn:ngm:class:spatial-computing
 uses:
-  - urn:ngm:class:procedural-content-generation
+  - urn:ngm:class:procedural-generation
   - urn:ngm:class:reinforcement-learning
   - urn:ngm:class:shader
   - urn:ngm:class:version-control
   - urn:ngm:class:generative-ai
-  - urn:ngm:class:shader
 relatedTo:
   - urn:ngm:class:software-development
   - urn:ngm:class:computer-graphics

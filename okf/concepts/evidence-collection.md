@@ -24,7 +24,7 @@ bridgesTo:
   - urn:ngm:class:blockchain
   - urn:ngm:class:artificial-intelligence
 uses:
-  - urn:ngm:class:audit-log
+  - urn:ngm:class:audit-logging
   - urn:ngm:class:chain-of-custody
   - urn:ngm:class:write-blocker
   - urn:ngm:class:cryptographic-hash

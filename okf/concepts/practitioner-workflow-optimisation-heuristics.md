@@ -12,7 +12,7 @@ is-a:
 uses:
   - urn:ngm:class:workflow-automation
 supports:
-  - urn:ngm:class:software-development-process
+  - urn:ngm:class:software-development
   - urn:ngm:class:documentation-standards
 relatedTo:
   - urn:ngm:class:prompt-engineering

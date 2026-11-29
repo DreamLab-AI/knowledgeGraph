@@ -16,7 +16,7 @@ enables:
   - urn:ngm:class:distributed-computing
 implements:
   - urn:ngm:class:message-passing
-  - urn:ngm:class:asynchronous-messaging
+  - urn:ngm:class:asynchronous-communication
 contrastsWith:
   - urn:ngm:class:shared-nothing-architecture
 uses:

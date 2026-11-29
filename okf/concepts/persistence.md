@@ -11,7 +11,7 @@ is-a:
   - urn:ngm:class:sc-content-and-assets
 requires:
   - urn:ngm:class:blockchain
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
 enables:
   - urn:ngm:class:metaverse
   - urn:ngm:class:identity-management

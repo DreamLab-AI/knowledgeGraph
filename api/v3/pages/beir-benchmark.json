@@ -4,26 +4,26 @@
   "slug": "beir-benchmark",
   "public": true,
   "classIri": "urn:ngm:class:beir-benchmark",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "BEIR (Benchmarking IR) is a heterogeneous benchmark suite for evaluating the zero-shot generalisation of information retrieval models across eighteen diverse datasets spanning domains including biomedical, legal, financial, and Wikipedia text. It measures how well retrieval systems transfer across topic domains and retrieval task types without domain-specific fine-tuning, providing a standardised framework for comparing dense, sparse, and hybrid retrieval approaches.",
+  "definition": "BEIR (Benchmarking Information Retrieval) is a heterogeneous evaluation suite for testing how well retrieval models perform on collections and tasks they were not trained on. Introduced in 2021 by researchers at TU Darmstadt, it bundles eighteen existing datasets spanning fact checking, question answering, argument retrieval, biomedical search and duplicate detection. Systems are scored zero-shot, chiefly by nDCG@10, making BEIR a standard test of retrieval generalisation.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:information-retrieval",
       "label": "Information Retrieval"
     },
     {
-      "id": "urn:ngm:class:evaluation-benchmarks-and-leaderboards",
-      "label": "Evaluation benchmarks and leaderboards"
+      "id": "urn:ngm:class:benchmark-evaluation",
+      "label": "Benchmark Evaluation"
     },
     {
       "id": "urn:ngm:class:benchmark-evaluation",
@@ -66,10 +66,6 @@
       {
         "id": "urn:ngm:class:hotpotqa",
         "label": "HotpotQA"
-      },
-      {
-        "id": "urn:ngm:class:fiqa-2018",
-        "label": "FiQA-2018"
       },
       {
         "id": "urn:ngm:class:natural-questions",
@@ -154,8 +150,8 @@
         "label": "BM25"
       },
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
         "id": "urn:ngm:class:faiss",
@@ -209,8 +205,8 @@
         "label": "BM25"
       },
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
         "id": "urn:ngm:class:ndcg-metric",
@@ -307,11 +303,6 @@
   },
   "inferredSuperClasses": [
     {
-      "id": "urn:ngm:class:ai-evaluation",
-      "label": "AI Evaluation",
-      "slug": "ai-evaluation"
-    },
-    {
       "id": "urn:ngm:class:ai-research-area",
       "label": "AI Research Area",
       "slug": "ai-research-area"
@@ -322,34 +313,9 @@
       "slug": "benchmarking"
     },
     {
-      "id": "urn:ngm:class:capability-assessment",
-      "label": "Capability Assessment",
-      "slug": "capability-assessment"
-    },
-    {
-      "id": "urn:ngm:class:empirical-methodology",
-      "label": "Empirical Methodology",
-      "slug": "empirical-methodology"
-    },
-    {
-      "id": "urn:ngm:class:measurement",
-      "label": "Measurement",
-      "slug": "measurement"
-    },
-    {
       "id": "urn:ngm:class:model-evaluation",
       "label": "Model Evaluation",
       "slug": "model-evaluation"
-    },
-    {
-      "id": "urn:ngm:class:standardised-testing",
-      "label": "Standardised Testing",
-      "slug": "standardised-testing"
-    },
-    {
-      "id": "urn:ngm:class:ai-safety",
-      "label": "AI Safety",
-      "slug": "ai-safety"
     },
     {
       "id": "urn:ngm:class:ai-technique",
@@ -370,11 +336,6 @@
       "id": "urn:ngm:class:performance-optimization",
       "label": "Performance Optimization",
       "slug": "performance-optimization"
-    },
-    {
-      "id": "urn:ngm:class:ai-governance-and-ethics",
-      "label": "AI Governance and Ethics",
-      "slug": "ai-governance-and-ethics"
     },
     {
       "id": "urn:ngm:class:artificial-intelligence-core",
@@ -417,6 +378,10 @@
         "label": "Relevance Ranking"
       },
       {
+        "id": "urn:ngm:class:benchmark-dataset",
+        "label": "Benchmark Dataset"
+      },
+      {
         "id": "urn:ngm:class:elo-rating-system",
         "label": "Elo Rating System"
       },
@@ -425,16 +390,12 @@
         "label": "Evaluation Harness"
       },
       {
+        "id": "urn:ngm:class:evaluation-metric",
+        "label": "Evaluation Metric"
+      },
+      {
         "id": "urn:ngm:class:grader",
         "label": "Grader"
-      },
-      {
-        "id": "urn:ngm:class:held-out-set",
-        "label": "Held-out Set"
-      },
-      {
-        "id": "urn:ngm:class:leaderboard",
-        "label": "Leaderboard"
       }
     ],
     "requires": [
@@ -447,6 +408,10 @@
         "label": "Tokenisation"
       },
       {
+        "id": "urn:ngm:class:benchmark-dataset",
+        "label": "Benchmark Dataset"
+      },
+      {
         "id": "urn:ngm:class:compute-infrastructure",
         "label": "Compute Infrastructure"
       },
@@ -455,20 +420,16 @@
         "label": "Curated Dataset"
       },
       {
+        "id": "urn:ngm:class:evaluation-metric",
+        "label": "Evaluation Metric"
+      },
+      {
         "id": "urn:ngm:class:ground-truth-labels",
         "label": "Ground Truth Labels"
       },
       {
         "id": "urn:ngm:class:reference-model",
         "label": "Reference Model"
-      },
-      {
-        "id": "urn:ngm:class:reproducible-protocol",
-        "label": "Reproducible Protocol"
-      },
-      {
-        "id": "urn:ngm:class:statistical-testing",
-        "label": "Statistical Significance Testing"
       }
     ],
     "enables": [
@@ -489,20 +450,20 @@
         "label": "Capability Elicitation"
       },
       {
+        "id": "urn:ngm:class:capability-evaluation",
+        "label": "Capability Evaluation"
+      },
+      {
         "id": "urn:ngm:class:capital-allocation",
         "label": "Capital Allocation"
       },
       {
-        "id": "urn:ngm:class:model-comparison",
-        "label": "Model Comparison"
+        "id": "urn:ngm:class:frontier-model-evaluation",
+        "label": "Frontier Model Evaluation"
       },
       {
-        "id": "urn:ngm:class:pre-deployment-assessment",
-        "label": "Pre-Deployment Assessment"
-      },
-      {
-        "id": "urn:ngm:class:procurement-decisions",
-        "label": "Procurement Decisions"
+        "id": "urn:ngm:class:leaderboard",
+        "label": "Leaderboard"
       }
     ],
     "dependsOn": [
@@ -519,27 +480,35 @@
         "label": "Construct Validity"
       },
       {
-        "id": "urn:ngm:class:human-annotation",
-        "label": "Human Annotation"
-      },
-      {
-        "id": "urn:ngm:class:reproducibility",
-        "label": "Reproducibility"
-      },
-      {
-        "id": "urn:ngm:class:statistical-inference",
-        "label": "Statistical Inference"
-      },
-      {
-        "id": "urn:ngm:class:test-train-separation",
-        "label": "Test-Train Separation"
-      },
-      {
         "id": "urn:ngm:class:data-annotation",
         "label": "Data Annotation"
+      },
+      {
+        "id": "urn:ngm:class:data-quality",
+        "label": "Data Quality"
+      },
+      {
+        "id": "urn:ngm:class:evaluation-harness",
+        "label": "Evaluation Harness"
+      },
+      {
+        "id": "urn:ngm:class:ground-truth-labels",
+        "label": "Ground Truth Labels"
+      },
+      {
+        "id": "urn:ngm:class:human-annotation",
+        "label": "Human Annotation"
       }
     ],
     "implements": [
+      {
+        "id": "urn:ngm:class:benchmark-standard",
+        "label": "Benchmark Standard"
+      },
+      {
+        "id": "urn:ngm:class:benchmarking",
+        "label": "Benchmarking"
+      },
       {
         "id": "urn:ngm:class:bradley-terry-aggregation",
         "label": "Bradley-Terry Aggregation"
@@ -563,14 +532,6 @@
       {
         "id": "urn:ngm:class:pass-at-k-metric",
         "label": "Pass at k Metric"
-      },
-      {
-        "id": "urn:ngm:class:win-rate-calculation",
-        "label": "Win Rate Calculation"
-      },
-      {
-        "id": "urn:ngm:class:benchmark-standard",
-        "label": "Benchmark Standard"
       }
     ],
     "contrastsWith": [
@@ -591,20 +552,20 @@
         "label": "Academic Peer Review"
       },
       {
-        "id": "urn:ngm:class:real-world-deployment-evaluation",
-        "label": "Real-World Deployment Evaluation"
-      },
-      {
-        "id": "urn:ngm:class:red-teaming",
-        "label": "Red-Teaming"
-      },
-      {
-        "id": "urn:ngm:class:third-party-verification",
-        "label": "Third-Party Audit"
-      },
-      {
         "id": "urn:ngm:class:ai-benchmark-epistemological-critique",
         "label": "AI Benchmark Epistemological Critique"
+      },
+      {
+        "id": "urn:ngm:class:heuristic-evaluation",
+        "label": "Heuristic Evaluation"
+      },
+      {
+        "id": "urn:ngm:class:human-evaluation",
+        "label": "Human Evaluation"
+      },
+      {
+        "id": "urn:ngm:class:real-world-deployment-evaluation",
+        "label": "Real-World Deployment Evaluation"
       }
     ],
     "bridgesTo": [
@@ -621,8 +582,8 @@
         "label": "AI Infrastructure"
       },
       {
-        "id": "urn:ngm:class:knowledge-graphs",
-        "label": "Knowledge Graphs"
+        "id": "urn:ngm:class:knowledge-graph",
+        "label": "Knowledge Graph"
       },
       {
         "id": "urn:ngm:class:multimodal-ai-architecture-ai",
@@ -655,24 +616,24 @@
         "label": "Vector Database"
       },
       {
-        "id": "urn:ngm:class:word-embeddings",
-        "label": "Word Embeddings"
+        "id": "urn:ngm:class:word-embedding",
+        "label": "Word Embedding"
       },
       {
         "id": "urn:ngm:class:adversarial-generation",
         "label": "Adversarial Generation"
       },
       {
+        "id": "urn:ngm:class:benchmark-dataset",
+        "label": "Benchmark Dataset"
+      },
+      {
+        "id": "urn:ngm:class:cross-validation",
+        "label": "Cross-Validation"
+      },
+      {
         "id": "urn:ngm:class:crowdsourcing",
         "label": "Crowdsourcing"
-      },
-      {
-        "id": "urn:ngm:class:expert-annotation",
-        "label": "Expert Annotation"
-      },
-      {
-        "id": "urn:ngm:class:large-language-model",
-        "label": "Large Language Model"
       }
     ],
     "supports": [
@@ -689,27 +650,31 @@
         "label": "Capability Forecasting"
       },
       {
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
+      },
+      {
+        "id": "urn:ngm:class:deep-learning",
+        "label": "Deep Learning"
+      },
+      {
         "id": "urn:ngm:class:frontier-safety-framework",
         "label": "Frontier Safety Framework"
       },
       {
-        "id": "urn:ngm:class:preparedness-framework",
-        "label": "Preparedness Framework"
+        "id": "urn:ngm:class:large-language-model",
+        "label": "Large Language Model"
       },
       {
-        "id": "urn:ngm:class:research-prioritisation",
-        "label": "Research Prioritisation"
-      },
-      {
-        "id": "urn:ngm:class:responsible-scaling-policy",
-        "label": "Responsible Scaling Policy"
-      },
-      {
-        "id": "urn:ngm:class:computer-vision",
-        "label": "Computer Vision"
+        "id": "urn:ngm:class:natural-language-processing",
+        "label": "Natural Language Processing"
       }
     ],
     "standardizedBy": [
+      {
+        "id": "urn:ngm:class:benchmark-standard",
+        "label": "Benchmark Standard"
+      },
       {
         "id": "urn:ngm:class:evaluation-harness",
         "label": "EleutherAI lm-evaluation-harness"
@@ -735,22 +700,14 @@
         "label": "UK AI Safety Institute"
       },
       {
-        "id": "urn:ngm:class:benchmark-standard",
-        "label": "Benchmark Standard"
-      },
-      {
-        "id": "urn:ngm:class:bletchley-declaration",
-        "label": "Bletchley Declaration"
+        "id": "urn:ngm:class:alan-turing-institute",
+        "label": "Alan Turing Institute"
       }
     ],
     "partOf": [
       {
         "id": "urn:ngm:class:natural-language-processing",
         "label": "Natural Language Processing"
-      },
-      {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
       },
       {
         "id": "urn:ngm:class:artificial-intelligence",
@@ -771,8 +728,16 @@
         "label": "Approximate Nearest Neighbour"
       },
       {
-        "id": "urn:ngm:class:ai-evaluation",
-        "label": "AI Evaluation"
+        "id": "urn:ngm:class:ai-alignment",
+        "label": "AI Alignment"
+      },
+      {
+        "id": "urn:ngm:class:ai-benchmark-epistemological-critique",
+        "label": "AI Benchmark Epistemological Critique"
+      },
+      {
+        "id": "urn:ngm:class:ai-ethics",
+        "label": "AI Ethics"
       },
       {
         "id": "urn:ngm:class:ai-governance",
@@ -781,14 +746,6 @@
       {
         "id": "urn:ngm:class:ai-model-card",
         "label": "Model Card"
-      },
-      {
-        "id": "urn:ngm:class:ai-safety",
-        "label": "AI Safety"
-      },
-      {
-        "id": "urn:ngm:class:alignment",
-        "label": "Alignment"
       }
     ]
   },
@@ -822,7 +779,7 @@
       "label": "Natural Language Processing"
     },
     {
-      "slug": "transformer",
+      "slug": "transformer-architecture",
       "label": "Transformer"
     }
   ],
@@ -840,21 +797,222 @@
       "label": "ColBERT"
     },
     {
+      "slug": "cross-encoder",
+      "label": "Cross-Encoder"
+    },
+    {
       "slug": "glue-benchmark",
       "label": "GLUE Benchmark"
     },
     {
-      "slug": "retrieval-augmented-generation-rag",
-      "label": "Retrieval Augmented Generation - RAG"
+      "slug": "ms-marco",
+      "label": "MS MARCO"
+    },
+    {
+      "slug": "neural-information-retrieval",
+      "label": "Neural Information Retrieval"
+    },
+    {
+      "slug": "retrieval-augmented-generation",
+      "label": "retrieval-augmented generation"
+    },
+    {
+      "slug": "splade",
+      "label": "SPLADE"
     },
     {
       "slug": "semantic-search",
       "label": "Semantic Search"
+    },
+    {
+      "slug": "sentence-transformers",
+      "label": "Sentence Transformers"
+    },
+    {
+      "slug": "trec-deep-learning-track",
+      "label": "TREC Deep Learning Track"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2004.04906"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1611.09268"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2104.08663"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://github.com/beir-cellar/beir"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2005.04474"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2306.07471"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.nowpublishers.com/article/Details/INR-019"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2007.00808"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2104.06967"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2107.05720"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2205.04733"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2004.12832"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2112.01488"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2112.09118"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2212.03533"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2212.09741"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2401.00368"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2402.03216"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2405.17428"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2503.07891"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2506.05176"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2210.07316"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2502.13595"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2506.21182"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://leaderboard.mteb.org/"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2412.08329"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2311.17136"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2407.12883"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2402.11891"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2005.11401"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2307.03172"
+    },
+    {
+      "id": "32",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2009.02252"
+    },
+    {
+      "id": "33",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1901.04085"
+    },
+    {
+      "id": "34",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/2026.bionlp-1.9.pdf"
+    },
+    {
+      "id": "35",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/2025.findings-emnlp.481.pdf"
+    }
+  ]
 }

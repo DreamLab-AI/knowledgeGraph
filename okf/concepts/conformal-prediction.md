@@ -3,8 +3,8 @@ okf_version: "0.2"
 type: Class
 title: Conformal Prediction
 resource: urn:ngm:class:conformal-prediction
-domain: ai
-description: Conformal prediction is a distribution-free, model-agnostic framework for producing statistically valid prediction sets or intervals that are guaranteed to contain the true outcome with a user-specified probability, using only the mild assumption of exchangeability over the data. A held-out calibration set and a nonconformity score function are sufficient to construct finite-sample marginal covera
+domain: artificial-intelligence
+description: "Conformal prediction is a distribution-free framework for turning the output of any predictive model into prediction sets or intervals that contain the true outcome with a user-chosen probability. It needs only a held-out calibration set and the assumption that calibration and test data are exchangeable. The guarantee holds in finite samples and for any underlying model, so it is widely used as a "
 maturity: emerging
 quality: 0.9
 is-a:
@@ -61,7 +61,6 @@ supports:
   - urn:ngm:class:drug-discovery
   - urn:ngm:class:autonomous-system
   - urn:ngm:class:natural-language-processing
-  - urn:ngm:class:autonomous-system
   - urn:ngm:class:computer-vision
   - urn:ngm:class:time-series-forecasting
   - urn:ngm:class:multi-label-classification
@@ -87,9 +86,9 @@ relatedTo:
   - urn:ngm:class:natural-language-inference
   - urn:ngm:class:logistic-regression
   - urn:ngm:class:bayesian-optimisation
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:30:00Z"}
 ---
 
 # Conformal Prediction
 
-Conformal prediction is a distribution-free, model-agnostic framework for producing statistically valid prediction sets or intervals that are guaranteed to contain the true outcome with a user-specified probability, using only the mild assumption of exchangeability over the data. A held-out calibration set and a nonconformity score function are sufficient to construct finite-sample marginal coverage guarantees for any base predictor — ranging from linear models and neural networks to Gaussian processes and large language models. The framework unifies classification (prediction sets), regression (prediction intervals), and sequence generation (conformal risk control), and has become a cornerstone method for trustworthy AI deployment in safety-critical and regulated domains.
+Conformal prediction is a distribution-free framework for turning the output of any predictive model into prediction sets or intervals that contain the true outcome with a user-chosen probability. It needs only a held-out calibration set and the assumption that calibration and test data are exchangeable. The guarantee holds in finite samples and for any underlying model, so it is widely used as a wrapper for modern machine-learning systems.

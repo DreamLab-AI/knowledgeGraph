@@ -12,7 +12,7 @@ is-a:
   - urn:ngm:class:robot-dynamics
 dependsOn:
   - urn:ngm:class:rb-0022-robot-dynamics
-  - urn:ngm:class:rb-0064-computed-torque-control
+  - urn:ngm:class:computed-torque-control
 uses:
   - urn:ngm:class:actuator
   - urn:ngm:class:servo-motor

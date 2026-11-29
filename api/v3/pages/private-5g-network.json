@@ -113,8 +113,8 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:cloud-native-architecture",
-        "label": "Cloud-Native Architecture"
+        "id": "urn:ngm:class:cloud-native",
+        "label": "Cloud Native"
       },
       {
         "id": "urn:ngm:class:spectrum-allocation",
@@ -213,10 +213,6 @@
         "label": "6G Network Slice"
       },
       {
-        "id": "urn:ngm:class:ai-driven-network-operations",
-        "label": "AI-Driven Network Operations"
-      },
-      {
         "id": "urn:ngm:class:artificial-intelligence-operations",
         "label": "AI-Driven Network Operations"
       },
@@ -239,6 +235,10 @@
       {
         "id": "urn:ngm:class:governance",
         "label": "Governance"
+      },
+      {
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
       }
     ],
     "uses": [
@@ -261,6 +261,10 @@
       {
         "id": "urn:ngm:class:software-defined-networking",
         "label": "Software-Defined Networking"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -273,8 +277,8 @@
         "label": "Content Delivery Network"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:latency-management-protocol",
@@ -319,8 +323,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [

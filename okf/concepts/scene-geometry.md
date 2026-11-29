@@ -28,7 +28,7 @@ bridgesTo:
 uses:
   - urn:ngm:class:point-cloud
   - urn:ngm:class:photogrammetry
-  - urn:ngm:class:slam
+  - urn:ngm:class:simultaneous-localisation-and-mapping
 supports:
   - urn:ngm:class:rendering
   - urn:ngm:class:scene-understanding

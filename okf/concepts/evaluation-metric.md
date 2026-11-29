@@ -3,8 +3,8 @@ okf_version: "0.2"
 type: Class
 title: Evaluation Metric
 resource: urn:ngm:class:evaluation-metric
-domain: ai
-description: An evaluation metric is a quantitative or qualitative measure used to assess the performance, quality, or behaviour of a machine learning model, algorithm, or system against a defined objective. Metrics are computed over held-out test data or through human judgement protocols and provide the empirical basis for model comparison, selection, and deployment decisions. The choice of metric directly sh
+domain: artificial-intelligence
+description: An evaluation metric is a quantitative score used to judge how well a machine learning model or AI system performs a defined task, computed on held-out data, against reference answers or through structured human judgement. Unlike a training loss, it need not be differentiable and is chosen to reflect what matters in deployment. Metric choice shapes model selection, tuning, comparison, reporting an
 maturity: established
 quality: 0.75
 is-a:
@@ -28,8 +28,6 @@ hasPart:
 requires:
   - urn:ngm:class:ground-truth-labels
   - urn:ngm:class:test-dataset
-  - urn:ngm:class:evaluation-harness
-  - urn:ngm:class:ground-truth-labels
   - urn:ngm:class:evaluation-harness
   - urn:ngm:class:annotation-schema
 enables:
@@ -65,7 +63,6 @@ supports:
   - urn:ngm:class:ai-governance
   - urn:ngm:class:machine-learning
   - urn:ngm:class:responsible-ai
-  - urn:ngm:class:machine-learning
   - urn:ngm:class:regulatory-compliance
   - urn:ngm:class:ai-model-card
 standardizedBy:
@@ -80,13 +77,11 @@ relatedTo:
   - urn:ngm:class:goodharts-law
   - urn:ngm:class:calibration
   - urn:ngm:class:ai-model-card
-  - urn:ngm:class:goodhart-s-law
-  - urn:ngm:class:ai-model-card
   - urn:ngm:class:data-drift
-  - urn:ngm:class:distributional-shift
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:distribution-shift
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Evaluation Metric
 
-An evaluation metric is a quantitative or qualitative measure used to assess the performance, quality, or behaviour of a machine learning model, algorithm, or system against a defined objective. Metrics are computed over held-out test data or through human judgement protocols and provide the empirical basis for model comparison, selection, and deployment decisions. The choice of metric directly shapes what properties a model optimises for during training and what trade-offs are made between competing objectives such as accuracy, fairness, and calibration. Metric selection is therefore a first-class design decision whose consequences cascade from training dynamics through to safety, governance, and societal impact.
+An evaluation metric is a quantitative score used to judge how well a machine learning model or AI system performs a defined task, computed on held-out data, against reference answers or through structured human judgement. Unlike a training loss, it need not be differentiable and is chosen to reflect what matters in deployment. Metric choice shapes model selection, tuning, comparison, reporting and regulatory documentation.

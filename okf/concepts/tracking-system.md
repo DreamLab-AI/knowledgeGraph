@@ -8,17 +8,17 @@ description: "A Tracking System is a hardware and software assembly that continu
 maturity: established
 quality: 0.8
 is-a:
-  - urn:ngm:class:spatial-tracking-system
+  - urn:ngm:class:spatial-tracking
 enables:
   - urn:ngm:class:augmented-reality
   - urn:ngm:class:surgical-navigation
   - urn:ngm:class:autonomous-navigation
 uses:
-  - urn:ngm:class:imu
+  - urn:ngm:class:inertial-measurement-unit
   - urn:ngm:class:computer-vision
   - urn:ngm:class:lidar
   - urn:ngm:class:sensor-fusion
-  - urn:ngm:class:slam
+  - urn:ngm:class:simultaneous-localisation-and-mapping
 relatedTo:
   - urn:ngm:class:pose-estimation
   - urn:ngm:class:spatial-mapping

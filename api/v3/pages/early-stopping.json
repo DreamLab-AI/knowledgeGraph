@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A regularisation technique that terminates model training when validation performance ceases to improve for a configurable number of epochs (the patience parameter), preventing overfitting by restoring the best checkpoint before performance degraded. Early stopping balances training progress against generalisation to unseen data and is most effective when combined with other regularisation techniques such as dropout and weight decay.",
+  "definition": "Early stopping is a regularisation technique for iteratively trained models in which training is halted before the optimisation has converged, usually once performance on held-out validation data stops improving. By ending training at the point of best generalisation, it limits overfitting to the training set. It is standard in neural network training, gradient boosting and hyperparameter search, and costs almost nothing beyond a validation split.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:sc-content-and-assets",
@@ -184,8 +184,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",
@@ -349,5 +349,77 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Early_stopping"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://keras.io/api/callbacks/early_stopping/"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://link.springer.com/chapter/10.1007/3-540-49430-8_3"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.deeplearningbook.org/contents/regularization.html"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://link.springer.com/article/10.1007/s00365-006-0663-2"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://lightning.ai/docs/pytorch/stable/common/early_stopping.html"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://huggingface.co/docs/transformers/main_classes/callback"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.GradientBoostingClassifier.html"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://scikit-learn.org/stable/modules/generated/sklearn.neural_network.MLPClassifier.html"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://xgboost.readthedocs.io/en/stable/python/python_api.html"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1603.06560"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://optuna.readthedocs.io/en/stable/reference/pruners.html"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1912.02292"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2201.02177"
+    }
+  ]
 }

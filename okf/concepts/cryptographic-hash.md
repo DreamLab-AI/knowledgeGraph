@@ -16,7 +16,7 @@ requires:
   - urn:ngm:class:hash-function
   - urn:ngm:class:one-way-function
 enables:
-  - urn:ngm:class:digital-signatures
+  - urn:ngm:class:digital-signature
   - urn:ngm:class:merkle-tree
   - urn:ngm:class:proof-of-work
   - urn:ngm:class:password-hashing
@@ -31,7 +31,7 @@ contrastsWith:
   - urn:ngm:class:symmetric-encryption
   - urn:ngm:class:checksums
 bridgesTo:
-  - urn:ngm:class:ai-agent-system
+  - urn:ngm:class:ai-agent
   - urn:ngm:class:decentralised-identity
   - urn:ngm:class:supply-chain-provenance
 uses:

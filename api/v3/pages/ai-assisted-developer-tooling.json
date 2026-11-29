@@ -9,18 +9,14 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Coding Support encompasses AI-assisted tools, IDE integrations, and agent frameworks that augment software developers with capabilities including inline completion, code generation, automated refactoring, debugging assistance, and test generation. Tools range from general-purpose LLM-backed assistants to domain-specific coding agents operating on full codebases.",
+  "definition": "AI-assisted developer tooling is software that applies large language models to programming work, from inline completion and chat in an editor to agents that plan changes, edit many files, run commands and tests, and open pull requests. It sits within software engineering and is delivered through IDE extensions, command-line tools, repository-hosted services and open-weight models run locally, increasingly connected to external systems through shared protocols.",
   "subClassOf": [
-    {
-      "id": "urn:ngm:class:software-engineering",
-      "label": "Software Engineering"
-    },
     {
       "id": "urn:ngm:class:software-engineering",
       "label": "Software Engineering"
@@ -122,8 +118,8 @@
         "label": "DevOps"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:programming-language",
@@ -182,12 +178,12 @@
         "label": "API Gateway"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:platform-engineering",
@@ -278,6 +274,10 @@
       {
         "id": "urn:ngm:class:type-theory",
         "label": "Type Theory"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -320,8 +320,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -394,5 +394,77 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://github.blog/ai-and-ml/github-copilot/agent-mode-101-all-about-github-copilots-powerful-mode/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://github.blog/ai-and-ml/github-copilot/whats-new-with-github-copilot-coding-agent/"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://github.blog/developer-skills/github/less-todo-more-done-the-difference-between-coding-agent-and-agent-mode-in-github-copilot/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.linuxfoundation.org/press/linux-foundation-announces-the-formation-of-the-Agentic-ai-foundation"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://openai.com/index/agentic-ai-foundation"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.linuxfoundation.org/press/agentic-ai-foundation-announces-four-new-projects-agent-skills-open-responses-openenv-and-opensandbox"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2302.06590"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://github.blog/news-insights/research/does-github-copilot-improve-code-quality-heres-what-the-data-says/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2308.02312"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2108.09293"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://github.com/SWE-bench/SWE-bench"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://huggingface.co/papers/2403.03163"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://sourcegraph.com/blog/sunsetting-cody-future-of-code-intelligence"
+    }
+  ]
 }

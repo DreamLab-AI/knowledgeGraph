@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Google DeepMind
 resource: urn:ngm:class:google-ai-technology-corporation-deep-mind
-domain: ai
+domain: artificial-intelligence
 description: Google DeepMind is an AI research and development division of Alphabet Inc., formed in April 2023 by the merger of Google Brain (founded 2011) and DeepMind (founded 2010, acquired by Google in 2014). It is responsible for foundational breakthroughs in reinforcement learning, protein structure prediction (AlphaFold), and large-scale multimodal AI (Gemini), and pursues both long-term fundamental res
 maturity: established
 quality: 0.74
@@ -35,7 +35,7 @@ bridgesTo:
 uses:
   - urn:ngm:class:deep-learning
   - urn:ngm:class:large-language-model
-  - urn:ngm:class:multi-agent-systems
+  - urn:ngm:class:multi-agent-system
 supports:
   - urn:ngm:class:drug-discovery
   - urn:ngm:class:climate-modelling

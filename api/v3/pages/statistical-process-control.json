@@ -92,10 +92,6 @@
       {
         "id": "urn:ngm:class:process-control",
         "label": "Process Control"
-      },
-      {
-        "id": "urn:ngm:class:industrial-automation",
-        "label": "Industrial Automation"
       }
     ],
     "standardizedBy": [],
@@ -264,7 +260,7 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
@@ -285,10 +281,6 @@
       }
     ],
     "relatedTo": [
-      {
-        "id": "urn:ngm:class:computer-vision",
-        "label": "Computer Vision"
-      },
       {
         "id": "urn:ngm:class:robo-actuation-and-control",
         "label": "Actuation and Control"

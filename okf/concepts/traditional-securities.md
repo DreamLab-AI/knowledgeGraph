@@ -11,7 +11,7 @@ is-a:
   - urn:ngm:class:blockchain
   - urn:ngm:class:financial-instruments
 requires:
-  - urn:ngm:class:regulatory-conformance
+  - urn:ngm:class:regulatory-compliance
 dependsOn:
   - urn:ngm:class:centralised-exchange
 contrastsWith:
@@ -23,7 +23,7 @@ bridgesTo:
 supports:
   - urn:ngm:class:capital-markets
 standardizedBy:
-  - urn:ngm:class:regulatory-conformance
+  - urn:ngm:class:regulatory-compliance
 partOf:
   - urn:ngm:class:capital-markets
 relatedTo:

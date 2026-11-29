@@ -25,14 +25,12 @@ requires:
   - urn:ngm:class:third-party-verification
   - urn:ngm:class:risk-assessment
   - urn:ngm:class:supplier-identification
-  - urn:ngm:class:third-party-verification
   - urn:ngm:class:worker-voice-mechanism
 enables:
   - urn:ngm:class:conflict-mineral-tracking
   - urn:ngm:class:consumer-trust
   - urn:ngm:class:living-wage
   - urn:ngm:class:worker-rights
-  - urn:ngm:class:conflict-mineral-tracking
   - urn:ngm:class:deforestation-free-commodities
   - urn:ngm:class:modern-slavery-eradication
   - urn:ngm:class:child-labour-prevention
@@ -91,7 +89,6 @@ relatedTo:
   - urn:ngm:class:fair-trade
   - urn:ngm:class:modern-slavery-act-2015
   - urn:ngm:class:rana-plaza
-  - urn:ngm:class:conflict-mineral-tracking
   - urn:ngm:class:apple-supplier-responsibility
   - urn:ngm:class:tony-s-chocolonely
   - urn:ngm:class:corporate-sustainability-due-diligence-directive

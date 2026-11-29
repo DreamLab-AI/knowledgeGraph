@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A very small electronic payment, typically fractions of a cent to a few dollars, processed automatically within digital environments to enable low-value, high-frequency transactions that are economically infeasible with traditional payment infrastructure.",
+  "definition": "A micropayment is a digital payment of very small value, usually below a few euros and often a fraction of a cent, made online, by mobile or between machines for goods or services delivered at once. No fixed threshold is agreed. What sets it apart is cost: the amount is too small to process economically on card or bank rails, so it depends on low-fee mechanisms such as off-chain payment channels, ecash mints, stablecoin layer 2 networks or tokenised-deposit ledgers.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:digital-payment-system",
@@ -44,8 +44,36 @@
         "label": "Fee Calculation"
       },
       {
-        "id": "urn:ngm:class:settlement",
-        "label": "Settlement Mechanism"
+        "id": "urn:ngm:class:fedimint",
+        "label": "Fedimint"
+      },
+      {
+        "id": "urn:ngm:class:payment-channel",
+        "label": "Payment Channel"
+      },
+      {
+        "id": "urn:ngm:class:stacker-news",
+        "label": "Stacker News"
+      },
+      {
+        "id": "urn:ngm:class:cashu",
+        "label": "Cashu"
+      },
+      {
+        "id": "urn:ngm:class:ecash",
+        "label": "ecash"
+      },
+      {
+        "id": "urn:ngm:class:lightning-and-similar-l2",
+        "label": "Lightning and Similar L2"
+      },
+      {
+        "id": "urn:ngm:class:nostr",
+        "label": "Nostr"
+      },
+      {
+        "id": "urn:ngm:class:nostr-zaps",
+        "label": "Nostr Zaps"
       }
     ],
     "requires": [
@@ -66,8 +94,28 @@
         "label": "Payment Network"
       },
       {
-        "id": "urn:ngm:class:authentication",
-        "label": "Cryptographic Authentication"
+        "id": "urn:ngm:class:bitcoin-proof-of-work-protocol",
+        "label": "Bitcoin Proof-of-Work Protocol"
+      },
+      {
+        "id": "urn:ngm:class:bitcoin-proof-of-work-protocol-technical-overview",
+        "label": "Bitcoin Technical Overview"
+      },
+      {
+        "id": "urn:ngm:class:blockchain-network",
+        "label": "Blockchain Network"
+      },
+      {
+        "id": "urn:ngm:class:cryptography",
+        "label": "Cryptography"
+      },
+      {
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
+      },
+      {
+        "id": "urn:ngm:class:cryptographic-hash-function",
+        "label": "Cryptographic Hash Function"
       }
     ],
     "enables": [
@@ -88,8 +136,36 @@
         "label": "Pay-Per-Use Models"
       },
       {
-        "id": "urn:ngm:class:instant-settlement",
-        "label": "Instant Settlements"
+        "id": "urn:ngm:class:financial-inclusion",
+        "label": "Financial Inclusion"
+      },
+      {
+        "id": "urn:ngm:class:internet-of-things",
+        "label": "Internet of Things"
+      },
+      {
+        "id": "urn:ngm:class:agentic-internet",
+        "label": "Agentic Internet"
+      },
+      {
+        "id": "urn:ngm:class:agent",
+        "label": "Agent"
+      },
+      {
+        "id": "urn:ngm:class:cli-multi-agent-systems",
+        "label": "CLI Multi-Agent Systems"
+      },
+      {
+        "id": "urn:ngm:class:creator-economy",
+        "label": "Creator Economy"
+      },
+      {
+        "id": "urn:ngm:class:pay-per-request",
+        "label": "Pay-Per-Request"
+      },
+      {
+        "id": "urn:ngm:class:ai-agent-payments",
+        "label": "AI Agent Payments"
       }
     ],
     "dependsOn": [
@@ -104,13 +180,78 @@
       {
         "id": "urn:ngm:class:central-bank-digital-currency",
         "label": "Central Bank Digital Currency"
+      },
+      {
+        "id": "urn:ngm:class:bitcoin-proof-of-work-protocol-technical-overview",
+        "label": "Bitcoin Technical Overview"
+      },
+      {
+        "id": "urn:ngm:class:cryptography",
+        "label": "Cryptography"
+      },
+      {
+        "id": "urn:ngm:class:bitcoin-proof-of-work-protocol-value-proposition",
+        "label": "Bitcoin Value Proposition"
+      },
+      {
+        "id": "urn:ngm:class:blockchain-network",
+        "label": "Blockchain Network"
+      },
+      {
+        "id": "urn:ngm:class:zero-knowledge-proof",
+        "label": "Zero Knowledge Proofs"
+      },
+      {
+        "id": "urn:ngm:class:threshold-cryptography",
+        "label": "Threshold Cryptography"
       }
     ],
-    "implements": [],
+    "implements": [
+      {
+        "id": "urn:ngm:class:fedimint",
+        "label": "Fedimint"
+      },
+      {
+        "id": "urn:ngm:class:blockchain-as-a-service",
+        "label": "Blockchain As A Service"
+      },
+      {
+        "id": "urn:ngm:class:btc-layer-3",
+        "label": "BTC Layer 3"
+      },
+      {
+        "id": "urn:ngm:class:cashu",
+        "label": "Cashu"
+      },
+      {
+        "id": "urn:ngm:class:lightning-and-similar-l2",
+        "label": "Lightning and Similar L2"
+      },
+      {
+        "id": "urn:ngm:class:nostr",
+        "label": "Nostr"
+      }
+    ],
     "contrastsWith": [
       {
         "id": "urn:ngm:class:traditional-banking",
         "label": "Traditional Banking Transfer"
+      },
+      {
+        "id": "urn:ngm:class:subscription-model",
+        "label": "Subscription Model"
+      },
+      {
+        "id": "urn:ngm:class:advertising-revenue",
+        "label": "Advertising Revenue"
+      },
+      {
+        "id": "urn:ngm:class:aml-kyc-compliance",
+        "label": "AML KYC Compliance"
+      },
+      {
+        "id": "urn:ngm:class:central-bank-digital-currency",
+        "label": "Central Bank Digital Currency"
       }
     ],
     "bridgesTo": [
@@ -125,6 +266,14 @@
       {
         "id": "urn:ngm:class:internet-of-things",
         "label": "Internet of Things"
+      },
+      {
+        "id": "urn:ngm:class:bc-defi-and-economics",
+        "label": "DeFi and Economics"
+      },
+      {
+        "id": "urn:ngm:class:payment-system",
+        "label": "Payment System"
       }
     ],
     "uses": [
@@ -135,9 +284,70 @@
       {
         "id": "urn:ngm:class:central-bank-digital-currency",
         "label": "Central Bank Digital Currency"
+      },
+      {
+        "id": "urn:ngm:class:zero-knowledge-proof",
+        "label": "Zero-Knowledge Proof"
+      },
+      {
+        "id": "urn:ngm:class:cashu",
+        "label": "Cashu"
+      },
+      {
+        "id": "urn:ngm:class:cbdc-frameworks",
+        "label": "CBDC Frameworks"
+      },
+      {
+        "id": "urn:ngm:class:lightning-and-similar-l2",
+        "label": "Lightning and Similar L2"
+      },
+      {
+        "id": "urn:ngm:class:nostr",
+        "label": "Nostr"
+      },
+      {
+        "id": "urn:ngm:class:zero-knowledge-proof",
+        "label": "Zero Knowledge Proofs"
+      },
+      {
+        "id": "urn:ngm:class:l-402",
+        "label": "L402"
+      },
+      {
+        "id": "urn:ngm:class:x-402",
+        "label": "X402"
       }
     ],
-    "supports": [],
+    "supports": [
+      {
+        "id": "urn:ngm:class:stacker-news",
+        "label": "Stacker News"
+      },
+      {
+        "id": "urn:ngm:class:agent",
+        "label": "Agent"
+      },
+      {
+        "id": "urn:ngm:class:ai-adoption",
+        "label": "AI Adoption"
+      },
+      {
+        "id": "urn:ngm:class:constitutional-ai-training-methodology-language-model-family",
+        "label": "Constitutional AI Language Model Family"
+      },
+      {
+        "id": "urn:ngm:class:competition-in-ai",
+        "label": "Competition in AI"
+      },
+      {
+        "id": "urn:ngm:class:nostr",
+        "label": "Nostr"
+      },
+      {
+        "id": "urn:ngm:class:remittances",
+        "label": "Remittances"
+      }
+    ],
     "standardizedBy": [
       {
         "id": "urn:ngm:class:w3c-payment-request-api",
@@ -146,6 +356,26 @@
       {
         "id": "urn:ngm:class:iso-20022",
         "label": "ISO 20022"
+      },
+      {
+        "id": "urn:ngm:class:aml-kyc-compliance",
+        "label": "AML KYC Compliance"
+      },
+      {
+        "id": "urn:ngm:class:blockchain-interoperability",
+        "label": "Blockchain Interoperability"
+      },
+      {
+        "id": "urn:ngm:class:cbdc-frameworks",
+        "label": "CBDC Frameworks"
+      },
+      {
+        "id": "urn:ngm:class:lightning-and-similar-l2",
+        "label": "Lightning and Similar L2"
+      },
+      {
+        "id": "urn:ngm:class:nostr",
+        "label": "Nostr"
       }
     ],
     "partOf": [
@@ -166,6 +396,66 @@
       {
         "id": "urn:ngm:class:financial-inclusion",
         "label": "Financial Inclusion"
+      },
+      {
+        "id": "urn:ngm:class:infra-computing-and-cloud",
+        "label": "Computing and Cloud"
+      },
+      {
+        "id": "urn:ngm:class:payment-system",
+        "label": "Payment Systems"
+      },
+      {
+        "id": "urn:ngm:class:digital-finance",
+        "label": "Digital Finance"
+      },
+      {
+        "id": "urn:ngm:class:bitcoin-proof-of-work-protocol",
+        "label": "Bitcoin Proof-of-Work Protocol"
+      },
+      {
+        "id": "urn:ngm:class:blockchain-network",
+        "label": "Blockchain Network"
+      },
+      {
+        "id": "urn:ngm:class:lightning-and-similar-l2",
+        "label": "Lightning and Similar L2"
+      },
+      {
+        "id": "urn:ngm:class:money",
+        "label": "Money"
+      },
+      {
+        "id": "urn:ngm:class:ai-search",
+        "label": "AI Search"
+      },
+      {
+        "id": "urn:ngm:class:constitutional-ai-training-methodology-language-model-family",
+        "label": "Constitutional AI Language Model Family"
+      },
+      {
+        "id": "urn:ngm:class:bitcoin-proof-of-work-protocol-as-money",
+        "label": "Bitcoin As Money"
+      },
+      {
+        "id": "urn:ngm:class:bitcoin-proof-of-work-protocol-etf",
+        "label": "Bitcoin ETF"
+      },
+      {
+        "id": "urn:ngm:class:bitcoin-proof-of-work-protocol-value-proposition",
+        "label": "Bitcoin Value Proposition"
+      },
+      {
+        "id": "urn:ngm:class:blockchain-interoperability",
+        "label": "Blockchain Interoperability"
+      },
+      {
+        "id": "urn:ngm:class:btc-layer-3",
+        "label": "BTC Layer 3"
+      },
+      {
+        "id": "urn:ngm:class:stablecoin",
+        "label": "Stablecoin"
       }
     ]
   },
@@ -243,8 +533,8 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:blockchain-network",
-        "label": "Blockchain Network"
+        "id": "urn:ngm:class:aml-kyc-compliance",
+        "label": "AML KYC Compliance"
       },
       {
         "id": "urn:ngm:class:cryptographic-key-management",
@@ -255,10 +545,6 @@
         "label": "Identity Verification"
       },
       {
-        "id": "urn:ngm:class:kyc-aml-compliance",
-        "label": "KYC/AML Compliance"
-      },
-      {
         "id": "urn:ngm:class:payment-gateway",
         "label": "Payment Gateway"
       },
@@ -267,22 +553,22 @@
         "label": "Cryptographic Protocol"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       },
       {
         "id": "urn:ngm:class:network-security",
         "label": "Network Security"
+      },
+      {
+        "id": "urn:ngm:class:data-centre",
+        "label": "Data Center"
       }
     ],
     "enables": [
       {
         "id": "urn:ngm:class:cross-border-payments",
         "label": "Cross-Border Payments"
-      },
-      {
-        "id": "urn:ngm:class:micropayments",
-        "label": "Micropayments"
       },
       {
         "id": "urn:ngm:class:virtual-transactions",
@@ -307,6 +593,10 @@
       {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
+      },
+      {
+        "id": "urn:ngm:class:distributed-collaboration",
+        "label": "Distributed Collaboration"
       }
     ],
     "dependsOn": [
@@ -375,6 +665,10 @@
       {
         "id": "urn:ngm:class:tokenization",
         "label": "Tokenisation"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -421,8 +715,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -433,10 +727,6 @@
       {
         "id": "urn:ngm:class:fraud-detection",
         "label": "Fraud Detection"
-      },
-      {
-        "id": "urn:ngm:class:economic-layer",
-        "label": "Economic Layer"
       },
       {
         "id": "urn:ngm:class:systemic-risk",
@@ -457,6 +747,10 @@
       {
         "id": "urn:ngm:class:data-management",
         "label": "Data Management"
+      },
+      {
+        "id": "urn:ngm:class:infra-network-and-comms",
+        "label": "Network and Communication"
       }
     ]
   },
@@ -528,24 +822,344 @@
     {
       "slug": "virtual-economy",
       "label": "VirtualEconomyDomain"
+    },
+    {
+      "slug": "advertising-revenue",
+      "label": "Advertising Revenue"
+    },
+    {
+      "slug": "andreessen-horowitz-a16z-crypto-state-of-crypto-report-2025",
+      "label": "Andreessen Horowitz a16z Crypto State of Crypto Report 2025"
+    },
+    {
+      "slug": "ar-xiv-2412-19384-internet-of-value-blockchain-lightning-micropayments-2024",
+      "label": "arXiv 2412.19384 Internet of Value Blockchain Lightning Micropayments 2024"
+    },
+    {
+      "slug": "beres-et-al-2021-cryptoeconomic-traffic-analysis-bitcoin-lightning-ar-xiv-2002-06998",
+      "label": "Beres et al 2021 Cryptoeconomic Traffic Analysis Bitcoin Lightning arXiv 2002.06998"
+    },
+    {
+      "slug": "bis-project-agor-quarterly-review-2024",
+      "label": "BIS Project Agor\u00e1 Quarterly Review 2024"
+    },
+    {
+      "slug": "bis-working-paper-cross-border-payments-tokenised-deposits-2024",
+      "label": "BIS Working Paper Cross-Border Payments Tokenised Deposits 2024"
+    },
+    {
+      "slug": "calle-2023-cashu-nut-specification-git-hub",
+      "label": "Calle 2023 Cashu NUT Specification GitHub"
+    },
+    {
+      "slug": "ccaf-cambridge-bitcoin-electricity-consumption-index-2024",
+      "label": "CCAF Cambridge Bitcoin Electricity Consumption Index 2024"
+    },
+    {
+      "slug": "ccaf-global-cryptoasset-benchmarking-study-2024",
+      "label": "CCAF Global Cryptoasset Benchmarking Study 2024"
+    },
+    {
+      "slug": "chaum-1982-blind-signatures-for-untraceable-payments",
+      "label": "Chaum 1982 Blind Signatures for Untraceable Payments"
+    },
+    {
+      "slug": "coinbase-x402-protocol-cloudflare-september-2025",
+      "label": "Coinbase X402 Protocol Cloudflare September 2025"
+    },
+    {
+      "slug": "digital-finance",
+      "label": "Digital Finance"
+    },
+    {
+      "slug": "fedimint",
+      "label": "Fedimint"
+    },
+    {
+      "slug": "financial-inclusion",
+      "label": "Financial Inclusion"
+    },
+    {
+      "slug": "fishburn-odlyzko-siders-1997-fixed-fee-versus-unit-pricing-first-monday",
+      "label": "Fishburn Odlyzko Siders 1997 Fixed Fee versus Unit Pricing First Monday"
+    },
+    {
+      "slug": "ic3-re-imperial-college-centre-cryptocurrency-research-engineering-2024",
+      "label": "IC3RE Imperial College Centre Cryptocurrency Research Engineering 2024"
+    },
+    {
+      "slug": "io-t",
+      "label": "IoT"
+    },
+    {
+      "slug": "johansson-et-al-2022-fedimint-federated-chaumian-mints",
+      "label": "Johansson et al 2022 Fedimint Federated Chaumian Mints"
+    },
+    {
+      "slug": "kahneman-tversky-1979-prospect-theory",
+      "label": "Kahneman Tversky 1979 Prospect Theory"
+    },
+    {
+      "slug": "lightning-labs-l402-documentation-aperture-proxy-2024",
+      "label": "Lightning Labs L402 Documentation Aperture Proxy 2024"
+    },
+    {
+      "slug": "malavolta-et-al-2019-anonymous-multi-hop-locks-acm-ccs",
+      "label": "Malavolta et al 2019 Anonymous Multi-Hop Locks ACM CCS"
+    },
+    {
+      "slug": "nielsen-1998-the-case-for-micropayments-nngroup",
+      "label": "Nielsen 1998 The Case for Micropayments NNGroup"
+    },
+    {
+      "slug": "nip-57-nostr-improvement-proposal-zaps-2023",
+      "label": "NIP-57 Nostr Improvement Proposal Zaps 2023"
+    },
+    {
+      "slug": "nip-61-nutzap-bearer-token-protocol-2024",
+      "label": "NIP-61 Nutzap Bearer Token Protocol 2024"
+    },
+    {
+      "slug": "nostr-zaps",
+      "label": "Nostr Zaps"
+    },
+    {
+      "slug": "odlyzko-2003-the-case-against-micropayments",
+      "label": "Odlyzko 2003 The Case Against Micropayments"
+    },
+    {
+      "slug": "payment-channel",
+      "label": "Payment Channel"
+    },
+    {
+      "slug": "payment-systems",
+      "label": "Payment Systems"
+    },
+    {
+      "slug": "pickhardt-richter-2021-optimally-reliable-cheap-payment-flows-lightning",
+      "label": "Pickhardt Richter 2021 Optimally Reliable Cheap Payment Flows Lightning"
+    },
+    {
+      "slug": "poon-dryja-2016-the-bitcoin-lightning-network-white-paper",
+      "label": "Poon Dryja 2016 The Bitcoin Lightning Network White Paper"
+    },
+    {
+      "slug": "rivest-shamir-1996-pay-word-and-micro-mint",
+      "label": "Rivest Shamir 1996 PayWord and MicroMint"
+    },
+    {
+      "slug": "sablier-v2-documentation-streaming-payments-2023",
+      "label": "Sablier V2 Documentation Streaming Payments 2023"
+    },
+    {
+      "slug": "stablecoins",
+      "label": "Stablecoins"
+    },
+    {
+      "slug": "stacker-news",
+      "label": "Stacker News"
+    },
+    {
+      "slug": "subscription-models",
+      "label": "Subscription Models"
+    },
+    {
+      "slug": "superfluid-protocol-whitepaper-real-time-finance-2021",
+      "label": "Superfluid Protocol Whitepaper Real-Time Finance 2021"
+    },
+    {
+      "slug": "szabo-1999-micropayments-and-mental-transaction-costs",
+      "label": "Szabo 1999 Micropayments and Mental Transaction Costs"
+    },
+    {
+      "slug": "thaler-1985-mental-accounting-consumer-choice",
+      "label": "Thaler 1985 Mental Accounting Consumer Choice"
+    },
+    {
+      "slug": "traditional-banking",
+      "label": "Traditional Banking"
+    },
+    {
+      "slug": "zero-knowledge-proofs",
+      "label": "Zero Knowledge Proofs"
+    },
+    {
+      "slug": "agentic-internet",
+      "label": "Agentic Internet"
+    },
+    {
+      "slug": "agent",
+      "label": "Agents"
+    },
+    {
+      "slug": "ai-adoption",
+      "label": "AI Adoption"
+    },
+    {
+      "slug": "ai-diagram-tools",
+      "label": "AI Diagram Tools"
+    },
+    {
+      "slug": "ai-search",
+      "label": "AI Search"
+    },
+    {
+      "slug": "ai-video",
+      "label": "AI Video"
+    },
+    {
+      "slug": "algorithmic-bias-and-variance",
+      "label": "Algorithmic Bias and Variance"
+    },
+    {
+      "slug": "aml-kyc-compliance",
+      "label": "AML KYC Compliance"
+    },
+    {
+      "slug": "anthropic-claude",
+      "label": "Anthropic Claude"
+    },
+    {
+      "slug": "bitcoin",
+      "label": "Bitcoin"
+    },
+    {
+      "slug": "bitcoin-as-money",
+      "label": "Bitcoin As Money"
+    },
+    {
+      "slug": "bitcoin-etf",
+      "label": "Bitcoin ETF"
+    },
+    {
+      "slug": "bitcoin-mining",
+      "label": "Bitcoin Mining"
+    },
+    {
+      "slug": "bitcoin-technical-overview",
+      "label": "Bitcoin Technical Overview"
+    },
+    {
+      "slug": "bitcoin-value-proposition",
+      "label": "Bitcoin Value Proposition"
+    },
+    {
+      "slug": "blockchain-as-a-service",
+      "label": "Blockchain As A Service"
+    },
+    {
+      "slug": "blockchain-interoperability",
+      "label": "Blockchain Interoperability"
+    },
+    {
+      "slug": "blockchain-network",
+      "label": "Blockchain Network"
+    },
+    {
+      "slug": "btc-layer-3",
+      "label": "BTC Layer 3"
+    },
+    {
+      "slug": "cashu",
+      "label": "Cashu"
+    },
+    {
+      "slug": "cbdc-frameworks",
+      "label": "CBDC Frameworks"
+    },
+    {
+      "slug": "central-bank-digital-currency",
+      "label": "CBDCs"
+    },
+    {
+      "slug": "chat-gpt",
+      "label": "ChatGPT"
+    },
+    {
+      "slug": "cli-multi-agent-systems",
+      "label": "CLI Multi-Agent Systems"
+    },
+    {
+      "slug": "competition-in-ai",
+      "label": "Competition in AI"
+    },
+    {
+      "slug": "creator-economy",
+      "label": "Creator Economy"
+    },
+    {
+      "slug": "cryptography",
+      "label": "Cryptography"
+    },
+    {
+      "slug": "ecash",
+      "label": "Ecash"
+    },
+    {
+      "slug": "lightning-and-similar-l2",
+      "label": "Lightning and Similar L2"
+    },
+    {
+      "slug": "money",
+      "label": "Money"
+    },
+    {
+      "slug": "open-ai",
+      "label": "OpenAI"
+    },
+    {
+      "slug": "smart-contracts",
+      "label": "Smart Contracts"
     }
   ],
   "backlinks": [
+    {
+      "slug": "bitcoin-as-money",
+      "label": "Bitcoin As Money"
+    },
+    {
+      "slug": "bitcoin-technical-overview",
+      "label": "Bitcoin Technical Overview"
+    },
+    {
+      "slug": "cashu",
+      "label": "Cashu"
+    },
+    {
+      "slug": "central-bank-digital-currency",
+      "label": "Central Bank Digital Currency"
+    },
+    {
+      "slug": "digital-payment-system",
+      "label": "Digital Payment System"
+    },
     {
       "slug": "etsi-domain-virtual-economy",
       "label": "ETSI_Domain_Virtual_Economy"
     },
     {
-      "slug": "l-402-protocol",
-      "label": "L402 Protocol"
+      "slug": "instant-value-settlement",
+      "label": "Instant value settlement"
     },
     {
       "slug": "l-402",
       "label": "L402"
     },
     {
+      "slug": "layer-2",
+      "label": "Layer 2"
+    },
+    {
+      "slug": "lightning-network",
+      "label": "Lightning Network"
+    },
+    {
       "slug": "lightning-and-similar-l2",
       "label": "Lightning and Similar L2"
+    },
+    {
+      "slug": "music-and-audio",
+      "label": "Music and Audio"
     },
     {
       "slug": "perception-system",
@@ -554,6 +1168,14 @@
     {
       "slug": "rgb-and-client-side-validation",
       "label": "RGB and Client Side Validation"
+    },
+    {
+      "slug": "stablecoin-regulation",
+      "label": "Stablecoin Regulation"
+    },
+    {
+      "slug": "state-channel",
+      "label": "State Channel"
     },
     {
       "slug": "telecollaboration-and-telepresence",
@@ -568,5 +1190,202 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "ecb-micropayments-2023",
+      "rel": "reference",
+      "resource": "https://www.ecb.europa.eu/pub/pdf/other/ecb.micropaymentsimpactonnpaymentsecosystem202308~bb92cda8ce.en.pdf"
+    },
+    {
+      "id": "spark-micropayment-glossary",
+      "rel": "reference",
+      "resource": "https://www.spark.money/glossary/micropayment"
+    },
+    {
+      "id": "amboss-micropayment",
+      "rel": "reference",
+      "resource": "https://amboss.tech/learn/glossary/micropayment"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://link.springer.com/chapter/10.1007/978-1-4757-0602-4_18"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://people.csail.mit.edu/rivest/pubs/RS96a.pdf"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.nngroup.com/articles/the-case-for-micropayments/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://nakamotoinstitute.org/library/micropayments-and-mental-transaction-costs/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www-users.cse.umn.edu/~odlyzko/doc/case.against.micropayments.pdf"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://firstmonday.org/ojs/index.php/fm/article/view/535"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://lightning.network/lightning-network-paper.pdf"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://github.com/lightning/bolts"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2107.05322"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2002.06998"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.ndss-symposium.org/ndss-paper/anonymous-multi-hop-locks-for-blockchain-scalability-and-interoperability/"
+    },
+    {
+      "id": "15",
+      "rel": "standard",
+      "resource": "https://github.com/cashubtc/nuts"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://fedimint.org"
+    },
+    {
+      "id": "17",
+      "rel": "standard",
+      "resource": "https://docs.lightning.engineering/the-lightning-network/l402"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://blog.cloudflare.com/x402/"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://cloud.google.com/blog/products/ai-machine-learning/announcing-agents-to-payments-ap2-protocol"
+    },
+    {
+      "id": "20",
+      "rel": "standard",
+      "resource": "https://github.com/nostr-protocol/nips/blob/master/57.md"
+    },
+    {
+      "id": "21",
+      "rel": "standard",
+      "resource": "https://github.com/nostr-protocol/nips/blob/master/61.md"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://lightningaddress.com"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://stacker.news"
+    },
+    {
+      "id": "24",
+      "rel": "standard",
+      "resource": "https://github.com/Podcastindex-org/podcast-namespace/blob/main/value/value.md"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://docs.sablier.com"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://docs.superfluid.finance"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://www.bis.org/media-releases/20240403-project-agora-central-banks-and-banking-sector-embark-major-project-explore-tokenisation-cross"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://www.bankofengland.co.uk/the-digital-pound"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://tether.io/news/tether-to-launch-usdt-on-rgb-expanding-native-bitcoin-stablecoin-support/"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2412.19384"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://basicattentiontoken.org/static-assets/documents/BasicAttentionTokenWhitePaper-4.pdf"
+    },
+    {
+      "id": "32",
+      "rel": "reference",
+      "resource": "https://doi.org/10.2307/1914185"
+    },
+    {
+      "id": "33",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1287/mksc.4.3.199"
+    },
+    {
+      "id": "34",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1287/mksc.17.1.4"
+    },
+    {
+      "id": "35",
+      "rel": "reference",
+      "resource": "https://www.fatf-gafi.org/en/publications/Fatfrecommendations/Guidance-rba-virtual-assets-2021.html"
+    },
+    {
+      "id": "36",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2023/1114/oj"
+    },
+    {
+      "id": "37",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/hmrc-internal-manuals/cryptoassets-manual"
+    },
+    {
+      "id": "38",
+      "rel": "reference",
+      "resource": "https://www.imperial.ac.uk/cryptocurrency/"
+    },
+    {
+      "id": "39",
+      "rel": "reference",
+      "resource": "https://www.ed.ac.uk/informatics/blockchain"
+    }
+  ]
 }

@@ -127,6 +127,10 @@
         "label": "Electronic Design Automation"
       },
       {
+        "id": "urn:ngm:class:energy-consumption",
+        "label": "Energy Consumption"
+      },
+      {
         "id": "urn:ngm:class:foundry",
         "label": "Semiconductor Foundry"
       },
@@ -149,16 +153,16 @@
       {
         "id": "urn:ngm:class:depth-sensing",
         "label": "Depth Sensing"
-      },
-      {
-        "id": "urn:ngm:class:low-latency",
-        "label": "Low Latency"
       }
     ],
     "enables": [
       {
         "id": "urn:ngm:class:bitcoin-proof-of-work-protocol-mining",
         "label": "Bitcoin Mining"
+      },
+      {
+        "id": "urn:ngm:class:digital-signal-processing",
+        "label": "Digital Signal Processing"
       },
       {
         "id": "urn:ngm:class:hardware-acceleration",
@@ -173,20 +177,16 @@
         "label": "Inference Hardware"
       },
       {
+        "id": "urn:ngm:class:mining",
+        "label": "Mining"
+      },
+      {
         "id": "urn:ngm:class:neural-processing-unit",
         "label": "Neural Processing Unit"
       },
       {
-        "id": "urn:ngm:class:edge-computing",
-        "label": "Edge Computing"
-      },
-      {
-        "id": "urn:ngm:class:embedded-system",
-        "label": "Embedded System"
-      },
-      {
-        "id": "urn:ngm:class:on-device-inference",
-        "label": "On-Device Inference"
+        "id": "urn:ngm:class:parallel-processing",
+        "label": "Parallel Processing"
       }
     ],
     "dependsOn": [
@@ -199,8 +199,8 @@
         "label": "Supply Chain Management"
       },
       {
-        "id": "urn:ngm:class:semiconductor-fabrication",
-        "label": "Semiconductor Fabrication"
+        "id": "urn:ngm:class:semiconductor-manufacturing",
+        "label": "Semiconductor Manufacturing"
       },
       {
         "id": "urn:ngm:class:supply-chain",
@@ -213,8 +213,16 @@
         "label": "Cryptographic Hashing"
       },
       {
+        "id": "urn:ngm:class:hardware-acceleration",
+        "label": "Hardware Acceleration"
+      },
+      {
         "id": "urn:ngm:class:matrix-multiplication",
         "label": "Matrix Multiplication"
+      },
+      {
+        "id": "urn:ngm:class:sha-256",
+        "label": "SHA-256"
       }
     ],
     "contrastsWith": [
@@ -225,6 +233,10 @@
       {
         "id": "urn:ngm:class:fpga",
         "label": "FPGA"
+      },
+      {
+        "id": "urn:ngm:class:gpu",
+        "label": "GPU"
       },
       {
         "id": "urn:ngm:class:gpu-compute",
@@ -291,6 +303,14 @@
         "label": "Chiplet Architecture"
       },
       {
+        "id": "urn:ngm:class:cryptographic-hash-function",
+        "label": "Cryptographic Hash Function"
+      },
+      {
+        "id": "urn:ngm:class:sha-256",
+        "label": "SHA-256"
+      },
+      {
         "id": "urn:ngm:class:computer-vision",
         "label": "Computer Vision"
       },
@@ -305,17 +325,21 @@
       {
         "id": "urn:ngm:class:gpu-computing",
         "label": "GPU Computing"
-      },
-      {
-        "id": "urn:ngm:class:hand-tracking",
-        "label": "Hand Tracking"
-      },
-      {
-        "id": "urn:ngm:class:haptic-feedback",
-        "label": "Haptic Feedback"
       }
     ],
     "supports": [
+      {
+        "id": "urn:ngm:class:bitcoin",
+        "label": "Bitcoin"
+      },
+      {
+        "id": "urn:ngm:class:block-reward",
+        "label": "Block Reward"
+      },
+      {
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
+      },
       {
         "id": "urn:ngm:class:artificial-intelligence",
         "label": "Artificial Intelligence"
@@ -335,10 +359,6 @@
       {
         "id": "urn:ngm:class:ai-ethics",
         "label": "AI Ethics"
-      },
-      {
-        "id": "urn:ngm:class:explainable-ai",
-        "label": "Explainable AI"
       }
     ],
     "standardizedBy": [
@@ -361,6 +381,10 @@
     ],
     "partOf": [
       {
+        "id": "urn:ngm:class:mining",
+        "label": "Mining"
+      },
+      {
         "id": "urn:ngm:class:semiconductor-industry",
         "label": "Semiconductor Industry"
       },
@@ -371,12 +395,24 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:computer-hardware",
+        "label": "Computer Hardware"
+      },
+      {
         "id": "urn:ngm:class:embedded-system",
         "label": "Embedded System"
       },
       {
+        "id": "urn:ngm:class:gpu",
+        "label": "GPU"
+      },
+      {
         "id": "urn:ngm:class:hardware-component",
         "label": "Hardware Component"
+      },
+      {
+        "id": "urn:ngm:class:mining-hardware",
+        "label": "Mining Hardware"
       },
       {
         "id": "urn:ngm:class:node-shrink",
@@ -389,18 +425,6 @@
       {
         "id": "urn:ngm:class:firmware",
         "label": "Firmware"
-      },
-      {
-        "id": "urn:ngm:class:hardware-abstraction",
-        "label": "Hardware Abstraction"
-      },
-      {
-        "id": "urn:ngm:class:hardware-and-edge",
-        "label": "Hardware and Edge"
-      },
-      {
-        "id": "urn:ngm:class:hardware-security-module",
-        "label": "Hardware Security Module"
       }
     ]
   },

@@ -221,6 +221,11 @@
       "slug": "economic-systems"
     },
     {
+      "id": "urn:ngm:class:financial-technology",
+      "label": "Financial Technology",
+      "slug": "financial-technology"
+    },
+    {
       "id": "urn:ngm:class:infrastructure",
       "label": "Infrastructure",
       "slug": "infrastructure"
@@ -234,6 +239,11 @@
       "id": "urn:ngm:class:artificial-intelligence",
       "label": "Artificial Intelligence",
       "slug": "artificial-intelligence"
+    },
+    {
+      "id": "urn:ngm:class:digital-economy",
+      "label": "Digital Economy",
+      "slug": "digital-economy"
     },
     {
       "id": "urn:ngm:class:infra-data-management",
@@ -287,8 +297,8 @@
         "label": "Reasonable Assurance Opinion"
       },
       {
-        "id": "urn:ngm:class:science-based-target",
-        "label": "Science-Based Target"
+        "id": "urn:ngm:class:science-based-targets",
+        "label": "Science Based Targets"
       }
     ],
     "requires": [
@@ -369,8 +379,8 @@
         "label": "Emission Factor Database"
       },
       {
-        "id": "urn:ngm:class:greenhouse-gas-protocol",
-        "label": "Greenhouse Gas Protocol"
+        "id": "urn:ngm:class:ghg-protocol",
+        "label": "GHG Protocol"
       },
       {
         "id": "urn:ngm:class:national-inventory-reports",
@@ -471,28 +481,28 @@
         "label": "Control System"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:ai-energy-optimisation",
         "label": "AI Energy Optimisation"
       },
       {
+        "id": "urn:ngm:class:digital-identity",
+        "label": "Digital Identity"
+      },
+      {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:telecollaboration",
-        "label": "Telecollaboration"
+        "id": "urn:ngm:class:federated-learning",
+        "label": "Federated Learning"
       },
       {
-        "id": "urn:ngm:class:ai-governance-and-ethics",
-        "label": "AI Governance and Ethics"
-      },
-      {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
+        "id": "urn:ngm:class:supply-chain-management",
+        "label": "Supply Chain Management"
       }
     ],
     "uses": [
@@ -597,14 +607,28 @@
         "label": "IFRS S2"
       }
     ],
+    "partOf": [
+      {
+        "id": "urn:ngm:class:regulatory-compliance",
+        "label": "Regulatory Compliance"
+      },
+      {
+        "id": "urn:ngm:class:financial-services",
+        "label": "Financial Services"
+      }
+    ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:cdp",
+        "id": "urn:ngm:class:chrome-devtools-protocol",
         "label": "CDP"
       },
       {
         "id": "urn:ngm:class:corporate-sustainability-due-diligence-directive",
         "label": "Corporate Sustainability Due Diligence Directive"
+      },
+      {
+        "id": "urn:ngm:class:corporate-sustainability-reporting",
+        "label": "Corporate Sustainability Reporting"
       },
       {
         "id": "urn:ngm:class:dws-greenwashing-settlement",
@@ -625,10 +649,6 @@
       {
         "id": "urn:ngm:class:european-commission",
         "label": "European Commission"
-      },
-      {
-        "id": "urn:ngm:class:fca",
-        "label": "FCA"
       }
     ]
   },
@@ -637,6 +657,10 @@
     {
       "slug": "carbon-footprint-measurement",
       "label": "Carbon Footprint Measurement"
+    },
+    {
+      "slug": "disclosure",
+      "label": "Disclosure"
     },
     {
       "slug": "double-materiality",

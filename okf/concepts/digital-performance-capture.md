@@ -12,7 +12,6 @@ is-a:
 hasPart:
   - urn:ngm:class:facial-capture-system
   - urn:ngm:class:motion-capture
-  - urn:ngm:class:motion-capture
   - urn:ngm:class:voice-recording-system
   - urn:ngm:class:real-time-solver
 requires:

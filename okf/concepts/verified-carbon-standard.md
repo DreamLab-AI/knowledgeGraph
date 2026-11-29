@@ -11,9 +11,11 @@ is-a:
   - urn:ngm:class:carbon-markets
 requires:
   - urn:ngm:class:carbon-accounting
+  - urn:ngm:class:carbon-markets
 enables:
   - urn:ngm:class:carbon-credits
   - urn:ngm:class:carbon-offset
+  - urn:ngm:class:regulatory-compliance
 dependsOn:
   - urn:ngm:class:carbon-accounting
 implements:
@@ -22,13 +24,14 @@ contrastsWith:
   - urn:ngm:class:carbon-offset
 bridgesTo:
   - urn:ngm:class:climate-change-mitigation
+  - urn:ngm:class:carbon-registry
 uses:
   - urn:ngm:class:carbon-accounting
 supports:
   - urn:ngm:class:carbon-markets
   - urn:ngm:class:climate-finance
 standardizedBy:
-  - urn:ngm:class:standards-organization
+  - urn:ngm:class:standards-body
 partOf:
   - urn:ngm:class:carbon-markets
 relatedTo:

@@ -31,7 +31,6 @@ uses:
 supports:
   - urn:ngm:class:robotics
   - urn:ngm:class:autonomous-system
-  - urn:ngm:class:autonomous-system
 relatedTo:
   - urn:ngm:class:standards
   - urn:ngm:class:governance

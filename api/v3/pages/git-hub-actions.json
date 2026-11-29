@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A CI/CD automation platform integrated into GitHub that executes workflow pipelines triggered by repository events, schedules, or manual dispatch. GitHub Actions enables ML model training, data versioning with DVC, experiment tracking with MLflow, fairness testing, Docker container builds, and scheduled retraining, making it the standard orchestration layer for MLOps pipelines on GitHub-hosted or self-hosted runners.",
+  "definition": "GitHub Actions is the workflow automation and continuous integration platform built into GitHub. Workflows, written as YAML files in a repository, start in response to events such as pushes, pull requests, schedules or manual dispatch, and run jobs on GitHub-hosted or self-hosted runners. Beyond building and testing software, it is widely used to orchestrate machine learning pipelines, container builds, deployments and repository housekeeping.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:software-engineering",
@@ -114,8 +114,8 @@
         "label": "DevOps"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:programming-language",
@@ -174,12 +174,12 @@
         "label": "API Gateway"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:platform-engineering",
@@ -312,8 +312,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -357,5 +357,87 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://github.blog/changelog/2019-11-11-github-actions-is-generally-available/"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://docs.github.com/en/actions/concepts/runners/github-hosted-runners"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://docs.github.com/en/actions/reference/limits.md"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://docs.github.com/en/actions/reference/runners/larger-runners"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://github.blog/changelog/2025-12-16-coming-soon-simpler-pricing-and-a-better-experience-for-github-actions/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://github.blog/changelog/2026-01-01-reduced-pricing-for-github-hosted-runners-usage/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://dev.to/kalemi/github-actions-pricing-changes-in-2026-4g0j"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://docs.github.com/en/actions/concepts/security/openid-connect"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.cisa.gov/news-events/alerts/2025/03/18/supply-chain-compromise-third-party-tj-actionschanged-files-cve-2025-30066-and-reviewdogaction"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://github.blog/news-insights/product-news/whats-coming-to-our-github-actions-2026-security-roadmap/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://medialegacy1.dev.to/jessehouwing/keep-the-creepy-crawlies-out-of-you-workflows-securing-github-actions-in-2026-2np0"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://doc.dvc.org/example-scenarios/ci-cd-for-machine-learning"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://github.com/iterative/cml"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://cml.dev/doc/cml-with-dvc"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://mlflow.org/docs/latest/model-registry"
+    }
+  ]
 }

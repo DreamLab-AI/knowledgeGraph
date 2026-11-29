@@ -18,8 +18,8 @@
   "definition": "PostgreSQL is an open-source, ACID-compliant object-relational database management system (ORDBMS) that extends the SQL standard with features such as table inheritance, function overloading, and a rich type system including arrays, JSON, and user-defined types. It supports both relational and document storage paradigms, advanced indexing strategies including GIN, GiST, BRIN, and B-tree, and full-text search, making it a versatile choice for analytical and transactional workloads. Developed from the POSTGRES project at UC Berkeley (1986), it has been maintained as free software since 1996 and is widely regarded as the most standards-compliant open-source relational database.",
   "subClassOf": [
     {
-      "id": "urn:ngm:class:database-system",
-      "label": "Database System"
+      "id": "urn:ngm:class:database",
+      "label": "Database"
     }
   ],
   "entityType": "Class",
@@ -61,8 +61,8 @@
         "label": "Machine Learning"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       }
     ],
     "uses": [
@@ -129,14 +129,14 @@
       "slug": "data-management"
     },
     {
-      "id": "urn:ngm:class:infra-data-management",
-      "label": "Data Management (Infrastructure)",
-      "slug": "infra-data-management"
-    },
-    {
       "id": "urn:ngm:class:infrastructure",
       "label": "Infrastructure",
       "slug": "infrastructure"
+    },
+    {
+      "id": "urn:ngm:class:infra-data-management",
+      "label": "Data Management (Infrastructure)",
+      "slug": "infra-data-management"
     },
     {
       "id": "urn:ngm:class:cat-ai-infrastructure",
@@ -157,39 +157,47 @@
   "inheritedRelations": {
     "hasPart": [
       {
+        "id": "urn:ngm:class:caching",
+        "label": "Caching"
+      },
+      {
+        "id": "urn:ngm:class:columnar-storage",
+        "label": "Columnar Storage"
+      },
+      {
+        "id": "urn:ngm:class:graph-database",
+        "label": "Graph Database"
+      },
+      {
         "id": "urn:ngm:class:index-structure",
         "label": "Index Structure"
+      },
+      {
+        "id": "urn:ngm:class:nosql-database",
+        "label": "NoSQL Databases"
+      },
+      {
+        "id": "urn:ngm:class:persistence",
+        "label": "Persistence"
       },
       {
         "id": "urn:ngm:class:query-engine",
         "label": "Query Engine"
       },
       {
-        "id": "urn:ngm:class:storage-engine",
-        "label": "Storage Engine"
-      },
-      {
-        "id": "urn:ngm:class:transaction-manager",
-        "label": "Transaction Manager"
-      },
-      {
-        "id": "urn:ngm:class:data-catalogue",
-        "label": "Data Catalogue"
-      },
-      {
-        "id": "urn:ngm:class:data-governance",
-        "label": "Data Governance"
-      },
-      {
-        "id": "urn:ngm:class:data-integration",
-        "label": "Data Integration"
-      },
-      {
-        "id": "urn:ngm:class:data-lake",
-        "label": "Data Lake"
+        "id": "urn:ngm:class:relational-database",
+        "label": "Relational Databases"
       }
     ],
     "requires": [
+      {
+        "id": "urn:ngm:class:concurrency-control",
+        "label": "Concurrency Control"
+      },
+      {
+        "id": "urn:ngm:class:data-integrity",
+        "label": "Data Integrity"
+      },
       {
         "id": "urn:ngm:class:file-system",
         "label": "File System"
@@ -203,24 +211,16 @@
         "label": "Operating System"
       },
       {
-        "id": "urn:ngm:class:access-control",
-        "label": "Access Control"
+        "id": "urn:ngm:class:query-processing",
+        "label": "Query Processing"
       },
       {
-        "id": "urn:ngm:class:data-security",
-        "label": "Data Security"
+        "id": "urn:ngm:class:schema",
+        "label": "Schema"
       },
       {
-        "id": "urn:ngm:class:data-storage",
-        "label": "Data Storage"
-      },
-      {
-        "id": "urn:ngm:class:data-centre",
-        "label": "Data Center"
-      },
-      {
-        "id": "urn:ngm:class:hardware",
-        "label": "Hardware"
+        "id": "urn:ngm:class:storage-systems",
+        "label": "Storage Systems"
       }
     ],
     "enables": [
@@ -233,28 +233,46 @@
         "label": "Data Analytics"
       },
       {
+        "id": "urn:ngm:class:data-engineering",
+        "label": "Data Engineering"
+      },
+      {
         "id": "urn:ngm:class:data-persistence",
         "label": "Data Persistence"
       },
       {
+        "id": "urn:ngm:class:data-pipeline",
+        "label": "Data Pipeline"
+      },
+      {
+        "id": "urn:ngm:class:data-warehousing",
+        "label": "Data Warehousing"
+      },
+      {
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
+      },
+      {
         "id": "urn:ngm:class:query-processing",
         "label": "Query Processing"
+      }
+    ],
+    "dependsOn": [
+      {
+        "id": "urn:ngm:class:disaster-recovery",
+        "label": "Disaster Recovery"
       },
       {
-        "id": "urn:ngm:class:transaction-manager",
-        "label": "Transaction Management"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
-        "id": "urn:ngm:class:federated-learning",
-        "label": "Federated Learning"
+        "id": "urn:ngm:class:operating-system",
+        "label": "Operating Systems"
       },
       {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
-      },
-      {
-        "id": "urn:ngm:class:regulatory-compliance",
-        "label": "Regulatory Compliance"
+        "id": "urn:ngm:class:scalability",
+        "label": "Scalability"
       }
     ],
     "implements": [
@@ -269,9 +287,17 @@
       {
         "id": "urn:ngm:class:relational-model",
         "label": "Relational Model"
+      },
+      {
+        "id": "urn:ngm:class:structured-query-language",
+        "label": "Structured Query Language"
       }
     ],
     "contrastsWith": [
+      {
+        "id": "urn:ngm:class:caching",
+        "label": "Caching"
+      },
       {
         "id": "urn:ngm:class:file-system",
         "label": "File System"
@@ -279,6 +305,10 @@
       {
         "id": "urn:ngm:class:in-memory-data-store",
         "label": "In-Memory Data Store"
+      },
+      {
+        "id": "urn:ngm:class:memory-store",
+        "label": "In-Memory Data Stores"
       },
       {
         "id": "urn:ngm:class:data-hoarding",
@@ -299,6 +329,10 @@
         "label": "Distributed Ledger"
       },
       {
+        "id": "urn:ngm:class:knowledge-graph",
+        "label": "Knowledge Graph"
+      },
+      {
         "id": "urn:ngm:class:machine-learning-discipline-pipeline",
         "label": "Machine Learning Pipeline"
       },
@@ -317,26 +351,58 @@
       {
         "id": "urn:ngm:class:metaverse-technology",
         "label": "Metaverse Technology"
-      },
-      {
-        "id": "urn:ngm:class:data",
-        "label": "Data"
       }
     ],
     "uses": [
       {
+        "id": "urn:ngm:class:access-control",
+        "label": "Access Control"
+      },
+      {
+        "id": "urn:ngm:class:caching",
+        "label": "Caching"
+      },
+      {
+        "id": "urn:ngm:class:indexing",
+        "label": "Indexing"
+      },
+      {
+        "id": "urn:ngm:class:replication",
+        "label": "Replication"
+      },
+      {
         "id": "urn:ngm:class:structured-query-language",
         "label": "Structured Query Language"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
+      {
+        "id": "urn:ngm:class:access-control",
+        "label": "Access Control"
+      },
       {
         "id": "urn:ngm:class:backup-and-recovery",
         "label": "Backup and Recovery"
       },
       {
+        "id": "urn:ngm:class:data-governance",
+        "label": "Data Governance"
+      },
+      {
         "id": "urn:ngm:class:data-replication",
         "label": "Data Replication"
+      },
+      {
+        "id": "urn:ngm:class:high-availability",
+        "label": "High Availability"
+      },
+      {
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:role-based-access-control",
@@ -345,22 +411,6 @@
       {
         "id": "urn:ngm:class:ai-infrastructure",
         "label": "AI Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:business-intelligence",
-        "label": "Business Intelligence"
-      },
-      {
-        "id": "urn:ngm:class:knowledge-graph",
-        "label": "Knowledge Graph"
-      },
-      {
-        "id": "urn:ngm:class:fault-tolerance",
-        "label": "Fault Tolerance"
-      },
-      {
-        "id": "urn:ngm:class:high-availability",
-        "label": "High Availability"
       }
     ],
     "standardizedBy": [
@@ -385,11 +435,15 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
+      {
+        "id": "urn:ngm:class:cloud-computing",
+        "label": "Cloud Computing"
+      },
       {
         "id": "urn:ngm:class:cloud-database",
         "label": "Cloud Database"
@@ -397,6 +451,14 @@
       {
         "id": "urn:ngm:class:data-lake",
         "label": "Data Lake"
+      },
+      {
+        "id": "urn:ngm:class:data-modelling",
+        "label": "Data Modelling"
+      },
+      {
+        "id": "urn:ngm:class:data-quality",
+        "label": "Data Quality"
       },
       {
         "id": "urn:ngm:class:data-warehouse",
@@ -407,20 +469,8 @@
         "label": "Distributed Database"
       },
       {
-        "id": "urn:ngm:class:data-architecture",
-        "label": "Data Architecture"
-      },
-      {
-        "id": "urn:ngm:class:data-product-version",
-        "label": "Data Product Version"
-      },
-      {
-        "id": "urn:ngm:class:distributed-system",
-        "label": "Distributed System"
-      },
-      {
-        "id": "urn:ngm:class:etl-pipeline",
-        "label": "ETL"
+        "id": "urn:ngm:class:event-streaming",
+        "label": "Event Streaming"
       }
     ]
   },

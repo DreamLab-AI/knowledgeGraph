@@ -28,8 +28,8 @@
   "relationships": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:agents",
-        "label": "Agents"
+        "id": "urn:ngm:class:agent",
+        "label": "Agent"
       },
       {
         "id": "urn:ngm:class:smart-contract",
@@ -54,8 +54,8 @@
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:nostr-protocol",
-        "label": "Nostr Protocol"
+        "id": "urn:ngm:class:nostr",
+        "label": "Nostr"
       },
       {
         "id": "urn:ngm:class:distributed-identity",
@@ -216,7 +216,7 @@
   },
   "wikilinks": [
     {
-      "slug": "agents",
+      "slug": "agent",
       "label": "Agents"
     },
     {
@@ -234,10 +234,6 @@
     {
       "slug": "distributed-identity",
       "label": "Distributed Identity"
-    },
-    {
-      "slug": "nostr-protocol",
-      "label": "Nostr protocol"
     },
     {
       "slug": "projects",

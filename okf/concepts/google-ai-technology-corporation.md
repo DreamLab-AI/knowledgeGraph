@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Google AI Technology Corporation
 resource: urn:ngm:class:google-ai-technology-corporation
-domain: ai
+domain: artificial-intelligence
 description: Google AI Technology Corporation (operating publicly as Google LLC, a subsidiary of Alphabet Inc.) is a multinational technology company whose research and product divisions constitute one of the world's leading forces in artificial intelligence, encompassing large language models, foundation models, and applied machine-learning infrastructure. The company develops and deploys AI across Search, Ad
 maturity: mature
 quality: 0.72
@@ -17,10 +17,8 @@ hasPart:
 requires:
   - urn:ngm:class:tensor-processing-unit
   - urn:ngm:class:distributed-training
-  - urn:ngm:class:distributed-training
 enables:
   - urn:ngm:class:generative-ai
-  - urn:ngm:class:ai-search
   - urn:ngm:class:ai-search
   - urn:ngm:class:enterprise-ai-platform
 dependsOn:
@@ -33,13 +31,11 @@ implements:
 contrastsWith:
   - urn:ngm:class:openai-research-organisation
   - urn:ngm:class:meta-ai
-  - urn:ngm:class:openai-research-organisation
   - urn:ngm:class:microsoft-ai
   - urn:ngm:class:amazon-web-services-ai
 bridgesTo:
   - urn:ngm:class:quantum-computing
   - urn:ngm:class:spatial-computing
-  - urn:ngm:class:quantum-computing
 uses:
   - urn:ngm:class:tensor-flow
   - urn:ngm:class:jax

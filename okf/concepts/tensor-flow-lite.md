@@ -4,7 +4,7 @@ type: Class
 title: TensorFlow Lite
 resource: urn:ngm:class:tensor-flow-lite
 domain: machine-learning
-description: TensorFlow Lite (now rebranded as LiteRT) is Google's open-source deep learning inference framework designed for on-device execution of machine learning models on mobile, embedded, and IoT edge hardware. It converts full TensorFlow or ONNX models into a FlatBuffers-based .tflite format and provides a lightweight interpreter that minimises memory footprint and latency without requiring network conn
+description: TensorFlow Lite is Google's open-source runtime for executing trained machine-learning models on phones, embedded boards, web pages and microcontrollers, without a network round-trip. Models are serialised into a compact FlatBuffers-based .tflite file and run by a small interpreter or a compiled-model engine, optionally offloaded to GPUs and neural processing units. Since September 2024 the projec
 maturity: mature
 quality: 0.74
 is-a:
@@ -16,13 +16,11 @@ hasPart:
 requires:
   - urn:ngm:class:machine-learning
   - urn:ngm:class:deep-learning
-  - urn:ngm:class:machine-learning
 enables:
   - urn:ngm:class:edge-inference
   - urn:ngm:class:on-device-learning
   - urn:ngm:class:real-time-inference
   - urn:ngm:class:privacy-preserving-inference
-  - urn:ngm:class:on-device-learning
 dependsOn:
   - urn:ngm:class:edge-computing
   - urn:ngm:class:mobile-computing
@@ -38,11 +36,10 @@ bridgesTo:
   - urn:ngm:class:internet-of-things
   - urn:ngm:class:augmented-reality
 uses:
-  - urn:ngm:class:neural-network-quantisation
+  - urn:ngm:class:quantisation
   - urn:ngm:class:hardware-acceleration
   - urn:ngm:class:neural-network
   - urn:ngm:class:flatbuffers
-  - urn:ngm:class:neural-network-quantisation
 supports:
   - urn:ngm:class:ios
   - urn:ngm:class:microcontroller
@@ -53,9 +50,9 @@ relatedTo:
   - urn:ngm:class:model-compression
   - urn:ngm:class:transfer-learning
   - urn:ngm:class:federated-learning
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T22:00:00Z"}
 ---
 
 # TensorFlow Lite
 
-TensorFlow Lite (now rebranded as LiteRT) is Google's open-source deep learning inference framework designed for on-device execution of machine learning models on mobile, embedded, and IoT edge hardware. It converts full TensorFlow or ONNX models into a FlatBuffers-based .tflite format and provides a lightweight interpreter that minimises memory footprint and latency without requiring network connectivity. The framework supports post-training optimisation techniques including quantisation, pruning, and weight clustering, and exposes hardware-acceleration delegates for GPUs, DSPs, NPUs, and the Coral Edge TPU. Its sister project TensorFlow Lite Micro (TFLite Micro) extends the same programming model to bare-metal microcontrollers with as little as 256 KB of RAM.
+TensorFlow Lite is Google's open-source runtime for executing trained machine-learning models on phones, embedded boards, web pages and microcontrollers, without a network round-trip. Models are serialised into a compact FlatBuffers-based .tflite file and run by a small interpreter or a compiled-model engine, optionally offloaded to GPUs and neural processing units. Since September 2024 the project has been branded LiteRT, and is developed as the on-device inference layer of Google AI Edge.

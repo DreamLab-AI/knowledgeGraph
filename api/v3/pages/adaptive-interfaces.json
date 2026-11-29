@@ -54,7 +54,12 @@
     ],
     "supports": [],
     "standardizedBy": [],
-    "partOf": [],
+    "partOf": [
+      {
+        "id": "urn:ngm:class:human-computer-interaction",
+        "label": "Human Computer Interaction"
+      }
+    ],
     "relatedTo": [
       {
         "id": "urn:ngm:class:hyper-personalisation",
@@ -141,10 +146,6 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
-      },
-      {
         "id": "urn:ngm:class:human-ai-collaboration",
         "label": "Human-AI Collaboration"
       },
@@ -167,6 +168,10 @@
       {
         "id": "urn:ngm:class:personalisation",
         "label": "Personalisation"
+      },
+      {
+        "id": "urn:ngm:class:predictive-analytics",
+        "label": "Predictive Analytics"
       }
     ],
     "contrastsWith": [
@@ -265,6 +270,10 @@
     {
       "slug": "context-awareness",
       "label": "Context Awareness"
+    },
+    {
+      "slug": "emotional-analytics-engine",
+      "label": "Emotional Analytics Engine"
     }
   ],
   "reviewBinding": {

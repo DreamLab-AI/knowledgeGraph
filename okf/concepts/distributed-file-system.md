@@ -8,7 +8,7 @@ description: A distributed file system presents a unified file or namespace inte
 maturity: mature
 quality: 0.62
 is-a:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
 hasPart:
   - urn:ngm:class:file-system
   - urn:ngm:class:data-replication
@@ -18,7 +18,7 @@ requires:
 enables:
   - urn:ngm:class:object-storage
 dependsOn:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
 contrastsWith:
   - urn:ngm:class:file-system
 bridgesTo:
@@ -30,7 +30,7 @@ uses:
 supports:
   - urn:ngm:class:fault-tolerance
 partOf:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
 relatedTo:
   - urn:ngm:class:ipfs
   - urn:ngm:class:object-storage

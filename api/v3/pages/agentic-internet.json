@@ -9,21 +9,21 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Agentic Internet is the emerging substrate of protocols, identity primitives, payment rails and discovery mechanisms over which autonomous AI agents \u2014 rather than human users clicking through browsers \u2014 discover services, negotiate terms, exchange data and settle value on behalf of principals (hu...",
+  "definition": "The Agentic Internet is the emerging layer of protocols, identity mechanisms, discovery services and payment rails through which autonomous AI agents, rather than people using browsers, find services, call tools, delegate work to other agents and transact on behalf of their principals. It is built from open standards such as the Model Context Protocol for agent-to-tool access and the Agent2Agent (A2A) protocol for agent-to-agent delegation, and it treats agents as first-class consumers and providers of web services.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-research-area",
       "label": "AI Research Area"
     },
     {
-      "id": "urn:ngm:class:ai-agent-system",
-      "label": "AI Agent System"
+      "id": "urn:ngm:class:ai-agent",
+      "label": "AI Agent"
     },
     {
       "id": "urn:ngm:class:web-architecture",
@@ -48,8 +48,8 @@
   "relationships": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:a2-a-protocol",
-        "label": "A2A Protocol"
+        "id": "urn:ngm:class:agent2-agent-protocol",
+        "label": "Agent2Agent Protocol"
       },
       {
         "id": "urn:ngm:class:agent-identity",
@@ -84,10 +84,6 @@
         "label": "Agent Marketplace"
       },
       {
-        "id": "urn:ngm:class:computer-use-and-browser-agents",
-        "label": "Browser Agent"
-      },
-      {
         "id": "urn:ngm:class:agentic-commerce-layer",
         "label": "Agentic Commerce Layer"
       }
@@ -120,10 +116,6 @@
       {
         "id": "urn:ngm:class:transport-layer",
         "label": "Transport Layer"
-      },
-      {
-        "id": "urn:ngm:class:large-language-model",
-        "label": "Large Language Model"
       },
       {
         "id": "urn:ngm:class:discovery-protocol",
@@ -190,8 +182,8 @@
         "label": "REST"
       },
       {
-        "id": "urn:ngm:class:web-sockets",
-        "label": "WebSockets"
+        "id": "urn:ngm:class:web-socket",
+        "label": "WebSocket"
       },
       {
         "id": "urn:ngm:class:public-key-infrastructure",
@@ -266,12 +258,12 @@
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:embeddings",
-        "label": "Embeddings"
+        "id": "urn:ngm:class:embedding",
+        "label": "Embedding"
       },
       {
-        "id": "urn:ngm:class:google-ai-technology-corporation-gemini",
-        "label": "Google Gemini"
+        "id": "urn:ngm:class:gemini-multimodal-language-model",
+        "label": "Gemini Multimodal Language Model"
       },
       {
         "id": "urn:ngm:class:meta-llama-model-family",
@@ -298,12 +290,12 @@
         "label": "Mistral"
       },
       {
-        "id": "urn:ngm:class:gpt",
-        "label": "OpenAI GPT"
+        "id": "urn:ngm:class:decentralised-identifier",
+        "label": "Decentralised Identifier"
       },
       {
-        "id": "urn:ngm:class:meta-llama-model-family",
-        "label": "Meta Llama"
+        "id": "urn:ngm:class:verifiable-credentials",
+        "label": "Verifiable Credential"
       }
     ],
     "supports": [
@@ -334,10 +326,6 @@
       {
         "id": "urn:ngm:class:procurement-agents",
         "label": "Procurement Agents"
-      },
-      {
-        "id": "urn:ngm:class:personal-assistance",
-        "label": "Personal Assistants"
       },
       {
         "id": "urn:ngm:class:coding-copilots",
@@ -377,10 +365,6 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:ai-agents",
-        "label": "AI Agents"
-      },
-      {
         "id": "urn:ngm:class:autonomous-agent",
         "label": "Autonomous Agent"
       },
@@ -397,7 +381,7 @@
         "label": "Internet of Agents"
       },
       {
-        "id": "urn:ngm:class:multi-agent-systems",
+        "id": "urn:ngm:class:multi-agent-system",
         "label": "Multi-Agent Systems"
       },
       {
@@ -421,8 +405,8 @@
         "label": "Autonomous Agents"
       },
       {
-        "id": "urn:ngm:class:browser-automation",
-        "label": "Browser Use"
+        "id": "urn:ngm:class:semantic-web",
+        "label": "Semantic Web"
       }
     ]
   },
@@ -438,9 +422,9 @@
       "slug": "artificial-intelligence"
     },
     {
-      "id": "urn:ngm:class:artificial-intelligence-core",
-      "label": "Artificial Intelligence Core",
-      "slug": "artificial-intelligence-core"
+      "id": "urn:ngm:class:autonomous-agent",
+      "label": "Autonomous Agent",
+      "slug": "autonomous-agent"
     },
     {
       "id": "urn:ngm:class:complex-systems",
@@ -458,6 +442,11 @@
       "slug": "coordination-systems"
     },
     {
+      "id": "urn:ngm:class:goal-directed-system",
+      "label": "Goal-Directed System",
+      "slug": "goal-directed-system"
+    },
+    {
       "id": "urn:ngm:class:infra-computing-and-cloud",
       "label": "Computing and Cloud",
       "slug": "infra-computing-and-cloud"
@@ -473,9 +462,9 @@
       "slug": "networked-systems"
     },
     {
-      "id": "urn:ngm:class:ai-technique",
-      "label": "AI Technique",
-      "slug": "ai-technique"
+      "id": "urn:ngm:class:agent",
+      "label": "Agent",
+      "slug": "agent"
     },
     {
       "id": "urn:ngm:class:cat-ai-infrastructure",
@@ -488,9 +477,19 @@
       "slug": "infrastructure"
     },
     {
+      "id": "urn:ngm:class:sc-platform-and-environment",
+      "label": "Platform and Environment",
+      "slug": "sc-platform-and-environment"
+    },
+    {
       "id": "urn:ngm:class:systems-theory",
       "label": "Systems Theory",
       "slug": "systems-theory"
+    },
+    {
+      "id": "urn:ngm:class:agent-entity",
+      "label": "Agent Entity",
+      "slug": "agent-entity"
     },
     {
       "id": "urn:ngm:class:software-engineering",
@@ -498,9 +497,19 @@
       "slug": "software-engineering"
     },
     {
+      "id": "urn:ngm:class:spatial-computing",
+      "label": "Spatial Computing",
+      "slug": "spatial-computing"
+    },
+    {
       "id": "urn:ngm:class:computer-science",
       "label": "Computer Science",
       "slug": "computer-science"
+    },
+    {
+      "id": "urn:ngm:class:human-computer-interaction",
+      "label": "Human Computer Interaction",
+      "slug": "human-computer-interaction"
     },
     {
       "id": "urn:ngm:class:infra-software-engineering",
@@ -557,30 +566,38 @@
         "label": "Authentication System"
       },
       {
+        "id": "urn:ngm:class:context-window",
+        "label": "Context Window"
+      },
+      {
         "id": "urn:ngm:class:environment-model",
         "label": "Environment Model"
       },
       {
-        "id": "urn:ngm:class:resource-budget",
-        "label": "Resource Budget"
+        "id": "urn:ngm:class:foundation-model",
+        "label": "Foundation Model"
       },
       {
-        "id": "urn:ngm:class:reward-function",
-        "label": "Reward Function"
+        "id": "urn:ngm:class:function-calling",
+        "label": "Function Calling"
       },
       {
-        "id": "urn:ngm:class:sensor-input",
-        "label": "Sensor Input"
-      },
-      {
-        "id": "urn:ngm:class:fault-tolerance",
-        "label": "Partial Failure Tolerance"
+        "id": "urn:ngm:class:goal-specification",
+        "label": "Goal Specification"
       }
     ],
     "enables": [
       {
         "id": "urn:ngm:class:adaptive-behaviour",
         "label": "Adaptive Behavior"
+      },
+      {
+        "id": "urn:ngm:class:automated-planning",
+        "label": "Automated Planning"
+      },
+      {
+        "id": "urn:ngm:class:autonomous-decision-making",
+        "label": "Autonomous Decision Making"
       },
       {
         "id": "urn:ngm:class:autonomous-operation",
@@ -599,50 +616,42 @@
         "label": "Database Interaction"
       },
       {
-        "id": "urn:ngm:class:file-system",
-        "label": "File System Access"
-      },
-      {
-        "id": "urn:ngm:class:goal-achievement",
-        "label": "Goal Achievement"
-      },
-      {
-        "id": "urn:ngm:class:multi-agent-coordination",
-        "label": "Multi-Agent Coordination"
+        "id": "urn:ngm:class:emergent-behavior",
+        "label": "Emergent Behaviour"
       }
     ],
     "dependsOn": [
       {
+        "id": "urn:ngm:class:agent-frameworks",
+        "label": "Agent Frameworks"
+      },
+      {
+        "id": "urn:ngm:class:api",
+        "label": "API Interface"
+      },
+      {
+        "id": "urn:ngm:class:cognitive-architecture",
+        "label": "Cognitive Architecture"
+      },
+      {
+        "id": "urn:ngm:class:foundation-model",
+        "label": "Foundation Model"
+      },
+      {
+        "id": "urn:ngm:class:function-calling",
+        "label": "Function Calling"
+      },
+      {
+        "id": "urn:ngm:class:task-planning",
+        "label": "Task Planning"
+      },
+      {
+        "id": "urn:ngm:class:vector-database",
+        "label": "Vector Database"
+      },
+      {
         "id": "urn:ngm:class:byzantine-generals-problem",
         "label": "Byzantine Generals Problem"
-      },
-      {
-        "id": "urn:ngm:class:cap-theorem",
-        "label": "CAP Theorem"
-      },
-      {
-        "id": "urn:ngm:class:flp-impossibility",
-        "label": "FLP Impossibility"
-      },
-      {
-        "id": "urn:ngm:class:lamport-timestamps",
-        "label": "Lamport Timestamps"
-      },
-      {
-        "id": "urn:ngm:class:pacelc",
-        "label": "PACELC"
-      },
-      {
-        "id": "urn:ngm:class:two-generals-problem",
-        "label": "Two Generals Problem"
-      },
-      {
-        "id": "urn:ngm:class:vector-clocks",
-        "label": "Vector Clocks"
-      },
-      {
-        "id": "urn:ngm:class:active-learning",
-        "label": "Active Learning"
       }
     ],
     "implements": [
@@ -653,6 +662,10 @@
       {
         "id": "urn:ngm:class:autonomous-behavior",
         "label": "Autonomous Behavior"
+      },
+      {
+        "id": "urn:ngm:class:belief-desire-intention",
+        "label": "Belief-Desire-Intention"
       },
       {
         "id": "urn:ngm:class:decision-making",
@@ -667,19 +680,35 @@
         "label": "Meta-Learning"
       },
       {
+        "id": "urn:ngm:class:plan-and-execute",
+        "label": "Plan and Execute"
+      },
+      {
         "id": "urn:ngm:class:planning-algorithm",
         "label": "Planning Algorithm"
-      },
-      {
-        "id": "urn:ngm:class:reinforcement-learning",
-        "label": "Reinforcement Learning"
-      },
-      {
-        "id": "urn:ngm:class:transfer-learning",
-        "label": "Transfer Learning"
       }
     ],
     "contrastsWith": [
+      {
+        "id": "urn:ngm:class:chatbot",
+        "label": "Chatbot"
+      },
+      {
+        "id": "urn:ngm:class:conversational-ai",
+        "label": "Conversational AI"
+      },
+      {
+        "id": "urn:ngm:class:robotic-process-automation",
+        "label": "Robotic Process Automation"
+      },
+      {
+        "id": "urn:ngm:class:rule-based-systems",
+        "label": "Rule-Based System"
+      },
+      {
+        "id": "urn:ngm:class:single-agent-system",
+        "label": "Single-Agent System"
+      },
       {
         "id": "urn:ngm:class:centralised-computing",
         "label": "Centralised Computing"
@@ -691,26 +720,6 @@
       {
         "id": "urn:ngm:class:mainframe-computing",
         "label": "Mainframe Computing"
-      },
-      {
-        "id": "urn:ngm:class:single-machine-multiprocessing",
-        "label": "Single-Machine Multiprocessing"
-      },
-      {
-        "id": "urn:ngm:class:sociotechnical-harm",
-        "label": "Sociotechnical Harm"
-      },
-      {
-        "id": "urn:ngm:class:expert-systems",
-        "label": "Expert System"
-      },
-      {
-        "id": "urn:ngm:class:symbolic-ai",
-        "label": "Symbolic AI"
-      },
-      {
-        "id": "urn:ngm:class:application-layer",
-        "label": "Application Layer"
       }
     ],
     "bridgesTo": [
@@ -739,15 +748,39 @@
         "label": "Blockchain"
       },
       {
-        "id": "urn:ngm:class:cryptocurrency",
-        "label": "Cryptocurrency"
+        "id": "urn:ngm:class:computer-use",
+        "label": "Computer Use"
       },
       {
-        "id": "urn:ngm:class:decentralized-finance-de-fi",
-        "label": "Decentralized Finance (DeFi)"
+        "id": "urn:ngm:class:cryptocurrency",
+        "label": "Cryptocurrency"
       }
     ],
     "uses": [
+      {
+        "id": "urn:ngm:class:agent-communication-protocol",
+        "label": "Agent Communication Protocol"
+      },
+      {
+        "id": "urn:ngm:class:chain-of-thought",
+        "label": "Chain of Thought"
+      },
+      {
+        "id": "urn:ngm:class:function-calling",
+        "label": "Function Calling"
+      },
+      {
+        "id": "urn:ngm:class:orchestration",
+        "label": "Orchestration"
+      },
+      {
+        "id": "urn:ngm:class:prompt-engineering",
+        "label": "Prompt Engineering"
+      },
+      {
+        "id": "urn:ngm:class:sandboxing",
+        "label": "Sandboxing"
+      },
       {
         "id": "urn:ngm:class:apache-flink",
         "label": "Apache Flink"
@@ -755,33 +788,25 @@
       {
         "id": "urn:ngm:class:apache-kafka",
         "label": "Apache Kafka"
-      },
-      {
-        "id": "urn:ngm:class:apache-spark",
-        "label": "Apache Spark"
-      },
-      {
-        "id": "urn:ngm:class:etcd",
-        "label": "etcd"
-      },
-      {
-        "id": "urn:ngm:class:g-rpc",
-        "label": "gRPC"
-      },
-      {
-        "id": "urn:ngm:class:kubernetes",
-        "label": "Kubernetes"
-      },
-      {
-        "id": "urn:ngm:class:ray",
-        "label": "Ray"
-      },
-      {
-        "id": "urn:ngm:class:service-mesh",
-        "label": "Service Mesh"
       }
     ],
     "supports": [
+      {
+        "id": "urn:ngm:class:ai-alignment",
+        "label": "AI Alignment"
+      },
+      {
+        "id": "urn:ngm:class:ai-safety",
+        "label": "AI Safety"
+      },
+      {
+        "id": "urn:ngm:class:explainability",
+        "label": "Explainability"
+      },
+      {
+        "id": "urn:ngm:class:human-in-the-loop",
+        "label": "Human-in-the-Loop"
+      },
       {
         "id": "urn:ngm:class:blockchain-consensus",
         "label": "Blockchain Consensus"
@@ -791,31 +816,31 @@
         "label": "Cloud Computing"
       },
       {
-        "id": "urn:ngm:class:distributed-ai-training",
-        "label": "Distributed AI Training"
-      },
-      {
         "id": "urn:ngm:class:distributed-databases",
         "label": "Distributed Databases"
       },
       {
-        "id": "urn:ngm:class:microservices",
-        "label": "Microservices"
-      },
-      {
-        "id": "urn:ngm:class:streaming-analytics",
-        "label": "Streaming Analytics"
-      },
-      {
-        "id": "urn:ngm:class:ai-ethics",
-        "label": "AI Ethics"
-      },
-      {
-        "id": "urn:ngm:class:ai-policy",
-        "label": "AI Policy"
+        "id": "urn:ngm:class:distributed-training",
+        "label": "Distributed Training"
       }
     ],
     "standardizedBy": [
+      {
+        "id": "urn:ngm:class:agent-communication-protocol",
+        "label": "Agent Communication Protocol"
+      },
+      {
+        "id": "urn:ngm:class:agent-to-agent-protocol",
+        "label": "Agent-to-Agent Protocol"
+      },
+      {
+        "id": "urn:ngm:class:eu-ai-act",
+        "label": "EU AI Act"
+      },
+      {
+        "id": "urn:ngm:class:model-context-protocol",
+        "label": "Model Context Protocol"
+      },
       {
         "id": "urn:ngm:class:apache-software-foundation",
         "label": "Apache Software Foundation"
@@ -831,22 +856,24 @@
       {
         "id": "urn:ngm:class:mpi-forum",
         "label": "MPI Forum"
+      }
+    ],
+    "partOf": [
+      {
+        "id": "urn:ngm:class:ai-system",
+        "label": "AI System"
       },
       {
-        "id": "urn:ngm:class:open-telemetry",
-        "label": "OpenTelemetry"
+        "id": "urn:ngm:class:autonomous-system",
+        "label": "Autonomous System"
       },
       {
-        "id": "urn:ngm:class:quic",
-        "label": "IETF QUIC"
+        "id": "urn:ngm:class:intelligent-environment",
+        "label": "Intelligent Environment"
       },
       {
-        "id": "urn:ngm:class:alan-turing-institute",
-        "label": "Alan Turing Institute"
-      },
-      {
-        "id": "urn:ngm:class:iso-iec",
-        "label": "ISO/IEC"
+        "id": "urn:ngm:class:multi-agent-system",
+        "label": "Multi-Agent System"
       }
     ],
     "relatedTo": [
@@ -863,24 +890,24 @@
         "label": "Responsible AI"
       },
       {
-        "id": "urn:ngm:class:cloud-native",
-        "label": "Cloud Native"
+        "id": "urn:ngm:class:agentic-ai",
+        "label": "Agentic AI"
       },
       {
-        "id": "urn:ngm:class:edge-computing",
-        "label": "Edge Computing"
+        "id": "urn:ngm:class:ai-safety",
+        "label": "AI Safety"
       },
       {
-        "id": "urn:ngm:class:federated-learning",
-        "label": "Federated Learning"
+        "id": "urn:ngm:class:artificial-intelligence-core",
+        "label": "Artificial Intelligence Core"
       },
       {
-        "id": "urn:ngm:class:high-performance-computing",
-        "label": "High-Performance Computing"
+        "id": "urn:ngm:class:coordination-protocol",
+        "label": "Coordination Protocol"
       },
       {
-        "id": "urn:ngm:class:parallel-computing",
-        "label": "Parallel Computing"
+        "id": "urn:ngm:class:deep-reinforcement-learning",
+        "label": "Deep Reinforcement Learning"
       }
     ]
   },
@@ -890,8 +917,8 @@
       "label": "A2A"
     },
     {
-      "slug": "a2-a-protocol",
-      "label": "A2A Protocol"
+      "slug": "agent2-agent-protocol",
+      "label": "Agent2Agent Protocol"
     },
     {
       "slug": "abridge",
@@ -940,10 +967,6 @@
     {
       "slug": "agntcy-collective-launch-2025",
       "label": "AGNTCY Collective Launch 2025"
-    },
-    {
-      "slug": "ai-agents",
-      "label": "AI Agents"
     },
     {
       "slug": "ai-opportunities-action-plan",
@@ -1246,7 +1269,7 @@
       "label": "Elicitation"
     },
     {
-      "slug": "embeddings",
+      "slug": "embedding",
       "label": "Embeddings"
     },
     {
@@ -1306,8 +1329,8 @@
       "label": "Google Cloud"
     },
     {
-      "slug": "google-gemini",
-      "label": "Google Gemini"
+      "slug": "gemini-multimodal-language-model",
+      "label": "Gemini Multimodal Language Model"
     },
     {
       "slug": "google-project-mariner",
@@ -1376,10 +1399,6 @@
     {
       "slug": "indirect-prompt-injection",
       "label": "indirect prompt injection"
-    },
-    {
-      "slug": "indirect-prompt-injection",
-      "label": "Indirect Prompt Injection"
     },
     {
       "slug": "internet-of-agents",
@@ -1472,10 +1491,6 @@
     {
       "slug": "multi-agent-research",
       "label": "multi-agent research"
-    },
-    {
-      "slug": "multi-agent-systems",
-      "label": "Multi-Agent Systems"
     },
     {
       "slug": "multion",
@@ -1732,10 +1747,6 @@
     {
       "slug": "shopping-agents",
       "label": "Shopping Agents"
-    },
-    {
-      "slug": "shopping-agents",
-      "label": "Shopping agents"
     },
     {
       "slug": "singularity-net",
@@ -2092,8 +2103,8 @@
       "label": "Agent-to-Agent Protocol"
     },
     {
-      "slug": "agent2-agent-protocol-google-2025",
-      "label": "Agent2Agent Protocol (Google 2025)"
+      "slug": "agent2-agent-protocol",
+      "label": "Agent2Agent Protocol"
     },
     {
       "slug": "bitcoin-value-proposition",
@@ -2156,8 +2167,8 @@
       "label": "Meeting Recording"
     },
     {
-      "slug": "micropayments",
-      "label": "Micropayments"
+      "slug": "micropayment",
+      "label": "Micropayment"
     },
     {
       "slug": "model-control-protocols-like-mcp",
@@ -2188,20 +2199,16 @@
       "label": "Reasoning"
     },
     {
-      "slug": "retrieval-augmented-generation-rag",
-      "label": "Retrieval Augmented Generation - RAG"
+      "slug": "retrieval-augmented-generation",
+      "label": "retrieval-augmented generation"
     },
     {
       "slug": "screen-sharing",
       "label": "Screen Sharing"
     },
     {
-      "slug": "stable-coins",
-      "label": "Stable Coins"
-    },
-    {
-      "slug": "stable-coins",
-      "label": "Stable Coins"
+      "slug": "stablecoin",
+      "label": "Stablecoin"
     },
     {
       "slug": "taproot-assets",
@@ -2220,5 +2227,172 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "ibm-agent-protocols",
+      "rel": "reference",
+      "resource": "https://www.ibm.com/think/topics/ai-agent-protocols"
+    },
+    {
+      "id": "a2a-what-is",
+      "rel": "standard",
+      "resource": "https://a2a-protocol.org/latest/topics/what-is-a2a/"
+    },
+    {
+      "id": "arxiv-internet-of-agents",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2505.07176v1"
+    },
+    {
+      "id": "arxiv-web-of-agents",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2507.10644"
+    },
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2210.03629"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2302.04761"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.w3.org/2001/sw/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.anthropic.com/news/model-context-protocol"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.anthropic.com/news/3-5-models-and-computer-use"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2404.07972"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://developers.googleblog.com/en/a2a-a-new-era-of-agent-interoperability/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://usa.visa.com/about-visa/newsroom/press-releases.release.21361.html"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.mastercard.com/news/press/2025/april/mastercard-unveils-agent-pay-pioneering-agentic-payments-technology-to-power-commerce-in-the-age-of-ai"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://openai.com/index/introducing-chatgpt-agent/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://openai.com/index/introducing-chatgpt-atlas"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://modelcontextprotocol.io/specification/2025-03-26/changelog"
+    },
+    {
+      "id": "13",
+      "rel": "standard",
+      "resource": "https://blog.modelcontextprotocol.io/posts/2026-07-28/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.linuxfoundation.org/press/agentic-ai-foundation-announces-four-new-projects-agent-skills-open-responses-openenv-and-opensandbox"
+    },
+    {
+      "id": "16",
+      "rel": "standard",
+      "resource": "https://a2a-protocol.org/latest/specification/"
+    },
+    {
+      "id": "17",
+      "rel": "standard",
+      "resource": "https://datatracker.ietf.org/doc/draft-ietf-oauth-v2-1/"
+    },
+    {
+      "id": "18",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/did-core/"
+    },
+    {
+      "id": "19",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/vc-data-model-2.0/"
+    },
+    {
+      "id": "20",
+      "rel": "standard",
+      "resource": "https://datatracker.ietf.org/doc/charter-ietf-webbotauth/00-00/"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://developers.cloudflare.com/bots/reference/bot-verification/web-bot-auth/"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://developers.cloudflare.com/ai-crawl-control/features/pay-per-crawl/use-pay-per-crawl-as-ai-owner/verify-ai-crawler/"
+    },
+    {
+      "id": "23",
+      "rel": "standard",
+      "resource": "https://www.x402.org/"
+    },
+    {
+      "id": "24",
+      "rel": "standard",
+      "resource": "https://github.com/google-agentic-commerce/AP2"
+    },
+    {
+      "id": "25",
+      "rel": "standard",
+      "resource": "https://github.com/agentic-commerce-protocol/"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://www.mastercard.com/us/en/news-and-trends/press/2026/june/mastercard-launches-agent-pay-for-machines.html"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2302.12173"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://invariantlabs.ai/blog/mcp-security-notification-tool-poisoning-attacks"
+    }
+  ]
 }

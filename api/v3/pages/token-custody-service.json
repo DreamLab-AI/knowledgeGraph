@@ -42,18 +42,6 @@
       {
         "id": "urn:ngm:class:multi-signature-wallet",
         "label": "Multi-Signature Wallet"
-      },
-      {
-        "id": "urn:ngm:class:cold-storage",
-        "label": "Cold Storage System"
-      },
-      {
-        "id": "urn:ngm:class:key-management-system",
-        "label": "Key Management Service"
-      },
-      {
-        "id": "urn:ngm:class:audit-trail",
-        "label": "Audit Trail System"
       }
     ],
     "requires": [
@@ -62,8 +50,8 @@
         "label": "Security Module"
       },
       {
-        "id": "urn:ngm:class:access-control-system",
-        "label": "Access Control System"
+        "id": "urn:ngm:class:access-control",
+        "label": "Access Control"
       },
       {
         "id": "urn:ngm:class:cryptographic-key-management",
@@ -84,10 +72,6 @@
         "label": "Regulatory Compliance"
       },
       {
-        "id": "urn:ngm:class:secure-storage",
-        "label": "Secure Token Storage"
-      },
-      {
         "id": "urn:ngm:class:institutional-trading",
         "label": "Institutional Trading"
       }
@@ -98,8 +82,8 @@
         "label": "Blockchain Network"
       },
       {
-        "id": "urn:ngm:class:identity-verification-system",
-        "label": "Identity Verification System"
+        "id": "urn:ngm:class:identity-verification",
+        "label": "Identity Verification"
       },
       {
         "id": "urn:ngm:class:compliance-framework",
@@ -233,8 +217,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",
@@ -396,8 +380,8 @@
       "label": "ETSI GS MEC 003"
     },
     {
-      "slug": "identity-verification-system",
-      "label": "Identity Verification System"
+      "slug": "identity-verification",
+      "label": "Identity Verification"
     },
     {
       "slug": "institutional-trading",
@@ -420,8 +404,8 @@
       "label": "Security Module"
     },
     {
-      "slug": "access-control-system",
-      "label": "Access Control System"
+      "slug": "access-control",
+      "label": "Access Control"
     },
     {
       "slug": "blockchain-network",

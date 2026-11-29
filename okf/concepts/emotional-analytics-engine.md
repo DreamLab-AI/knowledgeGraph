@@ -14,16 +14,14 @@ hasPart:
   - urn:ngm:class:facial-expression-analyzer
   - urn:ngm:class:voice-emotion-detector
   - urn:ngm:class:physiological-sensor-processor
-  - urn:ngm:class:sentiment-analysis
   - urn:ngm:class:affective-state-predictor
 requires:
   - urn:ngm:class:privacy-protection
   - urn:ngm:class:sensor-data
   - urn:ngm:class:machine-learning-discipline-model
   - urn:ngm:class:real-time-processing
-  - urn:ngm:class:sensor-data
 enables:
-  - urn:ngm:class:adaptive-user-interface
+  - urn:ngm:class:adaptive-interfaces
   - urn:ngm:class:mental-health-monitoring
   - urn:ngm:class:emotion-aware-interaction
   - urn:ngm:class:sentiment-analysis

@@ -50,16 +50,12 @@
       {
         "id": "urn:ngm:class:product-listing",
         "label": "Product Listing"
-      },
-      {
-        "id": "urn:ngm:class:transaction-processing",
-        "label": "Transaction Engine"
       }
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:identity-systems",
-        "label": "Identity Systems"
+        "id": "urn:ngm:class:identity-system",
+        "label": "Identity System"
       },
       {
         "id": "urn:ngm:class:asset-registry",
@@ -72,10 +68,6 @@
       {
         "id": "urn:ngm:class:smart-contract",
         "label": "Smart Contract"
-      },
-      {
-        "id": "urn:ngm:class:identity-system",
-        "label": "Identity System"
       }
     ],
     "enables": [
@@ -98,10 +90,6 @@
       {
         "id": "urn:ngm:class:economic-activity",
         "label": "Economic Activity"
-      },
-      {
-        "id": "urn:ngm:class:value-transfer",
-        "label": "Value Exchange"
       }
     ],
     "dependsOn": [
@@ -253,8 +241,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       }
     ],
     "contrastsWith": [

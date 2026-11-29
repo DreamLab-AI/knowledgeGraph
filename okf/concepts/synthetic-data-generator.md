@@ -18,7 +18,7 @@ hasPart:
 requires:
   - urn:ngm:class:machine-learning-discipline-framework
   - urn:ngm:class:training-data
-  - urn:ngm:class:statistical-models
+  - urn:ngm:class:statistical-model
   - urn:ngm:class:privacy-metrics
 enables:
   - urn:ngm:class:data-augmentation

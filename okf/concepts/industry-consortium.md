@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Industry Consortium
 resource: urn:ngm:class:industry-consortium
-domain: ai
+domain: artificial-intelligence
 description: An Industry Consortium is a collaborative alliance of multiple independent organisations within the same sector that pool resources, expertise, and influence to pursue shared objectives such as standards development, research, or market promotion. Consortia typically operate under a formal governance charter and may produce specifications, reference implementations, or advocacy positions. They dif
 maturity: established
 quality: 0.62

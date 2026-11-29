@@ -8,7 +8,7 @@ description: DLSS (Deep Learning Super Sampling) is NVIDIA's family of AI-based 
 maturity: established
 quality: 0.8
 is-a:
-  - urn:ngm:class:rendering-technology
+  - urn:ngm:class:rendering
 enables:
   - urn:ngm:class:real-time-rendering
 uses:

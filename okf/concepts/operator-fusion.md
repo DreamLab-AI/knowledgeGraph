@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Operator Fusion
 resource: urn:ngm:class:operator-fusion
-domain: ai
+domain: artificial-intelligence
 description: Operator fusion is a compiler optimisation that combines several consecutive operations in a neural network computation graph into a single fused kernel. By merging operations such as a matrix multiply with its bias addition and activation function, fusion avoids writing intermediate tensors back to memory, reducing memory bandwidth pressure and kernel launch overhead. It is a core technique in ma
 maturity: established
 quality: 0.62

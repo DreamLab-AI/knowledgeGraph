@@ -38,8 +38,8 @@
         "label": "GPU Computing"
       },
       {
-        "id": "urn:ngm:class:graphics-processing-unit",
-        "label": "Graphics Processing Unit"
+        "id": "urn:ngm:class:gpu",
+        "label": "GPU"
       }
     ],
     "enables": [
@@ -167,10 +167,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:gpu",
-        "label": "GPU"
-      },
-      {
         "id": "urn:ngm:class:graphics-api",
         "label": "Graphics API"
       },
@@ -197,6 +193,10 @@
       {
         "id": "urn:ngm:class:cognitive-science",
         "label": "Cognitive Science"
+      },
+      {
+        "id": "urn:ngm:class:user-research",
+        "label": "User Research"
       }
     ],
     "enables": [
@@ -389,8 +389,8 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:graphics-processing-unit",
-        "label": "Graphics Processing Unit"
+        "id": "urn:ngm:class:gpu",
+        "label": "GPU"
       },
       {
         "id": "urn:ngm:class:texture-mapping",

@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Medical Imaging
 resource: urn:ngm:class:medical-imaging
-domain: ai
+domain: artificial-intelligence
 description: Medical imaging is the acquisition, reconstruction, processing, and computational analysis of visual representations of human anatomy and physiology — including X-ray, computed tomography (CT), magnetic resonance imaging (MRI), ultrasound, positron emission tomography (PET), single-photon emission computed tomography (SPECT), and digital pathology — for the purposes of clinical diagnosis, treatmen
 maturity: established
 quality: 0.74
@@ -38,7 +38,6 @@ standardizedBy:
   - urn:ngm:class:dicom
   - urn:ngm:class:hl7-fhir
 relatedTo:
-  - urn:ngm:class:healthcare-ai
   - urn:ngm:class:electronic-health-record
   - urn:ngm:class:digital-pathology
   - urn:ngm:class:radiomics

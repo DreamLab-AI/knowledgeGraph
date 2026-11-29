@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "The United Kingdom's national institute for data science and artificial intelligence, founded in 2015 and headquartered in London, convening research across partner universities and applying AI and data science methods to challenges in health, defence, security, and the public sector.",
+  "definition": "The Alan Turing Institute is the United Kingdom's national institute for data science and artificial intelligence, an independent charity and company limited by guarantee based at the British Library in London. Founded in 2015 as a joint venture between five universities and a research council, and named after the mathematician Alan Turing, it was given an artificial intelligence remit in 2017. Since 2025 it has been steered by government and its main funder towards defence, security and national resilience.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-research-area",
@@ -277,10 +277,6 @@
         "label": "AI Governance"
       },
       {
-        "id": "urn:ngm:class:research-institute",
-        "label": "Research Institute"
-      },
-      {
         "id": "urn:ngm:class:algorithmic-bias",
         "label": "Algorithmic Bias"
       },
@@ -385,7 +381,7 @@
         "label": "Agentic AI"
       },
       {
-        "id": "urn:ngm:class:multi-agent-systems",
+        "id": "urn:ngm:class:multi-agent-system",
         "label": "Multi-Agent Systems"
       },
       {
@@ -553,10 +549,6 @@
         "label": "Knowledge Graph"
       },
       {
-        "id": "urn:ngm:class:knowledge-representation",
-        "label": "Knowledge Representation"
-      },
-      {
         "id": "urn:ngm:class:simulation",
         "label": "Simulation"
       },
@@ -567,6 +559,10 @@
       {
         "id": "urn:ngm:class:knowledge-management",
         "label": "Knowledge Management"
+      },
+      {
+        "id": "urn:ngm:class:neural-symbolic-integration",
+        "label": "Neural-Symbolic Integration"
       }
     ]
   },
@@ -746,8 +742,8 @@
       "label": "API Gateway"
     },
     {
-      "slug": "agent2-agent-protocol-google-2025",
-      "label": "Agent2Agent Protocol (Google 2025)"
+      "slug": "agent2-agent-protocol",
+      "label": "Agent2Agent Protocol"
     },
     {
       "slug": "agentic-internet",
@@ -782,10 +778,6 @@
       "label": "Real-time Translation"
     },
     {
-      "slug": "ucl",
-      "label": "UCL"
-    },
-    {
       "slug": "uk-national-ai-strategy",
       "label": "UK National AI Strategy"
     },
@@ -802,5 +794,82 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Alan_Turing_Institute"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.turing.ac.uk/sites/default/files/2020-06/the_alan_turing_institute_annual_report_2020_plain_text_word.docx"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.turing.ac.uk/sites/default/files/2023-02/turing_2.0_-_draft_institute_strategy_for_consultation_1.pdf"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.turing.ac.uk/about-us"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.turing.ac.uk/news/turing-response-independent-review-artificial-intelligence"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.turing.ac.uk/sites/default/files/2023-03/turing_2.0_-_institute_strategy_-_final.pdf"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.edgepedia.org/alan-turing-institute"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.research-live.com/article/news/value-for-money-at-the-alan-turing-institute-not-yet-satisfactory-finds-ukri-review/id/5148276"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.computerweekly.com/news/366633598/Alan-Turing-Institute-refocuses-on-security-following-Peter-Kyle-intervention"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.bbc.co.uk/news/articles/c8rvx85z3z7o"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.researchprofessionalnews.com/rr-news-uk-charities-and-societies-2026-2-spy-tech-chief-appointed-next-head-of-alan-turing-institute"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.ukri.org/news/review-to-help-shape-next-phase-of-the-alan-turing-institute/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "http://www.richardhartley.com/2026/04/uks-leading-ai-research-institute-told-to-make-significant-changes"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.researchprofessionalnews.com/rr-news-uk-research-councils-2026-4-alan-turing-institute-not-providing-value-for-money-says-ukri"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.personneltoday.com/hr/alan-turing-institute-employees-question-commitment-to-diversity"
+    }
+  ]
 }

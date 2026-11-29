@@ -13,9 +13,7 @@ is-a:
 hasPart:
   - urn:ngm:class:attack-vector
   - urn:ngm:class:risk-assessment-matrix
-  - urn:ngm:class:threat-model
-  - urn:ngm:class:vulnerability
-  - urn:ngm:class:attack-vector
+  - urn:ngm:class:threat-modelling
   - urn:ngm:class:vulnerability
   - urn:ngm:class:exposure-point-catalog
   - urn:ngm:class:security-control-mapping
@@ -23,9 +21,8 @@ requires:
   - urn:ngm:class:asset-inventory
   - urn:ngm:class:penetration-testing
   - urn:ngm:class:security-monitoring
-  - urn:ngm:class:vulnerability-scanner
+  - urn:ngm:class:vulnerability-scanning
   - urn:ngm:class:network-topology
-  - urn:ngm:class:penetration-testing
 enables:
   - urn:ngm:class:incident-response
   - urn:ngm:class:penetration-testing
@@ -34,7 +31,7 @@ enables:
   - urn:ngm:class:compliance-verification
   - urn:ngm:class:risk-assessment
 dependsOn:
-  - urn:ngm:class:security-information-and-event-management
+  - urn:ngm:class:siem
   - urn:ngm:class:threat-intelligence-feed
   - urn:ngm:class:configuration-management-database
   - urn:ngm:class:identity-and-access-management

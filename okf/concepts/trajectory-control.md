@@ -22,7 +22,7 @@ requires:
   - urn:ngm:class:feedback-control
   - urn:ngm:class:state-estimation
 enables:
-  - urn:ngm:class:robotic-manipulation
+  - urn:ngm:class:manipulation
   - urn:ngm:class:autonomous-navigation
   - urn:ngm:class:human-robot-interaction
 implements:

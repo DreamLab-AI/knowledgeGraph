@@ -16,11 +16,10 @@ hasPart:
   - urn:ngm:class:payment-system
   - urn:ngm:class:capital-markets
   - urn:ngm:class:financial-instruments
-  - urn:ngm:class:payment-system
 requires:
   - urn:ngm:class:financial-regulation
   - urn:ngm:class:financial-infrastructure
-  - urn:ngm:class:kyc-aml
+  - urn:ngm:class:aml-kyc-compliance
 enables:
   - urn:ngm:class:capital-allocation
   - urn:ngm:class:risk-management
@@ -30,14 +29,13 @@ contrastsWith:
   - urn:ngm:class:decentralised-finance
   - urn:ngm:class:shadow-banking
 bridgesTo:
-  - urn:ngm:class:smart-contracts
+  - urn:ngm:class:smart-contract
   - urn:ngm:class:cryptocurrency
   - urn:ngm:class:central-bank-digital-currency
   - urn:ngm:class:tokenization
-  - urn:ngm:class:tokenization
 uses:
   - urn:ngm:class:cryptography
-  - urn:ngm:class:distributed-ledger-technology
+  - urn:ngm:class:distributed-ledger
   - urn:ngm:class:machine-learning
   - urn:ngm:class:api-economy
 standardizedBy:

@@ -70,10 +70,6 @@
       {
         "id": "urn:ngm:class:real-time-analytics",
         "label": "Real-Time Analytics"
-      },
-      {
-        "id": "urn:ngm:class:decision-support",
-        "label": "Decision Support System"
       }
     ],
     "dependsOn": [
@@ -147,10 +143,6 @@
       {
         "id": "urn:ngm:class:data-engineering",
         "label": "Data Engineering"
-      },
-      {
-        "id": "urn:ngm:class:etl-pipeline",
-        "label": "ETL"
       }
     ]
   },
@@ -276,12 +268,12 @@
         "label": "Distributed Collaboration"
       },
       {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
       },
       {
-        "id": "urn:ngm:class:spatial-computing",
-        "label": "Spatial Computing"
+        "id": "urn:ngm:class:robotics",
+        "label": "Robotics"
       }
     ],
     "contrastsWith": [
@@ -328,6 +320,12 @@
         "label": "Digital Twin"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:ai-infrastructure",
@@ -368,8 +366,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -427,8 +425,8 @@
       "label": "Cold Chain Monitoring"
     },
     {
-      "slug": "context-awareness-system",
-      "label": "Context Awareness System"
+      "slug": "context-awareness",
+      "label": "Context Awareness"
     },
     {
       "slug": "data-storage-layer",

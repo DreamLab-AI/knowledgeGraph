@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Digital Society Harms is the catalogue of empirically documented and structurally anticipated negative impacts arising from the deployment of digital, algorithmic, and AI systems at population scale across information, psychological, economic, social, human-rights, child-safety, environmental, an...",
+  "definition": "Digital society harms are the negative effects on individuals, groups and institutions that arise when digital platforms, algorithmic decision systems and generative AI are deployed at population scale. The concept treats such harm as systemic and cumulative, produced by design choices, optimisation targets, labour arrangements and regulatory gaps, rather than as a string of isolated incidents. It is organised in taxonomies covering information, psychological, economic, social, rights, child-safety, environmental and labour harms.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-governance-and-ethics",
@@ -26,8 +26,8 @@
       "label": "Sociotechnical Risk"
     },
     {
-      "id": "urn:ngm:class:ai-risks",
-      "label": "AI Risks"
+      "id": "urn:ngm:class:ai-risk",
+      "label": "AI Risk"
     },
     {
       "id": "urn:ngm:class:human-rights",
@@ -218,10 +218,6 @@
         "label": "Risk Assessment"
       },
       {
-        "id": "urn:ngm:class:algorithmic-auditing",
-        "label": "Algorithmic Audit"
-      },
-      {
         "id": "urn:ngm:class:independent-research",
         "label": "Independent Research"
       }
@@ -262,10 +258,6 @@
         "label": "EU AI Act"
       },
       {
-        "id": "urn:ngm:class:digital-services-act",
-        "label": "EU Digital Services Act"
-      },
-      {
         "id": "urn:ngm:class:council-of-europe-framework-convention-on-ai",
         "label": "Council of Europe Framework Convention on AI"
       },
@@ -299,6 +291,10 @@
       {
         "id": "urn:ngm:class:deepfakes-and-fraudulent-content",
         "label": "Deepfakes and fraudulent content"
+      },
+      {
+        "id": "urn:ngm:class:deepfakes",
+        "label": "Deepfakes"
       }
     ]
   },
@@ -307,16 +303,6 @@
       "id": "urn:ngm:class:ai-research-area",
       "label": "AI Research Area",
       "slug": "ai-research-area"
-    },
-    {
-      "id": "urn:ngm:class:ai-risk",
-      "label": "AI Risk",
-      "slug": "ai-risk"
-    },
-    {
-      "id": "urn:ngm:class:ai-safety",
-      "label": "AI Safety",
-      "slug": "ai-safety"
     },
     {
       "id": "urn:ngm:class:artificial-intelligence",
@@ -329,34 +315,19 @@
       "slug": "decentralised-governance"
     },
     {
-      "id": "urn:ngm:class:governance-object",
-      "label": "Governance Object",
-      "slug": "governance-object"
-    },
-    {
-      "id": "urn:ngm:class:harm-taxonomy",
-      "label": "Harm Taxonomy",
-      "slug": "harm-taxonomy"
-    },
-    {
       "id": "urn:ngm:class:human-centred-values",
       "label": "Human Centred Values",
       "slug": "human-centred-values"
     },
     {
+      "id": "urn:ngm:class:risk-management",
+      "label": "Risk Management",
+      "slug": "risk-management"
+    },
+    {
       "id": "urn:ngm:class:sc-governance-and-safety",
       "label": "Governance and Safety",
       "slug": "sc-governance-and-safety"
-    },
-    {
-      "id": "urn:ngm:class:systemic-risk",
-      "label": "Systemic Risk",
-      "slug": "systemic-risk"
-    },
-    {
-      "id": "urn:ngm:class:technology-risk",
-      "label": "Technology Risk",
-      "slug": "technology-risk"
     },
     {
       "id": "urn:ngm:class:bc-governance-and-regulation",
@@ -374,9 +345,9 @@
       "slug": "common-pool-resources"
     },
     {
-      "id": "urn:ngm:class:distributed-systems",
-      "label": "Distributed Systems",
-      "slug": "distributed-systems"
+      "id": "urn:ngm:class:distributed-system",
+      "label": "Distributed System",
+      "slug": "distributed-system"
     },
     {
       "id": "urn:ngm:class:governance",
@@ -399,11 +370,6 @@
       "slug": "metaverse-governance-and-safeguarding"
     },
     {
-      "id": "urn:ngm:class:risk-management",
-      "label": "Risk Management",
-      "slug": "risk-management"
-    },
-    {
       "id": "urn:ngm:class:spatial-computing",
       "label": "Spatial Computing",
       "slug": "spatial-computing"
@@ -419,11 +385,6 @@
       "slug": "coordination-mechanisms"
     },
     {
-      "id": "urn:ngm:class:digital-infrastructure",
-      "label": "Digital Infrastructure",
-      "slug": "digital-infrastructure"
-    },
-    {
       "id": "urn:ngm:class:economics",
       "label": "Economics",
       "slug": "economics"
@@ -432,6 +393,11 @@
       "id": "urn:ngm:class:human-computer-interaction",
       "label": "Human Computer Interaction",
       "slug": "human-computer-interaction"
+    },
+    {
+      "id": "urn:ngm:class:infra-computing-and-cloud",
+      "label": "Computing and Cloud",
+      "slug": "infra-computing-and-cloud"
     },
     {
       "id": "urn:ngm:class:infra-legal-and-regulatory",
@@ -467,11 +433,6 @@
       "id": "urn:ngm:class:information-theory",
       "label": "Information Theory",
       "slug": "information-theory"
-    },
-    {
-      "id": "urn:ngm:class:infra-computing-and-cloud",
-      "label": "Computing and Cloud",
-      "slug": "infra-computing-and-cloud"
     },
     {
       "id": "urn:ngm:class:infrastructure",
@@ -520,10 +481,6 @@
         "label": "AI Ethics"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
-      },
-      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
       },
@@ -542,9 +499,17 @@
       {
         "id": "urn:ngm:class:algorithmic-accountability",
         "label": "Algorithmic Accountability"
+      },
+      {
+        "id": "urn:ngm:class:algorithmic-bias",
+        "label": "Algorithmic Bias"
       }
     ],
     "requires": [
+      {
+        "id": "urn:ngm:class:ai-risk-management",
+        "label": "AI Risk Management"
+      },
       {
         "id": "urn:ngm:class:algorithmic-auditing",
         "label": "Algorithmic Auditing"
@@ -552,6 +517,10 @@
       {
         "id": "urn:ngm:class:capability-evaluation",
         "label": "Capability Evaluations"
+      },
+      {
+        "id": "urn:ngm:class:human-oversight",
+        "label": "Human Oversight"
       },
       {
         "id": "urn:ngm:class:red-teaming",
@@ -568,14 +537,6 @@
       {
         "id": "urn:ngm:class:threat-modelling",
         "label": "Threat Modelling"
-      },
-      {
-        "id": "urn:ngm:class:algorithmic-accountability",
-        "label": "Algorithmic Accountability"
-      },
-      {
-        "id": "urn:ngm:class:non-discrimination",
-        "label": "Non-Discrimination"
       }
     ],
     "enables": [
@@ -584,12 +545,20 @@
         "label": "AI Governance"
       },
       {
+        "id": "urn:ngm:class:ai-impact-assessment",
+        "label": "Algorithmic Impact Assessments"
+      },
+      {
+        "id": "urn:ngm:class:ai-incident",
+        "label": "AI Incident"
+      },
+      {
         "id": "urn:ngm:class:ai-liability",
         "label": "AI Liability Frameworks"
       },
       {
-        "id": "urn:ngm:class:algorithmic-impact-assessment",
-        "label": "Algorithmic Impact Assessments"
+        "id": "urn:ngm:class:ai-risk-assessment",
+        "label": "AI Risk Assessment"
       },
       {
         "id": "urn:ngm:class:compute-governance",
@@ -602,14 +571,6 @@
       {
         "id": "urn:ngm:class:pre-deployment-evaluation",
         "label": "Pre-deployment Evaluation"
-      },
-      {
-        "id": "urn:ngm:class:responsible-scaling-policy",
-        "label": "Responsible Scaling Policy"
-      },
-      {
-        "id": "urn:ngm:class:ai-safety",
-        "label": "AI Safety"
       }
     ],
     "dependsOn": [
@@ -630,26 +591,34 @@
         "label": "Frontier AI Systems"
       },
       {
+        "id": "urn:ngm:class:high-risk-ai-system",
+        "label": "High Risk AI System"
+      },
+      {
+        "id": "urn:ngm:class:large-language-model",
+        "label": "Large Language Model"
+      },
+      {
         "id": "urn:ngm:class:machine-learning",
         "label": "Machine Learning"
       },
       {
         "id": "urn:ngm:class:training-data",
         "label": "Training Data"
-      },
-      {
-        "id": "urn:ngm:class:data-protection",
-        "label": "Data Protection"
-      },
-      {
-        "id": "urn:ngm:class:rule-of-law",
-        "label": "Rule of Law"
       }
     ],
     "implements": [
       {
         "id": "urn:ngm:class:defence-in-depth",
         "label": "Defence in Depth"
+      },
+      {
+        "id": "urn:ngm:class:iso-iec-23894",
+        "label": "ISO-IEC 23894"
+      },
+      {
+        "id": "urn:ngm:class:nist-ai-risk-management-framework",
+        "label": "NIST AI Risk Management Framework"
       },
       {
         "id": "urn:ngm:class:precautionary-principle",
@@ -670,14 +639,6 @@
       {
         "id": "urn:ngm:class:delegated-representation",
         "label": "Delegated Representation"
-      },
-      {
-        "id": "urn:ngm:class:quadratic-voting",
-        "label": "Quadratic Voting"
-      },
-      {
-        "id": "urn:ngm:class:iso-iec-23894",
-        "label": "ISO-IEC 23894"
       }
     ],
     "contrastsWith": [
@@ -694,6 +655,10 @@
         "label": "AI for Good"
       },
       {
+        "id": "urn:ngm:class:ai-safety",
+        "label": "AI Safety"
+      },
+      {
         "id": "urn:ngm:class:beneficial-ai",
         "label": "Beneficial AI"
       },
@@ -708,10 +673,6 @@
       {
         "id": "urn:ngm:class:corporate-governance",
         "label": "Corporate Governance"
-      },
-      {
-        "id": "urn:ngm:class:ai-safety",
-        "label": "AI Safety"
       }
     ],
     "bridgesTo": [
@@ -724,8 +685,16 @@
         "label": "Existential AI Risk"
       },
       {
-        "id": "urn:ngm:class:blockchain-technology",
-        "label": "Blockchain Technology"
+        "id": "urn:ngm:class:cybersecurity",
+        "label": "Cybersecurity"
+      },
+      {
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
+      },
+      {
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
       },
       {
         "id": "urn:ngm:class:self-sovereign-identity",
@@ -738,14 +707,6 @@
       {
         "id": "urn:ngm:class:telecollaboration",
         "label": "Telecollaboration"
-      },
-      {
-        "id": "urn:ngm:class:artificial-intelligence",
-        "label": "Artificial Intelligence"
-      },
-      {
-        "id": "urn:ngm:class:regulatory-compliance",
-        "label": "Regulatory Compliance"
       }
     ],
     "uses": [
@@ -766,23 +727,27 @@
         "label": "Evaluation Frameworks"
       },
       {
+        "id": "urn:ngm:class:explainable-ai",
+        "label": "Explainable AI"
+      },
+      {
         "id": "urn:ngm:class:mechanistic-interpretability",
         "label": "Mechanistic Interpretability"
       },
       {
+        "id": "urn:ngm:class:red-teaming",
+        "label": "Red Teaming"
+      },
+      {
         "id": "urn:ngm:class:risk-register",
         "label": "Risk Registers"
-      },
-      {
-        "id": "urn:ngm:class:threat-intelligence",
-        "label": "Threat Intelligence"
-      },
-      {
-        "id": "urn:ngm:class:governance-token",
-        "label": "Governance Token"
       }
     ],
     "supports": [
+      {
+        "id": "urn:ngm:class:ai-ethics",
+        "label": "AI Ethics"
+      },
       {
         "id": "urn:ngm:class:ai-policy",
         "label": "AI Policy"
@@ -790,6 +755,10 @@
       {
         "id": "urn:ngm:class:ai-safety-research",
         "label": "AI Safety Research"
+      },
+      {
+        "id": "urn:ngm:class:ai-trustworthiness",
+        "label": "AI Trustworthiness"
       },
       {
         "id": "urn:ngm:class:insurance-underwriting",
@@ -806,14 +775,6 @@
       {
         "id": "urn:ngm:class:liability-adjudication",
         "label": "Liability Adjudication"
-      },
-      {
-        "id": "urn:ngm:class:standards",
-        "label": "Standards Development"
-      },
-      {
-        "id": "urn:ngm:class:accountability-mechanism",
-        "label": "Accountability Mechanism"
       }
     ],
     "standardizedBy": [
@@ -824,6 +785,10 @@
       {
         "id": "urn:ngm:class:council-of-europe-ai-convention",
         "label": "Council of Europe AI Convention"
+      },
+      {
+        "id": "urn:ngm:class:gdpr",
+        "label": "GDPR"
       },
       {
         "id": "urn:ngm:class:iso-iec-23894",
@@ -844,13 +809,13 @@
       {
         "id": "urn:ngm:class:oecd-ai-principles",
         "label": "OECD AI Principles"
-      },
-      {
-        "id": "urn:ngm:class:seoul-declaration",
-        "label": "Seoul Declaration"
       }
     ],
     "partOf": [
+      {
+        "id": "urn:ngm:class:ai-governance-and-ethics",
+        "label": "AI Governance and Ethics"
+      },
       {
         "id": "urn:ngm:class:democratic-values",
         "label": "Democratic Values"
@@ -864,24 +829,20 @@
         "label": "Decentralised Autonomous Organisation"
       },
       {
-        "id": "urn:ngm:class:ai-governance-and-ethics",
-        "label": "AI Governance and Ethics"
-      },
-      {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
-      },
-      {
         "id": "urn:ngm:class:decentralisation",
         "label": "Decentralisation"
       },
       {
-        "id": "urn:ngm:class:ai-regulation",
-        "label": "General-Purpose AI Regulation"
-      },
-      {
         "id": "urn:ngm:class:enterprise-risk-management",
         "label": "Enterprise Risk Management"
+      },
+      {
+        "id": "urn:ngm:class:cloud-computing",
+        "label": "Cloud Computing"
+      },
+      {
+        "id": "urn:ngm:class:computing-infrastructure",
+        "label": "Computing Infrastructure"
       }
     ],
     "relatedTo": [
@@ -894,12 +855,12 @@
         "label": "AI Governance Framework"
       },
       {
-        "id": "urn:ngm:class:ai-transparency-framework",
-        "label": "Ai Transparency Framework"
+        "id": "urn:ngm:class:transparency",
+        "label": "Transparency"
       },
       {
         "id": "urn:ngm:class:ai-alignment",
-        "label": "AI Alignment"
+        "label": "Model Alignment"
       },
       {
         "id": "urn:ngm:class:ai-ethics",
@@ -910,12 +871,12 @@
         "label": "AI Governance"
       },
       {
-        "id": "urn:ngm:class:ai-safety",
-        "label": "AI Safety"
+        "id": "urn:ngm:class:ai-governance-and-ethics",
+        "label": "AI Governance and Ethics"
       },
       {
-        "id": "urn:ngm:class:cybersecurity",
-        "label": "Cybersecurity"
+        "id": "urn:ngm:class:ai-regulation",
+        "label": "AI Regulation"
       }
     ]
   },
@@ -1045,10 +1006,6 @@
       "label": "ICO Age-Appropriate Design Code"
     },
     {
-      "slug": "ico-age-appropriate-design-code",
-      "label": "ICO Age Appropriate Design Code"
-    },
-    {
       "slug": "ico-children-code",
       "label": "ICO Children Code"
     },
@@ -1085,8 +1042,8 @@
       "label": "Internet Watch Foundation Annual Report 2024"
     },
     {
-      "slug": "iso-iec-42001-ai-management-system",
-      "label": "ISO IEC 42001 AI Management System"
+      "slug": "iso-iec-42001",
+      "label": "ISO IEC 42001"
     },
     {
       "slug": "labour-harms",
@@ -1319,5 +1276,122 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2408.12622"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://proceedings.mlr.press/v81/buolamwini18a.html"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.judiciary.uk/wp-content/uploads/2022/10/Molly-Russell-Prevention-of-future-deaths-report-2022-0315_Published.pdf"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://apnews.com/article/ai-chatbot-lawsuits-character-google-fbca4e105b0adc5f3e5ea096851437de"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.cnn.com/2026/01/07/business/character-ai-google-settle-teen-suicide-lawsuit"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://caselaw.nationalarchives.gov.uk/uksc/2021/5"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.govinfo.gov/content/pkg/USCOURTS-cand-3_23-cv-00770/pdf/USCOURTS-cand-3_23-cv-00770-1.pdf"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.reuters.com/legal/government/workday-says-millions-job-applicants-cant-sue-group-over-ai-screening-2026-11-11/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://time.com/6247678/openai-chatgpt-kenya-workers/"
+    },
+    {
+      "id": "10",
+      "rel": "standard",
+      "resource": "https://www.coe.int/en/web/artificial-intelligence/the-framework-convention-on-artificial-intelligence"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=LEGISSUM:5058227"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.iwf.org.uk/annual-data-insights-report-2025"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.iwf.org.uk/media/hl1nvdti/iwf-ai-csam-report-2026.pdf"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.iea.org/reports/energy-and-ai/energy-demand-from-ai"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.itu.int/en/mediacentre/Pages/PR-2024-03-20-e-waste-recycling.aspx"
+    },
+    {
+      "id": "16",
+      "rel": "standard",
+      "resource": "https://www.legislation.gov.uk/ukpga/2023/50"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.ofcom.org.uk/online-safety/illegal-and-harmful-content/important-dates-for-online-safety-compliance"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.ofcom.org.uk/online-safety/protecting-children/protection-of-children-duties-under-the-online-safety-act"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.ofcom.org.uk/online-safety/protecting-children/ofcom-fines-porn-company-1million-for-not-having-robust-age-checks"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.ofcom.org.uk/online-safety/illegal-and-harmful-content/register-of-categorised-services-and-list-emerging-category-1-services"
+    },
+    {
+      "id": "21",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://www.europarl.europa.eu/legislative-train/package-digital-omnibus/file-digital-omnibus-on-ai"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_1024/IP_26_1024_EN.pdf"
+    }
+  ]
 }

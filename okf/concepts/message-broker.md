@@ -16,9 +16,9 @@ requires:
   - urn:ngm:class:network-protocol
 enables:
   - urn:ngm:class:event-streaming
-  - urn:ngm:class:asynchronous-messaging
+  - urn:ngm:class:asynchronous-communication
   - urn:ngm:class:loose-coupling
-  - urn:ngm:class:microservices-architecture
+  - urn:ngm:class:microservices
 contrastsWith:
   - urn:ngm:class:enterprise-service-bus
   - urn:ngm:class:remote-procedure-call

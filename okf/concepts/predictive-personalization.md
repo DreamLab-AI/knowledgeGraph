@@ -14,7 +14,7 @@ hasPart:
   - urn:ngm:class:exploration-exploitation-tradeoff
 requires:
   - urn:ngm:class:data-governance
-  - urn:ngm:class:real-time-data-processing
+  - urn:ngm:class:real-time-processing
   - urn:ngm:class:data-pipeline
   - urn:ngm:class:feature-engineering
 enables:

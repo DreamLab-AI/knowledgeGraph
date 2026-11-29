@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "ComfyUI is an open-source, node-graph based interface for building and executing generative-AI image and video pipelines, most commonly around diffusion models such as Stable Diffusion. Users assemble workflows by wiring together nodes for model loading, sampling, conditioning and post-processing, giving fine-grained control over the generation graph. Its modular design supports extensions, custom nodes and reproducible, shareable workflows.",
+  "definition": "ComfyUI is an open-source, node-based engine and interface for building and running generative AI pipelines, chiefly diffusion models for images, video, audio and 3D. Users wire typed nodes for model loading, text encoding, sampling, decoding and post-processing into a graph that is saved as JSON, executed locally or in the cloud, and driven programmatically through the same server API the browser interface uses. It is released under the GPL-3.0 licence.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:generative-ai",
@@ -30,7 +30,7 @@
       "label": "Workflow Automation"
     },
     {
-      "id": "urn:ngm:class:node-based-visual-programming",
+      "id": "urn:ngm:class:node-graph-visual-programming-interface",
       "label": "Node-Based Visual Programming"
     }
   ],
@@ -64,8 +64,8 @@
         "label": "KSampler"
       },
       {
-        "id": "urn:ngm:class:web-socket-protocol",
-        "label": "WebSocket Protocol"
+        "id": "urn:ngm:class:web-socket",
+        "label": "WebSocket"
       },
       {
         "id": "urn:ngm:class:rest-api",
@@ -129,7 +129,7 @@
       },
       {
         "id": "urn:ngm:class:image-to-image",
-        "label": "Image to Image"
+        "label": "Image-to-Image"
       },
       {
         "id": "urn:ngm:class:agentic-workflow",
@@ -233,7 +233,7 @@
         "label": "VAE"
       },
       {
-        "id": "urn:ngm:class:lo-ra-fine-tuning",
+        "id": "urn:ngm:class:low-rank-adaptation",
         "label": "LoRA Fine-Tuning"
       },
       {
@@ -241,16 +241,12 @@
         "label": "Noise Schedule"
       },
       {
-        "id": "urn:ngm:class:stable-diffusion",
-        "label": "Stable Diffusion"
-      },
-      {
         "id": "urn:ngm:class:json-data-interchange-format-serialisation",
         "label": "JSON Serialisation"
       },
       {
-        "id": "urn:ngm:class:web-socket-protocol",
-        "label": "WebSocket Protocol"
+        "id": "urn:ngm:class:web-socket",
+        "label": "WebSocket"
       },
       {
         "id": "urn:ngm:class:py-torch",
@@ -275,8 +271,8 @@
         "label": "Upscaling"
       },
       {
-        "id": "urn:ngm:class:lo-ra-fine-tuning",
-        "label": "LoRA Fine-Tuning"
+        "id": "urn:ngm:class:low-rank-adaptation",
+        "label": "Low-Rank Adaptation"
       },
       {
         "id": "urn:ngm:class:ip-adapter",
@@ -291,7 +287,7 @@
         "label": "Flux.1"
       },
       {
-        "id": "urn:ngm:class:animatediff",
+        "id": "urn:ngm:class:temporal-motion-diffusion-adapter",
         "label": "AnimateDiff"
       },
       {
@@ -342,11 +338,11 @@
       },
       {
         "id": "urn:ngm:class:image-to-image",
-        "label": "Image to Image"
+        "label": "Image-to-Image"
       },
       {
-        "id": "urn:ngm:class:hugging-face-hub",
-        "label": "Hugging Face Hub"
+        "id": "urn:ngm:class:hugging-face-model-hub",
+        "label": "Hugging Face Model Hub"
       },
       {
         "id": "urn:ngm:class:machine-learning",
@@ -427,12 +423,12 @@
   "inheritedRelations": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:diffusion-models",
-        "label": "Diffusion Models"
+        "id": "urn:ngm:class:diffusion-model",
+        "label": "Diffusion Model"
       },
       {
-        "id": "urn:ngm:class:gan",
-        "label": "GAN"
+        "id": "urn:ngm:class:generative-adversarial-network",
+        "label": "Generative Adversarial Network"
       },
       {
         "id": "urn:ngm:class:large-language-model",
@@ -631,6 +627,10 @@
     ],
     "bridgesTo": [
       {
+        "id": "urn:ngm:class:copyright",
+        "label": "Copyright"
+      },
+      {
         "id": "urn:ngm:class:decentralised-storage",
         "label": "Decentralised Storage"
       },
@@ -657,13 +657,25 @@
       {
         "id": "urn:ngm:class:decentralised-autonomous-organisation",
         "label": "Decentralised Autonomous Organisation"
-      },
-      {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
       }
     ],
     "uses": [
+      {
+        "id": "urn:ngm:class:fine-tuning",
+        "label": "Fine-Tuning"
+      },
+      {
+        "id": "urn:ngm:class:foundation-model",
+        "label": "Foundation Model"
+      },
+      {
+        "id": "urn:ngm:class:self-supervised-learning",
+        "label": "Self-Supervised Learning"
+      },
+      {
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
+      },
       {
         "id": "urn:ngm:class:continuous-integration",
         "label": "Continuous Integration"
@@ -679,22 +691,6 @@
       {
         "id": "urn:ngm:class:agentic-ai",
         "label": "Agentic AI"
-      },
-      {
-        "id": "urn:ngm:class:event-driven-architecture",
-        "label": "Event Driven Architecture"
-      },
-      {
-        "id": "urn:ngm:class:function-calling",
-        "label": "Function Calling"
-      },
-      {
-        "id": "urn:ngm:class:orchestration",
-        "label": "Orchestration"
-      },
-      {
-        "id": "urn:ngm:class:state-machine",
-        "label": "State Machine"
       }
     ],
     "supports": [
@@ -711,8 +707,12 @@
         "label": "Open Source Framework"
       },
       {
-        "id": "urn:ngm:class:decentralized-ai",
-        "label": "Decentralized AI"
+        "id": "urn:ngm:class:user-interface-architecture",
+        "label": "User Interface Architecture"
+      },
+      {
+        "id": "urn:ngm:class:decentralised-ai",
+        "label": "Decentralised Ai"
       },
       {
         "id": "urn:ngm:class:federated-learning",
@@ -725,10 +725,6 @@
       {
         "id": "urn:ngm:class:intelligent-automation",
         "label": "Intelligent Automation"
-      },
-      {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
       }
     ],
     "standardizedBy": [
@@ -753,8 +749,8 @@
         "label": "NIST AI Standards"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -773,6 +769,26 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:ai-safety",
+        "label": "AI Safety"
+      },
+      {
+        "id": "urn:ngm:class:deepfakes",
+        "label": "Deepfakes"
+      },
+      {
+        "id": "urn:ngm:class:hallucination",
+        "label": "Hallucination"
+      },
+      {
+        "id": "urn:ngm:class:model-collapse",
+        "label": "Model Collapse"
+      },
+      {
+        "id": "urn:ngm:class:multimodal-ai-architecture-ai",
+        "label": "Multimodal AI"
+      },
+      {
         "id": "urn:ngm:class:free-software-movement",
         "label": "Free Software Movement"
       },
@@ -783,26 +799,6 @@
       {
         "id": "urn:ngm:class:software-commons",
         "label": "Software Commons"
-      },
-      {
-        "id": "urn:ngm:class:integration-platform-as-a-service",
-        "label": "Integration Platform as a Service"
-      },
-      {
-        "id": "urn:ngm:class:low-code-platform",
-        "label": "Low-Code Platforms"
-      },
-      {
-        "id": "urn:ngm:class:supply-chain",
-        "label": "Supply Chain"
-      },
-      {
-        "id": "urn:ngm:class:ai-infrastructure",
-        "label": "AI Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:ai-safety",
-        "label": "AI Safety"
       }
     ]
   },
@@ -868,8 +864,8 @@
       "label": "User Interface"
     },
     {
-      "slug": "lora-fine-tuning",
-      "label": "LoRA Fine-Tuning"
+      "slug": "low-rank-adaptation",
+      "label": "Low-Rank Adaptation"
     },
     {
       "slug": "variational-autoencoder",
@@ -986,6 +982,10 @@
       "label": "Automatic1111"
     },
     {
+      "slug": "comfy-org-github-organisation",
+      "label": "Comfy-Org GitHub Organisation"
+    },
+    {
       "slug": "comfy-ui-api-specification",
       "label": "ComfyUI API Specification"
     },
@@ -1002,12 +1002,20 @@
       "label": "Computational Image Relighting Technique"
     },
     {
+      "slug": "conditioning-preprocessor",
+      "label": "Conditioning Preprocessor"
+    },
+    {
       "slug": "control-net-and-similar-spatial-conditioning-systems",
       "label": "ControlNet and Similar Spatial Conditioning Systems"
     },
     {
       "slug": "deepfakes-and-fraudulent-content",
       "label": "Deepfakes and fraudulent content"
+    },
+    {
+      "slug": "face-detection",
+      "label": "Face Detection"
     },
     {
       "slug": "fashion",
@@ -1026,20 +1034,36 @@
       "label": "Image Generation"
     },
     {
+      "slug": "inference-orchestration-system",
+      "label": "Inference Orchestration System"
+    },
+    {
       "slug": "kohya-dreambooth-and-similar",
       "label": "KOHYA Dreambooth and similar"
+    },
+    {
+      "slug": "ksampler",
+      "label": "KSampler"
     },
     {
       "slug": "knowledge-graphing",
       "label": "Knowledge Graphing"
     },
     {
-      "slug": "lo-ra-do-ra-etc",
-      "label": "LoRA DoRA etc"
+      "slug": "latent-diffusion-pipeline",
+      "label": "Latent Diffusion Pipeline"
+    },
+    {
+      "slug": "latent-tensor",
+      "label": "Latent Tensor"
     },
     {
       "slug": "local-llm-runtime-platform",
       "label": "Local LLM Runtime Platform"
+    },
+    {
+      "slug": "lo-ra-do-ra-etc",
+      "label": "Low-Rank Adaptation Variants"
     },
     {
       "slug": "model-performance",
@@ -1056,6 +1080,10 @@
     {
       "slug": "open-webui-and-pipelines",
       "label": "Open Webui and Pipelines"
+    },
+    {
+      "slug": "openart-workflow-registry",
+      "label": "OpenArt Workflow Registry"
     },
     {
       "slug": "player-two",
@@ -1104,11 +1132,116 @@
     {
       "slug": "text-summarisation",
       "label": "Text Summarisation"
+    },
+    {
+      "slug": "workflow-json-format",
+      "label": "Workflow JSON Format"
+    },
+    {
+      "slug": "workflow-serialisation",
+      "label": "Workflow Serialisation"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://github.com/Comfy-Org/ComfyUI"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2112.10752"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2103.00020"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2207.12598"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2006.11239"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2010.02502"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2011.13456"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://blog.comfy.org/p/comfyui-raises-30m-to-scale-open"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://docs.comfy.org/development/comfyui-server/comms_routes"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://docs.comfy.org/development/comfyui-server/api-examples"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://docs.comfy.org/interface/features/subgraph"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://docs.comfy.org/interface/app-mode"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://docs.comfy.org/custom-nodes/walkthrough"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2302.05543"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2106.09685"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2212.09748"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://github.com/Comfy-Org/ComfyUI/releases"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://docs.comfy.org/tutorials/partner-nodes/overview"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://snyk.io/articles/hacking-comfyui-through-custom-nodes/"
+    }
+  ]
 }

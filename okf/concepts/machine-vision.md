@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Machine Vision
 resource: urn:ngm:class:machine-vision
-domain: ai
+domain: artificial-intelligence
 description: Machine vision is the engineering discipline that applies digital imaging, optics, and automated image analysis to perform inspection, measurement, guidance, and identification tasks in industrial and manufacturing environments. It integrates hardware components — cameras, illumination, optics, and frame grabbers — with software pipelines that extract actionable decisions from image data, typicall
 maturity: mature
 quality: 0.72

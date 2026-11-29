@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "This page surveys competing definitions and analytical frameworks used to characterise the metaverse, drawing from industry reports, academic literature, and standards bodies. It compares platform-centric, social-first, and open-interoperability framings; examines primitives such as persistence, embodiment, real-time 3D graphics, and economic actors; and contextualises failed early attempts (Decentraland, Sandbox) against more enduring platforms (Roblox). The analysis informs design principles for trust, value transfer, and AI-mediated governance in spatial social systems.",
+  "definition": "The definitions and frameworks for the metaverse are the competing attempts, from academia, industry, standards bodies and regulators, to say what the term covers and which properties qualify a system for it. They range from technical definitions based on persistence and shared real-time simulation, through commercial visions of a single converged internet, to analytical frameworks drawn from communication research and open-standards practice.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:sc-platform-and-environment",
@@ -304,8 +304,8 @@
         "label": "Large Language Model"
       },
       {
-        "id": "urn:ngm:class:nostr-protocol",
-        "label": "Nostr Protocol"
+        "id": "urn:ngm:class:nostr",
+        "label": "Nostr"
       },
       {
         "id": "urn:ngm:class:ontology",
@@ -509,5 +509,107 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://journals.sagepub.com/doi/pdf/10.1177/02683962231159927"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.itu.int/dms_pub/itu-t/opb/fg/T-FG-MV-2023-02-MSW-E.docx"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://ar5iv.labs.arxiv.org/html/2210.07990"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52023DC0442"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.jpmorgan.com/content/dam/jpm/treasury-services/documents/opportunities-in-the-metaverse.pdf"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://open-stand.org/about-us/principles/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://research.academyimmersive.org/immersive-ecosystem/standards-bodies/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://metaverse-standards.org/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://metaverse-standards.org/wp-content/uploads/MSF-3D-Assets-BOF-SIGGRAPH-Jul26.pdf"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://worldbuild.io/blog/most-popular-metaverse-platforms-2026"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://gameindustrylibrary.com/documents/newzoo-geeiq-the-roblox-audience-in-2026-gamedev-reports-is-powered-by-mellow"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://app.cinevva.com/blog/2026-06-06-how-creator-worlds-live-or-die"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.gate.com/news/detail/17124610"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://developers.meta.com/vr/blog/2026-vr-state-of-the-union-horizon-mobile-focus/"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.cnbc.com/2026/03/18/meta-horizon-worlds-metaverse-vr.html"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://techcrunch.com/2026/02/20/meta-metaverse-leaves-vr-horizon-worlds-mobile/"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.theverge.com/tech/881647/meta-vr-mobile-metaverse-horizon-worlds"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://techcommunity.microsoft.com/blog/microsoftteamsblog/immersive-events-in-microsoft-teams-now-generally-available/4468628"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://learn.microsoft.com/en-us/microsoftteams/immersive-events"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://market.us/press-release/top-15-metaverse-companies-leading-the-industry/"
+    }
+  ]
 }

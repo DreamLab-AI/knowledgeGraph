@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Framework layer defining norms, rights, and regulations for responsible conduct in metaverse environments through compliance mechanisms, ical AI governance, and legal frameworks.",
+  "definition": "The Ethics & Law Layer is the governance stratum of a software architecture in which ethical principles, legal obligations and organisational policy are implemented as runtime components rather than applied only through review before deployment or audit afterwards. It typically comprises a policy engine, a machine-readable map of legal obligations, rights-handling workflows, tamper-evident audit logging and identity management, and it sits as middleware between applications and the systems they invoke.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-governance-and-ethics",
@@ -44,16 +44,8 @@
         "label": "Compliance Framework"
       },
       {
-        "id": "urn:ngm:class:ethical-ai",
-        "label": "Ethical AI Guidelines"
-      },
-      {
         "id": "urn:ngm:class:legal-regulation-schema",
         "label": "Legal Regulation Schema"
-      },
-      {
-        "id": "urn:ngm:class:digital-rights-management",
-        "label": "Rights Management System"
       },
       {
         "id": "urn:ngm:class:policy-engine",
@@ -201,8 +193,8 @@
         "label": "Risk Management"
       },
       {
-        "id": "urn:ngm:class:algorithmic-impact-assessment",
-        "label": "Algorithmic Impact Assessment"
+        "id": "urn:ngm:class:ai-impact-assessment",
+        "label": "AI Impact Assessment"
       }
     ],
     "supports": [
@@ -335,9 +327,9 @@
       "slug": "common-pool-resources"
     },
     {
-      "id": "urn:ngm:class:distributed-systems",
-      "label": "Distributed Systems",
-      "slug": "distributed-systems"
+      "id": "urn:ngm:class:distributed-system",
+      "label": "Distributed System",
+      "slug": "distributed-system"
     },
     {
       "id": "urn:ngm:class:governance",
@@ -365,14 +357,14 @@
       "slug": "coordination-mechanisms"
     },
     {
-      "id": "urn:ngm:class:digital-infrastructure",
-      "label": "Digital Infrastructure",
-      "slug": "digital-infrastructure"
-    },
-    {
       "id": "urn:ngm:class:economics",
       "label": "Economics",
       "slug": "economics"
+    },
+    {
+      "id": "urn:ngm:class:infra-computing-and-cloud",
+      "label": "Computing and Cloud",
+      "slug": "infra-computing-and-cloud"
     },
     {
       "id": "urn:ngm:class:infra-legal-and-regulatory",
@@ -408,11 +400,6 @@
       "id": "urn:ngm:class:information-theory",
       "label": "Information Theory",
       "slug": "information-theory"
-    },
-    {
-      "id": "urn:ngm:class:infra-computing-and-cloud",
-      "label": "Computing and Cloud",
-      "slug": "infra-computing-and-cloud"
     },
     {
       "id": "urn:ngm:class:infrastructure",
@@ -461,10 +448,6 @@
         "label": "AI Ethics"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
-      },
-      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
       },
@@ -483,6 +466,10 @@
       {
         "id": "urn:ngm:class:algorithmic-accountability",
         "label": "Algorithmic Accountability"
+      },
+      {
+        "id": "urn:ngm:class:algorithmic-bias",
+        "label": "Algorithmic Bias"
       }
     ],
     "requires": [
@@ -499,8 +486,8 @@
         "label": "Training Data"
       },
       {
-        "id": "urn:ngm:class:quorum-mechanism",
-        "label": "Quorum Mechanism"
+        "id": "urn:ngm:class:quorum",
+        "label": "Quorum"
       },
       {
         "id": "urn:ngm:class:stakeholder-participation",
@@ -567,6 +554,10 @@
         "label": "Smart Contract"
       },
       {
+        "id": "urn:ngm:class:blockchain-consensus",
+        "label": "Blockchain Consensus"
+      },
+      {
         "id": "urn:ngm:class:identity-verification",
         "label": "Identity Verification"
       },
@@ -575,16 +566,12 @@
         "label": "Token"
       },
       {
+        "id": "urn:ngm:class:token-standard",
+        "label": "Token Standard"
+      },
+      {
         "id": "urn:ngm:class:information-asymmetry",
         "label": "Information Asymmetry"
-      },
-      {
-        "id": "urn:ngm:class:rule-of-law",
-        "label": "Rule of Law"
-      },
-      {
-        "id": "urn:ngm:class:path-dependence",
-        "label": "Path Dependence"
       }
     ],
     "implements": [
@@ -707,12 +694,12 @@
         "label": "Discourse Forums"
       },
       {
-        "id": "urn:ngm:class:erc-20-tokens",
-        "label": "ERC-20 Tokens"
+        "id": "urn:ngm:class:erc-20",
+        "label": "ERC-20"
       },
       {
-        "id": "urn:ngm:class:multisignature-wallets",
-        "label": "Multisignature Wallets"
+        "id": "urn:ngm:class:multi-signature-wallet",
+        "label": "Multi-Signature Wallet"
       },
       {
         "id": "urn:ngm:class:open-zeppelin-governor-contracts",
@@ -741,20 +728,20 @@
         "label": "Open Source Governance"
       },
       {
+        "id": "urn:ngm:class:public-goods-funding",
+        "label": "Public Goods Funding"
+      },
+      {
         "id": "urn:ngm:class:edge-computing",
         "label": "Edge Computing"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:stream-processing",
         "label": "Stream Processing"
-      },
-      {
-        "id": "urn:ngm:class:organisational-theory",
-        "label": "Organisational Theory"
       }
     ],
     "standardizedBy": [
@@ -775,20 +762,20 @@
         "label": "TOGAF"
       },
       {
-        "id": "urn:ngm:class:cloud-native-computing-foundation",
-        "label": "Cloud Native Computing Foundation"
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
       },
       {
-        "id": "urn:ngm:class:ieee",
-        "label": "IEEE"
-      },
-      {
-        "id": "urn:ngm:class:ietf",
-        "label": "IETF"
+        "id": "urn:ngm:class:bank-for-international-settlements",
+        "label": "Bank for International Settlements"
       },
       {
         "id": "urn:ngm:class:bank-of-england",
         "label": "Bank of England"
+      },
+      {
+        "id": "urn:ngm:class:fca",
+        "label": "FCA"
       }
     ],
     "partOf": [
@@ -823,8 +810,8 @@
         "label": "AI Governance Framework"
       },
       {
-        "id": "urn:ngm:class:ai-transparency-framework",
-        "label": "Ai Transparency Framework"
+        "id": "urn:ngm:class:transparency",
+        "label": "Transparency"
       },
       {
         "id": "urn:ngm:class:ai-governance",
@@ -927,5 +914,112 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.cncf.io/projects/open-policy-agent/"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/eu-ai-act-implementation-timeline"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-99"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/news/ai-omnibus-enters-force"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/42001"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-ai-rmf-10"
+    },
+    {
+      "id": "10",
+      "rel": "standard",
+      "resource": "https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0449"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/library/ethics-guidelines-trustworthy-ai"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1007/s00146-021-01297-2"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1038/s42256-019-0088-2"
+    },
+    {
+      "id": "15",
+      "rel": "standard",
+      "resource": "https://rm.coe.int/1680afae3c"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://verdragenbank.overheid.nl/en/Treaty/Details/013947_p.html"
+    },
+    {
+      "id": "17",
+      "rel": "standard",
+      "resource": "https://www.legislation.gov.uk/ukpga/2025/18/part/5/chapter/1/crossheading/automated-decisionmaking"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/guidance/data-use-and-access-act-2025-data-protection-and-privacy-changes"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://ico.org.uk/about-the-ico/what-we-do/our-plans-for-new-and-updated-guidance/technology/"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/explaining-decisions-made-with-artificial-intelligence/"
+    },
+    {
+      "id": "21",
+      "rel": "standard",
+      "resource": "https://www.bankofengland.co.uk/prudential-regulation/publication/2023/may/model-risk-management-principles-for-banks-ss"
+    }
+  ]
 }

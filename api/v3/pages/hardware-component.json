@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A Hardware Component is a discrete physical element \u2014 such as a processor, memory module, sensor, display panel, network interface, or power management unit \u2014 that constitutes a functional building block within a computing or electronic system. Hardware components are characterised by their electrical specifications, mechanical form factor, thermal envelope, and interface standards, and their selection and integration collectively determine the throughput, latency, energy efficiency, and reliability of the host system. They are manufactured to industry or bespoke specifications and may be field-replaceable or permanently integrated at the board or package level. In the context of embedded, edge, and spatial-computing systems, the choice of hardware components directly constrains the achievable computational workloads, sensor modalities, and communication bandwidths.",
+  "definition": "A hardware component is a discrete physical element of a computing or electronic system that performs a defined function, such as computation, memory, sensing, communication, display or power conversion. It is characterised by its electrical specification, mechanical form factor, thermal envelope and interface standards, and may be field-replaceable or fixed at board or package level. Components are combined, and increasingly integrated into single packages, to set a system's performance, efficiency and reliability.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:infra-computing-and-cloud",
@@ -50,10 +50,6 @@
       {
         "id": "urn:ngm:class:processor",
         "label": "Processor"
-      },
-      {
-        "id": "urn:ngm:class:power-management",
-        "label": "Power Management Unit"
       }
     ],
     "requires": [
@@ -90,8 +86,8 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:semiconductor-fabrication",
-        "label": "Semiconductor Fabrication"
+        "id": "urn:ngm:class:semiconductor-manufacturing",
+        "label": "Semiconductor Manufacturing"
       },
       {
         "id": "urn:ngm:class:supply-chain-management",
@@ -107,10 +103,6 @@
       {
         "id": "urn:ngm:class:virtual-machine",
         "label": "Virtual Machine"
-      },
-      {
-        "id": "urn:ngm:class:component",
-        "label": "Software Component"
       }
     ],
     "bridgesTo": [
@@ -145,10 +137,6 @@
       {
         "id": "urn:ngm:class:operating-system",
         "label": "Operating System"
-      },
-      {
-        "id": "urn:ngm:class:device-drivers",
-        "label": "Device Driver"
       }
     ],
     "standardizedBy": [
@@ -169,10 +157,6 @@
       {
         "id": "urn:ngm:class:edge-computing-node",
         "label": "Edge Computing Node"
-      },
-      {
-        "id": "urn:ngm:class:embedded-system",
-        "label": "Embedded System"
       }
     ],
     "relatedTo": [
@@ -181,8 +165,8 @@
         "label": "System-on-Chip"
       },
       {
-        "id": "urn:ngm:class:field-programmable-gate-array",
-        "label": "Field-Programmable Gate Array"
+        "id": "urn:ngm:class:fpga",
+        "label": "FPGA"
       },
       {
         "id": "urn:ngm:class:printed-circuit-board",
@@ -239,8 +223,8 @@
         "label": "GPU Compute"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:quantum-computing",
@@ -287,8 +271,16 @@
         "label": "Distributed Collaboration"
       },
       {
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
+      },
+      {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
+      },
+      {
+        "id": "urn:ngm:class:technology-ecosystem",
+        "label": "Technology Ecosystem"
       },
       {
         "id": "urn:ngm:class:autonomous-system",
@@ -297,14 +289,6 @@
       {
         "id": "urn:ngm:class:decision-support",
         "label": "Decision Support"
-      },
-      {
-        "id": "urn:ngm:class:intelligent-automation",
-        "label": "Intelligent Automation"
-      },
-      {
-        "id": "urn:ngm:class:personalisation",
-        "label": "Personalisation"
       }
     ],
     "contrastsWith": [
@@ -339,6 +323,12 @@
         "label": "Telecollaboration"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:fault-tolerance",
@@ -359,8 +349,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -385,16 +375,16 @@
         "label": "Edge Computing"
       },
       {
-        "id": "urn:ngm:class:microservices",
-        "label": "Microservices"
+        "id": "urn:ngm:class:infra-computing-and-cloud",
+        "label": "Computing and Cloud"
       },
       {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
+        "id": "urn:ngm:class:infrastructure-as-code",
+        "label": "Infrastructure as Code"
       },
       {
-        "id": "urn:ngm:class:ai-technique",
-        "label": "AI Technique"
+        "id": "urn:ngm:class:kubernetes",
+        "label": "Kubernetes"
       }
     ]
   },
@@ -418,5 +408,62 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://www.jedec.org/about/year-review-2025"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://businesswire.com/news/home/20250416843598/en/JEDEC-and-Industry-Leaders-Collaborate-to-Release-JESD270-4-HBM4-Standard-Advancing-Bandwidth-Efficiency-and-Capacity-for-AI-and-HPC"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://www.jedec.org/news/pressreleases/jedec-publishes-hbm4-standard-jesd270-4"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://www.businesswire.com/news/home/20250611299049/en/PCI-SIG-Releases-PCIe-7.0-Specification-to-Support-the-Bandwidth-Demands-of-Artificial-Intelligence-at-128.0-GTs-Transfer-Rates"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://pcisig.com/"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://www.businesswire.com/news/home/20250805909613/en/UCIe-Consortium-Introduces-3.0-Specification-With-64-GTs-Performance-and-Enhanced-Manageability"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://computeexpresslink.org/wp-content/uploads/2025/11/CXL_4.0-Specification-Release_FINAL_Website-Copy.pdf"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex:52023DC0760"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://eur-lex.europa.eu/EN/legal-content/summary/ecodesign-requirements-for-sustainable-products.html"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://developer.nvidia.com/blog/inside-the-nvidia-rubin-platform-six-new-chips-one-ai-supercomputer/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://news.samsung.com/global/samsung-ships-industry-first-commercial-hbm4-with-ultimate-performance-for-ai-computing"
+    }
+  ]
 }

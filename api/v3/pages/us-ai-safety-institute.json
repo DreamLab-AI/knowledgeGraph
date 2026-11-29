@@ -113,12 +113,12 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:ai-evaluation",
-        "label": "AI Evaluation"
-      },
-      {
         "id": "urn:ngm:class:frontier-ai",
         "label": "Frontier AI"
+      },
+      {
+        "id": "urn:ngm:class:model-evaluation",
+        "label": "Model Evaluation"
       },
       {
         "id": "urn:ngm:class:ai-alignment",
@@ -394,8 +394,8 @@
   ],
   "backlinks": [
     {
-      "slug": "ai-risks",
-      "label": "AI Risks"
+      "slug": "ai-risk",
+      "label": "AI Risk"
     },
     {
       "slug": "asia-pacific-regulation",

@@ -54,8 +54,8 @@
         "label": "Canonical JSON"
       },
       {
-        "id": "urn:ngm:class:json-data-interchange-format-ld-1-1-standard",
-        "label": "JSON-LD 1.1 Standard"
+        "id": "urn:ngm:class:json-data-interchange-format-ld",
+        "label": "JSON-LD"
       },
       {
         "id": "urn:ngm:class:w-3-c-vocabulary",
@@ -87,16 +87,12 @@
     "dependsOn": [],
     "implements": [
       {
-        "id": "urn:ngm:class:json-data-interchange-format-ld-1-1",
+        "id": "urn:ngm:class:json-data-interchange-format-ld",
         "label": "JSON-LD 1.1"
       },
       {
         "id": "urn:ngm:class:rdf-semantics",
         "label": "RDF Semantics"
-      },
-      {
-        "id": "urn:ngm:class:linked-data",
-        "label": "W3C Linked Data"
       },
       {
         "id": "urn:ngm:class:linked-data",
@@ -114,8 +110,8 @@
         "label": "Semantic Web"
       },
       {
-        "id": "urn:ngm:class:rdf-store",
-        "label": "RDF Store"
+        "id": "urn:ngm:class:triple-store",
+        "label": "Triple Store"
       }
     ],
     "uses": [],
@@ -440,6 +436,10 @@
         "label": "Cypher"
       },
       {
+        "id": "urn:ngm:class:database",
+        "label": "Database"
+      },
+      {
         "id": "urn:ngm:class:graph-ql",
         "label": "GraphQL"
       },
@@ -458,10 +458,6 @@
       {
         "id": "urn:ngm:class:orm-frameworks",
         "label": "ORM Frameworks"
-      },
-      {
-        "id": "urn:ngm:class:reed-solomon-codes",
-        "label": "Reed-Solomon Codes"
       }
     ],
     "supports": [
@@ -603,20 +599,12 @@
       "label": "EncodingLayer"
     },
     {
-      "slug": "json-ld-1-1",
-      "label": "JSON-LD 1.1"
+      "slug": "json-data-interchange-format-ld",
+      "label": "JSON-LD"
     },
     {
       "slug": "json-ld-1-1-spec",
       "label": "JSON-LD 1.1 Spec"
-    },
-    {
-      "slug": "json-ld-1-1-standard",
-      "label": "JSON-LD 1.1 Standard"
-    },
-    {
-      "slug": "json-ld-context",
-      "label": "JSON-LD Context"
     },
     {
       "slug": "json-ld-context",
@@ -635,8 +623,8 @@
       "label": "RDF Semantics"
     },
     {
-      "slug": "rdf-store",
-      "label": "RDF Store"
+      "slug": "triple-store",
+      "label": "Triple Store"
     },
     {
       "slug": "rfc-8785-canonical-json",
@@ -693,36 +681,12 @@
     {
       "slug": "uri-canonicaliser",
       "label": "URI Canonicaliser"
-    },
-    {
-      "slug": "uri-canonicaliser",
-      "label": "URI Canonicaliser"
     }
   ],
   "backlinks": [
     {
       "slug": "federation-surface",
       "label": "Federation Surface"
-    },
-    {
-      "slug": "federation-surface",
-      "label": "Federation Surface"
-    },
-    {
-      "slug": "federation-surface",
-      "label": "Federation Surface"
-    },
-    {
-      "slug": "vision-claw-agentic-container",
-      "label": "VisionClaw Agentic Container"
-    },
-    {
-      "slug": "vision-claw-agentic-container",
-      "label": "VisionClaw Agentic Container"
-    },
-    {
-      "slug": "vision-claw-agentic-container",
-      "label": "VisionClaw Agentic Container"
     },
     {
       "slug": "vision-claw-agentic-container",

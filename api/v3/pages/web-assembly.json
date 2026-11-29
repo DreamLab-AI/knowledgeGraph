@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "WebAssembly (Wasm) is a binary instruction format for a stack-based virtual machine, standardised by the W3C, that provides a portable compilation target for high-level languages such as C, C++, Rust, and Go, enabling near-native execution speed inside Web Browser sandboxes and server-side ru...",
+  "definition": "WebAssembly (Wasm) is a safe, portable, low-level binary instruction format for a stack-based virtual machine, developed under the W3C as a compilation target for languages such as C, C++ and Rust. Modules are validated at load time and run in a memory-safe sandbox with no ambient access to the host, so the same binary can execute at near-native speed in web browsers and in server-side or edge runtimes.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:infra-computing-and-cloud",
@@ -68,18 +68,6 @@
       {
         "id": "urn:ngm:class:virtual-machine",
         "label": "Stack-Based Virtual Machine"
-      },
-      {
-        "id": "urn:ngm:class:virtual-machine",
-        "label": "Stack-Based Virtual Machine"
-      },
-      {
-        "id": "urn:ngm:class:binary-encoding",
-        "label": "Binary Encoding Standard"
-      },
-      {
-        "id": "urn:ngm:class:runtime-environment",
-        "label": "Host Runtime"
       }
     ],
     "enables": [
@@ -94,10 +82,6 @@
       {
         "id": "urn:ngm:class:sandboxed-agent-execution",
         "label": "Sandboxed Agent Execution"
-      },
-      {
-        "id": "urn:ngm:class:interoperability",
-        "label": "Cross-Language Interoperability"
       },
       {
         "id": "urn:ngm:class:deterministic-replay",
@@ -180,16 +164,20 @@
       {
         "id": "urn:ngm:class:vision-claw-agentic-container",
         "label": "VisionClaw Agentic Container"
-      },
-      {
-        "id": "urn:ngm:class:edge-computing",
-        "label": "Edge Computing Stack"
       }
     ],
     "relatedTo": [
       {
         "id": "urn:ngm:class:runtime-environment",
         "label": "Runtime Environment"
+      },
+      {
+        "id": "urn:ngm:class:web-browser",
+        "label": "Web Browser"
+      },
+      {
+        "id": "urn:ngm:class:compiler",
+        "label": "Compiler"
       }
     ]
   },
@@ -242,8 +230,8 @@
         "label": "GPU Compute"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:quantum-computing",
@@ -290,6 +278,10 @@
         "label": "Distributed Collaboration"
       },
       {
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
+      },
+      {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
       },
@@ -298,16 +290,12 @@
         "label": "Spatial Computing"
       },
       {
+        "id": "urn:ngm:class:technology-ecosystem",
+        "label": "Technology Ecosystem"
+      },
+      {
         "id": "urn:ngm:class:autonomous-system",
         "label": "Autonomous System"
-      },
-      {
-        "id": "urn:ngm:class:decision-support",
-        "label": "Decision Support"
-      },
-      {
-        "id": "urn:ngm:class:intelligent-automation",
-        "label": "Intelligent Automation"
       }
     ],
     "contrastsWith": [
@@ -338,6 +326,12 @@
         "label": "Telecollaboration"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:fault-tolerance",
@@ -358,8 +352,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -384,16 +378,16 @@
         "label": "Edge Computing"
       },
       {
-        "id": "urn:ngm:class:microservices",
-        "label": "Microservices"
+        "id": "urn:ngm:class:infra-computing-and-cloud",
+        "label": "Computing and Cloud"
       },
       {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
+        "id": "urn:ngm:class:infrastructure-as-code",
+        "label": "Infrastructure as Code"
       },
       {
-        "id": "urn:ngm:class:ai-technique",
-        "label": "AI Technique"
+        "id": "urn:ngm:class:kubernetes",
+        "label": "Kubernetes"
       }
     ]
   },
@@ -587,10 +581,6 @@
       "label": "VisionClaw Agentic Container"
     },
     {
-      "slug": "vision-claw-agentic-container",
-      "label": "VisionClaw Agentic Container"
-    },
-    {
       "slug": "web-rtc",
       "label": "WebRTC"
     }
@@ -641,5 +631,22 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "w3c-wasm-core-2",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/wasm-core-2/"
+    },
+    {
+      "id": "wasm-spec-2-0",
+      "rel": "standard",
+      "resource": "https://webassembly.github.io/spec/versions/core/WebAssembly-2.0.pdf"
+    },
+    {
+      "id": "w3c-wasm-publications",
+      "rel": "reference",
+      "resource": "https://www.w3.org/groups/wg/wasm/publications/"
+    }
+  ]
 }

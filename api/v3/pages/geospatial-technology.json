@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Geospatial Technology encompasses the integrated suite of tools, systems, and methodologies used to acquire, store, process, analyse, and visualise data that is referenced to locations on or near the Earth's surface. It combines hardware systems such as GPS receivers, LiDAR scanners, and remote sensing satellites with software platforms including Geographic Information Systems (GIS), geospatial databases, and mapping engines to produce authoritative spatial representations. In spatial computing and immersive environments, geospatial technology provides the world-scale coordinate infrastructure required for digital twin construction, precise AR/VR anchoring, autonomous navigation, and location-aware services. The discipline spans geodesy, photogrammetry, cartography, and real-time positioning, forming a foundational layer beneath smart city infrastructure, environmental monitoring, and logistics optimisation.",
+  "definition": "Geospatial technology is the set of instruments, software and standards used to capture, store, process, analyse and display data tied to locations on or near the Earth's surface. It joins positioning satellites, laser scanners, imaging sensors and spatial databases with mapping and analysis platforms, and it supplies the shared coordinate framework for navigation, environmental monitoring, infrastructure management, digital twins and location-aware computing.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:spatial-computing",
@@ -48,8 +48,8 @@
         "label": "Geographic Information System"
       },
       {
-        "id": "urn:ngm:class:geospatial-information",
-        "label": "Geospatial Information"
+        "id": "urn:ngm:class:geospatial-data",
+        "label": "Geospatial Data"
       },
       {
         "id": "urn:ngm:class:photogrammetry",
@@ -165,10 +165,6 @@
       {
         "id": "urn:ngm:class:spatial-data-infrastructure",
         "label": "Spatial Data Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:spatial-computing",
-        "label": "Spatial Computing"
       }
     ]
   },
@@ -182,11 +178,6 @@
       "id": "urn:ngm:class:sc-platform-and-environment",
       "label": "Platform and Environment",
       "slug": "sc-platform-and-environment"
-    },
-    {
-      "id": "urn:ngm:class:spatial-computing-paradigm",
-      "label": "Spatial Computing Paradigm",
-      "slug": "spatial-computing-paradigm"
     },
     {
       "id": "urn:ngm:class:ai-research-area",
@@ -290,8 +281,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",
@@ -447,5 +438,82 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://www.iers.org/iers/en/dataproducts/itrf/itrf"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/53798.html"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.ogc.org/category/press-release/"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://www.ogc.org/requests/ogc-api-processes-standard-version-2-public-comment/"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.fgdc.gov/ngac/meetings/march-2026/NGAC-Standards-Recommendations-March-2026"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/dir/2007/2/oj/eng"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/publications/uk-geospatial-strategy-2030/uk-geospatial-strategy-2030"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/guidance/national-underground-asset-register-nuar"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://link.springer.com/article/10.1007/s12210-026-01448-3"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://newspaceeconomy.ca/2026/03/29/the-pnt-vulnerability-gps-jamming-spoofing-and-the-commercial-market-for-resilient-navigation/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://research.ibm.com/blog/prithvi2-geospatial"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://milanjanosov.substack.com/p/the-public-geospatial-foundation"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://research.google/blog/google-earth-ai-unlocking-geospatial-insights-with-foundation-models-and-cross-modal-reasoning/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.esri.com/arcgis-blog/products/arcgis/geoai/whats-new-in-ai-tools-and-models-in-arcgis-q2-2026"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://science.nasa.gov/science-research/ai-foundation-model-in-orbit/"
+    }
+  ]
 }

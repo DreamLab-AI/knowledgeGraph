@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A Decentralized Exchange (DEX) is a peer-to-peer cryptoasset trading protocol implemented as a set of Smart Contract state machines on one or more public blockchains that enables non-custodial atomic swaps between digital assets without a centralised matching engine, custodial wallet, or oper...",
+  "definition": "A decentralised exchange (DEX) is a non-custodial cryptoasset trading venue implemented as smart contracts on a public blockchain, in which users swap tokens directly from their own wallets and settlement happens on-chain without a custodial operator. Most DEXs price trades against liquidity pools using an automated market maker formula, while others match orders on an on-chain or hybrid order book.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:exchange-mechanism",
@@ -34,8 +34,8 @@
       "label": "Financial Protocol"
     },
     {
-      "id": "urn:ngm:class:blockchain-application",
-      "label": "Blockchain Application"
+      "id": "urn:ngm:class:decentralised-application",
+      "label": "Decentralised Application"
     },
     {
       "id": "urn:ngm:class:decentralised-finance-primitive",
@@ -92,8 +92,12 @@
         "label": "Liquidity Provider Token"
       },
       {
-        "id": "urn:ngm:class:concentrated-liquidity",
-        "label": "Concentrated Liquidity Position"
+        "id": "urn:ngm:class:price-oracle",
+        "label": "Price Oracle"
+      },
+      {
+        "id": "urn:ngm:class:trading-interface",
+        "label": "Trading Interface"
       }
     ],
     "requires": [
@@ -142,8 +146,16 @@
         "label": "Token Standard"
       },
       {
-        "id": "urn:ngm:class:self-custody",
-        "label": "Self-Custody Wallet"
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
+      },
+      {
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
+      },
+      {
+        "id": "urn:ngm:class:digital-wallet",
+        "label": "Digital Wallet"
       }
     ],
     "enables": [
@@ -182,9 +194,46 @@
       {
         "id": "urn:ngm:class:long-tail-asset-listing",
         "label": "Long-Tail Asset Listing"
+      },
+      {
+        "id": "urn:ngm:class:decentralized-trading",
+        "label": "Decentralized Trading"
+      },
+      {
+        "id": "urn:ngm:class:price-discovery",
+        "label": "Price Discovery"
       }
     ],
-    "dependsOn": [],
+    "dependsOn": [
+      {
+        "id": "urn:ngm:class:ethereum",
+        "label": "Ethereum"
+      },
+      {
+        "id": "urn:ngm:class:ethereum-smart-contract-platform-virtual-machine",
+        "label": "Ethereum Virtual Machine"
+      },
+      {
+        "id": "urn:ngm:class:solana",
+        "label": "Solana"
+      },
+      {
+        "id": "urn:ngm:class:erc-20",
+        "label": "ERC-20"
+      },
+      {
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
+      },
+      {
+        "id": "urn:ngm:class:cryptographic-signature",
+        "label": "Cryptographic Signature"
+      },
+      {
+        "id": "urn:ngm:class:blockchain-oracle",
+        "label": "Blockchain Oracle"
+      }
+    ],
     "implements": [
       {
         "id": "urn:ngm:class:decentralised-finance",
@@ -193,10 +242,6 @@
       {
         "id": "urn:ngm:class:concentrated-liquidity",
         "label": "Concentrated Liquidity"
-      },
-      {
-        "id": "urn:ngm:class:constant-product-formula",
-        "label": "Constant Product Invariant"
       },
       {
         "id": "urn:ngm:class:constant-product-formula",
@@ -257,6 +302,10 @@
       {
         "id": "urn:ngm:class:order-book",
         "label": "Order Book"
+      },
+      {
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
       }
     ],
     "uses": [
@@ -289,10 +338,6 @@
         "label": "Threshold Signature Scheme"
       },
       {
-        "id": "urn:ngm:class:stable-swap-invariant",
-        "label": "StableSwap Invariant"
-      },
-      {
         "id": "urn:ngm:class:geometric-mean-invariant",
         "label": "Geometric Mean Invariant"
       },
@@ -309,13 +354,18 @@
         "label": "Hooks Pattern"
       }
     ],
-    "supports": [],
+    "supports": [
+      {
+        "id": "urn:ngm:class:composability",
+        "label": "Composability"
+      }
+    ],
     "standardizedBy": [],
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:miner-extractable-value",
-        "label": "Miner Extractable Value"
+        "id": "urn:ngm:class:mev",
+        "label": "MEV"
       },
       {
         "id": "urn:ngm:class:impermanent-loss",
@@ -356,6 +406,10 @@
       {
         "id": "urn:ngm:class:aggregator",
         "label": "Aggregator"
+      },
+      {
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       }
     ]
   },
@@ -366,14 +420,9 @@
       "slug": "blockchain"
     },
     {
-      "id": "urn:ngm:class:distributed-application",
-      "label": "Distributed Application",
-      "slug": "distributed-application"
-    },
-    {
-      "id": "urn:ngm:class:network-component",
-      "label": "Network Component",
-      "slug": "network-component"
+      "id": "urn:ngm:class:distributed-system",
+      "label": "Distributed System",
+      "slug": "distributed-system"
     },
     {
       "id": "urn:ngm:class:sc-platform-and-environment",
@@ -381,19 +430,9 @@
       "slug": "sc-platform-and-environment"
     },
     {
-      "id": "urn:ngm:class:bc-network-component",
-      "label": "Network Component (Blockchain)",
-      "slug": "bc-network-component"
-    },
-    {
-      "id": "urn:ngm:class:dc-protocol-and-infra",
-      "label": "Protocol and Infrastructure",
-      "slug": "dc-protocol-and-infra"
-    },
-    {
-      "id": "urn:ngm:class:network-architecture",
-      "label": "Network Architecture",
-      "slug": "network-architecture"
+      "id": "urn:ngm:class:infra-computing-and-cloud",
+      "label": "Computing and Cloud",
+      "slug": "infra-computing-and-cloud"
     },
     {
       "id": "urn:ngm:class:spatial-computing",
@@ -401,19 +440,19 @@
       "slug": "spatial-computing"
     },
     {
-      "id": "urn:ngm:class:ai-model-architecture",
-      "label": "AI Model Architecture",
-      "slug": "ai-model-architecture"
-    },
-    {
-      "id": "urn:ngm:class:distributed-collaboration",
-      "label": "Distributed Collaboration",
-      "slug": "distributed-collaboration"
+      "id": "urn:ngm:class:cat-ai-infrastructure",
+      "label": "AI Infrastructure (Artificial Intelligence)",
+      "slug": "cat-ai-infrastructure"
     },
     {
       "id": "urn:ngm:class:human-computer-interaction",
       "label": "Human Computer Interaction",
       "slug": "human-computer-interaction"
+    },
+    {
+      "id": "urn:ngm:class:infrastructure",
+      "label": "Infrastructure",
+      "slug": "infrastructure"
     },
     {
       "id": "urn:ngm:class:ai-research-area",
@@ -437,8 +476,8 @@
         "label": "Decentralised Autonomous Organisation"
       },
       {
-        "id": "urn:ngm:class:decentralized-finance-de-fi",
-        "label": "Decentralized Finance (DeFi)"
+        "id": "urn:ngm:class:decentralised-finance",
+        "label": "Decentralised Finance"
       },
       {
         "id": "urn:ngm:class:digital-asset-lending",
@@ -467,20 +506,16 @@
         "label": "Asset Registry"
       },
       {
-        "id": "urn:ngm:class:digital-wallet",
-        "label": "Digital Wallet"
-      },
-      {
         "id": "urn:ngm:class:identity-system",
         "label": "Identity System"
       },
       {
-        "id": "urn:ngm:class:identity-systems",
-        "label": "Identity Systems"
+        "id": "urn:ngm:class:wallet",
+        "label": "Cryptographic Wallet"
       },
       {
-        "id": "urn:ngm:class:consensus-mechanism",
-        "label": "Consensus Mechanism"
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
       },
       {
         "id": "urn:ngm:class:cryptographic-hash-function",
@@ -491,8 +526,12 @@
         "label": "Distributed Consensus"
       },
       {
-        "id": "urn:ngm:class:peer-to-peer-network",
-        "label": "Peer-to-Peer Network"
+        "id": "urn:ngm:class:immutability",
+        "label": "Immutability"
+      },
+      {
+        "id": "urn:ngm:class:network-node",
+        "label": "Network Node"
       }
     ],
     "enables": [
@@ -513,10 +552,6 @@
         "label": "Economic Activity"
       },
       {
-        "id": "urn:ngm:class:price-discovery",
-        "label": "Price Discovery"
-      },
-      {
         "id": "urn:ngm:class:secure-transaction",
         "label": "Secure Transaction"
       },
@@ -525,8 +560,12 @@
         "label": "Value Exchange"
       },
       {
-        "id": "urn:ngm:class:non-fungible-token",
-        "label": "Non-Fungible Token"
+        "id": "urn:ngm:class:blockchain-governance",
+        "label": "Blockchain Governance"
+      },
+      {
+        "id": "urn:ngm:class:decentralised-autonomous-organisation",
+        "label": "Decentralised Autonomous Organisation"
       }
     ],
     "dependsOn": [
@@ -555,42 +594,46 @@
         "label": "Cryptographic Hash Function"
       },
       {
-        "id": "urn:ngm:class:peer-to-peer-network",
-        "label": "Peer-to-Peer Network"
+        "id": "urn:ngm:class:decentralised-storage",
+        "label": "Decentralised Storage"
       },
       {
-        "id": "urn:ngm:class:backpropagation",
-        "label": "Backpropagation"
+        "id": "urn:ngm:class:peer-to-peer-network",
+        "label": "Peer-to-Peer Network"
       }
     ],
     "implements": [
+      {
+        "id": "urn:ngm:class:censorship-resistance",
+        "label": "Censorship Resistance"
+      },
       {
         "id": "urn:ngm:class:distributed-ledger",
         "label": "Distributed Ledger"
       },
       {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
+        "id": "urn:ngm:class:open-source-software",
+        "label": "Open Source Software"
       },
       {
-        "id": "urn:ngm:class:convolutional-neural-network",
-        "label": "Convolutional Neural Networks"
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       },
       {
-        "id": "urn:ngm:class:graph-neural-network",
-        "label": "Graph Neural Network"
+        "id": "urn:ngm:class:trustless-execution",
+        "label": "Trustless Execution"
       },
       {
-        "id": "urn:ngm:class:neural-network",
-        "label": "Neural Network"
+        "id": "urn:ngm:class:web3",
+        "label": "Web3 Protocol"
       },
       {
-        "id": "urn:ngm:class:recurrent-neural-network",
-        "label": "Recurrent Neural Network"
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
       },
       {
-        "id": "urn:ngm:class:transformers",
-        "label": "Transformers"
+        "id": "urn:ngm:class:cap-theorem",
+        "label": "CAP Theorem"
       }
     ],
     "contrastsWith": [
@@ -599,20 +642,28 @@
         "label": "Centralized Application"
       },
       {
-        "id": "urn:ngm:class:symbolic-ai",
-        "label": "Symbolic AI"
+        "id": "urn:ngm:class:centralised-database",
+        "label": "Centralised Database"
+      },
+      {
+        "id": "urn:ngm:class:traditional-financial-system",
+        "label": "Traditional Financial System"
+      },
+      {
+        "id": "urn:ngm:class:centralised-computing",
+        "label": "Centralised Computing"
+      },
+      {
+        "id": "urn:ngm:class:centralised-system",
+        "label": "Centralised System"
+      },
+      {
+        "id": "urn:ngm:class:monolithic-architecture",
+        "label": "Monolithic Architecture"
       },
       {
         "id": "urn:ngm:class:pervasive-computing",
         "label": "Pervasive Computing"
-      },
-      {
-        "id": "urn:ngm:class:centralised-workflow",
-        "label": "Centralised Workflow"
-      },
-      {
-        "id": "urn:ngm:class:co-located-collaboration",
-        "label": "Co-Located Collaboration"
       },
       {
         "id": "urn:ngm:class:autonomous-agent",
@@ -621,12 +672,20 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
+      },
+      {
+        "id": "urn:ngm:class:digital-governance",
+        "label": "Digital Governance"
       },
       {
         "id": "urn:ngm:class:distributed-collaboration",
         "label": "Distributed Collaboration"
+      },
+      {
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:supply-chain-management",
@@ -637,20 +696,12 @@
         "label": "AI Energy Optimisation"
       },
       {
+        "id": "urn:ngm:class:digital-identity",
+        "label": "Digital Identity"
+      },
+      {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
-      },
-      {
-        "id": "urn:ngm:class:telecollaboration",
-        "label": "Telecollaboration"
-      },
-      {
-        "id": "urn:ngm:class:network-infrastructure",
-        "label": "Network Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:distributed-training",
-        "label": "Distributed Training"
       }
     ],
     "uses": [
@@ -671,20 +722,20 @@
         "label": "Incentive Alignment"
       },
       {
+        "id": "urn:ngm:class:account-abstraction",
+        "label": "Account Abstraction"
+      },
+      {
         "id": "urn:ngm:class:blockchain-infrastructure",
         "label": "Blockchain Infrastructure"
       },
       {
+        "id": "urn:ngm:class:ethereum",
+        "label": "Ethereum"
+      },
+      {
         "id": "urn:ngm:class:ethereum-smart-contract-platform-virtual-machine",
         "label": "Ethereum Virtual Machine"
-      },
-      {
-        "id": "urn:ngm:class:layer-2-scaling",
-        "label": "Layer 2 Scaling"
-      },
-      {
-        "id": "urn:ngm:class:communication-protocol",
-        "label": "Communication Protocol"
       }
     ],
     "supports": [
@@ -697,20 +748,16 @@
         "label": "Digital Identity"
       },
       {
-        "id": "urn:ngm:class:model-compression",
-        "label": "Model Compression"
+        "id": "urn:ngm:class:edge-computing",
+        "label": "Edge Computing"
       },
       {
-        "id": "urn:ngm:class:neural-architecture-search",
-        "label": "Neural Architecture Search"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
-        "id": "urn:ngm:class:knowledge-management",
-        "label": "Knowledge Management"
-      },
-      {
-        "id": "urn:ngm:class:project-management",
-        "label": "Project Management"
+        "id": "urn:ngm:class:stream-processing",
+        "label": "Stream Processing"
       },
       {
         "id": "urn:ngm:class:ai-ethics",
@@ -719,9 +766,17 @@
       {
         "id": "urn:ngm:class:explainable-ai",
         "label": "Explainable AI"
+      },
+      {
+        "id": "urn:ngm:class:fault-tolerance",
+        "label": "Fault Tolerance"
       }
     ],
     "standardizedBy": [
+      {
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
+      },
       {
         "id": "urn:ngm:class:open-xr",
         "label": "OpenXR"
@@ -729,6 +784,14 @@
       {
         "id": "urn:ngm:class:web-xr",
         "label": "WebXR"
+      },
+      {
+        "id": "urn:ngm:class:iso-iec",
+        "label": "ISO/IEC"
+      },
+      {
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -737,32 +800,12 @@
         "label": "Virtual Economy"
       },
       {
-        "id": "urn:ngm:class:decentralized-finance-de-fi",
-        "label": "Decentralized Finance (DeFi)"
+        "id": "urn:ngm:class:decentralised-finance",
+        "label": "Decentralised Finance"
       },
       {
         "id": "urn:ngm:class:web3",
         "label": "Web3"
-      },
-      {
-        "id": "urn:ngm:class:blockchain-network",
-        "label": "Blockchain Network"
-      },
-      {
-        "id": "urn:ngm:class:network-architecture",
-        "label": "Network Architecture"
-      },
-      {
-        "id": "urn:ngm:class:network-infrastructure",
-        "label": "Network Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:telecommunications-infrastructure",
-        "label": "Telecommunications Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:deep-learning",
-        "label": "Deep Learning System"
       }
     ],
     "relatedTo": [
@@ -771,8 +814,8 @@
         "label": "Liquidity Pool"
       },
       {
-        "id": "urn:ngm:class:token-economics",
-        "label": "Token Economics"
+        "id": "urn:ngm:class:tokenomics",
+        "label": "Tokenomics"
       },
       {
         "id": "urn:ngm:class:bc-protocol-and-consensus",
@@ -783,20 +826,20 @@
         "label": "Blockchain Governance"
       },
       {
-        "id": "urn:ngm:class:smart-contract",
-        "label": "Smart Contract"
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
+      },
+      {
+        "id": "urn:ngm:class:blockchain-interoperability",
+        "label": "Blockchain Interoperability"
+      },
+      {
+        "id": "urn:ngm:class:censorship-resistance",
+        "label": "Censorship Resistance"
       },
       {
         "id": "urn:ngm:class:decentralised-autonomous-organisation",
         "label": "Decentralised Autonomous Organisation"
-      },
-      {
-        "id": "urn:ngm:class:decentralized-finance-de-fi",
-        "label": "Decentralized Finance (DeFi)"
-      },
-      {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
       }
     ]
   },
@@ -1062,7 +1105,7 @@
       "label": "Eskandari Moosavi Clark 2019 SoK Transparent Dishonesty"
     },
     {
-      "slug": "evm",
+      "slug": "ethereum-virtual-machine",
       "label": "EVM"
     },
     {
@@ -1266,7 +1309,7 @@
       "label": "Pendle"
     },
     {
-      "slug": "phoenix",
+      "slug": "phoenix-wallet",
       "label": "Phoenix"
     },
     {
@@ -1410,8 +1453,8 @@
       "label": "Atomic Swap"
     },
     {
-      "slug": "blockchain-application",
-      "label": "Blockchain Application"
+      "slug": "decentralised-application",
+      "label": "Decentralised Application"
     },
     {
       "slug": "blockchain",
@@ -1456,20 +1499,76 @@
     {
       "slug": "token-standard",
       "label": "Token Standard"
+    },
+    {
+      "slug": "cryptographic-signature",
+      "label": "Cryptographic Signature"
+    },
+    {
+      "slug": "de-fi-wg",
+      "label": "DeFi WG"
+    },
+    {
+      "slug": "decentralized-trading",
+      "label": "Decentralized Trading"
+    },
+    {
+      "slug": "iso-24165",
+      "label": "ISO 24165"
+    },
+    {
+      "slug": "price-oracle",
+      "label": "Price Oracle"
+    },
+    {
+      "slug": "trading-interface",
+      "label": "Trading Interface"
+    },
+    {
+      "slug": "consensus-mechanism",
+      "label": "Consensus Mechanism"
+    },
+    {
+      "slug": "digital-wallet",
+      "label": "Digital Wallet"
+    },
+    {
+      "slug": "middleware-layer",
+      "label": "MiddlewareLayer"
+    },
+    {
+      "slug": "price-discovery",
+      "label": "Price Discovery"
+    },
+    {
+      "slug": "virtual-economy",
+      "label": "VirtualEconomyDomain"
     }
   ],
   "backlinks": [
+    {
+      "slug": "blockchain-oracle",
+      "label": "Blockchain Oracle"
+    },
+    {
+      "slug": "creator-economy",
+      "label": "Creator Economy"
+    },
     {
       "slug": "cryptocurrency",
       "label": "Cryptocurrency"
     },
     {
-      "slug": "dex",
-      "label": "DEX"
+      "slug": "decentralised-finance",
+      "label": "decentralised finance"
     },
     {
-      "slug": "decentralized-finance-de-fi",
-      "label": "Decentralized Finance (DeFi)"
+      "slug": "etsi-domain-virtual-economy",
+      "label": "ETSI_Domain_Virtual_Economy"
+    },
+    {
+      "slug": "liquidity-pool",
+      "label": "Liquidity Pool"
     },
     {
       "slug": "on-chain-voting",
@@ -1484,12 +1583,8 @@
       "label": "RGB and Client Side Validation"
     },
     {
-      "slug": "rgb-and-client-side-validation",
-      "label": "RGB and Client Side Validation"
-    },
-    {
-      "slug": "stable-coins",
-      "label": "Stable Coins"
+      "slug": "stablecoin",
+      "label": "Stablecoin"
     },
     {
       "slug": "synthetix",
@@ -1498,11 +1593,215 @@
     {
       "slug": "taproot-assets",
       "label": "Taproot Assets"
+    },
+    {
+      "slug": "telecollaboration-and-telepresence",
+      "label": "Telecollaboration and Telepresence"
+    },
+    {
+      "slug": "virtual-asset",
+      "label": "Virtual Asset"
+    },
+    {
+      "slug": "web3",
+      "label": "Web3"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "chainalysis-dex",
+      "rel": "reference",
+      "resource": "https://www.chainalysis.com/glossary/decentralized-exchange-dex/"
+    },
+    {
+      "id": "chainlink-dex",
+      "rel": "reference",
+      "resource": "https://chain.link/education-hub/what-is-decentralized-exchange-dex"
+    },
+    {
+      "id": "cyfrin-dex",
+      "rel": "reference",
+      "resource": "https://www.cyfrin.io/glossary/decentralized-exchange-dex"
+    },
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://storage.googleapis.com/website-bancor/2018/04/01ba8253-bancor_protocol_whitepaper_en.pdf"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://chainlore.xyz/p/uniswap/"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.dydx.xyz/blog/dydx-chain"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://app.uniswap.org/whitepaper.pdf"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2003.10001"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://app.uniswap.org/whitepaper-v3.pdf"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2205.08904"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://curve.fi/files/stableswap-paper.pdf"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://balancer.fi/whitepaper.pdf"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2208.06046"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.theblock.co/news/defi/2022-06-20-bancor-dex-pauses-impermanent-loss-protection-amid-market-instability-153049"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://hyperliquid.gitbook.io/hyperliquid-docs"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://blockworks.com/token-transparency/filing/hyperliquid"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://docs.cow.fi"
+    },
+    {
+      "id": "15",
+      "rel": "standard",
+      "resource": "https://eips.ethereum.org/EIPS/eip-7683"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://blog.uniswap.org/uniswap-v4-is-here"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1904.05234"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1902.05164"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2101.05511"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2202.05779"
+    },
+    {
+      "id": "21",
+      "rel": "standard",
+      "resource": "https://eips.ethereum.org/EIPS/eip-7732"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://ethereum.org/roadmap/glamsterdam/"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://llamarisk.com/research/curve-pool-reentrancy-exploit-postmortem"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://proofoftalk.io/blog/smart-contract-audits-what-they-prove/"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://x.com/Balancer/status/1990856260988670132"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://en.sedaily.com/finance/2026/11/27/decentralized-exchanges-near-20-percent-of-global-crypto"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://coinpaprika.com/education/top-dex-by-volume"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://newsletter.defillama.com/p/hyperliquid-lighter-and-qfex-are-having-some-of-their-best-weeks-of-the-year"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://gov.uniswap.org/t/executed-unification-proposal/25881"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://cftc.gov/PressRoom/PressReleases/8961-24"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://blog.uniswap.org/a-win-for-defi"
+    },
+    {
+      "id": "32",
+      "rel": "reference",
+      "resource": "https://www.congress.gov/crs-product/IN12583"
+    },
+    {
+      "id": "33",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2023/1114/oj/eng"
+    },
+    {
+      "id": "34",
+      "rel": "reference",
+      "resource": "https://commonsbusiness.parliament.uk/Document/108696/Pdf?subType=Standard"
+    },
+    {
+      "id": "35",
+      "rel": "reference",
+      "resource": "https://www.bis.org/publ/qtrpdf/r_qt2112b.htm"
+    }
+  ]
 }

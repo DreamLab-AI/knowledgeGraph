@@ -12,12 +12,12 @@ is-a:
 hasPart:
   - urn:ngm:class:edge-computing
   - urn:ngm:class:content-delivery-network
-  - urn:ngm:class:networking-infrastructure
+  - urn:ngm:class:network-infrastructure
   - urn:ngm:class:virtual-world-infrastructure
   - urn:ngm:class:cloud-rendering
 requires:
   - urn:ngm:class:5-g-network
-  - urn:ngm:class:low-latency-networking
+  - urn:ngm:class:low-latency-network
   - urn:ngm:class:distributed-computing
 enables:
   - urn:ngm:class:immersive-experience

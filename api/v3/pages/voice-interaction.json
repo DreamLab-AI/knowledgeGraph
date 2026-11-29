@@ -20,10 +20,6 @@
     {
       "id": "urn:ngm:class:sc-interaction",
       "label": "Interaction Technology"
-    },
-    {
-      "id": "urn:ngm:class:sc-interaction",
-      "label": "Interaction Technology"
     }
   ],
   "entityType": "Class",
@@ -36,8 +32,8 @@
         "label": "Natural Language Understanding"
       },
       {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       },
       {
         "id": "urn:ngm:class:text-to-speech",
@@ -64,10 +60,6 @@
       {
         "id": "urn:ngm:class:speech-synthesis",
         "label": "SpeechSynthesis"
-      },
-      {
-        "id": "urn:ngm:class:speech-synthesis",
-        "label": "Speech Synthesis"
       }
     ],
     "enables": [
@@ -86,10 +78,6 @@
       {
         "id": "urn:ngm:class:hands-free-control",
         "label": "Hands-Free Control"
-      },
-      {
-        "id": "urn:ngm:class:natural-interaction",
-        "label": "Natural Communication"
       }
     ],
     "dependsOn": [
@@ -114,11 +102,7 @@
     "standardizedBy": [],
     "partOf": [
       {
-        "id": "urn:ngm:class:multimodal-ai-architecture",
-        "label": "Multimodal Interaction"
-      },
-      {
-        "id": "urn:ngm:class:multimodal-interaction",
+        "id": "urn:ngm:class:multimodal-ai-architecture-ai",
         "label": "Multimodal Interaction"
       }
     ],
@@ -241,8 +225,8 @@
         "label": "Scene Understanding"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",
@@ -452,8 +436,8 @@
       "label": "NetworkLayer"
     },
     {
-      "slug": "speech-recognition",
-      "label": "Speech Recognition"
+      "slug": "automatic-speech-recognition",
+      "label": "Automatic Speech Recognition"
     },
     {
       "slug": "text-to-speech",

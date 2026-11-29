@@ -4,7 +4,7 @@ type: Class
 title: Curriculum Learning
 resource: urn:ngm:class:curriculum-learning
 domain: machine-learning
-description: A training strategy that presents examples to a model in a meaningful order, typically progressing from easy to difficult, mimicking how humans learn. Curriculum learning improves convergence speed, final performance, and generalisation by structuring the learning progression rather than relying on random example ordering.
+description: Curriculum learning is a machine-learning training strategy in which examples or tasks are presented to a model in a deliberate, meaningful order, usually from easier to harder, instead of being sampled at random. Modelled on the way people are taught, it is used to speed convergence, improve generalisation or stabilise optimisation, and it is applied across supervised learning, reinforcement lear
 maturity: emerging
 quality: 0.72
 is-a:
@@ -43,9 +43,9 @@ relatedTo:
   - urn:ngm:class:active-learning
   - urn:ngm:class:continual-learning
   - urn:ngm:class:meta-learning
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T22:00:00Z"}
 ---
 
 # Curriculum Learning
 
-A training strategy that presents examples to a model in a meaningful order, typically progressing from easy to difficult, mimicking how humans learn. Curriculum learning improves convergence speed, final performance, and generalisation by structuring the learning progression rather than relying on random example ordering.
+Curriculum learning is a machine-learning training strategy in which examples or tasks are presented to a model in a deliberate, meaningful order, usually from easier to harder, instead of being sampled at random. Modelled on the way people are taught, it is used to speed convergence, improve generalisation or stabilise optimisation, and it is applied across supervised learning, reinforcement learning and the training of large language models.

@@ -31,7 +31,7 @@ uses:
   - urn:ngm:class:chaos-engineering
   - urn:ngm:class:redundancy
 supports:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:site-reliability-engineering
 partOf:
   - urn:ngm:class:reliability-engineering

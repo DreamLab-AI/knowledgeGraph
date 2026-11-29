@@ -39,10 +39,6 @@
       {
         "id": "urn:ngm:class:robot-simulation",
         "label": "Robot Simulation Environment"
-      },
-      {
-        "id": "urn:ngm:class:robot-simulation",
-        "label": "Robot Simulation Environment"
       }
     ],
     "enables": [
@@ -143,10 +139,6 @@
       {
         "id": "urn:ngm:class:reality-gap",
         "label": "Reality Gap"
-      },
-      {
-        "id": "urn:ngm:class:policy-gradient-methods",
-        "label": "Policy Gradient"
       }
     ]
   },
@@ -321,8 +313,8 @@
         "label": "SkillAcquisition"
       },
       {
-        "id": "urn:ngm:class:skillacquisition",
-        "label": "SkillAcquisition"
+        "id": "urn:ngm:class:autonomous-system",
+        "label": "Autonomous System"
       }
     ],
     "dependsOn": [
@@ -395,8 +387,8 @@
     ],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:multitask-learning",
-        "label": "Multitask Learning"
+        "id": "urn:ngm:class:multi-task-learning",
+        "label": "Multi Task Learning"
       },
       {
         "id": "urn:ngm:class:training-from-scratch",
@@ -453,8 +445,8 @@
         "label": "Blockchain Validation"
       },
       {
-        "id": "urn:ngm:class:decentralized-ai",
-        "label": "Decentralized AI"
+        "id": "urn:ngm:class:decentralised-ai",
+        "label": "Decentralised Ai"
       },
       {
         "id": "urn:ngm:class:lightning-network",
@@ -497,8 +489,8 @@
     ],
     "supports": [
       {
-        "id": "urn:ngm:class:decentralized-ai",
-        "label": "Decentralized AI"
+        "id": "urn:ngm:class:decentralised-ai",
+        "label": "Decentralised Ai"
       },
       {
         "id": "urn:ngm:class:federated-learning",
@@ -539,8 +531,8 @@
         "label": "NIST AI Standards"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -629,6 +621,10 @@
     {
       "slug": "robotics-platform",
       "label": "Robotics Platform"
+    },
+    {
+      "slug": "situated-cognition",
+      "label": "Situated Cognition"
     }
   ],
   "reviewBinding": {

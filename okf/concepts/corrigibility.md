@@ -4,7 +4,7 @@ type: Class
 title: Corrigibility
 resource: urn:ngm:class:corrigibility
 domain: artificial-intelligence
-description: Corrigibility is the property of an AI system that allows it to be corrected, redirected or shut down by authorised humans without resisting, deceiving or manipulating them. A corrigible agent does not treat interventions as threats to its objectives and cooperates with oversight even when doing so conflicts with its current goals. It is a central concept in AI safety because it keeps powerful sys
+description: Corrigibility is the property of an artificial intelligence system that lets authorised humans correct, retrain, redirect or shut it down without the system resisting, deceiving or manipulating them. The term was introduced in AI safety research in 2014-2015 to describe cooperation with corrective intervention despite the default incentive of a goal-directed agent to preserve itself and its object
 maturity: emerging
 quality: 0.9
 is-a:
@@ -81,11 +81,11 @@ relatedTo:
   - urn:ngm:class:multi-agent-system
   - urn:ngm:class:scalable-oversight
   - urn:ngm:class:ai-governance
-  - urn:ngm:class:distributional-shift
+  - urn:ngm:class:distribution-shift
   - urn:ngm:class:explainable-ai
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T22:00:00Z"}
 ---
 
 # Corrigibility
 
-Corrigibility is the property of an AI system that allows it to be corrected, redirected or shut down by authorised humans without resisting, deceiving or manipulating them. A corrigible agent does not treat interventions as threats to its objectives and cooperates with oversight even when doing so conflicts with its current goals. It is a central concept in AI safety because it keeps powerful systems amenable to human control as they grow more capable.
+Corrigibility is the property of an artificial intelligence system that lets authorised humans correct, retrain, redirect or shut it down without the system resisting, deceiving or manipulating them. The term was introduced in AI safety research in 2014-2015 to describe cooperation with corrective intervention despite the default incentive of a goal-directed agent to preserve itself and its objectives. It is now both a formal problem in decision theory and a stated design target for deployed language-model assistants.

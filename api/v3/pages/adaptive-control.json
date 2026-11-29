@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A control strategy that automatically adjusts its parameters in real-time to maintain desired performance as system dynamics change or uncertainties are encountered. The controller learns and adapts to variations in the system or environment, using mechanisms such as system identification, parameter estimation, and online learning to compensate for model uncertainty and external disturbances.",
+  "definition": "Adaptive control is a form of [[Closed-Loop Control]], studied within [[Control Theory]], in which the controller adjusts its own parameters online from measured signals of the running system, so that performance holds when the plant's dynamics are uncertain or change over time. It differs from a fixed-gain design in that the controller itself changes during operation, through an adaptation law driven by tracking error or by an identified model of the plant.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:closed-loop-control",
@@ -96,6 +96,10 @@
       {
         "id": "urn:ngm:class:pid-control",
         "label": "PID Control"
+      },
+      {
+        "id": "urn:ngm:class:sliding-mode-control",
+        "label": "Sliding Mode Control"
       }
     ],
     "bridgesTo": [
@@ -108,8 +112,12 @@
         "label": "Reinforcement Learning"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
+      },
+      {
+        "id": "urn:ngm:class:neural-network",
+        "label": "Neural Network"
       }
     ],
     "uses": [
@@ -139,6 +147,14 @@
       {
         "id": "urn:ngm:class:adaptive-systems",
         "label": "Adaptive Systems"
+      },
+      {
+        "id": "urn:ngm:class:computed-torque-control",
+        "label": "Computed Torque Control"
+      },
+      {
+        "id": "urn:ngm:class:impedance-control",
+        "label": "Impedance Control"
       }
     ]
   },
@@ -271,8 +287,8 @@
         "label": "Stability"
       },
       {
-        "id": "urn:ngm:class:real-time-computation",
-        "label": "Real-Time Computation"
+        "id": "urn:ngm:class:real-time-computing",
+        "label": "Real-Time Computing"
       },
       {
         "id": "urn:ngm:class:sensor-input",
@@ -413,11 +429,11 @@
         "label": "Computer Vision"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
-        "id": "urn:ngm:class:agents",
+        "id": "urn:ngm:class:agent",
         "label": "Intelligent Agents"
       }
     ],
@@ -491,7 +507,7 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:iso-8373-2021",
+        "id": "urn:ngm:class:iso-8373",
         "label": "ISO 8373:2021"
       },
       {
@@ -519,8 +535,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -543,10 +559,6 @@
         "label": "Control Theory"
       },
       {
-        "id": "urn:ngm:class:impedance-control",
-        "label": "Impedance Control"
-      },
-      {
         "id": "urn:ngm:class:kinematics",
         "label": "Kinematics"
       },
@@ -559,8 +571,12 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
+      },
+      {
+        "id": "urn:ngm:class:machine-vision",
+        "label": "Machine Vision"
       }
     ]
   },
@@ -610,8 +626,8 @@
       "label": "System Identification"
     },
     {
-      "slug": "ai-agent-system",
-      "label": "AI Agent System"
+      "slug": "ai-agent",
+      "label": "AI Agent"
     },
     {
       "slug": "control-theory",
@@ -660,6 +676,14 @@
       "label": "Feedback Loop"
     },
     {
+      "slug": "lagrangian-mechanics",
+      "label": "Lagrangian Mechanics"
+    },
+    {
+      "slug": "lyapunov-stability-theory",
+      "label": "Lyapunov Stability Theory"
+    },
+    {
       "slug": "motion-control",
       "label": "Motion Control"
     },
@@ -680,5 +704,47 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "lund-adaptive-control",
+      "rel": "reference",
+      "resource": "https://www.control.lth.se/fileadmin/control/Education/DoctorateProgram/ControlSystemsSynthesis/2016/AdaptiveControl.pdf"
+    },
+    {
+      "id": "edgepedia-mrac",
+      "rel": "reference",
+      "resource": "https://www.edgepedia.org/model-reference-adaptive-control"
+    },
+    {
+      "id": "springer-mrac",
+      "rel": "reference",
+      "resource": "https://link.springer.com/referenceworkentry/10.1007/978-1-4471-5102-9_116-1"
+    },
+    {
+      "id": "caat-mrac-gs-str",
+      "rel": "reference",
+      "resource": "https://mohammadijoo.github.io/CaaT_Academy/Lectures/Adaptive_Control_Course/Chapter04/Lesson5.html"
+    },
+    {
+      "id": "illinois-l1",
+      "rel": "reference",
+      "resource": "https://naira.mechse.illinois.edu/l1-adaptive-control/"
+    },
+    {
+      "id": "l1-gp-arxiv",
+      "rel": "reference",
+      "resource": "https://ar5iv.labs.arxiv.org/html/2004.14594"
+    },
+    {
+      "id": "nasa-l1-l2f",
+      "rel": "reference",
+      "resource": "https://ntrs.nasa.gov/api/citations/20210017601/downloads/main%20accepted%20manuscript.pdf"
+    },
+    {
+      "id": "nn-flight-control-review",
+      "rel": "reference",
+      "resource": "https://ar5iv.labs.arxiv.org/html/2206.05596"
+    }
+  ]
 }

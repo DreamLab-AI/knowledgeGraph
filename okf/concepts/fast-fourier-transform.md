@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Fast Fourier Transform
 resource: urn:ngm:class:fast-fourier-transform
-domain: ai
+domain: artificial-intelligence
 description: The Fast Fourier Transform (FFT) is a family of efficient algorithms for computing the discrete Fourier transform and its inverse, reducing the cost from quadratic to log-linear time in the number of samples. By exploiting symmetry and recursive divide-and-conquer factorisation, such as the Cooley-Tukey scheme, the FFT makes spectral analysis of large signals computationally practical. It is a fou
 maturity: mature
 quality: 0.62

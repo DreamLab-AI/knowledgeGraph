@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "The Infrastructure domain encompasses the foundational computing, networking, storage, data-management, security, and software-engineering systems that underpin every other technology domain. It is the substrate on which artificial-intelligence, spatial-computing, blockchain, robotics, and distributed-collaboration applications operate, spanning cloud and compute platforms, communications networks, data and identity management, legal/regulatory frameworks, and software engineering practice.",
+  "definition": "Infrastructure is the foundational set of physical and organisational structures that an enterprise or society needs to operate. In information technology it means the compute, networking, storage, security and operating-software systems on which applications and services are built and run.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:thing",
@@ -50,6 +50,30 @@
       {
         "id": "urn:ngm:class:software-engineering",
         "label": "Software Engineering"
+      },
+      {
+        "id": "urn:ngm:class:virtualisation",
+        "label": "Virtualisation"
+      },
+      {
+        "id": "urn:ngm:class:containerisation",
+        "label": "Containerisation"
+      },
+      {
+        "id": "urn:ngm:class:content-delivery-network",
+        "label": "Content Delivery Network"
+      },
+      {
+        "id": "urn:ngm:class:load-balancing",
+        "label": "Load Balancing"
+      },
+      {
+        "id": "urn:ngm:class:edge-computing",
+        "label": "Edge Computing"
+      },
+      {
+        "id": "urn:ngm:class:distributed-computing",
+        "label": "Distributed Computing"
       }
     ],
     "requires": [
@@ -86,6 +110,14 @@
       {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
+      },
+      {
+        "id": "urn:ngm:class:technology-ecosystem",
+        "label": "Technology Ecosystem"
+      },
+      {
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
       }
     ],
     "dependsOn": [],
@@ -106,7 +138,12 @@
         "label": "Data"
       }
     ],
-    "uses": [],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:scalability",
@@ -123,8 +160,8 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       },
       {
         "id": "urn:ngm:class:iso-iec",
@@ -144,12 +181,45 @@
       {
         "id": "urn:ngm:class:microservices",
         "label": "Microservices"
+      },
+      {
+        "id": "urn:ngm:class:platform-engineering",
+        "label": "Platform Engineering"
+      },
+      {
+        "id": "urn:ngm:class:site-reliability-engineering",
+        "label": "Site Reliability Engineering"
+      },
+      {
+        "id": "urn:ngm:class:kubernetes",
+        "label": "Kubernetes"
+      },
+      {
+        "id": "urn:ngm:class:infrastructure-as-code",
+        "label": "Infrastructure as Code"
+      },
+      {
+        "id": "urn:ngm:class:infra-computing-and-cloud",
+        "label": "Computing and Cloud"
+      },
+      {
+        "id": "urn:ngm:class:systems-engineering",
+        "label": "Systems Engineering"
+      },
+      {
+        "id": "urn:ngm:class:technical-architecture-framework",
+        "label": "Technical Architecture Framework"
       }
     ]
   },
   "inferredSuperClasses": [],
   "inheritedRelations": {},
-  "wikilinks": [],
+  "wikilinks": [
+    {
+      "slug": "owl-thing",
+      "label": "owl:Thing"
+    }
+  ],
   "backlinks": [
     {
       "slug": "6-g-network-slice",
@@ -172,8 +242,8 @@
       "label": "API Standard"
     },
     {
-      "slug": "access-control-system",
-      "label": "Access Control System"
+      "slug": "access-control",
+      "label": "Access Control"
     },
     {
       "slug": "application-layer",
@@ -244,8 +314,8 @@
       "label": "Construction Digital Twin"
     },
     {
-      "slug": "content-delivery-network-cdn",
-      "label": "Content Delivery Network (CDN)"
+      "slug": "content-delivery-network",
+      "label": "content delivery network"
     },
     {
       "slug": "conversion-pipeline",
@@ -276,12 +346,8 @@
       "label": "Data Storage Layer"
     },
     {
-      "slug": "database-system",
-      "label": "Database System"
-    },
-    {
-      "slug": "database-system",
-      "label": "Database System"
+      "slug": "database",
+      "label": "Database"
     },
     {
       "slug": "decentralised-web",
@@ -328,16 +394,16 @@
       "label": "Distributed Computing"
     },
     {
-      "slug": "distributed-ledger-technology-dlt",
-      "label": "Distributed Ledger Technology (DLT)"
+      "slug": "distributed-ledger",
+      "label": "Distributed Ledger"
     },
     {
       "slug": "domain-ontology",
       "label": "Domain Ontology"
     },
     {
-      "slug": "drug-discovery-ai",
-      "label": "Drug Discovery AI"
+      "slug": "drug-discovery",
+      "label": "drug discovery"
     },
     {
       "slug": "etsi-domain-ai-data-mgmt",
@@ -456,8 +522,8 @@
       "label": "Graphics API"
     },
     {
-      "slug": "hardware-abstraction-layer-hal",
-      "label": "Hardware Abstraction Layer (HAL)"
+      "slug": "hardware-abstraction-layer",
+      "label": "Hardware Abstraction Layer"
     },
     {
       "slug": "hardware-and-edge",
@@ -472,8 +538,8 @@
       "label": "Human-Agent Interaction Surfaces"
     },
     {
-      "slug": "identity-management-system",
-      "label": "Identity Management System"
+      "slug": "identity-management",
+      "label": "Identity Management"
     },
     {
       "slug": "industrial-metaverse",
@@ -516,12 +582,12 @@
       "label": "Metadata Standard"
     },
     {
-      "slug": "metaverse-architecture-stack",
-      "label": "Metaverse Architecture Stack"
-    },
-    {
       "slug": "metaverse-ontology-schema",
       "label": "Metaverse Ontology Schema"
+    },
+    {
+      "slug": "metaverse-stack",
+      "label": "Metaverse Stack"
     },
     {
       "slug": "metaverse-technology",
@@ -560,8 +626,8 @@
       "label": "Networking Layer"
     },
     {
-      "slug": "nostr-protocol",
-      "label": "Nostr Protocol"
+      "slug": "nostr",
+      "label": "Nostr"
     },
     {
       "slug": "on-premises",
@@ -640,6 +706,10 @@
       "label": "Service Layer"
     },
     {
+      "slug": "software-platform",
+      "label": "Software Platform"
+    },
+    {
       "slug": "solid-pod",
       "label": "Solid Pod"
     },
@@ -708,5 +778,27 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "nist-infrastructure",
+      "rel": "reference",
+      "resource": "https://www.nist.gov/infrastructure"
+    },
+    {
+      "id": "iso-22123-1",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/82758.html"
+    },
+    {
+      "id": "nist-iaas",
+      "rel": "reference",
+      "resource": "https://csrc.nist.gov/glossary/term/infrastructure_as_a_service"
+    },
+    {
+      "id": "nist-sp-800-204c",
+      "rel": "standard",
+      "resource": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-204c.pdf"
+    }
+  ]
 }

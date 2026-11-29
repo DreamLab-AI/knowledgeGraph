@@ -263,8 +263,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       }
     ],
     "contrastsWith": [
@@ -446,10 +446,6 @@
       "label": "TactileActuator"
     },
     {
-      "slug": "tactile-actuator",
-      "label": "TactileActuator"
-    },
-    {
       "slug": "touch-simulation",
       "label": "TouchSimulation"
     },
@@ -508,10 +504,6 @@
       "label": "Collision Detection"
     },
     {
-      "slug": "collision-detection",
-      "label": "Collision Detection"
-    },
-    {
       "slug": "experience-layer",
       "label": "Experience Layer"
     },
@@ -532,6 +524,10 @@
       "label": "Immersion"
     },
     {
+      "slug": "manual-control",
+      "label": "Manual Control"
+    },
+    {
       "slug": "telecollaboration-and-telepresence",
       "label": "Telecollaboration and Telepresence"
     },
@@ -540,8 +536,8 @@
       "label": "Teleoperation"
     },
     {
-      "slug": "virtual-reality-vr",
-      "label": "Virtual Reality (VR)"
+      "slug": "virtual-reality",
+      "label": "Virtual Reality"
     },
     {
       "slug": "metaverse-core-concepts",

@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "The application of machine learning algorithms and artificial intelligence techniques to enable robots to acquire new skills, adapt to changing environments, and improve performance through experience, encompassing supervised learning (imitation learning, learning from demonstration), reinforceme...",
+  "definition": "Robot learning is the use of machine learning to let robots acquire sensing, control and manipulation skills from data and experience rather than from hand-written programs. It combines reinforcement learning, imitation learning, self-supervised representation learning and transfer from simulation, and since 2023 has increasingly relied on large pretrained vision-language-action models trained on pooled multi-robot datasets.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:robo-actuation-and-control",
@@ -66,10 +66,6 @@
       {
         "id": "urn:ngm:class:self-supervised-learning",
         "label": "SelfSupervisedLearning"
-      },
-      {
-        "id": "urn:ngm:class:transferlearning",
-        "label": "TransferLearning"
       }
     ],
     "requires": [
@@ -126,10 +122,6 @@
       {
         "id": "urn:ngm:class:adaptive-control",
         "label": "AdaptiveControl"
-      },
-      {
-        "id": "urn:ngm:class:skillacquisition",
-        "label": "SkillAcquisition"
       },
       {
         "id": "urn:ngm:class:autonomous-navigation",
@@ -238,6 +230,10 @@
         "label": "Computational Infrastructure"
       },
       {
+        "id": "urn:ngm:class:neural-network-architecture",
+        "label": "Neural Network Architecture"
+      },
+      {
         "id": "urn:ngm:class:optimisation-algorithm",
         "label": "Optimisation Algorithm"
       },
@@ -246,8 +242,8 @@
         "label": "Neural Network"
       },
       {
-        "id": "urn:ngm:class:actuators",
-        "label": "Actuators"
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
       },
       {
         "id": "urn:ngm:class:control-system",
@@ -256,13 +252,13 @@
       {
         "id": "urn:ngm:class:kinematics",
         "label": "Kinematics"
-      },
-      {
-        "id": "urn:ngm:class:dataset-curation",
-        "label": "Dataset Curation"
       }
     ],
     "enables": [
+      {
+        "id": "urn:ngm:class:adaptive-npcs",
+        "label": "Adaptive NPCs"
+      },
       {
         "id": "urn:ngm:class:autonomous-system",
         "label": "Autonomous Systems"
@@ -270,6 +266,10 @@
       {
         "id": "urn:ngm:class:computer-vision",
         "label": "Computer Vision"
+      },
+      {
+        "id": "urn:ngm:class:content-generation",
+        "label": "Content Generation"
       },
       {
         "id": "urn:ngm:class:deep-learning",
@@ -284,16 +284,8 @@
         "label": "Natural Language Processing"
       },
       {
-        "id": "urn:ngm:class:predictive-analytics",
-        "label": "Predictive Analytics"
-      },
-      {
-        "id": "urn:ngm:class:recommendation-system",
-        "label": "Recommendation System"
-      },
-      {
-        "id": "urn:ngm:class:decision-support",
-        "label": "Decision Support"
+        "id": "urn:ngm:class:personalized-experiences",
+        "label": "Personalized Experiences"
       }
     ],
     "dependsOn": [
@@ -396,6 +388,10 @@
         "label": "Association Rule Learning"
       },
       {
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
+      },
+      {
         "id": "urn:ngm:class:data-governance",
         "label": "Data Governance"
       },
@@ -418,10 +414,6 @@
       {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
-      },
-      {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
       }
     ],
     "uses": [
@@ -494,8 +486,8 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -562,7 +554,7 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       }
     ]
@@ -655,13 +647,138 @@
   ],
   "backlinks": [
     {
+      "slug": "lagrangian-mechanics",
+      "label": "Lagrangian Mechanics"
+    },
+    {
       "slug": "robotics-core-concepts",
       "label": "RoboticsCoreConcepts"
+    },
+    {
+      "slug": "situated-cognition",
+      "label": "Situated Cognition"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "http://incompleteideas.net/book/the-book-2nd.html"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2304.13705"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2303.04137"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1707.06347"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2006.04779"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1177/0278364913495721"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2301.04104"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1703.06907"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.science.org/doi/10.1126/scirobotics.aau5872"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.science.org/doi/10.1126/scirobotics.abc5986"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://developer.nvidia.com/isaac/lab/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://developer.nvidia.com/newton-physics"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2212.06817"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2303.03378"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2307.15818"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2306.11706"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2310.08864"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2405.12213"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.collegica.org/robotics/vla-models/"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2511.14759"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://wayve.ai/company/investors/"
+    },
+    {
+      "id": "22",
+      "rel": "standard",
+      "resource": "https://www.ieee-ras.org/industry-government/standards/active-projects/verification-of-autonomous-systems"
+    },
+    {
+      "id": "23",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/70584.html"
+    }
+  ]
 }

@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:space-corpus-research/0.1.0"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A measurement instrument is a device used for making measurements, alone or in conjunction with one or more supplementary devices.[^1]",
+  "definition": "A measurement instrument, also called a measuring instrument or measurement device, is a device used for making measurements, alone or together with supplementary devices. Metrology defines it by its role in producing indications from which a quantity value is inferred, and it is characterised by calibration, uncertainty and traceability to measurement standards. Examples range from rulers and thermometers to satellite-borne imagers carried by Earth observation missions.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:earth-observation-sensor",
@@ -96,12 +96,16 @@
         "label": "Force Torque Sensor"
       },
       {
-        "id": "urn:ngm:class:imu",
+        "id": "urn:ngm:class:inertial-measurement-unit",
         "label": "IMU"
       },
       {
         "id": "urn:ngm:class:lidar",
         "label": "Lidar"
+      },
+      {
+        "id": "urn:ngm:class:radar",
+        "label": "Radar"
       },
       {
         "id": "urn:ngm:class:ultrasonic-sensor",
@@ -110,10 +114,6 @@
       {
         "id": "urn:ngm:class:display-hardware",
         "label": "Display Hardware"
-      },
-      {
-        "id": "urn:ngm:class:memory-module",
-        "label": "Memory Module"
       }
     ],
     "requires": [
@@ -164,6 +164,14 @@
         "label": "Perception"
       },
       {
+        "id": "urn:ngm:class:perception-system",
+        "label": "Perception System"
+      },
+      {
+        "id": "urn:ngm:class:real-time-control",
+        "label": "Real-Time Control"
+      },
+      {
         "id": "urn:ngm:class:sensor-fusion",
         "label": "Sensor Fusion"
       },
@@ -172,16 +180,8 @@
         "label": "Simultaneous Localisation and Mapping"
       },
       {
-        "id": "urn:ngm:class:edge-inference",
-        "label": "Edge Inference"
-      },
-      {
-        "id": "urn:ngm:class:haptic-feedback",
-        "label": "Haptic Feedback"
-      },
-      {
-        "id": "urn:ngm:class:real-time-processing",
-        "label": "Real-time Processing"
+        "id": "urn:ngm:class:state-estimation",
+        "label": "State Estimation"
       }
     ],
     "dependsOn": [
@@ -194,8 +194,8 @@
         "label": "Power Management"
       },
       {
-        "id": "urn:ngm:class:semiconductor-fabrication",
-        "label": "Semiconductor Fabrication"
+        "id": "urn:ngm:class:semiconductor-manufacturing",
+        "label": "Semiconductor Manufacturing"
       },
       {
         "id": "urn:ngm:class:supply-chain-management",
@@ -222,12 +222,28 @@
     ],
     "bridgesTo": [
       {
+        "id": "urn:ngm:class:digital-twin",
+        "label": "Digital Twin"
+      },
+      {
         "id": "urn:ngm:class:edge-computing",
         "label": "Edge Computing"
       },
       {
+        "id": "urn:ngm:class:internet-of-things",
+        "label": "Internet of Things"
+      },
+      {
+        "id": "urn:ngm:class:lidar",
+        "label": "Lidar"
+      },
+      {
         "id": "urn:ngm:class:machine-learning",
         "label": "Machine Learning"
+      },
+      {
+        "id": "urn:ngm:class:radar",
+        "label": "Radar"
       },
       {
         "id": "urn:ngm:class:spatial-computing",
@@ -236,28 +252,16 @@
       {
         "id": "urn:ngm:class:ai-accelerator",
         "label": "AI Accelerator"
-      },
-      {
-        "id": "urn:ngm:class:gpu-compute",
-        "label": "GPU Compute"
-      },
-      {
-        "id": "urn:ngm:class:neuromorphic-chip",
-        "label": "Neuromorphic Chip"
-      },
-      {
-        "id": "urn:ngm:class:data",
-        "label": "Data"
-      },
-      {
-        "id": "urn:ngm:class:governance",
-        "label": "Governance"
       }
     ],
     "uses": [
       {
         "id": "urn:ngm:class:kalman-filter",
         "label": "Kalman Filter"
+      },
+      {
+        "id": "urn:ngm:class:point-cloud",
+        "label": "Point Cloud"
       },
       {
         "id": "urn:ngm:class:real-time-operating-system",
@@ -270,6 +274,10 @@
       {
         "id": "urn:ngm:class:communication-protocol",
         "label": "Communication Protocol"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -280,6 +288,14 @@
       {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
+      },
+      {
+        "id": "urn:ngm:class:object-detection",
+        "label": "Object Detection"
+      },
+      {
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
       },
       {
         "id": "urn:ngm:class:device-drivers",
@@ -296,10 +312,6 @@
       {
         "id": "urn:ngm:class:high-availability",
         "label": "High Availability"
-      },
-      {
-        "id": "urn:ngm:class:scalability",
-        "label": "Scalability"
       }
     ],
     "standardizedBy": [
@@ -324,14 +336,22 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
       {
         "id": "urn:ngm:class:iot-device",
         "label": "IoT Device"
+      },
+      {
+        "id": "urn:ngm:class:perception-system",
+        "label": "Perception System"
+      },
+      {
+        "id": "urn:ngm:class:robotic-system",
+        "label": "Robotic System"
       },
       {
         "id": "urn:ngm:class:robotics-systems",
@@ -356,32 +376,153 @@
         "label": "Data Acquisition"
       },
       {
+        "id": "urn:ngm:class:machine-learning",
+        "label": "Machine Learning"
+      },
+      {
+        "id": "urn:ngm:class:robotics",
+        "label": "Robotics"
+      },
+      {
+        "id": "urn:ngm:class:sensor-technology",
+        "label": "Sensor Technology"
+      },
+      {
         "id": "urn:ngm:class:telemetry",
         "label": "Telemetry"
       },
       {
-        "id": "urn:ngm:class:field-programmable-gate-array",
-        "label": "Field-Programmable Gate Array"
+        "id": "urn:ngm:class:fpga",
+        "label": "FPGA"
       },
       {
         "id": "urn:ngm:class:printed-circuit-board",
         "label": "Printed Circuit Board"
-      },
-      {
-        "id": "urn:ngm:class:system-on-chip",
-        "label": "System-on-Chip"
-      },
-      {
-        "id": "urn:ngm:class:compute-infrastructure",
-        "label": "Compute Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:data-management",
-        "label": "Data Management"
       }
     ]
   },
-  "wikilinks": [],
+  "wikilinks": [
+    {
+      "slug": "sensor",
+      "label": "Sensor"
+    },
+    {
+      "slug": "thermometer",
+      "label": "Thermometer"
+    },
+    {
+      "slug": "accelerometer",
+      "label": "Accelerometer"
+    },
+    {
+      "slug": "gyroscope",
+      "label": "Gyroscope"
+    },
+    {
+      "slug": "telescope",
+      "label": "Telescope"
+    },
+    {
+      "slug": "radiometer",
+      "label": "Radiometer"
+    },
+    {
+      "slug": "radar",
+      "label": "Radar"
+    },
+    {
+      "slug": "lidar",
+      "label": "Lidar"
+    },
+    {
+      "slug": "calibration",
+      "label": "Calibration"
+    },
+    {
+      "slug": "traceability",
+      "label": "Traceability"
+    },
+    {
+      "slug": "measurement-uncertainty",
+      "label": "Measurement Uncertainty"
+    },
+    {
+      "slug": "accuracy",
+      "label": "Accuracy"
+    },
+    {
+      "slug": "precision",
+      "label": "Precision"
+    },
+    {
+      "slug": "earth-observation-sensor",
+      "label": "Earth Observation Sensor"
+    },
+    {
+      "slug": "earth-observation",
+      "label": "Earth Observation"
+    },
+    {
+      "slug": "remote-sensing",
+      "label": "Remote Sensing"
+    },
+    {
+      "slug": "whiskbroom-scanner",
+      "label": "Whiskbroom Scanner"
+    },
+    {
+      "slug": "pushbroom-scanner",
+      "label": "Pushbroom Scanner"
+    },
+    {
+      "slug": "spectral-band",
+      "label": "Spectral Band"
+    },
+    {
+      "slug": "spectral-resolution",
+      "label": "Spectral Resolution"
+    },
+    {
+      "slug": "spatial-resolution",
+      "label": "Spatial Resolution"
+    },
+    {
+      "slug": "imaging-spectrometer",
+      "label": "Imaging Spectrometer"
+    },
+    {
+      "slug": "hyperspectral-imaging",
+      "label": "Hyperspectral Imaging"
+    },
+    {
+      "slug": "multispectral-imaging",
+      "label": "Multispectral Imaging"
+    },
+    {
+      "slug": "synthetic-aperture-radar",
+      "label": "Synthetic Aperture Radar"
+    },
+    {
+      "slug": "radiometric-calibration",
+      "label": "Radiometric Calibration"
+    },
+    {
+      "slug": "ground-truth",
+      "label": "Ground Truth"
+    },
+    {
+      "slug": "internet-of-things",
+      "label": "Internet of Things"
+    },
+    {
+      "slug": "data-acquisition",
+      "label": "Data Acquisition"
+    },
+    {
+      "slug": "digital-twin",
+      "label": "Digital Twin"
+    }
+  ],
   "backlinks": [],
   "reviewBinding": {
     "current": 0,
@@ -408,6 +549,56 @@
       "id": "nrcan-multispectral-scanning",
       "rel": "reference",
       "resource": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/multispectral-scanning"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://jcgm.bipm.org/vim/en/index.html"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://www.bipm.org/documents/20126/2071204/JCGM_100_2008_E.pdf/cb0ef43f-baa5-11cf-3f85-4dcd86f77bd6"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/17025"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://law.resource.org/pub/us/cfr/ibr/inc/iec/iec.17025.2017.pdf"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://www.bipm.org/en/si-brochure-9"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/fundamentals-remote-sensing-introduction"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://science.nasa.gov/mission/landsat-9/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.bipm.org/documents/d/guest/cgpm-2026-poster-jcgm"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.bipm.org/en/committees/jc/jcgm/publications"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://wherobots.com/discover/landsat/"
     }
   ]
 }

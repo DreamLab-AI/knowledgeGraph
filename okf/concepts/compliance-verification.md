@@ -17,11 +17,10 @@ requires:
   - urn:ngm:class:transaction-monitoring
   - urn:ngm:class:risk-assessment
 enables:
-  - urn:ngm:class:kyc-aml
+  - urn:ngm:class:aml-kyc-compliance
   - urn:ngm:class:regulatory-reporting
   - urn:ngm:class:sanctions-screening
   - urn:ngm:class:audit-trail
-  - urn:ngm:class:kyc-aml
 dependsOn:
   - urn:ngm:class:blockchain
   - urn:ngm:class:verifiable-credentials
@@ -34,15 +33,15 @@ bridgesTo:
   - urn:ngm:class:self-sovereign-identity
   - urn:ngm:class:on-chain-governance
 uses:
-  - urn:ngm:class:smart-contracts
+  - urn:ngm:class:smart-contract
   - urn:ngm:class:zero-knowledge-proof
   - urn:ngm:class:decentralised-identity
   - urn:ngm:class:machine-learning
 supports:
   - urn:ngm:class:compliance
-  - urn:ngm:class:regtech
+  - urn:ngm:class:regulatory-technology
 standardizedBy:
-  - urn:ngm:class:financial-action-task-force
+  - urn:ngm:class:fatf
   - urn:ngm:class:transfer-of-funds-regulation
 relatedTo:
   - urn:ngm:class:financial-crime-prevention

@@ -105,8 +105,8 @@
         "label": "Object-Based Audio"
       },
       {
-        "id": "urn:ngm:class:immersive-audio-technology",
-        "label": "Immersive Audio Technology"
+        "id": "urn:ngm:class:immersive-audio",
+        "label": "Immersive Audio"
       },
       {
         "id": "urn:ngm:class:spatial-audio",
@@ -157,8 +157,12 @@
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:immersive-experiences",
-        "label": "Immersive Experiences"
+        "id": "urn:ngm:class:immersive-experience",
+        "label": "Immersive Experience"
+      },
+      {
+        "id": "urn:ngm:class:immersive-sound-experience",
+        "label": "Immersive Sound Experience"
       },
       {
         "id": "urn:ngm:class:virtual-presence",
@@ -183,10 +187,6 @@
       {
         "id": "urn:ngm:class:scene-understanding",
         "label": "Scene Understanding"
-      },
-      {
-        "id": "urn:ngm:class:accessibility",
-        "label": "Accessibility"
       }
     ],
     "dependsOn": [
@@ -289,6 +289,10 @@
     ],
     "supports": [
       {
+        "id": "urn:ngm:class:augmented-reality",
+        "label": "Augmented Reality"
+      },
+      {
         "id": "urn:ngm:class:gaming",
         "label": "gaming"
       },
@@ -335,36 +339,36 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:audio-engine",
+        "label": "Audio Engine"
+      },
+      {
+        "id": "urn:ngm:class:audio-spatialization",
+        "label": "Audio Spatialization"
+      },
+      {
+        "id": "urn:ngm:class:binaural-rendering",
+        "label": "Binaural Rendering"
+      },
+      {
+        "id": "urn:ngm:class:immersive-audio",
+        "label": "Immersive Audio"
+      },
+      {
+        "id": "urn:ngm:class:immersive-gaming",
+        "label": "Immersive Gaming"
+      },
+      {
+        "id": "urn:ngm:class:sc-display-and-rendering",
+        "label": "Display and Rendering"
+      },
+      {
         "id": "urn:ngm:class:spatial-computing",
         "label": "Spatial Computing"
       },
       {
         "id": "urn:ngm:class:ai-upscaling-and-super-resolution",
         "label": "AI Upscaling and Super-Resolution"
-      },
-      {
-        "id": "urn:ngm:class:augmented-reality",
-        "label": "Augmented Reality"
-      },
-      {
-        "id": "urn:ngm:class:virtual-reality",
-        "label": "Virtual Reality"
-      },
-      {
-        "id": "urn:ngm:class:positioning-navigation-and-timing",
-        "label": "Positioning Navigation and Timing"
-      },
-      {
-        "id": "urn:ngm:class:affective-computing",
-        "label": "Affective Computing"
-      },
-      {
-        "id": "urn:ngm:class:conversational-ai",
-        "label": "Conversational AI"
-      },
-      {
-        "id": "urn:ngm:class:user-experience-design",
-        "label": "User Experience Design"
       }
     ]
   },

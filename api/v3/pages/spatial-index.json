@@ -44,10 +44,6 @@
         "label": "R-tree Structure"
       },
       {
-        "id": "urn:ngm:class:octree-spatial-index",
-        "label": "Octree"
-      },
-      {
         "id": "urn:ngm:class:grid-based-index",
         "label": "Grid-based Index"
       }
@@ -90,14 +86,6 @@
       {
         "id": "urn:ngm:class:proximity-search",
         "label": "Proximity Search"
-      },
-      {
-        "id": "urn:ngm:class:frustum-culling",
-        "label": "View Frustum Culling"
-      },
-      {
-        "id": "urn:ngm:class:level-of-detail",
-        "label": "Level of Detail Selection"
       }
     ],
     "dependsOn": [
@@ -250,8 +238,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",

@@ -4,7 +4,7 @@ type: Class
 title: DAO Tooling
 resource: urn:ngm:class:dao-tooling
 domain: blockchain
-description: DAO Tooling is the integrated software stack of governance platforms, treasury custodians, execution oracles, deliberation forums, identity primitives, analytics layers, and compensation rails that operationalises decentralised autonomous organisations as functioning socio-technical institutions ...
+description: "DAO tooling is the software layer that lets a decentralised autonomous organisation operate: platforms for deliberation and voting, governor contracts and timelocks that bind decisions to chain state, multisignature and modular smart accounts that hold treasuries, identity and anti-Sybil services, and monitoring and analytics. It separates off-chain signalling from on-chain execution, and since 20"
 maturity: established
 quality: 0.52
 is-a:
@@ -20,8 +20,6 @@ hasPart:
   - urn:ngm:class:treasury-management
   - urn:ngm:class:voting-mechanism
   - urn:ngm:class:governance-platform
-  - urn:ngm:class:treasury-management
-  - urn:ngm:class:oracle
   - urn:ngm:class:deliberation-forum
   - urn:ngm:class:funding-platform
   - urn:ngm:class:compensation-system
@@ -35,7 +33,6 @@ requires:
   - urn:ngm:class:blockchain-network
   - urn:ngm:class:smart-contract
   - urn:ngm:class:token-standard
-  - urn:ngm:class:decentralised-storage
 enables:
   - urn:ngm:class:decentralised-autonomous-organisation
   - urn:ngm:class:on-chain-governance
@@ -47,7 +44,7 @@ enables:
   - urn:ngm:class:permissionless-coordination
 dependsOn:
   - urn:ngm:class:ethereum-smart-contract-platform-virtual-machine
-  - urn:ngm:class:layer-2-networks
+  - urn:ngm:class:layer2
   - urn:ngm:class:decentralised-identity
   - urn:ngm:class:the-graph
   - urn:ngm:class:ipfs
@@ -58,13 +55,11 @@ implements:
   - urn:ngm:class:futarchy
   - urn:ngm:class:compound-governor-bravo
   - urn:ngm:class:open-zeppelin-governor
-  - urn:ngm:class:reality-eth-oracle
+  - urn:ngm:class:reality-eth
   - urn:ngm:class:gnosis-safe
   - urn:ngm:class:snapshot-off-chain-voting
   - urn:ngm:class:conviction-voting
   - urn:ngm:class:quadratic-voting
-  - urn:ngm:class:compound-governor-bravo
-  - urn:ngm:class:gnosis-safe
 contrastsWith:
   - urn:ngm:class:corporate-governance
   - urn:ngm:class:co-operative-governance
@@ -81,13 +76,11 @@ uses:
   - urn:ngm:class:timelock-controller
   - urn:ngm:class:token-weighted-voting
   - urn:ngm:class:zero-knowledge-proof
-  - urn:ngm:class:multisignature
 supports:
   - urn:ngm:class:creator-compensation
   - urn:ngm:class:cross-chain-governance
   - urn:ngm:class:protocol-governance
   - urn:ngm:class:treasury-diversification
-  - urn:ngm:class:creator-compensation
   - urn:ngm:class:grant-distribution
   - urn:ngm:class:sub-dao-coordination
 standardizedBy:
@@ -96,7 +89,6 @@ standardizedBy:
   - urn:ngm:class:open-zeppelin-contracts
   - urn:ngm:class:eip-6372
   - urn:ngm:class:eip-4824
-  - urn:ngm:class:erc-20votes
   - urn:ngm:class:erc-721votes
   - urn:ngm:class:erc-7390
 relatedTo:
@@ -107,9 +99,9 @@ relatedTo:
   - urn:ngm:class:tokenomics
   - urn:ngm:class:web3-identity
   - urn:ngm:class:network-state
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:12:19Z"}
 ---
 
 # DAO Tooling
 
-DAO Tooling is the integrated software stack of governance platforms, treasury custodians, execution oracles, deliberation forums, identity primitives, analytics layers, and compensation rails that operationalises decentralised autonomous organisations as functioning socio-technical institutions ...
+DAO tooling is the software layer that lets a decentralised autonomous organisation operate: platforms for deliberation and voting, governor contracts and timelocks that bind decisions to chain state, multisignature and modular smart accounts that hold treasuries, identity and anti-Sybil services, and monitoring and analytics. It separates off-chain signalling from on-chain execution, and since 2024 it has consolidated sharply as several venture-backed products closed.

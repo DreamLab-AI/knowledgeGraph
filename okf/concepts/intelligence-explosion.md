@@ -3,9 +3,9 @@ okf_version: "0.2"
 type: Class
 title: Intelligence Explosion
 resource: urn:ngm:class:intelligence-explosion
-domain: ai
+domain: artificial-intelligence
 description: Intelligence explosion is the hypothesised scenario in which an artificial intelligence capable of improving its own design enters a positive feedback loop, rapidly producing successively more capable systems and far surpassing human intelligence. First articulated by I. J. Good, it underpins many formulations of the technological singularity and motivates work on AI alignment and control. It rema
-maturity: experimental
+maturity: emerging
 quality: 0.72
 is-a:
   - urn:ngm:class:ai-safety

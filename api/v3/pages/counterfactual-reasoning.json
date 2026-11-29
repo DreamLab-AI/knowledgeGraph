@@ -44,10 +44,6 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:causal-inference",
-        "label": "Causal Inference"
-      },
-      {
         "id": "urn:ngm:class:world-model",
         "label": "World Model"
       }
@@ -215,11 +211,6 @@
       "slug": "pre-trained-model"
     },
     {
-      "id": "urn:ngm:class:machine-learning-discipline-models",
-      "label": "Machine Learning Models",
-      "slug": "machine-learning-discipline-models"
-    },
-    {
       "id": "urn:ngm:class:model",
       "label": "Model",
       "slug": "model"
@@ -282,16 +273,16 @@
         "label": "Randomised Controlled Trial"
       },
       {
+        "id": "urn:ngm:class:statistical-model",
+        "label": "Statistical Model"
+      },
+      {
         "id": "urn:ngm:class:bayes-theorem",
         "label": "Bayes' Theorem"
       },
       {
         "id": "urn:ngm:class:conditional-probability",
         "label": "Conditional Probability"
-      },
-      {
-        "id": "urn:ngm:class:statistical-model",
-        "label": "Statistical Model"
       }
     ],
     "enables": [
@@ -308,7 +299,7 @@
         "label": "Causal Representation Learning"
       },
       {
-        "id": "urn:ngm:class:chain-of-thought-reasoning",
+        "id": "urn:ngm:class:chain-of-thought",
         "label": "Chain-of-Thought Reasoning"
       },
       {
@@ -358,8 +349,8 @@
         "label": "Compute Resource"
       },
       {
-        "id": "urn:ngm:class:model-training",
-        "label": "Model Training"
+        "id": "urn:ngm:class:deep-learning",
+        "label": "Deep Learning"
       }
     ],
     "implements": [
@@ -392,8 +383,8 @@
         "label": "Probabilistic Programming"
       },
       {
-        "id": "urn:ngm:class:chain-of-thought-prompting",
-        "label": "Chain-of-Thought Prompting"
+        "id": "urn:ngm:class:distributed-inference",
+        "label": "Distributed Inference"
       }
     ],
     "contrastsWith": [
@@ -460,8 +451,8 @@
         "label": "Minimum Description Length"
       },
       {
-        "id": "urn:ngm:class:edge-computing",
-        "label": "Edge Computing"
+        "id": "urn:ngm:class:cloud-computing",
+        "label": "Cloud Computing"
       }
     ],
     "uses": [
@@ -554,8 +545,8 @@
         "label": "NIST AI Risk Management Framework"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:aime-benchmark",
@@ -567,6 +558,10 @@
       }
     ],
     "partOf": [
+      {
+        "id": "urn:ngm:class:mlops",
+        "label": "MLOps"
+      },
       {
         "id": "urn:ngm:class:ai-research-area",
         "label": "AI Research Area"
@@ -614,16 +609,16 @@
         "label": "Epidemiology"
       },
       {
-        "id": "urn:ngm:class:inference",
-        "label": "Inference"
-      },
-      {
-        "id": "urn:ngm:class:mathematical-reasoning",
-        "label": "Mathematical Reasoning"
-      },
-      {
         "id": "urn:ngm:class:randomised-controlled-trial",
         "label": "Randomised Controlled Trial"
+      },
+      {
+        "id": "urn:ngm:class:reinforcement-learning",
+        "label": "Reinforcement Learning"
+      },
+      {
+        "id": "urn:ngm:class:causal-inference",
+        "label": "Causal Inference"
       }
     ]
   },

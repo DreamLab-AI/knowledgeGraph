@@ -3,8 +3,8 @@ okf_version: "0.2"
 type: Class
 title: Machine Learning
 resource: urn:ngm:class:machine-learning
-domain: ai
-description: Machine Learning is a sub-field of Artificial Intelligence in which computational systems learn to improve their performance on tasks by identifying statistical patterns in data rather than by following explicitly programmed rules. A model is exposed to a training dataset, an optimisation algorithm adjusts its parameters to minimise a loss function, and the resulting parameters generalise to unsee
+domain: artificial-intelligence
+description: Machine learning is the branch of [[Artificial Intelligence]] concerned with algorithms that improve at a task by fitting statistical models to data rather than following hand-written rules. A training procedure adjusts a model's parameters to reduce a measured error, and the fitted model is then judged on how well it generalises to inputs it has not seen. It underlies modern language, vision, rec
 maturity: mature
 quality: 0.74
 is-a:
@@ -25,6 +25,7 @@ requires:
   - urn:ngm:class:optimisation-algorithm
   - urn:ngm:class:computational-infrastructure
   - urn:ngm:class:ai-infrastructure
+  - urn:ngm:class:neural-network-architecture
 enables:
   - urn:ngm:class:natural-language-processing
   - urn:ngm:class:computer-vision
@@ -33,6 +34,10 @@ enables:
   - urn:ngm:class:predictive-analytics
   - urn:ngm:class:autonomous-system
   - urn:ngm:class:deep-learning
+  - urn:ngm:class:adaptive-npcs
+  - urn:ngm:class:content-generation
+  - urn:ngm:class:personalized-experiences
+  - urn:ngm:class:smart-virtual-environments
 dependsOn:
   - urn:ngm:class:data-pipeline
   - urn:ngm:class:feature-engineering
@@ -40,7 +45,6 @@ contrastsWith:
   - urn:ngm:class:symbolic-ai
   - urn:ngm:class:expert-systems
   - urn:ngm:class:rule-based-systems
-  - urn:ngm:class:expert-systems
 bridgesTo:
   - urn:ngm:class:data-governance
   - urn:ngm:class:supply-chain-optimisation
@@ -48,6 +52,7 @@ bridgesTo:
   - urn:ngm:class:responsible-ai
   - urn:ngm:class:geospatial-feature-extraction
   - urn:ngm:class:association-rule-learning
+  - urn:ngm:class:computer-vision
 uses:
   - urn:ngm:class:neural-network
   - urn:ngm:class:gradient-descent
@@ -59,16 +64,16 @@ supports:
   - urn:ngm:class:robotics
   - urn:ngm:class:intelligent-automation
 standardizedBy:
-  - urn:ngm:class:iso-iec-23053-2022
+  - urn:ngm:class:iso-iec-23053
   - urn:ngm:class:nist-ai-risk-management-framework
 partOf:
   - urn:ngm:class:artificial-intelligence
 relatedTo:
   - urn:ngm:class:federated-learning
   - urn:ngm:class:knowledge-representation
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Machine Learning
 
-Machine Learning is a sub-field of Artificial Intelligence in which computational systems learn to improve their performance on tasks by identifying statistical patterns in data rather than by following explicitly programmed rules. A model is exposed to a training dataset, an optimisation algorithm adjusts its parameters to minimise a loss function, and the resulting parameters generalise to unseen inputs. The discipline encompasses supervised learning from labelled examples, unsupervised learning from unlabelled structure, and reinforcement learning from reward signals in interactive environments. Foundational to modern AI stacks, machine learning underpins capabilities ranging from image recognition and natural language processing to recommendation systems and autonomous decision-making.
+Machine learning is the branch of [[Artificial Intelligence]] concerned with algorithms that improve at a task by fitting statistical models to data rather than following hand-written rules. A training procedure adjusts a model's parameters to reduce a measured error, and the fitted model is then judged on how well it generalises to inputs it has not seen. It underlies modern language, vision, recommendation and forecasting systems.

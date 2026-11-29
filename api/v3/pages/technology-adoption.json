@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "The process by which individuals, organizations, and societies integrate new technologies into their workflows, practices, and systems, encompassing awareness, etrial, implementation, and sustained use across AI, blockchain, metaverse, and robotics domains.",
+  "definition": "Technology adoption is the process by which individuals, organisations and societies decide to take up a new technology, put it into use and keep using it. It is studied as both a social process of diffusion and a behavioural question of acceptance, and it depends on perceived benefit, ease of use, peer influence, supporting infrastructure, standards and regulation. Rates differ widely between technologies, sectors and firm sizes.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:dc-protocol-and-infra",
@@ -34,10 +34,6 @@
       {
         "id": "urn:ngm:class:awareness",
         "label": "Awareness"
-      },
-      {
-        "id": "urn:ngm:class:model-evaluation",
-        "label": "Evaluation"
       },
       {
         "id": "urn:ngm:class:trial",
@@ -62,20 +58,16 @@
         "label": "Stakeholder Buy-In"
       },
       {
-        "id": "urn:ngm:class:technology-infrastructure",
-        "label": "Technology Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:training",
-        "label": "Training"
-      },
-      {
         "id": "urn:ngm:class:infrastructure",
         "label": "Infrastructure"
       },
       {
-        "id": "urn:ngm:class:stakeholder",
-        "label": "Stakeholder Buy-In"
+        "id": "urn:ngm:class:model-training",
+        "label": "Model Training"
+      },
+      {
+        "id": "urn:ngm:class:infrastructure",
+        "label": "Infrastructure"
       }
     ],
     "enables": [
@@ -141,8 +133,8 @@
         "label": "IPFS"
       },
       {
-        "id": "urn:ngm:class:nostr-protocol",
-        "label": "Nostr Protocol"
+        "id": "urn:ngm:class:nostr",
+        "label": "Nostr"
       },
       {
         "id": "urn:ngm:class:version-control",
@@ -223,8 +215,8 @@
         "label": "Decentralised Autonomous Organisation"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:spatial-computing",
@@ -237,7 +229,7 @@
         "label": "Decentralised Identifier"
       },
       {
-        "id": "urn:ngm:class:conflict-free-replicated-data-type",
+        "id": "urn:ngm:class:crdt",
         "label": "Conflict-Free Replicated Data Type"
       },
       {
@@ -400,7 +392,7 @@
       "label": "Standards"
     },
     {
-      "slug": "training",
+      "slug": "model-training",
       "label": "Training"
     },
     {
@@ -422,6 +414,10 @@
       "label": "Innovation Diffusion"
     },
     {
+      "slug": "knowledge-work-augmentation",
+      "label": "Knowledge Work Augmentation"
+    },
+    {
       "slug": "trust-in-automation",
       "label": "Trust in Automation"
     }
@@ -430,5 +426,97 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.edgepedia.org/diffusion-of-innovations"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://collections.nlm.nih.gov/master/borndig/101155468/DiffusionofInnovation.pdf"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.2307/249008"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://aisel.aisnet.org/jais/vol17/iss5/1/"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://unctad.org/publication/technology-and-innovation-report-2025"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.gartner.com/en/insights/gartner-hype-cycle"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai-2025"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai?issue=64"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20251211-2"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.ons.gov.uk/businessindustryandtrade/business/businessservices/articles/artificialintelligenceinukbusinesses/2023to2026"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.europarl.europa.eu/legislative-train/theme-a-europe-fit-for-the-digital-age/file-digital-omnibus-on-ai"
+    },
+    {
+      "id": "13",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/42001"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://blocksec.com/stablecoin/stablecoin-regulation-news-and-updates"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.congress.gov/crs_external_products/R/PDF/R49351/R49351.2.pdf"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://ifr.org/news/global-robot-demand-in-factories-doubles-over-10-years/1"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://ifr.org/news/five-million-robots-now-operate-in-factories-globally"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.theverge.com/news/838186/meta-metaverse-budget-cuts-2026"
+    }
+  ]
 }

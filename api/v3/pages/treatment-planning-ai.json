@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Artificial intelligence systems that optimise therapeutic interventions by integrating patient-specific clinical data, treatment guidelines, outcome predictions, and resource constraints to generate evidence-based, individualised care plans. Core capabilities include automated treatment protocol selection, dosage optimisation, radiotherapy dose distribution planning, surgical simulation, and adverse event risk stratification.",
+  "definition": "Treatment Planning AI is the use of machine learning and optimisation to help design a patient's therapy, most maturely the radiotherapy plan that specifies how radiation dose is delivered to a tumour while sparing healthy tissue. Systems predict achievable dose distributions, automate contouring and plan optimisation, adapt plans to daily anatomy, and are regulated as medical devices whose outputs a clinician reviews and approves.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-application",
@@ -44,8 +44,8 @@
     "enables": [],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:drug-discovery-ai",
-        "label": "Drug Discovery AI"
+        "id": "urn:ngm:class:drug-discovery",
+        "label": "Drug Discovery"
       }
     ],
     "implements": [],
@@ -65,10 +65,6 @@
     "standardizedBy": [],
     "partOf": [],
     "relatedTo": [
-      {
-        "id": "urn:ngm:class:medical-ai",
-        "label": "Medical AI"
-      },
       {
         "id": "urn:ngm:class:data-governance",
         "label": "Data Governance"
@@ -411,5 +407,122 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://pubmed.ncbi.nlm.nih.gov/27241666/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://bpspubs.onlinelibrary.wiley.com/doi/full/10.1002/mp.14827"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://journals.sagepub.com/doi/10.1177/1533033819873922"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8364264/"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13045683/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11663123/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7645101/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13045683/#automated-treatment-planning"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://pubmed.ncbi.nlm.nih.gov/34157138/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11232032/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://cancercare.siemens-healthineers.com/en-gb/products/adaptive-therapy/ethos"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10475190/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8803282/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.varian.com/de/resources-support/blogs/investing-clinical-research-improve-patient-outcomes"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://europepmc.org/article/MED/42740468"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.fda.gov/medical-devices/digital-health-center-excellence/artificial-intelligence-enabled-medical-devices"
+    },
+    {
+      "id": "17",
+      "rel": "standard",
+      "resource": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/marketing-submission-recommendations-predetermined-change-control-plan-artificial-intelligence"
+    },
+    {
+      "id": "18",
+      "rel": "standard",
+      "resource": "https://www.fda.gov/medical-devices/digital-health-center-excellence/guidances-digital-health-content"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41746-026-03475-8"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.sciencedirect.com/science/article/pii/S0167814024042713"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2404.17126"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2411.18767"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://cancercare.siemens-healthineers.com/newsroom/blog/estro-2025-research-roundup:-translating-innovations-into-improved-patient-care"
+    }
+  ]
 }

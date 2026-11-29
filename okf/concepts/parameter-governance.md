@@ -24,7 +24,6 @@ uses:
   - urn:ngm:class:smart-contract
 supports:
   - urn:ngm:class:decentralised-autonomous-organisation
-  - urn:ngm:class:decentralised-autonomous-organisation
 partOf:
   - urn:ngm:class:on-chain-governance
 relatedTo:

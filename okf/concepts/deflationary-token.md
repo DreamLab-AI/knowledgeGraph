@@ -11,7 +11,6 @@ is-a:
   - urn:ngm:class:bc-token-and-asset
   - urn:ngm:class:blockchain-entity
   - urn:ngm:class:economic-mechanism
-  - urn:ngm:class:economic-mechanism
 requires:
   - urn:ngm:class:consensus-mechanism
   - urn:ngm:class:on-chain-governance
@@ -27,19 +26,18 @@ contrastsWith:
 bridgesTo:
   - urn:ngm:class:virtual-economy
   - urn:ngm:class:decentralised-finance
-  - urn:ngm:class:non-fungible-token
-  - urn:ngm:class:ai-agent-system
+  - urn:ngm:class:nft
+  - urn:ngm:class:ai-agent
 uses:
   - urn:ngm:class:burning-mechanism
   - urn:ngm:class:supply-cap
   - urn:ngm:class:smart-contract
   - urn:ngm:class:proof-of-work
 partOf:
-  - urn:ngm:class:token-economics
+  - urn:ngm:class:tokenomics
   - urn:ngm:class:blockchain
 relatedTo:
   - urn:ngm:class:tokenomics
-  - urn:ngm:class:token-economics
   - urn:ngm:class:governance-token
   - urn:ngm:class:blockchain-economics
   - urn:ngm:class:transaction-fee

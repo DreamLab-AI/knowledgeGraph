@@ -180,8 +180,8 @@
         "label": "Digital Content Creation"
       },
       {
-        "id": "urn:ngm:class:virtual-environment-creation",
-        "label": "Virtual Environment Creation"
+        "id": "urn:ngm:class:virtual-world-creation",
+        "label": "Virtual World Creation"
       },
       {
         "id": "urn:ngm:class:digital-twin",

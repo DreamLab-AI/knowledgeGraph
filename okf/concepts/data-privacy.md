@@ -4,7 +4,7 @@ type: Class
 title: Data Privacy
 resource: urn:ngm:class:data-privacy
 domain: governance
-description: Data Privacy is the governance and engineering discipline that ensures individuals retain meaningful control over their personal information through legal frameworks, technical safeguards, and organisational policies governing the appropriate collection, processing, storage, and sharing of personal data. It spans both the regulatory compliance dimension—expressed in instruments such as GDPR, CCPA,
+description: Data privacy is the field concerned with how personal information about identifiable people is collected, used, stored, shared and deleted, and with the rules and engineering practices that let individuals keep meaningful control over it. It combines statute, regulator guidance, organisational accountability and technical safeguards such as anonymisation, encryption and privacy-preserving computat
 maturity: established
 quality: 0.74
 is-a:
@@ -43,9 +43,9 @@ relatedTo:
   - urn:ngm:class:gdpr-compliance
   - urn:ngm:class:personal-data-store
   - urn:ngm:class:cybersecurity
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Data Privacy
 
-Data Privacy is the governance and engineering discipline that ensures individuals retain meaningful control over their personal information through legal frameworks, technical safeguards, and organisational policies governing the appropriate collection, processing, storage, and sharing of personal data. It spans both the regulatory compliance dimension—expressed in instruments such as GDPR, CCPA, PIPEDA, and sector-specific regulations—and the engineering discipline of privacy-by-design that minimises data exposure through techniques such as anonymisation, pseudonymisation, differential privacy, federated learning, and consent management. As AI training practices, surveillance capitalism, and cross-border data flows intensify the stakes of personal information handling, data privacy functions as a core organisational risk management and trust-building domain. The field requires integration across legal, technical, and organisational layers to be effective, and is increasingly operationalised through dedicated Privacy-Enhancing Technologies (PETs).
+Data privacy is the field concerned with how personal information about identifiable people is collected, used, stored, shared and deleted, and with the rules and engineering practices that let individuals keep meaningful control over it. It combines statute, regulator guidance, organisational accountability and technical safeguards such as anonymisation, encryption and privacy-preserving computation, and it is distinct from, though dependent on, information security.

@@ -4,7 +4,7 @@ type: Class
 title: Computational Linguistics
 resource: urn:ngm:class:computational-linguistics
 domain: machine-learning
-description: Computational Linguistics is the interdisciplinary study of language from a computational perspective, developing formal models and algorithms that enable computers to analyse, generate and understand human language. It draws on theoretical linguistics, computer science and statistics to model phenomena such as syntax, semantics and discourse. The field underpins practical natural language process
+description: Computational linguistics is the scientific study of human language through computational models. It combines linguistics, computer science and statistics to build formal accounts of sound, word structure, syntax, meaning and discourse, and to test them by implementing algorithms that analyse or generate text and speech. It is the theoretical and empirical counterpart of natural language processin
 maturity: established
 quality: 0.9
 is-a:
@@ -39,11 +39,11 @@ enables:
   - urn:ngm:class:neural-machine-translation
   - urn:ngm:class:text-classification
   - urn:ngm:class:knowledge-graph
-  - urn:ngm:class:dialogue-systems
+  - urn:ngm:class:dialogue-system
   - urn:ngm:class:text-summarisation
 dependsOn:
   - urn:ngm:class:word-embedding
-  - urn:ngm:class:transformer
+  - urn:ngm:class:transformer-architecture
   - urn:ngm:class:attention-mechanism
   - urn:ngm:class:pre-trained-language-model
   - urn:ngm:class:deep-learning
@@ -66,7 +66,7 @@ bridgesTo:
 uses:
   - urn:ngm:class:language-model
   - urn:ngm:class:word-embedding
-  - urn:ngm:class:transformer
+  - urn:ngm:class:transformer-architecture
   - urn:ngm:class:attention-mechanism
   - urn:ngm:class:statistical-language-model
   - urn:ngm:class:large-language-model
@@ -74,12 +74,11 @@ uses:
   - urn:ngm:class:fine-tuning
   - urn:ngm:class:pre-trained-language-model
 supports:
-  - urn:ngm:class:speech-recognition
+  - urn:ngm:class:automatic-speech-recognition
   - urn:ngm:class:text-mining
   - urn:ngm:class:knowledge-graph
-  - urn:ngm:class:automatic-speech-recognition
   - urn:ngm:class:information-retrieval
-  - urn:ngm:class:sequence-to-sequence-model
+  - urn:ngm:class:sequence-to-sequence-learning
   - urn:ngm:class:uncertainty-quantification
 standardizedBy:
   - urn:ngm:class:association-for-computational-linguistics
@@ -88,18 +87,16 @@ partOf:
   - urn:ngm:class:natural-language-processing
 relatedTo:
   - urn:ngm:class:large-language-model
-  - urn:ngm:class:artificial-intelligence
   - urn:ngm:class:psycholinguistics
   - urn:ngm:class:corpus-linguistics
-  - urn:ngm:class:machine-learning
   - urn:ngm:class:information-retrieval
   - urn:ngm:class:knowledge-graph
   - urn:ngm:class:deep-learning
   - urn:ngm:class:representation-learning
   - urn:ngm:class:cognitive-science
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:45:00Z"}
 ---
 
 # Computational Linguistics
 
-Computational Linguistics is the interdisciplinary study of language from a computational perspective, developing formal models and algorithms that enable computers to analyse, generate and understand human language. It draws on theoretical linguistics, computer science and statistics to model phenomena such as syntax, semantics and discourse. The field underpins practical natural language processing systems and provides the scientific grounding for language technologies.
+Computational linguistics is the scientific study of human language through computational models. It combines linguistics, computer science and statistics to build formal accounts of sound, word structure, syntax, meaning and discourse, and to test them by implementing algorithms that analyse or generate text and speech. It is the theoretical and empirical counterpart of natural language processing engineering, and its results underpin parsers, translators, speech systems and language models.

@@ -16,7 +16,7 @@ requires:
   - urn:ngm:class:privacy-budget
 enables:
   - urn:ngm:class:data-privacy
-  - urn:ngm:class:privacy-preserving-technology
+  - urn:ngm:class:privacy-preserving
 dependsOn:
   - urn:ngm:class:privacy-budget
   - urn:ngm:class:sensitivity

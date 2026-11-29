@@ -52,10 +52,6 @@
       {
         "id": "urn:ngm:class:rest-api",
         "label": "REST API"
-      },
-      {
-        "id": "urn:ngm:class:gl-tf",
-        "label": "glTF"
       }
     ],
     "enables": [
@@ -148,8 +144,8 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:open-metaverse-interoperability",
-        "label": "Open Metaverse Interoperability"
+        "id": "urn:ngm:class:metaverse-interoperability",
+        "label": "Metaverse Interoperability"
       },
       {
         "id": "urn:ngm:class:wolf3d",
@@ -282,8 +278,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       }
     ],
     "contrastsWith": [

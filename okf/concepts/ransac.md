@@ -22,7 +22,7 @@ contrastsWith:
 uses:
   - urn:ngm:class:epipolar-geometry
 supports:
-  - urn:ngm:class:slam
+  - urn:ngm:class:simultaneous-localisation-and-mapping
   - urn:ngm:class:visual-odometry
   - urn:ngm:class:camera-calibration
 relatedTo:

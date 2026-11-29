@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Snapshot Voting is the dominant off-chain gasless governance infrastructure operated by Snapshot Labs that enables DecentralizedAutonomousOrganization|decentralised autonomous organisations and DeFi protocols to conduct binding-or-advisory governance polls without spending GasFees|gas...",
+  "definition": "Snapshot Voting is the governance platform operated by Snapshot Labs that lets DAOs and token communities decide proposals by wallet-signed messages rather than blockchain transactions. Voting power is computed from on-chain state at a fixed historical block by configurable strategies, so participation costs no gas. Results are advisory unless linked to an execution mechanism. Since 2024 the same product family includes Snapshot X, a fully on-chain protocol.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:bc-governance-and-regulation",
@@ -68,7 +68,7 @@
         "label": "Hub Relayer"
       },
       {
-        "id": "urn:ngm:class:reality-eth-oracle",
+        "id": "urn:ngm:class:reality-eth",
         "label": "Reality.eth Oracle Integration"
       },
       {
@@ -88,42 +88,18 @@
         "label": "Snapshot Space"
       },
       {
-        "id": "urn:ngm:class:voting-systems",
-        "label": "Voting Strategy"
-      },
-      {
-        "id": "urn:ngm:class:snapshot",
-        "label": "Snapshot Space"
-      },
-      {
-        "id": "urn:ngm:class:voting-systems",
+        "id": "urn:ngm:class:voting-system",
         "label": "Voting Strategy"
       },
       {
         "id": "urn:ngm:class:ipfs-vote-record",
         "label": "IPFS Vote Record"
-      },
-      {
-        "id": "urn:ngm:class:relayer",
-        "label": "Hub Relayer"
-      },
-      {
-        "id": "urn:ngm:class:graph-ql",
-        "label": "GraphQL API"
-      },
-      {
-        "id": "urn:ngm:class:safe-snap",
-        "label": "SafeSnap Module"
-      },
-      {
-        "id": "urn:ngm:class:reality-eth-oracle",
-        "label": "Reality.eth Oracle Integration"
       }
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:ecdsa-cryptography",
-        "label": "ECDSA Cryptography"
+        "id": "urn:ngm:class:ecdsa",
+        "label": "ECDSA"
       },
       {
         "id": "urn:ngm:class:eip-712",
@@ -138,16 +114,12 @@
         "label": "IPFS"
       },
       {
-        "id": "urn:ngm:class:keccak-256-hashing",
-        "label": "Keccak-256 Hashing"
+        "id": "urn:ngm:class:keccak-256",
+        "label": "Keccak-256"
       },
       {
         "id": "urn:ngm:class:snapshot-hub",
         "label": "Snapshot Hub"
-      },
-      {
-        "id": "urn:ngm:class:eip-712",
-        "label": "EIP-712 Signature"
       },
       {
         "id": "urn:ngm:class:ethereum-rpc-node",
@@ -156,10 +128,6 @@
       {
         "id": "urn:ngm:class:voting-strategy-plugin",
         "label": "Voting Strategy Plugin"
-      },
-      {
-        "id": "urn:ngm:class:ens",
-        "label": "ENS Name"
       }
     ],
     "enables": [
@@ -184,16 +152,8 @@
         "label": "Token-Weighted Governance"
       },
       {
-        "id": "urn:ngm:class:liquid-democracy",
-        "label": "Liquid Democracy Delegation"
-      },
-      {
         "id": "urn:ngm:class:cross-chain-voting-aggregation",
         "label": "Cross-Chain Voting Aggregation"
-      },
-      {
-        "id": "urn:ngm:class:safe-snap",
-        "label": "On-Chain Execution via SafeSnap"
       },
       {
         "id": "urn:ngm:class:nft-gated-governance",
@@ -218,8 +178,8 @@
         "label": "EIP-712"
       },
       {
-        "id": "urn:ngm:class:ethereum-smart-contract-platform-name-service",
-        "label": "Ethereum Name Service"
+        "id": "urn:ngm:class:ens",
+        "label": "ENS"
       },
       {
         "id": "urn:ngm:class:rpc-infrastructure",
@@ -252,20 +212,8 @@
         "label": "IPFS Content Addressing"
       },
       {
-        "id": "urn:ngm:class:reality-eth-oracle",
-        "label": "Reality ETH Oracle"
-      },
-      {
-        "id": "urn:ngm:class:snapshot-block",
-        "label": "Snapshot Block Mechanism"
-      },
-      {
-        "id": "urn:ngm:class:eip-712",
-        "label": "EIP-712 Typed Structured Data"
-      },
-      {
-        "id": "urn:ngm:class:digital-signature-verification",
-        "label": "ECDSA Signature Verification"
+        "id": "urn:ngm:class:reality-eth",
+        "label": "Reality.eth"
       },
       {
         "id": "urn:ngm:class:snapshot-block",
@@ -309,16 +257,16 @@
     "bridgesTo": [],
     "uses": [
       {
-        "id": "urn:ngm:class:ecdsa-cryptography",
-        "label": "ECDSA Cryptography"
+        "id": "urn:ngm:class:ecdsa",
+        "label": "ECDSA"
       },
       {
         "id": "urn:ngm:class:gnosis-safe",
         "label": "Gnosis Safe"
       },
       {
-        "id": "urn:ngm:class:keccak-256-hashing",
-        "label": "Keccak-256 Hashing"
+        "id": "urn:ngm:class:keccak-256",
+        "label": "Keccak-256"
       },
       {
         "id": "urn:ngm:class:reality-eth",
@@ -373,10 +321,6 @@
       {
         "id": "urn:ngm:class:apecoin-dao",
         "label": "ApeCoin DAO"
-      },
-      {
-        "id": "urn:ngm:class:gitcoin",
-        "label": "Gitcoin DAO"
       }
     ],
     "standardizedBy": [
@@ -403,10 +347,6 @@
       {
         "id": "urn:ngm:class:ipfs-specification",
         "label": "IPFS Specification"
-      },
-      {
-        "id": "urn:ngm:class:erc20-votes-standard",
-        "label": "ERC-20Votes Delegation Standard"
       }
     ],
     "partOf": [],
@@ -487,11 +427,6 @@
       "slug": "distributed-system"
     },
     {
-      "id": "urn:ngm:class:distributed-systems",
-      "label": "Distributed Systems",
-      "slug": "distributed-systems"
-    },
-    {
       "id": "urn:ngm:class:governance",
       "label": "Governance",
       "slug": "governance"
@@ -552,11 +487,6 @@
       "slug": "coordination-mechanisms"
     },
     {
-      "id": "urn:ngm:class:digital-infrastructure",
-      "label": "Digital Infrastructure",
-      "slug": "digital-infrastructure"
-    },
-    {
       "id": "urn:ngm:class:economics",
       "label": "Economics",
       "slug": "economics"
@@ -612,11 +542,6 @@
       "slug": "bc-network-component"
     },
     {
-      "id": "urn:ngm:class:blockchain-technology",
-      "label": "Blockchain Technology",
-      "slug": "blockchain-technology"
-    },
-    {
       "id": "urn:ngm:class:complexity-science",
       "label": "Complexity Science",
       "slug": "complexity-science"
@@ -632,6 +557,11 @@
       "slug": "dc-protocol-and-infra"
     },
     {
+      "id": "urn:ngm:class:distributed-ledger",
+      "label": "Distributed Ledger",
+      "slug": "distributed-ledger"
+    },
+    {
       "id": "urn:ngm:class:information-theory",
       "label": "Information Theory",
       "slug": "information-theory"
@@ -642,9 +572,9 @@
       "slug": "network-architecture"
     },
     {
-      "id": "urn:ngm:class:open-standards",
-      "label": "Open Standards",
-      "slug": "open-standards"
+      "id": "urn:ngm:class:open-standard",
+      "label": "Open Standard",
+      "slug": "open-standard"
     },
     {
       "id": "urn:ngm:class:social-science",
@@ -662,9 +592,19 @@
       "slug": "ai-model-architecture"
     },
     {
+      "id": "urn:ngm:class:append-only-log",
+      "label": "Append-Only Log",
+      "slug": "append-only-log"
+    },
+    {
       "id": "urn:ngm:class:applied-mathematics",
       "label": "Applied Mathematics",
       "slug": "applied-mathematics"
+    },
+    {
+      "id": "urn:ngm:class:data-structure",
+      "label": "Data Structure",
+      "slug": "data-structure"
     },
     {
       "id": "urn:ngm:class:distributed-collaboration",
@@ -672,9 +612,14 @@
       "slug": "distributed-collaboration"
     },
     {
-      "id": "urn:ngm:class:distributed-ledger-technology",
-      "label": "Distributed Ledger Technology",
-      "slug": "distributed-ledger-technology"
+      "id": "urn:ngm:class:multi-party-database",
+      "label": "Multi-Party Database",
+      "slug": "multi-party-database"
+    },
+    {
+      "id": "urn:ngm:class:sc-standards-and-interop",
+      "label": "Standards and Interoperability",
+      "slug": "sc-standards-and-interop"
     },
     {
       "id": "urn:ngm:class:software-engineering",
@@ -682,14 +627,24 @@
       "slug": "software-engineering"
     },
     {
-      "id": "urn:ngm:class:standards",
-      "label": "Standards",
-      "slug": "standards"
+      "id": "urn:ngm:class:state-machine-replication",
+      "label": "State Machine Replication",
+      "slug": "state-machine-replication"
+    },
+    {
+      "id": "urn:ngm:class:technical-standard",
+      "label": "Technical Standard",
+      "slug": "technical-standard"
     },
     {
       "id": "urn:ngm:class:computer-science",
       "label": "Computer Science",
       "slug": "computer-science"
+    },
+    {
+      "id": "urn:ngm:class:distributed-computing",
+      "label": "Distributed Computing",
+      "slug": "distributed-computing"
     },
     {
       "id": "urn:ngm:class:infra-software-engineering",
@@ -702,14 +657,29 @@
       "slug": "mathematical-science"
     },
     {
-      "id": "urn:ngm:class:metaverse",
-      "label": "Metaverse",
-      "slug": "metaverse"
+      "id": "urn:ngm:class:spatial-computing",
+      "label": "Spatial Computing",
+      "slug": "spatial-computing"
     },
     {
-      "id": "urn:ngm:class:sc-standards-and-interop",
-      "label": "Standards and Interoperability",
-      "slug": "sc-standards-and-interop"
+      "id": "urn:ngm:class:specification",
+      "label": "Specification",
+      "slug": "specification"
+    },
+    {
+      "id": "urn:ngm:class:concurrent-computing",
+      "label": "Concurrent Computing",
+      "slug": "concurrent-computing"
+    },
+    {
+      "id": "urn:ngm:class:coordination-systems",
+      "label": "Coordination Systems",
+      "slug": "coordination-systems"
+    },
+    {
+      "id": "urn:ngm:class:human-computer-interaction",
+      "label": "Human Computer Interaction",
+      "slug": "human-computer-interaction"
     },
     {
       "id": "urn:ngm:class:machine-learning",
@@ -717,19 +687,14 @@
       "slug": "machine-learning"
     },
     {
-      "id": "urn:ngm:class:multiverse",
-      "label": "Multiverse",
-      "slug": "multiverse"
+      "id": "urn:ngm:class:networked-systems",
+      "label": "Networked Systems",
+      "slug": "networked-systems"
     },
     {
-      "id": "urn:ngm:class:sc-platform-and-environment",
-      "label": "Platform and Environment",
-      "slug": "sc-platform-and-environment"
-    },
-    {
-      "id": "urn:ngm:class:spatial-computing",
-      "label": "Spatial Computing",
-      "slug": "spatial-computing"
+      "id": "urn:ngm:class:technical-documentation",
+      "label": "Technical Documentation",
+      "slug": "technical-documentation"
     },
     {
       "id": "urn:ngm:class:ai-technique",
@@ -742,14 +707,24 @@
       "slug": "artificial-intelligence-core"
     },
     {
-      "id": "urn:ngm:class:human-computer-interaction",
-      "label": "Human Computer Interaction",
-      "slug": "human-computer-interaction"
+      "id": "urn:ngm:class:documentation",
+      "label": "Documentation",
+      "slug": "documentation"
     },
     {
-      "id": "urn:ngm:class:semantic-spatial-web-layer",
-      "label": "Semantic Spatial Web Layer",
-      "slug": "semantic-spatial-web-layer"
+      "id": "urn:ngm:class:data",
+      "label": "Data",
+      "slug": "data"
+    },
+    {
+      "id": "urn:ngm:class:data-management",
+      "label": "Data Management",
+      "slug": "data-management"
+    },
+    {
+      "id": "urn:ngm:class:infra-data-management",
+      "label": "Data Management (Infrastructure)",
+      "slug": "infra-data-management"
     }
   ],
   "inheritedRelations": {
@@ -817,8 +792,8 @@
         "label": "Cryptographic Key Management"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       }
     ],
     "enables": [
@@ -851,8 +826,8 @@
         "label": "Tokenisation"
       },
       {
-        "id": "urn:ngm:class:cryptocurrency",
-        "label": "Cryptocurrency"
+        "id": "urn:ngm:class:blockchain-provenance",
+        "label": "Blockchain Provenance"
       }
     ],
     "dependsOn": [
@@ -873,20 +848,20 @@
         "label": "Public Key Infrastructure"
       },
       {
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
+      },
+      {
+        "id": "urn:ngm:class:coordination-mechanisms",
+        "label": "Coordination Mechanism"
+      },
+      {
         "id": "urn:ngm:class:legitimacy",
         "label": "Legitimacy"
       },
       {
-        "id": "urn:ngm:class:social-contract",
-        "label": "Social Contract"
-      },
-      {
-        "id": "urn:ngm:class:decentralised-finance",
-        "label": "Decentralised Finance"
-      },
-      {
-        "id": "urn:ngm:class:tokenomics",
-        "label": "Tokenomics"
+        "id": "urn:ngm:class:reputation-system",
+        "label": "Reputation System"
       }
     ],
     "implements": [
@@ -899,28 +874,28 @@
         "label": "Ethereum Protocol"
       },
       {
-        "id": "urn:ngm:class:dao-governance",
-        "label": "DAO Governance"
-      },
-      {
-        "id": "urn:ngm:class:decentralisation",
-        "label": "Decentralisation"
+        "id": "urn:ngm:class:autonomous-governance",
+        "label": "Autonomous Governance"
       },
       {
         "id": "urn:ngm:class:conviction-voting",
         "label": "Conviction Voting"
       },
       {
-        "id": "urn:ngm:class:decentralised-autonomous-organisation",
-        "label": "Decentralised Autonomous Organisation"
+        "id": "urn:ngm:class:dao-governance-standards",
+        "label": "DAO Governance Standards"
+      },
+      {
+        "id": "urn:ngm:class:distributed-governance",
+        "label": "Distributed Governance"
       },
       {
         "id": "urn:ngm:class:futarchy",
         "label": "Futarchy"
       },
       {
-        "id": "urn:ngm:class:holographic-consensus",
-        "label": "Holographic Consensus"
+        "id": "urn:ngm:class:polycentric-governance",
+        "label": "Polycentric Governance"
       }
     ],
     "contrastsWith": [
@@ -937,24 +912,24 @@
         "label": "Centralised Cloud Infrastructure"
       },
       {
-        "id": "urn:ngm:class:centralised-control",
-        "label": "Centralised Control"
+        "id": "urn:ngm:class:centralised-database",
+        "label": "Centralised Database"
+      },
+      {
+        "id": "urn:ngm:class:traditional-financial-system",
+        "label": "Traditional Financial System"
+      },
+      {
+        "id": "urn:ngm:class:representative-democracy",
+        "label": "Representative Democracy"
+      },
+      {
+        "id": "urn:ngm:class:technocracy",
+        "label": "Technocracy"
       },
       {
         "id": "urn:ngm:class:traditional-corporation",
         "label": "Traditional Corporation"
-      },
-      {
-        "id": "urn:ngm:class:benevolent-dictatorship",
-        "label": "Benevolent Dictatorship"
-      },
-      {
-        "id": "urn:ngm:class:delegated-proof-of-stake",
-        "label": "Delegated Proof of Stake"
-      },
-      {
-        "id": "urn:ngm:class:hierarchical-organisation",
-        "label": "Hierarchical Organisation"
       }
     ],
     "bridgesTo": [
@@ -1013,16 +988,16 @@
         "label": "Wallet"
       },
       {
-        "id": "urn:ngm:class:multisig-wallet",
-        "label": "Multisig Wallet"
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
       },
       {
-        "id": "urn:ngm:class:quadratic-voting",
-        "label": "Quadratic Voting"
+        "id": "urn:ngm:class:cryptographic-hash",
+        "label": "Cryptographic Hash"
       },
       {
-        "id": "urn:ngm:class:smart-contract",
-        "label": "Smart Contract"
+        "id": "urn:ngm:class:digital-signature",
+        "label": "Digital Signature"
       }
     ],
     "supports": [
@@ -1035,31 +1010,47 @@
         "label": "Decentralised Finance"
       },
       {
-        "id": "urn:ngm:class:non-fungible-token",
-        "label": "Non-Fungible Token"
+        "id": "urn:ngm:class:nft",
+        "label": "NFT"
+      },
+      {
+        "id": "urn:ngm:class:ai-governance-framework",
+        "label": "AI Governance Framework"
+      },
+      {
+        "id": "urn:ngm:class:algorithmic-governance",
+        "label": "Algorithmic Governance"
+      },
+      {
+        "id": "urn:ngm:class:community-detection",
+        "label": "Community Detection"
+      },
+      {
+        "id": "urn:ngm:class:digital-public-infrastructure",
+        "label": "Digital Public Infrastructure"
       },
       {
         "id": "urn:ngm:class:open-source",
         "label": "Open-Source Project"
-      },
-      {
-        "id": "urn:ngm:class:platform-cooperative",
-        "label": "Platform Cooperative"
-      },
-      {
-        "id": "urn:ngm:class:distributed-collaboration",
-        "label": "Distributed Collaboration"
-      },
-      {
-        "id": "urn:ngm:class:open-source-governance",
-        "label": "Open Source Governance"
-      },
-      {
-        "id": "urn:ngm:class:decentralised-social-media",
-        "label": "Decentralised Social Media"
       }
     ],
     "standardizedBy": [
+      {
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
+      },
+      {
+        "id": "urn:ngm:class:dao-governance-standards",
+        "label": "DAO Governance Standards"
+      },
+      {
+        "id": "urn:ngm:class:iso-37001-anti-bribery-management",
+        "label": "ISO 37001 Anti-Bribery Management"
+      },
+      {
+        "id": "urn:ngm:class:w3c-decentralized-governance",
+        "label": "W3C Decentralized Governance"
+      },
       {
         "id": "urn:ngm:class:bluesky-pbc",
         "label": "Bluesky PBC"
@@ -1075,22 +1066,6 @@
       {
         "id": "urn:ngm:class:open-sats",
         "label": "OpenSats"
-      },
-      {
-        "id": "urn:ngm:class:opensats",
-        "label": "OpenSats"
-      },
-      {
-        "id": "urn:ngm:class:protocol-labs",
-        "label": "Protocol Labs"
-      },
-      {
-        "id": "urn:ngm:class:trust-over-ip-foundation",
-        "label": "Trust Over IP Foundation"
-      },
-      {
-        "id": "urn:ngm:class:world-wide-web-consortium",
-        "label": "World Wide Web Consortium"
       }
     ],
     "partOf": [
@@ -1107,24 +1082,24 @@
         "label": "Decentralised Governance"
       },
       {
+        "id": "urn:ngm:class:digital-public-infrastructure",
+        "label": "Digital Public Infrastructure"
+      },
+      {
         "id": "urn:ngm:class:institutional-design",
         "label": "Institutional Design"
       },
       {
+        "id": "urn:ngm:class:platform-cooperative",
+        "label": "Platform Cooperative"
+      },
+      {
+        "id": "urn:ngm:class:virtual-community-platform",
+        "label": "Virtual Community Platform"
+      },
+      {
         "id": "urn:ngm:class:decentralisation",
         "label": "Decentralisation"
-      },
-      {
-        "id": "urn:ngm:class:blockchain-network",
-        "label": "Blockchain Network"
-      },
-      {
-        "id": "urn:ngm:class:network-architecture",
-        "label": "Network Architecture"
-      },
-      {
-        "id": "urn:ngm:class:network-infrastructure",
-        "label": "Network Infrastructure"
       }
     ],
     "relatedTo": [
@@ -1264,8 +1239,8 @@
       "label": "Delegation Registry"
     },
     {
-      "slug": "ecdsa-cryptography",
-      "label": "ECDSA Cryptography"
+      "slug": "ecdsa",
+      "label": "ECDSA"
     },
     {
       "slug": "ecdsa-signature-verification",
@@ -1322,10 +1297,6 @@
     {
       "slug": "esma-mi-ca-implementation-guidelines-2024",
       "label": "ESMA MiCA Implementation Guidelines 2024"
-    },
-    {
-      "slug": "ethereum-name-service",
-      "label": "Ethereum Name Service"
     },
     {
       "slug": "ethereum-rpc-node",
@@ -1392,10 +1363,6 @@
       "label": "IPFS"
     },
     {
-      "slug": "ipfs",
-      "label": "IPFS"
-    },
-    {
       "slug": "ipfs-content-addressing",
       "label": "IPFS Content Addressing"
     },
@@ -1420,8 +1387,8 @@
       "label": "Karma Delegate Scoring"
     },
     {
-      "slug": "keccak-256-hashing",
-      "label": "Keccak-256 Hashing"
+      "slug": "keccak-256",
+      "label": "Keccak-256"
     },
     {
       "slug": "kiayias-and-lazos-2022-so-k-blockchain-governance",
@@ -1494,10 +1461,6 @@
     {
       "slug": "reality-eth",
       "label": "Reality.eth"
-    },
-    {
-      "slug": "reality-eth-oracle",
-      "label": "Reality.eth Oracle"
     },
     {
       "slug": "reality-eth-oracle-documentation",
@@ -1678,5 +1641,172 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://docs.snapshot.box/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://docs.snapshot.box/faq"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://eips.ethereum.org/EIPS/eip-712"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://docs.snapshot.box/user-guides/using-safe-multi-sig"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://docs.snapshot.box/user-guides/spaces/settings"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://docs.snapshot.box/user-guides/voting-strategies"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://docs.snapshot.box/llms-full.txt"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://docs.snapshot.box/user-guides/validation-strategies"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://docs.snapshot.box/proposals/voting-types"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://docs.snapshot.box/user-guides/delegation"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://docs.snapshot.box/user-guides/aliases"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.coindesk.com/tech/2021/11/19/popular-dao-voting-platform-snapshot-labs-raises-4m"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://discuss.octant.app/t/snapshot-the-leading-governance-platform/646"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.starknet.io/blog/first-community-vote-staking/"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.starknet.io/blog/snapshot-x-onchain-voting/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://docs.snapshot.box/snapshot-x/overview"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://docs.snapshot.box/snapshot-x/services/architecture"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://caper.network/wiki/dao-governance/tooling/voting/snapshot/history"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://docs.snapshot.box/snapshot-x/protocol/starknet-specifics"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://docs.snapshot.box/snapshot-x/user-guides/voting-strategies-sx"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://docs.snapshot.box/snapshot-x/user-guides/gasless-voting"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://snapshot.mirror.xyz/yGz91njKbw-sXsnAT6RkoMzPwvuddZritz37h1OWO8o"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://docs.shutter.network/docs/shutter/integrations"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://caper.network/wiki/dao-governance/concepts/voting/private-and-shielded-voting"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://caper.network/wiki/daos/infrastructure/uma"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://manual.gitcoin.co/miscellaneous/osnap"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://docs.uma.xyz/resources/osnap"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://caper.network/wiki/dao-governance/tooling/voting/tally"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://blog.snapshot.box/snapshot-is-now-home-for-governor-daos.md"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://forum.summer.fi/t/governance-platform-migration/778"
+    },
+    {
+      "id": "32",
+      "rel": "reference",
+      "resource": "https://docs.snapshot.box/user-guides/spaces/upgrade"
+    },
+    {
+      "id": "33",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2204.01176"
+    },
+    {
+      "id": "34",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2302.12125"
+    }
+  ]
 }

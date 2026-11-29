@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Information Extraction
 resource: urn:ngm:class:information-extraction
-domain: ai
+domain: artificial-intelligence
 description: "Information Extraction (IE) is the automated process of identifying and structuring specific pieces of information from unstructured or semi-structured natural language text, producing machine-readable records such as typed entities, relational tuples, and event frames. Core subtasks include Named Entity Recognition, relation extraction, event extraction, coreference resolution, and slot filling. "
 maturity: established
 quality: 0.74
@@ -18,7 +18,6 @@ hasPart:
 requires:
   - urn:ngm:class:tokenization
   - urn:ngm:class:part-of-speech-tagging
-  - urn:ngm:class:tokenization
   - urn:ngm:class:dependency-parsing
 enables:
   - urn:ngm:class:knowledge-graph-construction
@@ -31,12 +30,10 @@ bridgesTo:
   - urn:ngm:class:knowledge-graph
   - urn:ngm:class:semantic-web
   - urn:ngm:class:data-integration
-  - urn:ngm:class:semantic-web
 uses:
-  - urn:ngm:class:transformer
+  - urn:ngm:class:transformer-architecture
   - urn:ngm:class:sequence-labelling
   - urn:ngm:class:conditional-random-field
-  - urn:ngm:class:transformer
 partOf:
   - urn:ngm:class:natural-language-processing
 relatedTo:

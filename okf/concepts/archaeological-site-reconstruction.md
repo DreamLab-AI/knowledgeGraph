@@ -17,7 +17,6 @@ requires:
 enables:
   - urn:ngm:class:cultural-heritage-preservation
   - urn:ngm:class:virtual-tourism
-  - urn:ngm:class:cultural-heritage-preservation
   - urn:ngm:class:educational-experiences
 bridgesTo:
   - urn:ngm:class:computer-vision

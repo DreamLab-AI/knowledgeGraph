@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Embodied Minds denotes the theoretical and engineering position that genuine cognition, intelligence and meaning-making cannot be reduced to disembodied symbol manipulation or text-token prediction but instead arises from the dynamic, sensorimotor coupling of a physical body with a structured env...",
+  "definition": "Embodied minds is the thesis, shared by cognitive science, philosophy of mind and robotics, that cognition is constituted by the ongoing coupling of a body, its controller and a structured environment, rather than by disembodied symbol manipulation. It underpins the 4E programme (embodied, embedded, enacted, extended) and, in engineering, the design of robots and simulated agents whose morphology, sensing and action are treated as part of the learning system.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-research-area",
@@ -78,16 +78,12 @@
       {
         "id": "urn:ngm:class:morphological-computation",
         "label": "Morphological Computation"
-      },
-      {
-        "id": "urn:ngm:class:vision-language-action-models",
-        "label": "Vision-Language-Action Model"
       }
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:actuators",
-        "label": "Actuators"
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
       },
       {
         "id": "urn:ngm:class:environment",
@@ -106,12 +102,12 @@
         "label": "Physical Body"
       },
       {
-        "id": "urn:ngm:class:sensors",
-        "label": "Sensors"
-      },
-      {
         "id": "urn:ngm:class:sensorimotor-coupling",
         "label": "Sensorimotor Coupling"
+      },
+      {
+        "id": "urn:ngm:class:real-time-control-loop",
+        "label": "Real-Time Control Loop"
       }
     ],
     "enables": [
@@ -142,6 +138,14 @@
       {
         "id": "urn:ngm:class:social-cognition",
         "label": "Social Cognition"
+      },
+      {
+        "id": "urn:ngm:class:dexterous-manipulation",
+        "label": "Dexterous Manipulation"
+      },
+      {
+        "id": "urn:ngm:class:symbol-grounding",
+        "label": "Symbol Grounding"
       }
     ],
     "dependsOn": [
@@ -158,8 +162,8 @@
         "label": "Cybernetics"
       },
       {
-        "id": "urn:ngm:class:dynamical-systems-theory",
-        "label": "Dynamical Systems Theory"
+        "id": "urn:ngm:class:dynamical-systems",
+        "label": "Dynamical Systems"
       },
       {
         "id": "urn:ngm:class:bayesian-brain-hypothesis",
@@ -206,7 +210,7 @@
         "label": "Disembodied LLM"
       },
       {
-        "id": "urn:ngm:class:gofai",
+        "id": "urn:ngm:class:symbolic-ai",
         "label": "GOFAI"
       },
       {
@@ -308,10 +312,6 @@
       {
         "id": "urn:ngm:class:urdf",
         "label": "URDF"
-      },
-      {
-        "id": "urn:ngm:class:nvidia-corporation-isaac-sim",
-        "label": "Isaac Lab"
       }
     ],
     "partOf": [],
@@ -329,8 +329,8 @@
         "label": "Foundation Models for Robotics"
       },
       {
-        "id": "urn:ngm:class:world-models",
-        "label": "World Models"
+        "id": "urn:ngm:class:world-model",
+        "label": "World Model"
       },
       {
         "id": "urn:ngm:class:neuromorphic-computing",
@@ -339,10 +339,6 @@
       {
         "id": "urn:ngm:class:soft-robotics",
         "label": "Soft Robotics"
-      },
-      {
-        "id": "urn:ngm:class:foundation-model",
-        "label": "Foundation Models for Robotics"
       },
       {
         "id": "urn:ngm:class:phenomenology-of-perception",
@@ -357,9 +353,19 @@
       "slug": "automation"
     },
     {
+      "id": "urn:ngm:class:embodied-cognition",
+      "label": "Embodied Cognition",
+      "slug": "embodied-cognition"
+    },
+    {
       "id": "urn:ngm:class:interdisciplinary-science",
       "label": "Interdisciplinary Science",
       "slug": "interdisciplinary-science"
+    },
+    {
+      "id": "urn:ngm:class:human-computer-interaction",
+      "label": "Human Computer Interaction",
+      "slug": "human-computer-interaction"
     },
     {
       "id": "urn:ngm:class:software-engineering",
@@ -548,6 +554,14 @@
         "label": "Human in the Loop"
       },
       {
+        "id": "urn:ngm:class:artificial-intelligence",
+        "label": "Artificial Intelligence"
+      },
+      {
+        "id": "urn:ngm:class:autonomous-agent",
+        "label": "Autonomous Agent"
+      },
+      {
         "id": "urn:ngm:class:hardware-engineering",
         "label": "Hardware Engineering"
       },
@@ -578,8 +592,8 @@
         "label": "Information Processing"
       },
       {
-        "id": "urn:ngm:class:knowledge-graphs",
-        "label": "Knowledge Graphs"
+        "id": "urn:ngm:class:knowledge-graph",
+        "label": "Knowledge Graph"
       },
       {
         "id": "urn:ngm:class:large-language-model",
@@ -592,8 +606,8 @@
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:brain-computer-interface",
-        "label": "Brain Computer Interface"
+        "id": "urn:ngm:class:brain-computer-interfaces",
+        "label": "Brain Computer Interfaces"
       },
       {
         "id": "urn:ngm:class:computational-modelling",
@@ -684,8 +698,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -747,7 +761,7 @@
       "label": "Active Inference"
     },
     {
-      "slug": "actuators",
+      "slug": "actuator",
       "label": "Actuators"
     },
     {
@@ -835,10 +849,6 @@
       "label": "Cognitive Science"
     },
     {
-      "slug": "cognitive-science",
-      "label": "CognitiveScienceDomain"
-    },
-    {
       "slug": "common-sense-reasoning",
       "label": "Common Sense Reasoning"
     },
@@ -879,8 +889,8 @@
       "label": "Dreyfus 1972 What Computers Cant Do"
     },
     {
-      "slug": "dynamical-systems-theory",
-      "label": "Dynamical Systems Theory"
+      "slug": "dynamical-systems",
+      "label": "Dynamical Systems"
     },
     {
       "slug": "ecological-psychology",
@@ -1051,7 +1061,7 @@
       "label": "Sensorimotor Loop"
     },
     {
-      "slug": "sensors",
+      "slug": "sensor",
       "label": "Sensors"
     },
     {
@@ -1155,10 +1165,6 @@
       "label": "Robotics"
     },
     {
-      "slug": "robotics",
-      "label": "RoboticsDomain"
-    },
-    {
       "slug": "soft-robotics",
       "label": "Soft Robotics"
     },
@@ -1179,11 +1185,122 @@
     {
       "slug": "singularity",
       "label": "Singularity"
+    },
+    {
+      "slug": "situated-cognition",
+      "label": "Situated Cognition"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1093/analys/58.1.7"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/0167-2789(90)90087-6"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/JRA.1986.1087032"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/0004-3702(91)90053-M"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1038/4580"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1038/nrn2787"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/2020.acl-main.463/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41586-025-08744-2"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://deepmind.google/blog/genie-3-a-new-frontier-for-world-models/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2303.04137"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2307.15818"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2310.08864"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2410.24164"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.insidedeeptech.com/physical-intelligence-pi0-robot-foundation-model-full-guide/"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://research.nvidia.com/labs/gear/gr00t-n1_6/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Releases-New-Physical-AI-Models-as-Global-Partners-Unveil-Next-Generation-Robots/"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://deepmind.google/blog/gemini-robotics-15-brings-ai-agents-into-the-physical-world/"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://physicalailab.io/en/humanoid-robots-factories-warehouses-deployments-2026/"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/news/driving-innovation-38000-jobs-on-the-horizon-as-pilots-of-self-driving-vehicles-fast-tracked"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.uber.com/us/en/newsroom/wayve-on-uber/"
+    },
+    {
+      "id": "21",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2023/1230/2026-07-27/eng"
+    }
+  ]
 }

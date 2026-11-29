@@ -70,8 +70,8 @@
         "label": "rb 0053 force control"
       },
       {
-        "id": "urn:ngm:class:rb-0056-impedance-control",
-        "label": "rb 0056 impedance control"
+        "id": "urn:ngm:class:impedance-control",
+        "label": "Impedance Control"
       },
       {
         "id": "urn:ngm:class:compliance-control",
@@ -98,11 +98,6 @@
       "id": "urn:ngm:class:automation",
       "label": "Automation",
       "slug": "automation"
-    },
-    {
-      "id": "urn:ngm:class:roboticsdomain",
-      "label": "RoboticsDomain",
-      "slug": "roboticsdomain"
     },
     {
       "id": "urn:ngm:class:software-engineering",
@@ -189,24 +184,24 @@
         "label": "Safety Metrics"
       },
       {
-        "id": "urn:ngm:class:safetymetrics",
-        "label": "SafetyMetrics"
-      },
-      {
         "id": "urn:ngm:class:shared-workspace",
         "label": "Shared Workspace"
       },
       {
-        "id": "urn:ngm:class:sharedworkspace",
-        "label": "SharedWorkspace"
+        "id": "urn:ngm:class:user-experience",
+        "label": "User Experience"
       },
       {
-        "id": "urn:ngm:class:actuators",
-        "label": "Actuators"
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
       },
       {
         "id": "urn:ngm:class:kinematics",
         "label": "Kinematics"
+      },
+      {
+        "id": "urn:ngm:class:sensor",
+        "label": "Sensor"
       }
     ],
     "enables": [
@@ -219,12 +214,12 @@
         "label": "Collaborative Robot"
       },
       {
-        "id": "urn:ngm:class:safety-metrics",
-        "label": "Safety Metrics"
+        "id": "urn:ngm:class:robot-control",
+        "label": "Robot Control"
       },
       {
-        "id": "urn:ngm:class:safetymetrics",
-        "label": "SafetyMetrics"
+        "id": "urn:ngm:class:safety-metrics",
+        "label": "Safety Metrics"
       },
       {
         "id": "urn:ngm:class:autonomous-manufacturing",
@@ -285,6 +280,10 @@
         "label": "Augmented Reality"
       },
       {
+        "id": "urn:ngm:class:conversational-ai",
+        "label": "Conversational AI"
+      },
+      {
         "id": "urn:ngm:class:human-computer-interaction",
         "label": "Human Computer Interaction"
       },
@@ -305,12 +304,8 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
-      },
-      {
-        "id": "urn:ngm:class:agents",
-        "label": "Intelligent Agents"
       }
     ],
     "uses": [
@@ -407,8 +402,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -421,10 +416,6 @@
       {
         "id": "urn:ngm:class:control-theory",
         "label": "Control Theory"
-      },
-      {
-        "id": "urn:ngm:class:impedance-control",
-        "label": "Impedance Control"
       },
       {
         "id": "urn:ngm:class:kinematics",
@@ -449,6 +440,10 @@
       {
         "id": "urn:ngm:class:robo-actuation-and-control",
         "label": "Actuation and Control"
+      },
+      {
+        "id": "urn:ngm:class:robo-perception",
+        "label": "Perception and Sensing"
       }
     ]
   },

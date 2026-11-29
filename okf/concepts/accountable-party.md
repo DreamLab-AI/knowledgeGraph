@@ -4,7 +4,7 @@ type: Class
 title: Accountable Party
 resource: urn:ngm:class:accountable-party
 domain: artificial-intelligence
-description: An Accountable Party is an individual, organisation, or role that bears defined responsibility for specific aspects of an AI system's development, deployment, operation, or outcomes, with corresponding obligations to ensure compliance with governance principles, regulatory requirements, and ethical standards. Accountability addresses the foundational question of who bears responsibility when AI sy
+description: An accountable party is the person, organisation or role that bears defined responsibility for a stage of an AI system's development, deployment, operation or outcomes, and that must answer for it to regulators, affected people or its own governance structures. The concept turns abstract principles into named obligations. It requires authority, resources, monitoring and enforceable consequences, s
 maturity: established
 quality: 0
 is-a:
@@ -30,9 +30,9 @@ relatedTo:
   - urn:ngm:class:audit-trail
   - urn:ngm:class:ai-regulation
   - urn:ngm:class:compliance-control
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:21:15Z"}
 ---
 
 # Accountable Party
 
-An Accountable Party is an individual, organisation, or role that bears defined responsibility for specific aspects of an AI system's development, deployment, operation, or outcomes, with corresponding obligations to ensure compliance with governance principles, regulatory requirements, and ethical standards. Accountability addresses the foundational question of who bears responsibility when AI systems cause harm or produce unfair outcomes, requiring that identifiable parties possess the authority, resources, and monitoring capacity commensurate with their obligations. Accountable parties span the AI value chain—from data providers and model developers to deploying organisations, system operators, and governance bodies—each with lifecycle-specific duties enforced through formal reporting structures and consequence mechanisms.
+An accountable party is the person, organisation or role that bears defined responsibility for a stage of an AI system's development, deployment, operation or outcomes, and that must answer for it to regulators, affected people or its own governance structures. The concept turns abstract principles into named obligations. It requires authority, resources, monitoring and enforceable consequences, so that responsibility does not dissolve across a long chain of contributors.

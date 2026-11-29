@@ -4,13 +4,13 @@ type: Class
 title: Education and AI
 resource: urn:ngm:class:education-and-ai
 domain: artificial-intelligence
-description: Education and AI (Artificial Intelligence in Education, AIED) denotes the deployment of machine-learning systems—intelligent tutoring systems (ITS) such as Carnegie Learning Mathia at 600K+ US students across + districts, ALEKS at 25M+ cumulative users Knewton (acquired Wiley 2019 for ~after rais...
+description: Education and AI is the application of artificial intelligence, notably machine learning and generative language models, to teaching, learning, assessment and educational administration, covering adaptive and intelligent tutoring systems, automated feedback and grading, and the teaching of AI literacy. Policy guidance such as UNESCO's 2023 guidance on generative AI in education and research frames
 maturity: established
 quality: 0.52
 is-a:
   - urn:ngm:class:ai-application
   - urn:ngm:class:applied-ai
-  - urn:ngm:class:educational-technology
+  - urn:ngm:class:education-technology
   - urn:ngm:class:human-centred-ai
   - urn:ngm:class:conversational-ai-applications
 hasPart:
@@ -37,7 +37,6 @@ enables:
   - urn:ngm:class:scalable-tutoring
   - urn:ngm:class:formative-feedback
   - urn:ngm:class:teacher-time-recovery
-  - urn:ngm:class:accessibility
   - urn:ngm:class:differentiated-instruction
 dependsOn:
   - urn:ngm:class:generative-ai
@@ -59,6 +58,8 @@ contrastsWith:
   - urn:ngm:class:moocs-without-ai
   - urn:ngm:class:e-learning-lms
   - urn:ngm:class:behaviourist-drill-and-practice
+bridgesTo:
+  - urn:ngm:class:data-privacy
 uses:
   - urn:ngm:class:claude
   - urn:ngm:class:gemini-multimodal-language-model
@@ -85,7 +86,6 @@ standardizedBy:
   - urn:ngm:class:oecd-ai-literacy-framework
   - urn:ngm:class:ofqual-ai-guidance
   - urn:ngm:class:ib-ai-policy
-  - urn:ngm:class:eu-ai-act-annex-iii
   - urn:ngm:class:dfe-generative-ai-guidance
 relatedTo:
   - urn:ngm:class:ai-literacy
@@ -95,9 +95,10 @@ relatedTo:
   - urn:ngm:class:generative-ai
   - urn:ngm:class:assessment-integrity
   - urn:ngm:class:datafication
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:ai-safety
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Education and AI
 
-Education and AI (Artificial Intelligence in Education, AIED) denotes the deployment of machine-learning systems—intelligent tutoring systems (ITS) such as Carnegie Learning Mathia at 600K+ US students across + districts, ALEKS at 25M+ cumulative users Knewton (acquired Wiley 2019 for ~after rais...
+Education and AI is the application of artificial intelligence, notably machine learning and generative language models, to teaching, learning, assessment and educational administration, covering adaptive and intelligent tutoring systems, automated feedback and grading, and the teaching of AI literacy. Policy guidance such as UNESCO's 2023 guidance on generative AI in education and research frames its use around a human-centred approach: protecting learners' data privacy, setting an age limit for independent use of generative AI, and validating tools ethically and pedagogically before institutions adopt them.

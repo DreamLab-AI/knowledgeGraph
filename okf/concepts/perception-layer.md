@@ -9,7 +9,6 @@ maturity: emerging
 quality: 0.6
 is-a:
   - urn:ngm:class:robo-perception
-  - urn:ngm:class:owl-thing
 requires:
   - urn:ngm:class:sensor-fusion-layer
 enables:

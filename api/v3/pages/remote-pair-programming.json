@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Remote Pair Programming is a synchronous collaborative software-development practice in which two developers\u2014one acting as driver (typing) and one as navigator (reviewing, guiding, strategising)\u2014share a single logical programming environment across geographically separated workstations, communica...",
+  "definition": "Remote pair programming is a software-development practice in which two programmers work on the same code at the same time from different locations. One writes (the driver) while the other reviews, questions and plans (the navigator), and they swap roles regularly. It is the distributed form of the pairing practice popularised by Extreme Programming and relies on shared editors, screen sharing and live audio to recreate sitting at one machine.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:dc-workspace-tools",
@@ -86,7 +86,7 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:real-time-collaborative-editing",
+        "id": "urn:ngm:class:collaborative-editing",
         "label": "Real-time Collaborative Editor"
       },
       {
@@ -96,10 +96,6 @@
       {
         "id": "urn:ngm:class:video-conferencing",
         "label": "Video Conferencing"
-      },
-      {
-        "id": "urn:ngm:class:real-time-collaborative-editing",
-        "label": "Real-time Collaborative Editor"
       },
       {
         "id": "urn:ngm:class:stable-network-connection",
@@ -270,10 +266,6 @@
         "label": "Extreme Programming Explained (Beck 1999)"
       },
       {
-        "id": "urn:ngm:class:extreme-programming",
-        "label": "Extreme Programming Explained (Beck 1999)"
-      },
-      {
         "id": "urn:ngm:class:agile-manifesto-2001",
         "label": "Agile Manifesto (2001)"
       },
@@ -324,16 +316,6 @@
       "id": "urn:ngm:class:software-engineering",
       "label": "Software Engineering",
       "slug": "software-engineering"
-    },
-    {
-      "id": "urn:ngm:class:software-engineering-domain",
-      "label": "Software Engineering Domain",
-      "slug": "software-engineering-domain"
-    },
-    {
-      "id": "urn:ngm:class:tc-0001-telecollaboration-domain",
-      "label": "TC-0001-telecollaboration-domain",
-      "slug": "tc-0001-telecollaboration-domain"
     },
     {
       "id": "urn:ngm:class:telecollaboration",
@@ -425,10 +407,6 @@
         "label": "Version Control"
       },
       {
-        "id": "urn:ngm:class:communication-protocols",
-        "label": "TC-0040-Communication-Protocols"
-      },
-      {
         "id": "urn:ngm:class:identity-and-access-management",
         "label": "Identity and Access Management"
       },
@@ -443,6 +421,10 @@
       {
         "id": "urn:ngm:class:code-review",
         "label": "Code Review"
+      },
+      {
+        "id": "urn:ngm:class:communication-infrastructure",
+        "label": "Communication Infrastructure"
       }
     ],
     "enables": [
@@ -517,8 +499,8 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:mlops",
@@ -571,7 +553,7 @@
         "label": "User Story"
       },
       {
-        "id": "urn:ngm:class:conflict-free-replicated-data-type",
+        "id": "urn:ngm:class:crdt",
         "label": "Conflict-Free Replicated Data Type"
       },
       {
@@ -678,10 +660,6 @@
     {
       "slug": "agile-manifesto-2001",
       "label": "Agile Manifesto (2001)"
-    },
-    {
-      "slug": "agile-manifesto-2001",
-      "label": "Agile Manifesto 2001"
     },
     {
       "slug": "agile-methodology-domain",
@@ -864,10 +842,6 @@
       "label": "Mob.sh"
     },
     {
-      "slug": "mob-sh",
-      "label": "mob.sh"
-    },
-    {
       "slug": "navigator-role",
       "label": "Navigator Role"
     },
@@ -1028,8 +1002,8 @@
       "label": "Zuill & Hulse 2014 Mob Programming"
     },
     {
-      "slug": "access-control-system",
-      "label": "Access Control System"
+      "slug": "access-control",
+      "label": "Access Control"
     },
     {
       "slug": "communication-protocol",
@@ -1070,5 +1044,62 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/52.854064"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/j.infsof.2009.02.001"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/62266.62278"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://inria.hal.science/inria-00555588"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://learn.microsoft.com/en-us/visualstudio/liveshare/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://zed.dev/docs/collaboration/channels"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://tuple.app/pricing"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://blog.jetbrains.com/platform/2026/03/sunsetting-code-with-me/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2302.06590"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2507.09089"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://mob.sh/"
+    }
+  ]
 }

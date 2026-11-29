@@ -4,7 +4,7 @@ type: Class
 title: Photogrammetry
 resource: urn:ngm:class:photogrammetry
 domain: spatial-computing
-description: A computational technique for reconstructing 3D geometry from overlapping photographic images through mathematical analysis of correspondences, camera poses, and geometric transformations to extract spatial information from 2D image data.
+description: Photogrammetry is the science and technology of obtaining reliable metric information about physical objects and environments from overlapping photographs, by recovering camera positions and triangulating matched image features into three-dimensional coordinates. Its products include sparse and dense point clouds, textured meshes, orthomosaics and elevation models used in surveying, mapping, herit
 maturity: established
 quality: 0.35
 is-a:
@@ -32,14 +32,24 @@ dependsOn:
   - urn:ngm:class:computer-vision-algorithms
   - urn:ngm:class:structure-from-motion
   - urn:ngm:class:multi-view-geometry
-  - urn:ngm:class:camera-models
+  - urn:ngm:class:camera-model
+bridgesTo:
+  - urn:ngm:class:lidar
+  - urn:ngm:class:geodesy
+uses:
+  - urn:ngm:class:bundle-adjustment
+  - urn:ngm:class:multi-view-stereo
+  - urn:ngm:class:epipolar-geometry
+  - urn:ngm:class:ground-control-point
 partOf:
   - urn:ngm:class:3-d-reconstruction
   - urn:ngm:class:reality-capture-workflow
-  - urn:ngm:class:3-d-reconstruction
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+relatedTo:
+  - urn:ngm:class:neural-radiance-field
+  - urn:ngm:class:3-d-gaussian-splatting
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T15:20:00Z"}
 ---
 
 # Photogrammetry
 
-A computational technique for reconstructing 3D geometry from overlapping photographic images through mathematical analysis of correspondences, camera poses, and geometric transformations to extract spatial information from 2D image data.
+Photogrammetry is the science and technology of obtaining reliable metric information about physical objects and environments from overlapping photographs, by recovering camera positions and triangulating matched image features into three-dimensional coordinates. Its products include sparse and dense point clouds, textured meshes, orthomosaics and elevation models used in surveying, mapping, heritage recording and engineering.

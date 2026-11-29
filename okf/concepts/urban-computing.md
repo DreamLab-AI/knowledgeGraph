@@ -17,7 +17,6 @@ enables:
 dependsOn:
   - urn:ngm:class:sensor-networks
   - urn:ngm:class:edge-computing
-  - urn:ngm:class:sensor-networks
 implements:
   - urn:ngm:class:data-pipeline
 bridgesTo:
@@ -32,7 +31,6 @@ supports:
 partOf:
   - urn:ngm:class:ubiquitous-computing
 relatedTo:
-  - urn:ngm:class:smart-cities
   - urn:ngm:class:smart-city
   - urn:ngm:class:pervasive-computing
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}

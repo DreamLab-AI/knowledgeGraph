@@ -22,9 +22,7 @@ enables:
   - urn:ngm:class:digital-asset-management
   - urn:ngm:class:etsi-domain-data-management-cultural-heritage
   - urn:ngm:class:long-term-access
-  - urn:ngm:class:etsi-domain-data-management-cultural-heritage
 contrastsWith:
-  - urn:ngm:class:backup-and-recovery
   - urn:ngm:class:backup-and-recovery
   - urn:ngm:class:data-archiving
 bridgesTo:
@@ -36,18 +34,14 @@ uses:
   - urn:ngm:class:distributed-storage
   - urn:ngm:class:cryptographic-hash
   - urn:ngm:class:content-addressed-storage
-  - urn:ngm:class:content-addressed-storage
 standardizedBy:
   - urn:ngm:class:reference-model
   - urn:ngm:class:metadata-standard
   - urn:ngm:class:iso-14721
-  - urn:ngm:class:reference-model
-  - urn:ngm:class:metadata-standard
 relatedTo:
   - urn:ngm:class:archival-standards
   - urn:ngm:class:lifecycle-management
   - urn:ngm:class:digital-rights-management
-  - urn:ngm:class:lifecycle-management
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

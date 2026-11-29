@@ -9,7 +9,7 @@ maturity: established
 quality: 0
 is-a:
   - urn:ngm:class:bc-protocol-and-consensus
-  - urn:ngm:class:practical-byzantine-fault-tolerance
+  - urn:ngm:class:pbft
 hasPart:
   - urn:ngm:class:consensus-mechanism
 requires:

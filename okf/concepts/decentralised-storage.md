@@ -8,7 +8,7 @@ description: A distributed storage infrastructure that distributes data across p
 maturity: established
 quality: 0.72
 is-a:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:data-management
 hasPart:
   - urn:ngm:class:content-addressing
@@ -51,7 +51,7 @@ uses:
   - urn:ngm:class:token
 supports:
   - urn:ngm:class:decentralised-application
-  - urn:ngm:class:non-fungible-token
+  - urn:ngm:class:nft
 partOf:
   - urn:ngm:class:web-3-infrastructure
   - urn:ngm:class:peer-to-peer-network

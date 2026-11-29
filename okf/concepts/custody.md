@@ -23,7 +23,7 @@ enables:
   - urn:ngm:class:transaction-signing
   - urn:ngm:class:regulatory-compliance
 dependsOn:
-  - urn:ngm:class:cryptographic-key-pair
+  - urn:ngm:class:key-pair
   - urn:ngm:class:access-control
 contrastsWith:
   - urn:ngm:class:non-custodial-wallet

@@ -64,10 +64,6 @@
       {
         "id": "urn:ngm:class:texture-mapping",
         "label": "Texture Mapping"
-      },
-      {
-        "id": "urn:ngm:class:character-rigging",
-        "label": "Rigging Systems"
       }
     ],
     "enables": [
@@ -90,10 +86,6 @@
       {
         "id": "urn:ngm:class:real-time-rendering",
         "label": "Real-Time Rendering"
-      },
-      {
-        "id": "urn:ngm:class:character-animation",
-        "label": "3D Character Animation"
       }
     ],
     "dependsOn": [],
@@ -286,8 +278,8 @@
         "label": "Cloud Computing"
       },
       {
-        "id": "urn:ngm:class:graphics-processing-unit",
-        "label": "Graphics Processing Unit"
+        "id": "urn:ngm:class:gpu",
+        "label": "GPU"
       }
     ],
     "contrastsWith": [
@@ -306,8 +298,8 @@
         "label": "Distributed Storage"
       },
       {
-        "id": "urn:ngm:class:non-fungible-token",
-        "label": "Non-Fungible Token"
+        "id": "urn:ngm:class:nft",
+        "label": "NFT"
       },
       {
         "id": "urn:ngm:class:3-d-reconstruction",
@@ -344,8 +336,8 @@
         "label": "Generative AI"
       },
       {
-        "id": "urn:ngm:class:rendering-technology",
-        "label": "Rendering Technology"
+        "id": "urn:ngm:class:rendering",
+        "label": "Rendering"
       },
       {
         "id": "urn:ngm:class:eye-tracking",
@@ -424,12 +416,12 @@
         "label": "Digital Content Layer"
       },
       {
-        "id": "urn:ngm:class:open-usd",
-        "label": "OpenUSD"
-      },
-      {
         "id": "urn:ngm:class:real-time-rendering",
         "label": "Real-Time Rendering"
+      },
+      {
+        "id": "urn:ngm:class:universal-scene-description",
+        "label": "OpenUSD"
       },
       {
         "id": "urn:ngm:class:positioning-navigation-and-timing",

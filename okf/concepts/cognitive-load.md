@@ -10,12 +10,12 @@ quality: 0.62
 is-a:
   - urn:ngm:class:user-experience
 requires:
-  - urn:ngm:class:attention
+  - urn:ngm:class:attention-mechanism
 enables:
   - urn:ngm:class:user-research
 dependsOn:
   - urn:ngm:class:working-memory
-  - urn:ngm:class:attention
+  - urn:ngm:class:attention-mechanism
 contrastsWith:
   - urn:ngm:class:affordance
 bridgesTo:

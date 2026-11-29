@@ -4,18 +4,18 @@
   "slug": "inference-engine",
   "public": true,
   "classIri": "urn:ngm:class:inference-engine",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "An Inference Engine is a specialised software runtime optimised for executing trained machine learning models in production environments, transforming input data into predictions, classifications, embeddings, or generated content with primary objectives of minimising latency, maximising throughput, and efficiently utilising hardware accelerators such as GPUs, TPUs, and NPUs. Inference engines apply techniques including operator fusion, kernel auto-tuning, mixed-precision quantisation, and memory layout optimisation to close the performance gap between a training-time model representation and optimal hardware utilisation. They typically accept models in portable interchange formats such as ONNX or TensorRT engine plans, decoupling model architecture from the serving runtime, and are deployed within MLOps pipelines to serve AI applications at production scale. Modern inference engines address both traditional deep learning models (CNNs, transformers for classification and detection) and large language model serving, where techniques such as continuous batching, paged KV-cache management, and speculative decoding are critical to economic viability.",
+  "definition": "An inference engine is the component of a system that applies a trained or declared body of knowledge to new inputs to produce conclusions or outputs. In classical artificial intelligence it is the rule-applying half of an expert system, deducing new facts from a knowledge base. In modern machine learning it is a runtime that executes a trained model efficiently on target hardware, optimising latency and throughput.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:inference",
@@ -66,10 +66,6 @@
       {
         "id": "urn:ngm:class:ai-deployment",
         "label": "AI Deployment"
-      },
-      {
-        "id": "urn:ngm:class:model-serving",
-        "label": "Large Language Model Serving"
       }
     ],
     "dependsOn": [
@@ -176,39 +172,59 @@
   "inheritedRelations": {
     "hasPart": [
       {
+        "id": "urn:ngm:class:batch-inference",
+        "label": "Batch Inference"
+      },
+      {
+        "id": "urn:ngm:class:continuous-batching",
+        "label": "Continuous Batching"
+      },
+      {
+        "id": "urn:ngm:class:flash-attention",
+        "label": "Flash Attention"
+      },
+      {
         "id": "urn:ngm:class:forward-pass",
         "label": "Forward Pass"
+      },
+      {
+        "id": "urn:ngm:class:kv-cache",
+        "label": "KV Cache"
       },
       {
         "id": "urn:ngm:class:post-processing",
         "label": "Post Processing"
       },
       {
-        "id": "urn:ngm:class:token-generation",
-        "label": "Token Generation"
+        "id": "urn:ngm:class:prefix-caching",
+        "label": "Prefix Caching"
       },
       {
-        "id": "urn:ngm:class:computer-vision",
-        "label": "Computer Vision"
-      },
-      {
-        "id": "urn:ngm:class:deep-learning",
-        "label": "Deep Learning"
-      },
-      {
-        "id": "urn:ngm:class:federated-learning",
-        "label": "Federated Learning"
-      },
-      {
-        "id": "urn:ngm:class:generative-ai",
-        "label": "Generative AI"
-      },
-      {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
+        "id": "urn:ngm:class:speculative-decoding",
+        "label": "Speculative Decoding"
       }
     ],
     "requires": [
+      {
+        "id": "urn:ngm:class:gpu-acceleration",
+        "label": "GPU Acceleration"
+      },
+      {
+        "id": "urn:ngm:class:hardware-accelerator",
+        "label": "Hardware Accelerator"
+      },
+      {
+        "id": "urn:ngm:class:inference-runtime",
+        "label": "Inference Runtime"
+      },
+      {
+        "id": "urn:ngm:class:model-training",
+        "label": "Model Training"
+      },
+      {
+        "id": "urn:ngm:class:model-weights",
+        "label": "Model Weights"
+      },
       {
         "id": "urn:ngm:class:computational-infrastructure",
         "label": "Computational Infrastructure"
@@ -224,28 +240,32 @@
     ],
     "enables": [
       {
+        "id": "urn:ngm:class:autonomous-agent",
+        "label": "Autonomous Agents"
+      },
+      {
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
+      },
+      {
         "id": "urn:ngm:class:edge-ai",
         "label": "Edge AI"
       },
       {
-        "id": "urn:ngm:class:real-time-ai",
-        "label": "Real-Time AI"
+        "id": "urn:ngm:class:edge-inference",
+        "label": "Edge Inference"
       },
       {
-        "id": "urn:ngm:class:autonomous-system",
-        "label": "Autonomous System"
+        "id": "urn:ngm:class:generative-ai",
+        "label": "Generative AI"
       },
       {
-        "id": "urn:ngm:class:decision-support",
-        "label": "Decision Support"
+        "id": "urn:ngm:class:natural-language-processing",
+        "label": "Natural Language Processing"
       },
       {
-        "id": "urn:ngm:class:intelligent-automation",
-        "label": "Intelligent Automation"
-      },
-      {
-        "id": "urn:ngm:class:personalisation",
-        "label": "Personalisation"
+        "id": "urn:ngm:class:on-device-ai",
+        "label": "On-Device AI"
       },
       {
         "id": "urn:ngm:class:predictive-analytics",
@@ -256,6 +276,14 @@
       {
         "id": "urn:ngm:class:compute-resources",
         "label": "Compute Resource"
+      },
+      {
+        "id": "urn:ngm:class:deep-learning",
+        "label": "Deep Learning"
+      },
+      {
+        "id": "urn:ngm:class:model-deployment",
+        "label": "Model Deployment"
       },
       {
         "id": "urn:ngm:class:model-training",
@@ -270,17 +298,35 @@
         "label": "Trained Model"
       }
     ],
+    "implements": [
+      {
+        "id": "urn:ngm:class:distributed-inference",
+        "label": "Distributed Inference"
+      },
+      {
+        "id": "urn:ngm:class:model-serving",
+        "label": "Model Serving"
+      }
+    ],
     "contrastsWith": [
       {
         "id": "urn:ngm:class:fine-tuning",
         "label": "Fine-Tuning"
       },
       {
-        "id": "urn:ngm:class:training",
-        "label": "Training"
+        "id": "urn:ngm:class:model-training",
+        "label": "Model Training"
       }
     ],
     "bridgesTo": [
+      {
+        "id": "urn:ngm:class:cloud-computing",
+        "label": "Cloud Computing"
+      },
+      {
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
+      },
       {
         "id": "urn:ngm:class:edge-computing",
         "label": "Edge Computing"
@@ -308,6 +354,22 @@
     ],
     "uses": [
       {
+        "id": "urn:ngm:class:ai-model",
+        "label": "AI Model"
+      },
+      {
+        "id": "urn:ngm:class:ai-model-architecture",
+        "label": "AI Model Architecture"
+      },
+      {
+        "id": "urn:ngm:class:flash-attention",
+        "label": "Flash Attention"
+      },
+      {
+        "id": "urn:ngm:class:gpu-acceleration",
+        "label": "GPU Acceleration"
+      },
+      {
         "id": "urn:ngm:class:hardware-acceleration",
         "label": "Hardware Acceleration"
       },
@@ -316,18 +378,30 @@
         "label": "Inference Hardware"
       },
       {
-        "id": "urn:ngm:class:quantisation",
-        "label": "Quantization"
+        "id": "urn:ngm:class:mixture-of-experts",
+        "label": "Mixture-of-Experts"
       },
       {
-        "id": "urn:ngm:class:runtime-environment",
-        "label": "Runtime Engine"
+        "id": "urn:ngm:class:neural-network",
+        "label": "Neural Network"
       }
     ],
     "supports": [
       {
+        "id": "urn:ngm:class:ai-governance",
+        "label": "AI Governance"
+      },
+      {
+        "id": "urn:ngm:class:model-monitoring",
+        "label": "Model Monitoring"
+      },
+      {
         "id": "urn:ngm:class:model-serving",
         "label": "Model Serving"
+      },
+      {
+        "id": "urn:ngm:class:retrieval-augmented-generation",
+        "label": "Retrieval-Augmented Generation"
       }
     ],
     "standardizedBy": [
@@ -338,32 +412,36 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:onnx",
-        "label": "ONNX"
+        "id": "urn:ngm:class:batch-processing",
+        "label": "Batch Processing"
       },
       {
-        "id": "urn:ngm:class:ai-application",
-        "label": "AI Application"
+        "id": "urn:ngm:class:chain-of-thought",
+        "label": "Chain-of-Thought"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
+        "id": "urn:ngm:class:deep-learning",
+        "label": "Deep Learning"
       },
       {
-        "id": "urn:ngm:class:neural-network",
-        "label": "Neural Network"
+        "id": "urn:ngm:class:edge-computing",
+        "label": "Edge Computing"
       },
       {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
+        "id": "urn:ngm:class:inference-compute",
+        "label": "Inference Compute"
       },
       {
-        "id": "urn:ngm:class:ai-technique",
-        "label": "AI Technique"
+        "id": "urn:ngm:class:inference-hardware",
+        "label": "Inference Hardware"
       },
       {
-        "id": "urn:ngm:class:responsible-ai",
-        "label": "Responsible AI"
+        "id": "urn:ngm:class:inference-optimisation",
+        "label": "Inference Optimisation"
+      },
+      {
+        "id": "urn:ngm:class:knowledge-distillation",
+        "label": "Knowledge Distillation"
       }
     ]
   },
@@ -378,8 +456,8 @@
       "label": "Backward Chaining"
     },
     {
-      "slug": "chatbots",
-      "label": "Chatbots"
+      "slug": "chatbot",
+      "label": "Chatbot"
     },
     {
       "slug": "classification-rules",
@@ -414,12 +492,20 @@
       "label": "Forward Chaining"
     },
     {
+      "slug": "inference-orchestration-system",
+      "label": "Inference Orchestration System"
+    },
+    {
       "slug": "knowledge-graph",
       "label": "Knowledge Graph"
     },
     {
       "slug": "model-deployment",
       "label": "Model Deployment"
+    },
+    {
+      "slug": "openvino",
+      "label": "OpenVINO"
     },
     {
       "slug": "rule-based-systems",
@@ -438,5 +524,102 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Inference_engine"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/abs/10.1016/0004-3702(82)90020-0"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://azure.microsoft.com/en-us/blog/microsoft-and-facebook-create-open-ecosystem-for-ai-model-interoperability/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://developer.nvidia.com/blog/tensorrt-3-faster-tensorflow-inference/"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://developer.nvidia.com/tensorrt"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.usenix.org/conference/osdi22/presentation/yu"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2309.06180"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2211.17192"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2503.01840"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2312.07104"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2401.09670"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://docs.nvidia.com/dynamo/v1.0.2/getting-started/introduction"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://onnxruntime.ai/docs/execution-providers/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://onnxruntime.ai/docs/execution-providers/add-execution-provider.html"
+    },
+    {
+      "id": "15",
+      "rel": "standard",
+      "resource": "https://github.com/ggml-org/ggml/blob/master/docs/gguf.md"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://developers.google.com/edge/litert/overview"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://github.com/vllm-project/vllm/releases"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://github.com/NVIDIA/TensorRT-LLM/releases"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://mlcommons.org/2026/04/mlperf-inference-v6-0-results/"
+    }
+  ]
 }

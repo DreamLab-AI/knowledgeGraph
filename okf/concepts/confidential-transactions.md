@@ -4,7 +4,7 @@ type: Class
 title: Confidential Transactions
 resource: urn:ngm:class:confidential-transactions
 domain: blockchain
-description: Confidential Transactions (CT) is a cryptographic protocol for distributed ledgers, designed by Gregory Maxwell in 2015, that conceals the amounts transferred in financial transactions whilst preserving the ability for validators to verify that no value is created or destroyed. It employs Pedersen commitments—homomorphic elliptic-curve constructs—to encode transaction values in a form that is comp
+description: Confidential Transactions (CT) are a cryptographic technique for ledger-based currencies that hides the amounts, and in extended forms the asset types, of transfers while still letting every node verify that no value was created or destroyed. Proposed by Gregory Maxwell in 2015, CT replaces plaintext amounts with homomorphic commitments accompanied by zero-knowledge range proofs. It is the amount-
 maturity: established
 quality: 0.74
 is-a:
@@ -28,9 +28,8 @@ implements:
 contrastsWith:
   - urn:ngm:class:zk-snark
   - urn:ngm:class:blockchain
-  - urn:ngm:class:blockchain
 bridgesTo:
-  - urn:ngm:class:secure-multi-party-computation
+  - urn:ngm:class:multi-party-computation
   - urn:ngm:class:regulatory-compliance
   - urn:ngm:class:financial-privacy
 uses:
@@ -42,16 +41,14 @@ uses:
 standardizedBy:
   - urn:ngm:class:elements-project
   - urn:ngm:class:bitcoin-proof-of-work-protocol-improvement-proposals
-  - urn:ngm:class:bitcoin-proof-of-work-protocol-improvement-proposals
 relatedTo:
   - urn:ngm:class:liquid-network
   - urn:ngm:class:monero
   - urn:ngm:class:confidential-computing
   - urn:ngm:class:mimblewimble
-  - urn:ngm:class:confidential-transactions
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T23:30:00Z"}
 ---
 
 # Confidential Transactions
 
-Confidential Transactions (CT) is a cryptographic protocol for distributed ledgers, designed by Gregory Maxwell in 2015, that conceals the amounts transferred in financial transactions whilst preserving the ability for validators to verify that no value is created or destroyed. It employs Pedersen commitments—homomorphic elliptic-curve constructs—to encode transaction values in a form that is computationally hiding yet perfectly binding, combined with range proofs (typically Bulletproofs) to ensure committed values are non-negative and thus prevent inflation attacks. CT has been deployed in the Liquid Network sidechain, Monero's RingCT, and the MimbleWimble protocol family, and underpins much of the contemporary research into privacy-preserving decentralised finance.
+Confidential Transactions (CT) are a cryptographic technique for ledger-based currencies that hides the amounts, and in extended forms the asset types, of transfers while still letting every node verify that no value was created or destroyed. Proposed by Gregory Maxwell in 2015, CT replaces plaintext amounts with homomorphic commitments accompanied by zero-knowledge range proofs. It is the amount-hiding layer of the Liquid sidechain and of Monero's RingCT.

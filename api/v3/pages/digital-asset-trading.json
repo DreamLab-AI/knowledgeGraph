@@ -64,14 +64,6 @@
       {
         "id": "urn:ngm:class:exchange-platform",
         "label": "Exchange Platform"
-      },
-      {
-        "id": "urn:ngm:class:order-book",
-        "label": "Order Matching"
-      },
-      {
-        "id": "urn:ngm:class:settlement",
-        "label": "Settlement Systems"
       }
     ],
     "enables": [
@@ -333,8 +325,8 @@
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:decentralized-exchange-dex",
-        "label": "Decentralized Exchange (DEX)"
+        "id": "urn:ngm:class:decentralised-exchange",
+        "label": "Decentralised Exchange"
       },
       {
         "id": "urn:ngm:class:computer-vision",

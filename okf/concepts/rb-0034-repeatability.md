@@ -10,8 +10,8 @@ quality: 0.7
 is-a:
   - urn:ngm:class:robo-actuation-and-control
 dependsOn:
-  - urn:ngm:class:rb-0021-robot-kinematics
-  - urn:ngm:class:rb-0047-feedback-control
+  - urn:ngm:class:robot-kinematics
+  - urn:ngm:class:feedback-control
 contrastsWith:
   - urn:ngm:class:rb-0035-accuracy
 standardizedBy:

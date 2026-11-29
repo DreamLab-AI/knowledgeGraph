@@ -57,8 +57,8 @@
     ],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:non-fungible-token",
-        "label": "Non-Fungible Token"
+        "id": "urn:ngm:class:nft",
+        "label": "NFT"
       }
     ],
     "bridgesTo": [
@@ -159,8 +159,8 @@
         "label": "Blockchain Network"
       },
       {
-        "id": "urn:ngm:class:cryptographic-keys",
-        "label": "Cryptographic Keys"
+        "id": "urn:ngm:class:cryptographic-key",
+        "label": "Cryptographic Key"
       },
       {
         "id": "urn:ngm:class:digital-wallet",
@@ -261,12 +261,20 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:ai-application",
-        "label": "AI Application"
+        "id": "urn:ngm:class:bc-token-and-asset",
+        "label": "Token and Asset"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
+        "id": "urn:ngm:class:crypto-token",
+        "label": "Crypto Token"
+      },
+      {
+        "id": "urn:ngm:class:fractionalized-nft",
+        "label": "Fractionalized NFT"
+      },
+      {
+        "id": "urn:ngm:class:ai-application",
+        "label": "AI Application"
       },
       {
         "id": "urn:ngm:class:neural-network",

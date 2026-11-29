@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Software layer providing domain-specific application interfaces and services for metaverse experiences including education, commerce, healthcare, and entertainment applications.",
+  "definition": "The Application Layer is the topmost tier of a layered architecture, where software delivers user-facing functions and domain-specific services over the layers beneath it. In the metaverse stack it is the layer in which education, commerce, healthcare, manufacturing and entertainment applications run on top of compute, storage, network and platform services; in the Internet protocol suite it is the layer holding protocols such as HTTP, SMTP and DNS.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:sc-platform-and-environment",
@@ -78,16 +78,20 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:platform-services",
-        "label": "Platform Services"
+        "id": "urn:ngm:class:platform-service",
+        "label": "Platform Service"
       },
       {
-        "id": "urn:ngm:class:identity-services",
-        "label": "Identity Services"
+        "id": "urn:ngm:class:identity-service",
+        "label": "Identity Service"
       },
       {
         "id": "urn:ngm:class:content-delivery",
         "label": "Content Delivery"
+      },
+      {
+        "id": "urn:ngm:class:middleware",
+        "label": "Middleware"
       }
     ],
     "implements": [],
@@ -96,22 +100,57 @@
       {
         "id": "urn:ngm:class:telecollaboration",
         "label": "Telecollaboration"
+      },
+      {
+        "id": "urn:ngm:class:internet-protocol-suite",
+        "label": "Internet Protocol Suite"
       }
     ],
-    "uses": [],
-    "supports": [],
+    "uses": [
+      {
+        "id": "urn:ngm:class:api",
+        "label": "API"
+      },
+      {
+        "id": "urn:ngm:class:open-xr",
+        "label": "OpenXR"
+      },
+      {
+        "id": "urn:ngm:class:web-xr",
+        "label": "WebXR"
+      }
+    ],
+    "supports": [
+      {
+        "id": "urn:ngm:class:metaverse-application",
+        "label": "Metaverse Application"
+      }
+    ],
     "standardizedBy": [],
     "partOf": [
-      {
-        "id": "urn:ngm:class:metaverse-architecture-stack",
-        "label": "Metaverse Architecture Stack"
-      },
       {
         "id": "urn:ngm:class:metaverse-stack",
         "label": "Metaverse Stack"
       }
     ],
-    "relatedTo": []
+    "relatedTo": [
+      {
+        "id": "urn:ngm:class:osi-model",
+        "label": "OSI Model"
+      },
+      {
+        "id": "urn:ngm:class:presentation-layer",
+        "label": "Presentation Layer"
+      },
+      {
+        "id": "urn:ngm:class:spatial-computing",
+        "label": "Spatial Computing"
+      },
+      {
+        "id": "urn:ngm:class:http",
+        "label": "HTTP"
+      }
+    ]
   },
   "inferredSuperClasses": [
     {
@@ -234,8 +273,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       }
     ],
     "contrastsWith": [
@@ -433,10 +472,6 @@
       "label": "InfrastructureDomain"
     },
     {
-      "slug": "metaverse-architecture-stack",
-      "label": "Metaverse Architecture Stack"
-    },
-    {
       "slug": "metaverse-stack",
       "label": "Metaverse Stack"
     },
@@ -451,16 +486,16 @@
   ],
   "backlinks": [
     {
+      "slug": "3-d-gaussian-splatting",
+      "label": "3D Gaussian Splatting"
+    },
+    {
       "slug": "3-d-generation",
       "label": "3D Generation"
     },
     {
       "slug": "ai-agent",
       "label": "AI Agent"
-    },
-    {
-      "slug": "ai-agents",
-      "label": "ai agents"
     },
     {
       "slug": "ai-companies",
@@ -471,8 +506,8 @@
       "label": "AI Diagram Tools"
     },
     {
-      "slug": "ai-risks",
-      "label": "AI Risks"
+      "slug": "ai-risk",
+      "label": "AI Risk"
     },
     {
       "slug": "ai-scrapers",
@@ -507,8 +542,8 @@
       "label": "AR Frame"
     },
     {
-      "slug": "access-control-system",
-      "label": "Access Control System"
+      "slug": "access-control",
+      "label": "Access Control"
     },
     {
       "slug": "accessibility-audit-tool",
@@ -555,12 +590,12 @@
       "label": "Agent Layer"
     },
     {
-      "slug": "agentic-internet",
-      "label": "Agentic Internet"
+      "slug": "agent",
+      "label": "Agent"
     },
     {
-      "slug": "agents",
-      "label": "Agents"
+      "slug": "agentic-internet",
+      "label": "Agentic Internet"
     },
     {
       "slug": "algorithm-layer",
@@ -605,6 +640,10 @@
     {
       "slug": "bayesian-knowledge-tracing",
       "label": "Bayesian Knowledge Tracing"
+    },
+    {
+      "slug": "benchmark-evaluation",
+      "label": "Benchmark Evaluation"
     },
     {
       "slug": "bias-in-large-language-models",
@@ -667,8 +706,8 @@
       "label": "Cashu"
     },
     {
-      "slug": "chatbots",
-      "label": "Chatbots"
+      "slug": "chatbot",
+      "label": "Chatbot"
     },
     {
       "slug": "cognitive-ai",
@@ -699,8 +738,8 @@
       "label": "ComfyUI Workflows"
     },
     {
-      "slug": "communication-protocols",
-      "label": "Communication Protocols"
+      "slug": "communication-protocol",
+      "label": "Communication Protocol"
     },
     {
       "slug": "compliance-monitoring",
@@ -827,6 +866,10 @@
       "label": "Decentralised Exchange"
     },
     {
+      "slug": "decentralised-finance",
+      "label": "decentralised finance"
+    },
+    {
       "slug": "decentralised-governance",
       "label": "Decentralised Governance"
     },
@@ -837,10 +880,6 @@
     {
       "slug": "decentralised-web",
       "label": "Decentralised Web"
-    },
-    {
-      "slug": "decentralized-finance-de-fi",
-      "label": "Decentralized Finance (DeFi)"
     },
     {
       "slug": "decision-engine",
@@ -855,8 +894,8 @@
       "label": "Delegate Democracy"
     },
     {
-      "slug": "diffusion-models",
-      "label": "Diffusion Models"
+      "slug": "diffusion-model",
+      "label": "Diffusion Model"
     },
     {
       "slug": "digital-citizenship",
@@ -1047,10 +1086,6 @@
       "label": "Enterprise Smart Contracts"
     },
     {
-      "slug": "evaluation-benchmarks-and-leaderboards",
-      "label": "Evaluation benchmarks and leaderboards"
-    },
-    {
       "slug": "face-swap",
       "label": "Face Swap"
     },
@@ -1079,12 +1114,8 @@
       "label": "GPTs and Custom Assistants"
     },
     {
-      "slug": "gaussian-splatting",
-      "label": "Gaussian Splatting"
-    },
-    {
-      "slug": "generative-adversarial-networks",
-      "label": "Generative Adversarial Networks"
+      "slug": "generative-adversarial-network",
+      "label": "Generative Adversarial Network"
     },
     {
       "slug": "glossary-index",
@@ -1147,8 +1178,8 @@
       "label": "Hyperledger Iroha"
     },
     {
-      "slug": "identity-management-system",
-      "label": "Identity Management System"
+      "slug": "identity-management",
+      "label": "Identity Management"
     },
     {
       "slug": "identity-provider",
@@ -1240,7 +1271,7 @@
     },
     {
       "slug": "lo-ra-do-ra-etc",
-      "label": "LoRA DoRA etc"
+      "label": "Low-Rank Adaptation Variants"
     },
     {
       "slug": "ms-phi-models",
@@ -1263,10 +1294,6 @@
       "label": "Metadata Management"
     },
     {
-      "slug": "metaverse-architecture-stack",
-      "label": "Metaverse Architecture Stack"
-    },
-    {
       "slug": "metaverse-content-pipeline",
       "label": "Metaverse Content Pipeline"
     },
@@ -1277,6 +1304,10 @@
     {
       "slug": "metaverse-psychology-profile",
       "label": "Metaverse Psychology Profile"
+    },
+    {
+      "slug": "metaverse-stack",
+      "label": "Metaverse Stack"
     },
     {
       "slug": "metaverse",
@@ -1463,8 +1494,8 @@
       "label": "Reputation System"
     },
     {
-      "slug": "retrieval-augmented-generation-rag",
-      "label": "Retrieval Augmented Generation - RAG"
+      "slug": "retrieval-augmented-generation",
+      "label": "retrieval-augmented generation"
     },
     {
       "slug": "right-to-be-forgotten",
@@ -1523,8 +1554,8 @@
       "label": "Speech and Voice"
     },
     {
-      "slug": "stable-coins",
-      "label": "Stable Coins"
+      "slug": "stablecoin",
+      "label": "Stablecoin"
     },
     {
       "slug": "state-machine",
@@ -1595,8 +1626,8 @@
       "label": "Virtual Property Right"
     },
     {
-      "slug": "virtual-reality-vr",
-      "label": "Virtual Reality (VR)"
+      "slug": "virtual-reality",
+      "label": "Virtual Reality"
     },
     {
       "slug": "virtual-securities-offering-vso",
@@ -1619,5 +1650,37 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "rfc1122",
+      "rel": "standard",
+      "resource": "https://datatracker.ietf.org/doc/html/rfc1122#page-101"
+    },
+    {
+      "id": "metaverse-vision-arxiv",
+      "rel": "reference",
+      "resource": "https://arxiv.org/pdf/2308.10559v2"
+    },
+    {
+      "id": "metaverse-iot-acm",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/fullHtml/10.1145/3685323.3685332"
+    },
+    {
+      "id": "khronos-openxr",
+      "rel": "standard",
+      "resource": "https://www.khronos.org/openxr/"
+    },
+    {
+      "id": "metaverse-manufacturing-arxiv",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2309.17354v1"
+    },
+    {
+      "id": "capstera-metaverse-enterprise",
+      "rel": "reference",
+      "resource": "https://capstera.com/knowledge-hub/articles/architecting-metaverse-enterprise"
+    }
+  ]
 }

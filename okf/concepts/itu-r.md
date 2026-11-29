@@ -8,9 +8,9 @@ description: ITU-R is the Radiocommunication Sector of the International Telecom
 maturity: mature
 quality: 0.62
 is-a:
-  - urn:ngm:class:standards-organization
+  - urn:ngm:class:standards-body
 requires:
-  - urn:ngm:class:standards-organization
+  - urn:ngm:class:standards-body
 enables:
   - urn:ngm:class:wireless-communication
   - urn:ngm:class:5-g

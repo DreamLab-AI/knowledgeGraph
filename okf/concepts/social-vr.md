@@ -15,7 +15,7 @@ hasPart:
   - urn:ngm:class:virtual-meeting
   - urn:ngm:class:gesture-recognition
 requires:
-  - urn:ngm:class:virtual-reality-vr
+  - urn:ngm:class:virtual-reality
   - urn:ngm:class:real-time-networking
   - urn:ngm:class:user-authentication
 enables:
@@ -37,7 +37,7 @@ bridgesTo:
 uses:
   - urn:ngm:class:decentralised-identity
   - urn:ngm:class:virtual-economy
-  - urn:ngm:class:non-fungible-token
+  - urn:ngm:class:nft
 supports:
   - urn:ngm:class:cross-platform-interoperability
   - urn:ngm:class:user-generated-content

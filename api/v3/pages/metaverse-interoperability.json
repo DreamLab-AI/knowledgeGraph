@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Metaverse interoperability is the capability for users, avatars, digital assets, and experiences to move and function across multiple independently operated virtual worlds and platforms without loss of identity, ownership, or fidelity. It depends on shared standards for asset formats, identity, and transport, alongside the economic and governance arrangements that make cross-platform portability viable. The goal is an open, connected metaverse rather than a set of isolated walled gardens.",
+  "definition": "Metaverse interoperability is the ability of avatars, digital assets, identities and experiences to move between independently operated virtual worlds and platforms while keeping their appearance, behaviour and provenance. It is a specialised form of general interoperability, pursued through shared file formats, identity descriptions and transport protocols agreed by standards bodies and industry consortia, in opposition to closed platforms whose content cannot leave them.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:interoperability",
@@ -45,15 +45,48 @@
       {
         "id": "urn:ngm:class:avatar",
         "label": "Avatar"
+      },
+      {
+        "id": "urn:ngm:class:portability",
+        "label": "Portability"
+      },
+      {
+        "id": "urn:ngm:class:data-portability",
+        "label": "Data Portability"
+      },
+      {
+        "id": "urn:ngm:class:cross-platform",
+        "label": "Cross-Platform"
       }
     ],
     "dependsOn": [
       {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
+      },
+      {
+        "id": "urn:ngm:class:gl-tf",
+        "label": "glTF"
+      },
+      {
+        "id": "urn:ngm:class:universal-scene-description",
+        "label": "Universal Scene Description"
+      },
+      {
+        "id": "urn:ngm:class:identity-portability",
+        "label": "Identity Portability"
       }
     ],
-    "implements": [],
+    "implements": [
+      {
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
+      },
+      {
+        "id": "urn:ngm:class:interoperability-standard",
+        "label": "Interoperability Standard"
+      }
+    ],
     "contrastsWith": [],
     "bridgesTo": [
       {
@@ -63,6 +96,10 @@
       {
         "id": "urn:ngm:class:cross-chain-bridge",
         "label": "Cross-Chain Bridge"
+      },
+      {
+        "id": "urn:ngm:class:spatial-computing",
+        "label": "Spatial Computing"
       }
     ],
     "uses": [
@@ -75,8 +112,16 @@
         "label": "glTF"
       },
       {
-        "id": "urn:ngm:class:universal-scene-description",
-        "label": "Universal Scene Description"
+        "id": "urn:ngm:class:avatar",
+        "label": "Avatar"
+      },
+      {
+        "id": "urn:ngm:class:digital-asset",
+        "label": "Digital Asset"
+      },
+      {
+        "id": "urn:ngm:class:web-xr",
+        "label": "WebXR"
       }
     ],
     "supports": [
@@ -93,6 +138,14 @@
       {
         "id": "urn:ngm:class:interoperability-protocol",
         "label": "Interoperability Protocol"
+      },
+      {
+        "id": "urn:ngm:class:metaverse-standards-forum",
+        "label": "Metaverse Standards Forum"
+      },
+      {
+        "id": "urn:ngm:class:khronos-group",
+        "label": "Khronos Group"
       }
     ],
     "partOf": [
@@ -109,6 +162,14 @@
       {
         "id": "urn:ngm:class:spatial-computing",
         "label": "Spatial Computing"
+      },
+      {
+        "id": "urn:ngm:class:semantic-interoperability",
+        "label": "Semantic Interoperability"
+      },
+      {
+        "id": "urn:ngm:class:digital-twin",
+        "label": "Digital Twin"
       }
     ]
   },
@@ -142,6 +203,14 @@
   "inheritedRelations": {
     "hasPart": [
       {
+        "id": "urn:ngm:class:semantic-interoperability",
+        "label": "Semantic Interoperability"
+      },
+      {
+        "id": "urn:ngm:class:syntactic-interoperability",
+        "label": "Syntactic Interoperability"
+      },
+      {
         "id": "urn:ngm:class:communication-protocol",
         "label": "Communication Protocol"
       },
@@ -164,24 +233,28 @@
       {
         "id": "urn:ngm:class:latency",
         "label": "Latency"
-      },
-      {
-        "id": "urn:ngm:class:network-infrastructure",
-        "label": "Network Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:network-protocol",
-        "label": "Network Protocol"
       }
     ],
     "requires": [
+      {
+        "id": "urn:ngm:class:api-gateway",
+        "label": "API Gateway"
+      },
+      {
+        "id": "urn:ngm:class:data-transformation",
+        "label": "Data Transformation"
+      },
+      {
+        "id": "urn:ngm:class:message-broker",
+        "label": "Message Broker"
+      },
       {
         "id": "urn:ngm:class:protocol-compatibility",
         "label": "Protocol Compatibility"
       },
       {
-        "id": "urn:ngm:class:technical-standards",
-        "label": "Technical Standards"
+        "id": "urn:ngm:class:technical-standard",
+        "label": "Technical Standard"
       },
       {
         "id": "urn:ngm:class:data-centre",
@@ -194,18 +267,6 @@
       {
         "id": "urn:ngm:class:operating-system",
         "label": "Operating System"
-      },
-      {
-        "id": "urn:ngm:class:computational-infrastructure",
-        "label": "Computational Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:neural-network",
-        "label": "Neural Network"
-      },
-      {
-        "id": "urn:ngm:class:training-data",
-        "label": "Training Data"
       }
     ],
     "enables": [
@@ -218,8 +279,20 @@
         "label": "Cross-Platform Interoperability"
       },
       {
-        "id": "urn:ngm:class:data-portability",
-        "label": "Data Portability"
+        "id": "urn:ngm:class:data-sharing",
+        "label": "Data Sharing"
+      },
+      {
+        "id": "urn:ngm:class:distributed-collaboration",
+        "label": "Distributed Collaboration"
+      },
+      {
+        "id": "urn:ngm:class:enterprise-connectivity",
+        "label": "Enterprise Connectivity"
+      },
+      {
+        "id": "urn:ngm:class:system-integration",
+        "label": "System Integration"
       },
       {
         "id": "urn:ngm:class:artificial-intelligence",
@@ -228,18 +301,6 @@
       {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
-      },
-      {
-        "id": "urn:ngm:class:distributed-collaboration",
-        "label": "Distributed Collaboration"
-      },
-      {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
-      },
-      {
-        "id": "urn:ngm:class:spatial-computing",
-        "label": "Spatial Computing"
       }
     ],
     "dependsOn": [
@@ -256,7 +317,25 @@
         "label": "Network Connectivity"
       }
     ],
+    "implements": [
+      {
+        "id": "urn:ngm:class:restful-api",
+        "label": "RESTful API"
+      },
+      {
+        "id": "urn:ngm:class:standard-protocols",
+        "label": "Standard Protocols"
+      },
+      {
+        "id": "urn:ngm:class:standardized-formats",
+        "label": "Common Data Formats"
+      }
+    ],
     "contrastsWith": [
+      {
+        "id": "urn:ngm:class:proprietary-protocol",
+        "label": "Proprietary Protocol"
+      },
       {
         "id": "urn:ngm:class:vendor-lock-in",
         "label": "Vendor Lock-In"
@@ -268,12 +347,24 @@
     ],
     "bridgesTo": [
       {
+        "id": "urn:ngm:class:artificial-intelligence",
+        "label": "Artificial Intelligence"
+      },
+      {
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
+      },
+      {
         "id": "urn:ngm:class:earth-observation-data-cube",
         "label": "Earth Observation Data Cube"
       },
       {
         "id": "urn:ngm:class:geospatial-interface-protocol",
         "label": "Geospatial Interface Protocol"
+      },
+      {
+        "id": "urn:ngm:class:sc-standards-and-interop",
+        "label": "Standards and Interoperability"
       },
       {
         "id": "urn:ngm:class:semantic-web",
@@ -286,18 +377,6 @@
       {
         "id": "urn:ngm:class:data",
         "label": "Data"
-      },
-      {
-        "id": "urn:ngm:class:governance",
-        "label": "Governance"
-      },
-      {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
-      },
-      {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
       }
     ],
     "uses": [
@@ -310,8 +389,12 @@
         "label": "Cross-Chain Bridge"
       },
       {
-        "id": "urn:ngm:class:hash-time-locked-contracts",
-        "label": "Hash Time-Locked Contracts"
+        "id": "urn:ngm:class:hash-time-locked-contract",
+        "label": "Hash Time-Locked Contract"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -346,16 +429,20 @@
         "label": "HL7 FHIR"
       },
       {
-        "id": "urn:ngm:class:w-3-c-standards",
-        "label": "W3C Standards"
-      },
-      {
         "id": "urn:ngm:class:iso-iec",
-        "label": "ISO/IEC"
+        "label": "ISO/IEC Standards"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:openapi",
+        "label": "OpenAPI"
+      },
+      {
+        "id": "urn:ngm:class:w-3-c-standard",
+        "label": "W3C Standard"
+      },
+      {
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -368,28 +455,28 @@
         "label": "Decentralised Identifier"
       },
       {
+        "id": "urn:ngm:class:enterprise-service-bus",
+        "label": "Enterprise Service Bus"
+      },
+      {
         "id": "urn:ngm:class:geospatial-service",
         "label": "Geospatial Service"
+      },
+      {
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
+      },
+      {
+        "id": "urn:ngm:class:service-oriented-architecture",
+        "label": "Service-Oriented Architecture"
       },
       {
         "id": "urn:ngm:class:spacecraft-integration",
         "label": "Spacecraft Integration"
       },
       {
-        "id": "urn:ngm:class:zero-knowledge-proof",
-        "label": "Zero-Knowledge Proof"
-      },
-      {
-        "id": "urn:ngm:class:cloud-infrastructure",
-        "label": "Cloud Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:data-management",
-        "label": "Data Management"
-      },
-      {
-        "id": "urn:ngm:class:infra-security-and-identity",
-        "label": "Security and Identity"
+        "id": "urn:ngm:class:system-capability",
+        "label": "System Capability"
       }
     ]
   },
@@ -398,11 +485,87 @@
     {
       "slug": "3-d-scene-exchange-protocol-sxp",
       "label": "3D Scene Exchange Protocol (SXP)"
+    },
+    {
+      "slug": "vircadia",
+      "label": "Vircadia"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://metaverse-standards.org/news/press-releases/leading-standards-organizations-and-companies-unite-to-drive-open-metaverse-interoperability/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://metaverse-standards.org/news/press-releases/metaverse-standards-forum-2024-annual-report/"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://metaverse-standards.org/wp-content/uploads/Metaverse-Standards-Forum-Incorporation-Apr23.pdf"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://metaverse-standards.org/wp-content/uploads/Metaverse-Standards-Forum-USD-glTF-SIGGRAPH-30Jul24.pdf"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.khronos.org/assets/uploads/developers/presentations/glTF___3D_Commerce_Unlocking_SIGGRAPH_2025.pdf"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://metaverse-standards.org/domain-groups/introduction-to-3d-asset-interoperability-working-group/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.khronos.org/blog/building-bridges-in-3d-aousd-and-khronos-collaborate-on-openusd-and-gltf-interoperability"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://metaverse-standards.org/wp-content/uploads/glTF-USD-BOF-SIGGRAPH-Vancouver-Aug25-FINAL.pdf"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://aousd.org/news/core-spec-announcement/"
+    },
+    {
+      "id": "10",
+      "rel": "standard",
+      "resource": "https://www.khronos.org/assets/uploads/developers/presentations/glTF_2_1_and_Beyond_-_SIGGRAPH_Jul26.pdf"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.khronos.org/assets/uploads/developers/presentations/State_of_3D_Asset_Interop_SIGGRAPH_2025.pdf"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://metaverse-standards.org/wp-content/uploads/MSF-3D-Assets-BOF-SIGGRAPH-Jul26.pdf"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://techcrunch.com/2025/12/19/netflix-acquires-gaming-avatar-maker-ready-player-me/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://fortune.com/2025/12/04/mark-zuckerberg-metaverse-deep-cuts-30-percent/"
+    }
+  ]
 }

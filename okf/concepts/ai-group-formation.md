@@ -3,8 +3,8 @@ okf_version: "0.2"
 type: Class
 title: AI Group Formation
 resource: urn:ngm:class:ai-group-formation
-domain: ai
-description: "AI Group Formation is the automated assignment of participants into subgroups using models that optimise for criteria such as skill balance, topic affinity, social diversity, or learning objectives. In collaborative and meeting platforms it drives features like intelligent breakout-room allocation, replacing manual or random grouping. The technique combines clustering, optimisation, and sometimes "
+domain: artificial-intelligence
+description: AI group formation is the use of algorithms to divide a pool of people into working groups, such as classroom teams, workshop breakout rooms or project teams, so that each group meets stated aims and constraints. Typical aims are balanced skills, complementary expertise, shared interests or mixed backgrounds. It treats grouping as a combinatorial optimisation problem, solved with clustering, evolu
 maturity: emerging
 quality: 0.87
 is-a:
@@ -23,7 +23,7 @@ requires:
   - urn:ngm:class:data-pipeline
   - urn:ngm:class:learning-analytics
 enables:
-  - urn:ngm:class:collaborative-systems-modality-learning
+  - urn:ngm:class:collective-learning
   - urn:ngm:class:participation-equity
   - urn:ngm:class:breakout-room
   - urn:ngm:class:personalised-learning
@@ -45,7 +45,7 @@ uses:
   - urn:ngm:class:k-means-clustering
   - urn:ngm:class:graph-analytics
 supports:
-  - urn:ngm:class:educational-technology
+  - urn:ngm:class:education-technology
   - urn:ngm:class:corporate-training
   - urn:ngm:class:remote-education
   - urn:ngm:class:conference-facilitation
@@ -64,9 +64,9 @@ relatedTo:
   - urn:ngm:class:human-computer-interaction
   - urn:ngm:class:collaborative-systems-modality-whiteboard
   - urn:ngm:class:group-facilitation-tools
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:23:26Z"}
 ---
 
 # AI Group Formation
 
-AI Group Formation is the automated assignment of participants into subgroups using models that optimise for criteria such as skill balance, topic affinity, social diversity, or learning objectives. In collaborative and meeting platforms it drives features like intelligent breakout-room allocation, replacing manual or random grouping. The technique combines clustering, optimisation, and sometimes reinforcement learning over participant attributes and interaction signals.
+AI group formation is the use of algorithms to divide a pool of people into working groups, such as classroom teams, workshop breakout rooms or project teams, so that each group meets stated aims and constraints. Typical aims are balanced skills, complementary expertise, shared interests or mixed backgrounds. It treats grouping as a combinatorial optimisation problem, solved with clustering, evolutionary search, integer programming, graph methods and, increasingly, learned models fed by learner or participant data.

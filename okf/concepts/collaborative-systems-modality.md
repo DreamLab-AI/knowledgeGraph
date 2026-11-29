@@ -11,7 +11,7 @@ is-a:
   - urn:ngm:class:infra-computing-and-cloud
 hasPart:
   - urn:ngm:class:collaborative-systems-modality-operation
-  - urn:ngm:class:collaborative-systems-modality-learning
+  - urn:ngm:class:collective-learning
   - urn:ngm:class:asynchronous-collaboration
 enables:
   - urn:ngm:class:collective-intelligence-system
@@ -21,7 +21,7 @@ bridgesTo:
 relatedTo:
   - urn:ngm:class:collaborative-systems-modality-robot
   - urn:ngm:class:human-robot-interaction
-  - urn:ngm:class:multi-agent-systems
+  - urn:ngm:class:multi-agent-system
   - urn:ngm:class:distributed-collaboration
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---

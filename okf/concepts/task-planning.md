@@ -4,7 +4,7 @@ type: Class
 title: Task Planning
 resource: urn:ngm:class:task-planning
 domain: artificial-intelligence
-description: Task Planning is the computational sub-field of artificial intelligence and robotics concerned with automatically synthesising finite sequences of discrete actions — called plans — that transform a given initial world state into a state satisfying a specified goal condition, subject to action pre...
+description: Task planning is the form of automated planning that synthesises a sequence of discrete, symbolic actions (a plan) taking an agent from a given initial world state to a state that satisfies a stated goal, using a model of each action's preconditions and effects; in robotics it is the high-level layer kept separate from continuous motion planning. Its main formalisms are classical planning in STRIP
 maturity: established
 quality: 0.52
 is-a:
@@ -18,12 +18,11 @@ hasPart:
   - urn:ngm:class:behaviour-tree
   - urn:ngm:class:goal-oriented-action-planning
   - urn:ngm:class:heuristic-function
-  - urn:ngm:class:htn-planning
+  - urn:ngm:class:hierarchical-task-network
   - urn:ngm:class:mcts
   - urn:ngm:class:pddl
   - urn:ngm:class:task-and-motion-planning
   - urn:ngm:class:world-model
-  - urn:ngm:class:behaviour-trees
   - urn:ngm:class:plan-library
   - urn:ngm:class:action-schema
 requires:
@@ -40,7 +39,6 @@ enables:
   - urn:ngm:class:surgical-robotics
   - urn:ngm:class:warehouse-automation
   - urn:ngm:class:human-robot-interaction
-  - urn:ngm:class:agent
 dependsOn:
   - urn:ngm:class:search-theory
   - urn:ngm:class:formal-logic
@@ -50,13 +48,11 @@ dependsOn:
   - urn:ngm:class:motion-planning
 implements:
   - urn:ngm:class:behaviour-tree
-  - urn:ngm:class:chain-of-thought-reasoning
+  - urn:ngm:class:chain-of-thought
   - urn:ngm:class:diffusion-policy
-  - urn:ngm:class:htn-planning
+  - urn:ngm:class:hierarchical-task-network
   - urn:ngm:class:pddl
   - urn:ngm:class:strips
-  - urn:ngm:class:htn-planning
-  - urn:ngm:class:behaviour-tree
   - urn:ngm:class:mcts-rollout
 contrastsWith:
   - urn:ngm:class:reactive-control
@@ -79,24 +75,20 @@ supports:
   - urn:ngm:class:surgical-robotics
   - urn:ngm:class:game-ai
   - urn:ngm:class:autonomous-vehicle
-  - urn:ngm:class:game-ai
 standardizedBy:
   - urn:ngm:class:open-x-embodiment
   - urn:ngm:class:pddl
   - urn:ngm:class:ros-navigation-stack
-  - urn:ngm:class:pddl
   - urn:ngm:class:ipc-benchmark
-  - urn:ngm:class:open-x-embodiment
-  - urn:ngm:class:ros-navigation-stack
 relatedTo:
   - urn:ngm:class:constraint-satisfaction
-  - urn:ngm:class:multi-agent-systems
+  - urn:ngm:class:multi-agent-system
   - urn:ngm:class:explainable-ai
   - urn:ngm:class:knowledge-representation
   - urn:ngm:class:motion-planning
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:45:00Z"}
 ---
 
 # Task Planning
 
-Task Planning is the computational sub-field of artificial intelligence and robotics concerned with automatically synthesising finite sequences of discrete actions — called plans — that transform a given initial world state into a state satisfying a specified goal condition, subject to action pre...
+Task planning is the form of automated planning that synthesises a sequence of discrete, symbolic actions (a plan) taking an agent from a given initial world state to a state that satisfies a stated goal, using a model of each action's preconditions and effects; in robotics it is the high-level layer kept separate from continuous motion planning. Its main formalisms are classical planning in STRIPS and PDDL and hierarchical task network decomposition, and it is combined with geometric motion planning in task and motion planning.

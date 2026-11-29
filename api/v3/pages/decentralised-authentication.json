@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Decentralised authentication verifies the identity of a party without relying on a single central identity provider, instead using cryptographic keys, decentralised identifiers and verifiable credentials controlled by the user. The holder proves control of an identifier and presents credentials that a verifier checks against a distributed trust registry rather than a federated login service. This shifts control of identity from platforms to individuals while preserving cryptographic assurance.",
+  "definition": "Decentralised authentication is a way of proving who or what a party is without a single central identity provider acting as gatekeeper. The holder controls cryptographic keys, usually bound to a decentralised identifier, and proves control of them by signing a challenge or presenting a verifiable credential. The verifier resolves the identifier, checks the signature and decides whether to trust the credential's issuer, so no shared secret passes to the relying party.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:authentication-protocol",
@@ -51,8 +51,8 @@
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:self-sovereign-identity-ssi",
-        "label": "Self-Sovereign Identity (SSI)"
+        "id": "urn:ngm:class:self-sovereign-identity",
+        "label": "Self Sovereign Identity"
       },
       {
         "id": "urn:ngm:class:decentralised-identity",
@@ -61,10 +61,6 @@
       {
         "id": "urn:ngm:class:self-sovereign-identity",
         "label": "Self Sovereign Identity"
-      },
-      {
-        "id": "urn:ngm:class:decentralised-identity",
-        "label": "Decentralised Identity"
       }
     ],
     "dependsOn": [
@@ -242,8 +238,20 @@
         "label": "Commitment Scheme"
       },
       {
+        "id": "urn:ngm:class:diffie-hellman-key-exchange",
+        "label": "Diffie-Hellman Key Exchange"
+      },
+      {
+        "id": "urn:ngm:class:ipsec",
+        "label": "IPsec"
+      },
+      {
         "id": "urn:ngm:class:key-exchange",
         "label": "Key Exchange Protocol"
+      },
+      {
+        "id": "urn:ngm:class:transport-layer-security",
+        "label": "TLS (Transport Layer Security)"
       },
       {
         "id": "urn:ngm:class:authentication",
@@ -252,18 +260,6 @@
       {
         "id": "urn:ngm:class:authorisation",
         "label": "Authorisation"
-      },
-      {
-        "id": "urn:ngm:class:directory-service",
-        "label": "Directory Services"
-      },
-      {
-        "id": "urn:ngm:class:identity-governance-and-administration",
-        "label": "Identity Governance and Administration"
-      },
-      {
-        "id": "urn:ngm:class:privileged-access-management",
-        "label": "Privileged Access Management"
       }
     ],
     "requires": [
@@ -280,8 +276,16 @@
         "label": "Public Key Infrastructure"
       },
       {
+        "id": "urn:ngm:class:cryptographic-hash-function",
+        "label": "Cryptographic Hash Functions"
+      },
+      {
         "id": "urn:ngm:class:digital-signature",
         "label": "Digital Signature"
+      },
+      {
+        "id": "urn:ngm:class:encryption",
+        "label": "Encryption"
       },
       {
         "id": "urn:ngm:class:encryption-scheme",
@@ -290,14 +294,6 @@
       {
         "id": "urn:ngm:class:hash-function",
         "label": "Hash Function"
-      },
-      {
-        "id": "urn:ngm:class:random-number-generator",
-        "label": "Random Number Generator"
-      },
-      {
-        "id": "urn:ngm:class:digital-certificate",
-        "label": "Digital Certificates"
       }
     ],
     "enables": [
@@ -322,22 +318,22 @@
         "label": "Single Sign-On"
       },
       {
+        "id": "urn:ngm:class:authentication",
+        "label": "Authentication"
+      },
+      {
         "id": "urn:ngm:class:blockchain-security",
         "label": "Blockchain Security"
       },
       {
         "id": "urn:ngm:class:consensus-protocol",
         "label": "Consensus Protocol"
-      },
-      {
-        "id": "urn:ngm:class:privacy-preservation",
-        "label": "Privacy Preservation"
       }
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:digital-signatures",
-        "label": "Digital Signatures"
+        "id": "urn:ngm:class:digital-signature",
+        "label": "Digital Signature"
       },
       {
         "id": "urn:ngm:class:key-management",
@@ -386,6 +382,10 @@
         "label": "SAML"
       },
       {
+        "id": "urn:ngm:class:message-authentication-code",
+        "label": "Message Authentication Codes"
+      },
+      {
         "id": "urn:ngm:class:security-framework",
         "label": "Security Framework"
       },
@@ -394,12 +394,8 @@
         "label": "Trust Model"
       },
       {
-        "id": "urn:ngm:class:attribute-based-access-control",
-        "label": "Attribute-Based Access Control"
-      },
-      {
-        "id": "urn:ngm:class:role-based-access-control",
-        "label": "Role-Based Access Control"
+        "id": "urn:ngm:class:zero-knowledge-proof",
+        "label": "Zero-Knowledge Proofs"
       }
     ],
     "contrastsWith": [
@@ -410,6 +406,10 @@
       {
         "id": "urn:ngm:class:authorisation",
         "label": "Authorisation"
+      },
+      {
+        "id": "urn:ngm:class:obfuscation",
+        "label": "Obfuscation"
       },
       {
         "id": "urn:ngm:class:post-quantum-cryptography",
@@ -430,10 +430,6 @@
       {
         "id": "urn:ngm:class:application-layer",
         "label": "Application Layer"
-      },
-      {
-        "id": "urn:ngm:class:adversarial-machine-learning",
-        "label": "Adversarial Machine Learning"
       }
     ],
     "bridgesTo": [
@@ -450,27 +446,31 @@
         "label": "Self Sovereign Identity"
       },
       {
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
+      },
+      {
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
+      },
+      {
         "id": "urn:ngm:class:multi-party-computation",
         "label": "Multi-Party Computation"
       },
       {
+        "id": "urn:ngm:class:network-security",
+        "label": "Network Security"
+      },
+      {
         "id": "urn:ngm:class:post-quantum-cryptography",
         "label": "Post-Quantum-Cryptography"
-      },
-      {
-        "id": "urn:ngm:class:quantum-computing",
-        "label": "Quantum Computing"
-      },
-      {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
-      },
-      {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
       }
     ],
     "uses": [
+      {
+        "id": "urn:ngm:class:asymmetric-encryption",
+        "label": "Asymmetric Key Cryptography"
+      },
       {
         "id": "urn:ngm:class:ecdsa",
         "label": "ECDSA"
@@ -488,20 +488,16 @@
         "label": "Schnorr Signature"
       },
       {
+        "id": "urn:ngm:class:symmetric-encryption",
+        "label": "Symmetric Key Cryptography"
+      },
+      {
         "id": "urn:ngm:class:ldap",
         "label": "LDAP"
       },
       {
         "id": "urn:ngm:class:multi-factor-authentication",
         "label": "Multi-Factor Authentication"
-      },
-      {
-        "id": "urn:ngm:class:oauth-2-0",
-        "label": "OAuth 2.0"
-      },
-      {
-        "id": "urn:ngm:class:open-id-connect",
-        "label": "OpenID Connect"
       }
     ],
     "supports": [
@@ -518,8 +514,16 @@
         "label": "Zero Trust Architecture"
       },
       {
+        "id": "urn:ngm:class:data-integrity",
+        "label": "Data Integrity"
+      },
+      {
         "id": "urn:ngm:class:digital-asset",
         "label": "Digital Asset"
+      },
+      {
+        "id": "urn:ngm:class:network-security",
+        "label": "Network Security"
       },
       {
         "id": "urn:ngm:class:smart-contract",
@@ -528,17 +532,17 @@
       {
         "id": "urn:ngm:class:access-control",
         "label": "Access Control"
-      },
-      {
-        "id": "urn:ngm:class:data-privacy",
-        "label": "Data Privacy"
-      },
-      {
-        "id": "urn:ngm:class:digital-identity",
-        "label": "Digital Identity"
       }
     ],
     "standardizedBy": [
+      {
+        "id": "urn:ngm:class:ietf",
+        "label": "IETF"
+      },
+      {
+        "id": "urn:ngm:class:nist",
+        "label": "NIST"
+      },
       {
         "id": "urn:ngm:class:nist-post-quantum-cryptography",
         "label": "NIST Post-Quantum Cryptography"
@@ -548,8 +552,8 @@
         "label": "Post-Quantum Cryptography Standards"
       },
       {
-        "id": "urn:ngm:class:iso-iec-27001",
-        "label": "ISO/IEC 27001"
+        "id": "urn:ngm:class:iso-27001",
+        "label": "ISO 27001"
       },
       {
         "id": "urn:ngm:class:nist-sp-800-53",
@@ -562,14 +566,6 @@
       {
         "id": "urn:ngm:class:iso-iec",
         "label": "ISO/IEC"
-      },
-      {
-        "id": "urn:ngm:class:nist",
-        "label": "NIST"
-      },
-      {
-        "id": "urn:ngm:class:ietf",
-        "label": "IETF"
       }
     ],
     "partOf": [
@@ -604,8 +600,8 @@
         "label": "Multi-Factor Authentication"
       },
       {
-        "id": "urn:ngm:class:threat-model",
-        "label": "Threat Model"
+        "id": "urn:ngm:class:threat-modelling",
+        "label": "Threat Modelling"
       },
       {
         "id": "urn:ngm:class:blockchain",
@@ -616,8 +612,8 @@
         "label": "Digital Infrastructure"
       },
       {
-        "id": "urn:ngm:class:cybersecurity",
-        "label": "Cybersecurity"
+        "id": "urn:ngm:class:formal-verification",
+        "label": "Formal Verification"
       }
     ]
   },
@@ -627,5 +623,102 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/did-core/"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/vc-data-model-2.0/"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.w3.org/news/2025/the-verifiable-credentials-2-0-family-of-specifications-is-now-a-w3c-recommendation/"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://w3c-ccg.github.io/did-key-spec/"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://w3c-ccg.github.io/did-method-web/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.w3.org/groups/wg/did/publications/"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc9901.html"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://fidoalliance.org/webauthn-level-3-is-now-a-w3c-recommendation/"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/webauthn-3/"
+    },
+    {
+      "id": "10",
+      "rel": "standard",
+      "resource": "https://openid.net/specs/openid-4-verifiable-credential-issuance-1_0-final.html"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://www.openid.net/specs/openid-4-verifiable-presentations-1_0-final.html"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://eur-lex.europa.eu/summary/ENG/4812147"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/eudi-regulation"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.matheson.com/insights/european-digital-identity-wallets-preparing-for-implementation/"
+    },
+    {
+      "id": "15",
+      "rel": "standard",
+      "resource": "https://www.legislation.gov.uk/ukpga/2025/18/part/2"
+    },
+    {
+      "id": "16",
+      "rel": "standard",
+      "resource": "https://www.gov.uk/government/publications/uk-digital-verification-services-trust-framework-1-0"
+    },
+    {
+      "id": "17",
+      "rel": "standard",
+      "resource": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=959882"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://csrc.nist.gov/pubs/sp/800/63/4/2pd"
+    },
+    {
+      "id": "19",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/2026/WD-vc-data-model-2.1-20260511/"
+    }
+  ]
 }

@@ -8,7 +8,7 @@ description: A recommendation technique that suggests items by matching the attr
 maturity: established
 quality: 0.8
 is-a:
-  - urn:ngm:class:recommendation-systems
+  - urn:ngm:class:recommendation-system
 contrastsWith:
   - urn:ngm:class:collaborative-systems-modality-filtering
 partOf:

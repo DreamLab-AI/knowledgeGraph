@@ -41,18 +41,14 @@
         "label": "Digital Wallet"
       },
       {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       }
     ],
     "enables": [
       {
         "id": "urn:ngm:class:customer-retention",
         "label": "Customer Retention"
-      },
-      {
-        "id": "urn:ngm:class:token",
-        "label": "Token Trading"
       },
       {
         "id": "urn:ngm:class:token",

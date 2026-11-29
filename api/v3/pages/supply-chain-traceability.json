@@ -124,8 +124,8 @@
         "label": "RFID"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       }
     ],
     "supports": [
@@ -250,16 +250,12 @@
       "label": "BC-0449-circular-economy"
     },
     {
-      "slug": "blockchain-technology",
-      "label": "BlockchainTechnology"
+      "slug": "blockchain",
+      "label": "Blockchain"
     },
     {
       "slug": "counterfeiting",
       "label": "Counterfeiting"
-    },
-    {
-      "slug": "blockchain",
-      "label": "BlockchainDomain"
     },
     {
       "slug": "circular-economy",

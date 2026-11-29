@@ -105,10 +105,6 @@
       {
         "id": "urn:ngm:class:augmented-reality",
         "label": "Augmented Reality"
-      },
-      {
-        "id": "urn:ngm:class:spatial-computing-paradigm",
-        "label": "Spatial Computing Paradigm"
       }
     ],
     "uses": [
@@ -123,10 +119,6 @@
       {
         "id": "urn:ngm:class:denavit-hartenberg-parameters",
         "label": "Denavit-Hartenberg Parameters"
-      },
-      {
-        "id": "urn:ngm:class:coordinate-transformation",
-        "label": "Transformation Matrix"
       },
       {
         "id": "urn:ngm:class:homogeneous-coordinates",
@@ -253,8 +245,8 @@
         "label": "Homogeneous Transformation"
       },
       {
-        "id": "urn:ngm:class:actuators",
-        "label": "Actuators"
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
       },
       {
         "id": "urn:ngm:class:control-system",
@@ -265,8 +257,8 @@
         "label": "Kinematics"
       },
       {
-        "id": "urn:ngm:class:sensors",
-        "label": "Sensors"
+        "id": "urn:ngm:class:sensor",
+        "label": "Sensor"
       },
       {
         "id": "urn:ngm:class:agile-software-development",
@@ -365,11 +357,11 @@
         "label": "Computer Vision"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
-        "id": "urn:ngm:class:agents",
+        "id": "urn:ngm:class:agent",
         "label": "Intelligent Agents"
       },
       {
@@ -467,8 +459,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -497,7 +489,7 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
@@ -584,6 +576,14 @@
     {
       "slug": "kinematics-model",
       "label": "Kinematics Model"
+    },
+    {
+      "slug": "lagrangian-mechanics",
+      "label": "Lagrangian Mechanics"
+    },
+    {
+      "slug": "mathematical-model",
+      "label": "Mathematical Model"
     },
     {
       "slug": "open-loop-control",

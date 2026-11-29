@@ -62,8 +62,8 @@
     "contrastsWith": [],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:proprioceptive-sensing",
-        "label": "Proprioceptive Sensing"
+        "id": "urn:ngm:class:proprioception",
+        "label": "Proprioception"
       }
     ],
     "uses": [
@@ -167,8 +167,24 @@
         "label": "Analog To Digital Converter"
       },
       {
-        "id": "urn:ngm:class:imu",
-        "label": "IMU"
+        "id": "urn:ngm:class:inertial-measurement-unit",
+        "label": "Inertial Measurement Unit"
+      },
+      {
+        "id": "urn:ngm:class:rb-0067-force-torque-sensor",
+        "label": "rb 0067 force torque sensor"
+      },
+      {
+        "id": "urn:ngm:class:rb-0068-vision-system",
+        "label": "rb 0068 vision system"
+      },
+      {
+        "id": "urn:ngm:class:rb-0069-lidar",
+        "label": "rb 0069 lidar"
+      },
+      {
+        "id": "urn:ngm:class:rb-0072-encoder",
+        "label": "rb 0072 encoder"
       },
       {
         "id": "urn:ngm:class:lidar",
@@ -177,22 +193,6 @@
       {
         "id": "urn:ngm:class:object-detection",
         "label": "Object Detection"
-      },
-      {
-        "id": "urn:ngm:class:sensor-fusion",
-        "label": "Sensor Fusion"
-      },
-      {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
-      },
-      {
-        "id": "urn:ngm:class:stereo-camera",
-        "label": "Stereo Camera"
-      },
-      {
-        "id": "urn:ngm:class:tactile-sensor",
-        "label": "Tactile Sensor"
       }
     ],
     "requires": [
@@ -205,10 +205,6 @@
         "label": "Signal Conditioning"
       },
       {
-        "id": "urn:ngm:class:actuators",
-        "label": "Actuators"
-      },
-      {
         "id": "urn:ngm:class:control-system",
         "label": "Control System"
       },
@@ -217,8 +213,8 @@
         "label": "Kinematics"
       },
       {
-        "id": "urn:ngm:class:sensors",
-        "label": "Sensors"
+        "id": "urn:ngm:class:sensor",
+        "label": "Sensor"
       },
       {
         "id": "urn:ngm:class:agile-software-development",
@@ -227,6 +223,10 @@
       {
         "id": "urn:ngm:class:code-review",
         "label": "Code Review"
+      },
+      {
+        "id": "urn:ngm:class:version-control",
+        "label": "Version Control"
       }
     ],
     "enables": [
@@ -239,12 +239,20 @@
         "label": "Obstacle Avoidance"
       },
       {
+        "id": "urn:ngm:class:rb-0052-collision-avoidance",
+        "label": "rb 0052 collision avoidance"
+      },
+      {
+        "id": "urn:ngm:class:rb-0105-speed-and-separation-monitoring",
+        "label": "rb 0105 speed and separation monitoring"
+      },
+      {
         "id": "urn:ngm:class:sensor-fusion",
         "label": "Sensor Fusion"
       },
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
       },
       {
         "id": "urn:ngm:class:localisation",
@@ -253,14 +261,6 @@
       {
         "id": "urn:ngm:class:motion-planning",
         "label": "Motion Planning"
-      },
-      {
-        "id": "urn:ngm:class:autonomous-manufacturing",
-        "label": "Autonomous Manufacturing"
-      },
-      {
-        "id": "urn:ngm:class:humanoid-robotics",
-        "label": "Humanoid Robotics"
       }
     ],
     "dependsOn": [
@@ -309,6 +309,10 @@
         "label": "Machine Learning"
       },
       {
+        "id": "urn:ngm:class:sensor",
+        "label": "Sensor"
+      },
+      {
         "id": "urn:ngm:class:artificial-intelligence",
         "label": "Artificial Intelligence"
       },
@@ -317,20 +321,16 @@
         "label": "Computer Vision"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
-        "id": "urn:ngm:class:agents",
+        "id": "urn:ngm:class:agent",
         "label": "Intelligent Agents"
       },
       {
         "id": "urn:ngm:class:machine-learning-engineering",
         "label": "Machine Learning Engineering"
-      },
-      {
-        "id": "urn:ngm:class:security-engineering",
-        "label": "Security Engineering"
       }
     ],
     "uses": [
@@ -459,6 +459,10 @@
         "label": "Lidar"
       },
       {
+        "id": "urn:ngm:class:sensor-fusion",
+        "label": "Sensor Fusion"
+      },
+      {
         "id": "urn:ngm:class:odometry",
         "label": "Odometry"
       },
@@ -469,10 +473,6 @@
       {
         "id": "urn:ngm:class:robot-sensor",
         "label": "Robot Sensor"
-      },
-      {
-        "id": "urn:ngm:class:visual-odometry",
-        "label": "Visual Odometry"
       }
     ]
   },

@@ -87,8 +87,8 @@
     ],
     "supports": [
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
       },
       {
         "id": "urn:ngm:class:sensor-fusion",
@@ -98,10 +98,6 @@
     "standardizedBy": [],
     "partOf": [],
     "relatedTo": [
-      {
-        "id": "urn:ngm:class:odometry",
-        "label": "Odometry"
-      },
       {
         "id": "urn:ngm:class:inertial-measurement-unit",
         "label": "Inertial Measurement Unit"
@@ -180,11 +176,11 @@
         "label": "KinematicModel"
       },
       {
-        "id": "urn:ngm:class:sensors",
+        "id": "urn:ngm:class:sensor",
         "label": "Motion Sensors"
       },
       {
-        "id": "urn:ngm:class:imu",
+        "id": "urn:ngm:class:inertial-measurement-unit",
         "label": "IMU"
       },
       {
@@ -218,8 +214,8 @@
         "label": "Robot Control"
       },
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
       },
       {
         "id": "urn:ngm:class:bayesian-decision-theory",
@@ -256,8 +252,8 @@
         "label": "Linear Algebra"
       },
       {
-        "id": "urn:ngm:class:stochastic-processes",
-        "label": "Stochastic Processes"
+        "id": "urn:ngm:class:stochastic-process",
+        "label": "Stochastic Process"
       },
       {
         "id": "urn:ngm:class:bayes-theorem",
@@ -332,11 +328,19 @@
     ],
     "uses": [
       {
+        "id": "urn:ngm:class:accelerometer",
+        "label": "Accelerometer"
+      },
+      {
         "id": "urn:ngm:class:camera",
         "label": "Camera"
       },
       {
-        "id": "urn:ngm:class:imu",
+        "id": "urn:ngm:class:gyroscope",
+        "label": "Gyroscope"
+      },
+      {
+        "id": "urn:ngm:class:inertial-measurement-unit",
         "label": "IMU"
       },
       {
@@ -344,7 +348,7 @@
         "label": "Lidar"
       },
       {
-        "id": "urn:ngm:class:sensors",
+        "id": "urn:ngm:class:sensor",
         "label": "Visual Sensors"
       },
       {
@@ -354,14 +358,6 @@
       {
         "id": "urn:ngm:class:visual-odometry",
         "label": "Visual Odometry"
-      },
-      {
-        "id": "urn:ngm:class:monte-carlo-methods",
-        "label": "Monte Carlo Methods"
-      },
-      {
-        "id": "urn:ngm:class:posterior-distribution",
-        "label": "Posterior Distribution"
       }
     ],
     "supports": [
@@ -394,16 +390,28 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:extended-kalman-filter",
+        "label": "Extended Kalman Filter"
+      },
+      {
         "id": "urn:ngm:class:kalman-filter",
         "label": "RB-1015-kalman-filter"
+      },
+      {
+        "id": "urn:ngm:class:loop-closure-detection",
+        "label": "Loop Closure Detection"
       },
       {
         "id": "urn:ngm:class:particle-filter",
         "label": "Particle Filter"
       },
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
+        "id": "urn:ngm:class:pose-graph",
+        "label": "Pose Graph"
+      },
+      {
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
       },
       {
         "id": "urn:ngm:class:control-theory",
@@ -412,18 +420,6 @@
       {
         "id": "urn:ngm:class:path-planning",
         "label": "Path Planning"
-      },
-      {
-        "id": "urn:ngm:class:robot-dynamics",
-        "label": "Robot Dynamics"
-      },
-      {
-        "id": "urn:ngm:class:signal-processing",
-        "label": "Signal Processing"
-      },
-      {
-        "id": "urn:ngm:class:information-theory",
-        "label": "Information Theory"
       }
     ]
   },

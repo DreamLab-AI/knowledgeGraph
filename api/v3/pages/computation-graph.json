@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A Computation Graph is a directed graph in which nodes represent operations or variables and edges represent the flow of data (typically tensors) between them. It is the central abstraction in modern machine learning frameworks, where a model's forward pass is expressed as a graph and gradients are computed by traversing it in reverse via automatic differentiation. Graphs may be built statically ahead of execution or dynamically as code runs, and they enable optimisation, scheduling and hardware acceleration.",
+  "definition": "A computation graph is a directed graph, usually acyclic, in which nodes stand for operations or variables and edges carry the data, typically tensors, that flows between them. Machine learning frameworks use it to represent a model's forward computation so that gradients can be obtained by traversing it in reverse, and so that the whole computation can be optimised, scheduled and mapped onto hardware accelerators. Graphs may be declared before execution or recorded as code runs.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:directed-acyclic-graph",
@@ -30,12 +30,20 @@
       {
         "id": "urn:ngm:class:tensor",
         "label": "Tensor"
+      },
+      {
+        "id": "urn:ngm:class:loss-function",
+        "label": "Loss Function"
       }
     ],
     "requires": [
       {
         "id": "urn:ngm:class:automatic-differentiation",
         "label": "Automatic Differentiation"
+      },
+      {
+        "id": "urn:ngm:class:tensor",
+        "label": "Tensor"
       }
     ],
     "enables": [
@@ -46,21 +54,38 @@
       {
         "id": "urn:ngm:class:gpu-acceleration",
         "label": "GPU Acceleration"
+      },
+      {
+        "id": "urn:ngm:class:automatic-differentiation",
+        "label": "Automatic Differentiation"
       }
     ],
     "dependsOn": [
       {
         "id": "urn:ngm:class:machine-learning-discipline-framework",
         "label": "Machine Learning Framework"
+      },
+      {
+        "id": "urn:ngm:class:automatic-differentiation",
+        "label": "Automatic Differentiation"
       }
     ],
     "implements": [
       {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
+      },
+      {
+        "id": "urn:ngm:class:deep-learning-framework",
+        "label": "Deep Learning Framework"
       }
     ],
-    "contrastsWith": [],
+    "contrastsWith": [
+      {
+        "id": "urn:ngm:class:optimisation-algorithm",
+        "label": "Optimization Algorithm"
+      }
+    ],
     "bridgesTo": [
       {
         "id": "urn:ngm:class:tensor-flow",
@@ -69,12 +94,20 @@
       {
         "id": "urn:ngm:class:py-torch",
         "label": "PyTorch"
+      },
+      {
+        "id": "urn:ngm:class:deep-learning",
+        "label": "Deep Learning"
       }
     ],
     "uses": [
       {
         "id": "urn:ngm:class:directed-acyclic-graph",
         "label": "Directed Acyclic Graph"
+      },
+      {
+        "id": "urn:ngm:class:tensor",
+        "label": "Tensor"
       }
     ],
     "supports": [
@@ -85,6 +118,10 @@
       {
         "id": "urn:ngm:class:gradient-descent",
         "label": "Gradient Descent"
+      },
+      {
+        "id": "urn:ngm:class:stochastic-gradient-descent",
+        "label": "Stochastic Gradient Descent"
       }
     ],
     "standardizedBy": [
@@ -103,6 +140,18 @@
       {
         "id": "urn:ngm:class:deep-learning",
         "label": "Deep Learning"
+      },
+      {
+        "id": "urn:ngm:class:automatic-differentiation",
+        "label": "Automatic Differentiation"
+      },
+      {
+        "id": "urn:ngm:class:neural-network",
+        "label": "Neural Network"
+      },
+      {
+        "id": "urn:ngm:class:gradient",
+        "label": "Gradient"
       }
     ]
   },
@@ -254,12 +303,8 @@
         "label": "Cryptography"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
-      },
-      {
-        "id": "urn:ngm:class:distributed-systems-domain",
-        "label": "Distributed Systems Domain"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:linear-algebra",
@@ -298,8 +343,8 @@
     ],
     "supports": [
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:graph-neural-network",
@@ -354,11 +399,96 @@
     {
       "slug": "deep-learning-framework",
       "label": "Deep Learning Framework"
+    },
+    {
+      "slug": "probabilistic-model",
+      "label": "Probabilistic Model"
+    },
+    {
+      "slug": "workflow-serialisation",
+      "label": "Workflow Serialisation"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.deeplearningbook.org/contents/mlp.html"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://jmlr.org/papers/v18/17-468.html"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1603.04467"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/323533a0"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1912.01703"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.tensorflow.org/guide/intro_to_graphs"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.tensorflow.org/api_docs/python/tf/function"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://docs.jax.dev/en/latest/jit-compilation.html"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://docs.pytorch.org/get-started/pytorch-2.0/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://docs.pytorch.org/docs/stable/user_guide/torch_compiler/torch.compiler_dynamo_overview.html"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://docs.pytorch.org/docs/2.14/user_guide/torch_compiler/torch.compiler_faq.html"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://docs.pytorch.org/docs/2.15/generated/torch.compile.html"
+    },
+    {
+      "id": "13",
+      "rel": "standard",
+      "resource": "https://onnx.ai/onnx/repo-docs/Versioning.html"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://github.com/onnx/onnx/releases"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://pytorch.org/blog/pytorch-2-14-release-blog/"
+    }
+  ]
 }

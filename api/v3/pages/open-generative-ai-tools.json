@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Open Generative AI tools is the ecosystem of openly licensed or openly released generative AI models, fine-tuning pipelines, inference infrastructure, and community-distribution platforms that collectively enable practitioners to download, modify, deploy, and share large-scale foundation models f...",
+  "definition": "Open generative AI tools are the openly released models and supporting software used to generate text, images, video and code without depending on a single vendor's hosted service. They comprise downloadable model weights, runtimes that serve them on local or rented hardware, fine-tuning libraries, and community hubs for sharing derivatives. The openness varies widely: some releases carry permissive licences, others use custom terms, and few meet the Open Source Initiative's definition of open source AI.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-infrastructure",
@@ -56,7 +56,7 @@
         "label": "Civitai"
       },
       {
-        "id": "urn:ngm:class:hugging-face-hub",
+        "id": "urn:ngm:class:hugging-face-model-hub",
         "label": "HuggingFace Hub"
       },
       {
@@ -64,7 +64,7 @@
         "label": "LLM Inference"
       },
       {
-        "id": "urn:ngm:class:lo-ra-fine-tuning",
+        "id": "urn:ngm:class:low-rank-adaptation",
         "label": "LoRA Fine-Tuning"
       },
       {
@@ -102,14 +102,6 @@
       {
         "id": "urn:ngm:class:stable-diffusion",
         "label": "Stable Diffusion"
-      },
-      {
-        "id": "urn:ngm:class:hugging-face-hub",
-        "label": "Hugging Face Hub"
-      },
-      {
-        "id": "urn:ngm:class:inference",
-        "label": "LLM Inference"
       }
     ],
     "requires": [
@@ -144,6 +136,10 @@
       {
         "id": "urn:ngm:class:community-licensing",
         "label": "Community Licensing"
+      },
+      {
+        "id": "urn:ngm:class:inference-optimisation",
+        "label": "Inference Optimisation"
       }
     ],
     "enables": [
@@ -156,8 +152,8 @@
         "label": "Agent Frameworks"
       },
       {
-        "id": "urn:ngm:class:agents",
-        "label": "Agents"
+        "id": "urn:ngm:class:agent",
+        "label": "Agent"
       },
       {
         "id": "urn:ngm:class:ai-adoption",
@@ -198,8 +194,8 @@
         "label": "Open Source Software"
       },
       {
-        "id": "urn:ngm:class:hugging-face-hub",
-        "label": "Hugging Face Hub"
+        "id": "urn:ngm:class:hugging-face-model-hub",
+        "label": "Hugging Face Model Hub"
       },
       {
         "id": "urn:ngm:class:community-licensing",
@@ -240,8 +236,8 @@
         "label": "Rotary Positional Encoding"
       },
       {
-        "id": "urn:ngm:class:diffusion-models",
-        "label": "Diffusion Models"
+        "id": "urn:ngm:class:diffusion-model",
+        "label": "Diffusion Model"
       },
       {
         "id": "urn:ngm:class:mixture-of-experts",
@@ -250,10 +246,6 @@
       {
         "id": "urn:ngm:class:transformer-architecture",
         "label": "Transformer Architecture"
-      },
-      {
-        "id": "urn:ngm:class:positional-encoding",
-        "label": "Rotary Positional Encoding"
       }
     ],
     "contrastsWith": [
@@ -302,7 +294,7 @@
         "label": "GGUF Format"
       },
       {
-        "id": "urn:ngm:class:lo-ra-fine-tuning",
+        "id": "urn:ngm:class:low-rank-adaptation",
         "label": "LoRA Fine-Tuning"
       },
       {
@@ -320,14 +312,6 @@
       {
         "id": "urn:ngm:class:transformers-library",
         "label": "Transformers Library"
-      },
-      {
-        "id": "urn:ngm:class:hugging-face-diffusers",
-        "label": "Diffusers Library"
-      },
-      {
-        "id": "urn:ngm:class:openai-chat-completions-api",
-        "label": "OpenAI Chat Completions API"
       }
     ],
     "supports": [
@@ -364,8 +348,12 @@
         "label": "ComfyUI Workflows"
       },
       {
-        "id": "urn:ngm:class:reproducibility",
-        "label": "Research Reproducibility"
+        "id": "urn:ngm:class:agentic-workflow",
+        "label": "Agentic Workflow"
+      },
+      {
+        "id": "urn:ngm:class:code-generation",
+        "label": "Code Generation"
       }
     ],
     "standardizedBy": [
@@ -378,7 +366,7 @@
         "label": "GGUF Specification"
       },
       {
-        "id": "urn:ngm:class:hugging-face-hub",
+        "id": "urn:ngm:class:hugging-face-model-hub",
         "label": "HuggingFace Hub"
       },
       {
@@ -386,20 +374,8 @@
         "label": "Open AI Chat Completions API"
       },
       {
-        "id": "urn:ngm:class:safetensors-format",
-        "label": "Safetensors Format"
-      },
-      {
-        "id": "urn:ngm:class:hugging-face-hub",
-        "label": "Hugging Face Hub"
-      },
-      {
-        "id": "urn:ngm:class:gguf-format",
-        "label": "GGUF Specification"
-      },
-      {
-        "id": "urn:ngm:class:openai-chat-completions-api",
-        "label": "OpenAI Chat Completions API"
+        "id": "urn:ngm:class:safetensors",
+        "label": "Safetensors"
       }
     ],
     "partOf": [],
@@ -413,8 +389,8 @@
         "label": "AI Companies"
       },
       {
-        "id": "urn:ngm:class:ai-risks",
-        "label": "AI Risks"
+        "id": "urn:ngm:class:ai-risk",
+        "label": "AI Risk"
       },
       {
         "id": "urn:ngm:class:ai-video",
@@ -545,11 +521,6 @@
       "slug": "infra-software-engineering"
     },
     {
-      "id": "urn:ngm:class:machine-learning-discipline-models",
-      "label": "Machine Learning Models",
-      "slug": "machine-learning-discipline-models"
-    },
-    {
       "id": "urn:ngm:class:model",
       "label": "Model",
       "slug": "model"
@@ -658,8 +629,8 @@
         "label": "Real-Time Inference"
       },
       {
-        "id": "urn:ngm:class:model-inference",
-        "label": "Model Inference"
+        "id": "urn:ngm:class:inference",
+        "label": "Inference"
       },
       {
         "id": "urn:ngm:class:scalable-ai-training",
@@ -798,6 +769,10 @@
         "label": "Data Center"
       },
       {
+        "id": "urn:ngm:class:copyright",
+        "label": "Copyright"
+      },
+      {
         "id": "urn:ngm:class:decentralised-storage",
         "label": "Decentralised Storage"
       },
@@ -808,10 +783,6 @@
       {
         "id": "urn:ngm:class:nft",
         "label": "NFT"
-      },
-      {
-        "id": "urn:ngm:class:smart-contract",
-        "label": "Smart Contract"
       }
     ],
     "uses": [
@@ -832,20 +803,20 @@
         "label": "Object Storage"
       },
       {
-        "id": "urn:ngm:class:continuous-integration",
-        "label": "Continuous Integration"
+        "id": "urn:ngm:class:fine-tuning",
+        "label": "Fine-Tuning"
       },
       {
-        "id": "urn:ngm:class:package-manager",
-        "label": "Package Manager"
+        "id": "urn:ngm:class:foundation-model",
+        "label": "Foundation Model"
       },
       {
-        "id": "urn:ngm:class:software-library",
-        "label": "Software Library"
+        "id": "urn:ngm:class:self-supervised-learning",
+        "label": "Self-Supervised Learning"
       },
       {
-        "id": "urn:ngm:class:attention-mechanism",
-        "label": "Attention Mechanism"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       }
     ],
     "supports": [
@@ -956,16 +927,16 @@
         "label": "Tensor Processing Unit"
       },
       {
-        "id": "urn:ngm:class:free-software-movement",
-        "label": "Free Software Movement"
+        "id": "urn:ngm:class:ai-safety",
+        "label": "AI Safety"
       },
       {
-        "id": "urn:ngm:class:inner-source",
-        "label": "Inner Source"
+        "id": "urn:ngm:class:deepfakes",
+        "label": "Deepfakes"
       },
       {
-        "id": "urn:ngm:class:software-commons",
-        "label": "Software Commons"
+        "id": "urn:ngm:class:hallucination",
+        "label": "Hallucination"
       }
     ]
   },
@@ -1039,8 +1010,8 @@
       "label": "Grouped Query Attention"
     },
     {
-      "slug": "hugging-face-hub",
-      "label": "Hugging Face Hub"
+      "slug": "hugging-face-model-hub",
+      "label": "Hugging Face Model Hub"
     },
     {
       "slug": "inference-infrastructure-domain",
@@ -1059,8 +1030,8 @@
       "label": "LLM Inference"
     },
     {
-      "slug": "lo-ra-fine-tuning",
-      "label": "LoRA Fine Tuning"
+      "slug": "low-rank-adaptation",
+      "label": "Low-Rank Adaptation"
     },
     {
       "slug": "local-ai-deployment",
@@ -1115,10 +1086,6 @@
       "label": "safetensors"
     },
     {
-      "slug": "safetensors-format",
-      "label": "safetensors Format"
-    },
-    {
       "slug": "transformers-library",
       "label": "Transformers Library"
     },
@@ -1131,7 +1098,7 @@
       "label": "Agentic Internet"
     },
     {
-      "slug": "agents",
+      "slug": "agent",
       "label": "Agents"
     },
     {
@@ -1201,10 +1168,6 @@
     {
       "slug": "competition-in-ai",
       "label": "Competition in AI"
-    },
-    {
-      "slug": "diffusion-models",
-      "label": "Diffusion Models"
     },
     {
       "slug": "fine-tuning",
@@ -1277,6 +1240,10 @@
       "label": "Language Modeling"
     },
     {
+      "slug": "proprietary-ai",
+      "label": "Proprietary AI"
+    },
+    {
       "slug": "suggested-reading-order",
       "label": "Suggested Reading Order"
     }
@@ -1285,5 +1252,167 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://opensource.org/ai/open-source-ai-definition"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://ai.meta.com/blog/llama-4-multimodal-intelligence"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://huggingface.co/blog/llama4-release"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://huggingface.co/docs/safetensors/index"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://github.com/ggml-org/ggml/blob/master/docs/gguf.md"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2112.10752"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2310.06825"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2401.04088"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2407.21783"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2501.12948"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41586-025-09422-z"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2412.19437"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://qwenlm.github.io/blog/qwen3/"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2412.08905"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://openai.com/open-models"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://mistral.ai/news/mistral-3"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2503.19786"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://github.com/black-forest-labs/flux"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://huggingface.co/stabilityai/stable-diffusion-3.5-large"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2307.04725"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://github.com/Wan-Video/Wan2.2"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://github.com/ggml-org/llama.cpp"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://github.com/ollama/ollama"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2309.06180"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2106.09685"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2305.14314"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://huggingface.co/docs/hub/en/index"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://github.com/comfyanonymous/ComfyUI"
+    },
+    {
+      "id": "30",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/news/commission-publishes-guidelines-providers-general-purpose-ai-models"
+    },
+    {
+      "id": "31",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/general-purpose-ai-models-ai-act-questions-answers"
+    },
+    {
+      "id": "32",
+      "rel": "standard",
+      "resource": "https://ai-act-service-desk.ec.europa.eu/en/taxonomy/term/69"
+    }
+  ]
 }

@@ -23,7 +23,6 @@ enables:
 contrastsWith:
   - urn:ngm:class:digital-divide
   - urn:ngm:class:golden-triangle
-  - urn:ngm:class:digital-divide
 bridgesTo:
   - urn:ngm:class:smart-city
   - urn:ngm:class:data-infrastructure
@@ -33,7 +32,6 @@ uses:
   - urn:ngm:class:enterprise-zone
 supports:
   - urn:ngm:class:research-and-development
-  - urn:ngm:class:workforce-development
   - urn:ngm:class:workforce-development
   - urn:ngm:class:clean-energy-transition
 partOf:

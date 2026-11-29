@@ -16,7 +16,7 @@ hasPart:
   - urn:ngm:class:level-of-detail
   - urn:ngm:class:occlusion-culling
 requires:
-  - urn:ngm:class:graphics-processing-unit
+  - urn:ngm:class:gpu
   - urn:ngm:class:shader
   - urn:ngm:class:graphics-api
 enables:

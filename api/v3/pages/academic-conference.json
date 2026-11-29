@@ -4,18 +4,18 @@
   "slug": "academic-conference",
   "public": true,
   "classIri": "urn:ngm:class:academic-conference",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "An academic conference is a periodic, structured gathering at which researchers present, discuss, and publish peer-reviewed work, serving as the primary mechanism for disseminating new findings, validating scientific claims, and setting research agendas in a discipline. Submissions are evaluated by a programme committee drawn from the research community, with accepted papers published in conference proceedings and delivered through oral presentations, poster sessions, and co-located workshops. In computer science and artificial intelligence specifically, leading venues such as NeurIPS, ICML, CVPR, and ICLR function as the primary records of scientific priority, where peer review, archival publication, and community exchange are tightly coupled rather than mediated solely through journal cycles \u2014 a structural feature that distinguishes the field from most traditional sciences and accelerates the pace at which novel results enter the community.",
+  "definition": "An academic conference is a recurring meeting at which researchers submit work for expert evaluation, present accepted results and discuss them with peers. In computer science and artificial intelligence the conference is itself the archival venue: peer-reviewed papers appear in published proceedings, and acceptance at a small number of flagship meetings carries much of the weight that journal publication carries in other sciences.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:scientific-research",
@@ -163,10 +163,6 @@
       {
         "id": "urn:ngm:class:arxiv",
         "label": "arXiv"
-      },
-      {
-        "id": "urn:ngm:class:openreview",
-        "label": "OpenReview"
       },
       {
         "id": "urn:ngm:class:double-blind-review",
@@ -471,8 +467,8 @@
         "label": "Decentralised Autonomous Organisation"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       }
     ],
     "uses": [
@@ -489,7 +485,7 @@
         "label": "Machine Learning"
       },
       {
-        "id": "urn:ngm:class:conflict-free-replicated-data-type",
+        "id": "urn:ngm:class:crdt",
         "label": "Conflict-Free Replicated Data Type"
       },
       {
@@ -521,8 +517,8 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:agents",
-        "label": "Agents"
+        "id": "urn:ngm:class:agent",
+        "label": "Agent"
       },
       {
         "id": "urn:ngm:class:ai-companies",
@@ -704,6 +700,10 @@
     {
       "slug": "aaai",
       "label": "AAAI"
+    },
+    {
+      "slug": "openreview",
+      "label": "OpenReview"
     }
   ],
   "reviewBinding": {

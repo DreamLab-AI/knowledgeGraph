@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A curated catalogue of open-source and commercial autonomous agent frameworks and projects, spanning general-purpose agents (AutoGPT, BabyAGI, CAMEL), coding agents (GPT Engineer, SWE-Agent), productivity agents, research agents, and DIY framework scaffolds (CrewAI, MetaGPT, AutoGen). The list provides practitioners with an entry point into the rapidly expanding agentic AI ecosystem.",
+  "definition": "An autonomous agent framework catalogue is a classified survey of the open-source and commercial software projects that wrap a large language model in a loop of planning, tool use and memory so that it can pursue a goal with limited human supervision. It groups projects by purpose (general-purpose agents, multi-agent scaffolds, coding agents and memory systems) and records how the field has consolidated since the 2023 wave of experiments.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-application",
@@ -210,5 +210,112 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://github.com/Significant-Gravitas/AutoGPT"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://aiwiki.ai/wiki/autogpt"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2303.17760"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2307.07924v5"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2308.00352"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.microsoft.com/en-us/research/wp-content/uploads/2023/08/LLM_agent.pdf"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://elems.ai/e/ag.json"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://github.com/microsoft/autogen/discussions/7066"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://learn.microsoft.com/en-us/agent-framework/overview/?toc=/dotnet/ai/toc.json&bc=/dotnet/ai/toc.json"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://devblogs.microsoft.com/agent-framework/microsoft-agent-framework-at-build-2026-announce/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://github.com/microsoft/autogen/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://aiwiki.ai/wiki/openhands"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2405.15793"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2310.06770"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://lovable.dev/gpt-engineer"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://sourcegraph.com/blog/sunsetting-cody-future-of-code-intelligence"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2310.08560"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://agentswitchboard.dev/compare?a=semble&b=letta&c=amp"
+    },
+    {
+      "id": "19",
+      "rel": "standard",
+      "resource": "https://www.linuxfoundation.org/press/linux-foundation-announces-the-formation-of-the-Agentic-ai-foundation"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://openai.com/index/agentic-ai-foundation"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.linuxfoundation.org/press/agentic-ai-foundation-announces-four-new-projects-agent-skills-open-responses-openenv-and-opensandbox"
+    }
+  ]
 }

@@ -9,7 +9,7 @@ maturity: draft
 quality: 0.35
 is-a:
   - urn:ngm:class:sc-platform-and-environment
-  - urn:ngm:class:semantic-spatial-web-layer
+  - urn:ngm:class:spatial-web
 hasPart:
   - urn:ngm:class:federated-identity
   - urn:ngm:class:interoperability-protocol
@@ -40,7 +40,7 @@ dependsOn:
   - urn:ngm:class:smart-contract
   - urn:ngm:class:interoperability-standard
 partOf:
-  - urn:ngm:class:semantic-spatial-web-layer
+  - urn:ngm:class:spatial-web
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

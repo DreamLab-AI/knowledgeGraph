@@ -4,7 +4,7 @@
   "slug": "llm-agents",
   "public": true,
   "classIri": "urn:ngm:class:llm-agents",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
@@ -37,8 +37,8 @@
         "label": "Agent Memory"
       },
       {
-        "id": "urn:ngm:class:sandboxed-code-execution",
-        "label": "Sandboxed Code Execution"
+        "id": "urn:ngm:class:sandboxed-execution",
+        "label": "Sandboxed Execution"
       }
     ],
     "enables": [
@@ -113,8 +113,8 @@
         "label": "Retrieval-Augmented Generation"
       },
       {
-        "id": "urn:ngm:class:chain-of-thought-prompting",
-        "label": "Chain-of-Thought Prompting"
+        "id": "urn:ngm:class:chain-of-thought",
+        "label": "Chain of Thought"
       },
       {
         "id": "urn:ngm:class:context-window",
@@ -155,9 +155,9 @@
       "slug": "agent-based-modelling"
     },
     {
-      "id": "urn:ngm:class:ai-agents",
-      "label": "AI Agents",
-      "slug": "ai-agents"
+      "id": "urn:ngm:class:ai-agent",
+      "label": "AI Agent",
+      "slug": "ai-agent"
     },
     {
       "id": "urn:ngm:class:ai-application",
@@ -193,11 +193,6 @@
       "id": "urn:ngm:class:autonomous-agent",
       "label": "Autonomous Agent",
       "slug": "autonomous-agent"
-    },
-    {
-      "id": "urn:ngm:class:complex-systems-science",
-      "label": "Complex Systems Science",
-      "slug": "complex-systems-science"
     },
     {
       "id": "urn:ngm:class:complexity-science",
@@ -327,16 +322,16 @@
         "label": "Tool Use"
       },
       {
+        "id": "urn:ngm:class:computational-modelling",
+        "label": "Computational Modelling"
+      },
+      {
         "id": "urn:ngm:class:discrete-event-simulation",
         "label": "Discrete Event Simulation"
       },
       {
         "id": "urn:ngm:class:scientific-computing",
         "label": "Scientific Computing"
-      },
-      {
-        "id": "urn:ngm:class:simulation",
-        "label": "Simulation"
       }
     ],
     "enables": [
@@ -399,12 +394,12 @@
         "label": "Behavioural Modelling"
       },
       {
-        "id": "urn:ngm:class:computational-modelling",
-        "label": "Computational Modelling"
+        "id": "urn:ngm:class:complex-adaptive-systems",
+        "label": "Complex Adaptive Systems"
       },
       {
-        "id": "urn:ngm:class:scientific-computing",
-        "label": "Scientific Computing"
+        "id": "urn:ngm:class:computational-modelling",
+        "label": "Computational Modelling"
       }
     ],
     "implements": [
@@ -437,8 +432,8 @@
         "label": "Complex Adaptive Systems"
       },
       {
-        "id": "urn:ngm:class:belief-desire-intention",
-        "label": "Belief-Desire-Intention"
+        "id": "urn:ngm:class:active-learning",
+        "label": "Active Learning"
       }
     ],
     "contrastsWith": [
@@ -463,16 +458,16 @@
         "label": "System Dynamics"
       },
       {
-        "id": "urn:ngm:class:chatbots",
-        "label": "Chatbots"
+        "id": "urn:ngm:class:chatbot",
+        "label": "Chatbot"
       },
       {
-        "id": "urn:ngm:class:single-agent-systems",
-        "label": "Single-Agent Systems"
+        "id": "urn:ngm:class:rule-based-systems",
+        "label": "Rule-Based System"
       },
       {
-        "id": "urn:ngm:class:deep-learning",
-        "label": "Deep Learning"
+        "id": "urn:ngm:class:single-agent-system",
+        "label": "Single-Agent System"
       }
     ],
     "bridgesTo": [
@@ -501,7 +496,7 @@
         "label": "Multi-Agent Reinforcement Learning"
       },
       {
-        "id": "urn:ngm:class:multi-agent-systems",
+        "id": "urn:ngm:class:multi-agent-system",
         "label": "Multi-Agent Systems"
       },
       {
@@ -513,10 +508,6 @@
       {
         "id": "urn:ngm:class:agent-communication-protocol",
         "label": "Agent Communication Protocol"
-      },
-      {
-        "id": "urn:ngm:class:chain-of-thought",
-        "label": "Chain of Thought"
       },
       {
         "id": "urn:ngm:class:function-calling",
@@ -541,6 +532,10 @@
       {
         "id": "urn:ngm:class:reinforcement-learning",
         "label": "Reinforcement Learning"
+      },
+      {
+        "id": "urn:ngm:class:autonomous-agent",
+        "label": "Autonomous Agent"
       }
     ],
     "supports": [
@@ -551,6 +546,10 @@
       {
         "id": "urn:ngm:class:prompt-injection",
         "label": "Prompt Injection"
+      },
+      {
+        "id": "urn:ngm:class:crowd-simulation",
+        "label": "Crowd Simulation"
       },
       {
         "id": "urn:ngm:class:digital-twin",
@@ -571,10 +570,6 @@
       {
         "id": "urn:ngm:class:social-simulation",
         "label": "Social Simulation"
-      },
-      {
-        "id": "urn:ngm:class:urban-computing",
-        "label": "Urban Computing"
       }
     ],
     "standardizedBy": [
@@ -617,12 +612,12 @@
         "label": "Artificial Intelligence"
       },
       {
-        "id": "urn:ngm:class:complex-systems-science",
-        "label": "Complex Systems Science"
-      },
-      {
         "id": "urn:ngm:class:complexity-science",
         "label": "Complexity Science"
+      },
+      {
+        "id": "urn:ngm:class:computational-intelligence",
+        "label": "Computational Intelligence"
       },
       {
         "id": "urn:ngm:class:computational-social-science",
@@ -663,12 +658,8 @@
         "label": "AI Agent Payments"
       },
       {
-        "id": "urn:ngm:class:ai-agents",
-        "label": "AI Agents"
-      },
-      {
-        "id": "urn:ngm:class:cognitive-architecture",
-        "label": "Cognitive Architecture"
+        "id": "urn:ngm:class:ai-system",
+        "label": "AI System"
       },
       {
         "id": "urn:ngm:class:computer-vision",
@@ -677,6 +668,10 @@
       {
         "id": "urn:ngm:class:natural-language-processing",
         "label": "Natural Language Processing"
+      },
+      {
+        "id": "urn:ngm:class:orchestration",
+        "label": "Orchestration"
       }
     ]
   },
@@ -705,6 +700,14 @@
     {
       "slug": "dspy",
       "label": "DSPy"
+    },
+    {
+      "slug": "response-generation",
+      "label": "Response Generation"
+    },
+    {
+      "slug": "supervised-automation",
+      "label": "Supervised Automation"
     }
   ],
   "reviewBinding": {

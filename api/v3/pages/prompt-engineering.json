@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Prompt Engineering is the systematic discipline of designing, structuring, and optimising natural language or structured inputs (prompts) to elicit desired behaviours, outputs, and reasoning traces from large language models (LLMs) and other generative AI systems, spanning a hierarchy of techniqu...",
+  "definition": "Prompt Engineering is the practice of designing, structuring and iteratively refining the natural-language or structured inputs (prompts) given to a large language model or other generative AI system, so that it produces accurate, relevant and well-formed outputs without any change to the model's parameters. It covers techniques such as zero-shot and few-shot prompting, chain-of-thought reasoning, system prompts, prompt templates and automated prompt optimisation.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-technique",
@@ -52,6 +52,10 @@
     {
       "id": "urn:ngm:class:applied-artificial-intelligence",
       "label": "Applied Artificial Intelligence"
+    },
+    {
+      "id": "urn:ngm:class:generative-ai-engineering",
+      "label": "Generative AI Engineering"
     }
   ],
   "entityType": "Class",
@@ -104,14 +108,6 @@
         "label": "Zero-Shot Prompting"
       },
       {
-        "id": "urn:ngm:class:system-prompts",
-        "label": "System Prompts"
-      },
-      {
-        "id": "urn:ngm:class:prompt-templates",
-        "label": "Prompt Templates"
-      },
-      {
         "id": "urn:ngm:class:prompt-injection-defence",
         "label": "Prompt Injection Defence"
       }
@@ -126,8 +122,8 @@
         "label": "RLHF"
       },
       {
-        "id": "urn:ngm:class:attention",
-        "label": "Attention"
+        "id": "urn:ngm:class:attention-mechanism",
+        "label": "Attention Mechanism"
       },
       {
         "id": "urn:ngm:class:large-language-model",
@@ -144,6 +140,10 @@
       {
         "id": "urn:ngm:class:transformer-architecture",
         "label": "Transformer Architecture"
+      },
+      {
+        "id": "urn:ngm:class:tokenization",
+        "label": "Tokenization"
       }
     ],
     "enables": [
@@ -164,12 +164,12 @@
         "label": "Agentic Internet"
       },
       {
-        "id": "urn:ngm:class:agents",
-        "label": "Agents"
+        "id": "urn:ngm:class:agent",
+        "label": "Agent"
       },
       {
-        "id": "urn:ngm:class:chatbots",
-        "label": "Chatbots"
+        "id": "urn:ngm:class:chatbot",
+        "label": "Chatbot"
       },
       {
         "id": "urn:ngm:class:cli-multi-agent-systems",
@@ -182,6 +182,10 @@
       {
         "id": "urn:ngm:class:reasoning",
         "label": "Reasoning"
+      },
+      {
+        "id": "urn:ngm:class:reasoning-trace",
+        "label": "Reasoning Trace"
       }
     ],
     "dependsOn": [
@@ -190,8 +194,8 @@
         "label": "Large Language Model"
       },
       {
-        "id": "urn:ngm:class:attention",
-        "label": "Attention"
+        "id": "urn:ngm:class:attention-mechanism",
+        "label": "Attention Mechanism"
       },
       {
         "id": "urn:ngm:class:transformer-architecture",
@@ -212,6 +216,10 @@
       {
         "id": "urn:ngm:class:artificial-general-intelligence",
         "label": "Artificial General Intelligence"
+      },
+      {
+        "id": "urn:ngm:class:instruction-tuning",
+        "label": "Instruction Tuning"
       }
     ],
     "implements": [
@@ -242,6 +250,10 @@
       {
         "id": "urn:ngm:class:self-consistency",
         "label": "Self-Consistency"
+      },
+      {
+        "id": "urn:ngm:class:prompt-caching",
+        "label": "Prompt Caching"
       }
     ],
     "contrastsWith": [
@@ -260,6 +272,10 @@
       {
         "id": "urn:ngm:class:active-learning",
         "label": "Active Learning"
+      },
+      {
+        "id": "urn:ngm:class:prompt-tuning",
+        "label": "Prompt Tuning"
       }
     ],
     "bridgesTo": [],
@@ -319,8 +335,12 @@
         "label": "Cognitive AI"
       },
       {
-        "id": "urn:ngm:class:evaluation-benchmarks-and-leaderboards",
-        "label": "Evaluation benchmarks and leaderboards"
+        "id": "urn:ngm:class:benchmark-evaluation",
+        "label": "Benchmark Evaluation"
+      },
+      {
+        "id": "urn:ngm:class:multimodal-ai-architecture-reasoning",
+        "label": "Multimodal Reasoning"
       }
     ],
     "standardizedBy": [
@@ -337,8 +357,8 @@
         "label": "AI Technology Skills Curriculum"
       },
       {
-        "id": "urn:ngm:class:evaluation-benchmarks-and-leaderboards",
-        "label": "Evaluation benchmarks and leaderboards"
+        "id": "urn:ngm:class:benchmark-evaluation",
+        "label": "Benchmark Evaluation"
       },
       {
         "id": "urn:ngm:class:openai-research-organisation",
@@ -348,16 +368,16 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:agents",
-        "label": "Agents"
+        "id": "urn:ngm:class:agent",
+        "label": "Agent"
       },
       {
         "id": "urn:ngm:class:ai-adoption",
         "label": "AI Adoption"
       },
       {
-        "id": "urn:ngm:class:ai-risks",
-        "label": "AI Risks"
+        "id": "urn:ngm:class:ai-risk",
+        "label": "AI Risk"
       },
       {
         "id": "urn:ngm:class:ai-scrapers",
@@ -372,12 +392,32 @@
         "label": "Bias in Large Language Models"
       },
       {
-        "id": "urn:ngm:class:chatbots",
-        "label": "Chatbots"
+        "id": "urn:ngm:class:chatbot",
+        "label": "Chatbot"
       },
       {
         "id": "urn:ngm:class:cognitive-ai",
         "label": "Cognitive AI"
+      },
+      {
+        "id": "urn:ngm:class:agentic-ai",
+        "label": "Agentic AI"
+      },
+      {
+        "id": "urn:ngm:class:image-generation",
+        "label": "Image Generation"
+      },
+      {
+        "id": "urn:ngm:class:software-engineering",
+        "label": "Software Engineering"
+      },
+      {
+        "id": "urn:ngm:class:context-engineering",
+        "label": "Context Engineering"
+      },
+      {
+        "id": "urn:ngm:class:prompt-injection",
+        "label": "Prompt Injection"
       }
     ]
   },
@@ -455,16 +495,8 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:attention-mechanism",
-        "label": "Attention Mechanism"
-      },
-      {
         "id": "urn:ngm:class:language-model",
         "label": "Language Model"
-      },
-      {
-        "id": "urn:ngm:class:tokenization",
-        "label": "Tokenisation"
       },
       {
         "id": "urn:ngm:class:training-data",
@@ -485,6 +517,14 @@
       {
         "id": "urn:ngm:class:computational-infrastructure",
         "label": "Computational Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:neural-network-architecture",
+        "label": "Neural Network Architecture"
+      },
+      {
+        "id": "urn:ngm:class:optimisation-algorithm",
+        "label": "Optimisation Algorithm"
       }
     ],
     "enables": [
@@ -539,8 +579,12 @@
         "label": "Feature Engineering"
       },
       {
-        "id": "urn:ngm:class:attention-mechanism",
-        "label": "Attention Mechanism"
+        "id": "urn:ngm:class:mechanistic-interpretability",
+        "label": "Mechanistic Interpretability"
+      },
+      {
+        "id": "urn:ngm:class:sparse-autoencoders",
+        "label": "Sparse Autoencoder"
       },
       {
         "id": "urn:ngm:class:natural-language-understanding",
@@ -549,10 +593,6 @@
       {
         "id": "urn:ngm:class:ai-system",
         "label": "AI System"
-      },
-      {
-        "id": "urn:ngm:class:value-alignment",
-        "label": "Value Alignment"
       }
     ],
     "implements": [
@@ -563,6 +603,10 @@
       {
         "id": "urn:ngm:class:direct-preference-optimisation",
         "label": "Direct Preference Optimisation"
+      },
+      {
+        "id": "urn:ngm:class:inverse-reinforcement-learning",
+        "label": "Inverse Reinforcement Learning"
       },
       {
         "id": "urn:ngm:class:reinforcement-learning-from-human-feedback",
@@ -583,10 +627,6 @@
       {
         "id": "urn:ngm:class:bayesian-inference",
         "label": "Bayesian Inference"
-      },
-      {
-        "id": "urn:ngm:class:continual-learning",
-        "label": "Continual Learning"
       }
     ],
     "contrastsWith": [
@@ -633,10 +673,6 @@
         "label": "Knowledge Graph"
       },
       {
-        "id": "urn:ngm:class:knowledge-graphs",
-        "label": "Knowledge Graphs"
-      },
-      {
         "id": "urn:ngm:class:multimodal-ai-architecture-ai",
         "label": "Multimodal AI"
       },
@@ -655,12 +691,16 @@
       {
         "id": "urn:ngm:class:association-rule-learning",
         "label": "Association Rule Learning"
+      },
+      {
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
       }
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:chain-of-thought-prompting",
-        "label": "Chain-of-Thought Prompting"
+        "id": "urn:ngm:class:chain-of-thought",
+        "label": "Chain of Thought"
       },
       {
         "id": "urn:ngm:class:demonstration-selection",
@@ -717,8 +757,8 @@
         "label": "AI Governance"
       },
       {
-        "id": "urn:ngm:class:responsible-ai",
-        "label": "Responsible AI"
+        "id": "urn:ngm:class:ai-governance-framework",
+        "label": "AI Governance Framework"
       },
       {
         "id": "urn:ngm:class:ai-regulation",
@@ -727,8 +767,8 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -769,6 +809,10 @@
         "label": "AI Safety"
       },
       {
+        "id": "urn:ngm:class:ai-safety-research",
+        "label": "AI Safety Research"
+      },
+      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
       }
@@ -777,10 +821,6 @@
       {
         "id": "urn:ngm:class:ai-application",
         "label": "AI Application"
-      },
-      {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
       },
       {
         "id": "urn:ngm:class:neural-network",
@@ -805,6 +845,10 @@
       {
         "id": "urn:ngm:class:mechanistic-interpretability",
         "label": "Mechanistic Interpretability"
+      },
+      {
+        "id": "urn:ngm:class:ai-infrastructure",
+        "label": "AI Infrastructure"
       }
     ]
   },
@@ -990,7 +1034,7 @@
       "label": "Agentic Internet"
     },
     {
-      "slug": "agents",
+      "slug": "agent",
       "label": "Agents"
     },
     {
@@ -1030,7 +1074,7 @@
       "label": "Artificial General Intelligence"
     },
     {
-      "slug": "attention",
+      "slug": "attention-mechanism",
       "label": "Attention"
     },
     {
@@ -1042,7 +1086,7 @@
       "label": "ChatGPT"
     },
     {
-      "slug": "chatbots",
+      "slug": "chatbot",
       "label": "Chatbots"
     },
     {
@@ -1070,12 +1114,8 @@
       "label": "Courses and Training"
     },
     {
-      "slug": "evaluation-benchmarks-and-leaderboards",
-      "label": "Evaluation benchmarks and leaderboards"
-    },
-    {
-      "slug": "human-computer-interaction",
-      "label": "Human-Computer Interaction"
+      "slug": "benchmark-evaluation",
+      "label": "Benchmark Evaluation"
     },
     {
       "slug": "lang-chain",
@@ -1126,10 +1166,6 @@
     {
       "slug": "ai-agent",
       "label": "AI Agent"
-    },
-    {
-      "slug": "ai-agents",
-      "label": "ai agents"
     },
     {
       "slug": "ai-art-generation",
@@ -1248,8 +1284,16 @@
       "label": "GPTs and Custom Assistants"
     },
     {
+      "slug": "helm",
+      "label": "HELM"
+    },
+    {
       "slug": "harness-configuration-packs",
       "label": "Harness Configuration Packs"
+    },
+    {
+      "slug": "healthcare-triage",
+      "label": "Healthcare Triage"
     },
     {
       "slug": "ide-coding-agents",
@@ -1264,20 +1308,32 @@
       "label": "Jailbreaking"
     },
     {
-      "slug": "llm-application-frameworks",
-      "label": "LLM Application Frameworks"
+      "slug": "ksampler",
+      "label": "KSampler"
+    },
+    {
+      "slug": "knowledge-work-augmentation",
+      "label": "Knowledge Work Augmentation"
+    },
+    {
+      "slug": "llm-application-framework",
+      "label": "LLM Application Framework"
     },
     {
       "slug": "large-language-model",
       "label": "Large Language Model"
     },
     {
-      "slug": "lo-ra-do-ra-etc",
-      "label": "LoRA DoRA etc"
+      "slug": "latent-diffusion-pipeline",
+      "label": "Latent Diffusion Pipeline"
     },
     {
       "slug": "local-llm-runtime-platform",
       "label": "Local LLM Runtime Platform"
+    },
+    {
+      "slug": "lo-ra-do-ra-etc",
+      "label": "Low-Rank Adaptation Variants"
     },
     {
       "slug": "ms-phi-models",
@@ -1294,6 +1350,10 @@
     {
       "slug": "open-webui-and-pipelines",
       "label": "Open Webui and Pipelines"
+    },
+    {
+      "slug": "parametric-knowledge",
+      "label": "Parametric Knowledge"
     },
     {
       "slug": "post-hoc-explanation",
@@ -1316,8 +1376,16 @@
       "label": "Proprietary Large Language Models"
     },
     {
-      "slug": "retrieval-augmented-generation-rag",
-      "label": "Retrieval Augmented Generation - RAG"
+      "slug": "retrieval-augmented-generation",
+      "label": "retrieval-augmented generation"
+    },
+    {
+      "slug": "source-attribution",
+      "label": "Source Attribution"
+    },
+    {
+      "slug": "static-inference-pipeline",
+      "label": "Static Inference Pipeline"
     },
     {
       "slug": "text-summarisation",
@@ -1328,6 +1396,10 @@
       "label": "Training and fine tuning"
     },
     {
+      "slug": "word-sense-disambiguation",
+      "label": "Word Sense Disambiguation"
+    },
+    {
       "slug": "zero-shot-prompting",
       "label": "Zero-Shot Prompting"
     }
@@ -1336,5 +1408,207 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "prompt-report-2024",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2406.06608"
+    },
+    {
+      "id": "systematic-survey-2024",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2402.07927"
+    },
+    {
+      "id": "survey-nlp-tasks-2024",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2407.12994"
+    },
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2005.14165"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2203.02155"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2201.11903"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2205.11916"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2406.06608"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2104.08786"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2202.12837"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2404.11018"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2111.02080"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2211.15661"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://transformer-circuits.pub/2022/in-context-learning-and-induction-heads/index.html"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2203.11171"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2305.04091"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2205.10625"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2310.06117"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2305.10601"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2308.09687"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2210.03629"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2211.01910"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2309.16797"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2310.03714"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://openai.com/index/introducing-structured-outputs-in-the-api"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://developers.openai.com/api/docs/guides/reasoning-best-practices"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2005.11401"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2306.05685"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2211.09527"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2302.12173"
+    },
+    {
+      "id": "31",
+      "rel": "standard",
+      "resource": "https://owasp.github.io/www-project-top-10-for-large-language-model-applications/2_0_vulns/LLM01_PromptInjection.html"
+    },
+    {
+      "id": "32",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2403.14720"
+    },
+    {
+      "id": "33",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2404.13208"
+    },
+    {
+      "id": "34",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2212.08073"
+    },
+    {
+      "id": "35",
+      "rel": "reference",
+      "resource": "https://www.ncsc.gov.uk/blog-post/prompt-injection-is-not-sql-injection"
+    },
+    {
+      "id": "36",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2310.11324"
+    },
+    {
+      "id": "37",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2102.09690"
+    }
+  ]
 }

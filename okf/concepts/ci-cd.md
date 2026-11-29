@@ -16,12 +16,15 @@ enables:
   - urn:ngm:class:canary-deployment
   - urn:ngm:class:zero-downtime-deployment
 uses:
-  - urn:ngm:class:automated-testing
+  - urn:ngm:class:test-automation
   - urn:ngm:class:version-control
   - urn:ngm:class:container
+  - urn:ngm:class:data-pipeline
 relatedTo:
   - urn:ngm:class:infrastructure-as-code
   - urn:ngm:class:software-engineering
+  - urn:ngm:class:automation
+  - urn:ngm:class:model-deployment
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:lcr-swarm/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

@@ -3,8 +3,8 @@ okf_version: "0.2"
 type: Class
 title: AGI Timelines
 resource: urn:ngm:class:agi-timelines
-domain: ai
-description: AGI timelines are structured probabilistic forecasts estimating when artificial general intelligence — AI matching or exceeding human cognitive ability across most economically valuable tasks — might be achieved. Such forecasts aggregate expert surveys (AI Impacts ESPAI 2022/2023), compute-scaling extrapolations (biological anchors model, Cotra 2020/2022), benchmark-progress curves (Metaculus, Man
+domain: artificial-intelligence
+description: AGI timelines are probabilistic forecasts of when artificial general intelligence, broadly AI that matches or exceeds human performance across most cognitively demanding work, will exist. They are built from researcher surveys, compute-based models, benchmark and task-length trends, prediction markets and expert forecasting panels. Estimates depend heavily on how AGI is defined, range from the lat
 maturity: emerging
 quality: 0.88
 is-a:
@@ -16,11 +16,12 @@ hasPart:
   - urn:ngm:class:prediction-markets
   - urn:ngm:class:superforecasting
   - urn:ngm:class:performance-benchmarks
+  - urn:ngm:class:uncertainty-quantification
 requires:
   - urn:ngm:class:artificial-general-intelligence
   - urn:ngm:class:scaling-laws
   - urn:ngm:class:model-evaluation
-  - urn:ngm:class:evaluation-benchmarks-and-leaderboards
+  - urn:ngm:class:benchmark-evaluation
   - urn:ngm:class:reasoning
 enables:
   - urn:ngm:class:ai-governance
@@ -36,6 +37,7 @@ dependsOn:
 implements:
   - urn:ngm:class:bayesian-inference
   - urn:ngm:class:time-series-forecasting
+  - urn:ngm:class:probabilistic-forecasting
 contrastsWith:
   - urn:ngm:class:gartner-prediction
 uses:
@@ -56,7 +58,7 @@ supports:
   - urn:ngm:class:ai-safety
   - urn:ngm:class:ai-safety-institute
   - urn:ngm:class:aisi-frontier-ai-safety-framework
-  - urn:ngm:class:alignment
+  - urn:ngm:class:ai-alignment
   - urn:ngm:class:alignment-techniques
 standardizedBy:
   - urn:ngm:class:ai-safety-institute
@@ -66,7 +68,7 @@ relatedTo:
   - urn:ngm:class:ai-safety
   - urn:ngm:class:compute-governance
   - urn:ngm:class:existential-risk
-  - urn:ngm:class:alignment
+  - urn:ngm:class:ai-alignment
   - urn:ngm:class:cognitive-science
   - urn:ngm:class:brain-computer-interfaces
   - urn:ngm:class:economic-impact-of-ai
@@ -74,9 +76,9 @@ relatedTo:
   - urn:ngm:class:transformative-ai
   - urn:ngm:class:frontier-ai
   - urn:ngm:class:robustness
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:23:26Z"}
 ---
 
 # AGI Timelines
 
-AGI timelines are structured probabilistic forecasts estimating when artificial general intelligence — AI matching or exceeding human cognitive ability across most economically valuable tasks — might be achieved. Such forecasts aggregate expert surveys (AI Impacts ESPAI 2022/2023), compute-scaling extrapolations (biological anchors model, Cotra 2020/2022), benchmark-progress curves (Metaculus, Manifold Markets), and Bayesian models of research milestones to produce probability distributions over future dates. As of mid-2026, median estimates cluster in the 2030–2047 range depending on methodology. Timelines are inherently uncertain and contested, and they materially influence AI safety research prioritisation, alignment investment, compute governance thresholds, and public policy.
+AGI timelines are probabilistic forecasts of when artificial general intelligence, broadly AI that matches or exceeds human performance across most cognitively demanding work, will exist. They are built from researcher surveys, compute-based models, benchmark and task-length trends, prediction markets and expert forecasting panels. Estimates depend heavily on how AGI is defined, range from the late 2020s to beyond 2050, and shape safety research priorities, compute governance and economic planning.

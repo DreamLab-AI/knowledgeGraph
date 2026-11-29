@@ -34,7 +34,6 @@ uses:
 standardizedBy:
   - urn:ngm:class:owasp-llm-top-10-2025
   - urn:ngm:class:nist-ai-risk-management-framework
-  - urn:ngm:class:owasp-llm-top-10-2025
 partOf:
   - urn:ngm:class:ai-safety
   - urn:ngm:class:llm-security
@@ -42,10 +41,9 @@ relatedTo:
   - urn:ngm:class:jailbreaking
   - urn:ngm:class:red-teaming
   - urn:ngm:class:social-engineering
-  - urn:ngm:class:alignment
+  - urn:ngm:class:ai-alignment
   - urn:ngm:class:constitutional-ai
   - urn:ngm:class:sql-injection
-  - urn:ngm:class:constitutional-ai
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

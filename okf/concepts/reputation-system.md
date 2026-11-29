@@ -4,7 +4,7 @@ type: Class
 title: Reputation System
 resource: urn:ngm:class:reputation-system
 domain: blockchain
-description: A Reputation System is a decentralised computational infrastructure for aggregating verifiable behavioural signals about network participants into quantified trust scores that enable social coordination in trustless Blockchain environments, spanning algorithmic trust propagation architect...
+description: A reputation system is a mechanism that collects, aggregates and distributes feedback about participants' past behaviour so that others can decide whom to trust, trustworthy conduct is encouraged and dishonest or unskilled participants are deterred. In decentralised and blockchain settings the feedback is typically held as signed attestations or on-chain records tied to an identifier, and combined
 maturity: established
 quality: 0.52
 is-a:
@@ -12,14 +12,12 @@ is-a:
   - urn:ngm:class:decentralised-governance
   - urn:ngm:class:trust-networks
   - urn:ngm:class:social-interaction
-  - urn:ngm:class:decentralised-governance
-  - urn:ngm:class:identity-systems
+  - urn:ngm:class:identity-system
   - urn:ngm:class:feedback-system
 hasPart:
   - urn:ngm:class:ethereum-smart-contract-platform-attestation-service
   - urn:ngm:class:sybil-resistance
   - urn:ngm:class:trust-graph
-  - urn:ngm:class:ethereum-smart-contract-platform-attestation-service
   - urn:ngm:class:aggregation-algorithm
   - urn:ngm:class:credential-registry
   - urn:ngm:class:score-oracle
@@ -35,13 +33,12 @@ enables:
   - urn:ngm:class:dao-governance
   - urn:ngm:class:permissionless-trust
   - urn:ngm:class:reputation-gated-access
-  - urn:ngm:class:social-network-analysis
   - urn:ngm:class:peer-selection
 dependsOn:
   - urn:ngm:class:graph-theory
   - urn:ngm:class:cryptography
   - urn:ngm:class:ethereum
-  - urn:ngm:class:smart-contracts
+  - urn:ngm:class:smart-contract
   - urn:ngm:class:decentralised-identifier
 implements:
   - urn:ngm:class:selective-disclosure
@@ -56,12 +53,15 @@ contrastsWith:
   - urn:ngm:class:platform-reputation
 bridgesTo:
   - urn:ngm:class:control-system
+  - urn:ngm:class:consumer-trust
 uses:
   - urn:ngm:class:ens
   - urn:ngm:class:ipfs
-  - urn:ngm:class:layer-2-networks
+  - urn:ngm:class:layer2
   - urn:ngm:class:soulbound-tokens
   - urn:ngm:class:zero-knowledge-proof
+  - urn:ngm:class:pagerank
+  - urn:ngm:class:attestation
 supports:
   - urn:ngm:class:ethereum-smart-contract-platform-attestation-service
   - urn:ngm:class:farcaster
@@ -81,9 +81,11 @@ relatedTo:
   - urn:ngm:class:digital-identity
   - urn:ngm:class:self-sovereign-identity
   - urn:ngm:class:web3-social
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:reputation-scoring-model
+  - urn:ngm:class:reputation-data
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:00:00Z"}
 ---
 
 # Reputation System
 
-A Reputation System is a decentralised computational infrastructure for aggregating verifiable behavioural signals about network participants into quantified trust scores that enable social coordination in trustless Blockchain environments, spanning algorithmic trust propagation architect...
+A reputation system is a mechanism that collects, aggregates and distributes feedback about participants' past behaviour so that others can decide whom to trust, trustworthy conduct is encouraged and dishonest or unskilled participants are deterred. In decentralised and blockchain settings the feedback is typically held as signed attestations or on-chain records tied to an identifier, and combined by an aggregation algorithm such as EigenTrust, which derives a global trust value from a matrix of normalised local trust scores, while Sybil resistance limits manipulation through fake identities.

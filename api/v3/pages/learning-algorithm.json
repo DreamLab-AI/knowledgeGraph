@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "LearningAlgorithm is a computational procedure that enables a model or agent to improve task performance through exposure to data or environmental interaction, encompassing the full spectrum of paradigms \u2014 supervised learning unsupervised learning (discovering latent structure in unlabelled data ...",
+  "definition": "A learning algorithm is a computational procedure that improves a model's performance on a task by adjusting its parameters or structure in response to data or interaction with an environment. It combines a model, an objective that measures success, an update rule and a source of experience. Families are distinguished by the signal they learn from: labels, structure in unlabelled data, self-generated targets, or rewards.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-technique",
@@ -76,10 +76,6 @@
         "label": "Loss Function"
       },
       {
-        "id": "urn:ngm:class:policy-gradient-methods",
-        "label": "Policy Gradient"
-      },
-      {
         "id": "urn:ngm:class:replay-buffer",
         "label": "Replay Buffer"
       },
@@ -90,14 +86,6 @@
       {
         "id": "urn:ngm:class:actor-network",
         "label": "Actor Network"
-      },
-      {
-        "id": "urn:ngm:class:meta-learning",
-        "label": "Meta-Learner"
-      },
-      {
-        "id": "urn:ngm:class:continual-learning",
-        "label": "Continual Learner"
       }
     ],
     "requires": [
@@ -242,6 +230,10 @@
       {
         "id": "urn:ngm:class:ewc",
         "label": "EWC"
+      },
+      {
+        "id": "urn:ngm:class:proximal-policy-optimisation",
+        "label": "Proximal Policy Optimisation"
       }
     ],
     "contrastsWith": [
@@ -289,16 +281,8 @@
         "label": "Backpropagation"
       },
       {
-        "id": "urn:ngm:class:markov-decision-process",
-        "label": "Markov Decision Processes"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Networks"
-      },
-      {
-        "id": "urn:ngm:class:loss-function",
-        "label": "Contrastive Loss"
       }
     ],
     "supports": [
@@ -579,8 +563,8 @@
         "label": "Reinforcement Learning"
       },
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
         "id": "urn:ngm:class:active-learning",
@@ -588,10 +572,6 @@
       }
     ],
     "contrastsWith": [
-      {
-        "id": "urn:ngm:class:classical-ai",
-        "label": "Classical AI"
-      },
       {
         "id": "urn:ngm:class:satisfiability",
         "label": "Satisfiability"
@@ -631,6 +611,10 @@
         "label": "Association Rule Learning"
       },
       {
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
+      },
+      {
         "id": "urn:ngm:class:data-governance",
         "label": "Data Governance"
       },
@@ -645,10 +629,6 @@
       {
         "id": "urn:ngm:class:smart-grid",
         "label": "Smart Grid"
-      },
-      {
-        "id": "urn:ngm:class:supply-chain-optimisation",
-        "label": "Supply Chain Optimisation"
       }
     ],
     "uses": [
@@ -673,8 +653,8 @@
         "label": "Large Language Model"
       },
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
         "id": "urn:ngm:class:calculus",
@@ -729,8 +709,8 @@
         "label": "ISO/IEC 22989:2022"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -761,10 +741,6 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
       },
@@ -787,6 +763,10 @@
       {
         "id": "urn:ngm:class:cognitive-science",
         "label": "Cognitive Science"
+      },
+      {
+        "id": "urn:ngm:class:computational-creativity",
+        "label": "Computational Creativity"
       }
     ]
   },
@@ -1130,5 +1110,307 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/nature14539"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/323533a0"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1502.05767"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/1968.1972"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1037/h0042519"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1007/BF00994018"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1603.02754"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://papers.nips.cc/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1706.03762"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.nobelprize.org/prizes/physics/2024/press-release/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1007/BF00992696"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1007/BF00992698"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/nature14236"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1412.6980"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1705.08292"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1711.05101"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2302.06675"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2305.14342"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://kellerjordan.github.io/posts/muon/"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2507.11005v1"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2502.16982"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://pytorch.org/blog/using-muon-optimizer-with-deepspeed/"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2606.27153"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1312.6114"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1810.04805"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2005.14165"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2001.08361"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2203.15556"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2111.06377"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2002.05709"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2006.07733"
+    },
+    {
+      "id": "32",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2104.14294"
+    },
+    {
+      "id": "33",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2304.07193"
+    },
+    {
+      "id": "34",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2103.00020"
+    },
+    {
+      "id": "35",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1502.05477"
+    },
+    {
+      "id": "36",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1707.06347"
+    },
+    {
+      "id": "37",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1801.01290"
+    },
+    {
+      "id": "38",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1911.08265"
+    },
+    {
+      "id": "39",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41586-025-08744-2"
+    },
+    {
+      "id": "40",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2203.02155"
+    },
+    {
+      "id": "41",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2305.18290"
+    },
+    {
+      "id": "42",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2212.08073"
+    },
+    {
+      "id": "43",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2402.03300"
+    },
+    {
+      "id": "44",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41586-025-09422-z"
+    },
+    {
+      "id": "45",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1703.03400"
+    },
+    {
+      "id": "46",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1803.02999"
+    },
+    {
+      "id": "47",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1703.05175"
+    },
+    {
+      "id": "48",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1612.00796"
+    },
+    {
+      "id": "49",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1606.04671"
+    },
+    {
+      "id": "50",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1711.05769"
+    },
+    {
+      "id": "51",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1706.08840"
+    },
+    {
+      "id": "52",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2106.09685"
+    },
+    {
+      "id": "53",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/1553374.1553380"
+    },
+    {
+      "id": "54",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1602.05629"
+    },
+    {
+      "id": "55",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1812.06127"
+    },
+    {
+      "id": "56",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1910.06378"
+    },
+    {
+      "id": "57",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1607.00133"
+    },
+    {
+      "id": "58",
+      "rel": "reference",
+      "resource": "https://eprint.iacr.org/2017/281"
+    },
+    {
+      "id": "59",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41586-021-03819-2"
+    },
+    {
+      "id": "60",
+      "rel": "reference",
+      "resource": "https://www.nobelprize.org/prizes/chemistry/2024/press-release/"
+    }
+  ]
 }

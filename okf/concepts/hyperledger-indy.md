@@ -4,7 +4,7 @@ type: Class
 title: Hyperledger Indy
 resource: urn:ngm:class:hyperledger-indy
 domain: blockchain
-description: Hyperledger Indy is the purpose-built, permissioned, Byzantine-fault-tolerant distributed-ledger project hosted by the Linux Foundation-resident Hyperledger Foundation (now consolidated under the LF Decentralized Trust umbrella since June 2024) that provides the canonical reference implem...
+description: Hyperledger Indy is an open-source, permissioned distributed ledger and supporting codebase built to act as a verifiable data registry for decentralised identity. Hosted by LF Decentralized Trust, it records public identifiers, credential schemas, credential definitions and revocation state, while personal data stays off-ledger. Indy underpins the AnonCreds credential format and the did:indy metho
 maturity: established
 quality: 0.52
 is-a:
@@ -13,7 +13,7 @@ is-a:
   - urn:ngm:class:verifiable-data-registry
   - urn:ngm:class:distributed-ledger
   - urn:ngm:class:decentralized-identifier-method
-  - urn:ngm:class:byzantine-fault-tolerant-system
+  - urn:ngm:class:byzantine-fault-tolerance
   - urn:ngm:class:hyperledger-foundation
 hasPart:
   - urn:ngm:class:anon-creds
@@ -41,23 +41,21 @@ enables:
   - urn:ngm:class:unlinkable-credential-presentation
   - urn:ngm:class:revocation-without-correlation
   - urn:ngm:class:issuer-holder-verifier-triangle
-  - urn:ngm:class:credential-verification
   - urn:ngm:class:multi-tenant-identity-ledger
 dependsOn:
   - urn:ngm:class:camenisch-lysyanskaya-signature
   - urn:ngm:class:pedersen-commitment
   - urn:ngm:class:cryptographic-accumulator
-  - urn:ngm:class:practical-byzantine-fault-tolerance
+  - urn:ngm:class:pbft
   - urn:ngm:class:rbft-consensus
   - urn:ngm:class:aardvark-bft
   - urn:ngm:class:pairing-friendly-elliptic-curve
   - urn:ngm:class:bls12-381
 implements:
   - urn:ngm:class:trust-over-ip-stack
-  - urn:ngm:class:w3-c-did-specification
+  - urn:ngm:class:w3-c-did
   - urn:ngm:class:w-3-c-verifiable-credentials-data-model
   - urn:ngm:class:self-sovereign-identity
-  - urn:ngm:class:w3-c-did-specification
   - urn:ngm:class:sovrin-trust-framework
   - urn:ngm:class:zkp-based-anonymous-credentials
 contrastsWith:
@@ -82,32 +80,25 @@ uses:
   - urn:ngm:class:rust-systems-programming-language
   - urn:ngm:class:plenum-consensus
   - urn:ngm:class:zeromq
-  - urn:ngm:class:python-3
   - urn:ngm:class:indy-plenum
   - urn:ngm:class:sovrin-token-deprecated
-  - urn:ngm:class:multisignature
-  - urn:ngm:class:distributed-hash-table
+  - urn:ngm:class:python
 supports:
   - urn:ngm:class:data-minimisation
   - urn:ngm:class:government-digital-identity
   - urn:ngm:class:privacy-preserving-compliance
   - urn:ngm:class:verifiable-credentials
-  - urn:ngm:class:verifiable-credentials
   - urn:ngm:class:cross-border-credential-recognition
-  - urn:ngm:class:data-minimisation
   - urn:ngm:class:eidas-article-6a-wallet-trust-model
 standardizedBy:
   - urn:ngm:class:anon-creds
   - urn:ngm:class:did-method
   - urn:ngm:class:iso-iec-18013-5-m-dl
   - urn:ngm:class:trust-over-ip-stack
-  - urn:ngm:class:w3-c-did-core
-  - urn:ngm:class:w-3-c-verifiable-credentials-data-model-v-2-0
-  - urn:ngm:class:did-method
+  - urn:ngm:class:w3-c-did
+  - urn:ngm:class:w-3-c-verifiable-credentials-data-model
   - urn:ngm:class:did-sov-method-specification
   - urn:ngm:class:sovrin-governance-framework-v2
-  - urn:ngm:class:trust-over-ip-stack
-  - urn:ngm:class:anon-creds
 relatedTo:
   - urn:ngm:class:decentralized-identity-foundation
   - urn:ngm:class:hyperledger-aries
@@ -122,9 +113,9 @@ relatedTo:
   - urn:ngm:class:indicio
   - urn:ngm:class:idunion
   - urn:ngm:class:supply-chain
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T22:00:00Z"}
 ---
 
 # Hyperledger Indy
 
-Hyperledger Indy is the purpose-built, permissioned, Byzantine-fault-tolerant distributed-ledger project hosted by the Linux Foundation-resident Hyperledger Foundation (now consolidated under the LF Decentralized Trust umbrella since June 2024) that provides the canonical reference implem...
+Hyperledger Indy is an open-source, permissioned distributed ledger and supporting codebase built to act as a verifiable data registry for decentralised identity. Hosted by LF Decentralized Trust, it records public identifiers, credential schemas, credential definitions and revocation state, while personal data stays off-ledger. Indy underpins the AnonCreds credential format and the did:indy method. Its flagship public network, Sovrin MainNet, now survives only as a read-only archive.

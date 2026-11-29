@@ -9,7 +9,6 @@ maturity: established
 quality: 0.72
 is-a:
   - urn:ngm:class:layer-2-scaling
-  - urn:ngm:class:blockchain-domain
 hasPart:
   - urn:ngm:class:fraud-proof
   - urn:ngm:class:zero-knowledge-proof

@@ -17,7 +17,7 @@ enables:
   - urn:ngm:class:asset-tokenisation
   - urn:ngm:class:decentralised-finance
   - urn:ngm:class:central-bank-digital-currency
-  - urn:ngm:class:non-fungible-token
+  - urn:ngm:class:nft
 implements:
   - urn:ngm:class:on-chain-governance
 contrastsWith:

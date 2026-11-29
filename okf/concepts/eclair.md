@@ -12,18 +12,15 @@ is-a:
 requires:
   - urn:ngm:class:payment-channel
   - urn:ngm:class:bitcoin-node
-  - urn:ngm:class:htlc
+  - urn:ngm:class:hash-time-locked-contract
 enables:
   - urn:ngm:class:micropayment
   - urn:ngm:class:instant-settlement
   - urn:ngm:class:payment-routing
-  - urn:ngm:class:instant-settlement
 dependsOn:
   - urn:ngm:class:bitcoin
-  - urn:ngm:class:seg-wit
+  - urn:ngm:class:segregated-witness
 implements:
-  - urn:ngm:class:bolt-specifications
-  - urn:ngm:class:lightning-network
   - urn:ngm:class:bolt-specifications
   - urn:ngm:class:lightning-network
 contrastsWith:
@@ -36,10 +33,8 @@ uses:
   - urn:ngm:class:gossip-protocol
   - urn:ngm:class:programming-language
   - urn:ngm:class:akka-framework
-  - urn:ngm:class:programming-language
 supports:
   - urn:ngm:class:phoenix-wallet
-  - urn:ngm:class:payment-network
   - urn:ngm:class:payment-network
 partOf:
   - urn:ngm:class:lightning-network

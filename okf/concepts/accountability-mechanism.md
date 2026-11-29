@@ -14,7 +14,7 @@ enables:
   - urn:ngm:class:transparency
 uses:
   - urn:ngm:class:audit-trail
-  - urn:ngm:class:audit-log
+  - urn:ngm:class:audit-logging
 partOf:
   - urn:ngm:class:accountability-framework
 relatedTo:

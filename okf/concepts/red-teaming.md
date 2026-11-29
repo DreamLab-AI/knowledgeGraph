@@ -19,7 +19,7 @@ requires:
 enables:
   - urn:ngm:class:ai-safety
   - urn:ngm:class:safety-fine-tuning
-  - urn:ngm:class:responsible-ai-deployment
+  - urn:ngm:class:responsible-deployment
 dependsOn:
   - urn:ngm:class:human-evaluation
 contrastsWith:

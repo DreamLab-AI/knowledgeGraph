@@ -15,7 +15,7 @@
     "state": "pending",
     "keys": []
   },
-  "definition": "Collaborative editing is the capability for multiple people to view and modify a shared document simultaneously, with their changes merged consistently and surfaced to all participants in near real time. It relies on concurrency-control techniques such as operational transformation or conflict-free replicated data types to reconcile concurrent edits without conflicts. Combined with presence and cursor awareness, it makes co-authoring across distributed users feel immediate and coherent.",
+  "definition": "Collaborative Document Editing - Real-time or asynchronous shared editing technology enabling multiple distributed users to simultaneously create, modify, and comment on digital documents with live synchronization and version control.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:real-time-collaboration",
@@ -30,7 +30,20 @@
   "qualityScore": 0.62,
   "maturity": "established",
   "relationships": {
-    "hasPart": [],
+    "hasPart": [
+      {
+        "id": "urn:ngm:class:document-comments",
+        "label": "Comments"
+      },
+      {
+        "id": "urn:ngm:class:version-history",
+        "label": "Version History"
+      },
+      {
+        "id": "urn:ngm:class:access-control",
+        "label": "Access Control"
+      }
+    ],
     "requires": [
       {
         "id": "urn:ngm:class:conflict-resolution",
@@ -49,17 +62,34 @@
       {
         "id": "urn:ngm:class:collaboration",
         "label": "Collaboration"
+      },
+      {
+        "id": "urn:ngm:class:distributed-teams",
+        "label": "Distributed Teams"
+      },
+      {
+        "id": "urn:ngm:class:peer-learning",
+        "label": "Peer Learning"
+      },
+      {
+        "id": "urn:ngm:class:knowledge-building",
+        "label": "Knowledge Building"
       }
     ],
     "dependsOn": [],
     "implements": [
       {
-        "id": "urn:ngm:class:conflict-free-replicated-data-type",
+        "id": "urn:ngm:class:crdt",
         "label": "Conflict-Free Replicated Data Type"
       }
     ],
     "contrastsWith": [],
-    "bridgesTo": [],
+    "bridgesTo": [
+      {
+        "id": "urn:ngm:class:remote-collaboration",
+        "label": "Remote Collaboration"
+      }
+    ],
     "uses": [
       {
         "id": "urn:ngm:class:operational-transformation",
@@ -99,6 +129,26 @@
       {
         "id": "urn:ngm:class:presence-awareness",
         "label": "Presence Awareness"
+      },
+      {
+        "id": "urn:ngm:class:dc-workspace-tools",
+        "label": "Workspace Tools"
+      },
+      {
+        "id": "urn:ngm:class:telepresence",
+        "label": "Telepresence"
+      },
+      {
+        "id": "urn:ngm:class:knowledge-co-creation",
+        "label": "Knowledge Co-Creation"
+      },
+      {
+        "id": "urn:ngm:class:remote-collaboration",
+        "label": "Remote Collaboration"
+      },
+      {
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       }
     ]
   },
@@ -137,11 +187,6 @@
       "id": "urn:ngm:class:infrastructure",
       "label": "Infrastructure",
       "slug": "infrastructure"
-    },
-    {
-      "id": "urn:ngm:class:tc-0001-telecollaboration-domain",
-      "label": "TC-0001-telecollaboration-domain",
-      "slug": "tc-0001-telecollaboration-domain"
     },
     {
       "id": "urn:ngm:class:telecollaboration",
@@ -244,8 +289,8 @@
         "label": "Network Infrastructure"
       },
       {
-        "id": "urn:ngm:class:communication-protocols",
-        "label": "TC-0040-Communication-Protocols"
+        "id": "urn:ngm:class:data-centre",
+        "label": "Data Center"
       }
     ],
     "enables": [
@@ -336,8 +381,8 @@
         "label": "Decentralised Autonomous Organisation"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:spatial-computing",
@@ -358,10 +403,6 @@
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:conflict-free-replicated-data-type",
-        "label": "Conflict-Free Replicated Data Type"
-      },
-      {
         "id": "urn:ngm:class:end-to-end-encryption",
         "label": "End-to-End Encryption"
       },
@@ -380,6 +421,10 @@
       {
         "id": "urn:ngm:class:edge-computing",
         "label": "Edge Computing"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       },
       {
         "id": "urn:ngm:class:digital-twin",
@@ -422,8 +467,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       },
       {
         "id": "urn:ngm:class:ieee-std-730",
@@ -448,10 +493,6 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
-      },
-      {
         "id": "urn:ngm:class:metaverse-and-telecollaboration",
         "label": "Metaverse and Telecollaboration"
       },
@@ -472,17 +513,259 @@
         "label": "Communication Technology"
       },
       {
-        "id": "urn:ngm:class:remote-collaboration",
-        "label": "Remote Collaboration"
+        "id": "urn:ngm:class:computer-supported-cooperative-work",
+        "label": "Computer-Supported Cooperative Work"
       },
       {
-        "id": "urn:ngm:class:telepresence",
-        "label": "Telepresence"
+        "id": "urn:ngm:class:groupware",
+        "label": "Groupware"
+      },
+      {
+        "id": "urn:ngm:class:social-software",
+        "label": "Social Software"
       }
     ]
   },
-  "wikilinks": [],
-  "backlinks": [],
+  "wikilinks": [
+    {
+      "slug": "asynchronous-communication",
+      "label": "Asynchronous Communication"
+    },
+    {
+      "slug": "asynchronous-synchronous-communication",
+      "label": "Asynchronous-Synchronous Communication"
+    },
+    {
+      "slug": "change-tracking",
+      "label": "Change Tracking"
+    },
+    {
+      "slug": "cloud-storage",
+      "label": "Cloud Storage"
+    },
+    {
+      "slug": "collaborative-inquiry",
+      "label": "Collaborative Inquiry"
+    },
+    {
+      "slug": "collaborative-research",
+      "label": "Collaborative Research"
+    },
+    {
+      "slug": "collaborative-thinking",
+      "label": "Collaborative Thinking"
+    },
+    {
+      "slug": "collaborative-writing",
+      "label": "Collaborative Writing"
+    },
+    {
+      "slug": "comments",
+      "label": "Comments"
+    },
+    {
+      "slug": "confluence",
+      "label": "Confluence"
+    },
+    {
+      "slug": "connectivism",
+      "label": "Connectivism"
+    },
+    {
+      "slug": "constructivism",
+      "label": "Constructivism"
+    },
+    {
+      "slug": "crdt-conflict-free-replicated-data-type",
+      "label": "CRDT (Conflict-free Replicated Data Type)"
+    },
+    {
+      "slug": "credential-verification",
+      "label": "Credential Verification"
+    },
+    {
+      "slug": "distributed-editing-networks",
+      "label": "Distributed Editing Networks"
+    },
+    {
+      "slug": "distributed-teams",
+      "label": "Distributed Teams"
+    },
+    {
+      "slug": "etherpad",
+      "label": "Etherpad"
+    },
+    {
+      "slug": "google-workspace",
+      "label": "Google Workspace"
+    },
+    {
+      "slug": "hack-md",
+      "label": "HackMD"
+    },
+    {
+      "slug": "high-contrast",
+      "label": "High Contrast"
+    },
+    {
+      "slug": "immutable-document-history",
+      "label": "Immutable Document History"
+    },
+    {
+      "slug": "keyboard-navigation",
+      "label": "Keyboard Navigation"
+    },
+    {
+      "slug": "knowledge-building",
+      "label": "Knowledge Building"
+    },
+    {
+      "slug": "knowledge-co-creation",
+      "label": "Knowledge Co-Creation"
+    },
+    {
+      "slug": "knowledge-creation",
+      "label": "Knowledge Creation"
+    },
+    {
+      "slug": "language-correction",
+      "label": "Language Correction"
+    },
+    {
+      "slug": "metacognition",
+      "label": "Metacognition"
+    },
+    {
+      "slug": "microsoft-office-365",
+      "label": "Microsoft Office 365"
+    },
+    {
+      "slug": "notion",
+      "label": "Notion"
+    },
+    {
+      "slug": "operational-transformation",
+      "label": "Operational Transformation"
+    },
+    {
+      "slug": "peer-feedback",
+      "label": "Peer Feedback"
+    },
+    {
+      "slug": "peer-learning",
+      "label": "Peer Learning"
+    },
+    {
+      "slug": "peer-review",
+      "label": "Peer Review"
+    },
+    {
+      "slug": "plagiarism-detection",
+      "label": "Plagiarism Detection"
+    },
+    {
+      "slug": "quantum-safe-encryption",
+      "label": "Quantum-Safe Encryption"
+    },
+    {
+      "slug": "real-time-cursor",
+      "label": "Real-time Cursor"
+    },
+    {
+      "slug": "remote-collaboration-technology",
+      "label": "Remote Collaboration Technology"
+    },
+    {
+      "slug": "scaffolding",
+      "label": "Scaffolding"
+    },
+    {
+      "slug": "screen-reader-support",
+      "label": "Screen Reader Support"
+    },
+    {
+      "slug": "semantic-collaboration",
+      "label": "Semantic Collaboration"
+    },
+    {
+      "slug": "shared-documents",
+      "label": "Shared Documents"
+    },
+    {
+      "slug": "smart-writing-suggestions",
+      "label": "Smart Writing Suggestions"
+    },
+    {
+      "slug": "social-constructivism",
+      "label": "Social Constructivism"
+    },
+    {
+      "slug": "social-learning",
+      "label": "Social Learning"
+    },
+    {
+      "slug": "suggestions",
+      "label": "Suggestions"
+    },
+    {
+      "slug": "synchronous-communication",
+      "label": "Synchronous Communication"
+    },
+    {
+      "slug": "team-knowledge",
+      "label": "Team Knowledge"
+    },
+    {
+      "slug": "text-resizing",
+      "label": "Text Resizing"
+    },
+    {
+      "slug": "version-control-systems",
+      "label": "Version Control Systems"
+    },
+    {
+      "slug": "version-history",
+      "label": "Version History"
+    },
+    {
+      "slug": "web-socket",
+      "label": "WebSocket"
+    },
+    {
+      "slug": "access-control",
+      "label": "Access Control"
+    },
+    {
+      "slug": "crdt",
+      "label": "CRDT"
+    },
+    {
+      "slug": "remote-collaboration",
+      "label": "Remote Collaboration"
+    },
+    {
+      "slug": "sentiment-analysis",
+      "label": "Sentiment Analysis"
+    },
+    {
+      "slug": "smart-contracts",
+      "label": "Smart Contracts"
+    },
+    {
+      "slug": "telecollaboration",
+      "label": "Telecollaboration"
+    }
+  ],
+  "backlinks": [
+    {
+      "slug": "crdt",
+      "label": "CRDT"
+    },
+    {
+      "slug": "digital-workplace-platform",
+      "label": "Digital Workplace Platform"
+    }
+  ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,

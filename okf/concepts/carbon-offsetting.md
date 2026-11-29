@@ -26,7 +26,7 @@ contrastsWith:
   - urn:ngm:class:carbon-reduction
 bridgesTo:
   - urn:ngm:class:blockchain
-  - urn:ngm:class:smart-contracts
+  - urn:ngm:class:smart-contract
 uses:
   - urn:ngm:class:voluntary-carbon-market
   - urn:ngm:class:emissions-trading-scheme

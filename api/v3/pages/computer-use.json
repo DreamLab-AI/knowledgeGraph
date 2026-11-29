@@ -29,8 +29,8 @@
     "hasPart": [],
     "requires": [
       {
-        "id": "urn:ngm:class:multimodal-ai-architecture",
-        "label": "Multimodal AI Architecture"
+        "id": "urn:ngm:class:multimodal-ai-architecture-ai",
+        "label": "Multimodal AI"
       },
       {
         "id": "urn:ngm:class:tool-use",
@@ -207,10 +207,6 @@
       "label": "AI Agent"
     },
     {
-      "slug": "ai-agents",
-      "label": "ai agents"
-    },
-    {
       "slug": "agent-development-sdks",
       "label": "Agent Development SDKs"
     },
@@ -223,20 +219,28 @@
       "label": "Agent Frameworks"
     },
     {
-      "slug": "agentic-internet",
-      "label": "Agentic Internet"
+      "slug": "agent",
+      "label": "Agent"
     },
     {
-      "slug": "agents",
-      "label": "Agents"
+      "slug": "agentic-internet",
+      "label": "Agentic Internet"
     },
     {
       "slug": "computer-use-and-browser-agents",
       "label": "Computer Use and Browser Agents"
     },
     {
+      "slug": "form-based-interface",
+      "label": "Form-Based Interface"
+    },
+    {
       "slug": "ide-coding-agents",
       "label": "IDE Coding Agents"
+    },
+    {
+      "slug": "supervised-automation",
+      "label": "Supervised Automation"
     }
   ],
   "reviewBinding": {

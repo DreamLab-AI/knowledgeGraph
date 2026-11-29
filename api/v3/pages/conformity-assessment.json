@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Conformity Assessment is a structured set of procedures used to determine whether a product, system, service, or process meets specified requirements defined in regulations, standards, or contractual obligations. In the context of AI and digital systems, it encompasses technical documentation review, testing, auditing, risk analysis, and post-market surveillance carried out either by the developer as a self-assessment or by an accredited third-party notified body. Under frameworks such as the EU AI Act, ISO/IEC 17000-series standards, and NIST guidelines, the conformity declaration produced is a legal and operational precondition for market entry and continued deployment. It inherits procedural principles from product safety certification while adapting them to the probabilistic, data-dependent, and emergent behaviour of machine learning systems.",
+  "definition": "Conformity assessment is the set of demonstration activities (testing, inspection, certification and auditing) used to show that a product, process, system, service or body meets specified requirements set by regulation, standards or contract. In law it is the gate between a manufacturer's claim and market access. For artificial intelligence it adapts product-safety machinery to probabilistic, data-dependent software, most prominently under the EU AI Act.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-governance-and-ethics",
@@ -67,10 +67,6 @@
       {
         "id": "urn:ngm:class:data-governance",
         "label": "Data Governance"
-      },
-      {
-        "id": "urn:ngm:class:market-surveillance",
-        "label": "Post-Market Surveillance"
       }
     ],
     "implements": [
@@ -81,10 +77,6 @@
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
         "label": "NIST AI Risk Management Framework"
-      },
-      {
-        "id": "urn:ngm:class:eu-ai-act",
-        "label": "EU AI Act"
       },
       {
         "id": "urn:ngm:class:iso-iec-17000",
@@ -200,10 +192,6 @@
         "label": "AI Ethics"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
-      },
-      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
       },
@@ -222,6 +210,10 @@
       {
         "id": "urn:ngm:class:algorithmic-accountability",
         "label": "Algorithmic Accountability"
+      },
+      {
+        "id": "urn:ngm:class:algorithmic-bias",
+        "label": "Algorithmic Bias"
       }
     ],
     "requires": [
@@ -288,8 +280,8 @@
         "label": "AI Governance Framework"
       },
       {
-        "id": "urn:ngm:class:ai-transparency-framework",
-        "label": "Ai Transparency Framework"
+        "id": "urn:ngm:class:transparency",
+        "label": "Transparency"
       },
       {
         "id": "urn:ngm:class:ai-governance",
@@ -340,6 +332,10 @@
       "label": "Accountability Event"
     },
     {
+      "slug": "post-market-monitoring",
+      "label": "Post-Market Monitoring"
+    },
+    {
       "slug": "regulatory-compliance",
       "label": "Regulatory Compliance"
     },
@@ -367,6 +363,66 @@
       "id": "sac-agent-ontology-repo",
       "rel": "reference",
       "resource": "https://github.com/s-agent-comm/agent-ontology/tree/750e06d276dd568313a6c03c4e78203887d3fa4b"
+    },
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/73029.html"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/46568.html"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/81230.html"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/navigating-ai-act"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.europarl.europa.eu/legislative-train/spotlight-Simplification%202024-2029/file-digital-omnibus-on-ai"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.winstontaylor.com/insights/ai-act-rules-on-high-risk-ai-delayed-as-ai-digital-omnibus-agreed"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.cencenelec.eu/news-events/news/2025/brief-news/2025-10-23-ai-standardization/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/ai-act-standardisation"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.cencenelec.eu/news-events/news/2026/newsletter/ots-73-etuc/"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/dec_impl/2026/1736/oj/eng"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://github.com/s-agent-comm/agent-ontology/blob/750e06d276dd568313a6c03c4e78203887d3fa4b/ontologies/accountability.ttl"
     }
   ]
 }

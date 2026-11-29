@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Hardware Abstraction is the software engineering principle and architectural practice of interposing a uniform programmatic interface layer between high-level software and the physical characteristics of underlying hardware components, enabling software to operate independently of specific hardware implementations. The abstraction layer translates generic API calls into vendor-specific or device-specific commands, shielding operating systems, runtimes, and applications from the diversity of processor architectures, memory subsystems, I/O controllers, graphics units, and peripheral devices. This principle underpins portability, vendor independence, and long-term maintainability of system software stacks across the full spectrum of computing platforms, from embedded microcontrollers to cloud server farms to spatial-computing headsets. Hardware Abstraction Layers (HALs) are the canonical realisation of this principle in operating systems, device driver frameworks, and graphics APIs.",
+  "definition": "Hardware abstraction is the software design practice of placing a stable, hardware-neutral interface between higher-level software and the physical devices beneath it. Code above the interface calls generic operations, and a per-platform implementation below translates them into the commands a particular processor, bus, controller or accelerator understands. The practice allows operating systems, runtimes and applications to run across diverse hardware, and appears at every level of computing from firmware and kernels to graphics APIs and web browsers.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:software-engineering",
@@ -28,12 +28,8 @@
   "relationships": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:hardware-abstraction-layer-hal",
-        "label": "Hardware Abstraction Layer (HAL)"
-      },
-      {
-        "id": "urn:ngm:class:device-drivers",
-        "label": "Device Driver"
+        "id": "urn:ngm:class:hardware-abstraction-layer",
+        "label": "Hardware Abstraction Layer"
       },
       {
         "id": "urn:ngm:class:device-drivers",
@@ -56,10 +52,6 @@
       {
         "id": "urn:ngm:class:instruction-set-architecture",
         "label": "Instruction Set Architecture"
-      },
-      {
-        "id": "urn:ngm:class:device-drivers",
-        "label": "Device Driver"
       }
     ],
     "enables": [
@@ -78,17 +70,13 @@
       {
         "id": "urn:ngm:class:virtualisation",
         "label": "Virtualisation"
-      },
-      {
-        "id": "urn:ngm:class:portability",
-        "label": "Software Portability"
       }
     ],
     "dependsOn": [],
     "implements": [
       {
-        "id": "urn:ngm:class:application-programming-interface",
-        "label": "Application Programming Interface"
+        "id": "urn:ngm:class:api",
+        "label": "API"
       },
       {
         "id": "urn:ngm:class:posix",
@@ -224,8 +212,8 @@
         "label": "DevOps"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:programming-language",
@@ -284,12 +272,12 @@
         "label": "API Gateway"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:platform-engineering",
@@ -380,6 +368,10 @@
       {
         "id": "urn:ngm:class:type-theory",
         "label": "Type Theory"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -422,8 +414,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -485,5 +477,87 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://learn.microsoft.com/en-us/windows-hardware/drivers/kernel/windows-kernel-mode-hal-library"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://docs.kernel.org/core-api/dma-api-howto.html"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://uefi.org/specifications"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://source.android.com/docs/core/architecture/hal"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://android.googlesource.com/platform/docs/source.android.com/+/e55b3193405187e091a4ac7730ef04360ec04504/en/devices/architecture/index.html"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://source.android.com/docs/core/architecture/hidl"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://source.android.com/docs/core/architecture/aidl/aidl-hals"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://developer.android.com/topic/generic-system-image"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://docs.zephyrproject.org/latest/introduction/index.html"
+    },
+    {
+      "id": "10",
+      "rel": "standard",
+      "resource": "https://www.autosar.org/standards/classic-platform"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://www.khronos.org/news/press"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://gpuweb.github.io/gpuweb/explainer/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://developer.mozilla.org/en-US/docs/Web/API/WebGPU_API"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://rocm.docs.amd.com/projects/HIP/en/latest/"
+    },
+    {
+      "id": "15",
+      "rel": "standard",
+      "resource": "https://www.khronos.org/openxr/"
+    },
+    {
+      "id": "16",
+      "rel": "standard",
+      "resource": "https://www.khronos.org/news/press/khronos-releases-openxr-1.1-to-further-streamline-cross-platform-xr-development"
+    }
+  ]
 }

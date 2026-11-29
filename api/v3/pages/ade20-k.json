@@ -4,18 +4,18 @@
   "slug": "ade20-k",
   "public": true,
   "classIri": "urn:ngm:class:ade20-k",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "ADE20K is a large-scale image segmentation dataset containing over 27,000 images annotated with 150 semantic categories covering both indoor and outdoor scenes, released by MIT CSAIL in 2017. It provides pixel-level semantic, instance, and part-level annotations enabling training and benchmarking of scene parsing and semantic segmentation models. ADE20K serves as the foundational benchmark for the ImageNet Scene Parsing Challenge and has driven significant advances in dense prediction architectures, with state-of-the-art models achieving 62.8 mIoU by 2022 (BEiT-3).",
+  "definition": "ADE20K is a densely annotated scene-understanding dataset from the MIT Computer Vision group at CSAIL. It contains more than 27,000 photographs in which every object and stuff region, and many object parts, are labelled at pixel level using an open vocabulary of thousands of classes. A 150-class subset, SceneParse150, is the standard benchmark for semantic segmentation, and the 847-class variant is widely used to test open-vocabulary methods.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:benchmarks",
@@ -76,6 +76,10 @@
       {
         "id": "urn:ngm:class:places-dataset",
         "label": "Places Dataset"
+      },
+      {
+        "id": "urn:ngm:class:human-annotator",
+        "label": "Human Annotator"
       }
     ],
     "enables": [
@@ -199,8 +203,8 @@
         "label": "Transformer Architecture"
       },
       {
-        "id": "urn:ngm:class:vision-transformers",
-        "label": "Vision Transformers"
+        "id": "urn:ngm:class:vision-transformer",
+        "label": "Vision Transformer"
       },
       {
         "id": "urn:ngm:class:attention-mechanism",
@@ -275,14 +279,14 @@
   },
   "inferredSuperClasses": [
     {
+      "id": "urn:ngm:class:benchmark-evaluation",
+      "label": "Benchmark Evaluation",
+      "slug": "benchmark-evaluation"
+    },
+    {
       "id": "urn:ngm:class:dataset",
       "label": "Dataset",
       "slug": "dataset"
-    },
-    {
-      "id": "urn:ngm:class:evaluation-benchmarks-and-leaderboards",
-      "label": "Evaluation benchmarks and leaderboards",
-      "slug": "evaluation-benchmarks-and-leaderboards"
     },
     {
       "id": "urn:ngm:class:labelled-dataset",
@@ -300,19 +304,9 @@
       "slug": "reproducibility"
     },
     {
-      "id": "urn:ngm:class:ai-evaluation",
-      "label": "AI Evaluation",
-      "slug": "ai-evaluation"
-    },
-    {
       "id": "urn:ngm:class:ai-infrastructure",
       "label": "AI Infrastructure",
       "slug": "ai-infrastructure"
-    },
-    {
-      "id": "urn:ngm:class:ai-research-area",
-      "label": "AI Research Area",
-      "slug": "ai-research-area"
     },
     {
       "id": "urn:ngm:class:ai-technique",
@@ -320,9 +314,9 @@
       "slug": "ai-technique"
     },
     {
-      "id": "urn:ngm:class:capability-assessment",
-      "label": "Capability Assessment",
-      "slug": "capability-assessment"
+      "id": "urn:ngm:class:benchmarking",
+      "label": "Benchmarking",
+      "slug": "benchmarking"
     },
     {
       "id": "urn:ngm:class:computational-modelling",
@@ -335,16 +329,6 @@
       "slug": "data-architecture"
     },
     {
-      "id": "urn:ngm:class:empirical-methodology",
-      "label": "Empirical Methodology",
-      "slug": "empirical-methodology"
-    },
-    {
-      "id": "urn:ngm:class:measurement",
-      "label": "Measurement",
-      "slug": "measurement"
-    },
-    {
       "id": "urn:ngm:class:model-evaluation",
       "label": "Model Evaluation",
       "slug": "model-evaluation"
@@ -355,19 +339,14 @@
       "slug": "quality-assurance"
     },
     {
-      "id": "urn:ngm:class:standardised-testing",
-      "label": "Standardised Testing",
-      "slug": "standardised-testing"
-    },
-    {
       "id": "urn:ngm:class:training-data",
       "label": "Training Data",
       "slug": "training-data"
     },
     {
-      "id": "urn:ngm:class:ai-safety",
-      "label": "AI Safety",
-      "slug": "ai-safety"
+      "id": "urn:ngm:class:ai-research-area",
+      "label": "AI Research Area",
+      "slug": "ai-research-area"
     },
     {
       "id": "urn:ngm:class:artificial-intelligence",
@@ -410,6 +389,11 @@
       "slug": "machine-learning"
     },
     {
+      "id": "urn:ngm:class:performance-optimization",
+      "label": "Performance Optimization",
+      "slug": "performance-optimization"
+    },
+    {
       "id": "urn:ngm:class:scientific-machine-learning",
       "label": "Scientific Machine Learning",
       "slug": "scientific-machine-learning"
@@ -418,11 +402,6 @@
       "id": "urn:ngm:class:software-engineering",
       "label": "Software Engineering",
       "slug": "software-engineering"
-    },
-    {
-      "id": "urn:ngm:class:ai-governance-and-ethics",
-      "label": "AI Governance and Ethics",
-      "slug": "ai-governance-and-ethics"
     },
     {
       "id": "urn:ngm:class:artificial-intelligence-core",
@@ -455,6 +434,11 @@
       "slug": "infrastructure"
     },
     {
+      "id": "urn:ngm:class:optimization-technique",
+      "label": "Optimization Technique",
+      "slug": "optimization-technique"
+    },
+    {
       "id": "urn:ngm:class:scientific-discovery",
       "label": "Scientific Discovery",
       "slug": "scientific-discovery"
@@ -481,12 +465,12 @@
         "label": "Annotation Pipelines"
       },
       {
-        "id": "urn:ngm:class:datasets",
-        "label": "Datasets"
+        "id": "urn:ngm:class:benchmark-evaluation",
+        "label": "Leaderboards"
       },
       {
-        "id": "urn:ngm:class:evaluation-benchmarks-and-leaderboards",
-        "label": "Leaderboards"
+        "id": "urn:ngm:class:dataset",
+        "label": "Dataset"
       },
       {
         "id": "urn:ngm:class:ground-truth-labels",
@@ -541,7 +525,7 @@
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:evaluation-benchmarks-and-leaderboards",
+        "id": "urn:ngm:class:benchmark-evaluation",
         "label": "Leaderboards"
       },
       {
@@ -565,12 +549,12 @@
         "label": "Reproducibility"
       },
       {
-        "id": "urn:ngm:class:benchmark-evaluation",
-        "label": "Benchmark Evaluation"
-      },
-      {
         "id": "urn:ngm:class:capability-evaluation",
         "label": "Capability Evaluation"
+      },
+      {
+        "id": "urn:ngm:class:model-evaluation",
+        "label": "Model Evaluation"
       }
     ],
     "dependsOn": [
@@ -587,6 +571,10 @@
         "label": "Statistical Testing"
       },
       {
+        "id": "urn:ngm:class:data-governance",
+        "label": "Data Governance"
+      },
+      {
         "id": "urn:ngm:class:data-quality",
         "label": "Data Quality"
       },
@@ -595,16 +583,12 @@
         "label": "Human Evaluation"
       },
       {
-        "id": "urn:ngm:class:data-catalogue",
-        "label": "Data Catalogue"
+        "id": "urn:ngm:class:inter-annotator-agreement",
+        "label": "Inter-Annotator Agreement"
       },
       {
-        "id": "urn:ngm:class:data-management",
-        "label": "Data Management"
-      },
-      {
-        "id": "urn:ngm:class:data-management-system",
-        "label": "Data Management System"
+        "id": "urn:ngm:class:construct-validity",
+        "label": "Construct Validity"
       }
     ],
     "implements": [
@@ -629,16 +613,16 @@
         "label": "Benchmarking"
       },
       {
-        "id": "urn:ngm:class:data-ethics",
-        "label": "Data Ethics"
+        "id": "urn:ngm:class:bradley-terry-aggregation",
+        "label": "Bradley-Terry Aggregation"
       },
       {
-        "id": "urn:ngm:class:data-governance-framework",
-        "label": "Data Governance Framework"
+        "id": "urn:ngm:class:contamination-detection",
+        "label": "Contamination Detection"
       },
       {
-        "id": "urn:ngm:class:open-data",
-        "label": "Open Data"
+        "id": "urn:ngm:class:cross-validation",
+        "label": "Cross-Validation"
       }
     ],
     "contrastsWith": [
@@ -659,20 +643,20 @@
         "label": "Overfitting"
       },
       {
-        "id": "urn:ngm:class:benchmark-dataset",
-        "label": "Benchmark Dataset"
+        "id": "urn:ngm:class:a-b-testing",
+        "label": "A-B Testing"
       },
       {
-        "id": "urn:ngm:class:data-lake",
-        "label": "Data Lake"
+        "id": "urn:ngm:class:academic-peer-review",
+        "label": "Academic Peer Review"
       },
       {
-        "id": "urn:ngm:class:data-management-system",
-        "label": "Data Management System"
+        "id": "urn:ngm:class:heuristic-evaluation",
+        "label": "Heuristic Evaluation"
       },
       {
-        "id": "urn:ngm:class:knowledge-graph",
-        "label": "Knowledge Graph"
+        "id": "urn:ngm:class:real-world-deployment-evaluation",
+        "label": "Real-World Deployment Evaluation"
       }
     ],
     "bridgesTo": [
@@ -711,8 +695,8 @@
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:datasets",
-        "label": "Datasets"
+        "id": "urn:ngm:class:dataset",
+        "label": "Dataset"
       },
       {
         "id": "urn:ngm:class:evaluation-metric",
@@ -739,8 +723,8 @@
         "label": "Training Data"
       },
       {
-        "id": "urn:ngm:class:active-learning",
-        "label": "Active Learning"
+        "id": "urn:ngm:class:adversarial-generation",
+        "label": "Adversarial Generation"
       }
     ],
     "supports": [
@@ -769,12 +753,12 @@
         "label": "Software Testing"
       },
       {
-        "id": "urn:ngm:class:computer-vision",
-        "label": "Computer Vision"
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       },
       {
-        "id": "urn:ngm:class:image-classification",
-        "label": "Image Classification"
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
       }
     ],
     "standardizedBy": [
@@ -799,16 +783,16 @@
         "label": "Benchmark Standard"
       },
       {
-        "id": "urn:ngm:class:data-governance",
-        "label": "Data Governance"
+        "id": "urn:ngm:class:evaluation-harness",
+        "label": "EleutherAI lm-evaluation-harness"
       },
       {
-        "id": "urn:ngm:class:data-governance-framework",
-        "label": "Data Governance Framework"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
-        "id": "urn:ngm:class:eu-ai-act",
-        "label": "AI Act"
+        "id": "urn:ngm:class:stanford-crfm-helm",
+        "label": "Stanford CRFM HELM"
       }
     ],
     "partOf": [
@@ -833,16 +817,16 @@
         "label": "Training Data"
       },
       {
+        "id": "urn:ngm:class:simulation",
+        "label": "Simulation"
+      },
+      {
         "id": "urn:ngm:class:enterprise-architecture",
         "label": "Enterprise Architecture"
       },
       {
         "id": "urn:ngm:class:information-architecture",
         "label": "Information Architecture"
-      },
-      {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
       }
     ],
     "relatedTo": [
@@ -1068,5 +1052,92 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/1608.05442"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://github.com/CSAILVision/ADE20K"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://people.csail.mit.edu/bzhou/publication/scene-parse-camera-ready.pdf"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://computervisiononline.com/explains/ade20k/"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "http://sceneparsing.csail.mit.edu/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://ade20k.csail.mit.edu/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.edgepedia.org/ade20k"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://huggingface.co/datasets/1aurent/ADE20K"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://ade20k.csail.mit.edu/terms/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "http://sceneparsing.csail.mit.edu/sceneparsing/README.md"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://paperswithcode.co/benchmark/ade20k"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.codesota.com/benchmark/ade20k"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://codewithpapers.app/sota/semantic-segmentation-on-ade20k"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2508.10104"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/661caac7729aa7d8c6b8ac0d39ccbc6a-Abstract-Conference.html"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2402.08960"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2608.02284v1"
+    }
+  ]
 }

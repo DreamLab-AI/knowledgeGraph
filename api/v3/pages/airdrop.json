@@ -62,8 +62,8 @@
         "label": "Token"
       },
       {
-        "id": "urn:ngm:class:crypto-wallet",
-        "label": "Crypto Wallet"
+        "id": "urn:ngm:class:cryptocurrency-wallet",
+        "label": "Cryptocurrency Wallet"
       }
     ],
     "supports": [
@@ -118,8 +118,16 @@
         "label": "Vesting Schedule"
       },
       {
+        "id": "urn:ngm:class:incentive-structures",
+        "label": "Incentive Structure"
+      },
+      {
         "id": "urn:ngm:class:staking",
         "label": "Staking"
+      },
+      {
+        "id": "urn:ngm:class:token",
+        "label": "Token Supply Mechanics"
       },
       {
         "id": "urn:ngm:class:token-bonding-curve",
@@ -136,14 +144,6 @@
       {
         "id": "urn:ngm:class:token-supply",
         "label": "Token Supply"
-      },
-      {
-        "id": "urn:ngm:class:automated-market-maker",
-        "label": "Automated Market Maker"
-      },
-      {
-        "id": "urn:ngm:class:blockchain-economics",
-        "label": "Blockchain Economics"
       }
     ],
     "requires": [
@@ -160,8 +160,16 @@
         "label": "Consensus Mechanism"
       },
       {
+        "id": "urn:ngm:class:cryptocurrency",
+        "label": "Cryptocurrency"
+      },
+      {
         "id": "urn:ngm:class:smart-contract",
         "label": "Smart Contract"
+      },
+      {
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
       },
       {
         "id": "urn:ngm:class:cryptographic-hash-function",
@@ -170,10 +178,6 @@
       {
         "id": "urn:ngm:class:distributed-consensus",
         "label": "Distributed Consensus"
-      },
-      {
-        "id": "urn:ngm:class:peer-to-peer-network",
-        "label": "Peer-to-Peer Network"
       }
     ],
     "enables": [
@@ -190,36 +194,54 @@
         "label": "Decentralised Autonomous Organisation"
       },
       {
+        "id": "urn:ngm:class:decentralised-governance",
+        "label": "Decentralised Governance"
+      },
+      {
+        "id": "urn:ngm:class:liquidity-mining",
+        "label": "Liquidity Mining"
+      },
+      {
+        "id": "urn:ngm:class:network-incentives",
+        "label": "Network Incentives"
+      },
+      {
         "id": "urn:ngm:class:payment-system",
         "label": "Payment System"
       },
       {
         "id": "urn:ngm:class:play-to-earn-p2-e",
         "label": "Play-to-Earn"
-      },
-      {
-        "id": "urn:ngm:class:cryptocurrency",
-        "label": "Cryptocurrency"
-      },
-      {
-        "id": "urn:ngm:class:digital-asset",
-        "label": "Digital Asset"
-      },
-      {
-        "id": "urn:ngm:class:supply-chain-transparency",
-        "label": "Supply Chain Transparency"
       }
     ],
     "dependsOn": [
       {
         "id": "urn:ngm:class:vesting-schedule",
         "label": "Vesting Schedule"
+      },
+      {
+        "id": "urn:ngm:class:game-theory",
+        "label": "Game Theory"
+      },
+      {
+        "id": "urn:ngm:class:mechanism-design",
+        "label": "Mechanism Design"
+      }
+    ],
+    "implements": [
+      {
+        "id": "urn:ngm:class:deflationary-token",
+        "label": "Deflationary Mechanism"
+      },
+      {
+        "id": "urn:ngm:class:monetary-policy",
+        "label": "Monetary Policy"
       }
     ],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:ico",
-        "label": "ICO"
+        "id": "urn:ngm:class:central-bank-digital-currency",
+        "label": "Central Bank Digital Currency"
       },
       {
         "id": "urn:ngm:class:centralised-finance",
@@ -228,12 +250,24 @@
       {
         "id": "urn:ngm:class:fiat-currency",
         "label": "Fiat Currency"
+      },
+      {
+        "id": "urn:ngm:class:centralised-database",
+        "label": "Centralised Database"
+      },
+      {
+        "id": "urn:ngm:class:traditional-financial-system",
+        "label": "Traditional Financial System"
       }
     ],
     "bridgesTo": [
       {
         "id": "urn:ngm:class:initial-coin-offering",
         "label": "Initial Coin Offering"
+      },
+      {
+        "id": "urn:ngm:class:behavioural-economics",
+        "label": "Behavioural Economics"
       },
       {
         "id": "urn:ngm:class:digital-economy",
@@ -248,20 +282,16 @@
         "label": "Incentive Alignment"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:regulatory-compliance",
+        "label": "Regulatory Compliance"
+      },
+      {
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:ai-energy-optimisation",
         "label": "AI Energy Optimisation"
-      },
-      {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
-      },
-      {
-        "id": "urn:ngm:class:telecollaboration",
-        "label": "Telecollaboration"
       }
     ],
     "uses": [
@@ -274,8 +304,20 @@
         "label": "Game Theory"
       },
       {
+        "id": "urn:ngm:class:governance-token",
+        "label": "Governance Token"
+      },
+      {
         "id": "urn:ngm:class:mechanism-design",
         "label": "Mechanism Design"
+      },
+      {
+        "id": "urn:ngm:class:mev",
+        "label": "MEV"
+      },
+      {
+        "id": "urn:ngm:class:utility-token",
+        "label": "Utility Token"
       },
       {
         "id": "urn:ngm:class:cryptographic-commitment",
@@ -290,12 +332,30 @@
       {
         "id": "urn:ngm:class:cryptocurrency",
         "label": "Cryptocurrency"
+      },
+      {
+        "id": "urn:ngm:class:decentralised-finance",
+        "label": "Decentralised Finance"
+      },
+      {
+        "id": "urn:ngm:class:proof-of-stake",
+        "label": "Proof of Stake"
+      }
+    ],
+    "standardizedBy": [
+      {
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
       }
     ],
     "partOf": [
       {
         "id": "urn:ngm:class:tokenomics",
         "label": "Tokenomics"
+      },
+      {
+        "id": "urn:ngm:class:blockchain-economics",
+        "label": "Blockchain Economics"
       }
     ],
     "relatedTo": [
@@ -304,8 +364,12 @@
         "label": "Governance Token"
       },
       {
-        "id": "urn:ngm:class:token-economics",
-        "label": "Token Economics"
+        "id": "urn:ngm:class:automated-market-maker",
+        "label": "Automated Market Maker"
+      },
+      {
+        "id": "urn:ngm:class:blockchain-economics",
+        "label": "Blockchain Economics"
       },
       {
         "id": "urn:ngm:class:decentralised-exchange",
@@ -324,12 +388,8 @@
         "label": "NFT"
       },
       {
-        "id": "urn:ngm:class:bc-protocol-and-consensus",
-        "label": "Protocol and Consensus"
-      },
-      {
-        "id": "urn:ngm:class:blockchain-governance",
-        "label": "Blockchain Governance"
+        "id": "urn:ngm:class:real-world-asset-tokenisation",
+        "label": "Real-World Asset Tokenisation"
       }
     ]
   },

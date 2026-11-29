@@ -47,10 +47,6 @@
       {
         "id": "urn:ngm:class:algorithmic-transparency",
         "label": "Algorithmic Transparency"
-      },
-      {
-        "id": "urn:ngm:class:content-moderation",
-        "label": "Moderation Infrastructure"
       }
     ],
     "enables": [
@@ -344,6 +340,12 @@
         "label": "Digital Twin"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:ai-governance-and-ethics",
@@ -384,8 +386,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -398,11 +400,7 @@
         "label": "Cybersecurity"
       },
       {
-        "id": "urn:ngm:class:intellectual-property",
-        "label": "Intellectual Property"
-      },
-      {
-        "id": "urn:ngm:class:intellectual-property-rights-framework",
+        "id": "urn:ngm:class:intellectual-property-rights",
         "label": "Intellectual Property"
       },
       {
@@ -420,6 +418,10 @@
       {
         "id": "urn:ngm:class:multi-stakeholder-governance",
         "label": "Multi-Stakeholder Governance"
+      },
+      {
+        "id": "urn:ngm:class:public-administration",
+        "label": "Public Administration"
       }
     ]
   },
@@ -483,8 +485,24 @@
       "label": "ETSI Domain: Ethics & Law"
     },
     {
+      "slug": "enforcement",
+      "label": "Enforcement"
+    },
+    {
+      "slug": "liability",
+      "label": "Liability"
+    },
+    {
+      "slug": "online-safety",
+      "label": "Online Safety"
+    },
+    {
       "slug": "policy-enforcement",
       "label": "Policy Enforcement"
+    },
+    {
+      "slug": "technology-policy",
+      "label": "Technology Policy"
     }
   ],
   "reviewBinding": {

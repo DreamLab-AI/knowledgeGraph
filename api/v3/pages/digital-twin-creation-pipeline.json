@@ -57,10 +57,6 @@
       {
         "id": "urn:ngm:class:virtual-replica",
         "label": "Virtual Replica Creation"
-      },
-      {
-        "id": "urn:ngm:class:virtual-replica",
-        "label": "Virtual Replica Creation"
       }
     ],
     "dependsOn": [],
@@ -228,8 +224,8 @@
         "label": "API Gateway"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       }
     ],
     "dependsOn": [
@@ -238,7 +234,7 @@
         "label": "Asset Management System"
       },
       {
-        "id": "urn:ngm:class:ci-cd-automation",
+        "id": "urn:ngm:class:ci-cd",
         "label": "CI/CD Pipeline"
       }
     ],

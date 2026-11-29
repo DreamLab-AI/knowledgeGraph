@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A rigid mechanical structural component in a robotic manipulator or kinematic chain that connects two consecutive joints and transmits motion and forces between them, characterized by fixed geometric and inertial properties including length, mass, center of mass location, and inertia tensor, desc...",
+  "definition": "A robot link is the rigid body in a manipulator or other kinematic chain that joins two consecutive joints and carries motion and load between them. Its geometry fixes the reach and workspace of the machine, while its mass, centre of mass and inertia tensor govern the dynamics and the torque the actuators must supply. Link design trades stiffness against moving mass, using materials, structural optimisation and increasingly embedded sensing.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:robo-actuation-and-control",
@@ -66,10 +66,6 @@
       {
         "id": "urn:ngm:class:surfacefinish",
         "label": "SurfaceFinish"
-      },
-      {
-        "id": "urn:ngm:class:mountinginterface",
-        "label": "MountingInterface"
       }
     ],
     "requires": [
@@ -92,20 +88,12 @@
       {
         "id": "urn:ngm:class:vibrationdamping",
         "label": "VibrationDamping"
-      },
-      {
-        "id": "urn:ngm:class:thermal-management",
-        "label": "ThermalManagement"
       }
     ],
     "enables": [
       {
         "id": "urn:ngm:class:kinematic-chain",
         "label": "Kinematic Chain"
-      },
-      {
-        "id": "urn:ngm:class:kinematic-chain",
-        "label": "KinematicChain"
       },
       {
         "id": "urn:ngm:class:forcetransmission",
@@ -209,11 +197,6 @@
       "id": "urn:ngm:class:control-system",
       "label": "Control System",
       "slug": "control-system"
-    },
-    {
-      "id": "urn:ngm:class:cyber-physical-system",
-      "label": "Cyber Physical System",
-      "slug": "cyber-physical-system"
     },
     {
       "id": "urn:ngm:class:cyber-physical-systems",
@@ -364,11 +347,6 @@
       "id": "urn:ngm:class:simulation",
       "label": "Simulation",
       "slug": "simulation"
-    },
-    {
-      "id": "urn:ngm:class:technology-domain",
-      "label": "Technology Domain",
-      "slug": "technology-domain"
     },
     {
       "id": "urn:ngm:class:ai-technique",
@@ -559,7 +537,7 @@
         "label": "Quasi-Direct Drive"
       },
       {
-        "id": "urn:ngm:class:series-elastic-actuation",
+        "id": "urn:ngm:class:series-elastic-actuator",
         "label": "Series Elastic Actuation"
       },
       {
@@ -619,11 +597,11 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
-        "id": "urn:ngm:class:agents",
+        "id": "urn:ngm:class:agent",
         "label": "Intelligent Agents"
       },
       {
@@ -683,10 +661,6 @@
         "label": "Humanoid Robot"
       },
       {
-        "id": "urn:ngm:class:humanoid-robots",
-        "label": "Humanoid Robots"
-      },
-      {
         "id": "urn:ngm:class:industrial-robot",
         "label": "Industrial Manipulators"
       },
@@ -701,6 +675,10 @@
       {
         "id": "urn:ngm:class:soft-robotics",
         "label": "Soft Robotics"
+      },
+      {
+        "id": "urn:ngm:class:space-robotics",
+        "label": "Space Robotics"
       }
     ],
     "standardizedBy": [
@@ -828,12 +806,12 @@
       "label": "InertialFrame"
     },
     {
-      "slug": "iso-8373-robotics-vocabulary",
-      "label": "ISO 8373 Robotics Vocabulary"
+      "slug": "iso-8373",
+      "label": "ISO 8373"
     },
     {
-      "slug": "iso-9283-manipulating-industrial-robots-performance-criteria",
-      "label": "ISO 9283 Manipulating Industrial Robots Performance Criteria"
+      "slug": "iso-9283",
+      "label": "ISO 9283"
     },
     {
       "slug": "kinematic-chain",
@@ -913,5 +891,72 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/75539.html"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1115/1.4011045"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://ieeexplore.ieee.org/document/1087552"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/JRA.1987.1087145"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.universal-robots.com/manuals/EN/HTML/SW5_19/Content/prod-usr-man/complianceUR5e/H_g5_sections/appendix_g5/tech_spec_sheet.htm"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1243/PIME_PROC_1965_180_029_02"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1007/978-3-642-25486-4_25"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.degruyterbrill.com/document/doi/10.1515/jmdai-2023-0006/html"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://pureportal.strath.ac.uk/en/publications/the-design-of-a-robotic-arm-link-using-functionally-graded-materi/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/56E96C2745C8A2A4194BC5C1015A8764/S2732527X24001901a.pdf/topology-optimisation-of-multiple-robot-links-considering-screw-connections.pdf"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.mdpi.com/2504-477X/10/3/158/pdf"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/90762.html"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/pdf/2602.17822"
+    }
+  ]
 }

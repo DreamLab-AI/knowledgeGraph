@@ -4,7 +4,7 @@ type: Class
 title: Embodied AI
 resource: urn:ngm:class:embodied-ai
 domain: artificial-intelligence
-description: Embodied AI is a research paradigm holding that intelligence emerges from the continuous sensorimotor interaction of an agent with its physical or simulated environment, rather than from purely symbolic or disembodied language-based reasoning. Embodied agents perceive the world through sensors — cameras, proprioceptive IMUs, force-torque sensors, tactile arrays — and act upon it through actuators,
+description: Embodied AI is the study and engineering of artificial agents that perceive and act through a body, physical or simulated, and learn from the consequences of their actions. Its premise is that competence in the physical world comes from closed-loop sensorimotor interaction, not from passive training on text or images alone. It joins robotics, machine learning and cognitive science, and has recentl
 maturity: emerging
 quality: 0.74
 is-a:
@@ -19,7 +19,8 @@ hasPart:
   - urn:ngm:class:world-model
   - urn:ngm:class:embodied-ai-simulation
   - urn:ngm:class:sensor-fusion
-  - urn:ngm:class:robotic-manipulation
+  - urn:ngm:class:manipulation
+  - urn:ngm:class:vision-language-action-models
 requires:
   - urn:ngm:class:simulation
   - urn:ngm:class:reinforcement-learning
@@ -30,7 +31,7 @@ enables:
   - urn:ngm:class:robot-learning
   - urn:ngm:class:sim-to-real-transfer
   - urn:ngm:class:autonomous-navigation
-  - urn:ngm:class:robotic-manipulation
+  - urn:ngm:class:manipulation
   - urn:ngm:class:grounded-language-understanding
   - urn:ngm:class:autonomous-robot
   - urn:ngm:class:collaborative-systems-modality-robot
@@ -62,21 +63,21 @@ uses:
   - urn:ngm:class:domain-randomisation
   - urn:ngm:class:transformer-architecture
   - urn:ngm:class:contrastive-learning
-  - urn:ngm:class:embeddings
+  - urn:ngm:class:embedding
   - urn:ngm:class:reinforcement-learning-from-human-feedback
 supports:
   - urn:ngm:class:autonomous-navigation
-  - urn:ngm:class:robotic-manipulation
+  - urn:ngm:class:manipulation
   - urn:ngm:class:surgical-robotics
   - urn:ngm:class:agricultural-robotics
   - urn:ngm:class:autonomous-mobile-robots
+  - urn:ngm:class:humanoid-robotics
 standardizedBy:
   - urn:ngm:class:robot-operating-system
   - urn:ngm:class:openai-research-organisation
   - urn:ngm:class:open-x-embodiment-dataset
 relatedTo:
   - urn:ngm:class:embodied-ai-simulation
-  - urn:ngm:class:robotics
   - urn:ngm:class:situated-cognition
   - urn:ngm:class:cognitive-science
   - urn:ngm:class:world-model
@@ -84,9 +85,9 @@ relatedTo:
   - urn:ngm:class:digital-twin
   - urn:ngm:class:autonomous-vehicle
   - urn:ngm:class:multi-agent-system
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Embodied AI
 
-Embodied AI is a research paradigm holding that intelligence emerges from the continuous sensorimotor interaction of an agent with its physical or simulated environment, rather than from purely symbolic or disembodied language-based reasoning. Embodied agents perceive the world through sensors — cameras, proprioceptive IMUs, force-torque sensors, tactile arrays — and act upon it through actuators, learning to navigate, manipulate objects, and cooperate via reinforcement learning or imitation learning in physics simulators. The field unifies robotics, cognitive science, and deep learning, with applications spanning household manipulation, autonomous navigation, humanoid motor control, and grounded natural language understanding. A central hypothesis is that richer, more transferable representations arise from interactive physical engagement with an environment rather than from passive statistical learning over corpora.
+Embodied AI is the study and engineering of artificial agents that perceive and act through a body, physical or simulated, and learn from the consequences of their actions. Its premise is that competence in the physical world comes from closed-loop sensorimotor interaction, not from passive training on text or images alone. It joins robotics, machine learning and cognitive science, and has recently converged on pretrained foundation models used as robot control policies.

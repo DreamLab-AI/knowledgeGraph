@@ -26,7 +26,6 @@ contrastsWith:
 uses:
   - urn:ngm:class:rasterization
   - urn:ngm:class:gpu
-  - urn:ngm:class:rasterization
 supports:
   - urn:ngm:class:xr
   - urn:ngm:class:virtual-reality

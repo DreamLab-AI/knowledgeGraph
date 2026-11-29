@@ -52,8 +52,8 @@
         "label": "Sensor Fusion"
       },
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
       },
       {
         "id": "urn:ngm:class:localisation",
@@ -68,8 +68,8 @@
         "label": "Autonomous Vehicle Perception"
       },
       {
-        "id": "urn:ngm:class:robot-perception",
-        "label": "Robot Perception"
+        "id": "urn:ngm:class:robotics-perception",
+        "label": "Robotics Perception"
       }
     ],
     "dependsOn": [
@@ -135,7 +135,7 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:imu",
+        "id": "urn:ngm:class:inertial-measurement-unit",
         "label": "IMU"
       },
       {
@@ -219,7 +219,7 @@
         "label": "Temporal Calibration"
       },
       {
-        "id": "urn:ngm:class:imu",
+        "id": "urn:ngm:class:inertial-measurement-unit",
         "label": "IMU"
       },
       {
@@ -235,8 +235,8 @@
         "label": "Sensor Fusion"
       },
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
       }
     ],
     "requires": [
@@ -245,16 +245,12 @@
         "label": "Error Model"
       },
       {
-        "id": "urn:ngm:class:ground-truth",
-        "label": "Ground Truth"
-      },
-      {
         "id": "urn:ngm:class:ground-truth-labels",
         "label": "Ground Truth"
       },
       {
-        "id": "urn:ngm:class:actuators",
-        "label": "Actuators"
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
       },
       {
         "id": "urn:ngm:class:control-system",
@@ -265,12 +261,16 @@
         "label": "Kinematics"
       },
       {
-        "id": "urn:ngm:class:sensors",
-        "label": "Sensors"
+        "id": "urn:ngm:class:sensor",
+        "label": "Sensor"
       },
       {
         "id": "urn:ngm:class:agile-software-development",
         "label": "Agile Methodology"
+      },
+      {
+        "id": "urn:ngm:class:code-review",
+        "label": "Code Review"
       }
     ],
     "enables": [
@@ -391,7 +391,7 @@
         "label": "Fiducial Marker"
       },
       {
-        "id": "urn:ngm:class:imu",
+        "id": "urn:ngm:class:inertial-measurement-unit",
         "label": "IMU"
       },
       {
@@ -421,12 +421,12 @@
         "label": "Autonomous Driving"
       },
       {
-        "id": "urn:ngm:class:medical-imaging",
-        "label": "Medical Imaging"
+        "id": "urn:ngm:class:manipulation",
+        "label": "Manipulation"
       },
       {
-        "id": "urn:ngm:class:robotic-manipulation",
-        "label": "Robotic Manipulation"
+        "id": "urn:ngm:class:medical-imaging",
+        "label": "Medical Imaging"
       },
       {
         "id": "urn:ngm:class:business-process-management",
@@ -475,8 +475,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [

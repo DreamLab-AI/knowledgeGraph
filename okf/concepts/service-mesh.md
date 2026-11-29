@@ -8,7 +8,7 @@ description: A service mesh is a dedicated infrastructure layer for managing ser
 maturity: established
 quality: 0.8
 is-a:
-  - urn:ngm:class:microservices-architecture
+  - urn:ngm:class:microservices
 hasPart:
   - urn:ngm:class:control-plane
   - urn:ngm:class:sidecar-proxy
@@ -35,10 +35,8 @@ uses:
 supports:
   - urn:ngm:class:traffic-management
 partOf:
-  - urn:ngm:class:microservices-architecture
-  - urn:ngm:class:cloud-native
-relatedTo:
   - urn:ngm:class:microservices
+  - urn:ngm:class:cloud-native
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

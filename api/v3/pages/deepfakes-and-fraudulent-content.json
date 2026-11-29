@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Deepfakes and fraudulent content denote synthetic audio, image, video and text artefacts produced by deep generative models (notably GAN-based face-swap pipelines DeepFaceLab/Faceswap/StyleGAN3, diffusion-based face-conditioning ReActor/Roop/InstantID/PhotoMaker/IP-Adapter-Face, lip-sync video ge...",
+  "definition": "Deepfakes are synthetic images, video and audio, produced by deep generative models, that depict a real person saying or doing something they did not. Used adversarially, they underpin fraud, impersonation, election interference and non-consensual intimate imagery. The term covers face swaps, lip-synced video, cloned voices and real-time avatars. The same techniques also serve consensual uses, so consent and disclosure, not technique, separate legitimate synthetic media from abuse.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-application",
@@ -60,10 +60,6 @@
         "label": "Face Swap"
       },
       {
-        "id": "urn:ngm:class:voice-cloning",
-        "label": "Voice Clone"
-      },
-      {
         "id": "urn:ngm:class:lip-sync-generation",
         "label": "Lip Sync Generation"
       },
@@ -104,6 +100,10 @@
       {
         "id": "urn:ngm:class:target-identity-reference",
         "label": "Target Identity Reference"
+      },
+      {
+        "id": "urn:ngm:class:generative-model",
+        "label": "Generative Model"
       }
     ],
     "enables": [
@@ -142,12 +142,12 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:generative-adversarial-networks",
-        "label": "Generative Adversarial Networks"
+        "id": "urn:ngm:class:generative-adversarial-network",
+        "label": "Generative Adversarial Network"
       },
       {
-        "id": "urn:ngm:class:diffusion-models",
-        "label": "Diffusion Models"
+        "id": "urn:ngm:class:diffusion-model",
+        "label": "Diffusion Model"
       },
       {
         "id": "urn:ngm:class:autoencoder",
@@ -190,10 +190,6 @@
       {
         "id": "urn:ngm:class:real-time-puppetry",
         "label": "Real-Time Puppetry"
-      },
-      {
-        "id": "urn:ngm:class:voice-cloning",
-        "label": "Voice Cloning Attack"
       }
     ],
     "contrastsWith": [
@@ -239,10 +235,6 @@
       {
         "id": "urn:ngm:class:deepfacelab",
         "label": "DeepFaceLab"
-      },
-      {
-        "id": "urn:ngm:class:face-swap",
-        "label": "FaceSwap"
       },
       {
         "id": "urn:ngm:class:reactor",
@@ -301,8 +293,8 @@
         "label": "ISO 22144"
       },
       {
-        "id": "urn:ngm:class:uk-online-safety-act",
-        "label": "UK Online Safety Act"
+        "id": "urn:ngm:class:online-safety-act-2023",
+        "label": "Online Safety Act 2023"
       },
       {
         "id": "urn:ngm:class:take-it-down-act",
@@ -332,8 +324,8 @@
         "label": "AI Liability"
       },
       {
-        "id": "urn:ngm:class:ai-risks",
-        "label": "AI Risks"
+        "id": "urn:ngm:class:ai-risk",
+        "label": "AI Risk"
       },
       {
         "id": "urn:ngm:class:algorithmic-bias-and-variance",
@@ -346,6 +338,10 @@
       {
         "id": "urn:ngm:class:election-integrity",
         "label": "Election Integrity"
+      },
+      {
+        "id": "urn:ngm:class:cybersecurity",
+        "label": "Cybersecurity"
       }
     ]
   },
@@ -682,8 +678,8 @@
         "label": "Risk Management"
       },
       {
-        "id": "urn:ngm:class:decentralized-ai",
-        "label": "Decentralized AI"
+        "id": "urn:ngm:class:decentralised-ai",
+        "label": "Decentralised Ai"
       },
       {
         "id": "urn:ngm:class:federated-learning",
@@ -728,8 +724,8 @@
         "label": "NIST AI Standards"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       }
     ],
     "partOf": [
@@ -1143,8 +1139,8 @@
       "label": "Truepic"
     },
     {
-      "slug": "uk-online-safety-act",
-      "label": "UK Online Safety Act"
+      "slug": "online-safety-act-2023",
+      "label": "Online Safety Act 2023"
     },
     {
       "slug": "uk-online-safety-act-2023",
@@ -1207,16 +1203,8 @@
       "label": "Cyber Security and Cryptography"
     },
     {
-      "slug": "diffusion-models",
-      "label": "Diffusion Models"
-    },
-    {
       "slug": "face-swap",
       "label": "Face Swap"
-    },
-    {
-      "slug": "face-swap",
-      "label": "FaceSwap"
     },
     {
       "slug": "generative-adversarial-networks",
@@ -1293,5 +1281,187 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/JSTSP.2020.3002101"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1406.2661"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1812.04948"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/3072959.3073640"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2008.10010"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2401.07519"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2402.17485"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1812.08685"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://ssrn.com/abstract=3213954"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.cnn.com/2024/05/17/tech/arup-deepfake-scam-hong-kong-intl-hnk/index.html"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://docs.fcc.gov/public/attachments/FCC-24-17A1.pdf"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://docs.fcc.gov/public/attachments/DOC-405811A1.pdf"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.deloitte.com/content/dam/assets-zone3/us/en/docs/services/consulting/2025/deloitte-the-rise-of-deepfakes-january.pdf"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.fbi.gov/news/press-releases/cryptocurrency-and-ai-scams-bilk-americans-of-billions"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.fbi.gov/investigate/cyber/alerts/2025/senior-us-officials-impersonated-in-malicious-messaging-campaign"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.iproov.com/press/iproov-issues-annual-threat-intelligence-report"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1901.08971"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2006.07397"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1909.12962"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1806.02877"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1811.00661"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2003.08685"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "http://ittc.ku.edu/~bluo/pubs/lin2026acsac.pdf"
+    },
+    {
+      "id": "24",
+      "rel": "standard",
+      "resource": "https://spec.c2pa.org/specifications/specifications/2.3/specs/C2PA_Specification.html"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2303.15435"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2305.20030"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1038/s41586-024-08025-4"
+    },
+    {
+      "id": "28",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/news/commission-publishes-code-practice-marking-and-labelling-ai-generated-content"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://www.ftc.gov/news-events/news/press-releases/2026/05/ftc-begins-enforcing-take-it-down-act"
+    },
+    {
+      "id": "32",
+      "rel": "reference",
+      "resource": "https://www.congress.gov/crs-product/LSB11314"
+    },
+    {
+      "id": "33",
+      "rel": "standard",
+      "resource": "https://www.legislation.gov.uk/ukpga/2025/18/section/138"
+    },
+    {
+      "id": "34",
+      "rel": "standard",
+      "resource": "https://www.legislation.gov.uk/uksi/2026/31/made/data.html"
+    },
+    {
+      "id": "35",
+      "rel": "reference",
+      "resource": "https://www.legislation.gov.uk/ukpga/2026/20/notes/division/4/index.htm"
+    },
+    {
+      "id": "36",
+      "rel": "standard",
+      "resource": "https://www.legislation.gov.uk/ukpga/2023/50"
+    }
+  ]
 }

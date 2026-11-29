@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Image Processing
 resource: urn:ngm:class:image-processing
-domain: ai
+domain: artificial-intelligence
 description: Image Processing is the computational manipulation of digital images using mathematical operations—including spatial filtering, morphological transforms, frequency-domain analysis, and learned convolutional operations—to enhance visual quality, extract structured information, or transform image representations for downstream tasks. It encompasses both classical signal processing techniques (Fourie
 maturity: established
 quality: 0.78
@@ -42,7 +42,6 @@ uses:
 standardizedBy:
   - urn:ngm:class:iso-iec-jtc1-sc29
   - urn:ngm:class:ieee-signal-processing-society
-  - urn:ngm:class:iso-iec-jtc1-sc29
 partOf:
   - urn:ngm:class:computer-vision
   - urn:ngm:class:machine-learning-discipline-pipeline

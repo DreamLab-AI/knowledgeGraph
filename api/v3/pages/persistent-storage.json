@@ -32,8 +32,8 @@
         "label": "File System"
       },
       {
-        "id": "urn:ngm:class:database-system",
-        "label": "Database System"
+        "id": "urn:ngm:class:database",
+        "label": "Database"
       },
       {
         "id": "urn:ngm:class:cloud-storage",
@@ -110,8 +110,8 @@
     "uses": [],
     "supports": [
       {
-        "id": "urn:ngm:class:cloud-native-architecture",
-        "label": "Cloud-Native Architecture"
+        "id": "urn:ngm:class:cloud-native",
+        "label": "Cloud Native"
       },
       {
         "id": "urn:ngm:class:microservices",
@@ -464,8 +464,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       },
       {
         "id": "urn:ngm:class:cloud-native-computing-foundation",
@@ -542,6 +542,10 @@
     {
       "slug": "graph-database",
       "label": "Graph Database"
+    },
+    {
+      "slug": "state-persistence",
+      "label": "State Persistence"
     }
   ],
   "reviewBinding": {

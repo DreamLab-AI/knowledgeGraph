@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Risk Assessment is the systematic, evidence-based process of identifying, analysing, and evaluating hazards, vulnerabilities, and adverse-outcome chains across complex sociotechnical systems, forming the core analytical activity within broader Risk Management programmes aligned to",
+  "definition": "Risk assessment is the structured process of identifying hazards, analysing how likely and how severe their consequences are, and evaluating the result against criteria for what is tolerable, so that risks can be ranked and treated. It forms the analytical core of risk management and is practised in safety engineering, finance, information security and, more recently, artificial intelligence and decentralised finance.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:infra-legal-and-regulatory",
@@ -80,10 +80,6 @@
         "label": "Likelihood Estimation"
       },
       {
-        "id": "urn:ngm:class:risk-treatment",
-        "label": "Risk Treatment Plan"
-      },
-      {
         "id": "urn:ngm:class:residual-risk-calculation",
         "label": "Residual Risk Calculation"
       }
@@ -94,8 +90,8 @@
         "label": "Stakeholder Analysis"
       },
       {
-        "id": "urn:ngm:class:threat-model",
-        "label": "Threat Model"
+        "id": "urn:ngm:class:threat-modelling",
+        "label": "Threat Modelling"
       },
       {
         "id": "urn:ngm:class:audit-trail",
@@ -184,16 +180,8 @@
         "label": "OWASP LLM Top 10"
       },
       {
-        "id": "urn:ngm:class:nist-ai-risk-management-framework",
-        "label": "NIST AI Risk Management Framework"
-      },
-      {
         "id": "urn:ngm:class:bow-tie-analysis",
         "label": "Bow-Tie Analysis"
-      },
-      {
-        "id": "urn:ngm:class:owasp-llm-top-10-2025",
-        "label": "OWASP LLM Top 10"
       }
     ],
     "contrastsWith": [
@@ -274,8 +262,8 @@
         "label": "Basel III"
       },
       {
-        "id": "urn:ngm:class:fsb",
-        "label": "FSB"
+        "id": "urn:ngm:class:financial-stability-board",
+        "label": "Financial Stability Board"
       },
       {
         "id": "urn:ngm:class:iso-31000",
@@ -288,10 +276,6 @@
       {
         "id": "urn:ngm:class:eu-ai-act",
         "label": "EU AI Act"
-      },
-      {
-        "id": "urn:ngm:class:nist-ai-risk-management-framework",
-        "label": "NIST AI Risk Management Framework"
       },
       {
         "id": "urn:ngm:class:fca-ps21-3",
@@ -309,8 +293,8 @@
         "label": "AI Liability"
       },
       {
-        "id": "urn:ngm:class:ai-risks",
-        "label": "AI Risks"
+        "id": "urn:ngm:class:ai-risk",
+        "label": "AI Risk"
       },
       {
         "id": "urn:ngm:class:bias-in-large-language-models",
@@ -422,8 +406,8 @@
         "label": "GDPR Compliance"
       },
       {
-        "id": "urn:ngm:class:intellectual-property-rights-framework",
-        "label": "Intellectual Property Rights Framework"
+        "id": "urn:ngm:class:intellectual-property-rights",
+        "label": "Intellectual Property Rights"
       },
       {
         "id": "urn:ngm:class:legal-framework",
@@ -486,12 +470,12 @@
         "label": "API Gateway"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:platform-engineering",
@@ -656,8 +640,8 @@
         "label": "Failure Mode Analysis"
       },
       {
-        "id": "urn:ngm:class:audit-log",
-        "label": "Audit Log"
+        "id": "urn:ngm:class:audit-logging",
+        "label": "Audit Logging"
       },
       {
         "id": "urn:ngm:class:audit-trail",
@@ -716,8 +700,8 @@
         "label": "ISO 27001"
       },
       {
-        "id": "urn:ngm:class:iso-42001",
-        "label": "ISO 42001"
+        "id": "urn:ngm:class:iso-iec-42001",
+        "label": "ISO IEC 42001"
       },
       {
         "id": "urn:ngm:class:nist-cybersecurity-framework",
@@ -855,15 +839,7 @@
       "label": "FMEA"
     },
     {
-      "slug": "failure-mode-and-effects-analysis",
-      "label": "FMEA"
-    },
-    {
-      "slug": "fsb",
-      "label": "FSB"
-    },
-    {
-      "slug": "fsb",
+      "slug": "financial-stability-board",
       "label": "FSB"
     },
     {
@@ -873,10 +849,6 @@
     {
       "slug": "hazard-identification",
       "label": "Hazard Identification"
-    },
-    {
-      "slug": "helm",
-      "label": "HELM"
     },
     {
       "slug": "helm",
@@ -917,10 +889,6 @@
     {
       "slug": "monte-carlo-simulation",
       "label": "Monte Carlo Simulation"
-    },
-    {
-      "slug": "nist-ai-risk-management-framework",
-      "label": "NIST AI Risk Management Framework"
     },
     {
       "slug": "nist-ai-risk-management-framework",
@@ -1003,8 +971,8 @@
       "label": "Systems Engineering"
     },
     {
-      "slug": "threat-model",
-      "label": "Threat Model"
+      "slug": "threat-modelling",
+      "label": "Threat Modelling"
     },
     {
       "slug": "vulnerability-analysis",
@@ -1021,10 +989,6 @@
     {
       "slug": "ai-risks",
       "label": "AI Risks"
-    },
-    {
-      "slug": "ai-safety",
-      "label": "AI Safety"
     },
     {
       "slug": "algorithmic-bias-and-variance",
@@ -1075,10 +1039,6 @@
       "label": "Regulatory Compliance"
     },
     {
-      "slug": "risk-assessment",
-      "label": "Risk Assessment"
-    },
-    {
       "slug": "risk-management",
       "label": "Risk Management"
     },
@@ -1105,12 +1065,16 @@
       "label": "AI Risk Register"
     },
     {
-      "slug": "access-control-system",
-      "label": "Access Control System"
+      "slug": "access-control",
+      "label": "Access Control"
     },
     {
       "slug": "asia-pacific-regulation",
       "label": "Asia Pacific Regulation"
+    },
+    {
+      "slug": "behavioural-science",
+      "label": "Behavioural Science"
     },
     {
       "slug": "cobot-safety-levels",
@@ -1161,24 +1125,36 @@
       "label": "Digital Society Harms"
     },
     {
+      "slug": "enforcement",
+      "label": "Enforcement"
+    },
+    {
       "slug": "ethical-sourcing",
       "label": "Ethical Sourcing"
     },
     {
-      "slug": "graph-database",
-      "label": "Graph Database"
+      "slug": "expert-elicitation",
+      "label": "Expert Elicitation"
     },
     {
       "slug": "graph-database",
       "label": "Graph Database"
     },
     {
-      "slug": "identity-management-system",
-      "label": "Identity Management System"
+      "slug": "helm",
+      "label": "HELM"
+    },
+    {
+      "slug": "identity-management",
+      "label": "Identity Management"
     },
     {
       "slug": "identity-provider",
       "label": "Identity Provider"
+    },
+    {
+      "slug": "online-safety",
+      "label": "Online Safety"
     },
     {
       "slug": "predictive-maintenance",
@@ -1217,5 +1193,157 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/65694.html"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://doi.org/10.6028/NIST.AI.100-1"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.hse.gov.uk/enforce/expert/alarpglance.htm"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.nrc.gov/docs/ML1007/ML100780465.pdf"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://webstore.iec.ch/en/publication/26359"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://psas.scripts.mit.edu/home/get_file.php?name=STPA_handbook.pdf"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://internationalaisafetyreport.org/publication/2026-report-extended-summary-policymakers"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1606.06565"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1810.03993"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2211.09110"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://incidentdatabase.ai"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://doi.org/10.6028/NIST.AI.600-1"
+    },
+    {
+      "id": "13",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/81230.html"
+    },
+    {
+      "id": "14",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.anthropic.com/responsible-scaling-policy"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://cdn.openai.com/pdf/18a02b5d-6b67-4cec-ab64-68cdfbddebcd/preparedness-framework-v2.pdf"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.aisi.gov.uk/research/aisi-frontier-ai-trends-report-2025"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.cybersecuritydatabase.org/en/standards/mitre-atlas/"
+    },
+    {
+      "id": "19",
+      "rel": "standard",
+      "resource": "https://genai.owasp.org/resource/owasp-top-10-for-llm-applications-2025/"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://owasp.github.io/DevSecOpsGuideline/3-Governance/3-4-AI-Governance-and-Risk/"
+    },
+    {
+      "id": "21",
+      "rel": "standard",
+      "resource": "https://www.bankofengland.co.uk/prudential-regulation/publication/2023/may/model-risk-management-principles-for-banks-ss"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://www.addleshawgoddard.com/globalassets/insights/financial-services/ai-uk-financial-services.pdf"
+    },
+    {
+      "id": "23",
+      "rel": "standard",
+      "resource": "https://www.fca.org.uk/publications/policy-statements/ps21-3-building-operational-resilience"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://coinmarketcap.com/academy/article/the-worst-hacks-of-2022"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://rya-sge.github.io/access-denied/2026/10/07/crypto-hacks-2022/"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://www.fsb.org/2025/10/thematic-review-on-fsb-global-regulatory-framework-for-crypto-asset-activities/"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://www.consilium.europa.eu/en/press/press-releases/2026/06/29/artificial-intelligence-council-gives-final-green-light-to-simplify-and-streamline-rules/"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://www.nist.gov/itl/ai-risk-management-framework"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://www.nist.gov/programs-projects/concept-note-ai-rmf-profile-trustworthy-ai-critical-infrastructure"
+    }
+  ]
 }

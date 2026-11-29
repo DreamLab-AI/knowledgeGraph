@@ -25,12 +25,11 @@ enables:
   - urn:ngm:class:safety-case
   - urn:ngm:class:safe-operation-certification
   - urn:ngm:class:liability-mitigation
-  - urn:ngm:class:robot-safety
 contrastsWith:
   - urn:ngm:class:security-engineering
 bridgesTo:
   - urn:ngm:class:ai-safety
-  - urn:ngm:class:ai-agent-system
+  - urn:ngm:class:ai-agent
   - urn:ngm:class:governance
 standardizedBy:
   - urn:ngm:class:iec-61508

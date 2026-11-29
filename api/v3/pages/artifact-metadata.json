@@ -41,16 +41,8 @@
         "label": "Documentation Practices"
       },
       {
-        "id": "urn:ngm:class:metadata-standards",
-        "label": "Metadata Standards"
-      },
-      {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain Recording"
-      },
-      {
-        "id": "urn:ngm:class:technical-documentation",
-        "label": "Documentation Practices"
+        "id": "urn:ngm:class:metadata-standard",
+        "label": "Metadata Standard"
       }
     ],
     "enables": [
@@ -65,10 +57,6 @@
       {
         "id": "urn:ngm:class:provenance-verification",
         "label": "Provenance Verification"
-      },
-      {
-        "id": "urn:ngm:class:content-authenticity",
-        "label": "Authenticity Tracking"
       }
     ],
     "dependsOn": [],
@@ -207,8 +195,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",

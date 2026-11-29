@@ -18,7 +18,7 @@ requires:
   - urn:ngm:class:sensor-data
   - urn:ngm:class:training-data
 enables:
-  - urn:ngm:class:environmental-mapping
+  - urn:ngm:class:environment-mapping
   - urn:ngm:class:object-recognition
   - urn:ngm:class:situational-awareness
   - urn:ngm:class:autonomous-navigation
@@ -29,18 +29,18 @@ contrastsWith:
   - urn:ngm:class:end-to-end-learning
 bridgesTo:
   - urn:ngm:class:intelligent-virtual-entity
-  - urn:ngm:class:smart-cities
+  - urn:ngm:class:smart-city
 uses:
   - urn:ngm:class:computer-vision
   - urn:ngm:class:deep-learning
-  - urn:ngm:class:transformer
+  - urn:ngm:class:transformer-architecture
 standardizedBy:
   - urn:ngm:class:iso-26262
   - urn:ngm:class:iso-21448
   - urn:ngm:class:sae-j-3016
 partOf:
   - urn:ngm:class:autonomous-system
-  - urn:ngm:class:ai-agent-system
+  - urn:ngm:class:ai-agent
   - urn:ngm:class:robotics-systems
   - urn:ngm:class:intelligent-virtual-entity
   - urn:ngm:class:autonomous-system

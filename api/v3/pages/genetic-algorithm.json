@@ -223,8 +223,8 @@
         "label": "Objective Function"
       },
       {
-        "id": "urn:ngm:class:state-space",
-        "label": "State Space"
+        "id": "urn:ngm:class:graph-theory",
+        "label": "Graph Theory"
       }
     ],
     "enables": [
@@ -279,20 +279,20 @@
         "label": "Stochastic Process"
       },
       {
+        "id": "urn:ngm:class:optimisation",
+        "label": "Optimization"
+      },
+      {
+        "id": "urn:ngm:class:state-space-representation",
+        "label": "State Space Representation"
+      },
+      {
         "id": "urn:ngm:class:data-pipeline",
         "label": "Data Pipeline"
       },
       {
         "id": "urn:ngm:class:feature-engineering",
         "label": "Feature Engineering"
-      },
-      {
-        "id": "urn:ngm:class:active-learning",
-        "label": "Active Learning"
-      },
-      {
-        "id": "urn:ngm:class:gpu-compute",
-        "label": "GPU Compute"
       }
     ],
     "implements": [
@@ -317,16 +317,16 @@
         "label": "Depth-First Search"
       },
       {
+        "id": "urn:ngm:class:dynamic-programming",
+        "label": "Dynamic Programming"
+      },
+      {
         "id": "urn:ngm:class:active-learning",
         "label": "Active Learning"
       },
       {
         "id": "urn:ngm:class:attention-mechanism",
         "label": "Attention Mechanism"
-      },
-      {
-        "id": "urn:ngm:class:backpropagation",
-        "label": "Backpropagation"
       }
     ],
     "contrastsWith": [
@@ -377,6 +377,10 @@
         "label": "Information Retrieval"
       },
       {
+        "id": "urn:ngm:class:robotics",
+        "label": "Robotics"
+      },
+      {
         "id": "urn:ngm:class:route-planning",
         "label": "Route Planning"
       },
@@ -387,10 +391,6 @@
       {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
-      },
-      {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
       },
       {
         "id": "urn:ngm:class:telecollaboration",
@@ -427,8 +427,8 @@
         "label": "Probability Theory"
       },
       {
-        "id": "urn:ngm:class:dynamic-programming",
-        "label": "Dynamic Programming"
+        "id": "urn:ngm:class:data-structure",
+        "label": "Data Structures"
       }
     ],
     "supports": [
@@ -479,8 +479,8 @@
         "label": "PPSN"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -551,8 +551,8 @@
       "label": "Agent-Based Modelling"
     },
     {
-      "slug": "agent-based-models",
-      "label": "Agent-Based Models"
+      "slug": "artificial-life",
+      "label": "Artificial Life"
     },
     {
       "slug": "combinatorial-optimisation",
@@ -561,6 +561,10 @@
     {
       "slug": "complex-adaptive-systems",
       "label": "Complex Adaptive Systems"
+    },
+    {
+      "slug": "ieee-cig",
+      "label": "IEEE CIG"
     },
     {
       "slug": "vehicle-routing-problem",

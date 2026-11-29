@@ -4,7 +4,7 @@ type: Class
 title: Security
 resource: urn:ngm:class:security
 domain: security
-description: The protection of AI systems and their components against unauthorized access, manipulation, disruption, or exploitation, encompassing confidentiality, integrity, and availability of data, models, and infrastructure throughout the AI lifecycle.
+description: "Security is the discipline of protecting systems, data and the people who depend on them from unauthorised access, manipulation, disruption and disclosure. It rests on keeping information confidential, intact and available, and it spans cryptography, hardware, software, organisational process and law. In this vault the term is read mainly through artificial intelligence: how models, their training"
 maturity: emerging
 quality: 0
 is-a:
@@ -47,9 +47,9 @@ standardizedBy:
 relatedTo:
   - urn:ngm:class:surveillance
   - urn:ngm:class:supply-chain-security
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Security
 
-The protection of AI systems and their components against unauthorized access, manipulation, disruption, or exploitation, encompassing confidentiality, integrity, and availability of data, models, and infrastructure throughout the AI lifecycle.
+Security is the discipline of protecting systems, data and the people who depend on them from unauthorised access, manipulation, disruption and disclosure. It rests on keeping information confidential, intact and available, and it spans cryptography, hardware, software, organisational process and law. In this vault the term is read mainly through artificial intelligence: how models, their training data and the infrastructure around them are attacked, defended and regulated.

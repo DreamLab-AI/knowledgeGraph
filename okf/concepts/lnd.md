@@ -26,12 +26,11 @@ enables:
 implements:
   - urn:ngm:class:bolt-specifications
   - urn:ngm:class:hash-time-locked-contract
-  - urn:ngm:class:bolt-specifications
 contrastsWith:
   - urn:ngm:class:core-lightning
   - urn:ngm:class:eclair
 bridgesTo:
-  - urn:ngm:class:layer-2-protocol
+  - urn:ngm:class:layer2
   - urn:ngm:class:decentralised-finance
 uses:
   - urn:ngm:class:g-rpc
@@ -41,7 +40,6 @@ uses:
 relatedTo:
   - urn:ngm:class:taproot-assets
   - urn:ngm:class:loop
-  - urn:ngm:class:lightning-loop
   - urn:ngm:class:lightning-pool
   - urn:ngm:class:multi-path-payment
   - urn:ngm:class:autopilot

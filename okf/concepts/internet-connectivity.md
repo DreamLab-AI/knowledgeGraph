@@ -14,7 +14,7 @@ hasPart:
   - urn:ngm:class:latency
 requires:
   - urn:ngm:class:network-protocol
-  - urn:ngm:class:tcp-ip
+  - urn:ngm:class:internet-protocol-suite
 enables:
   - urn:ngm:class:edge-computing
 dependsOn:
@@ -25,7 +25,7 @@ implements:
 bridgesTo:
   - urn:ngm:class:network-infrastructure
 uses:
-  - urn:ngm:class:tcp-ip
+  - urn:ngm:class:internet-protocol-suite
 supports:
   - urn:ngm:class:edge-computing
 relatedTo:

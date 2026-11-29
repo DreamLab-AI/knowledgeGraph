@@ -4,7 +4,7 @@ type: Class
 title: Token
 resource: urn:ngm:class:token
 domain: blockchain
-description: A digital asset representation built on an existing blockchain platform that represents ownership, utility, or access rights, typically adhering to standardized protocols for transferability and interoperability, implemented as a cryptographically-secured unit that can be owned, transferred, and programmably controlled through smart contracts according to defined rules and token standards.
+description: A token is a transferable unit of value, rights or access recorded in a shared ledger and managed by a smart contract or protocol rules rather than by a blockchain's own consensus layer. Unlike a native coin, it is issued on top of an existing network such as Ethereum, Solana or Bitcoin, and conforms to a published standard so wallets, exchanges and applications can handle it uniformly. Tokens may
 maturity: established
 quality: 0.72
 is-a:
@@ -13,7 +13,7 @@ is-a:
   - urn:ngm:class:transferable-right
 hasPart:
   - urn:ngm:class:fungible-token
-  - urn:ngm:class:non-fungible-token
+  - urn:ngm:class:nft
   - urn:ngm:class:governance-token
   - urn:ngm:class:utility-token
 requires:
@@ -46,9 +46,9 @@ relatedTo:
   - urn:ngm:class:stablecoin
   - urn:ngm:class:automated-market-maker
   - urn:ngm:class:decentralised-autonomous-organisation
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Token
 
-A digital asset representation built on an existing blockchain platform that represents ownership, utility, or access rights, typically adhering to standardized protocols for transferability and interoperability, implemented as a cryptographically-secured unit that can be owned, transferred, and programmably controlled through smart contracts according to defined rules and token standards.
+A token is a transferable unit of value, rights or access recorded in a shared ledger and managed by a smart contract or protocol rules rather than by a blockchain's own consensus layer. Unlike a native coin, it is issued on top of an existing network such as Ethereum, Solana or Bitcoin, and conforms to a published standard so wallets, exchanges and applications can handle it uniformly. Tokens may represent currency, collectibles, memberships, votes or claims on real-world assets.

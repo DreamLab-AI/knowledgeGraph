@@ -4,17 +4,16 @@ type: Class
 title: Taproot
 resource: urn:ngm:class:taproot
 domain: blockchain
-description: Taproot is a soft-fork upgrade to the Bitcoin protocol, activated at block 709,632 in November 2021, comprising BIPs 340, 341, and 342. It introduces Schnorr signatures (BIP 340), Pay-to-Taproot (P2TR) outputs with Merkelised Abstract Syntax Tree (MAST) spending-condition commitments (BIP 341), and Tapscript — an updated Bitcoin Script dialect (BIP 342). Together these improvements enhance transac
+description: Taproot is the November 2021 soft-fork upgrade to the Bitcoin consensus rules, defined by BIPs 340, 341 and 342. It adds Schnorr signatures, a new SegWit version 1 output type that can be spent by a single key or by revealing one branch of a hidden script tree, and an updated scripting dialect. Its aim is cheaper, more private and more expressive spending conditions on the base layer.
 maturity: established
 quality: 0.75
 is-a:
   - urn:ngm:class:bc-protocol-and-consensus
 hasPart:
-  - urn:ngm:class:schnorr-signatures
+  - urn:ngm:class:schnorr-signature
   - urn:ngm:class:merkelised-abstract-syntax-tree
   - urn:ngm:class:bip-342-tapscript
   - urn:ngm:class:pay-to-taproot
-  - urn:ngm:class:bip-342-tapscript
 requires:
   - urn:ngm:class:elliptic-curve-cryptography
   - urn:ngm:class:merkle-tree
@@ -50,13 +49,12 @@ partOf:
 relatedTo:
   - urn:ngm:class:bitcoin-proof-of-work-protocol-network
   - urn:ngm:class:bitcoin-script
-  - urn:ngm:class:smart-contracts
+  - urn:ngm:class:smart-contract
   - urn:ngm:class:multisignature
   - urn:ngm:class:bitcoin-proof-of-work-protocol
-  - urn:ngm:class:bitcoin-proof-of-work-protocol
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Taproot
 
-Taproot is a soft-fork upgrade to the Bitcoin protocol, activated at block 709,632 in November 2021, comprising BIPs 340, 341, and 342. It introduces Schnorr signatures (BIP 340), Pay-to-Taproot (P2TR) outputs with Merkelised Abstract Syntax Tree (MAST) spending-condition commitments (BIP 341), and Tapscript — an updated Bitcoin Script dialect (BIP 342). Together these improvements enhance transaction privacy by making complex multi-condition spends indistinguishable from simple key-path spends, improve efficiency via Schnorr signature aggregation, and expand smart-contract expressiveness on Bitcoin's base layer.
+Taproot is the November 2021 soft-fork upgrade to the Bitcoin consensus rules, defined by BIPs 340, 341 and 342. It adds Schnorr signatures, a new SegWit version 1 output type that can be spent by a single key or by revealing one branch of a hidden script tree, and an updated scripting dialect. Its aim is cheaper, more private and more expressive spending conditions on the base layer.

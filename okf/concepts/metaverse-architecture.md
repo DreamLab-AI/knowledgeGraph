@@ -25,10 +25,10 @@ enables:
   - urn:ngm:class:persistent-virtual-environment
 dependsOn:
   - urn:ngm:class:infrastructure
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:identity-management
 implements:
-  - urn:ngm:class:open-metaverse-interoperability
+  - urn:ngm:class:metaverse-interoperability
   - urn:ngm:class:web3
 contrastsWith:
   - urn:ngm:class:monolithic-platform
@@ -39,7 +39,7 @@ uses:
   - urn:ngm:class:blockchain
   - urn:ngm:class:artificial-intelligence
   - urn:ngm:class:smart-contract
-  - urn:ngm:class:non-fungible-token
+  - urn:ngm:class:nft
 supports:
   - urn:ngm:class:avatar
   - urn:ngm:class:virtual-economy

@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Self-Organisation
 resource: urn:ngm:class:self-organisation
-domain: ai
+domain: artificial-intelligence
 description: Self-organisation is the spontaneous emergence of order, structure, or pattern in a complex system without external direction, arising purely from local interactions among components. It operates through positive and negative feedback mechanisms that amplify or dampen perturbations, leading to globally coherent behaviour from decentralised, local rules.
 maturity: established
 quality: 0.8

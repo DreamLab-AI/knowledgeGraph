@@ -12,7 +12,6 @@ is-a:
   - urn:ngm:class:communication-theory
 requires:
   - urn:ngm:class:nonverbal-communication
-  - urn:ngm:class:nonverbal-communication
 enables:
   - urn:ngm:class:telecollaboration
   - urn:ngm:class:telecollaboration

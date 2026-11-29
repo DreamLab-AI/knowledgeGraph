@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Video Object Segmentation
 resource: urn:ngm:class:video-object-segmentation
-domain: ai
+domain: artificial-intelligence
 description: Video object segmentation is the computer-vision task of delineating and tracking the pixel-level boundaries of one or more objects across the frames of a video sequence. It extends single-image segmentation with temporal coherence, propagating masks while handling motion, occlusion and appearance change. It underpins video editing, autonomous perception, surveillance and content analysis.
 maturity: emerging
 quality: 0.72

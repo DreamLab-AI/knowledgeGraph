@@ -21,7 +21,6 @@ enables:
 dependsOn:
   - urn:ngm:class:psychoacoustics
   - urn:ngm:class:quantisation
-  - urn:ngm:class:quantisation
 contrastsWith:
   - urn:ngm:class:video-codec
   - urn:ngm:class:lossy-compression

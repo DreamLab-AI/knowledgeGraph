@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "The General Data Protection Regulation (GDPR) is a comprehensive EU legal framework (Regulation 2016/679) that governs the collection, processing, storage, and transfer of personal data belonging to individuals in the European Union and European Economic Area. It establishes six lawful bases for processing, grants data subjects extensive individual rights, and imposes organisational obligations including Data Protection Impact Assessments and appointment of Data Protection Officers. Enforced by national supervisory authorities coordinated by the European Data Protection Board, GDPR carries penalties of up to \u20ac20 million or 4% of global annual turnover, making it the most consequential data protection law globally and a template for privacy legislation worldwide.",
+  "definition": "The General Data Protection Regulation (Regulation (EU) 2016/679) is the European Union's directly applicable law governing the processing of personal data about people in the Union and the European Economic Area. It sets principles, lawful bases and individual rights, imposes duties on controllers and processors wherever they are established if they target or monitor people in the Union, and is enforced by national supervisory authorities with fines of up to \u20ac20 million or 4% of worldwide annual turnover.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:data-protection-regulation",
@@ -134,10 +134,6 @@
       {
         "id": "urn:ngm:class:differential-privacy",
         "label": "Differential Privacy"
-      },
-      {
-        "id": "urn:ngm:class:eu-ai-act",
-        "label": "AI Act"
       }
     ],
     "uses": [],
@@ -238,6 +234,10 @@
         "label": "Privacy Impact Assessment"
       },
       {
+        "id": "urn:ngm:class:compliance",
+        "label": "Compliance Obligations"
+      },
+      {
         "id": "urn:ngm:class:disclosure-requirements",
         "label": "Disclosure Requirements"
       },
@@ -250,12 +250,8 @@
         "label": "Prudential Regulation"
       },
       {
-        "id": "urn:ngm:class:ai-regulation",
-        "label": "AI Regulation"
-      },
-      {
-        "id": "urn:ngm:class:breach-notification",
-        "label": "Breach Notification"
+        "id": "urn:ngm:class:regulatory-requirements",
+        "label": "Regulatory Requirements"
       }
     ],
     "requires": [
@@ -268,8 +264,8 @@
         "label": "Data Governance"
       },
       {
-        "id": "urn:ngm:class:privacy-preserving-technology",
-        "label": "Privacy Preserving Technology"
+        "id": "urn:ngm:class:privacy-preserving",
+        "label": "Privacy-Preserving"
       },
       {
         "id": "urn:ngm:class:anti-money-laundering",
@@ -288,8 +284,8 @@
         "label": "Licensing"
       },
       {
-        "id": "urn:ngm:class:regulatory-framework",
-        "label": "Regulatory Framework"
+        "id": "urn:ngm:class:risk-assessment",
+        "label": "Risk Assessment"
       }
     ],
     "enables": [
@@ -332,18 +328,34 @@
         "label": "Legal Jurisdiction"
       },
       {
+        "id": "urn:ngm:class:legal-system",
+        "label": "Legal System"
+      },
+      {
+        "id": "urn:ngm:class:standards",
+        "label": "Standards"
+      },
+      {
         "id": "urn:ngm:class:jurisdiction",
         "label": "Jurisdiction"
       }
     ],
     "implements": [
       {
-        "id": "urn:ngm:class:eu-mi-ca-regulation",
-        "label": "EU MiCA Regulation"
-      },
-      {
         "id": "urn:ngm:class:genius-act",
         "label": "GENIUS Act"
+      },
+      {
+        "id": "urn:ngm:class:international-agreements",
+        "label": "International Agreements"
+      },
+      {
+        "id": "urn:ngm:class:mi-ca",
+        "label": "MiCA"
+      },
+      {
+        "id": "urn:ngm:class:policy",
+        "label": "Policy"
       },
       {
         "id": "urn:ngm:class:privacy-by-design",
@@ -368,6 +380,10 @@
         "label": "Surveillance Capitalism"
       },
       {
+        "id": "urn:ngm:class:co-regulation",
+        "label": "Co-Regulation"
+      },
+      {
         "id": "urn:ngm:class:regulatory-arbitrage",
         "label": "Regulatory Arbitrage"
       },
@@ -390,28 +406,34 @@
         "label": "Zero-Knowledge Proof"
       },
       {
+        "id": "urn:ngm:class:ai-governance",
+        "label": "AI Governance"
+      },
+      {
         "id": "urn:ngm:class:central-bank-digital-currency",
         "label": "Central Bank Digital Currency"
+      },
+      {
+        "id": "urn:ngm:class:data-protection",
+        "label": "Data Protection"
       },
       {
         "id": "urn:ngm:class:decentralised-finance",
         "label": "Decentralised Finance"
       },
       {
-        "id": "urn:ngm:class:ai-ethics",
-        "label": "AI Ethics"
-      },
-      {
-        "id": "urn:ngm:class:cybersecurity-policy",
-        "label": "Cybersecurity Policy"
-      },
-      {
         "id": "urn:ngm:class:smart-contract",
         "label": "Smart Contract"
       },
       {
-        "id": "urn:ngm:class:data",
-        "label": "Data"
+        "id": "urn:ngm:class:ai-ethics",
+        "label": "AI Ethics"
+      }
+    ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -426,6 +448,10 @@
       {
         "id": "urn:ngm:class:responsible-ai",
         "label": "Responsible AI"
+      },
+      {
+        "id": "urn:ngm:class:interoperability",
+        "label": "Interoperability"
       },
       {
         "id": "urn:ngm:class:trust-framework",
@@ -450,12 +476,20 @@
         "label": "Bank for International Settlements"
       },
       {
-        "id": "urn:ngm:class:financial-action-task-force",
-        "label": "Financial Action Task Force"
+        "id": "urn:ngm:class:fatf",
+        "label": "FATF"
       },
       {
         "id": "urn:ngm:class:international-organization-of-securities-commissions",
         "label": "International Organization of Securities Commissions"
+      },
+      {
+        "id": "urn:ngm:class:iso-standards",
+        "label": "Iso Standards"
+      },
+      {
+        "id": "urn:ngm:class:oecd-guidelines",
+        "label": "OECD Guidelines"
       },
       {
         "id": "urn:ngm:class:eu-ai-act",
@@ -466,8 +500,18 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
+      }
+    ],
+    "partOf": [
+      {
+        "id": "urn:ngm:class:governance",
+        "label": "Governance"
+      },
+      {
+        "id": "urn:ngm:class:policy-infrastructure",
+        "label": "Policy Infrastructure"
       }
     ],
     "relatedTo": [
@@ -492,16 +536,16 @@
         "label": "Regulatory Technology"
       },
       {
+        "id": "urn:ngm:class:audit",
+        "label": "Audit"
+      },
+      {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
       },
       {
         "id": "urn:ngm:class:cryptoasset",
         "label": "Cryptoasset"
-      },
-      {
-        "id": "urn:ngm:class:stablecoin",
-        "label": "Stablecoin"
       }
     ]
   },
@@ -708,6 +752,10 @@
       "label": "Digital Workplace Platform"
     },
     {
+      "slug": "disclosure",
+      "label": "Disclosure"
+    },
+    {
       "slug": "etsi-domain-security-and-privacy",
       "label": "ETSI Domain Security and Privacy"
     },
@@ -724,16 +772,32 @@
       "label": "ETSI_Domain_Virtual_Society"
     },
     {
+      "slug": "enforcement",
+      "label": "Enforcement"
+    },
+    {
       "slug": "enterprise-smart-contracts",
       "label": "Enterprise Smart Contracts"
+    },
+    {
+      "slug": "face-detection",
+      "label": "Face Detection"
     },
     {
       "slug": "gdpr-article-25",
       "label": "GDPR Article 25"
     },
     {
+      "slug": "healthcare-triage",
+      "label": "Healthcare Triage"
+    },
+    {
       "slug": "hyper-personalisation",
       "label": "Hyper personalisation"
+    },
+    {
+      "slug": "liability",
+      "label": "Liability"
     },
     {
       "slug": "licensing-requirements",
@@ -742,6 +806,10 @@
     {
       "slug": "meeting-ai-assistant",
       "label": "Meeting AI Assistant"
+    },
+    {
+      "slug": "opaque-ai",
+      "label": "Opaque AI"
     },
     {
       "slug": "privacy-law",
@@ -772,8 +840,16 @@
       "label": "Self Sovereign Identity"
     },
     {
+      "slug": "shadow-it",
+      "label": "Shadow IT"
+    },
+    {
       "slug": "solid",
       "label": "Solid"
+    },
+    {
+      "slug": "technology-policy",
+      "label": "Technology Policy"
     },
     {
       "slug": "telecollaboration-and-telepresence",
@@ -782,6 +858,10 @@
     {
       "slug": "travel-rule",
       "label": "Travel Rule"
+    },
+    {
+      "slug": "unregulated-deployment",
+      "label": "Unregulated Deployment"
     },
     {
       "slug": "user-consent-token",
@@ -796,5 +876,77 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://curia.europa.eu/site/upload/docs/application/pdf/2025-09/cp250106en.pdf"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://eur-lex.europa.eu/eli/C/2025/6610/oj/eng"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://dataprotection.ie/en/news-media/latest-news/irish-data-protection-commission-fines-tiktok-eu530-million-and-orders-corrective-measures-following"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.bleepingcomputer.com/news/security/tiktok-fined-530-million-for-sending-european-user-data-to-china/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.edpb.europa.eu/system/files/2026-04/edpb-annual-report-2025_en.pdf"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2025/2518/oj/eng/pdf"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_25_3059/IP_25_3059_EN.pdf"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.edpb.europa.eu/system/files/documents/2024-12/edpb_opinion_202428_ai-models_en.pdf"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://curia.europa.eu/site/upload/docs/application/pdf/2025-09/cp250107en.pdf"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.europarl.europa.eu/legislative-train/package-digital-package/file-digital-package"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.consilium.europa.eu/en/press/press-releases/2026/10/21/digital-rulebook-council-agrees-position-to-simplify-data-protection-privacy-and-cyber-reporting-rules/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.addleshawgoddard.com/en/insights/insights-briefings/2026/data-protection/eu-digital-omnibus-european-council-adopts-its-position/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.europarl.europa.eu/legislative-train/spotlight-Simplification%202024-2029/file-digital-omnibus-on-ai"
+    }
+  ]
 }

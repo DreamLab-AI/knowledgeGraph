@@ -130,8 +130,8 @@
         "label": "GPU Computing"
       },
       {
-        "id": "urn:ngm:class:neural-network-quantisation",
-        "label": "Model Quantisation"
+        "id": "urn:ngm:class:quantisation",
+        "label": "Quantisation"
       }
     ],
     "supports": [
@@ -489,12 +489,12 @@
         "label": "CI/CD"
       },
       {
-        "id": "urn:ngm:class:ci-cd-automation",
-        "label": "CI/CD"
-      },
-      {
         "id": "urn:ngm:class:cloud-computing",
         "label": "Cloud Computing"
+      },
+      {
+        "id": "urn:ngm:class:container",
+        "label": "Container"
       }
     ],
     "supports": [
@@ -549,12 +549,12 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -634,10 +634,6 @@
   ],
   "backlinks": [
     {
-      "slug": "ai-inference",
-      "label": "AI Inference"
-    },
-    {
       "slug": "ai-model-inference-engine",
       "label": "AI Model Inference Engine"
     },
@@ -682,12 +678,24 @@
       "label": "Inference Layer"
     },
     {
+      "slug": "inference-orchestration-system",
+      "label": "Inference Orchestration System"
+    },
+    {
       "slug": "inference-serving",
       "label": "Inference Serving"
     },
     {
+      "slug": "inference",
+      "label": "Inference"
+    },
+    {
       "slug": "internal-ai-harness",
       "label": "Internal AI Harness"
+    },
+    {
+      "slug": "kubeflow",
+      "label": "Kubeflow"
     },
     {
       "slug": "model-optimization",
@@ -696,6 +704,14 @@
     {
       "slug": "model-registry",
       "label": "Model Registry"
+    },
+    {
+      "slug": "openvino",
+      "label": "OpenVINO"
+    },
+    {
+      "slug": "static-inference-pipeline",
+      "label": "Static Inference Pipeline"
     },
     {
       "slug": "v-llm",

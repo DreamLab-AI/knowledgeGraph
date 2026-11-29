@@ -12,7 +12,7 @@ is-a:
 requires:
   - urn:ngm:class:decentralised-autonomous-organisation
   - urn:ngm:class:ethereum
-  - urn:ngm:class:smart-contracts
+  - urn:ngm:class:smart-contract
   - urn:ngm:class:token-weighted-voting
   - urn:ngm:class:access-control
 enables:
@@ -33,7 +33,7 @@ bridgesTo:
 uses:
   - urn:ngm:class:governance-token
   - urn:ngm:class:proxy-pattern
-  - urn:ngm:class:multisig-wallet
+  - urn:ngm:class:multi-signature-wallet
 relatedTo:
   - urn:ngm:class:decentralised-autonomous-organisation
   - urn:ngm:class:ethereum

@@ -4,7 +4,7 @@ type: Class
 title: Patent
 resource: urn:ngm:class:patent
 domain: infrastructure
-description: A time-limited exclusive right granted by a sovereign authority to an inventor for a novel, inventive, and industrially applicable invention, in exchange for public disclosure of the invention. In the AI and spatial computing landscape, patents protect novel model architectures, training methods, compression algorithms, and hardware accelerators, with global filings exceeding 3.7 million applicati
+description: A patent is a time-limited exclusive right granted by a national or regional authority to an inventor, or their assignee, over a new, inventive and industrially applicable invention, in return for a written public disclosure of how it works. The right allows the owner to stop others making, using, selling or importing the claimed invention without consent. Patents are territorial, so protection mu
 maturity: emerging
 quality: 0
 is-a:
@@ -13,12 +13,12 @@ supports:
   - urn:ngm:class:compliance-framework
   - urn:ngm:class:conformity-assessment
 relatedTo:
-  - urn:ngm:class:intellectual-property-rights-framework
+  - urn:ngm:class:intellectual-property-rights
   - urn:ngm:class:ai-regulation
   - urn:ngm:class:ai-ethics
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:09:53Z"}
 ---
 
 # Patent
 
-A time-limited exclusive right granted by a sovereign authority to an inventor for a novel, inventive, and industrially applicable invention, in exchange for public disclosure of the invention. In the AI and spatial computing landscape, patents protect novel model architectures, training methods, compression algorithms, and hardware accelerators, with global filings exceeding 3.7 million applications annually as of 2024.
+A patent is a time-limited exclusive right granted by a national or regional authority to an inventor, or their assignee, over a new, inventive and industrially applicable invention, in return for a written public disclosure of how it works. The right allows the owner to stop others making, using, selling or importing the claimed invention without consent. Patents are territorial, so protection must be sought and maintained jurisdiction by jurisdiction.

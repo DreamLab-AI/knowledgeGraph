@@ -19,7 +19,7 @@ bridgesTo:
   - urn:ngm:class:teleoperation
 uses:
   - urn:ngm:class:sensor
-  - urn:ngm:class:lidar-sensor
+  - urn:ngm:class:lidar
   - urn:ngm:class:sensor-fusion
 supports:
   - urn:ngm:class:data-pipeline
@@ -27,7 +27,6 @@ supports:
 partOf:
   - urn:ngm:class:data-collection
 relatedTo:
-  - urn:ngm:class:data-collection
   - urn:ngm:class:sensor
   - urn:ngm:class:perception
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}

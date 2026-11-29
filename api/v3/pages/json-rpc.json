@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "JSON-RPC is a lightweight, stateless, transport-agnostic remote procedure call (RPC) protocol that encodes method invocations and their responses as JSON objects. The JSON-RPC 2.0 specification, finalised in 2013, defines a minimal request envelope comprising a jsonrpc version field, a method name, an optional params argument (array or object), and a correlation id; the response carries either a result or a structured error object. The protocol operates over any byte-stream transport \u2014 HTTP, WebSocket, TCP, Unix domain sockets, or stdin/stdout \u2014 making it uniquely portable across networked and embedded contexts. It underpins foundational cross-domain infrastructure including the Ethereum node API, the Language Server Protocol, and the Model Context Protocol used for AI tool-calling.",
+  "definition": "JSON-RPC is a stateless, lightweight remote procedure call protocol in which a client invokes a named method on a server by sending a JSON object and receives a JSON object carrying either a result or an error. It defines only the message structures and the rules for processing them, not a transport, so the same messages can travel over HTTP, sockets, pipes or standard streams. Version 2.0 is the form used by Ethereum nodes, language servers and the Model Context Protocol.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:software-engineering",
@@ -42,14 +42,6 @@
       {
         "id": "urn:ngm:class:response-object",
         "label": "Response Object"
-      },
-      {
-        "id": "urn:ngm:class:push-notification",
-        "label": "Notification Message"
-      },
-      {
-        "id": "urn:ngm:class:batch-processing",
-        "label": "Batch Request"
       }
     ],
     "requires": [
@@ -60,10 +52,6 @@
       {
         "id": "urn:ngm:class:network-transport",
         "label": "Network Transport"
-      },
-      {
-        "id": "urn:ngm:class:json",
-        "label": "JSON"
       }
     ],
     "enables": [
@@ -174,6 +162,18 @@
       {
         "id": "urn:ngm:class:inter-process-communication",
         "label": "Inter-Process Communication"
+      },
+      {
+        "id": "urn:ngm:class:communication-protocol",
+        "label": "Communication Protocol"
+      },
+      {
+        "id": "urn:ngm:class:model-context-protocol",
+        "label": "Model Context Protocol"
+      },
+      {
+        "id": "urn:ngm:class:function-calling",
+        "label": "Function Calling"
       }
     ]
   },
@@ -224,8 +224,8 @@
         "label": "DevOps"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:programming-language",
@@ -284,12 +284,12 @@
         "label": "API Gateway"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:platform-engineering",
@@ -380,6 +380,10 @@
       {
         "id": "urn:ngm:class:type-theory",
         "label": "Type Theory"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -422,8 +426,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -476,17 +480,107 @@
       "label": "Blockchain As A Service"
     },
     {
+      "slug": "chrome-devtools-protocol",
+      "label": "Chrome DevTools Protocol"
+    },
+    {
       "slug": "ide-coding-agents",
       "label": "IDE Coding Agents"
     },
     {
       "slug": "model-control-protocols-like-mcp",
       "label": "Model Control Protocols like MCP"
+    },
+    {
+      "slug": "process-isolation",
+      "label": "Process Isolation"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://www.jsonrpc.org/specification"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://www.jsonrpc.org/archive_json-rpc.org/specification.html"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://ethereum.org/developers/docs/apis/json-rpc/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://ethereum.org/developers/docs/nodes-and-clients/run-a-node/"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://geth.ethereum.org/docs/interacting-with-geth/rpc"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://ethereum.org/content/developers/tutorials/using-websockets/index.md"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://raw.githubusercontent.com/ethereum/execution-apis/main/src/engine/authentication.md"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://microsoft.github.io/language-server-protocol/specifications/lsp/3.17/specification/"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://modelcontextprotocol.io/specification/2025-11-25/basic"
+    },
+    {
+      "id": "10",
+      "rel": "standard",
+      "resource": "https://modelcontextprotocol.io/specification/2025-11-25/server/tools"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://modelcontextprotocol.io/specification/2025-11-25/basic/transports"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://github.com/aiengineeringblueprints/RAG-NIMBF/blob/main/doc/12-mcp-in-rag-state-of-the-art.md"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation"
+    },
+    {
+      "id": "14",
+      "rel": "standard",
+      "resource": "https://modelcontextprotocol.io/specification/draft"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://agenticweb.wiki/protocols/mcp/index.md"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://mimirwiki.com/wiki/json-rpc"
+    }
+  ]
 }

@@ -17,7 +17,7 @@ requires:
   - urn:ngm:class:configuration
 enables:
   - urn:ngm:class:software-architecture
-  - urn:ngm:class:microservices-architecture
+  - urn:ngm:class:microservices
 contrastsWith:
   - urn:ngm:class:service-layer
 uses:

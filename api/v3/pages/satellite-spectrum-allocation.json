@@ -79,22 +79,22 @@
   },
   "sources": [
     {
-      "id": "reference",
+      "id": "1",
       "rel": "reference",
       "resource": "https://search.itu.int/history/HistoryDigitalCollectionDocLibrary/1.49.48.en.101.pdf"
     },
     {
-      "id": "reference",
+      "id": "2",
       "rel": "reference",
       "resource": "https://www.ofcom.org.uk/spectrum/space-and-satellites/satellite-filings"
     },
     {
-      "id": "reference",
+      "id": "3",
       "rel": "reference",
       "resource": "https://www.ofcom.org.uk/spectrum/space-and-satellites/earth-stations"
     },
     {
-      "id": "reference",
+      "id": "4",
       "rel": "reference",
       "resource": "https://www.ofcom.org.uk/spectrum/space-and-satellites/expanding-spectrum-access-for-satellite-gateways?language=en"
     }

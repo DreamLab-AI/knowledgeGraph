@@ -15,7 +15,6 @@ hasPart:
   - urn:ngm:class:environment-mapping
   - urn:ngm:class:microfacet-model
   - urn:ngm:class:image-based-lighting
-  - urn:ngm:class:environment-mapping
 requires:
   - urn:ngm:class:shader
   - urn:ngm:class:rendering-pipeline
@@ -35,14 +34,12 @@ implements:
 contrastsWith:
   - urn:ngm:class:phong-shading
   - urn:ngm:class:rasterization
-  - urn:ngm:class:rasterization
 bridgesTo:
   - urn:ngm:class:neural-radiance-field
   - urn:ngm:class:metaverse
 uses:
   - urn:ngm:class:gl-tf
   - urn:ngm:class:monte-carlo-integration
-  - urn:ngm:class:gl-tf
   - urn:ngm:class:hdri
 standardizedBy:
   - urn:ngm:class:khronos-group

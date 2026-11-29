@@ -35,7 +35,7 @@ uses:
   - urn:ngm:class:physics-simulation
   - urn:ngm:class:domain-randomisation
 partOf:
-  - urn:ngm:class:robot-manipulation
+  - urn:ngm:class:manipulation
 relatedTo:
   - urn:ngm:class:sim-to-real-transfer
   - urn:ngm:class:soft-robotics

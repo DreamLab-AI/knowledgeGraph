@@ -4,12 +4,12 @@ type: Class
 title: Feature Attribution
 resource: urn:ngm:class:feature-attribution
 domain: artificial-intelligence
-description: A family of explainable AI techniques that assign a contribution score to each input feature, indicating how much it influenced a model's particular prediction.
+description: "Feature attribution is a family of post hoc methods in [[Explainable AI]] that assign each input feature of a trained model a signed score for its contribution to one particular prediction, measured against a baseline or reference. Methods rely on gradients, input perturbation, surrogate models or cooperative game theory. The scores describe the model's behaviour on a single instance; they do not "
 maturity: established
 quality: 0.91
 is-a:
   - urn:ngm:class:explainable-ai
-  - urn:ngm:class:model-interpretability
+  - urn:ngm:class:interpretability
 hasPart:
   - urn:ngm:class:shap
   - urn:ngm:class:lime
@@ -26,7 +26,6 @@ requires:
   - urn:ngm:class:neural-network
 enables:
   - urn:ngm:class:interpretability
-  - urn:ngm:class:model-interpretability
   - urn:ngm:class:mechanistic-interpretability
   - urn:ngm:class:ai-safety
   - urn:ngm:class:algorithmic-transparency
@@ -69,9 +68,9 @@ relatedTo:
   - urn:ngm:class:large-language-model
   - urn:ngm:class:sparse-autoencoders
   - urn:ngm:class:activation-patching
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:30:00Z"}
 ---
 
 # Feature Attribution
 
-A family of explainable AI techniques that assign a contribution score to each input feature, indicating how much it influenced a model's particular prediction.
+Feature attribution is a family of post hoc methods in [[Explainable AI]] that assign each input feature of a trained model a signed score for its contribution to one particular prediction, measured against a baseline or reference. Methods rely on gradients, input perturbation, surrogate models or cooperative game theory. The scores describe the model's behaviour on a single instance; they do not by themselves establish causal effects in the world.

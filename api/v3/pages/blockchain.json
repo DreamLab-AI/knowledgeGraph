@@ -8,13 +8,14 @@
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
-    "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a"
+    "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A blockchain is a distributed, cryptographically-secured data structure consisting of an ordered chain of blocks, where each block contains a cryptographic hash of the previous block, a timestamp, and transaction data, maintained through a consensus mechanism across a peer-to-peer network without...",
+  "definition": "A blockchain is a [[Distributed Ledger]] in which validated transactions are grouped into blocks that are linked in an append-only sequence, each block carrying a cryptographic hash of its predecessor. The ledger is replicated across the nodes of a peer-to-peer network, which agree on new blocks through a consensus mechanism instead of a central authority. Tampering with earlier records is therefore detectable and, under normal operation, prohibitively costly. Bitcoin (2008) was the first practical design; Ethereum later added programmable contracts.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:thing",
@@ -53,6 +54,18 @@
       {
         "id": "urn:ngm:class:distributed-ledger",
         "label": "Distributed Ledger"
+      },
+      {
+        "id": "urn:ngm:class:genesis-block",
+        "label": "Genesis Block"
+      },
+      {
+        "id": "urn:ngm:class:mempool",
+        "label": "Transaction Mempool"
+      },
+      {
+        "id": "urn:ngm:class:block-header",
+        "label": "Block Header"
       }
     ],
     "requires": [
@@ -67,6 +80,22 @@
       {
         "id": "urn:ngm:class:peer-to-peer-network",
         "label": "Peer-to-Peer Network"
+      },
+      {
+        "id": "urn:ngm:class:immutability",
+        "label": "Immutability"
+      },
+      {
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
+      },
+      {
+        "id": "urn:ngm:class:node",
+        "label": "Node"
+      },
+      {
+        "id": "urn:ngm:class:network-node",
+        "label": "Network Node"
       }
     ],
     "enables": [
@@ -87,21 +116,50 @@
         "label": "Digital Asset"
       },
       {
-        "id": "urn:ngm:class:token-economics",
-        "label": "Token Economics"
+        "id": "urn:ngm:class:tokenomics",
+        "label": "Tokenomics"
+      },
+      {
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
+      },
+      {
+        "id": "urn:ngm:class:blockchain-provenance",
+        "label": "Blockchain Provenance"
+      },
+      {
+        "id": "urn:ngm:class:nft",
+        "label": "NFT"
+      },
+      {
+        "id": "urn:ngm:class:decentralised-autonomous-organisation",
+        "label": "Decentralised Autonomous Organisation"
+      },
+      {
+        "id": "urn:ngm:class:tokenization",
+        "label": "Tokenisation"
       }
     ],
     "dependsOn": [],
     "implements": [],
-    "contrastsWith": [],
+    "contrastsWith": [
+      {
+        "id": "urn:ngm:class:centralised-database",
+        "label": "Centralised Database"
+      },
+      {
+        "id": "urn:ngm:class:traditional-financial-system",
+        "label": "Traditional Financial System"
+      }
+    ],
     "bridgesTo": [
       {
         "id": "urn:ngm:class:ai-energy-optimisation",
         "label": "AI Energy Optimisation"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:digital-twin",
@@ -110,13 +168,88 @@
       {
         "id": "urn:ngm:class:telecollaboration",
         "label": "Telecollaboration"
+      },
+      {
+        "id": "urn:ngm:class:federated-learning",
+        "label": "Federated Learning"
+      },
+      {
+        "id": "urn:ngm:class:supply-chain-management",
+        "label": "Supply Chain Management"
+      },
+      {
+        "id": "urn:ngm:class:digital-identity",
+        "label": "Digital Identity"
       }
     ],
-    "uses": [],
+    "uses": [
+      {
+        "id": "urn:ngm:class:digital-signature",
+        "label": "Digital Signature"
+      },
+      {
+        "id": "urn:ngm:class:merkle-tree",
+        "label": "Merkle Tree"
+      },
+      {
+        "id": "urn:ngm:class:cryptographic-hash",
+        "label": "Cryptographic Hash"
+      },
+      {
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
+      },
+      {
+        "id": "urn:ngm:class:public-key-cryptography",
+        "label": "Public Key Cryptography"
+      },
+      {
+        "id": "urn:ngm:class:peer-to-peer-network",
+        "label": "Peer-to-Peer Network"
+      }
+    ],
     "supports": [],
-    "standardizedBy": [],
+    "standardizedBy": [
+      {
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
+      }
+    ],
     "partOf": [],
-    "relatedTo": []
+    "relatedTo": [
+      {
+        "id": "urn:ngm:class:bitcoin",
+        "label": "Bitcoin"
+      },
+      {
+        "id": "urn:ngm:class:ethereum",
+        "label": "Ethereum"
+      },
+      {
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
+      },
+      {
+        "id": "urn:ngm:class:cryptocurrency",
+        "label": "Cryptocurrency"
+      },
+      {
+        "id": "urn:ngm:class:zero-knowledge-proof",
+        "label": "Zero-Knowledge Proof"
+      },
+      {
+        "id": "urn:ngm:class:blockchain-interoperability",
+        "label": "Blockchain Interoperability"
+      },
+      {
+        "id": "urn:ngm:class:sidechain",
+        "label": "Sidechain"
+      },
+      {
+        "id": "urn:ngm:class:layer-2-scaling",
+        "label": "Layer 2 Scaling"
+      }
+    ]
   },
   "inferredSuperClasses": [],
   "inheritedRelations": {},
@@ -158,16 +291,12 @@
       "label": "Supply Chain Transparency"
     },
     {
-      "slug": "ai-agent-system",
-      "label": "AI Agent System"
+      "slug": "ai-agent",
+      "label": "AI Agent"
     },
     {
       "slug": "block",
       "label": "Block"
-    },
-    {
-      "slug": "blockchain",
-      "label": "BlockchainDomain"
     },
     {
       "slug": "conceptual-layer",
@@ -222,8 +351,8 @@
       "label": "Telecollaboration"
     },
     {
-      "slug": "token-economics",
-      "label": "Token Economics"
+      "slug": "tokenomics",
+      "label": "Tokenomics"
     },
     {
       "slug": "transaction",
@@ -236,12 +365,8 @@
       "label": "51 Percent Attack"
     },
     {
-      "slug": "51-percent-attack",
-      "label": "51 Percent Attack"
-    },
-    {
-      "slug": "ai-agent-system",
-      "label": "AI Agent System"
+      "slug": "ai-agent",
+      "label": "AI Agent"
     },
     {
       "slug": "ai-concept",
@@ -318,10 +443,6 @@
     {
       "slug": "ai-origin-declaration",
       "label": "Ai Origin Declaration"
-    },
-    {
-      "slug": "ai-transparency-framework",
-      "label": "Ai Transparency Framework"
     },
     {
       "slug": "aleo",
@@ -436,10 +557,6 @@
       "label": "Bitcoin Distribution"
     },
     {
-      "slug": "bitcoin-distribution",
-      "label": "Bitcoin Distribution"
-    },
-    {
       "slug": "bitcoin-etf",
       "label": "Bitcoin ETF"
     },
@@ -448,28 +565,12 @@
       "label": "Bitcoin Environmental Issues"
     },
     {
-      "slug": "bitcoin-lightning-network",
-      "label": "Bitcoin Lightning Network"
-    },
-    {
-      "slug": "bitcoin-mining",
-      "label": "Bitcoin Mining"
-    },
-    {
       "slug": "bitcoin-mining",
       "label": "Bitcoin Mining"
     },
     {
       "slug": "bitcoin-technical-overview",
       "label": "Bitcoin Technical Overview"
-    },
-    {
-      "slug": "bitcoin-technical-overview",
-      "label": "Bitcoin Technical Overview"
-    },
-    {
-      "slug": "bitcoin-value-proposition",
-      "label": "Bitcoin Value Proposition"
     },
     {
       "slug": "bitcoin-value-proposition",
@@ -508,10 +609,6 @@
       "label": "Block"
     },
     {
-      "slug": "blockchain-application",
-      "label": "Blockchain Application"
-    },
-    {
       "slug": "blockchain-as-a-service",
       "label": "Blockchain As A Service"
     },
@@ -528,12 +625,12 @@
       "label": "Blockchain Entity"
     },
     {
-      "slug": "blockchain-entity",
-      "label": "Blockchain Entity"
-    },
-    {
       "slug": "blockchain-environmental-impact-assessment",
       "label": "Blockchain Environmental Impact Assessment"
+    },
+    {
+      "slug": "blockchain-governance",
+      "label": "Blockchain Governance"
     },
     {
       "slug": "blockchain-infrastructure",
@@ -542,10 +639,6 @@
     {
       "slug": "blockchain-interoperability",
       "label": "Blockchain Interoperability"
-    },
-    {
-      "slug": "blockchain-network",
-      "label": "Blockchain Network"
     },
     {
       "slug": "blockchain-network",
@@ -564,12 +657,12 @@
       "label": "Blockchain Process"
     },
     {
-      "slug": "blockchain-sustainability",
-      "label": "Blockchain Sustainability"
+      "slug": "blockchain-scalability",
+      "label": "Blockchain Scalability"
     },
     {
-      "slug": "blockchain-technology-laboratory",
-      "label": "Blockchain Technology Laboratory"
+      "slug": "blockchain-sustainability",
+      "label": "Blockchain Sustainability"
     },
     {
       "slug": "blockchain-technology-laboratory",
@@ -608,10 +701,6 @@
       "label": "Carbon Credit Tracking"
     },
     {
-      "slug": "carbon-credit-tracking",
-      "label": "Carbon Credit Tracking"
-    },
-    {
       "slug": "carbon-footprint-assessment",
       "label": "Carbon Footprint Assessment"
     },
@@ -622,10 +711,6 @@
     {
       "slug": "carbon-footprint-measurement",
       "label": "Carbon Footprint Measurement"
-    },
-    {
-      "slug": "carbon-neutral-blockchain",
-      "label": "Carbon Neutral Blockchain"
     },
     {
       "slug": "carbon-neutral-blockchain",
@@ -696,10 +781,6 @@
       "label": "Cold Chain Monitoring"
     },
     {
-      "slug": "community-governance-model",
-      "label": "Community Governance Model"
-    },
-    {
       "slug": "community-governance",
       "label": "Community Governance"
     },
@@ -752,10 +833,6 @@
       "label": "Consensus Mechanism"
     },
     {
-      "slug": "consensus-mechanisms",
-      "label": "Consensus Mechanisms"
-    },
-    {
       "slug": "consensus-protocol",
       "label": "Consensus Protocol"
     },
@@ -792,10 +869,6 @@
       "label": "Controlled Vocabulary"
     },
     {
-      "slug": "convergence-concept",
-      "label": "Convergence Concept"
-    },
-    {
       "slug": "convergence",
       "label": "Convergence"
     },
@@ -810,10 +883,6 @@
     {
       "slug": "creator-economy",
       "label": "Creator Economy"
-    },
-    {
-      "slug": "creator-royalty-token",
-      "label": "Creator Royalty Token"
     },
     {
       "slug": "creator-royalty-token",
@@ -848,10 +917,6 @@
       "label": "Crypto Token"
     },
     {
-      "slug": "crypto-token",
-      "label": "Crypto Token"
-    },
-    {
       "slug": "cryptoasset-regulatory-framework",
       "label": "Cryptoasset Regulatory Framework"
     },
@@ -862,14 +927,6 @@
     {
       "slug": "cryptocurrency-token",
       "label": "Cryptocurrency Token"
-    },
-    {
-      "slug": "cryptocurrency",
-      "label": "Cryptocurrency"
-    },
-    {
-      "slug": "cryptocurrency",
-      "label": "Cryptocurrency"
     },
     {
       "slug": "cryptocurrency",
@@ -888,16 +945,8 @@
       "label": "Cryptographic Protocol"
     },
     {
-      "slug": "cryptographic-protocol",
-      "label": "Cryptographic Protocol"
-    },
-    {
       "slug": "cryptographic-security",
       "label": "Cryptographic Security"
-    },
-    {
-      "slug": "cryptographic-system",
-      "label": "Cryptographic System"
     },
     {
       "slug": "cryptographic-system",
@@ -910,10 +959,6 @@
     {
       "slug": "cryptography-security-and-privacy",
       "label": "Cryptography Security and Privacy"
-    },
-    {
-      "slug": "cryptography",
-      "label": "Cryptography"
     },
     {
       "slug": "cryptography",
@@ -944,6 +989,10 @@
       "label": "DAO Analytics"
     },
     {
+      "slug": "dao-governance-for-telecollaboration",
+      "label": "DAO Governance for Telecollaboration"
+    },
+    {
       "slug": "dao-governance",
       "label": "DAO Governance"
     },
@@ -968,8 +1017,8 @@
       "label": "Data Anonymization Pipeline"
     },
     {
-      "slug": "data-fabric-architecture",
-      "label": "Data Fabric Architecture"
+      "slug": "data-fabric",
+      "label": "Data Fabric"
     },
     {
       "slug": "data-governance",
@@ -1048,8 +1097,8 @@
       "label": "Database Query"
     },
     {
-      "slug": "database-system",
-      "label": "Database System"
+      "slug": "database",
+      "label": "Database"
     },
     {
       "slug": "de-fi-services",
@@ -1068,6 +1117,10 @@
       "label": "Decentralised Agent Coordination Initiative"
     },
     {
+      "slug": "decentralised-application",
+      "label": "Decentralised Application"
+    },
+    {
       "slug": "decentralised-autonomous-organisation",
       "label": "decentralised autonomous organisation"
     },
@@ -1076,12 +1129,20 @@
       "label": "Decentralised Exchange"
     },
     {
+      "slug": "decentralised-finance",
+      "label": "decentralised finance"
+    },
+    {
       "slug": "decentralised-governance",
       "label": "Decentralised Governance"
     },
     {
       "slug": "decentralised-identifier",
       "label": "Decentralised Identifier"
+    },
+    {
+      "slug": "decentralised-identity",
+      "label": "decentralised identity"
     },
     {
       "slug": "decentralised-storage",
@@ -1094,14 +1155,6 @@
     {
       "slug": "decentralization-layer",
       "label": "Decentralization Layer"
-    },
-    {
-      "slug": "decentralized-exchange-dex",
-      "label": "Decentralized Exchange (DEX)"
-    },
-    {
-      "slug": "decentralized-finance-de-fi",
-      "label": "Decentralized Finance (DeFi)"
     },
     {
       "slug": "decision-transparency",
@@ -1212,8 +1265,8 @@
       "label": "Digital Evidence Chain of Custody"
     },
     {
-      "slug": "digital-forensics-framework",
-      "label": "Digital Forensics Framework"
+      "slug": "digital-forensics",
+      "label": "Digital Forensics"
     },
     {
       "slug": "digital-gaming",
@@ -1254,10 +1307,6 @@
     {
       "slug": "digital-marketplace",
       "label": "Digital Marketplace"
-    },
-    {
-      "slug": "digital-money",
-      "label": "Digital Money"
     },
     {
       "slug": "digital-objects",
@@ -1324,10 +1373,6 @@
       "label": "Digital Signature"
     },
     {
-      "slug": "digital-signatures",
-      "label": "Digital Signatures"
-    },
-    {
       "slug": "digital-tax-compliance-node",
       "label": "Digital Tax Compliance Node"
     },
@@ -1348,8 +1393,8 @@
       "label": "Disparate Impact"
     },
     {
-      "slug": "dispute-resolution-mechanism",
-      "label": "Dispute Resolution Mechanism"
+      "slug": "dispute-resolution",
+      "label": "Dispute Resolution"
     },
     {
       "slug": "disruptive-technology",
@@ -1368,20 +1413,8 @@
       "label": "Distributed Data Structure"
     },
     {
-      "slug": "distributed-data-structure",
-      "label": "Distributed Data Structure"
-    },
-    {
       "slug": "distributed-identity",
       "label": "Distributed Identity"
-    },
-    {
-      "slug": "distributed-ledger-technology-dlt",
-      "label": "Distributed Ledger Technology (DLT)"
-    },
-    {
-      "slug": "distributed-ledger",
-      "label": "Distributed Ledger"
     },
     {
       "slug": "distributed-ledger",
@@ -1392,20 +1425,12 @@
       "label": "Distributed Protocol"
     },
     {
-      "slug": "distributed-system-protocol",
-      "label": "Distributed System Protocol"
-    },
-    {
       "slug": "distributed-system",
       "label": "Distributed System"
     },
     {
       "slug": "distributed-systems-theory",
       "label": "Distributed Systems Theory"
-    },
-    {
-      "slug": "distributed-systems",
-      "label": "Distributed Systems"
     },
     {
       "slug": "distributed-work",
@@ -1436,8 +1461,16 @@
       "label": "E-Contract Arbitration"
     },
     {
+      "slug": "erc-1400",
+      "label": "ERC-1400"
+    },
+    {
       "slug": "erc-20",
       "label": "erc-20"
+    },
+    {
+      "slug": "erc-3643",
+      "label": "ERC-3643"
     },
     {
       "slug": "erc-721",
@@ -1452,24 +1485,8 @@
       "label": "ERC1155 Token"
     },
     {
-      "slug": "erc1400-standard",
-      "label": "ERC1400 Standard"
-    },
-    {
-      "slug": "erc1400-token",
-      "label": "ERC1400 Token"
-    },
-    {
-      "slug": "erc20-token",
-      "label": "ERC20 Token"
-    },
-    {
       "slug": "erc3643-standard",
       "label": "ERC3643 Standard"
-    },
-    {
-      "slug": "erc3643-token",
-      "label": "ERC3643 Token"
     },
     {
       "slug": "erc721-token",
@@ -1524,10 +1541,6 @@
       "label": "ETSI_Domain_Virtual_Society"
     },
     {
-      "slug": "etsi-domain-virtual-society",
-      "label": "ETSI_Domain_Virtual_Society"
-    },
-    {
       "slug": "economic-mechanism",
       "label": "Economic Mechanism"
     },
@@ -1536,8 +1549,8 @@
       "label": "Edge AI Security"
     },
     {
-      "slug": "edge-ai-system",
-      "label": "Edge AI System"
+      "slug": "edge-ai",
+      "label": "Edge AI"
     },
     {
       "slug": "edge-cloud-collaboration",
@@ -1548,12 +1561,12 @@
       "label": "Emotional Intelligence"
     },
     {
-      "slug": "ensemble-methods",
-      "label": "Ensemble Methods"
+      "slug": "enforcement",
+      "label": "Enforcement"
     },
     {
-      "slug": "enterprise-blockchain-architecture",
-      "label": "Enterprise Blockchain Architecture"
+      "slug": "ensemble-methods",
+      "label": "Ensemble Methods"
     },
     {
       "slug": "enterprise-blockchain",
@@ -1624,10 +1637,6 @@
       "label": "Fault Tolerance System"
     },
     {
-      "slug": "fault-tolerance-system",
-      "label": "Fault Tolerance System"
-    },
-    {
       "slug": "fault-tolerance",
       "label": "Fault Tolerance"
     },
@@ -1642,6 +1651,10 @@
     {
       "slug": "federated-edge-learning",
       "label": "Federated Edge Learning"
+    },
+    {
+      "slug": "finality",
+      "label": "Finality"
     },
     {
       "slug": "fixed-supply-token",
@@ -1728,8 +1741,12 @@
       "label": "Hop Protocol"
     },
     {
-      "slug": "hot-stuff-consensus",
-      "label": "HotStuff Consensus"
+      "slug": "hot-stuff",
+      "label": "HotStuff"
+    },
+    {
+      "slug": "human-rights",
+      "label": "Human Rights"
     },
     {
       "slug": "hybrid-consensus",
@@ -1788,12 +1805,12 @@
       "label": "Layer 1"
     },
     {
-      "slug": "layer-3",
-      "label": "Layer 3"
+      "slug": "layer-2",
+      "label": "Layer 2"
     },
     {
-      "slug": "layer2",
-      "label": "Layer2"
+      "slug": "layer-3",
+      "label": "Layer 3"
     },
     {
       "slug": "layer-zero",
@@ -1856,16 +1873,16 @@
       "label": "MEV"
     },
     {
-      "slug": "mev",
-      "label": "MEV"
-    },
-    {
       "slug": "marketplace",
       "label": "Marketplace"
     },
     {
       "slug": "mempool",
       "label": "Mempool"
+    },
+    {
+      "slug": "metaverse-technology",
+      "label": "Metaverse Technology"
     },
     {
       "slug": "metaverse",
@@ -1886,10 +1903,6 @@
     {
       "slug": "monero",
       "label": "Monero"
-    },
-    {
-      "slug": "money",
-      "label": "Money"
     },
     {
       "slug": "money",
@@ -1920,12 +1933,16 @@
       "label": "NFT Standard"
     },
     {
-      "slug": "nft-standards",
-      "label": "NFT Standards"
+      "slug": "nft",
+      "label": "nft"
     },
     {
       "slug": "nakamoto-2008-bitcoin-whitepaper",
       "label": "Nakamoto 2008 Bitcoin Whitepaper"
+    },
+    {
+      "slug": "network-component",
+      "label": "Network Component"
     },
     {
       "slug": "nft-minting",
@@ -1944,20 +1961,12 @@
       "label": "Non Genesis Block"
     },
     {
-      "slug": "non-fungible-token-nft",
-      "label": "Non-Fungible Token (NFT)"
-    },
-    {
-      "slug": "non-fungible-token-nft",
-      "label": "Non-Fungible Token (NFT)"
-    },
-    {
       "slug": "non-repudiation",
       "label": "Non-Repudiation"
     },
     {
-      "slug": "nostr-protocol",
-      "label": "Nostr Protocol"
+      "slug": "nostr",
+      "label": "Nostr"
     },
     {
       "slug": "on-chain-voting",
@@ -1984,8 +1993,12 @@
       "label": "Ouroboros Consensus"
     },
     {
-      "slug": "output",
-      "label": "Output"
+      "slug": "pbft",
+      "label": "PBFT"
+    },
+    {
+      "slug": "patent",
+      "label": "Patent"
     },
     {
       "slug": "payment-token",
@@ -2032,10 +2045,6 @@
       "label": "Polygon"
     },
     {
-      "slug": "practical-byzantine-fault-tolerance",
-      "label": "Practical Byzantine Fault Tolerance"
-    },
-    {
       "slug": "privacy-preserving-blockchain",
       "label": "Privacy Preserving Blockchain"
     },
@@ -2056,28 +2065,12 @@
       "label": "Probabilistic Finality"
     },
     {
-      "slug": "probabilistic-finality",
-      "label": "Probabilistic Finality"
-    },
-    {
       "slug": "product-recall-management",
       "label": "Product Recall Management"
     },
     {
       "slug": "proof-of-stake-sustainability",
       "label": "Proof Of Stake Sustainability"
-    },
-    {
-      "slug": "proof-of-stake-sustainability",
-      "label": "Proof Of Stake Sustainability"
-    },
-    {
-      "slug": "proof-of-work",
-      "label": "Proof Of Work"
-    },
-    {
-      "slug": "proof-of-work",
-      "label": "Proof Of Work"
     },
     {
       "slug": "proof-of-work",
@@ -2112,10 +2105,6 @@
       "label": "Provenance Tracking"
     },
     {
-      "slug": "provenance-tracking",
-      "label": "Provenance Tracking"
-    },
-    {
       "slug": "provenance-verification",
       "label": "Provenance Verification"
     },
@@ -2138,10 +2127,6 @@
     {
       "slug": "research-summary",
       "label": "RESEARCH_SUMMARY"
-    },
-    {
-      "slug": "rgb-and-client-side-validation",
-      "label": "RGB and Client Side Validation"
     },
     {
       "slug": "rgb-and-client-side-validation",
@@ -2180,10 +2165,6 @@
       "label": "Reputation System"
     },
     {
-      "slug": "reputation-system",
-      "label": "Reputation System"
-    },
-    {
       "slug": "reputation-based-bft",
       "label": "Reputation-Based BFT"
     },
@@ -2206,6 +2187,10 @@
     {
       "slug": "stark",
       "label": "STARK"
+    },
+    {
+      "slug": "summary",
+      "label": "SUMMARY"
     },
     {
       "slug": "satoshi-nakamoto",
@@ -2256,14 +2241,6 @@
       "label": "Smart Contract"
     },
     {
-      "slug": "smart-contract",
-      "label": "Smart Contract"
-    },
-    {
-      "slug": "smart-contracts",
-      "label": "Smart Contracts"
-    },
-    {
       "slug": "snapshot-voting",
       "label": "Snapshot Voting"
     },
@@ -2272,16 +2249,8 @@
       "label": "Solid Pod"
     },
     {
-      "slug": "stable-coins",
-      "label": "Stable Coins"
-    },
-    {
       "slug": "stablecoin-regulation",
       "label": "Stablecoin Regulation"
-    },
-    {
-      "slug": "stablecoin-token",
-      "label": "Stablecoin Token"
     },
     {
       "slug": "stablecoin",
@@ -2330,6 +2299,10 @@
     {
       "slug": "supply-chain-blockchain",
       "label": "Supply Chain Blockchain"
+    },
+    {
+      "slug": "supply-chain-management",
+      "label": "Supply Chain Management"
     },
     {
       "slug": "supply-chain-traceability",
@@ -2388,10 +2361,6 @@
       "label": "Timestamp"
     },
     {
-      "slug": "token-economics",
-      "label": "Token Economics"
-    },
-    {
       "slug": "token-standard",
       "label": "Token Standard"
     },
@@ -2404,6 +2373,10 @@
       "label": "Tokenomics Governance"
     },
     {
+      "slug": "tokenomics",
+      "label": "Tokenomics"
+    },
+    {
       "slug": "trade-lens",
       "label": "TradeLens"
     },
@@ -2412,8 +2385,8 @@
       "label": "Transaction Confirmation"
     },
     {
-      "slug": "transaction-finality",
-      "label": "Transaction Finality"
+      "slug": "transaction-output",
+      "label": "Transaction Output"
     },
     {
       "slug": "transaction-pool",
@@ -2424,8 +2397,8 @@
       "label": "Transaction"
     },
     {
-      "slug": "travel-rule",
-      "label": "Travel Rule"
+      "slug": "transparency",
+      "label": "Transparency"
     },
     {
       "slug": "travel-rule",
@@ -2472,12 +2445,8 @@
       "label": "Value Transfer"
     },
     {
-      "slug": "value-transfer",
-      "label": "Value Transfer"
-    },
-    {
-      "slug": "variational-autoencoders",
-      "label": "Variational Autoencoders"
+      "slug": "variational-autoencoder",
+      "label": "Variational Autoencoder"
     },
     {
       "slug": "ve-chain",
@@ -2486,6 +2455,10 @@
     {
       "slug": "verifiable-credential",
       "label": "Verifiable Credential"
+    },
+    {
+      "slug": "virtual-asset",
+      "label": "Virtual Asset"
     },
     {
       "slug": "virtual-notary-service",
@@ -2500,16 +2473,12 @@
       "label": "VisionClaw Agentic Container"
     },
     {
-      "slug": "voting-systems",
-      "label": "Voting Systems"
+      "slug": "voting-system",
+      "label": "Voting System"
     },
     {
       "slug": "vulnerability",
       "label": "Vulnerability"
-    },
-    {
-      "slug": "wallet",
-      "label": "Wallet"
     },
     {
       "slug": "wallet",
@@ -2544,10 +2513,6 @@
       "label": "x402 and l402 payment protocols"
     },
     {
-      "slug": "x402-and-l402-payment-protocols",
-      "label": "x402 and l402 payment protocols"
-    },
-    {
       "slug": "zk-sync",
       "label": "zkSync"
     }
@@ -2556,5 +2521,77 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "iso-22739",
+      "rel": "standard",
+      "resource": "https://cdn.standards.iteh.ai/samples/82208/bf874d948e6e4ce9a07a73f4ddfee75e/ISO-22739-2024.pdf"
+    },
+    {
+      "id": "nistir-8202",
+      "rel": "reference",
+      "resource": "https://nvlpubs.nist.gov/nistpubs/ir/2018/NIST.IR.8202.pdf"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/82208.html"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://bitcoin.org/bitcoin.pdf"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.congress.gov/crs-product/R48914"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://ethereum.org/roadmap/merge/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://ethereum.org/roadmap/dencun/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://ethereum.org/roadmap/pectra/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://ethereum.org/roadmap/fusaka/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.bis.org/project/agora"
+    },
+    {
+      "id": "10",
+      "rel": "standard",
+      "resource": "https://www.esma.europa.eu/publications-and-data/interactive-single-rulebook/mica/article-143-transitional-measures"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.esma.europa.eu/sites/default/files/2026-04/ESMA75-113276571-1679_Statement_on_the_end_of_transitional_periods_under_MiCA.pdf"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://www.congress.gov/119/plaws/publ27/PLAW-119publ27.htm"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.fca.org.uk/firms/new-regime-cryptoasset-regulation/printable/print"
+    }
+  ]
 }

@@ -4,7 +4,7 @@ type: Class
 title: Sheffield
 resource: urn:ngm:class:sheffield
 domain: infrastructure
-description: Sheffield is a metropolitan city in South Yorkshire, England, historically renowned as the Steel City for its dominance in cutlery, tool-making, and crucible steel production from the 18th century onwards. Today it operates as a major centre for advanced manufacturing, materials science, robotics research, and digital innovation, anchored by the University of Sheffield and Sheffield Hallam Univers
+description: Sheffield is a city and metropolitan borough in South Yorkshire, England, with about 556,500 residents at the 2021 census. Historically the centre of British cutlery, tool and alloy-steel making, it now combines specialist metals production with university-led advanced manufacturing research, anchored by the University of Sheffield and Sheffield Hallam University, the Advanced Manufacturing Resear
 maturity: established
 quality: 0.72
 is-a:
@@ -39,9 +39,9 @@ relatedTo:
   - urn:ngm:class:leeds
   - urn:ngm:class:industry-4-0
   - urn:ngm:class:innovation-district
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:30:00Z"}
 ---
 
 # Sheffield
 
-Sheffield is a metropolitan city in South Yorkshire, England, historically renowned as the Steel City for its dominance in cutlery, tool-making, and crucible steel production from the 18th century onwards. Today it operates as a major centre for advanced manufacturing, materials science, robotics research, and digital innovation, anchored by the University of Sheffield and Sheffield Hallam University. The city hosts the Advanced Manufacturing Research Centre (AMRC) — a globally recognised aerospace and industrial manufacturing cluster — as well as the Nuclear AMRC and a growing technology and data economy. Sheffield participates in the Northern Powerhouse initiative and is developing smart city infrastructure and innovation-district strategies aligned with Catapult programmes and UK industrial strategy.
+Sheffield is a city and metropolitan borough in South Yorkshire, England, with about 556,500 residents at the 2021 census. Historically the centre of British cutlery, tool and alloy-steel making, it now combines specialist metals production with university-led advanced manufacturing research, anchored by the University of Sheffield and Sheffield Hallam University, the Advanced Manufacturing Research Centre, and defence and nuclear supply chains.

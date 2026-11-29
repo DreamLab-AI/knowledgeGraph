@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Sheffield is a metropolitan city in South Yorkshire, England, historically renowned as the Steel City for its dominance in cutlery, tool-making, and crucible steel production from the 18th century onwards. Today it operates as a major centre for advanced manufacturing, materials science, robotics research, and digital innovation, anchored by the University of Sheffield and Sheffield Hallam University. The city hosts the Advanced Manufacturing Research Centre (AMRC) \u2014 a globally recognised aerospace and industrial manufacturing cluster \u2014 as well as the Nuclear AMRC and a growing technology and data economy. Sheffield participates in the Northern Powerhouse initiative and is developing smart city infrastructure and innovation-district strategies aligned with Catapult programmes and UK industrial strategy.",
+  "definition": "Sheffield is a city and metropolitan borough in South Yorkshire, England, with about 556,500 residents at the 2021 census. Historically the centre of British cutlery, tool and alloy-steel making, it now combines specialist metals production with university-led advanced manufacturing research, anchored by the University of Sheffield and Sheffield Hallam University, the Advanced Manufacturing Research Centre, and defence and nuclear supply chains.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:infra-computing-and-cloud",
@@ -187,8 +187,8 @@
         "label": "GPU Compute"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:quantum-computing",
@@ -235,6 +235,10 @@
         "label": "Distributed Collaboration"
       },
       {
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
+      },
+      {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
       },
@@ -243,16 +247,12 @@
         "label": "Spatial Computing"
       },
       {
+        "id": "urn:ngm:class:technology-ecosystem",
+        "label": "Technology Ecosystem"
+      },
+      {
         "id": "urn:ngm:class:autonomous-system",
         "label": "Autonomous System"
-      },
-      {
-        "id": "urn:ngm:class:decision-support",
-        "label": "Decision Support"
-      },
-      {
-        "id": "urn:ngm:class:intelligent-automation",
-        "label": "Intelligent Automation"
       }
     ],
     "contrastsWith": [
@@ -283,6 +283,12 @@
         "label": "Telecollaboration"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:fault-tolerance",
@@ -303,8 +309,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -329,16 +335,16 @@
         "label": "Edge Computing"
       },
       {
-        "id": "urn:ngm:class:microservices",
-        "label": "Microservices"
+        "id": "urn:ngm:class:infra-computing-and-cloud",
+        "label": "Computing and Cloud"
       },
       {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
+        "id": "urn:ngm:class:infrastructure-as-code",
+        "label": "Infrastructure as Code"
       },
       {
-        "id": "urn:ngm:class:ai-technique",
-        "label": "AI Technique"
+        "id": "urn:ngm:class:kubernetes",
+        "label": "Kubernetes"
       }
     ]
   },
@@ -394,5 +400,162 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.ons.gov.uk/visualisations/censusareachanges/E08000019"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://governance.southyorkshire-ca.gov.uk/documents/s17911/10i.%20Appendix%20A%20-%20Corporate%20Plan%20in%20draft.pdf"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://englandarchive.org/regions/south-yorkshire/sheffield/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.historytoday.com/archive/quiet-flows-don-250-years-sheffield-steel"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://worldsteel.org/steel-story/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.history.co.uk/shows/forged-in-fire/articles/a-history-of-the-steel-city"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Sheffield"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://develop3d.com/features/inside-amrcs-factory-2050-advanced-manufacturing-factory-2050/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.amrc.co.uk/files/document/212/1535986510_FactoryoftheFuture-AMRC-2018-Roadbook.pdf"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.amrc.co.uk/files/wp_images/AMRC-with-Boeing-overview-singles.pdf"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://web.archive.org/web/20200511135759/https:/amrc.co.uk/pages/about"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.amrc.co.uk/pages/finding-us"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "http://me.metu.edu.tr/system/files/NuclearAMRC.pdf"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/news/south-yorkshire-named-as-first-uk-investment-zone"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.defensenews.com/global/europe/2021/07/28/british-government-to-nationalize-steel-components-maker-in-354-million-deal/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/news/uk-government-to-acquire-sheffield-forgemasters-international-limited"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.sheffield.marcegaglia.com/history/"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.primetals.com/en/news/marcegaglia-chooses-primetals-technologies-for-stainless-steel-meltshop-upgrade-in-sheffield-uk/"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.bbc.co.uk/news/articles/cy0818y4jdlo"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/news/update-speciality-steel-uk-limited"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/news/government-moves-to-acquire-speciality-steel-uk"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/news/south-yorkshire-named-as-first-uk-investment-zone#investment-zone"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://governance.southyorkshire-ca.gov.uk/documents/s17911/10i.%20Appendix%20A%20-%20Corporate%20Plan%20in%20draft.pdf#settlement"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://www.southyorkshire-ca.gov.uk/getmedia/4cf44fc8-bbb6-4f66-a6eb-a464f0a69a0a/73966-Invest-in-South-Yorkshire_v7.pdf"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://www.southyorkshire-ca.gov.uk/getmedia/ea4aadd3-4711-4ae3-ba46-a244c565da2a/South-Yorkshire-Investment-Playbook_Diagnostic_September-2026.pdf"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://www.southyorkshire-ca.gov.uk/news/article/295c0122-afd8-4407-b1a2-395ff9fe31a4"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://www.niauk.org/holtec-britain-and-south-yorkshire-combined-authority-embargoed-release/"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://impact.ref.ac.uk/casestudies/CaseStudy.aspx?Id=9439"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/C96-2187.pdf"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://governance.southyorkshire-ca.gov.uk/documents/s9022/Integrated%20Rail%20Plan%20for%20the%20Midlands%20and%20the%20North.pdf"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://governance.southyorkshire-ca.gov.uk/documents/s12220/Integrated%20Rail%20Plan%20Update%20and%20South%20Yorkshire%20Rail%20Investment%20Priorities.pdf"
+    }
+  ]
 }

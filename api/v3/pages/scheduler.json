@@ -162,16 +162,16 @@
         "label": "Network Infrastructure"
       },
       {
-        "id": "urn:ngm:class:networking-infrastructure",
-        "label": "Networking Infrastructure"
-      },
-      {
         "id": "urn:ngm:class:storage-infrastructure",
         "label": "Storage Infrastructure"
       },
       {
         "id": "urn:ngm:class:cloud-infrastructure",
         "label": "Cloud Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:cloud-native-applications",
+        "label": "Cloud-Native Applications"
       }
     ],
     "requires": [
@@ -314,6 +314,10 @@
       {
         "id": "urn:ngm:class:kubernetes",
         "label": "Kubernetes"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -352,8 +356,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -403,6 +407,10 @@
   },
   "wikilinks": [],
   "backlinks": [
+    {
+      "slug": "inference-orchestration-system",
+      "label": "Inference Orchestration System"
+    },
     {
       "slug": "real-time",
       "label": "Real Time"

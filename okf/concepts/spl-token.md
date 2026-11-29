@@ -13,7 +13,7 @@ requires:
   - urn:ngm:class:smart-contract
   - urn:ngm:class:solana
 enables:
-  - urn:ngm:class:non-fungible-token
+  - urn:ngm:class:nft
 dependsOn:
   - urn:ngm:class:solana
 implements:

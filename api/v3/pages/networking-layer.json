@@ -56,10 +56,6 @@
       {
         "id": "urn:ngm:class:physical-network-hardware",
         "label": "Physical Network Hardware"
-      },
-      {
-        "id": "urn:ngm:class:communication-protocols",
-        "label": "Communication Protocols"
       }
     ],
     "enables": [
@@ -234,8 +230,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       }
     ],
     "contrastsWith": [

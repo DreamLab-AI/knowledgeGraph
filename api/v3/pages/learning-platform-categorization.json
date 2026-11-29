@@ -63,8 +63,8 @@
         "label": "Metaverse Classification"
       },
       {
-        "id": "urn:ngm:class:educational-technology",
-        "label": "Educational Technology"
+        "id": "urn:ngm:class:education-technology",
+        "label": "Education Technology"
       }
     ],
     "relatedTo": [
@@ -89,8 +89,8 @@
         "label": "Simulation"
       },
       {
-        "id": "urn:ngm:class:collaborative-systems-modality-learning",
-        "label": "Collaborative Learning"
+        "id": "urn:ngm:class:collective-learning",
+        "label": "Collective Learning"
       }
     ]
   },
@@ -225,7 +225,7 @@
         "label": "Spatial Computing"
       },
       {
-        "id": "urn:ngm:class:interoperability-standards",
+        "id": "urn:ngm:class:interoperability-standard",
         "label": "Standards Interoperability"
       },
       {
@@ -403,8 +403,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [

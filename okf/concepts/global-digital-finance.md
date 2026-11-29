@@ -21,7 +21,7 @@ enables:
   - urn:ngm:class:regulatory-compliance
 dependsOn:
   - urn:ngm:class:blockchain
-  - urn:ngm:class:distributed-ledger-technology
+  - urn:ngm:class:distributed-ledger
 contrastsWith:
   - urn:ngm:class:centralised-finance
   - urn:ngm:class:mandatory-regulation

@@ -10,7 +10,7 @@ quality: 0.6
 is-a:
   - urn:ngm:class:decentralised-finance
 requires:
-  - urn:ngm:class:smart-contracts
+  - urn:ngm:class:smart-contract
 enables:
   - urn:ngm:class:yield-farming
 bridgesTo:

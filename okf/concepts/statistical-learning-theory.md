@@ -4,7 +4,7 @@ type: Class
 title: Statistical Learning Theory
 resource: urn:ngm:class:statistical-learning-theory
 domain: machine-learning
-description: A framework that studies the conditions under which algorithms can generalise from finite training data to unseen data, providing theoretical bounds on prediction error via concepts such as VC dimension, PAC learnability, and Rademacher complexity.
+description: Statistical learning theory is the branch of machine learning and statistics that gives a probabilistic account of when an algorithm trained on a finite sample can be expected to perform well on unseen data drawn from the same distribution. It does so by bounding the gap between training error and true risk using measures of hypothesis-class capacity such as VC dimension and Rademacher complexity.
 maturity: established
 quality: 0.72
 is-a:
@@ -39,9 +39,15 @@ supports:
   - urn:ngm:class:support-vector-machine
 relatedTo:
   - urn:ngm:class:information-theory
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:kernel-methods
+  - urn:ngm:class:inductive-bias
+  - urn:ngm:class:generalisation
+  - urn:ngm:class:scaling-laws
+  - urn:ngm:class:stochastic-gradient-descent
+  - urn:ngm:class:benign-overfitting
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T15:45:00Z"}
 ---
 
 # Statistical Learning Theory
 
-A framework that studies the conditions under which algorithms can generalise from finite training data to unseen data, providing theoretical bounds on prediction error via concepts such as VC dimension, PAC learnability, and Rademacher complexity.
+Statistical learning theory is the branch of machine learning and statistics that gives a probabilistic account of when an algorithm trained on a finite sample can be expected to perform well on unseen data drawn from the same distribution. It does so by bounding the gap between training error and true risk using measures of hypothesis-class capacity such as VC dimension and Rademacher complexity.

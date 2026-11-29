@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Bayes' theorem is a fundamental result in probability theory that describes how to update the probability of a hypothesis in light of new evidence. It expresses the posterior probability as proportional to the product of the prior probability and the likelihood of the evidence, normalised by the total probability of the evidence. The theorem is the mathematical foundation of Bayesian inference and probabilistic reasoning in artificial intelligence.",
+  "definition": "Bayes' theorem is a result in [[Probability Theory|probability theory]] that gives the probability of a hypothesis after evidence has been observed, in terms of its probability before the evidence, the probability of the evidence if the hypothesis were true, and the overall probability of the evidence. It is the rule by which beliefs are revised under Bayesian inference, and it underlies a wide family of statistical and machine-learning methods.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:probability-theory",
@@ -111,12 +111,20 @@
       {
         "id": "urn:ngm:class:probabilistic-model",
         "label": "Probabilistic Model"
+      },
+      {
+        "id": "urn:ngm:class:measure-theory",
+        "label": "Measure Theory"
       }
     ],
     "implements": [
       {
         "id": "urn:ngm:class:bayesian-inference",
         "label": "Bayesian Inference"
+      },
+      {
+        "id": "urn:ngm:class:probabilistic-reasoning",
+        "label": "Probabilistic Reasoning"
       }
     ],
     "contrastsWith": [
@@ -184,10 +192,6 @@
       }
     ],
     "relatedTo": [
-      {
-        "id": "urn:ngm:class:statistical-inference",
-        "label": "Statistical Inference"
-      },
       {
         "id": "urn:ngm:class:maximum-likelihood-estimation",
         "label": "Maximum Likelihood Estimation"
@@ -387,8 +391,8 @@
         "label": "Conformal Prediction"
       },
       {
-        "id": "urn:ngm:class:diffusion-models",
-        "label": "Diffusion Models"
+        "id": "urn:ngm:class:diffusion-model",
+        "label": "Diffusion Model"
       },
       {
         "id": "urn:ngm:class:financial-mathematics",
@@ -431,6 +435,10 @@
       {
         "id": "urn:ngm:class:convergence",
         "label": "Convergence Theorems"
+      },
+      {
+        "id": "urn:ngm:class:statistical-model",
+        "label": "Statistical Model"
       }
     ],
     "supports": [
@@ -457,6 +465,10 @@
       {
         "id": "urn:ngm:class:causal-inference",
         "label": "Causal Inference"
+      },
+      {
+        "id": "urn:ngm:class:statistical-process-control",
+        "label": "Statistical Process Control"
       }
     ],
     "partOf": [
@@ -664,13 +676,151 @@
       "label": "Bayesian Decision Theory"
     },
     {
+      "slug": "laplace-approximation",
+      "label": "Laplace Approximation"
+    },
+    {
+      "slug": "marginal-likelihood",
+      "label": "Marginal Likelihood"
+    },
+    {
       "slug": "probabilistic-model",
       "label": "Probabilistic Model"
+    },
+    {
+      "slug": "pymc",
+      "label": "PyMC"
+    },
+    {
+      "slug": "spam-filtering",
+      "label": "Spam Filtering"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://royalsocietypublishing.org/doi/10.1098/rstl.1763.0053"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://plato.stanford.edu/entries/bayes-theorem/"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1093/biomet/57.1.97"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/TPAMI.1984.4767596"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1080/01621459.1990.10476213"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://jmlr.org/papers/v15/hoffman14a.html"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1023/A:1007665907178"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://paulgraham.com/spam.html"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1115/1.3662552"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1206.2944"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.fda.gov/news-events/press-announcements/fda-issues-guidance-modernizing-statistical-methods-clinical-trials"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://www.fda.gov/media/190505/download"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.pymc.io/blog/pymc_v6_ecosystem_updates.html"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://pypi.org/project/pymc/"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://aiwiki.ai/wiki/probabilistic_programming"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1073/pnas.1912789117"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1162/neco.1992.4.3.448"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1505.05424"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1506.02142"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1902.02476"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1612.01474"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2112.10510"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2506.21408"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1038/nature14541"
+    }
+  ]
 }

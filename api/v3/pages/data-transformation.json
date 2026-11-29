@@ -32,8 +32,8 @@
         "label": "Data Cleaning"
       },
       {
-        "id": "urn:ngm:class:data-serialization",
-        "label": "Data Serialization"
+        "id": "urn:ngm:class:serialisation",
+        "label": "Serialisation"
       }
     ],
     "requires": [
@@ -99,10 +99,6 @@
       }
     ],
     "relatedTo": [
-      {
-        "id": "urn:ngm:class:data-processing",
-        "label": "Data Processing"
-      },
       {
         "id": "urn:ngm:class:data-lake",
         "label": "Data Lake"
@@ -318,6 +314,10 @@
       {
         "id": "urn:ngm:class:sql",
         "label": "SQL"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -372,8 +372,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [

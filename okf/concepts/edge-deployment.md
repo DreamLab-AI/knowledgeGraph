@@ -4,7 +4,7 @@ type: Class
 title: Edge Deployment
 resource: urn:ngm:class:edge-deployment
 domain: artificial-intelligence
-description: Edge deployment is the practice of running machine learning models on or near the devices where data is generated, rather than in a centralised cloud. It reduces inference latency, preserves bandwidth, improves privacy by keeping data local and enables operation under intermittent connectivity. Edge deployment usually depends on model compression and hardware-aware optimisation to fit models withi
+description: Edge deployment is the engineering and operational practice of packaging, delivering, running and maintaining trained machine learning models on or near the devices that generate data, such as phones, sensors, vehicles, gateways and on-premises servers, rather than in a central data centre. It combines model compression, hardware-specific compilation, secure over-the-air updates and field monitori
 maturity: emerging
 quality: 0.62
 is-a:
@@ -13,7 +13,7 @@ is-a:
   - urn:ngm:class:edge-ai
 hasPart:
   - urn:ngm:class:model-compression
-  - urn:ngm:class:neural-network-quantisation
+  - urn:ngm:class:quantisation
   - urn:ngm:class:inference-engine
   - urn:ngm:class:hardware-aware-compilation
   - urn:ngm:class:over-the-air-update
@@ -22,8 +22,7 @@ hasPart:
 requires:
   - urn:ngm:class:model-compression
   - urn:ngm:class:pruning
-  - urn:ngm:class:neural-network-quantisation
-  - urn:ngm:class:neural-network-quantisation
+  - urn:ngm:class:quantisation
   - urn:ngm:class:embedded-system
   - urn:ngm:class:inference-engine
   - urn:ngm:class:knowledge-distillation
@@ -39,7 +38,7 @@ dependsOn:
   - urn:ngm:class:edge-computing
   - urn:ngm:class:mobile-edge-computing
   - urn:ngm:class:model-compression
-  - urn:ngm:class:neural-network-quantisation
+  - urn:ngm:class:quantisation
   - urn:ngm:class:mlops
   - urn:ngm:class:embedded-system
 implements:
@@ -51,7 +50,6 @@ contrastsWith:
   - urn:ngm:class:cloud-ai
   - urn:ngm:class:centralised-machine-learning
 bridgesTo:
-  - urn:ngm:class:internet-of-things
   - urn:ngm:class:internet-of-things
   - urn:ngm:class:smart-manufacturing
   - urn:ngm:class:autonomous-vehicle
@@ -80,8 +78,6 @@ relatedTo:
   - urn:ngm:class:machine-learning-discipline-model
   - urn:ngm:class:latency
   - urn:ngm:class:mobile-computing
-  - urn:ngm:class:machine-learning-discipline-model
-  - urn:ngm:class:edge-ai
   - urn:ngm:class:model-serving
   - urn:ngm:class:mlops
   - urn:ngm:class:over-the-air-update
@@ -89,9 +85,9 @@ relatedTo:
   - urn:ngm:class:embedded-system
   - urn:ngm:class:hardware-acceleration
   - urn:ngm:class:neural-processing-unit
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:23:26Z"}
 ---
 
 # Edge Deployment
 
-Edge deployment is the practice of running machine learning models on or near the devices where data is generated, rather than in a centralised cloud. It reduces inference latency, preserves bandwidth, improves privacy by keeping data local and enables operation under intermittent connectivity. Edge deployment usually depends on model compression and hardware-aware optimisation to fit models within the compute, memory and power budgets of edge hardware.
+Edge deployment is the engineering and operational practice of packaging, delivering, running and maintaining trained machine learning models on or near the devices that generate data, such as phones, sensors, vehicles, gateways and on-premises servers, rather than in a central data centre. It combines model compression, hardware-specific compilation, secure over-the-air updates and field monitoring to meet tight limits on memory, power, latency and connectivity.

@@ -4,7 +4,7 @@
   "slug": "google-ai-technology-corporation",
   "public": true,
   "classIri": "urn:ngm:class:google-ai-technology-corporation",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
@@ -52,20 +52,12 @@
       {
         "id": "urn:ngm:class:distributed-training",
         "label": "Large-Scale Distributed Training"
-      },
-      {
-        "id": "urn:ngm:class:distributed-training",
-        "label": "Large-Scale Distributed Training"
       }
     ],
     "enables": [
       {
         "id": "urn:ngm:class:generative-ai",
         "label": "Generative AI"
-      },
-      {
-        "id": "urn:ngm:class:ai-search",
-        "label": "AI-Assisted Search"
       },
       {
         "id": "urn:ngm:class:ai-search",
@@ -110,10 +102,6 @@
         "label": "Meta AI"
       },
       {
-        "id": "urn:ngm:class:openai-research-organisation",
-        "label": "OpenAI"
-      },
-      {
         "id": "urn:ngm:class:microsoft-ai",
         "label": "Microsoft AI"
       },
@@ -130,10 +118,6 @@
       {
         "id": "urn:ngm:class:spatial-computing",
         "label": "Spatial Computing"
-      },
-      {
-        "id": "urn:ngm:class:quantum-computing",
-        "label": "Quantum Computing"
       }
     ],
     "uses": [

@@ -90,19 +90,11 @@
       {
         "id": "urn:ngm:class:fossil-fuels",
         "label": "Fossil Fuels"
-      },
-      {
-        "id": "urn:ngm:class:nuclear-energy",
-        "label": "Nuclear Power"
       }
     ],
     "bridgesTo": [
       {
         "id": "urn:ngm:class:energy-consumption",
-        "label": "AI Energy Consumption"
-      },
-      {
-        "id": "urn:ngm:class:ai-energy-consumption",
         "label": "AI Energy Consumption"
       },
       {
@@ -128,10 +120,6 @@
       {
         "id": "urn:ngm:class:sustainable-technology",
         "label": "Sustainable Technology"
-      },
-      {
-        "id": "urn:ngm:class:data-centre",
-        "label": "Data Centre Operations"
       },
       {
         "id": "urn:ngm:class:data-centre",
@@ -169,10 +157,6 @@
       {
         "id": "urn:ngm:class:sustainability-reporting",
         "label": "Sustainability Reporting"
-      },
-      {
-        "id": "urn:ngm:class:carbon-markets",
-        "label": "Carbon Market"
       }
     ]
   },
@@ -323,8 +307,12 @@
         "label": "AI Adoption"
       },
       {
-        "id": "urn:ngm:class:ai-data-centres",
-        "label": "AI Data Centres"
+        "id": "urn:ngm:class:ai-data-centers",
+        "label": "AI Data Centers"
+      },
+      {
+        "id": "urn:ngm:class:ai-training-infrastructure",
+        "label": "AI Training Infrastructure"
       },
       {
         "id": "urn:ngm:class:bitcoin-proof-of-work-protocol-mining",
@@ -345,10 +333,6 @@
       {
         "id": "urn:ngm:class:hyperscaler-operations",
         "label": "Hyperscaler Operations"
-      },
-      {
-        "id": "urn:ngm:class:net-zero-targets",
-        "label": "Net Zero Targets"
       }
     ],
     "dependsOn": [
@@ -403,8 +387,8 @@
         "label": "Demand Response"
       },
       {
-        "id": "urn:ngm:class:power-purchase-agreements",
-        "label": "Power Purchase Agreements"
+        "id": "urn:ngm:class:power-purchase-agreement",
+        "label": "Power Purchase Agreement"
       },
       {
         "id": "urn:ngm:class:renewable-energy-certificates",
@@ -421,8 +405,8 @@
     ],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:ai-risks",
-        "label": "AI Risks"
+        "id": "urn:ngm:class:ai-risk",
+        "label": "AI Risk"
       },
       {
         "id": "urn:ngm:class:bitcoin-proof-of-work-protocol-environmental-issues",
@@ -479,8 +463,8 @@
         "label": "Federated Learning"
       },
       {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       },
       {
         "id": "urn:ngm:class:blockchain",
@@ -517,8 +501,8 @@
         "label": "Solar PV"
       },
       {
-        "id": "urn:ngm:class:containerisation",
-        "label": "Containerisation"
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -551,8 +535,8 @@
         "label": "Instruction-Following Conversational AI System"
       },
       {
-        "id": "urn:ngm:class:fault-tolerance",
-        "label": "Fault Tolerance"
+        "id": "urn:ngm:class:renewable-energy-integration",
+        "label": "Renewable Energy Integration"
       }
     ],
     "standardizedBy": [
@@ -639,10 +623,6 @@
       "label": "Bitcoin Mining"
     },
     {
-      "slug": "bitcoin-mining",
-      "label": "Bitcoin Mining"
-    },
-    {
       "slug": "bitcoin-related-links",
       "label": "Bitcoin related links"
     },
@@ -665,6 +645,10 @@
     {
       "slug": "green-blockchain-initiatives",
       "label": "Green Blockchain Initiatives"
+    },
+    {
+      "slug": "world-bank",
+      "label": "World Bank"
     }
   ],
   "reviewBinding": {

@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "An Application Programming Interface: a defined set of operations, inputs, and outputs through which software components or services communicate without exposing their internal implementation, enabling modular composition and system integration.",
+  "definition": "An application programming interface (API) is a published contract through which one piece of software requests services or data from another without access to its internals. It fixes the available operations, the shape of requests and responses, error behaviour and access rules, so that independently built components can interoperate and change separately. APIs range from in-process library calls to network services, most commonly delivered over HTTP.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:software-engineering",
@@ -30,19 +30,23 @@
       {
         "id": "urn:ngm:class:versioning-system",
         "label": "Versioning"
+      },
+      {
+        "id": "urn:ngm:class:rest-api",
+        "label": "REST API"
       }
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:communication-protocols",
-        "label": "Communication Protocols"
+        "id": "urn:ngm:class:communication-protocol",
+        "label": "Communication Protocol"
       },
       {
         "id": "urn:ngm:class:authentication",
         "label": "Authentication"
       },
       {
-        "id": "urn:ngm:class:data-serialization",
+        "id": "urn:ngm:class:serialisation",
         "label": "Data Serialisation"
       }
     ],
@@ -58,9 +62,22 @@
       {
         "id": "urn:ngm:class:service-integration",
         "label": "Service Integration"
+      },
+      {
+        "id": "urn:ngm:class:rest-api",
+        "label": "REST API"
       }
     ],
-    "dependsOn": [],
+    "dependsOn": [
+      {
+        "id": "urn:ngm:class:network-protocol",
+        "label": "Network Protocol"
+      },
+      {
+        "id": "urn:ngm:class:http",
+        "label": "HTTP"
+      }
+    ],
     "implements": [
       {
         "id": "urn:ngm:class:rest",
@@ -73,9 +90,18 @@
       {
         "id": "urn:ngm:class:g-rpc",
         "label": "gRPC"
+      },
+      {
+        "id": "urn:ngm:class:interface",
+        "label": "Interface"
       }
     ],
-    "contrastsWith": [],
+    "contrastsWith": [
+      {
+        "id": "urn:ngm:class:graphics-pipeline",
+        "label": "Graphics Pipeline"
+      }
+    ],
     "bridgesTo": [
       {
         "id": "urn:ngm:class:smart-contract",
@@ -90,8 +116,8 @@
         "label": "HTTP"
       },
       {
-        "id": "urn:ngm:class:interoperability-standards",
-        "label": "Interoperability Standards"
+        "id": "urn:ngm:class:interoperability-standard",
+        "label": "Interoperability Standard"
       }
     ],
     "uses": [
@@ -106,20 +132,34 @@
       {
         "id": "urn:ngm:class:oauth",
         "label": "OAuth"
+      },
+      {
+        "id": "urn:ngm:class:software-engineering",
+        "label": "Software Engineering"
       }
     ],
-    "supports": [],
+    "supports": [
+      {
+        "id": "urn:ngm:class:edge-computing",
+        "label": "Edge Computing"
+      }
+    ],
     "standardizedBy": [
       {
         "id": "urn:ngm:class:openapi",
         "label": "OpenAPI"
       },
       {
-        "id": "urn:ngm:class:interoperability-standards",
-        "label": "Interoperability Standards"
+        "id": "urn:ngm:class:interoperability-standard",
+        "label": "Interoperability Standard"
       }
     ],
-    "partOf": [],
+    "partOf": [
+      {
+        "id": "urn:ngm:class:software-architecture",
+        "label": "Software Architecture"
+      }
+    ],
     "relatedTo": [
       {
         "id": "urn:ngm:class:software-architecture",
@@ -132,6 +172,14 @@
       {
         "id": "urn:ngm:class:geospatial-interface-protocol",
         "label": "Geospatial Interface Protocol"
+      },
+      {
+        "id": "urn:ngm:class:interface",
+        "label": "Interface"
+      },
+      {
+        "id": "urn:ngm:class:scalability",
+        "label": "Scalability"
       }
     ]
   },
@@ -182,8 +230,8 @@
         "label": "DevOps"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:programming-language",
@@ -242,12 +290,8 @@
         "label": "API Gateway"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
-      },
-      {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:platform-engineering",
@@ -268,6 +312,10 @@
       {
         "id": "urn:ngm:class:cybersecurity",
         "label": "Cybersecurity"
+      },
+      {
+        "id": "urn:ngm:class:software-engineering",
+        "label": "Software Engineering"
       }
     ],
     "contrastsWith": [
@@ -338,6 +386,10 @@
       {
         "id": "urn:ngm:class:type-theory",
         "label": "Type Theory"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -380,8 +432,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -463,6 +515,10 @@
       "label": "Component"
     },
     {
+      "slug": "graphics-api",
+      "label": "Graphics API"
+    },
+    {
       "slug": "http",
       "label": "HTTP"
     },
@@ -473,6 +529,14 @@
     {
       "slug": "openmp",
       "label": "OpenMP"
+    },
+    {
+      "slug": "openreview",
+      "label": "OpenReview"
+    },
+    {
+      "slug": "proprietary-ai",
+      "label": "Proprietary AI"
     },
     {
       "slug": "rgb-and-client-side-validation",
@@ -487,5 +551,72 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc9110"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://graphql.org/blog/2025-09-08-september-edition/"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://spec.graphql.org/"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://spec.openapis.org/oas/v3.2.0.html"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://openapis.org/blog/2025/09/23/announcing-openapi-v3-2/"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc6749"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://datatracker.ietf.org/doc/html/draft-ietf-oauth-v2-1/"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc9457.html"
+    },
+    {
+      "id": "10",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc9745.html"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://blog.modelcontextprotocol.io/posts/2026-07-28/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.supremecourt.gov/opinions/20pdf/18-956_d18f.pdf"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.copyright.gov/fair-use/summaries/Google-LLC-v-Oracle-Am-Inc-141-S-Ct-1183-2021.pdf"
+    }
+  ]
 }

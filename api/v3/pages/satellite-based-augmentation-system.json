@@ -41,10 +41,6 @@
       {
         "id": "urn:ngm:class:gnss-augmentation",
         "label": "GNSS Augmentation"
-      },
-      {
-        "id": "urn:ngm:class:positioning-navigation-and-timing",
-        "label": "Positioning Navigation and Timing"
       }
     ]
   },

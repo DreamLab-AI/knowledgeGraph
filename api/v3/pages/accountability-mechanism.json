@@ -48,8 +48,8 @@
         "label": "Audit Trail"
       },
       {
-        "id": "urn:ngm:class:audit-log",
-        "label": "Audit Log"
+        "id": "urn:ngm:class:audit-logging",
+        "label": "Audit Logging"
       }
     ],
     "supports": [],
@@ -204,16 +204,16 @@
         "label": "Trustworthy AI"
       },
       {
+        "id": "urn:ngm:class:regulatory-compliance",
+        "label": "Regulatory Compliance"
+      },
+      {
         "id": "urn:ngm:class:resource-management",
         "label": "Resource Management"
       },
       {
         "id": "urn:ngm:class:strategic-alignment",
         "label": "Strategic Alignment"
-      },
-      {
-        "id": "urn:ngm:class:compliance-verification",
-        "label": "Compliance Verification"
       }
     ],
     "dependsOn": [
@@ -276,6 +276,10 @@
         "label": "Decentralised Autonomous Organisation"
       },
       {
+        "id": "urn:ngm:class:ai-governance",
+        "label": "AI Governance"
+      },
+      {
         "id": "urn:ngm:class:ai-governance-and-ethics",
         "label": "AI Governance and Ethics"
       },
@@ -290,10 +294,12 @@
       {
         "id": "urn:ngm:class:governance",
         "label": "Governance"
-      },
+      }
+    ],
+    "uses": [
       {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [

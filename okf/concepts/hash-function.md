@@ -4,7 +4,7 @@ type: Class
 title: Hash Function
 resource: urn:ngm:class:hash-function
 domain: blockchain
-description: "A Hash Function is a deterministic computational mapping H: {0,1}* → {0,1}^n from arbitrary-length input strings (preimages, messages) to fixed-length output strings (digests, hashes, fingerprints) of n bits (typically n ∈ {128, 160, 224, 256, 384, 512}), whose security and utility derive fro..."
+description: A hash function is a deterministic function that maps a bit string of arbitrary length to a fixed-length bit string, called the digest or hash value. A cryptographic hash function is further designed to be collision resistant, preimage resistant and second-preimage resistant, which makes it suitable for integrity checking, digital signatures, commitments and blockchain data structures.
 maturity: established
 quality: 0.52
 is-a:
@@ -39,7 +39,7 @@ enables:
   - urn:ngm:class:merkle-tree
   - urn:ngm:class:proof-of-work
   - urn:ngm:class:password-storage
-  - urn:ngm:class:key-derivation-function
+  - urn:ngm:class:transaction-validation
 dependsOn:
   - urn:ngm:class:boolean-algebra
   - urn:ngm:class:modular-arithmetic
@@ -51,7 +51,6 @@ implements:
   - urn:ngm:class:preimage-resistance
   - urn:ngm:class:random-oracle-model
   - urn:ngm:class:collision-resistance
-  - urn:ngm:class:pre-image-resistance
   - urn:ngm:class:second-pre-image-resistance
   - urn:ngm:class:indistinguishability
 contrastsWith:
@@ -63,7 +62,7 @@ contrastsWith:
 bridgesTo:
   - urn:ngm:class:cryptographic-algorithm
 uses:
-  - urn:ngm:class:merkle-damg-rd-construction
+  - urn:ngm:class:merkle-damgard-construction
   - urn:ngm:class:sponge-construction
   - urn:ngm:class:haifa-construction
   - urn:ngm:class:davies-meyer-construction
@@ -79,6 +78,7 @@ supports:
   - urn:ngm:class:ethereum
   - urn:ngm:class:post-quantum-cryptography
   - urn:ngm:class:zero-knowledge-proof
+  - urn:ngm:class:bitcoin
 standardizedBy:
   - urn:ngm:class:nist-fips-202
   - urn:ngm:class:nist-fips-205
@@ -95,9 +95,11 @@ relatedTo:
   - urn:ngm:class:cryptanalysis
   - urn:ngm:class:birthday-attack
   - urn:ngm:class:length-extension-attack
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:hmac
+  - urn:ngm:class:cryptography
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Hash Function
 
-A Hash Function is a deterministic computational mapping H: {0,1}* → {0,1}^n from arbitrary-length input strings (preimages, messages) to fixed-length output strings (digests, hashes, fingerprints) of n bits (typically n ∈ {128, 160, 224, 256, 384, 512}), whose security and utility derive fro...
+A hash function is a deterministic function that maps a bit string of arbitrary length to a fixed-length bit string, called the digest or hash value. A cryptographic hash function is further designed to be collision resistant, preimage resistant and second-preimage resistant, which makes it suitable for integrity checking, digital signatures, commitments and blockchain data structures.

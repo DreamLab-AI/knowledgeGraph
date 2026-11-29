@@ -23,7 +23,6 @@ enables:
   - urn:ngm:class:continuous-delivery
   - urn:ngm:class:defect-detection
   - urn:ngm:class:reliability
-  - urn:ngm:class:reliability
 dependsOn:
   - urn:ngm:class:requirements-engineering
   - urn:ngm:class:version-control
@@ -51,8 +50,8 @@ partOf:
 relatedTo:
   - urn:ngm:class:devops
   - urn:ngm:class:agile-software-development
-  - urn:ngm:class:agile-software-development
   - urn:ngm:class:flight-software
+  - urn:ngm:class:reliability
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

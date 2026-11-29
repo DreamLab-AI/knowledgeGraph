@@ -58,10 +58,6 @@
         "label": "Calibration Standards"
       },
       {
-        "id": "urn:ngm:class:measurement-methodology",
-        "label": "Measurement Protocols"
-      },
-      {
         "id": "urn:ngm:class:environmental-control",
         "label": "Environmental Control"
       }
@@ -226,8 +222,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",

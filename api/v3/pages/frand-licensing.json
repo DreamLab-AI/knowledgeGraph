@@ -40,8 +40,8 @@
     "enables": [],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:intellectual-property-rights-framework",
-        "label": "Intellectual Property Rights Framework"
+        "id": "urn:ngm:class:intellectual-property-rights",
+        "label": "Intellectual Property Rights"
       }
     ],
     "implements": [
@@ -77,8 +77,8 @@
         "label": "Interoperability"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "standardizedBy": [],
@@ -231,10 +231,6 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:intellectual-property-rights",
-        "label": "Intellectual Property Rights"
-      },
-      {
         "id": "urn:ngm:class:information-asymmetry",
         "label": "Information Asymmetry"
       },
@@ -295,6 +291,12 @@
         "label": "Digital Twin"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:open-data",
@@ -335,8 +337,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [

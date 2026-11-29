@@ -4,7 +4,7 @@ type: Class
 title: Embedding Model
 resource: urn:ngm:class:embedding-model
 domain: artificial-intelligence
-description: "An embedding model is a neural network trained to project discrete or high-dimensional inputs—such as tokens, sentences, images, audio segments, or knowledge-graph nodes—into dense, fixed-dimensional vector representations in a continuous latent space that preserves semantic and structural relationships. The geometry of the resulting embedding space encodes similarity: semantically related inputs "
+description: "An embedding model is a trained neural network that maps inputs such as words, sentences, images, audio, video or graph nodes to dense, fixed-length numerical vectors, so that items with similar meaning lie close together in the vector space. Similarity is usually measured by cosine similarity or dot product. The vectors serve as features for search, clustering, classification, recommendation and "
 maturity: established
 quality: 0
 is-a:
@@ -14,7 +14,6 @@ is-a:
 hasPart:
   - urn:ngm:class:latent-space
   - urn:ngm:class:pooling-layer
-  - urn:ngm:class:latent-space
   - urn:ngm:class:embedding-layer
   - urn:ngm:class:encoder
   - urn:ngm:class:attention-mechanism
@@ -34,10 +33,9 @@ enables:
   - urn:ngm:class:cross-lingual-transfer
   - urn:ngm:class:clustering
 dependsOn:
-  - urn:ngm:class:transformer
+  - urn:ngm:class:transformer-architecture
   - urn:ngm:class:training-data
   - urn:ngm:class:contrastive-learning
-  - urn:ngm:class:transformer-architecture
   - urn:ngm:class:backpropagation
   - urn:ngm:class:tokenization
 implements:
@@ -57,8 +55,6 @@ bridgesTo:
   - urn:ngm:class:vector-database
 uses:
   - urn:ngm:class:vector-database
-  - urn:ngm:class:nearest-neighbor-search
-  - urn:ngm:class:tokenization
   - urn:ngm:class:nearest-neighbor-search
   - urn:ngm:class:tokenization
   - urn:ngm:class:cosine-similarity
@@ -81,9 +77,9 @@ relatedTo:
   - urn:ngm:class:dimensionality-reduction
   - urn:ngm:class:embedding-layer
   - urn:ngm:class:word-embedding
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Embedding Model
 
-An embedding model is a neural network trained to project discrete or high-dimensional inputs—such as tokens, sentences, images, audio segments, or knowledge-graph nodes—into dense, fixed-dimensional vector representations in a continuous latent space that preserves semantic and structural relationships. The geometry of the resulting embedding space encodes similarity: semantically related inputs map to vectors with high cosine similarity, enabling downstream tasks such as semantic search, clustering, classification, and retrieval-augmented generation. Embedding models are trained using objectives such as contrastive learning, masked language modelling, or cross-modal alignment, and are evaluated on standardised benchmarks including MTEB and BEIR.
+An embedding model is a trained neural network that maps inputs such as words, sentences, images, audio, video or graph nodes to dense, fixed-length numerical vectors, so that items with similar meaning lie close together in the vector space. Similarity is usually measured by cosine similarity or dot product. The vectors serve as features for search, clustering, classification, recommendation and retrieval-augmented generation.

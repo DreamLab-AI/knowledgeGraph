@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Know Your Customer (KYC) is a regulatory and compliance process by which financial institutions and other regulated entities verify the identity of their clients, assess their risk profiles, and understand the nature of their financial activities to prevent money laundering, terrorist financing, and other financial crimes. KYC encompasses identity document verification, biometric checks, beneficial ownership disclosure, and ongoing transaction monitoring. The process is mandated by the Financial Action Task Force (FATF) recommendations and implemented through national legislation including the EU Anti-Money Laundering Directives, the US Bank Secrecy Act, and equivalent statutes in over 200 jurisdictions.",
+  "definition": "Know Your Customer (KYC) is the set of checks a regulated firm must perform to establish who its customer is, who ultimately owns or controls that customer, what the relationship is for and how risky it is, before and during the relationship. It is the customer-facing core of anti-money-laundering and counter-terrorist-financing regimes, and is implemented in national law from international standards, chiefly those of the Financial Action Task Force.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:compliance",
@@ -159,14 +159,6 @@
         "label": "Self Sovereign Identity"
       },
       {
-        "id": "urn:ngm:class:verifiable-credentials",
-        "label": "Verifiable Credential"
-      },
-      {
-        "id": "urn:ngm:class:decentralised-identity",
-        "label": "Decentralised Identity"
-      },
-      {
         "id": "urn:ngm:class:zero-knowledge-proof",
         "label": "Zero-Knowledge Proof"
       },
@@ -204,8 +196,8 @@
     "supports": [],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:financial-action-task-force",
-        "label": "Financial Action Task Force"
+        "id": "urn:ngm:class:fatf",
+        "label": "FATF"
       },
       {
         "id": "urn:ngm:class:basel-committee-on-banking-supervision",
@@ -223,8 +215,8 @@
         "label": "Financial Regulation"
       },
       {
-        "id": "urn:ngm:class:regtech",
-        "label": "RegTech"
+        "id": "urn:ngm:class:regulatory-technology",
+        "label": "Regulatory Technology"
       },
       {
         "id": "urn:ngm:class:politically-exposed-person",
@@ -418,6 +410,10 @@
         "label": "Control"
       },
       {
+        "id": "urn:ngm:class:audit-logging",
+        "label": "Audit Logging"
+      },
+      {
         "id": "urn:ngm:class:biometric-verification",
         "label": "Biometric Verification"
       },
@@ -426,16 +422,12 @@
         "label": "Database Verification"
       },
       {
+        "id": "urn:ngm:class:document-authentication",
+        "label": "Document Authentication"
+      },
+      {
         "id": "urn:ngm:class:document-verification",
         "label": "Document Verification"
-      },
-      {
-        "id": "urn:ngm:class:knowledge-based-authentication",
-        "label": "Knowledge-Based Authentication"
-      },
-      {
-        "id": "urn:ngm:class:liveness-detection",
-        "label": "Liveness Detection"
       }
     ],
     "requires": [
@@ -456,6 +448,10 @@
         "label": "Authoritative Data Source"
       },
       {
+        "id": "urn:ngm:class:biometric-authentication",
+        "label": "Biometric Authentication"
+      },
+      {
         "id": "urn:ngm:class:biometric-template",
         "label": "Biometric Template"
       },
@@ -466,10 +462,6 @@
       {
         "id": "urn:ngm:class:consent-management",
         "label": "Consent Mechanism"
-      },
-      {
-        "id": "urn:ngm:class:identity-evidence",
-        "label": "Identity Evidence"
       }
     ],
     "enables": [
@@ -486,6 +478,10 @@
         "label": "Trust"
       },
       {
+        "id": "urn:ngm:class:access-control",
+        "label": "Access Control"
+      },
+      {
         "id": "urn:ngm:class:account-opening",
         "label": "Account Opening"
       },
@@ -494,16 +490,12 @@
         "label": "Age Verification"
       },
       {
+        "id": "urn:ngm:class:digital-onboarding",
+        "label": "Digital Onboarding"
+      },
+      {
         "id": "urn:ngm:class:reusable-identity",
         "label": "Reusable Identity"
-      },
-      {
-        "id": "urn:ngm:class:sanctions-compliance",
-        "label": "Sanctions Compliance"
-      },
-      {
-        "id": "urn:ngm:class:verifiable-credentials",
-        "label": "Verifiable Credential"
       }
     ],
     "dependsOn": [
@@ -532,12 +524,12 @@
         "label": "Deep Learning"
       },
       {
-        "id": "urn:ngm:class:optical-character-recognition",
-        "label": "Optical Character Recognition"
+        "id": "urn:ngm:class:machine-learning",
+        "label": "Machine Learning"
       },
       {
-        "id": "urn:ngm:class:public-key-infrastructure",
-        "label": "Public Key Infrastructure"
+        "id": "urn:ngm:class:optical-character-recognition",
+        "label": "Optical Character Recognition"
       }
     ],
     "implements": [
@@ -546,8 +538,8 @@
         "label": "Regulation"
       },
       {
-        "id": "urn:ngm:class:standard",
-        "label": "Standard"
+        "id": "urn:ngm:class:standards",
+        "label": "Standards"
       },
       {
         "id": "urn:ngm:class:e-idas-2-0",
@@ -562,22 +554,26 @@
         "label": "ICAO 9303"
       },
       {
+        "id": "urn:ngm:class:identity-proofing",
+        "label": "Identity Proofing"
+      },
+      {
         "id": "urn:ngm:class:iso-iec",
         "label": "ISO/IEC 30107"
       },
       {
         "id": "urn:ngm:class:iso-iec-19794",
         "label": "ISO/IEC 19794"
-      },
-      {
-        "id": "urn:ngm:class:nist-800-63",
-        "label": "NIST 800-63"
       }
     ],
     "contrastsWith": [
       {
         "id": "urn:ngm:class:non-conformance",
         "label": "Non-Conformance"
+      },
+      {
+        "id": "urn:ngm:class:authentication",
+        "label": "Authentication"
       },
       {
         "id": "urn:ngm:class:authorisation",
@@ -602,10 +598,6 @@
       {
         "id": "urn:ngm:class:detective-control",
         "label": "Detective Control"
-      },
-      {
-        "id": "urn:ngm:class:manual-control",
-        "label": "Manual Control"
       }
     ],
     "bridgesTo": [
@@ -616,6 +608,10 @@
       {
         "id": "urn:ngm:class:smart-contract",
         "label": "Smart Contract"
+      },
+      {
+        "id": "urn:ngm:class:customer-due-diligence",
+        "label": "Customer Due Diligence"
       },
       {
         "id": "urn:ngm:class:enterprise-risk-management",
@@ -636,10 +632,6 @@
       {
         "id": "urn:ngm:class:internet-governance",
         "label": "Internet Governance"
-      },
-      {
-        "id": "urn:ngm:class:ai-governance-law-and-privacy",
-        "label": "AI Governance Law and Privacy"
       }
     ],
     "uses": [
@@ -656,6 +648,10 @@
         "label": "Convolutional Neural Network"
       },
       {
+        "id": "urn:ngm:class:cryptographic-signature",
+        "label": "Cryptographic Signature"
+      },
+      {
         "id": "urn:ngm:class:face-recognition",
         "label": "Face Match"
       },
@@ -664,16 +660,12 @@
         "label": "Machine-Readable Zone"
       },
       {
+        "id": "urn:ngm:class:natural-language-processing",
+        "label": "Natural Language Processing"
+      },
+      {
         "id": "urn:ngm:class:near-field-communication",
         "label": "Near Field Communication"
-      },
-      {
-        "id": "urn:ngm:class:audit",
-        "label": "Audit Management System"
-      },
-      {
-        "id": "urn:ngm:class:data-loss-prevention",
-        "label": "Data Loss Prevention"
       }
     ],
     "supports": [
@@ -690,6 +682,10 @@
         "label": "Financial Services Onboarding"
       },
       {
+        "id": "urn:ngm:class:fraud-detection",
+        "label": "Fraud Detection"
+      },
+      {
         "id": "urn:ngm:class:gambling-regulation",
         "label": "Gambling Regulation"
       },
@@ -702,15 +698,15 @@
         "label": "Online Safety Act"
       },
       {
-        "id": "urn:ngm:class:telecommunications",
-        "label": "Telecommunications"
-      },
-      {
-        "id": "urn:ngm:class:travel-and-border-control",
-        "label": "Travel and Border Control"
+        "id": "urn:ngm:class:regulatory-compliance",
+        "label": "Regulatory Compliance"
       }
     ],
     "standardizedBy": [
+      {
+        "id": "urn:ngm:class:eidas-regulation",
+        "label": "eIDAS Regulation"
+      },
       {
         "id": "urn:ngm:class:etsi",
         "label": "ETSI"
@@ -720,34 +716,34 @@
         "label": "European Commission"
       },
       {
-        "id": "urn:ngm:class:fatf",
-        "label": "FATF"
-      },
-      {
         "id": "urn:ngm:class:icao",
         "label": "ICAO"
       },
       {
-        "id": "urn:ngm:class:ico",
-        "label": "ICO"
+        "id": "urn:ngm:class:initial-coin-offering",
+        "label": "Initial Coin Offering"
       },
       {
         "id": "urn:ngm:class:iso",
         "label": "ISO"
       },
       {
-        "id": "urn:ngm:class:nist",
-        "label": "NIST"
+        "id": "urn:ngm:class:iso-iec",
+        "label": "ISO/IEC 30107"
       },
       {
-        "id": "urn:ngm:class:ofcom",
-        "label": "Ofcom"
+        "id": "urn:ngm:class:nist",
+        "label": "NIST"
       }
     ],
     "partOf": [
       {
         "id": "urn:ngm:class:governance",
         "label": "Governance"
+      },
+      {
+        "id": "urn:ngm:class:identity-management",
+        "label": "Identity Management"
       },
       {
         "id": "urn:ngm:class:identity-verification",
@@ -800,12 +796,12 @@
         "label": "Digital Identity Wallet"
       },
       {
-        "id": "urn:ngm:class:presentation-attack-detection",
-        "label": "Presentation Attack Detection"
+        "id": "urn:ngm:class:identity-management",
+        "label": "Identity Management"
       },
       {
-        "id": "urn:ngm:class:self-sovereign-identity",
-        "label": "Self Sovereign Identity"
+        "id": "urn:ngm:class:presentation-attack-detection",
+        "label": "Presentation Attack Detection"
       }
     ]
   },
@@ -821,10 +817,6 @@
     {
       "slug": "compliance",
       "label": "Compliance"
-    },
-    {
-      "slug": "know-your-customer",
-      "label": "Know Your Customer"
     },
     {
       "slug": "financial-regulation",
@@ -849,6 +841,10 @@
       "label": "Compliance Monitoring"
     },
     {
+      "slug": "credit-scoring",
+      "label": "Credit Scoring"
+    },
+    {
       "slug": "digital-asset-risks",
       "label": "Digital Asset Risks"
     },
@@ -859,6 +855,14 @@
     {
       "slug": "identity-verification",
       "label": "Identity Verification"
+    },
+    {
+      "slug": "onboarding",
+      "label": "Onboarding"
+    },
+    {
+      "slug": "permissionless-blockchain",
+      "label": "Permissionless Blockchain"
     },
     {
       "slug": "private-blockchain",
@@ -885,5 +889,62 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.fincen.gov/resources/statutes-and-regulations/bank-secrecy-act"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://www.fatf-gafi.org/en/publications/Fatfrecommendations/Fatf-recommendations.html"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2024/1624/oj/eng"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://www.fatf-gafi.org/en/publications/Fatfrecommendations/update-Recommendation-16-payment-transparency-june-2025.html"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.fincen.gov/boi"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2023/1113/oj/eng"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/vc-data-model-2.0/"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2024/1183/oj/eng"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://www.legislation.gov.uk/uksi/2017/692/contents"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.arendt.com/news-insights/ifm-regulatory-calendar/regulation-on-the-prevention-of-the-use-of-the-financial-system-for-the-purposes-of-ml-tf-amlr/"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2023/1114/oj/eng"
+    }
+  ]
 }

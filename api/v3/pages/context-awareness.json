@@ -15,7 +15,7 @@
     "state": "pending",
     "keys": []
   },
-  "definition": "The capability of computing systems to sense, interpret, and respond to environmental conditions, user state, situational factors, and contextual information to dynamically adapt behavior and deliver personalized experiences.",
+  "definition": "A technology framework that captures, processes, and interprets contextual information about users and their environments using IoT sensors, location tracking, and AI analytics to enable adaptive services, personalized experiences, and intelligent decision-making in virtual and physical spaces.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:sc-platform-and-environment",
@@ -68,6 +68,22 @@
       {
         "id": "urn:ngm:class:decision-logic",
         "label": "Decision Logic"
+      },
+      {
+        "id": "urn:ngm:class:data-analytics",
+        "label": "Data Analytics"
+      },
+      {
+        "id": "urn:ngm:class:iot-sensor",
+        "label": "IoT Sensor"
+      },
+      {
+        "id": "urn:ngm:class:network-infrastructure",
+        "label": "Network Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:iot-sensor",
+        "label": "IoT Sensors"
       }
     ],
     "enables": [
@@ -88,12 +104,20 @@
         "label": "Proactive Services"
       },
       {
-        "id": "urn:ngm:class:ambient-computing",
-        "label": "Ambient Intelligence"
-      },
-      {
         "id": "urn:ngm:class:smart-environments",
         "label": "Smart Environments"
+      },
+      {
+        "id": "urn:ngm:class:adaptive-services",
+        "label": "Adaptive Services"
+      },
+      {
+        "id": "urn:ngm:class:location-based-service",
+        "label": "Location Based Services"
+      },
+      {
+        "id": "urn:ngm:class:situational-awareness",
+        "label": "Situational Awareness"
       }
     ],
     "dependsOn": [
@@ -131,15 +155,20 @@
         "label": "Pervasive Computing"
       },
       {
-        "id": "urn:ngm:class:intelligent-systems",
-        "label": "Intelligent Systems"
+        "id": "urn:ngm:class:intelligent-system",
+        "label": "Intelligent System"
       },
       {
         "id": "urn:ngm:class:adaptive-computing",
         "label": "Adaptive Computing"
       }
     ],
-    "relatedTo": []
+    "relatedTo": [
+      {
+        "id": "urn:ngm:class:intelligent-system",
+        "label": "Intelligent System"
+      }
+    ]
   },
   "inferredSuperClasses": [
     {
@@ -262,8 +291,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:human-ai-collaboration",
+        "label": "Human-AI Collaboration"
       }
     ],
     "contrastsWith": [
@@ -519,12 +548,52 @@
     {
       "slug": "sensor-fusion",
       "label": "Sensor Fusion"
+    },
+    {
+      "slug": "adaptive-services",
+      "label": "Adaptive Services"
+    },
+    {
+      "slug": "location-based-services",
+      "label": "Location Based Services"
+    },
+    {
+      "slug": "situational-awareness",
+      "label": "Situational Awareness"
+    },
+    {
+      "slug": "data-analytics",
+      "label": "Data Analytics"
+    },
+    {
+      "slug": "io-t-sensors",
+      "label": "IoT Sensors"
+    },
+    {
+      "slug": "metaverse",
+      "label": "metaverse"
+    },
+    {
+      "slug": "network-infrastructure",
+      "label": "Network Infrastructure"
     }
   ],
   "backlinks": [
     {
+      "slug": "context-aware-response",
+      "label": "Context Aware Response"
+    },
+    {
       "slug": "etsi-domain-infrastructure",
       "label": "ETSI_Domain_Infrastructure"
+    },
+    {
+      "slug": "procedural-audio-generator",
+      "label": "Procedural Audio Generator"
+    },
+    {
+      "slug": "situated-cognition",
+      "label": "Situated Cognition"
     }
   ],
   "reviewBinding": {

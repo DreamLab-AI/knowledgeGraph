@@ -4,7 +4,7 @@ type: Class
 title: Video Conferencing
 resource: urn:ngm:class:video-conferencing
 domain: distributed-collaboration
-description: Real-time audio-visual communication technology enabling multiple geographically distributed participants to see and hear each other simultaneously through internet-connected devices, supporting face-to-face interaction across distances via compressed media streams, network protocols, and centralised or peer-to-peer media routing.
+description: Video conferencing is the real-time, two-way transmission of audio and video between participants in different places, so that they can see and hear one another as they talk. It combines capture devices, compression, network transport, signalling and media routing, and increasingly adds software for captioning, translation and summarising. It is a form of synchronous collaboration, delivered throu
 maturity: established
 quality: 0.72
 is-a:
@@ -19,7 +19,6 @@ requires:
   - urn:ngm:class:real-time-communication
   - urn:ngm:class:broadband-internet
   - urn:ngm:class:end-to-end-encryption
-  - urn:ngm:class:real-time-communication
 enables:
   - urn:ngm:class:remote-work
   - urn:ngm:class:telemedicine
@@ -49,9 +48,9 @@ partOf:
 relatedTo:
   - urn:ngm:class:telepresence
   - urn:ngm:class:zero-trust-architecture
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Video Conferencing
 
-Real-time audio-visual communication technology enabling multiple geographically distributed participants to see and hear each other simultaneously through internet-connected devices, supporting face-to-face interaction across distances via compressed media streams, network protocols, and centralised or peer-to-peer media routing.
+Video conferencing is the real-time, two-way transmission of audio and video between participants in different places, so that they can see and hear one another as they talk. It combines capture devices, compression, network transport, signalling and media routing, and increasingly adds software for captioning, translation and summarising. It is a form of synchronous collaboration, delivered through standalone applications, browsers and dedicated room systems.

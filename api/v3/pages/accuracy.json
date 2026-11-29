@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A classification performance metric representing the proportion of correct predictions made by an artificial intelligence model across all instances in a dataset, calculated as the ratio of the sum of true positives and true negatives to the total number of predictions, providing an aggregate measure of overall model correctness but potentially obscuring performance disparities across classes, particularly in datasets with imbalanced class distributions or asymmetric misclassification costs.",
+  "definition": "Accuracy is the evaluation metric that reports the proportion of a classifier's predictions that match the ground truth, computed as the number of correct predictions divided by the total number of predictions. It is the simplest and most widely reported measure of classification quality, but a single aggregate figure can conceal poor performance on minority classes, so it is normally read alongside class-sensitive measures and a stated test methodology.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-technique",
@@ -240,10 +240,6 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
       },
@@ -351,8 +347,8 @@
       "label": "ROC Curve"
     },
     {
-      "slug": "training",
-      "label": "training"
+      "slug": "model-training",
+      "label": "Model Training"
     }
   ],
   "backlinks": [
@@ -377,6 +373,18 @@
       "label": "F1 Score"
     },
     {
+      "slug": "goodhart-s-law",
+      "label": "Goodhart's Law"
+    },
+    {
+      "slug": "mmlu",
+      "label": "MMLU"
+    },
+    {
+      "slug": "measurement-instrument",
+      "label": "Measurement Instrument"
+    },
+    {
       "slug": "model-performance",
       "label": "Model Performance"
     },
@@ -397,5 +405,57 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://scikit-learn.org/stable/modules/model_evaluation.html"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://nvlpubs.nist.gov/nistpubs/ai/nist.ai.100-1.pdf"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/ICPR.2010.764"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1177/001316446002000104"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://bmcgenomics.biomedcentral.com/articles/10.1186/s12864-019-6413-7"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2010.16061"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0118432"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://airc.nist.gov/airmf-resources/playbook/measure/"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/80655.html"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    }
+  ]
 }

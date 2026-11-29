@@ -69,8 +69,8 @@
   "inheritedRelations": {
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:application-programming-interface",
-        "label": "Application Programming Interface"
+        "id": "urn:ngm:class:api",
+        "label": "API"
       },
       {
         "id": "urn:ngm:class:interoperability",

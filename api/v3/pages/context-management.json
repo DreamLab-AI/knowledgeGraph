@@ -4,7 +4,7 @@
   "slug": "context-management",
   "public": true,
   "classIri": "urn:ngm:class:context-management",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
@@ -104,10 +104,6 @@
       {
         "id": "urn:ngm:class:memory-management",
         "label": "Memory Management"
-      },
-      {
-        "id": "urn:ngm:class:prompt-engineering",
-        "label": "Prompt Engineering"
       }
     ]
   },
@@ -151,6 +147,11 @@
       "id": "urn:ngm:class:foundation-model-layer",
       "label": "Foundation Model Layer",
       "slug": "foundation-model-layer"
+    },
+    {
+      "id": "urn:ngm:class:generative-ai-engineering",
+      "label": "Generative AI Engineering",
+      "slug": "generative-ai-engineering"
     },
     {
       "id": "urn:ngm:class:human-computer-interaction",
@@ -223,11 +224,6 @@
       "slug": "ai-governance-and-ethics"
     },
     {
-      "id": "urn:ngm:class:machine-learning-discipline-models",
-      "label": "Machine Learning Models",
-      "slug": "machine-learning-discipline-models"
-    },
-    {
       "id": "urn:ngm:class:machine-learning-discipline-technique",
       "label": "Machine Learning Technique",
       "slug": "machine-learning-discipline-technique"
@@ -249,12 +245,8 @@
         "label": "Embedding"
       },
       {
-        "id": "urn:ngm:class:embeddings",
-        "label": "Embeddings"
-      },
-      {
-        "id": "urn:ngm:class:model-parameters",
-        "label": "Model Parameters"
+        "id": "urn:ngm:class:parameter",
+        "label": "Parameter"
       },
       {
         "id": "urn:ngm:class:tokenization",
@@ -265,12 +257,16 @@
         "label": "Training Data"
       },
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
-      },
-      {
         "id": "urn:ngm:class:transformer-architecture",
         "label": "Transformer Architecture"
+      },
+      {
+        "id": "urn:ngm:class:automatic-prompt-optimisation",
+        "label": "Automatic Prompt Optimisation"
+      },
+      {
+        "id": "urn:ngm:class:chain-of-thought",
+        "label": "Chain of Thought"
       }
     ],
     "requires": [
@@ -355,8 +351,8 @@
         "label": "Artificial General Intelligence"
       },
       {
-        "id": "urn:ngm:class:attention",
-        "label": "Attention"
+        "id": "urn:ngm:class:instruction-tuning",
+        "label": "Instruction Tuning"
       },
       {
         "id": "urn:ngm:class:large-language-model",
@@ -415,8 +411,8 @@
         "label": "Recurrent Neural Network"
       },
       {
-        "id": "urn:ngm:class:small-language-model",
-        "label": "Small Language Model"
+        "id": "urn:ngm:class:small-language-models",
+        "label": "Small Language Models"
       },
       {
         "id": "urn:ngm:class:active-learning",
@@ -427,6 +423,10 @@
         "label": "Model Optimisation and Performance"
       },
       {
+        "id": "urn:ngm:class:prompt-tuning",
+        "label": "Prompt Tuning"
+      },
+      {
         "id": "urn:ngm:class:reinforcement-learning-from-human-feedback",
         "label": "Reinforcement Learning from Human Feedback"
       },
@@ -435,12 +435,8 @@
         "label": "Training and fine tuning"
       },
       {
-        "id": "urn:ngm:class:instrumental-convergence",
-        "label": "Instrumental Convergence"
-      },
-      {
-        "id": "urn:ngm:class:shallow-machine-learning",
-        "label": "Shallow Machine Learning"
+        "id": "urn:ngm:class:alignment-faking",
+        "label": "Alignment Faking"
       }
     ],
     "bridgesTo": [
@@ -473,8 +469,8 @@
         "label": "Smart Contract"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       }
     ],
     "uses": [
@@ -525,6 +521,10 @@
         "label": "AI Alignment"
       },
       {
+        "id": "urn:ngm:class:benchmark-evaluation",
+        "label": "Benchmark Evaluation"
+      },
+      {
         "id": "urn:ngm:class:code-generation",
         "label": "Code Generation"
       },
@@ -533,16 +533,12 @@
         "label": "Cognitive AI"
       },
       {
-        "id": "urn:ngm:class:evaluation-benchmarks-and-leaderboards",
-        "label": "Evaluation benchmarks and leaderboards"
+        "id": "urn:ngm:class:multimodal-ai-architecture-reasoning",
+        "label": "Multimodal Reasoning"
       },
       {
         "id": "urn:ngm:class:retrieval-augmented-generation",
         "label": "Retrieval-Augmented Generation"
-      },
-      {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
       }
     ],
     "standardizedBy": [
@@ -555,12 +551,12 @@
         "label": "AI Technology Skills Curriculum"
       },
       {
-        "id": "urn:ngm:class:constitutional-ai-training-methodology-language-model-family",
-        "label": "Constitutional AI Language Model Family"
+        "id": "urn:ngm:class:benchmark-evaluation",
+        "label": "Benchmark Evaluation"
       },
       {
-        "id": "urn:ngm:class:evaluation-benchmarks-and-leaderboards",
-        "label": "Evaluation benchmarks and leaderboards"
+        "id": "urn:ngm:class:constitutional-ai-training-methodology-language-model-family",
+        "label": "Constitutional AI Language Model Family"
       },
       {
         "id": "urn:ngm:class:openai-research-organisation",
@@ -575,8 +571,8 @@
         "label": "NIST AI Standards"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       }
     ],
     "partOf": [
@@ -587,6 +583,10 @@
       {
         "id": "urn:ngm:class:ai-safety",
         "label": "AI Safety"
+      },
+      {
+        "id": "urn:ngm:class:ai-safety-research",
+        "label": "AI Safety Research"
       },
       {
         "id": "urn:ngm:class:foundation-model",
@@ -635,12 +635,12 @@
         "label": "Quantisation"
       },
       {
-        "id": "urn:ngm:class:agents",
-        "label": "Agents"
+        "id": "urn:ngm:class:agent",
+        "label": "Agent"
       },
       {
-        "id": "urn:ngm:class:ai-adoption",
-        "label": "AI Adoption"
+        "id": "urn:ngm:class:agentic-ai",
+        "label": "Agentic AI"
       }
     ]
   },

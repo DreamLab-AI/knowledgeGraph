@@ -69,8 +69,8 @@
     ],
     "supports": [
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       }
     ],
     "standardizedBy": [],
@@ -213,12 +213,8 @@
         "label": "Cryptography"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
-      },
-      {
-        "id": "urn:ngm:class:distributed-systems-domain",
-        "label": "Distributed Systems Domain"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:linear-algebra",
@@ -291,12 +287,24 @@
       "label": "Agent Orchestrator"
     },
     {
+      "slug": "apache-airflow",
+      "label": "Apache Airflow"
+    },
+    {
       "slug": "commit",
       "label": "Commit"
     },
     {
+      "slug": "kubeflow",
+      "label": "Kubeflow"
+    },
+    {
       "slug": "multi-agent-orchestration-frameworks",
       "label": "Multi-Agent Orchestration Frameworks"
+    },
+    {
+      "slug": "workflow-json-format",
+      "label": "Workflow JSON Format"
     }
   ],
   "reviewBinding": {

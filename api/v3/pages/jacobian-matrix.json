@@ -101,8 +101,8 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:robot-manipulation",
-        "label": "Robot Manipulation"
+        "id": "urn:ngm:class:manipulation",
+        "label": "Manipulation"
       },
       {
         "id": "urn:ngm:class:trajectory-control",
@@ -241,8 +241,8 @@
         "label": "Degrees of Freedom"
       },
       {
-        "id": "urn:ngm:class:actuators",
-        "label": "Actuators"
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
       },
       {
         "id": "urn:ngm:class:control-system",
@@ -263,8 +263,16 @@
         "label": "Singularity Detection"
       },
       {
+        "id": "urn:ngm:class:computed-torque-control",
+        "label": "Computed Torque Control"
+      },
+      {
         "id": "urn:ngm:class:end-effector",
         "label": "End-Effector Control"
+      },
+      {
+        "id": "urn:ngm:class:rb-0049-motion-planning",
+        "label": "rb 0049 motion planning"
       },
       {
         "id": "urn:ngm:class:robot-programming",
@@ -273,14 +281,6 @@
       {
         "id": "urn:ngm:class:sensor-fusion",
         "label": "Sensor Fusion"
-      },
-      {
-        "id": "urn:ngm:class:trajectory-planning",
-        "label": "Trajectory Planning"
-      },
-      {
-        "id": "urn:ngm:class:autonomous-manufacturing",
-        "label": "Autonomous Manufacturing"
       }
     ],
     "dependsOn": [
@@ -321,10 +321,6 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:spatial-computing-paradigm",
-        "label": "Spatial Computing Paradigm"
-      },
-      {
         "id": "urn:ngm:class:augmented-reality",
         "label": "Augmented Reality"
       },
@@ -341,16 +337,20 @@
         "label": "Computer Vision"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
-        "id": "urn:ngm:class:agents",
+        "id": "urn:ngm:class:agent",
         "label": "Intelligent Agents"
       },
       {
         "id": "urn:ngm:class:machine-learning-engineering",
         "label": "Machine Learning Engineering"
+      },
+      {
+        "id": "urn:ngm:class:security-engineering",
+        "label": "Security Engineering"
       }
     ],
     "uses": [
@@ -443,8 +443,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -475,16 +475,16 @@
         "label": "Industrial Manipulator"
       },
       {
-        "id": "urn:ngm:class:service-robot",
-        "label": "Service Robot"
+        "id": "urn:ngm:class:rb-0022-robot-dynamics",
+        "label": "rb 0022 robot dynamics"
       },
       {
-        "id": "urn:ngm:class:soft-robotics",
-        "label": "Soft Robotics"
+        "id": "urn:ngm:class:rb-0023-degrees-of-freedom",
+        "label": "rb 0023 degrees of freedom"
       },
       {
-        "id": "urn:ngm:class:surgical-robot",
-        "label": "Surgical Robot"
+        "id": "urn:ngm:class:rb-0031-singularity",
+        "label": "rb 0031 singularity"
       }
     ]
   },

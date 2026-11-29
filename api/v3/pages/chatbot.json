@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A software application designed to simulate conversation with human users, processing natural-language input through rule-based, retrieval-based, or generative mechanisms to produce contextually appropriate responses. Modern chatbots are predominantly built on large language models, enabling open-domain dialogue, multi-turn context tracking, and task execution across text and voice interfaces. They serve as the primary user-facing layer of conversational AI systems, integrating intent recognition, dialogue management, and response generation into a coherent interaction loop. Deployment contexts range from narrow-domain customer support and virtual assistants to general-purpose AI agents capable of reasoning, tool use, and multi-step problem solving.",
+  "definition": "A chatbot is a software system that conducts a conversation with a person in natural language, by text or speech, usually through a website, messaging service, telephone line or application. Chatbots range from scripted pattern-matching programs and menu-driven decision trees to systems built on large language models that generate replies, retrieve documents and call external tools. They are used chiefly for customer service, information access, tutoring and personal assistance.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:conversational-ai",
@@ -62,6 +62,26 @@
       {
         "id": "urn:ngm:class:session-management",
         "label": "Session Management"
+      },
+      {
+        "id": "urn:ngm:class:dialogue-state-tracking",
+        "label": "Dialogue State Tracking"
+      },
+      {
+        "id": "urn:ngm:class:natural-language-generation",
+        "label": "Natural Language Generation"
+      },
+      {
+        "id": "urn:ngm:class:persona",
+        "label": "Persona"
+      },
+      {
+        "id": "urn:ngm:class:response-selection",
+        "label": "Response Selection"
+      },
+      {
+        "id": "urn:ngm:class:slot-filling",
+        "label": "Slot Filling"
       }
     ],
     "requires": [
@@ -80,6 +100,26 @@
       {
         "id": "urn:ngm:class:language-model",
         "label": "Language Model"
+      },
+      {
+        "id": "urn:ngm:class:api-integration",
+        "label": "API Integration"
+      },
+      {
+        "id": "urn:ngm:class:inference-engine",
+        "label": "Inference Engine"
+      },
+      {
+        "id": "urn:ngm:class:knowledge-base",
+        "label": "Knowledge Base"
+      },
+      {
+        "id": "urn:ngm:class:natural-language-understanding",
+        "label": "Natural Language Understanding"
+      },
+      {
+        "id": "urn:ngm:class:training-data",
+        "label": "Training Data"
       }
     ],
     "enables": [
@@ -106,6 +146,22 @@
       {
         "id": "urn:ngm:class:personalisation",
         "label": "Personalisation"
+      },
+      {
+        "id": "urn:ngm:class:knowledge-retrieval",
+        "label": "Knowledge Retrieval"
+      },
+      {
+        "id": "urn:ngm:class:lead-generation",
+        "label": "Lead Generation"
+      },
+      {
+        "id": "urn:ngm:class:task-automation",
+        "label": "Task Automation"
+      },
+      {
+        "id": "urn:ngm:class:voice-interfaces",
+        "label": "Voice Interfaces"
       }
     ],
     "dependsOn": [
@@ -124,6 +180,22 @@
       {
         "id": "urn:ngm:class:context-window",
         "label": "Context Window"
+      },
+      {
+        "id": "urn:ngm:class:large-language-model",
+        "label": "Large Language Model"
+      },
+      {
+        "id": "urn:ngm:class:natural-language-processing",
+        "label": "Natural Language Processing"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning",
+        "label": "Machine Learning"
+      },
+      {
+        "id": "urn:ngm:class:vector-database",
+        "label": "Vector Database"
       }
     ],
     "implements": [
@@ -134,6 +206,30 @@
       {
         "id": "urn:ngm:class:natural-language-understanding",
         "label": "Natural Language Understanding"
+      },
+      {
+        "id": "urn:ngm:class:intent-classification",
+        "label": "Intent Classification"
+      },
+      {
+        "id": "urn:ngm:class:multi-turn-dialogue",
+        "label": "Multi-Turn Dialogue"
+      },
+      {
+        "id": "urn:ngm:class:retrieval-augmented-generation",
+        "label": "Retrieval-Augmented Generation"
+      },
+      {
+        "id": "urn:ngm:class:slot-filling",
+        "label": "Slot Filling"
+      },
+      {
+        "id": "urn:ngm:class:model-context-protocol",
+        "label": "Model Context Protocol"
+      },
+      {
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       }
     ],
     "contrastsWith": [
@@ -148,6 +244,18 @@
       {
         "id": "urn:ngm:class:batch-processing",
         "label": "Batch Data Processing"
+      },
+      {
+        "id": "urn:ngm:class:expert-systems",
+        "label": "Expert Systems"
+      },
+      {
+        "id": "urn:ngm:class:search-engine",
+        "label": "Search Engine"
+      },
+      {
+        "id": "urn:ngm:class:form-based-interfaces",
+        "label": "Form-Based Interfaces"
       }
     ],
     "bridgesTo": [
@@ -186,8 +294,8 @@
         "label": "Retrieval-Augmented Generation"
       },
       {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       },
       {
         "id": "urn:ngm:class:prompt-engineering",
@@ -200,6 +308,22 @@
       {
         "id": "urn:ngm:class:embedding-model",
         "label": "Embedding Model"
+      },
+      {
+        "id": "urn:ngm:class:bleu-score",
+        "label": "BLEU"
+      },
+      {
+        "id": "urn:ngm:class:human-evaluation",
+        "label": "Human Evaluation"
+      },
+      {
+        "id": "urn:ngm:class:constitutional-ai",
+        "label": "Constitutional AI"
+      },
+      {
+        "id": "urn:ngm:class:bertscore",
+        "label": "BERTScore"
       }
     ],
     "supports": [
@@ -212,12 +336,28 @@
         "label": "Personalisation"
       },
       {
-        "id": "urn:ngm:class:multi-turn-dialogue",
-        "label": "Multi-Turn Conversation"
-      },
-      {
         "id": "urn:ngm:class:sentiment-analysis",
         "label": "Sentiment Analysis"
+      },
+      {
+        "id": "urn:ngm:class:customer-service-automation",
+        "label": "Customer Service Automation"
+      },
+      {
+        "id": "urn:ngm:class:education-technology",
+        "label": "Education Technology"
+      },
+      {
+        "id": "urn:ngm:class:enterprise-search",
+        "label": "Enterprise Search"
+      },
+      {
+        "id": "urn:ngm:class:healthcare-ai",
+        "label": "Healthcare AI"
+      },
+      {
+        "id": "urn:ngm:class:e-commerce",
+        "label": "E-Commerce"
       }
     ],
     "standardizedBy": [
@@ -232,6 +372,18 @@
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
         "label": "NIST AI Risk Management Framework"
+      },
+      {
+        "id": "urn:ngm:class:iso",
+        "label": "ISO 30401"
+      },
+      {
+        "id": "urn:ngm:class:model-context-protocol",
+        "label": "Model Context Protocol Specification"
+      },
+      {
+        "id": "urn:ngm:class:world-wide-web-consortium",
+        "label": "W3C Voice Browser Working Group"
       }
     ],
     "partOf": [],
@@ -267,6 +419,54 @@
       {
         "id": "urn:ngm:class:ai-safety",
         "label": "AI Safety"
+      },
+      {
+        "id": "urn:ngm:class:ai-application",
+        "label": "AI Application"
+      },
+      {
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
+      },
+      {
+        "id": "urn:ngm:class:natural-language-processing",
+        "label": "Natural Language Processing"
+      },
+      {
+        "id": "urn:ngm:class:human-computer-interaction",
+        "label": "Human-Computer Interaction"
+      },
+      {
+        "id": "urn:ngm:class:multi-turn-dialogue",
+        "label": "Multi-Turn Dialogue"
+      },
+      {
+        "id": "urn:ngm:class:persona",
+        "label": "Persona"
+      },
+      {
+        "id": "urn:ngm:class:retrieval-augmented-generation",
+        "label": "Retrieval-Augmented Generation"
+      },
+      {
+        "id": "urn:ngm:class:voice-interfaces",
+        "label": "Voice Interfaces"
+      },
+      {
+        "id": "urn:ngm:class:instruction-following-conversational-ai-system",
+        "label": "Instruction-Following Conversational AI System"
+      },
+      {
+        "id": "urn:ngm:class:claude",
+        "label": "Claude"
+      },
+      {
+        "id": "urn:ngm:class:gemini-multimodal-language-model",
+        "label": "Gemini Multimodal Language Model"
+      },
+      {
+        "id": "urn:ngm:class:agentic-ai",
+        "label": "Agentic AI"
       }
     ]
   },
@@ -300,16 +500,12 @@
   "inheritedRelations": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:chatbots",
-        "label": "Chatbots"
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       },
       {
         "id": "urn:ngm:class:context-management",
         "label": "Context Management"
-      },
-      {
-        "id": "urn:ngm:class:dialogue-state-tracking",
-        "label": "Dialogue State Tracking"
       },
       {
         "id": "urn:ngm:class:dialogue-system",
@@ -320,26 +516,30 @@
         "label": "Knowledge Base"
       },
       {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
-      },
-      {
         "id": "urn:ngm:class:text-to-speech",
         "label": "Text-to-Speech"
       },
       {
         "id": "urn:ngm:class:voice-interaction",
         "label": "Voice Interaction"
+      },
+      {
+        "id": "urn:ngm:class:dialogue-policy",
+        "label": "Dialogue Policy"
+      },
+      {
+        "id": "urn:ngm:class:autonomous-driving",
+        "label": "Autonomous Driving"
       }
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:context-management",
-        "label": "Context Management"
+        "id": "urn:ngm:class:alignment-techniques",
+        "label": "Alignment Techniques"
       },
       {
-        "id": "urn:ngm:class:knowledge-base",
-        "label": "Knowledge Base"
+        "id": "urn:ngm:class:context-management",
+        "label": "Context Management"
       },
       {
         "id": "urn:ngm:class:language-modeling",
@@ -354,16 +554,16 @@
         "label": "Tokenisation"
       },
       {
-        "id": "urn:ngm:class:training-data",
-        "label": "Training Data"
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       },
       {
-        "id": "urn:ngm:class:natural-language-understanding",
-        "label": "Natural Language Understanding"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
+        "id": "urn:ngm:class:computational-infrastructure",
+        "label": "Computational Infrastructure"
       }
     ],
     "enables": [
@@ -392,12 +592,12 @@
         "label": "Conversational AI"
       },
       {
-        "id": "urn:ngm:class:autonomous-system",
-        "label": "Autonomous System"
+        "id": "urn:ngm:class:customer-support-automation",
+        "label": "Customer Support Automation"
       },
       {
-        "id": "urn:ngm:class:decision-support",
-        "label": "Decision Support"
+        "id": "urn:ngm:class:healthcare-triage",
+        "label": "Healthcare Triage"
       }
     ],
     "dependsOn": [
@@ -410,10 +610,6 @@
         "label": "GPU Compute"
       },
       {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
-      },
-      {
         "id": "urn:ngm:class:pre-trained-language-model",
         "label": "Pre-trained Language Model"
       },
@@ -422,16 +618,20 @@
         "label": "Speech Processing"
       },
       {
-        "id": "urn:ngm:class:large-language-model",
-        "label": "Large Language Model"
+        "id": "urn:ngm:class:context-management",
+        "label": "Context Management"
+      },
+      {
+        "id": "urn:ngm:class:knowledge-representation",
+        "label": "Knowledge Representation"
       },
       {
         "id": "urn:ngm:class:reinforcement-learning",
         "label": "Reinforcement Learning"
       },
       {
-        "id": "urn:ngm:class:neural-network",
-        "label": "Neural Networks"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       }
     ],
     "implements": [
@@ -444,10 +644,6 @@
         "label": "Dialogue State Tracking"
       },
       {
-        "id": "urn:ngm:class:intent-classification",
-        "label": "Intent Classification"
-      },
-      {
         "id": "urn:ngm:class:named-entity-recognition",
         "label": "Named Entity Recognition"
       },
@@ -458,6 +654,10 @@
       {
         "id": "urn:ngm:class:context-management",
         "label": "Context Management"
+      },
+      {
+        "id": "urn:ngm:class:dialogue-policy",
+        "label": "Dialogue Policy"
       },
       {
         "id": "urn:ngm:class:turn-taking",
@@ -474,8 +674,8 @@
         "label": "Scripted Chatbot"
       },
       {
-        "id": "urn:ngm:class:search-engine",
-        "label": "Search Engine"
+        "id": "urn:ngm:class:information-retrieval",
+        "label": "Information Retrieval"
       },
       {
         "id": "urn:ngm:class:autonomous-agent",
@@ -496,6 +696,10 @@
         "label": "Human-Computer Interaction"
       },
       {
+        "id": "urn:ngm:class:robotics",
+        "label": "Robotics"
+      },
+      {
         "id": "urn:ngm:class:telecollaboration",
         "label": "Telecollaboration"
       },
@@ -504,16 +708,12 @@
         "label": "Blockchain"
       },
       {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
-      },
-      {
         "id": "urn:ngm:class:augmented-reality",
         "label": "Augmented Reality"
       },
       {
-        "id": "urn:ngm:class:knowledge-graphs",
-        "label": "Knowledge Graphs"
+        "id": "urn:ngm:class:knowledge-graph",
+        "label": "Knowledge Graph"
       },
       {
         "id": "urn:ngm:class:multimodal-ai-architecture-ai",
@@ -524,10 +724,6 @@
       {
         "id": "urn:ngm:class:attention-mechanism",
         "label": "Attention Mechanism"
-      },
-      {
-        "id": "urn:ngm:class:automatic-speech-recognition",
-        "label": "Automatic Speech Recognition"
       },
       {
         "id": "urn:ngm:class:embedding",
@@ -542,6 +738,10 @@
         "label": "Text-to-Speech"
       },
       {
+        "id": "urn:ngm:class:in-context-learning",
+        "label": "In-Context Learning"
+      },
+      {
         "id": "urn:ngm:class:knowledge-graph",
         "label": "Knowledge Graph"
       },
@@ -550,8 +750,8 @@
         "label": "Slot Filling"
       },
       {
-        "id": "urn:ngm:class:deep-learning",
-        "label": "Deep Learning"
+        "id": "urn:ngm:class:tool-augmented-reasoning",
+        "label": "Tool-Augmented Reasoning"
       }
     ],
     "supports": [
@@ -576,12 +776,16 @@
         "label": "Spatial Computing"
       },
       {
-        "id": "urn:ngm:class:ai-ethics",
-        "label": "AI Ethics"
+        "id": "urn:ngm:class:accessibility",
+        "label": "Accessibility Technology"
       },
       {
-        "id": "urn:ngm:class:explainable-ai",
-        "label": "Explainable AI"
+        "id": "urn:ngm:class:customer-support-automation",
+        "label": "Customer Support Automation"
+      },
+      {
+        "id": "urn:ngm:class:ai-ethics",
+        "label": "AI Ethics"
       }
     ],
     "standardizedBy": [
@@ -594,15 +798,15 @@
         "label": "NIST AI Standards"
       },
       {
-        "id": "urn:ngm:class:world-wide-web-consortium",
-        "label": "W3C Voice Browser Working Group"
+        "id": "urn:ngm:class:multiwoz-benchmark",
+        "label": "MultiWOZ Benchmark"
+      },
+      {
+        "id": "urn:ngm:class:schema-guided-dialogue",
+        "label": "Schema-Guided Dialogue"
       }
     ],
     "relatedTo": [
-      {
-        "id": "urn:ngm:class:agentic-ai",
-        "label": "Agentic AI"
-      },
       {
         "id": "urn:ngm:class:information-retrieval",
         "label": "Information Retrieval"
@@ -620,16 +824,20 @@
         "label": "Question Answering"
       },
       {
-        "id": "urn:ngm:class:retrieval-augmented-generation",
-        "label": "Retrieval-Augmented Generation"
+        "id": "urn:ngm:class:conversational-ai",
+        "label": "Conversational AI"
       },
       {
-        "id": "urn:ngm:class:chatbots",
-        "label": "Chatbots"
+        "id": "urn:ngm:class:reinforcement-learning-from-human-feedback",
+        "label": "Reinforcement Learning from Human Feedback"
       },
       {
         "id": "urn:ngm:class:ai-infrastructure",
         "label": "AI Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning",
+        "label": "Machine Learning"
       }
     ]
   },
@@ -645,6 +853,218 @@
     {
       "slug": "conversational-ai",
       "label": "Conversational AI"
+    },
+    {
+      "slug": "api-integration",
+      "label": "API Integration"
+    },
+    {
+      "slug": "bertscore",
+      "label": "BERTScore"
+    },
+    {
+      "slug": "bleu",
+      "label": "BLEU"
+    },
+    {
+      "slug": "customer-service-automation",
+      "label": "Customer Service Automation"
+    },
+    {
+      "slug": "dialogue-state-tracking",
+      "label": "Dialogue State Tracking"
+    },
+    {
+      "slug": "dialogue-systems",
+      "label": "Dialogue Systems"
+    },
+    {
+      "slug": "education-technology",
+      "label": "Education Technology"
+    },
+    {
+      "slug": "embedding-models",
+      "label": "Embedding Models"
+    },
+    {
+      "slug": "enterprise-search",
+      "label": "Enterprise Search"
+    },
+    {
+      "slug": "form-based-interfaces",
+      "label": "Form-Based Interfaces"
+    },
+    {
+      "slug": "healthcare-ai",
+      "label": "Healthcare AI"
+    },
+    {
+      "slug": "human-computer-interaction",
+      "label": "HumanComputerInteractionDomain"
+    },
+    {
+      "slug": "human-evaluation",
+      "label": "Human Evaluation"
+    },
+    {
+      "slug": "inference-engine",
+      "label": "Inference Engine"
+    },
+    {
+      "slug": "intent-classification",
+      "label": "Intent Classification"
+    },
+    {
+      "slug": "intent-recognition",
+      "label": "Intent Recognition"
+    },
+    {
+      "slug": "interface-layer",
+      "label": "InterfaceLayer"
+    },
+    {
+      "slug": "iso-30401",
+      "label": "ISO 30401"
+    },
+    {
+      "slug": "knowledge-base",
+      "label": "Knowledge Base"
+    },
+    {
+      "slug": "knowledge-retrieval",
+      "label": "Knowledge Retrieval"
+    },
+    {
+      "slug": "lead-generation",
+      "label": "Lead Generation"
+    },
+    {
+      "slug": "model-context-protocol-specification",
+      "label": "Model Context Protocol Specification"
+    },
+    {
+      "slug": "multi-turn-dialogue",
+      "label": "Multi-turn Dialogue"
+    },
+    {
+      "slug": "natural-language-generation",
+      "label": "Natural Language Generation"
+    },
+    {
+      "slug": "natural-language-understanding",
+      "label": "Natural Language Understanding"
+    },
+    {
+      "slug": "persona",
+      "label": "Persona"
+    },
+    {
+      "slug": "response-selection",
+      "label": "Response Selection"
+    },
+    {
+      "slug": "retrieval-augmented-generation",
+      "label": "Retrieval Augmented Generation"
+    },
+    {
+      "slug": "rule-based-systems",
+      "label": "Rule-Based Systems"
+    },
+    {
+      "slug": "search-engines",
+      "label": "Search Engines"
+    },
+    {
+      "slug": "slot-filling",
+      "label": "Slot Filling"
+    },
+    {
+      "slug": "task-automation",
+      "label": "Task Automation"
+    },
+    {
+      "slug": "vector-databases",
+      "label": "Vector Databases"
+    },
+    {
+      "slug": "virtual-assistants",
+      "label": "Virtual Assistants"
+    },
+    {
+      "slug": "voice-interfaces",
+      "label": "Voice Interfaces"
+    },
+    {
+      "slug": "w3-c-voice-browser-working-group",
+      "label": "W3C Voice Browser Working Group"
+    },
+    {
+      "slug": "ai-agent",
+      "label": "AI Agent"
+    },
+    {
+      "slug": "ai-technique",
+      "label": "AI-GroundedDomain"
+    },
+    {
+      "slug": "application-layer",
+      "label": "ApplicationLayer"
+    },
+    {
+      "slug": "chat-gpt",
+      "label": "ChatGPT"
+    },
+    {
+      "slug": "claude",
+      "label": "Claude"
+    },
+    {
+      "slug": "computer-vision",
+      "label": "Computer Vision"
+    },
+    {
+      "slug": "constitutional-ai",
+      "label": "Constitutional AI"
+    },
+    {
+      "slug": "context-window",
+      "label": "Context Window"
+    },
+    {
+      "slug": "e-commerce",
+      "label": "E-commerce"
+    },
+    {
+      "slug": "expert-systems",
+      "label": "Expert Systems"
+    },
+    {
+      "slug": "gemini",
+      "label": "Gemini"
+    },
+    {
+      "slug": "machine-learning",
+      "label": "Machine Learning"
+    },
+    {
+      "slug": "model-context-protocol",
+      "label": "Model Context Protocol"
+    },
+    {
+      "slug": "reinforcement-learning-from-human-feedback",
+      "label": "Reinforcement Learning from Human Feedback"
+    },
+    {
+      "slug": "service-layer",
+      "label": "ServiceLayer"
+    },
+    {
+      "slug": "training-data",
+      "label": "Training Data"
+    },
+    {
+      "slug": "transformer-architecture",
+      "label": "Transformer Architecture"
     }
   ],
   "backlinks": [
@@ -653,12 +1073,20 @@
       "label": "AI Agent"
     },
     {
-      "slug": "agents",
-      "label": "Agents"
+      "slug": "agent",
+      "label": "Agent"
+    },
+    {
+      "slug": "bertscore",
+      "label": "BERTScore"
     },
     {
       "slug": "cli-multi-agent-systems",
       "label": "CLI Multi-Agent Systems"
+    },
+    {
+      "slug": "call-centres",
+      "label": "Call Centres"
     },
     {
       "slug": "computer-use-and-browser-agents",
@@ -669,6 +1097,10 @@
       "label": "Conversational AI"
     },
     {
+      "slug": "cortex-agent",
+      "label": "Cortex Agent"
+    },
+    {
       "slug": "customer-service-automation",
       "label": "customer service automation"
     },
@@ -677,17 +1109,163 @@
       "label": "Customer Support Automation"
     },
     {
+      "slug": "customer-support",
+      "label": "Customer Support"
+    },
+    {
       "slug": "dialogue-system",
       "label": "Dialogue System"
     },
     {
-      "slug": "dialogue-systems",
-      "label": "Dialogue Systems"
+      "slug": "differentiated-instruction",
+      "label": "Differentiated Instruction"
+    },
+    {
+      "slug": "empathetic-ai",
+      "label": "Empathetic AI"
+    },
+    {
+      "slug": "form-based-interface",
+      "label": "Form-Based Interface"
+    },
+    {
+      "slug": "healthcare-triage",
+      "label": "Healthcare Triage"
+    },
+    {
+      "slug": "hyper-personalisation",
+      "label": "Hyper personalisation"
+    },
+    {
+      "slug": "liability",
+      "label": "Liability"
+    },
+    {
+      "slug": "model-control-protocols-like-mcp",
+      "label": "Model Control Protocols like MCP"
+    },
+    {
+      "slug": "onboarding",
+      "label": "Onboarding"
+    },
+    {
+      "slug": "open-webui-and-pipelines",
+      "label": "Open Webui and Pipelines"
+    },
+    {
+      "slug": "prompt-engineering",
+      "label": "Prompt Engineering"
+    },
+    {
+      "slug": "proprietary-ai-video",
+      "label": "Proprietary AI Video"
+    },
+    {
+      "slug": "proprietary-large-language-models",
+      "label": "Proprietary Large Language Models"
+    },
+    {
+      "slug": "response-generation",
+      "label": "Response Generation"
+    },
+    {
+      "slug": "retrieval-augmented-generation",
+      "label": "retrieval-augmented generation"
+    },
+    {
+      "slug": "stablecoin",
+      "label": "Stablecoin"
+    },
+    {
+      "slug": "static-inference-pipeline",
+      "label": "Static Inference Pipeline"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/365153.365168"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://academic.oup.com/mind/article/LIX/236/433/986238"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1506.05869"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1706.03762"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1810.04805"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2005.14165"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2203.02155"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://openai.com/index/chatgpt/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2212.08073"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2005.11401"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2306.05685"
+    },
+    {
+      "id": "13",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.goodwinlaw.com/en/insights/publications/2026/08/alerts-technology-dpc-eu-ai-act-transparency-obligations-now-in-force"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.middletemple.org.uk/sites/default/files/civicrm/persist/contribute/files/2024bccrt149.pdf"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://owasp.github.io/www-project-top-10-for-large-language-model-applications/2_0_vulns/LLM01_PromptInjection.html"
+    }
+  ]
 }

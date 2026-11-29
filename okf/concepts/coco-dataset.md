@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: COCO Dataset
 resource: urn:ngm:class:coco-dataset
-domain: ai
+domain: artificial-intelligence
 description: The COCO Dataset (Common Objects in Context) is a large-scale benchmark dataset for computer vision research comprising over 330,000 images with dense per-instance annotations covering object detection, instance segmentation, panoptic segmentation, keypoint estimation, and image captioning across 80 object categories in natural everyday scenes. Released in 2014 by Microsoft Research, it became the
 maturity: established
 quality: 0.8

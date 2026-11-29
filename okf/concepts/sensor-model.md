@@ -17,7 +17,7 @@ requires:
   - urn:ngm:class:camera
 enables:
   - urn:ngm:class:localisation
-  - urn:ngm:class:slam
+  - urn:ngm:class:simultaneous-localisation-and-mapping
 contrastsWith:
   - urn:ngm:class:motion-model
 uses:
@@ -29,7 +29,7 @@ partOf:
   - urn:ngm:class:state-estimation
   - urn:ngm:class:sensor-fusion
 relatedTo:
-  - urn:ngm:class:robot-perception
+  - urn:ngm:class:robotics-perception
   - urn:ngm:class:mapping
   - urn:ngm:class:sensor-fusion
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}

@@ -4,7 +4,7 @@ type: Class
 title: Placing on the Market
 resource: urn:ngm:class:placing-on-the-market
 domain: spatial-computing
-description: The first making available of an AI system or general-purpose AI model on the EU Union market, as defined in EU AI Act Article 3(12). This act triggers the full set of provider obligations under the Act, including risk management, technical documentation, conformity assessment, CE marking, and post-market monitoring, and applies regardless of whether the system is offered for payment or free of ch
+description: "Placing on the market is the first making available of an AI system or general-purpose AI model on the European Union market. Defined in Article 3 of the EU Artificial Intelligence Act, it is the legal moment at which a provider's obligations attach: documentation, conformity assessment, CE marking and post-market duties for high-risk systems, and transparency, copyright and safety duties for gene"
 maturity: emerging
 quality: 0
 is-a:
@@ -17,12 +17,12 @@ enables:
   - urn:ngm:class:market-surveillance-authority
   - urn:ngm:class:deployer
 relatedTo:
-  - urn:ngm:class:provider
+  - urn:ngm:class:ai-provider
   - urn:ngm:class:importer
   - urn:ngm:class:high-risk-ai-system
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:27:59Z"}
 ---
 
 # Placing on the Market
 
-The first making available of an AI system or general-purpose AI model on the EU Union market, as defined in EU AI Act Article 3(12). This act triggers the full set of provider obligations under the Act, including risk management, technical documentation, conformity assessment, CE marking, and post-market monitoring, and applies regardless of whether the system is offered for payment or free of charge.
+Placing on the market is the first making available of an AI system or general-purpose AI model on the European Union market. Defined in Article 3 of the EU Artificial Intelligence Act, it is the legal moment at which a provider's obligations attach: documentation, conformity assessment, CE marking and post-market duties for high-risk systems, and transparency, copyright and safety duties for general-purpose models. It applies whether the product is sold or supplied free of charge.

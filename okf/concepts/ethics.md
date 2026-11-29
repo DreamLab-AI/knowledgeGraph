@@ -4,7 +4,7 @@ type: Class
 title: Ethics
 resource: urn:ngm:class:ethics
 domain: artificial-intelligence
-description: "Ethics is the systematic study of what is right, good and obligatory, and of the principles that should guide conduct. In the context of artificial intelligence it concerns how systems should be designed, deployed and governed so that their effects on people and society are beneficial, fair and accountable. AI ethics draws on long-standing moral philosophy while addressing new questions raised by "
+description: "Ethics is the branch of philosophy that studies what is right, good and obligatory, and the principles that should guide conduct. Applied to artificial intelligence, it asks how systems should be designed, deployed and governed so that their effects on people and society are beneficial, fair and accountable. AI ethics draws on classical moral theory and computer ethics, and since 2018 it has been "
 maturity: established
 quality: 0.62
 is-a:
@@ -51,7 +51,7 @@ bridgesTo:
   - urn:ngm:class:legal-compliance
   - urn:ngm:class:ethics-and-law-layer
 uses:
-  - urn:ngm:class:algorithmic-impact-assessment
+  - urn:ngm:class:ai-impact-assessment
   - urn:ngm:class:ethical-ai
   - urn:ngm:class:explainable-ai
   - urn:ngm:class:fairness
@@ -83,9 +83,9 @@ relatedTo:
   - urn:ngm:class:human-rights
   - urn:ngm:class:digital-rights
   - urn:ngm:class:corrigibility
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:09:53Z"}
 ---
 
 # Ethics
 
-Ethics is the systematic study of what is right, good and obligatory, and of the principles that should guide conduct. In the context of artificial intelligence it concerns how systems should be designed, deployed and governed so that their effects on people and society are beneficial, fair and accountable. AI ethics draws on long-standing moral philosophy while addressing new questions raised by autonomous and data-driven systems.
+Ethics is the branch of philosophy that studies what is right, good and obligatory, and the principles that should guide conduct. Applied to artificial intelligence, it asks how systems should be designed, deployed and governed so that their effects on people and society are beneficial, fair and accountable. AI ethics draws on classical moral theory and computer ethics, and since 2018 it has been turned into guidelines, standards, treaties and binding regulation.

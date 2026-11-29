@@ -4,7 +4,7 @@ type: Class
 title: Data Lineage
 resource: urn:ngm:class:data-lineage
 domain: data
-description: Data lineage is the documented record of data's origins, movements, transformations and consumption as it flows through systems and pipelines. It maps how a data element is derived end to end, supporting impact analysis, debugging, audit and regulatory compliance. As a pillar of data governance and metadata management it makes data trustworthy by exposing its provenance.
+description: Data lineage is the documented record of where data originates, how it moves between systems and how it is transformed and consumed, usually represented as a directed graph of datasets, jobs and columns. It lets people trace any figure back to its sources and forward to everything that depends on it, supporting impact analysis, debugging, audit and regulatory compliance.
 maturity: established
 quality: 0.72
 is-a:
@@ -12,7 +12,7 @@ is-a:
 hasPart:
   - urn:ngm:class:data-provenance
 requires:
-  - urn:ngm:class:metadata-catalog
+  - urn:ngm:class:data-catalogue
   - urn:ngm:class:data-pipeline
 enables:
   - urn:ngm:class:regulatory-compliance
@@ -26,6 +26,7 @@ contrastsWith:
 bridgesTo:
   - urn:ngm:class:blockchain-provenance
   - urn:ngm:class:supply-chain-transparency
+  - urn:ngm:class:provenance-ontology-prov-o
 uses:
   - urn:ngm:class:graph-database
   - urn:ngm:class:apache-atlas
@@ -33,6 +34,7 @@ uses:
 supports:
   - urn:ngm:class:data-quality-management
   - urn:ngm:class:gdpr-compliance
+  - urn:ngm:class:data-stewardship
 standardizedBy:
   - urn:ngm:class:open-lineage
   - urn:ngm:class:w3-c-prov
@@ -42,9 +44,12 @@ partOf:
 relatedTo:
   - urn:ngm:class:data-observability
   - urn:ngm:class:etl-pipeline
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:data-lineage-tracking
+  - urn:ngm:class:data-contracts
+  - urn:ngm:class:data-mesh
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Data Lineage
 
-Data lineage is the documented record of data's origins, movements, transformations and consumption as it flows through systems and pipelines. It maps how a data element is derived end to end, supporting impact analysis, debugging, audit and regulatory compliance. As a pillar of data governance and metadata management it makes data trustworthy by exposing its provenance.
+Data lineage is the documented record of where data originates, how it moves between systems and how it is transformed and consumed, usually represented as a directed graph of datasets, jobs and columns. It lets people trace any figure back to its sources and forward to everything that depends on it, supporting impact analysis, debugging, audit and regulatory compliance.

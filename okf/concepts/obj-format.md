@@ -29,7 +29,7 @@ uses:
 supports:
   - urn:ngm:class:3-d-asset
 standardizedBy:
-  - urn:ngm:class:standards-organization
+  - urn:ngm:class:standards-body
 partOf:
   - urn:ngm:class:3-d-asset
 relatedTo:

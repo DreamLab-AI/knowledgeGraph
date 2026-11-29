@@ -10,18 +10,17 @@ quality: 0.72
 is-a:
   - urn:ngm:class:computer-graphics
 hasPart:
-  - urn:ngm:class:gaussian-splatting
+  - urn:ngm:class:3-d-gaussian-splatting
   - urn:ngm:class:neural-scene-representation
   - urn:ngm:class:neural-texture
 requires:
-  - urn:ngm:class:graphics-processing-unit
+  - urn:ngm:class:gpu
   - urn:ngm:class:implicit-neural-representation
   - urn:ngm:class:multi-view-imaging
 enables:
   - urn:ngm:class:real-time-rendering
   - urn:ngm:class:3-d-reconstruction
   - urn:ngm:class:novel-view-synthesis
-  - urn:ngm:class:avatar
   - urn:ngm:class:avatar
   - urn:ngm:class:immersive-environment
 dependsOn:
@@ -30,7 +29,6 @@ dependsOn:
 contrastsWith:
   - urn:ngm:class:rasterization
   - urn:ngm:class:ray-tracing
-  - urn:ngm:class:rasterization
 bridgesTo:
   - urn:ngm:class:computer-vision
   - urn:ngm:class:augmented-reality
@@ -46,7 +44,6 @@ relatedTo:
   - urn:ngm:class:scene-understanding
   - urn:ngm:class:light-field
   - urn:ngm:class:point-cloud
-  - urn:ngm:class:light-field
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

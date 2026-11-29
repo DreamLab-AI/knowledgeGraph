@@ -15,9 +15,9 @@ hasPart:
   - urn:ngm:class:code-review
   - urn:ngm:class:configuration-management
 requires:
-  - urn:ngm:class:threat-model
+  - urn:ngm:class:threat-modelling
   - urn:ngm:class:access-control
-  - urn:ngm:class:audit-log
+  - urn:ngm:class:audit-logging
 enables:
   - urn:ngm:class:risk-management
   - urn:ngm:class:regulatory-compliance

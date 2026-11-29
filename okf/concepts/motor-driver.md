@@ -40,7 +40,7 @@ supports:
   - urn:ngm:class:dc-servo-motor
 partOf:
   - urn:ngm:class:robotic-system
-  - urn:ngm:class:motor-control-system
+  - urn:ngm:class:motor-control
 relatedTo:
   - urn:ngm:class:servo-motor
   - urn:ngm:class:thermal-management

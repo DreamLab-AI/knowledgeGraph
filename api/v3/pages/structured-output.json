@@ -4,7 +4,7 @@
   "slug": "structured-output",
   "public": true,
   "classIri": "urn:ngm:class:structured-output",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
@@ -247,10 +247,6 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
       },
@@ -295,6 +291,10 @@
       "label": "DSPy"
     },
     {
+      "slug": "form-based-interface",
+      "label": "Form-Based Interface"
+    },
+    {
       "slug": "harness-configuration-packs",
       "label": "Harness Configuration Packs"
     },
@@ -305,6 +305,10 @@
     {
       "slug": "prompt-engineering",
       "label": "Prompt Engineering"
+    },
+    {
+      "slug": "static-inference-pipeline",
+      "label": "Static Inference Pipeline"
     }
   ],
   "reviewBinding": {

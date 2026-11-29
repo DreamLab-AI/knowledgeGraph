@@ -4,7 +4,7 @@ type: Class
 title: Safety (OECD)
 resource: urn:ngm:class:safety-oecd
 domain: spatial-computing
-description: Under the OECD AI Principles (Principle 1.4, updated 2024), AI systems must operate without posing unacceptable risks of physical, psychological, or environmental harm. This requires lifecycle-spanning hazard analysis, fail-safe design, continuous monitoring, and incident response mechanisms, with responsibilities shared between providers who design safety in and deployers who maintain operational
+description: "Safety, in the OECD sense, is the requirement within Principle 1.4 of the OECD Recommendation on Artificial Intelligence that AI systems function appropriately and pose no unreasonable safety risk throughout their lifecycle, including under normal use, foreseeable misuse and other adverse conditions. It also calls for mechanisms to override, repair or safely decommission a system that risks undue "
 maturity: emerging
 quality: 0.7
 is-a:
@@ -20,9 +20,9 @@ contrastsWith:
 relatedTo:
   - urn:ngm:class:serious-incident
   - urn:ngm:class:ai-safety
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:21:15Z"}
 ---
 
 # Safety (OECD)
 
-Under the OECD AI Principles (Principle 1.4, updated 2024), AI systems must operate without posing unacceptable risks of physical, psychological, or environmental harm. This requires lifecycle-spanning hazard analysis, fail-safe design, continuous monitoring, and incident response mechanisms, with responsibilities shared between providers who design safety in and deployers who maintain operational safety.
+Safety, in the OECD sense, is the requirement within Principle 1.4 of the OECD Recommendation on Artificial Intelligence that AI systems function appropriately and pose no unreasonable safety risk throughout their lifecycle, including under normal use, foreseeable misuse and other adverse conditions. It also calls for mechanisms to override, repair or safely decommission a system that risks undue harm or shows undesired behaviour. It is a non-binding international norm that national laws and technical standards implement.

@@ -12,7 +12,7 @@ is-a:
 hasPart:
   - urn:ngm:class:pretraining
   - urn:ngm:class:supervised-fine-tuning
-  - urn:ngm:class:alignment
+  - urn:ngm:class:ai-alignment
 requires:
   - urn:ngm:class:gpu-cluster
   - urn:ngm:class:distributed-training
@@ -33,7 +33,7 @@ bridgesTo:
   - urn:ngm:class:high-performance-computing
   - urn:ngm:class:data-centre
 uses:
-  - urn:ngm:class:transformer
+  - urn:ngm:class:transformer-architecture
   - urn:ngm:class:reinforcement-learning-from-human-feedback
   - urn:ngm:class:instruction-tuning
   - urn:ngm:class:stochastic-gradient-descent

@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Luxury Goods Authentication is the application of blockchain technology to combat counterfeit luxury goods through immutable digital certificates of authenticity, NFC-enabled provenance records, and cryptographic verification that cannot be physically replicated. Implementations such as the LVMH Aura Blockchain Consortium register millions of luxury products with unique digital identities linked to manufacturing details, ownership history, and authentication credentials, enabling both primary-market consumer confidence and secondary-market resale verification.",
+  "definition": "Luxury goods authentication is the set of technical and procedural methods used to establish that a high-value branded item, such as a handbag, watch or piece of jewellery, is genuine and to record its history. Current approaches pair a physical identifier on the product, usually an NFC chip or QR code, with a tamper-resistant digital record held on a blockchain, supplemented by expert inspection and machine-learning image analysis.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:network-component",
@@ -53,8 +53,8 @@
         "label": "Smart Contract"
       },
       {
-        "id": "urn:ngm:class:non-fungible-token-nft",
-        "label": "Non-Fungible Token (NFT)"
+        "id": "urn:ngm:class:nft",
+        "label": "NFT"
       },
       {
         "id": "urn:ngm:class:cryptographic-verification",
@@ -82,8 +82,8 @@
         "label": "Data Provenance"
       },
       {
-        "id": "urn:ngm:class:blockchain-application",
-        "label": "Blockchain Application"
+        "id": "urn:ngm:class:decentralised-application",
+        "label": "Decentralised Application"
       },
       {
         "id": "urn:ngm:class:supply-chain-blockchain",
@@ -170,6 +170,10 @@
     ],
     "requires": [
       {
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
+      },
+      {
         "id": "urn:ngm:class:cryptographic-hash-function",
         "label": "Cryptographic Hash Function"
       },
@@ -178,28 +182,24 @@
         "label": "Distributed Consensus"
       },
       {
+        "id": "urn:ngm:class:immutability",
+        "label": "Immutability"
+      },
+      {
+        "id": "urn:ngm:class:network-node",
+        "label": "Network Node"
+      },
+      {
+        "id": "urn:ngm:class:node",
+        "label": "Node"
+      },
+      {
         "id": "urn:ngm:class:peer-to-peer-network",
         "label": "Peer-to-Peer Network"
       },
       {
         "id": "urn:ngm:class:hyperparameter-tuning",
         "label": "Hyperparameter Tuning"
-      },
-      {
-        "id": "urn:ngm:class:training-data",
-        "label": "Training Data"
-      },
-      {
-        "id": "urn:ngm:class:communication-protocol",
-        "label": "Communication Protocol"
-      },
-      {
-        "id": "urn:ngm:class:identity-and-access-management",
-        "label": "Identity and Access Management"
-      },
-      {
-        "id": "urn:ngm:class:network-infrastructure",
-        "label": "Network Infrastructure"
       }
     ],
     "enables": [
@@ -228,12 +228,12 @@
         "label": "Internet of Things"
       },
       {
-        "id": "urn:ngm:class:cryptocurrency",
-        "label": "Cryptocurrency"
+        "id": "urn:ngm:class:blockchain-provenance",
+        "label": "Blockchain Provenance"
       },
       {
-        "id": "urn:ngm:class:decentralised-finance",
-        "label": "Decentralised Finance"
+        "id": "urn:ngm:class:cryptocurrency",
+        "label": "Cryptocurrency"
       }
     ],
     "dependsOn": [
@@ -272,11 +272,19 @@
         "label": "Recurrent Neural Network"
       },
       {
-        "id": "urn:ngm:class:transformers",
-        "label": "Transformers"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       }
     ],
     "contrastsWith": [
+      {
+        "id": "urn:ngm:class:centralised-database",
+        "label": "Centralised Database"
+      },
+      {
+        "id": "urn:ngm:class:traditional-financial-system",
+        "label": "Traditional Financial System"
+      },
       {
         "id": "urn:ngm:class:symbolic-ai",
         "label": "Symbolic AI"
@@ -296,32 +304,32 @@
         "label": "Network Infrastructure"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:ai-energy-optimisation",
         "label": "AI Energy Optimisation"
       },
       {
+        "id": "urn:ngm:class:digital-identity",
+        "label": "Digital Identity"
+      },
+      {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
       },
       {
+        "id": "urn:ngm:class:federated-learning",
+        "label": "Federated Learning"
+      },
+      {
+        "id": "urn:ngm:class:supply-chain-management",
+        "label": "Supply Chain Management"
+      },
+      {
         "id": "urn:ngm:class:telecollaboration",
         "label": "Telecollaboration"
-      },
-      {
-        "id": "urn:ngm:class:distributed-training",
-        "label": "Distributed Training"
-      },
-      {
-        "id": "urn:ngm:class:hardware-accelerator",
-        "label": "Hardware Accelerator"
-      },
-      {
-        "id": "urn:ngm:class:ai-assisted-collaboration",
-        "label": "AI-Assisted Collaboration"
       }
     ],
     "uses": [
@@ -334,28 +342,28 @@
         "label": "Network Protocol"
       },
       {
-        "id": "urn:ngm:class:decentralised-identifier",
-        "label": "Decentralised Identifier"
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
       },
       {
-        "id": "urn:ngm:class:loss-function",
-        "label": "Loss Function"
+        "id": "urn:ngm:class:cryptographic-hash",
+        "label": "Cryptographic Hash"
       },
       {
-        "id": "urn:ngm:class:model-weights",
-        "label": "Model Weights"
+        "id": "urn:ngm:class:digital-signature",
+        "label": "Digital Signature"
       },
       {
-        "id": "urn:ngm:class:conflict-free-replicated-data-type",
-        "label": "Conflict-Free Replicated Data Type"
+        "id": "urn:ngm:class:merkle-tree",
+        "label": "Merkle Tree"
       },
       {
-        "id": "urn:ngm:class:end-to-end-encryption",
-        "label": "End-to-End Encryption"
+        "id": "urn:ngm:class:peer-to-peer-network",
+        "label": "Peer-to-Peer Network"
       },
       {
-        "id": "urn:ngm:class:operational-transformation",
-        "label": "Operational Transformation"
+        "id": "urn:ngm:class:public-key-cryptography",
+        "label": "Public Key Cryptography"
       }
     ],
     "supports": [
@@ -374,6 +382,12 @@
       {
         "id": "urn:ngm:class:project-management",
         "label": "Project Management"
+      }
+    ],
+    "standardizedBy": [
+      {
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
       }
     ],
     "partOf": [
@@ -524,5 +538,112 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.oecd.org/en/publications/mapping-global-trade-in-fakes-2025_94d3b29f-en.html"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.nxp.com/products/rfid-nfc/nfc-hf/ntag-for-tags-and-labels/ntag-424-dna-424-dna-tagtamper-advanced-security-and-privacy-for-trusted-iot-applications:NTAG424DNA"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.nxp.com/docs/en/application-note/AN12196.pdf"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.vogue.com/article/aura-takes-shape-prada-otb-and-lvmh-weigh-the-future-of-luxurys-blockchain-solution"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.vogue.com/article/the-blockchain-playbook-from-lvmhs-aura-to-arianee"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://auraconsortium.com/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://originalluxury.org/__resources/userfiles/file/1stedition/Originalluxury_T4T_Aura-Blockchain.pdf"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.lamodanews.com/business-of-fashion/how-luxury-fashion-turns-a-handbag-into-a-verifiable-digital-record"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://cointelegraph.com/news/luxury-brand-arianee-l2-polygon"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.vogue.com/article/how-the-aura-blockchain-consortium-convinced-luxury-competitors-to-collaborate"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.otb.net/en/aura"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://auraconsortium.com/insights"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://auraconsortium.com/consortium"
+    },
+    {
+      "id": "14",
+      "rel": "standard",
+      "resource": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport_en"
+    },
+    {
+      "id": "15",
+      "rel": "standard",
+      "resource": "https://single-market-economy.ec.europa.eu/document/download/8748f8dc-3d48-4862-8153-e1165fb6be99_en"
+    },
+    {
+      "id": "16",
+      "rel": "standard",
+      "resource": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/textile-apparel_en"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.entrupy.com/faq-luxury-authentication/"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.entrupy.com/report/state-of-the-fake-report-2026/"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.entrupy.com/fingerprinting-101/"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://investalternative.com/reviews/rally-review"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://crypto.jayyu.xyz/p/the-digital-future-of-luxury-minting-your-watch-as-an-nft-b50a225a984a"
+    }
+  ]
 }

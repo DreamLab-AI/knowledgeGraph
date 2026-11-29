@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "The practice of designing, developing, deploying, and operating artificial intelligence systems with explicit attention to their societal impacts, ethical implications, and potential harms, incorporating accountability mechanisms, stakeholder engagement, risk management, transparency, and governance throughout the AI lifecycle to ensure that AI systems are developed and used in ways that benefit individuals and society whilst minimising negative consequences, respecting human rights and democratic values, and maintaining clear lines of responsibility for AI-driven outcomes.",
+  "definition": "Responsible AI is the organisational and technical practice of designing, building, deploying and operating artificial intelligence systems so that their societal impacts are anticipated, their harms are managed, and a named party stays answerable for their outcomes. It turns ethical principles into governance structures, documentation, testing, oversight and audit that run across the system lifecycle, and it is increasingly shaped by regulation and management standards as well as by voluntary corporate commitments.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-governance",
@@ -64,10 +64,6 @@
       {
         "id": "urn:ngm:class:stakeholder-engagement",
         "label": "Stakeholder Engagement"
-      },
-      {
-        "id": "urn:ngm:class:risk-management",
-        "label": "risk management processes"
       }
     ],
     "enables": [
@@ -260,6 +256,10 @@
     ],
     "enables": [
       {
+        "id": "urn:ngm:class:regulatory-compliance",
+        "label": "Regulatory Compliance"
+      },
+      {
         "id": "urn:ngm:class:resource-management",
         "label": "Resource Management"
       },
@@ -286,10 +286,6 @@
       {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
-      },
-      {
-        "id": "urn:ngm:class:distributed-collaboration",
-        "label": "Distributed Collaboration"
       }
     ],
     "dependsOn": [
@@ -340,6 +336,10 @@
         "label": "Smart Contract"
       },
       {
+        "id": "urn:ngm:class:ai-governance",
+        "label": "AI Governance"
+      },
+      {
         "id": "urn:ngm:class:ai-governance-and-ethics",
         "label": "AI Governance and Ethics"
       },
@@ -358,10 +358,12 @@
       {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
-      },
+      }
+    ],
+    "uses": [
       {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -416,8 +418,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -442,16 +444,16 @@
         "label": "Risk Management"
       },
       {
+        "id": "urn:ngm:class:ai-governance",
+        "label": "AI Governance"
+      },
+      {
         "id": "urn:ngm:class:change-management",
         "label": "Change Management"
       },
       {
-        "id": "urn:ngm:class:enterprise-architecture",
-        "label": "Enterprise Architecture"
-      },
-      {
-        "id": "urn:ngm:class:regulatory-compliance",
-        "label": "Regulatory Compliance"
+        "id": "urn:ngm:class:corporate-governance",
+        "label": "Corporate Governance"
       }
     ]
   },
@@ -519,6 +521,10 @@
       "label": "AI Accountability"
     },
     {
+      "slug": "ai-alignment",
+      "label": "AI Alignment"
+    },
+    {
       "slug": "ai-documentation-standards",
       "label": "AI Documentation Standards"
     },
@@ -555,8 +561,8 @@
       "label": "AI Risk Register"
     },
     {
-      "slug": "ai-risks",
-      "label": "AI Risks"
+      "slug": "ai-risk",
+      "label": "AI Risk"
     },
     {
       "slug": "ai-safety-research",
@@ -587,16 +593,12 @@
       "label": "Algorithmic Bias"
     },
     {
-      "slug": "alignment",
-      "label": "Alignment"
-    },
-    {
       "slug": "architecture",
       "label": "Architecture"
     },
     {
-      "slug": "bias-in-ai",
-      "label": "Bias in AI"
+      "slug": "bias",
+      "label": "Bias"
     },
     {
       "slug": "compliance-audit-trail",
@@ -623,6 +625,10 @@
       "label": "Decision Transparency"
     },
     {
+      "slug": "differentiated-instruction",
+      "label": "Differentiated Instruction"
+    },
+    {
       "slug": "etsi-domain-ethics-and-law",
       "label": "ETSI Domain: Ethics & Law"
     },
@@ -637,6 +643,10 @@
     {
       "slug": "human-oversight",
       "label": "Human Oversight"
+    },
+    {
+      "slug": "ieee-p2976-xai",
+      "label": "IEEE P2976 (XAI)"
     },
     {
       "slug": "jailbreaking",
@@ -655,5 +665,127 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1038/s42256-019-0088-2"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1007/s11023-018-9482-5"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1038/s42256-019-0114-y"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0449"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.oecd.org/en/about/news/press-releases/2024/05/oecd-updates-ai-principles-to-stay-abreast-of-rapid-technological-developments.html"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.microsoft.com/en-us/ai/principles-and-approach"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://learn.microsoft.com/en-us/compliance/assurance/assurance-artificial-intelligence"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://www.iso.org/publication/PUB200420.html"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1810.03993"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1803.09010"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1093/idpl/ipx005"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://hai.stanford.edu/ai-index/2025-ai-index-report/responsible-ai"
+    },
+    {
+      "id": "13",
+      "rel": "standard",
+      "resource": "https://www.nist.gov/itl/ai-risk-management-framework"
+    },
+    {
+      "id": "14",
+      "rel": "standard",
+      "resource": "https://doi.org/10.6028/NIST.AI.600-1"
+    },
+    {
+      "id": "15",
+      "rel": "standard",
+      "resource": "https://www.iso.org/insights/iso-42001-explained"
+    },
+    {
+      "id": "16",
+      "rel": "standard",
+      "resource": "https://www.iso.org/artificial-intelligence/ai-management-systems"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai"
+    },
+    {
+      "id": "19",
+      "rel": "standard",
+      "resource": "http://publications.europa.eu/resource/cellar/b459c07f-86fb-11f1-bf5e-01aa75ed71a1.0006.01/DOC_1"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://aipolicytracker.org/jurisdictions/uk"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/organisations/centre-for-data-ethics-and-innovation/about"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/news/tackling-ai-security-risks-to-unleash-growth-and-deliver-plan-for-change"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/consultations/ai-regulation-a-pro-innovation-approach-policy-proposals/outcome/a-pro-innovation-approach-to-ai-regulation-government-response"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://hai.stanford.edu/ai-index/2025-ai-index-report"
+    }
+  ]
 }

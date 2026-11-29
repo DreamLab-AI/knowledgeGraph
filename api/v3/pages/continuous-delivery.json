@@ -49,8 +49,8 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:testing",
-        "label": "Testing"
+        "id": "urn:ngm:class:software-testing",
+        "label": "Software Testing"
       },
       {
         "id": "urn:ngm:class:monitoring",
@@ -174,18 +174,18 @@
         "label": "DevOps"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       }
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:automated-testing",
-        "label": "Automated Testing"
-      },
-      {
         "id": "urn:ngm:class:build-automation",
         "label": "Build Automation"
+      },
+      {
+        "id": "urn:ngm:class:test-automation",
+        "label": "Test Automation"
       },
       {
         "id": "urn:ngm:class:agile-software-development",
@@ -230,12 +230,8 @@
         "label": "API Gateway"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
-      },
-      {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:system-integration",
@@ -244,6 +240,10 @@
       {
         "id": "urn:ngm:class:testing-infrastructure",
         "label": "Testing Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:artificial-intelligence",
+        "label": "Artificial Intelligence"
       }
     ],
     "dependsOn": [
@@ -412,8 +412,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [

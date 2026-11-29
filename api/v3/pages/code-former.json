@@ -4,18 +4,18 @@
   "slug": "code-former",
   "public": true,
   "classIri": "urn:ngm:class:code-former",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "CodeFormer is a Transformer-based blind face restoration model that combines a discrete codebook prior \u2014 learned via a vector-quantised autoencoder \u2014 with a controllable fidelity-quality trade-off mechanism, allowing it to recover high-quality facial details from severely degraded inputs such as low-resolution, compressed, or heavily noisy images. Unlike earlier GAN-based restoration approaches, CodeFormer's codebook provides rich, semantically plausible facial priors that guide reconstruction without requiring clean reference images, and its fidelity weight parameter lets users tune the balance between realism and fidelity to the original degraded input. The model generalises to face enhancement tasks in AI-generated images, old photo restoration, and video face restoration.",
+  "definition": "CodeFormer is a blind face restoration model from S-Lab at Nanyang Technological University, presented at NeurIPS 2022. It recasts restoration of severely degraded face images as code prediction: a Transformer selects entries from a discrete codebook of high-quality facial features learned in advance, and a decoder renders them as a sharp face. A single adjustable weight trades visual quality against fidelity to the degraded input. Code and weights are released under a non-commercial licence.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:deep-learning",
@@ -52,8 +52,8 @@
         "label": "Vector Quantization"
       },
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
         "id": "urn:ngm:class:convolutional-neural-network",
@@ -189,7 +189,7 @@
       },
       {
         "id": "urn:ngm:class:image-to-image-translation",
-        "label": "Image-to-Image Translation"
+        "label": "Image to Image Translation"
       }
     ],
     "contrastsWith": [
@@ -254,8 +254,8 @@
         "label": "Vector Quantization"
       },
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
         "id": "urn:ngm:class:convolutional-neural-network",
@@ -515,6 +515,10 @@
     ],
     "enables": [
       {
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
+      },
+      {
         "id": "urn:ngm:class:image-classification",
         "label": "Image Classification"
       },
@@ -529,10 +533,6 @@
       {
         "id": "urn:ngm:class:object-detection",
         "label": "Object Detection"
-      },
-      {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
       },
       {
         "id": "urn:ngm:class:autonomous-navigation",
@@ -655,8 +655,8 @@
         "label": "Blockchain Validation"
       },
       {
-        "id": "urn:ngm:class:decentralized-ai",
-        "label": "Decentralized AI"
+        "id": "urn:ngm:class:decentralised-ai",
+        "label": "Decentralised Ai"
       },
       {
         "id": "urn:ngm:class:lightning-network",
@@ -679,11 +679,23 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       }
     ],
     "uses": [
+      {
+        "id": "urn:ngm:class:fine-tuning",
+        "label": "Fine-Tuning"
+      },
+      {
+        "id": "urn:ngm:class:foundation-model",
+        "label": "Foundation Model"
+      },
+      {
+        "id": "urn:ngm:class:self-supervised-learning",
+        "label": "Self-Supervised Learning"
+      },
       {
         "id": "urn:ngm:class:deep-learning",
         "label": "Deep Learning"
@@ -703,24 +715,12 @@
       {
         "id": "urn:ngm:class:feature-extraction",
         "label": "Feature Extraction"
-      },
-      {
-        "id": "urn:ngm:class:presentation-attack-detection",
-        "label": "Presentation Attack Detection"
-      },
-      {
-        "id": "urn:ngm:class:secure-enclave",
-        "label": "Secure Enclave"
-      },
-      {
-        "id": "urn:ngm:class:bayesian-inference",
-        "label": "Bayesian Inference"
       }
     ],
     "supports": [
       {
-        "id": "urn:ngm:class:decentralized-ai",
-        "label": "Decentralized AI"
+        "id": "urn:ngm:class:decentralised-ai",
+        "label": "Decentralised Ai"
       },
       {
         "id": "urn:ngm:class:federated-learning",
@@ -735,6 +735,10 @@
         "label": "Biometric Authentication"
       },
       {
+        "id": "urn:ngm:class:digital-identity-framework",
+        "label": "Digital Identity Framework"
+      },
+      {
         "id": "urn:ngm:class:facial-action-coding-system",
         "label": "Facial Action Coding System"
       },
@@ -745,10 +749,6 @@
       {
         "id": "urn:ngm:class:intelligent-automation",
         "label": "Intelligent Automation"
-      },
-      {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
       }
     ],
     "standardizedBy": [
@@ -773,8 +773,8 @@
         "label": "NIST FRVT"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -821,8 +821,8 @@
         "label": "Transformer Architecture"
       },
       {
-        "id": "urn:ngm:class:data-protection",
-        "label": "Data Protection"
+        "id": "urn:ngm:class:ai-safety",
+        "label": "AI Safety"
       }
     ]
   },
@@ -918,5 +918,67 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2206.11253"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2101.04061"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2012.09841"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2205.06803v3"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://github.com/NVlabs/ffhq-dataset/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://huggingface.co/spaces/sczhou/CodeFormer/raw/main/app.py"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://github.com/sczhou/CodeFormer"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2408.05205v1"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://doi.org/10.48550/arXiv.2308.15070"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2504.14600"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2510.04410"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://proceedings.neurips.cc/paper_files/paper/2022/hash/c573258c38d0a3919d8c1364053c45df-Abstract-Conference.html"
+    }
+  ]
 }

@@ -16,9 +16,9 @@ enables:
   - urn:ngm:class:agentic-ai
   - urn:ngm:class:natural-language-processing
 bridgesTo:
-  - urn:ngm:class:ai-agent-system
+  - urn:ngm:class:ai-agent
 uses:
-  - urn:ngm:class:ai-agent-system
+  - urn:ngm:class:ai-agent
   - urn:ngm:class:generative-ai
   - urn:ngm:class:large-language-model
 relatedTo:

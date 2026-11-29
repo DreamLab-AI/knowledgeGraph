@@ -20,10 +20,6 @@
     {
       "id": "urn:ngm:class:agentic-workflow",
       "label": "Agentic Workflow"
-    },
-    {
-      "id": "urn:ngm:class:agenticworkflow",
-      "label": "AgenticWorkflow"
     }
   ],
   "entityType": "Class",
@@ -35,20 +31,12 @@
       {
         "id": "urn:ngm:class:large-language-model",
         "label": "Large Language Model"
-      },
-      {
-        "id": "urn:ngm:class:largelanguagemodel",
-        "label": "LargeLanguageModel"
       }
     ],
     "enables": [
       {
         "id": "urn:ngm:class:self-consistency",
         "label": "Self-Consistency"
-      },
-      {
-        "id": "urn:ngm:class:selfconsistency",
-        "label": "SelfConsistency"
       }
     ],
     "dependsOn": [],
@@ -61,8 +49,8 @@
         "label": "Chain-of-Thought"
       },
       {
-        "id": "urn:ngm:class:chainofthought",
-        "label": "ChainOfThought"
+        "id": "urn:ngm:class:chain-of-thought",
+        "label": "Chain of Thought"
       }
     ],
     "supports": [],
@@ -76,10 +64,6 @@
       {
         "id": "urn:ngm:class:guardrail",
         "label": "Guardrail"
-      },
-      {
-        "id": "urn:ngm:class:goldenset",
-        "label": "GoldenSet"
       }
     ]
   },
@@ -176,8 +160,8 @@
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:ai-research-assistant",
@@ -196,8 +180,8 @@
         "label": "Data Engineering"
       },
       {
-        "id": "urn:ngm:class:multi-agent-systems",
-        "label": "Multi-Agent Systems"
+        "id": "urn:ngm:class:multi-agent-system",
+        "label": "Multi-Agent System"
       },
       {
         "id": "urn:ngm:class:retrieval-augmented-generation",

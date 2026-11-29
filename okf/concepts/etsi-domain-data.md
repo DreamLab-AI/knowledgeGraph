@@ -15,7 +15,6 @@ hasPart:
   - urn:ngm:class:data-analytics
   - urn:ngm:class:data-storage
   - urn:ngm:class:machine-learning
-  - urn:ngm:class:ai-systems
 enables:
   - urn:ngm:class:data-processing
   - urn:ngm:class:predictive-analytics

@@ -76,7 +76,12 @@
     ]
   },
   "wikilinks": [],
-  "backlinks": [],
+  "backlinks": [
+    {
+      "slug": "measurement-instrument",
+      "label": "Measurement Instrument"
+    }
+  ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,

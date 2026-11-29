@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: ICLR
 resource: urn:ngm:class:iclr
-domain: ai
+domain: artificial-intelligence
 description: The International Conference on Learning Representations (ICLR) is a premier academic venue dedicated to research in deep learning and representation learning, co-founded in 2013 by Yoshua Bengio and Yann LeCun to provide a focused home for the emerging field. ICLR is distinguished by its fully open, internet-based double-open peer review conducted on the OpenReview platform, making submitted manu
 maturity: established
 quality: 0.75
@@ -22,7 +22,7 @@ bridgesTo:
   - urn:ngm:class:natural-language-processing
   - urn:ngm:class:computer-vision
 uses:
-  - urn:ngm:class:transformer
+  - urn:ngm:class:transformer-architecture
   - urn:ngm:class:attention-mechanism
   - urn:ngm:class:reinforcement-learning
   - urn:ngm:class:representation-learning

@@ -4,18 +4,18 @@
   "slug": "cross-entropy-loss",
   "public": true,
   "classIri": "urn:ngm:class:cross-entropy-loss",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Cross-entropy loss is a differentiable scalar objective function that measures the dissimilarity between a model's predicted probability distribution and the true label distribution, computed as the negative log-likelihood of the correct class under the model's output. It is the canonical training objective for classification tasks and language modelling, directly optimising the model to assign maximum probability mass to correct outputs. Minimising cross-entropy is equivalent to maximising the likelihood of the training data under the model's parameterised distribution.",
+  "definition": "Cross-entropy loss is a differentiable objective that measures how far a model's predicted probability distribution lies from a target distribution, usually the observed labels. For a one-hot label it equals the negative log-probability the model assigns to the correct class. Minimising it over a dataset is equivalent to maximum likelihood estimation, and it is the standard training objective for classifiers and for next-token prediction in language models.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:loss-function",
@@ -36,12 +36,20 @@
         "label": "Softmax Function"
       },
       {
-        "id": "urn:ngm:class:kl-divergence",
-        "label": "KL Divergence"
+        "id": "urn:ngm:class:kullback-leibler-divergence",
+        "label": "Kullback-Leibler Divergence"
       },
       {
         "id": "urn:ngm:class:negative-log-likelihood",
         "label": "Negative Log-Likelihood"
+      },
+      {
+        "id": "urn:ngm:class:probability-distribution",
+        "label": "Probability Distribution"
+      },
+      {
+        "id": "urn:ngm:class:one-hot-encoding",
+        "label": "One Hot Encoding"
       }
     ],
     "requires": [
@@ -82,6 +90,14 @@
       {
         "id": "urn:ngm:class:deep-learning",
         "label": "Deep Learning"
+      },
+      {
+        "id": "urn:ngm:class:model-calibration",
+        "label": "Model Calibration"
+      },
+      {
+        "id": "urn:ngm:class:knowledge-distillation",
+        "label": "Knowledge Distillation"
       }
     ],
     "dependsOn": [
@@ -96,6 +112,10 @@
       {
         "id": "urn:ngm:class:activation-function",
         "label": "Activation Function"
+      },
+      {
+        "id": "urn:ngm:class:training-data-distribution",
+        "label": "Training Data Distribution"
       }
     ],
     "implements": [
@@ -147,8 +167,8 @@
     ],
     "supports": [
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
         "id": "urn:ngm:class:large-language-model",
@@ -176,15 +196,15 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
         "id": "urn:ngm:class:large-language-model",
         "label": "Large Language Model"
       },
       {
-        "id": "urn:ngm:class:kl-divergence",
+        "id": "urn:ngm:class:kullback-leibler-divergence",
         "label": "KL Divergence"
       },
       {
@@ -450,6 +470,10 @@
         "label": "Optimisation"
       },
       {
+        "id": "urn:ngm:class:statistical-model",
+        "label": "Statistical Model"
+      },
+      {
         "id": "urn:ngm:class:convergence",
         "label": "Convergence Theorems"
       }
@@ -480,12 +504,12 @@
         "label": "Causal Inference"
       },
       {
-        "id": "urn:ngm:class:bayesian-networks",
-        "label": "Bayesian Networks"
+        "id": "urn:ngm:class:statistical-process-control",
+        "label": "Statistical Process Control"
       },
       {
-        "id": "urn:ngm:class:graphical-model",
-        "label": "Probabilistic Graphical Models"
+        "id": "urn:ngm:class:bayesian-networks",
+        "label": "Bayesian Networks"
       }
     ],
     "standardizedBy": [
@@ -496,8 +520,8 @@
     ],
     "partOf": [
       {
-        "id": "urn:ngm:class:model-training-pipeline",
-        "label": "Model Training Pipeline"
+        "id": "urn:ngm:class:training-pipeline",
+        "label": "Training Pipeline"
       },
       {
         "id": "urn:ngm:class:statistics",
@@ -534,12 +558,12 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
+      },
+      {
+        "id": "urn:ngm:class:data-science",
+        "label": "Data Science"
       }
     ]
   },
@@ -565,7 +589,7 @@
       "label": "Language Modeling"
     },
     {
-      "slug": "transformer",
+      "slug": "transformer-architecture",
       "label": "Transformer"
     },
     {
@@ -593,8 +617,8 @@
       "label": "Model Training"
     },
     {
-      "slug": "kl-divergence",
-      "label": "KL Divergence"
+      "slug": "kullback-leibler-divergence",
+      "label": "Kullback-Leibler Divergence"
     },
     {
       "slug": "information-theory",
@@ -671,17 +695,193 @@
       "label": "cost function"
     },
     {
+      "slug": "cross-encoder",
+      "label": "Cross-Encoder"
+    },
+    {
+      "slug": "empirical-risk-minimisation",
+      "label": "Empirical Risk Minimisation"
+    },
+    {
       "slug": "image-segmentation",
       "label": "Image Segmentation"
     },
     {
+      "slug": "logistic-regression",
+      "label": "Logistic Regression"
+    },
+    {
+      "slug": "multi-label-classification",
+      "label": "Multi-Label Classification"
+    },
+    {
+      "slug": "negative-log-likelihood",
+      "label": "Negative Log-Likelihood"
+    },
+    {
       "slug": "segmentation-and-identification",
       "label": "Segmentation and Identification"
+    },
+    {
+      "slug": "statistical-decision-theory",
+      "label": "Statistical Decision Theory"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://ieeexplore.ieee.org/document/6773024"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.deeplearningbook.org/contents/ml.html"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1198/016214506000001437"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.deeplearningbook.org/contents/mlp.html"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://docs.pytorch.org/docs/stable/generated/torch.nn.CrossEntropyLoss.html"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/323533a0"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.deeplearningbook.org/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1512.00567"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1706.03762"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1708.02002"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2305.18290"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1906.02629"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2102.04525"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1503.02531"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1807.03748"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2103.00020"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2203.02155"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2005.14165"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2001.08361"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2203.15556"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2312.10523"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2008.08186"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2402.03979"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1706.04599"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2411.09009"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2410.10989"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1710.03740"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2405.14734"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2501.06645"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2404.19737"
+    }
+  ]
 }

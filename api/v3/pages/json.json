@@ -90,10 +90,6 @@
       {
         "id": "urn:ngm:class:messagepack",
         "label": "MessagePack"
-      },
-      {
-        "id": "urn:ngm:class:protocol-buffer",
-        "label": "Protocol Buffers"
       }
     ],
     "bridgesTo": [
@@ -108,10 +104,6 @@
       {
         "id": "urn:ngm:class:rdf",
         "label": "RDF"
-      },
-      {
-        "id": "urn:ngm:class:semantic-web",
-        "label": "Semantic Web"
       },
       {
         "id": "urn:ngm:class:semantic-web",
@@ -135,10 +127,6 @@
       {
         "id": "urn:ngm:class:serialisation",
         "label": "Serialisation"
-      },
-      {
-        "id": "urn:ngm:class:data-format",
-        "label": "Data Format"
       },
       {
         "id": "urn:ngm:class:java-script",
@@ -364,6 +352,10 @@
       {
         "id": "urn:ngm:class:data-validation",
         "label": "Data Validation"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -418,8 +410,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -474,6 +466,10 @@
       "label": "Agentic Internet"
     },
     {
+      "slug": "civitai-workflow-sharing",
+      "label": "Civitai Workflow Sharing"
+    },
+    {
       "slug": "collaborative-whiteboard",
       "label": "Collaborative Whiteboard"
     },
@@ -482,8 +478,20 @@
       "label": "ComfyUI Client"
     },
     {
+      "slug": "openart-workflow-registry",
+      "label": "OpenArt Workflow Registry"
+    },
+    {
       "slug": "pretraining",
       "label": "Pretraining"
+    },
+    {
+      "slug": "webdriver-bidi",
+      "label": "WebDriver BiDi"
+    },
+    {
+      "slug": "workflow-json-format",
+      "label": "Workflow JSON Format"
     },
     {
       "slug": "yaml",

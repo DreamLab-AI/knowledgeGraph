@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Organisations and individuals developing, deploying or operating AI systems should be accountable for their proper functioning in accordance with OECD AI Principles and applicable legal frameworks, based on their roles, context and ability to act.",
+  "definition": "Accountability (OECD) is the fifth value-based principle of the OECD Recommendation on Artificial Intelligence. It holds that AI actors should answer for the proper functioning of AI systems and for their respect of the Recommendation's other principles, in proportion to their roles, the context and the state of the art. Since the 2024 revision it also requires traceability of datasets, processes and decisions across the system lifecycle.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-governance-and-ethics",
@@ -42,15 +42,7 @@
         "label": "Effective governance"
       },
       {
-        "id": "urn:ngm:class:redress-procedure",
-        "label": "redress"
-      },
-      {
-        "id": "urn:ngm:class:governance",
-        "label": "Effective governance"
-      },
-      {
-        "id": "urn:ngm:class:redress-procedure",
+        "id": "urn:ngm:class:redress-mechanism",
         "label": "redress"
       }
     ],
@@ -59,8 +51,8 @@
     "contrastsWith": [],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       }
     ],
     "uses": [],
@@ -102,10 +94,6 @@
         "label": "AI Ethics"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
-      },
-      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
       },
@@ -124,6 +112,10 @@
       {
         "id": "urn:ngm:class:algorithmic-accountability",
         "label": "Algorithmic Accountability"
+      },
+      {
+        "id": "urn:ngm:class:algorithmic-bias",
+        "label": "Algorithmic Bias"
       }
     ],
     "requires": [
@@ -304,8 +296,8 @@
         "label": "ISO 27001"
       },
       {
-        "id": "urn:ngm:class:iso-42001",
-        "label": "ISO 42001"
+        "id": "urn:ngm:class:iso-iec-42001",
+        "label": "ISO IEC 42001"
       },
       {
         "id": "urn:ngm:class:nist-cybersecurity-framework",
@@ -328,8 +320,8 @@
         "label": "AI Governance Framework"
       },
       {
-        "id": "urn:ngm:class:ai-transparency-framework",
-        "label": "Ai Transparency Framework"
+        "id": "urn:ngm:class:transparency",
+        "label": "Transparency"
       },
       {
         "id": "urn:ngm:class:algorithmic-accountability",
@@ -375,16 +367,12 @@
       "label": "ISO 37301:2021"
     },
     {
-      "slug": "iso-42001",
-      "label": "ISO 42001"
+      "slug": "iso-iec-42001",
+      "label": "ISO IEC 42001"
     },
     {
-      "slug": "iso-iec-27001-2022",
-      "label": "ISO/IEC 27001:2022"
-    },
-    {
-      "slug": "iso-iec-42001-2023",
-      "label": "ISO/IEC 42001:2023"
+      "slug": "iso-27001",
+      "label": "ISO 27001"
     },
     {
       "slug": "oecd",
@@ -395,8 +383,8 @@
       "label": "redress"
     },
     {
-      "slug": "ai-agent-system",
-      "label": "AI Agent System"
+      "slug": "ai-agent",
+      "label": "AI Agent"
     },
     {
       "slug": "eu-ai-act",
@@ -412,5 +400,57 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://legalinstruments.oecd.org/en/instruments/oecd-legal-0449"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://one.oecd.org/document/C/MIN(2024)17/en/pdf"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.europarl.europa.eu/legislative-train/spotlight-Simplification%202024-2029/file-digital-omnibus-on-ai"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/81230.html"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://www.nist.gov/itl/ai-risk-management-framework"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://www.unesco.org/en/artificial-intelligence/recommendation-ethics"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.oecd.org/en/topics/sub-issues/ai-risks-and-incidents/oecd-ai-incidents-monitor.html"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.oecd.org/en/publications/towards-a-common-reporting-framework-for-ai-incidents_f326d4ac-en.html"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.oecd.org/en/about/news/press-releases/2025/02/oecd-launches-global-framework-to-monitor-application-of-g7-hiroshima-ai-code-of-conduct.html"
+    }
+  ]
 }

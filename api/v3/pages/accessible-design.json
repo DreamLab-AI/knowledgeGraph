@@ -43,10 +43,6 @@
       {
         "id": "urn:ngm:class:user-research",
         "label": "User Research with Disabled Participants"
-      },
-      {
-        "id": "urn:ngm:class:user-research",
-        "label": "User Research with Disabled Participants"
       }
     ],
     "enables": [
@@ -197,6 +193,10 @@
     ],
     "enables": [
       {
+        "id": "urn:ngm:class:accessibility-standard",
+        "label": "Accessibility Standard"
+      },
+      {
         "id": "urn:ngm:class:assistive-technology",
         "label": "Assistive Technology"
       },
@@ -207,10 +207,6 @@
       {
         "id": "urn:ngm:class:inclusive-xr-experience",
         "label": "Inclusive Xr Experience"
-      },
-      {
-        "id": "urn:ngm:class:xr-accessibility-standards",
-        "label": "XR Accessibility Standards"
       },
       {
         "id": "urn:ngm:class:inclusive-xr-design",
@@ -283,12 +279,12 @@
         "label": "Spatial Computing"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
-      },
-      {
         "id": "urn:ngm:class:algorithmic-bias",
         "label": "Algorithmic Bias"
+      },
+      {
+        "id": "urn:ngm:class:fairness",
+        "label": "Fairness"
       },
       {
         "id": "urn:ngm:class:3-d-reconstruction",
@@ -427,8 +423,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:accessibility-standards",
-        "label": "Accessibility Standards"
+        "id": "urn:ngm:class:accessibility-standard",
+        "label": "Accessibility Standard"
       },
       {
         "id": "urn:ngm:class:ergonomics",

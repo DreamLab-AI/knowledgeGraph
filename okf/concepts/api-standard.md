@@ -13,15 +13,13 @@ hasPart:
   - urn:ngm:class:data-format-standard
   - urn:ngm:class:communication-protocol
   - urn:ngm:class:api-versioning
-  - urn:ngm:class:data-format-standard
   - urn:ngm:class:authentication-schema
 requires:
   - urn:ngm:class:technical-documentation
   - urn:ngm:class:schema-definition
-  - urn:ngm:class:technical-documentation
 enables:
-  - urn:ngm:class:system-interoperability
-  - urn:ngm:class:microservices-architecture
+  - urn:ngm:class:interoperability
+  - urn:ngm:class:microservices
   - urn:ngm:class:component-integration
 dependsOn:
   - urn:ngm:class:transport-layer
@@ -32,12 +30,12 @@ implements:
 contrastsWith:
   - urn:ngm:class:proprietary-interface
 bridgesTo:
-  - urn:ngm:class:ai-agent-system
+  - urn:ngm:class:ai-agent
   - urn:ngm:class:smart-contract
   - urn:ngm:class:spatial-computing-runtime
 uses:
   - urn:ngm:class:json
-  - urn:ngm:class:http-protocol
+  - urn:ngm:class:http
 supports:
   - urn:ngm:class:api-gateway
   - urn:ngm:class:developer-portal

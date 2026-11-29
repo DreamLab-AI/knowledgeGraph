@@ -4,7 +4,7 @@ type: Class
 title: Decision Tree
 resource: urn:ngm:class:decision-tree
 domain: machine-learning
-description: A decision tree is a supervised learning model that predicts an outcome by recursively partitioning the feature space into regions, represented as a tree of decision nodes and leaf nodes. Each internal node tests a feature against a threshold and routes an instance down a branch, while leaves assign a class label or numeric value. Decision trees are valued for their interpretability and form the b
+description: A decision tree is a supervised learning model that predicts a class label or numeric value by recursively partitioning the input space with a sequence of simple feature tests, arranged as a tree of internal nodes and leaves. Each prediction follows one readable root-to-leaf path. Single trees are valued as transparent models, and as the base learners of random forests and gradient-boosted ensembl
 maturity: established
 quality: 0
 is-a:
@@ -71,7 +71,7 @@ supports:
   - urn:ngm:class:explainability
   - urn:ngm:class:explainable-ai
   - urn:ngm:class:regulatory-compliance
-  - urn:ngm:class:ai-fairness
+  - urn:ngm:class:fairness
   - urn:ngm:class:decision-transparency
   - urn:ngm:class:ai-governance
   - urn:ngm:class:responsible-ai
@@ -90,7 +90,7 @@ relatedTo:
   - urn:ngm:class:bias-variance-tradeoff
   - urn:ngm:class:overfitting
   - urn:ngm:class:shap
-  - urn:ngm:class:ai-fairness
+  - urn:ngm:class:fairness
   - urn:ngm:class:ieee-p2976-xai
   - urn:ngm:class:iso-iec-42001
   - urn:ngm:class:post-hoc-explanation
@@ -103,9 +103,9 @@ relatedTo:
   - urn:ngm:class:algorithmic-bias
   - urn:ngm:class:knowledge-graph
   - urn:ngm:class:data-science
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Decision Tree
 
-A decision tree is a supervised learning model that predicts an outcome by recursively partitioning the feature space into regions, represented as a tree of decision nodes and leaf nodes. Each internal node tests a feature against a threshold and routes an instance down a branch, while leaves assign a class label or numeric value. Decision trees are valued for their interpretability and form the building blocks of ensemble methods such as random forests and gradient boosting.
+A decision tree is a supervised learning model that predicts a class label or numeric value by recursively partitioning the input space with a sequence of simple feature tests, arranged as a tree of internal nodes and leaves. Each prediction follows one readable root-to-leaf path. Single trees are valued as transparent models, and as the base learners of random forests and gradient-boosted ensembles, they remain a leading approach for tabular data.

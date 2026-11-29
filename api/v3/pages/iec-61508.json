@@ -46,10 +46,6 @@
       {
         "id": "urn:ngm:class:failure-mode-and-effects-analysis",
         "label": "Failure Mode and Effects Analysis"
-      },
-      {
-        "id": "urn:ngm:class:risk-assessment",
-        "label": "Hazard and Risk Assessment"
       }
     ],
     "requires": [
@@ -64,10 +60,6 @@
       {
         "id": "urn:ngm:class:traceability",
         "label": "Traceability"
-      },
-      {
-        "id": "urn:ngm:class:safety-assessment",
-        "label": "Independent Safety Assessment"
       }
     ],
     "enables": [
@@ -231,12 +223,12 @@
         "label": "Computer Vision"
       },
       {
-        "id": "urn:ngm:class:humanoid-robots",
-        "label": "Humanoid Robots"
+        "id": "urn:ngm:class:humanoid-robot",
+        "label": "Humanoid Robot"
       },
       {
-        "id": "urn:ngm:class:industrial-robots",
-        "label": "Industrial Robots"
+        "id": "urn:ngm:class:industrial-robot",
+        "label": "Industrial Robot"
       },
       {
         "id": "urn:ngm:class:machine-learning",
@@ -269,8 +261,8 @@
         "label": "Testing & Validation"
       },
       {
-        "id": "urn:ngm:class:actuators",
-        "label": "Actuators"
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
       },
       {
         "id": "urn:ngm:class:control-system",
@@ -345,8 +337,8 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:governance",
@@ -365,11 +357,11 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
-        "id": "urn:ngm:class:agents",
+        "id": "urn:ngm:class:agent",
         "label": "Intelligent Agents"
       },
       {
@@ -495,7 +487,7 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
@@ -529,6 +521,10 @@
     {
       "slug": "humanoid-robot",
       "label": "Humanoid Robot"
+    },
+    {
+      "slug": "manual-control",
+      "label": "Manual Control"
     },
     {
       "slug": "real-time",

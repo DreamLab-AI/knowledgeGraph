@@ -23,7 +23,7 @@ contrastsWith:
   - urn:ngm:class:monolithic-blockchain
   - urn:ngm:class:ethereum
 bridgesTo:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:peer-to-peer-network
 uses:
   - urn:ngm:class:erasure-coding

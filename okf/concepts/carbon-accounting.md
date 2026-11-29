@@ -17,7 +17,7 @@ requires:
   - urn:ngm:class:data-collection
   - urn:ngm:class:emission-factors
   - urn:ngm:class:verification-process
-  - urn:ngm:class:greenhouse-gas-protocol
+  - urn:ngm:class:ghg-protocol
   - urn:ngm:class:materiality-assessment
 enables:
   - urn:ngm:class:emissions-reporting

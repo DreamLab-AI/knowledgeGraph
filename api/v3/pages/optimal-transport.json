@@ -75,10 +75,6 @@
       {
         "id": "urn:ngm:class:normalising-flow",
         "label": "Normalizing Flow"
-      },
-      {
-        "id": "urn:ngm:class:normalising-flow",
-        "label": "Normalizing Flow"
       }
     ],
     "standardizedBy": [],
@@ -249,8 +245,8 @@
         "label": "Conformal Prediction"
       },
       {
-        "id": "urn:ngm:class:diffusion-models",
-        "label": "Diffusion Models"
+        "id": "urn:ngm:class:diffusion-model",
+        "label": "Diffusion Model"
       },
       {
         "id": "urn:ngm:class:financial-mathematics",
@@ -349,8 +345,12 @@
   "wikilinks": [],
   "backlinks": [
     {
-      "slug": "generative-adversarial-networks",
-      "label": "Generative Adversarial Networks"
+      "slug": "distribution-shift",
+      "label": "Distribution Shift"
+    },
+    {
+      "slug": "generative-adversarial-network",
+      "label": "Generative Adversarial Network"
     }
   ],
   "reviewBinding": {

@@ -12,7 +12,7 @@ is-a:
 requires:
   - urn:ngm:class:polkadot
 enables:
-  - urn:ngm:class:cross-chain-interoperability
+  - urn:ngm:class:blockchain-interoperability
 dependsOn:
   - urn:ngm:class:consensus-mechanism
 implements:

@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Metadata Management encompasses the discipline, tooling, standards, and governance processes required to systematically capture, store, classify, version, discover, and operationalise descriptive, structural, and administrative information about data assets, pipelines, models, and services ac...",
+  "definition": "Metadata Management is the data management discipline of planning, implementing and controlling how metadata (data describing the content, structure, origin, meaning and use of other data) is created, stored, integrated and accessed, so that data can be found, understood, governed and trusted. It is typically organised around technical, business and operational metadata, and is realised through catalogues, registries, glossaries and lineage records.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:data-management",
@@ -212,16 +212,8 @@
         "label": "DataHub"
       },
       {
-        "id": "urn:ngm:class:openmetadata",
-        "label": "OpenMetadata"
-      },
-      {
         "id": "urn:ngm:class:unity-catalog",
         "label": "Unity Catalog"
-      },
-      {
-        "id": "urn:ngm:class:data-catalogue",
-        "label": "AWS Glue Data Catalog"
       },
       {
         "id": "urn:ngm:class:microsoft-purview",
@@ -250,6 +242,10 @@
       {
         "id": "urn:ngm:class:enterprise-architecture",
         "label": "Enterprise Architecture"
+      },
+      {
+        "id": "urn:ngm:class:geospatial-metadata",
+        "label": "Geospatial Metadata"
       }
     ],
     "uses": [
@@ -280,6 +276,22 @@
       {
         "id": "urn:ngm:class:w3-c-prov",
         "label": "W3C PROV"
+      },
+      {
+        "id": "urn:ngm:class:metadata-registry",
+        "label": "Metadata Registry"
+      },
+      {
+        "id": "urn:ngm:class:metadata-repository",
+        "label": "Metadata Repository"
+      },
+      {
+        "id": "urn:ngm:class:data-catalogue",
+        "label": "Data Catalogue"
+      },
+      {
+        "id": "urn:ngm:class:data-dictionary",
+        "label": "Data Dictionary"
       }
     ],
     "supports": [
@@ -310,6 +322,14 @@
       {
         "id": "urn:ngm:class:regulatory-compliance",
         "label": "Regulatory Compliance"
+      },
+      {
+        "id": "urn:ngm:class:data-quality-management",
+        "label": "Data Quality Management"
+      },
+      {
+        "id": "urn:ngm:class:fair-data-principles",
+        "label": "FAIR Data Principles"
       }
     ],
     "standardizedBy": [
@@ -371,6 +391,10 @@
       {
         "id": "urn:ngm:class:active-metadata",
         "label": "Active Metadata"
+      },
+      {
+        "id": "urn:ngm:class:master-data-management",
+        "label": "Master Data Management"
       }
     ]
   },
@@ -463,8 +487,8 @@
         "label": "Data Storage"
       },
       {
-        "id": "urn:ngm:class:database-system",
-        "label": "Database System"
+        "id": "urn:ngm:class:database",
+        "label": "Database"
       },
       {
         "id": "urn:ngm:class:etl-pipeline",
@@ -493,16 +517,16 @@
         "label": "Data Governance"
       },
       {
+        "id": "urn:ngm:class:data-catalogue",
+        "label": "Data Catalogue"
+      },
+      {
         "id": "urn:ngm:class:data-classification",
         "label": "Data Classification"
       },
       {
-        "id": "urn:ngm:class:data-ownership",
-        "label": "Data Ownership"
-      },
-      {
-        "id": "urn:ngm:class:metadata",
-        "label": "Metadata"
+        "id": "urn:ngm:class:data-lineage",
+        "label": "Data Lineage"
       }
     ],
     "enables": [
@@ -527,16 +551,16 @@
         "label": "Master Data Management"
       },
       {
+        "id": "urn:ngm:class:compliance-monitoring",
+        "label": "Compliance Monitoring"
+      },
+      {
         "id": "urn:ngm:class:data-interoperability",
         "label": "Data Interoperability"
       },
       {
-        "id": "urn:ngm:class:decision-support",
-        "label": "Decision Support System"
-      },
-      {
-        "id": "urn:ngm:class:organisational-learning",
-        "label": "Organisational Learning"
+        "id": "urn:ngm:class:gdpr-compliance",
+        "label": "GDPR Compliance"
       }
     ],
     "dependsOn": [
@@ -685,6 +709,14 @@
         "label": "Statistical Process Control"
       },
       {
+        "id": "urn:ngm:class:data-mesh",
+        "label": "Data Mesh"
+      },
+      {
+        "id": "urn:ngm:class:data-pipeline",
+        "label": "Data Pipeline"
+      },
+      {
         "id": "urn:ngm:class:knowledge-graph",
         "label": "Knowledge Graph"
       },
@@ -699,14 +731,6 @@
       {
         "id": "urn:ngm:class:semantic-search",
         "label": "Semantic Search"
-      },
-      {
-        "id": "urn:ngm:class:taxonomy",
-        "label": "Taxonomy"
-      },
-      {
-        "id": "urn:ngm:class:faceted-classification",
-        "label": "Faceted Classification"
       }
     ],
     "supports": [
@@ -727,20 +751,20 @@
         "label": "Decision Support Systems"
       },
       {
+        "id": "urn:ngm:class:data-sovereignty",
+        "label": "Data Sovereignty"
+      },
+      {
+        "id": "urn:ngm:class:trustworthy-ai",
+        "label": "Trustworthy AI"
+      },
+      {
         "id": "urn:ngm:class:compliance",
         "label": "Compliance"
       },
       {
         "id": "urn:ngm:class:risk-management",
         "label": "Risk Management"
-      },
-      {
-        "id": "urn:ngm:class:fault-tolerance",
-        "label": "Fault Tolerance"
-      },
-      {
-        "id": "urn:ngm:class:high-availability",
-        "label": "High Availability"
       }
     ],
     "standardizedBy": [
@@ -769,8 +793,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       },
       {
         "id": "urn:ngm:class:cloud-native-computing-foundation",
@@ -976,16 +1000,8 @@
       "label": "OWL"
     },
     {
-      "slug": "owl",
-      "label": "OWL"
-    },
-    {
       "slug": "quality-scorecard",
       "label": "Quality Scorecard"
-    },
-    {
-      "slug": "rdf",
-      "label": "RDF"
     },
     {
       "slug": "rdf",
@@ -1044,10 +1060,6 @@
       "label": "Data Governance"
     },
     {
-      "slug": "data-governance",
-      "label": "Data Governance"
-    },
-    {
       "slug": "data-lake",
       "label": "Data Lake"
     },
@@ -1088,14 +1100,6 @@
       "label": "Machine Learning"
     },
     {
-      "slug": "machine-learning",
-      "label": "Machine Learning"
-    },
-    {
-      "slug": "metadata-management",
-      "label": "Metadata Management"
-    },
-    {
       "slug": "platform-layer",
       "label": "PlatformLayer"
     },
@@ -1110,8 +1114,8 @@
   ],
   "backlinks": [
     {
-      "slug": "access-control-system",
-      "label": "Access Control System"
+      "slug": "access-control",
+      "label": "Access Control"
     },
     {
       "slug": "archival-standards",
@@ -1126,8 +1130,8 @@
       "label": "Conversion Pipeline"
     },
     {
-      "slug": "data-fabric-architecture",
-      "label": "Data Fabric Architecture"
+      "slug": "data-fabric",
+      "label": "Data Fabric"
     },
     {
       "slug": "data-virtualization",
@@ -1150,16 +1154,16 @@
       "label": "Graph Database"
     },
     {
-      "slug": "graph-database",
-      "label": "Graph Database"
-    },
-    {
-      "slug": "identity-management-system",
-      "label": "Identity Management System"
+      "slug": "identity-management",
+      "label": "Identity Management"
     },
     {
       "slug": "meeting-recording",
       "label": "Meeting Recording"
+    },
+    {
+      "slug": "shadow-it",
+      "label": "Shadow IT"
     },
     {
       "slug": "traceability-mechanism",
@@ -1170,5 +1174,162 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "dama-dmbok-framework",
+      "rel": "reference",
+      "resource": "https://www.damadmbok.org/dmbok-framework"
+    },
+    {
+      "id": "dmbok-metadata-definition",
+      "rel": "reference",
+      "resource": "https://training.dataversity.net/courses/dmbk7-metadata-management"
+    },
+    {
+      "id": "texas-data-mgmt-guide",
+      "rel": "reference",
+      "resource": "https://dir.texas.gov/sites/default/files/2023-06/Texas%20Data%20Management%20Framework%20Fast%20Start%20Learning%20Guide_2.pdf"
+    },
+    {
+      "id": "iso-11179-1-2023",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/78914.html"
+    },
+    {
+      "id": "iso-11179-3-2023",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/78915.html"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://www.iec.ch/dyn/www/f?p=103:22:::::FSP_ORG_ID:3406"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://www.dublincore.org/specifications/dublin-core/dcmi-terms/"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/prov-o/"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/vocab-dcat-3/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/sdata201618"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/76120.html"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://github.com/OpenLineage/OpenLineage/releases"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://github.com/apache/atlas/blob/master/docs/src/documents/Downloads/Downloads.md"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://github.com/datahub-project/datahub/releases"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://pypi.org/project/mcp-server-datahub/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://open-metadata.org/product-updates"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://answers.databricks.com/unity-catalog-open-source"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://unitycatalog.io/blogs/unity-catalog-0-7-native-iceberg/"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://polaris.apache.org/blog/2026/02/19/apache-polaris-graduates-to-top-level-project/"
+    },
+    {
+      "id": "18",
+      "rel": "standard",
+      "resource": "https://iceberg.apache.org/rest-catalog-spec/"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.gartner.com/en/documents/7195830"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.informatica.com/about-us/news/news-releases/2025/11/20251121-informatica-named-a-leader-in-the-2025-gartner-magic-quadrant-for-metadata-management-solutions-report.html"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.gartner.com/en/documents/8665061"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://learn.microsoft.com/en-us/purview/data-governance-overview"
+    },
+    {
+      "id": "23",
+      "rel": "standard",
+      "resource": "https://bitol.io/odcs/"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://docs.confluent.io/platform/current/schema-registry/index.html"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://datahub.com/blog/datahub-cloud-v0-3-12/"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://martinfowler.com/articles/data-mesh-principles.html"
+    },
+    {
+      "id": "27",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2023/1542/oj/eng"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://www.europarl.europa.eu/legislative-train/spotlight-Simplification%202024-2029/file-digital-omnibus-on-ai"
+    }
+  ]
 }

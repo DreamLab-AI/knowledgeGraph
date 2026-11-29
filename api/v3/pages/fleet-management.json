@@ -126,8 +126,8 @@
         "label": "Logistics Optimization"
       },
       {
-        "id": "urn:ngm:class:logistics-management",
-        "label": "Logistics Management"
+        "id": "urn:ngm:class:logistics",
+        "label": "Logistics"
       }
     ]
   },
@@ -213,16 +213,16 @@
         "label": "Regulatory Compliance"
       },
       {
+        "id": "urn:ngm:class:aml-kyc-compliance",
+        "label": "AML KYC Compliance"
+      },
+      {
         "id": "urn:ngm:class:financial-infrastructure",
         "label": "Financial Infrastructure"
       },
       {
         "id": "urn:ngm:class:financial-regulation",
         "label": "Financial Regulation"
-      },
-      {
-        "id": "urn:ngm:class:kyc-aml",
-        "label": "KYC/AML"
       },
       {
         "id": "urn:ngm:class:smart-contract",
@@ -309,12 +309,12 @@
         "label": "Blockchain"
       },
       {
-        "id": "urn:ngm:class:decentralized-finance-de-fi",
-        "label": "Decentralized Finance (DeFi)"
+        "id": "urn:ngm:class:decentralised-finance",
+        "label": "Decentralised Finance"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       },
       {
         "id": "urn:ngm:class:central-bank-digital-currency",
@@ -325,8 +325,8 @@
         "label": "Cryptocurrency"
       },
       {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       },
       {
         "id": "urn:ngm:class:tokenization",
@@ -347,8 +347,8 @@
         "label": "Risk Management"
       },
       {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       },
       {
         "id": "urn:ngm:class:tokenization",
@@ -363,8 +363,8 @@
         "label": "Cryptography"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       },
       {
         "id": "urn:ngm:class:computer-vision",
@@ -373,8 +373,8 @@
     ],
     "supports": [
       {
-        "id": "urn:ngm:class:decentralized-finance-de-fi",
-        "label": "Decentralized Finance (DeFi)"
+        "id": "urn:ngm:class:decentralised-finance",
+        "label": "Decentralised Finance"
       },
       {
         "id": "urn:ngm:class:institutional-investment",
@@ -427,8 +427,8 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:decentralized-finance-de-fi",
-        "label": "Decentralized Finance (DeFi)"
+        "id": "urn:ngm:class:decentralised-finance",
+        "label": "Decentralised Finance"
       },
       {
         "id": "urn:ngm:class:exchange-traded-fund",

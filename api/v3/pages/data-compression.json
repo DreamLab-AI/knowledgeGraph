@@ -115,7 +115,7 @@
         "label": "TinyML"
       },
       {
-        "id": "urn:ngm:class:ai-inference",
+        "id": "urn:ngm:class:inference",
         "label": "Efficient Inference"
       }
     ],
@@ -244,10 +244,6 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
       },
@@ -299,6 +295,10 @@
     {
       "slug": "lossy-compression",
       "label": "Lossy Compression"
+    },
+    {
+      "slug": "residual-vector-quantisation",
+      "label": "Residual Vector Quantisation"
     }
   ],
   "reviewBinding": {

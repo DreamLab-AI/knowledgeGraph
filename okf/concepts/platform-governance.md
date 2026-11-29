@@ -16,7 +16,7 @@ hasPart:
   - urn:ngm:class:treasury-management
 requires:
   - urn:ngm:class:token-weighted-voting
-  - urn:ngm:class:quorum-mechanism
+  - urn:ngm:class:quorum
   - urn:ngm:class:stakeholder-participation
 enables:
   - urn:ngm:class:decentralised-decision-making

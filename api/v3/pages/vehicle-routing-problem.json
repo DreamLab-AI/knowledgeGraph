@@ -97,10 +97,6 @@
         "label": "Last-Mile Delivery"
       },
       {
-        "id": "urn:ngm:class:logistics-optimisation",
-        "label": "Route Optimisation"
-      },
-      {
         "id": "urn:ngm:class:supply-chain-visibility",
         "label": "Supply Chain Visibility"
       },
@@ -111,6 +107,10 @@
       {
         "id": "urn:ngm:class:warehouse-management-system",
         "label": "Warehouse Management System"
+      },
+      {
+        "id": "urn:ngm:class:warehouse-slotting",
+        "label": "Warehouse Slotting"
       }
     ],
     "requires": [
@@ -127,7 +127,7 @@
         "label": "Graph Theory"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
@@ -207,8 +207,8 @@
         "label": "Machine Learning"
       },
       {
-        "id": "urn:ngm:class:stochastic-optimization",
-        "label": "Stochastic Optimization"
+        "id": "urn:ngm:class:stochastic-optimisation",
+        "label": "Stochastic Optimisation"
       }
     ],
     "implements": [
@@ -241,7 +241,7 @@
         "label": "Temporal Fusion Transformer"
       },
       {
-        "id": "urn:ngm:class:transformer",
+        "id": "urn:ngm:class:transformer-architecture",
         "label": "Transformer Networks"
       }
     ],

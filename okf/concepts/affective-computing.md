@@ -3,8 +3,8 @@ okf_version: "0.2"
 type: Class
 title: Affective Computing
 resource: urn:ngm:class:affective-computing
-domain: ai
-description: "Affective computing is a branch of artificial intelligence and human-computer interaction concerned with systems that can recognise, interpret, process, and simulate human emotions and affective states. It draws on psychology, cognitive science, and machine learning to endow machines with emotional intelligence, enabling them to adapt their behaviour in response to detected user affect. The field "
+domain: artificial-intelligence
+description: "Affective computing is the field of computing concerned with systems that detect, interpret, model and simulate human emotion and related affective states. It combines psychology, cognitive science, signal processing and machine learning to sense affect from faces, voices, text and body signals, and to adapt a system's behaviour in response. Rosalind Picard named it in 1995 and set out its agenda "
 maturity: emerging
 quality: 0.91
 is-a:
@@ -13,7 +13,7 @@ is-a:
   - urn:ngm:class:cognitive-science
 hasPart:
   - urn:ngm:class:emotion-recognition
-  - urn:ngm:class:multimodal-ai-architecture
+  - urn:ngm:class:multimodal-ai-architecture-ai
   - urn:ngm:class:cognitive-feedback-interface
   - urn:ngm:class:emotional-analytics-engine
   - urn:ngm:class:physiological-signal-processing
@@ -22,7 +22,6 @@ requires:
   - urn:ngm:class:emotion-recognition
   - urn:ngm:class:annotated-dataset
   - urn:ngm:class:multimodal-fusion
-  - urn:ngm:class:annotated-dataset
   - urn:ngm:class:data-labelling
   - urn:ngm:class:transfer-learning
 enables:
@@ -65,7 +64,7 @@ uses:
   - urn:ngm:class:computer-vision
   - urn:ngm:class:deep-learning
   - urn:ngm:class:natural-language-processing
-  - urn:ngm:class:speech-recognition
+  - urn:ngm:class:automatic-speech-recognition
   - urn:ngm:class:physiological-signal-processing
   - urn:ngm:class:convolutional-neural-network
   - urn:ngm:class:transformer-architecture
@@ -86,13 +85,10 @@ standardizedBy:
   - urn:ngm:class:gdpr
 relatedTo:
   - urn:ngm:class:emotional-intelligence
-  - urn:ngm:class:cognitive-science
   - urn:ngm:class:user-experience-design
   - urn:ngm:class:wearable-computing
   - urn:ngm:class:biometric-sensing
   - urn:ngm:class:explainable-ai
-  - urn:ngm:class:multimodal-ai-architecture-ai
-  - urn:ngm:class:multimodal-ai-architecture-ai
   - urn:ngm:class:large-language-model
   - urn:ngm:class:reinforcement-learning-from-human-feedback
   - urn:ngm:class:privacy-preserving-machine-learning
@@ -105,9 +101,9 @@ relatedTo:
   - urn:ngm:class:facial-action-coding-system
   - urn:ngm:class:appraisal-theory
   - urn:ngm:class:dimensional-model-of-affect
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Affective Computing
 
-Affective computing is a branch of artificial intelligence and human-computer interaction concerned with systems that can recognise, interpret, process, and simulate human emotions and affective states. It draws on psychology, cognitive science, and machine learning to endow machines with emotional intelligence, enabling them to adapt their behaviour in response to detected user affect. The field encompasses technologies for emotion detection from facial expressions, speech, physiological signals, and body language, as well as methods for generating emotionally congruent responses. Foundational work by Rosalind Picard at MIT established that recognising and appropriately responding to affect is essential for natural, effective human-machine communication.
+Affective computing is the field of computing concerned with systems that detect, interpret, model and simulate human emotion and related affective states. It combines psychology, cognitive science, signal processing and machine learning to sense affect from faces, voices, text and body signals, and to adapt a system's behaviour in response. Rosalind Picard named it in 1995 and set out its agenda in her 1997 book.

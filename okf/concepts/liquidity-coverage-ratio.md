@@ -25,7 +25,7 @@ supports:
   - urn:ngm:class:financial-stability
 standardizedBy:
   - urn:ngm:class:basel-iii
-  - urn:ngm:class:basel-committee
+  - urn:ngm:class:basel-committee-on-banking-supervision
 partOf:
   - urn:ngm:class:basel-iii
 relatedTo:

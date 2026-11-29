@@ -36,10 +36,9 @@ uses:
   - urn:ngm:class:gpu-compute
   - urn:ngm:class:thread-protocol
   - urn:ngm:class:multi-core-processor
-  - urn:ngm:class:thread-protocol
 standardizedBy:
   - urn:ngm:class:openmp
-  - urn:ngm:class:mpi
+  - urn:ngm:class:message-passing-interface
   - urn:ngm:class:cuda
 partOf:
   - urn:ngm:class:high-performance-computing

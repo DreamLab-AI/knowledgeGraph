@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Raft is a distributed consensus algorithm designed explicitly for understandability, introduced by Diego Ongaro and John Ousterhout at USENIX ATC 2014 as a more comprehensible alternative to the Paxos family of protocols. Raft decomposes the consensus problem into three relatively independent sub-problems: leader election, log replication, and safety. A Raft cluster maintains a replicated log of commands through a strong leader that serialises all writes; followers replicate the leader's log entries and redirect client requests. Leader election uses randomised timeouts to avoid split votes. Raft has become the dominant consensus algorithm in modern distributed systems infrastructure, underpinning etcd, CockroachDB, TiKV, Consul, and many other widely deployed systems.",
+  "definition": "Raft is a [[Consensus Algorithm]] for managing a replicated log across a cluster of servers, designed by Diego Ongaro and John Ousterhout at Stanford and presented in 2014 as a more understandable alternative to [[Paxos]]. It elects a single strong leader by majority vote, has that leader order all writes, and commits an entry once a majority of servers have stored it. It tolerates crash failures but not Byzantine ones, and underpins systems such as etcd, CockroachDB, TiKV and Consul.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:consensus-algorithm",
@@ -35,16 +35,24 @@
       {
         "id": "urn:ngm:class:persistent-storage",
         "label": "Persistent Storage"
+      },
+      {
+        "id": "urn:ngm:class:consensus-algorithm",
+        "label": "Consensus Algorithm"
+      },
+      {
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       }
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:distributed-system-architecture",
-        "label": "Distributed System Architecture"
+        "id": "urn:ngm:class:distributed-architecture",
+        "label": "Distributed Architecture"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       },
       {
         "id": "urn:ngm:class:fault-tolerance-system",
@@ -57,6 +65,14 @@
       {
         "id": "urn:ngm:class:linearizability",
         "label": "Linearizability"
+      },
+      {
+        "id": "urn:ngm:class:state-machine-replication",
+        "label": "State Machine Replication"
+      },
+      {
+        "id": "urn:ngm:class:fault-tolerance",
+        "label": "Fault Tolerance"
       }
     ],
     "dependsOn": [],
@@ -76,8 +92,8 @@
     ],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:byzantine-fault-tolerant-system",
-        "label": "Byzantine Fault Tolerant System"
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
       },
       {
         "id": "urn:ngm:class:paxos",
@@ -130,10 +146,6 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:raft-consensus",
-        "label": "RAFT Consensus"
-      },
-      {
         "id": "urn:ngm:class:consensus-protocol",
         "label": "Consensus Protocol"
       },
@@ -144,6 +156,14 @@
       {
         "id": "urn:ngm:class:state-machine-replication",
         "label": "Replicated State Machine"
+      },
+      {
+        "id": "urn:ngm:class:bc-protocol-and-consensus",
+        "label": "Protocol and Consensus"
+      },
+      {
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       }
     ]
   },
@@ -166,8 +186,8 @@
         "label": "Delegated Proof of Stake"
       },
       {
-        "id": "urn:ngm:class:practical-byzantine-fault-tolerance",
-        "label": "Practical Byzantine Fault Tolerance"
+        "id": "urn:ngm:class:pbft",
+        "label": "PBFT"
       },
       {
         "id": "urn:ngm:class:proof-of-stake",
@@ -218,6 +238,14 @@
       {
         "id": "urn:ngm:class:distributed-consensus",
         "label": "Distributed Consensus"
+      },
+      {
+        "id": "urn:ngm:class:immutability",
+        "label": "Immutability"
+      },
+      {
+        "id": "urn:ngm:class:network-node",
+        "label": "Network Node"
       }
     ],
     "enables": [
@@ -226,12 +254,8 @@
         "label": "Blockchain Transaction"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger",
-        "label": "Distributed Ledger"
-      },
-      {
-        "id": "urn:ngm:class:transaction-finality",
-        "label": "Transaction Finality"
+        "id": "urn:ngm:class:finality",
+        "label": "Finality"
       },
       {
         "id": "urn:ngm:class:trustless-coordination",
@@ -242,16 +266,20 @@
         "label": "Immutability"
       },
       {
+        "id": "urn:ngm:class:blockchain-provenance",
+        "label": "Blockchain Provenance"
+      },
+      {
         "id": "urn:ngm:class:cryptocurrency",
         "label": "Cryptocurrency"
       },
       {
-        "id": "urn:ngm:class:decentralised-finance",
-        "label": "Decentralised Finance"
+        "id": "urn:ngm:class:decentralised-autonomous-organisation",
+        "label": "Decentralised Autonomous Organisation"
       },
       {
-        "id": "urn:ngm:class:digital-asset",
-        "label": "Digital Asset"
+        "id": "urn:ngm:class:decentralised-finance",
+        "label": "Decentralised Finance"
       }
     ],
     "dependsOn": [
@@ -282,6 +310,10 @@
       {
         "id": "urn:ngm:class:two-phase-commit",
         "label": "Two-Phase Commit"
+      },
+      {
+        "id": "urn:ngm:class:traditional-financial-system",
+        "label": "Traditional Financial System"
       }
     ],
     "bridgesTo": [
@@ -294,16 +326,54 @@
         "label": "Multi-Agent System"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:ai-energy-optimisation",
         "label": "AI Energy Optimisation"
       },
       {
+        "id": "urn:ngm:class:digital-identity",
+        "label": "Digital Identity"
+      },
+      {
+        "id": "urn:ngm:class:federated-learning",
+        "label": "Federated Learning"
+      },
+      {
+        "id": "urn:ngm:class:supply-chain-management",
+        "label": "Supply Chain Management"
+      },
+      {
         "id": "urn:ngm:class:telecollaboration",
         "label": "Telecollaboration"
+      }
+    ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
+      },
+      {
+        "id": "urn:ngm:class:cryptographic-hash",
+        "label": "Cryptographic Hash"
+      },
+      {
+        "id": "urn:ngm:class:digital-signature",
+        "label": "Digital Signature"
+      },
+      {
+        "id": "urn:ngm:class:merkle-tree",
+        "label": "Merkle Tree"
+      },
+      {
+        "id": "urn:ngm:class:peer-to-peer-network",
+        "label": "Peer-to-Peer Network"
+      },
+      {
+        "id": "urn:ngm:class:public-key-cryptography",
+        "label": "Public Key Cryptography"
       }
     ],
     "supports": [
@@ -318,6 +388,12 @@
       {
         "id": "urn:ngm:class:smart-contract",
         "label": "Smart Contract"
+      }
+    ],
+    "standardizedBy": [
+      {
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
       }
     ],
     "relatedTo": [
@@ -344,18 +420,50 @@
       {
         "id": "urn:ngm:class:blockchain-scalability",
         "label": "Blockchain Scalability"
+      },
+      {
+        "id": "urn:ngm:class:bitcoin",
+        "label": "Bitcoin"
+      },
+      {
+        "id": "urn:ngm:class:blockchain-interoperability",
+        "label": "Blockchain Interoperability"
       }
     ]
   },
   "wikilinks": [],
   "backlinks": [
     {
+      "slug": "availability",
+      "label": "Availability"
+    },
+    {
+      "slug": "blockchain-as-a-service",
+      "label": "Blockchain As A Service"
+    },
+    {
+      "slug": "crdt",
+      "label": "CRDT"
+    },
+    {
       "slug": "consensus-mechanism",
       "label": "Consensus Mechanism"
     },
     {
+      "slug": "consistency-protocols",
+      "label": "Consistency Protocols"
+    },
+    {
+      "slug": "consortium-blockchain",
+      "label": "Consortium Blockchain"
+    },
+    {
       "slug": "distributed-computing",
       "label": "Distributed Computing"
+    },
+    {
+      "slug": "distributed-decision-making",
+      "label": "Distributed Decision Making"
     },
     {
       "slug": "fault-tolerance",
@@ -366,13 +474,87 @@
       "label": "Private Blockchain"
     },
     {
+      "slug": "quorum-blockchain",
+      "label": "Quorum Blockchain"
+    },
+    {
+      "slug": "r3-corda",
+      "label": "R3 Corda"
+    },
+    {
       "slug": "state-machine",
       "label": "State Machine"
+    },
+    {
+      "slug": "storage-infrastructure",
+      "label": "Storage Infrastructure"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.usenix.org/conference/atc14/technical-sessions/presentation/ongaro"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://stanford.edu/~ouster/cgi-bin/papers/OngaroPhD.pdf"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://developer.hashicorp.com/consul/docs/v1.20.x/architecture/consensus"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://docs.cockroachlabs.com/docs/stable/architecture/replication-layer"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://github.com/ongardie/dissertation"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://docs.cockroachlabs.com/docs/stable/architecture/overview"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://hyperledger-fabric.readthedocs.io/en/latest/orderer/ordering_service.html"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://github.com/etcd-io/raft/tree/v3.6.0-beta.0"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://tikv.org/deep-dive/scalability/multi-raft/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://etcd.io/blog/2025/announcing-etcd-3.6/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://kubernetes.io/docs/tasks/administer-cluster/configure-upgrade-etcd/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://kubernetes.io/blog/2025/05/15/announcing-etcd-3.6/"
+    }
+  ]
 }

@@ -4,7 +4,7 @@ type: Class
 title: Adam Optimiser
 resource: urn:ngm:class:adam-optimiser
 domain: artificial-intelligence
-description: The Adam optimiser (Adaptive Moment Estimation) is a first-order gradient-based optimisation algorithm that computes per-parameter adaptive learning rates by maintaining exponentially decaying moving averages of past gradients (first moment) and past squared gradients (second moment), with bias correction applied in early iterations. It synthesises the momentum-tracking behaviour of gradient desce
+description: Adam (Adaptive Moment Estimation) is a first-order stochastic optimisation algorithm for training neural networks. It keeps exponentially decaying averages of each parameter's gradient and squared gradient, corrects their initialisation bias, and scales every update by the ratio of the two. Proposed by Diederik Kingma and Jimmy Ba in 2014, it and its decoupled-weight-decay variant AdamW became the
 maturity: mature
 quality: 0.91
 is-a:
@@ -15,7 +15,6 @@ hasPart:
   - urn:ngm:class:exponential-moving-average
   - urn:ngm:class:bias-correction
   - urn:ngm:class:gradient-clipping
-  - urn:ngm:class:adam-optimiser
   - urn:ngm:class:adafactor
   - urn:ngm:class:amsgrad
   - urn:ngm:class:lion-optimiser
@@ -73,16 +72,15 @@ relatedTo:
   - urn:ngm:class:transformer-architecture
   - urn:ngm:class:weight-decay
   - urn:ngm:class:large-language-model
-  - urn:ngm:class:adam-optimiser
   - urn:ngm:class:adafactor
   - urn:ngm:class:amsgrad
   - urn:ngm:class:vanishing-gradient-problem
   - urn:ngm:class:batch-normalisation
   - urn:ngm:class:machine-learning
   - urn:ngm:class:generalisation
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T23:30:00Z"}
 ---
 
 # Adam Optimiser
 
-The Adam optimiser (Adaptive Moment Estimation) is a first-order gradient-based optimisation algorithm that computes per-parameter adaptive learning rates by maintaining exponentially decaying moving averages of past gradients (first moment) and past squared gradients (second moment), with bias correction applied in early iterations. It synthesises the momentum-tracking behaviour of gradient descent with momentum and the per-parameter scaling of RMSProp, making it robust to sparse gradients, non-stationary objectives, and high-dimensional parameter spaces. Introduced by Kingma and Ba (2014), Adam has become the de-facto default optimiser for training transformer-based large language models, diffusion models, and deep neural networks across most domains. Key variants including AdamW, Adan, and AdaFactor extend it with decoupled weight decay, Nesterov momentum, and memory-efficient factorisation respectively.
+Adam (Adaptive Moment Estimation) is a first-order stochastic optimisation algorithm for training neural networks. It keeps exponentially decaying averages of each parameter's gradient and squared gradient, corrects their initialisation bias, and scales every update by the ratio of the two. Proposed by Diederik Kingma and Jimmy Ba in 2014, it and its decoupled-weight-decay variant AdamW became the default optimiser for transformers, diffusion models and most other deep networks.

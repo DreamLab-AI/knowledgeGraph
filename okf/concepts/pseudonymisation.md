@@ -17,7 +17,7 @@ enables:
   - urn:ngm:class:privacy-preserving-data-mining
 supports:
   - urn:ngm:class:ai-governance-and-ethics
-  - urn:ngm:class:ai-fairness
+  - urn:ngm:class:fairness
 relatedTo:
   - urn:ngm:class:differential-privacy
   - urn:ngm:class:k-anonymity-in-datasets

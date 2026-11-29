@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "The Transmission Control Protocol (TCP) is a connection-oriented transport-layer protocol that provides reliable, ordered, and error-checked delivery of a byte stream between applications over an IP network. It establishes connections via a three-way handshake, segments data, acknowledges receipt, retransmits lost segments, and applies flow and congestion control to share network capacity fairly. TCP is one of the core protocols of the Internet protocol suite, underlying most application protocols that demand reliability.",
+  "definition": "The Transmission Control Protocol (TCP) is a connection-oriented transport protocol of the Internet protocol suite that gives two applications a reliable, ordered, error-checked byte stream over the best-effort packet delivery of IP. Endpoints open a connection with a three-way handshake, number the bytes they send, acknowledge what they receive, retransmit what is lost, and throttle their sending rate to suit both the receiver and the network.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:network-transport",
@@ -51,20 +51,38 @@
         "label": "Client-Server Architecture"
       }
     ],
-    "dependsOn": [],
+    "dependsOn": [
+      {
+        "id": "urn:ngm:class:internet-protocol",
+        "label": "Internet Protocol"
+      }
+    ],
     "implements": [
       {
         "id": "urn:ngm:class:reliability",
         "label": "Reliability"
+      },
+      {
+        "id": "urn:ngm:class:reliable-data-transfer",
+        "label": "Reliable Data Transfer"
       }
     ],
     "contrastsWith": [
       {
         "id": "urn:ngm:class:udp",
         "label": "UDP"
+      },
+      {
+        "id": "urn:ngm:class:network-protocol",
+        "label": "Network Protocol"
       }
     ],
-    "bridgesTo": [],
+    "bridgesTo": [
+      {
+        "id": "urn:ngm:class:osi-model",
+        "label": "OSI Model"
+      }
+    ],
     "uses": [
       {
         "id": "urn:ngm:class:congestion-control",
@@ -73,19 +91,36 @@
       {
         "id": "urn:ngm:class:packet-switching",
         "label": "Packet Switching"
+      },
+      {
+        "id": "urn:ngm:class:flow-control",
+        "label": "Flow Control"
       }
     ],
     "supports": [
       {
         "id": "urn:ngm:class:transport-layer-security",
         "label": "Transport Layer Security"
+      },
+      {
+        "id": "urn:ngm:class:application-layer",
+        "label": "Application Layer"
       }
     ],
-    "standardizedBy": [],
+    "standardizedBy": [
+      {
+        "id": "urn:ngm:class:standards",
+        "label": "Standards"
+      }
+    ],
     "partOf": [
       {
         "id": "urn:ngm:class:osi-model",
         "label": "OSI Model"
+      },
+      {
+        "id": "urn:ngm:class:transport-layer",
+        "label": "Transport Layer"
       }
     ],
     "relatedTo": [
@@ -100,6 +135,14 @@
       {
         "id": "urn:ngm:class:network-layer",
         "label": "Network Layer"
+      },
+      {
+        "id": "urn:ngm:class:transport-layer",
+        "label": "Transport Layer"
+      },
+      {
+        "id": "urn:ngm:class:packet-switching",
+        "label": "Packet Switching"
       }
     ]
   },
@@ -242,10 +285,6 @@
       {
         "id": "urn:ngm:class:packet-switching",
         "label": "Packet Switching"
-      },
-      {
-        "id": "urn:ngm:class:internet-protocol",
-        "label": "Internet Protocol"
       }
     ],
     "implements": [
@@ -260,10 +299,6 @@
       {
         "id": "urn:ngm:class:stream-control-transmission-protocol",
         "label": "Stream Control Transmission Protocol"
-      },
-      {
-        "id": "urn:ngm:class:transmission-control-protocol",
-        "label": "Transmission Control Protocol"
       },
       {
         "id": "urn:ngm:class:user-datagram-protocol",
@@ -290,16 +325,12 @@
         "label": "Congestion Control"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:network-security",
         "label": "Network Security"
-      },
-      {
-        "id": "urn:ngm:class:transmission-control-protocol",
-        "label": "Transmission Control Protocol"
       },
       {
         "id": "urn:ngm:class:transport-layer-security",
@@ -316,6 +347,10 @@
       {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
+      },
+      {
+        "id": "urn:ngm:class:digital-twin",
+        "label": "Digital Twin"
       }
     ],
     "uses": [
@@ -334,6 +369,10 @@
       {
         "id": "urn:ngm:class:socket-api",
         "label": "Socket API"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -376,8 +415,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -416,10 +455,117 @@
     ]
   },
   "wikilinks": [],
-  "backlinks": [],
+  "backlinks": [
+    {
+      "slug": "transport-layer",
+      "label": "Transport Layer"
+    }
+  ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc9293.html"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc6298"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/info/rfc2018"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/subjects/tcp/"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/info/rfc7323/"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/info/rfc5681/"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/info/rfc3168"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://ieeexplore.ieee.org/document/1092259"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/info/rfc793/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.rfc-editor.org/rfc/rfc7414.html"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc9438.html"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://datatracker.ietf.org/doc/draft-ietf-ccwg-bbr/"
+    },
+    {
+      "id": "13",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc9743.pdf"
+    },
+    {
+      "id": "14",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/info/rfc6928"
+    },
+    {
+      "id": "15",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/info/rfc9006/"
+    },
+    {
+      "id": "16",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/info/rfc7413"
+    },
+    {
+      "id": "17",
+      "rel": "standard",
+      "resource": "https://datatracker.ietf.org/doc/rfc8684/"
+    },
+    {
+      "id": "18",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/info/rfc9000"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://w3techs.com/technologies/details/ce-http3"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://csr.plus/articles/http3-quic-adoption-2026"
+    }
+  ]
 }

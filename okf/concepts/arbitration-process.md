@@ -17,7 +17,6 @@ requires:
 enables:
   - urn:ngm:class:dispute-resolution
   - urn:ngm:class:smart-contract-enforcement
-  - urn:ngm:class:dispute-resolution
   - urn:ngm:class:confidential-proceedings
 bridgesTo:
   - urn:ngm:class:infra-legal-and-regulatory

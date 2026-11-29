@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Edge Computing is a distributed computing paradigm that relocates computation, storage, and intelligence from centralised hyperscale data centres towards the topological extremities of the network \u2014 into base stations, on-premises micro data centres, customer-premises gateways, vehicles, industri...",
+  "definition": "Edge computing is a form of distributed computing in which significant processing and data storage take place on nodes near the edge of the network, close to the devices, sensors and users that produce or consume the data, rather than only in centralised data centres. Nearness may be physical, topological or defined by latency, and the approach typically applies cloud-style management and orchestration to those nodes to cut latency, reduce backhaul bandwidth and keep data local.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:infra-computing-and-cloud",
@@ -86,6 +86,14 @@
       {
         "id": "urn:ngm:class:edge-application-server",
         "label": "Edge Application Server"
+      },
+      {
+        "id": "urn:ngm:class:fog-computing",
+        "label": "Fog Computing Layer"
+      },
+      {
+        "id": "urn:ngm:class:content-delivery-network",
+        "label": "Content Delivery Network"
       }
     ],
     "requires": [
@@ -116,6 +124,18 @@
       {
         "id": "urn:ngm:class:network-layer",
         "label": "Network Layer"
+      },
+      {
+        "id": "urn:ngm:class:bandwidth",
+        "label": "Bandwidth"
+      },
+      {
+        "id": "urn:ngm:class:real-time-processing",
+        "label": "Real-time Processing"
+      },
+      {
+        "id": "urn:ngm:class:latency-management-protocol",
+        "label": "Latency Management"
       }
     ],
     "enables": [
@@ -128,8 +148,8 @@
         "label": "Privacy-Preserving Computation"
       },
       {
-        "id": "urn:ngm:class:real-time-ai-inference",
-        "label": "Real-Time AI Inference"
+        "id": "urn:ngm:class:real-time-inference",
+        "label": "Real-Time Inference"
       },
       {
         "id": "urn:ngm:class:low-latency",
@@ -138,10 +158,6 @@
       {
         "id": "urn:ngm:class:resilience",
         "label": "Resilience"
-      },
-      {
-        "id": "urn:ngm:class:low-latency",
-        "label": "Reduced Latency"
       },
       {
         "id": "urn:ngm:class:bandwidth-efficiency",
@@ -154,6 +170,10 @@
       {
         "id": "urn:ngm:class:offline-operation",
         "label": "Offline Operation"
+      },
+      {
+        "id": "urn:ngm:class:immersive-experience",
+        "label": "Immersive XR Experience"
       }
     ],
     "dependsOn": [
@@ -180,6 +200,14 @@
       {
         "id": "urn:ngm:class:time-sensitive-networking",
         "label": "Time-Sensitive Networking"
+      },
+      {
+        "id": "urn:ngm:class:cloud-computing",
+        "label": "Cloud Computing"
+      },
+      {
+        "id": "urn:ngm:class:5-g-network",
+        "label": "5G Network"
       }
     ],
     "implements": [
@@ -200,10 +228,6 @@
         "label": "Network Slicing"
       },
       {
-        "id": "urn:ngm:class:multi-access-edge-computing",
-        "label": "Multi-access Edge Computing"
-      },
-      {
         "id": "urn:ngm:class:cloudlet-architecture",
         "label": "Cloudlet Architecture"
       },
@@ -212,8 +236,8 @@
         "label": "Edge Caching"
       },
       {
-        "id": "urn:ngm:class:edge-inference",
-        "label": "Edge AI Inference"
+        "id": "urn:ngm:class:mobile-edge-computing",
+        "label": "Mobile Edge Computing"
       }
     ],
     "contrastsWith": [
@@ -238,6 +262,18 @@
       {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
+      },
+      {
+        "id": "urn:ngm:class:spatial-computing",
+        "label": "Spatial Computing"
+      },
+      {
+        "id": "urn:ngm:class:distributed-collaboration",
+        "label": "Distributed Collaboration"
+      },
+      {
+        "id": "urn:ngm:class:artificial-intelligence",
+        "label": "Artificial Intelligence"
       }
     ],
     "uses": [
@@ -272,6 +308,18 @@
       {
         "id": "urn:ngm:class:v8-isolates",
         "label": "V8 Isolates"
+      },
+      {
+        "id": "urn:ngm:class:containerisation",
+        "label": "Containerisation"
+      },
+      {
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
+      },
+      {
+        "id": "urn:ngm:class:gpu-computing",
+        "label": "GPU Accelerated Computing"
       }
     ],
     "supports": [
@@ -314,6 +362,10 @@
       {
         "id": "urn:ngm:class:autonomous-vehicle",
         "label": "Autonomous Vehicles"
+      },
+      {
+        "id": "urn:ngm:class:internet-of-things",
+        "label": "Internet of Things"
       }
     ],
     "standardizedBy": [
@@ -342,15 +394,24 @@
         "label": "IEEE 1934 OpenFog"
       },
       {
-        "id": "urn:ngm:class:linux-foundation",
-        "label": "Linux Foundation Edge"
-      },
-      {
         "id": "urn:ngm:class:itu-t-y-3508",
         "label": "ITU-T Y.3508"
+      },
+      {
+        "id": "urn:ngm:class:openapi",
+        "label": "OpenAPI"
       }
     ],
-    "partOf": [],
+    "partOf": [
+      {
+        "id": "urn:ngm:class:distributed-architecture",
+        "label": "Distributed Architecture"
+      },
+      {
+        "id": "urn:ngm:class:infrastructure",
+        "label": "Infrastructure"
+      }
+    ],
     "relatedTo": [
       {
         "id": "urn:ngm:class:5-g",
@@ -359,10 +420,6 @@
       {
         "id": "urn:ngm:class:internet-of-things",
         "label": "Internet of Things"
-      },
-      {
-        "id": "urn:ngm:class:cloud-computing",
-        "label": "Cloud Computing"
       },
       {
         "id": "urn:ngm:class:digital-twin",
@@ -379,6 +436,18 @@
       {
         "id": "urn:ngm:class:6g",
         "label": "6G"
+      },
+      {
+        "id": "urn:ngm:class:sc-platform-and-environment",
+        "label": "Platform and Environment"
+      },
+      {
+        "id": "urn:ngm:class:distributed-architecture",
+        "label": "Distributed Architecture"
+      },
+      {
+        "id": "urn:ngm:class:network-slicing",
+        "label": "Network Slicing"
       }
     ]
   },
@@ -399,9 +468,9 @@
       "slug": "coordination-systems"
     },
     {
-      "id": "urn:ngm:class:distributed-systems",
-      "label": "Distributed Systems",
-      "slug": "distributed-systems"
+      "id": "urn:ngm:class:distributed-system",
+      "label": "Distributed System",
+      "slug": "distributed-system"
     },
     {
       "id": "urn:ngm:class:infrastructure",
@@ -432,11 +501,6 @@
       "id": "urn:ngm:class:artificial-intelligence",
       "label": "Artificial Intelligence",
       "slug": "artificial-intelligence"
-    },
-    {
-      "id": "urn:ngm:class:digital-infrastructure",
-      "label": "Digital Infrastructure",
-      "slug": "digital-infrastructure"
     }
   ],
   "inheritedRelations": {
@@ -462,8 +526,8 @@
         "label": "GPU Compute"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:quantum-computing",
@@ -510,8 +574,8 @@
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:distributed-ai-training",
-        "label": "Distributed AI Training"
+        "id": "urn:ngm:class:distributed-training",
+        "label": "Distributed Training"
       },
       {
         "id": "urn:ngm:class:elastic-capacity",
@@ -568,8 +632,8 @@
         "label": "Two Generals Problem"
       },
       {
-        "id": "urn:ngm:class:vector-clocks",
-        "label": "Vector Clocks"
+        "id": "urn:ngm:class:vector-clock",
+        "label": "Vector Clock"
       },
       {
         "id": "urn:ngm:class:distributed-computing",
@@ -594,10 +658,6 @@
         "label": "MapReduce"
       },
       {
-        "id": "urn:ngm:class:mapreduce",
-        "label": "MapReduce"
-      },
-      {
         "id": "urn:ngm:class:paxos",
         "label": "Paxos"
       },
@@ -608,6 +668,10 @@
       {
         "id": "urn:ngm:class:raft",
         "label": "Raft"
+      },
+      {
+        "id": "urn:ngm:class:saga-pattern",
+        "label": "Saga Pattern"
       }
     ],
     "contrastsWith": [
@@ -636,12 +700,12 @@
         "label": "Proprietary Hardware"
       },
       {
-        "id": "urn:ngm:class:monolithic-architecture",
-        "label": "Monolithic Architecture"
+        "id": "urn:ngm:class:centralised-system",
+        "label": "Centralised System"
       },
       {
-        "id": "urn:ngm:class:application-layer",
-        "label": "Application Layer"
+        "id": "urn:ngm:class:monolithic-architecture",
+        "label": "Monolithic Architecture"
       }
     ],
     "bridgesTo": [
@@ -654,28 +718,28 @@
         "label": "Federated Learning"
       },
       {
-        "id": "urn:ngm:class:spatial-computing",
-        "label": "Spatial Computing"
-      },
-      {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:edge-ai",
         "label": "Edge AI"
       },
       {
+        "id": "urn:ngm:class:blockchain-network",
+        "label": "Blockchain Network"
+      },
+      {
+        "id": "urn:ngm:class:decentralised-autonomous-organisation",
+        "label": "Decentralised Autonomous Organisation"
+      },
+      {
         "id": "urn:ngm:class:decentralised-governance",
         "label": "Decentralised Governance"
       },
       {
-        "id": "urn:ngm:class:data",
-        "label": "Data"
-      },
-      {
-        "id": "urn:ngm:class:governance",
-        "label": "Governance"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       }
     ],
     "uses": [
@@ -722,12 +786,12 @@
         "label": "Cloud Computing"
       },
       {
-        "id": "urn:ngm:class:distributed-ai-training",
-        "label": "Distributed AI Training"
-      },
-      {
         "id": "urn:ngm:class:distributed-databases",
         "label": "Distributed Databases"
+      },
+      {
+        "id": "urn:ngm:class:distributed-training",
+        "label": "Distributed Training"
       },
       {
         "id": "urn:ngm:class:microservices",
@@ -776,8 +840,8 @@
         "label": "NIST Cloud Computing Definition"
       },
       {
-        "id": "urn:ngm:class:nist-cloud-computing-definition",
-        "label": "NIST Cloud Computing Definition"
+        "id": "urn:ngm:class:etsi",
+        "label": "ETSI"
       }
     ],
     "partOf": [
@@ -816,12 +880,12 @@
         "label": "Cloud Native"
       },
       {
-        "id": "urn:ngm:class:high-performance-computing",
-        "label": "High-Performance Computing"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
-        "id": "urn:ngm:class:parallel-computing",
-        "label": "Parallel Computing"
+        "id": "urn:ngm:class:high-performance-computing",
+        "label": "High-Performance Computing"
       }
     ]
   },
@@ -1107,8 +1171,8 @@
       "label": "Pure On-Device Computing"
     },
     {
-      "slug": "real-time-ai-inference",
-      "label": "Real-Time AI Inference"
+      "slug": "real-time-inference",
+      "label": "Real-Time Inference"
     },
     {
       "slug": "reduced-latency",
@@ -1241,16 +1305,24 @@
     {
       "slug": "web-assembly",
       "label": "WebAssembly"
+    },
+    {
+      "slug": "low-latency-experiences",
+      "label": "Low-Latency Experiences"
+    },
+    {
+      "slug": "distributed-architecture",
+      "label": "Distributed Architecture"
+    },
+    {
+      "slug": "metaverse",
+      "label": "metaverse"
     }
   ],
   "backlinks": [
     {
       "slug": "ai-energy-optimisation",
       "label": "AI Energy Optimisation"
-    },
-    {
-      "slug": "ai-inference",
-      "label": "AI Inference"
     },
     {
       "slug": "ai-model-inference-engine",
@@ -1337,6 +1409,10 @@
       "label": "Compute Layer"
     },
     {
+      "slug": "consistency-protocols",
+      "label": "Consistency Protocols"
+    },
+    {
       "slug": "container-image",
       "label": "Container Image"
     },
@@ -1369,6 +1445,14 @@
       "label": "Distributed Computing"
     },
     {
+      "slug": "etsi-isg-ai",
+      "label": "ETSI ISG AI"
+    },
+    {
+      "slug": "etsi-isg-eni",
+      "label": "ETSI ISG ENI"
+    },
+    {
       "slug": "etsi-domain-infrastructure",
       "label": "ETSI_Domain_Infrastructure"
     },
@@ -1385,8 +1469,16 @@
       "label": "Edge Inference"
     },
     {
+      "slug": "edge-orchestration",
+      "label": "Edge Orchestration"
+    },
+    {
       "slug": "edge-server",
       "label": "Edge Server"
+    },
+    {
+      "slug": "face-detection",
+      "label": "Face Detection"
     },
     {
       "slug": "gartner-prediction",
@@ -1409,6 +1501,10 @@
       "label": "Industrial Metaverse"
     },
     {
+      "slug": "inference",
+      "label": "Inference"
+    },
+    {
       "slug": "infrastructure-layer",
       "label": "Infrastructure Layer"
     },
@@ -1421,20 +1517,28 @@
       "label": "Internet Infrastructure"
     },
     {
-      "slug": "io-t-sensors",
-      "label": "Io T Sensors"
-    },
-    {
       "slug": "io-t-sensor-network",
       "label": "IoT Sensor Network"
+    },
+    {
+      "slug": "iot-sensor",
+      "label": "IoT Sensor"
     },
     {
       "slug": "ms-phi-models",
       "label": "MS Phi models"
     },
     {
-      "slug": "npu",
-      "label": "NPU"
+      "slug": "mainframe-computing",
+      "label": "Mainframe Computing"
+    },
+    {
+      "slug": "neural-processing-unit",
+      "label": "Neural Processing Unit"
+    },
+    {
+      "slug": "offline-operation",
+      "label": "Offline Operation"
     },
     {
       "slug": "on-premises",
@@ -1445,12 +1549,12 @@
       "label": "Open Webui and Pipelines"
     },
     {
-      "slug": "optical-sensor-array",
-      "label": "Optical Sensor Array"
+      "slug": "openvino",
+      "label": "OpenVINO"
     },
     {
-      "slug": "patent",
-      "label": "Patent"
+      "slug": "optical-sensor-array",
+      "label": "Optical Sensor Array"
     },
     {
       "slug": "patent",
@@ -1497,8 +1601,8 @@
       "label": "Telecollaboration and Telepresence"
     },
     {
-      "slug": "variational-autoencoders",
-      "label": "Variational Autoencoders"
+      "slug": "variational-autoencoder",
+      "label": "Variational Autoencoder"
     },
     {
       "slug": "wearable-ai",
@@ -1513,5 +1617,122 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "rfc-9556",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc9556.html"
+    },
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/JIOT.2016.2579198"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://www.itu.int/rec/T-REC-Y.3508-201908-I/en"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/MPRV.2009.82"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/2342509.2342513"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.etsi.org/technologies/radio/short-range-devices/9-news-events/news/1180-2017-03-news-etsi-multi-access-edge-computing-starts-second-phase-and-renews-leadership-team"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://standards.ieee.org/ieee/1934/7137/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.iiconsortium.org/2018/12/for-fog-computing-the-future-has-arrived/"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://etsi.org/deliver/etsi_gs/MEC/001_099/003/04.01.01_60/gs_MEC003v040101p.pdf"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://www.etsi.org/deliver/etsi_ts/123500_123599/123558/19.10.00_60/ts_123558v191000p.pdf"
+    },
+    {
+      "id": "10",
+      "rel": "standard",
+      "resource": "https://www.3gpp.org/specifications-technologies/releases/release-20"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.cncf.io/projects/kubeedge/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.cncf.io/projects/openyurt/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://developers.cloudflare.com/workers/reference/how-workers-works/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://bytecodealliance.org/articles/WASI-0.2"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2106.07597"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1602.05629"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1561/2200000083"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://security.apple.com/blog/private-cloud-compute/"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/factpages/data-act-explained"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "21",
+      "rel": "standard",
+      "resource": "https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1812.03651"
+    }
+  ]
 }

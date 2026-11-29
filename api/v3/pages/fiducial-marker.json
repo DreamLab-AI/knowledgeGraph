@@ -147,10 +147,6 @@
         "label": "Grey-Scale Step Wedge"
       },
       {
-        "id": "urn:ngm:class:resolution-target",
-        "label": "Resolution Target"
-      },
-      {
         "id": "urn:ngm:class:display-hardware",
         "label": "Display Hardware"
       },
@@ -169,6 +165,10 @@
       {
         "id": "urn:ngm:class:rasterization",
         "label": "Rasterization"
+      },
+      {
+        "id": "urn:ngm:class:ray-tracing",
+        "label": "Ray Tracing"
       }
     ],
     "requires": [

@@ -3,12 +3,12 @@ okf_version: "0.2"
 type: Class
 title: Internet of Agents
 resource: urn:ngm:class:internet-of-agents
-domain: ai
+domain: artificial-intelligence
 description: The Internet of Agents is an envisioned network architecture in which autonomous AI agents discover, communicate, transact, and collaborate with one another across organisational boundaries using shared protocols. It extends the web from human- and document-centric interaction to machine-to-machine delegation, negotiation, and task execution among agents. It depends on interoperable identity, mess
-maturity: experimental
+maturity: emerging
 quality: 0.72
 is-a:
-  - urn:ngm:class:ai-agent-system
+  - urn:ngm:class:ai-agent
 relatedTo:
   - urn:ngm:class:agentic-internet
   - urn:ngm:class:decentralised-web

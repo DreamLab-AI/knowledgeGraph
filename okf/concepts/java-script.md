@@ -22,7 +22,6 @@ enables:
   - urn:ngm:class:progressive-web-app
   - urn:ngm:class:serverless-architecture
   - urn:ngm:class:single-page-application
-  - urn:ngm:class:serverless-architecture
 implements:
   - urn:ngm:class:ecmascript
 contrastsWith:
@@ -36,7 +35,6 @@ uses:
   - urn:ngm:class:json
   - urn:ngm:class:rest-api
   - urn:ngm:class:prototype-chain
-  - urn:ngm:class:json
 standardizedBy:
   - urn:ngm:class:ecmascript
   - urn:ngm:class:ecma-international

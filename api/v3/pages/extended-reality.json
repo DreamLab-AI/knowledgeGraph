@@ -131,11 +131,7 @@
         "label": "OpenXR"
       },
       {
-        "id": "urn:ngm:class:w-3-c-web-xr-device-api",
-        "label": "WebXR Device API"
-      },
-      {
-        "id": "urn:ngm:class:w-3-c-web-xr-device-api",
+        "id": "urn:ngm:class:web-xr",
         "label": "WebXR Device API"
       }
     ],
@@ -156,10 +152,6 @@
       {
         "id": "urn:ngm:class:edge-computing",
         "label": "Edge Computing"
-      },
-      {
-        "id": "urn:ngm:class:spatial-computing",
-        "label": "Spatial Computing"
       }
     ]
   },
@@ -206,10 +198,6 @@
         "label": "Simultaneous Localisation and Mapping"
       },
       {
-        "id": "urn:ngm:class:augmented-reality-ar",
-        "label": "Augmented Reality (AR)"
-      },
-      {
         "id": "urn:ngm:class:mixed-reality-mr",
         "label": "Mixed Reality (MR)"
       },
@@ -218,16 +206,20 @@
         "label": "Reality Virtuality Continuum"
       },
       {
-        "id": "urn:ngm:class:virtual-reality-vr",
-        "label": "Virtual Reality (VR)"
-      },
-      {
         "id": "urn:ngm:class:cognitive-ergonomics",
         "label": "Cognitive Ergonomics"
       },
       {
         "id": "urn:ngm:class:interaction-design",
         "label": "Interaction Design"
+      },
+      {
+        "id": "urn:ngm:class:usability-engineering",
+        "label": "Usability Engineering"
+      },
+      {
+        "id": "urn:ngm:class:user-interface-design",
+        "label": "User Interface Design"
       }
     ],
     "requires": [
@@ -282,10 +274,6 @@
         "label": "Cross-Reality Transitions"
       },
       {
-        "id": "urn:ngm:class:immersive-experiences",
-        "label": "Immersive Experiences"
-      },
-      {
         "id": "urn:ngm:class:presence",
         "label": "Presence"
       },
@@ -296,6 +284,10 @@
       {
         "id": "urn:ngm:class:accessibility",
         "label": "Accessibility"
+      },
+      {
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       }
     ],
     "dependsOn": [
@@ -316,8 +308,8 @@
         "label": "Sensor Fusion"
       },
       {
-        "id": "urn:ngm:class:graphics-processing-unit",
-        "label": "Graphics Processing Unit"
+        "id": "urn:ngm:class:gpu",
+        "label": "GPU"
       },
       {
         "id": "urn:ngm:class:haptic-feedback",
@@ -428,12 +420,6 @@
         "label": "Remote Collaboration"
       }
     ],
-    "standardizedBy": [
-      {
-        "id": "urn:ngm:class:web-xr",
-        "label": "WebXR"
-      }
-    ],
     "partOf": [
       {
         "id": "urn:ngm:class:immersive-technology",
@@ -442,10 +428,6 @@
       {
         "id": "urn:ngm:class:spatial-computing",
         "label": "Spatial Computing"
-      },
-      {
-        "id": "urn:ngm:class:spatial-computing-paradigm",
-        "label": "Spatial Computing Paradigm"
       }
     ],
     "relatedTo": [
@@ -570,8 +552,12 @@
       "label": "Telecollaboration and Telepresence"
     },
     {
-      "slug": "variational-autoencoders",
-      "label": "Variational Autoencoders"
+      "slug": "variational-autoencoder",
+      "label": "Variational Autoencoder"
+    },
+    {
+      "slug": "visual-fidelity",
+      "label": "Visual Fidelity"
     }
   ],
   "reviewBinding": {

@@ -19,7 +19,7 @@ requires:
   - urn:ngm:class:cryptographic-proof
 enables:
   - urn:ngm:class:layer-2-scaling
-  - urn:ngm:class:cross-chain-interoperability
+  - urn:ngm:class:blockchain-interoperability
   - urn:ngm:class:decentralised-finance
 dependsOn:
   - urn:ngm:class:consensus-mechanism

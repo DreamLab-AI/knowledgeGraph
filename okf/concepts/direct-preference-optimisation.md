@@ -4,7 +4,7 @@ type: Class
 title: Direct Preference Optimisation
 resource: urn:ngm:class:direct-preference-optimisation
 domain: machine-learning
-description: An alignment method that directly uses preference data to fine-tune language models without training a separate reward model or using reinforcement learning, offering a simpler and more stable alternative to RLHF. DPO reparameterises the reward model objective to optimise the policy directly on preference comparison pairs.
+description: Direct Preference Optimisation (DPO) is an offline alignment method for language models that trains a policy directly on pairs of preferred and rejected responses, using a classification-style loss anchored to a frozen reference model. It dispenses with the separately trained reward model and the online reinforcement-learning loop of RLHF by showing that the reward can be expressed implicitly thro
 maturity: emerging
 quality: 0.72
 is-a:
@@ -31,6 +31,8 @@ enables:
 dependsOn:
   - urn:ngm:class:pairwise-comparison
   - urn:ngm:class:neural-network
+  - urn:ngm:class:transformer-architecture
+  - urn:ngm:class:probability-theory
 implements:
   - urn:ngm:class:policy-optimisation
   - urn:ngm:class:bradley-terry-model
@@ -46,7 +48,7 @@ bridgesTo:
 uses:
   - urn:ngm:class:language-model
   - urn:ngm:class:reference-policy
-  - urn:ngm:class:kl-divergence
+  - urn:ngm:class:kullback-leibler-divergence
   - urn:ngm:class:adam-optimiser
   - urn:ngm:class:gradient-accumulation
   - urn:ngm:class:low-rank-adaptation
@@ -64,9 +66,9 @@ relatedTo:
   - urn:ngm:class:self-supervised-learning
   - urn:ngm:class:kto
   - urn:ngm:class:reinforcement-learning-from-human-feedback
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Direct Preference Optimisation
 
-An alignment method that directly uses preference data to fine-tune language models without training a separate reward model or using reinforcement learning, offering a simpler and more stable alternative to RLHF. DPO reparameterises the reward model objective to optimise the policy directly on preference comparison pairs.
+Direct Preference Optimisation (DPO) is an offline alignment method for language models that trains a policy directly on pairs of preferred and rejected responses, using a classification-style loss anchored to a frozen reference model. It dispenses with the separately trained reward model and the online reinforcement-learning loop of RLHF by showing that the reward can be expressed implicitly through the policy's own log-probabilities.

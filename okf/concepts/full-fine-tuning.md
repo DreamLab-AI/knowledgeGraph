@@ -4,7 +4,7 @@ type: Class
 title: Full Fine Tuning
 resource: urn:ngm:class:full-fine-tuning
 domain: artificial-intelligence
-description: A fine-tuning approach that updates all parameters of a pre-trained model during adaptation to a downstream task, requiring approximately four times the model's memory footprint to store weights, gradients, and optimiser states. Full fine-tuning provides maximum task-specific flexibility and sets the performance ceiling against which parameter-efficient alternatives such as LoRA are benchmarked, b
+description: Full fine-tuning is the adaptation of a pre-trained neural network to a new task or domain by continuing gradient-based training with every parameter trainable, rather than freezing most weights or training small added modules. It gives the most expressive update available and is the reference against which parameter-efficient methods such as low-rank adaptation are judged. Its costs are memory fo
 maturity: emerging
 quality: 0
 is-a:
@@ -21,9 +21,9 @@ uses:
 relatedTo:
   - urn:ngm:class:overfitting
   - urn:ngm:class:early-stopping
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:12:19Z"}
 ---
 
 # Full Fine Tuning
 
-A fine-tuning approach that updates all parameters of a pre-trained model during adaptation to a downstream task, requiring approximately four times the model's memory footprint to store weights, gradients, and optimiser states. Full fine-tuning provides maximum task-specific flexibility and sets the performance ceiling against which parameter-efficient alternatives such as LoRA are benchmarked, but creates a separate full-sized model copy per task.
+Full fine-tuning is the adaptation of a pre-trained neural network to a new task or domain by continuing gradient-based training with every parameter trainable, rather than freezing most weights or training small added modules. It gives the most expressive update available and is the reference against which parameter-efficient methods such as low-rank adaptation are judged. Its costs are memory for gradients and optimiser state, a full-sized checkpoint per task, and a greater risk of forgetting.

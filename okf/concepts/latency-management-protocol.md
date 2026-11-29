@@ -15,11 +15,10 @@ hasPart:
   - urn:ngm:class:traffic-prioritization-engine
   - urn:ngm:class:predictive-buffering
   - urn:ngm:class:dynamic-routing
-  - urn:ngm:class:quality-of-service
 requires:
   - urn:ngm:class:network-performance-metrics
   - urn:ngm:class:latency-measurement-tools
-  - urn:ngm:class:routing-algorithms
+  - urn:ngm:class:routing-algorithm
   - urn:ngm:class:priority-policies
 enables:
   - urn:ngm:class:low-latency-interaction

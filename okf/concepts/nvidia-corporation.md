@@ -16,7 +16,7 @@ hasPart:
   - urn:ngm:class:nvidia-dgx
 requires:
   - urn:ngm:class:hardware
-  - urn:ngm:class:semiconductor-fabrication
+  - urn:ngm:class:semiconductor-manufacturing
 enables:
   - urn:ngm:class:deep-learning
   - urn:ngm:class:large-language-model
@@ -25,10 +25,8 @@ enables:
   - urn:ngm:class:computer-vision
 contrastsWith:
   - urn:ngm:class:intel
-  - urn:ngm:class:tpu
+  - urn:ngm:class:tensor-processing-unit
   - urn:ngm:class:amd
-  - urn:ngm:class:intel
-  - urn:ngm:class:tpu
 bridgesTo:
   - urn:ngm:class:spatial-computing
   - urn:ngm:class:digital-twin

@@ -22,7 +22,7 @@ enables:
   - urn:ngm:class:autonomous-manipulation
   - urn:ngm:class:task-execution
 dependsOn:
-  - urn:ngm:class:robot-perception
+  - urn:ngm:class:robotics-perception
   - urn:ngm:class:scene-representation
 contrastsWith:
   - urn:ngm:class:reactive-planning

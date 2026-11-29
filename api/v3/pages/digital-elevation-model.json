@@ -44,10 +44,6 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:geodesy",
-        "label": "Geodesy"
-      },
-      {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
       }

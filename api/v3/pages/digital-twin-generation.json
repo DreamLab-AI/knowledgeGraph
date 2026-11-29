@@ -43,15 +43,11 @@
       {
         "id": "urn:ngm:class:machine-learning",
         "label": "Machine Learning"
-      },
-      {
-        "id": "urn:ngm:class:3-d-reconstruction",
-        "label": "3D Capture"
       }
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:training",
+        "id": "urn:ngm:class:model-training",
         "label": "AI Training"
       },
       {
@@ -61,14 +57,6 @@
       {
         "id": "urn:ngm:class:rapid-prototyping",
         "label": "Rapid Prototyping"
-      },
-      {
-        "id": "urn:ngm:class:asset-digitization",
-        "label": "Mass Digitization"
-      },
-      {
-        "id": "urn:ngm:class:training",
-        "label": "AI Training"
       }
     ],
     "dependsOn": [],
@@ -195,10 +183,6 @@
         "label": "Metaverse"
       },
       {
-        "id": "urn:ngm:class:metaverse-domain",
-        "label": "Metaverse Domain"
-      },
-      {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
       },
@@ -209,6 +193,10 @@
       {
         "id": "urn:ngm:class:scene-understanding",
         "label": "Scene Understanding"
+      },
+      {
+        "id": "urn:ngm:class:accessibility",
+        "label": "Accessibility"
       }
     ],
     "dependsOn": [

@@ -12,7 +12,6 @@ is-a:
 hasPart:
   - urn:ngm:class:soap
   - urn:ngm:class:web-services-description-language
-  - urn:ngm:class:wsdl
 enables:
   - urn:ngm:class:api
   - urn:ngm:class:service-oriented-architecture

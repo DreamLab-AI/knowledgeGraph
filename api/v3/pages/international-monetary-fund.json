@@ -88,10 +88,6 @@
         "label": "Decentralised Finance"
       },
       {
-        "id": "urn:ngm:class:decentralised-finance",
-        "label": "Decentralised Finance"
-      },
-      {
         "id": "urn:ngm:class:world-bank",
         "label": "World Bank"
       },
@@ -116,10 +112,6 @@
       {
         "id": "urn:ngm:class:digital-currency-multilateral-platform",
         "label": "Digital Currency Multilateral Platform"
-      },
-      {
-        "id": "urn:ngm:class:central-bank-digital-currency",
-        "label": "Tokenised Central Bank Money"
       }
     ],
     "uses": [
@@ -168,12 +160,12 @@
         "label": "Financial Stability"
       },
       {
-        "id": "urn:ngm:class:bis",
-        "label": "BIS"
+        "id": "urn:ngm:class:bank-for-international-settlements",
+        "label": "Bank for International Settlements"
       },
       {
-        "id": "urn:ngm:class:fsb",
-        "label": "FSB"
+        "id": "urn:ngm:class:financial-stability-board",
+        "label": "Financial Stability Board"
       },
       {
         "id": "urn:ngm:class:world-trade-organization",
@@ -295,8 +287,8 @@
         "label": "GDPR Compliance"
       },
       {
-        "id": "urn:ngm:class:intellectual-property-rights-framework",
-        "label": "Intellectual Property Rights Framework"
+        "id": "urn:ngm:class:intellectual-property-rights",
+        "label": "Intellectual Property Rights"
       }
     ],
     "requires": [
@@ -449,8 +441,8 @@
         "label": "Pure Engineering"
       },
       {
-        "id": "urn:ngm:class:technical-standards",
-        "label": "Technical Standards"
+        "id": "urn:ngm:class:technical-standard",
+        "label": "Technical Standard"
       },
       {
         "id": "urn:ngm:class:application-layer",
@@ -513,8 +505,8 @@
         "label": "Risk"
       },
       {
-        "id": "urn:ngm:class:agent-based-models",
-        "label": "Agent-Based Models"
+        "id": "urn:ngm:class:agent-based-modelling",
+        "label": "Agent-Based Modelling"
       },
       {
         "id": "urn:ngm:class:causal-inference",
@@ -573,16 +565,16 @@
     ],
     "standardizedBy": [
       {
+        "id": "urn:ngm:class:bank-for-international-settlements",
+        "label": "Bank for International Settlements"
+      },
+      {
         "id": "urn:ngm:class:bank-of-england",
         "label": "Bank of England"
       },
       {
-        "id": "urn:ngm:class:bis",
-        "label": "BIS"
-      },
-      {
-        "id": "urn:ngm:class:financial-conduct-authority",
-        "label": "Financial Conduct Authority"
+        "id": "urn:ngm:class:fca",
+        "label": "FCA"
       },
       {
         "id": "urn:ngm:class:hm-treasury",
@@ -637,25 +629,21 @@
         "label": "Software Engineering"
       },
       {
-        "id": "urn:ngm:class:agents",
-        "label": "Agents"
+        "id": "urn:ngm:class:agent",
+        "label": "Agent"
       },
       {
         "id": "urn:ngm:class:ai-liability",
         "label": "AI Liability"
       },
       {
-        "id": "urn:ngm:class:ai-risks",
-        "label": "AI Risks"
+        "id": "urn:ngm:class:ai-risk",
+        "label": "AI Risk"
       }
     ]
   },
   "wikilinks": [],
   "backlinks": [
-    {
-      "slug": "bitcoin-as-money",
-      "label": "Bitcoin As Money"
-    },
     {
       "slug": "bitcoin-as-money",
       "label": "Bitcoin As Money"
@@ -673,8 +661,16 @@
       "label": "Economics"
     },
     {
+      "slug": "federal-reserve",
+      "label": "Federal Reserve"
+    },
+    {
       "slug": "money",
       "label": "Money"
+    },
+    {
+      "slug": "world-bank",
+      "label": "World Bank"
     },
     {
       "slug": "world-trade-organization",

@@ -51,10 +51,6 @@
       {
         "id": "urn:ngm:class:standards-body",
         "label": "Standards Body"
-      },
-      {
-        "id": "urn:ngm:class:standards-organization",
-        "label": "Standards Organization"
       }
     ],
     "relatedTo": [
@@ -94,7 +90,7 @@
       "label": "Freight Carrier"
     },
     {
-      "slug": "logistics-management",
+      "slug": "logistics",
       "label": "Logistics Management"
     },
     {

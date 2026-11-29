@@ -28,8 +28,8 @@
   "relationships": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:transaction-finality",
-        "label": "Transaction Finality"
+        "id": "urn:ngm:class:finality",
+        "label": "Finality"
       },
       {
         "id": "urn:ngm:class:economic-finality",
@@ -199,8 +199,8 @@
         "label": "Cryptographic Protocol"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       },
       {
         "id": "urn:ngm:class:network-security",
@@ -309,8 +309,8 @@
         "label": "Central Bank Digital Currency"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       },
       {
         "id": "urn:ngm:class:smart-contract",
@@ -335,6 +335,12 @@
       {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
+      }
+    ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -381,18 +387,14 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
       {
         "id": "urn:ngm:class:financial-infrastructure",
         "label": "Financial Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:financial-infrastructure-domain",
-        "label": "Financial Infrastructure Domain"
       },
       {
         "id": "urn:ngm:class:post-trade-processing",
@@ -413,10 +415,6 @@
         "label": "Tokenisation"
       },
       {
-        "id": "urn:ngm:class:economic-layer",
-        "label": "Economic Layer"
-      },
-      {
         "id": "urn:ngm:class:financial-regulation",
         "label": "Financial Regulation"
       },
@@ -431,6 +429,10 @@
       {
         "id": "urn:ngm:class:compute-infrastructure",
         "label": "Compute Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:data-management",
+        "label": "Data Management"
       }
     ]
   },

@@ -13,12 +13,11 @@ hasPart:
   - urn:ngm:class:fraud-detection
 requires:
   - urn:ngm:class:payment-network
-  - urn:ngm:class:kyc-aml-compliance
+  - urn:ngm:class:aml-kyc-compliance
   - urn:ngm:class:banking-rail
 enables:
   - urn:ngm:class:financial-services
   - urn:ngm:class:e-commerce
-  - urn:ngm:class:marketplace
   - urn:ngm:class:marketplace
   - urn:ngm:class:embedded-finance
 contrastsWith:
@@ -33,7 +32,6 @@ uses:
   - urn:ngm:class:webhook
   - urn:ngm:class:tokenization
   - urn:ngm:class:machine-learning
-  - urn:ngm:class:tokenization
 supports:
   - urn:ngm:class:stablecoin
   - urn:ngm:class:open-banking

@@ -11,7 +11,7 @@ is-a:
   - urn:ngm:class:ai-application
 requires:
   - urn:ngm:class:edge-computing
-  - urn:ngm:class:edge-ai-system
+  - urn:ngm:class:edge-ai
   - urn:ngm:class:real-time-processing
 enables:
   - urn:ngm:class:autonomous-system

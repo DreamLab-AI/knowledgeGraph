@@ -38,8 +38,8 @@
         "label": "Point Cloud"
       },
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
       },
       {
         "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
@@ -156,7 +156,7 @@
   "inheritedRelations": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:imu",
+        "id": "urn:ngm:class:inertial-measurement-unit",
         "label": "IMU"
       },
       {
@@ -172,8 +172,8 @@
         "label": "Sensor Fusion"
       },
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
       },
       {
         "id": "urn:ngm:class:stereo-camera",
@@ -198,8 +198,8 @@
         "label": "Signal Processing"
       },
       {
-        "id": "urn:ngm:class:actuators",
-        "label": "Actuators"
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
       },
       {
         "id": "urn:ngm:class:control-system",
@@ -214,8 +214,8 @@
         "label": "Analog To Digital Converter"
       },
       {
-        "id": "urn:ngm:class:sensors",
-        "label": "Sensors"
+        "id": "urn:ngm:class:sensor",
+        "label": "Sensor"
       },
       {
         "id": "urn:ngm:class:firmware",
@@ -258,7 +258,7 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:time-of-flight-sensor",
+        "id": "urn:ngm:class:time-of-flight",
         "label": "Time-of-Flight Measurement"
       },
       {
@@ -278,8 +278,8 @@
         "label": "Programmable Logic Controllers"
       },
       {
-        "id": "urn:ngm:class:semiconductor-fabrication",
-        "label": "Semiconductor Fabrication"
+        "id": "urn:ngm:class:semiconductor-manufacturing",
+        "label": "Semiconductor Manufacturing"
       },
       {
         "id": "urn:ngm:class:supply-chain-management",
@@ -346,7 +346,7 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
@@ -368,6 +368,10 @@
         "label": "Kalman Filter"
       },
       {
+        "id": "urn:ngm:class:point-cloud",
+        "label": "Point Cloud"
+      },
+      {
         "id": "urn:ngm:class:real-time-operating-system",
         "label": "Real-Time Operating System"
       },
@@ -382,10 +386,6 @@
       {
         "id": "urn:ngm:class:natural-language-processing",
         "label": "Natural Language Processing"
-      },
-      {
-        "id": "urn:ngm:class:bus-interface",
-        "label": "Bus Interface"
       }
     ],
     "supports": [
@@ -406,20 +406,20 @@
         "label": "Autonomous Vehicle"
       },
       {
+        "id": "urn:ngm:class:object-detection",
+        "label": "Object Detection"
+      },
+      {
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
+      },
+      {
         "id": "urn:ngm:class:business-process-management",
         "label": "Business Process Management"
       },
       {
         "id": "urn:ngm:class:edge-computing",
         "label": "Edge Computing"
-      },
-      {
-        "id": "urn:ngm:class:supply-chain-management",
-        "label": "Supply Chain Management"
-      },
-      {
-        "id": "urn:ngm:class:device-drivers",
-        "label": "Device Driver"
       }
     ],
     "standardizedBy": [
@@ -470,6 +470,10 @@
         "label": "IoT Device"
       },
       {
+        "id": "urn:ngm:class:robotic-system",
+        "label": "Robotic System"
+      },
+      {
         "id": "urn:ngm:class:robotics-systems",
         "label": "Robotics Systems"
       },
@@ -512,8 +516,8 @@
         "label": "Inertial Measurement Unit"
       },
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
+        "id": "urn:ngm:class:occupancy-grid",
+        "label": "Occupancy Grid"
       }
     ]
   },

@@ -17,14 +17,14 @@ hasPart:
 requires:
   - urn:ngm:class:blockchain-infrastructure
   - urn:ngm:class:digital-wallet
-  - urn:ngm:class:smart-contracts
+  - urn:ngm:class:smart-contract
 enables:
   - urn:ngm:class:creator-monetization
   - urn:ngm:class:asset-trading
   - urn:ngm:class:virtual-commerce
   - urn:ngm:class:user-ownership
 dependsOn:
-  - urn:ngm:class:nft-standards
+  - urn:ngm:class:nft-standard
   - urn:ngm:class:asset-registry
   - urn:ngm:class:digital-rights-management
 bridgesTo:

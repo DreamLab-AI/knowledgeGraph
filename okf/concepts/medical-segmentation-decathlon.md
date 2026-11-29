@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Medical Segmentation Decathlon
 resource: urn:ngm:class:medical-segmentation-decathlon
-domain: ai
+domain: artificial-intelligence
 description: The Medical Segmentation Decathlon is a benchmark challenge providing ten diverse medical imaging datasets to evaluate the generalisability of automated segmentation algorithms. Spanning organs and modalities such as brain MRI, liver CT, and cardiac imaging, it tests whether a single method can perform well across heterogeneous anatomical tasks without per-task tuning. It is a widely cited referen
 maturity: established
 quality: 0.72

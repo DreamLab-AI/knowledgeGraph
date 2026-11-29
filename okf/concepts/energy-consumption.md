@@ -16,7 +16,6 @@ hasPart:
 requires:
   - urn:ngm:class:power-infrastructure
   - urn:ngm:class:cooling-system
-  - urn:ngm:class:cooling-system
 enables:
   - urn:ngm:class:green-computing
   - urn:ngm:class:carbon-accounting
@@ -28,9 +27,8 @@ contrastsWith:
   - urn:ngm:class:energy-efficiency
 bridgesTo:
   - urn:ngm:class:model-training
-  - urn:ngm:class:distributed-ledger-technology
+  - urn:ngm:class:distributed-ledger
   - urn:ngm:class:edge-computing
-  - urn:ngm:class:model-training
 partOf:
   - urn:ngm:class:carbon-footprint
   - urn:ngm:class:operational-cost
@@ -38,7 +36,6 @@ relatedTo:
   - urn:ngm:class:proof-of-stake
   - urn:ngm:class:data-centre
   - urn:ngm:class:renewable-energy
-  - urn:ngm:class:computational-complexity-theory
   - urn:ngm:class:computational-complexity-theory
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---

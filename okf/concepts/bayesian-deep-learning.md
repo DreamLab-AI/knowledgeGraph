@@ -4,7 +4,7 @@ type: Class
 title: Bayesian Deep Learning
 resource: urn:ngm:class:bayesian-deep-learning
 domain: machine-learning
-description: Bayesian deep learning combines neural networks with Bayesian inference to represent uncertainty over model parameters and predictions. It treats network weights as random variables with prior and posterior distributions rather than fixed point estimates, enabling calibrated uncertainty quantification over both model parameters and outputs.
+description: Bayesian deep learning is the application of Bayesian inference to neural networks. Instead of training one set of weights, it places a prior over weights and infers an approximate posterior, so that predictions average over many plausible networks. The resulting predictive distribution separates irreducible data noise from model doubt, supporting calibrated confidence, abstention on unfamiliar in
 maturity: emerging
 quality: 0.72
 is-a:
@@ -82,9 +82,9 @@ relatedTo:
   - urn:ngm:class:generative-adversarial-network
   - urn:ngm:class:variational-autoencoder
   - urn:ngm:class:neural-architecture-search
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Bayesian Deep Learning
 
-Bayesian deep learning combines neural networks with Bayesian inference to represent uncertainty over model parameters and predictions. It treats network weights as random variables with prior and posterior distributions rather than fixed point estimates, enabling calibrated uncertainty quantification over both model parameters and outputs.
+Bayesian deep learning is the application of Bayesian inference to neural networks. Instead of training one set of weights, it places a prior over weights and infers an approximate posterior, so that predictions average over many plausible networks. The resulting predictive distribution separates irreducible data noise from model doubt, supporting calibrated confidence, abstention on unfamiliar inputs and data-efficient learning, at the price of approximate and often costly inference.

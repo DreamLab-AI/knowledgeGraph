@@ -102,12 +102,12 @@
         "label": "Rendering Pipeline"
       },
       {
-        "id": "urn:ngm:class:coreference-resolution",
-        "label": "Coreference Resolution"
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       },
       {
-        "id": "urn:ngm:class:machine-translation",
-        "label": "Machine Translation"
+        "id": "urn:ngm:class:coreference-resolution",
+        "label": "Coreference Resolution"
       }
     ],
     "requires": [
@@ -208,8 +208,8 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:knowledge-graphs",
-        "label": "Knowledge Graphs"
+        "id": "urn:ngm:class:knowledge-graph",
+        "label": "Knowledge Graph"
       },
       {
         "id": "urn:ngm:class:multimodal-ai-architecture-ai",
@@ -258,8 +258,8 @@
         "label": "Transformer Architecture"
       },
       {
-        "id": "urn:ngm:class:word-embeddings",
-        "label": "Word Embeddings"
+        "id": "urn:ngm:class:word-embedding",
+        "label": "Word Embedding"
       },
       {
         "id": "urn:ngm:class:computer-vision",
@@ -345,8 +345,8 @@
   ],
   "backlinks": [
     {
-      "slug": "procedural-content-generation",
-      "label": "Procedural Content Generation"
+      "slug": "procedural-generation",
+      "label": "Procedural Generation"
     }
   ],
   "reviewBinding": {

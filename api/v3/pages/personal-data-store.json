@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A Personal Data Store (PDS) is a user-controlled software system or vault that aggregates, stores, and selectively discloses an individual's personal data \u2014 including identity attributes, health records, behavioural logs, and transaction histories \u2014 under the direct control of the data subject. It enforces consent-based access through verifiable credentials and cryptographic authorisation mechanisms, enabling fine-grained, revocable sharing with third-party services. PDSs embody the principles of data sovereignty and privacy-by-design, decoupling data custody from service providers and restoring ownership to individuals. They serve as a foundational layer for interoperable digital identity ecosystems, federated personal AI assistants, and regulatory compliance with frameworks such as GDPR and CCPA.",
+  "definition": "A personal data store (PDS) is a user-controlled repository in which an individual keeps their own data, such as identity attributes, health records, transaction histories and social posts, and from which applications obtain access only through permissions the individual grants and can revoke. It separates data custody from the services that use the data, so that storage, access policy and application logic can be chosen independently. Implementations range from Solid pods to personal servers in federated social protocols.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:data-management",
@@ -69,14 +69,6 @@
       {
         "id": "urn:ngm:class:data-brokers",
         "label": "Data Broker"
-      },
-      {
-        "id": "urn:ngm:class:centralised-database",
-        "label": "Centralised Data Silo"
-      },
-      {
-        "id": "urn:ngm:class:data-brokers",
-        "label": "Data Broker"
       }
     ],
     "bridgesTo": [
@@ -87,10 +79,6 @@
       {
         "id": "urn:ngm:class:decentralised-autonomous-organisation",
         "label": "Decentralised Autonomous Organisation"
-      },
-      {
-        "id": "urn:ngm:class:federated-learning",
-        "label": "Federated Machine Learning"
       }
     ],
     "uses": [
@@ -143,12 +131,8 @@
         "label": "GDPR"
       },
       {
-        "id": "urn:ngm:class:w3-c-did-core",
+        "id": "urn:ngm:class:w3-c-did",
         "label": "W3C DID Core"
-      },
-      {
-        "id": "urn:ngm:class:solid",
-        "label": "W3C Solid"
       }
     ],
     "partOf": [],
@@ -297,8 +281,8 @@
         "label": "Distributed Collaboration"
       },
       {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
       }
     ],
     "contrastsWith": [
@@ -345,6 +329,12 @@
         "label": "Digital Twin"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:ai-infrastructure",
@@ -381,8 +371,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -435,5 +425,107 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://atproto.com/guides/overview"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/did-core/"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://solidproject.org/TR/oidc"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://solid.github.io/web-access-control-spec/"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://identity.foundation/didcomm-messaging/spec/"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/activitypub/"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://solidproject.org/TR/protocol"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/vc-data-model-2.0/"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://atproto.com/specs/repository"
+    },
+    {
+      "id": "10",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/2026/WD-lws10-core-20261116/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://linkedwebstorage.com/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.w3.org/2026/11/lws-wg-proposed-charter.html"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://theodi.org/news-and-events/news/odi-and-solid-come-together-to-give-individuals-greater-control-over-personal-data/"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.inrupt.com/blog/why-were-excited-about-solid-and-mcp"
+    },
+    {
+      "id": "16",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2024/1183/oj/eng"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.intesa.it/en/eidas-2-0-implementing-acts-where-we-stand-and-what-changes-for-businesses/"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.europarl.europa.eu/RegData/etudes/ATAG/2025/775915/EPRS_ATA(2025)775915_EN.pdf"
+    },
+    {
+      "id": "19",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2022/868/oj"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://mydata.org/wp-content/uploads/2025/10/Roadmap-for-Europe-MyDataGlobal-2025.pdf"
+    }
+  ]
 }

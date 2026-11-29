@@ -70,10 +70,6 @@
       {
         "id": "urn:ngm:class:decision-making",
         "label": "Decision Making"
-      },
-      {
-        "id": "urn:ngm:class:motion-planning",
-        "label": "Robot Motion Planning"
       }
     ],
     "dependsOn": [
@@ -145,10 +141,6 @@
       {
         "id": "urn:ngm:class:temporal-reasoning",
         "label": "Temporal Reasoning"
-      },
-      {
-        "id": "urn:ngm:class:planning-and-scheduling",
-        "label": "Scheduling"
       }
     ]
   },
@@ -212,10 +204,6 @@
       {
         "id": "urn:ngm:class:constraint-satisfaction",
         "label": "Constraint Satisfaction"
-      },
-      {
-        "id": "urn:ngm:class:search-algorithms",
-        "label": "Search Algorithms"
       },
       {
         "id": "urn:ngm:class:computational-infrastructure",
@@ -372,7 +360,7 @@
         "label": "Heuristic Search"
       },
       {
-        "id": "urn:ngm:class:multi-agent-systems",
+        "id": "urn:ngm:class:multi-agent-system",
         "label": "Multi-Agent Systems"
       },
       {
@@ -445,12 +433,16 @@
       "label": "Search Algorithm"
     },
     {
+      "slug": "sequential-decision-making",
+      "label": "Sequential Decision Making"
+    },
+    {
       "slug": "task-and-motion-planning",
       "label": "Task and Motion Planning"
     },
     {
-      "slug": "world-models",
-      "label": "World Models"
+      "slug": "world-model",
+      "label": "World Model"
     }
   ],
   "reviewBinding": {

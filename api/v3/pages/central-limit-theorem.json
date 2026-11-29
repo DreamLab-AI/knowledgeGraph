@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "The Central Limit Theorem states that, under broad conditions, the distribution of the sum or mean of a large number of independent, identically distributed random variables approaches a normal distribution regardless of the underlying distribution's shape. It explains the ubiquity of the Gaussian distribution and provides the theoretical basis for many inferential procedures, including confidence intervals and significance tests. It is foundational to statistics, machine learning, and Monte Carlo estimation.",
+  "definition": "The central limit theorem is a family of results in [[Probability Theory]] stating that the suitably centred and scaled sum of many independent random variables, each with finite variance and none dominating the total, is approximately normally distributed whatever the shape of the individual distributions. It explains why the Gaussian distribution recurs across the sciences and underpins confidence intervals, significance tests, Monte Carlo error estimates and the analysis of stochastic optimisation.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:probability-theory",
@@ -248,10 +248,6 @@
         "label": "Data Analysis"
       },
       {
-        "id": "urn:ngm:class:probability-theory",
-        "label": "Probability Theory"
-      },
-      {
         "id": "urn:ngm:class:uncertainty-quantification",
         "label": "Uncertainty Quantification"
       },
@@ -414,8 +410,8 @@
         "label": "Conformal Prediction"
       },
       {
-        "id": "urn:ngm:class:diffusion-models",
-        "label": "Diffusion Models"
+        "id": "urn:ngm:class:diffusion-model",
+        "label": "Diffusion Model"
       },
       {
         "id": "urn:ngm:class:financial-mathematics",
@@ -517,5 +513,52 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1007/BF01494395"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.2307/1990053"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/1111.6554"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/1301.2828"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1214/16-AOP1113"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1137/0330046"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://encyclopediaofmath.org/wiki/Bernstein-von_Mises_theorem"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.math.duke.edu/~rtd/PTE/PTE5_011119.pdf"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.math.uci.edu/~rvershyn/papers/HDP-book/HDP-book.html"
+    }
+  ]
 }

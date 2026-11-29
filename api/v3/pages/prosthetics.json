@@ -28,8 +28,8 @@
   "relationships": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:actuators",
-        "label": "Actuators"
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
       },
       {
         "id": "urn:ngm:class:sensor-fusion",
@@ -67,12 +67,12 @@
         "label": "Neural Interface"
       },
       {
-        "id": "urn:ngm:class:series-elastic-actuation",
+        "id": "urn:ngm:class:series-elastic-actuator",
         "label": "Series Elastic Actuation"
       },
       {
-        "id": "urn:ngm:class:actuators",
-        "label": "Actuators"
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
       }
     ],
     "supports": [
@@ -94,8 +94,8 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:robotic-manipulation",
-        "label": "Robotic Manipulation"
+        "id": "urn:ngm:class:manipulation",
+        "label": "Manipulation"
       }
     ]
   },
@@ -166,11 +166,6 @@
       "slug": "robotics"
     },
     {
-      "id": "urn:ngm:class:roboticsdomain",
-      "label": "RoboticsDomain",
-      "slug": "roboticsdomain"
-    },
-    {
       "id": "urn:ngm:class:ai-research-area",
       "label": "AI Research Area",
       "slug": "ai-research-area"
@@ -221,10 +216,6 @@
         "label": "Alternative Text"
       },
       {
-        "id": "urn:ngm:class:audio-description",
-        "label": "Audio Description"
-      },
-      {
         "id": "urn:ngm:class:focus-management",
         "label": "Focus Management"
       },
@@ -239,6 +230,10 @@
       {
         "id": "urn:ngm:class:operability",
         "label": "Operability"
+      },
+      {
+        "id": "urn:ngm:class:perceivability",
+        "label": "Perceivability"
       }
     ],
     "requires": [
@@ -327,8 +322,8 @@
         "label": "Operating System Accessibility APIs"
       },
       {
-        "id": "urn:ngm:class:web-standards",
-        "label": "Web Standards"
+        "id": "urn:ngm:class:web-standard",
+        "label": "Web Standard"
       },
       {
         "id": "urn:ngm:class:biomechanics",
@@ -429,12 +424,12 @@
         "label": "Augmented Reality"
       },
       {
-        "id": "urn:ngm:class:human-computer-interaction",
-        "label": "Human Computer Interaction"
+        "id": "urn:ngm:class:conversational-ai",
+        "label": "Conversational AI"
       },
       {
-        "id": "urn:ngm:class:virtual-reality",
-        "label": "Virtual Reality"
+        "id": "urn:ngm:class:human-computer-interaction",
+        "label": "Human Computer Interaction"
       }
     ],
     "uses": [
@@ -555,6 +550,10 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:cognitive-load",
+        "label": "Cognitive Load"
+      },
+      {
         "id": "urn:ngm:class:disability-rights",
         "label": "Disability Rights"
       },
@@ -581,27 +580,11 @@
       {
         "id": "urn:ngm:class:user-experience",
         "label": "User Experience"
-      },
-      {
-        "id": "urn:ngm:class:compliance-framework",
-        "label": "Compliance Framework"
       }
     ]
   },
   "wikilinks": [],
   "backlinks": [
-    {
-      "slug": "mechanical-component",
-      "label": "Mechanical Component"
-    },
-    {
-      "slug": "mechanical-component",
-      "label": "Mechanical Component"
-    },
-    {
-      "slug": "mechanical-component",
-      "label": "Mechanical Component"
-    },
     {
       "slug": "mechanical-component",
       "label": "Mechanical Component"

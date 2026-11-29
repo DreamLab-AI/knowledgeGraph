@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Computational Modelling is the use of mathematical formalisms implemented as computer programs to simulate the behaviour of real-world systems across domains such as physics, biology, economics, and climate science. A computational model translates theoretical assumptions into executable code so that hypotheses can be tested, predictions generated, and sensitivity analyses performed at scale. It forms the methodological backbone of simulation-based science and underpins modern AI training pipelines.",
+  "definition": "Computational modelling is the practice of expressing a real-world system as mathematical relations implemented in software, then running that software to explore the system's behaviour. Models of physical, biological, social and engineered systems are discretised, solved numerically, calibrated against data and checked for credibility, so that hypotheses can be tested and predictions made where experiments are costly, slow, dangerous or impossible. Since about 2017 it has increasingly combined classical numerical methods with machine learning.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-research-area",
@@ -78,6 +78,10 @@
       {
         "id": "urn:ngm:class:data-assimilation",
         "label": "Data Assimilation"
+      },
+      {
+        "id": "urn:ngm:class:computational-geometry",
+        "label": "Computational Geometry"
       }
     ],
     "requires": [
@@ -108,6 +112,14 @@
       {
         "id": "urn:ngm:class:mathematical-optimisation",
         "label": "Mathematical Optimisation"
+      },
+      {
+        "id": "urn:ngm:class:algorithm",
+        "label": "Algorithm"
+      },
+      {
+        "id": "urn:ngm:class:computational-geometry",
+        "label": "Computational Geometry"
       }
     ],
     "enables": [
@@ -150,6 +162,10 @@
       {
         "id": "urn:ngm:class:computational-biology",
         "label": "Computational Biology"
+      },
+      {
+        "id": "urn:ngm:class:physics-engine",
+        "label": "Physics Engine"
       }
     ],
     "dependsOn": [
@@ -202,6 +218,10 @@
       {
         "id": "urn:ngm:class:surrogate-model",
         "label": "Surrogate Model"
+      },
+      {
+        "id": "urn:ngm:class:algorithm",
+        "label": "Algorithm"
       }
     ],
     "contrastsWith": [
@@ -214,7 +234,12 @@
         "label": "Simulation"
       }
     ],
-    "bridgesTo": [],
+    "bridgesTo": [
+      {
+        "id": "urn:ngm:class:machine-learning",
+        "label": "Machine Learning"
+      }
+    ],
     "uses": [
       {
         "id": "urn:ngm:class:machine-learning",
@@ -263,6 +288,10 @@
       {
         "id": "urn:ngm:class:scientific-machine-learning",
         "label": "Scientific Machine Learning"
+      },
+      {
+        "id": "urn:ngm:class:algorithm",
+        "label": "Algorithm"
       }
     ],
     "supports": [
@@ -289,6 +318,10 @@
       {
         "id": "urn:ngm:class:deep-learning",
         "label": "Deep Learning"
+      },
+      {
+        "id": "urn:ngm:class:autonomous-vehicle-testing",
+        "label": "Autonomous Vehicle Testing"
       }
     ],
     "standardizedBy": [
@@ -297,15 +330,16 @@
         "label": "SIAM"
       }
     ],
-    "partOf": [],
+    "partOf": [
+      {
+        "id": "urn:ngm:class:simulation",
+        "label": "Simulation"
+      }
+    ],
     "relatedTo": [
       {
         "id": "urn:ngm:class:mathematical-optimisation",
         "label": "Mathematical Optimisation"
-      },
-      {
-        "id": "urn:ngm:class:scientific-machine-learning",
-        "label": "Scientific Machine Learning"
       },
       {
         "id": "urn:ngm:class:probabilistic-modelling",
@@ -334,6 +368,18 @@
       {
         "id": "urn:ngm:class:cellular-automata",
         "label": "Cellular Automata"
+      },
+      {
+        "id": "urn:ngm:class:simulation",
+        "label": "Simulation"
+      },
+      {
+        "id": "urn:ngm:class:spatial-computing",
+        "label": "Spatial Computing"
+      },
+      {
+        "id": "urn:ngm:class:perception-system",
+        "label": "Perception System"
       }
     ]
   },
@@ -412,20 +458,20 @@
         "label": "AI Infrastructure"
       },
       {
+        "id": "urn:ngm:class:neural-network-architecture",
+        "label": "Neural Network Architecture"
+      },
+      {
         "id": "urn:ngm:class:optimisation-algorithm",
         "label": "Optimisation Algorithm"
       },
       {
-        "id": "urn:ngm:class:dataset-curation",
-        "label": "Dataset Curation"
+        "id": "urn:ngm:class:data-curation",
+        "label": "Data Curation"
       },
       {
         "id": "urn:ngm:class:gpu-compute",
         "label": "GPU Compute"
-      },
-      {
-        "id": "urn:ngm:class:gradient-descent",
-        "label": "Gradient Descent"
       }
     ],
     "enables": [
@@ -454,12 +500,12 @@
         "label": "Scientific Computing"
       },
       {
-        "id": "urn:ngm:class:computer-vision",
-        "label": "Computer Vision"
+        "id": "urn:ngm:class:adaptive-npcs",
+        "label": "Adaptive NPCs"
       },
       {
-        "id": "urn:ngm:class:deep-learning",
-        "label": "Deep Learning"
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
       }
     ],
     "dependsOn": [
@@ -574,8 +620,8 @@
         "label": "Association Rule Learning"
       },
       {
-        "id": "urn:ngm:class:data-governance",
-        "label": "Data Governance"
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
       }
     ],
     "uses": [
@@ -648,8 +694,8 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -684,10 +730,6 @@
         "label": "Responsible AI"
       },
       {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
       },
@@ -700,8 +742,12 @@
         "label": "Knowledge Representation"
       },
       {
-        "id": "urn:ngm:class:drug-discovery-ai",
-        "label": "Drug Discovery AI"
+        "id": "urn:ngm:class:drug-discovery",
+        "label": "Drug Discovery"
+      },
+      {
+        "id": "urn:ngm:class:ai-application",
+        "label": "AI Application"
       }
     ]
   },
@@ -889,6 +935,10 @@
       "label": "Agent-Based Modelling"
     },
     {
+      "slug": "algorithm",
+      "label": "Algorithm"
+    },
+    {
       "slug": "cognitive-science",
       "label": "Cognitive Science"
     },
@@ -897,17 +947,148 @@
       "label": "Dataset"
     },
     {
+      "slug": "fluid-dynamics",
+      "label": "Fluid Dynamics"
+    },
+    {
+      "slug": "mathematical-model",
+      "label": "Mathematical Model"
+    },
+    {
+      "slug": "physics-informed-neural-network",
+      "label": "Physics-Informed Neural Network"
+    },
+    {
       "slug": "probabilistic-modelling",
       "label": "Probabilistic Modelling"
     },
     {
+      "slug": "siam",
+      "label": "SIAM"
+    },
+    {
+      "slug": "state-machine",
+      "label": "State Machine"
+    },
+    {
       "slug": "system-dynamics",
       "label": "System Dynamics"
+    },
+    {
+      "slug": "systems-biology",
+      "label": "Systems Biology"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1111/1467-9868.00294"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1063/1.1699114"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1063/1.1743957"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1029/94JC00572"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://www.accessdata.fda.gov/scrIpts/cdrh/cfdocs/cfStandards/detail.cfm?standard__identification_no=38534"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://www.fda.gov/media/154985/download"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/j.jcp.2018.10.045"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2010.08895"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1038/s42256-021-00302-5"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://iclr.cc/virtual/2021/poster/2837"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1073/pnas.1517384113"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.science.org/doi/10.1126/science.adi2336"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41586-025-09005-y"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.ecmwf.int/en/newsletter/186/news/machine-learning-services-ecmwf-new-capabilities-users"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.ecmwf.int/en/about/media-centre/news/2025/ecmwfs-ensemble-ai-forecasts-become-operational"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.ecmwf.int/en/about/media-centre/news/2026/2025-forecast-evaluation"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.ecmwf.int/en/forecasts/datasets/aifs-machine-learning-data"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.embl.org/news/science/alphafold-200-million/"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.top500.org/news/top500-leadership-holds-steady-new-system-turnover-falls-historic-low/"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.epcc.ed.ac.uk/hpc-services/archer2"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.archer2.ac.uk/"
+    }
+  ]
 }

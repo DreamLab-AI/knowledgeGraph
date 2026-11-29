@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "The computational process of finding a feasible path for a robot or autonomous agent to move from a start configuration to a goal configuration while avoiding obstacles and satisfying kinematic and dynamic constraints. It determines a sequence of configurations connecting start to goal in the robot's configuration space, and forms the foundational planning layer for navigation, manipulation, and autonomous systems.",
+  "definition": "Path planning is the computational problem of finding a collision-free path through a robot's configuration space from a start configuration to a goal configuration, usually while minimising a cost such as length or time. It is the geometric layer of motion planning: it fixes where the robot goes, and trajectory generation then decides when and how fast.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:motion-planning",
@@ -130,6 +130,34 @@
       {
         "id": "urn:ngm:class:dijkstra-algorithm",
         "label": "RB-1018-dijkstra-algorithm"
+      },
+      {
+        "id": "urn:ngm:class:a-star-algorithm",
+        "label": "A Star Algorithm"
+      },
+      {
+        "id": "urn:ngm:class:potential-field-method",
+        "label": "Potential Field Method"
+      },
+      {
+        "id": "urn:ngm:class:costmap",
+        "label": "Costmap"
+      },
+      {
+        "id": "urn:ngm:class:occupancy-grid",
+        "label": "Occupancy Grid"
+      },
+      {
+        "id": "urn:ngm:class:collision-detection",
+        "label": "Collision Detection"
+      },
+      {
+        "id": "urn:ngm:class:heuristic-search",
+        "label": "Heuristic Search"
+      },
+      {
+        "id": "urn:ngm:class:model-predictive-control",
+        "label": "Model Predictive Control"
       }
     ],
     "supports": [
@@ -146,12 +174,24 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
       },
       {
         "id": "urn:ngm:class:multi-robot-coordination",
         "label": "Multi-Robot Coordination"
+      },
+      {
+        "id": "urn:ngm:class:nav2",
+        "label": "Nav2"
+      },
+      {
+        "id": "urn:ngm:class:robot-operating-system",
+        "label": "Robot Operating System"
+      },
+      {
+        "id": "urn:ngm:class:kinematics",
+        "label": "Kinematics"
       }
     ]
   },
@@ -248,8 +288,8 @@
         "label": "Control Theory"
       },
       {
-        "id": "urn:ngm:class:actuators",
-        "label": "Actuators"
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
       },
       {
         "id": "urn:ngm:class:control-system",
@@ -260,8 +300,8 @@
         "label": "Kinematics"
       },
       {
-        "id": "urn:ngm:class:sensors",
-        "label": "Sensors"
+        "id": "urn:ngm:class:sensor",
+        "label": "Sensor"
       },
       {
         "id": "urn:ngm:class:agile-software-development",
@@ -286,8 +326,8 @@
         "label": "Human Robot Interaction"
       },
       {
-        "id": "urn:ngm:class:robotic-manipulation",
-        "label": "Robotic Manipulation"
+        "id": "urn:ngm:class:manipulation",
+        "label": "Manipulation"
       },
       {
         "id": "urn:ngm:class:autonomous-manufacturing",
@@ -374,11 +414,11 @@
         "label": "Computer Vision"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
-        "id": "urn:ngm:class:agents",
+        "id": "urn:ngm:class:agent",
         "label": "Intelligent Agents"
       },
       {
@@ -484,8 +524,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -499,10 +539,6 @@
       }
     ],
     "relatedTo": [
-      {
-        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
-        "label": "Simultaneous Localisation and Mapping"
-      },
       {
         "id": "urn:ngm:class:spacecraft-rendezvous",
         "label": "Spacecraft Rendezvous"
@@ -528,8 +564,12 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
+      },
+      {
+        "id": "urn:ngm:class:machine-vision",
+        "label": "Machine Vision"
       }
     ]
   },
@@ -689,5 +729,42 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "lavalle-planning-algorithms",
+      "rel": "reference",
+      "resource": "https://lavalle.pl/planning/"
+    },
+    {
+      "id": "kavraki-lavalle-motion-planning",
+      "rel": "reference",
+      "resource": "https://lavalle.pl/papers/KavLav08.pdf"
+    },
+    {
+      "id": "path-trajectory-planning-intro",
+      "rel": "reference",
+      "resource": "https://sage.cnpereading.com/doi/10.1177/17298806261446021"
+    },
+    {
+      "id": "path-planning-trends-pmc",
+      "rel": "reference",
+      "resource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11861809/"
+    },
+    {
+      "id": "sampling-based-survey-arxiv",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2304.14839"
+    },
+    {
+      "id": "simulation-review-pmc",
+      "rel": "reference",
+      "resource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11993688/"
+    },
+    {
+      "id": "mobile-navigation-survey",
+      "rel": "reference",
+      "resource": "https://link.springer.com/article/10.1007/s44443-025-00216-x"
+    }
+  ]
 }

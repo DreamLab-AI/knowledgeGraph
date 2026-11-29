@@ -24,8 +24,7 @@ enables:
   - urn:ngm:class:emissions-reduction
 bridgesTo:
   - urn:ngm:class:carbon-credit-token
-  - urn:ngm:class:distributed-ledger-technology
-  - urn:ngm:class:environmental-monitoring
+  - urn:ngm:class:distributed-ledger
   - urn:ngm:class:environmental-monitoring
 uses:
   - urn:ngm:class:carbon-credits
@@ -35,7 +34,6 @@ uses:
 standardizedBy:
   - urn:ngm:class:verified-carbon-standard
   - urn:ngm:class:gold-standard
-  - urn:ngm:class:icvcm-core-carbon-principles
   - urn:ngm:class:icvcm-core-carbon-principles
 relatedTo:
   - urn:ngm:class:emissions-trading-scheme

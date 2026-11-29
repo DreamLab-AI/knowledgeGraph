@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "DeepMind is an artificial intelligence research laboratory owned by Google (Alphabet), headquartered in London, known for pioneering work in reinforcement learning, deep learning, and scientific AI applications including AlphaGo, AlphaFold, Gemini, and Gato.",
+  "definition": "Google DeepMind is the London-headquartered artificial intelligence research laboratory of Alphabet, founded in 2010 as DeepMind Technologies and merged with Google's Brain team in 2023. It is known for combining deep learning with reinforcement learning in systems such as AlphaGo and AlphaZero, for the AlphaFold protein structure predictors that earned a share of the 2024 Nobel Prize in Chemistry, and for developing the Gemini family of multimodal foundation models.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-research-area",
@@ -140,10 +140,6 @@
         "label": "Scientific Discovery Acceleration"
       },
       {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
-      },
-      {
         "id": "urn:ngm:class:scientific-research",
         "label": "Scientific Research"
       },
@@ -154,10 +150,6 @@
       {
         "id": "urn:ngm:class:energy-optimization",
         "label": "Energy Optimisation"
-      },
-      {
-        "id": "urn:ngm:class:game-ai",
-        "label": "Game-Playing AI"
       },
       {
         "id": "urn:ngm:class:robotics-control",
@@ -226,10 +218,6 @@
         "label": "Meta AI"
       },
       {
-        "id": "urn:ngm:class:openai-research-organisation",
-        "label": "OpenAI"
-      },
-      {
         "id": "urn:ngm:class:anthropic",
         "label": "Anthropic"
       },
@@ -250,10 +238,6 @@
       {
         "id": "urn:ngm:class:materials-science-ai",
         "label": "Materials Science AI"
-      },
-      {
-        "id": "urn:ngm:class:energy-optimization",
-        "label": "Energy Optimisation"
       },
       {
         "id": "urn:ngm:class:nuclear-fusion",
@@ -321,10 +305,6 @@
       }
     ],
     "relatedTo": [
-      {
-        "id": "urn:ngm:class:artificial-intelligence",
-        "label": "Artificial Intelligence Research Laboratory"
-      },
       {
         "id": "urn:ngm:class:artificial-general-intelligence",
         "label": "Artificial General Intelligence"
@@ -528,13 +508,160 @@
       "label": "Collision Detection"
     },
     {
-      "slug": "variational-autoencoders",
-      "label": "Variational Autoencoders"
+      "slug": "variational-autoencoder",
+      "label": "Variational Autoencoder"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.bbc.com/news/technology-25908379"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/nature14236"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/nature16961"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/nature24270"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.science.org/doi/10.1126/science.aar6404"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41586-019-1724-z"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41586-020-03051-4"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41586-021-03819-2"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://alphafold.ebi.ac.uk/about"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.nobelprize.org/prizes/chemistry/2024/press-release/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41586-024-07487-w"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://blog.google/innovation-and-ai/technology/ai/april-ai-update/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2203.15556"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://blog.google/innovation-and-ai/technology/ai/google-gemini-ai/"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-1-pro/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon/"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-october-2026/"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://ai.google.dev/gemma/docs/core/model_card_4"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.science.org/doi/10.1126/science.adi2336"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41586-021-04301-9"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41586-023-06004-9"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41586-023-06924-6"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41586-023-06747-5"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://link.springer.com/article/10.1038/s41586-025-09833-y"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s43588-026-01103-9"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://deepmind.google/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://deepmind.google/blog/strengthening-our-partnership-with-the-uk-government-to-support-prosperity-and-security-in-the-ai-era/"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://www.bbc.com/news/technology-40483202"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://theairankings.com/google/"
+    }
+  ]
 }

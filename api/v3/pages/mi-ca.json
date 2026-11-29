@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "MiCA (Markets in Crypto-Assets Regulation, EU 2023/1114) is the European Union's comprehensive legal framework governing crypto-assets not already covered by existing financial services legislation such as MiFID II. It classifies crypto-assets into three categories \u2014 utility tokens, asset-referenced tokens (ARTs), and e-money tokens (EMTs) \u2014 imposing tiered obligations on issuers including mandatory white-paper disclosures, capital adequacy requirements, and reserve safeguards for stablecoins. Crypto-asset service providers (CASPs) \u2014 encompassing exchanges, custodians, portfolio managers, and advisers \u2014 must obtain authorisation from a national competent authority with passporting rights across the EU single market. MiCA entered into force in June 2023 with stablecoin provisions applying from June 2024 and the full CASP regime from December 2024, making it one of the world's first end-to-end crypto regulatory regimes.",
+  "definition": "MiCA, the Markets in Crypto-Assets Regulation (Regulation (EU) 2023/1114), is the European Union's directly applicable rulebook for crypto-assets that fall outside existing financial services law. It sets disclosure duties for issuers, specific regimes for stablecoin-like tokens, and an authorisation and passporting system for crypto-asset service providers, together with market abuse rules. It replaced a patchwork of national regimes with a single framework across the EU single market.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:infra-legal-and-regulatory",
@@ -39,6 +39,30 @@
       {
         "id": "urn:ngm:class:capital-adequacy",
         "label": "Capital Adequacy"
+      },
+      {
+        "id": "urn:ngm:class:regulatory-framework",
+        "label": "Regulatory Framework"
+      },
+      {
+        "id": "urn:ngm:class:aml-kyc-compliance",
+        "label": "AML KYC Compliance"
+      },
+      {
+        "id": "urn:ngm:class:crypto-asset-service-provider",
+        "label": "Crypto Asset Service Provider"
+      },
+      {
+        "id": "urn:ngm:class:compliance-framework",
+        "label": "Compliance Framework"
+      },
+      {
+        "id": "urn:ngm:class:regulatory-compliance",
+        "label": "Regulatory Compliance"
+      },
+      {
+        "id": "urn:ngm:class:securities-regulation",
+        "label": "Securities Regulation"
       }
     ],
     "enables": [
@@ -53,6 +77,22 @@
       {
         "id": "urn:ngm:class:market-integrity",
         "label": "Market Integrity"
+      },
+      {
+        "id": "urn:ngm:class:investor-protection",
+        "label": "Investor Protection"
+      },
+      {
+        "id": "urn:ngm:class:digital-asset-market",
+        "label": "Digital Asset Market"
+      },
+      {
+        "id": "urn:ngm:class:financial-stability",
+        "label": "Financial Stability"
+      },
+      {
+        "id": "urn:ngm:class:regulatory-compliance",
+        "label": "Regulatory Compliance"
       }
     ],
     "dependsOn": [
@@ -75,8 +115,12 @@
         "label": "Anti-Money Laundering"
       },
       {
-        "id": "urn:ngm:class:crypto-regulation",
-        "label": "Crypto-Asset Regulation"
+        "id": "urn:ngm:class:fatf-travel-rule",
+        "label": "FATF Travel Rule"
+      },
+      {
+        "id": "urn:ngm:class:financial-regulation",
+        "label": "EU Financial Regulation"
       }
     ],
     "contrastsWith": [
@@ -89,8 +133,20 @@
         "label": "SEC Crypto Regulation"
       },
       {
-        "id": "urn:ngm:class:crypto-regulation",
-        "label": "SEC Crypto Regulation"
+        "id": "urn:ngm:class:sec",
+        "label": "SEC Crypto Enforcement"
+      },
+      {
+        "id": "urn:ngm:class:defi-protocol",
+        "label": "DeFi Protocol"
+      },
+      {
+        "id": "urn:ngm:class:digital-regulation",
+        "label": "Digital Regulation"
+      },
+      {
+        "id": "urn:ngm:class:securities-regulation",
+        "label": "Securities Regulation"
       }
     ],
     "bridgesTo": [
@@ -99,12 +155,20 @@
         "label": "Blockchain"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       },
       {
         "id": "urn:ngm:class:central-bank-digital-currency",
         "label": "Central Bank Digital Currency"
+      },
+      {
+        "id": "urn:ngm:class:digital-asset-custody",
+        "label": "Digital Asset Custody"
+      },
+      {
+        "id": "urn:ngm:class:stablecoin",
+        "label": "Stablecoin"
       }
     ],
     "uses": [
@@ -115,6 +179,14 @@
       {
         "id": "urn:ngm:class:e-money-token",
         "label": "E-Money Token"
+      },
+      {
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
+      },
+      {
+        "id": "urn:ngm:class:stablecoin",
+        "label": "Stablecoin"
       }
     ],
     "supports": [
@@ -125,6 +197,14 @@
       {
         "id": "urn:ngm:class:decentralised-finance",
         "label": "Decentralised Finance"
+      },
+      {
+        "id": "urn:ngm:class:consumer-protection",
+        "label": "Consumer Protection"
+      },
+      {
+        "id": "urn:ngm:class:financial-stability",
+        "label": "Financial Stability"
       }
     ],
     "standardizedBy": [
@@ -139,6 +219,22 @@
       {
         "id": "urn:ngm:class:esma",
         "label": "ESMA"
+      },
+      {
+        "id": "urn:ngm:class:european-securities-and-markets-authority",
+        "label": "European Securities and Markets Authority"
+      },
+      {
+        "id": "urn:ngm:class:european-banking-authority",
+        "label": "European Banking Authority"
+      },
+      {
+        "id": "urn:ngm:class:european-commission",
+        "label": "European Commission"
+      },
+      {
+        "id": "urn:ngm:class:regulatory-framework",
+        "label": "Regulatory Framework"
       }
     ],
     "partOf": [
@@ -167,6 +263,46 @@
       {
         "id": "urn:ngm:class:transfer-of-funds-regulation",
         "label": "Transfer of Funds Regulation"
+      },
+      {
+        "id": "urn:ngm:class:crypto-regulation",
+        "label": "Crypto Regulation"
+      },
+      {
+        "id": "urn:ngm:class:anti-money-laundering",
+        "label": "Anti Money Laundering Directive"
+      },
+      {
+        "id": "urn:ngm:class:financial-regulation",
+        "label": "Financial Regulation"
+      },
+      {
+        "id": "urn:ngm:class:regulatory-compliance",
+        "label": "Regulatory Compliance"
+      },
+      {
+        "id": "urn:ngm:class:cryptocurrency",
+        "label": "Cryptocurrency"
+      },
+      {
+        "id": "urn:ngm:class:stablecoin-regulation",
+        "label": "Stablecoin Regulation"
+      },
+      {
+        "id": "urn:ngm:class:digital-asset",
+        "label": "Digital Asset"
+      },
+      {
+        "id": "urn:ngm:class:blockchain-compliance",
+        "label": "Blockchain Compliance"
+      },
+      {
+        "id": "urn:ngm:class:blockchain-analytics",
+        "label": "Blockchain Analytics"
+      },
+      {
+        "id": "urn:ngm:class:ethereum",
+        "label": "Ethereum"
       }
     ]
   },
@@ -211,8 +347,8 @@
         "label": "GDPR Compliance"
       },
       {
-        "id": "urn:ngm:class:intellectual-property-rights-framework",
-        "label": "Intellectual Property Rights Framework"
+        "id": "urn:ngm:class:intellectual-property-rights",
+        "label": "Intellectual Property Rights"
       },
       {
         "id": "urn:ngm:class:legal-framework",
@@ -275,16 +411,16 @@
         "label": "Distributed Collaboration"
       },
       {
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
+      },
+      {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
       },
       {
         "id": "urn:ngm:class:spatial-computing",
         "label": "Spatial Computing"
-      },
-      {
-        "id": "urn:ngm:class:autonomous-system",
-        "label": "Autonomous System"
       }
     ],
     "contrastsWith": [
@@ -315,6 +451,12 @@
         "label": "Telecollaboration"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:fault-tolerance",
@@ -335,8 +477,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -361,16 +503,16 @@
         "label": "Edge Computing"
       },
       {
-        "id": "urn:ngm:class:microservices",
-        "label": "Microservices"
+        "id": "urn:ngm:class:infra-computing-and-cloud",
+        "label": "Computing and Cloud"
       },
       {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
+        "id": "urn:ngm:class:infrastructure-as-code",
+        "label": "Infrastructure as Code"
       },
       {
-        "id": "urn:ngm:class:ai-technique",
-        "label": "AI Technique"
+        "id": "urn:ngm:class:kubernetes",
+        "label": "Kubernetes"
       }
     ]
   },
@@ -390,9 +532,45 @@
     {
       "slug": "regulation-eu-2023-1114-on-markets-in-crypto-assets",
       "label": "Regulation (EU) 2023/1114 on Markets in Crypto-Assets"
+    },
+    {
+      "slug": "regulatory-frameworks",
+      "label": "Regulatory Frameworks"
+    },
+    {
+      "slug": "investor-protection",
+      "label": "Investor Protection"
+    },
+    {
+      "slug": "crypto-regulation",
+      "label": "Crypto Regulation"
+    },
+    {
+      "slug": "https-eur-lex-europa-eu-legal-content-en-txt-uri-celex-3-a-32023-r-1114",
+      "label": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32023R1114"
+    },
+    {
+      "slug": "https-www-esma-europa-eu-esmas-activities-digital-finance-and-innovation-markets-crypto-assets-regulation-mica",
+      "label": "https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica"
+    },
+    {
+      "slug": "securities-regulation",
+      "label": "Securities Regulation"
+    },
+    {
+      "slug": "regulatory-compliance",
+      "label": "Regulatory Compliance"
     }
   ],
   "backlinks": [
+    {
+      "slug": "bc-0484-markets-in-crypto-assets",
+      "label": "BC-0484-markets-in-crypto-assets"
+    },
+    {
+      "slug": "bitcoin-environmental-issues",
+      "label": "Bitcoin Environmental Issues"
+    },
     {
       "slug": "compliance-monitoring",
       "label": "Compliance Monitoring"
@@ -402,24 +580,40 @@
       "label": "Cross Border Compliance"
     },
     {
-      "slug": "cryptocurrency",
-      "label": "Cryptocurrency"
+      "slug": "crypto-asset-service-provider",
+      "label": "Crypto Asset Service Provider"
     },
     {
       "slug": "cryptocurrency",
       "label": "Cryptocurrency"
+    },
+    {
+      "slug": "dao-legal-structures",
+      "label": "DAO Legal Structures"
     },
     {
       "slug": "decentralised-exchange",
       "label": "Decentralised Exchange"
     },
     {
+      "slug": "decentralised-finance",
+      "label": "decentralised finance"
+    },
+    {
       "slug": "enterprise-token-standards",
       "label": "Enterprise Token Standards"
     },
     {
+      "slug": "governance-token",
+      "label": "Governance Token"
+    },
+    {
       "slug": "green-blockchain-initiatives",
       "label": "Green Blockchain Initiatives"
+    },
+    {
+      "slug": "liquidity-provision",
+      "label": "Liquidity Provision"
     },
     {
       "slug": "money",
@@ -430,16 +624,48 @@
       "label": "OECD"
     },
     {
+      "slug": "privacy-preserving-blockchain",
+      "label": "Privacy Preserving Blockchain"
+    },
+    {
+      "slug": "proof-of-stake-sustainability",
+      "label": "Proof Of Stake Sustainability"
+    },
+    {
       "slug": "proof-of-work",
       "label": "Proof Of Work"
+    },
+    {
+      "slug": "regulatory-framework",
+      "label": "Regulatory Framework"
+    },
+    {
+      "slug": "regulatory-reporting",
+      "label": "Regulatory Reporting"
     },
     {
       "slug": "securities-regulation",
       "label": "Securities Regulation"
     },
     {
+      "slug": "stablecoin-regulation",
+      "label": "Stablecoin Regulation"
+    },
+    {
+      "slug": "stablecoin",
+      "label": "Stablecoin"
+    },
+    {
       "slug": "token",
       "label": "Token"
+    },
+    {
+      "slug": "travel-rule",
+      "label": "Travel Rule"
+    },
+    {
+      "slug": "treasury-management",
+      "label": "Treasury Management"
     },
     {
       "slug": "us-regulatory-framework",
@@ -462,5 +688,82 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2023/1114/oj"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.esma.europa.eu/sites/default/files/2024-12/ESMA75-453128700-1396_Statement_on_MiCA_transitional_measures.pdf"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.esma.europa.eu/sites/default/files/2026-04/ESMA75-113276571-1679_Statement_on_the_end_of_transitional_periods_under_MiCA.pdf"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.esma.europa.eu/sites/default/files/2026-06/ESMA75-113276571-1710_Public_Statement_MiCA_transitional_period_ends.pdf"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.consob.it/web/consob-and-its-activities/w/press-release-of-30-june-2026"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://github.com/CASP-Tracker/mica-register-data/commit/558a8c1"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://cryptobriefing.com/esma-overhaul-mica-crypto-register-2027/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/qanda_25_2894/QANDA_25_2894_EN.pdf"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.europarl.europa.eu/legislative-train/theme-a-new-plan-for-europe-s-sustainable-prosperity-and-competitiveness/file-market-integration-package-master-regulation"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.esma.europa.eu/sites/default/files/2025-12/ESMA71-545613100-2843_ESMA_welcomes_Commission_s_ambitious_proposal_on_market_integration_-_press_release.pdf"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.esma.europa.eu/sites/default/files/2026-09/ESMA75-113276571-1721_Response_to_the_EC_consultation_MiCA_regulation_review.pdf"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.esrb.europa.eu/pub/pdf/reports/esrb.report202510_cryptoassets.en.pdf"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.lw.com/en/markets-in-crypto-assets-regulation-tracker/mica-requirements-casps"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.centralbank.ie/consumer-hub/consumer-notices/warning-for-consumers-who-have-crypto-assets-with-unauthorised-crypto-asset-service-providers"
+    }
+  ]
 }

@@ -4,7 +4,7 @@ type: Class
 title: Quorum
 resource: urn:ngm:class:quorum
 domain: blockchain
-description: "A quorum is the minimum number or proportion of participants—nodes, validators, voters, or signers—that must concur or be present for a decision, transaction, or consensus round to be considered valid in a distributed system or governance process. In distributed computing, quorum systems are collections of node subsets with the intersection property: any two quorums share at least one member, prev"
+description: "A quorum is the minimum set or share of participants (replicas, validators, signers or voters) whose agreement makes a collective decision valid. In distributed systems, quorums are chosen so that any two overlap, which stops partitioned groups committing contradictory outcomes. In blockchains and DAOs the same idea appears as supermajority finality thresholds, m-of-n signing policies and minimum "
 maturity: established
 quality: 0.75
 is-a:
@@ -17,7 +17,6 @@ enables:
   - urn:ngm:class:fault-tolerance
   - urn:ngm:class:linearizability
   - urn:ngm:class:decentralised-decision-making
-  - urn:ngm:class:linearizability
 implements:
   - urn:ngm:class:paxos
   - urn:ngm:class:raft
@@ -27,12 +26,10 @@ contrastsWith:
   - urn:ngm:class:longest-chain-rule
 bridgesTo:
   - urn:ngm:class:federated-learning
-  - urn:ngm:class:distributed-ai-training
+  - urn:ngm:class:distributed-training
 uses:
   - urn:ngm:class:voting-mechanism
   - urn:ngm:class:consensus-protocol
-  - urn:ngm:class:threshold-signature-scheme
-  - urn:ngm:class:token-weighted-voting
   - urn:ngm:class:threshold-signature-scheme
   - urn:ngm:class:token-weighted-voting
 supports:
@@ -47,9 +44,12 @@ relatedTo:
   - urn:ngm:class:network-partition
   - urn:ngm:class:liveness
   - urn:ngm:class:safety
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:bc-governance-and-regulation
+  - urn:ngm:class:on-chain-voting
+  - urn:ngm:class:delegate-democracy
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Quorum
 
-A quorum is the minimum number or proportion of participants—nodes, validators, voters, or signers—that must concur or be present for a decision, transaction, or consensus round to be considered valid in a distributed system or governance process. In distributed computing, quorum systems are collections of node subsets with the intersection property: any two quorums share at least one member, preventing contradictory decisions across network partitions. In blockchain and DAO governance, quorum thresholds set the participation floor required before a vote or proposal carries binding weight, balancing decision liveness against resistance to minority capture. Threshold signature schemes and multi-signature wallets operationalise quorum as an m-of-n approval requirement that eliminates single points of failure in key custody.
+A quorum is the minimum set or share of participants (replicas, validators, signers or voters) whose agreement makes a collective decision valid. In distributed systems, quorums are chosen so that any two overlap, which stops partitioned groups committing contradictory outcomes. In blockchains and DAOs the same idea appears as supermajority finality thresholds, m-of-n signing policies and minimum voter turnout. Quorum size sets the trade-off between safety, liveness and resistance to capture.

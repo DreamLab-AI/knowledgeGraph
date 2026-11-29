@@ -4,7 +4,7 @@ type: Class
 title: Cryptography Security and Privacy
 resource: urn:ngm:class:cryptography-security-and-privacy
 domain: infrastructure
-description: Cryptography Security and Privacy denotes the cross-disciplinary infrastructure layer combining mathematical primitives (symmetric encryption AES-GCM/ChaCha20-Poly1305/ASCON-128 NIST lightweight finalist February 2023, hash functions SHA-2/SHA-3 Keccak/BLAKE3 throughput 6.8 GB/s single-thread, pa...
+description: Cryptography, security and privacy is the engineering discipline that turns mathematical hardness assumptions into practical guarantees of confidentiality, integrity, authenticity and privacy for digital systems. It covers the primitives (ciphers, hashes, signatures, key agreement), the protocols and hardware that compose them, the privacy-enhancing techniques built on top, and the standards, regu
 maturity: established
 quality: 0.52
 is-a:
@@ -26,7 +26,7 @@ hasPart:
   - urn:ngm:class:post-quantum-cryptography
   - urn:ngm:class:public-key-cryptography
   - urn:ngm:class:random-number-generation
-  - urn:ngm:class:secure-multi-party-computation
+  - urn:ngm:class:multi-party-computation
   - urn:ngm:class:symmetric-encryption
   - urn:ngm:class:zero-knowledge-proof
 requires:
@@ -47,7 +47,6 @@ enables:
   - urn:ngm:class:verifiable-computation
   - urn:ngm:class:confidential-computing
   - urn:ngm:class:non-repudiation
-  - urn:ngm:class:data-confidentiality
 dependsOn:
   - urn:ngm:class:number-theory
   - urn:ngm:class:lattice-cryptography
@@ -65,13 +64,11 @@ implements:
   - urn:ngm:class:schnorr-signature
   - urn:ngm:class:sha-3
   - urn:ngm:class:signal-protocol
-  - urn:ngm:class:nist-fips-205-slh-dsa-sphincs
+  - urn:ngm:class:nist-fips-205
   - urn:ngm:class:tls-1-3
   - urn:ngm:class:x25519
   - urn:ngm:class:ml-kem
   - urn:ngm:class:ml-dsa
-  - urn:ngm:class:nist-fips-205-slh-dsa-sphincs
-  - urn:ngm:class:schnorr-signatures
 contrastsWith:
   - urn:ngm:class:security-through-obscurity
   - urn:ngm:class:plaintext-communication
@@ -85,7 +82,7 @@ uses:
   - urn:ngm:class:hardware-security-module
   - urn:ngm:class:modular-arithmetic
   - urn:ngm:class:secure-enclave
-  - urn:ngm:class:polynomial-commitments
+  - urn:ngm:class:polynomial-commitment
   - urn:ngm:class:constant-time-programming
 supports:
   - urn:ngm:class:decentralised-finance
@@ -106,7 +103,6 @@ standardizedBy:
   - urn:ngm:class:irtf
   - urn:ngm:class:etsi-quantum-safe-cryptography
   - urn:ngm:class:anssi-france
-  - urn:ngm:class:ncsc
 relatedTo:
   - urn:ngm:class:digital-forensics
   - urn:ngm:class:formal-verification
@@ -115,9 +111,9 @@ relatedTo:
   - urn:ngm:class:steganography
   - urn:ngm:class:threat-modelling
   - urn:ngm:class:cybersecurity
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:48:39Z"}
 ---
 
 # Cryptography Security and Privacy
 
-Cryptography Security and Privacy denotes the cross-disciplinary infrastructure layer combining mathematical primitives (symmetric encryption AES-GCM/ChaCha20-Poly1305/ASCON-128 NIST lightweight finalist February 2023, hash functions SHA-2/SHA-3 Keccak/BLAKE3 throughput 6.8 GB/s single-thread, pa...
+Cryptography, security and privacy is the engineering discipline that turns mathematical hardness assumptions into practical guarantees of confidentiality, integrity, authenticity and privacy for digital systems. It covers the primitives (ciphers, hashes, signatures, key agreement), the protocols and hardware that compose them, the privacy-enhancing techniques built on top, and the standards, regulation and implementation practice that decide whether a design survives contact with real adversaries.

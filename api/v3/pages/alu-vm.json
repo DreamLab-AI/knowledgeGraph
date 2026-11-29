@@ -57,8 +57,8 @@
         "label": "RGB and Client Side Validation"
       },
       {
-        "id": "urn:ngm:class:layer-2-solutions",
-        "label": "Layer 2 Solutions"
+        "id": "urn:ngm:class:layer2",
+        "label": "Layer 2"
       }
     ]
   },
@@ -105,10 +105,6 @@
         "label": "Network Infrastructure"
       },
       {
-        "id": "urn:ngm:class:networking-infrastructure",
-        "label": "Networking Infrastructure"
-      },
-      {
         "id": "urn:ngm:class:storage-infrastructure",
         "label": "Storage Infrastructure"
       },
@@ -127,6 +123,10 @@
       {
         "id": "urn:ngm:class:edge-computing",
         "label": "Edge Computing"
+      },
+      {
+        "id": "urn:ngm:class:fpga",
+        "label": "FPGA"
       }
     ],
     "requires": [
@@ -193,8 +193,8 @@
         "label": "Distributed Collaboration"
       },
       {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
       }
     ],
     "implements": [
@@ -271,6 +271,10 @@
       {
         "id": "urn:ngm:class:opcodes",
         "label": "Opcode"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -309,14 +313,14 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
       {
-        "id": "urn:ngm:class:blockchain-node",
-        "label": "Blockchain Node"
+        "id": "urn:ngm:class:node",
+        "label": "Node"
       }
     ],
     "relatedTo": [

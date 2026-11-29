@@ -77,8 +77,8 @@
     "standardizedBy": [],
     "partOf": [
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       }
     ],
     "relatedTo": [
@@ -98,9 +98,9 @@
   },
   "inferredSuperClasses": [
     {
-      "id": "urn:ngm:class:distributed-system-architecture",
-      "label": "Distributed System Architecture",
-      "slug": "distributed-system-architecture"
+      "id": "urn:ngm:class:distributed-architecture",
+      "label": "Distributed Architecture",
+      "slug": "distributed-architecture"
     },
     {
       "id": "urn:ngm:class:sc-platform-and-environment",
@@ -108,24 +108,9 @@
       "slug": "sc-platform-and-environment"
     },
     {
-      "id": "urn:ngm:class:system-architecture",
-      "label": "System Architecture",
-      "slug": "system-architecture"
-    },
-    {
-      "id": "urn:ngm:class:software-architecture",
-      "label": "Software Architecture",
-      "slug": "software-architecture"
-    },
-    {
       "id": "urn:ngm:class:spatial-computing",
       "label": "Spatial Computing",
       "slug": "spatial-computing"
-    },
-    {
-      "id": "urn:ngm:class:ai-infrastructure",
-      "label": "AI Infrastructure",
-      "slug": "ai-infrastructure"
     },
     {
       "id": "urn:ngm:class:human-computer-interaction",
@@ -138,29 +123,9 @@
       "slug": "ai-research-area"
     },
     {
-      "id": "urn:ngm:class:cat-ai-infrastructure",
-      "label": "AI Infrastructure (Artificial Intelligence)",
-      "slug": "cat-ai-infrastructure"
-    },
-    {
-      "id": "urn:ngm:class:digital-infrastructure",
-      "label": "Digital Infrastructure",
-      "slug": "digital-infrastructure"
-    },
-    {
       "id": "urn:ngm:class:artificial-intelligence",
       "label": "Artificial Intelligence",
       "slug": "artificial-intelligence"
-    },
-    {
-      "id": "urn:ngm:class:infra-computing-and-cloud",
-      "label": "Computing and Cloud",
-      "slug": "infra-computing-and-cloud"
-    },
-    {
-      "id": "urn:ngm:class:infrastructure",
-      "label": "Infrastructure",
-      "slug": "infrastructure"
     }
   ],
   "inheritedRelations": {
@@ -174,28 +139,28 @@
         "label": "Service Registration"
       },
       {
-        "id": "urn:ngm:class:edge-computing",
-        "label": "Edge Computing"
+        "id": "urn:ngm:class:consensus-protocol",
+        "label": "Consensus Protocol"
       },
       {
-        "id": "urn:ngm:class:game-engine",
-        "label": "Game Engine"
+        "id": "urn:ngm:class:distributed-nodes",
+        "label": "Distributed Nodes"
       },
       {
-        "id": "urn:ngm:class:middleware",
-        "label": "Middleware"
+        "id": "urn:ngm:class:load-balancing",
+        "label": "Load Balancing"
       },
       {
-        "id": "urn:ngm:class:mixed-reality-platform",
-        "label": "Mixed Reality Platform"
+        "id": "urn:ngm:class:network-topology",
+        "label": "Network Topology"
       },
       {
-        "id": "urn:ngm:class:operating-system",
-        "label": "Operating System"
+        "id": "urn:ngm:class:replication-strategy",
+        "label": "Replication Strategy"
       },
       {
-        "id": "urn:ngm:class:rendering-engine",
-        "label": "Rendering Engine"
+        "id": "urn:ngm:class:state-synchronisation",
+        "label": "State Synchronization"
       }
     ],
     "requires": [
@@ -204,24 +169,20 @@
         "label": "Network Addressing"
       },
       {
-        "id": "urn:ngm:class:container-orchestration",
-        "label": "Container Orchestration"
+        "id": "urn:ngm:class:distributed-consensus",
+        "label": "Distributed Consensus"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:fault-tolerance",
+        "label": "Fault Tolerance"
       },
       {
-        "id": "urn:ngm:class:edge-computing",
-        "label": "Edge Computing"
+        "id": "urn:ngm:class:network-infrastructure",
+        "label": "Network Infrastructure"
       },
       {
-        "id": "urn:ngm:class:networking",
-        "label": "Networking"
-      },
-      {
-        "id": "urn:ngm:class:data-pipeline",
-        "label": "Data Pipeline"
+        "id": "urn:ngm:class:synchronization-protocol",
+        "label": "Synchronization Protocol"
       },
       {
         "id": "urn:ngm:class:depth-sensing",
@@ -230,6 +191,10 @@
       {
         "id": "urn:ngm:class:low-latency",
         "label": "Low Latency"
+      },
+      {
+        "id": "urn:ngm:class:real-time-rendering",
+        "label": "Real-Time Rendering"
       }
     ],
     "enables": [
@@ -250,20 +215,20 @@
         "label": "Zero-Downtime Deployment"
       },
       {
+        "id": "urn:ngm:class:decentralisation",
+        "label": "Decentralisation"
+      },
+      {
+        "id": "urn:ngm:class:geographic-distribution",
+        "label": "Geographic Distribution"
+      },
+      {
+        "id": "urn:ngm:class:high-availability",
+        "label": "High Availability"
+      },
+      {
         "id": "urn:ngm:class:metaverse-infrastructure",
         "label": "Metaverse Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:open-xr",
-        "label": "OpenXR"
-      },
-      {
-        "id": "urn:ngm:class:spatial-computing",
-        "label": "Spatial Computing"
-      },
-      {
-        "id": "urn:ngm:class:autoscaling",
-        "label": "Autoscaling"
       }
     ],
     "dependsOn": [
@@ -280,50 +245,16 @@
         "label": "Load Balancing"
       },
       {
-        "id": "urn:ngm:class:cloud-computing",
-        "label": "Cloud Computing"
+        "id": "urn:ngm:class:cap-theorem",
+        "label": "CAP Theorem"
       },
       {
-        "id": "urn:ngm:class:infrastructure-as-code",
-        "label": "Infrastructure as Code"
+        "id": "urn:ngm:class:distributed-systems-theory",
+        "label": "Distributed Systems Theory"
       },
       {
-        "id": "urn:ngm:class:service-mesh",
-        "label": "Service Mesh"
-      },
-      {
-        "id": "urn:ngm:class:containerisation",
-        "label": "Containerisation"
-      },
-      {
-        "id": "urn:ngm:class:data-centre",
-        "label": "Data Centre"
-      }
-    ],
-    "implements": [
-      {
-        "id": "urn:ngm:class:fault-tolerance",
-        "label": "Fault Tolerance"
-      },
-      {
-        "id": "urn:ngm:class:multi-tenancy",
-        "label": "Multi-Tenancy"
-      },
-      {
-        "id": "urn:ngm:class:design-pattern",
-        "label": "Design Pattern"
-      },
-      {
-        "id": "urn:ngm:class:event-driven-architecture",
-        "label": "Event Driven Architecture"
-      },
-      {
-        "id": "urn:ngm:class:containerisation",
-        "label": "Containerisation"
-      },
-      {
-        "id": "urn:ngm:class:infrastructure-as-code",
-        "label": "Infrastructure as Code"
+        "id": "urn:ngm:class:peer-to-peer-network",
+        "label": "Peer-to-Peer Networking"
       }
     ],
     "contrastsWith": [
@@ -336,24 +267,12 @@
         "label": "Monolithic Architecture"
       },
       {
-        "id": "urn:ngm:class:model-architecture",
-        "label": "Model Architecture"
-      },
-      {
         "id": "urn:ngm:class:pervasive-computing",
         "label": "Pervasive Computing"
       },
       {
-        "id": "urn:ngm:class:general-purpose-computing",
-        "label": "General-Purpose Computing"
-      },
-      {
         "id": "urn:ngm:class:autonomous-agent",
         "label": "Autonomous Agent"
-      },
-      {
-        "id": "urn:ngm:class:application-layer",
-        "label": "Application Layer"
       }
     ],
     "bridgesTo": [
@@ -370,24 +289,24 @@
         "label": "Autonomous Robot"
       },
       {
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
+      },
+      {
         "id": "urn:ngm:class:system-architecture",
         "label": "System Architecture"
       },
       {
-        "id": "urn:ngm:class:ai-safety",
-        "label": "AI Safety"
+        "id": "urn:ngm:class:3-d-reconstruction",
+        "label": "3D Reconstruction"
       },
       {
-        "id": "urn:ngm:class:data-governance",
-        "label": "Data Governance"
+        "id": "urn:ngm:class:earth-observation-and-geospatial-sensing",
+        "label": "Earth Observation and Geospatial Sensing"
       },
       {
-        "id": "urn:ngm:class:devops",
-        "label": "DevOps"
-      },
-      {
-        "id": "urn:ngm:class:infrastructure-as-code",
-        "label": "Infrastructure as Code"
+        "id": "urn:ngm:class:extended-reality",
+        "label": "Extended Reality"
       }
     ],
     "uses": [
@@ -404,10 +323,6 @@
         "label": "Service Mesh"
       },
       {
-        "id": "urn:ngm:class:message-queue",
-        "label": "Message Queue"
-      },
-      {
         "id": "urn:ngm:class:computer-vision",
         "label": "Computer Vision"
       },
@@ -422,6 +337,10 @@
       {
         "id": "urn:ngm:class:gpu-computing",
         "label": "GPU Computing"
+      },
+      {
+        "id": "urn:ngm:class:hand-tracking",
+        "label": "Hand Tracking"
       }
     ],
     "supports": [
@@ -434,28 +353,12 @@
         "label": "Distributed System"
       },
       {
-        "id": "urn:ngm:class:devops",
-        "label": "DevOps"
+        "id": "urn:ngm:class:ai-ethics",
+        "label": "AI Ethics"
       },
       {
-        "id": "urn:ngm:class:mlops",
-        "label": "MLOps"
-      },
-      {
-        "id": "urn:ngm:class:knowledge-graph",
-        "label": "Knowledge Graph"
-      },
-      {
-        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
-        "label": "Machine Learning Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:artificial-intelligence",
-        "label": "Artificial Intelligence"
-      },
-      {
-        "id": "urn:ngm:class:deep-learning",
-        "label": "Deep Learning"
+        "id": "urn:ngm:class:explainable-ai",
+        "label": "Explainable AI"
       }
     ],
     "standardizedBy": [
@@ -466,26 +369,6 @@
       {
         "id": "urn:ngm:class:web-xr",
         "label": "WebXR"
-      },
-      {
-        "id": "urn:ngm:class:cloud-native-computing-foundation",
-        "label": "Cloud Native Computing Foundation"
-      },
-      {
-        "id": "urn:ngm:class:ieee",
-        "label": "IEEE"
-      },
-      {
-        "id": "urn:ngm:class:ietf",
-        "label": "IETF"
-      },
-      {
-        "id": "urn:ngm:class:iso-iec",
-        "label": "ISO/IEC"
-      },
-      {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
       }
     ],
     "partOf": [
@@ -494,12 +377,16 @@
         "label": "Cloud-Native Computing"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
-        "id": "urn:ngm:class:software-engineering",
-        "label": "Software Engineering"
+        "id": "urn:ngm:class:reference-architecture",
+        "label": "Reference Architecture"
+      },
+      {
+        "id": "urn:ngm:class:system-architecture",
+        "label": "System Architecture"
       }
     ],
     "relatedTo": [
@@ -512,12 +399,16 @@
         "label": "Configuration Management"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:sidecar-proxy",
         "label": "Sidecar Proxy"
+      },
+      {
+        "id": "urn:ngm:class:system-architecture",
+        "label": "System Architecture"
       },
       {
         "id": "urn:ngm:class:sc-display-and-rendering",
@@ -530,10 +421,6 @@
       {
         "id": "urn:ngm:class:sc-standards-and-interop",
         "label": "Standards and Interoperability"
-      },
-      {
-        "id": "urn:ngm:class:kubernetes",
-        "label": "Kubernetes"
       }
     ]
   },

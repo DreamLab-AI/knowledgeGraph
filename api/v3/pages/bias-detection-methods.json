@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Bias Detection Methods are systematic analytical techniques for identifying algorithmic bias in AI systems through statistical hypothesis testing, fairness audits, counterfactual analysis, intersectional evaluation, and causal inference. These methods examine model predictions across protected demographic groups to detect disparate impacts, unequal error rates, and discriminatory patterns, producing bias audit reports that document severity, affected populations, and regulatory compliance status.",
+  "definition": "Bias detection methods are the statistical, causal and qualitative techniques used to find out whether an AI or machine-learning system treats demographic groups unequally. They compare data, predictions and error rates across protected groups, probe models with counterfactual inputs, and test whether differences are larger than chance would explain. The results form audit evidence that supports mitigation, accountability and compliance with anti-discrimination and AI regulation.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-governance-and-ethics",
@@ -86,10 +86,6 @@
         "label": "Protected Attributes"
       },
       {
-        "id": "urn:ngm:class:statistical-testing",
-        "label": "Statistical Significance Testing"
-      },
-      {
         "id": "urn:ngm:class:training-data",
         "label": "Training Data"
       },
@@ -112,7 +108,7 @@
         "label": "Bias Mitigation"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
+        "id": "urn:ngm:class:fairness",
         "label": "AI Fairness Certification"
       },
       {
@@ -136,8 +132,8 @@
         "label": "Algorithmic Transparency"
       },
       {
-        "id": "urn:ngm:class:algorithmic-impact-assessment",
-        "label": "Algorithmic Impact Assessment"
+        "id": "urn:ngm:class:ai-impact-assessment",
+        "label": "AI Impact Assessment"
       },
       {
         "id": "urn:ngm:class:explainability",
@@ -172,8 +168,8 @@
         "label": "Fairness Assessment"
       },
       {
-        "id": "urn:ngm:class:algorithmic-impact-assessment",
-        "label": "Algorithmic Impact Assessment"
+        "id": "urn:ngm:class:ai-impact-assessment",
+        "label": "AI Impact Assessment"
       },
       {
         "id": "urn:ngm:class:bias-and-fairness",
@@ -181,10 +177,6 @@
       }
     ],
     "contrastsWith": [
-      {
-        "id": "urn:ngm:class:bias",
-        "label": "Bias Amplification"
-      },
       {
         "id": "urn:ngm:class:bias",
         "label": "Bias Amplification"
@@ -256,8 +248,8 @@
     ],
     "supports": [
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
+        "id": "urn:ngm:class:fairness",
+        "label": "Fairness"
       },
       {
         "id": "urn:ngm:class:responsible-ai",
@@ -399,10 +391,6 @@
         "label": "AI Ethics"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
-      },
-      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
       },
@@ -421,6 +409,10 @@
       {
         "id": "urn:ngm:class:algorithmic-accountability",
         "label": "Algorithmic Accountability"
+      },
+      {
+        "id": "urn:ngm:class:fairness",
+        "label": "Fairness"
       }
     ],
     "requires": [
@@ -579,6 +571,10 @@
       {
         "id": "urn:ngm:class:statistical-testing",
         "label": "Statistical Testing"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -645,8 +641,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -659,12 +655,12 @@
         "label": "AI Governance Framework"
       },
       {
-        "id": "urn:ngm:class:ai-transparency-framework",
-        "label": "Ai Transparency Framework"
+        "id": "urn:ngm:class:transparency",
+        "label": "Transparency"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
+        "id": "urn:ngm:class:fairness",
+        "label": "Fairness"
       },
       {
         "id": "urn:ngm:class:ai-governance",
@@ -714,11 +710,167 @@
     {
       "slug": "bias-in-large-language-models",
       "label": "Bias in Large Language Models"
+    },
+    {
+      "slug": "face-detection",
+      "label": "Face Detection"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://supreme.justia.com/cases/federal/us/401/424/"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://www.law.cornell.edu/cfr/text/29/1607.4"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1301.6822"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.propublica.org/article/machine-bias-risk-assessments-in-criminal-sentencing"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "http://proceedings.mlr.press/v81/buolamwini18a.html"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.science.org/doi/10.1126/science.aax2342"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1703.00056"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1610.02413"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1104.3913"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1703.06856"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1711.05144"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://github.com/fairlearn/fairlearn/releases/tag/v0.15.0"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "http://www.datasciencepublicpolicy.org/our-work/tools-guides/aequitas/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1810.01943"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1803.09010"
+    },
+    {
+      "id": "16",
+      "rel": "standard",
+      "resource": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.1270.pdf"
+    },
+    {
+      "id": "17",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/77607.html"
+    },
+    {
+      "id": "18",
+      "rel": "standard",
+      "resource": "https://standards.ieee.org/ieee/7003/6980/"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1804.06876"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2110.08193"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2009.11462"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/3287560.3287598"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1908.09635"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://www.europarl.europa.eu/legislative-train/spotlight-Simplification%202024-2029/file-digital-omnibus-on-ai"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://www.orrick.com/en/Insights/2026/07/EU-AI-Act-Update-Digital-Omnibus-Finalizes-8-Compliance-Changes"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://www.edpb.europa.eu/system/files/2026-04/edpb_edps_jointopinion_202601_proposal_ai-omnibus_en.pdf"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/automated-decision-making/"
+    },
+    {
+      "id": "28",
+      "rel": "standard",
+      "resource": "https://www.legislation.gov.uk/uksi/2026/425/pdfs/uksiem_20260425_en_001.pdf"
+    },
+    {
+      "id": "29",
+      "rel": "standard",
+      "resource": "https://www.legislation.gov.uk/ukpga/2010/15/section/19"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://fairmlbook.org/"
+    }
+  ]
 }

@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: LyCORIS
 resource: urn:ngm:class:ly-coris
-domain: ai
+domain: artificial-intelligence
 description: LyCORIS (Lora beYond Conventional methods, Other Rank adaptation Implementations for Stable diffusion) is an open-source library implementing a family of parameter-efficient fine-tuning methods for diffusion and other models that extend beyond standard low-rank adaptation. It includes techniques such as LoHa (Hadamard-product decomposition), LoKr (Kronecker-product decomposition), and full or conv
 maturity: emerging
 quality: 0.8

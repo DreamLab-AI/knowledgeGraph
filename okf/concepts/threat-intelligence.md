@@ -12,7 +12,6 @@ is-a:
 hasPart:
   - urn:ngm:class:threat-actor
   - urn:ngm:class:indicators-of-compromise
-  - urn:ngm:class:threat-actor
   - urn:ngm:class:vulnerability-intelligence
   - urn:ngm:class:malware-analysis
 requires:
@@ -39,12 +38,11 @@ uses:
   - urn:ngm:class:natural-language-processing
   - urn:ngm:class:graph-database
 supports:
-  - urn:ngm:class:security-information-and-event-management
+  - urn:ngm:class:siem
   - urn:ngm:class:endpoint-detection-and-response
 standardizedBy:
   - urn:ngm:class:oasis
   - urn:ngm:class:mitre-corporation
-  - urn:ngm:class:oasis
 partOf:
   - urn:ngm:class:information-security
 relatedTo:

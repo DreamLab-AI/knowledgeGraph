@@ -74,8 +74,8 @@
         "label": "Neural Radiance Field"
       },
       {
-        "id": "urn:ngm:class:gaussian-splatting",
-        "label": "Gaussian Splatting"
+        "id": "urn:ngm:class:3-d-gaussian-splatting",
+        "label": "3D Gaussian Splatting"
       }
     ],
     "supports": [],
@@ -145,8 +145,8 @@
         "label": "Display Technology"
       },
       {
-        "id": "urn:ngm:class:low-latency-networking",
-        "label": "Low-Latency Networking"
+        "id": "urn:ngm:class:low-latency-network",
+        "label": "Low-Latency Network"
       },
       {
         "id": "urn:ngm:class:real-time-communication",
@@ -261,8 +261,8 @@
         "label": "Decentralised Autonomous Organisation"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:spatial-computing",
@@ -408,8 +408,8 @@
       "label": "3D Gaussian Splatting"
     },
     {
-      "slug": "neural-radiance-fields",
-      "label": "Neural Radiance Fields"
+      "slug": "neural-radiance-field",
+      "label": "Neural Radiance Field"
     }
   ],
   "reviewBinding": {

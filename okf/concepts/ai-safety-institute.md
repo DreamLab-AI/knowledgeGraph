@@ -11,7 +11,7 @@ is-a:
   - urn:ngm:class:ai-safety
 requires:
   - urn:ngm:class:frontier-ai
-  - urn:ngm:class:ai-evaluation
+  - urn:ngm:class:model-evaluation
 enables:
   - urn:ngm:class:ai-alignment
   - urn:ngm:class:ai-policy
@@ -32,7 +32,6 @@ supports:
   - urn:ngm:class:ai-regulation
 partOf:
   - urn:ngm:class:ai-governance
-  - urn:ngm:class:ai-policy
   - urn:ngm:class:ai-policy
 relatedTo:
   - urn:ngm:class:existential-ai-risk

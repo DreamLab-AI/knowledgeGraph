@@ -4,7 +4,7 @@ type: Class
 title: Probabilistic Model
 resource: urn:ngm:class:probabilistic-model
 domain: artificial-intelligence
-description: ProbabilisticModel is an owl:Class within the artificial-intelligence domain representing any computational or mathematical framework that explicitly represents uncertainty over random variables through probability distributions, enabling principled inference, prediction, and decision-making unde...
+description: A probabilistic model is a mathematical or computational model that represents unknown or variable quantities as random variables and specifies a joint probability distribution over them, typically over observed data and latent variables or parameters, so that prediction and inference are made by computing conditional and marginal distributions, such as the posterior, rather than single point valu
 maturity: established
 quality: 0.52
 is-a:
@@ -25,7 +25,7 @@ hasPart:
   - urn:ngm:class:nonconformity-score
 requires:
   - urn:ngm:class:automatic-differentiation
-  - urn:ngm:class:computational-graph
+  - urn:ngm:class:computation-graph
   - urn:ngm:class:measure-theory
   - urn:ngm:class:monte-carlo-methods
   - urn:ngm:class:numerical-linear-algebra
@@ -42,7 +42,7 @@ enables:
 dependsOn:
   - urn:ngm:class:information-theory
   - urn:ngm:class:graphical-model-theory
-  - urn:ngm:class:stochastic-processes
+  - urn:ngm:class:stochastic-process
   - urn:ngm:class:functional-analysis
   - urn:ngm:class:computational-statistics
   - urn:ngm:class:differential-geometry
@@ -66,10 +66,9 @@ uses:
   - urn:ngm:class:diffusion-model
   - urn:ngm:class:gaussian-process
   - urn:ngm:class:hamiltonian-monte-carlo
-  - urn:ngm:class:normalising-flows
-  - urn:ngm:class:variational-autoencoders
-  - urn:ngm:class:particle-filter
+  - urn:ngm:class:normalising-flow
   - urn:ngm:class:variational-autoencoder
+  - urn:ngm:class:particle-filter
 supports:
   - urn:ngm:class:autonomous-system
   - urn:ngm:class:climate-modelling
@@ -91,13 +90,16 @@ relatedTo:
   - urn:ngm:class:conformal-prediction
   - urn:ngm:class:gaussian-process
   - urn:ngm:class:graphical-model
-  - urn:ngm:class:normalising-flows
+  - urn:ngm:class:normalising-flow
   - urn:ngm:class:causal-model
   - urn:ngm:class:score-based-diffusion
   - urn:ngm:class:uncertainty-quantification
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:probabilistic-modelling
+  - urn:ngm:class:statistical-model
+  - urn:ngm:class:probability-distribution
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:30:00Z"}
 ---
 
 # Probabilistic Model
 
-ProbabilisticModel is an owl:Class within the artificial-intelligence domain representing any computational or mathematical framework that explicitly represents uncertainty over random variables through probability distributions, enabling principled inference, prediction, and decision-making unde...
+A probabilistic model is a mathematical or computational model that represents unknown or variable quantities as random variables and specifies a joint probability distribution over them, typically over observed data and latent variables or parameters, so that prediction and inference are made by computing conditional and marginal distributions, such as the posterior, rather than single point values. Bayesian networks, Markov random fields, hidden Markov models, Gaussian processes and variational autoencoders are familiar examples.

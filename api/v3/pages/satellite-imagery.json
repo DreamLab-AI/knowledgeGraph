@@ -186,8 +186,8 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:geospatial-information",
-        "label": "Geospatial Information"
+        "id": "urn:ngm:class:geospatial-data",
+        "label": "Geospatial Data"
       },
       {
         "id": "urn:ngm:class:sensor-fusion",
@@ -371,10 +371,6 @@
     {
       "slug": "ocean-freight",
       "label": "Ocean Freight"
-    },
-    {
-      "slug": "x402-and-l402-payment-protocols",
-      "label": "x402 and l402 payment protocols"
     },
     {
       "slug": "x402-and-l402-payment-protocols",

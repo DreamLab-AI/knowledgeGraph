@@ -46,20 +46,15 @@
         "label": "Interoperability"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "uses": [],
     "supports": [],
     "standardizedBy": [],
     "partOf": [],
-    "relatedTo": [
-      {
-        "id": "urn:ngm:class:earth-observation-data-quality",
-        "label": "Earth Observation Data Quality"
-      }
-    ]
+    "relatedTo": []
   },
   "inferredSuperClasses": [
     {

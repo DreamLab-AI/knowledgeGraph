@@ -30,7 +30,7 @@ bridgesTo:
   - urn:ngm:class:gdpr-compliance
 uses:
   - urn:ngm:class:cryptographic-proof
-  - urn:ngm:class:zero-knowledge-proof-zkp
+  - urn:ngm:class:zero-knowledge-proof
   - urn:ngm:class:blind-signatures
   - urn:ngm:class:bbs-signature
   - urn:ngm:class:ring-signature

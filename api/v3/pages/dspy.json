@@ -4,18 +4,18 @@
   "slug": "dspy",
   "public": true,
   "classIri": "urn:ngm:class:dspy",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "DSPy is an open-source framework for programming language models in which developers declare the structure of a task using typed signatures and composable modules, and an optimiser automatically generates and tunes the prompts and few-shot examples needed to maximise a defined metric. By treating prompts as learnable parameters rather than hand-written strings, DSPy shifts language-model application development from manual prompt engineering toward systematic, metric-driven compilation of pipelines. It targets reliable, portable multi-stage LLM programs such as retrieval-augmented and agentic systems.",
+  "definition": "DSPy is an open-source Python framework, developed at Stanford, for programming rather than prompting language models. Developers declare each model call as a typed signature, compose calls into modules and programs, and supply a metric and example data. An optimiser then searches for the instructions, few-shot demonstrations and, optionally, model weights that maximise the metric. Prompts become compiled, regenerable artefacts rather than hand-written strings, so a pipeline can be re-optimised when the underlying model changes.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:llm-application-framework",
@@ -78,8 +78,8 @@
         "label": "Foundation Model"
       },
       {
-        "id": "urn:ngm:class:evaluation-benchmarks-and-leaderboards",
-        "label": "Evaluation Benchmarks and Leaderboards"
+        "id": "urn:ngm:class:benchmark-evaluation",
+        "label": "Benchmark Evaluation"
       },
       {
         "id": "urn:ngm:class:training-and-fine-tuning",
@@ -88,6 +88,14 @@
       {
         "id": "urn:ngm:class:in-context-learning",
         "label": "In-Context Learning"
+      },
+      {
+        "id": "urn:ngm:class:evaluation-metric",
+        "label": "Evaluation Metric"
+      },
+      {
+        "id": "urn:ngm:class:python-runtime",
+        "label": "Python Runtime"
       }
     ],
     "enables": [
@@ -104,7 +112,7 @@
         "label": "Multi-Step Reasoning"
       },
       {
-        "id": "urn:ngm:class:ai-agents",
+        "id": "urn:ngm:class:ai-agent",
         "label": "AI Agents"
       },
       {
@@ -118,6 +126,10 @@
       {
         "id": "urn:ngm:class:instruction-following",
         "label": "Instruction Following"
+      },
+      {
+        "id": "urn:ngm:class:agentic-workflow",
+        "label": "Agentic Workflow"
       }
     ],
     "dependsOn": [
@@ -195,8 +207,8 @@
     ],
     "supports": [
       {
-        "id": "urn:ngm:class:chain-of-thought-prompting",
-        "label": "Chain-of-Thought Prompting"
+        "id": "urn:ngm:class:chain-of-thought",
+        "label": "Chain of Thought"
       },
       {
         "id": "urn:ngm:class:zero-shot-prompting",
@@ -232,8 +244,8 @@
         "label": "LLM Agents"
       },
       {
-        "id": "urn:ngm:class:chain-of-thought-prompting",
-        "label": "Chain-of-Thought Prompting"
+        "id": "urn:ngm:class:chain-of-thought",
+        "label": "Chain of Thought"
       },
       {
         "id": "urn:ngm:class:lang-chain",
@@ -363,6 +375,11 @@
       "slug": "foundation-model-layer"
     },
     {
+      "id": "urn:ngm:class:generative-ai-engineering",
+      "label": "Generative AI Engineering",
+      "slug": "generative-ai-engineering"
+    },
+    {
       "id": "urn:ngm:class:human-computer-interaction",
       "label": "Human Computer Interaction",
       "slug": "human-computer-interaction"
@@ -388,9 +405,9 @@
       "slug": "neural-network"
     },
     {
-      "id": "urn:ngm:class:neural-network-quantisation",
-      "label": "Model Quantisation",
-      "slug": "neural-network-quantisation"
+      "id": "urn:ngm:class:quantisation",
+      "label": "Quantisation",
+      "slug": "quantisation"
     },
     {
       "id": "urn:ngm:class:systems-engineering",
@@ -428,11 +445,6 @@
       "slug": "meta-learning"
     },
     {
-      "id": "urn:ngm:class:model-compression",
-      "label": "Model Compression",
-      "slug": "model-compression"
-    },
-    {
       "id": "urn:ngm:class:pre-trained-model",
       "label": "Pre-Trained Model",
       "slug": "pre-trained-model"
@@ -448,11 +460,6 @@
       "slug": "infra-software-engineering"
     },
     {
-      "id": "urn:ngm:class:machine-learning-discipline-models",
-      "label": "Machine Learning Models",
-      "slug": "machine-learning-discipline-models"
-    },
-    {
       "id": "urn:ngm:class:machine-learning-discipline-technique",
       "label": "Machine Learning Technique",
       "slug": "machine-learning-discipline-technique"
@@ -461,20 +468,34 @@
       "id": "urn:ngm:class:model",
       "label": "Model",
       "slug": "model"
-    },
-    {
-      "id": "urn:ngm:class:model-optimization",
-      "label": "Model Optimization",
-      "slug": "model-optimization"
-    },
-    {
-      "id": "urn:ngm:class:model-deployment",
-      "label": "Model Deployment",
-      "slug": "model-deployment"
     }
   ],
   "inheritedRelations": {
     "hasPart": [
+      {
+        "id": "urn:ngm:class:agent-loop",
+        "label": "Agent Loop"
+      },
+      {
+        "id": "urn:ngm:class:agent-memory",
+        "label": "Agent Memory"
+      },
+      {
+        "id": "urn:ngm:class:information-retrieval",
+        "label": "Information Retrieval"
+      },
+      {
+        "id": "urn:ngm:class:prompt-engineering",
+        "label": "Prompt Engineering"
+      },
+      {
+        "id": "urn:ngm:class:retrieval-augmented-generation",
+        "label": "Retrieval-Augmented Generation"
+      },
+      {
+        "id": "urn:ngm:class:tool-call-loop",
+        "label": "Tool Call Loop"
+      },
       {
         "id": "urn:ngm:class:ape",
         "label": "Automatic Prompt Engineering"
@@ -482,36 +503,24 @@
       {
         "id": "urn:ngm:class:chain-of-thought",
         "label": "Chain of Thought"
-      },
-      {
-        "id": "urn:ngm:class:few-shot-prompting",
-        "label": "Few-Shot Prompting"
-      },
-      {
-        "id": "urn:ngm:class:opro",
-        "label": "OPRO"
-      },
-      {
-        "id": "urn:ngm:class:prefix-tuning",
-        "label": "Prefix Tuning"
-      },
-      {
-        "id": "urn:ngm:class:prompt-breeder",
-        "label": "PromptBreeder"
-      },
-      {
-        "id": "urn:ngm:class:protegi",
-        "label": "ProTeGi"
-      },
-      {
-        "id": "urn:ngm:class:re-act",
-        "label": "ReAct"
       }
     ],
     "requires": [
       {
+        "id": "urn:ngm:class:api-integration",
+        "label": "API Integration"
+      },
+      {
         "id": "urn:ngm:class:context-window",
         "label": "Context Window"
+      },
+      {
+        "id": "urn:ngm:class:function-calling",
+        "label": "Function Calling"
+      },
+      {
+        "id": "urn:ngm:class:vector-database",
+        "label": "Vector Database"
       },
       {
         "id": "urn:ngm:class:instruction-following",
@@ -528,55 +537,63 @@
       {
         "id": "urn:ngm:class:networking-fabric",
         "label": "Networking Fabric"
-      },
-      {
-        "id": "urn:ngm:class:compute-infrastructure",
-        "label": "Compute Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:distributed-training",
-        "label": "Distributed Training"
-      },
-      {
-        "id": "urn:ngm:class:fine-tuning",
-        "label": "Fine-Tuning"
       }
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:agents",
-        "label": "Agents"
+        "id": "urn:ngm:class:agentic-rag",
+        "label": "Agentic RAG"
+      },
+      {
+        "id": "urn:ngm:class:autonomous-agent",
+        "label": "Autonomous Agent"
+      },
+      {
+        "id": "urn:ngm:class:autonomous-coding",
+        "label": "Autonomous Coding"
+      },
+      {
+        "id": "urn:ngm:class:document-retrieval",
+        "label": "Document Retrieval"
+      },
+      {
+        "id": "urn:ngm:class:graph-rag",
+        "label": "GraphRAG"
+      },
+      {
+        "id": "urn:ngm:class:multi-agent-system",
+        "label": "Multi-Agent Systems"
+      },
+      {
+        "id": "urn:ngm:class:natural-language-processing",
+        "label": "Natural Language Processing"
       },
       {
         "id": "urn:ngm:class:reasoning",
         "label": "Reasoning"
-      },
-      {
-        "id": "urn:ngm:class:tool-use",
-        "label": "Tool Use"
-      },
-      {
-        "id": "urn:ngm:class:deep-learning",
-        "label": "Deep Learning"
-      },
-      {
-        "id": "urn:ngm:class:machine-learning-discipline-pipeline",
-        "label": "Machine Learning Pipeline"
-      },
-      {
-        "id": "urn:ngm:class:federated-learning",
-        "label": "Federated Learning"
-      },
-      {
-        "id": "urn:ngm:class:large-language-model",
-        "label": "Large Language Model"
-      },
-      {
-        "id": "urn:ngm:class:real-time-inference",
-        "label": "Real-Time Inference"
       }
     ],
     "dependsOn": [
+      {
+        "id": "urn:ngm:class:api-integration",
+        "label": "API Integration"
+      },
+      {
+        "id": "urn:ngm:class:foundation-model",
+        "label": "Foundation Model"
+      },
+      {
+        "id": "urn:ngm:class:function-calling",
+        "label": "Function Calling"
+      },
+      {
+        "id": "urn:ngm:class:orchestration",
+        "label": "Orchestration"
+      },
+      {
+        "id": "urn:ngm:class:vector-database",
+        "label": "Vector Database"
+      },
       {
         "id": "urn:ngm:class:context-window",
         "label": "Context Window"
@@ -588,29 +605,33 @@
       {
         "id": "urn:ngm:class:transformer-architecture",
         "label": "Transformer Architecture"
-      },
-      {
-        "id": "urn:ngm:class:cloud-computing",
-        "label": "Cloud Computing"
-      },
-      {
-        "id": "urn:ngm:class:data-centre",
-        "label": "Data Centre"
-      },
-      {
-        "id": "urn:ngm:class:scaling-laws",
-        "label": "Scaling Laws"
-      },
-      {
-        "id": "urn:ngm:class:self-supervised-learning",
-        "label": "Self-Supervised Learning"
-      },
-      {
-        "id": "urn:ngm:class:data-pipeline",
-        "label": "Data Pipeline"
       }
     ],
     "implements": [
+      {
+        "id": "urn:ngm:class:chain-of-thought",
+        "label": "Chain of Thought"
+      },
+      {
+        "id": "urn:ngm:class:function-calling",
+        "label": "Function Calling"
+      },
+      {
+        "id": "urn:ngm:class:mcp-server",
+        "label": "MCP Server"
+      },
+      {
+        "id": "urn:ngm:class:model-context-protocol",
+        "label": "Model Context Protocol"
+      },
+      {
+        "id": "urn:ngm:class:re-act-pattern",
+        "label": "ReAct Pattern"
+      },
+      {
+        "id": "urn:ngm:class:tool-use",
+        "label": "Tool Use"
+      },
       {
         "id": "urn:ngm:class:active-learning",
         "label": "Active Learning"
@@ -618,33 +639,25 @@
       {
         "id": "urn:ngm:class:bayesian-optimisation",
         "label": "Bayesian Optimisation"
-      },
-      {
-        "id": "urn:ngm:class:evolutionary-algorithm",
-        "label": "Evolutionary Algorithms"
-      },
-      {
-        "id": "urn:ngm:class:meta-learning",
-        "label": "Meta-Learning"
-      },
-      {
-        "id": "urn:ngm:class:reinforcement-learning",
-        "label": "Reinforcement Learning"
-      },
-      {
-        "id": "urn:ngm:class:backpropagation",
-        "label": "Backpropagation"
-      },
-      {
-        "id": "urn:ngm:class:gradient-descent",
-        "label": "Gradient Descent"
-      },
-      {
-        "id": "urn:ngm:class:multi-head-attention",
-        "label": "Multi-Head Attention"
       }
     ],
     "contrastsWith": [
+      {
+        "id": "urn:ngm:class:internal-ai-harness",
+        "label": "Internal AI Harness"
+      },
+      {
+        "id": "urn:ngm:class:node-based-diffusion-pipeline-interface-workflows",
+        "label": "ComfyUI Workflows"
+      },
+      {
+        "id": "urn:ngm:class:workflow-automation",
+        "label": "Workflow Automation"
+      },
+      {
+        "id": "urn:ngm:class:full-fine-tuning",
+        "label": "Full Fine Tuning"
+      },
       {
         "id": "urn:ngm:class:prefix-tuning",
         "label": "Prefix Tuning"
@@ -660,28 +673,28 @@
       {
         "id": "urn:ngm:class:general-purpose-computing",
         "label": "General-Purpose Computing"
-      },
-      {
-        "id": "urn:ngm:class:recurrent-neural-network",
-        "label": "Recurrent Neural Network"
-      },
-      {
-        "id": "urn:ngm:class:small-language-model",
-        "label": "Small Language Model"
-      },
-      {
-        "id": "urn:ngm:class:expert-systems",
-        "label": "Expert System"
-      },
-      {
-        "id": "urn:ngm:class:rule-based-systems",
-        "label": "Rule-Based System"
       }
     ],
     "bridgesTo": [
       {
+        "id": "urn:ngm:class:agent-execution-sandboxes",
+        "label": "Agent Execution Sandboxes"
+      },
+      {
+        "id": "urn:ngm:class:ai-safety",
+        "label": "AI Safety"
+      },
+      {
+        "id": "urn:ngm:class:human-in-the-loop",
+        "label": "Human-in-the-Loop"
+      },
+      {
         "id": "urn:ngm:class:lang-chain",
         "label": "LangChain"
+      },
+      {
+        "id": "urn:ngm:class:prompt-injection",
+        "label": "Prompt Injection"
       },
       {
         "id": "urn:ngm:class:decentralised-ai",
@@ -694,100 +707,92 @@
       {
         "id": "urn:ngm:class:autonomous-economic-agents",
         "label": "Autonomous Economic Agents"
-      },
-      {
-        "id": "urn:ngm:class:eu-ai-act",
-        "label": "EU AI Act"
-      },
-      {
-        "id": "urn:ngm:class:knowledge-graph",
-        "label": "Knowledge Graph"
-      },
-      {
-        "id": "urn:ngm:class:l402-payment-protocol",
-        "label": "L402 Payment Protocol"
-      },
-      {
-        "id": "urn:ngm:class:lightning-network",
-        "label": "Lightning Network"
       }
     ],
     "uses": [
+      {
+        "id": "urn:ngm:class:agent-memory",
+        "label": "Agent Memory"
+      },
       {
         "id": "urn:ngm:class:chain-of-thought",
         "label": "Chain of Thought"
       },
       {
-        "id": "urn:ngm:class:lang-chain",
-        "label": "LangChain"
+        "id": "urn:ngm:class:context-window",
+        "label": "Context Window"
       },
       {
-        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
-        "label": "Machine Learning Infrastructure"
+        "id": "urn:ngm:class:dense-retrieval",
+        "label": "Dense Retrieval"
       },
       {
-        "id": "urn:ngm:class:containerisation",
-        "label": "Containerisation"
+        "id": "urn:ngm:class:hybrid-search",
+        "label": "Hybrid Search"
       },
       {
-        "id": "urn:ngm:class:gpu-computing",
-        "label": "Accelerated Computing"
+        "id": "urn:ngm:class:information-retrieval",
+        "label": "Information Retrieval"
       },
       {
-        "id": "urn:ngm:class:kubernetes",
-        "label": "Kubernetes"
+        "id": "urn:ngm:class:mcp-server",
+        "label": "MCP Server"
       },
       {
-        "id": "urn:ngm:class:instruction-tuning",
-        "label": "Instruction Tuning"
-      },
-      {
-        "id": "urn:ngm:class:reinforcement-learning-from-human-feedback",
-        "label": "Reinforcement Learning from Human Feedback"
+        "id": "urn:ngm:class:reasoning",
+        "label": "Reasoning"
       }
     ],
     "supports": [
+      {
+        "id": "urn:ngm:class:agent-evaluation-benchmarks",
+        "label": "Agent Evaluation Benchmarks"
+      },
+      {
+        "id": "urn:ngm:class:ai-safety",
+        "label": "AI Safety"
+      },
+      {
+        "id": "urn:ngm:class:human-in-the-loop",
+        "label": "Human-in-the-Loop"
+      },
+      {
+        "id": "urn:ngm:class:prompt-injection",
+        "label": "Prompt Injection"
+      },
+      {
+        "id": "urn:ngm:class:swe-bench",
+        "label": "SWE-bench"
+      },
       {
         "id": "urn:ngm:class:ai-alignment",
         "label": "AI Alignment"
       },
       {
-        "id": "urn:ngm:class:evaluation-benchmarks-and-leaderboards",
-        "label": "Evaluation Benchmarks and Leaderboards"
+        "id": "urn:ngm:class:benchmark-evaluation",
+        "label": "Benchmark Evaluation"
       },
       {
-        "id": "urn:ngm:class:auto-ml",
-        "label": "AutoML"
-      },
-      {
-        "id": "urn:ngm:class:neural-network",
-        "label": "Neural Network"
-      },
-      {
-        "id": "urn:ngm:class:artificial-intelligence",
-        "label": "Artificial Intelligence"
-      },
-      {
-        "id": "urn:ngm:class:deep-learning",
-        "label": "Deep Learning"
-      },
-      {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
-      },
-      {
-        "id": "urn:ngm:class:decision-support",
-        "label": "Decision Support"
+        "id": "urn:ngm:class:hallucination-reduction",
+        "label": "Hallucination Reduction"
       }
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:evaluation-benchmarks-and-leaderboards",
-        "label": "Evaluation Benchmarks and Leaderboards"
+        "id": "urn:ngm:class:eu-ai-act",
+        "label": "EU AI Act"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:model-context-protocol",
+        "label": "Model Context Protocol"
+      },
+      {
+        "id": "urn:ngm:class:benchmark-evaluation",
+        "label": "Benchmark Evaluation"
+      },
+      {
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -804,14 +809,6 @@
       {
         "id": "urn:ngm:class:onnx-standard",
         "label": "ONNX Standard"
-      },
-      {
-        "id": "urn:ngm:class:open-xla",
-        "label": "OpenXLA"
-      },
-      {
-        "id": "urn:ngm:class:openxla",
-        "label": "OpenXLA"
       }
     ],
     "partOf": [
@@ -828,6 +825,10 @@
         "label": "AI Safety"
       },
       {
+        "id": "urn:ngm:class:ai-safety-research",
+        "label": "AI Safety Research"
+      },
+      {
         "id": "urn:ngm:class:foundation-model",
         "label": "Foundation Model"
       },
@@ -836,50 +837,46 @@
         "label": "AI Lifecycle"
       },
       {
-        "id": "urn:ngm:class:model-optimization",
-        "label": "Model Optimization"
+        "id": "urn:ngm:class:mlops",
+        "label": "MLOps"
       },
       {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
-      },
-      {
-        "id": "urn:ngm:class:machine-learning-discipline-pipeline",
-        "label": "Machine Learning Pipeline"
+        "id": "urn:ngm:class:model-compression",
+        "label": "Model Compression"
       }
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:ai-alignment",
-        "label": "AI Alignment"
+        "id": "urn:ngm:class:agent-development-sdks",
+        "label": "Agent Development SDKs"
       },
       {
-        "id": "urn:ngm:class:bias-in-large-language-models",
-        "label": "Bias in Large Language Models"
+        "id": "urn:ngm:class:agent-execution-sandboxes",
+        "label": "Agent Execution Sandboxes"
       },
       {
-        "id": "urn:ngm:class:in-context-learning",
-        "label": "In-Context Learning"
+        "id": "urn:ngm:class:agent-harness",
+        "label": "Agent Harness"
       },
       {
-        "id": "urn:ngm:class:structured-output",
-        "label": "Structured Output"
+        "id": "urn:ngm:class:agentic-ai",
+        "label": "Agentic AI"
       },
       {
-        "id": "urn:ngm:class:training-and-fine-tuning",
-        "label": "Training and Fine Tuning"
+        "id": "urn:ngm:class:agentic-rag",
+        "label": "Agentic RAG"
       },
       {
-        "id": "urn:ngm:class:cloud-infrastructure",
-        "label": "Cloud Infrastructure"
+        "id": "urn:ngm:class:external-ai-harness",
+        "label": "External AI Harness"
       },
       {
-        "id": "urn:ngm:class:empirical-experimental-design-tracking",
-        "label": "Experiment Tracking"
+        "id": "urn:ngm:class:graph-rag",
+        "label": "GraphRAG"
       },
       {
-        "id": "urn:ngm:class:model-registry",
-        "label": "Model Registry"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       }
     ]
   },
@@ -901,8 +898,8 @@
       "label": "LLM Orchestration"
     },
     {
-      "slug": "chain-of-thought-prompting",
-      "label": "Chain-of-Thought Prompting"
+      "slug": "chain-of-thought",
+      "label": "Chain of Thought"
     },
     {
       "slug": "llm-agents",
@@ -963,10 +960,6 @@
     {
       "slug": "reinforcement-learning",
       "label": "Reinforcement Learning"
-    },
-    {
-      "slug": "ai-agents",
-      "label": "AI Agents"
     },
     {
       "slug": "langchain",
@@ -1051,5 +1044,82 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2310.03714"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2212.14024"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2211.01910"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2309.03409"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2406.11695"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2407.10930"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2507.19457"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2406.07496"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://github.com/stanfordnlp/dspy/releases/tag/3.0.0"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://github.com/stanfordnlp/dspy/releases/tag/3.3.0"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://github.com/stanfordnlp/dspy/releases/tag/3.5.0"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://github.com/stanfordnlp/dspy"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://dspy.ai"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2201.11903"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2210.03629"
+    }
+  ]
 }

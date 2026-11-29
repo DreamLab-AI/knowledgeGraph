@@ -182,18 +182,18 @@
         "label": "Identity System"
       },
       {
-        "id": "urn:ngm:class:identity-systems",
-        "label": "Identity Systems"
-      },
-      {
         "id": "urn:ngm:class:offline-cbdc",
         "label": "Offline CBDC"
+      },
+      {
+        "id": "urn:ngm:class:payment-protocol",
+        "label": "Payment Protocol"
       }
     ],
     "requires": [
       {
         "id": "urn:ngm:class:aml-kyc-compliance",
-        "label": "AML KYC Compliance"
+        "label": "AML/CFT Compliance"
       },
       {
         "id": "urn:ngm:class:central-bank",
@@ -220,8 +220,8 @@
         "label": "Distributed Ledger"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:financial-regulation",
+        "label": "Financial Regulation"
       }
     ],
     "enables": [
@@ -234,8 +234,8 @@
         "label": "Financial Inclusion"
       },
       {
-        "id": "urn:ngm:class:micropayments",
-        "label": "Micropayments"
+        "id": "urn:ngm:class:micropayment",
+        "label": "Micropayment"
       },
       {
         "id": "urn:ngm:class:monetary-policy-implementation",
@@ -259,6 +259,14 @@
       }
     ],
     "dependsOn": [
+      {
+        "id": "urn:ngm:class:digital-infrastructure",
+        "label": "Digital Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:legal-framework",
+        "label": "Legal Framework"
+      },
       {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
@@ -290,7 +298,7 @@
         "label": "Centralised Ledger Design"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger-technology-dlt",
+        "id": "urn:ngm:class:distributed-ledger",
         "label": "DLT Ledger Design"
       },
       {
@@ -344,12 +352,12 @@
         "label": "Physical Cash"
       },
       {
-        "id": "urn:ngm:class:stable-coins",
-        "label": "Stablecoins"
-      },
-      {
         "id": "urn:ngm:class:stablecoin",
         "label": "Stablecoin"
+      },
+      {
+        "id": "urn:ngm:class:fiat-currency",
+        "label": "Fiat Currency"
       }
     ],
     "bridgesTo": [
@@ -366,6 +374,10 @@
         "label": "Digital Wallet"
       },
       {
+        "id": "urn:ngm:class:financial-instruments",
+        "label": "Financial Instruments"
+      },
+      {
         "id": "urn:ngm:class:financial-technology",
         "label": "Financial Technology"
       },
@@ -374,26 +386,18 @@
         "label": "Metaverse Economy"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:ai-energy-optimisation",
         "label": "AI Energy Optimisation"
-      },
-      {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
       }
     ],
     "uses": [
       {
         "id": "urn:ngm:class:api-standard",
         "label": "API Standard"
-      },
-      {
-        "id": "urn:ngm:class:api-standards",
-        "label": "API Standards"
       },
       {
         "id": "urn:ngm:class:blockchain",
@@ -404,8 +408,8 @@
         "label": "Cryptographic Key Management"
       },
       {
-        "id": "urn:ngm:class:dlt",
-        "label": "DLT"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       },
       {
         "id": "urn:ngm:class:neural-network-text-tokenisation",
@@ -418,9 +422,17 @@
       {
         "id": "urn:ngm:class:privacy-enhancing-technologies",
         "label": "Privacy Enhancing Technologies"
+      },
+      {
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       }
     ],
     "supports": [
+      {
+        "id": "urn:ngm:class:anti-money-laundering",
+        "label": "Anti-Money Laundering"
+      },
       {
         "id": "urn:ngm:class:financial-stability",
         "label": "Financial Stability"
@@ -448,10 +460,6 @@
       {
         "id": "urn:ngm:class:ai-ethics",
         "label": "AI Ethics"
-      },
-      {
-        "id": "urn:ngm:class:explainable-ai",
-        "label": "Explainable AI"
       }
     ],
     "standardizedBy": [
@@ -468,6 +476,10 @@
         "label": "Financial Regulation"
       },
       {
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
+      },
+      {
         "id": "urn:ngm:class:financial-services-regulatory-body",
         "label": "Financial Services Regulatory Body"
       },
@@ -480,12 +492,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
-      },
-      {
-        "id": "urn:ngm:class:open-xr",
-        "label": "OpenXR"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -536,8 +544,8 @@
         "label": "M-Bridge"
       },
       {
-        "id": "urn:ngm:class:mbridge",
-        "label": "mBridge"
+        "id": "urn:ngm:class:monetary-policy",
+        "label": "Monetary Policy"
       }
     ]
   },

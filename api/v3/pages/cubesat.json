@@ -193,16 +193,12 @@
         "label": "Earth Observation and Geospatial Sensing"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:ai-system",
         "label": "AI System"
-      },
-      {
-        "id": "urn:ngm:class:artificial-intelligence",
-        "label": "Artificial Intelligence"
       },
       {
         "id": "urn:ngm:class:autonomous-system",
@@ -217,8 +213,12 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
+        "id": "urn:ngm:class:neural-network",
+        "label": "Neural Network"
+      },
+      {
+        "id": "urn:ngm:class:ai-governance",
+        "label": "AI Governance"
       }
     ]
   },
@@ -245,27 +245,27 @@
   },
   "sources": [
     {
-      "id": "reference",
+      "id": "s1",
       "rel": "reference",
       "resource": "https://science.nasa.gov/learn/basics-of-space-flight/chapter11-1/"
     },
     {
-      "id": "reference",
+      "id": "3",
       "rel": "reference",
       "resource": "https://www.nasa.gov/smallsat-institute/sst-soa/introduction/"
     },
     {
-      "id": "cubesat-design-specification-14-1",
+      "id": "1",
       "rel": "reference",
       "resource": "https://www.nasa.gov/wp-content/uploads/2018/01/cubesatdesignspecificationrev14_12022-02-09.pdf"
     },
     {
-      "id": "iso-17770-2017",
+      "id": "2",
       "rel": "reference",
       "resource": "https://www.iso.org/cms/%20render/live/en/sites/isoorg/contents/data/standard/06/04/60496.html"
     },
     {
-      "id": "uksa-ukube-1",
+      "id": "4",
       "rel": "reference",
       "resource": "https://www.gov.uk/government/case-studies/ukube-1"
     }

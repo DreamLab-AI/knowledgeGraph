@@ -12,9 +12,6 @@ is-a:
 enables:
   - urn:ngm:class:learning-platform-categorization
   - urn:ngm:class:education-application-classification
-dependsOn:
-  - urn:ngm:class:infrastructuredomain
-  - urn:ngm:class:virtualsocietydomain
 bridgesTo:
   - urn:ngm:class:telecollaboration
 partOf:

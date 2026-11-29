@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "ISO/IEC JTC 1/SC 42 (Artificial Intelligence) is the international standardisation subcommittee within the ISO/IEC Joint Technical Committee 1 responsible for developing and maintaining global standards for artificial intelligence. Established in 2017, it coordinates with national bodies across more than 40 participating countries to produce standards covering AI terminology, foundational concepts, trustworthiness, bias, risk management, data lifecycle, governance frameworks, and AI system evaluation. Its publications inform regulatory frameworks worldwide, including the EU AI Act, and provide the shared vocabulary necessary for interoperability of AI governance instruments across jurisdictions.",
+  "definition": "ISO/IEC JTC 1/SC 42 is the joint ISO and IEC subcommittee for artificial intelligence standardisation. Created in 2017 within the first joint technical committee of ISO and the IEC, it acts as the focal point for JTC 1's AI programme and advises other ISO, IEC and JTC 1 committees that develop AI applications. Its secretariat is held by ANSI. It publishes the vocabulary, risk, bias, trustworthiness, data quality and management system standards that regulators and certifiers cite worldwide.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-regulation",
@@ -62,8 +62,8 @@
         "label": "AI Ethics"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
+        "id": "urn:ngm:class:fairness",
+        "label": "Fairness"
       }
     ],
     "standardizedBy": [
@@ -168,16 +168,16 @@
         "label": "AI Ethics"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
-      },
-      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
       },
       {
         "id": "urn:ngm:class:ai-regulation",
         "label": "AI Regulation"
+      },
+      {
+        "id": "urn:ngm:class:ai-risk-management",
+        "label": "AI Risk Management"
       }
     ],
     "requires": [
@@ -216,16 +216,16 @@
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:ai-transparency-framework",
-        "label": "AI Transparency"
-      },
-      {
         "id": "urn:ngm:class:algorithmic-accountability",
         "label": "Algorithmic Accountability"
       },
       {
         "id": "urn:ngm:class:public-trust-in-ai",
         "label": "Public Trust in AI"
+      },
+      {
+        "id": "urn:ngm:class:transparency",
+        "label": "AI Transparency"
       },
       {
         "id": "urn:ngm:class:interoperability",
@@ -266,6 +266,10 @@
       {
         "id": "urn:ngm:class:risk-based-regulation",
         "label": "Risk-Based Regulation"
+      },
+      {
+        "id": "urn:ngm:class:artificial-intelligence",
+        "label": "Artificial Intelligence"
       },
       {
         "id": "urn:ngm:class:open-governance",
@@ -340,6 +344,10 @@
       {
         "id": "urn:ngm:class:regulatory-sandbox",
         "label": "Regulatory Sandboxes"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -394,8 +402,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -430,6 +438,10 @@
         "label": "GDPR"
       },
       {
+        "id": "urn:ngm:class:ai-governance-and-ethics",
+        "label": "AI Governance and Ethics"
+      },
+      {
         "id": "urn:ngm:class:certification-scheme",
         "label": "Certification Scheme"
       },
@@ -438,12 +450,8 @@
         "label": "Industry Consortium"
       },
       {
-        "id": "urn:ngm:class:policy-framework",
-        "label": "Policy Framework"
-      },
-      {
-        "id": "urn:ngm:class:accountability",
-        "label": "Accountability"
+        "id": "urn:ngm:class:khronos-group",
+        "label": "Khronos Group"
       }
     ]
   },
@@ -464,11 +472,97 @@
     {
       "slug": "competition-in-ai",
       "label": "Competition in AI"
+    },
+    {
+      "slug": "etsi-isg-ai",
+      "label": "ETSI ISG AI"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.iso.org/committee/6794475.html"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.ansi.org/standards-news/all-news/9-22-23-congratulations-ai-trailblazers-isoiec-jtc-1sc-42-receives-prestigious-iso"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.iso.org/cms/live/live/en/sites/isoorg/contents/data/committee/67/94/6794475/x/catalogue/"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/42001"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/42005"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/42006"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/understanding-standardisation-ai-act"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.ombudsman.europa.eu/pdf/en/225554"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.cencenelec.eu/news-events/news/2026/newsletter/ots-77-etuc/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.etuc.org/sites/default/files/page/file/2025-12/AI%20standardisation%20Inclusiveness_Newsletter12.pdf"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.itu.int/en/ITU-T/gsc/22/Documents/GSC-22-S04-002.pdf"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://assets.iec.ch/public/miscfiles/sbp/jtc1-sc42.pdf"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://back.laptop.forum/lang/en/a/4899324"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.iso.org/contents/data/committee/67/94/6794475.catalogue.rss"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.smartsuite.com/frameworks/iso-iec-42001-artificial-intelligence-management-system-aims"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.iso.org/cms/%20render/live/en/sites/isoorg/contents/data/committee/67/94/6794475/x/catalogue/"
+    }
+  ]
 }

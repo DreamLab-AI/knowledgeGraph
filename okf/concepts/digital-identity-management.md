@@ -8,17 +8,16 @@ description: The systems, processes, and technologies for creating, maintaining,
 maturity: draft
 quality: 0.7
 is-a:
-  - urn:ngm:class:identity-systems
+  - urn:ngm:class:identity-system
 hasPart:
   - urn:ngm:class:decentralised-identifier
   - urn:ngm:class:verifiable-credentials
   - urn:ngm:class:digital-wallet
   - urn:ngm:class:credential-storage
 requires:
-  - urn:ngm:class:cryptographic-keys
+  - urn:ngm:class:cryptographic-key
   - urn:ngm:class:identity-provider
   - urn:ngm:class:public-key-infrastructure
-  - urn:ngm:class:identity-providers
   - urn:ngm:class:credential-storage
 enables:
   - urn:ngm:class:user-authentication
@@ -26,7 +25,6 @@ enables:
   - urn:ngm:class:privacy-controls
   - urn:ngm:class:selective-disclosure
   - urn:ngm:class:single-sign-on
-  - urn:ngm:class:privacy-control
 implements:
   - urn:ngm:class:self-sovereign-identity
   - urn:ngm:class:zero-knowledge-proof
@@ -38,7 +36,7 @@ bridgesTo:
   - urn:ngm:class:metaverse
   - urn:ngm:class:blockchain
 standardizedBy:
-  - urn:ngm:class:w3-c-did-core
+  - urn:ngm:class:w3-c-did
   - urn:ngm:class:e-idas-2-0
   - urn:ngm:class:iso-27001
 relatedTo:

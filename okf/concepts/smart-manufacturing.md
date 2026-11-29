@@ -24,7 +24,7 @@ enables:
   - urn:ngm:class:mass-customisation
 dependsOn:
   - urn:ngm:class:cloud-computing
-  - urn:ngm:class:real-time-data-processing
+  - urn:ngm:class:real-time-processing
 implements:
   - urn:ngm:class:industrial-io-t
 contrastsWith:

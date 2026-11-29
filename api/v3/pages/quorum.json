@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A quorum is the minimum number or proportion of participants\u2014nodes, validators, voters, or signers\u2014that must concur or be present for a decision, transaction, or consensus round to be considered valid in a distributed system or governance process. In distributed computing, quorum systems are collections of node subsets with the intersection property: any two quorums share at least one member, preventing contradictory decisions across network partitions. In blockchain and DAO governance, quorum thresholds set the participation floor required before a vote or proposal carries binding weight, balancing decision liveness against resistance to minority capture. Threshold signature schemes and multi-signature wallets operationalise quorum as an m-of-n approval requirement that eliminates single points of failure in key custody.",
+  "definition": "A quorum is the minimum set or share of participants (replicas, validators, signers or voters) whose agreement makes a collective decision valid. In distributed systems, quorums are chosen so that any two overlap, which stops partitioned groups committing contradictory outcomes. In blockchains and DAOs the same idea appears as supermajority finality thresholds, m-of-n signing policies and minimum voter turnout. Quorum size sets the trade-off between safety, liveness and resistance to capture.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:consensus-mechanism",
@@ -53,10 +53,6 @@
       {
         "id": "urn:ngm:class:decentralised-decision-making",
         "label": "Decentralised Decision-Making"
-      },
-      {
-        "id": "urn:ngm:class:linearizability",
-        "label": "Linearisability"
       }
     ],
     "dependsOn": [],
@@ -90,8 +86,8 @@
         "label": "Federated Learning"
       },
       {
-        "id": "urn:ngm:class:distributed-ai-training",
-        "label": "Distributed AI Training"
+        "id": "urn:ngm:class:distributed-training",
+        "label": "Distributed Training"
       }
     ],
     "uses": [
@@ -102,14 +98,6 @@
       {
         "id": "urn:ngm:class:consensus-protocol",
         "label": "Consensus Protocol"
-      },
-      {
-        "id": "urn:ngm:class:threshold-signature-scheme",
-        "label": "Threshold Signature"
-      },
-      {
-        "id": "urn:ngm:class:token-weighted-voting",
-        "label": "Stake-weighted Voting"
       },
       {
         "id": "urn:ngm:class:threshold-signature-scheme",
@@ -164,6 +152,18 @@
       {
         "id": "urn:ngm:class:safety",
         "label": "Safety"
+      },
+      {
+        "id": "urn:ngm:class:bc-governance-and-regulation",
+        "label": "Governance and Regulation"
+      },
+      {
+        "id": "urn:ngm:class:on-chain-voting",
+        "label": "On Chain Voting"
+      },
+      {
+        "id": "urn:ngm:class:delegate-democracy",
+        "label": "Delegate Democracy"
       }
     ]
   },
@@ -209,9 +209,9 @@
       "slug": "distributed-computing"
     },
     {
-      "id": "urn:ngm:class:distributed-systems",
-      "label": "Distributed Systems",
-      "slug": "distributed-systems"
+      "id": "urn:ngm:class:distributed-system",
+      "label": "Distributed System",
+      "slug": "distributed-system"
     },
     {
       "id": "urn:ngm:class:communication-infrastructure",
@@ -227,11 +227,6 @@
       "id": "urn:ngm:class:coordination-systems",
       "label": "Coordination Systems",
       "slug": "coordination-systems"
-    },
-    {
-      "id": "urn:ngm:class:digital-infrastructure",
-      "label": "Digital Infrastructure",
-      "slug": "digital-infrastructure"
     },
     {
       "id": "urn:ngm:class:human-robot-interaction",
@@ -284,11 +279,6 @@
       "slug": "robotics"
     },
     {
-      "id": "urn:ngm:class:roboticsdomain",
-      "label": "RoboticsDomain",
-      "slug": "roboticsdomain"
-    },
-    {
       "id": "urn:ngm:class:ai-research-area",
       "label": "AI Research Area",
       "slug": "ai-research-area"
@@ -302,6 +292,11 @@
       "id": "urn:ngm:class:automation",
       "label": "Automation",
       "slug": "automation"
+    },
+    {
+      "id": "urn:ngm:class:digital-infrastructure",
+      "label": "Digital Infrastructure",
+      "slug": "digital-infrastructure"
     },
     {
       "id": "urn:ngm:class:software-engineering",
@@ -326,8 +321,16 @@
         "label": "Block Proposal"
       },
       {
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
+      },
+      {
         "id": "urn:ngm:class:cryptographic-signature",
         "label": "Cryptographic Signature"
+      },
+      {
+        "id": "urn:ngm:class:delegated-proof-of-stake",
+        "label": "Delegated Proof of Stake"
       },
       {
         "id": "urn:ngm:class:finality-gadget",
@@ -342,22 +345,18 @@
         "label": "Leader Election"
       },
       {
-        "id": "urn:ngm:class:quorum-certificate",
-        "label": "Quorum Certificate"
-      },
-      {
-        "id": "urn:ngm:class:slashing-condition",
-        "label": "Slashing Condition"
-      },
-      {
-        "id": "urn:ngm:class:validator-set",
-        "label": "Validator Set"
+        "id": "urn:ngm:class:pbft",
+        "label": "PBFT"
       }
     ],
     "requires": [
       {
         "id": "urn:ngm:class:blockchain-network",
         "label": "Blockchain Network"
+      },
+      {
+        "id": "urn:ngm:class:consensus",
+        "label": "Consensus"
       },
       {
         "id": "urn:ngm:class:cryptographic-hash",
@@ -372,23 +371,23 @@
         "label": "Economic Incentive"
       },
       {
+        "id": "urn:ngm:class:fault-tolerance",
+        "label": "Fault Tolerance"
+      },
+      {
         "id": "urn:ngm:class:incentive-mechanism",
         "label": "Incentive Mechanism"
       },
       {
         "id": "urn:ngm:class:peer-to-peer-network",
         "label": "Peer-to-Peer Network"
-      },
-      {
-        "id": "urn:ngm:class:time-synchronisation",
-        "label": "Synchronised Clock"
-      },
-      {
-        "id": "urn:ngm:class:validator-registry",
-        "label": "Validator Registry"
       }
     ],
     "enables": [
+      {
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
+      },
       {
         "id": "urn:ngm:class:blockchain-security",
         "label": "Blockchain Security"
@@ -396,6 +395,14 @@
       {
         "id": "urn:ngm:class:censorship-resistance",
         "label": "Censorship Resistance"
+      },
+      {
+        "id": "urn:ngm:class:decentralised-finance",
+        "label": "Decentralised Finance"
+      },
+      {
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       },
       {
         "id": "urn:ngm:class:double-spend-prevention",
@@ -406,20 +413,8 @@
         "label": "Permissionless Participation"
       },
       {
-        "id": "urn:ngm:class:state-synchronisation",
-        "label": "State Synchronisation"
-      },
-      {
-        "id": "urn:ngm:class:sybil-resistance",
-        "label": "Sybil Resistance"
-      },
-      {
-        "id": "urn:ngm:class:trustless-settlement",
-        "label": "Trustless Settlement"
-      },
-      {
-        "id": "urn:ngm:class:consensus",
-        "label": "Consensus"
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       }
     ],
     "dependsOn": [
@@ -432,6 +427,14 @@
         "label": "Cryptographic Hash Function"
       },
       {
+        "id": "urn:ngm:class:cryptography",
+        "label": "Cryptography"
+      },
+      {
+        "id": "urn:ngm:class:digital-signature",
+        "label": "Digital Signature"
+      },
+      {
         "id": "urn:ngm:class:flp-impossibility",
         "label": "FLP Impossibility"
       },
@@ -440,20 +443,12 @@
         "label": "Game Theory"
       },
       {
+        "id": "urn:ngm:class:hash-function",
+        "label": "Hash Function"
+      },
+      {
         "id": "urn:ngm:class:network-synchrony-model",
         "label": "Network Synchrony Model"
-      },
-      {
-        "id": "urn:ngm:class:threshold-signature-scheme",
-        "label": "Threshold Signature"
-      },
-      {
-        "id": "urn:ngm:class:verifiable-random-function",
-        "label": "Verifiable Random Function"
-      },
-      {
-        "id": "urn:ngm:class:distributed-system",
-        "label": "Distributed System"
       }
     ],
     "implements": [
@@ -474,8 +469,8 @@
         "label": "Nakamoto Consensus"
       },
       {
-        "id": "urn:ngm:class:practical-byzantine-fault-tolerance",
-        "label": "Practical Byzantine Fault Tolerance"
+        "id": "urn:ngm:class:pbft",
+        "label": "PBFT"
       },
       {
         "id": "urn:ngm:class:proof-of-authority",
@@ -512,50 +507,50 @@
         "label": "Eventually Consistent System"
       },
       {
+        "id": "urn:ngm:class:leader-election",
+        "label": "Leader Election"
+      },
+      {
         "id": "urn:ngm:class:single-source-of-truth-database",
         "label": "Single-Source-of-Truth Database"
       },
       {
         "id": "urn:ngm:class:byzantine-generals-problem",
         "label": "Byzantine Generals Problem"
-      },
-      {
-        "id": "urn:ngm:class:consensus-protocol",
-        "label": "Consensus Protocol"
       }
     ],
     "bridgesTo": [
+      {
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
+      },
+      {
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
+      },
+      {
+        "id": "urn:ngm:class:consensus",
+        "label": "Consensus"
+      },
       {
         "id": "urn:ngm:class:coordination-protocol",
         "label": "Coordination Protocol"
       },
       {
-        "id": "urn:ngm:class:practical-byzantine-fault-tolerance",
-        "label": "Practical Byzantine Fault Tolerance"
+        "id": "urn:ngm:class:governance",
+        "label": "Governance"
       },
       {
-        "id": "urn:ngm:class:llm-application-framework",
-        "label": "LLM Agent Framework"
+        "id": "urn:ngm:class:proof-of-stake",
+        "label": "Proof of Stake"
       },
       {
-        "id": "urn:ngm:class:model-context-protocol",
-        "label": "Model Context Protocol"
+        "id": "urn:ngm:class:security",
+        "label": "Security"
       },
       {
-        "id": "urn:ngm:class:smart-contract",
-        "label": "Smart Contract"
-      },
-      {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
-      },
-      {
-        "id": "urn:ngm:class:ai-energy-optimisation",
-        "label": "AI Energy Optimisation"
-      },
-      {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
+        "id": "urn:ngm:class:tendermint",
+        "label": "Tendermint"
       }
     ],
     "uses": [
@@ -598,32 +593,32 @@
         "label": "Cross-Chain Bridge"
       },
       {
-        "id": "urn:ngm:class:cross-chain-bridges",
-        "label": "Cross-Chain Bridges"
-      },
-      {
         "id": "urn:ngm:class:data-availability",
         "label": "Data Availability"
+      },
+      {
+        "id": "urn:ngm:class:decentralisation",
+        "label": "Decentralisation"
       },
       {
         "id": "urn:ngm:class:decentralised-finance",
         "label": "Decentralised Finance"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       },
       {
-        "id": "urn:ngm:class:layer-2-solutions",
+        "id": "urn:ngm:class:immutability",
+        "label": "Immutability"
+      },
+      {
+        "id": "urn:ngm:class:layer2",
         "label": "Layer 2 Rollups"
       },
       {
         "id": "urn:ngm:class:smart-contract-execution",
         "label": "Smart Contract Execution"
-      },
-      {
-        "id": "urn:ngm:class:byzantine-fault-tolerance",
-        "label": "Byzantine Fault Tolerance"
       }
     ],
     "standardizedBy": [
@@ -656,8 +651,8 @@
         "label": "FIPA"
       },
       {
-        "id": "urn:ngm:class:apache-software-foundation",
-        "label": "Apache Software Foundation"
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
       }
     ],
     "partOf": [
@@ -696,13 +691,17 @@
         "label": "Validator Economics"
       },
       {
-        "id": "urn:ngm:class:blockchain-consensus",
-        "label": "Blockchain Consensus"
+        "id": "urn:ngm:class:validator-node",
+        "label": "Validator Nodes"
       }
     ]
   },
   "wikilinks": [],
   "backlinks": [
+    {
+      "slug": "availability",
+      "label": "Availability"
+    },
     {
       "slug": "blockchain-as-a-service",
       "label": "Blockchain As A Service"
@@ -712,8 +711,16 @@
       "label": "Byzantine Fault Tolerance"
     },
     {
+      "slug": "consistency-protocols",
+      "label": "Consistency Protocols"
+    },
+    {
       "slug": "consortium-blockchain",
       "label": "Consortium Blockchain"
+    },
+    {
+      "slug": "delegate-democracy",
+      "label": "Delegate Democracy"
     },
     {
       "slug": "distributed-ledger",
@@ -730,6 +737,10 @@
     {
       "slug": "luxury-goods-authentication",
       "label": "Luxury Goods Authentication"
+    },
+    {
+      "slug": "on-chain-voting",
+      "label": "On Chain Voting"
     },
     {
       "slug": "privacy-preserving-blockchain",
@@ -752,5 +763,92 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://lamport.org/pubs/paxos-simple.pdf"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.usenix.org/conference/atc14/technical-sessions/presentation/ongaro"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://lamport.org/pubs/byz.pdf"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://docs.tendermint.com/master/spec/consensus/consensus"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://ethereum.org/developers/docs/consensus-mechanisms/pos/gasper/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://cassandra.apache.org/doc/latest/cassandra/architecture/dynamo.html"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://docs.datastax.com/en/hyper-converged-database/2.0/architecture/database-internals/configure-consistency.html"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://datatracker.ietf.org/doc/draft-mazieres-dinrg-scp/03/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://hyperledger-fabric.readthedocs.io/en/latest/policies/policies.html"
+    },
+    {
+      "id": "10",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc9591.html"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://daodigest.com/tools/dao-vote-rules/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://docs.openzeppelin.com/contracts/5.x/api/governance"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://docs.openzeppelin.com/contracts/4.x/governance"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.galaxy.com/insights/research/governance-in-defi"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://developers.polkadot.com/wiki/learn/learn-polkadot-opengov/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.lfdecentralizedtrust.org/blog/sunsetting-tessera-and-simplifying-hyperledger-besu"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.linuxfoundation.org/press/lf-decentralized-trust-adds-the-bank-of-korea-as-10th-central-bank-member-announces-paladin-a-new-programmable-privacy-framework-as-latest-project-1"
+    }
+  ]
 }

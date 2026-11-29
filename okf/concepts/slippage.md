@@ -27,7 +27,6 @@ supports:
 partOf:
   - urn:ngm:class:trade-execution
 relatedTo:
-  - urn:ngm:class:decentralised-exchange
   - urn:ngm:class:liquidity
   - urn:ngm:class:trade-execution
   - urn:ngm:class:mev

@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Education and AI (Artificial Intelligence in Education, AIED) denotes the deployment of machine-learning systems\u2014intelligent tutoring systems (ITS) such as Carnegie Learning Mathia at 600K+ US students across + districts, ALEKS at 25M+ cumulative users Knewton (acquired Wiley 2019 for ~after rais...",
+  "definition": "Education and AI is the application of artificial intelligence, notably machine learning and generative language models, to teaching, learning, assessment and educational administration, covering adaptive and intelligent tutoring systems, automated feedback and grading, and the teaching of AI literacy. Policy guidance such as UNESCO's 2023 guidance on generative AI in education and research frames its use around a human-centred approach: protecting learners' data privacy, setting an age limit for independent use of generative AI, and validating tools ethically and pedagogically before institutions adopt them.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-application",
@@ -26,8 +26,8 @@
       "label": "Applied AI"
     },
     {
-      "id": "urn:ngm:class:educational-technology",
-      "label": "Educational Technology"
+      "id": "urn:ngm:class:education-technology",
+      "label": "Education Technology"
     },
     {
       "id": "urn:ngm:class:human-centred-ai",
@@ -132,10 +132,6 @@
         "label": "Teacher Time Recovery"
       },
       {
-        "id": "urn:ngm:class:accessibility",
-        "label": "Accessibility Provisioning"
-      },
-      {
         "id": "urn:ngm:class:differentiated-instruction",
         "label": "Differentiated Instruction"
       }
@@ -214,7 +210,12 @@
         "label": "Behaviourist Drill And Practice"
       }
     ],
-    "bridgesTo": [],
+    "bridgesTo": [
+      {
+        "id": "urn:ngm:class:data-privacy",
+        "label": "Data Privacy"
+      }
+    ],
     "uses": [
       {
         "id": "urn:ngm:class:claude",
@@ -313,10 +314,6 @@
         "label": "IB AI Policy"
       },
       {
-        "id": "urn:ngm:class:eu-ai-act-annex-iii",
-        "label": "EU AI Act Annex III"
-      },
-      {
         "id": "urn:ngm:class:dfe-generative-ai-guidance",
         "label": "DfE Generative AI Guidance"
       }
@@ -350,6 +347,10 @@
       {
         "id": "urn:ngm:class:datafication",
         "label": "Datafication"
+      },
+      {
+        "id": "urn:ngm:class:ai-safety",
+        "label": "AI Safety"
       }
     ]
   },
@@ -365,29 +366,14 @@
       "slug": "artificial-intelligence"
     },
     {
-      "id": "urn:ngm:class:metaverse-technology",
-      "label": "Metaverse Technology",
-      "slug": "metaverse-technology"
+      "id": "urn:ngm:class:digital-service",
+      "label": "Digital Service",
+      "slug": "digital-service"
     },
     {
-      "id": "urn:ngm:class:sc-platform-and-environment",
-      "label": "Platform and Environment",
-      "slug": "sc-platform-and-environment"
-    },
-    {
-      "id": "urn:ngm:class:technology-domain",
-      "label": "Technology Domain",
-      "slug": "technology-domain"
-    },
-    {
-      "id": "urn:ngm:class:spatial-computing",
-      "label": "Spatial Computing",
-      "slug": "spatial-computing"
-    },
-    {
-      "id": "urn:ngm:class:human-computer-interaction",
-      "label": "Human Computer Interaction",
-      "slug": "human-computer-interaction"
+      "id": "urn:ngm:class:learning-system",
+      "label": "Learning System",
+      "slug": "learning-system"
     }
   ],
   "inheritedRelations": {
@@ -427,86 +413,24 @@
     ],
     "requires": [
       {
+        "id": "urn:ngm:class:accessibility",
+        "label": "Accessibility"
+      },
+      {
+        "id": "urn:ngm:class:data-privacy",
+        "label": "Data Privacy"
+      },
+      {
         "id": "urn:ngm:class:digital-identity",
         "label": "Digital Identity"
       },
       {
+        "id": "urn:ngm:class:digital-infrastructure",
+        "label": "Digital Infrastructure"
+      },
+      {
         "id": "urn:ngm:class:learning-management-system",
         "label": "Learning Management System"
-      },
-      {
-        "id": "urn:ngm:class:network-infrastructure",
-        "label": "Network Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:computational-infrastructure",
-        "label": "Computational Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:neural-network",
-        "label": "Neural Network"
-      },
-      {
-        "id": "urn:ngm:class:training-data",
-        "label": "Training Data"
-      },
-      {
-        "id": "urn:ngm:class:depth-sensing",
-        "label": "Depth Sensing"
-      },
-      {
-        "id": "urn:ngm:class:low-latency",
-        "label": "Low Latency"
-      }
-    ],
-    "enables": [
-      {
-        "id": "urn:ngm:class:collaborative-systems-modality-learning",
-        "label": "Collaborative Learning"
-      },
-      {
-        "id": "urn:ngm:class:immersive-learning",
-        "label": "Immersive Learning"
-      },
-      {
-        "id": "urn:ngm:class:remote-education",
-        "label": "Remote Education"
-      },
-      {
-        "id": "urn:ngm:class:skills-assessment",
-        "label": "Skills Assessment"
-      },
-      {
-        "id": "urn:ngm:class:autonomous-system",
-        "label": "Autonomous System"
-      },
-      {
-        "id": "urn:ngm:class:decision-support",
-        "label": "Decision Support"
-      },
-      {
-        "id": "urn:ngm:class:intelligent-automation",
-        "label": "Intelligent Automation"
-      },
-      {
-        "id": "urn:ngm:class:personalisation",
-        "label": "Personalisation"
-      }
-    ],
-    "contrastsWith": [
-      {
-        "id": "urn:ngm:class:pervasive-computing",
-        "label": "Pervasive Computing"
-      },
-      {
-        "id": "urn:ngm:class:autonomous-agent",
-        "label": "Autonomous Agent"
-      }
-    ],
-    "bridgesTo": [
-      {
-        "id": "urn:ngm:class:data-governance",
-        "label": "Data Governance"
       },
       {
         "id": "urn:ngm:class:machine-learning",
@@ -517,24 +441,126 @@
         "label": "Natural Language Processing"
       },
       {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
+        "id": "urn:ngm:class:network-infrastructure",
+        "label": "Network Infrastructure"
+      }
+    ],
+    "enables": [
+      {
+        "id": "urn:ngm:class:collective-learning",
+        "label": "Collective Learning"
+      },
+      {
+        "id": "urn:ngm:class:competency-based-education",
+        "label": "Competency-Based Education"
+      },
+      {
+        "id": "urn:ngm:class:immersive-learning",
+        "label": "Immersive Learning"
+      },
+      {
+        "id": "urn:ngm:class:lifelong-learning",
+        "label": "Lifelong Learning"
+      },
+      {
+        "id": "urn:ngm:class:remote-education",
+        "label": "Remote Education"
+      },
+      {
+        "id": "urn:ngm:class:scalable-education",
+        "label": "Scalable Education"
+      },
+      {
+        "id": "urn:ngm:class:skills-assessment",
+        "label": "Skills Assessment"
+      },
+      {
+        "id": "urn:ngm:class:autonomous-system",
+        "label": "Autonomous System"
+      }
+    ],
+    "dependsOn": [
+      {
+        "id": "urn:ngm:class:broadband-connectivity",
+        "label": "Broadband Connectivity"
+      },
+      {
+        "id": "urn:ngm:class:cloud-computing",
+        "label": "Cloud Computing"
+      },
+      {
+        "id": "urn:ngm:class:data-privacy",
+        "label": "Data Privacy"
+      },
+      {
+        "id": "urn:ngm:class:digital-infrastructure",
+        "label": "Digital Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:internet-of-things",
+        "label": "Internet of Things"
+      }
+    ],
+    "implements": [
+      {
+        "id": "urn:ngm:class:behaviourism",
+        "label": "Behaviourism"
+      },
+      {
+        "id": "urn:ngm:class:connectivism",
+        "label": "Connectivism"
+      },
+      {
+        "id": "urn:ngm:class:constructivism",
+        "label": "Constructivism"
+      },
+      {
+        "id": "urn:ngm:class:mastery-learning",
+        "label": "Mastery Learning"
+      }
+    ],
+    "contrastsWith": [
+      {
+        "id": "urn:ngm:class:correspondence-learning",
+        "label": "Correspondence Learning"
+      },
+      {
+        "id": "urn:ngm:class:didactic-instruction",
+        "label": "Didactic Instruction"
+      }
+    ],
+    "bridgesTo": [
+      {
+        "id": "urn:ngm:class:augmented-reality",
+        "label": "Augmented Reality"
+      },
+      {
+        "id": "urn:ngm:class:data-governance",
+        "label": "Data Governance"
       },
       {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
+        "id": "urn:ngm:class:large-language-model",
+        "label": "Large Language Model"
       },
       {
-        "id": "urn:ngm:class:telecollaboration",
-        "label": "Telecollaboration"
+        "id": "urn:ngm:class:machine-learning",
+        "label": "Machine Learning"
       },
       {
-        "id": "urn:ngm:class:artificial-intelligence",
-        "label": "Artificial Intelligence"
+        "id": "urn:ngm:class:natural-language-processing",
+        "label": "Natural Language Processing"
+      },
+      {
+        "id": "urn:ngm:class:virtual-reality",
+        "label": "Virtual Reality"
+      },
+      {
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
       }
     ],
     "uses": [
@@ -559,54 +585,66 @@
         "label": "Augmented Reality"
       },
       {
-        "id": "urn:ngm:class:simulation",
-        "label": "Simulation"
-      },
-      {
-        "id": "urn:ngm:class:virtual-reality",
-        "label": "Virtual Reality"
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       },
       {
         "id": "urn:ngm:class:computer-vision",
         "label": "Computer Vision"
+      },
+      {
+        "id": "urn:ngm:class:digital-twin",
+        "label": "Digital Twin"
       }
     ],
     "supports": [
       {
-        "id": "urn:ngm:class:ai-ethics",
-        "label": "AI Ethics"
+        "id": "urn:ngm:class:corporate-learning",
+        "label": "Corporate Learning"
       },
       {
-        "id": "urn:ngm:class:explainable-ai",
-        "label": "Explainable AI"
+        "id": "urn:ngm:class:higher-education",
+        "label": "Higher Education"
+      },
+      {
+        "id": "urn:ngm:class:k-12-education",
+        "label": "K-12 Education"
+      },
+      {
+        "id": "urn:ngm:class:special-educational-needs",
+        "label": "Special Educational Needs"
+      },
+      {
+        "id": "urn:ngm:class:vocational-training",
+        "label": "Vocational Training"
       }
     ],
     "standardizedBy": [
+      {
+        "id": "urn:ngm:class:ieee-ltsc",
+        "label": "IEEE LTSC"
+      },
+      {
+        "id": "urn:ngm:class:ims-lti",
+        "label": "IMS LTI"
+      },
       {
         "id": "urn:ngm:class:scorm",
         "label": "SCORM"
       },
       {
+        "id": "urn:ngm:class:wcag-2-2",
+        "label": "WCAG"
+      },
+      {
         "id": "urn:ngm:class:xapi",
         "label": "xAPI"
-      },
-      {
-        "id": "urn:ngm:class:open-xr",
-        "label": "OpenXR"
-      },
-      {
-        "id": "urn:ngm:class:web-xr",
-        "label": "WebXR"
       }
     ],
     "relatedTo": [
       {
         "id": "urn:ngm:class:ai-infrastructure",
         "label": "AI Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:ai-safety",
-        "label": "AI Safety"
       },
       {
         "id": "urn:ngm:class:machine-learning",
@@ -617,6 +655,10 @@
         "label": "Accessibility"
       },
       {
+        "id": "urn:ngm:class:cognitive-science",
+        "label": "Cognitive Science"
+      },
+      {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
       },
@@ -625,12 +667,12 @@
         "label": "Extended Reality"
       },
       {
-        "id": "urn:ngm:class:human-computer-interaction",
-        "label": "Human Computer Interaction"
+        "id": "urn:ngm:class:gamification",
+        "label": "Gamification"
       },
       {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
+        "id": "urn:ngm:class:human-computer-interaction",
+        "label": "Human-Computer Interaction"
       }
     ]
   },
@@ -1092,8 +1134,8 @@
       "label": "Conversational AI"
     },
     {
-      "slug": "educational-technology",
-      "label": "Educational Technology"
+      "slug": "education-technology",
+      "label": "Education Technology"
     },
     {
       "slug": "eu-ai-act",
@@ -1170,6 +1212,10 @@
       "label": "Computational Creativity"
     },
     {
+      "slug": "differentiated-instruction",
+      "label": "Differentiated Instruction"
+    },
+    {
       "slug": "digital-technology-access-equity",
       "label": "Digital Technology Access Equity"
     },
@@ -1220,11 +1266,187 @@
     {
       "slug": "text-summarisation",
       "label": "Text Summarisation"
+    },
+    {
+      "slug": "traditional-classroom-instruction",
+      "label": "Traditional Classroom Instruction"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "unesco-genai-guidance-2023",
+      "rel": "reference",
+      "resource": "https://www.unesco.org/en/articles/guidance-generative-ai-education-and-research"
+    },
+    {
+      "id": "unesco-ai-in-education",
+      "rel": "reference",
+      "resource": "https://www.unesco.org/en/digital-education/artificial-intelligence"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1207/s15327809jls0402_2"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/S0020-7373(85)80031-6"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1007/BF01099821"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.insidehighered.com/opinion/columns/online-trending-now/2025/09/03/ai-companies-roll-out-educational-tools"
+    },
+    {
+      "id": "5b",
+      "rel": "reference",
+      "resource": "https://doi.org/10.3102/0013189X013006004"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://educationendowmentfoundation.org.uk/news/teachers-using-chatgpt-alongside-a-guide-to-support-them-to-use-it-effectively-can-cut-lesson-planning-time-by-over-30-per-cent"
+    },
+    {
+      "id": "6b",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1080/00461520.2011.611369"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://ny.chalkbeat.org/2023/5/18/23727942/chatgpt-nyc-schools-ai-ban-rescinded-david-banks"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://eric.ed.gov/?id=EJ1090502"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://openknowledge.worldbank.org/entities/publication/15e1ff08-15ae-4f7a-b2a8-d146e6c113ee"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1073/pnas.2422633122"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.nber.org/papers/w35620"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://blog.khanacademy.org/learning-in-the-open-what-ai-is-and-isnt-changing/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1111/j.1467-9280.2006.01693.x"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.sec.gov/Archives/edgar/data/1562088/000162828026069474/q3fy26duolingo9-30x26share.htm"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.pewresearch.org/short-reads/2025/01/15/about-a-quarter-of-us-teens-have-used-chatgpt-for-schoolwork-double-the-share-in-2023/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.oneusefulthing.org/p/secret-cyborgs-the-present-disruption"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.cell.com/patterns/fulltext/S2666-3899(23)00130-7"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.unesco.org/en/articles/what-you-need-know-about-unescos-new-ai-competency-frameworks-students-and-teachers"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://ec.europa.eu/newsroom/eacea_oep/items/944140/en"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.oecd.org/en/about/projects/pisa-2029-media-and-artificial-intelligence-literacy.html"
+    },
+    {
+      "id": "21",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/publications/generative-artificial-intelligence-in-education/generative-artificial-intelligence-ai-in-education"
+    },
+    {
+      "id": "23",
+      "rel": "standard",
+      "resource": "https://www.gov.uk/government/publications/generative-ai-product-safety-standards/generative-ai-product-safety-standards"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://roadmap-for-modern-digital-government.campaign.gov.uk/ai/ai-in-education/"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/publications/ofquals-approach-to-regulating-the-use-of-artificial-intelligence-in-the-qualifications-sector/ofquals-approach-to-regulating-the-use-of-artificial-intelligence-in-the-qualifications-sector--2"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/publications/artificial-intelligence-malpractice-and-assessment-advice-note/artificial-intelligence-malpractice-and-assessment-advice-note-accessible"
+    },
+    {
+      "id": "27",
+      "rel": "standard",
+      "resource": "https://www.jcq.org.uk/knowledge-hub/ai-use-in-assessments-your-role-in-protecting-the-integrity-of-qualifications-2/"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://www.latimes.com/california/story/2024-07-03/lausds-highly-touted-ai-chatbot-to-help-students-fails-to-deliver"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://www.latimes.com/california/story/2026-02-27/lausd-ai-chatbot-superintendent-carvalho-fbi-raid"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1080/17439884.2020.1798995"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1111/ejed.12533"
+    }
+  ]
 }

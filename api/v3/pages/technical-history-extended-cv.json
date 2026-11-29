@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Technical History (extended CV) is the knowledge-graph representation of the author's professional research trajectory, spanning 15+ years leading immersive technology laboratories, securing multi-million-pound grant funding, and developing open-source metaverse and AI systems. It contextualises published research, institutional roles, and ongoing projects \u2014 including Knowhere, Flossverse, and FutureFleet \u2014 within the graph's broader topics of spatial computing, AI, and decentralised systems.",
+  "definition": "Technical History (extended CV) is the vault's account of one researcher's professional trajectory in immersive technology: technical direction of the Octave multi-modal virtual reality laboratory at the University of Salford, participation in European collaborative research such as CROSS DRIVE, a long-form open-access book on money, secure communication and generative AI in spatial mixed reality, and later venue-based and open-source projects such as KnoWhere and DreamLab.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:software-engineering",
@@ -126,8 +126,8 @@
         "label": "DevOps"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:programming-language",
@@ -186,12 +186,12 @@
         "label": "API Gateway"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:platform-engineering",
@@ -282,6 +282,10 @@
       {
         "id": "urn:ngm:class:type-theory",
         "label": "Type Theory"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -324,8 +328,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -365,7 +369,7 @@
   },
   "wikilinks": [
     {
-      "slug": "agents",
+      "slug": "agent",
       "label": "Agents"
     },
     {
@@ -426,5 +430,72 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.linkedin.com/in/jjohare"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/abs/10.1145/166117.166134"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.salford.ac.uk/school-of-science-engineering-and-environment/teaching-facilities"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://salford-repository.worktribe.com/OutputFile/1490631"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6221970/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://news-archive.salford.ac.uk/news/articles/could-virtual-reality-help-our-mental-health.html"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.salford.ac.uk/case-studies/nursing-students-immersed-in-virtual-reality"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://cordis.europa.eu/project/id/607177"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://cordis.europa.eu/docs/results/607/607177/final1-607177-cross-drive-final-publishable-summary-report.pdf"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2207.09460"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://android-developers.googleblog.com/2026/07/android-on-device-inference.html"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/eu-ai-act-implementation-timeline"
+    },
+    {
+      "id": "13",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    }
+  ]
 }

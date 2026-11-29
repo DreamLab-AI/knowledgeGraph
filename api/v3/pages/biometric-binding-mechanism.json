@@ -44,14 +44,6 @@
         "label": "Iris Recognition Camera"
       },
       {
-        "id": "urn:ngm:class:facial-recognition",
-        "label": "Facial Recognition Sensor"
-      },
-      {
-        "id": "urn:ngm:class:secure-enclave",
-        "label": "Secure Element Chip"
-      },
-      {
         "id": "urn:ngm:class:template-matching-processor",
         "label": "Template Matching Processor"
       }
@@ -122,12 +114,8 @@
         "label": "Zero Trust Security Framework"
       },
       {
-        "id": "urn:ngm:class:identity-management-system",
-        "label": "Identity Management System"
-      },
-      {
-        "id": "urn:ngm:class:zero-trust-architecture",
-        "label": "Zero Trust Security Framework"
+        "id": "urn:ngm:class:identity-management",
+        "label": "Identity Management"
       }
     ],
     "relatedTo": []
@@ -245,8 +233,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",
@@ -452,8 +440,8 @@
       "label": "Access Control"
     },
     {
-      "slug": "identity-management-system",
-      "label": "Identity Management System"
+      "slug": "identity-management",
+      "label": "Identity Management"
     },
     {
       "slug": "identity-verification",

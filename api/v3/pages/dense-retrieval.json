@@ -4,18 +4,18 @@
   "slug": "dense-retrieval",
   "public": true,
   "classIri": "urn:ngm:class:dense-retrieval",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Dense retrieval is an information-retrieval method that encodes queries and documents into dense vector embeddings and ranks results by vector similarity rather than lexical term overlap. A learned bi-encoder maps text into a shared semantic space so that conceptually related items are close even without shared keywords. It underpins semantic search and retrieval-augmented generation, often paired with approximate nearest-neighbour indexes for scale.",
+  "definition": "Dense retrieval is a family of information-retrieval methods in which a learned neural encoder maps queries and documents to fixed-length real-valued vectors, and relevance is scored by vector similarity such as inner product or cosine. Because matching happens in a shared semantic space rather than on shared terms, paraphrases and synonyms can match. Document vectors are precomputed and searched with approximate nearest-neighbour indexes, which is what makes the approach practical over very large corpora.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:information-retrieval",
@@ -120,8 +120,8 @@
         "label": "Cross-Modal Retrieval"
       },
       {
-        "id": "urn:ngm:class:hybrid-retrieval",
-        "label": "Hybrid Retrieval"
+        "id": "urn:ngm:class:hybrid-search",
+        "label": "Hybrid Search"
       },
       {
         "id": "urn:ngm:class:knowledge-retrieval",
@@ -239,8 +239,8 @@
         "label": "Cross-Encoder Reranking"
       },
       {
-        "id": "urn:ngm:class:hybrid-retrieval",
-        "label": "Hybrid Retrieval"
+        "id": "urn:ngm:class:hybrid-search",
+        "label": "Hybrid Search"
       }
     ],
     "standardizedBy": [
@@ -264,20 +264,12 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:embedding-search",
-        "label": "Embedding Search"
-      },
-      {
-        "id": "urn:ngm:class:semantic-search",
-        "label": "Semantic Search"
-      },
-      {
         "id": "urn:ngm:class:dense-passage-retrieval",
         "label": "Dense Passage Retrieval"
       },
       {
-        "id": "urn:ngm:class:hybrid-retrieval",
-        "label": "Hybrid Retrieval"
+        "id": "urn:ngm:class:hybrid-search",
+        "label": "Hybrid Search"
       },
       {
         "id": "urn:ngm:class:cross-encoder-reranking",
@@ -380,16 +372,16 @@
         "label": "Document Encoder"
       },
       {
-        "id": "urn:ngm:class:hybrid-retrieval",
-        "label": "Hybrid Retrieval"
+        "id": "urn:ngm:class:hybrid-search",
+        "label": "Hybrid Search"
       },
       {
         "id": "urn:ngm:class:query-encoder",
         "label": "Query Encoder"
       },
       {
-        "id": "urn:ngm:class:reranker",
-        "label": "Reranker"
+        "id": "urn:ngm:class:reranking",
+        "label": "Reranking"
       },
       {
         "id": "urn:ngm:class:vector-index",
@@ -426,8 +418,8 @@
         "label": "Cosine Similarity"
       },
       {
-        "id": "urn:ngm:class:loss-function",
-        "label": "Loss Function"
+        "id": "urn:ngm:class:embedding",
+        "label": "Embedding"
       }
     ],
     "enables": [
@@ -478,16 +470,12 @@
         "label": "BERT"
       },
       {
-        "id": "urn:ngm:class:embeddings",
+        "id": "urn:ngm:class:embedding",
         "label": "Sentence Embeddings"
       },
       {
         "id": "urn:ngm:class:nearest-neighbor-search",
         "label": "Approximate Nearest Neighbour"
-      },
-      {
-        "id": "urn:ngm:class:embedding",
-        "label": "Embedding"
       },
       {
         "id": "urn:ngm:class:deep-learning",
@@ -496,11 +484,15 @@
       {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Networks"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning",
+        "label": "Machine Learning"
       }
     ],
     "implements": [
       {
-        "id": "urn:ngm:class:bi-encoder-architecture",
+        "id": "urn:ngm:class:bi-encoder",
         "label": "Bi-Encoder Architecture"
       },
       {
@@ -538,12 +530,12 @@
         "label": "Boolean Retrieval"
       },
       {
-        "id": "urn:ngm:class:inverted-index-search",
-        "label": "Inverted Index Search"
+        "id": "urn:ngm:class:full-text-search",
+        "label": "Full-Text Search"
       },
       {
-        "id": "urn:ngm:class:tf-idf-retrieval",
-        "label": "TF-IDF Retrieval"
+        "id": "urn:ngm:class:inverted-index-search",
+        "label": "Inverted Index Search"
       },
       {
         "id": "urn:ngm:class:sparse-representation",
@@ -572,16 +564,12 @@
         "label": "Knowledge Retrieval"
       },
       {
-        "id": "urn:ngm:class:knowledge-graphs",
-        "label": "Knowledge Graphs"
+        "id": "urn:ngm:class:knowledge-graph",
+        "label": "Knowledge Graph"
       },
       {
         "id": "urn:ngm:class:multimodal-ai-architecture-ai",
         "label": "Multimodal AI"
-      },
-      {
-        "id": "urn:ngm:class:knowledge-graph",
-        "label": "Knowledge Graph"
       },
       {
         "id": "urn:ngm:class:blockchain",
@@ -590,6 +578,10 @@
       {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
+      },
+      {
+        "id": "urn:ngm:class:robotics",
+        "label": "Robotics"
       }
     ],
     "uses": [
@@ -602,12 +594,8 @@
         "label": "Semantic Search"
       },
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
-      },
-      {
-        "id": "urn:ngm:class:word-embeddings",
-        "label": "Word Embeddings"
+        "id": "urn:ngm:class:word-embedding",
+        "label": "Word Embedding"
       },
       {
         "id": "urn:ngm:class:chroma",
@@ -624,6 +612,10 @@
       {
         "id": "urn:ngm:class:inner-product",
         "label": "Inner Product"
+      },
+      {
+        "id": "urn:ngm:class:pgvector",
+        "label": "pgvector"
       }
     ],
     "supports": [
@@ -694,16 +686,16 @@
         "label": "Knowledge Graph"
       },
       {
-        "id": "urn:ngm:class:knowledge-graphs",
-        "label": "Knowledge Graphs"
-      },
-      {
         "id": "urn:ngm:class:multimodal-ai-architecture-ai",
         "label": "Multimodal AI"
       },
       {
         "id": "urn:ngm:class:ontology",
         "label": "Ontology"
+      },
+      {
+        "id": "urn:ngm:class:vector-search",
+        "label": "Vector Search"
       }
     ]
   },
@@ -716,6 +708,10 @@
     {
       "slug": "bm25",
       "label": "BM25"
+    },
+    {
+      "slug": "bi-encoder",
+      "label": "Bi-Encoder"
     },
     {
       "slug": "colbert",
@@ -734,17 +730,183 @@
       "label": "Cross-Encoder Reranking"
     },
     {
-      "slug": "llm-application-frameworks",
-      "label": "LLM Application Frameworks"
+      "slug": "cross-encoder",
+      "label": "Cross-Encoder"
+    },
+    {
+      "slug": "llm-application-framework",
+      "label": "LLM Application Framework"
+    },
+    {
+      "slug": "ms-marco",
+      "label": "MS MARCO"
+    },
+    {
+      "slug": "neural-information-retrieval",
+      "label": "Neural Information Retrieval"
+    },
+    {
+      "slug": "splade",
+      "label": "SPLADE"
     },
     {
       "slug": "semantic-search",
       "label": "Semantic Search"
+    },
+    {
+      "slug": "sentence-transformers",
+      "label": "Sentence Transformers"
+    },
+    {
+      "slug": "trec-deep-learning-track",
+      "label": "TREC Deep Learning Track"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2004.04906"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2005.11401"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2004.12832"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2007.00808"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2104.08663"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2210.07316"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1908.10084"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2002.08909"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2010.08191"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2107.05720"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2112.09118"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2112.01488"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2212.03533"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2401.00368"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1603.09320"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2401.08281"
+    },
+    {
+      "id": "16b",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2405.17428"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2205.13147"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2506.05176"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2503.07891"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2007.01282"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2208.03299"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2112.07899"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2302.07452"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2402.03216"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2202.06991"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2103.00020"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2502.13595"
+    }
+  ]
 }

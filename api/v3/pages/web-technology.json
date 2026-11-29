@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Web Technology encompasses the protocols, standards, frameworks, and distributed infrastructure that enable the authoring, delivery, and interaction of resources on the World Wide Web and its decentralised successors. It spans the foundational internet protocols (HTTP/HTTPS, DNS, TLS), client-side and server-side execution environments (browsers, JavaScript runtimes, WebAssembly), and the emerging Web3 stack (content-addressed storage, blockchain naming, decentralised identity) that shifts data sovereignty from centralised operators to individual users. Together these layers define how information is addressed, transmitted, rendered, and secured across heterogeneous networked devices at planetary scale.",
+  "definition": "Web Technology is the set of protocols, document formats, programming languages, browser interfaces and server-side services that let resources be published, addressed, delivered and executed over the World Wide Web. It covers the transport and naming layers beneath the Web, the client-side platform of HTML, CSS, JavaScript and WebAssembly, the API styles used between services, and a decentralised family of technologies that replaces centrally operated storage, naming and identity with content addressing and blockchains.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:infra-computing-and-cloud",
@@ -70,8 +70,8 @@
         "label": "Transport Layer Security"
       },
       {
-        "id": "urn:ngm:class:tcp-ip",
-        "label": "TCP-IP"
+        "id": "urn:ngm:class:internet-protocol-suite",
+        "label": "Internet Protocol Suite"
       }
     ],
     "enables": [
@@ -216,8 +216,8 @@
         "label": "GPU Compute"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:quantum-computing",
@@ -264,6 +264,10 @@
         "label": "Distributed Collaboration"
       },
       {
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
+      },
+      {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
       },
@@ -272,16 +276,12 @@
         "label": "Spatial Computing"
       },
       {
+        "id": "urn:ngm:class:technology-ecosystem",
+        "label": "Technology Ecosystem"
+      },
+      {
         "id": "urn:ngm:class:autonomous-system",
         "label": "Autonomous System"
-      },
-      {
-        "id": "urn:ngm:class:decision-support",
-        "label": "Decision Support"
-      },
-      {
-        "id": "urn:ngm:class:intelligent-automation",
-        "label": "Intelligent Automation"
       }
     ],
     "contrastsWith": [
@@ -312,6 +312,12 @@
         "label": "Telecollaboration"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:fault-tolerance",
@@ -332,8 +338,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -358,29 +364,110 @@
         "label": "Edge Computing"
       },
       {
-        "id": "urn:ngm:class:microservices",
-        "label": "Microservices"
+        "id": "urn:ngm:class:infra-computing-and-cloud",
+        "label": "Computing and Cloud"
       },
       {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
+        "id": "urn:ngm:class:infrastructure-as-code",
+        "label": "Infrastructure as Code"
       },
       {
-        "id": "urn:ngm:class:ai-technique",
-        "label": "AI Technique"
+        "id": "urn:ngm:class:kubernetes",
+        "label": "Kubernetes"
       }
     ]
   },
   "wikilinks": [],
   "backlinks": [
     {
-      "slug": "web-sockets",
-      "label": "WebSockets"
+      "slug": "whatwg",
+      "label": "WHATWG"
+    },
+    {
+      "slug": "web-socket",
+      "label": "websocket"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc9110"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc9114.html"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc8446"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc6455"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://webassembly.github.io/spec/versions/core/WebAssembly-3.0-draft.pdf"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Resources_and_specifications"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://web.dev/blog/baseline-digest-mar-2026"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://webkit.org/blog/17808/interop-2025-review/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://webassembly.org/news/2025-09-17-wasm-3.0/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://web.dev/blog/webgpu-supported-major-browsers"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://github.com/gpuweb/gpuweb/wiki/Implementation-Status"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://webrtc.ventures/2026/04/webtransport-is-now-baseline-what-it-means-for-real-time-media/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://webkit.org/blog/17862/webkit-features-for-safari-26-4/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://developer.chrome.com/blog/chrome-at-io26/"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://developer.chrome.com/docs/ai/webmcp"
+    }
+  ]
 }

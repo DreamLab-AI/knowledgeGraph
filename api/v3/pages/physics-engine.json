@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Software component that simulates physical interactions, constraints, and dynamics in real-time for virtual environments.",
+  "definition": "A physics engine is a software component that approximates classical physical systems, chiefly rigid body dynamics with collision detection, and also soft body and fluid dynamics, by advancing a simulated world through discrete time steps. Real-time engines trade accuracy for speed so that games, virtual worlds and robot simulators can respond at interactive rates.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:sc-platform-and-environment",
@@ -28,8 +28,8 @@
   "relationships": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:collision-detection-system",
-        "label": "Collision Detection System"
+        "id": "urn:ngm:class:collision-detection",
+        "label": "Collision Detection"
       },
       {
         "id": "urn:ngm:class:constraint-solver",
@@ -74,6 +74,18 @@
       {
         "id": "urn:ngm:class:realistic-interaction",
         "label": "Realistic Interaction"
+      },
+      {
+        "id": "urn:ngm:class:ragdoll-physics",
+        "label": "Ragdoll Physics"
+      },
+      {
+        "id": "urn:ngm:class:cloth-simulation",
+        "label": "Cloth Simulation"
+      },
+      {
+        "id": "urn:ngm:class:soft-body-dynamics",
+        "label": "Soft Body Dynamics"
       }
     ],
     "dependsOn": [
@@ -92,8 +104,30 @@
     ],
     "implements": [],
     "contrastsWith": [],
-    "bridgesTo": [],
-    "uses": [],
+    "bridgesTo": [
+      {
+        "id": "urn:ngm:class:robot-simulation",
+        "label": "Robot Simulation"
+      },
+      {
+        "id": "urn:ngm:class:mu-jo-co",
+        "label": "MuJoCo"
+      }
+    ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:numerical-integration",
+        "label": "Numerical Integration"
+      },
+      {
+        "id": "urn:ngm:class:spatial-partitioning",
+        "label": "Spatial Partitioning"
+      },
+      {
+        "id": "urn:ngm:class:gpu-compute",
+        "label": "GPU Compute"
+      }
+    ],
     "supports": [],
     "standardizedBy": [],
     "partOf": [
@@ -114,7 +148,24 @@
         "label": "Virtual World"
       }
     ],
-    "relatedTo": []
+    "relatedTo": [
+      {
+        "id": "urn:ngm:class:fluid-simulation",
+        "label": "Fluid Simulation"
+      },
+      {
+        "id": "urn:ngm:class:digital-twin",
+        "label": "Digital Twin"
+      },
+      {
+        "id": "urn:ngm:class:real-time-computing",
+        "label": "Real-Time Computing"
+      },
+      {
+        "id": "urn:ngm:class:finite-element-analysis",
+        "label": "Finite Element Analysis"
+      }
+    ]
   },
   "inferredSuperClasses": [
     {
@@ -237,8 +288,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       }
     ],
     "contrastsWith": [
@@ -384,8 +435,8 @@
       "label": "Animation System"
     },
     {
-      "slug": "collision-detection-system",
-      "label": "Collision Detection System"
+      "slug": "collision-detection",
+      "label": "Collision Detection"
     },
     {
       "slug": "collision-response",
@@ -430,10 +481,6 @@
     {
       "slug": "compute-layer",
       "label": "ComputeLayer"
-    },
-    {
-      "slug": "compute-layer",
-      "label": "Compute Layer"
     },
     {
       "slug": "ai-application",
@@ -482,6 +529,10 @@
       "label": "ETSI_Domain_Infrastructure"
     },
     {
+      "slug": "fluid-dynamics",
+      "label": "Fluid Dynamics"
+    },
+    {
       "slug": "fluid-simulation",
       "label": "Fluid Simulation"
     },
@@ -492,6 +543,10 @@
     {
       "slug": "gazebo-simulator",
       "label": "Gazebo Simulator"
+    },
+    {
+      "slug": "lagrangian-mechanics",
+      "label": "Lagrangian Mechanics"
     },
     {
       "slug": "mixed-reality-mr",
@@ -522,5 +577,47 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "wikipedia-physics-engine",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Physics_engine"
+    },
+    {
+      "id": "devto-physics-engines",
+      "rel": "reference",
+      "resource": "https://dev.to/richard_minsoogo/simulation-and-digital-twin-ch02-physics-engines-en-k6h"
+    },
+    {
+      "id": "ulrich-rigid-body",
+      "rel": "reference",
+      "resource": "https://www.cs.umd.edu/~mount/Indep/Jeremy_Ulrich/final-rept.pdf"
+    },
+    {
+      "id": "jakab-cescg",
+      "rel": "reference",
+      "resource": "https://cescg.org/wp-content/uploads/2021/03/Jakab-Real-Time-Rigid-Body-Simulation-with-Constraints-1.pdf"
+    },
+    {
+      "id": "bullet-manual",
+      "rel": "reference",
+      "resource": "https://www.cs.kent.edu/~ruttan/GameEngines/lectures/Bullet_User_Manual"
+    },
+    {
+      "id": "erez-icra15",
+      "rel": "reference",
+      "resource": "https://www.roboti.us/lab/papers/ErezICRA15.pdf"
+    },
+    {
+      "id": "chung-pollard-2016",
+      "rel": "reference",
+      "resource": "http://graphics.cs.cmu.edu/nsp/papers/ChungCAVW2016.pdf"
+    },
+    {
+      "id": "gpugems3-ch33",
+      "rel": "reference",
+      "resource": "https://developer.nvidia.com/gpugems/gpugems3/part-v-physics-simulation/chapter-33-lcp-algorithms-collision-detection-using-cuda"
+    }
+  ]
 }

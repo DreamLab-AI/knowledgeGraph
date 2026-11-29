@@ -17,7 +17,7 @@ requires:
 enables:
   - urn:ngm:class:decentralised-exchange
   - urn:ngm:class:yield-farming
-  - urn:ngm:class:token-economics
+  - urn:ngm:class:tokenomics
   - urn:ngm:class:liquidity
   - urn:ngm:class:capital-efficiency
 dependsOn:
@@ -33,7 +33,7 @@ uses:
   - urn:ngm:class:automated-market-maker
   - urn:ngm:class:liquidity-pool
   - urn:ngm:class:smart-contract
-  - urn:ngm:class:non-fungible-token
+  - urn:ngm:class:nft
 relatedTo:
   - urn:ngm:class:uniswap
   - urn:ngm:class:decentralised-finance

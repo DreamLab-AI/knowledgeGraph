@@ -8,22 +8,19 @@ description: The AT Protocol (Authenticated Transfer Protocol) is an open, feder
 maturity: emerging
 quality: 0.62
 is-a:
-  - urn:ngm:class:open-standards
+  - urn:ngm:class:open-standard
 hasPart:
   - urn:ngm:class:content-addressing
 requires:
   - urn:ngm:class:decentralised-identifier
   - urn:ngm:class:content-addressing
-  - urn:ngm:class:decentralised-identifier
 enables:
   - urn:ngm:class:federation
   - urn:ngm:class:decentralised-identity
 dependsOn:
   - urn:ngm:class:decentralised-identifier
-  - urn:ngm:class:decentralised-identifier
 implements:
   - urn:ngm:class:protocol
-  - urn:ngm:class:open-standards
 contrastsWith:
   - urn:ngm:class:activity-pub
 bridgesTo:
@@ -31,11 +28,10 @@ bridgesTo:
 uses:
   - urn:ngm:class:decentralised-identifier
   - urn:ngm:class:content-addressing
-  - urn:ngm:class:decentralised-identifier
 supports:
   - urn:ngm:class:federation
 partOf:
-  - urn:ngm:class:open-standards
+  - urn:ngm:class:open-standard
 relatedTo:
   - urn:ngm:class:cross-platform-identity
   - urn:ngm:class:activity-pub

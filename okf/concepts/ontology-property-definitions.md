@@ -4,7 +4,7 @@ type: Class
 title: Ontology Property Definitions
 resource: urn:ngm:class:ontology-property-definitions
 domain: infrastructure
-description: Comprehensive definitions of object properties and datatype properties used throughout the Disruptive Technology Ontology, establishing formal semantic relationships between concepts across AI, blockchain, robotics, and metaverse domains. Properties define typed, directional links (enables, requires, hasPart, uses, etc.) with explicit domains, ranges, inverse relationships, and logical characteris
+description: Ontology property definitions are the formal declarations of the relationships and attributes that an ontology permits between its classes and individuals. Each definition names a property, states what it relates, and records logical characteristics such as inverses, transitivity and symmetry that a reasoner can exploit. In the Disruptive Technology Ontology they form a shared vocabulary of typed,
 maturity: established
 quality: 0.8
 is-a:
@@ -23,9 +23,9 @@ relatedTo:
   - urn:ngm:class:semantic-web-linked-data-standard-standards
   - urn:ngm:class:domain-ontology
   - urn:ngm:class:owl-class-hierarchy
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:09:53Z"}
 ---
 
 # Ontology Property Definitions
 
-Comprehensive definitions of object properties and datatype properties used throughout the Disruptive Technology Ontology, establishing formal semantic relationships between concepts across AI, blockchain, robotics, and metaverse domains. Properties define typed, directional links (enables, requires, hasPart, uses, etc.) with explicit domains, ranges, inverse relationships, and logical characteristics enabling automated reasoning and knowledge graph traversal.
+Ontology property definitions are the formal declarations of the relationships and attributes that an ontology permits between its classes and individuals. Each definition names a property, states what it relates, and records logical characteristics such as inverses, transitivity and symmetry that a reasoner can exploit. In the Disruptive Technology Ontology they form a shared vocabulary of typed, directional links, such as enables, requires and hasPart, spanning AI, blockchain, robotics and metaverse concepts.

@@ -29,7 +29,6 @@ supports:
 partOf:
   - urn:ngm:class:decentralised-finance
 relatedTo:
-  - urn:ngm:class:decentralised-finance
   - urn:ngm:class:liquidity
   - urn:ngm:class:risk-management
   - urn:ngm:class:collateral

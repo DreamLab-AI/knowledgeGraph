@@ -21,7 +21,6 @@ contrastsWith:
   - urn:ngm:class:voluntary-carbon-market
 bridgesTo:
   - urn:ngm:class:sustainability-reporting
-  - urn:ngm:class:sustainability-reporting
 uses:
   - urn:ngm:class:carbon-credits
   - urn:ngm:class:carbon-offset

@@ -3,8 +3,8 @@ okf_version: "0.2"
 type: Class
 title: Deepfake Detection
 resource: urn:ngm:class:deepfake-detection
-domain: ai
-description: Deepfake detection is the application of machine learning and signal processing techniques to identify synthetic or manipulated media—including face-swapped video, voice-cloned audio, and AI-generated images—by analysing artefacts, inconsistencies, and statistical signatures that distinguish fabricated from authentic content. It operates as a countermeasure to generative adversarial networks and r
+domain: artificial-intelligence
+description: "Deepfake detection is the set of techniques that decide whether an image, video or audio recording has been synthesised or manipulated by generative models. Detectors are classifiers or forensic analysers that look for statistical, physical, physiological or cross-modal inconsistencies, and they complement provenance schemes such as watermarks and signed metadata. The field is adversarial: each ad"
 maturity: emerging
 quality: 0.8
 is-a:
@@ -23,7 +23,6 @@ hasPart:
   - urn:ngm:class:physiological-signal-analysis
 requires:
   - urn:ngm:class:training-dataset
-  - urn:ngm:class:computer-vision-video-analysis
   - urn:ngm:class:computer-vision-video-analysis
   - urn:ngm:class:face-recognition
   - urn:ngm:class:labelled-data
@@ -68,6 +67,8 @@ uses:
   - urn:ngm:class:transfer-learning
   - urn:ngm:class:clip
   - urn:ngm:class:diffusion-model
+  - urn:ngm:class:discrete-cosine-transform
+  - urn:ngm:class:clip-encoder
 supports:
   - urn:ngm:class:content-provenance
   - urn:ngm:class:trust-and-safety
@@ -91,9 +92,9 @@ relatedTo:
   - urn:ngm:class:digital-forensics
   - urn:ngm:class:misinformation
   - urn:ngm:class:ai-ethics
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T22:00:00Z"}
 ---
 
 # Deepfake Detection
 
-Deepfake detection is the application of machine learning and signal processing techniques to identify synthetic or manipulated media—including face-swapped video, voice-cloned audio, and AI-generated images—by analysing artefacts, inconsistencies, and statistical signatures that distinguish fabricated from authentic content. It operates as a countermeasure to generative adversarial networks and related synthesis methods.
+Deepfake detection is the set of techniques that decide whether an image, video or audio recording has been synthesised or manipulated by generative models. Detectors are classifiers or forensic analysers that look for statistical, physical, physiological or cross-modal inconsistencies, and they complement provenance schemes such as watermarks and signed metadata. The field is adversarial: each advance in synthesis tends to erode detectors tuned to older generators, so generalisation is its central problem.

@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Automated Planning
 resource: urn:ngm:class:automated-planning
-domain: ai
+domain: artificial-intelligence
 description: Automated Planning is a field of artificial intelligence concerned with the computational synthesis of action sequences (plans) that transform an initial world state into a desired goal state, using formal representations of states, actions, and constraints alongside algorithmic search and reasoning techniques.
 maturity: draft
 quality: 0.72
@@ -44,7 +44,6 @@ partOf:
   - urn:ngm:class:artificial-intelligence
   - urn:ngm:class:decision-making
 relatedTo:
-  - urn:ngm:class:planning-and-scheduling
   - urn:ngm:class:temporal-reasoning
   - urn:ngm:class:markov-decision-process
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}

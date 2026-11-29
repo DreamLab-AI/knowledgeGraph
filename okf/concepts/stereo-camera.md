@@ -18,7 +18,7 @@ requires:
   - urn:ngm:class:stereo-rectification
   - urn:ngm:class:image-synchronisation
 enables:
-  - urn:ngm:class:slam
+  - urn:ngm:class:simultaneous-localisation-and-mapping
   - urn:ngm:class:object-detection
   - urn:ngm:class:spatial-mapping
   - urn:ngm:class:obstacle-avoidance
@@ -31,14 +31,14 @@ implements:
   - urn:ngm:class:triangulation
 contrastsWith:
   - urn:ngm:class:lidar
-  - urn:ngm:class:time-of-flight-sensor
+  - urn:ngm:class:time-of-flight
 bridgesTo:
   - urn:ngm:class:camera
   - urn:ngm:class:spatial-computing
 uses:
   - urn:ngm:class:camera-parameters
 partOf:
-  - urn:ngm:class:robot-perception
+  - urn:ngm:class:robotics-perception
 relatedTo:
   - urn:ngm:class:monocular-camera
   - urn:ngm:class:point-cloud

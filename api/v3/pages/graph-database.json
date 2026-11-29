@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A Graph Database is a specialised data management system representing data as a network of nodes (vertices) connected by relationships (edges) carrying their own properties and semantics, contrasted with relational databases that scatter relationships across foreign-key joins, organised aroun...",
+  "definition": "A graph database is a database management system that stores data as nodes joined by edges and answers queries by following those edges and matching graph patterns, rather than by joining tables. It usually implements either the property graph model, in which nodes and edges carry labels and properties, or the RDF triple model standardised by the W3C. Relationships are stored explicitly, which suits questions about connected data such as paths, neighbourhoods and communities.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:data-management",
@@ -78,6 +78,18 @@
       {
         "id": "urn:ngm:class:traversal-engine",
         "label": "Traversal Engine"
+      },
+      {
+        "id": "urn:ngm:class:property-graph-model",
+        "label": "Property Graph Model"
+      },
+      {
+        "id": "urn:ngm:class:triple-store",
+        "label": "Triple Store"
+      },
+      {
+        "id": "urn:ngm:class:index-free-adjacency",
+        "label": "Index-Free Adjacency"
       }
     ],
     "requires": [
@@ -102,8 +114,12 @@
         "label": "Compute Infrastructure"
       },
       {
-        "id": "urn:ngm:class:algorithm",
-        "label": "Indexing Algorithm"
+        "id": "urn:ngm:class:graph-data-model",
+        "label": "Graph Data Model"
+      },
+      {
+        "id": "urn:ngm:class:graph-algorithms",
+        "label": "Graph Algorithms"
       }
     ],
     "enables": [
@@ -124,8 +140,8 @@
         "label": "Recommendation System"
       },
       {
-        "id": "urn:ngm:class:identity-management-system",
-        "label": "Identity Management System"
+        "id": "urn:ngm:class:identity-management",
+        "label": "Identity Management"
       },
       {
         "id": "urn:ngm:class:knowledge-graph",
@@ -196,8 +212,8 @@
         "label": "Property Graph Model"
       },
       {
-        "id": "urn:ngm:class:rdf-triple-store",
-        "label": "RDF Triple Store"
+        "id": "urn:ngm:class:triple-store",
+        "label": "Triple Store"
       },
       {
         "id": "urn:ngm:class:sparql",
@@ -206,10 +222,6 @@
       {
         "id": "urn:ngm:class:gql-standard",
         "label": "GQL Standard"
-      },
-      {
-        "id": "urn:ngm:class:graph-algorithms",
-        "label": "Graph Traversal Algorithm"
       }
     ],
     "contrastsWith": [
@@ -232,9 +244,26 @@
       {
         "id": "urn:ngm:class:vector-database",
         "label": "Vector Database"
+      },
+      {
+        "id": "urn:ngm:class:columnar-databases",
+        "label": "Columnar Databases"
       }
     ],
-    "bridgesTo": [],
+    "bridgesTo": [
+      {
+        "id": "urn:ngm:class:knowledge-representation",
+        "label": "Knowledge Representation"
+      },
+      {
+        "id": "urn:ngm:class:graph-neural-network",
+        "label": "Graph Neural Network"
+      },
+      {
+        "id": "urn:ngm:class:ontology-engineering",
+        "label": "Ontology Engineering"
+      }
+    ],
     "uses": [
       {
         "id": "urn:ngm:class:adjacency-list",
@@ -265,8 +294,20 @@
         "label": "Sharding"
       },
       {
-        "id": "urn:ngm:class:vector-embedding",
-        "label": "Vector Embedding"
+        "id": "urn:ngm:class:embedding",
+        "label": "Embedding"
+      },
+      {
+        "id": "urn:ngm:class:cypher-query-language",
+        "label": "Cypher Query Language"
+      },
+      {
+        "id": "urn:ngm:class:sparql",
+        "label": "SPARQL"
+      },
+      {
+        "id": "urn:ngm:class:gremlin-traversal-language",
+        "label": "Gremlin Traversal Language"
       }
     ],
     "supports": [
@@ -301,10 +342,6 @@
       {
         "id": "urn:ngm:class:metadata-management",
         "label": "Metadata Management"
-      },
-      {
-        "id": "urn:ngm:class:cybersecurity",
-        "label": "Cybersecurity Analytics"
       }
     ],
     "standardizedBy": [
@@ -317,32 +354,20 @@
         "label": "ISO/IEC 39075:2024 GQL"
       },
       {
-        "id": "urn:ngm:class:w-3-c-owl-2",
-        "label": "W3C OWL 2"
+        "id": "urn:ngm:class:owl",
+        "label": "OWL"
       },
       {
-        "id": "urn:ngm:class:w-3-c-rdf-1-1",
-        "label": "W3C RDF 1.1"
-      },
-      {
-        "id": "urn:ngm:class:world-wide-web-consortium",
-        "label": "W3C SHACL"
-      },
-      {
-        "id": "urn:ngm:class:w-3-c-sparql-1-1",
-        "label": "W3C SPARQL 1.1"
-      },
-      {
-        "id": "urn:ngm:class:iso-iec",
-        "label": "ISO/IEC 39075:2024 GQL"
+        "id": "urn:ngm:class:rdf",
+        "label": "RDF"
       },
       {
         "id": "urn:ngm:class:world-wide-web-consortium",
         "label": "W3C SHACL"
       },
       {
-        "id": "urn:ngm:class:apache-tinkerpop",
-        "label": "Apache TinkerPop"
+        "id": "urn:ngm:class:sparql",
+        "label": "SPARQL"
       }
     ],
     "partOf": [],
@@ -374,6 +399,10 @@
       {
         "id": "urn:ngm:class:supply-chain",
         "label": "Supply Chain"
+      },
+      {
+        "id": "urn:ngm:class:social-network-analysis",
+        "label": "Social Network Analysis"
       }
     ]
   },
@@ -458,24 +487,24 @@
         "label": "Data Storage"
       },
       {
+        "id": "urn:ngm:class:concurrency-control",
+        "label": "Concurrency Control"
+      },
+      {
         "id": "urn:ngm:class:data-integrity",
         "label": "Data Integrity"
       },
       {
-        "id": "urn:ngm:class:schema",
-        "label": "Schema"
+        "id": "urn:ngm:class:file-system",
+        "label": "File System"
       },
       {
-        "id": "urn:ngm:class:replication",
-        "label": "Replication"
+        "id": "urn:ngm:class:network-infrastructure",
+        "label": "Network Infrastructure"
       },
       {
-        "id": "urn:ngm:class:data-centre",
-        "label": "Data Center"
-      },
-      {
-        "id": "urn:ngm:class:hardware",
-        "label": "Hardware"
+        "id": "urn:ngm:class:operating-system",
+        "label": "Operating System"
       }
     ],
     "enables": [
@@ -496,26 +525,34 @@
         "label": "Regulatory Compliance"
       },
       {
+        "id": "urn:ngm:class:access-control",
+        "label": "Concurrent Access Control"
+      },
+      {
         "id": "urn:ngm:class:data-engineering",
         "label": "Data Engineering"
       },
       {
+        "id": "urn:ngm:class:data-persistence",
+        "label": "Data Persistence"
+      },
+      {
         "id": "urn:ngm:class:data-pipeline",
         "label": "Data Pipeline"
-      },
-      {
-        "id": "urn:ngm:class:microservices",
-        "label": "Microservices"
-      },
-      {
-        "id": "urn:ngm:class:artificial-intelligence",
-        "label": "Artificial Intelligence"
       }
     ],
     "dependsOn": [
       {
         "id": "urn:ngm:class:disaster-recovery",
         "label": "Disaster Recovery"
+      },
+      {
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
+      },
+      {
+        "id": "urn:ngm:class:operating-system",
+        "label": "Operating Systems"
       },
       {
         "id": "urn:ngm:class:scalability",
@@ -526,6 +563,24 @@
         "label": "CAP Theorem"
       }
     ],
+    "implements": [
+      {
+        "id": "urn:ngm:class:acid-properties",
+        "label": "ACID Properties"
+      },
+      {
+        "id": "urn:ngm:class:cap-theorem",
+        "label": "CAP Theorem"
+      },
+      {
+        "id": "urn:ngm:class:relational-model",
+        "label": "Relational Model"
+      },
+      {
+        "id": "urn:ngm:class:structured-query-language",
+        "label": "Structured Query Language"
+      }
+    ],
     "contrastsWith": [
       {
         "id": "urn:ngm:class:data-hoarding",
@@ -534,6 +589,18 @@
       {
         "id": "urn:ngm:class:caching",
         "label": "Caching"
+      },
+      {
+        "id": "urn:ngm:class:file-system",
+        "label": "File System"
+      },
+      {
+        "id": "urn:ngm:class:in-memory-data-store",
+        "label": "In-Memory Data Store"
+      },
+      {
+        "id": "urn:ngm:class:memory-store",
+        "label": "In-Memory Data Stores"
       },
       {
         "id": "urn:ngm:class:application-layer",
@@ -562,16 +629,16 @@
         "label": "Metaverse Technology"
       },
       {
-        "id": "urn:ngm:class:data",
-        "label": "Data"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       },
       {
-        "id": "urn:ngm:class:governance",
-        "label": "Governance"
+        "id": "urn:ngm:class:knowledge-graph",
+        "label": "Knowledge Graph"
       },
       {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
+        "id": "urn:ngm:class:machine-learning",
+        "label": "Machine Learning"
       }
     ],
     "uses": [
@@ -580,8 +647,32 @@
         "label": "Access Control"
       },
       {
+        "id": "urn:ngm:class:b-tree-index",
+        "label": "B-Tree Index"
+      },
+      {
+        "id": "urn:ngm:class:caching",
+        "label": "Caching"
+      },
+      {
+        "id": "urn:ngm:class:indexing",
+        "label": "Indexing"
+      },
+      {
+        "id": "urn:ngm:class:structured-query-language",
+        "label": "Structured Query Language"
+      },
+      {
+        "id": "urn:ngm:class:write-ahead-logging",
+        "label": "Write-Ahead Logging"
+      },
+      {
         "id": "urn:ngm:class:eventual-consistency",
         "label": "Eventual Consistency"
+      },
+      {
+        "id": "urn:ngm:class:sql",
+        "label": "SQL"
       }
     ],
     "supports": [
@@ -594,20 +685,28 @@
         "label": "Business Intelligence"
       },
       {
+        "id": "urn:ngm:class:access-control",
+        "label": "Access Control"
+      },
+      {
+        "id": "urn:ngm:class:backup-and-recovery",
+        "label": "Backup and Recovery"
+      },
+      {
+        "id": "urn:ngm:class:data-governance",
+        "label": "Data Governance"
+      },
+      {
+        "id": "urn:ngm:class:data-replication",
+        "label": "Data Replication"
+      },
+      {
         "id": "urn:ngm:class:high-availability",
         "label": "High Availability"
       },
       {
         "id": "urn:ngm:class:microservices",
         "label": "Microservices"
-      },
-      {
-        "id": "urn:ngm:class:scalability",
-        "label": "Scalability"
-      },
-      {
-        "id": "urn:ngm:class:fault-tolerance",
-        "label": "Fault Tolerance"
       }
     ],
     "standardizedBy": [
@@ -620,8 +719,16 @@
         "label": "GDPR"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:ansi-sql",
+        "label": "ANSI SQL"
+      },
+      {
+        "id": "urn:ngm:class:iso-iec-9075",
+        "label": "ISO-IEC 9075 SQL Standard"
+      },
+      {
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -995,8 +1102,8 @@
       "label": "Query Parser"
     },
     {
-      "slug": "rdf-triple-store",
-      "label": "RDF Triple Store"
+      "slug": "triple-store",
+      "label": "Triple Store"
     },
     {
       "slug": "recommendation-system",
@@ -1087,8 +1194,8 @@
       "label": "Vector Database"
     },
     {
-      "slug": "vector-embedding",
-      "label": "Vector Embedding"
+      "slug": "embedding",
+      "label": "Embedding"
     },
     {
       "slug": "vrandecic-krotzsch-2014-wikidata-free-collaborative-knowledgebase-cacm",
@@ -1111,20 +1218,16 @@
       "label": "W3C 2017 SHACL Recommendation"
     },
     {
-      "slug": "w3-c-owl-2",
-      "label": "W3C OWL 2"
+      "slug": "owl",
+      "label": "OWL"
     },
     {
-      "slug": "w3-c-rdf-1-1",
-      "label": "W3C RDF 1.1"
+      "slug": "rdf",
+      "label": "RDF"
     },
     {
       "slug": "w3-c-shacl",
       "label": "W3C SHACL"
-    },
-    {
-      "slug": "w3-c-sparql-1-1",
-      "label": "W3C SPARQL 1.1"
     },
     {
       "slug": "wikidata",
@@ -1143,24 +1246,12 @@
       "label": "Distributed System"
     },
     {
-      "slug": "graph-database",
-      "label": "Graph Database"
-    },
-    {
-      "slug": "identity-management-system",
-      "label": "Identity Management System"
-    },
-    {
-      "slug": "identity-management-system",
-      "label": "Identity Management System"
+      "slug": "identity-management",
+      "label": "Identity Management"
     },
     {
       "slug": "knowledge-graph",
       "label": "Knowledge Graph"
-    },
-    {
-      "slug": "metadata-management",
-      "label": "Metadata Management"
     },
     {
       "slug": "metadata-management",
@@ -1179,10 +1270,6 @@
       "label": "Risk Assessment"
     },
     {
-      "slug": "risk-assessment",
-      "label": "Risk Assessment"
-    },
-    {
       "slug": "semantic-search",
       "label": "Semantic Search"
     },
@@ -1193,6 +1280,22 @@
     {
       "slug": "storage-layer",
       "label": "StorageLayer"
+    },
+    {
+      "slug": "knowledge-graphs",
+      "label": "Knowledge Graphs"
+    },
+    {
+      "slug": "database-systems",
+      "label": "Database Systems"
+    },
+    {
+      "slug": "https-en-wikipedia-org-wiki-graph-database",
+      "label": "https://en.wikipedia.org/wiki/Graph_database"
+    },
+    {
+      "slug": "https-neo-4-j-com-developer-graph-database",
+      "label": "https://neo4j.com/developer/graph-database/"
     }
   ],
   "backlinks": [
@@ -1217,16 +1320,12 @@
       "label": "Identity Graph"
     },
     {
-      "slug": "identity-management-system",
-      "label": "Identity Management System"
+      "slug": "identity-management",
+      "label": "Identity Management"
     },
     {
       "slug": "knowledge-graph",
       "label": "Knowledge Graph"
-    },
-    {
-      "slug": "knowledge-graphs",
-      "label": "Knowledge Graphs"
     },
     {
       "slug": "metadata-management",
@@ -1241,8 +1340,8 @@
       "label": "Neo4j"
     },
     {
-      "slug": "retrieval-augmented-generation-rag",
-      "label": "Retrieval Augmented Generation - RAG"
+      "slug": "retrieval-augmented-generation",
+      "label": "retrieval-augmented generation"
     },
     {
       "slug": "topological-map",
@@ -1253,5 +1352,192 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "iso-39075-2024",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/76120.html"
+    },
+    {
+      "id": "jtc1-gql-article",
+      "rel": "reference",
+      "resource": "https://www.jtc1info.org/wp-content/uploads/2024/04/2024-Article-39075-Database-Language-GQL.docx.pdf"
+    },
+    {
+      "id": "angles-gutierrez-2008",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/abs/10.1145/1322432.1322433"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/rdf11-concepts/"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/owl2-overview/"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/shacl/"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/sparql11-query/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://epubs.siam.org/doi/10.1137/S1064827595287997"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://neo4j.com/company/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/3183713.3190657"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://tinkerpop.apache.org/download.html"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/3447772"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/89917.html"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://blogs.oracle.com/database/property-graphs-in-oracle-database-23ai-the-sql-pgq-standard"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.edgepedia.org/sql-pgq"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://neo4j.com/docs/operations-manual/current/introduction/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://tinkerpop.apache.org/docs/4.0.0-beta.3/dev/future/"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://tinkerpop.apache.org/docs/4.0.0-SNAPSHOT/upgrade/"
+    },
+    {
+      "id": "18",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/2026/CR-rdf12-semantics-20260407/"
+    },
+    {
+      "id": "19",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/rdf12-concepts/"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.w3.org/groups/wg/rdf-star/publications/"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/3589778"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://neo4j.com/press-releases/neo4j-revenue-milestone-2024/"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://neo4j.com/press-releases/neo4j-100m-genai-investment/"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://aws.amazon.com/neptune/faqs/"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://cloud.google.com/blog/products/databases/spanner-graph-is-now-ga"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://memgraph.com/blog/memgraph-3-graph-database-llm-context-problem"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://betakit.com/apple-strikes-deal-to-acquire-canadian-database-software-startup-kuzu/"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://www.puppygraph.com/blog/what-is-kuzudb"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://redis.io/blog/redisgraph-eol/"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://docs.falkordb.com/operations/migration/redisgraph-to-falkordb"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://www.wikidata.org/wiki/Wikidata:SPARQL_query_service/WDQS_backend_update/Learn"
+    },
+    {
+      "id": "32",
+      "rel": "reference",
+      "resource": "https://ldbcouncil.org/benchmarks/snb/interactive/"
+    },
+    {
+      "id": "33",
+      "rel": "reference",
+      "resource": "https://neo4j.com/blog/cypher-and-gql/icij-neo4j-unravel-panama-papers/"
+    },
+    {
+      "id": "34",
+      "rel": "reference",
+      "resource": "https://www.quantexa.com/press/quantexa-completes-usd-175-million-series-f-investment-round-led-by-teachers-venture-growth/"
+    },
+    {
+      "id": "35",
+      "rel": "reference",
+      "resource": "https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.21106.html"
+    },
+    {
+      "id": "36",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2404.16130"
+    }
+  ]
 }

@@ -14,7 +14,6 @@ hasPart:
   - urn:ngm:class:knowledge-base
   - urn:ngm:class:working-memory
   - urn:ngm:class:conflict-resolution
-  - urn:ngm:class:conflict-resolution
 requires:
   - urn:ngm:class:knowledge-representation
   - urn:ngm:class:forward-chaining
@@ -29,11 +28,10 @@ implements:
 contrastsWith:
   - urn:ngm:class:machine-learning
   - urn:ngm:class:neural-network
-  - urn:ngm:class:neural-network
   - urn:ngm:class:case-based-reasoning
 bridgesTo:
   - urn:ngm:class:regulatory-compliance
-  - urn:ngm:class:smart-contracts
+  - urn:ngm:class:smart-contract
   - urn:ngm:class:ontology
 uses:
   - urn:ngm:class:backward-chaining
@@ -41,7 +39,6 @@ uses:
   - urn:ngm:class:rete-algorithm
 supports:
   - urn:ngm:class:explainable-ai
-  - urn:ngm:class:decision-support
   - urn:ngm:class:decision-support
 relatedTo:
   - urn:ngm:class:logic-programming

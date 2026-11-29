@@ -18,8 +18,8 @@
   "definition": "Dispute Resolution encompasses the processes and mechanisms by which conflicting parties reach a binding or agreed settlement without necessarily resorting to formal court litigation, including negotiation, mediation, arbitration, and online dispute resolution (ODR) platforms. In blockchain and smart-contract contexts, dispute resolution refers to the programmatic or semi-programmatic adjudication of disagreements arising from contract ambiguity, code exploits, or off-chain facts that automated execution cannot verify, using decentralised arbitration protocols, escrow mechanisms, and cryptoeconomic incentives to produce impartial outcomes. Effective dispute resolution balances finality, cost, speed, and procedural fairness across both traditional legal frameworks and emerging decentralised governance structures.",
   "subClassOf": [
     {
-      "id": "urn:ngm:class:dispute-resolution-mechanism",
-      "label": "Dispute Resolution Mechanism"
+      "id": "urn:ngm:class:legal-framework",
+      "label": "Legal Framework"
     }
   ],
   "entityType": "Class",
@@ -38,6 +38,22 @@
       {
         "id": "urn:ngm:class:arbitration-process",
         "label": "Arbitration Process"
+      },
+      {
+        "id": "urn:ngm:class:conflict-resolution",
+        "label": "Conflict Resolution Protocol"
+      },
+      {
+        "id": "urn:ngm:class:e-contract-arbitration",
+        "label": "E-Contract Arbitration"
+      },
+      {
+        "id": "urn:ngm:class:mediation-process",
+        "label": "Mediation Process"
+      },
+      {
+        "id": "urn:ngm:class:evidence-submission-system",
+        "label": "Evidence Submission System"
       }
     ],
     "requires": [
@@ -52,6 +68,18 @@
       {
         "id": "urn:ngm:class:procedural-fairness",
         "label": "Procedural Fairness"
+      },
+      {
+        "id": "urn:ngm:class:identity-verification",
+        "label": "Identity Verification"
+      },
+      {
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
+      },
+      {
+        "id": "urn:ngm:class:evidence-management",
+        "label": "Evidence Management"
       }
     ],
     "enables": [
@@ -66,6 +94,22 @@
       {
         "id": "urn:ngm:class:contract-enforcement",
         "label": "Contract Enforcement"
+      },
+      {
+        "id": "urn:ngm:class:conflict-resolution",
+        "label": "Conflict Resolution"
+      },
+      {
+        "id": "urn:ngm:class:fair-adjudication",
+        "label": "Fair Adjudication"
+      },
+      {
+        "id": "urn:ngm:class:participant-protection",
+        "label": "Participant Protection"
+      },
+      {
+        "id": "urn:ngm:class:automated-enforcement",
+        "label": "Automated Enforcement"
       }
     ],
     "dependsOn": [
@@ -76,6 +120,14 @@
       {
         "id": "urn:ngm:class:escrow-system",
         "label": "Escrow"
+      },
+      {
+        "id": "urn:ngm:class:legal-framework",
+        "label": "Legal Framework"
+      },
+      {
+        "id": "urn:ngm:class:dispute-classification-system",
+        "label": "Dispute Classification System"
       }
     ],
     "implements": [],
@@ -127,7 +179,16 @@
       }
     ],
     "standardizedBy": [],
-    "partOf": [],
+    "partOf": [
+      {
+        "id": "urn:ngm:class:governance-framework",
+        "label": "Governance Framework"
+      },
+      {
+        "id": "urn:ngm:class:trust-infrastructure",
+        "label": "Trust Infrastructure"
+      }
+    ],
     "relatedTo": [
       {
         "id": "urn:ngm:class:conflict-resolution",
@@ -136,6 +197,10 @@
       {
         "id": "urn:ngm:class:reputation-system",
         "label": "Reputation System"
+      },
+      {
+        "id": "urn:ngm:class:infra-legal-and-regulatory",
+        "label": "Legal and Regulatory"
       }
     ]
   },
@@ -144,11 +209,6 @@
       "id": "urn:ngm:class:infra-legal-and-regulatory",
       "label": "Legal and Regulatory",
       "slug": "infra-legal-and-regulatory"
-    },
-    {
-      "id": "urn:ngm:class:legal-framework",
-      "label": "Legal Framework",
-      "slug": "legal-framework"
     },
     {
       "id": "urn:ngm:class:cat-ai-infrastructure",
@@ -174,51 +234,39 @@
   "inheritedRelations": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:conflict-resolution",
-        "label": "Conflict Resolution Protocol"
-      },
-      {
-        "id": "urn:ngm:class:e-contract-arbitration",
-        "label": "E-Contract Arbitration"
-      },
-      {
-        "id": "urn:ngm:class:evidence-submission-system",
-        "label": "Evidence Submission System"
-      },
-      {
-        "id": "urn:ngm:class:mediation-process",
-        "label": "Mediation Process"
-      },
-      {
         "id": "urn:ngm:class:ai-regulation",
         "label": "AI Regulation"
       },
       {
-        "id": "urn:ngm:class:compliance-framework",
-        "label": "Compliance Framework"
+        "id": "urn:ngm:class:breach-notification",
+        "label": "Breach Notification"
       },
       {
         "id": "urn:ngm:class:data-protection-regulation",
         "label": "Data Protection Regulation"
       },
       {
+        "id": "urn:ngm:class:compliance-framework",
+        "label": "Compliance Framework"
+      },
+      {
         "id": "urn:ngm:class:gdpr-compliance",
         "label": "GDPR Compliance"
+      },
+      {
+        "id": "urn:ngm:class:intellectual-property-rights",
+        "label": "Intellectual Property Rights"
+      },
+      {
+        "id": "urn:ngm:class:legal-framework",
+        "label": "Legal Framework"
+      },
+      {
+        "id": "urn:ngm:class:regulatory-framework",
+        "label": "Regulatory Framework"
       }
     ],
     "requires": [
-      {
-        "id": "urn:ngm:class:evidence-management",
-        "label": "Evidence Management"
-      },
-      {
-        "id": "urn:ngm:class:identity-verification",
-        "label": "Identity Verification"
-      },
-      {
-        "id": "urn:ngm:class:smart-contract",
-        "label": "Smart Contract"
-      },
       {
         "id": "urn:ngm:class:compliance",
         "label": "Compliance Programme"
@@ -238,24 +286,40 @@
       {
         "id": "urn:ngm:class:hardware",
         "label": "Hardware"
+      },
+      {
+        "id": "urn:ngm:class:operating-system",
+        "label": "Operating System"
+      },
+      {
+        "id": "urn:ngm:class:computational-infrastructure",
+        "label": "Computational Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:neural-network",
+        "label": "Neural Network"
       }
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:automated-enforcement",
-        "label": "Automated Enforcement"
+        "id": "urn:ngm:class:accountability",
+        "label": "Accountability"
       },
       {
-        "id": "urn:ngm:class:conflict-resolution",
-        "label": "Conflict Resolution"
+        "id": "urn:ngm:class:data-subject-rights",
+        "label": "Data Subject Rights"
       },
       {
-        "id": "urn:ngm:class:fair-adjudication",
-        "label": "Fair Adjudication"
+        "id": "urn:ngm:class:legal-compliance",
+        "label": "Legal Compliance"
       },
       {
-        "id": "urn:ngm:class:participant-protection",
-        "label": "Participant Protection"
+        "id": "urn:ngm:class:regulatory-enforcement",
+        "label": "Regulatory Enforcement"
+      },
+      {
+        "id": "urn:ngm:class:rights-protection",
+        "label": "Rights Protection"
       },
       {
         "id": "urn:ngm:class:compliance-verification",
@@ -266,23 +330,11 @@
         "label": "Privacy Framework"
       },
       {
-        "id": "urn:ngm:class:accountability",
-        "label": "Accountability"
-      },
-      {
-        "id": "urn:ngm:class:data-subject-rights",
-        "label": "Data Subject Rights"
+        "id": "urn:ngm:class:artificial-intelligence",
+        "label": "Artificial Intelligence"
       }
     ],
     "dependsOn": [
-      {
-        "id": "urn:ngm:class:dispute-classification-system",
-        "label": "Dispute Classification System"
-      },
-      {
-        "id": "urn:ngm:class:legal-framework",
-        "label": "Legal Framework"
-      },
       {
         "id": "urn:ngm:class:jurisdiction",
         "label": "Jurisdiction"
@@ -346,6 +398,12 @@
         "label": "Telecollaboration"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:data-governance",
@@ -382,21 +440,19 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
-      }
-    ],
-    "partOf": [
-      {
-        "id": "urn:ngm:class:governance-framework",
-        "label": "Governance Framework"
-      },
-      {
-        "id": "urn:ngm:class:trust-infrastructure",
-        "label": "Trust Infrastructure"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
+      {
+        "id": "urn:ngm:class:audit-trail",
+        "label": "Audit Trail"
+      },
+      {
+        "id": "urn:ngm:class:consent-management",
+        "label": "Consent Management"
+      },
       {
         "id": "urn:ngm:class:compliance-monitoring",
         "label": "Compliance Monitoring"
@@ -410,14 +466,6 @@
         "label": "Software Engineering"
       },
       {
-        "id": "urn:ngm:class:audit-trail",
-        "label": "Audit Trail"
-      },
-      {
-        "id": "urn:ngm:class:consent-management",
-        "label": "Consent Management"
-      },
-      {
         "id": "urn:ngm:class:devops",
         "label": "DevOps"
       },
@@ -426,16 +474,105 @@
         "label": "Edge Computing"
       },
       {
-        "id": "urn:ngm:class:microservices",
-        "label": "Microservices"
+        "id": "urn:ngm:class:infra-computing-and-cloud",
+        "label": "Computing and Cloud"
       }
     ]
   },
-  "wikilinks": [],
+  "wikilinks": [
+    {
+      "slug": "automated-enforcement",
+      "label": "Automated Enforcement"
+    },
+    {
+      "slug": "conflict-resolution",
+      "label": "Conflict Resolution"
+    },
+    {
+      "slug": "conflict-resolution-protocol",
+      "label": "Conflict Resolution Protocol"
+    },
+    {
+      "slug": "dispute-classification-system",
+      "label": "Dispute Classification System"
+    },
+    {
+      "slug": "evidence-management",
+      "label": "Evidence Management"
+    },
+    {
+      "slug": "evidence-submission-system",
+      "label": "Evidence Submission System"
+    },
+    {
+      "slug": "fair-adjudication",
+      "label": "Fair Adjudication"
+    },
+    {
+      "slug": "mediation-process",
+      "label": "Mediation Process"
+    },
+    {
+      "slug": "uncitral-odr-rules",
+      "label": "UNCITRAL ODR Rules"
+    },
+    {
+      "slug": "arbitration-process",
+      "label": "Arbitration Process"
+    },
+    {
+      "slug": "blockchain",
+      "label": "Blockchain"
+    },
+    {
+      "slug": "e-contract-arbitration",
+      "label": "E-Contract Arbitration"
+    },
+    {
+      "slug": "governance-framework",
+      "label": "Governance Framework"
+    },
+    {
+      "slug": "identity-verification",
+      "label": "Identity Verification"
+    },
+    {
+      "slug": "legal-framework",
+      "label": "Legal Framework"
+    },
+    {
+      "slug": "middleware-layer",
+      "label": "Middleware Layer"
+    },
+    {
+      "slug": "participant-protection",
+      "label": "Participant Protection"
+    },
+    {
+      "slug": "smart-contract",
+      "label": "Smart Contract"
+    },
+    {
+      "slug": "ai-governance-and-ethics",
+      "label": "TrustAndGovernanceDomain"
+    },
+    {
+      "slug": "trust-infrastructure",
+      "label": "Trust Infrastructure"
+    }
+  ],
   "backlinks": [
     {
       "slug": "digital-jurisdiction",
       "label": "Digital Jurisdiction"
+    },
+    {
+      "slug": "e-contract-arbitration",
+      "label": "E-Contract Arbitration"
+    },
+    {
+      "slug": "enforcement",
+      "label": "Enforcement"
     },
     {
       "slug": "mediation",

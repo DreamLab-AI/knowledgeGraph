@@ -16,7 +16,7 @@ contrastsWith:
 uses:
   - urn:ngm:class:zero-knowledge-proof
   - urn:ngm:class:pedersen-commitment
-  - urn:ngm:class:schnorr-signatures
+  - urn:ngm:class:schnorr-signature
 supports:
   - urn:ngm:class:revocation-registry
   - urn:ngm:class:differential-privacy
@@ -24,7 +24,7 @@ partOf:
   - urn:ngm:class:privacy
   - urn:ngm:class:cryptography
 relatedTo:
-  - urn:ngm:class:zero-knowledge-proof-zkp
+  - urn:ngm:class:zero-knowledge-proof
   - urn:ngm:class:homomorphic-encryption
   - urn:ngm:class:tor
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}

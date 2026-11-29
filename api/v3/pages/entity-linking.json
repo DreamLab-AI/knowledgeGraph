@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Entity linking is the natural language processing task of mapping mentions of entities in unstructured text to their corresponding unique identifiers in a target knowledge base such as Wikidata or a domain ontology. It combines candidate generation, which retrieves plausible referents for a surface form, with entity disambiguation, which selects the correct referent using contextual, semantic, and popularity signals. The task resolves ambiguity where one surface form may denote many entities and one entity may be expressed by many surface forms. Entity linking is a foundational step in transforming free text into structured, machine-readable knowledge.",
+  "definition": "Entity linking is the natural language processing task of mapping each mention of an entity in running text to a unique identifier in a target knowledge base, such as a Wikidata item or a domain ontology concept. It differs from recognising that a span names an entity by choosing which entity is meant, resolving the ambiguity of one name denoting many things and one thing carrying many names. It underpins knowledge graph construction, question answering and semantic search.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:information-extraction",
@@ -236,8 +236,8 @@
         "label": "Biomedical NLP"
       },
       {
-        "id": "urn:ngm:class:dialogue-systems",
-        "label": "Dialogue Systems"
+        "id": "urn:ngm:class:dialogue-system",
+        "label": "Dialogue System"
       },
       {
         "id": "urn:ngm:class:content-recommendation",
@@ -322,12 +322,12 @@
         "label": "Slot Filling"
       },
       {
-        "id": "urn:ngm:class:machine-translation",
-        "label": "Machine Translation"
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       },
       {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
+        "id": "urn:ngm:class:machine-translation",
+        "label": "Machine Translation"
       },
       {
         "id": "urn:ngm:class:text-classification",
@@ -436,10 +436,6 @@
         "label": "Knowledge Graph"
       },
       {
-        "id": "urn:ngm:class:knowledge-graphs",
-        "label": "Knowledge Graphs"
-      },
-      {
         "id": "urn:ngm:class:multimodal-ai-architecture-ai",
         "label": "Multimodal AI"
       },
@@ -470,7 +466,7 @@
         "label": "Sequence Labelling"
       },
       {
-        "id": "urn:ngm:class:transformer",
+        "id": "urn:ngm:class:transformer-architecture",
         "label": "Transformer Model"
       },
       {
@@ -486,12 +482,8 @@
         "label": "Transfer Learning"
       },
       {
-        "id": "urn:ngm:class:transformer-architecture",
-        "label": "Transformer Architecture"
-      },
-      {
-        "id": "urn:ngm:class:word-embeddings",
-        "label": "Word Embeddings"
+        "id": "urn:ngm:class:word-embedding",
+        "label": "Word Embedding"
       }
     ],
     "partOf": [
@@ -530,13 +522,127 @@
   "wikilinks": [],
   "backlinks": [
     {
+      "slug": "bi-encoder",
+      "label": "Bi-Encoder"
+    },
+    {
       "slug": "coreference-resolution",
       "label": "Coreference Resolution"
+    },
+    {
+      "slug": "cross-encoder",
+      "label": "Cross-Encoder"
+    },
+    {
+      "slug": "word-sense-disambiguation",
+      "label": "Word Sense Disambiguation"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.wikidata.org/wiki/Q7251"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/1458082.1458150"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://tac.nist.gov/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/D11-1072/"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1601.01343"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1909.10506"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1906.07348"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1911.03814"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2010.02413"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2010.00904"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2103.12528"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2207.04108"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2010.10363"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1808.07699"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2402.06738v2"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/2024.emnlp-main.756/"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/3746252.3761156"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/2025.emnlp-industry.59/"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://link.springer.com/chapter/10.1007/978-3-032-30153-6_3"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0339468"
+    }
+  ]
 }

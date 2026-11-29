@@ -8,7 +8,7 @@ description: Multi User Systems are networked software platforms designed to sup
 maturity: established
 quality: 0
 is-a:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
 hasPart:
   - urn:ngm:class:session-management
   - urn:ngm:class:avatar
@@ -24,14 +24,12 @@ enables:
   - urn:ngm:class:mixed-reality-platform
   - urn:ngm:class:virtual-environment
   - urn:ngm:class:social-vr
-  - urn:ngm:class:virtual-environment
 dependsOn:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:network-quality-metric
   - urn:ngm:class:identity-and-access-management
 implements:
   - urn:ngm:class:client-server-architecture
-  - urn:ngm:class:peer-to-peer-network
   - urn:ngm:class:peer-to-peer-network
 contrastsWith:
   - urn:ngm:class:single-user-application
@@ -41,7 +39,7 @@ bridgesTo:
 uses:
   - urn:ngm:class:web-socket
   - urn:ngm:class:web-rtc
-  - urn:ngm:class:conflict-free-replicated-data-type
+  - urn:ngm:class:crdt
 supports:
   - urn:ngm:class:telepresence
   - urn:ngm:class:collaborative-systems-modality

@@ -16,9 +16,8 @@ requires:
   - urn:ngm:class:spatial-relationships
 enables:
   - urn:ngm:class:ar-experiences
-  - urn:ngm:class:semantic-scene-understanding
+  - urn:ngm:class:scene-understanding
   - urn:ngm:class:context-aware-ar
-  - urn:ngm:class:ar-experiences
 bridgesTo:
   - urn:ngm:class:spatial-data-structure
   - urn:ngm:class:computer-vision

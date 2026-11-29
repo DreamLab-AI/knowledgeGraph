@@ -4,18 +4,18 @@
   "slug": "dense-passage-retrieval",
   "public": true,
   "classIri": "urn:ngm:class:dense-passage-retrieval",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Dense Passage Retrieval (DPR) is an information retrieval approach in which both queries and document passages are encoded into dense continuous vector representations using dual-encoder neural networks, enabling similarity search via dot-product or cosine distance rather than sparse lexical matching. It substantially outperforms traditional BM25 retrieval on semantic matching tasks and forms the retriever component of open-domain question-answering and retrieval-augmented generation systems.",
+  "definition": "Dense Passage Retrieval (DPR) is a neural method for finding relevant text passages in which a question and every candidate passage are encoded by two separate BERT-based networks into fixed-length vectors, and relevance is scored by the inner product of those vectors. Introduced by Facebook AI researchers in 2020 for open-domain question answering, it replaced sparse term matching with learned semantic matching and became the template for modern dense retrievers.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:information-retrieval",
@@ -58,8 +58,8 @@
       "label": "E5 Embedding"
     },
     {
-      "id": "urn:ngm:class:hybrid-retrieval",
-      "label": "Hybrid Retrieval"
+      "id": "urn:ngm:class:hybrid-search",
+      "label": "Hybrid Search"
     }
   ],
   "entityType": "Class",
@@ -200,7 +200,7 @@
     ],
     "implements": [
       {
-        "id": "urn:ngm:class:bi-encoder-architecture",
+        "id": "urn:ngm:class:bi-encoder",
         "label": "Bi-Encoder Architecture"
       },
       {
@@ -257,8 +257,8 @@
         "label": "Embedding"
       },
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
         "id": "urn:ngm:class:vector-database",
@@ -303,8 +303,8 @@
         "label": "Open-Domain Question Answering"
       },
       {
-        "id": "urn:ngm:class:dialogue-systems",
-        "label": "Dialogue Systems"
+        "id": "urn:ngm:class:dialogue-system",
+        "label": "Dialogue System"
       },
       {
         "id": "urn:ngm:class:knowledge-management",
@@ -452,16 +452,16 @@
         "label": "Embedding Model"
       },
       {
-        "id": "urn:ngm:class:hybrid-retrieval",
-        "label": "Hybrid Retrieval"
+        "id": "urn:ngm:class:hybrid-search",
+        "label": "Hybrid Search"
       },
       {
         "id": "urn:ngm:class:nearest-neighbor-search",
         "label": "Approximate Nearest Neighbour"
       },
       {
-        "id": "urn:ngm:class:reranker",
-        "label": "Reranker"
+        "id": "urn:ngm:class:reranking",
+        "label": "Reranking"
       }
     ],
     "requires": [
@@ -490,12 +490,12 @@
         "label": "Text Embeddings"
       },
       {
-        "id": "urn:ngm:class:training-data",
-        "label": "Training Data"
+        "id": "urn:ngm:class:text-encoder",
+        "label": "Text Encoder"
       },
       {
-        "id": "urn:ngm:class:computational-infrastructure",
-        "label": "Computational Infrastructure"
+        "id": "urn:ngm:class:training-data",
+        "label": "Training Data"
       }
     ],
     "enables": [
@@ -524,12 +524,12 @@
         "label": "AI Search"
       },
       {
-        "id": "urn:ngm:class:information-extraction",
-        "label": "Information Extraction"
+        "id": "urn:ngm:class:cross-encoder-reranking",
+        "label": "Cross-Encoder Reranking"
       },
       {
-        "id": "urn:ngm:class:large-language-model",
-        "label": "Large Language Model"
+        "id": "urn:ngm:class:information-extraction",
+        "label": "Information Extraction"
       }
     ],
     "dependsOn": [
@@ -542,7 +542,7 @@
         "label": "Evaluation Metrics"
       },
       {
-        "id": "urn:ngm:class:embeddings",
+        "id": "urn:ngm:class:embedding",
         "label": "Sentence Embeddings"
       },
       {
@@ -602,6 +602,10 @@
         "label": "Boolean Retrieval"
       },
       {
+        "id": "urn:ngm:class:full-text-search",
+        "label": "Full-Text Search"
+      },
+      {
         "id": "urn:ngm:class:inverted-index-search",
         "label": "Inverted Index Search"
       },
@@ -610,16 +614,12 @@
         "label": "Keyword Search"
       },
       {
-        "id": "urn:ngm:class:tf-idf-retrieval",
-        "label": "TF-IDF Retrieval"
+        "id": "urn:ngm:class:pure-vector-search",
+        "label": "Pure Vector Search"
       },
       {
         "id": "urn:ngm:class:rule-based-systems",
         "label": "Rule-Based Systems"
-      },
-      {
-        "id": "urn:ngm:class:symbolic-ai",
-        "label": "Symbolic AI"
       }
     ],
     "bridgesTo": [
@@ -636,24 +636,24 @@
         "label": "Knowledge Retrieval"
       },
       {
-        "id": "urn:ngm:class:knowledge-graphs",
-        "label": "Knowledge Graphs"
+        "id": "urn:ngm:class:artificial-intelligence",
+        "label": "Artificial Intelligence"
       },
       {
-        "id": "urn:ngm:class:multimodal-ai-architecture-ai",
-        "label": "Multimodal AI"
+        "id": "urn:ngm:class:data",
+        "label": "Data"
       },
       {
         "id": "urn:ngm:class:knowledge-graph",
         "label": "Knowledge Graph"
       },
       {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
+        "id": "urn:ngm:class:multimodal-ai-architecture-ai",
+        "label": "Multimodal AI"
       },
       {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
       }
     ],
     "uses": [
@@ -666,8 +666,8 @@
         "label": "Semantic Search"
       },
       {
-        "id": "urn:ngm:class:word-embeddings",
-        "label": "Word Embeddings"
+        "id": "urn:ngm:class:word-embedding",
+        "label": "Word Embedding"
       },
       {
         "id": "urn:ngm:class:chroma",
@@ -746,12 +746,12 @@
         "label": "Approximate Nearest Neighbour"
       },
       {
-        "id": "urn:ngm:class:knowledge-base",
-        "label": "Knowledge Base"
+        "id": "urn:ngm:class:hybrid-search",
+        "label": "Hybrid Search"
       },
       {
-        "id": "urn:ngm:class:knowledge-graphs",
-        "label": "Knowledge Graphs"
+        "id": "urn:ngm:class:knowledge-base",
+        "label": "Knowledge Base"
       },
       {
         "id": "urn:ngm:class:multimodal-ai-architecture-ai",
@@ -762,8 +762,8 @@
         "label": "Ontology"
       },
       {
-        "id": "urn:ngm:class:semantic-search",
-        "label": "Semantic Search"
+        "id": "urn:ngm:class:vector-search",
+        "label": "Vector Search"
       }
     ]
   },
@@ -786,13 +786,185 @@
       "label": "Cross-Encoder Reranking"
     },
     {
-      "slug": "retrieval-augmented-generation-rag",
-      "label": "Retrieval Augmented Generation - RAG"
+      "slug": "cross-encoder",
+      "label": "Cross-Encoder"
+    },
+    {
+      "slug": "ms-marco",
+      "label": "MS MARCO"
+    },
+    {
+      "slug": "neural-information-retrieval",
+      "label": "Neural Information Retrieval"
+    },
+    {
+      "slug": "retrieval-augmented-generation",
+      "label": "retrieval-augmented generation"
+    },
+    {
+      "slug": "splade",
+      "label": "SPLADE"
+    },
+    {
+      "slug": "trec-deep-learning-track",
+      "label": "TREC Deep Learning Track"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2004.04906"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1810.04805"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2401.08281"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1704.00051"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1906.00300"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2002.08909"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/Q19-1026/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2005.11401"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2007.01282"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2007.00808"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1611.09268"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2004.12832"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2112.01488"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2107.05720"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2112.09118"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2212.03533"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2401.00368"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2402.03216"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2208.03299"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2104.08663"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2109.08535"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2104.05740"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2506.05176"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2503.07891"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2509.20354"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2412.13663"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2210.07316"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2502.13595"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2205.13147"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2407.01449"
+    }
+  ]
 }

@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A Generative Adversarial Network (GAN) is a deep learning architecture in which a generator network and a discriminator network are trained simultaneously in an adversarial min-max game: the generator learns to produce synthetic samples indistinguishable from real data, while the discriminator learns to detect fakes. GANs underpin high-fidelity image synthesis, video generation, data augmentation, and synthetic data creation across domains including healthcare, finance, and computer vision.",
+  "definition": "A generative adversarial network (GAN) is a deep generative model in which two neural networks are trained against each other: a generator that maps random latent vectors to synthetic samples, and a discriminator that tries to tell those samples from real data. The two are optimised as a minimax game, so the generator learns the data distribution implicitly, without an explicit likelihood. GANs are used for image synthesis, image-to-image translation, super-resolution and synthetic data generation.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-model-architecture",
@@ -38,6 +38,26 @@
       {
         "id": "urn:ngm:class:adversarial-training",
         "label": "Adversarial Training"
+      },
+      {
+        "id": "urn:ngm:class:sampling-procedure",
+        "label": "Sampling Procedure"
+      },
+      {
+        "id": "urn:ngm:class:value-function",
+        "label": "Value Function"
+      },
+      {
+        "id": "urn:ngm:class:latent-space",
+        "label": "Latent Space"
+      },
+      {
+        "id": "urn:ngm:class:optimiser",
+        "label": "Optimiser"
+      },
+      {
+        "id": "urn:ngm:class:adversarial-loss",
+        "label": "Adversarial Loss"
       }
     ],
     "requires": [
@@ -52,6 +72,26 @@
       {
         "id": "urn:ngm:class:backpropagation",
         "label": "Backpropagation"
+      },
+      {
+        "id": "urn:ngm:class:differentiable-architecture",
+        "label": "Differentiable Architecture"
+      },
+      {
+        "id": "urn:ngm:class:gpu-compute",
+        "label": "GPU Compute"
+      },
+      {
+        "id": "urn:ngm:class:training-data-distribution",
+        "label": "Training Data Distribution"
+      },
+      {
+        "id": "urn:ngm:class:stochastic-gradient-descent",
+        "label": "Stochastic Gradient Descent"
+      },
+      {
+        "id": "urn:ngm:class:gradient-descent",
+        "label": "Gradient Descent"
       }
     ],
     "enables": [
@@ -78,13 +118,78 @@
       {
         "id": "urn:ngm:class:super-resolution",
         "label": "Super Resolution"
+      },
+      {
+        "id": "urn:ngm:class:anomaly-detection",
+        "label": "Anomaly Detection"
+      },
+      {
+        "id": "urn:ngm:class:domain-adaptation",
+        "label": "Domain Adaptation"
+      },
+      {
+        "id": "urn:ngm:class:image-synthesis",
+        "label": "Image Synthesis"
+      },
+      {
+        "id": "urn:ngm:class:image-to-image-translation",
+        "label": "Image to Image Translation"
+      },
+      {
+        "id": "urn:ngm:class:synthetic-data-generation",
+        "label": "Synthetic Data Generation"
       }
     ],
-    "dependsOn": [],
+    "dependsOn": [
+      {
+        "id": "urn:ngm:class:game-theory",
+        "label": "Game Theory"
+      },
+      {
+        "id": "urn:ngm:class:information-theory",
+        "label": "Information Theory"
+      },
+      {
+        "id": "urn:ngm:class:probability-theory",
+        "label": "Probability Theory"
+      },
+      {
+        "id": "urn:ngm:class:optimal-transport",
+        "label": "Optimal Transport"
+      },
+      {
+        "id": "urn:ngm:class:convolutional-neural-network",
+        "label": "Convolutional Neural Networks"
+      },
+      {
+        "id": "urn:ngm:class:deep-learning",
+        "label": "Deep Learning"
+      }
+    ],
     "implements": [
       {
         "id": "urn:ngm:class:unsupervised-learning",
         "label": "Unsupervised Learning"
+      },
+      {
+        "id": "urn:ngm:class:minimax-algorithm",
+        "label": "Minimax Optimisation"
+      },
+      {
+        "id": "urn:ngm:class:variational-inference",
+        "label": "Variational Inference"
+      },
+      {
+        "id": "urn:ngm:class:jensen-shannon-divergence-minimisation",
+        "label": "Jensen-Shannon Divergence Minimisation"
+      },
+      {
+        "id": "urn:ngm:class:wasserstein-distance-minimisation",
+        "label": "Wasserstein Distance Minimisation"
+      },
+      {
+        "id": "urn:ngm:class:implicit-density-estimation",
+        "label": "Implicit Density Estimation"
       }
     ],
     "contrastsWith": [
@@ -99,6 +204,14 @@
       {
         "id": "urn:ngm:class:variational-autoencoder",
         "label": "Variational Autoencoder"
+      },
+      {
+        "id": "urn:ngm:class:normalising-flow",
+        "label": "Normalising Flow"
+      },
+      {
+        "id": "urn:ngm:class:autoregressive-model",
+        "label": "Autoregressive Model"
       }
     ],
     "bridgesTo": [
@@ -109,6 +222,18 @@
       {
         "id": "urn:ngm:class:privacy-preserving-ai",
         "label": "Privacy-Preserving AI"
+      },
+      {
+        "id": "urn:ngm:class:synthetic-data",
+        "label": "Synthetic Data"
+      },
+      {
+        "id": "urn:ngm:class:deepfakes",
+        "label": "Deepfake"
+      },
+      {
+        "id": "urn:ngm:class:procedural-generation",
+        "label": "Procedural Generation"
       }
     ],
     "uses": [
@@ -119,10 +244,84 @@
       {
         "id": "urn:ngm:class:latent-space",
         "label": "Latent Space"
+      },
+      {
+        "id": "urn:ngm:class:adam-optimiser",
+        "label": "Adam Optimiser"
+      },
+      {
+        "id": "urn:ngm:class:convolution",
+        "label": "Convolution"
+      },
+      {
+        "id": "urn:ngm:class:re-lu-activation",
+        "label": "ReLU Activation"
+      },
+      {
+        "id": "urn:ngm:class:batch-normalisation",
+        "label": "Batch Normalisation"
+      },
+      {
+        "id": "urn:ngm:class:gradient-penalty",
+        "label": "Gradient Penalty"
+      },
+      {
+        "id": "urn:ngm:class:spectral-normalisation",
+        "label": "Spectral Normalisation"
+      },
+      {
+        "id": "urn:ngm:class:adversarial-training",
+        "label": "Adversarial Training"
       }
     ],
-    "supports": [],
-    "standardizedBy": [],
+    "supports": [
+      {
+        "id": "urn:ngm:class:creative-tools",
+        "label": "Creative Tools"
+      },
+      {
+        "id": "urn:ngm:class:deepfake-detection",
+        "label": "Deepfake Detection"
+      },
+      {
+        "id": "urn:ngm:class:drug-discovery",
+        "label": "Drug Discovery"
+      },
+      {
+        "id": "urn:ngm:class:medical-image-synthesis",
+        "label": "Medical Image Synthesis"
+      },
+      {
+        "id": "urn:ngm:class:scientific-simulation",
+        "label": "Scientific Simulation"
+      },
+      {
+        "id": "urn:ngm:class:privacy-preserving-synthesis",
+        "label": "Privacy-Preserving Synthesis"
+      }
+    ],
+    "standardizedBy": [
+      {
+        "id": "urn:ngm:class:cvpr",
+        "label": "CVPR"
+      },
+      {
+        "id": "urn:ngm:class:fid-benchmark-protocol",
+        "label": "FID Benchmark Protocol"
+      },
+      {
+        "id": "urn:ngm:class:iclr",
+        "label": "ICLR"
+      },
+      {
+        "id": "urn:ngm:class:icml",
+        "label": "ICML"
+      },
+      {
+        "id": "urn:ngm:class:neur-ips",
+        "label": "NeurIPS"
+      }
+    ],
     "partOf": [
       {
         "id": "urn:ngm:class:generative-ai",
@@ -141,6 +340,58 @@
       {
         "id": "urn:ngm:class:natural-language-processing",
         "label": "Natural Language Processing"
+      },
+      {
+        "id": "urn:ngm:class:generative-model",
+        "label": "Generative Model"
+      },
+      {
+        "id": "urn:ngm:class:deep-generative-model",
+        "label": "Deep Generative Model"
+      },
+      {
+        "id": "urn:ngm:class:neural-network",
+        "label": "Neural Network"
+      },
+      {
+        "id": "urn:ngm:class:unsupervised-learning",
+        "label": "Unsupervised Learning"
+      },
+      {
+        "id": "urn:ngm:class:implicit-density-model",
+        "label": "Implicit Density Model"
+      },
+      {
+        "id": "urn:ngm:class:adversarial-learning-system",
+        "label": "Adversarial Learning System"
+      },
+      {
+        "id": "urn:ngm:class:representation-learning",
+        "label": "Representation Learning"
+      },
+      {
+        "id": "urn:ngm:class:synthetic-media",
+        "label": "Synthetic Media"
+      },
+      {
+        "id": "urn:ngm:class:generative-ai",
+        "label": "Generative AI"
+      },
+      {
+        "id": "urn:ngm:class:style-transfer",
+        "label": "Style Transfer"
+      },
+      {
+        "id": "urn:ngm:class:deep-learning",
+        "label": "Deep Learning"
+      },
+      {
+        "id": "urn:ngm:class:model-collapse",
+        "label": "Mode Collapse"
+      },
+      {
+        "id": "urn:ngm:class:wasserstein-distance",
+        "label": "Wasserstein Distance"
       }
     ]
   },
@@ -251,16 +502,8 @@
         "label": "Attention Mechanism"
       },
       {
-        "id": "urn:ngm:class:deep-learning",
-        "label": "Deep Learning"
-      },
-      {
         "id": "urn:ngm:class:large-language-model",
         "label": "Large Language Model"
-      },
-      {
-        "id": "urn:ngm:class:neural-network",
-        "label": "Neural Network"
       },
       {
         "id": "urn:ngm:class:ai-governance",
@@ -278,26 +521,422 @@
   },
   "wikilinks": [
     {
-      "slug": "diffusion-models",
-      "label": "Diffusion Models"
-    },
-    {
-      "slug": "generative-adversarial-networks",
-      "label": "Generative Adversarial Networks"
-    },
-    {
       "slug": "metaverse",
       "label": "MetaverseDomain"
     },
     {
       "slug": "research-tools",
       "label": "Research Tools"
+    },
+    {
+      "slug": "adam-optimiser",
+      "label": "Adam Optimiser"
+    },
+    {
+      "slug": "adversarial-learning-system",
+      "label": "Adversarial Learning System"
+    },
+    {
+      "slug": "adversarial-loss",
+      "label": "Adversarial Loss"
+    },
+    {
+      "slug": "algorithm-layer",
+      "label": "AlgorithmLayer"
+    },
+    {
+      "slug": "anomaly-detection",
+      "label": "Anomaly Detection"
+    },
+    {
+      "slug": "arjovsky-et-al-2017-wasserstein-gan",
+      "label": "Arjovsky et al. 2017 Wasserstein GAN"
+    },
+    {
+      "slug": "autoregressive-model",
+      "label": "Autoregressive Model"
+    },
+    {
+      "slug": "brock-et-al-2019-big-gan",
+      "label": "Brock et al. 2019 BigGAN"
+    },
+    {
+      "slug": "convolution",
+      "label": "Convolution"
+    },
+    {
+      "slug": "convolutional-neural-networks",
+      "label": "Convolutional Neural Networks"
+    },
+    {
+      "slug": "creative-tools",
+      "label": "Creative Tools"
+    },
+    {
+      "slug": "cvpr",
+      "label": "CVPR"
+    },
+    {
+      "slug": "data-augmentation",
+      "label": "Data Augmentation"
+    },
+    {
+      "slug": "de-cao-and-kipf-2018-mol-gan",
+      "label": "De Cao & Kipf 2018 MolGAN"
+    },
+    {
+      "slug": "deep-generative-model",
+      "label": "Deep Generative Model"
+    },
+    {
+      "slug": "deepfake-detection",
+      "label": "Deepfake Detection"
+    },
+    {
+      "slug": "differentiable-architecture",
+      "label": "Differentiable Architecture"
+    },
+    {
+      "slug": "diffusion-model",
+      "label": "Diffusion Model"
+    },
+    {
+      "slug": "discriminator-network",
+      "label": "Discriminator Network"
+    },
+    {
+      "slug": "domain-adaptation",
+      "label": "Domain Adaptation"
+    },
+    {
+      "slug": "drug-discovery",
+      "label": "Drug Discovery"
+    },
+    {
+      "slug": "fid-benchmark-protocol",
+      "label": "FID Benchmark Protocol"
+    },
+    {
+      "slug": "game-theory",
+      "label": "Game Theory"
+    },
+    {
+      "slug": "ai-model-architecture",
+      "label": "GenerativeModellingDomain"
+    },
+    {
+      "slug": "generator-network",
+      "label": "Generator Network"
+    },
+    {
+      "slug": "goodfellow-2017-nips-gan-tutorial",
+      "label": "Goodfellow 2017 NIPS GAN Tutorial"
+    },
+    {
+      "slug": "goodfellow-et-al-2014-generative-adversarial-nets",
+      "label": "Goodfellow et al. 2014 Generative Adversarial Nets"
+    },
+    {
+      "slug": "gpu-compute",
+      "label": "GPU Compute"
+    },
+    {
+      "slug": "gradient-penalty",
+      "label": "Gradient Penalty"
+    },
+    {
+      "slug": "gui-et-al-2023-gan-review-ieee-tkde",
+      "label": "Gui et al. 2023 GAN Review IEEE TKDE"
+    },
+    {
+      "slug": "gulrajani-et-al-2017-wgan-gp",
+      "label": "Gulrajani et al. 2017 WGAN-GP"
+    },
+    {
+      "slug": "heusel-et-al-2017-ttur-fid",
+      "label": "Heusel et al. 2017 TTUR FID"
+    },
+    {
+      "slug": "iclr",
+      "label": "ICLR"
+    },
+    {
+      "slug": "icml",
+      "label": "ICML"
+    },
+    {
+      "slug": "image-synthesis",
+      "label": "Image Synthesis"
+    },
+    {
+      "slug": "implicit-density-estimation",
+      "label": "Implicit Density Estimation"
+    },
+    {
+      "slug": "implicit-density-model",
+      "label": "Implicit Density Model"
+    },
+    {
+      "slug": "information-theory",
+      "label": "Information Theory"
+    },
+    {
+      "slug": "isola-et-al-2017-pix2-pix",
+      "label": "Isola et al. 2017 Pix2Pix"
+    },
+    {
+      "slug": "jensen-shannon-divergence-minimisation",
+      "label": "Jensen-Shannon Divergence Minimisation"
+    },
+    {
+      "slug": "kang-et-al-2023-giga-gan",
+      "label": "Kang et al. 2023 GigaGAN"
+    },
+    {
+      "slug": "karras-et-al-2018-progressive-growing-gan",
+      "label": "Karras et al. 2018 Progressive Growing GAN"
+    },
+    {
+      "slug": "karras-et-al-2019-style-gan",
+      "label": "Karras et al. 2019 StyleGAN"
+    },
+    {
+      "slug": "karras-et-al-2020-style-gan2",
+      "label": "Karras et al. 2020 StyleGAN2"
+    },
+    {
+      "slug": "karras-et-al-2021-style-gan3-alias-free",
+      "label": "Karras et al. 2021 StyleGAN3 Alias-Free"
+    },
+    {
+      "slug": "machine-learning-domain",
+      "label": "MachineLearningDomain"
+    },
+    {
+      "slug": "medical-image-synthesis",
+      "label": "Medical Image Synthesis"
+    },
+    {
+      "slug": "mescheder-et-al-2018-which-training-methods-for-gans-actually-converge",
+      "label": "Mescheder et al. 2018 Which Training Methods for GANs Actually Converge"
+    },
+    {
+      "slug": "minimax-optimisation",
+      "label": "Minimax Optimisation"
+    },
+    {
+      "slug": "mirza-and-osindero-2014-conditional-gans",
+      "label": "Mirza & Osindero 2014 Conditional GANs"
+    },
+    {
+      "slug": "miyato-et-al-2018-spectral-normalization",
+      "label": "Miyato et al. 2018 Spectral Normalization"
+    },
+    {
+      "slug": "model-architecture-layer",
+      "label": "ModelArchitectureLayer"
+    },
+    {
+      "slug": "neur-ips",
+      "label": "NeurIPS"
+    },
+    {
+      "slug": "normalising-flow",
+      "label": "Normalising Flow"
+    },
+    {
+      "slug": "nowozin-et-al-2016-f-gan",
+      "label": "Nowozin et al. 2016 f-GAN"
+    },
+    {
+      "slug": "optimal-transport",
+      "label": "Optimal Transport"
+    },
+    {
+      "slug": "privacy-preserving-synthesis",
+      "label": "Privacy-Preserving Synthesis"
+    },
+    {
+      "slug": "probability-theory",
+      "label": "Probability Theory"
+    },
+    {
+      "slug": "radford-et-al-2016-dcgan",
+      "label": "Radford et al. 2016 DCGAN"
+    },
+    {
+      "slug": "re-lu-activation",
+      "label": "ReLU Activation"
+    },
+    {
+      "slug": "representation-learning",
+      "label": "Representation Learning"
+    },
+    {
+      "slug": "salimans-et-al-2016-improved-techniques-for-training-gans",
+      "label": "Salimans et al. 2016 Improved Techniques for Training GANs"
+    },
+    {
+      "slug": "sampling-procedure",
+      "label": "Sampling Procedure"
+    },
+    {
+      "slug": "sauer-et-al-2022-style-gan-xl",
+      "label": "Sauer et al. 2022 StyleGAN-XL"
+    },
+    {
+      "slug": "sauer-et-al-2023-style-gan-t",
+      "label": "Sauer et al. 2023 StyleGAN-T"
+    },
+    {
+      "slug": "sauer-et-al-2024-adversarial-diffusion-distillation",
+      "label": "Sauer et al. 2024 Adversarial Diffusion Distillation"
+    },
+    {
+      "slug": "schlegl-et-al-2017-ano-gan",
+      "label": "Schlegl et al. 2017 AnoGAN"
+    },
+    {
+      "slug": "scientific-simulation",
+      "label": "Scientific Simulation"
+    },
+    {
+      "slug": "spectral-normalisation",
+      "label": "Spectral Normalisation"
+    },
+    {
+      "slug": "synthetic-media",
+      "label": "Synthetic Media"
+    },
+    {
+      "slug": "training-data-distribution",
+      "label": "Training Data Distribution"
+    },
+    {
+      "slug": "value-function",
+      "label": "Value Function"
+    },
+    {
+      "slug": "variational-autoencoder",
+      "label": "Variational Autoencoder"
+    },
+    {
+      "slug": "variational-inference",
+      "label": "Variational Inference"
+    },
+    {
+      "slug": "wang-et-al-2018-esrgan",
+      "label": "Wang et al. 2018 ESRGAN"
+    },
+    {
+      "slug": "wasserstein-distance-minimisation",
+      "label": "Wasserstein Distance Minimisation"
+    },
+    {
+      "slug": "xiao-et-al-2022-denoising-diffusion-gans",
+      "label": "Xiao et al. 2022 Denoising Diffusion GANs"
+    },
+    {
+      "slug": "xu-et-al-2019-ctgan",
+      "label": "Xu et al. 2019 CTGAN"
+    },
+    {
+      "slug": "yoon-et-al-2019-pate-gan",
+      "label": "Yoon et al. 2019 PATE-GAN"
+    },
+    {
+      "slug": "yoon-et-al-2019-time-gan",
+      "label": "Yoon et al. 2019 TimeGAN"
+    },
+    {
+      "slug": "zhu-et-al-2017-cycle-gan",
+      "label": "Zhu et al. 2017 CycleGAN"
+    },
+    {
+      "slug": "ai-technique",
+      "label": "AI-GroundedDomain"
+    },
+    {
+      "slug": "application-layer",
+      "label": "ApplicationLayer"
+    },
+    {
+      "slug": "backpropagation",
+      "label": "Backpropagation"
+    },
+    {
+      "slug": "batch-normalisation",
+      "label": "Batch Normalisation"
+    },
+    {
+      "slug": "ai-research-area",
+      "label": "ComputationAndIntelligenceDomain"
+    },
+    {
+      "slug": "deep-learning",
+      "label": "Deep Learning"
+    },
+    {
+      "slug": "generative-ai",
+      "label": "Generative AI"
+    },
+    {
+      "slug": "image-to-image-translation",
+      "label": "Image to Image Translation"
+    },
+    {
+      "slug": "latent-space",
+      "label": "Latent Space"
+    },
+    {
+      "slug": "neural-network",
+      "label": "Neural Network"
+    },
+    {
+      "slug": "optimiser",
+      "label": "Optimiser"
+    },
+    {
+      "slug": "stochastic-gradient-descent",
+      "label": "Stochastic Gradient Descent"
+    },
+    {
+      "slug": "style-transfer",
+      "label": "Style Transfer"
+    },
+    {
+      "slug": "super-resolution",
+      "label": "Super Resolution"
+    },
+    {
+      "slug": "synthetic-data-generation",
+      "label": "Synthetic Data Generation"
+    },
+    {
+      "slug": "unsupervised-learning",
+      "label": "Unsupervised Learning"
+    },
+    {
+      "slug": "image-generation",
+      "label": "Image Generation"
+    },
+    {
+      "slug": "generative-model",
+      "label": "Generative Model"
     }
   ],
   "backlinks": [
     {
       "slug": "3-d-generation",
       "label": "3D Generation"
+    },
+    {
+      "slug": "ai-art-generation",
+      "label": "AI Art Generation"
+    },
+    {
+      "slug": "ai-upscaling-and-super-resolution",
+      "label": "AI Upscaling and Super-Resolution"
     },
     {
       "slug": "automatic-1111-web-ui",
@@ -336,6 +975,10 @@
       "label": "Concept Art"
     },
     {
+      "slug": "conditional-image-generation",
+      "label": "Conditional Image Generation"
+    },
+    {
       "slug": "content-generation",
       "label": "Content Generation"
     },
@@ -368,12 +1011,16 @@
       "label": "Deepfakes"
     },
     {
-      "slug": "gan",
-      "label": "GAN"
+      "slug": "energy-based-model",
+      "label": "Energy-Based Model"
     },
     {
-      "slug": "generative-models",
-      "label": "Generative Models"
+      "slug": "generative-ai",
+      "label": "Generative AI"
+    },
+    {
+      "slug": "generative-model",
+      "label": "Generative Model"
     },
     {
       "slug": "image-generation",
@@ -388,8 +1035,24 @@
       "label": "Image to Image Translation"
     },
     {
+      "slug": "imagenet",
+      "label": "ImageNet"
+    },
+    {
       "slug": "medical-image-synthesis",
       "label": "Medical Image Synthesis"
+    },
+    {
+      "slug": "mel-spectrogram",
+      "label": "Mel-Spectrogram"
+    },
+    {
+      "slug": "neural-3-d-generation",
+      "label": "Neural 3D Generation"
+    },
+    {
+      "slug": "patent",
+      "label": "Patent"
     },
     {
       "slug": "real-esrgan",
@@ -400,13 +1063,225 @@
       "label": "Synthetic Data Generator"
     },
     {
-      "slug": "variational-autoencoders",
-      "label": "Variational Autoencoders"
+      "slug": "variational-autoencoder",
+      "label": "Variational Autoencoder"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1406.2661"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1701.00160"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1606.00709"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1701.07875"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1704.00028"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1511.06434"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1812.04948"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1912.04958"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2106.12423"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1802.05957"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1611.07004"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1809.11096"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1606.03498"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1611.02163"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1712.04086"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1706.08500"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1801.04406"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://doi.org/10.29328/journal.jairi.1001004"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://github.com/hindupuravinash/the-gan-zoo"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1411.1784"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1710.10196"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2202.00273"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1703.10593"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1809.00219"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1907.00503"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1805.11973"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1703.05921"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://openreview.net/forum?id=S1zk9iRqF7"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2025.1578321/full"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1038/s41598-025-14164-z"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2502.04116"
+    },
+    {
+      "id": "32",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2301.09515"
+    },
+    {
+      "id": "33",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2303.05511"
+    },
+    {
+      "id": "34",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2112.07804"
+    },
+    {
+      "id": "35",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2303.01469"
+    },
+    {
+      "id": "36",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2311.17042"
+    },
+    {
+      "id": "37",
+      "rel": "reference",
+      "resource": "https://source.washu.edu/2025/01/novel-learning-method-proposed-for-generative-ai-in-challenging-environments"
+    },
+    {
+      "id": "38",
+      "rel": "reference",
+      "resource": "https://cybersecurity.seas.wustl.edu/projects/ONR_FL.html"
+    },
+    {
+      "id": "39",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    },
+    {
+      "id": "40",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/publications/ai-regulation-a-pro-innovation-approach"
+    },
+    {
+      "id": "41",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/news/tackling-ai-security-risks-to-unleash-growth-and-deliver-plan-for-change"
+    },
+    {
+      "id": "42",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/TKDE.2021.3130191"
+    }
+  ]
 }

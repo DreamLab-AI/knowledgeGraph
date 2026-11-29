@@ -86,27 +86,27 @@
   },
   "sources": [
     {
-      "id": "reference",
+      "id": "1",
       "rel": "reference",
       "resource": "https://science.nasa.gov/learn/basics-of-space-flight/chapter13-1/"
     },
     {
-      "id": "reference",
+      "id": "2",
       "rel": "reference",
       "resource": "https://descanso.jpl.nasa.gov/monograph/series1/Descanso1_C03.pdf"
     },
     {
-      "id": "reference",
+      "id": "3",
       "rel": "reference",
       "resource": "https://www.esa.int/Enabling_Support/Operations/Keeping_track_of_spacecraft_with_Delta-DOR"
     },
     {
-      "id": "reference",
+      "id": "4",
       "rel": "reference",
       "resource": "https://www.nasa.gov/directorates/somd/space-communications-navigation-program/dsn-functions/"
     },
     {
-      "id": "reference",
+      "id": "5",
       "rel": "reference",
       "resource": "https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/20110012211.pdf"
     }

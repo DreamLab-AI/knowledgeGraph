@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Formal specifications and protocols that enable different metaverse platforms, XR devices, and virtual environments to exchange data and operate together seamlessly, including OpenXR, glTF, USD, and emerging standards from the Metaverse Standards Forum.",
+  "definition": "An interoperability standard is a formally agreed specification, covering data formats, interfaces, protocols or shared semantics, that lets independently built systems exchange information and work together without bespoke integration. Standards bodies, industry consortia and open working groups produce them, and conformance testing, certification schemes or regulation then secure their adoption. Well-known examples span extended reality (OpenXR, glTF), health data (FHIR), messaging, smart homes and AI agents.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:technical-standard",
@@ -42,6 +42,18 @@
       {
         "id": "urn:ngm:class:web-xr",
         "label": "WebXR"
+      },
+      {
+        "id": "urn:ngm:class:data-format-standard",
+        "label": "Data Format Specification"
+      },
+      {
+        "id": "urn:ngm:class:api-specification",
+        "label": "API Specification"
+      },
+      {
+        "id": "urn:ngm:class:standards-conformance-testing",
+        "label": "Conformance Testing"
       }
     ],
     "requires": [
@@ -52,6 +64,14 @@
       {
         "id": "urn:ngm:class:standards-conformance-testing",
         "label": "Conformance Testing"
+      },
+      {
+        "id": "urn:ngm:class:standards-body",
+        "label": "Standards Body"
+      },
+      {
+        "id": "urn:ngm:class:governance",
+        "label": "Governance"
       }
     ],
     "enables": [
@@ -62,6 +82,22 @@
       {
         "id": "urn:ngm:class:content-portability",
         "label": "XR Content Portability"
+      },
+      {
+        "id": "urn:ngm:class:interoperability",
+        "label": "Interoperability"
+      },
+      {
+        "id": "urn:ngm:class:data-exchange",
+        "label": "Data Exchange"
+      },
+      {
+        "id": "urn:ngm:class:federated-system",
+        "label": "Federated Systems"
+      },
+      {
+        "id": "urn:ngm:class:open-ecosystem",
+        "label": "Open Ecosystem"
       }
     ],
     "dependsOn": [
@@ -82,17 +118,50 @@
       {
         "id": "urn:ngm:class:metaverse-standards-forum",
         "label": "Metaverse Standards Forum"
+      },
+      {
+        "id": "urn:ngm:class:communication-protocol",
+        "label": "Communication Protocol"
+      },
+      {
+        "id": "urn:ngm:class:semantic-web",
+        "label": "Semantic Web"
+      },
+      {
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
-    "contrastsWith": [],
+    "contrastsWith": [
+      {
+        "id": "urn:ngm:class:proprietary-protocol",
+        "label": "Proprietary Protocol"
+      },
+      {
+        "id": "urn:ngm:class:vendor-lock-in",
+        "label": "Vendor Lock-in"
+      }
+    ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:data-governance",
         "label": "Data Governance"
+      },
+      {
+        "id": "urn:ngm:class:cross-chain-communication",
+        "label": "Cross-Chain Communication"
+      },
+      {
+        "id": "urn:ngm:class:ai-model-interoperability",
+        "label": "AI Model Interoperability"
+      },
+      {
+        "id": "urn:ngm:class:spatial-computing",
+        "label": "Spatial Computing"
       }
     ],
     "uses": [
@@ -103,6 +172,14 @@
       {
         "id": "urn:ngm:class:data-format-standard",
         "label": "Data Format Standard"
+      },
+      {
+        "id": "urn:ngm:class:schema-definition",
+        "label": "Schema Definition"
+      },
+      {
+        "id": "urn:ngm:class:ontology",
+        "label": "Ontology"
       }
     ],
     "supports": [
@@ -117,6 +194,18 @@
       {
         "id": "urn:ngm:class:virtual-reality",
         "label": "Virtual Reality"
+      },
+      {
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
+      },
+      {
+        "id": "urn:ngm:class:network-protocol",
+        "label": "Network Protocols"
+      },
+      {
+        "id": "urn:ngm:class:digital-identity",
+        "label": "Digital Identity"
       }
     ],
     "standardizedBy": [
@@ -127,11 +216,23 @@
       {
         "id": "urn:ngm:class:world-wide-web-consortium",
         "label": "World Wide Web Consortium"
+      },
+      {
+        "id": "urn:ngm:class:iso",
+        "label": "ISO"
+      },
+      {
+        "id": "urn:ngm:class:ietf",
+        "label": "IETF"
+      },
+      {
+        "id": "urn:ngm:class:ieee",
+        "label": "IEEE"
       }
     ],
     "partOf": [
       {
-        "id": "urn:ngm:class:open-standards",
+        "id": "urn:ngm:class:open-standard",
         "label": "Open Standards Ecosystem"
       }
     ],
@@ -143,6 +244,22 @@
       {
         "id": "urn:ngm:class:spatial-computing",
         "label": "Spatial Computing"
+      },
+      {
+        "id": "urn:ngm:class:standards",
+        "label": "Standards"
+      },
+      {
+        "id": "urn:ngm:class:api",
+        "label": "API"
+      },
+      {
+        "id": "urn:ngm:class:middleware",
+        "label": "Middleware"
+      },
+      {
+        "id": "urn:ngm:class:data-portability",
+        "label": "Data Portability"
       }
     ]
   },
@@ -230,8 +347,8 @@
         "label": "GDPR Compliance"
       },
       {
-        "id": "urn:ngm:class:intellectual-property-rights-framework",
-        "label": "Intellectual Property Rights Framework"
+        "id": "urn:ngm:class:intellectual-property-rights",
+        "label": "Intellectual Property Rights"
       },
       {
         "id": "urn:ngm:class:legal-framework",
@@ -246,6 +363,10 @@
       {
         "id": "urn:ngm:class:governance-framework",
         "label": "Governance Framework"
+      },
+      {
+        "id": "urn:ngm:class:reference-implementation",
+        "label": "Reference Implementation"
       },
       {
         "id": "urn:ngm:class:data-centre",
@@ -266,10 +387,6 @@
       {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
-      },
-      {
-        "id": "urn:ngm:class:training-data",
-        "label": "Training Data"
       }
     ],
     "enables": [
@@ -278,12 +395,16 @@
         "label": "Compliance"
       },
       {
-        "id": "urn:ngm:class:interoperability",
-        "label": "Interoperability"
+        "id": "urn:ngm:class:cross-platform-interoperability",
+        "label": "Cross-Platform Interoperability"
       },
       {
         "id": "urn:ngm:class:market-access",
         "label": "Market Access"
+      },
+      {
+        "id": "urn:ngm:class:protocol-compatibility",
+        "label": "Protocol Compatibility"
       },
       {
         "id": "urn:ngm:class:quality-assurance",
@@ -294,16 +415,12 @@
         "label": "Safety"
       },
       {
+        "id": "urn:ngm:class:vendor-neutrality",
+        "label": "Vendor Neutrality"
+      },
+      {
         "id": "urn:ngm:class:compliance-verification",
         "label": "Compliance Verification"
-      },
-      {
-        "id": "urn:ngm:class:privacy-framework",
-        "label": "Privacy Framework"
-      },
-      {
-        "id": "urn:ngm:class:artificial-intelligence",
-        "label": "Artificial Intelligence"
       }
     ],
     "dependsOn": [
@@ -318,8 +435,8 @@
     ],
     "implements": [
       {
-        "id": "urn:ngm:class:best-practices",
-        "label": "Best Practices"
+        "id": "urn:ngm:class:best-practice",
+        "label": "Best Practice"
       },
       {
         "id": "urn:ngm:class:specification",
@@ -362,16 +479,20 @@
         "label": "Data Format"
       },
       {
+        "id": "urn:ngm:class:governance",
+        "label": "Governance"
+      },
+      {
         "id": "urn:ngm:class:security-protocol",
         "label": "Security Protocol"
       },
       {
-        "id": "urn:ngm:class:data",
-        "label": "Data"
+        "id": "urn:ngm:class:security-standards",
+        "label": "Security Standard"
       },
       {
-        "id": "urn:ngm:class:governance",
-        "label": "Governance"
+        "id": "urn:ngm:class:data",
+        "label": "Data"
       },
       {
         "id": "urn:ngm:class:blockchain",
@@ -380,13 +501,13 @@
       {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
-      },
-      {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
       }
     ],
     "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      },
       {
         "id": "urn:ngm:class:markdown",
         "label": "Markdown"
@@ -436,24 +557,20 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:ieee",
-        "label": "IEEE"
+        "id": "urn:ngm:class:3-d-asset-standard",
+        "label": "3D Asset Standard"
       },
       {
-        "id": "urn:ngm:class:ietf",
-        "label": "IETF"
-      },
-      {
-        "id": "urn:ngm:class:iso",
-        "label": "ISO"
+        "id": "urn:ngm:class:ieee-standards-association",
+        "label": "IEEE Standards Association"
       },
       {
         "id": "urn:ngm:class:iso-iec",
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       },
       {
         "id": "urn:ngm:class:standards",
@@ -466,9 +583,21 @@
       {
         "id": "urn:ngm:class:dama-dmbok",
         "label": "DAMA DMBOK"
+      },
+      {
+        "id": "urn:ngm:class:gdpr",
+        "label": "GDPR"
       }
     ],
     "relatedTo": [
+      {
+        "id": "urn:ngm:class:3-d-file-format",
+        "label": "3D File Format"
+      },
+      {
+        "id": "urn:ngm:class:metaverse-standards-forum",
+        "label": "Metaverse Standards Forum"
+      },
       {
         "id": "urn:ngm:class:open-standard",
         "label": "Open Standard"
@@ -478,28 +607,20 @@
         "label": "Protocol"
       },
       {
+        "id": "urn:ngm:class:sc-standards-and-interop",
+        "label": "Standards and Interoperability"
+      },
+      {
+        "id": "urn:ngm:class:universal-scene-description",
+        "label": "Universal Scene Description"
+      },
+      {
         "id": "urn:ngm:class:compliance-monitoring",
         "label": "Compliance Monitoring"
       },
       {
         "id": "urn:ngm:class:data-governance",
         "label": "Data Governance"
-      },
-      {
-        "id": "urn:ngm:class:software-engineering",
-        "label": "Software Engineering"
-      },
-      {
-        "id": "urn:ngm:class:standardisation",
-        "label": "Standardisation"
-      },
-      {
-        "id": "urn:ngm:class:devops",
-        "label": "DevOps"
-      },
-      {
-        "id": "urn:ngm:class:edge-computing",
-        "label": "Edge Computing"
       }
     ]
   },
@@ -515,6 +636,22 @@
     {
       "slug": "technical-standard",
       "label": "Technical Standard"
+    },
+    {
+      "slug": "interoperability",
+      "label": "Interoperability"
+    },
+    {
+      "slug": "standards-body",
+      "label": "Standards Body"
+    },
+    {
+      "slug": "communication-protocols",
+      "label": "Communication Protocols"
+    },
+    {
+      "slug": "standards",
+      "label": "Standards"
     }
   ],
   "backlinks": [
@@ -535,5 +672,117 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.khronos.org/news/press/khronos-releases-openxr-1.1-to-further-streamline-cross-platform-xr-development"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.khronos.org/openxr/"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.khronos.org/assets/uploads/developers/presentations/Evolution_of_OpenXR_SIGGRAPH_2025.pdf"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://members.khronos.org/document/dl/34658"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://registry.khronos.org/OpenXR/specs/1.1-khr/html/xrspec.html"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://registry.khronos.org/OpenXR/"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://registry.khronos.org/OpenXR/specs/1.1/html/xrspec.html"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.khronos.org/news/press/2024/04/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://digital-markets-act.ec.europa.eu/businesses-portal/messaging-interoperability_en"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:52026DC0247"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://eur-lex.europa.eu/legal-content/GA/ALL/?uri=CELEX:52026SC0123"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/factpages/data-act-explained"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://interoperable-europe.ec.europa.eu/collection/rolling-plan-ict-standardisation/data-interoperability-rp-2026"
+    },
+    {
+      "id": "14",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2025/327/oj/eng"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://health.ec.europa.eu/ehealth-digital-health-and-care/european-health-data-space-regulation-ehds_en"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://hl7europe.eu/new-hl7-europe-fhir-implementation-guides-to-support-the-european-health-data-space/"
+    },
+    {
+      "id": "17",
+      "rel": "standard",
+      "resource": "https://csa-iot.org/newsroom/matter-1.5-introduces-cameras-closures-and-enhanced-energy-management-capabilities/"
+    },
+    {
+      "id": "18",
+      "rel": "standard",
+      "resource": "https://csa-iot.org/newsroom/matter-1-5-1-enhancing-camera-performance-and-expanding-device-flexibility/"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://developers.googleblog.com/en/a2a-a-new-era-of-agent-interoperability/"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://aaif.io/blog/a2a-joins-aaif"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://www.linuxfoundation.org/press/agentic-ai-foundation-announces-four-new-projects-agent-skills-open-responses-openenv-and-opensandbox"
+    }
+  ]
 }

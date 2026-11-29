@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "The assignment of clear responsibilities for AI system development, deployment, and outcomes, coupled with mechanisms for oversight, redress, and remediation, ensuring that actors can be held answerable for system impacts and failures.",
+  "definition": "Accountability, in artificial intelligence governance, is the allocation of identifiable responsibility for an AI system's design, deployment and outcomes to named actors, together with the means to hold them answerable. It combines assigned roles, oversight, traceable records and routes to redress, so that those affected can obtain an explanation and a remedy, and those responsible can be required to demonstrate compliance and correct failures.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-governance",
@@ -43,14 +43,6 @@
       {
         "id": "urn:ngm:class:human-oversight",
         "label": "Human Oversight"
-      },
-      {
-        "id": "urn:ngm:class:transparency",
-        "label": "Transparency (AI-0062)"
-      },
-      {
-        "id": "urn:ngm:class:explainability",
-        "label": "Explainability (AI-0063)"
       }
     ],
     "enables": [
@@ -69,10 +61,6 @@
       {
         "id": "urn:ngm:class:redress-mechanism",
         "label": "Redress Mechanism"
-      },
-      {
-        "id": "urn:ngm:class:risk-management",
-        "label": "Risk Management (AI-0078)"
       }
     ],
     "dependsOn": [],
@@ -262,6 +250,10 @@
         "label": "Trustworthy AI"
       },
       {
+        "id": "urn:ngm:class:regulatory-compliance",
+        "label": "Regulatory Compliance"
+      },
+      {
         "id": "urn:ngm:class:resource-management",
         "label": "Resource Management"
       },
@@ -280,10 +272,6 @@
       {
         "id": "urn:ngm:class:artificial-intelligence",
         "label": "Artificial Intelligence"
-      },
-      {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
       }
     ],
     "dependsOn": [
@@ -322,6 +310,10 @@
         "label": "Decentralised Autonomous Organisation"
       },
       {
+        "id": "urn:ngm:class:ai-governance",
+        "label": "AI Governance"
+      },
+      {
         "id": "urn:ngm:class:ai-governance-and-ethics",
         "label": "AI Governance and Ethics"
       },
@@ -344,10 +336,12 @@
       {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
-      },
+      }
+    ],
+    "uses": [
       {
-        "id": "urn:ngm:class:telecollaboration",
-        "label": "Telecollaboration"
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -402,8 +396,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -428,16 +422,16 @@
         "label": "Risk Management"
       },
       {
+        "id": "urn:ngm:class:ai-governance",
+        "label": "AI Governance"
+      },
+      {
         "id": "urn:ngm:class:change-management",
         "label": "Change Management"
       },
       {
-        "id": "urn:ngm:class:enterprise-architecture",
-        "label": "Enterprise Architecture"
-      },
-      {
-        "id": "urn:ngm:class:regulatory-compliance",
-        "label": "Regulatory Compliance"
+        "id": "urn:ngm:class:corporate-governance",
+        "label": "Corporate Governance"
       }
     ]
   },
@@ -513,10 +507,6 @@
       "label": "AI Impact Assessment"
     },
     {
-      "slug": "ai-impact-assessment",
-      "label": "AI Impact Assessment"
-    },
-    {
       "slug": "ai-operator",
       "label": "AI Operator"
     },
@@ -529,8 +519,8 @@
       "label": "AI Risk Register"
     },
     {
-      "slug": "access-control-system",
-      "label": "Access Control System"
+      "slug": "access-control",
+      "label": "Access Control"
     },
     {
       "slug": "accountability-ai-0068",
@@ -573,6 +563,10 @@
       "label": "Decision Transparency"
     },
     {
+      "slug": "disclosure",
+      "label": "Disclosure"
+    },
+    {
       "slug": "esg",
       "label": "ESG"
     },
@@ -601,12 +595,20 @@
       "label": "Legal Framework"
     },
     {
+      "slug": "liability",
+      "label": "Liability"
+    },
+    {
       "slug": "model-card",
       "label": "Model Card"
     },
     {
       "slug": "non-repudiation",
       "label": "Non-Repudiation"
+    },
+    {
+      "slug": "opaque-ai",
+      "label": "Opaque AI"
     },
     {
       "slug": "product-liability",
@@ -633,5 +635,92 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://legalinstruments.oecd.org/public/doc/648/648.en.pdf"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2001.00973"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1810.03993"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1803.09010"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://www.unesco.org/en/artificial-intelligence/recommendation-ethics"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://www.nist.gov/itl/ai-risk-management-framework"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/77304.html"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/42001"
+    },
+    {
+      "id": "10",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.europarl.europa.eu/legislative-train/spotlight-Simplification%202024-2029/file-digital-omnibus-on-ai"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.consilium.europa.eu/en/press/press-releases/2026/06/29/artificial-intelligence-council-gives-final-green-light-to-simplify-and-streamline-rules/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "14",
+      "rel": "standard",
+      "resource": "https://www.legislation.gov.uk/ukpga/2024/10/contents"
+    },
+    {
+      "id": "15",
+      "rel": "standard",
+      "resource": "https://www.federalreserve.gov/supervisionreg/srletters/sr1107.htm"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://blogs.microsoft.com/blog/2016/03/25/learning-tays-introduction/"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.propublica.org/article/machine-bias-risk-assessments-in-criminal-sentencing"
+    }
+  ]
 }

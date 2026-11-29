@@ -3,8 +3,8 @@ okf_version: "0.2"
 type: Class
 title: ControlNet Conditioning
 resource: urn:ngm:class:control-net-conditioning
-domain: ai
-description: "ControlNet conditioning is a technique that augments a pretrained diffusion model with an auxiliary network so generation can be steered by spatial control signals such as edge maps, depth, pose, or segmentation. The ControlNet branch copies the encoder of the base model and injects conditioning through zero-initialised connections, preserving the original weights while adding controllability. It "
+domain: artificial-intelligence
+description: ControlNet conditioning is a method of adding spatial control to a pretrained text-to-image diffusion model. A trainable copy of the network's encoder reads a structural input such as an edge map, depth map or pose skeleton, and feeds its features into the frozen original through zero-initialised convolutions. The base model keeps its learned image prior, while the generated image follows the supp
 maturity: established
 quality: 0.9
 is-a:
@@ -74,7 +74,6 @@ uses:
   - urn:ngm:class:classifier-free-guidance
   - urn:ngm:class:open-pose
   - urn:ngm:class:dwpose
-  - urn:ngm:class:midas
   - urn:ngm:class:midas-depth-estimation
   - urn:ngm:class:canny-edge-detection
   - urn:ngm:class:edge-detection
@@ -87,19 +86,18 @@ supports:
   - urn:ngm:class:architectural-visualisation
   - urn:ngm:class:image-to-image
   - urn:ngm:class:fooocus
-  - urn:ngm:class:animatediff
+  - urn:ngm:class:temporal-motion-diffusion-adapter
   - urn:ngm:class:sdxl
   - urn:ngm:class:node-based-diffusion-pipeline-interface
 standardizedBy:
   - urn:ngm:class:hugging-face-diffusers
 relatedTo:
-  - urn:ngm:class:control-net
   - urn:ngm:class:control-net-and-similar-spatial-conditioning-systems
   - urn:ngm:class:edge-detection
   - urn:ngm:class:depth-estimation
   - urn:ngm:class:pose-estimation
   - urn:ngm:class:semantic-segmentation
-  - urn:ngm:class:animatediff
+  - urn:ngm:class:temporal-motion-diffusion-adapter
   - urn:ngm:class:flux-1
   - urn:ngm:class:controlnet-plus-plus
   - urn:ngm:class:controlnet-xs
@@ -122,14 +120,12 @@ relatedTo:
   - urn:ngm:class:u-net
   - urn:ngm:class:skip-connection-injection
   - urn:ngm:class:conditioning-signal
-  - urn:ngm:class:adapter-tuning
   - urn:ngm:class:classifier-free-guidance
   - urn:ngm:class:backpropagation
   - urn:ngm:class:conditional-image-generation
-  - urn:ngm:class:spatial-conditioning
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:45:00Z"}
 ---
 
 # ControlNet Conditioning
 
-ControlNet conditioning is a technique that augments a pretrained diffusion model with an auxiliary network so generation can be steered by spatial control signals such as edge maps, depth, pose, or segmentation. The ControlNet branch copies the encoder of the base model and injects conditioning through zero-initialised connections, preserving the original weights while adding controllability. It gives image-generation pipelines precise structural control without retraining the base model.
+ControlNet conditioning is a method of adding spatial control to a pretrained text-to-image diffusion model. A trainable copy of the network's encoder reads a structural input such as an edge map, depth map or pose skeleton, and feeds its features into the frozen original through zero-initialised convolutions. The base model keeps its learned image prior, while the generated image follows the supplied layout alongside the text prompt.

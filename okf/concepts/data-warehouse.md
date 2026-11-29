@@ -4,7 +4,7 @@ type: Class
 title: Data Warehouse
 resource: urn:ngm:class:data-warehouse
 domain: data
-description: A data warehouse is a centralised analytical repository that integrates cleansed, structured data from multiple operational sources into a subject-oriented, historical model optimised for querying and reporting. It supports business intelligence through schemas such as star and snowflake and columnar storage for fast aggregation. It is a core data-engineering asset enabling consistent enterprise a
+description: A data warehouse is a centralised analytical repository that integrates data from many operational sources into a subject-oriented, time-variant and largely non-volatile store, kept apart from transaction systems so that it can support reporting, analysis and management decisions. It is usually modelled dimensionally or in normalised form and queried with SQL, typically over columnar storage.
 maturity: established
 quality: 0.72
 is-a:
@@ -39,9 +39,12 @@ uses:
 relatedTo:
   - urn:ngm:class:data-engineering
   - urn:ngm:class:lakehouse-architecture
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:data-integration
+  - urn:ngm:class:transaction-processing
+  - urn:ngm:class:relational-database
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T15:10:00Z"}
 ---
 
 # Data Warehouse
 
-A data warehouse is a centralised analytical repository that integrates cleansed, structured data from multiple operational sources into a subject-oriented, historical model optimised for querying and reporting. It supports business intelligence through schemas such as star and snowflake and columnar storage for fast aggregation. It is a core data-engineering asset enabling consistent enterprise analytics.
+A data warehouse is a centralised analytical repository that integrates data from many operational sources into a subject-oriented, time-variant and largely non-volatile store, kept apart from transaction systems so that it can support reporting, analysis and management decisions. It is usually modelled dimensionally or in normalised form and queried with SQL, typically over columnar storage.

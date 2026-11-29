@@ -13,7 +13,7 @@ uses:
   - urn:ngm:class:retrieval-augmented-generation
   - urn:ngm:class:large-language-model
   - urn:ngm:class:text-to-speech
-  - urn:ngm:class:multi-agent-systems
+  - urn:ngm:class:multi-agent-system
 supports:
   - urn:ngm:class:virtual-reality-applications
 relatedTo:

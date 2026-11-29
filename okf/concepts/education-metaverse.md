@@ -15,7 +15,6 @@ hasPart:
   - urn:ngm:class:learning-module
   - urn:ngm:class:virtual-classroom
   - urn:ngm:class:assessment-system
-  - urn:ngm:class:collaboration-tool
   - urn:ngm:class:content-authoring-system
 requires:
   - urn:ngm:class:3-d-rendering-engine
@@ -24,11 +23,10 @@ requires:
   - urn:ngm:class:network-infrastructure
 enables:
   - urn:ngm:class:remote-education
-  - urn:ngm:class:training
-  - urn:ngm:class:collaborative-systems-modality-learning
+  - urn:ngm:class:model-training
+  - urn:ngm:class:collective-learning
   - urn:ngm:class:immersive-learning
   - urn:ngm:class:virtual-field-trip
-  - urn:ngm:class:training
 dependsOn:
   - urn:ngm:class:xr-device
   - urn:ngm:class:spatial-audio

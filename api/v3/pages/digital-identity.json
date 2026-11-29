@@ -138,8 +138,8 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:w3-c-did-specification",
-        "label": "W3C DID Specification"
+        "id": "urn:ngm:class:w3-c-did",
+        "label": "W3C DID"
       },
       {
         "id": "urn:ngm:class:w-3-c-verifiable-credentials-data-model",
@@ -281,12 +281,12 @@
         "label": "Distributed Collaboration"
       },
       {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
       },
       {
-        "id": "urn:ngm:class:spatial-computing",
-        "label": "Spatial Computing"
+        "id": "urn:ngm:class:robotics",
+        "label": "Robotics"
       }
     ],
     "dependsOn": [
@@ -357,6 +357,10 @@
       {
         "id": "urn:ngm:class:digital-certificate",
         "label": "Digital Certificate"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -379,16 +383,12 @@
         "label": "Verifiable Credential"
       },
       {
-        "id": "urn:ngm:class:w3-c-did-core",
-        "label": "W3C DID Core"
-      },
-      {
         "id": "urn:ngm:class:iso-iec",
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -530,10 +530,6 @@
       "label": "ETSI_Domain_Virtual_Society"
     },
     {
-      "slug": "etsi-domain-virtual-society",
-      "label": "ETSI_Domain_Virtual_Society"
-    },
-    {
       "slug": "humanity-attestation",
       "label": "Humanity Attestation"
     },
@@ -546,8 +542,8 @@
       "label": "ISO/IEC JTC 1/SC 17"
     },
     {
-      "slug": "identity-management-system",
-      "label": "Identity Management System"
+      "slug": "identity-management",
+      "label": "Identity Management"
     },
     {
       "slug": "identity-provider",
@@ -560,6 +556,10 @@
     {
       "slug": "instant-value-settlement",
       "label": "Instant value settlement"
+    },
+    {
+      "slug": "onboarding",
+      "label": "Onboarding"
     },
     {
       "slug": "presentation-exchange",
@@ -632,6 +632,10 @@
     {
       "slug": "web3",
       "label": "Web3"
+    },
+    {
+      "slug": "world-bank",
+      "label": "World Bank"
     },
     {
       "slug": "worldcoin",

@@ -4,7 +4,7 @@ type: Class
 title: Secure Enclave
 resource: urn:ngm:class:secure-enclave
 domain: security
-description: A secure enclave is a hardware-isolated execution environment embedded within a processor that maintains confidentiality and integrity guarantees for code and data even when the host operating system, hypervisor, or other privileged software is compromised. Implemented through technologies such as Intel SGX, ARM TrustZone, Apple Secure Enclave Processor, and AMD SEV-SNP, these environments use har
+description: A secure enclave is a hardware-isolated execution environment, either a dedicated coprocessor or a protected region of a main processor, that keeps code, data and cryptographic keys confidential and tamper-evident even when the operating system or hypervisor is compromised. Its isolation is enforced in silicon, usually with memory encryption and measured boot, and it can prove its identity to remo
 maturity: established
 quality: 0.74
 is-a:
@@ -18,7 +18,7 @@ requires:
   - urn:ngm:class:cryptographic-key-management
 enables:
   - urn:ngm:class:privacy-preserving-machine-learning
-  - urn:ngm:class:secure-multi-party-computation
+  - urn:ngm:class:multi-party-computation
   - urn:ngm:class:decentralised-identity
   - urn:ngm:class:confidential-smart-contract
   - urn:ngm:class:digital-rights-management
@@ -43,9 +43,9 @@ relatedTo:
   - urn:ngm:class:amd-sev
   - urn:ngm:class:zero-knowledge-proof
   - urn:ngm:class:supply-chain-security
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:00:00Z"}
 ---
 
 # Secure Enclave
 
-A secure enclave is a hardware-isolated execution environment embedded within a processor that maintains confidentiality and integrity guarantees for code and data even when the host operating system, hypervisor, or other privileged software is compromised. Implemented through technologies such as Intel SGX, ARM TrustZone, Apple Secure Enclave Processor, and AMD SEV-SNP, these environments use hardware memory encryption and access-control mechanisms enforced within the CPU package itself. Remote attestation allows a verifier to cryptographically confirm that specific code runs inside a genuine, unmodified enclave before transmitting sensitive data to it, without trusting the surrounding software stack. Secure enclaves are foundational to confidential computing, privacy-preserving machine learning, decentralised identity, and secure multi-party computation.
+A secure enclave is a hardware-isolated execution environment, either a dedicated coprocessor or a protected region of a main processor, that keeps code, data and cryptographic keys confidential and tamper-evident even when the operating system or hypervisor is compromised. Its isolation is enforced in silicon, usually with memory encryption and measured boot, and it can prove its identity to remote parties through attestation. Apple's Secure Enclave, Intel SGX and AMD SEV-SNP are the best-known examples.

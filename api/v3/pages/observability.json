@@ -40,10 +40,6 @@
         "label": "Alerting"
       },
       {
-        "id": "urn:ngm:class:logging",
-        "label": "Logging"
-      },
-      {
         "id": "urn:ngm:class:metrics",
         "label": "Metrics"
       }
@@ -82,8 +78,8 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:microservices",
@@ -295,16 +291,16 @@
         "label": "Digital Twin"
       },
       {
+        "id": "urn:ngm:class:infrastructure",
+        "label": "Infrastructure"
+      },
+      {
         "id": "urn:ngm:class:system-of-systems",
         "label": "System of Systems"
       },
       {
         "id": "urn:ngm:class:technical-architecture-framework",
         "label": "Technical Architecture Framework"
-      },
-      {
-        "id": "urn:ngm:class:technology-infrastructure",
-        "label": "Technology Infrastructure"
       },
       {
         "id": "urn:ngm:class:artificial-intelligence",
@@ -391,8 +387,8 @@
         "label": "Weibull Analysis"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:formal-methods",
@@ -546,6 +542,10 @@
       "label": "Agent Runtime"
     },
     {
+      "slug": "availability",
+      "label": "Availability"
+    },
+    {
       "slug": "concept-drift",
       "label": "Concept Drift"
     },
@@ -562,8 +562,16 @@
       "label": "Internal AI Harness"
     },
     {
+      "slug": "post-market-monitoring",
+      "label": "Post-Market Monitoring"
+    },
+    {
       "slug": "site-reliability-engineering",
       "label": "Site Reliability Engineering"
+    },
+    {
+      "slug": "state-persistence",
+      "label": "State Persistence"
     },
     {
       "slug": "storage-infrastructure",

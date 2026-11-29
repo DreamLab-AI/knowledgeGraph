@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "An Audio System is an integrated hardware and software architecture responsible for the capture, processing, transmission, and reproduction of sound signals within computing environments, including spatial audio rendering, acoustic signal processing, voice input/output, and environmental sound simulation. In spatial computing and extended reality contexts it delivers positional audio cues that reinforce presence and depth perception, coordinating microphone arrays, digital signal processors, codecs, and loudspeaker or headphone transducers. Audio systems implement psychoacoustic models \u2014 including head-related transfer functions (HRTFs) and room acoustics simulation \u2014 to produce convincing three-dimensional soundscapes. They underpin voice communication, speech interaction, accessibility features, and immersive media across consumer electronics, professional audio, telecommunication, and mixed-reality platforms.",
+  "definition": "An audio system is the combination of hardware and software that captures, processes, transmits and reproduces sound in a computing environment. It spans microphones, converters, signal processors, codecs, drivers and transducers, and in extended reality it adds head-tracked spatial rendering so that virtual sources stay anchored in a scene. The same stack underpins voice communication, speech interfaces, broadcast and music production.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:signal-processing",
@@ -64,8 +64,8 @@
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       },
       {
         "id": "urn:ngm:class:telecollaboration",
@@ -371,8 +371,8 @@
         "label": "Reconstruction"
       },
       {
-        "id": "urn:ngm:class:render-pipeline",
-        "label": "Render Pipeline"
+        "id": "urn:ngm:class:rendering-pipeline",
+        "label": "Rendering Pipeline"
       },
       {
         "id": "urn:ngm:class:speckle-filtering",
@@ -392,8 +392,8 @@
   ],
   "backlinks": [
     {
-      "slug": "audio-signal-processing",
-      "label": "Audio Signal Processing"
+      "slug": "audio-processing",
+      "label": "Audio Processing"
     },
     {
       "slug": "audio-synthesis",
@@ -416,5 +416,62 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/webaudio/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://spatial9.ai/docs/formats-overview"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc7587"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://www.itu.int/rec/R-REC-BS.1770"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://opensource.googleblog.com/2025/01/introducing-eclipsa-audio-immersive-audio-for-everyone.html"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://spatial9.ai/docs/eclipsa-iamf"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.smpte.org/blog/immersive-sound-is-no-longer-a-differentiator-its-table-stakes-for-media-entertainment"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://developer.apple.com/videos/play/wwdc2025/403/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.iis.fraunhofer.de/content/dam/iis/en/doc/ame/Whitepaper/mpeg-i/MPEG-I_Immersive_Audio_AES_Convention_Paper.pdf"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.mpeg.org/wp-content/uploads/2026/06/ag3w242SN26131Press-Release-MPEG154.pdf"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.ericsson.com/en/blog/2026/3/heterogeneous-sound-sources"
+    }
+  ]
 }

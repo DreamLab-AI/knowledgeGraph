@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Autonomous driving is the technical capability enabling a vehicle to perceive its environment, predict the behaviour of surrounding agents, plan a safe trajectory, and execute actuator commands without direct human intervention. The system architecture decomposes into perception (camera, Lidar, radar fusion), localisation (HD map matching, SLAM), prediction (probabilistic motion modelling), planning (route, behaviour, and motion planning layers), and control (longitudinal and lateral actuation). Safety assurance draws on formal verification, simulation, and real-world validation mileage, with regulatory oversight governed by frameworks such as SAE J3016, ISO 26262, and UN ECE WP.29. The field bridges robotics, machine learning, embedded systems, and transport infrastructure.",
+  "definition": "Autonomous driving is the capability of a road vehicle to perceive its surroundings, predict what other road users will do, plan a route and manoeuvre, and control steering, throttle and brakes without a human performing the driving task. It is graded by how much of that task the machine owns and where it may operate, from driver assistance at one end to driverless service in a bounded area, and it is built from sensors, machine-learning software, maps and safety engineering.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-application",
@@ -182,16 +182,12 @@
     ],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:advanced-driver-assistance-system",
+        "id": "urn:ngm:class:adas",
         "label": "Advanced Driver Assistance Systems"
       },
       {
         "id": "urn:ngm:class:teleoperation",
         "label": "Teleoperation"
-      },
-      {
-        "id": "urn:ngm:class:advanced-driver-assistance-system",
-        "label": "Advanced Driver Assistance Systems"
       },
       {
         "id": "urn:ngm:class:manual-driving",
@@ -289,10 +285,6 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:safety-critical-systems",
-        "label": "Safety-Critical Systems"
-      },
-      {
         "id": "urn:ngm:class:functional-safety",
         "label": "Functional Safety"
       },
@@ -303,10 +295,6 @@
       {
         "id": "urn:ngm:class:internet-of-things",
         "label": "Internet of Things"
-      },
-      {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
       }
     ]
   },
@@ -394,8 +382,8 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:actuators",
-        "label": "Actuators"
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
       },
       {
         "id": "urn:ngm:class:control-system",
@@ -422,8 +410,8 @@
         "label": "Neural Network"
       },
       {
-        "id": "urn:ngm:class:sensors",
-        "label": "Sensors"
+        "id": "urn:ngm:class:sensor",
+        "label": "Sensor"
       }
     ],
     "enables": [
@@ -502,7 +490,7 @@
         "label": "Computer Vision"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
@@ -514,7 +502,7 @@
         "label": "Telecollaboration"
       },
       {
-        "id": "urn:ngm:class:agents",
+        "id": "urn:ngm:class:agent",
         "label": "Intelligent Agents"
       },
       {
@@ -548,8 +536,8 @@
         "label": "Natural Language Processing"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:formal-methods",
@@ -646,7 +634,7 @@
         "label": "Artificial Intelligence"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
@@ -819,6 +807,10 @@
       "label": "Model Based Control"
     },
     {
+      "slug": "supervised-automation",
+      "label": "Supervised Automation"
+    },
+    {
       "slug": "wayve",
       "label": "Wayve"
     }
@@ -827,5 +819,257 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://www.sae.org/standards/content/j3016_202104"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://proceedings.neurips.cc/paper/1988/file/812b4ba287f5ee0bc9d43bbf5bbe87fb-Paper.pdf"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://onlinelibrary.wiley.com/doi/10.1002/rob.20147"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://ai.stanford.edu/~dstavens/aaai06/montemerlo_etal_aaai06.pdf"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://onlinelibrary.wiley.com/doi/abs/10.1002/rob.20255"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.cvlibs.net/datasets/kitti/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2203.17270"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2205.13542"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2212.10156v2"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://github.com/OpenDriveLab/UniAD"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2401.08658v1"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2411.15139"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2406.15349v1"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2309.17080"
+    },
+    {
+      "id": "15",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/68383.html"
+    },
+    {
+      "id": "16",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/77490.html"
+    },
+    {
+      "id": "17",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/93071.html"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.rand.org/pubs/research_reports/RR1478.html"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://ar5iv.labs.arxiv.org/html/1708.06374"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://group.mercedes-benz.com/technology/autonomous-driving/driving/system-approval-for-conditionally-automated-driving.html"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://group.mercedes-benz.com/technology/autonomous-driving/driving/drive-pilot-95-kmh.html"
+    },
+    {
+      "id": "22",
+      "rel": "standard",
+      "resource": "https://unece.org/transport/documents/2021/03/standards/un-regulation-no-155-cyber-security-and-cyber-security"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://unece.org/media/press/411317"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://unece.org/transport/road-transport/working-party-automatedautonomous-and-connected-vehicles-introduction"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://unece.org/sites/default/files/2026-11/ECE-TRANS-WP15-120-INF15.pdf"
+    },
+    {
+      "id": "26",
+      "rel": "standard",
+      "resource": "https://www.legislation.gov.uk/ukpga/2024/10/contents"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/news/driving-innovation-38000-jobs-on-the-horizon-as-pilots-of-self-driving-vehicles-fast-tracked"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://publications.parliament.uk/pa/ld5902/ldselect/ldsecleg/3/303.htm"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/speeches/automated-passenger-services-permitting-scheme-government-response"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://www.nhtsa.gov/laws-regulations/standing-general-order-crash-reporting"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://www.federalregister.gov/documents/2026/07/31/2026-15483/av-framework-updates-and-request-for-comments-on-interim-guidance"
+    },
+    {
+      "id": "32",
+      "rel": "reference",
+      "resource": "https://www.reuters.com/world/amazons-zoox-wins-first-us-approval-paid-robotaxis-with-no-human-controls-2026-07-30"
+    },
+    {
+      "id": "33",
+      "rel": "reference",
+      "resource": "https://www.rdw.nl/en/news/2026/rdw-explanation-of-european-type-approval-tesla-with-provisional-validity-in-the-netherlands"
+    },
+    {
+      "id": "34",
+      "rel": "reference",
+      "resource": "https://www.rdw.nl/en/news/2026/rdw-approves-changes-to-tesla-driver-assistance-system"
+    },
+    {
+      "id": "35",
+      "rel": "reference",
+      "resource": "https://futuresearch.ai/fact-sheets/waymo/"
+    },
+    {
+      "id": "36",
+      "rel": "reference",
+      "resource": "https://waymo.com/safety/impact/"
+    },
+    {
+      "id": "37",
+      "rel": "reference",
+      "resource": "https://www.insidedeeptech.com/waymo-driver-ojai-robotaxi-cities-safety-full-guide/"
+    },
+    {
+      "id": "38",
+      "rel": "reference",
+      "resource": "https://www.reuters.com/legal/litigation/waymo-says-recall-prompted-by-11-new-incidents-of-robotaxis-entering-closed-freeway-2026-11-24/"
+    },
+    {
+      "id": "39",
+      "rel": "reference",
+      "resource": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26E035-7637.pdf"
+    },
+    {
+      "id": "40",
+      "rel": "reference",
+      "resource": "https://static.nhtsa.gov/odi/inv/2026/INIM-EA26002-14414.pdf"
+    },
+    {
+      "id": "41",
+      "rel": "reference",
+      "resource": "https://teslanewswire.com/robotaxi-tracker"
+    },
+    {
+      "id": "42",
+      "rel": "reference",
+      "resource": "https://www.sec.gov/Archives/edgar/data/1329099/000119312526228123/d156481dex991.htm"
+    },
+    {
+      "id": "43",
+      "rel": "reference",
+      "resource": "https://www.sec.gov/Archives/edgar/data/1969302/000110465926129308/tm2629888d1_ex99-1.htm"
+    },
+    {
+      "id": "44",
+      "rel": "reference",
+      "resource": "https://www.sec.gov/Archives/edgar/data/1867729/000110465926130438/tm2630019d1_ex99-1.htm"
+    },
+    {
+      "id": "45",
+      "rel": "reference",
+      "resource": "https://wayve.ai/press/series-d/"
+    },
+    {
+      "id": "46",
+      "rel": "reference",
+      "resource": "https://mobilitymakers.co/mobility-funding-2026/wayve/"
+    },
+    {
+      "id": "47",
+      "rel": "reference",
+      "resource": "https://ir.aurora.tech/news-events/press-releases/detail/132/aurora-triples-driverless-network-to-10-routes-and-prepares-to-expand-across-u-s-sun-belt"
+    },
+    {
+      "id": "48",
+      "rel": "reference",
+      "resource": "https://techcrunch.com/2026/02/12/auroras-driverless-trucks-can-now-travel-farther-distances-faster-than-human-drivers/"
+    },
+    {
+      "id": "49",
+      "rel": "reference",
+      "resource": "https://www.reuters.com/business/autos-transportation/general-motors-drop-development-cruise-robotaxi-2024-12-10/"
+    },
+    {
+      "id": "50",
+      "rel": "standard",
+      "resource": "https://unece.org/sites/default/files/2026-04/ECE-TRANS-WP29-2026-142e%20(3).pdf"
+    }
+  ]
 }

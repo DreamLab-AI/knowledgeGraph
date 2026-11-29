@@ -15,6 +15,8 @@ enables:
 uses:
   - urn:ngm:class:recommendation-system
   - urn:ngm:class:context-awareness
+partOf:
+  - urn:ngm:class:human-computer-interaction
 relatedTo:
   - urn:ngm:class:hyper-personalisation
   - urn:ngm:class:attention-aware-interaction

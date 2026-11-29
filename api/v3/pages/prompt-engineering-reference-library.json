@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A curated collection of high-quality prompts, system instructions, and prompt engineering patterns for directing large language model behaviour across tasks including image generation, code synthesis, transcript processing, and writing style control. Serves as a practitioner reference library for reproducible AI-assisted workflows.",
+  "definition": "A prompt engineering reference library is a curated, reusable collection of prompts, system instructions and prompting patterns that practitioners use to direct the behaviour of large language models and related generative systems. Its entries cover tasks such as image generation, code synthesis, transcript processing and writing-style control, and it serves as a shared, versionable record that makes AI-assisted workflows repeatable rather than improvised.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:software-engineering",
@@ -109,8 +109,8 @@
         "label": "DevOps"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:programming-language",
@@ -169,12 +169,12 @@
         "label": "API Gateway"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:platform-engineering",
@@ -265,6 +265,10 @@
       {
         "id": "urn:ngm:class:type-theory",
         "label": "Type Theory"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -307,8 +311,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -352,5 +356,67 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2005.14165"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2201.11903"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://platform.openai.com/docs/guides/prompt-engineering/"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://ai.google.dev/gemini-api/docs/prompting-strategies"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://openai.com/index/introducing-structured-outputs-in-the-api/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://genai.owasp.org/llm2026/llm012026-prompt-injection/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://cheatsheetseries.owasp.org/cheatsheets/LLM_Prompt_Injection_Prevention_Cheat_Sheet.html"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2310.03714"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.reddit.com/r/ClaudeAI/comments/1j1j69k/i_tamed_claude_37s_chaotic_energy_with_this/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://ai.google.dev/gemini-api/docs/structured-output"
+    }
+  ]
 }

@@ -4,7 +4,7 @@ type: Class
 title: Blockchain Network
 resource: urn:ngm:class:blockchain-network
 domain: blockchain
-description: A Blockchain Network is a permissionless or permissioned peer-to-peer (P2P) overlay network through which participating nodes collectively maintain, validate, and propagate a shared append-only ledger (the blockchain) without relying on any central coordinator, achieving agreement through a deter...
+description: A blockchain network is the peer-to-peer network of nodes that together store, validate and propagate a shared append-only ledger, reaching agreement on its contents through a consensus mechanism rather than a single central repository. It may be permissionless, where anyone can join and publish blocks, or permissioned, where an administrator or consortium grants nodes their rights.
 maturity: established
 quality: 0.52
 is-a:
@@ -13,7 +13,7 @@ is-a:
   - urn:ngm:class:distributed-system
   - urn:ngm:class:fault-tolerance-system
   - urn:ngm:class:overlay-network
-  - urn:ngm:class:byzantine-fault-tolerant-system
+  - urn:ngm:class:byzantine-fault-tolerance
 hasPart:
   - urn:ngm:class:archive-node
   - urn:ngm:class:finality
@@ -26,8 +26,8 @@ hasPart:
   - urn:ngm:class:gossip-protocol
   - urn:ngm:class:light-client
   - urn:ngm:class:mempool
-  - urn:ngm:class:peer-discovery
-  - urn:ngm:class:finality
+  - urn:ngm:class:validator-node
+  - urn:ngm:class:node
 requires:
   - urn:ngm:class:cryptographic-hash-function
   - urn:ngm:class:transport-protocol
@@ -36,17 +36,16 @@ requires:
   - urn:ngm:class:peer-discovery
   - urn:ngm:class:public-key-cryptography
   - urn:ngm:class:consensus-mechanism
-  - urn:ngm:class:transport-protocol
 enables:
-  - urn:ngm:class:distributed-ledger-technology
+  - urn:ngm:class:distributed-ledger
   - urn:ngm:class:trustless-settlement
   - urn:ngm:class:censorship-resistance
-  - urn:ngm:class:decentralized-finance-de-fi
+  - urn:ngm:class:decentralised-finance
   - urn:ngm:class:immutability
   - urn:ngm:class:smart-contract
   - urn:ngm:class:tokenization
 dependsOn:
-  - urn:ngm:class:tcp-ip
+  - urn:ngm:class:internet-protocol-suite
   - urn:ngm:class:quic
   - urn:ngm:class:cryptography
   - urn:ngm:class:game-theory
@@ -60,7 +59,6 @@ implements:
   - urn:ngm:class:nakamoto-consensus
   - urn:ngm:class:proof-of-stake
   - urn:ngm:class:proof-of-work
-  - urn:ngm:class:gossip-protocol
 contrastsWith:
   - urn:ngm:class:client-server-architecture
   - urn:ngm:class:centralised-database
@@ -76,13 +74,14 @@ uses:
   - urn:ngm:class:dns-seed-bootstrap
 supports:
   - urn:ngm:class:cosmos
-  - urn:ngm:class:layer-2-solutions
+  - urn:ngm:class:layer2
   - urn:ngm:class:polkadot
   - urn:ngm:class:bitcoin-proof-of-work-protocol
   - urn:ngm:class:ethereum
   - urn:ngm:class:hyperledger-fabric
   - urn:ngm:class:lightning-network
   - urn:ngm:class:solana
+  - urn:ngm:class:bitcoin
 standardizedBy:
   - urn:ngm:class:bitcoin-proof-of-work-protocol-improvement-proposals
   - urn:ngm:class:ieee-blockchain-initiative
@@ -101,9 +100,11 @@ relatedTo:
   - urn:ngm:class:node
   - urn:ngm:class:sybil-attack
   - urn:ngm:class:supply-chain
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:blockchain-ledger
+  - urn:ngm:class:blockchain-protocol
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Blockchain Network
 
-A Blockchain Network is a permissionless or permissioned peer-to-peer (P2P) overlay network through which participating nodes collectively maintain, validate, and propagate a shared append-only ledger (the blockchain) without relying on any central coordinator, achieving agreement through a deter...
+A blockchain network is the peer-to-peer network of nodes that together store, validate and propagate a shared append-only ledger, reaching agreement on its contents through a consensus mechanism rather than a single central repository. It may be permissionless, where anyone can join and publish blocks, or permissioned, where an administrator or consortium grants nodes their rights.

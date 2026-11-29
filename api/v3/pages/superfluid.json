@@ -20,10 +20,6 @@
     {
       "id": "urn:ngm:class:ai-research-area",
       "label": "AI Research Area"
-    },
-    {
-      "id": "urn:ngm:class:owl-thing",
-      "label": "owl:Thing"
     }
   ],
   "entityType": "Class",
@@ -182,6 +178,10 @@
     {
       "slug": "dao-tooling",
       "label": "DAO Tooling"
+    },
+    {
+      "slug": "fluid-dynamics",
+      "label": "Fluid Dynamics"
     },
     {
       "slug": "grant-programs",

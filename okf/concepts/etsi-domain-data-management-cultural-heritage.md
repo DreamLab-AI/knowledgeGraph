@@ -23,7 +23,7 @@ enables:
   - urn:ngm:class:educational-outreach
 dependsOn:
   - urn:ngm:class:archival-standards
-  - urn:ngm:class:metadata-schemas
+  - urn:ngm:class:metadata-schema
 bridgesTo:
   - urn:ngm:class:telecollaboration
 partOf:

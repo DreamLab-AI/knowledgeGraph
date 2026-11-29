@@ -4,7 +4,7 @@ type: Class
 title: Storage Infrastructure
 resource: urn:ngm:class:storage-infrastructure
 domain: infrastructure
-description: Comprehensive ecosystem of physical and logical systems that provide durable, scalable, and performant data retention, retrieval, and replication across distributed computing environments.
+description: Storage infrastructure is the combination of devices, protocols, software and services that keeps data durable and retrievable beyond the life of a process or machine. It spans local filesystems and flash, block, file and object services, distributed and decentralised stores, and the table, catalogue and vector layers built on top of them. Its design trades durability, latency, throughput, consist
 maturity: established
 quality: 0.52
 is-a:
@@ -13,7 +13,7 @@ is-a:
   - urn:ngm:class:infrastructure
   - urn:ngm:class:cloud-computing
   - urn:ngm:class:data-engineering
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:information-systems
 hasPart:
   - urn:ngm:class:apache-iceberg
@@ -26,10 +26,11 @@ hasPart:
   - urn:ngm:class:ipfs
   - urn:ngm:class:object-storage
   - urn:ngm:class:persistent-memory
-  - urn:ngm:class:vector-databases
+  - urn:ngm:class:vector-database
   - urn:ngm:class:data-lake
   - urn:ngm:class:nvme
   - urn:ngm:class:zfs
+  - urn:ngm:class:decentralised-storage
 requires:
   - urn:ngm:class:encryption
   - urn:ngm:class:erasure-coding
@@ -38,6 +39,7 @@ requires:
   - urn:ngm:class:network-infrastructure
   - urn:ngm:class:physical-layer
   - urn:ngm:class:consistency-protocols
+  - urn:ngm:class:network-fabric
 enables:
   - urn:ngm:class:data-analytics
   - urn:ngm:class:content-delivery-network
@@ -48,16 +50,13 @@ enables:
   - urn:ngm:class:vector-search
   - urn:ngm:class:machine-learning
   - urn:ngm:class:data-lake
-  - urn:ngm:class:data-analytics
-  - urn:ngm:class:content-delivery-networks
-  - urn:ngm:class:decentralised-application
   - urn:ngm:class:retrieval-augmented-generation
 dependsOn:
   - urn:ngm:class:network-infrastructure
   - urn:ngm:class:compute-infrastructure
   - urn:ngm:class:cryptographic-hash-function
   - urn:ngm:class:erasure-coding
-  - urn:ngm:class:consensus-mechanisms
+  - urn:ngm:class:consensus-mechanism
   - urn:ngm:class:pki
   - urn:ngm:class:raid
 implements:
@@ -70,7 +69,6 @@ implements:
   - urn:ngm:class:delta-lake
   - urn:ngm:class:apache-hudi
   - urn:ngm:class:nvme-of
-  - urn:ngm:class:crdts
   - urn:ngm:class:crush-algorithm
 contrastsWith:
   - urn:ngm:class:in-memory-computing
@@ -82,7 +80,7 @@ uses:
   - urn:ngm:class:blake3
   - urn:ngm:class:consistent-hashing
   - urn:ngm:class:merkle-tree
-  - urn:ngm:class:raft-consensus
+  - urn:ngm:class:raft
   - urn:ngm:class:reed-solomon-erasure-coding
   - urn:ngm:class:sha-256
   - urn:ngm:class:aes-256-encryption
@@ -97,14 +95,12 @@ supports:
   - urn:ngm:class:vector-search
   - urn:ngm:class:edge-computing
   - urn:ngm:class:regulatory-compliance
-  - urn:ngm:class:model-training
 standardizedBy:
   - urn:ngm:class:ipld
   - urn:ngm:class:snia
   - urn:ngm:class:iso-iec-27040
   - urn:ngm:class:posix-ieee-1003-1
   - urn:ngm:class:nvm-express-specification
-  - urn:ngm:class:ipld
   - urn:ngm:class:nist-sp-800-111
   - urn:ngm:class:cxl-consortium
 relatedTo:
@@ -116,9 +112,9 @@ relatedTo:
   - urn:ngm:class:terraform
   - urn:ngm:class:data-governance
   - urn:ngm:class:finops
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:47:38Z"}
 ---
 
 # Storage Infrastructure
 
-Comprehensive ecosystem of physical and logical systems that provide durable, scalable, and performant data retention, retrieval, and replication across distributed computing environments.
+Storage infrastructure is the combination of devices, protocols, software and services that keeps data durable and retrievable beyond the life of a process or machine. It spans local filesystems and flash, block, file and object services, distributed and decentralised stores, and the table, catalogue and vector layers built on top of them. Its design trades durability, latency, throughput, consistency and cost against one another.

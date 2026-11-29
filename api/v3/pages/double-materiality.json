@@ -327,6 +327,10 @@
       {
         "id": "urn:ngm:class:supply-chain-transparency",
         "label": "Supply Chain Transparency"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -444,7 +448,12 @@
       "label": "Corporate Sustainability Reporting Directive"
     }
   ],
-  "backlinks": [],
+  "backlinks": [
+    {
+      "slug": "disclosure",
+      "label": "Disclosure"
+    }
+  ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,

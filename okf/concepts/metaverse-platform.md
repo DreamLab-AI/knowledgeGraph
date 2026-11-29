@@ -18,12 +18,13 @@ requires:
   - urn:ngm:class:cloud-computing
   - urn:ngm:class:real-time-rendering
   - urn:ngm:class:identity-and-access-management
+  - urn:ngm:class:virtual-world
 enables:
   - urn:ngm:class:social-interaction
   - urn:ngm:class:virtual-commerce
   - urn:ngm:class:creator-economy
   - urn:ngm:class:digital-twin
-  - urn:ngm:class:social-interaction
+  - urn:ngm:class:avatar-system
 dependsOn:
   - urn:ngm:class:network-infrastructure
   - urn:ngm:class:spatial-audio
@@ -34,8 +35,10 @@ contrastsWith:
 bridgesTo:
   - urn:ngm:class:decentralised-autonomous-organisation
   - urn:ngm:class:blockchain
+  - urn:ngm:class:microsoft-mesh
+  - urn:ngm:class:altspace-vr
 uses:
-  - urn:ngm:class:non-fungible-token
+  - urn:ngm:class:nft
   - urn:ngm:class:extended-reality
   - urn:ngm:class:artificial-intelligence
 supports:
@@ -46,6 +49,7 @@ partOf:
 relatedTo:
   - urn:ngm:class:spatial-computing
   - urn:ngm:class:mixed-reality
+  - urn:ngm:class:metaverse
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Time orecasting (TSF) is the domain of statistical and machine learning mods that predict future values of ordered sequential observations indexed by time, encompassing classical statistical approaches (ARIMA \u2014 AutoRegressive Integrated Moving Average \u2014 modelling the s a linear combination of its...",
+  "definition": "Time series forecasting is the prediction of future values of a variable from observations recorded in time order, using the history of the series, its seasonal and trend structure and any known external drivers. Methods range from classical statistical models such as ARIMA and exponential smoothing, through gradient boosting and neural networks trained across many series, to pretrained foundation models that forecast unseen series zero-shot. Output is a point forecast, a set of quantiles or a full predictive distribution.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-technique",
@@ -68,10 +68,6 @@
         "label": "Interval Forecast"
       },
       {
-        "id": "urn:ngm:class:probabilistic-forecasting",
-        "label": "Probabilistic Forecast"
-      },
-      {
         "id": "urn:ngm:class:lookback-window",
         "label": "Lookback Window"
       },
@@ -100,10 +96,6 @@
       {
         "id": "urn:ngm:class:stationarity-analysis",
         "label": "Stationarity Analysis"
-      },
-      {
-        "id": "urn:ngm:class:cross-validation",
-        "label": "Cross-Validation Strategy"
       },
       {
         "id": "urn:ngm:class:forecast-evaluation-protocol",
@@ -180,12 +172,12 @@
         "label": "LSTM"
       },
       {
-        "id": "urn:ngm:class:normalising-flows",
-        "label": "Normalising Flows"
+        "id": "urn:ngm:class:normalising-flow",
+        "label": "Normalising Flow"
       },
       {
-        "id": "urn:ngm:class:state-space-models",
-        "label": "State Space Models"
+        "id": "urn:ngm:class:state-space-model",
+        "label": "State Space Model"
       },
       {
         "id": "urn:ngm:class:transformer-attention",
@@ -282,10 +274,6 @@
       {
         "id": "urn:ngm:class:financial-risk",
         "label": "Financial Risk"
-      },
-      {
-        "id": "urn:ngm:class:smart-grid",
-        "label": "Smart Grid Operations"
       },
       {
         "id": "urn:ngm:class:traffic-prediction",
@@ -453,6 +441,10 @@
         "label": "Computational Infrastructure"
       },
       {
+        "id": "urn:ngm:class:neural-network-architecture",
+        "label": "Neural Network Architecture"
+      },
+      {
         "id": "urn:ngm:class:optimisation-algorithm",
         "label": "Optimisation Algorithm"
       },
@@ -471,13 +463,13 @@
       {
         "id": "urn:ngm:class:historical-data",
         "label": "Historical Data"
-      },
-      {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
       }
     ],
     "enables": [
+      {
+        "id": "urn:ngm:class:adaptive-npcs",
+        "label": "Adaptive NPCs"
+      },
       {
         "id": "urn:ngm:class:autonomous-system",
         "label": "Autonomous Systems"
@@ -485,6 +477,10 @@
       {
         "id": "urn:ngm:class:computer-vision",
         "label": "Computer Vision"
+      },
+      {
+        "id": "urn:ngm:class:content-generation",
+        "label": "Content Generation"
       },
       {
         "id": "urn:ngm:class:deep-learning",
@@ -499,16 +495,8 @@
         "label": "Natural Language Processing"
       },
       {
-        "id": "urn:ngm:class:predictive-analytics",
-        "label": "Predictive Analytics"
-      },
-      {
-        "id": "urn:ngm:class:recommendation-system",
-        "label": "Recommendation System"
-      },
-      {
-        "id": "urn:ngm:class:demand-forecasting",
-        "label": "Demand Forecasting"
+        "id": "urn:ngm:class:personalized-experiences",
+        "label": "Personalized Experiences"
       }
     ],
     "dependsOn": [
@@ -619,6 +607,10 @@
         "label": "Association Rule Learning"
       },
       {
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
+      },
+      {
         "id": "urn:ngm:class:data-governance",
         "label": "Data Governance"
       },
@@ -641,10 +633,6 @@
       {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
-      },
-      {
-        "id": "urn:ngm:class:spatial-analytics",
-        "label": "Spatial Analytics"
       }
     ],
     "uses": [
@@ -717,8 +705,8 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -733,8 +721,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -765,10 +753,6 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
       },
@@ -791,6 +775,10 @@
       {
         "id": "urn:ngm:class:probability-theory",
         "label": "Probability Theory"
+      },
+      {
+        "id": "urn:ngm:class:exploratory-data-analysis",
+        "label": "Exploratory Data Analysis"
       }
     ]
   },
@@ -932,8 +920,8 @@
       "label": "Nixtla Benchmark Suite"
     },
     {
-      "slug": "normalising-flows",
-      "label": "Normalising Flows"
+      "slug": "normalising-flow",
+      "label": "Normalising Flow"
     },
     {
       "slug": "operations-research",
@@ -1102,13 +1090,169 @@
       "label": "Forecast Accuracy"
     },
     {
-      "slug": "transformers",
-      "label": "Transformers"
+      "slug": "numpyro",
+      "label": "NumPyro"
+    },
+    {
+      "slug": "transformer-architecture",
+      "label": "Transformer Architecture"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://otexts.com/fpp3/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/j.ijforecast.2006.03.001"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1198/016214506000001437"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://doi.org/10.18637/jss.v027.i03"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/S0169-2070(01)00110-8"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://peerj.com/preprints/3190/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/j.ijforecast.2019.04.014"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.sciencedirect.com/science/article/pii/S0169207021001874"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://purehost.bath.ac.uk/ws/portalfiles/portal/233855891/IJF_2022_M5_Conclusions_post_print_.pdf"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.sciencedirect.com/science/article/pii/S0169207021001722"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1704.04110"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1905.10437"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2201.12886"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1912.09363"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://ar5iv.labs.arxiv.org/html/2205.13504"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2211.14730"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2310.06625"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1805.03714"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2111.00396"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2312.00752"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2403.07815"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2310.10688v4"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://github.com/google-research/timesfm"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2402.02592"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2310.08278"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2510.15821"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://huggingface.co/amazon/chronos-2"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://neurips.cc/virtual/2024/103025"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://github.com/SalesforceAIResearch/gift-eval"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://tsfm.ai/benchmarks/gift-eval"
+    }
+  ]
 }

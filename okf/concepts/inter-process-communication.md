@@ -26,7 +26,7 @@ uses:
   - urn:ngm:class:remote-procedure-call
 supports:
   - urn:ngm:class:microservices
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
 partOf:
   - urn:ngm:class:operating-system
 relatedTo:

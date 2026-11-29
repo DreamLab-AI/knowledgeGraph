@@ -19,7 +19,6 @@ hasPart:
   - urn:ngm:class:digital-twin
   - urn:ngm:class:vehicle-routing-problem
   - urn:ngm:class:transportation-management-system
-  - urn:ngm:class:logistics-optimisation
   - urn:ngm:class:warehouse-slotting
 requires:
   - urn:ngm:class:geospatial-data
@@ -27,9 +26,8 @@ requires:
   - urn:ngm:class:mixed-integer-programming
   - urn:ngm:class:operations-research
   - urn:ngm:class:cloud-computing
-  - urn:ngm:class:io-t-sensors
+  - urn:ngm:class:iot-sensor
   - urn:ngm:class:reinforcement-learning
-  - urn:ngm:class:io-t-sensors
   - urn:ngm:class:real-time-data-streams
 enables:
   - urn:ngm:class:carbon-footprint-reduction
@@ -40,11 +38,10 @@ enables:
   - urn:ngm:class:predictive-maintenance
   - urn:ngm:class:just-in-time-inventory
   - urn:ngm:class:autonomous-warehousing
-  - urn:ngm:class:supply-chain-resilience
 dependsOn:
   - urn:ngm:class:graph-theory
   - urn:ngm:class:linear-programming
-  - urn:ngm:class:stochastic-optimization
+  - urn:ngm:class:stochastic-optimisation
   - urn:ngm:class:machine-learning
   - urn:ngm:class:cloud-computing
   - urn:ngm:class:edge-computing
@@ -54,12 +51,10 @@ implements:
   - urn:ngm:class:genetic-algorithm
   - urn:ngm:class:gradient-boosted-trees
   - urn:ngm:class:simulated-annealing
-  - urn:ngm:class:transformer
+  - urn:ngm:class:transformer-architecture
   - urn:ngm:class:digital-twin
   - urn:ngm:class:reinforcement-learning
   - urn:ngm:class:vrptw-solver
-  - urn:ngm:class:transformer
-  - urn:ngm:class:attention-mechanism
   - urn:ngm:class:temporal-fusion-transformer
 contrastsWith:
   - urn:ngm:class:manual-route-planning
@@ -86,8 +81,6 @@ supports:
   - urn:ngm:class:supply-chain
   - urn:ngm:class:reverse-logistics
   - urn:ngm:class:cold-chain-monitoring
-  - urn:ngm:class:e-commerce
-  - urn:ngm:class:supply-chain
   - urn:ngm:class:urban-freight
   - urn:ngm:class:port-operations
   - urn:ngm:class:intermodal-transport
@@ -97,7 +90,6 @@ standardizedBy:
   - urn:ngm:class:iso-28000
   - urn:ngm:class:iata
   - urn:ngm:class:world-customs-organization
-  - urn:ngm:class:gri-standards
   - urn:ngm:class:glec-framework
 relatedTo:
   - urn:ngm:class:demand-forecasting
@@ -109,7 +101,7 @@ relatedTo:
   - urn:ngm:class:circular-economy
   - urn:ngm:class:cold-chain-monitoring
   - urn:ngm:class:robotics
-  - urn:ngm:class:smart-contracts
+  - urn:ngm:class:smart-contract
   - urn:ngm:class:autonomous-vehicle
   - urn:ngm:class:google-or-tools
   - urn:ngm:class:gurobi

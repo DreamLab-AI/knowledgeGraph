@@ -4,18 +4,18 @@
   "slug": "cvpr",
   "public": true,
   "classIri": "urn:ngm:class:cvpr",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "CVPR (Conference on Computer Vision and Pattern Recognition) is the premier annual peer-reviewed academic conference for computer vision and pattern recognition research, co-sponsored by IEEE and the Computer Vision Foundation (CVF). It is consistently ranked among the most impactful venues in artificial intelligence, serving as the primary publication channel for breakthroughs in image recognition, object detection, semantic segmentation, generative modelling, video understanding, and 3D vision. The conference has been held annually since 1983 and its open-access proceedings, published through the CVF, represent a foundational evidence base for both academic research and applied AI development.",
+  "definition": "CVPR, the IEEE/CVF Conference on Computer Vision and Pattern Recognition, is an annual peer-reviewed academic conference and the largest publication venue in computer vision. First held in 1983 and co-sponsored by the IEEE Computer Society and the Computer Vision Foundation, it combines a double-blind reviewed main programme, workshops, tutorials, benchmark challenges and an industry exhibition. Its proceedings are freely available through the CVF open-access archive, and its accepted-paper count has grown from hundreds to several thousand a year.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-research-area",
@@ -60,8 +60,8 @@
         "label": "Generative Vision"
       },
       {
-        "id": "urn:ngm:class:neural-radiance-fields",
-        "label": "Neural Radiance Fields"
+        "id": "urn:ngm:class:neural-radiance-field",
+        "label": "Neural Radiance Field"
       },
       {
         "id": "urn:ngm:class:3-d-gaussian-splatting",
@@ -244,16 +244,12 @@
         "label": "Neural Architecture"
       },
       {
-        "id": "urn:ngm:class:neural-network-architecture",
-        "label": "Neural Architecture"
-      },
-      {
         "id": "urn:ngm:class:multimodal-ai-architecture-ai",
         "label": "Multimodal AI"
       },
       {
-        "id": "urn:ngm:class:diffusion-models",
-        "label": "Diffusion Models"
+        "id": "urn:ngm:class:diffusion-model",
+        "label": "Diffusion Model"
       },
       {
         "id": "urn:ngm:class:attention-mechanism",
@@ -276,10 +272,6 @@
     ],
     "partOf": [],
     "relatedTo": [
-      {
-        "id": "urn:ngm:class:academic-conference",
-        "label": "Academic Conference"
-      },
       {
         "id": "urn:ngm:class:iccv",
         "label": "ICCV"
@@ -317,7 +309,7 @@
         "label": "NIST"
       },
       {
-        "id": "urn:ngm:class:resnet",
+        "id": "urn:ngm:class:residual-network",
         "label": "ResNet"
       },
       {
@@ -558,8 +550,8 @@
         "label": "Decentralised Autonomous Organisation"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       }
     ],
     "uses": [
@@ -592,7 +584,7 @@
         "label": "Machine Learning"
       },
       {
-        "id": "urn:ngm:class:conflict-free-replicated-data-type",
+        "id": "urn:ngm:class:crdt",
         "label": "Conflict-Free Replicated Data Type"
       }
     ],
@@ -696,16 +688,16 @@
       "label": "Academic Conference"
     },
     {
-      "slug": "attention",
-      "label": "Attention"
+      "slug": "attention-mechanism",
+      "label": "Attention Mechanism"
     },
     {
       "slug": "control-net-and-similar-spatial-conditioning-systems",
       "label": "ControlNet and Similar Spatial Conditioning Systems"
     },
     {
-      "slug": "diffusion-models",
-      "label": "Diffusion Models"
+      "slug": "diffusion-model",
+      "label": "Diffusion Model"
     },
     {
       "slug": "fid-benchmark-protocol",
@@ -716,8 +708,8 @@
       "label": "Face Swap"
     },
     {
-      "slug": "generative-adversarial-networks",
-      "label": "Generative Adversarial Networks"
+      "slug": "generative-adversarial-network",
+      "label": "Generative Adversarial Network"
     },
     {
       "slug": "image-and-video-restoration",
@@ -732,6 +724,10 @@
       "label": "Light field"
     },
     {
+      "slug": "openreview",
+      "label": "OpenReview"
+    },
+    {
       "slug": "perception-system",
       "label": "Perception System"
     },
@@ -744,5 +740,212 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Conference_on_Computer_Vision_and_Pattern_Recognition"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://openaccess.thecvf.com/"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://image-net.org/static_files/papers/imagenet_cvpr09.pdf"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.cs.cmu.edu/~efros/courses/LBMV07/Papers/viola-cvpr-01.pdf"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "http://www.cvlibs.net/publications/Geiger2012CVPR.pdf"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1409.0575"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1311.2524"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1506.01497"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1512.03385"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://tc.computer.org/tcpami/awards/cvpr-paper-awards/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1608.06993"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1703.06870"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1612.00593"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2010.11929"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2005.12872"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2103.00020"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2006.11239"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2112.10752"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2003.08934"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2308.04079"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://cvpr.thecvf.com/Conferences/2026/News/Technical_Program"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://csconfstats.xoveexu.com/conferences/cvpr/"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://cvpr.thecvf.com/Conferences/2025/News/Wrap"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://cvpr.thecvf.com/Conferences/2024/News/Wrap_Release"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://cvpr.thecvf.com/Conferences/2024/News/Awards"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://cvpr.thecvf.com/Conferences/2026/News/Best_Papers"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://cvpr.thecvf.com/Conferences/2026/News/Closing"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://eng.ox.ac.uk/news/oxford-visual-geometry-group-researchers-awarded-best-paper-at-cvpr-2026"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2503.11651"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://cvpr.thecvf.com/Conferences/2026/ReviewerGuidelines"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://cvpr.thecvf.com/Conferences/2026/AuthorGuidelines"
+    },
+    {
+      "id": "32",
+      "rel": "reference",
+      "resource": "https://cvpr.thecvf.com/Conferences/2025/CVPRChanges"
+    },
+    {
+      "id": "33",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1405.0312"
+    },
+    {
+      "id": "34",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1604.01685"
+    },
+    {
+      "id": "35",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1903.11027"
+    },
+    {
+      "id": "36",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1912.04838"
+    },
+    {
+      "id": "37",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1702.04405"
+    },
+    {
+      "id": "38",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2304.07193"
+    },
+    {
+      "id": "39",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2304.02643"
+    },
+    {
+      "id": "40",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2111.06377"
+    },
+    {
+      "id": "41",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2112.01527"
+    }
+  ]
 }

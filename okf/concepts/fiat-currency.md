@@ -33,7 +33,6 @@ bridgesTo:
   - urn:ngm:class:stablecoin
   - urn:ngm:class:decentralised-finance
   - urn:ngm:class:tokenization
-  - urn:ngm:class:tokenization
 uses:
   - urn:ngm:class:swift
   - urn:ngm:class:real-time-gross-settlement

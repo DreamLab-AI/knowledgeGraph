@@ -10,7 +10,7 @@ quality: 0.62
 is-a:
   - urn:ngm:class:devops
 hasPart:
-  - urn:ngm:class:automated-testing
+  - urn:ngm:class:test-automation
   - urn:ngm:class:monitoring
 requires:
   - urn:ngm:class:continuous-integration

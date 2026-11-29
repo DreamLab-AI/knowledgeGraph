@@ -8,7 +8,7 @@ description: Distributed communication is the exchange of messages between proce
 maturity: established
 quality: 0.72
 is-a:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
 relatedTo:
   - urn:ngm:class:middleware
   - urn:ngm:class:infra-network-and-comms

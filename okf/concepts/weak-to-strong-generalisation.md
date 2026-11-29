@@ -3,9 +3,9 @@ okf_version: "0.2"
 type: Class
 title: Weak-to-Strong Generalisation
 resource: urn:ngm:class:weak-to-strong-generalisation
-domain: ai
+domain: artificial-intelligence
 description: Weak-to-strong generalisation is an AI-alignment research paradigm investigating whether a more capable model can be reliably supervised and improved using labels or feedback from a weaker supervisor. It serves as an empirical analogue for the superalignment problem, in which humans must oversee superhuman systems they cannot fully evaluate. Findings explore how strong students recover latent capa
-maturity: experimental
+maturity: emerging
 quality: 0.72
 is-a:
   - urn:ngm:class:ai-safety

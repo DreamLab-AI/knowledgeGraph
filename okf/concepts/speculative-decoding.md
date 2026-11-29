@@ -24,7 +24,6 @@ enables:
   - urn:ngm:class:llm-serving
 dependsOn:
   - urn:ngm:class:parallel-computing
-  - urn:ngm:class:parallel-computing
   - urn:ngm:class:gpu-accelerated-inference
 implements:
   - urn:ngm:class:rejection-sampling
@@ -34,22 +33,19 @@ contrastsWith:
   - urn:ngm:class:greedy-decoding
 bridgesTo:
   - urn:ngm:class:edge-ai
-  - urn:ngm:class:real-time-systems
+  - urn:ngm:class:real-time
 uses:
   - urn:ngm:class:large-language-model
   - urn:ngm:class:autoregressive-generation
   - urn:ngm:class:transformer-architecture
   - urn:ngm:class:kv-cache
 relatedTo:
-  - urn:ngm:class:neural-network-quantisation
+  - urn:ngm:class:quantisation
   - urn:ngm:class:knowledge-distillation
   - urn:ngm:class:continuous-batching
   - urn:ngm:class:context-window
   - urn:ngm:class:sampling
   - urn:ngm:class:model-compression-for-edge
-  - urn:ngm:class:neural-network-quantisation
-  - urn:ngm:class:knowledge-distillation
-  - urn:ngm:class:sampling
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

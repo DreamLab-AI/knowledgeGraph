@@ -13,7 +13,7 @@ is-a:
 hasPart:
   - urn:ngm:class:micro-oled-display
   - urn:ngm:class:tracking-system
-  - urn:ngm:class:spatial-audio-system
+  - urn:ngm:class:spatial-audio
 requires:
   - urn:ngm:class:web-xr-api
   - urn:ngm:class:sensor-fusion

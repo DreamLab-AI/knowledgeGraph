@@ -4,7 +4,7 @@
   "slug": "neural-machine-translation",
   "public": true,
   "classIri": "urn:ngm:class:neural-machine-translation",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
@@ -201,8 +201,8 @@
         "label": "Decentralised Autonomous Organisation"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:spatial-computing",
@@ -219,10 +219,6 @@
         "label": "Natural Language Processing"
       },
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
-      },
-      {
         "id": "urn:ngm:class:bandwidth-adaptation",
         "label": "Bandwidth Adaptation"
       },
@@ -231,7 +227,7 @@
         "label": "Edge Computing"
       },
       {
-        "id": "urn:ngm:class:conflict-free-replicated-data-type",
+        "id": "urn:ngm:class:crdt",
         "label": "Conflict-Free Replicated Data Type"
       },
       {
@@ -241,6 +237,10 @@
       {
         "id": "urn:ngm:class:operational-transformation",
         "label": "Operational Transformation"
+      },
+      {
+        "id": "urn:ngm:class:real-time-messaging",
+        "label": "Real-Time Messaging"
       }
     ],
     "supports": [
@@ -287,8 +287,8 @@
   "wikilinks": [],
   "backlinks": [
     {
-      "slug": "attention",
-      "label": "Attention"
+      "slug": "attention-mechanism",
+      "label": "Attention Mechanism"
     },
     {
       "slug": "back-translation",
@@ -311,8 +311,8 @@
       "label": "Real-time Translation"
     },
     {
-      "slug": "variational-autoencoders",
-      "label": "Variational Autoencoders"
+      "slug": "variational-autoencoder",
+      "label": "Variational Autoencoder"
     }
   ],
   "reviewBinding": {

@@ -117,10 +117,6 @@
         "label": "Algorithm"
       },
       {
-        "id": "urn:ngm:class:algorithms",
-        "label": "Algorithms"
-      },
-      {
         "id": "urn:ngm:class:analog-to-digital-converter",
         "label": "Analog-to-Digital Conversion"
       },
@@ -137,15 +133,23 @@
         "label": "Sensor"
       },
       {
-        "id": "urn:ngm:class:sensors",
-        "label": "Sensors"
-      },
-      {
         "id": "urn:ngm:class:linear-algebra",
         "label": "Linear Algebra"
+      },
+      {
+        "id": "urn:ngm:class:probability-theory",
+        "label": "Probability Theory"
+      },
+      {
+        "id": "urn:ngm:class:computational-infrastructure",
+        "label": "Computational Infrastructure"
       }
     ],
     "enables": [
+      {
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
+      },
       {
         "id": "urn:ngm:class:computer-vision-video-analysis",
         "label": "Computer Vision Video Analysis"
@@ -161,10 +165,6 @@
       {
         "id": "urn:ngm:class:spatial-audio",
         "label": "Spatial Audio"
-      },
-      {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
       },
       {
         "id": "urn:ngm:class:depth-sensing",
@@ -231,12 +231,12 @@
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:field-programmable-gate-array",
+        "id": "urn:ngm:class:fpga",
         "label": "Field Programmable Gate Array"
       },
       {
-        "id": "urn:ngm:class:graphics-processing-unit",
-        "label": "Graphics Processing Unit"
+        "id": "urn:ngm:class:gpu",
+        "label": "GPU"
       },
       {
         "id": "urn:ngm:class:compressed-sensing",
@@ -261,7 +261,7 @@
         "label": "Machine Learning"
       },
       {
-        "id": "urn:ngm:class:real-time-systems",
+        "id": "urn:ngm:class:real-time",
         "label": "Real-Time Systems"
       },
       {

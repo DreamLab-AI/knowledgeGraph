@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A computational technique for reconstructing 3D geometry from overlapping photographic images through mathematical analysis of correspondences, camera poses, and geometric transformations to extract spatial information from 2D image data.",
+  "definition": "Photogrammetry is the science and technology of obtaining reliable metric information about physical objects and environments from overlapping photographs, by recovering camera positions and triangulating matched image features into three-dimensional coordinates. Its products include sparse and dense point clouds, textured meshes, orthomosaics and elevation models used in surveying, mapping, heritage recording and engineering.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:sc-content-and-assets",
@@ -110,14 +110,40 @@
         "label": "Multi-View Geometry"
       },
       {
-        "id": "urn:ngm:class:camera-models",
-        "label": "Camera Models"
+        "id": "urn:ngm:class:camera-model",
+        "label": "Camera Model"
       }
     ],
     "implements": [],
     "contrastsWith": [],
-    "bridgesTo": [],
-    "uses": [],
+    "bridgesTo": [
+      {
+        "id": "urn:ngm:class:lidar",
+        "label": "Lidar"
+      },
+      {
+        "id": "urn:ngm:class:geodesy",
+        "label": "Geodesy"
+      }
+    ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:bundle-adjustment",
+        "label": "Bundle Adjustment"
+      },
+      {
+        "id": "urn:ngm:class:multi-view-stereo",
+        "label": "Multi-View Stereo"
+      },
+      {
+        "id": "urn:ngm:class:epipolar-geometry",
+        "label": "Epipolar Geometry"
+      },
+      {
+        "id": "urn:ngm:class:ground-control-point",
+        "label": "Ground Control Point"
+      }
+    ],
     "supports": [],
     "standardizedBy": [],
     "partOf": [
@@ -128,13 +154,18 @@
       {
         "id": "urn:ngm:class:reality-capture-workflow",
         "label": "Reality Capture Workflow"
-      },
-      {
-        "id": "urn:ngm:class:3-d-reconstruction",
-        "label": "3D Reconstruction Pipeline"
       }
     ],
-    "relatedTo": []
+    "relatedTo": [
+      {
+        "id": "urn:ngm:class:neural-radiance-field",
+        "label": "Neural Radiance Field"
+      },
+      {
+        "id": "urn:ngm:class:3-d-gaussian-splatting",
+        "label": "3D Gaussian Splatting"
+      }
+    ]
   },
   "inferredSuperClasses": [
     {
@@ -253,8 +284,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",
@@ -289,10 +320,6 @@
         "label": "Extended Reality (XR)"
       },
       {
-        "id": "urn:ngm:class:geodesy",
-        "label": "Geodesy"
-      },
-      {
         "id": "urn:ngm:class:gesture-recognition",
         "label": "Gesture Recognition"
       },
@@ -303,6 +330,10 @@
       {
         "id": "urn:ngm:class:augmented-reality",
         "label": "Augmented Reality"
+      },
+      {
+        "id": "urn:ngm:class:digital-twin",
+        "label": "Digital Twin"
       }
     ],
     "uses": [
@@ -502,6 +533,10 @@
   ],
   "backlinks": [
     {
+      "slug": "3-d-gaussian-splatting",
+      "label": "3D Gaussian Splatting"
+    },
+    {
       "slug": "3-d-reconstruction",
       "label": "3D Reconstruction"
     },
@@ -524,10 +559,6 @@
     {
       "slug": "etsi-domain-reality-capture",
       "label": "ETSI_Domain_Reality_Capture"
-    },
-    {
-      "slug": "gaussian-splatting",
-      "label": "Gaussian Splatting"
     },
     {
       "slug": "lens-and-camera-calibration",
@@ -558,10 +589,6 @@
       "label": "Virtual Production"
     },
     {
-      "slug": "virtual-production",
-      "label": "Virtual Production"
-    },
-    {
       "slug": "volumetric-video",
       "label": "Volumetric Video"
     }
@@ -570,5 +597,42 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "eth-photogrammetry",
+      "rel": "reference",
+      "resource": "https://ethz.ch/content/dam/ethz/special-interest/baug/igp/photogrammetry-remote-sensing-dam/documents/pdf/photogrammetry.pdf"
+    },
+    {
+      "id": "isprs-mvs-semantic",
+      "rel": "reference",
+      "resource": "https://isprs-archives.copernicus.org/articles/XLII-2-W15/1135/2019/isprs-archives-XLII-2-W15-1135-2019.pdf"
+    },
+    {
+      "id": "isprs-open-source-pipelines",
+      "rel": "reference",
+      "resource": "https://isprs-archives.copernicus.org/articles/XLII-2-W17/331/2019/isprs-archives-XLII-2-W17-331-2019.pdf"
+    },
+    {
+      "id": "isprs-graphos",
+      "rel": "reference",
+      "resource": "https://isprs-archives.copernicus.org/articles/XLI-B6/31/2016/isprs-archives-XLI-B6-31-2016.pdf"
+    },
+    {
+      "id": "mdpi-uav-gcp-accuracy",
+      "rel": "reference",
+      "resource": "https://mdpi-res.com/d_attachment/remotesensing/remotesensing-10-01606/article_deploy/remotesensing-10-01606.pdf"
+    },
+    {
+      "id": "scielo-uav-flight-config",
+      "rel": "reference",
+      "resource": "https://new.scielo.br/j/bcg/a/TqTzkfmdYJK8xqsnPRcD4Xn/?lang=en"
+    },
+    {
+      "id": "colmap-sfm-revisited",
+      "rel": "reference",
+      "resource": "https://ieeexplore.ieee.org/document/7780814/"
+    }
+  ]
 }

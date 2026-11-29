@@ -16,8 +16,7 @@ hasPart:
   - urn:ngm:class:event-filtering
   - urn:ngm:class:event-indexing
 requires:
-  - urn:ngm:class:json-data-interchange-format-ld-1-1
-  - urn:ngm:class:web-socket
+  - urn:ngm:class:json-data-interchange-format-ld
   - urn:ngm:class:web-socket
   - urn:ngm:class:activitystreams-vocabulary
   - urn:ngm:class:event-schemas
@@ -28,7 +27,7 @@ enables:
   - urn:ngm:class:work-tracking
   - urn:ngm:class:automated-alerting
 implements:
-  - urn:ngm:class:json-data-interchange-format-ld-1-1
+  - urn:ngm:class:json-data-interchange-format-ld
   - urn:ngm:class:activitystreams-2-0
   - urn:ngm:class:w3c-event-streams
 bridgesTo:

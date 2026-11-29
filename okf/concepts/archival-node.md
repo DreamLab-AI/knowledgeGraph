@@ -10,7 +10,6 @@ quality: 0
 is-a:
   - urn:ngm:class:network-component
   - urn:ngm:class:blockchain-entity
-  - urn:ngm:class:network-component
 requires:
   - urn:ngm:class:blockchain-protocol
   - urn:ngm:class:peer-to-peer-network

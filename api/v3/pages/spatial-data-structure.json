@@ -44,10 +44,6 @@
         "label": "Quadtree"
       },
       {
-        "id": "urn:ngm:class:octree-spatial-index",
-        "label": "Octree"
-      },
-      {
         "id": "urn:ngm:class:k-d-tree",
         "label": "k-d Tree"
       },
@@ -61,10 +57,6 @@
       }
     ],
     "requires": [
-      {
-        "id": "urn:ngm:class:spatial-index",
-        "label": "Spatial Indexing"
-      },
       {
         "id": "urn:ngm:class:spatial-index",
         "label": "Spatial Indexing"
@@ -94,10 +86,6 @@
       {
         "id": "urn:ngm:class:path-planning",
         "label": "Path Planning"
-      },
-      {
-        "id": "urn:ngm:class:nearest-neighbor-search",
-        "label": "Nearest Neighbour Search"
       }
     ],
     "dependsOn": [],
@@ -227,8 +215,8 @@
         "label": "DevOps"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:programming-language",
@@ -295,12 +283,12 @@
         "label": "API Gateway"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:platform-engineering",
@@ -451,8 +439,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [

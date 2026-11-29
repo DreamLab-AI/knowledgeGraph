@@ -13,12 +13,11 @@ is-a:
 requires:
   - urn:ngm:class:governance-framework
   - urn:ngm:class:identity-verification
-  - urn:ngm:class:voting-systems
+  - urn:ngm:class:voting-system
 enables:
   - urn:ngm:class:civic-participation
   - urn:ngm:class:community-decision-making
   - urn:ngm:class:virtual-voting
-  - urn:ngm:class:civic-participation
 bridgesTo:
   - urn:ngm:class:digital-governance
   - urn:ngm:class:blockchain

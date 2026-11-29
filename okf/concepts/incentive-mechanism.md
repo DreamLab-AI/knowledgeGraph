@@ -19,10 +19,10 @@ implements:
 contrastsWith:
   - urn:ngm:class:game-theory
 bridgesTo:
-  - urn:ngm:class:token-economics
+  - urn:ngm:class:tokenomics
 uses:
   - urn:ngm:class:game-theory
-  - urn:ngm:class:token-economics
+  - urn:ngm:class:tokenomics
 supports:
   - urn:ngm:class:blockchain
 partOf:

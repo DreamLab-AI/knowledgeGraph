@@ -4,7 +4,7 @@ type: Class
 title: AI Applications
 resource: urn:ngm:class:ai-applications
 domain: artificial-intelligence
-description: "Domain-specific deployments of artificial intelligence technologies delivering measurable value across industries including healthcare diagnostics, autonomous vehicles, industrial automation, financial services, and personal assistants. AI Applications translate research-level techniques—machine learning models, natural language processing, computer vision—into production systems operating within "
+description: "An AI application is a complete system that embeds a trained artificial-intelligence model, such as a classifier, forecaster, speech recogniser or language model, in data pipelines, interfaces, monitoring and human oversight so that it performs a defined task for real users. It differs from a research model in carrying operational responsibility: an owner, a service level, an audit trail and legal"
 maturity: emerging
 quality: 0.88
 is-a:
@@ -17,7 +17,7 @@ hasPart:
   - urn:ngm:class:recommendation-system
   - urn:ngm:class:fraud-detection
   - urn:ngm:class:autonomous-navigation
-  - urn:ngm:class:speech-recognition
+  - urn:ngm:class:automatic-speech-recognition
   - urn:ngm:class:sentiment-analysis
   - urn:ngm:class:predictive-analytics
   - urn:ngm:class:code-synthesis
@@ -29,7 +29,7 @@ requires:
   - urn:ngm:class:gpu-compute
   - urn:ngm:class:gdpr
   - urn:ngm:class:nist-ai-risk-management-framework
-  - urn:ngm:class:iso-iec-42001-2023
+  - urn:ngm:class:iso-iec-42001
 enables:
   - urn:ngm:class:autonomous-robot
   - urn:ngm:class:autonomous-system
@@ -64,10 +64,10 @@ uses:
   - urn:ngm:class:reinforcement-learning
   - urn:ngm:class:large-language-model
   - urn:ngm:class:generative-ai
-  - urn:ngm:class:transformer
+  - urn:ngm:class:transformer-architecture
   - urn:ngm:class:neural-network
-  - urn:ngm:class:diffusion-models
-  - urn:ngm:class:generative-adversarial-networks
+  - urn:ngm:class:diffusion-model
+  - urn:ngm:class:generative-adversarial-network
   - urn:ngm:class:transfer-learning
   - urn:ngm:class:hyperparameter-tuning
 supports:
@@ -77,7 +77,7 @@ supports:
   - urn:ngm:class:robotics-perception
 standardizedBy:
   - urn:ngm:class:nist-ai-risk-management-framework
-  - urn:ngm:class:iso-iec-42001-2023
+  - urn:ngm:class:iso-iec-42001
   - urn:ngm:class:gdpr
 partOf:
   - urn:ngm:class:artificial-intelligence
@@ -91,12 +91,11 @@ relatedTo:
   - urn:ngm:class:hyperparameter-tuning
   - urn:ngm:class:model-deployment
   - urn:ngm:class:transfer-learning
-  - urn:ngm:class:machine-learning
   - urn:ngm:class:generative-ai
   - urn:ngm:class:natural-language-processing
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:59:51Z"}
 ---
 
 # AI Applications
 
-Domain-specific deployments of artificial intelligence technologies delivering measurable value across industries including healthcare diagnostics, autonomous vehicles, industrial automation, financial services, and personal assistants. AI Applications translate research-level techniques—machine learning models, natural language processing, computer vision—into production systems operating within real-world constraints of safety, reliability, and regulatory compliance.
+An AI application is a complete system that embeds a trained artificial-intelligence model, such as a classifier, forecaster, speech recogniser or language model, in data pipelines, interfaces, monitoring and human oversight so that it performs a defined task for real users. It differs from a research model in carrying operational responsibility: an owner, a service level, an audit trail and legal accountability for its outputs. Examples range from medical image triage and fraud screening to driverless taxis and coding assistants.

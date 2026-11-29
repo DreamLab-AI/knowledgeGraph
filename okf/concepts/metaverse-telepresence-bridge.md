@@ -9,7 +9,7 @@ maturity: draft
 quality: 0.6
 is-a:
   - urn:ngm:class:telepresence
-  - urn:ngm:class:convergence-concept
+  - urn:ngm:class:convergence
 requires:
   - urn:ngm:class:virtual-reality-telepresence
   - urn:ngm:class:virtual-reality-telepresence

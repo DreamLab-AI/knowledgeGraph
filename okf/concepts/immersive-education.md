@@ -8,7 +8,7 @@ description: Immersive education is the use of virtual, augmented, and mixed-rea
 maturity: emerging
 quality: 0.72
 is-a:
-  - urn:ngm:class:educational-technology
+  - urn:ngm:class:education-technology
 enables:
   - urn:ngm:class:vircadia
 relatedTo:

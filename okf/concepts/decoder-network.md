@@ -4,7 +4,7 @@ type: Class
 title: Decoder Network
 resource: urn:ngm:class:decoder-network
 domain: machine-learning
-description: A decoder network is the component of an encoder-decoder architecture that maps a compact latent representation back to a target output such as a reconstructed input, an image or a sequence of tokens. It learns to invert the compression performed by the encoder, reconstructing high-dimensional structure from low-dimensional codes. Decoders are central to autoencoders, variational autoencoders, seq
+description: "A decoder network is the part of an encoder-decoder model that turns an internal representation, such as a latent code or a set of encoder states, into an output: a reconstructed input, an image, a segmentation map or a sequence of tokens. It is trained to realise one specific output from compressed or conditioning information. Decoders underlie autoencoders, sequence-to-sequence translators, late"
 maturity: established
 quality: 0.9
 is-a:
@@ -40,7 +40,7 @@ contrastsWith:
   - urn:ngm:class:encoder
 uses:
   - urn:ngm:class:convolutional-neural-network
-  - urn:ngm:class:transformer
+  - urn:ngm:class:transformer-architecture
   - urn:ngm:class:recurrent-neural-network
   - urn:ngm:class:cross-attention
   - urn:ngm:class:pixel-shuffle
@@ -53,7 +53,7 @@ partOf:
   - urn:ngm:class:autoencoder
   - urn:ngm:class:variational-autoencoder
   - urn:ngm:class:encoder-decoder
-  - urn:ngm:class:sequence-to-sequence-model
+  - urn:ngm:class:sequence-to-sequence-learning
 relatedTo:
   - urn:ngm:class:deep-learning
   - urn:ngm:class:generative-adversarial-network
@@ -63,9 +63,9 @@ relatedTo:
   - urn:ngm:class:autoregressive-model
   - urn:ngm:class:large-language-model
   - urn:ngm:class:foundation-model
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:09:53Z"}
 ---
 
 # Decoder Network
 
-A decoder network is the component of an encoder-decoder architecture that maps a compact latent representation back to a target output such as a reconstructed input, an image or a sequence of tokens. It learns to invert the compression performed by the encoder, reconstructing high-dimensional structure from low-dimensional codes. Decoders are central to autoencoders, variational autoencoders, sequence-to-sequence models and generative systems.
+A decoder network is the part of an encoder-decoder model that turns an internal representation, such as a latent code or a set of encoder states, into an output: a reconstructed input, an image, a segmentation map or a sequence of tokens. It is trained to realise one specific output from compressed or conditioning information. Decoders underlie autoencoders, sequence-to-sequence translators, latent diffusion image generators and, in decoder-only form, most large language models.

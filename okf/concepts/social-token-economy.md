@@ -14,7 +14,6 @@ hasPart:
   - urn:ngm:class:governance-rights
   - urn:ngm:class:reputation-system
   - urn:ngm:class:creator-token
-  - urn:ngm:class:token
 requires:
   - urn:ngm:class:blockchain-infrastructure
   - urn:ngm:class:smart-contract-platform

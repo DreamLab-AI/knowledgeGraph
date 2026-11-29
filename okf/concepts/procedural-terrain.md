@@ -12,7 +12,6 @@ is-a:
 enables:
   - urn:ngm:class:metaverse-application
 uses:
-  - urn:ngm:class:procedural-content-generation
   - urn:ngm:class:procedural-generation
 relatedTo:
   - urn:ngm:class:procedural-and-hybrid-4-d

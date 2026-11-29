@@ -11,12 +11,12 @@ is-a:
   - urn:ngm:class:robo-actuation-and-control
   - urn:ngm:class:robot-dynamics
 requires:
-  - urn:ngm:class:rb-0021-robot-kinematics
+  - urn:ngm:class:robot-kinematics
   - urn:ngm:class:rb-0041-inertia
   - urn:ngm:class:rb-0043-torque
 enables:
-  - urn:ngm:class:rb-0064-computed-torque-control
-  - urn:ngm:class:rb-0051-trajectory-planning
+  - urn:ngm:class:computed-torque-control
+  - urn:ngm:class:trajectory-planning
 relatedTo:
   - urn:ngm:class:rigid-body-dynamics
   - urn:ngm:class:newton-euler-dynamics

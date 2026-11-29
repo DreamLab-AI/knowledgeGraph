@@ -11,7 +11,7 @@ is-a:
   - urn:ngm:class:cryptographic-protocol
 requires:
   - urn:ngm:class:x-509-certificate
-  - urn:ngm:class:tcp-ip
+  - urn:ngm:class:internet-protocol-suite
 enables:
   - urn:ngm:class:secure-communication
   - urn:ngm:class:network-security

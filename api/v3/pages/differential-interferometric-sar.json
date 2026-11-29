@@ -226,8 +226,8 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:geospatial-information",
-        "label": "Geospatial Information"
+        "id": "urn:ngm:class:geospatial-data",
+        "label": "Geospatial Data"
       },
       {
         "id": "urn:ngm:class:sensor-fusion",
@@ -242,8 +242,8 @@
         "label": "Power Management"
       },
       {
-        "id": "urn:ngm:class:semiconductor-fabrication",
-        "label": "Semiconductor Fabrication"
+        "id": "urn:ngm:class:semiconductor-manufacturing",
+        "label": "Semiconductor Manufacturing"
       },
       {
         "id": "urn:ngm:class:supply-chain-management",
@@ -298,16 +298,16 @@
         "label": "Edge Computing"
       },
       {
+        "id": "urn:ngm:class:internet-of-things",
+        "label": "Internet of Things"
+      },
+      {
+        "id": "urn:ngm:class:lidar",
+        "label": "Lidar"
+      },
+      {
         "id": "urn:ngm:class:machine-learning",
         "label": "Machine Learning"
-      },
-      {
-        "id": "urn:ngm:class:spatial-computing",
-        "label": "Spatial Computing"
-      },
-      {
-        "id": "urn:ngm:class:ai-accelerator",
-        "label": "AI Accelerator"
       }
     ],
     "uses": [
@@ -354,6 +354,14 @@
         "label": "Digital Twin"
       },
       {
+        "id": "urn:ngm:class:object-detection",
+        "label": "Object Detection"
+      },
+      {
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
+      },
+      {
         "id": "urn:ngm:class:device-drivers",
         "label": "Device Driver"
       },
@@ -368,14 +376,6 @@
       {
         "id": "urn:ngm:class:explainable-ai",
         "label": "Explainable AI"
-      },
-      {
-        "id": "urn:ngm:class:fault-tolerance",
-        "label": "Fault Tolerance"
-      },
-      {
-        "id": "urn:ngm:class:high-availability",
-        "label": "High Availability"
       }
     ],
     "standardizedBy": [
@@ -408,8 +408,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -424,6 +424,14 @@
       {
         "id": "urn:ngm:class:iot-device",
         "label": "IoT Device"
+      },
+      {
+        "id": "urn:ngm:class:perception-system",
+        "label": "Perception System"
+      },
+      {
+        "id": "urn:ngm:class:robotic-system",
+        "label": "Robotic System"
       },
       {
         "id": "urn:ngm:class:robotics-systems",
@@ -468,8 +476,8 @@
         "label": "Data Acquisition"
       },
       {
-        "id": "urn:ngm:class:telemetry",
-        "label": "Telemetry"
+        "id": "urn:ngm:class:machine-learning",
+        "label": "Machine Learning"
       }
     ]
   },

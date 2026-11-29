@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Multi Task Learning is a machine learning paradigm where a single model is trained simultaneously on multiple related tasks, sharing intermediate representations to improve generalisation, sample efficiency, and regularisation relative to independently trained single-task models.",
+  "definition": "Multi Task Learning is a machine learning paradigm in which one model is trained on several related tasks at once, so that the tasks share parameters or intermediate representations. The shared structure acts as an inductive bias and a regulariser: signal from each task helps the others learn features that generalise, usually improving sample efficiency and reducing overfitting compared with training a separate model for each task.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-technique",
@@ -170,10 +170,6 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
       },
@@ -208,7 +204,7 @@
     },
     {
       "slug": "lo-ra-do-ra-etc",
-      "label": "LoRA DoRA etc"
+      "label": "Low-Rank Adaptation Variants"
     },
     {
       "slug": "patent",
@@ -223,5 +219,72 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1023/A:1007379606734"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1706.05098"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1707.08114"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1705.07115"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1711.02257"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2111.10603v1"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1810.04650"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://papers.nips.cc/paper/2020/file/3fe78a8acf5fda99de95303940a2420c-Paper.pdf"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://papers.nips.cc/paper/2021/file/9d27fdf2477ffbff837d73ef7ae23db9-Paper.pdf"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1901.11504"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2109.01652v5"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://jmlr.org/papers/v25/23-0870.html"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "http://proceedings.mlr.press/v202/longpre23a/longpre23a.pdf"
+    }
+  ]
 }

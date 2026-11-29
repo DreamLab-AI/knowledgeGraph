@@ -44,10 +44,6 @@
         "label": "Mitigation Strategy Generator"
       },
       {
-        "id": "urn:ngm:class:compliance-verification",
-        "label": "Compliance Verification System"
-      },
-      {
         "id": "urn:ngm:class:stakeholder-consultation-engine",
         "label": "Stakeholder Consultation Engine"
       }
@@ -237,8 +233,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",

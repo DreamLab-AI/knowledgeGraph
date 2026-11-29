@@ -17,12 +17,11 @@ hasPart:
 requires:
   - urn:ngm:class:order-book
   - urn:ngm:class:liquidity-provision
-  - urn:ngm:class:kyc-aml-compliance
+  - urn:ngm:class:aml-kyc-compliance
 enables:
   - urn:ngm:class:spot-trading
   - urn:ngm:class:derivatives-trading
   - urn:ngm:class:decentralised-finance
-  - urn:ngm:class:staking
   - urn:ngm:class:staking
 dependsOn:
   - urn:ngm:class:blockchain
@@ -34,17 +33,14 @@ contrastsWith:
   - urn:ngm:class:decentralised-exchange
 bridgesTo:
   - urn:ngm:class:decentralised-finance
-  - urn:ngm:class:non-fungible-token
+  - urn:ngm:class:nft
   - urn:ngm:class:digital-identity
 uses:
   - urn:ngm:class:ethereum-smart-contract-platform-virtual-machine
   - urn:ngm:class:matching-engine
-  - urn:ngm:class:crypto-wallet
-partOf:
-  - urn:ngm:class:digital-asset-domain
+  - urn:ngm:class:cryptocurrency-wallet
 relatedTo:
   - urn:ngm:class:cryptocurrency
-  - urn:ngm:class:digital-asset
   - urn:ngm:class:anti-money-laundering
   - urn:ngm:class:financial-regulation
   - urn:ngm:class:web3

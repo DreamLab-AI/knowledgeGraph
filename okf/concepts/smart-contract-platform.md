@@ -4,7 +4,7 @@ type: Class
 title: Smart Contract Platform
 resource: urn:ngm:class:smart-contract-platform
 domain: blockchain
-description: A Smart Contract Platform is a blockchain-based infrastructure layer that provides a deterministic execution environment for self-executing programmable agreements, enabling decentralised application (dApp) development through virtual machine runtimes, developer toolchains, consensus-enforced state transitions, and economic incentive mechanisms such as gas metering. These platforms extend base-lay
+description: A smart contract platform is a blockchain network that stores and runs programs, called smart contracts, as part of its consensus-validated state. Every validating node executes the same deterministic code and reaches the same result, so the program's rules are enforced without a trusted operator. Platforms differ in execution environment, programming languages, fee mechanism, consensus protocol a
 maturity: established
 quality: 0.74
 is-a:
@@ -22,8 +22,8 @@ requires:
   - urn:ngm:class:cryptographic-hash-function
 enables:
   - urn:ngm:class:decentralised-autonomous-organisation
-  - urn:ngm:class:decentralized-finance-de-fi
-  - urn:ngm:class:non-fungible-token
+  - urn:ngm:class:decentralised-finance
+  - urn:ngm:class:nft
   - urn:ngm:class:decentralised-application
   - urn:ngm:class:token-standard
 dependsOn:
@@ -45,9 +45,9 @@ relatedTo:
   - urn:ngm:class:formal-verification
   - urn:ngm:class:oracle-network
   - urn:ngm:class:tokenomics
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:00:54Z"}
 ---
 
 # Smart Contract Platform
 
-A Smart Contract Platform is a blockchain-based infrastructure layer that provides a deterministic execution environment for self-executing programmable agreements, enabling decentralised application (dApp) development through virtual machine runtimes, developer toolchains, consensus-enforced state transitions, and economic incentive mechanisms such as gas metering. These platforms extend base-layer blockchains with Turing-complete or domain-specific scripting capabilities, allowing arbitrary business logic to be encoded and trustlessly enforced on a shared public ledger. Prominent examples include Ethereum and its EVM-compatible derivatives, Solana with its Sealevel parallel runtime, Cardano with its Plutus/eUTXO model, and Polkadot with its ink! WebAssembly runtime. Each platform makes distinct design trade-offs across the performance-security-decentralisation trilemma and imposes its own programming model, fee structure, and upgrade governance.
+A smart contract platform is a blockchain network that stores and runs programs, called smart contracts, as part of its consensus-validated state. Every validating node executes the same deterministic code and reaches the same result, so the program's rules are enforced without a trusted operator. Platforms differ in execution environment, programming languages, fee mechanism, consensus protocol and account model, and these choices set their cost, throughput and security properties.

@@ -74,13 +74,13 @@
         "label": "Parallel Corpora"
       },
       {
-        "id": "urn:ngm:class:word-embeddings",
-        "label": "Word Embeddings"
+        "id": "urn:ngm:class:word-embedding",
+        "label": "Word Embedding"
       }
     ],
     "implements": [
       {
-        "id": "urn:ngm:class:sequence-to-sequence-model",
+        "id": "urn:ngm:class:sequence-to-sequence-learning",
         "label": "Sequence-to-Sequence Model"
       }
     ],
@@ -102,8 +102,8 @@
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
         "id": "urn:ngm:class:large-language-model",
@@ -136,8 +136,8 @@
         "label": "Transfer Learning"
       },
       {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       },
       {
         "id": "urn:ngm:class:bleu-score",
@@ -160,12 +160,12 @@
   "inheritedRelations": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:coreference-resolution",
-        "label": "Coreference Resolution"
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       },
       {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
+        "id": "urn:ngm:class:coreference-resolution",
+        "label": "Coreference Resolution"
       },
       {
         "id": "urn:ngm:class:text-classification",
@@ -262,8 +262,8 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:knowledge-graphs",
-        "label": "Knowledge Graphs"
+        "id": "urn:ngm:class:knowledge-graph",
+        "label": "Knowledge Graph"
       },
       {
         "id": "urn:ngm:class:multimodal-ai-architecture-ai",
@@ -296,12 +296,8 @@
         "label": "Recurrent Neural Networks"
       },
       {
-        "id": "urn:ngm:class:transformer-architecture",
-        "label": "Transformer Architecture"
-      },
-      {
-        "id": "urn:ngm:class:word-embeddings",
-        "label": "Word Embeddings"
+        "id": "urn:ngm:class:word-embedding",
+        "label": "Word Embedding"
       }
     ],
     "relatedTo": [
@@ -325,8 +321,8 @@
       "label": "Chain of Thought"
     },
     {
-      "slug": "sequence-to-sequence-model",
-      "label": "Sequence-to-Sequence Model"
+      "slug": "sequence-to-sequence-learning",
+      "label": "Sequence To Sequence Learning"
     },
     {
       "slug": "anthropic-claude",
@@ -365,14 +361,14 @@
       "label": "Prompt Engineering"
     },
     {
-      "slug": "transformer",
+      "slug": "transformer-architecture",
       "label": "Transformer"
     }
   ],
   "backlinks": [
     {
-      "slug": "attention-mechanisms",
-      "label": "Attention Mechanisms"
+      "slug": "attention-mechanism",
+      "label": "Attention Mechanism"
     },
     {
       "slug": "attention-weight",
@@ -381,6 +377,10 @@
     {
       "slug": "automatic-speech-recognition",
       "label": "automatic speech recognition"
+    },
+    {
+      "slug": "bertscore",
+      "label": "BERTScore"
     },
     {
       "slug": "back-translation",
@@ -403,12 +403,20 @@
       "label": "Coreference Resolution"
     },
     {
+      "slug": "cross-lingual-transfer",
+      "label": "Cross-Lingual Transfer"
+    },
+    {
       "slug": "decoder-network",
       "label": "Decoder Network"
     },
     {
       "slug": "encoder-decoder",
       "label": "Encoder-Decoder"
+    },
+    {
+      "slug": "linguistics",
+      "label": "Linguistics"
     },
     {
       "slug": "natural-language-processing",
@@ -423,6 +431,10 @@
       "label": "Quality Estimation"
     },
     {
+      "slug": "rouge",
+      "label": "ROUGE"
+    },
+    {
       "slug": "real-time-translation",
       "label": "Real-time Translation"
     },
@@ -431,20 +443,24 @@
       "label": "Recurrent Neural Network"
     },
     {
-      "slug": "recurrent-neural-network",
-      "label": "Recurrent Neural Network"
-    },
-    {
-      "slug": "recurrent-neural-network",
-      "label": "Recurrent Neural Network"
+      "slug": "semantic-role-labelling",
+      "label": "Semantic Role Labelling"
     },
     {
       "slug": "telecollaboration-and-telepresence",
       "label": "Telecollaboration and Telepresence"
     },
     {
-      "slug": "transformers",
-      "label": "Transformers"
+      "slug": "transformer-architecture",
+      "label": "Transformer Architecture"
+    },
+    {
+      "slug": "word-sense-disambiguation",
+      "label": "Word Sense Disambiguation"
+    },
+    {
+      "slug": "word2vec",
+      "label": "Word2Vec"
     }
   ],
   "reviewBinding": {

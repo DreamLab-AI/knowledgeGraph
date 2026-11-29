@@ -57,8 +57,8 @@
         "label": "Game Engine"
       },
       {
-        "id": "urn:ngm:class:procedural-content-generation",
-        "label": "Procedural Content Generation"
+        "id": "urn:ngm:class:procedural-generation",
+        "label": "Procedural Generation"
       }
     ],
     "supports": [],
@@ -229,8 +229,8 @@
         "label": "Natural Language Processing"
       },
       {
-        "id": "urn:ngm:class:recommendation-systems",
-        "label": "Recommendation Systems"
+        "id": "urn:ngm:class:recommendation-system",
+        "label": "Recommendation System"
       },
       {
         "id": "urn:ngm:class:transformer-architecture",
@@ -299,12 +299,12 @@
         "label": "Distributed Storage"
       },
       {
-        "id": "urn:ngm:class:non-fungible-token",
-        "label": "Non-Fungible Token"
-      },
-      {
         "id": "urn:ngm:class:3-d-reconstruction",
         "label": "3D Reconstruction"
+      },
+      {
+        "id": "urn:ngm:class:earth-observation-and-geospatial-sensing",
+        "label": "Earth Observation and Geospatial Sensing"
       }
     ],
     "uses": [
@@ -413,10 +413,6 @@
         "label": "Creative AI"
       },
       {
-        "id": "urn:ngm:class:digital-content-creation",
-        "label": "Digital Content Creation"
-      },
-      {
         "id": "urn:ngm:class:etsi-domain-creative-media",
         "label": "ETSI Domain: Creative Media"
       },
@@ -425,8 +421,12 @@
         "label": "Generative Content"
       },
       {
-        "id": "urn:ngm:class:media-production",
-        "label": "Media Production"
+        "id": "urn:ngm:class:recommendation-system",
+        "label": "Recommendation System"
+      },
+      {
+        "id": "urn:ngm:class:content-moderation",
+        "label": "Content Moderation"
       }
     ]
   },

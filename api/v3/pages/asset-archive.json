@@ -162,12 +162,8 @@
         "label": "Access Control"
       },
       {
-        "id": "urn:ngm:class:access-controls",
-        "label": "Access Controls"
-      },
-      {
-        "id": "urn:ngm:class:metadata-standards",
-        "label": "Metadata Standards"
+        "id": "urn:ngm:class:metadata-standard",
+        "label": "Metadata Standard"
       },
       {
         "id": "urn:ngm:class:data-security",
@@ -188,6 +184,10 @@
       {
         "id": "urn:ngm:class:real-time-rendering",
         "label": "Real-Time Rendering"
+      },
+      {
+        "id": "urn:ngm:class:sensor-fusion",
+        "label": "Sensor Fusion"
       }
     ],
     "enables": [
@@ -366,8 +366,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [

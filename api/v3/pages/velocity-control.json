@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A closed-loop feedback control strategy that regulates the rate of change of position (linear velocity v in m/s or angular velocity \u03c9 in rad/s) of a robotic actuator, motor shaft, conveyor system, or mobile robot platform by continuously measuring actual velocity via tachometers (\u00b1full-scale accu...",
+  "definition": "Velocity control is a closed-loop control strategy that regulates the rate of change of position of an actuator, such as a motor shaft, conveyor, spindle or mobile-robot wheel, so that measured speed follows a commanded reference despite load changes and disturbances. A controller compares measured with demanded velocity and adjusts torque or current through a drive, usually using proportional-integral feedback, feedforward terms and an inner current loop.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:robo-actuation-and-control",
@@ -60,20 +60,8 @@
         "label": "VelocityMeasurement"
       },
       {
-        "id": "urn:ngm:class:errorcalculation",
-        "label": "ErrorCalculation"
-      },
-      {
         "id": "urn:ngm:class:picontroller",
         "label": "PIController"
-      },
-      {
-        "id": "urn:ngm:class:feedforwardcompensation",
-        "label": "FeedforwardCompensation"
-      },
-      {
-        "id": "urn:ngm:class:state-observer",
-        "label": "StateObserver"
       }
     ],
     "requires": [
@@ -96,14 +84,6 @@
       {
         "id": "urn:ngm:class:bandwidthdesign",
         "label": "BandwidthDesign"
-      },
-      {
-        "id": "urn:ngm:class:stability-analysis",
-        "label": "StabilityAnalysis"
-      },
-      {
-        "id": "urn:ngm:class:noise-suppression",
-        "label": "NoiseFiltering"
       }
     ],
     "enables": [
@@ -124,16 +104,8 @@
         "label": "SynchronizedMotion"
       },
       {
-        "id": "urn:ngm:class:energyefficiency",
-        "label": "EnergyEfficiency"
-      },
-      {
         "id": "urn:ngm:class:constantthroughput",
         "label": "ConstantThroughput"
-      },
-      {
-        "id": "urn:ngm:class:velocityprofiling",
-        "label": "VelocityProfiling"
       }
     ],
     "dependsOn": [
@@ -178,22 +150,6 @@
       {
         "id": "urn:ngm:class:picontrol",
         "label": "PIControl"
-      },
-      {
-        "id": "urn:ngm:class:feedforwardcontrol",
-        "label": "FeedforwardControl"
-      },
-      {
-        "id": "urn:ngm:class:cascadecontrol",
-        "label": "CascadeControl"
-      },
-      {
-        "id": "urn:ngm:class:adaptive-control",
-        "label": "AdaptiveControl"
-      },
-      {
-        "id": "urn:ngm:class:observerdesign",
-        "label": "ObserverDesign"
       }
     ],
     "contrastsWith": [],
@@ -266,11 +222,6 @@
       "slug": "applied-mathematics"
     },
     {
-      "id": "urn:ngm:class:applied-mathematics-domain",
-      "label": "Applied Mathematics Domain",
-      "slug": "applied-mathematics-domain"
-    },
-    {
       "id": "urn:ngm:class:artificial-intelligence",
       "label": "Artificial Intelligence",
       "slug": "artificial-intelligence"
@@ -306,19 +257,14 @@
       "slug": "cybernetics"
     },
     {
-      "id": "urn:ngm:class:dynamical-systems-theory",
-      "label": "Dynamical Systems Theory",
-      "slug": "dynamical-systems-theory"
-    },
-    {
       "id": "urn:ngm:class:infra-computing-and-cloud",
       "label": "Computing and Cloud",
       "slug": "infra-computing-and-cloud"
     },
     {
-      "id": "urn:ngm:class:mathematical-modelling",
-      "label": "Mathematical Modelling",
-      "slug": "mathematical-modelling"
+      "id": "urn:ngm:class:mathematical-model",
+      "label": "Mathematical Model",
+      "slug": "mathematical-model"
     },
     {
       "id": "urn:ngm:class:real-time-control",
@@ -356,14 +302,14 @@
       "slug": "machine-learning"
     },
     {
-      "id": "urn:ngm:class:mathematical-physics",
-      "label": "Mathematical Physics",
-      "slug": "mathematical-physics"
-    },
-    {
       "id": "urn:ngm:class:mathematical-science",
       "label": "Mathematical Science",
       "slug": "mathematical-science"
+    },
+    {
+      "id": "urn:ngm:class:model",
+      "label": "Model",
+      "slug": "model"
     },
     {
       "id": "urn:ngm:class:robotic-system",
@@ -467,12 +413,20 @@
     ],
     "enables": [
       {
+        "id": "urn:ngm:class:autonomous-navigation",
+        "label": "Autonomous Navigation"
+      },
+      {
         "id": "urn:ngm:class:autonomous-system",
         "label": "Autonomous System"
       },
       {
         "id": "urn:ngm:class:energy-management",
         "label": "Energy Management"
+      },
+      {
+        "id": "urn:ngm:class:energy-optimization",
+        "label": "Energy Optimisation"
       },
       {
         "id": "urn:ngm:class:fault-tolerant-control",
@@ -487,16 +441,8 @@
         "label": "Motion Planning"
       },
       {
-        "id": "urn:ngm:class:process-automation",
-        "label": "Process Automation"
-      },
-      {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
-      },
-      {
-        "id": "urn:ngm:class:disturbance-rejection",
-        "label": "Disturbance Rejection"
+        "id": "urn:ngm:class:precision-manufacturing",
+        "label": "Precision Manufacturing"
       }
     ],
     "dependsOn": [
@@ -513,7 +459,7 @@
         "label": "Linear Algebra"
       },
       {
-        "id": "urn:ngm:class:lyapunov-stability",
+        "id": "urn:ngm:class:lyapunov-stability-theory",
         "label": "Lyapunov Stability"
       },
       {
@@ -603,8 +549,8 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:attitude-control",
@@ -623,16 +569,16 @@
         "label": "IndustrialAutomation"
       },
       {
-        "id": "urn:ngm:class:cyber-physical-systems",
-        "label": "Cyber Physical Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
-        "id": "urn:ngm:class:edge-computing",
-        "label": "Edge Computing"
+        "id": "urn:ngm:class:robotics",
+        "label": "Robotics"
       },
       {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
+        "id": "urn:ngm:class:spatial-computing",
+        "label": "Spatial Computing"
       }
     ],
     "uses": [
@@ -665,8 +611,8 @@
         "label": "System Identification"
       },
       {
-        "id": "urn:ngm:class:transfer-function",
-        "label": "Transfer Function"
+        "id": "urn:ngm:class:pid-control",
+        "label": "PID Control"
       }
     ],
     "supports": [
@@ -856,8 +802,8 @@
       "label": "IEEE Std 1547 Distributed Energy Resources"
     },
     {
-      "slug": "iso-8373-robotics-vocabulary",
-      "label": "ISO 8373 Robotics Vocabulary"
+      "slug": "iso-8373",
+      "label": "ISO 8373"
     },
     {
       "slug": "motor-driver",
@@ -954,5 +900,82 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1559-3584.1922.tb04958.x"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1115/1.4019264"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://ieeexplore.ieee.org/document/1099826"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://ieeexplore.ieee.org/document/7265050/"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.energy.gov/sites/prod/files/2014/04/f15/motor_tip_sheet11.pdf"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.energy.gov/sites/prod/files/2014/05/f16/centrifug_pumps_control.pdf"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://www.legislation.gov.uk/eur/2019/1781/2020-12-31/data.xht"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://webstore.iec.ch/en/publication/111276"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://webstore.iec.ch/en/publication/23757"
+    },
+    {
+      "id": "10",
+      "rel": "standard",
+      "resource": "https://webstore.iec.ch/en/publication/23753"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://www.plcopen.org/application/files/2617/4246/7731/PLCopen_Motion_Control_Part_1_version_2.0.pdf"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://1.ieee802.org/tsn/iec-ieee-60802/"
+    },
+    {
+      "id": "13",
+      "rel": "standard",
+      "resource": "https://standards.ieee.org/ieee/802.1Qbv/6068/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.heidenhain.de/fileadmin/pdf/en/01_Products/Technische_Dokumentation/TI_EnDat_2-2_ID383942_en.pdf"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.ti.com/product/TMS320F28379D"
+    }
+  ]
 }

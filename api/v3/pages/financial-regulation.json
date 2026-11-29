@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Financial Regulation comprises the body of statutory rules, supervisory frameworks, licencing regimes, and oversight institutions that govern the conduct of financial markets, intermediaries, and participants. It encompasses prudential regulation (capital adequacy, liquidity, systemic risk), conduct regulation (market integrity, consumer protection, disclosure), and increasingly the oversight of digital asset ecosystems including tokens, stablecoins, and decentralised protocols. Regulatory mandates are administered by national and supranational authorities that establish binding standards, enforce compliance, and coordinate across jurisdictions to address cross-border capital flows, financial crime, and systemic interconnectedness.",
+  "definition": "Financial regulation is the body of law, supervisory rules, licensing regimes and oversight institutions that govern financial intermediaries, markets and payment systems. It aims to correct market failures such as information asymmetry and contagion, protect customers, keep markets orderly and prevent financial crime. Binding rules are set nationally and regionally, often following international standards from bodies such as the Basel Committee, IOSCO, the FSB and the FATF, and increasingly extend to crypto-assets and stablecoins.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:governance",
@@ -84,10 +84,6 @@
       {
         "id": "urn:ngm:class:supervisory-authority",
         "label": "Supervisory Authority"
-      },
-      {
-        "id": "urn:ngm:class:legal-framework",
-        "label": "Legal Frameworks"
       }
     ],
     "implements": [],
@@ -107,24 +103,24 @@
         "label": "Decentralised Finance"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       },
       {
         "id": "urn:ngm:class:central-bank-digital-currency",
         "label": "Central Bank Digital Currency"
       },
       {
-        "id": "urn:ngm:class:regtech",
-        "label": "RegTech"
+        "id": "urn:ngm:class:regulatory-technology",
+        "label": "Regulatory Technology"
       }
     ],
     "uses": [],
     "supports": [],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:basel-committee",
-        "label": "Basel Committee"
+        "id": "urn:ngm:class:basel-committee-on-banking-supervision",
+        "label": "Basel Committee on Banking Supervision"
       },
       {
         "id": "urn:ngm:class:financial-stability-board",
@@ -152,10 +148,6 @@
       {
         "id": "urn:ngm:class:systemic-risk",
         "label": "Systemic Risk"
-      },
-      {
-        "id": "urn:ngm:class:financial-crime-detection",
-        "label": "Financial Crime"
       },
       {
         "id": "urn:ngm:class:financial-crime-detection",
@@ -351,6 +343,12 @@
         "label": "Digital Twin"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:fault-tolerance",
@@ -379,8 +377,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -437,10 +435,6 @@
       "label": "CBDC Frameworks"
     },
     {
-      "slug": "cbdc-frameworks",
-      "label": "CBDC Frameworks"
-    },
-    {
       "slug": "cftc",
       "label": "CFTC"
     },
@@ -457,6 +451,10 @@
       "label": "Consumer Protection"
     },
     {
+      "slug": "credit-scoring",
+      "label": "Credit Scoring"
+    },
+    {
       "slug": "cross-border-compliance",
       "label": "Cross Border Compliance"
     },
@@ -465,28 +463,28 @@
       "label": "Crypto Regulation"
     },
     {
-      "slug": "cryptocurrency-regulation",
-      "label": "Cryptocurrency Regulation"
+      "slug": "disclosure",
+      "label": "Disclosure"
     },
     {
       "slug": "esg-reporting",
       "label": "ESG Reporting"
     },
     {
-      "slug": "fsa",
-      "label": "FSA"
+      "slug": "fca",
+      "label": "fca"
     },
     {
-      "slug": "fsb",
-      "label": "FSB"
+      "slug": "fsa",
+      "label": "FSA"
     },
     {
       "slug": "fsma-2023",
       "label": "FSMA 2023"
     },
     {
-      "slug": "financial-conduct-authority",
-      "label": "Financial Conduct Authority"
+      "slug": "financial-stability-board",
+      "label": "Financial Stability Board"
     },
     {
       "slug": "hm-treasury",
@@ -541,10 +539,6 @@
       "label": "Stablecoin Regulation"
     },
     {
-      "slug": "stablecoin-regulation",
-      "label": "Stablecoin Regulation"
-    },
-    {
       "slug": "traditional-banking",
       "label": "Traditional Banking"
     },
@@ -557,5 +551,117 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://www.bis.org/publications/201712-standards-basel-iii-finalising-post-crisis-reforms.pdf"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://finance.ec.europa.eu/news/commission-seeks-input-basel-iii-market-risk-rules-banks-2025-11-06_en"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/january/implementation-of-the-basel-3-1-final-rules-policy-statement"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.deloitte.com/content/dam/assets-zone3/us/en/docs/services/consulting/2026/us-basel-iii-endgame-may-2026.pdf"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.aoshearman.com/en/insights/financial-services-horizon-report-2026/prudential-regulation-in-2026"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.bis.org/media-releases/20251119-basel-committee-continues-prioritise-basel-iii-implementation-approves-final-principles-third"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://www.fatf-gafi.org/en/publications/Fatfrecommendations/update-Recommendation-16-payment-transparency-june-2025.html"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://www.fatf-gafi.org/content/dam/fatf-gafi/recommendations/Explanatory%20note%20for%20revised%20R.16.pdf.coredownload.pdf"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.amla.europa.eu/document/download/5aa923cc-eece-4cff-a9dd-4f687e88962b_en"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.amla.europa.eu/news-media/news-articles/amla-executive-board-member-derville-rowland-speaks-afmes-european-aml-conference_en"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.esma.europa.eu/sites/default/files/2026-04/ESMA75-113276571-1679_Statement_on_the_end_of_transitional_periods_under_MiCA.pdf"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.esma.europa.eu/sites/default/files/2026-09/ESMA75-113276571-1721_Response_to_the_EC_consultation_MiCA_regulation_review.pdf"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://comptrollerofthecurrency.gov/news-issuances/bulletins/2026/bulletin-2026-50.html"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.occ.treas.gov/news-issuances/bulletins/2026/bulletin-2026-51.html"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://complead.ai/blog/clarity-act"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.fca.org.uk/news/press-releases/fca-sets-landmark-crypto-rules-cement-uks-place-global-hub"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.fca.org.uk/publication/policy/ps26-10.pdf"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.bankofengland.co.uk/paper/2026/boe-and-fcas-approach-to-joint-regulation-of-systemic-stablecoin-issuers"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.fsb.org/policy_areas/crypto-assets/"
+    },
+    {
+      "id": "20",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj/eng"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.eba.europa.eu/publications-and-media/press-releases/european-supervisory-authorities-designate-critical-ict-third-party-providers-under-digital"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://www.consilium.europa.eu/en/press/press-releases/2026/06/29/artificial-intelligence-council-gives-final-green-light-to-simplify-and-streamline-rules/"
+    }
+  ]
 }

@@ -423,8 +423,8 @@
       "label": "Enhanced Presence"
     },
     {
-      "slug": "etsi-arf-010",
-      "label": "ETSI ARF 010"
+      "slug": "etsi-gr-arf-010",
+      "label": "ETSI GR ARF 010"
     },
     {
       "slug": "event-processing",

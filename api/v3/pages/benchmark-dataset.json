@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A benchmark dataset is a standardised, publicly shared collection of data with established splits and evaluation protocols, used to compare the performance of machine-learning models on a common task. By fixing the data, metrics, and procedure, benchmarks enable fair, reproducible comparison and track progress over time. Well-known benchmarks have driven advances in computer vision, natural language processing, and many other fields.",
+  "definition": "A benchmark dataset is a publicly shared collection of data packaged with a task definition, fixed training, validation and test splits, and an agreed scoring protocol, so that different machine-learning systems can be compared on identical terms. Results are usually recorded on a leaderboard, which turns a dataset into a measuring instrument for a research community. Its value depends on the test data staying unseen, the labels being accurate, and the task still discriminating between systems.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:dataset",
@@ -90,6 +90,10 @@
       {
         "id": "urn:ngm:class:transfer-learning",
         "label": "Transfer Learning"
+      },
+      {
+        "id": "urn:ngm:class:supervised-learning",
+        "label": "Supervised Learning"
       }
     ],
     "dependsOn": [
@@ -108,6 +112,14 @@
       {
         "id": "urn:ngm:class:human-evaluation",
         "label": "Human Evaluation"
+      },
+      {
+        "id": "urn:ngm:class:inter-annotator-agreement",
+        "label": "Inter-Annotator Agreement"
+      },
+      {
+        "id": "urn:ngm:class:data-governance",
+        "label": "Data Governance"
       }
     ],
     "implements": [
@@ -159,8 +171,8 @@
         "label": "Object Detection"
       },
       {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       },
       {
         "id": "urn:ngm:class:question-answering",
@@ -407,12 +419,12 @@
         "label": "Data Provenance"
       },
       {
-        "id": "urn:ngm:class:data-preprocessing",
-        "label": "Data Preprocessing"
+        "id": "urn:ngm:class:generative-model",
+        "label": "Generative Model"
       },
       {
-        "id": "urn:ngm:class:distributed-storage",
-        "label": "Distributed Storage"
+        "id": "urn:ngm:class:data-preprocessing",
+        "label": "Data Preprocessing"
       }
     ],
     "enables": [
@@ -441,12 +453,12 @@
         "label": "Reinforcement Learning"
       },
       {
-        "id": "urn:ngm:class:supervised-learning",
-        "label": "Supervised Learning"
-      },
-      {
         "id": "urn:ngm:class:unsupervised-learning",
         "label": "Unsupervised Learning"
+      },
+      {
+        "id": "urn:ngm:class:model-training",
+        "label": "Model Training"
       }
     ],
     "dependsOn": [
@@ -489,8 +501,12 @@
         "label": "Data Ethics"
       },
       {
-        "id": "urn:ngm:class:data-governance-framework",
-        "label": "Data Governance Framework"
+        "id": "urn:ngm:class:data-governance",
+        "label": "Data Governance"
+      },
+      {
+        "id": "urn:ngm:class:datasheets-for-datasets",
+        "label": "Datasheets for Datasets"
       },
       {
         "id": "urn:ngm:class:open-data",
@@ -501,20 +517,16 @@
         "label": "Reproducibility"
       },
       {
+        "id": "urn:ngm:class:algorithm",
+        "label": "Algorithm"
+      },
+      {
         "id": "urn:ngm:class:bayesian-inference",
         "label": "Bayesian Inference"
       },
       {
         "id": "urn:ngm:class:mathematical-optimisation",
         "label": "Mathematical Optimisation"
-      },
-      {
-        "id": "urn:ngm:class:physics-informed-neural-network",
-        "label": "Physics-Informed Neural Network"
-      },
-      {
-        "id": "urn:ngm:class:probabilistic-modelling",
-        "label": "Probabilistic Modelling"
       }
     ],
     "contrastsWith": [
@@ -561,8 +573,16 @@
         "label": "Spatial Computing"
       },
       {
+        "id": "urn:ngm:class:machine-learning",
+        "label": "Machine Learning"
+      },
+      {
         "id": "urn:ngm:class:data-management",
         "label": "Data Management"
+      },
+      {
+        "id": "urn:ngm:class:datasheets-for-datasets",
+        "label": "Datasheets for Datasets"
       },
       {
         "id": "urn:ngm:class:blockchain",
@@ -575,14 +595,6 @@
       {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
-      },
-      {
-        "id": "urn:ngm:class:telecollaboration",
-        "label": "Telecollaboration"
-      },
-      {
-        "id": "urn:ngm:class:ai-governance-and-ethics",
-        "label": "AI Governance and Ethics"
       }
     ],
     "uses": [
@@ -659,10 +671,6 @@
         "label": "Data Governance"
       },
       {
-        "id": "urn:ngm:class:data-governance-framework",
-        "label": "Data Governance Framework"
-      },
-      {
         "id": "urn:ngm:class:eu-ai-act",
         "label": "AI Act"
       },
@@ -685,12 +693,20 @@
       {
         "id": "urn:ngm:class:uk-ipo",
         "label": "UK IPO"
+      },
+      {
+        "id": "urn:ngm:class:us-copyright-office",
+        "label": "US Copyright Office"
       }
     ],
     "partOf": [
       {
         "id": "urn:ngm:class:training-data",
         "label": "Training Data"
+      },
+      {
+        "id": "urn:ngm:class:simulation",
+        "label": "Simulation"
       },
       {
         "id": "urn:ngm:class:enterprise-architecture",
@@ -723,10 +739,6 @@
         "label": "Bias"
       },
       {
-        "id": "urn:ngm:class:computational-modelling",
-        "label": "Computational Modelling"
-      },
-      {
         "id": "urn:ngm:class:data-centric-ai",
         "label": "Data-Centric AI"
       },
@@ -749,6 +761,10 @@
       {
         "id": "urn:ngm:class:imbalanced-data",
         "label": "Imbalanced Data"
+      },
+      {
+        "id": "urn:ngm:class:overfitting",
+        "label": "Overfitting"
       }
     ]
   },
@@ -902,8 +918,8 @@
       "label": "Object Detection"
     },
     {
-      "slug": "speech-recognition",
-      "label": "Speech Recognition"
+      "slug": "automatic-speech-recognition",
+      "label": "Automatic Speech Recognition"
     },
     {
       "slug": "question-answering",
@@ -932,8 +948,8 @@
       "label": "ADE20K"
     },
     {
-      "slug": "ai-model-development",
-      "label": "AI Model Development"
+      "slug": "ai-development",
+      "label": "AI Development"
     },
     {
       "slug": "ai-model-inference-engine",
@@ -952,8 +968,16 @@
       "label": "Benchmark Evaluation"
     },
     {
+      "slug": "cross-lingual-transfer",
+      "label": "Cross-Lingual Transfer"
+    },
+    {
       "slug": "dataset",
       "label": "Dataset"
+    },
+    {
+      "slug": "helm",
+      "label": "HELM"
     },
     {
       "slug": "leaderboard",
@@ -962,11 +986,167 @@
     {
       "slug": "pose-estimation",
       "label": "Pose Estimation"
+    },
+    {
+      "slug": "word-sense-disambiguation",
+      "label": "Word Sense Disambiguation"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://archive.ics.uci.edu/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "http://yann.lecun.com/exdb/mnist/"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.image-net.org/static_files/papers/imagenet_cvpr09.pdf"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1803.09010"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://github.com/EleutherAI/lm-evaluation-harness"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1405.0312"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1508.05326"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1606.05250"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1806.03822"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1804.07461"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1905.00537"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2009.03300"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2406.01574"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2311.12022"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2501.14249"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.benchleader.com/benchmarks/hle"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2107.03374"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2310.06770"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2104.08663"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2210.07316"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://mlcommons.org/ailuminate/"
+    },
+    {
+      "id": "22",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://inspect.aisi.org.uk/"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified/"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2406.19314"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1803.02324"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2103.14749"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1902.10811"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2211.09110"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2104.14337"
+    }
+  ]
 }

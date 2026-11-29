@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Data Versioning is the systematic practice of tracking, storing, and managing changes to datasets, model artefacts, and derived data products over time, providing reproducibility of experiments, auditability of data lineage, and governance of the full ML data supply chain. It applies software version-control semantics \u2014 branching, tagging, diffing, commit history, and rollback \u2014 to the large binary assets that underpin machine learning: raw datasets, processed feature stores, trained model weights, and pipeline configuration. Tools such as DVC (Data Version Control), lakeFS, and Apache Iceberg implement data versioning at different granularities, from file-level pointers through table-level snapshots to full environment branching over petabyte-scale data lakes. Data Versioning is a required foundation for reproducible science, regulatory compliance under frameworks such as the EU AI Act, and the operationalisation of mature MLOps practice.",
+  "definition": "Data versioning is the practice of recording every state of a dataset, derived table or model artefact as an identifiable, recoverable version, so that any past result can be reproduced and any change audited. It borrows commit, branch, tag, diff, merge and rollback from source control and adapts them to data that is too large or too binary for Git, using content-addressed pointers, immutable table snapshots or branchable object stores.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-infrastructure",
@@ -194,6 +194,10 @@
       {
         "id": "urn:ngm:class:reproducibility",
         "label": "Reproducibility"
+      },
+      {
+        "id": "urn:ngm:class:regulatory-compliance",
+        "label": "Regulatory Compliance"
       }
     ],
     "standardizedBy": [
@@ -572,8 +576,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -695,8 +699,8 @@
   ],
   "backlinks": [
     {
-      "slug": "ai-model-development",
-      "label": "AI Model Development"
+      "slug": "ai-development",
+      "label": "AI Development"
     },
     {
       "slug": "configuration-management",
@@ -731,5 +735,152 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://proceedings.neurips.cc/paper/2015/file/86df7dcfd896fcaf2674f757a2463eba-Paper.pdf"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://github.com/git-lfs/git-lfs/blob/main/docs/spec.md"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://doc.dvc.org/user-guide"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://doc.dvc.org/user-guide/project-structure/dvc-files"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://doc.dvc.org/start"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://doc.dvc.org/user-guide/data-management/remote-storage"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://iceberg.apache.org/docs/latest/maintenance/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://iceberg.apache.org/docs/latest/branching/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://docs.delta.io/delta-batch/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://delta.io/blog/2022-10-03-rollback-delta-lake-restore/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://docs.lakefs.io/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://docs.lakefs.io/v1.67/understand/glossary/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/2939502.2939516"
+    },
+    {
+      "id": "14",
+      "rel": "standard",
+      "resource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4792175/"
+    },
+    {
+      "id": "15",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/2013/REC-prov-dm-20130430/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://pubmed.ncbi.nlm.nih.gov/38594314/"
+    },
+    {
+      "id": "17",
+      "rel": "standard",
+      "resource": "https://openlineage.io/docs/"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.prnewswire.com/news-releases/lakefs-acquires-dvc-uniting-data-version-control-pioneers-to-accelerate-ai-ready-data-302618339.html"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://dvc.org/blog/a-shared-vision-for-the-future-of-dvc/"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://dvc.org/blog/dvc-joins-lakefs-your-questions-answered/"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.prnewswire.com/news-releases/git-for-data-pioneer-lakefs-secures-20m-in-growth-capital-fills-a-critical-gap-in-enterprise-ai-tech-stack-302515849.html"
+    },
+    {
+      "id": "22",
+      "rel": "standard",
+      "resource": "https://iceberg.apache.org/spec/"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://aws.amazon.com/blogs/big-data/accelerate-data-lake-operations-with-apache-iceberg-v3-deletion-vectors-and-row-lineage/"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://docs.delta.io/delta-uniform/"
+    },
+    {
+      "id": "25",
+      "rel": "standard",
+      "resource": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-10"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://www.orrick.com/en/Insights/2026/07/EU-AI-Act-Update-Digital-Omnibus-Finalizes-8-Compliance-Changes"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1910754&ref=apar.tv"
+    },
+    {
+      "id": "29",
+      "rel": "standard",
+      "resource": "https://www.iso.org/insights/iso-42001-explained"
+    }
+  ]
 }

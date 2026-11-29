@@ -4,7 +4,7 @@ type: Class
 title: Enterprise Search
 resource: urn:ngm:class:enterprise-search
 domain: artificial-intelligence
-description: "Enterprise Search is the organisational capability to retrieve relevant information from heterogeneous internal data sources—documents, databases, emails, intranets, wikis, and code repositories—through a single unified query interface with access-control enforcement. Modern systems combine full-text inverted-index retrieval with dense vector embeddings and semantic search to surface contextually "
+description: Enterprise search is the retrieval of information from an organisation's own heterogeneous sources, such as documents, email, wikis, databases, chat and code repositories, through a single query interface that respects each user's access rights. It combines keyword indexing, semantic ranking and, increasingly, language-model answer generation. Unlike public web search, it must index private conten
 maturity: established
 quality: 0
 is-a:
@@ -39,13 +39,12 @@ dependsOn:
   - urn:ngm:class:text-embeddings
   - urn:ngm:class:vector-database
   - urn:ngm:class:apache-lucene
-  - urn:ngm:class:data-ingestion
   - urn:ngm:class:natural-language-processing
 implements:
   - urn:ngm:class:unified-search
   - urn:ngm:class:federated-search
   - urn:ngm:class:semantic-search
-  - urn:ngm:class:hybrid-retrieval
+  - urn:ngm:class:hybrid-search
 contrastsWith:
   - urn:ngm:class:web-search
   - urn:ngm:class:database-query
@@ -67,11 +66,11 @@ supports:
   - urn:ngm:class:knowledge-management
   - urn:ngm:class:enterprise-automation
   - urn:ngm:class:compliance-management
-  - urn:ngm:class:customer-relationship-management
+  - urn:ngm:class:crm
   - urn:ngm:class:software-engineering
 standardizedBy:
   - urn:ngm:class:oasis-cmis
-  - urn:ngm:class:saml-2-0
+  - urn:ngm:class:saml
   - urn:ngm:class:oauth-2-0
   - urn:ngm:class:open-id-connect
 relatedTo:
@@ -81,9 +80,9 @@ relatedTo:
   - urn:ngm:class:process-mining
   - urn:ngm:class:enterprise-automation
   - urn:ngm:class:retrieval-augmented-generation
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T22:00:00Z"}
 ---
 
 # Enterprise Search
 
-Enterprise Search is the organisational capability to retrieve relevant information from heterogeneous internal data sources—documents, databases, emails, intranets, wikis, and code repositories—through a single unified query interface with access-control enforcement. Modern systems combine full-text inverted-index retrieval with dense vector embeddings and semantic search to surface contextually relevant results beyond simple keyword matching. The discipline integrates information retrieval, knowledge management, and applied AI, requiring content connectors, identity-aware access control, relevance tuning, and low-latency indexing pipelines at organisational scale. Retrieval-Augmented Generation (RAG) architectures have become a dominant deployment pattern, passing retrieved document chunks to large language models to synthesise grounded, cited answers.
+Enterprise search is the retrieval of information from an organisation's own heterogeneous sources, such as documents, email, wikis, databases, chat and code repositories, through a single query interface that respects each user's access rights. It combines keyword indexing, semantic ranking and, increasingly, language-model answer generation. Unlike public web search, it must index private content, mirror source-system permissions and work over corpora with little link structure or click data.

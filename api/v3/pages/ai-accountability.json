@@ -4,18 +4,18 @@
   "slug": "ai-accountability",
   "public": true,
   "classIri": "urn:ngm:class:ai-accountability",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "AI Accountability is the set of mechanisms, obligations, and institutional structures that ensure developers, deployers, and operators of AI systems can be held responsible for the outcomes those systems produce. It encompasses technical auditability, legal liability, organisational governance, and redress pathways for harms caused by algorithmic decisions. Accountability frameworks bind technical transparency measures to enforceable consequences, distinguishing it from voluntary explainability efforts. Effective AI accountability requires clear assignment of responsibility across the AI value chain\u2014from data collection through deployment and monitoring.",
+  "definition": "AI accountability is the set of legal duties, organisational roles and technical records that allow the developers, providers and deployers of an artificial intelligence system to be identified, questioned and made answerable for what the system does. It differs from explainability and transparency, which describe what can be known about a system, in that it attaches consequences, such as sanctions, liability and redress, to the people and institutions responsible for it.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:accountability",
@@ -62,10 +62,6 @@
       {
         "id": "urn:ngm:class:redress-mechanism",
         "label": "Redress Mechanism"
-      },
-      {
-        "id": "urn:ngm:class:ai-model-card",
-        "label": "Model Card"
       },
       {
         "id": "urn:ngm:class:ai-ethics-board",
@@ -166,10 +162,6 @@
       {
         "id": "urn:ngm:class:oecd-ai-principles",
         "label": "OECD AI Principles"
-      },
-      {
-        "id": "urn:ngm:class:nist-ai-risk-management-framework",
-        "label": "NIST AI Risk Management Framework"
       }
     ],
     "contrastsWith": [
@@ -256,10 +248,6 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
-      },
-      {
         "id": "urn:ngm:class:ai-ethics",
         "label": "AI Ethics"
       },
@@ -274,10 +262,6 @@
       {
         "id": "urn:ngm:class:liability",
         "label": "Liability"
-      },
-      {
-        "id": "urn:ngm:class:bias-mitigation-techniques",
-        "label": "Bias Mitigation"
       },
       {
         "id": "urn:ngm:class:ai-ethics-board",
@@ -509,12 +493,18 @@
         "label": "Human Rights"
       },
       {
-        "id": "urn:ngm:class:ai-governance-and-ethics",
-        "label": "AI Governance and Ethics"
+        "id": "urn:ngm:class:ai-governance",
+        "label": "AI Governance"
       },
       {
-        "id": "urn:ngm:class:data",
-        "label": "Data"
+        "id": "urn:ngm:class:ai-governance-and-ethics",
+        "label": "AI Governance and Ethics"
+      }
+    ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -573,8 +563,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -794,13 +784,143 @@
       "label": "Algorithmic Transparency Index"
     },
     {
+      "slug": "liability",
+      "label": "Liability"
+    },
+    {
       "slug": "model-card",
       "label": "Model Card"
+    },
+    {
+      "slug": "post-market-monitoring",
+      "label": "Post-Market Monitoring"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://digitalcommons.law.uw.edu/wlr/vol89/iss1/2/"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1711.00399"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1702.08608"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/3287560.3287598"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://proceedings.mlr.press/v81/buolamwini18a.html"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.science.org/doi/10.1126/science.aax2342"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1810.03993"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1803.09010"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2001.00973"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/eu-ai-act-implementation-timeline"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/enforcement-ai-act"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.europarl.europa.eu/legislative-train/package-digital-omnibus/file-digital-omnibus-on-ai"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://intelligence.dlapiper.com/artificial-intelligence/?t=01-law&c=EU"
+    },
+    {
+      "id": "16",
+      "rel": "standard",
+      "resource": "https://doi.org/10.6028/NIST.AI.100-1"
+    },
+    {
+      "id": "17",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/81230.html"
+    },
+    {
+      "id": "18",
+      "rel": "standard",
+      "resource": "https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0449"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2310.12941"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://crfm.stanford.edu/fmti/December-2025/index.html"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.burges-salmon.com/articles/102oane/uk-ai-specific-legislation-government-responds-to-human-rights-committee-report/"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://www.localgovernmentlawyer.co.uk/information-law/398-information-law-news/101669-human-rights-committee-calls-for-ai-bill-single-ai-regulator-and-tougher-uk-gdpr-rules-on-automated-decisions"
+    },
+    {
+      "id": "23",
+      "rel": "standard",
+      "resource": "https://www.legislation.gov.uk/uksi/2026/425/made"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://ico.org.uk/about-the-ico/our-information/our-strategies-and-plans/artificial-intelligence-and-biometrics-strategy/ai-and-biometrics-strategy-update-march-2026/"
+    }
+  ]
 }

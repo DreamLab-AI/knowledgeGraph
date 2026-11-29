@@ -12,15 +12,14 @@ is-a:
 requires:
   - urn:ngm:class:compliance-systems
   - urn:ngm:class:custody
-  - urn:ngm:class:kyc-aml
+  - urn:ngm:class:aml-kyc-compliance
   - urn:ngm:class:fiduciary-duty
-  - urn:ngm:class:custody
   - urn:ngm:class:analytics-tools
 enables:
   - urn:ngm:class:risk-management
   - urn:ngm:class:institutional-investment
   - urn:ngm:class:treasury-management
-  - urn:ngm:class:portfolio-optimization
+  - urn:ngm:class:portfolio-optimisation
   - urn:ngm:class:asset-allocation
 dependsOn:
   - urn:ngm:class:regulatory-framework
@@ -29,10 +28,10 @@ contrastsWith:
   - urn:ngm:class:self-custody
 bridgesTo:
   - urn:ngm:class:decentralised-autonomous-organisation
-  - urn:ngm:class:non-fungible-token
+  - urn:ngm:class:nft
 uses:
   - urn:ngm:class:blockchain
-  - urn:ngm:class:smart-contracts
+  - urn:ngm:class:smart-contract
   - urn:ngm:class:decentralised-finance
   - urn:ngm:class:tokenization
 relatedTo:

@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Social Impact refers to the full spectrum of effects \u2014 positive and negative, intended and unintended \u2014 that AI systems and digital technologies exert on individuals, communities, and social structures, encompassing changes to employment patterns, educational access, cultural practices, power distributions, social cohesion, and fundamental rights. Assessing social impact requires both quantitative metrics and qualitative analysis across affected stakeholder groups.",
+  "definition": "Social impact, in the context of artificial intelligence and digital technology, is the full range of effects, positive and negative, intended and unintended, that these systems have on individuals, communities and social structures. It covers employment, education, social cohesion, trust, cultural practice, distributions of power and fundamental rights, and is studied through both quantitative indicators and qualitative engagement with the people affected.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:sc-governance-and-safety",
@@ -184,8 +184,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",
@@ -399,10 +399,6 @@
       "label": "Money"
     },
     {
-      "slug": "nostr-protocol",
-      "label": "Nostr protocol"
-    },
-    {
       "slug": "open-ai",
       "label": "OpenAI"
     },
@@ -433,5 +429,87 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://oecd.ai/en/ai-principles"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://www.unesco.org/en/legal-affairs/recommendation-ethics-artificial-intelligence"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.journals.uchicago.edu/doi/abs/10.1086/705716"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/eu-ai-act-implementation-timeline"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/navigating-ai-act"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://digitaleconomy.stanford.edu/app/uploads/2026/08/Canaries_August2026.pdf"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://voxdev.org/sites/default/files/2026-03/From%20Chalkboards%20to%20Chatbots.pdf"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://eric.ed.gov/?id=ED676624"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4802463"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.edelman.com/news-awards/2026-edelman-trust-barometer-society-slides-into-insularity"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.edelman.com/trust/2026/trust-barometer"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://github.com/nostr-protocol/nips/blob/master/01.md"
+    },
+    {
+      "id": "13",
+      "rel": "standard",
+      "resource": "https://github.com/nostr-protocol/nips/blob/master/05.md"
+    },
+    {
+      "id": "14",
+      "rel": "standard",
+      "resource": "https://github.com/nostr-protocol/nips/blob/master/57.md"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://solidproject.org/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://news.stanford.edu/2022/12/14/vr-real-impact-study-finds/"
+    }
+  ]
 }

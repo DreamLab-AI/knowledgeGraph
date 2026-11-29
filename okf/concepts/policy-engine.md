@@ -10,7 +10,7 @@ quality: 0.7
 is-a:
   - urn:ngm:class:sc-governance-and-safety
 requires:
-  - urn:ngm:class:technical-standards
+  - urn:ngm:class:technical-standard
   - urn:ngm:class:authentication
   - urn:ngm:class:identity-management
 enables:

@@ -89,10 +89,6 @@
         "label": "Software Development"
       },
       {
-        "id": "urn:ngm:class:project-management",
-        "label": "Project Management"
-      },
-      {
         "id": "urn:ngm:class:quality-assurance",
         "label": "Quality Assurance"
       }
@@ -313,6 +309,10 @@
       {
         "id": "urn:ngm:class:workflow-automation",
         "label": "Workflow Automation"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -351,8 +351,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -363,10 +363,6 @@
       {
         "id": "urn:ngm:class:portfolio-management",
         "label": "Portfolio Management"
-      },
-      {
-        "id": "urn:ngm:class:software-development-process",
-        "label": "Software Development Process"
       },
       {
         "id": "urn:ngm:class:algorithmic-accountability",
@@ -387,6 +383,10 @@
       {
         "id": "urn:ngm:class:compliance-monitoring",
         "label": "Compliance Monitoring"
+      },
+      {
+        "id": "urn:ngm:class:data-governance",
+        "label": "Data Governance"
       }
     ]
   },

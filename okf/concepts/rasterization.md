@@ -15,7 +15,7 @@ hasPart:
   - urn:ngm:class:primitive-assembly
   - urn:ngm:class:fragment-shading
 requires:
-  - urn:ngm:class:graphics-processing-unit
+  - urn:ngm:class:gpu
   - urn:ngm:class:depth-buffer
 enables:
   - urn:ngm:class:real-time-3d-graphics

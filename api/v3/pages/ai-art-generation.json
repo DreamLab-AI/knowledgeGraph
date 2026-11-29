@@ -4,18 +4,18 @@
   "slug": "ai-art-generation",
   "public": true,
   "classIri": "urn:ngm:class:ai-art-generation",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "AI Art Generation is the production of visual artwork by generative models, most commonly text-to-image diffusion systems that synthesize images from natural-language prompts. Outputs can be steered through prompting, fine-tuning, and lightweight adapters such as LoRA or DreamBooth that teach a model new subjects or styles. It has reshaped creative workflows in illustration, concept art, and design while raising questions about training-data provenance and authorship.",
+  "definition": "AI Art Generation is the production of images and other visual artwork by trained generative models, most commonly text-to-image diffusion and flow-matching systems that turn a natural-language prompt, and optionally reference images or spatial controls, into a finished picture. It differs from earlier computer art in that the visual style is learned statistically from very large image collections rather than programmed by hand, which raises continuing questions about training data, authorship and provenance.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:generative-ai",
@@ -40,8 +40,8 @@
         "label": "Diffusion Model"
       },
       {
-        "id": "urn:ngm:class:gan",
-        "label": "GAN"
+        "id": "urn:ngm:class:generative-adversarial-network",
+        "label": "Generative Adversarial Network"
       },
       {
         "id": "urn:ngm:class:image-synthesis",
@@ -60,10 +60,6 @@
         "label": "VAE"
       },
       {
-        "id": "urn:ngm:class:diffusion-models",
-        "label": "Diffusion Models"
-      },
-      {
         "id": "urn:ngm:class:super-resolution",
         "label": "Super-Resolution"
       }
@@ -76,10 +72,6 @@
       {
         "id": "urn:ngm:class:gpu-compute",
         "label": "GPU Compute"
-      },
-      {
-        "id": "urn:ngm:class:latent-space",
-        "label": "Latent Space"
       },
       {
         "id": "urn:ngm:class:latent-space",
@@ -122,8 +114,8 @@
         "label": "Neural Network"
       },
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
         "id": "urn:ngm:class:u-net",
@@ -177,8 +169,8 @@
     "bridgesTo": [],
     "uses": [
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
         "id": "urn:ngm:class:u-net",
@@ -198,7 +190,7 @@
       },
       {
         "id": "urn:ngm:class:kohya-dreambooth-and-similar",
-        "label": "Kohya, DreamBooth and Similar"
+        "label": "KOHYA Dreambooth and similar"
       },
       {
         "id": "urn:ngm:class:generative-model",
@@ -235,6 +227,14 @@
       {
         "id": "urn:ngm:class:creative-expression",
         "label": "Creative Expression"
+      },
+      {
+        "id": "urn:ngm:class:lora",
+        "label": "LoRa"
+      },
+      {
+        "id": "urn:ngm:class:control-net",
+        "label": "ControlNet"
       }
     ],
     "supports": [
@@ -424,16 +424,16 @@
         "label": "Foundation Model"
       },
       {
-        "id": "urn:ngm:class:generative-adversarial-network",
-        "label": "Generative Adversarial Network"
-      },
-      {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
         "id": "urn:ngm:class:flux-1",
         "label": "Flux.1"
+      },
+      {
+        "id": "urn:ngm:class:proprietary-image-generation",
+        "label": "Proprietary Image Generation"
       }
     ],
     "requires": [
@@ -496,8 +496,8 @@
         "label": "Music Generation"
       },
       {
-        "id": "urn:ngm:class:procedural-content-generation",
-        "label": "Procedural Content Generation"
+        "id": "urn:ngm:class:procedural-generation",
+        "label": "Procedural Generation"
       },
       {
         "id": "urn:ngm:class:text-to-image",
@@ -608,6 +608,10 @@
     ],
     "bridgesTo": [
       {
+        "id": "urn:ngm:class:copyright",
+        "label": "Copyright"
+      },
+      {
         "id": "urn:ngm:class:decentralised-storage",
         "label": "Decentralised Storage"
       },
@@ -634,20 +638,24 @@
       {
         "id": "urn:ngm:class:metaverse",
         "label": "Metaverse"
-      },
-      {
-        "id": "urn:ngm:class:comfy-ui",
-        "label": "ComfyUI"
       }
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:diffusion-model",
-        "label": "Diffusion Model"
+        "id": "urn:ngm:class:fine-tuning",
+        "label": "Fine-Tuning"
       },
       {
         "id": "urn:ngm:class:foundation-model",
         "label": "Foundation Model"
+      },
+      {
+        "id": "urn:ngm:class:self-supervised-learning",
+        "label": "Self-Supervised Learning"
+      },
+      {
+        "id": "urn:ngm:class:diffusion-model",
+        "label": "Diffusion Model"
       },
       {
         "id": "urn:ngm:class:generative-adversarial-network",
@@ -664,14 +672,6 @@
       {
         "id": "urn:ngm:class:multimodal-model",
         "label": "Multimodal Model"
-      },
-      {
-        "id": "urn:ngm:class:prompt-engineering",
-        "label": "Prompt Engineering"
-      },
-      {
-        "id": "urn:ngm:class:style-transfer",
-        "label": "Neural Style Transfer"
       }
     ],
     "supports": [
@@ -726,8 +726,8 @@
         "label": "NIST AI Standards"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -746,12 +746,24 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:ai-ethics",
-        "label": "AI Ethics"
+        "id": "urn:ngm:class:ai-safety",
+        "label": "AI Safety"
       },
       {
-        "id": "urn:ngm:class:computational-creativity",
-        "label": "Computational Creativity"
+        "id": "urn:ngm:class:deepfakes",
+        "label": "Deepfakes"
+      },
+      {
+        "id": "urn:ngm:class:hallucination",
+        "label": "Hallucination"
+      },
+      {
+        "id": "urn:ngm:class:model-collapse",
+        "label": "Model Collapse"
+      },
+      {
+        "id": "urn:ngm:class:ai-ethics",
+        "label": "AI Ethics"
       },
       {
         "id": "urn:ngm:class:copyright",
@@ -764,18 +776,6 @@
       {
         "id": "urn:ngm:class:human-ai-collaboration",
         "label": "Human-AI Collaboration"
-      },
-      {
-        "id": "urn:ngm:class:multimodal-model",
-        "label": "Multimodal Model"
-      },
-      {
-        "id": "urn:ngm:class:prompt-engineering",
-        "label": "Prompt Engineering"
-      },
-      {
-        "id": "urn:ngm:class:synthetic-media",
-        "label": "Synthetic Media"
       }
     ]
   },
@@ -783,10 +783,6 @@
     {
       "slug": "generative-ai",
       "label": "Generative AI"
-    },
-    {
-      "slug": "diffusion-models",
-      "label": "Diffusion Models"
     },
     {
       "slug": "generative-adversarial-networks",
@@ -805,7 +801,7 @@
       "label": "Neural Network"
     },
     {
-      "slug": "transformer",
+      "slug": "transformer-architecture",
       "label": "Transformer"
     },
     {
@@ -965,7 +961,7 @@
       "label": "GAN Virtual Landscape Art"
     },
     {
-      "slug": "gan",
+      "slug": "generative-adversarial-network",
       "label": "GAN"
     },
     {
@@ -987,5 +983,227 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2006.11239"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2112.10752"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1312.6114"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2103.00020"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2207.12598"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1406.2661"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1907.05600"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2010.02502"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2204.06125"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2205.11487"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://stability.ai/news/stable-diffusion-public-release"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2212.09748"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2210.02747"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2403.03206"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2307.01952"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://bfl.ai/blog/flux-2"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2208.12242"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2208.01618"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2106.09685"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2302.05543"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2308.06721"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2303.01469"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2310.04378"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2311.17042"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2205.14135"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1706.08500"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2306.09341"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2209.14988"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://openai.com/index/video-generation-models-as-world-simulators/"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://platform.openai.com/docs/guides/image-generation"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2210.08402"
+    },
+    {
+      "id": "32",
+      "rel": "reference",
+      "resource": "https://stacks.stanford.edu/file/druid:kh752sm9123/ml_training_data_csam_report-2023-12-23.pdf"
+    },
+    {
+      "id": "33",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2305.17493"
+    },
+    {
+      "id": "34",
+      "rel": "standard",
+      "resource": "https://www.legislation.gov.uk/ukpga/1988/48/section/29A"
+    },
+    {
+      "id": "35",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/dir/2019/790/oj"
+    },
+    {
+      "id": "36",
+      "rel": "reference",
+      "resource": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2025/2863"
+    },
+    {
+      "id": "37",
+      "rel": "reference",
+      "resource": "https://www.iclr.co.uk/document/2025038859/2025ewhc3343ch_TNA/html"
+    },
+    {
+      "id": "38",
+      "rel": "reference",
+      "resource": "https://www.burges-salmon.com/articles/102o9ee/getty-images-v-stability-ai-court-of-appeal-hearing/"
+    },
+    {
+      "id": "39",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2024/1689/eng"
+    },
+    {
+      "id": "40",
+      "rel": "standard",
+      "resource": "https://c2pa.org/specifications/specifications/2.2/index.html"
+    },
+    {
+      "id": "41",
+      "rel": "reference",
+      "resource": "https://deepmind.google/models/synthid/"
+    },
+    {
+      "id": "42",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2302.04222"
+    },
+    {
+      "id": "43",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2310.13828"
+    },
+    {
+      "id": "44",
+      "rel": "reference",
+      "resource": "https://huggingface.co/docs/diffusers"
+    }
+  ]
 }

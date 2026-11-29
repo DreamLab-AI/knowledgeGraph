@@ -4,7 +4,7 @@
   "slug": "transformative-ai",
   "public": true,
   "classIri": "urn:ngm:class:transformative-ai",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
@@ -28,7 +28,7 @@
   ],
   "entityType": "Class",
   "qualityScore": 0.72,
-  "maturity": "experimental",
+  "maturity": "emerging",
   "relationships": {
     "hasPart": [],
     "requires": [],
@@ -154,8 +154,8 @@
         "label": "AI Governance Framework"
       },
       {
-        "id": "urn:ngm:class:ai-transparency-framework",
-        "label": "Ai Transparency Framework"
+        "id": "urn:ngm:class:transparency",
+        "label": "Transparency"
       },
       {
         "id": "urn:ngm:class:ai-governance",
@@ -180,6 +180,10 @@
     {
       "slug": "artificial-general-intelligence",
       "label": "Artificial General Intelligence"
+    },
+    {
+      "slug": "expert-elicitation",
+      "label": "Expert Elicitation"
     }
   ],
   "reviewBinding": {

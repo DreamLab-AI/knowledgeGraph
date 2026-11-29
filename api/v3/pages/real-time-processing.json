@@ -52,6 +52,14 @@
       {
         "id": "urn:ngm:class:message-queue",
         "label": "Message Queue"
+      },
+      {
+        "id": "urn:ngm:class:data-pipeline",
+        "label": "Data Pipeline"
+      },
+      {
+        "id": "urn:ngm:class:throughput",
+        "label": "Throughput"
       }
     ],
     "enables": [
@@ -68,8 +76,20 @@
         "label": "Real-Time Analytics"
       },
       {
-        "id": "urn:ngm:class:intrusion-detection-system",
-        "label": "Intrusion Detection System"
+        "id": "urn:ngm:class:intrusion-detection",
+        "label": "Intrusion Detection"
+      },
+      {
+        "id": "urn:ngm:class:fraud-detection",
+        "label": "Fraud Detection"
+      },
+      {
+        "id": "urn:ngm:class:observability",
+        "label": "Observability"
+      },
+      {
+        "id": "urn:ngm:class:monitoring",
+        "label": "Monitoring"
       }
     ],
     "dependsOn": [
@@ -80,6 +100,14 @@
       {
         "id": "urn:ngm:class:event-driven-architecture",
         "label": "Event Driven Architecture"
+      },
+      {
+        "id": "urn:ngm:class:stream-processing",
+        "label": "Stream Processing"
+      },
+      {
+        "id": "urn:ngm:class:low-latency",
+        "label": "Low Latency"
       }
     ],
     "implements": [],
@@ -115,6 +143,10 @@
       {
         "id": "urn:ngm:class:publish-subscribe-pattern",
         "label": "Publish-Subscribe Pattern"
+      },
+      {
+        "id": "urn:ngm:class:stream-processing",
+        "label": "Stream Processing"
       }
     ],
     "supports": [
@@ -129,6 +161,14 @@
       {
         "id": "urn:ngm:class:high-frequency-trading",
         "label": "High-Frequency Trading"
+      },
+      {
+        "id": "urn:ngm:class:data-management",
+        "label": "Data Management"
+      },
+      {
+        "id": "urn:ngm:class:infrastructure",
+        "label": "Infrastructure"
       }
     ],
     "standardizedBy": [],
@@ -150,6 +190,18 @@
       {
         "id": "urn:ngm:class:fault-tolerance",
         "label": "Fault Tolerance"
+      },
+      {
+        "id": "urn:ngm:class:stream-processing",
+        "label": "Stream Processing"
+      },
+      {
+        "id": "urn:ngm:class:batch-processing",
+        "label": "Batch Processing"
+      },
+      {
+        "id": "urn:ngm:class:edge-computing",
+        "label": "Edge Computing"
       }
     ]
   },
@@ -353,6 +405,10 @@
       {
         "id": "urn:ngm:class:sql",
         "label": "SQL"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -407,8 +463,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -495,6 +551,10 @@
     }
   ],
   "backlinks": [
+    {
+      "slug": "adaptive-learning",
+      "label": "Adaptive Learning"
+    },
     {
       "slug": "assistive-technology-integration",
       "label": "Assistive Technology Integration"

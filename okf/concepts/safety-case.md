@@ -21,7 +21,6 @@ enables:
   - urn:ngm:class:regulatory-approval
 supports:
   - urn:ngm:class:autonomous-system
-  - urn:ngm:class:autonomous-system
 standardizedBy:
   - urn:ngm:class:iso-26262
   - urn:ngm:class:iso-13482

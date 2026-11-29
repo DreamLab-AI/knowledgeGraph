@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Call Centres (contact centres \u2014 the operationally preferred modern term reflecting multichannel reality) are coordinated operational environments in which human agents and increasingly autonomous AI Agents handle inbound and outbound customer communications across voice, chat, email, social m...",
+  "definition": "A call centre, now more often called a contact centre, is an organisational unit in which human agents, and increasingly software agents, handle high volumes of inbound and outbound customer communication by telephone, chat, email, messaging and social channels. It combines telephony and routing infrastructure, customer records, scheduling and quality systems, and in the 2020s speech recognition and large language models, to resolve enquiries at scale under service-level and regulatory constraints.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-application",
@@ -122,12 +122,8 @@
         "label": "Natural Language Processing"
       },
       {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
-      },
-      {
-        "id": "urn:ngm:class:identity-verification",
-        "label": "Customer Identity Verification"
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       },
       {
         "id": "urn:ngm:class:telephony-infrastructure",
@@ -162,10 +158,6 @@
       {
         "id": "urn:ngm:class:24-7-customer-service",
         "label": "24/7 Customer Service"
-      },
-      {
-        "id": "urn:ngm:class:customer-support",
-        "label": "Multilingual Customer Support"
       }
     ],
     "dependsOn": [
@@ -174,8 +166,8 @@
         "label": "Natural Language Processing"
       },
       {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       },
       {
         "id": "urn:ngm:class:large-language-model",
@@ -204,7 +196,7 @@
     ],
     "implements": [
       {
-        "id": "urn:ngm:class:ai-agents",
+        "id": "urn:ngm:class:ai-agent",
         "label": "AI Agents"
       },
       {
@@ -236,8 +228,8 @@
         "label": "Sentiment Analysis"
       },
       {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       }
     ],
     "contrastsWith": [
@@ -265,7 +257,7 @@
     "bridgesTo": [],
     "uses": [
       {
-        "id": "urn:ngm:class:ai-agents",
+        "id": "urn:ngm:class:ai-agent",
         "label": "AI Agents"
       },
       {
@@ -297,8 +289,8 @@
         "label": "Workforce Management"
       },
       {
-        "id": "urn:ngm:class:chatbots",
-        "label": "Chatbots"
+        "id": "urn:ngm:class:chatbot",
+        "label": "Chatbot"
       },
       {
         "id": "urn:ngm:class:conversational-ai",
@@ -372,7 +364,7 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:ai-agents",
+        "id": "urn:ngm:class:ai-agent",
         "label": "AI Agents"
       },
       {
@@ -386,10 +378,6 @@
       {
         "id": "urn:ngm:class:crm",
         "label": "CRM"
-      },
-      {
-        "id": "urn:ngm:class:customer-service-automation",
-        "label": "Customer Service Automation"
       },
       {
         "id": "urn:ngm:class:omnichannel",
@@ -408,12 +396,8 @@
         "label": "Workforce Management"
       },
       {
-        "id": "urn:ngm:class:chatbots",
-        "label": "Chatbots"
-      },
-      {
-        "id": "urn:ngm:class:conversational-ai",
-        "label": "Conversational AI"
+        "id": "urn:ngm:class:chatbot",
+        "label": "Chatbot"
       },
       {
         "id": "urn:ngm:class:digital-transformation",
@@ -438,10 +422,6 @@
       {
         "id": "urn:ngm:class:sentiment-analysis",
         "label": "Sentiment Analysis"
-      },
-      {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
       },
       {
         "id": "urn:ngm:class:text-to-speech",
@@ -638,16 +618,16 @@
         "label": "Task-Oriented Dialogue"
       },
       {
+        "id": "urn:ngm:class:alignment-techniques",
+        "label": "Alignment Techniques"
+      },
+      {
         "id": "urn:ngm:class:context-management",
         "label": "Context Management"
       },
       {
         "id": "urn:ngm:class:knowledge-base",
         "label": "Knowledge Base"
-      },
-      {
-        "id": "urn:ngm:class:language-modeling",
-        "label": "Language Modeling"
       }
     ],
     "enables": [
@@ -816,8 +796,8 @@
         "label": "Enterprise Resource Planning"
       },
       {
-        "id": "urn:ngm:class:computer-use",
-        "label": "Computer Use"
+        "id": "urn:ngm:class:agentic-internet",
+        "label": "Agentic Internet"
       }
     ],
     "uses": [
@@ -838,6 +818,10 @@
         "label": "Agentic RAG"
       },
       {
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
+      },
+      {
         "id": "urn:ngm:class:information-retrieval",
         "label": "Information Retrieval"
       },
@@ -848,10 +832,6 @@
       {
         "id": "urn:ngm:class:large-language-model",
         "label": "Large Language Model"
-      },
-      {
-        "id": "urn:ngm:class:named-entity-recognition",
-        "label": "Named Entity Recognition"
       }
     ],
     "supports": [
@@ -860,7 +840,7 @@
         "label": "Active Learning"
       },
       {
-        "id": "urn:ngm:class:customer-relationship-management",
+        "id": "urn:ngm:class:crm",
         "label": "Customer Relationship Management"
       },
       {
@@ -914,8 +894,8 @@
         "label": "EU AI Act"
       },
       {
-        "id": "urn:ngm:class:iso-42001",
-        "label": "ISO 42001"
+        "id": "urn:ngm:class:iso-iec-42001",
+        "label": "ISO IEC 42001"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -958,10 +938,6 @@
         "label": "Machine Learning"
       },
       {
-        "id": "urn:ngm:class:ai-agent",
-        "label": "AI Agent"
-      },
-      {
         "id": "urn:ngm:class:customer-support-automation",
         "label": "Customer Support Automation"
       },
@@ -976,6 +952,10 @@
       {
         "id": "urn:ngm:class:multimodal-ai-architecture-ai",
         "label": "Multimodal AI"
+      },
+      {
+        "id": "urn:ngm:class:natural-language-generation",
+        "label": "Natural Language Generation"
       }
     ]
   },
@@ -995,10 +975,6 @@
     {
       "slug": "agent-wellbeing",
       "label": "Agent Wellbeing"
-    },
-    {
-      "slug": "ai-agents",
-      "label": "AI Agents"
     },
     {
       "slug": "amazon-bedrock",
@@ -1217,7 +1193,7 @@
       "label": "Artificial Intelligence"
     },
     {
-      "slug": "chatbots",
+      "slug": "chatbot",
       "label": "Chatbots"
     },
     {
@@ -1277,10 +1253,6 @@
       "label": "ServiceLayer"
     },
     {
-      "slug": "speech-recognition",
-      "label": "Speech Recognition"
-    },
-    {
       "slug": "text-to-speech",
       "label": "Text-to-Speech"
     },
@@ -1311,21 +1283,83 @@
       "label": "Proprietary Large Language Models"
     },
     {
-      "slug": "retrieval-augmented-generation-rag",
-      "label": "Retrieval Augmented Generation - RAG"
+      "slug": "retrieval-augmented-generation",
+      "label": "retrieval-augmented generation"
     },
     {
       "slug": "speech-and-voice",
       "label": "Speech and Voice"
     },
     {
-      "slug": "stable-coins",
-      "label": "Stable Coins"
+      "slug": "stablecoin",
+      "label": "Stablecoin"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.nber.org/papers/w31161"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://academic.oup.com/qje/article/140/2/889/7990658"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.ibisworld.com/united-kingdom/industry/call-centres/200313/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.ibisworld.com/united-kingdom/employment/call-centres/200313/"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://epignosisinsights.com/reports/generative-ai-customer-service-promise-vs-performance"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://bratby.law/uk-ai-regulation-what-the-law-says/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://bratby.law/fca-ai-approach-ai-lab/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.fca.org.uk/publications/good-poor-practice/ai-financial-services/printable/print"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.fca.org.uk/publications/corporate-documents/joint-fca-and-ico-statement-regulatory-expectations-regarding-firms"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://bratby.law/ai-telecoms-regulation-ofcom/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/navigating-ai-act"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.paytia.com/solutions/pci-dss-v4"
+    }
+  ]
 }

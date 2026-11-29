@@ -1,966 +1,105 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr"><head><title>Explainability</title><meta charset="utf-8"/><link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com"/><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted Grotesk:wght@400;700&amp;family=Source Sans Pro:ital,wght@0,400;0,600;1,400;1,600&amp;family=IBM Plex Mono:wght@400;600&amp;display=swap"/><link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin="anonymous"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><meta name="og:site_name" content="Narrative Goldmine"/><meta property="og:title" content="Explainability"/><meta property="og:type" content="website"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="Explainability"/><meta name="twitter:description" content="The extent to which an AI system’s decision-making processes, outputs, and behaviors can be understood and articulated in human-comprehensible terms, enabling stakeholders to grasp how and why specific outcomes were produced."/><meta property="og:description" content="The extent to which an AI system’s decision-making processes, outputs, and behaviors can be understood and articulated in human-comprehensible terms, enabling stakeholders to grasp how and why specific outcomes were produced."/><meta property="og:image:alt" content="The extent to which an AI system’s decision-making processes, outputs, and behaviors can be understood and articulated in human-comprehensible terms, enabling stakeholders to grasp how and why specific outcomes were produced."/><meta property="og:image" content="https://narrativegoldmine.com/notes/static/og-image.png"/><meta property="og:image:url" content="https://narrativegoldmine.com/notes/static/og-image.png"/><meta name="twitter:image" content="https://narrativegoldmine.com/notes/static/og-image.png"/><meta property="og:image:type" content="image/.png"/><meta property="twitter:domain" content="narrativegoldmine.com/notes"/><meta property="og:url" content="https://narrativegoldmine.com/notes/pages/Explainability"/><meta property="twitter:url" content="https://narrativegoldmine.com/notes/pages/Explainability"/><link rel="icon" href="../static/icon.png"/><meta name="description" content="The extent to which an AI system’s decision-making processes, outputs, and behaviors can be understood and articulated in human-comprehensible terms, enabling stakeholders to grasp how and why specific outcomes were produced."/><meta name="generator" content="Quartz"/><link href="../index.css" rel="stylesheet" type="text/css" spa-preserve/><link href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" rel="stylesheet" type="text/css" spa-preserve/><script src="../prescript.js" type="application/javascript" spa-preserve></script><script type="application/javascript" spa-preserve>const fetchData = fetch("../static/contentIndex.json").then(data => data.json())</script><link rel="alternate" type="application/rss+xml" title="RSS Feed" href="https://narrativegoldmine.com/notes/index.xml"/></head><body data-slug="pages/Explainability"><div id="quartz-root" class="page"><div id="quartz-body"><div class="left sidebar"><h2 class="page-title"><a href="..">Narrative Goldmine</a></h2><div class="spacer mobile-only"></div><div class="flex-component" style="flex-direction: row; flex-wrap: nowrap; gap: 1rem;"><div style="flex-grow: 1; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><div class="search"><button class="search-button"><svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 19.9 19.7"><title>Search</title><g class="search-path" fill="none"><path stroke-linecap="square" d="M18.5 18.3l-5.4-5.4"></path><circle cx="8" cy="8" r="7"></circle></g></svg><p>Search</p></button><div class="search-container"><div class="search-space"><input autocomplete="off" class="search-bar" name="search" type="text" aria-label="Search for something" placeholder="Search for something"/><div class="search-layout" data-preview="true"></div></div></div></div></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="darkmode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="dayIcon" x="0px" y="0px" viewBox="0 0 35 35" style="enable-background:new 0 0 35 35" xml:space="preserve" aria-label="Dark mode"><title>Dark mode</title><path d="M6,17.5C6,16.672,5.328,16,4.5,16h-3C0.672,16,0,16.672,0,17.5    S0.672,19,1.5,19h3C5.328,19,6,18.328,6,17.5z M7.5,26c-0.414,0-0.789,0.168-1.061,0.439l-2,2C4.168,28.711,4,29.086,4,29.5    C4,30.328,4.671,31,5.5,31c0.414,0,0.789-0.168,1.06-0.44l2-2C8.832,28.289,9,27.914,9,27.5C9,26.672,8.329,26,7.5,26z M17.5,6    C18.329,6,19,5.328,19,4.5v-3C19,0.672,18.329,0,17.5,0S16,0.672,16,1.5v3C16,5.328,16.671,6,17.5,6z M27.5,9    c0.414,0,0.789-0.168,1.06-0.439l2-2C30.832,6.289,31,5.914,31,5.5C31,4.672,30.329,4,29.5,4c-0.414,0-0.789,0.168-1.061,0.44    l-2,2C26.168,6.711,26,7.086,26,7.5C26,8.328,26.671,9,27.5,9z M6.439,8.561C6.711,8.832,7.086,9,7.5,9C8.328,9,9,8.328,9,7.5    c0-0.414-0.168-0.789-0.439-1.061l-2-2C6.289,4.168,5.914,4,5.5,4C4.672,4,4,4.672,4,5.5c0,0.414,0.168,0.789,0.439,1.06    L6.439,8.561z M33.5,16h-3c-0.828,0-1.5,0.672-1.5,1.5s0.672,1.5,1.5,1.5h3c0.828,0,1.5-0.672,1.5-1.5S34.328,16,33.5,16z     M28.561,26.439C28.289,26.168,27.914,26,27.5,26c-0.828,0-1.5,0.672-1.5,1.5c0,0.414,0.168,0.789,0.439,1.06l2,2    C28.711,30.832,29.086,31,29.5,31c0.828,0,1.5-0.672,1.5-1.5c0-0.414-0.168-0.789-0.439-1.061L28.561,26.439z M17.5,29    c-0.829,0-1.5,0.672-1.5,1.5v3c0,0.828,0.671,1.5,1.5,1.5s1.5-0.672,1.5-1.5v-3C19,29.672,18.329,29,17.5,29z M17.5,7    C11.71,7,7,11.71,7,17.5S11.71,28,17.5,28S28,23.29,28,17.5S23.29,7,17.5,7z M17.5,25c-4.136,0-7.5-3.364-7.5-7.5    c0-4.136,3.364-7.5,7.5-7.5c4.136,0,7.5,3.364,7.5,7.5C25,21.636,21.636,25,17.5,25z"></path></svg><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="nightIcon" x="0px" y="0px" viewBox="0 0 100 100" style="enable-background:new 0 0 100 100" xml:space="preserve" aria-label="Light mode"><title>Light mode</title><path d="M96.76,66.458c-0.853-0.852-2.15-1.064-3.23-0.534c-6.063,2.991-12.858,4.571-19.655,4.571  C62.022,70.495,50.88,65.88,42.5,57.5C29.043,44.043,25.658,23.536,34.076,6.47c0.532-1.08,0.318-2.379-0.534-3.23  c-0.851-0.852-2.15-1.064-3.23-0.534c-4.918,2.427-9.375,5.619-13.246,9.491c-9.447,9.447-14.65,22.008-14.65,35.369  c0,13.36,5.203,25.921,14.65,35.368s22.008,14.65,35.368,14.65c13.361,0,25.921-5.203,35.369-14.65  c3.872-3.871,7.064-8.328,9.491-13.246C97.826,68.608,97.611,67.309,96.76,66.458z"></path></svg></button></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="readermode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="readerIcon" fill="currentColor" stroke="currentColor" stroke-width="0.2" stroke-linecap="round" stroke-linejoin="round" width="64px" height="64px" viewBox="0 0 24 24" aria-label="Reader mode"><title>Reader mode</title><g transform="translate(-1.8, -1.8) scale(1.15, 1.2)"><path d="M8.9891247,2.5 C10.1384702,2.5 11.2209868,2.96705384 12.0049645,3.76669482 C12.7883914,2.96705384 13.8709081,2.5 15.0202536,2.5 L18.7549359,2.5 C19.1691495,2.5 19.5049359,2.83578644 19.5049359,3.25 L19.5046891,4.004 L21.2546891,4.00457396 C21.6343849,4.00457396 21.9481801,4.28672784 21.9978425,4.6528034 L22.0046891,4.75457396 L22.0046891,20.25 C22.0046891,20.6296958 21.7225353,20.943491 21.3564597,20.9931534 L21.2546891,21 L2.75468914,21 C2.37499337,21 2.06119817,20.7178461 2.01153575,20.3517706 L2.00468914,20.25 L2.00468914,4.75457396 C2.00468914,4.37487819 2.28684302,4.061083 2.65291858,4.01142057 L2.75468914,4.00457396 L4.50368914,4.004 L4.50444233,3.25 C4.50444233,2.87030423 4.78659621,2.55650904 5.15267177,2.50684662 L5.25444233,2.5 L8.9891247,2.5 Z M4.50368914,5.504 L3.50468914,5.504 L3.50468914,19.5 L10.9478955,19.4998273 C10.4513189,18.9207296 9.73864328,18.5588115 8.96709342,18.5065584 L8.77307039,18.5 L5.25444233,18.5 C4.87474657,18.5 4.56095137,18.2178461 4.51128895,17.8517706 L4.50444233,17.75 L4.50368914,5.504 Z M19.5049359,17.75 C19.5049359,18.1642136 19.1691495,18.5 18.7549359,18.5 L15.2363079,18.5 C14.3910149,18.5 13.5994408,18.8724714 13.0614828,19.4998273 L20.5046891,19.5 L20.5046891,5.504 L19.5046891,5.504 L19.5049359,17.75 Z M18.0059359,3.999 L15.0202536,4 L14.8259077,4.00692283 C13.9889509,4.06666544 13.2254227,4.50975805 12.7549359,5.212 L12.7549359,17.777 L12.7782651,17.7601316 C13.4923805,17.2719483 14.3447024,17 15.2363079,17 L18.0059359,16.999 L18.0056891,4.798 L18.0033792,4.75457396 L18.0056891,4.71 L18.0059359,3.999 Z M8.9891247,4 L6.00368914,3.999 L6.00599909,4.75457396 L6.00599909,4.75457396 L6.00368914,4.783 L6.00368914,16.999 L8.77307039,17 C9.57551536,17 10.3461406,17.2202781 11.0128313,17.6202194 L11.2536891,17.776 L11.2536891,5.211 C10.8200889,4.56369974 10.1361548,4.13636104 9.37521067,4.02745763 L9.18347055,4.00692283 L8.9891247,4 Z"></path></g></svg></button></div></div><div class="explorer" data-behavior="link" data-collapsed="collapsed" data-savestate="true" data-data-fns="{&quot;order&quot;:[&quot;filter&quot;,&quot;map&quot;,&quot;sort&quot;],&quot;sortFn&quot;:&quot;(a,b)=>!a.isFolder&amp;&amp;!b.isFolder||a.isFolder&amp;&amp;b.isFolder?a.displayName.localeCompare(b.displayName,void 0,{numeric:!0,sensitivity:\&quot;base\&quot;}):!a.isFolder&amp;&amp;b.isFolder?1:-1&quot;,&quot;filterFn&quot;:&quot;node=>node.slugSegment!==\&quot;tags\&quot;&quot;,&quot;mapFn&quot;:&quot;node=>node&quot;}"><button type="button" class="explorer-toggle mobile-explorer hide-until-loaded" data-mobile="true" aria-controls="explorer-3405"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide-menu"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg></button><button type="button" class="title-button explorer-toggle desktop-explorer" data-mobile="false" aria-expanded="true"><h2>Explorer</h2><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><div id="explorer-3405" class="explorer-content" aria-expanded="false" role="group"><ul class="explorer-ul overflow" id="list-0"><li class="overflow-end"></li></ul></div><template id="template-file"><li><a href="#"></a></li></template><template id="template-folder"><li><div class="folder-container"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="folder-icon"><polyline points="6 9 12 15 18 9"></polyline></svg><div><button class="folder-button"><span class="folder-title"></span></button></div></div><div class="folder-outer"><ul class="content"></ul></div></li></template></div></div><div class="center"><div class="page-header"><div class="popover-hint"><nav class="breadcrumb-container" aria-label="breadcrumbs"><div class="breadcrumb-element"><a href="../">Home</a><p> ❯ </p></div><div class="breadcrumb-element"><a href="../pages/">pages</a><p> ❯ </p></div><div class="breadcrumb-element"><a href>Explainability</a></div></nav><h1 class="article-title">Explainability</h1><p show-comma="true" class="content-meta"><time datetime="2026-11-26T20:34:00.866Z">26 Nov 2026</time><span>10 min read</span></p><div class="properties"><h3 class="properties-title">Properties</h3><table class="properties-table"><tbody><tr><th scope="row">Type</th><td><ul class="properties-values"><li><span>Class</span></li></ul></td></tr><tr><th scope="row">Resource</th><td><ul class="properties-values"><li><span>urn:ngm:class:explainability</span></li></ul></td></tr><tr><th scope="row">Domain</th><td><ul class="properties-values"><li><span>artificial-intelligence</span></li></ul></td></tr><tr><th scope="row">Status</th><td><ul class="properties-values"><li><span>stable</span></li></ul></td></tr><tr><th scope="row">Maturity</th><td><ul class="properties-values"><li><span>draft</span></li></ul></td></tr><tr><th scope="row">Quality</th><td><ul class="properties-values"><li><span>0.65</span></li></ul></td></tr><tr><th scope="row">Is a</th><td><ul class="properties-values"><li><a href="../AI-Governance-and-Ethics" class="internal">AI Governance and Ethics</a></li></ul></td></tr><tr><th scope="row">Part of</th><td><ul class="properties-values"><li><a href="../pages/AI-Trustworthiness" class="internal">AI Trustworthiness</a></li><li><a href="../pages/Responsible-AI" class="internal">Responsible AI</a></li></ul></td></tr><tr><th scope="row">Has part</th><td><ul class="properties-values"><li><a href="../pages/Local-Explanation" class="internal">Local Explanation</a></li><li><a href="../pages/Global-Explanation" class="internal">Global Explanation</a></li><li><a href="../pages/Counterfactual-Explanation" class="internal">Counterfactual Explanation</a></li></ul></td></tr><tr><th scope="row">Requires</th><td><ul class="properties-values"><li><a href="../pages/Model-Transparency" class="internal">Model Transparency</a></li><li><a href="../pages/Feature-Attribution" class="internal">Feature Attribution</a></li></ul></td></tr><tr><th scope="row">Enables</th><td><ul class="properties-values"><li><a href="../pages/Accountability-(AI-0068)" class="internal">Accountability (AI-0068)</a></li><li><a href="../pages/Algorithmic-Auditing" class="internal">AI Auditing</a></li><li><a href="../pages/Human-Oversight" class="internal">Human Oversight</a></li><li><a href="../Contestability-(AI-0043)" class="internal">Contestability (AI-0043)</a></li></ul></td></tr><tr><th scope="row">Generated</th><td><ul class="properties-values"><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">by:</span> <span>did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a</span></span><span class="properties-entry"> · <span class="properties-entry-key">via:</span> <span>agent:ontology-mesh/1</span></span><span class="properties-entry"> · <span class="properties-entry-key">process:</span> <span>process:vault-migrate/1.0</span></span><span class="properties-entry"> · <span class="properties-entry-key">at:</span> <span>2026-09-22T12:41:39.024503178Z</span></span></li></ul></td></tr><tr><th scope="row">Bridges to</th><td><ul class="properties-values"><li><a href="../pages/Human-Computer-Interaction" class="internal">Human Computer Interaction</a></li><li><a href="../pages/Cognitive-Science" class="internal">Cognitive Science</a></li></ul></td></tr><tr><th scope="row">Contrasts with</th><td><ul class="properties-values"><li><a href="../pages/Black-Box-Model" class="internal">Black-Box Model</a></li></ul></td></tr><tr><th scope="row">Depends on</th><td><ul class="properties-values"><li><a href="../pages/Machine-Learning" class="internal">Machine Learning</a></li><li><a href="../pages/Model-Interpretability" class="internal">Model Interpretability</a></li></ul></td></tr><tr><th scope="row">Implements</th><td><ul class="properties-values"><li><a href="../pages/SHAP" class="internal">SHAP (Shapley Additive Explanations)</a></li><li><a href="../pages/LIME" class="internal">LIME (Local Interpretable Model-Agnostic Explanations)</a></li></ul></td></tr><tr><th scope="row">Legacy term id</th><td><ul class="properties-values"><li><span>AI-0063</span></li></ul></td></tr><tr><th scope="row">Links</th><td><ul class="properties-values"><li><a href="../accountability-ai-0068" class="internal">Accountability (AI-0068)</a></li><li><a href="../contestability-ai-0043" class="internal">Contestability (AI-0043)</a></li><li><a href="../metaverse" class="internal">MetaverseDomain</a></li></ul></td></tr><tr><th scope="row">Related to</th><td><ul class="properties-values"><li><a href="../pages/Transparency" class="internal">Transparency</a></li><li><a href="../pages/Fairness" class="internal">Fairness</a></li><li><a href="../pages/GDPR" class="internal">GDPR</a></li><li><a href="../pages/Causal-Inference" class="internal">Causal Inference</a></li></ul></td></tr><tr><th scope="row">Standardized by</th><td><ul class="properties-values"><li><a href="../pages/EU-AI-Act" class="internal">EU AI Act</a></li><li><a href="../pages/NIST-AI-Risk-Management-Framework" class="internal">NIST AI Risk Management Framework</a></li><li><a href="../pages/ISO-IEC-23894" class="internal">ISO-IEC 23894</a></li></ul></td></tr><tr><th scope="row">Supports</th><td><ul class="properties-values"><li><a href="../pages/Fairness-Assessment" class="internal">Fairness Assessment</a></li><li><a href="../pages/Bias-Detection-Methods" class="internal">Bias Detection</a></li><li><a href="../pages/Regulatory-Compliance" class="internal">Regulatory Compliance</a></li></ul></td></tr><tr><th scope="row">Uses</th><td><ul class="properties-values"><li><a href="../pages/Attention-Mechanism" class="internal">Attention Mechanism</a></li><li><a href="../pages/Decision-Tree" class="internal">Decision Tree</a></li></ul></td></tr></tbody></table></div></div></div><article class="popover-hint"><p>The extent to which an AI system’s decision-making processes, outputs, and behaviors can be understood and articulated in human-comprehensible terms, enabling stakeholders to grasp how and why specific outcomes were produced.</p>
-<h3 id="semantic-classification">Semantic Classification<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#semantic-classification" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
-<h3 id="content">Content<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#content" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
-<ul>
-<li>
-<p>The extent to which an AI system’s decision-making processes, outputs, and behaviors can be understood and articulated in human-comprehensible terms, enabling stakeholders to grasp how and why specific outcomes were produced.</p>
-<h4 id="key-characteristics">Key Characteristics<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#key-characteristics" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h4>
-<h3 id="types-of-explanations">Types of Explanations<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#types-of-explanations" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<html lang="en" dir="ltr"><head><title>Explainability</title><meta charset="utf-8"/><link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com"/><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted Grotesk:wght@400;700&amp;family=Source Sans Pro:ital,wght@0,400;0,600;1,400;1,600&amp;family=IBM Plex Mono:wght@400;600&amp;display=swap"/><link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin="anonymous"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><meta name="og:site_name" content="Narrative Goldmine"/><meta property="og:title" content="Explainability"/><meta property="og:type" content="website"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="Explainability"/><meta name="twitter:description" content="Explainability is the property of an automated decision system whereby the reasons for a particular output, or for its behaviour in general, can be expressed in terms a human audience can understand and act on."/><meta property="og:description" content="Explainability is the property of an automated decision system whereby the reasons for a particular output, or for its behaviour in general, can be expressed in terms a human audience can understand and act on."/><meta property="og:image:alt" content="Explainability is the property of an automated decision system whereby the reasons for a particular output, or for its behaviour in general, can be expressed in terms a human audience can understand and act on."/><meta property="og:image" content="https://narrativegoldmine.com/notes/static/og-image.png"/><meta property="og:image:url" content="https://narrativegoldmine.com/notes/static/og-image.png"/><meta name="twitter:image" content="https://narrativegoldmine.com/notes/static/og-image.png"/><meta property="og:image:type" content="image/.png"/><meta property="twitter:domain" content="narrativegoldmine.com/notes"/><meta property="og:url" content="https://narrativegoldmine.com/notes/pages/Explainability"/><meta property="twitter:url" content="https://narrativegoldmine.com/notes/pages/Explainability"/><link rel="icon" href="../static/icon.png"/><meta name="description" content="Explainability is the property of an automated decision system whereby the reasons for a particular output, or for its behaviour in general, can be expressed in terms a human audience can understand and act on."/><meta name="generator" content="Quartz"/><link href="../index.css" rel="stylesheet" type="text/css" spa-preserve/><link href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" rel="stylesheet" type="text/css" spa-preserve/><script src="../prescript.js" type="application/javascript" spa-preserve></script><script type="application/javascript" spa-preserve>const fetchData = fetch("../static/contentIndex.json").then(data => data.json())</script><link rel="alternate" type="application/rss+xml" title="RSS Feed" href="https://narrativegoldmine.com/notes/index.xml"/></head><body data-slug="pages/Explainability"><div id="quartz-root" class="page"><div id="quartz-body"><div class="left sidebar"><h2 class="page-title"><a href="..">Narrative Goldmine</a></h2><div class="spacer mobile-only"></div><div class="flex-component" style="flex-direction: row; flex-wrap: nowrap; gap: 1rem;"><div style="flex-grow: 1; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><div class="search"><button class="search-button"><svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 19.9 19.7"><title>Search</title><g class="search-path" fill="none"><path stroke-linecap="square" d="M18.5 18.3l-5.4-5.4"></path><circle cx="8" cy="8" r="7"></circle></g></svg><p>Search</p></button><div class="search-container"><div class="search-space"><input autocomplete="off" class="search-bar" name="search" type="text" aria-label="Search for something" placeholder="Search for something"/><div class="search-layout" data-preview="true"></div></div></div></div></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="darkmode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="dayIcon" x="0px" y="0px" viewBox="0 0 35 35" style="enable-background:new 0 0 35 35" xml:space="preserve" aria-label="Dark mode"><title>Dark mode</title><path d="M6,17.5C6,16.672,5.328,16,4.5,16h-3C0.672,16,0,16.672,0,17.5    S0.672,19,1.5,19h3C5.328,19,6,18.328,6,17.5z M7.5,26c-0.414,0-0.789,0.168-1.061,0.439l-2,2C4.168,28.711,4,29.086,4,29.5    C4,30.328,4.671,31,5.5,31c0.414,0,0.789-0.168,1.06-0.44l2-2C8.832,28.289,9,27.914,9,27.5C9,26.672,8.329,26,7.5,26z M17.5,6    C18.329,6,19,5.328,19,4.5v-3C19,0.672,18.329,0,17.5,0S16,0.672,16,1.5v3C16,5.328,16.671,6,17.5,6z M27.5,9    c0.414,0,0.789-0.168,1.06-0.439l2-2C30.832,6.289,31,5.914,31,5.5C31,4.672,30.329,4,29.5,4c-0.414,0-0.789,0.168-1.061,0.44    l-2,2C26.168,6.711,26,7.086,26,7.5C26,8.328,26.671,9,27.5,9z M6.439,8.561C6.711,8.832,7.086,9,7.5,9C8.328,9,9,8.328,9,7.5    c0-0.414-0.168-0.789-0.439-1.061l-2-2C6.289,4.168,5.914,4,5.5,4C4.672,4,4,4.672,4,5.5c0,0.414,0.168,0.789,0.439,1.06    L6.439,8.561z M33.5,16h-3c-0.828,0-1.5,0.672-1.5,1.5s0.672,1.5,1.5,1.5h3c0.828,0,1.5-0.672,1.5-1.5S34.328,16,33.5,16z     M28.561,26.439C28.289,26.168,27.914,26,27.5,26c-0.828,0-1.5,0.672-1.5,1.5c0,0.414,0.168,0.789,0.439,1.06l2,2    C28.711,30.832,29.086,31,29.5,31c0.828,0,1.5-0.672,1.5-1.5c0-0.414-0.168-0.789-0.439-1.061L28.561,26.439z M17.5,29    c-0.829,0-1.5,0.672-1.5,1.5v3c0,0.828,0.671,1.5,1.5,1.5s1.5-0.672,1.5-1.5v-3C19,29.672,18.329,29,17.5,29z M17.5,7    C11.71,7,7,11.71,7,17.5S11.71,28,17.5,28S28,23.29,28,17.5S23.29,7,17.5,7z M17.5,25c-4.136,0-7.5-3.364-7.5-7.5    c0-4.136,3.364-7.5,7.5-7.5c4.136,0,7.5,3.364,7.5,7.5C25,21.636,21.636,25,17.5,25z"></path></svg><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="nightIcon" x="0px" y="0px" viewBox="0 0 100 100" style="enable-background:new 0 0 100 100" xml:space="preserve" aria-label="Light mode"><title>Light mode</title><path d="M96.76,66.458c-0.853-0.852-2.15-1.064-3.23-0.534c-6.063,2.991-12.858,4.571-19.655,4.571  C62.022,70.495,50.88,65.88,42.5,57.5C29.043,44.043,25.658,23.536,34.076,6.47c0.532-1.08,0.318-2.379-0.534-3.23  c-0.851-0.852-2.15-1.064-3.23-0.534c-4.918,2.427-9.375,5.619-13.246,9.491c-9.447,9.447-14.65,22.008-14.65,35.369  c0,13.36,5.203,25.921,14.65,35.368s22.008,14.65,35.368,14.65c13.361,0,25.921-5.203,35.369-14.65  c3.872-3.871,7.064-8.328,9.491-13.246C97.826,68.608,97.611,67.309,96.76,66.458z"></path></svg></button></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="readermode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="readerIcon" fill="currentColor" stroke="currentColor" stroke-width="0.2" stroke-linecap="round" stroke-linejoin="round" width="64px" height="64px" viewBox="0 0 24 24" aria-label="Reader mode"><title>Reader mode</title><g transform="translate(-1.8, -1.8) scale(1.15, 1.2)"><path d="M8.9891247,2.5 C10.1384702,2.5 11.2209868,2.96705384 12.0049645,3.76669482 C12.7883914,2.96705384 13.8709081,2.5 15.0202536,2.5 L18.7549359,2.5 C19.1691495,2.5 19.5049359,2.83578644 19.5049359,3.25 L19.5046891,4.004 L21.2546891,4.00457396 C21.6343849,4.00457396 21.9481801,4.28672784 21.9978425,4.6528034 L22.0046891,4.75457396 L22.0046891,20.25 C22.0046891,20.6296958 21.7225353,20.943491 21.3564597,20.9931534 L21.2546891,21 L2.75468914,21 C2.37499337,21 2.06119817,20.7178461 2.01153575,20.3517706 L2.00468914,20.25 L2.00468914,4.75457396 C2.00468914,4.37487819 2.28684302,4.061083 2.65291858,4.01142057 L2.75468914,4.00457396 L4.50368914,4.004 L4.50444233,3.25 C4.50444233,2.87030423 4.78659621,2.55650904 5.15267177,2.50684662 L5.25444233,2.5 L8.9891247,2.5 Z M4.50368914,5.504 L3.50468914,5.504 L3.50468914,19.5 L10.9478955,19.4998273 C10.4513189,18.9207296 9.73864328,18.5588115 8.96709342,18.5065584 L8.77307039,18.5 L5.25444233,18.5 C4.87474657,18.5 4.56095137,18.2178461 4.51128895,17.8517706 L4.50444233,17.75 L4.50368914,5.504 Z M19.5049359,17.75 C19.5049359,18.1642136 19.1691495,18.5 18.7549359,18.5 L15.2363079,18.5 C14.3910149,18.5 13.5994408,18.8724714 13.0614828,19.4998273 L20.5046891,19.5 L20.5046891,5.504 L19.5046891,5.504 L19.5049359,17.75 Z M18.0059359,3.999 L15.0202536,4 L14.8259077,4.00692283 C13.9889509,4.06666544 13.2254227,4.50975805 12.7549359,5.212 L12.7549359,17.777 L12.7782651,17.7601316 C13.4923805,17.2719483 14.3447024,17 15.2363079,17 L18.0059359,16.999 L18.0056891,4.798 L18.0033792,4.75457396 L18.0056891,4.71 L18.0059359,3.999 Z M8.9891247,4 L6.00368914,3.999 L6.00599909,4.75457396 L6.00599909,4.75457396 L6.00368914,4.783 L6.00368914,16.999 L8.77307039,17 C9.57551536,17 10.3461406,17.2202781 11.0128313,17.6202194 L11.2536891,17.776 L11.2536891,5.211 C10.8200889,4.56369974 10.1361548,4.13636104 9.37521067,4.02745763 L9.18347055,4.00692283 L8.9891247,4 Z"></path></g></svg></button></div></div><div class="explorer" data-behavior="link" data-collapsed="collapsed" data-savestate="true" data-data-fns="{&quot;order&quot;:[&quot;filter&quot;,&quot;map&quot;,&quot;sort&quot;],&quot;sortFn&quot;:&quot;(a,b)=>!a.isFolder&amp;&amp;!b.isFolder||a.isFolder&amp;&amp;b.isFolder?a.displayName.localeCompare(b.displayName,void 0,{numeric:!0,sensitivity:\&quot;base\&quot;}):!a.isFolder&amp;&amp;b.isFolder?1:-1&quot;,&quot;filterFn&quot;:&quot;node=>node.slugSegment!==\&quot;tags\&quot;&quot;,&quot;mapFn&quot;:&quot;node=>node&quot;}"><button type="button" class="explorer-toggle mobile-explorer hide-until-loaded" data-mobile="true" aria-controls="explorer-3208"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide-menu"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg></button><button type="button" class="title-button explorer-toggle desktop-explorer" data-mobile="false" aria-expanded="true"><h2>Explorer</h2><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><div id="explorer-3208" class="explorer-content" aria-expanded="false" role="group"><ul class="explorer-ul overflow" id="list-0"><li class="overflow-end"></li></ul></div><template id="template-file"><li><a href="#"></a></li></template><template id="template-folder"><li><div class="folder-container"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="folder-icon"><polyline points="6 9 12 15 18 9"></polyline></svg><div><button class="folder-button"><span class="folder-title"></span></button></div></div><div class="folder-outer"><ul class="content"></ul></div></li></template></div></div><div class="center"><div class="page-header"><div class="popover-hint"><nav class="breadcrumb-container" aria-label="breadcrumbs"><div class="breadcrumb-element"><a href="../">Home</a><p> ❯ </p></div><div class="breadcrumb-element"><a href="../pages/">pages</a><p> ❯ </p></div><div class="breadcrumb-element"><a href>Explainability</a></div></nav><h1 class="article-title">Explainability</h1><p show-comma="true" class="content-meta"><time datetime="2026-11-29T08:31:28.720Z">29 Nov 2026</time><span>11 min read</span></p><div class="properties"><h3 class="properties-title">Properties</h3><table class="properties-table"><tbody><tr><th scope="row">Type</th><td><ul class="properties-values"><li><span>Class</span></li></ul></td></tr><tr><th scope="row">Resource</th><td><ul class="properties-values"><li><span>urn:ngm:class:explainability</span></li></ul></td></tr><tr><th scope="row">Domain</th><td><ul class="properties-values"><li><span>artificial-intelligence</span></li></ul></td></tr><tr><th scope="row">Status</th><td><ul class="properties-values"><li><span>stable</span></li></ul></td></tr><tr><th scope="row">Maturity</th><td><ul class="properties-values"><li><span>draft</span></li></ul></td></tr><tr><th scope="row">Quality</th><td><ul class="properties-values"><li><span>0.65</span></li></ul></td></tr><tr><th scope="row">Is a</th><td><ul class="properties-values"><li><a href="../AI-Governance-and-Ethics" class="internal">AI Governance and Ethics</a></li></ul></td></tr><tr><th scope="row">Part of</th><td><ul class="properties-values"><li><a href="../pages/AI-Trustworthiness" class="internal">AI Trustworthiness</a></li><li><a href="../pages/Responsible-AI" class="internal">Responsible AI</a></li></ul></td></tr><tr><th scope="row">Has part</th><td><ul class="properties-values"><li><a href="../pages/Local-Explanation" class="internal">Local Explanation</a></li><li><a href="../pages/Global-Explanation" class="internal">Global Explanation</a></li><li><a href="../pages/Counterfactual-Explanation" class="internal">Counterfactual Explanation</a></li></ul></td></tr><tr><th scope="row">Requires</th><td><ul class="properties-values"><li><a href="../pages/Model-Transparency" class="internal">Model Transparency</a></li><li><a href="../pages/Feature-Attribution" class="internal">Feature Attribution</a></li></ul></td></tr><tr><th scope="row">Enables</th><td><ul class="properties-values"><li><a href="../pages/Accountability-(AI-0068)" class="internal">Accountability (AI-0068)</a></li><li><a href="../pages/Algorithmic-Auditing" class="internal">AI Auditing</a></li><li><a href="../pages/Human-Oversight" class="internal">Human Oversight</a></li><li><a href="../Contestability-(AI-0043)" class="internal">Contestability (AI-0043)</a></li></ul></td></tr><tr><th scope="row">Sources</th><td><ul class="properties-values"><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">id:</span> <span>1</span></span><span class="properties-entry"> · <span class="properties-entry-key">resource:</span> <span>https://arxiv.org/abs/1606.03490</span></span></li><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">id:</span> <span>2</span></span><span class="properties-entry"> · <span class="properties-entry-key">resource:</span> <span>https://arxiv.org/abs/1702.08608</span></span></li><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">id:</span> <span>3</span></span><span class="properties-entry"> · <span class="properties-entry-key">resource:</span> <span>https://arxiv.org/abs/1706.07269</span></span></li><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">id:</span> <span>4</span></span><span class="properties-entry"> · <span class="properties-entry-key">resource:</span> <span>https://www.darpa.mil/program/explainable-artificial-intelligence</span></span></li><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">id:</span> <span>5</span></span><span class="properties-entry"> · <span class="properties-entry-key">resource:</span> <span>https://www.nature.com/articles/s42256-019-0048-x</span></span></li><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">id:</span> <span>6</span></span><span class="properties-entry"> · <span class="properties-entry-key">resource:</span> <span>https://arxiv.org/abs/1602.04938</span></span></li><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">id:</span> <span>7</span></span><span class="properties-entry"> · <span class="properties-entry-key">resource:</span> <span>https://arxiv.org/abs/1705.07874</span></span></li><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">id:</span> <span>8</span></span><span class="properties-entry"> · <span class="properties-entry-key">resource:</span> <span>https://arxiv.org/abs/1703.01365</span></span></li><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">id:</span> <span>9</span></span><span class="properties-entry"> · <span class="properties-entry-key">resource:</span> <span>https://arxiv.org/abs/1610.02391</span></span></li><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">id:</span> <span>10</span></span><span class="properties-entry"> · <span class="properties-entry-key">resource:</span> <span>https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0130140</span></span></li><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">id:</span> <span>11</span></span><span class="properties-entry"> · <span class="properties-entry-key">resource:</span> <span>https://arxiv.org/abs/1711.00399</span></span></li><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">id:</span> <span>12</span></span><span class="properties-entry"> · <span class="properties-entry-key">resource:</span> <span>https://arxiv.org/abs/1902.10186</span></span></li><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">id:</span> <span>13</span></span><span class="properties-entry"> · <span class="properties-entry-key">resource:</span> <span>https://arxiv.org/abs/1810.03292</span></span></li><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">id:</span> <span>14</span></span><span class="properties-entry"> · <span class="properties-entry-key">resource:</span> <span>https://arxiv.org/abs/1911.02508</span></span></li><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">id:</span> <span>15</span></span><span class="properties-entry"> · <span class="properties-entry-key">resource:</span> <span>https://arxiv.org/abs/2305.04388</span></span></li><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">id:</span> <span>16</span></span><span class="properties-entry"> · <span class="properties-entry-key">resource:</span> <span>https://transformer-circuits.pub/2024/scaling-monosemanticity/</span></span></li><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">id:</span> <span>17</span></span><span class="properties-entry"> · <span class="properties-entry-key">resource:</span> <span>https://curia.europa.eu/site/upload/docs/application/pdf/2025-02/cp250022en.pdf</span></span></li><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">id:</span> <span>18</span></span><span class="properties-entry"> · <span class="properties-entry-key">resource:</span> <span>https://eur-lex.europa.eu/eli/reg/2024/1689/oj</span></span><span class="properties-entry"> · <span class="properties-entry-key">rel:</span> <span>standard</span></span></li><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">id:</span> <span>19</span></span><span class="properties-entry"> · <span class="properties-entry-key">resource:</span> <span>https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai</span></span></li><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">id:</span> <span>20</span></span><span class="properties-entry"> · <span class="properties-entry-key">resource:</span> <span>https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1910754</span></span></li><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">id:</span> <span>21</span></span><span class="properties-entry"> · <span class="properties-entry-key">resource:</span> <span>https://www.legislation.gov.uk/ukpga/2025/18/contents</span></span><span class="properties-entry"> · <span class="properties-entry-key">rel:</span> <span>standard</span></span></li><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">id:</span> <span>22</span></span><span class="properties-entry"> · <span class="properties-entry-key">resource:</span> <span>https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf</span></span><span class="properties-entry"> · <span class="properties-entry-key">rel:</span> <span>standard</span></span></li></ul></td></tr><tr><th scope="row">Generated</th><td><ul class="properties-values"><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">by:</span> <span>did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a</span></span><span class="properties-entry"> · <span class="properties-entry-key">via:</span> <span>agent:fill-mesh/1.0</span></span><span class="properties-entry"> · <span class="properties-entry-key">at:</span> <span>2026-11-28T00:00:00Z</span></span></li></ul></td></tr><tr><th scope="row">Bridges to</th><td><ul class="properties-values"><li><a href="../pages/Human-Computer-Interaction" class="internal">Human Computer Interaction</a></li><li><a href="../pages/Cognitive-Science" class="internal">Cognitive Science</a></li></ul></td></tr><tr><th scope="row">Contrasts with</th><td><ul class="properties-values"><li><a href="../pages/Black-Box-Model" class="internal">Black-Box Model</a></li></ul></td></tr><tr><th scope="row">Depends on</th><td><ul class="properties-values"><li><a href="../pages/Machine-Learning" class="internal">Machine Learning</a></li><li><a href="../pages/Interpretability" class="internal">Interpretability</a></li></ul></td></tr><tr><th scope="row">Implements</th><td><ul class="properties-values"><li><a href="../pages/SHAP" class="internal">SHAP (Shapley Additive Explanations)</a></li><li><a href="../pages/LIME" class="internal">LIME (Local Interpretable Model-Agnostic Explanations)</a></li></ul></td></tr><tr><th scope="row">Legacy term id</th><td><ul class="properties-values"><li><span>AI-0063</span></li></ul></td></tr><tr><th scope="row">Links</th><td><ul class="properties-values"><li><a href="../accountability-ai-0068" class="internal">Accountability (AI-0068)</a></li><li><a href="../contestability-ai-0043" class="internal">Contestability (AI-0043)</a></li><li><a href="../metaverse" class="internal">MetaverseDomain</a></li></ul></td></tr><tr><th scope="row">Related to</th><td><ul class="properties-values"><li><a href="../pages/Transparency" class="internal">Transparency</a></li><li><a href="../pages/Fairness" class="internal">Fairness</a></li><li><a href="../pages/GDPR" class="internal">GDPR</a></li><li><a href="../pages/Causal-Inference" class="internal">Causal Inference</a></li></ul></td></tr><tr><th scope="row">Standardized by</th><td><ul class="properties-values"><li><a href="../pages/EU-AI-Act" class="internal">EU AI Act</a></li><li><a href="../pages/NIST-AI-Risk-Management-Framework" class="internal">NIST AI Risk Management Framework</a></li><li><a href="../pages/ISO-IEC-23894" class="internal">ISO-IEC 23894</a></li></ul></td></tr><tr><th scope="row">Supports</th><td><ul class="properties-values"><li><a href="../pages/Fairness-Assessment" class="internal">Fairness Assessment</a></li><li><a href="../pages/Bias-Detection-Methods" class="internal">Bias Detection</a></li><li><a href="../pages/Regulatory-Compliance" class="internal">Regulatory Compliance</a></li></ul></td></tr><tr><th scope="row">Uses</th><td><ul class="properties-values"><li><a href="../pages/Attention-Mechanism" class="internal">Attention Mechanism</a></li><li><a href="../pages/Decision-Tree" class="internal">Decision Tree</a></li></ul></td></tr></tbody></table></div></div></div><article class="popover-hint"><p>Explainability is the property of an automated decision system whereby the reasons for a particular output, or for its behaviour in general, can be expressed in terms a human audience can understand and act on. It is pursued either by building models that are transparent by design or by attaching post-hoc explanation methods to opaque ones, and it is increasingly a legal, regulatory and audit requirement as well as a technical goal.</p>
+<h2 id="concepts-and-terminology">Concepts and terminology<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#concepts-and-terminology" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>The literature has never settled on one vocabulary. Lipton argued that “interpretability” names several distinct desiderata, such as trust, causal insight and fairness checking, and that claims about it are often vague.<sup><a href="#user-content-fn-1" id="user-content-fnref-1" data-footnote-ref aria-describedby="footnote-label" class="internal alias">1</a></sup> Doshi-Velez and Kim proposed that interpretable systems be evaluated at three levels: application-grounded tests with real tasks and domain experts, human-grounded tests with lay users on simplified tasks, and functionally grounded proxy measures that need no human subjects.<sup><a href="#user-content-fn-2" id="user-content-fnref-2" data-footnote-ref aria-describedby="footnote-label" class="internal alias">2</a></sup> Miller drew on philosophy, psychology and cognitive science to argue that human explanations are contrastive (why this outcome rather than another), selective, and social, so that a technically complete account is often not the one people want.<sup><a href="#user-content-fn-3" id="user-content-fnref-3" data-footnote-ref aria-describedby="footnote-label" class="internal alias">3</a></sup></p>
+<p>In common usage, <a href="../pages/Interpretability" class="internal alias" data-slug="pages/Interpretability">interpretability</a> describes how far a person can follow a model’s internal mechanism, while explainability describes the ability to give reasons for what a system did, whether or not the mechanism is itself legible. The two terms overlap heavily and are used interchangeably in many papers and standards; the <a href="../pages/Explainable-AI" class="internal alias" data-slug="pages/Explainable-AI">Explainable AI</a> and <a href="../pages/Interpretability" class="internal" data-slug="pages/Interpretability">Interpretability</a> pages cover the field-level and mechanism-level framings. Explainability is one component of <a href="../pages/AI-Trustworthiness" class="internal alias" data-slug="pages/AI-Trustworthiness">AI Trustworthiness</a> and <a href="../pages/Responsible-AI" class="internal alias" data-slug="pages/Responsible-AI">Responsible AI</a>, and it underpins <a href="../pages/Accountability-(AI-0068)" class="internal alias" data-slug="pages/Accountability-(AI-0068)">accountability</a>, <a href="../pages/Human-Oversight" class="internal alias" data-slug="pages/Human-Oversight">Human Oversight</a> and <a href="../pages/Algorithmic-Auditing" class="internal alias" data-slug="pages/Algorithmic-Auditing">Algorithmic Auditing</a>. It is related to, but distinct from, <a href="../pages/Transparency" class="internal" data-slug="pages/Transparency">Transparency</a> about data, purpose and governance.</p>
+<p>The problem became prominent as <a href="../pages/Deep-Learning" class="internal alias" data-slug="pages/Deep-Learning">Deep Learning</a> displaced hand-built models in high-stakes uses, producing the <a href="../pages/Black-Box-Model" class="internal alias" data-slug="pages/Black-Box-Model">Black-Box Model</a> whose decisions even its developers cannot readily account for. The United States Defense Advanced Research Projects Agency’s Explainable Artificial Intelligence programme was an early large public investment in methods that would let users understand, appropriately trust and manage such systems.<sup><a href="#user-content-fn-4" id="user-content-fnref-4" data-footnote-ref aria-describedby="footnote-label" class="internal alias">4</a></sup></p>
+<h2 id="scope-and-audience">Scope and audience<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#scope-and-audience" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>Explanations are conventionally divided by scope. A <a href="../pages/Local-Explanation" class="internal alias" data-slug="pages/Local-Explanation">Local Explanation</a> accounts for a single prediction (“this loan was declined mainly because of the debt-to-income ratio”), while a <a href="../pages/Global-Explanation" class="internal alias" data-slug="pages/Global-Explanation">Global Explanation</a> summarises behaviour across the whole model (“income and credit history dominate”). A <a href="../pages/Counterfactual-Explanation" class="internal alias" data-slug="pages/Counterfactual-Explanation">Counterfactual Explanation</a> states what would have to change for a different outcome (“approval if annual income were £5,000 higher”). Example-based explanations point instead to similar past cases or prototypes.</p>
+<p>The right explanation depends on who asks. An affected individual needs an actionable reason in plain language; a domain expert such as a clinician needs to check whether the reasoning is clinically plausible; a regulator or auditor needs documentary evidence of how the system was built and tested; a developer needs internal diagnostics to debug failures. A single artefact rarely serves all four, which is why layered explanations, with a short summary and progressively more detail, are common practice.</p>
+<h2 id="intrinsically-interpretable-models">Intrinsically interpretable models<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#intrinsically-interpretable-models" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>The first route is to use models whose structure is itself the explanation: sparse linear and logistic regression, short rule lists, scoring systems and shallow <a href="../pages/Decision-Tree" class="internal alias" data-slug="pages/Decision-Tree">Decision Tree</a> models. Rudin argued that for high-stakes decisions one should use such models rather than explaining black boxes after the fact, noting that the supposed trade-off between accuracy and interpretability often does not hold on structured tabular data, and that an explanation of a black box is by construction not fully faithful to it.<sup><a href="#user-content-fn-5" id="user-content-fnref-5" data-footnote-ref aria-describedby="footnote-label" class="internal alias">5</a></sup> Ensembles such as <a href="../pages/Gradient-Boosted-Trees" class="internal alias" data-slug="pages/Gradient-Boosted-Trees">Gradient Boosted Trees</a> sit between the two camps: they are accurate on tabular data but need post-hoc tools to read.</p>
+<h2 id="post-hoc-methods">Post-hoc methods<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#post-hoc-methods" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>Where an opaque model is used, post-hoc methods derive explanations from its behaviour. They fall broadly under <a href="../pages/Feature-Attribution" class="internal alias" data-slug="pages/Feature-Attribution">Feature Attribution</a>, which assigns each input feature a contribution to a prediction.</p>
+<p><a href="../pages/LIME" class="internal" data-slug="pages/LIME">LIME</a> fits a simple, interpretable surrogate model to the black box’s behaviour in the neighbourhood of one instance, by perturbing the input and observing the output; it is model-agnostic.<sup><a href="#user-content-fn-6" id="user-content-fnref-6" data-footnote-ref aria-describedby="footnote-label" class="internal alias">6</a></sup> <a href="../pages/SHAP" class="internal" data-slug="pages/SHAP">SHAP</a> unifies several attribution methods under the game-theoretic <a href="../pages/Shapley-Value" class="internal alias" data-slug="pages/Shapley-Value">Shapley Value</a>, giving additive attributions with stated consistency properties and efficient variants for tree ensembles and neural networks.<sup><a href="#user-content-fn-7" id="user-content-fnref-7" data-footnote-ref aria-describedby="footnote-label" class="internal alias">7</a></sup> For differentiable networks, <a href="../pages/Integrated-Gradients" class="internal alias" data-slug="pages/Integrated-Gradients">Integrated Gradients</a> attributes a prediction by accumulating gradients along a path from a baseline input and is defined by two axioms, sensitivity and implementation invariance.<sup><a href="#user-content-fn-8" id="user-content-fnref-8" data-footnote-ref aria-describedby="footnote-label" class="internal alias">8</a></sup> In vision, Grad-CAM uses gradients flowing into the last convolutional layer of a <a href="../pages/Convolutional-Neural-Network" class="internal alias" data-slug="pages/Convolutional-Neural-Network">Convolutional Neural Network</a> to produce a heat-map of the image regions that mattered.<sup><a href="#user-content-fn-9" id="user-content-fnref-9" data-footnote-ref aria-describedby="footnote-label" class="internal alias">9</a></sup> Layer-wise relevance propagation redistributes the output score backwards through the layers of a <a href="../pages/Neural-Network" class="internal alias" data-slug="pages/Neural-Network">Neural Network</a> to give pixel-level or feature-level relevance.<sup><a href="#user-content-fn-10" id="user-content-fnref-10" data-footnote-ref aria-describedby="footnote-label" class="internal alias">10</a></sup></p>
+<p>Counterfactual methods, introduced to the legal and policy debate by Wachter, Mittelstadt and Russell, search for the smallest change to an input that would flip the decision. Because they need only query access to the model, they can offer individuals recourse without disclosing the model itself.<sup><a href="#user-content-fn-11" id="user-content-fnref-11" data-footnote-ref aria-describedby="footnote-label" class="internal alias">11</a></sup></p>
+<p>The <a href="../pages/Attention-Mechanism" class="internal alias" data-slug="pages/Attention-Mechanism">Attention Mechanism</a> in a <a href="../pages/Transformer-Architecture" class="internal alias" data-slug="pages/Transformer-Architecture">Transformer Architecture</a> is sometimes read as an explanation of what the model “looked at”. Jain and Wallace showed that attention weights frequently correlate poorly with gradient-based importance and that very different attention distributions can yield the same prediction, so attention alone should not be treated as a faithful explanation.<sup><a href="#user-content-fn-12" id="user-content-fnref-12" data-footnote-ref aria-describedby="footnote-label" class="internal alias">12</a></sup></p>
+<h2 id="evaluating-explanations">Evaluating explanations<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#evaluating-explanations" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>Explanations are judged on fidelity to the model, stability across similar inputs, comprehensibility to the intended audience, and usefulness for action. Fidelity is the hardest to guarantee. Adebayo and colleagues found that several popular saliency methods produced much the same maps when the model’s weights or the training labels were randomised, showing that visual plausibility is not evidence that a method reveals what the model learned.<sup><a href="#user-content-fn-13" id="user-content-fnref-13" data-footnote-ref aria-describedby="footnote-label" class="internal alias">13</a></sup> Explanations can also be manipulated: Slack and colleagues built classifiers that behave discriminatorily on real data yet present innocuous explanations to LIME and SHAP, because those methods query the model on off-distribution perturbations that a deployed system can recognise.<sup><a href="#user-content-fn-14" id="user-content-fnref-14" data-footnote-ref aria-describedby="footnote-label" class="internal alias">14</a></sup> Human-factors risks compound the technical ones: a plausible explanation can induce over-reliance or a false sense of understanding, which is why explanations should be validated with the people who will use them and not only against the model.</p>
+<h2 id="large-language-models">Large language models<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#large-language-models" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>Generative systems pose a different problem. A <a href="../pages/Large-Language-Model" class="internal alias" data-slug="pages/Large-Language-Model">Large Language Model</a> can write a rationale for its answer, but that rationale need not describe the computation that produced it. Turpin and colleagues showed that chain-of-thought explanations can systematically misrepresent the real reason for a prediction, for example by omitting the influence of a biasing cue added to the prompt.<sup><a href="#user-content-fn-15" id="user-content-fnref-15" data-footnote-ref aria-describedby="footnote-label" class="internal alias">15</a></sup> Fluent self-explanation is therefore not a substitute for evidence about the mechanism.</p>
+<p><a href="../pages/Mechanistic-Interpretability" class="internal alias" data-slug="pages/Mechanistic-Interpretability">Mechanistic Interpretability</a> tries to supply that evidence by analysing internal activations directly. Anthropic’s 2024 work applied sparse dictionary learning to a production-scale model and extracted large numbers of interpretable features, some of which could be used to steer the model’s behaviour, though the authors were explicit that coverage of the model’s computation was partial.<sup><a href="#user-content-fn-16" id="user-content-fnref-16" data-footnote-ref aria-describedby="footnote-label" class="internal alias">16</a></sup> This line of work is still research rather than an established assurance method. <a href="../pages/Causal-Inference" class="internal alias" data-slug="pages/Causal-Inference">Causal Inference</a> ideas, such as interventions on internal components, increasingly underlie it.</p>
+<h2 id="law-and-standards">Law and standards<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#law-and-standards" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>Regulation has made explainability an obligation in several jurisdictions, though in narrower forms than the phrase “right to explanation” suggests.</p>
+<p>Under the <a href="../pages/GDPR" class="internal" data-slug="pages/GDPR">GDPR</a>, the rules on <a href="../pages/Automated-Decision-Making" class="internal alias" data-slug="pages/Automated-Decision-Making">Automated Decision Making</a> (see also <a href="../pages/GDPR-Article-22-Compliance" class="internal alias" data-slug="pages/GDPR-Article-22-Compliance">GDPR Article 22 Compliance</a>) require meaningful information about the logic involved. In its judgment of 27 February 2025 in Case C-203/22, Dun &amp; Bradstreet Austria, the Court of Justice of the European Union held that a data subject subject to automated decision-making is entitled to an explanation of the procedure and principles actually applied to their data to reach the specific result, and that the controller cannot refuse merely because the processing is complex or protected as a trade secret; any conflict with trade-secret protection is to be resolved by the competent authority or court.<sup><a href="#user-content-fn-17" id="user-content-fnref-17" data-footnote-ref aria-describedby="footnote-label" class="internal alias">17</a></sup></p>
+<p>The <a href="../pages/EU-AI-Act" class="internal alias" data-slug="pages/EU-AI-Act">EU AI Act</a> (Regulation (EU) 2024/1689) addresses explainability at two levels.<sup><a href="#user-content-fn-18" id="user-content-fnref-18" data-footnote-ref aria-describedby="footnote-label" class="internal alias">18</a></sup> Article 13 requires high-risk systems to be designed so that deployers can interpret outputs and use them appropriately, backed by instructions for use covering capabilities, limitations, accuracy and oversight measures. Article 86 gives a person affected by a decision that a deployer takes on the basis of a high-risk system’s output, with legal or similarly significant effects, a right to a clear and meaningful explanation of the system’s role in the decision and the main elements of the decision taken. Dates for the high-risk regime have moved. The Digital Omnibus on AI, adopted as Regulation (EU) 2026/1744 and in force since 27 July 2026, postponed the main high-risk obligations to 2 December 2027 for the use cases listed in Annex III and to 2 August 2028 for AI embedded in regulated products.<sup><a href="#user-content-fn-19" id="user-content-fnref-19" data-footnote-ref aria-describedby="footnote-label" class="internal alias">19</a></sup><sup><a href="#user-content-fn-20" id="user-content-fnref-20" data-footnote-ref aria-describedby="footnote-label" class="internal alias">20</a></sup> Organisations preparing for these obligations should therefore plan against the later dates while treating the substantive duties as settled.</p>
+<p>In the United Kingdom, the Data (Use and Access) Act 2025 amends the UK GDPR’s provisions on solely automated decisions, widening the circumstances in which they are permitted while requiring safeguards such as information about the decision, the chance to make representations, human intervention and a route to contest it, with stricter conditions where special-category data is involved.<sup><a href="#user-content-fn-21" id="user-content-fnref-21" data-footnote-ref aria-describedby="footnote-label" class="internal alias">21</a></sup> Commencement of individual provisions depends on regulations, so the legislation and its commencement orders should be checked for the operative position.</p>
+<p>Outside binding law, the <a href="../pages/NIST-AI-Risk-Management-Framework" class="internal alias" data-slug="pages/NIST-AI-Risk-Management-Framework">NIST AI Risk Management Framework</a> lists “explainable and interpretable” among the characteristics of trustworthy AI, within a voluntary framework.<sup><a href="#user-content-fn-22" id="user-content-fnref-22" data-footnote-ref aria-describedby="footnote-label" class="internal alias">22</a></sup> <a href="../pages/ISO-IEC-23894" class="internal alias" data-slug="pages/ISO-IEC-23894">ISO-IEC 23894</a> gives risk-management guidance for AI that likewise treats explainability as a consideration. Together these support <a href="../pages/Regulatory-Compliance" class="internal alias" data-slug="pages/Regulatory-Compliance">Regulatory Compliance</a> work alongside <a href="../pages/Fairness-Assessment" class="internal alias" data-slug="pages/Fairness-Assessment">Fairness Assessment</a>, <a href="../pages/Bias-Detection-Methods" class="internal alias" data-slug="pages/Bias-Detection-Methods">Bias Detection Methods</a> and <a href="../pages/Algorithmic-Accountability" class="internal alias" data-slug="pages/Algorithmic-Accountability">Algorithmic Accountability</a> processes.</p>
+<h2 id="applications">Applications<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#applications" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>In <a href="../pages/Healthcare-AI" class="internal alias" data-slug="pages/Healthcare-AI">Healthcare AI</a> and <a href="../pages/Clinical-Decision-Support" class="internal alias" data-slug="pages/Clinical-Decision-Support">Clinical Decision Support</a>, explanations such as saliency heat-maps and cited case evidence let clinicians check a recommendation against their own judgement before acting. In lending and <a href="../pages/Credit-Risk" class="internal alias" data-slug="pages/Credit-Risk">Credit Risk</a>, explanations take the form of principal reasons for adverse decisions and are central to contesting them. Recruitment and other employment uses fall within the high-risk categories of the AI Act and attract the same expectations of human review. In each setting the explanation supports <a href="../pages/Fairness" class="internal" data-slug="pages/Fairness">Fairness</a> review, because attribution can expose reliance on proxies for protected characteristics.</p>
+<h2 id="limitations-and-outlook">Limitations and outlook<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#limitations-and-outlook" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>Four limits recur. Post-hoc explanations may be unfaithful to the model, as the sanity-check and manipulation results show. Explanations demand compute and can be slow for large models. Different audiences need different explanations, so no single method satisfies all of them. And an explanation can mislead as easily as inform if users treat it as proof of correctness.</p>
+<p>Several directions are active. Interpretable-by-design models are gaining ground for tabular, regulated decisions, following the case made by Rudin. Mechanistic methods aim to ground explanations of language models in the computation itself rather than in the model’s own account. Counterfactual and interactive explanations aim to give affected people recourse and let them question the system. Finally, the Article 86 right, the CJEU’s reading of the GDPR and the AI Act’s implementation will test in practice how much detail a “meaningful” explanation must contain, and standards bodies are expected to supply shared evaluation methods for it.</p>
+<section data-footnotes class="footnotes"><h2 class="sr-only" id="footnote-label">Footnotes<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#footnote-label" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
 <ol>
-<li>
-<p><strong>Local Explanations</strong></p>
+<li id="user-content-fn-1">
+<p>Zachary C. Lipton, “The Mythos of Model Interpretability”. <a href="https://arxiv.org/abs/1606.03490" class="external">https://arxiv.org/abs/1606.03490<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-1" data-footnote-backref aria-label="Back to reference 1" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-2">
+<p>Finale Doshi-Velez and Been Kim, “Towards A Rigorous Science of Interpretable Machine Learning”. <a href="https://arxiv.org/abs/1702.08608" class="external">https://arxiv.org/abs/1702.08608<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-2" data-footnote-backref aria-label="Back to reference 2" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-3">
+<p>Tim Miller, “Explanation in Artificial Intelligence: Insights from the Social Sciences”, Artificial Intelligence. <a href="https://arxiv.org/abs/1706.07269" class="external">https://arxiv.org/abs/1706.07269<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-3" data-footnote-backref aria-label="Back to reference 3" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-4">
+<p>DARPA, “Explainable Artificial Intelligence (XAI)”. <a href="https://www.darpa.mil/program/explainable-artificial-intelligence" class="external">https://www.darpa.mil/program/explainable-artificial-intelligence<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-4" data-footnote-backref aria-label="Back to reference 4" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-5">
+<p>Cynthia Rudin, “Stop explaining black box machine learning models for high stakes decisions and use interpretable models instead”, Nature Machine Intelligence. <a href="https://www.nature.com/articles/s42256-019-0048-x" class="external">https://www.nature.com/articles/s42256-019-0048-x<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-5" data-footnote-backref aria-label="Back to reference 5" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-6">
+<p>Ribeiro, Singh and Guestrin, “Why Should I Trust You? Explaining the Predictions of Any Classifier”. <a href="https://arxiv.org/abs/1602.04938" class="external">https://arxiv.org/abs/1602.04938<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-6" data-footnote-backref aria-label="Back to reference 6" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-7">
+<p>Lundberg and Lee, “A Unified Approach to Interpreting Model Predictions”. <a href="https://arxiv.org/abs/1705.07874" class="external">https://arxiv.org/abs/1705.07874<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-7" data-footnote-backref aria-label="Back to reference 7" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-8">
+<p>Sundararajan, Taly and Yan, “Axiomatic Attribution for Deep Networks”. <a href="https://arxiv.org/abs/1703.01365" class="external">https://arxiv.org/abs/1703.01365<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-8" data-footnote-backref aria-label="Back to reference 8" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-9">
+<p>Selvaraju et al., “Grad-CAM: Visual Explanations from Deep Networks via Gradient-Based Localization”. <a href="https://arxiv.org/abs/1610.02391" class="external">https://arxiv.org/abs/1610.02391<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-9" data-footnote-backref aria-label="Back to reference 9" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-10">
+<p>Bach et al., “On Pixel-Wise Explanations for Non-Linear Classifier Decisions by Layer-Wise Relevance Propagation”, PLOS ONE. <a href="https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0130140" class="external">https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0130140<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-10" data-footnote-backref aria-label="Back to reference 10" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-11">
+<p>Wachter, Mittelstadt and Russell, “Counterfactual Explanations Without Opening the Black Box: Automated Decisions and the GDPR”, Harvard Journal of Law &amp; Technology. <a href="https://arxiv.org/abs/1711.00399" class="external">https://arxiv.org/abs/1711.00399<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-11" data-footnote-backref aria-label="Back to reference 11" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-12">
+<p>Jain and Wallace, “Attention is not Explanation”, NAACL 2019. <a href="https://arxiv.org/abs/1902.10186" class="external">https://arxiv.org/abs/1902.10186<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-12" data-footnote-backref aria-label="Back to reference 12" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-13">
+<p>Adebayo et al., “Sanity Checks for Saliency Maps”. <a href="https://arxiv.org/abs/1810.03292" class="external">https://arxiv.org/abs/1810.03292<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-13" data-footnote-backref aria-label="Back to reference 13" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-14">
+<p>Slack et al., “Fooling LIME and SHAP: Adversarial Attacks on Post hoc Explanation Methods”. <a href="https://arxiv.org/abs/1911.02508" class="external">https://arxiv.org/abs/1911.02508<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-14" data-footnote-backref aria-label="Back to reference 14" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-15">
+<p>Turpin et al., “Language Models Don’t Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting”. <a href="https://arxiv.org/abs/2305.04388" class="external">https://arxiv.org/abs/2305.04388<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-15" data-footnote-backref aria-label="Back to reference 15" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-16">
+<p>Anthropic, “Scaling Monosemanticity: Extracting Interpretable Features from Claude 3 Sonnet”. <a href="https://transformer-circuits.pub/2024/scaling-monosemanticity/" class="external">https://transformer-circuits.pub/2024/scaling-monosemanticity/<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-16" data-footnote-backref aria-label="Back to reference 16" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-17">
+<p>Court of Justice of the European Union, “Judgment in Case C-203/22 Dun &amp; Bradstreet Austria”, press release 22/25. <a href="https://curia.europa.eu/site/upload/docs/application/pdf/2025-02/cp250022en.pdf" class="external">https://curia.europa.eu/site/upload/docs/application/pdf/2025-02/cp250022en.pdf<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-17" data-footnote-backref aria-label="Back to reference 17" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-18">
+<p>European Parliament and Council, “Regulation (EU) 2024/1689 (Artificial Intelligence Act)”, EUR-Lex. <a href="https://eur-lex.europa.eu/eli/reg/2024/1689/oj" class="external">https://eur-lex.europa.eu/eli/reg/2024/1689/oj<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-18" data-footnote-backref aria-label="Back to reference 18" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-19">
+<p>European Commission, “AI Act”, Shaping Europe’s digital future. <a href="https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai" class="external">https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-19" data-footnote-backref aria-label="Back to reference 19" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-20">
+<p>European Parliament Legislative Observatory, “Simplification of the implementation of harmonised rules on artificial intelligence – Digital Omnibus on AI”. <a href="https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1910754" class="external">https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1910754<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-20" data-footnote-backref aria-label="Back to reference 20" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-21">
+<p>UK Parliament, “Data (Use and Access) Act 2025”, legislation.gov.uk. <a href="https://www.legislation.gov.uk/ukpga/2025/18/contents" class="external">https://www.legislation.gov.uk/ukpga/2025/18/contents<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-21" data-footnote-backref aria-label="Back to reference 21" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-22">
+<p>National Institute of Standards and Technology, “Artificial Intelligence Risk Management Framework (AI RMF 1.0)”, NIST AI 100-1. <a href="https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf" class="external">https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-22" data-footnote-backref aria-label="Back to reference 22" class="data-footnote-backref internal alias">↩</a></p>
 </li>
 </ol>
-<ul>
-<li>
-<p>Single-instance justification</p>
-</li>
-<li>
-<p>Individual decision rationale</p>
-</li>
-<li>
-<p>Feature importance for specific prediction</p>
-</li>
-<li>
-<p><strong>Example</strong>: “Loan denied because debt-to-income ratio (45%) exceeds threshold (40%)”</p>
-<ol start="2">
-<li><strong>Global Explanations</strong></li>
-</ol>
-</li>
-<li>
-<p>Overall model behaviour</p>
-</li>
-<li>
-<p>General decision patterns</p>
-</li>
-<li>
-<p>Aggregate feature importance</p>
-</li>
-<li>
-<p><strong>Example</strong>: “Credit score and income are the two most important factors”</p>
-<ol start="3">
-<li><strong>Counterfactual Explanations</strong></li>
-</ol>
-</li>
-<li>
-<p>What would need to change</p>
-</li>
-<li>
-<p>Minimal modifications for different outcome</p>
-</li>
-<li>
-<p>Actionable insights</p>
-</li>
-<li>
-<p><strong>Example</strong>: “Loan would be approved if income increased by £5,000”</p>
-<ol start="4">
-<li><strong>Example-Based Explanations</strong></li>
-</ol>
-</li>
-<li>
-<p>Similar past cases</p>
-</li>
-<li>
-<p>Prototypical examples</p>
-</li>
-<li>
-<p>Nearest neighbors</p>
-</li>
-<li>
-<p><strong>Example</strong>: “Decision similar to 15 previous cases with positive outcome”</p>
-<h3 id="explanation-methods">Explanation Methods<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#explanation-methods" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
-<h4 id="model-intrinsic-approaches">Model-Intrinsic Approaches<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#model-intrinsic-approaches" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h4>
-<ol>
-<li><strong>Linear Models</strong></li>
-</ol>
-</li>
-<li>
-<p>Coefficient interpretation</p>
-</li>
-<li>
-<p>Direct feature weighting</p>
-</li>
-<li>
-<p>Inherently interpretable</p>
-<ol start="2">
-<li><strong>Decision Trees</strong></li>
-</ol>
-</li>
-<li>
-<p>Path-based explanations</p>
-</li>
-<li>
-<p>Rule extraction</p>
-</li>
-<li>
-<p>Hierarchical decision logic</p>
-<ol start="3">
-<li><strong>Rule-Based Systems</strong></li>
-</ol>
-</li>
-<li>
-<p>Explicit rules</p>
-</li>
-<li>
-<p>Logical inference</p>
-</li>
-<li>
-<p>Condition-action pairs</p>
-<h4 id="post-hoc-approaches">Post-Hoc Approaches<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#post-hoc-approaches" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h4>
-<ol>
-<li><strong>LIME</strong> (Local Interpretable Model-agnostic Explanations)</li>
-</ol>
-</li>
-<li>
-<p>Local linear approximation</p>
-</li>
-<li>
-<p>Perturb-and-observe</p>
-</li>
-<li>
-<p>Model-agnostic</p>
-<ol start="2">
-<li><strong>SHAP</strong> (SHapley Additive exPlanations)</li>
-</ol>
-</li>
-<li>
-<p>Game-theoretic approach</p>
-</li>
-<li>
-<p>Unified framework</p>
-</li>
-<li>
-<p>Feature attribution</p>
-<ol start="3">
-<li><strong>Attention Mechanisms</strong></li>
-</ol>
-</li>
-<li>
-<p>Visual/textual attention maps</p>
-</li>
-<li>
-<p>Relevance highlighting</p>
-</li>
-<li>
-<p>Input saliency</p>
-<ol start="4">
-<li><strong>Layer-wise Relevance Propagation (LRP)</strong></li>
-</ol>
-</li>
-<li>
-<p>Backpropagate relevance scores</p>
-</li>
-<li>
-<p>Decompose predictions</p>
-</li>
-<li>
-<p>Neural network specific</p>
-<ol start="5">
-<li><strong>Gradient-based Methods</strong></li>
-</ol>
-</li>
-<li>
-<p>Saliency maps</p>
-</li>
-<li>
-<p>Integrated gradients</p>
-</li>
-<li>
-<p>GradCAM for CNNs</p>
-<h2 id="explainability-vs-interpretability">Explainability vs. Interpretability<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#explainability-vs-interpretability" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-</li>
-</ul>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<div class="table-container"><table><thead><tr><th>Explainability</th><th>Interpretability</th></tr></thead><tbody><tr><td><strong>Focus</strong>: Providing justifications</td><td><strong>Focus</strong>: Inherent understandability</td></tr><tr><td><strong>Approach</strong>: Post-hoc or intrinsic</td><td><strong>Approach</strong>: Model architecture</td></tr><tr><td><strong>Scope</strong>: Specific decisions/outputs</td><td><strong>Scope</strong>: Overall model mechanism</td></tr><tr><td><strong>Audience</strong>: External stakeholders</td><td><strong>Audience</strong>: All users</td></tr><tr><td><strong>Question</strong>: “Why this output?”</td><td><strong>Question</strong>: “How does it work?”</td></tr></tbody></table></div>
-<h2 id="relationships">Relationships<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#relationships" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-<ul>
-<li>
-<p><strong>Component Of</strong>: AI Trustworthiness (AI-0061)</p>
-</li>
-<li>
-<p><strong>Related To</strong>: Interpretability (AI-0065), Transparency (AI-0062)</p>
-</li>
-<li>
-<p><strong>Enables</strong>: Accountability (AI-0068), Contestability (AI-0043)</p>
-</li>
-<li>
-<p><strong>Supports</strong>: Fairness Assessment (AI-0066), Bias Detection (AI-0067)</p>
-<h2 id="audience-specific-explanations">Audience-Specific Explanations<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#audience-specific-explanations" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-<h3 id="end-users">End Users<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#end-users" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
-</li>
-<li>
-<p><strong>Need</strong>: Actionable insights</p>
-</li>
-<li>
-<p><strong>Format</strong>: Natural language, simple terms</p>
-</li>
-<li>
-<p><strong>Content</strong>: What decision was made, key influencing factors</p>
-</li>
-<li>
-<p><strong>Example</strong>: “Application rejected due to insufficient credit history”</p>
-<h3 id="domain-experts">Domain Experts<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#domain-experts" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
-</li>
-<li>
-<p><strong>Need</strong>: Validation of reasoning</p>
-</li>
-<li>
-<p><strong>Format</strong>: Domain-specific terminology</p>
-</li>
-<li>
-<p><strong>Content</strong>: Feature importance, decision boundaries</p>
-</li>
-<li>
-<p><strong>Example</strong>: “Diagnosis confidence 87% based on radiological markers A, B, C”</p>
-<h3 id="regulators">Regulators<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#regulators" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
-</li>
-<li>
-<p><strong>Need</strong>: Compliance verification</p>
-</li>
-<li>
-<p><strong>Format</strong>: Documented evidence</p>
-</li>
-<li>
-<p><strong>Content</strong>: Audit trails, fairness metrics, risk assessments</p>
-</li>
-<li>
-<p><strong>Example</strong>: “System meets non-discrimination requirements per Section X”</p>
-<h3 id="developers">Developers<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#developers" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
-</li>
-<li>
-<p><strong>Need</strong>: Model debugging and improvement</p>
-</li>
-<li>
-<p><strong>Format</strong>: Technical metrics and visualizations</p>
-</li>
-<li>
-<p><strong>Content</strong>: Internal representations, failure modes</p>
-</li>
-<li>
-<p><strong>Example</strong>: “Class confusion matrix shows 12% false positive rate in category X”</p>
-<h2 id="quality-criteria-for-explanations">Quality Criteria for Explanations<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#quality-criteria-for-explanations" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-<h3 id="darpa-xai-program-criteria">DARPA XAI Program Criteria<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#darpa-xai-program-criteria" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
-<ol>
-<li>
-<p><strong>Explanation Accuracy</strong></p>
-</li>
-</ol>
-<ul>
-<li>
-<p>Fidelity to actual model behavior</p>
-</li>
-<li>
-<p>Not oversimplified</p>
-</li>
-<li>
-<p>Verifiable</p>
-<ol start="2">
-<li><strong>Explanation Completeness</strong></li>
-</ol>
-</li>
-<li>
-<p>Sufficient information</p>
-</li>
-<li>
-<p>Addresses relevant factors</p>
-</li>
-<li>
-<p>Appropriate scope</p>
-<ol start="3">
-<li><strong>Explanation Consistency</strong></li>
-</ol>
-</li>
-<li>
-<p>Similar cases, similar explanations</p>
-</li>
-<li>
-<p>Temporal stability</p>
-</li>
-<li>
-<p>Cross-context coherence</p>
-<ol start="4">
-<li><strong>Contrastiveness</strong></li>
-</ol>
-</li>
-<li>
-<p>Why this outcome vs. alternatives</p>
-</li>
-<li>
-<p>Differential factors</p>
-</li>
-<li>
-<p>Comparative analysis</p>
-<ol start="5">
-<li><strong>Soundness</strong></li>
-</ol>
-</li>
-<li>
-<p>Logically valid</p>
-</li>
-<li>
-<p>Factually correct</p>
-</li>
-<li>
-<p>Theoretically grounded</p>
-<ol start="6">
-<li><strong>User Satisfaction</strong></li>
-</ol>
-</li>
-<li>
-<p>Meets stakeholder needs</p>
-</li>
-<li>
-<p>Appropriate detail level</p>
-</li>
-<li>
-<p>Comprehensible format</p>
-<h2 id="technical-implementation">Technical Implementation<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#technical-implementation" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-<h3 id="explainability-pipeline">Explainability Pipeline<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#explainability-pipeline" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
-</li>
-</ul>
-</li>
-</ul>
-<figure data-rehype-pretty-code-figure><pre tabindex="0" data-language="python" data-theme="github-light github-dark"><code data-language="python" data-theme="github-light github-dark" style="display:grid;"><span data-line><span style="--shiki-light:#6A737D;--shiki-dark:#6A737D;"># Conceptual explainability framework</span></span>
-<span data-line><span style="--shiki-light:#D73A49;--shiki-dark:#F97583;">class</span><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0;"> ExplainableAI</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">:</span></span>
-<span data-line><span style="--shiki-light:#D73A49;--shiki-dark:#F97583;">    def</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF;"> __init__</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">(self, model, explainer_type</span><span style="--shiki-light:#D73A49;--shiki-dark:#F97583;">=</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF;">'SHAP'</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">):</span></span>
-<span data-line><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF;">        self</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">.model </span><span style="--shiki-light:#D73A49;--shiki-dark:#F97583;">=</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;"> model</span></span>
-<span data-line><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF;">        self</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">.explainer </span><span style="--shiki-light:#D73A49;--shiki-dark:#F97583;">=</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF;"> self</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">.init_explainer(explainer_type)</span></span>
-<span data-line> </span>
-<span data-line><span style="--shiki-light:#D73A49;--shiki-dark:#F97583;">    def</span><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0;"> explain_instance</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">(self, instance, audience</span><span style="--shiki-light:#D73A49;--shiki-dark:#F97583;">=</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF;">'end_user'</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">):</span></span>
-<span data-line><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF;">        &quot;&quot;&quot;Generate instance-level explanation&quot;&quot;&quot;</span></span>
-<span data-line><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">        raw_explanation </span><span style="--shiki-light:#D73A49;--shiki-dark:#F97583;">=</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF;"> self</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">.explainer.explain(instance)</span></span>
-<span data-line><span style="--shiki-light:#D73A49;--shiki-dark:#F97583;">        return</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF;"> self</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">.format_for_audience(raw_explanation, audience)</span></span>
-<span data-line> </span>
-<span data-line><span style="--shiki-light:#D73A49;--shiki-dark:#F97583;">    def</span><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0;"> explain_global</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">(self):</span></span>
-<span data-line><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF;">        &quot;&quot;&quot;Generate global model explanation&quot;&quot;&quot;</span></span>
-<span data-line><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">        feature_importance </span><span style="--shiki-light:#D73A49;--shiki-dark:#F97583;">=</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF;"> self</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">.compute_global_importance()</span></span>
-<span data-line><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">        decision_boundaries </span><span style="--shiki-light:#D73A49;--shiki-dark:#F97583;">=</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF;"> self</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">.extract_decision_rules()</span></span>
-<span data-line><span style="--shiki-light:#D73A49;--shiki-dark:#F97583;">        return</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;"> {</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF;">'importance'</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">: feature_importance,</span></span>
-<span data-line><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF;">                'rules'</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">: decision_boundaries}</span></span>
-<span data-line> </span>
-<span data-line><span style="--shiki-light:#D73A49;--shiki-dark:#F97583;">    def</span><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0;"> counterfactual</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">(self, instance, desired_outcome):</span></span>
-<span data-line><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF;">        &quot;&quot;&quot;Generate counterfactual explanation&quot;&quot;&quot;</span></span>
-<span data-line><span style="--shiki-light:#D73A49;--shiki-dark:#F97583;">        return</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF;"> self</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">.find_minimal_changes(instance, desired_outcome)</span></span></code></pre></figure>
-<h3 id="evaluation-metrics">Evaluation Metrics<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#evaluation-metrics" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
-<ol>
-<li>
-<p><strong>Fidelity Metrics</strong></p>
-</li>
-</ol>
-<ul>
-<li>
-<p>Explanation accuracy vs. model</p>
-</li>
-<li>
-<p>Approximation error</p>
-</li>
-<li>
-<p>Correlation with true importance</p>
-<ol start="2">
-<li><strong>Comprehensibility Metrics</strong></li>
-</ol>
-</li>
-<li>
-<p>Explanation complexity</p>
-</li>
-<li>
-<p>User study results</p>
-</li>
-<li>
-<p>Cognitive load measures</p>
-<ol start="3">
-<li><strong>Actionability Metrics</strong></li>
-</ol>
-</li>
-<li>
-<p>Feasibility of suggested changes</p>
-</li>
-<li>
-<p>Recourse availability</p>
-</li>
-<li>
-<p>Implementation cost</p>
-<h2 id="regulatory-requirements">Regulatory Requirements<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#regulatory-requirements" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-<h3 id="gdpr-article-22">GDPR Article 22<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#gdpr-article-22" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
-<p><strong>Right to Explanation</strong></p>
-</li>
-<li>
-<p>Right not to be subject to solely automated decision-making</p>
-</li>
-<li>
-<p>Right to obtain human intervention</p>
-</li>
-<li>
-<p>Right to express point of view</p>
-</li>
-<li>
-<p>Right to contest decision</p>
-</li>
-<li>
-<p><strong>Requirement</strong>: Meaningful information about logic involved</p>
-<h3 id="eu-ai-act">EU AI Act<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#eu-ai-act" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
-<p><strong>Article 13(3)(b) - High-Risk Systems</strong></p>
-</li>
-<li>
-<p>Enable deployers to interpret outputs</p>
-</li>
-<li>
-<p>Use outputs appropriately</p>
-</li>
-<li>
-<p>Sufficient information to meet transparency obligations</p>
-<p><strong>Risk-Based Requirements</strong></p>
-</li>
-<li>
-<p>Higher-risk systems require more detailed explanations</p>
-</li>
-<li>
-<p>Context-appropriate explanation depth</p>
-</li>
-<li>
-<p>Stakeholder-specific information</p>
-<h2 id="domain-specific-applications">Domain-Specific Applications<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#domain-specific-applications" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-<h3 id="healthcare">Healthcare<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#healthcare" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
-</li>
-<li>
-<p><strong>Requirement</strong>: Clinical decision support explanations</p>
-</li>
-<li>
-<p><strong>Standard</strong>: FDA guidance on clinical decision support</p>
-</li>
-<li>
-<p><strong>Format</strong>: Evidence-based rationale, relevant studies</p>
-</li>
-<li>
-<p><strong>Example</strong>: Diagnostic explanation citing similar cases and biomarkers</p>
-<h3 id="finance">Finance<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#finance" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
-</li>
-<li>
-<p><strong>Requirement</strong>: Credit decision explanations</p>
-</li>
-<li>
-<p><strong>Standard</strong>: Equal Credit Opportunity Act, SR 11-7</p>
-</li>
-<li>
-<p><strong>Format</strong>: Adverse action notices, principal reasons</p>
-</li>
-<li>
-<p><strong>Example</strong>: “Denied: high debt ratio (35%), recent late payment”</p>
-<h3 id="criminal-justice">Criminal Justice<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#criminal-justice" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
-</li>
-<li>
-<p><strong>Requirement</strong>: Risk assessment justification</p>
-</li>
-<li>
-<p><strong>Standard</strong>: Due process protections</p>
-</li>
-<li>
-<p><strong>Format</strong>: Transparent scoring factors</p>
-</li>
-<li>
-<p><strong>Example</strong>: Recidivism risk factors with weights</p>
-<h2 id="challenges-and-limitations">Challenges and Limitations<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#challenges-and-limitations" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-<h3 id="technical-challenges">Technical Challenges<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#technical-challenges" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
-<ol>
-<li>
-<p><strong>Accuracy-Explainability Trade-off</strong></p>
-</li>
-</ol>
-<ul>
-<li>
-<p>Complex models (deep learning) less explainable</p>
-</li>
-<li>
-<p>Simple models may sacrifice performance</p>
-</li>
-<li>
-<p>Balance required</p>
-<ol start="2">
-<li><strong>Explanation Faithfulness</strong></li>
-</ol>
-</li>
-<li>
-<p>Post-hoc explanations may not reflect true mechanism</p>
-</li>
-<li>
-<p>Approximation errors</p>
-</li>
-<li>
-<p>Adversarial manipulation of explanations</p>
-<ol start="3">
-<li><strong>Computational Cost</strong></li>
-</ol>
-</li>
-<li>
-<p>Real-time explanation generation</p>
-</li>
-<li>
-<p>Scalability to large models</p>
-</li>
-<li>
-<p>Resource constraints</p>
-<h3 id="human-factors">Human Factors<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#human-factors" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
-<ol>
-<li><strong>Cognitive Limitations</strong></li>
-</ol>
-</li>
-<li>
-<p>Information processing capacity</p>
-</li>
-<li>
-<p>Technical expertise variance</p>
-</li>
-<li>
-<p>Attention constraints</p>
-<ol start="2">
-<li><strong>Explanation Misuse</strong></li>
-</ol>
-</li>
-<li>
-<p>Over-reliance on explanations</p>
-</li>
-<li>
-<p>False sense of understanding</p>
-</li>
-<li>
-<p>Confirmation bias</p>
-<ol start="3">
-<li><strong>One-Size-Fits-All Problem</strong></li>
-</ol>
-</li>
-<li>
-<p>Different stakeholders need different explanations</p>
-</li>
-<li>
-<p>Context-dependent appropriateness</p>
-</li>
-<li>
-<p>Cultural variations in understanding</p>
-<h2 id="best-practices">Best Practices<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#best-practices" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-<ol>
-<li><strong>Multi-Level Explanations</strong></li>
-</ol>
-</li>
-<li>
-<p>Provide summary and detailed views</p>
-</li>
-<li>
-<p>Progressive disclosure</p>
-</li>
-<li>
-<p>Audience-tailored formats</p>
-<ol start="2">
-<li><strong>Validate Explanations</strong></li>
-</ol>
-</li>
-<li>
-<p>Test faithfulness to model</p>
-</li>
-<li>
-<p>User comprehension studies</p>
-</li>
-<li>
-<p>Expert review</p>
-<ol start="3">
-<li><strong>Combine Methods</strong></li>
-</ol>
-</li>
-<li>
-<p>Use multiple explanation techniques</p>
-</li>
-<li>
-<p>Cross-validate insights</p>
-</li>
-<li>
-<p>Triangulate findings</p>
-<ol start="4">
-<li><strong>Design for Explainability</strong></li>
-</ol>
-</li>
-<li>
-<p>Consider explainability from design phase</p>
-</li>
-<li>
-<p>Choose inherently interpretable models where appropriate</p>
-</li>
-<li>
-<p>Document decision rationale</p>
-<ol start="5">
-<li><strong>Continuous Evaluation</strong></li>
-</ol>
-</li>
-<li>
-<p>Monitor explanation quality</p>
-</li>
-<li>
-<p>Gather user feedback</p>
-</li>
-<li>
-<p>Update explanation methods</p>
-<ol start="6">
-<li><strong>Contextual Appropriateness</strong></li>
-</ol>
-</li>
-<li>
-<p>Align explanation depth with risk level</p>
-</li>
-<li>
-<p>Match stakeholder needs</p>
-</li>
-<li>
-<p>Consider regulatory requirements</p>
-<h2 id="research-frontiers">Research Frontiers<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#research-frontiers" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-<ol>
-<li><strong>Neurosymbolic AI</strong></li>
-</ol>
-</li>
-<li>
-<p>Combining neural networks with symbolic reasoning</p>
-</li>
-<li>
-<p>Inherent explainability with performance</p>
-<ol start="2">
-<li><strong>Causal Explanations</strong></li>
-</ol>
-</li>
-<li>
-<p>Moving beyond correlation to causation</p>
-</li>
-<li>
-<p>Structural causal models</p>
-</li>
-<li>
-<p>Intervention-based explanations</p>
-<ol start="3">
-<li><strong>Interactive Explanations</strong></li>
-</ol>
-</li>
-<li>
-<p>Dialogue-based explanation systems</p>
-</li>
-<li>
-<p>Follow-up question support</p>
-</li>
-<li>
-<p>Adaptive explanation depth</p>
-<ol start="4">
-<li><strong>Formal Verification</strong></li>
-</ol>
-</li>
-<li>
-<p>Mathematically provable explanations</p>
-</li>
-<li>
-<p>Certified robustness of explanations</p>
-</li>
-<li>
-<p>Guaranteed properties</p>
-<h2 id="related-terms">Related Terms<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#related-terms" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-</li>
-</ul>
-</li>
-<li>
-<p><strong>AI Trustworthiness</strong> (AI-0061)</p>
-</li>
-<li>
-<p><strong>Transparency</strong> (AI-0062)</p>
-</li>
-<li>
-<p><strong>Interpretability</strong> (AI-0065)</p>
-</li>
-<li>
-<p><strong>Accountability</strong> (AI-0068)</p>
-</li>
-<li>
-<p><strong>Fairness</strong> (AI-0066)</p>
-</li>
-<li>
-<p><strong>Contestability</strong> (AI-0043)</p>
-<h2 id="version-history">Version History<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#version-history" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-</li>
-<li>
-<p><strong>1.0</strong> (2025-10-27): Initial definition based on ISO/IEC TR 24029-1:2021 and NIST AI RMF</p>
-<hr/>
-<p><em>This definition reflects current best practices in AI explainability and aligns with international regulatory requirements.</em></p>
-<h1 id="explainability-ontology-entry--updated-content">Explainability Ontology Entry – Updated Content<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#explainability-ontology-entry--updated-content" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h1>
-<h2 id="academic-context">Academic Context<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#academic-context" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-</li>
-</ul>
-</li>
-<li>
-<p>Explainability in artificial intelligence represents a fundamental shift in how we conceptualise machine learning systems</p>
-</li>
-<li>
-<p>Defined as the set of processes and methods allowing human users to comprehend and trust results produced by machine learning algorithms[1][2]</p>
-</li>
-<li>
-<p>Distinguishes between explainability (describing decision-making in understandable terms) and interpretability (understanding inner workings of models)[7]</p>
-</li>
-<li>
-<p>Emerged as critical response to “black box” problem where even developers cannot articulate how algorithms arrive at specific outputs[2]</p>
-</li>
-<li>
-<p>Academic consensus recognises explainability as essential for responsible AI development, though exact definitions remain somewhat fluid across disciplines</p>
-<h2 id="current-landscape-2025">Current Landscape (2025)<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#current-landscape-2025" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-<h3 id="industry-adoption-and-implementations">Industry Adoption and Implementations<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#industry-adoption-and-implementations" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
-</li>
-<li>
-<p>Healthcare sector leads adoption, particularly in clinical decision support systems</p>
-</li>
-<li>
-<p>Explainability facilitates shared decision-making between medical professionals and patients[1]</p>
-</li>
-<li>
-<p>Enables doctors to verify AI diagnoses (e.g., hip fracture detection from pelvic x-rays) through human-language explanations and visual heat-maps[1]</p>
-</li>
-<li>
-<p>Transparency requirements essential for regulatory approval and clinical governance</p>
-</li>
-<li>
-<p>Financial services increasingly mandate explainability</p>
-</li>
-<li>
-<p>Required for loan approval/denial decisions, transaction fraud flagging, and regulatory compliance[3]</p>
-</li>
-<li>
-<p>Enables auditing of high-risk algorithmic decisions and meets regulatory inspection standards[4]</p>
-</li>
-<li>
-<p>Organisations like Liferay actively auditing systems to align with transparency principles[3]</p>
-</li>
-<li>
-<p>Human resources and recruitment applications</p>
-</li>
-<li>
-<p>Explainability critical for justifying candidate recommendations and employment decisions[3]</p>
-</li>
-<li>
-<p>Workplace AI systems subject to human oversight requirements, particularly in Spain where non-compliance incurs fines up to €35 million[3]</p>
-</li>
-<li>
-<p>Technical capabilities and limitations</p>
-</li>
-<li>
-<p>Traditional machine learning algorithms (decision trees, linear models) tend toward greater explainability but potentially lower performance[4]</p>
-</li>
-<li>
-<p>Deep learning systems offer superior performance but remain substantially harder to explain—an active research challenge[4]</p>
-</li>
-<li>
-<p>Four distinct explainability types now recognised: design, data, model, and rationale explainability[6]</p>
-</li>
-<li>
-<p>Modern tools enable automated generation of “evidence packages” and deployment of interpreter modules to deduce important prediction factors[4]</p>
-<h3 id="standards-and-frameworks">Standards and Frameworks<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#standards-and-frameworks" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
-</li>
-<li>
-<p>EU Artificial Intelligence Act establishes high-risk category requiring systems be explainable, transparent, auditable, and subject to human supervision[3]</p>
-</li>
-<li>
-<p>EU Regulation 679 grants consumers explicit “right to explanation” and right to challenge AI-driven decisions[4]</p>
-</li>
-<li>
-<p>Regulatory frameworks increasingly treat explainability as legal necessity rather than optional best practice[3]</p>
-<h2 id="research--literature">Research &amp; Literature<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#research--literature" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-</li>
-<li>
-<p>Software Engineering Institute, Carnegie Mellon University (2024). “What is Explainable AI?” <em>SEI Blog</em>. Defines explainability as processes enabling human comprehension and trust in machine learning outputs, with applications across healthcare, finance, and regulatory contexts.[1]</p>
-</li>
-<li>
-<p>IBM (2025). “What is Explainable AI (XAI)?” <em>IBM Think</em>. Characterises XAI as essential for building organisational trust, ensuring responsible AI development, and meeting regulatory standards through transparency in model accuracy, fairness, and decision-making outcomes.[2]</p>
-</li>
-<li>
-<p>Bismart (2025). “Explainable AI (XAI) in 2025: How to Trust AI in 2025.” <em>Bismart Blog</em>. Examines regulatory drivers including EU AI Act requirements and Spanish labour compliance frameworks, demonstrating explainability as strategic advantage and legal imperative.[3]</p>
-</li>
-<li>
-<p>C3 AI (2025). “What is Explainability?” <em>C3 AI Glossary</em>. Discusses trade-offs between algorithm explainability and performance, noting that traditional algorithms sacrifice performance for transparency whilst deep learning systems present inverse challenge.[4]</p>
-</li>
-<li>
-<p>Devabit (2025). “What Is XAI? All-In Guide to Explainable AI in 2025.” <em>Devabit Blog</em>. Synthesises rationale for explainability across trust, accountability, bias detection, regulatory compliance, optimisation, ethical decision-making, and human-AI collaboration.[5]</p>
-</li>
-<li>
-<p>DeBevoise &amp; Plimpton LLP (2025). “AI Explainability Explained: When the Black Box Matters and When It Doesn’t.” <em>DeBevoise Data Blog</em>. Delineates four explainability categories: design (purpose and functionality), data (training sources and suitability), model (inner mechanisms), and rationale (decision drivers).[6]</p>
-</li>
-<li>
-<p>Cimplifi (2025). “Transparency, Explainability, and Interpretability of AI.” <em>Cimplifi Resources</em>. Clarifies distinction between explainability (describing decision processes in understandable terms) and related concepts of transparency and interpretability.[7]</p>
-</li>
-<li>
-<p>MIT Sloan Management Review (2025). “AI Explainability: How to Avoid Rubber-Stamping Recommendations.” Contextualises explainability within AI governance frameworks requiring clear, meaningful explanations for human stakeholders.[8]</p>
-<h2 id="uk-context">UK Context<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#uk-context" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-</li>
-<li>
-<p>British regulatory landscape increasingly aligned with EU standards through retained EU law and emerging domestic frameworks</p>
-</li>
-<li>
-<p>Financial Conduct Authority (FCA) and Information Commissioner’s Office (ICO) emphasising explainability requirements for algorithmic decision-making[3]</p>
-</li>
-<li>
-<p>NHS trusts adopting explainability standards for AI clinical decision support systems, particularly in diagnostic imaging[1]</p>
-</li>
-<li>
-<p>North England innovation hubs developing explainability expertise</p>
-</li>
-<li>
-<p>Manchester’s AI research community (University of Manchester, Manchester Metropolitan University) contributing to interpretability research and healthcare applications</p>
-</li>
-<li>
-<p>Leeds and Sheffield universities advancing explainability frameworks for financial services and manufacturing sectors</p>
-</li>
-<li>
-<p>Newcastle’s digital innovation initiatives incorporating explainability into governance standards</p>
-</li>
-<li>
-<p>UK organisations proactively implementing explainability</p>
-</li>
-<li>
-<p>Financial institutions auditing algorithmic systems ahead of regulatory requirements</p>
-</li>
-<li>
-<p>NHS trusts establishing transparency protocols for AI-assisted diagnostics</p>
-</li>
-<li>
-<p>Public sector bodies preparing for anticipated UK AI Bill requirements</p>
-<h2 id="future-directions">Future Directions<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#future-directions" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-</li>
-<li>
-<p>Emerging trends and developments</p>
-</li>
-<li>
-<p>Shift from post-hoc explainability (explaining existing models) toward inherently interpretable model design</p>
-</li>
-<li>
-<p>Integration of explainability into model development lifecycle rather than treating as afterthought</p>
-</li>
-<li>
-<p>Standardisation of explainability metrics and evaluation frameworks across sectors</p>
-</li>
-<li>
-<p>Development of domain-specific explainability approaches (healthcare differs substantially from finance)</p>
-</li>
-<li>
-<p>Anticipated challenges</p>
-</li>
-<li>
-<p>Balancing explainability requirements against model performance and computational efficiency</p>
-</li>
-<li>
-<p>Establishing shared vocabulary across technical, regulatory, and stakeholder communities</p>
-</li>
-<li>
-<p>Scaling explainability approaches to increasingly complex AI systems</p>
-</li>
-<li>
-<p>Addressing tension between technical explainability and meaningful human understanding</p>
-</li>
-<li>
-<p>Research priorities</p>
-</li>
-<li>
-<p>Developing explainability methods suitable for deep learning and large language models</p>
-</li>
-<li>
-<p>Creating standardised evaluation frameworks for assessing explanation quality</p>
-</li>
-<li>
-<p>Investigating cognitive science of how humans actually comprehend AI explanations</p>
-</li>
-<li>
-<p>Exploring interactive explainability systems enabling stakeholder dialogue with AI systems</p>
-</li>
-<li>
-<p>Advancing fairness diagnostics through explainability mechanisms</p>
-<hr/>
-<p><strong>Note:</strong> This entry reflects the current state of explainability discourse as of November 2025. The field remains actively evolving, particularly regarding regulatory implementation and technical standardisation. Organisations should treat explainability as foundational to responsible AI deployment rather than compliance checkbox—though admittedly, regulatory pressure does concentrate minds wonderfully.</p>
-<h4 id="references">References<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#references" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h4>
-<h3 id="primary-sources">Primary Sources<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#primary-sources" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
-<ol>
-<li>
-<p><strong>ISO/IEC TR 24029-1:2021</strong> - Assessment of the robustness of neural networks — Part 1: Overview</p>
-</li>
-</ol>
-<ul>
-<li>
-<p>Section 4.3: “Explainability and interpretability”</p>
-</li>
-<li>
-<p>Distinguishes explainability from interpretability</p>
-</li>
-<li>
-<p>Source: ISO/IEC JTC 1/SC 42</p>
-<ol start="2">
-<li><strong>NIST AI Risk Management Framework (AI RMF 1.0)</strong>, January 2023</li>
-</ol>
-</li>
-<li>
-<p>Section 2.2: “Explainable and Interpretable”</p>
-</li>
-<li>
-<p>“AI systems provide explanations appropriate to the context and level of risk”</p>
-</li>
-<li>
-<p>Source: National Institute of Standards and Technology</p>
-<ol start="3">
-<li><strong>EU AI Act</strong> (Regulation 2024/1689), June 2024</li>
-</ol>
-</li>
-<li>
-<p>Article 13(3)(b): “Enable deployers to interpret the system’s output”</p>
-</li>
-<li>
-<p>Recital 47: Explanation requirements for high-risk systems</p>
-</li>
-<li>
-<p>Source: European Parliament and Council</p>
-<h3 id="supporting-standards">Supporting Standards<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#supporting-standards" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
-<ol start="4">
-<li><strong>ISO/IEC 23894:2023</strong> - Guidance on risk management</li>
-</ol>
-</li>
-<li>
-<p>Section 7.4.3: “Explainability considerations in risk management”</p>
-<ol start="5">
-<li><strong>GDPR</strong> (Regulation 2016/679), Article 22</li>
-</ol>
-</li>
-<li>
-<p>Right to explanation for automated decision-making</p>
-</li>
-<li>
-<p>Meaningful information about the logic involved</p>
-</li>
-</ul>
-</li>
-</ul>
-<h3 id="provenance">Provenance<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#provenance" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3></article><hr/><div class="page-footer"><div class="sidebar-fold"><button type="button" class="sidebar-fold-button" data-side="left" aria-label="Fold the left sidebar" title="Fold or unfold the left sidebar"><span class="when-open">«</span><span class="when-folded">»</span></button><button type="button" class="sidebar-fold-button" data-side="right" aria-label="Fold the right sidebar" title="Fold or unfold the right sidebar"><span class="when-open">»</span><span class="when-folded">«</span></button></div></div></div><div class="right sidebar"><div class="graph"><h3>Graph View</h3><div class="graph-outer"><div class="graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:1,&quot;scale&quot;:1.1,&quot;repelForce&quot;:0.5,&quot;centerForce&quot;:0.3,&quot;linkDistance&quot;:30,&quot;fontSize&quot;:0.6,&quot;opacityScale&quot;:1,&quot;showTags&quot;:true,&quot;removeTags&quot;:[],&quot;focusOnHover&quot;:false,&quot;enableRadial&quot;:false}"></div><button class="global-graph-icon" aria-label="Global Graph"><svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 55 55" fill="currentColor" xml:space="preserve"><path d="M49,0c-3.309,0-6,2.691-6,6c0,1.035,0.263,2.009,0.726,2.86l-9.829,9.829C32.542,17.634,30.846,17,29,17
+</section></article><hr/><div class="page-footer"><div class="sidebar-fold"><button type="button" class="sidebar-fold-button" data-side="left" aria-label="Fold the left sidebar" title="Fold or unfold the left sidebar"><span class="when-open">«</span><span class="when-folded">»</span></button><button type="button" class="sidebar-fold-button" data-side="right" aria-label="Fold the right sidebar" title="Fold or unfold the right sidebar"><span class="when-open">»</span><span class="when-folded">«</span></button></div></div></div><div class="right sidebar"><div class="graph"><h3>Graph View</h3><div class="graph-outer"><div class="graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:1,&quot;scale&quot;:1.1,&quot;repelForce&quot;:0.5,&quot;centerForce&quot;:0.3,&quot;linkDistance&quot;:30,&quot;fontSize&quot;:0.6,&quot;opacityScale&quot;:1,&quot;showTags&quot;:true,&quot;removeTags&quot;:[],&quot;focusOnHover&quot;:false,&quot;enableRadial&quot;:false}"></div><button class="global-graph-icon" aria-label="Global Graph"><svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 55 55" fill="currentColor" xml:space="preserve"><path d="M49,0c-3.309,0-6,2.691-6,6c0,1.035,0.263,2.009,0.726,2.86l-9.829,9.829C32.542,17.634,30.846,17,29,17
                 s-3.542,0.634-4.898,1.688l-7.669-7.669C16.785,10.424,17,9.74,17,9c0-2.206-1.794-4-4-4S9,6.794,9,9s1.794,4,4,4
                 c0.74,0,1.424-0.215,2.019-0.567l7.669,7.669C21.634,21.458,21,23.154,21,25s0.634,3.542,1.688,4.897L10.024,42.562
                 C8.958,41.595,7.549,41,6,41c-3.309,0-6,2.691-6,6s2.691,6,6,6s6-2.691,6-6c0-1.035-0.263-2.009-0.726-2.86l12.829-12.829
@@ -970,5 +109,5 @@
                 C46.042,11.405,47.451,12,49,12c3.309,0,6-2.691,6-6S52.309,0,49,0z M11,9c0-1.103,0.897-2,2-2s2,0.897,2,2s-0.897,2-2,2
                 S11,10.103,11,9z M6,51c-2.206,0-4-1.794-4-4s1.794-4,4-4s4,1.794,4,4S8.206,51,6,51z M33,49c0,2.206-1.794,4-4,4s-4-1.794-4-4
                 s1.794-4,4-4S33,46.794,33,49z M29,31c-3.309,0-6-2.691-6-6s2.691-6,6-6s6,2.691,6,6S32.309,31,29,31z M47,41c0,1.103-0.897,2-2,2
-                s-2-0.897-2-2s0.897-2,2-2S47,39.897,47,41z M49,10c-2.206,0-4-1.794-4-4s1.794-4,4-4s4,1.794,4,4S51.206,10,49,10z"></path></svg></button></div><div class="global-graph-outer"><div class="global-graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:-1,&quot;scale&quot;:0.9,&quot;repelForce&quot;:0.5,&quot;centerForce&quot;:0.2,&quot;linkDistance&quot;:30,&quot;fontSize&quot;:0.6,&quot;opacityScale&quot;:1,&quot;showTags&quot;:true,&quot;removeTags&quot;:[],&quot;focusOnHover&quot;:true,&quot;enableRadial&quot;:true}"></div></div></div><div class="toc desktop-only"><button type="button" class="toc-header" aria-controls="toc-2347" aria-expanded="true"><h3>Table of Contents</h3><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><ul id="list-1" class="toc-content overflow"><li class="depth-2"><a href="#semantic-classification" data-for="semantic-classification">Semantic Classification</a></li><li class="depth-2"><a href="#content" data-for="content">Content</a></li><li class="depth-2"><a href="#types-of-explanations" data-for="types-of-explanations">Types of Explanations</a></li><li class="depth-2"><a href="#explanation-methods" data-for="explanation-methods">Explanation Methods</a></li><li class="depth-1"><a href="#explainability-vs-interpretability" data-for="explainability-vs-interpretability">Explainability vs. Interpretability</a></li><li class="depth-1"><a href="#relationships" data-for="relationships">Relationships</a></li><li class="depth-1"><a href="#audience-specific-explanations" data-for="audience-specific-explanations">Audience-Specific Explanations</a></li><li class="depth-2"><a href="#end-users" data-for="end-users">End Users</a></li><li class="depth-2"><a href="#domain-experts" data-for="domain-experts">Domain Experts</a></li><li class="depth-2"><a href="#regulators" data-for="regulators">Regulators</a></li><li class="depth-2"><a href="#developers" data-for="developers">Developers</a></li><li class="depth-1"><a href="#quality-criteria-for-explanations" data-for="quality-criteria-for-explanations">Quality Criteria for Explanations</a></li><li class="depth-2"><a href="#darpa-xai-program-criteria" data-for="darpa-xai-program-criteria">DARPA XAI Program Criteria</a></li><li class="depth-1"><a href="#technical-implementation" data-for="technical-implementation">Technical Implementation</a></li><li class="depth-2"><a href="#explainability-pipeline" data-for="explainability-pipeline">Explainability Pipeline</a></li><li class="depth-2"><a href="#evaluation-metrics" data-for="evaluation-metrics">Evaluation Metrics</a></li><li class="depth-1"><a href="#regulatory-requirements" data-for="regulatory-requirements">Regulatory Requirements</a></li><li class="depth-2"><a href="#gdpr-article-22" data-for="gdpr-article-22">GDPR Article 22</a></li><li class="depth-2"><a href="#eu-ai-act" data-for="eu-ai-act">EU AI Act</a></li><li class="depth-1"><a href="#domain-specific-applications" data-for="domain-specific-applications">Domain-Specific Applications</a></li><li class="depth-2"><a href="#healthcare" data-for="healthcare">Healthcare</a></li><li class="depth-2"><a href="#finance" data-for="finance">Finance</a></li><li class="depth-2"><a href="#criminal-justice" data-for="criminal-justice">Criminal Justice</a></li><li class="depth-1"><a href="#challenges-and-limitations" data-for="challenges-and-limitations">Challenges and Limitations</a></li><li class="depth-2"><a href="#technical-challenges" data-for="technical-challenges">Technical Challenges</a></li><li class="depth-2"><a href="#human-factors" data-for="human-factors">Human Factors</a></li><li class="depth-1"><a href="#best-practices" data-for="best-practices">Best Practices</a></li><li class="depth-1"><a href="#research-frontiers" data-for="research-frontiers">Research Frontiers</a></li><li class="depth-1"><a href="#related-terms" data-for="related-terms">Related Terms</a></li><li class="depth-1"><a href="#version-history" data-for="version-history">Version History</a></li><li class="depth-0"><a href="#explainability-ontology-entry--updated-content" data-for="explainability-ontology-entry--updated-content">Explainability Ontology Entry – Updated Content</a></li><li class="depth-1"><a href="#academic-context" data-for="academic-context">Academic Context</a></li><li class="depth-1"><a href="#current-landscape-2025" data-for="current-landscape-2025">Current Landscape (2025)</a></li><li class="depth-2"><a href="#industry-adoption-and-implementations" data-for="industry-adoption-and-implementations">Industry Adoption and Implementations</a></li><li class="depth-2"><a href="#standards-and-frameworks" data-for="standards-and-frameworks">Standards and Frameworks</a></li><li class="depth-1"><a href="#research--literature" data-for="research--literature">Research &amp; Literature</a></li><li class="depth-1"><a href="#uk-context" data-for="uk-context">UK Context</a></li><li class="depth-1"><a href="#future-directions" data-for="future-directions">Future Directions</a></li><li class="depth-2"><a href="#primary-sources" data-for="primary-sources">Primary Sources</a></li><li class="depth-2"><a href="#supporting-standards" data-for="supporting-standards">Supporting Standards</a></li><li class="depth-2"><a href="#provenance" data-for="provenance">Provenance</a></li><li class="overflow-end"></li></ul></div><div class="backlinks"><h3>Backlinks</h3><ul id="list-2" class="overflow"><li><a href="../pages/AAAI" class="internal">AAAI</a></li><li><a href="../pages/AI-Accountability" class="internal">AI Accountability</a></li><li><a href="../pages/AI-Development" class="internal">AI Development</a></li><li><a href="../pages/AI-Ethics-Checklist" class="internal">AI Ethics Checklist</a></li><li><a href="../pages/AI-Risk-Register" class="internal">AI Risk Register</a></li><li><a href="../pages/AI-System" class="internal">AI System</a></li><li><a href="../pages/AI-Trustworthiness-Dimensions" class="internal">AI Trustworthiness Dimensions</a></li><li><a href="../pages/AI-User" class="internal">AI User</a></li><li><a href="../pages/Ai-Governance-Principle" class="internal">Ai Governance Principle</a></li><li><a href="../pages/Algorithmic-Accountability" class="internal">Algorithmic Accountability</a></li><li><a href="../pages/Algorithmic-Bias" class="internal">Algorithmic Bias</a></li><li><a href="../pages/Algorithmic-Fairness" class="internal">Algorithmic Fairness</a></li><li><a href="../pages/Anti-Money-Laundering" class="internal">anti-money laundering</a></li><li><a href="../pages/Automated-Design" class="internal">Automated Design</a></li><li><a href="../pages/Automation-Bias" class="internal">Automation Bias</a></li><li><a href="../pages/Behavior-Analysis" class="internal">Behavior Analysis</a></li><li><a href="../pages/Bias-Detection-Methods" class="internal">Bias Detection Methods</a></li><li><a href="../pages/Compliance-Audit-Trail" class="internal">Compliance Audit Trail</a></li><li><a href="../pages/Conformity-Assessment" class="internal">conformity assessment</a></li><li><a href="../pages/Constraint" class="internal">Constraint</a></li><li><a href="../pages/Human-Oversight" class="internal">Human Oversight</a></li><li><a href="../pages/IEEE-P7003-2021" class="internal">IEEE P7003-2021</a></li><li><a href="../pages/Legal-Compliance" class="internal">legal compliance</a></li><li><a href="../pages/Model-Deployment" class="internal">Model Deployment</a></li><li><a href="../pages/Model-Governance" class="internal">Model Governance</a></li><li><a href="../pages/Model-Validation" class="internal">Model Validation</a></li><li><a href="../pages/Multi-Agent-Systems" class="internal">multi-agent systems</a></li><li><a href="../pages/OECD-AI-Principles" class="internal">OECD AI Principles</a></li><li><a href="../pages/Property" class="internal">Property</a></li><li><a href="../pages/Redress-Mechanism" class="internal">Redress Mechanism</a></li><li><a href="../pages/Sensitivity" class="internal">Sensitivity</a></li><li><a href="../pages/Trust" class="internal">Trust</a></li><li><a href="../pages/Usability" class="internal">Usability</a></li><li class="overflow-end"></li></ul></div></div><footer class><p>Created with <a href="https://quartz.jzhao.xyz/">Quartz v4.5.2</a> © 2026</p><ul><li><a href="https://narrativegoldmine.com/data/ontology.ttl">Ontology (Turtle)</a></li><li><a href="https://narrativegoldmine.com/api/search-index.json">Search index</a></li><li><a href="https://narrativegoldmine.com/context/v2.jsonld">JSON-LD context</a></li><li><a href="https://narrativegoldmine.com/">Explorer</a></li><li><a href="https://narrativegoldmine.com/contact/">Contact</a></li></ul></footer></div></div></body><script type="application/javascript">function n(){let t=this.parentElement;t.classList.toggle("is-collapsed");let e=t.getElementsByClassName("callout-content")[0];if(!e)return;let l=t.classList.contains("is-collapsed");e.style.gridTemplateRows=l?"0fr":"1fr"}function c(){let t=document.getElementsByClassName("callout is-collapsible");for(let e of t){let l=e.getElementsByClassName("callout-title")[0],s=e.getElementsByClassName("callout-content")[0];if(!l||!s)continue;l.addEventListener("click",n),window.addCleanup(()=>l.removeEventListener("click",n));let o=e.classList.contains("is-collapsed");s.style.gridTemplateRows=o?"0fr":"1fr"}}document.addEventListener("nav",c);
+                s-2-0.897-2-2s0.897-2,2-2S47,39.897,47,41z M49,10c-2.206,0-4-1.794-4-4s1.794-4,4-4s4,1.794,4,4S51.206,10,49,10z"></path></svg></button></div><div class="global-graph-outer"><div class="global-graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:-1,&quot;scale&quot;:0.9,&quot;repelForce&quot;:0.5,&quot;centerForce&quot;:0.2,&quot;linkDistance&quot;:30,&quot;fontSize&quot;:0.6,&quot;opacityScale&quot;:1,&quot;showTags&quot;:true,&quot;removeTags&quot;:[],&quot;focusOnHover&quot;:true,&quot;enableRadial&quot;:true}"></div></div></div><div class="toc desktop-only"><button type="button" class="toc-header" aria-controls="toc-1729" aria-expanded="true"><h3>Table of Contents</h3><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><ul id="list-1" class="toc-content overflow"><li class="depth-0"><a href="#concepts-and-terminology" data-for="concepts-and-terminology">Concepts and terminology</a></li><li class="depth-0"><a href="#scope-and-audience" data-for="scope-and-audience">Scope and audience</a></li><li class="depth-0"><a href="#intrinsically-interpretable-models" data-for="intrinsically-interpretable-models">Intrinsically interpretable models</a></li><li class="depth-0"><a href="#post-hoc-methods" data-for="post-hoc-methods">Post-hoc methods</a></li><li class="depth-0"><a href="#evaluating-explanations" data-for="evaluating-explanations">Evaluating explanations</a></li><li class="depth-0"><a href="#large-language-models" data-for="large-language-models">Large language models</a></li><li class="depth-0"><a href="#law-and-standards" data-for="law-and-standards">Law and standards</a></li><li class="depth-0"><a href="#applications" data-for="applications">Applications</a></li><li class="depth-0"><a href="#limitations-and-outlook" data-for="limitations-and-outlook">Limitations and outlook</a></li><li class="overflow-end"></li></ul></div><div class="backlinks"><h3>Backlinks</h3><ul id="list-2" class="overflow"><li><a href="../pages/AAAI" class="internal">AAAI</a></li><li><a href="../pages/AI-Accountability" class="internal">AI Accountability</a></li><li><a href="../pages/AI-Agent" class="internal">AI Agent</a></li><li><a href="../pages/AI-Capability-Evidence-Compendium" class="internal">AI Capability Evidence Compendium</a></li><li><a href="../pages/AI-Ethics-Checklist" class="internal">AI Ethics Checklist</a></li><li><a href="../pages/AI-Monitoring" class="internal">AI Monitoring</a></li><li><a href="../pages/AI-Risk-Register" class="internal">AI Risk Register</a></li><li><a href="../pages/AI-System" class="internal">AI System</a></li><li><a href="../pages/AI-Trustworthiness-Dimensions" class="internal">AI Trustworthiness Dimensions</a></li><li><a href="../pages/AI-User" class="internal">AI User</a></li><li><a href="../pages/Accountability-(OECD)" class="internal">Accountability (OECD)</a></li><li><a href="../pages/Accountable-Party" class="internal">Accountable Party</a></li><li><a href="../pages/Ai-Governance-Principle" class="internal">Ai Governance Principle</a></li><li><a href="../pages/Algorithmic-Accountability" class="internal">Algorithmic Accountability</a></li><li><a href="../pages/Algorithmic-Fairness" class="internal">Algorithmic Fairness</a></li><li><a href="../pages/Algorithmic-Transparency-Reports" class="internal">Algorithmic Transparency Reports</a></li><li><a href="../pages/Anti-Money-Laundering" class="internal">anti-money laundering</a></li><li><a href="../pages/Automated-Design" class="internal">Automated Design</a></li><li><a href="../pages/Automation-Bias" class="internal">Automation Bias</a></li><li><a href="../pages/Behavior-Analysis" class="internal">Behavior Analysis</a></li><li><a href="../pages/Bias-Detection-Methods" class="internal">Bias Detection Methods</a></li><li><a href="../pages/Black-Box-Model" class="internal">Black-Box Model</a></li><li><a href="../pages/Compliance-Audit-Trail" class="internal">Compliance Audit Trail</a></li><li><a href="../pages/Conformity-Assessment" class="internal">conformity assessment</a></li><li><a href="../pages/Democratic-Values" class="internal">Democratic Values</a></li><li><a href="../pages/Deployer" class="internal">Deployer</a></li><li><a href="../pages/ETSI-Domain:-Ethics--and--Law" class="internal">ETSI Domain: Ethics &amp; Law</a></li><li><a href="../pages/ETSI-Domain:-Governance--and--Compliance" class="internal">ETSI Domain: Governance &amp; Compliance</a></li><li><a href="../pages/Explainability-(OECD)" class="internal">Explainability (OECD)</a></li><li><a href="../pages/Feature-Importance" class="internal">Feature Importance</a></li><li><a href="../pages/Human-Oversight" class="internal">Human Oversight</a></li><li><a href="../pages/Human-in-the-Loop" class="internal">Human in the Loop</a></li><li><a href="../pages/IEEE-P2976-(XAI)" class="internal">IEEE P2976 (XAI)</a></li><li><a href="../pages/IEEE-P7003-2021" class="internal">IEEE P7003-2021</a></li><li><a href="../pages/Interpretability" class="internal">Interpretability</a></li><li><a href="../pages/Interpretable-AI" class="internal">Interpretable AI</a></li><li><a href="../pages/Legal-Compliance" class="internal">legal compliance</a></li><li><a href="../pages/Limited-Risk-AI" class="internal">Limited Risk AI</a></li><li><a href="../pages/Model-Card" class="internal">Model Card</a></li><li><a href="../pages/Model-Deployment" class="internal">Model Deployment</a></li><li><a href="../pages/Model-Governance" class="internal">Model Governance</a></li><li><a href="../pages/Model-Performance" class="internal">Model Performance</a></li><li><a href="../pages/Model-Validation" class="internal">Model Validation</a></li><li><a href="../pages/Multi-Agent-System" class="internal">Multi-Agent System</a></li><li><a href="../pages/OECD-AI-Principles" class="internal">OECD AI Principles</a></li><li><a href="../pages/Property" class="internal">Property</a></li><li><a href="../pages/Responsible-AI" class="internal">Responsible AI</a></li><li><a href="../pages/Robustness" class="internal">Robustness</a></li><li><a href="../pages/Rule-of-Law" class="internal">Rule of Law</a></li><li><a href="../pages/Sensitivity" class="internal">Sensitivity</a></li><li><a href="../pages/Source-Attribution" class="internal">Source Attribution</a></li><li><a href="../pages/Transparency" class="internal">Transparency</a></li><li><a href="../pages/Trust" class="internal">Trust</a></li><li><a href="../pages/Usability" class="internal">Usability</a></li><li class="overflow-end"></li></ul></div></div><footer class><p>Created with <a href="https://quartz.jzhao.xyz/">Quartz v4.5.2</a> © 2026</p><ul><li><a href="https://narrativegoldmine.com/data/ontology.ttl">Ontology (Turtle)</a></li><li><a href="https://narrativegoldmine.com/api/search-index.json">Search index</a></li><li><a href="https://narrativegoldmine.com/context/v2.jsonld">JSON-LD context</a></li><li><a href="https://narrativegoldmine.com/">Explorer</a></li><li><a href="https://narrativegoldmine.com/contact/">Contact</a></li></ul></footer></div></div></body><script type="application/javascript">function n(){let t=this.parentElement;t.classList.toggle("is-collapsed");let e=t.getElementsByClassName("callout-content")[0];if(!e)return;let l=t.classList.contains("is-collapsed");e.style.gridTemplateRows=l?"0fr":"1fr"}function c(){let t=document.getElementsByClassName("callout is-collapsible");for(let e of t){let l=e.getElementsByClassName("callout-title")[0],s=e.getElementsByClassName("callout-content")[0];if(!l||!s)continue;l.addEventListener("click",n),window.addCleanup(()=>l.removeEventListener("click",n));let o=e.classList.contains("is-collapsed");s.style.gridTemplateRows=o?"0fr":"1fr"}}document.addEventListener("nav",c);
 </script><script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/copy-tex.min.js" type="application/javascript"></script><script src="../postscript.js" type="module"></script></html>

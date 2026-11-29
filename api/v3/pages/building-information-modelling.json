@@ -44,8 +44,8 @@
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:digital-twin-technology",
-        "label": "Digital Twin Technology"
+        "id": "urn:ngm:class:digital-twin",
+        "label": "Digital Twin"
       }
     ],
     "dependsOn": [
@@ -98,10 +98,6 @@
       {
         "id": "urn:ngm:class:photogrammetry",
         "label": "Photogrammetry"
-      },
-      {
-        "id": "urn:ngm:class:spatial-computing",
-        "label": "Spatial Computing"
       }
     ]
   },
@@ -158,8 +154,8 @@
         "label": "Control Interface"
       },
       {
-        "id": "urn:ngm:class:real-time-synchronisation",
-        "label": "Real-Time Synchronisation"
+        "id": "urn:ngm:class:digital-twin-ecosystem",
+        "label": "Digital Twin Ecosystem"
       }
     ],
     "requires": [
@@ -184,23 +180,19 @@
         "label": "3D Visualisation"
       },
       {
+        "id": "urn:ngm:class:cloud-computing",
+        "label": "Cloud Computing"
+      },
+      {
+        "id": "urn:ngm:class:cyber-physical-systems",
+        "label": "Cyber Physical Systems"
+      },
+      {
         "id": "urn:ngm:class:data-aggregation",
         "label": "Data Aggregation"
-      },
-      {
-        "id": "urn:ngm:class:io-t-infrastructure",
-        "label": "IoT Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
       }
     ],
     "enables": [
-      {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
-      },
       {
         "id": "urn:ngm:class:immersive-computing",
         "label": "Immersive Computing"
@@ -214,8 +206,16 @@
         "label": "Scene Understanding"
       },
       {
+        "id": "urn:ngm:class:autonomous-system",
+        "label": "Autonomous Systems"
+      },
+      {
         "id": "urn:ngm:class:collaborative-systems-modality-design",
         "label": "Collaborative Design"
+      },
+      {
+        "id": "urn:ngm:class:industrial-metaverse",
+        "label": "Industrial Metaverse"
       },
       {
         "id": "urn:ngm:class:predictive-maintenance",
@@ -224,16 +224,20 @@
       {
         "id": "urn:ngm:class:process-optimisation",
         "label": "Process Optimisation"
-      },
-      {
-        "id": "urn:ngm:class:remote-monitoring",
-        "label": "Remote Monitoring"
       }
     ],
     "contrastsWith": [
       {
         "id": "urn:ngm:class:pervasive-computing",
         "label": "Pervasive Computing"
+      },
+      {
+        "id": "urn:ngm:class:bim-virtual-model",
+        "label": "Building Information Modelling"
+      },
+      {
+        "id": "urn:ngm:class:simulation-modelling",
+        "label": "Simulation Modelling"
       },
       {
         "id": "urn:ngm:class:autonomous-agent",
@@ -304,8 +308,8 @@
         "label": "Head-Mounted Display"
       },
       {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
+        "id": "urn:ngm:class:3-d-rendering",
+        "label": "3D Rendering"
       }
     ],
     "supports": [
@@ -326,6 +330,14 @@
       {
         "id": "urn:ngm:class:web-xr",
         "label": "WebXR"
+      },
+      {
+        "id": "urn:ngm:class:industrial-internet-consortium",
+        "label": "Industrial Internet Consortium"
+      },
+      {
+        "id": "urn:ngm:class:iso-iec-jtc-1",
+        "label": "ISO/IEC JTC 1"
       }
     ],
     "relatedTo": [
@@ -334,8 +346,20 @@
         "label": "Positioning Navigation and Timing"
       },
       {
+        "id": "urn:ngm:class:asset-lifecycle-management",
+        "label": "Asset Lifecycle Management"
+      },
+      {
+        "id": "urn:ngm:class:cyber-physical-systems",
+        "label": "Cyber Physical Systems"
+      },
+      {
         "id": "urn:ngm:class:digital-elevation-model",
         "label": "Digital Elevation Model"
+      },
+      {
+        "id": "urn:ngm:class:model-based-engineering",
+        "label": "Model-Based Engineering"
       },
       {
         "id": "urn:ngm:class:affective-computing",
@@ -348,18 +372,6 @@
       {
         "id": "urn:ngm:class:user-experience-design",
         "label": "User Experience Design"
-      },
-      {
-        "id": "urn:ngm:class:sc-display-and-rendering",
-        "label": "Display and Rendering"
-      },
-      {
-        "id": "urn:ngm:class:sc-interaction",
-        "label": "Interaction Technology"
-      },
-      {
-        "id": "urn:ngm:class:sc-standards-and-interop",
-        "label": "Standards and Interoperability"
       }
     ]
   },

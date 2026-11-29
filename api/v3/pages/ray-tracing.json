@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Ray Tracing is a physically-based light-transport simulation technique in computer graphics that generates images by casting rays from a virtual camera through each image-plane pixel into a three-dimensional scene, recursively computing colour values by evaluating ray-geometry intersections, surf...",
+  "definition": "Ray Tracing is a rendering technique in computer graphics that works out the colour of each pixel by following rays from a virtual camera into a three-dimensional scene, finding the surfaces they hit and spawning further rays for shadows, reflection and refraction. Introduced in its recursive form by Turner Whitted in 1980 and given a physical basis by Kajiya's rendering equation, it is accelerated by bounding volume hierarchies and, since 2018, by dedicated GPU hardware exposed through DirectX Raytracing and Vulkan ray tracing extensions.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:sc-display-and-rendering",
@@ -152,8 +152,8 @@
         "label": "Photorealistic Rendering"
       },
       {
-        "id": "urn:ngm:class:reflections",
-        "label": "Reflections"
+        "id": "urn:ngm:class:reflection",
+        "label": "Reflection"
       },
       {
         "id": "urn:ngm:class:real-time-path-tracing",
@@ -226,10 +226,6 @@
       {
         "id": "urn:ngm:class:whitted-ray-tracing",
         "label": "Whitted Ray Tracing"
-      },
-      {
-        "id": "urn:ngm:class:importance-sampling",
-        "label": "Multiple Importance Sampling"
       }
     ],
     "contrastsWith": [
@@ -302,12 +298,12 @@
         "label": "Neural Denoising"
       },
       {
-        "id": "urn:ngm:class:ai-upscaling-and-super-resolution",
-        "label": "AI Upscaling"
-      },
-      {
         "id": "urn:ngm:class:spatiotemporal-filtering",
         "label": "Spatiotemporal Filtering"
+      },
+      {
+        "id": "urn:ngm:class:bounding-volume-hierarchy",
+        "label": "Bounding Volume Hierarchy"
       }
     ],
     "supports": [
@@ -350,10 +346,6 @@
         "label": "Khronos Vulkan KHR_ray_tracing"
       },
       {
-        "id": "urn:ngm:class:vulkan",
-        "label": "Khronos Vulkan KHR_ray_tracing"
-      },
-      {
         "id": "urn:ngm:class:directx-raytracing",
         "label": "DirectX Raytracing"
       },
@@ -389,12 +381,8 @@
         "label": "Vulkan"
       },
       {
-        "id": "urn:ngm:class:neural-radiance-fields",
-        "label": "Neural Radiance Fields"
-      },
-      {
-        "id": "urn:ngm:class:physically-based-rendering",
-        "label": "Physically Based Rendering"
+        "id": "urn:ngm:class:neural-radiance-field",
+        "label": "Neural Radiance Field"
       },
       {
         "id": "urn:ngm:class:directx",
@@ -453,9 +441,9 @@
       "slug": "sc-platform-and-environment"
     },
     {
-      "id": "urn:ngm:class:semantic-spatial-web-layer",
-      "label": "Semantic Spatial Web Layer",
-      "slug": "semantic-spatial-web-layer"
+      "id": "urn:ngm:class:spatial-web",
+      "label": "Spatial Web",
+      "slug": "spatial-web"
     }
   ],
   "inheritedRelations": {
@@ -579,8 +567,8 @@
         "label": "Content Distribution Network"
       },
       {
-        "id": "urn:ngm:class:database-system",
-        "label": "Database System"
+        "id": "urn:ngm:class:database",
+        "label": "Database"
       },
       {
         "id": "urn:ngm:class:extended-reality",
@@ -743,6 +731,10 @@
         "label": "glTF"
       },
       {
+        "id": "urn:ngm:class:ieee-p-2048",
+        "label": "IEEE P2048"
+      },
+      {
         "id": "urn:ngm:class:open-xr",
         "label": "OpenXR"
       },
@@ -761,8 +753,8 @@
         "label": "Multiverse"
       },
       {
-        "id": "urn:ngm:class:semantic-spatial-web-layer",
-        "label": "Semantic Spatial Web Layer"
+        "id": "urn:ngm:class:spatial-web",
+        "label": "Spatial Web"
       }
     ],
     "relatedTo": [
@@ -779,6 +771,10 @@
         "label": "Virtual Reality"
       },
       {
+        "id": "urn:ngm:class:physically-based-rendering",
+        "label": "Physically Based Rendering"
+      },
+      {
         "id": "urn:ngm:class:spatial-computing",
         "label": "Spatial Computing"
       },
@@ -793,10 +789,6 @@
       {
         "id": "urn:ngm:class:subsurface-scattering",
         "label": "Subsurface Scattering"
-      },
-      {
-        "id": "urn:ngm:class:lightmap-baking",
-        "label": "Lightmap Baking"
       }
     ]
   },
@@ -1228,16 +1220,16 @@
   ],
   "backlinks": [
     {
+      "slug": "3-d-gaussian-splatting",
+      "label": "3D Gaussian Splatting"
+    },
+    {
       "slug": "bounding-volume-hierarchy",
       "label": "Bounding Volume Hierarchy"
     },
     {
       "slug": "gpu",
       "label": "GPU"
-    },
-    {
-      "slug": "gaussian-splatting",
-      "label": "Gaussian Splatting"
     },
     {
       "slug": "global-illumination",
@@ -1262,11 +1254,172 @@
     {
       "slug": "virtual-lighting-model",
       "label": "Virtual Lighting Model"
+    },
+    {
+      "slug": "visual-fidelity",
+      "label": "Visual Fidelity"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "wikipedia-ray-tracing",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Ray_tracing_(graphics)"
+    },
+    {
+      "id": "nvidia-hw-sw-ray-tracing",
+      "rel": "reference",
+      "resource": "https://blogs.nvidia.com/blog/whats-the-difference-between-hardware-and-software-accelerated-ray-tracing/"
+    },
+    {
+      "id": "edgepedia-ray-tracing",
+      "rel": "reference",
+      "resource": "https://www.edgepedia.org/ray-tracing-graphics"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/15922.15902"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://graphics.stanford.edu/papers/veach_thesis/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/218380.218498"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/1189762.1206075"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/2492045.2492055"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/358876.358882"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1007/978-3-7091-7484-5_3"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/258734.258775"
+    },
+    {
+      "id": "10",
+      "rel": "standard",
+      "resource": "https://microsoft.github.io/DirectX-Specs/d3d/Raytracing.html"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://raytracing.github.io"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://graphics.stanford.edu/papers/veach_thesis/#bidirectional"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/3386569.3392481"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://doi.org/10.2312/hpg.20211281"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/3528223.3530158"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/3450626.3459812"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/3550469.3555390"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/3105762.3105770"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.openimagedenoise.org"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.nvidia.com/en-us/geforce/news/dlss-4-5-ray-reconstruction-1000-rtx-games-apps-out-now/"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://www.nvidia.com/en-us/geforce/news/gamescom-2026-nvidia-geforce-rtx-dlss-4-5-announcements/"
+    },
+    {
+      "id": "23",
+      "rel": "standard",
+      "resource": "https://devblogs.microsoft.com/directx/d3d12-opacity-micromaps/"
+    },
+    {
+      "id": "24",
+      "rel": "standard",
+      "resource": "https://devblogs.microsoft.com/directx/d3d12-shader-execution-reordering/"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://www.nvidia.com/en-us/technologies/rtx/"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://devblogs.microsoft.com/directx/announcing-directx-raytracing-1-2-pix-neural-rendering-and-more-at-gdc-2025/"
+    },
+    {
+      "id": "28",
+      "rel": "standard",
+      "resource": "https://registry.khronos.org/vulkan/specs/1.3-extensions/man/html/VK_KHR_ray_tracing_pipeline.html"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://pbrt.org"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1007/978-1-4842-4427-2"
+    }
+  ]
 }

@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Green finance is the broad domain of financial instruments, investment strategies, market mechanisms, and regulatory frameworks that direct capital towards environmentally sustainable economic activities with the explicit objectives of mitigating climate change, halting biodiversity loss, and accelerating the transition to a low-carbon circular economy. It encompasses green bonds, sustainability-linked loans and bonds, green funds, voluntary and compliance carbon markets, blended finance structures, and impact investment vehicles, all underpinned by taxonomic classification systems such as the EU Taxonomy for Sustainable Activities and the ICMA Green Bond Principles that define and verify environmental eligibility criteria. Green finance sits at the intersection of macroeconomic policy, capital markets, and environmental science, requiring robust ESG disclosure, lifecycle assessment methodologies, and increasingly blockchain-backed registries to prevent greenwashing and ensure traceability of environmental claims.",
+  "definition": "Green finance is the part of sustainable finance that directs money to activities with environmental objectives, such as climate mitigation and adaptation, pollution control, water protection, the circular economy and biodiversity. It spans labelled debt (green bonds, sustainability-linked and transition instruments), carbon markets, blended and impact vehicles, and the classification, disclosure and assurance rules that define what counts as green and guard against misleading claims.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:sustainable-finance",
@@ -60,10 +60,6 @@
       {
         "id": "urn:ngm:class:life-cycle-assessment",
         "label": "Life Cycle Assessment"
-      },
-      {
-        "id": "urn:ngm:class:eu-taxonomy",
-        "label": "Green Taxonomy"
       }
     ],
     "enables": [
@@ -380,12 +376,12 @@
         "label": "Central Bank Digital Currency"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       },
       {
-        "id": "urn:ngm:class:regtech",
-        "label": "RegTech"
+        "id": "urn:ngm:class:regulatory-technology",
+        "label": "Regulatory Technology"
       },
       {
         "id": "urn:ngm:class:ai-governance-and-ethics",
@@ -416,6 +412,10 @@
       {
         "id": "urn:ngm:class:tcfd",
         "label": "TCFD"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -442,10 +442,6 @@
         "label": "NGFS"
       },
       {
-        "id": "urn:ngm:class:basel-committee",
-        "label": "Basel Committee"
-      },
-      {
         "id": "urn:ngm:class:basel-committee-on-banking-supervision",
         "label": "Basel Committee on Banking Supervision"
       },
@@ -464,6 +460,10 @@
       {
         "id": "urn:ngm:class:iso-iec-38500",
         "label": "ISO-IEC 38500"
+      },
+      {
+        "id": "urn:ngm:class:oecd-ai-principles",
+        "label": "OECD Principles on AI"
       }
     ],
     "relatedTo": [
@@ -532,5 +532,122 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.eea.europa.eu/en/topics/in-depth/sustainable-finance"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.eib.org/en/press/all/2022-308-15-years-of-eib-green-bonds-leading-sustainable-investment-from-niche-to-mainstream"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://www.icmagroup.org/assets/documents/Sustainable-finance/2025-updates/Green-Bond-Principles-GBP-June-2025.pdf"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://www.icmagroup.org/assets/documents/Sustainable-finance/2025-updates/The-Principles-Guidance-Handbook-June-2025.pdf"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.icmagroup.org/assets/documents/Sustainable-finance/2026-updates/Taskforce-on-Official-Standards-and-the-GBP-Phase-1-Comparison-of-the-GBP-and-the-EuGBS-June-2026.pdf"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://finance.ec.europa.eu/sustainable-finance/tools-and-standards/eu-taxonomy-sustainable-activities_en"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.lseg.com/content/dam/lseg/en_us/documents/sustainability/lseg-green-economy-report-2026.pdf"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.climatebonds.net/files/documents/publications/Climate-Bonds_Sustainable-Debt-State-of-the-Market-H1-2026_8-Sep-2026.pdf"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://images.communications.lseg.com/Web/LSEG/%7Bf3e3219c-d306-463f-8565-41f8d210b659%7D_lseg-sustainable-finance-review-9m26_(1).pdf?trk=article-ssr-frontend-pulse_little-text-block"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.ft.com/content/3607a8fc-3f03-45ab-88f6-c58e7964137d"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.iss-corporate.com/resources/blog/january-2026-sustainable-finance-market-highlights/"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://www.lma.eu.com/sustainable-lending/resources"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://icvcm.org/integrity-council-launches-new-guide-for-policymakers/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://climatefocus.com/wp-content/uploads/2026/08/2026-H1-Review-and-Outlook.pdf"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.cov.com/en/news-and-insights/insights/2026/02/eu-csddd-csrd-omnibus-published-in-official-journal-transposition-delegated-acts-and-guidelines-are-next"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.corefiling.com/2026/09/22/csrd-omnibus-simplification-project/"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.ogier.com/news-and-insights/insights/sfdr-20-provisional-agreement-reached-on-new-product-framework/"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.ifrs.org/sustainability/tcfd/"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.ifrs.org/content/dam/ifrs/meetings/2026/november/ac/ac4-issb-update.pdf"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.fca.org.uk/firms/climate-change-sustainable-finance/reporting-requirements"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/consultations/uk-green-taxonomy/outcome/uk-green-taxonomy-consultation-response"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://www.dmo.gov.uk/media/s4okonzx/pr060326.pdf"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://www.legal500.com/intelligence/united-states/environment/rescinded-required-pending-mapping-us-climate-disclosure-rules-in-2026"
+    }
+  ]
 }

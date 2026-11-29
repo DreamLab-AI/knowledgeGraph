@@ -28,7 +28,6 @@ enables:
 dependsOn:
   - urn:ngm:class:grid-infrastructure
   - urn:ngm:class:software-defined-networking
-  - urn:ngm:class:grid-infrastructure
 contrastsWith:
   - urn:ngm:class:terrestrial-broadcast
 bridgesTo:
@@ -38,7 +37,7 @@ supports:
   - urn:ngm:class:latency-management-protocol
   - urn:ngm:class:content-delivery-network
   - urn:ngm:class:cloud-computing
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
 standardizedBy:
   - urn:ngm:class:itu-r
   - urn:ngm:class:3-gpp
@@ -46,7 +45,6 @@ standardizedBy:
 relatedTo:
   - urn:ngm:class:network-function-virtualization
   - urn:ngm:class:open-ran
-  - urn:ngm:class:network-function-virtualization
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

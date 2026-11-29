@@ -4,7 +4,7 @@ type: Class
 title: Robot Operating System
 resource: urn:ngm:class:robot-operating-system
 domain: robotics
-description: The Robot Operating System (ROS / ROS 2) is an open-source middleware framework providing a structured communication layer, tool ecosystem, and package repository for robotic software development, enabling modular composition of perception, planning, and actuation subsystems through a publish-sub...
+description: The Robot Operating System (ROS) is an open-source ecosystem of software libraries, tools and communication conventions for building robot applications, covering messaging between processes, standard interfaces, drivers, algorithms and developer tooling. Applications are composed as a graph of nodes exchanging typed messages over topics, services and actions; ROS 2 carries this traffic through a p
 maturity: established
 quality: 0.7
 is-a:
@@ -14,9 +14,7 @@ is-a:
   - urn:ngm:class:publish-subscribe-framework
 hasPart:
   - urn:ngm:class:colcon-build-system
-  - urn:ngm:class:robot-operating-system
-  - urn:ngm:class:urdf-robot-model
-  - urn:ngm:class:robot-operating-system
+  - urn:ngm:class:urdf
   - urn:ngm:class:ros-topic
   - urn:ngm:class:ros-service
   - urn:ngm:class:ros-action
@@ -44,7 +42,6 @@ implements:
   - urn:ngm:class:ros-rep
   - urn:ngm:class:dds-rtps-protocol
   - urn:ngm:class:sros2-security
-  - urn:ngm:class:ros-rep
   - urn:ngm:class:publish-subscribe-pattern
   - urn:ngm:class:service-oriented-architecture
 bridgesTo:
@@ -60,14 +57,16 @@ uses:
 partOf:
   - urn:ngm:class:autonomous-system
   - urn:ngm:class:robotic-software-stack
-  - urn:ngm:class:autonomous-system
   - urn:ngm:class:robotics-platform
 relatedTo:
-  - urn:ngm:class:slam
+  - urn:ngm:class:simultaneous-localisation-and-mapping
   - urn:ngm:class:motion-planning
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:ros-2
+  - urn:ngm:class:nav2
+  - urn:ngm:class:move-it-2
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T15:20:00Z"}
 ---
 
 # Robot Operating System
 
-The Robot Operating System (ROS / ROS 2) is an open-source middleware framework providing a structured communication layer, tool ecosystem, and package repository for robotic software development, enabling modular composition of perception, planning, and actuation subsystems through a publish-sub...
+The Robot Operating System (ROS) is an open-source ecosystem of software libraries, tools and communication conventions for building robot applications, covering messaging between processes, standard interfaces, drivers, algorithms and developer tooling. Applications are composed as a graph of nodes exchanging typed messages over topics, services and actions; ROS 2 carries this traffic through a pluggable middleware layer, by default DDS with configurable quality-of-service policies.

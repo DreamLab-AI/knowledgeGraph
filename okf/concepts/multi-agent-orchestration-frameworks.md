@@ -3,14 +3,14 @@ okf_version: "0.2"
 type: Class
 title: Multi-Agent Orchestration Frameworks
 resource: urn:ngm:class:multi-agent-orchestration-frameworks
-domain: ai
-description: Frameworks enabling multiple AI agents to collaborate on complex tasks through role assignment, structured conversations, handoffs, and coordinated workflows — includes openai-agents-python, crewAI, autogen, MetaGPT, ChatDev, PraisonAI, and agent-squad.
+domain: artificial-intelligence
+description: "Multi-agent orchestration frameworks are software libraries and runtimes that coordinate several language-model agents on one task. They supply the machinery around the models: role definitions, message passing, routing or handoff, shared state, persistence, guardrails and tracing. They differ from single-agent harnesses by treating delegation, supervision and recovery between agents as first-clas"
 maturity: emerging
 quality: 0.9
 is-a:
   - urn:ngm:class:agent-harness
   - urn:ngm:class:agent-frameworks
-  - urn:ngm:class:ai-agent-system
+  - urn:ngm:class:ai-agent
   - urn:ngm:class:external-ai-harness
 hasPart:
   - urn:ngm:class:agent-orchestrator
@@ -68,12 +68,12 @@ relatedTo:
   - urn:ngm:class:personal-agent-runtimes
   - urn:ngm:class:agent-development-sdks
   - urn:ngm:class:progressive-disclosure-harnesses
-  - urn:ngm:class:microservices-architecture
+  - urn:ngm:class:microservices
   - urn:ngm:class:reinforcement-learning
   - urn:ngm:class:ai-infrastructure
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Multi-Agent Orchestration Frameworks
 
-Frameworks enabling multiple AI agents to collaborate on complex tasks through role assignment, structured conversations, handoffs, and coordinated workflows — includes openai-agents-python, crewAI, autogen, MetaGPT, ChatDev, PraisonAI, and agent-squad.
+Multi-agent orchestration frameworks are software libraries and runtimes that coordinate several language-model agents on one task. They supply the machinery around the models: role definitions, message passing, routing or handoff, shared state, persistence, guardrails and tracing. They differ from single-agent harnesses by treating delegation, supervision and recovery between agents as first-class concerns, and increasingly interoperate through open protocols rather than bespoke integrations.

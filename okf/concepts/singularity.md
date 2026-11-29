@@ -4,7 +4,7 @@ type: Class
 title: Singularity
 resource: urn:ngm:class:singularity
 domain: artificial-intelligence
-description: The Technological Singularity is a hypothesised future point at which artificial intelligence surpasses human cognitive capacity in all economically and strategically relevant domains, triggering a phase transition in civilisational development so rapid and so structurally discontinuous that extr...
+description: The technological singularity is a hypothesised future point at which technological change, driven by machine intelligence that can improve itself, becomes so rapid and so far beyond human understanding that forecasts built on earlier history stop being reliable. The idea descends from I. J. Good's 1965 argument for an intelligence explosion, was named and popularised by Vernor Vinge and Ray Kurzw
 maturity: established
 quality: 0.52
 is-a:
@@ -33,14 +33,13 @@ enables:
   - urn:ngm:class:mind-uploading
   - urn:ngm:class:economics
   - urn:ngm:class:superintelligence
-  - urn:ngm:class:economics
   - urn:ngm:class:technological-acceleration
 dependsOn:
   - urn:ngm:class:foundation-model
   - urn:ngm:class:compute-infrastructure
   - urn:ngm:class:ai-alignment
   - urn:ngm:class:reasoning
-  - urn:ngm:class:agents
+  - urn:ngm:class:agent
 implements:
   - urn:ngm:class:intelligence-explosion
   - urn:ngm:class:recursive-self-improvement
@@ -51,7 +50,7 @@ contrastsWith:
   - urn:ngm:class:ai-winter
   - urn:ngm:class:embodied-minds
   - urn:ngm:class:narrow-ai
-  - urn:ngm:class:ai-risks
+  - urn:ngm:class:ai-risk
 uses:
   - urn:ngm:class:agi-timelines
   - urn:ngm:class:bayesian-forecasting
@@ -75,9 +74,9 @@ relatedTo:
   - urn:ngm:class:competition-in-ai
   - urn:ngm:class:emergence
   - urn:ngm:class:history-and-path-to-agi
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T01:15:00Z"}
 ---
 
 # Singularity
 
-The Technological Singularity is a hypothesised future point at which artificial intelligence surpasses human cognitive capacity in all economically and strategically relevant domains, triggering a phase transition in civilisational development so rapid and so structurally discontinuous that extr...
+The technological singularity is a hypothesised future point at which technological change, driven by machine intelligence that can improve itself, becomes so rapid and so far beyond human understanding that forecasts built on earlier history stop being reliable. The idea descends from I. J. Good's 1965 argument for an intelligence explosion, was named and popularised by Vernor Vinge and Ray Kurzweil, and is now argued over mainly through artificial general intelligence timelines, takeoff speed and AI safety.

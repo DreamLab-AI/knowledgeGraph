@@ -13,7 +13,7 @@ is-a:
 dependsOn:
   - urn:ngm:class:rb-0033-payload
 supports:
-  - urn:ngm:class:rb-0064-computed-torque-control
+  - urn:ngm:class:computed-torque-control
   - urn:ngm:class:rb-0094-power-and-force-limiting
 relatedTo:
   - urn:ngm:class:rb-0022-robot-dynamics

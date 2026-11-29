@@ -14,7 +14,7 @@ enables:
   - urn:ngm:class:audio-spatialization
   - urn:ngm:class:procedural-audio-generator
 uses:
-  - urn:ngm:class:audio-signal-processing
+  - urn:ngm:class:audio-processing
   - urn:ngm:class:digital-signal-processing
 relatedTo:
   - urn:ngm:class:game-engine

@@ -16,7 +16,7 @@ bridgesTo:
   - urn:ngm:class:hyperparameter
 partOf:
   - urn:ngm:class:neural-network-architecture
-  - urn:ngm:class:transformer
+  - urn:ngm:class:transformer-architecture
 relatedTo:
   - urn:ngm:class:parameter-count
   - urn:ngm:class:large-language-model

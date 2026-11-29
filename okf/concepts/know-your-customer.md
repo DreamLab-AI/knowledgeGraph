@@ -4,7 +4,7 @@ type: Class
 title: Know Your Customer
 resource: urn:ngm:class:know-your-customer
 domain: finance
-description: Know Your Customer (KYC) is a regulatory and compliance process by which financial institutions and other regulated entities verify the identity of their clients, assess their risk profiles, and understand the nature of their financial activities to prevent money laundering, terrorist financing, and other financial crimes. KYC encompasses identity document verification, biometric checks, beneficia
+description: Know Your Customer (KYC) is the set of checks a regulated firm must perform to establish who its customer is, who ultimately owns or controls that customer, what the relationship is for and how risky it is, before and during the relationship. It is the customer-facing core of anti-money-laundering and counter-terrorist-financing regimes, and is implemented in national law from international standa
 maturity: established
 quality: 0.74
 is-a:
@@ -45,8 +45,6 @@ bridgesTo:
   - urn:ngm:class:decentralised-identity
   - urn:ngm:class:verifiable-credentials
   - urn:ngm:class:self-sovereign-identity
-  - urn:ngm:class:verifiable-credentials
-  - urn:ngm:class:decentralised-identity
   - urn:ngm:class:zero-knowledge-proof
   - urn:ngm:class:financial-regulation
 uses:
@@ -57,17 +55,17 @@ uses:
   - urn:ngm:class:biometric-authentication
   - urn:ngm:class:risk-scoring
 standardizedBy:
-  - urn:ngm:class:financial-action-task-force
+  - urn:ngm:class:fatf
   - urn:ngm:class:basel-committee-on-banking-supervision
 relatedTo:
   - urn:ngm:class:compliance-framework
   - urn:ngm:class:financial-regulation
-  - urn:ngm:class:regtech
+  - urn:ngm:class:regulatory-technology
   - urn:ngm:class:politically-exposed-person
   - urn:ngm:class:anti-money-laundering
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Know Your Customer
 
-Know Your Customer (KYC) is a regulatory and compliance process by which financial institutions and other regulated entities verify the identity of their clients, assess their risk profiles, and understand the nature of their financial activities to prevent money laundering, terrorist financing, and other financial crimes. KYC encompasses identity document verification, biometric checks, beneficial ownership disclosure, and ongoing transaction monitoring. The process is mandated by the Financial Action Task Force (FATF) recommendations and implemented through national legislation including the EU Anti-Money Laundering Directives, the US Bank Secrecy Act, and equivalent statutes in over 200 jurisdictions.
+Know Your Customer (KYC) is the set of checks a regulated firm must perform to establish who its customer is, who ultimately owns or controls that customer, what the relationship is for and how risky it is, before and during the relationship. It is the customer-facing core of anti-money-laundering and counter-terrorist-financing regimes, and is implemented in national law from international standards, chiefly those of the Financial Action Task Force.

@@ -12,7 +12,6 @@ is-a:
 hasPart:
   - urn:ngm:class:monitoring-dashboard
   - urn:ngm:class:chart
-  - urn:ngm:class:monitoring-dashboard
   - urn:ngm:class:geospatial-map
   - urn:ngm:class:network-graph
 requires:
@@ -23,10 +22,9 @@ enables:
   - urn:ngm:class:digital-twin
   - urn:ngm:class:decision-support
   - urn:ngm:class:exploratory-data-analysis
-  - urn:ngm:class:decision-support
 dependsOn:
   - urn:ngm:class:data-model
-  - urn:ngm:class:graphics-processing-unit
+  - urn:ngm:class:gpu
 contrastsWith:
   - urn:ngm:class:data-table
   - urn:ngm:class:text-report

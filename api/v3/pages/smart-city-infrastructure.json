@@ -121,11 +121,6 @@
       "slug": "infra-computing-and-cloud"
     },
     {
-      "id": "urn:ngm:class:spatial-computing-domain",
-      "label": "Spatial Computing Domain",
-      "slug": "spatial-computing-domain"
-    },
-    {
       "id": "urn:ngm:class:cat-ai-infrastructure",
       "label": "AI Infrastructure (Artificial Intelligence)",
       "slug": "cat-ai-infrastructure"
@@ -173,8 +168,8 @@
         "label": "GPU Compute"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:quantum-computing",
@@ -182,6 +177,10 @@
       }
     ],
     "requires": [
+      {
+        "id": "urn:ngm:class:cybersecurity",
+        "label": "Cybersecurity"
+      },
       {
         "id": "urn:ngm:class:data-governance",
         "label": "Data Governance"
@@ -199,20 +198,16 @@
         "label": "Network Infrastructure"
       },
       {
+        "id": "urn:ngm:class:urban-infrastructure",
+        "label": "Urban Infrastructure"
+      },
+      {
         "id": "urn:ngm:class:data-centre",
         "label": "Data Center"
       },
       {
         "id": "urn:ngm:class:hardware",
         "label": "Hardware"
-      },
-      {
-        "id": "urn:ngm:class:operating-system",
-        "label": "Operating System"
-      },
-      {
-        "id": "urn:ngm:class:computational-infrastructure",
-        "label": "Computational Infrastructure"
       }
     ],
     "enables": [
@@ -225,6 +220,10 @@
         "label": "Digital Twin"
       },
       {
+        "id": "urn:ngm:class:open-data",
+        "label": "Open Data"
+      },
+      {
         "id": "urn:ngm:class:predictive-maintenance",
         "label": "Predictive Maintenance"
       },
@@ -233,20 +232,16 @@
         "label": "Situational Awareness"
       },
       {
+        "id": "urn:ngm:class:smart-grid",
+        "label": "Smart Grid"
+      },
+      {
+        "id": "urn:ngm:class:sustainable-development",
+        "label": "Sustainable Development"
+      },
+      {
         "id": "urn:ngm:class:artificial-intelligence",
         "label": "Artificial Intelligence"
-      },
-      {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
-      },
-      {
-        "id": "urn:ngm:class:distributed-collaboration",
-        "label": "Distributed Collaboration"
-      },
-      {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
       }
     ],
     "dependsOn": [
@@ -257,6 +252,14 @@
       {
         "id": "urn:ngm:class:cybersecurity",
         "label": "Cybersecurity"
+      },
+      {
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
+      },
+      {
+        "id": "urn:ngm:class:infrastructure",
+        "label": "Infrastructure"
       }
     ],
     "contrastsWith": [
@@ -267,12 +270,20 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-collaboration",
+        "label": "Distributed Collaboration"
+      },
+      {
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:edge-computing",
         "label": "Edge Computing"
+      },
+      {
+        "id": "urn:ngm:class:governance",
+        "label": "Governance"
       },
       {
         "id": "urn:ngm:class:situational-awareness",
@@ -287,34 +298,42 @@
         "label": "Data"
       },
       {
-        "id": "urn:ngm:class:governance",
-        "label": "Governance"
-      },
-      {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
-      },
-      {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
       }
     ],
     "uses": [
+      {
+        "id": "urn:ngm:class:5-g-network",
+        "label": "5G Networks"
+      },
+      {
+        "id": "urn:ngm:class:artificial-intelligence",
+        "label": "Artificial Intelligence"
+      },
       {
         "id": "urn:ngm:class:cloud-computing",
         "label": "Cloud Computing"
       },
       {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
+        "id": "urn:ngm:class:data-analytics",
+        "label": "Data Analytics"
       },
       {
-        "id": "urn:ngm:class:open-data",
-        "label": "Open Data"
+        "id": "urn:ngm:class:digital-twin",
+        "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:sensor-networks",
-        "label": "Sensor Network"
+        "id": "urn:ngm:class:edge-ai-for-smart-cities",
+        "label": "Edge AI for Smart Cities"
+      },
+      {
+        "id": "urn:ngm:class:edge-computing",
+        "label": "Edge Computing"
+      },
+      {
+        "id": "urn:ngm:class:internet-of-things",
+        "label": "Internet of Things"
       }
     ],
     "supports": [
@@ -337,14 +356,30 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
       {
         "id": "urn:ngm:class:citizen-engagement",
         "label": "Citizen Engagement"
+      },
+      {
+        "id": "urn:ngm:class:digital-twin-of-society-dto-s",
+        "label": "Digital Twin of Society (DToS)"
+      },
+      {
+        "id": "urn:ngm:class:liverpool-smart-cities",
+        "label": "Liverpool Smart Cities"
+      },
+      {
+        "id": "urn:ngm:class:privacy",
+        "label": "Privacy"
+      },
+      {
+        "id": "urn:ngm:class:real-time-monitoring",
+        "label": "Real-Time Monitoring"
       },
       {
         "id": "urn:ngm:class:sustainability",
@@ -357,22 +392,6 @@
       {
         "id": "urn:ngm:class:urban-heat-monitoring",
         "label": "Urban Heat Monitoring"
-      },
-      {
-        "id": "urn:ngm:class:urban-infrastructure",
-        "label": "Urban Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:compute-infrastructure",
-        "label": "Compute Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:data-management",
-        "label": "Data Management"
-      },
-      {
-        "id": "urn:ngm:class:infra-network-and-comms",
-        "label": "Network and Communication"
       }
     ]
   },

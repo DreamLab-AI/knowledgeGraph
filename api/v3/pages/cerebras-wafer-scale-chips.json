@@ -39,7 +39,7 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:gpt-53-codex-spark",
+        "id": "urn:ngm:class:gpt-5-3-codex-spark",
         "label": "GPT-5.3 Codex Spark"
       },
       {

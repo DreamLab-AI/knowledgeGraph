@@ -68,8 +68,8 @@
         "label": "Teleoperation"
       },
       {
-        "id": "urn:ngm:class:wheeled-mobile-robot",
-        "label": "Wheeled Mobile Robot"
+        "id": "urn:ngm:class:wheeled-robot",
+        "label": "Wheeled Robot"
       }
     ]
   },
@@ -201,8 +201,8 @@
         "label": "Training Data"
       },
       {
-        "id": "urn:ngm:class:actuators",
-        "label": "Actuators"
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
       },
       {
         "id": "urn:ngm:class:control-system",

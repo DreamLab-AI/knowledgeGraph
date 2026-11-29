@@ -27,7 +27,6 @@ dependsOn:
 bridgesTo:
   - urn:ngm:class:machine-learning
   - urn:ngm:class:artificial-intelligence
-  - urn:ngm:class:computational-geometry
 uses:
   - urn:ngm:class:spatial-index
   - urn:ngm:class:bounding-volume-hierarchy

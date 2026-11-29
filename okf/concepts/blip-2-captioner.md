@@ -3,13 +3,13 @@ okf_version: "0.2"
 type: Class
 title: BLIP-2 Captioner
 resource: urn:ngm:class:blip-2-captioner
-domain: ai
-description: BLIP-2 is a vision-language model that bridges a frozen image encoder and a frozen large language model with a lightweight Querying Transformer (Q-Former), and a BLIP-2 captioner uses this model to generate natural-language descriptions of images. It produces high-quality captions efficiently because only the Q-Former is trained, leaving the heavy backbones fixed. Such captioners are commonly used
+domain: artificial-intelligence
+description: A BLIP-2 captioner is an image-to-text system built on BLIP-2, the vision-language model from Salesforce Research that connects a frozen image encoder to a frozen large language model through a small trainable Querying Transformer (Q-Former). Given an image and an optional text prompt, it generates a description or an answer. Because only the bridge is trained, the approach reuses existing pretrai
 maturity: established
 quality: 0.93
 is-a:
   - urn:ngm:class:computer-vision
-  - urn:ngm:class:multimodal-ai-architecture
+  - urn:ngm:class:multimodal-ai-architecture-ai
   - urn:ngm:class:multimodal-ai-architecture-learning
 hasPart:
   - urn:ngm:class:q-former
@@ -64,9 +64,9 @@ uses:
   - urn:ngm:class:attention-mechanism
 supports:
   - urn:ngm:class:kohya-dreambooth-and-similar
-  - urn:ngm:class:lo-ra-fine-tuning
+  - urn:ngm:class:low-rank-adaptation
   - urn:ngm:class:lo-ra-do-ra-etc
-  - urn:ngm:class:diffusion-models
+  - urn:ngm:class:diffusion-model
   - urn:ngm:class:diffusion-transformer
 standardizedBy:
   - urn:ngm:class:salesforce-research
@@ -76,17 +76,15 @@ relatedTo:
   - urn:ngm:class:kohya-dreambooth-and-similar
   - urn:ngm:class:clip
   - urn:ngm:class:stable-diffusion
-  - urn:ngm:class:lo-ra-fine-tuning
+  - urn:ngm:class:low-rank-adaptation
   - urn:ngm:class:instruct-blip
   - urn:ngm:class:multimodal-ai-architecture-understanding
   - urn:ngm:class:gemini-multimodal-language-model
-  - urn:ngm:class:multimodal-ai-architecture
   - urn:ngm:class:multimodal-ai-architecture-reasoning
-  - urn:ngm:class:multimodal-ai-architecture-learning
   - urn:ngm:class:cross-modal-retrieval
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:23:26Z"}
 ---
 
 # BLIP-2 Captioner
 
-BLIP-2 is a vision-language model that bridges a frozen image encoder and a frozen large language model with a lightweight Querying Transformer (Q-Former), and a BLIP-2 captioner uses this model to generate natural-language descriptions of images. It produces high-quality captions efficiently because only the Q-Former is trained, leaving the heavy backbones fixed. Such captioners are commonly used to auto-label image datasets for training diffusion models and fine-tuning pipelines.
+A BLIP-2 captioner is an image-to-text system built on BLIP-2, the vision-language model from Salesforce Research that connects a frozen image encoder to a frozen large language model through a small trainable Querying Transformer (Q-Former). Given an image and an optional text prompt, it generates a description or an answer. Because only the bridge is trained, the approach reuses existing pretrained models at a fraction of the cost of end-to-end multimodal pre-training.

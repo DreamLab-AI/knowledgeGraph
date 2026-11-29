@@ -4,14 +4,13 @@ type: Class
 title: ETSI Domain AI + Governance
 resource: urn:ngm:class:etsi-domain-ai-governance
 domain: artificial-intelligence
-description: Cross-domain marker for metaverse components combining artificial intelligence with governance frameworks including AI ics, explainability, bias detection, regulatory compliance, and responsible AI systems.
+description: "ETSI Domain AI + Governance is a cross-domain classification in this vault's ETSI-style domain taxonomy. It marks artificial intelligence components that carry governance duties: explainability, transparency, bias management, human oversight, security, auditability and regulatory compliance. The marker is a labelling device rather than a standard. Its content comes from ETSI's Securing AI standard"
 maturity: established
 quality: 0.35
 is-a:
   - urn:ngm:class:ai-governance-and-ethics
   - urn:ngm:class:etsi-domain-ai
   - urn:ngm:class:ai-governance
-  - urn:ngm:class:trustandgovernancedomain
 hasPart:
   - urn:ngm:class:artificial-intelligence
   - urn:ngm:class:ai-ethics-classification
@@ -91,9 +90,9 @@ relatedTo:
   - urn:ngm:class:algorithmic-bias
   - urn:ngm:class:data-privacy
   - urn:ngm:class:gdpr
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # ETSI Domain AI + Governance
 
-Cross-domain marker for metaverse components combining artificial intelligence with governance frameworks including AI ics, explainability, bias detection, regulatory compliance, and responsible AI systems.
+ETSI Domain AI + Governance is a cross-domain classification in this vault's ETSI-style domain taxonomy. It marks artificial intelligence components that carry governance duties: explainability, transparency, bias management, human oversight, security, auditability and regulatory compliance. The marker is a labelling device rather than a standard. Its content comes from ETSI's Securing AI standards, the EU AI Act, ISO/IEC management-system standards and national regimes such as the UK's.

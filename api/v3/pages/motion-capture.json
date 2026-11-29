@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Motion Capture (mocap) is a technology domain and production pipeline discipline encompassing hardware, software, and algorithmic systems that record the position, orientation, and movement of bodies, objects, or faces in three-dimensional space over time \u2014 translating real-world kinematic data i...",
+  "definition": "Motion capture (mocap) is the process of recording the movement of people, faces or objects with optical cameras, inertial sensors or computer-vision software, and converting it into time-sequenced three-dimensional data such as skeletal joint rotations, marker trajectories or surface meshes. The data drives character animation in film, games and virtual production, and is also used in biomechanics, sports analysis and robotics research.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:sc-content-and-assets",
@@ -28,10 +28,6 @@
     {
       "id": "urn:ngm:class:computer-vision",
       "label": "Computer Vision"
-    },
-    {
-      "id": "urn:ngm:class:spatial-computing-paradigm",
-      "label": "Spatial Computing Paradigm"
     },
     {
       "id": "urn:ngm:class:biomechanics",
@@ -72,16 +68,8 @@
         "label": "Volumetric Capture"
       },
       {
-        "id": "urn:ngm:class:optical-tracking",
-        "label": "Optical Tracking System"
-      },
-      {
         "id": "urn:ngm:class:retargeting-solver",
         "label": "Retargeting Solver"
-      },
-      {
-        "id": "urn:ngm:class:animation-rig",
-        "label": "Blendshape Rig"
       }
     ],
     "requires": [
@@ -100,10 +88,6 @@
       {
         "id": "urn:ngm:class:3-d-reconstruction",
         "label": "3D Reconstruction"
-      },
-      {
-        "id": "urn:ngm:class:infrared-light-source",
-        "label": "Infrared Lighting"
       },
       {
         "id": "urn:ngm:class:body-rig",
@@ -144,12 +128,16 @@
         "label": "Digital Human"
       },
       {
-        "id": "urn:ngm:class:video-games",
-        "label": "Games"
-      },
-      {
         "id": "urn:ngm:class:robotics-training-data",
         "label": "Robotics Training Data"
+      },
+      {
+        "id": "urn:ngm:class:avatar",
+        "label": "Avatar"
+      },
+      {
+        "id": "urn:ngm:class:animation-technique",
+        "label": "Animation Technique"
       }
     ],
     "dependsOn": [
@@ -202,10 +190,6 @@
       {
         "id": "urn:ngm:class:pose-estimation",
         "label": "Pose Estimation"
-      },
-      {
-        "id": "urn:ngm:class:facial-action-coding-system",
-        "label": "Action Unit Encoding"
       }
     ],
     "contrastsWith": [
@@ -245,12 +229,8 @@
         "label": "Graph Neural Network"
       },
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
-      },
-      {
-        "id": "urn:ngm:class:sensor-fusion",
-        "label": "IMU Sensor Fusion"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       }
     ],
     "supports": [
@@ -299,14 +279,6 @@
       {
         "id": "urn:ngm:class:bvh-format",
         "label": "BVH Format"
-      },
-      {
-        "id": "urn:ngm:class:3-d-file-format",
-        "label": "C3D Format"
-      },
-      {
-        "id": "urn:ngm:class:fbx",
-        "label": "FBX Format"
       }
     ],
     "partOf": [],
@@ -330,6 +302,14 @@
       {
         "id": "urn:ngm:class:physics-simulation",
         "label": "Physics Simulation"
+      },
+      {
+        "id": "urn:ngm:class:animation-retargeting",
+        "label": "Animation Retargeting"
+      },
+      {
+        "id": "urn:ngm:class:motion-capture-rig",
+        "label": "Motion Capture Rig"
       }
     ]
   },
@@ -587,7 +567,7 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
@@ -976,10 +956,6 @@
       "label": "ApplicationLayer"
     },
     {
-      "slug": "computer-vision",
-      "label": "Computer Vision"
-    },
-    {
       "slug": "convolutional-neural-network",
       "label": "Convolutional Neural Network"
     },
@@ -1036,7 +1012,7 @@
       "label": "Spatial Computing"
     },
     {
-      "slug": "transformer",
+      "slug": "transformer-architecture",
       "label": "Transformer"
     },
     {
@@ -1050,6 +1026,10 @@
     {
       "slug": "volumetric-capture",
       "label": "Volumetric Capture"
+    },
+    {
+      "slug": "owl-thing",
+      "label": "owl:Thing"
     }
   ],
   "backlinks": [
@@ -1078,6 +1058,10 @@
       "label": "Exoskeleton Robot"
     },
     {
+      "slug": "motion-markers",
+      "label": "Motion Markers"
+    },
+    {
       "slug": "performance-capture",
       "label": "Performance Capture"
     },
@@ -1088,6 +1072,10 @@
     {
       "slug": "telecollaboration-and-telepresence",
       "label": "Telecollaboration and Telepresence"
+    },
+    {
+      "slug": "tracking",
+      "label": "Tracking"
     },
     {
       "slug": "virtual-production-vp",
@@ -1102,5 +1090,132 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "wikipedia-motion-capture",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Motion_capture"
+    },
+    {
+      "id": "vicon-types-of-mocap",
+      "rel": "reference",
+      "resource": "https://www.vicon.com/resources/blog/types-of-motion-capture-a-complete-guide/"
+    },
+    {
+      "id": "optitrack-motion-capture",
+      "rel": "reference",
+      "resource": "https://www.optitrack.com/motion-capture"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.emergenresearch.com/industry-report/motion-capture-and-tracking-systems-market"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.nodvolt.com/reports/3d-motion-capture-system-market"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.xsens.com/resources/press-releases/movella-holdings-inc-announces-completion-of-corporate-restructuring"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.emergenresearch.com/industry-report/motion-capture-system-market"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/2816795.2818013"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1904.05866"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2305.20091"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1804.03142"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://ai.google.dev/edge/mediapipe/solutions/vision/pose_landmarker"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://developer.apple.com/documentation/arkit/arfaceanchor/blendshapes"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://dev.epicgames.com/documentation/en-us/metahuman/metahuman-animator"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://dev.epicgames.com/documentation/metahuman/animation-from-mono-video?application_version=5.7"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2308.04079"
+    },
+    {
+      "id": "17",
+      "rel": "standard",
+      "resource": "https://openusd.org/"
+    },
+    {
+      "id": "18",
+      "rel": "standard",
+      "resource": "https://www.c3d.org/"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://ieeexplore.ieee.org/document/6682899"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1904.03278"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2306.16940"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2208.15001"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/3072959.3073663"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://www.openpr.com/news/4663911/3d-motion-capture-system-market-to-reach-usd-1-02-billion-by-2035"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://www.fortunebusinessinsights.com/3d-motion-capturing-system-market-104827"
+    }
+  ]
 }

@@ -31,7 +31,7 @@ uses:
   - urn:ngm:class:homography
   - urn:ngm:class:triangulation
 supports:
-  - urn:ngm:class:slam
+  - urn:ngm:class:simultaneous-localisation-and-mapping
   - urn:ngm:class:visual-odometry
   - urn:ngm:class:novel-view-synthesis
 relatedTo:

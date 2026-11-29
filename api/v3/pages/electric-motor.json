@@ -70,14 +70,6 @@
         "label": "Motor Driver Electronics"
       },
       {
-        "id": "urn:ngm:class:power-supply",
-        "label": "Electrical Power Supply"
-      },
-      {
-        "id": "urn:ngm:class:motor-driver",
-        "label": "Motor Driver Electronics"
-      },
-      {
         "id": "urn:ngm:class:heat-dissipation",
         "label": "Heat Dissipation"
       }
@@ -114,8 +106,8 @@
     "contrastsWith": [],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       }
     ],
     "uses": [],
@@ -251,8 +243,8 @@
         "label": "Robot Controller"
       },
       {
-        "id": "urn:ngm:class:actuators",
-        "label": "Actuators"
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
       }
     ],
     "enables": [
@@ -321,7 +313,7 @@
         "label": "Direct Drive Actuation"
       },
       {
-        "id": "urn:ngm:class:series-elastic-actuation",
+        "id": "urn:ngm:class:series-elastic-actuator",
         "label": "Series Elastic Actuation"
       }
     ],
@@ -373,11 +365,11 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
-        "id": "urn:ngm:class:agents",
+        "id": "urn:ngm:class:agent",
         "label": "Intelligent Agents"
       }
     ],
@@ -622,8 +614,8 @@
       "label": "Torque Generation"
     },
     {
-      "slug": "ai-agent-system",
-      "label": "AI Agent System"
+      "slug": "ai-agent",
+      "label": "AI Agent"
     },
     {
       "slug": "electric-actuator",

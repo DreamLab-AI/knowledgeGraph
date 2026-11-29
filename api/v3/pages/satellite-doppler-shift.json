@@ -74,12 +74,12 @@
   },
   "sources": [
     {
-      "id": "reference",
+      "id": "1",
       "rel": "reference",
       "resource": "https://ccsds.org/Pubs/500x0g4.pdf"
     },
     {
-      "id": "reference",
+      "id": "2",
       "rel": "reference",
       "resource": "https://descanso.jpl.nasa.gov/monograph/series1/Descanso1_C03.pdf"
     }

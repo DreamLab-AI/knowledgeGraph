@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A monitoring system is an integrated observability platform that continuously collects, aggregates, and evaluates telemetry signals \u2014 metrics, logs, traces, and events \u2014 from target environments spanning software services, physical infrastructure, AI models, and distributed systems, in order to detect anomalies, assess operational health, and trigger alerts or automated remediation responses. It encompasses data-collection agents, instrumentation SDKs, time-series storage engines, query and alerting pipelines, and visualisation dashboards that together form a closed-loop feedback mechanism for operational reliability. Monitoring systems implement the three pillars of observability (metrics, logs, traces) and serve as the foundational layer for site reliability engineering, incident management, and compliance auditing in modern distributed architectures.",
+  "definition": "A monitoring system is a set of tools that continuously collects telemetry (metrics, logs, traces and, increasingly, profiles) from software services, infrastructure and machine-learning models, stores it, evaluates it against expectations and notifies people or automation when behaviour departs from them. It supplies the data on which reliability engineering, incident response, capacity planning and compliance evidence depend, and it is the operational layer of observability.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:infra-computing-and-cloud",
@@ -54,8 +54,8 @@
         "label": "Instrumentation"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:network-infrastructure",
@@ -105,10 +105,6 @@
         "label": "Logging System"
       },
       {
-        "id": "urn:ngm:class:audit-logging",
-        "label": "Logging System"
-      },
-      {
         "id": "urn:ngm:class:tracing-system",
         "label": "Tracing System"
       }
@@ -125,10 +121,6 @@
       {
         "id": "urn:ngm:class:model-drift-detection",
         "label": "Model Drift Detection"
-      },
-      {
-        "id": "urn:ngm:class:mlops",
-        "label": "MLOps"
       }
     ],
     "uses": [
@@ -229,8 +221,8 @@
         "label": "GPU Compute"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:quantum-computing",
@@ -277,6 +269,10 @@
         "label": "Distributed Collaboration"
       },
       {
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
+      },
+      {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
       },
@@ -285,16 +281,12 @@
         "label": "Spatial Computing"
       },
       {
+        "id": "urn:ngm:class:technology-ecosystem",
+        "label": "Technology Ecosystem"
+      },
+      {
         "id": "urn:ngm:class:autonomous-system",
         "label": "Autonomous System"
-      },
-      {
-        "id": "urn:ngm:class:decision-support",
-        "label": "Decision Support"
-      },
-      {
-        "id": "urn:ngm:class:intelligent-automation",
-        "label": "Intelligent Automation"
       }
     ],
     "contrastsWith": [
@@ -329,6 +321,12 @@
         "label": "Telecollaboration"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:fault-tolerance",
@@ -349,8 +347,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -371,20 +369,20 @@
         "label": "Edge Computing"
       },
       {
+        "id": "urn:ngm:class:infra-computing-and-cloud",
+        "label": "Computing and Cloud"
+      },
+      {
+        "id": "urn:ngm:class:infrastructure-as-code",
+        "label": "Infrastructure as Code"
+      },
+      {
+        "id": "urn:ngm:class:kubernetes",
+        "label": "Kubernetes"
+      },
+      {
         "id": "urn:ngm:class:microservices",
         "label": "Microservices"
-      },
-      {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
-      },
-      {
-        "id": "urn:ngm:class:ai-technique",
-        "label": "AI Technique"
-      },
-      {
-        "id": "urn:ngm:class:responsible-ai",
-        "label": "Responsible AI"
       }
     ]
   },
@@ -411,6 +409,10 @@
       "label": "Latency"
     },
     {
+      "slug": "supervised-automation",
+      "label": "Supervised Automation"
+    },
+    {
       "slug": "user-agreement-compliance",
       "label": "User Agreement Compliance"
     }
@@ -419,5 +421,87 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.cncf.io/announcements/2026/05/21/cloud-native-computing-foundation-announces-opentelemetrys-graduation-solidifying-status-as-the-de-facto-observability-standard/"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://opentelemetry.io/docs/specs/status/"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://prometheus.io/docs/introduction/overview/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://sre.google/workbook/alerting-on-slos/"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/trace-context/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://prometheus.io/blog/2024/11/14/prometheus-3-0/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://prometheus.io/docs/prometheus/latest/migration/"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc3411"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.cncf.io/projects/prometheus/"
+    },
+    {
+      "id": "10",
+      "rel": "standard",
+      "resource": "https://prometheus.io/docs/specs/om/open_metrics_spec_2_0/"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://prometheus.io/docs/specs/om/open_metrics_spec/"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://csrc.nist.gov/pubs/sp/800/137/final"
+    },
+    {
+      "id": "13",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://opentelemetry.io/blog/2025/obi-announcing-first-release/"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://opentelemetry.io/blog/2026/obi-v1-release/"
+    },
+    {
+      "id": "16",
+      "rel": "standard",
+      "resource": "https://github.com/open-telemetry/semantic-conventions-genai/blob/main/docs/gen-ai/client-inference.md"
+    }
+  ]
 }

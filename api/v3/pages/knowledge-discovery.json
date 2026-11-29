@@ -93,12 +93,7 @@
     ],
     "standardizedBy": [],
     "partOf": [],
-    "relatedTo": [
-      {
-        "id": "urn:ngm:class:knowledge-management",
-        "label": "Knowledge Management"
-      }
-    ]
+    "relatedTo": []
   },
   "inferredSuperClasses": [
     {
@@ -320,6 +315,10 @@
       {
         "id": "urn:ngm:class:metadata",
         "label": "Metadata"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -362,8 +361,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -390,10 +389,6 @@
         "label": "Information Architecture"
       },
       {
-        "id": "urn:ngm:class:information-management",
-        "label": "Information Management"
-      },
-      {
         "id": "urn:ngm:class:natural-language-processing",
         "label": "Natural Language Processing"
       },
@@ -404,6 +399,10 @@
       {
         "id": "urn:ngm:class:information-governance",
         "label": "Information Governance"
+      },
+      {
+        "id": "urn:ngm:class:knowledge-management",
+        "label": "Knowledge Management"
       }
     ]
   },

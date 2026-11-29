@@ -14,7 +14,7 @@ requires:
   - urn:ngm:class:cross-validation
   - urn:ngm:class:model-evaluation
 enables:
-  - urn:ngm:class:model-generalisation
+  - urn:ngm:class:generalisation
   - urn:ngm:class:neural-architecture-search
   - urn:ngm:class:deep-learning
 dependsOn:

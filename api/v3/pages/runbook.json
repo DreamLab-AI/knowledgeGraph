@@ -84,10 +84,6 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:documentation",
-        "label": "Documentation"
-      },
-      {
         "id": "urn:ngm:class:incident-management",
         "label": "Incident Management"
       }
@@ -303,6 +299,10 @@
       {
         "id": "urn:ngm:class:data-pipeline",
         "label": "Data Pipeline"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -361,8 +361,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -379,10 +379,6 @@
         "label": "Data Integration"
       },
       {
-        "id": "urn:ngm:class:data-management",
-        "label": "Data Management"
-      },
-      {
         "id": "urn:ngm:class:data-architecture",
         "label": "Data Architecture"
       },
@@ -397,15 +393,15 @@
       {
         "id": "urn:ngm:class:etl-pipeline",
         "label": "ETL"
+      },
+      {
+        "id": "urn:ngm:class:information-management",
+        "label": "Information Management"
       }
     ]
   },
   "wikilinks": [],
   "backlinks": [
-    {
-      "slug": "diagrams-as-code",
-      "label": "Diagrams as Code"
-    },
     {
       "slug": "diagrams-as-code",
       "label": "Diagrams as Code"

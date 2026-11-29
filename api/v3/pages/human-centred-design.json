@@ -61,10 +61,6 @@
       {
         "id": "urn:ngm:class:user-centred-design",
         "label": "User Centered Design"
-      },
-      {
-        "id": "urn:ngm:class:user-centred-design",
-        "label": "User Centered Design"
       }
     ],
     "contrastsWith": [
@@ -108,8 +104,8 @@
         "label": "Prototyping"
       },
       {
-        "id": "urn:ngm:class:accessibility-standards",
-        "label": "Accessibility Standards"
+        "id": "urn:ngm:class:accessibility-standard",
+        "label": "Accessibility Standard"
       }
     ]
   },
@@ -184,8 +180,8 @@
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",

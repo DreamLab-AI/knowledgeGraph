@@ -3,8 +3,8 @@ okf_version: "0.2"
 type: Class
 title: Concept Art
 resource: urn:ngm:class:concept-art
-domain: ai
-description: Concept art is a discipline of visual development practice in which illustrators, designers, and increasingly AI-assisted workflows produce preliminary visual representations of characters, environments, vehicles, creatures, and props to establish the aesthetic, mood, and functional parameters of an intended creative production before commitment to the labour-intensive downstream stages of 3D mode
+domain: artificial-intelligence
+description: Concept art is the preliminary visual design work in which artists depict characters, environments, vehicles, creatures and props to fix the look, mood and function of a film, game, animation or immersive production before costly modelling, animation and rendering begin. It serves as the shared visual reference between creative direction and production teams. Since 2022 it has increasingly combine
 maturity: established
 quality: 0
 is-a:
@@ -53,7 +53,7 @@ implements:
   - urn:ngm:class:fine-tuning
   - urn:ngm:class:generative-adversarial-network
   - urn:ngm:class:generative-design
-  - urn:ngm:class:procedural-content-generation
+  - urn:ngm:class:procedural-generation
 contrastsWith:
   - urn:ngm:class:final-production-art
   - urn:ngm:class:technical-illustration
@@ -70,7 +70,7 @@ uses:
   - urn:ngm:class:generative-adversarial-network
   - urn:ngm:class:adobe-creative-cloud
   - urn:ngm:class:proprietary-image-generation
-  - urn:ngm:class:diffusion-models
+  - urn:ngm:class:diffusion-model
   - urn:ngm:class:control-net-conditioning
 supports:
   - urn:ngm:class:intellectual-property
@@ -89,7 +89,7 @@ relatedTo:
   - urn:ngm:class:lora
   - urn:ngm:class:prompt-engineering
   - urn:ngm:class:synthetic-media
-  - urn:ngm:class:procedural-content-generation
+  - urn:ngm:class:procedural-generation
   - urn:ngm:class:generative-design
   - urn:ngm:class:ai-art
   - urn:ngm:class:copyright
@@ -102,10 +102,9 @@ relatedTo:
   - urn:ngm:class:colour-management
   - urn:ngm:class:storytelling
   - urn:ngm:class:colour-grading
-  - urn:ngm:class:creative-expression
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:00:54Z"}
 ---
 
 # Concept Art
 
-Concept art is a discipline of visual development practice in which illustrators, designers, and increasingly AI-assisted workflows produce preliminary visual representations of characters, environments, vehicles, creatures, and props to establish the aesthetic, mood, and functional parameters of an intended creative production before commitment to the labour-intensive downstream stages of 3D modelling, animation, and rendering. It functions as the design language and communication medium between creative direction and production teams across games, film, animation, and extended reality.
+Concept art is the preliminary visual design work in which artists depict characters, environments, vehicles, creatures and props to fix the look, mood and function of a film, game, animation or immersive production before costly modelling, animation and rendering begin. It serves as the shared visual reference between creative direction and production teams. Since 2022 it has increasingly combined hand drawing and digital painting with generative image models used for early exploration.

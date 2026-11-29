@@ -23,7 +23,7 @@ bridgesTo:
 uses:
   - urn:ngm:class:vulnerability
 supports:
-  - urn:ngm:class:threat-model
+  - urn:ngm:class:threat-modelling
   - urn:ngm:class:incident-response
 standardizedBy:
   - urn:ngm:class:cybersecurity

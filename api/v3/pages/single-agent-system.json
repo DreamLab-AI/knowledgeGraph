@@ -181,12 +181,12 @@
         "label": "Loss Function"
       },
       {
-        "id": "urn:ngm:class:computational-infrastructure",
-        "label": "Computational Infrastructure"
+        "id": "urn:ngm:class:training-data",
+        "label": "Training Data"
       },
       {
-        "id": "urn:ngm:class:neural-network",
-        "label": "Neural Network"
+        "id": "urn:ngm:class:computational-infrastructure",
+        "label": "Computational Infrastructure"
       }
     ],
     "enables": [
@@ -411,7 +411,7 @@
         "label": "Federated Learning"
       },
       {
-        "id": "urn:ngm:class:multi-modal-learning",
+        "id": "urn:ngm:class:multimodal-ai-architecture-learning",
         "label": "Multi-Modal Learning"
       },
       {
@@ -449,8 +449,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [

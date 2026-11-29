@@ -4,18 +4,18 @@
   "slug": "terminal-coding-agents",
   "public": true,
   "classIri": "urn:ngm:class:terminal-coding-agents",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Terminal-native AI coding agents that operate through CLI interfaces with tool-call loops, providing autonomous software development capabilities via text-based interaction \u2014 includes opencode, Gemini CLI, Codex, crush, Open Interpreter, goose, and aider.",
+  "definition": "Terminal coding agents are software tools that let a large language model plan, edit code and run commands on a developer's machine from a command-line interface. Instead of suggesting snippets in an editor, the agent works in a loop: it reads files, calls tools such as the shell, a search command and git, observes the results, and repeats until the task is done or the developer intervenes. Examples include Claude Code, Codex CLI, OpenCode, Aider and goose.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:agent-harness",
@@ -56,8 +56,8 @@
         "label": "Code Execution"
       },
       {
-        "id": "urn:ngm:class:sandboxed-code-execution",
-        "label": "Sandboxed Code Execution"
+        "id": "urn:ngm:class:sandboxed-execution",
+        "label": "Sandboxed Execution"
       },
       {
         "id": "urn:ngm:class:harness-configuration-packs",
@@ -98,8 +98,8 @@
         "label": "Agent Loop"
       },
       {
-        "id": "urn:ngm:class:sandboxed-code-execution",
-        "label": "Sandboxed Code Execution"
+        "id": "urn:ngm:class:sandboxed-execution",
+        "label": "Sandboxed Execution"
       },
       {
         "id": "urn:ngm:class:foundation-model",
@@ -136,8 +136,8 @@
         "label": "Workflow Orchestration"
       },
       {
-        "id": "urn:ngm:class:multi-agent-systems",
-        "label": "Multi-Agent Systems"
+        "id": "urn:ngm:class:multi-agent-system",
+        "label": "Multi-Agent System"
       },
       {
         "id": "urn:ngm:class:durable-execution",
@@ -308,10 +308,6 @@
         "label": "Prompt Injection"
       },
       {
-        "id": "urn:ngm:class:agentic-ai",
-        "label": "Agentic AI"
-      },
-      {
         "id": "urn:ngm:class:lang-graph",
         "label": "LangGraph"
       },
@@ -333,14 +329,9 @@
       "slug": "agent-based-modelling"
     },
     {
-      "id": "urn:ngm:class:ai-agent-system",
-      "label": "AI Agent System",
-      "slug": "ai-agent-system"
-    },
-    {
-      "id": "urn:ngm:class:ai-agents",
-      "label": "AI Agents",
-      "slug": "ai-agents"
+      "id": "urn:ngm:class:ai-agent",
+      "label": "AI Agent",
+      "slug": "ai-agent"
     },
     {
       "id": "urn:ngm:class:ai-application",
@@ -393,19 +384,9 @@
       "slug": "artificial-intelligence"
     },
     {
-      "id": "urn:ngm:class:artificial-intelligence-core",
-      "label": "Artificial Intelligence Core",
-      "slug": "artificial-intelligence-core"
-    },
-    {
       "id": "urn:ngm:class:cat-ai-infrastructure",
       "label": "AI Infrastructure (Artificial Intelligence)",
       "slug": "cat-ai-infrastructure"
-    },
-    {
-      "id": "urn:ngm:class:complex-systems-science",
-      "label": "Complex Systems Science",
-      "slug": "complex-systems-science"
     },
     {
       "id": "urn:ngm:class:complexity-science",
@@ -448,11 +429,6 @@
       "slug": "spatial-computing"
     },
     {
-      "id": "urn:ngm:class:ai-technique",
-      "label": "AI Technique",
-      "slug": "ai-technique"
-    },
-    {
       "id": "urn:ngm:class:digital-twin",
       "label": "Digital Twin",
       "slug": "digital-twin"
@@ -486,6 +462,16 @@
       "id": "urn:ngm:class:scientific-discovery",
       "label": "Scientific Discovery",
       "slug": "scientific-discovery"
+    },
+    {
+      "id": "urn:ngm:class:ai-technique",
+      "label": "AI Technique",
+      "slug": "ai-technique"
+    },
+    {
+      "id": "urn:ngm:class:artificial-intelligence-core",
+      "label": "Artificial Intelligence Core",
+      "slug": "artificial-intelligence-core"
     }
   ],
   "inheritedRelations": {
@@ -553,8 +539,8 @@
         "label": "Runtime Environment"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       }
     ],
     "enables": [
@@ -571,10 +557,6 @@
         "label": "AI Agent Payments"
       },
       {
-        "id": "urn:ngm:class:multi-agent-system",
-        "label": "Multi-Agent System"
-      },
-      {
         "id": "urn:ngm:class:workflow-automation",
         "label": "Workflow Automation"
       },
@@ -589,6 +571,10 @@
       {
         "id": "urn:ngm:class:content-moderation",
         "label": "Content Moderation"
+      },
+      {
+        "id": "urn:ngm:class:decision-support",
+        "label": "Decision Support"
       }
     ],
     "dependsOn": [
@@ -605,8 +591,8 @@
         "label": "Credential Management"
       },
       {
-        "id": "urn:ngm:class:sandboxed-code-execution",
-        "label": "Sandboxed Code Execution"
+        "id": "urn:ngm:class:sandboxed-execution",
+        "label": "Sandboxed Execution"
       },
       {
         "id": "urn:ngm:class:tool-registry",
@@ -643,20 +629,20 @@
         "label": "BDI Model"
       },
       {
-        "id": "urn:ngm:class:artificial-life",
-        "label": "Artificial Life"
+        "id": "urn:ngm:class:contract-net-protocol",
+        "label": "Contract Net Protocol"
       },
       {
-        "id": "urn:ngm:class:behavioral-modeling",
-        "label": "Behavioural Modelling"
+        "id": "urn:ngm:class:re-act",
+        "label": "ReAct"
       },
       {
-        "id": "urn:ngm:class:complex-adaptive-systems",
-        "label": "Complex Adaptive Systems"
+        "id": "urn:ngm:class:self-consistency",
+        "label": "Self-Consistency"
       },
       {
-        "id": "urn:ngm:class:active-learning",
-        "label": "Active Learning"
+        "id": "urn:ngm:class:subsumption-architecture",
+        "label": "Subsumption Architecture"
       }
     ],
     "contrastsWith": [
@@ -685,12 +671,12 @@
         "label": "Single-Turn Inference"
       },
       {
-        "id": "urn:ngm:class:discrete-event-simulation",
-        "label": "Discrete Event Simulation"
+        "id": "urn:ngm:class:chatbot",
+        "label": "Chatbot"
       },
       {
-        "id": "urn:ngm:class:equation-based-modelling",
-        "label": "Equation-Based Modelling"
+        "id": "urn:ngm:class:digital-assistant-siri-alexa",
+        "label": "Digital Assistant (Siri/Alexa)"
       }
     ],
     "bridgesTo": [
@@ -715,16 +701,16 @@
         "label": "Autonomous Robot"
       },
       {
-        "id": "urn:ngm:class:robotic-system",
-        "label": "Robotic System"
+        "id": "urn:ngm:class:reinforcement-learning",
+        "label": "Reinforcement Learning"
       },
       {
-        "id": "urn:ngm:class:smart-contract",
-        "label": "Smart Contract"
+        "id": "urn:ngm:class:cognitive-architecture",
+        "label": "Cognitive Architecture"
       },
       {
-        "id": "urn:ngm:class:large-language-model",
-        "label": "Large Language Model"
+        "id": "urn:ngm:class:intelligent-system",
+        "label": "Intelligent System"
       }
     ],
     "uses": [
@@ -737,8 +723,8 @@
         "label": "Rate Limiting"
       },
       {
-        "id": "urn:ngm:class:sandboxed-code-execution",
-        "label": "Sandboxed Code Execution"
+        "id": "urn:ngm:class:sandboxed-execution",
+        "label": "Sandboxed Execution"
       },
       {
         "id": "urn:ngm:class:agent-communication-protocol",
@@ -779,20 +765,20 @@
         "label": "Prompt Injection"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
+        "id": "urn:ngm:class:customer-service-automation",
+        "label": "Customer Service Automation"
       },
       {
-        "id": "urn:ngm:class:economic-model",
-        "label": "Economic Model"
+        "id": "urn:ngm:class:drug-discovery",
+        "label": "Drug Discovery"
       },
       {
-        "id": "urn:ngm:class:epidemiological-modelling",
-        "label": "Epidemiological Modelling"
+        "id": "urn:ngm:class:enterprise-workflow",
+        "label": "Enterprise Workflow"
       }
     ],
     "standardizedBy": [
@@ -805,6 +791,18 @@
         "label": "NIST AI Risk Management Framework"
       },
       {
+        "id": "urn:ngm:class:agent2-agent-protocol",
+        "label": "Agent2Agent Protocol"
+      },
+      {
+        "id": "urn:ngm:class:fipa-acl-2002",
+        "label": "FIPA-ACL (2002)"
+      },
+      {
+        "id": "urn:ngm:class:owasp-llm-top-10-2025",
+        "label": "OWASP LLM Top 10 2025"
+      },
+      {
         "id": "urn:ngm:class:agent-communication-protocol",
         "label": "Agent Communication Protocol"
       },
@@ -815,18 +813,6 @@
       {
         "id": "urn:ngm:class:ieee-p7001",
         "label": "IEEE P7001"
-      },
-      {
-        "id": "urn:ngm:class:ieee-std-730",
-        "label": "IEEE Std 730"
-      },
-      {
-        "id": "urn:ngm:class:iso-iec-12207",
-        "label": "ISO/IEC 12207"
-      },
-      {
-        "id": "urn:ngm:class:swebok",
-        "label": "SWEBOK"
       }
     ],
     "partOf": [
@@ -855,12 +841,12 @@
         "label": "Artificial Intelligence"
       },
       {
-        "id": "urn:ngm:class:complex-systems-science",
-        "label": "Complex Systems Science"
-      },
-      {
         "id": "urn:ngm:class:complexity-science",
         "label": "Complexity Science"
+      },
+      {
+        "id": "urn:ngm:class:computational-intelligence",
+        "label": "Computational Intelligence"
       }
     ],
     "relatedTo": [
@@ -877,6 +863,14 @@
         "label": "AWS Bedrock AgentCore"
       },
       {
+        "id": "urn:ngm:class:large-language-model",
+        "label": "Large Language Model"
+      },
+      {
+        "id": "urn:ngm:class:model",
+        "label": "Model"
+      },
+      {
         "id": "urn:ngm:class:temporal",
         "label": "Temporal"
       },
@@ -887,14 +881,6 @@
       {
         "id": "urn:ngm:class:agent-to-agent-protocol",
         "label": "Agent-to-Agent Protocol"
-      },
-      {
-        "id": "urn:ngm:class:ai-agent-payments",
-        "label": "AI Agent Payments"
-      },
-      {
-        "id": "urn:ngm:class:ai-agents",
-        "label": "AI Agents"
       }
     ]
   },
@@ -948,8 +934,8 @@
       "label": "Human-in-the-Loop"
     },
     {
-      "slug": "sandboxed-code-execution",
-      "label": "Sandboxed Code Execution"
+      "slug": "sandboxed-execution",
+      "label": "Sandboxed Execution"
     },
     {
       "slug": "agent-memory",
@@ -1044,10 +1030,6 @@
       "label": "Personal Agent Runtimes"
     },
     {
-      "slug": "multi-agent-systems",
-      "label": "Multi-Agent Systems"
-    },
-    {
       "slug": "open-source",
       "label": "Open Source"
     },
@@ -1078,12 +1060,16 @@
       "label": "Harness Configuration Packs"
     },
     {
+      "slug": "hook-system",
+      "label": "Hook System"
+    },
+    {
       "slug": "ide-coding-agents",
       "label": "IDE Coding Agents"
     },
     {
-      "slug": "llm-application-frameworks",
-      "label": "LLM Application Frameworks"
+      "slug": "llm-application-framework",
+      "label": "LLM Application Framework"
     },
     {
       "slug": "multi-agent-orchestration-frameworks",
@@ -1094,13 +1080,108 @@
       "label": "Personal Agent Runtimes"
     },
     {
+      "slug": "process-isolation",
+      "label": "Process Isolation"
+    },
+    {
       "slug": "progressive-disclosure-harnesses",
       "label": "Progressive Disclosure Harnesses"
+    },
+    {
+      "slug": "state-persistence",
+      "label": "State Persistence"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2603.05344"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://aider.chat/2023/10/22/repomap.html"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://aider.chat/docs/repomap.html"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://openai.com/index/agentic-ai-foundation"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.linuxfoundation.org/press/linux-foundation-announces-the-formation-of-the-Agentic-ai-foundation"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.linuxfoundation.org/press/agentic-ai-foundation-announces-four-new-projects-agent-skills-open-responses-openenv-and-opensandbox"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://pinggy.io/blog/top_cli_based_ai_coding_agents/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://collabnix.com/top-5-ai-coding-agents-for-the-terminal-cli-in-2026/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2310.06770"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2405.15793"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.scriptbyai.com/claude-code-timeline/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://caprock.dev/guides/open-source-ai-coding-agents/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.morphllm.com/ai-coding-agent"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://gptme.org/"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://blog.modelcontextprotocol.io/posts/2025-12-09-mcp-joins-agentic-ai-foundation/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2308.00352"
+    },
+    {
+      "id": "17",
+      "rel": "standard",
+      "resource": "https://owasp.org/www-project-top-10-for-large-language-model-applications/"
+    }
+  ]
 }

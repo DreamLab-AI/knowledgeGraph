@@ -12,9 +12,9 @@ is-a:
 hasPart:
   - urn:ngm:class:feedback-control
 requires:
-  - urn:ngm:class:actuators
+  - urn:ngm:class:actuator
 enables:
-  - urn:ngm:class:robot-manipulation
+  - urn:ngm:class:manipulation
 dependsOn:
   - urn:ngm:class:motion-control
 implements:

@@ -12,7 +12,7 @@ is-a:
   - urn:ngm:class:performing-arts
 requires:
   - urn:ngm:class:virtual-reality
-  - urn:ngm:class:immersive-audio-technology
+  - urn:ngm:class:immersive-audio
 enables:
   - urn:ngm:class:immersive-experience
   - urn:ngm:class:accessibility

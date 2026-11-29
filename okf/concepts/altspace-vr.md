@@ -9,7 +9,6 @@ maturity: established
 quality: 0.6
 is-a:
   - urn:ngm:class:metaverse
-  - urn:ngm:class:metaverse-domain
 requires:
   - urn:ngm:class:avatar-system
 enables:

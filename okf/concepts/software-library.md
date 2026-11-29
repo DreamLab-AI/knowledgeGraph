@@ -10,7 +10,7 @@ quality: 0.35
 is-a:
   - urn:ngm:class:software-engineering
 enables:
-  - urn:ngm:class:software-development-process
+  - urn:ngm:class:software-development
 uses:
   - urn:ngm:class:api-standard
 supports:

@@ -4,7 +4,7 @@ type: Class
 title: Classical Planning
 resource: urn:ngm:class:classical-planning
 domain: artificial-intelligence
-description: Classical planning is a branch of automated planning that computes a sequence of deterministic actions transforming a fully observable initial state into a state satisfying a goal condition. It assumes a single agent, discrete states, instantaneous actions with deterministic effects, and complete knowledge of the world. Problems are typically expressed in formalisms such as STRIPS or PDDL and solv
+description: "Classical planning is the branch of [[Automated Planning]] that finds a finite sequence of actions leading from a known initial state to a state satisfying a goal, under strong simplifying assumptions: a single agent, a discrete and fully observable world, deterministic actions and no explicit time. Problems are written in languages such as STRIPS and PDDL and solved mainly by heuristic state-spac"
 maturity: established
 quality: 0.92
 is-a:
@@ -31,6 +31,7 @@ dependsOn:
   - urn:ngm:class:search-algorithm
   - urn:ngm:class:knowledge-representation
   - urn:ngm:class:formal-logic
+  - urn:ngm:class:heuristic-function
 implements:
   - urn:ngm:class:strips
   - urn:ngm:class:pddl
@@ -63,9 +64,9 @@ relatedTo:
   - urn:ngm:class:large-language-model
   - urn:ngm:class:a-star-algorithm
   - urn:ngm:class:supply-chain
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T01:15:00Z"}
 ---
 
 # Classical Planning
 
-Classical planning is a branch of automated planning that computes a sequence of deterministic actions transforming a fully observable initial state into a state satisfying a goal condition. It assumes a single agent, discrete states, instantaneous actions with deterministic effects, and complete knowledge of the world. Problems are typically expressed in formalisms such as STRIPS or PDDL and solved by heuristic state-space search.
+Classical planning is the branch of [[Automated Planning]] that finds a finite sequence of actions leading from a known initial state to a state satisfying a goal, under strong simplifying assumptions: a single agent, a discrete and fully observable world, deterministic actions and no explicit time. Problems are written in languages such as STRIPS and PDDL and solved mainly by heuristic state-space search, SAT encodings or plan-space methods.

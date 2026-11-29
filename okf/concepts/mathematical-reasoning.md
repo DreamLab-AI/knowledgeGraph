@@ -23,7 +23,7 @@ enables:
   - urn:ngm:class:code-verification
 dependsOn:
   - urn:ngm:class:large-language-model
-  - urn:ngm:class:chain-of-thought-reasoning
+  - urn:ngm:class:chain-of-thought
 contrastsWith:
   - urn:ngm:class:commonsense-reasoning
   - urn:ngm:class:probabilistic-reasoning

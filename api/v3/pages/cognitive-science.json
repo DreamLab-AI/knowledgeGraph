@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Cognitive Science is an inherently interdisciplinary field that investigates the nature of mind, intelligence, and cognition by integrating methods and theories from psychology, neuroscience, linguistics, philosophy, computer science, and anthropology. It studies how information is represented, processed, and transformed in biological and artificial systems, encompassing perception, attention, memory, language, reasoning, problem-solving, and decision-making. Computational models derived from cognitive science provide foundational frameworks for artificial intelligence, informing architectures ranging from symbolic reasoning systems to neural network design. Its empirical findings on human cognition directly shape human-computer interaction, educational technology, and the development of intelligent user interfaces.",
+  "definition": "Cognitive science is the interdisciplinary scientific study of mind and intelligence. It draws on psychology, neuroscience, linguistics, philosophy, computer science and anthropology, and rests on the working hypothesis that thinking can be explained as the representation and transformation of information. It covers perception, attention, memory, language, reasoning and decision-making in humans, other animals and artificial systems, and supplies much of the vocabulary and many of the tests used in artificial intelligence.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:artificial-intelligence",
@@ -118,10 +118,6 @@
       {
         "id": "urn:ngm:class:affective-computing",
         "label": "Affective Computing"
-      },
-      {
-        "id": "urn:ngm:class:neuro-symbolic-ai",
-        "label": "Neurosymbolic AI"
       }
     ],
     "dependsOn": [
@@ -184,8 +180,8 @@
         "label": "Computer Vision"
       },
       {
-        "id": "urn:ngm:class:knowledge-graphs",
-        "label": "Knowledge Graphs"
+        "id": "urn:ngm:class:knowledge-graph",
+        "label": "Knowledge Graph"
       },
       {
         "id": "urn:ngm:class:retrieval-augmented-generation",
@@ -238,8 +234,8 @@
         "label": "Knowledge Representation"
       },
       {
-        "id": "urn:ngm:class:brain-computer-interface",
-        "label": "Brain Computer Interface"
+        "id": "urn:ngm:class:brain-computer-interfaces",
+        "label": "Brain Computer Interfaces"
       }
     ],
     "supports": [
@@ -622,12 +618,12 @@
       "label": "Bayesian Knowledge Tracing"
     },
     {
-      "slug": "behaviourism",
-      "label": "Behaviourism"
+      "slug": "behavioural-science",
+      "label": "Behavioural Science"
     },
     {
-      "slug": "cognitive-ai",
-      "label": "Cognitive AI"
+      "slug": "behaviourism",
+      "label": "Behaviourism"
     },
     {
       "slug": "cognitive-ai",
@@ -666,10 +662,6 @@
       "label": "Embodied Minds"
     },
     {
-      "slug": "embodied-minds",
-      "label": "Embodied Minds"
-    },
-    {
       "slug": "emergence",
       "label": "Emergence"
     },
@@ -682,12 +674,20 @@
       "label": "Human Factors"
     },
     {
+      "slug": "linguistics",
+      "label": "Linguistics"
+    },
+    {
       "slug": "philosophy-of-mind",
       "label": "Philosophy of Mind"
     },
     {
       "slug": "reasoning",
       "label": "Reasoning"
+    },
+    {
+      "slug": "situated-cognition",
+      "label": "Situated Cognition"
     },
     {
       "slug": "theory-of-mind",
@@ -698,5 +698,82 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://plato.stanford.edu/ENTRIES/cognitive-science/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.cs.princeton.edu/~rit/geo/Miller.pdf"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2864034/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://pubmed.ncbi.nlm.nih.gov/11058819/"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://psycnet.apa.org/record/1996-06995-004"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://psycnet.apa.org/record/2011-06014-003"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s42003-022-03036-1"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41586-025-09215-4"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41586-025-08790-w"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.neurotrailblazers.org/datasets/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arcprize.org/blog/arc-agi-3-launch"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arcprize.org/results"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://snorkel.ai/arc-agi-3-interactive-reasoning-benchmark/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://cognitivesciencesociety.org/cogsci-2026/"
+    },
+    {
+      "id": "15",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    }
+  ]
 }

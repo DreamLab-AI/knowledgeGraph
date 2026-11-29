@@ -173,11 +173,6 @@
       "slug": "robotics"
     },
     {
-      "id": "urn:ngm:class:roboticsdomain",
-      "label": "RoboticsDomain",
-      "slug": "roboticsdomain"
-    },
-    {
       "id": "urn:ngm:class:automation",
       "label": "Automation",
       "slug": "automation"
@@ -355,6 +350,14 @@
         "label": "Information Architecture"
       },
       {
+        "id": "urn:ngm:class:internet-protocol-suite",
+        "label": "Internet Protocol Suite"
+      },
+      {
+        "id": "urn:ngm:class:osi-model",
+        "label": "OSI Model"
+      },
+      {
         "id": "urn:ngm:class:containerisation",
         "label": "Containerisation"
       },
@@ -365,16 +368,16 @@
     ],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:asynchronous-messaging",
-        "label": "Asynchronous Messaging"
-      },
-      {
         "id": "urn:ngm:class:batch-processing",
         "label": "Batch Processing"
       },
       {
         "id": "urn:ngm:class:store-and-forward",
         "label": "Store and Forward"
+      },
+      {
+        "id": "urn:ngm:class:proprietary-interface",
+        "label": "Proprietary Interface"
       },
       {
         "id": "urn:ngm:class:autonomous-robot",
@@ -415,20 +418,20 @@
         "label": "Spatial Audio"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:agent-communication-language",
+        "label": "Agent Communication Language"
       },
       {
-        "id": "urn:ngm:class:augmented-reality",
-        "label": "Augmented Reality"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
-        "id": "urn:ngm:class:human-computer-interaction",
-        "label": "Human Computer Interaction"
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
       },
       {
-        "id": "urn:ngm:class:virtual-reality",
-        "label": "Virtual Reality"
+        "id": "urn:ngm:class:spatial-computing",
+        "label": "Spatial Computing"
       }
     ],
     "uses": [
@@ -461,11 +464,23 @@
         "label": "WebSocket"
       },
       {
-        "id": "urn:ngm:class:5-g-network",
-        "label": "5G Network"
+        "id": "urn:ngm:class:cryptographic-handshake",
+        "label": "Cryptographic Handshake"
       }
     ],
     "supports": [
+      {
+        "id": "urn:ngm:class:cloud-computing",
+        "label": "Cloud Computing"
+      },
+      {
+        "id": "urn:ngm:class:edge-computing",
+        "label": "Edge Computing"
+      },
+      {
+        "id": "urn:ngm:class:internet-of-things",
+        "label": "Internet of Things"
+      },
       {
         "id": "urn:ngm:class:assistive-robotics",
         "label": "Assistive Robotics"
@@ -485,18 +500,6 @@
       {
         "id": "urn:ngm:class:scalability",
         "label": "Scalability"
-      },
-      {
-        "id": "urn:ngm:class:artificial-intelligence",
-        "label": "Artificial Intelligence"
-      },
-      {
-        "id": "urn:ngm:class:deep-learning",
-        "label": "Deep Learning"
-      },
-      {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
       }
     ],
     "standardizedBy": [
@@ -507,6 +510,14 @@
       {
         "id": "urn:ngm:class:world-wide-web-consortium",
         "label": "World Wide Web Consortium"
+      },
+      {
+        "id": "urn:ngm:class:ieee",
+        "label": "IEEE"
+      },
+      {
+        "id": "urn:ngm:class:iso",
+        "label": "ISO"
       },
       {
         "id": "urn:ngm:class:dublin-core",
@@ -521,16 +532,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
-      },
-      {
-        "id": "urn:ngm:class:cloud-native-computing-foundation",
-        "label": "Cloud Native Computing Foundation"
-      },
-      {
-        "id": "urn:ngm:class:ieee",
-        "label": "IEEE"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -565,12 +568,12 @@
         "label": "WebSocket"
       },
       {
-        "id": "urn:ngm:class:spacecraft-data-bus",
-        "label": "Spacecraft Data Bus"
+        "id": "urn:ngm:class:g-rpc",
+        "label": "gRPC"
       },
       {
-        "id": "urn:ngm:class:cloud-infrastructure",
-        "label": "Cloud Infrastructure"
+        "id": "urn:ngm:class:http",
+        "label": "HTTP"
       }
     ]
   },
@@ -581,8 +584,8 @@
       "label": "Breakout Room"
     },
     {
-      "slug": "collaborative-document-editing",
-      "label": "Collaborative Document Editing"
+      "slug": "collaborative-editing",
+      "label": "Collaborative Editing"
     }
   ],
   "reviewBinding": {

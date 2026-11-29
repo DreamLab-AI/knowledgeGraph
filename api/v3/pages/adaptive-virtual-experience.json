@@ -55,12 +55,8 @@
         "label": "Therapeutic VR"
       },
       {
-        "id": "urn:ngm:class:personalized-learning",
-        "label": "Personalized Learning"
-      },
-      {
-        "id": "urn:ngm:class:gaming",
-        "label": "Dynamic Gaming"
+        "id": "urn:ngm:class:personalised-learning",
+        "label": "Personalised Learning"
       }
     ],
     "dependsOn": [],
@@ -199,8 +195,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       }
     ],
     "contrastsWith": [

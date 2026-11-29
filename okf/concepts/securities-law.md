@@ -10,7 +10,7 @@ quality: 0.62
 is-a:
   - urn:ngm:class:financial-regulation
 requires:
-  - urn:ngm:class:kyc-aml
+  - urn:ngm:class:aml-kyc-compliance
   - urn:ngm:class:compliance
 enables:
   - urn:ngm:class:investor-protection
@@ -18,7 +18,7 @@ implements:
   - urn:ngm:class:regulatory-compliance
 bridgesTo:
   - urn:ngm:class:security-token-offering
-  - urn:ngm:class:ico
+  - urn:ngm:class:initial-coin-offering
 uses:
   - urn:ngm:class:howey-test
 supports:
@@ -29,8 +29,7 @@ standardizedBy:
 partOf:
   - urn:ngm:class:financial-regulation
 relatedTo:
-  - urn:ngm:class:financial-regulation
-  - urn:ngm:class:ico
+  - urn:ngm:class:initial-coin-offering
   - urn:ngm:class:security-token-offering
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---

@@ -11,14 +11,12 @@ is-a:
   - urn:ngm:class:sustainable-supply-chains
 requires:
   - urn:ngm:class:scope-3-emissions
-  - urn:ngm:class:greenhouse-gas-protocol
+  - urn:ngm:class:ghg-protocol
 enables:
   - urn:ngm:class:net-zero
 dependsOn:
   - urn:ngm:class:esg-reporting
-  - urn:ngm:class:esg-reporting
 implements:
-  - urn:ngm:class:decarbonisation
   - urn:ngm:class:decarbonisation
 bridgesTo:
   - urn:ngm:class:supply-chain
@@ -31,7 +29,6 @@ uses:
   - urn:ngm:class:carbon-footprint
 supports:
   - urn:ngm:class:net-zero
-  - urn:ngm:class:sustainability-reporting
   - urn:ngm:class:sustainability-reporting
 partOf:
   - urn:ngm:class:climate-governance

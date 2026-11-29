@@ -90,10 +90,6 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:open-source",
-        "label": "Open Source"
-      },
-      {
         "id": "urn:ngm:class:community",
         "label": "Community"
       },
@@ -202,16 +198,16 @@
         "label": "Version Control"
       },
       {
+        "id": "urn:ngm:class:code-review",
+        "label": "Code Review"
+      },
+      {
         "id": "urn:ngm:class:programming-paradigm",
         "label": "Programming Paradigm"
       },
       {
         "id": "urn:ngm:class:software-design-pattern",
         "label": "Software Design Pattern"
-      },
-      {
-        "id": "urn:ngm:class:agile-software-development",
-        "label": "Agile Methodology"
       }
     ],
     "enables": [
@@ -258,12 +254,30 @@
         "label": "Latency Management"
       },
       {
+        "id": "urn:ngm:class:agile-software-development",
+        "label": "Agile Development"
+      },
+      {
         "id": "urn:ngm:class:cloud-computing",
         "label": "Cloud Computing"
       },
       {
         "id": "urn:ngm:class:containerisation",
         "label": "Containerisation"
+      },
+      {
+        "id": "urn:ngm:class:project-management",
+        "label": "Project Management"
+      }
+    ],
+    "implements": [
+      {
+        "id": "urn:ngm:class:devops",
+        "label": "DevOps"
+      },
+      {
+        "id": "urn:ngm:class:mlops",
+        "label": "MLOps"
       }
     ],
     "contrastsWith": [
@@ -302,8 +316,8 @@
         "label": "Decentralised Autonomous Organisation"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:spatial-computing",
@@ -318,17 +332,17 @@
         "label": "Open-Source AI"
       },
       {
-        "id": "urn:ngm:class:ai-code-generation",
+        "id": "urn:ngm:class:code-generation",
         "label": "AI Code Generation"
       },
       {
-        "id": "urn:ngm:class:code-generation",
-        "label": "AI Code Generation"
+        "id": "urn:ngm:class:data-governance",
+        "label": "Data Governance"
       }
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:conflict-free-replicated-data-type",
+        "id": "urn:ngm:class:crdt",
         "label": "Conflict-Free Replicated Data Type"
       },
       {
@@ -356,8 +370,8 @@
         "label": "Issue Tracking"
       },
       {
-        "id": "urn:ngm:class:integrated-development-environment",
-        "label": "Integrated Development Environment"
+        "id": "urn:ngm:class:ai-development-tools",
+        "label": "AI Development Tools"
       }
     ],
     "supports": [
@@ -386,12 +400,12 @@
         "label": "Digital Transformation"
       },
       {
-        "id": "urn:ngm:class:fault-tolerance",
-        "label": "Fault Tolerance"
+        "id": "urn:ngm:class:reproducibility",
+        "label": "Reproducibility"
       },
       {
-        "id": "urn:ngm:class:high-availability",
-        "label": "High Availability"
+        "id": "urn:ngm:class:standards-conformance-testing",
+        "label": "Standards Conformance Testing"
       }
     ],
     "standardizedBy": [
@@ -468,12 +482,12 @@
         "label": "Agile Methodology"
       },
       {
-        "id": "urn:ngm:class:open-source-development",
-        "label": "Open Source Development"
+        "id": "urn:ngm:class:ai-infrastructure",
+        "label": "AI Infrastructure"
       },
       {
-        "id": "urn:ngm:class:technical-debt",
-        "label": "Technical Debt"
+        "id": "urn:ngm:class:open-source-development",
+        "label": "Open Source Development"
       }
     ]
   },

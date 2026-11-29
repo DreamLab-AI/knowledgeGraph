@@ -4,7 +4,7 @@ type: Class
 title: Description Logic
 resource: urn:ngm:class:description-logic
 domain: artificial-intelligence
-description: A family of formal knowledge representation languages used to describe concepts, roles, and individuals with well-defined model-theoretic semantics, providing decidable fragments of first-order logic tailored to structured knowledge representation and automated reasoning.
+description: Description logics are a family of formal languages for representing structured knowledge as concepts (classes), roles (binary relations) and individuals. Most are decidable fragments of first-order logic with model-theoretic semantics, and each trades expressive power against the cost of automated reasoning. They provide the logical foundation of the W3C OWL ontology languages and underpin classi
 maturity: established
 quality: 0.72
 is-a:
@@ -25,7 +25,6 @@ hasPart:
   - urn:ngm:class:number-restriction
   - urn:ngm:class:general-concept-inclusion
   - urn:ngm:class:role-hierarchy
-  - urn:ngm:class:concrete-domain
   - urn:ngm:class:alc
   - urn:ngm:class:shiq
   - urn:ngm:class:sroiq
@@ -111,13 +110,12 @@ relatedTo:
   - urn:ngm:class:description-logic-handbook
   - urn:ngm:class:natural-language-processing
   - urn:ngm:class:linked-data
-  - urn:ngm:class:modal-logic
   - urn:ngm:class:computational-complexity-theory
   - urn:ngm:class:tableau-method
   - urn:ngm:class:knowledge-representation-and-reasoning
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Description Logic
 
-A family of formal knowledge representation languages used to describe concepts, roles, and individuals with well-defined model-theoretic semantics, providing decidable fragments of first-order logic tailored to structured knowledge representation and automated reasoning.
+Description logics are a family of formal languages for representing structured knowledge as concepts (classes), roles (binary relations) and individuals. Most are decidable fragments of first-order logic with model-theoretic semantics, and each trades expressive power against the cost of automated reasoning. They provide the logical foundation of the W3C OWL ontology languages and underpin classification, consistency checking and query answering in large biomedical and enterprise ontologies.

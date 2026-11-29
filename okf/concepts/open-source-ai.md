@@ -14,17 +14,15 @@ hasPart:
   - urn:ngm:class:training-dataset
   - urn:ngm:class:inference-engine
   - urn:ngm:class:benchmark-evaluation
-  - urn:ngm:class:benchmark-evaluation
 requires:
   - urn:ngm:class:open-source-licence
   - urn:ngm:class:compute-infrastructure
 enables:
   - urn:ngm:class:fine-tuning
   - urn:ngm:class:red-teaming
-  - urn:ngm:class:neural-network-quantisation
+  - urn:ngm:class:quantisation
   - urn:ngm:class:federated-learning
   - urn:ngm:class:edge-ai
-  - urn:ngm:class:neural-network-quantisation
 dependsOn:
   - urn:ngm:class:large-language-model
   - urn:ngm:class:neural-network-architecture
@@ -38,18 +36,18 @@ supports:
   - urn:ngm:class:ai-governance
   - urn:ngm:class:ai-safety
   - urn:ngm:class:reproducibility
-  - urn:ngm:class:reproducibility
 standardizedBy:
   - urn:ngm:class:eu-ai-act
   - urn:ngm:class:osi-open-source-ai-definition
-  - urn:ngm:class:eu-ai-act
 partOf:
   - urn:ngm:class:open-source-software
 relatedTo:
   - urn:ngm:class:hugging-face-model-hub
-  - urn:ngm:class:hugging-face-model-hub
   - urn:ngm:class:community-fine-tuning
   - urn:ngm:class:dual-use-risk
+  - urn:ngm:class:large-language-model
+  - urn:ngm:class:open-claude
+  - urn:ngm:class:meta-llama-model-family
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

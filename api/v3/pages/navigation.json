@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Navigation is the autonomous discipline integrating localisation, mapping, path planning, motion control, and semantic interpretation to enable agents \u2014 ground robots, aerial vehicles, autonomous cars, and embodied AI systems \u2014 to move reliably from a start configuration to a goal state throu...",
+  "definition": "Navigation is the capability of an autonomous agent (a ground robot, aerial vehicle, autonomous car or embodied AI system) to reach a goal pose from its current one by estimating where it is, representing its surroundings, planning a path and executing motion commands while avoiding obstacles and respecting safety constraints. It combines localisation, mapping, path and motion planning and control in a closed loop, and is distinct from teleoperation or scripted, open-loop motion.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:robo-navigation-and-planning",
@@ -92,8 +92,8 @@
         "label": "Sensor Fusion"
       },
       {
-        "id": "urn:ngm:class:behaviour-trees",
-        "label": "Behaviour Trees"
+        "id": "urn:ngm:class:obstacle-avoidance",
+        "label": "Obstacle Avoidance"
       }
     ],
     "requires": [
@@ -122,8 +122,8 @@
         "label": "Sensor Fusion"
       },
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
       }
     ],
     "enables": [
@@ -158,6 +158,10 @@
       {
         "id": "urn:ngm:class:autonomous-vehicle",
         "label": "Autonomous Vehicles"
+      },
+      {
+        "id": "urn:ngm:class:autonomous-mobile-robots",
+        "label": "Autonomous Mobile Robots"
       }
     ],
     "dependsOn": [
@@ -184,6 +188,10 @@
       {
         "id": "urn:ngm:class:gaussian-process",
         "label": "Gaussian Processes"
+      },
+      {
+        "id": "urn:ngm:class:sampling-based-planning",
+        "label": "Sampling Based Planning"
       }
     ],
     "implements": [
@@ -198,10 +206,6 @@
       {
         "id": "urn:ngm:class:a-star-algorithm",
         "label": "A Star Algorithm"
-      },
-      {
-        "id": "urn:ngm:class:rrt-algorithm",
-        "label": "RRT"
       },
       {
         "id": "urn:ngm:class:rrt-star",
@@ -230,10 +234,6 @@
       {
         "id": "urn:ngm:class:mpc",
         "label": "MPC"
-      },
-      {
-        "id": "urn:ngm:class:behaviour-trees",
-        "label": "Behaviour Trees"
       }
     ],
     "contrastsWith": [
@@ -266,7 +266,7 @@
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:imu",
+        "id": "urn:ngm:class:inertial-measurement-unit",
         "label": "IMU"
       },
       {
@@ -290,21 +290,21 @@
         "label": "Lidar"
       },
       {
-        "id": "urn:ngm:class:transformers",
-        "label": "Transformers"
-      },
-      {
-        "id": "urn:ngm:class:rgb-d-camera",
-        "label": "RGB-D Cameras"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Networks"
+      },
+      {
+        "id": "urn:ngm:class:dead-reckoning",
+        "label": "Dead Reckoning"
       }
     ],
     "supports": [
       {
-        "id": "urn:ngm:class:multi-agent-systems",
+        "id": "urn:ngm:class:multi-agent-system",
         "label": "Multi-Agent Systems"
       },
       {
@@ -324,8 +324,12 @@
         "label": "Swarm Robotics"
       },
       {
-        "id": "urn:ngm:class:simulation-environments",
-        "label": "Simulation Environments"
+        "id": "urn:ngm:class:multi-agent-coordination",
+        "label": "Multi-Agent Coordination"
+      },
+      {
+        "id": "urn:ngm:class:social-navigation",
+        "label": "Social Navigation"
       }
     ],
     "standardizedBy": [
@@ -344,14 +348,6 @@
       {
         "id": "urn:ngm:class:nav2",
         "label": "ROS 2 Nav2"
-      },
-      {
-        "id": "urn:ngm:class:nav2",
-        "label": "ROS 2 Nav2"
-      },
-      {
-        "id": "urn:ngm:class:ieee-1872",
-        "label": "IEEE 1872 Ontology for Robotics"
       }
     ],
     "partOf": [],
@@ -375,6 +371,10 @@
       {
         "id": "urn:ngm:class:scene-understanding",
         "label": "Scene Understanding"
+      },
+      {
+        "id": "urn:ngm:class:trajectory-planning",
+        "label": "Trajectory Planning"
       }
     ]
   },
@@ -405,9 +405,9 @@
       "slug": "cybernetics"
     },
     {
-      "id": "urn:ngm:class:dynamical-systems-theory",
-      "label": "Dynamical Systems Theory",
-      "slug": "dynamical-systems-theory"
+      "id": "urn:ngm:class:dynamical-systems",
+      "label": "Dynamical Systems",
+      "slug": "dynamical-systems"
     },
     {
       "id": "urn:ngm:class:robo-actuation-and-control",
@@ -440,9 +440,9 @@
       "slug": "feedback-systems"
     },
     {
-      "id": "urn:ngm:class:mathematical-physics",
-      "label": "Mathematical Physics",
-      "slug": "mathematical-physics"
+      "id": "urn:ngm:class:mathematical-model",
+      "label": "Mathematical Model",
+      "slug": "mathematical-model"
     },
     {
       "id": "urn:ngm:class:mathematical-science",
@@ -480,6 +480,11 @@
       "slug": "machine-learning"
     },
     {
+      "id": "urn:ngm:class:model",
+      "label": "Model",
+      "slug": "model"
+    },
+    {
       "id": "urn:ngm:class:ai-technique",
       "label": "AI Technique",
       "slug": "ai-technique"
@@ -511,16 +516,8 @@
         "label": "Motion Planning"
       },
       {
-        "id": "urn:ngm:class:obstacle-avoidance",
-        "label": "Obstacle Avoidance"
-      },
-      {
         "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
         "label": "Simultaneous Localisation and Mapping"
-      },
-      {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
       },
       {
         "id": "urn:ngm:class:trajectory-planning",
@@ -533,6 +530,14 @@
       {
         "id": "urn:ngm:class:perception-module",
         "label": "Perception Module"
+      },
+      {
+        "id": "urn:ngm:class:planning-module",
+        "label": "Planning Module"
+      },
+      {
+        "id": "urn:ngm:class:sensor",
+        "label": "Sensor"
       }
     ],
     "requires": [
@@ -599,8 +604,8 @@
         "label": "Human Robot Interaction"
       },
       {
-        "id": "urn:ngm:class:robotic-manipulation",
-        "label": "Robotic Manipulation"
+        "id": "urn:ngm:class:manipulation",
+        "label": "Manipulation"
       }
     ],
     "dependsOn": [
@@ -741,36 +746,36 @@
     ],
     "uses": [
       {
+        "id": "urn:ngm:class:a-star-algorithm",
+        "label": "A Star Algorithm"
+      },
+      {
+        "id": "urn:ngm:class:collision-detection",
+        "label": "Collision Detection"
+      },
+      {
+        "id": "urn:ngm:class:costmap",
+        "label": "Costmap"
+      },
+      {
         "id": "urn:ngm:class:dijkstra-algorithm",
         "label": "Dijkstra Algorithm"
       },
       {
-        "id": "urn:ngm:class:probabilistic-roadmap",
-        "label": "Probabilistic Roadmap"
+        "id": "urn:ngm:class:heuristic-search",
+        "label": "Heuristic Search"
       },
       {
-        "id": "urn:ngm:class:rrt-algorithm",
-        "label": "RRT Algorithm"
+        "id": "urn:ngm:class:model-predictive-control",
+        "label": "Model Predictive Control"
       },
       {
-        "id": "urn:ngm:class:search-algorithm",
-        "label": "A* Search"
+        "id": "urn:ngm:class:occupancy-grid",
+        "label": "Occupancy Grid"
       },
       {
-        "id": "urn:ngm:class:computer-vision",
-        "label": "Computer Vision"
-      },
-      {
-        "id": "urn:ngm:class:deep-learning",
-        "label": "Deep Learning"
-      },
-      {
-        "id": "urn:ngm:class:reinforcement-learning",
-        "label": "Reinforcement Learning"
-      },
-      {
-        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
-        "label": "Simultaneous Localisation and Mapping"
+        "id": "urn:ngm:class:potential-field-method",
+        "label": "Potential Field Method"
       }
     ],
     "supports": [
@@ -865,12 +870,20 @@
         "label": "Perception and Sensing"
       },
       {
+        "id": "urn:ngm:class:kinematics",
+        "label": "Kinematics"
+      },
+      {
         "id": "urn:ngm:class:multi-robot-coordination",
         "label": "Multi-Robot Coordination"
       },
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
+        "id": "urn:ngm:class:nav2",
+        "label": "Nav2"
+      },
+      {
+        "id": "urn:ngm:class:robot-operating-system",
+        "label": "Robot Operating System"
       },
       {
         "id": "urn:ngm:class:cyber-physical-systems",
@@ -879,14 +892,6 @@
       {
         "id": "urn:ngm:class:functional-safety",
         "label": "Functional Safety"
-      },
-      {
-        "id": "urn:ngm:class:robot-safety",
-        "label": "Robot Safety"
-      },
-      {
-        "id": "urn:ngm:class:spacecraft-rendezvous",
-        "label": "Spacecraft Rendezvous"
       }
     ]
   },
@@ -992,7 +997,7 @@
       "label": "IEEE 1872 Ontology for Robotics"
     },
     {
-      "slug": "imu",
+      "slug": "inertial-measurement-unit",
       "label": "IMU"
     },
     {
@@ -1046,10 +1051,6 @@
     {
       "slug": "mppi",
       "label": "MPPI"
-    },
-    {
-      "slug": "multi-agent-systems",
-      "label": "Multi Agent Systems"
     },
     {
       "slug": "mur-artal-et-al-2015-orb-slam",
@@ -1228,10 +1229,6 @@
       "label": "Motion Planning"
     },
     {
-      "slug": "navigation",
-      "label": "Navigation"
-    },
-    {
       "slug": "object-detection",
       "label": "Object Detection"
     },
@@ -1268,7 +1265,7 @@
       "label": "Sensor Fusion"
     },
     {
-      "slug": "slam",
+      "slug": "simultaneous-localisation-and-mapping",
       "label": "SLAM"
     },
     {
@@ -1284,7 +1281,7 @@
       "label": "Teleoperation"
     },
     {
-      "slug": "transformers",
+      "slug": "transformer-architecture",
       "label": "Transformers"
     }
   ],
@@ -1326,5 +1323,162 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "nav2-docs",
+      "rel": "reference",
+      "resource": "https://docs.nav2.org/"
+    },
+    {
+      "id": "nav2-navigation-concepts",
+      "rel": "reference",
+      "resource": "https://docs.nav2.org/jazzy/getting_started/navigation_concepts/"
+    },
+    {
+      "id": "nav2-system-requirements",
+      "rel": "reference",
+      "resource": "https://api.nav2.org/nav2-jazzy/html/md_doc_requirements_requirements.html"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2007.11898"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2007.00258"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2308.04079"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/TSSC.1968.300136"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.aaai.org/Papers/AAAI/2002/AAAI02-072.pdf"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2307.15236"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "http://msl.cs.illinois.edu/~lavalle/papers/Lav98c.pdf"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/70.508439"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1105.1186"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1404.2334"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/100.580977"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://docs.nav2.org/lyrical/configuration_and_development/migration_guides/kilted/Kilted/"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2003.00368"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.science.org/doi/10.1126/scirobotics.abm6074"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://docs.nav2.org/jazzy/community/roadmaps/"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/cond-mat/9805244"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1809.08835"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2310.13724"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1911.00357"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1904.01201"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1711.07280"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2207.04429"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2307.15818"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2303.04137"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2412.03572"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://physicalaihandbook.com/blog/robot-safety-standards-map/"
+    },
+    {
+      "id": "29",
+      "rel": "standard",
+      "resource": "https://committee.iso.org/standard/83498.html"
+    },
+    {
+      "id": "30",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2023/1230/en"
+    }
+  ]
 }

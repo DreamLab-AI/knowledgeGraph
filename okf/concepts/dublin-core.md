@@ -24,7 +24,7 @@ supports:
 standardizedBy:
   - urn:ngm:class:interoperability-standard
 partOf:
-  - urn:ngm:class:web-standards
+  - urn:ngm:class:web-standard
 relatedTo:
   - urn:ngm:class:linked-data
   - urn:ngm:class:rdf-schema

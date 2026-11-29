@@ -74,17 +74,17 @@
   },
   "sources": [
     {
-      "id": "reference",
+      "id": "1",
       "rel": "reference",
       "resource": "https://ccsds.org/Pubs/131x2b2.pdf"
     },
     {
-      "id": "reference",
+      "id": "2",
       "rel": "reference",
       "resource": "https://www.etsi.org/deliver/etsi_en/302300_302399/30230702/01.04.01_20/en_30230702v010401a.pdf"
     },
     {
-      "id": "reference",
+      "id": "3",
       "rel": "reference",
       "resource": "https://www.etsi.org/deliver/etsi_tr/102300_102399/102376/01.01.01_60/tr_102376v010101p.pdf"
     }

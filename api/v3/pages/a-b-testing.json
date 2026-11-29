@@ -38,10 +38,6 @@
       {
         "id": "urn:ngm:class:data-visualisation",
         "label": "Data Visualization"
-      },
-      {
-        "id": "urn:ngm:class:data-visualisation",
-        "label": "Data Visualization"
       }
     ],
     "implements": [],
@@ -74,10 +70,6 @@
       {
         "id": "urn:ngm:class:optimisation",
         "label": "Optimization"
-      },
-      {
-        "id": "urn:ngm:class:optimisation",
-        "label": "Optimization"
       }
     ],
     "standardizedBy": [],
@@ -99,10 +91,6 @@
       {
         "id": "urn:ngm:class:recommendation-system",
         "label": "Recommendation System"
-      },
-      {
-        "id": "urn:ngm:class:monitoring-dashboard",
-        "label": "Dashboard"
       },
       {
         "id": "urn:ngm:class:monitoring-dashboard",
@@ -323,6 +311,10 @@
       {
         "id": "urn:ngm:class:statistical-modelling",
         "label": "Statistical Modelling"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -365,8 +357,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -407,6 +399,10 @@
   "wikilinks": [],
   "backlinks": [
     {
+      "slug": "benchmark-evaluation",
+      "label": "Benchmark Evaluation"
+    },
+    {
       "slug": "collaborative-filtering",
       "label": "Collaborative Filtering"
     },
@@ -417,10 +413,6 @@
     {
       "slug": "conversion-rate-optimisation",
       "label": "Conversion Rate Optimisation"
-    },
-    {
-      "slug": "evaluation-benchmarks-and-leaderboards",
-      "label": "Evaluation benchmarks and leaderboards"
     }
   ],
   "reviewBinding": {

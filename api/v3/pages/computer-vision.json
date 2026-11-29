@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Computer Vision is the field of artificial intelligence concerned with enabling machines to interpret, understand, and process visual information from the world, emulating human visual perception capabilities.",
+  "definition": "Computer vision is the branch of artificial intelligence and engineering that enables machines to extract structured information from images and video, such as object identities, locations, boundaries, motion and three-dimensional shape. Since the early 2010s it has been dominated by learned representations: first convolutional networks, then transformers and large pretrained models that are adapted to many tasks and increasingly combined with language.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-research-area",
@@ -80,10 +80,6 @@
         "label": "Medical Imaging AI"
       },
       {
-        "id": "urn:ngm:class:autonomous-navigation",
-        "label": "Autonomous Vehicle Navigation"
-      },
-      {
         "id": "urn:ngm:class:surveillance-systems",
         "label": "Surveillance Systems"
       }
@@ -118,7 +114,7 @@
         "label": "Artificial Intelligence"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
@@ -293,20 +289,12 @@
       "label": "ArtificialIntelligenceDomain"
     },
     {
-      "slug": "computer-vision",
-      "label": "computer vision"
-    },
-    {
       "slug": "convolutional-neural-network",
       "label": "Convolutional Neural Network"
     },
     {
       "slug": "deep-learning",
       "label": "Deep Learning"
-    },
-    {
-      "slug": "deep-learning",
-      "label": "deep learning"
     },
     {
       "slug": "digital-twin",
@@ -363,6 +351,10 @@
       "label": "3D Development"
     },
     {
+      "slug": "3-d-gaussian-splatting",
+      "label": "3D Gaussian Splatting"
+    },
+    {
       "slug": "3-d-generation",
       "label": "3D Generation"
     },
@@ -399,8 +391,8 @@
       "label": "AI Adoption"
     },
     {
-      "slug": "ai-agent-system",
-      "label": "AI Agent System"
+      "slug": "ai-agent",
+      "label": "AI Agent"
     },
     {
       "slug": "ai-applications",
@@ -411,20 +403,12 @@
       "label": "AI Art Generation"
     },
     {
-      "slug": "ai-ecosystem",
-      "label": "AI Ecosystem"
+      "slug": "ai-development",
+      "label": "AI Development"
     },
     {
       "slug": "ai-ecosystem",
       "label": "AI Ecosystem"
-    },
-    {
-      "slug": "ai-inference",
-      "label": "AI Inference"
-    },
-    {
-      "slug": "ai-model-development",
-      "label": "AI Model Development"
     },
     {
       "slug": "ai-model-inference-engine",
@@ -499,10 +483,6 @@
       "label": "Adversarial Attack"
     },
     {
-      "slug": "adversarial-attacks",
-      "label": "Adversarial Attacks"
-    },
-    {
       "slug": "adversarial-robustness",
       "label": "Adversarial Robustness"
     },
@@ -525,10 +505,6 @@
     {
       "slug": "ai-art-categorization",
       "label": "Ai Art Categorization"
-    },
-    {
-      "slug": "ai-machine-learning",
-      "label": "Ai Machine Learning"
     },
     {
       "slug": "alan-turing-institute",
@@ -595,10 +571,6 @@
       "label": "Artificial Intelligence"
     },
     {
-      "slug": "artificial-intelligence",
-      "label": "Artificial Intelligence"
-    },
-    {
       "slug": "asset-archive",
       "label": "Asset Archive"
     },
@@ -615,16 +587,16 @@
       "label": "Attention Head"
     },
     {
-      "slug": "attention-mechanisms",
-      "label": "Attention Mechanisms"
+      "slug": "attention-mechanism",
+      "label": "Attention Mechanism"
     },
     {
       "slug": "attention-weight",
       "label": "Attention Weight"
     },
     {
-      "slug": "augmented-reality-ar",
-      "label": "Augmented Reality (AR)"
+      "slug": "augmented-reality",
+      "label": "Augmented Reality"
     },
     {
       "slug": "authoring-tool",
@@ -651,10 +623,6 @@
       "label": "Autonomous Robot"
     },
     {
-      "slug": "autonomous-robot",
-      "label": "Autonomous Robot"
-    },
-    {
       "slug": "blip-2-captioner",
       "label": "BLIP-2 Captioner"
     },
@@ -675,6 +643,10 @@
       "label": "Camera"
     },
     {
+      "slug": "canny-edge-detection",
+      "label": "Canny Edge Detection"
+    },
+    {
       "slug": "category-hierarchies",
       "label": "Category Hierarchies"
     },
@@ -691,8 +663,8 @@
       "label": "Character Rigging"
     },
     {
-      "slug": "chatbots",
-      "label": "Chatbots"
+      "slug": "chatbot",
+      "label": "Chatbot"
     },
     {
       "slug": "classification",
@@ -751,6 +723,10 @@
       "label": "Computing Platform"
     },
     {
+      "slug": "conditioning-preprocessor",
+      "label": "Conditioning Preprocessor"
+    },
+    {
       "slug": "configuration-setting",
       "label": "Configuration Setting"
     },
@@ -771,8 +747,8 @@
       "label": "Constitutional AI"
     },
     {
-      "slug": "content-delivery-network-cdn",
-      "label": "Content Delivery Network (CDN)"
+      "slug": "content-delivery-network",
+      "label": "content delivery network"
     },
     {
       "slug": "content-production-workflow",
@@ -863,10 +839,6 @@
       "label": "DWPose"
     },
     {
-      "slug": "dwpose",
-      "label": "DWPose"
-    },
-    {
       "slug": "data-analytics",
       "label": "Data Analytics"
     },
@@ -885,10 +857,6 @@
     {
       "slug": "data-format",
       "label": "Data Format"
-    },
-    {
-      "slug": "data-poisoning",
-      "label": "Data Poisoning"
     },
     {
       "slug": "data-poisoning",
@@ -929,10 +897,6 @@
     {
       "slug": "definitions-and-frameworks-for-metaverse",
       "label": "Definitions and frameworks for Metaverse"
-    },
-    {
-      "slug": "depth-estimation",
-      "label": "Depth Estimation"
     },
     {
       "slug": "depth-estimation",
@@ -1019,16 +983,16 @@
       "label": "Digital Twin Generation"
     },
     {
-      "slug": "digital-twin-technology",
-      "label": "Digital Twin Technology"
+      "slug": "digital-twin",
+      "label": "Digital Twin"
     },
     {
       "slug": "direct-preference-optimisation",
       "label": "Direct Preference Optimisation"
     },
     {
-      "slug": "drug-discovery-ai",
-      "label": "Drug Discovery AI"
+      "slug": "drug-discovery",
+      "label": "drug discovery"
     },
     {
       "slug": "dynamic-character-animation",
@@ -1099,6 +1063,10 @@
       "label": "FID Benchmark Protocol"
     },
     {
+      "slug": "face-detection",
+      "label": "Face Detection"
+    },
+    {
       "slug": "face-recognition",
       "label": "Face Recognition"
     },
@@ -1115,16 +1083,16 @@
       "label": "Fashion"
     },
     {
+      "slug": "feature-representation",
+      "label": "Feature Representation"
+    },
+    {
       "slug": "feed-forward-network",
       "label": "Feed Forward Network"
     },
     {
       "slug": "force-torque-sensor",
       "label": "Force Torque Sensor"
-    },
-    {
-      "slug": "gaussian-splatting",
-      "label": "Gaussian Splatting"
     },
     {
       "slug": "gaze-control",
@@ -1167,10 +1135,6 @@
       "label": "Image Classification"
     },
     {
-      "slug": "image-classification",
-      "label": "Image Classification"
-    },
-    {
       "slug": "image-generation",
       "label": "Image Generation"
     },
@@ -1191,6 +1155,10 @@
       "label": "Industrial Robot"
     },
     {
+      "slug": "inference",
+      "label": "Inference"
+    },
+    {
       "slug": "inpainting",
       "label": "Inpainting"
     },
@@ -1207,16 +1175,8 @@
       "label": "KOHYA Dreambooth and similar"
     },
     {
-      "slug": "kohya-dreambooth-and-similar",
-      "label": "KOHYA Dreambooth and similar"
-    },
-    {
       "slug": "learning-algorithm",
       "label": "Learning Algorithm"
-    },
-    {
-      "slug": "lens-and-camera-calibration",
-      "label": "Lens and Camera Calibration"
     },
     {
       "slug": "lens-and-camera-calibration",
@@ -1228,11 +1188,15 @@
     },
     {
       "slug": "lo-ra-do-ra-etc",
-      "label": "LoRA DoRA etc"
+      "label": "Low-Rank Adaptation Variants"
     },
     {
       "slug": "luma-ai",
       "label": "Luma AI"
+    },
+    {
+      "slug": "machine-learning",
+      "label": "Machine Learning"
     },
     {
       "slug": "machine-vision",
@@ -1259,10 +1223,6 @@
       "label": "Mixed Reality"
     },
     {
-      "slug": "mixed-reality",
-      "label": "Mixed Reality"
-    },
-    {
       "slug": "mobile-robot-platform",
       "label": "Mobile Robot Platform"
     },
@@ -1275,8 +1235,8 @@
       "label": "Motion Capture"
     },
     {
-      "slug": "motion-capture",
-      "label": "Motion Capture"
+      "slug": "multi-label-classification",
+      "label": "Multi-Label Classification"
     },
     {
       "slug": "narrow-ai",
@@ -1301,6 +1261,10 @@
     {
       "slug": "object-detection",
       "label": "Object Detection"
+    },
+    {
+      "slug": "openvino",
+      "label": "OpenVINO"
     },
     {
       "slug": "optical-character-recognition",
@@ -1345,10 +1309,6 @@
     {
       "slug": "pose-estimation",
       "label": "Pose Estimation"
-    },
-    {
-      "slug": "proprietary-ai-video",
-      "label": "Proprietary AI Video"
     },
     {
       "slug": "proprietary-ai-video",
@@ -1415,8 +1375,8 @@
       "label": "Social Robotics"
     },
     {
-      "slug": "super-resolution",
-      "label": "Super Resolution"
+      "slug": "spatial-conditioning",
+      "label": "Spatial Conditioning"
     },
     {
       "slug": "super-resolution",
@@ -1443,16 +1403,16 @@
       "label": "Topological Map"
     },
     {
-      "slug": "topological-map",
-      "label": "Topological Map"
+      "slug": "tracking",
+      "label": "Tracking"
     },
     {
       "slug": "training-data",
       "label": "Training Data"
     },
     {
-      "slug": "transformers",
-      "label": "Transformers"
+      "slug": "transformer-architecture",
+      "label": "Transformer Architecture"
     },
     {
       "slug": "unreal-engine",
@@ -1471,8 +1431,8 @@
       "label": "Virtual Try-On"
     },
     {
-      "slug": "vision-transformers",
-      "label": "Vision Transformers"
+      "slug": "vision-transformer",
+      "label": "Vision Transformer"
     },
     {
       "slug": "wayve",
@@ -1503,5 +1463,132 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/nature14539"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1409.0575"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://papers.nips.cc/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1512.03385"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2010.11929"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1506.02640"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1703.06870"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2005.12872"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://docs.ultralytics.com/models/yolo26/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2304.02643"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://ai.meta.com/research/publications/sam-3-segment-anything-with-concepts/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://about.fb.com/news/2025/11/new-sam-models-detect-objects-create-3d-reconstructions/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://ai.meta.com/blog/segment-anything-model-3"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2103.00020"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2304.07193"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2508.10104"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2003.08934"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2308.04079"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2112.10752"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://nvlpubs.nist.gov/nistpubs/ir/2019/NIST.IR.8280.pdf"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.apple.com/newsroom/2025/10/apple-vision-pro-upgraded-with-the-m5-chip-and-dual-knit-band/"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "23",
+      "rel": "standard",
+      "resource": "https://ai-act-service-desk.ec.europa.eu/sites/default/files/2025-08/guidelines_on_prohibited_artificial_intelligence_practices_established_by_regulation_eu_20241689_ai_act_english_ied3r5nwo50xggpcfmwckm3nuc_112367-1.PDF"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://distill.pub/2017/feature-visualization/"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2210.13382"
+    }
+  ]
 }

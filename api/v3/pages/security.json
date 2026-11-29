@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "The protection of AI systems and their components against unauthorized access, manipulation, disruption, or exploitation, encompassing confidentiality, integrity, and availability of data, models, and infrastructure throughout the AI lifecycle.",
+  "definition": "Security is the discipline of protecting systems, data and the people who depend on them from unauthorised access, manipulation, disruption and disclosure. It rests on keeping information confidential, intact and available, and it spans cryptography, hardware, software, organisational process and law. In this vault the term is read mainly through artificial intelligence: how models, their training data and the infrastructure around them are attacked, defended and regulated.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:governance",
@@ -352,6 +352,12 @@
         "label": "Digital Twin"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:fault-tolerance",
@@ -380,8 +386,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -475,20 +481,20 @@
   ],
   "backlinks": [
     {
-      "slug": "ai-inference",
-      "label": "AI Inference"
-    },
-    {
       "slug": "api-gateway",
       "label": "API Gateway"
     },
     {
-      "slug": "access-control-system",
-      "label": "Access Control System"
+      "slug": "access-control",
+      "label": "Access Control"
     },
     {
       "slug": "attack-vector",
       "label": "Attack Vector"
+    },
+    {
+      "slug": "availability",
+      "label": "Availability"
     },
     {
       "slug": "bio-terror",
@@ -523,8 +529,8 @@
       "label": "External AI Harness"
     },
     {
-      "slug": "identity-management-system",
-      "label": "Identity Management System"
+      "slug": "identity-management",
+      "label": "Identity Management"
     },
     {
       "slug": "identity-provider",
@@ -533,6 +539,10 @@
     {
       "slug": "identity-verification",
       "label": "Identity Verification"
+    },
+    {
+      "slug": "inference",
+      "label": "Inference"
     },
     {
       "slug": "internal-ai-harness",
@@ -579,5 +589,107 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.nist.gov/news-events/news/2015/06/nist-revises-key-computer-security-publication-random-number-generation"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://csrc.nist.gov/Projects/post-quantum-cryptography/post-quantum-cryptography-standardization"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://media.defense.gov/2025/May/22/2003720601/-1/-1/0/CSIAIDATA_SECURITY.PDF"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://csrc.nist.gov/pubs/ai/100/2/e2025/final"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://owasp.github.io/www-project-top-10-for-large-language-model-applications/2_0_vulns/LLM01_PromptInjection.html"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.ncsc.gov.uk/blog-post/prompt-injection-is-not-sql-injection"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://nvd.nist.gov/vuln/detail/cve-2025-32711"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2403.02817"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.wired.com/story/here-come-the-ai-worms/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://security.apple.com/blog/private-cloud-compute"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://security.apple.com/blog/pcc-security-research/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://security.apple.com/blog/expanding-pcc"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.crowdstrike.com/wp-content/uploads/2024/08/Channel-File-291-Incident-Root-Cause-Analysis-08.06.2024.pdf"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.crowdstrike.com/wp-content/uploads/2024/08/Executive-Summary_Root-Cause-Analysis_Channel-File-291.pdf"
+    },
+    {
+      "id": "16",
+      "rel": "standard",
+      "resource": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-15"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/navigating-ai-act"
+    },
+    {
+      "id": "18",
+      "rel": "standard",
+      "resource": "https://publications.europa.eu/resource/cellar/b459c07f-86fb-11f1-bf5e-01aa75ed71a1.0006.01/DOC_1"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "20",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/42001"
+    }
+  ]
 }

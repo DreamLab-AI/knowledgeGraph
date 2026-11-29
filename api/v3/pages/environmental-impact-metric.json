@@ -46,10 +46,6 @@
       {
         "id": "urn:ngm:class:resource-efficiency-score",
         "label": "Resource Efficiency Score"
-      },
-      {
-        "id": "urn:ngm:class:sustainability-reporting",
-        "label": "Sustainability Report"
       }
     ],
     "requires": [
@@ -64,10 +60,6 @@
       {
         "id": "urn:ngm:class:carbon-calculator",
         "label": "Carbon Calculator"
-      },
-      {
-        "id": "urn:ngm:class:data-collection",
-        "label": "Data Collection System"
       },
       {
         "id": "urn:ngm:class:lifecycle-assessment-tool",
@@ -128,10 +120,6 @@
       {
         "id": "urn:ngm:class:sustainability-framework",
         "label": "Sustainability Framework"
-      },
-      {
-        "id": "urn:ngm:class:esg-reporting",
-        "label": "ESG Reporting System"
       },
       {
         "id": "urn:ngm:class:green-computing-initiative",
@@ -253,8 +241,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",

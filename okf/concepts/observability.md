@@ -13,7 +13,6 @@ hasPart:
   - urn:ngm:class:audit-logging
   - urn:ngm:class:distributed-tracing
   - urn:ngm:class:alerting
-  - urn:ngm:class:logging
   - urn:ngm:class:metrics
 requires:
   - urn:ngm:class:telemetry
@@ -25,7 +24,7 @@ enables:
   - urn:ngm:class:capacity-planning
   - urn:ngm:class:chaos-engineering
 dependsOn:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:microservices
 implements:
   - urn:ngm:class:open-telemetry

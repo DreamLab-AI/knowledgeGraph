@@ -89,8 +89,8 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:financial-conduct-authority",
-        "label": "Financial Conduct Authority"
+        "id": "urn:ngm:class:fca",
+        "label": "FCA"
       },
       {
         "id": "urn:ngm:class:self-regulation",
@@ -137,8 +137,8 @@
         "label": "Enforcement"
       },
       {
-        "id": "urn:ngm:class:regulatory-frameworks",
-        "label": "Regulatory Frameworks"
+        "id": "urn:ngm:class:regulatory-framework",
+        "label": "Regulatory Framework"
       },
       {
         "id": "urn:ngm:class:rule-making",
@@ -321,6 +321,10 @@
       {
         "id": "urn:ngm:class:risk-assessment",
         "label": "Risk Assessment"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -359,8 +363,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -413,6 +417,14 @@
     {
       "slug": "ai-liability",
       "label": "AI Liability"
+    },
+    {
+      "slug": "enforcement",
+      "label": "Enforcement"
+    },
+    {
+      "slug": "supervisory-technology",
+      "label": "Supervisory Technology"
     }
   ],
   "reviewBinding": {

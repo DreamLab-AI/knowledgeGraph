@@ -4,7 +4,7 @@ type: Class
 title: Pose Estimation
 resource: urn:ngm:class:pose-estimation
 domain: artificial-intelligence
-description: Pose estimation is the computational task of inferring the spatial configuration—position, orientation, and joint angles—of a body or rigid object from image or video data, spanning 2D keypoint localisation on the image plane (pixel-coordinate skeleton graphs), 3D joint position regression in cam...
+description: Pose estimation is the computer vision task of inferring the position and orientation of a human or animal body, or of a rigid object, from images, video or depth data. It outputs 2D or 3D keypoints grouped into a skeleton, a parametric body mesh, or a 6-degree-of-freedom object pose (3D rotation plus 3D translation relative to the camera).
 maturity: established
 quality: 0.52
 is-a:
@@ -12,7 +12,6 @@ is-a:
   - urn:ngm:class:perception
   - urn:ngm:class:human-computer-interaction
   - urn:ngm:class:computer-vision
-  - urn:ngm:class:spatial-computing-paradigm
   - urn:ngm:class:deep-learning
 hasPart:
   - urn:ngm:class:6-do-f-estimation
@@ -22,8 +21,6 @@ hasPart:
   - urn:ngm:class:mesh-recovery
   - urn:ngm:class:temporal-smoothing
   - urn:ngm:class:skeleton-graph
-  - urn:ngm:class:smpl-body-model
-  - urn:ngm:class:6dof-estimation
 requires:
   - urn:ngm:class:benchmark-dataset
   - urn:ngm:class:body-prior
@@ -32,6 +29,8 @@ requires:
   - urn:ngm:class:image-features
   - urn:ngm:class:training-data
   - urn:ngm:class:convolutional-neural-network
+  - urn:ngm:class:training-dataset
+  - urn:ngm:class:camera-model
 enables:
   - urn:ngm:class:action-recognition
   - urn:ngm:class:avatar-animation
@@ -59,13 +58,7 @@ implements:
   - urn:ngm:class:rtmpose
   - urn:ngm:class:smpl-body-model
   - urn:ngm:class:vi-tpose
-  - urn:ngm:class:mediapipe-pose
-  - urn:ngm:class:vitpose
-  - urn:ngm:class:smpl-body-model
   - urn:ngm:class:smpl-x
-  - urn:ngm:class:4d-humans
-  - urn:ngm:class:foundationpose
-  - urn:ngm:class:centerpose
 contrastsWith:
   - urn:ngm:class:optical-motion-capture
   - urn:ngm:class:inertial-measurement-unit-mocap
@@ -78,7 +71,6 @@ uses:
   - urn:ngm:class:perspective-n-point
   - urn:ngm:class:smpl-body-model
   - urn:ngm:class:vi-t-backbone
-  - urn:ngm:class:vit-backbone
 supports:
   - urn:ngm:class:animation
   - urn:ngm:class:autonomous-vehicle
@@ -86,7 +78,6 @@ supports:
   - urn:ngm:class:extended-reality
   - urn:ngm:class:sports-science
   - urn:ngm:class:robotics
-  - urn:ngm:class:animation
   - urn:ngm:class:autonomous-vehicle
 standardizedBy:
   - urn:ngm:class:3-dpw-benchmark
@@ -95,8 +86,6 @@ standardizedBy:
   - urn:ngm:class:human3-6-m
   - urn:ngm:class:mpii-human-pose-dataset
   - urn:ngm:class:ycb-video-dataset
-  - urn:ngm:class:3dpw-benchmark
-  - urn:ngm:class:human3-6m
 relatedTo:
   - urn:ngm:class:action-recognition
   - urn:ngm:class:body-segmentation
@@ -105,9 +94,9 @@ relatedTo:
   - urn:ngm:class:3-d-reconstruction
   - urn:ngm:class:depth-estimation
   - urn:ngm:class:hand-pose-estimation
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Pose Estimation
 
-Pose estimation is the computational task of inferring the spatial configuration—position, orientation, and joint angles—of a body or rigid object from image or video data, spanning 2D keypoint localisation on the image plane (pixel-coordinate skeleton graphs), 3D joint position regression in cam...
+Pose estimation is the computer vision task of inferring the position and orientation of a human or animal body, or of a rigid object, from images, video or depth data. It outputs 2D or 3D keypoints grouped into a skeleton, a parametric body mesh, or a 6-degree-of-freedom object pose (3D rotation plus 3D translation relative to the camera).

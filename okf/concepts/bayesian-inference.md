@@ -4,7 +4,7 @@ type: Class
 title: Bayesian Inference
 resource: urn:ngm:class:bayesian-inference
 domain: artificial-intelligence
-description: Bayesian Inference is a principled statistical framework that updates the probability of a hypothesis as new evidence is observed, using Bayes' theorem to combine a prior distribution over parameters with a likelihood function derived from data to yield a posterior distribution. Unlike frequentist methods, it treats probability as a degree of belief and propagates uncertainty through every step of
+description: Bayesian inference is a method of statistical inference in which probability expresses a degree of belief and is revised by Bayes' theorem as data arrive. A prior distribution over unknown quantities is combined with a likelihood function to give a posterior distribution, from which estimates, predictions and decisions follow with uncertainty carried through. It underlies probabilistic programming
 maturity: mature
 quality: 0.74
 is-a:
@@ -79,14 +79,13 @@ relatedTo:
   - urn:ngm:class:gaussian-process
   - urn:ngm:class:deep-learning
   - urn:ngm:class:information-theory
-  - urn:ngm:class:graphical-model
   - urn:ngm:class:causal-inference
   - urn:ngm:class:decision-theory
   - urn:ngm:class:normalising-flow
   - urn:ngm:class:diffusion-model
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Bayesian Inference
 
-Bayesian Inference is a principled statistical framework that updates the probability of a hypothesis as new evidence is observed, using Bayes' theorem to combine a prior distribution over parameters with a likelihood function derived from data to yield a posterior distribution. Unlike frequentist methods, it treats probability as a degree of belief and propagates uncertainty through every step of reasoning, enabling calibrated predictions and natural model comparison via marginal likelihoods. In machine learning, it underpins probabilistic graphical models, Gaussian processes, Bayesian neural networks, variational inference, and Markov Chain Monte Carlo methods. Its capacity to incorporate domain knowledge through priors and to quantify epistemic uncertainty makes it foundational for safety-critical AI, active learning, and sequential decision-making.
+Bayesian inference is a method of statistical inference in which probability expresses a degree of belief and is revised by Bayes' theorem as data arrive. A prior distribution over unknown quantities is combined with a likelihood function to give a posterior distribution, from which estimates, predictions and decisions follow with uncertainty carried through. It underlies probabilistic programming, Bayesian machine learning, sequential filtering and adaptive trial design.

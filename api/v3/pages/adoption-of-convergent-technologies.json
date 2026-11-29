@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Adoption of Convergent Technologies is the socio-technical process by which enterprises, governments, consumers and communities progressively integrate interoperating stacks of mutually reinforcing deep-technology families \u2014 artificial intelligence (including foundation models, generative AI and ...",
+  "definition": "Adoption of convergent technologies is the socio-technical process by which organisations, sectors and governments take up interdependent stacks of technologies, typically artificial intelligence combined with sensing, connectivity, distributed ledgers, extended reality and biotechnology, so that the combined system delivers capabilities no single component could. It is shaped by integration effort, skills, standards and regulation as much as by engineering.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-governance-and-ethics",
@@ -84,10 +84,6 @@
         "label": "Convergence Readiness Assessment"
       },
       {
-        "id": "urn:ngm:class:technology-stack",
-        "label": "Technology Stack Integration"
-      },
-      {
         "id": "urn:ngm:class:skills-transition-programme",
         "label": "Skills Transition Programme"
       }
@@ -102,8 +98,8 @@
         "label": "Change Management"
       },
       {
-        "id": "urn:ngm:class:data-governance-framework",
-        "label": "Data Governance Framework"
+        "id": "urn:ngm:class:data-governance",
+        "label": "Data Governance"
       },
       {
         "id": "urn:ngm:class:executive-sponsorship",
@@ -120,10 +116,6 @@
       {
         "id": "urn:ngm:class:digital-infrastructure",
         "label": "Digital Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:interoperability-standards",
-        "label": "Interoperability Standards"
       },
       {
         "id": "urn:ngm:class:investment-capital",
@@ -162,18 +154,6 @@
       {
         "id": "urn:ngm:class:digital-physical-integration",
         "label": "Digital-Physical Integration"
-      },
-      {
-        "id": "urn:ngm:class:autonomous-system",
-        "label": "Autonomous Systems Deployment"
-      },
-      {
-        "id": "urn:ngm:class:decentralised-application",
-        "label": "Decentralised Application Ecosystems"
-      },
-      {
-        "id": "urn:ngm:class:immersive-collaboration",
-        "label": "Immersive Enterprise Collaboration"
       }
     ],
     "dependsOn": [
@@ -238,10 +218,6 @@
       {
         "id": "urn:ngm:class:utaut",
         "label": "UTAUT"
-      },
-      {
-        "id": "urn:ngm:class:nbic-convergence",
-        "label": "NBIC Convergence Framework"
       }
     ],
     "contrastsWith": [
@@ -346,10 +322,6 @@
       {
         "id": "urn:ngm:class:public-sector-modernisation",
         "label": "Public Sector Modernisation"
-      },
-      {
-        "id": "urn:ngm:class:climate-tech",
-        "label": "Climate Tech Deployment"
       }
     ],
     "standardizedBy": [
@@ -366,7 +338,7 @@
         "label": "HL7 FHIR"
       },
       {
-        "id": "urn:ngm:class:iso-iec-42001-ai-management-system",
+        "id": "urn:ngm:class:iso-iec-42001",
         "label": "ISO/IEC 42001 AI Management"
       },
       {
@@ -384,14 +356,6 @@
       {
         "id": "urn:ngm:class:open-xr",
         "label": "OpenXR"
-      },
-      {
-        "id": "urn:ngm:class:iso-iec-42001-ai-management-system",
-        "label": "ISO/IEC 42001 AI Management"
-      },
-      {
-        "id": "urn:ngm:class:matter-protocol",
-        "label": "Matter Standard"
       },
       {
         "id": "urn:ngm:class:ieee-p2510",
@@ -417,8 +381,8 @@
         "label": "AI Adoption"
       },
       {
-        "id": "urn:ngm:class:ai-risks",
-        "label": "AI Risks"
+        "id": "urn:ngm:class:ai-risk",
+        "label": "AI Risk"
       },
       {
         "id": "urn:ngm:class:algorithmic-bias-and-variance",
@@ -472,9 +436,19 @@
       "slug": "organizational-change"
     },
     {
+      "id": "urn:ngm:class:public-policy",
+      "label": "Public Policy",
+      "slug": "public-policy"
+    },
+    {
       "id": "urn:ngm:class:distributed-collaboration",
       "label": "Distributed Collaboration",
       "slug": "distributed-collaboration"
+    },
+    {
+      "id": "urn:ngm:class:governance-framework",
+      "label": "Governance Framework",
+      "slug": "governance-framework"
     },
     {
       "id": "urn:ngm:class:software-engineering",
@@ -487,9 +461,19 @@
       "slug": "computer-science"
     },
     {
+      "id": "urn:ngm:class:infra-legal-and-regulatory",
+      "label": "Legal and Regulatory",
+      "slug": "infra-legal-and-regulatory"
+    },
+    {
       "id": "urn:ngm:class:infra-software-engineering",
       "label": "Software Engineering (Infrastructure)",
       "slug": "infra-software-engineering"
+    },
+    {
+      "id": "urn:ngm:class:organisational-framework",
+      "label": "Organisational Framework",
+      "slug": "organisational-framework"
     },
     {
       "id": "urn:ngm:class:cat-ai-infrastructure",
@@ -513,10 +497,6 @@
         "label": "AI Ethics"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
-      },
-      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
       },
@@ -535,6 +515,10 @@
       {
         "id": "urn:ngm:class:algorithmic-accountability",
         "label": "Algorithmic Accountability"
+      },
+      {
+        "id": "urn:ngm:class:algorithmic-bias",
+        "label": "Algorithmic Bias"
       }
     ],
     "requires": [
@@ -543,16 +527,12 @@
         "label": "Infrastructure"
       },
       {
+        "id": "urn:ngm:class:model-training",
+        "label": "Model Training"
+      },
+      {
         "id": "urn:ngm:class:stakeholder",
         "label": "Stakeholder Buy-In"
-      },
-      {
-        "id": "urn:ngm:class:technology-infrastructure",
-        "label": "Technology Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:training",
-        "label": "Training"
       },
       {
         "id": "urn:ngm:class:technology-adoption",
@@ -569,6 +549,10 @@
       {
         "id": "urn:ngm:class:data-analytics",
         "label": "Data Analytics"
+      },
+      {
+        "id": "urn:ngm:class:computational-infrastructure",
+        "label": "Computational Infrastructure"
       }
     ],
     "enables": [
@@ -629,6 +613,32 @@
       {
         "id": "urn:ngm:class:latency-management-protocol",
         "label": "Latency Management"
+      }
+    ],
+    "implements": [
+      {
+        "id": "urn:ngm:class:policy",
+        "label": "Policy"
+      },
+      {
+        "id": "urn:ngm:class:regulation",
+        "label": "Regulation"
+      },
+      {
+        "id": "urn:ngm:class:accountability",
+        "label": "Accountability"
+      },
+      {
+        "id": "urn:ngm:class:decision-rights",
+        "label": "Decision Rights"
+      },
+      {
+        "id": "urn:ngm:class:policy-enforcement",
+        "label": "Policy Enforcement"
+      },
+      {
+        "id": "urn:ngm:class:transparency",
+        "label": "Transparency"
       }
     ],
     "contrastsWith": [
@@ -697,7 +707,11 @@
         "label": "Decentralised Identifier"
       },
       {
-        "id": "urn:ngm:class:conflict-free-replicated-data-type",
+        "id": "urn:ngm:class:decision-making",
+        "label": "Decision Making"
+      },
+      {
+        "id": "urn:ngm:class:crdt",
         "label": "Conflict-Free Replicated Data Type"
       },
       {
@@ -715,13 +729,17 @@
       {
         "id": "urn:ngm:class:version-control",
         "label": "Version Control"
-      },
-      {
-        "id": "urn:ngm:class:containerisation",
-        "label": "Containerisation"
       }
     ],
     "supports": [
+      {
+        "id": "urn:ngm:class:accountability",
+        "label": "Accountability"
+      },
+      {
+        "id": "urn:ngm:class:transparency",
+        "label": "Transparency"
+      },
       {
         "id": "urn:ngm:class:knowledge-management",
         "label": "Knowledge Management"
@@ -745,6 +763,22 @@
     ],
     "standardizedBy": [
       {
+        "id": "urn:ngm:class:cobit",
+        "label": "COBIT"
+      },
+      {
+        "id": "urn:ngm:class:iso-iec-38500",
+        "label": "ISO-IEC 38500"
+      },
+      {
+        "id": "urn:ngm:class:itil",
+        "label": "ITIL"
+      },
+      {
+        "id": "urn:ngm:class:togaf",
+        "label": "TOGAF"
+      },
+      {
         "id": "urn:ngm:class:ieee-std-730",
         "label": "IEEE Std 730"
       },
@@ -759,18 +793,16 @@
       {
         "id": "urn:ngm:class:acm",
         "label": "ACM"
+      }
+    ],
+    "partOf": [
+      {
+        "id": "urn:ngm:class:governance",
+        "label": "Governance"
       },
       {
-        "id": "urn:ngm:class:ieee",
-        "label": "IEEE"
-      },
-      {
-        "id": "urn:ngm:class:iso-iec",
-        "label": "ISO/IEC"
-      },
-      {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:governance-framework",
+        "label": "Governance Framework"
       }
     ],
     "relatedTo": [
@@ -783,8 +815,8 @@
         "label": "AI Governance Framework"
       },
       {
-        "id": "urn:ngm:class:ai-transparency-framework",
-        "label": "Ai Transparency Framework"
+        "id": "urn:ngm:class:transparency",
+        "label": "Transparency"
       },
       {
         "id": "urn:ngm:class:enterprise-architecture",
@@ -842,8 +874,8 @@
       "label": "Convergence Readiness Assessment"
     },
     {
-      "slug": "data-governance-framework",
-      "label": "Data Governance Framework"
+      "slug": "data-governance",
+      "label": "Data Governance"
     },
     {
       "slug": "decentralised-application-ecosystems",
@@ -1222,11 +1254,132 @@
     {
       "slug": "suggested-reading-order",
       "label": "Suggested Reading Order"
+    },
+    {
+      "slug": "technology-policy",
+      "label": "Technology Policy"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.wtec.org/ConvergingTechnologies/Report/NBIC_report.pdf"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://csa-iot.org/all-solutions/matter/"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://registry.khronos.org/OpenXR/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41586-024-07487-w"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://doi.org/10.2307/249008"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://doi.org/10.2307/30036540"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/S0048-7333(02)00062-8"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://doi.org/10.2307/2095101"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1257/mac.20180386"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.nber.org/papers/w32487"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/j.respol.2013.05.008"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai-2025"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://hai.stanford.edu/ai-index/2025-ai-index-report/economy"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.weforum.org/publications/the-future-of-jobs-report-2025"
+    },
+    {
+      "id": "15",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/eu-ai-act-implementation-timeline"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.consilium.europa.eu/en/press/press-releases/2026/06/29/artificial-intelligence-council-gives-final-green-light-to-simplify-and-streamline-rules/"
+    },
+    {
+      "id": "19",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    },
+    {
+      "id": "20",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:32022R2554"
+    },
+    {
+      "id": "21",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2023/1114/oj/eng"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/publications/ai-opportunities-action-plan"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/publications/ai-opportunities-action-plan-one-year-on"
+    }
+  ]
 }

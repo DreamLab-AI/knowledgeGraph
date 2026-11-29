@@ -14,13 +14,11 @@ hasPart:
   - urn:ngm:class:chain-of-custody
   - urn:ngm:class:metadata-validation
   - urn:ngm:class:ledger-record-verification
-  - urn:ngm:class:chain-of-custody
-  - urn:ngm:class:content-authenticity
 requires:
   - urn:ngm:class:timestamp-authority
   - urn:ngm:class:blockchain
-  - urn:ngm:class:digital-signatures
-  - urn:ngm:class:metadata-standards
+  - urn:ngm:class:digital-signature
+  - urn:ngm:class:metadata-standard
 enables:
   - urn:ngm:class:trust-establishment
   - urn:ngm:class:asset-authentication

@@ -4,7 +4,7 @@ type: Class
 title: Feedback Loop
 resource: urn:ngm:class:feedback-loop
 domain: infrastructure
-description: Feedback Loop is a cybernetic and control-theoretic structure in which the output of a system is routed back as input to influence its subsequent behaviour, producing closed-loop regulation, amplification, learning, or instability depending on the loop's sign, gain, delay, and phase characteristi...
+description: A feedback loop is a causal circuit in which the output of a system is routed back as an input to the same system, so that its past effects shape its subsequent behaviour. Depending on the loop's sign, gain and delay, it stabilises the system around a reference (negative feedback), amplifies deviations (positive feedback), or produces oscillation and instability.
 maturity: established
 quality: 0.52
 is-a:
@@ -43,8 +43,8 @@ dependsOn:
   - urn:ngm:class:control-theory
   - urn:ngm:class:signal-processing
   - urn:ngm:class:information-theory
-  - urn:ngm:class:dynamical-systems-theory
-  - urn:ngm:class:stochastic-processes
+  - urn:ngm:class:dynamical-systems
+  - urn:ngm:class:stochastic-process
 implements:
   - urn:ngm:class:model-predictive-control
   - urn:ngm:class:negative-feedback
@@ -67,7 +67,7 @@ uses:
   - urn:ngm:class:transfer-function
   - urn:ngm:class:kalman-filter
   - urn:ngm:class:nyquist-criterion
-  - urn:ngm:class:lyapunov-stability
+  - urn:ngm:class:lyapunov-stability-theory
 supports:
   - urn:ngm:class:engagement-optimisation
   - urn:ngm:class:homeostasis
@@ -77,7 +77,6 @@ supports:
   - urn:ngm:class:reinforcement-learning
   - urn:ngm:class:climate-regulation
   - urn:ngm:class:population-dynamics
-  - urn:ngm:class:ai-alignment
 standardizedBy:
   - urn:ngm:class:iec-61131-3
   - urn:ngm:class:ieee-control-systems-society
@@ -95,9 +94,9 @@ relatedTo:
   - urn:ngm:class:autopoiesis
   - urn:ngm:class:goodhart-s-law
   - urn:ngm:class:tipping-point
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Feedback Loop
 
-Feedback Loop is a cybernetic and control-theoretic structure in which the output of a system is routed back as input to influence its subsequent behaviour, producing closed-loop regulation, amplification, learning, or instability depending on the loop's sign, gain, delay, and phase characteristi...
+A feedback loop is a causal circuit in which the output of a system is routed back as an input to the same system, so that its past effects shape its subsequent behaviour. Depending on the loop's sign, gain and delay, it stabilises the system around a reference (negative feedback), amplifies deviations (positive feedback), or produces oscillation and instability.

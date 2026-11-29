@@ -8,7 +8,7 @@ description: An NVIDIA GPU is a graphics processing unit designed and manufactur
 maturity: mature
 quality: 0.62
 is-a:
-  - urn:ngm:class:graphics-processing-unit
+  - urn:ngm:class:gpu
   - urn:ngm:class:hardware-component
 requires:
   - urn:ngm:class:energy-consumption
@@ -25,7 +25,7 @@ uses:
   - urn:ngm:class:cuda
   - urn:ngm:class:parallel-computing
 supports:
-  - urn:ngm:class:training
+  - urn:ngm:class:model-training
   - urn:ngm:class:inference
   - urn:ngm:class:model-serving
   - urn:ngm:class:computer-vision
@@ -33,7 +33,6 @@ partOf:
   - urn:ngm:class:data-centre
   - urn:ngm:class:high-performance-computing
 relatedTo:
-  - urn:ngm:class:gpu
   - urn:ngm:class:gpu-computing
   - urn:ngm:class:tensor
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}

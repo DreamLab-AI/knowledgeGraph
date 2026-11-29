@@ -50,10 +50,6 @@
         "label": "Clinical Trial"
       },
       {
-        "id": "urn:ngm:class:clinical-trials",
-        "label": "Clinical Trial"
-      },
-      {
         "id": "urn:ngm:class:good-manufacturing-practice",
         "label": "Good Manufacturing Practice"
       },
@@ -63,10 +59,6 @@
       }
     ],
     "enables": [
-      {
-        "id": "urn:ngm:class:regulatory-approval",
-        "label": "Drug Approval"
-      },
       {
         "id": "urn:ngm:class:regulatory-approval",
         "label": "Drug Approval"
@@ -116,10 +108,6 @@
         "label": "Post-Market Surveillance"
       },
       {
-        "id": "urn:ngm:class:market-surveillance",
-        "label": "Post-Market Surveillance"
-      },
-      {
         "id": "urn:ngm:class:pharmacovigilance",
         "label": "Pharmacovigilance"
       }
@@ -132,10 +120,6 @@
       {
         "id": "urn:ngm:class:digital-health",
         "label": "Digital Health"
-      },
-      {
-        "id": "urn:ngm:class:precision-medicine",
-        "label": "Personalised Medicine"
       },
       {
         "id": "urn:ngm:class:precision-medicine",
@@ -222,8 +206,8 @@
         "label": "GDPR Compliance"
       },
       {
-        "id": "urn:ngm:class:intellectual-property-rights-framework",
-        "label": "Intellectual Property Rights Framework"
+        "id": "urn:ngm:class:intellectual-property-rights",
+        "label": "Intellectual Property Rights"
       },
       {
         "id": "urn:ngm:class:legal-framework",
@@ -286,16 +270,16 @@
         "label": "Distributed Collaboration"
       },
       {
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
+      },
+      {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
       },
       {
         "id": "urn:ngm:class:spatial-computing",
         "label": "Spatial Computing"
-      },
-      {
-        "id": "urn:ngm:class:autonomous-system",
-        "label": "Autonomous System"
       }
     ],
     "contrastsWith": [
@@ -330,6 +314,12 @@
         "label": "Telecollaboration"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:fault-tolerance",
@@ -350,8 +340,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -376,16 +366,16 @@
         "label": "Edge Computing"
       },
       {
-        "id": "urn:ngm:class:microservices",
-        "label": "Microservices"
+        "id": "urn:ngm:class:infra-computing-and-cloud",
+        "label": "Computing and Cloud"
       },
       {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
+        "id": "urn:ngm:class:infrastructure-as-code",
+        "label": "Infrastructure as Code"
       },
       {
-        "id": "urn:ngm:class:ai-technique",
-        "label": "AI Technique"
+        "id": "urn:ngm:class:kubernetes",
+        "label": "Kubernetes"
       }
     ]
   },
@@ -419,6 +409,10 @@
     {
       "slug": "cold-chain-monitoring",
       "label": "Cold Chain Monitoring"
+    },
+    {
+      "slug": "healthcare-triage",
+      "label": "Healthcare Triage"
     },
     {
       "slug": "private-blockchain",

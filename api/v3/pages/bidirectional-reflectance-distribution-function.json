@@ -43,10 +43,6 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:earth-observation-processing",
-        "label": "Earth Observation Processing"
-      },
-      {
         "id": "urn:ngm:class:ray-tracing",
         "label": "Ray Tracing"
       }
@@ -121,8 +117,8 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:graphics-processing-unit",
-        "label": "Graphics Processing Unit"
+        "id": "urn:ngm:class:gpu",
+        "label": "GPU"
       },
       {
         "id": "urn:ngm:class:scene-graph",

@@ -4,18 +4,18 @@
   "slug": "neur-ips",
   "public": true,
   "classIri": "urn:ngm:class:neur-ips",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "NeurIPS (Neural Information Processing Systems) is the premier annual international conference on machine learning, computational neuroscience, and artificial intelligence, held each December and governed by the NeurIPS Foundation. Founded in 1987 at the intersection of neuroscience and statistical learning theory, it has evolved into the most selective and impactful peer-reviewed publication venue in AI, shaping research agendas across deep learning, reinforcement learning, probabilistic modelling, generative AI, and AI ethics. Accepted papers undergo rigorous double-blind peer review and are freely available via the NeurIPS Proceedings archive, with acceptance rates typically below 26 percent in recent years. The conference serves as a primary mechanism for the global dissemination, validation, and agenda-setting of foundational machine learning research.",
+  "definition": "NeurIPS, the Conference on Neural Information Processing Systems, is an annual peer-reviewed meeting on machine learning, artificial intelligence, statistics and computational neuroscience. Founded in 1987 and run by a non-profit foundation, it combines a refereed main track with tutorials, workshops, competitions and an industry exposition. Its proceedings are openly available, and it is widely regarded as one of the most selective and influential venues in the field.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-research-area",
@@ -42,10 +42,6 @@
       {
         "id": "urn:ngm:class:poster-session",
         "label": "Poster Session"
-      },
-      {
-        "id": "urn:ngm:class:competition-in-ai",
-        "label": "Competition"
       }
     ],
     "requires": [],
@@ -166,8 +162,8 @@
         "label": "Benchmark Standard"
       },
       {
-        "id": "urn:ngm:class:evaluation-benchmarks-and-leaderboards",
-        "label": "Evaluation benchmarks and leaderboards"
+        "id": "urn:ngm:class:benchmark-evaluation",
+        "label": "Benchmark Evaluation"
       },
       {
         "id": "urn:ngm:class:computational-neuroscience",
@@ -305,16 +301,16 @@
       "label": "Academic Conference"
     },
     {
-      "slug": "attention",
-      "label": "Attention"
+      "slug": "attention-mechanism",
+      "label": "Attention Mechanism"
     },
     {
       "slug": "bias-in-large-language-models",
       "label": "Bias in Large Language Models"
     },
     {
-      "slug": "diffusion-models",
-      "label": "Diffusion Models"
+      "slug": "diffusion-model",
+      "label": "Diffusion Model"
     },
     {
       "slug": "fid-benchmark-protocol",
@@ -325,8 +321,8 @@
       "label": "Feed Forward Network"
     },
     {
-      "slug": "generative-adversarial-networks",
-      "label": "Generative Adversarial Networks"
+      "slug": "generative-adversarial-network",
+      "label": "Generative Adversarial Network"
     },
     {
       "slug": "history-and-path-to-agi",
@@ -357,5 +353,102 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Conference_on_Neural_Information_Processing_Systems"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://nips.cc/Conferences/2026/CallForPapers"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://blog.neurips.cc/2026/06/02/ai-generated-papers-in-the-neurips-2026-position-paper-track/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://papers.nips.cc/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://papers.nips.cc/paper/2013/hash/9aa42b31882ec039965f3c4923ce901b-Abstract.html"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1406.2661"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://papers.nips.cc/paper/2015/hash/14bfa6bb14875e45bba028a21ed38046-Abstract.html"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://blog.neurips.cc/2025/11/26/announcing-the-neurips-2025-best-paper-awards/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://papers.nips.cc/paper/2017/hash/3f5ee243547dee91fbd053c1c4a845aa-Abstract.html"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://papers.nips.cc/paper/2017/hash/d5e2c0adad503c91f91df240d0cd4e49-Abstract.html"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.scinito.ai/blog/nips-to-neurips-what-38-years-of-papers-say"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://media.neurips.cc/Conferences/NeurIPS2025/press/NeurIPS2025-Fact_Sheet.pdf"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://media.neurips.cc/Conferences/NeurIPS2024/NeurIPS2024-Fact_Sheet.pdf"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://neurips.cc/Conferences/2025"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://neurips.cc/Conferences/2026/Dates"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://blog.neurips.cc/2026/09/05/neurips-newsletter-august-2026/"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://blog.neurips.cc/2025/11/26/announcing-the-neurips-2025-best-paper-awards/#awards"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://neurips.cc/Conferences/2025/LLM"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://fortune.com/2026/01/21/neurips-ai-conferences-research-papers-hallucinations/"
+    }
+  ]
 }

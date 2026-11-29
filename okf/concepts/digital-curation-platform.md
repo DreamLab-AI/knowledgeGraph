@@ -20,7 +20,7 @@ requires:
   - urn:ngm:class:preservation-policy
   - urn:ngm:class:authentication-service
   - urn:ngm:class:digital-asset-management
-  - urn:ngm:class:metadata-standards
+  - urn:ngm:class:metadata-standard
   - urn:ngm:class:storage-infrastructure
 enables:
   - urn:ngm:class:content-discovery

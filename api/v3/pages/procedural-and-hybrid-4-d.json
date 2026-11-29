@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Procedural and Hybrid 4D is a compound domain in graphics and creative tooling that unifies two convergent paradigms: (1) procedural generation \u2014 the algorithmic, rule-driven construction of geometry, materials, animation, simulation, and environment data using mathematical operations rather than...",
+  "definition": "Procedural and Hybrid 4D is the practice of building time-varying three-dimensional content by combining rule-driven procedural generation and simulation with learned neural or Gaussian-based scene representations. \"4D\" refers to the temporal axis: geometry, materials and motion are generated, simulated or reconstructed as they evolve. The field joins node-graph authoring tools, physics solvers, Universal Scene Description pipelines and dynamic radiance-field methods for film, games, virtual production and synthetic data.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:sc-platform-and-environment",
@@ -52,7 +52,7 @@
   "relationships": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:gaussian-splatting",
+        "id": "urn:ngm:class:3-d-gaussian-splatting",
         "label": "4D Gaussian Splatting"
       },
       {
@@ -60,11 +60,11 @@
         "label": "Blender Geometry Nodes"
       },
       {
-        "id": "urn:ngm:class:ne-rf",
-        "label": "NeRF"
+        "id": "urn:ngm:class:neural-radiance-field",
+        "label": "Neural Radiance Field"
       },
       {
-        "id": "urn:ngm:class:open-usd",
+        "id": "urn:ngm:class:universal-scene-description",
         "label": "OpenUSD"
       },
       {
@@ -74,14 +74,6 @@
       {
         "id": "urn:ngm:class:houdini-sidefx",
         "label": "Houdini SideFX"
-      },
-      {
-        "id": "urn:ngm:class:blender-3d-creation-suite",
-        "label": "Blender Geometry Nodes"
-      },
-      {
-        "id": "urn:ngm:class:unreal-engine",
-        "label": "Unreal PCG"
       },
       {
         "id": "urn:ngm:class:embergen",
@@ -94,10 +86,6 @@
       {
         "id": "urn:ngm:class:wonder-studio",
         "label": "Wonder Studio"
-      },
-      {
-        "id": "urn:ngm:class:gaussian-splatting",
-        "label": "4D Gaussian Splatting"
       },
       {
         "id": "urn:ngm:class:sdf-hybrid-models",
@@ -170,8 +158,8 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:open-usd",
-        "label": "OpenUSD"
+        "id": "urn:ngm:class:universal-scene-description",
+        "label": "Universal Scene Description"
       },
       {
         "id": "urn:ngm:class:cuda",
@@ -204,8 +192,8 @@
         "label": "Signed Distance Function"
       },
       {
-        "id": "urn:ngm:class:gaussian-splatting",
-        "label": "Gaussian Splatting"
+        "id": "urn:ngm:class:3-d-gaussian-splatting",
+        "label": "3D Gaussian Splatting"
       },
       {
         "id": "urn:ngm:class:neural-radiance-field",
@@ -306,14 +294,6 @@
       {
         "id": "urn:ngm:class:virtual-production",
         "label": "Virtual Production"
-      },
-      {
-        "id": "urn:ngm:class:film-vfx",
-        "label": "Film VFX Production"
-      },
-      {
-        "id": "urn:ngm:class:training-data",
-        "label": "Computer Vision Training Data"
       }
     ],
     "standardizedBy": [
@@ -326,16 +306,12 @@
         "label": "Khronos Group"
       },
       {
-        "id": "urn:ngm:class:open-usd",
+        "id": "urn:ngm:class:universal-scene-description",
         "label": "OpenUSD Alliance"
       },
       {
         "id": "urn:ngm:class:siggraph",
         "label": "SIGGRAPH"
-      },
-      {
-        "id": "urn:ngm:class:open-usd",
-        "label": "OpenUSD Alliance"
       }
     ],
     "partOf": [],
@@ -357,20 +333,12 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:generative-ai",
-        "label": "Generative AI"
-      },
-      {
         "id": "urn:ngm:class:metaverse",
         "label": "Metaverse"
       },
       {
         "id": "urn:ngm:class:spatial-computing",
         "label": "Spatial Computing"
-      },
-      {
-        "id": "urn:ngm:class:spatial-computing-paradigm",
-        "label": "Spatial Computing Paradigm"
       }
     ]
   },
@@ -571,8 +539,8 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:graphics-processing-unit",
-        "label": "Graphics Processing Unit"
+        "id": "urn:ngm:class:gpu",
+        "label": "GPU"
       },
       {
         "id": "urn:ngm:class:scene-graph",
@@ -757,8 +725,8 @@
         "label": "Visual Effects"
       },
       {
-        "id": "urn:ngm:class:decentralized-ai",
-        "label": "Decentralized AI"
+        "id": "urn:ngm:class:decentralised-ai",
+        "label": "Decentralised Ai"
       },
       {
         "id": "urn:ngm:class:federated-learning",
@@ -795,16 +763,16 @@
         "label": "NIST AI Standards"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:industrial-internet-consortium",
+        "label": "Industrial Internet Consortium"
       },
       {
-        "id": "urn:ngm:class:nist-ai-risk-management-framework",
-        "label": "NIST AI Risk Management Framework"
+        "id": "urn:ngm:class:iso-iec-jtc-1",
+        "label": "ISO/IEC JTC 1"
       },
       {
-        "id": "urn:ngm:class:open-xr",
-        "label": "OpenXR"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       }
     ],
     "partOf": [
@@ -902,10 +870,6 @@
       "label": "Computer Graphics"
     },
     {
-      "slug": "computer-graphics",
-      "label": "ComputerGraphicsDomain"
-    },
-    {
       "slug": "computer-vision-training-data",
       "label": "Computer Vision Training Data"
     },
@@ -990,16 +954,16 @@
       "label": "Metal"
     },
     {
-      "slug": "ne-rf",
-      "label": "NeRF"
+      "slug": "neural-radiance-field",
+      "label": "Neural Radiance Field"
     },
     {
       "slug": "neural-mlp",
       "label": "Neural MLP"
     },
     {
-      "slug": "open-usd",
-      "label": "OpenUSD"
+      "slug": "universal-scene-description",
+      "label": "Universal Scene Description"
     },
     {
       "slug": "open-usd-alliance",
@@ -1146,10 +1110,6 @@
       "label": "Neural Network"
     },
     {
-      "slug": "neural-radiance-field",
-      "label": "Neural Radiance Field"
-    },
-    {
       "slug": "photogrammetry",
       "label": "Photogrammetry"
     },
@@ -1187,5 +1147,162 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2003.08934"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2201.05989"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://repo-sam.inria.fr/fungraph/3d-gaussian-splatting/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2310.08528"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2310.10642"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2412.20720"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://openaccess.thecvf.com/content/CVPR2024/html/Guedon_SuGaR_Surface-Aligned_Gaussian_Splatting_for_Efficient_3D_Mesh_Reconstruction_and_CVPR_2024_paper.html"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/3641519.3657428"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2403.16964"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.sidefx.com/products/whats-new-in-h205/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.cgchannel.com/2025/08/sidefx-just-released-houdini-21-check-out-its-5-key-features/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.sidefx.com/docs/houdini/news/21/ml.html"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.sidefx.com/products/whats-new-in-h21/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.cgchannel.com/2026/07/sidefx-just-released-houdini-22/"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.sidefx.com/docs/houdini/news/22/karma.html"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://developer.blender.org/docs/release_notes/3.6/nodes_physics/"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://developer.blender.org/docs/release_notes/5.0/geometry_nodes/"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://developer.blender.org/docs/release_notes/5.0/modeling/"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://dev.epicgames.com/documentation/unreal-engine/unreal-engine-5.2-release-notes?application_version=5.2"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://dev.epicgames.com/community/learning/tutorials/j4xJ/unreal-engine-introduction-to-procedural-generation-plugin-in-ue5-2"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.unrealengine.com/news/unreal-engine-5-7-is-now-available"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://dev.epicgames.com/documentation/unreal-engine/unreal-engine-5-7-release-notes?application_version=5.7"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://dev.epicgames.com/documentation/en-us/unreal-engine/procedural-vegetation-editor-pve-in-unreal-engine"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2406.11824"
+    },
+    {
+      "id": "25",
+      "rel": "standard",
+      "resource": "https://aousd.org/news/core-spec-announcement/"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://www.linuxfoundation.org/press/aousd_prmarch2026"
+    },
+    {
+      "id": "27",
+      "rel": "standard",
+      "resource": "https://openusd.org/dev/user_guides/schemas/usdVol/ParticleField3DGaussianSplat.html"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://www.khronos.org/news/press/gltf-gaussian-splatting-press-release"
+    },
+    {
+      "id": "29",
+      "rel": "standard",
+      "resource": "https://github.com/KhronosGroup/glTF/blob/main/extensions/2.0/Khronos/KHR_gaussian_splatting/README.md"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://www.cgchannel.com/2025/03/wonder-studio-becomes-autodesk-flow-studio/"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://adsknews.autodesk.com/en/news/what-autodesk-flow-delivered-for-media-entertainment-in-2025-and-why-it-matters/"
+    }
+  ]
 }

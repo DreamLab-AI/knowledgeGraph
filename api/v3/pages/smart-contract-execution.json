@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Smart contract execution is the deterministic, on-chain processing of immutable bytecode deployed at a specific blockchain address, triggered by an inbound transaction and evaluated identically by every validating node in the network. Execution occurs within a sandboxed virtual machine\u2014such as the Ethereum Virtual Machine (EVM) or Solana Virtual Machine (SVM)\u2014which enforces gas or fee metering to bound computation costs, maintains state isolation, and guarantees identical outputs across all nodes given the same inputs and world state. The execution model encompasses transaction ingestion, opcode interpretation, state transition application, event emission, and atomicity enforcement, with failed executions reverting all state changes. Smart contract execution underpins trustless multi-party agreements, decentralised finance protocols, non-fungible token operations, cross-chain messaging, and decentralised autonomous organisations without reliance on a central intermediary.",
+  "definition": "Smart contract execution is the deterministic running of program code stored on a blockchain, triggered by a signed transaction and replicated by every validating node inside a sandboxed virtual machine. Because each node must reach the same resulting state from the same inputs, execution is metered by fees, isolated from the host, and atomic: a failed call reverts all of its state changes. It is the mechanism that lets mutually distrusting parties rely on shared code instead of a central operator.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:bc-protocol-and-consensus",
@@ -37,8 +37,8 @@
         "label": "Gas"
       },
       {
-        "id": "urn:ngm:class:blockchain-node",
-        "label": "Blockchain Node"
+        "id": "urn:ngm:class:node",
+        "label": "Node"
       },
       {
         "id": "urn:ngm:class:cryptographic-signature",
@@ -59,8 +59,8 @@
         "label": "Decentralised Autonomous Organisation"
       },
       {
-        "id": "urn:ngm:class:non-fungible-token",
-        "label": "Non-Fungible Token"
+        "id": "urn:ngm:class:nft",
+        "label": "NFT"
       },
       {
         "id": "urn:ngm:class:cross-chain-messaging",
@@ -216,6 +216,10 @@
     ],
     "requires": [
       {
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
+      },
+      {
         "id": "urn:ngm:class:cryptographic-hash-function",
         "label": "Cryptographic Hash Function"
       },
@@ -224,18 +228,30 @@
         "label": "Distributed Consensus"
       },
       {
+        "id": "urn:ngm:class:immutability",
+        "label": "Immutability"
+      },
+      {
+        "id": "urn:ngm:class:network-node",
+        "label": "Network Node"
+      },
+      {
         "id": "urn:ngm:class:peer-to-peer-network",
         "label": "Peer-to-Peer Network"
       }
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       },
       {
         "id": "urn:ngm:class:immutability",
         "label": "Immutability"
+      },
+      {
+        "id": "urn:ngm:class:blockchain-provenance",
+        "label": "Blockchain Provenance"
       },
       {
         "id": "urn:ngm:class:cryptocurrency",
@@ -246,30 +262,88 @@
         "label": "Digital Asset"
       },
       {
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
+      },
+      {
         "id": "urn:ngm:class:supply-chain-transparency",
         "label": "Supply Chain Transparency"
       },
       {
-        "id": "urn:ngm:class:token-economics",
-        "label": "Token Economics"
+        "id": "urn:ngm:class:tokenization",
+        "label": "Tokenisation"
+      }
+    ],
+    "contrastsWith": [
+      {
+        "id": "urn:ngm:class:centralised-database",
+        "label": "Centralised Database"
+      },
+      {
+        "id": "urn:ngm:class:traditional-financial-system",
+        "label": "Traditional Financial System"
       }
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:ai-energy-optimisation",
         "label": "AI Energy Optimisation"
       },
       {
+        "id": "urn:ngm:class:digital-identity",
+        "label": "Digital Identity"
+      },
+      {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
       },
       {
+        "id": "urn:ngm:class:federated-learning",
+        "label": "Federated Learning"
+      },
+      {
+        "id": "urn:ngm:class:supply-chain-management",
+        "label": "Supply Chain Management"
+      },
+      {
         "id": "urn:ngm:class:telecollaboration",
         "label": "Telecollaboration"
+      }
+    ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
+      },
+      {
+        "id": "urn:ngm:class:cryptographic-hash",
+        "label": "Cryptographic Hash"
+      },
+      {
+        "id": "urn:ngm:class:digital-signature",
+        "label": "Digital Signature"
+      },
+      {
+        "id": "urn:ngm:class:merkle-tree",
+        "label": "Merkle Tree"
+      },
+      {
+        "id": "urn:ngm:class:peer-to-peer-network",
+        "label": "Peer-to-Peer Network"
+      },
+      {
+        "id": "urn:ngm:class:public-key-cryptography",
+        "label": "Public Key Cryptography"
+      }
+    ],
+    "standardizedBy": [
+      {
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
       }
     ],
     "relatedTo": [
@@ -284,6 +358,26 @@
       {
         "id": "urn:ngm:class:blockchain-scalability",
         "label": "Blockchain Scalability"
+      },
+      {
+        "id": "urn:ngm:class:bitcoin",
+        "label": "Bitcoin"
+      },
+      {
+        "id": "urn:ngm:class:blockchain-interoperability",
+        "label": "Blockchain Interoperability"
+      },
+      {
+        "id": "urn:ngm:class:cryptocurrency",
+        "label": "Cryptocurrency"
+      },
+      {
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
+      },
+      {
+        "id": "urn:ngm:class:ethereum",
+        "label": "Ethereum"
       }
     ]
   },
@@ -314,5 +408,107 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://ethereum.org/developers/docs/evm/"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://eips.ethereum.org/EIPS/eip-1559"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://docs.soliditylang.org/en/latest/security-considerations.html"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://atthacked.com/incidents/the-dao/"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://ethereum.org/roadmap/pectra/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://ethereum.org/roadmap/pectra/7702/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://blog.ethereum.org/2025/11/06/fusaka-mainnet-announcement"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://ethereum.org/latest/building-on-ethereum-in-2026/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://thedefiant.io/news/blockchains/ethereum-removes-evm-object-format-fusaka-upgrade-eyes-glamsterdam-b97edac0"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://ethereum.org/roadmap/glamsterdam/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://blog.ethereum.org/2026/10/16/glamsterdam-hoodi-announcement"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.theblock.co/news/ecosystems/2026-11-27-ethereum-devs-schedule-glamsterdam-upgrade-hoodi-447051"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://docs.gridplus.io/blockchain-basics/solana/accounts-sealevel-and-the-spl"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://solana.com/upgrades/alpenglow"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://aptos.dev/network/blockchain/move"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://cosmwasm.github.io/tutorial/platform/intro"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://docs.monad.xyz/"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://monad.xyz/blog/monad-network-uptime"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://blog.ethereum.org/2025/12/18/zkevm-security-foundations"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://blog.ethereum.org/2026/09/07/protocol-priorities"
+    }
+  ]
 }

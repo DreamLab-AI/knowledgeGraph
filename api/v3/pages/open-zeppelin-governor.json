@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "OpenZeppelin Governor is a modular, security-audited Solidity smart-contract framework that provides the core infrastructure for deploying on-chain governance systems on EVM-compatible blockchains, succeeding the Compound Governor Bravo pattern. It implements a canonical proposal lifecycle \u2014 proposal creation, configurable voting delay, voting period, quorum validation, and timelock-guarded execution \u2014 with pluggable extension modules for vote-counting strategies (simple majority, Bravo-style, fractional), token-based voting-power sources (ERC-20 with EIP-5805 checkpointing or ERC-721), and TimelockController integration. The framework is maintained by the OpenZeppelin security team as part of OpenZeppelin Contracts, has undergone multiple third-party audits, and is adopted as the de facto governance standard by major decentralised autonomous organisations and DeFi protocols including Uniswap, ENS, and Compound.",
+  "definition": "OpenZeppelin Governor is a modular set of Solidity contracts, distributed in the OpenZeppelin Contracts library, for building on-chain governance on EVM-compatible blockchains. An abstract core contract manages the proposal lifecycle, while interchangeable modules supply voting power, vote counting, quorum rules and timelocked execution. Token holders propose, vote on and execute transactions without a central administrator. The design generalises Compound's Governor Alpha and Bravo systems, and Cairo and Soroban counterparts now exist.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:bc-governance-and-regulation",
@@ -57,15 +57,11 @@
       {
         "id": "urn:ngm:class:protocol-upgrade",
         "label": "Protocol Upgrade"
-      },
-      {
-        "id": "urn:ngm:class:protocol-upgrade",
-        "label": "Protocol Upgrade"
       }
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:smart-contracts",
+        "id": "urn:ngm:class:smart-contract",
         "label": "OpenZeppelin Contracts"
       },
       {
@@ -75,10 +71,6 @@
       {
         "id": "urn:ngm:class:eip-712",
         "label": "EIP-712"
-      },
-      {
-        "id": "urn:ngm:class:open-zeppelin-contracts",
-        "label": "OpenZeppelin Contracts"
       }
     ],
     "implements": [
@@ -93,8 +85,8 @@
     ],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:multisig-wallet",
-        "label": "Multisig Wallet"
+        "id": "urn:ngm:class:multi-signature-wallet",
+        "label": "Multi-Signature Wallet"
       },
       {
         "id": "urn:ngm:class:optimistic-governance",
@@ -165,10 +157,6 @@
       {
         "id": "urn:ngm:class:token-weighted-voting",
         "label": "Token-Weighted Voting"
-      },
-      {
-        "id": "urn:ngm:class:quorum",
-        "label": "Quorum Fraction"
       }
     ]
   },
@@ -216,6 +204,10 @@
     ],
     "requires": [
       {
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
+      },
+      {
         "id": "urn:ngm:class:cryptographic-hash-function",
         "label": "Cryptographic Hash Function"
       },
@@ -224,14 +216,34 @@
         "label": "Distributed Consensus"
       },
       {
+        "id": "urn:ngm:class:immutability",
+        "label": "Immutability"
+      },
+      {
+        "id": "urn:ngm:class:network-node",
+        "label": "Network Node"
+      },
+      {
+        "id": "urn:ngm:class:node",
+        "label": "Node"
+      },
+      {
         "id": "urn:ngm:class:peer-to-peer-network",
         "label": "Peer-to-Peer Network"
       }
     ],
     "enables": [
       {
+        "id": "urn:ngm:class:blockchain-provenance",
+        "label": "Blockchain Provenance"
+      },
+      {
         "id": "urn:ngm:class:cryptocurrency",
         "label": "Cryptocurrency"
+      },
+      {
+        "id": "urn:ngm:class:decentralised-autonomous-organisation",
+        "label": "Decentralised Autonomous Organisation"
       },
       {
         "id": "urn:ngm:class:decentralised-finance",
@@ -242,30 +254,88 @@
         "label": "Digital Asset"
       },
       {
-        "id": "urn:ngm:class:supply-chain-transparency",
-        "label": "Supply Chain Transparency"
+        "id": "urn:ngm:class:nft",
+        "label": "NFT"
       },
       {
-        "id": "urn:ngm:class:token-economics",
-        "label": "Token Economics"
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
+      },
+      {
+        "id": "urn:ngm:class:supply-chain-transparency",
+        "label": "Supply Chain Transparency"
+      }
+    ],
+    "contrastsWith": [
+      {
+        "id": "urn:ngm:class:centralised-database",
+        "label": "Centralised Database"
+      },
+      {
+        "id": "urn:ngm:class:traditional-financial-system",
+        "label": "Traditional Financial System"
       }
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:ai-energy-optimisation",
         "label": "AI Energy Optimisation"
       },
       {
+        "id": "urn:ngm:class:digital-identity",
+        "label": "Digital Identity"
+      },
+      {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
       },
       {
+        "id": "urn:ngm:class:federated-learning",
+        "label": "Federated Learning"
+      },
+      {
+        "id": "urn:ngm:class:supply-chain-management",
+        "label": "Supply Chain Management"
+      },
+      {
         "id": "urn:ngm:class:telecollaboration",
         "label": "Telecollaboration"
+      }
+    ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
+      },
+      {
+        "id": "urn:ngm:class:cryptographic-hash",
+        "label": "Cryptographic Hash"
+      },
+      {
+        "id": "urn:ngm:class:digital-signature",
+        "label": "Digital Signature"
+      },
+      {
+        "id": "urn:ngm:class:merkle-tree",
+        "label": "Merkle Tree"
+      },
+      {
+        "id": "urn:ngm:class:peer-to-peer-network",
+        "label": "Peer-to-Peer Network"
+      },
+      {
+        "id": "urn:ngm:class:public-key-cryptography",
+        "label": "Public Key Cryptography"
+      }
+    ],
+    "standardizedBy": [
+      {
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
       }
     ],
     "relatedTo": [
@@ -280,6 +350,26 @@
       {
         "id": "urn:ngm:class:regulatory-technology",
         "label": "Regulatory Technology"
+      },
+      {
+        "id": "urn:ngm:class:bitcoin",
+        "label": "Bitcoin"
+      },
+      {
+        "id": "urn:ngm:class:blockchain-interoperability",
+        "label": "Blockchain Interoperability"
+      },
+      {
+        "id": "urn:ngm:class:cryptocurrency",
+        "label": "Cryptocurrency"
+      },
+      {
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
+      },
+      {
+        "id": "urn:ngm:class:ethereum",
+        "label": "Ethereum"
       }
     ]
   },
@@ -318,5 +408,67 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://docs.openzeppelin.com/contracts/5.x/api/governance"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://docs.openzeppelin.com/contracts/4.x/governance"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://docs.openzeppelin.com/contracts/5.x/changelog"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://eips.ethereum.org/EIPS/eip-5805"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://eips.ethereum.org/EIPS/eip-712"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://eips.ethereum.org/EIPS/eip-6372"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://github.com/OpenZeppelin/openzeppelin-contracts/releases"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://github.com/OpenZeppelin/openzeppelin-contracts/blob/v5.7.0/CHANGELOG.md"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://basics.ensdao.org/ens-dao-contracts"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://docs.openzeppelin.com/contracts-cairo/4.x/governance/governor"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://docs.openzeppelin.com/stellar-contracts/governance/governor"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://github.com/OpenZeppelin/openzeppelin-contracts/blob/master/contracts/governance/Governor.sol"
+    }
+  ]
 }

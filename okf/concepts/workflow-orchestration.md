@@ -3,12 +3,12 @@ okf_version: "0.2"
 type: Class
 title: Workflow Orchestration
 resource: urn:ngm:class:workflow-orchestration
-domain: ai
+domain: artificial-intelligence
 description: Workflow orchestration is the coordination of multiple interdependent tasks, services, or agents into a coherent end-to-end process, managing ordering, data flow, conditional branching, error handling, and resource allocation. It centralises control logic so that distributed components execute in the correct sequence with the right inputs. In agentic AI systems, orchestration governs how tool call
 maturity: emerging
 quality: 0.72
 is-a:
-  - urn:ngm:class:ai-agent-system
+  - urn:ngm:class:ai-agent
 relatedTo:
   - urn:ngm:class:ai-application
   - urn:ngm:class:function-calling

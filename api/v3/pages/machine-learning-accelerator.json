@@ -66,8 +66,8 @@
     ],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:cpu",
-        "label": "CPU"
+        "id": "urn:ngm:class:central-processing-unit",
+        "label": "Central Processing Unit"
       }
     ],
     "bridgesTo": [
@@ -196,12 +196,12 @@
         "label": "Network Infrastructure"
       },
       {
-        "id": "urn:ngm:class:networking-infrastructure",
-        "label": "Networking Infrastructure"
-      },
-      {
         "id": "urn:ngm:class:storage-infrastructure",
         "label": "Storage Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:display-hardware",
+        "label": "Display Hardware"
       }
     ],
     "requires": [
@@ -416,8 +416,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [

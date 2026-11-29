@@ -18,16 +18,16 @@ hasPart:
   - urn:ngm:class:api-gateway
 requires:
   - urn:ngm:class:api-management
-  - urn:ngm:class:data-models
+  - urn:ngm:class:data-model
   - urn:ngm:class:service-orchestration
 enables:
   - urn:ngm:class:api-integration
   - urn:ngm:class:service-composition
   - urn:ngm:class:service-discovery
-  - urn:ngm:class:microservices-architecture
+  - urn:ngm:class:microservices
 dependsOn:
   - urn:ngm:class:middleware-layer
-  - urn:ngm:class:database-systems
+  - urn:ngm:class:database
   - urn:ngm:class:message-queue
 partOf:
   - urn:ngm:class:data-layer

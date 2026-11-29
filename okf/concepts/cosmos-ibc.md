@@ -14,33 +14,29 @@ hasPart:
   - urn:ngm:class:state-channel
   - urn:ngm:class:fungible-token
   - urn:ngm:class:connection-protocol
-  - urn:ngm:class:state-channel
   - urn:ngm:class:packet-system
 requires:
   - urn:ngm:class:light-client
   - urn:ngm:class:authentication
   - urn:ngm:class:merkle-proof
   - urn:ngm:class:tendermint-consensus
-  - urn:ngm:class:light-client
-  - urn:ngm:class:authentication
 enables:
   - urn:ngm:class:cross-chain-contracts
   - urn:ngm:class:value-transfer
   - urn:ngm:class:interchain-accounts
   - urn:ngm:class:decentralised-exchange
-  - urn:ngm:class:value-transfer
   - urn:ngm:class:cosmos
 dependsOn:
   - urn:ngm:class:cosmos-sdk
   - urn:ngm:class:relayer
 implements:
   - urn:ngm:class:interoperability-protocol
-  - urn:ngm:class:ibc
+  - urn:ngm:class:inter-blockchain-communication
 contrastsWith:
   - urn:ngm:class:polkadot-xcm
   - urn:ngm:class:bridge
 bridgesTo:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:network-protocol
   - urn:ngm:class:polkadot-xcm
   - urn:ngm:class:layer-2-interop

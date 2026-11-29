@@ -19,20 +19,25 @@ requires:
   - urn:ngm:class:chain-of-custody
   - urn:ngm:class:evidence-integrity
   - urn:ngm:class:forensic-readiness
+  - urn:ngm:class:data-integrity
+  - urn:ngm:class:forensic-tools
 enables:
   - urn:ngm:class:e-discovery
   - urn:ngm:class:threat-intelligence
   - urn:ngm:class:attribution
+  - urn:ngm:class:evidence-collection
+  - urn:ngm:class:incident-investigation
+  - urn:ngm:class:legal-documentation
 contrastsWith:
   - urn:ngm:class:penetration-testing
   - urn:ngm:class:vulnerability-assessment
 bridgesTo:
   - urn:ngm:class:machine-learning
   - urn:ngm:class:data-analytics
+  - urn:ngm:class:cybersecurity
 uses:
   - urn:ngm:class:cryptographic-hash
   - urn:ngm:class:digital-evidence-chain-of-custody
-  - urn:ngm:class:digital-forensics-framework
   - urn:ngm:class:write-blocker
   - urn:ngm:class:disk-imaging
 supports:
@@ -48,9 +53,10 @@ relatedTo:
   - urn:ngm:class:incident-response
   - urn:ngm:class:threat-detection
   - urn:ngm:class:network-security
-  - urn:ngm:class:threat-model
+  - urn:ngm:class:threat-modelling
   - urn:ngm:class:penetration-testing
   - urn:ngm:class:log-management
+  - urn:ngm:class:sc-governance-and-safety
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

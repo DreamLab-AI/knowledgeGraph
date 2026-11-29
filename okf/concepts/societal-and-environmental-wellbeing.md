@@ -18,7 +18,7 @@ enables:
   - urn:ngm:class:democratic-participation
   - urn:ngm:class:digital-rights
 relatedTo:
-  - urn:ngm:class:ai-fairness
+  - urn:ngm:class:fairness
   - urn:ngm:class:ai-governance
   - urn:ngm:class:algorithmic-accountability
   - urn:ngm:class:carbon-neutrality-planning

@@ -4,7 +4,7 @@ type: Class
 title: Consent Management
 resource: urn:ngm:class:consent-management
 domain: infrastructure
-description: System for recording and enforcing user permissions for data collection, processing, and sharing across metaverse platforms, ensuring compliance with privacy regulations and user autonomy.
+description: Consent management is the set of processes and systems by which an organisation asks individuals for permission to collect and process their personal data, records the answer, enforces it in downstream processing, and lets the individual change or withdraw it. It turns the legal idea of consent into auditable records and runtime checks, so that each use of data can be traced to a valid, current pe
 maturity: established
 quality: 0.35
 is-a:
@@ -15,9 +15,8 @@ hasPart:
   - urn:ngm:class:policy-engine
   - urn:ngm:class:user-interface
   - urn:ngm:class:permission-controller
-  - urn:ngm:class:audit-logging
 requires:
-  - urn:ngm:class:data-governance-framework
+  - urn:ngm:class:data-governance
   - urn:ngm:class:privacy-policy
   - urn:ngm:class:user-authentication
   - urn:ngm:class:identity-provider
@@ -29,11 +28,24 @@ enables:
   - urn:ngm:class:transparency
 bridgesTo:
   - urn:ngm:class:telecollaboration
+  - urn:ngm:class:access-control
+supports:
+  - urn:ngm:class:data-subject-rights
+  - urn:ngm:class:privacy-by-design
+standardizedBy:
+  - urn:ngm:class:iso-29184
 partOf:
   - urn:ngm:class:etsi-domain-data-management-ethics
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+relatedTo:
+  - urn:ngm:class:informed-consent
+  - urn:ngm:class:granular-consent-control
+  - urn:ngm:class:user-consent-token
+  - urn:ngm:class:personal-data-store
+  - urn:ngm:class:delegated-authorisation
+  - urn:ngm:class:web-access-control
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Consent Management
 
-System for recording and enforcing user permissions for data collection, processing, and sharing across metaverse platforms, ensuring compliance with privacy regulations and user autonomy.
+Consent management is the set of processes and systems by which an organisation asks individuals for permission to collect and process their personal data, records the answer, enforces it in downstream processing, and lets the individual change or withdraw it. It turns the legal idea of consent into auditable records and runtime checks, so that each use of data can be traced to a valid, current permission.

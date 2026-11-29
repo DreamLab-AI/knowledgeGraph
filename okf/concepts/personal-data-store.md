@@ -4,7 +4,7 @@ type: Class
 title: Personal Data Store
 resource: urn:ngm:class:personal-data-store
 domain: data
-description: A Personal Data Store (PDS) is a user-controlled software system or vault that aggregates, stores, and selectively discloses an individual's personal data — including identity attributes, health records, behavioural logs, and transaction histories — under the direct control of the data subject. It enforces consent-based access through verifiable credentials and cryptographic authorisation mechanis
+description: A personal data store (PDS) is a user-controlled repository in which an individual keeps their own data, such as identity attributes, health records, transaction histories and social posts, and from which applications obtain access only through permissions the individual grants and can revoke. It separates data custody from the services that use the data, so that storage, access policy and applica
 maturity: emerging
 quality: 0
 is-a:
@@ -21,12 +21,9 @@ enables:
 contrastsWith:
   - urn:ngm:class:centralised-database
   - urn:ngm:class:data-brokers
-  - urn:ngm:class:centralised-database
-  - urn:ngm:class:data-brokers
 bridgesTo:
   - urn:ngm:class:federated-learning
   - urn:ngm:class:decentralised-autonomous-organisation
-  - urn:ngm:class:federated-learning
 uses:
   - urn:ngm:class:decentralised-identifier
   - urn:ngm:class:access-control
@@ -41,16 +38,15 @@ supports:
 standardizedBy:
   - urn:ngm:class:solid
   - urn:ngm:class:gdpr
-  - urn:ngm:class:w3-c-did-core
-  - urn:ngm:class:solid
+  - urn:ngm:class:w3-c-did
 relatedTo:
   - urn:ngm:class:digital-identity
   - urn:ngm:class:data-governance
   - urn:ngm:class:personal-data
   - urn:ngm:class:zero-knowledge-proof
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:47:38Z"}
 ---
 
 # Personal Data Store
 
-A Personal Data Store (PDS) is a user-controlled software system or vault that aggregates, stores, and selectively discloses an individual's personal data — including identity attributes, health records, behavioural logs, and transaction histories — under the direct control of the data subject. It enforces consent-based access through verifiable credentials and cryptographic authorisation mechanisms, enabling fine-grained, revocable sharing with third-party services. PDSs embody the principles of data sovereignty and privacy-by-design, decoupling data custody from service providers and restoring ownership to individuals. They serve as a foundational layer for interoperable digital identity ecosystems, federated personal AI assistants, and regulatory compliance with frameworks such as GDPR and CCPA.
+A personal data store (PDS) is a user-controlled repository in which an individual keeps their own data, such as identity attributes, health records, transaction histories and social posts, and from which applications obtain access only through permissions the individual grants and can revoke. It separates data custody from the services that use the data, so that storage, access policy and application logic can be chosen independently. Implementations range from Solid pods to personal servers in federated social protocols.

@@ -35,7 +35,7 @@ uses:
 supports:
   - urn:ngm:class:edge-ai
   - urn:ngm:class:tiny-ml
-  - urn:ngm:class:ai-inference
+  - urn:ngm:class:inference
 partOf:
   - urn:ngm:class:model-optimisation-and-performance
 relatedTo:

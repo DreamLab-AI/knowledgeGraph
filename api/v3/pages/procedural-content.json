@@ -30,8 +30,8 @@
     "requires": [],
     "enables": [
       {
-        "id": "urn:ngm:class:procedural-content-generation",
-        "label": "Procedural Content Generation"
+        "id": "urn:ngm:class:procedural-generation",
+        "label": "Procedural Generation"
       },
       {
         "id": "urn:ngm:class:adaptive-virtual-world",
@@ -187,8 +187,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",
@@ -330,6 +330,10 @@
   },
   "wikilinks": [],
   "backlinks": [
+    {
+      "slug": "human-authored-content",
+      "label": "Human-Authored Content"
+    },
     {
       "slug": "noise-function-library",
       "label": "Noise Function Library"

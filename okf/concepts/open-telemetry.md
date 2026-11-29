@@ -12,7 +12,7 @@ is-a:
 requires:
   - urn:ngm:class:distributed-tracing
 enables:
-  - urn:ngm:class:microservices-architecture
+  - urn:ngm:class:microservices
   - urn:ngm:class:cloud-native-applications
   - urn:ngm:class:observability
   - urn:ngm:class:root-cause-analysis

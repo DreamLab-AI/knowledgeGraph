@@ -20,7 +20,6 @@ hasPart:
 requires:
   - urn:ngm:class:network-protocol
   - urn:ngm:class:architecture
-  - urn:ngm:class:architecture
 enables:
   - urn:ngm:class:vendor-neutrality
   - urn:ngm:class:protocol-interoperability
@@ -32,7 +31,7 @@ implements:
 contrastsWith:
   - urn:ngm:class:tcp-ip-model
 bridgesTo:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:microservices
 uses:
   - urn:ngm:class:encapsulation

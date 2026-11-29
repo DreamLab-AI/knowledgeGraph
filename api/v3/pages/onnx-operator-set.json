@@ -127,6 +127,14 @@
         "label": "ONNX Runtime"
       },
       {
+        "id": "urn:ngm:class:api-specification",
+        "label": "API Specification"
+      },
+      {
+        "id": "urn:ngm:class:data-format-standard",
+        "label": "Data Format Specification"
+      },
+      {
         "id": "urn:ngm:class:gl-tf",
         "label": "glTF"
       },
@@ -135,20 +143,12 @@
         "label": "OpenXR"
       },
       {
+        "id": "urn:ngm:class:standards-conformance-testing",
+        "label": "Conformance Testing"
+      },
+      {
         "id": "urn:ngm:class:universal-scene-description",
         "label": "Universal Scene Description"
-      },
-      {
-        "id": "urn:ngm:class:web-xr",
-        "label": "WebXR"
-      },
-      {
-        "id": "urn:ngm:class:standards-conformance",
-        "label": "Conformance Clause"
-      },
-      {
-        "id": "urn:ngm:class:test-method",
-        "label": "Test Method"
       }
     ],
     "requires": [
@@ -161,8 +161,16 @@
         "label": "Protocol Buffers"
       },
       {
+        "id": "urn:ngm:class:governance",
+        "label": "Governance"
+      },
+      {
         "id": "urn:ngm:class:protocol-specification",
         "label": "Protocol Specification"
+      },
+      {
+        "id": "urn:ngm:class:standards-body",
+        "label": "Standards Body"
       },
       {
         "id": "urn:ngm:class:standards-conformance-testing",
@@ -175,14 +183,6 @@
       {
         "id": "urn:ngm:class:governance-framework",
         "label": "Governance Framework"
-      },
-      {
-        "id": "urn:ngm:class:data-centre",
-        "label": "Data Center"
-      },
-      {
-        "id": "urn:ngm:class:hardware",
-        "label": "Hardware"
       }
     ],
     "enables": [
@@ -211,12 +211,12 @@
         "label": "Cross-Platform Compatibility"
       },
       {
-        "id": "urn:ngm:class:compliance",
-        "label": "Compliance"
+        "id": "urn:ngm:class:data-exchange",
+        "label": "Data Exchange"
       },
       {
-        "id": "urn:ngm:class:interoperability",
-        "label": "Interoperability"
+        "id": "urn:ngm:class:federated-system",
+        "label": "Federated Systems"
       }
     ],
     "dependsOn": [
@@ -243,6 +243,10 @@
         "label": "Open Standard"
       },
       {
+        "id": "urn:ngm:class:communication-protocol",
+        "label": "Communication Protocol"
+      },
+      {
         "id": "urn:ngm:class:khronos-group",
         "label": "Khronos Group"
       },
@@ -251,8 +255,12 @@
         "label": "Metaverse Standards Forum"
       },
       {
-        "id": "urn:ngm:class:best-practices",
-        "label": "Best Practices"
+        "id": "urn:ngm:class:semantic-web",
+        "label": "Semantic Web"
+      },
+      {
+        "id": "urn:ngm:class:best-practice",
+        "label": "Best Practice"
       },
       {
         "id": "urn:ngm:class:specification",
@@ -273,6 +281,14 @@
         "label": "TensorFlow SavedModel"
       },
       {
+        "id": "urn:ngm:class:proprietary-protocol",
+        "label": "Proprietary Protocol"
+      },
+      {
+        "id": "urn:ngm:class:vendor-lock-in",
+        "label": "Vendor Lock-in"
+      },
+      {
         "id": "urn:ngm:class:de-facto-standard",
         "label": "De Facto Standard"
       },
@@ -287,10 +303,6 @@
       {
         "id": "urn:ngm:class:tribal-knowledge",
         "label": "Tribal Knowledge"
-      },
-      {
-        "id": "urn:ngm:class:data-hoarding",
-        "label": "Data Hoarding"
       }
     ],
     "bridgesTo": [
@@ -303,28 +315,28 @@
         "label": "Neural Processing Unit"
       },
       {
+        "id": "urn:ngm:class:ai-model-interoperability",
+        "label": "AI Model Interoperability"
+      },
+      {
+        "id": "urn:ngm:class:cross-chain-communication",
+        "label": "Cross-Chain Communication"
+      },
+      {
         "id": "urn:ngm:class:data-governance",
         "label": "Data Governance"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
+      },
+      {
+        "id": "urn:ngm:class:spatial-computing",
+        "label": "Spatial Computing"
       },
       {
         "id": "urn:ngm:class:communication-protocol",
         "label": "Communication Protocol"
-      },
-      {
-        "id": "urn:ngm:class:data-format",
-        "label": "Data Format"
-      },
-      {
-        "id": "urn:ngm:class:security-protocol",
-        "label": "Security Protocol"
-      },
-      {
-        "id": "urn:ngm:class:data",
-        "label": "Data"
       }
     ],
     "uses": [
@@ -349,16 +361,16 @@
         "label": "Data Format Standard"
       },
       {
-        "id": "urn:ngm:class:markdown",
-        "label": "Markdown"
+        "id": "urn:ngm:class:ontology",
+        "label": "Ontology"
       },
       {
-        "id": "urn:ngm:class:static-site-generation",
-        "label": "Static Site Generation"
+        "id": "urn:ngm:class:schema-definition",
+        "label": "Schema Definition"
       },
       {
-        "id": "urn:ngm:class:data-pipeline",
-        "label": "Data Pipeline"
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -379,31 +391,23 @@
         "label": "Augmented Reality"
       },
       {
+        "id": "urn:ngm:class:digital-identity",
+        "label": "Digital Identity"
+      },
+      {
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
+      },
+      {
         "id": "urn:ngm:class:metaverse",
         "label": "Metaverse"
       },
       {
-        "id": "urn:ngm:class:virtual-reality",
-        "label": "Virtual Reality"
-      },
-      {
-        "id": "urn:ngm:class:certification",
-        "label": "Certification"
-      },
-      {
-        "id": "urn:ngm:class:procurement",
-        "label": "Procurement"
+        "id": "urn:ngm:class:network-protocol",
+        "label": "Network Protocols"
       }
     ],
     "standardizedBy": [
-      {
-        "id": "urn:ngm:class:khronos-group",
-        "label": "Khronos Group"
-      },
-      {
-        "id": "urn:ngm:class:world-wide-web-consortium",
-        "label": "World Wide Web Consortium"
-      },
       {
         "id": "urn:ngm:class:ieee",
         "label": "IEEE"
@@ -417,21 +421,29 @@
         "label": "ISO"
       },
       {
-        "id": "urn:ngm:class:iso-iec",
-        "label": "ISO/IEC"
+        "id": "urn:ngm:class:khronos-group",
+        "label": "Khronos Group"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:world-wide-web-consortium",
+        "label": "World Wide Web Consortium"
       },
       {
-        "id": "urn:ngm:class:standards",
-        "label": "Standards"
+        "id": "urn:ngm:class:3-d-asset-standard",
+        "label": "3D Asset Standard"
+      },
+      {
+        "id": "urn:ngm:class:ieee-standards-association",
+        "label": "IEEE Standards Association"
+      },
+      {
+        "id": "urn:ngm:class:interoperability-standard",
+        "label": "Interoperability Standard"
       }
     ],
     "partOf": [
       {
-        "id": "urn:ngm:class:open-standards",
+        "id": "urn:ngm:class:open-standard",
         "label": "Open Standards Ecosystem"
       }
     ],
@@ -449,24 +461,24 @@
         "label": "Model Serialisation"
       },
       {
+        "id": "urn:ngm:class:api",
+        "label": "API"
+      },
+      {
+        "id": "urn:ngm:class:data-portability",
+        "label": "Data Portability"
+      },
+      {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
       },
       {
+        "id": "urn:ngm:class:middleware",
+        "label": "Middleware"
+      },
+      {
         "id": "urn:ngm:class:spatial-computing",
         "label": "Spatial Computing"
-      },
-      {
-        "id": "urn:ngm:class:open-standard",
-        "label": "Open Standard"
-      },
-      {
-        "id": "urn:ngm:class:protocol",
-        "label": "Protocol"
-      },
-      {
-        "id": "urn:ngm:class:compliance-monitoring",
-        "label": "Compliance Monitoring"
       }
     ]
   },
@@ -482,8 +494,8 @@
   ],
   "backlinks": [
     {
-      "slug": "attention",
-      "label": "Attention"
+      "slug": "attention-mechanism",
+      "label": "Attention Mechanism"
     }
   ],
   "reviewBinding": {

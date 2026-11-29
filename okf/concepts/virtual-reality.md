@@ -15,15 +15,29 @@ hasPart:
   - urn:ngm:class:spatial-audio
   - urn:ngm:class:haptic-feedback
   - urn:ngm:class:foveated-rendering
+  - urn:ngm:class:vr-controllers
+  - urn:ngm:class:vr-rendering-engine
+  - urn:ngm:class:tracking-sensors
 requires:
   - urn:ngm:class:real-time-rendering
   - urn:ngm:class:physics-simulation
   - urn:ngm:class:six-degrees-of-freedom
+  - urn:ngm:class:6-do-f-tracking
+  - urn:ngm:class:low-latency
+  - urn:ngm:class:stereoscopic-rendering
+  - urn:ngm:class:spatial-computing
 enables:
   - urn:ngm:class:immersive-collaboration
   - urn:ngm:class:virtual-training
   - urn:ngm:class:spatial-computing
-  - urn:ngm:class:virtual-training
+  - urn:ngm:class:immersive-gaming
+  - urn:ngm:class:virtual-presence
+  - urn:ngm:class:virtual-tourism
+dependsOn:
+  - urn:ngm:class:gpu
+  - urn:ngm:class:real-time-rendering
+  - urn:ngm:class:motion-tracking
+  - urn:ngm:class:haptic-feedback
 contrastsWith:
   - urn:ngm:class:augmented-reality
   - urn:ngm:class:mixed-reality
@@ -45,7 +59,7 @@ relatedTo:
   - urn:ngm:class:human-computer-interaction
   - urn:ngm:class:computer-graphics
   - urn:ngm:class:telepresence
-  - urn:ngm:class:telepresence
+  - urn:ngm:class:sc-platform-and-environment
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

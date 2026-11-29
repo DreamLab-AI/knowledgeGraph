@@ -260,8 +260,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",
@@ -428,6 +428,10 @@
       "label": "FBX"
     },
     {
+      "slug": "fluid-dynamics",
+      "label": "Fluid Dynamics"
+    },
+    {
       "slug": "graphics-pipeline",
       "label": "Graphics Pipeline"
     },
@@ -450,10 +454,6 @@
     {
       "slug": "performance-capture",
       "label": "Performance Capture"
-    },
-    {
-      "slug": "procedural-and-hybrid-4-d",
-      "label": "Procedural and Hybrid 4D"
     },
     {
       "slug": "procedural-and-hybrid-4-d",

@@ -9,18 +9,14 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A self-contained digital environment with persistent state, spatial properties, user interaction capabilities, and internal rules that simulate physical or fantastical worlds, providing a shared space for multiple users to interact with each other and digital objects.",
+  "definition": "A virtual world is a persistent, networked, computer-simulated environment that many users inhabit at the same time, usually through [[Avatar|avatars]], and in which they interact with one another and with digital objects under shared rules. The world keeps its state when a user logs out, so changes made by users remain for everyone who arrives later.",
   "subClassOf": [
-    {
-      "id": "urn:ngm:class:sc-platform-and-environment",
-      "label": "Platform and Environment"
-    },
     {
       "id": "urn:ngm:class:sc-platform-and-environment",
       "label": "Platform and Environment"
@@ -86,8 +82,8 @@
         "label": "Authentication Service"
       },
       {
-        "id": "urn:ngm:class:database-system",
-        "label": "Database System"
+        "id": "urn:ngm:class:database",
+        "label": "Database"
       },
       {
         "id": "urn:ngm:class:network-protocol",
@@ -114,10 +110,6 @@
       {
         "id": "urn:ngm:class:virtual-society",
         "label": "Virtual Society"
-      },
-      {
-        "id": "urn:ngm:class:collaborative-systems-modality",
-        "label": "Collaborative Work"
       }
     ],
     "dependsOn": [
@@ -135,9 +127,32 @@
       }
     ],
     "implements": [],
-    "contrastsWith": [],
-    "bridgesTo": [],
-    "uses": [],
+    "contrastsWith": [
+      {
+        "id": "urn:ngm:class:virtual-reality",
+        "label": "Virtual Reality"
+      },
+      {
+        "id": "urn:ngm:class:digital-twin",
+        "label": "Digital Twin"
+      }
+    ],
+    "bridgesTo": [
+      {
+        "id": "urn:ngm:class:social-platform",
+        "label": "Social Platform"
+      }
+    ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:game-engine",
+        "label": "Game Engine"
+      },
+      {
+        "id": "urn:ngm:class:avatar",
+        "label": "Avatar"
+      }
+    ],
     "supports": [],
     "standardizedBy": [],
     "partOf": [
@@ -150,7 +165,40 @@
         "label": "Metaverse Platform"
       }
     ],
-    "relatedTo": []
+    "relatedTo": [
+      {
+        "id": "urn:ngm:class:virtual-environment",
+        "label": "Virtual Environment"
+      },
+      {
+        "id": "urn:ngm:class:virtual-economy",
+        "label": "Virtual Economy"
+      },
+      {
+        "id": "urn:ngm:class:social-vr",
+        "label": "Social VR"
+      },
+      {
+        "id": "urn:ngm:class:immersive-gaming",
+        "label": "Immersive Gaming"
+      },
+      {
+        "id": "urn:ngm:class:creator-economy",
+        "label": "Creator Economy"
+      },
+      {
+        "id": "urn:ngm:class:adaptive-virtual-world",
+        "label": "Adaptive Virtual World"
+      },
+      {
+        "id": "urn:ngm:class:metaverse-interoperability",
+        "label": "Metaverse Interoperability"
+      },
+      {
+        "id": "urn:ngm:class:open-metaverse",
+        "label": "Open Metaverse"
+      }
+    ]
   },
   "inferredSuperClasses": [
     {
@@ -273,8 +321,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       }
     ],
     "contrastsWith": [
@@ -480,8 +528,8 @@
       "label": "Authentication Service"
     },
     {
-      "slug": "database-system",
-      "label": "Database System"
+      "slug": "database",
+      "label": "Database"
     },
     {
       "slug": "digital-economy",
@@ -522,10 +570,6 @@
     {
       "slug": "virtual-society",
       "label": "Virtual Society"
-    },
-    {
-      "slug": "virtual-society",
-      "label": "VirtualSocietyDomain"
     }
   ],
   "backlinks": [
@@ -564,10 +608,6 @@
     {
       "slug": "metaverse",
       "label": "Metaverse"
-    },
-    {
-      "slug": "metaverse-platforms",
-      "label": "MetaversePlatforms"
     },
     {
       "slug": "microsoft-mesh",
@@ -610,5 +650,37 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "wikipedia-virtual-world",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Virtual_world"
+    },
+    {
+      "id": "jots-history-virtual-worlds",
+      "rel": "reference",
+      "resource": "https://jotsjournal.org/articles/10.21061/jots.v40i2.a.1"
+    },
+    {
+      "id": "ala-social-history-vw",
+      "rel": "reference",
+      "resource": "https://journals.ala.org/index.php/ltr/article/download/4254/4859"
+    },
+    {
+      "id": "worldbuild-platforms-2026",
+      "rel": "reference",
+      "resource": "https://worldbuild.io/blog/most-popular-metaverse-platforms-2026"
+    },
+    {
+      "id": "edgepedia-virtual-world",
+      "rel": "reference",
+      "resource": "https://www.edgepedia.org/virtual-world"
+    },
+    {
+      "id": "heise-metaverse-ghost-towns",
+      "rel": "reference",
+      "resource": "https://www.heise.de/en/background/The-Metaverse-and-its-ghost-towns-Why-social-VR-apps-are-struggling-11311515.html"
+    }
+  ]
 }

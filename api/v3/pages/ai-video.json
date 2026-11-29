@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "AI Video, alternatively termed generative video, neural video synthesis, text-to-video (T2V), and image-to-video (I2V), denotes the class of deep generative models and engineering systems that synthesise temporally-coherent moving imagery conditioned on natural-language prompts, reference images,...",
+  "definition": "AI Video is the class of deep generative models and systems that synthesise temporally coherent moving imagery from text prompts, reference images or existing footage. Most current systems are latent diffusion models with transformer backbones: a video compression network encodes clips into a spatially and temporally compressed latent, which is split into spacetime patches; a diffusion transformer denoises these patches under text conditioning; and a decoder maps the result back to pixel-space frames.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-application",
@@ -146,8 +146,8 @@
         "label": "Diffusion Model"
       },
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
         "id": "urn:ngm:class:variational-autoencoder",
@@ -184,16 +184,8 @@
         "label": "Rectified Flow Training"
       },
       {
-        "id": "urn:ngm:class:latent-diffusion",
-        "label": "Latent Video Diffusion"
-      },
-      {
         "id": "urn:ngm:class:spacetime-patch-tokenisation",
         "label": "Spacetime Patch Tokenisation"
-      },
-      {
-        "id": "urn:ngm:class:rectified-flow",
-        "label": "Rectified Flow Training"
       },
       {
         "id": "urn:ngm:class:score-based-generative-modelling",
@@ -256,14 +248,6 @@
       {
         "id": "urn:ngm:class:self-attention",
         "label": "Self Attention"
-      },
-      {
-        "id": "urn:ngm:class:variational-autoencoder",
-        "label": "3D Causal VAE"
-      },
-      {
-        "id": "urn:ngm:class:lora-adapter",
-        "label": "LoRA Adapter"
       }
     ],
     "supports": [
@@ -294,10 +278,6 @@
       {
         "id": "urn:ngm:class:video-game-cinematic",
         "label": "Video Game Cinematic"
-      },
-      {
-        "id": "urn:ngm:class:social-media-platform-infrastructure",
-        "label": "Social Media Short-form"
       },
       {
         "id": "urn:ngm:class:video-dubbing",
@@ -341,10 +321,6 @@
         "label": "Diffusion Model"
       },
       {
-        "id": "urn:ngm:class:synthetic-media",
-        "label": "Synthetic Media"
-      },
-      {
         "id": "urn:ngm:class:world-model",
         "label": "World Model"
       },
@@ -357,12 +333,8 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:generative-adversarial-networks",
-        "label": "Generative Adversarial Networks"
-      },
-      {
-        "id": "urn:ngm:class:generative-ai",
-        "label": "Generative AI"
+        "id": "urn:ngm:class:generative-adversarial-network",
+        "label": "Generative Adversarial Network"
       },
       {
         "id": "urn:ngm:class:stable-diffusion",
@@ -415,11 +387,6 @@
       "id": "urn:ngm:class:artificial-intelligence-core",
       "label": "Artificial Intelligence Core",
       "slug": "artificial-intelligence-core"
-    },
-    {
-      "id": "urn:ngm:class:machine-learning-discipline-models",
-      "label": "Machine Learning Models",
-      "slug": "machine-learning-discipline-models"
     },
     {
       "id": "urn:ngm:class:model",
@@ -642,6 +609,10 @@
         "label": "Privacy-Preserving Machine Learning"
       },
       {
+        "id": "urn:ngm:class:copyright",
+        "label": "Copyright"
+      },
+      {
         "id": "urn:ngm:class:decentralised-storage",
         "label": "Decentralised Storage"
       },
@@ -660,10 +631,6 @@
       {
         "id": "urn:ngm:class:ai-alignment",
         "label": "AI Alignment"
-      },
-      {
-        "id": "urn:ngm:class:compute-governance",
-        "label": "Compute Governance"
       }
     ],
     "uses": [
@@ -726,8 +693,8 @@
         "label": "Prompt Engineering"
       },
       {
-        "id": "urn:ngm:class:decentralized-ai",
-        "label": "Decentralized AI"
+        "id": "urn:ngm:class:decentralised-ai",
+        "label": "Decentralised Ai"
       },
       {
         "id": "urn:ngm:class:federated-learning",
@@ -752,8 +719,8 @@
         "label": "NIST AI Standards"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -1239,7 +1206,7 @@
       "label": "Synthetic Data Generation"
     },
     {
-      "slug": "transformer",
+      "slug": "transformer-architecture",
       "label": "Transformer"
     }
   ],
@@ -1277,8 +1244,8 @@
       "label": "Image Generation"
     },
     {
-      "slug": "micropayments",
-      "label": "Micropayments"
+      "slug": "micropayment",
+      "label": "Micropayment"
     },
     {
       "slug": "music-and-audio",
@@ -1333,5 +1300,217 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "openai-sora-world-simulators",
+      "rel": "reference",
+      "resource": "https://openai.com/index/video-generation-models-as-world-simulators/"
+    },
+    {
+      "id": "openai-sora-system-card",
+      "rel": "reference",
+      "resource": "https://openai.com/index/sora-system-card/"
+    },
+    {
+      "id": "sora-review-arxiv",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2402.17177"
+    },
+    {
+      "id": "sora-t2v-survey",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2405.10674"
+    },
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2006.11239"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2011.13456"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2207.12598"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2204.03458"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2209.14792"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2210.02303"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2210.02399"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2212.09748"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2403.03206"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2209.03003"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2310.05737"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1812.01717"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2311.15127"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2307.04725"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2401.12945"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2408.06072"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2412.03603"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2410.13720"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://deepmind.google/models/veo/"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://openai.com/index/sora-2/"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://help.openai.com/articles/20001152"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://www.bbc.com/news/articles/c3w3e467ewqo"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://blog.google/innovation-and-ai/products/veo-updates-flow/"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://ir.kuaishou.com/news-releases/news-release-details/kling-ai-launches-30-model-ushering-era-where-everyone-can-be/"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://runway.com/research/introducing-runway-gwm-1"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://github.com/Wan-Video/Wan2.2"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2311.17982"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2407.14505"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://deepmind.google/blog/genie-3-a-new-frontier-for-world-models/"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://runway.com/news/runway-partners-with-nvidia"
+    },
+    {
+      "id": "32",
+      "rel": "reference",
+      "resource": "https://runway.com/news/runway-partners-with-lionsgate"
+    },
+    {
+      "id": "33",
+      "rel": "reference",
+      "resource": "https://runway.com/news/company-news/runway-and-lionsgate-expand-partnership"
+    },
+    {
+      "id": "34",
+      "rel": "reference",
+      "resource": "https://www.synthesia.io/post/series-e-200-million-4-billion-valuation-future-work"
+    },
+    {
+      "id": "35",
+      "rel": "reference",
+      "resource": "https://www.ft.com/content/b977e8d4-664c-4ae4-8a8e-eb93bdf785ea"
+    },
+    {
+      "id": "36",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act"
+    },
+    {
+      "id": "37",
+      "rel": "reference",
+      "resource": "https://www.bakerbotts.com/thought-leadership/publications/2026/september/eu-ai-act-article-50-transparency-obligations-go-live"
+    },
+    {
+      "id": "38",
+      "rel": "standard",
+      "resource": "https://spec.c2pa.org/specifications/specifications/2.2/specs/C2PA_Specification"
+    },
+    {
+      "id": "39",
+      "rel": "standard",
+      "resource": "https://www.legislation.gov.uk/ukpga/2025/18/section/138/2026-02-06"
+    }
+  ]
 }

@@ -4,7 +4,7 @@ type: Class
 title: fast.ai
 resource: urn:ngm:class:fast-ai
 domain: artificial-intelligence
-description: fast.ai is a research lab, online course series, and open-source Python deep learning library founded by Jeremy Howard (former president and chief scientist of Kaggle, founder of FastMail and Optimal Decisions Group) and Rachel Thomas (UCSF / University of San Francisco data ics researcher), buil...
+description: fast.ai is an independent research and education organisation, founded in 2016 by Jeremy Howard and Rachel Thomas, that aims to make deep learning usable by people without specialist academic training. It is known for its free Practical Deep Learning for Coders courses, the open-source fastai library built on PyTorch, the nbdev notebook-driven development system, and the ULMFiT transfer-learning m
 maturity: established
 quality: 0.52
 is-a:
@@ -50,16 +50,14 @@ implements:
   - urn:ngm:class:learning-rate-schedule
   - urn:ngm:class:mixup
   - urn:ngm:class:label-smoothing
-  - urn:ngm:class:learning-rate-schedule
   - urn:ngm:class:discriminative-learning-rates
   - urn:ngm:class:frozen-unfrozen-fine-tuning
-  - urn:ngm:class:mixup
   - urn:ngm:class:test-time-augmentation
   - urn:ngm:class:layered-api-design
 contrastsWith:
   - urn:ngm:class:keras
   - urn:ngm:class:pytorch-lightning
-  - urn:ngm:class:transformers
+  - urn:ngm:class:transformer-architecture
   - urn:ngm:class:raw-pytorch
   - urn:ngm:class:tensor-flow
   - urn:ngm:class:mxnet
@@ -72,7 +70,7 @@ uses:
   - urn:ngm:class:u-net
   - urn:ngm:class:transformer-architecture
   - urn:ngm:class:convolutional-neural-network
-  - urn:ngm:class:resnet
+  - urn:ngm:class:residual-network
   - urn:ngm:class:cosine-annealing
 supports:
   - urn:ngm:class:collaborative-systems-modality-filtering
@@ -97,9 +95,9 @@ relatedTo:
   - urn:ngm:class:fasthtml
   - urn:ngm:class:claudette
   - urn:ngm:class:fsdp-qlora
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T01:00:00Z"}
 ---
 
 # fast.ai
 
-fast.ai is a research lab, online course series, and open-source Python deep learning library founded by Jeremy Howard (former president and chief scientist of Kaggle, founder of FastMail and Optimal Decisions Group) and Rachel Thomas (UCSF / University of San Francisco data ics researcher), buil...
+fast.ai is an independent research and education organisation, founded in 2016 by Jeremy Howard and Rachel Thomas, that aims to make deep learning usable by people without specialist academic training. It is known for its free Practical Deep Learning for Coders courses, the open-source fastai library built on PyTorch, the nbdev notebook-driven development system, and the ULMFiT transfer-learning method. Since November 2024 it has operated as part of the applied research company Answer.AI.

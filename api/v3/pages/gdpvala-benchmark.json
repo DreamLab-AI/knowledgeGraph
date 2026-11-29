@@ -49,10 +49,6 @@
       {
         "id": "urn:ngm:class:gpt",
         "label": "GPT"
-      },
-      {
-        "id": "urn:ngm:class:artificial-intelligence",
-        "label": "Artificial Intelligence"
       }
     ]
   },

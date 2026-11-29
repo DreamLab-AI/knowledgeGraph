@@ -20,15 +20,12 @@ requires:
   - urn:ngm:class:analog-to-digital-converter
   - urn:ngm:class:sampling-theory
   - urn:ngm:class:dsp-hardware
-  - urn:ngm:class:algorithms
-  - urn:ngm:class:sensors
 enables:
   - urn:ngm:class:neural-audio-enhancement
   - urn:ngm:class:spatial-audio
   - urn:ngm:class:computer-vision-video-analysis
   - urn:ngm:class:noise-cancellation
-  - urn:ngm:class:speech-recognition
-  - urn:ngm:class:neural-audio-enhancement
+  - urn:ngm:class:automatic-speech-recognition
 dependsOn:
   - urn:ngm:class:linear-algebra
   - urn:ngm:class:numerical-methods
@@ -38,11 +35,11 @@ bridgesTo:
   - urn:ngm:class:telecommunications
   - urn:ngm:class:radio-astronomy
 uses:
-  - urn:ngm:class:field-programmable-gate-array
-  - urn:ngm:class:graphics-processing-unit
+  - urn:ngm:class:fpga
+  - urn:ngm:class:gpu
 supports:
   - urn:ngm:class:machine-learning
-  - urn:ngm:class:real-time-systems
+  - urn:ngm:class:real-time
 partOf:
   - urn:ngm:class:signal-processing
 relatedTo:

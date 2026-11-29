@@ -4,7 +4,7 @@ type: Class
 title: Fine-Tuning
 resource: urn:ngm:class:fine-tuning
 domain: machine-learning
-description: The process of adapting a pre-trained model to a specific downstream task by continuing training on task-specific data, typically with a lower learning rate. Fine-tuning leverages knowledge acquired during pre-training whilst specialising the model for particular applications.
+description: Fine-tuning is the continuation of training on a [[Pre-Trained Model]] using a smaller, task-specific or behaviour-specific dataset, so that the model's general representations are adapted to a particular task, domain, style or set of preferences. It updates some or all of the model's weights, usually at a much lower learning rate and cost than pretraining, and is the standard route from a foundat
 maturity: emerging
 quality: 0.72
 is-a:
@@ -42,16 +42,16 @@ uses:
   - urn:ngm:class:learning-rate-schedule
   - urn:ngm:class:low-rank-adaptation
 partOf:
-  - urn:ngm:class:model-training-pipeline
+  - urn:ngm:class:training-pipeline
 relatedTo:
   - urn:ngm:class:ai-alignment
   - urn:ngm:class:overfitting
   - urn:ngm:class:knowledge-distillation
   - urn:ngm:class:model
   - urn:ngm:class:open-source
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Fine-Tuning
 
-The process of adapting a pre-trained model to a specific downstream task by continuing training on task-specific data, typically with a lower learning rate. Fine-tuning leverages knowledge acquired during pre-training whilst specialising the model for particular applications.
+Fine-tuning is the continuation of training on a [[Pre-Trained Model]] using a smaller, task-specific or behaviour-specific dataset, so that the model's general representations are adapted to a particular task, domain, style or set of preferences. It updates some or all of the model's weights, usually at a much lower learning rate and cost than pretraining, and is the standard route from a foundation model to a deployed system.

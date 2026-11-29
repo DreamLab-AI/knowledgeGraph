@@ -20,10 +20,8 @@ implements:
   - urn:ngm:class:end-to-end-encryption
 contrastsWith:
   - urn:ngm:class:transport-layer-security
-  - urn:ngm:class:transport-layer-security
 uses:
   - urn:ngm:class:end-to-end-encryption
-  - urn:ngm:class:transport-layer-security
   - urn:ngm:class:transport-layer-security
 supports:
   - urn:ngm:class:compliance

@@ -31,7 +31,7 @@ contrastsWith:
   - urn:ngm:class:proof-of-work
   - urn:ngm:class:centralised-exchange
 bridgesTo:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:governance
   - urn:ngm:class:lido-dao
 uses:

@@ -23,7 +23,7 @@ bridgesTo:
 uses:
   - urn:ngm:class:sampling-based-planning
 supports:
-  - urn:ngm:class:robot-manipulation
+  - urn:ngm:class:manipulation
 partOf:
   - urn:ngm:class:robotics
 relatedTo:

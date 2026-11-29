@@ -4,7 +4,7 @@
   "slug": "json-ld-context",
   "public": true,
   "classIri": "urn:ngm:class:json-data-interchange-format-ld-context",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
@@ -44,7 +44,7 @@
     "bridgesTo": [],
     "uses": [
       {
-        "id": "urn:ngm:class:json-data-interchange-format-ld-1-1",
+        "id": "urn:ngm:class:json-data-interchange-format-ld",
         "label": "JSON-LD 1.1"
       },
       {
@@ -170,12 +170,12 @@
         "label": "JSON"
       },
       {
-        "id": "urn:ngm:class:http",
-        "label": "HTTP"
-      },
-      {
         "id": "urn:ngm:class:rdf",
         "label": "RDF"
+      },
+      {
+        "id": "urn:ngm:class:http",
+        "label": "HTTP"
       },
       {
         "id": "urn:ngm:class:uri",
@@ -200,6 +200,14 @@
         "label": "Data Integrity"
       },
       {
+        "id": "urn:ngm:class:decentralised-identifier",
+        "label": "Decentralised Identifier"
+      },
+      {
+        "id": "urn:ngm:class:linked-data-platform",
+        "label": "Linked Data Platform"
+      },
+      {
         "id": "urn:ngm:class:ontology",
         "label": "Ontology"
       },
@@ -218,20 +226,16 @@
       {
         "id": "urn:ngm:class:knowledge-graph-construction",
         "label": "Knowledge Graph Construction"
-      },
-      {
-        "id": "urn:ngm:class:open-data",
-        "label": "Open Data"
-      },
-      {
-        "id": "urn:ngm:class:data-analytics",
-        "label": "Data Analytics"
       }
     ],
     "implements": [
       {
         "id": "urn:ngm:class:linked-data",
         "label": "Linked Data"
+      },
+      {
+        "id": "urn:ngm:class:owl2",
+        "label": "OWL2"
       },
       {
         "id": "urn:ngm:class:rdf",
@@ -254,6 +258,10 @@
       {
         "id": "urn:ngm:class:json-data-interchange-format-schema",
         "label": "JSON Schema"
+      },
+      {
+        "id": "urn:ngm:class:n-triples",
+        "label": "N-Triples"
       },
       {
         "id": "urn:ngm:class:rdf-xml",
@@ -282,8 +290,16 @@
     ],
     "bridgesTo": [
       {
+        "id": "urn:ngm:class:decentralised-identifier",
+        "label": "Decentralised Identifier"
+      },
+      {
         "id": "urn:ngm:class:decentralised-identity",
         "label": "Decentralised Identity"
+      },
+      {
+        "id": "urn:ngm:class:knowledge-graph-embedding",
+        "label": "Knowledge Graph Embedding"
       },
       {
         "id": "urn:ngm:class:schema-org",
@@ -294,27 +310,23 @@
         "label": "Search Engine Optimisation"
       },
       {
+        "id": "urn:ngm:class:verifiable-credentials",
+        "label": "Verifiable Credential"
+      },
+      {
         "id": "urn:ngm:class:w3c-recommendation",
         "label": "W3C Recommendation"
       },
       {
         "id": "urn:ngm:class:entity-linking",
         "label": "Entity Linking"
-      },
-      {
-        "id": "urn:ngm:class:knowledge-representation",
-        "label": "Knowledge Representation"
-      },
-      {
-        "id": "urn:ngm:class:retrieval-augmented-generation",
-        "label": "Retrieval-Augmented Generation"
-      },
-      {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
       }
     ],
     "uses": [
+      {
+        "id": "urn:ngm:class:context-document",
+        "label": "Context Document"
+      },
       {
         "id": "urn:ngm:class:json",
         "label": "JSON"
@@ -324,12 +336,12 @@
         "label": "N-Quads"
       },
       {
-        "id": "urn:ngm:class:schema-org",
-        "label": "Schema.org"
+        "id": "urn:ngm:class:rdf-dataset",
+        "label": "RDF Dataset"
       },
       {
-        "id": "urn:ngm:class:json-data-interchange-format-ld",
-        "label": "JSON-LD"
+        "id": "urn:ngm:class:schema-org",
+        "label": "Schema.org"
       },
       {
         "id": "urn:ngm:class:owl",
@@ -338,6 +350,10 @@
       {
         "id": "urn:ngm:class:turtle",
         "label": "Turtle"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -388,8 +404,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -398,32 +414,32 @@
         "label": "ActivityPub"
       },
       {
+        "id": "urn:ngm:class:federation-surface",
+        "label": "Federation Surface"
+      },
+      {
+        "id": "urn:ngm:class:linked-data-encoder",
+        "label": "Linked Data Encoder"
+      },
+      {
         "id": "urn:ngm:class:owl",
         "label": "OWL"
+      },
+      {
+        "id": "urn:ngm:class:schema-org",
+        "label": "Schema.org"
       },
       {
         "id": "urn:ngm:class:shacl",
         "label": "SHACL"
       },
       {
+        "id": "urn:ngm:class:solid",
+        "label": "Solid Protocol"
+      },
+      {
         "id": "urn:ngm:class:sparql",
         "label": "SPARQL"
-      },
-      {
-        "id": "urn:ngm:class:dbpedia",
-        "label": "DBpedia"
-      },
-      {
-        "id": "urn:ngm:class:dublin-core",
-        "label": "Dublin Core"
-      },
-      {
-        "id": "urn:ngm:class:ontology",
-        "label": "Ontology"
-      },
-      {
-        "id": "urn:ngm:class:wikidata",
-        "label": "Wikidata"
       }
     ]
   },
@@ -432,14 +448,6 @@
     {
       "slug": "federation-surface",
       "label": "Federation Surface"
-    },
-    {
-      "slug": "federation-surface",
-      "label": "Federation Surface"
-    },
-    {
-      "slug": "linked-data-encoder",
-      "label": "Linked Data Encoder"
     },
     {
       "slug": "linked-data-encoder",

@@ -201,12 +201,12 @@
     ],
     "supports": [
       {
-        "id": "urn:ngm:class:ai-inference",
-        "label": "Efficient Inference"
-      },
-      {
         "id": "urn:ngm:class:edge-ai",
         "label": "Edge AI"
+      },
+      {
+        "id": "urn:ngm:class:inference",
+        "label": "Efficient Inference"
       },
       {
         "id": "urn:ngm:class:tiny-ml",
@@ -237,10 +237,6 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
       },
@@ -251,14 +247,18 @@
       {
         "id": "urn:ngm:class:ai-technique",
         "label": "AI Technique"
+      },
+      {
+        "id": "urn:ngm:class:responsible-ai",
+        "label": "Responsible AI"
       }
     ]
   },
   "wikilinks": [],
   "backlinks": [
     {
-      "slug": "audio-signal-processing",
-      "label": "Audio Signal Processing"
+      "slug": "audio-processing",
+      "label": "Audio Processing"
     }
   ],
   "reviewBinding": {

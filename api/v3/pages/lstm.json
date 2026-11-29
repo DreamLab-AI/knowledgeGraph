@@ -56,12 +56,16 @@
       {
         "id": "urn:ngm:class:gradient-descent",
         "label": "Gradient Descent"
+      },
+      {
+        "id": "urn:ngm:class:deep-learning",
+        "label": "Deep Learning"
       }
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       },
       {
         "id": "urn:ngm:class:machine-translation",
@@ -72,20 +76,24 @@
         "label": "Time Series Forecasting"
       },
       {
-        "id": "urn:ngm:class:language-modelling",
-        "label": "Language Modelling"
+        "id": "urn:ngm:class:language-modeling",
+        "label": "Language Modeling"
       },
       {
         "id": "urn:ngm:class:handwriting-recognition",
         "label": "Handwriting Recognition"
+      },
+      {
+        "id": "urn:ngm:class:natural-language-processing",
+        "label": "Natural Language Processing"
       }
     ],
     "dependsOn": [],
     "implements": [],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
         "id": "urn:ngm:class:gated-recurrent-unit",
@@ -94,6 +102,10 @@
       {
         "id": "urn:ngm:class:vanilla-rnn",
         "label": "Vanilla RNN"
+      },
+      {
+        "id": "urn:ngm:class:attention-mechanism",
+        "label": "Attention Mechanism"
       }
     ],
     "bridgesTo": [
@@ -118,10 +130,6 @@
       {
         "id": "urn:ngm:class:tanh-activation",
         "label": "Tanh Activation"
-      },
-      {
-        "id": "urn:ngm:class:dropout",
-        "label": "Dropout Regularisation"
       }
     ],
     "supports": [],
@@ -134,6 +142,14 @@
       {
         "id": "urn:ngm:class:sequence-modelling",
         "label": "Sequence Modelling"
+      },
+      {
+        "id": "urn:ngm:class:recurrent-neural-network",
+        "label": "Recurrent Neural Network"
+      },
+      {
+        "id": "urn:ngm:class:ai-model-architecture",
+        "label": "AI Model Architecture"
       }
     ],
     "relatedTo": [
@@ -154,8 +170,8 @@
         "label": "Natural Language Processing"
       },
       {
-        "id": "urn:ngm:class:encoder-decoder",
-        "label": "Encoder-Decoder"
+        "id": "urn:ngm:class:ai-model-architecture",
+        "label": "AI Model Architecture"
       }
     ]
   },
@@ -191,10 +207,6 @@
         "label": "Hidden State"
       },
       {
-        "id": "urn:ngm:class:long-short-term-memory",
-        "label": "Long Short Term Memory"
-      },
-      {
         "id": "urn:ngm:class:autoencoder",
         "label": "Autoencoder"
       },
@@ -209,6 +221,10 @@
       {
         "id": "urn:ngm:class:mixture-of-experts",
         "label": "Mixture of Experts"
+      },
+      {
+        "id": "urn:ngm:class:recurrent-neural-network",
+        "label": "Recurrent Neural Network"
       }
     ],
     "requires": [
@@ -235,18 +251,6 @@
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:automatic-speech-recognition",
-        "label": "Automatic Speech Recognition"
-      },
-      {
-        "id": "urn:ngm:class:language-modeling",
-        "label": "Language Modeling"
-      },
-      {
-        "id": "urn:ngm:class:natural-language-processing",
-        "label": "Natural Language Processing"
-      },
-      {
         "id": "urn:ngm:class:fine-tuning",
         "label": "Fine-Tuning"
       },
@@ -265,6 +269,14 @@
       {
         "id": "urn:ngm:class:intelligent-automation",
         "label": "Intelligent Automation"
+      },
+      {
+        "id": "urn:ngm:class:personalisation",
+        "label": "Personalisation"
+      },
+      {
+        "id": "urn:ngm:class:predictive-analytics",
+        "label": "Predictive Analytics"
       }
     ],
     "dependsOn": [
@@ -293,12 +305,12 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:neuromorphic-computing",
-        "label": "Neuromorphic Computing"
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       },
       {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
+        "id": "urn:ngm:class:neuromorphic-computing",
+        "label": "Neuromorphic Computing"
       },
       {
         "id": "urn:ngm:class:blockchain",
@@ -358,16 +370,20 @@
       "label": "Backpropagation"
     },
     {
-      "slug": "speech-recognition",
-      "label": "Speech Recognition"
+      "slug": "automatic-speech-recognition",
+      "label": "Automatic Speech Recognition"
     },
     {
-      "slug": "transformer",
+      "slug": "transformer-architecture",
       "label": "Transformer"
     },
     {
       "slug": "recurrent-neural-network",
       "label": "Recurrent Neural Network"
+    },
+    {
+      "slug": "metaverse",
+      "label": "MetaverseDomain"
     }
   ],
   "backlinks": [
@@ -380,8 +396,12 @@
       "label": "anomaly detection"
     },
     {
-      "slug": "attention-mechanisms",
-      "label": "Attention Mechanisms"
+      "slug": "attention-mechanism",
+      "label": "Attention Mechanism"
+    },
+    {
+      "slug": "attention-weight",
+      "label": "Attention Weight"
     },
     {
       "slug": "predictive-maintenance",
@@ -392,16 +412,20 @@
       "label": "Recurrent Neural Network"
     },
     {
+      "slug": "semantic-role-labelling",
+      "label": "Semantic Role Labelling"
+    },
+    {
       "slug": "time-series-forecasting",
       "label": "Time Series Forecasting"
     },
     {
-      "slug": "transformers",
-      "label": "Transformers"
+      "slug": "transformer-architecture",
+      "label": "Transformer Architecture"
     },
     {
-      "slug": "variational-autoencoders",
-      "label": "Variational Autoencoders"
+      "slug": "variational-autoencoder",
+      "label": "Variational Autoencoder"
     }
   ],
   "reviewBinding": {

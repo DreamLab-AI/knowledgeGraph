@@ -4,11 +4,11 @@ type: Class
 title: Cross Chain Asset Transfer
 resource: urn:ngm:class:cross-chain-asset-transfer
 domain: blockchain
-description: Cross-chain asset transfer is the cryptographic and protocol-level process of moving digital assets — cryptocurrencies, fungible tokens, or non-fungible tokens — from one blockchain network to a distinct, independent blockchain network while preserving the asset's economic properties and enforcing integrity guarantees across the transfer. Because independent blockchains maintain no shared global s
+description: Cross-chain asset transfer is the movement of a cryptocurrency, token or non-fungible token from one independent blockchain to another so that the asset's economic identity survives the move. Because chains share no global state, a transfer needs a protocol that removes or burns the asset on the source chain and creates or releases it on the destination, keeping total supply conserved. Designs ran
 maturity: emerging
 quality: 0.74
 is-a:
-  - urn:ngm:class:cross-chain-interoperability
+  - urn:ngm:class:blockchain-interoperability
 requires:
   - urn:ngm:class:consensus-mechanism
   - urn:ngm:class:cryptographic-proof
@@ -43,9 +43,9 @@ relatedTo:
   - urn:ngm:class:layer-2-scaling
   - urn:ngm:class:rollup
   - urn:ngm:class:token-standard
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:27:59Z"}
 ---
 
 # Cross Chain Asset Transfer
 
-Cross-chain asset transfer is the cryptographic and protocol-level process of moving digital assets — cryptocurrencies, fungible tokens, or non-fungible tokens — from one blockchain network to a distinct, independent blockchain network while preserving the asset's economic properties and enforcing integrity guarantees across the transfer. Because independent blockchains maintain no shared global state, protocols must ensure that an asset locked or burned on the source chain is atomically minted or released on the destination chain, preventing double-spend and maintaining supply conservation. Implementations range from hash time-locked contracts (HTLCs) and lock-and-mint bridge contracts overseen by validator committees to native inter-blockchain communication protocols (IBC) and zero-knowledge proof-based verification bridges that eliminate trusted attestors entirely.
+Cross-chain asset transfer is the movement of a cryptocurrency, token or non-fungible token from one independent blockchain to another so that the asset's economic identity survives the move. Because chains share no global state, a transfer needs a protocol that removes or burns the asset on the source chain and creates or releases it on the destination, keeping total supply conserved. Designs range from hash-locked swaps and custodial bridges to light-client and zero-knowledge verification.

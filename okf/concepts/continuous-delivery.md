@@ -16,7 +16,7 @@ enables:
   - urn:ngm:class:microservices
   - urn:ngm:class:cloud-native
 dependsOn:
-  - urn:ngm:class:testing
+  - urn:ngm:class:software-testing
   - urn:ngm:class:monitoring
 uses:
   - urn:ngm:class:kubernetes

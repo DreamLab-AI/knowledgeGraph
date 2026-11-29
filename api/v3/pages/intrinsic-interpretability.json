@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "The inherent transparency and understandability of a machine learning model's architecture and decision-making process, achieved through model design rather than external explanation techniques, enabling direct human comprehension without additional interpretability methods.",
+  "definition": "Intrinsic interpretability is the property of a machine learning model whose structure is itself understandable to people, so that its predictions can be traced and checked without a separate explanation method. It is achieved by choosing or constraining the model class at design time, for example sparse linear models, small trees, rule lists or additive models, and stands in contrast to explaining an opaque model after training.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-governance-and-ethics",
@@ -125,8 +125,8 @@
     "standardizedBy": [],
     "partOf": [
       {
-        "id": "urn:ngm:class:model-interpretability",
-        "label": "Model Interpretability"
+        "id": "urn:ngm:class:interpretability",
+        "label": "Interpretability"
       },
       {
         "id": "urn:ngm:class:interpretable-ai",
@@ -167,10 +167,6 @@
         "label": "AI Ethics"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
-      },
-      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
       },
@@ -189,6 +185,10 @@
       {
         "id": "urn:ngm:class:algorithmic-accountability",
         "label": "Algorithmic Accountability"
+      },
+      {
+        "id": "urn:ngm:class:algorithmic-bias",
+        "label": "Algorithmic Bias"
       }
     ],
     "requires": [
@@ -255,8 +255,8 @@
         "label": "AI Governance Framework"
       },
       {
-        "id": "urn:ngm:class:ai-transparency-framework",
-        "label": "Ai Transparency Framework"
+        "id": "urn:ngm:class:transparency",
+        "label": "Transparency"
       },
       {
         "id": "urn:ngm:class:ai-governance",
@@ -298,8 +298,8 @@
       "label": "MetaverseDomain"
     },
     {
-      "slug": "model-interpretability",
-      "label": "Model Interpretability"
+      "slug": "interpretability",
+      "label": "Interpretability"
     },
     {
       "slug": "model-transparency",
@@ -316,12 +316,16 @@
       "label": "Explainable AI"
     },
     {
+      "slug": "interpretability",
+      "label": "Interpretability"
+    },
+    {
       "slug": "interpretable-ai",
       "label": "Interpretable AI"
     },
     {
-      "slug": "model-interpretability",
-      "label": "Model Interpretability"
+      "slug": "opaque-ai",
+      "label": "Opaque AI"
     },
     {
       "slug": "post-hoc-explanation",
@@ -332,5 +336,97 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/1606.03490"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s42256-019-0048-x"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://jmlr.csail.mit.edu/papers/v18/17-716.html"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://interpret.ml/docs/ebm"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://ar5iv.labs.arxiv.org/html/1909.09223"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://github.com/interpretml/interpret"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://proceedings.neurips.cc/paper_files/paper/2021/hash/251bd0442dfcc53b5a761e050f8022b8-Abstract.html"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://proceedings.mlr.press/v119/koh20a/koh20a.pdf"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/2783258.2788613"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.federalreserve.gov/boarddocs/srletters/2011/sr1107a1.pdf"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://www.legislation.gov.uk/eur/2016/679/article/22/adopted?view=plain"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://publications.europa.eu/resource/cellar/acd82fb9-94e3-11ee-b164-01aa75ed71a1.0010.05/DOC_1"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://curia.europa.eu/site/upload/docs/application/pdf/2025-02/cp250022en.pdf"
+    },
+    {
+      "id": "14",
+      "rel": "standard",
+      "resource": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-13"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/navigating-ai-act"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://standards.ieee.org/beyond-standards/how-to-make-autonomous-systems-more-transparent-and-trustworthy/"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://ar5iv.labs.arxiv.org/html/1810.03993"
+    }
+  ]
 }

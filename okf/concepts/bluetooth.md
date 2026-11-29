@@ -9,7 +9,6 @@ maturity: established
 quality: 0.6
 is-a:
   - urn:ngm:class:infra-network-and-comms
-  - urn:ngm:class:owl-thing
 enables:
   - urn:ngm:class:bluetooth-low-energy
 bridgesTo:

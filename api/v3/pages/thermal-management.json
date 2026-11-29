@@ -272,8 +272,8 @@
         "label": "Task Scheduling"
       },
       {
-        "id": "urn:ngm:class:actuators",
-        "label": "Actuators"
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
       }
     ],
     "enables": [
@@ -504,8 +504,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       },
       {
         "id": "urn:ngm:class:ieee-std-730",
@@ -574,6 +574,10 @@
     {
       "slug": "mechanical-component",
       "label": "Mechanical Component"
+    },
+    {
+      "slug": "processor",
+      "label": "Processor"
     },
     {
       "slug": "robot-hardware",

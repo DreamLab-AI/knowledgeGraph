@@ -24,7 +24,6 @@ enables:
   - urn:ngm:class:embodied-presence
   - urn:ngm:class:gesture-recognition
   - urn:ngm:class:foveated-rendering
-  - urn:ngm:class:gesture-recognition
   - urn:ngm:class:user-identification
 bridgesTo:
   - urn:ngm:class:sc-interaction

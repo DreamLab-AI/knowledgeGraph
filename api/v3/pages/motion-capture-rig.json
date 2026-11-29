@@ -28,8 +28,8 @@
   "relationships": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:imu-sensors",
-        "label": "IMU Sensors"
+        "id": "urn:ngm:class:inertial-measurement-unit",
+        "label": "Inertial Measurement Unit"
       },
       {
         "id": "urn:ngm:class:calibration-target",
@@ -242,8 +242,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       }
     ],
     "contrastsWith": [
@@ -401,8 +401,8 @@
       "label": "High-Speed Networking"
     },
     {
-      "slug": "imu-sensors",
-      "label": "IMU Sensors"
+      "slug": "inertial-measurement-unit",
+      "label": "Inertial Measurement Unit"
     },
     {
       "slug": "iso-iec-17820",

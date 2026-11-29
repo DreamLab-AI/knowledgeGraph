@@ -10,8 +10,8 @@ quality: 0.8
 is-a:
   - urn:ngm:class:cryptographic-infrastructure
 enables:
-  - urn:ngm:class:self-sovereign-identity-ssi
-  - urn:ngm:class:decentralized-identity-did
+  - urn:ngm:class:self-sovereign-identity
+  - urn:ngm:class:decentralised-identity
 uses:
   - urn:ngm:class:verifiable-credentials
   - urn:ngm:class:bitstring-status-list

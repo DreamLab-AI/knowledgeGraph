@@ -84,10 +84,6 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:design-thinking",
-        "label": "Design Thinking"
-      },
-      {
         "id": "urn:ngm:class:product-design",
         "label": "Product Design"
       }

@@ -4,7 +4,7 @@ type: Class
 title: Hydraulic Actuator
 resource: urn:ngm:class:hydraulic-actuator
 domain: robotics
-description: HydraulicActuator is a mechanical transduction device that converts the energy stored in pressurised hydraulic fluid into controlled mechanical work—linear force and stroke via hydraulic cylinders, continuous rotational torque and speed via hydraulic motors, or limited angular displacement via ro...
+description: A hydraulic actuator is a device that converts the energy of pressurised liquid into mechanical work. It takes the form of a linear cylinder, a continuously rotating motor or a limited-angle rotary vane unit. Because liquids are nearly incompressible and operate at high pressure, hydraulic actuators deliver very large forces from compact, lightweight units. They are used in heavy machinery, aircra
 maturity: established
 quality: 0.52
 is-a:
@@ -22,7 +22,6 @@ hasPart:
   - urn:ngm:class:servo-valve
   - urn:ngm:class:hydraulic-cylinder
   - urn:ngm:class:hydraulic-pump
-  - urn:ngm:class:cryptographic-accumulator
   - urn:ngm:class:pressure-relief-valve
   - urn:ngm:class:hydraulic-reservoir
   - urn:ngm:class:hydraulic-manifold
@@ -31,7 +30,6 @@ requires:
   - urn:ngm:class:servo-control
   - urn:ngm:class:hydraulic-power-unit
   - urn:ngm:class:pressurised-fluid-supply
-  - urn:ngm:class:servo-control
   - urn:ngm:class:hydraulic-fluid
   - urn:ngm:class:seal-system
   - urn:ngm:class:return-filter
@@ -43,12 +41,8 @@ enables:
   - urn:ngm:class:industrial-automation
   - urn:ngm:class:legged-locomotion
   - urn:ngm:class:teleoperation
-  - urn:ngm:class:legged-locomotion
-  - urn:ngm:class:manipulation
   - urn:ngm:class:flight-simulation
   - urn:ngm:class:exoskeleton-actuation
-  - urn:ngm:class:force-control
-  - urn:ngm:class:industrial-automation
   - urn:ngm:class:deep-sea-robotics
 dependsOn:
   - urn:ngm:class:fluid-mechanics
@@ -62,12 +56,9 @@ implements:
   - urn:ngm:class:position-control
   - urn:ngm:class:impedance-control
   - urn:ngm:class:proportional-control
-  - urn:ngm:class:series-elastic-actuation
+  - urn:ngm:class:series-elastic-actuator
   - urn:ngm:class:pascal-law-actuation
-  - urn:ngm:class:position-control
-  - urn:ngm:class:impedance-control
   - urn:ngm:class:electrohydrostatic-drive
-  - urn:ngm:class:proportional-control
 contrastsWith:
   - urn:ngm:class:electric-bldc-actuator
   - urn:ngm:class:pneumatic-actuator
@@ -81,7 +72,6 @@ uses:
   - urn:ngm:class:pid-control
   - urn:ngm:class:proportional-valve
   - urn:ngm:class:impedance-control
-  - urn:ngm:class:servo-valve
   - urn:ngm:class:linear-variable-differential-transformer
   - urn:ngm:class:differential-pressure-sensing
 supports:
@@ -91,7 +81,6 @@ supports:
   - urn:ngm:class:iit-hyq-family
   - urn:ngm:class:sarcos-guardian-xo
   - urn:ngm:class:darpa-robotics-challenge
-  - urn:ngm:class:legged-locomotion
   - urn:ngm:class:nuclear-remote-handling
 standardizedBy:
   - urn:ngm:class:iso-4413-hydraulics-safety
@@ -103,14 +92,14 @@ relatedTo:
   - urn:ngm:class:exoskeleton
   - urn:ngm:class:industrial-robotics
   - urn:ngm:class:legged-robotics
-  - urn:ngm:class:ai-agent-system
+  - urn:ngm:class:ai-agent
   - urn:ngm:class:digital-twin
   - urn:ngm:class:humanoid-robot
   - urn:ngm:class:construction-robotics
   - urn:ngm:class:subsea-robotics
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:12:19Z"}
 ---
 
 # Hydraulic Actuator
 
-HydraulicActuator is a mechanical transduction device that converts the energy stored in pressurised hydraulic fluid into controlled mechanical work—linear force and stroke via hydraulic cylinders, continuous rotational torque and speed via hydraulic motors, or limited angular displacement via ro...
+A hydraulic actuator is a device that converts the energy of pressurised liquid into mechanical work. It takes the form of a linear cylinder, a continuously rotating motor or a limited-angle rotary vane unit. Because liquids are nearly incompressible and operate at high pressure, hydraulic actuators deliver very large forces from compact, lightweight units. They are used in heavy machinery, aircraft, simulators, legged robots and remote-handling equipment, where force density and robustness matter more than quietness or cleanliness.

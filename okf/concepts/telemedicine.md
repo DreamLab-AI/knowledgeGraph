@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Telemedicine
 resource: urn:ngm:class:telemedicine
-domain: ai
+domain: artificial-intelligence
 description: Telemedicine is the delivery of clinical healthcare services — including diagnosis, consultation, monitoring, and treatment guidance — at a distance using telecommunications technology such as video conferencing, secure messaging, and remote sensing devices. It encompasses synchronous consultations (live video visits), asynchronous store-and-forward exchanges (images, test results), and remote pat
 maturity: established
 quality: 0.8

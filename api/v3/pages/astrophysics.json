@@ -37,12 +37,7 @@
     "supports": [],
     "standardizedBy": [],
     "partOf": [],
-    "relatedTo": [
-      {
-        "id": "urn:ngm:class:astronomy",
-        "label": "Astronomy"
-      }
-    ]
+    "relatedTo": []
   },
   "inferredSuperClasses": [
     {
@@ -77,7 +72,12 @@
     ]
   },
   "wikilinks": [],
-  "backlinks": [],
+  "backlinks": [
+    {
+      "slug": "fluid-dynamics",
+      "label": "Fluid Dynamics"
+    }
+  ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,

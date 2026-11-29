@@ -4,18 +4,18 @@
   "slug": "control-net-conditioning",
   "public": true,
   "classIri": "urn:ngm:class:control-net-conditioning",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "ControlNet conditioning is a technique that augments a pretrained diffusion model with an auxiliary network so generation can be steered by spatial control signals such as edge maps, depth, pose, or segmentation. The ControlNet branch copies the encoder of the base model and injects conditioning through zero-initialised connections, preserving the original weights while adding controllability. It gives image-generation pipelines precise structural control without retraining the base model.",
+  "definition": "ControlNet conditioning is a method of adding spatial control to a pretrained text-to-image diffusion model. A trainable copy of the network's encoder reads a structural input such as an edge map, depth map or pose skeleton, and feeds its features into the frozen original through zero-initialised convolutions. The base model keeps its learned image prior, while the generated image follows the supplied layout alongside the text prompt.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:generative-model",
@@ -270,10 +270,6 @@
         "label": "DWPose"
       },
       {
-        "id": "urn:ngm:class:midas",
-        "label": "MiDaS Depth Estimation"
-      },
-      {
         "id": "urn:ngm:class:midas-depth-estimation",
         "label": "MiDaS Depth Estimation"
       },
@@ -320,7 +316,7 @@
         "label": "Fooocus"
       },
       {
-        "id": "urn:ngm:class:animatediff",
+        "id": "urn:ngm:class:temporal-motion-diffusion-adapter",
         "label": "AnimateDiff"
       },
       {
@@ -340,10 +336,6 @@
     ],
     "partOf": [],
     "relatedTo": [
-      {
-        "id": "urn:ngm:class:control-net",
-        "label": "ControlNet"
-      },
       {
         "id": "urn:ngm:class:control-net-and-similar-spatial-conditioning-systems",
         "label": "ControlNet and Similar Spatial Conditioning Systems"
@@ -365,7 +357,7 @@
         "label": "Semantic Segmentation"
       },
       {
-        "id": "urn:ngm:class:animatediff",
+        "id": "urn:ngm:class:temporal-motion-diffusion-adapter",
         "label": "AnimateDiff"
       },
       {
@@ -457,10 +449,6 @@
         "label": "Conditioning Signal"
       },
       {
-        "id": "urn:ngm:class:adapter-tuning",
-        "label": "Adapter Tuning"
-      },
-      {
         "id": "urn:ngm:class:classifier-free-guidance",
         "label": "Classifier-Free Guidance"
       },
@@ -471,10 +459,6 @@
       {
         "id": "urn:ngm:class:conditional-image-generation",
         "label": "Conditional Image Generation"
-      },
-      {
-        "id": "urn:ngm:class:spatial-conditioning",
-        "label": "Spatial Conditioning"
       }
     ]
   },
@@ -493,6 +477,11 @@
       "id": "urn:ngm:class:artificial-intelligence",
       "label": "Artificial Intelligence",
       "slug": "artificial-intelligence"
+    },
+    {
+      "id": "urn:ngm:class:cross-modal-conditioning",
+      "label": "Cross-Modal Conditioning",
+      "slug": "cross-modal-conditioning"
     },
     {
       "id": "urn:ngm:class:deep-learning",
@@ -520,6 +509,11 @@
       "slug": "artificial-intelligence-core"
     },
     {
+      "id": "urn:ngm:class:attention-mechanism",
+      "label": "Attention Mechanism",
+      "slug": "attention-mechanism"
+    },
+    {
       "id": "urn:ngm:class:foundation-model",
       "label": "Foundation Model",
       "slug": "foundation-model"
@@ -528,6 +522,11 @@
       "id": "urn:ngm:class:model-architecture",
       "label": "Model Architecture",
       "slug": "model-architecture"
+    },
+    {
+      "id": "urn:ngm:class:multimodal-ai-architecture-learning",
+      "label": "Multimodal Learning",
+      "slug": "multimodal-ai-architecture-learning"
     },
     {
       "id": "urn:ngm:class:neural-network",
@@ -550,6 +549,11 @@
       "slug": "mathematical-foundations"
     },
     {
+      "id": "urn:ngm:class:neural-network-component",
+      "label": "Neural Network Component",
+      "slug": "neural-network-component"
+    },
+    {
       "id": "urn:ngm:class:pre-trained-model",
       "label": "Pre-Trained Model",
       "slug": "pre-trained-model"
@@ -558,11 +562,6 @@
       "id": "urn:ngm:class:system-architecture",
       "label": "System Architecture",
       "slug": "system-architecture"
-    },
-    {
-      "id": "urn:ngm:class:machine-learning-discipline-models",
-      "label": "Machine Learning Models",
-      "slug": "machine-learning-discipline-models"
     },
     {
       "id": "urn:ngm:class:mathematical-science",
@@ -612,6 +611,10 @@
         "label": "Autoencoder"
       },
       {
+        "id": "urn:ngm:class:autoregressive-model",
+        "label": "Autoregressive Model"
+      },
+      {
         "id": "urn:ngm:class:deep-generative-model",
         "label": "Deep Generative Model"
       },
@@ -634,10 +637,6 @@
       {
         "id": "urn:ngm:class:normalising-flow",
         "label": "Normalising Flow"
-      },
-      {
-        "id": "urn:ngm:class:variational-autoencoder",
-        "label": "Variational Autoencoder"
       }
     ],
     "requires": [
@@ -688,6 +687,10 @@
         "label": "Data Augmentation"
       },
       {
+        "id": "urn:ngm:class:generative-ai",
+        "label": "Generative AI"
+      },
+      {
         "id": "urn:ngm:class:text-generation",
         "label": "Text Generation"
       },
@@ -702,13 +705,13 @@
       {
         "id": "urn:ngm:class:multi-task-learning",
         "label": "Multi Task Learning"
-      },
-      {
-        "id": "urn:ngm:class:few-shot-learning",
-        "label": "Few-Shot Learning"
       }
     ],
     "dependsOn": [
+      {
+        "id": "urn:ngm:class:backpropagation",
+        "label": "Backpropagation"
+      },
       {
         "id": "urn:ngm:class:deep-learning",
         "label": "Deep Learning"
@@ -720,10 +723,6 @@
       {
         "id": "urn:ngm:class:unsupervised-learning",
         "label": "Unsupervised Learning"
-      },
-      {
-        "id": "urn:ngm:class:backpropagation",
-        "label": "Backpropagation"
       },
       {
         "id": "urn:ngm:class:gradient-descent",
@@ -744,36 +743,36 @@
     ],
     "implements": [
       {
-        "id": "urn:ngm:class:weighted-feature-addition",
-        "label": "Weighted Feature Addition"
-      },
-      {
-        "id": "urn:ngm:class:reinforcement-learning",
-        "label": "Reinforcement Learning"
-      },
-      {
         "id": "urn:ngm:class:self-supervised-learning",
         "label": "Self-Supervised Learning"
-      },
-      {
-        "id": "urn:ngm:class:supervised-learning",
-        "label": "Supervised Learning"
       },
       {
         "id": "urn:ngm:class:unsupervised-learning",
         "label": "Unsupervised Learning"
       },
       {
+        "id": "urn:ngm:class:weighted-feature-addition",
+        "label": "Weighted Feature Addition"
+      },
+      {
+        "id": "urn:ngm:class:generative-ai",
+        "label": "Generative AI"
+      },
+      {
+        "id": "urn:ngm:class:multimodal-ai-architecture-learning",
+        "label": "Multimodal Learning"
+      },
+      {
+        "id": "urn:ngm:class:reinforcement-learning",
+        "label": "Reinforcement Learning"
+      },
+      {
+        "id": "urn:ngm:class:supervised-learning",
+        "label": "Supervised Learning"
+      },
+      {
         "id": "urn:ngm:class:adam-optimiser",
         "label": "AdamW"
-      },
-      {
-        "id": "urn:ngm:class:backpropagation",
-        "label": "Backpropagation"
-      },
-      {
-        "id": "urn:ngm:class:causal-language-modelling",
-        "label": "Causal Language Modelling"
       }
     ],
     "contrastsWith": [
@@ -794,8 +793,8 @@
         "label": "Knowledge Distillation"
       },
       {
-        "id": "urn:ngm:class:multitask-learning",
-        "label": "Multitask Learning"
+        "id": "urn:ngm:class:multi-task-learning",
+        "label": "Multi Task Learning"
       },
       {
         "id": "urn:ngm:class:training-from-scratch",
@@ -812,39 +811,43 @@
     ],
     "bridgesTo": [
       {
+        "id": "urn:ngm:class:artificial-intelligence",
+        "label": "Artificial Intelligence"
+      },
+      {
+        "id": "urn:ngm:class:c2-pa",
+        "label": "C2PA"
+      },
+      {
         "id": "urn:ngm:class:content-creation",
         "label": "Content Creation"
       },
       {
-        "id": "urn:ngm:class:edge-ai",
-        "label": "Edge AI"
+        "id": "urn:ngm:class:copyright",
+        "label": "Copyright"
       },
       {
-        "id": "urn:ngm:class:federated-learning",
-        "label": "Federated Learning"
+        "id": "urn:ngm:class:diffusion-model",
+        "label": "Diffusion Model"
       },
       {
-        "id": "urn:ngm:class:computer-vision",
-        "label": "Computer Vision"
+        "id": "urn:ngm:class:eu-ai-act",
+        "label": "EU AI Act"
       },
       {
-        "id": "urn:ngm:class:natural-language-processing",
-        "label": "Natural Language Processing"
+        "id": "urn:ngm:class:generative-adversarial-network",
+        "label": "Generative Adversarial Network"
       },
       {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
-      },
-      {
-        "id": "urn:ngm:class:multimodal-model",
-        "label": "Multimodal Model"
-      },
-      {
-        "id": "urn:ngm:class:style-transfer",
-        "label": "Style Transfer"
       }
     ],
     "uses": [
+      {
+        "id": "urn:ngm:class:maximum-likelihood-estimation",
+        "label": "Maximum Likelihood Estimation"
+      },
       {
         "id": "urn:ngm:class:low-rank-decomposition",
         "label": "Low-Rank Decomposition"
@@ -854,7 +857,7 @@
         "label": "Model Training"
       },
       {
-        "id": "urn:ngm:class:neural-network-quantisation",
+        "id": "urn:ngm:class:quantisation",
         "label": "Model Quantisation"
       },
       {
@@ -872,10 +875,6 @@
       {
         "id": "urn:ngm:class:gradient-descent",
         "label": "Gradient Descent"
-      },
-      {
-        "id": "urn:ngm:class:learning-rate-schedule",
-        "label": "Learning Rate Scheduling"
       }
     ],
     "supports": [
@@ -900,19 +899,23 @@
         "label": "Hugging Face Diffusers"
       },
       {
-        "id": "urn:ngm:class:decentralized-ai",
-        "label": "Decentralized AI"
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
       },
       {
-        "id": "urn:ngm:class:federated-learning",
-        "label": "Federated Learning"
+        "id": "urn:ngm:class:generative-ai",
+        "label": "Generative AI"
       },
       {
-        "id": "urn:ngm:class:decision-support",
-        "label": "Decision Support"
+        "id": "urn:ngm:class:natural-language-processing",
+        "label": "Natural Language Processing"
       }
     ],
     "standardizedBy": [
+      {
+        "id": "urn:ngm:class:artificial-intelligence",
+        "label": "ArtificialIntelligenceDomain"
+      },
       {
         "id": "urn:ngm:class:iso-iec-22989-2022",
         "label": "ISO/IEC 22989:2022"
@@ -922,8 +925,8 @@
         "label": "NIST AI Standards"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -940,10 +943,6 @@
       {
         "id": "urn:ngm:class:responsible-scaling-policy",
         "label": "Responsible Scaling Policy"
-      },
-      {
-        "id": "urn:ngm:class:scaling-laws",
-        "label": "Chinchilla Scaling Laws"
       }
     ],
     "partOf": [
@@ -960,12 +959,16 @@
         "label": "Cross-Modal Conditioning"
       },
       {
-        "id": "urn:ngm:class:model-training-pipeline",
-        "label": "Model Training Pipeline"
+        "id": "urn:ngm:class:training-pipeline",
+        "label": "Training Pipeline"
       },
       {
         "id": "urn:ngm:class:artificial-intelligence",
         "label": "Artificial Intelligence"
+      },
+      {
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
         "id": "urn:ngm:class:deep-learning-pipeline",
@@ -974,28 +977,32 @@
       {
         "id": "urn:ngm:class:mathematical-foundations",
         "label": "Mathematical Foundations"
-      },
-      {
-        "id": "urn:ngm:class:machine-learning-discipline-pipeline",
-        "label": "Machine Learning Pipeline"
       }
     ],
     "relatedTo": [
+      {
+        "id": "urn:ngm:class:density-estimation",
+        "label": "Density Estimation"
+      },
+      {
+        "id": "urn:ngm:class:large-language-model",
+        "label": "Large Language Model"
+      },
+      {
+        "id": "urn:ngm:class:latent-variable-model",
+        "label": "Latent Variable Model"
+      },
       {
         "id": "urn:ngm:class:reinforcement-learning-from-human-feedback",
         "label": "Reinforcement Learning from Human Feedback"
       },
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
         "id": "urn:ngm:class:ai-application",
         "label": "AI Application"
-      },
-      {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
       },
       {
         "id": "urn:ngm:class:neural-network",
@@ -1004,14 +1011,6 @@
       {
         "id": "urn:ngm:class:model-compression",
         "label": "Model Compression"
-      },
-      {
-        "id": "urn:ngm:class:fine-tuning",
-        "label": "Fine-Tuning"
-      },
-      {
-        "id": "urn:ngm:class:lo-ra-do-ra-etc",
-        "label": "LoRA DoRA etc"
       }
     ]
   },
@@ -1239,5 +1238,102 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/pdf/2302.05543"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2112.10752"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2207.12598"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://huggingface.co/docs/diffusers/using-diffusers/controlnet"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://github.com/lllyasviel/ControlNet-v1-1-nightly"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1812.08008"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2307.15880"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2404.07987"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2302.08453"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2312.06573"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2305.16322"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2305.11147"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://huggingface.co/xinsir/controlnet-union-sdxl-1.0"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://huggingface.co/Shakker-Labs/FLUX.1-dev-ControlNet-Union-Pro-2.0"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2308.06721"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2406.07540"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://stability.ai/news/sd3-5-large-controlnets"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://huggingface.co/black-forest-labs/FLUX.1-Canny-dev"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://comfyanonymous.github.io/ComfyUI_examples/controlnet/"
+    }
+  ]
 }

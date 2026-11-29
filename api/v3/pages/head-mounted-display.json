@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A head-mounted display (HMD) is a wearable optoelectronic device worn on the head that positions one or more display panels or optical projectors in front of the user's eyes, delivering immersive visual content for virtual reality, augmented reality, or mixed reality applications. HMDs incorporate dedicated optics \u2014 ranging from Fresnel lenses and pancake optics to diffractive waveguides \u2014 to focus near-focal-plane displays at a perceptually comfortable vergence distance, alongside inertial and visual tracking systems that measure head orientation and six-degrees-of-freedom position in real time. The design space spans sealed VR systems that fully occlude the real world, optical see-through AR waveguide systems that superimpose digital graphics onto the physical environment, and video-passthrough mixed reality headsets that combine high-fidelity camera streams with real-time scene reconstruction. HMDs serve as the primary platform through which users perceive and interact with spatial computing environments.",
+  "definition": "A head-mounted display (HMD) is a wearable display device that holds one or more screens or optical projectors in front of the user's eyes and tracks the movement of the head, so that the image shown changes with the viewpoint. It is the principal hardware for virtual, augmented and mixed reality. Designs range from sealed headsets that block out the surroundings to transparent optical glasses and camera-based passthrough headsets.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:xr-headset",
@@ -42,10 +42,6 @@
       {
         "id": "urn:ngm:class:passthrough-camera",
         "label": "Passthrough Camera"
-      },
-      {
-        "id": "urn:ngm:class:optical-systems",
-        "label": "Optical System"
       }
     ],
     "requires": [
@@ -103,10 +99,6 @@
       {
         "id": "urn:ngm:class:flat-panel-display",
         "label": "Flat Panel Display"
-      },
-      {
-        "id": "urn:ngm:class:virtual-environment",
-        "label": "Cave Automatic Virtual Environment"
       }
     ],
     "bridgesTo": [
@@ -115,8 +107,8 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:ai-inference",
-        "label": "AI Inference"
+        "id": "urn:ngm:class:inference",
+        "label": "Inference"
       },
       {
         "id": "urn:ngm:class:metaverse",
@@ -207,8 +199,8 @@
         "label": "Micro-OLED Display"
       },
       {
-        "id": "urn:ngm:class:spatial-audio-system",
-        "label": "Spatial Audio System"
+        "id": "urn:ngm:class:spatial-audio",
+        "label": "Spatial Audio"
       },
       {
         "id": "urn:ngm:class:tracking-system",
@@ -389,10 +381,6 @@
         "label": "Spatial Computing"
       },
       {
-        "id": "urn:ngm:class:spatial-computing-paradigm",
-        "label": "Spatial Computing Paradigm"
-      },
-      {
         "id": "urn:ngm:class:computer-vision",
         "label": "Computer Vision"
       },
@@ -403,6 +391,10 @@
       {
         "id": "urn:ngm:class:gpu-computing",
         "label": "GPU Computing"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning",
+        "label": "Machine Learning"
       }
     ],
     "supports": [
@@ -465,16 +457,16 @@
         "label": "Human Computer Interaction"
       },
       {
-        "id": "urn:ngm:class:sc-display-and-rendering",
-        "label": "Display and Rendering"
-      },
-      {
         "id": "urn:ngm:class:wearable-computing",
         "label": "Wearable Computing"
       },
       {
         "id": "urn:ngm:class:positioning-navigation-and-timing",
         "label": "Positioning Navigation and Timing"
+      },
+      {
+        "id": "urn:ngm:class:affective-computing",
+        "label": "Affective Computing"
       }
     ]
   },
@@ -501,13 +493,74 @@
       "label": "TELE-025-microsoft-hololens"
     },
     {
-      "slug": "virtual-reality-vr",
-      "label": "Virtual Reality (VR)"
+      "slug": "virtual-reality",
+      "label": "Virtual Reality"
+    },
+    {
+      "slug": "visual-fidelity",
+      "label": "Visual Fidelity"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/1476589.1476686"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://www.khronos.org/news/press/khronos-releases-openxr-1.1-to-further-streamline-cross-platform-xr-development"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://registry.khronos.org/OpenXR/specs/1.1-khr/html/xrspec.html"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/webxr/"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.idc.com/resource-center/press-releases/xr-market-grew-44-4-in-2025-as-smart-glasses-redefine-the-category/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.apple.com/newsroom/2025/10/apple-vision-pro-upgraded-with-the-m5-chip-and-dual-knit-band/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.macrumors.com/2026/07/08/cheaper-apple-vision-pro-display-work-ended/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://techcrunch.com/2025/10/22/samsung-takes-on-apples-vision-pro-with-new-galaxy-xr-headset/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://roadtovr.com/valve-steam-frame-price-release-pre-orders/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Steam_Frame"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.idc.com/resource-center/press-releases/global-xr-shipments-rebound-behind-glasses-first-momentum-idc-reports/"
+    }
+  ]
 }

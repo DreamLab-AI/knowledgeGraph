@@ -38,12 +38,36 @@
       {
         "id": "urn:ngm:class:layer-normalisation",
         "label": "Layer Normalisation"
+      },
+      {
+        "id": "urn:ngm:class:patch-embedding",
+        "label": "Patch Embedding"
+      },
+      {
+        "id": "urn:ngm:class:multi-head-attention",
+        "label": "Multi-Head Self-Attention"
       }
     ],
     "requires": [
       {
         "id": "urn:ngm:class:pretraining",
         "label": "Large-Scale Pre-Training"
+      },
+      {
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
+      },
+      {
+        "id": "urn:ngm:class:attention-mechanism",
+        "label": "Attention Mechanism"
+      },
+      {
+        "id": "urn:ngm:class:positional-encoding",
+        "label": "Positional Encoding"
+      },
+      {
+        "id": "urn:ngm:class:large-scale-pretraining",
+        "label": "Large-Scale Pretraining"
       }
     ],
     "enables": [
@@ -58,6 +82,18 @@
       {
         "id": "urn:ngm:class:video-understanding",
         "label": "Video Understanding"
+      },
+      {
+        "id": "urn:ngm:class:image-segmentation",
+        "label": "Image Segmentation"
+      },
+      {
+        "id": "urn:ngm:class:object-detection",
+        "label": "Object Detection"
+      },
+      {
+        "id": "urn:ngm:class:image-classification",
+        "label": "Image Classification"
       }
     ],
     "dependsOn": [],
@@ -76,6 +112,18 @@
       {
         "id": "urn:ngm:class:large-language-model",
         "label": "Large Language Model"
+      },
+      {
+        "id": "urn:ngm:class:spatial-computing",
+        "label": "Spatial Computing"
+      },
+      {
+        "id": "urn:ngm:class:robotics",
+        "label": "Robotics"
+      },
+      {
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
       }
     ],
     "uses": [
@@ -94,6 +142,18 @@
       {
         "id": "urn:ngm:class:patch-embedding",
         "label": "Patch Embedding"
+      },
+      {
+        "id": "urn:ngm:class:self-supervised-learning",
+        "label": "Self-Supervised Learning"
+      },
+      {
+        "id": "urn:ngm:class:transfer-learning",
+        "label": "Transfer Learning"
+      },
+      {
+        "id": "urn:ngm:class:layer-normalisation",
+        "label": "Layer Normalisation"
       }
     ],
     "supports": [],
@@ -115,6 +175,18 @@
       {
         "id": "urn:ngm:class:image-segmentation",
         "label": "Image Segmentation"
+      },
+      {
+        "id": "urn:ngm:class:deep-learning",
+        "label": "Deep Learning"
+      },
+      {
+        "id": "urn:ngm:class:foundation-model",
+        "label": "Foundation Models"
+      },
+      {
+        "id": "urn:ngm:class:image-recognition",
+        "label": "Image Recognition"
       }
     ]
   },
@@ -253,16 +325,12 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
         "id": "urn:ngm:class:optical-spacecraft-navigation",
         "label": "Optical Spacecraft Navigation"
-      },
-      {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
       },
       {
         "id": "urn:ngm:class:blockchain",
@@ -288,7 +356,24 @@
       }
     ]
   },
-  "wikilinks": [],
+  "wikilinks": [
+    {
+      "slug": "transformer-architecture",
+      "label": "Transformer"
+    },
+    {
+      "slug": "attention-mechanism",
+      "label": "Attention Mechanism"
+    },
+    {
+      "slug": "image-segmentation",
+      "label": "Image Segmentation"
+    },
+    {
+      "slug": "computer-vision",
+      "label": "Computer Vision"
+    }
+  ],
   "backlinks": [
     {
       "slug": "3-d-generation",
@@ -303,16 +388,12 @@
       "label": "adam optimiser"
     },
     {
-      "slug": "attention-mechanisms",
-      "label": "Attention Mechanisms"
+      "slug": "attention-mechanism",
+      "label": "Attention Mechanism"
     },
     {
       "slug": "attention-weight",
       "label": "Attention Weight"
-    },
-    {
-      "slug": "attention",
-      "label": "Attention"
     },
     {
       "slug": "blip-2-captioner",
@@ -327,20 +408,32 @@
       "label": "Deep Generative Model"
     },
     {
+      "slug": "feature-representation",
+      "label": "Feature Representation"
+    },
+    {
+      "slug": "imagenet",
+      "label": "ImageNet"
+    },
+    {
+      "slug": "midas-depth-estimation",
+      "label": "MiDaS Depth Estimation"
+    },
+    {
       "slug": "modality-specific-encoder",
       "label": "Modality-Specific Encoder"
     },
     {
-      "slug": "transformers",
-      "label": "Transformers"
+      "slug": "multi-label-classification",
+      "label": "Multi-Label Classification"
     },
     {
-      "slug": "variational-autoencoders",
-      "label": "Variational Autoencoders"
+      "slug": "transformer-architecture",
+      "label": "Transformer Architecture"
     },
     {
-      "slug": "vision-transformers",
-      "label": "Vision Transformers"
+      "slug": "variational-autoencoder",
+      "label": "Variational Autoencoder"
     }
   ],
   "reviewBinding": {

@@ -9,7 +9,6 @@ maturity: established
 quality: 0.72
 is-a:
   - urn:ngm:class:game-engine
-  - urn:ngm:class:creative-media-domain
 hasPart:
   - urn:ngm:class:lumen
   - urn:ngm:class:nanite
@@ -22,14 +21,12 @@ enables:
   - urn:ngm:class:metaverse
   - urn:ngm:class:architectural-visualisation
   - urn:ngm:class:xr-applications
-  - urn:ngm:class:metaverse-domain
 contrastsWith:
   - urn:ngm:class:unity
 bridgesTo:
   - urn:ngm:class:computer-vision
   - urn:ngm:class:3-d-reconstruction
   - urn:ngm:class:simulation
-  - urn:ngm:class:computer-vision-domain
 uses:
   - urn:ngm:class:physically-based-rendering
   - urn:ngm:class:ray-tracing

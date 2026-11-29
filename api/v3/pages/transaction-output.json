@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A transaction output is a component of a blockchain transaction that specifies an amount of value and the conditions under which it can later be spent. In UTXO-based systems each output records a value and a locking script that defines who may consume it, and an unspent output becomes the input to a future transaction. Transaction outputs are the fundamental units of ownership and value transfer in such ledgers, and the set of all unspent outputs constitutes the current state of holdings.",
+  "definition": "A transaction output is the part of a blockchain transaction that assigns an amount of value to a set of spending conditions. In UTXO-based ledgers such as Bitcoin, each output records a value and a locking script, and it stays spendable until a later transaction consumes it in full. The set of outputs not yet consumed is the ledger's spendable state, so ownership is derived from outputs rather than from stored balances.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:blockchain-transaction",
@@ -36,12 +36,28 @@
       {
         "id": "urn:ngm:class:bitcoin",
         "label": "Bitcoin"
+      },
+      {
+        "id": "urn:ngm:class:address",
+        "label": "Address"
+      },
+      {
+        "id": "urn:ngm:class:digital-signature",
+        "label": "Digital Signature"
       }
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:unspent-transaction-output",
-        "label": "Unspent Transaction Output"
+        "id": "urn:ngm:class:utxo",
+        "label": "UTXO"
+      },
+      {
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
+      },
+      {
+        "id": "urn:ngm:class:tokenomics",
+        "label": "Tokenomics"
       }
     ],
     "dependsOn": [],
@@ -71,6 +87,10 @@
       {
         "id": "urn:ngm:class:cryptographic-hash-function",
         "label": "Cryptographic Hash Function"
+      },
+      {
+        "id": "urn:ngm:class:cryptographic-hash",
+        "label": "Cryptographic Hash"
       }
     ],
     "supports": [
@@ -88,12 +108,16 @@
       {
         "id": "urn:ngm:class:transaction",
         "label": "Transaction"
+      },
+      {
+        "id": "urn:ngm:class:block",
+        "label": "Block"
       }
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:unspent-transaction-output",
-        "label": "Unspent Transaction Output"
+        "id": "urn:ngm:class:utxo",
+        "label": "UTXO"
       },
       {
         "id": "urn:ngm:class:double-spending",
@@ -102,6 +126,30 @@
       {
         "id": "urn:ngm:class:consensus-mechanism",
         "label": "Consensus Mechanism"
+      },
+      {
+        "id": "urn:ngm:class:bc-protocol-and-consensus",
+        "label": "Protocol and Consensus"
+      },
+      {
+        "id": "urn:ngm:class:blockchain-entity",
+        "label": "Blockchain Entity"
+      },
+      {
+        "id": "urn:ngm:class:distributed-data-structure",
+        "label": "Distributed Data Structure"
+      },
+      {
+        "id": "urn:ngm:class:blockchain-scalability",
+        "label": "Blockchain Scalability"
+      },
+      {
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
+      },
+      {
+        "id": "urn:ngm:class:audit-trail",
+        "label": "Audit Trail"
       }
     ]
   },
@@ -179,12 +227,12 @@
         "label": "Block"
       },
       {
-        "id": "urn:ngm:class:consensus-mechanism",
-        "label": "Consensus Mechanism"
+        "id": "urn:ngm:class:block-header",
+        "label": "Block Header"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger",
-        "label": "Distributed Ledger"
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
       }
     ],
     "requires": [
@@ -197,10 +245,6 @@
         "label": "Cryptographic Hash Function"
       },
       {
-        "id": "urn:ngm:class:digital-signature",
-        "label": "Digital Signature"
-      },
-      {
         "id": "urn:ngm:class:public-key-cryptography",
         "label": "Public-Key Cryptography"
       },
@@ -209,16 +253,20 @@
         "label": "Transaction Fee"
       },
       {
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
+      },
+      {
         "id": "urn:ngm:class:distributed-consensus",
         "label": "Distributed Consensus"
       },
       {
-        "id": "urn:ngm:class:peer-to-peer-network",
-        "label": "Peer-to-Peer Network"
+        "id": "urn:ngm:class:immutability",
+        "label": "Immutability"
       },
       {
-        "id": "urn:ngm:class:hyperparameter-tuning",
-        "label": "Hyperparameter Tuning"
+        "id": "urn:ngm:class:network-node",
+        "label": "Network Node"
       }
     ],
     "enables": [
@@ -235,24 +283,24 @@
         "label": "Payment System"
       },
       {
-        "id": "urn:ngm:class:smart-contract",
-        "label": "Smart Contract"
-      },
-      {
         "id": "urn:ngm:class:tokenization",
         "label": "Tokenisation"
+      },
+      {
+        "id": "urn:ngm:class:blockchain-provenance",
+        "label": "Blockchain Provenance"
       },
       {
         "id": "urn:ngm:class:cryptocurrency",
         "label": "Cryptocurrency"
       },
       {
-        "id": "urn:ngm:class:digital-asset",
-        "label": "Digital Asset"
+        "id": "urn:ngm:class:decentralised-autonomous-organisation",
+        "label": "Decentralised Autonomous Organisation"
       },
       {
-        "id": "urn:ngm:class:supply-chain-transparency",
-        "label": "Supply Chain Transparency"
+        "id": "urn:ngm:class:digital-asset",
+        "label": "Digital Asset"
       }
     ],
     "dependsOn": [
@@ -291,14 +339,22 @@
         "label": "Recurrent Neural Network"
       },
       {
-        "id": "urn:ngm:class:transformers",
-        "label": "Transformers"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       }
     ],
     "contrastsWith": [
       {
         "id": "urn:ngm:class:traditional-payment",
         "label": "Traditional Payment"
+      },
+      {
+        "id": "urn:ngm:class:centralised-database",
+        "label": "Centralised Database"
+      },
+      {
+        "id": "urn:ngm:class:traditional-financial-system",
+        "label": "Traditional Financial System"
       },
       {
         "id": "urn:ngm:class:symbolic-ai",
@@ -323,8 +379,8 @@
         "label": "Supply Chain Traceability"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:ai-energy-optimisation",
@@ -335,16 +391,16 @@
         "label": "Digital Twin"
       },
       {
+        "id": "urn:ngm:class:federated-learning",
+        "label": "Federated Learning"
+      },
+      {
+        "id": "urn:ngm:class:supply-chain-management",
+        "label": "Supply Chain Management"
+      },
+      {
         "id": "urn:ngm:class:telecollaboration",
         "label": "Telecollaboration"
-      },
-      {
-        "id": "urn:ngm:class:network-infrastructure",
-        "label": "Network Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:distributed-training",
-        "label": "Distributed Training"
       }
     ],
     "uses": [
@@ -361,24 +417,24 @@
         "label": "Zero-Knowledge Proof"
       },
       {
-        "id": "urn:ngm:class:communication-protocol",
-        "label": "Communication Protocol"
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
       },
       {
-        "id": "urn:ngm:class:network-protocol",
-        "label": "Network Protocol"
+        "id": "urn:ngm:class:digital-signature",
+        "label": "Digital Signature"
       },
       {
-        "id": "urn:ngm:class:decentralised-identifier",
-        "label": "Decentralised Identifier"
+        "id": "urn:ngm:class:merkle-tree",
+        "label": "Merkle Tree"
       },
       {
-        "id": "urn:ngm:class:loss-function",
-        "label": "Loss Function"
+        "id": "urn:ngm:class:peer-to-peer-network",
+        "label": "Peer-to-Peer Network"
       },
       {
-        "id": "urn:ngm:class:model-weights",
-        "label": "Model Weights"
+        "id": "urn:ngm:class:public-key-cryptography",
+        "label": "Public Key Cryptography"
       }
     ],
     "supports": [
@@ -397,6 +453,12 @@
       {
         "id": "urn:ngm:class:project-management",
         "label": "Project Management"
+      }
+    ],
+    "standardizedBy": [
+      {
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
       }
     ],
     "partOf": [
@@ -435,40 +497,146 @@
         "label": "Block"
       },
       {
-        "id": "urn:ngm:class:layer-2-protocol",
-        "label": "Layer-2 Protocol"
+        "id": "urn:ngm:class:layer2",
+        "label": "Layer 2"
       },
       {
         "id": "urn:ngm:class:transaction-throughput",
         "label": "Transaction Throughput"
       },
       {
-        "id": "urn:ngm:class:blockchain-entity",
-        "label": "Blockchain Entity"
+        "id": "urn:ngm:class:bitcoin",
+        "label": "Bitcoin"
       },
       {
-        "id": "urn:ngm:class:blockchain-network",
-        "label": "Blockchain Network"
+        "id": "urn:ngm:class:blockchain-interoperability",
+        "label": "Blockchain Interoperability"
       },
       {
-        "id": "urn:ngm:class:blockchain-protocol",
-        "label": "Blockchain Protocol"
+        "id": "urn:ngm:class:cryptocurrency",
+        "label": "Cryptocurrency"
       },
       {
-        "id": "urn:ngm:class:cybersecurity",
-        "label": "Cybersecurity"
+        "id": "urn:ngm:class:ethereum",
+        "label": "Ethereum"
       },
       {
-        "id": "urn:ngm:class:digital-infrastructure",
-        "label": "Digital Infrastructure"
+        "id": "urn:ngm:class:layer-2-scaling",
+        "label": "Layer 2 Scaling"
       }
     ]
   },
-  "wikilinks": [],
+  "wikilinks": [
+    {
+      "slug": "ieee-2418-1",
+      "label": "IEEE 2418.1"
+    },
+    {
+      "slug": "iso-iec-23257-2021",
+      "label": "ISO/IEC 23257:2021"
+    },
+    {
+      "slug": "nist-nistir",
+      "label": "NIST NISTIR"
+    },
+    {
+      "slug": "blockchain",
+      "label": "BlockchainDomain"
+    },
+    {
+      "slug": "blockchain-entity",
+      "label": "Blockchain Entity"
+    },
+    {
+      "slug": "conceptual-layer",
+      "label": "ConceptualLayer"
+    },
+    {
+      "slug": "distributed-data-structure",
+      "label": "DistributedDataStructure"
+    }
+  ],
   "backlinks": [],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://developer.bitcoin.org/reference/transactions.html"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://developer.bitcoin.org/devguide/transactions.html"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://bitcoin.org/bitcoin.pdf"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://github.com/bitcoin/bips/blob/master/bip-0141.mediawiki"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://chainscore.github.io/bitcoin-spec/chapters/transactions.html"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.learnbitcoin.com/glossary/opreturn"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://bitcoincore.org/en/releases/30.0/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://github.com/bitcoin/bitcoin/issues/33619"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://github.com/bitcoin/bips/blob/master/bip-0341.mediawiki"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://developers.cardano.org/docs/learn/core-concepts/eutxo/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://plutus.cardano.intersectmbo.org/resources/extended-utxo-spec.pdf"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://cips.cardano.org/cip/CIP-0032"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://docs.cardano.org/about-cardano/evolution/eras-and-phases"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://ethereum.org/en/developers/docs/accounts/"
+    },
+    {
+      "id": "15",
+      "rel": "standard",
+      "resource": "https://github.com/lightning/bolts/blob/master/03-transactions.md"
+    }
+  ]
 }

@@ -4,7 +4,7 @@ type: Class
 title: Time Synchronisation
 resource: urn:ngm:class:time-synchronisation
 domain: infrastructure
-description: Time synchronisation is the process of coordinating the clocks of networked devices to a shared reference time so that distributed computations, transactions, events, and audit logs share a consistent and ordered temporal frame. It is realised through layered protocols including the Network Time Protocol (NTP / RFC 5905), which delivers millisecond-level accuracy over wide-area networks via a stra
+description: Time synchronisation is the coordination of clocks in separate computers, network elements or instruments so that they agree on a common time reference, normally Coordinated Universal Time, within a stated accuracy and stability. It works by exchanging timestamped messages or disciplining local oscillators against a trusted reference, and it underpins event ordering, distributed transactions, cert
 maturity: mature
 quality: 0.74
 is-a:
@@ -26,7 +26,6 @@ enables:
   - urn:ngm:class:digital-certificate
   - urn:ngm:class:audit-logging
   - urn:ngm:class:event-ordering
-  - urn:ngm:class:distributed-systems
   - urn:ngm:class:consensus-mechanism
   - urn:ngm:class:time-sensitive-networking
 dependsOn:
@@ -47,7 +46,6 @@ supports:
   - urn:ngm:class:blockchain
   - urn:ngm:class:real-time
   - urn:ngm:class:industrial-automation
-  - urn:ngm:class:real-time
   - urn:ngm:class:financial-trading-infrastructure
   - urn:ngm:class:industrial-automation
 standardizedBy:
@@ -55,7 +53,6 @@ standardizedBy:
   - urn:ngm:class:ieee
   - urn:ngm:class:itu-t
 relatedTo:
-  - urn:ngm:class:network-synchronization
   - urn:ngm:class:latency
   - urn:ngm:class:distributed-ledger
   - urn:ngm:class:edge-computing
@@ -67,9 +64,9 @@ relatedTo:
   - urn:ngm:class:receiver-clock-bias
   - urn:ngm:class:satellite-clock-error
   - urn:ngm:class:radio-astronomy
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Time Synchronisation
 
-Time synchronisation is the process of coordinating the clocks of networked devices to a shared reference time so that distributed computations, transactions, events, and audit logs share a consistent and ordered temporal frame. It is realised through layered protocols including the Network Time Protocol (NTP / RFC 5905), which delivers millisecond-level accuracy over wide-area networks via a stratum hierarchy anchored to atomic or GPS reference clocks, and the Precision Time Protocol (PTP / IEEE 1588-2019), which exploits hardware timestamping in network interface cards and PTP-aware switches to achieve sub-microsecond accuracy on local and carrier-grade networks. Accurate time synchronisation is foundational to distributed consensus algorithms, cryptographic certificate validation, financial transaction sequencing, telecommunications frequency synchronisation, and industrial real-time control; conversely, clock skew and drift are root causes of ordering anomalies, replay attacks, split-brain conditions, and regulatory non-compliance.
+Time synchronisation is the coordination of clocks in separate computers, network elements or instruments so that they agree on a common time reference, normally Coordinated Universal Time, within a stated accuracy and stability. It works by exchanging timestamped messages or disciplining local oscillators against a trusted reference, and it underpins event ordering, distributed transactions, certificate validation, telecommunications, power-system protection and regulated financial record-keeping.

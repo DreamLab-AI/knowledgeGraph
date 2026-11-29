@@ -19,7 +19,6 @@ enables:
   - urn:ngm:class:single-sign-on
   - urn:ngm:class:open-banking
   - urn:ngm:class:standards-conformance
-  - urn:ngm:class:standards-conformance
 implements:
   - urn:ngm:class:oauth-2-0
   - urn:ngm:class:json-data-interchange-format-web-token

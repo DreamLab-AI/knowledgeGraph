@@ -34,7 +34,7 @@ bridgesTo:
   - urn:ngm:class:decentralised-finance
   - urn:ngm:class:governance
 uses:
-  - urn:ngm:class:token-economics
+  - urn:ngm:class:tokenomics
   - urn:ngm:class:validator-set
   - urn:ngm:class:cryptographic-signature
 relatedTo:

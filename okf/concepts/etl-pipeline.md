@@ -4,7 +4,7 @@ type: Class
 title: ETL Pipeline
 resource: urn:ngm:class:etl-pipeline
 domain: artificial-intelligence
-description: An Extract-Transform-Load pipeline that automates the movement of data from heterogeneous source systems, applies normalisation and enrichment transformations, and loads the results into target data stores such as data warehouses or feature stores. ETL pipelines are foundational to data engineering and AI/ML workflows.
+description: An ETL pipeline is an automated data workflow that extracts records from one or more source systems, transforms them by cleansing, conforming and enriching them to fit a target model, and loads the result into a destination such as a data warehouse, data lake or feature store. It is the classic form of data integration in data engineering. The variant ELT reverses the last two steps, loading raw d
 maturity: established
 quality: 0.8
 is-a:
@@ -24,6 +24,7 @@ hasPart:
   - urn:ngm:class:schema-validation
   - urn:ngm:class:data-lineage
   - urn:ngm:class:orchestration-engine
+  - urn:ngm:class:change-data-capture
 requires:
   - urn:ngm:class:source-system
   - urn:ngm:class:target-data-store
@@ -45,14 +46,16 @@ dependsOn:
   - urn:ngm:class:apache-kafka
   - urn:ngm:class:apache-spark
   - urn:ngm:class:apache-airflow
-  - urn:ngm:class:distributed-systems-domain
   - urn:ngm:class:stream-processing
+  - urn:ngm:class:distributed-system
+  - urn:ngm:class:cloud-infrastructure
 implements:
   - urn:ngm:class:data-integration
   - urn:ngm:class:data-governance
   - urn:ngm:class:data-quality-management
   - urn:ngm:class:data-lineage
   - urn:ngm:class:schema-evolution-handling
+  - urn:ngm:class:change-data-capture
 contrastsWith:
   - urn:ngm:class:elt-pipeline
   - urn:ngm:class:batch-processing
@@ -85,13 +88,13 @@ relatedTo:
   - urn:ngm:class:machine-learning-discipline-pipeline
   - urn:ngm:class:feature-store
   - urn:ngm:class:data-versioning
-  - urn:ngm:class:database-system
+  - urn:ngm:class:database
   - urn:ngm:class:stream-processing
   - urn:ngm:class:data-mesh
   - urn:ngm:class:lakehouse-architecture
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:48:39Z"}
 ---
 
 # ETL Pipeline
 
-An Extract-Transform-Load pipeline that automates the movement of data from heterogeneous source systems, applies normalisation and enrichment transformations, and loads the results into target data stores such as data warehouses or feature stores. ETL pipelines are foundational to data engineering and AI/ML workflows.
+An ETL pipeline is an automated data workflow that extracts records from one or more source systems, transforms them by cleansing, conforming and enriching them to fit a target model, and loads the result into a destination such as a data warehouse, data lake or feature store. It is the classic form of data integration in data engineering. The variant ELT reverses the last two steps, loading raw data first and transforming it inside the target.

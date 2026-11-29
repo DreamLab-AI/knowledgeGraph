@@ -36,8 +36,8 @@
         "label": "Machine Translation"
       },
       {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       },
       {
         "id": "urn:ngm:class:coreference-resolution",
@@ -107,8 +107,8 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:knowledge-graphs",
-        "label": "Knowledge Graphs"
+        "id": "urn:ngm:class:knowledge-graph",
+        "label": "Knowledge Graph"
       },
       {
         "id": "urn:ngm:class:multimodal-ai-architecture-ai",
@@ -125,8 +125,8 @@
         "label": "Attention Mechanism"
       },
       {
-        "id": "urn:ngm:class:word-embeddings",
-        "label": "Word Embeddings"
+        "id": "urn:ngm:class:word-embedding",
+        "label": "Word Embedding"
       },
       {
         "id": "urn:ngm:class:recurrent-neural-network",
@@ -268,7 +268,7 @@
       "label": "Text Generation"
     },
     {
-      "slug": "transformers",
+      "slug": "transformer-architecture",
       "label": "Transformers"
     }
   ],
@@ -290,8 +290,8 @@
       "label": "AI Agent Coordination"
     },
     {
-      "slug": "ai-agent-system",
-      "label": "AI Agent System"
+      "slug": "ai-agent",
+      "label": "AI Agent"
     },
     {
       "slug": "ai-alignment",
@@ -306,20 +306,16 @@
       "label": "AI Art Generation"
     },
     {
+      "slug": "ai-development",
+      "label": "AI Development"
+    },
+    {
       "slug": "ai-ecosystem",
       "label": "AI Ecosystem"
     },
     {
       "slug": "ai-group-formation",
       "label": "AI Group Formation"
-    },
-    {
-      "slug": "ai-inference",
-      "label": "AI Inference"
-    },
-    {
-      "slug": "ai-model-development",
-      "label": "AI Model Development"
     },
     {
       "slug": "ai-model-inference-engine",
@@ -426,12 +422,16 @@
       "label": "Asynchronous Video"
     },
     {
-      "slug": "attention-mechanisms",
-      "label": "Attention Mechanisms"
+      "slug": "attention-mechanism",
+      "label": "Attention Mechanism"
     },
     {
       "slug": "attention-weight",
       "label": "Attention Weight"
+    },
+    {
+      "slug": "attribution",
+      "label": "Attribution"
     },
     {
       "slug": "audience-engagement",
@@ -516,14 +516,6 @@
     {
       "slug": "chatbot",
       "label": "Chatbot"
-    },
-    {
-      "slug": "chatbots",
-      "label": "Chatbots"
-    },
-    {
-      "slug": "chatbots",
-      "label": "Chatbots"
     },
     {
       "slug": "chunking",
@@ -658,6 +650,10 @@
       "label": "Cross-Entropy Loss"
     },
     {
+      "slug": "cross-lingual-transfer",
+      "label": "Cross-Lingual Transfer"
+    },
+    {
       "slug": "cross-modal-conditioning",
       "label": "Cross-Modal Conditioning"
     },
@@ -734,12 +730,12 @@
       "label": "Dialogue System"
     },
     {
-      "slug": "dialogue-systems",
-      "label": "Dialogue Systems"
-    },
-    {
       "slug": "digital-society-surveillance",
       "label": "Digital Society Surveillance"
+    },
+    {
+      "slug": "etsi-isg-eni",
+      "label": "ETSI ISG ENI"
     },
     {
       "slug": "empathetic-ai",
@@ -748,6 +744,10 @@
     {
       "slug": "epistemic-modality-marker",
       "label": "Epistemic Modality Marker"
+    },
+    {
+      "slug": "feature-representation",
+      "label": "Feature Representation"
     },
     {
       "slug": "feed-forward-network",
@@ -774,6 +774,10 @@
       "label": "Image Generation"
     },
     {
+      "slug": "inference",
+      "label": "Inference"
+    },
+    {
       "slug": "information-extraction",
       "label": "Information Extraction"
     },
@@ -790,8 +794,8 @@
       "label": "Knowledge Graphing"
     },
     {
-      "slug": "llm-application-frameworks",
-      "label": "LLM Application Frameworks"
+      "slug": "llm-application-framework",
+      "label": "LLM Application Framework"
     },
     {
       "slug": "language-modeling",
@@ -806,16 +810,16 @@
       "label": "Learning Algorithm"
     },
     {
+      "slug": "linguistics",
+      "label": "Linguistics"
+    },
+    {
       "slug": "lo-ra-do-ra-etc",
-      "label": "LoRA DoRA etc"
+      "label": "Low-Rank Adaptation Variants"
     },
     {
       "slug": "machine-translation",
       "label": "Machine Translation"
-    },
-    {
-      "slug": "meeting-ai-assistant",
-      "label": "Meeting AI Assistant"
     },
     {
       "slug": "meeting-ai-assistant",
@@ -830,12 +834,12 @@
       "label": "Mixture of Experts"
     },
     {
-      "slug": "model-parameters",
-      "label": "Model Parameters"
-    },
-    {
       "slug": "multi-agent-orchestration-frameworks",
       "label": "Multi-Agent Orchestration Frameworks"
+    },
+    {
+      "slug": "multi-label-classification",
+      "label": "Multi-Label Classification"
     },
     {
       "slug": "named-entity-recognition",
@@ -852,6 +856,10 @@
     {
       "slug": "otter-ai",
       "label": "Otter.ai"
+    },
+    {
+      "slug": "parameter",
+      "label": "Parameter"
     },
     {
       "slug": "patent",
@@ -886,12 +894,12 @@
       "label": "Question Answering"
     },
     {
-      "slug": "real-time-language-translation",
-      "label": "Real-Time Language Translation"
+      "slug": "rouge",
+      "label": "ROUGE"
     },
     {
-      "slug": "real-time-translation",
-      "label": "Real-time Translation"
+      "slug": "real-time-language-translation",
+      "label": "Real-Time Language Translation"
     },
     {
       "slug": "real-time-translation",
@@ -906,20 +914,16 @@
       "label": "Recurrent Neural Network"
     },
     {
-      "slug": "recurrent-neural-network",
-      "label": "Recurrent Neural Network"
-    },
-    {
-      "slug": "retrieval-augmented-generation-rag",
-      "label": "Retrieval Augmented Generation - RAG"
-    },
-    {
-      "slug": "retrieval-augmented-generation-rag",
-      "label": "Retrieval Augmented Generation - RAG"
+      "slug": "retrieval-augmented-generation",
+      "label": "retrieval-augmented generation"
     },
     {
       "slug": "safety-and-alignment",
       "label": "Safety and alignment"
+    },
+    {
+      "slug": "semantic-role-labelling",
+      "label": "Semantic Role Labelling"
     },
     {
       "slug": "semantic-search",
@@ -938,6 +942,10 @@
       "label": "Social Robotics"
     },
     {
+      "slug": "spam-filtering",
+      "label": "Spam Filtering"
+    },
+    {
       "slug": "speech-processing",
       "label": "Speech Processing"
     },
@@ -948,6 +956,10 @@
     {
       "slug": "speech-and-voice",
       "label": "Speech and Voice"
+    },
+    {
+      "slug": "supervisory-technology",
+      "label": "Supervisory Technology"
     },
     {
       "slug": "task-planning",
@@ -974,16 +986,8 @@
       "label": "Training and fine tuning"
     },
     {
-      "slug": "transformers",
-      "label": "Transformers"
-    },
-    {
-      "slug": "transformers",
-      "label": "Transformers"
-    },
-    {
-      "slug": "translation",
-      "label": "Translation"
+      "slug": "transformer-architecture",
+      "label": "Transformer Architecture"
     },
     {
       "slug": "translation",
@@ -1000,6 +1004,14 @@
     {
       "slug": "voice-assistant",
       "label": "Voice Assistant"
+    },
+    {
+      "slug": "word-sense-disambiguation",
+      "label": "Word Sense Disambiguation"
+    },
+    {
+      "slug": "word2vec",
+      "label": "Word2Vec"
     },
     {
       "slug": "fast-ai",

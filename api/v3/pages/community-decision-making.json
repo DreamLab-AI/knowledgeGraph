@@ -333,8 +333,8 @@
         "label": "Pure Engineering"
       },
       {
-        "id": "urn:ngm:class:technical-standards",
-        "label": "Technical Standards"
+        "id": "urn:ngm:class:technical-standard",
+        "label": "Technical Standard"
       }
     ],
     "bridgesTo": [
@@ -441,16 +441,16 @@
     ],
     "standardizedBy": [
       {
+        "id": "urn:ngm:class:bank-for-international-settlements",
+        "label": "Bank for International Settlements"
+      },
+      {
         "id": "urn:ngm:class:bank-of-england",
         "label": "Bank of England"
       },
       {
-        "id": "urn:ngm:class:bis",
-        "label": "BIS"
-      },
-      {
-        "id": "urn:ngm:class:financial-conduct-authority",
-        "label": "Financial Conduct Authority"
+        "id": "urn:ngm:class:fca",
+        "label": "FCA"
       },
       {
         "id": "urn:ngm:class:hm-treasury",
@@ -501,24 +501,24 @@
         "label": "Governance Token"
       },
       {
-        "id": "urn:ngm:class:economics",
-        "label": "Economics"
-      },
-      {
         "id": "urn:ngm:class:governance",
         "label": "Governance"
       },
       {
         "id": "urn:ngm:class:political-science",
         "label": "Political Science"
+      },
+      {
+        "id": "urn:ngm:class:agent",
+        "label": "Agent"
       }
     ]
   },
   "wikilinks": [],
   "backlinks": [
     {
-      "slug": "community-governance-model",
-      "label": "Community Governance Model"
+      "slug": "community-governance",
+      "label": "Community Governance"
     },
     {
       "slug": "democratic-participation",

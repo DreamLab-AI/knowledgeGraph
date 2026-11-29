@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "The International Conference on Machine Learning (ICML) is the premier annual academic conference for machine learning research, organised by the International Machine Learning Society (IMLS) since 1980. ICML serves as the primary venue for disseminating foundational and applied advances across supervised learning, unsupervised learning, reinforcement learning, deep learning, optimisation, and the theory of machine learning. Proceedings are published through the open-access Proceedings of Machine Learning Research (PMLR), making ICML papers freely available and widely cited. Together with NeurIPS and ICLR, ICML forms the trifecta of elite machine learning publication venues that shape research directions and career trajectories across academia and industry globally.",
+  "definition": "The International Conference on Machine Learning (ICML) is an annual academic conference on machine learning research, run by the International Machine Learning Society and held since 1980. It is the oldest of the three highest-impact venues in the field, alongside NeurIPS and ICLR. Accepted papers appear in the open-access Proceedings of Machine Learning Research. ICML covers learning theory, optimisation, deep learning, reinforcement learning and applications, and has become a focal point for debates about peer review at scale.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-research-area",
@@ -116,21 +116,9 @@
       {
         "id": "urn:ngm:class:machine-learning",
         "label": "International Machine Learning Society"
-      },
-      {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "International Machine Learning Society"
       }
     ],
     "partOf": [
-      {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning Community"
-      },
-      {
-        "id": "urn:ngm:class:journal-of-machine-learning-research",
-        "label": "Proceedings of Machine Learning Research"
-      },
       {
         "id": "urn:ngm:class:machine-learning",
         "label": "Machine Learning Community"
@@ -297,20 +285,20 @@
       "label": "Academic Conference"
     },
     {
-      "slug": "attention",
-      "label": "Attention"
+      "slug": "attention-mechanism",
+      "label": "Attention Mechanism"
     },
     {
-      "slug": "diffusion-models",
-      "label": "Diffusion Models"
+      "slug": "diffusion-model",
+      "label": "Diffusion Model"
     },
     {
       "slug": "feed-forward-network",
       "label": "Feed Forward Network"
     },
     {
-      "slug": "generative-adversarial-networks",
-      "label": "Generative Adversarial Networks"
+      "slug": "generative-adversarial-network",
+      "label": "Generative Adversarial Network"
     },
     {
       "slug": "history-and-path-to-agi",
@@ -319,11 +307,92 @@
     {
       "slug": "learning-algorithm",
       "label": "Learning Algorithm"
+    },
+    {
+      "slug": "openreview",
+      "label": "OpenReview"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/International_Conference_on_Machine_Learning"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://icml.cc/Conferences/2026/CallForPapers"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://blog.icml.cc/2026/03/18/on-violations-of-llm-review-policies"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.bohrium.com/en/blog/icml-2026-accepted-papers/"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://icml.cc/Conferences/2027/CallForPapers"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://csconfstats.xoveexu.com/conferences/icml/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.techtimes.com/articles/319684/20260704/icml-2026-opens-monday-seoul-agentic-ai-tops-record-year-peer-review-strains.htm"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://icml.cc/Conferences/2026/AuthorInstructions"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.techtimes.com/articles/319243/20260628/icml-2026-opens-seoul-next-week-record-23918-submissions-signal-ai-agent-safety-era.htm"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://icml.cc/virtual/2026/awards_detail"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://icml.cc/Conferences/2026/LLM-Policy"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://icml.cc/Conferences/2026/PeerReviewFAQ"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2609.19420"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://blog.icml.cc/2026/"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://aiwiki.ai/wiki/icml"
+    }
+  ]
 }

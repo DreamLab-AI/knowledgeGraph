@@ -4,13 +4,12 @@ type: Class
 title: Anomaly Detection
 resource: urn:ngm:class:anomaly-detection
 domain: artificial-intelligence
-description: "Anomaly detection is a machine learning and statistical discipline concerned with identifying observations, sequences, or structural patterns that deviate significantly from a learned or assumed norm, signalling potential faults, threats, or novel phenomena. It operates across three principal modes: point anomaly detection (a single observation is outlying relative to the full dataset), contextual"
+description: Anomaly detection is the identification of observations, sequences or structures that deviate markedly from what is expected, whether that expectation is learned from data or specified by a model. It underpins fraud screening, intrusion detection, industrial fault monitoring, quality inspection and the monitoring of deployed machine-learning systems. Methods range from simple statistical tests thr
 maturity: established
 quality: 0.92
 is-a:
   - urn:ngm:class:machine-learning
   - urn:ngm:class:ai-technique
-  - urn:ngm:class:machine-learning
 hasPart:
   - urn:ngm:class:point-anomaly-detection
   - urn:ngm:class:contextual-anomaly-detection
@@ -24,7 +23,7 @@ enables:
   - urn:ngm:class:fraud-detection
   - urn:ngm:class:cybersecurity
   - urn:ngm:class:predictive-maintenance
-  - urn:ngm:class:intrusion-detection-system
+  - urn:ngm:class:intrusion-detection
   - urn:ngm:class:model-monitoring
 dependsOn:
   - urn:ngm:class:feature-engineering
@@ -42,7 +41,6 @@ contrastsWith:
 bridgesTo:
   - urn:ngm:class:network-security
   - urn:ngm:class:sensor-data
-  - urn:ngm:class:sensor-data
   - urn:ngm:class:spacecraft-housekeeping-data
   - urn:ngm:class:receiver-autonomous-integrity-monitoring
   - urn:ngm:class:time-domain-astronomy
@@ -53,11 +51,9 @@ uses:
   - urn:ngm:class:autoencoder
   - urn:ngm:class:graph-neural-network
   - urn:ngm:class:transformer-architecture
-  - urn:ngm:class:machine-learning
   - urn:ngm:class:variational-autoencoder
-  - urn:ngm:class:normalising-flows
+  - urn:ngm:class:normalising-flow
   - urn:ngm:class:lstm
-  - urn:ngm:class:graph-neural-network
   - urn:ngm:class:active-learning
   - urn:ngm:class:shap
 supports:
@@ -74,9 +70,9 @@ relatedTo:
   - urn:ngm:class:change-detection
   - urn:ngm:class:fault-detection-isolation-and-recovery
   - urn:ngm:class:gnss-jamming
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Anomaly Detection
 
-Anomaly detection is a machine learning and statistical discipline concerned with identifying observations, sequences, or structural patterns that deviate significantly from a learned or assumed norm, signalling potential faults, threats, or novel phenomena. It operates across three principal modes: point anomaly detection (a single observation is outlying relative to the full dataset), contextual anomaly detection (an observation is anomalous given its local context, such as a transaction at an unusual time of day), and collective anomaly detection (a subsequence or group of observations is jointly anomalous relative to expected behaviour). The field draws on statistical modelling, machine learning, and signal processing to serve applications ranging from fraud detection and network intrusion detection to industrial fault monitoring, medical diagnostics, and log analysis.
+Anomaly detection is the identification of observations, sequences or structures that deviate markedly from what is expected, whether that expectation is learned from data or specified by a model. It underpins fraud screening, intrusion detection, industrial fault monitoring, quality inspection and the monitoring of deployed machine-learning systems. Methods range from simple statistical tests through density, distance and isolation methods to deep generative and foundation-model approaches, and differ mainly in how much labelled evidence of abnormality they assume.

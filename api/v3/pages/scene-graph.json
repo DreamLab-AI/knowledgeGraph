@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A hierarchical tree-based data structure organizing and describing the spatial, logical, and rendering relationships among objects in a 3D scene, enabling efficient traversal, culling, and rendering operations.",
+  "definition": "A scene graph is a hierarchical data structure, usually a tree or directed acyclic graph, whose nodes represent the objects, transforms, lights, cameras and groupings of a 3D (or 2D) scene and whose edges express parent-child relationships, so that an operation or transform applied to a node propagates to everything beneath it. Renderers, game engines and interchange formats traverse it to position, cull, animate and draw the scene.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:sc-content-and-assets",
@@ -106,7 +106,12 @@
     "contrastsWith": [],
     "bridgesTo": [],
     "uses": [],
-    "supports": [],
+    "supports": [
+      {
+        "id": "urn:ngm:class:skeletal-animation",
+        "label": "Skeletal Animation"
+      }
+    ],
     "standardizedBy": [],
     "partOf": [
       {
@@ -130,7 +135,40 @@
         "label": "Virtual World"
       }
     ],
-    "relatedTo": []
+    "relatedTo": [
+      {
+        "id": "urn:ngm:class:directed-acyclic-graph",
+        "label": "Directed Acyclic Graph"
+      },
+      {
+        "id": "urn:ngm:class:scene-management",
+        "label": "Scene Management"
+      },
+      {
+        "id": "urn:ngm:class:scene-representation",
+        "label": "Scene Representation"
+      },
+      {
+        "id": "urn:ngm:class:scene-graph-format",
+        "label": "Scene Graph Format"
+      },
+      {
+        "id": "urn:ngm:class:bounding-volume-hierarchy",
+        "label": "Bounding Volume Hierarchy"
+      },
+      {
+        "id": "urn:ngm:class:scene-optimization",
+        "label": "Scene Optimization"
+      },
+      {
+        "id": "urn:ngm:class:scene-understanding",
+        "label": "Scene Understanding"
+      },
+      {
+        "id": "urn:ngm:class:spatial-computing",
+        "label": "Spatial Computing"
+      }
+    ]
   },
   "inferredSuperClasses": [
     {
@@ -249,8 +287,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",
@@ -542,5 +580,47 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "wikipedia-scene-graph",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Scene_graph"
+    },
+    {
+      "id": "drdobbs-understanding-scene-graphs",
+      "rel": "reference",
+      "resource": "https://www.drdobbs.com/jvm/understanding-scene-graphs/184405094"
+    },
+    {
+      "id": "khronos-gltf2-quick-reference",
+      "rel": "reference",
+      "resource": "https://www.khronos.org/assets/uploads/developers/presentations/gltf20-reference-guide.pdf"
+    },
+    {
+      "id": "eck-graphics-book-4-4",
+      "rel": "reference",
+      "resource": "https://math.hws.edu/graphicsbook/c4/s4.html"
+    },
+    {
+      "id": "x3d-iso-19775-1-concepts",
+      "rel": "standard",
+      "resource": "https://www.web3d.org/specifications/X3Dv4/ISO-IEC19775-1v4-IS/Part01/concepts.html"
+    },
+    {
+      "id": "khronos-gltf2-spec",
+      "rel": "standard",
+      "resource": "https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html"
+    },
+    {
+      "id": "loc-x3d-format",
+      "rel": "reference",
+      "resource": "https://www.loc.gov/preservation/digital/formats/fdd/fdd000490.shtml"
+    },
+    {
+      "id": "openalex-scene-graph",
+      "rel": "reference",
+      "resource": "https://openalex.org/keywords/scene-graph"
+    }
+  ]
 }

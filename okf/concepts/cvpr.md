@@ -3,8 +3,8 @@ okf_version: "0.2"
 type: Class
 title: CVPR
 resource: urn:ngm:class:cvpr
-domain: ai
-description: CVPR (Conference on Computer Vision and Pattern Recognition) is the premier annual peer-reviewed academic conference for computer vision and pattern recognition research, co-sponsored by IEEE and the Computer Vision Foundation (CVF). It is consistently ranked among the most impactful venues in artificial intelligence, serving as the primary publication channel for breakthroughs in image recognitio
+domain: artificial-intelligence
+description: CVPR, the IEEE/CVF Conference on Computer Vision and Pattern Recognition, is an annual peer-reviewed academic conference and the largest publication venue in computer vision. First held in 1983 and co-sponsored by the IEEE Computer Society and the Computer Vision Foundation, it combines a double-blind reviewed main programme, workshops, tutorials, benchmark challenges and an industry exhibition. I
 maturity: established
 quality: 0.72
 is-a:
@@ -18,7 +18,7 @@ hasPart:
   - urn:ngm:class:3-d-reconstruction
   - urn:ngm:class:video-understanding
   - urn:ngm:class:generative-vision
-  - urn:ngm:class:neural-radiance-fields
+  - urn:ngm:class:neural-radiance-field
   - urn:ngm:class:3-d-gaussian-splatting
   - urn:ngm:class:medical-image-analysis
   - urn:ngm:class:autonomous-driving
@@ -68,16 +68,14 @@ supports:
   - urn:ngm:class:computer-vision
   - urn:ngm:class:pattern-recognition
   - urn:ngm:class:neural-network-architecture
-  - urn:ngm:class:neural-network-architecture
   - urn:ngm:class:multimodal-ai-architecture-ai
-  - urn:ngm:class:diffusion-models
+  - urn:ngm:class:diffusion-model
   - urn:ngm:class:attention-mechanism
   - urn:ngm:class:convolutional-neural-network
 standardizedBy:
   - urn:ngm:class:ieee
   - urn:ngm:class:computer-vision-foundation
 relatedTo:
-  - urn:ngm:class:academic-conference
   - urn:ngm:class:iccv
   - urn:ngm:class:eccv
   - urn:ngm:class:neur-ips
@@ -87,16 +85,16 @@ relatedTo:
   - urn:ngm:class:siggraph
   - urn:ngm:class:miccai
   - urn:ngm:class:nist
-  - urn:ngm:class:resnet
+  - urn:ngm:class:residual-network
   - urn:ngm:class:convolutional-neural-network
   - urn:ngm:class:attention-mechanism
   - urn:ngm:class:transformer-architecture
   - urn:ngm:class:ieee
   - urn:ngm:class:computer-vision-foundation
   - urn:ngm:class:june-conference-cycle
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:30:00Z"}
 ---
 
 # CVPR
 
-CVPR (Conference on Computer Vision and Pattern Recognition) is the premier annual peer-reviewed academic conference for computer vision and pattern recognition research, co-sponsored by IEEE and the Computer Vision Foundation (CVF). It is consistently ranked among the most impactful venues in artificial intelligence, serving as the primary publication channel for breakthroughs in image recognition, object detection, semantic segmentation, generative modelling, video understanding, and 3D vision. The conference has been held annually since 1983 and its open-access proceedings, published through the CVF, represent a foundational evidence base for both academic research and applied AI development.
+CVPR, the IEEE/CVF Conference on Computer Vision and Pattern Recognition, is an annual peer-reviewed academic conference and the largest publication venue in computer vision. First held in 1983 and co-sponsored by the IEEE Computer Society and the Computer Vision Foundation, it combines a double-blind reviewed main programme, workshops, tutorials, benchmark challenges and an industry exhibition. Its proceedings are freely available through the CVF open-access archive, and its accepted-paper count has grown from hundreds to several thousand a year.

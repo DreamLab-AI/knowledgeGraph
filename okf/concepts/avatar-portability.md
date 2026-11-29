@@ -22,14 +22,14 @@ enables:
 dependsOn:
   - urn:ngm:class:vrm-format
   - urn:ngm:class:gl-tf
-  - urn:ngm:class:open-metaverse-interoperability
+  - urn:ngm:class:metaverse-interoperability
 implements:
   - urn:ngm:class:asset-portability
 contrastsWith:
   - urn:ngm:class:platform-lock-in
 bridgesTo:
   - urn:ngm:class:bc-token-and-asset
-  - urn:ngm:class:non-fungible-token
+  - urn:ngm:class:nft
   - urn:ngm:class:self-sovereign-identity
   - urn:ngm:class:did-nostr-identity
 uses:

@@ -168,7 +168,12 @@
     ]
   },
   "wikilinks": [],
-  "backlinks": [],
+  "backlinks": [
+    {
+      "slug": "model-scale",
+      "label": "Model Scale"
+    }
+  ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,

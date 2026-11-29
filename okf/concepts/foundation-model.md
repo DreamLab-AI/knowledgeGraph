@@ -3,8 +3,8 @@ okf_version: "0.2"
 type: Class
 title: Foundation Model
 resource: urn:ngm:class:foundation-model
-domain: ai
-description: "A Foundation Model is a large-scale machine learning model trained on broad, diverse datasets using self-supervised or semi-supervised objectives, producing a general-purpose parametric representation that can be adapted to a wide range of downstream tasks through fine-tuning, prompting, or retrieval augmentation without retraining from scratch. Introduced as a conceptual category by the Stanford "
+domain: artificial-intelligence
+description: "A foundation model is a machine learning model trained on broad data, usually by self-supervision and at large scale, so that one pretrained artefact can be adapted to many downstream tasks by fine-tuning, prompting or retrieval. The term was coined in 2021 by Stanford researchers to stress two properties: the model is central to the systems built on it, yet incomplete without adaptation. Large la"
 maturity: established
 quality: 0.74
 is-a:
@@ -46,7 +46,7 @@ bridgesTo:
 uses:
   - urn:ngm:class:reinforcement-learning-from-human-feedback
   - urn:ngm:class:domain-adaptation
-  - urn:ngm:class:lo-ra-fine-tuning
+  - urn:ngm:class:low-rank-adaptation
   - urn:ngm:class:attention-mechanism
   - urn:ngm:class:parameter-count
   - urn:ngm:class:scaling-laws
@@ -62,9 +62,9 @@ relatedTo:
   - urn:ngm:class:ai-safety
   - urn:ngm:class:deep-learning
   - urn:ngm:class:generative-model
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Foundation Model
 
-A Foundation Model is a large-scale machine learning model trained on broad, diverse datasets using self-supervised or semi-supervised objectives, producing a general-purpose parametric representation that can be adapted to a wide range of downstream tasks through fine-tuning, prompting, or retrieval augmentation without retraining from scratch. Introduced as a conceptual category by the Stanford HAI Centre for Research on Foundation Models in 2021, the term emphasises the homogenising role such models play across AI research and application domains: a single pre-trained artefact serves as the foundation for specialised systems in natural language processing, computer vision, speech, multimodal reasoning, scientific discovery, and robotics. Foundation models are characterised by emergent capabilities that arise from scale — properties not present in smaller models that appear as parameter count and training-data volume increase — and by their fundamentally transferable representations, which dramatically lower the cost of building capable task-specific systems. The category encompasses large language models, vision-language models, diffusion models, and cross-modal architectures such as GPT-4, BERT, DALL-E, Stable Diffusion, and Segment Anything.
+A foundation model is a machine learning model trained on broad data, usually by self-supervision and at large scale, so that one pretrained artefact can be adapted to many downstream tasks by fine-tuning, prompting or retrieval. The term was coined in 2021 by Stanford researchers to stress two properties: the model is central to the systems built on it, yet incomplete without adaptation. Large language, vision, speech and multimodal models are the main examples.

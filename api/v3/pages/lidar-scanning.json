@@ -22,8 +22,8 @@
       "label": "Perception and Sensing"
     },
     {
-      "id": "urn:ngm:class:spatial-mapping-technology",
-      "label": "Spatial Mapping Technology"
+      "id": "urn:ngm:class:spatial-mapping",
+      "label": "Spatial Mapping"
     }
   ],
   "entityType": "Class",
@@ -43,8 +43,8 @@
     "contrastsWith": [],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:spatial-mapping-technology",
-        "label": "Spatial Mapping Technology"
+        "id": "urn:ngm:class:spatial-mapping",
+        "label": "Spatial Mapping"
       }
     ],
     "uses": [],
@@ -118,7 +118,7 @@
   "inheritedRelations": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:imu",
+        "id": "urn:ngm:class:inertial-measurement-unit",
         "label": "IMU"
       },
       {
@@ -134,8 +134,8 @@
         "label": "Sensor Fusion"
       },
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
       },
       {
         "id": "urn:ngm:class:stereo-camera",
@@ -146,14 +146,22 @@
         "label": "Tactile Sensor"
       },
       {
-        "id": "urn:ngm:class:collaborative-systems-modality-robotics",
-        "label": "Collaborative Robotics"
+        "id": "urn:ngm:class:loop-closure-detection",
+        "label": "Loop Closure Detection"
       }
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:actuators",
-        "label": "Actuators"
+        "id": "urn:ngm:class:real-time-processing",
+        "label": "Real-time Processing"
+      },
+      {
+        "id": "urn:ngm:class:sensor-fusion",
+        "label": "Sensor Fusion"
+      },
+      {
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
       },
       {
         "id": "urn:ngm:class:control-system",
@@ -164,8 +172,8 @@
         "label": "Kinematics"
       },
       {
-        "id": "urn:ngm:class:sensors",
-        "label": "Sensors"
+        "id": "urn:ngm:class:sensor",
+        "label": "Sensor"
       },
       {
         "id": "urn:ngm:class:depth-sensing",
@@ -174,14 +182,6 @@
       {
         "id": "urn:ngm:class:low-latency",
         "label": "Low Latency"
-      },
-      {
-        "id": "urn:ngm:class:real-time-rendering",
-        "label": "Real-Time Rendering"
-      },
-      {
-        "id": "urn:ngm:class:sensor-fusion",
-        "label": "Sensor Fusion"
       }
     ],
     "enables": [
@@ -194,12 +194,20 @@
         "label": "Motion Planning"
       },
       {
-        "id": "urn:ngm:class:spatial-anchor",
-        "label": "Spatial Anchor"
+        "id": "urn:ngm:class:augmented-reality",
+        "label": "Augmented Reality"
       },
       {
-        "id": "urn:ngm:class:spatial-mapping",
-        "label": "Spatial Mapping"
+        "id": "urn:ngm:class:indoor-navigation",
+        "label": "Indoor Navigation"
+      },
+      {
+        "id": "urn:ngm:class:mixed-reality",
+        "label": "Mixed Reality"
+      },
+      {
+        "id": "urn:ngm:class:spatial-anchor",
+        "label": "Spatial Anchor"
       },
       {
         "id": "urn:ngm:class:autonomous-manufacturing",
@@ -208,17 +216,17 @@
       {
         "id": "urn:ngm:class:humanoid-robotics",
         "label": "Humanoid Robotics"
-      },
-      {
-        "id": "urn:ngm:class:industrial-automation",
-        "label": "IndustrialAutomation"
-      },
-      {
-        "id": "urn:ngm:class:precision-manufacturing",
-        "label": "Precision Engineering"
       }
     ],
     "dependsOn": [
+      {
+        "id": "urn:ngm:class:odometry",
+        "label": "Odometry"
+      },
+      {
+        "id": "urn:ngm:class:point-cloud",
+        "label": "Point Cloud"
+      },
       {
         "id": "urn:ngm:class:feedback-loop",
         "label": "Feedback Loops"
@@ -229,6 +237,10 @@
       }
     ],
     "contrastsWith": [
+      {
+        "id": "urn:ngm:class:gps",
+        "label": "GPS Positioning"
+      },
       {
         "id": "urn:ngm:class:human-in-the-loop",
         "label": "Human in the Loop"
@@ -252,6 +264,14 @@
     ],
     "bridgesTo": [
       {
+        "id": "urn:ngm:class:autonomous-vehicle",
+        "label": "Autonomous Vehicle"
+      },
+      {
+        "id": "urn:ngm:class:digital-twin",
+        "label": "Digital Twin"
+      },
+      {
         "id": "urn:ngm:class:artificial-intelligence",
         "label": "Artificial Intelligence"
       },
@@ -260,15 +280,11 @@
         "label": "Computer Vision"
       },
       {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
-      },
-      {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
-        "id": "urn:ngm:class:agents",
+        "id": "urn:ngm:class:agent",
         "label": "Intelligent Agents"
       },
       {
@@ -278,44 +294,40 @@
       {
         "id": "urn:ngm:class:earth-observation-and-geospatial-sensing",
         "label": "Earth Observation and Geospatial Sensing"
-      },
-      {
-        "id": "urn:ngm:class:extended-reality",
-        "label": "Extended Reality"
       }
     ],
     "uses": [
+      {
+        "id": "urn:ngm:class:computer-vision-system",
+        "label": "Computer Vision System"
+      },
+      {
+        "id": "urn:ngm:class:depth-camera",
+        "label": "Depth Camera"
+      },
       {
         "id": "urn:ngm:class:depth-sensing",
         "label": "Depth Sensing"
       },
       {
+        "id": "urn:ngm:class:inertial-measurement-unit",
+        "label": "Inertial Measurement Unit"
+      },
+      {
+        "id": "urn:ngm:class:lidar",
+        "label": "Lidar"
+      },
+      {
+        "id": "urn:ngm:class:neural-radiance-field",
+        "label": "Neural Radiance Field"
+      },
+      {
+        "id": "urn:ngm:class:photogrammetry",
+        "label": "Photogrammetry"
+      },
+      {
         "id": "urn:ngm:class:sensor-fusion",
         "label": "Sensor Fusion"
-      },
-      {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
-      },
-      {
-        "id": "urn:ngm:class:computer-vision",
-        "label": "Computer Vision"
-      },
-      {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
-      },
-      {
-        "id": "urn:ngm:class:natural-language-processing",
-        "label": "Natural Language Processing"
-      },
-      {
-        "id": "urn:ngm:class:eye-tracking",
-        "label": "Eye Tracking"
-      },
-      {
-        "id": "urn:ngm:class:geospatial-technology",
-        "label": "Geospatial Technology"
       }
     ],
     "supports": [
@@ -404,20 +416,20 @@
         "label": "Visual Odometry"
       },
       {
+        "id": "urn:ngm:class:ar-technology",
+        "label": "AR Technology"
+      },
+      {
         "id": "urn:ngm:class:lidar",
         "label": "Lidar"
       },
       {
-        "id": "urn:ngm:class:artificial-intelligence",
-        "label": "Artificial Intelligence"
+        "id": "urn:ngm:class:scene-understanding",
+        "label": "Scene Understanding"
       },
       {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
-      },
-      {
-        "id": "urn:ngm:class:io-t-sensors",
-        "label": "IoT Sensors"
+        "id": "urn:ngm:class:spatial-computing",
+        "label": "Spatial Computing"
       }
     ]
   },
@@ -431,8 +443,8 @@
       "label": "metaverse"
     },
     {
-      "slug": "spatial-mapping-technology",
-      "label": "Spatial Mapping Technology"
+      "slug": "spatial-mapping",
+      "label": "Spatial Mapping"
     }
   ],
   "backlinks": [],

@@ -9,25 +9,38 @@ maturity: established
 quality: 0.72
 is-a:
   - urn:ngm:class:byzantine-fault-tolerance
+hasPart:
+  - urn:ngm:class:pre-prepare-phase
+  - urn:ngm:class:commit-phase
 requires:
   - urn:ngm:class:partial-synchrony
   - urn:ngm:class:public-key-infrastructure
+  - urn:ngm:class:quorum-certificate
+  - urn:ngm:class:message-authentication-code
+  - urn:ngm:class:state-machine-replication
 enables:
-  - urn:ngm:class:distributed-ledger-technology
+  - urn:ngm:class:distributed-ledger
   - urn:ngm:class:blockchain-infrastructure
   - urn:ngm:class:deterministic-finality
   - urn:ngm:class:state-machine-replication
   - urn:ngm:class:permissioned-blockchain
+  - urn:ngm:class:finality
+  - urn:ngm:class:blockchain-governance
 implements:
   - urn:ngm:class:byzantine-agreement
-  - urn:ngm:class:total-order-broadcast
+  - urn:ngm:class:atomic-broadcast
+  - urn:ngm:class:byzantine-fault-tolerance
+  - urn:ngm:class:consensus-algorithm
 contrastsWith:
   - urn:ngm:class:proof-of-work
   - urn:ngm:class:proof-of-stake
   - urn:ngm:class:crash-fault-tolerance
+  - urn:ngm:class:nakamoto-consensus
 bridgesTo:
   - urn:ngm:class:hyperledger-fabric
   - urn:ngm:class:enterprise-blockchain
+  - urn:ngm:class:distributed-system
+  - urn:ngm:class:fault-tolerant-computing
 uses:
   - urn:ngm:class:consensus-protocol
   - urn:ngm:class:distributed-system
@@ -35,12 +48,20 @@ uses:
   - urn:ngm:class:message-authentication-code
   - urn:ngm:class:quorum-system
   - urn:ngm:class:view-change-protocol
+  - urn:ngm:class:validator-node
+  - urn:ngm:class:digital-signature
+  - urn:ngm:class:public-key-cryptography
+supports:
+  - urn:ngm:class:hyperledger-fabric
 relatedTo:
   - urn:ngm:class:dynamic-scalable-bft
   - urn:ngm:class:consensus-mechanism
   - urn:ngm:class:bc-protocol-and-consensus
   - urn:ngm:class:hot-stuff
   - urn:ngm:class:tendermint
+  - urn:ngm:class:federated-byzantine-fault-tolerance
+  - urn:ngm:class:leader-based-protocol
+  - urn:ngm:class:atomic-broadcast
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

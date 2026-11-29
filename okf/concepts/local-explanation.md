@@ -8,7 +8,7 @@ description: Interpretability techniques that explain individual model predictio
 maturity: emerging
 quality: 0
 is-a:
-  - urn:ngm:class:model-interpretability
+  - urn:ngm:class:interpretability
 enables:
   - urn:ngm:class:accountability
   - urn:ngm:class:fairness

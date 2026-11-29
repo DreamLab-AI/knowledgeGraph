@@ -14,9 +14,6 @@ hasPart:
   - urn:ngm:class:risk-assessment
   - urn:ngm:class:user-protection
   - urn:ngm:class:safety-guideline
-  - urn:ngm:class:risk-assessment
-  - urn:ngm:class:incident-response
-  - urn:ngm:class:user-protection
 requires:
   - urn:ngm:class:safety-assessment
   - urn:ngm:class:user-monitoring
@@ -25,7 +22,6 @@ enables:
   - urn:ngm:class:well-being
   - urn:ngm:class:risk-mitigation
   - urn:ngm:class:safe-immersive-experience
-  - urn:ngm:class:well-being
 implements:
   - urn:ngm:class:metaverse-governance-and-safeguarding
 partOf:

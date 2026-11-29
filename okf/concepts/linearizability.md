@@ -23,7 +23,7 @@ uses:
   - urn:ngm:class:raft
   - urn:ngm:class:paxos
 supports:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
 relatedTo:
   - urn:ngm:class:consensus-algorithm
   - urn:ngm:class:distributed-consensus

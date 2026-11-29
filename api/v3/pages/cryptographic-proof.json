@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A cryptographic proof is a mathematical construction that enables one party to demonstrate the truth of a statement or possession of secret knowledge to a verifying party in a computationally sound and tamper-evident manner, without necessarily revealing the underlying information itself. Rooted in complexity theory and interactive proof systems, cryptographic proofs provide infeasibility guarantees: a computationally bounded adversary cannot forge a valid proof for a false statement. The field spans classical constructions such as hash-based commitments and digital signatures, through to advanced non-interactive arguments including zk-SNARKs and STARKs, and underpins security across blockchain, identity, and privacy-preserving computation domains.",
+  "definition": "A cryptographic proof is a mathematical construction by which a prover convinces a verifier that a statement is true, or that the prover holds some secret, such that a computationally bounded adversary cannot forge a convincing proof of a falsehood. Some proofs also hide the underlying information entirely. The family ranges from digital signatures and Merkle membership proofs to zero-knowledge arguments such as zk-SNARKs and zk-STARKs, and underpins blockchain scaling, privacy-preserving credentials and verifiable computation.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:cryptography",
@@ -42,6 +42,18 @@
       {
         "id": "urn:ngm:class:commitment-scheme",
         "label": "Commitment Scheme"
+      },
+      {
+        "id": "urn:ngm:class:zk-snark",
+        "label": "zk-SNARK"
+      },
+      {
+        "id": "urn:ngm:class:zk-starks",
+        "label": "zk-STARK"
+      },
+      {
+        "id": "urn:ngm:class:merkle-proof",
+        "label": "Merkle Proof"
       }
     ],
     "requires": [
@@ -56,6 +68,14 @@
       {
         "id": "urn:ngm:class:elliptic-curve-cryptography",
         "label": "Elliptic Curve Cryptography"
+      },
+      {
+        "id": "urn:ngm:class:computational-hardness-assumption",
+        "label": "Computational Hardness Assumption"
+      },
+      {
+        "id": "urn:ngm:class:trusted-setup",
+        "label": "Trusted Setup"
       }
     ],
     "enables": [
@@ -82,6 +102,18 @@
       {
         "id": "urn:ngm:class:digital-identity",
         "label": "Digital Identity"
+      },
+      {
+        "id": "urn:ngm:class:data-availability",
+        "label": "Data Availability"
+      },
+      {
+        "id": "urn:ngm:class:privacy-preserving-authentication",
+        "label": "Privacy-Preserving Authentication"
+      },
+      {
+        "id": "urn:ngm:class:trust-minimisation",
+        "label": "Trust Minimisation"
       }
     ],
     "dependsOn": [],
@@ -94,6 +126,14 @@
       {
         "id": "urn:ngm:class:multi-party-computation",
         "label": "Multi-Party Computation"
+      },
+      {
+        "id": "urn:ngm:class:interactive-proof",
+        "label": "Interactive Proof"
+      },
+      {
+        "id": "urn:ngm:class:fraud-proof",
+        "label": "Fraud Proof"
       }
     ],
     "bridgesTo": [
@@ -110,8 +150,12 @@
         "label": "AI Model Attestation"
       },
       {
-        "id": "urn:ngm:class:verifiable-credentials",
-        "label": "Verifiable Credential"
+        "id": "urn:ngm:class:distributed-collaboration",
+        "label": "Distributed Collaboration"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning",
+        "label": "Machine Learning"
       }
     ],
     "uses": [
@@ -126,6 +170,22 @@
       {
         "id": "urn:ngm:class:elliptic-curve-cryptography",
         "label": "Elliptic Curve Cryptography"
+      },
+      {
+        "id": "urn:ngm:class:zero-knowledge-proof",
+        "label": "Zero-Knowledge Proof"
+      },
+      {
+        "id": "urn:ngm:class:hash-function",
+        "label": "Hash Function"
+      },
+      {
+        "id": "urn:ngm:class:commitment-scheme",
+        "label": "Commitment Scheme"
+      },
+      {
+        "id": "urn:ngm:class:public-key-infrastructure",
+        "label": "Public Key Infrastructure"
       }
     ],
     "supports": [
@@ -144,6 +204,18 @@
       {
         "id": "urn:ngm:class:non-repudiation",
         "label": "Non-Repudiation"
+      },
+      {
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
+      },
+      {
+        "id": "urn:ngm:class:rollup",
+        "label": "Validity Rollup"
+      },
+      {
+        "id": "urn:ngm:class:certificate-transparency",
+        "label": "Certificate Transparency"
       }
     ],
     "standardizedBy": [],
@@ -158,12 +230,32 @@
         "label": "Blockchain Protocol"
       },
       {
-        "id": "urn:ngm:class:secure-multi-party-computation",
-        "label": "Secure Multi-Party Computation"
+        "id": "urn:ngm:class:multi-party-computation",
+        "label": "Multi-Party Computation"
       },
       {
         "id": "urn:ngm:class:homomorphic-encryption",
         "label": "Homomorphic Encryption"
+      },
+      {
+        "id": "urn:ngm:class:cryptographic-primitive",
+        "label": "Cryptographic Primitive"
+      },
+      {
+        "id": "urn:ngm:class:digital-signature",
+        "label": "Digital Signature"
+      },
+      {
+        "id": "urn:ngm:class:merkle-tree",
+        "label": "Merkle Tree"
+      },
+      {
+        "id": "urn:ngm:class:erasure-coding",
+        "label": "Erasure Coding"
+      },
+      {
+        "id": "urn:ngm:class:cryptographic-accumulator",
+        "label": "Accumulator"
       }
     ]
   },
@@ -305,12 +397,12 @@
         "label": "Secure Communication"
       },
       {
-        "id": "urn:ngm:class:privacy-preserving-computation",
-        "label": "Privacy-Preserving Computation"
+        "id": "urn:ngm:class:multi-party-computation",
+        "label": "Multi-Party Computation"
       },
       {
-        "id": "urn:ngm:class:secure-multi-party-computation",
-        "label": "Secure Multi-Party Computation"
+        "id": "urn:ngm:class:privacy-preserving-computation",
+        "label": "Privacy-Preserving Computation"
       },
       {
         "id": "urn:ngm:class:zero-knowledge-proof",
@@ -393,10 +485,6 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
-      },
-      {
         "id": "urn:ngm:class:post-quantum-cryptography",
         "label": "Post-Quantum Cryptography"
       },
@@ -423,6 +511,10 @@
       {
         "id": "urn:ngm:class:distributed-identity",
         "label": "Distributed Identity"
+      },
+      {
+        "id": "urn:ngm:class:ai-governance-and-ethics",
+        "label": "AI Governance and Ethics"
       }
     ],
     "uses": [
@@ -433,6 +525,10 @@
       {
         "id": "urn:ngm:class:digital-certificate",
         "label": "Digital Certificate"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -449,10 +545,6 @@
         "label": "Digital Identity"
       },
       {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
-      },
-      {
         "id": "urn:ngm:class:decentralised-application",
         "label": "Decentralised Application"
       },
@@ -467,6 +559,10 @@
       {
         "id": "urn:ngm:class:regulatory-compliance",
         "label": "Regulatory Compliance"
+      },
+      {
+        "id": "urn:ngm:class:security-framework",
+        "label": "Security Framework"
       }
     ],
     "standardizedBy": [
@@ -499,8 +595,8 @@
         "label": "OECD Principles on AI"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -515,10 +611,6 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:multi-party-computation",
-        "label": "Multi-Party Computation"
-      },
-      {
         "id": "urn:ngm:class:threshold-cryptography",
         "label": "Threshold Cryptography"
       },
@@ -531,8 +623,8 @@
         "label": "Network Security"
       },
       {
-        "id": "urn:ngm:class:threat-model",
-        "label": "Threat Model"
+        "id": "urn:ngm:class:threat-modelling",
+        "label": "Threat Modelling"
       },
       {
         "id": "urn:ngm:class:supply-chain-security",
@@ -545,6 +637,10 @@
       {
         "id": "urn:ngm:class:algorithmic-accountability",
         "label": "Algorithmic Accountability"
+      },
+      {
+        "id": "urn:ngm:class:corporate-governance",
+        "label": "Corporate Governance"
       }
     ]
   },
@@ -599,5 +695,127 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/22145.22178"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2501.05500v1"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1007/3-540-47721-7_12"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2402.15293v4"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/SP.2018.00020"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://github.com/ovasylenko/awesome-zkp"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://eips.ethereum.org/EIPS/eip-196"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://eips.ethereum.org/EIPS/eip-197"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://eips.ethereum.org/EIPS/eip-1108"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://blog.ethereum.org/en/2025/07/10/realtime-proving"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://blog.succinct.xyz/sp1-hypercube/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://blog.succinct.xyz/real-time-proving-16-gpus/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://ethproofs.org/blog/ethproofs-2025-review-2026-roadmap"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://blog.alignedlayer.com/the-year-of-zkvm-real-time-proving-milestones-present-and-future/"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://ethproofs.org/blog/the-ethproofs-on-prem-proving-initiative-updated-real-time-proving-grants"
+    },
+    {
+      "id": "16",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/vc-data-model-2.0/"
+    },
+    {
+      "id": "17",
+      "rel": "standard",
+      "resource": "https://w3c.github.io/vc-overview/transitions/2026/v10/Overview.html"
+    },
+    {
+      "id": "18",
+      "rel": "standard",
+      "resource": "https://datatracker.ietf.org/doc/html/draft-irtf-cfrg-bbs-signatures"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://datatracker.ietf.org/meeting/126/materials/slides-126-cfrg-longfellow-zk-00.pdf"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2404.16109v1"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/abs/10.1145/3830454.3832622"
+    },
+    {
+      "id": "22",
+      "rel": "standard",
+      "resource": "https://csrc.nist.gov/Projects/post-quantum-cryptography/publications"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://csrc.nist.gov/csrc/media/presentations/2026/mpts2026-3b1/images-media/mpts2026-3b1-slides-nist-pqc-moody.pdf"
+    },
+    {
+      "id": "24",
+      "rel": "standard",
+      "resource": "https://www.nist.gov/publications/status-report-second-round-additional-digital-signature-schemes-nist-post-quantum"
+    }
+  ]
 }

@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Predictive Maintenance (PdM) is a condition-based maintenance strategy that uses continuous or periodic monitoring of physical asset health signals\u2014vibration, temperature, acoustic emission, current draw, oil particle count, ultrasound, and corrosion metrics\u2014combined with machine learning inf...",
+  "definition": "Predictive maintenance (PdM) is a condition-based maintenance strategy that uses measured asset-health signals, such as vibration, temperature, acoustic emission and motor current, together with statistical or machine-learning models to estimate remaining useful life, so that an intervention is scheduled shortly before expected functional failure rather than at a fixed interval or after breakdown. It extends condition monitoring and diagnostics with prognostics, and is framed by the ISO 17359 programme guidelines and the ISO 13374, ISO 13379 and ISO 13381 series on data processing, diagnostics and prognostics.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-application",
@@ -64,7 +64,7 @@
         "label": "Health Index"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IIoT Sensors"
       },
       {
@@ -78,10 +78,6 @@
       {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
-      },
-      {
-        "id": "urn:ngm:class:io-t-sensors",
-        "label": "IIoT Sensors"
       }
     ],
     "requires": [
@@ -112,6 +108,14 @@
       {
         "id": "urn:ngm:class:training-data",
         "label": "Training Data"
+      },
+      {
+        "id": "urn:ngm:class:sensor-calibration",
+        "label": "Sensor Calibration"
+      },
+      {
+        "id": "urn:ngm:class:edge-gateway",
+        "label": "Edge Gateway"
       }
     ],
     "enables": [
@@ -184,8 +188,8 @@
         "label": "Autoencoder"
       },
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
         "id": "urn:ngm:class:fft",
@@ -198,10 +202,6 @@
       {
         "id": "urn:ngm:class:convolutional-neural-network",
         "label": "Convolutional Neural Networks"
-      },
-      {
-        "id": "urn:ngm:class:boosting",
-        "label": "Gradient Boosting"
       }
     ],
     "contrastsWith": [
@@ -335,6 +335,18 @@
       {
         "id": "urn:ngm:class:non-destructive-evaluation",
         "label": "Non-Destructive Evaluation"
+      },
+      {
+        "id": "urn:ngm:class:condition-monitoring",
+        "label": "Condition Monitoring"
+      },
+      {
+        "id": "urn:ngm:class:failure-mode-and-effects-analysis",
+        "label": "Failure Mode And Effects Analysis"
+      },
+      {
+        "id": "urn:ngm:class:operations-research",
+        "label": "Operations Research"
       }
     ]
   },
@@ -365,14 +377,9 @@
       "slug": "internet-of-things"
     },
     {
-      "id": "urn:ngm:class:distributed-systems",
-      "label": "Distributed Systems",
-      "slug": "distributed-systems"
-    },
-    {
-      "id": "urn:ngm:class:digital-infrastructure",
-      "label": "Digital Infrastructure",
-      "slug": "digital-infrastructure"
+      "id": "urn:ngm:class:distributed-system",
+      "label": "Distributed System",
+      "slug": "distributed-system"
     },
     {
       "id": "urn:ngm:class:infra-computing-and-cloud",
@@ -447,16 +454,16 @@
         "label": "Computational Infrastructure"
       },
       {
+        "id": "urn:ngm:class:neural-network-architecture",
+        "label": "Neural Network Architecture"
+      },
+      {
         "id": "urn:ngm:class:optimisation-algorithm",
         "label": "Optimisation Algorithm"
       },
       {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
-      },
-      {
-        "id": "urn:ngm:class:dataset-curation",
-        "label": "Dataset Curation"
       }
     ],
     "enables": [
@@ -473,6 +480,10 @@
         "label": "IndustrialAutomation"
       },
       {
+        "id": "urn:ngm:class:adaptive-npcs",
+        "label": "Adaptive NPCs"
+      },
+      {
         "id": "urn:ngm:class:autonomous-system",
         "label": "Autonomous Systems"
       },
@@ -481,16 +492,12 @@
         "label": "Computer Vision"
       },
       {
+        "id": "urn:ngm:class:content-generation",
+        "label": "Content Generation"
+      },
+      {
         "id": "urn:ngm:class:deep-learning",
         "label": "Deep Learning"
-      },
-      {
-        "id": "urn:ngm:class:generative-ai",
-        "label": "Generative AI"
-      },
-      {
-        "id": "urn:ngm:class:natural-language-processing",
-        "label": "Natural Language Processing"
       }
     ],
     "dependsOn": [
@@ -557,8 +564,8 @@
         "label": "Reinforcement Learning"
       },
       {
-        "id": "urn:ngm:class:transformer-architecture",
-        "label": "Transformer Architecture"
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
       }
     ],
     "contrastsWith": [
@@ -591,8 +598,8 @@
         "label": "Centralised Computing"
       },
       {
-        "id": "urn:ngm:class:monolithic-architecture",
-        "label": "Monolithic Architecture"
+        "id": "urn:ngm:class:centralised-system",
+        "label": "Centralised System"
       }
     ],
     "bridgesTo": [
@@ -609,6 +616,10 @@
         "label": "Association Rule Learning"
       },
       {
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
+      },
+      {
         "id": "urn:ngm:class:data-governance",
         "label": "Data Governance"
       },
@@ -623,10 +634,6 @@
       {
         "id": "urn:ngm:class:smart-grid",
         "label": "Smart Grid"
-      },
-      {
-        "id": "urn:ngm:class:supply-chain-optimisation",
-        "label": "Supply Chain Optimisation"
       }
     ],
     "uses": [
@@ -707,8 +714,8 @@
         "label": "IEC 62541"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -1034,10 +1041,6 @@
       "label": "NVIDIA Omniverse"
     },
     {
-      "slug": "predictive-maintenance",
-      "label": "Predictive Maintenance"
-    },
-    {
       "slug": "quality-assurance",
       "label": "Quality Assurance"
     },
@@ -1058,7 +1061,7 @@
       "label": "Training Data"
     },
     {
-      "slug": "transformer",
+      "slug": "transformer-architecture",
       "label": "Transformer"
     }
   ],
@@ -1100,20 +1103,12 @@
       "label": "Industrial Metaverse"
     },
     {
-      "slug": "io-t-sensors",
-      "label": "Io T Sensors"
-    },
-    {
       "slug": "io-t-sensor-network",
       "label": "IoT Sensor Network"
     },
     {
-      "slug": "mechanical-component",
-      "label": "Mechanical Component"
-    },
-    {
-      "slug": "mechanical-component",
-      "label": "Mechanical Component"
+      "slug": "iot-sensor",
+      "label": "IoT Sensor"
     },
     {
       "slug": "mechanical-component",
@@ -1144,5 +1139,137 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "reliatic-pdm",
+      "rel": "reference",
+      "resource": "https://www.reliatic.com/glossary/predictive-maintenance"
+    },
+    {
+      "id": "samd-iso-series",
+      "rel": "reference",
+      "resource": "https://samd-solutions.de/wissen/predictive-maintenance-erklaert/en.html"
+    },
+    {
+      "id": "vibromera-condition-monitoring",
+      "rel": "reference",
+      "resource": "https://vibromera.eu/glossary/condition-monitoring/"
+    },
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.sciencedirect.com/science/article/pii/S0888327005001512"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://static.e-publishing.af.mil/production/1/afmc/publication/afmci21-103/afmci21-103.pdf"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/21832.html"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://committee.iso.org/committee/51538/x/catalogue/"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://standards.iteh.ai/catalog/standards/iso/7e333216-9ac0-496a-a1e3-fed56d4dd85e/iso-13381-1-2015"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.sciencedirect.com/science/article/pii/S0888327010002530"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.sciencedirect.com/science/article/pii/S0951832017307779"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2211.14730"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://ntrs.nasa.gov/citations/20090029214"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.nasa.gov/intelligent-systems-division/discovery-and-systems%20health/pcoe/pcoe-data-set-repository/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://data.phmsociety.org/wp-content/uploads/sites/9/2021/08/2021_Data_Challenge.pdf"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://hal.science/hal-00719503"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2310.10688"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2403.07815"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://ar5iv.labs.arxiv.org/html/2402.02592"
+    },
+    {
+      "id": "16",
+      "rel": "standard",
+      "resource": "https://cdn.standards.iteh.ai/samples/63180/ace1232a76714dc48087a6cfe49c2bda/ISO-20816-1-2016.pdf"
+    },
+    {
+      "id": "17",
+      "rel": "standard",
+      "resource": "https://www.sis.se/en/produkter/metrology-and-measurement-physical-phenomena/vibrations-shock-and-vibration-measurements/iso2081612016/"
+    },
+    {
+      "id": "18",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/55089.html"
+    },
+    {
+      "id": "19",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2023/1230/oj"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.consilium.europa.eu/en/press/press-releases/2026/06/29/artificial-intelligence-council-gives-final-green-light-to-simplify-and-streamline-rules/"
+    },
+    {
+      "id": "22",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2024/1781"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport_en"
+    }
+  ]
 }

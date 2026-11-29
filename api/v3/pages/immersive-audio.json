@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Immersive audio refers to audio reproduction and processing technologies that create a convincing three-dimensional sound field, enveloping the listener in a spatially accurate sonic environment. It encompasses object-based audio formats, binaural rendering, ambisonics, and head-related transfer function (HRTF) personalisation, enabling the perception of sounds positioned above, below, and around the listener rather than confined to a flat stereo plane.",
+  "definition": "Immersive audio is the family of recording, coding and rendering techniques that reproduce sound as a three-dimensional field around the listener, including height, rather than on a flat stereo or horizontal surround plane. It combines channel-based, object-based and scene-based representations with loudspeaker rendering or binaural headphone processing using head-related transfer functions, and is used in cinema, broadcasting, music streaming, games and extended reality.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:audio-technology",
@@ -27,7 +27,16 @@
   "maturity": "emerging",
   "relationships": {
     "hasPart": [],
-    "requires": [],
+    "requires": [
+      {
+        "id": "urn:ngm:class:rendering-pipeline",
+        "label": "Rendering Pipeline"
+      },
+      {
+        "id": "urn:ngm:class:xr-runtime-environment",
+        "label": "XR Runtime Environment"
+      }
+    ],
     "enables": [
       {
         "id": "urn:ngm:class:extended-reality-xr",
@@ -36,6 +45,18 @@
       {
         "id": "urn:ngm:class:immersive-experience-pipeline",
         "label": "Immersive Experience Pipeline"
+      },
+      {
+        "id": "urn:ngm:class:spatial-presence",
+        "label": "Spatial Presence"
+      },
+      {
+        "id": "urn:ngm:class:immersive-experience",
+        "label": "Immersive Experience"
+      },
+      {
+        "id": "urn:ngm:class:virtual-theater",
+        "label": "Virtual Theater"
       }
     ],
     "dependsOn": [],
@@ -54,9 +75,22 @@
       {
         "id": "urn:ngm:class:audio-processing",
         "label": "Audio Processing"
+      },
+      {
+        "id": "urn:ngm:class:signal-processing",
+        "label": "Signal Processing"
       }
     ],
-    "supports": [],
+    "supports": [
+      {
+        "id": "urn:ngm:class:virtual-reality",
+        "label": "Virtual Reality"
+      },
+      {
+        "id": "urn:ngm:class:augmented-reality",
+        "label": "Augmented Reality"
+      }
+    ],
     "standardizedBy": [],
     "partOf": [],
     "relatedTo": [
@@ -67,6 +101,10 @@
       {
         "id": "urn:ngm:class:audio-spatialization",
         "label": "Audio Spatialization"
+      },
+      {
+        "id": "urn:ngm:class:sc-display-and-rendering",
+        "label": "Display and Rendering"
       }
     ]
   },
@@ -100,10 +138,6 @@
   "inheritedRelations": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:immersive-audio-technology",
-        "label": "Immersive Audio Technology"
-      },
-      {
         "id": "urn:ngm:class:spatial-audio",
         "label": "Spatial Audio"
       },
@@ -130,6 +164,10 @@
       {
         "id": "urn:ngm:class:ray-tracing",
         "label": "Ray Tracing"
+      },
+      {
+        "id": "urn:ngm:class:real-time-rendering",
+        "label": "Real-Time Rendering"
       }
     ],
     "requires": [
@@ -196,8 +234,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       }
     ],
     "contrastsWith": [
@@ -333,20 +371,141 @@
       }
     ]
   },
-  "wikilinks": [],
+  "wikilinks": [
+    {
+      "slug": "audio-technology",
+      "label": "Audio Technology"
+    },
+    {
+      "slug": "metaverse",
+      "label": "metaverse"
+    },
+    {
+      "slug": "spatial-presence",
+      "label": "Spatial Presence"
+    },
+    {
+      "slug": "owl-thing",
+      "label": "owl:Thing"
+    }
+  ],
   "backlinks": [
     {
       "slug": "audio-parameters",
       "label": "Audio Parameters"
     },
     {
+      "slug": "audio-processing",
+      "label": "Audio Processing"
+    },
+    {
       "slug": "audio-spatialization",
       "label": "Audio Spatialization"
+    },
+    {
+      "slug": "spatial-audio-scene-description",
+      "label": "Spatial Audio Scene Description"
+    },
+    {
+      "slug": "spatial-audio",
+      "label": "Spatial Audio"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://www.itu.int/dms_pub/itu-r/opb/rep/R-REP-BT.2420-9-2026-PDF-E.pdf"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://developers.meta.com/vr/documentation/unreal/meta-xr-audio-sdk-unreal/"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/United_Kingdom_patent_394325"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://intothesoundfield.music.ox.ac.uk/michael-gerzon-story"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://spectrum.ieee.org/brave-new-sound"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.nhk.or.jp/strl/english/publica/bt/92/2.html"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.apple.com/newsroom/2021/05/apple-music-announces-spatial-audio-and-lossless-audio/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://opensource.googleblog.com/2025/01/introducing-eclipsa-audio-immersive-audio-for-everyone.html"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.forasoft.com/learn/audio-for-video/articles-audio/dolby-atmos-film-broadcast-music-streaming"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.forasoft.com/learn/audio-for-video/articles-audio/mpeg-h-3d-audio-deep-dive"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "http://aomedia.org/blog%20posts/IAMF-Immersive-Audio-for-a-New-Decade/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://newsroom.arm.com/blog/eclipsa-audio-google-samsung-arm"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.smpte.org/blog/immersive-sound-is-no-longer-a-differentiator-its-table-stakes-for-media-entertainment"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.research.unipd.it/handle/11577/3570939"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://ieeexplore.ieee.org/document/9746315/citations?tabFilter=papers"
+    },
+    {
+      "id": "16",
+      "rel": "standard",
+      "resource": "https://www.sofaconventions.org/mediawiki/index.php/SOFA_(Spatially_Oriented_Format_for_Acoustics)"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://support.apple.com/en-gb/102596"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://beta.developers.meta.com/horizon/documentation/unreal/meta-xr-audio-sdk-unreal-spatialize/"
+    }
+  ]
 }

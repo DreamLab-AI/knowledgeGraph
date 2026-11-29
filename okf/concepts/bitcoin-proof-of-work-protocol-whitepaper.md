@@ -18,7 +18,7 @@ enables:
   - urn:ngm:class:bitcoin-proof-of-work-protocol
   - urn:ngm:class:decentralised-finance
   - urn:ngm:class:cryptocurrency
-  - urn:ngm:class:blockchain-technology
+  - urn:ngm:class:blockchain
   - urn:ngm:class:bitcoin-protocol
 implements:
   - urn:ngm:class:proof-of-work
@@ -32,7 +32,7 @@ bridgesTo:
   - urn:ngm:class:zero-knowledge-proof
   - urn:ngm:class:smart-contract
 uses:
-  - urn:ngm:class:unspent-transaction-output
+  - urn:ngm:class:utxo
   - urn:ngm:class:elliptic-curve-cryptography
   - urn:ngm:class:sha-256
 relatedTo:
@@ -42,7 +42,6 @@ relatedTo:
   - urn:ngm:class:genesis-block
   - urn:ngm:class:cypherpunk-movement
   - urn:ngm:class:lightning-network
-  - urn:ngm:class:double-spending
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

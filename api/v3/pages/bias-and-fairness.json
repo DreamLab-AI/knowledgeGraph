@@ -4,18 +4,18 @@
   "slug": "bias-and-fairness",
   "public": true,
   "classIri": "urn:ngm:class:bias-and-fairness",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Bias and Fairness is the area of responsible AI concerned with detecting, measuring, and mitigating systematic disparities in how machine learning systems treat individuals and groups. It addresses biases that enter through training data, model design, and deployment context, and it formalises competing notions of fairness such as demographic parity, equalised odds, and individual fairness. The goal is to ensure that automated decisions do not unjustifiably disadvantage protected populations.",
+  "definition": "Bias and fairness is the area of [[Responsible AI]] concerned with detecting, measuring and reducing systematic disparities in how automated decision systems treat individuals and groups. It covers the ways data, model design and deployment context produce unequal outcomes, the formal definitions of fairness used to measure them, the technical and organisational methods used to mitigate them, and the legal and regulatory duties that now apply to high-stakes uses of machine learning.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:responsible-ai",
@@ -120,16 +120,16 @@
         "label": "Algorithmic Auditing"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
+        "id": "urn:ngm:class:fairness",
+        "label": "Fairness"
       },
       {
         "id": "urn:ngm:class:algorithmic-fairness",
         "label": "Algorithmic Fairness"
       },
       {
-        "id": "urn:ngm:class:algorithmic-impact-assessment",
-        "label": "Algorithmic Impact Assessment"
+        "id": "urn:ngm:class:ai-impact-assessment",
+        "label": "AI Impact Assessment"
       },
       {
         "id": "urn:ngm:class:regulatory-compliance",
@@ -164,8 +164,8 @@
         "label": "Fairness Assessment"
       },
       {
-        "id": "urn:ngm:class:algorithmic-impact-assessment",
-        "label": "Algorithmic Impact Assessment"
+        "id": "urn:ngm:class:ai-impact-assessment",
+        "label": "AI Impact Assessment"
       },
       {
         "id": "urn:ngm:class:diversity-non-discrimination-and-fairness",
@@ -294,10 +294,6 @@
         "label": "Bias"
       },
       {
-        "id": "urn:ngm:class:ai-ethics",
-        "label": "AI Ethics"
-      },
-      {
         "id": "urn:ngm:class:fairness-oecd",
         "label": "Fairness (OECD)"
       },
@@ -412,8 +408,8 @@
         "label": "AI Ethics"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
+        "id": "urn:ngm:class:ai-governance",
+        "label": "AI Governance"
       }
     ],
     "requires": [
@@ -530,8 +526,8 @@
         "label": "Algorithmic Bias"
       },
       {
-        "id": "urn:ngm:class:artificial-superintelligence-theory",
-        "label": "Artificial Superintelligence Theory"
+        "id": "urn:ngm:class:superintelligence",
+        "label": "Superintelligence"
       },
       {
         "id": "urn:ngm:class:surveillance-capitalism",
@@ -556,8 +552,8 @@
         "label": "Human Rights"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:digital-rights",
@@ -578,8 +574,8 @@
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:algorithmic-impact-assessment",
-        "label": "Algorithmic Impact Assessment"
+        "id": "urn:ngm:class:ai-impact-assessment",
+        "label": "AI Impact Assessment"
       },
       {
         "id": "urn:ngm:class:bias-mitigation-techniques",
@@ -588,6 +584,10 @@
       {
         "id": "urn:ngm:class:value-sensitive-design",
         "label": "Value-Sensitive Design"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -708,11 +708,207 @@
     {
       "slug": "ai-talent",
       "label": "AI Talent"
+    },
+    {
+      "slug": "healthcare-triage",
+      "label": "Healthcare Triage"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://supreme.justia.com/cases/federal/us/401/424/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://fairmlbook.org/"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://doi.org/10.6028/NIST.SP.1270"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1908.09635"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1111/j.1740-9713.2016.00960.x"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1610.02413"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1104.3913"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1703.06856"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1703.00056"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1609.05807"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/3287560.3287598"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1007/s10115-011-0463-8"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1412.3756"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://proceedings.mlr.press/v28/zemel13.html"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1801.07593"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1709.02012"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://fairlearn.org/"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1810.01943"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.propublica.org/article/machine-bias-risk-assessments-in-criminal-sentencing"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://proceedings.mlr.press/v81/buolamwini18a.html"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://doi.org/10.6028/NIST.IR.8280"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1126/science.aax2342"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://www.reuters.com/article/world/insight-amazon-scraps-secret-ai-recruiting-tool-that-showed-bias-against-women-idUSKCN1MK0AG/"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBDHA:2020:1878"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://www.judiciary.uk/wp-content/uploads/2020/08/R-Bridges-v-CC-South-Wales-ors-Judgment.pdf"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://chicagounbound.uchicago.edu/uclf/vol1989/iss1/8/"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1711.05144"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1607.06520"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2009.11462"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2110.08193"
+    },
+    {
+      "id": "31",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "32",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/news/ai-omnibus-enters-force"
+    },
+    {
+      "id": "33",
+      "rel": "reference",
+      "resource": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/how-do-we-ensure-fairness-in-ai/what-about-fairness-bias-and-discrimination/"
+    },
+    {
+      "id": "34",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/guidance/data-use-and-access-act-2025-data-protection-and-privacy-changes"
+    },
+    {
+      "id": "35",
+      "rel": "reference",
+      "resource": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/automated-decision-making/"
+    },
+    {
+      "id": "36",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/77607.html"
+    },
+    {
+      "id": "37",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/ai-act-standardisation"
+    },
+    {
+      "id": "38",
+      "rel": "standard",
+      "resource": "https://standards.ieee.org/ieee/7003/11357/"
+    }
+  ]
 }

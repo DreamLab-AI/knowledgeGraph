@@ -4,7 +4,7 @@ type: Class
 title: DWPose
 resource: urn:ngm:class:dwpose
 domain: artificial-intelligence
-description: DWPose is a whole-body 2D human pose estimation model developed by IDEA-Research that detects 133 keypoints spanning body, hands, face, and feet using a two-stage teacher-student knowledge distillation scheme. Its skeletal conditioning maps are widely used to drive spatial-conditioning systems such as ControlNet in diffusion-based image and video generation pipelines.
+description: DWPose is a family of whole-body two-dimensional human pose estimators released in 2023 by IDEA-Research. Built on the RTMPose architecture and trained with a two-stage knowledge distillation scheme, it predicts 133 COCO-WholeBody keypoints covering body, feet, face and hands. Its lasting influence comes from replacing OpenPose as the skeleton extractor in ControlNet workflows for Stable Diffusion
 maturity: established
 quality: 0.9
 is-a:
@@ -52,12 +52,11 @@ uses:
   - urn:ngm:class:mmpose
   - urn:ngm:class:coco-wholebody
   - urn:ngm:class:stable-diffusion
-  - urn:ngm:class:stable-diffusion
   - urn:ngm:class:diffusion-transformer
-  - urn:ngm:class:hugging-face-hub
+  - urn:ngm:class:hugging-face-model-hub
 supports:
   - urn:ngm:class:stable-diffusion
-  - urn:ngm:class:animatediff
+  - urn:ngm:class:temporal-motion-diffusion-adapter
   - urn:ngm:class:animateanyone
   - urn:ngm:class:digital-human-technology
   - urn:ngm:class:sports-analytics
@@ -79,9 +78,9 @@ relatedTo:
   - urn:ngm:class:motion-capture
   - urn:ngm:class:gesture-recognition
   - urn:ngm:class:smpl-body-model
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:48:39Z"}
 ---
 
 # DWPose
 
-DWPose is a whole-body 2D human pose estimation model developed by IDEA-Research that detects 133 keypoints spanning body, hands, face, and feet using a two-stage teacher-student knowledge distillation scheme. Its skeletal conditioning maps are widely used to drive spatial-conditioning systems such as ControlNet in diffusion-based image and video generation pipelines.
+DWPose is a family of whole-body two-dimensional human pose estimators released in 2023 by IDEA-Research. Built on the RTMPose architecture and trained with a two-stage knowledge distillation scheme, it predicts 133 COCO-WholeBody keypoints covering body, feet, face and hands. Its lasting influence comes from replacing OpenPose as the skeleton extractor in ControlNet workflows for Stable Diffusion, where its finger and facial keypoints improved the rendering of hands and faces.

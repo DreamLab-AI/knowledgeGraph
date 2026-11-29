@@ -228,8 +228,16 @@
     ],
     "enables": [
       {
+        "id": "urn:ngm:class:fine-tuning",
+        "label": "Fine-Tuning"
+      },
+      {
         "id": "urn:ngm:class:hyperparameter-optimisation",
         "label": "Hyperparameter Optimisation"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning",
+        "label": "Machine Learning"
       },
       {
         "id": "urn:ngm:class:machine-learning-discipline-model",
@@ -250,14 +258,6 @@
       {
         "id": "urn:ngm:class:decision-support",
         "label": "Decision Support"
-      },
-      {
-        "id": "urn:ngm:class:intelligent-automation",
-        "label": "Intelligent Automation"
-      },
-      {
-        "id": "urn:ngm:class:personalisation",
-        "label": "Personalisation"
       }
     ],
     "dependsOn": [
@@ -338,6 +338,10 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:ai-technique",
+        "label": "AI Technique"
+      },
+      {
         "id": "urn:ngm:class:convergence",
         "label": "Convergence"
       },
@@ -364,10 +368,6 @@
       {
         "id": "urn:ngm:class:simulated-annealing",
         "label": "Simulated Annealing"
-      },
-      {
-        "id": "urn:ngm:class:gradient-descent",
-        "label": "Gradient Descent"
       }
     ]
   },
@@ -391,8 +391,8 @@
   ],
   "backlinks": [
     {
-      "slug": "ai-model-development",
-      "label": "AI Model Development"
+      "slug": "ai-development",
+      "label": "AI Development"
     },
     {
       "slug": "ai-video",
@@ -427,16 +427,12 @@
       "label": "Artificial Intelligence Core"
     },
     {
-      "slug": "attention-mechanisms",
-      "label": "Attention Mechanisms"
+      "slug": "attention-mechanism",
+      "label": "Attention Mechanism"
     },
     {
       "slug": "attention-weight",
       "label": "Attention Weight"
-    },
-    {
-      "slug": "attention",
-      "label": "Attention"
     },
     {
       "slug": "automatic-differentiation",
@@ -499,12 +495,8 @@
       "label": "Feed Forward Network"
     },
     {
-      "slug": "gan",
-      "label": "GAN"
-    },
-    {
-      "slug": "generative-adversarial-networks",
-      "label": "Generative Adversarial Networks"
+      "slug": "generative-adversarial-network",
+      "label": "Generative Adversarial Network"
     },
     {
       "slug": "gradient-checkpointing",
@@ -539,16 +531,20 @@
       "label": "Model Training"
     },
     {
+      "slug": "negative-log-likelihood",
+      "label": "Negative Log-Likelihood"
+    },
+    {
       "slug": "neural-network",
       "label": "Neural Network"
     },
     {
-      "slug": "optimization-algorithms",
-      "label": "Optimization Algorithms"
+      "slug": "optimisation-algorithm",
+      "label": "Optimisation Algorithm"
     },
     {
-      "slug": "recurrent-neural-network",
-      "label": "Recurrent Neural Network"
+      "slug": "physics-informed-neural-network",
+      "label": "Physics-Informed Neural Network"
     },
     {
       "slug": "recurrent-neural-network",
@@ -567,16 +563,12 @@
       "label": "Training and fine tuning"
     },
     {
-      "slug": "transformers",
-      "label": "Transformers"
+      "slug": "transformer-architecture",
+      "label": "Transformer Architecture"
     },
     {
       "slug": "variational-autoencoder",
       "label": "Variational Autoencoder"
-    },
-    {
-      "slug": "variational-autoencoders",
-      "label": "Variational Autoencoders"
     }
   ],
   "reviewBinding": {

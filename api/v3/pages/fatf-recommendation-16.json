@@ -84,6 +84,11 @@
       "slug": "blockchain"
     },
     {
+      "id": "urn:ngm:class:blockchain-compliance",
+      "label": "Blockchain Compliance",
+      "slug": "blockchain-compliance"
+    },
+    {
       "id": "urn:ngm:class:customer-onboarding-discipline",
       "label": "Customer Onboarding Discipline",
       "slug": "customer-onboarding-discipline"
@@ -195,8 +200,8 @@
         "label": "Anti-Money Laundering"
       },
       {
-        "id": "urn:ngm:class:regulatory-frameworks",
-        "label": "Regulatory Frameworks"
+        "id": "urn:ngm:class:regulatory-framework",
+        "label": "Regulatory Framework"
       },
       {
         "id": "urn:ngm:class:travel-rule",
@@ -369,6 +374,10 @@
         "label": "Legal and Regulatory"
       },
       {
+        "id": "urn:ngm:class:regulatory-technology",
+        "label": "Regulatory Technology"
+      },
+      {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
       },
@@ -381,16 +390,12 @@
         "label": "Zero-Knowledge Proof"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:ai-energy-optimisation",
         "label": "AI Energy Optimisation"
-      },
-      {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
       }
     ],
     "uses": [
@@ -535,16 +540,16 @@
         "label": "AMLA"
       },
       {
+        "id": "urn:ngm:class:anti-money-laundering",
+        "label": "Anti-Money Laundering"
+      },
+      {
         "id": "urn:ngm:class:austrac",
         "label": "AUSTRAC"
       },
       {
         "id": "urn:ngm:class:beneficial-ownership",
         "label": "Beneficial Ownership"
-      },
-      {
-        "id": "urn:ngm:class:binance-settlement-2023",
-        "label": "Binance Settlement 2023"
       }
     ]
   },

@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "The comprehensive process of designing, developing, and deploying immersive 3D virtual environments using game engines, procedural generation algorithms, and specialized terrain tools, encompassing everything from initial concept to fully realized interactive digital worlds for games, metaverse p...",
+  "definition": "Virtual world creation is the design, construction and deployment of interactive three-dimensional environments, from initial concept to a navigable, simulated space. It combines authored assets, procedural algorithms, terrain and landscape tools, real-time engines with physics and lighting, and, increasingly, generative models that produce worlds from text, images or video. Its products serve games, simulation, film and television visual effects, training and metaverse platforms.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:sc-platform-and-environment",
@@ -44,6 +44,14 @@
       {
         "id": "urn:ngm:class:digital-content-creation",
         "label": "Digital Content Creation"
+      },
+      {
+        "id": "urn:ngm:class:game-engine",
+        "label": "Game Engine"
+      },
+      {
+        "id": "urn:ngm:class:3d-modelling",
+        "label": "3D Modeling"
       }
     ],
     "enables": [
@@ -54,6 +62,14 @@
       {
         "id": "urn:ngm:class:virtual-reality",
         "label": "Virtual Reality"
+      },
+      {
+        "id": "urn:ngm:class:metaverse-platform",
+        "label": "Metaverse Platform"
+      },
+      {
+        "id": "urn:ngm:class:immersive-experience",
+        "label": "Immersive Experience"
       }
     ],
     "dependsOn": [],
@@ -72,12 +88,29 @@
       {
         "id": "urn:ngm:class:rendering-engine",
         "label": "Rendering Engine"
+      },
+      {
+        "id": "urn:ngm:class:physics-simulation",
+        "label": "Physics Simulation"
+      },
+      {
+        "id": "urn:ngm:class:real-time-rendering",
+        "label": "Real-Time Rendering"
+      },
+      {
+        "id": "urn:ngm:class:3-d-content-generation",
+        "label": "3D Content Generation"
       }
     ],
     "supports": [],
     "standardizedBy": [],
     "partOf": [],
-    "relatedTo": []
+    "relatedTo": [
+      {
+        "id": "urn:ngm:class:3-d-development",
+        "label": "3D Development"
+      }
+    ]
   },
   "inferredSuperClasses": [
     {
@@ -189,10 +222,6 @@
         "label": "Digital Content"
       },
       {
-        "id": "urn:ngm:class:immersive-experience",
-        "label": "Immersive Experience"
-      },
-      {
         "id": "urn:ngm:class:interactive-media",
         "label": "Interactive Media"
       },
@@ -207,6 +236,10 @@
       {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
+      },
+      {
+        "id": "urn:ngm:class:immersive-computing",
+        "label": "Immersive Computing"
       }
     ],
     "dependsOn": [
@@ -215,8 +248,8 @@
         "label": "Cloud Computing"
       },
       {
-        "id": "urn:ngm:class:graphics-processing-unit",
-        "label": "Graphics Processing Unit"
+        "id": "urn:ngm:class:gpu",
+        "label": "GPU"
       }
     ],
     "contrastsWith": [
@@ -239,8 +272,8 @@
         "label": "Distributed Storage"
       },
       {
-        "id": "urn:ngm:class:non-fungible-token",
-        "label": "Non-Fungible Token"
+        "id": "urn:ngm:class:nft",
+        "label": "NFT"
       },
       {
         "id": "urn:ngm:class:3-d-reconstruction",
@@ -277,8 +310,8 @@
         "label": "Physically Based Rendering"
       },
       {
-        "id": "urn:ngm:class:rendering-technology",
-        "label": "Rendering Technology"
+        "id": "urn:ngm:class:rendering",
+        "label": "Rendering"
       },
       {
         "id": "urn:ngm:class:eye-tracking",
@@ -349,12 +382,12 @@
         "label": "Digital Content Layer"
       },
       {
-        "id": "urn:ngm:class:open-usd",
-        "label": "OpenUSD"
-      },
-      {
         "id": "urn:ngm:class:real-time-rendering",
         "label": "Real-Time Rendering"
+      },
+      {
+        "id": "urn:ngm:class:universal-scene-description",
+        "label": "OpenUSD"
       },
       {
         "id": "urn:ngm:class:avatar-system",
@@ -374,17 +407,107 @@
     {
       "slug": "metaverse",
       "label": "metaverse"
+    },
+    {
+      "slug": "3-d-development",
+      "label": "3D Development"
     }
   ],
   "backlinks": [
     {
       "slug": "game-engine",
       "label": "Game Engine"
+    },
+    {
+      "slug": "neural-3-d-generation",
+      "label": "Neural 3D Generation"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/325165.325247"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1007/978-1-4613-8476-2"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-engines-systems-and-workflows-overview-for-unity-developers"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://dev.epicgames.com/documentation/en-us/unreal-engine/lumen-global-illumination-and-reflections-in-unreal-engine"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.unrealengine.com/news/unreal-engine-5-7-is-now-available"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-engine-5-8-release-notes"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.bitethebytes.com/docs/world-creator/release-notes/version-2025.x/world-creator-2025.1"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://digitalproduction.com/2025/11/28/world-creator-2025-3-adds-orbx-godot-bridge-and-caves/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://blog.quadspinner.com/gaea-2-2-released/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.cgchannel.com/2026/06/quadspinner-releases-gaea-2-3/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.cgchannel.com/2026/11/bitethebytes-unveils-world-creator-4/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://quadspinner.com/Gaea3/"
+    },
+    {
+      "id": "13",
+      "rel": "standard",
+      "resource": "https://www.linuxfoundation.org/press/alliance-for-openusd-announces-core-specification-1.0-the-universal-language-for-building-3d-worlds"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://deepmind.google/blog/genie-3-a-new-frontier-for-world-models/"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://worldlabs.ai/blog/marble-world-model"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://worldlabs.ai/blog/announcing-the-world-api"
+    }
+  ]
 }

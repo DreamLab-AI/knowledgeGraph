@@ -63,10 +63,6 @@
         "label": "On-Device Machine Learning"
       },
       {
-        "id": "urn:ngm:class:on-device-learning",
-        "label": "On-Device Machine Learning"
-      },
-      {
         "id": "urn:ngm:class:private-cloud-compute",
         "label": "Private Cloud Compute"
       }
@@ -84,21 +80,9 @@
       {
         "id": "urn:ngm:class:arm-architecture",
         "label": "ARM Architecture"
-      },
-      {
-        "id": "urn:ngm:class:neural-processing-unit",
-        "label": "Neural Engine"
       }
     ],
     "contrastsWith": [
-      {
-        "id": "urn:ngm:class:microsoft",
-        "label": "Microsoft Corporation"
-      },
-      {
-        "id": "urn:ngm:class:google-ai-technology-corporation",
-        "label": "Google LLC"
-      },
       {
         "id": "urn:ngm:class:microsoft",
         "label": "Microsoft Corporation"
@@ -134,10 +118,6 @@
       {
         "id": "urn:ngm:class:unified-memory-architecture",
         "label": "Unified Memory Architecture"
-      },
-      {
-        "id": "urn:ngm:class:compiler",
-        "label": "LLVM Compiler Infrastructure"
       }
     ],
     "supports": [],
@@ -290,8 +270,8 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:semiconductor-fabrication",
-        "label": "Semiconductor Fabrication"
+        "id": "urn:ngm:class:semiconductor-manufacturing",
+        "label": "Semiconductor Manufacturing"
       },
       {
         "id": "urn:ngm:class:supply-chain",

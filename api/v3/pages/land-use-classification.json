@@ -46,10 +46,6 @@
       {
         "id": "urn:ngm:class:classification",
         "label": "Classification"
-      },
-      {
-        "id": "urn:ngm:class:earth-observation-processing",
-        "label": "Earth Observation Processing"
       }
     ]
   },

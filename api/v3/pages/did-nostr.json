@@ -54,7 +54,7 @@
     ],
     "implements": [
       {
-        "id": "urn:ngm:class:w3-c-did-core",
+        "id": "urn:ngm:class:w3-c-did",
         "label": "W3C DID Core"
       },
       {
@@ -175,6 +175,18 @@
         "label": "DID Document"
       },
       {
+        "id": "urn:ngm:class:did-method",
+        "label": "DID Method"
+      },
+      {
+        "id": "urn:ngm:class:did-resolver",
+        "label": "DID Resolver"
+      },
+      {
+        "id": "urn:ngm:class:did-uri",
+        "label": "DID URI"
+      },
+      {
         "id": "urn:ngm:class:didcomm",
         "label": "DIDComm"
       },
@@ -185,18 +197,6 @@
       {
         "id": "urn:ngm:class:verifiable-credentials",
         "label": "Verifiable Credential"
-      },
-      {
-        "id": "urn:ngm:class:decentralised-identifier",
-        "label": "Decentralised Identifier"
-      },
-      {
-        "id": "urn:ngm:class:digital-signature",
-        "label": "Digital Signature"
-      },
-      {
-        "id": "urn:ngm:class:verifiable-claim",
-        "label": "Verifiable Claim"
       }
     ],
     "requires": [
@@ -217,6 +217,10 @@
         "label": "Verifiable Data Registry"
       },
       {
+        "id": "urn:ngm:class:cryptographic-key",
+        "label": "Cryptographic Key"
+      },
+      {
         "id": "urn:ngm:class:cryptographic-key-management",
         "label": "Cryptographic Key Management"
       },
@@ -227,10 +231,6 @@
       {
         "id": "urn:ngm:class:did-method",
         "label": "DID Method"
-      },
-      {
-        "id": "urn:ngm:class:credential-storage",
-        "label": "Credential Storage"
       }
     ],
     "enables": [
@@ -251,6 +251,10 @@
         "label": "Cross-Border Authentication"
       },
       {
+        "id": "urn:ngm:class:cross-domain-identity",
+        "label": "Cross-Domain Identity"
+      },
+      {
         "id": "urn:ngm:class:privacy-by-design",
         "label": "Privacy By Design"
       },
@@ -259,18 +263,22 @@
         "label": "Privacy-Preserving Authentication"
       },
       {
-        "id": "urn:ngm:class:selective-disclosure",
-        "label": "Selective Disclosure"
-      },
-      {
-        "id": "urn:ngm:class:access-control",
-        "label": "Access Control"
+        "id": "urn:ngm:class:privacy-preserving-identity",
+        "label": "Privacy-Preserving Identity"
       }
     ],
     "dependsOn": [
       {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
+      },
+      {
+        "id": "urn:ngm:class:json-data-interchange-format-ld",
+        "label": "JSON-LD"
+      },
+      {
+        "id": "urn:ngm:class:w3-c-did",
+        "label": "W3C DID"
       },
       {
         "id": "urn:ngm:class:zero-knowledge-proof",
@@ -293,10 +301,6 @@
       {
         "id": "urn:ngm:class:w-3-c-verifiable-credentials-data-model",
         "label": "Verifiable Credentials Data Model"
-      },
-      {
-        "id": "urn:ngm:class:w3-c-did-specification",
-        "label": "W3C DID Specification"
       },
       {
         "id": "urn:ngm:class:did-nostr-identity",
@@ -355,8 +359,12 @@
         "label": "Access Control"
       },
       {
-        "id": "urn:ngm:class:ai-agent-identity",
+        "id": "urn:ngm:class:agent-identity",
         "label": "AI Agent Identity"
+      },
+      {
+        "id": "urn:ngm:class:did-nostr-identity",
+        "label": "DID Nostr Identity"
       },
       {
         "id": "urn:ngm:class:iot-device-authentication",
@@ -365,10 +373,6 @@
       {
         "id": "urn:ngm:class:web3",
         "label": "Web3"
-      },
-      {
-        "id": "urn:ngm:class:did-nostr-identity",
-        "label": "DID Nostr Identity"
       },
       {
         "id": "urn:ngm:class:spatial-computing",
@@ -381,20 +385,20 @@
         "label": "Content Addressing"
       },
       {
-        "id": "urn:ngm:class:cryptographic-key-pair",
-        "label": "Cryptographic Key Pair"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:key-pair",
+        "label": "Key Pair"
       },
       {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
       },
       {
-        "id": "urn:ngm:class:cryptographic-keys",
-        "label": "Cryptographic Keys"
+        "id": "urn:ngm:class:cryptographic-key",
+        "label": "Cryptographic Key"
       },
       {
         "id": "urn:ngm:class:did-document",
@@ -449,23 +453,31 @@
         "label": "W3C Verifiable Credentials Data Model"
       },
       {
-        "id": "urn:ngm:class:w3-c-did-specification",
-        "label": "W3C DID Specification"
+        "id": "urn:ngm:class:w3-c-did",
+        "label": "W3C DID"
       },
       {
         "id": "urn:ngm:class:verifiable-credentials",
         "label": "Verifiable Credential"
       },
       {
-        "id": "urn:ngm:class:w3-c-did-core",
-        "label": "W3C DID Core"
-      },
-      {
         "id": "urn:ngm:class:iso-iec",
         "label": "ISO/IEC"
+      },
+      {
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
+      {
+        "id": "urn:ngm:class:identity-management",
+        "label": "Identity Management"
+      },
+      {
+        "id": "urn:ngm:class:self-sovereign-identity",
+        "label": "Self Sovereign Identity"
+      },
       {
         "id": "urn:ngm:class:identity-and-access-management",
         "label": "Identity and Access Management"
@@ -501,8 +513,8 @@
         "label": "Federated Identity"
       },
       {
-        "id": "urn:ngm:class:oauth-2-0",
-        "label": "OAuth 2.0"
+        "id": "urn:ngm:class:infra-security-and-identity",
+        "label": "Security and Identity"
       }
     ]
   },

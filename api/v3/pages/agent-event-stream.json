@@ -50,12 +50,8 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:json-data-interchange-format-ld-1-1",
+        "id": "urn:ngm:class:json-data-interchange-format-ld",
         "label": "JSON-LD 1.1"
-      },
-      {
-        "id": "urn:ngm:class:web-socket",
-        "label": "WebSocket Support"
       },
       {
         "id": "urn:ngm:class:web-socket",
@@ -95,7 +91,7 @@
     "dependsOn": [],
     "implements": [
       {
-        "id": "urn:ngm:class:json-data-interchange-format-ld-1-1",
+        "id": "urn:ngm:class:json-data-interchange-format-ld",
         "label": "JSON-LD 1.1"
       },
       {
@@ -247,8 +243,8 @@
         "label": "Cloud Computing"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:orchestration",
@@ -347,6 +343,10 @@
       {
         "id": "urn:ngm:class:serverless-architecture",
         "label": "Serverless Computing"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -397,8 +397,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -494,8 +494,8 @@
       "label": "Fleet Observability"
     },
     {
-      "slug": "json-ld-1-1",
-      "label": "JSON-LD 1.1"
+      "slug": "json-data-interchange-format-ld",
+      "label": "JSON-LD"
     },
     {
       "slug": "monitoring-system",
@@ -534,8 +534,8 @@
       "label": "W3C Event Streams"
     },
     {
-      "slug": "web-socket-protocol",
-      "label": "WebSocket Protocol"
+      "slug": "web-socket",
+      "label": "WebSocket"
     },
     {
       "slug": "web-socket-support",
@@ -544,10 +544,6 @@
     {
       "slug": "work-tracking",
       "label": "Work Tracking"
-    },
-    {
-      "slug": "agent-event-stream",
-      "label": "Agent Event Stream"
     },
     {
       "slug": "data-layer",

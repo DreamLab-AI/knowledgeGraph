@@ -11,7 +11,7 @@ is-a:
   - urn:ngm:class:stablecoin
 hasPart:
   - urn:ngm:class:burning
-  - urn:ngm:class:proof-of-reserve
+  - urn:ngm:class:proof-of-reserves
 requires:
   - urn:ngm:class:collateral
   - urn:ngm:class:reserve
@@ -19,7 +19,7 @@ enables:
   - urn:ngm:class:peg
   - urn:ngm:class:arbitrage
 dependsOn:
-  - urn:ngm:class:proof-of-reserve
+  - urn:ngm:class:proof-of-reserves
 contrastsWith:
   - urn:ngm:class:minting
 uses:

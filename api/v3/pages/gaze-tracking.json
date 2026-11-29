@@ -38,8 +38,8 @@
         "label": "Perception System"
       },
       {
-        "id": "urn:ngm:class:computational-model",
-        "label": "Computational Model"
+        "id": "urn:ngm:class:computational-modelling",
+        "label": "Computational Modelling"
       }
     ],
     "enables": [
@@ -250,8 +250,8 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:graphics-processing-unit",
-        "label": "Graphics Processing Unit"
+        "id": "urn:ngm:class:gpu",
+        "label": "GPU"
       },
       {
         "id": "urn:ngm:class:head-mounted-display",
@@ -277,6 +277,10 @@
       }
     ],
     "bridgesTo": [
+      {
+        "id": "urn:ngm:class:usability-testing",
+        "label": "Usability Testing"
+      },
       {
         "id": "urn:ngm:class:3-d-reconstruction",
         "label": "3D Reconstruction"
@@ -304,10 +308,6 @@
       {
         "id": "urn:ngm:class:location-based-service",
         "label": "Location Based Service"
-      },
-      {
-        "id": "urn:ngm:class:tracking-technology",
-        "label": "Tracking Technology"
       }
     ],
     "uses": [
@@ -372,6 +372,18 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:apple-inc-technology-corporation-vision-pro",
+        "label": "Apple Vision Pro"
+      },
+      {
+        "id": "urn:ngm:class:open-xr",
+        "label": "OpenXR"
+      },
+      {
+        "id": "urn:ngm:class:spatial-computing",
+        "label": "Spatial Computing"
+      },
+      {
         "id": "urn:ngm:class:immersive-interface",
         "label": "Immersive Interface"
       },
@@ -390,18 +402,6 @@
       {
         "id": "urn:ngm:class:affective-computing",
         "label": "Affective Computing"
-      },
-      {
-        "id": "urn:ngm:class:conversational-ai",
-        "label": "Conversational AI"
-      },
-      {
-        "id": "urn:ngm:class:user-experience-design",
-        "label": "User Experience Design"
-      },
-      {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
       }
     ]
   },
@@ -414,6 +414,10 @@
     {
       "slug": "telecollaboration-and-telepresence",
       "label": "Telecollaboration and Telepresence"
+    },
+    {
+      "slug": "tracking",
+      "label": "Tracking"
     }
   ],
   "reviewBinding": {

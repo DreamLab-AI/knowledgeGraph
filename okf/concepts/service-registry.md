@@ -25,7 +25,7 @@ uses:
 supports:
   - urn:ngm:class:microservices
 partOf:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
 relatedTo:
   - urn:ngm:class:load-balancing
   - urn:ngm:class:api-gateway

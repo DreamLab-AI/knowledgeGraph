@@ -448,8 +448,8 @@
         "label": "Operations Research"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -488,10 +488,6 @@
         "label": "Constraint Solver"
       },
       {
-        "id": "urn:ngm:class:mathematical-optimisation",
-        "label": "Mathematical Optimisation"
-      },
-      {
         "id": "urn:ngm:class:multi-objective-optimisation",
         "label": "Multi Objective Optimisation"
       },
@@ -514,11 +510,19 @@
       {
         "id": "urn:ngm:class:information-theory",
         "label": "Information Theory"
+      },
+      {
+        "id": "urn:ngm:class:numerical-methods",
+        "label": "Numerical Methods"
       }
     ]
   },
   "wikilinks": [],
   "backlinks": [
+    {
+      "slug": "answer-set-programming",
+      "label": "Answer Set Programming"
+    },
     {
       "slug": "combinatorial-optimisation",
       "label": "Combinatorial Optimisation"
@@ -542,6 +546,10 @@
     {
       "slug": "intermodal-transport",
       "label": "Intermodal Transport"
+    },
+    {
+      "slug": "minizinc",
+      "label": "MiniZinc"
     }
   ],
   "reviewBinding": {

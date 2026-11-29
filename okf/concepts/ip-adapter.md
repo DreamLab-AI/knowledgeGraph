@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: IP-Adapter
 resource: urn:ngm:class:ip-adapter
-domain: ai
+domain: artificial-intelligence
 description: IP-Adapter (Image Prompt Adapter) is a lightweight adapter module for pre-trained text-to-image diffusion models that enables image-conditioned generation by injecting reference image features via a decoupled cross-attention mechanism. Introduced by Tencent AI Lab in 2023, it allows users to supply a reference image alongside a text prompt to control style, subject identity, or composition without
 maturity: established
 quality: 0.8

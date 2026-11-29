@@ -4,7 +4,7 @@ type: Class
 title: Decentralised Web
 resource: urn:ngm:class:decentralised-web
 domain: infrastructure
-description: Decentralised Web (dWeb) is the architectural counter-movement to platform-consolidated Web 2.0, comprising the family of protocols, data models, identity primitives and economic mechanisms that re-establish the original distributed character of the internet by replacing location-addressed client...
+description: The Decentralised Web (dWeb) is the family of protocols and architectural approaches that replace location-addressed, platform-hosted services with content-addressed storage, peer-to-peer or federated transport, and portable, user-controlled identity. Their aim is to let users change provider without losing their data, identity or audience, which each protocol achieves to a different degree. It in
 maturity: established
 quality: 0.52
 is-a:
@@ -27,7 +27,7 @@ hasPart:
   - urn:ngm:class:ipld
   - urn:ngm:class:lens-protocol
   - urn:ngm:class:libp2p
-  - urn:ngm:class:nostr-protocol
+  - urn:ngm:class:nostr
   - urn:ngm:class:solid
   - urn:ngm:class:orbitdb
 requires:
@@ -47,7 +47,6 @@ enables:
   - urn:ngm:class:trust-minimisation
   - urn:ngm:class:user-sovereignty
   - urn:ngm:class:censorship-resistance
-  - urn:ngm:class:local-first-software
 dependsOn:
   - urn:ngm:class:cryptography
   - urn:ngm:class:networking
@@ -64,8 +63,6 @@ implements:
   - urn:ngm:class:merkle-dag
   - urn:ngm:class:content-addressing
   - urn:ngm:class:gossip-protocol
-  - urn:ngm:class:crdt
-  - urn:ngm:class:portability
 contrastsWith:
   - urn:ngm:class:web-2-0
   - urn:ngm:class:software-as-a-service
@@ -75,26 +72,24 @@ contrastsWith:
   - urn:ngm:class:blockchain-only-web3
 bridgesTo:
   - urn:ngm:class:blockchain
+  - urn:ngm:class:data-sovereignty
 uses:
-  - urn:ngm:class:bitcoin-proof-of-work-protocol-lightning-network
-  - urn:ngm:class:cid
+  - urn:ngm:class:lightning-network
+  - urn:ngm:class:content-identifier
   - urn:ngm:class:ed25519
   - urn:ngm:class:multihash
   - urn:ngm:class:quic
   - urn:ngm:class:schnorr-signature
   - urn:ngm:class:web-socket
   - urn:ngm:class:web-rtc
-  - urn:ngm:class:schnorr-signatures
 supports:
   - urn:ngm:class:decentralised-storage
-  - urn:ngm:class:knowledge-graphs
+  - urn:ngm:class:knowledge-graph
   - urn:ngm:class:permanent-archives
   - urn:ngm:class:self-sovereign-identity
   - urn:ngm:class:decentralised-social-media
-  - urn:ngm:class:decentralised-storage
   - urn:ngm:class:peer-to-peer-messaging
   - urn:ngm:class:tokenised-economics
-  - urn:ngm:class:knowledge-graphs
 standardizedBy:
   - urn:ngm:class:bluesky-pbc
   - urn:ngm:class:ietf
@@ -103,7 +98,6 @@ standardizedBy:
   - urn:ngm:class:trust-over-ip-foundation
   - urn:ngm:class:world-wide-web-consortium
   - urn:ngm:class:protocol-labs
-  - urn:ngm:class:opensats
 relatedTo:
   - urn:ngm:class:crypto-anarchism
   - urn:ngm:class:cryptographic-privacy-activist
@@ -113,10 +107,10 @@ relatedTo:
   - urn:ngm:class:self-sovereign-identity
   - urn:ngm:class:semantic-web
   - urn:ngm:class:web3
-  - urn:ngm:class:cryptographic-privacy-activist
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:decentralised-identifier
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Decentralised Web
 
-Decentralised Web (dWeb) is the architectural counter-movement to platform-consolidated Web 2.0, comprising the family of protocols, data models, identity primitives and economic mechanisms that re-establish the original distributed character of the internet by replacing location-addressed client...
+The Decentralised Web (dWeb) is the family of protocols and architectural approaches that replace location-addressed, platform-hosted services with content-addressed storage, peer-to-peer or federated transport, and portable, user-controlled identity. Their aim is to let users change provider without losing their data, identity or audience, which each protocol achieves to a different degree. It includes IPFS, ActivityPub, the AT Protocol, Nostr and Solid, and is broader than blockchain-only Web3 because most of these protocols need no global consensus.

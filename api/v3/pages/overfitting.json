@@ -272,8 +272,44 @@
       "label": "Decision Tree"
     },
     {
+      "slug": "empirical-risk-minimisation",
+      "label": "Empirical Risk Minimisation"
+    },
+    {
+      "slug": "goodhart-s-law",
+      "label": "Goodhart's Law"
+    },
+    {
       "slug": "grokking",
       "label": "Grokking"
+    },
+    {
+      "slug": "imagenet",
+      "label": "ImageNet"
+    },
+    {
+      "slug": "k-nearest-neighbours",
+      "label": "K-Nearest Neighbours"
+    },
+    {
+      "slug": "logistic-regression",
+      "label": "Logistic Regression"
+    },
+    {
+      "slug": "mmlu",
+      "label": "MMLU"
+    },
+    {
+      "slug": "ms-marco",
+      "label": "MS MARCO"
+    },
+    {
+      "slug": "physics-informed-neural-network",
+      "label": "Physics-Informed Neural Network"
+    },
+    {
+      "slug": "swe-bench",
+      "label": "SWE-bench"
     },
     {
       "slug": "statistical-learning-theory",

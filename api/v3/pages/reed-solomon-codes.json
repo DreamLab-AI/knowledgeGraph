@@ -323,8 +323,8 @@
         "label": "Redundancy"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       }
     ],
     "implements": [
@@ -443,6 +443,10 @@
         "label": "Erasure Coding"
       },
       {
+        "id": "urn:ngm:class:failover",
+        "label": "Failover"
+      },
+      {
         "id": "urn:ngm:class:gossip-protocol",
         "label": "Gossip Protocol"
       },
@@ -457,10 +461,6 @@
       {
         "id": "urn:ngm:class:lamport-clocks",
         "label": "Lamport Clocks"
-      },
-      {
-        "id": "urn:ngm:class:vector-clocks",
-        "label": "Vector Clocks"
       }
     ],
     "supports": [
@@ -485,16 +485,16 @@
         "label": "Financial Trading Systems"
       },
       {
+        "id": "urn:ngm:class:graceful-degradation",
+        "label": "Graceful Degradation"
+      },
+      {
         "id": "urn:ngm:class:medical-devices",
         "label": "Medical Devices"
       },
       {
         "id": "urn:ngm:class:ai-trustworthiness-dimensions",
         "label": "AI Trustworthiness Dimensions"
-      },
-      {
-        "id": "urn:ngm:class:formal-verification",
-        "label": "Formal Verification"
       }
     ],
     "standardizedBy": [
@@ -551,6 +551,10 @@
         "label": "Reliability"
       },
       {
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
+      },
+      {
         "id": "urn:ngm:class:byzantine-generals-problem",
         "label": "Byzantine Generals Problem"
       },
@@ -563,12 +567,8 @@
         "label": "Chaos Engineering"
       },
       {
-        "id": "urn:ngm:class:distributed-consensus",
-        "label": "Distributed Consensus"
-      },
-      {
-        "id": "urn:ngm:class:eventual-consistency",
-        "label": "Eventual Consistency"
+        "id": "urn:ngm:class:crash-fault-tolerance",
+        "label": "Crash Fault Tolerance"
       }
     ]
   },

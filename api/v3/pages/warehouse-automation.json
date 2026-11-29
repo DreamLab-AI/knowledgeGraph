@@ -36,10 +36,6 @@
         "label": "Warehouse Management System"
       },
       {
-        "id": "urn:ngm:class:autonomous-mobile-robots",
-        "label": "Autonomous Mobile Robot"
-      },
-      {
         "id": "urn:ngm:class:automated-storage-and-retrieval-system",
         "label": "Automated Storage and Retrieval System"
       },
@@ -68,10 +64,6 @@
       {
         "id": "urn:ngm:class:fleet-management",
         "label": "Robot Fleet Management"
-      },
-      {
-        "id": "urn:ngm:class:fleet-management",
-        "label": "Robot Fleet Management"
       }
     ],
     "enables": [
@@ -94,16 +86,12 @@
         "label": "Enterprise Resource Planning"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
         "id": "urn:ngm:class:edge-computing",
         "label": "Edge Computing"
-      },
-      {
-        "id": "urn:ngm:class:io-t-sensors",
-        "label": "IoT Sensors"
       }
     ],
     "implements": [],
@@ -159,7 +147,7 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:multi-agent-systems",
+        "id": "urn:ngm:class:multi-agent-system",
         "label": "Multi-Agent Systems"
       },
       {
@@ -589,8 +577,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       },
       {
         "id": "urn:ngm:class:ieee-std-730",

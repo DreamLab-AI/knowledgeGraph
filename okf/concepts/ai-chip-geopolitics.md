@@ -10,7 +10,6 @@ quality: 0.35
 is-a:
   - urn:ngm:class:export-controls
 relatedTo:
-  - urn:ngm:class:export-controls
   - urn:ngm:class:ai-chips
   - urn:ngm:class:competition-in-ai
   - urn:ngm:class:ai-governance

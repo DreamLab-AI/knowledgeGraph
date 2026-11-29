@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "The protection of personal information and individual autonomy in digital and AI systems, encompassing data minimization, purpose limitation, transparency, consent management, and individual control over how personal data is collected, processed, stored, and shared; grounded in legal frameworks (GDPR, AI Act) and technical mechanisms (encryption, differential privacy, zero-knowledge proofs) across the full data lifecycle.",
+  "definition": "Privacy is the ability of individuals to determine when, how and to what extent information about them is collected, used, shared and retained, and to keep a sphere of life free from unwanted observation. In digital and AI systems it is secured by law, such as data protection regimes, and by engineering measures, including encryption, data minimisation, anonymisation, differential privacy and cryptographic proofs, applied across the whole data lifecycle.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:infra-legal-and-regulatory",
@@ -83,8 +83,8 @@
         "label": "GDPR"
       },
       {
-        "id": "urn:ngm:class:iso-iec-27701",
-        "label": "ISO-IEC 27701"
+        "id": "urn:ngm:class:iso-27701",
+        "label": "ISO 27701"
       },
       {
         "id": "urn:ngm:class:privacy-by-design",
@@ -180,8 +180,8 @@
         "label": "GDPR Compliance"
       },
       {
-        "id": "urn:ngm:class:intellectual-property-rights-framework",
-        "label": "Intellectual Property Rights Framework"
+        "id": "urn:ngm:class:intellectual-property-rights",
+        "label": "Intellectual Property Rights"
       },
       {
         "id": "urn:ngm:class:legal-framework",
@@ -244,16 +244,16 @@
         "label": "Distributed Collaboration"
       },
       {
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
+      },
+      {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
       },
       {
         "id": "urn:ngm:class:spatial-computing",
         "label": "Spatial Computing"
-      },
-      {
-        "id": "urn:ngm:class:autonomous-system",
-        "label": "Autonomous System"
       }
     ],
     "contrastsWith": [
@@ -284,6 +284,12 @@
         "label": "Telecollaboration"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:fault-tolerance",
@@ -304,8 +310,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -330,16 +336,16 @@
         "label": "Edge Computing"
       },
       {
-        "id": "urn:ngm:class:microservices",
-        "label": "Microservices"
+        "id": "urn:ngm:class:infra-computing-and-cloud",
+        "label": "Computing and Cloud"
       },
       {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
+        "id": "urn:ngm:class:infrastructure-as-code",
+        "label": "Infrastructure as Code"
       },
       {
-        "id": "urn:ngm:class:ai-technique",
-        "label": "AI Technique"
+        "id": "urn:ngm:class:kubernetes",
+        "label": "Kubernetes"
       }
     ]
   },
@@ -539,6 +545,10 @@
       "label": "Aztec"
     },
     {
+      "slug": "behavioural-science",
+      "label": "Behavioural Science"
+    },
+    {
       "slug": "bitcoin-technical-overview",
       "label": "Bitcoin Technical Overview"
     },
@@ -639,6 +649,10 @@
       "label": "Ethical Framework"
     },
     {
+      "slug": "face-detection",
+      "label": "Face Detection"
+    },
+    {
       "slug": "gdpr-article-25",
       "label": "GDPR Article 25"
     },
@@ -647,8 +661,16 @@
       "label": "HIPAA"
     },
     {
+      "slug": "imagenet",
+      "label": "ImageNet"
+    },
+    {
       "slug": "lightning-and-similar-l2",
       "label": "Lightning and Similar L2"
+    },
+    {
+      "slug": "online-safety",
+      "label": "Online Safety"
     },
     {
       "slug": "open-rights-group",
@@ -711,5 +733,167 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.jstor.org/stable/1321160"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://www.un.org/en/about-us/universal-declaration-of-human-rights"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/4372.4373"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://link.springer.com/chapter/10.1007/978-1-4757-0602-4_18"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.activism.net/cypherpunk/manifesto.html"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "http://www.hashcash.org/papers/hashcash.pdf"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://bitcoin.org/bitcoin.pdf"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://github.com/cashubtc/nuts"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://curia.europa.eu/site/upload/docs/application/pdf/2025-09/cp250106en.pdf"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.europarl.europa.eu/legislative-train/package-digital-package/file-digital-omnibus-on-ai"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.europarl.europa.eu/RegData/etudes/BRIE/2026/782651/EPRS_BRI(2026)782651_EN.pdf"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.legislation.gov.uk/ukpga/2025/18"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.legislation.gov.uk/uksi/2026/82/made"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.legislation.gov.uk/ukpga/2016/25"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.legislation.gov.uk/ukpga/2023/50"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://iapp.org/news/a/new-year-new-rules-us-state-privacy-requirements-coming-online-as-2026-begins"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.theguardian.com/world/2013/jun/06/us-tech-giants-nsa-data"
+    },
+    {
+      "id": "20",
+      "rel": "standard",
+      "resource": "https://signal.org/docs/"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.consilium.europa.eu/en/policies/prevent-child-sexual-abuse/timeline-prevention-of-child-sexual-abuse/"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://eucrim.eu/media/news/pdf/eucrim-news-csa-regulation-council-position-reached.pdf"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://www.europarl.europa.eu/legislative-train/spotlight-JD22/file-combating-child-sexual-abuse-online"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://www.publicaffairsbooks.com/titles/shoshana-zuboff/the-age-of-surveillance-capitalism/9781610395694/"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://link.springer.com/chapter/10.1007/11681878_14"
+    },
+    {
+      "id": "26",
+      "rel": "standard",
+      "resource": "https://csrc.nist.gov/pubs/sp/800/226/final"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1602.05629"
+    },
+    {
+      "id": "28",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/vc-data-model-2.0/"
+    },
+    {
+      "id": "29",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/71670.html"
+    },
+    {
+      "id": "30",
+      "rel": "standard",
+      "resource": "https://www.nist.gov/privacy-framework/new-projects/privacy-framework-version-11"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1093/idpl/ipx005"
+    },
+    {
+      "id": "32",
+      "rel": "standard",
+      "resource": "https://github.com/nostr-protocol/nips"
+    }
+  ]
 }

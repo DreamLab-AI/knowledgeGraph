@@ -26,7 +26,7 @@ contrastsWith:
   - urn:ngm:class:security-engineering
 bridgesTo:
   - urn:ngm:class:federated-learning
-  - urn:ngm:class:secure-multi-party-computation
+  - urn:ngm:class:multi-party-computation
 uses:
   - urn:ngm:class:differential-privacy
   - urn:ngm:class:homomorphic-encryption
@@ -36,7 +36,7 @@ supports:
   - urn:ngm:class:data-protection
   - urn:ngm:class:regulatory-compliance
 standardizedBy:
-  - urn:ngm:class:iso-iec-27701
+  - urn:ngm:class:iso-27701
   - urn:ngm:class:gdpr
 relatedTo:
   - urn:ngm:class:personal-data-store

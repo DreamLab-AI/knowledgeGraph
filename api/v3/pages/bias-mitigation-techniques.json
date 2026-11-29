@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Methods and interventions designed to reduce algorithmic bias and improve fairness in AI systems through modifications at pre-processing (data reweighting, resampling), in-processing (fairness constraints, adversarial debiasing), and post-processing (threshold optimisation) stages of the machine learning pipeline. Each approach involves tradeoffs between fairness improvement and predictive accuracy.",
+  "definition": "Bias mitigation techniques are methods that reduce unfair differences in how a machine learning system treats groups or individuals, so that its behaviour satisfies a chosen fairness criterion. They intervene on the training data (pre-processing), on the learning objective (in-processing) or on the model's outputs (post-processing), and are increasingly extended with causal and generative-model methods. Each involves trade-offs between fairness, accuracy and legal feasibility.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-governance-and-ethics",
@@ -58,10 +58,6 @@
       {
         "id": "urn:ngm:class:synthetic-data-generation",
         "label": "Synthetic Data Generation"
-      },
-      {
-        "id": "urn:ngm:class:data-reweighting",
-        "label": "Data Reweighting"
       },
       {
         "id": "urn:ngm:class:disparate-impact-removal",
@@ -120,8 +116,8 @@
         "label": "Algorithmic Accountability"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
+        "id": "urn:ngm:class:fairness",
+        "label": "Fairness"
       },
       {
         "id": "urn:ngm:class:algorithmic-fairness",
@@ -150,10 +146,6 @@
         "label": "Supervised Learning"
       },
       {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
-      },
-      {
         "id": "urn:ngm:class:feature-engineering",
         "label": "Feature Engineering"
       }
@@ -164,12 +156,12 @@
         "label": "Fairness Constraints"
       },
       {
-        "id": "urn:ngm:class:algorithmic-impact-assessment",
-        "label": "Algorithmic Impact Assessment"
+        "id": "urn:ngm:class:ai-impact-assessment",
+        "label": "AI Impact Assessment"
       },
       {
-        "id": "urn:ngm:class:equalised-odds",
-        "label": "Equalised Odds"
+        "id": "urn:ngm:class:equalized-odds",
+        "label": "Equalized Odds"
       },
       {
         "id": "urn:ngm:class:demographic-parity",
@@ -372,10 +364,6 @@
         "label": "AI Ethics"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
-      },
-      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
       },
@@ -394,6 +382,10 @@
       {
         "id": "urn:ngm:class:algorithmic-accountability",
         "label": "Algorithmic Accountability"
+      },
+      {
+        "id": "urn:ngm:class:algorithmic-bias",
+        "label": "Algorithmic Bias"
       }
     ],
     "requires": [
@@ -510,8 +502,8 @@
     ],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:artificial-superintelligence-theory",
-        "label": "Artificial Superintelligence Theory"
+        "id": "urn:ngm:class:superintelligence",
+        "label": "Superintelligence"
       },
       {
         "id": "urn:ngm:class:surveillance-capitalism",
@@ -524,8 +516,8 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:digital-rights",
@@ -558,12 +550,16 @@
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:algorithmic-impact-assessment",
-        "label": "Algorithmic Impact Assessment"
+        "id": "urn:ngm:class:ai-impact-assessment",
+        "label": "AI Impact Assessment"
       },
       {
         "id": "urn:ngm:class:value-sensitive-design",
         "label": "Value-Sensitive Design"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -650,8 +646,8 @@
         "label": "AI Governance Framework"
       },
       {
-        "id": "urn:ngm:class:ai-transparency-framework",
-        "label": "Ai Transparency Framework"
+        "id": "urn:ngm:class:transparency",
+        "label": "Transparency"
       },
       {
         "id": "urn:ngm:class:ai-risk",
@@ -719,5 +715,182 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/77607.html"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://fairmlbook.org/"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1610.02413"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1104.3913"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1703.06856"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1711.05144"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1609.05807"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1610.07524"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1007/s10115-011-0463-8"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://proceedings.mlr.press/v28/zemel13.html"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1412.3756"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1803.02453"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1801.07593"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1806.06055"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1709.02012"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1802.08139"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2212.08073"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2110.08193"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1804.06876"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2211.09110"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1810.01943"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://github.com/Trusted-AI/AIF360/releases"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://github.com/fairlearn/fairlearn/releases"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2407.13710"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://www.science.org/doi/10.1126/science.aax2342"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11668905"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://www.nist.gov/news-events/news/2019/12/nist-study-evaluates-effects-race-age-sex-face-recognition-software"
+    },
+    {
+      "id": "28",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://www.gibsondunn.com/eu-ai-act-omnibus-agreement-postponed-high-risk-deadlines-and-other-key-changes/"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://www.edpb.europa.eu/system/files/2026-04/edpb_edps_jointopinion_202601_proposal_ai-omnibus_en.pdf"
+    },
+    {
+      "id": "32",
+      "rel": "reference",
+      "resource": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/how-do-we-ensure-fairness-in-ai"
+    },
+    {
+      "id": "33",
+      "rel": "reference",
+      "resource": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/automated-decision-making/what-is-adm/"
+    },
+    {
+      "id": "34",
+      "rel": "standard",
+      "resource": "https://www.nist.gov/itl/ai-risk-management-framework"
+    },
+    {
+      "id": "35",
+      "rel": "standard",
+      "resource": "https://standards.ieee.org/ieee/7003/11357/"
+    }
+  ]
 }

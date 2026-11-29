@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A distributed system of spatially separated, resource-constrained sensing devices\u2014each comprising a sensor element, microcontroller, radio transceiver, and power source\u2014interconnected through heterogeneous wireless protocols to collect, process, and transmit physical-world measurements toward gat...",
+  "definition": "An IoT sensor network is a set of spatially distributed, typically resource-constrained sensor nodes that measure physical conditions such as temperature, humidity or vibration and send the readings, directly or over multiple hops, to gateways that connect them to the Internet. Gateways, edge nodes or cloud platforms then store, analyse and act on the data, so the network forms the sensing layer of an Internet of Things deployment.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:infra-network-and-comms",
@@ -26,8 +26,8 @@
       "label": "Pervasive Computing"
     },
     {
-      "id": "urn:ngm:class:distributed-systems",
-      "label": "Distributed Systems"
+      "id": "urn:ngm:class:distributed-system",
+      "label": "Distributed System"
     },
     {
       "id": "urn:ngm:class:cyber-physical-systems",
@@ -76,20 +76,8 @@
         "label": "Sensor Node"
       },
       {
-        "id": "urn:ngm:class:data-aggregation",
-        "label": "Data Aggregation Layer"
-      },
-      {
         "id": "urn:ngm:class:cloud-platform",
         "label": "Cloud IoT Platform"
-      },
-      {
-        "id": "urn:ngm:class:power-management",
-        "label": "Power Management Unit"
-      },
-      {
-        "id": "urn:ngm:class:time-synchronisation",
-        "label": "Time Synchronisation Protocol"
       }
     ],
     "requires": [
@@ -152,16 +140,16 @@
         "label": "Smart Buildings"
       },
       {
-        "id": "urn:ngm:class:smart-cities",
-        "label": "Smart Cities"
+        "id": "urn:ngm:class:smart-city",
+        "label": "Smart City"
       },
       {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:smart-building",
-        "label": "Smart Buildings"
+        "id": "urn:ngm:class:smart-city-infrastructure",
+        "label": "Smart City Infrastructure"
       }
     ],
     "dependsOn": [
@@ -230,10 +218,6 @@
       {
         "id": "urn:ngm:class:zigbee",
         "label": "Zigbee"
-      },
-      {
-        "id": "urn:ngm:class:6lowpan",
-        "label": "6LoWPAN"
       }
     ],
     "contrastsWith": [
@@ -292,10 +276,6 @@
       {
         "id": "urn:ngm:class:tiny-ml",
         "label": "TinyML"
-      },
-      {
-        "id": "urn:ngm:class:x-509-certificates",
-        "label": "X.509 Certificates"
       },
       {
         "id": "urn:ngm:class:ota-firmware-update",
@@ -364,22 +344,6 @@
       {
         "id": "urn:ngm:class:ietf-rfc-1883",
         "label": "IETF RFC 1883"
-      },
-      {
-        "id": "urn:ngm:class:nb-io-t",
-        "label": "3GPP NB-IoT"
-      },
-      {
-        "id": "urn:ngm:class:matter-protocol",
-        "label": "Matter CSA"
-      },
-      {
-        "id": "urn:ngm:class:etsi",
-        "label": "ETSI EN 303 645"
-      },
-      {
-        "id": "urn:ngm:class:wireless-hart",
-        "label": "IEC 62591 WirelessHART"
       }
     ],
     "partOf": [],
@@ -421,12 +385,8 @@
         "label": "Robotics"
       },
       {
-        "id": "urn:ngm:class:io-t-sensor-network",
-        "label": "Wireless Sensor Network"
-      },
-      {
-        "id": "urn:ngm:class:smart-cities",
-        "label": "Smart Cities"
+        "id": "urn:ngm:class:smart-city",
+        "label": "Smart City"
       },
       {
         "id": "urn:ngm:class:tiny-ml",
@@ -439,6 +399,22 @@
       {
         "id": "urn:ngm:class:5-g-network",
         "label": "5G Networks"
+      },
+      {
+        "id": "urn:ngm:class:sensor-networks",
+        "label": "Sensor Networks"
+      },
+      {
+        "id": "urn:ngm:class:iot-sensor",
+        "label": "IoT Sensor"
+      },
+      {
+        "id": "urn:ngm:class:iot-platform",
+        "label": "IoT Platform"
+      },
+      {
+        "id": "urn:ngm:class:iot-device",
+        "label": "IoT Device"
       }
     ]
   },
@@ -449,11 +425,6 @@
       "slug": "cat-ai-infrastructure"
     },
     {
-      "id": "urn:ngm:class:digital-infrastructure",
-      "label": "Digital Infrastructure",
-      "slug": "digital-infrastructure"
-    },
-    {
       "id": "urn:ngm:class:distributed-computing",
       "label": "Distributed Computing",
       "slug": "distributed-computing"
@@ -462,6 +433,11 @@
       "id": "urn:ngm:class:embedded-system",
       "label": "Embedded System",
       "slug": "embedded-system"
+    },
+    {
+      "id": "urn:ngm:class:infra-computing-and-cloud",
+      "label": "Computing and Cloud",
+      "slug": "infra-computing-and-cloud"
     },
     {
       "id": "urn:ngm:class:infrastructure",
@@ -487,11 +463,6 @@
       "id": "urn:ngm:class:coordination-systems",
       "label": "Coordination Systems",
       "slug": "coordination-systems"
-    },
-    {
-      "id": "urn:ngm:class:infra-computing-and-cloud",
-      "label": "Computing and Cloud",
-      "slug": "infra-computing-and-cloud"
     },
     {
       "id": "urn:ngm:class:networked-systems",
@@ -591,6 +562,18 @@
     ],
     "requires": [
       {
+        "id": "urn:ngm:class:cryptographic-hash",
+        "label": "Cryptographic Hash"
+      },
+      {
+        "id": "urn:ngm:class:data-replication",
+        "label": "Data Replication"
+      },
+      {
+        "id": "urn:ngm:class:fault-tolerance",
+        "label": "Fault Tolerance"
+      },
+      {
         "id": "urn:ngm:class:network-protocol",
         "label": "Network Protocol"
       },
@@ -609,18 +592,6 @@
       {
         "id": "urn:ngm:class:wireless-communication",
         "label": "Wireless Communication"
-      },
-      {
-        "id": "urn:ngm:class:cooling-system",
-        "label": "Cooling Systems"
-      },
-      {
-        "id": "urn:ngm:class:power-grid",
-        "label": "Power Grid"
-      },
-      {
-        "id": "urn:ngm:class:fault-tolerance",
-        "label": "Partial Failure Tolerance"
       }
     ],
     "enables": [
@@ -641,20 +612,20 @@
         "label": "Blockchain"
       },
       {
+        "id": "urn:ngm:class:cloud-computing",
+        "label": "Cloud Computing"
+      },
+      {
+        "id": "urn:ngm:class:distributed-databases",
+        "label": "Distributed Database"
+      },
+      {
+        "id": "urn:ngm:class:edge-computing",
+        "label": "Edge Computing"
+      },
+      {
         "id": "urn:ngm:class:high-availability",
         "label": "High Availability"
-      },
-      {
-        "id": "urn:ngm:class:horizontal-scalability",
-        "label": "Horizontal Scalability"
-      },
-      {
-        "id": "urn:ngm:class:orchestration",
-        "label": "Orchestration"
-      },
-      {
-        "id": "urn:ngm:class:autonomous-vehicle",
-        "label": "Autonomous Vehicle"
       }
     ],
     "dependsOn": [
@@ -665,10 +636,6 @@
       {
         "id": "urn:ngm:class:network-protocol",
         "label": "Network Protocols"
-      },
-      {
-        "id": "urn:ngm:class:open-source-software",
-        "label": "Open Source Software"
       },
       {
         "id": "urn:ngm:class:byzantine-generals-problem",
@@ -689,9 +656,17 @@
       {
         "id": "urn:ngm:class:pacelc",
         "label": "PACELC"
+      },
+      {
+        "id": "urn:ngm:class:two-generals-problem",
+        "label": "Two Generals Problem"
       }
     ],
     "implements": [
+      {
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
+      },
       {
         "id": "urn:ngm:class:cap-theorem",
         "label": "CAP Theorem"
@@ -709,26 +684,26 @@
         "label": "Pid Controller"
       },
       {
-        "id": "urn:ngm:class:containerisation",
-        "label": "Containerisation"
-      },
-      {
-        "id": "urn:ngm:class:infrastructure-as-code",
-        "label": "Infrastructure as Code"
-      },
-      {
         "id": "urn:ngm:class:actor-model",
         "label": "Actor Model"
       },
       {
         "id": "urn:ngm:class:bulk-synchronous-parallel",
         "label": "Bulk Synchronous Parallel"
+      },
+      {
+        "id": "urn:ngm:class:crdt",
+        "label": "CRDT"
       }
     ],
     "contrastsWith": [
       {
         "id": "urn:ngm:class:centralised-computing",
         "label": "Centralised Computing"
+      },
+      {
+        "id": "urn:ngm:class:centralised-system",
+        "label": "Centralised System"
       },
       {
         "id": "urn:ngm:class:monolithic-architecture",
@@ -753,10 +728,6 @@
       {
         "id": "urn:ngm:class:single-machine-multiprocessing",
         "label": "Single-Machine Multiprocessing"
-      },
-      {
-        "id": "urn:ngm:class:cloud-computing",
-        "label": "Cloud Computing"
       }
     ],
     "bridgesTo": [
@@ -765,8 +736,20 @@
         "label": "Blockchain"
       },
       {
+        "id": "urn:ngm:class:blockchain-network",
+        "label": "Blockchain Network"
+      },
+      {
+        "id": "urn:ngm:class:decentralised-autonomous-organisation",
+        "label": "Decentralised Autonomous Organisation"
+      },
+      {
         "id": "urn:ngm:class:decentralised-governance",
         "label": "Decentralised Governance"
+      },
+      {
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       },
       {
         "id": "urn:ngm:class:federated-learning",
@@ -779,18 +762,6 @@
       {
         "id": "urn:ngm:class:spatial-computing",
         "label": "Spatial Computing"
-      },
-      {
-        "id": "urn:ngm:class:cyber-physical-systems",
-        "label": "Cyber Physical Systems"
-      },
-      {
-        "id": "urn:ngm:class:edge-computing",
-        "label": "Edge Computing"
-      },
-      {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
       }
     ],
     "uses": [
@@ -799,32 +770,32 @@
         "label": "Embedded System"
       },
       {
-        "id": "urn:ngm:class:remote-procedure-call",
-        "label": "Remote Procedure Call"
+        "id": "urn:ngm:class:consensus-algorithm",
+        "label": "Consensus Algorithm"
       },
       {
-        "id": "urn:ngm:class:service-discovery",
-        "label": "Service Discovery"
+        "id": "urn:ngm:class:distributed-hash-table",
+        "label": "Distributed Hash Table"
       },
       {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
+        "id": "urn:ngm:class:gossip-protocol",
+        "label": "Gossip Protocol"
       },
       {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
+        "id": "urn:ngm:class:leader-election",
+        "label": "Leader Election"
       },
       {
-        "id": "urn:ngm:class:model-predictive-control",
-        "label": "Model Predictive Control"
+        "id": "urn:ngm:class:load-balancing",
+        "label": "Load Balancing"
       },
       {
-        "id": "urn:ngm:class:kubernetes",
-        "label": "Kubernetes"
+        "id": "urn:ngm:class:logical-clock",
+        "label": "Logical Clock"
       },
       {
-        "id": "urn:ngm:class:serverless-architecture",
-        "label": "Serverless Computing"
+        "id": "urn:ngm:class:quorum-system",
+        "label": "Quorum System"
       }
     ],
     "supports": [
@@ -833,8 +804,8 @@
         "label": "Edge Computing"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:stream-processing",
@@ -849,16 +820,16 @@
         "label": "Robotics"
       },
       {
-        "id": "urn:ngm:class:artificial-intelligence",
-        "label": "Artificial Intelligence"
-      },
-      {
-        "id": "urn:ngm:class:distributed-collaboration",
-        "label": "Distributed Collaboration"
-      },
-      {
         "id": "urn:ngm:class:blockchain-consensus",
         "label": "Blockchain Consensus"
+      },
+      {
+        "id": "urn:ngm:class:cloud-computing",
+        "label": "Cloud Computing"
+      },
+      {
+        "id": "urn:ngm:class:distributed-databases",
+        "label": "Distributed Databases"
       }
     ],
     "standardizedBy": [
@@ -871,20 +842,12 @@
         "label": "ISO 26262"
       },
       {
-        "id": "urn:ngm:class:cloud-native-computing-foundation",
-        "label": "Cloud Native Computing Foundation"
-      },
-      {
-        "id": "urn:ngm:class:ieee",
-        "label": "IEEE"
-      },
-      {
-        "id": "urn:ngm:class:ietf",
-        "label": "IETF"
-      },
-      {
         "id": "urn:ngm:class:apache-software-foundation",
         "label": "Apache Software Foundation"
+      },
+      {
+        "id": "urn:ngm:class:cloud-native-computing-foundation",
+        "label": "Cloud Native Computing Foundation"
       },
       {
         "id": "urn:ngm:class:g-rpc",
@@ -893,6 +856,14 @@
       {
         "id": "urn:ngm:class:mpi-forum",
         "label": "MPI Forum"
+      },
+      {
+        "id": "urn:ngm:class:open-telemetry",
+        "label": "OpenTelemetry"
+      },
+      {
+        "id": "urn:ngm:class:quic",
+        "label": "IETF QUIC"
       }
     ],
     "partOf": [
@@ -927,16 +898,16 @@
         "label": "Sociotechnical System"
       },
       {
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
+      },
+      {
         "id": "urn:ngm:class:cloud-computing",
         "label": "Cloud Computing"
       },
       {
         "id": "urn:ngm:class:digital-infrastructure",
         "label": "Digital Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:peer-to-peer-network",
-        "label": "Peer-to-Peer Network"
       }
     ]
   },
@@ -1300,5 +1271,167 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "cisco-wsn",
+      "rel": "reference",
+      "resource": "https://www.cisco.com/site/us/en/learn/topics/networking/what-is-a-wireless-sensor-network.html"
+    },
+    {
+      "id": "iot-architectures-wiley",
+      "rel": "reference",
+      "resource": "https://onlinelibrary.wiley.com/doi/abs/10.1155/2017/9324035"
+    },
+    {
+      "id": "roboticlab-iot-components",
+      "rel": "reference",
+      "resource": "https://home.roboticlab.eu/en/iot-reloaded/iot_network_components"
+    },
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/S1389-1286(01)00302-4"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/378993.379006"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://standards.ieee.org/ieee/802.15.4/11041/"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc6550"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/HICSS.2000.926982"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/INFCOM.2002.1019408"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/345016.345920"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/1061318.1061322"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc7252"
+    },
+    {
+      "id": "10",
+      "rel": "standard",
+      "resource": "https://docs.oasis-open.org/mqtt/mqtt/v5.0/mqtt-v5.0.html"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://threadgroup.org/newsroom/blog/thread-14-paves-the-path-for-smart-devices-to-work-together-regardless-of-their-ecosystem-or-manufacturer"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://csa-iot.org/newsroom/matter-1.5-introduces-cameras-closures-and-enhanced-energy-management-capabilities/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://csa-iot.org/newsroom/matter-1-5-1-enhancing-camera-performance-and-expanding-device-flexibility/"
+    },
+    {
+      "id": "14",
+      "rel": "standard",
+      "resource": "https://resources.lora-alliance.org/technical-specifications"
+    },
+    {
+      "id": "15",
+      "rel": "standard",
+      "resource": "https://www.3gpp.org/specifications-technologies/releases/release-17"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/COMST.2017.2652320"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/JIOT.2014.2306328"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/COMST.2015.2444095"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2106.07597"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1023/A:1016598314198"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/1031495.1031515"
+    },
+    {
+      "id": "22",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc9147"
+    },
+    {
+      "id": "23",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc8613"
+    },
+    {
+      "id": "24",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc9334"
+    },
+    {
+      "id": "25",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc9019"
+    },
+    {
+      "id": "26",
+      "rel": "standard",
+      "resource": "https://www.etsi.org/deliver/etsi_en/303600_303699/303645/02.01.01_60/en_303645v020101p.pdf"
+    },
+    {
+      "id": "27",
+      "rel": "standard",
+      "resource": "https://www.legislation.gov.uk/uksi/2023/1007/regulation/1"
+    },
+    {
+      "id": "28",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2024/2847/oj/eng"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards"
+    }
+  ]
 }

@@ -17,15 +17,13 @@ hasPart:
 requires:
   - urn:ngm:class:etsi-domain-security-and-privacy
   - urn:ngm:class:data-management
-  - urn:ngm:class:etsi-domain-security-and-privacy
 enables:
   - urn:ngm:class:access-control
   - urn:ngm:class:threat-detection
   - urn:ngm:class:data-at-rest-protection
-  - urn:ngm:class:access-control
 dependsOn:
   - urn:ngm:class:encryption-algorithms
-  - urn:ngm:class:authentication-systems
+  - urn:ngm:class:authentication-system
 bridgesTo:
   - urn:ngm:class:blockchain
 partOf:

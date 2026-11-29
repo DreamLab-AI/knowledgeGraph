@@ -4,18 +4,18 @@
   "slug": "computational-creativity",
   "public": true,
   "classIri": "urn:ngm:class:computational-creativity",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Computational creativity is the subfield of artificial intelligence concerned with building systems that exhibit behaviours regarded as creative, such as generating novel and valuable artefacts in art, music, design, or narrative. It studies both the algorithmic generation of original output and the evaluation of novelty, surprise, and value. The field informs generative models, procedural content systems, and AI-assisted creative tooling.",
+  "definition": "Computational creativity is the field of artificial intelligence and cognitive science that studies how software can produce, or help people produce, artefacts and ideas that are new, surprising and valuable. It combines two aims: modelling human creativity in order to understand it, and building systems whose behaviour a reasonable observer would call creative. Its central concerns are generation, evaluation, autonomy and the attribution of authorship.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-research-area",
@@ -36,8 +36,8 @@
   "relationships": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:procedural-content-generation",
-        "label": "Procedural Content Generation"
+        "id": "urn:ngm:class:procedural-generation",
+        "label": "Procedural Generation"
       },
       {
         "id": "urn:ngm:class:music-generation",
@@ -184,8 +184,8 @@
         "label": "Large Language Model"
       },
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
         "id": "urn:ngm:class:diffusion-model",
@@ -308,10 +308,6 @@
     ],
     "partOf": [],
     "relatedTo": [
-      {
-        "id": "urn:ngm:class:cognitive-science",
-        "label": "Cognitive Science"
-      },
       {
         "id": "urn:ngm:class:computational-intelligence",
         "label": "Computational Intelligence"
@@ -474,10 +470,6 @@
       {
         "id": "urn:ngm:class:transfer-learning",
         "label": "Transfer Learning"
-      },
-      {
-        "id": "urn:ngm:class:transformer-architecture",
-        "label": "Transformer Architecture"
       }
     ],
     "contrastsWith": [
@@ -526,8 +518,8 @@
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:brain-computer-interface",
-        "label": "Brain Computer Interface"
+        "id": "urn:ngm:class:brain-computer-interfaces",
+        "label": "Brain Computer Interfaces"
       },
       {
         "id": "urn:ngm:class:computational-modelling",
@@ -645,7 +637,7 @@
       "label": "Large Language Models"
     },
     {
-      "slug": "transformer",
+      "slug": "transformer-architecture",
       "label": "Transformer"
     },
     {
@@ -803,5 +795,97 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.routledge.com/The-Creative-Mind-Myths-and-Mechanisms/Boden/p/book/9780415314534"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1007/BF03037376"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://folk.idi.ntnu.no/agnar/Documents/Colton_Wiggins12.pdf"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.discovermagazine.com/artificial-genius-11865"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://computerhistory.org/blog/algorithmic-music-david-cope-and-emi/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://computationalcreativity.net/iccc26/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2112.10752"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.science.org/doi/10.1126/sciadv.adn5290"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41586-023-06924-6"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://deepmind.google/discover/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41586-024-07487-w"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41586-023-06415-8"
+    },
+    {
+      "id": "13",
+      "rel": "standard",
+      "resource": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/code-practice-ai-generated-content"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2025/2863"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.copyright.gov/ai/Copyright-and-Artificial-Intelligence-Part-2-Copyrightability-Report.pdf"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://apnews.com/article/b90f9f5f968101ef617e41c5369da02a"
+    }
+  ]
 }

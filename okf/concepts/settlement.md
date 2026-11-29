@@ -17,11 +17,9 @@ requires:
   - urn:ngm:class:clearing
   - urn:ngm:class:risk-management
   - urn:ngm:class:liquidity
-  - urn:ngm:class:risk-management
 enables:
   - urn:ngm:class:atomic-settlement
   - urn:ngm:class:cross-border-settlement
-  - urn:ngm:class:securities-settlement
   - urn:ngm:class:securities-settlement
 dependsOn:
   - urn:ngm:class:payment-system
@@ -35,16 +33,14 @@ contrastsWith:
   - urn:ngm:class:trade-execution
 bridgesTo:
   - urn:ngm:class:smart-contract
-  - urn:ngm:class:distributed-ledger-technology
+  - urn:ngm:class:distributed-ledger
   - urn:ngm:class:central-bank-digital-currency
 partOf:
   - urn:ngm:class:financial-infrastructure
-  - urn:ngm:class:financial-infrastructure-domain
   - urn:ngm:class:post-trade-processing
 relatedTo:
   - urn:ngm:class:systemic-risk
   - urn:ngm:class:correspondent-banking
-  - urn:ngm:class:tokenization
   - urn:ngm:class:tokenization
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---

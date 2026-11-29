@@ -19,7 +19,7 @@ requires:
   - urn:ngm:class:bayesian-inference
   - urn:ngm:class:information-asymmetry
 enables:
-  - urn:ngm:class:gas-mechanism
+  - urn:ngm:class:gas
   - urn:ngm:class:programmatic-advertising
   - urn:ngm:class:smart-contract
   - urn:ngm:class:spectrum-auction

@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "DAO Legal Structures are the corpus of statutory wrappers, jurisdictional incorporation regimes, and bespoke entity forms \u2014 spanning US state limited-liability companies, US state unincorporated nonprofit associations, offshore foundation companies, Swiss associations and foundations, Liechtenste...",
+  "definition": "DAO legal structures are the entity forms, statutes and contractual arrangements through which a decentralised autonomous organisation obtains legal personality, limited liability for its participants and the capacity to hold assets and contract off-chain. They range from DAO-specific statutory overlays in US states and the Marshall Islands to foundations, associations and ordinary companies used as wrappers. Without one, courts may treat token-holding participants as partners.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:bc-governance-and-regulation",
@@ -26,8 +26,8 @@
       "label": "Legal Entity Wrappers"
     },
     {
-      "id": "urn:ngm:class:governance-structures",
-      "label": "Governance Structures"
+      "id": "urn:ngm:class:governance-structure",
+      "label": "Governance Structure"
     },
     {
       "id": "urn:ngm:class:corporate-forms",
@@ -132,10 +132,6 @@
       {
         "id": "urn:ngm:class:tax-identification-number",
         "label": "Tax Identification Number"
-      },
-      {
-        "id": "urn:ngm:class:anti-money-laundering",
-        "label": "Anti-Money Laundering Compliance"
       }
     ],
     "enables": [
@@ -170,10 +166,6 @@
       {
         "id": "urn:ngm:class:regulatory-engagement",
         "label": "Regulatory Engagement"
-      },
-      {
-        "id": "urn:ngm:class:dispute-resolution",
-        "label": "Dispute Resolution Forum"
       }
     ],
     "dependsOn": [
@@ -186,12 +178,12 @@
         "label": "Jurisdictional Recognition"
       },
       {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       },
       {
-        "id": "urn:ngm:class:governance-tokens",
-        "label": "Governance Tokens"
+        "id": "urn:ngm:class:governance-token",
+        "label": "Governance Token"
       },
       {
         "id": "urn:ngm:class:off-chain-multisig",
@@ -286,10 +278,6 @@
         "label": "Snapshot Voting"
       },
       {
-        "id": "urn:ngm:class:multi-signature-wallets",
-        "label": "Multi-Signature Wallets"
-      },
-      {
         "id": "urn:ngm:class:legal-wrapper-service-providers",
         "label": "Legal Wrapper Service Providers"
       }
@@ -326,7 +314,7 @@
         "label": "FSMA 2023"
       },
       {
-        "id": "urn:ngm:class:mi-ca-regulation",
+        "id": "urn:ngm:class:mi-ca",
         "label": "MiCA Regulation 2023-1114"
       },
       {
@@ -364,10 +352,6 @@
       {
         "id": "urn:ngm:class:uk-law-commission-report-414",
         "label": "UK Law Commission Report 414"
-      },
-      {
-        "id": "urn:ngm:class:mi-ca-regulation",
-        "label": "MiCA Regulation 2023-1114"
       }
     ],
     "partOf": [],
@@ -381,8 +365,8 @@
         "label": "Howey Test"
       },
       {
-        "id": "urn:ngm:class:mi-ca-regulation",
-        "label": "MiCA Regulation"
+        "id": "urn:ngm:class:mi-ca",
+        "label": "MiCA"
       },
       {
         "id": "urn:ngm:class:securities-regulation",
@@ -424,9 +408,144 @@
   },
   "inferredSuperClasses": [
     {
+      "id": "urn:ngm:class:accountability-mechanism",
+      "label": "Accountability Mechanism",
+      "slug": "accountability-mechanism"
+    },
+    {
       "id": "urn:ngm:class:blockchain",
       "label": "Blockchain",
       "slug": "blockchain"
+    },
+    {
+      "id": "urn:ngm:class:compliance-framework",
+      "label": "Compliance Framework",
+      "slug": "compliance-framework"
+    },
+    {
+      "id": "urn:ngm:class:governance-framework",
+      "label": "Governance Framework",
+      "slug": "governance-framework"
+    },
+    {
+      "id": "urn:ngm:class:infra-legal-and-regulatory",
+      "label": "Legal and Regulatory",
+      "slug": "infra-legal-and-regulatory"
+    },
+    {
+      "id": "urn:ngm:class:institutional-design",
+      "label": "Institutional Design",
+      "slug": "institutional-design"
+    },
+    {
+      "id": "urn:ngm:class:trust-framework",
+      "label": "Trust Framework",
+      "slug": "trust-framework"
+    },
+    {
+      "id": "urn:ngm:class:accountability",
+      "label": "Accountability",
+      "slug": "accountability"
+    },
+    {
+      "id": "urn:ngm:class:ai-governance-and-ethics",
+      "label": "AI Governance and Ethics",
+      "slug": "ai-governance-and-ethics"
+    },
+    {
+      "id": "urn:ngm:class:cat-ai-infrastructure",
+      "label": "AI Infrastructure (Artificial Intelligence)",
+      "slug": "cat-ai-infrastructure"
+    },
+    {
+      "id": "urn:ngm:class:certification-scheme",
+      "label": "Certification Scheme",
+      "slug": "certification-scheme"
+    },
+    {
+      "id": "urn:ngm:class:framework",
+      "label": "Framework",
+      "slug": "framework"
+    },
+    {
+      "id": "urn:ngm:class:infrastructure",
+      "label": "Infrastructure",
+      "slug": "infrastructure"
+    },
+    {
+      "id": "urn:ngm:class:institutional-economics",
+      "label": "Institutional Economics",
+      "slug": "institutional-economics"
+    },
+    {
+      "id": "urn:ngm:class:organisational-framework",
+      "label": "Organisational Framework",
+      "slug": "organisational-framework"
+    },
+    {
+      "id": "urn:ngm:class:policy-framework",
+      "label": "Policy Framework",
+      "slug": "policy-framework"
+    },
+    {
+      "id": "urn:ngm:class:ai-governance",
+      "label": "AI Governance",
+      "slug": "ai-governance"
+    },
+    {
+      "id": "urn:ngm:class:ai-research-area",
+      "label": "AI Research Area",
+      "slug": "ai-research-area"
+    },
+    {
+      "id": "urn:ngm:class:artificial-intelligence",
+      "label": "Artificial Intelligence",
+      "slug": "artificial-intelligence"
+    },
+    {
+      "id": "urn:ngm:class:economics",
+      "label": "Economics",
+      "slug": "economics"
+    },
+    {
+      "id": "urn:ngm:class:complexity-science",
+      "label": "Complexity Science",
+      "slug": "complexity-science"
+    },
+    {
+      "id": "urn:ngm:class:information-theory",
+      "label": "Information Theory",
+      "slug": "information-theory"
+    },
+    {
+      "id": "urn:ngm:class:social-science",
+      "label": "Social Science",
+      "slug": "social-science"
+    },
+    {
+      "id": "urn:ngm:class:applied-mathematics",
+      "label": "Applied Mathematics",
+      "slug": "applied-mathematics"
+    },
+    {
+      "id": "urn:ngm:class:mathematical-science",
+      "label": "Mathematical Science",
+      "slug": "mathematical-science"
+    },
+    {
+      "id": "urn:ngm:class:machine-learning",
+      "label": "Machine Learning",
+      "slug": "machine-learning"
+    },
+    {
+      "id": "urn:ngm:class:ai-technique",
+      "label": "AI Technique",
+      "slug": "ai-technique"
+    },
+    {
+      "id": "urn:ngm:class:artificial-intelligence-core",
+      "label": "Artificial Intelligence Core",
+      "slug": "artificial-intelligence-core"
     }
   ],
   "inheritedRelations": {
@@ -466,56 +585,322 @@
     ],
     "requires": [
       {
+        "id": "urn:ngm:class:accountability-mechanism",
+        "label": "Accountability Mechanism"
+      },
+      {
+        "id": "urn:ngm:class:enforcement-mechanism",
+        "label": "Enforcement Mechanism"
+      },
+      {
+        "id": "urn:ngm:class:principal-agent-problem",
+        "label": "Principal Agent Problem"
+      },
+      {
+        "id": "urn:ngm:class:stakeholder-mapping",
+        "label": "Stakeholder Mapping"
+      },
+      {
+        "id": "urn:ngm:class:stakeholder-theory",
+        "label": "Stakeholder Theory"
+      },
+      {
+        "id": "urn:ngm:class:transparency-obligation",
+        "label": "Transparency Obligation"
+      },
+      {
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
+      },
+      {
         "id": "urn:ngm:class:cryptographic-hash-function",
         "label": "Cryptographic Hash Function"
-      },
-      {
-        "id": "urn:ngm:class:distributed-consensus",
-        "label": "Distributed Consensus"
-      },
-      {
-        "id": "urn:ngm:class:peer-to-peer-network",
-        "label": "Peer-to-Peer Network"
       }
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:cryptocurrency",
-        "label": "Cryptocurrency"
+        "id": "urn:ngm:class:ai-governance",
+        "label": "AI Governance"
       },
       {
-        "id": "urn:ngm:class:decentralised-finance",
-        "label": "Decentralised Finance"
+        "id": "urn:ngm:class:blockchain-governance",
+        "label": "Blockchain Governance"
       },
       {
-        "id": "urn:ngm:class:digital-asset",
-        "label": "Digital Asset"
+        "id": "urn:ngm:class:community-governance",
+        "label": "Community Governance"
       },
       {
-        "id": "urn:ngm:class:supply-chain-transparency",
-        "label": "Supply Chain Transparency"
+        "id": "urn:ngm:class:conflict-resolution",
+        "label": "Conflict Resolution"
       },
       {
-        "id": "urn:ngm:class:token-economics",
-        "label": "Token Economics"
+        "id": "urn:ngm:class:dao-governance",
+        "label": "DAO Governance"
+      },
+      {
+        "id": "urn:ngm:class:data-governance",
+        "label": "Data Governance"
+      },
+      {
+        "id": "urn:ngm:class:democratic-governance",
+        "label": "Democratic Governance"
+      },
+      {
+        "id": "urn:ngm:class:digital-governance",
+        "label": "Digital Governance"
+      }
+    ],
+    "dependsOn": [
+      {
+        "id": "urn:ngm:class:ai-governance-framework",
+        "label": "AI Governance Framework"
+      },
+      {
+        "id": "urn:ngm:class:audit-trail",
+        "label": "Audit Trail"
+      },
+      {
+        "id": "urn:ngm:class:compliance-framework",
+        "label": "Compliance Framework"
+      },
+      {
+        "id": "urn:ngm:class:regulatory-compliance",
+        "label": "Regulatory Compliance"
+      },
+      {
+        "id": "urn:ngm:class:risk-management",
+        "label": "Risk Management"
+      },
+      {
+        "id": "urn:ngm:class:cryptography",
+        "label": "Cryptography"
+      },
+      {
+        "id": "urn:ngm:class:data-protection-law",
+        "label": "Data Protection Law"
+      },
+      {
+        "id": "urn:ngm:class:decentralised-identifier",
+        "label": "Decentralised Identifier"
+      }
+    ],
+    "implements": [
+      {
+        "id": "urn:ngm:class:cobit-framework",
+        "label": "COBIT Framework"
+      },
+      {
+        "id": "urn:ngm:class:iso-iec-42001",
+        "label": "ISO IEC 42001"
+      },
+      {
+        "id": "urn:ngm:class:itil-framework",
+        "label": "ITIL Framework"
+      },
+      {
+        "id": "urn:ngm:class:nist-ai-risk-management-framework",
+        "label": "NIST AI Risk Management Framework"
+      },
+      {
+        "id": "urn:ngm:class:oecd-corporate-governance-principles",
+        "label": "OECD Corporate Governance Principles"
+      },
+      {
+        "id": "urn:ngm:class:quadratic-voting",
+        "label": "Quadratic Voting"
+      },
+      {
+        "id": "urn:ngm:class:token-weighted-voting",
+        "label": "Token-Weighted Voting"
+      },
+      {
+        "id": "urn:ngm:class:uk-corporate-governance-code",
+        "label": "UK Corporate Governance Code"
+      }
+    ],
+    "contrastsWith": [
+      {
+        "id": "urn:ngm:class:anarchic-coordination",
+        "label": "Anarchic Coordination"
+      },
+      {
+        "id": "urn:ngm:class:informal-norm",
+        "label": "Informal Norm"
+      },
+      {
+        "id": "urn:ngm:class:self-regulation",
+        "label": "Self-Regulation"
+      },
+      {
+        "id": "urn:ngm:class:centralised-database",
+        "label": "Centralised Database"
+      },
+      {
+        "id": "urn:ngm:class:traditional-financial-system",
+        "label": "Traditional Financial System"
+      },
+      {
+        "id": "urn:ngm:class:voluntary-guidelines",
+        "label": "Voluntary Guidelines"
+      },
+      {
+        "id": "urn:ngm:class:ad-hoc-identity",
+        "label": "Ad Hoc Identity"
+      },
+      {
+        "id": "urn:ngm:class:siloed-identity",
+        "label": "Siloed Identity"
       }
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:ai-energy-optimisation",
         "label": "AI Energy Optimisation"
       },
       {
+        "id": "urn:ngm:class:digital-identity",
+        "label": "Digital Identity"
+      },
+      {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
       },
       {
+        "id": "urn:ngm:class:federated-learning",
+        "label": "Federated Learning"
+      },
+      {
+        "id": "urn:ngm:class:supply-chain-management",
+        "label": "Supply Chain Management"
+      },
+      {
         "id": "urn:ngm:class:telecollaboration",
         "label": "Telecollaboration"
+      },
+      {
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
+      }
+    ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:compliance-audit-trail",
+        "label": "Compliance Audit Trail"
+      },
+      {
+        "id": "urn:ngm:class:compliance-dashboard",
+        "label": "Compliance Dashboard"
+      },
+      {
+        "id": "urn:ngm:class:compliance-verification",
+        "label": "Compliance Verification"
+      },
+      {
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
+      },
+      {
+        "id": "urn:ngm:class:voting-system",
+        "label": "Voting System"
+      },
+      {
+        "id": "urn:ngm:class:audit-logging",
+        "label": "Audit Logging"
+      },
+      {
+        "id": "urn:ngm:class:audit-trail",
+        "label": "Audit Trail"
+      },
+      {
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
+      }
+    ],
+    "supports": [
+      {
+        "id": "urn:ngm:class:ai-governance-maturity-model",
+        "label": "AI Governance Maturity Model"
+      },
+      {
+        "id": "urn:ngm:class:community-governance",
+        "label": "Community Governance"
+      },
+      {
+        "id": "urn:ngm:class:compliance-monitoring",
+        "label": "Compliance Monitoring"
+      },
+      {
+        "id": "urn:ngm:class:decentralised-governance",
+        "label": "Decentralised Governance"
+      },
+      {
+        "id": "urn:ngm:class:digital-regulation",
+        "label": "Digital Regulation"
+      },
+      {
+        "id": "urn:ngm:class:esg-reporting",
+        "label": "ESG Reporting"
+      },
+      {
+        "id": "urn:ngm:class:ai-ethics",
+        "label": "AI Ethics"
+      },
+      {
+        "id": "urn:ngm:class:information-security",
+        "label": "Information Security"
+      }
+    ],
+    "standardizedBy": [
+      {
+        "id": "urn:ngm:class:companies-act",
+        "label": "Companies Act"
+      },
+      {
+        "id": "urn:ngm:class:eu-ai-act",
+        "label": "EU AI Act"
+      },
+      {
+        "id": "urn:ngm:class:iso-standards",
+        "label": "Iso Standards"
+      },
+      {
+        "id": "urn:ngm:class:oecd-guidelines",
+        "label": "OECD Guidelines"
+      },
+      {
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
+      },
+      {
+        "id": "urn:ngm:class:iso-27001",
+        "label": "ISO 27001"
+      },
+      {
+        "id": "urn:ngm:class:iso-iec-42001",
+        "label": "ISO IEC 42001"
+      },
+      {
+        "id": "urn:ngm:class:nist-cybersecurity-framework",
+        "label": "NIST Cybersecurity Framework"
+      }
+    ],
+    "partOf": [
+      {
+        "id": "urn:ngm:class:accountability-framework",
+        "label": "Accountability Framework"
+      },
+      {
+        "id": "urn:ngm:class:governance",
+        "label": "Governance"
+      },
+      {
+        "id": "urn:ngm:class:artificial-intelligence",
+        "label": "Artificial Intelligence"
       }
     ],
     "relatedTo": [
@@ -530,6 +915,26 @@
       {
         "id": "urn:ngm:class:regulatory-technology",
         "label": "Regulatory Technology"
+      },
+      {
+        "id": "urn:ngm:class:aml-kyc-compliance",
+        "label": "AML KYC Compliance"
+      },
+      {
+        "id": "urn:ngm:class:dao-governance-for-telecollaboration",
+        "label": "DAO Governance for Telecollaboration"
+      },
+      {
+        "id": "urn:ngm:class:data-protection-regulation",
+        "label": "Data Protection Regulation"
+      },
+      {
+        "id": "urn:ngm:class:organisational-theory",
+        "label": "Organisational Theory"
+      },
+      {
+        "id": "urn:ngm:class:political-economy",
+        "label": "Political Economy"
       }
     ]
   },
@@ -895,8 +1300,8 @@
       "label": "Marshall Islands Non-Profit Entities Amendment Act 2022"
     },
     {
-      "slug": "mi-ca-regulation",
-      "label": "MiCA Regulation"
+      "slug": "mi-ca",
+      "label": "MiCA"
     },
     {
       "slug": "mi-ca-regulation-2023-1114",
@@ -1193,5 +1598,197 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://cloud-platform-e218f50a4812967ba1215eaecede923f.s3.amazonaws.com/uploads/sites/30/2024/07/DAOs-scoping-paper-110724.pdf"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://uncitral.un.org/sites/default/files/2026-06/2606912e.pdf"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.courtlistener.com/opinion/9620783/sarcuni-v-bzx-dao/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.cftc.gov/PressRoom/PressReleases/8715-23"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.cftc.gov/media/8736/enfookidaoorder060923/download"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.govinfo.gov/content/pkg/USCOURTS-cand-3_23-cv-06492/pdf/USCOURTS-cand-3_23-cv-06492-1.pdf"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://legislature.vermont.gov/Documents/2018/Docs/BILLS/S-0269/S-0269%20As%20Passed%20by%20Both%20House%20and%20Senate%20Unofficial.pdf"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://legislature.vermont.gov/statutes/section/11/025/04173"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://wyoleg.gov/2021/Enroll/SF0038.pdf"
+    },
+    {
+      "id": "10",
+      "rel": "standard",
+      "resource": "https://www.wyoleg.gov/2021/Summaries/SF0038.pdf"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://law.justia.com/codes/tennessee/2024/title-48/limited-liability-companies/chapter-250/section-48-250-103/"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://le.utah.gov/~2023/bills/static/HB0357.html"
+    },
+    {
+      "id": "13",
+      "rel": "standard",
+      "resource": "https://le.utah.gov/xcode/Title48/Chapter5/C48-5_2023050320240101.xml"
+    },
+    {
+      "id": "14",
+      "rel": "standard",
+      "resource": "https://le.utah.gov/xcode/Title48/Chapter5/C48-5-S202_2023050320240101.pdf"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://uncitral.un.org/sites/default/files/1175_for_submission1.pdf"
+    },
+    {
+      "id": "16",
+      "rel": "standard",
+      "resource": "https://wyoleg.gov/2024/Enroll/SF0050.pdf"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://cryptoslate.com/crypto-laws/wyoming-decentralized-unincorporated-nonprofit-association-act/"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://vote.uniswapfoundation.org/proposals/90"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.theblock.co/news/ecosystems/2025-08-11-uniswap-foundation-eyes-protocol-fee-switch-with-proposed-wyoming-duna-wrapper-for-its-dao-366257"
+    },
+    {
+      "id": "20",
+      "rel": "standard",
+      "resource": "https://rmiparliament.org/cms/images/LEGISLATION/PRINCIPAL/2022/2022-0050/2022-0050_1.pdf"
+    },
+    {
+      "id": "21",
+      "rel": "standard",
+      "resource": "http://www.paclii.org/mh/legis/num_act/daoa2023pl832023585.pdf"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://uncitral.un.org/sites/default/files/2026-06/1267.pdf"
+    },
+    {
+      "id": "23",
+      "rel": "standard",
+      "resource": "https://legislation.gov.ky/cms/images/LEGISLATION/PRINCIPAL/2017/2017-0029/2017-0029_Act%2029%20of%202017.pdf"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://www.mourant.com/guides/cayman-islands-foundation-companies/"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://foundation-switzerland.com/swiss-foundation-crypto-blockchain-projects/"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://goldblum.ch/crypto/defi-dao-structuring/"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://suissedao.com/dao-governance/swiss-association-dao-wrapper/"
+    },
+    {
+      "id": "28",
+      "rel": "standard",
+      "resource": "https://www.fma-li.li/en/supervision-regulation/fintech/tvtg"
+    },
+    {
+      "id": "29",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2023/1114/oj/eng"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://lawcom.gov.uk/project/decentralised-autonomous-organisations-daos/"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://www.fca.org.uk/firms/new-regime-cryptoasset-regulation"
+    },
+    {
+      "id": "32",
+      "rel": "standard",
+      "resource": "https://www.legislation.gov.uk/uksi/2026/102/made/data.html"
+    },
+    {
+      "id": "33",
+      "rel": "reference",
+      "resource": "https://law.justia.com/cases/federal/appellate-courts/ca5/23-50669/23-50669-2024-11-26.html"
+    },
+    {
+      "id": "34",
+      "rel": "reference",
+      "resource": "https://hodder.law/roman-storm-tornado-cash-verdict-crypto-developers/"
+    },
+    {
+      "id": "35",
+      "rel": "reference",
+      "resource": "https://www.sec.gov/newsroom/press-releases/2025-47"
+    },
+    {
+      "id": "36",
+      "rel": "reference",
+      "resource": "https://www.bakerdonelson.com/a-potential-turning-point-in-crypto-regulation-seccftc-joint-interpretation-caps-a-decade-of-shifting-sec-policy"
+    },
+    {
+      "id": "37",
+      "rel": "reference",
+      "resource": "https://blockchainreporter.net/what-is-the-clarity-act-the-crypto-bill-that-could-reshape-us-regulation-explained/"
+    },
+    {
+      "id": "38",
+      "rel": "reference",
+      "resource": "https://www.fincen.gov/news/news-releases/fincen-removes-beneficial-ownership-reporting-requirements-us-companies-and-us"
+    }
+  ]
 }

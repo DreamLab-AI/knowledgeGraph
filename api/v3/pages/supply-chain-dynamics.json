@@ -102,6 +102,10 @@
     {
       "slug": "supply-chain-risk-and-resilience",
       "label": "Supply Chain Risk and Resilience"
+    },
+    {
+      "slug": "systems-thinking",
+      "label": "Systems Thinking"
     }
   ],
   "reviewBinding": {

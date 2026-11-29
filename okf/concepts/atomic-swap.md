@@ -14,7 +14,7 @@ requires:
   - urn:ngm:class:smart-contract
   - urn:ngm:class:payment-channel
 enables:
-  - urn:ngm:class:cross-chain-interoperability
+  - urn:ngm:class:blockchain-interoperability
   - urn:ngm:class:decentralised-exchange
 dependsOn:
   - urn:ngm:class:blockchain
@@ -42,7 +42,7 @@ partOf:
 relatedTo:
   - urn:ngm:class:bitcoin
   - urn:ngm:class:ethereum
-  - urn:ngm:class:erc-20-tokens
+  - urn:ngm:class:erc-20
   - urn:ngm:class:polkadot
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---

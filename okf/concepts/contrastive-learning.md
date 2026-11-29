@@ -4,7 +4,7 @@ type: Class
 title: Contrastive Learning
 resource: urn:ngm:class:contrastive-learning
 domain: machine-learning
-description: A self-supervised representation learning approach that trains models by comparing positive pairs (semantically similar samples) against negative pairs (dissimilar samples), pushing similar embeddings closer and dissimilar ones apart in latent space, enabling powerful feature learning without explicit labels.
+description: Contrastive learning is a family of representation-learning methods that train an encoder by comparing examples. Embeddings of positive pairs, such as two augmented views of one image or a matching image and caption, are pulled together, while embeddings of other examples are pushed apart. Because positives are constructed from the data itself or from weak pairings, it needs little or no manual la
 maturity: emerging
 quality: 0.72
 is-a:
@@ -42,9 +42,9 @@ relatedTo:
   - urn:ngm:class:computer-vision
   - urn:ngm:class:natural-language-processing
   - urn:ngm:class:knowledge-distillation
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Contrastive Learning
 
-A self-supervised representation learning approach that trains models by comparing positive pairs (semantically similar samples) against negative pairs (dissimilar samples), pushing similar embeddings closer and dissimilar ones apart in latent space, enabling powerful feature learning without explicit labels.
+Contrastive learning is a family of representation-learning methods that train an encoder by comparing examples. Embeddings of positive pairs, such as two augmented views of one image or a matching image and caption, are pulled together, while embeddings of other examples are pushed apart. Because positives are constructed from the data itself or from weak pairings, it needs little or no manual labelling, and it underpins modern image-text, text-retrieval and self-supervised vision models.

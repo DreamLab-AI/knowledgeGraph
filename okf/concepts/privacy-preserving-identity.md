@@ -4,7 +4,7 @@ type: Class
 title: Privacy-Preserving Identity
 resource: urn:ngm:class:privacy-preserving-identity
 domain: security
-description: Privacy-preserving identity refers to identity management architectures and protocols that enable individuals to prove attributes, credentials, or facts about themselves to verifiers without revealing unnecessary personal information, leveraging cryptographic techniques such as zero-knowledge proofs, selective disclosure, and unlinkable credentials. These systems reconcile strong authentication gu
+description: Privacy-preserving identity is an approach to digital identity in which a person proves facts about themselves, such as being over 18 or holding a valid licence, without disclosing more personal data than the verifier needs. It combines credential formats, selective disclosure, zero-knowledge proofs and hardware-protected wallets so that proofs are hard to link across verifiers and issuers learn l
 maturity: emerging
 quality: 0.72
 is-a:
@@ -31,13 +31,13 @@ contrastsWith:
   - urn:ngm:class:centralised-identity
 bridgesTo:
   - urn:ngm:class:blockchain
-  - urn:ngm:class:secure-multi-party-computation
+  - urn:ngm:class:multi-party-computation
 uses:
   - urn:ngm:class:zero-knowledge-proof
   - urn:ngm:class:selective-disclosure
   - urn:ngm:class:verifiable-credentials
   - urn:ngm:class:decentralised-identifier
-  - urn:ngm:class:bbs-signatures
+  - urn:ngm:class:bbs-signature
   - urn:ngm:class:zk-snark
   - urn:ngm:class:trusted-execution-environment
 supports:
@@ -49,9 +49,9 @@ standardizedBy:
 relatedTo:
   - urn:ngm:class:unlinkability
   - urn:ngm:class:data-minimisation
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:00:54Z"}
 ---
 
 # Privacy-Preserving Identity
 
-Privacy-preserving identity refers to identity management architectures and protocols that enable individuals to prove attributes, credentials, or facts about themselves to verifiers without revealing unnecessary personal information, leveraging cryptographic techniques such as zero-knowledge proofs, selective disclosure, and unlinkable credentials. These systems reconcile strong authentication guarantees with user privacy, countering surveillance by minimising the attack surface of identity data aggregation and preventing cross-context correlation of user activity. They are foundational to self-sovereign identity frameworks, anonymous credential schemes, hardware-backed identity wallets, and privacy-respecting regulatory compliance workflows. The field spans cryptographic research, standardisation bodies (W3C, IETF, ISO), and deployment infrastructure including secure enclaves and decentralised ledgers.
+Privacy-preserving identity is an approach to digital identity in which a person proves facts about themselves, such as being over 18 or holding a valid licence, without disclosing more personal data than the verifier needs. It combines credential formats, selective disclosure, zero-knowledge proofs and hardware-protected wallets so that proofs are hard to link across verifiers and issuers learn little about where credentials are used.

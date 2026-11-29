@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A model compression technique where a smaller \"student\" model is trained to mimic the behaviour of a larger \"teacher\" model, transferring knowledge through soft targets. The student learns from the teacher's output probability distributions (soft targets) rather than ground-truth hard labels, enabling competitive performance at a fraction of the computational cost.",
+  "definition": "Knowledge distillation is a [[Model Compression]] and training technique in which a smaller student model learns to reproduce the behaviour of a larger or more capable teacher model, or of an ensemble. The student is trained on the teacher's outputs, usually its full probability distributions rather than only ground-truth labels, so it inherits information about class similarity that hard labels omit. It is used to cut inference cost and to transfer capabilities between models.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-technique",
@@ -64,7 +64,7 @@
         "label": "On-Device Inference"
       },
       {
-        "id": "urn:ngm:class:ai-inference",
+        "id": "urn:ngm:class:inference",
         "label": "Efficient Inference"
       }
     ],
@@ -76,8 +76,8 @@
         "label": "Parameter-Efficient Fine-Tuning"
       },
       {
-        "id": "urn:ngm:class:model-pruning",
-        "label": "Model Pruning"
+        "id": "urn:ngm:class:pruning",
+        "label": "Pruning"
       },
       {
         "id": "urn:ngm:class:quantisation",
@@ -194,10 +194,6 @@
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:inference",
-        "label": "Inference"
-      },
-      {
         "id": "urn:ngm:class:model-performance",
         "label": "Model Performance"
       },
@@ -244,6 +240,10 @@
       {
         "id": "urn:ngm:class:deep-learning",
         "label": "Deep Learning"
+      },
+      {
+        "id": "urn:ngm:class:training-data",
+        "label": "Training Data"
       }
     ],
     "relatedTo": [
@@ -252,32 +252,32 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
+      },
+      {
+        "id": "urn:ngm:class:ai-model",
+        "label": "AI Model"
+      },
+      {
+        "id": "urn:ngm:class:ai-model-card",
+        "label": "Model Card"
+      },
+      {
+        "id": "urn:ngm:class:foundation-model",
+        "label": "Foundation Model"
+      },
+      {
+        "id": "urn:ngm:class:generalisation",
+        "label": "Generalisation"
       },
       {
         "id": "urn:ngm:class:generative-model",
         "label": "Generative Model"
       },
       {
-        "id": "urn:ngm:class:machine-learning-discipline-model",
-        "label": "Machine Learning Model"
-      },
-      {
-        "id": "urn:ngm:class:model-interpretability",
-        "label": "Model Interpretability"
-      },
-      {
-        "id": "urn:ngm:class:pre-trained-model",
-        "label": "Pre-Trained Model"
-      },
-      {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
+        "id": "urn:ngm:class:interpretability",
+        "label": "Interpretability"
       }
     ]
   },
@@ -305,12 +305,8 @@
       "label": "AI Energy Optimisation"
     },
     {
-      "slug": "ai-inference",
-      "label": "AI Inference"
-    },
-    {
-      "slug": "attention-mechanisms",
-      "label": "Attention Mechanisms"
+      "slug": "attention-mechanism",
+      "label": "Attention Mechanism"
     },
     {
       "slug": "automatic-speech-recognition",
@@ -319,6 +315,10 @@
     {
       "slug": "back-translation",
       "label": "Back-Translation"
+    },
+    {
+      "slug": "bi-encoder",
+      "label": "Bi-Encoder"
     },
     {
       "slug": "classifier-free-guidance",
@@ -337,6 +337,10 @@
       "label": "Cross-Encoder Reranking"
     },
     {
+      "slug": "cross-encoder",
+      "label": "Cross-Encoder"
+    },
+    {
       "slug": "dwpose",
       "label": "DWPose"
     },
@@ -353,12 +357,28 @@
       "label": "Hardware and Edge"
     },
     {
+      "slug": "imagenet",
+      "label": "ImageNet"
+    },
+    {
+      "slug": "inference",
+      "label": "Inference"
+    },
+    {
       "slug": "lo-ra-do-ra-etc",
-      "label": "LoRA DoRA etc"
+      "label": "Low-Rank Adaptation Variants"
+    },
+    {
+      "slug": "ms-marco",
+      "label": "MS MARCO"
     },
     {
       "slug": "ms-phi-models",
       "label": "MS Phi models"
+    },
+    {
+      "slug": "midas-depth-estimation",
+      "label": "MiDaS Depth Estimation"
     },
     {
       "slug": "model-optimisation-and-performance",
@@ -367,6 +387,26 @@
     {
       "slug": "model-optimization",
       "label": "Model Optimization"
+    },
+    {
+      "slug": "model-scale",
+      "label": "Model Scale"
+    },
+    {
+      "slug": "neural-information-retrieval",
+      "label": "Neural Information Retrieval"
+    },
+    {
+      "slug": "parametric-knowledge",
+      "label": "Parametric Knowledge"
+    },
+    {
+      "slug": "splade",
+      "label": "SPLADE"
+    },
+    {
+      "slug": "sentence-transformers",
+      "label": "Sentence Transformers"
     },
     {
       "slug": "training-and-fine-tuning",
@@ -381,5 +421,102 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1503.02531"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/1150402.1150464"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1412.6550"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1612.03928"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1606.07947"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1805.04770"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2006.05525"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2402.13116"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2306.13649"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2604.00626v1"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://thinkingmachines.ai/blog/on-policy-distillation"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1910.01108"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2408.00118"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://ai.meta.com/blog/llama-3-2-connect-2024-vision-edge-mobile-devices/"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2407.14679"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2501.12948"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://openai.com/policies/terms-of-use/"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-251a"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://calgaryml.com/blog/2025/distillation-and-fairness/"
+    }
+  ]
 }

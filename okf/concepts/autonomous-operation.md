@@ -3,8 +3,8 @@ okf_version: "0.2"
 type: Class
 title: Autonomous Operation
 resource: urn:ngm:class:autonomous-operation
-domain: ai
-description: "The sustained execution of a system's core functions without ongoing human intervention, encompassing self-monitoring, self-configuration, self-healing, and self-optimisation capabilities that allow the system to maintain operational objectives across varying environmental conditions and failure states. Autonomous operation represents the highest level of system self-sufficiency on the automation "
+domain: artificial-intelligence
+description: "Autonomous operation is the sustained running of a technical system towards its objectives without continuous human direction. The system senses its own state and environment, decides, acts, and recovers from faults inside a defined envelope, and hands control back to people at the envelope's edge. The idea spans industrial control, power grids, IT operations, driverless vehicles, spacecraft and, "
 maturity: emerging
 quality: 0.9
 is-a:
@@ -26,7 +26,6 @@ requires:
   - urn:ngm:class:perception-module
   - urn:ngm:class:decision-engine
   - urn:ngm:class:fault-tolerant-control
-  - urn:ngm:class:operational-design-domain
   - urn:ngm:class:situation-awareness
 enables:
   - urn:ngm:class:autonomous-agent
@@ -88,15 +87,14 @@ relatedTo:
   - urn:ngm:class:digital-twin
   - urn:ngm:class:aiops
   - urn:ngm:class:distributed-control-system
-  - urn:ngm:class:operational-design-domain
   - urn:ngm:class:multi-agent-orchestration
   - urn:ngm:class:prompt-injection
   - urn:ngm:class:cybersecurity
   - urn:ngm:class:graceful-degradation
   - urn:ngm:class:closed-loop-control
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:00:54Z"}
 ---
 
 # Autonomous Operation
 
-The sustained execution of a system's core functions without ongoing human intervention, encompassing self-monitoring, self-configuration, self-healing, and self-optimisation capabilities that allow the system to maintain operational objectives across varying environmental conditions and failure states. Autonomous operation represents the highest level of system self-sufficiency on the automation continuum.
+Autonomous operation is the sustained running of a technical system towards its objectives without continuous human direction. The system senses its own state and environment, decides, acts, and recovers from faults inside a defined envelope, and hands control back to people at the envelope's edge. The idea spans industrial control, power grids, IT operations, driverless vehicles, spacecraft and, more recently, software agents built on large language models.

@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "The International Organisation for Standardisation (ISO) is an independent, non-governmental international body comprising the national standards institutes of 167 countries, responsible for developing and publishing voluntary international standards across virtually every sector of industry, technology, and commerce. ISO standards are produced by technical committees composed of experts nominated by member bodies and are adopted through a consensus-based process requiring defined levels of national body approval. ISO standards span quality management, environmental management, information security, robotics, artificial intelligence, financial services, and hundreds of other domains. Published standards carry normative authority in many regulatory and procurement frameworks worldwide.",
+  "definition": "ISO, the International Organization for Standardization, is an independent, non-governmental body whose members are the national standards bodies of 177 countries, with one member per country. It develops and publishes voluntary international standards, from product specifications to management system requirements, through technical committees staffed by nominated experts. Its standards bind no one by themselves, but regulators, procurers and certification schemes routinely cite them. The secretariat is in Geneva.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:standards-body",
@@ -44,10 +44,6 @@
       {
         "id": "urn:ngm:class:consensus-process",
         "label": "Consensus Process"
-      },
-      {
-        "id": "urn:ngm:class:standards-body",
-        "label": "National Standards Body"
       },
       {
         "id": "urn:ngm:class:standards-body",
@@ -109,16 +105,12 @@
       {
         "id": "urn:ngm:class:cybersecurity-framework",
         "label": "Cybersecurity Framework"
-      },
-      {
-        "id": "urn:ngm:class:eu-ai-act",
-        "label": "EU AI Act"
       }
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:iso-iec-27001",
-        "label": "ISO/IEC 27001"
+        "id": "urn:ngm:class:iso-27001",
+        "label": "ISO 27001"
       },
       {
         "id": "urn:ngm:class:iso-iec-42001",
@@ -154,10 +146,6 @@
       }
     ],
     "partOf": [
-      {
-        "id": "urn:ngm:class:standards",
-        "label": "International Standards Ecosystem"
-      },
       {
         "id": "urn:ngm:class:standards",
         "label": "International Standards Ecosystem"
@@ -240,8 +228,8 @@
         "label": "GDPR Compliance"
       },
       {
-        "id": "urn:ngm:class:intellectual-property-rights-framework",
-        "label": "Intellectual Property Rights Framework"
+        "id": "urn:ngm:class:intellectual-property-rights",
+        "label": "Intellectual Property Rights"
       }
     ],
     "requires": [
@@ -320,6 +308,10 @@
     ],
     "implements": [
       {
+        "id": "urn:ngm:class:artificial-intelligence",
+        "label": "Artificial Intelligence"
+      },
+      {
         "id": "urn:ngm:class:open-governance",
         "label": "Open Governance"
       }
@@ -372,6 +364,12 @@
         "label": "Robotics"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:api-specification",
@@ -400,8 +398,8 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -420,6 +418,10 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:ai-governance-and-ethics",
+        "label": "AI Governance and Ethics"
+      },
+      {
         "id": "urn:ngm:class:certification-scheme",
         "label": "Certification Scheme"
       },
@@ -432,24 +434,20 @@
         "label": "Industry Consortium"
       },
       {
+        "id": "urn:ngm:class:khronos-group",
+        "label": "Khronos Group"
+      },
+      {
         "id": "urn:ngm:class:policy-framework",
         "label": "Policy Framework"
       },
       {
-        "id": "urn:ngm:class:compliance-monitoring",
-        "label": "Compliance Monitoring"
+        "id": "urn:ngm:class:web-standard",
+        "label": "Web Standard"
       },
       {
-        "id": "urn:ngm:class:data-governance",
-        "label": "Data Governance"
-      },
-      {
-        "id": "urn:ngm:class:software-engineering",
-        "label": "Software Engineering"
-      },
-      {
-        "id": "urn:ngm:class:devops",
-        "label": "DevOps"
+        "id": "urn:ngm:class:world-wide-web-consortium",
+        "label": "World Wide Web Consortium"
       }
     ]
   },
@@ -466,6 +464,10 @@
     {
       "slug": "global-trade",
       "label": "Global Trade"
+    },
+    {
+      "slug": "ieee-ltsc",
+      "label": "IEEE LTSC"
     },
     {
       "slug": "iso-10218-robot-safety",
@@ -528,10 +530,6 @@
       "label": "ISO 29184"
     },
     {
-      "slug": "iso-31000-risk-management",
-      "label": "ISO 31000 Risk Management"
-    },
-    {
       "slug": "iso-31000",
       "label": "ISO 31000"
     },
@@ -552,14 +550,6 @@
       "label": "ISO 639 Language Codes"
     },
     {
-      "slug": "iso-8373-2021",
-      "label": "ISO 8373 2021"
-    },
-    {
-      "slug": "iso-8373-robotics-vocabulary",
-      "label": "ISO 8373 Robotics Vocabulary"
-    },
-    {
       "slug": "iso-8373",
       "label": "ISO 8373"
     },
@@ -576,8 +566,8 @@
       "label": "ISO 9241-960"
     },
     {
-      "slug": "iso-9283-manipulating-industrial-robots-performance-criteria",
-      "label": "ISO 9283 Manipulating Industrial Robots Performance Criteria"
+      "slug": "iso-9283",
+      "label": "ISO 9283"
     },
     {
       "slug": "iso-tc-307-blockchain-standards",
@@ -612,5 +602,92 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://help.iso.org/en/articles/376239-history-of-iso"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.iso.org/files/live/sites/isoorg/files/about%20ISO/docs/en/Friendship_among_equals.pdf"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://vectree.io/c/international-organization-for-standardization"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.iso.org/about/members"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.iso.org/structure.html"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.iso.org/principal-officers.html"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.iso.org/about"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.iso.org/what-we-do.html"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://iso-philippines.com/iso-14001-2026-integrated-transition/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.globalstd.com/wp-content/uploads/2025/10/Infografia-ISO-Survey-2024_EN.pdf"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://committee.iso.org/sites/tc176/home/news/content-left-area/news-and-updates/news.html"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.ukas.com/wp-content/uploads/2026/09/2026.09.16-Technical-Bulletin-QMS-ISO-9001-transition.pdf"
+    },
+    {
+      "id": "13",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/42001"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://data.consilium.europa.eu/doc/document/ST-14141-2026-ADD-3/en/pdf"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.ombudsman.europa.eu/pdf/fr/225554"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.cencenelec.eu/news-events/news/2026/newsletter/ots-77-etuc/"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://wundergraph.com/blog/enterprise-ai-governance-frameworks"
+    }
+  ]
 }

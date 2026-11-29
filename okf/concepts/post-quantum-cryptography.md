@@ -11,7 +11,6 @@ is-a:
   - urn:ngm:class:infra-security-and-identity
 hasPart:
   - urn:ngm:class:lattice-cryptography
-  - urn:ngm:class:lattice-cryptography
   - urn:ngm:class:code-based-cryptography
   - urn:ngm:class:multivariate-cryptography
   - urn:ngm:class:hash-based-signatures
@@ -20,15 +19,12 @@ requires:
   - urn:ngm:class:algorithm
   - urn:ngm:class:cryptographic-key-management
   - urn:ngm:class:random-number-generation
-  - urn:ngm:class:algorithm
   - urn:ngm:class:cryptographic-hash-function
 enables:
   - urn:ngm:class:key-exchange
-  - urn:ngm:class:digital-signatures
-  - urn:ngm:class:quantum-resistant-encryption
-  - urn:ngm:class:key-exchange
-  - urn:ngm:class:long-term-data-protection
   - urn:ngm:class:digital-signature
+  - urn:ngm:class:quantum-resistant-encryption
+  - urn:ngm:class:long-term-data-protection
   - urn:ngm:class:public-key-infrastructure
   - urn:ngm:class:censorship-resistance
 dependsOn:
@@ -47,7 +43,7 @@ partOf:
 relatedTo:
   - urn:ngm:class:quantum-computing
   - urn:ngm:class:zero-knowledge-proof
-  - urn:ngm:class:blockchain-application
+  - urn:ngm:class:decentralised-application
   - urn:ngm:class:digital-signature-verification
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---

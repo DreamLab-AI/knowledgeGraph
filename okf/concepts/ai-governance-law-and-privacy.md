@@ -4,7 +4,7 @@ type: Class
 title: AI Governance Law and Privacy
 resource: urn:ngm:class:ai-governance-law-and-privacy
 domain: governance
-description: The intersecting domain of political governance, legal frameworks, and individual privacy rights as they apply to AI and digital technologies. This cluster addresses how legislation (e.g., EU AI Act, GDPR), regulatory enforcement, and political economy shape what AI systems are permitted to do, how data about individuals is collected and used, and how citizens can exercise rights against automated
+description: AI governance law and privacy is the body of legislation, regulation, enforcement practice and political argument that determines what artificial intelligence systems may do, how personal data may be collected and used to build and operate them, and what rights people hold against automated decisions and surveillance. It spans the European Union's risk-based AI Act, data-protection law, United Sta
 maturity: emerging
 quality: 0
 is-a:
@@ -48,13 +48,13 @@ standardizedBy:
 partOf:
   - urn:ngm:class:digital-governance
 relatedTo:
-  - urn:ngm:class:intellectual-property-rights-framework
+  - urn:ngm:class:intellectual-property-rights
   - urn:ngm:class:open-source-ai
   - urn:ngm:class:data-brokerage
   - urn:ngm:class:facial-recognition
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # AI Governance Law and Privacy
 
-The intersecting domain of political governance, legal frameworks, and individual privacy rights as they apply to AI and digital technologies. This cluster addresses how legislation (e.g., EU AI Act, GDPR), regulatory enforcement, and political economy shape what AI systems are permitted to do, how data about individuals is collected and used, and how citizens can exercise rights against automated decision-making and surveillance.
+AI governance law and privacy is the body of legislation, regulation, enforcement practice and political argument that determines what artificial intelligence systems may do, how personal data may be collected and used to build and operate them, and what rights people hold against automated decisions and surveillance. It spans the European Union's risk-based AI Act, data-protection law, United States state statutes, standards and court practice.

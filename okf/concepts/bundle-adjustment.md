@@ -22,16 +22,12 @@ enables:
   - urn:ngm:class:3-d-reconstruction
   - urn:ngm:class:photogrammetry
   - urn:ngm:class:point-cloud
-  - urn:ngm:class:point-cloud
   - urn:ngm:class:map-building
 contrastsWith:
   - urn:ngm:class:3-d-reconstruction
   - urn:ngm:class:pose-graph
-  - urn:ngm:class:3-d-reconstruction
-  - urn:ngm:class:pose-graph
 bridgesTo:
   - urn:ngm:class:augmented-reality
-  - urn:ngm:class:autonomous-vehicle
   - urn:ngm:class:autonomous-vehicle
 uses:
   - urn:ngm:class:sparse-matrix

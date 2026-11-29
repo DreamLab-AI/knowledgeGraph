@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "The three fundamental components of the attention mechanism introduced by Vaswani et al. (2017): a Query vector representing the current information need, Key vectors representing available information descriptors, and Value vectors containing the content to retrieve. Attention weights are computed via scaled dot-product similarity between queries and keys, then applied to values to produce context-aware output representations.",
+  "definition": "Query, key and value (QKV) are the three vectors that an [[Attention Mechanism]] derives from each input position through learned [[Linear Projection|linear projections]]. A query describes what a position is looking for, a key describes what a position offers, and a value carries the content that is passed on. Query-key similarity yields weights, and the weights mix the values into a context-aware output. The scheme was formulated in the Transformer of 2017 and underlies modern language models.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-model-architecture",
@@ -128,11 +128,35 @@
         "label": "Transformer Architecture"
       },
       {
-        "id": "urn:ngm:class:multi-head-attention",
-        "label": "Multi-Head Attention"
+        "id": "urn:ngm:class:attention-head",
+        "label": "Attention Head"
       }
     ],
     "requires": [
+      {
+        "id": "urn:ngm:class:backpropagation",
+        "label": "Backpropagation"
+      },
+      {
+        "id": "urn:ngm:class:differentiable-architecture",
+        "label": "Differentiable Architecture"
+      },
+      {
+        "id": "urn:ngm:class:embedding",
+        "label": "Embedding"
+      },
+      {
+        "id": "urn:ngm:class:gpu-compute",
+        "label": "GPU Compute"
+      },
+      {
+        "id": "urn:ngm:class:gradient-descent",
+        "label": "Gradient Descent"
+      },
+      {
+        "id": "urn:ngm:class:linear-projection",
+        "label": "Linear Projection"
+      },
       {
         "id": "urn:ngm:class:matrix-multiplication",
         "label": "Matrix Multiplication"
@@ -140,14 +164,6 @@
       {
         "id": "urn:ngm:class:positional-encoding",
         "label": "Positional Encoding"
-      },
-      {
-        "id": "urn:ngm:class:computational-infrastructure",
-        "label": "Computational Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:training-data",
-        "label": "Training Data"
       }
     ],
     "enables": [
@@ -160,28 +176,28 @@
         "label": "Generative AI"
       },
       {
-        "id": "urn:ngm:class:long-range-dependency-modelling",
-        "label": "Long-Range Dependency Modelling"
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       },
       {
-        "id": "urn:ngm:class:machine-translation",
-        "label": "Machine Translation"
+        "id": "urn:ngm:class:context-window",
+        "label": "Long Context Window"
       },
       {
-        "id": "urn:ngm:class:natural-language-processing",
-        "label": "Natural Language Processing"
+        "id": "urn:ngm:class:cross-modal-conditioning",
+        "label": "Cross-Modal Conditioning"
       },
       {
-        "id": "urn:ngm:class:autonomous-system",
-        "label": "Autonomous System"
+        "id": "urn:ngm:class:diffusion-transformer",
+        "label": "Diffusion Transformer"
       },
       {
-        "id": "urn:ngm:class:decision-support",
-        "label": "Decision Support"
+        "id": "urn:ngm:class:graph-attention-network",
+        "label": "Graph Attention Network"
       },
       {
-        "id": "urn:ngm:class:intelligent-automation",
-        "label": "Intelligent Automation"
+        "id": "urn:ngm:class:in-context-learning",
+        "label": "In-Context Learning"
       }
     ],
     "dependsOn": [
@@ -190,24 +206,84 @@
         "label": "Backpropagation"
       },
       {
+        "id": "urn:ngm:class:deep-learning",
+        "label": "Deep Learning"
+      },
+      {
+        "id": "urn:ngm:class:feed-forward-network",
+        "label": "Feed Forward Network"
+      },
+      {
         "id": "urn:ngm:class:gradient-descent",
         "label": "Gradient Descent"
+      },
+      {
+        "id": "urn:ngm:class:information-theory",
+        "label": "Information Theory"
+      },
+      {
+        "id": "urn:ngm:class:linear-algebra",
+        "label": "Linear Algebra"
+      },
+      {
+        "id": "urn:ngm:class:lstm",
+        "label": "LSTM"
+      },
+      {
+        "id": "urn:ngm:class:positional-encoding",
+        "label": "Positional Encoding"
       }
     ],
     "implements": [
       {
+        "id": "urn:ngm:class:ai-model-architecture",
+        "label": "AI Model Architecture"
+      },
+      {
+        "id": "urn:ngm:class:content-addressing",
+        "label": "Content-Based Addressing"
+      },
+      {
+        "id": "urn:ngm:class:differentiable-lookup",
+        "label": "Differentiable Lookup"
+      },
+      {
+        "id": "urn:ngm:class:permutation-equivariance",
+        "label": "Permutation Equivariance"
+      },
+      {
         "id": "urn:ngm:class:sequence-to-sequence-learning",
         "label": "Sequence-to-Sequence Learning"
+      },
+      {
+        "id": "urn:ngm:class:soft-alignment",
+        "label": "Soft Alignment"
+      },
+      {
+        "id": "urn:ngm:class:weighted-aggregation",
+        "label": "Weighted Aggregation"
       }
     ],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:long-short-term-memory",
-        "label": "Long Short Term Memory"
+        "id": "urn:ngm:class:convolutional-neural-network",
+        "label": "Convolutional Neural Network"
+      },
+      {
+        "id": "urn:ngm:class:gated-recurrent-unit",
+        "label": "Gated Recurrent Unit"
+      },
+      {
+        "id": "urn:ngm:class:lstm",
+        "label": "LSTM"
       },
       {
         "id": "urn:ngm:class:recurrent-neural-network",
         "label": "Recurrent Neural Network"
+      },
+      {
+        "id": "urn:ngm:class:state-space-model",
+        "label": "State Space Model"
       }
     ],
     "bridgesTo": [
@@ -238,18 +314,104 @@
     ],
     "uses": [
       {
+        "id": "urn:ngm:class:attention-mask",
+        "label": "Attention Mask"
+      },
+      {
+        "id": "urn:ngm:class:causal-mask",
+        "label": "Causal Mask"
+      },
+      {
+        "id": "urn:ngm:class:flash-attention",
+        "label": "Flash Attention"
+      },
+      {
+        "id": "urn:ngm:class:grouped-query-attention",
+        "label": "Grouped Query Attention"
+      },
+      {
+        "id": "urn:ngm:class:kv-cache",
+        "label": "KV Cache"
+      },
+      {
+        "id": "urn:ngm:class:mixture-of-experts",
+        "label": "Mixture of Experts"
+      },
+      {
+        "id": "urn:ngm:class:multi-head-attention",
+        "label": "Multi-Head Attention"
+      },
+      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
       }
     ],
     "supports": [
       {
+        "id": "urn:ngm:class:attention-aware-interaction",
+        "label": "Attention Aware Interaction"
+      },
+      {
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
+      },
+      {
+        "id": "urn:ngm:class:code-generation",
+        "label": "Code Generation"
+      },
+      {
+        "id": "urn:ngm:class:diffusion-model",
+        "label": "Diffusion Model"
+      },
+      {
+        "id": "urn:ngm:class:explainable-ai",
+        "label": "Explainable AI"
+      },
+      {
+        "id": "urn:ngm:class:foundation-model",
+        "label": "Foundation Model"
+      },
+      {
         "id": "urn:ngm:class:image-captioning",
         "label": "Image Captioning"
       },
       {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
+        "id": "urn:ngm:class:knowledge-distillation",
+        "label": "Knowledge Distillation"
+      }
+    ],
+    "standardizedBy": [
+      {
+        "id": "urn:ngm:class:acl",
+        "label": "ACL"
+      },
+      {
+        "id": "urn:ngm:class:cvpr",
+        "label": "CVPR"
+      },
+      {
+        "id": "urn:ngm:class:iclr",
+        "label": "ICLR"
+      },
+      {
+        "id": "urn:ngm:class:icml",
+        "label": "ICML"
+      },
+      {
+        "id": "urn:ngm:class:neur-ips",
+        "label": "NeurIPS"
+      },
+      {
+        "id": "urn:ngm:class:onnx-operator-set",
+        "label": "ONNX Operator Set"
+      },
+      {
+        "id": "urn:ngm:class:openai-triton",
+        "label": "OpenAI Triton"
+      },
+      {
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       }
     ],
     "partOf": [
@@ -276,20 +438,20 @@
         "label": "Neural Network"
       },
       {
-        "id": "urn:ngm:class:explainable-ai",
-        "label": "Explainable AI"
+        "id": "urn:ngm:class:ai-model-architecture",
+        "label": "AI Model Architecture"
       },
       {
-        "id": "urn:ngm:class:graph-neural-network",
-        "label": "Graph Neural Network"
+        "id": "urn:ngm:class:backpropagation",
+        "label": "Backpropagation"
       },
       {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
       },
       {
-        "id": "urn:ngm:class:ai-technique",
-        "label": "AI Technique"
+        "id": "urn:ngm:class:cross-attention",
+        "label": "Cross Attention"
       }
     ]
   },
@@ -301,8 +463,8 @@
   ],
   "backlinks": [
     {
-      "slug": "attention-mechanisms",
-      "label": "Attention Mechanisms"
+      "slug": "attention-mechanism",
+      "label": "Attention Mechanism"
     },
     {
       "slug": "attention-weight",
@@ -313,5 +475,67 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1409.0473"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1706.03762"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://sebastianraschka.com/blog/2023/self-attention-from-scratch.html"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1911.02150"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2305.13245"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2405.04434"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2006.04768"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2009.14794"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2205.14135"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2312.00752"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2010.11929"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.ibm.com/think/topics/attention-mechanism"
+    }
+  ]
 }

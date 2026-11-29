@@ -11,12 +11,12 @@ is-a:
   - urn:ngm:class:robo-navigation-and-planning
   - urn:ngm:class:motion-planning
 requires:
-  - urn:ngm:class:rb-0066-robot-sensor
+  - urn:ngm:class:robot-sensor
   - urn:ngm:class:rb-0049-motion-planning
 enables:
   - urn:ngm:class:rb-0103-collaborative-operation
 dependsOn:
-  - urn:ngm:class:rb-0051-trajectory-planning
+  - urn:ngm:class:trajectory-planning
 relatedTo:
   - urn:ngm:class:rb-0095-safety-zone
   - urn:ngm:class:rb-0092-protective-stop

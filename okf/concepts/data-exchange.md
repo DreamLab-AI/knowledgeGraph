@@ -24,7 +24,7 @@ uses:
   - urn:ngm:class:api
   - urn:ngm:class:data-format
   - urn:ngm:class:encryption
-  - urn:ngm:class:data-serialization
+  - urn:ngm:class:serialisation
 supports:
   - urn:ngm:class:supply-chain
   - urn:ngm:class:open-banking

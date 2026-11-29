@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Conflict-free Replicated Data Types (CRDTs) are a family of data structures with mathematically proven convergence guarantees that allow multiple distributed replicas to be independently modified without requiring coordination, locks, or a consensus protocol, and which automatically merge to a si...",
+  "definition": "A conflict-free replicated data type (CRDT) is a replicated data type whose replicas can be updated independently and concurrently without coordination, and which converge deterministically to the same state once they have received the same set of updates. Convergence is guaranteed by mathematical conditions, either a monotonic join-semilattice merge for state-based types or commuting concurrent operations under causal delivery for operation-based types, which together give strong eventual consistency. The concept was formalised in 2011 by Shapiro, Pregui\u00e7a, Baquero and Zawirski.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:dc-protocol-and-infra",
@@ -64,8 +64,8 @@
         "label": "Unique Identifier"
       },
       {
-        "id": "urn:ngm:class:vector-clocks",
-        "label": "Vector Clocks"
+        "id": "urn:ngm:class:vector-clock",
+        "label": "Vector Clock"
       },
       {
         "id": "urn:ngm:class:version-vector",
@@ -90,10 +90,6 @@
       {
         "id": "urn:ngm:class:causal-ordering",
         "label": "Causal Ordering"
-      },
-      {
-        "id": "urn:ngm:class:join-semilattice",
-        "label": "Semilattice Merge Function"
       },
       {
         "id": "urn:ngm:class:tombstone-record",
@@ -126,10 +122,6 @@
         "label": "Unique Replica Identifiers"
       },
       {
-        "id": "urn:ngm:class:join-semilattice",
-        "label": "Semilattice Ordering"
-      },
-      {
         "id": "urn:ngm:class:idempotent-merge",
         "label": "Idempotent Merge"
       },
@@ -160,24 +152,12 @@
         "label": "Peer-to-peer Synchronisation"
       },
       {
-        "id": "urn:ngm:class:real-time-collaborative-editing",
-        "label": "Real-Time Collaborative Editing"
+        "id": "urn:ngm:class:collaborative-editing",
+        "label": "Collaborative Editing"
       },
       {
         "id": "urn:ngm:class:offline-first-collaboration",
         "label": "Offline-first Collaboration"
-      },
-      {
-        "id": "urn:ngm:class:synchronisation",
-        "label": "Peer-to-peer Synchronisation"
-      },
-      {
-        "id": "urn:ngm:class:replication",
-        "label": "Multi-datacenter Replication"
-      },
-      {
-        "id": "urn:ngm:class:distributed-databases",
-        "label": "Partition-tolerant Databases"
       },
       {
         "id": "urn:ngm:class:coordination-free-computing",
@@ -186,12 +166,24 @@
       {
         "id": "urn:ngm:class:replication",
         "label": "Optimistic Replication"
+      },
+      {
+        "id": "urn:ngm:class:operational-transformation",
+        "label": "Operational Transformation"
+      },
+      {
+        "id": "urn:ngm:class:state-synchronisation",
+        "label": "State Synchronisation"
+      },
+      {
+        "id": "urn:ngm:class:conflict-resolution",
+        "label": "Conflict Resolution"
       }
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:cap-theorem",
@@ -202,8 +194,8 @@
         "label": "Eventual Consistency"
       },
       {
-        "id": "urn:ngm:class:vector-clocks",
-        "label": "Vector Clocks"
+        "id": "urn:ngm:class:vector-clock",
+        "label": "Vector Clock"
       },
       {
         "id": "urn:ngm:class:lamport-timestamps",
@@ -220,6 +212,14 @@
       {
         "id": "urn:ngm:class:lattice-theory",
         "label": "Lattice Theory"
+      },
+      {
+        "id": "urn:ngm:class:replication",
+        "label": "Replication"
+      },
+      {
+        "id": "urn:ngm:class:concurrency",
+        "label": "Concurrency"
       }
     ],
     "implements": [
@@ -252,16 +252,8 @@
         "label": "State Lattice Merge"
       },
       {
-        "id": "urn:ngm:class:synchronisation",
-        "label": "Delta Synchronisation"
-      },
-      {
         "id": "urn:ngm:class:causal-broadcast",
         "label": "Causal Broadcast"
-      },
-      {
-        "id": "urn:ngm:class:eventual-consistency",
-        "label": "Strong Eventual Consistency"
       }
     ],
     "contrastsWith": [
@@ -282,8 +274,8 @@
         "label": "Paxos Consensus"
       },
       {
-        "id": "urn:ngm:class:raft-consensus",
-        "label": "Raft Consensus"
+        "id": "urn:ngm:class:raft",
+        "label": "Raft"
       },
       {
         "id": "urn:ngm:class:optimistic-locking",
@@ -298,11 +290,15 @@
       {
         "id": "urn:ngm:class:infra-network-and-comms",
         "label": "Network and Communication"
+      },
+      {
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       }
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:vector-clocks",
+        "id": "urn:ngm:class:vector-clock",
         "label": "Hybrid Logical Clocks"
       },
       {
@@ -326,12 +322,12 @@
         "label": "Version Vectors"
       },
       {
-        "id": "urn:ngm:class:logical-clocks",
-        "label": "Logical Clocks"
+        "id": "urn:ngm:class:logical-clock",
+        "label": "Logical Clock"
       },
       {
-        "id": "urn:ngm:class:vector-clocks",
-        "label": "Hybrid Logical Clocks"
+        "id": "urn:ngm:class:replication",
+        "label": "Replication"
       }
     ],
     "supports": [
@@ -356,8 +352,8 @@
         "label": "Offline-first Architecture"
       },
       {
-        "id": "urn:ngm:class:real-time-collaborative-editing",
-        "label": "Real-Time Collaborative Editing"
+        "id": "urn:ngm:class:collaborative-editing",
+        "label": "Collaborative Editing"
       },
       {
         "id": "urn:ngm:class:edge-computing",
@@ -368,20 +364,12 @@
         "label": "Mobile Sync"
       },
       {
-        "id": "urn:ngm:class:collaborative-systems-modality",
-        "label": "Collaborative IDEs"
+        "id": "urn:ngm:class:distributed-collaboration",
+        "label": "Distributed Collaboration"
       },
       {
-        "id": "urn:ngm:class:collaboration-tools",
-        "label": "Multiplayer Collaboration Tools"
-      },
-      {
-        "id": "urn:ngm:class:synchronisation",
-        "label": "IoT Synchronisation"
-      },
-      {
-        "id": "urn:ngm:class:local-first-software",
-        "label": "Offline-first Architecture"
+        "id": "urn:ngm:class:state-synchronisation",
+        "label": "State Synchronisation"
       }
     ],
     "standardizedBy": [
@@ -398,7 +386,16 @@
         "label": "INRIA Technical Report RR-7506"
       }
     ],
-    "partOf": [],
+    "partOf": [
+      {
+        "id": "urn:ngm:class:distributed-collaboration",
+        "label": "Distributed Collaboration"
+      },
+      {
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
+      }
+    ],
     "relatedTo": [
       {
         "id": "urn:ngm:class:cqrs",
@@ -429,8 +426,28 @@
         "label": "Distributed Ledger"
       },
       {
-        "id": "urn:ngm:class:nostr-protocol",
-        "label": "Nostr Protocol"
+        "id": "urn:ngm:class:nostr",
+        "label": "Nostr"
+      },
+      {
+        "id": "urn:ngm:class:automerge",
+        "label": "Automerge"
+      },
+      {
+        "id": "urn:ngm:class:eventual-consistency",
+        "label": "Eventual Consistency"
+      },
+      {
+        "id": "urn:ngm:class:conflict-resolution",
+        "label": "Conflict Resolution"
+      },
+      {
+        "id": "urn:ngm:class:vector-clock",
+        "label": "Vector Clock"
+      },
+      {
+        "id": "urn:ngm:class:concurrency",
+        "label": "Concurrency"
       }
     ]
   },
@@ -452,8 +469,8 @@
         "label": "IPFS"
       },
       {
-        "id": "urn:ngm:class:nostr-protocol",
-        "label": "Nostr Protocol"
+        "id": "urn:ngm:class:nostr",
+        "label": "Nostr"
       },
       {
         "id": "urn:ngm:class:version-control",
@@ -538,10 +555,6 @@
         "label": "Decentralised Autonomous Organisation"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
-      },
-      {
         "id": "urn:ngm:class:spatial-computing",
         "label": "Spatial Computing"
       }
@@ -550,10 +563,6 @@
       {
         "id": "urn:ngm:class:decentralised-identifier",
         "label": "Decentralised Identifier"
-      },
-      {
-        "id": "urn:ngm:class:conflict-free-replicated-data-type",
-        "label": "Conflict-Free Replicated Data Type"
       },
       {
         "id": "urn:ngm:class:end-to-end-encryption",
@@ -839,12 +848,12 @@
       "label": "Pessimistic Locking"
     },
     {
-      "slug": "raft-consensus",
-      "label": "Raft Consensus"
+      "slug": "raft",
+      "label": "Raft"
     },
     {
-      "slug": "real-time-collaborative-editing",
-      "label": "Real-time Collaborative Editing"
+      "slug": "collaborative-editing",
+      "label": "Collaborative Editing"
     },
     {
       "slug": "replicated-data-structure",
@@ -955,20 +964,12 @@
       "label": "Distributed Ledger"
     },
     {
-      "slug": "distributed-systems",
-      "label": "Distributed Systems"
-    },
-    {
       "slug": "edge-computing",
       "label": "Edge Computing"
     },
     {
       "slug": "fault-tolerance",
       "label": "Fault Tolerance"
-    },
-    {
-      "slug": "nostr-protocol",
-      "label": "Nostr Protocol"
     }
   ],
   "backlinks": [
@@ -977,8 +978,8 @@
       "label": "Collaboration Tools"
     },
     {
-      "slug": "collaborative-document-editing",
-      "label": "Collaborative Document Editing"
+      "slug": "collaborative-editing",
+      "label": "Collaborative Editing"
     },
     {
       "slug": "collaborative-whiteboard",
@@ -989,8 +990,16 @@
       "label": "Consensus Mechanism"
     },
     {
+      "slug": "consistency-protocols",
+      "label": "Consistency Protocols"
+    },
+    {
       "slug": "distributed-computing",
       "label": "Distributed Computing"
+    },
+    {
+      "slug": "offline-operation",
+      "label": "Offline Operation"
     },
     {
       "slug": "operational-transformation",
@@ -1005,5 +1014,127 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "shapiro-2011-inria-rr-7687",
+      "rel": "reference",
+      "resource": "https://inria.hal.science/inria-00609399"
+    },
+    {
+      "id": "shapiro-2011-springer-sss",
+      "rel": "reference",
+      "resource": "https://link.springer.com/10.1007/978-3-642-24550-3_29"
+    },
+    {
+      "id": "preguica-2018-crdt-survey",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/1805.06358"
+    },
+    {
+      "id": "shapiro-2011-eatcs-cvrdt-cmrdt",
+      "rel": "reference",
+      "resource": "https://inria.hal.science/hal-00932833"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://hal.inria.fr/inria-00555588"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/j.jpdc.2017.08.003"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://docs.riak.com/riak/kv/2.2.6/developing/data-types/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/3133933"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/1608.03960"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://martin.kleppmann.com/2021/10/07/crdt-tree-move-operation.html"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/3359591.3359737"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/3555122"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2305.00583"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2409.14252"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://automerge.org/blog/automerge-3/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://automerge.org/blog/automerge-2/"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://loro.dev/blog/v1.0"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://github.com/yjs/yjs"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://electric.ax/blog/2025/03/17/electricsql-1.0-released"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://queryplane.com/blog/electricsql-postgres-sync-engine/"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://redis.io/docs/latest/operate/rs/databases/active-active/"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://redis.io/docs/latest/operate/rs/databases/active-active/develop/develop-for-aa/"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://www.figma.com/blog/how-figmas-multiplayer-technology-works/"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://syncfree.lip6.fr/"
+    }
+  ]
 }

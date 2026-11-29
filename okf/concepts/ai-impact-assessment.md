@@ -4,7 +4,7 @@ type: Class
 title: AI Impact Assessment
 resource: urn:ngm:class:ai-impact-assessment
 domain: governance
-description: A systematic process for identifying, analysing, evaluating, and documenting the potential positive and negative effects of an artificial intelligence system on individuals, groups, organisations, society, and the environment across multiple dimensions including fundamental rights, ethical principles, safety, fairness, privacy, environmental sustainability, and socioeconomic impacts, conducted pri
+description: An AI impact assessment is a documented process for identifying, analysing and evaluating the likely positive and negative effects of an artificial intelligence system on individuals, groups, society and the environment. It is carried out before deployment and revisited as the system or its context changes, and it informs design choices, mitigation measures and governance decisions. It is required
 maturity: draft
 quality: 0.72
 is-a:
@@ -15,6 +15,9 @@ requires:
   - urn:ngm:class:stakeholder
   - urn:ngm:class:fairness
   - urn:ngm:class:human-rights
+  - urn:ngm:class:transparency
+  - urn:ngm:class:stakeholder-engagement
+  - urn:ngm:class:human-oversight
 enables:
   - urn:ngm:class:informed-decision-making
   - urn:ngm:class:accountability
@@ -24,19 +27,27 @@ dependsOn:
   - urn:ngm:class:risk-management
 implements:
   - urn:ngm:class:nist-ai-risk-management-framework
+  - urn:ngm:class:algorithmic-accountability
+  - urn:ngm:class:accountability
+  - urn:ngm:class:responsible-ai
 bridgesTo:
   - urn:ngm:class:gdpr
   - urn:ngm:class:environmental-assessment
   - urn:ngm:class:smart-contract
   - urn:ngm:class:blockchain
 uses:
-  - urn:ngm:class:algorithmic-impact-assessment
   - urn:ngm:class:human-rights-impact-assessment
+  - urn:ngm:class:risk-assessment
+  - urn:ngm:class:bias
+  - urn:ngm:class:algorithmic-bias
+  - urn:ngm:class:explainability
 supports:
   - urn:ngm:class:ai-audit
   - urn:ngm:class:regulatory-compliance
+  - urn:ngm:class:ai-regulation
+  - urn:ngm:class:fairness
 standardizedBy:
-  - urn:ngm:class:iso-iec-42001-2023
+  - urn:ngm:class:iso-iec-42001
   - urn:ngm:class:iso-iec-23894
   - urn:ngm:class:eu-ai-act
 partOf:
@@ -45,9 +56,16 @@ partOf:
 relatedTo:
   - urn:ngm:class:ai-ethics
   - urn:ngm:class:responsible-ai
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:ai-governance
+  - urn:ngm:class:data-protection-impact-assessment
+  - urn:ngm:class:privacy-impact-assessment
+  - urn:ngm:class:compliance-framework
+  - urn:ngm:class:gdpr
+  - urn:ngm:class:model-governance
+  - urn:ngm:class:impact-assessment
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # AI Impact Assessment
 
-A systematic process for identifying, analysing, evaluating, and documenting the potential positive and negative effects of an artificial intelligence system on individuals, groups, organisations, society, and the environment across multiple dimensions including fundamental rights, ethical principles, safety, fairness, privacy, environmental sustainability, and socioeconomic impacts, conducted prior to deployment and periodically thereafter to inform design decisions, risk mitigation strategies, governance arrangements, and stakeholder communication regarding AI system consequences.
+An AI impact assessment is a documented process for identifying, analysing and evaluating the likely positive and negative effects of an artificial intelligence system on individuals, groups, society and the environment. It is carried out before deployment and revisited as the system or its context changes, and it informs design choices, mitigation measures and governance decisions. It is required or recommended by several standards and laws, including ISO/IEC 42001, the EU AI Act and Canada's directive on automated decision-making.

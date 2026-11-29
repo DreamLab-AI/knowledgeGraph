@@ -32,8 +32,8 @@
   "relationships": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:metadata-catalog",
-        "label": "Metadata Catalog"
+        "id": "urn:ngm:class:data-catalogue",
+        "label": "Data Catalogue"
       },
       {
         "id": "urn:ngm:class:digital-objects",
@@ -50,8 +50,8 @@
         "label": "Access Control"
       },
       {
-        "id": "urn:ngm:class:metadata-standards",
-        "label": "Metadata Standards"
+        "id": "urn:ngm:class:metadata-standard",
+        "label": "Metadata Standard"
       },
       {
         "id": "urn:ngm:class:storage-infrastructure",
@@ -240,10 +240,6 @@
         "label": "Data Integrity"
       },
       {
-        "id": "urn:ngm:class:metadata-standard",
-        "label": "Metadata Standard"
-      },
-      {
         "id": "urn:ngm:class:data-security",
         "label": "Data Security"
       },
@@ -266,6 +262,10 @@
       {
         "id": "urn:ngm:class:sensor-fusion",
         "label": "Sensor Fusion"
+      },
+      {
+        "id": "urn:ngm:class:cognitive-science",
+        "label": "Cognitive Science"
       }
     ],
     "enables": [

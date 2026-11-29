@@ -13,15 +13,12 @@ requires:
   - urn:ngm:class:discrete-logarithm-problem
   - urn:ngm:class:elliptic-curve-cryptography
   - urn:ngm:class:random-oracle-model
-  - urn:ngm:class:random-oracle-model
 enables:
   - urn:ngm:class:zero-knowledge-proof
   - urn:ngm:class:confidential-transactions
   - urn:ngm:class:range-proof
   - urn:ngm:class:bulletproofs
-  - urn:ngm:class:secure-multi-party-computation
-  - urn:ngm:class:confidential-transactions
-  - urn:ngm:class:secure-multi-party-computation
+  - urn:ngm:class:multi-party-computation
 implements:
   - urn:ngm:class:homomorphic-encryption
   - urn:ngm:class:commitment-scheme
@@ -31,7 +28,6 @@ contrastsWith:
 bridgesTo:
   - urn:ngm:class:privacy-preserving-blockchain
   - urn:ngm:class:monero
-  - urn:ngm:class:privacy-preserving-blockchain
 uses:
   - urn:ngm:class:elliptic-curve-group
   - urn:ngm:class:blinding-factor
@@ -43,9 +39,7 @@ supports:
 relatedTo:
   - urn:ngm:class:schnorr-signature
   - urn:ngm:class:zero-knowledge-proof
-  - urn:ngm:class:schnorr-signature
   - urn:ngm:class:sigma-protocol
-  - urn:ngm:class:zero-knowledge-proof
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

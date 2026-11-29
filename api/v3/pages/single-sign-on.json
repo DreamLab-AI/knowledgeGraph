@@ -61,10 +61,6 @@
       {
         "id": "urn:ngm:class:zero-trust-architecture",
         "label": "Zero Trust Security"
-      },
-      {
-        "id": "urn:ngm:class:zero-trust-architecture",
-        "label": "Zero Trust Security"
       }
     ],
     "dependsOn": [],
@@ -152,10 +148,6 @@
       {
         "id": "urn:ngm:class:authentication-standards",
         "label": "Authentication Standards"
-      },
-      {
-        "id": "urn:ngm:class:directory-service",
-        "label": "Directory Services"
       }
     ]
   },
@@ -290,14 +282,14 @@
         "label": "Distributed Collaboration"
       },
       {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
       }
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:digital-signatures",
-        "label": "Digital Signatures"
+        "id": "urn:ngm:class:digital-signature",
+        "label": "Digital Signature"
       },
       {
         "id": "urn:ngm:class:key-management",
@@ -402,6 +394,10 @@
       {
         "id": "urn:ngm:class:digital-certificate",
         "label": "Digital Certificate"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -432,8 +428,8 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:iso-iec-27001",
-        "label": "ISO/IEC 27001"
+        "id": "urn:ngm:class:iso-27001",
+        "label": "ISO 27001"
       },
       {
         "id": "urn:ngm:class:nist-sp-800-53",
@@ -448,8 +444,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -474,8 +470,8 @@
         "label": "Multi-Factor Authentication"
       },
       {
-        "id": "urn:ngm:class:threat-model",
-        "label": "Threat Model"
+        "id": "urn:ngm:class:threat-modelling",
+        "label": "Threat Modelling"
       },
       {
         "id": "urn:ngm:class:cybersecurity",
@@ -490,8 +486,8 @@
   "wikilinks": [],
   "backlinks": [
     {
-      "slug": "access-control-system",
-      "label": "Access Control System"
+      "slug": "access-control",
+      "label": "Access Control"
     },
     {
       "slug": "agent-identity",
@@ -514,12 +510,8 @@
       "label": "Federated Credential Exchange"
     },
     {
-      "slug": "identity-management-system",
-      "label": "Identity Management System"
-    },
-    {
-      "slug": "identity-provider",
-      "label": "Identity Provider"
+      "slug": "identity-management",
+      "label": "Identity Management"
     },
     {
       "slug": "identity-provider",
@@ -534,12 +526,16 @@
       "label": "OAuth"
     },
     {
-      "slug": "saml-2-0",
-      "label": "SAML 2.0"
+      "slug": "onboarding",
+      "label": "Onboarding"
     },
     {
       "slug": "saml",
       "label": "SAML"
+    },
+    {
+      "slug": "shadow-it",
+      "label": "Shadow IT"
     }
   ],
   "reviewBinding": {

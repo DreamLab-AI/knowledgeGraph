@@ -4,18 +4,18 @@
   "slug": "autonomous-behavior",
   "public": true,
   "classIri": "urn:ngm:class:autonomous-behavior",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "The capacity of an agent, robot, or AI system to select and execute actions in pursuit of goals without continuous human instruction, using internal models of the world, perception of environmental state, and learned or programmed decision policies. Autonomous behaviour spans a continuum from simple reactive reflexes to deliberative planning over extended time horizons.",
+  "definition": "Autonomous behaviour is the capacity of a robot, software agent or other artificial system to select and carry out actions in pursuit of goals without continuous human instruction. It rests on perceiving the environment, maintaining some internal model of it, and choosing actions through programmed rules, search, learned policies or language-model reasoning. It ranges from simple reflexes to deliberate planning over long horizons, and is always bounded by the conditions in which the system has been designed and validated.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:autonomous-operation",
@@ -70,6 +70,10 @@
       {
         "id": "urn:ngm:class:execution-monitor",
         "label": "Execution Monitor"
+      },
+      {
+        "id": "urn:ngm:class:communication-interface",
+        "label": "Communication Interface"
       }
     ],
     "requires": [
@@ -104,6 +108,10 @@
       {
         "id": "urn:ngm:class:decision-making",
         "label": "Decision Making"
+      },
+      {
+        "id": "urn:ngm:class:goal-specification",
+        "label": "Goal Specification"
       }
     ],
     "enables": [
@@ -120,7 +128,7 @@
         "label": "Swarm Intelligence"
       },
       {
-        "id": "urn:ngm:class:multi-agent-systems",
+        "id": "urn:ngm:class:multi-agent-system",
         "label": "Multi-Agent Systems"
       },
       {
@@ -130,6 +138,22 @@
       {
         "id": "urn:ngm:class:agent-based-modelling",
         "label": "Agent-Based Modelling"
+      },
+      {
+        "id": "urn:ngm:class:multi-agent-coordination",
+        "label": "Multi-Agent Coordination"
+      },
+      {
+        "id": "urn:ngm:class:adaptive-behaviour",
+        "label": "Adaptive Behaviour"
+      },
+      {
+        "id": "urn:ngm:class:autonomous-vehicle",
+        "label": "Autonomous Vehicle"
+      },
+      {
+        "id": "urn:ngm:class:financial-trading",
+        "label": "Financial Trading"
       }
     ],
     "dependsOn": [
@@ -182,6 +206,10 @@
       {
         "id": "urn:ngm:class:hybrid-deliberative-reactive-architecture",
         "label": "Hybrid Deliberative-Reactive Architecture"
+      },
+      {
+        "id": "urn:ngm:class:reactive-systems",
+        "label": "Reactive Systems"
       }
     ],
     "contrastsWith": [
@@ -243,8 +271,8 @@
         "label": "Agentic AI"
       },
       {
-        "id": "urn:ngm:class:multi-agent-systems",
-        "label": "Multi-Agent Systems"
+        "id": "urn:ngm:class:multi-agent-system",
+        "label": "Multi-Agent System"
       },
       {
         "id": "urn:ngm:class:agent-based-modelling",
@@ -283,10 +311,6 @@
     ],
     "partOf": [],
     "relatedTo": [
-      {
-        "id": "urn:ngm:class:agentic-ai",
-        "label": "Agentic AI"
-      },
       {
         "id": "urn:ngm:class:behavioral-modeling",
         "label": "Behavioral Modeling"
@@ -336,9 +360,9 @@
       "slug": "agent-based-modelling"
     },
     {
-      "id": "urn:ngm:class:ai-agents",
-      "label": "AI Agents",
-      "slug": "ai-agents"
+      "id": "urn:ngm:class:ai-agent",
+      "label": "AI Agent",
+      "slug": "ai-agent"
     },
     {
       "id": "urn:ngm:class:ai-application",
@@ -389,11 +413,6 @@
       "id": "urn:ngm:class:autonomous-agent",
       "label": "Autonomous Agent",
       "slug": "autonomous-agent"
-    },
-    {
-      "id": "urn:ngm:class:complex-systems-science",
-      "label": "Complex Systems Science",
-      "slug": "complex-systems-science"
     },
     {
       "id": "urn:ngm:class:complexity-science",
@@ -555,10 +574,6 @@
         "label": "Feedback Control"
       },
       {
-        "id": "urn:ngm:class:operational-design-domain",
-        "label": "Operational Design Domain"
-      },
-      {
         "id": "urn:ngm:class:perception-module",
         "label": "Perception Module"
       },
@@ -573,6 +588,10 @@
       {
         "id": "urn:ngm:class:large-language-model",
         "label": "Large Language Model"
+      },
+      {
+        "id": "urn:ngm:class:memory-management",
+        "label": "Memory Management"
       }
     ],
     "enables": [
@@ -797,6 +816,10 @@
         "label": "Prompt Injection"
       },
       {
+        "id": "urn:ngm:class:crowd-simulation",
+        "label": "Crowd Simulation"
+      },
+      {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
       },
@@ -807,10 +830,6 @@
       {
         "id": "urn:ngm:class:epidemiological-modelling",
         "label": "Epidemiological Modelling"
-      },
-      {
-        "id": "urn:ngm:class:policy-simulation",
-        "label": "Policy Simulation"
       }
     ],
     "standardizedBy": [
@@ -853,12 +872,12 @@
         "label": "Artificial Intelligence"
       },
       {
-        "id": "urn:ngm:class:complex-systems-science",
-        "label": "Complex Systems Science"
-      },
-      {
         "id": "urn:ngm:class:complexity-science",
         "label": "Complexity Science"
+      },
+      {
+        "id": "urn:ngm:class:computational-intelligence",
+        "label": "Computational Intelligence"
       },
       {
         "id": "urn:ngm:class:computational-social-science",
@@ -882,6 +901,10 @@
       }
     ],
     "relatedTo": [
+      {
+        "id": "urn:ngm:class:agentic-ai",
+        "label": "Agentic AI"
+      },
       {
         "id": "urn:ngm:class:aiops",
         "label": "AIOps"
@@ -909,10 +932,6 @@
       {
         "id": "urn:ngm:class:multi-agent-orchestration",
         "label": "Multi-Agent Orchestration"
-      },
-      {
-        "id": "urn:ngm:class:operational-design-domain",
-        "label": "Operational Design Domain"
       }
     ]
   },
@@ -952,10 +971,6 @@
     {
       "slug": "reinforcement-learning",
       "label": "Reinforcement Learning"
-    },
-    {
-      "slug": "multi-agent-systems",
-      "label": "Multi-Agent Systems"
     },
     {
       "slug": "cognitive-architecture",
@@ -1020,8 +1035,8 @@
   ],
   "backlinks": [
     {
-      "slug": "ai-agent-system",
-      "label": "AI Agent System"
+      "slug": "ai-agent",
+      "label": "AI Agent"
     },
     {
       "slug": "autonomous-agent",
@@ -1030,11 +1045,172 @@
     {
       "slug": "autonomous-operation",
       "label": "Autonomous Operation"
+    },
+    {
+      "slug": "supervised-automation",
+      "label": "Supervised Automation"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/0004-3702(71)90010-5"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/JRA.1986.1087032"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/0004-3702(91)90053-M"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.aaai.org/Papers/ICMAS/1995/ICMAS95-042.pdf"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/nature14236"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/nature16961"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1712.01815"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1801.01290"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1803.10122"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2301.04104"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2210.03629"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2304.03442"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2303.11366"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/37401.37406"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1126/science.1254295"
+    },
+    {
+      "id": "16",
+      "rel": "standard",
+      "resource": "https://www.sae.org/standards/content/j3016_202104/"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://researchbriefings.files.parliament.uk/documents/POST-PB-0062/POST-PB-0062.pdf"
+    },
+    {
+      "id": "18",
+      "rel": "standard",
+      "resource": "https://media.defense.gov/2023/Jan/25/2003149928/-1/-1/0/DOD-DIRECTIVE-3000.09-AUTONOMY-IN-WEAPON-SYSTEMS.PDF"
+    },
+    {
+      "id": "19",
+      "rel": "standard",
+      "resource": "https://www.nist.gov/itl/ai-risk-management-framework"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://aibusinessweekly.net/p/ai-transportation-statistics"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://theautomobiledaily.com/automated-driving-levels-sae-j3016-uk/"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://www.aisi.gov.uk/frontier-ai-trends-report"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://www.aisi.gov.uk/blog/how-fast-is-autonomous-ai-cyber-capability-advancing"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://a2a-protocol.org/latest/blog/2026/08/27/a-new-chapter-for-a2a-joining-the-agentic-ai-foundation/"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://www.sec.gov/news/studies/2010/marketevents-report.pdf"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2307.15818"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1606.06565"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2505.23020"
+    },
+    {
+      "id": "30",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "31",
+      "rel": "standard",
+      "resource": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act"
+    }
+  ]
 }

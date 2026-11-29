@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A Dataset is a structured collection of data records sharing a common schema, gathered for a specific purpose such as training machine learning models, conducting research, or supporting analytics. Datasets are characterised by their size, modality (text, image, tabular, audio, video, graph, etc.), provenance, and licensing terms, all of which affect their fitness for use. Data quality, curation methodology, and bias documentation are critical attributes that determine the reliability of downstream AI systems. The movement from model-centric to data-centric AI has elevated dataset engineering to a first-class research and engineering discipline, with dataset documentation frameworks such as Datasheets for Datasets, Dataset Nutrition Labels, and the Croissant machine-readable format formalising the metadata contract between dataset creators and downstream consumers.",
+  "definition": "A dataset is an organised collection of data records that share a common structure and are assembled for a defined purpose, such as training or evaluating machine learning models, scientific analysis, or reporting. It is characterised by its modality, size, schema, provenance, annotation and licensing terms, and its fitness for use depends on how well those attributes are documented and on the quality and representativeness of the records themselves.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-infrastructure",
@@ -96,6 +96,10 @@
       {
         "id": "urn:ngm:class:data-provenance",
         "label": "Data Provenance"
+      },
+      {
+        "id": "urn:ngm:class:generative-model",
+        "label": "Generative Model"
       }
     ],
     "enables": [
@@ -168,8 +172,8 @@
     ],
     "implements": [
       {
-        "id": "urn:ngm:class:data-governance-framework",
-        "label": "Data Governance Framework"
+        "id": "urn:ngm:class:data-governance",
+        "label": "Data Governance"
       },
       {
         "id": "urn:ngm:class:reproducibility",
@@ -182,6 +186,10 @@
       {
         "id": "urn:ngm:class:data-ethics",
         "label": "Data Ethics"
+      },
+      {
+        "id": "urn:ngm:class:datasheets-for-datasets",
+        "label": "Datasheets for Datasets"
       }
     ],
     "contrastsWith": [
@@ -265,20 +273,12 @@
         "label": "Data Governance"
       },
       {
-        "id": "urn:ngm:class:data-governance-framework",
-        "label": "Data Governance Framework"
-      },
-      {
         "id": "urn:ngm:class:eu-ai-act",
         "label": "AI Act"
       }
     ],
     "partOf": [],
     "relatedTo": [
-      {
-        "id": "urn:ngm:class:computational-modelling",
-        "label": "Computational Modelling"
-      },
       {
         "id": "urn:ngm:class:data-quality",
         "label": "Data Quality"
@@ -454,16 +454,16 @@
         "label": "Data Standards"
       },
       {
+        "id": "urn:ngm:class:algorithm",
+        "label": "Algorithm"
+      },
+      {
+        "id": "urn:ngm:class:computational-geometry",
+        "label": "Computational Geometry"
+      },
+      {
         "id": "urn:ngm:class:differential-equations",
         "label": "Differential Equations"
-      },
-      {
-        "id": "urn:ngm:class:discretisation",
-        "label": "Discretisation"
-      },
-      {
-        "id": "urn:ngm:class:linear-algebra",
-        "label": "Linear Algebra"
       }
     ],
     "enables": [
@@ -536,6 +536,10 @@
     ],
     "implements": [
       {
+        "id": "urn:ngm:class:algorithm",
+        "label": "Algorithm"
+      },
+      {
         "id": "urn:ngm:class:bayesian-inference",
         "label": "Bayesian Inference"
       },
@@ -562,10 +566,6 @@
       {
         "id": "urn:ngm:class:containerisation",
         "label": "Containerisation"
-      },
-      {
-        "id": "urn:ngm:class:infrastructure-as-code",
-        "label": "Infrastructure as Code"
       }
     ],
     "contrastsWith": [
@@ -616,6 +616,10 @@
         "label": "Data Management"
       },
       {
+        "id": "urn:ngm:class:machine-learning",
+        "label": "Machine Learning"
+      },
+      {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
       },
@@ -630,10 +634,6 @@
       {
         "id": "urn:ngm:class:telecollaboration",
         "label": "Telecollaboration"
-      },
-      {
-        "id": "urn:ngm:class:artificial-intelligence",
-        "label": "Artificial Intelligence"
       }
     ],
     "uses": [
@@ -654,6 +654,10 @@
         "label": "Microservices"
       },
       {
+        "id": "urn:ngm:class:algorithm",
+        "label": "Algorithm"
+      },
+      {
         "id": "urn:ngm:class:bayesian-inference",
         "label": "Bayesian Inference"
       },
@@ -664,10 +668,6 @@
       {
         "id": "urn:ngm:class:gpu-acceleration",
         "label": "GPU Acceleration"
-      },
-      {
-        "id": "urn:ngm:class:graph-neural-network",
-        "label": "Graph Neural Network"
       }
     ],
     "supports": [
@@ -688,6 +688,10 @@
         "label": "Data Management"
       },
       {
+        "id": "urn:ngm:class:autonomous-vehicle-testing",
+        "label": "Autonomous Vehicle Testing"
+      },
+      {
         "id": "urn:ngm:class:complex-systems",
         "label": "Complex Systems"
       },
@@ -698,10 +702,6 @@
       {
         "id": "urn:ngm:class:optimisation",
         "label": "Optimisation"
-      },
-      {
-        "id": "urn:ngm:class:reinforcement-learning",
-        "label": "Reinforcement Learning"
       }
     ],
     "standardizedBy": [
@@ -726,8 +726,8 @@
         "label": "ISO/IEC 42010"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -746,6 +746,10 @@
       {
         "id": "urn:ngm:class:information-architecture",
         "label": "Information Architecture"
+      },
+      {
+        "id": "urn:ngm:class:simulation",
+        "label": "Simulation"
       },
       {
         "id": "urn:ngm:class:digital-transformation",
@@ -782,10 +786,6 @@
         "label": "Data Lake"
       },
       {
-        "id": "urn:ngm:class:enterprise-architecture",
-        "label": "Enterprise Architecture"
-      },
-      {
         "id": "urn:ngm:class:cellular-automata",
         "label": "Cellular Automata"
       },
@@ -796,6 +796,10 @@
       {
         "id": "urn:ngm:class:computational-biology",
         "label": "Computational Biology"
+      },
+      {
+        "id": "urn:ngm:class:digital-twin",
+        "label": "Digital Twin"
       }
     ]
   },
@@ -911,10 +915,6 @@
     {
       "slug": "reproducibility",
       "label": "Reproducibility"
-    },
-    {
-      "slug": "data-governance-framework",
-      "label": "Data Governance Framework"
     },
     {
       "slug": "privacy",
@@ -1063,12 +1063,16 @@
       "label": "DICOM"
     },
     {
-      "slug": "dataset-curation",
-      "label": "Dataset Curation"
+      "slug": "data-curation",
+      "label": "Data Curation"
     },
     {
       "slug": "datasheets-for-datasets",
       "label": "Datasheets for Datasets"
+    },
+    {
+      "slug": "openreview",
+      "label": "OpenReview"
     },
     {
       "slug": "training-data",
@@ -1079,5 +1083,247 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1708.02862"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2303.10158"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/CVPR.2009.5206848"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1409.0575"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.commoncrawl.org/blog/november-2026-crawl-archive-now-available"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2210.08402"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://laion.ai/blog/relaion-5b/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2001.08361"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2203.15556"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2406.17557"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2406.11794"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2304.14108"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1803.09010"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1805.03677"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1162/tacl_a_00041"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2403.19546"
+    },
+    {
+      "id": "17",
+      "rel": "standard",
+      "resource": "https://docs.mlcommons.org/croissant/docs/croissant-spec-1.1.html"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://mlcommons.org/2026/02/croissant-1-1-standard/"
+    },
+    {
+      "id": "19",
+      "rel": "standard",
+      "resource": "https://docs.mlcommons.org/croissant/docs/croissant-rai-spec.html"
+    },
+    {
+      "id": "20",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/vocab-dcat-3/"
+    },
+    {
+      "id": "21",
+      "rel": "standard",
+      "resource": "https://schema.org/Dataset"
+    },
+    {
+      "id": "22",
+      "rel": "standard",
+      "resource": "https://parquet.apache.org/"
+    },
+    {
+      "id": "23",
+      "rel": "standard",
+      "resource": "https://arrow.apache.org/"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2103.14749"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/3411764.3445518"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1812.01097"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2012.07421"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2310.08864"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://www.ukbiobank.ac.uk/learn-more-about-uk-biobank/about-us/"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1038/s41597-022-01899-x"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2009.03300"
+    },
+    {
+      "id": "32",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2403.07974"
+    },
+    {
+      "id": "33",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2310.06770"
+    },
+    {
+      "id": "34",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2104.14337"
+    },
+    {
+      "id": "35",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2310.16789"
+    },
+    {
+      "id": "36",
+      "rel": "reference",
+      "resource": "https://www.coursera.org/articles/papers-with-code"
+    },
+    {
+      "id": "37",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2305.17493"
+    },
+    {
+      "id": "38",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2110.01963"
+    },
+    {
+      "id": "39",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2310.16787"
+    },
+    {
+      "id": "40",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "41",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/template-general-purpose-ai-model-providers-summarise-their-training-content"
+    },
+    {
+      "id": "42",
+      "rel": "standard",
+      "resource": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-53"
+    },
+    {
+      "id": "43",
+      "rel": "standard",
+      "resource": "https://www.legislation.gov.uk/ukpga/2025/18/part/7/crossheading/copyright-works-and-artificial-intelligence-systems"
+    },
+    {
+      "id": "44",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/publications/report-and-impact-assessment-on-copyright-and-artificial-intelligence"
+    },
+    {
+      "id": "45",
+      "rel": "reference",
+      "resource": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2025/2863"
+    },
+    {
+      "id": "46",
+      "rel": "reference",
+      "resource": "https://www.worldtrademarkreview.com/review/the-trademark-litigation-review/2027/article/specialist-chapter-contrasting-getty-images-v-stability-ai-in-the-uk-gema-v-openai-and-gema-v-suno-ai-in-the-eu"
+    },
+    {
+      "id": "47",
+      "rel": "reference",
+      "resource": "https://apnews.com/article/anthropic-copyright-authors-settlement-training-f294266bc79a16ec90d2ddccdf435164"
+    },
+    {
+      "id": "48",
+      "rel": "reference",
+      "resource": "https://apnews.com/article/ai-anthropic-copyright-settlement-claude-books-bartz-74B140444023898AEBA8579B6E9F0D63"
+    }
+  ]
 }

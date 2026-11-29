@@ -11,7 +11,7 @@ is-a:
   - urn:ngm:class:economic-model
 contrastsWith:
   - urn:ngm:class:streaming-payment
-  - urn:ngm:class:micropayments
+  - urn:ngm:class:micropayment
 partOf:
   - urn:ngm:class:software-as-a-service
 relatedTo:

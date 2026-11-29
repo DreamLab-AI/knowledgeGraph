@@ -27,7 +27,6 @@ partOf:
   - urn:ngm:class:reinforcement-learning
   - urn:ngm:class:markov-decision-process
 relatedTo:
-  - urn:ngm:class:reinforcement-learning
   - urn:ngm:class:agent
   - urn:ngm:class:temporal-difference-learning
   - urn:ngm:class:decision-making

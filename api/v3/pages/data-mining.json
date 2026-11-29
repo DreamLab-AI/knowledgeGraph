@@ -368,8 +368,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -379,10 +379,6 @@
       }
     ],
     "relatedTo": [
-      {
-        "id": "urn:ngm:class:knowledge-management",
-        "label": "Knowledge Management"
-      },
       {
         "id": "urn:ngm:class:community-of-practice",
         "label": "Community of Practice"
@@ -400,16 +396,20 @@
         "label": "Information Architecture"
       },
       {
-        "id": "urn:ngm:class:information-management",
-        "label": "Information Management"
-      },
-      {
         "id": "urn:ngm:class:natural-language-processing",
         "label": "Natural Language Processing"
       },
       {
         "id": "urn:ngm:class:tacit-knowledge",
         "label": "Tacit Knowledge"
+      },
+      {
+        "id": "urn:ngm:class:information-governance",
+        "label": "Information Governance"
+      },
+      {
+        "id": "urn:ngm:class:knowledge-management",
+        "label": "Knowledge Management"
       }
     ]
   },
@@ -443,6 +443,10 @@
     {
       "slug": "clustering",
       "label": "Clustering"
+    },
+    {
+      "slug": "similarity-function",
+      "label": "Similarity Function"
     }
   ],
   "reviewBinding": {

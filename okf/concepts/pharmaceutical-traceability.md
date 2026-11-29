@@ -4,7 +4,7 @@ type: Class
 title: Pharmaceutical Traceability
 resource: urn:ngm:class:pharmaceutical-traceability
 domain: blockchain
-description: Blockchain-based pharmaceutical supply chain systems employing unit-level serialisation, immutable audit trails, and automated smart-contract verification to combat counterfeit medicines, enable DSCSA and EU FMD regulatory compliance, and deliver cold-chain monitoring and clinical-trial supply management across consortium networks such as MediLedger.
+description: Pharmaceutical traceability is the practice of identifying individual medicine packs and recording their movement and ownership from manufacturer to dispenser, so that falsified, diverted or recalled product can be detected and removed. It rests on serialised product identifiers, shared data standards and regulatory verification schemes such as the US Drug Supply Chain Security Act and the EU Fals
 maturity: established
 quality: 0.8
 is-a:
@@ -14,7 +14,7 @@ enables:
   - urn:ngm:class:compliance-verification
   - urn:ngm:class:audit-trail
 uses:
-  - urn:ngm:class:smart-contracts
+  - urn:ngm:class:smart-contract
   - urn:ngm:class:hyperledger-fabric
   - urn:ngm:class:permissioned-blockchain
   - urn:ngm:class:zero-knowledge-proof
@@ -27,9 +27,9 @@ relatedTo:
   - urn:ngm:class:supply-chain
   - urn:ngm:class:cold-chain-logistics
   - urn:ngm:class:gs1-epcis
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:00:54Z"}
 ---
 
 # Pharmaceutical Traceability
 
-Blockchain-based pharmaceutical supply chain systems employing unit-level serialisation, immutable audit trails, and automated smart-contract verification to combat counterfeit medicines, enable DSCSA and EU FMD regulatory compliance, and deliver cold-chain monitoring and clinical-trial supply management across consortium networks such as MediLedger.
+Pharmaceutical traceability is the practice of identifying individual medicine packs and recording their movement and ownership from manufacturer to dispenser, so that falsified, diverted or recalled product can be detected and removed. It rests on serialised product identifiers, shared data standards and regulatory verification schemes such as the US Drug Supply Chain Security Act and the EU Falsified Medicines Directive. Blockchain networks, notably MediLedger, have been piloted as one way to deliver it.

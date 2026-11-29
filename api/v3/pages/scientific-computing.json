@@ -108,7 +108,7 @@
         "label": "GPU Computing"
       },
       {
-        "id": "urn:ngm:class:mpi",
+        "id": "urn:ngm:class:message-passing-interface",
         "label": "MPI"
       },
       {
@@ -169,10 +169,6 @@
         "label": "Network Infrastructure"
       },
       {
-        "id": "urn:ngm:class:networking-infrastructure",
-        "label": "Networking Infrastructure"
-      },
-      {
         "id": "urn:ngm:class:storage-infrastructure",
         "label": "Storage Infrastructure"
       },
@@ -191,6 +187,10 @@
       {
         "id": "urn:ngm:class:edge-computing",
         "label": "Edge Computing"
+      },
+      {
+        "id": "urn:ngm:class:fpga",
+        "label": "FPGA"
       }
     ],
     "requires": [
@@ -309,8 +309,12 @@
         "label": "Parallel Processing"
       },
       {
-        "id": "urn:ngm:class:tpu",
-        "label": "TPU"
+        "id": "urn:ngm:class:tensor-processing-unit",
+        "label": "Tensor Processing Unit"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -341,8 +345,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -387,10 +391,6 @@
       "label": "Agent-Based Modelling"
     },
     {
-      "slug": "agent-based-models",
-      "label": "Agent-Based Models"
-    },
-    {
       "slug": "applied-mathematics",
       "label": "Applied Mathematics"
     },
@@ -411,8 +411,16 @@
       "label": "Learning Algorithm"
     },
     {
+      "slug": "siam",
+      "label": "SIAM"
+    },
+    {
       "slug": "storage-infrastructure",
       "label": "Storage Infrastructure"
+    },
+    {
+      "slug": "systems-biology",
+      "label": "Systems Biology"
     }
   ],
   "reviewBinding": {

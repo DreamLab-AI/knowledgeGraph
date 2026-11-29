@@ -20,10 +20,9 @@ requires:
 enables:
   - urn:ngm:class:spatial-computing
   - urn:ngm:class:3-d-gaussian-splatting
-  - urn:ngm:class:ne-rf
+  - urn:ngm:class:neural-radiance-field
   - urn:ngm:class:simultaneous-localisation-and-mapping
   - urn:ngm:class:digital-twin
-  - urn:ngm:class:autonomous-driving-perception
   - urn:ngm:class:autonomous-driving-perception
 dependsOn:
   - urn:ngm:class:photogrammetry
@@ -38,7 +37,6 @@ uses:
   - urn:ngm:class:octree-spatial-index
   - urn:ngm:class:voxel-grid
   - urn:ngm:class:iterative-closest-point
-  - urn:ngm:class:octree-spatial-index
 relatedTo:
   - urn:ngm:class:building-information-modelling
   - urn:ngm:class:geospatial-data

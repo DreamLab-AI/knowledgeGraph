@@ -78,17 +78,17 @@
   },
   "sources": [
     {
-      "id": "reference",
+      "id": "3",
       "rel": "reference",
       "resource": "https://ntrs.nasa.gov/citations/20160009671"
     },
     {
-      "id": "reference",
+      "id": "1",
       "rel": "reference",
       "resource": "https://tmo.jpl.nasa.gov/2010-2019/progress_report/42-208/208B.pdf"
     },
     {
-      "id": "reference",
+      "id": "2",
       "rel": "reference",
       "resource": "https://deepspace.jpl.nasa.gov/dsndocs/810-005/"
     }

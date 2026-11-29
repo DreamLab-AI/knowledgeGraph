@@ -21,19 +21,19 @@ implements:
 contrastsWith:
   - urn:ngm:class:prudential-regulation
 bridgesTo:
-  - urn:ngm:class:basel-committee
+  - urn:ngm:class:basel-committee-on-banking-supervision
 uses:
-  - urn:ngm:class:standards-organization
+  - urn:ngm:class:standards-body
 supports:
   - urn:ngm:class:anti-money-laundering
   - urn:ngm:class:regulatory-compliance
 standardizedBy:
-  - urn:ngm:class:fsb
+  - urn:ngm:class:financial-stability-board
   - urn:ngm:class:g20
 partOf:
   - urn:ngm:class:financial-regulation
 relatedTo:
-  - urn:ngm:class:fsb
+  - urn:ngm:class:financial-stability-board
   - urn:ngm:class:compliance
   - urn:ngm:class:central-bank
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}

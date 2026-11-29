@@ -4,7 +4,7 @@
   "slug": "shap",
   "public": true,
   "classIri": "urn:ngm:class:shap",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
@@ -20,10 +20,6 @@
     {
       "id": "urn:ngm:class:explainable-ai",
       "label": "Explainable AI"
-    },
-    {
-      "id": "urn:ngm:class:machine-learning-domain",
-      "label": "Machine Learning Domain"
     }
   ],
   "entityType": "Class",
@@ -47,8 +43,8 @@
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:model-interpretability",
-        "label": "Model Interpretability"
+        "id": "urn:ngm:class:interpretability",
+        "label": "Interpretability"
       },
       {
         "id": "urn:ngm:class:feature-attribution",
@@ -179,16 +175,16 @@
         "label": "AI Ethics"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
-      },
-      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
       },
       {
         "id": "urn:ngm:class:ai-regulation",
         "label": "AI Regulation"
+      },
+      {
+        "id": "urn:ngm:class:ai-risk-management",
+        "label": "AI Risk Management"
       }
     ],
     "requires": [
@@ -197,8 +193,8 @@
         "label": "Algorithmic Transparency"
       },
       {
-        "id": "urn:ngm:class:model-interpretability",
-        "label": "Model Interpretability"
+        "id": "urn:ngm:class:interpretability",
+        "label": "Interpretability"
       },
       {
         "id": "urn:ngm:class:computational-infrastructure",
@@ -331,8 +327,8 @@
         "label": "AI Governance Framework"
       },
       {
-        "id": "urn:ngm:class:ai-transparency-framework",
-        "label": "Ai Transparency Framework"
+        "id": "urn:ngm:class:transparency",
+        "label": "Transparency"
       },
       {
         "id": "urn:ngm:class:ai-governance",
@@ -358,8 +354,8 @@
       "label": "Machine Learning Model"
     },
     {
-      "slug": "model-interpretability",
-      "label": "Model Interpretability"
+      "slug": "interpretability",
+      "label": "Interpretability"
     },
     {
       "slug": "feature-attribution",
@@ -383,6 +379,10 @@
     }
   ],
   "backlinks": [
+    {
+      "slug": "attribution",
+      "label": "Attribution"
+    },
     {
       "slug": "decision-transparency",
       "label": "Decision Transparency"
@@ -408,8 +408,16 @@
       "label": "Global Explanation"
     },
     {
+      "slug": "ieee-p2976-xai",
+      "label": "IEEE P2976 (XAI)"
+    },
+    {
       "slug": "integrated-gradients",
       "label": "Integrated Gradients"
+    },
+    {
+      "slug": "interpretability",
+      "label": "Interpretability"
     },
     {
       "slug": "lime",
@@ -420,8 +428,8 @@
       "label": "Local Explanation"
     },
     {
-      "slug": "model-interpretability",
-      "label": "Model Interpretability"
+      "slug": "opaque-ai",
+      "label": "Opaque AI"
     },
     {
       "slug": "post-hoc-explanation",

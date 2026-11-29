@@ -3,12 +3,12 @@ okf_version: "0.2"
 type: Class
 title: continuous improvement
 resource: urn:ngm:class:continuous-improvement
-domain: ai
+domain: artificial-intelligence
 description: Continuous improvement is an iterative organisational and engineering philosophy in which processes, products, and systems are systematically and incrementally refined over time through structured cycles of measurement, analysis, experimentation, and implementation, rather than through large-scale periodic overhauls. Rooted in Japanese manufacturing philosophy (kaizen), it was formalised in qualit
 maturity: established
 quality: 0.8
 is-a:
-  - urn:ngm:class:software-development-process
+  - urn:ngm:class:software-development
 enables:
   - urn:ngm:class:software-development
   - urn:ngm:class:mlops

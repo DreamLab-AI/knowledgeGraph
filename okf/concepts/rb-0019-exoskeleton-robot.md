@@ -14,13 +14,13 @@ requires:
   - urn:ngm:class:rb-0088-iso-13482-compliance
   - urn:ngm:class:rb-0089-risk-assessment
 uses:
-  - urn:ngm:class:rb-0056-impedance-control
+  - urn:ngm:class:impedance-control
   - urn:ngm:class:rb-0067-force-torque-sensor
 standardizedBy:
   - urn:ngm:class:iso-ts-15066
 relatedTo:
   - urn:ngm:class:human-robot-interaction
-  - urn:ngm:class:rb-0007-collaborative-robot
+  - urn:ngm:class:collaborative-systems-modality-robot
   - urn:ngm:class:service-robot
   - urn:ngm:class:wearable-computing-platform
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}

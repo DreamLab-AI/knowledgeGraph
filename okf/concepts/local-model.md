@@ -9,17 +9,12 @@ maturity: established
 quality: 0.75
 is-a:
   - urn:ngm:class:language-model
-  - urn:ngm:class:languagemodel
-enables:
-  - urn:ngm:class:selfhostedaiserverinfrastructure
 contrastsWith:
   - urn:ngm:class:cloud-computing
   - urn:ngm:class:cloud-computing
 uses:
   - urn:ngm:class:on-device-inference
-  - urn:ngm:class:neural-network-quantisation
-  - urn:ngm:class:ondeviceinference
-  - urn:ngm:class:modelquantization
+  - urn:ngm:class:quantisation
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:lcr-swarm/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

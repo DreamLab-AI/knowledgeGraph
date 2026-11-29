@@ -4,7 +4,7 @@ type: Class
 title: Cost Function
 resource: urn:ngm:class:cost-function
 domain: machine-learning
-description: A cost function is a scalar-valued mathematical function that maps a model's parameters or a system's state to a real number representing the magnitude of error, resource expenditure, or divergence from a desired outcome. In supervised machine learning, the cost function (also called a loss function) measures the aggregate discrepancy between predicted and ground-truth outputs across a training se
+description: A cost function is a scalar-valued function that maps the parameters of a model, or the state and actions of a dynamical system, to a single real number measuring error, effort or divergence from a desired outcome. Optimisation algorithms minimise it. In machine learning it aggregates per-example losses over a training set; in control and robotics it scores trajectories. Its design fixes what a sy
 maturity: established
 quality: 0.9
 is-a:
@@ -15,6 +15,8 @@ hasPart:
   - urn:ngm:class:regularisation
   - urn:ngm:class:penalty-term
   - urn:ngm:class:data-fidelity-term
+  - urn:ngm:class:mean-squared-error
+  - urn:ngm:class:cross-entropy-loss
 requires:
   - urn:ngm:class:training-data
   - urn:ngm:class:differentiability
@@ -31,9 +33,13 @@ dependsOn:
   - urn:ngm:class:parametric-model
   - urn:ngm:class:activation-function
   - urn:ngm:class:covariance-matrix
+  - urn:ngm:class:prior-distribution
+  - urn:ngm:class:embedding-space
 implements:
   - urn:ngm:class:maximum-likelihood-estimation
   - urn:ngm:class:bayesian-inference
+  - urn:ngm:class:contrastive-learning
+  - urn:ngm:class:bellman-equation
 contrastsWith:
   - urn:ngm:class:reward-function
   - urn:ngm:class:utility-function
@@ -62,9 +68,9 @@ relatedTo:
   - urn:ngm:class:variational-inference
   - urn:ngm:class:attention-mechanism
   - urn:ngm:class:reinforcement-learning-from-human-feedback
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T01:00:00Z"}
 ---
 
 # Cost Function
 
-A cost function is a scalar-valued mathematical function that maps a model's parameters or a system's state to a real number representing the magnitude of error, resource expenditure, or divergence from a desired outcome. In supervised machine learning, the cost function (also called a loss function) measures the aggregate discrepancy between predicted and ground-truth outputs across a training set, providing the objective that optimisation algorithms such as gradient descent minimise. In control theory and robotics, cost functions encode trajectory quality criteria including path length, energy consumption, and collision risk, enabling optimal control policies via formulations such as LQR and model predictive control. The design of the cost function is one of the most consequential decisions in any learning or optimisation system, as misspecified objectives lead to reward hacking, degenerate solutions, or physically unrealisable behaviours.
+A cost function is a scalar-valued function that maps the parameters of a model, or the state and actions of a dynamical system, to a single real number measuring error, effort or divergence from a desired outcome. Optimisation algorithms minimise it. In machine learning it aggregates per-example losses over a training set; in control and robotics it scores trajectories. Its design fixes what a system is rewarded for, so it largely determines what the system does.

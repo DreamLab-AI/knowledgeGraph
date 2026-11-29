@@ -17,7 +17,7 @@ enables:
   - urn:ngm:class:mixed-reality
   - urn:ngm:class:augmented-reality
 uses:
-  - urn:ngm:class:spatial-tracking-technology
+  - urn:ngm:class:spatial-tracking
 relatedTo:
   - urn:ngm:class:brain-computer-interfaces
   - urn:ngm:class:3-d-user-interface

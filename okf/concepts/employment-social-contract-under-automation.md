@@ -19,7 +19,6 @@ requires:
   - urn:ngm:class:social-insurance
 enables:
   - urn:ngm:class:just-transition
-  - urn:ngm:class:just-transition
   - urn:ngm:class:social-cohesion
   - urn:ngm:class:economic-redistribution
   - urn:ngm:class:democratic-governance
@@ -40,7 +39,6 @@ bridgesTo:
   - urn:ngm:class:task-automation
 supports:
   - urn:ngm:class:democratic-governance
-  - urn:ngm:class:democratic-governance
   - urn:ngm:class:human-dignity
   - urn:ngm:class:social-cohesion
 relatedTo:
@@ -49,7 +47,6 @@ relatedTo:
   - urn:ngm:class:ai-driven-workforce-displacement-registry
   - urn:ngm:class:income-inequality
   - urn:ngm:class:platform-economy
-  - urn:ngm:class:ai-driven-workforce-displacement-registry
   - urn:ngm:class:reskilling
   - urn:ngm:class:algorithmic-management
   - urn:ngm:class:human-dignity

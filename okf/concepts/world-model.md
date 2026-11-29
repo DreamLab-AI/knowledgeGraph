@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: World Model
 resource: urn:ngm:class:world-model
-domain: ai
+domain: artificial-intelligence
 description: A World Model is an internal representation maintained by an intelligent agent—biological or artificial—that encodes beliefs about the structure, dynamics, and state of its environment, enabling prediction, planning, and counterfactual reasoning without requiring direct sensory input for every decision. In model-based reinforcement learning, a learned world model allows an agent to simulate future
 maturity: established
 quality: 0.72
@@ -15,11 +15,14 @@ hasPart:
 requires:
   - urn:ngm:class:state-representation
   - urn:ngm:class:training-data
+  - urn:ngm:class:neural-network
+  - urn:ngm:class:reinforcement-learning
 enables:
   - urn:ngm:class:planning-and-scheduling
   - urn:ngm:class:autonomous-system
   - urn:ngm:class:model-based-control
   - urn:ngm:class:counterfactual-reasoning
+  - urn:ngm:class:planning
 implements:
   - urn:ngm:class:predictive-processing
   - urn:ngm:class:model-based-reinforcement-learning
@@ -28,6 +31,8 @@ contrastsWith:
 bridgesTo:
   - urn:ngm:class:cognitive-architecture
   - urn:ngm:class:digital-twin
+  - urn:ngm:class:reinforcement-learning
+  - urn:ngm:class:generative-model
 uses:
   - urn:ngm:class:reinforcement-learning
   - urn:ngm:class:deep-learning

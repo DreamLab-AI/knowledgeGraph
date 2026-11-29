@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Hand Tracking is a real-time computational pipeline that continuously estimates the three-dimensional position, orientation, and articulation state of one or both human hands from sensor input, delivering a skeletal or parametric representation of all fingers and joints at interactive framerates ...",
+  "definition": "Hand tracking is the real-time estimation of the position, orientation and finger articulation of one or both human hands from sensor data, typically returned as a set of skeletal joint poses or landmarks. It is used as a controller-free input method in extended reality, gesture interfaces and teleoperation; most systems use optical sensing (RGB, infrared or depth cameras) with machine-learning pose estimation, while others rely on worn sensors such as data gloves or electromyography wristbands.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-application",
@@ -36,10 +36,6 @@
     {
       "id": "urn:ngm:class:human-computer-interaction",
       "label": "Human-Computer Interaction"
-    },
-    {
-      "id": "urn:ngm:class:spatial-computing-paradigm",
-      "label": "Spatial Computing Paradigm"
     }
   ],
   "entityType": "Class",
@@ -58,10 +54,6 @@
       {
         "id": "urn:ngm:class:hand-skeleton-model",
         "label": "Hand Skeleton Model"
-      },
-      {
-        "id": "urn:ngm:class:keypoint-detection",
-        "label": "Keypoint Detector"
       },
       {
         "id": "urn:ngm:class:palm-detector",
@@ -108,10 +100,6 @@
       {
         "id": "urn:ngm:class:calibration-data",
         "label": "Calibration Data"
-      },
-      {
-        "id": "urn:ngm:class:annotated-dataset",
-        "label": "Annotated Hand Dataset"
       }
     ],
     "enables": [
@@ -146,10 +134,6 @@
       {
         "id": "urn:ngm:class:surgical-training-simulation",
         "label": "Surgical Training Simulation"
-      },
-      {
-        "id": "urn:ngm:class:teleoperation",
-        "label": "Robotic Teleoperation"
       }
     ],
     "dependsOn": [
@@ -245,16 +229,12 @@
         "label": "Structured Light"
       },
       {
-        "id": "urn:ngm:class:time-of-flight-sensor",
-        "label": "Time-of-Flight Sensor"
+        "id": "urn:ngm:class:time-of-flight",
+        "label": "Time Of Flight"
       },
       {
         "id": "urn:ngm:class:transformer-architecture",
         "label": "Transformer Architecture"
-      },
-      {
-        "id": "urn:ngm:class:infrared-illuminator",
-        "label": "Infrared Illumination"
       }
     ],
     "supports": [
@@ -285,10 +265,6 @@
       {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
-      },
-      {
-        "id": "urn:ngm:class:accessibility",
-        "label": "Accessibility Technology"
       }
     ],
     "standardizedBy": [
@@ -303,6 +279,10 @@
       {
         "id": "urn:ngm:class:iso-9241-ergonomics-of-human-system-interaction",
         "label": "ISO 9241 Ergonomics of Human-System Interaction"
+      },
+      {
+        "id": "urn:ngm:class:open-xr",
+        "label": "OpenXR"
       }
     ],
     "partOf": [],
@@ -324,10 +304,6 @@
         "label": "Object Detection"
       },
       {
-        "id": "urn:ngm:class:pose-estimation",
-        "label": "Pose Estimation"
-      },
-      {
         "id": "urn:ngm:class:virtual-reality",
         "label": "Virtual Reality"
       },
@@ -338,6 +314,10 @@
       {
         "id": "urn:ngm:class:mediapipe",
         "label": "MediaPipe"
+      },
+      {
+        "id": "urn:ngm:class:haptic-feedback",
+        "label": "Haptic Feedback"
       }
     ]
   },
@@ -416,11 +396,6 @@
       "id": "urn:ngm:class:automation",
       "label": "Automation",
       "slug": "automation"
-    },
-    {
-      "id": "urn:ngm:class:complex-systems-science",
-      "label": "Complex Systems Science",
-      "slug": "complex-systems-science"
     },
     {
       "id": "urn:ngm:class:complexity-science",
@@ -537,6 +512,10 @@
         "label": "Camera Calibration"
       },
       {
+        "id": "urn:ngm:class:camera-model",
+        "label": "Camera Model"
+      },
+      {
         "id": "urn:ngm:class:image-features",
         "label": "Image Features"
       },
@@ -545,16 +524,12 @@
         "label": "Training Data"
       },
       {
+        "id": "urn:ngm:class:training-dataset",
+        "label": "Training Dataset"
+      },
+      {
         "id": "urn:ngm:class:feature-extraction",
         "label": "Feature Extraction"
-      },
-      {
-        "id": "urn:ngm:class:image-processing",
-        "label": "Image Processing"
-      },
-      {
-        "id": "urn:ngm:class:pattern-recognition",
-        "label": "Pattern Recognition"
       }
     ],
     "enables": [
@@ -631,15 +606,7 @@
         "label": "4D-Humans"
       },
       {
-        "id": "urn:ngm:class:4d-humans",
-        "label": "4D-Humans"
-      },
-      {
         "id": "urn:ngm:class:center-pose",
-        "label": "CenterPose"
-      },
-      {
-        "id": "urn:ngm:class:centerpose",
         "label": "CenterPose"
       },
       {
@@ -651,12 +618,20 @@
         "label": "FoundationPose"
       },
       {
-        "id": "urn:ngm:class:foundationpose",
-        "label": "FoundationPose"
-      },
-      {
         "id": "urn:ngm:class:gdr-net",
         "label": "GDR-Net"
+      },
+      {
+        "id": "urn:ngm:class:hrnet",
+        "label": "HRNet"
+      },
+      {
+        "id": "urn:ngm:class:media-pipe-pose",
+        "label": "MediaPipe Pose"
+      },
+      {
+        "id": "urn:ngm:class:open-pose",
+        "label": "OpenPose"
       }
     ],
     "contrastsWith": [
@@ -707,7 +682,7 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
@@ -801,10 +776,6 @@
         "label": "3DPW Benchmark"
       },
       {
-        "id": "urn:ngm:class:3dpw-benchmark",
-        "label": "3DPW Benchmark"
-      },
-      {
         "id": "urn:ngm:class:bop-benchmark",
         "label": "BOP Benchmark"
       },
@@ -817,16 +788,20 @@
         "label": "Human3.6M"
       },
       {
-        "id": "urn:ngm:class:human3-6m",
-        "label": "Human3.6M"
-      },
-      {
         "id": "urn:ngm:class:mpii-human-pose-dataset",
         "label": "MPII Human Pose Dataset"
       },
       {
         "id": "urn:ngm:class:ycb-video-dataset",
         "label": "YCB-Video Dataset"
+      },
+      {
+        "id": "urn:ngm:class:iso-iec-22989-2022",
+        "label": "ISO/IEC 22989:2022"
+      },
+      {
+        "id": "urn:ngm:class:nist-ai-standards",
+        "label": "NIST AI Standards"
       }
     ],
     "partOf": [
@@ -839,16 +814,20 @@
         "label": "Multi-Agent System"
       },
       {
-        "id": "urn:ngm:class:complex-systems-science",
-        "label": "Complex Systems Science"
-      },
-      {
         "id": "urn:ngm:class:complexity-science",
         "label": "Complexity Science"
       },
       {
+        "id": "urn:ngm:class:computational-intelligence",
+        "label": "Computational Intelligence"
+      },
+      {
         "id": "urn:ngm:class:computational-social-science",
         "label": "Computational Social Science"
+      },
+      {
+        "id": "urn:ngm:class:simulation",
+        "label": "Simulation"
       },
       {
         "id": "urn:ngm:class:machine-learning",
@@ -881,12 +860,12 @@
         "label": "Motion Tracking"
       },
       {
-        "id": "urn:ngm:class:3-d-reconstruction",
-        "label": "3D Reconstruction"
+        "id": "urn:ngm:class:pose-estimation",
+        "label": "Pose Estimation"
       },
       {
-        "id": "urn:ngm:class:action-recognition",
-        "label": "Action Recognition"
+        "id": "urn:ngm:class:3-d-reconstruction",
+        "label": "3D Reconstruction"
       }
     ]
   },
@@ -1060,8 +1039,8 @@
       "label": "Temporal Filter"
     },
     {
-      "slug": "time-of-flight-sensor",
-      "label": "Time-of-Flight Sensor"
+      "slug": "time-of-flight",
+      "label": "Time Of Flight"
     },
     {
       "slug": "touchless-hci",
@@ -1122,10 +1101,6 @@
     {
       "slug": "graph-neural-network",
       "label": "Graph Neural Network"
-    },
-    {
-      "slug": "human-computer-interaction",
-      "label": "Human-Computer Interaction"
     },
     {
       "slug": "kalman-filter",
@@ -1196,11 +1171,117 @@
     {
       "slug": "telecollaboration-and-telepresence",
       "label": "Telecollaboration and Telepresence"
+    },
+    {
+      "slug": "tracking",
+      "label": "Tracking"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "openxr-ext-hand-tracking",
+      "rel": "standard",
+      "resource": "https://registry.khronos.org/OpenXR/specs/1.1/man/html/XR_EXT_hand_tracking.html"
+    },
+    {
+      "id": "openxr-hand-joint-enum",
+      "rel": "standard",
+      "resource": "https://registry.khronos.org/OpenXR/specs/1.1/man/html/XrHandJointEXT.html"
+    },
+    {
+      "id": "mediapipe-hands-paper",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2006.10214"
+    },
+    {
+      "id": "google-mediapipe-hand-blog",
+      "rel": "reference",
+      "resource": "https://research.google/blog/on-device-real-time-hand-tracking-with-mediapipe/"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://developer.apple.com/documentation/visionos/tracking-and-visualizing-hand-movement"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://developers.meta.com/vr/essentials/horizon-os-input/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://ar5iv.labs.arxiv.org/html/2201.02610"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Leap_Motion"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.edgepedia.org/ultraleap"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://developers.meta.com/vr/blog/presence-platforms-hand-tracking-api-gets-an-upgrade/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.meta.com/fr-fr/blog/meta-quest-v72-update-remote-desktop-hand-tracking-keyboard-more/"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://registry.khronos.org/OpenXR/specs/1.1/man/html/XrHandTrackingDataSourceEXT.html"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://developer.android.com/develop/xr/openxr"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.samsung.com/us/support/answer/ANS10007511/"
+    },
+    {
+      "id": "15",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/webxr-hand-input-1/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.w3.org/2026/10/proposed-immersive-web-wg-charter.html"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12443603/"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://about.fb.com/news/2025/09/meta-ray-ban-display-ai-glasses-emg-wristband/"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.meta.com/blog/meta-ray-ban-display-ai-glasses-connect-2025/"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.meta.com/emerging-tech/emg-wearable-technology/"
+    }
+  ]
 }

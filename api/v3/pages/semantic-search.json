@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Semantic search is a retrieval paradigm that understands the meaning and intent of queries and documents rather than relying solely on lexical keyword overlap, deploying continuous vector representations of text\u2014produced by neural encoder models that compress sentences into dense embedding spaces...",
+  "definition": "Semantic search is an information retrieval technique that returns results by the meaning and intent of a query rather than by literal word overlap. It typically encodes queries and documents as dense embedding vectors with a language model and ranks documents by vector similarity found through nearest-neighbour search. It handles synonyms and paraphrases well but can miss exact identifiers and rare terms, so it is often combined with keyword methods such as BM25 in hybrid retrieval.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-application",
@@ -56,8 +56,8 @@
         "label": "Embedding Model"
       },
       {
-        "id": "urn:ngm:class:hybrid-retrieval",
-        "label": "Hybrid Retrieval"
+        "id": "urn:ngm:class:hybrid-search",
+        "label": "Hybrid Search"
       },
       {
         "id": "urn:ngm:class:inverted-index",
@@ -68,8 +68,8 @@
         "label": "Query Encoder"
       },
       {
-        "id": "urn:ngm:class:reranker",
-        "label": "Reranker"
+        "id": "urn:ngm:class:reranking",
+        "label": "Reranking"
       },
       {
         "id": "urn:ngm:class:vector-index",
@@ -78,10 +78,6 @@
       {
         "id": "urn:ngm:class:document-encoder",
         "label": "Document Encoder"
-      },
-      {
-        "id": "urn:ngm:class:nearest-neighbor-search",
-        "label": "Approximate Nearest Neighbour"
       }
     ],
     "requires": [
@@ -104,10 +100,6 @@
       {
         "id": "urn:ngm:class:vector-database",
         "label": "Vector Database"
-      },
-      {
-        "id": "urn:ngm:class:benchmark-evaluation",
-        "label": "Evaluation Benchmark"
       }
     ],
     "enables": [
@@ -150,7 +142,7 @@
         "label": "Contrastive Learning"
       },
       {
-        "id": "urn:ngm:class:embeddings",
+        "id": "urn:ngm:class:embedding",
         "label": "Sentence Embeddings"
       },
       {
@@ -180,7 +172,7 @@
         "label": "Reciprocal Rank Fusion"
       },
       {
-        "id": "urn:ngm:class:bi-encoder-architecture",
+        "id": "urn:ngm:class:bi-encoder",
         "label": "Bi-Encoder Architecture"
       },
       {
@@ -198,7 +190,7 @@
         "label": "BM25"
       },
       {
-        "id": "urn:ngm:class:tf-idf-retrieval",
+        "id": "urn:ngm:class:tf-idf",
         "label": "TF-IDF Retrieval"
       },
       {
@@ -208,6 +200,10 @@
       {
         "id": "urn:ngm:class:inverted-index-search",
         "label": "Inverted Index Search"
+      },
+      {
+        "id": "urn:ngm:class:full-text-search",
+        "label": "Full-Text Search"
       }
     ],
     "bridgesTo": [
@@ -272,10 +268,6 @@
         "label": "E-Commerce Search"
       },
       {
-        "id": "urn:ngm:class:information-retrieval",
-        "label": "Biomedical Information Retrieval"
-      },
-      {
         "id": "urn:ngm:class:legal-document-retrieval",
         "label": "Legal Document Retrieval"
       }
@@ -329,8 +321,12 @@
         "label": "Question Answering"
       },
       {
-        "id": "urn:ngm:class:knowledge-graphs",
-        "label": "Knowledge Graphs"
+        "id": "urn:ngm:class:vector-search",
+        "label": "Vector Search"
+      },
+      {
+        "id": "urn:ngm:class:hybrid-search",
+        "label": "Hybrid Search"
       }
     ]
   },
@@ -491,10 +487,6 @@
         "label": "Spatial Search"
       },
       {
-        "id": "urn:ngm:class:knowledge-graphs",
-        "label": "Knowledge Graphs"
-      },
-      {
         "id": "urn:ngm:class:multimodal-ai-architecture-ai",
         "label": "Multimodal AI"
       },
@@ -509,6 +501,10 @@
       {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
+      },
+      {
+        "id": "urn:ngm:class:telecollaboration",
+        "label": "Telecollaboration"
       }
     ],
     "uses": [
@@ -533,16 +529,16 @@
         "label": "Knowledge Graph"
       },
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
         "id": "urn:ngm:class:vector-database",
         "label": "Vector Database"
       },
       {
-        "id": "urn:ngm:class:word-embeddings",
-        "label": "Word Embeddings"
+        "id": "urn:ngm:class:word-embedding",
+        "label": "Word Embedding"
       }
     ],
     "partOf": [
@@ -573,8 +569,8 @@
         "label": "Machine Translation"
       },
       {
-        "id": "urn:ngm:class:chatbots",
-        "label": "Chatbots"
+        "id": "urn:ngm:class:chatbot",
+        "label": "Chatbot"
       },
       {
         "id": "urn:ngm:class:ai-governance",
@@ -768,7 +764,7 @@
       "label": "Reciprocal Rank Fusion"
     },
     {
-      "slug": "reranker",
+      "slug": "reranking",
       "label": "Reranker"
     },
     {
@@ -874,6 +870,10 @@
       "label": "BM25"
     },
     {
+      "slug": "bi-encoder",
+      "label": "Bi-Encoder"
+    },
+    {
       "slug": "chunking",
       "label": "Chunking"
     },
@@ -894,6 +894,10 @@
       "label": "Cross-Encoder Reranking"
     },
     {
+      "slug": "cross-lingual-transfer",
+      "label": "Cross-Lingual Transfer"
+    },
+    {
       "slug": "glossary-index",
       "label": "Glossary Index"
     },
@@ -910,12 +914,20 @@
       "label": "Knowledge Graphing"
     },
     {
+      "slug": "ms-marco",
+      "label": "MS MARCO"
+    },
+    {
       "slug": "meeting-recording",
       "label": "Meeting Recording"
     },
     {
       "slug": "nearest-neighbor-search",
       "label": "Nearest Neighbor Search"
+    },
+    {
+      "slug": "neural-information-retrieval",
+      "label": "Neural Information Retrieval"
     },
     {
       "slug": "pinecone",
@@ -930,12 +942,20 @@
       "label": "Semantic Metadata Registry"
     },
     {
+      "slug": "sentence-transformers",
+      "label": "Sentence Transformers"
+    },
+    {
+      "slug": "similarity-function",
+      "label": "Similarity Function"
+    },
+    {
       "slug": "telecollaboration-and-telepresence",
       "label": "Telecollaboration and Telepresence"
     },
     {
-      "slug": "vector-databases",
-      "label": "Vector Databases"
+      "slug": "vector-database",
+      "label": "vector database"
     },
     {
       "slug": "vector-search",
@@ -944,11 +964,202 @@
     {
       "slug": "weaviate",
       "label": "Weaviate"
+    },
+    {
+      "slug": "word2vec",
+      "label": "Word2Vec"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "elastic-what-is-semantic-search",
+      "rel": "reference",
+      "resource": "https://www.elastic.co/what-is/semantic-search"
+    },
+    {
+      "id": "honeyhive-semantic-search",
+      "rel": "reference",
+      "resource": "https://www.honeyhive.ai/learn/semantic-search"
+    },
+    {
+      "id": "atlan-semantic-vs-keyword",
+      "rel": "reference",
+      "resource": "https://atlan.com/know/semantic-search-vs-keyword-search/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1561/1500000019"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/361219.361220"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/2505515.2505665"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1810.04805"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1901.04085"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://blog.google/products/search/search-language-understanding-bert/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1908.10084"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2004.04906"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2007.00808"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1603.09320"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.microsoft.com/en-us/research/publication/diskann-fast-accurate-billion-point-nearest-neighbor-search-on-a-single-node/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://github.com/pgvector/pgvector"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.postgresql.org/about/news/pgvector-070-released-2852/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.elastic.co/guide/en/elasticsearch/reference/current/knn-search.html"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2004.12832"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2112.01488"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2205.09707"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2107.05720"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/1571941.1572114"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://opensearch.org/docs/latest/vector-search/ai-search/hybrid-search/"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2104.08663"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2210.07316"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2502.13595"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2402.03216"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2405.17428"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2506.05176"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2503.07891"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2205.13147"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2005.11401"
+    },
+    {
+      "id": "32",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2212.10496"
+    },
+    {
+      "id": "33",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2310.11511"
+    },
+    {
+      "id": "34",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2404.16130"
+    },
+    {
+      "id": "35",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2103.00020"
+    },
+    {
+      "id": "36",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2407.01449"
+    }
+  ]
 }

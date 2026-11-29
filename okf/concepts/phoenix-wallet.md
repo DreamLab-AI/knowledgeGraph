@@ -13,14 +13,18 @@ hasPart:
   - urn:ngm:class:wallet
 requires:
   - urn:ngm:class:bitcoin
+  - urn:ngm:class:lightning
 enables:
   - urn:ngm:class:self-custody
+  - urn:ngm:class:bolt-12
 dependsOn:
   - urn:ngm:class:eclair
 implements:
   - urn:ngm:class:non-custodial-wallet
 contrastsWith:
   - urn:ngm:class:cryptocurrency-exchange
+bridgesTo:
+  - urn:ngm:class:lightning-service-provider
 uses:
   - urn:ngm:class:lightning-network
 supports:
@@ -31,6 +35,7 @@ partOf:
 relatedTo:
   - urn:ngm:class:eclair
   - urn:ngm:class:acinq
+  - urn:ngm:class:wallet
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

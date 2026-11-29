@@ -17,14 +17,12 @@ enables:
   - urn:ngm:class:fungible-token
   - urn:ngm:class:minting
   - urn:ngm:class:decentralised-exchange
-  - urn:ngm:class:minting
 implements:
   - urn:ngm:class:token-standard
 contrastsWith:
   - urn:ngm:class:brc-20
   - urn:ngm:class:ordinals
   - urn:ngm:class:erc-20
-  - urn:ngm:class:ordinals
   - urn:ngm:class:colored-coins
 bridgesTo:
   - urn:ngm:class:decentralised-finance
@@ -35,10 +33,9 @@ uses:
 relatedTo:
   - urn:ngm:class:bitcoin-script
   - urn:ngm:class:digital-asset
-  - urn:ngm:class:non-fungible-token
+  - urn:ngm:class:nft
   - urn:ngm:class:tokenization
   - urn:ngm:class:proof-of-work
-  - urn:ngm:class:tokenization
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

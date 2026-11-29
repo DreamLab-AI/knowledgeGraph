@@ -4,7 +4,7 @@ type: Class
 title: Call Centres
 resource: urn:ngm:class:call-centres
 domain: artificial-intelligence
-description: Call Centres (contact centres — the operationally preferred modern term reflecting multichannel reality) are coordinated operational environments in which human agents and increasingly autonomous AI Agents handle inbound and outbound customer communications across voice, chat, email, social m...
+description: A call centre, now more often called a contact centre, is an organisational unit in which human agents, and increasingly software agents, handle high volumes of inbound and outbound customer communication by telephone, chat, email, messaging and social channels. It combines telephony and routing infrastructure, customer records, scheduling and quality systems, and in the 2020s speech recognition a
 maturity: established
 quality: 0.52
 is-a:
@@ -34,8 +34,7 @@ requires:
   - urn:ngm:class:cloud-infrastructure
   - urn:ngm:class:large-language-model
   - urn:ngm:class:natural-language-processing
-  - urn:ngm:class:speech-recognition
-  - urn:ngm:class:identity-verification
+  - urn:ngm:class:automatic-speech-recognition
   - urn:ngm:class:telephony-infrastructure
 enables:
   - urn:ngm:class:customer-support
@@ -45,10 +44,9 @@ enables:
   - urn:ngm:class:workforce-scheduling-optimisation
   - urn:ngm:class:proactive-customer-outreach
   - urn:ngm:class:24-7-customer-service
-  - urn:ngm:class:customer-support
 dependsOn:
   - urn:ngm:class:natural-language-processing
-  - urn:ngm:class:speech-recognition
+  - urn:ngm:class:automatic-speech-recognition
   - urn:ngm:class:large-language-model
   - urn:ngm:class:transformer-architecture
   - urn:ngm:class:cloud-infrastructure
@@ -56,7 +54,7 @@ dependsOn:
   - urn:ngm:class:intent-classification
   - urn:ngm:class:dialogue-state-tracking
 implements:
-  - urn:ngm:class:ai-agents
+  - urn:ngm:class:ai-agent
   - urn:ngm:class:crm
   - urn:ngm:class:omnichannel-routing
   - urn:ngm:class:robotic-process-automation
@@ -64,7 +62,7 @@ implements:
   - urn:ngm:class:conversational-ai
   - urn:ngm:class:natural-language-processing
   - urn:ngm:class:sentiment-analysis
-  - urn:ngm:class:speech-recognition
+  - urn:ngm:class:automatic-speech-recognition
 contrastsWith:
   - urn:ngm:class:traditional-ivr
   - urn:ngm:class:on-premises-pbx
@@ -72,7 +70,7 @@ contrastsWith:
   - urn:ngm:class:random-call-sampling
   - urn:ngm:class:outsourcing
 uses:
-  - urn:ngm:class:ai-agents
+  - urn:ngm:class:ai-agent
   - urn:ngm:class:biometric-authentication
   - urn:ngm:class:crm
   - urn:ngm:class:knowledge-base
@@ -80,7 +78,7 @@ uses:
   - urn:ngm:class:real-time-transcription
   - urn:ngm:class:robotic-process-automation
   - urn:ngm:class:workforce-management
-  - urn:ngm:class:chatbots
+  - urn:ngm:class:chatbot
   - urn:ngm:class:conversational-ai
   - urn:ngm:class:sentiment-analysis
 supports:
@@ -100,28 +98,25 @@ standardizedBy:
   - urn:ngm:class:iso-18295-contact-centre-standard
   - urn:ngm:class:fca-sysc-rules
 relatedTo:
-  - urn:ngm:class:ai-agents
+  - urn:ngm:class:ai-agent
   - urn:ngm:class:automatic-speech-recognition
   - urn:ngm:class:contact-centre-as-a-service
   - urn:ngm:class:crm
-  - urn:ngm:class:customer-service-automation
   - urn:ngm:class:omnichannel
   - urn:ngm:class:real-time-transcription
   - urn:ngm:class:robotic-process-automation
   - urn:ngm:class:workforce-management
-  - urn:ngm:class:chatbots
-  - urn:ngm:class:conversational-ai
+  - urn:ngm:class:chatbot
   - urn:ngm:class:digital-transformation
   - urn:ngm:class:knowledge-management
   - urn:ngm:class:large-language-model
   - urn:ngm:class:natural-language-processing
   - urn:ngm:class:predictive-analytics
   - urn:ngm:class:sentiment-analysis
-  - urn:ngm:class:speech-recognition
   - urn:ngm:class:text-to-speech
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:59:51Z"}
 ---
 
 # Call Centres
 
-Call Centres (contact centres — the operationally preferred modern term reflecting multichannel reality) are coordinated operational environments in which human agents and increasingly autonomous AI Agents handle inbound and outbound customer communications across voice, chat, email, social m...
+A call centre, now more often called a contact centre, is an organisational unit in which human agents, and increasingly software agents, handle high volumes of inbound and outbound customer communication by telephone, chat, email, messaging and social channels. It combines telephony and routing infrastructure, customer records, scheduling and quality systems, and in the 2020s speech recognition and large language models, to resolve enquiries at scale under service-level and regulatory constraints.

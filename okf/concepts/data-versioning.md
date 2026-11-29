@@ -4,7 +4,7 @@ type: Class
 title: Data Versioning
 resource: urn:ngm:class:data-versioning
 domain: artificial-intelligence
-description: Data Versioning is the systematic practice of tracking, storing, and managing changes to datasets, model artefacts, and derived data products over time, providing reproducibility of experiments, auditability of data lineage, and governance of the full ML data supply chain. It applies software version-control semantics — branching, tagging, diffing, commit history, and rollback — to the large binar
+description: Data versioning is the practice of recording every state of a dataset, derived table or model artefact as an identifiable, recoverable version, so that any past result can be reproduced and any change audited. It borrows commit, branch, tag, diff, merge and rollback from source control and adapts them to data that is too large or too binary for Git, using content-addressed pointers, immutable tabl
 maturity: established
 quality: 0.9
 is-a:
@@ -56,6 +56,7 @@ supports:
   - urn:ngm:class:data-governance
   - urn:ngm:class:mlops
   - urn:ngm:class:reproducibility
+  - urn:ngm:class:regulatory-compliance
 standardizedBy:
   - urn:ngm:class:eu-ai-act
 partOf:
@@ -71,9 +72,9 @@ relatedTo:
   - urn:ngm:class:ci-cd
   - urn:ngm:class:data-drift
   - urn:ngm:class:data-quality
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Data Versioning
 
-Data Versioning is the systematic practice of tracking, storing, and managing changes to datasets, model artefacts, and derived data products over time, providing reproducibility of experiments, auditability of data lineage, and governance of the full ML data supply chain. It applies software version-control semantics — branching, tagging, diffing, commit history, and rollback — to the large binary assets that underpin machine learning: raw datasets, processed feature stores, trained model weights, and pipeline configuration. Tools such as DVC (Data Version Control), lakeFS, and Apache Iceberg implement data versioning at different granularities, from file-level pointers through table-level snapshots to full environment branching over petabyte-scale data lakes. Data Versioning is a required foundation for reproducible science, regulatory compliance under frameworks such as the EU AI Act, and the operationalisation of mature MLOps practice.
+Data versioning is the practice of recording every state of a dataset, derived table or model artefact as an identifiable, recoverable version, so that any past result can be reproduced and any change audited. It borrows commit, branch, tag, diff, merge and rollback from source control and adapts them to data that is too large or too binary for Git, using content-addressed pointers, immutable table snapshots or branchable object stores.

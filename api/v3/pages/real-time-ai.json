@@ -4,7 +4,7 @@
   "slug": "real-time-ai",
   "public": true,
   "classIri": "urn:ngm:class:real-time-ai",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
@@ -18,8 +18,8 @@
   "definition": "Real-Time AI refers to the application of artificial intelligence inference within strict latency bounds \u2014 typically sub-second to sub-millisecond \u2014 required for time-sensitive tasks such as autonomous driving, robotics control, live speech processing, financial trading, and augmented reality. It integrates specialised hardware (NPUs, GPUs, FPGAs), optimised model representations (quantisation, pruning, TensorRT/ONNX), and edge deployment architectures to ensure deterministic response times. The distinction from batch AI lies in the hard or soft real-time constraints that govern system correctness.",
   "subClassOf": [
     {
-      "id": "urn:ngm:class:real-time-computation",
-      "label": "Real-Time Computation"
+      "id": "urn:ngm:class:real-time-computing",
+      "label": "Real-Time Computing"
     }
   ],
   "entityType": "Class",
@@ -60,8 +60,8 @@
         "label": "Inference Engine"
       },
       {
-        "id": "urn:ngm:class:npu",
-        "label": "NPU"
+        "id": "urn:ngm:class:neural-processing-unit",
+        "label": "Neural Processing Unit"
       }
     ],
     "supports": [],
@@ -80,24 +80,9 @@
   },
   "inferredSuperClasses": [
     {
-      "id": "urn:ngm:class:real-time",
-      "label": "Real Time",
-      "slug": "real-time"
-    },
-    {
-      "id": "urn:ngm:class:control-system",
-      "label": "Control System",
-      "slug": "control-system"
-    },
-    {
-      "id": "urn:ngm:class:cyber-physical-systems",
-      "label": "Cyber Physical Systems",
-      "slug": "cyber-physical-systems"
-    },
-    {
-      "id": "urn:ngm:class:embedded-system",
-      "label": "Embedded System",
-      "slug": "embedded-system"
+      "id": "urn:ngm:class:distributed-system",
+      "label": "Distributed System",
+      "slug": "distributed-system"
     },
     {
       "id": "urn:ngm:class:infra-computing-and-cloud",
@@ -105,54 +90,14 @@
       "slug": "infra-computing-and-cloud"
     },
     {
-      "id": "urn:ngm:class:operating-system",
-      "label": "Operating System",
-      "slug": "operating-system"
-    },
-    {
-      "id": "urn:ngm:class:safety-critical-systems",
-      "label": "Safety-Critical Systems",
-      "slug": "safety-critical-systems"
-    },
-    {
       "id": "urn:ngm:class:cat-ai-infrastructure",
       "label": "AI Infrastructure (Artificial Intelligence)",
       "slug": "cat-ai-infrastructure"
     },
     {
-      "id": "urn:ngm:class:feedback-systems",
-      "label": "Feedback Systems",
-      "slug": "feedback-systems"
-    },
-    {
       "id": "urn:ngm:class:infrastructure",
       "label": "Infrastructure",
       "slug": "infrastructure"
-    },
-    {
-      "id": "urn:ngm:class:real-time-control",
-      "label": "Real-Time Control",
-      "slug": "real-time-control"
-    },
-    {
-      "id": "urn:ngm:class:robo-actuation-and-control",
-      "label": "Actuation and Control",
-      "slug": "robo-actuation-and-control"
-    },
-    {
-      "id": "urn:ngm:class:robotic-system",
-      "label": "Robotic System",
-      "slug": "robotic-system"
-    },
-    {
-      "id": "urn:ngm:class:robotics",
-      "label": "Robotics",
-      "slug": "robotics"
-    },
-    {
-      "id": "urn:ngm:class:systems-engineering",
-      "label": "Systems Engineering",
-      "slug": "systems-engineering"
     },
     {
       "id": "urn:ngm:class:ai-research-area",
@@ -163,202 +108,133 @@
       "id": "urn:ngm:class:artificial-intelligence",
       "label": "Artificial Intelligence",
       "slug": "artificial-intelligence"
-    },
-    {
-      "id": "urn:ngm:class:automation",
-      "label": "Automation",
-      "slug": "automation"
-    },
-    {
-      "id": "urn:ngm:class:computer-science",
-      "label": "Computer Science",
-      "slug": "computer-science"
-    },
-    {
-      "id": "urn:ngm:class:robo-robot-type",
-      "label": "Robot Type",
-      "slug": "robo-robot-type"
-    },
-    {
-      "id": "urn:ngm:class:infra-software-engineering",
-      "label": "Software Engineering (Infrastructure)",
-      "slug": "infra-software-engineering"
-    },
-    {
-      "id": "urn:ngm:class:software-engineering",
-      "label": "Software Engineering",
-      "slug": "software-engineering"
     }
   ],
   "inheritedRelations": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:deadline",
-        "label": "Deadline"
+        "id": "urn:ngm:class:deadline-scheduling",
+        "label": "Deadline Scheduling"
       },
       {
-        "id": "urn:ngm:class:interrupt-handler",
-        "label": "Interrupt Handler"
+        "id": "urn:ngm:class:hard-real-time",
+        "label": "Hard Real-Time"
       },
       {
-        "id": "urn:ngm:class:priority-ceiling-protocol",
-        "label": "Priority Ceiling Protocol"
+        "id": "urn:ngm:class:soft-real-time",
+        "label": "Soft Real-Time"
       },
       {
-        "id": "urn:ngm:class:rtos",
-        "label": "RTOS"
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
       },
       {
-        "id": "urn:ngm:class:scheduler",
-        "label": "Scheduler"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       },
       {
-        "id": "urn:ngm:class:task",
-        "label": "Task"
+        "id": "urn:ngm:class:fault-tolerance",
+        "label": "Fault Tolerance"
       },
       {
-        "id": "urn:ngm:class:timer",
-        "label": "Timer"
+        "id": "urn:ngm:class:message-passing",
+        "label": "Message Passing"
       },
       {
-        "id": "urn:ngm:class:wcet-analysis",
-        "label": "WCET Analysis"
+        "id": "urn:ngm:class:peer-to-peer-network",
+        "label": "Peer-to-Peer Network"
       }
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:determinism",
-        "label": "Determinism"
+        "id": "urn:ngm:class:deterministic-scheduling",
+        "label": "Deterministic Scheduling"
       },
       {
-        "id": "urn:ngm:class:hardware-abstraction-layer",
-        "label": "Hardware Abstraction Layer"
+        "id": "urn:ngm:class:interrupt-handling",
+        "label": "Interrupt Handling"
       },
       {
-        "id": "urn:ngm:class:priority-inheritance",
-        "label": "Priority Inheritance"
+        "id": "urn:ngm:class:real-time-operating-system",
+        "label": "Real-Time Operating System"
       },
       {
-        "id": "urn:ngm:class:schedulability-analysis",
-        "label": "Schedulability Analysis"
+        "id": "urn:ngm:class:cryptographic-hash",
+        "label": "Cryptographic Hash"
       },
       {
-        "id": "urn:ngm:class:temporal-correctness",
-        "label": "Temporal Correctness"
+        "id": "urn:ngm:class:data-replication",
+        "label": "Data Replication"
       },
       {
-        "id": "urn:ngm:class:wcet-bound",
-        "label": "WCET Bound"
+        "id": "urn:ngm:class:fault-tolerance",
+        "label": "Fault Tolerance"
       },
       {
-        "id": "urn:ngm:class:actuator",
-        "label": "Actuator Output"
+        "id": "urn:ngm:class:network-protocol",
+        "label": "Network Protocol"
       },
       {
-        "id": "urn:ngm:class:real-time-computation",
-        "label": "Real-Time Computation"
+        "id": "urn:ngm:class:time-synchronisation",
+        "label": "Clock Synchronisation"
       }
     ],
     "enables": [
       {
         "id": "urn:ngm:class:control-system",
-        "label": "Control System"
+        "label": "Flight Control Systems"
       },
       {
-        "id": "urn:ngm:class:sensor-fusion",
-        "label": "Sensor Fusion"
-      },
-      {
-        "id": "urn:ngm:class:automotive-control",
-        "label": "Automotive Control"
-      },
-      {
-        "id": "urn:ngm:class:autonomous-system",
-        "label": "Autonomous System"
-      },
-      {
-        "id": "urn:ngm:class:avionics",
-        "label": "Avionics"
-      },
-      {
-        "id": "urn:ngm:class:distributed-real-time",
-        "label": "Distributed Real-Time"
+        "id": "urn:ngm:class:embedded-system",
+        "label": "Embedded System"
       },
       {
         "id": "urn:ngm:class:industrial-automation",
         "label": "IndustrialAutomation"
       },
       {
-        "id": "urn:ngm:class:real-time-ai-inference",
-        "label": "Real-Time AI Inference"
+        "id": "urn:ngm:class:sensor-fusion",
+        "label": "Sensor Fusion"
+      },
+      {
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
+      },
+      {
+        "id": "urn:ngm:class:cloud-computing",
+        "label": "Cloud Computing"
+      },
+      {
+        "id": "urn:ngm:class:distributed-databases",
+        "label": "Distributed Database"
+      },
+      {
+        "id": "urn:ngm:class:edge-computing",
+        "label": "Edge Computing"
       }
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:control-theory",
-        "label": "Control Theory"
+        "id": "urn:ngm:class:latency",
+        "label": "Latency"
       },
       {
-        "id": "urn:ngm:class:formal-verification",
-        "label": "Formal Verification"
-      },
-      {
-        "id": "urn:ngm:class:hardware-timing-models",
-        "label": "Hardware Timing Models"
-      },
-      {
-        "id": "urn:ngm:class:ieee-1588-ptp",
-        "label": "IEEE 1588 PTP"
-      },
-      {
-        "id": "urn:ngm:class:posix",
-        "label": "POSIX"
-      },
-      {
-        "id": "urn:ngm:class:scheduling-theory",
-        "label": "Scheduling Theory"
-      },
-      {
-        "id": "urn:ngm:class:communication-protocol",
-        "label": "Communication Protocol"
-      },
-      {
-        "id": "urn:ngm:class:control-algorithm",
-        "label": "Control Algorithm"
+        "id": "urn:ngm:class:time-synchronisation",
+        "label": "Clock Synchronisation"
       }
     ],
     "implements": [
       {
-        "id": "urn:ngm:class:constant-bandwidth-server",
-        "label": "Constant Bandwidth Server"
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
       },
       {
-        "id": "urn:ngm:class:earliest-deadline-first",
-        "label": "Earliest Deadline First"
+        "id": "urn:ngm:class:cap-theorem",
+        "label": "CAP Theorem"
       },
       {
-        "id": "urn:ngm:class:hierarchical-scheduling",
-        "label": "Hierarchical Scheduling"
-      },
-      {
-        "id": "urn:ngm:class:priority-ceiling-protocol",
-        "label": "Priority Ceiling Protocol"
-      },
-      {
-        "id": "urn:ngm:class:priority-inheritance-protocol",
-        "label": "Priority Inheritance Protocol"
-      },
-      {
-        "id": "urn:ngm:class:rate-monotonic-algorithm",
-        "label": "Rate Monotonic Algorithm"
-      },
-      {
-        "id": "urn:ngm:class:feedback-control",
-        "label": "Feedback Control"
-      },
-      {
-        "id": "urn:ngm:class:pid-controller",
-        "label": "Pid Controller"
+        "id": "urn:ngm:class:eventual-consistency",
+        "label": "Eventual Consistency"
       }
     ],
     "contrastsWith": [
@@ -367,100 +243,92 @@
         "label": "Batch Processing"
       },
       {
-        "id": "urn:ngm:class:best-effort-networking",
-        "label": "Best Effort Networking"
+        "id": "urn:ngm:class:time-sharing",
+        "label": "Time-Sharing"
       },
       {
-        "id": "urn:ngm:class:garbage-collected-runtimes",
-        "label": "Garbage Collected Runtimes"
+        "id": "urn:ngm:class:centralised-computing",
+        "label": "Centralised Computing"
       },
       {
-        "id": "urn:ngm:class:general-purpose-operating-systems",
-        "label": "General Purpose Operating Systems"
+        "id": "urn:ngm:class:centralised-system",
+        "label": "Centralised System"
       },
       {
-        "id": "urn:ngm:class:information-technology",
-        "label": "Information Technology"
+        "id": "urn:ngm:class:monolithic-architecture",
+        "label": "Monolithic Architecture"
       },
       {
-        "id": "urn:ngm:class:operational-technology",
-        "label": "Operational Technology"
-      },
-      {
-        "id": "urn:ngm:class:cloud-computing",
-        "label": "Cloud Computing"
-      },
-      {
-        "id": "urn:ngm:class:general-purpose-computing",
-        "label": "General-Purpose Computing"
+        "id": "urn:ngm:class:application-layer",
+        "label": "Application Layer"
       }
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:digital-twin",
+        "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:robotic-system",
-        "label": "Robotic System"
-      },
-      {
-        "id": "urn:ngm:class:artificial-intelligence",
-        "label": "Artificial Intelligence"
+        "id": "urn:ngm:class:inference",
+        "label": "Machine Learning Inference"
       },
       {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
       },
       {
-        "id": "urn:ngm:class:spatial-computing",
-        "label": "Spatial Computing"
+        "id": "urn:ngm:class:blockchain-network",
+        "label": "Blockchain Network"
       },
       {
-        "id": "urn:ngm:class:cyber-physical-systems",
-        "label": "Cyber Physical Systems"
+        "id": "urn:ngm:class:decentralised-autonomous-organisation",
+        "label": "Decentralised Autonomous Organisation"
       },
       {
-        "id": "urn:ngm:class:edge-computing",
-        "label": "Edge Computing"
+        "id": "urn:ngm:class:decentralised-governance",
+        "label": "Decentralised Governance"
       },
       {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
+      },
+      {
+        "id": "urn:ngm:class:federated-learning",
+        "label": "Federated Learning"
       }
     ],
     "uses": [
+      {
+        "id": "urn:ngm:class:memory-management",
+        "label": "Memory Management"
+      },
       {
         "id": "urn:ngm:class:parallel-processing",
         "label": "Parallel Processing"
       },
       {
-        "id": "urn:ngm:class:dds",
-        "label": "DDS"
+        "id": "urn:ngm:class:priority-scheduling",
+        "label": "Priority Scheduling"
       },
       {
-        "id": "urn:ngm:class:freertos",
-        "label": "FreeRTOS"
+        "id": "urn:ngm:class:watchdog-timer",
+        "label": "Watchdog Timer"
       },
       {
-        "id": "urn:ngm:class:qnx",
-        "label": "QNX"
+        "id": "urn:ngm:class:consensus-algorithm",
+        "label": "Consensus Algorithm"
       },
       {
-        "id": "urn:ngm:class:ros-2",
-        "label": "ROS 2"
+        "id": "urn:ngm:class:distributed-hash-table",
+        "label": "Distributed Hash Table"
       },
       {
-        "id": "urn:ngm:class:tsn",
-        "label": "TSN"
+        "id": "urn:ngm:class:gossip-protocol",
+        "label": "Gossip Protocol"
       },
       {
-        "id": "urn:ngm:class:vxworks",
-        "label": "VxWorks"
-      },
-      {
-        "id": "urn:ngm:class:web-rtc",
-        "label": "WebRTC"
+        "id": "urn:ngm:class:leader-election",
+        "label": "Leader Election"
       }
     ],
     "supports": [
@@ -469,84 +337,6 @@
         "label": "Autonomous System"
       },
       {
-        "id": "urn:ngm:class:digital-signal-processing",
-        "label": "Digital Signal Processing"
-      },
-      {
-        "id": "urn:ngm:class:autonomous-vehicle",
-        "label": "Autonomous Vehicle"
-      },
-      {
-        "id": "urn:ngm:class:avionics",
-        "label": "Avionics"
-      },
-      {
-        "id": "urn:ngm:class:industrial-io-t",
-        "label": "Industrial IoT"
-      },
-      {
-        "id": "urn:ngm:class:medical-devices",
-        "label": "Medical Devices"
-      },
-      {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
-      },
-      {
-        "id": "urn:ngm:class:telecommunications",
-        "label": "Telecommunications"
-      }
-    ],
-    "standardizedBy": [
-      {
-        "id": "urn:ngm:class:dds",
-        "label": "OMG DDS Specification"
-      },
-      {
-        "id": "urn:ngm:class:do-178-c",
-        "label": "DO-178C"
-      },
-      {
-        "id": "urn:ngm:class:iec-61508",
-        "label": "IEC 61508"
-      },
-      {
-        "id": "urn:ngm:class:ieee-1588-ptp",
-        "label": "IEEE 1588"
-      },
-      {
-        "id": "urn:ngm:class:ieee-802-1-tsn",
-        "label": "IEEE 802.1 TSN"
-      },
-      {
-        "id": "urn:ngm:class:iso-26262",
-        "label": "ISO 26262"
-      },
-      {
-        "id": "urn:ngm:class:posix-1003-1b",
-        "label": "POSIX 1003.1b"
-      },
-      {
-        "id": "urn:ngm:class:iso-iec",
-        "label": "ISO/IEC"
-      }
-    ],
-    "partOf": [
-      {
-        "id": "urn:ngm:class:control-system",
-        "label": "Control System"
-      },
-      {
-        "id": "urn:ngm:class:internet-of-things",
-        "label": "Internet of Things"
-      }
-    ],
-    "relatedTo": [
-      {
-        "id": "urn:ngm:class:embedded-system",
-        "label": "Embedded System"
-      },
-      {
         "id": "urn:ngm:class:cyber-physical-systems",
         "label": "Cyber Physical Systems"
       },
@@ -559,20 +349,72 @@
         "label": "Edge Computing"
       },
       {
-        "id": "urn:ngm:class:fpga",
-        "label": "FPGA"
+        "id": "urn:ngm:class:robotics",
+        "label": "Robotics"
       },
       {
-        "id": "urn:ngm:class:functional-safety",
-        "label": "Functional Safety"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
-        "id": "urn:ngm:class:time-sensitive-networking",
-        "label": "Time-Sensitive Networking"
+        "id": "urn:ngm:class:stream-processing",
+        "label": "Stream Processing"
       },
       {
-        "id": "urn:ngm:class:scada",
-        "label": "SCADA"
+        "id": "urn:ngm:class:fault-tolerance",
+        "label": "Fault Tolerance"
+      }
+    ],
+    "standardizedBy": [
+      {
+        "id": "urn:ngm:class:iso-26262",
+        "label": "ISO 26262"
+      },
+      {
+        "id": "urn:ngm:class:posix",
+        "label": "POSIX"
+      },
+      {
+        "id": "urn:ngm:class:iso-iec",
+        "label": "ISO/IEC"
+      },
+      {
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
+      }
+    ],
+    "relatedTo": [
+      {
+        "id": "urn:ngm:class:concurrency",
+        "label": "Concurrency"
+      },
+      {
+        "id": "urn:ngm:class:embedded-system",
+        "label": "Embedded System"
+      },
+      {
+        "id": "urn:ngm:class:fault-tolerance",
+        "label": "Fault Tolerance"
+      },
+      {
+        "id": "urn:ngm:class:real-time",
+        "label": "Real Time"
+      },
+      {
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
+      },
+      {
+        "id": "urn:ngm:class:cloud-computing",
+        "label": "Cloud Computing"
+      },
+      {
+        "id": "urn:ngm:class:digital-infrastructure",
+        "label": "Digital Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:distributed-computing",
+        "label": "Distributed Computing"
       }
     ]
   },

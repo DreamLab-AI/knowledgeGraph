@@ -206,12 +206,12 @@
         "label": "Digital Payments"
       },
       {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
-      },
-      {
         "id": "urn:ngm:class:smart-contract",
         "label": "Smart Contract"
+      },
+      {
+        "id": "urn:ngm:class:depth-sensing",
+        "label": "Depth Sensing"
       }
     ],
     "enables": [
@@ -244,8 +244,8 @@
         "label": "Play-to-Earn"
       },
       {
-        "id": "urn:ngm:class:token-economics",
-        "label": "Token Economics"
+        "id": "urn:ngm:class:tokenomics",
+        "label": "Tokenomics"
       }
     ],
     "dependsOn": [
@@ -408,10 +408,6 @@
         "label": "Artificial Intelligence"
       },
       {
-        "id": "urn:ngm:class:digital-economy",
-        "label": "Digital Economy"
-      },
-      {
         "id": "urn:ngm:class:governance",
         "label": "Governance"
       },
@@ -426,6 +422,10 @@
       {
         "id": "urn:ngm:class:platform-economy",
         "label": "Platform Economy"
+      },
+      {
+        "id": "urn:ngm:class:blockchain-economics",
+        "label": "Blockchain Economics"
       }
     ]
   },

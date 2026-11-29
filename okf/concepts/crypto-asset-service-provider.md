@@ -10,7 +10,7 @@ quality: 0.8
 is-a:
   - urn:ngm:class:financial-services
 requires:
-  - urn:ngm:class:eu-mi-ca-regulation
+  - urn:ngm:class:mi-ca
 implements:
   - urn:ngm:class:know-your-customer
   - urn:ngm:class:anti-money-laundering

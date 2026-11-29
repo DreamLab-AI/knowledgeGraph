@@ -4,7 +4,7 @@ type: Class
 title: Economics
 resource: urn:ngm:class:economics
 domain: artificial-intelligence
-description: Economics, as applied to the digital and AI-driven era, is the systematic study of how scarce resources are allocated through markets, institutions, and mechanisms when the primary inputs and outputs are information goods, algorithmic capabilities, autonomous agents, and cryptographic assets.
+description: Economics is the social science that studies how societies allocate scarce resources among competing uses, through markets, firms, governments and other institutions. Its core tools are models of incentives and choice, game theory, mechanism design and empirical methods for identifying cause and effect. Applied to digital and AI-driven economies, it analyses information goods, automation, platform
 maturity: established
 quality: 0.52
 is-a:
@@ -64,10 +64,10 @@ implements:
 contrastsWith:
   - urn:ngm:class:pure-computer-science
   - urn:ngm:class:pure-engineering
-  - urn:ngm:class:technical-standards
+  - urn:ngm:class:technical-standard
   - urn:ngm:class:legal-reasoning
 uses:
-  - urn:ngm:class:agent-based-models
+  - urn:ngm:class:agent-based-modelling
   - urn:ngm:class:causal-inference
   - urn:ngm:class:econometrics
   - urn:ngm:class:network-analysis
@@ -88,18 +88,17 @@ supports:
   - urn:ngm:class:governance
 standardizedBy:
   - urn:ngm:class:bank-of-england
-  - urn:ngm:class:bis
-  - urn:ngm:class:financial-conduct-authority
+  - urn:ngm:class:bank-for-international-settlements
+  - urn:ngm:class:fca
   - urn:ngm:class:international-monetary-fund
   - urn:ngm:class:oecd
   - urn:ngm:class:hm-treasury
   - urn:ngm:class:world-bank
-  - urn:ngm:class:hm-treasury
   - urn:ngm:class:uk-competition-and-markets-authority
 relatedTo:
-  - urn:ngm:class:agents
+  - urn:ngm:class:agent
   - urn:ngm:class:ai-liability
-  - urn:ngm:class:ai-risks
+  - urn:ngm:class:ai-risk
   - urn:ngm:class:aml-kyc-compliance
   - urn:ngm:class:bitcoin-proof-of-work-protocol-environmental-issues
   - urn:ngm:class:bitcoin-proof-of-work-protocol-value-proposition
@@ -109,9 +108,9 @@ relatedTo:
   - urn:ngm:class:cbdc-frameworks
   - urn:ngm:class:instruction-following-conversational-ai-system
   - urn:ngm:class:cli-multi-agent-systems
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:47:38Z"}
 ---
 
 # Economics
 
-Economics, as applied to the digital and AI-driven era, is the systematic study of how scarce resources are allocated through markets, institutions, and mechanisms when the primary inputs and outputs are information goods, algorithmic capabilities, autonomous agents, and cryptographic assets.
+Economics is the social science that studies how societies allocate scarce resources among competing uses, through markets, firms, governments and other institutions. Its core tools are models of incentives and choice, game theory, mechanism design and empirical methods for identifying cause and effect. Applied to digital and AI-driven economies, it analyses information goods, automation, platforms, autonomous agents and cryptographic assets, and informs competition, labour, monetary and technology policy.

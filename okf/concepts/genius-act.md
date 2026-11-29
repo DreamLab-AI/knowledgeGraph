@@ -10,7 +10,7 @@ quality: 0.6
 is-a:
   - urn:ngm:class:crypto-regulation
 requires:
-  - urn:ngm:class:regulatory-frameworks
+  - urn:ngm:class:regulatory-framework
 enables:
   - urn:ngm:class:investor-protection
 bridgesTo:

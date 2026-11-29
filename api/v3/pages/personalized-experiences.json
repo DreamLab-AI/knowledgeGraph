@@ -4,7 +4,7 @@
   "slug": "personalized-experiences",
   "public": true,
   "classIri": "urn:ngm:class:personalized-experiences",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
@@ -39,8 +39,8 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:ai-machine-learning",
-        "label": "Ai Machine Learning"
+        "id": "urn:ngm:class:machine-learning",
+        "label": "Machine Learning"
       },
       {
         "id": "urn:ngm:class:context-awareness",
@@ -169,10 +169,6 @@
         "label": "AI Safety"
       },
       {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
-      },
-      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
       },
@@ -189,12 +185,12 @@
   "wikilinks": [],
   "backlinks": [
     {
-      "slug": "ai-machine-learning",
-      "label": "Ai Machine Learning"
-    },
-    {
       "slug": "context-awareness",
       "label": "Context Awareness"
+    },
+    {
+      "slug": "machine-learning",
+      "label": "Machine Learning"
     }
   ],
   "reviewBinding": {

@@ -34,7 +34,7 @@ bridgesTo:
 uses:
   - urn:ngm:class:sliding-window-protocol
 supports:
-  - urn:ngm:class:networking-infrastructure
+  - urn:ngm:class:network-infrastructure
   - urn:ngm:class:distributed-computing
   - urn:ngm:class:real-time-communication
 standardizedBy:

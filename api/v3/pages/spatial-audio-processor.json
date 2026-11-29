@@ -175,8 +175,8 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:low-latency-networking",
-        "label": "Low-Latency Networking"
+        "id": "urn:ngm:class:low-latency-network",
+        "label": "Low-Latency Network"
       }
     ],
     "contrastsWith": [
@@ -229,16 +229,16 @@
         "label": "Ambisonics"
       },
       {
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
+      },
+      {
         "id": "urn:ngm:class:head-related-transfer-function",
         "label": "Head-Related Transfer Function"
       },
       {
         "id": "urn:ngm:class:signal-processing",
         "label": "Signal Processing"
-      },
-      {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
       },
       {
         "id": "urn:ngm:class:computer-vision",

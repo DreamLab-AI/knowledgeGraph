@@ -4,7 +4,7 @@ type: Class
 title: Self Attention
 resource: urn:ngm:class:self-attention
 domain: machine-learning
-description: An attention mechanism where every token in a sequence attends to every other token in the same sequence, computing query-key compatibility scores to produce context-aware weighted value representations that capture intra-sequence dependencies without recurrence.
+description: Self-attention is an attention mechanism in which every position in a sequence computes a weighted combination of the representations at all positions in that same sequence, with the weights derived from learned query-key compatibility scores. It replaces recurrence as the means of mixing information across tokens, allows all positions to be processed in parallel, and is the central operation of t
 maturity: emerging
 quality: 0.72
 is-a:
@@ -14,7 +14,7 @@ hasPart:
   - urn:ngm:class:query-key-value
 requires:
   - urn:ngm:class:positional-encoding
-  - urn:ngm:class:embeddings
+  - urn:ngm:class:embedding
 enables:
   - urn:ngm:class:large-language-model
   - urn:ngm:class:natural-language-processing
@@ -39,15 +39,14 @@ supports:
   - urn:ngm:class:parallel-computing
   - urn:ngm:class:long-range-dependency-modelling
 partOf:
-  - urn:ngm:class:transformer
+  - urn:ngm:class:transformer-architecture
   - urn:ngm:class:multi-head-attention
 relatedTo:
-  - urn:ngm:class:attention-mechanism
   - urn:ngm:class:reinforcement-learning
   - urn:ngm:class:graph-attention-network
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Self Attention
 
-An attention mechanism where every token in a sequence attends to every other token in the same sequence, computing query-key compatibility scores to produce context-aware weighted value representations that capture intra-sequence dependencies without recurrence.
+Self-attention is an attention mechanism in which every position in a sequence computes a weighted combination of the representations at all positions in that same sequence, with the weights derived from learned query-key compatibility scores. It replaces recurrence as the means of mixing information across tokens, allows all positions to be processed in parallel, and is the central operation of the Transformer and of the large language models built on it.

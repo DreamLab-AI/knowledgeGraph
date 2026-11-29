@@ -20,10 +20,6 @@
     {
       "id": "urn:ngm:class:mlops",
       "label": "MLOps"
-    },
-    {
-      "id": "urn:ngm:class:mlops",
-      "label": "MLOps"
     }
   ],
   "entityType": "Class",
@@ -46,8 +42,8 @@
         "label": "Experiment Tracking"
       },
       {
-        "id": "urn:ngm:class:model-training-pipeline",
-        "label": "Model Training Pipeline"
+        "id": "urn:ngm:class:training-pipeline",
+        "label": "Training Pipeline"
       }
     ],
     "enables": [
@@ -139,10 +135,6 @@
       }
     ],
     "relatedTo": [
-      {
-        "id": "urn:ngm:class:mlops",
-        "label": "MLOps"
-      },
       {
         "id": "urn:ngm:class:model-monitoring",
         "label": "Model Monitoring"
@@ -438,10 +430,6 @@
         "label": "CI/CD"
       },
       {
-        "id": "urn:ngm:class:ci-cd-automation",
-        "label": "CI/CD"
-      },
-      {
         "id": "urn:ngm:class:cloud-computing",
         "label": "Cloud Computing"
       },
@@ -464,6 +452,10 @@
       {
         "id": "urn:ngm:class:containerisation",
         "label": "Containerisation"
+      },
+      {
+        "id": "urn:ngm:class:gpu-computing",
+        "label": "Accelerated Computing"
       }
     ],
     "supports": [
@@ -506,12 +498,12 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -603,8 +595,8 @@
   ],
   "backlinks": [
     {
-      "slug": "ai-model-development",
-      "label": "AI Model Development"
+      "slug": "ai-development",
+      "label": "AI Development"
     },
     {
       "slug": "ai-system",
@@ -615,8 +607,16 @@
       "label": "Accountability (AI-0068)"
     },
     {
+      "slug": "apache-airflow",
+      "label": "Apache Airflow"
+    },
+    {
       "slug": "checkpoints",
       "label": "Checkpoints"
+    },
+    {
+      "slug": "civitai-workflow-sharing",
+      "label": "Civitai Workflow Sharing"
     },
     {
       "slug": "component",
@@ -647,8 +647,16 @@
       "label": "ETSI Domain: Data Management + AI"
     },
     {
+      "slug": "kubeflow",
+      "label": "Kubeflow"
+    },
+    {
       "slug": "model-layer",
       "label": "Model Layer"
+    },
+    {
+      "slug": "openart-workflow-registry",
+      "label": "OpenArt Workflow Registry"
     }
   ],
   "reviewBinding": {

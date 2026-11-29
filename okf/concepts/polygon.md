@@ -10,7 +10,6 @@ quality: 0.72
 is-a:
   - urn:ngm:class:blockchain
   - urn:ngm:class:layer2
-  - urn:ngm:class:blockchain-domain
 requires:
   - urn:ngm:class:ethereum
   - urn:ngm:class:proof-of-stake
@@ -21,7 +20,6 @@ enables:
   - urn:ngm:class:layer-2-scaling
   - urn:ngm:class:blockchain-interoperability
   - urn:ngm:class:smart-contract
-  - urn:ngm:class:decentralised-finance-domain
 implements:
   - urn:ngm:class:rollup
   - urn:ngm:class:zk-rollup
@@ -32,7 +30,7 @@ contrastsWith:
   - urn:ngm:class:optimism
 bridgesTo:
   - urn:ngm:class:decentralised-application
-  - urn:ngm:class:non-fungible-token
+  - urn:ngm:class:nft
   - urn:ngm:class:rollup
   - urn:ngm:class:zk-sync
   - urn:ngm:class:arbitrum

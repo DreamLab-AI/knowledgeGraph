@@ -13,7 +13,7 @@ enables:
   - urn:ngm:class:natural-language-understanding
   - urn:ngm:class:natural-language-processing
 implements:
-  - urn:ngm:class:transformer
+  - urn:ngm:class:transformer-architecture
   - urn:ngm:class:language-modeling
 contrastsWith:
   - urn:ngm:class:large-language-model

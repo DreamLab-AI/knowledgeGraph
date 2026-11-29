@@ -10,7 +10,6 @@ quality: 0.72
 is-a:
   - urn:ngm:class:blockchain
   - urn:ngm:class:blockchain-network
-  - urn:ngm:class:blockchain-domain
 hasPart:
   - urn:ngm:class:op-stack
   - urn:ngm:class:optimism-collective
@@ -24,12 +23,11 @@ enables:
   - urn:ngm:class:layer-2-scaling
   - urn:ngm:class:superchain
   - urn:ngm:class:public-goods-funding
-  - urn:ngm:class:decentralised-finance-domain
 dependsOn:
   - urn:ngm:class:eip-4844
 implements:
   - urn:ngm:class:optimistic-rollup
-  - urn:ngm:class:evm
+  - urn:ngm:class:ethereum-smart-contract-platform-virtual-machine
 contrastsWith:
   - urn:ngm:class:arbitrum
   - urn:ngm:class:zk-sync
@@ -46,7 +44,7 @@ partOf:
   - urn:ngm:class:superchain
 relatedTo:
   - urn:ngm:class:base
-  - urn:ngm:class:cross-chain-interoperability
+  - urn:ngm:class:blockchain-interoperability
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

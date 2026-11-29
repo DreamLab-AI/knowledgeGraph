@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Image Segmentation is a foundational computer vision task that partitions a digital image into multiple discrete, semantically meaningful regions or segments, assigning each pixel (or group of pixels) a label that represents its category, instance identity, or both, enabling downstream systems to...",
+  "definition": "Image Segmentation is the computer vision task of dividing a digital image into regions by assigning every pixel to a semantic class, an object instance, or both, producing masks that follow object boundaries rather than the bounding boxes of object detection. Its main variants are semantic, instance, panoptic and promptable segmentation, and it is applied in autonomous driving, medical imaging, remote sensing and augmented reality.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-technique",
@@ -72,14 +72,6 @@
         "label": "Skip Connections"
       },
       {
-        "id": "urn:ngm:class:convolution",
-        "label": "Atrous Convolution"
-      },
-      {
-        "id": "urn:ngm:class:task-specific-head",
-        "label": "Mask Head"
-      },
-      {
         "id": "urn:ngm:class:pixel-classifier",
         "label": "Pixel Classifier"
       }
@@ -108,14 +100,6 @@
       {
         "id": "urn:ngm:class:convolutional-neural-network",
         "label": "Convolutional Neural Networks"
-      },
-      {
-        "id": "urn:ngm:class:annotated-dataset",
-        "label": "Labelled Training Data"
-      },
-      {
-        "id": "urn:ngm:class:loss-functions",
-        "label": "Loss Functions"
       },
       {
         "id": "urn:ngm:class:evaluation-metric",
@@ -150,16 +134,20 @@
       {
         "id": "urn:ngm:class:satellite-imagery-analysis",
         "label": "Satellite Imagery Analysis"
+      },
+      {
+        "id": "urn:ngm:class:medical-imaging-ai",
+        "label": "Medical Imaging AI"
       }
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:transformers",
-        "label": "Transformers"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
-        "id": "urn:ngm:class:vision-transformers",
-        "label": "Vision Transformers"
+        "id": "urn:ngm:class:vision-transformer",
+        "label": "Vision Transformer"
       },
       {
         "id": "urn:ngm:class:convolutional-neural-network",
@@ -172,6 +160,10 @@
       {
         "id": "urn:ngm:class:transfer-learning",
         "label": "Transfer Learning"
+      },
+      {
+        "id": "urn:ngm:class:data-augmentation",
+        "label": "Data Augmentation"
       }
     ],
     "implements": [
@@ -240,10 +232,6 @@
       {
         "id": "urn:ngm:class:dice-coefficient",
         "label": "Dice Coefficient"
-      },
-      {
-        "id": "urn:ngm:class:panoptic-segmentation",
-        "label": "Panoptic Quality"
       }
     ],
     "supports": [
@@ -311,10 +299,6 @@
       {
         "id": "urn:ngm:class:foundation-model",
         "label": "Foundation Model"
-      },
-      {
-        "id": "urn:ngm:class:multi-modal-learning",
-        "label": "Multi-Modal Learning"
       }
     ]
   },
@@ -420,10 +404,6 @@
         "label": "Autonomous Vehicle Navigation"
       },
       {
-        "id": "urn:ngm:class:medical-imaging-ai",
-        "label": "Medical Imaging AI"
-      },
-      {
         "id": "urn:ngm:class:quality-control",
         "label": "Quality Control"
       },
@@ -434,6 +414,10 @@
       {
         "id": "urn:ngm:class:surveillance-systems",
         "label": "Surveillance Systems"
+      },
+      {
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       },
       {
         "id": "urn:ngm:class:computer-vision",
@@ -556,7 +540,7 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
@@ -572,8 +556,8 @@
         "label": "Blockchain Validation"
       },
       {
-        "id": "urn:ngm:class:decentralized-ai",
-        "label": "Decentralized AI"
+        "id": "urn:ngm:class:decentralised-ai",
+        "label": "Decentralised Ai"
       }
     ],
     "uses": [
@@ -612,8 +596,8 @@
     ],
     "supports": [
       {
-        "id": "urn:ngm:class:decentralized-ai",
-        "label": "Decentralized AI"
+        "id": "urn:ngm:class:decentralised-ai",
+        "label": "Decentralised Ai"
       },
       {
         "id": "urn:ngm:class:federated-learning",
@@ -654,8 +638,8 @@
         "label": "NIST AI Standards"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -692,8 +676,8 @@
         "label": "Artificial Intelligence"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:intelligent-virtual-entity",
@@ -708,10 +692,6 @@
       {
         "id": "urn:ngm:class:ai-application",
         "label": "AI Application"
-      },
-      {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
       },
       {
         "id": "urn:ngm:class:neural-network",
@@ -736,6 +716,10 @@
       {
         "id": "urn:ngm:class:generative-adversarial-network",
         "label": "Generative Adversarial Network"
+      },
+      {
+        "id": "urn:ngm:class:large-language-model",
+        "label": "Large Language Model"
       }
     ]
   },
@@ -981,7 +965,7 @@
       "label": "Semantic Segmentation"
     },
     {
-      "slug": "transformers",
+      "slug": "transformer-architecture",
       "label": "Transformers"
     }
   ],
@@ -993,6 +977,10 @@
     {
       "slug": "computational-photography",
       "label": "Computational Photography"
+    },
+    {
+      "slug": "conditioning-preprocessor",
+      "label": "Conditioning Preprocessor"
     },
     {
       "slug": "convolution",
@@ -1011,6 +999,10 @@
       "label": "Image and Video Restoration"
     },
     {
+      "slug": "imagenet",
+      "label": "ImageNet"
+    },
+    {
       "slug": "inpainting",
       "label": "Inpainting"
     },
@@ -1023,13 +1015,175 @@
       "label": "U-Net"
     },
     {
-      "slug": "vision-transformers",
-      "label": "Vision Transformers"
+      "slug": "vision-transformer",
+      "label": "Vision Transformer"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "ibm-image-segmentation",
+      "rel": "reference",
+      "resource": "https://www.ibm.com/think/topics/image-segmentation"
+    },
+    {
+      "id": "ultralytics-image-segmentation",
+      "rel": "reference",
+      "resource": "https://www.ultralytics.com/glossary/image-segmentation"
+    },
+    {
+      "id": "aiwiki-image-segmentation",
+      "rel": "reference",
+      "resource": "https://aiwiki.ai/wiki/image_segmentation"
+    },
+    {
+      "id": "cvonline-image-segmentation",
+      "rel": "reference",
+      "resource": "https://computervisiononline.com/explains/image-segmentation/"
+    },
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2001.05566"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/34.868688"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/ICCV.2001.937505"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/34.87344"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/TPAMI.2012.120"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1411.4038"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1505.04597"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1606.00915"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1802.02611"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1703.06870"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1801.00868"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1210.5644"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2105.15203"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2112.01527"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2304.02643"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2408.00714"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2511.16719"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1809.10486"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1038/s41467-024-44824-z"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1604.01685"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1608.05442"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1405.0312"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2401.14159"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2306.14289"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2306.12156"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2210.03105"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2304.07193"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://ai.meta.com/blog/sam-3d/"
+    }
+  ]
 }

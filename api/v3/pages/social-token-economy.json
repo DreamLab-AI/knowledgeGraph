@@ -42,10 +42,6 @@
       {
         "id": "urn:ngm:class:creator-token",
         "label": "Creator Token"
-      },
-      {
-        "id": "urn:ngm:class:token",
-        "label": "Community Token"
       }
     ],
     "requires": [
@@ -234,8 +230,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       }
     ],
     "contrastsWith": [

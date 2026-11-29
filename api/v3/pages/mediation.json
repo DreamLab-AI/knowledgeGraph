@@ -51,19 +51,14 @@
   },
   "inferredSuperClasses": [
     {
-      "id": "urn:ngm:class:dispute-resolution-mechanism",
-      "label": "Dispute Resolution Mechanism",
-      "slug": "dispute-resolution-mechanism"
+      "id": "urn:ngm:class:legal-framework",
+      "label": "Legal Framework",
+      "slug": "legal-framework"
     },
     {
       "id": "urn:ngm:class:infra-legal-and-regulatory",
       "label": "Legal and Regulatory",
       "slug": "infra-legal-and-regulatory"
-    },
-    {
-      "id": "urn:ngm:class:legal-framework",
-      "label": "Legal Framework",
-      "slug": "legal-framework"
     },
     {
       "id": "urn:ngm:class:cat-ai-infrastructure",
@@ -93,10 +88,6 @@
         "label": "Arbitration Process"
       },
       {
-        "id": "urn:ngm:class:negotiation",
-        "label": "Negotiation"
-      },
-      {
         "id": "urn:ngm:class:conflict-resolution",
         "label": "Conflict Resolution Protocol"
       },
@@ -113,12 +104,16 @@
         "label": "Mediation Process"
       },
       {
+        "id": "urn:ngm:class:negotiation",
+        "label": "Negotiation"
+      },
+      {
         "id": "urn:ngm:class:ai-regulation",
         "label": "AI Regulation"
       },
       {
-        "id": "urn:ngm:class:compliance-framework",
-        "label": "Compliance Framework"
+        "id": "urn:ngm:class:breach-notification",
+        "label": "Breach Notification"
       }
     ],
     "requires": [
@@ -127,20 +122,20 @@
         "label": "Evidence Collection"
       },
       {
-        "id": "urn:ngm:class:legal-framework",
-        "label": "Legal Framework"
-      },
-      {
-        "id": "urn:ngm:class:procedural-fairness",
-        "label": "Procedural Fairness"
-      },
-      {
         "id": "urn:ngm:class:evidence-management",
         "label": "Evidence Management"
       },
       {
         "id": "urn:ngm:class:identity-verification",
         "label": "Identity Verification"
+      },
+      {
+        "id": "urn:ngm:class:legal-framework",
+        "label": "Legal Framework"
+      },
+      {
+        "id": "urn:ngm:class:procedural-fairness",
+        "label": "Procedural Fairness"
       },
       {
         "id": "urn:ngm:class:smart-contract",
@@ -157,6 +152,14 @@
     ],
     "enables": [
       {
+        "id": "urn:ngm:class:automated-enforcement",
+        "label": "Automated Enforcement"
+      },
+      {
+        "id": "urn:ngm:class:conflict-resolution",
+        "label": "Conflict Resolution"
+      },
+      {
         "id": "urn:ngm:class:contract-enforcement",
         "label": "Contract Enforcement"
       },
@@ -169,14 +172,6 @@
         "label": "E-Contract Arbitration"
       },
       {
-        "id": "urn:ngm:class:automated-enforcement",
-        "label": "Automated Enforcement"
-      },
-      {
-        "id": "urn:ngm:class:conflict-resolution",
-        "label": "Conflict Resolution"
-      },
-      {
         "id": "urn:ngm:class:fair-adjudication",
         "label": "Fair Adjudication"
       },
@@ -185,8 +180,8 @@
         "label": "Participant Protection"
       },
       {
-        "id": "urn:ngm:class:compliance-verification",
-        "label": "Compliance Verification"
+        "id": "urn:ngm:class:accountability",
+        "label": "Accountability"
       }
     ],
     "dependsOn": [
@@ -195,12 +190,12 @@
         "label": "Cryptoeconomic Incentive"
       },
       {
-        "id": "urn:ngm:class:escrow-system",
-        "label": "Escrow"
-      },
-      {
         "id": "urn:ngm:class:dispute-classification-system",
         "label": "Dispute Classification System"
+      },
+      {
+        "id": "urn:ngm:class:escrow-system",
+        "label": "Escrow"
       },
       {
         "id": "urn:ngm:class:legal-framework",
@@ -293,6 +288,10 @@
       {
         "id": "urn:ngm:class:verifiable-credentials",
         "label": "Verifiable Credential"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -335,8 +334,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -351,8 +350,20 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:infra-legal-and-regulatory",
+        "label": "Legal and Regulatory"
+      },
+      {
         "id": "urn:ngm:class:reputation-system",
         "label": "Reputation System"
+      },
+      {
+        "id": "urn:ngm:class:audit-trail",
+        "label": "Audit Trail"
+      },
+      {
+        "id": "urn:ngm:class:consent-management",
+        "label": "Consent Management"
       },
       {
         "id": "urn:ngm:class:compliance-monitoring",
@@ -367,20 +378,8 @@
         "label": "Software Engineering"
       },
       {
-        "id": "urn:ngm:class:audit-trail",
-        "label": "Audit Trail"
-      },
-      {
-        "id": "urn:ngm:class:consent-management",
-        "label": "Consent Management"
-      },
-      {
         "id": "urn:ngm:class:devops",
         "label": "DevOps"
-      },
-      {
-        "id": "urn:ngm:class:edge-computing",
-        "label": "Edge Computing"
       }
     ]
   },

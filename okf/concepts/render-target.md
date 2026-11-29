@@ -9,7 +9,7 @@ maturity: emerging
 quality: 0
 is-a:
   - urn:ngm:class:sc-display-and-rendering
-  - urn:ngm:class:render-pipeline
+  - urn:ngm:class:rendering-pipeline
 uses:
   - urn:ngm:class:gpu-compute
   - urn:ngm:class:compute-shader

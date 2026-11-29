@@ -40,16 +40,16 @@
         "label": "Compute Layer"
       },
       {
-        "id": "urn:ngm:class:cpu",
-        "label": "CPU"
+        "id": "urn:ngm:class:central-processing-unit",
+        "label": "Central Processing Unit"
       },
       {
         "id": "urn:ngm:class:memory-bandwidth",
         "label": "Memory Bandwidth"
       },
       {
-        "id": "urn:ngm:class:network-bandwidth",
-        "label": "Network Bandwidth"
+        "id": "urn:ngm:class:bandwidth",
+        "label": "Bandwidth"
       }
     ],
     "requires": [
@@ -170,12 +170,8 @@
   "inheritedRelations": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:central-processing-unit",
-        "label": "Central Processing Unit"
-      },
-      {
-        "id": "urn:ngm:class:graphics-processing-unit",
-        "label": "Graphics Processing Unit"
+        "id": "urn:ngm:class:gpu",
+        "label": "GPU"
       },
       {
         "id": "urn:ngm:class:memory-subsystem",
@@ -200,6 +196,10 @@
       {
         "id": "urn:ngm:class:cloud-native-applications",
         "label": "Cloud-Native Applications"
+      },
+      {
+        "id": "urn:ngm:class:distributed-computing",
+        "label": "Distributed Computing"
       }
     ],
     "requires": [
@@ -320,6 +320,12 @@
         "label": "Telecollaboration"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:distributed-computing",
@@ -360,8 +366,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -406,8 +412,8 @@
       "label": "AGI Timelines"
     },
     {
-      "slug": "ai-model-development",
-      "label": "AI Model Development"
+      "slug": "ai-development",
+      "label": "AI Development"
     },
     {
       "slug": "open-generative-ai-tools",

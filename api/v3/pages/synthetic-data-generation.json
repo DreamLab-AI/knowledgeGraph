@@ -4,18 +4,18 @@
   "slug": "synthetic-data-generation",
   "public": true,
   "classIri": "urn:ngm:class:synthetic-data-generation",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Synthetic Data Generation is the process of algorithmically producing artificial datasets that statistically mirror real-world distributions without exposing sensitive personal information. Techniques include generative adversarial networks, diffusion models, physics simulation, and rule-based sampling, enabling model training where real data is scarce, private, or costly to label.",
+  "definition": "Synthetic data generation is the production of artificial datasets by a purpose-built model or algorithm, such as a statistical sampler, a deep generative model or a simulator, so that the output can stand in for real data in training, testing, analysis or sharing. It is used where real data is scarce, costly to label, legally restricted or too sensitive to release, and its value depends on how closely the synthetic records preserve the properties that matter while disclosing nothing about real individuals.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:data-engineering",
@@ -88,6 +88,14 @@
       {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
+      },
+      {
+        "id": "urn:ngm:class:robotics-simulation",
+        "label": "Robotics Simulation"
+      },
+      {
+        "id": "urn:ngm:class:sim-to-real-transfer",
+        "label": "Sim-to-Real Transfer"
       }
     ],
     "uses": [
@@ -114,6 +122,14 @@
       {
         "id": "urn:ngm:class:variational-autoencoder",
         "label": "Variational Autoencoder"
+      },
+      {
+        "id": "urn:ngm:class:large-language-model",
+        "label": "Large Language Model"
+      },
+      {
+        "id": "urn:ngm:class:domain-randomisation",
+        "label": "Domain Randomisation"
       }
     ],
     "supports": [
@@ -144,6 +160,18 @@
       {
         "id": "urn:ngm:class:transfer-learning",
         "label": "Transfer Learning"
+      },
+      {
+        "id": "urn:ngm:class:model-collapse",
+        "label": "Model Collapse"
+      },
+      {
+        "id": "urn:ngm:class:anonymisation",
+        "label": "Anonymisation"
+      },
+      {
+        "id": "urn:ngm:class:knowledge-distillation",
+        "label": "Knowledge Distillation"
       }
     ]
   },
@@ -152,11 +180,6 @@
       "id": "urn:ngm:class:data-management",
       "label": "Data Management",
       "slug": "data-management"
-    },
-    {
-      "id": "urn:ngm:class:infrastructure-domain",
-      "label": "Infrastructure Domain",
-      "slug": "infrastructure-domain"
     },
     {
       "id": "urn:ngm:class:infra-data-management",
@@ -225,12 +248,8 @@
         "label": "Data Modelling"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
-      },
-      {
-        "id": "urn:ngm:class:distributed-systems-domain",
-        "label": "Distributed Systems Domain"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:schema-management",
@@ -251,6 +270,10 @@
       {
         "id": "urn:ngm:class:data-centre",
         "label": "Data Center"
+      },
+      {
+        "id": "urn:ngm:class:hardware",
+        "label": "Hardware"
       }
     ],
     "enables": [
@@ -267,10 +290,6 @@
         "label": "Machine Learning"
       },
       {
-        "id": "urn:ngm:class:machine-learning-domain",
-        "label": "Machine Learning Domain"
-      },
-      {
         "id": "urn:ngm:class:real-time-analytics",
         "label": "Real-Time Analytics"
       },
@@ -285,6 +304,10 @@
       {
         "id": "urn:ngm:class:artificial-intelligence",
         "label": "Artificial Intelligence"
+      },
+      {
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
       }
     ],
     "implements": [
@@ -357,6 +380,10 @@
       {
         "id": "urn:ngm:class:object-storage",
         "label": "Object Storage"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -407,8 +434,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -462,16 +489,16 @@
       "label": "AI Video"
     },
     {
-      "slug": "diffusion-models",
-      "label": "Diffusion Models"
+      "slug": "diffusion-model",
+      "label": "Diffusion Model"
     },
     {
       "slug": "fid-benchmark-protocol",
       "label": "FID Benchmark Protocol"
     },
     {
-      "slug": "generative-adversarial-networks",
-      "label": "Generative Adversarial Networks"
+      "slug": "generative-adversarial-network",
+      "label": "Generative Adversarial Network"
     },
     {
       "slug": "procedural-and-hybrid-4-d",
@@ -482,5 +509,37 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "royal-society-synthetic-data",
+      "rel": "reference",
+      "resource": "https://royalsociety.org/-/media/policy/projects/privacy-enhancing-technologies/Synthetic_Data_Survey-24.pdf"
+    },
+    {
+      "id": "nist-sp-800-226",
+      "rel": "standard",
+      "resource": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-226.pdf"
+    },
+    {
+      "id": "vldb-synthetic-tabular",
+      "rel": "reference",
+      "resource": "https://www.vldb.org/pvldb/vol18/p5448-cormode.pdf"
+    },
+    {
+      "id": "wpes-2026-anonymity-claims",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2601.22434"
+    },
+    {
+      "id": "nature-model-collapse",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41586-024-07566-y"
+    },
+    {
+      "id": "nist-pets-testbeds",
+      "rel": "reference",
+      "resource": "https://www.nist.gov/itl/applied-cybersecurity/privacy-engineering/collaboration-space/pets-testbeds"
+    }
+  ]
 }

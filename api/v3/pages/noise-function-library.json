@@ -169,8 +169,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       }
     ],
     "contrastsWith": [
@@ -334,8 +334,8 @@
   ],
   "backlinks": [
     {
-      "slug": "procedural-content-generation",
-      "label": "Procedural Content Generation"
+      "slug": "procedural-generation",
+      "label": "Procedural Generation"
     }
   ],
   "reviewBinding": {

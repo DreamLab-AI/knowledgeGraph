@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "The Khronos Group is an open, member-driven industry consortium founded in January 2000 that creates and maintains royalty-free open standards for graphics, parallel compute, media, and extended reality APIs across heterogeneous hardware platforms. Its portfolio spans OpenGL, Vulkan, OpenCL, OpenXR, glTF, NNEF, WebGL, and SPIR-V, forming the portable API foundation that underpins GPU-accelerated rendering, XR runtimes, and cross-vendor compute across the technology industry. Khronos operates through working groups composed of member companies \u2014 including NVIDIA, AMD, Intel, ARM, Apple, Google, and Meta \u2014 that collaboratively draft, ratify, and publish specifications under open licences with conformance test suites.",
+  "definition": "The Khronos Group is a non-profit, member-funded industry consortium, based in Beaverton, Oregon, that develops royalty-free open standards for 3D graphics, parallel compute, extended reality, 3D asset delivery and machine learning acceleration. It writes specifications and conformance tests rather than products, so that hardware vendors, platform holders and software developers can target one interface across many devices. Its portfolio includes Vulkan, OpenGL, OpenCL, OpenXR, glTF, SPIR-V, WebGL and Slang.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:standardization-bodies",
@@ -54,10 +54,6 @@
       {
         "id": "urn:ngm:class:web-gl",
         "label": "WebGL"
-      },
-      {
-        "id": "urn:ngm:class:gl-tf",
-        "label": "glTF"
       },
       {
         "id": "urn:ngm:class:nnef",
@@ -181,19 +177,34 @@
       "slug": "sc-standards-and-interop"
     },
     {
-      "id": "urn:ngm:class:standards-organization",
-      "label": "Standards Organization",
-      "slug": "standards-organization"
+      "id": "urn:ngm:class:standards-body",
+      "label": "Standards Body",
+      "slug": "standards-body"
     },
     {
-      "id": "urn:ngm:class:ai-governance-and-ethics",
-      "label": "AI Governance and Ethics",
-      "slug": "ai-governance-and-ethics"
+      "id": "urn:ngm:class:infra-legal-and-regulatory",
+      "label": "Legal and Regulatory",
+      "slug": "infra-legal-and-regulatory"
     },
     {
       "id": "urn:ngm:class:spatial-computing",
       "label": "Spatial Computing",
       "slug": "spatial-computing"
+    },
+    {
+      "id": "urn:ngm:class:cat-ai-infrastructure",
+      "label": "AI Infrastructure (Artificial Intelligence)",
+      "slug": "cat-ai-infrastructure"
+    },
+    {
+      "id": "urn:ngm:class:human-computer-interaction",
+      "label": "Human Computer Interaction",
+      "slug": "human-computer-interaction"
+    },
+    {
+      "id": "urn:ngm:class:infrastructure",
+      "label": "Infrastructure",
+      "slug": "infrastructure"
     },
     {
       "id": "urn:ngm:class:ai-research-area",
@@ -204,11 +215,6 @@
       "id": "urn:ngm:class:artificial-intelligence",
       "label": "Artificial Intelligence",
       "slug": "artificial-intelligence"
-    },
-    {
-      "id": "urn:ngm:class:human-computer-interaction",
-      "label": "Human Computer Interaction",
-      "slug": "human-computer-interaction"
     }
   ],
   "inheritedRelations": {
@@ -238,7 +244,7 @@
         "label": "glTF (3D File Format)"
       },
       {
-        "id": "urn:ngm:class:open-usd",
+        "id": "urn:ngm:class:universal-scene-description",
         "label": "OpenUSD"
       },
       {
@@ -247,6 +253,14 @@
       }
     ],
     "requires": [
+      {
+        "id": "urn:ngm:class:consensus-process",
+        "label": "Consensus Process"
+      },
+      {
+        "id": "urn:ngm:class:intellectual-property-licence-instrument",
+        "label": "Intellectual Property Licensing"
+      },
       {
         "id": "urn:ngm:class:depth-sensing",
         "label": "Depth Sensing"
@@ -264,20 +278,12 @@
         "label": "Sensor Fusion"
       },
       {
-        "id": "urn:ngm:class:computational-infrastructure",
-        "label": "Computational Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:neural-network",
-        "label": "Neural Network"
-      },
-      {
-        "id": "urn:ngm:class:training-data",
-        "label": "Training Data"
-      },
-      {
         "id": "urn:ngm:class:cognitive-science",
         "label": "Cognitive Science"
+      },
+      {
+        "id": "urn:ngm:class:user-research",
+        "label": "User Research"
       }
     ],
     "enables": [
@@ -286,8 +292,20 @@
         "label": "Technology Interoperability"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
+      },
+      {
+        "id": "urn:ngm:class:vendor-neutrality",
+        "label": "Vendor Neutrality"
+      },
+      {
+        "id": "urn:ngm:class:compliance-verification",
+        "label": "Compliance Verification"
+      },
+      {
+        "id": "urn:ngm:class:privacy-framework",
+        "label": "Privacy Framework"
       },
       {
         "id": "urn:ngm:class:digital-twin",
@@ -300,27 +318,37 @@
       {
         "id": "urn:ngm:class:metaverse",
         "label": "Metaverse"
+      }
+    ],
+    "dependsOn": [
+      {
+        "id": "urn:ngm:class:stakeholder-participation",
+        "label": "Stakeholder Participation"
       },
       {
-        "id": "urn:ngm:class:scene-understanding",
-        "label": "Scene Understanding"
-      },
-      {
-        "id": "urn:ngm:class:autonomous-system",
-        "label": "Autonomous System"
-      },
-      {
-        "id": "urn:ngm:class:decision-support",
-        "label": "Decision Support"
+        "id": "urn:ngm:class:technical-expertise",
+        "label": "Technical Expertise"
       }
     ],
     "implements": [
       {
         "id": "urn:ngm:class:artificial-intelligence",
         "label": "Artificial Intelligence"
+      },
+      {
+        "id": "urn:ngm:class:open-governance",
+        "label": "Open Governance"
       }
     ],
     "contrastsWith": [
+      {
+        "id": "urn:ngm:class:de-facto-standard",
+        "label": "De Facto Standard"
+      },
+      {
+        "id": "urn:ngm:class:proprietary-specification",
+        "label": "Proprietary Specification"
+      },
       {
         "id": "urn:ngm:class:pervasive-computing",
         "label": "Pervasive Computing"
@@ -328,12 +356,28 @@
       {
         "id": "urn:ngm:class:autonomous-agent",
         "label": "Autonomous Agent"
+      },
+      {
+        "id": "urn:ngm:class:application-layer",
+        "label": "Application Layer"
       }
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:standards-organization",
-        "label": "Standards Organization"
+        "id": "urn:ngm:class:standards-body",
+        "label": "Standards Body"
+      },
+      {
+        "id": "urn:ngm:class:ai-safety-framework",
+        "label": "AI Safety Framework"
+      },
+      {
+        "id": "urn:ngm:class:blockchain-protocol",
+        "label": "Blockchain Protocol"
+      },
+      {
+        "id": "urn:ngm:class:spatial-computing",
+        "label": "Spatial Computing Standard"
       },
       {
         "id": "urn:ngm:class:3-d-reconstruction",
@@ -350,18 +394,6 @@
       {
         "id": "urn:ngm:class:extended-reality-xr",
         "label": "Extended Reality (XR)"
-      },
-      {
-        "id": "urn:ngm:class:geodesy",
-        "label": "Geodesy"
-      },
-      {
-        "id": "urn:ngm:class:gesture-recognition",
-        "label": "Gesture Recognition"
-      },
-      {
-        "id": "urn:ngm:class:location-based-service",
-        "label": "Location Based Service"
       }
     ],
     "uses": [
@@ -400,12 +432,36 @@
     ],
     "supports": [
       {
+        "id": "urn:ngm:class:api-specification",
+        "label": "API Specification"
+      },
+      {
+        "id": "urn:ngm:class:data-format",
+        "label": "Data Format"
+      },
+      {
+        "id": "urn:ngm:class:protocol-specification",
+        "label": "Protocol Specification"
+      },
+      {
         "id": "urn:ngm:class:ai-ethics",
         "label": "AI Ethics"
       },
       {
         "id": "urn:ngm:class:explainable-ai",
         "label": "Explainable AI"
+      },
+      {
+        "id": "urn:ngm:class:fault-tolerance",
+        "label": "Fault Tolerance"
+      },
+      {
+        "id": "urn:ngm:class:high-availability",
+        "label": "High Availability"
+      },
+      {
+        "id": "urn:ngm:class:scalability",
+        "label": "Scalability"
       }
     ],
     "standardizedBy": [
@@ -420,6 +476,28 @@
       {
         "id": "urn:ngm:class:web-xr",
         "label": "WebXR"
+      },
+      {
+        "id": "urn:ngm:class:iso-iec",
+        "label": "ISO/IEC"
+      },
+      {
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
+      }
+    ],
+    "partOf": [
+      {
+        "id": "urn:ngm:class:governance",
+        "label": "Governance"
+      },
+      {
+        "id": "urn:ngm:class:governance-ecosystem",
+        "label": "Governance Ecosystem"
+      },
+      {
+        "id": "urn:ngm:class:regulatory-framework",
+        "label": "Regulatory Framework"
       }
     ],
     "relatedTo": [
@@ -436,24 +514,24 @@
         "label": "Universal Scene Description"
       },
       {
-        "id": "urn:ngm:class:web-standards",
-        "label": "Web Standards"
+        "id": "urn:ngm:class:ai-governance-and-ethics",
+        "label": "AI Governance and Ethics"
       },
       {
-        "id": "urn:ngm:class:world-wide-web-consortium",
-        "label": "World Wide Web Consortium"
+        "id": "urn:ngm:class:certification-scheme",
+        "label": "Certification Scheme"
       },
       {
-        "id": "urn:ngm:class:accountability",
-        "label": "Accountability"
+        "id": "urn:ngm:class:governance",
+        "label": "Governance Institution"
       },
       {
-        "id": "urn:ngm:class:ai-governance-framework",
-        "label": "AI Governance Framework"
+        "id": "urn:ngm:class:industry-consortium",
+        "label": "Industry Consortium"
       },
       {
-        "id": "urn:ngm:class:ai-transparency-framework",
-        "label": "Ai Transparency Framework"
+        "id": "urn:ngm:class:policy-framework",
+        "label": "Policy Framework"
       }
     ]
   },
@@ -516,5 +594,112 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://en.wikipedia-on-ipfs.org/wiki/Khronos_Group"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.khronos.org/news/press/opengl_arb_to_pass_control_of_opengl_specification_to_khronos_group"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.khronos.org/news/press/apple_dell_google_and_others_join_the_khronos_group"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.khronos.org/events/highlights/siggraph-2026"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.khronos.org/machine-learning"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://factrail.ai/organizations/khronos-group"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.khronos.org/news/press/the-khronos-group-establishes-european-entity"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.khronos.org/news/press/khronos-streamlines-development-and-deployment-of-gpu-accelerated-applications-with-vulkan-1.4"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://www.khronos.org/blog/vulkan-introduces-roadmap-2026-and-new-descriptor-heap-extension"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.khronos.org/news/categories/c63/P60"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.khronos.org/"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://www.khronos.org/news/press/khronos-releases-openxr-1.1-to-further-streamline-cross-platform-xr-development"
+    },
+    {
+      "id": "13",
+      "rel": "standard",
+      "resource": "https://www.khronos.org/blog/openxr-spatial-entities-extensions-released-for-developer-feedback"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.khronos.org/blog/khronos-at-siggraph-2026"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.khronos.org/news/press/"
+    },
+    {
+      "id": "16",
+      "rel": "standard",
+      "resource": "https://www.khronos.org/blog/introducing-gltf-2.1-with-complex-scenes"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.khronos.org/events/gltf-2.1-town-hall"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.khronos.org/events/highlights/awe-2026"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.khronos.org/news/tags/tag/slang"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.khronos.org/assets/uploads/developers/presentations/ML_Council_Accelerating_AI.pdf"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.khronos.org/news/archives/P15"
+    }
+  ]
 }

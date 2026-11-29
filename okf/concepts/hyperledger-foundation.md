@@ -19,8 +19,8 @@ enables:
   - urn:ngm:class:permissioned-blockchain
   - urn:ngm:class:self-sovereign-identity
 implements:
-  - urn:ngm:class:distributed-ledger-technology
-  - urn:ngm:class:smart-contracts
+  - urn:ngm:class:distributed-ledger
+  - urn:ngm:class:smart-contract
 contrastsWith:
   - urn:ngm:class:ethereum
   - urn:ngm:class:r3-corda

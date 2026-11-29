@@ -19,7 +19,7 @@ enables:
 implements:
   - urn:ngm:class:voice-user-interface
 uses:
-  - urn:ngm:class:speech-recognition
+  - urn:ngm:class:automatic-speech-recognition
   - urn:ngm:class:speech-synthesis
   - urn:ngm:class:large-language-model
   - urn:ngm:class:natural-language-processing

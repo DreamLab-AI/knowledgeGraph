@@ -3,8 +3,8 @@ okf_version: "0.2"
 type: Class
 title: CodeFormer
 resource: urn:ngm:class:code-former
-domain: ai
-description: CodeFormer is a Transformer-based blind face restoration model that combines a discrete codebook prior — learned via a vector-quantised autoencoder — with a controllable fidelity-quality trade-off mechanism, allowing it to recover high-quality facial details from severely degraded inputs such as low-resolution, compressed, or heavily noisy images. Unlike earlier GAN-based restoration approaches, C
+domain: artificial-intelligence
+description: "CodeFormer is a blind face restoration model from S-Lab at Nanyang Technological University, presented at NeurIPS 2022. It recasts restoration of severely degraded face images as code prediction: a Transformer selects entries from a discrete codebook of high-quality facial features learned in advance, and a decoder renders them as a sharp face. A single adjustable weight trades visual quality agai"
 maturity: established
 quality: 0.9
 is-a:
@@ -16,7 +16,7 @@ is-a:
   - urn:ngm:class:face-recognition
 hasPart:
   - urn:ngm:class:vector-quantization
-  - urn:ngm:class:transformer
+  - urn:ngm:class:transformer-architecture
   - urn:ngm:class:convolutional-neural-network
   - urn:ngm:class:codebook-prior
   - urn:ngm:class:fidelity-weight-controller
@@ -70,7 +70,7 @@ uses:
   - urn:ngm:class:diffusion-transformer
   - urn:ngm:class:image-processing
   - urn:ngm:class:vector-quantization
-  - urn:ngm:class:transformer
+  - urn:ngm:class:transformer-architecture
   - urn:ngm:class:convolutional-neural-network
   - urn:ngm:class:loss-function
   - urn:ngm:class:self-attention
@@ -103,9 +103,9 @@ relatedTo:
   - urn:ngm:class:esrgan
   - urn:ngm:class:image-classification
   - urn:ngm:class:object-detection
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:47:38Z"}
 ---
 
 # CodeFormer
 
-CodeFormer is a Transformer-based blind face restoration model that combines a discrete codebook prior — learned via a vector-quantised autoencoder — with a controllable fidelity-quality trade-off mechanism, allowing it to recover high-quality facial details from severely degraded inputs such as low-resolution, compressed, or heavily noisy images. Unlike earlier GAN-based restoration approaches, CodeFormer's codebook provides rich, semantically plausible facial priors that guide reconstruction without requiring clean reference images, and its fidelity weight parameter lets users tune the balance between realism and fidelity to the original degraded input. The model generalises to face enhancement tasks in AI-generated images, old photo restoration, and video face restoration.
+CodeFormer is a blind face restoration model from S-Lab at Nanyang Technological University, presented at NeurIPS 2022. It recasts restoration of severely degraded face images as code prediction: a Transformer selects entries from a discrete codebook of high-quality facial features learned in advance, and a decoder renders them as a sharp face. A single adjustable weight trades visual quality against fidelity to the degraded input. Code and weights are released under a non-commercial licence.

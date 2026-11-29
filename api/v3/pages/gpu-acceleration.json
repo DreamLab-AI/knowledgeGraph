@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "GPU Acceleration is the use of graphics processing units to perform general-purpose computational workloads in a massively parallel fashion, exploiting thousands of shader cores arranged in a single-instruction-multiple-data (SIMD) architecture to achieve throughput orders of magnitude beyond conventional CPUs for data-parallel tasks such as matrix multiplication and tensor contraction. It is the dominant execution paradigm for training and inference in modern deep learning, scientific simulation, and real-time rendering pipelines. The programming model is exposed through vendor APIs such as CUDA and ROCm, as well as cross-platform standards including OpenCL and SYCL. Hierarchical parallelism \u2014 threads grouped into warps, warps into thread blocks, blocks into grids dispatched across streaming multiprocessors \u2014 enables fine-grained exploitation of data parallelism at every level of the memory hierarchy.",
+  "definition": "GPU acceleration is the use of graphics processing units to run general-purpose, data-parallel computation, offloading work such as matrix multiplication, simulation and rendering from a host CPU to thousands of parallel arithmetic units backed by high-bandwidth memory. It is the dominant execution model for training and serving modern machine-learning systems and is widely used in scientific computing, graphics and cryptographic workloads.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:hardware-acceleration",
@@ -78,10 +78,6 @@
       {
         "id": "urn:ngm:class:large-language-model",
         "label": "Large Language Model"
-      },
-      {
-        "id": "urn:ngm:class:ray-tracing",
-        "label": "Real-Time Ray Tracing"
       }
     ],
     "dependsOn": [
@@ -255,16 +251,16 @@
         "label": "Network Infrastructure"
       },
       {
-        "id": "urn:ngm:class:networking-infrastructure",
-        "label": "Networking Infrastructure"
-      },
-      {
         "id": "urn:ngm:class:storage-infrastructure",
         "label": "Storage Infrastructure"
       },
       {
         "id": "urn:ngm:class:display-hardware",
         "label": "Display Hardware"
+      },
+      {
+        "id": "urn:ngm:class:foveated-rendering",
+        "label": "Foveated Rendering"
       }
     ],
     "requires": [
@@ -475,8 +471,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -517,12 +513,8 @@
   "wikilinks": [],
   "backlinks": [
     {
-      "slug": "ai-inference",
-      "label": "AI Inference"
-    },
-    {
-      "slug": "ai-model-development",
-      "label": "AI Model Development"
+      "slug": "ai-development",
+      "label": "AI Development"
     },
     {
       "slug": "ai-model-inference-engine",
@@ -533,8 +525,8 @@
       "label": "Action Space"
     },
     {
-      "slug": "audio-signal-processing",
-      "label": "Audio Signal Processing"
+      "slug": "audio-processing",
+      "label": "Audio Processing"
     },
     {
       "slug": "audio-synthesis",
@@ -565,8 +557,16 @@
       "label": "External AI Harness"
     },
     {
+      "slug": "inference",
+      "label": "Inference"
+    },
+    {
       "slug": "internal-ai-harness",
       "label": "Internal AI Harness"
+    },
+    {
+      "slug": "numpyro",
+      "label": "NumPyro"
     },
     {
       "slug": "segmentation-and-identification",
@@ -577,5 +577,57 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://papers.nips.cc/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://docs.nvidia.com/cuda/archive/13.0.0/cuda-toolkit-release-notes/"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.nvidia.com/en-us/data-center/vera-rubin-nvl72.md"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://wccftech.com/nvidia-official-statement-on-vera-rubin-spec-change/"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://developer.nvidia.com/blog/inside-the-nvidia-rubin-platform-six-new-chips-one-ai-supercomputer/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://newsroom.amd.com/news/aai-2026-mi400-instinct-update/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://newsroom.amd.com/news/amd-advances-instinct-mi400-series-ai-scientific-computing/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.amd.com/en/blogs/2025/rocm7-supercharging-ai-and-hpc-infrastructure.html"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.theregister.com/on-prem/2026/01/14/us-gpu-export-rules-put-chinese-buyers-last/5071762"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://ir.amd.com/news-events/press-releases/detail/1294/aai-2026-amd-delivers-full-stack-compute-for-the-agentic-ai-era"
+    }
+  ]
 }

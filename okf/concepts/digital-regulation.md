@@ -4,7 +4,7 @@ type: Class
 title: Digital Regulation
 resource: urn:ngm:class:digital-regulation
 domain: governance
-description: Digital Regulation is the body of law, policy instruments, technical standards, and enforcement mechanisms that govern the development, deployment, operation, and use of digital technologies — including artificial intelligence systems, online platforms, data-driven services, and digital communications infrastructure. It addresses algorithmic accountability, platform liability, data sovereignty, co
+description: Digital Regulation is the body of statute, regulatory instruments, technical standards and enforcement practice that governs how digital technologies are built, deployed and used, including online platforms, personal-data processing, cybersecurity, crypto-assets and artificial intelligence. It combines ex ante duties with ex post enforcement across supranational, national and sector layers, and ai
 maturity: emerging
 quality: 0.72
 is-a:
@@ -42,11 +42,10 @@ relatedTo:
   - urn:ngm:class:ai-ethics
   - urn:ngm:class:privacy
   - urn:ngm:class:cybersecurity
-  - urn:ngm:class:intellectual-property-rights-framework
-  - urn:ngm:class:intellectual-property
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:intellectual-property-rights
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:09:53Z"}
 ---
 
 # Digital Regulation
 
-Digital Regulation is the body of law, policy instruments, technical standards, and enforcement mechanisms that govern the development, deployment, operation, and use of digital technologies — including artificial intelligence systems, online platforms, data-driven services, and digital communications infrastructure. It addresses algorithmic accountability, platform liability, data sovereignty, content moderation obligations, cybersecurity requirements, and cross-border regulatory harmonisation, aiming to balance innovation incentives with fundamental rights protections, market competition, and public safety objectives. Digital Regulation operates across multiple jurisdictional layers — supranational, national, and sector-specific — and increasingly relies on regulatory sandboxes, conformity assessments, and co-regulatory models that involve both government bodies and industry stakeholders. Its scope has expanded rapidly with the proliferation of AI, cloud computing, and large-scale data ecosystems, making it a central mechanism for translating societal values into enforceable technical and operational constraints.
+Digital Regulation is the body of statute, regulatory instruments, technical standards and enforcement practice that governs how digital technologies are built, deployed and used, including online platforms, personal-data processing, cybersecurity, crypto-assets and artificial intelligence. It combines ex ante duties with ex post enforcement across supranational, national and sector layers, and aims to reconcile innovation with fundamental rights, competition and public safety.

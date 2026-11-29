@@ -10,7 +10,7 @@ quality: 0.8
 is-a:
   - urn:ngm:class:inclusive-design
 uses:
-  - urn:ngm:class:speech-recognition
+  - urn:ngm:class:automatic-speech-recognition
   - urn:ngm:class:natural-language-processing
 supports:
   - urn:ngm:class:assistive-technology-integration

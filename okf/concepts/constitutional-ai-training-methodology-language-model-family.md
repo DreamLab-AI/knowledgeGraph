@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Constitutional AI Language Model Family
 resource: urn:ngm:class:constitutional-ai-training-methodology-language-model-family
-domain: ai
+domain: artificial-intelligence
 description: Anthropic Claude is a family of large language models developed by Anthropic PBC, designed around Constitutional AI principles that prioritise safety, helpfulness, and honesty. The model series spans Claude Instant, Claude 2, Claude 3 (Haiku, Sonnet, Opus), and Claude 3.5, with each generation advancing reasoning, coding, and multilingual capabilities. Claude is distinguished by its long context w
 maturity: established
 quality: 0.8

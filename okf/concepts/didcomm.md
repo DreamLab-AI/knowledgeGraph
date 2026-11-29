@@ -8,7 +8,7 @@ description: DIDComm (Decentralised Identifier Communication) is a secure, priva
 maturity: established
 quality: 0.72
 is-a:
-  - urn:ngm:class:decentralized-identity-did
+  - urn:ngm:class:decentralised-identity
 requires:
   - urn:ngm:class:did-resolver
   - urn:ngm:class:end-to-end-encryption
@@ -31,10 +31,10 @@ uses:
   - urn:ngm:class:did-resolution
 standardizedBy:
   - urn:ngm:class:decentralized-identity-foundation
-  - urn:ngm:class:w3-c-did-core
+  - urn:ngm:class:w3-c-did
 relatedTo:
   - urn:ngm:class:self-sovereign-identity
-  - urn:ngm:class:w3-c-did-core
+  - urn:ngm:class:w3-c-did
   - urn:ngm:class:decentralized-identity-foundation
   - urn:ngm:class:hyperledger-aries
   - urn:ngm:class:json-web-encryption

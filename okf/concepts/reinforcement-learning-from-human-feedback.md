@@ -4,7 +4,7 @@ type: Class
 title: Reinforcement Learning from Human Feedback
 resource: urn:ngm:class:reinforcement-learning-from-human-feedback
 domain: machine-learning
-description: A technique for aligning language models with human preferences by training a reward model from human rankings of outputs and using reinforcement learning (typically PPO) to optimise the policy towards maximising predicted human preference. RLHF enables models to learn complex alignment objectives that are difficult to specify explicitly, forming a three-stage pipeline of supervised fine-tuning, r
+description: Reinforcement learning from human feedback (RLHF) is a post-training method that aligns a model with human preferences by learning a reward signal from human judgements, usually rankings of alternative outputs, and then optimising the model against that signal with reinforcement learning. It was developed for control tasks and then adopted for language models, where it turned raw pretrained system
 maturity: emerging
 quality: 0.72
 is-a:
@@ -40,9 +40,8 @@ uses:
   - urn:ngm:class:pairwise-comparison
   - urn:ngm:class:policy-gradient-methods
   - urn:ngm:class:large-language-model
-  - urn:ngm:class:kl-divergence
+  - urn:ngm:class:kullback-leibler-divergence
   - urn:ngm:class:preference-data
-  - urn:ngm:class:human-annotation
   - urn:ngm:class:human-annotation
 supports:
   - urn:ngm:class:constitutional-ai
@@ -56,11 +55,9 @@ relatedTo:
   - urn:ngm:class:human-in-the-loop
   - urn:ngm:class:constitutional-ai
   - urn:ngm:class:policy-gradient-methods
-  - urn:ngm:class:policy-gradient-methods
-  - urn:ngm:class:instructgpt
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Reinforcement Learning from Human Feedback
 
-A technique for aligning language models with human preferences by training a reward model from human rankings of outputs and using reinforcement learning (typically PPO) to optimise the policy towards maximising predicted human preference. RLHF enables models to learn complex alignment objectives that are difficult to specify explicitly, forming a three-stage pipeline of supervised fine-tuning, reward model training, and RL optimisation.
+Reinforcement learning from human feedback (RLHF) is a post-training method that aligns a model with human preferences by learning a reward signal from human judgements, usually rankings of alternative outputs, and then optimising the model against that signal with reinforcement learning. It was developed for control tasks and then adopted for language models, where it turned raw pretrained systems into instruction-following assistants. Since 2024 its components have been simplified, replaced or supplemented by direct preference optimisation, AI feedback and verifiable rewards.

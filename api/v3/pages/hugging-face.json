@@ -36,20 +36,12 @@
         "label": "Diffusers Library"
       },
       {
-        "id": "urn:ngm:class:hugging-face-hub",
+        "id": "urn:ngm:class:hugging-face-model-hub",
         "label": "HuggingFace Hub"
       },
       {
         "id": "urn:ngm:class:parameter-efficient-fine-tuning",
         "label": "Parameter-Efficient Fine-Tuning"
-      },
-      {
-        "id": "urn:ngm:class:hugging-face-diffusers",
-        "label": "Diffusers Library"
-      },
-      {
-        "id": "urn:ngm:class:hugging-face-hub",
-        "label": "Hugging Face Hub"
       }
     ],
     "requires": [
@@ -114,14 +106,6 @@
       {
         "id": "urn:ngm:class:ai-model-card",
         "label": "Model Card"
-      },
-      {
-        "id": "urn:ngm:class:py-torch",
-        "label": "PyTorch"
-      },
-      {
-        "id": "urn:ngm:class:ai-model-card",
-        "label": "Model Card"
       }
     ],
     "supports": [
@@ -160,10 +144,6 @@
       {
         "id": "urn:ngm:class:responsible-ai",
         "label": "Responsible AI"
-      },
-      {
-        "id": "urn:ngm:class:hugging-face-model-hub",
-        "label": "Model Hub"
       }
     ]
   },
@@ -286,8 +266,8 @@
         "label": "Cloud Computing"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:orchestration",
@@ -386,6 +366,10 @@
       {
         "id": "urn:ngm:class:serverless-architecture",
         "label": "Serverless Computing"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -436,8 +420,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -486,6 +470,10 @@
       "label": "AUTOMATIC1111 WebUI"
     },
     {
+      "slug": "bertscore",
+      "label": "BERTScore"
+    },
+    {
       "slug": "checkpoints",
       "label": "Checkpoints"
     },
@@ -494,20 +482,44 @@
       "label": "comfyui manager"
     },
     {
+      "slug": "cross-encoder",
+      "label": "Cross-Encoder"
+    },
+    {
       "slug": "lo-ra-do-ra-etc",
-      "label": "LoRA DoRA etc"
+      "label": "Low-Rank Adaptation Variants"
+    },
+    {
+      "slug": "midas-depth-estimation",
+      "label": "MiDaS Depth Estimation"
+    },
+    {
+      "slug": "openvino",
+      "label": "OpenVINO"
     },
     {
       "slug": "prime-intellect",
       "label": "Prime Intellect"
     },
     {
+      "slug": "proprietary-ai",
+      "label": "Proprietary AI"
+    },
+    {
+      "slug": "synthid",
+      "label": "SynthID"
+    },
+    {
       "slug": "training-and-fine-tuning",
       "label": "Training and fine tuning"
     },
     {
-      "slug": "transformer",
-      "label": "Transformer"
+      "slug": "transformer-architecture",
+      "label": "Transformer Architecture"
+    },
+    {
+      "slug": "zero-redundancy-optimiser",
+      "label": "ZeRO Redundancy Optimiser"
     }
   ],
   "reviewBinding": {

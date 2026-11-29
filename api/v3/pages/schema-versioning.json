@@ -88,8 +88,8 @@
         "label": "API Versioning"
       },
       {
-        "id": "urn:ngm:class:data-serialization",
-        "label": "Data Serialization"
+        "id": "urn:ngm:class:serialisation",
+        "label": "Serialisation"
       }
     ],
     "standardizedBy": [],
@@ -437,6 +437,10 @@
         "label": "MLOps"
       },
       {
+        "id": "urn:ngm:class:regulatory-compliance",
+        "label": "Regulatory Compliance"
+      },
+      {
         "id": "urn:ngm:class:reproducibility",
         "label": "Reproducibility"
       },
@@ -451,10 +455,6 @@
       {
         "id": "urn:ngm:class:machine-learning",
         "label": "Machine Learning"
-      },
-      {
-        "id": "urn:ngm:class:ai-infrastructure",
-        "label": "AI Infrastructure"
       }
     ],
     "standardizedBy": [
@@ -487,8 +487,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [

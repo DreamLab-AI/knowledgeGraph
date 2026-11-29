@@ -9,7 +9,7 @@ maturity: draft
 quality: 0.35
 is-a:
   - urn:ngm:class:sc-standards-and-interop
-  - urn:ngm:class:technical-standards
+  - urn:ngm:class:technical-standard
 requires:
   - urn:ngm:class:format-compliance
   - urn:ngm:class:conversion-tools

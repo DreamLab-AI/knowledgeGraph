@@ -12,13 +12,12 @@ is-a:
 requires:
   - urn:ngm:class:ordinals
   - urn:ngm:class:bitcoin-proof-of-work-protocol
-  - urn:ngm:class:seg-wit
+  - urn:ngm:class:segregated-witness
   - urn:ngm:class:taproot
 enables:
   - urn:ngm:class:fungible-token
   - urn:ngm:class:minting
   - urn:ngm:class:decentralised-exchange
-  - urn:ngm:class:minting
 dependsOn:
   - urn:ngm:class:ordinals-indexer
   - urn:ngm:class:bitcoin-node
@@ -30,19 +29,17 @@ contrastsWith:
 bridgesTo:
   - urn:ngm:class:decentralised-finance
   - urn:ngm:class:tokenization
-  - urn:ngm:class:tokenization
 uses:
   - urn:ngm:class:json
   - urn:ngm:class:satoshi
   - urn:ngm:class:inscription
   - urn:ngm:class:utxo-model
-  - urn:ngm:class:json
 partOf:
   - urn:ngm:class:bitcoin
 relatedTo:
-  - urn:ngm:class:non-fungible-token
+  - urn:ngm:class:nft
   - urn:ngm:class:digital-asset
-  - urn:ngm:class:layer-2-protocol
+  - urn:ngm:class:layer2
   - urn:ngm:class:mempool
   - urn:ngm:class:bitcoin-script
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}

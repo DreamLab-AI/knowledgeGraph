@@ -4,7 +4,7 @@ type: Class
 title: Pneumatic Actuator
 resource: urn:ngm:class:pneumatic-actuator
 domain: robotics
-description: PneumaticActuator is a mechanical device that converts compressed-air energy into controlled mechanical motion — linear (cylinders, bellows), rotary (vane motors, semi-rotary actuators), or contractile (McKibben muscles, fibre-reinforced elastomers, Festo fluidic muscles) — and serves as the prim...
+description: A pneumatic actuator is a device that converts the energy of compressed gas, almost always air, into mechanical motion or force. Linear cylinders, rotary and vane drives, inflatable bellows, braided artificial muscles and moulded elastomer chambers all belong to the family. Pneumatic actuators dominate low-cost industrial automation because air is clean, fast and spark-free at the point of use. Th
 maturity: established
 quality: 0.52
 is-a:
@@ -22,7 +22,6 @@ hasPart:
   - urn:ngm:class:pressure-regulator
   - urn:ngm:class:proportional-valve
   - urn:ngm:class:pneumatic-cylinder
-  - urn:ngm:class:mckibben-muscle
   - urn:ngm:class:air-supply-system
   - urn:ngm:class:elastomeric-chamber
   - urn:ngm:class:fibre-reinforcement
@@ -39,9 +38,6 @@ enables:
   - urn:ngm:class:safe-human-robot-interaction
   - urn:ngm:class:locomotion
   - urn:ngm:class:human-robot-interaction
-  - urn:ngm:class:safe-human-robot-interaction
-  - urn:ngm:class:robotic-grasping
-  - urn:ngm:class:locomotion
   - urn:ngm:class:hazardous-environment-operation
   - urn:ngm:class:explosion-proof-actuation
 dependsOn:
@@ -56,7 +52,6 @@ implements:
   - urn:ngm:class:mckibben-muscle-mechanics
   - urn:ngm:class:pneunet-architecture
   - urn:ngm:class:fibre-reinforced-elastomer-actuation
-  - urn:ngm:class:iso
   - urn:ngm:class:iso-6432-standard
   - urn:ngm:class:fluidic-muscle-principle
 contrastsWith:
@@ -72,7 +67,6 @@ uses:
   - urn:ngm:class:compressed-air
   - urn:ngm:class:elastomeric-materials
   - urn:ngm:class:carbon-fibre-reinforcement
-  - urn:ngm:class:proportional-control
   - urn:ngm:class:festo-fluidic-muscle
   - urn:ngm:class:smc-cylinders
   - urn:ngm:class:parker-hannifin
@@ -92,17 +86,13 @@ supports:
   - urn:ngm:class:medical-robotics
   - urn:ngm:class:pick-and-place
   - urn:ngm:class:industrial-automation
-  - urn:ngm:class:pick-and-place
-  - urn:ngm:class:exoskeleton
   - urn:ngm:class:soft-gripper-systems
 standardizedBy:
   - urn:ngm:class:emc-standard
   - urn:ngm:class:iso
-  - urn:ngm:class:iso
   - urn:ngm:class:iso-6432
   - urn:ngm:class:iso-4414-pneumatic-fluid-power
   - urn:ngm:class:nfpa-t3-21-3
-  - urn:ngm:class:emc-standard
 partOf:
   - urn:ngm:class:soft-robotics
   - urn:ngm:class:fluid-power
@@ -114,10 +104,7 @@ relatedTo:
   - urn:ngm:class:robot-compliance
   - urn:ngm:class:soft-matter-physics
   - urn:ngm:class:fluidic-logic
-  - urn:ngm:class:actuator
-  - urn:ngm:class:compliant-mechanism
   - urn:ngm:class:mckibben-muscle
-  - urn:ngm:class:soft-robotics
   - urn:ngm:class:fluidic-elastomers
   - urn:ngm:class:pneunet
   - urn:ngm:class:pneumatic-cylinder
@@ -147,9 +134,9 @@ relatedTo:
   - urn:ngm:class:ucl-hawkes-group
   - urn:ngm:class:norgren-imi-precision-engineering
   - urn:ngm:class:amrc-sheffield
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:00:54Z"}
 ---
 
 # Pneumatic Actuator
 
-PneumaticActuator is a mechanical device that converts compressed-air energy into controlled mechanical motion — linear (cylinders, bellows), rotary (vane motors, semi-rotary actuators), or contractile (McKibben muscles, fibre-reinforced elastomers, Festo fluidic muscles) — and serves as the prim...
+A pneumatic actuator is a device that converts the energy of compressed gas, almost always air, into mechanical motion or force. Linear cylinders, rotary and vane drives, inflatable bellows, braided artificial muscles and moulded elastomer chambers all belong to the family. Pneumatic actuators dominate low-cost industrial automation because air is clean, fast and spark-free at the point of use. Their compressible working fluid also gives them natural compliance, which has made them central to soft robotics.

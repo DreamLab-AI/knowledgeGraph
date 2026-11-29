@@ -4,7 +4,7 @@ type: Class
 title: Documentation Generation
 resource: urn:ngm:class:documentation-generation
 domain: artificial-intelligence
-description: Documentation Generation is the automated production of human-readable technical documentation—API references, code comments, user guides, and release notes—using large language models and natural language generation pipelines. By coupling static analysis, code execution traces, and prompt engineering, these systems reduce the documentation burden on developers while improving consistency and cove
+description: "Documentation generation is the automated production of technical documentation from software artefacts such as source code, API specifications, commit histories and configuration. Modern systems combine syntactic parsing and program analysis with a [[Large Language Model]] that drafts docstrings, API references, release notes and repository-level guides. The aim is to keep documentation complete "
 maturity: established
 quality: 0.8
 is-a:
@@ -37,7 +37,7 @@ enables:
   - urn:ngm:class:api-discoverability
   - urn:ngm:class:agentic-code-generation
 dependsOn:
-  - urn:ngm:class:transformer
+  - urn:ngm:class:transformer-architecture
   - urn:ngm:class:natural-language-processing
   - urn:ngm:class:code-generation
   - urn:ngm:class:tokenization
@@ -63,7 +63,7 @@ uses:
   - urn:ngm:class:large-language-model
   - urn:ngm:class:text-generation
   - urn:ngm:class:code-generation
-  - urn:ngm:class:transformer
+  - urn:ngm:class:transformer-architecture
   - urn:ngm:class:abstract-syntax-tree
   - urn:ngm:class:static-analysis
   - urn:ngm:class:retrieval-augmented-generation
@@ -89,7 +89,6 @@ partOf:
 relatedTo:
   - urn:ngm:class:software-engineering
   - urn:ngm:class:language-modeling
-  - urn:ngm:class:generative-ai
   - urn:ngm:class:code-generation
   - urn:ngm:class:program-synthesis
   - urn:ngm:class:software-testing
@@ -97,9 +96,9 @@ relatedTo:
   - urn:ngm:class:knowledge-extraction
   - urn:ngm:class:program-comprehension
   - urn:ngm:class:information-retrieval
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:12:19Z"}
 ---
 
 # Documentation Generation
 
-Documentation Generation is the automated production of human-readable technical documentation—API references, code comments, user guides, and release notes—using large language models and natural language generation pipelines. By coupling static analysis, code execution traces, and prompt engineering, these systems reduce the documentation burden on developers while improving consistency and coverage.
+Documentation generation is the automated production of technical documentation from software artefacts such as source code, API specifications, commit histories and configuration. Modern systems combine syntactic parsing and program analysis with a [[Large Language Model]] that drafts docstrings, API references, release notes and repository-level guides. The aim is to keep documentation complete and current as code changes, and to serve readers that are increasingly software agents rather than people.

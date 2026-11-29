@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "The Online Safety Act 2023 is a landmark piece of UK primary legislation that received Royal Assent on 26 October 2023, establishing a comprehensive duty-of-care framework for online platforms and search services operating in or targeting users in the United Kingdom. It imposes tiered obligations proportionate to service size and risk profile: all in-scope providers must conduct risk assessments and remove illegal content swiftly; larger or higher-risk services face additional requirements covering child safety, user empowerment tools, and transparency reporting. Ofcom is designated as the statutory regulator with powers to audit compliance, issue fines of up to 10% of global annual turnover, and ultimately block non-compliant services from reaching UK users. The Act also introduces personal criminal liability for senior managers of companies that wilfully fail to protect children from serious online harms.",
+  "definition": "The Online Safety Act 2023 is United Kingdom primary legislation that places statutory safety duties on providers of user-to-user services, search services and pornographic-content publishers with links to the UK, and makes Ofcom the regulator that enforces them. It requires illegal-content and child-safety risk assessments, highly effective age assurance for the most harmful material, and extra duties for the largest services, backed by penalties of up to \u00a318 million or 10% of qualifying worldwide revenue.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:digital-regulation",
@@ -42,6 +42,10 @@
       {
         "id": "urn:ngm:class:transparency-reporting",
         "label": "Transparency Reporting"
+      },
+      {
+        "id": "urn:ngm:class:content-risk-assessment",
+        "label": "Content Risk Assessment"
       }
     ],
     "requires": [
@@ -58,8 +62,8 @@
         "label": "Age Assurance"
       },
       {
-        "id": "urn:ngm:class:age-verification",
-        "label": "Age Assurance"
+        "id": "urn:ngm:class:platform-accountability",
+        "label": "Platform Accountability"
       }
     ],
     "enables": [
@@ -74,6 +78,14 @@
       {
         "id": "urn:ngm:class:platform-accountability",
         "label": "Platform Accountability"
+      },
+      {
+        "id": "urn:ngm:class:user-safety",
+        "label": "User Safety"
+      },
+      {
+        "id": "urn:ngm:class:child-protection-online",
+        "label": "Child Protection Online"
       }
     ],
     "dependsOn": [
@@ -104,6 +116,14 @@
       {
         "id": "urn:ngm:class:first-amendment-doctrine",
         "label": "First Amendment Doctrine"
+      },
+      {
+        "id": "urn:ngm:class:gdpr",
+        "label": "GDPR"
+      },
+      {
+        "id": "urn:ngm:class:us-section-230",
+        "label": "US Section 230"
       }
     ],
     "bridgesTo": [
@@ -114,10 +134,36 @@
       {
         "id": "urn:ngm:class:privacy-enhancing-technologies",
         "label": "Privacy Enhancing Technologies"
+      },
+      {
+        "id": "urn:ngm:class:verifiable-credentials",
+        "label": "Verifiable Credential"
       }
     ],
-    "uses": [],
-    "supports": [],
+    "uses": [
+      {
+        "id": "urn:ngm:class:content-moderation-standards",
+        "label": "Content Moderation Standards"
+      },
+      {
+        "id": "urn:ngm:class:regulatory-reporting",
+        "label": "Regulatory Reporting"
+      },
+      {
+        "id": "urn:ngm:class:risk-assessment-framework",
+        "label": "Risk Assessment Framework"
+      }
+    ],
+    "supports": [
+      {
+        "id": "urn:ngm:class:freedom-of-expression",
+        "label": "Freedom of Expression"
+      },
+      {
+        "id": "urn:ngm:class:data-protection",
+        "label": "Data Protection"
+      }
+    ],
     "standardizedBy": [
       {
         "id": "urn:ngm:class:ofcom",
@@ -126,6 +172,10 @@
       {
         "id": "urn:ngm:class:regulatory-framework",
         "label": "Regulatory Framework"
+      },
+      {
+        "id": "urn:ngm:class:uk-parliament",
+        "label": "UK Parliament"
       }
     ],
     "partOf": [
@@ -154,6 +204,14 @@
       {
         "id": "urn:ngm:class:age-appropriate-design-code",
         "label": "Age Appropriate Design Code"
+      },
+      {
+        "id": "urn:ngm:class:platform-governance",
+        "label": "Platform Governance"
+      },
+      {
+        "id": "urn:ngm:class:illegal-content-detection",
+        "label": "Illegal Content Detection"
       }
     ]
   },
@@ -370,6 +428,12 @@
         "label": "Governance"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:ai-governance-and-ethics",
@@ -410,8 +474,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -424,11 +488,7 @@
         "label": "Cybersecurity"
       },
       {
-        "id": "urn:ngm:class:intellectual-property",
-        "label": "Intellectual Property"
-      },
-      {
-        "id": "urn:ngm:class:intellectual-property-rights-framework",
+        "id": "urn:ngm:class:intellectual-property-rights",
         "label": "Intellectual Property"
       },
       {
@@ -446,6 +506,10 @@
       {
         "id": "urn:ngm:class:multi-stakeholder-governance",
         "label": "Multi-Stakeholder Governance"
+      },
+      {
+        "id": "urn:ngm:class:public-administration",
+        "label": "Public Administration"
       }
     ]
   },
@@ -456,6 +520,14 @@
       "label": "AI Video"
     },
     {
+      "slug": "ai-companions",
+      "label": "AI companions"
+    },
+    {
+      "slug": "civitai-workflow-sharing",
+      "label": "Civitai Workflow Sharing"
+    },
+    {
       "slug": "death-of-the-internet",
       "label": "Death of the Internet"
     },
@@ -464,17 +536,137 @@
       "label": "Decentralised Identifier"
     },
     {
+      "slug": "deepfakes-and-fraudulent-content",
+      "label": "Deepfakes and fraudulent content"
+    },
+    {
       "slug": "digital-identity-wallet",
       "label": "Digital Identity Wallet"
     },
     {
       "slug": "digital-society-harms",
       "label": "Digital Society Harms"
+    },
+    {
+      "slug": "enforcement",
+      "label": "Enforcement"
+    },
+    {
+      "slug": "identity-verification",
+      "label": "Identity Verification"
+    },
+    {
+      "slug": "inpainting",
+      "label": "Inpainting"
+    },
+    {
+      "slug": "online-safety",
+      "label": "Online Safety"
+    },
+    {
+      "slug": "synthid",
+      "label": "SynthID"
+    },
+    {
+      "slug": "technology-policy",
+      "label": "Technology Policy"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/news/uk-children-and-adults-to-be-safer-online-as-world-leading-bill-becomes-law"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.ofcom.org.uk/online-safety/illegal-and-harmful-content/register-of-categorised-services-and-list-emerging-category-1-services"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.ofcom.org.uk/online-safety/illegal-and-harmful-content/statement-protecting-people-from-illegal-harms-online"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.ofcom.org.uk/online-safety/illegal-and-harmful-content/enforcing-the-online-safety-act-platforms-must-start-tackling-illegal-material-from-today"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.ofcom.org.uk/online-safety/protecting-children/new-rules-for-a-safer-generation-of-children-online"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.ofcom.org.uk/online-safety/protecting-children/enforcement-bulletin-enforcement-programme-to-protect-children-from-harmful-content-through-the-use-of-age-assurance"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/news/whats-changing-for-children-on-social-media-from-25-july-2025"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.ofcom.org.uk/online-safety/protecting-children/enforcement-programme-to-protect-children-from-encountering-pornographic-content-through-the-use-of-age-assurance"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://www.legislation.gov.uk/ukpga/2023/50/schedule/13/2023-10-26"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.ofcom.org.uk/online-safety/protecting-children/keep-underage-children-off-your-platforms-ofcom-tells-tech-firms"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.jdsupra.com/legalnews/online-safety-act-the-2027-risk-map-for-3248701/"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://www.legislation.gov.uk/ukpga/2023/50/part/7/chapter/5/2026-09-30"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.ofcom.org.uk/online-safety/illegal-and-harmful-content/online-safety-industry-bulletins/online-safety-industry-bulletin-june-2026"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.osborneclarke.com/insights/regulatory-outlook-january-2026-digital-regulation"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.ofcom.org.uk/siteassets/resources/documents/consultations/category-1-10-weeks/consultation-plan-of-work-2026-27/main-documents/consultation-ofcoms-proposed-plan-of-work-2026-27.pdf"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://wikimediafoundation.org/news/2026/07/10/wikimedia-foundation-challenges-uk-online-safety-act-regulations/"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.ofcom.org.uk/online-safety/illegal-and-harmful-content/making-life-safer-online-our-priorities-for-the-year-ahead"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.ofcom.org.uk/online-safety/illegal-and-harmful-content/online-safety-industry-bulletins/online-safety-industry-bulletin-december-2025"
+    }
+  ]
 }

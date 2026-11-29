@@ -39,7 +39,7 @@ bridgesTo:
   - urn:ngm:class:latency
 uses:
   - urn:ngm:class:gpu-computing
-  - urn:ngm:class:neural-network-quantisation
+  - urn:ngm:class:quantisation
 supports:
   - urn:ngm:class:a-b-testing
   - urn:ngm:class:canary-deployment

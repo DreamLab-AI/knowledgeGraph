@@ -4,18 +4,18 @@
   "slug": "deepfake-detection",
   "public": true,
   "classIri": "urn:ngm:class:deepfake-detection",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Deepfake detection is the application of machine learning and signal processing techniques to identify synthetic or manipulated media\u2014including face-swapped video, voice-cloned audio, and AI-generated images\u2014by analysing artefacts, inconsistencies, and statistical signatures that distinguish fabricated from authentic content. It operates as a countermeasure to generative adversarial networks and related synthesis methods.",
+  "definition": "Deepfake detection is the set of techniques that decide whether an image, video or audio recording has been synthesised or manipulated by generative models. Detectors are classifiers or forensic analysers that look for statistical, physical, physiological or cross-modal inconsistencies, and they complement provenance schemes such as watermarks and signed metadata. The field is adversarial: each advance in synthesis tends to erode detectors tuned to older generators, so generalisation is its central problem.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:computer-vision",
@@ -76,10 +76,6 @@
       {
         "id": "urn:ngm:class:training-dataset",
         "label": "Training Dataset"
-      },
-      {
-        "id": "urn:ngm:class:computer-vision-video-analysis",
-        "label": "Video Analysis"
       },
       {
         "id": "urn:ngm:class:computer-vision-video-analysis",
@@ -244,6 +240,14 @@
       {
         "id": "urn:ngm:class:diffusion-model",
         "label": "Diffusion Model"
+      },
+      {
+        "id": "urn:ngm:class:discrete-cosine-transform",
+        "label": "Discrete Cosine Transform"
+      },
+      {
+        "id": "urn:ngm:class:clip-encoder",
+        "label": "CLIP Encoder"
       }
     ],
     "supports": [
@@ -448,16 +452,16 @@
         "label": "Computational Infrastructure"
       },
       {
+        "id": "urn:ngm:class:neural-network-architecture",
+        "label": "Neural Network Architecture"
+      },
+      {
         "id": "urn:ngm:class:optimisation-algorithm",
         "label": "Optimisation Algorithm"
       },
       {
         "id": "urn:ngm:class:training-data",
         "label": "Training Data"
-      },
-      {
-        "id": "urn:ngm:class:linear-algebra",
-        "label": "Linear Algebra"
       }
     ],
     "enables": [
@@ -482,16 +486,16 @@
         "label": "Surveillance Systems"
       },
       {
+        "id": "urn:ngm:class:adaptive-npcs",
+        "label": "Adaptive NPCs"
+      },
+      {
         "id": "urn:ngm:class:autonomous-system",
         "label": "Autonomous Systems"
       },
       {
         "id": "urn:ngm:class:computer-vision",
         "label": "Computer Vision"
-      },
-      {
-        "id": "urn:ngm:class:deep-learning",
-        "label": "Deep Learning"
       }
     ],
     "dependsOn": [
@@ -610,7 +614,7 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
@@ -626,8 +630,8 @@
         "label": "Association Rule Learning"
       },
       {
-        "id": "urn:ngm:class:data-governance",
-        "label": "Data Governance"
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
       }
     ],
     "uses": [
@@ -690,8 +694,8 @@
         "label": "Telecommunications"
       },
       {
-        "id": "urn:ngm:class:decentralized-ai",
-        "label": "Decentralized AI"
+        "id": "urn:ngm:class:decentralised-ai",
+        "label": "Decentralised Ai"
       },
       {
         "id": "urn:ngm:class:federated-learning",
@@ -700,8 +704,8 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -796,8 +800,20 @@
       "label": "Ai Origin Declaration"
     },
     {
-      "slug": "generative-adversarial-networks",
-      "label": "Generative Adversarial Networks"
+      "slug": "face-detection",
+      "label": "Face Detection"
+    },
+    {
+      "slug": "generative-adversarial-network",
+      "label": "Generative Adversarial Network"
+    },
+    {
+      "slug": "online-safety",
+      "label": "Online Safety"
+    },
+    {
+      "slug": "synthid",
+      "label": "SynthID"
     },
     {
       "slug": "telecollaboration-and-telepresence",
@@ -808,5 +824,127 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1809.00888"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1901.08971"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2006.07397"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://ai.meta.com/blog/deepfake-detection-challenge-results-an-open-initiative-to-advance-ai/"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1909.12962"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1912.11035"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2211.00680"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2302.10174"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2411.19715"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2410.04372"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2408.08739"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2503.02857"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.cnn.com/2024/05/16/tech/arup-deepfake-scam-loss-hong-kong-intl-hnk/index.html"
+    },
+    {
+      "id": "14",
+      "rel": "standard",
+      "resource": "https://spec.c2pa.org/specifications/specifications/2.2/specs/C2PA_Specification"
+    },
+    {
+      "id": "15",
+      "rel": "standard",
+      "resource": "https://c2pa.org/conformance/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.ofcom.org.uk/online-safety/illegal-and-harmful-content/deepfake-defences-2--the-attribution-toolkit"
+    },
+    {
+      "id": "17",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/signing-code-practice-transparency-ai-generated-content"
+    },
+    {
+      "id": "20",
+      "rel": "standard",
+      "resource": "https://www.legislation.gov.uk/ukpga/2023/50/section/188"
+    },
+    {
+      "id": "21",
+      "rel": "standard",
+      "resource": "https://www.legislation.gov.uk/uksi/2026/31/pdfs/uksi_20260031_en.pdf"
+    },
+    {
+      "id": "22",
+      "rel": "standard",
+      "resource": "https://www.legislation.gov.uk/ukpga/2026/20/notes/division/11/index.htm"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/publications/deepfake-detection-technology/deepfake-detection-technology"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://www.ftc.gov/business-guidance/blog/2026/05/take-it-down-act-enforcement-starts-now-what-know-about-ftc-tida"
+    }
+  ]
 }

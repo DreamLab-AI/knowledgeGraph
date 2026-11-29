@@ -46,10 +46,6 @@
       {
         "id": "urn:ngm:class:rendering-pipeline",
         "label": "Rendering Pipeline"
-      },
-      {
-        "id": "urn:ngm:class:authoring-tool",
-        "label": "Multimedia Authoring"
       }
     ],
     "requires": [
@@ -232,7 +228,7 @@
         "label": "Immersive Entertainment"
       },
       {
-        "id": "urn:ngm:class:interoperability-standards",
+        "id": "urn:ngm:class:interoperability-standard",
         "label": "Standards Interoperability"
       },
       {
@@ -410,8 +406,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [

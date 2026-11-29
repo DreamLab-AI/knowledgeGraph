@@ -10,7 +10,6 @@ quality: 0.72
 is-a:
   - urn:ngm:class:robotics
   - urn:ngm:class:human-robot-interaction
-  - urn:ngm:class:robotics-domain
 hasPart:
   - urn:ngm:class:intent-recognition
   - urn:ngm:class:force-torque-control
@@ -18,7 +17,7 @@ requires:
   - urn:ngm:class:human-robot-interaction
   - urn:ngm:class:sensor-fusion
   - urn:ngm:class:collision-avoidance
-  - urn:ngm:class:robot-perception
+  - urn:ngm:class:robotics-perception
   - urn:ngm:class:safety-monitoring
 enables:
   - urn:ngm:class:collaborative-systems-modality-robot

@@ -19,7 +19,7 @@ enables:
   - urn:ngm:class:instruction-tuning
   - urn:ngm:class:fine-tuning
 dependsOn:
-  - urn:ngm:class:model-parameters
+  - urn:ngm:class:parameter
   - urn:ngm:class:attention-mechanism
 contrastsWith:
   - urn:ngm:class:instruction-following

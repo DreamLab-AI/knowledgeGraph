@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Google Cloud (formally Google Cloud Platform, GCP) is a suite of public cloud computing services operated by Google LLC, providing infrastructure-as-a-service (IaaS), platform-as-a-service (PaaS), and software-as-a-service (SaaS) offerings spanning compute, storage, networking, data analytics, and artificial intelligence. It is built on the same global infrastructure that powers Google Search, YouTube, and Google Workspace, spanning a worldwide network of data centres connected by Google's private fibre backbone. Google Cloud competes directly with Amazon Web Services and Microsoft Azure as one of the three dominant hyperscale cloud providers, and differentiates through deep integration of AI/ML capabilities via Vertex AI, TPU accelerator hardware, and pre-trained foundation models such as Gemini.",
+  "definition": "Google Cloud, formerly marketed as Google Cloud Platform (GCP), is the public cloud computing business of Google LLC, offering compute, storage, databases, networking, data analytics, security and artificial intelligence services on infrastructure shared with Google's own products. It is one of the three largest hyperscale providers alongside Amazon Web Services and Microsoft Azure, and distinguishes itself through custom Tensor Processing Unit accelerators, the Gemini models and a strong data-analytics heritage.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:cloud-platform",
@@ -82,14 +82,6 @@
       {
         "id": "urn:ngm:class:generative-ai",
         "label": "Generative AI"
-      },
-      {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
-      },
-      {
-        "id": "urn:ngm:class:serverless-architecture",
-        "label": "Serverless Computing"
       }
     ],
     "dependsOn": [
@@ -115,10 +107,6 @@
       {
         "id": "urn:ngm:class:on-premises-infrastructure",
         "label": "On-Premises Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:azure",
-        "label": "Microsoft Azure"
       }
     ],
     "bridgesTo": [
@@ -173,10 +161,6 @@
       {
         "id": "urn:ngm:class:google-workspace",
         "label": "Google Workspace"
-      },
-      {
-        "id": "urn:ngm:class:cloud-native",
-        "label": "Cloud Native Computing"
       }
     ]
   },
@@ -219,8 +203,8 @@
         "label": "Container Orchestration"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:platform-layer",
@@ -347,10 +331,6 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:ai-inference-infrastructure",
-        "label": "AI Inference Infrastructure"
-      },
-      {
         "id": "urn:ngm:class:foundation-model",
         "label": "Foundation Model"
       },
@@ -377,6 +357,10 @@
       {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
+      },
+      {
+        "id": "urn:ngm:class:telecollaboration",
+        "label": "Telecollaboration"
       }
     ],
     "uses": [
@@ -391,6 +375,10 @@
       {
         "id": "urn:ngm:class:version-control",
         "label": "Version Control"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -445,8 +433,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -518,8 +506,8 @@
       "label": "Blockchain Oracle"
     },
     {
-      "slug": "tpu",
-      "label": "TPU"
+      "slug": "tensor-processing-unit",
+      "label": "Tensor Processing Unit"
     },
     {
       "slug": "virtual-production",
@@ -534,5 +522,97 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Google_Cloud_Platform"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://developers.googleblog.com/google-compute-engine-is-now-generally-available-with-expanded-os-support-transparent-maintenance-and-lower-prices/"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://research.google/pubs/bigtable-a-distributed-storage-system-for-structured-data/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://static.googleusercontent.com/media/research.google.com/en//archive/spanner-osdi2012.pdf"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://kubernetes.io/docs/concepts/overview/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1706.03762"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://cloud.google.com/blog/topics/google-cloud-next/welcome-to-google-cloud-next26"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://cloud.google.com/blog/products/compute/ai-infrastructure-at-next26"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://cloud.google.com/blog/topics/google-cloud-next/next26-day-1-recap"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://cloud.google.com/blog/topics/google-cloud-next/google-cloud-next-2026-wrap-up"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://cloud.google.com/blog/products/identity-security/google-completes-acquisition-of-wiz"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://techcrunch.com/2026/03/11/google-completes-32b-acquisition-of-wiz/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.crn.com/news/cloud/2026/cloud-market-share-q3-google-cloud-gains-as-aws-loses-ground-anthropic-and-spacex-crack-into-top-10"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.linuxfoundation.org/press/a2a-protocol-surpasses-150-organizations-lands-in-major-cloud-platforms-and-sees-enterprise-production-use-in-first-year"
+    },
+    {
+      "id": "16",
+      "rel": "standard",
+      "resource": "https://a2a-protocol.org/v1.0.0/specification/"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://a2a-protocol.org/latest/blog/2026/08/27/a-new-chapter-for-a2a-joining-the-agentic-ai-foundation/"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.forrester.com/blogs/google-cloud-next-2026-the-end-of-the-ai-pilot-era/"
+    }
+  ]
 }

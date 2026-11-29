@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Media Authenticity
 resource: urn:ngm:class:media-authenticity
-domain: ai
+domain: artificial-intelligence
 description: Media authenticity is the property and practice of establishing that a piece of digital media is genuine, unaltered, and accurately attributed to its source. It combines cryptographic provenance metadata, watermarking, and forensic analysis to distinguish authentic recordings from synthetic or manipulated content. As generative models make convincing synthetic media inexpensive, media authenticity
 maturity: emerging
 quality: 0.62

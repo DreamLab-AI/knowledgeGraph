@@ -4,7 +4,7 @@ type: Class
 title: Proof of Stake
 resource: urn:ngm:class:proof-of-stake
 domain: blockchain
-description: A consensus mechanism allowing blockchains to validate transactions and create new blocks based on the number of tokens held or staked by network participants. Validators are selected proportionally to their stake, replacing the energy-intensive mining of Proof of Work with a capital-cost security model that achieves deterministic or probabilistic finality.
+description: Proof of Stake is a family of blockchain consensus mechanisms in which the right to propose and attest to blocks is allocated to validators in proportion to the cryptocurrency they have locked up as a deposit, and in which that deposit can be forfeited for provable misbehaviour. It replaces the energy expenditure of Proof of Work with an economic penalty as the cost of attacking the chain.
 maturity: established
 quality: 0.72
 is-a:
@@ -36,15 +36,23 @@ contrastsWith:
 bridgesTo:
   - urn:ngm:class:decentralised-finance
   - urn:ngm:class:carbon-footprint
+  - urn:ngm:class:energy-consumption
+uses:
+  - urn:ngm:class:fork-choice-rule
 relatedTo:
   - urn:ngm:class:finality
   - urn:ngm:class:deterministic-finality
   - urn:ngm:class:sustainable-consensus
   - urn:ngm:class:byzantine-fault-tolerance
   - urn:ngm:class:sybil-resistance
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:casper-ffg
+  - urn:ngm:class:staking
+  - urn:ngm:class:liquid-staking
+  - urn:ngm:class:blockchain-consensus
+  - urn:ngm:class:51-attack
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T15:05:00Z"}
 ---
 
 # Proof of Stake
 
-A consensus mechanism allowing blockchains to validate transactions and create new blocks based on the number of tokens held or staked by network participants. Validators are selected proportionally to their stake, replacing the energy-intensive mining of Proof of Work with a capital-cost security model that achieves deterministic or probabilistic finality.
+Proof of Stake is a family of blockchain consensus mechanisms in which the right to propose and attest to blocks is allocated to validators in proportion to the cryptocurrency they have locked up as a deposit, and in which that deposit can be forfeited for provable misbehaviour. It replaces the energy expenditure of Proof of Work with an economic penalty as the cost of attacking the chain.

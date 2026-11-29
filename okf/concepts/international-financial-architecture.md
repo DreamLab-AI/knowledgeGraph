@@ -12,7 +12,6 @@ is-a:
 hasPart:
   - urn:ngm:class:international-monetary-fund
   - urn:ngm:class:financial-stability-board
-  - urn:ngm:class:international-monetary-fund
 requires:
   - urn:ngm:class:financial-regulation
 enables:

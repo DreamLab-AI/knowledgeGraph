@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Decision Support
 resource: urn:ngm:class:decision-support
-domain: ai
+domain: artificial-intelligence
 description: Decision Support refers to the class of information systems, analytical frameworks, and AI-augmented tools designed to improve the quality, speed, and consistency of human or automated decision-making by surfacing relevant data, models, and recommendations at the point of choice. Modern decision support systems integrate structured data from enterprise systems with unstructured signals from docume
 maturity: established
 quality: 0.8

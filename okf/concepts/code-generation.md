@@ -4,7 +4,7 @@ type: Class
 title: Code Generation
 resource: urn:ngm:class:code-generation
 domain: artificial-intelligence
-description: The automated production of source code by AI systems from natural language specifications, partial code, or structured prompts. Code generation systems leverage large language models trained on code corpora to synthesise functions, classes, and complete programs, accelerating software development workflows.
+description: Code generation, in the sense used here, is the automatic production of source code by a trained machine-learning model from a natural-language description, partial code or other specification. It descends from classical program synthesis but is now dominated by autoregressive language models trained on public code, deployed as editor completion, chat assistants and autonomous agents that run test
 maturity: established
 quality: 0.9
 is-a:
@@ -20,7 +20,9 @@ hasPart:
   - urn:ngm:class:tokenization
   - urn:ngm:class:training-data
   - urn:ngm:class:fine-tuning
-  - urn:ngm:class:chain-of-thought-prompting
+  - urn:ngm:class:chain-of-thought
+  - urn:ngm:class:training-corpus
+  - urn:ngm:class:prompt-template
 requires:
   - urn:ngm:class:training-data
   - urn:ngm:class:neural-network
@@ -29,7 +31,7 @@ requires:
   - urn:ngm:class:reinforcement-learning-from-human-feedback
   - urn:ngm:class:self-supervised-learning
 enables:
-  - urn:ngm:class:software-development-process
+  - urn:ngm:class:software-development
   - urn:ngm:class:documentation-generation
   - urn:ngm:class:automated-code-review
   - urn:ngm:class:test-driven-development
@@ -67,7 +69,7 @@ uses:
   - urn:ngm:class:self-supervised-learning
   - urn:ngm:class:training-data
   - urn:ngm:class:gpu-compute
-  - urn:ngm:class:chain-of-thought-prompting
+  - urn:ngm:class:chain-of-thought
   - urn:ngm:class:transformer-architecture
   - urn:ngm:class:prompt-engineering
   - urn:ngm:class:attention-mechanism
@@ -85,7 +87,8 @@ supports:
   - urn:ngm:class:software-architecture
   - urn:ngm:class:dev-sec-ops
   - urn:ngm:class:agentic-ai
-  - urn:ngm:class:automated-testing
+  - urn:ngm:class:test-automation
+  - urn:ngm:class:agentic-workflow
 standardizedBy:
   - urn:ngm:class:swe-bench
   - urn:ngm:class:bigcode-project
@@ -103,12 +106,13 @@ relatedTo:
   - urn:ngm:class:deep-learning
   - urn:ngm:class:infrastructure-as-code
   - urn:ngm:class:smart-contract
-  - urn:ngm:class:automated-testing
+  - urn:ngm:class:test-automation
   - urn:ngm:class:devops
   - urn:ngm:class:zero-shot-learning
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:model
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Code Generation
 
-The automated production of source code by AI systems from natural language specifications, partial code, or structured prompts. Code generation systems leverage large language models trained on code corpora to synthesise functions, classes, and complete programs, accelerating software development workflows.
+Code generation, in the sense used here, is the automatic production of source code by a trained machine-learning model from a natural-language description, partial code or other specification. It descends from classical program synthesis but is now dominated by autoregressive language models trained on public code, deployed as editor completion, chat assistants and autonomous agents that run tests and iterate on their own output.

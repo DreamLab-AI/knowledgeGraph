@@ -14,12 +14,10 @@ hasPart:
   - urn:ngm:class:scope-definition
   - urn:ngm:class:life-cycle-inventory
   - urn:ngm:class:life-cycle-impact-assessment
-  - urn:ngm:class:scope-definition
   - urn:ngm:class:lca-interpretation
   - urn:ngm:class:carbon-accounting
   - urn:ngm:class:carbon-footprint
 requires:
-  - urn:ngm:class:functional-unit
   - urn:ngm:class:system-boundary
   - urn:ngm:class:inventory-data
   - urn:ngm:class:carbon-accounting
@@ -37,7 +35,6 @@ contrastsWith:
 bridgesTo:
   - urn:ngm:class:digital-product-passport
   - urn:ngm:class:blockchain-provenance
-  - urn:ngm:class:industrial-io-t
   - urn:ngm:class:industrial-io-t
 uses:
   - urn:ngm:class:material-flow-analysis
@@ -57,9 +54,7 @@ partOf:
   - urn:ngm:class:sustainability
 relatedTo:
   - urn:ngm:class:supply-chain-traceability
-  - urn:ngm:class:environmental-assessment
   - urn:ngm:class:carbon-accounting
-  - urn:ngm:class:environmental-assessment
   - urn:ngm:class:climate-action
   - urn:ngm:class:renewable-energy
   - urn:ngm:class:carbon-neutrality

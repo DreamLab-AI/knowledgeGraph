@@ -3,8 +3,8 @@ okf_version: "0.2"
 type: Class
 title: Agentic Workflow
 resource: urn:ngm:class:agentic-workflow
-domain: ai
-description: An agentic workflow is a structured, iterative execution pattern in which an AI agent autonomously plans actions, invokes external tools or APIs, observes results, and revises its approach through successive reasoning cycles until a goal condition is satisfied or a stopping criterion is met. Unlike single-pass inference, agentic workflows employ persistent memory, branching logic, and multi-step p
+domain: artificial-intelligence
+description: An agentic workflow is an execution pattern in which a language-model-driven system pursues a goal over many steps, choosing its own actions, calling external tools, observing the results and revising its plan until a stopping condition is met. It differs from a single model call, which answers once, and from a fixed pipeline, whose sequence is written in advance. Control passes between model reas
 maturity: established
 quality: 0.91
 is-a:
@@ -22,19 +22,18 @@ requires:
   - urn:ngm:class:tool-use
   - urn:ngm:class:function-calling
 enables:
-  - urn:ngm:class:ai-agent-system
+  - urn:ngm:class:ai-agent
   - urn:ngm:class:task-planning
   - urn:ngm:class:retrieval-augmented-generation
   - urn:ngm:class:autonomous-coding
   - urn:ngm:class:ai-research-assistant
-  - urn:ngm:class:multi-agent-systems
+  - urn:ngm:class:multi-agent-system
   - urn:ngm:class:autonomous-agent
   - urn:ngm:class:scientific-discovery
   - urn:ngm:class:data-engineering
 dependsOn:
   - urn:ngm:class:inference
   - urn:ngm:class:api-integration
-  - urn:ngm:class:inference
   - urn:ngm:class:foundation-model
   - urn:ngm:class:orchestration
 implements:
@@ -70,7 +69,7 @@ standardizedBy:
   - urn:ngm:class:model-context-protocol
 relatedTo:
   - urn:ngm:class:agentic-ai
-  - urn:ngm:class:multi-agent-systems
+  - urn:ngm:class:multi-agent-system
   - urn:ngm:class:agent-frameworks
   - urn:ngm:class:orchestration
   - urn:ngm:class:planning-and-scheduling
@@ -84,9 +83,9 @@ relatedTo:
   - urn:ngm:class:swe-bench
   - urn:ngm:class:gaia
   - urn:ngm:class:webarena
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Agentic Workflow
 
-An agentic workflow is a structured, iterative execution pattern in which an AI agent autonomously plans actions, invokes external tools or APIs, observes results, and revises its approach through successive reasoning cycles until a goal condition is satisfied or a stopping criterion is met. Unlike single-pass inference, agentic workflows employ persistent memory, branching logic, and multi-step planning that may span many inference calls and involve specialised sub-agents coordinated by an orchestrator. The pattern relies on large language model capabilities — tool use, function calling, long-context reasoning — and is the architectural basis for systems such as AutoGPT, LangGraph, CrewAI, OpenAI Agents SDK, and Anthropic's Claude toolset. Agentic workflows introduce novel safety and reliability challenges including error compounding, prompt injection via tool outputs, and the need for human-in-the-loop checkpoints in high-stakes deployments.
+An agentic workflow is an execution pattern in which a language-model-driven system pursues a goal over many steps, choosing its own actions, calling external tools, observing the results and revising its plan until a stopping condition is met. It differs from a single model call, which answers once, and from a fixed pipeline, whose sequence is written in advance. Control passes between model reasoning, tool execution, memory and, where the stakes warrant it, human approval.

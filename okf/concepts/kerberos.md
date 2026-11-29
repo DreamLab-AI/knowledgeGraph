@@ -18,14 +18,14 @@ enables:
   - urn:ngm:class:mutual-authentication
   - urn:ngm:class:access-control
 implements:
-  - urn:ngm:class:cryptographic-protocols
+  - urn:ngm:class:cryptographic-protocol
 contrastsWith:
   - urn:ngm:class:oauth
   - urn:ngm:class:saml
 bridgesTo:
   - urn:ngm:class:infrastructure
   - urn:ngm:class:distributed-collaboration
-  - urn:ngm:class:cryptographic-protocols
+  - urn:ngm:class:cryptographic-protocol
 uses:
   - urn:ngm:class:aes-encryption
   - urn:ngm:class:public-key-infrastructure

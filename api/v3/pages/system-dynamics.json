@@ -123,6 +123,10 @@
         "label": "Computational Fluid Dynamics"
       },
       {
+        "id": "urn:ngm:class:computational-geometry",
+        "label": "Computational Geometry"
+      },
+      {
         "id": "urn:ngm:class:data-assimilation",
         "label": "Data Assimilation"
       },
@@ -137,13 +141,17 @@
       {
         "id": "urn:ngm:class:monte-carlo-simulation",
         "label": "Monte Carlo Simulation"
-      },
-      {
-        "id": "urn:ngm:class:numerical-methods",
-        "label": "Numerical Methods"
       }
     ],
     "requires": [
+      {
+        "id": "urn:ngm:class:algorithm",
+        "label": "Algorithm"
+      },
+      {
+        "id": "urn:ngm:class:computational-geometry",
+        "label": "Computational Geometry"
+      },
       {
         "id": "urn:ngm:class:differential-equations",
         "label": "Differential Equations"
@@ -167,14 +175,6 @@
       {
         "id": "urn:ngm:class:statistics",
         "label": "Statistics"
-      },
-      {
-        "id": "urn:ngm:class:stochastic-process",
-        "label": "Stochastic Process"
-      },
-      {
-        "id": "urn:ngm:class:computational-infrastructure",
-        "label": "Computational Infrastructure"
       }
     ],
     "enables": [
@@ -207,8 +207,8 @@
         "label": "Fluid Simulation"
       },
       {
-        "id": "urn:ngm:class:protein-structure-prediction",
-        "label": "Protein Structure Prediction"
+        "id": "urn:ngm:class:physics-engine",
+        "label": "Physics Engine"
       }
     ],
     "dependsOn": [
@@ -247,6 +247,10 @@
     ],
     "implements": [
       {
+        "id": "urn:ngm:class:algorithm",
+        "label": "Algorithm"
+      },
+      {
         "id": "urn:ngm:class:bayesian-inference",
         "label": "Bayesian Inference"
       },
@@ -273,10 +277,6 @@
       {
         "id": "urn:ngm:class:deep-learning",
         "label": "Deep Learning"
-      },
-      {
-        "id": "urn:ngm:class:active-learning",
-        "label": "Active Learning"
       }
     ],
     "contrastsWith": [
@@ -298,6 +298,10 @@
       }
     ],
     "bridgesTo": [
+      {
+        "id": "urn:ngm:class:machine-learning",
+        "label": "Machine Learning"
+      },
       {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
@@ -325,13 +329,13 @@
       {
         "id": "urn:ngm:class:association-rule-learning",
         "label": "Association Rule Learning"
-      },
-      {
-        "id": "urn:ngm:class:data-governance",
-        "label": "Data Governance"
       }
     ],
     "uses": [
+      {
+        "id": "urn:ngm:class:algorithm",
+        "label": "Algorithm"
+      },
       {
         "id": "urn:ngm:class:bayesian-inference",
         "label": "Bayesian Inference"
@@ -359,13 +363,13 @@
       {
         "id": "urn:ngm:class:operator-learning",
         "label": "Operator Learning"
-      },
-      {
-        "id": "urn:ngm:class:physics-informed-neural-network",
-        "label": "Physics-Informed Neural Network"
       }
     ],
     "supports": [
+      {
+        "id": "urn:ngm:class:autonomous-vehicle-testing",
+        "label": "Autonomous Vehicle Testing"
+      },
       {
         "id": "urn:ngm:class:complex-systems",
         "label": "Complex Systems"
@@ -393,10 +397,6 @@
       {
         "id": "urn:ngm:class:differential-equations",
         "label": "Differential Equations"
-      },
-      {
-        "id": "urn:ngm:class:scientific-computing",
-        "label": "Scientific Computing"
       }
     ],
     "standardizedBy": [
@@ -405,8 +405,8 @@
         "label": "SIAM"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -418,6 +418,10 @@
       }
     ],
     "partOf": [
+      {
+        "id": "urn:ngm:class:simulation",
+        "label": "Simulation"
+      },
       {
         "id": "urn:ngm:class:machine-learning",
         "label": "Machine Learning"
@@ -453,12 +457,12 @@
         "label": "Molecular Dynamics"
       },
       {
-        "id": "urn:ngm:class:probabilistic-modelling",
-        "label": "Probabilistic Modelling"
+        "id": "urn:ngm:class:perception-system",
+        "label": "Perception System"
       },
       {
-        "id": "urn:ngm:class:scientific-machine-learning",
-        "label": "Scientific Machine Learning"
+        "id": "urn:ngm:class:probabilistic-modelling",
+        "label": "Probabilistic Modelling"
       }
     ]
   },
@@ -486,16 +490,24 @@
       "label": "Agent-Based Modelling"
     },
     {
-      "slug": "agent-based-models",
-      "label": "Agent-Based Models"
-    },
-    {
       "slug": "computational-modelling",
       "label": "Computational Modelling"
     },
     {
+      "slug": "mathematical-model",
+      "label": "Mathematical Model"
+    },
+    {
+      "slug": "social-simulation",
+      "label": "Social Simulation"
+    },
+    {
       "slug": "supply-chain-simulation",
       "label": "Supply Chain Simulation"
+    },
+    {
+      "slug": "systems-thinking",
+      "label": "Systems Thinking"
     }
   ],
   "reviewBinding": {

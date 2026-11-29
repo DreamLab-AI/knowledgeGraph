@@ -36,10 +36,6 @@
       {
         "id": "urn:ngm:class:virtual-experience",
         "label": "Unified Virtual Experience"
-      },
-      {
-        "id": "urn:ngm:class:virtual-experience",
-        "label": "Unified Virtual Experience"
       }
     ],
     "dependsOn": [],
@@ -139,8 +135,8 @@
         "label": "Distributed Computing"
       },
       {
-        "id": "urn:ngm:class:low-latency-networking",
-        "label": "Low-Latency Networking"
+        "id": "urn:ngm:class:low-latency-network",
+        "label": "Low-Latency Network"
       },
       {
         "id": "urn:ngm:class:depth-sensing",
@@ -341,8 +337,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [

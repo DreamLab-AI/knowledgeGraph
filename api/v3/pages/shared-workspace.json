@@ -90,10 +90,6 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:collaboration",
-        "label": "Collaboration"
-      },
-      {
         "id": "urn:ngm:class:human-computer-interaction",
         "label": "Human-Computer Interaction"
       }
@@ -243,8 +239,8 @@
         "label": "AI-Assisted Collaboration"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:spatial-computing",
@@ -255,10 +251,6 @@
       {
         "id": "urn:ngm:class:collaboration-platform",
         "label": "Collaboration Platform"
-      },
-      {
-        "id": "urn:ngm:class:conflict-free-replicated-data-type",
-        "label": "Conflict-Free Replicated Data Type"
       },
       {
         "id": "urn:ngm:class:groupware",
@@ -343,8 +335,8 @@
   "wikilinks": [],
   "backlinks": [
     {
-      "slug": "collaborative-learning",
-      "label": "Collaborative Learning"
+      "slug": "collective-learning",
+      "label": "Collective Learning"
     },
     {
       "slug": "human-robot-interaction",

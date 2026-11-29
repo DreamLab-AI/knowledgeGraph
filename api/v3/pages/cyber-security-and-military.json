@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Cyber Security and Military denotes the doctrinal, organisational, technical and operational fusion of cyberspace as a recognised warfighting domain alongside land, sea, air and space \u2014 codified by NATO at the 2016 Warsaw Summit declaration that cyberspace is \"a domain of operations in which NATO...",
+  "definition": "Cyber security and military is the field in which states use cyberspace as an instrument of national defence, intelligence and coercion. It covers the defence of military and national networks, the offensive and intelligence operations carried out through computer systems, and the doctrine, law and organisations that govern them. Although it shares techniques with civilian [[Cybersecurity]], its purposes, authorities and legal basis differ, and NATO has treated cyberspace as a domain of operations since 2016.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:infra-security-and-identity",
@@ -28,10 +28,6 @@
     {
       "id": "urn:ngm:class:national-security-capability",
       "label": "National Security Capability"
-    },
-    {
-      "id": "urn:ngm:class:warfighting-domain",
-      "label": "Warfighting Domain"
     },
     {
       "id": "urn:ngm:class:state-sponsored-activity",
@@ -102,16 +98,8 @@
         "label": "Signals Intelligence"
       },
       {
-        "id": "urn:ngm:class:vulnerability",
-        "label": "Vulnerability Research"
-      },
-      {
         "id": "urn:ngm:class:attribution-capability",
         "label": "Attribution Capability"
-      },
-      {
-        "id": "urn:ngm:class:compute-infrastructure",
-        "label": "Classified Compute Infrastructure"
       },
       {
         "id": "urn:ngm:class:trained-cyber-operators",
@@ -328,10 +316,6 @@
       {
         "id": "urn:ngm:class:un-gge",
         "label": "UN GGE"
-      },
-      {
-        "id": "urn:ngm:class:mitre-atlas",
-        "label": "MITRE ATT&CK"
       }
     ],
     "partOf": [],
@@ -459,6 +443,10 @@
         "label": "Distributed Collaboration"
       },
       {
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
+      },
+      {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
       },
@@ -467,16 +455,12 @@
         "label": "Spatial Computing"
       },
       {
+        "id": "urn:ngm:class:technology-ecosystem",
+        "label": "Technology Ecosystem"
+      },
+      {
         "id": "urn:ngm:class:autonomous-system",
         "label": "Autonomous System"
-      },
-      {
-        "id": "urn:ngm:class:decision-support",
-        "label": "Decision Support"
-      },
-      {
-        "id": "urn:ngm:class:intelligent-automation",
-        "label": "Intelligent Automation"
       }
     ],
     "contrastsWith": [
@@ -515,6 +499,10 @@
       {
         "id": "urn:ngm:class:digital-certificate",
         "label": "Digital Certificate"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -537,8 +525,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -563,16 +551,16 @@
         "label": "Edge Computing"
       },
       {
-        "id": "urn:ngm:class:microservices",
-        "label": "Microservices"
+        "id": "urn:ngm:class:infra-computing-and-cloud",
+        "label": "Computing and Cloud"
       },
       {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
+        "id": "urn:ngm:class:infrastructure-as-code",
+        "label": "Infrastructure as Code"
       },
       {
-        "id": "urn:ngm:class:ai-technique",
-        "label": "AI Technique"
+        "id": "urn:ngm:class:kubernetes",
+        "label": "Kubernetes"
       }
     ]
   },
@@ -1044,5 +1032,227 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://nato.int/en/about-us/official-texts-and-resources/official-texts/2016/07/09/warsaw-summit-communique"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.nato.int/en/news-and-events/articles/news/2008/05/14/nato-opens-new-centre-of-excellence-on-cyber-defence"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.nytimes.com/2012/06/01/world/middleeast/obama-ordered-wave-of-cyberattacks-against-iran.html"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://cs.brown.edu/courses/cs180/sources/2011_Symantec_v1-4_w32_stuxnet_dossier.pdf"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://isis-online.org/uploads/isis-reports/documents/stuxnet_FEP_22Dec2010.pdf"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/news/foreign-office-minister-condemns-russia-for-notpetya-attacks"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.cisa.gov/sites/default/files/publications/CISA-OCE_Cost_of_Cyber_Incidents_Study-FINAL_508.pdf"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/news/uk-exposes-series-of-russian-cyber-attacks-against-olympic-and-paralympic-games"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.nao.org.uk/wp-content/uploads/2017/10/Investigation-WannaCry-cyber-attack-and-the-NHS-Summary.pdf"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2021/04/15/fact-sheet-imposing-costs-for-harmful-foreign-activities-by-the-russian-government/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.justice.gov/opa/pr/department-justice-seizes-23-million-cryptocurrency-paid-ransomware-extortionists-darkside"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://apnews.com/article/technology-business-government-and-politics-8e7f5b297012333480d5e9153f40bd52"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/news/russia-behind-cyber-attack-with-europe-wide-impact-an-hour-before-ukraine-invasion"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.cambridge.org/core/books/tallinn-manual-20-on-the-international-law-applicable-to-cyber-operations/E4FFD83EA790D7C4C3C28FC9CA2FB6C9"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://cms.polsci.ku.dk/english/publications/towards-tallinn-manual-3.0/"
+    },
+    {
+      "id": "16",
+      "rel": "standard",
+      "resource": "https://docs-library.unoda.org/Open-Ended_Working_Group_on_Information_and_Communication_Technologies_-_(2021)/Letter_from_OEWG_Chair_10_July_2025.pdf"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.cybersecuritydatabase.org/en/documents/un-oewg-final-report-2025/"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa24-038a"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.ic3.gov/CSA/2025/250827.pdf"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://attack.mitre.org/campaigns/C0063/"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.anthropic.com/news/disrupting-AI-espionage"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://www.cybercom.mil/About/History/"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://www.congress.gov/crs_external_products/IF/HTML/IF10537.web.html"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://defensescoop.com/2026/01/15/gen-rudd-cybercom-nsa-dual-hat-cyber-force/"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://defensescoop.com/2026/03/10/gen-rudd-cyber-command-commander-nsa-director/"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://www.cybercom.mil/Media/News/Article/4509631/posture-statement-of-general-joshua-m-rudd/"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/organisations/national-cyber-force/about"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://www.gchq.gov.uk/news/king-charles-iii-opens-new-national-cyber-force-headquarters"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/news/cyber-specialist-operations-command-established-to-tackle-the-threats-of-today-and-tomorrow"
+    },
+    {
+      "id": "30",
+      "rel": "standard",
+      "resource": "https://www.gov.uk/government/publications/national-cyber-strategy-2022"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://www.cna.org/Newsletters/PLA%20Update/Issue-20/PLA-Update-Issue-20-April-30-2024.pdf"
+    },
+    {
+      "id": "32",
+      "rel": "reference",
+      "resource": "https://www.defensenews.com/global/asia-pacific/2024/04/23/china-dissolves-strategic-support-force-focused-on-cyber-and-space/"
+    },
+    {
+      "id": "33",
+      "rel": "standard",
+      "resource": "https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/2025/06/25/the-hague-summit-declaration"
+    },
+    {
+      "id": "34",
+      "rel": "reference",
+      "resource": "https://shape.nato.int/operations/operations-and-missions/baltic-sentry"
+    },
+    {
+      "id": "35",
+      "rel": "reference",
+      "resource": "https://2eu.brussels/en/news/nato-reports-sharp-decline-in-baltic-undersea-infrastructure-incidents-but-says-baltic-sentry-s-impact-is-difficult-to-measure"
+    },
+    {
+      "id": "36",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/cra-summary"
+    },
+    {
+      "id": "37",
+      "rel": "reference",
+      "resource": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_1499/IP_26_1499_EN.pdf"
+    },
+    {
+      "id": "38",
+      "rel": "reference",
+      "resource": "https://bills.parliament.uk/bills/4035/stages"
+    },
+    {
+      "id": "39",
+      "rel": "reference",
+      "resource": "https://www.nextgov.com/cybersecurity/2026/11/cisa-updates-cyber-reporting-form-broader-incident-mandate-awaits-approval/417130/"
+    },
+    {
+      "id": "40",
+      "rel": "reference",
+      "resource": "https://www.congress.gov/crs-product/IF12959"
+    },
+    {
+      "id": "41",
+      "rel": "reference",
+      "resource": "https://www.chainalysis.com/blog/crypto-ransomware-2026/"
+    },
+    {
+      "id": "42",
+      "rel": "reference",
+      "resource": "https://www.europol.europa.eu/media-press/newsroom/news/new-measures-issued-against-lockbit"
+    },
+    {
+      "id": "43",
+      "rel": "reference",
+      "resource": "https://www.infosecurity-magazine.com/news-features/top-10-cyber-law-enforcement-2024/"
+    },
+    {
+      "id": "44",
+      "rel": "standard",
+      "resource": "https://csrc.nist.gov/csrc/media/Presentations/2025/nist-pqc-the-road-ahead/images-media/rwcpqc-march2025-moody.pdf"
+    }
+  ]
 }

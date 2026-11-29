@@ -91,8 +91,8 @@
         "label": "Stateless Protocol"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       }
     ]
   },
@@ -176,10 +176,6 @@
         "label": "Synchronization Protocol"
       },
       {
-        "id": "urn:ngm:class:synchronization-protocols",
-        "label": "Synchronization Protocols"
-      },
-      {
         "id": "urn:ngm:class:depth-sensing",
         "label": "Depth Sensing"
       },
@@ -190,6 +186,10 @@
       {
         "id": "urn:ngm:class:real-time-rendering",
         "label": "Real-Time Rendering"
+      },
+      {
+        "id": "urn:ngm:class:sensor-fusion",
+        "label": "Sensor Fusion"
       }
     ],
     "enables": [
@@ -210,6 +210,10 @@
         "label": "High Availability"
       },
       {
+        "id": "urn:ngm:class:metaverse-infrastructure",
+        "label": "Metaverse Infrastructure"
+      },
+      {
         "id": "urn:ngm:class:open-xr",
         "label": "OpenXR"
       },
@@ -220,10 +224,6 @@
       {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
-      },
-      {
-        "id": "urn:ngm:class:immersive-computing",
-        "label": "Immersive Computing"
       }
     ],
     "dependsOn": [
@@ -252,6 +252,10 @@
     ],
     "bridgesTo": [
       {
+        "id": "urn:ngm:class:autonomous-robot",
+        "label": "Autonomous Robot"
+      },
+      {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
       },
@@ -278,10 +282,6 @@
       {
         "id": "urn:ngm:class:geodesy",
         "label": "Geodesy"
-      },
-      {
-        "id": "urn:ngm:class:gesture-recognition",
-        "label": "Gesture Recognition"
       }
     ],
     "uses": [
@@ -350,6 +350,10 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:system-architecture",
+        "label": "System Architecture"
+      },
+      {
         "id": "urn:ngm:class:sc-display-and-rendering",
         "label": "Display and Rendering"
       },
@@ -376,10 +380,6 @@
       {
         "id": "urn:ngm:class:user-experience-design",
         "label": "User Experience Design"
-      },
-      {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
       }
     ]
   },
@@ -388,6 +388,10 @@
     {
       "slug": "blockchain-network",
       "label": "Blockchain Network"
+    },
+    {
+      "slug": "mainframe-computing",
+      "label": "Mainframe Computing"
     }
   ],
   "reviewBinding": {

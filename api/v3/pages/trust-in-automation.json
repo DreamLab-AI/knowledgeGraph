@@ -61,10 +61,6 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:human-robot-interaction",
-        "label": "Human Robot Interaction"
-      },
-      {
         "id": "urn:ngm:class:explainable-ai",
         "label": "Explainable AI"
       },
@@ -92,11 +88,6 @@
       "id": "urn:ngm:class:robotics",
       "label": "Robotics",
       "slug": "robotics"
-    },
-    {
-      "id": "urn:ngm:class:roboticsdomain",
-      "label": "RoboticsDomain",
-      "slug": "roboticsdomain"
     },
     {
       "id": "urn:ngm:class:systems-engineering",
@@ -156,6 +147,10 @@
         "label": "Accessibility"
       },
       {
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
+      },
+      {
         "id": "urn:ngm:class:collaborative-systems-modality-robot",
         "label": "Collaborative Robot"
       },
@@ -176,10 +171,6 @@
         "label": "Social Robotics"
       },
       {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
-      },
-      {
         "id": "urn:ngm:class:teach-pendant",
         "label": "Teach Pendant"
       }
@@ -190,16 +181,12 @@
         "label": "Safety Metrics"
       },
       {
-        "id": "urn:ngm:class:safetymetrics",
-        "label": "SafetyMetrics"
-      },
-      {
         "id": "urn:ngm:class:shared-workspace",
         "label": "Shared Workspace"
       },
       {
-        "id": "urn:ngm:class:sharedworkspace",
-        "label": "SharedWorkspace"
+        "id": "urn:ngm:class:user-experience",
+        "label": "User Experience"
       },
       {
         "id": "urn:ngm:class:interface-design",
@@ -216,16 +203,20 @@
       {
         "id": "urn:ngm:class:user-research",
         "label": "User Research"
+      },
+      {
+        "id": "urn:ngm:class:cognitive-science",
+        "label": "Cognitive Science"
       }
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:safety-metrics",
-        "label": "Safety Metrics"
+        "id": "urn:ngm:class:robot-control",
+        "label": "Robot Control"
       },
       {
-        "id": "urn:ngm:class:safetymetrics",
-        "label": "SafetyMetrics"
+        "id": "urn:ngm:class:safety-metrics",
+        "label": "Safety Metrics"
       },
       {
         "id": "urn:ngm:class:collaboration",
@@ -318,6 +309,10 @@
         "label": "Augmented Reality"
       },
       {
+        "id": "urn:ngm:class:conversational-ai",
+        "label": "Conversational AI"
+      },
+      {
         "id": "urn:ngm:class:human-computer-interaction",
         "label": "Human Computer Interaction"
       },
@@ -340,10 +335,6 @@
       {
         "id": "urn:ngm:class:multimodal-interaction",
         "label": "Multimodal Interaction"
-      },
-      {
-        "id": "urn:ngm:class:natural-language-interface",
-        "label": "Natural Language Interface"
       }
     ],
     "uses": [
@@ -376,8 +367,8 @@
         "label": "Wireframing"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       }
     ],
     "supports": [

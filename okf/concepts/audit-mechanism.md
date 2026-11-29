@@ -39,7 +39,7 @@ standardizedBy:
   - urn:ngm:class:iso-27001
   - urn:ngm:class:nist-cybersecurity-framework
 partOf:
-  - urn:ngm:class:security-information-and-event-management
+  - urn:ngm:class:siem
 relatedTo:
   - urn:ngm:class:data-integrity
   - urn:ngm:class:forensic-investigation

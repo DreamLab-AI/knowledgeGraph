@@ -37,12 +37,7 @@
     "supports": [],
     "standardizedBy": [],
     "partOf": [],
-    "relatedTo": [
-      {
-        "id": "urn:ngm:class:spacecraft-propulsion",
-        "label": "Spacecraft Propulsion"
-      }
-    ]
+    "relatedTo": []
   },
   "inferredSuperClasses": [
     {

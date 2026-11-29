@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Legal compliance is the systematic set of organisational processes, technical controls, governance structures, and documented evidence through which an entity demonstrates adherence to applicable legislation, regulatory requirements, technical standards, and contractual obligations across the full lifecycle of its products, services, and operations. In AI and digital systems contexts, it spans intersecting regimes including data protection law, sector-specific financial and healthcare regulation, product liability, intellectual property, and dedicated AI legislation such as the EU AI Act. Compliance is operationalised through risk classification, conformity assessment procedures, mandatory documentation, appointed accountability roles, and continuous monitoring programmes. It functions as the bridge between abstract legal obligations and concrete engineering and operational practice.",
+  "definition": "Legal compliance is the set of organisational processes, technical controls and documented evidence by which an entity shows that it meets applicable legislation, regulation, binding standards and contractual obligations. In artificial intelligence and digital services it turns abstract legal duties, such as data protection, product safety, sector supervision and AI-specific law, into assigned responsibilities, risk assessments, records and monitoring that a regulator or court can examine.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-governance-and-ethics",
@@ -84,10 +84,6 @@
         "label": "Voluntary Self-Regulation"
       },
       {
-        "id": "urn:ngm:class:self-regulation",
-        "label": "Voluntary Self-Regulation"
-      },
-      {
         "id": "urn:ngm:class:ethics-washing",
         "label": "Ethics Washing"
       }
@@ -108,8 +104,8 @@
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:regtech",
-        "label": "RegTech"
+        "id": "urn:ngm:class:regulatory-technology",
+        "label": "Regulatory Technology"
       },
       {
         "id": "urn:ngm:class:ai-model-card",
@@ -122,10 +118,6 @@
       {
         "id": "urn:ngm:class:explainability",
         "label": "Explainability"
-      },
-      {
-        "id": "urn:ngm:class:ai-model-card",
-        "label": "Model Card"
       }
     ],
     "supports": [
@@ -158,16 +150,12 @@
       {
         "id": "urn:ngm:class:eu-ai-act",
         "label": "EU AI Act"
-      },
-      {
-        "id": "urn:ngm:class:eu-ai-act",
-        "label": "EU AI Act"
       }
     ],
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:intellectual-property-rights-framework",
+        "id": "urn:ngm:class:intellectual-property-rights",
         "label": "Intellectual Property"
       },
       {
@@ -177,10 +165,6 @@
       {
         "id": "urn:ngm:class:liability",
         "label": "Liability"
-      },
-      {
-        "id": "urn:ngm:class:intellectual-property",
-        "label": "Intellectual Property"
       }
     ]
   },
@@ -207,10 +191,6 @@
         "label": "AI Ethics"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
-      },
-      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
       },
@@ -229,6 +209,10 @@
       {
         "id": "urn:ngm:class:algorithmic-accountability",
         "label": "Algorithmic Accountability"
+      },
+      {
+        "id": "urn:ngm:class:algorithmic-bias",
+        "label": "Algorithmic Bias"
       }
     ],
     "requires": [
@@ -295,8 +279,8 @@
         "label": "AI Governance Framework"
       },
       {
-        "id": "urn:ngm:class:ai-transparency-framework",
-        "label": "Ai Transparency Framework"
+        "id": "urn:ngm:class:transparency",
+        "label": "Transparency"
       },
       {
         "id": "urn:ngm:class:ai-governance",
@@ -331,6 +315,10 @@
       "label": "Legal Framework"
     },
     {
+      "slug": "liability",
+      "label": "Liability"
+    },
+    {
       "slug": "virtual-notary-service",
       "label": "Virtual Notary Service"
     }
@@ -339,5 +327,82 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://publications.europa.eu/resource/cellar/b459c07f-86fb-11f1-bf5e-01aa75ed71a1.0006.01/DOC_1"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.europarl.europa.eu/legislative-train/theme-a-europe-fit-for-the-digital-age/file-digital-omnibus-on-ai"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.europarl.europa.eu/RegData/etudes/ATAG/2025/772906/EPRS_ATA(2025)772906_EN.xml"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act/dora-oversight"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.surecloud.com/blog-hub/dora-compliance-guide"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://ico.org.uk/about-the-ico/what-we-do/legislation-we-cover/data-use-and-access-act-2025/the-data-use-and-access-act-2025-what-does-it-mean-for-organisations"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/guidance/data-use-and-access-act-2025-plans-for-commencement"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://www.legislation.gov.uk/ukpga/2025/18/part/5/chapter/1/crossheading/automated-decisionmaking"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://ico.org.uk/about-the-ico/what-we-do/legislation-we-cover/data-use-and-access-act-2025/the-data-use-and-access-act-2025-duaa-summary-of-the-changes/data-protection/"
+    },
+    {
+      "id": "14",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/42001"
+    },
+    {
+      "id": "15",
+      "rel": "standard",
+      "resource": "https://www.nist.gov/itl/ai-risk-management-framework"
+    }
+  ]
 }

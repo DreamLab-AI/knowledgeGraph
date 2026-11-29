@@ -44,8 +44,8 @@
     "bridgesTo": [],
     "uses": [
       {
-        "id": "urn:ngm:class:actuators",
-        "label": "Actuators"
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
       },
       {
         "id": "urn:ngm:class:zigbee",
@@ -61,8 +61,8 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:access-control-system",
-        "label": "Access Control System"
+        "id": "urn:ngm:class:access-control",
+        "label": "Access Control"
       }
     ]
   },
@@ -383,10 +383,6 @@
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:actuator",
-        "label": "Actuator"
-      },
-      {
         "id": "urn:ngm:class:control-system",
         "label": "Control System"
       },
@@ -413,6 +409,10 @@
       {
         "id": "urn:ngm:class:model-predictive-control",
         "label": "Model Predictive Control"
+      },
+      {
+        "id": "urn:ngm:class:digital-signal-processor",
+        "label": "Digital Signal Processor"
       }
     ],
     "supports": [
@@ -475,8 +475,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       },
       {
         "id": "urn:ngm:class:ieee-std-730",

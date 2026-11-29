@@ -11,7 +11,7 @@ is-a:
   - urn:ngm:class:communication-protocol
 enables:
   - urn:ngm:class:digital-payments
-  - urn:ngm:class:access-control-system
+  - urn:ngm:class:access-control
   - urn:ngm:class:digital-payment-system
 uses:
   - urn:ngm:class:hardware-security-module

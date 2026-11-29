@@ -68,8 +68,8 @@
     ],
     "supports": [
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
       },
       {
         "id": "urn:ngm:class:augmented-reality",
@@ -87,10 +87,6 @@
       {
         "id": "urn:ngm:class:stereo-vision",
         "label": "Stereo Vision"
-      },
-      {
-        "id": "urn:ngm:class:computer-vision",
-        "label": "Computer Vision"
       },
       {
         "id": "urn:ngm:class:photogrammetry",
@@ -233,7 +229,7 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {

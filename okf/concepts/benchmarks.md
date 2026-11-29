@@ -3,21 +3,21 @@ okf_version: "0.2"
 type: Class
 title: Benchmarks
 resource: urn:ngm:class:benchmarks
-domain: ai
-description: Benchmarks are standardised tasks, datasets, or workloads used to measure and compare the capabilities or performance of systems, models, or components under controlled, reproducible conditions. In artificial intelligence they encompass curated evaluation suites that probe language understanding, mathematical reasoning, coding, and multimodal perception to produce comparable scores across model ge
+domain: artificial-intelligence
+description: A benchmark is a fixed task, dataset or workload, together with a scoring rule and a run protocol, used to measure and compare the performance of systems under controlled and repeatable conditions. In machine learning, benchmarks such as MMLU, SWE-bench and GPQA Diamond score models on language, reasoning, coding and perception, while in computing hardware, suites such as MLPerf measure throughput
 maturity: established
 quality: 0.74
 is-a:
-  - urn:ngm:class:evaluation-benchmarks-and-leaderboards
+  - urn:ngm:class:benchmark-evaluation
   - urn:ngm:class:performance-metrics
   - urn:ngm:class:reproducibility
 hasPart:
   - urn:ngm:class:evaluation-metric
   - urn:ngm:class:ground-truth-labels
   - urn:ngm:class:held-out-test-sets
-  - urn:ngm:class:evaluation-benchmarks-and-leaderboards
+  - urn:ngm:class:benchmark-evaluation
   - urn:ngm:class:annotation-pipelines
-  - urn:ngm:class:datasets
+  - urn:ngm:class:dataset
   - urn:ngm:class:ai-model-card
 requires:
   - urn:ngm:class:evaluation-metric
@@ -30,8 +30,7 @@ enables:
   - urn:ngm:class:model-evaluation-results
   - urn:ngm:class:model-performance
   - urn:ngm:class:reproducibility
-  - urn:ngm:class:evaluation-benchmarks-and-leaderboards
-  - urn:ngm:class:evaluation-benchmarks-and-leaderboards
+  - urn:ngm:class:benchmark-evaluation
   - urn:ngm:class:model-selection
   - urn:ngm:class:model-comparison
 dependsOn:
@@ -54,7 +53,7 @@ uses:
   - urn:ngm:class:evaluation-metric
   - urn:ngm:class:performance-metrics
   - urn:ngm:class:statistical-testing
-  - urn:ngm:class:datasets
+  - urn:ngm:class:dataset
   - urn:ngm:class:ground-truth-labels
 supports:
   - urn:ngm:class:ai-governance
@@ -90,9 +89,9 @@ relatedTo:
   - urn:ngm:class:transfer-learning
   - urn:ngm:class:foundation-model
   - urn:ngm:class:annotation-pipelines
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T23:30:00Z"}
 ---
 
 # Benchmarks
 
-Benchmarks are standardised tasks, datasets, or workloads used to measure and compare the capabilities or performance of systems, models, or components under controlled, reproducible conditions. In artificial intelligence they encompass curated evaluation suites that probe language understanding, mathematical reasoning, coding, and multimodal perception to produce comparable scores across model generations and research groups. In computing, robotics, and hardware engineering, benchmarks quantify throughput, latency, accuracy, and energy efficiency against fixed reference workloads. Benchmark results are published via leaderboards and model cards to support reproducible science, informed procurement, and regulatory accountability.
+A benchmark is a fixed task, dataset or workload, together with a scoring rule and a run protocol, used to measure and compare the performance of systems under controlled and repeatable conditions. In machine learning, benchmarks such as MMLU, SWE-bench and GPQA Diamond score models on language, reasoning, coding and perception, while in computing hardware, suites such as MLPerf measure throughput and latency. Results are published through leaderboards and model cards and increasingly feed procurement and regulation.

@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "An actuator is a transducer that converts a stored or supplied energy form \u2014 electrical, hydraulic, pneumatic, or thermochemical \u2014 into controlled mechanical motion or force, functioning as the output effector in any closed-loop control chain. Actuators execute commands issued by a controller by producing joint rotations, linear displacements, gripping forces, or compliant deformations, and their dynamic properties (torque density, bandwidth, backdrivability, stiffness) fundamentally bound a system's achievable speed, precision, payload capacity, and intrinsic safety during physical interaction. The choice of actuation technology cascades through every level of system design, from mechanical linkage geometry and energy storage requirements to real-time control law selection and safety-rated force limitation.",
+  "definition": "An actuator is a device that converts supplied energy, whether electrical, hydraulic, pneumatic or thermal, into controlled mechanical motion or force. It is the output stage of a control loop: a controller issues a command, and the actuator turns it into a joint rotation, a linear displacement or a gripping force. Its torque density, bandwidth, stiffness and backdrivability set the speed, precision and safety limits of the machine it drives.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:robo-actuation-and-control",
@@ -46,10 +46,6 @@
       {
         "id": "urn:ngm:class:electric-linear-actuator",
         "label": "Linear Actuator"
-      },
-      {
-        "id": "urn:ngm:class:electric-linear-actuator",
-        "label": "Linear Actuator"
       }
     ],
     "requires": [
@@ -68,6 +64,10 @@
       {
         "id": "urn:ngm:class:sensor",
         "label": "Sensor"
+      },
+      {
+        "id": "urn:ngm:class:motion-control",
+        "label": "Motion Controller"
       }
     ],
     "enables": [
@@ -86,6 +86,22 @@
       {
         "id": "urn:ngm:class:motion-planning",
         "label": "Motion Planning"
+      },
+      {
+        "id": "urn:ngm:class:manipulation",
+        "label": "Manipulation"
+      },
+      {
+        "id": "urn:ngm:class:haptic-feedback",
+        "label": "Haptic Feedback"
+      },
+      {
+        "id": "urn:ngm:class:locomotion",
+        "label": "Locomotion"
+      },
+      {
+        "id": "urn:ngm:class:force-torque-control",
+        "label": "Force Torque Control"
       }
     ],
     "dependsOn": [
@@ -102,11 +118,20 @@
         "label": "Embedded System"
       },
       {
-        "id": "urn:ngm:class:embedded-system",
-        "label": "Embedded System"
+        "id": "urn:ngm:class:sensor",
+        "label": "Sensor"
+      },
+      {
+        "id": "urn:ngm:class:control-system",
+        "label": "Control System"
       }
     ],
-    "implements": [],
+    "implements": [
+      {
+        "id": "urn:ngm:class:robot-actuator",
+        "label": "Robot Actuator"
+      }
+    ],
     "contrastsWith": [
       {
         "id": "urn:ngm:class:passive-mechanism",
@@ -125,9 +150,22 @@
       {
         "id": "urn:ngm:class:internet-of-things",
         "label": "Internet of Things"
+      },
+      {
+        "id": "urn:ngm:class:extended-reality",
+        "label": "Extended Reality"
       }
     ],
-    "uses": [],
+    "uses": [
+      {
+        "id": "urn:ngm:class:ether-cat",
+        "label": "EtherCAT"
+      },
+      {
+        "id": "urn:ngm:class:robot-operating-system",
+        "label": "Robot Operating System"
+      }
+    ],
     "supports": [],
     "standardizedBy": [],
     "partOf": [
@@ -144,8 +182,8 @@
         "label": "Mechatronic System"
       },
       {
-        "id": "urn:ngm:class:cyber-physical-systems",
-        "label": "Cyber-Physical System"
+        "id": "urn:ngm:class:humanoid-robot",
+        "label": "Humanoid Robot"
       }
     ],
     "relatedTo": [
@@ -172,6 +210,14 @@
       {
         "id": "urn:ngm:class:spacecraft-mechanism",
         "label": "Spacecraft Mechanism"
+      },
+      {
+        "id": "urn:ngm:class:robot-component",
+        "label": "Robot Component"
+      },
+      {
+        "id": "urn:ngm:class:prosthetics",
+        "label": "Prosthetics"
       }
     ]
   },
@@ -259,16 +305,8 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:actuators",
-        "label": "Actuators"
-      },
-      {
         "id": "urn:ngm:class:kinematics",
         "label": "Kinematics"
-      },
-      {
-        "id": "urn:ngm:class:sensors",
-        "label": "Sensors"
       },
       {
         "id": "urn:ngm:class:agile-software-development",
@@ -289,6 +327,14 @@
       {
         "id": "urn:ngm:class:logic",
         "label": "Logic"
+      },
+      {
+        "id": "urn:ngm:class:data-centre",
+        "label": "Data Center"
+      },
+      {
+        "id": "urn:ngm:class:hardware",
+        "label": "Hardware"
       }
     ],
     "enables": [
@@ -359,11 +405,11 @@
         "label": "Computer Vision"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
-        "id": "urn:ngm:class:agents",
+        "id": "urn:ngm:class:agent",
         "label": "Intelligent Agents"
       },
       {
@@ -469,8 +515,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -491,7 +537,7 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
@@ -511,12 +557,32 @@
   "wikilinks": [],
   "backlinks": [
     {
+      "slug": "aerial-robot",
+      "label": "Aerial Robot"
+    },
+    {
+      "slug": "autonomous-robot",
+      "label": "Autonomous Robot"
+    },
+    {
       "slug": "closed-loop-control",
       "label": "Closed-Loop Control"
     },
     {
+      "slug": "collaborative-robot",
+      "label": "Collaborative Robot"
+    },
+    {
+      "slug": "control-system",
+      "label": "Control System"
+    },
+    {
       "slug": "control-theory",
       "label": "Control Theory"
+    },
+    {
+      "slug": "embodied-minds",
+      "label": "Embodied Minds"
     },
     {
       "slug": "exoskeleton",
@@ -531,8 +597,8 @@
       "label": "Hydraulic Actuator"
     },
     {
-      "slug": "mechanical-component",
-      "label": "Mechanical Component"
+      "slug": "industrial-robotics",
+      "label": "Industrial Robotics"
     },
     {
       "slug": "mechanical-component",
@@ -553,11 +619,67 @@
     {
       "slug": "robot-hardware",
       "label": "Robot Hardware"
+    },
+    {
+      "slug": "robotics",
+      "label": "Robotics"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Actuator"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Strain_wave_gearing"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://ieeexplore.ieee.org/document/525827"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://spectrum.ieee.org/atlas-humanoid-robot"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://humanoid.guide/hydraulic-vs-electric-actuation-humanoid-robots/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.schaeffler.de/en/news_media/press_releases/press_releases_detail.jsp?id=88156672"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/73933.html"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.automate.org/robotics/blogs/updated-iso-10218-faq"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/pdf/2602.17822"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.science.org/doi/10.1126/sciadv.adi9319"
+    }
+  ]
 }

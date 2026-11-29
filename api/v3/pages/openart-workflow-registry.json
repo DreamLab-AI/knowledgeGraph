@@ -1,0 +1,475 @@
+{
+  "id": "urn:visionflow:page:5951a9e878685173a87466f119a40756fce4688a26793b66744c30859c9f9a01",
+  "title": "OpenArt Workflow Registry",
+  "slug": "openart-workflow-registry",
+  "public": true,
+  "classIri": "urn:ngm:class:openart-workflow-registry",
+  "domain": "artificial-intelligence",
+  "provenance": {
+    "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
+    "label": "jjohare",
+    "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
+    "via": "agent:fill-mesh/1.0"
+  },
+  "certification": {
+    "state": "pending",
+    "keys": []
+  },
+  "definition": "The OpenArt Workflow Registry was the public catalogue of shareable ComfyUI workflows hosted by the AI-art platform OpenArt at openart.ai/workflows. Creators published node-graph workflows as JSON with previews, descriptions and dependency lists, either through the website or from the Share menu of ComfyUI Manager, and other users downloaded, imported or ran them. It was among the largest community workflow galleries until OpenArt discontinued the community in 2026.",
+  "subClassOf": [
+    {
+      "id": "urn:ngm:class:digital-marketplace",
+      "label": "Digital Marketplace"
+    }
+  ],
+  "entityType": "Class",
+  "qualityScore": 0.0,
+  "maturity": "emerging",
+  "relationships": {
+    "hasPart": [],
+    "requires": [],
+    "enables": [],
+    "dependsOn": [],
+    "implements": [],
+    "contrastsWith": [],
+    "bridgesTo": [],
+    "uses": [],
+    "supports": [],
+    "standardizedBy": [],
+    "partOf": [],
+    "relatedTo": []
+  },
+  "inferredSuperClasses": [
+    {
+      "id": "urn:ngm:class:e-commerce",
+      "label": "E-Commerce",
+      "slug": "e-commerce"
+    },
+    {
+      "id": "urn:ngm:class:sc-platform-and-environment",
+      "label": "Platform and Environment",
+      "slug": "sc-platform-and-environment"
+    },
+    {
+      "id": "urn:ngm:class:spatial-computing",
+      "label": "Spatial Computing",
+      "slug": "spatial-computing"
+    },
+    {
+      "id": "urn:ngm:class:human-computer-interaction",
+      "label": "Human Computer Interaction",
+      "slug": "human-computer-interaction"
+    },
+    {
+      "id": "urn:ngm:class:ai-research-area",
+      "label": "AI Research Area",
+      "slug": "ai-research-area"
+    },
+    {
+      "id": "urn:ngm:class:artificial-intelligence",
+      "label": "Artificial Intelligence",
+      "slug": "artificial-intelligence"
+    }
+  ],
+  "inheritedRelations": {
+    "hasPart": [
+      {
+        "id": "urn:ngm:class:order-management",
+        "label": "Order Management"
+      },
+      {
+        "id": "urn:ngm:class:product-catalogue",
+        "label": "Product Catalogue"
+      },
+      {
+        "id": "urn:ngm:class:shopping-cart",
+        "label": "Shopping Cart"
+      },
+      {
+        "id": "urn:ngm:class:edge-computing",
+        "label": "Edge Computing"
+      },
+      {
+        "id": "urn:ngm:class:game-engine",
+        "label": "Game Engine"
+      },
+      {
+        "id": "urn:ngm:class:middleware",
+        "label": "Middleware"
+      },
+      {
+        "id": "urn:ngm:class:mixed-reality-platform",
+        "label": "Mixed Reality Platform"
+      },
+      {
+        "id": "urn:ngm:class:operating-system",
+        "label": "Operating System"
+      }
+    ],
+    "requires": [
+      {
+        "id": "urn:ngm:class:blockchain-infrastructure",
+        "label": "Blockchain Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:digital-wallet",
+        "label": "Digital Wallet"
+      },
+      {
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
+      },
+      {
+        "id": "urn:ngm:class:authentication",
+        "label": "Authentication"
+      },
+      {
+        "id": "urn:ngm:class:digital-identity",
+        "label": "Digital Identity"
+      },
+      {
+        "id": "urn:ngm:class:logistics",
+        "label": "Logistics"
+      },
+      {
+        "id": "urn:ngm:class:payment-system",
+        "label": "Payment System"
+      },
+      {
+        "id": "urn:ngm:class:depth-sensing",
+        "label": "Depth Sensing"
+      }
+    ],
+    "enables": [
+      {
+        "id": "urn:ngm:class:creator-economy",
+        "label": "Creator Economy"
+      },
+      {
+        "id": "urn:ngm:class:nft-trading",
+        "label": "NFT Trading"
+      },
+      {
+        "id": "urn:ngm:class:virtual-asset-trading",
+        "label": "Virtual Asset Exchange"
+      },
+      {
+        "id": "urn:ngm:class:digital-payments",
+        "label": "Digital Payments"
+      },
+      {
+        "id": "urn:ngm:class:personalisation",
+        "label": "Personalisation"
+      },
+      {
+        "id": "urn:ngm:class:supply-chain-visibility",
+        "label": "Supply Chain Visibility"
+      },
+      {
+        "id": "urn:ngm:class:open-xr",
+        "label": "OpenXR"
+      },
+      {
+        "id": "urn:ngm:class:spatial-computing",
+        "label": "Spatial Computing"
+      }
+    ],
+    "dependsOn": [
+      {
+        "id": "urn:ngm:class:cloud-infrastructure",
+        "label": "Cloud Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:cybersecurity",
+        "label": "Cybersecurity"
+      }
+    ],
+    "contrastsWith": [
+      {
+        "id": "urn:ngm:class:traditional-retail",
+        "label": "Traditional Retail"
+      },
+      {
+        "id": "urn:ngm:class:pervasive-computing",
+        "label": "Pervasive Computing"
+      },
+      {
+        "id": "urn:ngm:class:autonomous-agent",
+        "label": "Autonomous Agent"
+      }
+    ],
+    "bridgesTo": [
+      {
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
+      },
+      {
+        "id": "urn:ngm:class:decentralised-finance",
+        "label": "Decentralised Finance"
+      },
+      {
+        "id": "urn:ngm:class:metaverse-commerce",
+        "label": "Metaverse Commerce"
+      },
+      {
+        "id": "urn:ngm:class:3-d-reconstruction",
+        "label": "3D Reconstruction"
+      },
+      {
+        "id": "urn:ngm:class:earth-observation-and-geospatial-sensing",
+        "label": "Earth Observation and Geospatial Sensing"
+      },
+      {
+        "id": "urn:ngm:class:extended-reality",
+        "label": "Extended Reality"
+      },
+      {
+        "id": "urn:ngm:class:extended-reality-xr",
+        "label": "Extended Reality (XR)"
+      },
+      {
+        "id": "urn:ngm:class:geodesy",
+        "label": "Geodesy"
+      }
+    ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:api",
+        "label": "API"
+      },
+      {
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
+      },
+      {
+        "id": "urn:ngm:class:content-delivery-network",
+        "label": "Content Delivery Network"
+      },
+      {
+        "id": "urn:ngm:class:marketplace",
+        "label": "Marketplace"
+      },
+      {
+        "id": "urn:ngm:class:recommendation-system",
+        "label": "Recommendation System"
+      },
+      {
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
+      },
+      {
+        "id": "urn:ngm:class:eye-tracking",
+        "label": "Eye Tracking"
+      },
+      {
+        "id": "urn:ngm:class:geospatial-technology",
+        "label": "Geospatial Technology"
+      }
+    ],
+    "supports": [
+      {
+        "id": "urn:ngm:class:ai-ethics",
+        "label": "AI Ethics"
+      },
+      {
+        "id": "urn:ngm:class:explainable-ai",
+        "label": "Explainable AI"
+      }
+    ],
+    "standardizedBy": [
+      {
+        "id": "urn:ngm:class:open-xr",
+        "label": "OpenXR"
+      },
+      {
+        "id": "urn:ngm:class:web-xr",
+        "label": "WebXR"
+      }
+    ],
+    "relatedTo": [
+      {
+        "id": "urn:ngm:class:conversion-rate-optimisation",
+        "label": "Conversion Rate Optimisation"
+      },
+      {
+        "id": "urn:ngm:class:customer-data-platform",
+        "label": "Customer Data Platform"
+      },
+      {
+        "id": "urn:ngm:class:order-fulfilment",
+        "label": "Order Fulfilment"
+      },
+      {
+        "id": "urn:ngm:class:supply-chain",
+        "label": "Supply Chain"
+      },
+      {
+        "id": "urn:ngm:class:virtual-tourism",
+        "label": "Virtual Tourism"
+      },
+      {
+        "id": "urn:ngm:class:sc-display-and-rendering",
+        "label": "Display and Rendering"
+      },
+      {
+        "id": "urn:ngm:class:sc-interaction",
+        "label": "Interaction Technology"
+      },
+      {
+        "id": "urn:ngm:class:sc-standards-and-interop",
+        "label": "Standards and Interoperability"
+      }
+    ]
+  },
+  "wikilinks": [
+    {
+      "slug": "comfyui-workflows",
+      "label": "ComfyUI workflow"
+    },
+    {
+      "slug": "json",
+      "label": "JSON"
+    },
+    {
+      "slug": "comfy-ui",
+      "label": "ComfyUI"
+    },
+    {
+      "slug": "comfyui-api-specification",
+      "label": "ComfyUI API"
+    },
+    {
+      "slug": "comfyui-manager",
+      "label": "ComfyUI Manager"
+    },
+    {
+      "slug": "package-manager",
+      "label": "Package Manager"
+    },
+    {
+      "slug": "text-to-image-generation",
+      "label": "Text-to-Image Generation"
+    },
+    {
+      "slug": "stable-diffusion",
+      "label": "Stable Diffusion"
+    },
+    {
+      "slug": "sdxl",
+      "label": "SDXL"
+    },
+    {
+      "slug": "flux-1",
+      "label": "Flux.1"
+    },
+    {
+      "slug": "inpainting",
+      "label": "Inpainting"
+    },
+    {
+      "slug": "controlnet",
+      "label": "ControlNet"
+    },
+    {
+      "slug": "ip-adapter",
+      "label": "IP-Adapter"
+    },
+    {
+      "slug": "video-generation",
+      "label": "Video Generation"
+    },
+    {
+      "slug": "civitai",
+      "label": "Civitai"
+    },
+    {
+      "slug": "comfy-org-github-organisation",
+      "label": "Comfy-Org GitHub Organisation"
+    },
+    {
+      "slug": "model-registry",
+      "label": "Model Registry"
+    },
+    {
+      "slug": "digital-marketplace",
+      "label": "Digital Marketplace"
+    }
+  ],
+  "backlinks": [
+    {
+      "slug": "comfy-ui-api-specification",
+      "label": "ComfyUI API Specification"
+    },
+    {
+      "slug": "comfy-ui-manager",
+      "label": "comfyui manager"
+    }
+  ],
+  "reviewBinding": {
+    "current": 0,
+    "stale": 0,
+    "unbound": 0
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://aiwiki.ai/wiki/comfyui"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://openart.ai/workflows/goshnii/flux-redux-simplest-workflow/m7MaHBkd4t3SJWLl9Nj4"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://openart.ai/workflows/all/spotlight"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://huggingface.co/spaces/multimodalart/flux-style-shaping/resolve/60a24db9eeb672d5657f8b773637d1a935919e47/custom_nodes/ComfyUI-Manager/js/comfyui-share-openart.js?download=true"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://note.com/aicu/n/n4556c3e6a51a?hl=en"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://contest.openart.ai/home-copy"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://modal.com/blog/openart-case-study"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.runflow.io/blog/comfyui-workflows-production-ready"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.reddit.com/r/comfyui/comments/1rtehnw/where_are_all_the_workflows_where_do_people_share/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://docs.lykos.ai/stability-matrix/release-notes/2.16.3.html"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://sourceforge.net/projects/stabilitymatrix.mirror/files/v2.16.3/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.reddit.com/r/comfyui/comments/1tdk30j/i_made_comfyflowcom_because_openartai_dispossed/"
+    }
+  ]
+}

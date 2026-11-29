@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Graph Embedding
 resource: urn:ngm:class:graph-embedding
-domain: ai
+domain: artificial-intelligence
 description: Graph embedding is a family of representation-learning techniques that map the nodes, edges, or whole subgraphs of a graph into a continuous low-dimensional vector space while preserving structural and relational properties. The learned vectors place topologically or semantically similar elements close together, enabling machine-learning models to operate on graph-structured data. Methods range fr
 maturity: established
 quality: 0.62

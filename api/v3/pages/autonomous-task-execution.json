@@ -4,18 +4,18 @@
   "slug": "autonomous-task-execution",
   "public": true,
   "classIri": "urn:ngm:class:autonomous-task-execution",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Autonomous Task Execution refers to the capacity of AI agents or automated systems to independently carry out goal-directed actions \u2014 including planning, tool invocation, error recovery, and result validation \u2014 without continuous human supervision. It encompasses the full lifecycle from task decomposition through completion, spanning single-step tool calls and long-horizon multi-step workflows.",
+  "definition": "Autonomous task execution is the ability of an AI system, most often a language-model agent, to carry a goal through to completion without a person approving each step. The system decomposes the goal, chooses and calls tools, observes the results, recovers from failures and checks its own output, repeating this cycle until it judges the task done or hands control back. It differs from scripted automation in that the next action is decided at run time.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:agentic-ai",
@@ -92,10 +92,6 @@
       {
         "id": "urn:ngm:class:reasoning",
         "label": "Reasoning"
-      },
-      {
-        "id": "urn:ngm:class:operational-design-domain",
-        "label": "Operational Design Domain"
       }
     ],
     "enables": [
@@ -168,8 +164,8 @@
     ],
     "implements": [
       {
-        "id": "urn:ngm:class:react-prompting",
-        "label": "ReAct Prompting"
+        "id": "urn:ngm:class:re-act",
+        "label": "ReAct"
       },
       {
         "id": "urn:ngm:class:chain-of-thought",
@@ -329,12 +325,8 @@
         "label": "Long-Horizon Planning"
       },
       {
-        "id": "urn:ngm:class:react-prompting",
+        "id": "urn:ngm:class:re-act",
         "label": "ReAct Prompting"
-      },
-      {
-        "id": "urn:ngm:class:autonomous-operation",
-        "label": "Autonomous Operation"
       },
       {
         "id": "urn:ngm:class:swe-bench",
@@ -373,9 +365,9 @@
       "slug": "agent-based-modelling"
     },
     {
-      "id": "urn:ngm:class:ai-agents",
-      "label": "AI Agents",
-      "slug": "ai-agents"
+      "id": "urn:ngm:class:ai-agent",
+      "label": "AI Agent",
+      "slug": "ai-agent"
     },
     {
       "id": "urn:ngm:class:ai-application",
@@ -416,11 +408,6 @@
       "id": "urn:ngm:class:autonomous-agent",
       "label": "Autonomous Agent",
       "slug": "autonomous-agent"
-    },
-    {
-      "id": "urn:ngm:class:complex-systems-science",
-      "label": "Complex Systems Science",
-      "slug": "complex-systems-science"
     },
     {
       "id": "urn:ngm:class:complexity-science",
@@ -828,16 +815,16 @@
         "label": "Supply Chain Management"
       },
       {
+        "id": "urn:ngm:class:crowd-simulation",
+        "label": "Crowd Simulation"
+      },
+      {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
       },
       {
         "id": "urn:ngm:class:economic-model",
         "label": "Economic Model"
-      },
-      {
-        "id": "urn:ngm:class:epidemiological-modelling",
-        "label": "Epidemiological Modelling"
       }
     ],
     "standardizedBy": [
@@ -880,12 +867,12 @@
         "label": "Artificial Intelligence"
       },
       {
-        "id": "urn:ngm:class:complex-systems-science",
-        "label": "Complex Systems Science"
-      },
-      {
         "id": "urn:ngm:class:complexity-science",
         "label": "Complexity Science"
+      },
+      {
+        "id": "urn:ngm:class:computational-intelligence",
+        "label": "Computational Intelligence"
       },
       {
         "id": "urn:ngm:class:computational-social-science",
@@ -926,8 +913,8 @@
         "label": "AI Agent Payments"
       },
       {
-        "id": "urn:ngm:class:ai-agents",
-        "label": "AI Agents"
+        "id": "urn:ngm:class:ai-system",
+        "label": "AI System"
       },
       {
         "id": "urn:ngm:class:computer-vision",
@@ -1017,8 +1004,8 @@
       "label": "Long-Horizon Planning"
     },
     {
-      "slug": "react-prompting",
-      "label": "ReAct Prompting"
+      "slug": "re-act",
+      "label": "ReAct"
     },
     {
       "slug": "robotics",
@@ -1127,12 +1114,12 @@
       "label": "Agent-to-Agent Protocol"
     },
     {
-      "slug": "agent2-agent-protocol-google-2025",
-      "label": "Agent2Agent Protocol (Google 2025)"
+      "slug": "agent",
+      "label": "Agent"
     },
     {
-      "slug": "agents",
-      "label": "Agents"
+      "slug": "agent2-agent-protocol",
+      "label": "Agent2Agent Protocol"
     },
     {
       "slug": "autonomous-behavior",
@@ -1149,11 +1136,147 @@
     {
       "slug": "error-recovery",
       "label": "Error Recovery"
+    },
+    {
+      "slug": "supervised-automation",
+      "label": "Supervised Automation"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.sciencedirect.com/science/article/abs/pii/0004370271900105"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2210.03629"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2201.11903"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2302.04761"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://openai.com/index/function-calling-and-other-api-updates/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2405.15793"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2305.16291"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2303.11366"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://github.com/Significant-Gravitas/AutoGPT"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2309.07864"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2310.06770"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2308.03688"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2311.12983"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.openai.com/index/why-we-no-longer-evaluate-swe-bench-verified/"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://decodethefuture.org/en/ai-agent-benchmarks-2026/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2503.14499"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation"
+    },
+    {
+      "id": "19",
+      "rel": "standard",
+      "resource": "https://blog.modelcontextprotocol.io/"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2302.12173"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2406.13352"
+    },
+    {
+      "id": "22",
+      "rel": "standard",
+      "resource": "https://genai.owasp.org/top-10-for-agentic-applications-2026/"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://www.aisi.gov.uk/blog/introducing-controlarena-a-library-for-running-ai-control-experiments"
+    },
+    {
+      "id": "24",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "25",
+      "rel": "standard",
+      "resource": "https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://ico.org.uk/about-the-ico/research-reports-impact-and-evaluation/research-and-reports/technology-and-innovation/tech-horizons-and-ico-tech-futures/ico-tech-futures-agentic-ai"
+    }
+  ]
 }

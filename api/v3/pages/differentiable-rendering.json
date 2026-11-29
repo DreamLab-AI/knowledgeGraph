@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Differentiable rendering is a class of algorithms that reformulate the image-formation pipeline so that pixel values are differentiable with respect to scene parameters \u2014 including geometry, surface materials, lighting, and camera pose. By enabling backpropagation through the rendering process, these methods support gradient-based optimisation for inverse rendering, scene reconstruction from 2D observations, and end-to-end training of 3D-aware neural models. The field bridges classical computer graphics with deep learning, treating rendering as a learnable, differentiable module within a larger neural architecture.",
+  "definition": "Differentiable rendering is a family of image-formation methods that make rendered pixel values differentiable with respect to scene parameters such as geometry, materials, lighting and camera pose. Because gradients can be propagated from an image-space loss back to a three-dimensional scene, inverse problems such as reconstruction, material estimation and pose recovery become gradient-based optimisation. The approach joins classical computer graphics to deep learning and underpins neural radiance fields, Gaussian splatting and many 3D generative models.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-technique",
@@ -106,10 +106,6 @@
       {
         "id": "urn:ngm:class:inverse-rendering",
         "label": "Inverse Rendering"
-      },
-      {
-        "id": "urn:ngm:class:pose-estimation",
-        "label": "Object Pose Estimation"
       },
       {
         "id": "urn:ngm:class:3d-generative-model",
@@ -230,10 +226,6 @@
         "label": "Monte Carlo Integration"
       },
       {
-        "id": "urn:ngm:class:rasterization",
-        "label": "Rasterisation"
-      },
-      {
         "id": "urn:ngm:class:spherical-harmonics",
         "label": "Spherical Harmonics"
       },
@@ -285,12 +277,8 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:gaussian-splatting",
-        "label": "Gaussian Splatting"
-      },
-      {
-        "id": "urn:ngm:class:computer-vision",
-        "label": "Computer Vision"
+        "id": "urn:ngm:class:3-d-gaussian-splatting",
+        "label": "3D Gaussian Splatting"
       },
       {
         "id": "urn:ngm:class:neural-scene-representation",
@@ -566,7 +554,7 @@
         "label": "Change Detection"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
@@ -626,8 +614,8 @@
     ],
     "supports": [
       {
-        "id": "urn:ngm:class:decentralized-ai",
-        "label": "Decentralized AI"
+        "id": "urn:ngm:class:decentralised-ai",
+        "label": "Decentralised Ai"
       },
       {
         "id": "urn:ngm:class:federated-learning",
@@ -672,8 +660,8 @@
         "label": "NIST AI Standards"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -704,10 +692,6 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
       },
@@ -730,6 +714,10 @@
       {
         "id": "urn:ngm:class:diffusion-model",
         "label": "Diffusion Model"
+      },
+      {
+        "id": "urn:ngm:class:federated-learning",
+        "label": "Federated Learning"
       }
     ]
   },
@@ -746,10 +734,6 @@
     {
       "slug": "automatic-differentiation",
       "label": "Automatic Differentiation"
-    },
-    {
-      "slug": "gaussian-splatting",
-      "label": "Gaussian Splatting"
     },
     {
       "slug": "pose-estimation",
@@ -772,5 +756,87 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://files.is.tue.mpg.de/black/papers/OpenDR.pdf"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1711.07566"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1904.01786"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1812.01024"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://nvlabs.github.io/nvdiffrast/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2003.08934"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://repo-sam.inria.fr/fungraph/3d-gaussian-splatting/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://mitsuba.readthedocs.io/en/stable/release_notes.html"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2007.08501"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2006.12057"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2209.14988"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2209.11163"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2312.02126"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://research.nvidia.com/labs/toronto-ai/DiffusionRenderer/"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.khronos.org/news/press/gltf-gaussian-splatting-press-release"
+    },
+    {
+      "id": "16",
+      "rel": "standard",
+      "resource": "https://github.com/KhronosGroup/glTF/tree/main/extensions/2.0/Khronos/KHR_gaussian_splatting"
+    }
+  ]
 }

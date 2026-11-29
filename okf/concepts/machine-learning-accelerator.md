@@ -22,7 +22,7 @@ dependsOn:
 implements:
   - urn:ngm:class:hardware-acceleration
 contrastsWith:
-  - urn:ngm:class:cpu
+  - urn:ngm:class:central-processing-unit
 bridgesTo:
   - urn:ngm:class:gpu
   - urn:ngm:class:tensor-processing-unit

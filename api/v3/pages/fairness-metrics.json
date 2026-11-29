@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Quantitative measures and mathematical frameworks used to evaluate whether an AI system produces equitable outcomes across demographic groups. Core metrics include demographic parity, equalized odds, equal opportunity, and predictive parity; selection among them depends on context and regulatory requirements, as metrics can conflict and no single criterion satisfies all fairness definitions simultaneously.",
+  "definition": "Fairness metrics are quantitative measures that compare the behaviour or outcomes of a machine-learning system across groups defined by a protected attribute (or across similar individuals), so that disparities can be detected, reported and constrained. Each metric encodes one specific notion of fairness, such as equal selection rates, equal error rates or equal predictive value, and the notions cannot in general all hold at once.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-governance-and-ethics",
@@ -92,6 +92,10 @@
       {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
+      },
+      {
+        "id": "urn:ngm:class:eu-ai-act",
+        "label": "EU AI Act"
       }
     ],
     "uses": [
@@ -116,6 +120,10 @@
       {
         "id": "urn:ngm:class:responsible-ai",
         "label": "Responsible AI"
+      },
+      {
+        "id": "urn:ngm:class:algorithmic-auditing",
+        "label": "Algorithmic Auditing"
       }
     ],
     "standardizedBy": [
@@ -135,12 +143,28 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
+        "id": "urn:ngm:class:fairness",
+        "label": "Fairness"
       },
       {
         "id": "urn:ngm:class:accountability",
         "label": "Accountability"
+      },
+      {
+        "id": "urn:ngm:class:intersectional-fairness",
+        "label": "Intersectional Fairness"
+      },
+      {
+        "id": "urn:ngm:class:fairness-assessment",
+        "label": "Fairness Assessment"
+      },
+      {
+        "id": "urn:ngm:class:fairness-auditing-tools",
+        "label": "Fairness Auditing Tools"
+      },
+      {
+        "id": "urn:ngm:class:fairness-accuracy-tradeoffs",
+        "label": "Fairness Accuracy Tradeoffs"
       }
     ]
   },
@@ -167,10 +191,6 @@
         "label": "AI Ethics"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
-      },
-      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
       },
@@ -189,6 +209,10 @@
       {
         "id": "urn:ngm:class:algorithmic-accountability",
         "label": "Algorithmic Accountability"
+      },
+      {
+        "id": "urn:ngm:class:algorithmic-bias",
+        "label": "Algorithmic Bias"
       }
     ],
     "requires": [
@@ -247,8 +271,8 @@
         "label": "AI Governance Framework"
       },
       {
-        "id": "urn:ngm:class:ai-transparency-framework",
-        "label": "Ai Transparency Framework"
+        "id": "urn:ngm:class:transparency",
+        "label": "Transparency"
       },
       {
         "id": "urn:ngm:class:ai-governance",
@@ -304,5 +328,42 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "weerts-group-fairness",
+      "rel": "reference",
+      "resource": "https://hildeweerts.github.io/responsiblemachinelearning/fairness/groupfairnessmetrics.html"
+    },
+    {
+      "id": "fraenkel-parity-measures",
+      "rel": "reference",
+      "resource": "https://afraenkel.github.io/fairness-book/content/05-parity-measures.html"
+    },
+    {
+      "id": "kleinberg-2016-tradeoffs",
+      "rel": "evidence",
+      "resource": "https://arxiv.org/abs/1609.05807"
+    },
+    {
+      "id": "nist-sp-1270",
+      "rel": "standard",
+      "resource": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=934464"
+    },
+    {
+      "id": "chouldechova-2017",
+      "rel": "evidence",
+      "resource": "https://arxiv.org/abs/1610.07524"
+    },
+    {
+      "id": "neurips-2022-impossibility",
+      "rel": "reference",
+      "resource": "https://papers.neurips.cc/paper_files/paper/2022/file/d3222559698f41247261b7a6c2bbaedc-Paper-Conference.pdf"
+    },
+    {
+      "id": "nist-ai-rmf-trustworthiness",
+      "rel": "standard",
+      "resource": "https://airc.nist.gov/airmf-resources/airmf/3-sec-characteristics/"
+    }
+  ]
 }

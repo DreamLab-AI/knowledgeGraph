@@ -24,7 +24,7 @@ contrastsWith:
   - urn:ngm:class:server-side-tls
 uses:
   - urn:ngm:class:tls-handshake
-  - urn:ngm:class:asymmetric-cryptography
+  - urn:ngm:class:asymmetric-encryption
 supports:
   - urn:ngm:class:service-mesh
   - urn:ngm:class:microservices

@@ -28,7 +28,6 @@ partOf:
   - urn:ngm:class:distributed-ledger
   - urn:ngm:class:ledger
 relatedTo:
-  - urn:ngm:class:transaction
   - urn:ngm:class:smart-contract
   - urn:ngm:class:ethereum
   - urn:ngm:class:bitcoin

@@ -19,7 +19,7 @@ hasPart:
   - urn:ngm:class:backpropagation
   - urn:ngm:class:gradient-descent
 enables:
-  - urn:ngm:class:ai-fairness
+  - urn:ngm:class:fairness
   - urn:ngm:class:federated-learning
 relatedTo:
   - urn:ngm:class:deep-learning

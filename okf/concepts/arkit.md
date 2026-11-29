@@ -9,13 +9,13 @@ maturity: established
 quality: 0.62
 is-a:
   - urn:ngm:class:augmented-reality
-  - urn:ngm:class:environmental-mapping
+  - urn:ngm:class:environment-mapping
 enables:
   - urn:ngm:class:augmented-reality
 contrastsWith:
   - urn:ngm:class:arcore
 uses:
-  - urn:ngm:class:slam
+  - urn:ngm:class:simultaneous-localisation-and-mapping
   - urn:ngm:class:scene-understanding
   - urn:ngm:class:spatial-anchor
 supports:

@@ -38,8 +38,8 @@
         "label": "Inclusive Participation"
       },
       {
-        "id": "urn:ngm:class:xr-accessibility-standards",
-        "label": "XR Accessibility Standards"
+        "id": "urn:ngm:class:accessibility-standard",
+        "label": "Accessibility Standard"
       },
       {
         "id": "urn:ngm:class:digital-technology-access-equity",
@@ -121,8 +121,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:accessibility-standards",
-        "label": "Accessibility Standards"
+        "id": "urn:ngm:class:accessibility-standard",
+        "label": "Accessibility Standard"
       },
       {
         "id": "urn:ngm:class:user-experience",
@@ -382,10 +382,6 @@
       "label": "Accessibility Standard"
     },
     {
-      "slug": "accessibility-standards",
-      "label": "Accessibility Standards"
-    },
-    {
       "slug": "accessibility-tree",
       "label": "Accessibility Tree"
     },
@@ -400,6 +396,10 @@
     {
       "slug": "assistive-technology-integration",
       "label": "Assistive Technology Integration"
+    },
+    {
+      "slug": "differentiated-instruction",
+      "label": "Differentiated Instruction"
     },
     {
       "slug": "inaccessible-design",

@@ -34,8 +34,8 @@
     "requires": [],
     "enables": [
       {
-        "id": "urn:ngm:class:technology-infrastructure",
-        "label": "Technology Infrastructure"
+        "id": "urn:ngm:class:infrastructure",
+        "label": "Infrastructure"
       },
       {
         "id": "urn:ngm:class:technology-ecosystem",
@@ -52,8 +52,8 @@
         "label": "Systems Engineering"
       },
       {
-        "id": "urn:ngm:class:distributed-system-architecture",
-        "label": "Distributed System Architecture"
+        "id": "urn:ngm:class:distributed-architecture",
+        "label": "Distributed Architecture"
       }
     ],
     "supports": [],
@@ -304,8 +304,8 @@
         "label": "Large Language Model"
       },
       {
-        "id": "urn:ngm:class:nostr-protocol",
-        "label": "Nostr Protocol"
+        "id": "urn:ngm:class:nostr",
+        "label": "Nostr"
       },
       {
         "id": "urn:ngm:class:ontology",

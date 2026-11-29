@@ -15,17 +15,15 @@ hasPart:
   - urn:ngm:class:persistence
   - urn:ngm:class:platform-middleware
   - urn:ngm:class:world-state-service
-  - urn:ngm:class:persistence
 requires:
   - urn:ngm:class:authentication-system
-  - urn:ngm:class:database-system
+  - urn:ngm:class:database
   - urn:ngm:class:networking-layer
 enables:
   - urn:ngm:class:application-development
   - urn:ngm:class:asset-portability
   - urn:ngm:class:interoperability
   - urn:ngm:class:user-identity-management
-  - urn:ngm:class:interoperability
 dependsOn:
   - urn:ngm:class:service-oriented-architecture
   - urn:ngm:class:api-gateway

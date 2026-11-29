@@ -18,7 +18,6 @@ enables:
   - urn:ngm:class:fine-tuning
 dependsOn:
   - urn:ngm:class:scaling-laws
-  - urn:ngm:class:scaling-laws
 implements:
   - urn:ngm:class:neural-network-training
 bridgesTo:

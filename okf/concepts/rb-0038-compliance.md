@@ -17,7 +17,7 @@ contrastsWith:
 supports:
   - urn:ngm:class:robot-safety
 relatedTo:
-  - urn:ngm:class:rb-0056-impedance-control
+  - urn:ngm:class:impedance-control
   - urn:ngm:class:rb-0057-admittance-control
   - urn:ngm:class:rb-0041-inertia
   - urn:ngm:class:rb-0026-robot-joint

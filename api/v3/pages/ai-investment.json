@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "AI Investment is the allocation of capital toward artificial-intelligence research, talent, compute infrastructure, startups, and data assets in pursuit of strategic or financial returns. It spans venture funding, corporate capital expenditure on data centres and chips, sovereign wealth funds, public research grants, and hyperscaler balance-sheet commitments. The scale and concentration of this capital is a primary driver of competitive dynamics among firms and nations, with global AI corporate investment reaching $581 billion in 2025 and Q1 2026 venture activity alone surpassing that figure. Investment categories include frontier-model lab funding, compute infrastructure build-out, application-layer enterprise AI, and sovereign compute programmes. Returns are gated by access to scarce inputs \u2014 advanced semiconductor capacity, high-bandwidth memory, and specialised research talent \u2014 creating oligopolistic supply-side dynamics that shape long-run market structure.",
+  "definition": "AI investment is the commitment of capital to artificial-intelligence development and deployment, covering venture funding of start-ups and frontier laboratories, corporate capital expenditure on chips and data centres, public research and compute programmes, and state-backed funds. It is distinguished from other technology investment by its dependence on scarce semiconductor and electrical capacity, by the concentration of funding in a few very large rounds, and by its entanglement with industrial policy, export controls and regulation.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:economics",
@@ -92,8 +92,8 @@
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:frontier-models",
-        "label": "Frontier Models"
+        "id": "urn:ngm:class:frontier-ai",
+        "label": "Frontier AI"
       },
       {
         "id": "urn:ngm:class:economic-competitiveness",
@@ -130,8 +130,8 @@
         "label": "Geopolitics"
       },
       {
-        "id": "urn:ngm:class:regulatory-frameworks",
-        "label": "Regulatory Frameworks"
+        "id": "urn:ngm:class:regulatory-framework",
+        "label": "Regulatory Framework"
       },
       {
         "id": "urn:ngm:class:ai-regulation",
@@ -148,7 +148,7 @@
     ],
     "implements": [
       {
-        "id": "urn:ngm:class:national-ai-strategies",
+        "id": "urn:ngm:class:national-ai-strategy",
         "label": "National AI Strategies"
       },
       {
@@ -231,10 +231,6 @@
     ],
     "partOf": [],
     "relatedTo": [
-      {
-        "id": "urn:ngm:class:competition-in-ai",
-        "label": "Competition in AI"
-      },
       {
         "id": "urn:ngm:class:ai-chips",
         "label": "AI Chips"
@@ -581,8 +577,8 @@
         "label": "Pure Engineering"
       },
       {
-        "id": "urn:ngm:class:technical-standards",
-        "label": "Technical Standards"
+        "id": "urn:ngm:class:technical-standard",
+        "label": "Technical Standard"
       },
       {
         "id": "urn:ngm:class:ai-alignment",
@@ -607,6 +603,10 @@
         "label": "Financial Infrastructure"
       },
       {
+        "id": "urn:ngm:class:ai-geopolitics",
+        "label": "AI Geopolitics"
+      },
+      {
         "id": "urn:ngm:class:geopolitics",
         "label": "Geopolitics"
       },
@@ -629,16 +629,12 @@
       {
         "id": "urn:ngm:class:quantum-information",
         "label": "Quantum Information"
-      },
-      {
-        "id": "urn:ngm:class:statistics",
-        "label": "Statistics"
       }
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:agent-based-models",
-        "label": "Agent-Based Models"
+        "id": "urn:ngm:class:agent-based-modelling",
+        "label": "Agent-Based Modelling"
       },
       {
         "id": "urn:ngm:class:causal-inference",
@@ -705,16 +701,16 @@
     ],
     "standardizedBy": [
       {
+        "id": "urn:ngm:class:bank-for-international-settlements",
+        "label": "Bank for International Settlements"
+      },
+      {
         "id": "urn:ngm:class:bank-of-england",
         "label": "Bank of England"
       },
       {
-        "id": "urn:ngm:class:bis",
-        "label": "BIS"
-      },
-      {
-        "id": "urn:ngm:class:financial-conduct-authority",
-        "label": "Financial Conduct Authority"
+        "id": "urn:ngm:class:fca",
+        "label": "FCA"
       },
       {
         "id": "urn:ngm:class:hm-treasury",
@@ -749,16 +745,16 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:agents",
-        "label": "Agents"
+        "id": "urn:ngm:class:agent",
+        "label": "Agent"
       },
       {
         "id": "urn:ngm:class:ai-liability",
         "label": "AI Liability"
       },
       {
-        "id": "urn:ngm:class:ai-risks",
-        "label": "AI Risks"
+        "id": "urn:ngm:class:ai-risk",
+        "label": "AI Risk"
       },
       {
         "id": "urn:ngm:class:aml-kyc-compliance",
@@ -868,8 +864,8 @@
       "label": "Foundation Models"
     },
     {
-      "slug": "frontier-models",
-      "label": "Frontier Models"
+      "slug": "frontier-ai",
+      "label": "Frontier AI"
     },
     {
       "slug": "generative-ai",
@@ -980,10 +976,6 @@
       "label": "AI Governance"
     },
     {
-      "slug": "cloud-infrastructure",
-      "label": "Cloud Infrastructure"
-    },
-    {
       "slug": "competition-in-ai",
       "label": "Competition in AI"
     },
@@ -996,24 +988,12 @@
       "label": "EU AI Act Regulatory Instrument"
     },
     {
-      "slug": "foundation-models",
-      "label": "Large-Scale Pretrained Foundation Model"
-    },
-    {
       "slug": "google-deep-mind",
       "label": "Google DeepMind"
     },
     {
-      "slug": "open-ai",
-      "label": "OpenAI Research Organisation"
-    },
-    {
       "slug": "risk-management",
       "label": "Risk Management"
-    },
-    {
-      "slug": "training-data",
-      "label": "Training Data"
     },
     {
       "slug": "industrial-organization-domain",
@@ -1058,5 +1038,122 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://hai.stanford.edu/assets/files/ai_index_report_2026_chapter_4_economy.pdf"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.oecd.org/en/about/news/announcements/2026/02/ai-firms-capture-61-percent-of-global-venture-capital-in-2025.html"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.oecd.org/en/publications/venture-capital-investments-in-artificial-intelligence-through-2025_a13752f5-en/full-report.html"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.datacentres.com/news/hyperscaler-capex-guidance-q3-2026-earnings"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://openai.com/index/five-new-stargate-sites/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://epochai.substack.com/p/openai-stargate-where-the-us-sites"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.iea.org/reports/energy-and-ai/energy-demand-from-ai"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.fidelity.com/news/article/company-news/202610191918RTRSNEWSCOMBINED_KBN3VZ2NT-OUSBS_1"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://techcrunch.com/2026/11/06/openai-reportedly-raises-an-additional-11-billion-at-a-1-25-trillion-valuation/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://live.euronext.com/en/financial-news/factbox-anthropic-shatters-record-books-81-billion-blockbuster-ipo"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.bloomberg.com/news/articles/2026-11-11/openai-anthropic-valuations-fuel-vc-fears-of-startup-correction"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.scientificamerican.com/article/secrets-of-chinese-ai-model-deepseek-revealed-in-landmark-paper/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://hai.stanford.edu/ai-index/2026-ai-index-report"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/publications/ai-opportunities-action-plan-one-year-on/ai-opportunities-action-plan-one-year-on"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/news/engines-of-ai-primed-to-accelerate-new-breakthroughs-economic-growth-and-transform-the-uk-into-an-ai-maker"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://openfuture.eu/our-work/steering-ai-investment/"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.datacenterdynamics.com/en/news/european-investment-bank-and-the-european-commission-sign-mou-to-support-ai-gigafactories-in-the-eu/"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "19",
+      "rel": "standard",
+      "resource": "https://publications.europa.eu/resource/cellar/b459c07f-86fb-11f1-bf5e-01aa75ed71a1.0006.01/DOC_1"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai-2025"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai?issue=64"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://www.nber.org/papers/w32487"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://hai.stanford.edu/news/the-jagged-edge-of-the-ai-boom"
+    }
+  ]
 }

@@ -17,7 +17,7 @@ hasPart:
   - urn:ngm:class:state-synchronisation
   - urn:ngm:class:authentication-layer
 requires:
-  - urn:ngm:class:data-serialization
+  - urn:ngm:class:serialisation
   - urn:ngm:class:identity-management
   - urn:ngm:class:network-protocol
   - urn:ngm:class:schema-registry

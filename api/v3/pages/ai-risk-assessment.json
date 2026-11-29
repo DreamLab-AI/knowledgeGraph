@@ -295,8 +295,8 @@
         "label": "Stakeholder Analysis"
       },
       {
-        "id": "urn:ngm:class:threat-model",
-        "label": "Threat Model"
+        "id": "urn:ngm:class:threat-modelling",
+        "label": "Threat Modelling"
       },
       {
         "id": "urn:ngm:class:documentation",
@@ -559,8 +559,8 @@
         "label": "FCA PS21/3"
       },
       {
-        "id": "urn:ngm:class:fsb",
-        "label": "FSB"
+        "id": "urn:ngm:class:financial-stability-board",
+        "label": "Financial Stability Board"
       },
       {
         "id": "urn:ngm:class:iso-31000",
@@ -575,8 +575,8 @@
         "label": "International Standards on Auditing"
       },
       {
-        "id": "urn:ngm:class:iso-iec-27001",
-        "label": "ISO/IEC 27001"
+        "id": "urn:ngm:class:iso-27001",
+        "label": "ISO 27001"
       },
       {
         "id": "urn:ngm:class:soc-2",
@@ -603,8 +603,8 @@
         "label": "AI Liability"
       },
       {
-        "id": "urn:ngm:class:ai-risks",
-        "label": "AI Risks"
+        "id": "urn:ngm:class:ai-risk",
+        "label": "AI Risk"
       },
       {
         "id": "urn:ngm:class:bias-in-large-language-models",
@@ -635,12 +635,12 @@
   "wikilinks": [],
   "backlinks": [
     {
-      "slug": "ai-governance-framework",
-      "label": "AI Governance Framework"
+      "slug": "ai-development",
+      "label": "AI Development"
     },
     {
-      "slug": "ai-model-development",
-      "label": "AI Model Development"
+      "slug": "ai-governance-framework",
+      "label": "AI Governance Framework"
     },
     {
       "slug": "ai-risk",
@@ -653,6 +653,14 @@
     {
       "slug": "ai-governance-principle",
       "label": "Ai Governance Principle"
+    },
+    {
+      "slug": "expert-elicitation",
+      "label": "Expert Elicitation"
+    },
+    {
+      "slug": "unregulated-deployment",
+      "label": "Unregulated Deployment"
     }
   ],
   "reviewBinding": {

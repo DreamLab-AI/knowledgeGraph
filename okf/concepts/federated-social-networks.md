@@ -8,7 +8,7 @@ description: Federated social networks are distributed communication platforms c
 maturity: emerging
 quality: 0.8
 is-a:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
 enables:
   - urn:ngm:class:social-network-analysis
   - urn:ngm:class:data-privacy
@@ -16,7 +16,7 @@ contrastsWith:
   - urn:ngm:class:social-network-graph
 uses:
   - urn:ngm:class:activity-pub
-  - urn:ngm:class:distributed-system-protocol
+  - urn:ngm:class:distributed-protocol
 relatedTo:
   - urn:ngm:class:decentralised-identity
   - urn:ngm:class:interoperability-standard

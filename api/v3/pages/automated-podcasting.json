@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Automated Podcasting is the application of artificial intelligence, machine learning, and generative systems to partially or fully automate the end-to-end podcast production pipeline\u2014spanning script generation, synthetic voice synthesis, AI-driven audio editing, automated transcription, show-note...",
+  "definition": "Automated Podcasting is the use of machine learning and generative AI to produce podcast episodes with little or no human labour in the production chain. Source documents or prompts are turned into scripts by language models, narrated by synthetic or cloned voices, cleaned by neural audio tools, transcribed, annotated and distributed automatically. It ranges from fully synthetic shows to ordinary human-recorded podcasts that use AI only for editing and metadata.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-application",
@@ -90,8 +90,8 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:audio-signal-processing",
-        "label": "Audio Signal Processing"
+        "id": "urn:ngm:class:audio-processing",
+        "label": "Audio Processing"
       },
       {
         "id": "urn:ngm:class:cloud-computing",
@@ -110,12 +110,8 @@
         "label": "Natural Language Processing"
       },
       {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
-      },
-      {
-        "id": "urn:ngm:class:cloud-computing",
-        "label": "Cloud Computing Infrastructure"
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       }
     ],
     "enables": [
@@ -162,12 +158,12 @@
         "label": "Speech and Voice"
       },
       {
-        "id": "urn:ngm:class:audio-signal-processing",
-        "label": "Audio Signal Processing"
+        "id": "urn:ngm:class:audio-processing",
+        "label": "Audio Processing"
       },
       {
-        "id": "urn:ngm:class:attention",
-        "label": "Attention"
+        "id": "urn:ngm:class:attention-mechanism",
+        "label": "Attention Mechanism"
       },
       {
         "id": "urn:ngm:class:transformer-architecture",
@@ -239,10 +235,6 @@
       {
         "id": "urn:ngm:class:openai-research-organisation-whisper",
         "label": "Open AI Whisper"
-      },
-      {
-        "id": "urn:ngm:class:openai-research-organisation-whisper",
-        "label": "OpenAI Whisper"
       },
       {
         "id": "urn:ngm:class:descript",
@@ -320,20 +312,12 @@
         "label": "AI Companies"
       },
       {
-        "id": "urn:ngm:class:ai-video",
-        "label": "AI Video"
-      },
-      {
         "id": "urn:ngm:class:constitutional-ai-training-methodology-language-model-family",
         "label": "Constitutional AI Language Model Family"
       },
       {
         "id": "urn:ngm:class:instruction-following-conversational-ai-system",
         "label": "Instruction-Following Conversational AI System"
-      },
-      {
-        "id": "urn:ngm:class:generative-ai",
-        "label": "Generative AI"
       },
       {
         "id": "urn:ngm:class:natural-language-processing",
@@ -352,9 +336,9 @@
       "slug": "affective-computing-system"
     },
     {
-      "id": "urn:ngm:class:ai-agent-system",
-      "label": "AI Agent System",
-      "slug": "ai-agent-system"
+      "id": "urn:ngm:class:ai-agent",
+      "label": "AI Agent",
+      "slug": "ai-agent"
     },
     {
       "id": "urn:ngm:class:ai-research-area",
@@ -437,9 +421,19 @@
       "slug": "artificial-intelligence-core"
     },
     {
+      "id": "urn:ngm:class:autonomous-agent",
+      "label": "Autonomous Agent",
+      "slug": "autonomous-agent"
+    },
+    {
       "id": "urn:ngm:class:cognitive-ai",
       "label": "Cognitive AI",
       "slug": "cognitive-ai"
+    },
+    {
+      "id": "urn:ngm:class:goal-directed-system",
+      "label": "Goal-Directed System",
+      "slug": "goal-directed-system"
     },
     {
       "id": "urn:ngm:class:human-computer-interaction",
@@ -462,6 +456,11 @@
       "slug": "pre-trained-model"
     },
     {
+      "id": "urn:ngm:class:agent",
+      "label": "Agent",
+      "slug": "agent"
+    },
+    {
       "id": "urn:ngm:class:cognitive-architecture",
       "label": "Cognitive Architecture",
       "slug": "cognitive-architecture"
@@ -477,11 +476,6 @@
       "slug": "hybrid-ai"
     },
     {
-      "id": "urn:ngm:class:machine-learning-discipline-models",
-      "label": "Machine Learning Models",
-      "slug": "machine-learning-discipline-models"
-    },
-    {
       "id": "urn:ngm:class:model",
       "label": "Model",
       "slug": "model"
@@ -492,9 +486,9 @@
       "slug": "neuro-symbolic-ai"
     },
     {
-      "id": "urn:ngm:class:agent",
-      "label": "Agent",
-      "slug": "agent"
+      "id": "urn:ngm:class:sc-platform-and-environment",
+      "label": "Platform and Environment",
+      "slug": "sc-platform-and-environment"
     },
     {
       "id": "urn:ngm:class:agent-based-modelling",
@@ -502,24 +496,24 @@
       "slug": "agent-based-modelling"
     },
     {
-      "id": "urn:ngm:class:interdisciplinary-science",
-      "label": "Interdisciplinary Science",
-      "slug": "interdisciplinary-science"
-    },
-    {
-      "id": "urn:ngm:class:symbolic-reasoning",
-      "label": "Symbolic Reasoning",
-      "slug": "symbolic-reasoning"
-    },
-    {
       "id": "urn:ngm:class:agent-entity",
       "label": "Agent Entity",
       "slug": "agent-entity"
     },
     {
-      "id": "urn:ngm:class:complex-systems-science",
-      "label": "Complex Systems Science",
-      "slug": "complex-systems-science"
+      "id": "urn:ngm:class:interdisciplinary-science",
+      "label": "Interdisciplinary Science",
+      "slug": "interdisciplinary-science"
+    },
+    {
+      "id": "urn:ngm:class:spatial-computing",
+      "label": "Spatial Computing",
+      "slug": "spatial-computing"
+    },
+    {
+      "id": "urn:ngm:class:symbolic-reasoning",
+      "label": "Symbolic Reasoning",
+      "slug": "symbolic-reasoning"
     },
     {
       "id": "urn:ngm:class:complexity-science",
@@ -582,11 +576,6 @@
       "slug": "general-intelligence"
     },
     {
-      "id": "urn:ngm:class:sc-platform-and-environment",
-      "label": "Platform and Environment",
-      "slug": "sc-platform-and-environment"
-    },
-    {
       "id": "urn:ngm:class:scientific-discovery",
       "label": "Scientific Discovery",
       "slug": "scientific-discovery"
@@ -610,11 +599,6 @@
       "id": "urn:ngm:class:infra-software-engineering",
       "label": "Software Engineering (Infrastructure)",
       "slug": "infra-software-engineering"
-    },
-    {
-      "id": "urn:ngm:class:spatial-computing",
-      "label": "Spatial Computing",
-      "slug": "spatial-computing"
     },
     {
       "id": "urn:ngm:class:cat-ai-infrastructure",
@@ -834,6 +818,10 @@
     ],
     "bridgesTo": [
       {
+        "id": "urn:ngm:class:copyright",
+        "label": "Copyright"
+      },
+      {
         "id": "urn:ngm:class:decentralised-storage",
         "label": "Decentralised Storage"
       },
@@ -860,10 +848,6 @@
       {
         "id": "urn:ngm:class:digital-health",
         "label": "Digital Health"
-      },
-      {
-        "id": "urn:ngm:class:extended-reality",
-        "label": "Extended Reality"
       }
     ],
     "uses": [
@@ -876,28 +860,28 @@
         "label": "Machine Learning"
       },
       {
+        "id": "urn:ngm:class:fine-tuning",
+        "label": "Fine-Tuning"
+      },
+      {
+        "id": "urn:ngm:class:foundation-model",
+        "label": "Foundation Model"
+      },
+      {
+        "id": "urn:ngm:class:self-supervised-learning",
+        "label": "Self-Supervised Learning"
+      },
+      {
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
+      },
+      {
         "id": "urn:ngm:class:neural-network-architecture",
         "label": "Neural Network Architecture"
       },
       {
         "id": "urn:ngm:class:direct-preference-optimisation",
         "label": "Direct Preference Optimisation"
-      },
-      {
-        "id": "urn:ngm:class:embedding-search",
-        "label": "Embedding Search"
-      },
-      {
-        "id": "urn:ngm:class:image-generation",
-        "label": "Diffusion Image Generation"
-      },
-      {
-        "id": "urn:ngm:class:live2d-animation",
-        "label": "Live2D Animation"
-      },
-      {
-        "id": "urn:ngm:class:reinforcement-learning-from-human-feedback",
-        "label": "RLHF"
       }
     ],
     "supports": [
@@ -956,8 +940,8 @@
         "label": "Ofcom Guidance"
       },
       {
-        "id": "urn:ngm:class:uk-online-safety-act",
-        "label": "UK Online Safety Act"
+        "id": "urn:ngm:class:online-safety-act-2023",
+        "label": "Online Safety Act 2023"
       },
       {
         "id": "urn:ngm:class:bbc-generative-ai-principles",
@@ -990,16 +974,16 @@
         "label": "Voice Assistant"
       },
       {
-        "id": "urn:ngm:class:machine-learning-discipline-pipeline",
-        "label": "Machine Learning Pipeline"
+        "id": "urn:ngm:class:ai-system",
+        "label": "AI System"
       },
       {
-        "id": "urn:ngm:class:multi-agent-system",
-        "label": "Multi-Agent System"
+        "id": "urn:ngm:class:autonomous-system",
+        "label": "Autonomous System"
       },
       {
-        "id": "urn:ngm:class:complex-systems-science",
-        "label": "Complex Systems Science"
+        "id": "urn:ngm:class:intelligent-environment",
+        "label": "Intelligent Environment"
       }
     ],
     "relatedTo": [
@@ -1016,24 +1000,24 @@
         "label": "Machine Learning"
       },
       {
+        "id": "urn:ngm:class:deepfakes",
+        "label": "Deepfakes"
+      },
+      {
+        "id": "urn:ngm:class:hallucination",
+        "label": "Hallucination"
+      },
+      {
+        "id": "urn:ngm:class:model-collapse",
+        "label": "Model Collapse"
+      },
+      {
+        "id": "urn:ngm:class:multimodal-ai-architecture-ai",
+        "label": "Multimodal AI"
+      },
+      {
         "id": "urn:ngm:class:audio-processing",
         "label": "Audio Processing"
-      },
-      {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
-      },
-      {
-        "id": "urn:ngm:class:voice-cloning",
-        "label": "Voice Cloning"
-      },
-      {
-        "id": "urn:ngm:class:affective-computing",
-        "label": "Affective Computing"
-      },
-      {
-        "id": "urn:ngm:class:artificial-intimacy",
-        "label": "Artificial Intimacy"
       }
     ]
   },
@@ -1067,8 +1051,8 @@
       "label": "AssemblyAI"
     },
     {
-      "slug": "audio-signal-processing",
-      "label": "Audio Signal Processing"
+      "slug": "audio-processing",
+      "label": "Audio Processing"
     },
     {
       "slug": "audio-technology-domain",
@@ -1251,7 +1235,7 @@
       "label": "ApplicationLayer"
     },
     {
-      "slug": "attention",
+      "slug": "attention-mechanism",
       "label": "Attention"
     },
     {
@@ -1287,10 +1271,6 @@
       "label": "Speech and Voice"
     },
     {
-      "slug": "speech-recognition",
-      "label": "Speech Recognition"
-    },
-    {
       "slug": "text-to-speech",
       "label": "Text-to-Speech"
     },
@@ -1304,5 +1284,132 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://blog.google/innovation-and-ai/models-and-research/google-labs/notebooklm-audio-overviews-50-languages/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2212.04356"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://huggingface.co/openai/whisper-large-v3-turbo"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1609.03499"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1712.05884"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1905.09263"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2010.05646"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2106.06103"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2105.06337"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2205.04421"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2306.07691"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2005.07143"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://newsroom.spotify.com/2025-02-20/spotify-opens-up-support-for-elevenlabs-audiobook-content/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://blog.google/innovation-and-ai/models-and-research/google-labs/notebook-lm-audio-video-overviews-more-languages-longer-content/"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://techcrunch.com/2026/05/21/spotify-adds-ai-powered-qa-and-briefing-generation-features-to-podcasts/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://podnews.net/update/spotify-investor-day26"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://elevenlabs.io/blog/tender-22bn"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.bloomberg.com/news/articles/2026-11-25/elevenlabs-in-early-talks-for-2027-funding-at-33-billion-value"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://ssrs.com/insights/the-infinite-dial-2025/"
+    },
+    {
+      "id": "20",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/C/2026/6005/oj/eng"
+    },
+    {
+      "id": "21",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/code-practice-transparency-ai-generated-content"
+    },
+    {
+      "id": "22",
+      "rel": "standard",
+      "resource": "https://spec.c2pa.org/specifications/specifications/2.2/specs/C2PA_Specification"
+    },
+    {
+      "id": "23",
+      "rel": "standard",
+      "resource": "https://podcasting2.org/docs/podcast-namespace/tags/txt"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://support.castos.com/article/502-ai-content-disclosure"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://stablediffusionfrivolous.com/legislation/federal/no-fakes-act/"
+    }
+  ]
 }

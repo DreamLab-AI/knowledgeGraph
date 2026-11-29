@@ -9,13 +9,11 @@ maturity: draft
 quality: 0.5
 is-a:
   - urn:ngm:class:sc-standards-and-interop
-  - urn:ngm:class:technical-standards
+  - urn:ngm:class:technical-standard
 requires:
   - urn:ngm:class:collaboration
   - urn:ngm:class:protocol-development
   - urn:ngm:class:standards-body
-  - urn:ngm:class:standards-bodies
-  - urn:ngm:class:collaboration
 enables:
   - urn:ngm:class:asset-portability
   - urn:ngm:class:interoperability

@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Behavioural analytics is the security and analytics discipline that establishes baseline patterns of user, device and entity activity and detects meaningful deviations that may indicate threats, fraud or compromise. It applies statistical modelling and machine learning to telemetry such as login times, access sequences and transaction behaviour to surface anomalies that signature-based controls miss. The approach underpins user and entity behaviour analytics (UEBA) within modern security operations.",
+  "definition": "Behavioural analytics is the practice of modelling the recorded actions of people, devices and software entities, then measuring how far new activity departs from what is normal for that subject or its peers. It draws on statistics and machine learning applied to event logs, transactions and clickstreams. Its main uses are security monitoring, fraud prevention and personalisation, where it produces risk scores or predictions instead of the fixed verdicts of signature and rule-based controls.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:security",
@@ -46,6 +46,10 @@
       {
         "id": "urn:ngm:class:user-profiling",
         "label": "User Profiling"
+      },
+      {
+        "id": "urn:ngm:class:real-time-inference",
+        "label": "Real-Time Inference"
       }
     ],
     "requires": [
@@ -60,6 +64,10 @@
       {
         "id": "urn:ngm:class:feature-engineering",
         "label": "Feature Engineering"
+      },
+      {
+        "id": "urn:ngm:class:labelled-dataset",
+        "label": "Labelled Dataset"
       }
     ],
     "enables": [
@@ -108,21 +116,18 @@
       {
         "id": "urn:ngm:class:stream-processing",
         "label": "Event Stream Processing"
-      },
-      {
-        "id": "urn:ngm:class:stream-processing",
-        "label": "Event Stream Processing"
       }
     ],
-    "implements": [],
+    "implements": [
+      {
+        "id": "urn:ngm:class:behavioral-modeling",
+        "label": "Behavioral Modeling"
+      }
+    ],
     "contrastsWith": [
       {
         "id": "urn:ngm:class:threat-detection",
         "label": "Threat Detection"
-      },
-      {
-        "id": "urn:ngm:class:rule-based-systems",
-        "label": "Rule-Based System"
       },
       {
         "id": "urn:ngm:class:rule-based-systems",
@@ -167,12 +172,32 @@
       {
         "id": "urn:ngm:class:time-series-analysis",
         "label": "Time Series Analysis"
+      },
+      {
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
+      },
+      {
+        "id": "urn:ngm:class:graph-neural-network",
+        "label": "Graph Neural Network"
+      },
+      {
+        "id": "urn:ngm:class:lstm",
+        "label": "LSTM"
       }
     ],
     "supports": [
       {
         "id": "urn:ngm:class:risk-assessment",
         "label": "Risk Assessment"
+      },
+      {
+        "id": "urn:ngm:class:security-operations-centre",
+        "label": "Security Operations Centre"
+      },
+      {
+        "id": "urn:ngm:class:compliance-monitoring",
+        "label": "Compliance Monitoring"
       }
     ],
     "standardizedBy": [],
@@ -184,8 +209,8 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:intrusion-detection-system",
-        "label": "Intrusion Detection System"
+        "id": "urn:ngm:class:intrusion-detection",
+        "label": "Intrusion Detection"
       },
       {
         "id": "urn:ngm:class:access-control",
@@ -319,8 +344,8 @@
         "label": "Computational Infrastructure"
       },
       {
-        "id": "urn:ngm:class:optimisation-algorithm",
-        "label": "Optimisation Algorithm"
+        "id": "urn:ngm:class:neural-network-architecture",
+        "label": "Neural Network Architecture"
       }
     ],
     "enables": [
@@ -337,6 +362,10 @@
         "label": "Trust"
       },
       {
+        "id": "urn:ngm:class:adaptive-npcs",
+        "label": "Adaptive NPCs"
+      },
+      {
         "id": "urn:ngm:class:autonomous-system",
         "label": "Autonomous Systems"
       },
@@ -345,16 +374,12 @@
         "label": "Computer Vision"
       },
       {
+        "id": "urn:ngm:class:content-generation",
+        "label": "Content Generation"
+      },
+      {
         "id": "urn:ngm:class:deep-learning",
         "label": "Deep Learning"
-      },
-      {
-        "id": "urn:ngm:class:generative-ai",
-        "label": "Generative AI"
-      },
-      {
-        "id": "urn:ngm:class:natural-language-processing",
-        "label": "Natural Language Processing"
       }
     ],
     "dependsOn": [
@@ -477,6 +502,10 @@
         "label": "Association Rule Learning"
       },
       {
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
+      },
+      {
         "id": "urn:ngm:class:data-governance",
         "label": "Data Governance"
       },
@@ -487,10 +516,6 @@
       {
         "id": "urn:ngm:class:responsible-ai",
         "label": "Responsible AI"
-      },
-      {
-        "id": "urn:ngm:class:smart-grid",
-        "label": "Smart Grid"
       }
     ],
     "uses": [
@@ -571,8 +596,8 @@
         "label": "NIST Cybersecurity Framework"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -615,10 +640,6 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:knowledge-representation",
         "label": "Knowledge Representation"
       },
@@ -633,6 +654,10 @@
       {
         "id": "urn:ngm:class:responsible-ai",
         "label": "Responsible AI"
+      },
+      {
+        "id": "urn:ngm:class:adversarial-machine-learning",
+        "label": "Adversarial Machine Learning"
       }
     ]
   },
@@ -645,6 +670,10 @@
     {
       "slug": "activity-data",
       "label": "Activity Data"
+    },
+    {
+      "slug": "behavioural-science",
+      "label": "Behavioural Science"
     },
     {
       "slug": "customer-experience-management",
@@ -663,5 +692,137 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://learn.microsoft.com/en-us/azure/sentinel/identify-threats-with-entity-behavior-analytics"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/1541880.1541882"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/ICDM.2008.17"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/335191.335388"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1162/neco.1997.9.8.1735"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1706.03762"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1609.02907"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/3439950"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.ibm.com/think/topics/ueba"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.sec.gov/Archives/edgar/data/858877/000119312524070175/d783088dex991.htm"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.exabeam.com/press-releases/exabeam-and-logrhythm-complete-merger-and-announce-new-company-details/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://consilien.com/news/gartner-magic-quadrant-siem-2026"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.darktrace.com/news/darktrace-announces-formal-completion-of-its-acquisition-by-thoma-bravo"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.21106.html"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://learn.microsoft.com/en-us/azure/sentinel/anomalies-reference"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://learn.microsoft.com/en-us/azure/sentinel/ueba-anomalies-on-behaviors"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.sei.cmu.edu/library/insider-threat-test-dataset/"
+    },
+    {
+      "id": "18",
+      "rel": "standard",
+      "resource": "https://www.psr.org.uk/media/rhelv4op/ps25-5-app-scams-reimbursement-consolidated-policy-statement-may-2025.pdf"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1808.09781"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/3331184.3331380"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/3068332"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2306.14263"
+    },
+    {
+      "id": "23",
+      "rel": "standard",
+      "resource": "https://attack.mitre.org/resources/updates/updates-october-2025/"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://bratby.law/data-use-and-access-act-2025-commencement/"
+    },
+    {
+      "id": "25",
+      "rel": "standard",
+      "resource": "https://www.legislation.gov.uk/ukpga/2025/18/part/5/chapter/1/crossheading/automated-decisionmaking/2025-06-19"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-sharing/anonymisation/about-this-guidance/"
+    }
+  ]
 }

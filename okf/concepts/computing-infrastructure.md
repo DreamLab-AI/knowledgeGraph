@@ -13,7 +13,7 @@ hasPart:
   - urn:ngm:class:storage-infrastructure
   - urn:ngm:class:network-infrastructure
   - urn:ngm:class:gpu-compute
-  - urn:ngm:class:networking-infrastructure
+  - urn:ngm:class:network-infrastructure
 enables:
   - urn:ngm:class:ai-infrastructure
   - urn:ngm:class:orchestration

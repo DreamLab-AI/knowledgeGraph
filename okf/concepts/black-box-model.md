@@ -4,24 +4,23 @@ type: Class
 title: Black-Box Model
 resource: urn:ngm:class:black-box-model
 domain: artificial-intelligence
-description: A black-box model is a predictive system whose internal decision logic is opaque or too complex for a human to inspect directly, so it can only be understood through its inputs and outputs. Many high-performing machine-learning systems, such as deep neural networks and large ensembles, are black-box in nature, trading interpretability for accuracy. This opacity motivates post-hoc explanation techn
+description: A black-box model is a predictive system whose internal reasoning cannot be directly inspected or understood by a human, so that it is characterised only by the relationship between its inputs and outputs. Deep neural networks, large tree ensembles and foundation models are typical examples. Opacity arises from scale and non-linear composition rather than secrecy alone, and it is managed through p
 maturity: established
 quality: 0.62
 is-a:
-  - urn:ngm:class:model-interpretability
   - urn:ngm:class:machine-learning-discipline-model
   - urn:ngm:class:predictive-model
 hasPart:
   - urn:ngm:class:prediction-interface
   - urn:ngm:class:opaque-internal-logic
   - urn:ngm:class:input-output-mapping
-  - urn:ngm:class:model-parameters
+  - urn:ngm:class:parameter
   - urn:ngm:class:feature-representation
   - urn:ngm:class:loss-function
   - urn:ngm:class:training-procedure
 requires:
   - urn:ngm:class:explainable-ai
-  - urn:ngm:class:model-interpretability
+  - urn:ngm:class:interpretability
   - urn:ngm:class:post-hoc-explanation
   - urn:ngm:class:feature-importance
   - urn:ngm:class:model-evaluation
@@ -29,6 +28,10 @@ requires:
   - urn:ngm:class:validation-protocol
   - urn:ngm:class:audit-mechanism
   - urn:ngm:class:accountability
+  - urn:ngm:class:performance-metrics
+  - urn:ngm:class:conformity-assessment
+  - urn:ngm:class:technical-documentation
+  - urn:ngm:class:human-oversight
 enables:
   - urn:ngm:class:high-accuracy-prediction
   - urn:ngm:class:complex-pattern-recognition
@@ -108,9 +111,9 @@ relatedTo:
   - urn:ngm:class:ai-model-card
   - urn:ngm:class:ai-alignment
   - urn:ngm:class:uncertainty-quantification
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:47:38Z"}
 ---
 
 # Black-Box Model
 
-A black-box model is a predictive system whose internal decision logic is opaque or too complex for a human to inspect directly, so it can only be understood through its inputs and outputs. Many high-performing machine-learning systems, such as deep neural networks and large ensembles, are black-box in nature, trading interpretability for accuracy. This opacity motivates post-hoc explanation techniques and contrasts with inherently interpretable white-box models where the reasoning is transparent.
+A black-box model is a predictive system whose internal reasoning cannot be directly inspected or understood by a human, so that it is characterised only by the relationship between its inputs and outputs. Deep neural networks, large tree ensembles and foundation models are typical examples. Opacity arises from scale and non-linear composition rather than secrecy alone, and it is managed through post-hoc explanation, interpretability research, documentation and regulation.

@@ -17,7 +17,6 @@ enables:
   - urn:ngm:class:metaverse-content-creation
   - urn:ngm:class:virtual-environment-design
   - urn:ngm:class:xr-applications
-  - urn:ngm:class:metaverse-content-creation
 bridgesTo:
   - urn:ngm:class:software-development
   - urn:ngm:class:computer-vision

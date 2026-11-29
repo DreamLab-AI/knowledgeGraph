@@ -15,7 +15,7 @@
     "state": "pending",
     "keys": []
   },
-  "definition": "Semiconductor manufacturing is the multi-stage industrial process that fabricates integrated circuits on silicon wafers through cycles of deposition, photolithographic patterning, etching, doping, and metallisation in cleanroom fabs. It transforms electronic designs into physical chips at nanometre feature sizes and is the foundation of all modern computing hardware. The capital-intensive supply chain spans wafer production, fabrication, packaging, and test.",
+  "definition": "Semiconductor fabrication is the industrial process by which integrated circuits and discrete semiconductor devices are constructed on crystalline silicon or compound semiconductor wafers through iterative cycles of deposition, photolithography, etching, doping, and planarisation. Each process generation, characterised by a technology node (e.g. 7 nm, 3 nm, 2 nm), defines achievable feature sizes and transistor densities, directly determining the computational density and power efficiency of the resulting chips. Fabrication occurs in ISO Class 1\u20135 cleanrooms to suppress particle contamination, with yield management and statistical process control being critical disciplines. The field bridges materials science, quantum mechanics, chemical engineering, and precision metrology to produce the foundational hardware layer for all digital computing, AI accelerators, communications infrastructure, and embedded systems.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:infrastructure",
@@ -38,6 +38,26 @@
       {
         "id": "urn:ngm:class:wafer-fabrication",
         "label": "Wafer Fabrication"
+      },
+      {
+        "id": "urn:ngm:class:photolithography",
+        "label": "Photolithography"
+      },
+      {
+        "id": "urn:ngm:class:chemical-vapour-deposition",
+        "label": "Chemical Vapour Deposition"
+      },
+      {
+        "id": "urn:ngm:class:ion-implantation",
+        "label": "Ion Implantation"
+      },
+      {
+        "id": "urn:ngm:class:chemical-mechanical-planarisation",
+        "label": "Chemical Mechanical Planarisation"
+      },
+      {
+        "id": "urn:ngm:class:atomic-layer-deposition",
+        "label": "Atomic Layer Deposition"
       }
     ],
     "requires": [
@@ -48,6 +68,22 @@
       {
         "id": "urn:ngm:class:nanotechnology",
         "label": "Nanotechnology"
+      },
+      {
+        "id": "urn:ngm:class:process-control",
+        "label": "Process Control"
+      },
+      {
+        "id": "urn:ngm:class:cleanroom",
+        "label": "Cleanroom"
+      },
+      {
+        "id": "urn:ngm:class:silicon-wafer",
+        "label": "Silicon Wafer"
+      },
+      {
+        "id": "urn:ngm:class:extreme-ultraviolet-lithography",
+        "label": "Extreme Ultraviolet Lithography"
       }
     ],
     "enables": [
@@ -58,20 +94,65 @@
       {
         "id": "urn:ngm:class:hardware-acceleration",
         "label": "Hardware Acceleration"
+      },
+      {
+        "id": "urn:ngm:class:gpu",
+        "label": "GPU"
+      },
+      {
+        "id": "urn:ngm:class:integrated-circuit",
+        "label": "Integrated Circuit"
+      },
+      {
+        "id": "urn:ngm:class:processor",
+        "label": "Microprocessor"
+      },
+      {
+        "id": "urn:ngm:class:memory-chip",
+        "label": "Memory Chip"
       }
     ],
     "dependsOn": [
       {
         "id": "urn:ngm:class:supply-chain",
         "label": "Supply Chain"
+      },
+      {
+        "id": "urn:ngm:class:energy-consumption",
+        "label": "Energy Consumption"
+      },
+      {
+        "id": "urn:ngm:class:rare-earth-materials",
+        "label": "Rare Earth Materials"
       }
     ],
     "implements": [],
-    "contrastsWith": [],
+    "contrastsWith": [
+      {
+        "id": "urn:ngm:class:additive-manufacturing",
+        "label": "Additive Manufacturing"
+      },
+      {
+        "id": "urn:ngm:class:printed-circuit-board-assembly",
+        "label": "Printed Circuit Board Assembly"
+      }
+    ],
     "bridgesTo": [
       {
         "id": "urn:ngm:class:computer-architecture",
         "label": "Computer Architecture"
+      },
+      {
+        "id": "urn:ngm:class:quantum-computing",
+        "label": "Quantum Computing"
+      },
+      {
+        "id": "urn:ngm:class:neuromorphic-computing",
+        "label": "Neuromorphic Computing"
+      },
+      {
+        "id": "urn:ngm:class:artificial-intelligence-hardware",
+        "label": "Artificial Intelligence Hardware"
       }
     ],
     "uses": [
@@ -90,7 +171,16 @@
         "label": "GPU Computing"
       }
     ],
-    "standardizedBy": [],
+    "standardizedBy": [
+      {
+        "id": "urn:ngm:class:jedec",
+        "label": "JEDEC"
+      },
+      {
+        "id": "urn:ngm:class:semi-standards",
+        "label": "SEMI Standards"
+      }
+    ],
     "partOf": [
       {
         "id": "urn:ngm:class:supply-chain",
@@ -101,6 +191,18 @@
       {
         "id": "urn:ngm:class:hardware",
         "label": "Hardware"
+      },
+      {
+        "id": "urn:ngm:class:moore-s-law",
+        "label": "Moore's Law"
+      },
+      {
+        "id": "urn:ngm:class:technology-node",
+        "label": "Technology Node"
+      },
+      {
+        "id": "urn:ngm:class:yield-management",
+        "label": "Yield Management"
       }
     ]
   },
@@ -128,32 +230,32 @@
         "label": "Cloud Computing"
       },
       {
+        "id": "urn:ngm:class:containerisation",
+        "label": "Containerisation"
+      },
+      {
+        "id": "urn:ngm:class:content-delivery-network",
+        "label": "Content Delivery Network"
+      },
+      {
         "id": "urn:ngm:class:data-storage",
         "label": "Data Storage"
+      },
+      {
+        "id": "urn:ngm:class:distributed-computing",
+        "label": "Distributed Computing"
+      },
+      {
+        "id": "urn:ngm:class:edge-computing",
+        "label": "Edge Computing"
       },
       {
         "id": "urn:ngm:class:identity-management",
         "label": "Identity Management"
       },
       {
-        "id": "urn:ngm:class:networking",
-        "label": "Networking"
-      },
-      {
-        "id": "urn:ngm:class:security",
-        "label": "Security"
-      },
-      {
-        "id": "urn:ngm:class:software-engineering",
-        "label": "Software Engineering"
-      },
-      {
-        "id": "urn:ngm:class:cloud-infrastructure",
-        "label": "Cloud Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:cloud-native-applications",
-        "label": "Cloud-Native Applications"
+        "id": "urn:ngm:class:load-balancing",
+        "label": "Load Balancing"
       }
     ],
     "requires": [
@@ -196,6 +298,10 @@
         "label": "Distributed Collaboration"
       },
       {
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
+      },
+      {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
       },
@@ -204,16 +310,12 @@
         "label": "Spatial Computing"
       },
       {
+        "id": "urn:ngm:class:technology-ecosystem",
+        "label": "Technology Ecosystem"
+      },
+      {
         "id": "urn:ngm:class:autonomous-system",
         "label": "Autonomous System"
-      },
-      {
-        "id": "urn:ngm:class:decision-support",
-        "label": "Decision Support"
-      },
-      {
-        "id": "urn:ngm:class:intelligent-automation",
-        "label": "Intelligent Automation"
       }
     ],
     "contrastsWith": [
@@ -248,6 +350,12 @@
         "label": "Telecollaboration"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:fault-tolerance",
@@ -268,8 +376,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -282,40 +390,69 @@
         "label": "Edge Computing"
       },
       {
+        "id": "urn:ngm:class:infra-computing-and-cloud",
+        "label": "Computing and Cloud"
+      },
+      {
+        "id": "urn:ngm:class:infrastructure-as-code",
+        "label": "Infrastructure as Code"
+      },
+      {
+        "id": "urn:ngm:class:kubernetes",
+        "label": "Kubernetes"
+      },
+      {
         "id": "urn:ngm:class:microservices",
         "label": "Microservices"
       },
       {
-        "id": "urn:ngm:class:compute-infrastructure",
-        "label": "Compute Infrastructure"
+        "id": "urn:ngm:class:platform-engineering",
+        "label": "Platform Engineering"
       },
       {
-        "id": "urn:ngm:class:data-management",
-        "label": "Data Management"
-      },
-      {
-        "id": "urn:ngm:class:infra-network-and-comms",
-        "label": "Network and Communication"
-      },
-      {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
-      },
-      {
-        "id": "urn:ngm:class:ai-technique",
-        "label": "AI Technique"
+        "id": "urn:ngm:class:site-reliability-engineering",
+        "label": "Site Reliability Engineering"
       }
     ]
   },
-  "wikilinks": [],
+  "wikilinks": [
+    {
+      "slug": "computer-science",
+      "label": "Computer Science"
+    },
+    {
+      "slug": "energy-consumption",
+      "label": "Energy Consumption"
+    },
+    {
+      "slug": "owl-thing",
+      "label": "owl:Thing"
+    }
+  ],
   "backlinks": [
+    {
+      "slug": "bitcoin-mining",
+      "label": "Bitcoin Mining"
+    },
     {
       "slug": "compute-infrastructure",
       "label": "Compute Infrastructure"
     },
     {
+      "slug": "hardware-and-edge",
+      "label": "Hardware and Edge"
+    },
+    {
       "slug": "integrated-circuit",
       "label": "Integrated Circuit"
+    },
+    {
+      "slug": "physical-layer",
+      "label": "Physical Layer"
+    },
+    {
+      "slug": "processor",
+      "label": "Processor"
     },
     {
       "slug": "taiwan-semiconductor-manufacturing-company",

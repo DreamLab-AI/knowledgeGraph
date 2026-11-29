@@ -4,7 +4,7 @@ type: Class
 title: Data Augmentation
 resource: urn:ngm:class:data-augmentation
 domain: machine-learning
-description: Data augmentation is a machine learning technique that expands a training dataset by applying label-preserving transformations or synthesising new examples from existing data. Typical methods include geometric and photometric image transforms, noise injection, and generative model sampling such as GAN-produced samples, diffusion-model synthesis, and mixing-based strategies such as Mixup and CutMix
+description: Data augmentation is the practice of enlarging or diversifying a training set by applying transformations that are expected to leave the target label unchanged, or by synthesising new examples from existing ones. It acts as an implicit regulariser that encodes known invariances, reduces overfitting, and improves generalisation and robustness when labelled data is scarce. Methods range from hand-wr
 maturity: established
 quality: 0.9
 is-a:
@@ -20,7 +20,7 @@ hasPart:
   - urn:ngm:class:autoaugment
   - urn:ngm:class:randaugment
   - urn:ngm:class:feature-space-augmentation
-  - urn:ngm:class:generative-adversarial-networks
+  - urn:ngm:class:generative-adversarial-network
   - urn:ngm:class:variational-autoencoder
   - urn:ngm:class:diffusion-model
   - urn:ngm:class:synthetic-data
@@ -31,9 +31,9 @@ requires:
   - urn:ngm:class:deep-learning
   - urn:ngm:class:data-collection
 enables:
-  - urn:ngm:class:model-generalisation
+  - urn:ngm:class:generalisation
   - urn:ngm:class:overfitting-prevention
-  - urn:ngm:class:model-robustness
+  - urn:ngm:class:robustness
   - urn:ngm:class:class-imbalance-mitigation
   - urn:ngm:class:overfitting
   - urn:ngm:class:image-classification
@@ -49,7 +49,7 @@ contrastsWith:
   - urn:ngm:class:data-collection
   - urn:ngm:class:active-learning
 uses:
-  - urn:ngm:class:generative-adversarial-networks
+  - urn:ngm:class:generative-adversarial-network
   - urn:ngm:class:variational-autoencoder
   - urn:ngm:class:diffusion-model
   - urn:ngm:class:synthetic-data-generator
@@ -64,19 +64,18 @@ supports:
   - urn:ngm:class:few-shot-learning
   - urn:ngm:class:computer-vision
   - urn:ngm:class:natural-language-processing
-  - urn:ngm:class:speech-recognition
+  - urn:ngm:class:automatic-speech-recognition
   - urn:ngm:class:medical-imaging
 relatedTo:
-  - urn:ngm:class:regularisation
   - urn:ngm:class:dropout
   - urn:ngm:class:bias-variance-tradeoff
   - urn:ngm:class:synthetic-data
   - urn:ngm:class:class-imbalance
   - urn:ngm:class:batch-normalisation
   - urn:ngm:class:object-detection
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Data Augmentation
 
-Data augmentation is a machine learning technique that expands a training dataset by applying label-preserving transformations or synthesising new examples from existing data. Typical methods include geometric and photometric image transforms, noise injection, and generative model sampling such as GAN-produced samples, diffusion-model synthesis, and mixing-based strategies such as Mixup and CutMix. It improves model generalisation and robustness, mitigating overfitting when labelled data is scarce. Modern automated augmentation pipelines such as AutoAugment and RandAugment use reinforcement learning or random search to discover optimal policies, while 2024-2026 diffusion-based approaches such as DiffuseMix enable label-preserving generation of high-fidelity training examples that improve performance on imbalanced and low-resource benchmarks.
+Data augmentation is the practice of enlarging or diversifying a training set by applying transformations that are expected to leave the target label unchanged, or by synthesising new examples from existing ones. It acts as an implicit regulariser that encodes known invariances, reduces overfitting, and improves generalisation and robustness when labelled data is scarce. Methods range from hand-written image, text and audio transforms to learned policies and generative models.

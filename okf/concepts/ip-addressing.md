@@ -21,18 +21,18 @@ enables:
 dependsOn:
   - urn:ngm:class:network-protocol
 contrastsWith:
-  - urn:ngm:class:domain-name-system
+  - urn:ngm:class:dns
 bridgesTo:
   - urn:ngm:class:routing
 uses:
   - urn:ngm:class:dns
 supports:
-  - urn:ngm:class:domain-name-system
+  - urn:ngm:class:dns
 standardizedBy:
   - urn:ngm:class:ietf-rfc
 partOf:
   - urn:ngm:class:internet-protocol
-  - urn:ngm:class:tcp-ip
+  - urn:ngm:class:internet-protocol-suite
 relatedTo:
   - urn:ngm:class:osi-model
   - urn:ngm:class:network-communication

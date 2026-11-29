@@ -54,8 +54,8 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:data-serialization",
-        "label": "Data Serialization"
+        "id": "urn:ngm:class:serialisation",
+        "label": "Serialisation"
       },
       {
         "id": "urn:ngm:class:identity-management",
@@ -182,12 +182,12 @@
         "label": "glTF (3D File Format)"
       },
       {
-        "id": "urn:ngm:class:open-usd",
-        "label": "OpenUSD"
-      },
-      {
         "id": "urn:ngm:class:open-xr",
         "label": "OpenXR"
+      },
+      {
+        "id": "urn:ngm:class:universal-scene-description",
+        "label": "OpenUSD"
       }
     ],
     "requires": [
@@ -246,8 +246,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",
@@ -409,8 +409,8 @@
       "label": "Data Exchange Format"
     },
     {
-      "slug": "data-serialization",
-      "label": "Data Serialization"
+      "slug": "serialisation",
+      "label": "Serialisation"
     },
     {
       "slug": "federated-simulation",
@@ -421,8 +421,8 @@
       "label": "GraphQL"
     },
     {
-      "slug": "iso-iec-23247",
-      "label": "ISO/IEC 23247"
+      "slug": "iso-23247",
+      "label": "ISO 23247"
     },
     {
       "slug": "mqtt",

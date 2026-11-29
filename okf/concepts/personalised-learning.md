@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Personalised Learning
 resource: urn:ngm:class:personalised-learning
-domain: ai
+domain: artificial-intelligence
 description: "Personalised learning is an educational approach in which the pace, content, modality, and assessment of instruction are dynamically adapted to the knowledge state, learning style, goals, and preferences of the individual learner. Technology-enabled personalised learning uses data about learner interactions and performance to drive adaptive algorithms that present the most effective next learning "
 maturity: emerging
 quality: 0.8
@@ -29,11 +29,10 @@ uses:
   - urn:ngm:class:item-response-theory
   - urn:ngm:class:bayesian-knowledge-tracing
   - urn:ngm:class:spaced-repetition
-  - urn:ngm:class:recommendation-systems
+  - urn:ngm:class:recommendation-system
 supports:
   - urn:ngm:class:competency-based-education
 relatedTo:
-  - urn:ngm:class:education-technology
   - urn:ngm:class:curriculum-learning
   - urn:ngm:class:educational-methodology
   - urn:ngm:class:learning-analytics

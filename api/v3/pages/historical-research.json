@@ -18,8 +18,8 @@
   "definition": "Historical research is the systematic investigation of past events, peoples, and material culture through the examination of primary and secondary sources. In digital contexts it increasingly draws on digitised archives, 3D reconstructions, and computational analysis to interpret and present the past. It provides the evidentiary and interpretive basis for cultural heritage applications such as site reconstruction and virtual museums.",
   "subClassOf": [
     {
-      "id": "urn:ngm:class:educational-technology",
-      "label": "Educational Technology"
+      "id": "urn:ngm:class:education-technology",
+      "label": "Education Technology"
     }
   ],
   "entityType": "Class",
@@ -50,29 +50,19 @@
   },
   "inferredSuperClasses": [
     {
-      "id": "urn:ngm:class:metaverse-technology",
-      "label": "Metaverse Technology",
-      "slug": "metaverse-technology"
+      "id": "urn:ngm:class:ai-application",
+      "label": "AI Application",
+      "slug": "ai-application"
     },
     {
-      "id": "urn:ngm:class:sc-platform-and-environment",
-      "label": "Platform and Environment",
-      "slug": "sc-platform-and-environment"
+      "id": "urn:ngm:class:digital-service",
+      "label": "Digital Service",
+      "slug": "digital-service"
     },
     {
-      "id": "urn:ngm:class:technology-domain",
-      "label": "Technology Domain",
-      "slug": "technology-domain"
-    },
-    {
-      "id": "urn:ngm:class:spatial-computing",
-      "label": "Spatial Computing",
-      "slug": "spatial-computing"
-    },
-    {
-      "id": "urn:ngm:class:human-computer-interaction",
-      "label": "Human Computer Interaction",
-      "slug": "human-computer-interaction"
+      "id": "urn:ngm:class:learning-system",
+      "label": "Learning System",
+      "slug": "learning-system"
     },
     {
       "id": "urn:ngm:class:ai-research-area",
@@ -88,124 +78,58 @@
   "inheritedRelations": {
     "hasPart": [
       {
+        "id": "urn:ngm:class:adaptive-learning",
+        "label": "Adaptive Learning"
+      },
+      {
+        "id": "urn:ngm:class:automated-assessment",
+        "label": "Automated Assessment"
+      },
+      {
         "id": "urn:ngm:class:gamification",
         "label": "Gamification"
-      },
-      {
-        "id": "urn:ngm:class:learning-analytics",
-        "label": "Learning Analytics"
-      },
-      {
-        "id": "urn:ngm:class:virtual-classroom",
-        "label": "Virtual Classroom"
-      },
-      {
-        "id": "urn:ngm:class:augmented-reality",
-        "label": "Augmented Reality"
-      },
-      {
-        "id": "urn:ngm:class:avatar-system",
-        "label": "Avatar System"
-      },
-      {
-        "id": "urn:ngm:class:digital-asset",
-        "label": "Digital Asset"
-      },
-      {
-        "id": "urn:ngm:class:extended-reality",
-        "label": "Extended Reality"
-      },
-      {
-        "id": "urn:ngm:class:immersive-experience",
-        "label": "Immersive Experience"
-      }
-    ],
-    "requires": [
-      {
-        "id": "urn:ngm:class:digital-identity",
-        "label": "Digital Identity"
-      },
-      {
-        "id": "urn:ngm:class:learning-management-system",
-        "label": "Learning Management System"
-      },
-      {
-        "id": "urn:ngm:class:network-infrastructure",
-        "label": "Network Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:depth-sensing",
-        "label": "Depth Sensing"
-      },
-      {
-        "id": "urn:ngm:class:low-latency",
-        "label": "Low Latency"
-      },
-      {
-        "id": "urn:ngm:class:real-time-rendering",
-        "label": "Real-Time Rendering"
-      },
-      {
-        "id": "urn:ngm:class:sensor-fusion",
-        "label": "Sensor Fusion"
-      },
-      {
-        "id": "urn:ngm:class:cognitive-science",
-        "label": "Cognitive Science"
-      }
-    ],
-    "enables": [
-      {
-        "id": "urn:ngm:class:collaborative-systems-modality-learning",
-        "label": "Collaborative Learning"
       },
       {
         "id": "urn:ngm:class:immersive-learning",
         "label": "Immersive Learning"
       },
       {
-        "id": "urn:ngm:class:personalised-learning",
-        "label": "Personalised Learning"
+        "id": "urn:ngm:class:intelligent-tutoring-system",
+        "label": "Intelligent Tutoring System"
       },
       {
-        "id": "urn:ngm:class:remote-education",
-        "label": "Remote Education"
+        "id": "urn:ngm:class:learning-analytics",
+        "label": "Learning Analytics"
       },
       {
-        "id": "urn:ngm:class:skills-assessment",
-        "label": "Skills Assessment"
+        "id": "urn:ngm:class:learning-management-system",
+        "label": "Learning Management System"
       },
       {
-        "id": "urn:ngm:class:open-xr",
-        "label": "OpenXR"
-      },
-      {
-        "id": "urn:ngm:class:spatial-computing",
-        "label": "Spatial Computing"
-      },
-      {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
+        "id": "urn:ngm:class:open-educational-resources",
+        "label": "Open Educational Resources"
       }
     ],
-    "contrastsWith": [
+    "requires": [
       {
-        "id": "urn:ngm:class:traditional-classroom-instruction",
-        "label": "Traditional Classroom Instruction"
+        "id": "urn:ngm:class:accessibility",
+        "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:pervasive-computing",
-        "label": "Pervasive Computing"
+        "id": "urn:ngm:class:data-privacy",
+        "label": "Data Privacy"
       },
       {
-        "id": "urn:ngm:class:autonomous-agent",
-        "label": "Autonomous Agent"
-      }
-    ],
-    "bridgesTo": [
+        "id": "urn:ngm:class:digital-identity",
+        "label": "Digital Identity"
+      },
       {
-        "id": "urn:ngm:class:data-governance",
-        "label": "Data Governance"
+        "id": "urn:ngm:class:digital-infrastructure",
+        "label": "Digital Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:learning-management-system",
+        "label": "Learning Management System"
       },
       {
         "id": "urn:ngm:class:machine-learning",
@@ -216,24 +140,134 @@
         "label": "Natural Language Processing"
       },
       {
-        "id": "urn:ngm:class:artificial-intelligence",
-        "label": "Artificial Intelligence"
+        "id": "urn:ngm:class:network-infrastructure",
+        "label": "Network Infrastructure"
+      }
+    ],
+    "enables": [
+      {
+        "id": "urn:ngm:class:collective-learning",
+        "label": "Collective Learning"
       },
       {
-        "id": "urn:ngm:class:blockchain-technology",
-        "label": "Blockchain Technology"
+        "id": "urn:ngm:class:competency-based-education",
+        "label": "Competency-Based Education"
       },
       {
-        "id": "urn:ngm:class:robotics-systems",
-        "label": "Robotics Systems"
+        "id": "urn:ngm:class:immersive-learning",
+        "label": "Immersive Learning"
       },
       {
-        "id": "urn:ngm:class:telecollaboration",
-        "label": "Telecollaboration"
+        "id": "urn:ngm:class:lifelong-learning",
+        "label": "Lifelong Learning"
       },
       {
-        "id": "urn:ngm:class:3-d-reconstruction",
-        "label": "3D Reconstruction"
+        "id": "urn:ngm:class:personalised-learning",
+        "label": "Personalised Learning"
+      },
+      {
+        "id": "urn:ngm:class:remote-education",
+        "label": "Remote Education"
+      },
+      {
+        "id": "urn:ngm:class:scalable-education",
+        "label": "Scalable Education"
+      },
+      {
+        "id": "urn:ngm:class:skills-assessment",
+        "label": "Skills Assessment"
+      }
+    ],
+    "dependsOn": [
+      {
+        "id": "urn:ngm:class:broadband-connectivity",
+        "label": "Broadband Connectivity"
+      },
+      {
+        "id": "urn:ngm:class:cloud-computing",
+        "label": "Cloud Computing"
+      },
+      {
+        "id": "urn:ngm:class:data-privacy",
+        "label": "Data Privacy"
+      },
+      {
+        "id": "urn:ngm:class:digital-infrastructure",
+        "label": "Digital Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:internet-of-things",
+        "label": "Internet of Things"
+      }
+    ],
+    "implements": [
+      {
+        "id": "urn:ngm:class:behaviourism",
+        "label": "Behaviourism"
+      },
+      {
+        "id": "urn:ngm:class:connectivism",
+        "label": "Connectivism"
+      },
+      {
+        "id": "urn:ngm:class:constructivism",
+        "label": "Constructivism"
+      },
+      {
+        "id": "urn:ngm:class:mastery-learning",
+        "label": "Mastery Learning"
+      },
+      {
+        "id": "urn:ngm:class:spaced-repetition",
+        "label": "Spaced Repetition"
+      }
+    ],
+    "contrastsWith": [
+      {
+        "id": "urn:ngm:class:correspondence-learning",
+        "label": "Correspondence Learning"
+      },
+      {
+        "id": "urn:ngm:class:didactic-instruction",
+        "label": "Didactic Instruction"
+      },
+      {
+        "id": "urn:ngm:class:traditional-classroom-instruction",
+        "label": "Traditional Classroom Instruction"
+      }
+    ],
+    "bridgesTo": [
+      {
+        "id": "urn:ngm:class:augmented-reality",
+        "label": "Augmented Reality"
+      },
+      {
+        "id": "urn:ngm:class:data-governance",
+        "label": "Data Governance"
+      },
+      {
+        "id": "urn:ngm:class:digital-twin",
+        "label": "Digital Twin"
+      },
+      {
+        "id": "urn:ngm:class:large-language-model",
+        "label": "Large Language Model"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning",
+        "label": "Machine Learning"
+      },
+      {
+        "id": "urn:ngm:class:natural-language-processing",
+        "label": "Natural Language Processing"
+      },
+      {
+        "id": "urn:ngm:class:virtual-reality",
+        "label": "Virtual Reality"
+      },
+      {
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
       }
     ],
     "uses": [
@@ -250,58 +284,78 @@
         "label": "Augmented Reality"
       },
       {
-        "id": "urn:ngm:class:simulation",
-        "label": "Simulation"
-      },
-      {
-        "id": "urn:ngm:class:virtual-reality",
-        "label": "Virtual Reality"
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       },
       {
         "id": "urn:ngm:class:computer-vision",
         "label": "Computer Vision"
       },
       {
-        "id": "urn:ngm:class:eye-tracking",
-        "label": "Eye Tracking"
+        "id": "urn:ngm:class:digital-twin",
+        "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:geospatial-technology",
-        "label": "Geospatial Technology"
+        "id": "urn:ngm:class:immersive-learning",
+        "label": "Immersive Learning"
+      },
+      {
+        "id": "urn:ngm:class:knowledge-graph",
+        "label": "Knowledge Graph"
       }
     ],
     "supports": [
       {
-        "id": "urn:ngm:class:ai-ethics",
-        "label": "AI Ethics"
+        "id": "urn:ngm:class:corporate-learning",
+        "label": "Corporate Learning"
       },
       {
-        "id": "urn:ngm:class:explainable-ai",
-        "label": "Explainable AI"
+        "id": "urn:ngm:class:higher-education",
+        "label": "Higher Education"
+      },
+      {
+        "id": "urn:ngm:class:k-12-education",
+        "label": "K-12 Education"
+      },
+      {
+        "id": "urn:ngm:class:special-educational-needs",
+        "label": "Special Educational Needs"
+      },
+      {
+        "id": "urn:ngm:class:vocational-training",
+        "label": "Vocational Training"
       }
     ],
     "standardizedBy": [
+      {
+        "id": "urn:ngm:class:ieee-ltsc",
+        "label": "IEEE LTSC"
+      },
+      {
+        "id": "urn:ngm:class:ims-lti",
+        "label": "IMS LTI"
+      },
       {
         "id": "urn:ngm:class:scorm",
         "label": "SCORM"
       },
       {
+        "id": "urn:ngm:class:wcag-2-2",
+        "label": "WCAG"
+      },
+      {
         "id": "urn:ngm:class:xapi",
         "label": "xAPI"
-      },
-      {
-        "id": "urn:ngm:class:open-xr",
-        "label": "OpenXR"
-      },
-      {
-        "id": "urn:ngm:class:web-xr",
-        "label": "WebXR"
       }
     ],
     "relatedTo": [
       {
         "id": "urn:ngm:class:accessibility",
         "label": "Accessibility"
+      },
+      {
+        "id": "urn:ngm:class:cognitive-science",
+        "label": "Cognitive Science"
       },
       {
         "id": "urn:ngm:class:digital-twin",
@@ -312,24 +366,20 @@
         "label": "Extended Reality"
       },
       {
+        "id": "urn:ngm:class:gamification",
+        "label": "Gamification"
+      },
+      {
         "id": "urn:ngm:class:human-computer-interaction",
-        "label": "Human Computer Interaction"
+        "label": "Human-Computer Interaction"
       },
       {
-        "id": "urn:ngm:class:metaverse",
-        "label": "Metaverse"
+        "id": "urn:ngm:class:knowledge-graph",
+        "label": "Knowledge Graph"
       },
       {
-        "id": "urn:ngm:class:metaverse-platform",
-        "label": "Metaverse Platform"
-      },
-      {
-        "id": "urn:ngm:class:virtual-world-traversal",
-        "label": "Virtual World Traversal"
-      },
-      {
-        "id": "urn:ngm:class:sc-display-and-rendering",
-        "label": "Display and Rendering"
+        "id": "urn:ngm:class:learning-science",
+        "label": "Learning Science"
       }
     ]
   },

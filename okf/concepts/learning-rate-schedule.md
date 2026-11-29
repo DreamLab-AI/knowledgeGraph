@@ -4,7 +4,7 @@ type: Class
 title: Learning Rate Schedule
 resource: urn:ngm:class:learning-rate-schedule
 domain: artificial-intelligence
-description: A systematic strategy for varying the learning rate hyperparameter during model training, either according to a fixed rule (step decay, cosine annealing, exponential decay) or adaptively in response to training signals. Learning rate schedules improve convergence and final model performance by applying higher rates early for rapid progress and lower rates during fine-tuning, thereby reducing the r
+description: A learning rate schedule is a rule for changing the step size of an iterative optimiser over the course of neural network training, rather than holding it fixed. It may be a predefined function of the step count, such as warmup followed by cosine decay, or it may react to training signals such as a stalled validation metric. Schedules aim to combine fast early progress with stable, precise converg
 maturity: emerging
 quality: 0
 is-a:
@@ -16,13 +16,13 @@ enables:
   - urn:ngm:class:training-and-fine-tuning
 uses:
   - urn:ngm:class:gradient-descent
-  - urn:ngm:class:training
+  - urn:ngm:class:model-training
 relatedTo:
   - urn:ngm:class:neural-network
   - urn:ngm:class:machine-learning-discipline-framework
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:48:39Z"}
 ---
 
 # Learning Rate Schedule
 
-A systematic strategy for varying the learning rate hyperparameter during model training, either according to a fixed rule (step decay, cosine annealing, exponential decay) or adaptively in response to training signals. Learning rate schedules improve convergence and final model performance by applying higher rates early for rapid progress and lower rates during fine-tuning, thereby reducing the risk of overshooting loss minima.
+A learning rate schedule is a rule for changing the step size of an iterative optimiser over the course of neural network training, rather than holding it fixed. It may be a predefined function of the step count, such as warmup followed by cosine decay, or it may react to training signals such as a stalled validation metric. Schedules aim to combine fast early progress with stable, precise convergence at the end of training.

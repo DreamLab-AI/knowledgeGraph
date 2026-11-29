@@ -4,7 +4,7 @@ type: Class
 title: Semantic Web
 resource: urn:ngm:class:semantic-web
 domain: artificial-intelligence
-description: The Semantic Web is an extension of the World Wide Web in which information is given well-defined, machine-readable meaning so that software agents can interpret, combine and reason over data published by different parties. It is realised through a stack of standards including RDF for data modelling, ontologies in OWL for shared vocabularies, and SPARQL for querying. The Semantic Web enables linke
+description: The Semantic Web is a vision and a family of W3C standards for extending the World Wide Web so that data carries explicit, machine-readable meaning. Resources are identified by IRIs, described as graphs of RDF statements, given shared vocabularies through ontologies, and queried with SPARQL. The aim is that software can combine and draw inferences from data published independently by different par
 maturity: established
 quality: 0.62
 is-a:
@@ -60,9 +60,9 @@ relatedTo:
   - urn:ngm:class:knowledge-base
   - urn:ngm:class:natural-language-processing
   - urn:ngm:class:semantic-web-linked-data-standard-standards
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T23:30:00Z"}
 ---
 
 # Semantic Web
 
-The Semantic Web is an extension of the World Wide Web in which information is given well-defined, machine-readable meaning so that software agents can interpret, combine and reason over data published by different parties. It is realised through a stack of standards including RDF for data modelling, ontologies in OWL for shared vocabularies, and SPARQL for querying. The Semantic Web enables linked data, interoperability and automated inference across distributed sources.
+The Semantic Web is a vision and a family of W3C standards for extending the World Wide Web so that data carries explicit, machine-readable meaning. Resources are identified by IRIs, described as graphs of RDF statements, given shared vocabularies through ontologies, and queried with SPARQL. The aim is that software can combine and draw inferences from data published independently by different parties, without bespoke integration for each source.

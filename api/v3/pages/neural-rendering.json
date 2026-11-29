@@ -28,8 +28,8 @@
   "relationships": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:gaussian-splatting",
-        "label": "Gaussian Splatting"
+        "id": "urn:ngm:class:3-d-gaussian-splatting",
+        "label": "3D Gaussian Splatting"
       },
       {
         "id": "urn:ngm:class:neural-scene-representation",
@@ -42,8 +42,8 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:graphics-processing-unit",
-        "label": "Graphics Processing Unit"
+        "id": "urn:ngm:class:gpu",
+        "label": "GPU"
       },
       {
         "id": "urn:ngm:class:implicit-neural-representation",
@@ -66,10 +66,6 @@
       {
         "id": "urn:ngm:class:novel-view-synthesis",
         "label": "Novel View Synthesis"
-      },
-      {
-        "id": "urn:ngm:class:avatar",
-        "label": "Photorealistic Avatar"
       },
       {
         "id": "urn:ngm:class:avatar",
@@ -99,10 +95,6 @@
       {
         "id": "urn:ngm:class:ray-tracing",
         "label": "Ray Tracing"
-      },
-      {
-        "id": "urn:ngm:class:rasterization",
-        "label": "Rasterisation"
       }
     ],
     "bridgesTo": [
@@ -160,10 +152,6 @@
       {
         "id": "urn:ngm:class:point-cloud",
         "label": "Point Cloud"
-      },
-      {
-        "id": "urn:ngm:class:light-field",
-        "label": "Light Field Imaging"
       }
     ]
   },
@@ -235,10 +223,6 @@
         "label": "3D Geometry"
       },
       {
-        "id": "urn:ngm:class:gpu",
-        "label": "GPU"
-      },
-      {
         "id": "urn:ngm:class:linear-algebra",
         "label": "Linear Algebra"
       },
@@ -261,6 +245,10 @@
       {
         "id": "urn:ngm:class:cognitive-science",
         "label": "Cognitive Science"
+      },
+      {
+        "id": "urn:ngm:class:user-research",
+        "label": "User Research"
       }
     ],
     "enables": [
@@ -454,8 +442,8 @@
       "label": "3D Content Generation"
     },
     {
-      "slug": "gaussian-splatting",
-      "label": "Gaussian Splatting"
+      "slug": "3-d-gaussian-splatting",
+      "label": "3D Gaussian Splatting"
     },
     {
       "slug": "neural-rendering-telepresence",
@@ -492,6 +480,10 @@
     {
       "slug": "telecollaboration-and-telepresence",
       "label": "Telecollaboration and Telepresence"
+    },
+    {
+      "slug": "visual-fidelity",
+      "label": "Visual Fidelity"
     }
   ],
   "reviewBinding": {

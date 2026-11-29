@@ -19,7 +19,7 @@ enables:
   - urn:ngm:class:autonomous-navigation
   - urn:ngm:class:distance-measurement
 dependsOn:
-  - urn:ngm:class:time-of-flight-sensor
+  - urn:ngm:class:time-of-flight
   - urn:ngm:class:signal-processing
 contrastsWith:
   - urn:ngm:class:lidar
@@ -39,7 +39,7 @@ standardizedBy:
   - urn:ngm:class:iso-13482
   - urn:ngm:class:iec-61508
 partOf:
-  - urn:ngm:class:robot-perception
+  - urn:ngm:class:robotics-perception
 relatedTo:
   - urn:ngm:class:collaborative-systems-modality-robot
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}

@@ -27,7 +27,7 @@ contrastsWith:
   - urn:ngm:class:hierarchical-organisation
 bridgesTo:
   - urn:ngm:class:ai-agent-coordination
-  - urn:ngm:class:multi-agent-systems
+  - urn:ngm:class:multi-agent-system
 uses:
   - urn:ngm:class:decentralised-autonomous-organisation
   - urn:ngm:class:asynchronous-coordination

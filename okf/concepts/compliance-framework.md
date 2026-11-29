@@ -23,7 +23,6 @@ implements:
   - urn:ngm:class:gdpr
   - urn:ngm:class:eu-ai-act
   - urn:ngm:class:nist-ai-risk-management-framework
-  - urn:ngm:class:eu-ai-act
 contrastsWith:
   - urn:ngm:class:voluntary-guidelines
 bridgesTo:
@@ -36,15 +35,14 @@ supports:
   - urn:ngm:class:information-security
   - urn:ngm:class:privacy-engineering
 standardizedBy:
-  - urn:ngm:class:iso-42001
+  - urn:ngm:class:iso-iec-42001
   - urn:ngm:class:iso-27001
   - urn:ngm:class:nist-cybersecurity-framework
 relatedTo:
   - urn:ngm:class:ai-governance
   - urn:ngm:class:corporate-governance
   - urn:ngm:class:ai-model-card
-  - urn:ngm:class:algorithmic-impact-assessment
-  - urn:ngm:class:ai-model-card
+  - urn:ngm:class:ai-impact-assessment
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

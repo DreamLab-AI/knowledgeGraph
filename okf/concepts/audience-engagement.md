@@ -3,8 +3,8 @@ okf_version: "0.2"
 type: Class
 title: Audience Engagement
 resource: urn:ngm:class:audience-engagement
-domain: ai
-description: Audience engagement is the set of strategies and interactive mechanisms by which creators and platforms capture, sustain and deepen the attention and participation of viewers. It spans techniques such as live polls, question-and-answer sessions, gamification, reactions and personalised content, measured through metrics like watch time, interaction rate and retention. Strong audience engagement dri
+domain: artificial-intelligence
+description: Audience engagement is the degree to which viewers, listeners and users attend to, interact with and return to media content or a media service, and the set of design practices, mechanisms and measurements used to elicit and sustain that participation. It spans live polls, comments, gamification, personalised recommendation and community features, and is measured through watch time, interaction ra
 maturity: established
 quality: 0.88
 is-a:
@@ -14,7 +14,7 @@ is-a:
 hasPart:
   - urn:ngm:class:live-polls-and-qanda
   - urn:ngm:class:gamification
-  - urn:ngm:class:recommendation-systems
+  - urn:ngm:class:recommendation-system
   - urn:ngm:class:real-time-communication
   - urn:ngm:class:moderation
   - urn:ngm:class:data-analytics
@@ -56,7 +56,7 @@ bridgesTo:
 uses:
   - urn:ngm:class:live-polls-and-qanda
   - urn:ngm:class:gamification
-  - urn:ngm:class:recommendation-systems
+  - urn:ngm:class:recommendation-system
   - urn:ngm:class:reward-function
   - urn:ngm:class:sentiment-analysis
   - urn:ngm:class:data-analytics
@@ -94,7 +94,6 @@ partOf:
   - urn:ngm:class:live-streaming
   - urn:ngm:class:virtual-event
 relatedTo:
-  - urn:ngm:class:user-engagement
   - urn:ngm:class:content-distribution
   - urn:ngm:class:advertising-technology
   - urn:ngm:class:hyper-personalisation
@@ -124,9 +123,9 @@ relatedTo:
   - urn:ngm:class:attention-economy
   - urn:ngm:class:social-proof
   - urn:ngm:class:growth-hacking
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:23:26Z"}
 ---
 
 # Audience Engagement
 
-Audience engagement is the set of strategies and interactive mechanisms by which creators and platforms capture, sustain and deepen the attention and participation of viewers. It spans techniques such as live polls, question-and-answer sessions, gamification, reactions and personalised content, measured through metrics like watch time, interaction rate and retention. Strong audience engagement drives community growth, loyalty and monetisation across live and on-demand media.
+Audience engagement is the degree to which viewers, listeners and users attend to, interact with and return to media content or a media service, and the set of design practices, mechanisms and measurements used to elicit and sustain that participation. It spans live polls, comments, gamification, personalised recommendation and community features, and is measured through watch time, interaction rate and retention. Its commercial importance has made it a target of regulation of recommender systems and of engagement-driven design.

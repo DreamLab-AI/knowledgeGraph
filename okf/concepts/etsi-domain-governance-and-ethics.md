@@ -17,19 +17,16 @@ hasPart:
   - urn:ngm:class:regulatory-framework
   - urn:ngm:class:artificial-intelligence
   - urn:ngm:class:ethics-committee
-  - urn:ngm:class:value
 requires:
   - urn:ngm:class:ethics-and-law
   - urn:ngm:class:governance
-  - urn:ngm:class:ethics-law
 enables:
   - urn:ngm:class:decision-making
   - urn:ngm:class:value-alignment
-  - urn:ngm:class:decision-making
   - urn:ngm:class:stakeholder-accountability
 dependsOn:
   - urn:ngm:class:ethical-principles
-  - urn:ngm:class:governance-models
+  - urn:ngm:class:governance-model
 bridgesTo:
   - urn:ngm:class:blockchain
 partOf:

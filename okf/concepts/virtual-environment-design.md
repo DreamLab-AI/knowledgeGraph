@@ -8,7 +8,7 @@ description: Virtual Environment Design is the multidisciplinary practice of cre
 maturity: established
 quality: 0.8
 is-a:
-  - urn:ngm:class:virtual-environment-creation
+  - urn:ngm:class:virtual-world-creation
 enables:
   - urn:ngm:class:immersive-experience
   - urn:ngm:class:virtual-world-building

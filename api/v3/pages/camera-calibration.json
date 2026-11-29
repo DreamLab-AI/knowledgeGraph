@@ -84,10 +84,6 @@
         "label": "Self-Calibration"
       },
       {
-        "id": "urn:ngm:class:calibration",
-        "label": "Self-Calibration"
-      },
-      {
         "id": "urn:ngm:class:radiometric-calibration",
         "label": "Radiometric Calibration"
       }
@@ -96,14 +92,6 @@
       {
         "id": "urn:ngm:class:robotics-perception",
         "label": "Robotics Perception"
-      },
-      {
-        "id": "urn:ngm:class:autonomous-vehicle",
-        "label": "Autonomous Vehicles"
-      },
-      {
-        "id": "urn:ngm:class:lidar",
-        "label": "LiDAR-Camera Fusion"
       },
       {
         "id": "urn:ngm:class:autonomous-vehicle",
@@ -130,8 +118,8 @@
     ],
     "supports": [
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
       },
       {
         "id": "urn:ngm:class:sensor-fusion",
@@ -294,7 +282,7 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
@@ -332,6 +320,10 @@
   "wikilinks": [],
   "backlinks": [
     {
+      "slug": "3-d-gaussian-splatting",
+      "label": "3D Gaussian Splatting"
+    },
+    {
       "slug": "3-d-reconstruction",
       "label": "3D Reconstruction"
     },
@@ -354,10 +346,6 @@
     {
       "slug": "depth-estimation",
       "label": "Depth Estimation"
-    },
-    {
-      "slug": "gaussian-splatting",
-      "label": "Gaussian Splatting"
     },
     {
       "slug": "light-field",

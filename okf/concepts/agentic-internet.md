@@ -4,18 +4,18 @@ type: Class
 title: Agentic Internet
 resource: urn:ngm:class:agentic-internet
 domain: artificial-intelligence
-description: Agentic Internet is the emerging substrate of protocols, identity primitives, payment rails and discovery mechanisms over which autonomous AI agents — rather than human users clicking through browsers — discover services, negotiate terms, exchange data and settle value on behalf of principals (hu...
+description: The Agentic Internet is the emerging layer of protocols, identity mechanisms, discovery services and payment rails through which autonomous AI agents, rather than people using browsers, find services, call tools, delegate work to other agents and transact on behalf of their principals. It is built from open standards such as the Model Context Protocol for agent-to-tool access and the Agent2Agent (
 maturity: established
 quality: 0.52
 is-a:
   - urn:ngm:class:ai-research-area
-  - urn:ngm:class:ai-agent-system
+  - urn:ngm:class:ai-agent
   - urn:ngm:class:web-architecture
   - urn:ngm:class:distributed-computing
   - urn:ngm:class:agent-oriented-computing
   - urn:ngm:class:sociotechnical-system
 hasPart:
-  - urn:ngm:class:a2-a-protocol
+  - urn:ngm:class:agent2-agent-protocol
   - urn:ngm:class:agent-identity
   - urn:ngm:class:agent-orchestrator
   - urn:ngm:class:agent-runtime
@@ -24,7 +24,6 @@ hasPart:
   - urn:ngm:class:model-context-protocol
   - urn:ngm:class:capability-token
   - urn:ngm:class:agent-marketplace
-  - urn:ngm:class:computer-use-and-browser-agents
   - urn:ngm:class:agentic-commerce-layer
 requires:
   - urn:ngm:class:authentication
@@ -34,7 +33,6 @@ requires:
   - urn:ngm:class:reasoning-engine
   - urn:ngm:class:tool-use
   - urn:ngm:class:transport-layer
-  - urn:ngm:class:large-language-model
   - urn:ngm:class:discovery-protocol
 enables:
   - urn:ngm:class:machine-to-machine-commerce
@@ -52,7 +50,7 @@ dependsOn:
   - urn:ngm:class:oauth
   - urn:ngm:class:dns
   - urn:ngm:class:rest
-  - urn:ngm:class:web-sockets
+  - urn:ngm:class:web-socket
   - urn:ngm:class:public-key-infrastructure
 implements:
   - urn:ngm:class:json-data-interchange-format-rpc
@@ -73,16 +71,16 @@ contrastsWith:
 bridgesTo:
   - urn:ngm:class:sociotechnical-system
 uses:
-  - urn:ngm:class:embeddings
-  - urn:ngm:class:google-ai-technology-corporation-gemini
+  - urn:ngm:class:embedding
+  - urn:ngm:class:gemini-multimodal-language-model
   - urn:ngm:class:meta-llama-model-family
   - urn:ngm:class:gpt
   - urn:ngm:class:retrieval-augmented-generation
   - urn:ngm:class:vector-database
   - urn:ngm:class:constitutional-ai-training-methodology-language-model-family
   - urn:ngm:class:mistral
-  - urn:ngm:class:gpt
-  - urn:ngm:class:meta-llama-model-family
+  - urn:ngm:class:decentralised-identifier
+  - urn:ngm:class:verifiable-credentials
 supports:
   - urn:ngm:class:customer-service-automation
   - urn:ngm:class:personal-assistance
@@ -91,7 +89,6 @@ supports:
   - urn:ngm:class:shopping-agents
   - urn:ngm:class:booking-agents
   - urn:ngm:class:procurement-agents
-  - urn:ngm:class:personal-assistance
   - urn:ngm:class:coding-copilots
 standardizedBy:
   - urn:ngm:class:anthropic
@@ -102,21 +99,20 @@ standardizedBy:
   - urn:ngm:class:world-wide-web-consortium
   - urn:ngm:class:agntcy
 relatedTo:
-  - urn:ngm:class:ai-agents
   - urn:ngm:class:autonomous-agent
   - urn:ngm:class:browser-automation
   - urn:ngm:class:computer-use
   - urn:ngm:class:internet-of-agents
-  - urn:ngm:class:multi-agent-systems
+  - urn:ngm:class:multi-agent-system
   - urn:ngm:class:ai-search
   - urn:ngm:class:agentic-economy
   - urn:ngm:class:death-of-the-internet
   - urn:ngm:class:zero-click-search
   - urn:ngm:class:autonomous-agent
-  - urn:ngm:class:browser-automation
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:semantic-web
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Agentic Internet
 
-Agentic Internet is the emerging substrate of protocols, identity primitives, payment rails and discovery mechanisms over which autonomous AI agents — rather than human users clicking through browsers — discover services, negotiate terms, exchange data and settle value on behalf of principals (hu...
+The Agentic Internet is the emerging layer of protocols, identity mechanisms, discovery services and payment rails through which autonomous AI agents, rather than people using browsers, find services, call tools, delegate work to other agents and transact on behalf of their principals. It is built from open standards such as the Model Context Protocol for agent-to-tool access and the Agent2Agent (A2A) protocol for agent-to-agent delegation, and it treats agents as first-class consumers and providers of web services.

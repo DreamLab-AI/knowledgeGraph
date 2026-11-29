@@ -18,7 +18,7 @@ enables:
   - urn:ngm:class:differential-privacy
   - urn:ngm:class:privacy-preserving-data-sharing
   - urn:ngm:class:federated-learning
-  - urn:ngm:class:secure-multi-party-computation
+  - urn:ngm:class:multi-party-computation
 implements:
   - urn:ngm:class:privacy-by-design
   - urn:ngm:class:data-minimisation

@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "An optimal recursive Bayesian filter that estimates the state of a linear dynamic system from a series of noisy measurements. It minimizes the mean squared error of the estimated state by combining a model-based prediction step with a measurement update step, weighting each by their respective uncertainty covariances to yield the minimum-variance unbiased estimate.",
+  "definition": "The Kalman filter is a recursive Bayesian estimator that infers the hidden state of a linear dynamic system from a stream of noisy measurements. It alternates a model-based prediction with a measurement update weighted by the relative uncertainties, and under linear-Gaussian assumptions it gives the minimum mean-squared-error estimate.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:state-estimation",
@@ -68,8 +68,8 @@
         "label": "Sensor Fusion"
       },
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
       },
       {
         "id": "urn:ngm:class:target-tracking",
@@ -177,6 +177,18 @@
       {
         "id": "urn:ngm:class:earth-observation-data-assimilation",
         "label": "Earth Observation Data Assimilation"
+      },
+      {
+        "id": "urn:ngm:class:hidden-markov-model",
+        "label": "Hidden Markov Model"
+      },
+      {
+        "id": "urn:ngm:class:linear-quadratic-regulator",
+        "label": "Linear Quadratic Regulator"
+      },
+      {
+        "id": "urn:ngm:class:inertial-measurement-unit",
+        "label": "Inertial Measurement Unit"
       }
     ]
   },
@@ -279,7 +291,7 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:imu",
+        "id": "urn:ngm:class:inertial-measurement-unit",
         "label": "IMU"
       },
       {
@@ -333,16 +345,16 @@
         "label": "Robot Localisation"
       },
       {
-        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
-        "label": "Simultaneous Localisation and Mapping"
-      },
-      {
         "id": "urn:ngm:class:uncertainty-quantification",
         "label": "Uncertainty Quantification"
       },
       {
         "id": "urn:ngm:class:active-learning",
         "label": "Active Learning"
+      },
+      {
+        "id": "urn:ngm:class:anomaly-detection",
+        "label": "Anomaly Detection"
       }
     ],
     "dependsOn": [
@@ -351,16 +363,16 @@
         "label": "Bayesian Inference"
       },
       {
-        "id": "urn:ngm:class:stochastic-processes",
-        "label": "Stochastic Processes"
+        "id": "urn:ngm:class:stochastic-process",
+        "label": "Stochastic Process"
       },
       {
         "id": "urn:ngm:class:dynamic-bayesian-networks",
         "label": "Dynamic Bayesian Networks"
       },
       {
-        "id": "urn:ngm:class:hidden-markov-models",
-        "label": "Hidden Markov Models"
+        "id": "urn:ngm:class:hidden-markov-model",
+        "label": "Hidden Markov Model"
       },
       {
         "id": "urn:ngm:class:measure-theory",
@@ -702,7 +714,7 @@
       "label": "Signal Processing"
     },
     {
-      "slug": "slam",
+      "slug": "simultaneous-localisation-and-mapping",
       "label": "SLAM"
     },
     {
@@ -770,11 +782,42 @@
     {
       "slug": "tele-157-predictive-tracking",
       "label": "TELE-157-predictive-tracking"
+    },
+    {
+      "slug": "tracking",
+      "label": "Tracking"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "kalman-1960-asme",
+      "rel": "reference",
+      "resource": "https://asmedigitalcollection.asme.org/fluidsengineering/article-abstract/82/1/35/397706/A-New-Approach-to-Linear-Filtering-and-Prediction?redirectedFrom=fulltext"
+    },
+    {
+      "id": "wikipedia-kalman-filter",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Kalman_filter"
+    },
+    {
+      "id": "aiwiki-kalman-filter",
+      "rel": "reference",
+      "resource": "https://aiwiki.ai/wiki/kalman_filter/raw"
+    },
+    {
+      "id": "world-of-mathematics-kalman",
+      "rel": "reference",
+      "resource": "https://world-of-mathematics.com/blog/kalman-filter/"
+    },
+    {
+      "id": "ultralytics-kalman",
+      "rel": "reference",
+      "resource": "https://www.ultralytics.com/glossary/kalman-filter-kf"
+    }
+  ]
 }

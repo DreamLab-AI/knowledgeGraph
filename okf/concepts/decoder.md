@@ -4,7 +4,7 @@ type: Class
 title: Decoder
 resource: urn:ngm:class:decoder
 domain: artificial-intelligence
-description: The component in an encoder-decoder architecture that generates the output sequence autoregressively, using masked self-attention, cross-attention to encoder outputs, and feed-forward layers.
+description: "A decoder is the part of a neural sequence model that produces output tokens one at a time, each conditioned on the tokens already produced and, in encoder-decoder designs, on a representation of the input. In the Transformer it is a stack of layers built from masked self-attention, optional cross-attention and a feed-forward network. Decoder-only stacks, which drop cross-attention, underlie most "
 maturity: emerging
 quality: 0.68
 is-a:
@@ -32,15 +32,15 @@ uses:
   - urn:ngm:class:positional-encoding
 partOf:
   - urn:ngm:class:encoder-decoder
-  - urn:ngm:class:transformer
+  - urn:ngm:class:transformer-architecture
 relatedTo:
   - urn:ngm:class:large-language-model
   - urn:ngm:class:gpt
   - urn:ngm:class:speculative-decoding
   - urn:ngm:class:causal-language-modelling
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T01:00:00Z"}
 ---
 
 # Decoder
 
-The component in an encoder-decoder architecture that generates the output sequence autoregressively, using masked self-attention, cross-attention to encoder outputs, and feed-forward layers.
+A decoder is the part of a neural sequence model that produces output tokens one at a time, each conditioned on the tokens already produced and, in encoder-decoder designs, on a representation of the input. In the Transformer it is a stack of layers built from masked self-attention, optional cross-attention and a feed-forward network. Decoder-only stacks, which drop cross-attention, underlie most modern large language models.

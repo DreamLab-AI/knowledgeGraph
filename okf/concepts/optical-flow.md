@@ -3,14 +3,14 @@ okf_version: "0.2"
 type: Class
 title: Optical Flow
 resource: urn:ngm:class:optical-flow
-domain: ai
+domain: artificial-intelligence
 description: Optical flow is the pattern of apparent motion of objects, surfaces, and edges in a visual scene between consecutive frames of video, caused by relative movement between the observer and the scene. It is computed as a dense or sparse 2D velocity field over the image plane and is used in computer vision for motion estimation, video interpolation, action recognition, and autonomous navigation. Class
 maturity: established
 quality: 0.75
 is-a:
   - urn:ngm:class:ai-technique
 enables:
-  - urn:ngm:class:motion-capture-technology
+  - urn:ngm:class:motion-capture
   - urn:ngm:class:autonomous-driving-perception
   - urn:ngm:class:differentiable-rendering
   - urn:ngm:class:action-recognition

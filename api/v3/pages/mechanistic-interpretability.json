@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Mechanistic interpretability is a research area that seeks to reverse-engineer the internal computations of neural networks into human-understandable algorithms. It studies features, circuits, and representations within model weights and activations to explain how specific behaviours arise. The field aims to make models transparent enough to predict, audit, and align, supporting AI safety.",
+  "definition": "Mechanistic interpretability is the branch of interpretability research that reverse-engineers trained neural networks into human-readable accounts of their internal features and circuits, explaining how particular behaviours are computed rather than only which inputs correlate with them. It treats weights and activations as something to be decomposed and tested with causal interventions, and is pursued chiefly for auditing and AI safety purposes.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-safety",
@@ -24,7 +24,7 @@
   ],
   "entityType": "Class",
   "qualityScore": 0.72,
-  "maturity": "experimental",
+  "maturity": "emerging",
   "relationships": {
     "hasPart": [
       {
@@ -72,6 +72,10 @@
       {
         "id": "urn:ngm:class:post-hoc-explanation",
         "label": "Post-Hoc Explanation"
+      },
+      {
+        "id": "urn:ngm:class:feature-attribution",
+        "label": "Feature Attribution"
       }
     ],
     "bridgesTo": [
@@ -91,8 +95,8 @@
         "label": "Safety and Alignment"
       },
       {
-        "id": "urn:ngm:class:ai-risks",
-        "label": "AI Risks"
+        "id": "urn:ngm:class:ai-risk",
+        "label": "AI Risk"
       }
     ],
     "standardizedBy": [],
@@ -112,8 +116,8 @@
         "label": "Safety and Alignment"
       },
       {
-        "id": "urn:ngm:class:ai-risks",
-        "label": "AI Risks"
+        "id": "urn:ngm:class:ai-risk",
+        "label": "AI Risk"
       },
       {
         "id": "urn:ngm:class:superposition-hypothesis",
@@ -122,6 +126,22 @@
       {
         "id": "urn:ngm:class:model-evaluation",
         "label": "Model Evaluation"
+      },
+      {
+        "id": "urn:ngm:class:interpretability",
+        "label": "Interpretability"
+      },
+      {
+        "id": "urn:ngm:class:interpretability",
+        "label": "Interpretability"
+      },
+      {
+        "id": "urn:ngm:class:interpretable-ai",
+        "label": "Interpretable AI"
+      },
+      {
+        "id": "urn:ngm:class:disentangled-representation",
+        "label": "Disentangled Representation"
       }
     ]
   },
@@ -173,8 +193,8 @@
         "label": "AI Ethics"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
+        "id": "urn:ngm:class:ai-governance",
+        "label": "AI Governance"
       }
     ],
     "requires": [
@@ -391,7 +411,7 @@
         "label": "Corrigibility"
       },
       {
-        "id": "urn:ngm:class:distributional-shift",
+        "id": "urn:ngm:class:distribution-shift",
         "label": "Distributional Shift"
       },
       {
@@ -407,8 +427,12 @@
   "wikilinks": [],
   "backlinks": [
     {
-      "slug": "ai-risks",
-      "label": "AI Risks"
+      "slug": "ai-alignment",
+      "label": "AI Alignment"
+    },
+    {
+      "slug": "ai-risk",
+      "label": "AI Risk"
     },
     {
       "slug": "ai-safety-research",
@@ -419,12 +443,12 @@
       "label": "AI Safety"
     },
     {
-      "slug": "alignment",
-      "label": "Alignment"
-    },
-    {
       "slug": "anthropic",
       "label": "anthropic"
+    },
+    {
+      "slug": "apollo-research",
+      "label": "Apollo Research"
     },
     {
       "slug": "claude",
@@ -439,6 +463,14 @@
       "label": "Feature Attribution"
     },
     {
+      "slug": "feature-representation",
+      "label": "Feature Representation"
+    },
+    {
+      "slug": "opaque-ai",
+      "label": "Opaque AI"
+    },
+    {
       "slug": "safety-and-alignment",
       "label": "Safety and alignment"
     }
@@ -447,5 +479,52 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "zoom-in",
+      "rel": "reference",
+      "resource": "https://distill.pub/2020/circuits/zoom-in/"
+    },
+    {
+      "id": "induction-heads",
+      "rel": "reference",
+      "resource": "https://transformer-circuits.pub/2022/in-context-learning-and-induction-heads/index.html"
+    },
+    {
+      "id": "toy-models-superposition",
+      "rel": "reference",
+      "resource": "https://transformer-circuits.pub/2022/toy_model/index.html"
+    },
+    {
+      "id": "towards-monosemanticity",
+      "rel": "reference",
+      "resource": "https://transformer-circuits.pub/2023/monosemantic-features/index.html"
+    },
+    {
+      "id": "sae-iclr-2024",
+      "rel": "reference",
+      "resource": "https://proceedings.iclr.cc/paper_files/paper/2024/file/1fa1ab11f4bd5f94b2ec20e794dbfa3b-Paper-Conference.pdf"
+    },
+    {
+      "id": "scaling-monosemanticity",
+      "rel": "reference",
+      "resource": "https://transformer-circuits.pub/2024/scaling-monosemanticity/index.html"
+    },
+    {
+      "id": "circuit-tracing",
+      "rel": "reference",
+      "resource": "https://transformer-circuits.pub/2025/attribution-graphs/methods.html"
+    },
+    {
+      "id": "biology-of-llm",
+      "rel": "reference",
+      "resource": "https://transformer-circuits.pub/2025/attribution-graphs/biology.html"
+    },
+    {
+      "id": "sae-random-transformers",
+      "rel": "evidence",
+      "resource": "https://arxiv.org/html/2501.17727v1"
+    }
+  ]
 }

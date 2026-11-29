@@ -10,7 +10,7 @@ quality: 0.35
 is-a:
   - urn:ngm:class:sc-interaction
 hasPart:
-  - urn:ngm:class:imu-sensors
+  - urn:ngm:class:inertial-measurement-unit
   - urn:ngm:class:calibration-target
   - urn:ngm:class:motion-markers
   - urn:ngm:class:optical-cameras

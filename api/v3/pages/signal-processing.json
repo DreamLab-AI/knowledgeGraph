@@ -4,7 +4,7 @@
   "slug": "signal-processing",
   "public": true,
   "classIri": "urn:ngm:class:signal-processing",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
@@ -56,8 +56,8 @@
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       },
       {
         "id": "urn:ngm:class:spatial-audio",
@@ -74,10 +74,6 @@
       {
         "id": "urn:ngm:class:depth-sensing",
         "label": "Depth Sensing"
-      },
-      {
-        "id": "urn:ngm:class:radar",
-        "label": "Radar Sensing"
       }
     ],
     "dependsOn": [],
@@ -162,8 +158,8 @@
         "label": "Data Compression"
       },
       {
-        "id": "urn:ngm:class:render-pipeline",
-        "label": "Render Pipeline"
+        "id": "urn:ngm:class:rendering-pipeline",
+        "label": "Rendering Pipeline"
       },
       {
         "id": "urn:ngm:class:data",
@@ -290,10 +286,6 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
       },
@@ -337,10 +329,6 @@
     {
       "slug": "audio-processing",
       "label": "Audio Processing"
-    },
-    {
-      "slug": "audio-signal-processing",
-      "label": "Audio Signal Processing"
     },
     {
       "slug": "brain-computer-interfaces",
@@ -397,6 +385,10 @@
     {
       "slug": "kalman-filter",
       "label": "Kalman Filter"
+    },
+    {
+      "slug": "mel-spectrogram",
+      "label": "Mel-Spectrogram"
     },
     {
       "slug": "motion-capture",

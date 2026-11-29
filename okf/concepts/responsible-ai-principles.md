@@ -11,7 +11,7 @@ is-a:
   - urn:ngm:class:ai-governance-and-ethics
   - urn:ngm:class:ai-ethics
 hasPart:
-  - urn:ngm:class:ai-fairness
+  - urn:ngm:class:fairness
   - urn:ngm:class:transparency-and-explainability
   - urn:ngm:class:accountability
   - urn:ngm:class:human-oversight

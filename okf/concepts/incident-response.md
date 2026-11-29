@@ -4,7 +4,7 @@ type: Class
 title: Incident Response
 resource: urn:ngm:class:incident-response
 domain: security
-description: Incident Response is the structured organisational process for detecting, containing, eradicating, and recovering from cybersecurity incidents, followed by post-incident analysis to prevent recurrence and strengthen defensive posture. It is operationalised through lifecycle models such as NIST SP 800-61 and the SANS PICERL framework (Preparation, Identification, Containment, Eradication, Recovery,
+description: Incident response is the organised process by which an organisation prepares for, detects, contains, eradicates and recovers from cybersecurity incidents, then learns from them. It combines people, documented playbooks, monitoring tools and legal and communications procedures. Its aim is to limit damage and downtime, preserve evidence, meet breach-notification duties and reduce the chance of recur
 maturity: established
 quality: 0.74
 is-a:
@@ -15,7 +15,7 @@ hasPart:
   - urn:ngm:class:post-incident-review
   - urn:ngm:class:incident-containment
 requires:
-  - urn:ngm:class:security-information-and-event-management
+  - urn:ngm:class:siem
   - urn:ngm:class:security-operations-centre
   - urn:ngm:class:threat-intelligence
 enables:
@@ -28,9 +28,8 @@ contrastsWith:
 bridgesTo:
   - urn:ngm:class:anomaly-detection
   - urn:ngm:class:mlops
-  - urn:ngm:class:anomaly-detection
 uses:
-  - urn:ngm:class:digital-forensics-framework
+  - urn:ngm:class:digital-forensics
   - urn:ngm:class:ai-trust-risk-and-security-management
   - urn:ngm:class:endpoint-detection-and-response
   - urn:ngm:class:user-and-entity-behaviour-analytics
@@ -48,9 +47,9 @@ relatedTo:
   - urn:ngm:class:vulnerability
   - urn:ngm:class:network-security
   - urn:ngm:class:identity-and-access-management
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Incident Response
 
-Incident Response is the structured organisational process for detecting, containing, eradicating, and recovering from cybersecurity incidents, followed by post-incident analysis to prevent recurrence and strengthen defensive posture. It is operationalised through lifecycle models such as NIST SP 800-61 and the SANS PICERL framework (Preparation, Identification, Containment, Eradication, Recovery, Lessons Learned), enacted via security operations centre (SOC) playbooks, SIEM-driven detection pipelines, and SOAR-automated response actions. Effective incident response minimises dwell time—the interval between initial compromise and detection—limits lateral movement and data exfiltration, and satisfies regulatory notification obligations under frameworks such as GDPR and NIS2. AI-assisted triage, automated containment orchestration, and threat-intelligence enrichment have become defining characteristics of mature programmes.
+Incident response is the organised process by which an organisation prepares for, detects, contains, eradicates and recovers from cybersecurity incidents, then learns from them. It combines people, documented playbooks, monitoring tools and legal and communications procedures. Its aim is to limit damage and downtime, preserve evidence, meet breach-notification duties and reduce the chance of recurrence. Guidance has shifted from a linear lifecycle towards continuous, governance-led risk management.

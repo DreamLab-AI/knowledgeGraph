@@ -14,7 +14,6 @@ hasPart:
   - urn:ngm:class:risk-identification-module
   - urn:ngm:class:impact-analysis-framework
   - urn:ngm:class:mitigation-strategy-generator
-  - urn:ngm:class:compliance-verification
   - urn:ngm:class:stakeholder-consultation-engine
 requires:
   - urn:ngm:class:privacy-requirements

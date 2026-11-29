@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: ICCV
 resource: urn:ngm:class:iccv
-domain: ai
+domain: artificial-intelligence
 description: ICCV (International Conference on Computer Vision) is a biennial top-tier academic conference sponsored by IEEE that focuses on the full spectrum of computer vision research, from low-level image processing to high-level scene understanding and embodied intelligence. Held in odd-numbered years and alternating with CVPR in global prestige, ICCV features highly selective peer review and is associate
 maturity: established
 quality: 0.8

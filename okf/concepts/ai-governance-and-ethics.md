@@ -15,14 +15,14 @@ hasPart:
   - urn:ngm:class:ai-governance
   - urn:ngm:class:ai-safety
   - urn:ngm:class:ai-alignment
-  - urn:ngm:class:ai-fairness
+  - urn:ngm:class:fairness
   - urn:ngm:class:ai-regulation
   - urn:ngm:class:ai-risk-management
   - urn:ngm:class:algorithmic-bias
   - urn:ngm:class:algorithmic-accountability
 relatedTo:
   - urn:ngm:class:ai-governance-framework
-  - urn:ngm:class:ai-transparency-framework
+  - urn:ngm:class:transparency
   - urn:ngm:class:accountability
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---

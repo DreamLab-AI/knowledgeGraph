@@ -37,12 +37,7 @@
     "supports": [],
     "standardizedBy": [],
     "partOf": [],
-    "relatedTo": [
-      {
-        "id": "urn:ngm:class:heliophysics",
-        "label": "Heliophysics"
-      }
-    ]
+    "relatedTo": []
   },
   "inferredSuperClasses": [
     {

@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Utility Function
 resource: urn:ngm:class:utility-function
-domain: ai
+domain: artificial-intelligence
 description: "A utility function is a mathematical mapping from outcomes or states to a real-valued measure of preference, used to formalise an agent's goals so that decisions can be compared and optimised. In game theory and reinforcement learning it provides the quantity an agent seeks to maximise, underpinning concepts such as expected utility and reward. Utility functions are a core construction of utility "
 maturity: established
 quality: 0

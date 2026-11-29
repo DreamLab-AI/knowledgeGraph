@@ -95,10 +95,6 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:cognitive-science",
-        "label": "Cognitive Science"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
       },
@@ -275,8 +271,8 @@
         "label": "Information Processing"
       },
       {
-        "id": "urn:ngm:class:knowledge-graphs",
-        "label": "Knowledge Graphs"
+        "id": "urn:ngm:class:knowledge-graph",
+        "label": "Knowledge Graph"
       },
       {
         "id": "urn:ngm:class:large-language-model",
@@ -289,8 +285,8 @@
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:brain-computer-interface",
-        "label": "Brain Computer Interface"
+        "id": "urn:ngm:class:brain-computer-interfaces",
+        "label": "Brain Computer Interfaces"
       },
       {
         "id": "urn:ngm:class:computational-modelling",
@@ -377,6 +373,10 @@
   "wikilinks": [],
   "backlinks": [
     {
+      "slug": "behavioural-science",
+      "label": "Behavioural Science"
+    },
+    {
       "slug": "brain-computer-interfaces",
       "label": "Brain Computer Interfaces"
     },
@@ -391,6 +391,14 @@
     {
       "slug": "history-and-path-to-agi",
       "label": "History and Path to AGI"
+    },
+    {
+      "slug": "linguistics",
+      "label": "Linguistics"
+    },
+    {
+      "slug": "self-organised-criticality",
+      "label": "Self-Organised Criticality"
     }
   ],
   "reviewBinding": {

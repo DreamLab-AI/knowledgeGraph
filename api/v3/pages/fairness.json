@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "The property of an AI system whereby it produces equitable outcomes and avoids creating or reinforcing unjustifiable disparities across different demographic groups or individuals, measured through various mathematical definitions and ethical principles including demographic parity, equalized odds, equal opportunity, calibration, and individual fairness.",
+  "definition": "Fairness, in machine learning and AI governance, is the requirement that an automated system's decisions do not create or reinforce unjustifiable disparities between individuals or demographic groups. It has no single definition: it is expressed through competing statistical criteria, such as parity of selection rates or error rates, and through procedural and distributive principles. Which criterion applies depends on the context, the harms at stake and the applicable law.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-governance-and-ethics",
@@ -60,14 +60,6 @@
       {
         "id": "urn:ngm:class:fairness-metrics",
         "label": "Fairness Metric"
-      },
-      {
-        "id": "urn:ngm:class:bias-detection-methods",
-        "label": "Bias Detection"
-      },
-      {
-        "id": "urn:ngm:class:bias-mitigation-techniques",
-        "label": "Bias Mitigation"
       }
     ],
     "enables": [
@@ -86,6 +78,10 @@
       {
         "id": "urn:ngm:class:trustworthy-ai",
         "label": "Trustworthy AI"
+      },
+      {
+        "id": "urn:ngm:class:equitable-ai-systems",
+        "label": "Equitable AI Systems"
       }
     ],
     "dependsOn": [
@@ -130,6 +126,10 @@
       {
         "id": "urn:ngm:class:ai-regulation",
         "label": "AI Regulation"
+      },
+      {
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       }
     ],
     "uses": [],
@@ -166,6 +166,10 @@
       {
         "id": "urn:ngm:class:counterfactual-fairness",
         "label": "Counterfactual Fairness"
+      },
+      {
+        "id": "urn:ngm:class:ai-ethics",
+        "label": "AI Ethics"
       }
     ]
   },
@@ -192,10 +196,6 @@
         "label": "AI Ethics"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
-      },
-      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
       },
@@ -214,6 +214,10 @@
       {
         "id": "urn:ngm:class:algorithmic-accountability",
         "label": "Algorithmic Accountability"
+      },
+      {
+        "id": "urn:ngm:class:algorithmic-bias",
+        "label": "Algorithmic Bias"
       }
     ],
     "requires": [
@@ -280,8 +284,8 @@
         "label": "AI Governance Framework"
       },
       {
-        "id": "urn:ngm:class:ai-transparency-framework",
-        "label": "Ai Transparency Framework"
+        "id": "urn:ngm:class:transparency",
+        "label": "Transparency"
       },
       {
         "id": "urn:ngm:class:ai-governance",
@@ -317,6 +321,22 @@
     {
       "slug": "metaverse",
       "label": "MetaverseDomain"
+    },
+    {
+      "slug": "equitable-ai-systems",
+      "label": "Equitable AI Systems"
+    },
+    {
+      "slug": "ai-ethics",
+      "label": "AI Ethics"
+    },
+    {
+      "slug": "artificial-intelligence",
+      "label": "Artificial Intelligence"
+    },
+    {
+      "slug": "smart-contract",
+      "label": "Smart Contract"
     }
   ],
   "backlinks": [
@@ -353,6 +373,14 @@
       "label": "Algorithmic Accountability"
     },
     {
+      "slug": "algorithmic-bias",
+      "label": "Algorithmic Bias"
+    },
+    {
+      "slug": "classification",
+      "label": "Classification"
+    },
+    {
       "slug": "constraint",
       "label": "Constraint"
     },
@@ -365,6 +393,18 @@
       "label": "Decision Engine"
     },
     {
+      "slug": "decision-transparency",
+      "label": "Decision Transparency"
+    },
+    {
+      "slug": "decision-tree",
+      "label": "Decision Tree"
+    },
+    {
+      "slug": "empirical-risk-minimisation",
+      "label": "Empirical Risk Minimisation"
+    },
+    {
       "slug": "equalized-odds",
       "label": "Equalized Odds"
     },
@@ -375,6 +415,10 @@
     {
       "slug": "ethical-framework",
       "label": "Ethical Framework"
+    },
+    {
+      "slug": "helm",
+      "label": "HELM"
     },
     {
       "slug": "model-performance",
@@ -393,5 +437,122 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1908.09635"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/77607.html"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1610.02413"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1104.3913"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1703.06856"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/3287560.3287598"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XIV/part-1607/section-1607.4"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1703.00056"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1609.05807"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1808.00023"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.propublica.org/article/machine-bias-risk-assessments-in-criminal-sentencing"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://proceedings.mlr.press/v81/buolamwini18a.html"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1810.01943"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://fairlearn.org/main/faq.html"
+    },
+    {
+      "id": "15",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/84728.html"
+    },
+    {
+      "id": "16",
+      "rel": "standard",
+      "resource": "https://www.nist.gov/itl/ai-risk-management-framework"
+    },
+    {
+      "id": "17",
+      "rel": "standard",
+      "resource": "https://www.unesco.org/en/artificial-intelligence/recommendation-ethics"
+    },
+    {
+      "id": "18",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    },
+    {
+      "id": "19",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng"
+    },
+    {
+      "id": "20",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/"
+    },
+    {
+      "id": "22",
+      "rel": "standard",
+      "resource": "https://www.legislation.gov.uk/ukpga/2010/15/contents"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://cacm.acm.org/research/inherent-limitations-of-ai-fairness/"
+    }
+  ]
 }

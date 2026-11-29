@@ -3,8 +3,8 @@ okf_version: "0.2"
 type: Class
 title: Action Recognition
 resource: urn:ngm:class:action-recognition
-domain: ai
-description: Action Recognition is a computer-vision task that classifies the activity being performed by one or more agents from video or motion-sequence data. Models ingest spatiotemporal features, often built on detected body keypoints or 3D convolutions and transformers, to label actions such as walking, waving, or falling. It underpins applications in surveillance, sports analytics, human-robot interactio
+domain: artificial-intelligence
+description: Action recognition is the computer-vision and sensing task of identifying what people or other agents are doing from video or motion data. A model takes a sequence of frames, body keypoints or inertial readings and outputs an action label, and in some variants also when and where the action occurs. It differs from image classification in needing temporal modelling, and it underpins sports analysis
 maturity: established
 quality: 0.88
 is-a:
@@ -27,6 +27,7 @@ requires:
   - urn:ngm:class:video-data
   - urn:ngm:class:temporal-modelling
   - urn:ngm:class:motion-tracking
+  - urn:ngm:class:gpu-compute
 enables:
   - urn:ngm:class:sports-analytics
   - urn:ngm:class:surveillance
@@ -82,7 +83,6 @@ relatedTo:
   - urn:ngm:class:gesture-recognition
   - urn:ngm:class:motion-capture
   - urn:ngm:class:multimodal-ai-architecture-ai
-  - urn:ngm:class:multimodal-ai-architecture-ai
   - urn:ngm:class:explainable-ai
   - urn:ngm:class:wearable-computing
   - urn:ngm:class:action-space
@@ -91,9 +91,9 @@ relatedTo:
   - urn:ngm:class:human-capture-and-recognition
   - urn:ngm:class:behavioural-analytics
   - urn:ngm:class:sports-analytics
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:47:38Z"}
 ---
 
 # Action Recognition
 
-Action Recognition is a computer-vision task that classifies the activity being performed by one or more agents from video or motion-sequence data. Models ingest spatiotemporal features, often built on detected body keypoints or 3D convolutions and transformers, to label actions such as walking, waving, or falling. It underpins applications in surveillance, sports analytics, human-robot interaction, and assistive monitoring.
+Action recognition is the computer-vision and sensing task of identifying what people or other agents are doing from video or motion data. A model takes a sequence of frames, body keypoints or inertial readings and outputs an action label, and in some variants also when and where the action occurs. It differs from image classification in needing temporal modelling, and it underpins sports analysis, clinical monitoring, robotics and video search.

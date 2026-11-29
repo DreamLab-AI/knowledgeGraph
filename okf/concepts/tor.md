@@ -23,10 +23,10 @@ enables:
 implements:
   - urn:ngm:class:onion-routing
 contrastsWith:
-  - urn:ngm:class:vpn
+  - urn:ngm:class:virtual-private-network
   - urn:ngm:class:i2p
 bridgesTo:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:infrastructure
   - urn:ngm:class:network-security
 uses:

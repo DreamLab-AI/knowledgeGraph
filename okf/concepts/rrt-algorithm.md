@@ -18,7 +18,6 @@ is-a:
 requires:
   - urn:ngm:class:collision-detection
   - urn:ngm:class:configuration-space
-  - urn:ngm:class:collision-detection
 contrastsWith:
   - urn:ngm:class:dijkstra-algorithm
   - urn:ngm:class:a-star-algorithm

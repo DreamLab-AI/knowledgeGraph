@@ -192,8 +192,8 @@
         "label": "Hardware Abstraction"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:artificial-intelligence",
@@ -216,10 +216,6 @@
       {
         "id": "urn:ngm:class:physical-layer",
         "label": "Physical Layer"
-      },
-      {
-        "id": "urn:ngm:class:technology-infrastructure-domain-layer",
-        "label": "Infrastructure Layer"
       },
       {
         "id": "urn:ngm:class:cloud-computing",
@@ -284,8 +280,8 @@
         "label": "Architectural Layer"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:middleware-layer",
@@ -313,6 +309,10 @@
       }
     ],
     "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      },
       {
         "id": "urn:ngm:class:message-queue",
         "label": "Message Queue"
@@ -386,8 +386,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       },
       {
         "id": "urn:ngm:class:cloud-native-computing-foundation",

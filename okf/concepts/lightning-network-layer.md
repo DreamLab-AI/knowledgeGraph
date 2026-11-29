@@ -9,7 +9,6 @@ maturity: emerging
 quality: 0.6
 is-a:
   - urn:ngm:class:bc-protocol-and-consensus
-  - urn:ngm:class:owl-thing
 requires:
   - urn:ngm:class:settlement-layer
 enables:

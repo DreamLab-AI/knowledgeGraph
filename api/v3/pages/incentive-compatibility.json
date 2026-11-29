@@ -34,8 +34,8 @@
         "label": "Automated Market Maker"
       },
       {
-        "id": "urn:ngm:class:decentralized-finance-de-fi",
-        "label": "Decentralized Finance (DeFi)"
+        "id": "urn:ngm:class:decentralised-finance",
+        "label": "Decentralised Finance"
       }
     ],
     "dependsOn": [],
@@ -216,7 +216,7 @@
         "label": "Cryptoeconomics"
       },
       {
-        "id": "urn:ngm:class:multi-agent-systems",
+        "id": "urn:ngm:class:multi-agent-system",
         "label": "Multi-Agent Systems"
       },
       {
@@ -282,10 +282,6 @@
         "label": "Public Goods"
       },
       {
-        "id": "urn:ngm:class:token-economics",
-        "label": "Token Economics"
-      },
-      {
         "id": "urn:ngm:class:voting-mechanism",
         "label": "Voting Mechanism"
       },
@@ -304,6 +300,10 @@
       {
         "id": "urn:ngm:class:token-engineering",
         "label": "Token Engineering"
+      },
+      {
+        "id": "urn:ngm:class:ai-governance",
+        "label": "AI Governance"
       }
     ]
   },

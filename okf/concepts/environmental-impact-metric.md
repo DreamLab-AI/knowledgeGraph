@@ -15,12 +15,10 @@ hasPart:
   - urn:ngm:class:energy-consumption-metric
   - urn:ngm:class:e-waste-measurement
   - urn:ngm:class:resource-efficiency-score
-  - urn:ngm:class:sustainability-reporting
 requires:
   - urn:ngm:class:data-collection
   - urn:ngm:class:monitoring-infrastructure
   - urn:ngm:class:carbon-calculator
-  - urn:ngm:class:data-collection
   - urn:ngm:class:lifecycle-assessment-tool
 enables:
   - urn:ngm:class:sustainability-reporting
@@ -36,7 +34,6 @@ dependsOn:
 partOf:
   - urn:ngm:class:esg-reporting
   - urn:ngm:class:sustainability-framework
-  - urn:ngm:class:esg-reporting
   - urn:ngm:class:green-computing-initiative
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---

@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A Series Elastic Actuator (SEA) is a robotic joint mechanism that interposes a compliant spring element in series between the gearbox output and the load, deliberately introducing controlled elasticity into the drivetrain. By measuring the spring deflection with a position sensor, the SEA provides accurate, low-noise torque measurement without a dedicated force-torque sensor, while simultaneously providing passive mechanical compliance that absorbs impact energy and reduces stiffness at the point of contact. This architecture enables safe, backdrivable interactions between robots and humans or unstructured environments.",
+  "definition": "A series elastic actuator (SEA) is a [[Robot Actuator]] that places a deliberate spring between its motor-and-transmission and its output, so that the load is coupled to the drive through controlled elasticity. Measuring the spring's deflection gives an estimate of output force or torque, which makes accurate force control possible, while the spring gives shock tolerance, low output impedance and the ability to store energy. The price is a lower force bandwidth than a rigid coupling.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:robot-actuator",
@@ -42,6 +42,14 @@
       {
         "id": "urn:ngm:class:torque-control",
         "label": "Torque Control Loop"
+      },
+      {
+        "id": "urn:ngm:class:torque-sensor",
+        "label": "Torque Sensor"
+      },
+      {
+        "id": "urn:ngm:class:motor-gearbox",
+        "label": "Motor-Gearbox"
       }
     ],
     "requires": [
@@ -56,6 +64,18 @@
       {
         "id": "urn:ngm:class:motor-driver",
         "label": "Motor Driver"
+      },
+      {
+        "id": "urn:ngm:class:position-encoder",
+        "label": "Position Encoder"
+      },
+      {
+        "id": "urn:ngm:class:torque-control",
+        "label": "Torque Control Loop"
+      },
+      {
+        "id": "urn:ngm:class:spring-stiffness-selection",
+        "label": "Spring Stiffness Selection"
       }
     ],
     "enables": [
@@ -70,14 +90,39 @@
       {
         "id": "urn:ngm:class:legged-locomotion",
         "label": "Legged Locomotion"
+      },
+      {
+        "id": "urn:ngm:class:force-control",
+        "label": "Force Control"
+      },
+      {
+        "id": "urn:ngm:class:impedance-control",
+        "label": "Impedance Control"
+      },
+      {
+        "id": "urn:ngm:class:admittance-control",
+        "label": "Admittance Control"
+      },
+      {
+        "id": "urn:ngm:class:safe-human-robot-interaction",
+        "label": "Safe Physical Human-Robot Interaction"
       }
     ],
-    "dependsOn": [],
-    "implements": [
+    "dependsOn": [
       {
-        "id": "urn:ngm:class:series-elastic-actuation",
-        "label": "Series Elastic Actuation"
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
       },
+      {
+        "id": "urn:ngm:class:pid-controller",
+        "label": "Pid Controller"
+      },
+      {
+        "id": "urn:ngm:class:mechanical-compliance",
+        "label": "Mechanical Compliance"
+      }
+    ],
+    "implements": [
       {
         "id": "urn:ngm:class:force-torque-sensor",
         "label": "Force Torque Estimation"
@@ -95,6 +140,10 @@
       {
         "id": "urn:ngm:class:actuator",
         "label": "Rigid Actuator"
+      },
+      {
+        "id": "urn:ngm:class:variable-stiffness-actuator",
+        "label": "Variable Stiffness Actuator"
       }
     ],
     "bridgesTo": [
@@ -105,6 +154,14 @@
       {
         "id": "urn:ngm:class:safe-human-robot-interaction",
         "label": "Physical Human Robot Interaction Safety"
+      },
+      {
+        "id": "urn:ngm:class:wearable-robotics",
+        "label": "Wearable Robotics"
+      },
+      {
+        "id": "urn:ngm:class:prosthetics",
+        "label": "Prosthetics"
       }
     ],
     "uses": [
@@ -123,6 +180,14 @@
       {
         "id": "urn:ngm:class:pid-controller",
         "label": "Pid Controller"
+      },
+      {
+        "id": "urn:ngm:class:rotary-encoder",
+        "label": "Rotary Encoder"
+      },
+      {
+        "id": "urn:ngm:class:deflection-measurement",
+        "label": "Deflection Measurement"
       }
     ],
     "supports": [
@@ -141,9 +206,30 @@
       {
         "id": "urn:ngm:class:backdrivability",
         "label": "Backdrivability"
+      },
+      {
+        "id": "urn:ngm:class:human-robot-interaction",
+        "label": "Human-Robot Interaction"
+      },
+      {
+        "id": "urn:ngm:class:legged-locomotion",
+        "label": "Legged Locomotion"
+      },
+      {
+        "id": "urn:ngm:class:rehabilitation-robotics",
+        "label": "Rehabilitation Robotics"
       }
     ],
-    "standardizedBy": [],
+    "standardizedBy": [
+      {
+        "id": "urn:ngm:class:iso-ts-15066",
+        "label": "ISO TS 15066"
+      },
+      {
+        "id": "urn:ngm:class:iso-10218",
+        "label": "ISO 10218"
+      }
+    ],
     "partOf": [
       {
         "id": "urn:ngm:class:humanoid-robot",
@@ -156,13 +242,17 @@
       {
         "id": "urn:ngm:class:exoskeleton",
         "label": "Powered Exoskeleton"
+      },
+      {
+        "id": "urn:ngm:class:robot-joint",
+        "label": "Robot Joint"
+      },
+      {
+        "id": "urn:ngm:class:compliant-robot",
+        "label": "Compliant Robot"
       }
     ],
     "relatedTo": [
-      {
-        "id": "urn:ngm:class:series-elastic-actuation",
-        "label": "Series Elastic Actuation"
-      },
       {
         "id": "urn:ngm:class:variable-stiffness-actuator",
         "label": "Variable Stiffness Actuator"
@@ -170,6 +260,22 @@
       {
         "id": "urn:ngm:class:actuator",
         "label": "Proprioceptive Actuator"
+      },
+      {
+        "id": "urn:ngm:class:robo-actuation-and-control",
+        "label": "Actuation and Control"
+      },
+      {
+        "id": "urn:ngm:class:backdrivability",
+        "label": "Backdrivability"
+      },
+      {
+        "id": "urn:ngm:class:collaborative-systems-modality-robot",
+        "label": "Collaborative Robot"
+      },
+      {
+        "id": "urn:ngm:class:torque-bandwidth-tradeoff",
+        "label": "Torque-Bandwidth Tradeoff"
       }
     ]
   },
@@ -270,8 +376,8 @@
         "label": "Robot Controller"
       },
       {
-        "id": "urn:ngm:class:actuators",
-        "label": "Actuators"
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
       },
       {
         "id": "urn:ngm:class:control-system",
@@ -282,8 +388,8 @@
         "label": "Kinematics"
       },
       {
-        "id": "urn:ngm:class:sensors",
-        "label": "Sensors"
+        "id": "urn:ngm:class:sensor",
+        "label": "Sensor"
       },
       {
         "id": "urn:ngm:class:agile-software-development",
@@ -400,11 +506,11 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
-        "id": "urn:ngm:class:agents",
+        "id": "urn:ngm:class:agent",
         "label": "Intelligent Agents"
       }
     ],
@@ -446,10 +552,6 @@
       {
         "id": "urn:ngm:class:end-effector",
         "label": "Robot End-Effector"
-      },
-      {
-        "id": "urn:ngm:class:human-robot-interaction",
-        "label": "Human Robot Interaction"
       },
       {
         "id": "urn:ngm:class:business-process-management",
@@ -514,17 +616,9 @@
       {
         "id": "urn:ngm:class:manipulator",
         "label": "Robotic Manipulator"
-      },
-      {
-        "id": "urn:ngm:class:robot-joint",
-        "label": "Robot Joint"
       }
     ],
     "relatedTo": [
-      {
-        "id": "urn:ngm:class:collaborative-systems-modality-robot",
-        "label": "Collaborative Robot"
-      },
       {
         "id": "urn:ngm:class:exoskeleton",
         "label": "Exoskeleton"
@@ -552,6 +646,10 @@
       {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
+      },
+      {
+        "id": "urn:ngm:class:iot-sensor",
+        "label": "IoT Sensors"
       }
     ]
   },
@@ -574,29 +672,84 @@
       "label": "Mechanical Component"
     },
     {
-      "slug": "mechanical-component",
-      "label": "Mechanical Component"
-    },
-    {
-      "slug": "mechanical-component",
-      "label": "Mechanical Component"
-    },
-    {
-      "slug": "mechanical-component",
-      "label": "Mechanical Component"
-    },
-    {
-      "slug": "mechanical-component",
-      "label": "Mechanical Component"
-    },
-    {
       "slug": "pneumatic-actuator",
       "label": "Pneumatic Actuator"
+    },
+    {
+      "slug": "proprioceptive-sensor",
+      "label": "Proprioceptive Sensor"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://ieeexplore.ieee.org/document/525827"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.nasa.gov/technology/r5/"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://informatics.ed.ac.uk/slmc/lab-resources/hardware"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://fab.cba.mit.edu/classes/865.18/motion/papers/mit-cheetah-actuator.pdf"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://committee.iso.org/cms/live/live/en/sites/isoorg/contents/data/standard/07/39/73934.html"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/pdf/2602.17822"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2409.15791"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://doi.org/10.3389/frobt.2025.1528266"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://pure.kaist.ac.kr/en/publications/flexi-sea-flexible-shaft-driven-series-elastic-actuator-for-weara/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.patsnap.com/resources/blog/rd-blog/sea-vs-quasi-direct-drive-for-legged-robots-patsnap-eureka/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://humanoid.guide/quasi-direct-drive-actuators-humanoid-robots/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://bostondynamics.com/blog/boston-dynamics-unveils-new-atlas-robot-to-revolutionize-industry/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.emergentmind.com/topics/series-elastic-actuators-seas"
+    }
+  ]
 }

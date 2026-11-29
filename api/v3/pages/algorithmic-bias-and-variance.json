@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Algorithmic Bias and Variance denotes the canonical decomposition of supervised-learning generalisation error into three orthogonal components \u2014 squared bias, variance, and irreducible noise \u2014 formalised by Geman, Bienenstock & Doursat (1992) as Err(x) = E[(y \u2212 f\u0302(x))\u00b2] = (E[f\u0302(x)] \u2212 f(x))\u00b2 + E[(...",
+  "definition": "Algorithmic bias and variance, in the statistical sense, is the decomposition of a supervised learner's expected prediction error into squared bias (systematic departure of the average fitted function from the truth), variance (sensitivity to the particular training sample) and irreducible noise. It underlies model selection, regularisation, resampling and ensemble design, and is distinct from the fairness sense of \"algorithmic bias\". Modern overparameterised models extend the classical trade-off.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-technique",
@@ -60,10 +60,6 @@
         "label": "Mean Squared Error"
       },
       {
-        "id": "urn:ngm:class:bias",
-        "label": "Bias Component"
-      },
-      {
         "id": "urn:ngm:class:variance-component",
         "label": "Variance Component"
       },
@@ -92,10 +88,6 @@
       {
         "id": "urn:ngm:class:hypothesis-space",
         "label": "Hypothesis Space"
-      },
-      {
-        "id": "urn:ngm:class:training-data-distribution",
-        "label": "Training Distribution"
       },
       {
         "id": "urn:ngm:class:sample-complexity",
@@ -172,10 +164,6 @@
         "label": "LOOCV"
       },
       {
-        "id": "urn:ngm:class:sampling",
-        "label": "Stratified Sampling"
-      },
-      {
         "id": "urn:ngm:class:holdout-method",
         "label": "Holdout Method"
       },
@@ -198,7 +186,7 @@
         "label": "Frequentist-Bayesian Divide"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
+        "id": "urn:ngm:class:fairness",
         "label": "Fairness in AI"
       }
     ],
@@ -249,10 +237,6 @@
       {
         "id": "urn:ngm:class:stacking",
         "label": "Stacking"
-      },
-      {
-        "id": "urn:ngm:class:ensemble-methods",
-        "label": "Ensemble Learning"
       }
     ],
     "standardizedBy": [
@@ -302,10 +286,6 @@
       {
         "id": "urn:ngm:class:double-descent",
         "label": "Double Descent"
-      },
-      {
-        "id": "urn:ngm:class:scaling-laws",
-        "label": "Neural Scaling Laws"
       }
     ]
   },
@@ -381,31 +361,35 @@
         "label": "Training Data"
       },
       {
-        "id": "urn:ngm:class:empirical-experimental-design-tracking",
-        "label": "Experiment Tracking"
+        "id": "urn:ngm:class:ai-model-card",
+        "label": "Model Card"
       },
       {
-        "id": "urn:ngm:class:ground-truth",
-        "label": "Ground Truth"
+        "id": "urn:ngm:class:calibration",
+        "label": "Calibration"
+      },
+      {
+        "id": "urn:ngm:class:empirical-experimental-design-tracking",
+        "label": "Experiment Tracking"
       },
       {
         "id": "urn:ngm:class:ground-truth-labels",
         "label": "Ground Truth"
       },
       {
-        "id": "urn:ngm:class:labelled-data",
-        "label": "Labelled Data"
+        "id": "urn:ngm:class:held-out-test-set",
+        "label": "Held-Out Test Set"
       },
       {
-        "id": "urn:ngm:class:concentration-inequalities",
-        "label": "Concentration Inequalities"
-      },
-      {
-        "id": "urn:ngm:class:measure-theory",
-        "label": "Measure Theory"
+        "id": "urn:ngm:class:human-oracle",
+        "label": "Human Oracle"
       }
     ],
     "enables": [
+      {
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
+      },
       {
         "id": "urn:ngm:class:computer-vision",
         "label": "Computer Vision"
@@ -423,26 +407,34 @@
         "label": "Pattern Recognition"
       },
       {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
+        "id": "urn:ngm:class:ai-ethics",
+        "label": "AI Ethics"
       },
       {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
       },
       {
-        "id": "urn:ngm:class:ai-safety-evaluation",
-        "label": "AI Safety Evaluation"
-      },
-      {
-        "id": "urn:ngm:class:model-deployment",
-        "label": "Model Deployment"
+        "id": "urn:ngm:class:ai-model-card",
+        "label": "Model Card"
       }
     ],
     "dependsOn": [
       {
+        "id": "urn:ngm:class:large-language-model",
+        "label": "Large Language Model"
+      },
+      {
         "id": "urn:ngm:class:machine-learning-discipline-pipeline",
         "label": "Machine Learning Pipeline"
+      },
+      {
+        "id": "urn:ngm:class:reinforcement-learning-from-human-feedback",
+        "label": "Reinforcement Learning from Human Feedback"
+      },
+      {
+        "id": "urn:ngm:class:reward-model",
+        "label": "Reward Model"
       },
       {
         "id": "urn:ngm:class:training-data",
@@ -459,18 +451,6 @@
       {
         "id": "urn:ngm:class:data-pipeline",
         "label": "Data Pipeline"
-      },
-      {
-        "id": "urn:ngm:class:feature-engineering",
-        "label": "Feature Engineering"
-      },
-      {
-        "id": "urn:ngm:class:active-learning",
-        "label": "Active Learning"
-      },
-      {
-        "id": "urn:ngm:class:gpu-compute",
-        "label": "GPU Compute"
       }
     ],
     "implements": [
@@ -483,28 +463,28 @@
         "label": "Universal Function Approximation"
       },
       {
+        "id": "urn:ngm:class:adversarial-testing",
+        "label": "Adversarial Evaluation"
+      },
+      {
+        "id": "urn:ngm:class:bradley-terry-model",
+        "label": "Bradley-Terry Model"
+      },
+      {
+        "id": "urn:ngm:class:dynamic-evaluation",
+        "label": "Dynamic Evaluation"
+      },
+      {
+        "id": "urn:ngm:class:elo-rating",
+        "label": "ELO Rating"
+      },
+      {
+        "id": "urn:ngm:class:uncertainty-quantification",
+        "label": "Uncertainty Quantification"
+      },
+      {
         "id": "urn:ngm:class:decision-tree",
         "label": "Decision Tree"
-      },
-      {
-        "id": "urn:ngm:class:neural-network",
-        "label": "Neural Network"
-      },
-      {
-        "id": "urn:ngm:class:support-vector-machine",
-        "label": "Support Vector Machine"
-      },
-      {
-        "id": "urn:ngm:class:active-learning",
-        "label": "Active Learning"
-      },
-      {
-        "id": "urn:ngm:class:attention-mechanism",
-        "label": "Attention Mechanism"
-      },
-      {
-        "id": "urn:ngm:class:backpropagation",
-        "label": "Backpropagation"
       }
     ],
     "contrastsWith": [
@@ -517,6 +497,18 @@
         "label": "Support Vector Machine"
       },
       {
+        "id": "urn:ngm:class:benchmark-contamination",
+        "label": "Benchmark Contamination"
+      },
+      {
+        "id": "urn:ngm:class:benchmark-saturation",
+        "label": "Benchmark Saturation"
+      },
+      {
+        "id": "urn:ngm:class:goodhart-s-law",
+        "label": "Goodhart's Law"
+      },
+      {
         "id": "urn:ngm:class:model-training",
         "label": "Model Training"
       },
@@ -527,18 +519,6 @@
       {
         "id": "urn:ngm:class:bias-variance-tradeoff",
         "label": "Bias-Variance Tradeoff"
-      },
-      {
-        "id": "urn:ngm:class:reinforcement-learning",
-        "label": "Reinforcement Learning"
-      },
-      {
-        "id": "urn:ngm:class:semi-supervised-learning",
-        "label": "Semi-Supervised Learning"
-      },
-      {
-        "id": "urn:ngm:class:unsupervised-learning",
-        "label": "Unsupervised Learning"
       }
     ],
     "bridgesTo": [
@@ -593,23 +573,35 @@
         "label": "Stochastic Gradient Descent"
       },
       {
+        "id": "urn:ngm:class:aime",
+        "label": "AIME"
+      },
+      {
+        "id": "urn:ngm:class:arena-hard",
+        "label": "Arena-Hard"
+      },
+      {
         "id": "urn:ngm:class:benchmarks",
         "label": "Benchmarks"
       },
       {
-        "id": "urn:ngm:class:confusion-matrix",
-        "label": "Confusion Matrix"
-      },
-      {
-        "id": "urn:ngm:class:cross-validation",
-        "label": "Cross-Validation"
-      },
-      {
-        "id": "urn:ngm:class:evaluation-metric",
-        "label": "Evaluation Metric"
+        "id": "urn:ngm:class:chatbot-arena",
+        "label": "Chatbot Arena"
       }
     ],
     "supports": [
+      {
+        "id": "urn:ngm:class:ai-benchmark-epistemological-critique",
+        "label": "AI Benchmark Epistemological Critique"
+      },
+      {
+        "id": "urn:ngm:class:bias",
+        "label": "Bias"
+      },
+      {
+        "id": "urn:ngm:class:distribution-shift",
+        "label": "Distribution Shift"
+      },
       {
         "id": "urn:ngm:class:mlops",
         "label": "MLOps"
@@ -629,24 +621,12 @@
       {
         "id": "urn:ngm:class:decision-support",
         "label": "Decision Support"
-      },
-      {
-        "id": "urn:ngm:class:intelligent-automation",
-        "label": "Intelligent Automation"
-      },
-      {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
-      },
-      {
-        "id": "urn:ngm:class:ai-ethics",
-        "label": "AI Ethics"
       }
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -673,10 +653,6 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
       },
@@ -697,8 +673,12 @@
         "label": "Recurrent Neural Network"
       },
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
+      },
+      {
+        "id": "urn:ngm:class:ai-benchmark-epistemological-critique",
+        "label": "AI Benchmark Epistemological Critique"
       }
     ]
   },
@@ -1134,8 +1114,8 @@
       "label": "Knowledge Graphing"
     },
     {
-      "slug": "micropayments",
-      "label": "Micropayments"
+      "slug": "micropayment",
+      "label": "Micropayment"
     },
     {
       "slug": "model-training",
@@ -1166,5 +1146,187 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1162/neco.1992.4.1.1"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://hastie.su.domains/ElemStatLearn/"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://proceedings.mlr.press/v81/buolamwini18a.html"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1609.05807"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://scikit-learn.org/stable/modules/learning_curve.html"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1111/j.2517-6161.1996.tb02080.x"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1111/j.1467-9868.2005.00503.x"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1711.05101"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://jmlr.org/papers/v15/srivastava14a.html"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1007/s00365-006-0663-2"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1007/BF00058655"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1023/A:1010933404324"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1006/jcss.1997.1504"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1214/aos/1013203451"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1603.02754"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/S0893-6080(05)80023-1"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1111/j.2517-6161.1974.tb00994.x"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://jmlr.org/papers/v11/cawley10a.html"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/0907.4728"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/1968.1972"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1137/1116025"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://jmlr.org/papers/v3/bartlett02a.html"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1023/A:1007618624809"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1703.11008"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1073/pnas.1903070116"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1903.08560"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1912.02292"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1073/pnas.1907378117"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1810.08591"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2201.02177"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2301.05217"
+    },
+    {
+      "id": "32",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2001.08361"
+    },
+    {
+      "id": "33",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2203.15556"
+    },
+    {
+      "id": "34",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2401.00448"
+    },
+    {
+      "id": "35",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2408.03314"
+    },
+    {
+      "id": "36",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1162/neco.1996.8.7.1341"
+    }
+  ]
 }

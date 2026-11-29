@@ -54,8 +54,16 @@
   "inheritedRelations": {
     "hasPart": [
       {
+        "id": "urn:ngm:class:incentive-structures",
+        "label": "Incentive Structure"
+      },
+      {
         "id": "urn:ngm:class:staking",
         "label": "Staking"
+      },
+      {
+        "id": "urn:ngm:class:token",
+        "label": "Token Supply Mechanics"
       },
       {
         "id": "urn:ngm:class:token-bonding-curve",
@@ -76,14 +84,6 @@
       {
         "id": "urn:ngm:class:vesting-schedule",
         "label": "Vesting Schedule"
-      },
-      {
-        "id": "urn:ngm:class:automated-market-maker",
-        "label": "Automated Market Maker"
-      },
-      {
-        "id": "urn:ngm:class:blockchain-economics",
-        "label": "Blockchain Economics"
       }
     ],
     "requires": [
@@ -96,6 +96,10 @@
         "label": "Consensus Mechanism"
       },
       {
+        "id": "urn:ngm:class:cryptocurrency",
+        "label": "Cryptocurrency"
+      },
+      {
         "id": "urn:ngm:class:smart-contract",
         "label": "Smart Contract"
       },
@@ -104,16 +108,16 @@
         "label": "Digital Token"
       },
       {
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
+      },
+      {
         "id": "urn:ngm:class:cryptographic-hash-function",
         "label": "Cryptographic Hash Function"
       },
       {
         "id": "urn:ngm:class:distributed-consensus",
         "label": "Distributed Consensus"
-      },
-      {
-        "id": "urn:ngm:class:peer-to-peer-network",
-        "label": "Peer-to-Peer Network"
       }
     ],
     "enables": [
@@ -126,8 +130,20 @@
         "label": "Decentralised Finance"
       },
       {
+        "id": "urn:ngm:class:decentralised-governance",
+        "label": "Decentralised Governance"
+      },
+      {
+        "id": "urn:ngm:class:liquidity-mining",
+        "label": "Liquidity Mining"
+      },
+      {
         "id": "urn:ngm:class:liquidity-pool",
         "label": "Liquidity Pool"
+      },
+      {
+        "id": "urn:ngm:class:network-incentives",
+        "label": "Network Incentives"
       },
       {
         "id": "urn:ngm:class:payment-system",
@@ -136,21 +152,33 @@
       {
         "id": "urn:ngm:class:play-to-earn-p2-e",
         "label": "Play-to-Earn"
+      }
+    ],
+    "dependsOn": [
+      {
+        "id": "urn:ngm:class:game-theory",
+        "label": "Game Theory"
       },
       {
-        "id": "urn:ngm:class:cryptocurrency",
-        "label": "Cryptocurrency"
+        "id": "urn:ngm:class:mechanism-design",
+        "label": "Mechanism Design"
+      }
+    ],
+    "implements": [
+      {
+        "id": "urn:ngm:class:deflationary-token",
+        "label": "Deflationary Mechanism"
       },
       {
-        "id": "urn:ngm:class:digital-asset",
-        "label": "Digital Asset"
-      },
-      {
-        "id": "urn:ngm:class:supply-chain-transparency",
-        "label": "Supply Chain Transparency"
+        "id": "urn:ngm:class:monetary-policy",
+        "label": "Monetary Policy"
       }
     ],
     "contrastsWith": [
+      {
+        "id": "urn:ngm:class:central-bank-digital-currency",
+        "label": "Central Bank Digital Currency"
+      },
       {
         "id": "urn:ngm:class:centralised-finance",
         "label": "Centralised Finance"
@@ -158,9 +186,21 @@
       {
         "id": "urn:ngm:class:fiat-currency",
         "label": "Fiat Currency"
+      },
+      {
+        "id": "urn:ngm:class:centralised-database",
+        "label": "Centralised Database"
+      },
+      {
+        "id": "urn:ngm:class:traditional-financial-system",
+        "label": "Traditional Financial System"
       }
     ],
     "bridgesTo": [
+      {
+        "id": "urn:ngm:class:behavioural-economics",
+        "label": "Behavioural Economics"
+      },
       {
         "id": "urn:ngm:class:digital-economy",
         "label": "Digital Economy"
@@ -174,20 +214,20 @@
         "label": "Incentive Alignment"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:regulatory-compliance",
+        "label": "Regulatory Compliance"
+      },
+      {
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:ai-energy-optimisation",
         "label": "AI Energy Optimisation"
       },
       {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
-      },
-      {
-        "id": "urn:ngm:class:telecollaboration",
-        "label": "Telecollaboration"
+        "id": "urn:ngm:class:digital-identity",
+        "label": "Digital Identity"
       }
     ],
     "uses": [
@@ -196,8 +236,20 @@
         "label": "Game Theory"
       },
       {
+        "id": "urn:ngm:class:governance-token",
+        "label": "Governance Token"
+      },
+      {
         "id": "urn:ngm:class:mechanism-design",
         "label": "Mechanism Design"
+      },
+      {
+        "id": "urn:ngm:class:mev",
+        "label": "MEV"
+      },
+      {
+        "id": "urn:ngm:class:utility-token",
+        "label": "Utility Token"
       },
       {
         "id": "urn:ngm:class:cryptographic-commitment",
@@ -206,9 +258,43 @@
       {
         "id": "urn:ngm:class:incentive-alignment",
         "label": "Incentive Alignment"
+      },
+      {
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
+      }
+    ],
+    "supports": [
+      {
+        "id": "urn:ngm:class:decentralised-finance",
+        "label": "Decentralised Finance"
+      },
+      {
+        "id": "urn:ngm:class:proof-of-stake",
+        "label": "Proof of Stake"
+      }
+    ],
+    "standardizedBy": [
+      {
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
+      }
+    ],
+    "partOf": [
+      {
+        "id": "urn:ngm:class:blockchain-economics",
+        "label": "Blockchain Economics"
       }
     ],
     "relatedTo": [
+      {
+        "id": "urn:ngm:class:automated-market-maker",
+        "label": "Automated Market Maker"
+      },
+      {
+        "id": "urn:ngm:class:blockchain-economics",
+        "label": "Blockchain Economics"
+      },
       {
         "id": "urn:ngm:class:decentralised-exchange",
         "label": "Decentralised Exchange"
@@ -226,16 +312,12 @@
         "label": "NFT"
       },
       {
+        "id": "urn:ngm:class:real-world-asset-tokenisation",
+        "label": "Real-World Asset Tokenisation"
+      },
+      {
         "id": "urn:ngm:class:bc-protocol-and-consensus",
         "label": "Protocol and Consensus"
-      },
-      {
-        "id": "urn:ngm:class:blockchain-governance",
-        "label": "Blockchain Governance"
-      },
-      {
-        "id": "urn:ngm:class:smart-contract",
-        "label": "Smart Contract"
       }
     ]
   },

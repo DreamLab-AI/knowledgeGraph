@@ -93,8 +93,8 @@
         "label": "Consistency Model"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       }
     ]
   },
@@ -221,8 +221,8 @@
         "label": "Consensus Protocol"
       },
       {
-        "id": "urn:ngm:class:network-partition-tolerance",
-        "label": "Network Partition Tolerance"
+        "id": "urn:ngm:class:partition-tolerance",
+        "label": "Partition Tolerance"
       },
       {
         "id": "urn:ngm:class:failure-model",
@@ -259,6 +259,10 @@
         "label": "Disaster Recovery"
       },
       {
+        "id": "urn:ngm:class:high-availability",
+        "label": "High Availability"
+      },
+      {
         "id": "urn:ngm:class:scalability",
         "label": "Read Scalability"
       },
@@ -277,13 +281,17 @@
       {
         "id": "urn:ngm:class:durability",
         "label": "Durability"
-      },
-      {
-        "id": "urn:ngm:class:high-availability",
-        "label": "High Availability"
       }
     ],
     "dependsOn": [
+      {
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
+      },
+      {
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
+      },
       {
         "id": "urn:ngm:class:leader-election",
         "label": "Leader Election"
@@ -307,17 +315,13 @@
       {
         "id": "urn:ngm:class:information-theory",
         "label": "Information Theory"
-      },
-      {
-        "id": "urn:ngm:class:network-protocol",
-        "label": "Network Protocols"
-      },
-      {
-        "id": "urn:ngm:class:fault-tolerance",
-        "label": "Fault Tolerance"
       }
     ],
     "implements": [
+      {
+        "id": "urn:ngm:class:data-replication",
+        "label": "Data Replication"
+      },
       {
         "id": "urn:ngm:class:chain-replication",
         "label": "Chain Replication"
@@ -345,10 +349,6 @@
       {
         "id": "urn:ngm:class:primary-backup",
         "label": "Primary-Backup"
-      },
-      {
-        "id": "urn:ngm:class:raft",
-        "label": "Raft"
       }
     ],
     "contrastsWith": [
@@ -437,6 +437,10 @@
         "label": "Erasure Coding"
       },
       {
+        "id": "urn:ngm:class:failover",
+        "label": "Failover"
+      },
+      {
         "id": "urn:ngm:class:gossip-protocol",
         "label": "Gossip Protocol"
       },
@@ -447,10 +451,6 @@
       {
         "id": "urn:ngm:class:heartbeat-protocol",
         "label": "Heartbeat Protocol"
-      },
-      {
-        "id": "urn:ngm:class:lamport-clocks",
-        "label": "Lamport Clocks"
       }
     ],
     "supports": [
@@ -479,12 +479,12 @@
         "label": "Financial Trading Systems"
       },
       {
-        "id": "urn:ngm:class:medical-devices",
-        "label": "Medical Devices"
+        "id": "urn:ngm:class:graceful-degradation",
+        "label": "Graceful Degradation"
       },
       {
-        "id": "urn:ngm:class:ai-trustworthiness-dimensions",
-        "label": "AI Trustworthiness Dimensions"
+        "id": "urn:ngm:class:medical-devices",
+        "label": "Medical Devices"
       }
     ],
     "standardizedBy": [
@@ -523,8 +523,8 @@
     ],
     "partOf": [
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:high-availability",
@@ -541,6 +541,14 @@
         "label": "CAP Theorem"
       },
       {
+        "id": "urn:ngm:class:data-management",
+        "label": "Data Management"
+      },
+      {
+        "id": "urn:ngm:class:database",
+        "label": "Database"
+      },
+      {
         "id": "urn:ngm:class:distributed-storage",
         "label": "Distributed Storage"
       },
@@ -549,24 +557,16 @@
         "label": "Paxos"
       },
       {
-        "id": "urn:ngm:class:raft-consensus",
+        "id": "urn:ngm:class:raft",
         "label": "RAFT Consensus"
+      },
+      {
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
       },
       {
         "id": "urn:ngm:class:byzantine-generals-problem",
         "label": "Byzantine Generals Problem"
-      },
-      {
-        "id": "urn:ngm:class:chaos-engineering",
-        "label": "Chaos Engineering"
-      },
-      {
-        "id": "urn:ngm:class:distributed-consensus",
-        "label": "Distributed Consensus"
-      },
-      {
-        "id": "urn:ngm:class:eventual-consistency",
-        "label": "Eventual Consistency"
       }
     ]
   },

@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Proprietary Image Generation refers to the class of closed-source, commercially operated text-to-image and multimodal-to-image generative AI systems whose model weights, training data, and inference pipelines are withheld from public release, typically delivered as API endpoints or subscription i...",
+  "definition": "Proprietary image generation is the family of closed, commercially operated generative models that create or edit images from text and other inputs. The vendor keeps the model weights, training data and inference pipeline private and sells access through subscriptions, chat assistants, creative-software integrations or paid APIs. It is distinguished from open-weight image models, which users can download and run themselves, and it is where most mainstream consumer and enterprise image generation takes place.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-application",
@@ -122,8 +122,8 @@
         "label": "Content Moderation"
       },
       {
-        "id": "urn:ngm:class:latent-diffusion",
-        "label": "Latent Diffusion Architecture"
+        "id": "urn:ngm:class:text-encoder",
+        "label": "Text Encoder"
       }
     ],
     "enables": [
@@ -144,7 +144,7 @@
         "label": "Marketing Asset Production"
       },
       {
-        "id": "urn:ngm:class:multimodal-ai-architecture",
+        "id": "urn:ngm:class:multimodal-ai-architecture-ai",
         "label": "Multimodal Editing"
       },
       {
@@ -154,10 +154,6 @@
       {
         "id": "urn:ngm:class:typography-in-images",
         "label": "Typography in Images"
-      },
-      {
-        "id": "urn:ngm:class:multimodal-ai-architecture",
-        "label": "Multimodal Editing"
       }
     ],
     "dependsOn": [
@@ -166,8 +162,8 @@
         "label": "Transformer Architecture"
       },
       {
-        "id": "urn:ngm:class:attention",
-        "label": "Attention"
+        "id": "urn:ngm:class:attention-mechanism",
+        "label": "Attention Mechanism"
       },
       {
         "id": "urn:ngm:class:gpu-compute",
@@ -210,10 +206,6 @@
       {
         "id": "urn:ngm:class:synth-id-watermarking",
         "label": "SynthID Watermarking"
-      },
-      {
-        "id": "urn:ngm:class:synthid-watermarking",
-        "label": "SynthID Watermarking"
       }
     ],
     "contrastsWith": [
@@ -230,8 +222,8 @@
         "label": "Open Source AI"
       },
       {
-        "id": "urn:ngm:class:generative-adversarial-networks",
-        "label": "Generative Adversarial Networks"
+        "id": "urn:ngm:class:generative-adversarial-network",
+        "label": "Generative Adversarial Network"
       },
       {
         "id": "urn:ngm:class:stable-diffusion-3-5",
@@ -276,14 +268,6 @@
       {
         "id": "urn:ngm:class:web-interface",
         "label": "Web Interface"
-      },
-      {
-        "id": "urn:ngm:class:instruction-following-conversational-ai-system",
-        "label": "ChatGPT Integration"
-      },
-      {
-        "id": "urn:ngm:class:gemini-multimodal-language-model",
-        "label": "Gemini API"
       }
     ],
     "supports": [
@@ -314,14 +298,6 @@
       {
         "id": "urn:ngm:class:social-media-platform-infrastructure",
         "label": "Social Media Content"
-      },
-      {
-        "id": "urn:ngm:class:pre-production",
-        "label": "Film Pre-Production"
-      },
-      {
-        "id": "urn:ngm:class:social-media-platform-infrastructure",
-        "label": "Social Media Content"
       }
     ],
     "standardizedBy": [
@@ -348,10 +324,6 @@
       {
         "id": "urn:ngm:class:iso-iec-jtc-1-sc-42",
         "label": "ISO/IEC JTC1 SC42"
-      },
-      {
-        "id": "urn:ngm:class:c2-pa",
-        "label": "C2PA Content Provenance Standards"
       }
     ],
     "partOf": [],
@@ -375,10 +347,6 @@
       {
         "id": "urn:ngm:class:ai-video",
         "label": "AI Video"
-      },
-      {
-        "id": "urn:ngm:class:generative-ai",
-        "label": "Generative AI"
       },
       {
         "id": "urn:ngm:class:prompt-engineering",
@@ -498,8 +466,8 @@
         "label": "Backpropagation"
       },
       {
-        "id": "urn:ngm:class:latent-space",
-        "label": "Latent Space"
+        "id": "urn:ngm:class:differentiable-architecture",
+        "label": "Differentiable Architecture"
       }
     ],
     "enables": [
@@ -528,12 +496,12 @@
         "label": "Image Editing"
       },
       {
-        "id": "urn:ngm:class:multimodal-ai-architecture-ai",
-        "label": "Multimodal AI"
-      },
-      {
         "id": "urn:ngm:class:prompt-engineering",
         "label": "Prompt Engineering"
+      },
+      {
+        "id": "urn:ngm:class:synthetic-data-generation",
+        "label": "Synthetic Data Generation"
       }
     ],
     "dependsOn": [
@@ -550,24 +518,24 @@
         "label": "Markov Chain"
       },
       {
+        "id": "urn:ngm:class:nonequilibrium-thermodynamics",
+        "label": "Nonequilibrium Thermodynamics"
+      },
+      {
         "id": "urn:ngm:class:probability-theory",
         "label": "Probability Theory"
+      },
+      {
+        "id": "urn:ngm:class:stochastic-calculus",
+        "label": "Stochastic Calculus"
       },
       {
         "id": "urn:ngm:class:stochastic-differential-equation",
         "label": "Stochastic Differential Equation"
       },
       {
-        "id": "urn:ngm:class:attention-mechanism",
-        "label": "Attention Mechanism"
-      },
-      {
-        "id": "urn:ngm:class:backpropagation",
-        "label": "Backpropagation"
-      },
-      {
-        "id": "urn:ngm:class:batch-normalisation",
-        "label": "Batch Normalisation"
+        "id": "urn:ngm:class:variational-inference",
+        "label": "Variational Inference"
       }
     ],
     "implements": [
@@ -596,19 +564,15 @@
         "label": "Denoising Objective"
       },
       {
-        "id": "urn:ngm:class:markov-chain-monte-carlo",
-        "label": "Markov Chain Monte Carlo"
+        "id": "urn:ngm:class:denoising-score-matching",
+        "label": "Denoising Score Matching"
       },
       {
-        "id": "urn:ngm:class:score-matching",
-        "label": "Score Matching"
+        "id": "urn:ngm:class:flow-matching",
+        "label": "Flow Matching"
       }
     ],
     "contrastsWith": [
-      {
-        "id": "urn:ngm:class:generative-adversarial-network",
-        "label": "Generative Adversarial Network"
-      },
       {
         "id": "urn:ngm:class:image-recognition",
         "label": "Image Recognition"
@@ -636,9 +600,17 @@
       {
         "id": "urn:ngm:class:symbolic-ai",
         "label": "Symbolic AI"
+      },
+      {
+        "id": "urn:ngm:class:discriminative-model",
+        "label": "Discriminative Model"
       }
     ],
     "bridgesTo": [
+      {
+        "id": "urn:ngm:class:copyright",
+        "label": "Copyright"
+      },
       {
         "id": "urn:ngm:class:decentralised-storage",
         "label": "Decentralised Storage"
@@ -664,11 +636,7 @@
         "label": "C2PA"
       },
       {
-        "id": "urn:ngm:class:intellectual-property",
-        "label": "Intellectual Property"
-      },
-      {
-        "id": "urn:ngm:class:intellectual-property-rights-framework",
+        "id": "urn:ngm:class:intellectual-property-rights",
         "label": "Intellectual Property"
       }
     ],
@@ -682,28 +650,28 @@
         "label": "Machine Learning"
       },
       {
+        "id": "urn:ngm:class:fine-tuning",
+        "label": "Fine-Tuning"
+      },
+      {
+        "id": "urn:ngm:class:foundation-model",
+        "label": "Foundation Model"
+      },
+      {
+        "id": "urn:ngm:class:self-supervised-learning",
+        "label": "Self-Supervised Learning"
+      },
+      {
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
+      },
+      {
         "id": "urn:ngm:class:clip",
         "label": "CLIP"
       },
       {
         "id": "urn:ngm:class:contrastive-learning",
         "label": "Contrastive Learning"
-      },
-      {
-        "id": "urn:ngm:class:cross-attention",
-        "label": "Cross Attention"
-      },
-      {
-        "id": "urn:ngm:class:diffusion-model",
-        "label": "Diffusion Model"
-      },
-      {
-        "id": "urn:ngm:class:latent-diffusion",
-        "label": "Latent Diffusion"
-      },
-      {
-        "id": "urn:ngm:class:transformer-architecture",
-        "label": "Transformer Architecture"
       }
     ],
     "supports": [
@@ -720,24 +688,24 @@
         "label": "Content Provenance"
       },
       {
+        "id": "urn:ngm:class:creative-tools",
+        "label": "Creative Tools"
+      },
+      {
+        "id": "urn:ngm:class:drug-discovery",
+        "label": "Drug Discovery"
+      },
+      {
+        "id": "urn:ngm:class:medical-image-synthesis",
+        "label": "Medical Image Synthesis"
+      },
+      {
         "id": "urn:ngm:class:responsible-ai",
         "label": "Responsible AI"
       },
       {
-        "id": "urn:ngm:class:decentralized-ai",
-        "label": "Decentralized AI"
-      },
-      {
-        "id": "urn:ngm:class:federated-learning",
-        "label": "Federated Learning"
-      },
-      {
-        "id": "urn:ngm:class:multimodal-ai-architecture-ai",
-        "label": "Multimodal"
-      },
-      {
-        "id": "urn:ngm:class:open-generative-ai-tools",
-        "label": "Open Generative AI tools"
+        "id": "urn:ngm:class:synthetic-data-generation",
+        "label": "Synthetic Data Generation"
       }
     ],
     "standardizedBy": [
@@ -746,24 +714,32 @@
         "label": "C2PA Coalition for Content Provenance and Authenticity"
       },
       {
+        "id": "urn:ngm:class:cvpr",
+        "label": "CVPR"
+      },
+      {
+        "id": "urn:ngm:class:fid-benchmark-protocol",
+        "label": "FID Benchmark Protocol"
+      },
+      {
+        "id": "urn:ngm:class:iclr",
+        "label": "ICLR"
+      },
+      {
+        "id": "urn:ngm:class:icml",
+        "label": "ICML"
+      },
+      {
         "id": "urn:ngm:class:mlcommons",
         "label": "MLCommons MLPerf"
       },
       {
+        "id": "urn:ngm:class:neur-ips",
+        "label": "NeurIPS"
+      },
+      {
         "id": "urn:ngm:class:iso-iec-22989-2022",
         "label": "ISO/IEC 22989:2022"
-      },
-      {
-        "id": "urn:ngm:class:nist-ai-standards",
-        "label": "NIST AI Standards"
-      },
-      {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
-      },
-      {
-        "id": "urn:ngm:class:alan-turing-institute",
-        "label": "Alan Turing Institute"
       }
     ],
     "partOf": [
@@ -786,24 +762,24 @@
         "label": "Machine Learning"
       },
       {
+        "id": "urn:ngm:class:deepfakes",
+        "label": "Deepfakes"
+      },
+      {
+        "id": "urn:ngm:class:hallucination",
+        "label": "Hallucination"
+      },
+      {
+        "id": "urn:ngm:class:model-collapse",
+        "label": "Model Collapse"
+      },
+      {
+        "id": "urn:ngm:class:multimodal-ai-architecture-ai",
+        "label": "Multimodal AI"
+      },
+      {
         "id": "urn:ngm:class:content-moderation",
         "label": "Content Moderation"
-      },
-      {
-        "id": "urn:ngm:class:fine-tuning",
-        "label": "Fine-Tuning"
-      },
-      {
-        "id": "urn:ngm:class:kohya-dreambooth-and-similar",
-        "label": "DreamBooth"
-      },
-      {
-        "id": "urn:ngm:class:lora",
-        "label": "LoRA"
-      },
-      {
-        "id": "urn:ngm:class:stable-diffusion",
-        "label": "Stable Diffusion"
       }
     ]
   },
@@ -1045,7 +1021,7 @@
       "label": "Agentic Internet"
     },
     {
-      "slug": "agents",
+      "slug": "agent",
       "label": "Agents"
     },
     {
@@ -1069,7 +1045,7 @@
       "label": "ApplicationLayer"
     },
     {
-      "slug": "attention",
+      "slug": "attention-mechanism",
       "label": "Attention"
     },
     {
@@ -1147,5 +1123,137 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2006.11239"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2112.10752"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2205.11487"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2207.12598"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://cdn.openai.com/papers/dall-e-3.pdf"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2403.03206"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://deploymentsafety.openai.com/4o-native-image-generation/conclusion"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.openai.com/index/introducing-4o-image-generation/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2408.07009"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://openai.com/index/new-chatgpt-images-is-here"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.openai.com/index/introducing-chatgpt-images-2-0/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://cloud.google.com/blog/products/ai-machine-learning/building-momentum-for-gen-media-including-nano-banana-"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://blog.google/innovation-and-ai/products/nano-banana-pro/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://ai.google.dev/gemini-api/docs/image-generation"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://news.adobe.com/news/2025/10/adobe-max-2025-firefly"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://bfl.ai/blog/flux-2"
+    },
+    {
+      "id": "19",
+      "rel": "standard",
+      "resource": "https://spec.c2pa.org/specifications/specifications/2.5/index.html"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://deepmind.google/technologies/synthid/"
+    },
+    {
+      "id": "21",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/code-practice-ai-generated-content"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2025/2863"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2025/3343"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://datapacts.com/cases/disney-midjourney/"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://www.copyright.gov/ai/Copyright-and-Artificial-Intelligence-Part-2-Copyrightability-Report.pdf"
+    }
+  ]
 }

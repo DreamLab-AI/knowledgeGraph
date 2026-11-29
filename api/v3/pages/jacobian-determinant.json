@@ -44,8 +44,8 @@
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:normalising-flows",
-        "label": "Normalising Flows"
+        "id": "urn:ngm:class:normalising-flow",
+        "label": "Normalising Flow"
       }
     ],
     "dependsOn": [],
@@ -53,8 +53,8 @@
     "contrastsWith": [],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:normalising-flows",
-        "label": "Normalising Flows"
+        "id": "urn:ngm:class:normalising-flow",
+        "label": "Normalising Flow"
       }
     ],
     "uses": [
@@ -65,8 +65,8 @@
     ],
     "supports": [
       {
-        "id": "urn:ngm:class:normalising-flows",
-        "label": "Normalising Flows"
+        "id": "urn:ngm:class:normalising-flow",
+        "label": "Normalising Flow"
       },
       {
         "id": "urn:ngm:class:deep-learning",
@@ -223,8 +223,8 @@
         "label": "Degrees of Freedom"
       },
       {
-        "id": "urn:ngm:class:actuators",
-        "label": "Actuators"
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
       }
     ],
     "enables": [
@@ -307,10 +307,6 @@
         "label": "Coordinate Transformation"
       },
       {
-        "id": "urn:ngm:class:spatial-computing-paradigm",
-        "label": "Spatial Computing Paradigm"
-      },
-      {
         "id": "urn:ngm:class:augmented-reality",
         "label": "Augmented Reality"
       },
@@ -327,8 +323,12 @@
         "label": "Computer Vision"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
+      },
+      {
+        "id": "urn:ngm:class:agent",
+        "label": "Intelligent Agents"
       }
     ],
     "uses": [
@@ -421,8 +421,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -437,16 +437,16 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:manipulation",
+        "label": "Manipulation"
+      },
+      {
         "id": "urn:ngm:class:rb-0032-manipulability",
         "label": "Manipulability"
       },
       {
         "id": "urn:ngm:class:redundancy-resolution",
         "label": "Redundancy Resolution"
-      },
-      {
-        "id": "urn:ngm:class:robot-manipulation",
-        "label": "Robot Manipulation"
       },
       {
         "id": "urn:ngm:class:trajectory-control",

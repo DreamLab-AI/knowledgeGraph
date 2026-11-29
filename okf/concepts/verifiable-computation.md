@@ -22,13 +22,13 @@ enables:
   - urn:ngm:class:privacy-preserving-computation
   - urn:ngm:class:layer-2-scaling
 contrastsWith:
-  - urn:ngm:class:trusted-execution-environments
+  - urn:ngm:class:trusted-execution-environment
   - urn:ngm:class:multi-party-computation
 bridgesTo:
   - urn:ngm:class:blockchain
   - urn:ngm:class:inference
   - urn:ngm:class:cloud-computing
-  - urn:ngm:class:trusted-execution-environments
+  - urn:ngm:class:trusted-execution-environment
 uses:
   - urn:ngm:class:elliptic-curve-cryptography
   - urn:ngm:class:hash-function

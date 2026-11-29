@@ -4,7 +4,7 @@ type: Class
 title: Feature Map
 resource: urn:ngm:class:feature-map
 domain: machine-learning
-description: A feature map (or activation map) is the output produced when a convolutional filter is applied across an input in a convolutional neural network, encoding the spatial response of a learned feature. Each channel of a feature map highlights where a particular pattern, such as an edge or texture, occurs in the input. Stacks of feature maps form the intermediate representations that deeper layers com
+description: "A feature map, also called an activation map, is the grid of values produced when a learned filter is applied across an input, typically within a convolutional neural network. Each value records how strongly a local pattern, such as an edge, texture or object part, is present at that position. A layer with several filters outputs a stack of feature maps, one per channel, and deeper layers compose "
 maturity: established
 quality: 0.91
 is-a:
@@ -63,9 +63,9 @@ relatedTo:
   - urn:ngm:class:grad-cam
   - urn:ngm:class:receptive-field
   - urn:ngm:class:residual-connection
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:48:39Z"}
 ---
 
 # Feature Map
 
-A feature map (or activation map) is the output produced when a convolutional filter is applied across an input in a convolutional neural network, encoding the spatial response of a learned feature. Each channel of a feature map highlights where a particular pattern, such as an edge or texture, occurs in the input. Stacks of feature maps form the intermediate representations that deeper layers compose into higher-level concepts.
+A feature map, also called an activation map, is the grid of values produced when a learned filter is applied across an input, typically within a convolutional neural network. Each value records how strongly a local pattern, such as an edge, texture or object part, is present at that position. A layer with several filters outputs a stack of feature maps, one per channel, and deeper layers compose these stacks into progressively more abstract representations.

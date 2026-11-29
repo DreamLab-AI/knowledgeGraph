@@ -33,8 +33,8 @@
         "label": "Quality Assurance"
       },
       {
-        "id": "urn:ngm:class:testing",
-        "label": "Testing"
+        "id": "urn:ngm:class:software-testing",
+        "label": "Software Testing"
       }
     ],
     "enables": [
@@ -50,8 +50,8 @@
     "dependsOn": [],
     "implements": [
       {
-        "id": "urn:ngm:class:testing",
-        "label": "Testing"
+        "id": "urn:ngm:class:software-testing",
+        "label": "Software Testing"
       }
     ],
     "contrastsWith": [],
@@ -291,6 +291,10 @@
       {
         "id": "urn:ngm:class:gpu-compute",
         "label": "GPU Compute"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -299,8 +303,8 @@
         "label": "Latency"
       },
       {
-        "id": "urn:ngm:class:optimization-algorithms",
-        "label": "Optimization Algorithms"
+        "id": "urn:ngm:class:optimisation-algorithm",
+        "label": "Optimisation Algorithm"
       },
       {
         "id": "urn:ngm:class:fault-tolerance",
@@ -321,14 +325,14 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:software-engineering",
@@ -355,8 +359,8 @@
         "label": "Edge Computing"
       },
       {
-        "id": "urn:ngm:class:microservices",
-        "label": "Microservices"
+        "id": "urn:ngm:class:infra-computing-and-cloud",
+        "label": "Computing and Cloud"
       }
     ]
   },
@@ -385,6 +389,14 @@
     {
       "slug": "glue-benchmark",
       "label": "GLUE Benchmark"
+    },
+    {
+      "slug": "helm",
+      "label": "HELM"
+    },
+    {
+      "slug": "swe-bench",
+      "label": "SWE-bench"
     }
   ],
   "reviewBinding": {

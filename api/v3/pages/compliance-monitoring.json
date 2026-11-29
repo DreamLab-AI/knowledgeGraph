@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Compliance Monitoring is the continuous, automated oversight of systems, processes, people, and data flows to verify ongoing adherence to applicable regulatory requirements, internal policies, contractual obligations, and technical standards across the full operational surface area of an organisa...",
+  "definition": "Compliance Monitoring is the ongoing, largely automated collection and evaluation of evidence from systems, transactions and processes to test whether an organisation continues to meet its regulatory, policy, contractual and technical-standard obligations. Rather than relying only on periodic audit, it assesses controls often enough to support risk-based decisions, a requirement adapted from NIST's definition of continuous monitoring, and raises alerts when it detects a deviation.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:infra-legal-and-regulatory",
@@ -38,8 +38,8 @@
       "label": "Continuous Control Monitoring"
     },
     {
-      "id": "urn:ngm:class:automated-compliance",
-      "label": "Automated Compliance"
+      "id": "urn:ngm:class:compliance-automation",
+      "label": "Compliance Automation"
     }
   ],
   "entityType": "Class",
@@ -90,8 +90,8 @@
         "label": "Know Your Customer"
       },
       {
-        "id": "urn:ngm:class:security-information-and-event-management",
-        "label": "Security Information and Event Management"
+        "id": "urn:ngm:class:siem",
+        "label": "SIEM"
       },
       {
         "id": "urn:ngm:class:data-governance",
@@ -136,8 +136,8 @@
         "label": "SOC 2 Compliance"
       },
       {
-        "id": "urn:ngm:class:iso-27001",
-        "label": "ISO 27001 Controls"
+        "id": "urn:ngm:class:regulatory-reporting-automation",
+        "label": "Regulatory Reporting Automation"
       }
     ],
     "dependsOn": [
@@ -150,8 +150,8 @@
         "label": "Stream Processing"
       },
       {
-        "id": "urn:ngm:class:graph-databases",
-        "label": "Graph Databases"
+        "id": "urn:ngm:class:graph-database",
+        "label": "Graph Database"
       },
       {
         "id": "urn:ngm:class:cryptographic-hash-function",
@@ -164,6 +164,10 @@
       {
         "id": "urn:ngm:class:cloud-infrastructure",
         "label": "Cloud Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-pipeline",
+        "label": "Machine Learning Pipeline"
       }
     ],
     "implements": [
@@ -212,8 +216,8 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:automated-compliance",
-        "label": "Automated Compliance"
+        "id": "urn:ngm:class:compliance-automation",
+        "label": "Compliance Automation"
       }
     ],
     "uses": [
@@ -240,10 +244,6 @@
       {
         "id": "urn:ngm:class:large-language-model",
         "label": "Large Language Model"
-      },
-      {
-        "id": "urn:ngm:class:knowledge-graphs",
-        "label": "Knowledge Graphs"
       }
     ],
     "supports": [
@@ -270,6 +270,10 @@
       {
         "id": "urn:ngm:class:data-protection",
         "label": "Data Protection"
+      },
+      {
+        "id": "urn:ngm:class:risk-management-framework",
+        "label": "Risk Management Framework"
       }
     ],
     "standardizedBy": [
@@ -298,8 +302,8 @@
         "label": "IOSCO"
       },
       {
-        "id": "urn:ngm:class:iso-iec-27001",
-        "label": "ISO/IEC 27001"
+        "id": "urn:ngm:class:iso-27001",
+        "label": "ISO 27001"
       },
       {
         "id": "urn:ngm:class:nist-cybersecurity-framework",
@@ -321,10 +325,6 @@
         "label": "Fraud Detection"
       },
       {
-        "id": "urn:ngm:class:governance-risk-compliance",
-        "label": "Governance Risk Compliance"
-      },
-      {
         "id": "urn:ngm:class:know-your-customer",
         "label": "Know Your Customer"
       },
@@ -335,6 +335,14 @@
       {
         "id": "urn:ngm:class:regulatory-reporting",
         "label": "Regulatory Reporting"
+      },
+      {
+        "id": "urn:ngm:class:regulatory-compliance",
+        "label": "Regulatory Compliance"
+      },
+      {
+        "id": "urn:ngm:class:continuous-monitoring",
+        "label": "Continuous Monitoring"
       }
     ]
   },
@@ -363,6 +371,16 @@
       "id": "urn:ngm:class:infrastructure",
       "label": "Infrastructure",
       "slug": "infrastructure"
+    },
+    {
+      "id": "urn:ngm:class:regulatory-compliance",
+      "label": "Regulatory Compliance",
+      "slug": "regulatory-compliance"
+    },
+    {
+      "id": "urn:ngm:class:ai-governance-principle",
+      "label": "AI Governance Principle",
+      "slug": "ai-governance-principle"
     },
     {
       "id": "urn:ngm:class:ai-research-area",
@@ -394,8 +412,8 @@
         "label": "GDPR Compliance"
       },
       {
-        "id": "urn:ngm:class:intellectual-property-rights-framework",
-        "label": "Intellectual Property Rights Framework"
+        "id": "urn:ngm:class:intellectual-property-rights",
+        "label": "Intellectual Property Rights"
       },
       {
         "id": "urn:ngm:class:legal-framework",
@@ -432,16 +450,16 @@
         "label": "Transparency"
       },
       {
+        "id": "urn:ngm:class:governance",
+        "label": "Governance"
+      },
+      {
         "id": "urn:ngm:class:policy-management",
         "label": "Policy Management"
       },
       {
         "id": "urn:ngm:class:risk-management",
         "label": "Risk Management"
-      },
-      {
-        "id": "urn:ngm:class:enforcement-mechanism",
-        "label": "Enforcement Mechanism"
       }
     ],
     "enables": [
@@ -454,8 +472,12 @@
         "label": "Privacy Framework"
       },
       {
-        "id": "urn:ngm:class:automated-compliance",
-        "label": "Automated Compliance"
+        "id": "urn:ngm:class:compliance-automation",
+        "label": "Compliance Automation"
+      },
+      {
+        "id": "urn:ngm:class:know-your-customer",
+        "label": "Know Your Customer"
       },
       {
         "id": "urn:ngm:class:regulatory-sandbox",
@@ -472,16 +494,12 @@
       {
         "id": "urn:ngm:class:regulatory-compliance",
         "label": "Regulatory Compliance"
-      },
-      {
-        "id": "urn:ngm:class:responsible-ai",
-        "label": "Responsible AI"
       }
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:application-programming-interface",
-        "label": "Application Programming Interface"
+        "id": "urn:ngm:class:api",
+        "label": "API"
       },
       {
         "id": "urn:ngm:class:data-standardisation",
@@ -502,9 +520,21 @@
       {
         "id": "urn:ngm:class:rule-of-law",
         "label": "Rule of Law"
+      },
+      {
+        "id": "urn:ngm:class:ai-governance",
+        "label": "AI Governance"
+      },
+      {
+        "id": "urn:ngm:class:ai-risk-assessment",
+        "label": "AI Risk Assessment"
       }
     ],
     "implements": [
+      {
+        "id": "urn:ngm:class:prudential-regulation",
+        "label": "Prudential Regulation"
+      },
       {
         "id": "urn:ngm:class:iso-iec-23894",
         "label": "ISO 23894"
@@ -524,6 +554,14 @@
       {
         "id": "urn:ngm:class:gdpr",
         "label": "GDPR"
+      },
+      {
+        "id": "urn:ngm:class:ai-ethics",
+        "label": "AI Ethics"
+      },
+      {
+        "id": "urn:ngm:class:constitutional-ai",
+        "label": "Constitutional AI"
       }
     ],
     "contrastsWith": [
@@ -554,6 +592,10 @@
       {
         "id": "urn:ngm:class:application-layer",
         "label": "Application Layer"
+      },
+      {
+        "id": "urn:ngm:class:agentic-ai",
+        "label": "Agentic AI"
       }
     ],
     "bridgesTo": [
@@ -562,12 +604,16 @@
         "label": "AI Governance"
       },
       {
+        "id": "urn:ngm:class:anti-money-laundering",
+        "label": "Anti-Money Laundering"
+      },
+      {
         "id": "urn:ngm:class:decentralised-finance",
         "label": "Decentralised Finance"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       },
       {
         "id": "urn:ngm:class:cybersecurity-risk-management",
@@ -584,16 +630,20 @@
       {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
-      },
-      {
-        "id": "urn:ngm:class:security",
-        "label": "Security"
       }
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:application-programming-interface",
-        "label": "Application Programming Interface"
+        "id": "urn:ngm:class:api",
+        "label": "API"
+      },
+      {
+        "id": "urn:ngm:class:artificial-intelligence",
+        "label": "Artificial Intelligence"
+      },
+      {
+        "id": "urn:ngm:class:automation",
+        "label": "Automation"
       },
       {
         "id": "urn:ngm:class:cloud-computing",
@@ -608,20 +658,12 @@
         "label": "Natural Language Processing"
       },
       {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       },
       {
         "id": "urn:ngm:class:bias-detection-methods",
         "label": "Bias Detection"
-      },
-      {
-        "id": "urn:ngm:class:failure-mode-analysis",
-        "label": "Failure Mode Analysis"
-      },
-      {
-        "id": "urn:ngm:class:access-control",
-        "label": "Access Control"
       }
     ],
     "supports": [
@@ -630,12 +672,20 @@
         "label": "Compliance Framework"
       },
       {
+        "id": "urn:ngm:class:compliance-verification",
+        "label": "Compliance Verification"
+      },
+      {
         "id": "urn:ngm:class:data-protection-regulation",
         "label": "Data Protection Regulation"
       },
       {
         "id": "urn:ngm:class:open-banking",
         "label": "Open Banking"
+      },
+      {
+        "id": "urn:ngm:class:regulatory-reporting",
+        "label": "Regulatory Reporting"
       },
       {
         "id": "urn:ngm:class:ai-safety",
@@ -648,14 +698,6 @@
       {
         "id": "urn:ngm:class:gdpr-compliance",
         "label": "GDPR Compliance"
-      },
-      {
-        "id": "urn:ngm:class:regulatory-reporting",
-        "label": "Regulatory Reporting"
-      },
-      {
-        "id": "urn:ngm:class:risk-management",
-        "label": "Risk Management"
       }
     ],
     "standardizedBy": [
@@ -668,12 +710,8 @@
         "label": "ISO 31000"
       },
       {
-        "id": "urn:ngm:class:iso-27001",
-        "label": "ISO 27001"
-      },
-      {
-        "id": "urn:ngm:class:iso-42001",
-        "label": "ISO 42001"
+        "id": "urn:ngm:class:iso-iec-42001",
+        "label": "ISO IEC 42001"
       },
       {
         "id": "urn:ngm:class:iso-iec-38500",
@@ -688,11 +726,19 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
+      },
+      {
+        "id": "urn:ngm:class:bletchley-declaration",
+        "label": "Bletchley Declaration"
       }
     ],
     "partOf": [
+      {
+        "id": "urn:ngm:class:regulatory-compliance",
+        "label": "Regulatory Compliance"
+      },
       {
         "id": "urn:ngm:class:ai-governance-and-ethics",
         "label": "AI Governance and Ethics"
@@ -724,16 +770,16 @@
         "label": "Governance Framework"
       },
       {
+        "id": "urn:ngm:class:risk-assessment",
+        "label": "Risk Assessment"
+      },
+      {
         "id": "urn:ngm:class:grc-platform",
         "label": "Grc Platform"
       },
       {
         "id": "urn:ngm:class:operational-risk",
         "label": "Operational Risk"
-      },
-      {
-        "id": "urn:ngm:class:ai-ethics",
-        "label": "AI Ethics"
       }
     ]
   },
@@ -763,8 +809,8 @@
       "label": "Arthur AI"
     },
     {
-      "slug": "automated-compliance",
-      "label": "Automated Compliance"
+      "slug": "compliance-automation",
+      "label": "Compliance Automation"
     },
     {
       "slug": "basel-committee-on-banking-supervision",
@@ -983,12 +1029,8 @@
       "label": "ISO 27001 Controls"
     },
     {
-      "slug": "iso-iec-27001",
-      "label": "ISO/IEC 27001"
-    },
-    {
-      "slug": "iso-iec-27001-2022",
-      "label": "ISO/IEC 27001:2022"
+      "slug": "iso-27001",
+      "label": "ISO 27001"
     },
     {
       "slug": "knowledge-graphs",
@@ -1127,8 +1169,8 @@
       "label": "Securiti.ai"
     },
     {
-      "slug": "security-information-and-event-management",
-      "label": "Security Information and Event Management"
+      "slug": "siem",
+      "label": "SIEM"
     },
     {
       "slug": "security-operations",
@@ -1175,7 +1217,7 @@
       "label": "Transaction Monitoring"
     },
     {
-      "slug": "ucl",
+      "slug": "university-college-london",
       "label": "UCL"
     },
     {
@@ -1369,8 +1411,8 @@
       "label": "Regulatory Reporting"
     },
     {
-      "slug": "retrieval-augmented-generation-rag",
-      "label": "Retrieval Augmented Generation - RAG"
+      "slug": "retrieval-augmented-generation",
+      "label": "retrieval-augmented generation"
     },
     {
       "slug": "risk-assessment",
@@ -1385,5 +1427,167 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "nist-sp-800-137",
+      "rel": "standard",
+      "resource": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-137.pdf"
+    },
+    {
+      "id": "nist-iscm-abstract",
+      "rel": "reference",
+      "resource": "https://www.nist.gov/publications/information-security-continuous-monitoring-iscm-federal-information-systems-and"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://csrc.nist.gov/glossary/term/information_security_continuous_monitoring"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://www.legislation.gov.uk/uksi/2017/692"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.openpolicyagent.org/docs"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://link.springer.com/article/10.1007/s00450-009-0057-9"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.justice.gov/archives/opa/pr/bnp-paribas-agrees-plead-guilty-and-pay-89-billion-illegally-processing-financial"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://complead.ai/blog/biggest-aml-fines"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://www.fatf-gafi.org/en/publications/Fatfrecommendations/update-Recommendation-16-payment-transparency-june-2025.html"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.fatf-gafi.org/content/dam/fatf-gafi/recommendations/2025-Targeted-Upate-VA-VASPs.pdf.coredownload.pdf"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.nationalcrimeagency.gov.uk/who-we-are/publications/747-sars-annual-report-2024/file"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.nationalcrimeagency.gov.uk/who-we-are/publications/786-sars-annual-report-2025/file"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.afm.nl/en/sector/themas/voorkomen-witwassen-terrorismefinanciering-naleving-sanctiewet/nieuwe-europese-wetgeving"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.fincen.gov/news/news-releases/fincen-proposes-rule-fundamentally-reform-financial-institution-programs/"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.federalregister.gov/documents/full_text/html/2026/04/10/2026-07033.html"
+    },
+    {
+      "id": "16",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj/eng"
+    },
+    {
+      "id": "17",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025R0301"
+    },
+    {
+      "id": "18",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2023/1114/oj/eng"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.esma.europa.eu/sites/default/files/2026-04/ESMA75-113276571-1679_Statement_on_the_end_of_transitional_periods_under_MiCA.pdf"
+    },
+    {
+      "id": "20",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/legal-content/ENG/TXT/PDF/?uri=OJ:L_202601744"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://www.surecloud.com/blog-hub/iso-27001-annex-8-technological-controls"
+    },
+    {
+      "id": "23",
+      "rel": "standard",
+      "resource": "https://www.aicpa-cima.com/resources/article/2017-trust-services-criteria-with-revised-points-of-focus-2022"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.21106.html"
+    },
+    {
+      "id": "25",
+      "rel": "standard",
+      "resource": "https://www.oasis-open.org/standard/legalruleml-core-specification-version-1-0-oasis-standard/"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1908.02591"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://aaai.org/papers/05363-evolvegcn-evolving-graph-convolutional-networks-for-dynamic-graphs/"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://proceedings.nips.cc/paper_files/paper/2023/file/5f38404edff6f3f642d6fa5892479c42-Paper-Datasets_and_Benchmarks.pdf"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://www.bankofengland.co.uk/report/2024/artificial-intelligence-in-uk-financial-services-2024"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://www.bankofengland.co.uk/report/2026/artificial-intelligence-in-uk-financial-services-2026/"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://www.prnewswire.com/news-releases/lexisnexis-risk-solutions-study-reveals-global-financial-crime-compliance-costs-for-financial-institutions-totals-more-than-us206-billion-301937892.html"
+    }
+  ]
 }

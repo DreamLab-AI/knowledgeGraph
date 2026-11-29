@@ -30,12 +30,42 @@
   "qualityScore": 0.35,
   "maturity": "draft",
   "relationships": {
-    "hasPart": [],
-    "requires": [],
+    "hasPart": [
+      {
+        "id": "urn:ngm:class:hand-tracking",
+        "label": "Hand Tracking"
+      },
+      {
+        "id": "urn:ngm:class:eye-tracking",
+        "label": "Eye Tracking"
+      },
+      {
+        "id": "urn:ngm:class:motion-tracking",
+        "label": "Motion Tracking"
+      }
+    ],
+    "requires": [
+      {
+        "id": "urn:ngm:class:sensor-fusion",
+        "label": "Sensor Fusion"
+      }
+    ],
     "enables": [
       {
         "id": "urn:ngm:class:immersive-vr",
         "label": "Immersive VR"
+      },
+      {
+        "id": "urn:ngm:class:precise-spatial-positioning",
+        "label": "Precise Spatial Positioning"
+      },
+      {
+        "id": "urn:ngm:class:room-scale",
+        "label": "Room Scale"
+      },
+      {
+        "id": "urn:ngm:class:mixed-reality",
+        "label": "Mixed Reality"
       }
     ],
     "dependsOn": [],
@@ -51,7 +81,12 @@
     "supports": [],
     "standardizedBy": [],
     "partOf": [],
-    "relatedTo": []
+    "relatedTo": [
+      {
+        "id": "urn:ngm:class:haptic-feedback",
+        "label": "Haptic Feedback"
+      }
+    ]
   },
   "inferredSuperClasses": [
     {
@@ -92,16 +127,8 @@
         "label": "3D User Interface"
       },
       {
-        "id": "urn:ngm:class:eye-tracking",
-        "label": "Eye Tracking"
-      },
-      {
         "id": "urn:ngm:class:gaze-control",
         "label": "Gaze Control"
-      },
-      {
-        "id": "urn:ngm:class:hand-tracking",
-        "label": "Hand Tracking"
       },
       {
         "id": "urn:ngm:class:haptic-feedback",
@@ -118,6 +145,14 @@
       {
         "id": "urn:ngm:class:vr-controllers",
         "label": "VR Controllers"
+      },
+      {
+        "id": "urn:ngm:class:inertial-measurement-unit",
+        "label": "Inertial Measurement Unit"
+      },
+      {
+        "id": "urn:ngm:class:inside-out-tracking",
+        "label": "Inside-Out Tracking"
       }
     ],
     "requires": [
@@ -128,10 +163,6 @@
       {
         "id": "urn:ngm:class:real-time-processing",
         "label": "Real-time Processing"
-      },
-      {
-        "id": "urn:ngm:class:sensor-fusion",
-        "label": "Sensor Fusion"
       },
       {
         "id": "urn:ngm:class:feature-extraction",
@@ -152,6 +183,10 @@
       {
         "id": "urn:ngm:class:real-time-rendering",
         "label": "Real-Time Rendering"
+      },
+      {
+        "id": "urn:ngm:class:cognitive-science",
+        "label": "Cognitive Science"
       }
     ],
     "enables": [
@@ -230,7 +265,7 @@
         "label": "Change Detection"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
@@ -355,6 +390,14 @@
     {
       "slug": "motion-tracking",
       "label": "Motion Tracking"
+    },
+    {
+      "slug": "precise-spatial-positioning",
+      "label": "Precise Spatial Positioning"
+    },
+    {
+      "slug": "owl-thing",
+      "label": "owl:Thing"
     }
   ],
   "backlinks": [
@@ -363,8 +406,20 @@
       "label": "AR Registration"
     },
     {
+      "slug": "augmented-reality",
+      "label": "Augmented Reality"
+    },
+    {
       "slug": "extended-reality-xr",
       "label": "Extended Reality (XR)"
+    },
+    {
+      "slug": "marker-based-tracking",
+      "label": "Marker Based Tracking"
+    },
+    {
+      "slug": "tracking",
+      "label": "Tracking"
     }
   ],
   "reviewBinding": {

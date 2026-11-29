@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Bias in Large Language Models is the systematic skew in the outputs, representations, and decisions of transformer-based foundation models (GPT-4o/4.5, Claude 3.5/4 Sonnet/Opus, Gemini 1.5/2.0 Pro, Llama 3/4, Mistral Large, Qwen 2.5, DeepSeek-V3) toward particular social groups, viewpoints, langu...",
+  "definition": "Bias in Large Language Models is the systematic skew in the outputs, representations and decisions of large language models towards or against particular social groups, viewpoints, languages and cultures, arising from the composition of training data, the pretraining objective, instruction tuning, preference-based fine-tuning and post-training filtering. It produces representational harms (stereotyping, denigration, erasure) and allocational harms (unequal treatment when the model feeds a decision), and is distinct from the statistical bias-variance trade-off.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-governance-and-ethics",
@@ -38,8 +38,8 @@
       "label": "Harmful Bias"
     },
     {
-      "id": "urn:ngm:class:ai-risks",
-      "label": "AI Risks"
+      "id": "urn:ngm:class:ai-risk",
+      "label": "AI Risk"
     },
     {
       "id": "urn:ngm:class:representational-harm",
@@ -114,10 +114,6 @@
         "label": "Pretraining Corpus"
       },
       {
-        "id": "urn:ngm:class:reinforcement-learning-from-human-feedback",
-        "label": "RLHF Pipeline"
-      },
-      {
         "id": "urn:ngm:class:instruction-tuning-dataset",
         "label": "Instruction Tuning Dataset"
       },
@@ -172,6 +168,10 @@
       {
         "id": "urn:ngm:class:neural-network-text-tokenisation",
         "label": "Neural Network Text Tokenisation"
+      },
+      {
+        "id": "urn:ngm:class:tokenization",
+        "label": "Tokenization"
       }
     ],
     "implements": [
@@ -297,14 +297,6 @@
         "label": "NIST AI Risk Management Framework"
       },
       {
-        "id": "urn:ngm:class:eu-ai-act",
-        "label": "EU AI Act Article 10"
-      },
-      {
-        "id": "urn:ngm:class:ico-ai-guidance",
-        "label": "ICO Guidance on AI"
-      },
-      {
         "id": "urn:ngm:class:facct",
         "label": "FAccT"
       },
@@ -316,7 +308,7 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:ai-fairness",
+        "id": "urn:ngm:class:fairness",
         "label": "Fairness in AI"
       },
       {
@@ -332,10 +324,6 @@
         "label": "AI Ethics"
       },
       {
-        "id": "urn:ngm:class:ai-risks",
-        "label": "AI Risks"
-      },
-      {
         "id": "urn:ngm:class:bias-detection-methods",
         "label": "Bias Detection Methods"
       },
@@ -348,8 +336,16 @@
         "label": "Constitutional AI"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "Fairness in AI"
+        "id": "urn:ngm:class:natural-language-processing",
+        "label": "Natural Language Processing"
+      },
+      {
+        "id": "urn:ngm:class:toxicity-detection",
+        "label": "Toxicity Detection"
+      },
+      {
+        "id": "urn:ngm:class:ai-model-card",
+        "label": "Model Card"
       }
     ]
   },
@@ -370,36 +366,6 @@
       "slug": "artificial-intelligence"
     },
     {
-      "id": "urn:ngm:class:governance-object",
-      "label": "Governance Object",
-      "slug": "governance-object"
-    },
-    {
-      "id": "urn:ngm:class:harm-taxonomy",
-      "label": "Harm Taxonomy",
-      "slug": "harm-taxonomy"
-    },
-    {
-      "id": "urn:ngm:class:sociotechnical-risk",
-      "label": "Sociotechnical Risk",
-      "slug": "sociotechnical-risk"
-    },
-    {
-      "id": "urn:ngm:class:systemic-risk",
-      "label": "Systemic Risk",
-      "slug": "systemic-risk"
-    },
-    {
-      "id": "urn:ngm:class:technology-risk",
-      "label": "Technology Risk",
-      "slug": "technology-risk"
-    },
-    {
-      "id": "urn:ngm:class:ai-risk",
-      "label": "AI Risk",
-      "slug": "ai-risk"
-    },
-    {
       "id": "urn:ngm:class:risk-management",
       "label": "Risk Management",
       "slug": "risk-management"
@@ -414,10 +380,6 @@
       {
         "id": "urn:ngm:class:ai-ethics",
         "label": "AI Ethics"
-      },
-      {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
       },
       {
         "id": "urn:ngm:class:ai-governance",
@@ -438,6 +400,10 @@
       {
         "id": "urn:ngm:class:algorithmic-accountability",
         "label": "Algorithmic Accountability"
+      },
+      {
+        "id": "urn:ngm:class:algorithmic-bias",
+        "label": "Algorithmic Bias"
       }
     ],
     "requires": [
@@ -492,10 +458,6 @@
         "label": "Trustworthy AI"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
-      },
-      {
         "id": "urn:ngm:class:algorithmic-accountability",
         "label": "Algorithmic Accountability"
       },
@@ -506,6 +468,10 @@
       {
         "id": "urn:ngm:class:algorithmic-fairness",
         "label": "Algorithmic Fairness"
+      },
+      {
+        "id": "urn:ngm:class:bias-mitigation-techniques",
+        "label": "Bias Mitigation Techniques"
       }
     ],
     "dependsOn": [
@@ -556,8 +522,8 @@
         "label": "Reinforcement Learning from Human Feedback"
       },
       {
-        "id": "urn:ngm:class:algorithmic-impact-assessment",
-        "label": "Algorithmic Impact Assessment"
+        "id": "urn:ngm:class:ai-impact-assessment",
+        "label": "AI Impact Assessment"
       },
       {
         "id": "urn:ngm:class:fairness-constraints",
@@ -568,12 +534,12 @@
         "label": "Defence in Depth"
       },
       {
-        "id": "urn:ngm:class:precautionary-principle",
-        "label": "Precautionary Principle"
+        "id": "urn:ngm:class:iso-iec-23894",
+        "label": "ISO-IEC 23894"
       },
       {
-        "id": "urn:ngm:class:risk-based-regulation",
-        "label": "Risk-Based Regulation"
+        "id": "urn:ngm:class:nist-ai-risk-management-framework",
+        "label": "NIST AI Risk Management Framework"
       }
     ],
     "contrastsWith": [
@@ -624,8 +590,12 @@
         "label": "Smart Contract"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:cybersecurity",
+        "label": "Cybersecurity"
+      },
+      {
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:data-governance",
@@ -638,10 +608,6 @@
       {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
-      },
-      {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
       }
     ],
     "uses": [
@@ -696,12 +662,12 @@
         "label": "Risk Management"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
-      },
-      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
+      },
+      {
+        "id": "urn:ngm:class:fairness",
+        "label": "Fairness"
       },
       {
         "id": "urn:ngm:class:responsible-ai",
@@ -734,16 +700,16 @@
         "label": "Council of Europe AI Convention"
       },
       {
+        "id": "urn:ngm:class:gdpr",
+        "label": "GDPR"
+      },
+      {
         "id": "urn:ngm:class:iso-iec-23894",
         "label": "ISO-IEC 23894"
       },
       {
         "id": "urn:ngm:class:mit-ai-risk-repository",
         "label": "MIT AI Risk Repository"
-      },
-      {
-        "id": "urn:ngm:class:oecd-ai-principles",
-        "label": "OECD AI Principles"
       }
     ],
     "partOf": [
@@ -758,10 +724,6 @@
       {
         "id": "urn:ngm:class:ai-risk",
         "label": "AI Risk"
-      },
-      {
-        "id": "urn:ngm:class:ai-regulation",
-        "label": "General-Purpose AI Regulation"
       },
       {
         "id": "urn:ngm:class:ai-governance-and-ethics",
@@ -782,8 +744,8 @@
         "label": "AI Governance Framework"
       },
       {
-        "id": "urn:ngm:class:ai-transparency-framework",
-        "label": "Ai Transparency Framework"
+        "id": "urn:ngm:class:transparency",
+        "label": "Transparency"
       },
       {
         "id": "urn:ngm:class:ai-regulation",
@@ -1307,6 +1269,10 @@
       "label": "Reasoning"
     },
     {
+      "slug": "response-generation",
+      "label": "Response Generation"
+    },
+    {
       "slug": "risk-assessment",
       "label": "Risk Assessment"
     },
@@ -1325,11 +1291,227 @@
     {
       "slug": "trust-and-safety",
       "label": "Trust and Safety"
+    },
+    {
+      "slug": "word2vec",
+      "label": "Word2Vec"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "gallegos-2024-bias-fairness-survey",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/2024.cl-3.8/"
+    },
+    {
+      "id": "bender-2021-stochastic-parrots",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/3442188.3445922"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1607.06520"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.science.org/doi/10.1126/science.aal4230"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2104.08758"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2307.15217"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2305.18290"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://blog.google/products/gemini/gemini-image-generation-issue/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1804.06876"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2308.14921"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2306.15087"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41586-024-07856-5"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2101.05783"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2402.01789"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2310.13548"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://openai.com/index/sycophancy-in-gpt-4o/"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2303.17466"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2305.14456"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2205.09209"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "http://proceedings.mlr.press/v81/buolamwini18a.html"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2407.20371"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1903.10561"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2004.09456"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2010.00133"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2101.11718"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/2021.naacl-main.191/"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2009.11462"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/2022.findings-acl.165/"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2211.09110"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2306.11698"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2312.03689"
+    },
+    {
+      "id": "32",
+      "rel": "reference",
+      "resource": "https://academic.oup.com/pnasnexus/article/4/3/pgaf089/8071848"
+    },
+    {
+      "id": "33",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1807.11714"
+    },
+    {
+      "id": "34",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1903.03862"
+    },
+    {
+      "id": "35",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2212.08073"
+    },
+    {
+      "id": "36",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2103.00453"
+    },
+    {
+      "id": "37",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    },
+    {
+      "id": "38",
+      "rel": "reference",
+      "resource": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/eu-ai-act-implementation-timeline"
+    },
+    {
+      "id": "39",
+      "rel": "standard",
+      "resource": "https://doi.org/10.6028/NIST.AI.600-1"
+    },
+    {
+      "id": "40",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/77607.html"
+    },
+    {
+      "id": "41",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/81230.html"
+    },
+    {
+      "id": "42",
+      "rel": "reference",
+      "resource": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/"
+    }
+  ]
 }

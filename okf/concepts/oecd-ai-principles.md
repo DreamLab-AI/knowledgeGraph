@@ -22,13 +22,11 @@ implements:
   - urn:ngm:class:human-centred-ai
 contrastsWith:
   - urn:ngm:class:eu-ai-act
-  - urn:ngm:class:eu-ai-act
   - urn:ngm:class:binding-ai-regulation
 bridgesTo:
   - urn:ngm:class:foundation-model
   - urn:ngm:class:generative-ai
   - urn:ngm:class:ai-risk-management
-  - urn:ngm:class:foundation-model
 supports:
   - urn:ngm:class:accountability
   - urn:ngm:class:fairness
@@ -44,7 +42,6 @@ relatedTo:
   - urn:ngm:class:unesco-recommendation-on-the-ethics-of-ai
   - urn:ngm:class:g20-ai-principles
   - urn:ngm:class:ai-safety
-  - urn:ngm:class:unesco-recommendation-on-the-ethics-of-ai
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

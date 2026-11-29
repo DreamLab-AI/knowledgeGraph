@@ -4,7 +4,7 @@ type: Class
 title: Ethereum
 resource: urn:ngm:class:ethereum
 domain: blockchain
-description: Ethereum is an open-source, decentralised layer-1 blockchain platform conceived by Vitalik Buterin and launched in 2015, distinguished from Bitcoin by its general-purpose programmability via the Ethereum Virtual Machine (EVM), which executes Turing-complete smart contracts deployed on a shared global state. It transitioned from Proof of Work to Proof of Stake in September 2022 (the Merge), dramati
+description: "Ethereum is a public, permissionless [[Layer 1|layer-1 blockchain]] that maintains a single shared global state and runs arbitrary programmes, called smart contracts, on a deterministic virtual machine. Proposed by Vitalik Buterin and launched in 2015, it is secured by validators who stake its native asset, ether (ETH). It serves as the settlement and data-availability layer for a large ecosystem "
 maturity: mature
 quality: 0.74
 is-a:
@@ -12,7 +12,7 @@ is-a:
   - urn:ngm:class:blockchain-network
 hasPart:
   - urn:ngm:class:ethereum-smart-contract-platform-virtual-machine
-  - urn:ngm:class:evm
+  - urn:ngm:class:ethereum-smart-contract-platform-virtual-machine
   - urn:ngm:class:solidity
   - urn:ngm:class:gas
   - urn:ngm:class:mempool
@@ -32,14 +32,11 @@ enables:
   - urn:ngm:class:account-abstraction
   - urn:ngm:class:restaking
   - urn:ngm:class:rollup
-  - urn:ngm:class:decentralized-finance-de-fi
   - urn:ngm:class:token-standard
 implements:
   - urn:ngm:class:eip-1559
   - urn:ngm:class:eip-4844
   - urn:ngm:class:ethereum-improvement-proposal
-  - urn:ngm:class:erc-20
-  - urn:ngm:class:erc-721
   - urn:ngm:class:erc-20
   - urn:ngm:class:erc-721
 contrastsWith:
@@ -50,7 +47,7 @@ contrastsWith:
 bridgesTo:
   - urn:ngm:class:decentralised-identity
   - urn:ngm:class:digital-sovereignty
-  - urn:ngm:class:distributed-ledger-technology
+  - urn:ngm:class:distributed-ledger
 uses:
   - urn:ngm:class:smart-contract
   - urn:ngm:class:token-standard
@@ -61,11 +58,11 @@ uses:
 relatedTo:
   - urn:ngm:class:blockchain
   - urn:ngm:class:cryptocurrency
-  - urn:ngm:class:distributed-ledger-technology
-  - urn:ngm:class:mi-ca-regulation
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:distributed-ledger
+  - urn:ngm:class:mi-ca
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Ethereum
 
-Ethereum is an open-source, decentralised layer-1 blockchain platform conceived by Vitalik Buterin and launched in 2015, distinguished from Bitcoin by its general-purpose programmability via the Ethereum Virtual Machine (EVM), which executes Turing-complete smart contracts deployed on a shared global state. It transitioned from Proof of Work to Proof of Stake in September 2022 (the Merge), dramatically reducing energy consumption while preserving consensus security through a validator set staking Ether (ETH). Ethereum serves as the foundational settlement layer for the majority of decentralised finance (DeFi) protocols, NFT standards, DAOs, and Layer-2 rollup networks, with its fee market governed by EIP-1559's base-fee-burn mechanism.
+Ethereum is a public, permissionless [[Layer 1|layer-1 blockchain]] that maintains a single shared global state and runs arbitrary programmes, called smart contracts, on a deterministic virtual machine. Proposed by Vitalik Buterin and launched in 2015, it is secured by validators who stake its native asset, ether (ETH). It serves as the settlement and data-availability layer for a large ecosystem of tokens, decentralised finance, wallets and layer-2 rollups.

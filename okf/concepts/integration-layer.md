@@ -9,7 +9,6 @@ maturity: emerging
 quality: 0.6
 is-a:
   - urn:ngm:class:software-engineering
-  - urn:ngm:class:owl-thing
 requires:
   - urn:ngm:class:transport-layer
   - urn:ngm:class:apilayer

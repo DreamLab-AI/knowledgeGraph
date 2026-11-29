@@ -36,7 +36,7 @@
         "label": "Particle Filter"
       },
       {
-        "id": "urn:ngm:class:imu",
+        "id": "urn:ngm:class:inertial-measurement-unit",
         "label": "IMU"
       }
     ],
@@ -60,8 +60,8 @@
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
       },
       {
         "id": "urn:ngm:class:autonomous-vehicle",
@@ -214,8 +214,8 @@
         "label": "Object Detection"
       },
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
       },
       {
         "id": "urn:ngm:class:stereo-camera",
@@ -234,14 +234,14 @@
         "label": "Computer Vision"
       },
       {
-        "id": "urn:ngm:class:humanoid-robots",
-        "label": "Humanoid Robots"
+        "id": "urn:ngm:class:humanoid-robot",
+        "label": "Humanoid Robot"
       }
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:actuators",
-        "label": "Actuators"
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
       },
       {
         "id": "urn:ngm:class:control-system",
@@ -252,8 +252,8 @@
         "label": "Kinematics"
       },
       {
-        "id": "urn:ngm:class:sensors",
-        "label": "Sensors"
+        "id": "urn:ngm:class:sensor",
+        "label": "Sensor"
       },
       {
         "id": "urn:ngm:class:agile-software-development",
@@ -344,11 +344,11 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
-        "id": "urn:ngm:class:agents",
+        "id": "urn:ngm:class:agent",
         "label": "Intelligent Agents"
       },
       {
@@ -450,8 +450,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -476,7 +476,7 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
@@ -665,20 +665,16 @@
       "label": "Robot Control"
     },
     {
-      "slug": "robot-control",
-      "label": "Robot Control"
-    },
-    {
       "slug": "robot-operating-system",
       "label": "Robot Operating System"
     },
     {
-      "slug": "robot-perception",
-      "label": "Robot Perception"
-    },
-    {
       "slug": "robotics-control",
       "label": "Robotics Control"
+    },
+    {
+      "slug": "robotics-perception",
+      "label": "Robotics Perception"
     },
     {
       "slug": "robotics-platform",
@@ -693,12 +689,16 @@
       "label": "Sensor Networks"
     },
     {
-      "slug": "sensors",
-      "label": "Sensors"
+      "slug": "sensor",
+      "label": "Sensor"
     },
     {
       "slug": "tele-157-predictive-tracking",
       "label": "TELE-157-predictive-tracking"
+    },
+    {
+      "slug": "tracking",
+      "label": "Tracking"
     },
     {
       "slug": "rb-0069-lidar",

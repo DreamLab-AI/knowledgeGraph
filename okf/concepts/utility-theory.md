@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Utility Theory
 resource: urn:ngm:class:utility-theory
-domain: ai
+domain: artificial-intelligence
 description: Utility Theory is the formal framework for representing an agent's preferences over outcomes as a numerical utility function, such that the agent's rational behaviour can be modelled as the maximisation of expected utility. It provides the axiomatic foundation — completeness, transitivity, continuity, and independence — under which preferences admit a utility representation. In artificial intellig
 maturity: mature
 quality: 0.62

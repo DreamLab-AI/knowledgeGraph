@@ -16,18 +16,15 @@ hasPart:
   - urn:ngm:class:certification-issuance
 requires:
   - urn:ngm:class:monitoring-system
-  - urn:ngm:class:technology-infrastructure
+  - urn:ngm:class:infrastructure
   - urn:ngm:class:carbon-accounting
   - urn:ngm:class:third-party-auditor
-  - urn:ngm:class:monitoring-system
-  - urn:ngm:class:technology-infrastructure
 enables:
   - urn:ngm:class:sustainability-reporting
   - urn:ngm:class:trust-building
   - urn:ngm:class:carbon-neutrality-verification
   - urn:ngm:class:green-infrastructure-certification
   - urn:ngm:class:sustainability-reporting
-  - urn:ngm:class:trust-building
 dependsOn:
   - urn:ngm:class:environmental-standards
   - urn:ngm:class:measurement-methodology

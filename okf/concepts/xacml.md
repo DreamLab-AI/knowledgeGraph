@@ -24,7 +24,7 @@ supports:
 standardizedBy:
   - urn:ngm:class:oasis
 partOf:
-  - urn:ngm:class:access-control-system
+  - urn:ngm:class:access-control
 relatedTo:
   - urn:ngm:class:role-based-access-control
   - urn:ngm:class:policy-engine

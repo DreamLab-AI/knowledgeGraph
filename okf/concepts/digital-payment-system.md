@@ -18,13 +18,13 @@ requires:
   - urn:ngm:class:blockchain-network
   - urn:ngm:class:cryptographic-key-management
   - urn:ngm:class:identity-verification
-  - urn:ngm:class:kyc-aml-compliance
+  - urn:ngm:class:aml-kyc-compliance
   - urn:ngm:class:digital-wallet
   - urn:ngm:class:payment-gateway
 enables:
   - urn:ngm:class:cross-border-payments
   - urn:ngm:class:virtual-transactions
-  - urn:ngm:class:micropayments
+  - urn:ngm:class:micropayment
 contrastsWith:
   - urn:ngm:class:traditional-banking
 bridgesTo:

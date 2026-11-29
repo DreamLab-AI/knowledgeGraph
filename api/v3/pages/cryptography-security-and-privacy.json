@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Cryptography Security and Privacy denotes the cross-disciplinary infrastructure layer combining mathematical primitives (symmetric encryption AES-GCM/ChaCha20-Poly1305/ASCON-128 NIST lightweight finalist February 2023, hash functions SHA-2/SHA-3 Keccak/BLAKE3 throughput 6.8 GB/s single-thread, pa...",
+  "definition": "Cryptography, security and privacy is the engineering discipline that turns mathematical hardness assumptions into practical guarantees of confidentiality, integrity, authenticity and privacy for digital systems. It covers the primitives (ciphers, hashes, signatures, key agreement), the protocols and hardware that compose them, the privacy-enhancing techniques built on top, and the standards, regulation and implementation practice that decide whether a design survives contact with real adversaries.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:infra-security-and-identity",
@@ -92,8 +92,8 @@
         "label": "Random Number Generation"
       },
       {
-        "id": "urn:ngm:class:secure-multi-party-computation",
-        "label": "Secure Multi-Party Computation"
+        "id": "urn:ngm:class:multi-party-computation",
+        "label": "Multi-Party Computation"
       },
       {
         "id": "urn:ngm:class:symmetric-encryption",
@@ -170,10 +170,6 @@
       {
         "id": "urn:ngm:class:non-repudiation",
         "label": "Non-Repudiation"
-      },
-      {
-        "id": "urn:ngm:class:data-confidentiality",
-        "label": "Confidentiality"
       }
     ],
     "dependsOn": [
@@ -240,7 +236,7 @@
         "label": "Signal Protocol"
       },
       {
-        "id": "urn:ngm:class:nist-fips-205-slh-dsa-sphincs",
+        "id": "urn:ngm:class:nist-fips-205",
         "label": "SLH-DSA"
       },
       {
@@ -258,14 +254,6 @@
       {
         "id": "urn:ngm:class:ml-dsa",
         "label": "ML-DSA"
-      },
-      {
-        "id": "urn:ngm:class:nist-fips-205-slh-dsa-sphincs",
-        "label": "SLH-DSA"
-      },
-      {
-        "id": "urn:ngm:class:schnorr-signatures",
-        "label": "Schnorr Signatures"
       }
     ],
     "contrastsWith": [
@@ -314,8 +302,8 @@
         "label": "Secure Enclave"
       },
       {
-        "id": "urn:ngm:class:polynomial-commitments",
-        "label": "Polynomial Commitments"
+        "id": "urn:ngm:class:polynomial-commitment",
+        "label": "Polynomial Commitment"
       },
       {
         "id": "urn:ngm:class:constant-time-programming",
@@ -392,10 +380,6 @@
       {
         "id": "urn:ngm:class:anssi-france",
         "label": "ANSSI France"
-      },
-      {
-        "id": "urn:ngm:class:ncsc",
-        "label": "NCSC UK"
       }
     ],
     "partOf": [],
@@ -581,8 +565,8 @@
         "label": "Cybersecurity"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:software-engineering",
@@ -737,8 +721,8 @@
         "label": "Federated Learning"
       },
       {
-        "id": "urn:ngm:class:secure-multi-party-computation",
-        "label": "Secure Multi-Party Computation"
+        "id": "urn:ngm:class:multi-party-computation",
+        "label": "Multi-Party Computation"
       }
     ],
     "uses": [
@@ -771,8 +755,8 @@
         "label": "Federated Learning"
       },
       {
-        "id": "urn:ngm:class:secure-multi-party-computation",
-        "label": "Secure Multi-Party Computation"
+        "id": "urn:ngm:class:multi-party-computation",
+        "label": "Multi-Party Computation"
       }
     ],
     "supports": [
@@ -805,8 +789,8 @@
         "label": "Bayesian Optimisation"
       },
       {
-        "id": "urn:ngm:class:diffusion-models",
-        "label": "Diffusion Models"
+        "id": "urn:ngm:class:diffusion-model",
+        "label": "Diffusion Model"
       }
     ],
     "standardizedBy": [
@@ -819,8 +803,8 @@
         "label": "IEEE"
       },
       {
-        "id": "urn:ngm:class:iso-iec-27001",
-        "label": "ISO/IEC 27001"
+        "id": "urn:ngm:class:iso-27001",
+        "label": "ISO 27001"
       },
       {
         "id": "urn:ngm:class:nist-cybersecurity-framework",
@@ -831,16 +815,16 @@
         "label": "GDPR"
       },
       {
-        "id": "urn:ngm:class:iso-iec-27701",
-        "label": "ISO-IEC 27701"
+        "id": "urn:ngm:class:iso-27701",
+        "label": "ISO 27701"
       },
       {
         "id": "urn:ngm:class:iso-iec",
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -1398,10 +1382,6 @@
       "label": "Hash Function"
     },
     {
-      "slug": "information-security",
-      "label": "Information Security"
-    },
-    {
       "slug": "infrastructure",
       "label": "InfrastructureDomain"
     },
@@ -1438,8 +1418,8 @@
       "label": "Random Number Generation"
     },
     {
-      "slug": "secure-multi-party-computation",
-      "label": "Secure Multi-Party Computation"
+      "slug": "multi-party-computation",
+      "label": "Multi-Party Computation"
     },
     {
       "slug": "standards-compliance",
@@ -1520,5 +1500,417 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://toc.cryptobook.us/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/quant-ph/9508027"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/quant-ph/9605043"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://eprint.iacr.org/2022/975"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://eprint.iacr.org/2024/555"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2505.15917"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/TIT.1976.1055638"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/359340.359342"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://shattered.io/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://sha-mbles.github.io/"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc7465"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://roca.crocs.fi.muni.cz/"
+    },
+    {
+      "id": "13",
+      "rel": "standard",
+      "resource": "https://csrc.nist.gov/pubs/fips/197/final"
+    },
+    {
+      "id": "14",
+      "rel": "standard",
+      "resource": "https://csrc.nist.gov/pubs/sp/800/38/d/final"
+    },
+    {
+      "id": "15",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc8452"
+    },
+    {
+      "id": "16",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc8439"
+    },
+    {
+      "id": "17",
+      "rel": "standard",
+      "resource": "https://csrc.nist.gov/pubs/sp/800/232/final"
+    },
+    {
+      "id": "18",
+      "rel": "standard",
+      "resource": "https://csrc.nist.gov/pubs/fips/202/final"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://github.com/BLAKE3-team/BLAKE3"
+    },
+    {
+      "id": "20",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc9106"
+    },
+    {
+      "id": "21",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc7914"
+    },
+    {
+      "id": "22",
+      "rel": "standard",
+      "resource": "https://csrc.nist.gov/pubs/fips/186-5/final"
+    },
+    {
+      "id": "23",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc7748"
+    },
+    {
+      "id": "24",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc8032"
+    },
+    {
+      "id": "25",
+      "rel": "standard",
+      "resource": "https://github.com/bitcoin/bips/blob/master/bip-0340.mediawiki"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://eprint.iacr.org/2020/852"
+    },
+    {
+      "id": "27",
+      "rel": "standard",
+      "resource": "https://signal.org/docs/specifications/x3dh/"
+    },
+    {
+      "id": "28",
+      "rel": "standard",
+      "resource": "https://signal.org/docs/specifications/doubleratchet/"
+    },
+    {
+      "id": "29",
+      "rel": "standard",
+      "resource": "https://noiseprotocol.org/noise.html"
+    },
+    {
+      "id": "30",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc9807.html"
+    },
+    {
+      "id": "31",
+      "rel": "standard",
+      "resource": "https://csrc.nist.gov/pubs/fips/203/final"
+    },
+    {
+      "id": "32",
+      "rel": "standard",
+      "resource": "https://csrc.nist.gov/pubs/fips/204/final"
+    },
+    {
+      "id": "33",
+      "rel": "standard",
+      "resource": "https://csrc.nist.gov/pubs/fips/205/final"
+    },
+    {
+      "id": "34",
+      "rel": "reference",
+      "resource": "https://www.encryptionconsulting.com/education-center/fn-dsa-fips-206/"
+    },
+    {
+      "id": "35",
+      "rel": "reference",
+      "resource": "https://www.nist.gov/news-events/news/2025/03/nist-selects-hqc-fifth-algorithm-post-quantum-encryption"
+    },
+    {
+      "id": "36",
+      "rel": "standard",
+      "resource": "https://csrc.nist.gov/pubs/sp/800/227/ipd"
+    },
+    {
+      "id": "37",
+      "rel": "standard",
+      "resource": "https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8547.pdf"
+    },
+    {
+      "id": "38",
+      "rel": "reference",
+      "resource": "https://postquantum.com/security-pqc/nist-ir-8547-final/"
+    },
+    {
+      "id": "39",
+      "rel": "standard",
+      "resource": "https://media.defense.gov/2025/May/30/2003728741/-1/-1/0/CSA_CNSA_2.0_ALGORITHMS.PDF"
+    },
+    {
+      "id": "40",
+      "rel": "reference",
+      "resource": "https://www.nsa.gov/Portals/75/documents/CNSA%20Suite%20documents%2009-2026/CSI_CNSA_2.0_FAQ_.pdf"
+    },
+    {
+      "id": "41",
+      "rel": "reference",
+      "resource": "https://www.ncsc.gov.uk/guidance/pqc-migration-timelines"
+    },
+    {
+      "id": "42",
+      "rel": "reference",
+      "resource": "https://securitydelta.nl/media/com_hsd/report/750/document/Roadmap-on-postquantum-cryptography-PzBJxNUYyeuEdVUacWL696DofZQ-117507.pdf"
+    },
+    {
+      "id": "43",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc10024.html"
+    },
+    {
+      "id": "44",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/info/rfc9954"
+    },
+    {
+      "id": "45",
+      "rel": "reference",
+      "resource": "https://security.googleblog.com/2024/09/a-new-path-for-kyber-on-web.html"
+    },
+    {
+      "id": "46",
+      "rel": "reference",
+      "resource": "https://radar.cloudflare.com/post-quantum"
+    },
+    {
+      "id": "47",
+      "rel": "reference",
+      "resource": "https://recatools.com/guides/post-quantum-encryption-share-of-web-traffic-check-a-connection/"
+    },
+    {
+      "id": "48",
+      "rel": "reference",
+      "resource": "https://security.apple.com/blog/imessage-pq3/"
+    },
+    {
+      "id": "49",
+      "rel": "standard",
+      "resource": "https://signal.org/docs/specifications/pqxdh/"
+    },
+    {
+      "id": "50",
+      "rel": "reference",
+      "resource": "https://signal.org/blog/spqr/"
+    },
+    {
+      "id": "51",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc8446"
+    },
+    {
+      "id": "52",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc8996"
+    },
+    {
+      "id": "53",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc9849.html"
+    },
+    {
+      "id": "54",
+      "rel": "reference",
+      "resource": "https://www.wireguard.com/papers/wireguard.pdf"
+    },
+    {
+      "id": "55",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc9420"
+    },
+    {
+      "id": "56",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/webauthn-1/"
+    },
+    {
+      "id": "57",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc9576"
+    },
+    {
+      "id": "58",
+      "rel": "reference",
+      "resource": "https://eprint.iacr.org/2016/260"
+    },
+    {
+      "id": "59",
+      "rel": "reference",
+      "resource": "https://eprint.iacr.org/2019/953"
+    },
+    {
+      "id": "60",
+      "rel": "reference",
+      "resource": "https://eprint.iacr.org/2018/046"
+    },
+    {
+      "id": "61",
+      "rel": "reference",
+      "resource": "https://eprint.iacr.org/2017/1066"
+    },
+    {
+      "id": "62",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/1536414.1536440"
+    },
+    {
+      "id": "63",
+      "rel": "reference",
+      "resource": "https://eprint.iacr.org/2016/421"
+    },
+    {
+      "id": "64",
+      "rel": "reference",
+      "resource": "https://eprint.iacr.org/2018/421"
+    },
+    {
+      "id": "65",
+      "rel": "reference",
+      "resource": "https://machinelearning.apple.com/research/homomorphic-encryption"
+    },
+    {
+      "id": "66",
+      "rel": "reference",
+      "resource": "https://eprint.iacr.org/2011/535"
+    },
+    {
+      "id": "67",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1007/11681878_14"
+    },
+    {
+      "id": "68",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1607.00133"
+    },
+    {
+      "id": "69",
+      "rel": "reference",
+      "resource": "https://eprint.iacr.org/2017/281"
+    },
+    {
+      "id": "70",
+      "rel": "reference",
+      "resource": "https://confidentialcomputing.io/"
+    },
+    {
+      "id": "71",
+      "rel": "reference",
+      "resource": "https://security.apple.com/blog/private-cloud-compute/"
+    },
+    {
+      "id": "72",
+      "rel": "reference",
+      "resource": "https://spectreattack.com/spectre.pdf"
+    },
+    {
+      "id": "73",
+      "rel": "reference",
+      "resource": "https://meltdownattack.com/meltdown.pdf"
+    },
+    {
+      "id": "74",
+      "rel": "reference",
+      "resource": "https://downfall.page/"
+    },
+    {
+      "id": "75",
+      "rel": "reference",
+      "resource": "https://www.gpu.zip/"
+    },
+    {
+      "id": "76",
+      "rel": "reference",
+      "resource": "https://ninjalab.io/eucleak/"
+    },
+    {
+      "id": "77",
+      "rel": "reference",
+      "resource": "https://hacl-star.github.io/"
+    },
+    {
+      "id": "78",
+      "rel": "standard",
+      "resource": "https://gdpr-info.eu/art-32-gdpr/"
+    },
+    {
+      "id": "79",
+      "rel": "reference",
+      "resource": "https://www.computerweekly.com/news/366654729/UK-court-confirms-existence-of-government-surveillance-order-against-Apple"
+    },
+    {
+      "id": "80",
+      "rel": "reference",
+      "resource": "https://ukconstitutionallaw.org/2026/11/26/bernard-keenan-and-nahide-basri-how-the-government-lost-control-of-neither-confirm-nor-deny-apple-v-home-secretary-in-the-ipt/"
+    },
+    {
+      "id": "81",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2110.07450"
+    },
+    {
+      "id": "82",
+      "rel": "reference",
+      "resource": "https://dspace.mit.edu/handle/1721.1/97690"
+    }
+  ]
 }

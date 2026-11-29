@@ -44,10 +44,6 @@
         "label": "Physiological Sensor Processor"
       },
       {
-        "id": "urn:ngm:class:sentiment-analysis",
-        "label": "Sentiment Classification Model"
-      },
-      {
         "id": "urn:ngm:class:affective-state-predictor",
         "label": "Affective State Predictor"
       }
@@ -68,16 +64,12 @@
       {
         "id": "urn:ngm:class:real-time-processing",
         "label": "Real-time Processing"
-      },
-      {
-        "id": "urn:ngm:class:sensor-data",
-        "label": "Sensor Data Stream"
       }
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:mental-health-monitoring",
@@ -388,8 +380,8 @@
   },
   "wikilinks": [
     {
-      "slug": "adaptive-user-interface",
-      "label": "Adaptive User Interface"
+      "slug": "adaptive-interfaces",
+      "label": "Adaptive Interfaces"
     },
     {
       "slug": "affective-computing-system",

@@ -9,12 +9,10 @@ maturity: emerging
 quality: 0.75
 is-a:
   - urn:ngm:class:ai-agent-coordination
-  - urn:ngm:class:aiagentcoordination
 requires:
   - urn:ngm:class:orchestration
 uses:
   - urn:ngm:class:task-delegation
-  - urn:ngm:class:taskdelegation
 partOf:
   - urn:ngm:class:multi-agent-system
   - urn:ngm:class:multi-agent-system

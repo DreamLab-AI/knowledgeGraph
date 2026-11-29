@@ -13,11 +13,9 @@ requires:
   - urn:ngm:class:ai-impact-assessment
   - urn:ngm:class:data-governance
   - urn:ngm:class:human-oversight
-  - urn:ngm:class:ai-impact-assessment
 enables:
   - urn:ngm:class:third-party-verification
   - urn:ngm:class:continuous-improvement
-  - urn:ngm:class:third-party-verification
   - urn:ngm:class:ai-supply-chain-management
 implements:
   - urn:ngm:class:ai-management-system
@@ -28,7 +26,6 @@ contrastsWith:
 bridgesTo:
   - urn:ngm:class:eu-ai-act
   - urn:ngm:class:nist-ai-risk-management-framework
-  - urn:ngm:class:eu-ai-act
 supports:
   - urn:ngm:class:responsible-ai
   - urn:ngm:class:ai-risk-management
@@ -41,8 +38,9 @@ relatedTo:
   - urn:ngm:class:ai-regulation
   - urn:ngm:class:compliance-framework
   - urn:ngm:class:iso-9001
-  - urn:ngm:class:iso-iec-27001
-  - urn:ngm:class:iso-iec-27701
+  - urn:ngm:class:iso-27001
+  - urn:ngm:class:iso-27701
+  - urn:ngm:class:technical-standard
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

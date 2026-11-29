@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Psychology
 resource: urn:ngm:class:psychology
-domain: ai
+domain: artificial-intelligence
 description: Psychology is the scientific study of mind and behaviour, encompassing cognitive, developmental, social, and clinical subfields that examine how individuals perceive, learn, reason, and act.
 maturity: emerging
 quality: 0

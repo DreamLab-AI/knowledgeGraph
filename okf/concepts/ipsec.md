@@ -16,7 +16,7 @@ requires:
   - urn:ngm:class:internet-protocol
   - urn:ngm:class:key-management
 enables:
-  - urn:ngm:class:vpn
+  - urn:ngm:class:virtual-private-network
 dependsOn:
   - urn:ngm:class:internet-protocol
 implements:
@@ -24,20 +24,20 @@ implements:
 contrastsWith:
   - urn:ngm:class:transport-layer-security
 bridgesTo:
-  - urn:ngm:class:vpn
+  - urn:ngm:class:virtual-private-network
 uses:
   - urn:ngm:class:encryption
   - urn:ngm:class:public-key-cryptography
   - urn:ngm:class:key-management
 supports:
-  - urn:ngm:class:vpn
+  - urn:ngm:class:virtual-private-network
   - urn:ngm:class:network-security
 standardizedBy:
   - urn:ngm:class:internet-protocol
 partOf:
   - urn:ngm:class:network-security
 relatedTo:
-  - urn:ngm:class:vpn
+  - urn:ngm:class:virtual-private-network
   - urn:ngm:class:cryptography
   - urn:ngm:class:public-key-cryptography
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}

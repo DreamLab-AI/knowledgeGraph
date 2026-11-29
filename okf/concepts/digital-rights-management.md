@@ -13,7 +13,7 @@ hasPart:
   - urn:ngm:class:key-management-system
 requires:
   - urn:ngm:class:encryption
-  - urn:ngm:class:smart-contracts
+  - urn:ngm:class:smart-contract
   - urn:ngm:class:public-key-infrastructure
   - urn:ngm:class:digital-watermarking
   - urn:ngm:class:license-management
@@ -33,7 +33,7 @@ bridgesTo:
   - urn:ngm:class:blockchain
 uses:
   - urn:ngm:class:blockchain
-  - urn:ngm:class:non-fungible-token
+  - urn:ngm:class:nft
   - urn:ngm:class:cryptographic-hash-function
 relatedTo:
   - urn:ngm:class:trusted-platform-module

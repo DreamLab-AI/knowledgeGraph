@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "DevOps is a sociotechnical discipline that unifies software development (Dev) and IT operations (Ops) through cultural practices, shared toolchains, and automation pipelines to shorten the system development lifecycle and deliver high-quality software continuously. It operationalises collaboration between development and operations teams by eliminating organisational silos, embracing infrastructure as code, and instrumenting every stage of delivery with feedback loops spanning continuous integration, continuous delivery, monitoring, and incident response. The discipline extends Agile principles beyond code authorship to encompass deployment, reliability engineering, and production observability as first-class engineering concerns.",
+  "definition": "DevOps is a set of cultural and technical practices that make the people who build software and the people who run it share responsibility for the whole delivery path. It relies on automation, version-controlled infrastructure and pipelines, and production feedback to release changes frequently and recover from failure quickly. It grew out of a 2009 practitioner community rather than a formal specification, and it now sits alongside reliability engineering, platform engineering and security as a family of related disciplines.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:software-engineering",
@@ -62,8 +62,8 @@
         "label": "Build Automation"
       },
       {
-        "id": "urn:ngm:class:automated-testing",
-        "label": "Automated Testing"
+        "id": "urn:ngm:class:test-automation",
+        "label": "Test Automation"
       }
     ],
     "enables": [
@@ -144,14 +144,6 @@
       {
         "id": "urn:ngm:class:terraform",
         "label": "Terraform"
-      },
-      {
-        "id": "urn:ngm:class:docker-containerisation-platform",
-        "label": "Docker"
-      },
-      {
-        "id": "urn:ngm:class:git-hub-actions",
-        "label": "GitHub Actions"
       }
     ],
     "supports": [
@@ -179,10 +171,6 @@
       {
         "id": "urn:ngm:class:feature-flags",
         "label": "Feature Flags"
-      },
-      {
-        "id": "urn:ngm:class:observability",
-        "label": "Observability Platform"
       },
       {
         "id": "urn:ngm:class:observability",
@@ -229,8 +217,8 @@
         "label": "Code Generation"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:programming-language",
@@ -249,8 +237,8 @@
         "label": "Software Design Patterns"
       },
       {
-        "id": "urn:ngm:class:software-development-process",
-        "label": "Software Development Process"
+        "id": "urn:ngm:class:software-development",
+        "label": "Software Development"
       },
       {
         "id": "urn:ngm:class:software-testing",
@@ -297,12 +285,12 @@
         "label": "API Gateway"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:system-integration",
@@ -393,6 +381,10 @@
       {
         "id": "urn:ngm:class:type-theory",
         "label": "Type Theory"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -435,8 +427,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -501,5 +493,112 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.geschichte-der-informatik.de/articles/the_devops_revolution/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.realks.com/en/2021/03/23/devops-history/"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://opengitops.dev/blog/1.0-announcement/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://dora.dev/guides/dora-metrics/"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.ibm.com/think/topics/dora-metrics"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://sre.google/workbook/how-sre-relates/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://sre.google/sre-book/service-best-practices/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://cloud.google.com/blog/products/ai-machine-learning/announcing-the-2025-dora-report"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/report/tw_report_state_of_ai_assisted_software_development_2025.pdf"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://kubernetes.io/blog/2026/01/29/ingress-nginx-statement/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://kubernetes.io/blog/2025/11/11/ingress-nginx-retirement/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://kubernetes.io/blog/2026/03/30/kubernetes-v1-36-sneak-peek/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://kubernetes.io/blog/2026/03/20/ingress2gateway-1-0-release/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.cisa.gov/news-events/alerts/2025/09/23/widespread-supply-chain-compromise-impacting-npm-ecosystem"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://unit42.paloaltonetworks.com/npm-supply-chain-attack/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://socket.dev/glossary/shai-hulud"
+    },
+    {
+      "id": "17",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/cra-summary"
+    },
+    {
+      "id": "18",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/cra-reporting"
+    },
+    {
+      "id": "19",
+      "rel": "standard",
+      "resource": "https://www.whitehouse.gov/wp-content/uploads/2026/01/M-26-05-Adopting-a-Risk-based-Approach-to-Software-and-Hardware-Security.pdf"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.covingtonblogs.com/2026/02/18/omb-rescinds-the-common-form-secure-software-attestation-requirement/"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.codehistory.org/software-engineering-tools-version-control/devops-development-operations-history/"
+    }
+  ]
 }

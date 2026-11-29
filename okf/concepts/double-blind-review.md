@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Double-Blind Review
 resource: urn:ngm:class:double-blind-review
-domain: ai
+domain: artificial-intelligence
 description: Double-blind review is a peer review process in which both the identity of the authors and the identity of the reviewers are withheld from each other, intended to reduce bias arising from reputation, affiliation or personal relationships. It is widely used by academic conferences and journals, including major machine learning venues, to assess submissions on the basis of their technical merit alon
 maturity: established
 quality: 0.55

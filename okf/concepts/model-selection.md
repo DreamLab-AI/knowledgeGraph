@@ -26,7 +26,6 @@ uses:
 supports:
   - urn:ngm:class:machine-learning-discipline-model
   - urn:ngm:class:feature-engineering
-  - urn:ngm:class:machine-learning-discipline-model
 partOf:
   - urn:ngm:class:model-evaluation
   - urn:ngm:class:machine-learning

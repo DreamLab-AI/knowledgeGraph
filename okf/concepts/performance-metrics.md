@@ -17,7 +17,6 @@ hasPart:
   - urn:ngm:class:precision-recall-curve
   - urn:ngm:class:f1-score
   - urn:ngm:class:mean-average-precision
-  - urn:ngm:class:precision-recall-curve
 requires:
   - urn:ngm:class:benchmarking
   - urn:ngm:class:ground-truth-labels
@@ -26,11 +25,9 @@ enables:
   - urn:ngm:class:model-optimisation-and-performance
   - urn:ngm:class:continuous-integration
   - urn:ngm:class:capacity-planning
-  - urn:ngm:class:model-optimisation-and-performance
 dependsOn:
   - urn:ngm:class:observability
   - urn:ngm:class:audit-logging
-  - urn:ngm:class:logging
 contrastsWith:
   - urn:ngm:class:model-evaluation-results
   - urn:ngm:class:qualitative-assessment

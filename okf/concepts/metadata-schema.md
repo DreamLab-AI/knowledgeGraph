@@ -9,7 +9,7 @@ maturity: emerging
 quality: 0.72
 is-a:
   - urn:ngm:class:data-management
-  - urn:ngm:class:data-standard
+  - urn:ngm:class:data-standards
 hasPart:
   - urn:ngm:class:controlled-vocabulary
   - urn:ngm:class:data-element

@@ -15,7 +15,7 @@ contrastsWith:
 uses:
   - urn:ngm:class:file-system
 supports:
-  - urn:ngm:class:database-system
+  - urn:ngm:class:database
   - urn:ngm:class:persistent-storage
 relatedTo:
   - urn:ngm:class:cloud-storage

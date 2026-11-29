@@ -23,7 +23,7 @@ dependsOn:
   - urn:ngm:class:public-key-infrastructure
   - urn:ngm:class:distributed-ledger
 implements:
-  - urn:ngm:class:w3-c-did-specification
+  - urn:ngm:class:w3-c-did
   - urn:ngm:class:w-3-c-verifiable-credentials-data-model
 contrastsWith:
   - urn:ngm:class:centralized-identity-provider

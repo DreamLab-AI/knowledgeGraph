@@ -3,8 +3,8 @@ okf_version: "0.2"
 type: Class
 title: Decision Making
 resource: urn:ngm:class:decision-making
-domain: ai
-description: Decision making is the cognitive and computational process of selecting a course of action from a set of available alternatives by evaluating options against objectives, constraints, and uncertainty. It spans normative models of rational choice (expected utility, Bayesian reasoning), descriptive behavioural accounts that document systematic biases, and computational frameworks such as Markov Decis
+domain: artificial-intelligence
+description: Decision making is the process of choosing a course of action from a set of alternatives by weighing outcomes against objectives, constraints and uncertainty. It is studied normatively (what a rational agent should choose), descriptively (what people actually choose) and computationally (how machines can choose). In artificial intelligence it is formalised through utility, probability and sequenti
 maturity: established
 quality: 0.9
 is-a:
@@ -18,6 +18,7 @@ hasPart:
   - urn:ngm:class:multi-criteria-decision-analysis
   - urn:ngm:class:heuristics
   - urn:ngm:class:value-function
+  - urn:ngm:class:reward-function
 requires:
   - urn:ngm:class:uncertainty-quantification
   - urn:ngm:class:objective-function
@@ -61,17 +62,15 @@ standardizedBy:
   - urn:ngm:class:eu-ai-act
   - urn:ngm:class:nist-ai-risk-management-framework
 relatedTo:
-  - urn:ngm:class:cognitive-science
   - urn:ngm:class:control-theory
-  - urn:ngm:class:operations-research
   - urn:ngm:class:natural-language-processing
   - urn:ngm:class:spatial-computing
   - urn:ngm:class:large-language-model
   - urn:ngm:class:transformer-architecture
   - urn:ngm:class:decision-theory
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T23:30:00Z"}
 ---
 
 # Decision Making
 
-Decision making is the cognitive and computational process of selecting a course of action from a set of available alternatives by evaluating options against objectives, constraints, and uncertainty. It spans normative models of rational choice (expected utility, Bayesian reasoning), descriptive behavioural accounts that document systematic biases, and computational frameworks such as Markov Decision Processes and reinforcement learning that formalise sequential choice under uncertainty. In artificial intelligence, decision making underpins agent planning, autonomous systems, and large-scale optimisation, bridging probability theory, control theory, and game theory into operational policies.
+Decision making is the process of choosing a course of action from a set of alternatives by weighing outcomes against objectives, constraints and uncertainty. It is studied normatively (what a rational agent should choose), descriptively (what people actually choose) and computationally (how machines can choose). In artificial intelligence it is formalised through utility, probability and sequential models such as Markov decision processes, and it underlies planning, reinforcement learning and autonomous agents.

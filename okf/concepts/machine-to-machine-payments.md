@@ -14,7 +14,7 @@ enables:
 uses:
   - urn:ngm:class:smart-contract
   - urn:ngm:class:lightning-network
-  - urn:ngm:class:micropayments
+  - urn:ngm:class:micropayment
 supports:
   - urn:ngm:class:digital-payments
 relatedTo:

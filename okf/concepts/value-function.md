@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Value Function
 resource: urn:ngm:class:value-function
-domain: ai
+domain: artificial-intelligence
 description: A value function in reinforcement learning estimates the expected cumulative future reward obtainable from a given state (state-value) or state-action pair (action-value) under a particular policy. It captures the long-term desirability of situations rather than immediate reward, and satisfies the recursive Bellman equation that relates the value of a state to the values of its successors. Value f
 maturity: established
 quality: 0.8

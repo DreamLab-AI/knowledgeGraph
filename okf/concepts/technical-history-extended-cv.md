@@ -4,7 +4,7 @@ type: Class
 title: Technical History (extended CV)
 resource: urn:ngm:class:technical-history-extended-cv
 domain: infrastructure
-description: Technical History (extended CV) is the knowledge-graph representation of the author's professional research trajectory, spanning 15+ years leading immersive technology laboratories, securing multi-million-pound grant funding, and developing open-source metaverse and AI systems. It contextualises published research, institutional roles, and ongoing projects — including Knowhere, Flossverse, and Fut
+description: "Technical History (extended CV) is the vault's account of one researcher's professional trajectory in immersive technology: technical direction of the Octave multi-modal virtual reality laboratory at the University of Salford, participation in European collaborative research such as CROSS DRIVE, a long-form open-access book on money, secure communication and generative AI in spatial mixed reality,"
 maturity: emerging
 quality: 0
 is-a:
@@ -22,9 +22,9 @@ relatedTo:
   - urn:ngm:class:nicve-virtual-reality-research-centre
   - urn:ngm:class:mixed-reality
   - urn:ngm:class:metaverse-and-telecollaboration
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:21:15Z"}
 ---
 
 # Technical History (extended CV)
 
-Technical History (extended CV) is the knowledge-graph representation of the author's professional research trajectory, spanning 15+ years leading immersive technology laboratories, securing multi-million-pound grant funding, and developing open-source metaverse and AI systems. It contextualises published research, institutional roles, and ongoing projects — including Knowhere, Flossverse, and FutureFleet — within the graph's broader topics of spatial computing, AI, and decentralised systems.
+Technical History (extended CV) is the vault's account of one researcher's professional trajectory in immersive technology: technical direction of the Octave multi-modal virtual reality laboratory at the University of Salford, participation in European collaborative research such as CROSS DRIVE, a long-form open-access book on money, secure communication and generative AI in spatial mixed reality, and later venue-based and open-source projects such as KnoWhere and DreamLab.

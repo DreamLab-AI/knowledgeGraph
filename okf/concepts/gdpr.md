@@ -4,7 +4,7 @@ type: Class
 title: GDPR
 resource: urn:ngm:class:gdpr
 domain: governance
-description: The General Data Protection Regulation (GDPR) is a comprehensive EU legal framework (Regulation 2016/679) that governs the collection, processing, storage, and transfer of personal data belonging to individuals in the European Union and European Economic Area. It establishes six lawful bases for processing, grants data subjects extensive individual rights, and imposes organisational obligations in
+description: The General Data Protection Regulation (Regulation (EU) 2016/679) is the European Union's directly applicable law governing the processing of personal data about people in the Union and the European Economic Area. It sets principles, lawful bases and individual rights, imposes duties on controllers and processors wherever they are established if they target or monitor people in the Union, and is e
 maturity: mature
 quality: 0.76
 is-a:
@@ -40,7 +40,6 @@ bridgesTo:
   - urn:ngm:class:eu-ai-act
   - urn:ngm:class:federated-learning
   - urn:ngm:class:differential-privacy
-  - urn:ngm:class:eu-ai-act
 supports:
   - urn:ngm:class:data-governance
   - urn:ngm:class:trust
@@ -54,9 +53,9 @@ relatedTo:
   - urn:ngm:class:gdpr-compliance
   - urn:ngm:class:data-breach-notification
   - urn:ngm:class:cross-border-data-transfer
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # GDPR
 
-The General Data Protection Regulation (GDPR) is a comprehensive EU legal framework (Regulation 2016/679) that governs the collection, processing, storage, and transfer of personal data belonging to individuals in the European Union and European Economic Area. It establishes six lawful bases for processing, grants data subjects extensive individual rights, and imposes organisational obligations including Data Protection Impact Assessments and appointment of Data Protection Officers. Enforced by national supervisory authorities coordinated by the European Data Protection Board, GDPR carries penalties of up to €20 million or 4% of global annual turnover, making it the most consequential data protection law globally and a template for privacy legislation worldwide.
+The General Data Protection Regulation (Regulation (EU) 2016/679) is the European Union's directly applicable law governing the processing of personal data about people in the Union and the European Economic Area. It sets principles, lawful bases and individual rights, imposes duties on controllers and processors wherever they are established if they target or monitor people in the Union, and is enforced by national supervisory authorities with fines of up to €20 million or 4% of worldwide annual turnover.

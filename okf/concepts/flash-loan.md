@@ -29,7 +29,6 @@ uses:
   - urn:ngm:class:atomic-settlement
   - urn:ngm:class:smart-contract-execution
 relatedTo:
-  - urn:ngm:class:decentralised-finance
   - urn:ngm:class:decentralised-exchange
   - urn:ngm:class:transaction
   - urn:ngm:class:automated-market-maker

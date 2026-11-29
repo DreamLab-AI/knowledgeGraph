@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Optical Character Recognition
 resource: urn:ngm:class:optical-character-recognition
-domain: ai
+domain: artificial-intelligence
 description: Optical Character Recognition (OCR) is a technology that converts images of typed, printed, or handwritten text into machine-encoded character sequences, enabling downstream search, editing, and automated processing of scanned documents and photographs. Classical approaches segment character glyphs and classify them against trained feature descriptors; contemporary deep-learning pipelines — typica
 maturity: mature
 quality: 0.74
@@ -24,7 +24,6 @@ enables:
   - urn:ngm:class:legal-research
   - urn:ngm:class:accessibility
   - urn:ngm:class:knowledge-graph
-  - urn:ngm:class:accessibility
 contrastsWith:
   - urn:ngm:class:intelligent-character-recognition
   - urn:ngm:class:optical-mark-recognition

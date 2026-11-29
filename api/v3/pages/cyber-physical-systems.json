@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Cyber Physical Systems (CPS) are engineered systems in which computational elements and physical processes are tightly integrated and coordinated through networked sensing, actuation, and feedback control. They span safety-critical domains including autonomous vehicles, industrial automation, smart grids, medical devices, and aerospace, demanding real-time coordination between embedded computation, heterogeneous communication networks, and physical plant dynamics. CPS extend traditional embedded and control systems by incorporating networked intelligence, adaptive autonomy, and large-scale coordination across geographically distributed components. Their design requires co-engineering of hardware, software, control, and communication layers under stringent timing, reliability, and safety constraints.",
+  "definition": "Cyber-physical systems (CPS) are engineered systems in which computation, networking and physical processes are integrated so tightly that each cannot be designed or analysed without the other. Sensors measure the physical world, software decides, and actuators act on it, usually in closed feedback loops with timing and safety requirements. Examples range from a medical implant to a national power grid, and they are distinguished from ordinary information systems by the physical consequences of failure.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:embedded-system",
@@ -46,10 +46,6 @@
       {
         "id": "urn:ngm:class:control-loop",
         "label": "Control Loop"
-      },
-      {
-        "id": "urn:ngm:class:sensor-networks",
-        "label": "Sensor Network"
       }
     ],
     "requires": [
@@ -104,10 +100,6 @@
       {
         "id": "urn:ngm:class:edge-computing",
         "label": "Edge Computing"
-      },
-      {
-        "id": "urn:ngm:class:network-protocol",
-        "label": "Network Protocols"
       },
       {
         "id": "urn:ngm:class:network-protocol",
@@ -170,10 +162,6 @@
       {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
-      },
-      {
-        "id": "urn:ngm:class:industrial-io-t",
-        "label": "Industrial Internet of Things"
       }
     ],
     "standardizedBy": [
@@ -191,10 +179,6 @@
       {
         "id": "urn:ngm:class:scada",
         "label": "SCADA"
-      },
-      {
-        "id": "urn:ngm:class:security",
-        "label": "Cyber Security"
       },
       {
         "id": "urn:ngm:class:security",
@@ -341,8 +325,8 @@
         "label": "Task Scheduling"
       },
       {
-        "id": "urn:ngm:class:actuators",
-        "label": "Actuators"
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
       },
       {
         "id": "urn:ngm:class:control-system",
@@ -483,16 +467,16 @@
         "label": "Computer Vision"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
-        "id": "urn:ngm:class:agents",
+        "id": "urn:ngm:class:agent",
         "label": "Intelligent Agents"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       }
     ],
     "uses": [
@@ -569,8 +553,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       },
       {
         "id": "urn:ngm:class:ieee-std-730",
@@ -675,11 +659,77 @@
     {
       "slug": "real-time",
       "label": "Real Time"
+    },
+    {
+      "slug": "systems-thinking",
+      "label": "Systems Thinking"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://www.nist.gov/publications/framework-cyber-physical-systems"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/68383.html"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/77457.html"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://www.iec.ch/functionalsafety"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://www.iec.ch/industrial-cybersecurity"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-82r3.pdf"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa24-038a"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/cyber-resilience-act"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/factpages/cyber-resilience-act-implementation"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.mitsubishielectric.com/en/pr/2026/pdf/0129.pdf"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.ciopages.com/state-of-play/ot-ics-security/2026"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.microsoft.com/en-us/security/blog/2025/02/19/microsoft-is-named-a-leader-in-the-2025-gartner-magic-quadrant-for-cyber-physical-systems-protection-platforms/"
+    }
+  ]
 }

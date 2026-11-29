@@ -128,6 +128,10 @@
         "label": "Adam Optimiser"
       },
       {
+        "id": "urn:ngm:class:backpropagation",
+        "label": "Backpropagation"
+      },
+      {
         "id": "urn:ngm:class:gradient-descent",
         "label": "Gradient Descent"
       },
@@ -150,10 +154,6 @@
       {
         "id": "urn:ngm:class:ai-safety",
         "label": "AI Safety"
-      },
-      {
-        "id": "urn:ngm:class:computer-vision",
-        "label": "Computer Vision"
       }
     ],
     "requires": [
@@ -184,8 +184,16 @@
         "label": "Deep Learning"
       },
       {
+        "id": "urn:ngm:class:fine-tuning",
+        "label": "Fine-Tuning"
+      },
+      {
         "id": "urn:ngm:class:hyperparameter-optimisation",
         "label": "Hyperparameter Optimisation"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning",
+        "label": "Machine Learning"
       },
       {
         "id": "urn:ngm:class:machine-learning-discipline-model",
@@ -202,14 +210,6 @@
       {
         "id": "urn:ngm:class:reinforcement-learning",
         "label": "Reinforcement Learning"
-      },
-      {
-        "id": "urn:ngm:class:autonomous-system",
-        "label": "Autonomous System"
-      },
-      {
-        "id": "urn:ngm:class:decision-support",
-        "label": "Decision Support"
       }
     ],
     "dependsOn": [
@@ -278,6 +278,10 @@
         "label": "Mini-Batch"
       },
       {
+        "id": "urn:ngm:class:neural-network",
+        "label": "Neural Network"
+      },
+      {
         "id": "urn:ngm:class:regularisation",
         "label": "Regularisation"
       },
@@ -293,6 +297,10 @@
       }
     ],
     "relatedTo": [
+      {
+        "id": "urn:ngm:class:ai-technique",
+        "label": "AI Technique"
+      },
       {
         "id": "urn:ngm:class:convergence",
         "label": "Convergence"
@@ -320,10 +328,6 @@
       {
         "id": "urn:ngm:class:simulated-annealing",
         "label": "Simulated Annealing"
-      },
-      {
-        "id": "urn:ngm:class:gradient-descent",
-        "label": "Gradient Descent"
       }
     ]
   },

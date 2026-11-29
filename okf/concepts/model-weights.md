@@ -13,7 +13,7 @@ hasPart:
   - urn:ngm:class:weight-matrix
   - urn:ngm:class:bias
 requires:
-  - urn:ngm:class:training
+  - urn:ngm:class:model-training
   - urn:ngm:class:backpropagation
   - urn:ngm:class:gradient-descent
 enables:
@@ -26,7 +26,7 @@ dependsOn:
 contrastsWith:
   - urn:ngm:class:model-architecture
 bridgesTo:
-  - urn:ngm:class:intellectual-property-rights-framework
+  - urn:ngm:class:intellectual-property-rights
   - urn:ngm:class:federated-learning
 supports:
   - urn:ngm:class:model-compression

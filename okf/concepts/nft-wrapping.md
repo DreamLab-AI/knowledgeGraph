@@ -15,7 +15,7 @@ hasPart:
   - urn:ngm:class:metadata-mapping
 requires:
   - urn:ngm:class:blockchain-infrastructure
-  - urn:ngm:class:cryptographic-keys
+  - urn:ngm:class:cryptographic-key
   - urn:ngm:class:nft-standard
 enables:
   - urn:ngm:class:asset-interoperability

@@ -37,12 +37,7 @@
     "supports": [],
     "standardizedBy": [],
     "partOf": [],
-    "relatedTo": [
-      {
-        "id": "urn:ngm:class:earth-system-phenomena",
-        "label": "Earth System Phenomena"
-      }
-    ]
+    "relatedTo": []
   },
   "inferredSuperClasses": [
     {
@@ -78,7 +73,12 @@
     ]
   },
   "wikilinks": [],
-  "backlinks": [],
+  "backlinks": [
+    {
+      "slug": "mmlu",
+      "label": "MMLU"
+    }
+  ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,

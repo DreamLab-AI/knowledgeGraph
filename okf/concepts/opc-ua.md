@@ -11,7 +11,7 @@ is-a:
   - urn:ngm:class:interoperability-standard
 requires:
   - urn:ngm:class:x-509-certificate
-  - urn:ngm:class:tcp-ip
+  - urn:ngm:class:internet-protocol-suite
 enables:
   - urn:ngm:class:industrial-automation
   - urn:ngm:class:industrial-io-t

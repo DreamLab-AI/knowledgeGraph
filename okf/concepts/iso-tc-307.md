@@ -14,10 +14,8 @@ hasPart:
   - urn:ngm:class:blockchain-governance
   - urn:ngm:class:blockchain-terminology
   - urn:ngm:class:smart-contract-standards
-  - urn:ngm:class:security-framework
-  - urn:ngm:class:blockchain-governance
 enables:
-  - urn:ngm:class:distributed-ledger-technology
+  - urn:ngm:class:distributed-ledger
   - urn:ngm:class:blockchain-interoperability
   - urn:ngm:class:cross-chain-communication
   - urn:ngm:class:digital-identity-standards
@@ -41,7 +39,6 @@ relatedTo:
   - urn:ngm:class:decentralised-identifier
   - urn:ngm:class:hyperledger-fabric
   - urn:ngm:class:cryptographic-security
-  - urn:ngm:class:decentralised-identifier
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

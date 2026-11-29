@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "An economic model is a simplified representation of an economy or market used to analyse behaviour and predict outcomes. It expresses relationships between variables such as supply, demand, prices and output.",
+  "definition": "An economic model is a simplified, formal representation of an economy, a market or a decision problem, built to explain behaviour, to forecast outcomes and to compare the effects of alternative policies or rules. It states how agents, resources, information and institutions interact, usually through equations or computer programs, and is solved, estimated or simulated against data. Families include partial and general equilibrium, dynamic stochastic general equilibrium, game-theoretic, input-output and agent-based models.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:economics",
@@ -26,7 +26,7 @@
       "label": "Computational Modelling"
     },
     {
-      "id": "urn:ngm:class:mathematical-modelling",
+      "id": "urn:ngm:class:mathematical-model",
       "label": "Mathematical Modelling"
     }
   ],
@@ -134,7 +134,7 @@
         "label": "Causal Inference"
       },
       {
-        "id": "urn:ngm:class:mathematical-modelling",
+        "id": "urn:ngm:class:mathematical-model",
         "label": "Mathematical Modelling"
       },
       {
@@ -332,6 +332,11 @@
       "slug": "information-theory"
     },
     {
+      "id": "urn:ngm:class:model",
+      "label": "Model",
+      "slug": "model"
+    },
+    {
       "id": "urn:ngm:class:scientific-machine-learning",
       "label": "Scientific Machine Learning",
       "slug": "scientific-machine-learning"
@@ -340,6 +345,11 @@
       "id": "urn:ngm:class:social-science",
       "label": "Social Science",
       "slug": "social-science"
+    },
+    {
+      "id": "urn:ngm:class:ai-technique",
+      "label": "AI Technique",
+      "slug": "ai-technique"
     },
     {
       "id": "urn:ngm:class:applied-mathematics",
@@ -355,11 +365,6 @@
       "id": "urn:ngm:class:scientific-discovery",
       "label": "Scientific Discovery",
       "slug": "scientific-discovery"
-    },
-    {
-      "id": "urn:ngm:class:ai-technique",
-      "label": "AI Technique",
-      "slug": "ai-technique"
     },
     {
       "id": "urn:ngm:class:artificial-intelligence-core",
@@ -429,16 +434,16 @@
         "label": "Social Choice Theory"
       },
       {
+        "id": "urn:ngm:class:algorithm",
+        "label": "Algorithm"
+      },
+      {
+        "id": "urn:ngm:class:computational-geometry",
+        "label": "Computational Geometry"
+      },
+      {
         "id": "urn:ngm:class:differential-equations",
         "label": "Differential Equations"
-      },
-      {
-        "id": "urn:ngm:class:discretisation",
-        "label": "Discretisation"
-      },
-      {
-        "id": "urn:ngm:class:high-performance-computing",
-        "label": "High-Performance Computing"
       }
     ],
     "enables": [
@@ -531,16 +536,16 @@
         "label": "Quadratic Funding"
       },
       {
+        "id": "urn:ngm:class:algorithm",
+        "label": "Algorithm"
+      },
+      {
         "id": "urn:ngm:class:bayesian-inference",
         "label": "Bayesian Inference"
       },
       {
         "id": "urn:ngm:class:mathematical-optimisation",
         "label": "Mathematical Optimisation"
-      },
-      {
-        "id": "urn:ngm:class:physics-informed-neural-network",
-        "label": "Physics-Informed Neural Network"
       }
     ],
     "contrastsWith": [
@@ -557,8 +562,8 @@
         "label": "Pure Engineering"
       },
       {
-        "id": "urn:ngm:class:technical-standards",
-        "label": "Technical Standards"
+        "id": "urn:ngm:class:technical-standard",
+        "label": "Technical Standard"
       },
       {
         "id": "urn:ngm:class:simulation",
@@ -579,6 +584,10 @@
     ],
     "bridgesTo": [
       {
+        "id": "urn:ngm:class:machine-learning",
+        "label": "Machine Learning"
+      },
+      {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
       },
@@ -595,10 +604,6 @@
         "label": "Telecollaboration"
       },
       {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
-      },
-      {
         "id": "urn:ngm:class:network-coding",
         "label": "Network Coding"
       },
@@ -612,10 +617,6 @@
       }
     ],
     "uses": [
-      {
-        "id": "urn:ngm:class:agent-based-models",
-        "label": "Agent-Based Models"
-      },
       {
         "id": "urn:ngm:class:causal-inference",
         "label": "Causal Inference"
@@ -639,6 +640,10 @@
       {
         "id": "urn:ngm:class:network-analysis",
         "label": "Network Analysis"
+      },
+      {
+        "id": "urn:ngm:class:algorithm",
+        "label": "Algorithm"
       },
       {
         "id": "urn:ngm:class:bayesian-inference",
@@ -681,12 +686,12 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:bis",
-        "label": "BIS"
+        "id": "urn:ngm:class:bank-for-international-settlements",
+        "label": "Bank for International Settlements"
       },
       {
-        "id": "urn:ngm:class:financial-conduct-authority",
-        "label": "Financial Conduct Authority"
+        "id": "urn:ngm:class:fca",
+        "label": "FCA"
       },
       {
         "id": "urn:ngm:class:uk-competition-and-markets-authority",
@@ -701,8 +706,8 @@
         "label": "SIAM"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -715,6 +720,10 @@
     ],
     "partOf": [
       {
+        "id": "urn:ngm:class:simulation",
+        "label": "Simulation"
+      },
+      {
         "id": "urn:ngm:class:machine-learning",
         "label": "Machine Learning"
       },
@@ -725,16 +734,16 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:agents",
-        "label": "Agents"
+        "id": "urn:ngm:class:agent",
+        "label": "Agent"
       },
       {
         "id": "urn:ngm:class:ai-liability",
         "label": "AI Liability"
       },
       {
-        "id": "urn:ngm:class:ai-risks",
-        "label": "AI Risks"
+        "id": "urn:ngm:class:ai-risk",
+        "label": "AI Risk"
       },
       {
         "id": "urn:ngm:class:aml-kyc-compliance",
@@ -782,8 +791,8 @@
       "label": "Agent-Based Modelling"
     },
     {
-      "slug": "agent-based-models",
-      "label": "Agent-Based Models"
+      "slug": "behavioural-science",
+      "label": "Behavioural Science"
     },
     {
       "slug": "blockchain-protocol",
@@ -798,6 +807,14 @@
       "label": "Digital Twin of Society (DToS)"
     },
     {
+      "slug": "labour-economics",
+      "label": "Labour Economics"
+    },
+    {
+      "slug": "social-simulation",
+      "label": "Social Simulation"
+    },
+    {
       "slug": "subscription-model",
       "label": "Subscription Model"
     }
@@ -806,5 +823,102 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.econometricsociety.org/publications/econometrica/1954/07/01/existence-equilibrium-competitive-economy"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://jgea.org/ojs/index.php/jgea/article/download/181/221"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.gtap.agecon.purdue.edu/databases/v11/index.aspx"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.nobelprize.org/prizes/economic-sciences/1973/press-release/"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.econometricsociety.org/publications/econometrica/browse/1982/11/01/time-build-and-aggregate-fluctuations"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://onlinelibrary.wiley.com/doi/10.1162/154247603770383415"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.bankofengland.co.uk/macro-technical-paper/2025/decompositions-forecasts-and-scenarios-from-an-estimated-dsge-model-for-the-uk-economy"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.bankofengland.co.uk/bank-overground/2025/the-inaugural-macro-modelling-for-monetary-policy-forum"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.dpipe.tsukuba.ac.jp/~naito/teaching_web/public_economics_2013_web/Lucas_critieque_1983.pdf"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.aeaweb.org/articles?id=10.1257/aer.20160042"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.econometricsociety.org/publications/econometrica/browse/2021/09/01/using-sequence-space-jacobian-solve-and-estimate-heterogeneous"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.nobelprize.org/prizes/economic-sciences/2007/press-release/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://ar5iv.labs.arxiv.org/html/2004.13332"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2108.02755"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.aeaweb.org/articles?id=10.1257/aer.20190623"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.aeaweb.org/articles?id=10.1257/aer.20160696"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://obr.uk/forecasts-in-depth/obr-macroeconomic-model/"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.nobelprize.org/prizes/economic-sciences/2018/press-release/"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.rug.nl/ggdc/blog/penn-world-table-version-11-0-is-published?lang=en"
+    }
+  ]
 }

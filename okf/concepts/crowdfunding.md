@@ -18,7 +18,7 @@ implements:
 contrastsWith:
   - urn:ngm:class:venture-capital
 bridgesTo:
-  - urn:ngm:class:ico
+  - urn:ngm:class:initial-coin-offering
   - urn:ngm:class:initial-coin-offering
   - urn:ngm:class:security-token-offering
 uses:
@@ -31,8 +31,7 @@ partOf:
   - urn:ngm:class:decentralised-finance
 relatedTo:
   - urn:ngm:class:venture-capital
-  - urn:ngm:class:decentralised-finance
-  - urn:ngm:class:ico
+  - urn:ngm:class:initial-coin-offering
   - urn:ngm:class:decentralised-autonomous-organisation
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---

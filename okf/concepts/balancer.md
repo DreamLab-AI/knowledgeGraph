@@ -13,7 +13,7 @@ requires:
   - urn:ngm:class:arbitrage
   - urn:ngm:class:liquidity-provider
 enables:
-  - urn:ngm:class:decentralized-finance-de-fi
+  - urn:ngm:class:decentralised-finance
   - urn:ngm:class:asset-liquidity
   - urn:ngm:class:decentralised-exchange
 contrastsWith:
@@ -21,13 +21,13 @@ contrastsWith:
   - urn:ngm:class:order-book-exchange
 bridgesTo:
   - urn:ngm:class:finance
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
 uses:
   - urn:ngm:class:liquidity-pool
-  - urn:ngm:class:evm
+  - urn:ngm:class:ethereum-smart-contract-platform-virtual-machine
   - urn:ngm:class:smart-contract
   - urn:ngm:class:stable-swap-invariant
-  - urn:ngm:class:vote-escrow-model
+  - urn:ngm:class:vote-escrow
 relatedTo:
   - urn:ngm:class:governance-token
   - urn:ngm:class:lp-token

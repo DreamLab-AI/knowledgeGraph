@@ -39,8 +39,8 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:agents",
-        "label": "Agents"
+        "id": "urn:ngm:class:agent",
+        "label": "Agent"
       },
       {
         "id": "urn:ngm:class:computer-use-and-browser-agents",
@@ -322,7 +322,7 @@
         "label": "Corrigibility"
       },
       {
-        "id": "urn:ngm:class:distributional-shift",
+        "id": "urn:ngm:class:distribution-shift",
         "label": "Distributional Shift"
       },
       {
@@ -338,16 +338,8 @@
   "wikilinks": [],
   "backlinks": [
     {
-      "slug": "agents",
-      "label": "Agents"
-    },
-    {
-      "slug": "agents",
-      "label": "Agents"
-    },
-    {
-      "slug": "computer-use-and-browser-agents",
-      "label": "Computer Use and Browser Agents"
+      "slug": "agent",
+      "label": "Agent"
     },
     {
       "slug": "computer-use-and-browser-agents",

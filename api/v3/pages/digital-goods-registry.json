@@ -50,18 +50,6 @@
       {
         "id": "urn:ngm:class:asset-catalog",
         "label": "Asset Catalog"
-      },
-      {
-        "id": "urn:ngm:class:provenance-tracking",
-        "label": "Provenance Tracker"
-      },
-      {
-        "id": "urn:ngm:class:ownership-record",
-        "label": "Ownership Records"
-      },
-      {
-        "id": "urn:ngm:class:metadata-repository",
-        "label": "Metadata Store"
       }
     ],
     "requires": [
@@ -244,8 +232,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       }
     ],
     "contrastsWith": [
@@ -391,8 +379,8 @@
       "label": "Asset Discovery"
     },
     {
-      "slug": "etsi-arf-010",
-      "label": "ETSI ARF 010"
+      "slug": "etsi-gr-arf-010",
+      "label": "ETSI GR ARF 010"
     },
     {
       "slug": "metadata-store",

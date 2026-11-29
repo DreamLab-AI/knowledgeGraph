@@ -4,7 +4,7 @@ type: Class
 title: Emergence
 resource: urn:ngm:class:emergence
 domain: infrastructure
-description: Emergence is the cross-disciplinary phenomenon in which qualitatively novel structures, behaviours, capabilities or properties arise at a higher level of organisation in a system as a non-trivial collective consequence of the interactions among its lower-level constituents, where the macro-level ...
+description: Emergence is the arising of properties, patterns or behaviours at the level of a whole system that its components do not have on their own and that appear only through their interaction. It is usually divided into weak emergence, where the higher-level property is unexpected but can in principle be derived or simulated from the low-level rules, and strong emergence, where it cannot be deduced from
 maturity: established
 quality: 0.52
 is-a:
@@ -40,10 +40,10 @@ enables:
 dependsOn:
   - urn:ngm:class:statistical-mechanics
   - urn:ngm:class:network-theory
-  - urn:ngm:class:dynamical-systems-theory
+  - urn:ngm:class:dynamical-systems
   - urn:ngm:class:information-theory
   - urn:ngm:class:non-linear-dynamics
-  - urn:ngm:class:stochastic-processes
+  - urn:ngm:class:stochastic-process
 implements:
   - urn:ngm:class:mean-field-approximation
   - urn:ngm:class:stigmergy
@@ -60,7 +60,7 @@ contrastsWith:
 bridgesTo:
   - urn:ngm:class:ai-research-area
 uses:
-  - urn:ngm:class:agent-based-models
+  - urn:ngm:class:agent-based-modelling
   - urn:ngm:class:cellular-automata
   - urn:ngm:class:network-analysis
   - urn:ngm:class:scaling-laws
@@ -90,9 +90,10 @@ relatedTo:
   - urn:ngm:class:synergetics
   - urn:ngm:class:downward-causation
   - urn:ngm:class:supervenience
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:complex-adaptive-systems
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Emergence
 
-Emergence is the cross-disciplinary phenomenon in which qualitatively novel structures, behaviours, capabilities or properties arise at a higher level of organisation in a system as a non-trivial collective consequence of the interactions among its lower-level constituents, where the macro-level ...
+Emergence is the arising of properties, patterns or behaviours at the level of a whole system that its components do not have on their own and that appear only through their interaction. It is usually divided into weak emergence, where the higher-level property is unexpected but can in principle be derived or simulated from the low-level rules, and strong emergence, where it cannot be deduced from the low-level facts even in principle.

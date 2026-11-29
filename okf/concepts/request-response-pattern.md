@@ -16,7 +16,7 @@ enables:
   - urn:ngm:class:api
   - urn:ngm:class:microservices
 dependsOn:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
 implements:
   - urn:ngm:class:http
   - urn:ngm:class:remote-procedure-call
@@ -25,7 +25,7 @@ contrastsWith:
   - urn:ngm:class:message-queue
   - urn:ngm:class:webhook
 bridgesTo:
-  - urn:ngm:class:microservices-architecture
+  - urn:ngm:class:microservices
 uses:
   - urn:ngm:class:network-protocol
   - urn:ngm:class:rest-api
@@ -35,7 +35,7 @@ supports:
 relatedTo:
   - urn:ngm:class:latency
   - urn:ngm:class:idempotency
-  - urn:ngm:class:http-protocol
+  - urn:ngm:class:http
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

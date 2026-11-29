@@ -87,10 +87,6 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:industrial-automation",
-        "label": "IndustrialAutomation"
-      },
-      {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
       },
@@ -513,8 +509,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       },
       {
         "id": "urn:ngm:class:ieee-std-730",

@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "The legal and regulatory frameworks determining wher digital assets \u2014 cryptocurrency tokens, stablecoins, security tokens, DeFi protocol interests, NFTs, and AI-generated financial instruments \u2014 qualify as securities requiring registration, disclosure, and ongoing compliance obligations across mu...",
+  "definition": "Securities regulation is the body of law and supervisory practice governing the offer, sale and trading of securities, the intermediaries that handle them and the public companies that issue them. It works mainly through mandatory registration and disclosure, periodic reporting, anti-fraud and insider-trading rules and oversight by regulators such as the US Securities and Exchange Commission, and it aims to protect investors, keep markets fair, orderly and efficient, and support capital formation. In blockchain contexts it determines whether a token is a security, for example under the US Howey test or, in the EU, as a financial instrument under MiFID II rather than a crypto-asset under MiCA.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:bc-governance-and-regulation",
@@ -78,10 +78,6 @@
       {
         "id": "urn:ngm:class:exemption-framework",
         "label": "Exemption Framework"
-      },
-      {
-        "id": "urn:ngm:class:securities-exchange-act-1934",
-        "label": "Securities Exchange Act"
       },
       {
         "id": "urn:ngm:class:investment-adviser-act",
@@ -166,18 +162,6 @@
       {
         "id": "urn:ngm:class:security-token-offering",
         "label": "Security Token Offering"
-      },
-      {
-        "id": "urn:ngm:class:institutional-adoption",
-        "label": "Institutional Crypto Adoption"
-      },
-      {
-        "id": "urn:ngm:class:tokenised-securities",
-        "label": "Tokenised Securities Market"
-      },
-      {
-        "id": "urn:ngm:class:digital-asset-custody",
-        "label": "Digital Asset Custody Innovation"
       }
     ],
     "dependsOn": [
@@ -252,8 +236,8 @@
         "label": "Regulation A Plus"
       },
       {
-        "id": "urn:ngm:class:regulation-s",
-        "label": "Regulation S"
+        "id": "urn:ngm:class:regulation",
+        "label": "Regulation"
       },
       {
         "id": "urn:ngm:class:regulation-crowdfunding",
@@ -266,10 +250,6 @@
       {
         "id": "urn:ngm:class:dlt-pilot-regime",
         "label": "DLT Pilot Regime"
-      },
-      {
-        "id": "urn:ngm:class:iosco",
-        "label": "IOSCO Recommendations"
       }
     ],
     "contrastsWith": [
@@ -300,12 +280,20 @@
       {
         "id": "urn:ngm:class:contract-law-frameworks",
         "label": "Contract Law Frameworks"
+      },
+      {
+        "id": "urn:ngm:class:securities-law",
+        "label": "Securities Law"
       }
     ],
     "bridgesTo": [
       {
         "id": "urn:ngm:class:infra-legal-and-regulatory",
         "label": "Legal and Regulatory"
+      },
+      {
+        "id": "urn:ngm:class:anti-money-laundering",
+        "label": "Anti-Money Laundering"
       }
     ],
     "uses": [
@@ -332,10 +320,6 @@
       {
         "id": "urn:ngm:class:proportionality-principle",
         "label": "Proportionality Principle"
-      },
-      {
-        "id": "urn:ngm:class:decentralisation",
-        "label": "Decentralisation Analysis"
       },
       {
         "id": "urn:ngm:class:progressive-decentralisation-framework",
@@ -386,8 +370,8 @@
         "label": "Basel Committee on Banking Supervision"
       },
       {
-        "id": "urn:ngm:class:bis",
-        "label": "BIS"
+        "id": "urn:ngm:class:bank-for-international-settlements",
+        "label": "Bank for International Settlements"
       },
       {
         "id": "urn:ngm:class:esma",
@@ -402,8 +386,8 @@
         "label": "FCA"
       },
       {
-        "id": "urn:ngm:class:fsb",
-        "label": "FSB"
+        "id": "urn:ngm:class:financial-stability-board",
+        "label": "Financial Stability Board"
       },
       {
         "id": "urn:ngm:class:financial-regulation",
@@ -416,10 +400,6 @@
       {
         "id": "urn:ngm:class:sec",
         "label": "SEC"
-      },
-      {
-        "id": "urn:ngm:class:financial-regulation",
-        "label": "G20 Financial Regulation"
       },
       {
         "id": "urn:ngm:class:cpmi",
@@ -467,6 +447,10 @@
       {
         "id": "urn:ngm:class:travel-rule",
         "label": "Travel Rule"
+      },
+      {
+        "id": "urn:ngm:class:insider-trading",
+        "label": "Insider Trading"
       }
     ]
   },
@@ -577,8 +561,8 @@
         "label": "Risk Management"
       },
       {
-        "id": "urn:ngm:class:cryptographic-hash-function",
-        "label": "Cryptographic Hash Function"
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
       }
     ],
     "enables": [
@@ -607,12 +591,12 @@
         "label": "Transparency"
       },
       {
-        "id": "urn:ngm:class:cryptocurrency",
-        "label": "Cryptocurrency"
+        "id": "urn:ngm:class:blockchain-provenance",
+        "label": "Blockchain Provenance"
       },
       {
-        "id": "urn:ngm:class:decentralised-finance",
-        "label": "Decentralised Finance"
+        "id": "urn:ngm:class:cryptocurrency",
+        "label": "Cryptocurrency"
       }
     ],
     "dependsOn": [
@@ -661,6 +645,14 @@
         "label": "Voluntary Guidelines"
       },
       {
+        "id": "urn:ngm:class:centralised-database",
+        "label": "Centralised Database"
+      },
+      {
+        "id": "urn:ngm:class:traditional-financial-system",
+        "label": "Traditional Financial System"
+      },
+      {
         "id": "urn:ngm:class:anarchy",
         "label": "Anarchy"
       },
@@ -683,12 +675,12 @@
         "label": "Decentralised Finance"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       },
       {
-        "id": "urn:ngm:class:regtech",
-        "label": "RegTech"
+        "id": "urn:ngm:class:regulatory-technology",
+        "label": "Regulatory Technology"
       },
       {
         "id": "urn:ngm:class:blockchain",
@@ -703,8 +695,8 @@
         "label": "Smart Contract"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       }
     ],
     "uses": [
@@ -715,6 +707,30 @@
       {
         "id": "urn:ngm:class:incentive-alignment",
         "label": "Incentive Alignment"
+      },
+      {
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
+      },
+      {
+        "id": "urn:ngm:class:cryptographic-hash",
+        "label": "Cryptographic Hash"
+      },
+      {
+        "id": "urn:ngm:class:digital-signature",
+        "label": "Digital Signature"
+      },
+      {
+        "id": "urn:ngm:class:merkle-tree",
+        "label": "Merkle Tree"
+      },
+      {
+        "id": "urn:ngm:class:peer-to-peer-network",
+        "label": "Peer-to-Peer Network"
+      },
+      {
+        "id": "urn:ngm:class:public-key-cryptography",
+        "label": "Public Key Cryptography"
       }
     ],
     "supports": [
@@ -749,24 +765,20 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:basel-committee",
-        "label": "Basel Committee"
-      },
-      {
-        "id": "urn:ngm:class:financial-stability-board",
-        "label": "Financial Stability Board"
-      },
-      {
         "id": "urn:ngm:class:iso-27001",
         "label": "ISO 27001"
       },
       {
-        "id": "urn:ngm:class:iso-42001",
-        "label": "ISO 42001"
+        "id": "urn:ngm:class:iso-iec-42001",
+        "label": "ISO IEC 42001"
       },
       {
         "id": "urn:ngm:class:nist-cybersecurity-framework",
         "label": "NIST Cybersecurity Framework"
+      },
+      {
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
       },
       {
         "id": "urn:ngm:class:iso-iec-38500",
@@ -779,6 +791,10 @@
       {
         "id": "urn:ngm:class:iso-iec",
         "label": "ISO/IEC"
+      },
+      {
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -838,7 +854,7 @@
       "label": "Basel Committee on Banking Supervision"
     },
     {
-      "slug": "bis",
+      "slug": "bank-for-international-settlements",
       "label": "BIS"
     },
     {
@@ -950,7 +966,7 @@
       "label": "FINMA"
     },
     {
-      "slug": "fsb",
+      "slug": "financial-stability-board",
       "label": "FSB"
     },
     {
@@ -1192,16 +1208,20 @@
       "label": "DAO Legal Structures"
     },
     {
+      "slug": "disclosure",
+      "label": "Disclosure"
+    },
+    {
       "slug": "enterprise-token-standards",
       "label": "Enterprise Token Standards"
     },
     {
-      "slug": "financial-conduct-authority",
-      "label": "Financial Conduct Authority"
+      "slug": "fca",
+      "label": "fca"
     },
     {
-      "slug": "mi-ca-regulation",
-      "label": "MiCA Regulation"
+      "slug": "mi-ca",
+      "label": "MiCA"
     },
     {
       "slug": "regulation-d",
@@ -1224,5 +1244,197 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "sec-laws",
+      "rel": "reference",
+      "resource": "https://www.sec.gov/files/about/laws.shtml"
+    },
+    {
+      "id": "crs-sec-intro",
+      "rel": "reference",
+      "resource": "https://www.congress.gov/crs_external_products/IF/PDF/IF11714/IF11714.7.pdf"
+    },
+    {
+      "id": "lii-securities",
+      "rel": "reference",
+      "resource": "https://www.law.cornell.edu/wex/securities"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://supreme.justia.com/cases/federal/us/328/293/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.sec.gov/files/dlt-framework.pdf"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://www.law.cornell.edu/cfr/text/17/230.506"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://www.law.cornell.edu/cfr/text/17/230.251"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://www.law.cornell.edu/cfr/text/17/230.903"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://www.law.cornell.edu/cfr/text/17/227.100"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://www.law.cornell.edu/cfr/text/17/242.300"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.sec.gov/litigation/admin/2017/33-10445.pdf"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.sec.gov/news/press-release/2023-25"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.sec.gov/news/press-release/2023-37"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.sec.gov/news/press-release/2023-33"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26369"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.sec.gov/rules-regulations/staff-guidance/staff-accounting-bulletins"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.sec.gov/about/crypto-task-force"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.sec.gov/newsroom/speeches-statements/gensler-statement-spot-bitcoin-011023"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.sec.gov/newsroom/press-releases/2025-121-sec-approves-generic-listing-standards-commodity-based-trust-shares"
+    },
+    {
+      "id": "19",
+      "rel": "standard",
+      "resource": "https://www.congress.gov/119/plaws/publ27/PLAW-119publ27.pdf"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-50.html"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.congress.gov/bill/119th-congress/house-bill/3633"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00234.htm"
+    },
+    {
+      "id": "23",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/dir/2014/65/oj"
+    },
+    {
+      "id": "24",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2017/1129/oj"
+    },
+    {
+      "id": "25",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2023/1114/oj"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://www.esma.europa.eu/publications-and-data/interactive-single-rulebook/mica/article-143-transitional-measures"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://www.esma.europa.eu/publications-and-data/interactive-single-rulebook/mica/registers"
+    },
+    {
+      "id": "28",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2022/858/oj"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://www.esma.europa.eu/sites/default/files/2025-06/ESMA75-117376770-460_Report_on_the_functioning_and_review_of_the_DLTR_-_Art.14.pdf"
+    },
+    {
+      "id": "30",
+      "rel": "standard",
+      "resource": "https://www.legislation.gov.uk/ukpga/2023/29/contents"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://www.fca.org.uk/cryptoassets"
+    },
+    {
+      "id": "32",
+      "rel": "standard",
+      "resource": "https://www.legislation.gov.uk/uksi/2023/1378/contents"
+    },
+    {
+      "id": "33",
+      "rel": "reference",
+      "resource": "https://www.bankofengland.co.uk/financial-stability/digital-securities-sandbox"
+    },
+    {
+      "id": "34",
+      "rel": "reference",
+      "resource": "https://www.finma.ch/en/supervision/fintech/fintech-licence-and-ico/"
+    },
+    {
+      "id": "35",
+      "rel": "reference",
+      "resource": "https://www.mas.gov.sg/regulation/guidelines/a-guide-to-digital-token-offerings"
+    },
+    {
+      "id": "36",
+      "rel": "standard",
+      "resource": "https://www.iosco.org/library/pubdocs/pdf/IOSCOPD747.pdf"
+    },
+    {
+      "id": "37",
+      "rel": "standard",
+      "resource": "https://www.fatf-gafi.org/en/topics/virtual-assets.html"
+    }
+  ]
 }

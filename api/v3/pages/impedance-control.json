@@ -51,6 +51,14 @@
       {
         "id": "urn:ngm:class:damping-control",
         "label": "Damping Control"
+      },
+      {
+        "id": "urn:ngm:class:rb-0067-force-torque-sensor",
+        "label": "rb 0067 force torque sensor"
+      },
+      {
+        "id": "urn:ngm:class:rb-0072-encoder",
+        "label": "rb 0072 encoder"
       }
     ],
     "enables": [
@@ -73,10 +81,6 @@
       {
         "id": "urn:ngm:class:soft-contact-tasks",
         "label": "Soft Contact Tasks"
-      },
-      {
-        "id": "urn:ngm:class:safe-human-robot-interaction",
-        "label": "Safe Human Interaction"
       }
     ],
     "dependsOn": [],
@@ -89,6 +93,10 @@
       {
         "id": "urn:ngm:class:position-control",
         "label": "PositionControl"
+      },
+      {
+        "id": "urn:ngm:class:rb-0054-position-control",
+        "label": "rb 0054 position control"
       }
     ],
     "bridgesTo": [
@@ -107,7 +115,16 @@
         "label": "Jacobian Matrix"
       }
     ],
-    "supports": [],
+    "supports": [
+      {
+        "id": "urn:ngm:class:collaborative-systems-modality-robot",
+        "label": "Collaborative Robot"
+      },
+      {
+        "id": "urn:ngm:class:rb-0094-power-and-force-limiting",
+        "label": "rb 0094 power and force limiting"
+      }
+    ],
     "standardizedBy": [
       {
         "id": "urn:ngm:class:iso-8373",
@@ -140,6 +157,22 @@
       {
         "id": "urn:ngm:class:surgical-robotics",
         "label": "Surgical Robotics"
+      },
+      {
+        "id": "urn:ngm:class:interaction-control",
+        "label": "Interaction Control"
+      },
+      {
+        "id": "urn:ngm:class:rb-0057-admittance-control",
+        "label": "rb 0057 admittance control"
+      },
+      {
+        "id": "urn:ngm:class:rb-0053-force-control",
+        "label": "rb 0053 force control"
+      },
+      {
+        "id": "urn:ngm:class:rb-0038-compliance",
+        "label": "rb 0038 compliance"
       }
     ]
   },
@@ -237,8 +270,8 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:actuators",
-        "label": "Actuators"
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
       },
       {
         "id": "urn:ngm:class:control-system",
@@ -249,12 +282,8 @@
         "label": "Kinematics"
       },
       {
-        "id": "urn:ngm:class:actuator",
-        "label": "Actuator Output"
-      },
-      {
-        "id": "urn:ngm:class:real-time-computation",
-        "label": "Real-Time Computation"
+        "id": "urn:ngm:class:real-time-computing",
+        "label": "Real-Time Computing"
       },
       {
         "id": "urn:ngm:class:sensor-input",
@@ -265,8 +294,12 @@
         "label": "Timing Synchronisation"
       },
       {
-        "id": "urn:ngm:class:sensors",
-        "label": "Sensors"
+        "id": "urn:ngm:class:sensor",
+        "label": "Sensor"
+      },
+      {
+        "id": "urn:ngm:class:real-time-operating-system",
+        "label": "Real-Time Operating System"
       }
     ],
     "enables": [
@@ -365,19 +398,19 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:robotic-system",
         "label": "Robotic System"
       },
       {
-        "id": "urn:ngm:class:agents",
+        "id": "urn:ngm:class:agent",
         "label": "Intelligent Agents"
       },
       {
@@ -479,8 +512,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -501,7 +534,7 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
@@ -562,10 +595,6 @@
     {
       "slug": "robotics",
       "label": "Robotics"
-    },
-    {
-      "slug": "robotics",
-      "label": "RoboticsDomain"
     }
   ],
   "backlinks": [
@@ -586,8 +615,8 @@
       "label": "Hydraulic Actuator"
     },
     {
-      "slug": "mechanical-component",
-      "label": "Mechanical Component"
+      "slug": "lagrangian-mechanics",
+      "label": "Lagrangian Mechanics"
     },
     {
       "slug": "mechanical-component",

@@ -17,7 +17,7 @@ enables:
 dependsOn:
   - urn:ngm:class:did-resolution
 implements:
-  - urn:ngm:class:w3-c-did-core
+  - urn:ngm:class:w3-c-did
   - urn:ngm:class:decentralised-identifier
 contrastsWith:
   - urn:ngm:class:did-web

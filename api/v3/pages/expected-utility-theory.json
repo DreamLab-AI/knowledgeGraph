@@ -428,8 +428,8 @@
         "label": "Von Neumann-Morgenstern Axioms"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -498,6 +498,14 @@
     {
       "slug": "bayesian-decision-theory",
       "label": "Bayesian Decision Theory"
+    },
+    {
+      "slug": "behavioural-science",
+      "label": "Behavioural Science"
+    },
+    {
+      "slug": "statistical-decision-theory",
+      "label": "Statistical Decision Theory"
     }
   ],
   "reviewBinding": {

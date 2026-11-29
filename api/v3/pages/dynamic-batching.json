@@ -4,18 +4,18 @@
   "slug": "dynamic-batching",
   "public": true,
   "classIri": "urn:ngm:class:dynamic-batching",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Dynamic batching is a serving-system technique that aggregates multiple independently arriving inference requests into a single batch for joint GPU execution, without requiring a fixed batch size determined at service startup. Requests are collected over a short time window or until a target batch size is reached, then processed together in one forward pass, amortising the fixed overhead of GPU kernel launches and memory transfers across requests. This substantially increases GPU utilisation and throughput compared with processing each request independently, at the cost of a small, controllable increase in per-request latency.",
+  "definition": "Dynamic batching is a model-serving technique in which a server groups independently arriving inference requests into a single batch at run time, rather than at a fixed size set in advance. Requests wait briefly in a queue until a size limit or time limit is reached, then run together in one forward pass on a GPU or other accelerator. The approach trades a small, bounded increase in per-request latency for much higher hardware utilisation and throughput.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:artificial-intelligence",
@@ -101,8 +101,8 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
         "id": "urn:ngm:class:kv-cache",
@@ -595,8 +595,8 @@
         "label": "GPU Computing"
       },
       {
-        "id": "urn:ngm:class:neural-network-quantisation",
-        "label": "Model Quantisation"
+        "id": "urn:ngm:class:quantisation",
+        "label": "Quantisation"
       },
       {
         "id": "urn:ngm:class:ai-infrastructure",
@@ -683,12 +683,12 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       }
     ],
     "partOf": [
@@ -739,12 +739,12 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
+      },
+      {
+        "id": "urn:ngm:class:data-preprocessing",
+        "label": "Data Preprocessing"
       }
     ]
   },
@@ -754,5 +754,92 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2211.05102"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1712.06139"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://docs.nvidia.com/deeplearning/triton-inference-server/user-guide/docs/user_guide/batcher.html"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.usenix.org/conference/nsdi17/technical-sessions/presentation/crankshaw"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://github.com/tensorflow/serving/blob/master/tensorflow_serving/batching/README.md"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2205.14135"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.usenix.org/conference/osdi22/presentation/yu"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://nvidia.github.io/TensorRT-LLM/advanced/gpt-attention.html"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2309.06180"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2312.07104"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2305.13245"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2308.16369"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://docs.vllm.ai/en/latest/usage/v1_guide/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.usenix.org/system/files/osdi24-zhong-yinmin.pdf"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2311.18677"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2211.17192"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://docs.nvidia.com/dynamo/dev/knowledge-base/modular-components/backends/tensor-rt-llm/overview"
+    }
+  ]
 }

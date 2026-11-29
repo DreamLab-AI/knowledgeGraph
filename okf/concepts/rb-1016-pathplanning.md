@@ -17,7 +17,7 @@ hasPart:
   - urn:ngm:class:dijkstra-algorithm
 requires:
   - urn:ngm:class:localisation
-  - urn:ngm:class:slam
+  - urn:ngm:class:simultaneous-localisation-and-mapping
   - urn:ngm:class:obstacle-avoidance
 enables:
   - urn:ngm:class:autonomous-navigation

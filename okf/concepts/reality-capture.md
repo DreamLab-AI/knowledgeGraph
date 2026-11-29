@@ -11,7 +11,7 @@ is-a:
   - urn:ngm:class:etsi-domain-reality-capture
 enables:
   - urn:ngm:class:point-cloud-processing
-  - urn:ngm:class:environmental-mapping
+  - urn:ngm:class:environment-mapping
 uses:
   - urn:ngm:class:lidar-scanning
   - urn:ngm:class:photogrammetry

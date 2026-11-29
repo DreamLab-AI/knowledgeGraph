@@ -99,8 +99,8 @@
         "label": "Federated Learning"
       },
       {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       },
       {
         "id": "urn:ngm:class:deforestation-monitoring",
@@ -120,10 +120,6 @@
       {
         "id": "urn:ngm:class:net-zero",
         "label": "Net Zero"
-      },
-      {
-        "id": "urn:ngm:class:accessibility",
-        "label": "Digital Accessibility"
       }
     ],
     "standardizedBy": [
@@ -149,10 +145,6 @@
       {
         "id": "urn:ngm:class:scope-3-emissions",
         "label": "Scope 3 Emissions"
-      },
-      {
-        "id": "urn:ngm:class:digital-technology-access-equity",
-        "label": "Digital Equity"
       },
       {
         "id": "urn:ngm:class:digital-technology-access-equity",
@@ -356,6 +348,12 @@
         "label": "Digital Twin"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:fault-tolerance",
@@ -384,8 +382,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -446,20 +444,12 @@
       "label": "Carbon Credit Tracking"
     },
     {
-      "slug": "carbon-credit-tracking",
-      "label": "Carbon Credit Tracking"
-    },
-    {
       "slug": "carbon-footprint-measurement",
       "label": "Carbon Footprint Measurement"
     },
     {
       "slug": "carbon-footprint-measurement",
       "label": "Carbon Footprint Measurement"
-    },
-    {
-      "slug": "carbon-neutral-blockchain",
-      "label": "Carbon Neutral Blockchain"
     },
     {
       "slug": "carbon-neutral-blockchain",
@@ -468,6 +458,10 @@
     {
       "slug": "carbon-offsetting",
       "label": "Carbon Offsetting"
+    },
+    {
+      "slug": "carbon-registry",
+      "label": "Carbon Registry"
     },
     {
       "slug": "circular-economy",
@@ -542,12 +536,8 @@
       "label": "Sustainable Consensus"
     },
     {
-      "slug": "traditional-carbon-registry",
-      "label": "Traditional Carbon Registry"
-    },
-    {
-      "slug": "verra-vcs-standard",
-      "label": "Verra VCS Standard"
+      "slug": "verified-carbon-standard",
+      "label": "Verified Carbon Standard"
     }
   ],
   "reviewBinding": {

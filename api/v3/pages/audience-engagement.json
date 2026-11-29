@@ -4,18 +4,18 @@
   "slug": "audience-engagement",
   "public": true,
   "classIri": "urn:ngm:class:audience-engagement",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Audience engagement is the set of strategies and interactive mechanisms by which creators and platforms capture, sustain and deepen the attention and participation of viewers. It spans techniques such as live polls, question-and-answer sessions, gamification, reactions and personalised content, measured through metrics like watch time, interaction rate and retention. Strong audience engagement drives community growth, loyalty and monetisation across live and on-demand media.",
+  "definition": "Audience engagement is the degree to which viewers, listeners and users attend to, interact with and return to media content or a media service, and the set of design practices, mechanisms and measurements used to elicit and sustain that participation. It spans live polls, comments, gamification, personalised recommendation and community features, and is measured through watch time, interaction rate and retention. Its commercial importance has made it a target of regulation of recommender systems and of engagement-driven design.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:user-engagement",
@@ -44,8 +44,8 @@
         "label": "Gamification"
       },
       {
-        "id": "urn:ngm:class:recommendation-systems",
-        "label": "Recommendation Systems"
+        "id": "urn:ngm:class:recommendation-system",
+        "label": "Recommendation System"
       },
       {
         "id": "urn:ngm:class:real-time-communication",
@@ -198,8 +198,8 @@
         "label": "Gamification"
       },
       {
-        "id": "urn:ngm:class:recommendation-systems",
-        "label": "Recommendation Systems"
+        "id": "urn:ngm:class:recommendation-system",
+        "label": "Recommendation System"
       },
       {
         "id": "urn:ngm:class:reward-function",
@@ -341,10 +341,6 @@
       }
     ],
     "relatedTo": [
-      {
-        "id": "urn:ngm:class:user-engagement",
-        "label": "User Engagement"
-      },
       {
         "id": "urn:ngm:class:content-distribution",
         "label": "Content Distribution"
@@ -580,8 +576,8 @@
         "label": "Hyper personalisation"
       },
       {
-        "id": "urn:ngm:class:recommendation-systems",
-        "label": "Recommendation Systems"
+        "id": "urn:ngm:class:recommendation-system",
+        "label": "Recommendation System"
       },
       {
         "id": "urn:ngm:class:accessibility",
@@ -638,8 +634,8 @@
         "label": "Natural Language Processing"
       },
       {
-        "id": "urn:ngm:class:recommendation-systems",
-        "label": "Recommendation Systems"
+        "id": "urn:ngm:class:recommendation-system",
+        "label": "Recommendation System"
       }
     ],
     "implements": [
@@ -708,8 +704,8 @@
         "label": "Distributed Storage"
       },
       {
-        "id": "urn:ngm:class:non-fungible-token",
-        "label": "Non-Fungible Token"
+        "id": "urn:ngm:class:digital-twin",
+        "label": "Digital Twin"
       }
     ],
     "uses": [
@@ -730,8 +726,8 @@
         "label": "Journey Mapping"
       },
       {
-        "id": "urn:ngm:class:personas",
-        "label": "Personas"
+        "id": "urn:ngm:class:persona",
+        "label": "Persona"
       },
       {
         "id": "urn:ngm:class:agentic-ai",
@@ -1055,5 +1051,87 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1080/00332747.1956.11023049"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1002/asi.20801"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://ieeexplore.ieee.org/document/6758978/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/2959100.2959190"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.ofcom.org.uk/media-use-and-attitudes/media-habits-adults/media-nations-2025"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.ofcom.org.uk/media-use-and-attitudes/media-habits-adults/nations-media-habits-revealed-in-annual-ofcom-report"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1908.08313"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.pnas.org/doi/10.1073/pnas.2101967118"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://www.ofcom.org.uk/online-safety/protecting-children/protection-of-children-duties-under-the-online-safety-act"
+    },
+    {
+      "id": "10",
+      "rel": "standard",
+      "resource": "https://www.ofcom.org.uk/online-safety/protecting-children/new-rules-for-a-safer-generation-of-children-online"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.ofcom.org.uk/online-safety/protecting-children/keep-underage-children-off-your-platforms-ofcom-tells-tech-firms"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/news/social-media-to-be-banned-for-under-16s-in-landmark-government-move-to-givekids-their-childhood-back"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://commonslibrary.parliament.uk/research-briefings/cbp-10468/"
+    },
+    {
+      "id": "14",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/dsa-vlops"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-tiktoks-addictive-design-breach-digital-services-act"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-tiktoks-you-feed-breach-digital-services-act-harmful-rabbit-holes"
+    }
+  ]
 }

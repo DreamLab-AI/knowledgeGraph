@@ -12,9 +12,7 @@ is-a:
 hasPart:
   - urn:ngm:class:agent-based-modelling
   - urn:ngm:class:entity
-  - urn:ngm:class:entity
   - urn:ngm:class:activity-model
-  - urn:ngm:class:agent-based-modelling
   - urn:ngm:class:derivation-chains
   - urn:ngm:class:attribution-model
   - urn:ngm:class:generation-events
@@ -23,16 +21,14 @@ hasPart:
   - urn:ngm:class:influence-patterns
 requires:
   - urn:ngm:class:ontology-engineering
-  - urn:ngm:class:rdf-store
+  - urn:ngm:class:triple-store
   - urn:ngm:class:sparql-endpoint
-  - urn:ngm:class:ontology-engineering
+  - urn:ngm:class:world-wide-web-consortium
 enables:
   - urn:ngm:class:audit-trail
   - urn:ngm:class:blockchain-provenance
   - urn:ngm:class:data-lineage-tracking
   - urn:ngm:class:reproducibility
-  - urn:ngm:class:reproducibility
-  - urn:ngm:class:audit-trails
   - urn:ngm:class:trust-verification
 dependsOn:
   - urn:ngm:class:w3c-prov-data-model
@@ -40,6 +36,8 @@ dependsOn:
   - urn:ngm:class:semantic-reasoning-engine
 partOf:
   - urn:ngm:class:semantic-web-linked-data-standard-standards
+relatedTo:
+  - urn:ngm:class:technical-standard
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

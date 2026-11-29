@@ -42,6 +42,10 @@
       {
         "id": "urn:ngm:class:video-memory",
         "label": "Video Memory"
+      },
+      {
+        "id": "urn:ngm:class:compute-shader",
+        "label": "Compute Shader"
       }
     ],
     "requires": [
@@ -56,6 +60,14 @@
       {
         "id": "urn:ngm:class:shader",
         "label": "Shader"
+      },
+      {
+        "id": "urn:ngm:class:video-memory",
+        "label": "Video Memory"
+      },
+      {
+        "id": "urn:ngm:class:device-drivers",
+        "label": "Device Driver"
       }
     ],
     "enables": [
@@ -82,6 +94,18 @@
       {
         "id": "urn:ngm:class:scientific-computing",
         "label": "Scientific Computing"
+      },
+      {
+        "id": "urn:ngm:class:neural-network-training",
+        "label": "Neural Network Training"
+      },
+      {
+        "id": "urn:ngm:class:spatial-computing",
+        "label": "Spatial Computing"
+      },
+      {
+        "id": "urn:ngm:class:compute-shader",
+        "label": "Compute Shader"
       }
     ],
     "dependsOn": [
@@ -90,20 +114,28 @@
         "label": "PCIe Bus"
       },
       {
-        "id": "urn:ngm:class:cpu",
-        "label": "CPU"
+        "id": "urn:ngm:class:central-processing-unit",
+        "label": "Central Processing Unit"
+      },
+      {
+        "id": "urn:ngm:class:open-gl",
+        "label": "OpenGL"
       }
     ],
     "implements": [
       {
         "id": "urn:ngm:class:single-instruction-multiple-thread",
         "label": "Single-Instruction Multiple-Thread"
+      },
+      {
+        "id": "urn:ngm:class:parallel-computing",
+        "label": "Parallel Computing"
       }
     ],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:cpu",
-        "label": "CPU"
+        "id": "urn:ngm:class:central-processing-unit",
+        "label": "Central Processing Unit"
       },
       {
         "id": "urn:ngm:class:neural-processing-unit",
@@ -120,8 +152,16 @@
         "label": "Blockchain Mining"
       },
       {
-        "id": "urn:ngm:class:graphics-processing-unit",
-        "label": "Graphics Processing Unit"
+        "id": "urn:ngm:class:machine-learning-accelerator",
+        "label": "Machine Learning Accelerator"
+      },
+      {
+        "id": "urn:ngm:class:extended-reality",
+        "label": "Extended Reality"
+      },
+      {
+        "id": "urn:ngm:class:open-gl",
+        "label": "OpenGL"
       }
     ],
     "uses": [
@@ -136,6 +176,14 @@
       {
         "id": "urn:ngm:class:vulkan",
         "label": "Vulkan"
+      },
+      {
+        "id": "urn:ngm:class:floating-point-arithmetic",
+        "label": "Floating-Point Arithmetic"
+      },
+      {
+        "id": "urn:ngm:class:memory-bandwidth",
+        "label": "Memory Bandwidth"
       }
     ],
     "supports": [
@@ -150,6 +198,18 @@
       {
         "id": "urn:ngm:class:augmented-reality",
         "label": "Augmented Reality"
+      },
+      {
+        "id": "urn:ngm:class:vulkan",
+        "label": "Vulkan"
+      },
+      {
+        "id": "urn:ngm:class:directx",
+        "label": "DirectX"
+      },
+      {
+        "id": "urn:ngm:class:opencl",
+        "label": "OpenCL"
       }
     ],
     "standardizedBy": [
@@ -158,7 +218,12 @@
         "label": "Khronos Group"
       }
     ],
-    "partOf": [],
+    "partOf": [
+      {
+        "id": "urn:ngm:class:graphics-pipeline",
+        "label": "Graphics Pipeline"
+      }
+    ],
     "relatedTo": [
       {
         "id": "urn:ngm:class:graphics-pipeline",
@@ -167,6 +232,18 @@
       {
         "id": "urn:ngm:class:compute-shader",
         "label": "Compute Shader"
+      },
+      {
+        "id": "urn:ngm:class:computing-infrastructure",
+        "label": "Computing Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:cuda",
+        "label": "CUDA"
+      },
+      {
+        "id": "urn:ngm:class:tensor-core",
+        "label": "Tensor Core"
       }
     ]
   },
@@ -192,11 +269,6 @@
       "slug": "spatial-computing"
     },
     {
-      "id": "urn:ngm:class:spatial-computing-domain",
-      "label": "Spatial Computing Domain",
-      "slug": "spatial-computing-domain"
-    },
-    {
       "id": "urn:ngm:class:ai-research-area",
       "label": "AI Research Area",
       "slug": "ai-research-area"
@@ -214,10 +286,6 @@
   ],
   "inheritedRelations": {
     "hasPart": [
-      {
-        "id": "urn:ngm:class:compute-shader",
-        "label": "Compute Shader"
-      },
       {
         "id": "urn:ngm:class:vertex-processing",
         "label": "Vertex Processing"
@@ -245,6 +313,10 @@
       {
         "id": "urn:ngm:class:gpu-compute",
         "label": "GPU Compute"
+      },
+      {
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       }
     ],
     "requires": [
@@ -307,12 +379,12 @@
         "label": "Distributed Collaboration"
       },
       {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
       },
       {
-        "id": "urn:ngm:class:spatial-computing",
-        "label": "Spatial Computing"
+        "id": "urn:ngm:class:robotics",
+        "label": "Robotics"
       }
     ],
     "dependsOn": [
@@ -373,8 +445,8 @@
         "label": "Earth Observation and Geospatial Sensing"
       },
       {
-        "id": "urn:ngm:class:extended-reality",
-        "label": "Extended Reality"
+        "id": "urn:ngm:class:extended-reality-xr",
+        "label": "Extended Reality (XR)"
       }
     ],
     "uses": [
@@ -391,6 +463,10 @@
         "label": "Texture Mapping"
       },
       {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      },
+      {
         "id": "urn:ngm:class:computer-vision",
         "label": "Computer Vision"
       },
@@ -405,10 +481,6 @@
       {
         "id": "urn:ngm:class:gpu-computing",
         "label": "GPU Computing"
-      },
-      {
-        "id": "urn:ngm:class:hand-tracking",
-        "label": "Hand Tracking"
       }
     ],
     "supports": [
@@ -459,8 +531,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       },
       {
         "id": "urn:ngm:class:open-xr",
@@ -497,12 +569,12 @@
         "label": "Edge Computing"
       },
       {
-        "id": "urn:ngm:class:microservices",
-        "label": "Microservices"
+        "id": "urn:ngm:class:infra-computing-and-cloud",
+        "label": "Computing and Cloud"
       },
       {
-        "id": "urn:ngm:class:ai-upscaling-and-super-resolution",
-        "label": "AI Upscaling and Super-Resolution"
+        "id": "urn:ngm:class:infrastructure-as-code",
+        "label": "Infrastructure as Code"
       }
     ]
   },
@@ -524,12 +596,16 @@
       "label": "Ray Tracing"
     },
     {
-      "slug": "graphics-processing-unit",
-      "label": "Graphics Processing Unit"
-    },
-    {
       "slug": "graphics-processing",
       "label": "Graphics Processing"
+    },
+    {
+      "slug": "compute-shader",
+      "label": "Compute Shader"
+    },
+    {
+      "slug": "open-gl",
+      "label": "OpenGL"
     }
   ],
   "backlinks": [
@@ -550,6 +626,14 @@
       "label": "Edge Computing Node"
     },
     {
+      "slug": "eye-tracking",
+      "label": "Eye Tracking"
+    },
+    {
+      "slug": "fluid-dynamics",
+      "label": "Fluid Dynamics"
+    },
+    {
       "slug": "fragment-shading",
       "label": "Fragment Shading"
     },
@@ -558,12 +642,12 @@
       "label": "GPU Cluster"
     },
     {
-      "slug": "graphics-processing-unit",
-      "label": "Graphics Processing Unit"
-    },
-    {
       "slug": "graphics-processing",
       "label": "Graphics Processing"
+    },
+    {
+      "slug": "imagenet",
+      "label": "ImageNet"
     },
     {
       "slug": "inference-serving",
@@ -578,12 +662,32 @@
       "label": "OpenGL"
     },
     {
+      "slug": "procedural-texture",
+      "label": "Procedural Texture"
+    },
+    {
+      "slug": "processor",
+      "label": "Processor"
+    },
+    {
+      "slug": "real-time-rendering-pipeline",
+      "label": "Real-Time Rendering Pipeline"
+    },
+    {
+      "slug": "sequence-alignment",
+      "label": "Sequence Alignment"
+    },
+    {
       "slug": "telecollaboration-and-telepresence",
       "label": "Telecollaboration and Telepresence"
     },
     {
-      "slug": "virtual-reality-vr",
-      "label": "Virtual Reality (VR)"
+      "slug": "virtual-lighting-model",
+      "label": "Virtual Lighting Model"
+    },
+    {
+      "slug": "virtual-reality",
+      "label": "Virtual Reality"
     },
     {
       "slug": "web-gl",

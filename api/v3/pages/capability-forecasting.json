@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Capability forecasting is the practice of predicting the future capabilities of AI systems before they are built or deployed, typically by extrapolating from scaling laws, benchmark trends, and historical progress. It aims to anticipate when models will reach particular performance thresholds so that safety, governance, and deployment decisions can be made proactively. Forecasts are inherently uncertain because of emergent behaviour and discontinuous jumps in capability.",
+  "definition": "Capability forecasting is the practice of estimating what future AI systems will be able to do, and when, before they are trained or deployed. It combines extrapolation from training compute and scaling laws, trend analysis of benchmark scores and task-completion measures, and structured judgement from experts and forecasters. Its outputs inform lab safety policies, regulatory thresholds and research priorities, and its central difficulty is that smooth trends in loss do not always translate into smooth trends in task performance.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-governance",
@@ -74,8 +74,8 @@
         "label": "Scaling Laws"
       },
       {
-        "id": "urn:ngm:class:evaluation-benchmarks-and-leaderboards",
-        "label": "Evaluation benchmarks and leaderboards"
+        "id": "urn:ngm:class:benchmark-evaluation",
+        "label": "Benchmark Evaluation"
       },
       {
         "id": "urn:ngm:class:model-evaluation",
@@ -124,8 +124,8 @@
         "label": "Human Oversight"
       },
       {
-        "id": "urn:ngm:class:export-control",
-        "label": "Export Control"
+        "id": "urn:ngm:class:export-controls",
+        "label": "Export Controls"
       }
     ],
     "dependsOn": [
@@ -138,8 +138,8 @@
         "label": "Scaling Laws"
       },
       {
-        "id": "urn:ngm:class:evaluation-benchmarks-and-leaderboards",
-        "label": "Evaluation benchmarks and leaderboards"
+        "id": "urn:ngm:class:benchmark-evaluation",
+        "label": "Benchmark Evaluation"
       },
       {
         "id": "urn:ngm:class:compute-budget",
@@ -201,8 +201,8 @@
         "label": "Model Evaluation"
       },
       {
-        "id": "urn:ngm:class:evaluation-benchmarks-and-leaderboards",
-        "label": "Evaluation benchmarks and leaderboards"
+        "id": "urn:ngm:class:benchmark-evaluation",
+        "label": "Benchmark Evaluation"
       },
       {
         "id": "urn:ngm:class:expert-elicitation",
@@ -297,8 +297,8 @@
         "label": "Foundation Model"
       },
       {
-        "id": "urn:ngm:class:alignment",
-        "label": "Alignment"
+        "id": "urn:ngm:class:ai-alignment",
+        "label": "AI Alignment"
       },
       {
         "id": "urn:ngm:class:responsible-scaling-policy",
@@ -782,8 +782,8 @@
         "label": "FCA PS21/3"
       },
       {
-        "id": "urn:ngm:class:fsb",
-        "label": "FSB"
+        "id": "urn:ngm:class:financial-stability-board",
+        "label": "Financial Stability Board"
       },
       {
         "id": "urn:ngm:class:iso-31000",
@@ -814,10 +814,6 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:ai-alignment",
-        "label": "AI Alignment"
-      },
-      {
         "id": "urn:ngm:class:bias-mitigation-techniques",
         "label": "Bias Mitigation"
       },
@@ -838,12 +834,16 @@
         "label": "AI Liability"
       },
       {
-        "id": "urn:ngm:class:ai-risks",
-        "label": "AI Risks"
+        "id": "urn:ngm:class:ai-risk",
+        "label": "AI Risk"
       },
       {
         "id": "urn:ngm:class:bias-in-large-language-models",
         "label": "Bias in Large Language Models"
+      },
+      {
+        "id": "urn:ngm:class:operational-resilience",
+        "label": "Operational Resilience"
       }
     ]
   },
@@ -854,13 +854,183 @@
       "label": "AGI Timelines"
     },
     {
-      "slug": "evaluation-benchmarks-and-leaderboards",
-      "label": "Evaluation benchmarks and leaderboards"
+      "slug": "benchmark-evaluation",
+      "label": "Benchmark Evaluation"
+    },
+    {
+      "slug": "expert-elicitation",
+      "label": "Expert Elicitation"
+    },
+    {
+      "slug": "metr",
+      "label": "METR"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2001.08361"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2203.15556"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2202.07785"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://epoch.ai/trends"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://epoch.ai/publications/training-compute-of-frontier-ai-models-grows-by-4-5x-per-year"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2504.16138"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://epoch.ai/benchmarks"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://epoch.ai/eci"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2312.11671"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://metr.org/time-horizons/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://internationalaisafetyreport.org/sites/default/files/2026-02/ai-safety-report-2026-extended-summary-for-policymakers.pdf"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://metr.org/blog/2026-05-19-frontier-risk-report/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2409.19839"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2206.07682"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2304.15004"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2307.15936"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.lesswrong.com/posts/AfH2oPHCApdKicM4m/two-year-update-on-my-personal-ai-timelines"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://internationalaisafetyreport.org/publication/international-ai-safety-report-2026"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://metr.org/blog/2026-11-24-interpreting-a-recent-acceleration-in-pretraining-loss/"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://readassay.com/articles/frontier-ai-safety-frameworks-catastrophic-risk-thresholds/"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2403.13793"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://www.covingtonblogs.com/2025/10/03/california-governor-signs-landmark-ai-safety-legislation/"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://apcp.assembly.ca.gov/system/files/2026-10/sb-53-or-background-paper.pdf"
+    },
+    {
+      "id": "25",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/general-purpose-ai-models-ai-act-questions-answers"
+    },
+    {
+      "id": "26",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/guidelines-obligations-general-purpose-ai-providers"
+    },
+    {
+      "id": "27",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/factpages/general-purpose-ai-obligations-under-ai-act"
+    },
+    {
+      "id": "28",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/navigating-ai-act"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://www.aisi.gov.uk/frontier-ai-trends-report"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/news/inaugural-report-pioneered-by-ai-security-institute-gives-clearest-picture-yet-of-capabilities-of-most-advanced-ai"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://committees.parliament.uk/publications/55901/documents/315318/default"
+    },
+    {
+      "id": "32",
+      "rel": "reference",
+      "resource": "https://www.burges-salmon.com/articles/102oane/uk-ai-specific-legislation-government-responds-to-human-rights-committee-report/"
+    }
+  ]
 }

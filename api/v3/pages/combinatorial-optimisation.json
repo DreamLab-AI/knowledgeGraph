@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Combinatorial optimisation is the study of finding an optimal object from a finite but typically enormous set of discrete candidate solutions. Problems are defined over discrete structures such as graphs, permutations and integer assignments, and many are NP-hard, meaning no known algorithm solves all instances efficiently. Practical approaches combine exact methods, approximation algorithms and metaheuristics to obtain good solutions within acceptable time bounds.",
+  "definition": "Combinatorial optimisation is the branch of [[Mathematical Optimisation]] concerned with choosing the best element from a finite, usually astronomically large, set of discrete candidates such as routes, schedules, assignments or subsets. Its problems are defined over structures like graphs, permutations and integer vectors, and many are NP-hard. Practical work therefore combines exact search, approximation algorithms and heuristics, with applications in logistics, manufacturing, telecommunications and increasingly machine learning.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:optimisation",
@@ -202,10 +202,6 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:mathematical-optimisation",
-        "label": "Mathematical Optimisation"
-      },
-      {
         "id": "urn:ngm:class:multi-objective-optimisation",
         "label": "Multi Objective Optimisation"
       },
@@ -325,8 +321,8 @@
         "label": "AI Infrastructure"
       },
       {
-        "id": "urn:ngm:class:optimisation-algorithm",
-        "label": "Optimisation Algorithm"
+        "id": "urn:ngm:class:neural-network-architecture",
+        "label": "Neural Network Architecture"
       }
     ],
     "enables": [
@@ -483,8 +479,8 @@
         "label": "Association Rule Learning"
       },
       {
-        "id": "urn:ngm:class:data-governance",
-        "label": "Data Governance"
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
       }
     ],
     "uses": [
@@ -557,8 +553,8 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -786,6 +782,10 @@
       "label": "Action Space"
     },
     {
+      "slug": "answer-set-programming",
+      "label": "Answer Set Programming"
+    },
+    {
       "slug": "applied-mathematics",
       "label": "Applied Mathematics"
     },
@@ -822,8 +822,16 @@
       "label": "Local Search"
     },
     {
+      "slug": "minizinc",
+      "label": "MiniZinc"
+    },
+    {
       "slug": "quantum-computing",
       "label": "Quantum Computing"
+    },
+    {
+      "slug": "siam",
+      "label": "SIAM"
     },
     {
       "slug": "simulated-annealing",
@@ -834,5 +842,62 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1302.5843"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://rangevoting.net/assets/documents/Karp1972.pdf"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.minizinc.org/challenge/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/abs/10.1287/opre.2022.2338"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2212.06296v1"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.gurobi.com/resources/blog/from-speed-to-scalability-why-gurobi-13-0-is-built-for-today-s-optimization-demands"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://docs.scipy.org/doc//scipy/reference/generated/scipy.optimize.milp.html"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.gurobi.com/company/newsroom/gurobi-releases-version-13-0-with-improved-performance-and-new-solving-capabilities"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://docs.gurobi.com/projects/optimizer/en/13.0/reference/releasenotes/changes.html"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/1811.06128"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10794145"
+    }
+  ]
 }

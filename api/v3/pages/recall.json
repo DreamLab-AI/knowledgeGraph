@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A classification performance metric representing the proportion of actual positive instances that an artificial intelligence model correctly identifies, calculated as the ratio of true positives to all actual positives (true positives plus false negatives), measuring the model's completeness in detecting positive cases, particularly critical in applications where missing positive instances (false negatives) carries significant cost or consequences.",
+  "definition": "Recall is an evaluation metric for classification and retrieval systems that gives the proportion of all actual positive cases which the system correctly identifies. It is computed as true positives divided by the sum of true positives and false negatives. Also called sensitivity or the true positive rate, it measures completeness of detection and is used wherever missing a positive case is costly, from medical screening to document retrieval.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:model-performance",
@@ -332,12 +332,12 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
+      },
+      {
+        "id": "urn:ngm:class:ai-governance",
+        "label": "AI Governance"
       }
     ]
   },
@@ -397,6 +397,10 @@
       "label": "Accuracy"
     },
     {
+      "slug": "bertscore",
+      "label": "BERTScore"
+    },
+    {
       "slug": "confusion-matrix",
       "label": "Confusion Matrix"
     },
@@ -405,8 +409,16 @@
       "label": "F1 Score"
     },
     {
+      "slug": "logistic-regression",
+      "label": "Logistic Regression"
+    },
+    {
       "slug": "model-performance",
       "label": "Model Performance"
+    },
+    {
+      "slug": "multi-label-classification",
+      "label": "Multi-Label Classification"
     },
     {
       "slug": "precision-recall-curve",
@@ -415,6 +427,14 @@
     {
       "slug": "precision",
       "label": "Precision"
+    },
+    {
+      "slug": "rouge",
+      "label": "ROUGE"
+    },
+    {
+      "slug": "spam-filtering",
+      "label": "Spam Filtering"
     },
     {
       "slug": "specificity",
@@ -429,5 +449,72 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://developers.google.cn/machine-learning/crash-course/classification/accuracy-precision-recall?hl=en"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://scikit-learn.org/stable/modules/generated/sklearn.metrics.classification_report.html"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://scikit-learn.org/stable/modules/generated/sklearn.metrics.recall_score.html"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1002/asi.5090060209"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/j.ipm.2009.03.002"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://doi.org/10.5121/jmlt.2011.2103"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://developers.google.com/machine-learning/crash-course/MCE/mc-il-classification-precision-and-recall"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://scikit-learn.org/stable/modules/generated/sklearn.metrics.fbeta_score.html"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1371/journal.pone.0118432"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2504.14891"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.evidentlyai.com/llm-guide/rag-evaluation"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://trec.nist.gov/pubs/trec34/papers/Overview_rag.pdf"
+    },
+    {
+      "id": "13",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/80655.html"
+    }
+  ]
 }

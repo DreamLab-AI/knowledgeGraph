@@ -29,7 +29,7 @@ contrastsWith:
   - urn:ngm:class:on-chain-transaction
 bridgesTo:
   - urn:ngm:class:decentralised-finance
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:layer-2-scaling
 uses:
   - urn:ngm:class:onion-routing

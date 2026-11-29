@@ -13,7 +13,7 @@ is-a:
 hasPart:
   - urn:ngm:class:markov-chain
 enables:
-  - urn:ngm:class:speech-recognition
+  - urn:ngm:class:automatic-speech-recognition
   - urn:ngm:class:part-of-speech-tagging
 dependsOn:
   - urn:ngm:class:markov-chain

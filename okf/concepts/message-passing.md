@@ -33,7 +33,6 @@ uses:
   - urn:ngm:class:middleware
   - urn:ngm:class:publish-subscribe-pattern
   - urn:ngm:class:remote-procedure-call
-  - urn:ngm:class:publish-subscribe-pattern
 supports:
   - urn:ngm:class:distributed-architecture
   - urn:ngm:class:asynchronous-communication

@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "The Metaverse Ontology is a formal knowledge representation that classifies the entities, relationships, and properties constituting a metaverse ecosystem\u2014including agents, scenes, digital assets, economies, governance structures, and communication protocols. It provides a shared semantic vocabulary enabling interoperability between platforms, AI systems, and toolchains operating within or around persistent immersive environments.",
+  "definition": "A metaverse ontology is a formal, machine-readable vocabulary that names the kinds of thing found in persistent, shared virtual environments (agents, scenes, objects, digital assets, economies, policies and the protocols that connect them) and defines how they relate. Its purpose is semantic interoperability: letting separate platforms, toolchains and AI agents exchange and reason over descriptions of worlds without bespoke translation. It is a standards and knowledge-engineering artefact, not a single product.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:sc-standards-and-interop",
@@ -126,8 +126,8 @@
         "label": "Ontology"
       },
       {
-        "id": "urn:ngm:class:nostr-protocol",
-        "label": "Nostr Protocol"
+        "id": "urn:ngm:class:nostr",
+        "label": "Nostr"
       },
       {
         "id": "urn:ngm:class:large-language-model",
@@ -224,12 +224,12 @@
         "label": "glTF (3D File Format)"
       },
       {
-        "id": "urn:ngm:class:open-usd",
-        "label": "OpenUSD"
-      },
-      {
         "id": "urn:ngm:class:open-xr",
         "label": "OpenXR"
+      },
+      {
+        "id": "urn:ngm:class:universal-scene-description",
+        "label": "OpenUSD"
       }
     ],
     "requires": [
@@ -284,8 +284,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",
@@ -517,5 +517,102 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://committee.iso.org/standard/88529.html?browse=tc"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/rdf-schema/"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/owl2-overview/"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/json-ld11/"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://linkedobjects.org/Linked-JSON"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/did-core/"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://github.com/nostr-protocol/nips/blob/master/06.md"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://docs.rgb.info/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://portal.metaverse-standards.org/document/dl/3321"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://register.metaverse-standards.org/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://glossary.metaverse-standards.org/"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://standards.ieee.org/ieee/2048/11169/"
+    },
+    {
+      "id": "13",
+      "rel": "standard",
+      "resource": "https://standards.ieee.org/ieee/3312/12311/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://metaverse-standards.org/wp-content/uploads/2025-10-27-Spatial-Web-to-GeoPose-Summit.pdf"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.itu.int/dms_pub/itu-t/opb/fg/T-FG-MV-2024-51-PDF-E.pdf"
+    },
+    {
+      "id": "16",
+      "rel": "standard",
+      "resource": "https://www.itu.int/epublications/en/publication/itu-t-h-770-1-2025-12-service-scenarios-and-high-level-requirements-for-metaverse-cross-platform-interoperability"
+    },
+    {
+      "id": "17",
+      "rel": "standard",
+      "resource": "https://aousd.org/blog/foundations-of-open-3d-development-introducing-aousd-core-specification-1-0/"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.linuxfoundation.org/press/aousd_prmarch2026"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://metaverse-standards.org/wp-content/uploads/Progress-in-Virtual-Worlds-Interoperability-Standards-and-Metaverse-Standards-Forum.pdf"
+    }
+  ]
 }

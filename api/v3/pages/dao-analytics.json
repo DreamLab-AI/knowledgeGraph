@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Specialised data analysis and business intelligence infrastructure providing quantitative insight into Decentralised Autonomous Organisation performance across governance participation, treasury health, delegate accountability, proposal lifecycle dynamics, sybil resistance, and ecosystem-wide...",
+  "definition": "DAO analytics is the measurement of how a [[Decentralised Autonomous Organisation]] behaves, using the public records its smart contracts and voting platforms leave behind. It turns proposals, votes, delegations and treasury movements into indicators such as turnout, voting-power concentration, delegate activity and financial runway, so that members, funders and researchers can judge governance quality without relying on the organisation's own reporting.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:bc-governance-and-regulation",
@@ -96,10 +96,6 @@
         "label": "Voter Participation Metrics"
       },
       {
-        "id": "urn:ngm:class:sybil-resistance",
-        "label": "Sybil Resistance Metrics"
-      },
-      {
         "id": "urn:ngm:class:voting-power-distribution",
         "label": "Voting Power Distribution"
       },
@@ -156,10 +152,6 @@
       {
         "id": "urn:ngm:class:the-graph-protocol",
         "label": "The Graph Protocol"
-      },
-      {
-        "id": "urn:ngm:class:price-oracle",
-        "label": "Oracle Price Feeds"
       },
       {
         "id": "urn:ngm:class:abi-repository",
@@ -288,10 +280,6 @@
         "label": "Delegate Reputation Score"
       },
       {
-        "id": "urn:ngm:class:quadratic-voting",
-        "label": "Quadratic Voting Analytics"
-      },
-      {
         "id": "urn:ngm:class:sybil-clustering",
         "label": "Sybil Clustering"
       }
@@ -364,10 +352,6 @@
       {
         "id": "urn:ngm:class:sql-analytics",
         "label": "SQL Analytics"
-      },
-      {
-        "id": "urn:ngm:class:graph-databases",
-        "label": "Graph Databases"
       },
       {
         "id": "urn:ngm:class:zero-knowledge-proof",
@@ -446,16 +430,8 @@
         "label": "EIP-4824 DAO URI Standard"
       },
       {
-        "id": "urn:ngm:class:tally",
-        "label": "Tally Governor Standard"
-      },
-      {
         "id": "urn:ngm:class:snapshot-governance-framework",
         "label": "Snapshot Governance Framework"
-      },
-      {
-        "id": "urn:ngm:class:metadata-standard",
-        "label": "DAOstar Metadata Standard"
       }
     ],
     "partOf": [],
@@ -497,16 +473,12 @@
         "label": "Grant Programs"
       },
       {
-        "id": "urn:ngm:class:token-economics",
-        "label": "Token Economics"
+        "id": "urn:ngm:class:tokenomics",
+        "label": "Tokenomics"
       },
       {
         "id": "urn:ngm:class:treasury-management",
         "label": "Treasury Management"
-      },
-      {
-        "id": "urn:ngm:class:voting-mechanisms",
-        "label": "Voting Mechanisms"
       }
     ]
   },
@@ -613,12 +585,12 @@
         "label": "Public Blockchain"
       },
       {
-        "id": "urn:ngm:class:smart-contract-platform",
-        "label": "Smart Contract Platform"
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       },
       {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
+        "id": "urn:ngm:class:smart-contract-platform",
+        "label": "Smart Contract Platform"
       }
     ],
     "enables": [
@@ -693,6 +665,14 @@
         "label": "Traditional Corporation"
       },
       {
+        "id": "urn:ngm:class:centralised-database",
+        "label": "Centralised Database"
+      },
+      {
+        "id": "urn:ngm:class:traditional-financial-system",
+        "label": "Traditional Financial System"
+      },
+      {
         "id": "urn:ngm:class:data-hoarding",
         "label": "Data Hoarding"
       },
@@ -703,8 +683,8 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:collective-intelligence",
@@ -723,16 +703,16 @@
         "label": "AI Energy Optimisation"
       },
       {
+        "id": "urn:ngm:class:digital-identity",
+        "label": "Digital Identity"
+      },
+      {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:telecollaboration",
-        "label": "Telecollaboration"
-      },
-      {
-        "id": "urn:ngm:class:computer-vision",
-        "label": "Computer Vision"
+        "id": "urn:ngm:class:federated-learning",
+        "label": "Federated Learning"
       }
     ],
     "uses": [
@@ -745,8 +725,12 @@
         "label": "Data Governance"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
+      },
+      {
+        "id": "urn:ngm:class:heuristic-methods",
+        "label": "Heuristic Methods"
       },
       {
         "id": "urn:ngm:class:knowledge-graph",
@@ -763,13 +747,13 @@
       {
         "id": "urn:ngm:class:governance-token",
         "label": "Governance Token"
-      },
-      {
-        "id": "urn:ngm:class:multisig-wallet",
-        "label": "Multisig Wallet"
       }
     ],
     "supports": [
+      {
+        "id": "urn:ngm:class:aml-kyc-compliance",
+        "label": "AML KYC Compliance"
+      },
       {
         "id": "urn:ngm:class:ai-infrastructure",
         "label": "AI Infrastructure"
@@ -797,6 +781,10 @@
     ],
     "standardizedBy": [
       {
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
+      },
+      {
         "id": "urn:ngm:class:dama-dmbok",
         "label": "DAMA DMBOK"
       },
@@ -809,8 +797,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -831,6 +819,10 @@
         "label": "Blockchain"
       },
       {
+        "id": "urn:ngm:class:blockchain-analytics-platform",
+        "label": "Blockchain Analytics Platform"
+      },
+      {
         "id": "urn:ngm:class:blockchain-governance",
         "label": "Blockchain Governance"
       },
@@ -839,12 +831,8 @@
         "label": "Blockchain Transaction"
       },
       {
-        "id": "urn:ngm:class:decentralized-finance-de-fi",
-        "label": "Decentralized Finance (DeFi)"
-      },
-      {
-        "id": "urn:ngm:class:mi-ca-regulation",
-        "label": "MiCA Regulation"
+        "id": "urn:ngm:class:decentralised-finance",
+        "label": "Decentralised Finance"
       }
     ]
   },
@@ -1302,8 +1290,8 @@
       "label": "Sentiment Analysis"
     },
     {
-      "slug": "token-economics",
-      "label": "Token Economics"
+      "slug": "tokenomics",
+      "label": "Tokenomics"
     },
     {
       "slug": "treasury-management",
@@ -1320,5 +1308,112 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2302.12125v2"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://docs.openzeppelin.com/contracts/4.x/governance"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.merklescience.com/blog/hack-track-analysis-of-beanstalk-flash-loan-attack"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://cointelegraph.com/news/beanstalk-farms-loses-182m-in-defi-governance-exploit"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://docs.ipfs.tech/case-studies/snapshot/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://docs.snapshot.box/tools/api"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://dune.com/blog/dunesql-migration"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://docs.dune.com/api-reference/connectors/trino/overview"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://thegraph.com/blog/subgraphs-substreams-firehose-explained/"
+    },
+    {
+      "id": "5a",
+      "rel": "reference",
+      "resource": "https://passport.human.tech/blog/human-passport-x-gitcoin-grants-defending-gg23-with-model-based-sybil-detection"
+    },
+    {
+      "id": "6a",
+      "rel": "reference",
+      "resource": "https://passport.human.tech/blog/human-passport-proof-of-personhood-and-sybil-resistance-for-web3"
+    },
+    {
+      "id": "7a",
+      "rel": "reference",
+      "resource": "https://gov.optimism.io/t/retropgf-rf-rounds-1-7-uncovering-the-trends-in-participation-categories-op-allocation/10208"
+    },
+    {
+      "id": "8a",
+      "rel": "reference",
+      "resource": "https://community.optimism.io/docs/citizen-house/how-retro-funding-works/"
+    },
+    {
+      "id": "9a",
+      "rel": "reference",
+      "resource": "https://daotimes.com/the-dao-landscape-and-treasuries-a-dao-annual-report/"
+    },
+    {
+      "id": "10a",
+      "rel": "reference",
+      "resource": "https://deepdao.io/organizations"
+    },
+    {
+      "id": "11a",
+      "rel": "reference",
+      "resource": "https://x.com/tallyxyz/status/2033914203837280737"
+    },
+    {
+      "id": "12a",
+      "rel": "reference",
+      "resource": "https://www.coindesk.com/markets/2026/03/17/gensler-and-biden-were-just-better-for-crypto-says-tally-ceo-as-dao-governance-platform-shuts-down"
+    },
+    {
+      "id": "13a",
+      "rel": "reference",
+      "resource": "https://x.com/ScopeLift/status/2039102450410434820"
+    },
+    {
+      "id": "14a",
+      "rel": "reference",
+      "resource": "https://caper.network/wiki/dao-governance/tooling/analytics/boardroom"
+    },
+    {
+      "id": "15a",
+      "rel": "standard",
+      "resource": "https://eips.ethereum.org/EIPS/eip-4824"
+    },
+    {
+      "id": "16a",
+      "rel": "reference",
+      "resource": "https://daostar.org/research/daoid.pdf"
+    }
+  ]
 }

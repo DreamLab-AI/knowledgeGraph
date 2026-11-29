@@ -4,7 +4,7 @@ type: Class
 title: Concept Drift
 resource: urn:ngm:class:concept-drift
 domain: artificial-intelligence
-description: Concept Drift is the phenomenon in which the statistical properties of the target variable that a machine learning model was trained to predict change over time, causing model performance to degrade. Drift can be abrupt, gradual, or recurring, and may stem from evolving user behaviour, environmental shifts, or data collection changes. Detecting and adapting to concept drift is essential for mainta
+description: "Concept drift is the change over time in the statistical relationship between a predictive model's inputs and the target it estimates, so that a model fitted to past data becomes progressively less accurate. It is studied chiefly in online and streaming supervised learning and is a central operational concern of deployed machine learning, where it is addressed through monitoring, drift detection, "
 maturity: established
 quality: 0.9
 is-a:
@@ -75,9 +75,8 @@ supports:
   - urn:ngm:class:observability
   - urn:ngm:class:mlops
   - urn:ngm:class:ai-lifecycle
-  - urn:ngm:class:mlops
   - urn:ngm:class:machine-learning-discipline-infrastructure
-  - urn:ngm:class:model-training-pipeline
+  - urn:ngm:class:training-pipeline
 standardizedBy:
   - urn:ngm:class:machine-learning-discipline-techniques-survey
   - urn:ngm:class:machine-learning-md
@@ -85,7 +84,6 @@ relatedTo:
   - urn:ngm:class:mlops
   - urn:ngm:class:online-learning
   - urn:ngm:class:anomaly-detection
-  - urn:ngm:class:distribution-shift
   - urn:ngm:class:transfer-learning
   - urn:ngm:class:federated-learning
   - urn:ngm:class:active-learning
@@ -106,10 +104,9 @@ relatedTo:
   - urn:ngm:class:federated-edge-learning
   - urn:ngm:class:machine-learning-accelerator
   - urn:ngm:class:bayesian-optimisation
-  - urn:ngm:class:machine-learning
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Concept Drift
 
-Concept Drift is the phenomenon in which the statistical properties of the target variable that a machine learning model was trained to predict change over time, causing model performance to degrade. Drift can be abrupt, gradual, or recurring, and may stem from evolving user behaviour, environmental shifts, or data collection changes. Detecting and adapting to concept drift is essential for maintaining the reliability of deployed ML systems.
+Concept drift is the change over time in the statistical relationship between a predictive model's inputs and the target it estimates, so that a model fitted to past data becomes progressively less accurate. It is studied chiefly in online and streaming supervised learning and is a central operational concern of deployed machine learning, where it is addressed through monitoring, drift detection, and model adaptation or retraining.

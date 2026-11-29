@@ -13,7 +13,6 @@ requires:
   - urn:ngm:class:over-collateralisation
   - urn:ngm:class:oracle
   - urn:ngm:class:wallet
-  - urn:ngm:class:wallet
 enables:
   - urn:ngm:class:yield-farming
   - urn:ngm:class:flash-loan
@@ -28,15 +27,14 @@ contrastsWith:
   - urn:ngm:class:compound
   - urn:ngm:class:maker-dao
   - urn:ngm:class:traditional-finance
-  - urn:ngm:class:compound
 bridgesTo:
   - urn:ngm:class:risk-modelling
   - urn:ngm:class:ai-driven-trading
 uses:
-  - urn:ngm:class:smart-contracts
+  - urn:ngm:class:smart-contract
   - urn:ngm:class:liquidity-pool
   - urn:ngm:class:ethereum
-  - urn:ngm:class:evm
+  - urn:ngm:class:ethereum-smart-contract-platform-virtual-machine
   - urn:ngm:class:chainlink
 relatedTo:
   - urn:ngm:class:stablecoin

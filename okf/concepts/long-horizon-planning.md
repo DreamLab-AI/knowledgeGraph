@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Long-Horizon Planning
 resource: urn:ngm:class:long-horizon-planning
-domain: ai
+domain: artificial-intelligence
 description: Long-horizon planning is the problem of generating and executing sequences of actions over extended time horizons — spanning hundreds to thousands of steps — to achieve high-level goals that cannot be accomplished through simple reactive policies. It requires maintaining coherent goals, managing intermediate subgoal states, and adapting plans in response to environmental changes and unexpected out
 maturity: emerging
 quality: 0.8

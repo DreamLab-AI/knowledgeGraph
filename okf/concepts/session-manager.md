@@ -16,7 +16,7 @@ uses:
   - urn:ngm:class:authentication-service
   - urn:ngm:class:authentication
   - urn:ngm:class:state-management
-  - urn:ngm:class:web-socket-protocol
+  - urn:ngm:class:web-socket
 relatedTo:
   - urn:ngm:class:state-machine
   - urn:ngm:class:distributed-system

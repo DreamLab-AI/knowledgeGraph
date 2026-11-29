@@ -4,24 +4,23 @@ type: Class
 title: Proof Of Work
 resource: urn:ngm:class:proof-of-work
 domain: blockchain
-description: A consensus mechanism requiring network participants to expend significant computational effort solving a cryptographic puzzle before appending a new block to the blockchain. The difficulty of the puzzle self-adjusts to maintain a target block interval, making chain rewriting computationally prohibitive and providing Sybil resistance through physical resource expenditure.
+description: "Proof of work is a cost-imposing protocol in which one party demonstrates that it has spent a measurable amount of computation, in a way that anyone else can verify almost instantly. Devised to deter junk email and denial-of-service abuse, it became the consensus mechanism of Bitcoin, where competing miners search for hashes below a difficulty target and the heaviest accumulated chain is accepted "
 maturity: established
 quality: 0.7
 is-a:
   - urn:ngm:class:consensus-protocol
   - urn:ngm:class:blockchain-entity
-  - urn:ngm:class:consensus-protocol
 hasPart:
   - urn:ngm:class:mining-pool
   - urn:ngm:class:block-reward
   - urn:ngm:class:difficulty-adjustment
-  - urn:ngm:class:network-hash-rate
+  - urn:ngm:class:hash-rate
 requires:
   - urn:ngm:class:energy-consumption
   - urn:ngm:class:mining-hardware
 enables:
-  - urn:ngm:class:distributed-ledger-technology
-  - urn:ngm:class:transaction-finality
+  - urn:ngm:class:distributed-ledger
+  - urn:ngm:class:finality
   - urn:ngm:class:immutability
   - urn:ngm:class:decentralisation
 dependsOn:
@@ -52,9 +51,9 @@ relatedTo:
   - urn:ngm:class:selfish-mining
   - urn:ngm:class:51-attack
   - urn:ngm:class:halving
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Proof Of Work
 
-A consensus mechanism requiring network participants to expend significant computational effort solving a cryptographic puzzle before appending a new block to the blockchain. The difficulty of the puzzle self-adjusts to maintain a target block interval, making chain rewriting computationally prohibitive and providing Sybil resistance through physical resource expenditure.
+Proof of work is a cost-imposing protocol in which one party demonstrates that it has spent a measurable amount of computation, in a way that anyone else can verify almost instantly. Devised to deter junk email and denial-of-service abuse, it became the consensus mechanism of Bitcoin, where competing miners search for hashes below a difficulty target and the heaviest accumulated chain is accepted as valid.

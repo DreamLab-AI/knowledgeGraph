@@ -15,10 +15,9 @@ requires:
 enables:
   - urn:ngm:class:data-availability
   - urn:ngm:class:cryptographic-verification
-  - urn:ngm:class:data-deduplication
+  - urn:ngm:class:deduplication
   - urn:ngm:class:tamper-evidence
   - urn:ngm:class:reproducible-builds
-  - urn:ngm:class:provenance
   - urn:ngm:class:provenance
 implements:
   - urn:ngm:class:ipfs
@@ -32,8 +31,6 @@ bridgesTo:
   - urn:ngm:class:data-layer
   - urn:ngm:class:data-versioning
   - urn:ngm:class:model-registry
-  - urn:ngm:class:data-layer
-  - urn:ngm:class:data-versioning
 uses:
   - urn:ngm:class:cryptographic-hash
   - urn:ngm:class:merkle-tree

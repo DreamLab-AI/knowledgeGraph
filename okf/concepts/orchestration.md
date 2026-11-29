@@ -18,8 +18,8 @@ requires:
   - urn:ngm:class:container
   - urn:ngm:class:networking
 enables:
-  - urn:ngm:class:microservices-architecture
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:microservices
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:autoscaling
   - urn:ngm:class:fault-tolerance
   - urn:ngm:class:continuous-deployment
@@ -27,8 +27,8 @@ dependsOn:
   - urn:ngm:class:infrastructure-as-code
   - urn:ngm:class:observability
 bridgesTo:
-  - urn:ngm:class:ai-inference
-  - urn:ngm:class:multi-agent-systems
+  - urn:ngm:class:inference
+  - urn:ngm:class:multi-agent-system
 uses:
   - urn:ngm:class:kubernetes
   - urn:ngm:class:load-balancing

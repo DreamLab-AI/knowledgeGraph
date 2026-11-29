@@ -29,9 +29,8 @@ contrastsWith:
 bridgesTo:
   - urn:ngm:class:environmental-sensing
   - urn:ngm:class:lidar
-  - urn:ngm:class:sensors
+  - urn:ngm:class:sensor
   - urn:ngm:class:air-traffic-control
-  - urn:ngm:class:environmental-sensing
   - urn:ngm:class:synthetic-aperture-radar
   - urn:ngm:class:doppler-radar
 uses:

@@ -9,9 +9,21 @@ maturity: established
 quality: 0.72
 is-a:
   - urn:ngm:class:robo-safety-and-standards
+requires:
+  - urn:ngm:class:rb-0089-risk-assessment
+  - urn:ngm:class:rb-0087-safety-standard
+supports:
+  - urn:ngm:class:rb-0092-protective-stop
+standardizedBy:
+  - urn:ngm:class:iec-61508
+  - urn:ngm:class:functional-safety
 relatedTo:
   - urn:ngm:class:robot-standard
   - urn:ngm:class:safety-function
+  - urn:ngm:class:cobot-safety-levels
+  - urn:ngm:class:rb-0090-emergency-stop
+  - urn:ngm:class:rb-0091-safety-rated-monitored-stop
+  - urn:ngm:class:rb-0096-safeguarding
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

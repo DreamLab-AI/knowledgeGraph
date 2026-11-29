@@ -3,8 +3,8 @@ okf_version: "0.2"
 type: Class
 title: IDE Coding Agents
 resource: urn:ngm:class:ide-coding-agents
-domain: ai
-description: AI coding agents embedded within integrated development environments as extensions or sidebars, implementing plan-then-act loops with approval gates and cost transparency, enabling autonomous multi-step software development from within the developer's primary workspace — includes Cline, Kilo Code (successor to Roo Code), OpenHands, and claw-code-agent.
+domain: artificial-intelligence
+description: "IDE coding agents are software agents that run inside a developer's integrated development environment, usually as an extension or side panel, and use a large language model to plan and carry out multi-step programming tasks. They read the repository, propose edits as reviewable diffs, run commands and call external tools, and pause for the developer's approval at defined points. Examples include "
 maturity: emerging
 quality: 0.9
 is-a:
@@ -81,12 +81,10 @@ relatedTo:
   - urn:ngm:class:multi-agent-orchestration-frameworks
   - urn:ngm:class:software-engineering
   - urn:ngm:class:large-language-model
-  - urn:ngm:class:agentic-ai
-  - urn:ngm:class:agent-frameworks
   - urn:ngm:class:prompt-engineering
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # IDE Coding Agents
 
-AI coding agents embedded within integrated development environments as extensions or sidebars, implementing plan-then-act loops with approval gates and cost transparency, enabling autonomous multi-step software development from within the developer's primary workspace — includes Cline, Kilo Code (successor to Roo Code), OpenHands, and claw-code-agent.
+IDE coding agents are software agents that run inside a developer's integrated development environment, usually as an extension or side panel, and use a large language model to plan and carry out multi-step programming tasks. They read the repository, propose edits as reviewable diffs, run commands and call external tools, and pause for the developer's approval at defined points. Examples include Cline, Kilo Code and the agent modes of GitHub Copilot in Visual Studio Code.

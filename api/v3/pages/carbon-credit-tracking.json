@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Carbon Credit Tracking is the application of Blockchain and distributed ledger technology to record, verify, transfer, and permanently retire carbon emission reduction credits across their full lifecycle \u2014 from project origination through third-party verification to final environmental claim ...",
+  "definition": "Carbon Credit Tracking is the use of blockchain and distributed ledger systems to record the issuance, ownership transfer and retirement of carbon credits, so that each credit's provenance is publicly auditable and the credit is harder to claim twice. It usually works by bridging credits held in registries such as Verra or Gold Standard into tokens linked to their registry records, with the bridge operator holding the underlying credits, and voiding or burning a token when its credit is retired against an emissions claim.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:network-component",
@@ -40,6 +40,10 @@
     {
       "id": "urn:ngm:class:green-finance",
       "label": "Green Finance"
+    },
+    {
+      "id": "urn:ngm:class:decentralised-application",
+      "label": "Decentralised Application"
     }
   ],
   "entityType": "Class",
@@ -86,8 +90,8 @@
         "label": "Immutable Audit Trail"
       },
       {
-        "id": "urn:ngm:class:kyc-aml-compliance",
-        "label": "KYC/AML Compliance"
+        "id": "urn:ngm:class:aml-kyc-compliance",
+        "label": "AML KYC Compliance"
       },
       {
         "id": "urn:ngm:class:oracle-network",
@@ -98,16 +102,12 @@
         "label": "Blockchain Infrastructure"
       },
       {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       },
       {
         "id": "urn:ngm:class:verified-emissions-data",
         "label": "Verified Emissions Data"
-      },
-      {
-        "id": "urn:ngm:class:audit-trail",
-        "label": "Immutable Audit Trail"
       }
     ],
     "enables": [
@@ -132,10 +132,6 @@
         "label": "Article 6 Compliance"
       },
       {
-        "id": "urn:ngm:class:carbon-neutrality",
-        "label": "Corporate Carbon Neutrality"
-      },
-      {
         "id": "urn:ngm:class:fractional-carbon-credit-ownership",
         "label": "Fractional Carbon Credit Ownership"
       },
@@ -154,24 +150,24 @@
         "label": "Blockchain"
       },
       {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       },
       {
-        "id": "urn:ngm:class:oracle-networks",
-        "label": "Oracle Networks"
+        "id": "urn:ngm:class:oracle-network",
+        "label": "Oracle Network"
       },
       {
         "id": "urn:ngm:class:satellite-remote-sensing",
         "label": "Satellite Remote Sensing"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
-        "id": "urn:ngm:class:carbon-registries",
-        "label": "Carbon Registries"
+        "id": "urn:ngm:class:carbon-registry",
+        "label": "Carbon Registry"
       },
       {
         "id": "urn:ngm:class:mrv",
@@ -206,8 +202,8 @@
     ],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:traditional-carbon-registry",
-        "label": "Traditional Carbon Registry"
+        "id": "urn:ngm:class:carbon-registry",
+        "label": "Carbon Registry"
       },
       {
         "id": "urn:ngm:class:centralised-carbon-exchange",
@@ -242,8 +238,8 @@
         "label": "Decentralised Finance"
       },
       {
-        "id": "urn:ngm:class:erc-20-tokens",
-        "label": "ERC-20 Tokens"
+        "id": "urn:ngm:class:erc-20",
+        "label": "ERC-20"
       },
       {
         "id": "urn:ngm:class:erc-721",
@@ -260,14 +256,6 @@
       {
         "id": "urn:ngm:class:ethereum",
         "label": "Ethereum"
-      },
-      {
-        "id": "urn:ngm:class:erc-721",
-        "label": "ERC-721 NFTs"
-      },
-      {
-        "id": "urn:ngm:class:polygon",
-        "label": "Polygon Network"
       }
     ],
     "supports": [
@@ -318,8 +306,8 @@
         "label": "Paris Agreement Article 6"
       },
       {
-        "id": "urn:ngm:class:verra-vcs-standard",
-        "label": "Verra VCS Standard"
+        "id": "urn:ngm:class:verified-carbon-standard",
+        "label": "Verified Carbon Standard"
       },
       {
         "id": "urn:ngm:class:eu-corporate-sustainability-reporting-directive",
@@ -335,10 +323,6 @@
       {
         "id": "urn:ngm:class:esg-investing",
         "label": "ESG Investing"
-      },
-      {
-        "id": "urn:ngm:class:green-finance",
-        "label": "Green Finance"
       },
       {
         "id": "urn:ngm:class:mrv",
@@ -357,8 +341,8 @@
         "label": "Carbon Neutral Blockchain"
       },
       {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       },
       {
         "id": "urn:ngm:class:neural-network-text-tokenisation",
@@ -369,12 +353,20 @@
         "label": "NFTs"
       },
       {
-        "id": "urn:ngm:class:environmental-finance",
-        "label": "Environmental Finance"
-      },
-      {
         "id": "urn:ngm:class:voluntary-carbon-market",
         "label": "Voluntary Carbon Markets"
+      },
+      {
+        "id": "urn:ngm:class:carbon-credit-retirement",
+        "label": "Carbon Credit Retirement"
+      },
+      {
+        "id": "urn:ngm:class:carbon-offset-trading",
+        "label": "Carbon Offset Trading"
+      },
+      {
+        "id": "urn:ngm:class:greenwashing-prevention",
+        "label": "Greenwashing Prevention"
       }
     ]
   },
@@ -398,6 +390,11 @@
       "id": "urn:ngm:class:dc-protocol-and-infra",
       "label": "Protocol and Infrastructure",
       "slug": "dc-protocol-and-infra"
+    },
+    {
+      "id": "urn:ngm:class:distributed-system",
+      "label": "Distributed System",
+      "slug": "distributed-system"
     },
     {
       "id": "urn:ngm:class:environmental-asset-market",
@@ -435,6 +432,11 @@
       "slug": "financial-regulation"
     },
     {
+      "id": "urn:ngm:class:infra-computing-and-cloud",
+      "label": "Computing and Cloud",
+      "slug": "infra-computing-and-cloud"
+    },
+    {
       "id": "urn:ngm:class:sc-governance-and-safety",
       "label": "Governance and Safety",
       "slug": "sc-governance-and-safety"
@@ -455,9 +457,19 @@
       "slug": "bc-defi-and-economics"
     },
     {
+      "id": "urn:ngm:class:cat-ai-infrastructure",
+      "label": "AI Infrastructure (Artificial Intelligence)",
+      "slug": "cat-ai-infrastructure"
+    },
+    {
       "id": "urn:ngm:class:governance",
       "label": "Governance",
       "slug": "governance"
+    },
+    {
+      "id": "urn:ngm:class:infrastructure",
+      "label": "Infrastructure",
+      "slug": "infrastructure"
     },
     {
       "id": "urn:ngm:class:spatial-computing",
@@ -473,16 +485,6 @@
       "id": "urn:ngm:class:infra-legal-and-regulatory",
       "label": "Legal and Regulatory",
       "slug": "infra-legal-and-regulatory"
-    },
-    {
-      "id": "urn:ngm:class:cat-ai-infrastructure",
-      "label": "AI Infrastructure (Artificial Intelligence)",
-      "slug": "cat-ai-infrastructure"
-    },
-    {
-      "id": "urn:ngm:class:infrastructure",
-      "label": "Infrastructure",
-      "slug": "infrastructure"
     }
   ],
   "inheritedRelations": {
@@ -526,10 +528,6 @@
         "label": "Digital Identity"
       },
       {
-        "id": "urn:ngm:class:smart-contract",
-        "label": "Smart Contract"
-      },
-      {
         "id": "urn:ngm:class:special-purpose-vehicle",
         "label": "Special Purpose Vehicle"
       },
@@ -552,6 +550,10 @@
       {
         "id": "urn:ngm:class:eu-taxonomy",
         "label": "Green Taxonomy"
+      },
+      {
+        "id": "urn:ngm:class:life-cycle-assessment",
+        "label": "Life Cycle Assessment"
       }
     ],
     "enables": [
@@ -590,66 +592,70 @@
     ],
     "dependsOn": [
       {
+        "id": "urn:ngm:class:blockchain-infrastructure",
+        "label": "Blockchain Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
+      },
+      {
+        "id": "urn:ngm:class:cryptographic-hash-function",
+        "label": "Cryptographic Hash Function"
+      },
+      {
+        "id": "urn:ngm:class:decentralised-storage",
+        "label": "Decentralised Storage"
+      },
+      {
+        "id": "urn:ngm:class:peer-to-peer-network",
+        "label": "Peer-to-Peer Network"
+      },
+      {
+        "id": "urn:ngm:class:token-standard",
+        "label": "Token Standard"
+      },
+      {
         "id": "urn:ngm:class:backpropagation",
         "label": "Backpropagation"
       },
       {
         "id": "urn:ngm:class:gradient-descent",
         "label": "Gradient Descent"
-      },
-      {
-        "id": "urn:ngm:class:paris-agreement",
-        "label": "Paris Agreement"
-      },
-      {
-        "id": "urn:ngm:class:sustainable-development-goals",
-        "label": "UN Sustainable Development Goals"
-      },
-      {
-        "id": "urn:ngm:class:custodial-settlement",
-        "label": "Custodial Settlement"
-      },
-      {
-        "id": "urn:ngm:class:digital-wallet",
-        "label": "Digital Wallet"
-      },
-      {
-        "id": "urn:ngm:class:consensus-algorithm",
-        "label": "Consensus Algorithm"
-      },
-      {
-        "id": "urn:ngm:class:latency-management-protocol",
-        "label": "Latency Management"
       }
     ],
     "implements": [
       {
-        "id": "urn:ngm:class:convolutional-neural-network",
-        "label": "Convolutional Neural Networks"
+        "id": "urn:ngm:class:censorship-resistance",
+        "label": "Censorship Resistance"
       },
       {
-        "id": "urn:ngm:class:graph-neural-network",
-        "label": "Graph Neural Network"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       },
       {
-        "id": "urn:ngm:class:neural-network",
-        "label": "Neural Network"
+        "id": "urn:ngm:class:open-source-software",
+        "label": "Open Source Software"
       },
       {
-        "id": "urn:ngm:class:recurrent-neural-network",
-        "label": "Recurrent Neural Network"
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       },
       {
-        "id": "urn:ngm:class:transformers",
-        "label": "Transformers"
+        "id": "urn:ngm:class:trustless-execution",
+        "label": "Trustless Execution"
       },
       {
-        "id": "urn:ngm:class:corporate-sustainability-reporting-directive",
-        "label": "Corporate Sustainability Reporting Directive"
+        "id": "urn:ngm:class:web3",
+        "label": "Web3 Protocol"
       },
       {
-        "id": "urn:ngm:class:eu-sustainable-finance-disclosure-regulation",
-        "label": "EU Sustainable Finance Disclosure Regulation"
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
+      },
+      {
+        "id": "urn:ngm:class:cap-theorem",
+        "label": "CAP Theorem"
       }
     ],
     "contrastsWith": [
@@ -658,8 +664,8 @@
         "label": "Cryptocurrency"
       },
       {
-        "id": "urn:ngm:class:non-fungible-token",
-        "label": "Non-Fungible Token"
+        "id": "urn:ngm:class:nft",
+        "label": "NFT"
       },
       {
         "id": "urn:ngm:class:conventional-finance",
@@ -670,20 +676,20 @@
         "label": "Greenwashing"
       },
       {
-        "id": "urn:ngm:class:symbolic-ai",
-        "label": "Symbolic AI"
+        "id": "urn:ngm:class:centralized-application",
+        "label": "Centralized Application"
       },
       {
-        "id": "urn:ngm:class:centralised-workflow",
-        "label": "Centralised Workflow"
+        "id": "urn:ngm:class:centralised-database",
+        "label": "Centralised Database"
       },
       {
-        "id": "urn:ngm:class:co-located-collaboration",
-        "label": "Co-Located Collaboration"
+        "id": "urn:ngm:class:traditional-financial-system",
+        "label": "Traditional Financial System"
       },
       {
-        "id": "urn:ngm:class:regulatory-arbitrage",
-        "label": "Regulatory Arbitrage"
+        "id": "urn:ngm:class:centralised-computing",
+        "label": "Centralised Computing"
       }
     ],
     "bridgesTo": [
@@ -708,8 +714,8 @@
         "label": "Carbon Credit Token"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       },
       {
         "id": "urn:ngm:class:environmental-monitoring",
@@ -730,12 +736,8 @@
         "label": "Network Protocol"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
-      },
-      {
-        "id": "urn:ngm:class:erc-20",
-        "label": "ERC-20"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       },
       {
         "id": "urn:ngm:class:erc-3643",
@@ -752,9 +754,33 @@
       {
         "id": "urn:ngm:class:carbon-offset",
         "label": "Carbon Offset"
+      },
+      {
+        "id": "urn:ngm:class:carbon-registry",
+        "label": "Carbon Registry"
       }
     ],
     "supports": [
+      {
+        "id": "urn:ngm:class:decentralised-governance",
+        "label": "Decentralised Governance"
+      },
+      {
+        "id": "urn:ngm:class:digital-identity",
+        "label": "Digital Identity"
+      },
+      {
+        "id": "urn:ngm:class:edge-computing",
+        "label": "Edge Computing"
+      },
+      {
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
+      },
+      {
+        "id": "urn:ngm:class:stream-processing",
+        "label": "Stream Processing"
+      },
       {
         "id": "urn:ngm:class:model-compression",
         "label": "Model Compression"
@@ -766,26 +792,6 @@
       {
         "id": "urn:ngm:class:anti-money-laundering",
         "label": "Anti-Money Laundering"
-      },
-      {
-        "id": "urn:ngm:class:market-surveillance",
-        "label": "Market Surveillance"
-      },
-      {
-        "id": "urn:ngm:class:knowledge-management",
-        "label": "Knowledge Management"
-      },
-      {
-        "id": "urn:ngm:class:project-management",
-        "label": "Project Management"
-      },
-      {
-        "id": "urn:ngm:class:ai-ethics",
-        "label": "AI Ethics"
-      },
-      {
-        "id": "urn:ngm:class:explainable-ai",
-        "label": "Explainable AI"
       }
     ],
     "standardizedBy": [
@@ -802,10 +808,6 @@
         "label": "IOSCO"
       },
       {
-        "id": "urn:ngm:class:verified-carbon-standard",
-        "label": "Verified Carbon Standard"
-      },
-      {
         "id": "urn:ngm:class:eu-taxonomy",
         "label": "EU Taxonomy"
       },
@@ -816,6 +818,10 @@
       {
         "id": "urn:ngm:class:tcfd",
         "label": "TCFD"
+      },
+      {
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
       },
       {
         "id": "urn:ngm:class:issb",
@@ -848,12 +854,12 @@
         "label": "Sustainable Finance"
       },
       {
-        "id": "urn:ngm:class:deep-learning",
-        "label": "Deep Learning System"
+        "id": "urn:ngm:class:decentralised-finance",
+        "label": "Decentralised Finance"
       },
       {
-        "id": "urn:ngm:class:digital-asset-ecosystem",
-        "label": "Digital Asset Ecosystem"
+        "id": "urn:ngm:class:web3",
+        "label": "Web3"
       }
     ],
     "relatedTo": [
@@ -1125,8 +1131,8 @@
       "label": "KlimaDAO"
     },
     {
-      "slug": "kyc-aml-compliance",
-      "label": "KYC AML Compliance"
+      "slug": "aml-kyc-compliance",
+      "label": "AML KYC Compliance"
     },
     {
       "slug": "lee-2024-blockchain-carbon-markets-standards-overview-ar-xiv",
@@ -1253,8 +1259,8 @@
       "label": "Toucan Protocol"
     },
     {
-      "slug": "traditional-carbon-registry",
-      "label": "Traditional Carbon Registry"
+      "slug": "carbon-registry",
+      "label": "Carbon Registry"
     },
     {
       "slug": "unfccc-2024-article-6-cop29-agreement",
@@ -1289,8 +1295,8 @@
       "label": "Verra VCS Methodology"
     },
     {
-      "slug": "verra-vcs-standard",
-      "label": "Verra VCS Standard"
+      "slug": "verified-carbon-standard",
+      "label": "Verified Carbon Standard"
     },
     {
       "slug": "voluntary-carbon-markets",
@@ -1307,10 +1313,6 @@
     {
       "slug": "blockchain",
       "label": "Blockchain"
-    },
-    {
-      "slug": "blockchain",
-      "label": "BlockchainDomain"
     },
     {
       "slug": "blockchain-infrastructure",
@@ -1337,10 +1339,6 @@
       "label": "Smart Contracts"
     },
     {
-      "slug": "sustainability",
-      "label": "Sustainability"
-    },
-    {
       "slug": "tokenisation",
       "label": "Tokenisation"
     }
@@ -1363,8 +1361,8 @@
       "label": "Customs Trade Facilitation"
     },
     {
-      "slug": "decentralized-finance-de-fi",
-      "label": "Decentralized Finance (DeFi)"
+      "slug": "decentralised-finance",
+      "label": "decentralised finance"
     },
     {
       "slug": "economics",
@@ -1399,8 +1397,8 @@
       "label": "Smart Contract"
     },
     {
-      "slug": "stable-coins",
-      "label": "Stable Coins"
+      "slug": "stablecoin",
+      "label": "Stablecoin"
     },
     {
       "slug": "sustainable-consensus",
@@ -1411,5 +1409,127 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "toucan-verra-response",
+      "rel": "reference",
+      "resource": "https://storage.ghost.io/c/04/1e/041eacbb-8d8f-433b-a5ca-ba6d68727b79/content/files/2023/01/Toucan_Verra_response.pdf"
+    },
+    {
+      "id": "spglobal-verra-halts-tokenisation",
+      "rel": "reference",
+      "resource": "https://www.spglobal.com/commodity-insights/en/news-research/latest-news/energy-transition/052522-as-verra-halts-tokenization-of-carbon-credits-toucan-vows-to-keep-web3-ethos-alive"
+    },
+    {
+      "id": "osler-tokenised-carbon-credits",
+      "rel": "reference",
+      "resource": "https://www.osler.com/en/insights/updates/tokenized-carbon-credits-blockchain-revolutionizing-markets/"
+    },
+    {
+      "id": "toucan-tokenisation-deep-dive",
+      "rel": "reference",
+      "resource": "https://blog.toucan.earth/tokenization-of-carbon-credits-explained/"
+    },
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.science.org/doi/10.1126/science.ade3535"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://carbonplan.org/research/toucan-crypto-offsets"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.onchainatlas.org/toucan-protocol/history/"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://docs.toucan.earth/resources/frequently-asked-questions/faq-for-transition-to-open-source"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.cryptoaltruists.com/blog/what-happened-to-crypto-carbon-blockchain-and-carbon-markets-in-2026"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.bitget.com/academy/what-is-bct-cryptocurrency-how-to-trade"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://verra.org/verra-and-hedera-to-accelerate-digital-transformation-of-carbon-markets"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://verra.org/ten-additional-vcs-methodologies-now-available-digitally-via-hedera-guardian/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.prnewswire.com/news-releases/verra-and-sp-global-commodity-insights-to-advance-carbon-market-integration-with-next-generation-registry-302534989.html"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://verra.org/verra-launches-next-generation-registry-with-sp-global-energy/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.eco-business.com/news/singapores-cix-carbonplace-plan-merger-as-carbon-markets-seek-trust-and-scale/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://carbongap.org/policy-levers/mechanisms-for-enabling-corresponding-adjustments"
+    },
+    {
+      "id": "14",
+      "rel": "standard",
+      "resource": "https://unfccc.int/sites/default/files/resource/cma2026_08.pdf"
+    },
+    {
+      "id": "15",
+      "rel": "standard",
+      "resource": "https://icvcm.org/wp-content/uploads/2024/09/CCP-Fact-Sheet-FINAL-01-8-24.pdf"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://icvcm.org/integrity-council-announces-first-high-integrity-ccp-labelled-carbon-credits-as-assessments-continue/"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://icvcm.org/carbon-credits-from-current-renewable-energy-methodologies-will-not-receive-high-integrity-ccp-label/"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://icvcm.org/integrity-council-announces-new-batch-of-assessment-decisions/"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://ethereum.org/roadmap/merge/"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.legal500.com/intelligence/united-kingdom/consumer-protection/the-green-claims-directive-is-dead-but-what-will-be-the-net-effect-of-zero-tolerance-for-net-zero-under-the-ecgt"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.tese.io/fr/resources/green-claims-directive-withdrawn"
+    }
+  ]
 }

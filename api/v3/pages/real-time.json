@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Real-Time Computing is the discipline of designing computing systems, operating environments, and algorithmic frameworks in which program correctness depends not only on the logical result of computation but also on the time at which those results are produced, enforcing temporal constraints \u2014 de...",
+  "definition": "Real-time computing is the design of computer systems whose correctness depends on the time at which results are produced as well as on their logical value. Each task carries a deadline, and a late result counts as a failure whose severity ranges from degraded quality to catastrophe. The field combines scheduling theory, operating-system design and timing analysis so that deadlines can be shown, not merely hoped, to be met.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:infra-computing-and-cloud",
@@ -108,6 +108,14 @@
       {
         "id": "urn:ngm:class:priority-inheritance",
         "label": "Priority Inheritance"
+      },
+      {
+        "id": "urn:ngm:class:latency",
+        "label": "Latency"
+      },
+      {
+        "id": "urn:ngm:class:real-time-operating-system",
+        "label": "Real-Time Operating System"
       }
     ],
     "enables": [
@@ -124,12 +132,8 @@
         "label": "IndustrialAutomation"
       },
       {
-        "id": "urn:ngm:class:real-time-ai-inference",
-        "label": "Real-Time AI Inference"
-      },
-      {
-        "id": "urn:ngm:class:safety-critical-systems",
-        "label": "Safety Critical Computing"
+        "id": "urn:ngm:class:real-time-inference",
+        "label": "Real-Time Inference"
       },
       {
         "id": "urn:ngm:class:safety-critical-systems",
@@ -140,16 +144,20 @@
         "label": "Autonomous Systems"
       },
       {
-        "id": "urn:ngm:class:industrial-automation",
-        "label": "Industrial Automation"
-      },
-      {
         "id": "urn:ngm:class:automotive-control",
         "label": "Automotive Control"
       },
       {
         "id": "urn:ngm:class:distributed-real-time",
         "label": "Distributed Real-Time"
+      },
+      {
+        "id": "urn:ngm:class:real-time-rendering",
+        "label": "Real-Time Rendering"
+      },
+      {
+        "id": "urn:ngm:class:autonomous-vehicle",
+        "label": "Autonomous Vehicle"
       }
     ],
     "dependsOn": [
@@ -176,6 +184,14 @@
       {
         "id": "urn:ngm:class:posix",
         "label": "POSIX"
+      },
+      {
+        "id": "urn:ngm:class:determinism",
+        "label": "Determinism"
+      },
+      {
+        "id": "urn:ngm:class:real-time-operating-system",
+        "label": "Real-Time Operating System"
       }
     ],
     "implements": [
@@ -222,11 +238,20 @@
         "label": "Garbage Collected Runtimes"
       }
     ],
-    "bridgesTo": [],
+    "bridgesTo": [
+      {
+        "id": "urn:ngm:class:spatial-computing",
+        "label": "Spatial Computing"
+      },
+      {
+        "id": "urn:ngm:class:robotics",
+        "label": "Robotics"
+      }
+    ],
     "uses": [
       {
-        "id": "urn:ngm:class:dds",
-        "label": "DDS"
+        "id": "urn:ngm:class:data-distribution-service",
+        "label": "Data Distribution Service"
       },
       {
         "id": "urn:ngm:class:ros-2",
@@ -255,6 +280,10 @@
       {
         "id": "urn:ngm:class:tsn",
         "label": "TSN"
+      },
+      {
+        "id": "urn:ngm:class:sensor-fusion",
+        "label": "Sensor Fusion"
       }
     ],
     "supports": [
@@ -285,6 +314,14 @@
       {
         "id": "urn:ngm:class:autonomous-vehicle",
         "label": "Autonomous Vehicles"
+      },
+      {
+        "id": "urn:ngm:class:control-system",
+        "label": "Control System"
+      },
+      {
+        "id": "urn:ngm:class:physics-simulation",
+        "label": "Physics Simulation"
       }
     ],
     "standardizedBy": [
@@ -305,12 +342,8 @@
         "label": "ISO 26262"
       },
       {
-        "id": "urn:ngm:class:dds",
+        "id": "urn:ngm:class:data-distribution-service",
         "label": "OMG DDS Specification"
-      },
-      {
-        "id": "urn:ngm:class:ieee-1588-ptp",
-        "label": "IEEE 1588"
       },
       {
         "id": "urn:ngm:class:ieee-802-1-tsn",
@@ -319,18 +352,19 @@
       {
         "id": "urn:ngm:class:posix-1003-1b",
         "label": "POSIX 1003.1b"
-      },
-      {
-        "id": "urn:ngm:class:dds",
-        "label": "OMG DDS Specification"
       }
     ],
-    "partOf": [],
-    "relatedTo": [
+    "partOf": [
       {
-        "id": "urn:ngm:class:cyber-physical-systems",
-        "label": "Cyber Physical Systems"
+        "id": "urn:ngm:class:embedded-system",
+        "label": "Embedded System"
       },
+      {
+        "id": "urn:ngm:class:control-system",
+        "label": "Control System"
+      }
+    ],
+    "relatedTo": [
       {
         "id": "urn:ngm:class:time-sensitive-networking",
         "label": "Time-Sensitive Networking"
@@ -350,6 +384,18 @@
       {
         "id": "urn:ngm:class:functional-safety",
         "label": "Functional Safety"
+      },
+      {
+        "id": "urn:ngm:class:sc-platform-and-environment",
+        "label": "Platform and Environment"
+      },
+      {
+        "id": "urn:ngm:class:latency",
+        "label": "Latency"
+      },
+      {
+        "id": "urn:ngm:class:real-time-rendering",
+        "label": "Real-Time Rendering"
       }
     ]
   },
@@ -457,8 +503,8 @@
         "label": "GPU Compute"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:quantum-computing",
@@ -467,8 +513,8 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:cpu",
-        "label": "CPU"
+        "id": "urn:ngm:class:central-processing-unit",
+        "label": "Central Processing Unit"
       },
       {
         "id": "urn:ngm:class:hardware",
@@ -633,10 +679,6 @@
         "label": "Robot Operating System"
       },
       {
-        "id": "urn:ngm:class:spatial-computing",
-        "label": "Spatial Computing"
-      },
-      {
         "id": "urn:ngm:class:cyber-physical-systems",
         "label": "Cyber Physical Systems"
       },
@@ -653,12 +695,16 @@
         "label": "Onboard Computer"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:robotic-system",
         "label": "Robotic System"
+      },
+      {
+        "id": "urn:ngm:class:artificial-intelligence",
+        "label": "Artificial Intelligence"
       }
     ],
     "uses": [
@@ -735,16 +781,12 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       },
       {
         "id": "urn:ngm:class:iso-iec-ieee-15288",
         "label": "ISO/IEC/IEEE 15288"
-      },
-      {
-        "id": "urn:ngm:class:open-standard",
-        "label": "Open Standard"
       },
       {
         "id": "urn:ngm:class:acm",
@@ -761,13 +803,13 @@
       {
         "id": "urn:ngm:class:iso-iec-12207",
         "label": "ISO/IEC 12207"
+      },
+      {
+        "id": "urn:ngm:class:swebok",
+        "label": "SWEBOK"
       }
     ],
     "partOf": [
-      {
-        "id": "urn:ngm:class:control-system",
-        "label": "Control System"
-      },
       {
         "id": "urn:ngm:class:internet-of-things",
         "label": "Internet of Things"
@@ -886,7 +928,7 @@
       "label": "Davis and Cucu-Grosjean 2019 Probabilistic Timing Analysis"
     },
     {
-      "slug": "dds",
+      "slug": "data-distribution-service",
       "label": "DDS"
     },
     {
@@ -916,10 +958,6 @@
     {
       "slug": "embedded-systems",
       "label": "Embedded Systems"
-    },
-    {
-      "slug": "embedded-systems",
-      "label": "EmbeddedSystemsDomain"
     },
     {
       "slug": "formal-verification",
@@ -1070,8 +1108,8 @@
       "label": "Rate Monotonic Algorithm"
     },
     {
-      "slug": "real-time-ai-inference",
-      "label": "Real-Time AI Inference"
+      "slug": "real-time-inference",
+      "label": "Real-Time Inference"
     },
     {
       "slug": "ros-2",
@@ -1220,6 +1258,14 @@
       "label": "Obstacle Avoidance"
     },
     {
+      "slug": "patent",
+      "label": "Patent"
+    },
+    {
+      "slug": "rendering-pipeline",
+      "label": "Rendering Pipeline"
+    },
+    {
       "slug": "telecollaboration-and-telepresence",
       "label": "Telecollaboration and Telepresence"
     },
@@ -1232,5 +1278,127 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/321738.321743"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.cs.cornell.edu/courses/cs614/1999sp/papers/pathfinder2.html"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://docs.kernel.org/core-api/real-time/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/1347375.1347389"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/3131347"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://kernelnewbies.org/Linux_6.12"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://wiki.linuxfoundation.org/realtime/preempt_rt_versions"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://github.com/FreeRTOS/FreeRTOS-LTS"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://github.com/FreeRTOS/FreeRTOS-Kernel/releases"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://docs.zephyrproject.org/latest/releases/index.html"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://embeddedcomputing.com/technology/software-and-os/os-filesystems-libraries/qnx-launches-qnx-os-for-safety-qos-80-for-safety-and-security-critical-embedded-systems"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.windriver.com/products/embedded-safety-platforms"
+    },
+    {
+      "id": "13",
+      "rel": "standard",
+      "resource": "https://www.ieee802.org/1/pages/tsn.html"
+    },
+    {
+      "id": "14",
+      "rel": "standard",
+      "resource": "https://standards.ieee.org/ieee/1588/6825/"
+    },
+    {
+      "id": "15",
+      "rel": "standard",
+      "resource": "https://1.ieee802.org/tsn/iec-ieee-60802/"
+    },
+    {
+      "id": "16",
+      "rel": "standard",
+      "resource": "https://www.omg.org/spec/"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://docs.ros.org/en/lyrical/Releases.html"
+    },
+    {
+      "id": "18",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc8825.html"
+    },
+    {
+      "id": "19",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc8216.html"
+    },
+    {
+      "id": "20",
+      "rel": "standard",
+      "resource": "https://www.easa.europa.eu/sites/default/files/dfu/annex_i_to_ed_decision_2022-001-r_amc_20-193_use_of_multi-core_processors_mcps.pdf"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.rapitasystems.com/amc-20-193"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/news/military-air-system-certification-of-multi-core-processors"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://elisa.tech/"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://elisa.tech/community/working-groups/"
+    }
+  ]
 }

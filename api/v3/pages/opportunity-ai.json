@@ -43,10 +43,6 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:artificial-intelligence",
-        "label": "Artificial Intelligence"
-      },
-      {
         "id": "urn:ngm:class:generative-ai",
         "label": "Generative AI"
       },

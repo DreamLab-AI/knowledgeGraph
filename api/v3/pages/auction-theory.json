@@ -60,8 +60,8 @@
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:gas-mechanism",
-        "label": "Gas Mechanism"
+        "id": "urn:ngm:class:gas",
+        "label": "Gas"
       },
       {
         "id": "urn:ngm:class:programmatic-advertising",
@@ -346,8 +346,8 @@
       "label": "Game Theory"
     },
     {
-      "slug": "gas-mechanism",
-      "label": "Gas Mechanism"
+      "slug": "gas",
+      "label": "Gas"
     },
     {
       "slug": "economics",

@@ -16,13 +16,13 @@ hasPart:
   - urn:ngm:class:ai-audit
 requires:
   - urn:ngm:class:explainable-ai
-  - urn:ngm:class:model-robustness
+  - urn:ngm:class:robustness
   - urn:ngm:class:algorithmic-bias
 enables:
   - urn:ngm:class:responsible-ai
   - urn:ngm:class:ai-governance
 bridgesTo:
-  - urn:ngm:class:ai-agent-system
+  - urn:ngm:class:ai-agent
 relatedTo:
   - urn:ngm:class:ai-regulation
   - urn:ngm:class:red-teaming

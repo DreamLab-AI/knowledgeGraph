@@ -8,7 +8,7 @@ description: Multi-agent coordination is the set of mechanisms and protocols by 
 maturity: established
 quality: 0.72
 is-a:
-  - urn:ngm:class:multi-agent-systems
+  - urn:ngm:class:multi-agent-system
 hasPart:
   - urn:ngm:class:task-allocation
   - urn:ngm:class:negotiation-protocol
@@ -22,12 +22,11 @@ enables:
   - urn:ngm:class:agentic-workflow
   - urn:ngm:class:distributed-problem-solving
   - urn:ngm:class:emergent-behavior
-  - urn:ngm:class:emergent-behavior
 dependsOn:
   - urn:ngm:class:game-theory
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
 contrastsWith:
-  - urn:ngm:class:centralised-control
+  - urn:ngm:class:centralised-governance
   - urn:ngm:class:single-agent-system
 bridgesTo:
   - urn:ngm:class:decentralised-autonomous-organisation
@@ -40,9 +39,8 @@ supports:
   - urn:ngm:class:robotic-swarm
   - urn:ngm:class:autonomous-vehicle
   - urn:ngm:class:llm-orchestration
-  - urn:ngm:class:autonomous-vehicle
 partOf:
-  - urn:ngm:class:multi-agent-systems
+  - urn:ngm:class:multi-agent-system
 relatedTo:
   - urn:ngm:class:agent-communication-language
   - urn:ngm:class:auction-mechanism

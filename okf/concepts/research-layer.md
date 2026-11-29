@@ -9,7 +9,6 @@ maturity: emerging
 quality: 0.6
 is-a:
   - urn:ngm:class:dc-workspace-tools
-  - urn:ngm:class:owl-thing
 requires:
   - urn:ngm:class:evaluation-layer
   - urn:ngm:class:simulation-layer

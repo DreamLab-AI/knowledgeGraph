@@ -4,7 +4,7 @@ type: Class
 title: Humanoid Robot
 resource: urn:ngm:class:humanoid-robot
 domain: robotics
-description: "A humanoid robot is an autonomous or semi-autonomous mechanical system whose overall morphology, kinematic chain, and sensorimotor organisation deliberately mirrors the human body plan: a vertical torso supported on two bipedal legs, bilateral upper limbs terminating in multi-fingered end-effecto..."
+description: "A humanoid robot is a [[Robot]] whose body follows the human plan: a torso on two legs, two arms ending in hands, and a head carrying cameras and other sensors. The shape lets it work in spaces, tools and workflows built for people, at the cost of difficult balance control and dexterous manipulation. Humanoids range from research platforms to early commercial units working in logistics and car pla"
 maturity: established
 quality: 0.52
 is-a:
@@ -18,13 +18,12 @@ hasPart:
   - urn:ngm:class:bipedal-locomotion
   - urn:ngm:class:dexterous-manipulation
   - urn:ngm:class:compute-resources
-  - urn:ngm:class:proprioceptive-sensing
+  - urn:ngm:class:proprioception
   - urn:ngm:class:series-elastic-actuator
   - urn:ngm:class:tactile-sensing
   - urn:ngm:class:computer-vision-system
   - urn:ngm:class:whole-body-control
-  - urn:ngm:class:computer-vision-system
-  - urn:ngm:class:compute-resources
+  - urn:ngm:class:proprioceptive-sensor
 requires:
   - urn:ngm:class:bipedal-balance
   - urn:ngm:class:power-management
@@ -32,25 +31,24 @@ requires:
   - urn:ngm:class:inverse-kinematics
   - urn:ngm:class:motion-planning
   - urn:ngm:class:contact-dynamics
+  - urn:ngm:class:real-time-control-loop
 enables:
   - urn:ngm:class:social-robotics
   - urn:ngm:class:manipulation
   - urn:ngm:class:human-robot-collaboration
   - urn:ngm:class:manufacturing-automation
   - urn:ngm:class:warehouse-automation
-  - urn:ngm:class:social-robotics
   - urn:ngm:class:hazardous-environment-inspection
-  - urn:ngm:class:manipulation
 dependsOn:
   - urn:ngm:class:control-theory
   - urn:ngm:class:rigid-body-dynamics
   - urn:ngm:class:machine-learning
   - urn:ngm:class:computer-vision
   - urn:ngm:class:natural-language-processing
-  - urn:ngm:class:real-time-operating-systems
+  - urn:ngm:class:real-time-operating-system
 implements:
   - urn:ngm:class:model-predictive-control
-  - urn:ngm:class:series-elastic-actuation
+  - urn:ngm:class:series-elastic-actuator
   - urn:ngm:class:sim-to-real-transfer
   - urn:ngm:class:vision-language-action-models
   - urn:ngm:class:whole-body-control
@@ -65,7 +63,7 @@ uses:
   - urn:ngm:class:domain-randomisation
   - urn:ngm:class:deep-learning
   - urn:ngm:class:physics-simulation
-  - urn:ngm:class:slam
+  - urn:ngm:class:simultaneous-localisation-and-mapping
   - urn:ngm:class:transformer-architecture
   - urn:ngm:class:multi-modal-sensing
 supports:
@@ -81,13 +79,13 @@ standardizedBy:
   - urn:ngm:class:iso-ts-15066
 relatedTo:
   - urn:ngm:class:agent-frameworks
-  - urn:ngm:class:agents
+  - urn:ngm:class:agent
   - urn:ngm:class:ai-adoption
-  - urn:ngm:class:ai-risks
+  - urn:ngm:class:ai-risk
   - urn:ngm:class:brain-computer-interfaces
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:45:00Z"}
 ---
 
 # Humanoid Robot
 
-A humanoid robot is an autonomous or semi-autonomous mechanical system whose overall morphology, kinematic chain, and sensorimotor organisation deliberately mirrors the human body plan: a vertical torso supported on two bipedal legs, bilateral upper limbs terminating in multi-fingered end-effecto...
+A humanoid robot is a [[Robot]] whose body follows the human plan: a torso on two legs, two arms ending in hands, and a head carrying cameras and other sensors. The shape lets it work in spaces, tools and workflows built for people, at the cost of difficult balance control and dexterous manipulation. Humanoids range from research platforms to early commercial units working in logistics and car plants.

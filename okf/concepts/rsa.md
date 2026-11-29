@@ -25,7 +25,7 @@ uses:
   - urn:ngm:class:key-generation
   - urn:ngm:class:hash-function
 supports:
-  - urn:ngm:class:asymmetric-cryptography
+  - urn:ngm:class:asymmetric-encryption
 relatedTo:
   - urn:ngm:class:post-quantum-cryptography
   - urn:ngm:class:schnorr-signature

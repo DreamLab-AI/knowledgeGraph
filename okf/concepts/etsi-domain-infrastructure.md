@@ -11,11 +11,11 @@ is-a:
   - urn:ngm:class:infra-computing-and-cloud
 hasPart:
   - urn:ngm:class:edge-computing
-  - urn:ngm:class:content-delivery-network-cdn
+  - urn:ngm:class:content-delivery-network
   - urn:ngm:class:latency-management-protocol
   - urn:ngm:class:networking-layer
 enables:
-  - urn:ngm:class:metaverse-architecture-stack
+  - urn:ngm:class:metaverse-stack
   - urn:ngm:class:virtual-environment
 relatedTo:
   - urn:ngm:class:etsi-domain-infrastructure-data

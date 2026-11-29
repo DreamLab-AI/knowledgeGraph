@@ -8,9 +8,9 @@ description: A technology company that built a blockchain-based registry for tra
 maturity: established
 quality: 0.6
 is-a:
-  - urn:ngm:class:blockchain-application
+  - urn:ngm:class:decentralised-application
 requires:
-  - urn:ngm:class:distributed-ledger-technology
+  - urn:ngm:class:distributed-ledger
 enables:
   - urn:ngm:class:provenance
 bridgesTo:

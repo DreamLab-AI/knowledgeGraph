@@ -8,7 +8,7 @@ description: Capability evaluation is the systematic measurement of what an AI m
 maturity: emerging
 quality: 0.62
 is-a:
-  - urn:ngm:class:ai-evaluation
+  - urn:ngm:class:model-evaluation
 requires:
   - urn:ngm:class:model-evaluation
   - urn:ngm:class:red-teaming
@@ -25,15 +25,15 @@ uses:
   - urn:ngm:class:model-evaluation
   - urn:ngm:class:safety-evaluation
 supports:
-  - urn:ngm:class:alignment
+  - urn:ngm:class:ai-alignment
   - urn:ngm:class:interpretability
 partOf:
-  - urn:ngm:class:ai-evaluation
+  - urn:ngm:class:model-evaluation
   - urn:ngm:class:ai-safety
 relatedTo:
   - urn:ngm:class:large-language-model
   - urn:ngm:class:ai-agent
-  - urn:ngm:class:alignment
+  - urn:ngm:class:ai-alignment
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

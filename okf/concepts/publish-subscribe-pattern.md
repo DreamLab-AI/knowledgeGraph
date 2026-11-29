@@ -22,7 +22,7 @@ enables:
   - urn:ngm:class:stream-processing
   - urn:ngm:class:reactive-systems
 dependsOn:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:message-queue
 implements:
   - urn:ngm:class:observer-pattern
@@ -37,7 +37,7 @@ uses:
   - urn:ngm:class:serialisation
   - urn:ngm:class:content-based-routing
 supports:
-  - urn:ngm:class:microservices-architecture
+  - urn:ngm:class:microservices
   - urn:ngm:class:iot-architecture
 standardizedBy:
   - urn:ngm:class:mqtt

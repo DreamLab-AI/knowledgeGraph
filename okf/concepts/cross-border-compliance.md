@@ -4,7 +4,7 @@ type: Class
 title: Cross Border Compliance
 resource: urn:ngm:class:cross-border-compliance
 domain: infrastructure
-description: Multi-jurisdictional regulatory compliance framework governing organisations operating across national boundaries, requiring simultaneous adherence to overlapping and often conflicting legal regimes including data protection law (GDPR, UK GDPR, CCPA, PIPL, DPDPA 2023), AI regu...
+description: Cross border compliance is the discipline of identifying, meeting and evidencing the legal obligations that apply when an organisation's customers, data, systems, assets or staff span more than one jurisdiction. It covers data protection and transfer rules, AI regulation, financial licensing, anti-money laundering, sanctions and tax reporting. Because each regime has its own authority, timetable a
 maturity: established
 quality: 0.52
 is-a:
@@ -24,14 +24,13 @@ hasPart:
   - urn:ngm:class:compliance-architecture
   - urn:ngm:class:enforcement-liaison
 requires:
-  - urn:ngm:class:kyc-aml
+  - urn:ngm:class:aml-kyc-compliance
   - urn:ngm:class:legal-expertise
   - urn:ngm:class:sanctions-screening
   - urn:ngm:class:transfer-impact-assessment
   - urn:ngm:class:privacy-impact-assessment
   - urn:ngm:class:regulatory-intelligence
   - urn:ngm:class:data-residency-infrastructure
-  - urn:ngm:class:kyc-aml
 enables:
   - urn:ngm:class:cross-border-enforcement
   - urn:ngm:class:data-sovereignty
@@ -54,10 +53,8 @@ implements:
   - urn:ngm:class:fatf-travel-rule
   - urn:ngm:class:standard-contractual-clauses
   - urn:ngm:class:oecd-ai-principles
-  - urn:ngm:class:standard-contractual-clauses
   - urn:ngm:class:mica-passporting
   - urn:ngm:class:oecd-carf-reporting
-  - urn:ngm:class:basel-iii
 contrastsWith:
   - urn:ngm:class:regulatory-arbitrage
   - urn:ngm:class:forum-shopping
@@ -72,8 +69,7 @@ uses:
   - urn:ngm:class:standard-contractual-clauses
   - urn:ngm:class:compliance-monitoring
   - urn:ngm:class:adequacy-decisions
-  - urn:ngm:class:regtech
-  - urn:ngm:class:legal-entity-structure
+  - urn:ngm:class:regulatory-technology
 supports:
   - urn:ngm:class:anti-money-laundering
   - urn:ngm:class:data-protection
@@ -81,14 +77,11 @@ supports:
   - urn:ngm:class:financial-stability
   - urn:ngm:class:corporate-tax-compliance-framework
   - urn:ngm:class:ai-trustworthiness
-  - urn:ngm:class:eu-digital-single-market
-  - urn:ngm:class:corporate-tax-compliance-framework
-  - urn:ngm:class:data-protection
 standardizedBy:
-  - urn:ngm:class:basel-committee
+  - urn:ngm:class:basel-committee-on-banking-supervision
   - urn:ngm:class:fatf
   - urn:ngm:class:financial-stability-board
-  - urn:ngm:class:ico
+  - urn:ngm:class:initial-coin-offering
   - urn:ngm:class:iosco
   - urn:ngm:class:oecd
   - urn:ngm:class:eu-commission
@@ -103,9 +96,9 @@ relatedTo:
   - urn:ngm:class:schrems-ii
   - urn:ngm:class:digital-trade-agreements
   - urn:ngm:class:oecd-carf
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:12:19Z"}
 ---
 
 # Cross Border Compliance
 
-Multi-jurisdictional regulatory compliance framework governing organisations operating across national boundaries, requiring simultaneous adherence to overlapping and often conflicting legal regimes including data protection law (GDPR, UK GDPR, CCPA, PIPL, DPDPA 2023), AI regu...
+Cross border compliance is the discipline of identifying, meeting and evidencing the legal obligations that apply when an organisation's customers, data, systems, assets or staff span more than one jurisdiction. It covers data protection and transfer rules, AI regulation, financial licensing, anti-money laundering, sanctions and tax reporting. Because each regime has its own authority, timetable and penalties, the work combines legal mapping with decisions about corporate structure, data architecture and monitoring.

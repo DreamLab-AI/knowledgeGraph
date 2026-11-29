@@ -9,7 +9,6 @@ maturity: established
 quality: 0.72
 is-a:
   - urn:ngm:class:decentralised-finance
-  - urn:ngm:class:decentralised-finance-domain
 hasPart:
   - urn:ngm:class:order-book
   - urn:ngm:class:liquidation-engine

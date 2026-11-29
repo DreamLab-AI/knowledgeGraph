@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Fairness in Machine Learning
 resource: urn:ngm:class:fairness-in-machine-learning
-domain: ai
+domain: artificial-intelligence
 description: Fairness in machine learning is the study and practice of ensuring that learned models do not produce systematically disadvantageous outcomes for individuals or groups defined by protected attributes such as race, gender, or age. It encompasses formal fairness criteria — including demographic parity, equalised odds, and individual fairness — and the techniques used to measure and mitigate disparat
 maturity: emerging
 quality: 0.62
@@ -20,7 +20,7 @@ contrastsWith:
 bridgesTo:
   - urn:ngm:class:explainable-ai
 uses:
-  - urn:ngm:class:model-interpretability
+  - urn:ngm:class:interpretability
   - urn:ngm:class:audit
 supports:
   - urn:ngm:class:accountability

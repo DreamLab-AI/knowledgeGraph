@@ -13,11 +13,9 @@ hasPart:
   - urn:ngm:class:etsi-nfv
   - urn:ngm:class:etsi-mec
   - urn:ngm:class:etsi-eni-008
-  - urn:ngm:class:etsi-eni-008
   - urn:ngm:class:etsi-isg
 requires:
   - urn:ngm:class:technical-committee
-  - urn:ngm:class:standards-conformance-testing
   - urn:ngm:class:standards-conformance-testing
 enables:
   - urn:ngm:class:open-standard
@@ -28,18 +26,15 @@ implements:
   - urn:ngm:class:eidas-regulation
   - urn:ngm:class:eu-ai-act
   - urn:ngm:class:european-cybersecurity-act
-  - urn:ngm:class:eu-ai-act
 bridgesTo:
   - urn:ngm:class:network-function-virtualization
   - urn:ngm:class:ai-trustworthiness
   - urn:ngm:class:post-quantum-cryptography
-  - urn:ngm:class:network-function-virtualization
 supports:
   - urn:ngm:class:5-g
   - urn:ngm:class:edge-computing
   - urn:ngm:class:post-quantum-cryptography
   - urn:ngm:class:zero-trust-architecture
-  - urn:ngm:class:post-quantum-cryptography
 relatedTo:
   - urn:ngm:class:3-gpp
   - urn:ngm:class:iso-iec

@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "TensorFlow Lite (now rebranded as LiteRT) is Google's open-source deep learning inference framework designed for on-device execution of machine learning models on mobile, embedded, and IoT edge hardware. It converts full TensorFlow or ONNX models into a FlatBuffers-based .tflite format and provides a lightweight interpreter that minimises memory footprint and latency without requiring network connectivity. The framework supports post-training optimisation techniques including quantisation, pruning, and weight clustering, and exposes hardware-acceleration delegates for GPUs, DSPs, NPUs, and the Coral Edge TPU. Its sister project TensorFlow Lite Micro (TFLite Micro) extends the same programming model to bare-metal microcontrollers with as little as 256 KB of RAM.",
+  "definition": "TensorFlow Lite is Google's open-source runtime for executing trained machine-learning models on phones, embedded boards, web pages and microcontrollers, without a network round-trip. Models are serialised into a compact FlatBuffers-based .tflite file and run by a small interpreter or a compiled-model engine, optionally offloaded to GPUs and neural processing units. Since September 2024 the project has been branded LiteRT, and is developed as the on-device inference layer of Google AI Edge.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:machine-learning-discipline-framework",
@@ -48,10 +48,6 @@
       {
         "id": "urn:ngm:class:deep-learning",
         "label": "Deep Learning"
-      },
-      {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
       }
     ],
     "enables": [
@@ -70,10 +66,6 @@
       {
         "id": "urn:ngm:class:privacy-preserving-inference",
         "label": "Privacy-Preserving Inference"
-      },
-      {
-        "id": "urn:ngm:class:on-device-learning",
-        "label": "On-Device Machine Learning"
       }
     ],
     "dependsOn": [
@@ -126,7 +118,7 @@
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:neural-network-quantisation",
+        "id": "urn:ngm:class:quantisation",
         "label": "Model Quantisation"
       },
       {
@@ -140,10 +132,6 @@
       {
         "id": "urn:ngm:class:flatbuffers",
         "label": "FlatBuffers"
-      },
-      {
-        "id": "urn:ngm:class:neural-network-quantisation",
-        "label": "Model Quantisation"
       }
     ],
     "supports": [
@@ -295,8 +283,8 @@
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:ai-model-development",
-        "label": "AI Model Development"
+        "id": "urn:ngm:class:ai-development",
+        "label": "AI Development"
       },
       {
         "id": "urn:ngm:class:deep-learning",
@@ -455,8 +443,8 @@
         "label": "Edge Deployment"
       },
       {
-        "id": "urn:ngm:class:neural-network-quantisation",
-        "label": "Model Quantisation"
+        "id": "urn:ngm:class:quantisation",
+        "label": "Quantisation"
       },
       {
         "id": "urn:ngm:class:ai-lifecycle",
@@ -501,8 +489,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -578,5 +566,47 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://developers.googleblog.com/en/tensorflow-lite-is-now-litert/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://developers.google.com/edge/litert/migration"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://developers.googleblog.com/litert-the-universal-framework-for-on-device-ai/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://developers.google.com/edge/litert/overview"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://developers.google.com/edge/litert/android"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.edge-ai-vision.com/2025/11/google-announces-litert-qualcomm-ai-engine-direct-accelerator/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://developers.googleblog.com/blazing-fast-on-device-genai-with-litert-lm/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://developers.googleblog.com/litert-maximum-performance-simplified/"
+    }
+  ]
 }

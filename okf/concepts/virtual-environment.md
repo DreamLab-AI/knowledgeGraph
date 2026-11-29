@@ -38,7 +38,7 @@ uses:
   - urn:ngm:class:web-xr
 standardizedBy:
   - urn:ngm:class:open-xr
-  - urn:ngm:class:w-3-c-web-xr-device-api
+  - urn:ngm:class:web-xr
 partOf:
   - urn:ngm:class:metaverse
 relatedTo:

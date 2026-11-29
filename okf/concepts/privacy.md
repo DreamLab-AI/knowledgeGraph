@@ -4,7 +4,7 @@ type: Class
 title: Privacy
 resource: urn:ngm:class:privacy
 domain: governance
-description: The protection of personal information and individual autonomy in digital and AI systems, encompassing data minimization, purpose limitation, transparency, consent management, and individual control over how personal data is collected, processed, stored, and shared; grounded in legal frameworks (GDPR, AI Act) and technical mechanisms (encryption, differential privacy, zero-knowledge proofs) across
+description: Privacy is the ability of individuals to determine when, how and to what extent information about them is collected, used, shared and retained, and to keep a sphere of life free from unwanted observation. In digital and AI systems it is secured by law, such as data protection regimes, and by engineering measures, including encryption, data minimisation, anonymisation, differential privacy and cryp
 maturity: emerging
 quality: 0.72
 is-a:
@@ -25,7 +25,7 @@ dependsOn:
   - urn:ngm:class:trust-and-safety
 implements:
   - urn:ngm:class:gdpr
-  - urn:ngm:class:iso-iec-27701
+  - urn:ngm:class:iso-27701
   - urn:ngm:class:privacy-by-design
 contrastsWith:
   - urn:ngm:class:surveillance
@@ -40,9 +40,9 @@ standardizedBy:
 relatedTo:
   - urn:ngm:class:cybersecurity
   - urn:ngm:class:digital-rights
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Privacy
 
-The protection of personal information and individual autonomy in digital and AI systems, encompassing data minimization, purpose limitation, transparency, consent management, and individual control over how personal data is collected, processed, stored, and shared; grounded in legal frameworks (GDPR, AI Act) and technical mechanisms (encryption, differential privacy, zero-knowledge proofs) across the full data lifecycle.
+Privacy is the ability of individuals to determine when, how and to what extent information about them is collected, used, shared and retained, and to keep a sphere of life free from unwanted observation. In digital and AI systems it is secured by law, such as data protection regimes, and by engineering measures, including encryption, data minimisation, anonymisation, differential privacy and cryptographic proofs, applied across the whole data lifecycle.

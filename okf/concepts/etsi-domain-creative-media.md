@@ -15,7 +15,6 @@ hasPart:
   - urn:ngm:class:authoring-tool
   - urn:ngm:class:asset-management
   - urn:ngm:class:rendering-pipeline
-  - urn:ngm:class:authoring-tool
 requires:
   - urn:ngm:class:content-pipeline
   - urn:ngm:class:creative-tools

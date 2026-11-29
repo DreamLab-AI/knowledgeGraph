@@ -15,6 +15,7 @@ hasPart:
   - urn:ngm:class:inverse-kinematics
   - urn:ngm:class:denavit-hartenberg-parameters
   - urn:ngm:class:jacobian-matrix
+  - urn:ngm:class:rb-0030-jacobian-matrix
 requires:
   - urn:ngm:class:coordinate-transformation
   - urn:ngm:class:rb-0023-degrees-of-freedom
@@ -25,6 +26,8 @@ enables:
   - urn:ngm:class:trajectory-planning
   - urn:ngm:class:robot-programming
   - urn:ngm:class:end-effector
+  - urn:ngm:class:rb-0049-motion-planning
+  - urn:ngm:class:computed-torque-control
 contrastsWith:
   - urn:ngm:class:robot-dynamics
 bridgesTo:
@@ -44,6 +47,9 @@ relatedTo:
   - urn:ngm:class:manipulator
   - urn:ngm:class:humanoid-robot
   - urn:ngm:class:soft-robotics
+  - urn:ngm:class:rb-0022-robot-dynamics
+  - urn:ngm:class:rb-0023-degrees-of-freedom
+  - urn:ngm:class:rb-0031-singularity
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

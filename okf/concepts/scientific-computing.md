@@ -32,7 +32,7 @@ uses:
   - urn:ngm:class:cuda
   - urn:ngm:class:simulation-engine
   - urn:ngm:class:gpu-computing
-  - urn:ngm:class:mpi
+  - urn:ngm:class:message-passing-interface
   - urn:ngm:class:openmp
 relatedTo:
   - urn:ngm:class:data-science

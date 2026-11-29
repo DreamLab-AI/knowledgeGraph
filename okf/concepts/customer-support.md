@@ -3,8 +3,8 @@ okf_version: "0.2"
 type: Class
 title: Customer Support
 resource: urn:ngm:class:customer-support
-domain: ai
-description: "Customer Support is the structured operational function and set of AI-augmented processes through which organisations resolve customer queries, technical faults, billing disputes, and product complaints across telephone, email, live chat, self-service portals, and social messaging channels, increasingly powered by Large Language Models, Retrieval-Augmented Generation architectures, and autonomous "
+domain: artificial-intelligence
+description: Customer support is the organisational function that helps customers resolve questions, faults, billing disputes and complaints after or during a purchase, across telephone, email, chat, messaging and self-service channels. Since the early 2020s it has been reshaped by language-model assistants that answer from a company's knowledge base, act on account records and hand difficult cases to human st
 maturity: established
 quality: 0.9
 is-a:
@@ -21,10 +21,11 @@ requires:
   - urn:ngm:class:crm-integration
   - urn:ngm:class:knowledge-retrieval
   - urn:ngm:class:dialogue-management
-  - urn:ngm:class:crm-systems
+  - urn:ngm:class:crm
   - urn:ngm:class:dialogue-system
   - urn:ngm:class:information-retrieval
   - urn:ngm:class:natural-language-processing
+  - urn:ngm:class:knowledge-base
 enables:
   - urn:ngm:class:workflow-automation
   - urn:ngm:class:question-answering
@@ -33,7 +34,7 @@ enables:
   - urn:ngm:class:document-retrieval
 dependsOn:
   - urn:ngm:class:transformer-architecture
-  - urn:ngm:class:speech-recognition
+  - urn:ngm:class:automatic-speech-recognition
   - urn:ngm:class:named-entity-recognition
   - urn:ngm:class:text-classification
 implements:
@@ -44,15 +45,15 @@ contrastsWith:
   - urn:ngm:class:manual-customer-service
   - urn:ngm:class:unstructured-help-desk
 uses:
-  - urn:ngm:class:chatbots
+  - urn:ngm:class:chatbot
   - urn:ngm:class:dialogue-system
   - urn:ngm:class:information-retrieval
   - urn:ngm:class:large-language-model
   - urn:ngm:class:retrieval-augmented-generation
   - urn:ngm:class:crm
-  - urn:ngm:class:speech-recognition
+  - urn:ngm:class:automatic-speech-recognition
   - urn:ngm:class:intent-recognition
-  - urn:ngm:class:hybrid-retrieval
+  - urn:ngm:class:hybrid-search
   - urn:ngm:class:multimodal-ai-architecture-ai
 supports:
   - urn:ngm:class:human-computer-interaction
@@ -67,10 +68,9 @@ relatedTo:
   - urn:ngm:class:natural-language-processing
   - urn:ngm:class:human-computer-interaction
   - urn:ngm:class:explainable-ai
-  - urn:ngm:class:enterprise-workflow
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:00:54Z"}
 ---
 
 # Customer Support
 
-Customer Support is the structured operational function and set of AI-augmented processes through which organisations resolve customer queries, technical faults, billing disputes, and product complaints across telephone, email, live chat, self-service portals, and social messaging channels, increasingly powered by Large Language Models, Retrieval-Augmented Generation architectures, and autonomous Agentic Workflow systems that automate first-contact resolution while escalating complex edge cases to human agents with full conversational context.
+Customer support is the organisational function that helps customers resolve questions, faults, billing disputes and complaints after or during a purchase, across telephone, email, chat, messaging and self-service channels. Since the early 2020s it has been reshaped by language-model assistants that answer from a company's knowledge base, act on account records and hand difficult cases to human staff, so that quality is judged on resolution rather than on call handling alone.

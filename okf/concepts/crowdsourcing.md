@@ -16,7 +16,7 @@ requires:
   - urn:ngm:class:quality-control
   - urn:ngm:class:reputation-system
 enables:
-  - urn:ngm:class:training
+  - urn:ngm:class:model-training
   - urn:ngm:class:machine-learning
 dependsOn:
   - urn:ngm:class:distributed-computing

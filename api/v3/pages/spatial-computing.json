@@ -9,18 +9,14 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Spatial computing is a computing paradigm in which digital information, computation, and interaction are anchored to and organised within three-dimensional physical or virtual space, enabling humans and machines to engage with data as if it inhabits the real world. It integrates continuous spatial sensing \u2014 through depth cameras, LiDAR, inertial measurement units, and computer vision \u2014 with real-time 3D rendering and multi-modal input (gaze, gesture, voice, touch) to create systems that perceive, reason about, and respond to the user's physical environment. The paradigm subsumes augmented reality, mixed reality, virtual reality, and autonomous spatial agents, unifying them under a common architectural requirement: the continuous, low-latency alignment of digital representations with physical geometry.",
+  "definition": "Spatial computing is a paradigm in which software perceives the three-dimensional space around a user and places digital content, computation and interaction within it. It combines continuous sensing of geometry (cameras, depth sensors, inertial units) with real-time rendering and body-centred input such as gaze, hands and voice, so that virtual objects stay aligned with the physical world. It is delivered through headsets, glasses and other wearable or room-scale devices.",
   "subClassOf": [
-    {
-      "id": "urn:ngm:class:thing",
-      "label": "Thing"
-    },
     {
       "id": "urn:ngm:class:human-computer-interaction",
       "label": "Human Computer Interaction"
@@ -250,8 +246,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",
@@ -356,6 +352,10 @@
   "wikilinks": [],
   "backlinks": [
     {
+      "slug": "3-d-gaussian-splatting",
+      "label": "3D Gaussian Splatting"
+    },
+    {
       "slug": "3-d-generation",
       "label": "3D Generation"
     },
@@ -372,8 +372,8 @@
       "label": "AR Technology"
     },
     {
-      "slug": "apple-mixed-reality-headset",
-      "label": "Apple Mixed Reality Headset"
+      "slug": "apple-vision-pro",
+      "label": "Apple Vision Pro"
     },
     {
       "slug": "ar-display-device",
@@ -384,16 +384,16 @@
       "label": "Assistive Technology Integration"
     },
     {
-      "slug": "audio-signal-processing",
-      "label": "Audio Signal Processing"
-    },
-    {
-      "slug": "augmented-reality-ar",
-      "label": "Augmented Reality (AR)"
+      "slug": "audio-processing",
+      "label": "Audio Processing"
     },
     {
       "slug": "augmented-reality-collaboration",
       "label": "Augmented Reality Collaboration"
+    },
+    {
+      "slug": "augmented-reality",
+      "label": "Augmented Reality"
     },
     {
       "slug": "automatic-speech-recognition",
@@ -418,10 +418,6 @@
     {
       "slug": "control-net",
       "label": "controlnet"
-    },
-    {
-      "slug": "convergence",
-      "label": "Convergence"
     },
     {
       "slug": "convergence",
@@ -510,10 +506,6 @@
     {
       "slug": "forward-kinematics",
       "label": "Forward Kinematics"
-    },
-    {
-      "slug": "gaussian-splatting",
-      "label": "Gaussian Splatting"
     },
     {
       "slug": "geospatial-engine",
@@ -644,8 +636,12 @@
       "label": "Virtual Object Pose"
     },
     {
-      "slug": "virtual-reality-vr",
-      "label": "Virtual Reality (VR)"
+      "slug": "virtual-reality",
+      "label": "Virtual Reality"
+    },
+    {
+      "slug": "visual-fidelity",
+      "label": "Visual Fidelity"
     },
     {
       "slug": "web-xr",
@@ -664,5 +660,72 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://apple.com/newsroom/2024/01/apple-vision-pro-available-in-the-us-on-february-2"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://www.khronos.org/news/press/khronos-releases-openxr-1.1-to-further-streamline-cross-platform-xr-development"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://www.khronos.org/blog/openxr-spatial-entities-extensions-released-for-developer-feedback"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://www.w3.org/standards/history/webxr/"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/webxr/"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.apple.com/newsroom/2025/10/apple-vision-pro-upgraded-with-the-m5-chip-and-dual-knit-band/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.apple.com/newsroom/2025/10/apple-unleashes-m5-the-next-big-leap-in-ai-performance-for-apple-silicon/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://news.samsung.com/us/introducing-galaxy-xr-opening-new-worlds/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://blog.google/products-and-platforms/platforms/android/samsung-galaxy-xr/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://about.fb.com/news/2025/09/meta-ray-ban-display-ai-glasses-emg-wristband/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://dev.idc.com/resource-center/press-releases/xr-market-grew-44-4-in-2025-as-smart-glasses-redefine-the-category/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.idc.com/resource-center/press-releases/global-xr-shipments-rebound-behind-glasses-first-momentum-idc-reports/"
+    }
+  ]
 }

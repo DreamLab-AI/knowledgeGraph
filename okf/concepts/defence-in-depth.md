@@ -4,7 +4,7 @@ type: Class
 title: Defence In Depth
 resource: urn:ngm:class:defence-in-depth
 domain: security
-description: Defence in Depth is a cybersecurity strategy that layers multiple independent security controls such that the failure of any single control does not expose the system to compromise. Originating from military doctrine, it applies redundancy and diversity across physical, technical, and administrative security dimensions. The strategy reduces the probability of successful attack by requiring adversa
+description: Defence in depth is a security strategy that places several independent, mutually reinforcing controls between an adversary and an asset, so that the failure or bypass of any one control does not by itself cause compromise. Taken from military practice into information assurance, it combines people, technology and operations across physical, network, host, application, identity and data layers, wi
 maturity: mature
 quality: 0.62
 is-a:
@@ -12,13 +12,13 @@ is-a:
   - urn:ngm:class:security-architecture
 hasPart:
   - urn:ngm:class:access-control
-  - urn:ngm:class:intrusion-detection-system
+  - urn:ngm:class:intrusion-detection
   - urn:ngm:class:firewall
   - urn:ngm:class:encryption
 requires:
   - urn:ngm:class:security-policy
   - urn:ngm:class:threat-modelling
-  - urn:ngm:class:intrusion-detection-system
+  - urn:ngm:class:intrusion-detection
   - urn:ngm:class:intrusion-detection
 enables:
   - urn:ngm:class:resilience
@@ -49,9 +49,9 @@ relatedTo:
   - urn:ngm:class:cybersecurity
   - urn:ngm:class:network-security
   - urn:ngm:class:access-control
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T23:30:00Z"}
 ---
 
 # Defence In Depth
 
-Defence in Depth is a cybersecurity strategy that layers multiple independent security controls such that the failure of any single control does not expose the system to compromise. Originating from military doctrine, it applies redundancy and diversity across physical, technical, and administrative security dimensions. The strategy reduces the probability of successful attack by requiring adversaries to defeat multiple independent barriers sequentially.
+Defence in depth is a security strategy that places several independent, mutually reinforcing controls between an adversary and an asset, so that the failure or bypass of any one control does not by itself cause compromise. Taken from military practice into information assurance, it combines people, technology and operations across physical, network, host, application, identity and data layers, with the aim of raising an attacker's cost and the chance of detection.

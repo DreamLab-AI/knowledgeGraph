@@ -22,7 +22,7 @@ bridgesTo:
   - urn:ngm:class:trade-finance-automation
   - urn:ngm:class:real-world-asset-tokenisation
 uses:
-  - urn:ngm:class:distributed-ledger-technology
+  - urn:ngm:class:distributed-ledger
   - urn:ngm:class:smart-contract
 supports:
   - urn:ngm:class:liquidity-management

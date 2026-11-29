@@ -13,7 +13,7 @@ requires:
   - urn:ngm:class:residual-connection
   - urn:ngm:class:layer-normalisation
 dependsOn:
-  - urn:ngm:class:transformer
+  - urn:ngm:class:transformer-architecture
   - urn:ngm:class:hyperparameter
 contrastsWith:
   - urn:ngm:class:model-width

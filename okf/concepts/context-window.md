@@ -4,7 +4,7 @@ type: Class
 title: Context Window
 resource: urn:ngm:class:context-window
 domain: artificial-intelligence
-description: The maximum sequence length that a language model can process in a single forward pass, measured in tokens; it determines how much prior context the model can attend to during generation or understanding tasks and directly bounds memory, coherence, and long-range reasoning capabilities.
+description: "A context window is the span of tokens a language model can take into account in a single request: the system prompt, conversation history, retrieved documents, tool results and the text it is generating all count against it. It is a property of a model's architecture, training and serving configuration rather than of its stored knowledge, and it bounds how much working material the model can cond"
 maturity: emerging
 quality: 0.72
 is-a:
@@ -42,9 +42,9 @@ relatedTo:
   - urn:ngm:class:context-engineering
   - urn:ngm:class:lost-in-the-middle-effect
   - urn:ngm:class:model-context-protocol
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Context Window
 
-The maximum sequence length that a language model can process in a single forward pass, measured in tokens; it determines how much prior context the model can attend to during generation or understanding tasks and directly bounds memory, coherence, and long-range reasoning capabilities.
+A context window is the span of tokens a language model can take into account in a single request: the system prompt, conversation history, retrieved documents, tool results and the text it is generating all count against it. It is a property of a model's architecture, training and serving configuration rather than of its stored knowledge, and it bounds how much working material the model can condition on at once. By late 2026 frontier models commonly advertise windows of around one million tokens.

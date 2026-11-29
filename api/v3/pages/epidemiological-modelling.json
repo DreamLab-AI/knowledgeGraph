@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Epidemiological modelling is the use of mathematical and computational models to describe how infectious diseases spread through populations over time. Compartmental models partition a population into states such as susceptible, infected, and recovered, and use differential equations to govern transitions between them, while network and agent-based models capture heterogeneous contact structures. These models inform forecasting, intervention design, and public-health policy.",
+  "definition": "Epidemiological modelling is the use of mathematical and computational models to represent how infectious diseases spread through populations, and to estimate the effect of interventions. Models range from compartmental differential-equation systems that divide a population into disease states, through stochastic and network formulations, to individual-based simulations of synthetic populations. They are fitted to surveillance data and used for forecasting, scenario analysis, vaccination planning and public-health policy.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:computational-modelling",
@@ -40,8 +40,8 @@
         "label": "Differential Equation"
       },
       {
-        "id": "urn:ngm:class:ordinary-differential-equations",
-        "label": "Ordinary Differential Equations"
+        "id": "urn:ngm:class:ordinary-differential-equation",
+        "label": "Ordinary Differential Equation"
       },
       {
         "id": "urn:ngm:class:stochastic-process",
@@ -216,10 +216,6 @@
       {
         "id": "urn:ngm:class:agent-based-modelling",
         "label": "Agent-Based Modelling"
-      },
-      {
-        "id": "urn:ngm:class:differential-equations",
-        "label": "Differential Equation"
       },
       {
         "id": "urn:ngm:class:monte-carlo-simulation",
@@ -403,6 +399,10 @@
         "label": "Computational Fluid Dynamics"
       },
       {
+        "id": "urn:ngm:class:computational-geometry",
+        "label": "Computational Geometry"
+      },
+      {
         "id": "urn:ngm:class:finite-element-analysis",
         "label": "Finite Element Analysis"
       },
@@ -417,13 +417,17 @@
       {
         "id": "urn:ngm:class:numerical-methods",
         "label": "Numerical Methods"
-      },
-      {
-        "id": "urn:ngm:class:system-dynamics",
-        "label": "System Dynamics"
       }
     ],
     "requires": [
+      {
+        "id": "urn:ngm:class:algorithm",
+        "label": "Algorithm"
+      },
+      {
+        "id": "urn:ngm:class:computational-geometry",
+        "label": "Computational Geometry"
+      },
       {
         "id": "urn:ngm:class:discretisation",
         "label": "Discretisation"
@@ -441,20 +445,12 @@
         "label": "Mathematical Optimisation"
       },
       {
-        "id": "urn:ngm:class:computational-model",
-        "label": "Computational Model"
+        "id": "urn:ngm:class:computational-modelling",
+        "label": "Computational Modelling"
       },
       {
         "id": "urn:ngm:class:real-time-computing",
         "label": "Real-Time Computing"
-      },
-      {
-        "id": "urn:ngm:class:computational-infrastructure",
-        "label": "Computational Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:neural-network",
-        "label": "Neural Network"
       }
     ],
     "enables": [
@@ -483,12 +479,12 @@
         "label": "Fluid Simulation"
       },
       {
-        "id": "urn:ngm:class:protein-structure-prediction",
-        "label": "Protein Structure Prediction"
+        "id": "urn:ngm:class:physics-engine",
+        "label": "Physics Engine"
       },
       {
-        "id": "urn:ngm:class:systems-biology",
-        "label": "Systems Biology"
+        "id": "urn:ngm:class:protein-structure-prediction",
+        "label": "Protein Structure Prediction"
       }
     ],
     "dependsOn": [
@@ -527,6 +523,10 @@
     ],
     "implements": [
       {
+        "id": "urn:ngm:class:algorithm",
+        "label": "Algorithm"
+      },
+      {
         "id": "urn:ngm:class:mathematical-optimisation",
         "label": "Mathematical Optimisation"
       },
@@ -553,10 +553,6 @@
       {
         "id": "urn:ngm:class:attention-mechanism",
         "label": "Attention Mechanism"
-      },
-      {
-        "id": "urn:ngm:class:backpropagation",
-        "label": "Backpropagation"
       }
     ],
     "contrastsWith": [
@@ -577,23 +573,27 @@
         "label": "Physical Prototype"
       },
       {
+        "id": "urn:ngm:class:bim-virtual-model",
+        "label": "Building Information Modelling"
+      },
+      {
+        "id": "urn:ngm:class:simulation-modelling",
+        "label": "Simulation Modelling"
+      },
+      {
         "id": "urn:ngm:class:expert-systems",
         "label": "Expert System"
       },
       {
         "id": "urn:ngm:class:rule-based-systems",
         "label": "Rule-Based System"
-      },
-      {
-        "id": "urn:ngm:class:symbolic-ai",
-        "label": "Symbolic AI"
-      },
-      {
-        "id": "urn:ngm:class:pervasive-computing",
-        "label": "Pervasive Computing"
       }
     ],
     "bridgesTo": [
+      {
+        "id": "urn:ngm:class:machine-learning",
+        "label": "Machine Learning"
+      },
       {
         "id": "urn:ngm:class:ai-safety",
         "label": "AI Safety"
@@ -621,13 +621,13 @@
       {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
-      },
-      {
-        "id": "urn:ngm:class:telecollaboration",
-        "label": "Telecollaboration"
       }
     ],
     "uses": [
+      {
+        "id": "urn:ngm:class:algorithm",
+        "label": "Algorithm"
+      },
       {
         "id": "urn:ngm:class:deep-learning",
         "label": "Deep Learning"
@@ -655,13 +655,13 @@
       {
         "id": "urn:ngm:class:scientific-machine-learning",
         "label": "Scientific Machine Learning"
-      },
-      {
-        "id": "urn:ngm:class:transfer-learning",
-        "label": "Transfer Learning"
       }
     ],
     "supports": [
+      {
+        "id": "urn:ngm:class:autonomous-vehicle-testing",
+        "label": "Autonomous Vehicle Testing"
+      },
       {
         "id": "urn:ngm:class:complex-systems",
         "label": "Complex Systems"
@@ -689,10 +689,6 @@
       {
         "id": "urn:ngm:class:differential-equations",
         "label": "Differential Equations"
-      },
-      {
-        "id": "urn:ngm:class:scientific-computing",
-        "label": "Scientific Computing"
       }
     ],
     "standardizedBy": [
@@ -701,8 +697,16 @@
         "label": "SIAM"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:industrial-internet-consortium",
+        "label": "Industrial Internet Consortium"
+      },
+      {
+        "id": "urn:ngm:class:iso-iec-jtc-1",
+        "label": "ISO/IEC JTC 1"
+      },
+      {
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -722,6 +726,10 @@
       }
     ],
     "partOf": [
+      {
+        "id": "urn:ngm:class:simulation",
+        "label": "Simulation"
+      },
       {
         "id": "urn:ngm:class:machine-learning",
         "label": "Machine Learning"
@@ -749,20 +757,20 @@
         "label": "Molecular Dynamics"
       },
       {
+        "id": "urn:ngm:class:perception-system",
+        "label": "Perception System"
+      },
+      {
         "id": "urn:ngm:class:probabilistic-modelling",
         "label": "Probabilistic Modelling"
       },
       {
-        "id": "urn:ngm:class:scientific-machine-learning",
-        "label": "Scientific Machine Learning"
+        "id": "urn:ngm:class:simulation",
+        "label": "Simulation"
       },
       {
-        "id": "urn:ngm:class:stochastic-process",
-        "label": "Stochastic Process"
-      },
-      {
-        "id": "urn:ngm:class:augmented-reality",
-        "label": "Augmented Reality"
+        "id": "urn:ngm:class:spatial-computing",
+        "label": "Spatial Computing"
       }
     ]
   },
@@ -773,16 +781,28 @@
       "label": "Agent-Based Modelling"
     },
     {
-      "slug": "agent-based-models",
-      "label": "Agent-Based Models"
-    },
-    {
       "slug": "computational-modelling",
       "label": "Computational Modelling"
     },
     {
+      "slug": "mathematical-model",
+      "label": "Mathematical Model"
+    },
+    {
+      "slug": "physics-informed-neural-network",
+      "label": "Physics-Informed Neural Network"
+    },
+    {
       "slug": "public-health",
       "label": "Public Health"
+    },
+    {
+      "slug": "social-simulation",
+      "label": "Social Simulation"
+    },
+    {
+      "slug": "systems-biology",
+      "label": "Systems Biology"
     },
     {
       "slug": "time-series-forecasting",
@@ -793,5 +813,82 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1098/rspa.1927.0118"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1007/BF00178324"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2871801/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2270306/"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1038/nature02541"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3816335/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1073/pnas.1912789117"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.imperial.ac.uk/mrc-global-infectious-disease-analysis/disease-areas/covid-19/report-9-impact-of-npis-on-covid-19/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41586-020-2405-7"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.science.org/doi/10.1126/science.abd9338"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.cdc.gov/insight-net/php/about/index.html"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/news/ukhsa-launches-development-programme-for-wastewater-monitoring-techniques-which-could-catch-pandemic-threats-early"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/news/ukhsa-expands-wastewater-surveillance-to-strengthen-early-warning-system-for-dangerous-pathogens"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41586-024-08564-w"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2001.04385v4"
+    }
+  ]
 }

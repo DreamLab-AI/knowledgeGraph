@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Defence in Depth is a cybersecurity strategy that layers multiple independent security controls such that the failure of any single control does not expose the system to compromise. Originating from military doctrine, it applies redundancy and diversity across physical, technical, and administrative security dimensions. The strategy reduces the probability of successful attack by requiring adversaries to defeat multiple independent barriers sequentially.",
+  "definition": "Defence in depth is a security strategy that places several independent, mutually reinforcing controls between an adversary and an asset, so that the failure or bypass of any one control does not by itself cause compromise. Taken from military practice into information assurance, it combines people, technology and operations across physical, network, host, application, identity and data layers, with the aim of raising an attacker's cost and the chance of detection.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:security",
@@ -36,8 +36,8 @@
         "label": "Access Control"
       },
       {
-        "id": "urn:ngm:class:intrusion-detection-system",
-        "label": "Intrusion Detection System"
+        "id": "urn:ngm:class:intrusion-detection",
+        "label": "Intrusion Detection"
       },
       {
         "id": "urn:ngm:class:firewall",
@@ -58,8 +58,8 @@
         "label": "Threat Modelling"
       },
       {
-        "id": "urn:ngm:class:intrusion-detection-system",
-        "label": "Intrusion Detection System"
+        "id": "urn:ngm:class:intrusion-detection",
+        "label": "Intrusion Detection"
       },
       {
         "id": "urn:ngm:class:intrusion-detection",
@@ -248,10 +248,6 @@
         "label": "Incident Response"
       },
       {
-        "id": "urn:ngm:class:intrusion-detection",
-        "label": "Intrusion Detection"
-      },
-      {
         "id": "urn:ngm:class:vulnerability-management",
         "label": "Vulnerability Management"
       },
@@ -274,6 +270,10 @@
       {
         "id": "urn:ngm:class:policy",
         "label": "Policy"
+      },
+      {
+        "id": "urn:ngm:class:regulatory-compliance",
+        "label": "Regulatory Compliance"
       }
     ],
     "requires": [
@@ -478,12 +478,12 @@
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:intrusion-detection-system",
-        "label": "Intrusion Detection System"
+        "id": "urn:ngm:class:intrusion-detection",
+        "label": "Intrusion Detection"
       },
       {
-        "id": "urn:ngm:class:security-information-and-event-management",
-        "label": "Security Information and Event Management"
+        "id": "urn:ngm:class:siem",
+        "label": "SIEM"
       },
       {
         "id": "urn:ngm:class:message-queue",
@@ -570,8 +570,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       },
       {
         "id": "urn:ngm:class:cloud-native-computing-foundation",
@@ -626,13 +626,84 @@
   "wikilinks": [],
   "backlinks": [
     {
-      "slug": "ai-risks",
-      "label": "AI Risks"
+      "slug": "ai-risk",
+      "label": "AI Risk"
+    },
+    {
+      "slug": "process-isolation",
+      "label": "Process Isolation"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://csrc.nist.gov/glossary/term/defense_in_depth"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://doi.org/10.6028/NIST.SP.800-53r5"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://apps.dtic.mil/sti/tr/pdf/ADA606355.pdf"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.govinfo.gov/content/pkg/FR-2011-02-07/html/2011-2580.htm"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://csrc.nist.gov/pubs/sp/800/207/final"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://www.nist.gov/publications/nist-cybersecurity-framework-csf-20"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://www.ncsc.gov.uk/files/NCSC-Cyber-Assessment-Framework-4.0.pdf"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/dir/2022/2555/oj"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/nis-transposition"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/news/commission-refers-ireland-spain-france-and-netherlands-court-justice-failing-transpose-rules"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://bills.parliament.uk/bills/4035/stages"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://www.middlebury.edu/sites/default/files/2025-01/PCI-DSS-v4_0_1.pdf"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.enisa.europa.eu/sites/default/files/2025-06/ENISA_Technical_implementation_guidance_on_cybersecurity_risk_management_measures_version_1.0.pdf"
+    }
+  ]
 }

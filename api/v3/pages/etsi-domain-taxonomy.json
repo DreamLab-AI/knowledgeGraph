@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "The ETSI Domain Taxonomy is a hierarchical classification framework produced by the European Telecommunications Standards Institute for systematically organising AI-related technical specifications, standards, and work items across application domains such as transportation, healthcare, telecommunications, and public safety. It provides a controlled vocabulary and structured ontology enabling consistent referencing of AI standards across ETSI technical committees and supports cross-domain applicability analysis. The taxonomy underpins ETSI's AI standardisation roadmap and aligns with CEN-CENELEC and ISO/IEC JTC 1/SC 42 standardisation activities. As a living classification instrument, it maps broad application sectors down to specific sub-domains, allowing AI systems and standards to receive multiple domain affiliations and enabling gap analysis across the European standardisation ecosystem.",
+  "definition": "The ETSI Domain Taxonomy is a polyhierarchical classification scheme for organising the AI-related deliverables of the European Telecommunications Standards Institute by technical and application domain. It defines domain classes such as AI, data, security and privacy, and identity and trust, plus cross-domain classes for their intersections. Used as a controlled vocabulary, it helps providers, regulators and standards bodies locate the responsible ETSI group and relevant specifications, and supports gap analysis and alignment with European AI regulation.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-governance-and-ethics",
@@ -58,10 +58,6 @@
       {
         "id": "urn:ngm:class:etsi-domain-identity-and-trust",
         "label": "ETSI Domain Identity and Trust"
-      },
-      {
-        "id": "urn:ngm:class:ai-application",
-        "label": "AI Application Domain"
       },
       {
         "id": "urn:ngm:class:domain-classification-hierarchy",
@@ -126,10 +122,6 @@
       {
         "id": "urn:ngm:class:cross-domain-applicability",
         "label": "Cross-Domain Applicability"
-      },
-      {
-        "id": "urn:ngm:class:conformity-assessment",
-        "label": "AI Conformity Assessment"
       },
       {
         "id": "urn:ngm:class:ai-service-classification",
@@ -206,10 +198,6 @@
         "label": "Knowledge Representation"
       },
       {
-        "id": "urn:ngm:class:semantic-web",
-        "label": "Semantic Web"
-      },
-      {
         "id": "urn:ngm:class:controlled-vocabulary",
         "label": "Controlled Vocabulary"
       }
@@ -228,12 +216,8 @@
         "label": "EU AI Act"
       },
       {
-        "id": "urn:ngm:class:harmonised-standards",
-        "label": "Harmonised Standards"
-      },
-      {
-        "id": "urn:ngm:class:eu-ai-act",
-        "label": "EU AI Act"
+        "id": "urn:ngm:class:harmonised-standard",
+        "label": "Harmonised Standard"
       },
       {
         "id": "urn:ngm:class:ai-risk-classification",
@@ -244,10 +228,6 @@
       {
         "id": "urn:ngm:class:etsi",
         "label": "ETSI"
-      },
-      {
-        "id": "urn:ngm:class:iso-iec-jtc-1-sc-42",
-        "label": "ISO/IEC JTC 1/SC 42"
       },
       {
         "id": "urn:ngm:class:iso-iec-jtc-1-sc-42",
@@ -265,10 +245,6 @@
       }
     ],
     "relatedTo": [
-      {
-        "id": "urn:ngm:class:ai-governance-and-ethics",
-        "label": "AI Governance and Ethics"
-      },
       {
         "id": "urn:ngm:class:cen-cenelec",
         "label": "CEN-CENELEC"
@@ -302,8 +278,8 @@
         "label": "Data Governance"
       },
       {
-        "id": "urn:ngm:class:etsi-arf-010",
-        "label": "ETSI ARF 010"
+        "id": "urn:ngm:class:etsi-gr-arf-010",
+        "label": "ETSI GR ARF 010"
       },
       {
         "id": "urn:ngm:class:etsi-gr-arf-007",
@@ -375,10 +351,6 @@
         "label": "AI Ethics"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
-      },
-      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
       },
@@ -397,6 +369,10 @@
       {
         "id": "urn:ngm:class:algorithmic-accountability",
         "label": "Algorithmic Accountability"
+      },
+      {
+        "id": "urn:ngm:class:algorithmic-bias",
+        "label": "Algorithmic Bias"
       }
     ],
     "requires": [
@@ -551,6 +527,10 @@
       {
         "id": "urn:ngm:class:serverless-architecture",
         "label": "Serverless Computing"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -601,8 +581,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -615,8 +595,8 @@
         "label": "AI Governance Framework"
       },
       {
-        "id": "urn:ngm:class:ai-transparency-framework",
-        "label": "Ai Transparency Framework"
+        "id": "urn:ngm:class:transparency",
+        "label": "Transparency"
       },
       {
         "id": "urn:ngm:class:information-retrieval",
@@ -681,11 +661,71 @@
     {
       "slug": "etsi-domain-application-tourism",
       "label": "ETSI Domain Application + Tourism"
+    },
+    {
+      "slug": "etsi-isg-ai",
+      "label": "ETSI ISG AI"
+    },
+    {
+      "slug": "etsi-isg-eni",
+      "label": "ETSI ISG ENI"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://docbox.etsi.org/Workshop/2026/02_ETSIAIDATACONF/S00_KEYNOTES/DAY1_Keynote_ETSI_AI_Data_activities_MUECK_CADZOW.pdf"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.etsi.org/technical-groups/sai/"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://www.etsi.org/deliver/etsi_en/304200_304299/304223/02.01.01_60/en_304223v020101p.pdf"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://www.etsi.org/deliver/etsi_ts/104200_104299/104223/01.01.01_60/ts_104223v010101p.pdf"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74952"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.etsi.org/newsroom/press-releases/2627-etsi-releases-world-leading-standard-for-securing-ai/"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://www.etsi.org/deliver/etsi_tr/104100_104199/104128/01.01.01_60/tr_104128v010101p.pdf"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/ai-act-standardisation"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/navigating-ai-act"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.cencenelec.eu/news-events/news/2026/newsletter/ots-77-etuc/"
+    }
+  ]
 }

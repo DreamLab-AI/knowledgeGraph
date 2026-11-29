@@ -32,7 +32,6 @@ uses:
 partOf:
   - urn:ngm:class:control-system
 relatedTo:
-  - urn:ngm:class:control-system
   - urn:ngm:class:automation
   - urn:ngm:class:cyber-physical-systems
   - urn:ngm:class:digital-twin

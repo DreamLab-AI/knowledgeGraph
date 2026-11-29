@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Education Technology (EdTech) is the systematic application of digital tools, AI-driven systems, data analytics, and immersive platforms to enhance teaching efficacy, personalise learning pathways, and streamline educational administration across formal, informal, and professional learning contexts. Modern EdTech leverages adaptive learning algorithms that adjust content difficulty and pacing to individual learner performance, natural language processing for automated tutoring and essay scoring, and extended-reality environments that create immersive simulations for fields such as medicine, engineering, and the sciences. It bridges pedagogical theory with computational infrastructure, drawing on learning science research to design interventions at scale while grappling with data-privacy obligations and algorithmic-bias risks inherent in learner-profiling systems.",
+  "definition": "Education technology (EdTech) is the design, deployment and evaluation of digital tools and systems that support teaching, learning, assessment and the administration of education. It covers learning management platforms, tutoring and adaptive-practice software, learning analytics, simulation and immersive environments, digital credentials and, since 2023, tutors and assistants built on large language models. It is an applied field, drawing on learning science, computing and standards work, and operates under data-protection, accessibility and safeguarding rules.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-application",
@@ -68,8 +68,12 @@
         "label": "Open Educational Resources"
       },
       {
-        "id": "urn:ngm:class:recommendation-systems",
-        "label": "Recommendation Systems"
+        "id": "urn:ngm:class:recommendation-system",
+        "label": "Recommendation System"
+      },
+      {
+        "id": "urn:ngm:class:virtual-classroom",
+        "label": "Virtual Classroom"
       }
     ],
     "requires": [
@@ -92,6 +96,18 @@
       {
         "id": "urn:ngm:class:machine-learning",
         "label": "Machine Learning"
+      },
+      {
+        "id": "urn:ngm:class:learning-management-system",
+        "label": "Learning Management System"
+      },
+      {
+        "id": "urn:ngm:class:network-infrastructure",
+        "label": "Network Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:digital-identity",
+        "label": "Digital Identity"
       }
     ],
     "enables": [
@@ -100,8 +116,8 @@
         "label": "Personalised Learning"
       },
       {
-        "id": "urn:ngm:class:collaborative-systems-modality-learning",
-        "label": "Collaborative Learning"
+        "id": "urn:ngm:class:collective-learning",
+        "label": "Collective Learning"
       },
       {
         "id": "urn:ngm:class:remote-education",
@@ -118,6 +134,14 @@
       {
         "id": "urn:ngm:class:scalable-education",
         "label": "Scalable Education"
+      },
+      {
+        "id": "urn:ngm:class:immersive-learning",
+        "label": "Immersive Learning"
+      },
+      {
+        "id": "urn:ngm:class:skills-assessment",
+        "label": "Skills Assessment"
       }
     ],
     "dependsOn": [
@@ -194,6 +218,18 @@
       {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning",
+        "label": "Machine Learning"
+      },
+      {
+        "id": "urn:ngm:class:natural-language-processing",
+        "label": "Natural Language Processing"
+      },
+      {
+        "id": "urn:ngm:class:data-governance",
+        "label": "Data Governance"
       }
     ],
     "uses": [
@@ -210,12 +246,12 @@
         "label": "Immersive Learning"
       },
       {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       },
       {
-        "id": "urn:ngm:class:recommendation-systems",
-        "label": "Recommendation Systems"
+        "id": "urn:ngm:class:recommendation-system",
+        "label": "Recommendation System"
       },
       {
         "id": "urn:ngm:class:computer-vision",
@@ -232,6 +268,26 @@
       {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
+      },
+      {
+        "id": "urn:ngm:class:virtual-reality",
+        "label": "Virtual Reality"
+      },
+      {
+        "id": "urn:ngm:class:augmented-reality",
+        "label": "Augmented Reality"
+      },
+      {
+        "id": "urn:ngm:class:simulation",
+        "label": "Simulation"
+      },
+      {
+        "id": "urn:ngm:class:artificial-intelligence",
+        "label": "Artificial Intelligence"
+      },
+      {
+        "id": "urn:ngm:class:adaptive-learning",
+        "label": "Adaptive Learning"
       }
     ],
     "supports": [
@@ -303,6 +359,22 @@
       {
         "id": "urn:ngm:class:human-computer-interaction",
         "label": "Human-Computer Interaction"
+      },
+      {
+        "id": "urn:ngm:class:metaverse-technology",
+        "label": "Metaverse Technology"
+      },
+      {
+        "id": "urn:ngm:class:extended-reality",
+        "label": "Extended Reality"
+      },
+      {
+        "id": "urn:ngm:class:accessibility",
+        "label": "Accessibility"
+      },
+      {
+        "id": "urn:ngm:class:digital-twin",
+        "label": "Digital Twin"
       }
     ]
   },
@@ -436,19 +508,32 @@
       }
     ]
   },
-  "wikilinks": [],
+  "wikilinks": [
+    {
+      "slug": "metaverse-technology",
+      "label": "Metaverse Technology"
+    }
+  ],
   "backlinks": [
     {
       "slug": "ai-companies",
       "label": "AI Companies"
     },
     {
+      "slug": "ai-group-formation",
+      "label": "AI Group Formation"
+    },
+    {
       "slug": "adaptive-learning",
       "label": "Adaptive Learning"
     },
     {
-      "slug": "chatbots",
-      "label": "Chatbots"
+      "slug": "bayesian-knowledge-tracing",
+      "label": "Bayesian Knowledge Tracing"
+    },
+    {
+      "slug": "chatbot",
+      "label": "Chatbot"
     },
     {
       "slug": "cognitive-ai",
@@ -463,17 +548,179 @@
       "label": "Corporate Training"
     },
     {
+      "slug": "education-and-ai",
+      "label": "Education and AI"
+    },
+    {
+      "slug": "ieee-ltsc",
+      "label": "IEEE LTSC"
+    },
+    {
+      "slug": "immersive-learning",
+      "label": "Immersive Learning"
+    },
+    {
+      "slug": "learning-analytics",
+      "label": "Learning Analytics"
+    },
+    {
+      "slug": "learning-component",
+      "label": "Learning Component"
+    },
+    {
+      "slug": "learning-management-system",
+      "label": "Learning Management System"
+    },
+    {
+      "slug": "learning-module",
+      "label": "Learning Module"
+    },
+    {
+      "slug": "learning-resources",
+      "label": "Learning Resources"
+    },
+    {
       "slug": "real-time-translation",
       "label": "Real-time Translation"
     },
     {
       "slug": "speech-and-voice",
       "label": "Speech and Voice"
+    },
+    {
+      "slug": "traditional-classroom-instruction",
+      "label": "Traditional Classroom Instruction"
+    },
+    {
+      "slug": "virtual-field-trip",
+      "label": "Virtual Field Trip"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://proceedings.neurips.cc/paper/2015/hash/bac9162b47c56fc8a4d2a519803d51b3-Abstract.html"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://journals.sagepub.com/doi/10.3102/0013189X013006004"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.britannica.com/topic/PLATO-education-system"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://www.adlnet.gov/assets/uploads/Bridging%20the%20SCORM%20and%20xAPI%20Gap%20-%20the%20Role%20of%20cmi5.pdf"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://iblnews.org/story/duolingo-and-khan-academy-are-integrating-the-gpt-4-model-into-their-offer"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://www.1edtech.org/standards/lti"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://www.1edtech.org/specifications"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://standards.ieee.org/ieee/9274.1.1/7321/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit/feedback?x-craft-live-preview=06199e572978594ac59a18f58491f3e2a6c22289f9eff8edf32b1352e30ea75fueglttxzna"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://ar5iv.labs.arxiv.org/html/2304.02819"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.jisc.ac.uk/reports/student-perceptions-of-ai-2025"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1422600/"
+    },
+    {
+      "id": "13",
+      "rel": "standard",
+      "resource": "https://static.daad.de/media/daad_de/der-daad/was-wir-tun/digitalisierung/digital_regulars_apr_2024_v3.pdf"
+    },
+    {
+      "id": "14",
+      "rel": "standard",
+      "resource": "https://www.gov.uk/guidance/accessibility-requirements-for-public-sector-websites-and-apps"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://eric.ed.gov/?id=EJ999451"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://educationendowmentfoundation.org.uk/projects-and-evaluation/research-agenda-themes-priority-areas/research-agenda-theme-edtech"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://eric.ed.gov/?id=EJ1024233"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41598-025-97652-6"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2512.23633"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/publications/generative-artificial-intelligence-in-education/generative-artificial-intelligence-ai-in-education"
+    },
+    {
+      "id": "21",
+      "rel": "standard",
+      "resource": "https://www.gov.uk/government/publications/generative-ai-product-safety-standards/generative-ai-product-safety-standards"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/childrens-information/childrens-code-guidance-and-resources/children-s-code-strategy-progress-update-august-2026/our-wider-childrens-work/"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://ico.org.uk/about-the-ico/what-we-do/legislation-we-cover/data-use-and-access-act-2025/the-data-use-and-access-act-2025-duaa-summary-of-the-changes/data-protection/"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    }
+  ]
 }

@@ -4,7 +4,7 @@ type: Class
 title: Remote Pair Programming
 resource: urn:ngm:class:remote-pair-programming
 domain: distributed-collaboration
-description: Remote Pair Programming is a synchronous collaborative software-development practice in which two developers—one acting as driver (typing) and one as navigator (reviewing, guiding, strategising)—share a single logical programming environment across geographically separated workstations, communica...
+description: Remote pair programming is a software-development practice in which two programmers work on the same code at the same time from different locations. One writes (the driver) while the other reviews, questions and plans (the navigator), and they swap roles regularly. It is the distributed form of the pairing practice popularised by Extreme Programming and relies on shared editors, screen sharing and
 maturity: established
 quality: 0.52
 is-a:
@@ -25,10 +25,9 @@ hasPart:
   - urn:ngm:class:cursor-synchronisation
   - urn:ngm:class:role-rotation-protocol
 requires:
-  - urn:ngm:class:real-time-collaborative-editing
+  - urn:ngm:class:collaborative-editing
   - urn:ngm:class:communication-protocol
   - urn:ngm:class:video-conferencing
-  - urn:ngm:class:real-time-collaborative-editing
   - urn:ngm:class:stable-network-connection
   - urn:ngm:class:shared-development-environment
 enables:
@@ -75,7 +74,6 @@ supports:
   - urn:ngm:class:pair-rotation-scheduling
 standardizedBy:
   - urn:ngm:class:extreme-programming
-  - urn:ngm:class:extreme-programming
   - urn:ngm:class:agile-manifesto-2001
   - urn:ngm:class:team-topologies-skelton-pais-2019
 relatedTo:
@@ -86,9 +84,9 @@ relatedTo:
   - urn:ngm:class:knowledge-transfer
   - urn:ngm:class:mob-programming
   - urn:ngm:class:github-copilot
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:09:53Z"}
 ---
 
 # Remote Pair Programming
 
-Remote Pair Programming is a synchronous collaborative software-development practice in which two developers—one acting as driver (typing) and one as navigator (reviewing, guiding, strategising)—share a single logical programming environment across geographically separated workstations, communica...
+Remote pair programming is a software-development practice in which two programmers work on the same code at the same time from different locations. One writes (the driver) while the other reviews, questions and plans (the navigator), and they swap roles regularly. It is the distributed form of the pairing practice popularised by Extreme Programming and relies on shared editors, screen sharing and live audio to recreate sitting at one machine.

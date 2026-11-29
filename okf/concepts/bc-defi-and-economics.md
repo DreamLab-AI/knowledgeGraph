@@ -10,7 +10,7 @@ quality: 0.8
 is-a:
   - urn:ngm:class:blockchain
 hasPart:
-  - urn:ngm:class:decentralized-finance-de-fi
+  - urn:ngm:class:decentralised-finance
   - urn:ngm:class:automated-market-maker
   - urn:ngm:class:liquidity-pool
   - urn:ngm:class:yield-farming

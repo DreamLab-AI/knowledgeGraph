@@ -14,7 +14,7 @@ enables:
   - urn:ngm:class:augmented-reality
 uses:
   - urn:ngm:class:spatial-ai
-  - urn:ngm:class:slam
+  - urn:ngm:class:simultaneous-localisation-and-mapping
   - urn:ngm:class:sensor-technology
 partOf:
   - urn:ngm:class:spatial-computing

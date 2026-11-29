@@ -37,12 +37,7 @@
     "supports": [],
     "standardizedBy": [],
     "partOf": [],
-    "relatedTo": [
-      {
-        "id": "urn:ngm:class:space-life-sciences",
-        "label": "Space Life Sciences"
-      }
-    ]
+    "relatedTo": []
   },
   "inferredSuperClasses": [
     {

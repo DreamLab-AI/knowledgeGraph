@@ -27,7 +27,7 @@ dependsOn:
   - urn:ngm:class:digital-wallet
 bridgesTo:
   - urn:ngm:class:central-bank-digital-currency
-  - urn:ngm:class:distributed-ledger-technology
+  - urn:ngm:class:distributed-ledger
 uses:
   - urn:ngm:class:automated-market-maker
   - urn:ngm:class:smart-contract

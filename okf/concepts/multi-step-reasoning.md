@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Multi-Step Reasoning
 resource: urn:ngm:class:multi-step-reasoning
-domain: ai
+domain: artificial-intelligence
 description: Multi-step reasoning is the capacity of an AI system to solve problems that require chaining several intermediate inferences, rather than mapping an input directly to an answer in a single step. It encompasses decomposing a problem into sub-problems, maintaining and updating intermediate state, and composing partial results into a final solution. In large language models it is elicited through cha
 maturity: emerging
 quality: 0.72
@@ -28,7 +28,7 @@ bridgesTo:
   - urn:ngm:class:automated-reasoning
 uses:
   - urn:ngm:class:chain-of-thought
-  - urn:ngm:class:chain-of-thought-prompting
+  - urn:ngm:class:chain-of-thought
   - urn:ngm:class:tree-of-thoughts
   - urn:ngm:class:tool-use
 partOf:

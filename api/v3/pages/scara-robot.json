@@ -138,11 +138,6 @@
       "slug": "industrial-automation"
     },
     {
-      "id": "urn:ngm:class:technology-domain",
-      "label": "Technology Domain",
-      "slug": "technology-domain"
-    },
-    {
       "id": "urn:ngm:class:infra-computing-and-cloud",
       "label": "Computing and Cloud",
       "slug": "infra-computing-and-cloud"
@@ -260,16 +255,16 @@
         "label": "Safety Standard"
       },
       {
-        "id": "urn:ngm:class:safety-standards",
-        "label": "Safety Standards"
-      },
-      {
         "id": "urn:ngm:class:formal-verification",
         "label": "Formal Verification"
       },
       {
         "id": "urn:ngm:class:functional-safety",
         "label": "Functional Safety"
+      },
+      {
+        "id": "urn:ngm:class:real-time-computing",
+        "label": "Real-Time Computing"
       }
     ],
     "enables": [

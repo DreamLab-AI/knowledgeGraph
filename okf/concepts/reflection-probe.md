@@ -9,7 +9,7 @@ maturity: emerging
 quality: 0.35
 is-a:
   - urn:ngm:class:sc-display-and-rendering
-  - urn:ngm:class:render-pipeline
+  - urn:ngm:class:rendering-pipeline
 hasPart:
   - urn:ngm:class:scene-management
 enables:

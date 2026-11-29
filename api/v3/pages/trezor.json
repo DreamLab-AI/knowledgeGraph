@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Trezor is a line of hardware wallets developed by SatoshiLabs that store cryptocurrency private keys in a tamper-resistant, air-gapped physical device, preventing key exposure to internet-connected hosts. Transactions are signed entirely within the secure element of the device, meaning the private key never leaves the hardware even during active use. Trezor devices implement BIP32 hierarchical deterministic (HD) wallet derivation, BIP39 mnemonic seed phrases, and BIP44 multi-account structures, making them a foundational reference implementation for open-source hardware wallet design. As a mature consumer product launched in 2014, Trezor represents the established category of cold-storage self-custody devices that underpin non-custodial asset management in decentralised finance.",
+  "definition": "Trezor is a family of hardware wallets made by the Czech company SatoshiLabs, first shipped in 2014 and widely described as the first commercial cryptocurrency hardware wallet. A Trezor generates and holds the private keys for a user's coins on a dedicated device and signs transactions internally, so that signing keys never reach a connected computer. Its firmware is published as open source, and the current range is the Safe series, led by the Bluetooth-enabled Safe 7.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:cold-storage",
@@ -52,10 +52,6 @@
       {
         "id": "urn:ngm:class:usb-interface",
         "label": "USB Interface"
-      },
-      {
-        "id": "urn:ngm:class:bip39",
-        "label": "BIP39"
       }
     ],
     "enables": [
@@ -84,10 +80,6 @@
       {
         "id": "urn:ngm:class:elliptic-curve-cryptography",
         "label": "Elliptic Curve Cryptography"
-      },
-      {
-        "id": "urn:ngm:class:key-derivation-function",
-        "label": "Key Derivation"
       }
     ],
     "implements": [
@@ -169,15 +161,11 @@
         "label": "Key Management"
       },
       {
-        "id": "urn:ngm:class:cryptographic-signing",
-        "label": "Cryptographic Signing"
+        "id": "urn:ngm:class:cryptographic-signature",
+        "label": "Cryptographic Signature"
       },
       {
         "id": "urn:ngm:class:wallet-connect",
-        "label": "WalletConnect"
-      },
-      {
-        "id": "urn:ngm:class:walletconnect",
         "label": "WalletConnect"
       }
     ]
@@ -291,12 +279,8 @@
         "label": "Digital Asset ETF"
       },
       {
-        "id": "urn:ngm:class:institutional-digital-asset-custody",
-        "label": "Institutional Digital Asset Custody"
-      },
-      {
-        "id": "urn:ngm:class:tokenised-real-world-assets",
-        "label": "Tokenised Real World Assets"
+        "id": "urn:ngm:class:real-world-asset",
+        "label": "Real World Asset"
       },
       {
         "id": "urn:ngm:class:asset-transfer",
@@ -305,6 +289,10 @@
       {
         "id": "urn:ngm:class:regulatory-compliance",
         "label": "Regulatory Compliance"
+      },
+      {
+        "id": "urn:ngm:class:blockchain-provenance",
+        "label": "Blockchain Provenance"
       }
     ],
     "dependsOn": [
@@ -313,8 +301,8 @@
         "label": "Access Control"
       },
       {
-        "id": "urn:ngm:class:cryptographic-key-pair",
-        "label": "Cryptographic Key Pair"
+        "id": "urn:ngm:class:key-pair",
+        "label": "Key Pair"
       }
     ],
     "contrastsWith": [
@@ -337,6 +325,14 @@
       {
         "id": "urn:ngm:class:non-custodial-wallet",
         "label": "Non-Custodial Wallet"
+      },
+      {
+        "id": "urn:ngm:class:centralised-database",
+        "label": "Centralised Database"
+      },
+      {
+        "id": "urn:ngm:class:traditional-financial-system",
+        "label": "Traditional Financial System"
       }
     ],
     "bridgesTo": [
@@ -409,8 +405,8 @@
     ],
     "supports": [
       {
-        "id": "urn:ngm:class:multisignature-wallets",
-        "label": "Multisignature Wallets"
+        "id": "urn:ngm:class:multi-signature-wallet",
+        "label": "Multi-Signature Wallet"
       },
       {
         "id": "urn:ngm:class:partially-signed-bitcoin-transaction",
@@ -431,12 +427,16 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:mi-ca-regulation",
+        "id": "urn:ngm:class:mi-ca",
         "label": "MiCA Regulation"
       },
       {
         "id": "urn:ngm:class:occ-interpretive-letter",
         "label": "OCC Interpretive Letter"
+      },
+      {
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
       }
     ],
     "partOf": [
@@ -463,8 +463,8 @@
         "label": "Bitcoin Network"
       },
       {
-        "id": "urn:ngm:class:decentralized-finance-de-fi",
-        "label": "Decentralized Finance (DeFi)"
+        "id": "urn:ngm:class:decentralised-finance",
+        "label": "Decentralised Finance"
       },
       {
         "id": "urn:ngm:class:digital-asset-exchange",
@@ -536,5 +536,92 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://github.com/bitcoin/bips/blob/master/bip-0032.mediawiki"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://github.com/bitcoin/bips/blob/master/bip-0044.mediawiki"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://trezor.io/company"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://trezor.io/guides/trezor-devices/trezor-fundamentals/trezor-fundamentals"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://github.com/satoshilabs/slips/blob/master/slip-0039.md"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://bitcoinwiki.org/wiki/Trezor_Wallet"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://walletinsights.io/en/hardware-wallets/trezor/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://trezor.io/trezor-safe-7"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://trezor.io/learn/security-privacy/how-trezor-keeps-you-safe/security-safety-in-trezor"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://trezor.io/guides/trezor-devices/trezor-safe-7/trezor-safe-7-faqs"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://trezor.io/guides/trezor-devices/trezor-safe-7/going-quantum-our-choices-for-trezor-safe-7-s-quantum-readiness"
+    },
+    {
+      "id": "13",
+      "rel": "standard",
+      "resource": "https://github.com/satoshilabs/slips/blob/master/slip-0016.md"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://blog.kraken.com/product/security/kraken-identifies-critical-flaw-in-trezor-hardware-wallets"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://donjon.ledger.com/blog/tropic01-laser-fault-injection/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://trezor.io/blog/news/Trezor-response-TROPIC01-chip-disclosure-no-impact-to-your-funds"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.bleepingcomputer.com/news/security/trezors-support-platform-abused-in-crypto-theft-phishing-attacks/"
+    }
+  ]
 }

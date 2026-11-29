@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:lcr-swarm/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "The European Union's Artificial Intelligence Act (Regulation (EU) 2024/1689), the world's first comprehensive horizontal legal framework for artificial intelligence, which classifies AI systems into risk tiers \u2014 unacceptable, high, limited and minimal \u2014 and imposes proportionate obligations on providers and deployers, including conformity assessment, data governance, transparency, human oversight, robustness and post-market monitoring, with extraterritorial reach over any system placed on the EU market and penalties of up to 7% of global annual turnover.",
+  "definition": "The EU AI Act is Regulation (EU) 2024/1689, the European Union's binding, economy-wide law on artificial intelligence. It sorts AI systems by risk to health, safety and fundamental rights, prohibits a short list of practices, imposes pre-market and lifecycle duties on high-risk systems, sets transparency rules for certain systems, and creates a separate regime for general-purpose AI models. Its scope reaches providers outside the Union whose systems are placed on the EU market or whose outputs are used there.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:regulation",
@@ -42,10 +42,6 @@
       {
         "id": "urn:ngm:class:general-purpose-ai-model",
         "label": "General Purpose AI Model"
-      },
-      {
-        "id": "urn:ngm:class:ai-office",
-        "label": "EU AI Office"
       },
       {
         "id": "urn:ngm:class:ai-office",
@@ -227,8 +223,8 @@
         "label": "Enforcement"
       },
       {
-        "id": "urn:ngm:class:regulatory-frameworks",
-        "label": "Regulatory Frameworks"
+        "id": "urn:ngm:class:regulatory-framework",
+        "label": "Regulatory Framework"
       },
       {
         "id": "urn:ngm:class:rule-making",
@@ -247,12 +243,12 @@
         "label": "AI Ethics"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
-      },
-      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
+      },
+      {
+        "id": "urn:ngm:class:ai-regulation",
+        "label": "AI Regulation"
       }
     ],
     "requires": [
@@ -303,16 +299,16 @@
         "label": "Systemic Risk Management"
       },
       {
-        "id": "urn:ngm:class:ai-transparency-framework",
-        "label": "AI Transparency"
-      },
-      {
         "id": "urn:ngm:class:algorithmic-accountability",
         "label": "Algorithmic Accountability"
       },
       {
         "id": "urn:ngm:class:public-trust-in-ai",
         "label": "Public Trust in AI"
+      },
+      {
+        "id": "urn:ngm:class:transparency",
+        "label": "AI Transparency"
       },
       {
         "id": "urn:ngm:class:collective-action",
@@ -431,6 +427,10 @@
       {
         "id": "urn:ngm:class:regulatory-sandbox",
         "label": "Regulatory Sandboxes"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -489,8 +489,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -533,8 +533,8 @@
         "label": "AI Governance Framework"
       },
       {
-        "id": "urn:ngm:class:ai-transparency-framework",
-        "label": "Ai Transparency Framework"
+        "id": "urn:ngm:class:corporate-governance",
+        "label": "Corporate Governance"
       }
     ]
   },
@@ -566,8 +566,8 @@
       "label": "AI Agent"
     },
     {
-      "slug": "ai-agents",
-      "label": "ai agents"
+      "slug": "ai-alignment",
+      "label": "AI Alignment"
     },
     {
       "slug": "ai-audit",
@@ -644,10 +644,6 @@
     {
       "slug": "ai-risk",
       "label": "AI Risk"
-    },
-    {
-      "slug": "ai-risks",
-      "label": "AI Risks"
     },
     {
       "slug": "ai-safety-research",
@@ -754,10 +750,6 @@
       "label": "Ai Origin Declaration"
     },
     {
-      "slug": "ai-transparency-framework",
-      "label": "Ai Transparency Framework"
-    },
-    {
       "slug": "algorithmic-accountability",
       "label": "Algorithmic Accountability"
     },
@@ -772,10 +764,6 @@
     {
       "slug": "algorithmic-transparency-reports",
       "label": "Algorithmic Transparency Reports"
-    },
-    {
-      "slug": "alignment",
-      "label": "Alignment"
     },
     {
       "slug": "arc-face",
@@ -796,6 +784,10 @@
     {
       "slug": "asia-pacific-regulation",
       "label": "Asia Pacific Regulation"
+    },
+    {
+      "slug": "attribution",
+      "label": "Attribution"
     },
     {
       "slug": "authorised-representative",
@@ -894,6 +886,10 @@
       "label": "creative tools"
     },
     {
+      "slug": "credit-scoring",
+      "label": "Credit Scoring"
+    },
+    {
       "slug": "crew-ai",
       "label": "CrewAI"
     },
@@ -934,8 +930,16 @@
       "label": "Digital Society Surveillance"
     },
     {
+      "slug": "distribution-shift",
+      "label": "Distribution Shift"
+    },
+    {
       "slug": "diversity-non-discrimination-and-fairness",
       "label": "Diversity, Non-Discrimination, and Fairness"
+    },
+    {
+      "slug": "etsi-isg-ai",
+      "label": "ETSI ISG AI"
     },
     {
       "slug": "eu-ai-act-regulatory-instrument-article-53",
@@ -950,20 +954,40 @@
       "label": "Empathetic AI"
     },
     {
+      "slug": "enforcement",
+      "label": "Enforcement"
+    },
+    {
       "slug": "ethical-review-process",
       "label": "Ethical Review Process"
+    },
+    {
+      "slug": "face-detection",
+      "label": "Face Detection"
     },
     {
       "slug": "governance-structure",
       "label": "Governance Structure"
     },
     {
+      "slug": "healthcare-triage",
+      "label": "Healthcare Triage"
+    },
+    {
       "slug": "human-rights",
       "label": "Human Rights"
     },
     {
+      "slug": "human-authored-content",
+      "label": "Human-Authored Content"
+    },
+    {
       "slug": "hyper-personalisation",
       "label": "Hyper personalisation"
+    },
+    {
+      "slug": "ieee-p2976-xai",
+      "label": "IEEE P2976 (XAI)"
     },
     {
       "slug": "inpainting",
@@ -974,12 +998,24 @@
       "label": "Jailbreaking"
     },
     {
-      "slug": "llm-application-frameworks",
-      "label": "LLM Application Frameworks"
+      "slug": "knowledge-work-augmentation",
+      "label": "Knowledge Work Augmentation"
+    },
+    {
+      "slug": "llm-application-framework",
+      "label": "LLM Application Framework"
+    },
+    {
+      "slug": "liability",
+      "label": "Liability"
     },
     {
       "slug": "ms-phi-models",
       "label": "MS Phi models"
+    },
+    {
+      "slug": "manual-control",
+      "label": "Manual Control"
     },
     {
       "slug": "model-card",
@@ -994,8 +1030,20 @@
       "label": "Music and Audio"
     },
     {
+      "slug": "online-safety",
+      "label": "Online Safety"
+    },
+    {
+      "slug": "opaque-ai",
+      "label": "Opaque AI"
+    },
+    {
       "slug": "policy-enforcement",
       "label": "Policy Enforcement"
+    },
+    {
+      "slug": "post-market-monitoring",
+      "label": "Post-Market Monitoring"
     },
     {
       "slug": "privacy-and-data-governance",
@@ -1010,6 +1058,10 @@
       "label": "Proprietary AI Video"
     },
     {
+      "slug": "proprietary-ai",
+      "label": "Proprietary AI"
+    },
+    {
       "slug": "proprietary-image-generation",
       "label": "Proprietary Image Generation"
     },
@@ -1022,12 +1074,16 @@
       "label": "Recurrent Neural Network"
     },
     {
-      "slug": "redress-procedure",
-      "label": "Redress Procedure"
+      "slug": "redress-mechanism",
+      "label": "Redress Mechanism"
     },
     {
       "slug": "regulatory-compliance",
       "label": "Regulatory Compliance"
+    },
+    {
+      "slug": "response-generation",
+      "label": "Response Generation"
     },
     {
       "slug": "risk-assessment",
@@ -1042,6 +1098,14 @@
       "label": "Safety and alignment"
     },
     {
+      "slug": "sandboxing",
+      "label": "Sandboxing"
+    },
+    {
+      "slug": "shadow-it",
+      "label": "Shadow IT"
+    },
+    {
       "slug": "singularity",
       "label": "Singularity"
     },
@@ -1052,6 +1116,18 @@
     {
       "slug": "stakeholder-engagement-in-ai",
       "label": "Stakeholder Engagement in AI"
+    },
+    {
+      "slug": "supervised-automation",
+      "label": "Supervised Automation"
+    },
+    {
+      "slug": "synthid",
+      "label": "SynthID"
+    },
+    {
+      "slug": "technology-policy",
+      "label": "Technology Policy"
     },
     {
       "slug": "terminal-coding-agents",
@@ -1070,25 +1146,125 @@
       "label": "Training and fine tuning"
     },
     {
-      "slug": "transformer",
-      "label": "Transformer"
+      "slug": "transformer-architecture",
+      "label": "Transformer Architecture"
     },
     {
       "slug": "transparency-obligation",
       "label": "Transparency Obligation"
     },
     {
+      "slug": "transparency",
+      "label": "Transparency"
+    },
+    {
       "slug": "trust-and-safety",
       "label": "Trust and Safety"
     },
     {
-      "slug": "trustworthy-ai-framework",
-      "label": "Trustworthy AI Framework"
+      "slug": "trustworthy-ai",
+      "label": "trustworthy ai"
+    },
+    {
+      "slug": "unregulated-deployment",
+      "label": "Unregulated Deployment"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1910754"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.consilium.europa.eu/en/press/press-releases/2026/06/29/artificial-intelligence-council-gives-final-green-light-to-simplify-and-streamline-rules/"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.nicfab.eu/en/posts/digital-omnibus-ai-official-journal/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/faq/when-does-enforcement-start"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/code-practice-ai-generated-content"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/general-purpose-ai-models-ai-act-questions-answers"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/guidelines-gpai-providers"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://ai-act-service-desk.ec.europa.eu/en/faq"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/ai-act-standardisation"
+    },
+    {
+      "id": "14",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/dec_impl/2026/2274/oj/eng"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://interoperable-europe.ec.europa.eu/collection/ai-public-sector/ai-standards-and-tools"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://ec.europa.eu/transparency/expert-groups-register/core/api/front/document/134542/download"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/faq/commissions-enforcement-powers-related-ai-act-obligations-providers-most-advanced-models"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://1businessworld.com/ai-center/ai-act-harmonised-standards-tracker/"
+    }
+  ]
 }

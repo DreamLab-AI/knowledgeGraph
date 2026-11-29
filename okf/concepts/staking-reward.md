@@ -22,7 +22,7 @@ dependsOn:
   - urn:ngm:class:validator-node
 uses:
   - urn:ngm:class:staking
-  - urn:ngm:class:token-economics
+  - urn:ngm:class:tokenomics
 supports:
   - urn:ngm:class:economic-mechanism
 partOf:

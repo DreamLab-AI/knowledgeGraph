@@ -41,7 +41,6 @@ supports:
 partOf:
   - urn:ngm:class:knowledge-management
   - urn:ngm:class:data-governance
-  - urn:ngm:class:knowledge-management
 relatedTo:
   - urn:ngm:class:knowledge-management
   - urn:ngm:class:ontology-engineering

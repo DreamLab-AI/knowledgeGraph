@@ -11,7 +11,7 @@ is-a:
   - urn:ngm:class:robo-actuation-and-control
   - urn:ngm:class:robot-kinematics
 requires:
-  - urn:ngm:class:rb-0021-robot-kinematics
+  - urn:ngm:class:robot-kinematics
 enables:
   - urn:ngm:class:rb-0055-velocity-control
   - urn:ngm:class:rb-0049-motion-planning

@@ -115,8 +115,8 @@
         "label": "RFC 8032"
       },
       {
-        "id": "urn:ngm:class:internet-engineering-task-force",
-        "label": "Internet Engineering Task Force"
+        "id": "urn:ngm:class:ietf",
+        "label": "IETF"
       }
     ],
     "partOf": [],
@@ -149,9 +149,9 @@
   },
   "inferredSuperClasses": [
     {
-      "id": "urn:ngm:class:asymmetric-cryptography",
-      "label": "Asymmetric Cryptography",
-      "slug": "asymmetric-cryptography"
+      "id": "urn:ngm:class:asymmetric-encryption",
+      "label": "Asymmetric Encryption",
+      "slug": "asymmetric-encryption"
     },
     {
       "id": "urn:ngm:class:authentication-mechanism",
@@ -242,7 +242,7 @@
   "inheritedRelations": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:cryptographic-signing",
+        "id": "urn:ngm:class:cryptographic-signature",
         "label": "Signing Algorithm"
       },
       {
@@ -266,18 +266,30 @@
         "label": "Public Key"
       },
       {
-        "id": "urn:ngm:class:signature-value",
-        "label": "Signature Value"
+        "id": "urn:ngm:class:signature-algorithm",
+        "label": "Signature Algorithm"
       },
       {
-        "id": "urn:ngm:class:verification-algorithm",
-        "label": "Verification Algorithm"
+        "id": "urn:ngm:class:signature-value",
+        "label": "Signature Value"
       }
     ],
     "requires": [
       {
+        "id": "urn:ngm:class:asymmetric-encryption",
+        "label": "Asymmetric Encryption"
+      },
+      {
+        "id": "urn:ngm:class:certificate-authority",
+        "label": "Certificate Authority"
+      },
+      {
         "id": "urn:ngm:class:computational-hardness-assumption",
         "label": "Computational Hardness Assumption"
+      },
+      {
+        "id": "urn:ngm:class:cryptographic-hash-function",
+        "label": "Cryptographic Hash Function"
       },
       {
         "id": "urn:ngm:class:hash-function",
@@ -292,20 +304,8 @@
         "label": "Cryptographically Secure Random Number Generator"
       },
       {
-        "id": "urn:ngm:class:trusted-key-distribution",
-        "label": "Trusted Key Distribution"
-      },
-      {
-        "id": "urn:ngm:class:random-number-generation",
-        "label": "Random Number Generation"
-      },
-      {
-        "id": "urn:ngm:class:trapdoor-function",
-        "label": "Trapdoor Function"
-      },
-      {
-        "id": "urn:ngm:class:cryptographic-keys",
-        "label": "Cryptographic Keys"
+        "id": "urn:ngm:class:signature-algorithm",
+        "label": "Signature Algorithm"
       }
     ],
     "enables": [
@@ -322,6 +322,10 @@
         "label": "Code Signing"
       },
       {
+        "id": "urn:ngm:class:data-integrity",
+        "label": "Data Integrity"
+      },
+      {
         "id": "urn:ngm:class:document-signing",
         "label": "Document Signing"
       },
@@ -332,10 +336,6 @@
       {
         "id": "urn:ngm:class:non-repudiation",
         "label": "Non-Repudiation"
-      },
-      {
-        "id": "urn:ngm:class:software-supply-chain",
-        "label": "Software Supply Chain Integrity"
       },
       {
         "id": "urn:ngm:class:supply-chain",
@@ -378,8 +378,16 @@
     ],
     "implements": [
       {
+        "id": "urn:ngm:class:bls-signature",
+        "label": "BLS Signature"
+      },
+      {
         "id": "urn:ngm:class:discrete-logarithm-problem",
         "label": "Discrete Logarithm Problem"
+      },
+      {
+        "id": "urn:ngm:class:ecdsa",
+        "label": "ECDSA"
       },
       {
         "id": "urn:ngm:class:euf-cma-security",
@@ -400,14 +408,6 @@
       {
         "id": "urn:ngm:class:lattice-cryptography",
         "label": "Lattice Trapdoor"
-      },
-      {
-        "id": "urn:ngm:class:diffie-hellman-key-exchange",
-        "label": "Diffie-Hellman Key Exchange"
-      },
-      {
-        "id": "urn:ngm:class:elliptic-curve-cryptography",
-        "label": "Elliptic Curve Cryptography"
       }
     ],
     "contrastsWith": [
@@ -428,6 +428,10 @@
         "label": "Symmetric Authenticator"
       },
       {
+        "id": "urn:ngm:class:symmetric-encryption",
+        "label": "Symmetric Encryption"
+      },
+      {
         "id": "urn:ngm:class:threshold-signature-scheme",
         "label": "Threshold Signature"
       },
@@ -436,18 +440,14 @@
         "label": "Wet Signature"
       },
       {
-        "id": "urn:ngm:class:symmetric-cryptography",
-        "label": "Symmetric Cryptography"
-      },
-      {
         "id": "urn:ngm:class:anonymity",
         "label": "Anonymity"
       }
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:asymmetric-cryptography",
-        "label": "Asymmetric Cryptography"
+        "id": "urn:ngm:class:asymmetric-encryption",
+        "label": "Asymmetric Encryption"
       },
       {
         "id": "urn:ngm:class:authentication-mechanism",
@@ -458,24 +458,24 @@
         "label": "Blockchain"
       },
       {
+        "id": "urn:ngm:class:post-quantum-cryptography",
+        "label": "Post-Quantum Cryptography"
+      },
+      {
+        "id": "urn:ngm:class:did-nostr-identity",
+        "label": "DID Nostr Identity"
+      },
+      {
+        "id": "urn:ngm:class:threshold-signature-scheme",
+        "label": "Threshold Signature Scheme"
+      },
+      {
         "id": "urn:ngm:class:zero-knowledge-proof",
         "label": "Zero-Knowledge Proof"
       },
       {
         "id": "urn:ngm:class:decentralised-identity",
         "label": "Decentralised Identity"
-      },
-      {
-        "id": "urn:ngm:class:self-sovereign-identity",
-        "label": "Self Sovereign Identity"
-      },
-      {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
-      },
-      {
-        "id": "urn:ngm:class:cryptography",
-        "label": "Cryptography"
       }
     ],
     "uses": [
@@ -508,14 +508,22 @@
         "label": "SHA-3"
       },
       {
-        "id": "urn:ngm:class:authentication-standards",
-        "label": "Authentication Standards"
+        "id": "urn:ngm:class:hash-function",
+        "label": "Hash Function"
       }
     ],
     "supports": [
       {
+        "id": "urn:ngm:class:bitcoin",
+        "label": "Bitcoin"
+      },
+      {
         "id": "urn:ngm:class:bitcoin-proof-of-work-protocol",
         "label": "Bitcoin Proof-of-Work Protocol"
+      },
+      {
+        "id": "urn:ngm:class:decentralised-identity",
+        "label": "Decentralised Identity"
       },
       {
         "id": "urn:ngm:class:eidas-qes",
@@ -536,14 +544,6 @@
       {
         "id": "urn:ngm:class:sigstore",
         "label": "Sigstore"
-      },
-      {
-        "id": "urn:ngm:class:smart-contract-authorisation",
-        "label": "Smart Contract Authorisation"
-      },
-      {
-        "id": "urn:ngm:class:transport-layer-security",
-        "label": "Transport Layer Security"
       }
     ],
     "standardizedBy": [
@@ -568,19 +568,23 @@
         "label": "FIPS 204"
       },
       {
-        "id": "urn:ngm:class:ietf",
-        "label": "IETF"
-      },
-      {
         "id": "urn:ngm:class:iso-iec",
         "label": "ISO/IEC"
       },
       {
         "id": "urn:ngm:class:itu-t",
         "label": "ITU-T"
+      },
+      {
+        "id": "urn:ngm:class:nist",
+        "label": "NIST"
       }
     ],
     "partOf": [
+      {
+        "id": "urn:ngm:class:public-key-infrastructure",
+        "label": "Public Key Infrastructure"
+      },
       {
         "id": "urn:ngm:class:identity-and-access-management",
         "label": "Identity and Access Management"
@@ -612,6 +616,14 @@
         "label": "Certificate Transparency"
       },
       {
+        "id": "urn:ngm:class:cryptography",
+        "label": "Cryptography"
+      },
+      {
+        "id": "urn:ngm:class:electronic-signature",
+        "label": "Electronic Signature"
+      },
+      {
         "id": "urn:ngm:class:multisignature",
         "label": "Multisignature"
       },
@@ -624,16 +636,8 @@
         "label": "Zero-Knowledge Proof"
       },
       {
-        "id": "urn:ngm:class:fido2",
-        "label": "FIDO2"
-      },
-      {
-        "id": "urn:ngm:class:key-management",
-        "label": "Key Management"
-      },
-      {
-        "id": "urn:ngm:class:session-management",
-        "label": "Session Management"
+        "id": "urn:ngm:class:certificate-authority",
+        "label": "Certificate Authority"
       }
     ]
   },

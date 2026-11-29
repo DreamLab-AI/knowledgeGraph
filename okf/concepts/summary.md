@@ -15,7 +15,7 @@ hasPart:
   - urn:ngm:class:extended-reality
 uses:
   - urn:ngm:class:blockchain
-  - urn:ngm:class:smart-contracts
+  - urn:ngm:class:smart-contract
   - urn:ngm:class:spatial-computing
 relatedTo:
   - urn:ngm:class:metaverse

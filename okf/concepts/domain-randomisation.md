@@ -9,7 +9,6 @@ maturity: established
 quality: 0.62
 is-a:
   - urn:ngm:class:robo-actuation-and-control
-  - urn:ngm:class:robo-actuation-and-control
 requires:
   - urn:ngm:class:reinforcement-learning
 enables:
@@ -26,7 +25,6 @@ supports:
   - urn:ngm:class:robotics
   - urn:ngm:class:perception
 partOf:
-  - urn:ngm:class:robo-actuation-and-control
   - urn:ngm:class:robo-actuation-and-control
 relatedTo:
   - urn:ngm:class:curriculum-learning

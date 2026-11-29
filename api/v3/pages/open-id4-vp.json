@@ -221,8 +221,8 @@
         "label": "Federation Protocol"
       },
       {
-        "id": "urn:ngm:class:identity-provider-id-p",
-        "label": "Identity Provider (IdP)"
+        "id": "urn:ngm:class:identity-provider",
+        "label": "Identity Provider"
       },
       {
         "id": "urn:ngm:class:metadata-exchange",
@@ -383,6 +383,10 @@
       {
         "id": "urn:ngm:class:digital-certificate",
         "label": "Digital Certificate"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -417,16 +421,16 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:internet-engineering-task-force",
-        "label": "Internet Engineering Task Force"
+        "id": "urn:ngm:class:ietf",
+        "label": "IETF"
       },
       {
         "id": "urn:ngm:class:iso-iec",
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -435,8 +439,8 @@
         "label": "Distributed Authentication Architecture"
       },
       {
-        "id": "urn:ngm:class:identity-management-system",
-        "label": "Identity Management System"
+        "id": "urn:ngm:class:identity-management",
+        "label": "Identity Management"
       }
     ],
     "relatedTo": [

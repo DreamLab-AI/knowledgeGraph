@@ -4,7 +4,7 @@ type: Class
 title: Material System
 resource: urn:ngm:class:material-system
 domain: infrastructure
-description: A Material System is an engineered assembly of two or more distinct materials — together with their interfaces, interphases, and boundary conditions — designed and optimised as a coherent unit to deliver a specified combination of mechanical, thermal, electrical, optical, or biological properties. The system perspective shifts analysis from isolated constituent properties to emergent behaviour ari
+description: A material system is an engineered assembly of two or more distinct materials, together with the interfaces between them, that is designed and evaluated as a single unit to deliver a required combination of mechanical, thermal, electrical, optical or biological behaviour. Analysis shifts from the properties of each constituent to the emergent behaviour of the whole under service conditions. Compos
 maturity: mature
 quality: 0.74
 is-a:
@@ -50,9 +50,9 @@ relatedTo:
   - urn:ngm:class:functional-gradient-material
   - urn:ngm:class:smart-material
   - urn:ngm:class:metamaterial
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:12:19Z"}
 ---
 
 # Material System
 
-A Material System is an engineered assembly of two or more distinct materials — together with their interfaces, interphases, and boundary conditions — designed and optimised as a coherent unit to deliver a specified combination of mechanical, thermal, electrical, optical, or biological properties. The system perspective shifts analysis from isolated constituent properties to emergent behaviour arising from interactions between phases, microstructures, and interfaces under operational loading conditions. Material systems are specified through hierarchical design parameters spanning macro-, meso-, micro-, and nano-scales, and their performance is evaluated via multi-scale modelling, physical testing, and lifecycle assessment. Representative examples include continuous-fibre polymer matrix composites, thermal barrier coating systems, multi-layer semiconductor packages, gradient functional materials, and bioresorbable scaffold-tissue constructs.
+A material system is an engineered assembly of two or more distinct materials, together with the interfaces between them, that is designed and evaluated as a single unit to deliver a required combination of mechanical, thermal, electrical, optical or biological behaviour. Analysis shifts from the properties of each constituent to the emergent behaviour of the whole under service conditions. Composite laminates, thermal barrier coatings, battery electrodes and coated implants are typical examples.

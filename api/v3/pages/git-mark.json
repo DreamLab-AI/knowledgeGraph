@@ -52,10 +52,6 @@
       {
         "id": "urn:ngm:class:trusted-timestamping",
         "label": "Timestamping"
-      },
-      {
-        "id": "urn:ngm:class:trusted-timestamping",
-        "label": "Timestamping"
       }
     ],
     "contrastsWith": [],
@@ -101,8 +97,8 @@
         "label": "Content Provenance"
       },
       {
-        "id": "urn:ngm:class:audit-log",
-        "label": "Audit Log"
+        "id": "urn:ngm:class:audit-logging",
+        "label": "Audit Logging"
       },
       {
         "id": "urn:ngm:class:client-side-validation",
@@ -266,7 +262,7 @@
         "label": "UTXO Model"
       },
       {
-        "id": "urn:ngm:class:acid-transactions",
+        "id": "urn:ngm:class:acid-properties",
         "label": "ACID Transactions"
       },
       {
@@ -458,8 +454,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -482,8 +478,12 @@
         "label": "RGB and Client Side Validation"
       },
       {
-        "id": "urn:ngm:class:layer-2-solutions",
-        "label": "Layer 2 Solutions"
+        "id": "urn:ngm:class:bc-protocol-and-consensus",
+        "label": "Protocol and Consensus"
+      },
+      {
+        "id": "urn:ngm:class:layer2",
+        "label": "Layer 2"
       },
       {
         "id": "urn:ngm:class:taproot-assets",
@@ -496,10 +496,6 @@
       {
         "id": "urn:ngm:class:data-governance",
         "label": "Data Governance"
-      },
-      {
-        "id": "urn:ngm:class:data-lineage",
-        "label": "Data Lineage"
       }
     ]
   },

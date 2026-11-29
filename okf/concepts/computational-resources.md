@@ -4,7 +4,7 @@ type: Class
 title: Computational Resources
 resource: urn:ngm:class:computational-resources
 domain: infrastructure
-description: Computational Resources denotes the aggregate hardware and software infrastructure — encompassing processors (CPUs, GPUs, NPUs, TPUs), memory hierarchies, storage systems, network fabrics, and associated middleware — that a computing system makes available to execute workloads. The capacity, performance characteristics, and allocation policies of these resources determine achievable throughput, la
+description: Computational resources are the processors, memory, storage, networking and supporting software that a computing system makes available for executing workloads. They are finite and heterogeneous, so throughput, latency and cost depend on how well the different components are matched to a workload and how competing jobs are scheduled onto them. The term covers a single laptop, a hyperscale data cen
 maturity: mature
 quality: 0.72
 is-a:
@@ -12,12 +12,11 @@ is-a:
   - urn:ngm:class:computing-infrastructure
 hasPart:
   - urn:ngm:class:central-processing-unit
-  - urn:ngm:class:graphics-processing-unit
+  - urn:ngm:class:gpu
   - urn:ngm:class:memory-subsystem
   - urn:ngm:class:storage-systems
   - urn:ngm:class:network-fabric
   - urn:ngm:class:neural-processing-unit
-  - urn:ngm:class:storage-systems
 requires:
   - urn:ngm:class:hardware
   - urn:ngm:class:power-management
@@ -46,10 +45,9 @@ relatedTo:
   - urn:ngm:class:load-balancing
   - urn:ngm:class:scalability
   - urn:ngm:class:optimisation
-  - urn:ngm:class:optimisation
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:00:54Z"}
 ---
 
 # Computational Resources
 
-Computational Resources denotes the aggregate hardware and software infrastructure — encompassing processors (CPUs, GPUs, NPUs, TPUs), memory hierarchies, storage systems, network fabrics, and associated middleware — that a computing system makes available to execute workloads. The capacity, performance characteristics, and allocation policies of these resources determine achievable throughput, latency, and quality of service across application domains from real-time simulation and AI inference to distributed data processing. Resource management disciplines — including scheduling, load balancing, virtualisation, and power efficiency — govern how competing workloads share finite physical capacity, making computational resources a foundational abstraction in systems design and infrastructure planning.
+Computational resources are the processors, memory, storage, networking and supporting software that a computing system makes available for executing workloads. They are finite and heterogeneous, so throughput, latency and cost depend on how well the different components are matched to a workload and how competing jobs are scheduled onto them. The term covers a single laptop, a hyperscale data centre and a national supercomputer, and in the 2020s it also names the scarce input to training artificial intelligence models.

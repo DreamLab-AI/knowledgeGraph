@@ -38,10 +38,6 @@
       {
         "id": "urn:ngm:class:batch-processing",
         "label": "Batch Processing"
-      },
-      {
-        "id": "urn:ngm:class:etl-pipeline",
-        "label": "ETL"
       }
     ],
     "requires": [
@@ -113,10 +109,6 @@
       {
         "id": "urn:ngm:class:semantic-web",
         "label": "Semantic Web"
-      },
-      {
-        "id": "urn:ngm:class:semantic-web",
-        "label": "Semantic Web"
       }
     ],
     "uses": [
@@ -135,10 +127,6 @@
       {
         "id": "urn:ngm:class:message-queue",
         "label": "Message Queue"
-      },
-      {
-        "id": "urn:ngm:class:mapreduce",
-        "label": "MapReduce"
       }
     ],
     "supports": [
@@ -373,6 +361,10 @@
       {
         "id": "urn:ngm:class:message-broker",
         "label": "Message Broker"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -419,8 +411,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [

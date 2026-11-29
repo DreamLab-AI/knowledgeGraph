@@ -3,8 +3,8 @@ okf_version: "0.2"
 type: Class
 title: ARC-AGI
 resource: urn:ngm:class:arc-agi
-domain: ai
-description: ARC-AGI (Abstraction and Reasoning Corpus for Artificial General Intelligence) is a benchmark designed by François Chollet and published in 2019 to measure general fluid intelligence in AI systems through abstract visual pattern completion tasks that require novel rule induction rather than pattern recall from training data. Each task presents a small number of input-output grid transformation exa
+domain: artificial-intelligence
+description: ARC-AGI (Abstraction and Reasoning Corpus for Artificial General Intelligence) is a benchmark series created by François Chollet in 2019 to measure skill-acquisition efficiency, his operational definition of general intelligence. Early versions present small coloured grids in which a solver infers a transformation rule from a few examples and applies it to a new input. The series has since grown t
 maturity: emerging
 quality: 0.9
 is-a:
@@ -34,7 +34,7 @@ enables:
 dependsOn:
   - urn:ngm:class:cognitive-science
   - urn:ngm:class:machine-learning
-  - urn:ngm:class:programme-synthesis
+  - urn:ngm:class:program-synthesis
 implements:
   - urn:ngm:class:benchmark-standard
   - urn:ngm:class:benchmark-dataset
@@ -54,21 +54,20 @@ supports:
   - urn:ngm:class:artificial-general-intelligence
   - urn:ngm:class:ai-benchmark-epistemological-critique
   - urn:ngm:class:neuro-symbolic-ai
-  - urn:ngm:class:chain-of-thought-reasoning
+  - urn:ngm:class:chain-of-thought
 standardizedBy:
   - urn:ngm:class:arc-prize
 relatedTo:
   - urn:ngm:class:artificial-general-intelligence
-  - urn:ngm:class:benchmark-standard
   - urn:ngm:class:ai-safety-research
   - urn:ngm:class:ai-benchmark-epistemological-critique
   - urn:ngm:class:neuro-symbolic-ai
   - urn:ngm:class:reinforcement-learning
   - urn:ngm:class:few-shot-learning
   - urn:ngm:class:automated-reasoning
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T22:00:00Z"}
 ---
 
 # ARC-AGI
 
-ARC-AGI (Abstraction and Reasoning Corpus for Artificial General Intelligence) is a benchmark designed by François Chollet and published in 2019 to measure general fluid intelligence in AI systems through abstract visual pattern completion tasks that require novel rule induction rather than pattern recall from training data. Each task presents a small number of input-output grid transformation examples from which the solver must infer the underlying rule and apply it to a new input, using only core knowledge priors available to young children. The benchmark explicitly resists solution by memorisation, making it a proxy test for human-like generalisation ability.
+ARC-AGI (Abstraction and Reasoning Corpus for Artificial General Intelligence) is a benchmark series created by François Chollet in 2019 to measure skill-acquisition efficiency, his operational definition of general intelligence. Early versions present small coloured grids in which a solver infers a transformation rule from a few examples and applies it to a new input. The series has since grown through ARC-AGI-2 and the interactive ARC-AGI-3, and is run by the ARC Prize Foundation.

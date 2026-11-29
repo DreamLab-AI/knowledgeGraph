@@ -38,20 +38,12 @@
       {
         "id": "urn:ngm:class:product-quantisation",
         "label": "Product Quantisation"
-      },
-      {
-        "id": "urn:ngm:class:hnsw-index",
-        "label": "HNSW"
-      },
-      {
-        "id": "urn:ngm:class:inverted-index",
-        "label": "Inverted File Index"
       }
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:embeddings",
-        "label": "Embeddings"
+        "id": "urn:ngm:class:embedding",
+        "label": "Embedding"
       },
       {
         "id": "urn:ngm:class:embedding-model",
@@ -88,10 +80,6 @@
       {
         "id": "urn:ngm:class:vector-index",
         "label": "Vector Index"
-      },
-      {
-        "id": "urn:ngm:class:nearest-neighbor-search",
-        "label": "Approximate Nearest Neighbour"
       }
     ],
     "implements": [],
@@ -103,20 +91,12 @@
       {
         "id": "urn:ngm:class:nearest-neighbor-search",
         "label": "Exact Nearest Neighbour"
-      },
-      {
-        "id": "urn:ngm:class:nearest-neighbor-search",
-        "label": "Exact Nearest Neighbour"
       }
     ],
     "bridgesTo": [
       {
         "id": "urn:ngm:class:knowledge-graph",
         "label": "Knowledge Graph"
-      },
-      {
-        "id": "urn:ngm:class:spatial-index",
-        "label": "Spatial Indexing"
       },
       {
         "id": "urn:ngm:class:spatial-index",
@@ -188,16 +168,16 @@
         "label": "Relevance Ranking"
       },
       {
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
+      },
+      {
         "id": "urn:ngm:class:coreference-resolution",
         "label": "Coreference Resolution"
       },
       {
         "id": "urn:ngm:class:machine-translation",
         "label": "Machine Translation"
-      },
-      {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
       },
       {
         "id": "urn:ngm:class:text-classification",
@@ -318,10 +298,6 @@
         "label": "Spatial Search"
       },
       {
-        "id": "urn:ngm:class:knowledge-graphs",
-        "label": "Knowledge Graphs"
-      },
-      {
         "id": "urn:ngm:class:multimodal-ai-architecture-ai",
         "label": "Multimodal AI"
       },
@@ -352,16 +328,16 @@
         "label": "Semantic Search"
       },
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
         "id": "urn:ngm:class:vector-database",
         "label": "Vector Database"
       },
       {
-        "id": "urn:ngm:class:word-embeddings",
-        "label": "Word Embeddings"
+        "id": "urn:ngm:class:word-embedding",
+        "label": "Word Embedding"
       },
       {
         "id": "urn:ngm:class:attention-mechanism",
@@ -411,7 +387,7 @@
   },
   "wikilinks": [
     {
-      "slug": "embeddings",
+      "slug": "embedding",
       "label": "Embeddings"
     },
     {
@@ -437,16 +413,32 @@
       "label": "Context Engineering"
     },
     {
+      "slug": "k-nearest-neighbours",
+      "label": "K-Nearest Neighbours"
+    },
+    {
+      "slug": "knowledge-grounding",
+      "label": "Knowledge Grounding"
+    },
+    {
+      "slug": "neural-information-retrieval",
+      "label": "Neural Information Retrieval"
+    },
+    {
       "slug": "pinecone",
       "label": "Pinecone"
+    },
+    {
+      "slug": "similarity-function",
+      "label": "Similarity Function"
     },
     {
       "slug": "storage-infrastructure",
       "label": "Storage Infrastructure"
     },
     {
-      "slug": "vector-databases",
-      "label": "Vector Databases"
+      "slug": "vector-database",
+      "label": "vector database"
     }
   ],
   "reviewBinding": {

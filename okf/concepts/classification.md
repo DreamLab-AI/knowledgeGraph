@@ -4,7 +4,7 @@ type: Class
 title: Classification
 resource: urn:ngm:class:classification
 domain: machine-learning
-description: Classification is a supervised machine learning task in which a model learns a mapping from input features to a discrete set of predefined category labels, using labelled training examples to optimise decision boundaries or probabilistic scoring rules. At inference time the model assigns each unseen input to one or more categories by applying a learned discriminant function or probabilistic scorin
+description: Classification is the supervised machine-learning task of assigning an input to one or more categories drawn from a fixed, predefined set. A model is fitted to labelled examples so that it can place unseen inputs into the right class, either by outputting a label directly or by scoring each class with an estimated probability. It covers binary, multi-class and multi-label problems and is judged by
 maturity: mature
 quality: 0.9
 is-a:
@@ -13,12 +13,12 @@ is-a:
   - urn:ngm:class:machine-learning
   - urn:ngm:class:pattern-recognition
 hasPart:
-  - urn:ngm:class:classification
   - urn:ngm:class:multi-class-classification
   - urn:ngm:class:multi-label-classification
   - urn:ngm:class:ordinal-classification
   - urn:ngm:class:hierarchical-classification
   - urn:ngm:class:classification-threshold
+  - urn:ngm:class:evaluation-metric
 requires:
   - urn:ngm:class:supervised-learning
   - urn:ngm:class:labelled-dataset
@@ -56,7 +56,6 @@ contrastsWith:
 bridgesTo:
   - urn:ngm:class:knowledge-graph
   - urn:ngm:class:robotics-perception
-  - urn:ngm:class:robotics-perception
   - urn:ngm:class:computer-vision
   - urn:ngm:class:natural-language-processing
   - urn:ngm:class:bioinformatics
@@ -73,7 +72,7 @@ uses:
   - urn:ngm:class:convolutional-neural-network
 supports:
   - urn:ngm:class:ai-governance
-  - urn:ngm:class:ai-fairness
+  - urn:ngm:class:fairness
   - urn:ngm:class:explainable-ai
   - urn:ngm:class:knowledge-graph
   - urn:ngm:class:autonomous-system
@@ -99,9 +98,9 @@ relatedTo:
   - urn:ngm:class:continual-learning
   - urn:ngm:class:auto-ml
   - urn:ngm:class:ensemble-methods
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Classification
 
-Classification is a supervised machine learning task in which a model learns a mapping from input features to a discrete set of predefined category labels, using labelled training examples to optimise decision boundaries or probabilistic scoring rules. At inference time the model assigns each unseen input to one or more categories by applying a learned discriminant function or probabilistic scoring rule. The task encompasses binary, multi-class, and multi-label variants, and underpins applications ranging from image recognition and natural language understanding to medical diagnosis and fraud detection. Performance is evaluated with metrics such as accuracy, precision, recall, F1-score, and the area under the receiver-operating-characteristic curve, selected according to class imbalance and the relative cost of false positives versus false negatives.
+Classification is the supervised machine-learning task of assigning an input to one or more categories drawn from a fixed, predefined set. A model is fitted to labelled examples so that it can place unseen inputs into the right class, either by outputting a label directly or by scoring each class with an estimated probability. It covers binary, multi-class and multi-label problems and is judged by metrics such as precision, recall and area under the ROC curve.

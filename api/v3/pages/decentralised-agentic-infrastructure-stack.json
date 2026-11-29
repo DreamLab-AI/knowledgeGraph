@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A convergent set of nascent and rapidly maturing technologies\u2014including decentralised identity, linked data, nostr key-pair agents, lightning-network micropayments, and knowledge graph tooling\u2014that together enable a new paradigm of interoperable, agent-driven digital infrastructure. The stack combines protocol-level primitives with knowledge management and collaborative AI to support autonomous, verifiable workflows.",
+  "definition": "The Decentralised Agentic Infrastructure Stack is an informal grouping of open protocols and tools that let software agents hold their own cryptographic identity, exchange signed messages, store data, receive payments and act on shared knowledge without a central platform. Typical layers are Nostr key pairs for identity and messaging, Lightning and Bitcoin-anchored asset protocols for payment, linked-data and Markdown vaults for knowledge, and agent-interoperability standards such as the Model Context Protocol.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:infra-computing-and-cloud",
@@ -32,8 +32,8 @@
         "label": "Linked Data"
       },
       {
-        "id": "urn:ngm:class:decentralized-identity-did",
-        "label": "Decentralized Identity (DID)"
+        "id": "urn:ngm:class:decentralised-identity",
+        "label": "Decentralised Identity"
       },
       {
         "id": "urn:ngm:class:knowledge-graph",
@@ -119,8 +119,8 @@
         "label": "GPU Compute"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:quantum-computing",
@@ -167,6 +167,10 @@
         "label": "Distributed Collaboration"
       },
       {
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
+      },
+      {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
       },
@@ -175,16 +179,12 @@
         "label": "Spatial Computing"
       },
       {
+        "id": "urn:ngm:class:technology-ecosystem",
+        "label": "Technology Ecosystem"
+      },
+      {
         "id": "urn:ngm:class:autonomous-system",
         "label": "Autonomous System"
-      },
-      {
-        "id": "urn:ngm:class:decision-support",
-        "label": "Decision Support"
-      },
-      {
-        "id": "urn:ngm:class:intelligent-automation",
-        "label": "Intelligent Automation"
       }
     ],
     "contrastsWith": [
@@ -219,6 +219,12 @@
         "label": "Telecollaboration"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:fault-tolerance",
@@ -239,8 +245,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -265,16 +271,16 @@
         "label": "Edge Computing"
       },
       {
-        "id": "urn:ngm:class:microservices",
-        "label": "Microservices"
+        "id": "urn:ngm:class:infra-computing-and-cloud",
+        "label": "Computing and Cloud"
       },
       {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
+        "id": "urn:ngm:class:infrastructure-as-code",
+        "label": "Infrastructure as Code"
       },
       {
-        "id": "urn:ngm:class:ai-technique",
-        "label": "AI Technique"
+        "id": "urn:ngm:class:kubernetes",
+        "label": "Kubernetes"
       }
     ]
   },
@@ -289,5 +295,112 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://github.com/nostr-protocol/nips/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://github.com/fiatjaf/nak/blob/master/README.md"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://w3c.github.io/did-wg-charter/"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/2026/NOTE-vc-overview-20260617/"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://github.com/nostr-protocol/nips/blob/master/98.md"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://github.com/lightning/bolts"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://bitcoineconomy.ai/tools/nostr"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://github.com/RGB-WG/FAQ/blob/master/rgb-smart-contracts.md"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.spark.money/research/client-side-validation-scaling-bitcoin"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://github.com/claude-dev-suite/claude-dev-suite/blob/main/skills/bitcoin/l2/rgb/SKILL.md"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://github.com/nosdav/server"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://opensats.org/topics/blossom"
+    },
+    {
+      "id": "13",
+      "rel": "standard",
+      "resource": "https://solid.github.io/specification/protocol"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://github.com/melvincarvalho/mindstr"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.logseq.org/guide/logseq-db/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://a2a-protocol.org/latest/blog/2026/08/27/a-new-chapter-for-a2a-joining-the-agentic-ai-foundation/"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.masaischool.com/blog/a2a-vs-mcp-agent2agent-protocol-explained/"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://aiwiki.ai/wiki/a2a_protocol"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://nvidianews.nvidia.com/news/aousd-to-drive-open-standards-for-3d-content"
+    },
+    {
+      "id": "21",
+      "rel": "standard",
+      "resource": "https://aousd.org/news/core-spec-announcement/"
+    }
+  ]
 }

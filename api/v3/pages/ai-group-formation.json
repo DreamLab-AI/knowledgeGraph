@@ -4,18 +4,18 @@
   "slug": "ai-group-formation",
   "public": true,
   "classIri": "urn:ngm:class:ai-group-formation",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "AI Group Formation is the automated assignment of participants into subgroups using models that optimise for criteria such as skill balance, topic affinity, social diversity, or learning objectives. In collaborative and meeting platforms it drives features like intelligent breakout-room allocation, replacing manual or random grouping. The technique combines clustering, optimisation, and sometimes reinforcement learning over participant attributes and interaction signals.",
+  "definition": "AI group formation is the use of algorithms to divide a pool of people into working groups, such as classroom teams, workshop breakout rooms or project teams, so that each group meets stated aims and constraints. Typical aims are balanced skills, complementary expertise, shared interests or mixed backgrounds. It treats grouping as a combinatorial optimisation problem, solved with clustering, evolutionary search, integer programming, graph methods and, increasingly, learned models fed by learner or participant data.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-application",
@@ -76,8 +76,8 @@
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:collaborative-systems-modality-learning",
-        "label": "Collaborative Learning"
+        "id": "urn:ngm:class:collective-learning",
+        "label": "Collective Learning"
       },
       {
         "id": "urn:ngm:class:participation-equity",
@@ -158,8 +158,8 @@
     ],
     "supports": [
       {
-        "id": "urn:ngm:class:educational-technology",
-        "label": "Educational Technology"
+        "id": "urn:ngm:class:education-technology",
+        "label": "Education Technology"
       },
       {
         "id": "urn:ngm:class:corporate-training",
@@ -595,8 +595,8 @@
         "label": "Operations Research"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -647,10 +647,6 @@
         "label": "Constraint Solver"
       },
       {
-        "id": "urn:ngm:class:mathematical-optimisation",
-        "label": "Mathematical Optimisation"
-      },
-      {
         "id": "urn:ngm:class:quantum-computing",
         "label": "Quantum Computing"
       },
@@ -661,6 +657,10 @@
       {
         "id": "urn:ngm:class:federated-learning",
         "label": "Federated Learning"
+      },
+      {
+        "id": "urn:ngm:class:representation-learning",
+        "label": "Representation Learning"
       }
     ]
   },
@@ -670,8 +670,8 @@
       "label": "Breakout Room"
     },
     {
-      "slug": "educational-technology",
-      "label": "Educational Technology"
+      "slug": "education-technology",
+      "label": "Education Technology"
     },
     {
       "slug": "clustering",
@@ -694,8 +694,8 @@
       "label": "Multi-Agent System"
     },
     {
-      "slug": "collaborative-learning",
-      "label": "Collaborative Learning"
+      "slug": "collective-learning",
+      "label": "Collective Learning"
     },
     {
       "slug": "team-formation",
@@ -880,5 +880,112 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/abs/10.1145/1557019.1557074"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://link.springer.com/article/10.1007/s10489-014-0528-y"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://journals.sagepub.com/doi/full/10.3233/IDT-190184"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.jigsaw.org/history/"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9151354/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://link.springer.com/article/10.1007/s11412-025-09452-9"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.semanticscholar.org/paper/fda71eae2c2c8ed78166f353000613bd3796d73a"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://dspace.library.uu.nl/server/api/core/bitstreams/03c831e7-27ed-4af7-affc-7c720955a019/content"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://link.springer.com/article/10.1007/s10758-017-9332-1"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2606.15572"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2506.05265"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.semanticscholar.org/paper/fda71eae2c2c8ed78166f353000613bd3796d73a#mapping"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2606.15572v1"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2605.03237"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://journals.aau.dk/index.php/nlc/article/view/10855"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0062540"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0058236"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.microsoft.com/en-us/research/publication/trueskilltm-a-bayesian-skill-rating-system/"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.microsoft.com/en-us/research/wp-content/uploads/2018/03/trueskill2.pdf"
+    },
+    {
+      "id": "20",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://uniwise.eu/resources/blog/the-eu-ai-act-and-assessment-december-2027-is-not-a-snooze-button"
+    }
+  ]
 }

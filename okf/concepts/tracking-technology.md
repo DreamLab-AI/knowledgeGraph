@@ -11,7 +11,7 @@ is-a:
   - urn:ngm:class:infra-computing-and-cloud
 requires:
   - urn:ngm:class:sensor-fusion
-  - urn:ngm:class:slam
+  - urn:ngm:class:simultaneous-localisation-and-mapping
 enables:
   - urn:ngm:class:motion-tracking
   - urn:ngm:class:hand-tracking

@@ -17,7 +17,7 @@ requires:
 enables:
   - urn:ngm:class:financial-inclusion
   - urn:ngm:class:distributed-work
-  - urn:ngm:class:micropayments
+  - urn:ngm:class:micropayment
   - urn:ngm:class:cross-border-payments
 bridgesTo:
   - urn:ngm:class:cryptocurrency

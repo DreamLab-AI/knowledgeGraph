@@ -4,7 +4,7 @@ type: Class
 title: Blockchain Analytics
 resource: urn:ngm:class:blockchain-analytics
 domain: blockchain
-description: "Blockchain Analytics is the application of data-science, graph-analysis, and heuristic-clustering techniques to the publicly visible transaction records of distributed ledgers, with the aim of tracing fund flows, identifying entities, detecting illicit activity, and producing compliance intelligence for regulators and financial institutions. It encompasses on-chain transaction monitoring, address "
+description: "Blockchain analytics is the practice of applying graph analysis, heuristic address clustering, off-chain attribution and machine learning to the public transaction records of distributed ledgers. Its purpose is to trace the movement of funds, group pseudonymous addresses into real-world entities, score the risk of wallets and counterparties, and support anti-money-laundering compliance, sanctions "
 maturity: established
 quality: 0.8
 is-a:
@@ -20,17 +20,22 @@ dependsOn:
 uses:
   - urn:ngm:class:knowledge-graph
   - urn:ngm:class:cryptographic-hash
-  - urn:ngm:class:distributed-ledger-technology
+  - urn:ngm:class:distributed-ledger
   - urn:ngm:class:data-governance
+  - urn:ngm:class:heuristic-methods
+supports:
+  - urn:ngm:class:aml-kyc-compliance
 relatedTo:
   - urn:ngm:class:blockchain
   - urn:ngm:class:blockchain-transaction
-  - urn:ngm:class:mi-ca-regulation
+  - urn:ngm:class:mi-ca
   - urn:ngm:class:blockchain-governance
-  - urn:ngm:class:decentralized-finance-de-fi
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:decentralised-finance
+  - urn:ngm:class:digital-forensics
+  - urn:ngm:class:blockchain-analytics-platform
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T21:00:00Z"}
 ---
 
 # Blockchain Analytics
 
-Blockchain Analytics is the application of data-science, graph-analysis, and heuristic-clustering techniques to the publicly visible transaction records of distributed ledgers, with the aim of tracing fund flows, identifying entities, detecting illicit activity, and producing compliance intelligence for regulators and financial institutions. It encompasses on-chain transaction monitoring, address clustering, cross-chain tracing, DeFi flow analysis, and risk-scoring of wallets and counterparties. Leading commercial providers include Chainalysis, Elliptic, and TRM Labs, whose tooling has become integral to AML compliance programmes worldwide.
+Blockchain analytics is the practice of applying graph analysis, heuristic address clustering, off-chain attribution and machine learning to the public transaction records of distributed ledgers. Its purpose is to trace the movement of funds, group pseudonymous addresses into real-world entities, score the risk of wallets and counterparties, and support anti-money-laundering compliance, sanctions screening and criminal investigation. It is delivered mainly by specialist commercial vendors, alongside academic research and in-house tooling at exchanges and law-enforcement agencies.

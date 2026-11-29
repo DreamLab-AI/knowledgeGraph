@@ -46,8 +46,8 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:graphics-processing-unit",
-        "label": "Graphics Processing Unit"
+        "id": "urn:ngm:class:gpu",
+        "label": "GPU"
       },
       {
         "id": "urn:ngm:class:graphics-api",
@@ -64,8 +64,8 @@
         "label": "XR Applications"
       },
       {
-        "id": "urn:ngm:class:immersive-experiences",
-        "label": "Immersive Experiences"
+        "id": "urn:ngm:class:immersive-experience",
+        "label": "Immersive Experience"
       },
       {
         "id": "urn:ngm:class:digital-twin",
@@ -227,10 +227,6 @@
         "label": "3D Geometry"
       },
       {
-        "id": "urn:ngm:class:gpu",
-        "label": "GPU"
-      },
-      {
         "id": "urn:ngm:class:linear-algebra",
         "label": "Linear Algebra"
       },
@@ -253,6 +249,10 @@
       {
         "id": "urn:ngm:class:cognitive-science",
         "label": "Cognitive Science"
+      },
+      {
+        "id": "urn:ngm:class:user-research",
+        "label": "User Research"
       }
     ],
     "enables": [
@@ -458,6 +458,10 @@
       "label": "3D Development"
     },
     {
+      "slug": "3-d-gaussian-splatting",
+      "label": "3D Gaussian Splatting"
+    },
+    {
       "slug": "3-d-graphics-standard",
       "label": "3D Graphics Standard"
     },
@@ -480,10 +484,6 @@
     {
       "slug": "education-metaverse",
       "label": "Education Metaverse"
-    },
-    {
-      "slug": "gaussian-splatting",
-      "label": "Gaussian Splatting"
     },
     {
       "slug": "gazebo-simulator",

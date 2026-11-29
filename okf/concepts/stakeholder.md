@@ -4,7 +4,7 @@ type: Class
 title: Stakeholder
 resource: urn:ngm:class:stakeholder
 domain: governance
-description: Any individual, group, organisation, or entity that has an interest in, is affected by, influences, or holds rights regarding an artificial intelligence system throughout its lifecycle, including those who develop, deploy, operate, use, regulate, are impacted by, or hold accountability for AI systems, as well as broader society and communities whose interests may be affected by AI system design, d
+description: A stakeholder, in the governance of artificial intelligence, is any individual, group or organisation that has an interest in an AI system, can influence it, or is affected by it at any point in its lifecycle. The category covers those who build, supply, deploy, use, regulate and audit systems, as well as people subject to their decisions and wider communities. The idea comes from management theor
 maturity: emerging
 quality: 0
 is-a:
@@ -39,9 +39,9 @@ relatedTo:
   - urn:ngm:class:ai-governance
   - urn:ngm:class:ai-impact-assessment
   - urn:ngm:class:trust
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:00:54Z"}
 ---
 
 # Stakeholder
 
-Any individual, group, organisation, or entity that has an interest in, is affected by, influences, or holds rights regarding an artificial intelligence system throughout its lifecycle, including those who develop, deploy, operate, use, regulate, are impacted by, or hold accountability for AI systems, as well as broader society and communities whose interests may be affected by AI system design, deployment, or outcomes, encompassing both direct participants in AI value chains and indirect parties with legitimate concerns about AI systems' societal implications.
+A stakeholder, in the governance of artificial intelligence, is any individual, group or organisation that has an interest in an AI system, can influence it, or is affected by it at any point in its lifecycle. The category covers those who build, supply, deploy, use, regulate and audit systems, as well as people subject to their decisions and wider communities. The idea comes from management theory and now underpins standards, regulation and impact assessment.

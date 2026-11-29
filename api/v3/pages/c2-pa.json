@@ -70,18 +70,10 @@
       {
         "id": "urn:ngm:class:ai-generated-content-disclosure",
         "label": "AI Disclosure"
-      },
-      {
-        "id": "urn:ngm:class:ai-generated-content-disclosure",
-        "label": "AI Disclosure"
       }
     ],
     "dependsOn": [],
     "implements": [
-      {
-        "id": "urn:ngm:class:content-authenticity",
-        "label": "Content Authenticity Initiative"
-      },
       {
         "id": "urn:ngm:class:content-authenticity",
         "label": "Content Authenticity Initiative"
@@ -105,14 +97,6 @@
       {
         "id": "urn:ngm:class:ai-governance-and-ethics",
         "label": "AI Governance and Ethics"
-      },
-      {
-        "id": "urn:ngm:class:watermarking-service",
-        "label": "Watermarking"
-      },
-      {
-        "id": "urn:ngm:class:provenance-ontology-prov-o",
-        "label": "PROV-O"
       },
       {
         "id": "urn:ngm:class:watermarking-service",
@@ -221,12 +205,12 @@
         "label": "glTF (3D File Format)"
       },
       {
-        "id": "urn:ngm:class:open-usd",
-        "label": "OpenUSD"
-      },
-      {
         "id": "urn:ngm:class:open-xr",
         "label": "OpenXR"
+      },
+      {
+        "id": "urn:ngm:class:universal-scene-description",
+        "label": "OpenUSD"
       }
     ],
     "requires": [
@@ -285,8 +269,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",

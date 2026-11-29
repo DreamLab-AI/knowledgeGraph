@@ -11,19 +11,14 @@ is-a:
   - urn:ngm:class:robo-robot-type
   - urn:ngm:class:parallel-robot
   - urn:ngm:class:industrial-robot
-  - urn:ngm:class:parallel-robots
 hasPart:
   - urn:ngm:class:actuator
   - urn:ngm:class:end-effector
   - urn:ngm:class:kinematic-chain
-  - urn:ngm:class:actuator
-  - urn:ngm:class:kinematic-chains
   - urn:ngm:class:parallelogram-linkages
-  - urn:ngm:class:end-effector
 requires:
-  - urn:ngm:class:actuators
+  - urn:ngm:class:actuator
   - urn:ngm:class:synchronisation
-  - urn:ngm:class:actuators
   - urn:ngm:class:stiff-support-structure
   - urn:ngm:class:coordinated-control
 enables:

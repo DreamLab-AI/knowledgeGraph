@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A decentralized autonomous organization (DAO) governed by blockchain-based smart contracts and token-weighted voting that coordinates collective action toward climate change mitigation, adaptation, and environmental sustainability through transparent, democratic mechanisms for funding climate pro...",
+  "definition": "A climate action DAO is a [[Decentralised Autonomous Organisation]] whose stated purpose is to fund, coordinate or verify climate mitigation and environmental restoration. Members hold governance tokens, propose and vote on spending, and a smart-contract-controlled treasury executes the outcome. Examples range from carbon-credit treasuries and tokenised-credit protocols to public-goods funding rounds and ecological registries, forming a part of the wider regenerative finance movement. Their record since 2021 is mixed: durable infrastructure alongside several collapses.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:bc-governance-and-regulation",
@@ -26,8 +26,8 @@
       "label": "DecentralizedAutonomousOrganization"
     },
     {
-      "id": "urn:ngm:class:climatefinance",
-      "label": "ClimateFinance"
+      "id": "urn:ngm:class:climate-finance",
+      "label": "Climate Finance"
     },
     {
       "id": "urn:ngm:class:collective-governance",
@@ -62,26 +62,6 @@
       {
         "id": "urn:ngm:class:treasury-management",
         "label": "Treasury Management"
-      },
-      {
-        "id": "urn:ngm:class:governance-token",
-        "label": "GovernanceToken"
-      },
-      {
-        "id": "urn:ngm:class:treasury-management",
-        "label": "TreasuryManagement"
-      },
-      {
-        "id": "urn:ngm:class:proposal-system",
-        "label": "ProposalSystem"
-      },
-      {
-        "id": "urn:ngm:class:voting-mechanism",
-        "label": "VotingMechanism"
-      },
-      {
-        "id": "urn:ngm:class:impactmetrics",
-        "label": "ImpactMetrics"
       }
     ],
     "requires": [
@@ -90,24 +70,16 @@
         "label": "CommunityParticipation"
       },
       {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       },
       {
-        "id": "urn:ngm:class:token-economics",
-        "label": "Token Economics"
+        "id": "urn:ngm:class:tokenomics",
+        "label": "Tokenomics"
       },
       {
-        "id": "urn:ngm:class:smart-contracts",
+        "id": "urn:ngm:class:smart-contract",
         "label": "SmartContracts"
-      },
-      {
-        "id": "urn:ngm:class:token-economics",
-        "label": "TokenEconomics"
-      },
-      {
-        "id": "urn:ngm:class:communityparticipation",
-        "label": "CommunityParticipation"
       },
       {
         "id": "urn:ngm:class:impactverification",
@@ -130,22 +102,6 @@
       {
         "id": "urn:ngm:class:transparent-governance",
         "label": "Transparent Governance"
-      },
-      {
-        "id": "urn:ngm:class:carboncreditretirement",
-        "label": "CarbonCreditRetirement"
-      },
-      {
-        "id": "urn:ngm:class:climate-finance",
-        "label": "ClimateProjectFunding"
-      },
-      {
-        "id": "urn:ngm:class:transparent-governance",
-        "label": "TransparentGovernance"
-      },
-      {
-        "id": "urn:ngm:class:community-coordination",
-        "label": "CommunityCoordination"
       }
     ],
     "dependsOn": [],
@@ -179,9 +135,19 @@
       "slug": "community-governance"
     },
     {
+      "id": "urn:ngm:class:green-finance",
+      "label": "Green Finance",
+      "slug": "green-finance"
+    },
+    {
       "id": "urn:ngm:class:decentralised-governance",
       "label": "Decentralised Governance",
       "slug": "decentralised-governance"
+    },
+    {
+      "id": "urn:ngm:class:sustainable-finance",
+      "label": "Sustainable Finance",
+      "slug": "sustainable-finance"
     },
     {
       "id": "urn:ngm:class:collective-action",
@@ -194,9 +160,14 @@
       "slug": "common-pool-resources"
     },
     {
-      "id": "urn:ngm:class:distributed-systems",
-      "label": "Distributed Systems",
-      "slug": "distributed-systems"
+      "id": "urn:ngm:class:distributed-system",
+      "label": "Distributed System",
+      "slug": "distributed-system"
+    },
+    {
+      "id": "urn:ngm:class:financial-regulation",
+      "label": "Financial Regulation",
+      "slug": "financial-regulation"
     },
     {
       "id": "urn:ngm:class:governance",
@@ -219,14 +190,14 @@
       "slug": "coordination-mechanisms"
     },
     {
-      "id": "urn:ngm:class:digital-infrastructure",
-      "label": "Digital Infrastructure",
-      "slug": "digital-infrastructure"
-    },
-    {
       "id": "urn:ngm:class:economics",
       "label": "Economics",
       "slug": "economics"
+    },
+    {
+      "id": "urn:ngm:class:infra-computing-and-cloud",
+      "label": "Computing and Cloud",
+      "slug": "infra-computing-and-cloud"
     },
     {
       "id": "urn:ngm:class:infra-legal-and-regulatory",
@@ -267,11 +238,6 @@
       "id": "urn:ngm:class:information-theory",
       "label": "Information Theory",
       "slug": "information-theory"
-    },
-    {
-      "id": "urn:ngm:class:infra-computing-and-cloud",
-      "label": "Computing and Cloud",
-      "slug": "infra-computing-and-cloud"
     },
     {
       "id": "urn:ngm:class:infrastructure",
@@ -427,28 +393,28 @@
         "label": "Tokenomics"
       },
       {
-        "id": "urn:ngm:class:legitimacy",
-        "label": "Legitimacy"
+        "id": "urn:ngm:class:climate-policy",
+        "label": "International Climate Policy"
       },
       {
-        "id": "urn:ngm:class:social-contract",
-        "label": "Social Contract"
+        "id": "urn:ngm:class:multilateral-development-banks",
+        "label": "Multilateral Development Banks"
       },
       {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
       },
       {
-        "id": "urn:ngm:class:identity-verification",
-        "label": "Identity Verification"
+        "id": "urn:ngm:class:coordination-mechanisms",
+        "label": "Coordination Mechanism"
       },
       {
-        "id": "urn:ngm:class:token",
-        "label": "Token"
+        "id": "urn:ngm:class:legitimacy",
+        "label": "Legitimacy"
       },
       {
-        "id": "urn:ngm:class:information-asymmetry",
-        "label": "Information Asymmetry"
+        "id": "urn:ngm:class:reputation-system",
+        "label": "Reputation System"
       }
     ],
     "implements": [
@@ -461,28 +427,28 @@
         "label": "Decentralisation"
       },
       {
+        "id": "urn:ngm:class:autonomous-governance",
+        "label": "Autonomous Governance"
+      },
+      {
         "id": "urn:ngm:class:conviction-voting",
         "label": "Conviction Voting"
       },
       {
-        "id": "urn:ngm:class:decentralised-autonomous-organisation",
-        "label": "Decentralised Autonomous Organisation"
+        "id": "urn:ngm:class:dao-governance-standards",
+        "label": "DAO Governance Standards"
+      },
+      {
+        "id": "urn:ngm:class:distributed-governance",
+        "label": "Distributed Governance"
       },
       {
         "id": "urn:ngm:class:futarchy",
         "label": "Futarchy"
       },
       {
-        "id": "urn:ngm:class:holographic-consensus",
-        "label": "Holographic Consensus"
-      },
-      {
-        "id": "urn:ngm:class:liquid-democracy",
-        "label": "Liquid Democracy"
-      },
-      {
-        "id": "urn:ngm:class:optimistic-governance",
-        "label": "Optimistic Governance"
+        "id": "urn:ngm:class:polycentric-governance",
+        "label": "Polycentric Governance"
       }
     ],
     "contrastsWith": [
@@ -491,38 +457,38 @@
         "label": "Traditional Corporation"
       },
       {
-        "id": "urn:ngm:class:centralised-control",
-        "label": "Centralised Control"
+        "id": "urn:ngm:class:fossil-fuel-subsidies",
+        "label": "Fossil Fuel Subsidies"
       },
       {
-        "id": "urn:ngm:class:corporate-governance",
-        "label": "Corporate Governance"
+        "id": "urn:ngm:class:centralised-database",
+        "label": "Centralised Database"
       },
       {
-        "id": "urn:ngm:class:benevolent-dictatorship",
-        "label": "Benevolent Dictatorship"
+        "id": "urn:ngm:class:traditional-financial-system",
+        "label": "Traditional Financial System"
       },
       {
         "id": "urn:ngm:class:centralised-governance",
         "label": "Centralised Governance"
       },
       {
-        "id": "urn:ngm:class:delegated-proof-of-stake",
-        "label": "Delegated Proof of Stake"
+        "id": "urn:ngm:class:corporate-governance",
+        "label": "Corporate Governance"
       },
       {
-        "id": "urn:ngm:class:hierarchical-organisation",
-        "label": "Hierarchical Organisation"
+        "id": "urn:ngm:class:representative-democracy",
+        "label": "Representative Democracy"
       },
       {
-        "id": "urn:ngm:class:off-chain-governance",
-        "label": "Off-Chain Governance"
+        "id": "urn:ngm:class:technocracy",
+        "label": "Technocracy"
       }
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:collective-intelligence",
@@ -537,20 +503,20 @@
         "label": "Metaverse Governance"
       },
       {
+        "id": "urn:ngm:class:decentralised-finance",
+        "label": "Decentralised Finance"
+      },
+      {
+        "id": "urn:ngm:class:supply-chain-sustainability",
+        "label": "Supply Chain Sustainability"
+      },
+      {
+        "id": "urn:ngm:class:tokenised-carbon-credits",
+        "label": "Tokenised Carbon Credits"
+      },
+      {
         "id": "urn:ngm:class:ai-energy-optimisation",
         "label": "AI Energy Optimisation"
-      },
-      {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
-      },
-      {
-        "id": "urn:ngm:class:telecollaboration",
-        "label": "Telecollaboration"
-      },
-      {
-        "id": "urn:ngm:class:ai-alignment",
-        "label": "AI Alignment"
       }
     ],
     "uses": [
@@ -567,8 +533,8 @@
         "label": "Governance Token"
       },
       {
-        "id": "urn:ngm:class:multisig-wallet",
-        "label": "Multisig Wallet"
+        "id": "urn:ngm:class:multi-signature-wallet",
+        "label": "Multi-Signature Wallet"
       },
       {
         "id": "urn:ngm:class:on-chain-voting",
@@ -589,96 +555,104 @@
     ],
     "supports": [
       {
+        "id": "urn:ngm:class:net-zero-transition",
+        "label": "Net Zero Transition"
+      },
+      {
+        "id": "urn:ngm:class:sustainability",
+        "label": "Sustainability"
+      },
+      {
+        "id": "urn:ngm:class:sustainable-development-goals",
+        "label": "Sustainable Development Goals"
+      },
+      {
+        "id": "urn:ngm:class:ai-governance-framework",
+        "label": "AI Governance Framework"
+      },
+      {
+        "id": "urn:ngm:class:algorithmic-governance",
+        "label": "Algorithmic Governance"
+      },
+      {
+        "id": "urn:ngm:class:community-detection",
+        "label": "Community Detection"
+      },
+      {
         "id": "urn:ngm:class:decentralised-autonomous-organisation",
         "label": "Decentralised Autonomous Organisation"
       },
       {
-        "id": "urn:ngm:class:open-source",
-        "label": "Open-Source Project"
-      },
-      {
-        "id": "urn:ngm:class:platform-cooperative",
-        "label": "Platform Cooperative"
-      },
-      {
-        "id": "urn:ngm:class:distributed-collaboration",
-        "label": "Distributed Collaboration"
-      },
-      {
-        "id": "urn:ngm:class:open-source-governance",
-        "label": "Open Source Governance"
-      },
-      {
-        "id": "urn:ngm:class:edge-computing",
-        "label": "Edge Computing"
-      },
-      {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
-      },
-      {
-        "id": "urn:ngm:class:stream-processing",
-        "label": "Stream Processing"
+        "id": "urn:ngm:class:digital-public-infrastructure",
+        "label": "Digital Public Infrastructure"
       }
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:iso-iec-38500",
-        "label": "ISO-IEC 38500"
+        "id": "urn:ngm:class:eu-taxonomy",
+        "label": "Taxonomy Regulation"
       },
       {
-        "id": "urn:ngm:class:oecd-ai-principles",
-        "label": "OECD Principles on AI"
+        "id": "urn:ngm:class:paris-agreement",
+        "label": "Paris Agreement"
       },
       {
-        "id": "urn:ngm:class:cobit",
-        "label": "COBIT"
+        "id": "urn:ngm:class:unfccc",
+        "label": "UNFCCC"
       },
       {
-        "id": "urn:ngm:class:itil",
-        "label": "ITIL"
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
       },
       {
-        "id": "urn:ngm:class:togaf",
-        "label": "TOGAF"
+        "id": "urn:ngm:class:dao-governance-standards",
+        "label": "DAO Governance Standards"
       },
       {
-        "id": "urn:ngm:class:cloud-native-computing-foundation",
-        "label": "Cloud Native Computing Foundation"
+        "id": "urn:ngm:class:iso-37001-anti-bribery-management",
+        "label": "ISO 37001 Anti-Bribery Management"
       },
       {
-        "id": "urn:ngm:class:ieee",
-        "label": "IEEE"
+        "id": "urn:ngm:class:w3c-decentralized-governance",
+        "label": "W3C Decentralized Governance"
       },
       {
-        "id": "urn:ngm:class:ietf",
-        "label": "IETF"
+        "id": "urn:ngm:class:icma-green-bond-principles",
+        "label": "ICMA Green Bond Principles"
       }
     ],
     "partOf": [
       {
+        "id": "urn:ngm:class:green-finance",
+        "label": "Green Finance"
+      },
+      {
+        "id": "urn:ngm:class:decentralised-autonomous-organisation",
+        "label": "Decentralised Autonomous Organisation"
+      },
+      {
         "id": "urn:ngm:class:decentralised-governance",
         "label": "Decentralised Governance"
+      },
+      {
+        "id": "urn:ngm:class:digital-public-infrastructure",
+        "label": "Digital Public Infrastructure"
       },
       {
         "id": "urn:ngm:class:institutional-design",
         "label": "Institutional Design"
       },
       {
-        "id": "urn:ngm:class:decentralisation",
-        "label": "Decentralisation"
+        "id": "urn:ngm:class:platform-cooperative",
+        "label": "Platform Cooperative"
       },
       {
-        "id": "urn:ngm:class:cloud-computing",
-        "label": "Cloud Computing"
+        "id": "urn:ngm:class:virtual-community-platform",
+        "label": "Virtual Community Platform"
       },
       {
-        "id": "urn:ngm:class:computing-infrastructure",
-        "label": "Computing Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:artificial-intelligence",
-        "label": "Artificial Intelligence"
+        "id": "urn:ngm:class:capital-markets",
+        "label": "Capital Markets"
       }
     ],
     "relatedTo": [
@@ -810,8 +784,8 @@
       "label": "SmartContracts"
     },
     {
-      "slug": "token-economics",
-      "label": "TokenEconomics"
+      "slug": "tokenomics",
+      "label": "Tokenomics"
     },
     {
       "slug": "transparent-governance",
@@ -827,5 +801,117 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.spglobal.com/energy/en/news-research/latest-news/energy-transition/052522-as-verra-halts-tokenization-of-carbon-credits-toucan-vows-to-keep-web3-ethos-alive"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://verra.org/verra-addresses-crypto-instruments-and-tokens/"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://verra.org/verra-concludes-consultation-on-third-party-crypto-instruments-and-tokens/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://docs.toucan.earth/resources/frequently-asked-questions/faq-for-transition-to-open-source"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://token-alphabet.com/coins/klima-protocol-k2"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://defillama.com/protocol/klimadao"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://coinmarketcap.com/currencies/klimadao/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.onchainatlas.org/regen-network/history/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.regen.network/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://docs.celo.org/learn/celo-l1"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://docs.celo.org/operate/notices/archive/l2-migration"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.microsoft.com/en-us/research/publication/liberal-radicalism-a-flexible-design-for-philanthropic-matching-funds/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://gitcoin.co/blog/gr15-results"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://gitcoin.co/campaigns/gitcoin-grants-21-gg21"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://gitcoin.co/case-studies/gg21-ccn-climate-solutions-retrospective"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://gitcoin.co/campaigns/gitcoin-grants-24-gg24"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://caper.network/wiki/daos/public-goods/gitcoin-dao"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://hypercerts.org/docs/whitepaper/retrospective-funding/"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://icvcm.org/the-integrity-council-approves-methodologies-for-coal-transition-and-forest-restoration/"
+    },
+    {
+      "id": "20",
+      "rel": "standard",
+      "resource": "https://www.wyoleg.gov/Legislation/2021/SF0038"
+    },
+    {
+      "id": "21",
+      "rel": "standard",
+      "resource": "https://www.legislation.gov.uk/uksi/2026/102/made"
+    },
+    {
+      "id": "22",
+      "rel": "standard",
+      "resource": "https://www.fca.org.uk/publications/policy-statements/cryptoasset-regime"
+    }
+  ]
 }

@@ -21,7 +21,6 @@ contrastsWith:
   - urn:ngm:class:privacy
   - urn:ngm:class:data-privacy
   - urn:ngm:class:privacy-enhancing-technologies
-  - urn:ngm:class:privacy-enhancing-technologies
 uses:
   - urn:ngm:class:facial-recognition
 supports:

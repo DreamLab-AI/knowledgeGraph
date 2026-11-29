@@ -61,12 +61,12 @@
         "label": "Latency"
       },
       {
-        "id": "urn:ngm:class:content-delivery-network-cdn",
-        "label": "Content Delivery Network (CDN)"
+        "id": "urn:ngm:class:content-delivery-network",
+        "label": "Content Delivery Network"
       },
       {
-        "id": "urn:ngm:class:database-system",
-        "label": "Database System"
+        "id": "urn:ngm:class:database",
+        "label": "Database"
       }
     ]
   },
@@ -119,8 +119,8 @@
         "label": "Block Storage"
       },
       {
-        "id": "urn:ngm:class:database-system",
-        "label": "Database System"
+        "id": "urn:ngm:class:database",
+        "label": "Database"
       },
       {
         "id": "urn:ngm:class:object-storage",
@@ -269,6 +269,12 @@
         "label": "Digital Twin"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:ai-infrastructure",
@@ -309,18 +315,14 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
       {
         "id": "urn:ngm:class:technology-infrastructure-domain-layer",
         "label": "Infrastructure Layer"
-      },
-      {
-        "id": "urn:ngm:class:infrastructuredomain",
-        "label": "InfrastructureDomain"
       }
     ],
     "relatedTo": [
@@ -367,6 +369,10 @@
     {
       "slug": "data-storage-layer",
       "label": "Data Storage Layer"
+    },
+    {
+      "slug": "processor",
+      "label": "Processor"
     },
     {
       "slug": "storage-layer",

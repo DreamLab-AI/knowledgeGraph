@@ -39,10 +39,6 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:agentic-workflow",
-        "label": "Agentic Workflow"
-      },
-      {
         "id": "urn:ngm:class:tool-use",
         "label": "Tool Use"
       },
@@ -145,8 +141,8 @@
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:ai-research-assistant",
@@ -165,8 +161,8 @@
         "label": "Data Engineering"
       },
       {
-        "id": "urn:ngm:class:multi-agent-systems",
-        "label": "Multi-Agent Systems"
+        "id": "urn:ngm:class:multi-agent-system",
+        "label": "Multi-Agent System"
       },
       {
         "id": "urn:ngm:class:retrieval-augmented-generation",

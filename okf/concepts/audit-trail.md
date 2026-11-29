@@ -4,7 +4,7 @@ type: Class
 title: Audit Trail
 resource: urn:ngm:class:audit-trail
 domain: artificial-intelligence
-description: A chronological, tamper-evident record of system activities, transactions, and events that enables reconstruction and verification of sequences of operations for compliance, security, and forensic analysis.
+description: "An audit trail is a chronological record of who did what, to which resource, when and with what outcome, kept so that a sequence of operations can later be reconstructed and verified. It differs from an ordinary application log in being complete, attributable to authenticated principals, protected against alteration and retained under a defined policy, which gives it evidential weight in security "
 maturity: established
 quality: 0.35
 is-a:
@@ -19,7 +19,6 @@ hasPart:
   - urn:ngm:class:timestamp-records
   - urn:ngm:class:transaction-records
   - urn:ngm:class:user-activity-logs
-  - urn:ngm:class:event-log
   - urn:ngm:class:cryptographic-hash-chain
   - urn:ngm:class:digital-signature-record
 requires:
@@ -52,7 +51,7 @@ contrastsWith:
   - urn:ngm:class:volatile-telemetry
 bridgesTo:
   - urn:ngm:class:blockchain
-  - urn:ngm:class:distributed-ledger-technology
+  - urn:ngm:class:distributed-ledger
   - urn:ngm:class:smart-contract
 uses:
   - urn:ngm:class:hash-function
@@ -71,7 +70,7 @@ supports:
   - urn:ngm:class:ai-governance
 standardizedBy:
   - urn:ngm:class:etsi-gr-arf-010
-  - urn:ngm:class:iso-iec-27001
+  - urn:ngm:class:iso-27001
   - urn:ngm:class:nist-csf-2-0
   - urn:ngm:class:pci-dss-v4-0
   - urn:ngm:class:eu-ai-act-article-12
@@ -89,9 +88,9 @@ relatedTo:
   - urn:ngm:class:zero-trust-architecture
   - urn:ngm:class:chain-of-custody
   - urn:ngm:class:evidence-management
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Audit Trail
 
-A chronological, tamper-evident record of system activities, transactions, and events that enables reconstruction and verification of sequences of operations for compliance, security, and forensic analysis.
+An audit trail is a chronological record of who did what, to which resource, when and with what outcome, kept so that a sequence of operations can later be reconstructed and verified. It differs from an ordinary application log in being complete, attributable to authenticated principals, protected against alteration and retained under a defined policy, which gives it evidential weight in security investigations, regulatory supervision and legal proceedings.

@@ -11,7 +11,7 @@ is-a:
   - urn:ngm:class:decentralised-autonomous-organisation
 hasPart:
   - urn:ngm:class:governance-token
-  - urn:ngm:class:multisig
+  - urn:ngm:class:multisignature
 requires:
   - urn:ngm:class:smart-contract
 enables:

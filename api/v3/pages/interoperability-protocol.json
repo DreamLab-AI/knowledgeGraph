@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "An interoperability protocol is a formally specified set of rules, message formats, sequencing constraints, and coordination mechanisms that enable independently implemented systems, networks, or platforms to exchange information and invoke services without requiring shared internal architecture or governance. Such protocols define both syntactic structure and semantic contracts so that heterogeneous participants can interact predictably and verifiably. Interoperability protocols range from low-level wire formats to high-level semantic agreements, and form the foundational connective tissue of distributed computing ecosystems including blockchain networks, spatial computing platforms, AI service meshes, and cross-organisational data exchanges. Their design and governance determine whether digital infrastructure remains open and composable or becomes fragmented and extractive.",
+  "definition": "An interoperability protocol is a publicly specified set of message formats, sequencing rules and semantic contracts that lets independently built systems exchange data and invoke one another's services without sharing code, vendor or governance. Its defining property is an open, implementable specification, ideally with conformance tests, so that unrelated parties can build compatible software from the text alone. Examples range from HTTP and OAuth to OpenXR, FHIR, the Model Context Protocol and cross-chain messaging systems.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:network-protocol",
@@ -82,10 +82,6 @@
       {
         "id": "urn:ngm:class:vendor-lock-in",
         "label": "Vendor Lock-In"
-      },
-      {
-        "id": "urn:ngm:class:api",
-        "label": "Proprietary API"
       }
     ],
     "bridgesTo": [
@@ -169,14 +165,6 @@
       {
         "id": "urn:ngm:class:decentralised-identifier",
         "label": "Decentralised Identifier"
-      },
-      {
-        "id": "urn:ngm:class:semantic-web",
-        "label": "Semantic Web"
-      },
-      {
-        "id": "urn:ngm:class:verifiable-credentials",
-        "label": "Verifiable Credential"
       }
     ]
   },
@@ -302,8 +290,8 @@
         "label": "Distributed Collaboration"
       },
       {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
       }
     ],
     "dependsOn": [
@@ -382,6 +370,10 @@
       {
         "id": "urn:ngm:class:routing-algorithm",
         "label": "Routing Algorithm"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -416,8 +408,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -450,8 +442,8 @@
         "label": "Edge Computing"
       },
       {
-        "id": "urn:ngm:class:microservices",
-        "label": "Microservices"
+        "id": "urn:ngm:class:infra-computing-and-cloud",
+        "label": "Computing and Cloud"
       }
     ]
   },
@@ -502,5 +494,122 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc9000"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc9114"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc9110"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc9413"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/did-1.0/"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/vc-data-model-2.0/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://research.academyimmersive.org/immersive-ecosystem/standards-bodies/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.khronos.org/news/press/khronos-releases-openxr-1.1-to-further-streamline-cross-platform-xr-development"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.getmaxim.ai/articles/agent-communication-protocols/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://modelcontextprotocol.io/specification/2026-07-28/changelog"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://blog.modelcontextprotocol.io/posts/2026-07-28/"
+    },
+    {
+      "id": "13",
+      "rel": "standard",
+      "resource": "https://a2a-protocol.org/latest/specification/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://aiwiki.ai/wiki/a2a_protocol/raw"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://healthit.gov/wp-content/uploads/2025/09/2026AnnualMeeting_Listening-Session-Health-IT-Policymaking-on-the-Horizon.pdf"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://standards.nhs.uk/published-standards/health-level-7-fast-healthcare-interoperability-resources"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.govinfo.gov/content/pkg/FR-2026-10-28/pdf/2026-21943.pdf"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://nftbirdies.com/article/cross-chain-messaging-explained-layerzero-wormhole-ccip-and-the-future-of-web3-ux/"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.spark.money/glossary/interoperability"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://chain.link/blog/ccip-v-1-5-upgrade"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://docs.chain.link/oracle-platform/interoperability-standard"
+    },
+    {
+      "id": "22",
+      "rel": "standard",
+      "resource": "https://committee.iso.org/standard/82098.html?browse=ics"
+    },
+    {
+      "id": "23",
+      "rel": "standard",
+      "resource": "https://www.itu.int/rec/T-REC-X.1414/en"
+    }
+  ]
 }

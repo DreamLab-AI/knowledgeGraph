@@ -4,13 +4,13 @@ type: Class
 title: Governance Token
 resource: urn:ngm:class:governance-token
 domain: blockchain
-description: Governance Token is a class of ERC-20 (or equivalent chain-native) fungible cryptographic asset that confers programmable voting rights and protocol decision-making authority over a Decentralised Autonomous Organisation or smart-contract protocol, unbundling political control (one-token-one-v...
+description: A governance token is a transferable, often ERC-20, fungible token that gives its holder voting rights over the decisions of a decentralised autonomous organisation or smart-contract protocol, such as parameter changes, upgrades and treasury spending. Voting power is typically proportional to the holder's balance; in on-chain Ethereum governance it is commonly read from past checkpoints through Op
 maturity: established
 quality: 0.52
 is-a:
   - urn:ngm:class:bc-token-and-asset
   - urn:ngm:class:fungible-token
-  - urn:ngm:class:erc20-token
+  - urn:ngm:class:erc-20
   - urn:ngm:class:digital-asset
   - urn:ngm:class:crypto-asset
   - urn:ngm:class:coordination-primitive
@@ -23,8 +23,7 @@ hasPart:
   - urn:ngm:class:vesting-schedule
   - urn:ngm:class:voting-power
   - urn:ngm:class:proposal-system
-  - urn:ngm:class:erc-20-tokens
-  - urn:ngm:class:delegation-system
+  - urn:ngm:class:erc-20
   - urn:ngm:class:token-treasury
   - urn:ngm:class:checkpoint-mapping
 requires:
@@ -35,7 +34,6 @@ requires:
   - urn:ngm:class:smart-contract
   - urn:ngm:class:token-standard
   - urn:ngm:class:wallet
-  - urn:ngm:class:block-height
 enables:
   - urn:ngm:class:decentralised-governance
   - urn:ngm:class:liquid-democracy
@@ -43,7 +41,6 @@ enables:
   - urn:ngm:class:vote-delegation
   - urn:ngm:class:on-chain-voting
   - urn:ngm:class:treasury-management
-  - urn:ngm:class:decentralised-governance
   - urn:ngm:class:protocol-parameter-control
   - urn:ngm:class:gauge-weight-allocation
 dependsOn:
@@ -60,7 +57,7 @@ implements:
   - urn:ngm:class:holographic-consensus
   - urn:ngm:class:open-zeppelin-governor
   - urn:ngm:class:optimistic-governance
-  - urn:ngm:class:vote-escrow-model
+  - urn:ngm:class:vote-escrow
   - urn:ngm:class:conviction-voting
   - urn:ngm:class:quadratic-voting
 contrastsWith:
@@ -81,7 +78,6 @@ uses:
   - urn:ngm:class:timelock
   - urn:ngm:class:merkle-tree
   - urn:ngm:class:snapshot-voting
-  - urn:ngm:class:eip-712
   - urn:ngm:class:vesting-contract
 supports:
   - urn:ngm:class:cross-chain-governance
@@ -89,7 +85,6 @@ supports:
   - urn:ngm:class:decentralised-autonomous-organisation
   - urn:ngm:class:liquidity-mining
   - urn:ngm:class:meta-governance
-  - urn:ngm:class:defi-protocol
   - urn:ngm:class:defi-protocol
   - urn:ngm:class:retroactive-airdrops
 standardizedBy:
@@ -99,9 +94,7 @@ standardizedBy:
   - urn:ngm:class:erc-2612-permit
   - urn:ngm:class:erc-20-votes
   - urn:ngm:class:open-zeppelin-governor-contracts
-  - urn:ngm:class:erc20votes
   - urn:ngm:class:erc-5805-voting-token
-  - urn:ngm:class:compound-governor-bravo
 relatedTo:
   - urn:ngm:class:curve-wars
   - urn:ngm:class:liquidity-mining
@@ -111,9 +104,9 @@ relatedTo:
   - urn:ngm:class:defi-summer
   - urn:ngm:class:retroactive-airdrop
   - urn:ngm:class:whale-plutocracy
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Governance Token
 
-Governance Token is a class of ERC-20 (or equivalent chain-native) fungible cryptographic asset that confers programmable voting rights and protocol decision-making authority over a Decentralised Autonomous Organisation or smart-contract protocol, unbundling political control (one-token-one-v...
+A governance token is a transferable, often ERC-20, fungible token that gives its holder voting rights over the decisions of a decentralised autonomous organisation or smart-contract protocol, such as parameter changes, upgrades and treasury spending. Voting power is typically proportional to the holder's balance; in on-chain Ethereum governance it is commonly read from past checkpoints through OpenZeppelin's ERC20Votes extension, under which only delegated balances count as votes.

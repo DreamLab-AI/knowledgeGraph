@@ -30,7 +30,7 @@ contrastsWith:
   - urn:ngm:class:ethereum-smart-contract-platform-virtual-machine
 bridgesTo:
   - urn:ngm:class:security
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
 uses:
   - urn:ngm:class:opcodes
   - urn:ngm:class:transaction

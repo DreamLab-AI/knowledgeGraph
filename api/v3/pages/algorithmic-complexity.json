@@ -314,8 +314,8 @@
         "label": "Constraint Satisfaction"
       },
       {
-        "id": "urn:ngm:class:graph-algorithm",
-        "label": "Graph Algorithm"
+        "id": "urn:ngm:class:graph-algorithms",
+        "label": "Graph Algorithms"
       },
       {
         "id": "urn:ngm:class:graph-isomorphism",
@@ -480,8 +480,8 @@
         "label": "Clay Mathematics Institute"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -504,8 +504,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -524,8 +524,28 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:benign-overfitting",
+        "label": "Benign Overfitting"
+      },
+      {
+        "id": "urn:ngm:class:inductive-bias",
+        "label": "Inductive Bias"
+      },
+      {
         "id": "urn:ngm:class:information-theory",
         "label": "Information Theory"
+      },
+      {
+        "id": "urn:ngm:class:kernel-methods",
+        "label": "Kernel Methods"
+      },
+      {
+        "id": "urn:ngm:class:scaling-laws",
+        "label": "Scaling Laws"
+      },
+      {
+        "id": "urn:ngm:class:stochastic-gradient-descent",
+        "label": "Stochastic Gradient Descent"
       },
       {
         "id": "urn:ngm:class:algebraic-geometry",
@@ -534,26 +554,6 @@
       {
         "id": "urn:ngm:class:coding-theory",
         "label": "Coding Theory"
-      },
-      {
-        "id": "urn:ngm:class:constraint-satisfaction",
-        "label": "Constraint Satisfaction"
-      },
-      {
-        "id": "urn:ngm:class:knowledge-graph",
-        "label": "Knowledge Graph"
-      },
-      {
-        "id": "urn:ngm:class:kolmogorov-complexity",
-        "label": "Kolmogorov Complexity"
-      },
-      {
-        "id": "urn:ngm:class:ontology",
-        "label": "Ontology"
-      },
-      {
-        "id": "urn:ngm:class:theoretical-computer-science",
-        "label": "Theoretical Computer Science"
       }
     ]
   },

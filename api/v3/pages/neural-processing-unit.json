@@ -4,18 +4,18 @@
   "slug": "neural-processing-unit",
   "public": true,
   "classIri": "urn:ngm:class:neural-processing-unit",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A Neural Processing Unit (NPU) is a specialised integrated circuit designed to accelerate neural network inference workloads by providing high-throughput, energy-efficient execution of the matrix multiplication and convolution operations that dominate deep learning computation. NPUs are integrated into mobile SoCs, personal computers, and edge devices to enable on-device AI inference without reliance on cloud compute, targeting performance-per-watt objectives unachievable by general-purpose CPUs or GPUs for these workloads.",
+  "definition": "A neural processing unit (NPU) is a specialised processor block, usually integrated into a system-on-chip, that executes neural-network inference with far better performance per watt than a general-purpose CPU or GPU. It is built around dense matrix and convolution arithmetic at low numerical precision, with local memory sized to keep data close to the compute units. NPUs allow smartphones, laptops, cameras and vehicles to run AI models locally rather than in the cloud.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-hardware",
@@ -34,7 +34,7 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:neural-network-quantisation",
+        "id": "urn:ngm:class:quantisation",
         "label": "Model Quantisation"
       },
       {
@@ -52,16 +52,24 @@
         "label": "Edge AI"
       },
       {
-        "id": "urn:ngm:class:real-time-ai-inference",
-        "label": "Real-Time AI Inference"
+        "id": "urn:ngm:class:real-time-inference",
+        "label": "Real-Time Inference"
       },
       {
-        "id": "urn:ngm:class:ai-inference",
+        "id": "urn:ngm:class:inference",
         "label": "Private AI Inference"
       },
       {
         "id": "urn:ngm:class:on-device-llm",
         "label": "On-Device LLM"
+      },
+      {
+        "id": "urn:ngm:class:edge-computing",
+        "label": "Edge Computing"
+      },
+      {
+        "id": "urn:ngm:class:deep-learning",
+        "label": "Deep Learning"
       }
     ],
     "dependsOn": [
@@ -70,8 +78,8 @@
         "label": "Memory Bandwidth"
       },
       {
-        "id": "urn:ngm:class:semiconductor-fabrication",
-        "label": "Semiconductor Fabrication"
+        "id": "urn:ngm:class:semiconductor-manufacturing",
+        "label": "Semiconductor Manufacturing"
       }
     ],
     "implements": [
@@ -120,6 +128,10 @@
       {
         "id": "urn:ngm:class:quantisation",
         "label": "INT8 Quantisation"
+      },
+      {
+        "id": "urn:ngm:class:neural-network",
+        "label": "Neural Network"
       }
     ],
     "supports": [
@@ -128,8 +140,8 @@
         "label": "Computer Vision"
       },
       {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       },
       {
         "id": "urn:ngm:class:natural-language-processing",
@@ -141,12 +153,36 @@
       {
         "id": "urn:ngm:class:system-on-chip",
         "label": "System-on-Chip"
+      },
+      {
+        "id": "urn:ngm:class:ai-hardware",
+        "label": "AI Hardware"
+      },
+      {
+        "id": "urn:ngm:class:ai-infrastructure",
+        "label": "AI Infrastructure"
       }
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:npu",
-        "label": "NPU"
+        "id": "urn:ngm:class:ai-infrastructure",
+        "label": "AI Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:artificial-intelligence",
+        "label": "Artificial Intelligence"
+      },
+      {
+        "id": "urn:ngm:class:tensor-processing-unit",
+        "label": "Tensor Processing Unit"
+      },
+      {
+        "id": "urn:ngm:class:fpga",
+        "label": "FPGA"
+      },
+      {
+        "id": "urn:ngm:class:hardware-acceleration",
+        "label": "Hardware Acceleration"
       }
     ]
   },
@@ -195,12 +231,12 @@
   "inheritedRelations": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:field-programmable-gate-array",
-        "label": "Field-Programmable Gate Array"
+        "id": "urn:ngm:class:fpga",
+        "label": "FPGA"
       },
       {
-        "id": "urn:ngm:class:graphics-processing-unit",
-        "label": "Graphics Processing Unit"
+        "id": "urn:ngm:class:gpu",
+        "label": "GPU"
       },
       {
         "id": "urn:ngm:class:high-bandwidth-memory",
@@ -233,8 +269,8 @@
         "label": "Cooling System"
       },
       {
-        "id": "urn:ngm:class:semiconductor-fabrication",
-        "label": "Semiconductor Fabrication"
+        "id": "urn:ngm:class:semiconductor-manufacturing",
+        "label": "Semiconductor Manufacturing"
       },
       {
         "id": "urn:ngm:class:distributed-storage",
@@ -267,10 +303,6 @@
         "label": "Autonomous Robot"
       },
       {
-        "id": "urn:ngm:class:deep-learning",
-        "label": "Deep Learning"
-      },
-      {
         "id": "urn:ngm:class:large-language-model",
         "label": "Large Language Model"
       },
@@ -287,12 +319,16 @@
         "label": "Federated Learning"
       },
       {
-        "id": "urn:ngm:class:real-time-inference",
-        "label": "Real-Time Inference"
-      },
-      {
         "id": "urn:ngm:class:cloud-computing",
         "label": "Cloud Computing"
+      },
+      {
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
+      },
+      {
+        "id": "urn:ngm:class:orchestration",
+        "label": "Orchestration"
       }
     ],
     "dependsOn": [
@@ -395,6 +431,10 @@
       {
         "id": "urn:ngm:class:serverless-architecture",
         "label": "Serverless Computing"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -449,15 +489,11 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
-      {
-        "id": "urn:ngm:class:ai-infrastructure",
-        "label": "AI Infrastructure"
-      },
       {
         "id": "urn:ngm:class:data-centre",
         "label": "Data Center"
@@ -473,8 +509,8 @@
         "label": "Distributed Computing"
       },
       {
-        "id": "urn:ngm:class:training",
-        "label": "Training"
+        "id": "urn:ngm:class:model-training",
+        "label": "Model Training"
       },
       {
         "id": "urn:ngm:class:cloud-infrastructure",
@@ -498,7 +534,20 @@
       }
     ]
   },
-  "wikilinks": [],
+  "wikilinks": [
+    {
+      "slug": "ai-hardware",
+      "label": "AI Hardware"
+    },
+    {
+      "slug": "artificial-intelligence",
+      "label": "Artificial Intelligence"
+    },
+    {
+      "slug": "edge-computing",
+      "label": "Edge Computing"
+    }
+  ],
   "backlinks": [
     {
       "slug": "edge-computing",
@@ -507,11 +556,115 @@
     {
       "slug": "hardware-and-edge",
       "label": "Hardware and Edge"
+    },
+    {
+      "slug": "ms-phi-models",
+      "label": "MS Phi models"
+    },
+    {
+      "slug": "openvino",
+      "label": "OpenVINO"
+    },
+    {
+      "slug": "processor",
+      "label": "Processor"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.edgepedia.org/hailo-8"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.qualcomm.com/news/releases/2025/09/new-snapdragon-x2-elite-extreme-and-snapdragon-x2-elite-are-the-"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.intel.com/llm/content/www/us/en/content-details/871378/intel-core-ultra-series-3-processors-product-brief.md"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.apple.com/newsroom/2017/09/the-future-is-here-iphone-x/"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.huawei.com/en/news/2017/9/mobile-ai-ifa-2017"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.apple.com/newsroom/2018/09/apple-introduces-iphone-xr/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.intel.com/content/www/us/en/newsroom/news/2023-intel-innovation-day-1-all-news.html"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.apple.com/newsroom/2024/05/apple-introduces-m4-chip/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://learn.microsoft.com/en-us/windows/ai/npu-devices/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://aiwiki.ai/wiki/edge_tpu/raw"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.microsoft.com/en-us/windows/business/devices/copilot-plus-pcs"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.intel.com/content/www/us/en/newsroom/news/client-computing/intel-unveils-panther-lake-architecture-first-ai-pc-platform-built-on-18a.html"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.pcworld.com/article/2928765/panther-lake-unveiled-a-deep-dive-into-intels-next-gen-laptop-cpu.html"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.notebookcheck.net/Copilot-PCs-Why-the-NPU-is-no-longer-a-reason-to-buy-a-laptop.1456843.0.html"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.apple.com/newsroom/2025/10/apple-unleashes-m5-the-next-big-leap-in-ai-performance-for-apple-silicon/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://machinelearning.apple.com/research/apple-foundation-models-2025-updates"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.apple.com/newsroom/2026/03/apple-debuts-m5-pro-and-m5-max-to-supercharge-the-most-demanding-pro-workflows/"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.apple.com/newsroom/2026/08/apple-introduces-m6-and-m5-ultra-for-a-big-leap-in-performance-and-ai-compute/"
+    }
+  ]
 }

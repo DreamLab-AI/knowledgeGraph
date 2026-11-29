@@ -70,10 +70,6 @@
       {
         "id": "urn:ngm:class:debugging",
         "label": "Software Debugging"
-      },
-      {
-        "id": "urn:ngm:class:debugging",
-        "label": "Software Debugging"
       }
     ],
     "bridgesTo": [],
@@ -83,8 +79,8 @@
         "label": "Explainable AI"
       },
       {
-        "id": "urn:ngm:class:model-interpretability",
-        "label": "Model Interpretability"
+        "id": "urn:ngm:class:interpretability",
+        "label": "Interpretability"
       },
       {
         "id": "urn:ngm:class:root-cause-analysis",
@@ -103,10 +99,6 @@
       {
         "id": "urn:ngm:class:mlops",
         "label": "MLOps"
-      },
-      {
-        "id": "urn:ngm:class:machine-learning-discipline-model",
-        "label": "Machine Learning Model"
       }
     ],
     "standardizedBy": [],
@@ -122,8 +114,8 @@
         "label": "Observability"
       },
       {
-        "id": "urn:ngm:class:testing",
-        "label": "Testing"
+        "id": "urn:ngm:class:software-testing",
+        "label": "Software Testing"
       }
     ]
   },
@@ -177,80 +169,96 @@
   "inheritedRelations": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:data-pipeline",
-        "label": "Data Pipeline"
+        "id": "urn:ngm:class:alignment-evaluation",
+        "label": "Alignment Evaluation"
       },
       {
-        "id": "urn:ngm:class:edge-computing",
-        "label": "Edge Computing"
+        "id": "urn:ngm:class:benchmark-evaluation",
+        "label": "Evaluation Benchmarks and Leaderboards"
       },
       {
-        "id": "urn:ngm:class:gpu-compute",
-        "label": "GPU Compute"
+        "id": "urn:ngm:class:capability-elicitation",
+        "label": "Capability Elicitation"
       },
       {
-        "id": "urn:ngm:class:mlops",
-        "label": "MLOps"
+        "id": "urn:ngm:class:evaluation-metric",
+        "label": "Evaluation Metric"
       },
       {
-        "id": "urn:ngm:class:model-serving",
-        "label": "Model Serving"
+        "id": "urn:ngm:class:human-preference-evaluation",
+        "label": "Human Preference Evaluation"
       },
       {
-        "id": "urn:ngm:class:vector-database",
-        "label": "Vector Database"
+        "id": "urn:ngm:class:llm-as-judge",
+        "label": "LLM-as-Judge"
       },
       {
-        "id": "urn:ngm:class:computer-vision",
-        "label": "Computer Vision"
+        "id": "urn:ngm:class:red-teaming",
+        "label": "Red-Teaming"
       },
       {
-        "id": "urn:ngm:class:deep-learning",
-        "label": "Deep Learning"
+        "id": "urn:ngm:class:safety-evaluation",
+        "label": "Safety Evaluation"
       }
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:empirical-experimental-design-tracking",
-        "label": "Experiment Tracking"
+        "id": "urn:ngm:class:ai-model-card",
+        "label": "Model Card"
       },
       {
-        "id": "urn:ngm:class:ground-truth",
-        "label": "Ground Truth"
+        "id": "urn:ngm:class:calibration",
+        "label": "Calibration"
+      },
+      {
+        "id": "urn:ngm:class:empirical-experimental-design-tracking",
+        "label": "Experiment Tracking"
       },
       {
         "id": "urn:ngm:class:ground-truth-labels",
         "label": "Ground Truth"
       },
       {
+        "id": "urn:ngm:class:held-out-test-set",
+        "label": "Held-Out Test Set"
+      },
+      {
+        "id": "urn:ngm:class:human-oracle",
+        "label": "Human Oracle"
+      },
+      {
         "id": "urn:ngm:class:labelled-data",
         "label": "Labelled Data"
       },
       {
-        "id": "urn:ngm:class:distributed-storage",
-        "label": "Distributed Storage"
-      },
-      {
-        "id": "urn:ngm:class:high-performance-computing",
-        "label": "High-Performance Computing"
-      },
-      {
-        "id": "urn:ngm:class:networking-fabric",
-        "label": "Networking Fabric"
-      },
-      {
-        "id": "urn:ngm:class:cooling-system",
-        "label": "Cooling Systems"
+        "id": "urn:ngm:class:prompt-sensitivity",
+        "label": "Prompt Sensitivity"
       }
     ],
     "enables": [
+      {
+        "id": "urn:ngm:class:ai-ethics",
+        "label": "AI Ethics"
+      },
       {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
       },
       {
-        "id": "urn:ngm:class:ai-safety-evaluation",
-        "label": "AI Safety Evaluation"
+        "id": "urn:ngm:class:ai-model-card",
+        "label": "Model Card"
+      },
+      {
+        "id": "urn:ngm:class:alignment-evaluation",
+        "label": "Alignment Evaluation"
+      },
+      {
+        "id": "urn:ngm:class:eval-factsheet",
+        "label": "Eval Factsheet"
+      },
+      {
+        "id": "urn:ngm:class:frontier-ai",
+        "label": "Frontier Model"
       },
       {
         "id": "urn:ngm:class:model-deployment",
@@ -259,28 +267,24 @@
       {
         "id": "urn:ngm:class:model-selection",
         "label": "Model Selection"
-      },
-      {
-        "id": "urn:ngm:class:safety-evaluation",
-        "label": "AI Safety Evaluation"
-      },
-      {
-        "id": "urn:ngm:class:federated-learning",
-        "label": "Federated Learning"
-      },
+      }
+    ],
+    "dependsOn": [
       {
         "id": "urn:ngm:class:large-language-model",
         "label": "Large Language Model"
       },
       {
-        "id": "urn:ngm:class:real-time-inference",
-        "label": "Real-Time Inference"
-      }
-    ],
-    "dependsOn": [
-      {
         "id": "urn:ngm:class:machine-learning-discipline-pipeline",
         "label": "Machine Learning Pipeline"
+      },
+      {
+        "id": "urn:ngm:class:reinforcement-learning-from-human-feedback",
+        "label": "Reinforcement Learning from Human Feedback"
+      },
+      {
+        "id": "urn:ngm:class:reward-model",
+        "label": "Reward Model"
       },
       {
         "id": "urn:ngm:class:training-data",
@@ -297,21 +301,29 @@
       {
         "id": "urn:ngm:class:open-source-software",
         "label": "Open Source Software"
-      },
-      {
-        "id": "urn:ngm:class:data-pipeline",
-        "label": "Data Pipeline"
-      },
-      {
-        "id": "urn:ngm:class:feature-engineering",
-        "label": "Feature Engineering"
-      },
-      {
-        "id": "urn:ngm:class:active-learning",
-        "label": "Active Learning"
       }
     ],
     "implements": [
+      {
+        "id": "urn:ngm:class:adversarial-testing",
+        "label": "Adversarial Evaluation"
+      },
+      {
+        "id": "urn:ngm:class:bradley-terry-model",
+        "label": "Bradley-Terry Model"
+      },
+      {
+        "id": "urn:ngm:class:dynamic-evaluation",
+        "label": "Dynamic Evaluation"
+      },
+      {
+        "id": "urn:ngm:class:elo-rating",
+        "label": "ELO Rating"
+      },
+      {
+        "id": "urn:ngm:class:uncertainty-quantification",
+        "label": "Uncertainty Quantification"
+      },
       {
         "id": "urn:ngm:class:containerisation",
         "label": "Containerisation"
@@ -323,29 +335,21 @@
       {
         "id": "urn:ngm:class:active-learning",
         "label": "Active Learning"
-      },
-      {
-        "id": "urn:ngm:class:attention-mechanism",
-        "label": "Attention Mechanism"
-      },
-      {
-        "id": "urn:ngm:class:backpropagation",
-        "label": "Backpropagation"
-      },
-      {
-        "id": "urn:ngm:class:bayesian-inference",
-        "label": "Bayesian Inference"
-      },
-      {
-        "id": "urn:ngm:class:continual-learning",
-        "label": "Continual Learning"
-      },
-      {
-        "id": "urn:ngm:class:data-driven-learning",
-        "label": "Data-Driven Learning"
       }
     ],
     "contrastsWith": [
+      {
+        "id": "urn:ngm:class:benchmark-contamination",
+        "label": "Benchmark Contamination"
+      },
+      {
+        "id": "urn:ngm:class:benchmark-saturation",
+        "label": "Benchmark Saturation"
+      },
+      {
+        "id": "urn:ngm:class:goodhart-s-law",
+        "label": "Goodhart's Law"
+      },
       {
         "id": "urn:ngm:class:model-training",
         "label": "Model Training"
@@ -365,14 +369,6 @@
       {
         "id": "urn:ngm:class:rule-based-systems",
         "label": "Rule-Based System"
-      },
-      {
-        "id": "urn:ngm:class:symbolic-ai",
-        "label": "Symbolic AI"
-      },
-      {
-        "id": "urn:ngm:class:application-layer",
-        "label": "Application Layer"
       }
     ],
     "bridgesTo": [
@@ -411,8 +407,20 @@
     ],
     "uses": [
       {
+        "id": "urn:ngm:class:aime",
+        "label": "AIME"
+      },
+      {
+        "id": "urn:ngm:class:arena-hard",
+        "label": "Arena-Hard"
+      },
+      {
         "id": "urn:ngm:class:benchmarks",
         "label": "Benchmarks"
+      },
+      {
+        "id": "urn:ngm:class:chatbot-arena",
+        "label": "Chatbot Arena"
       },
       {
         "id": "urn:ngm:class:confusion-matrix",
@@ -423,27 +431,27 @@
         "label": "Cross-Validation"
       },
       {
+        "id": "urn:ngm:class:eleutherai-lm-evaluation-harness",
+        "label": "EleutherAI LM Evaluation Harness"
+      },
+      {
         "id": "urn:ngm:class:evaluation-metric",
         "label": "Evaluation Metric"
-      },
-      {
-        "id": "urn:ngm:class:statistical-hypothesis-testing",
-        "label": "Statistical Hypothesis Testing"
-      },
-      {
-        "id": "urn:ngm:class:test-dataset",
-        "label": "Test Dataset"
-      },
-      {
-        "id": "urn:ngm:class:containerisation",
-        "label": "Containerisation"
-      },
-      {
-        "id": "urn:ngm:class:gpu-computing",
-        "label": "Accelerated Computing"
       }
     ],
     "supports": [
+      {
+        "id": "urn:ngm:class:ai-benchmark-epistemological-critique",
+        "label": "AI Benchmark Epistemological Critique"
+      },
+      {
+        "id": "urn:ngm:class:bias",
+        "label": "Bias"
+      },
+      {
+        "id": "urn:ngm:class:distribution-shift",
+        "label": "Distribution Shift"
+      },
       {
         "id": "urn:ngm:class:responsible-ai",
         "label": "Responsible AI"
@@ -463,18 +471,6 @@
       {
         "id": "urn:ngm:class:distributed-collaboration",
         "label": "Distributed Collaboration"
-      },
-      {
-        "id": "urn:ngm:class:decision-support",
-        "label": "Decision Support"
-      },
-      {
-        "id": "urn:ngm:class:intelligent-automation",
-        "label": "Intelligent Automation"
-      },
-      {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
       }
     ],
     "standardizedBy": [
@@ -491,8 +487,8 @@
         "label": "IETF"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -507,8 +503,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -518,6 +514,26 @@
       }
     ],
     "relatedTo": [
+      {
+        "id": "urn:ngm:class:ai-benchmark-epistemological-critique",
+        "label": "AI Benchmark Epistemological Critique"
+      },
+      {
+        "id": "urn:ngm:class:ai-ethics",
+        "label": "AI Ethics"
+      },
+      {
+        "id": "urn:ngm:class:ai-research-area",
+        "label": "AI Research Area"
+      },
+      {
+        "id": "urn:ngm:class:ai-safety",
+        "label": "AI Safety"
+      },
+      {
+        "id": "urn:ngm:class:bias",
+        "label": "Bias"
+      },
       {
         "id": "urn:ngm:class:bias-and-fairness",
         "label": "Bias and Fairness"
@@ -529,26 +545,6 @@
       {
         "id": "urn:ngm:class:interpretability",
         "label": "Interpretability"
-      },
-      {
-        "id": "urn:ngm:class:performance-metrics",
-        "label": "Performance Metrics"
-      },
-      {
-        "id": "urn:ngm:class:red-teaming",
-        "label": "Red Teaming"
-      },
-      {
-        "id": "urn:ngm:class:cloud-infrastructure",
-        "label": "Cloud Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:empirical-experimental-design-tracking",
-        "label": "Experiment Tracking"
-      },
-      {
-        "id": "urn:ngm:class:model-registry",
-        "label": "Model Registry"
       }
     ]
   },

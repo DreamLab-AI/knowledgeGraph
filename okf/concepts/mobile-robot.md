@@ -15,8 +15,6 @@ hasPart:
   - urn:ngm:class:onboard-computer
   - urn:ngm:class:power-supply
   - urn:ngm:class:actuator
-  - urn:ngm:class:locomotion
-  - urn:ngm:class:sensor-suite
 requires:
   - urn:ngm:class:simultaneous-localisation-and-mapping
   - urn:ngm:class:motion-planning
@@ -31,7 +29,6 @@ dependsOn:
   - urn:ngm:class:embedded-system
 contrastsWith:
   - urn:ngm:class:manipulator
-  - urn:ngm:class:manipulator
   - urn:ngm:class:fixed-base-robot
 bridgesTo:
   - urn:ngm:class:digital-twin
@@ -43,11 +40,10 @@ uses:
   - urn:ngm:class:computer-vision
   - urn:ngm:class:robot-operating-system
 standardizedBy:
-  - urn:ngm:class:iso-8373-2021
+  - urn:ngm:class:iso-8373
   - urn:ngm:class:ansi-ria-r15-08
 partOf:
   - urn:ngm:class:robotics
-  - urn:ngm:class:multi-robot-systems
   - urn:ngm:class:multi-robot-systems
 relatedTo:
   - urn:ngm:class:unmanned-aerial-vehicle

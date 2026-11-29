@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A structured metrics framework for measuring and evaluating the explainability, documentation, and disclosure levels of AI algorithms and automated decision-making systems across multiple transparency dimensions.",
+  "definition": "An algorithmic transparency index is a structured scoring instrument that turns the broad principle of algorithmic transparency into measurable indicators. It rates how fully an organisation, system or class of systems discloses its development process, data, model behaviour, decisions and governance, producing a composite score and sub-scores that regulators, auditors, researchers and the public can compare across developers or over time.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-governance-and-ethics",
@@ -62,10 +62,6 @@
       {
         "id": "urn:ngm:class:explainability-metrics",
         "label": "Explainability Metrics"
-      },
-      {
-        "id": "urn:ngm:class:bias-detection-methods",
-        "label": "Bias Detection Metrics"
       },
       {
         "id": "urn:ngm:class:data-provenance",
@@ -200,8 +196,8 @@
         "label": "Blockchain"
       },
       {
-        "id": "urn:ngm:class:audit-log",
-        "label": "Audit Log"
+        "id": "urn:ngm:class:audit-logging",
+        "label": "Audit Logging"
       },
       {
         "id": "urn:ngm:class:smart-contract",
@@ -276,12 +272,8 @@
         "label": "AI Governance Framework"
       },
       {
-        "id": "urn:ngm:class:algorithmic-accountability",
-        "label": "Algorithmic Accountability System"
-      },
-      {
-        "id": "urn:ngm:class:trustworthy-ai-framework",
-        "label": "Trustworthy AI Framework"
+        "id": "urn:ngm:class:trustworthy-ai",
+        "label": "Trustworthy AI"
       }
     ],
     "relatedTo": [
@@ -330,6 +322,11 @@
       "slug": "ai-governance"
     },
     {
+      "id": "urn:ngm:class:ai-governance-principle",
+      "label": "AI Governance Principle",
+      "slug": "ai-governance-principle"
+    },
+    {
       "id": "urn:ngm:class:ai-research-area",
       "label": "AI Research Area",
       "slug": "ai-research-area"
@@ -338,11 +335,6 @@
       "id": "urn:ngm:class:ai-technique",
       "label": "AI Technique",
       "slug": "ai-technique"
-    },
-    {
-      "id": "urn:ngm:class:aigovernanceprinciple",
-      "label": "AIGovernancePrinciple",
-      "slug": "aigovernanceprinciple"
     },
     {
       "id": "urn:ngm:class:artificial-intelligence",
@@ -373,11 +365,6 @@
       "id": "urn:ngm:class:regulatory-compliance",
       "label": "Regulatory Compliance",
       "slug": "regulatory-compliance"
-    },
-    {
-      "id": "urn:ngm:class:ai-governance-principle",
-      "label": "AI Governance Principle",
-      "slug": "ai-governance-principle"
     },
     {
       "id": "urn:ngm:class:compliance-framework",
@@ -431,10 +418,6 @@
         "label": "AI Ethics"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
-      },
-      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
       },
@@ -453,6 +436,10 @@
       {
         "id": "urn:ngm:class:algorithmic-accountability",
         "label": "Algorithmic Accountability"
+      },
+      {
+        "id": "urn:ngm:class:algorithmic-bias",
+        "label": "Algorithmic Bias"
       }
     ],
     "requires": [
@@ -495,10 +482,6 @@
         "label": "AI Safety"
       },
       {
-        "id": "urn:ngm:class:ai-transparency-framework",
-        "label": "AI Transparency"
-      },
-      {
         "id": "urn:ngm:class:ethical-ai",
         "label": "Ethical AI Operation"
       },
@@ -507,12 +490,12 @@
         "label": "Explainable AI"
       },
       {
-        "id": "urn:ngm:class:accountability",
-        "label": "Accountability"
+        "id": "urn:ngm:class:transparency",
+        "label": "AI Transparency"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
+        "id": "urn:ngm:class:accountability",
+        "label": "Accountability"
       },
       {
         "id": "urn:ngm:class:ai-impact-assessment",
@@ -521,6 +504,10 @@
       {
         "id": "urn:ngm:class:digital-rights",
         "label": "Digital Rights"
+      },
+      {
+        "id": "urn:ngm:class:fairness",
+        "label": "Fairness"
       }
     ],
     "dependsOn": [
@@ -563,8 +550,8 @@
         "label": "OECD AI Principles"
       },
       {
-        "id": "urn:ngm:class:aigovernanceprinciple",
-        "label": "AIGovernancePrinciple"
+        "id": "urn:ngm:class:ai-governance-principle",
+        "label": "Ai Governance Principle"
       },
       {
         "id": "urn:ngm:class:ethical-framework",
@@ -575,20 +562,20 @@
         "label": "Regulatory Compliance"
       },
       {
-        "id": "urn:ngm:class:ai-governance-framework",
-        "label": "AI Governance Framework"
-      },
-      {
-        "id": "urn:ngm:class:data-governance",
-        "label": "Data Governance"
-      },
-      {
-        "id": "urn:ngm:class:trust-framework",
-        "label": "Trust Framework"
-      },
-      {
         "id": "urn:ngm:class:ai-ethics",
         "label": "AI Ethics"
+      },
+      {
+        "id": "urn:ngm:class:constitutional-ai",
+        "label": "Constitutional AI"
+      },
+      {
+        "id": "urn:ngm:class:value-alignment",
+        "label": "Value Alignment"
+      },
+      {
+        "id": "urn:ngm:class:adversarial-testing",
+        "label": "Adversarial Evaluation"
       }
     ],
     "contrastsWith": [
@@ -613,22 +600,22 @@
         "label": "Qualitative Assessment"
       },
       {
-        "id": "urn:ngm:class:model-training",
-        "label": "Model Training"
+        "id": "urn:ngm:class:agentic-ai",
+        "label": "Agentic AI"
       },
       {
-        "id": "urn:ngm:class:overfitting",
-        "label": "Overfitting"
+        "id": "urn:ngm:class:benchmark-contamination",
+        "label": "Benchmark Contamination"
       },
       {
-        "id": "urn:ngm:class:co-regulation",
-        "label": "Co-Regulation"
+        "id": "urn:ngm:class:benchmark-saturation",
+        "label": "Benchmark Saturation"
       }
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:ai-governance",
@@ -685,8 +672,8 @@
         "label": "Explainable AI"
       },
       {
-        "id": "urn:ngm:class:model-interpretability",
-        "label": "Model Interpretability"
+        "id": "urn:ngm:class:interpretability",
+        "label": "Interpretability"
       },
       {
         "id": "urn:ngm:class:performance-benchmarks",
@@ -737,6 +724,14 @@
         "label": "IEEE P2863"
       },
       {
+        "id": "urn:ngm:class:bletchley-declaration",
+        "label": "Bletchley Declaration"
+      },
+      {
+        "id": "urn:ngm:class:hiroshima-ai-process",
+        "label": "G7 Hiroshima AI Process"
+      },
+      {
         "id": "urn:ngm:class:iso-iec-jtc-1-sc-42",
         "label": "ISO/IEC JTC 1/SC 42"
       },
@@ -747,14 +742,6 @@
       {
         "id": "urn:ngm:class:nist",
         "label": "NIST"
-      },
-      {
-        "id": "urn:ngm:class:bletchley-declaration",
-        "label": "Bletchley Declaration"
-      },
-      {
-        "id": "urn:ngm:class:g7-hiroshima-ai-process",
-        "label": "G7 Hiroshima AI Process"
       },
       {
         "id": "urn:ngm:class:iso-27001",
@@ -775,16 +762,8 @@
         "label": "AI Governance and Ethics"
       },
       {
-        "id": "urn:ngm:class:aiethicsdomain",
-        "label": "AIEthicsDomain"
-      },
-      {
         "id": "urn:ngm:class:responsible-ai",
         "label": "Responsible AI"
-      },
-      {
-        "id": "urn:ngm:class:trustworthy-ai",
-        "label": "Trustworthy AI"
       },
       {
         "id": "urn:ngm:class:metaverse-architecture",
@@ -793,6 +772,10 @@
       {
         "id": "urn:ngm:class:governance",
         "label": "Governance"
+      },
+      {
+        "id": "urn:ngm:class:artificial-intelligence",
+        "label": "Artificial Intelligence"
       }
     ],
     "relatedTo": [
@@ -805,12 +788,12 @@
         "label": "AI Governance Framework"
       },
       {
-        "id": "urn:ngm:class:ai-transparency-framework",
-        "label": "Ai Transparency Framework"
+        "id": "urn:ngm:class:transparency",
+        "label": "Transparency"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:ai-governance-maturity-model",
@@ -825,8 +808,8 @@
         "label": "GDPR"
       },
       {
-        "id": "urn:ngm:class:transparency",
-        "label": "Transparency"
+        "id": "urn:ngm:class:ai-governance",
+        "label": "AI Governance"
       }
     ]
   },
@@ -960,11 +943,132 @@
     {
       "slug": "decision-transparency",
       "label": "Decision Transparency"
+    },
+    {
+      "slug": "opaque-ai",
+      "label": "Opaque AI"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1803.09010"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1810.03993"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1711.00399"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1705.07874"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1602.04938"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1610.02413"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1610.07524"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1080/21670811.2016.1208053"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1177/2053951716679679"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2310.12941"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2407.12929"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2512.10169"
+    },
+    {
+      "id": "13",
+      "rel": "standard",
+      "resource": "https://standards.ieee.org/ieee/7001/6929/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://crfm.stanford.edu/fmti/December-2025/index.html"
+    },
+    {
+      "id": "15",
+      "rel": "standard",
+      "resource": "https://www.gov.uk/government/collections/algorithmic-transparency-recording-standard-hub"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/publications/algorithmic-transparency-recording-standard-mandatory-scope-and-exemptions-policy/algorithmic-transparency-recording-standard-atrs-mandatory-scope-and-exemptions-policy"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/algorithmic-transparency-records"
+    },
+    {
+      "id": "18",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/eu-ai-act-implementation-timeline"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/news/ai-omnibus-enters-force"
+    },
+    {
+      "id": "21",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai"
+    },
+    {
+      "id": "22",
+      "rel": "standard",
+      "resource": "https://doi.org/10.6028/NIST.AI.100-1"
+    },
+    {
+      "id": "23",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/81230.html"
+    }
+  ]
 }

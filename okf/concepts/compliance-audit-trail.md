@@ -4,7 +4,7 @@ type: Class
 title: Compliance Audit Trail
 resource: urn:ngm:class:compliance-audit-trail
 domain: artificial-intelligence
-description: Immutable record system demonstrating adherence to policies and regulations through cryptographically sealed logs of compliance verification activities and evidence.
+description: "A compliance audit trail is a tamper-evident, time-ordered record of the events, decisions and control operations through which an organisation can demonstrate that it followed the laws, standards and internal policies that bind it. It differs from a general security [[Audit Trail]] in being organised around specific obligations and in being packaged as evidence for auditors and regulators. In AI "
 maturity: established
 quality: 0.9
 is-a:
@@ -63,11 +63,10 @@ standardizedBy:
   - urn:ngm:class:eu-ai-act
 partOf:
   - urn:ngm:class:compliance-management
-  - urn:ngm:class:compliance-management
   - urn:ngm:class:ai-governance
+  - urn:ngm:class:ai-governance-framework
 relatedTo:
   - urn:ngm:class:gdpr
-  - urn:ngm:class:ai-governance
   - urn:ngm:class:mlops
   - urn:ngm:class:ai-model-card
   - urn:ngm:class:explainability
@@ -75,10 +74,9 @@ relatedTo:
   - urn:ngm:class:eu-ai-act
   - urn:ngm:class:operational-resilience
   - urn:ngm:class:mifid-ii
-  - urn:ngm:class:ai-model-card
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:09:53Z"}
 ---
 
 # Compliance Audit Trail
 
-Immutable record system demonstrating adherence to policies and regulations through cryptographically sealed logs of compliance verification activities and evidence.
+A compliance audit trail is a tamper-evident, time-ordered record of the events, decisions and control operations through which an organisation can demonstrate that it followed the laws, standards and internal policies that bind it. It differs from a general security [[Audit Trail]] in being organised around specific obligations and in being packaged as evidence for auditors and regulators. In AI and data systems it supports reconstruction and attribution of automated decisions after the fact.

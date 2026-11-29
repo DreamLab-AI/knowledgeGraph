@@ -95,8 +95,20 @@
   "inheritedRelations": {
     "hasPart": [
       {
+        "id": "urn:ngm:class:a-star-algorithm",
+        "label": "A-Star Algorithm"
+      },
+      {
         "id": "urn:ngm:class:informed-search",
         "label": "Informed Search"
+      },
+      {
+        "id": "urn:ngm:class:minimax-algorithm",
+        "label": "Minimax Algorithm"
+      },
+      {
+        "id": "urn:ngm:class:monte-carlo-tree-search",
+        "label": "Monte Carlo Tree Search"
       },
       {
         "id": "urn:ngm:class:computer-vision",
@@ -113,21 +125,17 @@
       {
         "id": "urn:ngm:class:generative-ai",
         "label": "Generative AI"
-      },
-      {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
-      },
-      {
-        "id": "urn:ngm:class:natural-language-processing",
-        "label": "Natural Language Processing"
-      },
-      {
-        "id": "urn:ngm:class:reasoning",
-        "label": "Reasoning"
       }
     ],
     "requires": [
+      {
+        "id": "urn:ngm:class:graph-theory",
+        "label": "Graph Theory"
+      },
+      {
+        "id": "urn:ngm:class:heuristic-methods",
+        "label": "Heuristic Functions"
+      },
       {
         "id": "urn:ngm:class:state-space",
         "label": "State Space"
@@ -163,20 +171,30 @@
         "label": "Navigation"
       },
       {
+        "id": "urn:ngm:class:pathfinding",
+        "label": "Pathfinding"
+      },
+      {
         "id": "urn:ngm:class:planning",
         "label": "Planning"
       },
       {
+        "id": "urn:ngm:class:planning-and-scheduling",
+        "label": "Planning and Scheduling"
+      },
+      {
         "id": "urn:ngm:class:autonomous-system",
         "label": "Autonomous System"
+      }
+    ],
+    "dependsOn": [
+      {
+        "id": "urn:ngm:class:optimisation",
+        "label": "Optimization"
       },
       {
-        "id": "urn:ngm:class:decision-support",
-        "label": "Decision Support"
-      },
-      {
-        "id": "urn:ngm:class:intelligent-automation",
-        "label": "Intelligent Automation"
+        "id": "urn:ngm:class:state-space-representation",
+        "label": "State Space Representation"
       }
     ],
     "implements": [
@@ -195,6 +213,10 @@
       {
         "id": "urn:ngm:class:depth-first-search",
         "label": "Depth-First Search"
+      },
+      {
+        "id": "urn:ngm:class:dynamic-programming",
+        "label": "Dynamic Programming"
       }
     ],
     "contrastsWith": [
@@ -213,6 +235,10 @@
         "label": "Information Retrieval"
       },
       {
+        "id": "urn:ngm:class:robotics",
+        "label": "Robotics"
+      },
+      {
         "id": "urn:ngm:class:route-planning",
         "label": "Route Planning"
       },
@@ -225,15 +251,15 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
-      },
-      {
         "id": "urn:ngm:class:telecollaboration",
         "label": "Telecollaboration"
       }
     ],
     "uses": [
+      {
+        "id": "urn:ngm:class:data-structure",
+        "label": "Data Structures"
+      },
       {
         "id": "urn:ngm:class:dynamic-programming",
         "label": "Dynamic Programming"
@@ -251,7 +277,21 @@
         "label": "Priority Queue"
       }
     ],
+    "supports": [
+      {
+        "id": "urn:ngm:class:machine-learning",
+        "label": "Machine Learning"
+      },
+      {
+        "id": "urn:ngm:class:natural-language-processing",
+        "label": "Natural Language Processing"
+      }
+    ],
     "relatedTo": [
+      {
+        "id": "urn:ngm:class:artificial-intelligence",
+        "label": "Artificial Intelligence"
+      },
       {
         "id": "urn:ngm:class:combinatorial-optimisation",
         "label": "Combinatorial Optimisation"
@@ -271,10 +311,6 @@
       {
         "id": "urn:ngm:class:ai-application",
         "label": "AI Application"
-      },
-      {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
       },
       {
         "id": "urn:ngm:class:neural-network",

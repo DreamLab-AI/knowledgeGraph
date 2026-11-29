@@ -74,22 +74,22 @@
   },
   "sources": [
     {
-      "id": "reference",
+      "id": "1",
       "rel": "reference",
       "resource": "https://www.itu.int/dms_pub/itu-r/opb/rep/R-REP-M.2514-2022-PDF-E.pdf"
     },
     {
-      "id": "reference",
+      "id": "2",
       "rel": "reference",
       "resource": "https://www.esa.int/Applications/Connectivity_and_Secure_Communications/SmallGEO/Redsat"
     },
     {
-      "id": "reference",
+      "id": "3",
       "rel": "reference",
       "resource": "https://resilience.esa.int/archives/projects/evolution-board-processing-applications"
     },
     {
-      "id": "reference",
+      "id": "4",
       "rel": "reference",
       "resource": "https://resilience.esa.int/archives/projects/high-throughput-processor-future-bent-pipe-broadband-networks"
     }

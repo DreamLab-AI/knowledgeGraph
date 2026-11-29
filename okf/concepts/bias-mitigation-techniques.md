@@ -4,7 +4,7 @@ type: Class
 title: Bias Mitigation Techniques
 resource: urn:ngm:class:bias-mitigation-techniques
 domain: artificial-intelligence
-description: Methods and interventions designed to reduce algorithmic bias and improve fairness in AI systems through modifications at pre-processing (data reweighting, resampling), in-processing (fairness constraints, adversarial debiasing), and post-processing (threshold optimisation) stages of the machine learning pipeline. Each approach involves tradeoffs between fairness improvement and predictive accurac
+description: Bias mitigation techniques are methods that reduce unfair differences in how a machine learning system treats groups or individuals, so that its behaviour satisfies a chosen fairness criterion. They intervene on the training data (pre-processing), on the learning objective (in-processing) or on the model's outputs (post-processing), and are increasingly extended with causal and generative-model me
 maturity: established
 quality: 0.72
 is-a:
@@ -18,7 +18,6 @@ hasPart:
   - urn:ngm:class:resampling
   - urn:ngm:class:fairness-constraints
   - urn:ngm:class:synthetic-data-generation
-  - urn:ngm:class:data-reweighting
   - urn:ngm:class:disparate-impact-removal
   - urn:ngm:class:learning-fair-representations
   - urn:ngm:class:prejudice-remover
@@ -34,7 +33,7 @@ requires:
 enables:
   - urn:ngm:class:fairness-auditing-tools
   - urn:ngm:class:algorithmic-accountability
-  - urn:ngm:class:ai-fairness
+  - urn:ngm:class:fairness
   - urn:ngm:class:algorithmic-fairness
   - urn:ngm:class:responsible-ai
   - urn:ngm:class:trustworthy-ai
@@ -42,12 +41,11 @@ dependsOn:
   - urn:ngm:class:algorithmic-bias
   - urn:ngm:class:machine-learning
   - urn:ngm:class:supervised-learning
-  - urn:ngm:class:machine-learning
   - urn:ngm:class:feature-engineering
 implements:
   - urn:ngm:class:fairness-constraints
-  - urn:ngm:class:algorithmic-impact-assessment
-  - urn:ngm:class:equalised-odds
+  - urn:ngm:class:ai-impact-assessment
+  - urn:ngm:class:equalized-odds
   - urn:ngm:class:demographic-parity
 contrastsWith:
   - urn:ngm:class:algorithmic-bias
@@ -88,9 +86,9 @@ relatedTo:
   - urn:ngm:class:bias-in-large-language-models
   - urn:ngm:class:algorithmic-transparency
   - urn:ngm:class:model-evaluation
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:45:00Z"}
 ---
 
 # Bias Mitigation Techniques
 
-Methods and interventions designed to reduce algorithmic bias and improve fairness in AI systems through modifications at pre-processing (data reweighting, resampling), in-processing (fairness constraints, adversarial debiasing), and post-processing (threshold optimisation) stages of the machine learning pipeline. Each approach involves tradeoffs between fairness improvement and predictive accuracy.
+Bias mitigation techniques are methods that reduce unfair differences in how a machine learning system treats groups or individuals, so that its behaviour satisfies a chosen fairness criterion. They intervene on the training data (pre-processing), on the learning objective (in-processing) or on the model's outputs (post-processing), and are increasingly extended with causal and generative-model methods. Each involves trade-offs between fairness, accuracy and legal feasibility.

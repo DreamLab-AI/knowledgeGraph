@@ -42,8 +42,8 @@
         "label": "Data Governance"
       },
       {
-        "id": "urn:ngm:class:real-time-data-processing",
-        "label": "Real-Time Data Processing"
+        "id": "urn:ngm:class:real-time-processing",
+        "label": "Real-time Processing"
       },
       {
         "id": "urn:ngm:class:data-pipeline",

@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Posterior Distribution
 resource: urn:ngm:class:posterior-distribution
-domain: ai
+domain: artificial-intelligence
 description: A posterior distribution is the probability distribution over unknown quantities after observing data, obtained by combining a prior distribution with the likelihood via Bayes' theorem. It represents updated belief and is the central object of Bayesian inference. In recursive estimators such as Bayes and particle filters, the posterior at each step becomes the basis for the next prediction.
 maturity: established
 quality: 0.72

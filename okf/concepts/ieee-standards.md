@@ -8,12 +8,10 @@ description: "IEEE Standards are technical standards developed and published by 
 maturity: mature
 quality: 0.62
 is-a:
-  - urn:ngm:class:standards-organization
+  - urn:ngm:class:standards-body
 enables:
   - urn:ngm:class:interoperability
   - urn:ngm:class:ethernet
-contrastsWith:
-  - urn:ngm:class:standards-body
 bridgesTo:
   - urn:ngm:class:iso
 supports:
@@ -22,9 +20,8 @@ supports:
   - urn:ngm:class:network-communication
 standardizedBy:
   - urn:ngm:class:ieee
-  - urn:ngm:class:standards-organization
-relatedTo:
   - urn:ngm:class:standards-body
+relatedTo:
   - urn:ngm:class:ethernet
   - urn:ngm:class:network-communication
   - urn:ngm:class:interoperability

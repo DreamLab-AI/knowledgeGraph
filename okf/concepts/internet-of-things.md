@@ -4,11 +4,11 @@ type: Class
 title: Internet of Things
 resource: urn:ngm:class:internet-of-things
 domain: infrastructure
-description: The Internet of Things (IoT) is a distributed computing paradigm in which physical objects embedded with sensors, actuators, microcontrollers, and wireless communication modules collect, exchange, and act upon data autonomously over IP networks. IoT deployments span a layered architecture from resource-constrained end-devices through edge gateways to cloud analytics platforms, relying on lightweig
+description: The Internet of Things (IoT) is the networking of physical objects that carry sensors, actuators, embedded processors and communication hardware, so that they can report on their surroundings and be monitored or controlled over IP-based networks with little human involvement. It is a distributed system running from battery-powered end-devices through gateways to cloud platforms, and it spans consu
 maturity: established
 quality: 0.72
 is-a:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
 hasPart:
   - urn:ngm:class:iot-gateway
   - urn:ngm:class:sensor-data
@@ -28,7 +28,6 @@ enables:
   - urn:ngm:class:smart-city
   - urn:ngm:class:industrial-automation
   - urn:ngm:class:predictive-maintenance
-  - urn:ngm:class:telemetry-and-analytics
   - urn:ngm:class:industrial-automation
   - urn:ngm:class:supply-chain-management
   - urn:ngm:class:digital-twin
@@ -60,12 +59,12 @@ relatedTo:
   - urn:ngm:class:fog-computing
   - urn:ngm:class:device-management
   - urn:ngm:class:sensor-fusion
-  - urn:ngm:class:time-series-data
+  - urn:ngm:class:time-series
   - urn:ngm:class:predictive-maintenance
   - urn:ngm:class:in-situ-observation
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Internet of Things
 
-The Internet of Things (IoT) is a distributed computing paradigm in which physical objects embedded with sensors, actuators, microcontrollers, and wireless communication modules collect, exchange, and act upon data autonomously over IP networks. IoT deployments span a layered architecture from resource-constrained end-devices through edge gateways to cloud analytics platforms, relying on lightweight protocols such as MQTT, CoAP, AMQP, and LwM2M designed for low-bandwidth, high-latency, or lossy network environments. The paradigm encompasses consumer IoT (smart home devices, wearables), Industrial IoT (IIoT) for manufacturing and critical infrastructure, and urban-scale deployments in smart cities and precision agriculture. Security, interoperability, and device lifecycle management are defining engineering challenges across all IoT segments.
+The Internet of Things (IoT) is the networking of physical objects that carry sensors, actuators, embedded processors and communication hardware, so that they can report on their surroundings and be monitored or controlled over IP-based networks with little human involvement. It is a distributed system running from battery-powered end-devices through gateways to cloud platforms, and it spans consumer, industrial, urban, agricultural and clinical uses.

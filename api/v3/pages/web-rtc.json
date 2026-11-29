@@ -56,10 +56,6 @@
         "label": "getUserMedia API"
       },
       {
-        "id": "urn:ngm:class:stun-and-turn",
-        "label": "STUN Server"
-      },
-      {
         "id": "urn:ngm:class:turn-server",
         "label": "TURN Server"
       },
@@ -104,10 +100,6 @@
         "label": "Real-Time Data Transfer"
       },
       {
-        "id": "urn:ngm:class:collaborative-systems-modality",
-        "label": "Collaborative XR"
-      },
-      {
         "id": "urn:ngm:class:zero-install-communication",
         "label": "Zero-Install Communication"
       }
@@ -140,10 +132,6 @@
         "label": "W3C WebRTC 1.0 Specification"
       },
       {
-        "id": "urn:ngm:class:web-rtc-w-3-c-specification",
-        "label": "W3C WebRTC 1.0 Specification"
-      },
-      {
         "id": "urn:ngm:class:ietf-rtcweb-standards",
         "label": "IETF RTCWEB Standards"
       },
@@ -163,8 +151,8 @@
         "label": "OpenXR"
       },
       {
-        "id": "urn:ngm:class:nostr-protocol",
-        "label": "Nostr Protocol"
+        "id": "urn:ngm:class:nostr",
+        "label": "Nostr"
       },
       {
         "id": "urn:ngm:class:robot-operating-system",
@@ -179,14 +167,6 @@
     "supports": [],
     "standardizedBy": [],
     "partOf": [
-      {
-        "id": "urn:ngm:class:telecollaboration",
-        "label": "Telecollaboration Stack"
-      },
-      {
-        "id": "urn:ngm:class:video-conferencing",
-        "label": "Video Conferencing Platform"
-      },
       {
         "id": "urn:ngm:class:telecollaboration",
         "label": "Telecollaboration Stack"
@@ -220,8 +200,8 @@
         "label": "IPFS"
       },
       {
-        "id": "urn:ngm:class:nostr-protocol",
-        "label": "Nostr Protocol"
+        "id": "urn:ngm:class:nostr",
+        "label": "Nostr"
       },
       {
         "id": "urn:ngm:class:version-control",
@@ -302,8 +282,8 @@
         "label": "Decentralised Autonomous Organisation"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:spatial-computing",
@@ -316,7 +296,7 @@
         "label": "Decentralised Identifier"
       },
       {
-        "id": "urn:ngm:class:conflict-free-replicated-data-type",
+        "id": "urn:ngm:class:crdt",
         "label": "Conflict-Free Replicated Data Type"
       },
       {
@@ -397,10 +377,6 @@
     {
       "slug": "get-user-media-api",
       "label": "getUserMedia API"
-    },
-    {
-      "slug": "ice-protocol",
-      "label": "ICE Protocol"
     },
     {
       "slug": "ice-protocol",
@@ -523,10 +499,6 @@
       "label": "NGM Domain"
     },
     {
-      "slug": "nostr-protocol",
-      "label": "Nostr Protocol"
-    },
-    {
       "slug": "open-xr",
       "label": "OpenXR"
     },
@@ -585,8 +557,8 @@
       "label": "Model Context Protocol"
     },
     {
-      "slug": "nostr-protocol",
-      "label": "Nostr Protocol"
+      "slug": "nostr",
+      "label": "Nostr"
     },
     {
       "slug": "open-xr",

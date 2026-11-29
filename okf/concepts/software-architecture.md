@@ -10,8 +10,8 @@ quality: 0.68
 is-a:
   - urn:ngm:class:ai-infrastructure
 hasPart:
-  - urn:ngm:class:microservices-architecture
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:microservices
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:api-gateway
   - urn:ngm:class:feature-store
   - urn:ngm:class:model-registry

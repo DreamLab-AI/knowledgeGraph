@@ -39,10 +39,6 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:positioning-navigation-and-timing",
-        "label": "Positioning Navigation and Timing"
-      },
-      {
         "id": "urn:ngm:class:radio-frequency-spectrum",
         "label": "Radio Frequency Spectrum"
       }

@@ -9,7 +9,6 @@ maturity: draft
 quality: 0.35
 is-a:
   - urn:ngm:class:sc-platform-and-environment
-  - urn:ngm:class:spatial-computing-paradigm
 enables:
   - urn:ngm:class:collaborative-ar-experiences
 bridgesTo:

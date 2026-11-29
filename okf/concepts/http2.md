@@ -29,7 +29,6 @@ uses:
 supports:
   - urn:ngm:class:network-protocol
 relatedTo:
-  - urn:ngm:class:http
   - urn:ngm:class:application-layer
   - urn:ngm:class:api
   - urn:ngm:class:rest

@@ -38,6 +38,14 @@
       {
         "id": "urn:ngm:class:test-method",
         "label": "Test Method"
+      },
+      {
+        "id": "urn:ngm:class:web-xr",
+        "label": "WebXR"
+      },
+      {
+        "id": "urn:ngm:class:gl-tf",
+        "label": "glTF"
       }
     ],
     "requires": [
@@ -48,6 +56,14 @@
       {
         "id": "urn:ngm:class:governance-framework",
         "label": "Governance Framework"
+      },
+      {
+        "id": "urn:ngm:class:standards-conformance-testing",
+        "label": "Conformance Testing"
+      },
+      {
+        "id": "urn:ngm:class:reference-implementation",
+        "label": "Reference Implementation"
       }
     ],
     "enables": [
@@ -70,6 +86,18 @@
       {
         "id": "urn:ngm:class:market-access",
         "label": "Market Access"
+      },
+      {
+        "id": "urn:ngm:class:cross-platform-interoperability",
+        "label": "Cross-Platform Interoperability"
+      },
+      {
+        "id": "urn:ngm:class:protocol-compatibility",
+        "label": "Protocol Compatibility"
+      },
+      {
+        "id": "urn:ngm:class:vendor-neutrality",
+        "label": "Vendor Neutrality"
       }
     ],
     "dependsOn": [],
@@ -79,8 +107,8 @@
         "label": "Specification"
       },
       {
-        "id": "urn:ngm:class:best-practices",
-        "label": "Best Practices"
+        "id": "urn:ngm:class:best-practice",
+        "label": "Best Practice"
       },
       {
         "id": "urn:ngm:class:technical-requirements",
@@ -95,6 +123,14 @@
       {
         "id": "urn:ngm:class:de-facto-standard",
         "label": "De Facto Standard"
+      },
+      {
+        "id": "urn:ngm:class:proprietary-protocol",
+        "label": "Proprietary Protocol"
+      },
+      {
+        "id": "urn:ngm:class:vendor-lock-in",
+        "label": "Vendor Lock-In"
       }
     ],
     "bridgesTo": [
@@ -109,6 +145,14 @@
       {
         "id": "urn:ngm:class:communication-protocol",
         "label": "Communication Protocol"
+      },
+      {
+        "id": "urn:ngm:class:governance",
+        "label": "Governance"
+      },
+      {
+        "id": "urn:ngm:class:security-standards",
+        "label": "Security Standard"
       }
     ],
     "uses": [],
@@ -142,6 +186,22 @@
       {
         "id": "urn:ngm:class:world-wide-web-consortium",
         "label": "World Wide Web Consortium"
+      },
+      {
+        "id": "urn:ngm:class:interoperability-standard",
+        "label": "Interoperability Standard"
+      },
+      {
+        "id": "urn:ngm:class:3-d-asset-standard",
+        "label": "3D Asset Standard"
+      },
+      {
+        "id": "urn:ngm:class:ieee-standards-association",
+        "label": "IEEE Standards Association"
+      },
+      {
+        "id": "urn:ngm:class:khronos-group",
+        "label": "Khronos Group"
       }
     ],
     "partOf": [],
@@ -153,6 +213,26 @@
       {
         "id": "urn:ngm:class:protocol",
         "label": "Protocol"
+      },
+      {
+        "id": "urn:ngm:class:sc-standards-and-interop",
+        "label": "Standards and Interoperability"
+      },
+      {
+        "id": "urn:ngm:class:standards",
+        "label": "Standards"
+      },
+      {
+        "id": "urn:ngm:class:universal-scene-description",
+        "label": "Universal Scene Description"
+      },
+      {
+        "id": "urn:ngm:class:3-d-file-format",
+        "label": "3D File Format"
+      },
+      {
+        "id": "urn:ngm:class:metaverse-standards-forum",
+        "label": "Metaverse Standards Forum"
       }
     ]
   },
@@ -222,8 +302,8 @@
         "label": "GDPR Compliance"
       },
       {
-        "id": "urn:ngm:class:intellectual-property-rights-framework",
-        "label": "Intellectual Property Rights Framework"
+        "id": "urn:ngm:class:intellectual-property-rights",
+        "label": "Intellectual Property Rights"
       },
       {
         "id": "urn:ngm:class:legal-framework",
@@ -294,16 +374,16 @@
         "label": "Distributed Collaboration"
       },
       {
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
+      },
+      {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
       },
       {
         "id": "urn:ngm:class:spatial-computing",
         "label": "Spatial Computing"
-      },
-      {
-        "id": "urn:ngm:class:autonomous-system",
-        "label": "Autonomous System"
       }
     ],
     "dependsOn": [
@@ -336,10 +416,6 @@
         "label": "Data"
       },
       {
-        "id": "urn:ngm:class:governance",
-        "label": "Governance"
-      },
-      {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
       },
@@ -362,9 +438,17 @@
       {
         "id": "urn:ngm:class:data-archiving",
         "label": "Data Archiving"
+      },
+      {
+        "id": "urn:ngm:class:earth-observation-data-archive",
+        "label": "Earth Observation Data Archive"
       }
     ],
     "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      },
       {
         "id": "urn:ngm:class:markdown",
         "label": "Markdown"
@@ -418,8 +502,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       },
       {
         "id": "urn:ngm:class:standards",
@@ -440,8 +524,8 @@
     ],
     "partOf": [
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -470,12 +554,12 @@
         "label": "Edge Computing"
       },
       {
-        "id": "urn:ngm:class:microservices",
-        "label": "Microservices"
+        "id": "urn:ngm:class:infra-computing-and-cloud",
+        "label": "Computing and Cloud"
       },
       {
-        "id": "urn:ngm:class:standards-body",
-        "label": "Standards Body"
+        "id": "urn:ngm:class:infrastructure-as-code",
+        "label": "Infrastructure as Code"
       }
     ]
   },
@@ -507,6 +591,14 @@
     {
       "slug": "safety",
       "label": "Safety"
+    },
+    {
+      "slug": "metaverse",
+      "label": "metaverse"
+    },
+    {
+      "slug": "standards",
+      "label": "Standards"
     }
   ],
   "backlinks": [
@@ -563,12 +655,12 @@
       "label": "ERC-1400"
     },
     {
-      "slug": "erc-20-tokens",
-      "label": "ERC-20 Tokens"
-    },
-    {
       "slug": "erc-20-votes",
       "label": "ERC-20 Votes"
+    },
+    {
+      "slug": "erc-20",
+      "label": "erc-20"
     },
     {
       "slug": "erc-2612-permit",
@@ -603,10 +695,6 @@
       "label": "ERC-7683"
     },
     {
-      "slug": "etsi-arf-010",
-      "label": "ETSI ARF 010"
-    },
-    {
       "slug": "etsi-eni-008",
       "label": "ETSI ENI 008"
     },
@@ -625,6 +713,10 @@
     {
       "slug": "etsi-gs-mec-003",
       "label": "ETSI GS MEC 003"
+    },
+    {
+      "slug": "etsi-isg-eni",
+      "label": "ETSI ISG ENI"
     },
     {
       "slug": "fips-140-3",
@@ -663,10 +755,6 @@
       "label": "IEEE 2418.1"
     },
     {
-      "slug": "ieee-7000-model-process",
-      "label": "IEEE 7000 Model Process"
-    },
-    {
       "slug": "ieee-7000",
       "label": "IEEE 7000"
     },
@@ -677,6 +765,10 @@
     {
       "slug": "ieee-802-3",
       "label": "IEEE 802.3"
+    },
+    {
+      "slug": "ieee-ltsc",
+      "label": "IEEE LTSC"
     },
     {
       "slug": "ieee-p2048-1",
@@ -763,6 +855,10 @@
       "label": "ISO 26000"
     },
     {
+      "slug": "iso-27001",
+      "label": "ISO 27001"
+    },
+    {
       "slug": "iso-27701",
       "label": "ISO 27701"
     },
@@ -783,10 +879,6 @@
       "label": "ISO 29184"
     },
     {
-      "slug": "iso-31000-risk-management",
-      "label": "ISO 31000 Risk Management"
-    },
-    {
       "slug": "iso-31000",
       "label": "ISO 31000"
     },
@@ -799,24 +891,12 @@
       "label": "ISO 37301 2021"
     },
     {
-      "slug": "iso-42001",
-      "label": "ISO 42001"
-    },
-    {
       "slug": "iso-4217",
       "label": "ISO 4217"
     },
     {
       "slug": "iso-639-language-codes",
       "label": "ISO 639 Language Codes"
-    },
-    {
-      "slug": "iso-8373-2021",
-      "label": "ISO 8373 2021"
-    },
-    {
-      "slug": "iso-8373-robotics-vocabulary",
-      "label": "ISO 8373 Robotics Vocabulary"
     },
     {
       "slug": "iso-8373",
@@ -835,12 +915,12 @@
       "label": "ISO 9241-960"
     },
     {
-      "slug": "iso-9283-manipulating-industrial-robots-performance-criteria",
-      "label": "ISO 9283 Manipulating Industrial Robots Performance Criteria"
+      "slug": "iso-9283",
+      "label": "ISO 9283"
     },
     {
-      "slug": "iso-iec-42001-ai-management-system",
-      "label": "ISO IEC 42001 AI Management System"
+      "slug": "iso-iec-42001",
+      "label": "iso iec 42001"
     },
     {
       "slug": "iso-tc-307-blockchain-standards",
@@ -871,20 +951,12 @@
       "label": "ISO-IEC 22989 2022"
     },
     {
-      "slug": "iso-iec-23053-2022",
-      "label": "ISO-IEC 23053 2022"
-    },
-    {
       "slug": "iso-iec-23053",
       "label": "ISO-IEC 23053"
     },
     {
       "slug": "iso-iec-23090-3",
       "label": "ISO-IEC 23090-3"
-    },
-    {
-      "slug": "iso-iec-23247",
-      "label": "ISO-IEC 23247"
     },
     {
       "slug": "iso-iec-23257-2021",
@@ -911,24 +983,12 @@
       "label": "ISO-IEC 25059"
     },
     {
-      "slug": "iso-iec-27001-2022",
-      "label": "ISO-IEC 27001 2022"
-    },
-    {
-      "slug": "iso-iec-27701",
-      "label": "ISO-IEC 27701"
-    },
-    {
       "slug": "iso-iec-30170",
       "label": "ISO-IEC 30170"
     },
     {
       "slug": "iso-iec-38500",
       "label": "ISO-IEC 38500"
-    },
-    {
-      "slug": "iso-iec-42001-2023",
-      "label": "ISO-IEC 42001 2023"
     },
     {
       "slug": "iso-iec-5338-2023",
@@ -963,10 +1023,6 @@
       "label": "Iso Standards"
     },
     {
-      "slug": "nist-800-63",
-      "label": "NIST 800-63"
-    },
-    {
       "slug": "nist-ai-risk-management-framework",
       "label": "NIST AI Risk Management Framework"
     },
@@ -985,10 +1041,6 @@
     {
       "slug": "nist-fips-186",
       "label": "NIST FIPS 186"
-    },
-    {
-      "slug": "nist-fips-205-slh-dsa-sphincs",
-      "label": "NIST FIPS 205 SLH-DSA SPHINCS+"
     },
     {
       "slug": "nist-fips-205",
@@ -1019,16 +1071,24 @@
       "label": "NIST SP 800-53"
     },
     {
-      "slug": "nist-sp-800-63-4",
-      "label": "NIST SP 800-63-4"
-    },
-    {
       "slug": "nist-sp-800-63",
       "label": "NIST SP 800-63"
     },
     {
+      "slug": "owl",
+      "label": "OWL"
+    },
+    {
       "slug": "presentation-exchange",
       "label": "Presentation Exchange"
+    },
+    {
+      "slug": "provenance-ontology-prov-o",
+      "label": "Provenance Ontology (PROV-O)"
+    },
+    {
+      "slug": "rdf",
+      "label": "rdf"
     },
     {
       "slug": "rfc-8785-canonical-json",
@@ -1043,6 +1103,10 @@
       "label": "Robot Standard"
     },
     {
+      "slug": "sparql",
+      "label": "sparql"
+    },
+    {
       "slug": "specification",
       "label": "Specification"
     },
@@ -1055,56 +1119,20 @@
       "label": "W3C Cognitive AI Community Group"
     },
     {
-      "slug": "w-3-c-did-core-specification",
-      "label": "W3C DID Core Specification"
-    },
-    {
-      "slug": "w3-c-did-core",
-      "label": "w3c did core"
-    },
-    {
       "slug": "w-3-c-did-working-group",
       "label": "W3C DID Working Group"
+    },
+    {
+      "slug": "w3-c-did",
+      "label": "W3C DID"
     },
     {
       "slug": "w-3-c-linked-data-platform",
       "label": "W3C Linked Data Platform"
     },
     {
-      "slug": "w-3-c-owl-2",
-      "label": "W3C OWL 2"
-    },
-    {
-      "slug": "w-3-c-prov-o",
-      "label": "W3C PROV-O"
-    },
-    {
-      "slug": "w-3-c-rdf-1-1",
-      "label": "W3C RDF 1.1"
-    },
-    {
-      "slug": "w-3-c-sparql-1-1",
-      "label": "W3C SPARQL 1.1"
-    },
-    {
       "slug": "w-3-c-standard",
       "label": "W3C Standard"
-    },
-    {
-      "slug": "w-3-c-standards",
-      "label": "W3C Standards"
-    },
-    {
-      "slug": "w-3-c-verifiable-credentials-2-0",
-      "label": "W3C Verifiable Credentials 2.0"
-    },
-    {
-      "slug": "w-3-c-verifiable-credentials-data-model-2-0",
-      "label": "W3C Verifiable Credentials Data Model 2.0"
-    },
-    {
-      "slug": "w-3-c-verifiable-credentials-data-model-v-2-0",
-      "label": "W3C Verifiable Credentials Data Model v2.0"
     },
     {
       "slug": "w-3-c-verifiable-credentials-data-model",
@@ -1115,16 +1143,16 @@
       "label": "W3C Vocabulary"
     },
     {
-      "slug": "w-3-c-web-xr-device-api",
-      "label": "W3C WebXR Device API"
-    },
-    {
       "slug": "w-3-c-web-xr",
       "label": "W3C WebXR"
     },
     {
       "slug": "web-rtc-w-3-c-specification",
       "label": "WebRTC W3C Specification"
+    },
+    {
+      "slug": "web-xr",
+      "label": "WebXR"
     }
   ],
   "reviewBinding": {

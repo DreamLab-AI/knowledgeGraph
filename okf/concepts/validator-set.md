@@ -13,7 +13,6 @@ hasPart:
   - urn:ngm:class:validator-node
   - urn:ngm:class:slashing-condition
   - urn:ngm:class:staking
-  - urn:ngm:class:staking
 requires:
   - urn:ngm:class:proof-of-stake
   - urn:ngm:class:staking
@@ -22,14 +21,12 @@ enables:
   - urn:ngm:class:finality
   - urn:ngm:class:byzantine-fault-tolerance
   - urn:ngm:class:block-proposal
-  - urn:ngm:class:finality
 dependsOn:
   - urn:ngm:class:delegation
   - urn:ngm:class:cryptographic-signature
 implements:
   - urn:ngm:class:tendermint-consensus
   - urn:ngm:class:casper-ffg
-  - urn:ngm:class:tendermint-consensus
 contrastsWith:
   - urn:ngm:class:proof-of-work
   - urn:ngm:class:mining-pool
@@ -39,7 +36,6 @@ bridgesTo:
 uses:
   - urn:ngm:class:threshold-signature-scheme
   - urn:ngm:class:verifiable-random-function
-  - urn:ngm:class:threshold-signature-scheme
 relatedTo:
   - urn:ngm:class:delegated-proof-of-stake
   - urn:ngm:class:blockchain-network

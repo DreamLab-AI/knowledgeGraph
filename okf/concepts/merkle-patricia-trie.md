@@ -28,7 +28,7 @@ uses:
   - urn:ngm:class:persistence
 supports:
   - urn:ngm:class:ethereum
-  - urn:ngm:class:evm
+  - urn:ngm:class:ethereum-smart-contract-platform-virtual-machine
 partOf:
   - urn:ngm:class:ethereum
 relatedTo:

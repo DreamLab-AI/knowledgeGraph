@@ -38,6 +38,22 @@
       {
         "id": "urn:ngm:class:marker-based-tracking",
         "label": "Marker Tracking"
+      },
+      {
+        "id": "urn:ngm:class:environmental-sensor",
+        "label": "Environmental Sensor"
+      },
+      {
+        "id": "urn:ngm:class:ar-display-device",
+        "label": "Ar Display Device"
+      },
+      {
+        "id": "urn:ngm:class:digital-content-overlay",
+        "label": "Digital Content Overlay"
+      },
+      {
+        "id": "urn:ngm:class:spatial-tracking",
+        "label": "Spatial Tracking"
       }
     ],
     "requires": [
@@ -52,6 +68,14 @@
       {
         "id": "urn:ngm:class:real-time-rendering",
         "label": "Real-Time Rendering"
+      },
+      {
+        "id": "urn:ngm:class:camera",
+        "label": "Device Camera"
+      },
+      {
+        "id": "urn:ngm:class:spatial-mapping",
+        "label": "Spatial Mapping"
       }
     ],
     "enables": [
@@ -60,8 +84,8 @@
         "label": "Remote Assistance"
       },
       {
-        "id": "urn:ngm:class:immersive-experiences",
-        "label": "Immersive Experiences"
+        "id": "urn:ngm:class:immersive-experience",
+        "label": "Immersive Experience"
       },
       {
         "id": "urn:ngm:class:surgical-navigation",
@@ -74,6 +98,22 @@
       {
         "id": "urn:ngm:class:contextual-information-display",
         "label": "Contextual Information Display"
+      },
+      {
+        "id": "urn:ngm:class:object-recognition",
+        "label": "Object Recognition"
+      },
+      {
+        "id": "urn:ngm:class:spatial-anchoring",
+        "label": "Spatial Anchoring"
+      },
+      {
+        "id": "urn:ngm:class:contextual-information-overlay",
+        "label": "Contextual Information Overlay"
+      },
+      {
+        "id": "urn:ngm:class:interactive-holograms",
+        "label": "Interactive Holograms"
       }
     ],
     "dependsOn": [
@@ -88,6 +128,18 @@
       {
         "id": "urn:ngm:class:edge-computing",
         "label": "Edge Computing"
+      },
+      {
+        "id": "urn:ngm:class:6-do-f-tracking",
+        "label": "6DOF Tracking"
+      },
+      {
+        "id": "urn:ngm:class:depth-sensing",
+        "label": "Depth Sensing"
+      },
+      {
+        "id": "urn:ngm:class:environmental-understanding",
+        "label": "Environmental Understanding"
       }
     ],
     "implements": [],
@@ -113,6 +165,10 @@
       {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
+      },
+      {
+        "id": "urn:ngm:class:sensor-input",
+        "label": "Sensor Input"
       }
     ],
     "uses": [
@@ -157,6 +213,10 @@
       {
         "id": "urn:ngm:class:metaverse",
         "label": "Metaverse"
+      },
+      {
+        "id": "urn:ngm:class:extended-reality-xr",
+        "label": "Extended Reality (XR)"
       }
     ],
     "relatedTo": [
@@ -167,6 +227,10 @@
       {
         "id": "urn:ngm:class:scene-understanding",
         "label": "Scene Understanding"
+      },
+      {
+        "id": "urn:ngm:class:sc-platform-and-environment",
+        "label": "Platform and Environment"
       }
     ]
   },
@@ -222,10 +286,6 @@
         "label": "WebXR"
       },
       {
-        "id": "urn:ngm:class:augmented-reality-ar",
-        "label": "Augmented Reality (AR)"
-      },
-      {
         "id": "urn:ngm:class:mixed-reality-mr",
         "label": "Mixed Reality (MR)"
       },
@@ -234,12 +294,16 @@
         "label": "Reality Virtuality Continuum"
       },
       {
-        "id": "urn:ngm:class:virtual-reality-vr",
-        "label": "Virtual Reality (VR)"
-      },
-      {
         "id": "urn:ngm:class:extended-reality",
         "label": "Extended Reality"
+      },
+      {
+        "id": "urn:ngm:class:edge-computing",
+        "label": "Edge Computing"
+      },
+      {
+        "id": "urn:ngm:class:game-engine",
+        "label": "Game Engine"
       }
     ],
     "requires": [
@@ -282,10 +346,6 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:immersive-experience",
-        "label": "Immersive Experience"
-      },
-      {
         "id": "urn:ngm:class:remote-collaboration",
         "label": "Remote Collaboration"
       },
@@ -308,6 +368,10 @@
       {
         "id": "urn:ngm:class:metaverse-platform",
         "label": "Metaverse Platform"
+      },
+      {
+        "id": "urn:ngm:class:virtual-collaboration",
+        "label": "Virtual Collaboration"
       }
     ],
     "dependsOn": [
@@ -326,10 +390,6 @@
       {
         "id": "urn:ngm:class:sensor-fusion",
         "label": "Sensor Fusion"
-      },
-      {
-        "id": "urn:ngm:class:graphics-processing-unit",
-        "label": "Graphics Processing Unit"
       },
       {
         "id": "urn:ngm:class:haptic-feedback",
@@ -440,20 +500,10 @@
         "label": "Explainable AI"
       }
     ],
-    "standardizedBy": [
-      {
-        "id": "urn:ngm:class:w-3-c-web-xr-device-api",
-        "label": "WebXR Device API"
-      }
-    ],
     "partOf": [
       {
         "id": "urn:ngm:class:immersive-technology",
         "label": "Immersive Technology"
-      },
-      {
-        "id": "urn:ngm:class:spatial-computing-paradigm",
-        "label": "Spatial Computing Paradigm"
       }
     ],
     "relatedTo": [
@@ -474,10 +524,6 @@
         "label": "Presence"
       },
       {
-        "id": "urn:ngm:class:spatial-computing",
-        "label": "Spatial Computing"
-      },
-      {
         "id": "urn:ngm:class:metaverse",
         "label": "Metaverse"
       },
@@ -488,6 +534,10 @@
       {
         "id": "urn:ngm:class:sc-display-and-rendering",
         "label": "Display and Rendering"
+      },
+      {
+        "id": "urn:ngm:class:sc-interaction",
+        "label": "Interaction Technology"
       }
     ]
   },
@@ -515,16 +565,116 @@
     {
       "slug": "metaverse",
       "label": "Metaverse"
+    },
+    {
+      "slug": "6-dof-tracking",
+      "label": "6DOF Tracking"
+    },
+    {
+      "slug": "contextual-information-overlay",
+      "label": "Contextual Information Overlay"
+    },
+    {
+      "slug": "device-camera",
+      "label": "Device Camera"
+    },
+    {
+      "slug": "environmental-sensor",
+      "label": "Environmental Sensor"
+    },
+    {
+      "slug": "environmental-understanding",
+      "label": "Environmental Understanding"
+    },
+    {
+      "slug": "ieee-p2048-3",
+      "label": "IEEE P2048-3"
+    },
+    {
+      "slug": "interactive-holograms",
+      "label": "Interactive Holograms"
+    },
+    {
+      "slug": "iso-9241-940",
+      "label": "ISO 9241-940"
+    },
+    {
+      "slug": "object-recognition",
+      "label": "Object Recognition"
+    },
+    {
+      "slug": "sensor-input",
+      "label": "Sensor Input"
+    },
+    {
+      "slug": "ar-display-device",
+      "label": "AR Display Device"
+    },
+    {
+      "slug": "compute-layer",
+      "label": "ComputeLayer"
+    },
+    {
+      "slug": "computer-vision",
+      "label": "Computer Vision"
+    },
+    {
+      "slug": "depth-sensing",
+      "label": "Depth Sensing"
+    },
+    {
+      "slug": "digital-content-overlay",
+      "label": "Digital Content Overlay"
+    },
+    {
+      "slug": "extended-reality-xr",
+      "label": "Extended Reality (XR)"
+    },
+    {
+      "slug": "sc-interaction",
+      "label": "InteractionDomain"
+    },
+    {
+      "slug": "network-layer",
+      "label": "NetworkLayer"
+    },
+    {
+      "slug": "real-time-rendering",
+      "label": "Real-Time Rendering"
+    },
+    {
+      "slug": "simultaneous-localisation-and-mapping",
+      "label": "SLAM"
+    },
+    {
+      "slug": "spatial-anchoring",
+      "label": "Spatial Anchoring"
+    },
+    {
+      "slug": "spatial-computing",
+      "label": "Spatial Computing"
+    },
+    {
+      "slug": "spatial-mapping",
+      "label": "Spatial Mapping"
+    },
+    {
+      "slug": "spatial-tracking",
+      "label": "Spatial Tracking"
     }
   ],
   "backlinks": [
+    {
+      "slug": "3-d-gaussian-splatting",
+      "label": "3D Gaussian Splatting"
+    },
     {
       "slug": "ade20-k",
       "label": "ADE20K"
     },
     {
-      "slug": "apple-mixed-reality-headset",
-      "label": "Apple Mixed Reality Headset"
+      "slug": "apple-vision-pro",
+      "label": "Apple Vision Pro"
     },
     {
       "slug": "assistive-technology-integration",
@@ -595,6 +745,14 @@
       "label": "Edge Computing"
     },
     {
+      "slug": "extended-reality-xr",
+      "label": "Extended Reality (XR)"
+    },
+    {
+      "slug": "face-detection",
+      "label": "Face Detection"
+    },
+    {
       "slug": "hand-tracking",
       "label": "Hand Tracking"
     },
@@ -603,12 +761,12 @@
       "label": "Haptic Feedback"
     },
     {
-      "slug": "image-segmentation",
-      "label": "Image Segmentation"
+      "slug": "ieee-ltsc",
+      "label": "IEEE LTSC"
     },
     {
-      "slug": "khronos-open-xr-1-1-specification",
-      "label": "Khronos OpenXR 1.1 Specification"
+      "slug": "image-segmentation",
+      "label": "Image Segmentation"
     },
     {
       "slug": "khronos-open-xr",
@@ -631,12 +789,24 @@
       "label": "Metaverse Technology"
     },
     {
+      "slug": "midas-depth-estimation",
+      "label": "MiDaS Depth Estimation"
+    },
+    {
       "slug": "microsoft",
       "label": "Microsoft"
     },
     {
       "slug": "mixed-reality",
       "label": "Mixed Reality"
+    },
+    {
+      "slug": "open-xr",
+      "label": "OpenXR"
+    },
+    {
+      "slug": "optical-sensor-array",
+      "label": "Optical Sensor Array"
     },
     {
       "slug": "persistent-ar-placement",
@@ -655,14 +825,6 @@
       "label": "Rendering Pipeline"
     },
     {
-      "slug": "slam",
-      "label": "SLAM"
-    },
-    {
-      "slug": "slam",
-      "label": "SLAM"
-    },
-    {
       "slug": "summary",
       "label": "SUMMARY"
     },
@@ -673,6 +835,10 @@
     {
       "slug": "shared-ar-experiences",
       "label": "Shared Ar Experiences"
+    },
+    {
+      "slug": "simultaneous-localisation-and-mapping",
+      "label": "simultaneous localisation and mapping"
     },
     {
       "slug": "telecollaboration-and-telepresence",
@@ -687,8 +853,8 @@
       "label": "Unity"
     },
     {
-      "slug": "variational-autoencoders",
-      "label": "Variational Autoencoders"
+      "slug": "variational-autoencoder",
+      "label": "Variational Autoencoder"
     },
     {
       "slug": "wearable-ai",

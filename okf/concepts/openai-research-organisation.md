@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: OpenAI Research Organisation
 resource: urn:ngm:class:openai-research-organisation
-domain: ai
+domain: artificial-intelligence
 description: OpenAI is an American artificial intelligence research and deployment organisation founded in December 2015 with the stated mission of ensuring that artificial general intelligence (AGI) benefits all of humanity. Originally incorporated as a non-profit, it restructured into a capped-profit hybrid in 2019 to attract large-scale investment while retaining mission-oriented governance. OpenAI is respo
 maturity: established
 quality: 0.74
@@ -13,7 +13,6 @@ hasPart:
   - urn:ngm:class:gpt
   - urn:ngm:class:dall-e-3
   - urn:ngm:class:whisper
-  - urn:ngm:class:dall-e-3
   - urn:ngm:class:sora
 enables:
   - urn:ngm:class:large-language-model
@@ -24,17 +23,15 @@ dependsOn:
   - urn:ngm:class:foundation-model
   - urn:ngm:class:compute-infrastructure
   - urn:ngm:class:azure
-  - urn:ngm:class:azure
 contrastsWith:
   - urn:ngm:class:anthropic
   - urn:ngm:class:deep-mind
-  - urn:ngm:class:meta-ai
   - urn:ngm:class:meta-ai
 bridgesTo:
   - urn:ngm:class:ai-regulation
   - urn:ngm:class:developer-ecosystem
 uses:
-  - urn:ngm:class:transformer
+  - urn:ngm:class:transformer-architecture
   - urn:ngm:class:deep-learning
   - urn:ngm:class:reinforcement-learning-from-human-feedback
   - urn:ngm:class:training-hardware

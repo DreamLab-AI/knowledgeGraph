@@ -8,7 +8,7 @@ description: Code Signing is a cryptographic practice in which software publishe
 maturity: established
 quality: 0.72
 is-a:
-  - urn:ngm:class:cryptographic-signing
+  - urn:ngm:class:cryptographic-signature
 requires:
   - urn:ngm:class:key-management
   - urn:ngm:class:certificate-revocation
@@ -27,7 +27,7 @@ uses:
   - urn:ngm:class:digital-signature
   - urn:ngm:class:public-key-infrastructure
   - urn:ngm:class:certificate-authority
-  - urn:ngm:class:asymmetric-cryptography
+  - urn:ngm:class:asymmetric-encryption
   - urn:ngm:class:x-509-certificate
   - urn:ngm:class:cryptographic-hash-function
 supports:

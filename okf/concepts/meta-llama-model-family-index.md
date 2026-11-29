@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: LlamaIndex
 resource: urn:ngm:class:meta-llama-model-family-index
-domain: ai
+domain: artificial-intelligence
 description: LlamaIndex (formerly GPT Index) is an open-source data framework and Python library that provides the abstractions and tooling needed to connect large language models with external data sources through structured indexing, retrieval, and query pipelines, primarily enabling production-grade retrieval-augmented generation (RAG) applications. It handles the full pipeline from document ingestion and c
 maturity: established
 quality: 0.72
@@ -20,7 +20,7 @@ enables:
   - urn:ngm:class:retrieval-augmented-generation
   - urn:ngm:class:semantic-search
   - urn:ngm:class:knowledge-graph-construction
-  - urn:ngm:class:multi-agent-systems
+  - urn:ngm:class:multi-agent-system
   - urn:ngm:class:question-answering
 implements:
   - urn:ngm:class:rag-pipeline
@@ -31,10 +31,10 @@ bridgesTo:
   - urn:ngm:class:data
   - urn:ngm:class:infrastructure
 uses:
-  - urn:ngm:class:embeddings
+  - urn:ngm:class:embedding
   - urn:ngm:class:vector-database
   - urn:ngm:class:large-language-model
-  - urn:ngm:class:transformer
+  - urn:ngm:class:transformer-architecture
   - urn:ngm:class:nearest-neighbor-search
 supports:
   - urn:ngm:class:enterprise-ai

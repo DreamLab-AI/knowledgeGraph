@@ -234,8 +234,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       }
     ],
     "contrastsWith": [
@@ -308,8 +308,8 @@
         "label": "Head-Mounted Display"
       },
       {
-        "id": "urn:ngm:class:spatial-tracking-technology",
-        "label": "Spatial Tracking Technology"
+        "id": "urn:ngm:class:spatial-tracking",
+        "label": "Spatial Tracking"
       },
       {
         "id": "urn:ngm:class:machine-learning",

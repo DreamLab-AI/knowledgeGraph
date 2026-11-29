@@ -3,8 +3,8 @@ okf_version: "0.2"
 type: Class
 title: Large Language Model
 resource: urn:ngm:class:large-language-model
-domain: ai
-description: "A large language model (LLM) is a deep neural network — almost universally based on the [[Transformer Architecture]] — trained via self-supervised next-token prediction on web-scale corpora of text (and often code, mathematics, and structured data), resulting in a system that assigns a probability distribution over token sequences and can generate coherent, contextually appropriate continuations. "
+domain: artificial-intelligence
+description: A large language model (LLM) is a [[Neural Network]] language model, almost always built on the [[Transformer Architecture]], whose very large parameter count and training corpus let it predict token sequences well enough to generate, summarise, translate and reason over text, code and other modalities. It is first [[Pretraining|pretrained]] by self-supervised next-token prediction and then adapte
 maturity: established
 quality: 0.74
 is-a:
@@ -18,12 +18,10 @@ hasPart:
   - urn:ngm:class:transformer-architecture
   - urn:ngm:class:attention-mechanism
   - urn:ngm:class:context-window
-  - urn:ngm:class:embeddings
   - urn:ngm:class:embedding
-  - urn:ngm:class:model-parameters
+  - urn:ngm:class:parameter
   - urn:ngm:class:tokenization
   - urn:ngm:class:training-data
-  - urn:ngm:class:transformer
 requires:
   - urn:ngm:class:pretraining
   - urn:ngm:class:training-data
@@ -56,7 +54,7 @@ implements:
   - urn:ngm:class:self-attention
 contrastsWith:
   - urn:ngm:class:recurrent-neural-network
-  - urn:ngm:class:small-language-model
+  - urn:ngm:class:small-language-models
 bridgesTo:
   - urn:ngm:class:multi-agent-system
   - urn:ngm:class:knowledge-graph
@@ -70,7 +68,6 @@ uses:
   - urn:ngm:class:reinforcement-learning-from-human-feedback
   - urn:ngm:class:instruction-tuning
   - urn:ngm:class:prompt-engineering
-  - urn:ngm:class:tokenization
 relatedTo:
   - urn:ngm:class:fine-tuning
   - urn:ngm:class:mixture-of-experts
@@ -78,11 +75,9 @@ relatedTo:
   - urn:ngm:class:ai-safety
   - urn:ngm:class:constitutional-ai
   - urn:ngm:class:hallucination
-  - urn:ngm:class:mixture-of-experts
-  - urn:ngm:class:constitutional-ai
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Large Language Model
 
-A large language model (LLM) is a deep neural network — almost universally based on the [[Transformer Architecture]] — trained via self-supervised next-token prediction on web-scale corpora of text (and often code, mathematics, and structured data), resulting in a system that assigns a probability distribution over token sequences and can generate coherent, contextually appropriate continuations. Scale — both in parameter count (billions to hundreds of billions) and training tokens (trillions) — is the defining characteristic that distinguishes LLMs from earlier, smaller language models, and is the proximate cause of qualitative capability jumps such as in-context learning, instruction following, chain-of-thought reasoning, and emergent generalisation across domains. LLMs are typically released as base pretrained models that are subsequently aligned to human preferences through supervised fine-tuning and reinforcement learning from human feedback, producing the instruction-following assistants widely deployed in consumer and enterprise applications. The paradigm has become the de facto foundation for natural language processing, code synthesis, autonomous agent planning, and multimodal AI systems.
+A large language model (LLM) is a [[Neural Network]] language model, almost always built on the [[Transformer Architecture]], whose very large parameter count and training corpus let it predict token sequences well enough to generate, summarise, translate and reason over text, code and other modalities. It is first [[Pretraining|pretrained]] by self-supervised next-token prediction and then adapted to follow instructions, forming the basis of modern chat assistants and AI agents.

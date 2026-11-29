@@ -3,14 +3,13 @@ okf_version: "0.2"
 type: Class
 title: Claude
 resource: urn:ngm:class:claude
-domain: ai
-description: Claude is a family of large language model AI assistants developed by Anthropic, trained using Constitutional AI and reinforcement learning from human feedback to be helpful, harmless, and honest. The Claude model family encompasses tiered variants (Haiku, Sonnet, and Opus) spanning cost-performance trade-offs, with support for extended context windows, multimodal inputs, tool use, and agentic wor
+domain: artificial-intelligence
+description: Claude is the family of large language models and the assistant products built on them, developed by Anthropic. Trained with pre-training, human and AI feedback and a written constitution, Claude is offered through consumer apps, a developer API, cloud-provider marketplaces and an agentic coding tool. Since 2024 it has been sold in capability tiers, with long context windows, tool use and computer
 maturity: established
 quality: 0.9
 is-a:
   - urn:ngm:class:large-language-model
   - urn:ngm:class:proprietary-large-language-models
-  - urn:ngm:class:large-language-model
   - urn:ngm:class:foundation-model
   - urn:ngm:class:agentic-ai
 hasPart:
@@ -87,20 +86,17 @@ standardizedBy:
   - urn:ngm:class:model-context-protocol
 relatedTo:
   - urn:ngm:class:anthropic
-  - urn:ngm:class:large-language-model
   - urn:ngm:class:ai-safety
   - urn:ngm:class:alignment-research
-  - urn:ngm:class:foundation-model
   - urn:ngm:class:ai-alignment
   - urn:ngm:class:responsible-scaling-policy
   - urn:ngm:class:mechanistic-interpretability
   - urn:ngm:class:scalable-oversight
   - urn:ngm:class:red-teaming
-  - urn:ngm:class:agentic-ai
   - urn:ngm:class:enterprise-ai-adoption
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Claude
 
-Claude is a family of large language model AI assistants developed by Anthropic, trained using Constitutional AI and reinforcement learning from human feedback to be helpful, harmless, and honest. The Claude model family encompasses tiered variants (Haiku, Sonnet, and Opus) spanning cost-performance trade-offs, with support for extended context windows, multimodal inputs, tool use, and agentic workflows via the Model Context Protocol. Claude embodies Anthropic's research programme on aligning advanced AI systems with human values, serving as both a commercial API product and a living demonstration that safety and capability are complementary rather than opposed. The model family has evolved through multiple generations, with each iteration advancing state-of-the-art performance on reasoning, coding, and instruction-following benchmarks whilst maintaining rigorous safety evaluation.
+Claude is the family of large language models and the assistant products built on them, developed by Anthropic. Trained with pre-training, human and AI feedback and a written constitution, Claude is offered through consumer apps, a developer API, cloud-provider marketplaces and an agentic coding tool. Since 2024 it has been sold in capability tiers, with long context windows, tool use and computer use, and since 2026 with a restricted tier for vetted security organisations.

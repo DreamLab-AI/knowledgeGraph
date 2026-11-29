@@ -8,7 +8,7 @@ description: Onfido is an identity verification company that combines document c
 maturity: established
 quality: 0.6
 is-a:
-  - urn:ngm:class:identity-verification-system
+  - urn:ngm:class:identity-verification
 requires:
   - urn:ngm:class:facial-recognition
   - urn:ngm:class:biometric-authentication

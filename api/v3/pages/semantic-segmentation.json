@@ -274,7 +274,7 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
@@ -331,10 +331,6 @@
       "label": "Instance Segmentation"
     },
     {
-      "slug": "nostr-protocol",
-      "label": "Nostr protocol"
-    },
-    {
       "slug": "panoptic-segmentation",
       "label": "Panoptic Segmentation"
     },
@@ -373,6 +369,14 @@
       "label": "Computer Vision"
     },
     {
+      "slug": "conditional-image-generation",
+      "label": "Conditional Image Generation"
+    },
+    {
+      "slug": "conditioning-preprocessor",
+      "label": "Conditioning Preprocessor"
+    },
+    {
       "slug": "control-net-conditioning",
       "label": "ControlNet Conditioning"
     },
@@ -407,6 +411,14 @@
     {
       "slug": "segmentation-and-identification",
       "label": "Segmentation and Identification"
+    },
+    {
+      "slug": "skip-connection-injection",
+      "label": "Skip Connection Injection"
+    },
+    {
+      "slug": "spatial-conditioning",
+      "label": "Spatial Conditioning"
     },
     {
       "slug": "u-net",

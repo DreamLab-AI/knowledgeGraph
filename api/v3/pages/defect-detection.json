@@ -35,10 +35,6 @@
       {
         "id": "urn:ngm:class:sensor-networks",
         "label": "Sensor Network"
-      },
-      {
-        "id": "urn:ngm:class:sensor-networks",
-        "label": "Sensor Network"
       }
     ],
     "enables": [
@@ -267,7 +263,7 @@
         "label": "Change Detection"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {

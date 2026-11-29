@@ -13,17 +13,17 @@ hasPart:
   - urn:ngm:class:decentralised-finance
   - urn:ngm:class:nft-marketplace
   - urn:ngm:class:cryptocurrency-exchange
-  - urn:ngm:class:token-economics
+  - urn:ngm:class:tokenomics
 requires:
   - urn:ngm:class:blockchain-infrastructure
   - urn:ngm:class:digital-payments
-  - urn:ngm:class:smart-contracts
+  - urn:ngm:class:smart-contract
   - urn:ngm:class:digital-identity
 enables:
   - urn:ngm:class:virtual-commerce
   - urn:ngm:class:play-to-earn-p2-e
   - urn:ngm:class:creator-monetization
-  - urn:ngm:class:token-economics
+  - urn:ngm:class:tokenomics
   - urn:ngm:class:digital-value-exchange
 dependsOn:
   - urn:ngm:class:internet-infrastructure

@@ -4,7 +4,7 @@ type: Class
 title: ETSI_Domain_Infrastructure_Immersive
 resource: urn:ngm:class:etsi-domain-infrastructure-immersive
 domain: infrastructure
-description: A functional domain classification within the European Telecommunications Standards Institute (ETSI) metaverse technical architecture framework (GS MEC 003, GS ARF 003) that encompasses the foundational technological infrastructure required to deliver immersive experiences including extended real...
+description: "The infrastructure domain of the ETSI-aligned immersive-technology taxonomy groups the networks, edge and cloud compute, rendering runtimes and storage that deliver extended reality and shared virtual worlds at acceptable latency and bandwidth. It is a classification rather than a single standard: it organises work from ETSI's edge computing, augmented reality and fixed-network groups, 3GPP's 5G s"
 maturity: established
 quality: 0.5
 is-a:
@@ -31,7 +31,6 @@ requires:
   - urn:ngm:class:multi-access-edge-computing
   - urn:ngm:class:5gstandalonearchitecture
   - urn:ngm:class:fiberopticsinfrastructure
-  - urn:ngm:class:compute-infrastructure
   - urn:ngm:class:distributedcaching
 enables:
   - urn:ngm:class:extended-reality
@@ -39,19 +38,18 @@ enables:
   - urn:ngm:class:immersive-experience
   - urn:ngm:class:spatial-computing
   - urn:ngm:class:immersive-experience
-  - urn:ngm:class:extendedreality
-  - urn:ngm:class:spatialcomputing
   - urn:ngm:class:metaverseenvironment
-  - urn:ngm:class:realtimesynchronization
 dependsOn:
   - urn:ngm:class:network-latency
   - urn:ngm:class:bandwidthcapacity
   - urn:ngm:class:computationalthroughput
   - urn:ngm:class:storagecapacity
   - urn:ngm:class:quality-of-service
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+supports:
+  - urn:ngm:class:virtual-reality-applications
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:23:26Z"}
 ---
 
 # ETSI_Domain_Infrastructure_Immersive
 
-A functional domain classification within the European Telecommunications Standards Institute (ETSI) metaverse technical architecture framework (GS MEC 003, GS ARF 003) that encompasses the foundational technological infrastructure required to deliver immersive experiences including extended real...
+The infrastructure domain of the ETSI-aligned immersive-technology taxonomy groups the networks, edge and cloud compute, rendering runtimes and storage that deliver extended reality and shared virtual worlds at acceptable latency and bandwidth. It is a classification rather than a single standard: it organises work from ETSI's edge computing, augmented reality and fixed-network groups, 3GPP's 5G specifications and Khronos's OpenXR into one infrastructure layer for immersive services.

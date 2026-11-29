@@ -22,7 +22,7 @@ enables:
   - urn:ngm:class:internet-of-things
   - urn:ngm:class:mobile-broadband
 dependsOn:
-  - urn:ngm:class:semiconductor-fabrication
+  - urn:ngm:class:semiconductor-manufacturing
   - urn:ngm:class:power-infrastructure
 implements:
   - urn:ngm:class:software-defined-networking
@@ -34,7 +34,7 @@ uses:
   - urn:ngm:class:data-compression
 supports:
   - urn:ngm:class:cloud-computing
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
 standardizedBy:
   - urn:ngm:class:3-gpp
   - urn:ngm:class:international-telecommunication-union

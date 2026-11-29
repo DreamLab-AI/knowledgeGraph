@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "OpenID Connect (OIDC) is a federated identity and authentication protocol standardised by the OpenID Foundation that adds an authentication layer on top of the OAuth 2.0 authorisation framework. Upon successful authentication, an OIDC-compliant identity provider issues a signed JSON Web Token (ID Token) containing identity claims \u2014 such as subject identifier, email, and session expiry \u2014 which the relying party verifies cryptographically using the provider's published JSON Web Key Set without querying the provider again. OIDC defines standard flows (authorisation code, implicit, hybrid, and device code), a discovery endpoint, and a UserInfo endpoint, enabling single sign-on across web and mobile applications and serving as the identity spine for enterprise federation, consumer social logins, open banking APIs, and decentralised identity wallets.",
+  "definition": "OpenID Connect (OIDC) is an identity layer built on the OAuth 2.0 authorisation framework. It lets a client application verify the identity of an end user from an authentication performed by a trusted provider, and obtain basic profile claims in a standard, interoperable form. Its central artefact is the signed ID Token, a JSON Web Token that the client validates itself. The OpenID Foundation maintains it, and it underpins most web and mobile single sign-on.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:identity-federation",
@@ -96,10 +96,6 @@
       {
         "id": "urn:ngm:class:digital-identity-wallet",
         "label": "EU Digital Identity Wallet"
-      },
-      {
-        "id": "urn:ngm:class:digital-identity-wallet",
-        "label": "EU Digital Identity Wallet"
       }
     ],
     "uses": [],
@@ -127,8 +123,8 @@
         "label": "OpenID Foundation"
       },
       {
-        "id": "urn:ngm:class:internet-engineering-task-force",
-        "label": "Internet Engineering Task Force"
+        "id": "urn:ngm:class:ietf",
+        "label": "IETF"
       }
     ],
     "partOf": [],
@@ -219,8 +215,8 @@
         "label": "Federation Protocol"
       },
       {
-        "id": "urn:ngm:class:identity-provider-id-p",
-        "label": "Identity Provider (IdP)"
+        "id": "urn:ngm:class:identity-provider",
+        "label": "Identity Provider"
       },
       {
         "id": "urn:ngm:class:metadata-exchange",
@@ -273,12 +269,12 @@
         "label": "Distributed Collaboration"
       },
       {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
       },
       {
-        "id": "urn:ngm:class:spatial-computing",
-        "label": "Spatial Computing"
+        "id": "urn:ngm:class:robotics",
+        "label": "Robotics"
       }
     ],
     "dependsOn": [
@@ -339,6 +335,10 @@
       {
         "id": "urn:ngm:class:digital-certificate",
         "label": "Digital Certificate"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -361,8 +361,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -371,8 +371,8 @@
         "label": "Distributed Authentication Architecture"
       },
       {
-        "id": "urn:ngm:class:identity-management-system",
-        "label": "Identity Management System"
+        "id": "urn:ngm:class:identity-management",
+        "label": "Identity Management"
       }
     ],
     "relatedTo": [
@@ -397,24 +397,24 @@
         "label": "Edge Computing"
       },
       {
-        "id": "urn:ngm:class:microservices",
-        "label": "Microservices"
+        "id": "urn:ngm:class:infra-computing-and-cloud",
+        "label": "Computing and Cloud"
       },
       {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
+        "id": "urn:ngm:class:infrastructure-as-code",
+        "label": "Infrastructure as Code"
       },
       {
-        "id": "urn:ngm:class:ai-technique",
-        "label": "AI Technique"
+        "id": "urn:ngm:class:kubernetes",
+        "label": "Kubernetes"
       }
     ]
   },
   "wikilinks": [],
   "backlinks": [
     {
-      "slug": "access-control-system",
-      "label": "Access Control System"
+      "slug": "access-control",
+      "label": "Access Control"
     },
     {
       "slug": "agent-identity",
@@ -441,8 +441,8 @@
       "label": "Federated Credential Exchange"
     },
     {
-      "slug": "identity-management-system",
-      "label": "Identity Management System"
+      "slug": "identity-management",
+      "label": "Identity Management"
     },
     {
       "slug": "identity-provider",
@@ -469,5 +469,112 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://openid.net/specs/openid-connect-core-1_0.html"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc9700.html"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://datatracker.ietf.org/doc/draft-chen-oauth-roadmap/01/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://self-issued.info/presentations/OpenID_Connect_Introduction_21-Oct-25.pdf"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://openid.net/specs/openid-connect-rpinitiated-1_0.html"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://developers.authlete.com/protocols-and-flows/compliance-profiles/comprehensive-api-protection-with-standard-specifications"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://openid.net/developers/specs/"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/89056.html"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.rfc-editor.org/subjects/oauth/"
+    },
+    {
+      "id": "10",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/info/rfc10070/"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://openid.net/specs/openid-connect-core-1_0-36.html"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://openid.net/fapi-2-security-profile-attacker-model-final-specifications-approved/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://openid.net/news-archive/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://openid.net/wg/connect/specifications/"
+    },
+    {
+      "id": "15",
+      "rel": "standard",
+      "resource": "https://openid.net/openid-federation-1-0-final-specification-approved/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://openid.net/news/"
+    },
+    {
+      "id": "17",
+      "rel": "standard",
+      "resource": "https://openid.net/openid-for-verifiable-credential-issuance-1-final-specification-approved/"
+    },
+    {
+      "id": "18",
+      "rel": "standard",
+      "resource": "https://openid.net/openid-for-verifiable-presentations-1-0-final-specification-approved/"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/eudi-regulation"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://ec.europa.eu/digital-building-blocks/sites/spaces/EUDIGITALIDENTITYWALLET/pages/930451131/PID+Identification+Manual"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://ec.europa.eu/digital-building-blocks/sites/spaces/EUDIGITALIDENTITYWALLET/pages/915931811/The+European+Digital+Identity+Regulation"
+    }
+  ]
 }

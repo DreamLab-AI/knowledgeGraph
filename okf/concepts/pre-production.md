@@ -11,7 +11,7 @@ is-a:
   - urn:ngm:class:sc-content-and-assets
 enables:
   - urn:ngm:class:digital-content-creation
-  - urn:ngm:class:virtual-environment-creation
+  - urn:ngm:class:virtual-world-creation
 uses:
   - urn:ngm:class:creative-tools
   - urn:ngm:class:content-production-workflow

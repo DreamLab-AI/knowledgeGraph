@@ -42,12 +42,7 @@
     "supports": [],
     "standardizedBy": [],
     "partOf": [],
-    "relatedTo": [
-      {
-        "id": "urn:ngm:class:earth-observation-data-quality",
-        "label": "Earth Observation Data Quality"
-      }
-    ]
+    "relatedTo": []
   },
   "inferredSuperClasses": [
     {

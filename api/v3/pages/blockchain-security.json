@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Blockchain security is the multidisciplinary field concerned with protecting distributed ledger systems against attacks on their consensus mechanisms, smart contract logic, cryptographic primitives, and network topology, while preserving the properties of immutability, censorship resistance, and trustless operation. It encompasses threat modelling, formal verification of on-chain code, cryptographic auditing, and economic game-theory analysis to prevent incentive manipulation. The discipline extends across permissionless and permissioned blockchain architectures, addressing layer-specific attack surfaces from peer-to-peer networking through execution environments to cross-chain interoperability bridges.",
+  "definition": "Blockchain security is the discipline of protecting distributed ledgers and the applications built on them from attack and loss. It covers the peer-to-peer network, the consensus protocol, smart contract code, cryptographic primitives, and the keys, wallets and governance processes that control assets. Because ledger state is difficult to reverse, failures at any of these layers are usually permanent, and the field draws on cryptography, distributed-systems theory, software assurance and economic analysis.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:cybersecurity",
@@ -110,10 +110,6 @@
       {
         "id": "urn:ngm:class:oracle-network",
         "label": "Oracle Network"
-      },
-      {
-        "id": "urn:ngm:class:multisignature",
-        "label": "Multi-Signature Scheme"
       }
     ],
     "supports": [],
@@ -147,8 +143,8 @@
         "label": "Cryptographic Security"
       },
       {
-        "id": "urn:ngm:class:miner-extractable-value",
-        "label": "Miner Extractable Value"
+        "id": "urn:ngm:class:mev",
+        "label": "MEV"
       }
     ]
   },
@@ -328,8 +324,8 @@
         "label": "AI Governance and Ethics"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:gnss-spoofing",
@@ -374,8 +370,8 @@
         "label": "Firewall"
       },
       {
-        "id": "urn:ngm:class:intrusion-detection-system",
-        "label": "Intrusion Detection System"
+        "id": "urn:ngm:class:intrusion-detection",
+        "label": "Intrusion Detection"
       },
       {
         "id": "urn:ngm:class:differential-privacy",
@@ -386,8 +382,8 @@
         "label": "Federated Learning"
       },
       {
-        "id": "urn:ngm:class:secure-multi-party-computation",
-        "label": "Secure Multi-Party Computation"
+        "id": "urn:ngm:class:multi-party-computation",
+        "label": "Multi-Party Computation"
       }
     ],
     "supports": [
@@ -422,16 +418,12 @@
         "label": "ISO 27001"
       },
       {
-        "id": "urn:ngm:class:iso-iec-27001",
-        "label": "ISO/IEC 27001"
-      },
-      {
         "id": "urn:ngm:class:iso-iec",
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -502,5 +494,82 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://cryptonist.co/data/hacks/2016/the-dao/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.chainalysis.com/blog/crypto-hacking-stolen-funds-2026/"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.usenix.org/conference/usenixsecurity15/technical-sessions/presentation/heilman"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1007/978-3-662-45472-5_28"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://docs.soliditylang.org/en/latest/080-breaking-changes.html"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://scs.owasp.org/sctop10/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://dn.institute/research/cyberattacks/wiki/bridge-exploits/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://csoh.org/breaches/bybit-safe-wallet.html"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://ethereum.org/roadmap/account-abstraction/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://ethereum.org/roadmap/pectra/7702/"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8547.pdf"
+    },
+    {
+      "id": "13",
+      "rel": "standard",
+      "resource": "https://bips.dev/360/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://ethereum.org/roadmap/security/"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://one-constellation.com/blog/mica-casp-authorisation-after-transition/"
+    }
+  ]
 }

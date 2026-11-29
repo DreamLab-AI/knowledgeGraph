@@ -4,7 +4,7 @@ type: Class
 title: Green Blockchain Initiatives
 resource: urn:ngm:class:green-blockchain-initiatives
 domain: blockchain
-description: "Green Blockchain Initiatives encompass the coordinated technological, economic, and governance efforts aimed at eliminating or materially reducing the environmental footprint of distributed ledger systems, spanning four principal intervention vectors: (1) consensus mechanism replacement — transit..."
+description: "Green blockchain initiatives are the technical, commercial and regulatory efforts to reduce the environmental footprint of distributed ledgers or to use them for environmental benefit. They fall into two groups: protocol-level work, chiefly replacing energy-intensive proof of work with proof of stake and cleaning up the power supply of miners, and application-level work, such as tokenised carbon c"
 maturity: established
 quality: 0.52
 is-a:
@@ -13,7 +13,7 @@ is-a:
   - urn:ngm:class:esg
   - urn:ngm:class:sustainable-finance
   - urn:ngm:class:environmental-technology
-  - urn:ngm:class:distributed-ledger-technology
+  - urn:ngm:class:distributed-ledger
 hasPart:
   - urn:ngm:class:carbon-credits
   - urn:ngm:class:carbon-offset-programme
@@ -32,30 +32,26 @@ requires:
   - urn:ngm:class:oracle-network
   - urn:ngm:class:renewable-energy
   - urn:ngm:class:consensus-mechanism
-  - urn:ngm:class:smart-contracts
-  - urn:ngm:class:monitoring-infrastructure
+  - urn:ngm:class:smart-contract
   - urn:ngm:class:carbon-accounting-standards
-  - urn:ngm:class:renewable-energy
 enables:
   - urn:ngm:class:climate-finance
   - urn:ngm:class:carbon-markets
   - urn:ngm:class:voluntary-carbon-market
   - urn:ngm:class:carbon-neutral-blockchain
-  - urn:ngm:class:carbon-markets
   - urn:ngm:class:esg-compliant-defi
-  - urn:ngm:class:climate-finance
   - urn:ngm:class:biodiversity-credit-markets
   - urn:ngm:class:net-zero-digital-assets
   - urn:ngm:class:green-bond-tokenisation
 dependsOn:
   - urn:ngm:class:renewable-energy
   - urn:ngm:class:carbon-credits
-  - urn:ngm:class:smart-contracts
+  - urn:ngm:class:smart-contract
   - urn:ngm:class:blockchain-interoperability
   - urn:ngm:class:decentralised-governance
   - urn:ngm:class:esg-reporting-standards
   - urn:ngm:class:satellite-imagery
-  - urn:ngm:class:io-t-sensors
+  - urn:ngm:class:iot-sensor
 implements:
   - urn:ngm:class:icvcm-core-carbon-principles
   - urn:ngm:class:energy-attribute-certificates
@@ -65,12 +61,11 @@ implements:
   - urn:ngm:class:proof-of-stake
   - urn:ngm:class:base-carbon-tonne-standard
   - urn:ngm:class:gold-standard-digital-assets
-  - urn:ngm:class:icvcm-core-carbon-principles
 contrastsWith:
   - urn:ngm:class:proof-of-work
   - urn:ngm:class:bitcoin-proof-of-work-protocol-mining
   - urn:ngm:class:energy-intensive-consensus
-  - urn:ngm:class:traditional-carbon-registry
+  - urn:ngm:class:carbon-registry
   - urn:ngm:class:legacy-credit-markets
   - urn:ngm:class:otc-carbon-trading
 bridgesTo:
@@ -83,8 +78,9 @@ uses:
   - urn:ngm:class:proof-of-stake
   - urn:ngm:class:neural-network-text-tokenisation
   - urn:ngm:class:zero-knowledge-proof
-  - urn:ngm:class:multi-sig-wallets
+  - urn:ngm:class:multi-signature-wallet
   - urn:ngm:class:dclimate-network
+  - urn:ngm:class:tokenization
 supports:
   - urn:ngm:class:paris-agreement
   - urn:ngm:class:regenerative-finance
@@ -93,7 +89,6 @@ supports:
   - urn:ngm:class:tnfd
   - urn:ngm:class:voluntary-carbon-market
   - urn:ngm:class:sfdr-disclosure
-  - urn:ngm:class:tcfd
   - urn:ngm:class:kunming-montreal-gbf
 standardizedBy:
   - urn:ngm:class:crypto-climate-accord
@@ -104,8 +99,7 @@ standardizedBy:
   - urn:ngm:class:mi-ca
   - urn:ngm:class:sfdr
   - urn:ngm:class:tcfd
-  - urn:ngm:class:verra-vcs-standard
-  - urn:ngm:class:gold-standard
+  - urn:ngm:class:verified-carbon-standard
   - urn:ngm:class:ccri-methodology
 relatedTo:
   - urn:ngm:class:algorand
@@ -122,9 +116,9 @@ relatedTo:
   - urn:ngm:class:celo
   - urn:ngm:class:regen-network
   - urn:ngm:class:iris-energy
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:23:26Z"}
 ---
 
 # Green Blockchain Initiatives
 
-Green Blockchain Initiatives encompass the coordinated technological, economic, and governance efforts aimed at eliminating or materially reducing the environmental footprint of distributed ledger systems, spanning four principal intervention vectors: (1) consensus mechanism replacement — transit...
+Green blockchain initiatives are the technical, commercial and regulatory efforts to reduce the environmental footprint of distributed ledgers or to use them for environmental benefit. They fall into two groups: protocol-level work, chiefly replacing energy-intensive proof of work with proof of stake and cleaning up the power supply of miners, and application-level work, such as tokenised carbon credits, on-chain monitoring and verification, and tokenised green bonds. Standards bodies and regulators now shape both groups.

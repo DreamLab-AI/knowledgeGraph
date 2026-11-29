@@ -58,10 +58,6 @@
       {
         "id": "urn:ngm:class:rasterization",
         "label": "Rasterisation"
-      },
-      {
-        "id": "urn:ngm:class:rasterization",
-        "label": "Rasterisation"
       }
     ],
     "bridgesTo": [
@@ -184,10 +180,6 @@
         "label": "Texture Mapping"
       },
       {
-        "id": "urn:ngm:class:graphics-processing-unit",
-        "label": "Graphics Processing Unit"
-      },
-      {
         "id": "urn:ngm:class:scene-graph",
         "label": "Scene Graph"
       },
@@ -198,6 +190,10 @@
       {
         "id": "urn:ngm:class:low-latency",
         "label": "Low Latency"
+      },
+      {
+        "id": "urn:ngm:class:real-time-rendering",
+        "label": "Real-Time Rendering"
       }
     ],
     "enables": [
@@ -436,6 +432,10 @@
     {
       "slug": "virtual-production",
       "label": "Virtual Production"
+    },
+    {
+      "slug": "visual-fidelity",
+      "label": "Visual Fidelity"
     }
   ],
   "reviewBinding": {

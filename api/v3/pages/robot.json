@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A robot is an actuated mechanism, programmable in two or more axes with a degree of autonomy, that moves within its environment to perform intended tasks without direct human intervention at the moment of task execution. Robots integrate mechanical structure, actuation, sensing, and control software to perceive their environment, reason about goals, and execute physical or digital actions. The concept spans a wide spectrum from fixed industrial manipulators to mobile autonomous agents, collaborative cobots, and software robots (robotic process automation). Standardised by ISO 8373:2021, the definition distinguishes robots from simple automated machines by requiring reprogrammability and environmental interaction.",
+  "definition": "A robot is an actuated mechanism, programmable in two or more axes and with some degree of autonomy, that moves within its environment to perform intended tasks. Robots combine mechanical structure, actuators, sensors and control software, and range from fixed industrial arms and mobile platforms to collaborative machines, surgical systems and humanoids. International standards separate them from simple automated machines by requiring reprogrammability and interaction with the environment; the term is also applied loosely to software agents.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:robo-robot-type",
@@ -74,21 +74,9 @@
       {
         "id": "urn:ngm:class:autonomous-navigation",
         "label": "Autonomous Navigation"
-      },
-      {
-        "id": "urn:ngm:class:industrial-automation",
-        "label": "Industrial Automation"
       }
     ],
     "dependsOn": [
-      {
-        "id": "urn:ngm:class:embedded-system",
-        "label": "Embedded System"
-      },
-      {
-        "id": "urn:ngm:class:power-systems",
-        "label": "Power System"
-      },
       {
         "id": "urn:ngm:class:embedded-system",
         "label": "Embedded System"
@@ -152,10 +140,6 @@
       {
         "id": "urn:ngm:class:robotic-system",
         "label": "Robotic System"
-      },
-      {
-        "id": "urn:ngm:class:cyber-physical-systems",
-        "label": "Cyber-Physical System"
       },
       {
         "id": "urn:ngm:class:cyber-physical-systems",
@@ -269,16 +253,16 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:actuators",
-        "label": "Actuators"
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
       },
       {
         "id": "urn:ngm:class:control-system",
         "label": "Control System"
       },
       {
-        "id": "urn:ngm:class:sensors",
-        "label": "Sensors"
+        "id": "urn:ngm:class:sensor",
+        "label": "Sensor"
       },
       {
         "id": "urn:ngm:class:agile-software-development",
@@ -365,11 +349,11 @@
         "label": "Computer Vision"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
-        "id": "urn:ngm:class:agents",
+        "id": "urn:ngm:class:agent",
         "label": "Intelligent Agents"
       },
       {
@@ -421,6 +405,10 @@
       {
         "id": "urn:ngm:class:type-theory",
         "label": "Type Theory"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -475,8 +463,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -505,7 +493,7 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
@@ -516,8 +504,8 @@
   },
   "wikilinks": [
     {
-      "slug": "iso-8373-2021",
-      "label": "ISO 8373:2021"
+      "slug": "iso-8373",
+      "label": "ISO 8373"
     },
     {
       "slug": "mechatronic-system",
@@ -542,6 +530,10 @@
       "label": "Manipulator Robot"
     },
     {
+      "slug": "processor",
+      "label": "Processor"
+    },
+    {
       "slug": "trust-in-automation",
       "label": "Trust in Automation"
     }
@@ -550,5 +542,87 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/75539.html"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.britannica.com/technology/robot-technology"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://ifr.org/img/worldrobotics/Executive_Summary_WR_2025_Industrial_Robots.pdf"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://ifr.org/img/worldrobotics/Executive_Summary_WR_2026_-_Industrial_Robots.pdf"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/82200.html"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/82201.html"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/62996.html"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2023/1230/oj"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1910754"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.pi.website/blog/pi05"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://nvidianews.nvidia.com/news/nvidia-isaac-gr00t-n1-open-humanoid-robot-foundation-model-simulation-frameworks"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://research.nvidia.com/labs/gear/gr00t-n1_6/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://deepmind.google/blog/gemini-robotics-2-brings-whole-body-intelligence-to-robots/"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.physicalaijournal.org/post/humanoid-deployment-evidence-report-2026"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://humanoid.guide/humanoid-deployments-in-2026-favor-figure-and-agility/"
+    }
+  ]
 }

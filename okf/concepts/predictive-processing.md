@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Predictive Processing
 resource: urn:ngm:class:predictive-processing
-domain: ai
+domain: artificial-intelligence
 description: Predictive processing is a theoretical framework in cognitive science and AI in which the brain or agent continuously generates predictions about sensory input and updates internal models to minimise prediction error. Perception, action, and learning are unified as processes of reducing the mismatch between expected and actual signals. It motivates active inference and free-energy approaches to em
 maturity: emerging
 quality: 0.72

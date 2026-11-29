@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Research and Development
 resource: urn:ngm:class:research-and-development
-domain: ai
+domain: artificial-intelligence
 description: Research and development (R&D) is the systematic, investigative activity undertaken to create new knowledge and to apply it in novel products, processes and services. It spans basic research that expands understanding, applied research that targets specific problems, and experimental development that turns findings into working technology. R&D is the principal engine of innovation and long-term co
 maturity: mature
 quality: 0.62

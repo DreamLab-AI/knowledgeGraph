@@ -10,7 +10,7 @@ quality: 0
 is-a:
   - urn:ngm:class:infra-computing-and-cloud
 hasPart:
-  - urn:ngm:class:technology-infrastructure
+  - urn:ngm:class:infrastructure
   - urn:ngm:class:open-standard
 enables:
   - urn:ngm:class:convergence

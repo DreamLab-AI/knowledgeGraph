@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Text summarisation is the NLP task of producing concise, coherent summaries that capture the essential information from longer documents or collections. Systems employ extractive methods (selecting key sentences) or abstractive methods (generating new text) using transformer architectures such as BART, PEGASUS, and T5, with applications spanning news aggregation, research synthesis, and document retrieval.",
+  "definition": "Text summarisation is the task in natural language processing of condensing one or more source documents into a shorter text that keeps their most important information. Systems either select and arrange existing sentences (extractive) or write new wording (abstractive). Since the mid-2010s the field has moved from statistical ranking to neural sequence models, pre-trained transformers and, most recently, prompted large language models, with faithfulness to the source as its central unsolved problem.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:sc-content-and-assets",
@@ -188,8 +188,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",
@@ -412,7 +412,7 @@
     },
     {
       "slug": "lo-ra-do-ra-etc",
-      "label": "LoRA DoRA etc"
+      "label": "Low-Rank Adaptation Variants"
     },
     {
       "slug": "metaverse",
@@ -453,17 +453,137 @@
   ],
   "backlinks": [
     {
+      "slug": "bertscore",
+      "label": "BERTScore"
+    },
+    {
       "slug": "beam-search-decoding",
       "label": "Beam Search Decoding"
     },
     {
       "slug": "beam-search",
       "label": "Beam Search"
+    },
+    {
+      "slug": "rouge",
+      "label": "ROUGE"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1147/rd.22.0159"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/W04-3252/"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1602.06023"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1704.04368"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1910.13461"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1912.08777"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1910.10683"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2301.13848"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2004.05150"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2307.03172"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2005.11401"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/W04-1013/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1904.09675"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/2020.acl-main.173/"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/2025.ranlp-1.74.pdf"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2511.07689"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://elicit.com/blog/systematic-review"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://bmcmedresmethodol.biomedcentral.com/articles/10.1186/s12874-025-02528-y"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.cambridge.org/core/journals/research-synthesis-methods/article/using-elicit-ai-research-assistant-for-data-extraction-in-systematic-reviews-a-feasibility-study-across-environmental-and-life-sciences/C97DAEC70C3173A260F0B12E729E7250"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.nber.org/papers/w31161"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/2025.acl-long.71.pdf"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/2025.findings-naacl.293.pdf"
+    }
+  ]
 }

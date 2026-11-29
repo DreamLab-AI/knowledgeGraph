@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Domain marker for ETSI metaverse categorisation covering ical frameworks, legal compliance, regulatory requirements, and responsible governance structures for virtual environments.",
+  "definition": "ETSI Domain: Ethics & Law is the category in a metaverse taxonomy that groups the ethical principles, statutory obligations and regulatory machinery governing immersive, persistent virtual environments. It covers data protection, platform regulation, AI regulation, digital identity, digital-asset rules, rights management and governance standards, treating them as design requirements for extended-reality and metaverse platforms rather than as afterthoughts to the technology.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-governance-and-ethics",
@@ -38,18 +38,6 @@
       {
         "id": "urn:ngm:class:legal-compliance",
         "label": "Legal Compliance"
-      },
-      {
-        "id": "urn:ngm:class:regulatory-compliance",
-        "label": "Regulatory Systems"
-      },
-      {
-        "id": "urn:ngm:class:digital-rights-management",
-        "label": "Rights Management"
-      },
-      {
-        "id": "urn:ngm:class:ethical-frameworks",
-        "label": "Ethical Frameworks"
       },
       {
         "id": "urn:ngm:class:regulatory-compliance",
@@ -182,12 +170,12 @@
         "label": "Blockchain"
       },
       {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       },
       {
-        "id": "urn:ngm:class:audit-trails",
-        "label": "Audit Trails"
+        "id": "urn:ngm:class:audit-trail",
+        "label": "Audit Trail"
       },
       {
         "id": "urn:ngm:class:compliance-monitoring",
@@ -322,10 +310,6 @@
         "label": "AI Ethics"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
-      },
-      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
       },
@@ -344,6 +328,10 @@
       {
         "id": "urn:ngm:class:algorithmic-accountability",
         "label": "Algorithmic Accountability"
+      },
+      {
+        "id": "urn:ngm:class:algorithmic-bias",
+        "label": "Algorithmic Bias"
       }
     ],
     "requires": [
@@ -382,7 +370,7 @@
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:interoperability-standards",
+        "id": "urn:ngm:class:interoperability-standard",
         "label": "Standards Interoperability"
       },
       {
@@ -564,8 +552,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -588,8 +576,8 @@
         "label": "AI Governance Framework"
       },
       {
-        "id": "urn:ngm:class:ai-transparency-framework",
-        "label": "Ai Transparency Framework"
+        "id": "urn:ngm:class:transparency",
+        "label": "Transparency"
       },
       {
         "id": "urn:ngm:class:ai-governance",
@@ -688,5 +676,142 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/pdf/2204.01480"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1007/s11023-018-9482-5"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1038/s42256-019-0088-2"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1038/s42256-019-0114-y"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://ico.org.uk/about-the-ico/research-reports-impact-and-evaluation/research-and-reports/technology-and-innovation/tech-horizons-report/immersive-virtual-worlds/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.edps.europa.eu/data-protection/technology-monitoring/techsonar/extended-reality_en"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://cadmus.eui.eu/server/api/core/bitstreams/2ff7489f-647e-5f81-9c7a-68201ed6c6a1/content"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2022/2065/oj"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/news/commission-fines-x-eu120-million-under-digital-services-act"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.europarl.europa.eu/doceo/document/E-10-2025-005003-ASW_EN.pdf"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.europarl.europa.eu/legislative-train/spotlight-Simplification%202024-2029/file-digital-omnibus-on-ai"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.europarl.europa.eu/RegData/etudes/BRIE/2026/782651/EPRS_BRI(2026)782651_EN.pdf"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/code-practice-ai-generated-content"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/eudi-regulation"
+    },
+    {
+      "id": "18",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/summary/ENG/4812147"
+    },
+    {
+      "id": "19",
+      "rel": "standard",
+      "resource": "https://www.legislation.gov.uk/ukpga/2023/50/contents"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.ofcom.org.uk/online-safety/protecting-children/age-assurance"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.ofcom.org.uk/online-safety/protecting-children/enforcement-bulletin-enforcement-programme-to-protect-children-from-harmful-content-through-the-use-of-age-assurance?language=en"
+    },
+    {
+      "id": "22",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2023/1114/oj"
+    },
+    {
+      "id": "23",
+      "rel": "standard",
+      "resource": "https://www.iso.org/insights/iso-42001-explained"
+    },
+    {
+      "id": "24",
+      "rel": "standard",
+      "resource": "https://www.iso.org/publication/PUB200420.html"
+    },
+    {
+      "id": "25",
+      "rel": "standard",
+      "resource": "https://www.nist.gov/itl/ai-risk-management-framework"
+    },
+    {
+      "id": "26",
+      "rel": "standard",
+      "resource": "https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0449"
+    },
+    {
+      "id": "27",
+      "rel": "standard",
+      "resource": "https://standards.ieee.org/ieee/7016/11178/"
+    }
+  ]
 }

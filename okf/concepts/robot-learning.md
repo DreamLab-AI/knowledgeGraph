@@ -4,7 +4,7 @@ type: Class
 title: Robot Learning
 resource: urn:ngm:class:robot-learning
 domain: robotics
-description: The application of machine learning algorithms and artificial intelligence techniques to enable robots to acquire new skills, adapt to changing environments, and improve performance through experience, encompassing supervised learning (imitation learning, learning from demonstration), reinforceme...
+description: "Robot learning is the use of machine learning to let robots acquire sensing, control and manipulation skills from data and experience rather than from hand-written programs. It combines reinforcement learning, imitation learning, self-supervised representation learning and transfer from simulation, and since 2023 has increasingly relied on large pretrained vision-language-action models trained on "
 maturity: established
 quality: 0.5
 is-a:
@@ -20,7 +20,6 @@ hasPart:
   - urn:ngm:class:imitation-learning
   - urn:ngm:class:reinforcement-learning
   - urn:ngm:class:self-supervised-learning
-  - urn:ngm:class:transferlearning
 requires:
   - urn:ngm:class:compute-resources
   - urn:ngm:class:sensor-data
@@ -36,11 +35,10 @@ enables:
   - urn:ngm:class:autonomous-navigation
   - urn:ngm:class:manipulation
   - urn:ngm:class:adaptive-control
-  - urn:ngm:class:skillacquisition
   - urn:ngm:class:autonomous-navigation
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:47:38Z"}
 ---
 
 # Robot Learning
 
-The application of machine learning algorithms and artificial intelligence techniques to enable robots to acquire new skills, adapt to changing environments, and improve performance through experience, encompassing supervised learning (imitation learning, learning from demonstration), reinforceme...
+Robot learning is the use of machine learning to let robots acquire sensing, control and manipulation skills from data and experience rather than from hand-written programs. It combines reinforcement learning, imitation learning, self-supervised representation learning and transfer from simulation, and since 2023 has increasingly relied on large pretrained vision-language-action models trained on pooled multi-robot datasets.

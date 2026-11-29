@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Regulatory Compliance in AI contexts refers to the adherence to legal requirements, statutory obligations, and regulatory standards governing the development, deployment, and operation of artificial intelligence systems within specific jurisdictions or sectors. Compliance requires implementing governance structures, conducting impact assessments, maintaining documentation and audit trails, providing transparency, and demonstrating ongoing monitoring for regulatory adherence.",
+  "definition": "Regulatory compliance is an organisation's demonstrable adherence to the laws, regulations and binding standards that apply to its activities, backed by supervision and penalties for failure. In artificial intelligence it covers the legal duties on developing, deploying and operating AI systems, and the governance, assessment, documentation and monitoring work needed to evidence them, which varies with jurisdiction, sector and the risk the system poses.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-governance-and-ethics",
@@ -91,6 +91,14 @@
       {
         "id": "urn:ngm:class:data-protection",
         "label": "Data Protection"
+      },
+      {
+        "id": "urn:ngm:class:ai-governance",
+        "label": "AI Governance"
+      },
+      {
+        "id": "urn:ngm:class:compliance",
+        "label": "Compliance"
       }
     ]
   },
@@ -117,10 +125,6 @@
         "label": "AI Ethics"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
-      },
-      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
       },
@@ -139,6 +143,10 @@
       {
         "id": "urn:ngm:class:algorithmic-accountability",
         "label": "Algorithmic Accountability"
+      },
+      {
+        "id": "urn:ngm:class:algorithmic-bias",
+        "label": "Algorithmic Bias"
       }
     ],
     "requires": [
@@ -315,7 +323,7 @@
         "label": "EU AI Act"
       },
       {
-        "id": "urn:ngm:class:g7-hiroshima-ai-process",
+        "id": "urn:ngm:class:hiroshima-ai-process",
         "label": "G7 Hiroshima AI Process"
       },
       {
@@ -337,8 +345,8 @@
         "label": "Accountability"
       },
       {
-        "id": "urn:ngm:class:ai-transparency-framework",
-        "label": "Ai Transparency Framework"
+        "id": "urn:ngm:class:transparency",
+        "label": "Transparency"
       },
       {
         "id": "urn:ngm:class:ai-alignment",
@@ -361,8 +369,8 @@
         "label": "Societal Impact"
       },
       {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
+        "id": "urn:ngm:class:ai-technique",
+        "label": "AI Technique"
       }
     ]
   },
@@ -372,8 +380,8 @@
       "label": "AI Governance Principle"
     },
     {
-      "slug": "algorithmic-impact-assessment",
-      "label": "Algorithmic Impact Assessment"
+      "slug": "ai-impact-assessment",
+      "label": "AI Impact Assessment"
     },
     {
       "slug": "conformity-assessment",
@@ -396,8 +404,8 @@
       "label": "Human Oversight Requirement"
     },
     {
-      "slug": "ieee-7000-model-process",
-      "label": "IEEE 7000 Model Process"
+      "slug": "ieee-7000",
+      "label": "IEEE 7000"
     },
     {
       "slug": "iso-iec-42001",
@@ -474,8 +482,8 @@
       "label": "AML KYC Compliance"
     },
     {
-      "slug": "access-control-system",
-      "label": "Access Control System"
+      "slug": "access-control",
+      "label": "Access Control"
     },
     {
       "slug": "accessibility-audit-tool",
@@ -494,16 +502,8 @@
       "label": "Accountability (AI-0068)"
     },
     {
-      "slug": "accountability-ai-0068",
-      "label": "Accountability (AI-0068)"
-    },
-    {
       "slug": "ai-governance-principle",
       "label": "Ai Governance Principle"
-    },
-    {
-      "slug": "ai-transparency-framework",
-      "label": "Ai Transparency Framework"
     },
     {
       "slug": "algorithmic-accountability",
@@ -534,6 +534,10 @@
       "label": "BC-0484-markets-in-crypto-assets"
     },
     {
+      "slug": "benchmark-evaluation",
+      "label": "Benchmark Evaluation"
+    },
+    {
       "slug": "bitcoin-related-links",
       "label": "Bitcoin related links"
     },
@@ -550,6 +554,10 @@
       "label": "Carbon Accounting"
     },
     {
+      "slug": "carbon-registry",
+      "label": "Carbon Registry"
+    },
+    {
       "slug": "case-management",
       "label": "Case Management"
     },
@@ -564,6 +572,10 @@
     {
       "slug": "content-moderation",
       "label": "Content Moderation"
+    },
+    {
+      "slug": "credit-scoring",
+      "label": "Credit Scoring"
     },
     {
       "slug": "cross-platform-compliance-hub",
@@ -594,16 +606,16 @@
       "label": "Digital Well-Being Index"
     },
     {
+      "slug": "disclosure",
+      "label": "Disclosure"
+    },
+    {
       "slug": "emc-standard",
       "label": "EMC Standard"
     },
     {
       "slug": "enterprise-smart-contracts",
       "label": "Enterprise Smart Contracts"
-    },
-    {
-      "slug": "evaluation-benchmarks-and-leaderboards",
-      "label": "Evaluation benchmarks and leaderboards"
     },
     {
       "slug": "fsa",
@@ -638,8 +650,8 @@
       "label": "IDnow"
     },
     {
-      "slug": "identity-management-system",
-      "label": "Identity Management System"
+      "slug": "identity-management",
+      "label": "Identity Management"
     },
     {
       "slug": "identity-verification",
@@ -654,6 +666,10 @@
       "label": "Legal Research"
     },
     {
+      "slug": "liability",
+      "label": "Liability"
+    },
+    {
       "slug": "meeting-ai-assistant",
       "label": "Meeting AI Assistant"
     },
@@ -662,8 +678,8 @@
       "label": "Metadata Management"
     },
     {
-      "slug": "mi-ca-regulation",
-      "label": "MiCA Regulation"
+      "slug": "mi-ca",
+      "label": "MiCA"
     },
     {
       "slug": "model-card",
@@ -674,12 +690,16 @@
       "label": "Non-Repudiation"
     },
     {
-      "slug": "privacy-preserving-analytics",
-      "label": "Privacy Preserving Analytics"
+      "slug": "online-safety",
+      "label": "Online Safety"
     },
     {
-      "slug": "privacy-preserving-blockchain",
-      "label": "Privacy Preserving Blockchain"
+      "slug": "opaque-ai",
+      "label": "Opaque AI"
+    },
+    {
+      "slug": "privacy-preserving-analytics",
+      "label": "Privacy Preserving Analytics"
     },
     {
       "slug": "privacy-preserving-blockchain",
@@ -706,6 +726,10 @@
       "label": "Robot Standard"
     },
     {
+      "slug": "shadow-it",
+      "label": "Shadow IT"
+    },
+    {
       "slug": "standardized-asset-classification",
       "label": "Standardized Asset Classification"
     },
@@ -722,12 +746,12 @@
       "label": "Token Custody Service"
     },
     {
-      "slug": "traditional-carbon-registry",
-      "label": "Traditional Carbon Registry"
-    },
-    {
       "slug": "transparency-obligation",
       "label": "Transparency Obligation"
+    },
+    {
+      "slug": "transparency",
+      "label": "Transparency"
     },
     {
       "slug": "travel-rule",
@@ -742,12 +766,12 @@
       "label": "Trust Framework"
     },
     {
-      "slug": "trust-framework",
-      "label": "Trust Framework"
+      "slug": "unregulated-deployment",
+      "label": "Unregulated Deployment"
     },
     {
-      "slug": "verra-vcs-standard",
-      "label": "Verra VCS Standard"
+      "slug": "verified-carbon-standard",
+      "label": "Verified Carbon Standard"
     },
     {
       "slug": "blockchain-core-concepts",
@@ -758,5 +782,97 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://www.nist.gov/itl/ai-risk-management-framework"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://www.congress.gov/bill/107th-congress/house-bill/3763"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://www.legislation.gov.uk/uksi/2017/692/contents"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/eu-ai-act-implementation-timeline"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/navigating-ai-act"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/publications/ai-regulation-a-pro-innovation-approach"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://www.legislation.gov.uk/ukpga/2025/18/contents"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.fca.org.uk/publication/corporate/ai-update.pdf"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.fca.org.uk/firms/innovation/ai-approach/agentic-ai"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.federalregister.gov/documents/2025/01/31/2025-02172/removing-barriers-to-american-leadership-in-artificial-intelligence"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.whitehouse.gov/presidential-actions/2025/12/eliminating-state-law-obstruction-of-national-artificial-intelligence-policy/"
+    },
+    {
+      "id": "16",
+      "rel": "standard",
+      "resource": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB53"
+    },
+    {
+      "id": "17",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/81230.html"
+    },
+    {
+      "id": "18",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/27001"
+    }
+  ]
 }

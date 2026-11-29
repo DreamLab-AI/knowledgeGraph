@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Imperial College London
 resource: urn:ngm:class:imperial-college-london
-domain: ai
+domain: artificial-intelligence
 description: Imperial College London is a public research university in South Kensington, London, specialising in science, engineering, medicine, and business, founded in 1907 through the merger of the Royal College of Science, the Royal School of Mines, and the City and Guilds College. It gained full independence from the University of London on its centenary in 2007, and is consistently ranked among the worl
 maturity: established
 quality: 0.72

@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Russell Group
 resource: urn:ngm:class:russell-group
-domain: ai
+domain: artificial-intelligence
 description: The Russell Group is a self-selecting association of leading research-intensive universities in the United Kingdom that advocates collectively on research funding, policy, and higher-education strategy. Its members are characterised by substantial research output, strong postgraduate provision, and extensive industry and international links. Membership is frequently used as a shorthand for institu
 maturity: established
 quality: 0.62
@@ -26,7 +26,6 @@ supports:
 partOf:
   - urn:ngm:class:education
 relatedTo:
-  - urn:ngm:class:education
   - urn:ngm:class:governance
   - urn:ngm:class:collaboration
   - urn:ngm:class:standards

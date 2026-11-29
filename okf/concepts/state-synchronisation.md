@@ -8,7 +8,7 @@ description: State synchronisation is the process of ensuring that multiple dist
 maturity: established
 quality: 0.72
 is-a:
-  - urn:ngm:class:distributed-system-protocol
+  - urn:ngm:class:distributed-protocol
 hasPart:
   - urn:ngm:class:conflict-resolution
   - urn:ngm:class:delta-compression
@@ -22,7 +22,7 @@ requires:
   - urn:ngm:class:state-representation
   - urn:ngm:class:synchronization-protocol
 enables:
-  - urn:ngm:class:replication-system
+  - urn:ngm:class:replication
   - urn:ngm:class:real-time-collaboration
   - urn:ngm:class:distributed-databases
   - urn:ngm:class:fault-tolerance
@@ -50,9 +50,8 @@ supports:
 partOf:
   - urn:ngm:class:digital-twin-interop-protocol
   - urn:ngm:class:distributed-architecture
-  - urn:ngm:class:distributed-system-architecture
+  - urn:ngm:class:distributed-architecture
 relatedTo:
-  - urn:ngm:class:state-synchronisation
   - urn:ngm:class:real-time-synchronisation
   - urn:ngm:class:distributed-consensus
   - urn:ngm:class:conflict-resolution

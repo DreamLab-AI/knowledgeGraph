@@ -57,14 +57,6 @@
       {
         "id": "urn:ngm:class:remote-communication",
         "label": "Remote Communication"
-      },
-      {
-        "id": "urn:ngm:class:real-time-collaboration",
-        "label": "Real-Time Collaboration"
-      },
-      {
-        "id": "urn:ngm:class:virtual-meetings",
-        "label": "Virtual Meetings"
       }
     ],
     "dependsOn": [],

@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "VisionFlow is a GPU-accelerated, Rust-backed collaborative platform for real-time 3D knowledge graph visualisation and human-AI agent orchestration on private datasets, integrating Claude Flow MCP for spawning specialised agents. Junkie Jarvis refers to the integrated AI orchestration layer enabling multi-agent task delegation within the VisionFlow environment.",
+  "definition": "A GPU knowledge graph platform lays out, renders and queries a large [[Knowledge Graph]] using graphics-processor compute, so that people can explore it spatially and, increasingly, watch software agents act on it. The best-documented example is VisionFlow, the DreamLab AI estate whose flagship engine, VisionClaw, combines a Rust backend, CUDA force physics, OWL 2 EL reasoning and desktop and headset clients over a markdown ontology corpus.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:infra-computing-and-cloud",
@@ -123,8 +123,8 @@
         "label": "GPU Compute"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:quantum-computing",
@@ -171,6 +171,10 @@
         "label": "Distributed Collaboration"
       },
       {
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
+      },
+      {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
       },
@@ -179,16 +183,12 @@
         "label": "Spatial Computing"
       },
       {
+        "id": "urn:ngm:class:technology-ecosystem",
+        "label": "Technology Ecosystem"
+      },
+      {
         "id": "urn:ngm:class:autonomous-system",
         "label": "Autonomous System"
-      },
-      {
-        "id": "urn:ngm:class:decision-support",
-        "label": "Decision Support"
-      },
-      {
-        "id": "urn:ngm:class:intelligent-automation",
-        "label": "Intelligent Automation"
       }
     ],
     "contrastsWith": [
@@ -223,6 +223,12 @@
         "label": "Telecollaboration"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:fault-tolerance",
@@ -243,8 +249,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -269,16 +275,16 @@
         "label": "Edge Computing"
       },
       {
-        "id": "urn:ngm:class:microservices",
-        "label": "Microservices"
+        "id": "urn:ngm:class:infra-computing-and-cloud",
+        "label": "Computing and Cloud"
       },
       {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
+        "id": "urn:ngm:class:infrastructure-as-code",
+        "label": "Infrastructure as Code"
       },
       {
-        "id": "urn:ngm:class:ai-technique",
-        "label": "AI Technique"
+        "id": "urn:ngm:class:kubernetes",
+        "label": "Kubernetes"
       }
     ]
   },
@@ -293,5 +299,67 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.visionflow.info/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://github.com/DreamLab-AI/VisionFlow"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://github.com/DreamLab-AI/VisionClaw/blob/main/README.md"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.utsubo.com/blog/frontier-web-apis-2026-production-ready"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://dreamlab-ai.com/ecosystem/"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/owl2-profiles/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://drops.dagstuhl.de/storage/08tgdk/tgdk-vol002/tgdk-vol002-issue002/html/TGDK.2.2.9/TGDK.2.2.9.html"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://github.com/DreamLab-AI/dreamlab-ai-website"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://modelcontextprotocol.io/specification/2025-11-25"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://github.com/DreamLab-AI/codescape"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://github.com/nostr-protocol/nips/blob/master/44.md"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc8446"
+    }
+  ]
 }

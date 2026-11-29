@@ -15,7 +15,7 @@ hasPart:
   - urn:ngm:class:shader
   - urn:ngm:class:scene-graph
 enables:
-  - urn:ngm:class:virtual-reality-vr
+  - urn:ngm:class:virtual-reality
   - urn:ngm:class:immersive-experience
   - urn:ngm:class:film-production
 uses:
@@ -27,7 +27,7 @@ uses:
   - urn:ngm:class:virtual-reality
   - urn:ngm:class:film-production
 relatedTo:
-  - urn:ngm:class:gaussian-splatting
+  - urn:ngm:class:3-d-gaussian-splatting
   - urn:ngm:class:game-engine
   - urn:ngm:class:real-time-rendering
   - urn:ngm:class:rendering-technique

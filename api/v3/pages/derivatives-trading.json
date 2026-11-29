@@ -90,10 +90,6 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:digital-asset-trading",
-        "label": "Digital Asset Trading"
-      },
-      {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
       }
@@ -302,8 +298,8 @@
         "label": "Automated Market Maker"
       },
       {
-        "id": "urn:ngm:class:decentralized-exchange-dex",
-        "label": "Decentralized Exchange (DEX)"
+        "id": "urn:ngm:class:decentralised-exchange",
+        "label": "Decentralised Exchange"
       },
       {
         "id": "urn:ngm:class:computer-vision",

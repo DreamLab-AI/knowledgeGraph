@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Bandwidth adaptation is the real-time, algorithmic process by which a media transmission system continuously measures available network capacity and dynamically adjusts encoding parameters \u2014 bitrate, resolution, frame rate, codec profile, and layer selection \u2014 to maintain the highest achievable [...",
+  "definition": "Bandwidth adaptation is the set of techniques by which a media application measures or infers the capacity of a network path and changes its sending rate, encoding parameters or delivered quality to match it. It lets video, audio, game and extended-reality streams keep playing as throughput, delay and loss vary, trading picture quality against stalls, latency and quality switching rather than failing outright.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:dc-protocol-and-infra",
@@ -138,14 +138,6 @@
       {
         "id": "urn:ngm:class:emerging-market-accessibility",
         "label": "Emerging Market Accessibility"
-      },
-      {
-        "id": "urn:ngm:class:video-streaming",
-        "label": "Resilient Video Streaming"
-      },
-      {
-        "id": "urn:ngm:class:spatial-computing",
-        "label": "Spatial Computing Streaming"
       }
     ],
     "dependsOn": [
@@ -196,10 +188,6 @@
         "label": "HLS Adaptive Bitrate"
       },
       {
-        "id": "urn:ngm:class:web-rtc",
-        "label": "WebRTC Simulcast"
-      },
-      {
         "id": "urn:ngm:class:scalable-video-coding",
         "label": "Scalable Video Coding"
       },
@@ -214,10 +202,6 @@
       {
         "id": "urn:ngm:class:pensieve-rl-policy",
         "label": "Pensieve RL Policy"
-      },
-      {
-        "id": "urn:ngm:class:congestion-control",
-        "label": "BBR Congestion Control"
       }
     ],
     "contrastsWith": [
@@ -336,30 +320,6 @@
       {
         "id": "urn:ngm:class:web-rtc-w-3-c-specification",
         "label": "WebRTC W3C Standard"
-      },
-      {
-        "id": "urn:ngm:class:quic",
-        "label": "IETF RFC 9000 QUIC"
-      },
-      {
-        "id": "urn:ngm:class:iso",
-        "label": "MPEG DASH ISO 23009"
-      },
-      {
-        "id": "urn:ngm:class:apple-inc-technology-corporation",
-        "label": "Apple HLS RFC 8216"
-      },
-      {
-        "id": "urn:ngm:class:web-rtc-w-3-c-specification",
-        "label": "WebRTC W3C Standard"
-      },
-      {
-        "id": "urn:ngm:class:3-gpp",
-        "label": "3GPP 5G Standards"
-      },
-      {
-        "id": "urn:ngm:class:itu-t",
-        "label": "ITU-T H.264 H.265"
       }
     ],
     "partOf": [],
@@ -456,8 +416,8 @@
         "label": "IPFS"
       },
       {
-        "id": "urn:ngm:class:nostr-protocol",
-        "label": "Nostr Protocol"
+        "id": "urn:ngm:class:nostr",
+        "label": "Nostr"
       },
       {
         "id": "urn:ngm:class:version-control",
@@ -656,8 +616,8 @@
         "label": "Decentralised Autonomous Organisation"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:spatial-computing",
@@ -690,7 +650,7 @@
         "label": "Sliding Window Protocol"
       },
       {
-        "id": "urn:ngm:class:conflict-free-replicated-data-type",
+        "id": "urn:ngm:class:crdt",
         "label": "Conflict-Free Replicated Data Type"
       },
       {
@@ -716,8 +676,8 @@
         "label": "Distributed Computing"
       },
       {
-        "id": "urn:ngm:class:networking-infrastructure",
-        "label": "Networking Infrastructure"
+        "id": "urn:ngm:class:network-infrastructure",
+        "label": "Network Infrastructure"
       },
       {
         "id": "urn:ngm:class:real-time-communication",
@@ -766,8 +726,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -1147,5 +1107,107 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/2619239.2626296"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc8888"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://datatracker.ietf.org/doc/draft-ietf-rmcat-gcc/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://netflixtechblog.com/per-title-encode-optimization-7e99442b62a2"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://netflixtechblog.com/dynamic-optimizer-a-perceptual-video-encoding-optimization-framework-e19f1e3a277f"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1601.06748"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/2785956.2787486"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/3098822.3098843"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc8216"
+    },
+    {
+      "id": "10",
+      "rel": "standard",
+      "resource": "https://committee.iso.org/standard/23009-1"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc9000"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc9114"
+    },
+    {
+      "id": "13",
+      "rel": "standard",
+      "resource": "https://datatracker.ietf.org/doc/draft-ietf-ccwg-bbr/"
+    },
+    {
+      "id": "14",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/info/rfc9330/"
+    },
+    {
+      "id": "15",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc9331.html"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://developer.apple.com/videos/play/wwdc2023/10004/"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://datatracker.ietf.org/meeting/121/materials/slides-121-hackathon-sessd-l4s-webrtc-00.pdf"
+    },
+    {
+      "id": "18",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/webrtc-svc/"
+    },
+    {
+      "id": "19",
+      "rel": "standard",
+      "resource": "https://datatracker.ietf.org/doc/html/draft-ietf-moq-transport-23"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://datatracker.ietf.org/group/moq/about/"
+    }
+  ]
 }

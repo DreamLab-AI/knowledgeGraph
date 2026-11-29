@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "The Semantic Web is an extension of the World Wide Web in which information is given well-defined, machine-readable meaning so that software agents can interpret, combine and reason over data published by different parties. It is realised through a stack of standards including RDF for data modelling, ontologies in OWL for shared vocabularies, and SPARQL for querying. The Semantic Web enables linked data, interoperability and automated inference across distributed sources.",
+  "definition": "The Semantic Web is a vision and a family of W3C standards for extending the World Wide Web so that data carries explicit, machine-readable meaning. Resources are identified by IRIs, described as graphs of RDF statements, given shared vocabularies through ontologies, and queried with SPARQL. The aim is that software can combine and draw inferences from data published independently by different parties, without bespoke integration for each source.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:knowledge-representation",
@@ -421,16 +421,16 @@
   ],
   "backlinks": [
     {
-      "slug": "a2-a-protocol",
-      "label": "A2A Protocol"
-    },
-    {
       "slug": "accessibility-tree",
       "label": "Accessibility Tree"
     },
     {
       "slug": "agent-communication-protocol",
       "label": "Agent Communication Protocol"
+    },
+    {
+      "slug": "agent2-agent-protocol",
+      "label": "Agent2Agent Protocol"
     },
     {
       "slug": "automated-reasoning",
@@ -465,12 +465,12 @@
       "label": "Graph Neural Network"
     },
     {
-      "slug": "knowledge-graphing",
-      "label": "Knowledge Graphing"
+      "slug": "knowledge-graph",
+      "label": "Knowledge Graph"
     },
     {
-      "slug": "knowledge-graphs",
-      "label": "Knowledge Graphs"
+      "slug": "knowledge-graphing",
+      "label": "Knowledge Graphing"
     },
     {
       "slug": "knowledge-representation",
@@ -525,5 +525,82 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.scientificamerican.com/article/the-semantic-web/"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/rdf11-concepts/"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/owl2-overview/"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/sparql11-overview/"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.w3.org/DesignIssues/LinkedData.html"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/shacl/"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/json-ld11/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://schema.org/docs/about.html"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.wikidata.org/wiki/Wikidata:Introduction"
+    },
+    {
+      "id": "10",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/rdf12-concepts/"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/sparql12-query/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.w3.org/2026/01/json-ld-wg-charter.html"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.w3.org/2026/10/26-rdf-star-minutes"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://doi.org/10.3233/SW-160218"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2610.22734v1"
+    }
+  ]
 }

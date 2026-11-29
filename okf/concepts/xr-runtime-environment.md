@@ -26,7 +26,7 @@ dependsOn:
   - urn:ngm:class:spatial-tracking
 implements:
   - urn:ngm:class:open-xr
-  - urn:ngm:class:w-3-c-web-xr-device-api
+  - urn:ngm:class:web-xr
   - urn:ngm:class:open-standard
   - urn:ngm:class:runtime-environment
 bridgesTo:

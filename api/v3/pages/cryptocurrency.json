@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Cryptocurrency is a class of bearer-style digital assets whose unit ownership, issuance schedule, and transaction history are jointly secured by Public-Key Cryptography and a permissionless Consensus Mechanism operated by a Peer-to-Peer Network of independent nodes, such that no centr...",
+  "definition": "A cryptocurrency is a digital asset whose ownership records, transfers and issuance are secured by cryptography and kept on a distributed ledger, usually a blockchain, that a peer-to-peer network of nodes maintains through a consensus mechanism such as proof of work or proof of stake. Most operate without a central issuer or intermediary. Their legal treatment varies by jurisdiction (commodity, security, currency or property), and in practice most are held as speculative investments rather than used as everyday money.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:bc-token-and-asset",
@@ -146,10 +146,6 @@
       {
         "id": "urn:ngm:class:censorship-resistance",
         "label": "Censorship Resistance"
-      },
-      {
-        "id": "urn:ngm:class:real-time-settlement",
-        "label": "24/7 Settlement"
       }
     ],
     "dependsOn": [
@@ -200,20 +196,8 @@
         "label": "Trustless Settlement"
       },
       {
-        "id": "urn:ngm:class:double-spend-prevention",
-        "label": "Double-Spending Prevention"
-      },
-      {
-        "id": "urn:ngm:class:emission-schedule",
-        "label": "Predictable Issuance Schedule"
-      },
-      {
         "id": "urn:ngm:class:cryptographic-ownership",
         "label": "Cryptographic Ownership"
-      },
-      {
-        "id": "urn:ngm:class:hard-money",
-        "label": "Hard Money Property"
       }
     ],
     "contrastsWith": [
@@ -234,8 +218,8 @@
         "label": "Tokenised Deposit"
       },
       {
-        "id": "urn:ngm:class:traditional-security",
-        "label": "Traditional Security"
+        "id": "urn:ngm:class:traditional-securities",
+        "label": "Traditional Securities"
       },
       {
         "id": "urn:ngm:class:fiat-currency",
@@ -283,8 +267,8 @@
         "label": "Decentralised Finance"
       },
       {
-        "id": "urn:ngm:class:non-fungible-token",
-        "label": "Non-Fungible Token"
+        "id": "urn:ngm:class:nft",
+        "label": "NFT"
       },
       {
         "id": "urn:ngm:class:smart-contract",
@@ -305,6 +289,10 @@
       {
         "id": "urn:ngm:class:depin",
         "label": "DePIN"
+      },
+      {
+        "id": "urn:ngm:class:tokenization",
+        "label": "Tokenization"
       }
     ],
     "standardizedBy": [
@@ -329,24 +317,16 @@
         "label": "ISO 24165 Digital Token Identifier"
       },
       {
-        "id": "urn:ngm:class:mi-ca-regulation",
-        "label": "MiCA Regulation"
+        "id": "urn:ngm:class:mi-ca",
+        "label": "MiCA"
       },
       {
         "id": "urn:ngm:class:bitcoin-proof-of-work-protocol-improvement-proposals",
         "label": "Bitcoin Improvement Proposal"
       },
       {
-        "id": "urn:ngm:class:ethereum",
-        "label": "Ethereum Request for Comments"
-      },
-      {
         "id": "urn:ngm:class:fca-cryptoasset-promotions-regime-ps23-6",
         "label": "FCA Cryptoasset Promotions Regime PS23-6"
-      },
-      {
-        "id": "urn:ngm:class:iso-24165",
-        "label": "ISO 24165 Digital Token Identifier"
       }
     ],
     "partOf": [],
@@ -392,8 +372,28 @@
         "label": "Neural Network Text Tokenisation"
       },
       {
-        "id": "urn:ngm:class:decentralised-exchange",
-        "label": "Decentralised Exchange"
+        "id": "urn:ngm:class:bitcoin",
+        "label": "Bitcoin"
+      },
+      {
+        "id": "urn:ngm:class:digital-currency",
+        "label": "Digital Currency"
+      },
+      {
+        "id": "urn:ngm:class:virtual-currency",
+        "label": "Virtual Currency"
+      },
+      {
+        "id": "urn:ngm:class:cryptocurrency-wallet",
+        "label": "Cryptocurrency Wallet"
+      },
+      {
+        "id": "urn:ngm:class:cryptocurrency-mining",
+        "label": "Cryptocurrency Mining"
+      },
+      {
+        "id": "urn:ngm:class:crypto-regulation",
+        "label": "Crypto Regulation"
       }
     ]
   },
@@ -488,24 +488,24 @@
         "label": "Smart Contract"
       },
       {
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
+      },
+      {
         "id": "urn:ngm:class:distributed-consensus",
         "label": "Distributed Consensus"
       },
       {
-        "id": "urn:ngm:class:hyperparameter-tuning",
-        "label": "Hyperparameter Tuning"
+        "id": "urn:ngm:class:immutability",
+        "label": "Immutability"
       },
       {
-        "id": "urn:ngm:class:training-data",
-        "label": "Training Data"
+        "id": "urn:ngm:class:network-node",
+        "label": "Network Node"
       },
       {
-        "id": "urn:ngm:class:communication-protocol",
-        "label": "Communication Protocol"
-      },
-      {
-        "id": "urn:ngm:class:identity-and-access-management",
-        "label": "Identity and Access Management"
+        "id": "urn:ngm:class:node",
+        "label": "Node"
       }
     ],
     "enables": [
@@ -590,14 +590,22 @@
         "label": "Recurrent Neural Network"
       },
       {
-        "id": "urn:ngm:class:transformers",
-        "label": "Transformers"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       }
     ],
     "contrastsWith": [
       {
         "id": "urn:ngm:class:physical-asset",
         "label": "Physical Asset"
+      },
+      {
+        "id": "urn:ngm:class:centralised-database",
+        "label": "Centralised Database"
+      },
+      {
+        "id": "urn:ngm:class:traditional-financial-system",
+        "label": "Traditional Financial System"
       },
       {
         "id": "urn:ngm:class:symbolic-ai",
@@ -630,20 +638,20 @@
         "label": "Metaverse Economy"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:ai-energy-optimisation",
         "label": "AI Energy Optimisation"
       },
       {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
+        "id": "urn:ngm:class:digital-identity",
+        "label": "Digital Identity"
       },
       {
-        "id": "urn:ngm:class:telecollaboration",
-        "label": "Telecollaboration"
+        "id": "urn:ngm:class:digital-twin",
+        "label": "Digital Twin"
       }
     ],
     "uses": [
@@ -668,16 +676,16 @@
         "label": "Token Standard"
       },
       {
-        "id": "urn:ngm:class:decentralised-identifier",
-        "label": "Decentralised Identifier"
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
       },
       {
-        "id": "urn:ngm:class:loss-function",
-        "label": "Loss Function"
+        "id": "urn:ngm:class:cryptographic-hash",
+        "label": "Cryptographic Hash"
       },
       {
-        "id": "urn:ngm:class:model-weights",
-        "label": "Model Weights"
+        "id": "urn:ngm:class:digital-signature",
+        "label": "Digital Signature"
       }
     ],
     "supports": [
@@ -706,6 +714,10 @@
       {
         "id": "urn:ngm:class:erc-721",
         "label": "ERC-721"
+      },
+      {
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
       }
     ],
     "partOf": [
@@ -865,10 +877,6 @@
     {
       "slug": "cryptoasset",
       "label": "Cryptoasset"
-    },
-    {
-      "slug": "cryptographic-hash-function",
-      "label": "Cryptographic Hash Function"
     },
     {
       "slug": "cryptographic-hash-function",
@@ -1043,14 +1051,6 @@
       "label": "MiCA"
     },
     {
-      "slug": "mi-ca",
-      "label": "MiCA"
-    },
-    {
-      "slug": "mi-ca-regulation",
-      "label": "MiCA Regulation"
-    },
-    {
       "slug": "mining-hardware",
       "label": "Mining Hardware"
     },
@@ -1079,8 +1079,8 @@
       "label": "Node Operator"
     },
     {
-      "slug": "non-fungible-token",
-      "label": "Non-Fungible Token"
+      "slug": "nft",
+      "label": "NFT"
     },
     {
       "slug": "optimism",
@@ -1163,10 +1163,6 @@
       "label": "Sybil Resistance"
     },
     {
-      "slug": "sybil-resistance",
-      "label": "Sybil Resistance"
-    },
-    {
       "slug": "szabo-1998-bit-gold",
       "label": "Szabo 1998 Bit Gold"
     },
@@ -1193,10 +1189,6 @@
     {
       "slug": "uk-fsma-2023",
       "label": "UK FSMA 2023"
-    },
-    {
-      "slug": "utxo",
-      "label": "UTXO"
     },
     {
       "slug": "utxo",
@@ -1235,14 +1227,6 @@
       "label": "Blockchain"
     },
     {
-      "slug": "blockchain",
-      "label": "Blockchain"
-    },
-    {
-      "slug": "blockchain",
-      "label": "BlockchainDomain"
-    },
-    {
       "slug": "cardano",
       "label": "Cardano"
     },
@@ -1259,10 +1243,6 @@
       "label": "Consensus Mechanism"
     },
     {
-      "slug": "cryptography",
-      "label": "Cryptography"
-    },
-    {
       "slug": "digital-asset",
       "label": "Digital Asset"
     },
@@ -1271,20 +1251,8 @@
       "label": "Digital Signature"
     },
     {
-      "slug": "digital-signature",
-      "label": "Digital Signature"
-    },
-    {
-      "slug": "digital-signature",
-      "label": "Digital Signature"
-    },
-    {
       "slug": "distributed-ledger",
       "label": "Distributed Ledger"
-    },
-    {
-      "slug": "double-spending",
-      "label": "Double-Spending"
     },
     {
       "slug": "double-spending",
@@ -1315,10 +1283,6 @@
       "label": "Merkle Tree"
     },
     {
-      "slug": "merkle-tree",
-      "label": "Merkle Tree"
-    },
-    {
       "slug": "micro-strategy",
       "label": "MicroStrategy"
     },
@@ -1337,10 +1301,6 @@
     {
       "slug": "protocol-layer",
       "label": "ProtocolLayer"
-    },
-    {
-      "slug": "public-key-cryptography",
-      "label": "Public-Key Cryptography"
     },
     {
       "slug": "public-key-cryptography",
@@ -1393,8 +1353,8 @@
       "label": "51 Percent Attack"
     },
     {
-      "slug": "ai-agent-system",
-      "label": "AI Agent System"
+      "slug": "ai-agent",
+      "label": "AI Agent"
     },
     {
       "slug": "argo-blockchain",
@@ -1441,12 +1401,16 @@
       "label": "Circle"
     },
     {
+      "slug": "civitai-workflow-sharing",
+      "label": "Civitai Workflow Sharing"
+    },
+    {
       "slug": "copper-co",
       "label": "Copper.co"
     },
     {
-      "slug": "cryptocurrency-regulation",
-      "label": "Cryptocurrency Regulation"
+      "slug": "crypto-regulation",
+      "label": "Crypto Regulation"
     },
     {
       "slug": "cryptocurrency-remuneration",
@@ -1457,12 +1421,8 @@
       "label": "David Chaum"
     },
     {
-      "slug": "distributed-ledger-technology-dlt",
-      "label": "Distributed Ledger Technology (DLT)"
-    },
-    {
-      "slug": "etsi-domain-virtual-economy",
-      "label": "ETSI_Domain_Virtual_Economy"
+      "slug": "distributed-ledger",
+      "label": "Distributed Ledger"
     },
     {
       "slug": "etsi-domain-virtual-economy",
@@ -1525,6 +1485,10 @@
       "label": "Payment Protocol"
     },
     {
+      "slug": "permissionless-blockchain",
+      "label": "Permissionless Blockchain"
+    },
+    {
       "slug": "play-to-earn-p2-e",
       "label": "Play-to-Earn (P2E)"
     },
@@ -1545,10 +1509,6 @@
       "label": "Stablecoin Regulation"
     },
     {
-      "slug": "stablecoin-regulation",
-      "label": "Stablecoin Regulation"
-    },
-    {
       "slug": "tax-treatment-crypto",
       "label": "Tax Treatment Crypto"
     },
@@ -1557,8 +1517,8 @@
       "label": "Telecollaboration and Telepresence"
     },
     {
-      "slug": "token-economics",
-      "label": "Token Economics"
+      "slug": "tokenomics",
+      "label": "Tokenomics"
     },
     {
       "slug": "us-regulatory-framework",
@@ -1585,5 +1545,177 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "wikipedia-cryptocurrency",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Cryptocurrency"
+    },
+    {
+      "id": "britannica-cryptocurrency",
+      "rel": "reference",
+      "resource": "https://www.britannica.com/money/what-is-cryptocurrency"
+    },
+    {
+      "id": "cloudflare-cryptocurrency",
+      "rel": "reference",
+      "resource": "https://www.cloudflare.com/learning/security/what-is-cryptocurrency/"
+    },
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://bitcoin.org/bitcoin.pdf"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://github.com/bitcoin/bips/blob/master/bip-0032.mediawiki"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "http://www.hashcash.org/papers/hashcash.pdf"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://eprint.iacr.org/2014/765"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1311.0243"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://eprint.iacr.org/2016/889"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1710.09437"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://ethereum.org/roadmap/merge/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://en.bitcoin.it/wiki/Controlled_supply"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.jbs.cam.ac.uk/2025/cambridge-study-sustainable-energy-rising-in-bitcoin-mining/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.activism.net/cypherpunk/manifesto.html"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://en.bitcoin.it/wiki/Genesis_block"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://blog.ethereum.org/2025/11/06/fusaka-mainnet-announcement"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1904.05234"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.sec.gov/newsroom/speeches-statements/gensler-statement-spot-bitcoin-011023"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.sec.gov/newsroom/press-releases/2025-121-sec-approves-generic-listing-standards-commodity-based-trust-shares"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.coingecko.com/en/coins/bitcoin"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.fbi.gov/investigate/cyber/alerts/2025/north-korea-responsible-for-1-5-billion-bybit-hack"
+    },
+    {
+      "id": "20",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2023/1114/oj"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.esma.europa.eu/sites/default/files/2026-04/ESMA75-113276571-1679_Statement_on_the_end_of_transitional_periods_under_MiCA.pdf"
+    },
+    {
+      "id": "22",
+      "rel": "standard",
+      "resource": "https://www.congress.gov/119/plaws/publ27/PLAW-119publ27.htm"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://www.sec.gov/rules-regulations/staff-guidance/staff-accounting-bulletins/staff-accounting-bulletin-122"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://www.whitehouse.gov/presidential-actions/2025/03/establishment-of-the-strategic-bitcoin-reserve-and-united-states-digital-asset-stockpile/"
+    },
+    {
+      "id": "25",
+      "rel": "standard",
+      "resource": "https://asc.fasb.org/layoutComponents/getPdf?isSitesBucket=true&fileName=ASU_2023_08.pdf"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://www.fca.org.uk/publications/policy-statements/cryptoasset-regime"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://www.fca.org.uk/news/press-releases/fca-sets-landmark-crypto-rules-cement-uks-place-global-hub"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://www.fca.org.uk/news/press-releases/fca-opens-gateway-regulated-crypto"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://www.fatf-gafi.org/en/news/targeted-updated-va-vasps-2026.html"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://www.aeaweb.org/articles?id=10.1257/jep.29.2.213"
+    },
+    {
+      "id": "31",
+      "rel": "standard",
+      "resource": "https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8547.pdf"
+    }
+  ]
 }

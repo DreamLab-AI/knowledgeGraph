@@ -4,13 +4,12 @@ type: Class
 title: Collision Detection
 resource: urn:ngm:class:collision-detection
 domain: spatial-computing
-description: Collision Detection is the computational discipline of determining when two or more geometric primitives, rigid bodies, deformable meshes, articulated kinematic chains, or volumetric fields occupy overlapping regions of a shared spatial domain, decomposed canonically into a broad phase that rapid...
+description: "Collision Detection is the computational process of determining whether, when and where two or more geometric objects (rigid bodies, deformable meshes or articulated chains) overlap in a shared space. It is usually organised as a pipeline: a conservative broad phase that discards pairs that cannot touch, an optional mid phase that narrows candidates using bounding volume hierarchies, and an exact "
 maturity: established
 quality: 0.52
 is-a:
   - urn:ngm:class:sc-platform-and-environment
   - urn:ngm:class:physics-simulation
-  - urn:ngm:class:spatial-computing-paradigm
   - urn:ngm:class:computational-geometry
   - urn:ngm:class:geometric-algorithm
   - urn:ngm:class:real-time-algorithm
@@ -39,9 +38,10 @@ enables:
   - urn:ngm:class:predictive-maintenance
   - urn:ngm:class:quality-assurance
   - urn:ngm:class:ragdoll-animation
+  - urn:ngm:class:raycast-system
 dependsOn:
   - urn:ngm:class:linear-algebra
-  - urn:ngm:class:convex-optimization
+  - urn:ngm:class:convex-optimisation
   - urn:ngm:class:minkowski-sum
   - urn:ngm:class:quaternion-math
   - urn:ngm:class:numerical-methods
@@ -54,7 +54,6 @@ implements:
   - urn:ngm:class:epa-algorithm
   - urn:ngm:class:sweep-and-prune
   - urn:ngm:class:spatial-hashing
-  - urn:ngm:class:signed-distance-function
   - urn:ngm:class:continuous-collision-detection
   - urn:ngm:class:conservative-advancement
 contrastsWith:
@@ -63,6 +62,8 @@ contrastsWith:
   - urn:ngm:class:visibility-determination
   - urn:ngm:class:frustum-culling
   - urn:ngm:class:path-planning
+bridgesTo:
+  - urn:ngm:class:robot-safety
 uses:
   - urn:ngm:class:box2-d
   - urn:ngm:class:brax
@@ -77,10 +78,8 @@ uses:
   - urn:ngm:class:nvidia-corporation-warp
   - urn:ngm:class:open-dynamics-engine
   - urn:ngm:class:rapier-physics
-  - urn:ngm:class:nvidia-physx
-  - urn:ngm:class:box2d
-  - urn:ngm:class:nvidia-warp
-  - urn:ngm:class:nvidia-flex
+  - urn:ngm:class:bounding-volume
+  - urn:ngm:class:game-engine
 supports:
   - urn:ngm:class:animation
   - urn:ngm:class:autonomous-vehicle
@@ -92,6 +91,10 @@ supports:
   - urn:ngm:class:robotics
   - urn:ngm:class:autonomous-vehicle
   - urn:ngm:class:crash-simulation
+  - urn:ngm:class:virtual-reality
+  - urn:ngm:class:physics-engine
+  - urn:ngm:class:game-engine
+  - urn:ngm:class:robot-simulation
 standardizedBy:
   - urn:ngm:class:iso-iec-18039
   - urn:ngm:class:khronos-open-xr
@@ -111,10 +114,11 @@ relatedTo:
   - urn:ngm:class:rigid-body-dynamics
   - urn:ngm:class:soft-body-dynamics
   - urn:ngm:class:training-data
-  - urn:ngm:class:deepsdf
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:contact-mechanics
+  - urn:ngm:class:collaborative-systems-modality-simulation
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Collision Detection
 
-Collision Detection is the computational discipline of determining when two or more geometric primitives, rigid bodies, deformable meshes, articulated kinematic chains, or volumetric fields occupy overlapping regions of a shared spatial domain, decomposed canonically into a broad phase that rapid...
+Collision Detection is the computational process of determining whether, when and where two or more geometric objects (rigid bodies, deformable meshes or articulated chains) overlap in a shared space. It is usually organised as a pipeline: a conservative broad phase that discards pairs that cannot touch, an optional mid phase that narrows candidates using bounding volume hierarchies, and an exact narrow phase (for example GJK paired with EPA or MPR, or the separating axis test) that yields contact points, normals and penetration depth for use by physics simulation, graphics, robotics and CAD.

@@ -12,7 +12,6 @@ is-a:
 enables:
   - urn:ngm:class:speech-synthesis
   - urn:ngm:class:audio-generation
-  - urn:ngm:class:speech-synthesis
 uses:
   - urn:ngm:class:deep-learning
 partOf:

@@ -61,8 +61,8 @@
         "label": "Distributor"
       },
       {
-        "id": "urn:ngm:class:provider",
-        "label": "Provider"
+        "id": "urn:ngm:class:ai-provider",
+        "label": "AI Provider"
       }
     ]
   },
@@ -179,8 +179,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",

@@ -47,8 +47,8 @@
         "label": "DAO Governance"
       },
       {
-        "id": "urn:ngm:class:decentralized-finance-de-fi",
-        "label": "Decentralized Finance (DeFi)"
+        "id": "urn:ngm:class:decentralised-finance",
+        "label": "Decentralised Finance"
       },
       {
         "id": "urn:ngm:class:creator-economy",
@@ -57,8 +57,8 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       },
       {
         "id": "urn:ngm:class:blockchain-protocol",
@@ -228,10 +228,6 @@
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:decentralised-finance",
-        "label": "Decentralised Finance"
-      },
-      {
         "id": "urn:ngm:class:digital-asset-market",
         "label": "Digital Asset Market"
       },
@@ -258,6 +254,10 @@
       {
         "id": "urn:ngm:class:platform-regulation",
         "label": "Platform Regulation"
+      },
+      {
+        "id": "urn:ngm:class:protocol-design",
+        "label": "Protocol Design"
       }
     ],
     "dependsOn": [
@@ -266,8 +266,8 @@
         "label": "Cryptographic Primitive"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       },
       {
         "id": "urn:ngm:class:behavioural-science",
@@ -346,8 +346,8 @@
         "label": "Pure Engineering"
       },
       {
-        "id": "urn:ngm:class:technical-standards",
-        "label": "Technical Standards"
+        "id": "urn:ngm:class:technical-standard",
+        "label": "Technical Standard"
       },
       {
         "id": "urn:ngm:class:mathematical-hard-problems",
@@ -406,8 +406,8 @@
         "label": "Monetary Theory"
       },
       {
-        "id": "urn:ngm:class:agent-based-models",
-        "label": "Agent-Based Models"
+        "id": "urn:ngm:class:agent-based-modelling",
+        "label": "Agent-Based Modelling"
       },
       {
         "id": "urn:ngm:class:causal-inference",
@@ -466,16 +466,16 @@
     ],
     "standardizedBy": [
       {
+        "id": "urn:ngm:class:bank-for-international-settlements",
+        "label": "Bank for International Settlements"
+      },
+      {
         "id": "urn:ngm:class:bank-of-england",
         "label": "Bank of England"
       },
       {
-        "id": "urn:ngm:class:bis",
-        "label": "BIS"
-      },
-      {
-        "id": "urn:ngm:class:financial-conduct-authority",
-        "label": "Financial Conduct Authority"
+        "id": "urn:ngm:class:fca",
+        "label": "FCA"
       },
       {
         "id": "urn:ngm:class:hm-treasury",
@@ -514,24 +514,24 @@
         "label": "Cryptocurrency Token"
       },
       {
-        "id": "urn:ngm:class:miner-extractable-value",
-        "label": "Miner Extractable Value"
+        "id": "urn:ngm:class:mev",
+        "label": "MEV"
       },
       {
         "id": "urn:ngm:class:staking",
         "label": "Staking"
       },
       {
-        "id": "urn:ngm:class:agents",
-        "label": "Agents"
+        "id": "urn:ngm:class:agent",
+        "label": "Agent"
       },
       {
         "id": "urn:ngm:class:ai-liability",
         "label": "AI Liability"
       },
       {
-        "id": "urn:ngm:class:ai-risks",
-        "label": "AI Risks"
+        "id": "urn:ngm:class:ai-risk",
+        "label": "AI Risk"
       },
       {
         "id": "urn:ngm:class:aml-kyc-compliance",
@@ -554,8 +554,12 @@
       "label": "Decentralised Exchange"
     },
     {
-      "slug": "decentralized-finance-de-fi",
-      "label": "Decentralized Finance (DeFi)"
+      "slug": "decentralised-finance",
+      "label": "decentralised finance"
+    },
+    {
+      "slug": "mathematical-model",
+      "label": "Mathematical Model"
     },
     {
       "slug": "social-token-economy",

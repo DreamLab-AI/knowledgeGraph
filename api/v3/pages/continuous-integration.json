@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Continuous Integration (CI) is a software engineering practice in which developers frequently merge code changes into a shared repository \u2014 typically multiple times per day \u2014 triggering automated build and test pipelines that provide rapid feedback on integration correctness. CI reduces the cost and risk of integration by detecting conflicts, regressions, and build failures early, and serves as the foundation of broader continuous delivery and DevOps workflows. Originating in Extreme Programming, the practice has become a cornerstone of modern software delivery, enabling teams to maintain a consistently releasable main branch through disciplined automation.",
+  "definition": "Continuous Integration (CI) is a software development practice in which each member of a team merges changes into a shared mainline at least daily, and every merge is verified by an automated build that includes tests. Its aim is to expose integration errors within minutes rather than weeks. It originated in Extreme Programming and is now the base layer of continuous delivery and DevOps pipelines.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:software-engineering",
@@ -32,8 +32,8 @@
         "label": "Build Automation"
       },
       {
-        "id": "urn:ngm:class:automated-testing",
-        "label": "Automated Testing"
+        "id": "urn:ngm:class:test-automation",
+        "label": "Test Automation"
       },
       {
         "id": "urn:ngm:class:static-code-analysis",
@@ -132,14 +132,6 @@
       {
         "id": "urn:ngm:class:kubernetes",
         "label": "Kubernetes"
-      },
-      {
-        "id": "urn:ngm:class:git-hub-actions",
-        "label": "GitHub Actions"
-      },
-      {
-        "id": "urn:ngm:class:docker-containerisation-platform",
-        "label": "Docker"
       }
     ],
     "supports": [
@@ -169,8 +161,8 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:ci-cd-automation",
-        "label": "CI-CD Automation"
+        "id": "urn:ngm:class:ci-cd",
+        "label": "CI CD"
       },
       {
         "id": "urn:ngm:class:feature-flags",
@@ -225,8 +217,8 @@
         "label": "DevOps"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:programming-language",
@@ -245,8 +237,8 @@
         "label": "Software Design Patterns"
       },
       {
-        "id": "urn:ngm:class:software-development-process",
-        "label": "Software Development Process"
+        "id": "urn:ngm:class:software-development",
+        "label": "Software Development"
       }
     ],
     "requires": [
@@ -289,12 +281,12 @@
         "label": "API Gateway"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:platform-engineering",
@@ -385,6 +377,10 @@
       {
         "id": "urn:ngm:class:type-theory",
         "label": "Type Theory"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -427,8 +423,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -481,6 +477,10 @@
       "label": "Code Generation"
     },
     {
+      "slug": "comfy-org-github-organisation",
+      "label": "Comfy-Org GitHub Organisation"
+    },
+    {
       "slug": "configuration-management",
       "label": "Configuration Management"
     },
@@ -501,6 +501,10 @@
       "label": "Remote Pair Programming"
     },
     {
+      "slug": "repository-scale-refactoring",
+      "label": "Repository-Scale Refactoring"
+    },
+    {
       "slug": "testing-process",
       "label": "Testing Process"
     },
@@ -513,5 +517,57 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://martinfowler.com/articles/originalContinuousIntegration.html"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.martinfowler.com/articles/continuousIntegration.html"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://dora.dev/insights/dora-2025-year-in-review/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://blog.google/innovation-and-ai/technology/developers-tools/dora-report-2025/"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.cisa.gov/news-events/alerts/2025/03/18/supply-chain-compromise-third-party-tj-actionschanged-files-cve-2025-30066-and-reviewdogaction"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://github.blog/news-insights/product-news/whats-coming-to-our-github-actions-2026-security-roadmap/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://github.blog/changelog/2026-06-18-safer-pull_request_target-defaults-for-github-actions-checkout/"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://slsa.dev/spec/v1.0/levels"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://docs.github.com/en/actions/how-tos/secure-your-work/use-artifact-attestations/increase-security-rating"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://github.blog/changelog/2026-02-13-github-agentic-workflows-are-now-in-technical-preview/"
+    }
+  ]
 }

@@ -4,7 +4,7 @@ type: Class
 title: Conviction Voting
 resource: urn:ngm:class:conviction-voting
 domain: blockchain
-description: "Conviction Voting is a continuous-time, conviction-weighted decentralised governance mechanism — originally formalised by Block Science researchers Jeff Emmett, Michael Zargham and Jessica Zartler in the 2019 working paper Conviction Voting: A Novel Continuous Decision Making Alternative to G..."
+description: "Conviction voting is a continuous governance and treasury-allocation mechanism for decentralised organisations in which members stake governance tokens on proposals, and the weight of that support, called conviction, grows the longer the stake stays in place and decays when it is withdrawn. A proposal executes without a ballot or deadline once its accumulated conviction crosses a threshold scaled "
 maturity: established
 quality: 0.52
 is-a:
@@ -29,9 +29,7 @@ requires:
   - urn:ngm:class:block-indexed-time-reference
   - urn:ngm:class:treasury-pool
   - urn:ngm:class:proposal-registry
-  - urn:ngm:class:settlement-layer
 enables:
-  - urn:ngm:class:public-goods-funding
   - urn:ngm:class:public-goods-funding
   - urn:ngm:class:passive-participation-tolerance
   - urn:ngm:class:organic-proposal-prioritisation
@@ -62,13 +60,11 @@ uses:
   - urn:ngm:class:solidity
   - urn:ngm:class:block-number-as-discrete-time
   - urn:ngm:class:token-stake-locking
-  - urn:ngm:class:solidity
   - urn:ngm:class:lazy-conviction-evaluation
 supports:
   - urn:ngm:class:common-pool-resources
   - urn:ngm:class:public-goods-funding
   - urn:ngm:class:regenerative-cryptoeconomics
-  - urn:ngm:class:common-pool-resources
   - urn:ngm:class:dao-treasury-operations
   - urn:ngm:class:augmented-bonding-curve-communities
 standardizedBy:
@@ -87,9 +83,9 @@ relatedTo:
   - urn:ngm:class:praise
   - urn:ngm:class:celeste
   - urn:ngm:class:block-science
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:00:00Z"}
 ---
 
 # Conviction Voting
 
-Conviction Voting is a continuous-time, conviction-weighted decentralised governance mechanism — originally formalised by Block Science researchers Jeff Emmett, Michael Zargham and Jessica Zartler in the 2019 working paper Conviction Voting: A Novel Continuous Decision Making Alternative to G...
+Conviction voting is a continuous governance and treasury-allocation mechanism for decentralised organisations in which members stake governance tokens on proposals, and the weight of that support, called conviction, grows the longer the stake stays in place and decays when it is withdrawn. A proposal executes without a ballot or deadline once its accumulated conviction crosses a threshold scaled to the share of the treasury it requests.

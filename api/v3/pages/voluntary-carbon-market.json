@@ -32,8 +32,8 @@
         "label": "Carbon Credits"
       },
       {
-        "id": "urn:ngm:class:carbon-registries",
-        "label": "Carbon Registries"
+        "id": "urn:ngm:class:carbon-registry",
+        "label": "Carbon Registry"
       },
       {
         "id": "urn:ngm:class:carbon-project-developers",
@@ -52,10 +52,6 @@
       {
         "id": "urn:ngm:class:additionality",
         "label": "Additionality"
-      },
-      {
-        "id": "urn:ngm:class:carbon-neutrality-verification",
-        "label": "Carbon Verification"
       }
     ],
     "enables": [
@@ -128,10 +124,6 @@
       {
         "id": "urn:ngm:class:redd-plus",
         "label": "REDD+"
-      },
-      {
-        "id": "urn:ngm:class:redd",
-        "label": "REDD+"
       }
     ],
     "standardizedBy": [
@@ -140,16 +132,12 @@
         "label": "Integrity Council for the Voluntary Carbon Market"
       },
       {
-        "id": "urn:ngm:class:verra-vcs-standard",
+        "id": "urn:ngm:class:verified-carbon-standard",
         "label": "Verra Verified Carbon Standard"
       },
       {
         "id": "urn:ngm:class:gold-standard",
         "label": "Gold Standard"
-      },
-      {
-        "id": "urn:ngm:class:verra-vcs-standard",
-        "label": "Verra Verified Carbon Standard"
       }
     ],
     "partOf": [
@@ -174,10 +162,6 @@
       {
         "id": "urn:ngm:class:corporate-sustainability-reporting",
         "label": "Corporate Sustainability Reporting"
-      },
-      {
-        "id": "urn:ngm:class:paris-agreement-article-6",
-        "label": "Article 6 Paris Agreement"
       }
     ]
   },
@@ -347,6 +331,14 @@
         "label": "Pervasive Computing"
       },
       {
+        "id": "urn:ngm:class:centralised-database",
+        "label": "Centralised Database"
+      },
+      {
+        "id": "urn:ngm:class:traditional-financial-system",
+        "label": "Traditional Financial System"
+      },
+      {
         "id": "urn:ngm:class:autonomous-agent",
         "label": "Autonomous Agent"
       }
@@ -357,8 +349,8 @@
         "label": "Carbon Credit Token"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       },
       {
         "id": "urn:ngm:class:environmental-monitoring",
@@ -443,10 +435,6 @@
         "label": "Core Carbon Principles"
       },
       {
-        "id": "urn:ngm:class:verified-carbon-standard",
-        "label": "Verified Carbon Standard"
-      },
-      {
         "id": "urn:ngm:class:travel-rule",
         "label": "Travel Rule"
       },
@@ -457,6 +445,10 @@
       {
         "id": "urn:ngm:class:web-xr",
         "label": "WebXR"
+      },
+      {
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
       }
     ],
     "partOf": [

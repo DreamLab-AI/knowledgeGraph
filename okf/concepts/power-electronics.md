@@ -9,7 +9,6 @@ maturity: established
 quality: 0.72
 is-a:
   - urn:ngm:class:embedded-system
-  - urn:ngm:class:embedded-systems-domain
 hasPart:
   - urn:ngm:class:inverter
   - urn:ngm:class:rectifier
@@ -30,7 +29,6 @@ dependsOn:
   - urn:ngm:class:feedback-control
 contrastsWith:
   - urn:ngm:class:power-supply
-  - urn:ngm:class:power-supply
 bridgesTo:
   - urn:ngm:class:robotics
   - urn:ngm:class:electric-vehicle
@@ -48,7 +46,6 @@ supports:
   - urn:ngm:class:renewable-energy-integration
 standardizedBy:
   - urn:ngm:class:ieee-standards
-  - urn:ngm:class:iec-61800-adjustable-speed-electrical-power-drive-systems
   - urn:ngm:class:iec-61800-adjustable-speed-electrical-power-drive-systems
 partOf:
   - urn:ngm:class:embedded-system

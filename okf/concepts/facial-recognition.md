@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Facial Recognition
 resource: urn:ngm:class:facial-recognition
-domain: ai
+domain: artificial-intelligence
 description: Facial Recognition is a computer vision technology that automatically detects, aligns, and identifies or verifies individuals by analysing facial features extracted from images or video frames, producing compact numerical embeddings that encode discriminative facial geometry and appearance. These embeddings are compared against a gallery of known identities using similarity metrics (cosine similar
 maturity: mature
 quality: 0.74
@@ -33,7 +33,6 @@ uses:
   - urn:ngm:class:camera
   - urn:ngm:class:nearest-neighbor-search
   - urn:ngm:class:face-embedding
-  - urn:ngm:class:nearest-neighbor-search
 standardizedBy:
   - urn:ngm:class:iso-iec-19794
   - urn:ngm:class:nist-frvt
@@ -41,7 +40,6 @@ relatedTo:
   - urn:ngm:class:data-protection
   - urn:ngm:class:privacy
   - urn:ngm:class:algorithmic-bias
-  - urn:ngm:class:eu-ai-act
   - urn:ngm:class:eu-ai-act
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---

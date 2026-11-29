@@ -33,8 +33,8 @@
         "label": "Failure Detector"
       },
       {
-        "id": "urn:ngm:class:network-partition-tolerance",
-        "label": "Network Partition Tolerance"
+        "id": "urn:ngm:class:partition-tolerance",
+        "label": "Partition Tolerance"
       }
     ],
     "enables": [
@@ -259,8 +259,8 @@
         "label": "Replicated State Machine"
       },
       {
-        "id": "urn:ngm:class:distributed-ai-training",
-        "label": "Distributed AI Training"
+        "id": "urn:ngm:class:distributed-training",
+        "label": "Distributed Training"
       },
       {
         "id": "urn:ngm:class:elastic-capacity",
@@ -297,8 +297,8 @@
         "label": "Two Generals Problem"
       },
       {
-        "id": "urn:ngm:class:vector-clocks",
-        "label": "Vector Clocks"
+        "id": "urn:ngm:class:vector-clock",
+        "label": "Vector Clock"
       }
     ],
     "implements": [
@@ -443,12 +443,12 @@
         "label": "Cloud Computing"
       },
       {
-        "id": "urn:ngm:class:distributed-ai-training",
-        "label": "Distributed AI Training"
-      },
-      {
         "id": "urn:ngm:class:distributed-databases",
         "label": "Distributed Databases"
+      },
+      {
+        "id": "urn:ngm:class:distributed-training",
+        "label": "Distributed Training"
       },
       {
         "id": "urn:ngm:class:microservices",
@@ -549,6 +549,10 @@
     {
       "slug": "consensus-mechanism",
       "label": "Consensus Mechanism"
+    },
+    {
+      "slug": "consistency-protocols",
+      "label": "Consistency Protocols"
     },
     {
       "slug": "distributed-computing",

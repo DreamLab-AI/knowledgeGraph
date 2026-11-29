@@ -12,7 +12,6 @@ is-a:
 requires:
   - urn:ngm:class:feature-extraction
   - urn:ngm:class:sensor-networks
-  - urn:ngm:class:sensor-networks
 enables:
   - urn:ngm:class:quality-assurance
   - urn:ngm:class:quality-control

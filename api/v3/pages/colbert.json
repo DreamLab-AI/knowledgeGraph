@@ -184,8 +184,8 @@
         "label": "Cosine Similarity"
       },
       {
-        "id": "urn:ngm:class:loss-function",
-        "label": "Loss Function"
+        "id": "urn:ngm:class:embedding",
+        "label": "Embedding"
       }
     ],
     "enables": [
@@ -202,8 +202,8 @@
         "label": "Document Retrieval"
       },
       {
-        "id": "urn:ngm:class:hybrid-retrieval",
-        "label": "Hybrid Retrieval"
+        "id": "urn:ngm:class:hybrid-search",
+        "label": "Hybrid Search"
       },
       {
         "id": "urn:ngm:class:knowledge-retrieval",
@@ -252,8 +252,8 @@
         "label": "Embedding"
       },
       {
-        "id": "urn:ngm:class:embeddings",
-        "label": "Sentence Embeddings"
+        "id": "urn:ngm:class:corpus",
+        "label": "Corpus"
       }
     ],
     "implements": [
@@ -274,7 +274,7 @@
         "label": "Semantic Search"
       },
       {
-        "id": "urn:ngm:class:bi-encoder-architecture",
+        "id": "urn:ngm:class:bi-encoder",
         "label": "Bi-Encoder Architecture"
       },
       {
@@ -338,16 +338,12 @@
         "label": "Knowledge Retrieval"
       },
       {
-        "id": "urn:ngm:class:knowledge-graphs",
-        "label": "Knowledge Graphs"
+        "id": "urn:ngm:class:knowledge-graph",
+        "label": "Knowledge Graph"
       },
       {
         "id": "urn:ngm:class:multimodal-ai-architecture-ai",
         "label": "Multimodal AI"
-      },
-      {
-        "id": "urn:ngm:class:knowledge-graph",
-        "label": "Knowledge Graph"
       },
       {
         "id": "urn:ngm:class:blockchain",
@@ -356,6 +352,10 @@
       {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
+      },
+      {
+        "id": "urn:ngm:class:robotics",
+        "label": "Robotics"
       }
     ],
     "uses": [
@@ -402,8 +402,8 @@
         "label": "Cross-Encoder Reranking"
       },
       {
-        "id": "urn:ngm:class:hybrid-retrieval",
-        "label": "Hybrid Retrieval"
+        "id": "urn:ngm:class:hybrid-search",
+        "label": "Hybrid Search"
       },
       {
         "id": "urn:ngm:class:large-language-model",
@@ -492,8 +492,8 @@
         "label": "Embedding Model"
       },
       {
-        "id": "urn:ngm:class:embedding-search",
-        "label": "Embedding Search"
+        "id": "urn:ngm:class:hnsw-index",
+        "label": "HNSW Index"
       }
     ]
   },
@@ -517,8 +517,32 @@
   ],
   "backlinks": [
     {
+      "slug": "bi-encoder",
+      "label": "Bi-Encoder"
+    },
+    {
       "slug": "cross-encoder-reranking",
       "label": "Cross-Encoder Reranking"
+    },
+    {
+      "slug": "cross-encoder",
+      "label": "Cross-Encoder"
+    },
+    {
+      "slug": "ms-marco",
+      "label": "MS MARCO"
+    },
+    {
+      "slug": "neural-information-retrieval",
+      "label": "Neural Information Retrieval"
+    },
+    {
+      "slug": "sentence-transformers",
+      "label": "Sentence Transformers"
+    },
+    {
+      "slug": "trec-deep-learning-track",
+      "label": "TREC Deep Learning Track"
     }
   ],
   "reviewBinding": {

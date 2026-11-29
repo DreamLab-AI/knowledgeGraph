@@ -4,7 +4,7 @@ type: Class
 title: EU AI Act
 resource: urn:ngm:class:eu-ai-act
 domain: governance
-description: The European Union's Artificial Intelligence Act (Regulation (EU) 2024/1689), the world's first comprehensive horizontal legal framework for artificial intelligence, which classifies AI systems into risk tiers — unacceptable, high, limited and minimal — and imposes proportionate obligations on providers and deployers, including conformity assessment, data governance, transparency, human oversight,
+description: The EU AI Act is Regulation (EU) 2024/1689, the European Union's binding, economy-wide law on artificial intelligence. It sorts AI systems by risk to health, safety and fundamental rights, prohibits a short list of practices, imposes pre-market and lifecycle duties on high-risk systems, sets transparency rules for certain systems, and creates a separate regime for general-purpose AI models. Its sc
 maturity: established
 quality: 0.8
 is-a:
@@ -14,7 +14,6 @@ hasPart:
   - urn:ngm:class:prohibited-ai-practice
   - urn:ngm:class:high-risk-ai-system
   - urn:ngm:class:general-purpose-ai-model
-  - urn:ngm:class:ai-office
   - urn:ngm:class:ai-office
   - urn:ngm:class:ai-regulatory-sandbox
 requires:
@@ -51,9 +50,9 @@ relatedTo:
   - urn:ngm:class:ai-risk-management
   - urn:ngm:class:transparency
   - urn:ngm:class:data-protection
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:lcr-swarm/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # EU AI Act
 
-The European Union's Artificial Intelligence Act (Regulation (EU) 2024/1689), the world's first comprehensive horizontal legal framework for artificial intelligence, which classifies AI systems into risk tiers — unacceptable, high, limited and minimal — and imposes proportionate obligations on providers and deployers, including conformity assessment, data governance, transparency, human oversight, robustness and post-market monitoring, with extraterritorial reach over any system placed on the EU market and penalties of up to 7% of global annual turnover.
+The EU AI Act is Regulation (EU) 2024/1689, the European Union's binding, economy-wide law on artificial intelligence. It sorts AI systems by risk to health, safety and fundamental rights, prohibits a short list of practices, imposes pre-market and lifecycle duties on high-risk systems, sets transparency rules for certain systems, and creates a separate regime for general-purpose AI models. Its scope reaches providers outside the Union whose systems are placed on the EU market or whose outputs are used there.

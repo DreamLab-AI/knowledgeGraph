@@ -16,7 +16,7 @@ hasPart:
   - urn:ngm:class:consent-management
 requires:
   - urn:ngm:class:data-governance
-  - urn:ngm:class:privacy-preserving-technology
+  - urn:ngm:class:privacy-preserving
   - urn:ngm:class:data-minimisation
   - urn:ngm:class:access-control
 enables:

@@ -9,7 +9,7 @@ maturity: emerging
 quality: 0
 is-a:
   - urn:ngm:class:sc-content-and-assets
-  - urn:ngm:class:controlalgorithms
+  - urn:ngm:class:control-algorithm
 enables:
   - urn:ngm:class:motion-control
   - urn:ngm:class:robot-control

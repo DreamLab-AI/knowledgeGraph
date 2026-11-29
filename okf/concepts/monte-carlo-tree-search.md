@@ -8,11 +8,10 @@ description: Monte Carlo Tree Search (MCTS) is a heuristic search algorithm for 
 maturity: draft
 quality: 0.65
 is-a:
-  - urn:ngm:class:search-algorithms
+  - urn:ngm:class:search-algorithm
 hasPart:
   - urn:ngm:class:backpropagation
 enables:
-  - urn:ngm:class:game-ai
   - urn:ngm:class:game-ai
 dependsOn:
   - urn:ngm:class:data-structure

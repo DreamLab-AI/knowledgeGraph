@@ -96,7 +96,7 @@
         "label": "Natural Language Processing"
       },
       {
-        "id": "urn:ngm:class:transformer",
+        "id": "urn:ngm:class:transformer-architecture",
         "label": "Transformer Model"
       },
       {
@@ -292,6 +292,10 @@
       {
         "id": "urn:ngm:class:tokenization",
         "label": "Tokenization"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -314,8 +318,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -366,8 +370,8 @@
       "label": "Call Centres"
     },
     {
-      "slug": "chatbots",
-      "label": "Chatbots"
+      "slug": "chatbot",
+      "label": "Chatbot"
     },
     {
       "slug": "customer-service-automation",
@@ -376,6 +380,10 @@
     {
       "slug": "customer-support-automation",
       "label": "Customer Support Automation"
+    },
+    {
+      "slug": "healthcare-triage",
+      "label": "Healthcare Triage"
     }
   ],
   "reviewBinding": {

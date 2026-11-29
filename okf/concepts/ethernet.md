@@ -27,13 +27,13 @@ contrastsWith:
   - urn:ngm:class:wi-fi
   - urn:ngm:class:infiniband
 bridgesTo:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:distributed-collaboration
   - urn:ngm:class:robotics
 uses:
   - urn:ngm:class:full-duplex-communication
 supports:
-  - urn:ngm:class:tcp-ip
+  - urn:ngm:class:internet-protocol-suite
   - urn:ngm:class:vlan
   - urn:ngm:class:time-sensitive-networking
 standardizedBy:
@@ -43,7 +43,6 @@ partOf:
   - urn:ngm:class:local-area-network
   - urn:ngm:class:infrastructure
 relatedTo:
-  - urn:ngm:class:network-protocol
   - urn:ngm:class:bandwidth
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---

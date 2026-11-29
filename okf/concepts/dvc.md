@@ -4,7 +4,7 @@ type: Class
 title: DVC
 resource: urn:ngm:class:dvc
 domain: artificial-intelligence
-description: DVC (Data Version Control) is an open-source, Git-integrated data and model versioning tool that applies version control semantics to machine learning datasets, trained model artefacts, and reproducible ML pipelines. It stores large binary artefacts in external object storage while committing hash-based pointer files to Git, enabling deterministic experiment replay, collaborative data science, and
+description: DVC (Data Version Control) is an open-source, Apache-2.0 command-line tool and Python library that adds version control for datasets, model files and machine-learning pipelines on top of Git. Large files live in a content-addressed cache and in remote object storage, while small text metafiles that record their hashes are committed to Git, so a single Git revision identifies the code, data, parame
 maturity: established
 quality: 0.9
 is-a:
@@ -18,7 +18,6 @@ hasPart:
   - urn:ngm:class:empirical-experimental-design-tracking
   - urn:ngm:class:artifact-metadata
   - urn:ngm:class:data-lineage
-  - urn:ngm:class:empirical-experimental-design-tracking
 requires:
   - urn:ngm:class:git
   - urn:ngm:class:remote-storage
@@ -72,13 +71,12 @@ relatedTo:
   - urn:ngm:class:pachyderm
   - urn:ngm:class:kubeflow
   - urn:ngm:class:lakefs
-  - urn:ngm:class:empirical-experimental-design-tracking
   - urn:ngm:class:neptune-ai
   - urn:ngm:class:comet-ml
   - urn:ngm:class:kubernetes
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:00:00Z"}
 ---
 
 # DVC
 
-DVC (Data Version Control) is an open-source, Git-integrated data and model versioning tool that applies version control semantics to machine learning datasets, trained model artefacts, and reproducible ML pipelines. It stores large binary artefacts in external object storage while committing hash-based pointer files to Git, enabling deterministic experiment replay, collaborative data science, and automated CI/CD-driven ML pipelines.
+DVC (Data Version Control) is an open-source, Apache-2.0 command-line tool and Python library that adds version control for datasets, model files and machine-learning pipelines on top of Git. Large files live in a content-addressed cache and in remote object storage, while small text metafiles that record their hashes are committed to Git, so a single Git revision identifies the code, data, parameters and results of a run. Since November 2025 it has been maintained by lakeFS.

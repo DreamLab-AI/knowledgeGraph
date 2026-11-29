@@ -4,7 +4,7 @@ type: Class
 title: Behavioral Modeling
 resource: urn:ngm:class:behavioral-modeling
 domain: artificial-intelligence
-description: Behavioral Modeling is the application of machine learning and statistical methods to represent, predict, and simulate how agents (humans, robots, or software entities) act under varying conditions. It underpins applications ranging from user-behaviour analytics and fraud detection to reinforcement learning policies and autonomous agent control.
+description: Behavioral modelling is the construction of computational models that represent, predict or generate how agents (people, animals, robots or software) act under varying conditions. It draws on probabilistic sequence models, decision-theoretic frameworks, reinforcement and imitation learning, hand-authored control structures and, more recently, large language models. The same models serve two purpos
 maturity: established
 quality: 0.72
 is-a:
@@ -54,7 +54,6 @@ implements:
   - urn:ngm:class:deep-q-network
 contrastsWith:
   - urn:ngm:class:rule-based-systems
-  - urn:ngm:class:rule-based-systems
   - urn:ngm:class:expert-systems
   - urn:ngm:class:scripted-behaviour
   - urn:ngm:class:symbolic-ai
@@ -86,7 +85,7 @@ standardizedBy:
   - urn:ngm:class:openai-research-organisation
   - urn:ngm:class:mu-jo-co
   - urn:ngm:class:mitre-atlas
-  - urn:ngm:class:iso-42001
+  - urn:ngm:class:iso-iec-42001
 partOf:
   - urn:ngm:class:artificial-intelligence
   - urn:ngm:class:predictive-analytics
@@ -102,9 +101,9 @@ relatedTo:
   - urn:ngm:class:agentic-ai
   - urn:ngm:class:transfer-learning
   - urn:ngm:class:meta-learning
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:47:38Z"}
 ---
 
 # Behavioral Modeling
 
-Behavioral Modeling is the application of machine learning and statistical methods to represent, predict, and simulate how agents (humans, robots, or software entities) act under varying conditions. It underpins applications ranging from user-behaviour analytics and fraud detection to reinforcement learning policies and autonomous agent control.
+Behavioral modelling is the construction of computational models that represent, predict or generate how agents (people, animals, robots or software) act under varying conditions. It draws on probabilistic sequence models, decision-theoretic frameworks, reinforcement and imitation learning, hand-authored control structures and, more recently, large language models. The same models serve two purposes: forecasting or scoring observed behaviour, and producing behaviour for artificial agents to execute.

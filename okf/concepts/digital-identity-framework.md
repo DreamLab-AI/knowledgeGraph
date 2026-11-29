@@ -14,13 +14,10 @@ hasPart:
   - urn:ngm:class:trust-mechanism
   - urn:ngm:class:authentication-standards
   - urn:ngm:class:identity-policies
-  - urn:ngm:class:trust-mechanism
 requires:
   - urn:ngm:class:cryptographic-system
   - urn:ngm:class:policy-framework
   - urn:ngm:class:standardization-bodies
-  - urn:ngm:class:cryptographic-systems
-  - urn:ngm:class:policy-frameworks
 enables:
   - urn:ngm:class:privacy-protection
   - urn:ngm:class:cross-platform-identity

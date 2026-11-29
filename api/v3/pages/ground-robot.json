@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Ground robot is a mobile robotic platform that operates on terrestrial surfaces using wheeled, tracked, legged, or hybrid locomotion systems to navigate structured and unstructured environments while executing purposeful tasks \u2014 including material transport, environmental inspection, search and r...",
+  "definition": "A ground robot is a mobile robot that moves across solid terrestrial surfaces by direct mechanical contact, using wheels, tracks, legs or a hybrid of these, and carries out tasks such as transport, inspection, exploration or manipulation with some degree of autonomy. It is distinguished from aerial and marine robots by its reliance on ground reaction forces for propulsion, support and payload handling. Unmanned ground vehicle is the usual term in defence.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:robo-robot-type",
@@ -80,16 +80,8 @@
         "label": "Perception System"
       },
       {
-        "id": "urn:ngm:class:locomotion",
-        "label": "Locomotion Mechanism"
-      },
-      {
         "id": "urn:ngm:class:power-systems",
         "label": "Power System"
-      },
-      {
-        "id": "urn:ngm:class:task-and-motion-planning",
-        "label": "Task Planner"
       }
     ],
     "requires": [
@@ -110,8 +102,8 @@
         "label": "Obstacle Avoidance"
       },
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
       },
       {
         "id": "urn:ngm:class:terrain-interaction-model",
@@ -192,7 +184,7 @@
     ],
     "implements": [
       {
-        "id": "urn:ngm:class:slam",
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
         "label": "Cartographer SLAM"
       },
       {
@@ -218,14 +210,6 @@
       {
         "id": "urn:ngm:class:whole-body-control",
         "label": "Whole Body Control"
-      },
-      {
-        "id": "urn:ngm:class:navigation-stack",
-        "label": "Nav2 Navigation Stack"
-      },
-      {
-        "id": "urn:ngm:class:slam",
-        "label": "Cartographer SLAM"
       }
     ],
     "contrastsWith": [
@@ -238,7 +222,7 @@
         "label": "Marine Robot"
       },
       {
-        "id": "urn:ngm:class:soft-robot",
+        "id": "urn:ngm:class:soft-robotics",
         "label": "Soft Robot"
       },
       {
@@ -284,18 +268,6 @@
       {
         "id": "urn:ngm:class:slam-toolbox",
         "label": "SLAM Toolbox"
-      },
-      {
-        "id": "urn:ngm:class:gazebo-simulator",
-        "label": "Gazebo Simulation"
-      },
-      {
-        "id": "urn:ngm:class:point-cloud-processing",
-        "label": "PCL Point Cloud Library"
-      },
-      {
-        "id": "urn:ngm:class:move-it-2",
-        "label": "MoveIt2"
       }
     ],
     "supports": [
@@ -322,10 +294,6 @@
       {
         "id": "urn:ngm:class:security-patrol",
         "label": "Security Patrol"
-      },
-      {
-        "id": "urn:ngm:class:scientific-discovery",
-        "label": "Scientific Exploration"
       }
     ],
     "standardizedBy": [
@@ -352,10 +320,6 @@
       {
         "id": "urn:ngm:class:ansi-ria-r15-08",
         "label": "ANSI/RIA R15.08"
-      },
-      {
-        "id": "urn:ngm:class:ieee-1872",
-        "label": "IEEE 1872-2015"
       }
     ],
     "partOf": [],
@@ -537,10 +501,6 @@
         "label": "State Estimation"
       },
       {
-        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
-        "label": "Simultaneous Localisation and Mapping"
-      },
-      {
         "id": "urn:ngm:class:formal-verification",
         "label": "Formal Verification"
       },
@@ -555,6 +515,10 @@
       {
         "id": "urn:ngm:class:markov-decision-process",
         "label": "Markov Decision Process"
+      },
+      {
+        "id": "urn:ngm:class:physics-engine",
+        "label": "Physics Engine"
       }
     ],
     "enables": [
@@ -791,8 +755,8 @@
         "label": "Autonomous Navigation"
       },
       {
-        "id": "urn:ngm:class:robotic-manipulation",
-        "label": "Robotic Manipulation"
+        "id": "urn:ngm:class:humanoid-robotics",
+        "label": "Humanoid Robotics"
       }
     ],
     "standardizedBy": [
@@ -805,8 +769,8 @@
         "label": "SAE Levels of Driving Automation"
       },
       {
-        "id": "urn:ngm:class:iso-8373-2021",
-        "label": "ISO 8373 2021"
+        "id": "urn:ngm:class:iso-8373",
+        "label": "ISO 8373"
       },
       {
         "id": "urn:ngm:class:iec-61508",
@@ -1208,7 +1172,7 @@
       "label": "Robotics"
     },
     {
-      "slug": "slam",
+      "slug": "simultaneous-localisation-and-mapping",
       "label": "SLAM"
     }
   ],
@@ -1218,8 +1182,8 @@
       "label": "Industrial Robot"
     },
     {
-      "slug": "retrieval-augmented-generation-rag",
-      "label": "Retrieval Augmented Generation - RAG"
+      "slug": "retrieval-augmented-generation",
+      "label": "retrieval-augmented generation"
     },
     {
       "slug": "robot-hardware",
@@ -1234,5 +1198,102 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.sri.com/hoi/shakey-the-robot/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://ai.stanford.edu/~gabeh/papers/thrun.stanley05.pdf"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.darpa.mil/research/challenges/subterranean"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://scispace.com/pdf/cerberus-in-the-darpa-subterranean-challenge-3vvii1eg.pdf"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://docs.ros.org/en/lyrical/Releases.html"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://docs.nav2.org/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2003.00368"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://ifr.org/news/global-sales-of-professional-service-robots-surge-24-percent/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.starship.xyz/press/autonomous-delivery-moves-into-the-mainstream-as-starship-technologies-passes-10-million-deliveries/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://en.koreadaily.com/boston-dynamics-atlas-semiconductor-factory/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.congress.gov/crs-product/IF11876"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://insidedefense.com/share/227908"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.nationaldefensemagazine.org/articles/2026/2/12/army-still-years-away-from-large-scale--autonomous-ground-vehicle-ops"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://science.nasa.gov/blogs/perseverance-mars-rover/2026/10/12/nasas-perseverance-sets-off-world-record-for-total-distance-driven/"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://azmth.space/moon/missions/change-4"
+    },
+    {
+      "id": "16",
+      "rel": "standard",
+      "resource": "https://online.standard.no/en/ns-en-iso-3691-4-2023"
+    },
+    {
+      "id": "17",
+      "rel": "standard",
+      "resource": "https://www.iso.org/es/contents/data/standard/05/38/53820.html"
+    },
+    {
+      "id": "18",
+      "rel": "standard",
+      "resource": "https://blog.ansi.org/ansi/ansi-a3-r15-08-1-2020-r2026-mobile-robot-safety/"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://bostondynamics.com/news/boston-dynamics-opens-robotics-metaplant-application-center-to-train-humanoid-robots-for-manufacturing-tasks"
+    }
+  ]
 }

@@ -8,7 +8,7 @@ description: LangChain is an open-source Python and TypeScript framework for com
 maturity: established
 quality: 0.6
 is-a:
-  - urn:ngm:class:ai-agent-system
+  - urn:ngm:class:ai-agent
   - urn:ngm:class:llm-application-framework
   - urn:ngm:class:agent-orchestration-framework
 hasPart:
@@ -18,14 +18,12 @@ hasPart:
   - urn:ngm:class:langchain-tool
   - urn:ngm:class:langchain-memory
   - urn:ngm:class:langchain-retriever
-  - urn:ngm:class:lang-graph
   - urn:ngm:class:langsmith-observability
 requires:
   - urn:ngm:class:embedding-model
   - urn:ngm:class:large-language-model
   - urn:ngm:class:python-3
   - urn:ngm:class:vector-database
-  - urn:ngm:class:large-language-model
 enables:
   - urn:ngm:class:multi-step-reasoning
   - urn:ngm:class:retrieval-augmented-generation
@@ -40,9 +38,7 @@ dependsOn:
 implements:
   - urn:ngm:class:model-context-protocol
   - urn:ngm:class:re-act-pattern
-  - urn:ngm:class:re-act-pattern
   - urn:ngm:class:lcel-langchain-expression-language
-  - urn:ngm:class:model-context-protocol
 bridgesTo:
   - urn:ngm:class:ai-infrastructure
   - urn:ngm:class:model-context-protocol
@@ -52,7 +48,6 @@ bridgesTo:
 partOf:
   - urn:ngm:class:llm-application-framework
   - urn:ngm:class:rag-pipeline
-  - urn:ngm:class:llm-application-framework
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

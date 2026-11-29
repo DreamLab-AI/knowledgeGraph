@@ -13,7 +13,6 @@ requires:
   - urn:ngm:class:identity-and-access-management
   - urn:ngm:class:endpoint-security
   - urn:ngm:class:communication-infrastructure
-  - urn:ngm:class:communication-infrastructure
 enables:
   - urn:ngm:class:distributed-collaboration
   - urn:ngm:class:asynchronous-collaboration
@@ -29,9 +28,7 @@ contrastsWith:
 bridgesTo:
   - urn:ngm:class:meeting-ai-assistant
   - urn:ngm:class:zero-trust-architecture
-  - urn:ngm:class:meeting-ai-assistant
   - urn:ngm:class:virtual-reality-workspace
-  - urn:ngm:class:zero-trust-architecture
 uses:
   - urn:ngm:class:collaboration-platform
   - urn:ngm:class:asynchronous-communication

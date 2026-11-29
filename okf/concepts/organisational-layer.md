@@ -9,7 +9,6 @@ maturity: emerging
 quality: 0.6
 is-a:
   - urn:ngm:class:infra-legal-and-regulatory
-  - urn:ngm:class:owl-thing
 requires:
   - urn:ngm:class:institutional-layer
 enables:

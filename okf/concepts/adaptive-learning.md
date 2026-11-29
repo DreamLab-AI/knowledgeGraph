@@ -4,7 +4,7 @@ type: Class
 title: Adaptive Learning
 resource: urn:ngm:class:adaptive-learning
 domain: machine-learning
-description: Adaptive learning is an educational methodology and technology paradigm in which instructional content, pacing, and assessment are dynamically tailored to each learner's demonstrated knowledge, learning style, and progress in real time. Computational systems analyse performance data to identify gaps and misconceptions, then serve personalised learning paths that optimise for mastery and engagement
+description: Adaptive learning is an approach to instruction in which software continuously estimates what each learner knows and adjusts the content, sequence, pacing, feedback or assessment items they receive in response. It combines a model of the subject, a model of the learner and a policy for choosing the next activity, drawing on psychometrics, cognitive science and machine learning. It is used in schoo
 maturity: established
 quality: 0.91
 is-a:
@@ -22,7 +22,7 @@ hasPart:
   - urn:ngm:class:scaffolding
 requires:
   - urn:ngm:class:knowledge-graph
-  - urn:ngm:class:real-time-data-processing
+  - urn:ngm:class:real-time-processing
   - urn:ngm:class:learner-model
   - urn:ngm:class:content-repository
   - urn:ngm:class:domain-model
@@ -86,12 +86,12 @@ relatedTo:
   - urn:ngm:class:affective-computing
   - urn:ngm:class:open-learner-model
   - urn:ngm:class:gamification
-  - urn:ngm:class:multi-modal-learning
+  - urn:ngm:class:multimodal-ai-architecture-learning
   - urn:ngm:class:transfer-learning
   - urn:ngm:class:recommendation-system
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Adaptive Learning
 
-Adaptive learning is an educational methodology and technology paradigm in which instructional content, pacing, and assessment are dynamically tailored to each learner's demonstrated knowledge, learning style, and progress in real time. Computational systems analyse performance data to identify gaps and misconceptions, then serve personalised learning paths that optimise for mastery and engagement. The approach draws on psychometric theory, knowledge tracing algorithms, and machine learning to individualise instruction at scale.
+Adaptive learning is an approach to instruction in which software continuously estimates what each learner knows and adjusts the content, sequence, pacing, feedback or assessment items they receive in response. It combines a model of the subject, a model of the learner and a policy for choosing the next activity, drawing on psychometrics, cognitive science and machine learning. It is used in schools, universities, language apps, professional training and standardised testing.

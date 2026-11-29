@@ -32,7 +32,7 @@ enables:
   - urn:ngm:class:decentralised-autonomous-organisation
 implements:
   - urn:ngm:class:peer-to-peer-network
-  - urn:ngm:class:distributed-ledger-technology
+  - urn:ngm:class:distributed-ledger
 contrastsWith:
   - urn:ngm:class:federated-system
   - urn:ngm:class:51-attack
@@ -46,6 +46,8 @@ supports:
   - urn:ngm:class:decentralised-governance
   - urn:ngm:class:decentralised-autonomous-organisation
   - urn:ngm:class:fault-tolerance
+partOf:
+  - urn:ngm:class:blockchain
 relatedTo:
   - urn:ngm:class:open-source-software
   - urn:ngm:class:network-topology
@@ -55,7 +57,7 @@ relatedTo:
   - urn:ngm:class:decentralization-layer
   - urn:ngm:class:blockchain-scalability
   - urn:ngm:class:longest-chain-rule
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:owl-lift/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Decentralisation

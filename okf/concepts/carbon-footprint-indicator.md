@@ -10,7 +10,6 @@ quality: 0.35
 is-a:
   - urn:ngm:class:sc-governance-and-safety
   - urn:ngm:class:environmental-k-p-i
-  - urn:ngm:class:environmental-kpi
 requires:
   - urn:ngm:class:emissions-data
   - urn:ngm:class:measurement-methodology

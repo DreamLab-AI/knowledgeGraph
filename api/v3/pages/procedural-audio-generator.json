@@ -36,10 +36,6 @@
         "label": "Parameter Modulation System"
       },
       {
-        "id": "urn:ngm:class:audio-engine",
-        "label": "Audio Synthesis Engine"
-      },
-      {
         "id": "urn:ngm:class:context-analysis-module",
         "label": "Context Analysis Module"
       },
@@ -50,8 +46,8 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:context-awareness-system",
-        "label": "Context Awareness System"
+        "id": "urn:ngm:class:context-awareness",
+        "label": "Context Awareness"
       },
       {
         "id": "urn:ngm:class:digital-signal-processing",
@@ -225,8 +221,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",
@@ -424,8 +420,8 @@
       "label": "ComputeLayer"
     },
     {
-      "slug": "context-awareness-system",
-      "label": "Context Awareness System"
+      "slug": "context-awareness",
+      "label": "Context Awareness"
     },
     {
       "slug": "ai-application",

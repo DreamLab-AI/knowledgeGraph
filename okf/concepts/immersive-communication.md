@@ -17,14 +17,14 @@ hasPart:
 requires:
   - urn:ngm:class:extended-reality
   - urn:ngm:class:head-mounted-display
-  - urn:ngm:class:low-latency-networking
+  - urn:ngm:class:low-latency-network
 enables:
   - urn:ngm:class:remote-collaboration
   - urn:ngm:class:virtual-collaboration
   - urn:ngm:class:social-vr
   - urn:ngm:class:presence
 contrastsWith:
-  - urn:ngm:class:videoconferencing
+  - urn:ngm:class:video-conferencing
   - urn:ngm:class:text-based-communication
 bridgesTo:
   - urn:ngm:class:human-computer-interaction
@@ -36,7 +36,7 @@ uses:
   - urn:ngm:class:augmented-reality
   - urn:ngm:class:mixed-reality
 supports:
-  - urn:ngm:class:distributed-teamwork
+  - urn:ngm:class:distributed-teams
   - urn:ngm:class:virtual-education
 relatedTo:
   - urn:ngm:class:telepresence

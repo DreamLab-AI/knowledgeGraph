@@ -13,7 +13,7 @@ is-a:
 requires:
   - urn:ngm:class:sensor
   - urn:ngm:class:actuator
-  - urn:ngm:class:imu
+  - urn:ngm:class:inertial-measurement-unit
   - urn:ngm:class:torque
 enables:
   - urn:ngm:class:human-robot-interaction

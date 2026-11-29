@@ -212,8 +212,8 @@
         "label": "Cloud Computing"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:orchestration",
@@ -362,8 +362,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -407,7 +407,12 @@
       "label": "Artificial Intelligence"
     }
   ],
-  "backlinks": [],
+  "backlinks": [
+    {
+      "slug": "unregulated-deployment",
+      "label": "Unregulated Deployment"
+    }
+  ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,

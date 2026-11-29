@@ -54,16 +54,12 @@
         "label": "Control Systems"
       },
       {
-        "id": "urn:ngm:class:sensors",
-        "label": "Sensors"
+        "id": "urn:ngm:class:sensor",
+        "label": "Sensor"
       },
       {
-        "id": "urn:ngm:class:actuators",
-        "label": "Actuators"
-      },
-      {
-        "id": "urn:ngm:class:control-system",
-        "label": "Control Systems"
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
       }
     ],
     "enables": [
@@ -92,14 +88,6 @@
       {
         "id": "urn:ngm:class:logic",
         "label": "Programmable Logic Controllers"
-      },
-      {
-        "id": "urn:ngm:class:feedback-loop",
-        "label": "Feedback Loops"
-      },
-      {
-        "id": "urn:ngm:class:logic",
-        "label": "Programmable Logic Controllers"
       }
     ],
     "implements": [],
@@ -115,15 +103,7 @@
         "label": "Artificial Intelligence"
       },
       {
-        "id": "urn:ngm:class:agents",
-        "label": "Intelligent Agents"
-      },
-      {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twins"
-      },
-      {
-        "id": "urn:ngm:class:agents",
+        "id": "urn:ngm:class:agent",
         "label": "Intelligent Agents"
       },
       {
@@ -173,10 +153,6 @@
       {
         "id": "urn:ngm:class:internet-of-things",
         "label": "Internet of Things"
-      },
-      {
-        "id": "urn:ngm:class:autonomous-system",
-        "label": "Autonomous Systems"
       },
       {
         "id": "urn:ngm:class:supply-chain-management",
@@ -231,8 +207,8 @@
         "label": "DevOps"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:programming-language",
@@ -291,12 +267,12 @@
         "label": "API Gateway"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:platform-engineering",
@@ -387,6 +363,10 @@
       {
         "id": "urn:ngm:class:type-theory",
         "label": "Type Theory"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -429,8 +409,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -512,8 +492,16 @@
       "label": "Image Generation"
     },
     {
-      "slug": "model-parameters",
-      "label": "Model Parameters"
+      "slug": "labour-economics",
+      "label": "Labour Economics"
+    },
+    {
+      "slug": "manual-control",
+      "label": "Manual Control"
+    },
+    {
+      "slug": "parameter",
+      "label": "Parameter"
     },
     {
       "slug": "process",

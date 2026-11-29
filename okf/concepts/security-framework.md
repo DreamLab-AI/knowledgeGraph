@@ -30,12 +30,12 @@ bridgesTo:
   - urn:ngm:class:decentralised-identity
   - urn:ngm:class:smart-contract-auditing
 supports:
-  - urn:ngm:class:privacy-preserving-technology
+  - urn:ngm:class:privacy-preserving
   - urn:ngm:class:digital-identity
   - urn:ngm:class:supply-chain-security
 standardizedBy:
   - urn:ngm:class:nist-cybersecurity-framework
-  - urn:ngm:class:iso-iec-27001
+  - urn:ngm:class:iso-27001
   - urn:ngm:class:cis-controls
 relatedTo:
   - urn:ngm:class:cyber-resilience

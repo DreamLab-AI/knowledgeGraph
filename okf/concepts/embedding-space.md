@@ -31,7 +31,7 @@ supports:
 partOf:
   - urn:ngm:class:representation-learning
 relatedTo:
-  - urn:ngm:class:vector-embedding
+  - urn:ngm:class:embedding
   - urn:ngm:class:knowledge-graph-embedding
   - urn:ngm:class:transfer-learning
   - urn:ngm:class:deep-neural-network

@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Infiniband
 resource: urn:ngm:class:infiniband
-domain: ai
+domain: artificial-intelligence
 description: InfiniBand is a high-throughput, low-latency switched-fabric interconnect standard used to connect servers, storage, and accelerators in high-performance computing and large-scale AI training clusters. It provides remote direct memory access (RDMA) that bypasses the operating system kernel, enabling near-wire-speed data movement between nodes. InfiniBand is widely deployed as the backbone fabric f
 maturity: mature
 quality: 0.62

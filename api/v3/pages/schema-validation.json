@@ -38,10 +38,6 @@
       {
         "id": "urn:ngm:class:data-contracts",
         "label": "Data Contract"
-      },
-      {
-        "id": "urn:ngm:class:data-contracts",
-        "label": "Data Contract"
       }
     ],
     "requires": [
@@ -97,10 +93,6 @@
       {
         "id": "urn:ngm:class:api-specification",
         "label": "API Specification"
-      },
-      {
-        "id": "urn:ngm:class:data-contracts",
-        "label": "Data Contract"
       },
       {
         "id": "urn:ngm:class:data-contracts",
@@ -346,6 +338,10 @@
       {
         "id": "urn:ngm:class:uri-reference",
         "label": "URI Reference"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -396,8 +392,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [

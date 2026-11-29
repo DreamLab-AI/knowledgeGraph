@@ -18,7 +18,7 @@ enables:
   - urn:ngm:class:passwordless-authentication
   - urn:ngm:class:multi-factor-authentication
   - urn:ngm:class:identity-verification
-  - urn:ngm:class:phishing-resistant-authentication
+  - urn:ngm:class:phishing-resistance
   - urn:ngm:class:passkey
 contrastsWith:
   - urn:ngm:class:password-authentication

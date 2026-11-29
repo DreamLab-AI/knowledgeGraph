@@ -24,7 +24,7 @@ implements:
 uses:
   - urn:ngm:class:memory-management
 supports:
-  - urn:ngm:class:render-pipeline
+  - urn:ngm:class:rendering-pipeline
   - urn:ngm:class:compute-shader
 partOf:
   - urn:ngm:class:operating-system

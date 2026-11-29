@@ -31,7 +31,7 @@ bridgesTo:
   - urn:ngm:class:decentralised-finance
 uses:
   - urn:ngm:class:digital-asset-infrastructure
-  - urn:ngm:class:distributed-ledger-technology
+  - urn:ngm:class:distributed-ledger
   - urn:ngm:class:smart-contract
 standardizedBy:
   - urn:ngm:class:securities-regulation

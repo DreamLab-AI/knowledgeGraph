@@ -21,7 +21,7 @@ uses:
 partOf:
   - urn:ngm:class:ai-model-card
 relatedTo:
-  - urn:ngm:class:evaluation-benchmarks-and-leaderboards
+  - urn:ngm:class:benchmark-evaluation
   - urn:ngm:class:benchmark-standard
   - urn:ngm:class:model-performance
   - urn:ngm:class:performance-benchmarks

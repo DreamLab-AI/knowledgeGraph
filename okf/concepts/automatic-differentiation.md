@@ -4,7 +4,7 @@ type: Class
 title: Automatic Differentiation
 resource: urn:ngm:class:automatic-differentiation
 domain: machine-learning
-description: "Automatic differentiation (AD) is a family of computational techniques for evaluating the derivative of a function specified by a computer program, by systematically applying the chain rule to elementary arithmetic operations rather than through symbolic algebra or finite-difference approximation. It operates in two principal modes: forward mode, which propagates tangent values alongside primal va"
+description: Automatic differentiation (AD) is a family of techniques that compute exact derivatives of a function defined by a computer program. It applies the chain rule to the program's elementary operations, so it avoids both the truncation error of finite differences and the expression swell of symbolic algebra. Its forward and reverse modes trade cost against the number of inputs and outputs, and reverse
 maturity: established
 quality: 0.92
 is-a:
@@ -64,16 +64,15 @@ supports:
 standardizedBy:
   - urn:ngm:class:machine-learning-discipline-framework
 relatedTo:
-  - urn:ngm:class:optimisation
   - urn:ngm:class:stochastic-gradient-descent
   - urn:ngm:class:loss-function
   - urn:ngm:class:just-in-time-compilation
   - urn:ngm:class:numerical-methods
   - urn:ngm:class:automated-reasoning
   - urn:ngm:class:adam-optimiser
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Automatic Differentiation
 
-Automatic differentiation (AD) is a family of computational techniques for evaluating the derivative of a function specified by a computer program, by systematically applying the chain rule to elementary arithmetic operations rather than through symbolic algebra or finite-difference approximation. It operates in two principal modes: forward mode, which propagates tangent values alongside primal values, and reverse mode (backpropagation), which accumulates gradients in a backward pass over a recorded computation graph. AD produces machine-precision derivatives at a cost linear in the number of program operations, making it the computational backbone of modern deep learning frameworks.
+Automatic differentiation (AD) is a family of techniques that compute exact derivatives of a function defined by a computer program. It applies the chain rule to the program's elementary operations, so it avoids both the truncation error of finite differences and the expression swell of symbolic algebra. Its forward and reverse modes trade cost against the number of inputs and outputs, and reverse mode underlies the gradient computations used to train neural networks and many scientific models.

@@ -26,7 +26,6 @@ enables:
 dependsOn:
   - urn:ngm:class:gpu-compute
   - urn:ngm:class:rasterization
-  - urn:ngm:class:rasterization
 contrastsWith:
   - urn:ngm:class:frustum-culling
   - urn:ngm:class:level-of-detail
@@ -39,7 +38,7 @@ uses:
   - urn:ngm:class:frustum-culling
   - urn:ngm:class:potential-visibility-set
 partOf:
-  - urn:ngm:class:render-pipeline
+  - urn:ngm:class:rendering-pipeline
   - urn:ngm:class:visibility-determination
 relatedTo:
   - urn:ngm:class:collision-detection

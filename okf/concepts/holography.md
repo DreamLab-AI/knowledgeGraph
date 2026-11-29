@@ -9,7 +9,6 @@ maturity: established
 quality: 0.6
 is-a:
   - urn:ngm:class:sc-display-and-rendering
-  - urn:ngm:class:owl-thing
 requires:
   - urn:ngm:class:camera
 enables:

@@ -4,7 +4,7 @@
   "slug": "software-engineering-automation",
   "public": true,
   "classIri": "urn:ngm:class:software-engineering-automation",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
@@ -62,8 +62,8 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:agents",
-        "label": "Agents"
+        "id": "urn:ngm:class:agent",
+        "label": "Agent"
       },
       {
         "id": "urn:ngm:class:computer-use-and-browser-agents",
@@ -118,8 +118,8 @@
         "label": "DevOps"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:programming-language",
@@ -160,16 +160,16 @@
         "label": "Software Design Pattern"
       },
       {
+        "id": "urn:ngm:class:software-engineering",
+        "label": "Software Engineering"
+      },
+      {
         "id": "urn:ngm:class:discrete-mathematics",
         "label": "Discrete Mathematics"
       },
       {
         "id": "urn:ngm:class:logic",
         "label": "Logic"
-      },
-      {
-        "id": "urn:ngm:class:data-centre",
-        "label": "Data Center"
       }
     ],
     "enables": [
@@ -178,12 +178,12 @@
         "label": "API Gateway"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:platform-engineering",
@@ -202,11 +202,15 @@
         "label": "AI-Augmented Software Engineering"
       },
       {
-        "id": "urn:ngm:class:cloud-native-applications",
-        "label": "Cloud-Native Application"
+        "id": "urn:ngm:class:ai-deployment",
+        "label": "AI Deployment"
       }
     ],
     "dependsOn": [
+      {
+        "id": "urn:ngm:class:agile-software-development",
+        "label": "Agile Development"
+      },
       {
         "id": "urn:ngm:class:cloud-computing",
         "label": "Cloud Computing"
@@ -214,6 +218,20 @@
       {
         "id": "urn:ngm:class:containerisation",
         "label": "Containerisation"
+      },
+      {
+        "id": "urn:ngm:class:project-management",
+        "label": "Project Management"
+      }
+    ],
+    "implements": [
+      {
+        "id": "urn:ngm:class:devops",
+        "label": "DevOps"
+      },
+      {
+        "id": "urn:ngm:class:mlops",
+        "label": "MLOps"
       }
     ],
     "contrastsWith": [
@@ -240,12 +258,16 @@
         "label": "Security Engineering"
       },
       {
-        "id": "urn:ngm:class:ai-code-generation",
+        "id": "urn:ngm:class:code-generation",
         "label": "AI Code Generation"
       },
       {
-        "id": "urn:ngm:class:code-generation",
-        "label": "AI Code Generation"
+        "id": "urn:ngm:class:data-governance",
+        "label": "Data Governance"
+      },
+      {
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:blockchain",
@@ -258,10 +280,6 @@
       {
         "id": "urn:ngm:class:spatial-computing",
         "label": "Spatial Computing"
-      },
-      {
-        "id": "urn:ngm:class:data",
-        "label": "Data"
       }
     ],
     "uses": [
@@ -282,20 +300,20 @@
         "label": "Static Analysis"
       },
       {
+        "id": "urn:ngm:class:ai-development-tools",
+        "label": "AI Development Tools"
+      },
+      {
         "id": "urn:ngm:class:continuous-integration",
         "label": "Continuous Integration"
       },
       {
+        "id": "urn:ngm:class:empirical-experimental-design-tracking",
+        "label": "Experiment Tracking"
+      },
+      {
         "id": "urn:ngm:class:integrated-development-environment",
         "label": "Integrated Development Environment"
-      },
-      {
-        "id": "urn:ngm:class:programming-language",
-        "label": "Programming Language"
-      },
-      {
-        "id": "urn:ngm:class:software-development-process",
-        "label": "Software Development Process"
       }
     ],
     "supports": [
@@ -304,8 +322,16 @@
         "label": "Digital Transformation"
       },
       {
+        "id": "urn:ngm:class:reproducibility",
+        "label": "Reproducibility"
+      },
+      {
         "id": "urn:ngm:class:software-supply-chain",
         "label": "Software Supply Chain"
+      },
+      {
+        "id": "urn:ngm:class:standards-conformance-testing",
+        "label": "Standards Conformance Testing"
       },
       {
         "id": "urn:ngm:class:fault-tolerance",
@@ -346,8 +372,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -390,10 +416,6 @@
     {
       "slug": "ai-agent",
       "label": "AI Agent"
-    },
-    {
-      "slug": "ai-agents",
-      "label": "ai agents"
     },
     {
       "slug": "agent-harness",

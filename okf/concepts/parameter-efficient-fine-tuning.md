@@ -10,7 +10,7 @@ quality: 0.72
 is-a:
   - urn:ngm:class:ai-technique
 hasPart:
-  - urn:ngm:class:lo-ra-fine-tuning
+  - urn:ngm:class:low-rank-adaptation
   - urn:ngm:class:adapter-modules
   - urn:ngm:class:prompt-tuning
   - urn:ngm:class:prefix-tuning
@@ -35,7 +35,7 @@ bridgesTo:
 uses:
   - urn:ngm:class:model-training
   - urn:ngm:class:low-rank-decomposition
-  - urn:ngm:class:neural-network-quantisation
+  - urn:ngm:class:quantisation
 supports:
   - urn:ngm:class:large-language-model
   - urn:ngm:class:instruction-tuning

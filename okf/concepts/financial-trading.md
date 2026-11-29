@@ -15,7 +15,7 @@ dependsOn:
   - urn:ngm:class:transaction-standard
 uses:
   - urn:ngm:class:smart-contract
-  - urn:ngm:class:decentralized-exchange-dex
+  - urn:ngm:class:decentralised-exchange
 relatedTo:
   - urn:ngm:class:digital-asset
   - urn:ngm:class:virtual-economy

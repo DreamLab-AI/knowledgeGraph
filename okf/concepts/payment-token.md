@@ -15,7 +15,7 @@ contrastsWith:
   - urn:ngm:class:governance-token
   - urn:ngm:class:stablecoin
 partOf:
-  - urn:ngm:class:decentralized-finance-de-fi
+  - urn:ngm:class:decentralised-finance
 relatedTo:
   - urn:ngm:class:cryptocurrency
   - urn:ngm:class:digital-currency

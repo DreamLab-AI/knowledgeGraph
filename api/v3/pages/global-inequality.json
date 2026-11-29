@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Global Inequality is the systematic, multi-dimensional divergence in life chances, material resources, political power, and technological access experienced by individuals, households, communities, and nations across the world economic order \u2014 encompassing income inequality (the Gini coefficient ...",
+  "definition": "Global inequality is the unequal distribution of income, wealth, opportunity and power among the world's people, whether measured between countries, within them, or across the world population treated as a single society. It is studied through distributional statistics such as the Gini coefficient, top income shares and the Palma ratio, and through explanations that range from structural economic change and technology to taxation, institutions and political power.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-governance-and-ethics",
@@ -104,10 +104,6 @@
       {
         "id": "urn:ngm:class:household-survey-data",
         "label": "Household Survey Data"
-      },
-      {
-        "id": "urn:ngm:class:corporate-tax-compliance-framework",
-        "label": "Tax Record Microdata"
       }
     ],
     "enables": [
@@ -236,10 +232,6 @@
       {
         "id": "urn:ngm:class:imf-article-iv-consultations",
         "label": "IMF Article IV Consultations"
-      },
-      {
-        "id": "urn:ngm:class:human-development-index",
-        "label": "UNDP Human Development Index"
       }
     ],
     "supports": [
@@ -269,10 +261,6 @@
       }
     ],
     "standardizedBy": [
-      {
-        "id": "urn:ngm:class:sustainable-development-goals",
-        "label": "United Nations Sustainable Development Goals"
-      },
       {
         "id": "urn:ngm:class:sustainable-development-goals",
         "label": "United Nations Sustainable Development Goals"
@@ -406,10 +394,6 @@
         "label": "AI Ethics"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
-      },
-      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
       },
@@ -428,6 +412,10 @@
       {
         "id": "urn:ngm:class:algorithmic-accountability",
         "label": "Algorithmic Accountability"
+      },
+      {
+        "id": "urn:ngm:class:algorithmic-bias",
+        "label": "Algorithmic Bias"
       }
     ],
     "requires": [
@@ -580,8 +568,8 @@
         "label": "Pure Engineering"
       },
       {
-        "id": "urn:ngm:class:technical-standards",
-        "label": "Technical Standards"
+        "id": "urn:ngm:class:technical-standard",
+        "label": "Technical Standard"
       },
       {
         "id": "urn:ngm:class:mathematical-hard-problems",
@@ -636,8 +624,8 @@
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:agent-based-models",
-        "label": "Agent-Based Models"
+        "id": "urn:ngm:class:agent-based-modelling",
+        "label": "Agent-Based Modelling"
       },
       {
         "id": "urn:ngm:class:causal-inference",
@@ -704,16 +692,16 @@
     ],
     "standardizedBy": [
       {
+        "id": "urn:ngm:class:bank-for-international-settlements",
+        "label": "Bank for International Settlements"
+      },
+      {
         "id": "urn:ngm:class:bank-of-england",
         "label": "Bank of England"
       },
       {
-        "id": "urn:ngm:class:bis",
-        "label": "BIS"
-      },
-      {
-        "id": "urn:ngm:class:financial-conduct-authority",
-        "label": "Financial Conduct Authority"
+        "id": "urn:ngm:class:fca",
+        "label": "FCA"
       },
       {
         "id": "urn:ngm:class:hm-treasury",
@@ -752,8 +740,8 @@
         "label": "AI Governance Framework"
       },
       {
-        "id": "urn:ngm:class:ai-transparency-framework",
-        "label": "Ai Transparency Framework"
+        "id": "urn:ngm:class:transparency",
+        "label": "Transparency"
       },
       {
         "id": "urn:ngm:class:ai-governance",
@@ -768,8 +756,8 @@
         "label": "Responsible AI"
       },
       {
-        "id": "urn:ngm:class:agents",
-        "label": "Agents"
+        "id": "urn:ngm:class:agent",
+        "label": "Agent"
       },
       {
         "id": "urn:ngm:class:ai-liability",
@@ -1073,10 +1061,6 @@
     {
       "slug": "financial-technology",
       "label": "Financial Technology"
-    },
-    {
-      "slug": "global-inequality",
-      "label": "Global Inequality"
     }
   ],
   "backlinks": [
@@ -1087,6 +1071,10 @@
     {
       "slug": "image-generation",
       "label": "Image Generation"
+    },
+    {
+      "slug": "labour-economics",
+      "label": "Labour Economics"
     },
     {
       "slug": "lightning-network",
@@ -1105,5 +1093,192 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://wir2026.wid.world/insight/executive-summary/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://wir2026.wid.world/insight/global-economic-inequity/"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://wir2026.wid.world/insight/regional-wealth-inequality/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://stonecenter.gc.cuny.edu/files/2024/01/Milanovic-2024-The-Three-Eras-of-Global-Inequality-1820%E2%80%932020-with-the-Focus-on-the-Past-Thirty-Years.pdf"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.foreignaffairs.com/world/great-convergence-equality-branko-milanovic"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://openknowledge.worldbank.org/server/api/core/bitstreams/fa53083e-0f55-435a-8def-d7f9ca0ffcac/content"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.wider.unu.edu/sites/default/files/Publications/Working-paper/PDF/wp2022-27-global-inequality-boomerang.pdf"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://onlinelibrary.wiley.com/doi/10.1111/j.1740-9713.2014.00718.x"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://cpi.stanford.edu/_media/pdf/Reference%20Media/Atkinson_1970_Measurement%20and%20Methodology.pdf"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://assets.aeaweb.org/asset-server/files/9438.pdf"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://wid.world/document/piketty-thomas-2014-capital-21st-century-harvard-university-press-2014-introduction-chapter-1/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://economics.yale.edu/research/cfp-1895-tasks-automation-and-rise-us-wage-inequality"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.imf.org/-/media/files/publications/sdn/2024/english/sdnea2024001.pdf"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.aeaweb.org/articles?id=10.1257/jep.27.3.79"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://academic.oup.com/qje/article/129/4/1553/1853754"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.suttontrust.com/wp-content/uploads/2025/09/Elitist-Britain-2025.pdf"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.ilo.org/sites/default/files/2025-05/WESOUpdate_May2025.pdf"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://wid.world/document/world-inequality-report-2026/"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://prod.wir2026.wid.world/insight/gender-inequality/"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://openknowledge.worldbank.org/server/api/core/bitstreams/042c3272-9a73-43f3-b117-985482acd7f8/content"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.findevgateway.org/data/global-findex-database"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://www.science.org/doi/10.1126/science.aah5309"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://oecd.org/content/oecd/en/about/news/press-releases/2025/12/international-community-agrees-way-forward-on-global-minimum-tax-package.html"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://www.taxathand.com/article/40799/European-Union/2026/European-Commission-recognizes-OECD-Pillar-Two-side-by-side-safe-harbors"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://apnews.com/article/brazil-g20-finance-ministers-tax-02ae7901caef79b1f097963235d00c0d"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://wir2026.wid.world/insight/multi-millionaires-taxation/"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://www.politico.eu/article/gabriel-zucman-billionaires-california-taxes/"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://www.openresearchlab.org/projects/unconditional-cash-study"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://www.nber.org/system/files/working_papers/w32784/w32784.pdf"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://thepresidency.gov.za/sites/default/files/2025-11/G20%20Global%20Inequality%20Report%20-%20Full%20and%20Summary.pdf"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://g20.org/track-news/g20-task-force-urges-formation-of-global-panel-to-tackle-inequality-emergency/"
+    },
+    {
+      "id": "32",
+      "rel": "reference",
+      "resource": "https://ipdcolumbia.org/wp-content/uploads/2025/11/Press-Release-G20-ExtComm-Report-Launch-Press-Release-1.pdf"
+    },
+    {
+      "id": "33",
+      "rel": "reference",
+      "resource": "https://business.columbia.edu/sites/default/files-efs/imce-uploads/Joseph_Stiglitz/2026%20-%20IPI%20Backgrounder%2009.17.2026.pdf"
+    },
+    {
+      "id": "34",
+      "rel": "reference",
+      "resource": "https://www.un.org/en/unis-nairobi/press-releaseunited-nations-adopts-ground-breaking-pact-future-transform-global"
+    },
+    {
+      "id": "35",
+      "rel": "reference",
+      "resource": "https://press.un.org/en/2025/sgsm22776.doc.htm"
+    },
+    {
+      "id": "36",
+      "rel": "reference",
+      "resource": "https://ifs.org.uk/publications/living-standards-poverty-and-inequality-uk-2022"
+    },
+    {
+      "id": "37",
+      "rel": "reference",
+      "resource": "https://ifs.org.uk/publications/living-standards-poverty-and-inequality-uk-2024"
+    }
+  ]
 }

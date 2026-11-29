@@ -12,22 +12,19 @@ is-a:
 hasPart:
   - urn:ngm:class:cosmos-sdk
   - urn:ngm:class:cosmos-ibc
-  - urn:ngm:class:cosmos
-  - urn:ngm:class:interchain-security
 requires:
   - urn:ngm:class:tendermint
   - urn:ngm:class:proof-of-stake
   - urn:ngm:class:validator-node
 enables:
   - urn:ngm:class:blockchain-interoperability
-  - urn:ngm:class:cross-chain-interoperability
+  - urn:ngm:class:blockchain-interoperability
   - urn:ngm:class:cross-chain-asset-transfer
   - urn:ngm:class:interchain-accounts
   - urn:ngm:class:decentralised-finance
 contrastsWith:
   - urn:ngm:class:polkadot
   - urn:ngm:class:ethereum
-  - urn:ngm:class:rollup
   - urn:ngm:class:rollup
 bridgesTo:
   - urn:ngm:class:modular-blockchain
@@ -39,7 +36,7 @@ uses:
   - urn:ngm:class:on-chain-governance
 relatedTo:
   - urn:ngm:class:application-specific-blockchain
-  - urn:ngm:class:distributed-ledger-technology
+  - urn:ngm:class:distributed-ledger
   - urn:ngm:class:liquid-staking
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---

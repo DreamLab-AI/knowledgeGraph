@@ -269,10 +269,6 @@
         "label": "Navigation"
       },
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
-      },
-      {
         "id": "urn:ngm:class:active-perception",
         "label": "Active Perception"
       },
@@ -295,6 +291,10 @@
       {
         "id": "urn:ngm:class:robot-control",
         "label": "Robot Control"
+      },
+      {
+        "id": "urn:ngm:class:active-learning",
+        "label": "Active Learning"
       }
     ],
     "dependsOn": [
@@ -311,16 +311,16 @@
         "label": "Dynamic Bayesian Networks"
       },
       {
-        "id": "urn:ngm:class:hidden-markov-models",
-        "label": "Hidden Markov Models"
+        "id": "urn:ngm:class:hidden-markov-model",
+        "label": "Hidden Markov Model"
       },
       {
         "id": "urn:ngm:class:measure-theory",
         "label": "Measure Theory"
       },
       {
-        "id": "urn:ngm:class:stochastic-processes",
-        "label": "Stochastic Processes"
+        "id": "urn:ngm:class:stochastic-process",
+        "label": "Stochastic Process"
       },
       {
         "id": "urn:ngm:class:bayesian-inference",
@@ -547,24 +547,24 @@
         "label": "Earth Observation Data Assimilation"
       },
       {
+        "id": "urn:ngm:class:hidden-markov-model",
+        "label": "Hidden Markov Model"
+      },
+      {
+        "id": "urn:ngm:class:inertial-measurement-unit",
+        "label": "Inertial Measurement Unit"
+      },
+      {
+        "id": "urn:ngm:class:linear-quadratic-regulator",
+        "label": "Linear Quadratic Regulator"
+      },
+      {
         "id": "urn:ngm:class:localisation",
         "label": "Localisation"
       },
       {
         "id": "urn:ngm:class:signal-processing",
         "label": "Signal Processing"
-      },
-      {
-        "id": "urn:ngm:class:expectation-maximisation",
-        "label": "Expectation Maximisation"
-      },
-      {
-        "id": "urn:ngm:class:factor-graph",
-        "label": "Factor Graph"
-      },
-      {
-        "id": "urn:ngm:class:pomdp",
-        "label": "POMDP"
       }
     ]
   },
@@ -614,6 +614,10 @@
     {
       "slug": "telecollaboration-and-telepresence",
       "label": "Telecollaboration and Telepresence"
+    },
+    {
+      "slug": "tracking",
+      "label": "Tracking"
     }
   ],
   "reviewBinding": {

@@ -46,14 +46,6 @@
       {
         "id": "urn:ngm:class:message-passing",
         "label": "Message Passing System"
-      },
-      {
-        "id": "urn:ngm:class:verification",
-        "label": "Proof Verification"
-      },
-      {
-        "id": "urn:ngm:class:code-execution",
-        "label": "Handler Execution"
       }
     ],
     "requires": [
@@ -96,10 +88,6 @@
         "label": "Cross-Chain Token Transfer"
       },
       {
-        "id": "urn:ngm:class:cross-chain-communication",
-        "label": "Cross-Chain Function Calls"
-      },
-      {
         "id": "urn:ngm:class:asset-movement",
         "label": "Asset Movement"
       }
@@ -116,7 +104,7 @@
     ],
     "implements": [
       {
-        "id": "urn:ngm:class:ibc",
+        "id": "urn:ngm:class:inter-blockchain-communication",
         "label": "IBC Protocol"
       }
     ],
@@ -132,12 +120,12 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:decentralised-computation",
@@ -221,11 +209,6 @@
       "slug": "robotics"
     },
     {
-      "id": "urn:ngm:class:roboticsdomain",
-      "label": "RoboticsDomain",
-      "slug": "roboticsdomain"
-    },
-    {
       "id": "urn:ngm:class:ai-research-area",
       "label": "AI Research Area",
       "slug": "ai-research-area"
@@ -281,8 +264,16 @@
         "label": "Addressing Scheme"
       },
       {
+        "id": "urn:ngm:class:application-layer",
+        "label": "Application Layer"
+      },
+      {
         "id": "urn:ngm:class:congestion-control",
         "label": "Congestion Control"
+      },
+      {
+        "id": "urn:ngm:class:data-link-layer",
+        "label": "Data Link Layer"
       },
       {
         "id": "urn:ngm:class:error-correction",
@@ -291,14 +282,6 @@
       {
         "id": "urn:ngm:class:message-format",
         "label": "Message Format"
-      },
-      {
-        "id": "urn:ngm:class:protocol-stack",
-        "label": "Protocol Stack"
-      },
-      {
-        "id": "urn:ngm:class:accessibility",
-        "label": "Accessibility"
       }
     ],
     "requires": [
@@ -327,8 +310,8 @@
         "label": "Bandwidth Constraints"
       },
       {
-        "id": "urn:ngm:class:data-serialization",
-        "label": "Data Serialisation"
+        "id": "urn:ngm:class:data-encoding",
+        "label": "Data Encoding"
       },
       {
         "id": "urn:ngm:class:fault-tolerance",
@@ -421,6 +404,10 @@
         "label": "Information Architecture"
       },
       {
+        "id": "urn:ngm:class:internet-protocol-suite",
+        "label": "Internet Protocol Suite"
+      },
+      {
         "id": "urn:ngm:class:osi-model",
         "label": "OSI Model"
       },
@@ -431,10 +418,6 @@
       {
         "id": "urn:ngm:class:containerisation",
         "label": "Containerisation"
-      },
-      {
-        "id": "urn:ngm:class:infrastructure-as-code",
-        "label": "Infrastructure as Code"
       }
     ],
     "contrastsWith": [
@@ -455,6 +438,10 @@
         "label": "Shared Memory"
       },
       {
+        "id": "urn:ngm:class:proprietary-interface",
+        "label": "Proprietary Interface"
+      },
+      {
         "id": "urn:ngm:class:proprietary-protocol",
         "label": "Proprietary Protocol"
       },
@@ -465,10 +452,6 @@
       {
         "id": "urn:ngm:class:data-architecture",
         "label": "Data Architecture"
-      },
-      {
-        "id": "urn:ngm:class:software-architecture",
-        "label": "Software Architecture"
       }
     ],
     "bridgesTo": [
@@ -493,16 +476,16 @@
         "label": "Multi-Agent System"
       },
       {
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
+      },
+      {
+        "id": "urn:ngm:class:spatial-computing",
+        "label": "Spatial Computing"
+      },
+      {
         "id": "urn:ngm:class:cryptographic-protocol",
         "label": "Cryptographic Protocol"
-      },
-      {
-        "id": "urn:ngm:class:distributed-collaboration",
-        "label": "Distributed Collaboration"
-      },
-      {
-        "id": "urn:ngm:class:augmented-reality",
-        "label": "Augmented Reality"
       }
     ],
     "uses": [
@@ -531,12 +514,12 @@
         "label": "Remote Procedure Call"
       },
       {
-        "id": "urn:ngm:class:flow-control",
-        "label": "Flow Control"
+        "id": "urn:ngm:class:cryptographic-handshake",
+        "label": "Cryptographic Handshake"
       },
       {
-        "id": "urn:ngm:class:packet-switching",
-        "label": "Packet Switching"
+        "id": "urn:ngm:class:error-correction",
+        "label": "Error Correction"
       }
     ],
     "supports": [
@@ -565,12 +548,12 @@
         "label": "Distributed Architecture"
       },
       {
-        "id": "urn:ngm:class:network-security",
-        "label": "Network Security"
+        "id": "urn:ngm:class:cloud-computing",
+        "label": "Cloud Computing"
       },
       {
-        "id": "urn:ngm:class:quality-of-service",
-        "label": "Quality Of Service"
+        "id": "urn:ngm:class:edge-computing",
+        "label": "Edge Computing"
       }
     ],
     "standardizedBy": [
@@ -698,8 +681,8 @@
       "label": "State Synchronisation"
     },
     {
-      "slug": "ai-agent-system",
-      "label": "AI Agent System"
+      "slug": "ai-agent",
+      "label": "AI Agent"
     },
     {
       "slug": "blockchain",
@@ -716,8 +699,8 @@
       "label": "Bridge"
     },
     {
-      "slug": "layer2",
-      "label": "Layer2"
+      "slug": "layer-2",
+      "label": "Layer 2"
     },
     {
       "slug": "layer-zero",

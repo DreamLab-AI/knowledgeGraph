@@ -42,8 +42,8 @@
         "label": "Security"
       },
       {
-        "id": "urn:ngm:class:threat-model",
-        "label": "Threat Model"
+        "id": "urn:ngm:class:threat-modelling",
+        "label": "Threat Modelling"
       }
     ],
     "enables": [
@@ -128,8 +128,8 @@
         "label": "Trustworthy AI"
       },
       {
-        "id": "urn:ngm:class:model-robustness",
-        "label": "Model Robustness"
+        "id": "urn:ngm:class:robustness",
+        "label": "Robustness"
       }
     ],
     "relatedTo": [
@@ -413,7 +413,7 @@
         "label": "Corrigibility"
       },
       {
-        "id": "urn:ngm:class:distributional-shift",
+        "id": "urn:ngm:class:distribution-shift",
         "label": "Distributional Shift"
       },
       {
@@ -445,6 +445,10 @@
     }
   ],
   "backlinks": [
+    {
+      "slug": "distribution-shift",
+      "label": "Distribution Shift"
+    },
     {
       "slug": "perception-system",
       "label": "Perception System"

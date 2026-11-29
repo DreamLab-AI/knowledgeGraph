@@ -18,7 +18,6 @@ enables:
   - urn:ngm:class:zk-snark
   - urn:ngm:class:zk-starks
   - urn:ngm:class:verifiable-computation
-  - urn:ngm:class:zk-starks
 dependsOn:
   - urn:ngm:class:elliptic-curve-cryptography
 implements:
@@ -35,7 +34,7 @@ supports:
 relatedTo:
   - urn:ngm:class:boolean-circuit
   - urn:ngm:class:homomorphic-encryption
-  - urn:ngm:class:secure-multi-party-computation
+  - urn:ngm:class:multi-party-computation
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

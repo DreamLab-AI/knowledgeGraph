@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Hardware and Edge refers to the integrated class of specialised silicon architectures, embedded compute platforms, and distributed inference runtimes designed to execute artificial intelligence workloads at or near the point of data generation, without mandatory dependence on centralised cloud da...",
+  "definition": "Hardware and Edge is the class of specialised silicon (neural processing units and microcontroller-class accelerators), embedded edge modules and inference runtimes that execute AI workloads on or near the device that generates the data, rather than relying on centralised cloud inference. It spans compute and power tiers from sub-watt microcontroller NPUs to edge modules and Copilot+ PCs (whose NPUs must reach at least 40 TOPS), and depends on model compression, portable runtimes such as ONNX Runtime, LiteRT and ExecuTorch, and benchmarks such as MLPerf.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:infra-computing-and-cloud",
@@ -72,10 +72,6 @@
         "label": "Federated Learning"
       },
       {
-        "id": "urn:ngm:class:edge-ai-accelerator",
-        "label": "Hailo Accelerator"
-      },
-      {
         "id": "urn:ngm:class:arm-ethos-npu",
         "label": "ARM Ethos NPU"
       },
@@ -106,7 +102,7 @@
         "label": "Memory Bandwidth"
       },
       {
-        "id": "urn:ngm:class:neural-network-quantisation",
+        "id": "urn:ngm:class:quantisation",
         "label": "Model Quantisation"
       },
       {
@@ -116,10 +112,6 @@
       {
         "id": "urn:ngm:class:thermal-design-power",
         "label": "Thermal Design Power"
-      },
-      {
-        "id": "urn:ngm:class:neural-network-quantisation",
-        "label": "Model Quantisation"
       }
     ],
     "enables": [
@@ -152,22 +144,14 @@
         "label": "Federated Learning"
       },
       {
-        "id": "urn:ngm:class:privacy-preserving",
-        "label": "Privacy-Preserving ML"
-      },
-      {
         "id": "urn:ngm:class:autonomous-system",
         "label": "Autonomous Systems"
-      },
-      {
-        "id": "urn:ngm:class:industrial-automation",
-        "label": "Industrial Automation"
       }
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:semiconductor-fabrication",
-        "label": "Semiconductor Fabrication"
+        "id": "urn:ngm:class:semiconductor-manufacturing",
+        "label": "Semiconductor Manufacturing"
       },
       {
         "id": "urn:ngm:class:tsmc-n3e-process",
@@ -246,8 +230,8 @@
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:model-pruning",
-        "label": "Model Pruning"
+        "id": "urn:ngm:class:pruning",
+        "label": "Pruning"
       },
       {
         "id": "urn:ngm:class:neural-architecture-search",
@@ -264,6 +248,10 @@
       {
         "id": "urn:ngm:class:knowledge-distillation",
         "label": "Knowledge Distillation"
+      },
+      {
+        "id": "urn:ngm:class:post-training-quantisation",
+        "label": "Post Training Quantisation"
       }
     ],
     "supports": [
@@ -272,8 +260,8 @@
         "label": "Anomaly Detection"
       },
       {
-        "id": "urn:ngm:class:agents",
-        "label": "Agents"
+        "id": "urn:ngm:class:agent",
+        "label": "Agent"
       },
       {
         "id": "urn:ngm:class:computer-vision",
@@ -288,8 +276,8 @@
         "label": "Reinforcement Learning"
       },
       {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       }
     ],
     "standardizedBy": [
@@ -304,10 +292,6 @@
       {
         "id": "urn:ngm:class:onnx-standard",
         "label": "ONNX Standard"
-      },
-      {
-        "id": "urn:ngm:class:mlcommons",
-        "label": "MLCommons MLPerf"
       },
       {
         "id": "urn:ngm:class:ieee-p2941",
@@ -347,6 +331,30 @@
       {
         "id": "urn:ngm:class:autonomous-system",
         "label": "Autonomous Systems"
+      },
+      {
+        "id": "urn:ngm:class:fog-computing",
+        "label": "Fog Computing"
+      },
+      {
+        "id": "urn:ngm:class:autonomous-vehicle",
+        "label": "Autonomous Vehicle"
+      },
+      {
+        "id": "urn:ngm:class:smart-manufacturing",
+        "label": "Smart Manufacturing"
+      },
+      {
+        "id": "urn:ngm:class:edge-ai",
+        "label": "Edge AI"
+      },
+      {
+        "id": "urn:ngm:class:tiny-ml",
+        "label": "TinyML"
+      },
+      {
+        "id": "urn:ngm:class:robotics",
+        "label": "Robotics"
       }
     ]
   },
@@ -447,9 +455,9 @@
       "slug": "control-system"
     },
     {
-      "id": "urn:ngm:class:distributed-systems",
-      "label": "Distributed Systems",
-      "slug": "distributed-systems"
+      "id": "urn:ngm:class:distributed-system",
+      "label": "Distributed System",
+      "slug": "distributed-system"
     },
     {
       "id": "urn:ngm:class:hardware-acceleration",
@@ -475,11 +483,6 @@
       "id": "urn:ngm:class:computing-infrastructure",
       "label": "Computing Infrastructure",
       "slug": "computing-infrastructure"
-    },
-    {
-      "id": "urn:ngm:class:digital-infrastructure",
-      "label": "Digital Infrastructure",
-      "slug": "digital-infrastructure"
     },
     {
       "id": "urn:ngm:class:feedback-systems",
@@ -510,6 +513,11 @@
       "id": "urn:ngm:class:computer-science",
       "label": "Computer Science",
       "slug": "computer-science"
+    },
+    {
+      "id": "urn:ngm:class:digital-infrastructure",
+      "label": "Digital Infrastructure",
+      "slug": "digital-infrastructure"
     },
     {
       "id": "urn:ngm:class:infra-software-engineering",
@@ -559,8 +567,8 @@
         "label": "GPU Compute"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:quantum-computing",
@@ -597,14 +605,14 @@
         "label": "5G Network"
       },
       {
-        "id": "urn:ngm:class:container-runtime",
-        "label": "Container Runtime"
+        "id": "urn:ngm:class:bandwidth",
+        "label": "Bandwidth"
       }
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:distributed-ai-training",
-        "label": "Distributed AI Training"
+        "id": "urn:ngm:class:distributed-training",
+        "label": "Distributed Training"
       },
       {
         "id": "urn:ngm:class:elastic-capacity",
@@ -661,12 +669,12 @@
         "label": "Two Generals Problem"
       },
       {
-        "id": "urn:ngm:class:vector-clocks",
-        "label": "Vector Clocks"
+        "id": "urn:ngm:class:vector-clock",
+        "label": "Vector Clock"
       },
       {
-        "id": "urn:ngm:class:5g-core",
-        "label": "5G Core"
+        "id": "urn:ngm:class:5-g-network",
+        "label": "5G Network"
       }
     ],
     "implements": [
@@ -687,10 +695,6 @@
         "label": "MapReduce"
       },
       {
-        "id": "urn:ngm:class:mapreduce",
-        "label": "MapReduce"
-      },
-      {
         "id": "urn:ngm:class:paxos",
         "label": "Paxos"
       },
@@ -701,6 +705,10 @@
       {
         "id": "urn:ngm:class:raft",
         "label": "Raft"
+      },
+      {
+        "id": "urn:ngm:class:saga-pattern",
+        "label": "Saga Pattern"
       }
     ],
     "contrastsWith": [
@@ -739,8 +747,20 @@
     ],
     "bridgesTo": [
       {
+        "id": "urn:ngm:class:artificial-intelligence",
+        "label": "Artificial Intelligence"
+      },
+      {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
+      },
+      {
+        "id": "urn:ngm:class:distributed-collaboration",
+        "label": "Distributed Collaboration"
+      },
+      {
+        "id": "urn:ngm:class:spatial-computing",
+        "label": "Spatial Computing"
       },
       {
         "id": "urn:ngm:class:compute-infrastructure",
@@ -757,18 +777,6 @@
       {
         "id": "urn:ngm:class:edge-computing",
         "label": "Edge Computing"
-      },
-      {
-        "id": "urn:ngm:class:onboard-computer",
-        "label": "Onboard Computer"
-      },
-      {
-        "id": "urn:ngm:class:spatial-computing",
-        "label": "Spatial Computing"
-      },
-      {
-        "id": "urn:ngm:class:autonomous-robot",
-        "label": "Autonomous Robot"
       }
     ],
     "uses": [
@@ -815,12 +823,12 @@
         "label": "Cloud Computing"
       },
       {
-        "id": "urn:ngm:class:distributed-ai-training",
-        "label": "Distributed AI Training"
-      },
-      {
         "id": "urn:ngm:class:distributed-databases",
         "label": "Distributed Databases"
+      },
+      {
+        "id": "urn:ngm:class:distributed-training",
+        "label": "Distributed Training"
       },
       {
         "id": "urn:ngm:class:microservices",
@@ -875,6 +883,14 @@
     ],
     "partOf": [
       {
+        "id": "urn:ngm:class:distributed-architecture",
+        "label": "Distributed Architecture"
+      },
+      {
+        "id": "urn:ngm:class:infrastructure",
+        "label": "Infrastructure"
+      },
+      {
         "id": "urn:ngm:class:compute-infrastructure",
         "label": "Compute Infrastructure"
       },
@@ -891,20 +907,12 @@
         "label": "Internet of Things"
       },
       {
-        "id": "urn:ngm:class:system-on-chip",
-        "label": "System-on-Chip"
+        "id": "urn:ngm:class:ai-hardware",
+        "label": "AI Hardware"
       },
       {
         "id": "urn:ngm:class:ai-infrastructure",
         "label": "AI Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:data-centre",
-        "label": "Data Center"
-      },
-      {
-        "id": "urn:ngm:class:internet-infrastructure",
-        "label": "Internet Infrastructure"
       }
     ],
     "relatedTo": [
@@ -925,6 +933,10 @@
         "label": "Cloud Native"
       },
       {
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
+      },
+      {
         "id": "urn:ngm:class:edge-computing",
         "label": "Edge Computing"
       },
@@ -935,10 +947,6 @@
       {
         "id": "urn:ngm:class:high-performance-computing",
         "label": "High-Performance Computing"
-      },
-      {
-        "id": "urn:ngm:class:parallel-computing",
-        "label": "Parallel Computing"
       }
     ]
   },
@@ -1056,12 +1064,12 @@
       "label": "MLIR"
     },
     {
-      "slug": "model-pruning",
-      "label": "Model Pruning"
+      "slug": "pruning",
+      "label": "Pruning"
     },
     {
-      "slug": "model-quantisation",
-      "label": "Model Quantisation"
+      "slug": "quantisation",
+      "label": "Quantisation"
     },
     {
       "slug": "neural-architecture-search",
@@ -1120,8 +1128,8 @@
       "label": "RuntimeLayer"
     },
     {
-      "slug": "semiconductor-fabrication",
-      "label": "Semiconductor Fabrication"
+      "slug": "semiconductor-manufacturing",
+      "label": "Semiconductor Manufacturing"
     },
     {
       "slug": "silicon-layer",
@@ -1152,7 +1160,7 @@
       "label": "Agent Frameworks"
     },
     {
-      "slug": "agents",
+      "slug": "agent",
       "label": "Agents"
     },
     {
@@ -1212,8 +1220,8 @@
       "label": "Reinforcement Learning"
     },
     {
-      "slug": "speech-recognition",
-      "label": "Speech Recognition"
+      "slug": "automatic-speech-recognition",
+      "label": "Automatic Speech Recognition"
     }
   ],
   "backlinks": [
@@ -1262,6 +1270,10 @@
       "label": "Open Webui and Pipelines"
     },
     {
+      "slug": "openvino",
+      "label": "OpenVINO"
+    },
+    {
       "slug": "privacy-preserving-dynamic-creative-optimisation",
       "label": "Privacy-Preserving Dynamic Creative Optimisation"
     },
@@ -1290,5 +1302,232 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "ms-copilot-pc-requirements",
+      "rel": "reference",
+      "resource": "https://support.microsoft.com/en-gb/topic/copilot-pc-hardware-requirements-35782169-6eab-4d63-a5c5-c498c3037364"
+    },
+    {
+      "id": "ms-copilot-pc-developer-guide",
+      "rel": "reference",
+      "resource": "https://learn.microsoft.com/en-us/windows/ai/npu-devices/"
+    },
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.apple.com/newsroom/2017/09/the-future-is-here-iphone-x/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://coral.ai/docs/edgetpu/faq"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://newsroom.arm.com/news/new-ai-technology-from-arm-delivers-unprecedented-on-device-intelligence-for-iot"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.arm.com/products/silicon-ip-cpu/ethos/ethos-u85"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://ai.meta.com/blog/llama-3-2-connect-2024-vision-edge-mobile-devices/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://mlcommons.org/2026/07/mlperf-tiny-v1-4-results/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.qualcomm.com/news/releases/2025/09/snapdragon-8-elite-gen-5--the-world-s-fastest-mobile-system-on-a"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://machinelearning.apple.com/research/apple-foundation-models-2025-updates"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://newsroom.arm.com/news/announcing-lumex-css-platform-ai-era"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.arm.com/technologies/sme2"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.qualcomm.com/snapdragon/news/everything-you-missed-at-snapdragon-summit-2025"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.intel.com/content/www/us/en/newsroom/news/client-computing/intel-unveils-panther-lake-architecture-first-ai-pc-platform-built-on-18a.html"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.congatec.com/us/technologies/com-hpc-and-com-express-modules-with-intel-core-ultra-series-3-processors/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.nvidia.com/content/dam/en-zz/Solutions/gtcf21/jetson-orin/nvidia-jetson-agx-orin-technical-brief.pdf"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://developer.nvidia.com/blog/introducing-nvidia-jetson-thor-the-ultimate-platform-for-physical-ai/"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://hailo.ai/products/ai-accelerators/hailo-10h-ai-accelerator/"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.glory-ventures.com/news/a/412.html"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.raspberrypi.com/news/introducing-the-raspberry-pi-ai-hat-plus-2-generative-ai-on-raspberry-pi-5/"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://onnxruntime.ai/docs/execution-providers/"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://developers.googleblog.com/tensorflow-lite-is-now-litert/"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://developers.googleblog.com/en/litert-the-universal-framework-for-on-device-ai/"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://developers.googleblog.com/blazing-fast-on-device-genai-with-litert-lm/"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://pytorch.org/blog/executorch-beta/"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://pytorch.org/blog/introducing-executorch-1-0/"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2210.17323"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2306.00978"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://ai.meta.com/blog/meta-llama-quantized-lightweight-models/"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://pytorch.org/blog/unleashing-ai-mobile/"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1510.00149"
+    },
+    {
+      "id": "32",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2306.11695"
+    },
+    {
+      "id": "33",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1905.02244"
+    },
+    {
+      "id": "34",
+      "rel": "reference",
+      "resource": "https://developers.googleblog.com/en/introducing-gemma-3n-developer-guide/"
+    },
+    {
+      "id": "35",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1602.05629"
+    },
+    {
+      "id": "36",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/3133956.3133982"
+    },
+    {
+      "id": "37",
+      "rel": "reference",
+      "resource": "https://flower.ai/docs/framework/index.html"
+    },
+    {
+      "id": "38",
+      "rel": "reference",
+      "resource": "https://machinelearning.apple.com/research/introducing-apple-foundation-models"
+    },
+    {
+      "id": "39",
+      "rel": "standard",
+      "resource": "https://www.etsi.org/technical-groups/mec/"
+    },
+    {
+      "id": "40",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2106.07597"
+    },
+    {
+      "id": "41",
+      "rel": "reference",
+      "resource": "https://mlcommons.org/2025/07/mlperf-client-v1-0/"
+    },
+    {
+      "id": "42",
+      "rel": "reference",
+      "resource": "https://mlcommons.org/benchmarks/client/"
+    },
+    {
+      "id": "43",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "44",
+      "rel": "standard",
+      "resource": "https://www.gov.uk/government/publications/the-uk-product-security-and-telecommunications-infrastructure-product-security-regime"
+    },
+    {
+      "id": "45",
+      "rel": "reference",
+      "resource": "https://techcrunch.com/2024/07/11/softbank-acquires-uk-ai-chipmaker-graphcore/"
+    }
+  ]
 }

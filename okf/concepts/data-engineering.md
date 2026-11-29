@@ -9,7 +9,6 @@ maturity: established
 quality: 0.72
 is-a:
   - urn:ngm:class:data-management
-  - urn:ngm:class:infrastructure-domain
 hasPart:
   - urn:ngm:class:data-pipeline
   - urn:ngm:class:etl-pipeline
@@ -17,18 +16,15 @@ hasPart:
   - urn:ngm:class:data-lake
   - urn:ngm:class:stream-processing
   - urn:ngm:class:orchestration
-  - urn:ngm:class:etl-pipeline
 requires:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:data-modelling
   - urn:ngm:class:schema-management
-  - urn:ngm:class:distributed-systems-domain
 enables:
   - urn:ngm:class:machine-learning
   - urn:ngm:class:business-intelligence
   - urn:ngm:class:data-science
   - urn:ngm:class:real-time-analytics
-  - urn:ngm:class:machine-learning-domain
 implements:
   - urn:ngm:class:data-lineage
   - urn:ngm:class:data-quality-management

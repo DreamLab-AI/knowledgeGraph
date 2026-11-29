@@ -21,14 +21,11 @@ requires:
   - urn:ngm:class:optical-tracking
   - urn:ngm:class:hrtf-filters
   - urn:ngm:class:sensor-input
-  - urn:ngm:class:optical-tracking
 enables:
   - urn:ngm:class:3-d-perception
   - urn:ngm:class:immersive-audio
   - urn:ngm:class:localisation
   - urn:ngm:class:presence
-  - urn:ngm:class:3-d-perception
-  - urn:ngm:class:localisation
 contrastsWith:
   - urn:ngm:class:stereo-audio
 bridgesTo:

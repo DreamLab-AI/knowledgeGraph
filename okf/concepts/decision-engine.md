@@ -3,8 +3,8 @@ okf_version: "0.2"
 type: Class
 title: Decision Engine
 resource: urn:ngm:class:decision-engine
-domain: ai
-description: A decision engine is a software component that encapsulates decision logic—rules, models, policies, or heuristics—and evaluates inputs against that logic to produce actionable outputs such as approvals, classifications, recommendations, or routing choices. Decision engines decouple business logic from application code, enabling non-developers to modify decision policies without code deployments, a
+domain: artificial-intelligence
+description: A decision engine is a software component that holds decision logic (rules, statistical models, policies or learned reasoning) separately from the applications that call it, and evaluates supplied facts against that logic to return a decision such as an approval, score, classification or routing choice, usually with an explanation and a log entry. Separating the logic allows it to be versioned, te
 maturity: established
 quality: 0.9
 is-a:
@@ -20,6 +20,7 @@ hasPart:
   - urn:ngm:class:policy-engine
   - urn:ngm:class:business-rules
   - urn:ngm:class:feature-engineering
+  - urn:ngm:class:rule-engine
 requires:
   - urn:ngm:class:knowledge-representation
   - urn:ngm:class:automated-reasoning
@@ -102,9 +103,9 @@ relatedTo:
   - urn:ngm:class:deep-learning
   - urn:ngm:class:risk-scoring
   - urn:ngm:class:automated-decision-making
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T01:15:00Z"}
 ---
 
 # Decision Engine
 
-A decision engine is a software component that encapsulates decision logic—rules, models, policies, or heuristics—and evaluates inputs against that logic to produce actionable outputs such as approvals, classifications, recommendations, or routing choices. Decision engines decouple business logic from application code, enabling non-developers to modify decision policies without code deployments, and support auditability by providing traceable reasoning paths for each decision. They range from rule-based expert systems to ML model inference services to hybrid architectures combining both. The emergence of large language model reasoning cores has extended the decision engine concept to unstructured input spaces, enabling complex multi-step decisioning with natural language explanation traces.
+A decision engine is a software component that holds decision logic (rules, statistical models, policies or learned reasoning) separately from the applications that call it, and evaluates supplied facts against that logic to return a decision such as an approval, score, classification or routing choice, usually with an explanation and a log entry. Separating the logic allows it to be versioned, tested, audited and changed without redeploying the calling system.

@@ -4,7 +4,7 @@ type: Class
 title: Middleware Layer
 resource: urn:ngm:class:middleware-layer
 domain: infrastructure
-description: The Middleware Layer is the stratum of software infrastructure that sits between low-level platform services or network protocols and the application-facing interfaces that consume them, providing integration, abstraction, orchestration, and interoperability services. It decouples system components by standardising communication contracts through APIs, messaging buses, and RPC frameworks, and brid
+description: The middleware layer is the tier of software infrastructure that sits between operating systems, network protocols or blockchain nodes and the applications that use them. It supplies shared services such as messaging, request routing, authentication, data translation and observability, so that components written in different languages, on different platforms or on different networks can interopera
 maturity: established
 quality: 0.74
 is-a:
@@ -18,7 +18,7 @@ hasPart:
   - urn:ngm:class:event-bus
 requires:
   - urn:ngm:class:network-protocol
-  - urn:ngm:class:application-programming-interface
+  - urn:ngm:class:api
 enables:
   - urn:ngm:class:interoperability
   - urn:ngm:class:cross-chain-bridge
@@ -37,7 +37,6 @@ bridgesTo:
   - urn:ngm:class:smart-contract
   - urn:ngm:class:oracle-network
   - urn:ngm:class:inference
-  - urn:ngm:class:inference
 uses:
   - urn:ngm:class:remote-procedure-call
   - urn:ngm:class:publish-subscribe-pattern
@@ -52,9 +51,9 @@ relatedTo:
   - urn:ngm:class:abstraction-layer
   - urn:ngm:class:enterprise-service-bus
   - urn:ngm:class:integration-platform
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:21:15Z"}
 ---
 
 # Middleware Layer
 
-The Middleware Layer is the stratum of software infrastructure that sits between low-level platform services or network protocols and the application-facing interfaces that consume them, providing integration, abstraction, orchestration, and interoperability services. It decouples system components by standardising communication contracts through APIs, messaging buses, and RPC frameworks, and bridges heterogeneous subsystems — including on-chain protocols, off-chain data sources, and cross-network boundaries — without requiring changes to the underlying protocol or the consuming application. In distributed and blockchain architectures the layer encompasses API gateways, oracle networks, cross-chain bridges, indexing services, wallet connectors, and transaction orchestration utilities that collectively raise the abstraction level available to developers. Its maturity is well-established in enterprise computing and rapidly maturing in decentralised ecosystems.
+The middleware layer is the tier of software infrastructure that sits between operating systems, network protocols or blockchain nodes and the applications that use them. It supplies shared services such as messaging, request routing, authentication, data translation and observability, so that components written in different languages, on different platforms or on different networks can interoperate through stable contracts rather than bespoke point-to-point integrations.

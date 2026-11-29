@@ -4,7 +4,7 @@ type: Class
 title: Cognitive Architecture
 resource: urn:ngm:class:cognitive-architecture
 domain: artificial-intelligence
-description: A cognitive architecture is a formal specification of the fixed computational structures, memory systems, and control mechanisms that together constitute a general-purpose intelligent agent, independent of any particular task or domain. It prescribes how perception, attention, memory retrieval, reasoning, learning, and action selection are integrated into a unified processing cycle, providing a th
+description: "A cognitive architecture is a specification of the fixed structures of an intelligent agent: its memories, representations, processing modules and the control cycle that links perception, reasoning, learning and action. Task knowledge is loaded into the architecture rather than built into it. Architectures such as ACT-R and Soar serve both as psychological theories of human cognition and as engine"
 maturity: established
 quality: 0.9
 is-a:
@@ -56,8 +56,7 @@ contrastsWith:
 bridgesTo:
   - urn:ngm:class:robotics
   - urn:ngm:class:brain-computer-interfaces
-  - urn:ngm:class:multi-agent-systems
-  - urn:ngm:class:brain-computer-interfaces
+  - urn:ngm:class:multi-agent-system
 uses:
   - urn:ngm:class:neural-network
   - urn:ngm:class:bayesian-inference
@@ -85,11 +84,11 @@ relatedTo:
   - urn:ngm:class:global-workspace-theory
   - urn:ngm:class:decision-making
   - urn:ngm:class:foundation-model
-  - urn:ngm:class:multi-agent-systems
+  - urn:ngm:class:multi-agent-system
   - urn:ngm:class:transformer-architecture
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Cognitive Architecture
 
-A cognitive architecture is a formal specification of the fixed computational structures, memory systems, and control mechanisms that together constitute a general-purpose intelligent agent, independent of any particular task or domain. It prescribes how perception, attention, memory retrieval, reasoning, learning, and action selection are integrated into a unified processing cycle, providing a theoretical and engineering framework for building systems that exhibit adaptive, goal-directed behaviour. Classical examples include ACT-R (Adaptive Control of Thought–Rational), SOAR, and LIDA; contemporary variants extend these principles to neural-symbolic hybrids, transformer-based agent frameworks, and large language model scaffolding systems. Cognitive architectures serve simultaneously as psychological theories of the human mind and as blueprints for artificial intelligence systems.
+A cognitive architecture is a specification of the fixed structures of an intelligent agent: its memories, representations, processing modules and the control cycle that links perception, reasoning, learning and action. Task knowledge is loaded into the architecture rather than built into it. Architectures such as ACT-R and Soar serve both as psychological theories of human cognition and as engineering blueprints, and the same vocabulary is now used to describe agents built around large language models.

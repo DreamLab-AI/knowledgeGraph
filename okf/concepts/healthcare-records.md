@@ -4,7 +4,7 @@ type: Class
 title: Healthcare Records
 resource: urn:ngm:class:healthcare-records
 domain: blockchain
-description: Blockchain-based electronic health record systems that employ immutable distributed ledgers, smart contracts for consent management, and cryptographic security to enable secure patient data sharing across healthcare providers. These systems give patients controlled access to their own records whilst maintaining HIPAA and GDPR compliance through hybrid on-chain/off-chain architectures integrating H
+description: Healthcare records on blockchain are patient health data systems that use a shared, tamper-evident ledger to coordinate access permissions, consent and audit evidence across providers, insurers and researchers. The clinical content normally stays in conventional, encrypted off-chain stores, while the ledger holds hashes, pointers and policy state. The approach aims to reduce record fragmentation a
 maturity: emerging
 quality: 0
 is-a:
@@ -44,9 +44,9 @@ relatedTo:
   - urn:ngm:class:self-sovereign-identity
   - urn:ngm:class:digital-identity-wallet
   - urn:ngm:class:data-sovereignty
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:09:53Z"}
 ---
 
 # Healthcare Records
 
-Blockchain-based electronic health record systems that employ immutable distributed ledgers, smart contracts for consent management, and cryptographic security to enable secure patient data sharing across healthcare providers. These systems give patients controlled access to their own records whilst maintaining HIPAA and GDPR compliance through hybrid on-chain/off-chain architectures integrating HL7 FHIR standards.
+Healthcare records on blockchain are patient health data systems that use a shared, tamper-evident ledger to coordinate access permissions, consent and audit evidence across providers, insurers and researchers. The clinical content normally stays in conventional, encrypted off-chain stores, while the ledger holds hashes, pointers and policy state. The approach aims to reduce record fragmentation and give patients control, but it must be reconciled with data-protection law and legacy electronic health record platforms.

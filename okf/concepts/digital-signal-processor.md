@@ -23,7 +23,7 @@ uses:
 supports:
   - urn:ngm:class:audio-codec
   - urn:ngm:class:spatial-audio
-  - urn:ngm:class:speech-recognition
+  - urn:ngm:class:automatic-speech-recognition
 partOf:
   - urn:ngm:class:audio-system
   - urn:ngm:class:embedded-system

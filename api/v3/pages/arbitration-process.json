@@ -55,10 +55,6 @@
         "label": "Smart Contract Enforcement"
       },
       {
-        "id": "urn:ngm:class:dispute-resolution",
-        "label": "Cross-Border Dispute Resolution"
-      },
-      {
         "id": "urn:ngm:class:confidential-proceedings",
         "label": "Confidential Proceedings"
       }
@@ -195,8 +191,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",
@@ -380,8 +376,8 @@
   ],
   "backlinks": [
     {
-      "slug": "dispute-resolution-mechanism",
-      "label": "Dispute Resolution Mechanism"
+      "slug": "dispute-resolution",
+      "label": "Dispute Resolution"
     }
   ],
   "reviewBinding": {

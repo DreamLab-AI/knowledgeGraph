@@ -111,12 +111,12 @@
   },
   "sources": [
     {
-      "id": "reference",
+      "id": "1",
       "rel": "reference",
       "resource": "https://gssc.esa.int/navipedia/index.php?title=Positioning_Error"
     },
     {
-      "id": "reference",
+      "id": "s2",
       "rel": "reference",
       "resource": "https://gssc.esa.int/navipedia/index.php/Code_Based_Positioning_(SPS)"
     }

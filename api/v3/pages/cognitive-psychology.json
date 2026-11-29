@@ -4,18 +4,18 @@
   "slug": "cognitive-psychology",
   "public": true,
   "classIri": "urn:ngm:class:cognitive-psychology",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Cognitive psychology is the scientific discipline that investigates the internal mental processes underlying intelligent behaviour, including perception, attention, memory, language, problem-solving, reasoning, and decision-making, treating the mind as an information-processing system and using controlled experiments, computational models, and neuroimaging to reveal its representations and operations.",
+  "definition": "Cognitive psychology is the branch of [[Psychology]] that studies internal mental processes such as perception, attention, memory, language, reasoning and decision-making. It treats the mind as a system that acquires, represents and transforms information, and tests theories of that system through controlled behavioural experiments, computational models and, increasingly, brain imaging. It arose in the 1950s as an alternative to behaviourism.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:cognitive-science",
@@ -116,10 +116,6 @@
         "label": "User Experience Design"
       },
       {
-        "id": "urn:ngm:class:intelligent-tutoring-system",
-        "label": "Intelligent Tutoring System"
-      },
-      {
         "id": "urn:ngm:class:cognitive-rehabilitation",
         "label": "Cognitive Rehabilitation"
       },
@@ -193,20 +189,12 @@
         "label": "Reaction Time Methods"
       },
       {
-        "id": "urn:ngm:class:reaction-time-methods",
-        "label": "Reaction Time Methods"
-      },
-      {
         "id": "urn:ngm:class:signal-detection-theory",
         "label": "Signal Detection Theory"
       },
       {
         "id": "urn:ngm:class:eye-tracking",
         "label": "Eye Tracking"
-      },
-      {
-        "id": "urn:ngm:class:dual-task-paradigm",
-        "label": "Dual Task Paradigm"
       }
     ],
     "supports": [
@@ -284,8 +272,8 @@
         "label": "Cognitive AI"
       },
       {
-        "id": "urn:ngm:class:knowledge-graphs",
-        "label": "Knowledge Graphs"
+        "id": "urn:ngm:class:knowledge-graph",
+        "label": "Knowledge Graph"
       },
       {
         "id": "urn:ngm:class:information-theory",
@@ -438,8 +426,8 @@
         "label": "Information Processing"
       },
       {
-        "id": "urn:ngm:class:knowledge-graphs",
-        "label": "Knowledge Graphs"
+        "id": "urn:ngm:class:knowledge-graph",
+        "label": "Knowledge Graph"
       },
       {
         "id": "urn:ngm:class:large-language-model",
@@ -452,8 +440,8 @@
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:brain-computer-interface",
-        "label": "Brain Computer Interface"
+        "id": "urn:ngm:class:brain-computer-interfaces",
+        "label": "Brain Computer Interfaces"
       },
       {
         "id": "urn:ngm:class:computational-modelling",
@@ -589,6 +577,10 @@
   ],
   "backlinks": [
     {
+      "slug": "behavioural-science",
+      "label": "Behavioural Science"
+    },
+    {
       "slug": "behaviourism",
       "label": "Behaviourism"
     },
@@ -613,13 +605,118 @@
       "label": "History and Path to AGI"
     },
     {
+      "slug": "linguistics",
+      "label": "Linguistics"
+    },
+    {
       "slug": "product-design",
       "label": "Product Design"
+    },
+    {
+      "slug": "situated-cognition",
+      "label": "Situated Cognition"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://psycnet.apa.org/doiLanding?doi=10.1037/h0043158"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/0010-0285(80)90005-5"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.cell.com/trends/cognitive-sciences/fulltext/S1364-6613(00)01538-2"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.cambridge.org/core/journals/behavioral-and-brain-sciences/article/magical-number-4-in-shortterm-memory/44023F1147D4A1D44BDC0AD226838496"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/S0022-5371(72)80001-X"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1037/0033-295X.82.6.407"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1126/science.185.4157.1124"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1207/s15516709cog1202_4"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.cell.com/trends/cognitive-sciences/fulltext/S1364-6613(06)00134-3"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://psycnet.apa.org/record/1996-06995-004"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://psycnet.apa.org/record/2006-05194-012"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1037/0033-2909.132.3.354"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.pnas.org/doi/full/10.1073/pnas.2218523120"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41562-024-01882-z"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41586-025-09215-4"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://files.osf.io/v1/resources/v9w37_v3/providers/osfstorage/686b78092d05f84f63c60afb?format=pdf&action=download&direct&version=1"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/aaai.70116"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.mdpi.com/2075-4698/15/1/6"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.science.org/doi/pdf/10.1126/science.aac4716"
+    }
+  ]
 }

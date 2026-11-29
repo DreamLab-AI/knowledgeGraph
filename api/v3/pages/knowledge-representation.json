@@ -20,10 +20,6 @@
     {
       "id": "urn:ngm:class:ai-research-area",
       "label": "AI Research Area"
-    },
-    {
-      "id": "urn:ngm:class:owl-thing",
-      "label": "owl:Thing"
     }
   ],
   "entityType": "Class",
@@ -303,6 +299,10 @@
       "label": "Agent Memory"
     },
     {
+      "slug": "answer-set-programming",
+      "label": "Answer Set Programming"
+    },
+    {
       "slug": "artificial-intelligence-core",
       "label": "Artificial Intelligence Core"
     },
@@ -407,6 +407,10 @@
       "label": "Domain Ontology"
     },
     {
+      "slug": "etsi-isg-eni",
+      "label": "ETSI ISG ENI"
+    },
+    {
       "slug": "expert-systems",
       "label": "Expert Systems"
     },
@@ -419,16 +423,12 @@
       "label": "Intelligent Virtual Entity"
     },
     {
-      "slug": "knowledge-graphing",
-      "label": "Knowledge Graphing"
+      "slug": "knowledge-graph",
+      "label": "Knowledge Graph"
     },
     {
       "slug": "knowledge-graphing",
       "label": "Knowledge Graphing"
-    },
-    {
-      "slug": "knowledge-graphs",
-      "label": "Knowledge Graphs"
     },
     {
       "slug": "logic",
@@ -457,6 +457,10 @@
     {
       "slug": "semantic-reasoning-engine",
       "label": "Semantic Reasoning Engine"
+    },
+    {
+      "slug": "situated-cognition",
+      "label": "Situated Cognition"
     },
     {
       "slug": "task-planning",

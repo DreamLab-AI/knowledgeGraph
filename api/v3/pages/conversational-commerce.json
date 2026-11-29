@@ -39,10 +39,6 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:advertising",
-        "label": "Advertising"
-      },
-      {
         "id": "urn:ngm:class:digital-marketing",
         "label": "Digital Marketing"
       },
@@ -315,8 +311,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -355,7 +351,12 @@
     ]
   },
   "wikilinks": [],
-  "backlinks": [],
+  "backlinks": [
+    {
+      "slug": "form-based-interface",
+      "label": "Form-Based Interface"
+    }
+  ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,

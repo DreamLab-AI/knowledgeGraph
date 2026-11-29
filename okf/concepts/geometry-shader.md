@@ -13,7 +13,7 @@ hasPart:
   - urn:ngm:class:graphics-pipeline
 requires:
   - urn:ngm:class:gpu-computing
-  - urn:ngm:class:graphics-processing-unit
+  - urn:ngm:class:gpu
 enables:
   - urn:ngm:class:level-of-detail
   - urn:ngm:class:particle-system

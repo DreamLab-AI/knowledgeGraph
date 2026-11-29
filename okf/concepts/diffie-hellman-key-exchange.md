@@ -16,7 +16,7 @@ enables:
   - urn:ngm:class:perfect-forward-secrecy
   - urn:ngm:class:secure-channel
 dependsOn:
-  - urn:ngm:class:asymmetric-cryptography
+  - urn:ngm:class:asymmetric-encryption
 implements:
   - urn:ngm:class:key-agreement
 contrastsWith:

@@ -75,8 +75,8 @@
     "dependsOn": [],
     "implements": [
       {
-        "id": "urn:ngm:class:iso-31000-risk-management",
-        "label": "ISO 31000 Risk Management"
+        "id": "urn:ngm:class:iso-31000",
+        "label": "ISO 31000"
       },
       {
         "id": "urn:ngm:class:nist-cybersecurity-framework",
@@ -102,8 +102,8 @@
     "supports": [],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:iso-31000-risk-management",
-        "label": "ISO 31000 Risk Management"
+        "id": "urn:ngm:class:iso-31000",
+        "label": "ISO 31000"
       },
       {
         "id": "urn:ngm:class:nist-sp-800-30",
@@ -273,8 +273,8 @@
         "label": "Audit Finding"
       },
       {
-        "id": "urn:ngm:class:audit-log",
-        "label": "Audit Log"
+        "id": "urn:ngm:class:audit-logging",
+        "label": "Audit Logging"
       },
       {
         "id": "urn:ngm:class:audit-mechanism",
@@ -295,10 +295,6 @@
         "label": "Data Governance"
       },
       {
-        "id": "urn:ngm:class:threat-model",
-        "label": "Threat Model"
-      },
-      {
         "id": "urn:ngm:class:documentation",
         "label": "Documentation"
       },
@@ -313,6 +309,10 @@
       {
         "id": "urn:ngm:class:professional-judgement",
         "label": "Professional Judgement"
+      },
+      {
+        "id": "urn:ngm:class:policy-management",
+        "label": "Policy Management"
       }
     ],
     "enables": [
@@ -397,10 +397,6 @@
         "label": "Fault Tree Analysis"
       },
       {
-        "id": "urn:ngm:class:iso-31000",
-        "label": "ISO 31000"
-      },
-      {
         "id": "urn:ngm:class:mitre-atlas",
         "label": "MITRE ATLAS"
       },
@@ -415,6 +411,10 @@
       {
         "id": "urn:ngm:class:eu-ai-act",
         "label": "EU AI Act"
+      },
+      {
+        "id": "urn:ngm:class:gdpr",
+        "label": "GDPR"
       }
     ],
     "contrastsWith": [
@@ -567,12 +567,8 @@
         "label": "FCA PS21/3"
       },
       {
-        "id": "urn:ngm:class:fsb",
-        "label": "FSB"
-      },
-      {
-        "id": "urn:ngm:class:iso-31000",
-        "label": "ISO 31000"
+        "id": "urn:ngm:class:financial-stability-board",
+        "label": "Financial Stability Board"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -585,6 +581,10 @@
       {
         "id": "urn:ngm:class:international-standards-on-auditing",
         "label": "International Standards on Auditing"
+      },
+      {
+        "id": "urn:ngm:class:iso-27001",
+        "label": "ISO 27001"
       }
     ],
     "partOf": [
@@ -607,8 +607,8 @@
         "label": "AI Liability"
       },
       {
-        "id": "urn:ngm:class:ai-risks",
-        "label": "AI Risks"
+        "id": "urn:ngm:class:ai-risk",
+        "label": "AI Risk"
       },
       {
         "id": "urn:ngm:class:bias-in-large-language-models",
@@ -639,8 +639,8 @@
   "wikilinks": [],
   "backlinks": [
     {
-      "slug": "ai-risks",
-      "label": "AI Risks"
+      "slug": "ai-risk",
+      "label": "AI Risk"
     },
     {
       "slug": "cybersecurity-risk-management",

@@ -9,7 +9,6 @@ maturity: established
 quality: 0.6
 is-a:
   - urn:ngm:class:economics
-  - urn:ngm:class:economics-domain
 requires:
   - urn:ngm:class:order-book
 enables:

@@ -18,9 +18,8 @@ implements:
   - urn:ngm:class:consensus-protocol
   - urn:ngm:class:ethereum-smart-contract-platform-virtual-machine
   - urn:ngm:class:proof-of-authority
-  - urn:ngm:class:practical-byzantine-fault-tolerance
+  - urn:ngm:class:pbft
   - urn:ngm:class:json-data-interchange-format-rpc
-  - urn:ngm:class:consensus-protocol
 contrastsWith:
   - urn:ngm:class:hyperledger-fabric
 bridgesTo:
@@ -38,8 +37,7 @@ standardizedBy:
   - urn:ngm:class:hyperledger-foundation
 partOf:
   - urn:ngm:class:hyperledger-foundation
-  - urn:ngm:class:enterprise-blockchain-architecture
-  - urn:ngm:class:hyperledger-foundation
+  - urn:ngm:class:enterprise-blockchain
 relatedTo:
   - urn:ngm:class:blockchain
   - urn:ngm:class:enterprise-blockchain

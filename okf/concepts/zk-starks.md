@@ -14,7 +14,7 @@ enables:
   - urn:ngm:class:privacy-preserving-blockchain
   - urn:ngm:class:blockchain-scalability
 contrastsWith:
-  - urn:ngm:class:smart-contracts
+  - urn:ngm:class:smart-contract
 uses:
   - urn:ngm:class:elliptic-curve-cryptography
 partOf:

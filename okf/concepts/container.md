@@ -3,8 +3,8 @@ okf_version: "0.2"
 type: Class
 title: Container
 resource: urn:ngm:class:container
-domain: ai
-description: A container is a lightweight, isolated runtime package that bundles an application together with its dependencies, libraries and configuration so it runs consistently across environments. Containers share the host operating system kernel while using namespaces and control groups for isolation, making them far more efficient than full virtual machines. They are the standard unit of deployment for m
+domain: artificial-intelligence
+description: A container is an isolated, packaged process, or group of processes, that runs an application together with its libraries and configuration on a shared host operating system kernel. Isolation comes from kernel features, chiefly namespaces for what a process can see and control groups for what it can consume, rather than from a hypervisor. Containers start quickly, use little memory and are built f
 maturity: mature
 quality: 0
 is-a:
@@ -23,7 +23,6 @@ requires:
   - urn:ngm:class:containerisation
   - urn:ngm:class:resource-isolation
   - urn:ngm:class:linux-kernel
-  - urn:ngm:class:containerisation
   - urn:ngm:class:open-container-initiative
 enables:
   - urn:ngm:class:microservices
@@ -50,14 +49,11 @@ contrastsWith:
   - urn:ngm:class:virtualisation
   - urn:ngm:class:web-assembly
   - urn:ngm:class:serverless
-  - urn:ngm:class:virtualisation
 uses:
   - urn:ngm:class:cgroups
   - urn:ngm:class:namespace
   - urn:ngm:class:open-container-initiative
   - urn:ngm:class:ebpf
-  - urn:ngm:class:control-groups
-  - urn:ngm:class:namespace
   - urn:ngm:class:linux-kernel
   - urn:ngm:class:docker-containerisation-platform
 supports:
@@ -67,7 +63,7 @@ supports:
   - urn:ngm:class:platform-engineering
   - urn:ngm:class:gitops
   - urn:ngm:class:distributed-system
-  - urn:ngm:class:microservices-architecture
+  - urn:ngm:class:microservices
 standardizedBy:
   - urn:ngm:class:open-container-initiative
   - urn:ngm:class:cloud-native-computing-foundation
@@ -89,9 +85,9 @@ relatedTo:
   - urn:ngm:class:cloud-native-computing-foundation
   - urn:ngm:class:digital-twin
   - urn:ngm:class:financial-technology
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:47:38Z"}
 ---
 
 # Container
 
-A container is a lightweight, isolated runtime package that bundles an application together with its dependencies, libraries and configuration so it runs consistently across environments. Containers share the host operating system kernel while using namespaces and control groups for isolation, making them far more efficient than full virtual machines. They are the standard unit of deployment for machine-learning services and microservices.
+A container is an isolated, packaged process, or group of processes, that runs an application together with its libraries and configuration on a shared host operating system kernel. Isolation comes from kernel features, chiefly namespaces for what a process can see and control groups for what it can consume, rather than from a hypervisor. Containers start quickly, use little memory and are built from standardised images, which makes them the usual unit of deployment for cloud services and machine-learning workloads.

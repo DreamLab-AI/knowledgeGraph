@@ -17,7 +17,7 @@ hasPart:
   - urn:ngm:class:data-protection-regulation
   - urn:ngm:class:ai-regulation
   - urn:ngm:class:gdpr-compliance
-  - urn:ngm:class:intellectual-property-rights-framework
+  - urn:ngm:class:intellectual-property-rights
   - urn:ngm:class:risk-management
 enables:
   - urn:ngm:class:compliance-verification

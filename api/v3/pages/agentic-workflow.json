@@ -4,18 +4,18 @@
   "slug": "agentic-workflow",
   "public": true,
   "classIri": "urn:ngm:class:agentic-workflow",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "An agentic workflow is a structured, iterative execution pattern in which an AI agent autonomously plans actions, invokes external tools or APIs, observes results, and revises its approach through successive reasoning cycles until a goal condition is satisfied or a stopping criterion is met. Unlike single-pass inference, agentic workflows employ persistent memory, branching logic, and multi-step planning that may span many inference calls and involve specialised sub-agents coordinated by an orchestrator. The pattern relies on large language model capabilities \u2014 tool use, function calling, long-context reasoning \u2014 and is the architectural basis for systems such as AutoGPT, LangGraph, CrewAI, OpenAI Agents SDK, and Anthropic's Claude toolset. Agentic workflows introduce novel safety and reliability challenges including error compounding, prompt injection via tool outputs, and the need for human-in-the-loop checkpoints in high-stakes deployments.",
+  "definition": "An agentic workflow is an execution pattern in which a language-model-driven system pursues a goal over many steps, choosing its own actions, calling external tools, observing the results and revising its plan until a stopping condition is met. It differs from a single model call, which answers once, and from a fixed pipeline, whose sequence is written in advance. Control passes between model reasoning, tool execution, memory and, where the stakes warrant it, human approval.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:workflow-automation",
@@ -72,8 +72,8 @@
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:task-planning",
@@ -92,8 +92,8 @@
         "label": "AI Research Assistant"
       },
       {
-        "id": "urn:ngm:class:multi-agent-systems",
-        "label": "Multi-Agent Systems"
+        "id": "urn:ngm:class:multi-agent-system",
+        "label": "Multi-Agent System"
       },
       {
         "id": "urn:ngm:class:autonomous-agent",
@@ -116,10 +116,6 @@
       {
         "id": "urn:ngm:class:api-integration",
         "label": "API Integration"
-      },
-      {
-        "id": "urn:ngm:class:inference",
-        "label": "LLM Inference"
       },
       {
         "id": "urn:ngm:class:foundation-model",
@@ -249,7 +245,7 @@
         "label": "Agentic AI"
       },
       {
-        "id": "urn:ngm:class:multi-agent-systems",
+        "id": "urn:ngm:class:multi-agent-system",
         "label": "Multi-Agent Systems"
       },
       {
@@ -541,8 +537,8 @@
       "label": "Agentic AI"
     },
     {
-      "slug": "ai-agent-system",
-      "label": "AI Agent System"
+      "slug": "ai-agent",
+      "label": "AI Agent"
     },
     {
       "slug": "tool-use",
@@ -567,10 +563,6 @@
     {
       "slug": "re-act-pattern",
       "label": "ReAct Pattern"
-    },
-    {
-      "slug": "multi-agent-systems",
-      "label": "Multi-Agent Systems"
     },
     {
       "slug": "agent-frameworks",
@@ -719,10 +711,6 @@
   ],
   "backlinks": [
     {
-      "slug": "a2-a-protocol",
-      "label": "A2A Protocol"
-    },
-    {
       "slug": "ai-model",
       "label": "AI Model"
     },
@@ -771,8 +759,12 @@
       "label": "Agent-to-Agent Protocol"
     },
     {
-      "slug": "agent2-agent-protocol-google-2025",
-      "label": "Agent2Agent Protocol (Google 2025)"
+      "slug": "agent",
+      "label": "Agent"
+    },
+    {
+      "slug": "agent2-agent-protocol",
+      "label": "Agent2Agent Protocol"
     },
     {
       "slug": "agentic-ai",
@@ -781,10 +773,6 @@
     {
       "slug": "agentic-rag",
       "label": "Agentic RAG"
-    },
-    {
-      "slug": "agents",
-      "label": "Agents"
     },
     {
       "slug": "answer-ai",
@@ -847,8 +835,16 @@
       "label": "Customer Support"
     },
     {
-      "slug": "llm-application-frameworks",
-      "label": "LLM Application Frameworks"
+      "slug": "inference-orchestration-system",
+      "label": "Inference Orchestration System"
+    },
+    {
+      "slug": "knowledge-work-augmentation",
+      "label": "Knowledge Work Augmentation"
+    },
+    {
+      "slug": "llm-application-framework",
+      "label": "LLM Application Framework"
     },
     {
       "slug": "lang-graph",
@@ -879,8 +875,24 @@
       "label": "Retry with Backoff"
     },
     {
+      "slug": "swe-bench",
+      "label": "SWE-bench"
+    },
+    {
+      "slug": "self-reflection",
+      "label": "Self-Reflection"
+    },
+    {
       "slug": "single-turn-inference",
       "label": "Single-Turn Inference"
+    },
+    {
+      "slug": "static-inference-pipeline",
+      "label": "Static Inference Pipeline"
+    },
+    {
+      "slug": "supervised-automation",
+      "label": "Supervised Automation"
     },
     {
       "slug": "tool-call-loop",
@@ -891,5 +903,172 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.anthropic.com/research/building-effective-agents"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2210.03629"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2201.11903"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2302.04761"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2211.10435"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2305.10601"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2303.11366"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2305.16291"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2304.03442"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2308.00352"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2305.14325"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2405.15793"
+    },
+    {
+      "id": "13",
+      "rel": "standard",
+      "resource": "https://modelcontextprotocol.io/specification/latest"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://blog.modelcontextprotocol.io/posts/2026-07-28/"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://blog.modelcontextprotocol.io/posts/2025-12-09-mcp-joins-agentic-ai-foundation/"
+    },
+    {
+      "id": "16",
+      "rel": "standard",
+      "resource": "https://a2a-protocol.org/latest/specification/"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://openai.github.io/openai-agents-python/"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://google.github.io/adk-docs/"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://learn.microsoft.com/en-us/agent-framework/"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://docs.langchain.com/oss/python/langgraph/"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2310.06770"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2307.13854"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2311.12983"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2406.12045"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2308.03688"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2302.12173"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2309.15817"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2406.13352"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://owasp.org/www-project-top-10-for-large-language-model-applications/"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027"
+    },
+    {
+      "id": "31",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "32",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/guidelines-gpai-providers"
+    },
+    {
+      "id": "33",
+      "rel": "standard",
+      "resource": "https://doi.org/10.6028/NIST.AI.600-1"
+    }
+  ]
 }

@@ -3,8 +3,8 @@ okf_version: "0.2"
 type: Class
 title: Enterprise AI Adoption
 resource: urn:ngm:class:enterprise-ai-adoption
-domain: ai
-description: "Enterprise AI adoption is the organisational process of integrating artificial-intelligence capabilities into business operations, products, and decision-making at scale. It spans strategy, data readiness, platform selection, governance, change management, and measurement of return on investment. Successful adoption depends as much on workflow redesign, skills, and executive sponsorship as on the "
+domain: artificial-intelligence
+description: "Enterprise AI adoption is the organisational process of moving artificial-intelligence systems, from predictive models to generative assistants and autonomous agents, out of experiments and into the routine operations, products and decisions of a business. It covers strategy, data preparation, platform choice, governance, workforce change and the measurement of returns, and its outcomes depend at "
 maturity: emerging
 quality: 0.72
 is-a:
@@ -39,7 +39,7 @@ implements:
   - urn:ngm:class:retrieval-augmented-generation
   - urn:ngm:class:foundation-model
   - urn:ngm:class:large-language-model
-  - urn:ngm:class:ai-agents
+  - urn:ngm:class:ai-agent
 contrastsWith:
   - urn:ngm:class:consumer-ai
   - urn:ngm:class:research-ai
@@ -57,17 +57,16 @@ supports:
 standardizedBy:
   - urn:ngm:class:eu-ai-act
   - urn:ngm:class:nist-ai-risk-management-framework
-  - urn:ngm:class:iso-42001
+  - urn:ngm:class:iso-iec-42001
 relatedTo:
   - urn:ngm:class:ai-companies
   - urn:ngm:class:machine-learning-discipline-platform
   - urn:ngm:class:enterprise-resource-planning
   - urn:ngm:class:institutional-adoption
   - urn:ngm:class:ai-governance-framework
-  - urn:ngm:class:technology-adoption
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:23:26Z"}
 ---
 
 # Enterprise AI Adoption
 
-Enterprise AI adoption is the organisational process of integrating artificial-intelligence capabilities into business operations, products, and decision-making at scale. It spans strategy, data readiness, platform selection, governance, change management, and measurement of return on investment. Successful adoption depends as much on workflow redesign, skills, and executive sponsorship as on the underlying models.
+Enterprise AI adoption is the organisational process of moving artificial-intelligence systems, from predictive models to generative assistants and autonomous agents, out of experiments and into the routine operations, products and decisions of a business. It covers strategy, data preparation, platform choice, governance, workforce change and the measurement of returns, and its outcomes depend at least as much on workflow redesign and sponsorship as on model capability.

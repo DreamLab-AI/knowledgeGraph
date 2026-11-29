@@ -12,7 +12,7 @@ is-a:
 hasPart:
   - urn:ngm:class:text-classification
   - urn:ngm:class:machine-translation
-  - urn:ngm:class:speech-recognition
+  - urn:ngm:class:automatic-speech-recognition
   - urn:ngm:class:coreference-resolution
 requires:
   - urn:ngm:class:training-data
@@ -32,12 +32,12 @@ contrastsWith:
   - urn:ngm:class:symbolic-ai
   - urn:ngm:class:rule-based-systems
 bridgesTo:
-  - urn:ngm:class:knowledge-graphs
+  - urn:ngm:class:knowledge-graph
   - urn:ngm:class:multimodal-ai-architecture-ai
 uses:
   - urn:ngm:class:transformer-architecture
   - urn:ngm:class:attention-mechanism
-  - urn:ngm:class:word-embeddings
+  - urn:ngm:class:word-embedding
   - urn:ngm:class:recurrent-neural-network
   - urn:ngm:class:transfer-learning
 relatedTo:

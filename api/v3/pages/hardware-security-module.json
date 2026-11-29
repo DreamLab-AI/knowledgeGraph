@@ -115,20 +115,12 @@
         "label": "Symmetric Key Cryptography"
       },
       {
-        "id": "urn:ngm:class:asymmetric-cryptography",
+        "id": "urn:ngm:class:asymmetric-encryption",
         "label": "Asymmetric Key Cryptography"
       },
       {
         "id": "urn:ngm:class:pkcs",
         "label": "PKCS"
-      },
-      {
-        "id": "urn:ngm:class:symmetric-encryption",
-        "label": "Symmetric Key Cryptography"
-      },
-      {
-        "id": "urn:ngm:class:asymmetric-cryptography",
-        "label": "Asymmetric Key Cryptography"
       }
     ],
     "supports": [],
@@ -140,10 +132,6 @@
       {
         "id": "urn:ngm:class:pci-dss",
         "label": "PCI-DSS"
-      },
-      {
-        "id": "urn:ngm:class:fips-140-3",
-        "label": "FIPS 140"
       },
       {
         "id": "urn:ngm:class:common-criteria",
@@ -163,10 +151,6 @@
       {
         "id": "urn:ngm:class:secure-element",
         "label": "Secure Element"
-      },
-      {
-        "id": "urn:ngm:class:key-management",
-        "label": "Cloud Key Management Service"
       },
       {
         "id": "urn:ngm:class:key-management",
@@ -271,6 +255,10 @@
         "label": "Distributed Collaboration"
       },
       {
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
+      },
+      {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
       },
@@ -279,16 +267,12 @@
         "label": "Spatial Computing"
       },
       {
+        "id": "urn:ngm:class:technology-ecosystem",
+        "label": "Technology Ecosystem"
+      },
+      {
         "id": "urn:ngm:class:autonomous-system",
         "label": "Autonomous System"
-      },
-      {
-        "id": "urn:ngm:class:decision-support",
-        "label": "Decision Support"
-      },
-      {
-        "id": "urn:ngm:class:intelligent-automation",
-        "label": "Intelligent Automation"
       }
     ],
     "contrastsWith": [
@@ -331,6 +315,10 @@
       {
         "id": "urn:ngm:class:digital-certificate",
         "label": "Digital Certificate"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -353,8 +341,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -379,16 +367,16 @@
         "label": "Edge Computing"
       },
       {
-        "id": "urn:ngm:class:microservices",
-        "label": "Microservices"
+        "id": "urn:ngm:class:infra-computing-and-cloud",
+        "label": "Computing and Cloud"
       },
       {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
+        "id": "urn:ngm:class:infrastructure-as-code",
+        "label": "Infrastructure as Code"
       },
       {
-        "id": "urn:ngm:class:ai-technique",
-        "label": "AI Technique"
+        "id": "urn:ngm:class:kubernetes",
+        "label": "Kubernetes"
       }
     ]
   },
@@ -401,6 +389,10 @@
     {
       "slug": "consortium-blockchain",
       "label": "Consortium Blockchain"
+    },
+    {
+      "slug": "credential-management",
+      "label": "Credential Management"
     },
     {
       "slug": "cryptography-security-and-privacy",
@@ -423,8 +415,8 @@
       "label": "Hardware Security"
     },
     {
-      "slug": "identity-management-system",
-      "label": "Identity Management System"
+      "slug": "identity-management",
+      "label": "Identity Management"
     },
     {
       "slug": "identity-provider",

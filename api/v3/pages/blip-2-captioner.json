@@ -4,26 +4,26 @@
   "slug": "blip-2-captioner",
   "public": true,
   "classIri": "urn:ngm:class:blip-2-captioner",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "BLIP-2 is a vision-language model that bridges a frozen image encoder and a frozen large language model with a lightweight Querying Transformer (Q-Former), and a BLIP-2 captioner uses this model to generate natural-language descriptions of images. It produces high-quality captions efficiently because only the Q-Former is trained, leaving the heavy backbones fixed. Such captioners are commonly used to auto-label image datasets for training diffusion models and fine-tuning pipelines.",
+  "definition": "A BLIP-2 captioner is an image-to-text system built on BLIP-2, the vision-language model from Salesforce Research that connects a frozen image encoder to a frozen large language model through a small trainable Querying Transformer (Q-Former). Given an image and an optional text prompt, it generates a description or an answer. Because only the bridge is trained, the approach reuses existing pretrained models at a fraction of the cost of end-to-end multimodal pre-training.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:computer-vision",
       "label": "Computer Vision"
     },
     {
-      "id": "urn:ngm:class:multimodal-ai-architecture",
-      "label": "Multimodal AI Architecture"
+      "id": "urn:ngm:class:multimodal-ai-architecture-ai",
+      "label": "Multimodal AI"
     },
     {
       "id": "urn:ngm:class:multimodal-ai-architecture-learning",
@@ -231,16 +231,16 @@
         "label": "KOHYA Dreambooth and similar"
       },
       {
-        "id": "urn:ngm:class:lo-ra-fine-tuning",
-        "label": "LoRA Fine-Tuning"
+        "id": "urn:ngm:class:low-rank-adaptation",
+        "label": "Low-Rank Adaptation"
       },
       {
         "id": "urn:ngm:class:lo-ra-do-ra-etc",
-        "label": "LoRA DoRA etc"
+        "label": "Low-Rank Adaptation Variants"
       },
       {
-        "id": "urn:ngm:class:diffusion-models",
-        "label": "Diffusion Models"
+        "id": "urn:ngm:class:diffusion-model",
+        "label": "Diffusion Model"
       },
       {
         "id": "urn:ngm:class:diffusion-transformer",
@@ -276,7 +276,7 @@
         "label": "Stable Diffusion"
       },
       {
-        "id": "urn:ngm:class:lo-ra-fine-tuning",
+        "id": "urn:ngm:class:low-rank-adaptation",
         "label": "LoRA Fine-Tuning"
       },
       {
@@ -292,16 +292,8 @@
         "label": "Gemini Multimodal Language Model"
       },
       {
-        "id": "urn:ngm:class:multimodal-ai-architecture",
-        "label": "Multimodal AI Architecture"
-      },
-      {
         "id": "urn:ngm:class:multimodal-ai-architecture-reasoning",
         "label": "Multimodal Reasoning"
-      },
-      {
-        "id": "urn:ngm:class:multimodal-ai-architecture-learning",
-        "label": "Multimodal Learning"
       },
       {
         "id": "urn:ngm:class:cross-modal-retrieval",
@@ -311,16 +303,6 @@
   },
   "inferredSuperClasses": [
     {
-      "id": "urn:ngm:class:ai-machine-learning",
-      "label": "Ai Machine Learning",
-      "slug": "ai-machine-learning"
-    },
-    {
-      "id": "urn:ngm:class:ai-model-architecture",
-      "label": "AI Model Architecture",
-      "slug": "ai-model-architecture"
-    },
-    {
       "id": "urn:ngm:class:ai-research-area",
       "label": "AI Research Area",
       "slug": "ai-research-area"
@@ -329,6 +311,21 @@
       "id": "urn:ngm:class:artificial-intelligence",
       "label": "Artificial Intelligence",
       "slug": "artificial-intelligence"
+    },
+    {
+      "id": "urn:ngm:class:machine-learning",
+      "label": "Machine Learning",
+      "slug": "machine-learning"
+    },
+    {
+      "id": "urn:ngm:class:ai-technique",
+      "label": "AI Technique",
+      "slug": "ai-technique"
+    },
+    {
+      "id": "urn:ngm:class:artificial-intelligence-core",
+      "label": "Artificial Intelligence Core",
+      "slug": "artificial-intelligence-core"
     }
   ],
   "inheritedRelations": {
@@ -354,16 +351,16 @@
         "label": "Semantic Segmentation"
       },
       {
-        "id": "urn:ngm:class:cross-attention",
-        "label": "Cross-Attention Fusion"
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       },
       {
-        "id": "urn:ngm:class:cross-modal-conditioning",
-        "label": "Cross-Modal Conditioning"
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
       },
       {
-        "id": "urn:ngm:class:modality-specific-encoder",
-        "label": "Modality-Specific Encoder"
+        "id": "urn:ngm:class:multimodal-ai-architecture-understanding",
+        "label": "Multimodal Understanding"
       }
     ],
     "requires": [
@@ -422,16 +419,16 @@
         "label": "Surveillance Systems"
       },
       {
+        "id": "urn:ngm:class:generative-ai",
+        "label": "Generative AI"
+      },
+      {
         "id": "urn:ngm:class:image-generation",
         "label": "Image Generation"
       },
       {
-        "id": "urn:ngm:class:text-to-speech",
-        "label": "Text-to-Speech"
-      },
-      {
-        "id": "urn:ngm:class:text-to-image-generation",
-        "label": "Text-to-Image Generation"
+        "id": "urn:ngm:class:text-to-image",
+        "label": "Text-to-Image"
       }
     ],
     "dependsOn": [
@@ -446,18 +443,78 @@
       {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Networks"
+      },
+      {
+        "id": "urn:ngm:class:data-pipeline",
+        "label": "Data Pipeline"
+      },
+      {
+        "id": "urn:ngm:class:feature-engineering",
+        "label": "Feature Engineering"
+      },
+      {
+        "id": "urn:ngm:class:active-learning",
+        "label": "Active Learning"
+      },
+      {
+        "id": "urn:ngm:class:gpu-compute",
+        "label": "GPU Compute"
+      },
+      {
+        "id": "urn:ngm:class:probability-theory",
+        "label": "Probability Theory"
       }
     ],
     "implements": [
       {
         "id": "urn:ngm:class:multimodal-model",
         "label": "Multimodal Model"
+      },
+      {
+        "id": "urn:ngm:class:active-learning",
+        "label": "Active Learning"
+      },
+      {
+        "id": "urn:ngm:class:attention-mechanism",
+        "label": "Attention Mechanism"
+      },
+      {
+        "id": "urn:ngm:class:backpropagation",
+        "label": "Backpropagation"
+      },
+      {
+        "id": "urn:ngm:class:bayesian-inference",
+        "label": "Bayesian Inference"
+      },
+      {
+        "id": "urn:ngm:class:continual-learning",
+        "label": "Continual Learning"
+      },
+      {
+        "id": "urn:ngm:class:data-driven-learning",
+        "label": "Data-Driven Learning"
+      },
+      {
+        "id": "urn:ngm:class:reinforcement-learning",
+        "label": "Reinforcement Learning"
       }
     ],
     "contrastsWith": [
       {
         "id": "urn:ngm:class:self-supervised-learning",
         "label": "Self-Supervised Learning"
+      },
+      {
+        "id": "urn:ngm:class:expert-systems",
+        "label": "Expert System"
+      },
+      {
+        "id": "urn:ngm:class:rule-based-systems",
+        "label": "Rule-Based System"
+      },
+      {
+        "id": "urn:ngm:class:symbolic-ai",
+        "label": "Symbolic AI"
       }
     ],
     "bridgesTo": [
@@ -474,7 +531,7 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
@@ -494,18 +551,118 @@
         "label": "Embodied AI"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:deep-learning",
+        "label": "Deep Learning"
+      },
+      {
+        "id": "urn:ngm:class:feature-extraction",
+        "label": "Feature Extraction"
+      },
+      {
+        "id": "urn:ngm:class:neural-network",
+        "label": "Neural Network"
+      },
+      {
+        "id": "urn:ngm:class:bayesian-inference",
+        "label": "Bayesian Inference"
+      },
+      {
+        "id": "urn:ngm:class:feature-engineering",
+        "label": "Feature Engineering"
+      },
+      {
+        "id": "urn:ngm:class:gradient-descent",
+        "label": "Gradient Descent"
+      },
+      {
+        "id": "urn:ngm:class:probabilistic-model",
+        "label": "Probabilistic Model"
+      },
+      {
+        "id": "urn:ngm:class:cognitive-science",
+        "label": "Cognitive Science"
+      }
+    ],
+    "supports": [
+      {
+        "id": "urn:ngm:class:decision-support",
+        "label": "Decision Support"
+      },
+      {
+        "id": "urn:ngm:class:intelligent-automation",
+        "label": "Intelligent Automation"
+      },
+      {
+        "id": "urn:ngm:class:robotics",
+        "label": "Robotics"
+      },
+      {
+        "id": "urn:ngm:class:ai-ethics",
+        "label": "AI Ethics"
+      },
+      {
+        "id": "urn:ngm:class:ai-policy",
+        "label": "AI Policy"
+      },
+      {
+        "id": "urn:ngm:class:ai-research",
+        "label": "AI Research"
+      },
+      {
+        "id": "urn:ngm:class:ai-safety-research",
+        "label": "AI Safety Research"
+      },
+      {
+        "id": "urn:ngm:class:alignment-research",
+        "label": "Alignment Research"
+      }
+    ],
+    "standardizedBy": [
+      {
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
+      },
+      {
+        "id": "urn:ngm:class:nist-ai-risk-management-framework",
+        "label": "NIST AI Risk Management Framework"
+      },
+      {
+        "id": "urn:ngm:class:alan-turing-institute",
+        "label": "Alan Turing Institute"
+      }
+    ],
+    "partOf": [
+      {
+        "id": "urn:ngm:class:artificial-intelligence",
+        "label": "Artificial Intelligence"
+      }
+    ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:diffusion-models",
-        "label": "Diffusion Models"
+        "id": "urn:ngm:class:ai-model-architecture",
+        "label": "AI Model Architecture"
       },
       {
-        "id": "urn:ngm:class:multimodal-ai-architecture-ai",
-        "label": "Multimodal AI"
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       },
       {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
+        "id": "urn:ngm:class:diffusion-model",
+        "label": "Diffusion Model"
+      },
+      {
+        "id": "urn:ngm:class:large-language-model",
+        "label": "Large Language Model"
+      },
+      {
+        "id": "urn:ngm:class:neural-network",
+        "label": "Neural Network"
+      },
+      {
+        "id": "urn:ngm:class:sensor-fusion",
+        "label": "Sensor Fusion"
       },
       {
         "id": "urn:ngm:class:foundation-model",
@@ -514,18 +671,6 @@
       {
         "id": "urn:ngm:class:grounding",
         "label": "Grounding"
-      },
-      {
-        "id": "urn:ngm:class:transfer-learning",
-        "label": "Transfer Learning"
-      },
-      {
-        "id": "urn:ngm:class:attention-mechanism",
-        "label": "Attention Mechanism"
-      },
-      {
-        "id": "urn:ngm:class:deep-learning",
-        "label": "Deep Learning"
       }
     ]
   },
@@ -535,8 +680,8 @@
       "label": "Computer Vision"
     },
     {
-      "slug": "multimodal-ai-architecture",
-      "label": "Multimodal AI Architecture"
+      "slug": "multimodal-ai-architecture-ai",
+      "label": "Multimodal AI"
     },
     {
       "slug": "large-language-model",
@@ -579,8 +724,8 @@
       "label": "Contrastive Learning"
     },
     {
-      "slug": "lora-fine-tuning",
-      "label": "LoRA Fine-Tuning"
+      "slug": "low-rank-adaptation",
+      "label": "Low-Rank Adaptation"
     },
     {
       "slug": "stable-diffusion",
@@ -591,8 +736,8 @@
       "label": "CLIP"
     },
     {
-      "slug": "lora-dora-etc",
-      "label": "LoRA DoRA etc"
+      "slug": "lo-ra-do-ra-etc",
+      "label": "Low-Rank Adaptation Variants"
     },
     {
       "slug": "multimodal-learning",
@@ -617,10 +762,6 @@
     {
       "slug": "full-fine-tuning",
       "label": "Full Fine Tuning"
-    },
-    {
-      "slug": "diffusion-models",
-      "label": "Diffusion Models"
     },
     {
       "slug": "diffusion-transformer",
@@ -653,5 +794,77 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2204.14198"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2301.12597"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2201.12086"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2103.00020"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2211.07636"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://huggingface.co/docs/transformers/en/model_doc/blip-2"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://github.com/salesforce/LAVIS"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/9a6a435e75419a836fe47ab6793623e6-Abstract.html"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2305.14720"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2106.09685"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://neurips.cc/virtual/2023/oral/73817"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2310.03744"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2502.13923"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2511.21631"
+    }
+  ]
 }

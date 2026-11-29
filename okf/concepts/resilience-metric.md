@@ -14,7 +14,7 @@ requires:
 enables:
   - urn:ngm:class:computing-infrastructure
 bridgesTo:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
 uses:
   - urn:ngm:class:anomaly-detection
   - urn:ngm:class:compliance-monitoring

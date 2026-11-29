@@ -14,23 +14,26 @@ requires:
   - urn:ngm:class:trusted-setup
   - urn:ngm:class:arithmetic-circuit
   - urn:ngm:class:bilinear-pairing
+  - urn:ngm:class:cryptography
 enables:
   - urn:ngm:class:groth-16
   - urn:ngm:class:rollup
   - urn:ngm:class:private-transaction
   - urn:ngm:class:verifiable-computation
+  - urn:ngm:class:privacy
+  - urn:ngm:class:confidential-computing
 implements:
   - urn:ngm:class:succinct-argument
   - urn:ngm:class:non-interactive-proof
 contrastsWith:
   - urn:ngm:class:zk-starks
   - urn:ngm:class:interactive-proof
-  - urn:ngm:class:zk-starks
-  - urn:ngm:class:bulletproof
+  - urn:ngm:class:bulletproofs
 bridgesTo:
   - urn:ngm:class:smart-contract
   - urn:ngm:class:decentralised-finance
   - urn:ngm:class:machine-learning-privacy
+  - urn:ngm:class:zero-knowledge-proof
 uses:
   - urn:ngm:class:polynomial-commitment
   - urn:ngm:class:fiat-shamir-heuristic
@@ -43,6 +46,10 @@ relatedTo:
   - urn:ngm:class:plonk
   - urn:ngm:class:groth-16
   - urn:ngm:class:zcash
+  - urn:ngm:class:sc-governance-and-safety
+  - urn:ngm:class:blockchain
+  - urn:ngm:class:homomorphic-encryption
+  - urn:ngm:class:identity
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

@@ -26,7 +26,7 @@ supports:
   - urn:ngm:class:eventual-consistency
 partOf:
   - urn:ngm:class:fault-tolerance
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
 relatedTo:
   - urn:ngm:class:cap-theorem
   - urn:ngm:class:eventual-consistency

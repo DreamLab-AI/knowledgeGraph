@@ -38,8 +38,6 @@ supports:
   - urn:ngm:class:erc-20
   - urn:ngm:class:erc-721
   - urn:ngm:class:hardware-wallet
-  - urn:ngm:class:erc-20
-  - urn:ngm:class:erc-721
 relatedTo:
   - urn:ngm:class:smart-contract
   - urn:ngm:class:gas-fee

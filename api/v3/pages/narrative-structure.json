@@ -41,6 +41,14 @@
       {
         "id": "urn:ngm:class:virtual-world",
         "label": "Virtual World"
+      },
+      {
+        "id": "urn:ngm:class:game-narratives",
+        "label": "Game Narratives"
+      },
+      {
+        "id": "urn:ngm:class:immersive-experience",
+        "label": "Immersive Experience"
       }
     ],
     "dependsOn": [],
@@ -51,11 +59,20 @@
       {
         "id": "urn:ngm:class:character-model",
         "label": "Character Model"
+      },
+      {
+        "id": "urn:ngm:class:game-mechanics",
+        "label": "Game Mechanics"
       }
     ],
     "supports": [],
     "standardizedBy": [],
-    "partOf": [],
+    "partOf": [
+      {
+        "id": "urn:ngm:class:game-development",
+        "label": "Game Development"
+      }
+    ],
     "relatedTo": [
       {
         "id": "urn:ngm:class:interactive-storytelling",
@@ -180,8 +197,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",
@@ -332,6 +349,10 @@
     }
   ],
   "backlinks": [
+    {
+      "slug": "narrative-arc",
+      "label": "Narrative Arc"
+    },
     {
       "slug": "narrative-theme",
       "label": "Narrative Theme"

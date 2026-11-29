@@ -4,7 +4,7 @@
   "slug": "omnichannel",
   "public": true,
   "classIri": "urn:ngm:class:omnichannel",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
@@ -484,12 +484,12 @@
         "label": "Service Blueprint"
       },
       {
-        "id": "urn:ngm:class:user-experience",
-        "label": "User Experience"
-      },
-      {
         "id": "urn:ngm:class:blockchain-as-a-service",
         "label": "Blockchain As A Service"
+      },
+      {
+        "id": "urn:ngm:class:design-thinking",
+        "label": "Design Thinking"
       }
     ]
   },

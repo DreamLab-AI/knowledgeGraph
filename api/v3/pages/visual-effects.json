@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Visual Effects (VFX) are the computational and compositing techniques used to create, simulate, or augment imagery that cannot be practically captured in-camera, spanning both offline film/broadcast pipelines and real-time interactive applications. In offline production, VFX encompasses computer-generated imagery (CGI), digital compositing, matte painting, motion capture integration, and physically accurate simulation of fluids, cloth, destruction, and crowds. In real-time and spatial-computing contexts, VFX includes particle systems, post-processing stacks (bloom, depth-of-field, ambient occlusion, screen-space reflections), procedural shaders, and GPU-accelerated simulation executed within physically-based rendering pipelines at interactive frame rates.",
+  "definition": "Visual effects (VFX) are the techniques used to create, simulate or alter imagery that cannot practically be captured by a camera. They combine computer-generated elements, simulation, compositing and captured performance, and they are produced either offline for film and broadcast, where a frame may take hours to compute, or in real time for games, extended reality and live production, where each frame must be ready within milliseconds.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:sc-display-and-rendering",
@@ -74,8 +74,8 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:graphics-processing-unit",
-        "label": "Graphics Processing Unit"
+        "id": "urn:ngm:class:gpu",
+        "label": "GPU"
       },
       {
         "id": "urn:ngm:class:scene-graph",
@@ -105,10 +105,6 @@
       {
         "id": "urn:ngm:class:generative-ai",
         "label": "Generative AI"
-      },
-      {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning for Graphics"
       }
     ],
     "uses": [
@@ -117,8 +113,8 @@
         "label": "Shader"
       },
       {
-        "id": "urn:ngm:class:particle-systems",
-        "label": "Particle Systems"
+        "id": "urn:ngm:class:particle-system",
+        "label": "Particle System"
       },
       {
         "id": "urn:ngm:class:post-processing",
@@ -286,8 +282,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",
@@ -454,5 +450,62 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://tac.aswf.io/engagement/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://press.oscars.org/news/academy-motion-picture-arts-and-sciences-launches-next-chapter-aces-academy-software"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://press.oscars.org/news/academy-motion-picture-arts-and-sciences-launches-next-chapter-aces-academy-software#aces-joins-aswf"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://docs.acescentral.com/background/about-aces-2/"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://help.autodesk.com/cloudhelp/2026/ENU/Flame-ColourManagement/files/What-is-Colour-Management-/GUID-24E4143D-6FD1-4210-B677-3D5EEF3D3F29.html"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://opencolorio.readthedocs.io/en/stable/releases/ocio_2_4.html"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://vfxplatform.com/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.sidefx.com/docs/houdini//news/22/platforms.html"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://aousd.org/news/core-spec-announcement/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.cined.com/netflix-used-ai-to-generate-vfx-footage-for-first-time"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://vfxvoice.com/entering-2026-vfx-animation-industry-balances-uncertainty-and-opportunity/"
+    }
+  ]
 }

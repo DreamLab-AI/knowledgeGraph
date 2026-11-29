@@ -15,13 +15,11 @@ hasPart:
   - urn:ngm:class:digital-twin
   - urn:ngm:class:predictive-analytics
   - urn:ngm:class:virtual-factory
-  - urn:ngm:class:control-interface
   - urn:ngm:class:training-simulation
   - urn:ngm:class:supply-chain-visualization
 requires:
   - urn:ngm:class:data-synchronization
   - urn:ngm:class:io-t-sensor-network
-  - urn:ngm:class:data-synchronization
   - urn:ngm:class:3d-cad-integration
   - urn:ngm:class:industrial-protocol-gateway
 enables:

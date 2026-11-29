@@ -8,14 +8,14 @@ description: XML (Extensible Markup Language) is a W3C-standardised, text-based 
 maturity: mature
 quality: 0.62
 is-a:
-  - urn:ngm:class:data-serialization
+  - urn:ngm:class:serialisation
 requires:
   - urn:ngm:class:schema
 enables:
-  - urn:ngm:class:data-serialization
+  - urn:ngm:class:serialisation
   - urn:ngm:class:interoperability
 dependsOn:
-  - urn:ngm:class:data-serialization
+  - urn:ngm:class:serialisation
 implements:
   - urn:ngm:class:rdf-schema
 contrastsWith:

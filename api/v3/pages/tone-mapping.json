@@ -171,12 +171,12 @@
         "label": "Remote Sensing"
       },
       {
-        "id": "urn:ngm:class:depth-sensing",
-        "label": "Depth Sensing"
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       },
       {
-        "id": "urn:ngm:class:image-processing",
-        "label": "Image Processing"
+        "id": "urn:ngm:class:depth-sensing",
+        "label": "Depth Sensing"
       }
     ],
     "contrastsWith": [
@@ -348,6 +348,10 @@
     {
       "slug": "computational-photography",
       "label": "Computational Photography"
+    },
+    {
+      "slug": "visual-fidelity",
+      "label": "Visual Fidelity"
     }
   ],
   "reviewBinding": {

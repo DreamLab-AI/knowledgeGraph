@@ -10,13 +10,13 @@ quality: 0.7
 is-a:
   - urn:ngm:class:robo-perception
 hasPart:
-  - urn:ngm:class:imu
+  - urn:ngm:class:inertial-measurement-unit
   - urn:ngm:class:lidar
   - urn:ngm:class:camera
   - urn:ngm:class:eye-tracking
   - urn:ngm:class:haptic-feedback
 enables:
-  - urn:ngm:class:slam
+  - urn:ngm:class:simultaneous-localisation-and-mapping
   - urn:ngm:class:sensor-fusion
   - urn:ngm:class:perception-system
 uses:

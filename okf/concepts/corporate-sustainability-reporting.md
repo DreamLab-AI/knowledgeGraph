@@ -13,7 +13,7 @@ hasPart:
   - urn:ngm:class:double-materiality
   - urn:ngm:class:scope-3-emissions
 requires:
-  - urn:ngm:class:greenhouse-gas-protocol
+  - urn:ngm:class:ghg-protocol
   - urn:ngm:class:third-party-verification
 enables:
   - urn:ngm:class:esg-investing

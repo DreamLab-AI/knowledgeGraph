@@ -4,11 +4,11 @@ type: Class
 title: AutoGen
 resource: urn:ngm:class:auto-gen
 domain: artificial-intelligence
-description: AutoGen is an open-source multi-agent conversation framework originating from Microsoft Research that defines conversable agents — autonomous entities backed by large language models, tools, or human inputs — which coordinate through structured message exchange to decompose and complete complex tasks. The framework introduced the conversable-agent abstraction as a unified primitive supporting LLM-
+description: "AutoGen is an open-source programming framework, created by Microsoft Research, for building applications in which several large-language-model agents, tools and human participants cooperate by exchanging messages. Released in 2023, it popularised conversation as the organising principle for multi-agent systems. By late 2026 its original codebase is archived, its commercial successor is Microsoft "
 maturity: established
 quality: 0.87
 is-a:
-  - urn:ngm:class:multi-agent-systems
+  - urn:ngm:class:multi-agent-system
   - urn:ngm:class:agent-frameworks
 hasPart:
   - urn:ngm:class:conversable-agent
@@ -42,7 +42,7 @@ contrastsWith:
   - urn:ngm:class:crew-ai
   - urn:ngm:class:openai-research-organisation-agents-sdk
   - urn:ngm:class:metagpt
-  - urn:ngm:class:single-agent-systems
+  - urn:ngm:class:single-agent-system
 uses:
   - urn:ngm:class:chain-of-thought
   - urn:ngm:class:natural-language-processing
@@ -63,9 +63,9 @@ relatedTo:
   - urn:ngm:class:software-engineering
   - urn:ngm:class:swe-bench
   - urn:ngm:class:azure
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # AutoGen
 
-AutoGen is an open-source multi-agent conversation framework originating from Microsoft Research that defines conversable agents — autonomous entities backed by large language models, tools, or human inputs — which coordinate through structured message exchange to decompose and complete complex tasks. The framework introduced the conversable-agent abstraction as a unified primitive supporting LLM-powered reasoning, code execution, and adaptive human participation within a single coherent programming model. Forked in 2025 as the community-governed AG2 project and simultaneously merged by Microsoft into the broader Microsoft Agent Framework combining AutoGen agent abstractions with Semantic Kernel enterprise features.
+AutoGen is an open-source programming framework, created by Microsoft Research, for building applications in which several large-language-model agents, tools and human participants cooperate by exchanging messages. Released in 2023, it popularised conversation as the organising principle for multi-agent systems. By late 2026 its original codebase is archived, its commercial successor is Microsoft Agent Framework, and a community fork, AG2, continues the original line.

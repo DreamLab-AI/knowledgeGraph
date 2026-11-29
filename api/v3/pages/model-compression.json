@@ -50,8 +50,8 @@
         "label": "Neural Network"
       },
       {
-        "id": "urn:ngm:class:training",
-        "label": "Training"
+        "id": "urn:ngm:class:model-training",
+        "label": "Model Training"
       }
     ],
     "enables": [
@@ -60,15 +60,7 @@
         "label": "Edge Computing"
       },
       {
-        "id": "urn:ngm:class:ai-inference",
-        "label": "Efficient Inference"
-      },
-      {
-        "id": "urn:ngm:class:latency",
-        "label": "Latency Reduction"
-      },
-      {
-        "id": "urn:ngm:class:ai-inference",
+        "id": "urn:ngm:class:inference",
         "label": "Efficient Inference"
       },
       {
@@ -103,10 +95,6 @@
       {
         "id": "urn:ngm:class:model-deployment",
         "label": "Model Deployment"
-      },
-      {
-        "id": "urn:ngm:class:inference",
-        "label": "Machine Learning Inference"
       }
     ],
     "standardizedBy": [],
@@ -126,8 +114,8 @@
         "label": "Large Language Model"
       },
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       }
     ]
   },
@@ -457,8 +445,8 @@
         "label": "CI/CD"
       },
       {
-        "id": "urn:ngm:class:ci-cd-automation",
-        "label": "CI/CD"
+        "id": "urn:ngm:class:cloud-computing",
+        "label": "Cloud Computing"
       }
     ],
     "supports": [
@@ -513,12 +501,12 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -549,10 +537,6 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
       },
@@ -575,6 +559,10 @@
       {
         "id": "urn:ngm:class:data-drift",
         "label": "Data Drift"
+      },
+      {
+        "id": "urn:ngm:class:model-versioning",
+        "label": "Model Versioning"
       }
     ]
   },
@@ -583,10 +571,6 @@
     {
       "slug": "ai-energy-optimisation",
       "label": "AI Energy Optimisation"
-    },
-    {
-      "slug": "ai-inference",
-      "label": "AI Inference"
     },
     {
       "slug": "acoustic-model",
@@ -617,8 +601,24 @@
       "label": "Data Compression"
     },
     {
-      "slug": "variational-autoencoders",
-      "label": "Variational Autoencoders"
+      "slug": "inference",
+      "label": "Inference"
+    },
+    {
+      "slug": "model-scale",
+      "label": "Model Scale"
+    },
+    {
+      "slug": "offline-operation",
+      "label": "Offline Operation"
+    },
+    {
+      "slug": "openvino",
+      "label": "OpenVINO"
+    },
+    {
+      "slug": "variational-autoencoder",
+      "label": "Variational Autoencoder"
     }
   ],
   "reviewBinding": {

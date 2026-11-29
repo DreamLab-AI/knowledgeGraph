@@ -4,7 +4,7 @@ type: Class
 title: Style Transfer
 resource: urn:ngm:class:style-transfer
 domain: machine-learning
-description: Style Transfer is the technique of applying the artistic style of one image (style image) to the content of another image (content image), creating a new image that combines content from one source with the aesthetic style of another. Neural style transfer employs convolutional neural networks to separate and recombine content and style representations via Gram matrix optimisation, enabling artist
+description: Style transfer is the computer-vision task of re-rendering a content image so that it takes on the visual style of a reference image, such as the brushwork, palette and texture of a painting, while keeping the content's recognisable structure. Introduced in its neural form in 2015, it separates content from style using the feature statistics of a trained network, and has since moved from slow per-
 maturity: emerging
 quality: 0.7
 is-a:
@@ -32,11 +32,11 @@ relatedTo:
   - urn:ngm:class:generative-adversarial-network
   - urn:ngm:class:diffusion-model
   - urn:ngm:class:variational-autoencoder
-  - urn:ngm:class:lo-ra-fine-tuning
+  - urn:ngm:class:low-rank-adaptation
   - urn:ngm:class:control-net
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T01:00:00Z"}
 ---
 
 # Style Transfer
 
-Style Transfer is the technique of applying the artistic style of one image (style image) to the content of another image (content image), creating a new image that combines content from one source with the aesthetic style of another. Neural style transfer employs convolutional neural networks to separate and recombine content and style representations via Gram matrix optimisation, enabling artistic rendering, photo enhancement, and creative visual effects.
+Style transfer is the computer-vision task of re-rendering a content image so that it takes on the visual style of a reference image, such as the brushwork, palette and texture of a painting, while keeping the content's recognisable structure. Introduced in its neural form in 2015, it separates content from style using the feature statistics of a trained network, and has since moved from slow per-image optimisation through fast feed-forward models to adapter-conditioned diffusion models.

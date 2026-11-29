@@ -16,7 +16,7 @@ requires:
   - urn:ngm:class:satoshi
   - urn:ngm:class:blockchain
 enables:
-  - urn:ngm:class:non-fungible-token
+  - urn:ngm:class:nft
   - urn:ngm:class:digital-art
 dependsOn:
   - urn:ngm:class:bitcoin

@@ -22,7 +22,7 @@ partOf:
   - urn:ngm:class:robo-perception
 relatedTo:
   - urn:ngm:class:3-d-li-dar
-  - urn:ngm:class:slam
+  - urn:ngm:class:simultaneous-localisation-and-mapping
   - urn:ngm:class:point-cloud
   - urn:ngm:class:proximity-sensor
   - urn:ngm:class:laser-scanner

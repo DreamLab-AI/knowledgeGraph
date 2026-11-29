@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:lcr-swarm/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "An open-weights family of latent diffusion models for text-to-image generation, first released by Stability AI, CompVis, and Runway in August 2022, which performs iterative denoising in a compressed VAE latent space conditioned on CLIP text embeddings, making photorealistic and stylised image synthesis feasible on consumer GPUs and seeding a vast open ecosystem of fine-tunes, LoRAs, and tooling.",
+  "definition": "Stable Diffusion is a family of open-weights text-to-image models built on the latent diffusion architecture. It was first released publicly in August 2022 by Stability AI, working with CompVis and Runway. Rather than denoising full-resolution pixels, it runs the iterative denoising process in the compressed latent space of a variational autoencoder, conditioned on text embeddings. This made high-quality image synthesis practical on consumer GPUs and seeded a large ecosystem of fine-tunes, adapters and tools.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:diffusion-model",
@@ -65,17 +65,12 @@
         "label": "Latent Diffusion"
       }
     ],
-    "contrastsWith": [
-      {
-        "id": "urn:ngm:class:diffusion-models",
-        "label": "Diffusion Models"
-      }
-    ],
+    "contrastsWith": [],
     "bridgesTo": [],
     "uses": [
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
         "id": "urn:ngm:class:cross-attention",
@@ -110,10 +105,6 @@
       {
         "id": "urn:ngm:class:generative-model",
         "label": "Generative Model"
-      },
-      {
-        "id": "urn:ngm:class:text-to-image",
-        "label": "Text-to-Image"
       },
       {
         "id": "urn:ngm:class:inpainting",
@@ -188,6 +179,10 @@
         "label": "Forward Diffusion Process"
       },
       {
+        "id": "urn:ngm:class:forward-noising-process",
+        "label": "Forward Noising Process"
+      },
+      {
         "id": "urn:ngm:class:latent-encoder",
         "label": "Latent Encoder"
       },
@@ -196,22 +191,22 @@
         "label": "Noise Schedule"
       },
       {
+        "id": "urn:ngm:class:reverse-denoising-process",
+        "label": "Reverse Denoising Process"
+      },
+      {
         "id": "urn:ngm:class:reverse-diffusion-process",
         "label": "Reverse Diffusion Process"
-      },
-      {
-        "id": "urn:ngm:class:score-function",
-        "label": "Score Function"
-      },
-      {
-        "id": "urn:ngm:class:u-net-backbone",
-        "label": "U-Net Backbone"
       }
     ],
     "requires": [
       {
         "id": "urn:ngm:class:backpropagation",
         "label": "Backpropagation"
+      },
+      {
+        "id": "urn:ngm:class:differentiable-architecture",
+        "label": "Differentiable Architecture"
       },
       {
         "id": "urn:ngm:class:gpu-compute",
@@ -234,15 +229,15 @@
         "label": "Training Data"
       },
       {
-        "id": "urn:ngm:class:text-embeddings",
-        "label": "Text Embedding"
-      },
-      {
-        "id": "urn:ngm:class:training-dataset",
-        "label": "Training Dataset"
+        "id": "urn:ngm:class:training-data-distribution",
+        "label": "Training Data Distribution"
       }
     ],
     "enables": [
+      {
+        "id": "urn:ngm:class:3-d-generation",
+        "label": "3D Generation"
+      },
       {
         "id": "urn:ngm:class:3d-asset-generation",
         "label": "3D Asset Generation"
@@ -260,23 +255,23 @@
         "label": "Drug Discovery"
       },
       {
+        "id": "urn:ngm:class:image-editing",
+        "label": "Image Editing"
+      },
+      {
         "id": "urn:ngm:class:image-generation",
         "label": "Image Generation"
       },
       {
-        "id": "urn:ngm:class:medical-imaging",
-        "label": "Medical Imaging Synthesis"
-      },
-      {
-        "id": "urn:ngm:class:protein-structure-design",
-        "label": "Protein Structure Design"
-      },
-      {
-        "id": "urn:ngm:class:synthetic-data-generation",
-        "label": "Synthetic Data Generation"
+        "id": "urn:ngm:class:image-synthesis",
+        "label": "Image Synthesis"
       }
     ],
     "dependsOn": [
+      {
+        "id": "urn:ngm:class:deep-learning",
+        "label": "Deep Learning"
+      },
       {
         "id": "urn:ngm:class:gaussian-distribution",
         "label": "Gaussian Distribution"
@@ -290,24 +285,20 @@
         "label": "Markov Chain"
       },
       {
+        "id": "urn:ngm:class:nonequilibrium-thermodynamics",
+        "label": "Nonequilibrium Thermodynamics"
+      },
+      {
         "id": "urn:ngm:class:probability-theory",
         "label": "Probability Theory"
       },
       {
+        "id": "urn:ngm:class:stochastic-calculus",
+        "label": "Stochastic Calculus"
+      },
+      {
         "id": "urn:ngm:class:stochastic-differential-equation",
         "label": "Stochastic Differential Equation"
-      },
-      {
-        "id": "urn:ngm:class:attention-mechanism",
-        "label": "Attention Mechanism"
-      },
-      {
-        "id": "urn:ngm:class:backpropagation",
-        "label": "Backpropagation"
-      },
-      {
-        "id": "urn:ngm:class:batch-normalisation",
-        "label": "Batch Normalisation"
       }
     ],
     "implements": [
@@ -316,32 +307,32 @@
         "label": "Denoising Objective"
       },
       {
+        "id": "urn:ngm:class:denoising-score-matching",
+        "label": "Denoising Score Matching"
+      },
+      {
+        "id": "urn:ngm:class:flow-matching",
+        "label": "Flow Matching"
+      },
+      {
         "id": "urn:ngm:class:markov-chain-monte-carlo",
         "label": "Markov Chain Monte Carlo"
+      },
+      {
+        "id": "urn:ngm:class:rectified-flow",
+        "label": "Rectified Flow"
       },
       {
         "id": "urn:ngm:class:score-matching",
         "label": "Score Matching"
       },
       {
+        "id": "urn:ngm:class:stochastic-differential-equation",
+        "label": "Stochastic Differential Equation"
+      },
+      {
         "id": "urn:ngm:class:variational-lower-bound",
         "label": "Variational Lower Bound"
-      },
-      {
-        "id": "urn:ngm:class:reinforcement-learning",
-        "label": "Reinforcement Learning"
-      },
-      {
-        "id": "urn:ngm:class:self-supervised-learning",
-        "label": "Self-Supervised Learning"
-      },
-      {
-        "id": "urn:ngm:class:supervised-learning",
-        "label": "Supervised Learning"
-      },
-      {
-        "id": "urn:ngm:class:transfer-learning",
-        "label": "Transfer Learning"
       }
     ],
     "contrastsWith": [
@@ -408,8 +399,8 @@
         "label": "Blockchain Validation"
       },
       {
-        "id": "urn:ngm:class:decentralized-ai",
-        "label": "Decentralized AI"
+        "id": "urn:ngm:class:decentralised-ai",
+        "label": "Decentralised Ai"
       }
     ],
     "uses": [
@@ -418,8 +409,16 @@
         "label": "Classifier-Free Guidance"
       },
       {
+        "id": "urn:ngm:class:clip-encoder",
+        "label": "CLIP Encoder"
+      },
+      {
         "id": "urn:ngm:class:control-net",
         "label": "ControlNet"
+      },
+      {
+        "id": "urn:ngm:class:diffusion-transformer",
+        "label": "Diffusion Transformer"
       },
       {
         "id": "urn:ngm:class:neural-network",
@@ -430,20 +429,12 @@
         "label": "Rectified Flow"
       },
       {
+        "id": "urn:ngm:class:t5-encoder",
+        "label": "T5 Encoder"
+      },
+      {
         "id": "urn:ngm:class:text-encoder",
         "label": "CLIP Text Encoder"
-      },
-      {
-        "id": "urn:ngm:class:u-net",
-        "label": "U-Net"
-      },
-      {
-        "id": "urn:ngm:class:variational-autoencoder",
-        "label": "Variational Autoencoder"
-      },
-      {
-        "id": "urn:ngm:class:vision-transformer",
-        "label": "Vision Transformer"
       }
     ],
     "supports": [
@@ -460,24 +451,24 @@
         "label": "Content Provenance"
       },
       {
+        "id": "urn:ngm:class:creative-tools",
+        "label": "Creative Tools"
+      },
+      {
+        "id": "urn:ngm:class:drug-discovery",
+        "label": "Drug Discovery"
+      },
+      {
+        "id": "urn:ngm:class:game-asset-generation",
+        "label": "Game Asset Generation"
+      },
+      {
+        "id": "urn:ngm:class:medical-image-synthesis",
+        "label": "Medical Image Synthesis"
+      },
+      {
         "id": "urn:ngm:class:responsible-ai",
         "label": "Responsible AI"
-      },
-      {
-        "id": "urn:ngm:class:decentralized-ai",
-        "label": "Decentralized AI"
-      },
-      {
-        "id": "urn:ngm:class:federated-learning",
-        "label": "Federated Learning"
-      },
-      {
-        "id": "urn:ngm:class:decision-support",
-        "label": "Decision Support"
-      },
-      {
-        "id": "urn:ngm:class:intelligent-automation",
-        "label": "Intelligent Automation"
       }
     ],
     "standardizedBy": [
@@ -486,28 +477,32 @@
         "label": "C2PA Coalition for Content Provenance and Authenticity"
       },
       {
+        "id": "urn:ngm:class:cvpr",
+        "label": "CVPR"
+      },
+      {
+        "id": "urn:ngm:class:fid-benchmark-protocol",
+        "label": "FID Benchmark Protocol"
+      },
+      {
+        "id": "urn:ngm:class:iclr",
+        "label": "ICLR"
+      },
+      {
+        "id": "urn:ngm:class:icml",
+        "label": "ICML"
+      },
+      {
         "id": "urn:ngm:class:mlcommons",
         "label": "MLCommons MLPerf"
       },
       {
+        "id": "urn:ngm:class:neur-ips",
+        "label": "NeurIPS"
+      },
+      {
         "id": "urn:ngm:class:iso-iec-22989-2022",
         "label": "ISO/IEC 22989:2022"
-      },
-      {
-        "id": "urn:ngm:class:nist-ai-standards",
-        "label": "NIST AI Standards"
-      },
-      {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
-      },
-      {
-        "id": "urn:ngm:class:nist-ai-risk-management-framework",
-        "label": "NIST AI Risk Management Framework"
-      },
-      {
-        "id": "urn:ngm:class:alan-turing-institute",
-        "label": "Alan Turing Institute"
       }
     ],
     "partOf": [
@@ -526,6 +521,10 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:deep-generative-model",
+        "label": "Deep Generative Model"
+      },
+      {
         "id": "urn:ngm:class:flow-matching",
         "label": "Flow Matching"
       },
@@ -534,28 +533,24 @@
         "label": "Foundation Model"
       },
       {
+        "id": "urn:ngm:class:generative-ai",
+        "label": "Generative AI"
+      },
+      {
         "id": "urn:ngm:class:large-language-model",
         "label": "Large Language Model"
+      },
+      {
+        "id": "urn:ngm:class:latent-variable-model",
+        "label": "Latent Variable Model"
       },
       {
         "id": "urn:ngm:class:markov-chain",
         "label": "Markov Chain"
       },
       {
-        "id": "urn:ngm:class:multimodal-model",
-        "label": "Multimodal Model"
-      },
-      {
-        "id": "urn:ngm:class:score-based-generative-model",
-        "label": "Score-Based Generative Model"
-      },
-      {
-        "id": "urn:ngm:class:stochastic-differential-equation",
-        "label": "Stochastic Differential Equation"
-      },
-      {
-        "id": "urn:ngm:class:fine-tuning",
-        "label": "Fine-Tuning"
+        "id": "urn:ngm:class:markov-chain-model",
+        "label": "Markov Chain Model"
       }
     ]
   },
@@ -607,6 +602,14 @@
       "label": "BLIP-2 Captioner"
     },
     {
+      "slug": "canny-edge-detection",
+      "label": "Canny Edge Detection"
+    },
+    {
+      "slug": "civitai-workflow-sharing",
+      "label": "Civitai Workflow Sharing"
+    },
+    {
       "slug": "classifier-free-guidance",
       "label": "classifier-free guidance"
     },
@@ -617,6 +620,10 @@
     {
       "slug": "comfy-ui",
       "label": "Comfy Ui"
+    },
+    {
+      "slug": "comfy-org-github-organisation",
+      "label": "Comfy-Org GitHub Organisation"
     },
     {
       "slug": "comfy-ui-api-specification",
@@ -643,6 +650,14 @@
       "label": "Concept Art"
     },
     {
+      "slug": "conditional-image-generation",
+      "label": "Conditional Image Generation"
+    },
+    {
+      "slug": "conditioning-preprocessor",
+      "label": "Conditioning Preprocessor"
+    },
+    {
       "slug": "control-net-conditioning",
       "label": "ControlNet Conditioning"
     },
@@ -657,6 +672,10 @@
     {
       "slug": "deepfakes-and-fraudulent-content",
       "label": "Deepfakes and fraudulent content"
+    },
+    {
+      "slug": "energy-based-model",
+      "label": "Energy-Based Model"
     },
     {
       "slug": "fid-benchmark-protocol",
@@ -695,8 +714,24 @@
       "label": "KOHYA Dreambooth and similar"
     },
     {
+      "slug": "ksampler",
+      "label": "KSampler"
+    },
+    {
+      "slug": "latent-diffusion-pipeline",
+      "label": "Latent Diffusion Pipeline"
+    },
+    {
+      "slug": "latent-tensor",
+      "label": "Latent Tensor"
+    },
+    {
       "slug": "lo-ra-do-ra-etc",
-      "label": "LoRA DoRA etc"
+      "label": "Low-Rank Adaptation Variants"
+    },
+    {
+      "slug": "midas-depth-estimation",
+      "label": "MiDaS Depth Estimation"
     },
     {
       "slug": "midjourney-text-to-image-service",
@@ -721,6 +756,10 @@
     {
       "slug": "open-source-video-diffusion-community-platform",
       "label": "Open-Source Video Diffusion Community Platform"
+    },
+    {
+      "slug": "openart-workflow-registry",
+      "label": "OpenArt Workflow Registry"
     },
     {
       "slug": "pretraining",
@@ -751,6 +790,14 @@
       "label": "Sensor Fusion"
     },
     {
+      "slug": "skip-connection-injection",
+      "label": "Skip Connection Injection"
+    },
+    {
+      "slug": "spatial-conditioning",
+      "label": "Spatial Conditioning"
+    },
+    {
       "slug": "stability-ai",
       "label": "Stability AI"
     },
@@ -767,6 +814,14 @@
       "label": "Virtual Production"
     },
     {
+      "slug": "workflow-json-format",
+      "label": "Workflow JSON Format"
+    },
+    {
+      "slug": "workflow-serialisation",
+      "label": "Workflow Serialisation"
+    },
+    {
       "slug": "fast-ai",
       "label": "fast.ai"
     }
@@ -775,5 +830,92 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2112.10752"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2207.12598"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://stability.ai/news-updates/stable-diffusion-public-release"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2307.01952"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2403.03206"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://stability.ai/news-updates/introducing-stable-diffusion-3-5"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://docs.stability.ai/release-notes.md"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://stability.ai/news-updates"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2106.09685"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2208.12242"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2302.05543"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2308.06721"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2311.17042"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://bfl.ai/blog/flux-2"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://huggingface.co/black-forest-labs/FLUX.2-dev"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2025/2863"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.worldtrademarkreview.com/review/the-trademark-litigation-review/2027/article/specialist-chapter-contrasting-getty-images-v-stability-ai-in-the-uk-gema-v-openai-and-gema-v-suno-ai-in-the-eu"
+    }
+  ]
 }

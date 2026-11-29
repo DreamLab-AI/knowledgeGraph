@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "ERC-721 is the Ethereum Request for Comments standard that defines the interface for non-fungible tokens (NFTs), where each token is uniquely identified by a uint256 token ID paired with an owner address stored immutably on-chain. Unlike ERC-20 fungible tokens, every ERC-721 token is distinct and non-interchangeable, making the standard suitable for representing provably unique digital or tokenised physical assets. The mandatory interface specifies ownership queries, safe and unsafe transfer methods, and operator approval delegation, while an optional metadata extension enables each token to reference off-chain JSON describing name, description, and media. Proposed by William Entriken, Dieter Shirley, Jacob Evans, and Nastassia Sachs and finalised as an Ethereum standard in January 2018, ERC-721 underpins digital art, collectibles, gaming items, domain names, and real-world asset tokenisation.",
+  "definition": "ERC-721 is the Ethereum application-layer standard for non-fungible tokens. It defines a common contract interface in which each token is identified by a unique 256-bit integer and has exactly one owner address, with functions for ownership queries, transfers and delegated approvals. Because every compliant contract exposes the same interface, wallets, marketplaces and other contracts can handle any collection without custom code. It is the base on which most Ethereum NFT extensions are built.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:bc-token-and-asset",
@@ -67,14 +67,6 @@
         "label": "Play-to-Earn"
       },
       {
-        "id": "urn:ngm:class:tokenization",
-        "label": "Tokenisation"
-      },
-      {
-        "id": "urn:ngm:class:play-to-earn-p2-e",
-        "label": "Play-to-Earn"
-      },
-      {
         "id": "urn:ngm:class:digital-asset-management",
         "label": "Digital Asset Management"
       },
@@ -110,10 +102,6 @@
       {
         "id": "urn:ngm:class:erc-1155",
         "label": "ERC-1155"
-      },
-      {
-        "id": "urn:ngm:class:erc-20",
-        "label": "ERC-20"
       }
     ],
     "bridgesTo": [
@@ -140,8 +128,8 @@
         "label": "Arweave"
       },
       {
-        "id": "urn:ngm:class:evm",
-        "label": "EVM"
+        "id": "urn:ngm:class:ethereum-smart-contract-platform-virtual-machine",
+        "label": "Ethereum Virtual Machine"
       },
       {
         "id": "urn:ngm:class:ethereum",
@@ -243,6 +231,10 @@
         "label": "Decentralised Storage"
       },
       {
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
+      },
+      {
         "id": "urn:ngm:class:cryptographic-hash-function",
         "label": "Cryptographic Hash Function"
       },
@@ -251,22 +243,34 @@
         "label": "Distributed Consensus"
       },
       {
-        "id": "urn:ngm:class:peer-to-peer-network",
-        "label": "Peer-to-Peer Network"
+        "id": "urn:ngm:class:immutability",
+        "label": "Immutability"
+      },
+      {
+        "id": "urn:ngm:class:network-node",
+        "label": "Network Node"
+      },
+      {
+        "id": "urn:ngm:class:node",
+        "label": "Node"
       }
     ],
     "enables": [
-      {
-        "id": "urn:ngm:class:non-fungible-token",
-        "label": "Non-Fungible Token"
-      },
       {
         "id": "urn:ngm:class:on-chain-royalty",
         "label": "On-Chain Royalty"
       },
       {
+        "id": "urn:ngm:class:blockchain-provenance",
+        "label": "Blockchain Provenance"
+      },
+      {
         "id": "urn:ngm:class:cryptocurrency",
         "label": "Cryptocurrency"
+      },
+      {
+        "id": "urn:ngm:class:decentralised-autonomous-organisation",
+        "label": "Decentralised Autonomous Organisation"
       },
       {
         "id": "urn:ngm:class:decentralised-finance",
@@ -277,12 +281,12 @@
         "label": "Digital Asset"
       },
       {
-        "id": "urn:ngm:class:supply-chain-transparency",
-        "label": "Supply Chain Transparency"
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       },
       {
-        "id": "urn:ngm:class:token-economics",
-        "label": "Token Economics"
+        "id": "urn:ngm:class:supply-chain-transparency",
+        "label": "Supply Chain Transparency"
       }
     ],
     "dependsOn": [
@@ -303,6 +307,14 @@
       {
         "id": "urn:ngm:class:fungible-token",
         "label": "Fungible Token"
+      },
+      {
+        "id": "urn:ngm:class:centralised-database",
+        "label": "Centralised Database"
+      },
+      {
+        "id": "urn:ngm:class:traditional-financial-system",
+        "label": "Traditional Financial System"
       }
     ],
     "bridgesTo": [
@@ -315,12 +327,20 @@
         "label": "Provenance Tracking"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:ai-energy-optimisation",
         "label": "AI Energy Optimisation"
+      },
+      {
+        "id": "urn:ngm:class:federated-learning",
+        "label": "Federated Learning"
+      },
+      {
+        "id": "urn:ngm:class:supply-chain-management",
+        "label": "Supply Chain Management"
       },
       {
         "id": "urn:ngm:class:telecollaboration",
@@ -331,6 +351,30 @@
       {
         "id": "urn:ngm:class:blockchain-transaction",
         "label": "Blockchain Transaction"
+      },
+      {
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
+      },
+      {
+        "id": "urn:ngm:class:cryptographic-hash",
+        "label": "Cryptographic Hash"
+      },
+      {
+        "id": "urn:ngm:class:digital-signature",
+        "label": "Digital Signature"
+      },
+      {
+        "id": "urn:ngm:class:merkle-tree",
+        "label": "Merkle Tree"
+      },
+      {
+        "id": "urn:ngm:class:peer-to-peer-network",
+        "label": "Peer-to-Peer Network"
+      },
+      {
+        "id": "urn:ngm:class:public-key-cryptography",
+        "label": "Public Key Cryptography"
       }
     ],
     "supports": [
@@ -343,8 +387,14 @@
         "label": "Gaming Asset"
       },
       {
-        "id": "urn:ngm:class:tokenised-real-world-assets",
+        "id": "urn:ngm:class:real-world-asset",
         "label": "Tokenised Real-World Asset"
+      }
+    ],
+    "standardizedBy": [
+      {
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
       }
     ],
     "relatedTo": [
@@ -371,6 +421,14 @@
       {
         "id": "urn:ngm:class:web3",
         "label": "Web3"
+      },
+      {
+        "id": "urn:ngm:class:bitcoin",
+        "label": "Bitcoin"
+      },
+      {
+        "id": "urn:ngm:class:blockchain-interoperability",
+        "label": "Blockchain Interoperability"
       }
     ]
   },
@@ -418,12 +476,12 @@
       "label": "Interoperability"
     },
     {
-      "slug": "nft-minting",
-      "label": "NFT Minting"
+      "slug": "nft",
+      "label": "nft"
     },
     {
-      "slug": "non-fungible-token",
-      "label": "Non-Fungible Token"
+      "slug": "nft-minting",
+      "label": "NFT Minting"
     },
     {
       "slug": "reputation-system",
@@ -458,5 +516,82 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://eips.ethereum.org/EIPS/eip-721"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://coinpaprika.com/education/nft-standards"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://eips.ethereum.org/EIPS/eip-165"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://eips.ethereum.org/EIPS/eip-2981"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://eips.ethereum.org/EIPS/eip-4907"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://eips.ethereum.org/EIPS/eip-4906"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://eips.ethereum.org/EIPS/eip-5192"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.coinsclone.com/popular-non-fungible-tokens-nft-standards/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://rya-sge.github.io/access-denied/2025/01/14/ethereum-nft-standard/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://docs.openzeppelin.com/contracts/5.x/erc721"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://greyarealabs.co/2026/11/04/are-nfts-dead/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://defimarketjournal.com/nft/are-nfts-dead.html"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://coinpaprika.com/education/best-nft-marketplaces-2026"
+    },
+    {
+      "id": "14",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2023/1114/oj/eng"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://ar5iv.labs.arxiv.org/html/2508.07190"
+    }
+  ]
 }

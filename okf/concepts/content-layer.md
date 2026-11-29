@@ -9,7 +9,6 @@ maturity: emerging
 quality: 0.6
 is-a:
   - urn:ngm:class:sc-content-and-assets
-  - urn:ngm:class:owl-thing
 requires:
   - urn:ngm:class:data-layer
 enables:

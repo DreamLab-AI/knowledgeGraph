@@ -15,7 +15,7 @@ enables:
 uses:
   - urn:ngm:class:smart-contract
 partOf:
-  - urn:ngm:class:stable-coins
+  - urn:ngm:class:stablecoin
   - urn:ngm:class:synthetic-asset
 relatedTo:
   - urn:ngm:class:token-standard

@@ -13,7 +13,6 @@ hasPart:
   - urn:ngm:class:owl-class-hierarchy
   - urn:ngm:class:object-property
   - urn:ngm:class:data-property
-  - urn:ngm:class:owl-class-hierarchy
 requires:
   - urn:ngm:class:formal-language
   - urn:ngm:class:axiom
@@ -34,13 +33,10 @@ uses:
   - urn:ngm:class:owl-class-hierarchy
   - urn:ngm:class:description-logic
   - urn:ngm:class:sparql
-  - urn:ngm:class:description-logic
 partOf:
-  - urn:ngm:class:semantic-web
   - urn:ngm:class:semantic-web
 relatedTo:
   - urn:ngm:class:linked-data
-  - urn:ngm:class:knowledge-representation
   - urn:ngm:class:upper-ontology
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---

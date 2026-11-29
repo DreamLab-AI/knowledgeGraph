@@ -8,12 +8,11 @@ description: Cloud computing is the on-demand delivery of computing resources â€
 maturity: mature
 quality: 0.76
 is-a:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
 hasPart:
   - urn:ngm:class:infrastructure-as-a-service
   - urn:ngm:class:platform-as-a-service
   - urn:ngm:class:software-as-a-service
-  - urn:ngm:class:serverless-architecture
   - urn:ngm:class:serverless-architecture
 requires:
   - urn:ngm:class:network-infrastructure
@@ -48,7 +47,6 @@ supports:
 standardizedBy:
   - urn:ngm:class:nist-cloud-computing
   - urn:ngm:class:iso-iec-17788
-  - urn:ngm:class:nist-cloud-computing-definition
 partOf:
   - urn:ngm:class:internet-infrastructure
 relatedTo:

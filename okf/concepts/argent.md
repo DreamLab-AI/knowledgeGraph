@@ -11,7 +11,7 @@ is-a:
   - urn:ngm:class:wallet
 requires:
   - urn:ngm:class:account-abstraction
-  - urn:ngm:class:smart-contracts
+  - urn:ngm:class:smart-contract
 bridgesTo:
   - urn:ngm:class:ethereum
   - urn:ngm:class:wallet

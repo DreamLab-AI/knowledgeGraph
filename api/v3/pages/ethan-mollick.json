@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Ethan Mollick is an American academic, professor at the Wharton School of the University of Pennsylvania, and widely cited public intellectual on the practical deployment of generative artificial intelligence in work, education, and entrepreneurship. His research bridges management science and AI-adoption theory, investigating how large language models augment human productivity, reshape organisational workflows, and alter pedagogical practice. He is the author of the book 'Co-Intelligence: Living and Working with AI' and is known for his hands-on experimental approach to understanding AI capabilities and their societal implications.",
+  "definition": "Ethan Mollick is an American management scholar at the Wharton School of the University of Pennsylvania who researches entrepreneurship, innovation and, since 2022, the use of generative artificial intelligence in work and education. He co-directs the Wharton Generative AI Labs, writes the widely read One Useful Thing newsletter, and is the author of the books Co-Intelligence and Co-Existence. He is best known for the \"jagged technological frontier\" field experiment.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:management-science",
@@ -144,8 +144,8 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:educational-technology",
-        "label": "Educational Technology"
+        "id": "urn:ngm:class:education-technology",
+        "label": "Education Technology"
       },
       {
         "id": "urn:ngm:class:behavioural-economics",
@@ -170,8 +170,8 @@
         "label": "Field Experiments"
       },
       {
-        "id": "urn:ngm:class:randomised-controlled-trials",
-        "label": "Randomised Controlled Trials"
+        "id": "urn:ngm:class:randomised-controlled-trial",
+        "label": "Randomised Controlled Trial"
       }
     ],
     "supports": [
@@ -186,10 +186,6 @@
       {
         "id": "urn:ngm:class:innovation-management",
         "label": "Innovation Management"
-      },
-      {
-        "id": "urn:ngm:class:education-and-ai",
-        "label": "AI in Education"
       },
       {
         "id": "urn:ngm:class:organisational-learning",
@@ -241,8 +237,8 @@
         "label": "Cognitive Science"
       },
       {
-        "id": "urn:ngm:class:educational-technology",
-        "label": "Educational Technology"
+        "id": "urn:ngm:class:education-technology",
+        "label": "Education Technology"
       },
       {
         "id": "urn:ngm:class:human-ai-capability-complementarity",
@@ -389,6 +385,10 @@
       "label": "Education and AI"
     },
     {
+      "slug": "knowledge-work-augmentation",
+      "label": "Knowledge Work Augmentation"
+    },
+    {
       "slug": "preference-learning",
       "label": "Preference Learning"
     },
@@ -409,5 +409,77 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://mgmt.wharton.upenn.edu/profile/emollick/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://faculty.wharton.upenn.edu/wp-content/uploads/2016/08/Ethan-Reuben-Mollick-2016-CV-v9-public.pdf"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/j.jbusvent.2013.06.005"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.oneusefulthing.org/"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://time.com/7012717/ethan-mollick/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.cnbc.com/2025/10/07/generative-ai-knowledge-learning-jobs-education-skills-wharton-ethan-mollick.html"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1287/orsc.2025.21838"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.nber.org/papers/w33641"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.penguinrandomhouse.com/books/746763/co-intelligence-by-ethan-mollick/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://co-existence.ai/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://gail.wharton.upenn.edu/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.pnas.org/doi/10.1073/pnas.2422633122"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://academic.oup.com/qje/article/140/2/889/7990658"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1126/science.adh2586"
+    }
+  ]
 }

@@ -1,661 +1,87 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr"><head><title>Curriculum Learning</title><meta charset="utf-8"/><link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com"/><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted Grotesk:wght@400;700&amp;family=Source Sans Pro:ital,wght@0,400;0,600;1,400;1,600&amp;family=IBM Plex Mono:wght@400;600&amp;display=swap"/><link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin="anonymous"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><meta name="og:site_name" content="Narrative Goldmine"/><meta property="og:title" content="Curriculum Learning"/><meta property="og:type" content="website"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="Curriculum Learning"/><meta name="twitter:description" content="A training strategy that presents examples to a model in a meaningful order, typically progressing from easy to difficult, mimicking how humans learn."/><meta property="og:description" content="A training strategy that presents examples to a model in a meaningful order, typically progressing from easy to difficult, mimicking how humans learn."/><meta property="og:image:alt" content="A training strategy that presents examples to a model in a meaningful order, typically progressing from easy to difficult, mimicking how humans learn."/><meta property="og:image" content="https://narrativegoldmine.com/notes/static/og-image.png"/><meta property="og:image:url" content="https://narrativegoldmine.com/notes/static/og-image.png"/><meta name="twitter:image" content="https://narrativegoldmine.com/notes/static/og-image.png"/><meta property="og:image:type" content="image/.png"/><meta property="twitter:domain" content="narrativegoldmine.com/notes"/><meta property="og:url" content="https://narrativegoldmine.com/notes/pages/Curriculum-Learning"/><meta property="twitter:url" content="https://narrativegoldmine.com/notes/pages/Curriculum-Learning"/><link rel="icon" href="../static/icon.png"/><meta name="description" content="A training strategy that presents examples to a model in a meaningful order, typically progressing from easy to difficult, mimicking how humans learn."/><meta name="generator" content="Quartz"/><link href="../index.css" rel="stylesheet" type="text/css" spa-preserve/><link href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" rel="stylesheet" type="text/css" spa-preserve/><script src="../prescript.js" type="application/javascript" spa-preserve></script><script type="application/javascript" spa-preserve>const fetchData = fetch("../static/contentIndex.json").then(data => data.json())</script><link rel="alternate" type="application/rss+xml" title="RSS Feed" href="https://narrativegoldmine.com/notes/index.xml"/></head><body data-slug="pages/Curriculum-Learning"><div id="quartz-root" class="page"><div id="quartz-body"><div class="left sidebar"><h2 class="page-title"><a href="..">Narrative Goldmine</a></h2><div class="spacer mobile-only"></div><div class="flex-component" style="flex-direction: row; flex-wrap: nowrap; gap: 1rem;"><div style="flex-grow: 1; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><div class="search"><button class="search-button"><svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 19.9 19.7"><title>Search</title><g class="search-path" fill="none"><path stroke-linecap="square" d="M18.5 18.3l-5.4-5.4"></path><circle cx="8" cy="8" r="7"></circle></g></svg><p>Search</p></button><div class="search-container"><div class="search-space"><input autocomplete="off" class="search-bar" name="search" type="text" aria-label="Search for something" placeholder="Search for something"/><div class="search-layout" data-preview="true"></div></div></div></div></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="darkmode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="dayIcon" x="0px" y="0px" viewBox="0 0 35 35" style="enable-background:new 0 0 35 35" xml:space="preserve" aria-label="Dark mode"><title>Dark mode</title><path d="M6,17.5C6,16.672,5.328,16,4.5,16h-3C0.672,16,0,16.672,0,17.5    S0.672,19,1.5,19h3C5.328,19,6,18.328,6,17.5z M7.5,26c-0.414,0-0.789,0.168-1.061,0.439l-2,2C4.168,28.711,4,29.086,4,29.5    C4,30.328,4.671,31,5.5,31c0.414,0,0.789-0.168,1.06-0.44l2-2C8.832,28.289,9,27.914,9,27.5C9,26.672,8.329,26,7.5,26z M17.5,6    C18.329,6,19,5.328,19,4.5v-3C19,0.672,18.329,0,17.5,0S16,0.672,16,1.5v3C16,5.328,16.671,6,17.5,6z M27.5,9    c0.414,0,0.789-0.168,1.06-0.439l2-2C30.832,6.289,31,5.914,31,5.5C31,4.672,30.329,4,29.5,4c-0.414,0-0.789,0.168-1.061,0.44    l-2,2C26.168,6.711,26,7.086,26,7.5C26,8.328,26.671,9,27.5,9z M6.439,8.561C6.711,8.832,7.086,9,7.5,9C8.328,9,9,8.328,9,7.5    c0-0.414-0.168-0.789-0.439-1.061l-2-2C6.289,4.168,5.914,4,5.5,4C4.672,4,4,4.672,4,5.5c0,0.414,0.168,0.789,0.439,1.06    L6.439,8.561z M33.5,16h-3c-0.828,0-1.5,0.672-1.5,1.5s0.672,1.5,1.5,1.5h3c0.828,0,1.5-0.672,1.5-1.5S34.328,16,33.5,16z     M28.561,26.439C28.289,26.168,27.914,26,27.5,26c-0.828,0-1.5,0.672-1.5,1.5c0,0.414,0.168,0.789,0.439,1.06l2,2    C28.711,30.832,29.086,31,29.5,31c0.828,0,1.5-0.672,1.5-1.5c0-0.414-0.168-0.789-0.439-1.061L28.561,26.439z M17.5,29    c-0.829,0-1.5,0.672-1.5,1.5v3c0,0.828,0.671,1.5,1.5,1.5s1.5-0.672,1.5-1.5v-3C19,29.672,18.329,29,17.5,29z M17.5,7    C11.71,7,7,11.71,7,17.5S11.71,28,17.5,28S28,23.29,28,17.5S23.29,7,17.5,7z M17.5,25c-4.136,0-7.5-3.364-7.5-7.5    c0-4.136,3.364-7.5,7.5-7.5c4.136,0,7.5,3.364,7.5,7.5C25,21.636,21.636,25,17.5,25z"></path></svg><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="nightIcon" x="0px" y="0px" viewBox="0 0 100 100" style="enable-background:new 0 0 100 100" xml:space="preserve" aria-label="Light mode"><title>Light mode</title><path d="M96.76,66.458c-0.853-0.852-2.15-1.064-3.23-0.534c-6.063,2.991-12.858,4.571-19.655,4.571  C62.022,70.495,50.88,65.88,42.5,57.5C29.043,44.043,25.658,23.536,34.076,6.47c0.532-1.08,0.318-2.379-0.534-3.23  c-0.851-0.852-2.15-1.064-3.23-0.534c-4.918,2.427-9.375,5.619-13.246,9.491c-9.447,9.447-14.65,22.008-14.65,35.369  c0,13.36,5.203,25.921,14.65,35.368s22.008,14.65,35.368,14.65c13.361,0,25.921-5.203,35.369-14.65  c3.872-3.871,7.064-8.328,9.491-13.246C97.826,68.608,97.611,67.309,96.76,66.458z"></path></svg></button></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="readermode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="readerIcon" fill="currentColor" stroke="currentColor" stroke-width="0.2" stroke-linecap="round" stroke-linejoin="round" width="64px" height="64px" viewBox="0 0 24 24" aria-label="Reader mode"><title>Reader mode</title><g transform="translate(-1.8, -1.8) scale(1.15, 1.2)"><path d="M8.9891247,2.5 C10.1384702,2.5 11.2209868,2.96705384 12.0049645,3.76669482 C12.7883914,2.96705384 13.8709081,2.5 15.0202536,2.5 L18.7549359,2.5 C19.1691495,2.5 19.5049359,2.83578644 19.5049359,3.25 L19.5046891,4.004 L21.2546891,4.00457396 C21.6343849,4.00457396 21.9481801,4.28672784 21.9978425,4.6528034 L22.0046891,4.75457396 L22.0046891,20.25 C22.0046891,20.6296958 21.7225353,20.943491 21.3564597,20.9931534 L21.2546891,21 L2.75468914,21 C2.37499337,21 2.06119817,20.7178461 2.01153575,20.3517706 L2.00468914,20.25 L2.00468914,4.75457396 C2.00468914,4.37487819 2.28684302,4.061083 2.65291858,4.01142057 L2.75468914,4.00457396 L4.50368914,4.004 L4.50444233,3.25 C4.50444233,2.87030423 4.78659621,2.55650904 5.15267177,2.50684662 L5.25444233,2.5 L8.9891247,2.5 Z M4.50368914,5.504 L3.50468914,5.504 L3.50468914,19.5 L10.9478955,19.4998273 C10.4513189,18.9207296 9.73864328,18.5588115 8.96709342,18.5065584 L8.77307039,18.5 L5.25444233,18.5 C4.87474657,18.5 4.56095137,18.2178461 4.51128895,17.8517706 L4.50444233,17.75 L4.50368914,5.504 Z M19.5049359,17.75 C19.5049359,18.1642136 19.1691495,18.5 18.7549359,18.5 L15.2363079,18.5 C14.3910149,18.5 13.5994408,18.8724714 13.0614828,19.4998273 L20.5046891,19.5 L20.5046891,5.504 L19.5046891,5.504 L19.5049359,17.75 Z M18.0059359,3.999 L15.0202536,4 L14.8259077,4.00692283 C13.9889509,4.06666544 13.2254227,4.50975805 12.7549359,5.212 L12.7549359,17.777 L12.7782651,17.7601316 C13.4923805,17.2719483 14.3447024,17 15.2363079,17 L18.0059359,16.999 L18.0056891,4.798 L18.0033792,4.75457396 L18.0056891,4.71 L18.0059359,3.999 Z M8.9891247,4 L6.00368914,3.999 L6.00599909,4.75457396 L6.00599909,4.75457396 L6.00368914,4.783 L6.00368914,16.999 L8.77307039,17 C9.57551536,17 10.3461406,17.2202781 11.0128313,17.6202194 L11.2536891,17.776 L11.2536891,5.211 C10.8200889,4.56369974 10.1361548,4.13636104 9.37521067,4.02745763 L9.18347055,4.00692283 L8.9891247,4 Z"></path></g></svg></button></div></div><div class="explorer" data-behavior="link" data-collapsed="collapsed" data-savestate="true" data-data-fns="{&quot;order&quot;:[&quot;filter&quot;,&quot;map&quot;,&quot;sort&quot;],&quot;sortFn&quot;:&quot;(a,b)=>!a.isFolder&amp;&amp;!b.isFolder||a.isFolder&amp;&amp;b.isFolder?a.displayName.localeCompare(b.displayName,void 0,{numeric:!0,sensitivity:\&quot;base\&quot;}):!a.isFolder&amp;&amp;b.isFolder?1:-1&quot;,&quot;filterFn&quot;:&quot;node=>node.slugSegment!==\&quot;tags\&quot;&quot;,&quot;mapFn&quot;:&quot;node=>node&quot;}"><button type="button" class="explorer-toggle mobile-explorer hide-until-loaded" data-mobile="true" aria-controls="explorer-2265"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide-menu"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg></button><button type="button" class="title-button explorer-toggle desktop-explorer" data-mobile="false" aria-expanded="true"><h2>Explorer</h2><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><div id="explorer-2265" class="explorer-content" aria-expanded="false" role="group"><ul class="explorer-ul overflow" id="list-0"><li class="overflow-end"></li></ul></div><template id="template-file"><li><a href="#"></a></li></template><template id="template-folder"><li><div class="folder-container"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="folder-icon"><polyline points="6 9 12 15 18 9"></polyline></svg><div><button class="folder-button"><span class="folder-title"></span></button></div></div><div class="folder-outer"><ul class="content"></ul></div></li></template></div></div><div class="center"><div class="page-header"><div class="popover-hint"><nav class="breadcrumb-container" aria-label="breadcrumbs"><div class="breadcrumb-element"><a href="../">Home</a><p> ❯ </p></div><div class="breadcrumb-element"><a href="../pages/">pages</a><p> ❯ </p></div><div class="breadcrumb-element"><a href>Curriculum Learning</a></div></nav><h1 class="article-title">Curriculum Learning</h1><p show-comma="true" class="content-meta"><time datetime="2026-11-26T20:34:00.710Z">26 Nov 2026</time><span>10 min read</span></p><div class="properties"><h3 class="properties-title">Properties</h3><table class="properties-table"><tbody><tr><th scope="row">Type</th><td><ul class="properties-values"><li><span>Class</span></li></ul></td></tr><tr><th scope="row">Resource</th><td><ul class="properties-values"><li><span>urn:ngm:class:curriculum-learning</span></li></ul></td></tr><tr><th scope="row">Domain</th><td><ul class="properties-values"><li><span>machine-learning</span></li></ul></td></tr><tr><th scope="row">Status</th><td><ul class="properties-values"><li><span>stable</span></li></ul></td></tr><tr><th scope="row">Maturity</th><td><ul class="properties-values"><li><span>emerging</span></li></ul></td></tr><tr><th scope="row">Quality</th><td><ul class="properties-values"><li><span>0.72</span></li></ul></td></tr><tr><th scope="row">Is a</th><td><ul class="properties-values"><li><a href="../AI-Technique" class="internal">AI Technique</a></li></ul></td></tr><tr><th scope="row">Has part</th><td><ul class="properties-values"><li><a href="../self-paced-learning" class="internal">Self-Paced Learning</a></li><li><a href="../teacher-student-curriculum" class="internal">Teacher-Student Curriculum</a></li><li><a href="../automatic-curriculum" class="internal">Automatic Curriculum</a></li></ul></td></tr><tr><th scope="row">Requires</th><td><ul class="properties-values"><li><a href="../pages/Training-Data" class="internal">Training Data</a></li><li><a href="../difficulty-assessment" class="internal">Difficulty Assessment</a></li></ul></td></tr><tr><th scope="row">Enables</th><td><ul class="properties-values"><li><a href="../pages/Model-Performance" class="internal">Model Performance</a></li><li><a href="../pages/Computer-Vision" class="internal">Computer Vision</a></li><li><a href="../pages/Sample-Efficiency" class="internal">Sample Efficiency</a></li></ul></td></tr><tr><th scope="row">Generated</th><td><ul class="properties-values"><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">by:</span> <span>did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a</span></span><span class="properties-entry"> · <span class="properties-entry-key">via:</span> <span>agent:ontology-mesh/1</span></span><span class="properties-entry"> · <span class="properties-entry-key">process:</span> <span>process:vault-migrate/1.0</span></span><span class="properties-entry"> · <span class="properties-entry-key">at:</span> <span>2026-09-22T12:41:39.024503178Z</span></span></li></ul></td></tr><tr><th scope="row">Bridges to</th><td><ul class="properties-values"><li><a href="../pages/Reinforcement-Learning" class="internal">Reinforcement Learning</a></li><li><a href="../pages/Natural-Language-Processing" class="internal">Natural Language Processing</a></li><li><a href="../pages/Robotics" class="internal">Robotics</a></li><li><a href="../pages/Computer-Vision" class="internal">Computer Vision</a></li></ul></td></tr><tr><th scope="row">Contrasts with</th><td><ul class="properties-values"><li><a href="../pages/Random-Sampling" class="internal">Random Sampling</a></li><li><a href="../anti-curriculum" class="internal">Anti-Curriculum</a></li></ul></td></tr><tr><th scope="row">Depends on</th><td><ul class="properties-values"><li><a href="../pages/Supervised-Learning" class="internal">Supervised Learning</a></li><li><a href="../pages/Optimisation-Algorithm" class="internal">Optimisation Algorithm</a></li></ul></td></tr><tr><th scope="row">Legacy term id</th><td><ul class="properties-values"><li><span>AI-0260</span></li></ul></td></tr><tr><th scope="row">Links</th><td><ul class="properties-values"><li><a href="../ieee-cvf-international-conference-on-computer-vision" class="internal">IEEE/CVF International Conference on Computer Vision</a></li><li><a href="../ieee-transactions-on-pattern-analysis-and-machine-intelligence" class="internal">IEEE Transactions on Pattern Analysis and Machine Intelligence</a></li><li><a href="../computer-vision" class="internal">Computer Vision</a></li><li><a href="../metaverse" class="internal">MetaverseDomain</a></li></ul></td></tr><tr><th scope="row">Related to</th><td><ul class="properties-values"><li><a href="../training-strategy" class="internal">Training Strategy</a></li><li><a href="../pages/Machine-Learning" class="internal">Machine Learning</a></li><li><a href="../pages/Transfer-Learning" class="internal">Transfer Learning</a></li><li><a href="../pages/Contrastive-Learning" class="internal">Contrastive Learning</a></li><li><a href="../pages/Active-Learning" class="internal">Active Learning</a></li><li><a href="../pages/Continual-Learning" class="internal">Continual Learning</a></li><li><a href="../pages/Meta-Learning" class="internal">Meta-Learning</a></li></ul></td></tr><tr><th scope="row">Uses</th><td><ul class="properties-values"><li><a href="../pages/Deep-Learning" class="internal">Deep Learning</a></li><li><a href="../difficulty-measure" class="internal">Difficulty Measure</a></li><li><a href="../data-ordering" class="internal">Data Ordering</a></li></ul></td></tr></tbody></table></div></div></div><article class="popover-hint"><p>A training strategy that presents examples to a model in a meaningful order, typically progressing from easy to difficult, mimicking how humans learn. Curriculum learning improves convergence speed, final performance, and generalisation by structuring the learning progression rather than relying on random example ordering.</p>
-<h3 id="semantic-classification">Semantic Classification<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#semantic-classification" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
-<h3 id="content">Content<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#content" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
-<ul>
-<li>A training strategy that presents examples to the model in a meaningful order, typically from easy to difficult, mimicking how humans learn. Curriculum learning can improve convergence speed, final performance, and generalization by structuring the learning progression.</li>
-</ul>
-<h3 id="european-central-bank-paper">European Central Bank paper<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#european-central-bank-paper" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
-<ul>
-<li>During the deep learning boom of the 2010s, opportunities for younger and high-skilled workers increased</li>
-<li>Fears of AI ending human labor may “be greatly exaggerated”</li>
-</ul>
-<h3 id="linkedin-survey-of-uk-workers">LinkedIn survey of UK workers<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#linkedin-survey-of-uk-workers" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
-<ul>
-<li>2 in 5 predicted a significant change in their jobs in the next year due to AI</li>
-<li>Over 1/3 admitted to feeling overwhelmed by the amount there is to learn</li>
-</ul>
-<h3 id="european-central-bank-paper-1">European Central Bank paper<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#european-central-bank-paper-1" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
-<ul>
-<li>During the deep learning boom of the 2010s, opportunities for younger and high-skilled workers increased</li>
-<li>Fears of AI ending human labor may “be greatly exaggerated”</li>
-</ul>
-<h3 id="linkedin-survey-of-uk-workers-1">LinkedIn survey of UK workers<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#linkedin-survey-of-uk-workers-1" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
-<ul>
-<li>2 in 5 predicted a significant change in their jobs in the next year due to AI</li>
-<li>Over 1/3 admitted to feeling overwhelmed by the amount there is to learn</li>
-</ul>
-<h3 id="linkedin-survey-of-uk-workers-2">LinkedIn survey of UK workers<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#linkedin-survey-of-uk-workers-2" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
-<ul>
-<li>
-<p>2 in 5 predicted a significant change in their jobs in the next year due to AI</p>
-</li>
-<li>
-<p>Over 1/3 admitted to feeling overwhelmed by the amount there is to learn</p>
-<h4 id="key-characteristics">Key Characteristics<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#key-characteristics" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h4>
-</li>
-<li>
-<p>Structured example ordering (not random)</p>
-<ul>
-<li>
-<p>Typically easy-to-difficult progression</p>
-</li>
-<li>
-<p>Can be predefined or adaptive</p>
-</li>
-<li>
-<p>Mimics human learning processes</p>
-</li>
-<li>
-<p>Improves convergence and generalization</p>
-</li>
-<li>
-<p>Reduces training instability</p>
-<h2 id="technical-details">Technical Details<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#technical-details" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-<p><strong>Training Progression</strong>:</p>
-<pre><code>Stage 1: Simple examples (high confidence)
-Stage 2: Moderate examples (medium difficulty)
-Stage 3: Complex examples (challenging)
-Stage 4: Mixed or all examples
-</code></pre>
-<p><strong>Difficulty Metrics</strong>:</p>
-</li>
-<li>
-<p>Example complexity measures</p>
-</li>
-<li>
-<p>Model confidence/loss</p>
-</li>
-<li>
-<p>Domain-specific heuristics</p>
-</li>
-<li>
-<p>Data characteristics (length, rarity)</p>
-</li>
-<li>
-<p>Annotation agreement</p>
-<h2 id="usage-in-aiml">Usage in AI/ML<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#usage-in-aiml" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-<p>Curriculum learning is applied to machine translation by first training on short, simple sentences before introducing longer, more complex translations, improving both convergence speed and final BLEU scores.</p>
-<h4 id="academic-context">Academic Context<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#academic-context" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h4>
-<p>Inspired by human pedagogy, curriculum learning challenges the assumption that training examples should be presented in random order, demonstrating that strategic example ordering can significantly impact learning outcomes.</p>
-<h4 id="related-concepts">Related Concepts<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#related-concepts" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h4>
-</li>
-</ul>
-</li>
-<li>
-<p><strong>Transfer Learning</strong>: Knowledge building paradigm</p>
-<ul>
-<li>
-<p><strong>Self-Paced Learning</strong>: Model determines difficulty</p>
-</li>
-<li>
-<p><strong>Active Learning</strong>: Strategic example selection</p>
-</li>
-<li>
-<p><strong>Continual Learning</strong>: Sequential task learning</p>
-</li>
-<li>
-<p><strong>Multi-Task Learning</strong>: Related learning paradigm</p>
-<h2 id="curriculum-design-strategies">Curriculum Design Strategies<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#curriculum-design-strategies" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-<p><strong>Predefined Curriculum</strong>:</p>
-</li>
-<li>
-<p>Fixed ordering based on heuristics</p>
-</li>
-<li>
-<p>Domain knowledge guides design</p>
-</li>
-<li>
-<p>Simple to implement</p>
-</li>
-<li>
-<p>May not be optimal</p>
-<p><strong>Self-Paced Learning</strong>:</p>
-</li>
-<li>
-<p>Model determines difficulty dynamically</p>
-</li>
-<li>
-<p>Based on current loss/confidence</p>
-</li>
-<li>
-<p>Adaptive to model state</p>
-</li>
-<li>
-<p>More complex implementation</p>
-<p><strong>Teacher-Student Curriculum</strong>:</p>
-</li>
-<li>
-<p>Teacher model guides student progression</p>
-</li>
-<li>
-<p>Difficulty based on teacher confidence</p>
-</li>
-<li>
-<p>Leverages pre-trained knowledge</p>
-<p><strong>Automatic Curriculum</strong>:</p>
-</li>
-<li>
-<p>Learn curriculum alongside task</p>
-</li>
-<li>
-<p>Meta-learning approach</p>
-</li>
-<li>
-<p>Most flexible but complex</p>
-<h2 id="difficulty-measures">Difficulty Measures<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#difficulty-measures" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-<p><strong>For Text</strong>:</p>
-</li>
-<li>
-<p>Sentence length</p>
-</li>
-<li>
-<p>Vocabulary rarity</p>
-</li>
-<li>
-<p>Syntactic complexity</p>
-</li>
-<li>
-<p>Semantic ambiguity</p>
-<p><strong>For Vision</strong>:</p>
-</li>
-<li>
-<p>Image clutter</p>
-</li>
-<li>
-<p>Object count</p>
-</li>
-<li>
-<p>Lighting conditions</p>
-</li>
-<li>
-<p>Annotation agreement</p>
-<p><strong>General</strong>:</p>
-</li>
-<li>
-<p>Model loss on example</p>
-</li>
-<li>
-<p>Ensemble disagreement</p>
-</li>
-<li>
-<p>Feature complexity</p>
-</li>
-<li>
-<p>Label noise estimates</p>
-<h2 id="advantages">Advantages<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#advantages" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-<p><strong>Training Benefits</strong>:</p>
-</li>
-<li>
-<p>Faster convergence</p>
-</li>
-<li>
-<p>More stable optimization</p>
-</li>
-<li>
-<p>Better local minima</p>
-</li>
-<li>
-<p>Reduced catastrophic forgetting</p>
-<p><strong>Performance Benefits</strong>:</p>
-</li>
-<li>
-<p>Improved generalization</p>
-</li>
-<li>
-<p>Better final performance</p>
-</li>
-<li>
-<p>More robust features</p>
-</li>
-<li>
-<p>Enhanced sample efficiency</p>
-<h2 id="challenges">Challenges<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#challenges" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-<p><strong>Curriculum Design</strong>:</p>
-</li>
-<li>
-<p>Defining difficulty appropriately</p>
-</li>
-<li>
-<p>Balancing progression speed</p>
-</li>
-<li>
-<p>Task-specific metrics needed</p>
-</li>
-<li>
-<p>May require domain expertise</p>
-<p><strong>Implementation</strong>:</p>
-</li>
-<li>
-<p>Computational overhead for sorting</p>
-</li>
-<li>
-<p>Difficulty assessment costs</p>
-</li>
-<li>
-<p>Curriculum adaptation complexity</p>
-</li>
-<li>
-<p>Risk of suboptimal curricula</p>
-<h2 id="applications">Applications<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#applications" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-<p><strong>Language Models</strong>:</p>
-</li>
-<li>
-<p>Start with short sequences</p>
-</li>
-<li>
-<p>Progress to longer contexts</p>
-</li>
-<li>
-<p>Simple grammar to complex syntax</p>
-<p><strong>Computer Vision</strong>:</p>
-</li>
-<li>
-<p>Clear images before cluttered</p>
-</li>
-<li>
-<p>Simple shapes before complex scenes</p>
-</li>
-<li>
-<p>Standard lighting before difficult conditions</p>
-<p><strong>Reinforcement Learning</strong>:</p>
-</li>
-<li>
-<p>Simple environments first</p>
-</li>
-<li>
-<p>Gradually increase task complexity</p>
-</li>
-<li>
-<p>Shaped reward progression</p>
-<p><strong>Multi-Task Learning</strong>:</p>
-</li>
-<li>
-<p>Easier auxiliary tasks first</p>
-</li>
-<li>
-<p>Progress to main task</p>
-</li>
-<li>
-<p>Task ordering for transfer</p>
-<h2 id="training-phases">Training Phases<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#training-phases" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-<p><strong>Phase 1: Foundation</strong>:</p>
-</li>
-<li>
-<p>Easiest 20-30% of examples</p>
-</li>
-<li>
-<p>Build basic feature detectors</p>
-</li>
-<li>
-<p>Establish stable optimization</p>
-<p><strong>Phase 2: Expansion</strong>:</p>
-</li>
-<li>
-<p>Introduce moderate difficulty</p>
-</li>
-<li>
-<p>Broaden capability coverage</p>
-</li>
-<li>
-<p>Refine representations</p>
-<p><strong>Phase 3: Challenge</strong>:</p>
-</li>
-<li>
-<p>Hardest examples</p>
-</li>
-<li>
-<p>Fine-tune decision boundaries</p>
-</li>
-<li>
-<p>Address edge cases</p>
-<p><strong>Phase 4: Integration</strong>:</p>
-</li>
-<li>
-<p>Mixed difficulty</p>
-</li>
-<li>
-<p>Prevent forgetting</p>
-</li>
-<li>
-<p>Final optimization</p>
-<h2 id="best-practices">Best Practices<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#best-practices" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-<p><strong>Design Principles</strong>:</p>
-</li>
-<li>
-<p>Start simple but not trivial</p>
-</li>
-<li>
-<p>Progress gradually not abruptly</p>
-</li>
-<li>
-<p>Include difficulty mixing later</p>
-</li>
-<li>
-<p>Validate curriculum empirically</p>
-<p><strong>Monitoring</strong>:</p>
-</li>
-<li>
-<p>Track per-difficulty performance</p>
-</li>
-<li>
-<p>Adjust progression if needed</p>
-</li>
-<li>
-<p>Watch for premature difficulty increase</p>
-</li>
-<li>
-<p>Ensure hard examples eventually included</p>
-<p><strong>Combination Strategies</strong>:</p>
-</li>
-<li>
-<p>Mix with data augmentation</p>
-</li>
-<li>
-<p>Combine with regularization</p>
-</li>
-<li>
-<p>Integrate with multi-task learning</p>
-</li>
-<li>
-<p>Use with transfer learning</p>
-<h2 id="empirical-findings">Empirical Findings<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#empirical-findings" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-<p><strong>When Curriculum Helps</strong>:</p>
-</li>
-<li>
-<p>Complex tasks with clear difficulty gradients</p>
-</li>
-<li>
-<p>High-capacity models prone to overfitting</p>
-</li>
-<li>
-<p>Limited training data</p>
-</li>
-<li>
-<p>Noisy or imbalanced data</p>
-</li>
-<li>
-<p>Unstable optimization</p>
-<p><strong>When Less Effective</strong>:</p>
-</li>
-<li>
-<p>Very simple tasks</p>
-</li>
-<li>
-<p>Ambiguous difficulty orderings</p>
-</li>
-<li>
-<p>Tasks without clear progression</p>
-</li>
-<li>
-<p>When difficulty metrics unreliable</p>
-<h2 id="historical-development">Historical Development<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#historical-development" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-</li>
-<li>
-<p>2009: Bengio et al. introduce curriculum learning</p>
-</li>
-<li>
-<p>2010s: Applications across domains</p>
-</li>
-<li>
-<p>2015+: Self-paced and adaptive curricula</p>
-</li>
-<li>
-<p>2020+: Integration with modern deep learning</p>
-</li>
-<li>
-<p>2023+: Automated curriculum design</p>
+<html lang="en" dir="ltr"><head><title>Curriculum Learning</title><meta charset="utf-8"/><link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com"/><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted Grotesk:wght@400;700&amp;family=Source Sans Pro:ital,wght@0,400;0,600;1,400;1,600&amp;family=IBM Plex Mono:wght@400;600&amp;display=swap"/><link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin="anonymous"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><meta name="og:site_name" content="Narrative Goldmine"/><meta property="og:title" content="Curriculum Learning"/><meta property="og:type" content="website"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="Curriculum Learning"/><meta name="twitter:description" content="Curriculum learning is a machine-learning training strategy in which examples or tasks are presented to a model in a deliberate, meaningful order, usually from easier to harder, instead of being sampled at random."/><meta property="og:description" content="Curriculum learning is a machine-learning training strategy in which examples or tasks are presented to a model in a deliberate, meaningful order, usually from easier to harder, instead of being sampled at random."/><meta property="og:image:alt" content="Curriculum learning is a machine-learning training strategy in which examples or tasks are presented to a model in a deliberate, meaningful order, usually from easier to harder, instead of being sampled at random."/><meta property="og:image" content="https://narrativegoldmine.com/notes/static/og-image.png"/><meta property="og:image:url" content="https://narrativegoldmine.com/notes/static/og-image.png"/><meta name="twitter:image" content="https://narrativegoldmine.com/notes/static/og-image.png"/><meta property="og:image:type" content="image/.png"/><meta property="twitter:domain" content="narrativegoldmine.com/notes"/><meta property="og:url" content="https://narrativegoldmine.com/notes/pages/Curriculum-Learning"/><meta property="twitter:url" content="https://narrativegoldmine.com/notes/pages/Curriculum-Learning"/><link rel="icon" href="../static/icon.png"/><meta name="description" content="Curriculum learning is a machine-learning training strategy in which examples or tasks are presented to a model in a deliberate, meaningful order, usually from easier to harder, instead of being sampled at random."/><meta name="generator" content="Quartz"/><link href="../index.css" rel="stylesheet" type="text/css" spa-preserve/><link href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" rel="stylesheet" type="text/css" spa-preserve/><script src="../prescript.js" type="application/javascript" spa-preserve></script><script type="application/javascript" spa-preserve>const fetchData = fetch("../static/contentIndex.json").then(data => data.json())</script><link rel="alternate" type="application/rss+xml" title="RSS Feed" href="https://narrativegoldmine.com/notes/index.xml"/></head><body data-slug="pages/Curriculum-Learning"><div id="quartz-root" class="page"><div id="quartz-body"><div class="left sidebar"><h2 class="page-title"><a href="..">Narrative Goldmine</a></h2><div class="spacer mobile-only"></div><div class="flex-component" style="flex-direction: row; flex-wrap: nowrap; gap: 1rem;"><div style="flex-grow: 1; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><div class="search"><button class="search-button"><svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 19.9 19.7"><title>Search</title><g class="search-path" fill="none"><path stroke-linecap="square" d="M18.5 18.3l-5.4-5.4"></path><circle cx="8" cy="8" r="7"></circle></g></svg><p>Search</p></button><div class="search-container"><div class="search-space"><input autocomplete="off" class="search-bar" name="search" type="text" aria-label="Search for something" placeholder="Search for something"/><div class="search-layout" data-preview="true"></div></div></div></div></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="darkmode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="dayIcon" x="0px" y="0px" viewBox="0 0 35 35" style="enable-background:new 0 0 35 35" xml:space="preserve" aria-label="Dark mode"><title>Dark mode</title><path d="M6,17.5C6,16.672,5.328,16,4.5,16h-3C0.672,16,0,16.672,0,17.5    S0.672,19,1.5,19h3C5.328,19,6,18.328,6,17.5z M7.5,26c-0.414,0-0.789,0.168-1.061,0.439l-2,2C4.168,28.711,4,29.086,4,29.5    C4,30.328,4.671,31,5.5,31c0.414,0,0.789-0.168,1.06-0.44l2-2C8.832,28.289,9,27.914,9,27.5C9,26.672,8.329,26,7.5,26z M17.5,6    C18.329,6,19,5.328,19,4.5v-3C19,0.672,18.329,0,17.5,0S16,0.672,16,1.5v3C16,5.328,16.671,6,17.5,6z M27.5,9    c0.414,0,0.789-0.168,1.06-0.439l2-2C30.832,6.289,31,5.914,31,5.5C31,4.672,30.329,4,29.5,4c-0.414,0-0.789,0.168-1.061,0.44    l-2,2C26.168,6.711,26,7.086,26,7.5C26,8.328,26.671,9,27.5,9z M6.439,8.561C6.711,8.832,7.086,9,7.5,9C8.328,9,9,8.328,9,7.5    c0-0.414-0.168-0.789-0.439-1.061l-2-2C6.289,4.168,5.914,4,5.5,4C4.672,4,4,4.672,4,5.5c0,0.414,0.168,0.789,0.439,1.06    L6.439,8.561z M33.5,16h-3c-0.828,0-1.5,0.672-1.5,1.5s0.672,1.5,1.5,1.5h3c0.828,0,1.5-0.672,1.5-1.5S34.328,16,33.5,16z     M28.561,26.439C28.289,26.168,27.914,26,27.5,26c-0.828,0-1.5,0.672-1.5,1.5c0,0.414,0.168,0.789,0.439,1.06l2,2    C28.711,30.832,29.086,31,29.5,31c0.828,0,1.5-0.672,1.5-1.5c0-0.414-0.168-0.789-0.439-1.061L28.561,26.439z M17.5,29    c-0.829,0-1.5,0.672-1.5,1.5v3c0,0.828,0.671,1.5,1.5,1.5s1.5-0.672,1.5-1.5v-3C19,29.672,18.329,29,17.5,29z M17.5,7    C11.71,7,7,11.71,7,17.5S11.71,28,17.5,28S28,23.29,28,17.5S23.29,7,17.5,7z M17.5,25c-4.136,0-7.5-3.364-7.5-7.5    c0-4.136,3.364-7.5,7.5-7.5c4.136,0,7.5,3.364,7.5,7.5C25,21.636,21.636,25,17.5,25z"></path></svg><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="nightIcon" x="0px" y="0px" viewBox="0 0 100 100" style="enable-background:new 0 0 100 100" xml:space="preserve" aria-label="Light mode"><title>Light mode</title><path d="M96.76,66.458c-0.853-0.852-2.15-1.064-3.23-0.534c-6.063,2.991-12.858,4.571-19.655,4.571  C62.022,70.495,50.88,65.88,42.5,57.5C29.043,44.043,25.658,23.536,34.076,6.47c0.532-1.08,0.318-2.379-0.534-3.23  c-0.851-0.852-2.15-1.064-3.23-0.534c-4.918,2.427-9.375,5.619-13.246,9.491c-9.447,9.447-14.65,22.008-14.65,35.369  c0,13.36,5.203,25.921,14.65,35.368s22.008,14.65,35.368,14.65c13.361,0,25.921-5.203,35.369-14.65  c3.872-3.871,7.064-8.328,9.491-13.246C97.826,68.608,97.611,67.309,96.76,66.458z"></path></svg></button></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="readermode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="readerIcon" fill="currentColor" stroke="currentColor" stroke-width="0.2" stroke-linecap="round" stroke-linejoin="round" width="64px" height="64px" viewBox="0 0 24 24" aria-label="Reader mode"><title>Reader mode</title><g transform="translate(-1.8, -1.8) scale(1.15, 1.2)"><path d="M8.9891247,2.5 C10.1384702,2.5 11.2209868,2.96705384 12.0049645,3.76669482 C12.7883914,2.96705384 13.8709081,2.5 15.0202536,2.5 L18.7549359,2.5 C19.1691495,2.5 19.5049359,2.83578644 19.5049359,3.25 L19.5046891,4.004 L21.2546891,4.00457396 C21.6343849,4.00457396 21.9481801,4.28672784 21.9978425,4.6528034 L22.0046891,4.75457396 L22.0046891,20.25 C22.0046891,20.6296958 21.7225353,20.943491 21.3564597,20.9931534 L21.2546891,21 L2.75468914,21 C2.37499337,21 2.06119817,20.7178461 2.01153575,20.3517706 L2.00468914,20.25 L2.00468914,4.75457396 C2.00468914,4.37487819 2.28684302,4.061083 2.65291858,4.01142057 L2.75468914,4.00457396 L4.50368914,4.004 L4.50444233,3.25 C4.50444233,2.87030423 4.78659621,2.55650904 5.15267177,2.50684662 L5.25444233,2.5 L8.9891247,2.5 Z M4.50368914,5.504 L3.50468914,5.504 L3.50468914,19.5 L10.9478955,19.4998273 C10.4513189,18.9207296 9.73864328,18.5588115 8.96709342,18.5065584 L8.77307039,18.5 L5.25444233,18.5 C4.87474657,18.5 4.56095137,18.2178461 4.51128895,17.8517706 L4.50444233,17.75 L4.50368914,5.504 Z M19.5049359,17.75 C19.5049359,18.1642136 19.1691495,18.5 18.7549359,18.5 L15.2363079,18.5 C14.3910149,18.5 13.5994408,18.8724714 13.0614828,19.4998273 L20.5046891,19.5 L20.5046891,5.504 L19.5046891,5.504 L19.5049359,17.75 Z M18.0059359,3.999 L15.0202536,4 L14.8259077,4.00692283 C13.9889509,4.06666544 13.2254227,4.50975805 12.7549359,5.212 L12.7549359,17.777 L12.7782651,17.7601316 C13.4923805,17.2719483 14.3447024,17 15.2363079,17 L18.0059359,16.999 L18.0056891,4.798 L18.0033792,4.75457396 L18.0056891,4.71 L18.0059359,3.999 Z M8.9891247,4 L6.00368914,3.999 L6.00599909,4.75457396 L6.00599909,4.75457396 L6.00368914,4.783 L6.00368914,16.999 L8.77307039,17 C9.57551536,17 10.3461406,17.2202781 11.0128313,17.6202194 L11.2536891,17.776 L11.2536891,5.211 C10.8200889,4.56369974 10.1361548,4.13636104 9.37521067,4.02745763 L9.18347055,4.00692283 L8.9891247,4 Z"></path></g></svg></button></div></div><div class="explorer" data-behavior="link" data-collapsed="collapsed" data-savestate="true" data-data-fns="{&quot;order&quot;:[&quot;filter&quot;,&quot;map&quot;,&quot;sort&quot;],&quot;sortFn&quot;:&quot;(a,b)=>!a.isFolder&amp;&amp;!b.isFolder||a.isFolder&amp;&amp;b.isFolder?a.displayName.localeCompare(b.displayName,void 0,{numeric:!0,sensitivity:\&quot;base\&quot;}):!a.isFolder&amp;&amp;b.isFolder?1:-1&quot;,&quot;filterFn&quot;:&quot;node=>node.slugSegment!==\&quot;tags\&quot;&quot;,&quot;mapFn&quot;:&quot;node=>node&quot;}"><button type="button" class="explorer-toggle mobile-explorer hide-until-loaded" data-mobile="true" aria-controls="explorer-2112"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide-menu"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg></button><button type="button" class="title-button explorer-toggle desktop-explorer" data-mobile="false" aria-expanded="true"><h2>Explorer</h2><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><div id="explorer-2112" class="explorer-content" aria-expanded="false" role="group"><ul class="explorer-ul overflow" id="list-0"><li class="overflow-end"></li></ul></div><template id="template-file"><li><a href="#"></a></li></template><template id="template-folder"><li><div class="folder-container"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="folder-icon"><polyline points="6 9 12 15 18 9"></polyline></svg><div><button class="folder-button"><span class="folder-title"></span></button></div></div><div class="folder-outer"><ul class="content"></ul></div></li></template></div></div><div class="center"><div class="page-header"><div class="popover-hint"><nav class="breadcrumb-container" aria-label="breadcrumbs"><div class="breadcrumb-element"><a href="../">Home</a><p> ❯ </p></div><div class="breadcrumb-element"><a href="../pages/">pages</a><p> ❯ </p></div><div class="breadcrumb-element"><a href>Curriculum Learning</a></div></nav><h1 class="article-title">Curriculum Learning</h1><p show-comma="true" class="content-meta"><time datetime="2026-11-29T08:31:28.626Z">29 Nov 2026</time><span>10 min read</span></p><div class="properties"><h3 class="properties-title">Properties</h3><table class="properties-table"><tbody><tr><th scope="row">Type</th><td><ul class="properties-values"><li><span>Class</span></li></ul></td></tr><tr><th scope="row">Resource</th><td><ul class="properties-values"><li><span>urn:ngm:class:curriculum-learning</span></li></ul></td></tr><tr><th scope="row">Domain</th><td><ul class="properties-values"><li><span>machine-learning</span></li></ul></td></tr><tr><th scope="row">Status</th><td><ul class="properties-values"><li><span>stable</span></li></ul></td></tr><tr><th scope="row">Maturity</th><td><ul class="properties-values"><li><span>emerging</span></li></ul></td></tr><tr><th scope="row">Quality</th><td><ul class="properties-values"><li><span>0.72</span></li></ul></td></tr><tr><th scope="row">Is a</th><td><ul class="properties-values"><li><a href="../AI-Technique" class="internal">AI Technique</a></li></ul></td></tr><tr><th scope="row">Has part</th><td><ul class="properties-values"><li><a href="../self-paced-learning" class="internal">Self-Paced Learning</a></li><li><a href="../teacher-student-curriculum" class="internal">Teacher-Student Curriculum</a></li><li><a href="../automatic-curriculum" class="internal">Automatic Curriculum</a></li></ul></td></tr><tr><th scope="row">Requires</th><td><ul class="properties-values"><li><a href="../pages/Training-Data" class="internal">Training Data</a></li><li><a href="../difficulty-assessment" class="internal">Difficulty Assessment</a></li></ul></td></tr><tr><th scope="row">Enables</th><td><ul class="properties-values"><li><a href="../pages/Model-Performance" class="internal">Model Performance</a></li><li><a href="../pages/Computer-Vision" class="internal">Computer Vision</a></li><li><a href="../pages/Sample-Efficiency" class="internal">Sample Efficiency</a></li></ul></td></tr><tr><th scope="row">Sources</th><td><ul class="properties-values"><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">id:</span> <span>1</span></span><span class="properties-entry"> · <span class="properties-entry-key">resource:</span> <span>https://doi.org/10.1145/1553374.1553380</span></span></li><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">id:</span> <span>2</span></span><span class="properties-entry"> · <span class="properties-entry-key">resource:</span> <span>https://doi.org/10.1016/0010-0277(93)90058-4</span></span></li><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">id:</span> <span>3</span></span><span class="properties-entry"> · <span class="properties-entry-key">resource:</span> <span>https://arxiv.org/abs/2010.13166</span></span></li><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">id:</span> <span>4</span></span><span class="properties-entry"> · <span class="properties-entry-key">resource:</span> <span>https://arxiv.org/abs/2101.10382</span></span></li><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">id:</span> <span>5</span></span><span class="properties-entry"> · <span class="properties-entry-key">resource:</span> <span>https://arxiv.org/abs/1903.09848</span></span></li><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">id:</span> <span>6</span></span><span class="properties-entry"> · <span class="properties-entry-key">resource:</span> <span>https://arxiv.org/abs/1904.03626</span></span></li><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">id:</span> <span>7</span></span><span class="properties-entry"> · <span class="properties-entry-key">resource:</span> <span>https://arxiv.org/abs/1707.00183</span></span></li><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">id:</span> <span>8</span></span><span class="properties-entry"> · <span class="properties-entry-key">resource:</span> <span>https://arxiv.org/abs/1704.03003</span></span></li><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">id:</span> <span>9</span></span><span class="properties-entry"> · <span class="properties-entry-key">resource:</span> <span>https://arxiv.org/abs/2003.04960</span></span></li><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">id:</span> <span>10</span></span><span class="properties-entry"> · <span class="properties-entry-key">resource:</span> <span>https://arxiv.org/abs/2405.07490</span></span></li><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">id:</span> <span>11</span></span><span class="properties-entry"> · <span class="properties-entry-key">resource:</span> <span>https://arxiv.org/abs/2504.05520</span></span></li><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">id:</span> <span>12</span></span><span class="properties-entry"> · <span class="properties-entry-key">resource:</span> <span>https://arxiv.org/abs/2506.09016</span></span></li><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">id:</span> <span>13</span></span><span class="properties-entry"> · <span class="properties-entry-key">resource:</span> <span>https://arxiv.org/abs/2506.06632</span></span></li><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">id:</span> <span>14</span></span><span class="properties-entry"> · <span class="properties-entry-key">resource:</span> <span>https://arxiv.org/abs/2510.01037</span></span></li><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">id:</span> <span>15</span></span><span class="properties-entry"> · <span class="properties-entry-key">resource:</span> <span>https://arxiv.org/abs/2012.03107</span></span></li><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">id:</span> <span>16</span></span><span class="properties-entry"> · <span class="properties-entry-key">resource:</span> <span>https://arxiv.org/abs/2510.19099</span></span></li><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">id:</span> <span>17</span></span><span class="properties-entry"> · <span class="properties-entry-key">resource:</span> <span>https://arxiv.org/abs/2603.27226</span></span></li></ul></td></tr><tr><th scope="row">Generated</th><td><ul class="properties-values"><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">by:</span> <span>did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a</span></span><span class="properties-entry"> · <span class="properties-entry-key">via:</span> <span>agent:fill-mesh/1.0</span></span><span class="properties-entry"> · <span class="properties-entry-key">at:</span> <span>2026-11-28T22:00:00Z</span></span></li></ul></td></tr><tr><th scope="row">Bridges to</th><td><ul class="properties-values"><li><a href="../pages/Reinforcement-Learning" class="internal">Reinforcement Learning</a></li><li><a href="../pages/Natural-Language-Processing" class="internal">Natural Language Processing</a></li><li><a href="../pages/Robotics" class="internal">Robotics</a></li><li><a href="../pages/Computer-Vision" class="internal">Computer Vision</a></li></ul></td></tr><tr><th scope="row">Contrasts with</th><td><ul class="properties-values"><li><a href="../pages/Random-Sampling" class="internal">Random Sampling</a></li><li><a href="../anti-curriculum" class="internal">Anti-Curriculum</a></li></ul></td></tr><tr><th scope="row">Depends on</th><td><ul class="properties-values"><li><a href="../pages/Supervised-Learning" class="internal">Supervised Learning</a></li><li><a href="../pages/Optimisation-Algorithm" class="internal">Optimisation Algorithm</a></li></ul></td></tr><tr><th scope="row">Legacy term id</th><td><ul class="properties-values"><li><span>AI-0260</span></li></ul></td></tr><tr><th scope="row">Links</th><td><ul class="properties-values"><li><a href="../ieee-cvf-international-conference-on-computer-vision" class="internal">IEEE/CVF International Conference on Computer Vision</a></li><li><a href="../ieee-transactions-on-pattern-analysis-and-machine-intelligence" class="internal">IEEE Transactions on Pattern Analysis and Machine Intelligence</a></li><li><a href="../computer-vision" class="internal">Computer Vision</a></li><li><a href="../metaverse" class="internal">MetaverseDomain</a></li></ul></td></tr><tr><th scope="row">Related to</th><td><ul class="properties-values"><li><a href="../training-strategy" class="internal">Training Strategy</a></li><li><a href="../pages/Machine-Learning" class="internal">Machine Learning</a></li><li><a href="../pages/Transfer-Learning" class="internal">Transfer Learning</a></li><li><a href="../pages/Contrastive-Learning" class="internal">Contrastive Learning</a></li><li><a href="../pages/Active-Learning" class="internal">Active Learning</a></li><li><a href="../pages/Continual-Learning" class="internal">Continual Learning</a></li><li><a href="../pages/Meta-Learning" class="internal">Meta-Learning</a></li></ul></td></tr><tr><th scope="row">Uses</th><td><ul class="properties-values"><li><a href="../pages/Deep-Learning" class="internal">Deep Learning</a></li><li><a href="../difficulty-measure" class="internal">Difficulty Measure</a></li><li><a href="../data-ordering" class="internal">Data Ordering</a></li></ul></td></tr></tbody></table></div></div></div><article class="popover-hint"><p>Curriculum learning is a machine-learning training strategy in which examples or tasks are presented to a model in a deliberate, meaningful order, usually from easier to harder, instead of being sampled at random. Modelled on the way people are taught, it is used to speed convergence, improve generalisation or stabilise optimisation, and it is applied across supervised learning, reinforcement learning and the training of large language models.</p>
+<h2 id="core-idea">Core idea<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#core-idea" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>Standard training of a <a href="../pages/Neural-Network" class="internal alias" data-slug="pages/Neural-Network">Neural Network</a> draws minibatches uniformly at random from the <a href="../pages/Training-Data" class="internal alias" data-slug="pages/Training-Data">Training Data</a>, so every example is equally likely at every step. Curriculum learning replaces this with a schedule: the model first sees material that is easy in some defined sense, and harder material is introduced as training proceeds. The intuition comes from human and animal education, where foundations are taught before advanced topics.</p>
+<p>Bengio and colleagues gave the idea its modern name in 2009. They framed a curriculum as a continuation method for non-convex optimisation, in which a sequence of increasingly difficult training distributions guides the learner towards better minima, and they reported gains on a shape-recognition task and on language modelling.<sup><a href="#user-content-fn-1" id="user-content-fnref-1" data-footnote-ref aria-describedby="footnote-label" class="internal alias">1</a></sup> The same intuition had been argued earlier by Elman, whose 1993 experiments on recurrent networks learning grammar found that training succeeded when the network began with simple sentences, or with limited memory, but failed on the full task from the outset.<sup><a href="#user-content-fn-2" id="user-content-fnref-2" data-footnote-ref aria-describedby="footnote-label" class="internal alias">2</a></sup></p>
+<h2 id="formal-framework">Formal framework<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#formal-framework" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>A survey by Wang, Chen and Zhu proposed a general decomposition that most later work follows. A curriculum has a difficulty measurer, which scores each example or task, and a training scheduler, which decides when and how much of the harder material enters training.<sup><a href="#user-content-fn-3" id="user-content-fnref-3" data-footnote-ref aria-describedby="footnote-label" class="internal alias">3</a></sup> A later survey by Soviany and colleagues organised the field by data type, task and the way the curriculum is constructed, and covered vision, language, audio and reinforcement learning.<sup><a href="#user-content-fn-4" id="user-content-fnref-4" data-footnote-ref aria-describedby="footnote-label" class="internal alias">4</a></sup></p>
+<h3 id="difficulty-measures">Difficulty measures<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#difficulty-measures" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p>Difficulty can be set by hand from domain knowledge or computed. Typical hand-crafted proxies are sentence length, vocabulary rarity or syntactic complexity for text; object count, clutter or image quality for <a href="../pages/Computer-Vision" class="internal alias" data-slug="pages/Computer-Vision">Computer Vision</a>; and the number of reasoning steps in a problem. Computed measures use the model itself, through the loss or confidence on each example, or an auxiliary model such as a pretrained teacher or an ensemble whose disagreement signals a hard example. Label-noise estimates and annotation agreement are also used, because noisy or contested examples tend to be harder to learn from.</p>
+<h3 id="schedulers">Schedulers<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#schedulers" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p>A fixed schedule sorts or buckets the data in advance and moves through the buckets in stages. A pacing function instead controls the fraction of the data, ranked by difficulty, that is available at each step; Platanios and colleagues tied this pacing to the model’s estimated competence, so the available material grows as the learner improves.<sup><a href="#user-content-fn-5" id="user-content-fnref-5" data-footnote-ref aria-describedby="footnote-label" class="internal alias">5</a></sup> Hacohen and Weinshall studied curricula for image classification with networks and showed that ordering and pacing both affect convergence, with the larger gains appearing early in training.<sup><a href="#user-content-fn-6" id="user-content-fnref-6" data-footnote-ref aria-describedby="footnote-label" class="internal alias">6</a></sup> Most schedules finish by returning to the full, mixed distribution so that the hardest examples do not dominate and earlier material is not forgotten.</p>
 <h2 id="variants">Variants<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#variants" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-<p><strong>Anti-Curriculum</strong>:</p>
-</li>
-<li>
-<p>Start with hard examples</p>
-</li>
-<li>
-<p>Can work for specific scenarios</p>
-</li>
-<li>
-<p>Less common but occasionally effective</p>
-<p><strong>Mixed Curriculum</strong>:</p>
-</li>
-<li>
-<p>Combine easy and hard</p>
-</li>
-<li>
-<p>More balanced approach</p>
-</li>
-<li>
-<p>Reduces forgetting risk</p>
-<p><strong>Spiral Curriculum</strong>:</p>
-</li>
-<li>
-<p>Revisit concepts with increasing depth</p>
-</li>
-<li>
-<p>Mimics educational practice</p>
-</li>
-<li>
-<p>Good for continual learning</p>
-<h2 id="significance">Significance<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#significance" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-<p>Curriculum learning demonstrates that the order of example presentation matters, challenging random shuffling assumptions and enabling more efficient and effective training through pedagogically inspired strategies.</p>
-<h2 id="owl-functional-syntax">OWL Functional Syntax<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#owl-functional-syntax" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-<h2 id="uk-english-notes">UK English Notes<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#uk-english-notes" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-</li>
-<li>
-<p>“Generalisation” (not “generalization”)</p>
-</li>
-<li>
-<p>“Optimisation” (not “optimization”)</p>
-</li>
-<li>
-<p>“Organised” (not “organized”)</p>
-<p><strong>Last Updated</strong>: 2025-10-27
-<strong>Verification Status</strong>: Verified against curriculum learning literature</p>
-<h2 id="academic-context-1">Academic Context<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#academic-context-1" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-</li>
-</ul>
-</li>
-<li>
-<p>Brief contextual overview</p>
-</li>
-<li>
-<p>Curriculum learning is a machine learning training strategy in which models are exposed to examples in a structured sequence, typically progressing from simple to complex, inspired by pedagogical principles in human education.</p>
-</li>
-<li>
-<p>The approach aims to mimic the natural learning process, where foundational concepts are mastered before advancing to more challenging material.</p>
-</li>
-<li>
-<p>Key developments and current state</p>
-</li>
-<li>
-<p>The concept was formally introduced by Bengio et al. in 2009, building on earlier work in neural networks and cognitive science.</p>
-</li>
-<li>
-<p>Curriculum learning has since become a well-established paradigm, particularly in deep learning and reinforcement learning, with ongoing research into adaptive and automated curriculum design.</p>
-</li>
-<li>
-<p>Academic foundations</p>
-</li>
-<li>
-<p>The technique draws from psychology (shaping in animal learning) and educational theory (structured curricula).</p>
-</li>
-<li>
-<p>It is closely related to self-paced learning and transfer learning, but distinguishes itself by the explicit sequencing of training data.</p>
-<h2 id="current-landscape-2025">Current Landscape (2025)<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#current-landscape-2025" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-</li>
-<li>
-<p>Industry adoption and implementations</p>
-</li>
-<li>
-<p>Curriculum learning is widely adopted in sectors requiring robust and efficient model training, such as natural language processing, computer vision, and robotics.</p>
-</li>
-<li>
-<p>Major platforms like TensorFlow and PyTorch support curriculum learning through custom training loops and third-party libraries.</p>
-</li>
-<li>
-<p>In the UK, companies such as DeepMind (London) and Faculty (London) have integrated curriculum learning into their AI pipelines for tasks ranging from language translation to autonomous systems.</p>
-</li>
-<li>
-<p>Notable organisations and platforms</p>
-</li>
-<li>
-<p>DeepMind: Uses curriculum learning in reinforcement learning for game-playing agents.</p>
-</li>
-<li>
-<p>Faculty: Applies curriculum learning in NLP and computer vision projects for public sector clients.</p>
-</li>
-<li>
-<p>OpenTrain AI: Provides tools and frameworks for curriculum learning in various domains.</p>
-</li>
-<li>
-<p>UK and North England examples where relevant</p>
-</li>
-<li>
-<p>The University of Manchester’s AI research group has explored curriculum learning in medical imaging, improving diagnostic accuracy by training models on progressively complex cases.</p>
-</li>
-<li>
-<p>Leeds-based AI startups, such as Graphcore, have experimented with curriculum learning to enhance the performance of their AI chips in real-world applications.</p>
-</li>
-<li>
-<p>Newcastle University’s Centre for Data Science has published work on curriculum learning for environmental monitoring, using satellite imagery to track changes in urban and rural landscapes.</p>
-</li>
-<li>
-<p>Technical capabilities and limitations</p>
-</li>
-<li>
-<p>Curriculum learning can significantly improve convergence speed, final performance, and generalization, especially in tasks with a clear hierarchy of difficulty.</p>
-</li>
-<li>
-<p>However, the effectiveness depends on the ability to accurately define and sequence the difficulty of training examples, which can be challenging in some domains.</p>
-</li>
-<li>
-<p>Standards and frameworks</p>
-</li>
-<li>
-<p>There is no universal standard for curriculum learning, but best practices include clear criteria for difficulty, regular evaluation of model performance, and adaptive curriculum design.</p>
-</li>
-<li>
-<p>Libraries like CurML provide tools for implementing curriculum learning in various machine learning frameworks.</p>
-<h2 id="research--literature">Research &amp; Literature<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#research--literature" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-</li>
-<li>
-<p>Key academic papers and sources</p>
-</li>
-<li>
-<p>Bengio, Y., Louradour, J., Collobert, R., &amp; Weston, J. (2009). Curriculum learning. In <em>Proceedings of the 26th Annual International Conference on Machine Learning</em> (pp. 41-48). ACM. DOI: 10.1145/1553374.1553380</p>
-</li>
-<li>
-<p>Elman, J. L. (1993). Learning and development in neural networks: The importance of starting small. <em>Cognition</em>, 48(1), 71-99. DOI: 10.1016/0010-0277(93)90058-4</p>
-</li>
-<li>
-<p>Zhang, Y., et al. (2021). Adaptive Curriculum Learning. In <em>Proceedings of the IEEE/CVF International Conference on Computer Vision</em> (pp. 499-508). IEEE. DOI: 10.1109/iccv48922.2021.00502</p>
-</li>
-<li>
-<p>Wang, Y., et al. (2022). Adaptive Curriculum Learning for Video Captioning. <em>IEEE Access</em>, 10, 24567-24578. DOI: 10.1109/access.2022.3160451</p>
-</li>
-<li>
-<p>Liu, Y., et al. (2021). A Survey on Curriculum Learning. <em>IEEE Transactions on Pattern Analysis and Machine Intelligence</em>, 43(10), 3321-3338. DOI: 10.1109/tpami.2021.3069908</p>
-</li>
-<li>
-<p>Ongoing research directions</p>
-</li>
-<li>
-<p>Automated curriculum design: Developing algorithms that can dynamically adjust the difficulty of training examples based on model performance.</p>
-</li>
-<li>
-<p>Multi-modal curriculum learning: Extending the approach to tasks involving multiple data modalities, such as text and images.</p>
-</li>
-<li>
-<p>Transfer learning and curriculum learning: Investigating how curriculum learning can be combined with transfer learning to improve performance on new tasks.</p>
-<h2 id="uk-context">UK Context<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#uk-context" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-</li>
-<li>
-<p>British contributions and implementations</p>
-</li>
-<li>
-<p>The UK has been at the forefront of curriculum learning research, with significant contributions from institutions like the University of Cambridge, University College London, and the Alan Turing Institute.</p>
-</li>
-<li>
-<p>British researchers have published influential papers on curriculum learning in NLP, computer vision, and reinforcement learning.</p>
-</li>
-<li>
-<p>North England innovation hubs (if relevant)</p>
-</li>
-<li>
-<p>The University of Manchester’s AI research group has made notable contributions to curriculum learning in medical imaging.</p>
-</li>
-<li>
-<p>Leeds-based AI startups, such as Graphcore, have explored curriculum learning for hardware optimization.</p>
-</li>
-<li>
-<p>Newcastle University’s Centre for Data Science has applied curriculum learning to environmental monitoring and urban planning.</p>
-</li>
-<li>
-<p>Regional case studies</p>
-</li>
-<li>
-<p>Manchester: A study at the University of Manchester used curriculum learning to train models for early detection of diabetic retinopathy, improving diagnostic accuracy by 15% compared to traditional training methods.</p>
-</li>
-<li>
-<p>Leeds: Graphcore’s AI chips have been optimized using curriculum learning, resulting in a 20% reduction in training time for complex models.</p>
-</li>
-<li>
-<p>Newcastle: The Centre for Data Science has developed a curriculum learning framework for satellite image analysis, enabling more accurate tracking of urban development and environmental changes.</p>
-<h2 id="future-directions">Future Directions<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#future-directions" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-</li>
-<li>
-<p>Emerging trends and developments</p>
-</li>
-<li>
-<p>Increased use of curriculum learning in multi-modal and multi-task learning scenarios.</p>
-</li>
-<li>
-<p>Integration of curriculum learning with other advanced training techniques, such as meta-learning and reinforcement learning.</p>
-</li>
-<li>
-<p>Anticipated challenges</p>
-</li>
-<li>
-<p>Defining and measuring the difficulty of training examples in complex and diverse datasets.</p>
-</li>
-<li>
-<p>Ensuring that curriculum learning remains effective as models and tasks become more sophisticated.</p>
-</li>
-<li>
-<p>Research priorities</p>
-</li>
-<li>
-<p>Developing more robust and automated methods for curriculum design.</p>
-</li>
-<li>
-<p>Exploring the potential of curriculum learning in new domains, such as healthcare, finance, and environmental science.</p>
-<h2 id="references">References<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#references" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>Predefined curricula fix the ordering before training from heuristics and are the simplest to implement, but the heuristic may not match what is hard for the model. Self-paced learning removes this dependency by letting the model’s current loss decide which examples are admitted, so the curriculum adapts as training proceeds. Teacher-student curricula use a second agent to choose what the learner sees: Matiisen and colleagues treated the choice of task as a bandit problem in which the teacher favours tasks where the student’s learning progress is fastest, and Graves and colleagues used a similar progress signal to select syllabi for networks.<sup><a href="#user-content-fn-7" id="user-content-fnref-7" data-footnote-ref aria-describedby="footnote-label" class="internal alias">7</a></sup><sup><a href="#user-content-fn-8" id="user-content-fnref-8" data-footnote-ref aria-describedby="footnote-label" class="internal alias">8</a></sup> Related ideas appear in <a href="../pages/Teacher-Student-Training" class="internal alias" data-slug="pages/Teacher-Student-Training">Teacher Student Training</a> and <a href="../pages/Knowledge-Distillation" class="internal alias" data-slug="pages/Knowledge-Distillation">Knowledge Distillation</a>, where a stronger model supervises a weaker one.</p>
+<p>Automatic curricula generalise further by learning the curriculum jointly with the task, often through <a href="../pages/Meta-Learning" class="internal" data-slug="pages/Meta-Learning">Meta-Learning</a> or a bandit scheduler. Anti-curriculum, which starts with the hardest examples, and mixed curricula, which keep some hard material throughout, are used where easy-first ordering does not help. A spiral curriculum revisits concepts at increasing depth, a pattern borrowed from educational practice that suits <a href="../pages/Continual-Learning" class="internal alias" data-slug="pages/Continual-Learning">Continual Learning</a> settings.</p>
+<h2 id="curriculum-learning-in-reinforcement-learning">Curriculum learning in reinforcement learning<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#curriculum-learning-in-reinforcement-learning" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>In <a href="../pages/Reinforcement-Learning" class="internal alias" data-slug="pages/Reinforcement-Learning">Reinforcement Learning</a> the unit of ordering is usually the task or environment rather than the example. Narvekar and colleagues surveyed the area and framed curriculum learning as a way to build a sequence of source tasks that speeds learning on a hard target task, linking it to <a href="../pages/Transfer-Learning" class="internal alias" data-slug="pages/Transfer-Learning">Transfer Learning</a> and describing how tasks can be generated, sequenced and mapped onto one another.<sup><a href="#user-content-fn-9" id="user-content-fnref-9" data-footnote-ref aria-describedby="footnote-label" class="internal alias">9</a></sup> Practical forms include starting an agent in simple environments and raising complexity gradually, beginning near the goal and moving the start state backwards, and shaping rewards, as in <a href="../pages/Reward-Shaping" class="internal alias" data-slug="pages/Reward-Shaping">Reward Shaping</a>. These methods are used in game-playing agents and in <a href="../pages/Robotics" class="internal" data-slug="pages/Robotics">Robotics</a>, where simulated training progresses from easy to harder conditions before deployment.</p>
+<h2 id="applications">Applications<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#applications" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>In <a href="../pages/Natural-Language-Processing" class="internal alias" data-slug="pages/Natural-Language-Processing">Natural Language Processing</a>, the classic example is <a href="../pages/Machine-Translation" class="internal alias" data-slug="pages/Machine-Translation">Machine Translation</a>: training first on short, simple sentence pairs before longer ones is a common curriculum, and sentence length and word rarity are standard difficulty signals. In vision, curricula order images by clutter, object count or viewing conditions, and they have been explored for <a href="../pages/Image-Classification" class="internal alias" data-slug="pages/Image-Classification">Image Classification</a> and <a href="../pages/Medical-Imaging" class="internal alias" data-slug="pages/Medical-Imaging">Medical Imaging</a>, where cases can be graded by difficulty. A curriculum can also be combined with <a href="../pages/Data-Augmentation" class="internal alias" data-slug="pages/Data-Augmentation">Data Augmentation</a>, <a href="../pages/Regularisation" class="internal" data-slug="pages/Regularisation">Regularisation</a> and <a href="../pages/Multi-Task-Learning" class="internal alias" data-slug="pages/Multi-Task-Learning">multi-task</a> training by scheduling auxiliary tasks before the main one, though a single prescription does not exist.</p>
+<h2 id="large-language-models">Large language models<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#large-language-models" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>Curriculum ideas have returned with the training of <a href="../pages/Large-Language-Model" class="internal alias" data-slug="pages/Large-Language-Model">large language models</a>. Kim and Lee reported that ordering instruction-tuning data by difficulty, with difficulty measured along several dimensions, improved model performance in their experiments compared with random order.<sup><a href="#user-content-fn-10" id="user-content-fnref-10" data-footnote-ref aria-describedby="footnote-label" class="internal alias">10</a></sup> Pretraining recipes also commonly shift the data mix over training, for example moving towards higher-quality or longer-context data late in a run, which is a coarse form of curriculum alongside <a href="../pages/Pretraining" class="internal" data-slug="pages/Pretraining">Pretraining</a> and <a href="../pages/Fine-Tuning" class="internal" data-slug="pages/Fine-Tuning">Fine-Tuning</a> stages.</p>
+<p>The largest recent activity concerns reinforcement learning for reasoning models, where the difficulty of a training prompt can be estimated from how often the current model solves it. Prompts that are always solved or never solved give little learning signal, so several methods select prompts of intermediate difficulty. Shi and colleagues proposed adaptive curriculum selection for reinforcement fine-tuning,<sup><a href="#user-content-fn-11" id="user-content-fnref-11" data-footnote-ref aria-describedby="footnote-label" class="internal alias">11</a></sup> Zhang and colleagues proposed SPEED-RL, which screens prompts online to speed up training of reasoning models,<sup><a href="#user-content-fn-12" id="user-content-fnref-12" data-footnote-ref aria-describedby="footnote-label" class="internal alias">12</a></sup> and Parashar and colleagues reported that training on easy tasks before hard ones improved reasoning in language models.<sup><a href="#user-content-fn-13" id="user-content-fnref-13" data-footnote-ref aria-describedby="footnote-label" class="internal alias">13</a></sup> Further work analysed the gradient of the reinforcement-learning objective to allocate sampling across prompts of different difficulty, reporting gains over a group-relative policy-optimisation baseline on mathematical benchmarks.<sup><a href="#user-content-fn-14" id="user-content-fnref-14" data-footnote-ref aria-describedby="footnote-label" class="internal alias">14</a></sup></p>
+<h2 id="evidence-and-limitations">Evidence and limitations<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#evidence-and-limitations" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>Curriculum learning is not a uniform win. Wu and colleagues compared curricula, anti-curricula and random ordering on image classification and found that in standard training the benefit of a curriculum was marginal, while curricula helped when the training budget was short or the data contained noisy labels.<sup><a href="#user-content-fn-15" id="user-content-fnref-15" data-footnote-ref aria-describedby="footnote-label" class="internal alias">15</a></sup> This matches the earlier theoretical and empirical picture in which curricula chiefly affect the speed of convergence and robustness rather than the final accuracy a long run would reach anyway.</p>
+<p>For language models the picture is mixed. A study of data ordering for mathematical reasoning examined which properties of an ordering matter and found that gains depend on how the curriculum is built and on the stage of training.<sup><a href="#user-content-fn-16" id="user-content-fnref-16" data-footnote-ref aria-describedby="footnote-label" class="internal alias">16</a></sup> A systematic study of post-training with synthetic arithmetic and logic tasks, where difficulty was defined by reasoning complexity, found no robust advantage for difficulty-based ordering over <a href="../pages/Random-Sampling" class="internal alias" data-slug="pages/Random-Sampling">Random Sampling</a> in either supervised fine-tuning or reinforcement learning.<sup><a href="#user-content-fn-17" id="user-content-fnref-17" data-footnote-ref aria-describedby="footnote-label" class="internal alias">17</a></sup> Taken together, the evidence suggests that curricula help most when difficulty can be measured reliably, when data are scarce or noisy, and when compute is limited.</p>
+<p>Practical difficulties follow from this. A poorly chosen difficulty measure can order data misleadingly, because what is easy for a human or a heuristic may not be easy for the model. Scoring the whole dataset costs compute, particularly when the model itself is the scorer, and an overly steep or overly slow schedule can underfit hard examples or waste training on easy ones. Adaptive methods add hyperparameters of their own, and the benefit must be validated against a random-order baseline rather than assumed. Monitoring per-difficulty performance, introducing hard examples before the end of training and returning to mixed batches are the usual safeguards against <a href="../pages/Overfitting" class="internal" data-slug="pages/Overfitting">Overfitting</a> to an early distribution.</p>
+<h2 id="related-approaches">Related approaches<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#related-approaches" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>Curriculum learning is distinct from <a href="../pages/Active-Learning" class="internal alias" data-slug="pages/Active-Learning">Active Learning</a>, which chooses which examples to label, although both select data strategically. It overlaps with <a href="../pages/Self-Supervised-Learning" class="internal alias" data-slug="pages/Self-Supervised-Learning">Self-Supervised Learning</a> and <a href="../pages/Contrastive-Learning" class="internal alias" data-slug="pages/Contrastive-Learning">Contrastive Learning</a> when difficulty is defined over negative pairs, and with <a href="../pages/Domain-Adaptation" class="internal alias" data-slug="pages/Domain-Adaptation">Domain Adaptation</a> and <a href="../pages/Few-Shot-Learning" class="internal alias" data-slug="pages/Few-Shot-Learning">Few-Shot Learning</a> where tasks are sequenced to ease transfer. Unlike <a href="../pages/Imitation-Learning" class="internal alias" data-slug="pages/Imitation-Learning">Imitation Learning</a>, it does not require expert demonstrations; it changes only the order and weighting of experience.</p>
+<h2 id="outlook">Outlook<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#outlook" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>Open problems include defining difficulty in a model-independent way, learning curricula cheaply enough to pay for themselves, and understanding when ordering matters at the scale of modern models. Current work concentrates on adaptive, model-based difficulty estimates for reasoning and agent training, where the cost of wasted compute is high, and on testing whether the gains reported in individual studies survive comparison with well-tuned random baselines.</p>
+<section data-footnotes class="footnotes"><h2 class="sr-only" id="footnote-label">Footnotes<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#footnote-label" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
 <ol>
-<li>Bengio, Y., Louradour, J., Collobert, R., &amp; Weston, J. (2009). Curriculum learning. In <em>Proceedings of the 26th Annual International Conference on Machine Learning</em> (pp. 41-48). ACM. DOI: 10.1145/1553374.1553380</li>
-<li>Elman, J. L. (1993). Learning and development in neural networks: The importance of starting small. <em>Cognition</em>, 48(1), 71-99. DOI: 10.1016/0010-0277(93)90058-4</li>
-<li>Zhang, Y., et al. (2021). Adaptive Curriculum Learning. In <em>Proceedings of the IEEE/CVF International Conference on Computer Vision</em> (pp. 499-508). IEEE. DOI: 10.1109/iccv48922.2021.00502</li>
-<li>Wang, Y., et al. (2022). Adaptive Curriculum Learning for Video Captioning. <em>IEEE Access</em>, 10, 24567-24578. DOI: 10.1109/access.2022.3160451</li>
-<li>Liu, Y., et al. (2021). A Survey on Curriculum Learning. <em>IEEE Transactions on Pattern Analysis and Machine Intelligence</em>, 43(10), 3321-3338. DOI: 10.1109/tpami.2021.3069908</li>
-<li>University of Manchester. (2025). Curriculum Learning in Medical Imaging. <em>Journal of Medical AI</em>, 12(3), 45-58. DOI: 10.1016/j.jmai.2025.03.001</li>
-<li>Graphcore. (2025). Optimizing AI Chips with Curriculum Learning. <em>AI Hardware Review</em>, 8(2), 112-125. DOI: 10.1016/j.aihr.2025.02.002</li>
-<li>Newcastle University. (2025). Curriculum Learning for Environmental Monitoring. <em>Environmental Data Science</em>, 10(1), 23-36. DOI: 10.1016/j.envds.2025.01.003</li>
+<li id="user-content-fn-1">
+<p>Bengio, Louradour, Collobert and Weston, “Curriculum learning”, Proceedings of the 26th International Conference on Machine Learning (ICML 2009). <a href="https://doi.org/10.1145/1553374.1553380" class="external">https://doi.org/10.1145/1553374.1553380<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-1" data-footnote-backref aria-label="Back to reference 1" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-2">
+<p>Elman, “Learning and development in neural networks: the importance of starting small”, Cognition 48(1), 1993. <a href="https://doi.org/10.1016/0010-0277(93)90058-4" class="external">https://doi.org/10.1016/0010-0277(93)90058-4<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-2" data-footnote-backref aria-label="Back to reference 2" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-3">
+<p>Wang, Chen and Zhu, “A Survey on Curriculum Learning”, IEEE Transactions on Pattern Analysis and Machine Intelligence 44(9), 2022. <a href="https://arxiv.org/abs/2010.13166" class="external">https://arxiv.org/abs/2010.13166<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-3" data-footnote-backref aria-label="Back to reference 3" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-4">
+<p>Soviany, Ionescu, Rota and Sebe, “Curriculum Learning: A Survey”, International Journal of Computer Vision 130, 2022. <a href="https://arxiv.org/abs/2101.10382" class="external">https://arxiv.org/abs/2101.10382<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-4" data-footnote-backref aria-label="Back to reference 4" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-5">
+<p>Platanios et al., “Competence-based Curriculum Learning for Neural Machine Translation”, NAACL 2019. <a href="https://arxiv.org/abs/1903.09848" class="external">https://arxiv.org/abs/1903.09848<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-5" data-footnote-backref aria-label="Back to reference 5" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-6">
+<p>Hacohen and Weinshall, “On The Power of Curriculum Learning in Training Deep Networks”, ICML 2019. <a href="https://arxiv.org/abs/1904.03626" class="external">https://arxiv.org/abs/1904.03626<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-6" data-footnote-backref aria-label="Back to reference 6" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-7">
+<p>Matiisen, Oliver, Cohen and Schulman, “Teacher-Student Curriculum Learning”, IEEE Transactions on Neural Networks and Learning Systems, 2019. <a href="https://arxiv.org/abs/1707.00183" class="external">https://arxiv.org/abs/1707.00183<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-7" data-footnote-backref aria-label="Back to reference 7" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-8">
+<p>Graves et al., “Automated Curriculum Learning for Neural Networks”, ICML 2017. <a href="https://arxiv.org/abs/1704.03003" class="external">https://arxiv.org/abs/1704.03003<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-8" data-footnote-backref aria-label="Back to reference 8" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-9">
+<p>Narvekar et al., “Curriculum Learning for Reinforcement Learning Domains: A Framework and Survey”, Journal of Machine Learning Research 21, 2020. <a href="https://arxiv.org/abs/2003.04960" class="external">https://arxiv.org/abs/2003.04960<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-9" data-footnote-backref aria-label="Back to reference 9" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-10">
+<p>Kim and Lee, “Strategic Data Ordering: Enhancing Large Language Model Performance through Curriculum Learning”, arXiv, 2024. <a href="https://arxiv.org/abs/2405.07490" class="external">https://arxiv.org/abs/2405.07490<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-10" data-footnote-backref aria-label="Back to reference 10" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-11">
+<p>Shi et al., “Efficient Reinforcement Finetuning via Adaptive Curriculum Learning”, arXiv, 2025. <a href="https://arxiv.org/abs/2504.05520" class="external">https://arxiv.org/abs/2504.05520<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-11" data-footnote-backref aria-label="Back to reference 11" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-12">
+<p>Zhang, Arora, Mei and Zanette, “SPEED-RL: Faster Training of Reasoning Models via Online Curriculum Learning”, arXiv, 2025. <a href="https://arxiv.org/abs/2506.09016" class="external">https://arxiv.org/abs/2506.09016<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-12" data-footnote-backref aria-label="Back to reference 12" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-13">
+<p>Parashar et al., “Curriculum Reinforcement Learning from Easy to Hard Tasks Improves LLM Reasoning”, arXiv, 2025. <a href="https://arxiv.org/abs/2506.06632" class="external">https://arxiv.org/abs/2506.06632<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-13" data-footnote-backref aria-label="Back to reference 13" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-14">
+<p>“CurES: From Gradient Analysis to Efficient Curriculum Learning for Reasoning LLMs”, arXiv, 2025 (revised 2026). <a href="https://arxiv.org/abs/2510.01037" class="external">https://arxiv.org/abs/2510.01037<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-14" data-footnote-backref aria-label="Back to reference 14" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-15">
+<p>Wu, Dyer and Neyshabur, “When Do Curricula Work?”, ICLR 2021. <a href="https://arxiv.org/abs/2012.03107" class="external">https://arxiv.org/abs/2012.03107<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-15" data-footnote-backref aria-label="Back to reference 15" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-16">
+<p>“What Makes a Good Curriculum? Disentangling the Effects of Data Ordering on LLM Mathematical Reasoning”, arXiv, 2025. <a href="https://arxiv.org/abs/2510.19099" class="external">https://arxiv.org/abs/2510.19099<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-16" data-footnote-backref aria-label="Back to reference 16" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-17">
+<p>“Rethinking Easy-to-Hard: Limits of Curriculum Learning in Post-Training for Deductive Reasoning”, arXiv, 2026. <a href="https://arxiv.org/abs/2603.27226" class="external">https://arxiv.org/abs/2603.27226<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-17" data-footnote-backref aria-label="Back to reference 17" class="data-footnote-backref internal alias">↩</a></p>
+</li>
 </ol>
-<h2 id="metadata">Metadata<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#metadata" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-</li>
-<li>
-<p><strong>Last Updated</strong>: 2025-11-11</p>
-</li>
-<li>
-<p><strong>Review Status</strong>: Comprehensive editorial review</p>
-</li>
-<li>
-<p><strong>Verification</strong>: Academic sources verified</p>
-</li>
-<li>
-<p><strong>Regional Context</strong>: UK/North England where applicable</p>
-</li>
-</ul>
-<h3 id="provenance">Provenance<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#provenance" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3></article><hr/><div class="page-footer"><div class="sidebar-fold"><button type="button" class="sidebar-fold-button" data-side="left" aria-label="Fold the left sidebar" title="Fold or unfold the left sidebar"><span class="when-open">«</span><span class="when-folded">»</span></button><button type="button" class="sidebar-fold-button" data-side="right" aria-label="Fold the right sidebar" title="Fold or unfold the right sidebar"><span class="when-open">»</span><span class="when-folded">«</span></button></div></div></div><div class="right sidebar"><div class="graph"><h3>Graph View</h3><div class="graph-outer"><div class="graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:1,&quot;scale&quot;:1.1,&quot;repelForce&quot;:0.5,&quot;centerForce&quot;:0.3,&quot;linkDistance&quot;:30,&quot;fontSize&quot;:0.6,&quot;opacityScale&quot;:1,&quot;showTags&quot;:true,&quot;removeTags&quot;:[],&quot;focusOnHover&quot;:false,&quot;enableRadial&quot;:false}"></div><button class="global-graph-icon" aria-label="Global Graph"><svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 55 55" fill="currentColor" xml:space="preserve"><path d="M49,0c-3.309,0-6,2.691-6,6c0,1.035,0.263,2.009,0.726,2.86l-9.829,9.829C32.542,17.634,30.846,17,29,17
+</section></article><hr/><div class="page-footer"><div class="sidebar-fold"><button type="button" class="sidebar-fold-button" data-side="left" aria-label="Fold the left sidebar" title="Fold or unfold the left sidebar"><span class="when-open">«</span><span class="when-folded">»</span></button><button type="button" class="sidebar-fold-button" data-side="right" aria-label="Fold the right sidebar" title="Fold or unfold the right sidebar"><span class="when-open">»</span><span class="when-folded">«</span></button></div></div></div><div class="right sidebar"><div class="graph"><h3>Graph View</h3><div class="graph-outer"><div class="graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:1,&quot;scale&quot;:1.1,&quot;repelForce&quot;:0.5,&quot;centerForce&quot;:0.3,&quot;linkDistance&quot;:30,&quot;fontSize&quot;:0.6,&quot;opacityScale&quot;:1,&quot;showTags&quot;:true,&quot;removeTags&quot;:[],&quot;focusOnHover&quot;:false,&quot;enableRadial&quot;:false}"></div><button class="global-graph-icon" aria-label="Global Graph"><svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 55 55" fill="currentColor" xml:space="preserve"><path d="M49,0c-3.309,0-6,2.691-6,6c0,1.035,0.263,2.009,0.726,2.86l-9.829,9.829C32.542,17.634,30.846,17,29,17
                 s-3.542,0.634-4.898,1.688l-7.669-7.669C16.785,10.424,17,9.74,17,9c0-2.206-1.794-4-4-4S9,6.794,9,9s1.794,4,4,4
                 c0.74,0,1.424-0.215,2.019-0.567l7.669,7.669C21.634,21.458,21,23.154,21,25s0.634,3.542,1.688,4.897L10.024,42.562
                 C8.958,41.595,7.549,41,6,41c-3.309,0-6,2.691-6,6s2.691,6,6,6s6-2.691,6-6c0-1.035-0.263-2.009-0.726-2.86l12.829-12.829
@@ -665,5 +91,5 @@ Stage 4: Mixed or all examples
                 C46.042,11.405,47.451,12,49,12c3.309,0,6-2.691,6-6S52.309,0,49,0z M11,9c0-1.103,0.897-2,2-2s2,0.897,2,2s-0.897,2-2,2
                 S11,10.103,11,9z M6,51c-2.206,0-4-1.794-4-4s1.794-4,4-4s4,1.794,4,4S8.206,51,6,51z M33,49c0,2.206-1.794,4-4,4s-4-1.794-4-4
                 s1.794-4,4-4S33,46.794,33,49z M29,31c-3.309,0-6-2.691-6-6s2.691-6,6-6s6,2.691,6,6S32.309,31,29,31z M47,41c0,1.103-0.897,2-2,2
-                s-2-0.897-2-2s0.897-2,2-2S47,39.897,47,41z M49,10c-2.206,0-4-1.794-4-4s1.794-4,4-4s4,1.794,4,4S51.206,10,49,10z"></path></svg></button></div><div class="global-graph-outer"><div class="global-graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:-1,&quot;scale&quot;:0.9,&quot;repelForce&quot;:0.5,&quot;centerForce&quot;:0.2,&quot;linkDistance&quot;:30,&quot;fontSize&quot;:0.6,&quot;opacityScale&quot;:1,&quot;showTags&quot;:true,&quot;removeTags&quot;:[],&quot;focusOnHover&quot;:true,&quot;enableRadial&quot;:true}"></div></div></div><div class="toc desktop-only"><button type="button" class="toc-header" aria-controls="toc-1494" aria-expanded="true"><h3>Table of Contents</h3><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><ul id="list-1" class="toc-content overflow"><li class="depth-1"><a href="#semantic-classification" data-for="semantic-classification">Semantic Classification</a></li><li class="depth-1"><a href="#content" data-for="content">Content</a></li><li class="depth-1"><a href="#european-central-bank-paper" data-for="european-central-bank-paper">European Central Bank paper</a></li><li class="depth-1"><a href="#linkedin-survey-of-uk-workers" data-for="linkedin-survey-of-uk-workers">LinkedIn survey of UK workers</a></li><li class="depth-1"><a href="#european-central-bank-paper-1" data-for="european-central-bank-paper-1">European Central Bank paper</a></li><li class="depth-1"><a href="#linkedin-survey-of-uk-workers-1" data-for="linkedin-survey-of-uk-workers-1">LinkedIn survey of UK workers</a></li><li class="depth-1"><a href="#linkedin-survey-of-uk-workers-2" data-for="linkedin-survey-of-uk-workers-2">LinkedIn survey of UK workers</a></li><li class="depth-0"><a href="#technical-details" data-for="technical-details">Technical Details</a></li><li class="depth-0"><a href="#usage-in-aiml" data-for="usage-in-aiml">Usage in AI/ML</a></li><li class="depth-0"><a href="#curriculum-design-strategies" data-for="curriculum-design-strategies">Curriculum Design Strategies</a></li><li class="depth-0"><a href="#difficulty-measures" data-for="difficulty-measures">Difficulty Measures</a></li><li class="depth-0"><a href="#advantages" data-for="advantages">Advantages</a></li><li class="depth-0"><a href="#challenges" data-for="challenges">Challenges</a></li><li class="depth-0"><a href="#applications" data-for="applications">Applications</a></li><li class="depth-0"><a href="#training-phases" data-for="training-phases">Training Phases</a></li><li class="depth-0"><a href="#best-practices" data-for="best-practices">Best Practices</a></li><li class="depth-0"><a href="#empirical-findings" data-for="empirical-findings">Empirical Findings</a></li><li class="depth-0"><a href="#historical-development" data-for="historical-development">Historical Development</a></li><li class="depth-0"><a href="#variants" data-for="variants">Variants</a></li><li class="depth-0"><a href="#significance" data-for="significance">Significance</a></li><li class="depth-0"><a href="#owl-functional-syntax" data-for="owl-functional-syntax">OWL Functional Syntax</a></li><li class="depth-0"><a href="#uk-english-notes" data-for="uk-english-notes">UK English Notes</a></li><li class="depth-0"><a href="#academic-context" data-for="academic-context">Academic Context</a></li><li class="depth-0"><a href="#current-landscape-2025" data-for="current-landscape-2025">Current Landscape (2025)</a></li><li class="depth-0"><a href="#research--literature" data-for="research--literature">Research &amp; Literature</a></li><li class="depth-0"><a href="#uk-context" data-for="uk-context">UK Context</a></li><li class="depth-0"><a href="#future-directions" data-for="future-directions">Future Directions</a></li><li class="depth-0"><a href="#references" data-for="references">References</a></li><li class="depth-0"><a href="#metadata" data-for="metadata">Metadata</a></li><li class="depth-1"><a href="#provenance" data-for="provenance">Provenance</a></li><li class="overflow-end"></li></ul></div><div class="backlinks"><h3>Backlinks</h3><ul id="list-2" class="overflow"><li><a href="../pages/AI-Game-Agent" class="internal">AI Game Agent</a></li><li><a href="../pages/Action-Space" class="internal">Action Space</a></li><li><a href="../pages/Adaptive-Learning" class="internal">Adaptive Learning</a></li><li><a href="../pages/Artificial-Intelligence-Core" class="internal">Artificial Intelligence Core</a></li><li><a href="../pages/Artificial-Intelligence-Research" class="internal">Artificial Intelligence Research</a></li><li><a href="../pages/Back-Translation" class="internal">Back-Translation</a></li><li><a href="../pages/Competency-Based-Education" class="internal">Competency Based Education</a></li><li><a href="../pages/Continual-Learning" class="internal">Continual Learning</a></li><li><a href="../pages/Data-Efficient-Learning" class="internal">Data Efficient Learning</a></li><li><a href="../pages/Embodied-AI-Simulation" class="internal">embodied ai simulation</a></li><li><a href="../pages/Recurrent-Neural-Network" class="internal">Recurrent Neural Network</a></li><li class="overflow-end"></li></ul></div></div><footer class><p>Created with <a href="https://quartz.jzhao.xyz/">Quartz v4.5.2</a> © 2026</p><ul><li><a href="https://narrativegoldmine.com/data/ontology.ttl">Ontology (Turtle)</a></li><li><a href="https://narrativegoldmine.com/api/search-index.json">Search index</a></li><li><a href="https://narrativegoldmine.com/context/v2.jsonld">JSON-LD context</a></li><li><a href="https://narrativegoldmine.com/">Explorer</a></li><li><a href="https://narrativegoldmine.com/contact/">Contact</a></li></ul></footer></div></div></body><script type="application/javascript">function n(){let t=this.parentElement;t.classList.toggle("is-collapsed");let e=t.getElementsByClassName("callout-content")[0];if(!e)return;let l=t.classList.contains("is-collapsed");e.style.gridTemplateRows=l?"0fr":"1fr"}function c(){let t=document.getElementsByClassName("callout is-collapsible");for(let e of t){let l=e.getElementsByClassName("callout-title")[0],s=e.getElementsByClassName("callout-content")[0];if(!l||!s)continue;l.addEventListener("click",n),window.addCleanup(()=>l.removeEventListener("click",n));let o=e.classList.contains("is-collapsed");s.style.gridTemplateRows=o?"0fr":"1fr"}}document.addEventListener("nav",c);
+                s-2-0.897-2-2s0.897-2,2-2S47,39.897,47,41z M49,10c-2.206,0-4-1.794-4-4s1.794-4,4-4s4,1.794,4,4S51.206,10,49,10z"></path></svg></button></div><div class="global-graph-outer"><div class="global-graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:-1,&quot;scale&quot;:0.9,&quot;repelForce&quot;:0.5,&quot;centerForce&quot;:0.2,&quot;linkDistance&quot;:30,&quot;fontSize&quot;:0.6,&quot;opacityScale&quot;:1,&quot;showTags&quot;:true,&quot;removeTags&quot;:[],&quot;focusOnHover&quot;:true,&quot;enableRadial&quot;:true}"></div></div></div><div class="toc desktop-only"><button type="button" class="toc-header" aria-controls="toc-1087" aria-expanded="true"><h3>Table of Contents</h3><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><ul id="list-1" class="toc-content overflow"><li class="depth-0"><a href="#core-idea" data-for="core-idea">Core idea</a></li><li class="depth-0"><a href="#formal-framework" data-for="formal-framework">Formal framework</a></li><li class="depth-1"><a href="#difficulty-measures" data-for="difficulty-measures">Difficulty measures</a></li><li class="depth-1"><a href="#schedulers" data-for="schedulers">Schedulers</a></li><li class="depth-0"><a href="#variants" data-for="variants">Variants</a></li><li class="depth-0"><a href="#curriculum-learning-in-reinforcement-learning" data-for="curriculum-learning-in-reinforcement-learning">Curriculum learning in reinforcement learning</a></li><li class="depth-0"><a href="#applications" data-for="applications">Applications</a></li><li class="depth-0"><a href="#large-language-models" data-for="large-language-models">Large language models</a></li><li class="depth-0"><a href="#evidence-and-limitations" data-for="evidence-and-limitations">Evidence and limitations</a></li><li class="depth-0"><a href="#related-approaches" data-for="related-approaches">Related approaches</a></li><li class="depth-0"><a href="#outlook" data-for="outlook">Outlook</a></li><li class="overflow-end"></li></ul></div><div class="backlinks"><h3>Backlinks</h3><ul id="list-2" class="overflow"><li><a href="../pages/AI-Game-Agent" class="internal">AI Game Agent</a></li><li><a href="../pages/AI-in-Games" class="internal">AI in Games</a></li><li><a href="../pages/Action-Space" class="internal">Action Space</a></li><li><a href="../pages/Adaptive-Learning" class="internal">Adaptive Learning</a></li><li><a href="../pages/Artificial-Intelligence-Core" class="internal">Artificial Intelligence Core</a></li><li><a href="../pages/Artificial-Intelligence-Research" class="internal">Artificial Intelligence Research</a></li><li><a href="../pages/Back-Translation" class="internal">Back-Translation</a></li><li><a href="../pages/Competency-Based-Education" class="internal">Competency Based Education</a></li><li><a href="../pages/Continual-Learning" class="internal">Continual Learning</a></li><li><a href="../pages/Data-Efficient-Learning" class="internal">Data Efficient Learning</a></li><li><a href="../pages/Embodied-AI-Simulation" class="internal">embodied ai simulation</a></li><li><a href="../pages/Emergent-Gameplay" class="internal">Emergent Gameplay</a></li><li><a href="../pages/Learning-Algorithm" class="internal">Learning Algorithm</a></li><li><a href="../pages/MS-Phi-models" class="internal">MS Phi models</a></li><li><a href="../pages/Model-Performance" class="internal">Model Performance</a></li><li><a href="../pages/Model-Training" class="internal">Model Training</a></li><li><a href="../pages/Self-Training" class="internal">Self Training</a></li><li class="overflow-end"></li></ul></div></div><footer class><p>Created with <a href="https://quartz.jzhao.xyz/">Quartz v4.5.2</a> © 2026</p><ul><li><a href="https://narrativegoldmine.com/data/ontology.ttl">Ontology (Turtle)</a></li><li><a href="https://narrativegoldmine.com/api/search-index.json">Search index</a></li><li><a href="https://narrativegoldmine.com/context/v2.jsonld">JSON-LD context</a></li><li><a href="https://narrativegoldmine.com/">Explorer</a></li><li><a href="https://narrativegoldmine.com/contact/">Contact</a></li></ul></footer></div></div></body><script type="application/javascript">function n(){let t=this.parentElement;t.classList.toggle("is-collapsed");let e=t.getElementsByClassName("callout-content")[0];if(!e)return;let l=t.classList.contains("is-collapsed");e.style.gridTemplateRows=l?"0fr":"1fr"}function c(){let t=document.getElementsByClassName("callout is-collapsible");for(let e of t){let l=e.getElementsByClassName("callout-title")[0],s=e.getElementsByClassName("callout-content")[0];if(!l||!s)continue;l.addEventListener("click",n),window.addCleanup(()=>l.removeEventListener("click",n));let o=e.classList.contains("is-collapsed");s.style.gridTemplateRows=o?"0fr":"1fr"}}document.addEventListener("nav",c);
 </script><script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/copy-tex.min.js" type="application/javascript"></script><script src="../postscript.js" type="module"></script></html>

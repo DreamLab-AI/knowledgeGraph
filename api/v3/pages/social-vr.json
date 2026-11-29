@@ -46,7 +46,7 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:virtual-reality-vr",
+        "id": "urn:ngm:class:virtual-reality",
         "label": "VR Headset"
       },
       {
@@ -122,8 +122,8 @@
         "label": "Virtual Economy"
       },
       {
-        "id": "urn:ngm:class:non-fungible-token",
-        "label": "Non-Fungible Token"
+        "id": "urn:ngm:class:nft",
+        "label": "NFT"
       }
     ],
     "supports": [
@@ -215,23 +215,31 @@
         "label": "Motion Tracking"
       },
       {
-        "id": "urn:ngm:class:augmented-reality-ar",
-        "label": "Augmented Reality (AR)"
+        "id": "urn:ngm:class:tracking-sensors",
+        "label": "Tracking Sensors"
       },
       {
-        "id": "urn:ngm:class:mixed-reality-mr",
-        "label": "Mixed Reality (MR)"
+        "id": "urn:ngm:class:vr-controllers",
+        "label": "VR Controllers"
       },
       {
-        "id": "urn:ngm:class:reality-virtuality-continuum",
-        "label": "Reality Virtuality Continuum"
+        "id": "urn:ngm:class:vr-rendering-engine",
+        "label": "VR Rendering Engine"
       },
       {
-        "id": "urn:ngm:class:virtual-reality-vr",
-        "label": "Virtual Reality (VR)"
+        "id": "urn:ngm:class:augmented-reality",
+        "label": "Augmented Reality"
       }
     ],
     "requires": [
+      {
+        "id": "urn:ngm:class:6-do-f-tracking",
+        "label": "6DoF Tracking"
+      },
+      {
+        "id": "urn:ngm:class:low-latency",
+        "label": "Low-Latency Display"
+      },
       {
         "id": "urn:ngm:class:physics-simulation",
         "label": "Physics Simulation"
@@ -245,24 +253,16 @@
         "label": "Six Degrees of Freedom"
       },
       {
+        "id": "urn:ngm:class:spatial-computing",
+        "label": "Spatial Computing"
+      },
+      {
+        "id": "urn:ngm:class:stereoscopic-rendering",
+        "label": "Stereoscopic Rendering"
+      },
+      {
         "id": "urn:ngm:class:head-mounted-display",
         "label": "Head-Mounted Display"
-      },
-      {
-        "id": "urn:ngm:class:input-device",
-        "label": "Input Device"
-      },
-      {
-        "id": "urn:ngm:class:spatial-tracking",
-        "label": "Spatial Tracking"
-      },
-      {
-        "id": "urn:ngm:class:motion-tracking",
-        "label": "Motion Tracking"
-      },
-      {
-        "id": "urn:ngm:class:depth-sensing",
-        "label": "Depth Sensing"
       }
     ],
     "enables": [
@@ -271,8 +271,20 @@
         "label": "Immersive Collaboration"
       },
       {
+        "id": "urn:ngm:class:immersive-gaming",
+        "label": "Immersive Gaming"
+      },
+      {
         "id": "urn:ngm:class:spatial-computing",
         "label": "Spatial Computing"
+      },
+      {
+        "id": "urn:ngm:class:virtual-presence",
+        "label": "Virtual Presence"
+      },
+      {
+        "id": "urn:ngm:class:virtual-tourism",
+        "label": "Virtual Tourism"
       },
       {
         "id": "urn:ngm:class:virtual-training",
@@ -283,23 +295,27 @@
         "label": "Cross-Reality Transitions"
       },
       {
-        "id": "urn:ngm:class:immersive-experiences",
-        "label": "Immersive Experiences"
-      },
-      {
-        "id": "urn:ngm:class:presence",
-        "label": "Presence"
-      },
-      {
-        "id": "urn:ngm:class:spatial-interaction",
-        "label": "Spatial Interaction"
-      },
-      {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
+        "id": "urn:ngm:class:immersive-experience",
+        "label": "Immersive Experience"
       }
     ],
     "dependsOn": [
+      {
+        "id": "urn:ngm:class:gpu",
+        "label": "GPU"
+      },
+      {
+        "id": "urn:ngm:class:haptic-feedback",
+        "label": "Haptic Feedback"
+      },
+      {
+        "id": "urn:ngm:class:motion-tracking",
+        "label": "Motion Tracking"
+      },
+      {
+        "id": "urn:ngm:class:real-time-rendering",
+        "label": "Real-time Rendering"
+      },
       {
         "id": "urn:ngm:class:computer-vision",
         "label": "Computer Vision"
@@ -315,18 +331,6 @@
       {
         "id": "urn:ngm:class:sensor-fusion",
         "label": "Sensor Fusion"
-      },
-      {
-        "id": "urn:ngm:class:graphics-processing-unit",
-        "label": "Graphics Processing Unit"
-      },
-      {
-        "id": "urn:ngm:class:haptic-feedback",
-        "label": "Haptic Feedback"
-      },
-      {
-        "id": "urn:ngm:class:spatial-audio",
-        "label": "Spatial Audio"
       }
     ],
     "contrastsWith": [
@@ -447,12 +451,8 @@
         "label": "OpenXR"
       },
       {
-        "id": "urn:ngm:class:w-3-c-web-xr-device-api",
-        "label": "WebXR Device API"
-      },
-      {
         "id": "urn:ngm:class:web-xr",
-        "label": "WebXR"
+        "label": "WebXR Device API"
       }
     ],
     "partOf": [
@@ -467,10 +467,6 @@
       {
         "id": "urn:ngm:class:spatial-computing",
         "label": "Spatial Computing"
-      },
-      {
-        "id": "urn:ngm:class:spatial-computing-paradigm",
-        "label": "Spatial Computing Paradigm"
       }
     ],
     "relatedTo": [
@@ -481,6 +477,10 @@
       {
         "id": "urn:ngm:class:human-computer-interaction",
         "label": "Human Computer Interaction"
+      },
+      {
+        "id": "urn:ngm:class:sc-platform-and-environment",
+        "label": "Platform and Environment"
       },
       {
         "id": "urn:ngm:class:telepresence",
@@ -501,10 +501,6 @@
       {
         "id": "urn:ngm:class:sc-interaction",
         "label": "Interaction Technology"
-      },
-      {
-        "id": "urn:ngm:class:sc-standards-and-interop",
-        "label": "Standards and Interoperability"
       }
     ]
   },

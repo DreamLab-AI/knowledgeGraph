@@ -9,21 +9,21 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "An AI Game Agent is an intelligent autonomous entity embedded within a video game or interactive virtual environment that perceives its local Game State through sensory abstraction, reasons over a structured decision framework, and executes goal-directed actions to create engaging, adaptive, and believable interactive experiences. Contemporary AI Game Agents synthesise classical symbolic control techniques \u2014 Finite State Machines, Behavior Trees, Goal-Oriented Action Planning, Hierarchical Task Networks \u2014 with data-driven methods including deep Reinforcement Learning, Imitation Learning from expert demonstrations, and Markov Decision Process formulations over Partially Observable environments. The most capable agents further incorporate Large Language Models as an 'inner monologue' for context-aware dialogue and high-level planning, while a learned Reinforcement Learning policy serves as the low-level action executor under Real-Time Constraints. The archetype spans NPC characters in narrative games, competitive game-playing agents trained through Self-Play such as AlphaGo and OpenAI Five, procedurally adaptive companions that model player behaviour through Player Modelling, and scripted simulation agents used in Automated Playtesting and Game Analytics pipelines.",
+  "definition": "An AI game agent is an autonomous software entity that controls a character, opponent, companion or player surrogate inside a video game or other interactive virtual world. It senses a representation of the game state, selects actions through scripted, planned, learned or language-model-driven decision-making, and acts within the real-time limits of the game engine. Agents range from arcade ghosts to non-player characters, reinforcement-learning systems that beat human champions, and general agents that play unseen games from screen pixels.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-application",
       "label": "AI Application"
     },
     {
-      "id": "urn:ngm:class:ai-agent-system",
-      "label": "AI Agent System"
+      "id": "urn:ngm:class:ai-agent",
+      "label": "AI Agent"
     },
     {
       "id": "urn:ngm:class:intelligent-virtual-entity",
@@ -64,8 +64,8 @@
         "label": "NPC Dialogue System"
       },
       {
-        "id": "urn:ngm:class:pathfinding",
-        "label": "Pathfinding System"
+        "id": "urn:ngm:class:perception-layer",
+        "label": "Perception Layer"
       }
     ],
     "requires": [
@@ -88,6 +88,14 @@
       {
         "id": "urn:ngm:class:markov-decision-process",
         "label": "Markov Decision Process"
+      },
+      {
+        "id": "urn:ngm:class:reward-function",
+        "label": "Reward Function"
+      },
+      {
+        "id": "urn:ngm:class:action-space",
+        "label": "Action Space"
       }
     ],
     "enables": [
@@ -164,8 +172,8 @@
         "label": "GOAP"
       },
       {
-        "id": "urn:ngm:class:htn-planning",
-        "label": "HTN Planning"
+        "id": "urn:ngm:class:hierarchical-task-network",
+        "label": "Hierarchical Task Network"
       }
     ],
     "contrastsWith": [
@@ -188,8 +196,8 @@
         "label": "Game Engine"
       },
       {
-        "id": "urn:ngm:class:procedural-content-generation",
-        "label": "Procedural Content Generation"
+        "id": "urn:ngm:class:procedural-generation",
+        "label": "Procedural Generation"
       }
     ],
     "uses": [
@@ -218,14 +226,6 @@
         "label": "Large Language Model"
       },
       {
-        "id": "urn:ngm:class:proximal-policy-optimisation",
-        "label": "Proximal Policy Optimization"
-      },
-      {
-        "id": "urn:ngm:class:domain-randomisation",
-        "label": "Domain Randomization"
-      },
-      {
         "id": "urn:ngm:class:generative-agents",
         "label": "Generative Agents"
       }
@@ -246,10 +246,6 @@
       {
         "id": "urn:ngm:class:unreal-engine",
         "label": "Unreal Engine"
-      },
-      {
-        "id": "urn:ngm:class:unity",
-        "label": "Unity ML-Agents"
       }
     ],
     "standardizedBy": [
@@ -281,8 +277,8 @@
         "label": "Generative Agents"
       },
       {
-        "id": "urn:ngm:class:procedural-content-generation",
-        "label": "Procedural Content Generation"
+        "id": "urn:ngm:class:procedural-generation",
+        "label": "Procedural Generation"
       },
       {
         "id": "urn:ngm:class:ai-in-games",
@@ -306,9 +302,14 @@
       "slug": "artificial-intelligence"
     },
     {
-      "id": "urn:ngm:class:artificial-intelligence-core",
-      "label": "Artificial Intelligence Core",
-      "slug": "artificial-intelligence-core"
+      "id": "urn:ngm:class:autonomous-agent",
+      "label": "Autonomous Agent",
+      "slug": "autonomous-agent"
+    },
+    {
+      "id": "urn:ngm:class:goal-directed-system",
+      "label": "Goal-Directed System",
+      "slug": "goal-directed-system"
     },
     {
       "id": "urn:ngm:class:sc-platform-and-environment",
@@ -316,14 +317,19 @@
       "slug": "sc-platform-and-environment"
     },
     {
-      "id": "urn:ngm:class:ai-technique",
-      "label": "AI Technique",
-      "slug": "ai-technique"
+      "id": "urn:ngm:class:agent",
+      "label": "Agent",
+      "slug": "agent"
     },
     {
       "id": "urn:ngm:class:spatial-computing",
       "label": "Spatial Computing",
       "slug": "spatial-computing"
+    },
+    {
+      "id": "urn:ngm:class:agent-entity",
+      "label": "Agent Entity",
+      "slug": "agent-entity"
     },
     {
       "id": "urn:ngm:class:human-computer-interaction",
@@ -368,10 +374,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:action-space",
-        "label": "Action Space"
-      },
-      {
         "id": "urn:ngm:class:api-access",
         "label": "API Access"
       },
@@ -380,30 +382,42 @@
         "label": "Authentication System"
       },
       {
+        "id": "urn:ngm:class:context-window",
+        "label": "Context Window"
+      },
+      {
         "id": "urn:ngm:class:environment-model",
         "label": "Environment Model"
       },
       {
-        "id": "urn:ngm:class:resource-budget",
-        "label": "Resource Budget"
+        "id": "urn:ngm:class:foundation-model",
+        "label": "Foundation Model"
       },
       {
-        "id": "urn:ngm:class:reward-function",
-        "label": "Reward Function"
+        "id": "urn:ngm:class:function-calling",
+        "label": "Function Calling"
       },
       {
-        "id": "urn:ngm:class:sensor-input",
-        "label": "Sensor Input"
+        "id": "urn:ngm:class:goal-specification",
+        "label": "Goal Specification"
       },
       {
-        "id": "urn:ngm:class:ai-framework",
-        "label": "AI Framework"
+        "id": "urn:ngm:class:large-language-model",
+        "label": "Large Language Model"
       }
     ],
     "enables": [
       {
         "id": "urn:ngm:class:adaptive-behaviour",
         "label": "Adaptive Behavior"
+      },
+      {
+        "id": "urn:ngm:class:automated-planning",
+        "label": "Automated Planning"
+      },
+      {
+        "id": "urn:ngm:class:autonomous-decision-making",
+        "label": "Autonomous Decision Making"
       },
       {
         "id": "urn:ngm:class:autonomous-operation",
@@ -424,48 +438,40 @@
       {
         "id": "urn:ngm:class:file-system",
         "label": "File System Access"
-      },
-      {
-        "id": "urn:ngm:class:goal-achievement",
-        "label": "Goal Achievement"
-      },
-      {
-        "id": "urn:ngm:class:multi-agent-coordination",
-        "label": "Multi-Agent Coordination"
       }
     ],
     "dependsOn": [
       {
+        "id": "urn:ngm:class:agent-frameworks",
+        "label": "Agent Frameworks"
+      },
+      {
+        "id": "urn:ngm:class:api",
+        "label": "API Interface"
+      },
+      {
+        "id": "urn:ngm:class:cognitive-architecture",
+        "label": "Cognitive Architecture"
+      },
+      {
+        "id": "urn:ngm:class:foundation-model",
+        "label": "Foundation Model"
+      },
+      {
+        "id": "urn:ngm:class:function-calling",
+        "label": "Function Calling"
+      },
+      {
+        "id": "urn:ngm:class:task-planning",
+        "label": "Task Planning"
+      },
+      {
+        "id": "urn:ngm:class:vector-database",
+        "label": "Vector Database"
+      },
+      {
         "id": "urn:ngm:class:computer-vision",
         "label": "Computer Vision"
-      },
-      {
-        "id": "urn:ngm:class:knowledge-base",
-        "label": "Knowledge Base"
-      },
-      {
-        "id": "urn:ngm:class:machine-learning-discipline-platform",
-        "label": "Machine Learning Platform"
-      },
-      {
-        "id": "urn:ngm:class:natural-language-processing",
-        "label": "Natural Language Processing"
-      },
-      {
-        "id": "urn:ngm:class:active-learning",
-        "label": "Active Learning"
-      },
-      {
-        "id": "urn:ngm:class:gpu-compute",
-        "label": "GPU Compute"
-      },
-      {
-        "id": "urn:ngm:class:neural-network",
-        "label": "Neural Network"
-      },
-      {
-        "id": "urn:ngm:class:probability-theory",
-        "label": "Probability Theory"
       }
     ],
     "implements": [
@@ -478,6 +484,10 @@
         "label": "Autonomous Behavior"
       },
       {
+        "id": "urn:ngm:class:belief-desire-intention",
+        "label": "Belief-Desire-Intention"
+      },
+      {
         "id": "urn:ngm:class:decision-making",
         "label": "Decision Making"
       },
@@ -486,41 +496,57 @@
         "label": "Meta-Learning"
       },
       {
+        "id": "urn:ngm:class:plan-and-execute",
+        "label": "Plan and Execute"
+      },
+      {
         "id": "urn:ngm:class:planning-algorithm",
         "label": "Planning Algorithm"
       },
       {
-        "id": "urn:ngm:class:transfer-learning",
-        "label": "Transfer Learning"
-      },
-      {
-        "id": "urn:ngm:class:attention-mechanism",
-        "label": "Attention Mechanism"
-      },
-      {
-        "id": "urn:ngm:class:backpropagation",
-        "label": "Backpropagation"
+        "id": "urn:ngm:class:re-act",
+        "label": "ReAct Framework"
       }
     ],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:expert-systems",
-        "label": "Expert System"
+        "id": "urn:ngm:class:chatbot",
+        "label": "Chatbot"
       },
       {
-        "id": "urn:ngm:class:symbolic-ai",
-        "label": "Symbolic AI"
+        "id": "urn:ngm:class:conversational-ai",
+        "label": "Conversational AI"
       },
       {
-        "id": "urn:ngm:class:pervasive-computing",
-        "label": "Pervasive Computing"
+        "id": "urn:ngm:class:robotic-process-automation",
+        "label": "Robotic Process Automation"
       },
       {
-        "id": "urn:ngm:class:autonomous-agent",
-        "label": "Autonomous Agent"
+        "id": "urn:ngm:class:rule-based-systems",
+        "label": "Rule-Based System"
+      },
+      {
+        "id": "urn:ngm:class:single-agent-system",
+        "label": "Single-Agent System"
+      },
+      {
+        "id": "urn:ngm:class:digital-assistant-siri-alexa",
+        "label": "Digital Assistant (Siri/Alexa)"
+      },
+      {
+        "id": "urn:ngm:class:static-inference-pipeline",
+        "label": "Static Inference Pipeline"
+      },
+      {
+        "id": "urn:ngm:class:workflow-automation",
+        "label": "Workflow Automation"
       }
     ],
     "bridgesTo": [
+      {
+        "id": "urn:ngm:class:agentic-internet",
+        "label": "Agentic Internet"
+      },
       {
         "id": "urn:ngm:class:algorithmic-trading",
         "label": "Algorithmic Trading"
@@ -546,12 +572,8 @@
         "label": "Blockchain"
       },
       {
-        "id": "urn:ngm:class:cryptocurrency",
-        "label": "Cryptocurrency"
-      },
-      {
-        "id": "urn:ngm:class:decentralized-finance-de-fi",
-        "label": "Decentralized Finance (DeFi)"
+        "id": "urn:ngm:class:computer-use",
+        "label": "Computer Use"
       }
     ],
     "uses": [
@@ -564,72 +586,96 @@
         "label": "Machine Learning"
       },
       {
-        "id": "urn:ngm:class:cognitive-science",
-        "label": "Cognitive Science"
+        "id": "urn:ngm:class:agent-communication-protocol",
+        "label": "Agent Communication Protocol"
       },
       {
-        "id": "urn:ngm:class:hypothesis-testing",
-        "label": "Hypothesis Testing"
+        "id": "urn:ngm:class:chain-of-thought",
+        "label": "Chain of Thought"
       },
       {
-        "id": "urn:ngm:class:information-theory",
-        "label": "Information Theory"
+        "id": "urn:ngm:class:function-calling",
+        "label": "Function Calling"
       },
       {
-        "id": "urn:ngm:class:probability-theory",
-        "label": "Probability Theory"
+        "id": "urn:ngm:class:orchestration",
+        "label": "Orchestration"
       },
       {
-        "id": "urn:ngm:class:scientific-method",
-        "label": "Scientific Method"
+        "id": "urn:ngm:class:prompt-engineering",
+        "label": "Prompt Engineering"
       },
       {
-        "id": "urn:ngm:class:statistical-learning-theory",
-        "label": "Statistical Learning"
+        "id": "urn:ngm:class:retrieval-augmented-generation",
+        "label": "Retrieval-Augmented Generation"
       }
     ],
     "supports": [
       {
-        "id": "urn:ngm:class:ai-ethics",
-        "label": "AI Ethics"
+        "id": "urn:ngm:class:ai-alignment",
+        "label": "AI Alignment"
       },
       {
-        "id": "urn:ngm:class:ai-policy",
-        "label": "AI Policy"
+        "id": "urn:ngm:class:ai-safety",
+        "label": "AI Safety"
       },
       {
-        "id": "urn:ngm:class:ai-research",
-        "label": "AI Research"
+        "id": "urn:ngm:class:explainability",
+        "label": "Explainability"
       },
       {
-        "id": "urn:ngm:class:ai-safety-research",
-        "label": "AI Safety Research"
+        "id": "urn:ngm:class:human-in-the-loop",
+        "label": "Human-in-the-Loop"
       },
       {
-        "id": "urn:ngm:class:alignment-research",
-        "label": "Alignment Research"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
-        "id": "urn:ngm:class:benchmark-evaluation",
-        "label": "Benchmark Evaluation"
+        "id": "urn:ngm:class:customer-service-automation",
+        "label": "Customer Service Automation"
       },
       {
-        "id": "urn:ngm:class:explainable-ai",
-        "label": "Explainable AI"
+        "id": "urn:ngm:class:drug-discovery",
+        "label": "Drug Discovery"
+      },
+      {
+        "id": "urn:ngm:class:enterprise-workflow",
+        "label": "Enterprise Workflow"
       }
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:alan-turing-institute",
-        "label": "Alan Turing Institute"
+        "id": "urn:ngm:class:agent-communication-protocol",
+        "label": "Agent Communication Protocol"
+      },
+      {
+        "id": "urn:ngm:class:agent-to-agent-protocol",
+        "label": "Agent-to-Agent Protocol"
+      },
+      {
+        "id": "urn:ngm:class:eu-ai-act",
+        "label": "EU AI Act"
+      },
+      {
+        "id": "urn:ngm:class:model-context-protocol",
+        "label": "Model Context Protocol"
+      },
+      {
+        "id": "urn:ngm:class:agent2-agent-protocol",
+        "label": "Agent2Agent Protocol"
+      },
+      {
+        "id": "urn:ngm:class:fipa-acl-2002",
+        "label": "FIPA-ACL (2002)"
+      },
+      {
+        "id": "urn:ngm:class:owasp-llm-top-10-2025",
+        "label": "OWASP LLM Top 10 2025"
       },
       {
         "id": "urn:ngm:class:open-xr",
         "label": "OpenXR"
-      },
-      {
-        "id": "urn:ngm:class:web-xr",
-        "label": "WebXR"
       }
     ],
     "partOf": [
@@ -644,6 +690,18 @@
       {
         "id": "urn:ngm:class:intelligent-environment",
         "label": "Intelligent Environment"
+      },
+      {
+        "id": "urn:ngm:class:ai-system",
+        "label": "AI System"
+      },
+      {
+        "id": "urn:ngm:class:autonomous-system",
+        "label": "Autonomous System"
+      },
+      {
+        "id": "urn:ngm:class:multi-agent-system",
+        "label": "Multi-Agent System"
       }
     ],
     "relatedTo": [
@@ -660,24 +718,24 @@
         "label": "Machine Learning"
       },
       {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
+        "id": "urn:ngm:class:agentic-ai",
+        "label": "Agentic AI"
       },
       {
-        "id": "urn:ngm:class:ai-technique",
-        "label": "AI Technique"
+        "id": "urn:ngm:class:artificial-intelligence-core",
+        "label": "Artificial Intelligence Core"
       },
       {
-        "id": "urn:ngm:class:responsible-ai",
-        "label": "Responsible AI"
+        "id": "urn:ngm:class:coordination-protocol",
+        "label": "Coordination Protocol"
       },
       {
-        "id": "urn:ngm:class:adversarial-machine-learning",
-        "label": "Adversarial Machine Learning"
+        "id": "urn:ngm:class:deep-reinforcement-learning",
+        "label": "Deep Reinforcement Learning"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:digital-twin",
+        "label": "Digital Twin"
       }
     ]
   },
@@ -743,8 +801,8 @@
       "label": "UserExperienceLayer"
     },
     {
-      "slug": "ai-agent-system",
-      "label": "AI Agent System"
+      "slug": "ai-agent",
+      "label": "AI Agent"
     },
     {
       "slug": "ai-technique",
@@ -831,8 +889,8 @@
       "label": "GOAP"
     },
     {
-      "slug": "htn-planning",
-      "label": "HTN Planning"
+      "slug": "hierarchical-task-network",
+      "label": "Hierarchical Task Network"
     },
     {
       "slug": "influence-map",
@@ -899,22 +957,6 @@
       "label": "Game Theory"
     },
     {
-      "slug": "large-language-models",
-      "label": "Large Language Models"
-    },
-    {
-      "slug": "monte-carlo-tree-search",
-      "label": "Monte Carlo Tree Search"
-    },
-    {
-      "slug": "imitation-learning",
-      "label": "Imitation Learning"
-    },
-    {
-      "slug": "curriculum-learning",
-      "label": "Curriculum Learning"
-    },
-    {
       "slug": "unreal-engine",
       "label": "Unreal Engine"
     },
@@ -937,6 +979,10 @@
   ],
   "backlinks": [
     {
+      "slug": "ieee-cig",
+      "label": "IEEE CIG"
+    },
+    {
       "slug": "utility-ai",
       "label": "Utility AI"
     }
@@ -945,5 +991,157 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://github.com/recastnavigation/recastnavigation"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://cs.au.dk/~ocaprani/GameAI/PacMan/The%20Pac-Man%20Dossier.pdf"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.gamedeveloper.com/programming/gdc-2005-proceeding-handling-complexity-in-the-i-halo-2-i-ai"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.gdcvault.com/play/1013282"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1207.4708"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/nature14236"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://docs.unity3d.com/Packages/com.unity.ml-agents@4.1/manual/ML-Agents-Overview.html"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1707.06347"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/nature16961"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1712.01815"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1911.08265"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1912.06680"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41586-019-1724-z"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.science.org/doi/full/10.1126/science.aay2400"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2301.04104"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2304.03442"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2402.02053"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/pdf/2411.10109v1"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://deepmind.google/blog/sima-2-an-agent-that-plays-reasons-and-learns-with-you-in-virtual-3d-worlds/"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2512.04797"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://techcrunch.com/2025/11/13/googles-sima-2-agent-uses-gemini-to-reason-and-act-in-virtual-worlds/"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://www.ubisoft.com/en-us/studio/laforge/news/7Cm07zbBGy4Xml6WgYi25d/the-convergence-of-ai-and-creativity-introducing-ghostwriter"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://www.nvidia.com/en-eu/geforce/news/nvidia-ace-autonomous-ai-companions-pubg-naraka-bladepoint.md"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://press.krafton.com/KRAFTON-REVEALS-PLAYTEST-PLANS-FOR-PUBG-ALLY-BUILT-WITH-NVIDIA-ACE"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://developer.nvidia.com/blog/build-on-device-ai-companions-with-the-nvidia-ace-game-agent-sdk-and-unreal-engine-5-plugins/"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://developer.nvidia.com/ace-for-games"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://inworld.ai/blog/new-ai-infrastructure-scaling-games-media-characters"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://aiwiki.ai/wiki/inworld_ai/raw"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://www.totallyhuman.io/blog/the-surprising-new-number-of-genai-games-on-steam"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://www.game-oracle.com/blog/ai-part1"
+    }
+  ]
 }

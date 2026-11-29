@@ -4,7 +4,7 @@ type: Class
 title: Automated Podcasting
 resource: urn:ngm:class:automated-podcasting
 domain: artificial-intelligence
-description: Automated Podcasting is the application of artificial intelligence, machine learning, and generative systems to partially or fully automate the end-to-end podcast production pipeline—spanning script generation, synthetic voice synthesis, AI-driven audio editing, automated transcription, show-note...
+description: "Automated Podcasting is the use of machine learning and generative AI to produce podcast episodes with little or no human labour in the production chain. Source documents or prompts are turned into scripts by language models, narrated by synthetic or cloned voices, cleaned by neural audio tools, transcribed, annotated and distributed automatically. It ranges from fully synthetic shows to ordinary "
 maturity: established
 quality: 0.52
 is-a:
@@ -26,13 +26,12 @@ hasPart:
   - urn:ngm:class:ai-script-generation
   - urn:ngm:class:podcast-distribution-automation
 requires:
-  - urn:ngm:class:audio-signal-processing
+  - urn:ngm:class:audio-processing
   - urn:ngm:class:cloud-computing
   - urn:ngm:class:text-to-speech
   - urn:ngm:class:large-language-model
   - urn:ngm:class:natural-language-processing
-  - urn:ngm:class:speech-recognition
-  - urn:ngm:class:cloud-computing
+  - urn:ngm:class:automatic-speech-recognition
 enables:
   - urn:ngm:class:creator-economy
   - urn:ngm:class:scalable-audio-content-production
@@ -45,8 +44,8 @@ dependsOn:
   - urn:ngm:class:generative-ai
   - urn:ngm:class:large-language-model
   - urn:ngm:class:speech-and-voice
-  - urn:ngm:class:audio-signal-processing
-  - urn:ngm:class:attention
+  - urn:ngm:class:audio-processing
+  - urn:ngm:class:attention-mechanism
   - urn:ngm:class:transformer-architecture
 implements:
   - urn:ngm:class:automatic-speech-recognition
@@ -65,7 +64,6 @@ uses:
   - urn:ngm:class:eleven-labs
   - urn:ngm:class:otter-ai
   - urn:ngm:class:retrieval-augmented-generation
-  - urn:ngm:class:openai-research-organisation-whisper
   - urn:ngm:class:openai-research-organisation-whisper
   - urn:ngm:class:descript
   - urn:ngm:class:notebooklm
@@ -87,15 +85,13 @@ standardizedBy:
 relatedTo:
   - urn:ngm:class:ai-adoption
   - urn:ngm:class:ai-companies
-  - urn:ngm:class:ai-video
   - urn:ngm:class:constitutional-ai-training-methodology-language-model-family
   - urn:ngm:class:instruction-following-conversational-ai-system
-  - urn:ngm:class:generative-ai
   - urn:ngm:class:natural-language-processing
   - urn:ngm:class:speech-and-voice
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:12:19Z"}
 ---
 
 # Automated Podcasting
 
-Automated Podcasting is the application of artificial intelligence, machine learning, and generative systems to partially or fully automate the end-to-end podcast production pipeline—spanning script generation, synthetic voice synthesis, AI-driven audio editing, automated transcription, show-note...
+Automated Podcasting is the use of machine learning and generative AI to produce podcast episodes with little or no human labour in the production chain. Source documents or prompts are turned into scripts by language models, narrated by synthetic or cloned voices, cleaned by neural audio tools, transcribed, annotated and distributed automatically. It ranges from fully synthetic shows to ordinary human-recorded podcasts that use AI only for editing and metadata.

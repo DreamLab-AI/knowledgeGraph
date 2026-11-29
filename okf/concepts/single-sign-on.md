@@ -19,7 +19,6 @@ enables:
   - urn:ngm:class:digital-identity-management
   - urn:ngm:class:federated-identity
   - urn:ngm:class:zero-trust-architecture
-  - urn:ngm:class:zero-trust-architecture
 implements:
   - urn:ngm:class:oauth-2-0
   - urn:ngm:class:open-id-connect
@@ -44,7 +43,6 @@ relatedTo:
   - urn:ngm:class:identity-and-access-management
   - urn:ngm:class:directory-service
   - urn:ngm:class:authentication-standards
-  - urn:ngm:class:directory-service
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

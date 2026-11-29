@@ -25,19 +25,19 @@ dependsOn:
   - urn:ngm:class:prompt-engineering
   - urn:ngm:class:function-calling
 contrastsWith:
-  - urn:ngm:class:single-agent-systems
+  - urn:ngm:class:single-agent-system
 bridgesTo:
-  - urn:ngm:class:distributed-systems
-  - urn:ngm:class:microservices-architecture
+  - urn:ngm:class:distributed-system
+  - urn:ngm:class:microservices
 uses:
   - urn:ngm:class:large-language-model
   - urn:ngm:class:agent-frameworks
   - urn:ngm:class:agent-runtime
   - urn:ngm:class:model-context-protocol
 partOf:
-  - urn:ngm:class:agentic-ai-systems
+  - urn:ngm:class:agentic-ai
 relatedTo:
-  - urn:ngm:class:multi-agent-systems
+  - urn:ngm:class:multi-agent-system
   - urn:ngm:class:swarm-intelligence
   - urn:ngm:class:reinforcement-learning
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}

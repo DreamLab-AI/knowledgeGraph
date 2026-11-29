@@ -18,7 +18,6 @@ enables:
   - urn:ngm:class:digital-twin
   - urn:ngm:class:system-integration
   - urn:ngm:class:cross-platform-analytics
-  - urn:ngm:class:digital-twin
 bridgesTo:
   - urn:ngm:class:technology-ecosystem
   - urn:ngm:class:computer-vision

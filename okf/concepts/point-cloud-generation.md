@@ -32,7 +32,7 @@ uses:
   - urn:ngm:class:photogrammetry
   - urn:ngm:class:depth-sensing
   - urn:ngm:class:structured-light
-  - urn:ngm:class:time-of-flight-sensor
+  - urn:ngm:class:time-of-flight
   - urn:ngm:class:stereo-vision
 relatedTo:
   - urn:ngm:class:3-d-reconstruction

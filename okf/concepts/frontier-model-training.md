@@ -3,14 +3,14 @@ okf_version: "0.2"
 type: Class
 title: Frontier Model Training
 resource: urn:ngm:class:frontier-model-training
-domain: ai
+domain: artificial-intelligence
 description: Frontier model training refers to the end-to-end process of constructing the largest and most capable AI systems at the current performance frontier, encompassing data curation at web scale, distributed pretraining across thousands of accelerators, supervised fine-tuning, and reinforcement learning from human feedback, at compute costs exceeding tens of millions of US dollars per run. These traini
 maturity: emerging
 quality: 0.8
 is-a:
   - urn:ngm:class:large-language-model-training
 enables:
-  - urn:ngm:class:frontier-models
+  - urn:ngm:class:frontier-ai
   - urn:ngm:class:model-evaluation
 dependsOn:
   - urn:ngm:class:model-training

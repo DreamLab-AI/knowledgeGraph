@@ -38,10 +38,6 @@
       {
         "id": "urn:ngm:class:vectorisation",
         "label": "Vectorisation"
-      },
-      {
-        "id": "urn:ngm:class:n-dimensional-array",
-        "label": "N-Dimensional Array"
       }
     ],
     "requires": [],
@@ -191,16 +187,16 @@
         "label": "Network Infrastructure"
       },
       {
-        "id": "urn:ngm:class:networking-infrastructure",
-        "label": "Networking Infrastructure"
-      },
-      {
         "id": "urn:ngm:class:storage-infrastructure",
         "label": "Storage Infrastructure"
       },
       {
         "id": "urn:ngm:class:cloud-infrastructure",
         "label": "Cloud Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:cloud-native-applications",
+        "label": "Cloud-Native Applications"
       }
     ],
     "requires": [
@@ -335,7 +331,7 @@
         "label": "GPU Computing"
       },
       {
-        "id": "urn:ngm:class:mpi",
+        "id": "urn:ngm:class:message-passing-interface",
         "label": "MPI"
       },
       {
@@ -387,8 +383,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [

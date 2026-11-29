@@ -22,16 +22,12 @@ enables:
   - urn:ngm:class:sustainable-finance
   - urn:ngm:class:institutional-investment
   - urn:ngm:class:index-investing
-  - urn:ngm:class:sustainable-finance
-  - urn:ngm:class:institutional-investment
 contrastsWith:
   - urn:ngm:class:vanguard
   - urn:ngm:class:state-street
   - urn:ngm:class:fidelity-investments
 bridgesTo:
   - urn:ngm:class:bitcoin-proof-of-work-protocol-etf
-  - urn:ngm:class:tokenization
-  - urn:ngm:class:esg
   - urn:ngm:class:tokenization
   - urn:ngm:class:esg
 uses:

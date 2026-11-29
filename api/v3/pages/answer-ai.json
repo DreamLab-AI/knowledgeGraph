@@ -4,18 +4,18 @@
   "slug": "answer-ai",
   "public": true,
   "classIri": "urn:ngm:class:answer-ai",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Answer.AI is an applied artificial intelligence research and development laboratory co-founded in December 2023 by Jeremy Howard and Eric Ries, whose mission is to build practical, openly shared tools and techniques that make modern machine learning accessible and useful to the widest possible audience. Distinct from capability-frontier laboratories, Answer.AI explicitly does not develop new foundation models or pursue artificial general intelligence; instead it focuses on taking existing models and determining what maximally practical applications can be built with them, continuing the fast.ai tradition of pragmatic, accessibility-first research. The lab operates as a small, fully remote team of deep-technology generalists and releases open-source libraries, frameworks, and educational resources covering efficient fine-tuning, parameter-efficient adaptation, distributed training on consumer hardware, and developer ergonomics for building AI-powered applications.",
+  "definition": "Answer.AI is a for-profit applied artificial intelligence research and development laboratory founded in December 2023 by Jeremy Howard and Eric Ries. It does not train frontier models. It takes existing research and models and builds practical, mostly open-source tools around them, including FSDP QLoRA for fine-tuning large models on consumer GPUs, the FastHTML web framework, the ModernBERT encoder family, the llms.txt proposal and the Solveit environment for learning with AI.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-research-area",
@@ -140,8 +140,8 @@
         "label": "Open-Source AI"
       },
       {
-        "id": "urn:ngm:class:lo-ra-fine-tuning",
-        "label": "LoRA Fine-Tuning"
+        "id": "urn:ngm:class:low-rank-adaptation",
+        "label": "Low-Rank Adaptation"
       }
     ],
     "contrastsWith": [
@@ -169,7 +169,7 @@
         "label": "Distributed Training"
       },
       {
-        "id": "urn:ngm:class:lo-ra-fine-tuning",
+        "id": "urn:ngm:class:low-rank-adaptation",
         "label": "LoRA Fine-Tuning"
       },
       {
@@ -274,10 +274,6 @@
       {
         "id": "urn:ngm:class:agentic-ai",
         "label": "Agentic AI"
-      },
-      {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
       }
     ]
   },
@@ -373,10 +369,6 @@
         "label": "Anomaly Detection"
       },
       {
-        "id": "urn:ngm:class:computer-vision-domain",
-        "label": "Computer Vision Domain"
-      },
-      {
         "id": "urn:ngm:class:demand-forecasting",
         "label": "Demand Forecasting"
       },
@@ -395,6 +387,10 @@
       {
         "id": "urn:ngm:class:time-series-analysis",
         "label": "Time Series Analysis"
+      },
+      {
+        "id": "urn:ngm:class:adaptive-npcs",
+        "label": "Adaptive NPCs"
       },
       {
         "id": "urn:ngm:class:autonomous-system",
@@ -497,6 +493,10 @@
         "label": "Association Rule Learning"
       },
       {
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
+      },
+      {
         "id": "urn:ngm:class:data-governance",
         "label": "Data Governance"
       },
@@ -519,10 +519,6 @@
       {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
-      },
-      {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
       }
     ],
     "uses": [
@@ -603,8 +599,8 @@
         "label": "NIST AI Standards"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -678,8 +674,8 @@
       "label": "Parameter-Efficient Fine-Tuning"
     },
     {
-      "slug": "lora-fine-tuning",
-      "label": "LoRA Fine-Tuning"
+      "slug": "low-rank-adaptation",
+      "label": "Low-Rank Adaptation"
     },
     {
       "slug": "foundation-model",
@@ -788,5 +784,112 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.answer.ai/posts/2023-12-12-launch.html"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.fast.ai/posts/2026-11-16-solveit-launch/"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://latent.space/wiki/jeremy-howard/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://news.theleanstartup.com/p/the-ai-platform-i-use-everyday-4211"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1801.06146"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2002.04688"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2106.09685"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2305.14314"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.answer.ai/posts/2024-03-06-fsdp-qlora"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.answer.ai/posts/2024-04-26-fsdp-qdora-llama3.md"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.answer.ai/posts/2024-08-03-fasthtml.html"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.answer.ai/posts/2025-01-15-monsterui.html"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://vercel.com/i/fasthtml"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.answer.ai/posts/2024-12-19-modernbert.html"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://ar5iv.labs.arxiv.org/html/2412.13663"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2504.08716v2"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.answer.ai/posts/2024-09-03-llmstxt.html"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://github.com/AnswerDotAI/llms-txt"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://x.com/jeremyphoward/status/2122487017137398256"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://x.com/jeremyphoward/status/2122487023378575728"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.answer.ai/"
+    }
+  ]
 }

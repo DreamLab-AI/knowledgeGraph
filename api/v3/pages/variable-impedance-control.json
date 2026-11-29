@@ -207,6 +207,14 @@
         "label": "Damping Control"
       },
       {
+        "id": "urn:ngm:class:rb-0067-force-torque-sensor",
+        "label": "rb 0067 force torque sensor"
+      },
+      {
+        "id": "urn:ngm:class:rb-0072-encoder",
+        "label": "rb 0072 encoder"
+      },
+      {
         "id": "urn:ngm:class:robot-dynamics",
         "label": "Robot Dynamics"
       },
@@ -223,16 +231,8 @@
         "label": "Actuator Output"
       },
       {
-        "id": "urn:ngm:class:real-time-computation",
-        "label": "Real-Time Computation"
-      },
-      {
-        "id": "urn:ngm:class:sensor-input",
-        "label": "Sensor Input"
-      },
-      {
-        "id": "urn:ngm:class:time-synchronisation",
-        "label": "Timing Synchronisation"
+        "id": "urn:ngm:class:real-time-computing",
+        "label": "Real-Time Computing"
       }
     ],
     "enables": [
@@ -309,6 +309,10 @@
         "label": "PositionControl"
       },
       {
+        "id": "urn:ngm:class:rb-0054-position-control",
+        "label": "rb 0054 position control"
+      },
+      {
         "id": "urn:ngm:class:human-in-the-loop",
         "label": "Human in the Loop"
       },
@@ -331,8 +335,8 @@
         "label": "Haptic Feedback"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:robotic-system",
@@ -351,11 +355,11 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
-        "id": "urn:ngm:class:agents",
+        "id": "urn:ngm:class:agent",
         "label": "Intelligent Agents"
       }
     ],
@@ -395,6 +399,14 @@
     ],
     "supports": [
       {
+        "id": "urn:ngm:class:collaborative-systems-modality-robot",
+        "label": "Collaborative Robot"
+      },
+      {
+        "id": "urn:ngm:class:rb-0094-power-and-force-limiting",
+        "label": "rb 0094 power and force limiting"
+      },
+      {
         "id": "urn:ngm:class:business-process-management",
         "label": "Business Process Management"
       },
@@ -417,14 +429,6 @@
       {
         "id": "urn:ngm:class:fault-tolerance",
         "label": "Fault Tolerance"
-      },
-      {
-        "id": "urn:ngm:class:high-availability",
-        "label": "High Availability"
-      },
-      {
-        "id": "urn:ngm:class:scalability",
-        "label": "Scalability"
       }
     ],
     "standardizedBy": [
@@ -457,8 +461,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -485,28 +489,28 @@
         "label": "Kinematics"
       },
       {
+        "id": "urn:ngm:class:interaction-control",
+        "label": "Interaction Control"
+      },
+      {
+        "id": "urn:ngm:class:rb-0038-compliance",
+        "label": "rb 0038 compliance"
+      },
+      {
+        "id": "urn:ngm:class:rb-0053-force-control",
+        "label": "rb 0053 force control"
+      },
+      {
+        "id": "urn:ngm:class:rb-0057-admittance-control",
+        "label": "rb 0057 admittance control"
+      },
+      {
         "id": "urn:ngm:class:rehabilitation-robotics",
         "label": "Rehabilitation Robotics"
       },
       {
         "id": "urn:ngm:class:surgical-robotics",
         "label": "Surgical Robotics"
-      },
-      {
-        "id": "urn:ngm:class:variable-stiffness-actuator",
-        "label": "Variable Stiffness Actuator"
-      },
-      {
-        "id": "urn:ngm:class:artificial-intelligence",
-        "label": "Artificial Intelligence"
-      },
-      {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
-      },
-      {
-        "id": "urn:ngm:class:io-t-sensors",
-        "label": "IoT Sensors"
       }
     ]
   },

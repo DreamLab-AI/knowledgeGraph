@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A control strategy that determines control inputs to minimize or maximize a performance criterion (cost function) while satisfying system dynamics and constraints. It seeks the best possible control policy according to specified objectives, using mathematical frameworks such as dynamic programming, the Hamilton-Jacobi-Bellman equation, and Pontryagin's Maximum Principle.",
+  "definition": "Optimal control is the branch of control theory and mathematical optimisation that finds the control inputs for a dynamical system which minimise (or maximise) a specified performance criterion, or cost function, over a time horizon while respecting the system dynamics and any constraints. Its classical solution methods are Pontryagin's maximum principle and Bellman's dynamic programming, which leads to the Hamilton-Jacobi-Bellman equation.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:closed-loop-control",
@@ -61,10 +61,6 @@
       {
         "id": "urn:ngm:class:autonomous-vehicle-control",
         "label": "Autonomous Vehicle Control"
-      },
-      {
-        "id": "urn:ngm:class:trajectory-generation",
-        "label": "Trajectory Generation"
       }
     ],
     "dependsOn": [
@@ -92,6 +88,14 @@
       {
         "id": "urn:ngm:class:machine-learning",
         "label": "Machine Learning"
+      },
+      {
+        "id": "urn:ngm:class:markov-decision-process",
+        "label": "Markov Decision Process"
+      },
+      {
+        "id": "urn:ngm:class:hamiltonian-dynamics",
+        "label": "Hamiltonian Dynamics"
       }
     ],
     "uses": [
@@ -110,6 +114,22 @@
       {
         "id": "urn:ngm:class:optimisation-algorithm",
         "label": "Optimisation Algorithm"
+      },
+      {
+        "id": "urn:ngm:class:bellman-equation",
+        "label": "Bellman Equation"
+      },
+      {
+        "id": "urn:ngm:class:value-function",
+        "label": "Value Function"
+      },
+      {
+        "id": "urn:ngm:class:differential-dynamic-programming",
+        "label": "Differential Dynamic Programming"
+      },
+      {
+        "id": "urn:ngm:class:trajectory-optimisation",
+        "label": "Trajectory Optimisation"
       }
     ],
     "supports": [
@@ -264,8 +284,8 @@
         "label": "Stability"
       },
       {
-        "id": "urn:ngm:class:real-time-computation",
-        "label": "Real-Time Computation"
+        "id": "urn:ngm:class:real-time-computing",
+        "label": "Real-Time Computing"
       },
       {
         "id": "urn:ngm:class:sensor-input",
@@ -386,8 +406,8 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:digital-twin",
@@ -414,7 +434,7 @@
         "label": "Computer Vision"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       }
     ],
@@ -488,7 +508,7 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:iso-8373-2021",
+        "id": "urn:ngm:class:iso-8373",
         "label": "ISO 8373:2021"
       },
       {
@@ -516,8 +536,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -560,7 +580,7 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       }
     ]
@@ -657,17 +677,72 @@
       "label": "Imitation Learning"
     },
     {
+      "slug": "lagrangian-mechanics",
+      "label": "Lagrangian Mechanics"
+    },
+    {
       "slug": "model-based-control",
       "label": "Model Based Control"
     },
     {
       "slug": "robot-control",
       "label": "Robot Control"
+    },
+    {
+      "slug": "sequential-decision-making",
+      "label": "Sequential Decision Making"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "lund-optimal-control-intro",
+      "rel": "reference",
+      "resource": "https://control.lth.se/fileadmin/control/Education/DoctorateProgram/Optimal_Control/2023/OptimalControlIntroeight.pdf"
+    },
+    {
+      "id": "icts-cv-to-oc",
+      "rel": "reference",
+      "resource": "https://www.icts.res.in/sites/default/files/Nands_part%201_1.pdf"
+    },
+    {
+      "id": "scholarpedia-optimal-control",
+      "rel": "reference",
+      "resource": "http://www.scholarpedia.org/article/Optimal_control"
+    },
+    {
+      "id": "wikipedia-pontryagin",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Pontryagin's_maximum_principle"
+    },
+    {
+      "id": "max-principle-history",
+      "rel": "reference",
+      "resource": "http://matwbn.icm.edu.pl/ksiazki/cc/cc38/cc3844.pdf"
+    },
+    {
+      "id": "zuazua-control-history",
+      "rel": "reference",
+      "resource": "https://www.sissa.it/fa/am/DCS2003/reading_mat/zuazuaDivSEMA.pdf"
+    },
+    {
+      "id": "wikipedia-trajectory-optimization",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Trajectory_optimization"
+    },
+    {
+      "id": "collocation-higher-order",
+      "rel": "reference",
+      "resource": "https://ar5iv.labs.arxiv.org/html/2302.09056"
+    },
+    {
+      "id": "path-integral-control",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2309.12566v2/"
+    }
+  ]
 }

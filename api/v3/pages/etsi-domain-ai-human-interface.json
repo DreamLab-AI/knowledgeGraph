@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Cross-domain marker for metaverse components combining artificial intelligence with human interaction systems including conversational AI, gesture recognition, emotion detection, and intelligent user experience adaptation.",
+  "definition": "ETSI Domain AI + Human Interface is a cross-domain classification marker in the ETSI domain taxonomy for metaverse and extended-reality components in which artificial intelligence mediates how people and systems communicate. It covers speech and dialogue, gesture, gaze and affect sensing, and interfaces that adapt to the individual user. Flagging a component with it signals design obligations around naturalness, latency, accessibility and user evaluation, and frequently an overlap with governance rules on biometric and emotion-related processing.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-research-area",
@@ -28,10 +28,6 @@
     {
       "id": "urn:ngm:class:human-computer-interaction",
       "label": "Human Computer Interaction"
-    },
-    {
-      "id": "urn:ngm:class:interactiondomain",
-      "label": "InteractionDomain"
     }
   ],
   "entityType": "Class",
@@ -68,8 +64,8 @@
         "label": "Affective Computing"
       },
       {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       },
       {
         "id": "urn:ngm:class:gaze-tracking",
@@ -94,8 +90,8 @@
         "label": "Computer Vision"
       },
       {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       },
       {
         "id": "urn:ngm:class:multimodal-ai-architecture-ai",
@@ -140,8 +136,8 @@
         "label": "Telecollaboration"
       },
       {
-        "id": "urn:ngm:class:adaptive-interface",
-        "label": "Adaptive Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:embodied-conversational-agent",
@@ -152,10 +148,6 @@
       {
         "id": "urn:ngm:class:etsi-domain-ai",
         "label": "ETSI Domain AI"
-      },
-      {
-        "id": "urn:ngm:class:interactiondomain",
-        "label": "InteractionDomain"
       },
       {
         "id": "urn:ngm:class:natural-language-processing",
@@ -254,8 +246,8 @@
         "label": "Attention Mechanism"
       },
       {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       },
       {
         "id": "urn:ngm:class:text-to-speech",
@@ -356,10 +348,6 @@
       {
         "id": "urn:ngm:class:multimodal-ai-architecture-ai",
         "label": "Multimodal AI"
-      },
-      {
-        "id": "urn:ngm:class:human-computer-interaction",
-        "label": "Human Computer Interaction"
       }
     ]
   },
@@ -368,11 +356,6 @@
       "id": "urn:ngm:class:artificial-intelligence",
       "label": "Artificial Intelligence",
       "slug": "artificial-intelligence"
-    },
-    {
-      "id": "urn:ngm:class:computationandintelligencedomain",
-      "label": "ComputationAndIntelligenceDomain",
-      "slug": "computationandintelligencedomain"
     },
     {
       "id": "urn:ngm:class:standardisation-domain-concept",
@@ -484,10 +467,6 @@
       }
     ],
     "dependsOn": [
-      {
-        "id": "urn:ngm:class:computationandintelligencedomain",
-        "label": "ComputationAndIntelligenceDomain"
-      },
       {
         "id": "urn:ngm:class:etsi-domain-taxonomy",
         "label": "ETSI Domain Taxonomy"
@@ -619,8 +598,8 @@
         "label": "EU AI Act"
       },
       {
-        "id": "urn:ngm:class:harmonised-standards",
-        "label": "Harmonised Standards"
+        "id": "urn:ngm:class:harmonised-standard",
+        "label": "Harmonised Standard"
       },
       {
         "id": "urn:ngm:class:interoperability",
@@ -673,12 +652,12 @@
         "label": "Computational Intelligence"
       },
       {
-        "id": "urn:ngm:class:etsi-arf-010",
-        "label": "ETSI ARF 010"
-      },
-      {
         "id": "urn:ngm:class:etsi-eni-008",
         "label": "ETSI ENI 008"
+      },
+      {
+        "id": "urn:ngm:class:etsi-gr-arf-010",
+        "label": "ETSI GR ARF 010"
       }
     ]
   },
@@ -724,11 +703,117 @@
     {
       "slug": "etsi-domain-ai",
       "label": "ETSI Domain AI"
+    },
+    {
+      "slug": "form-based-interface",
+      "label": "Form-Based Interface"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2212.04356"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://developers.google.com/edge/mediapipe/solutions/vision/holistic_landmarker"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://developers.google.com/edge/mediapipe/solutions"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://ieeexplore.ieee.org/document/6407655"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2005.11401"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://openai.com/index/gpt-4o-system-card/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://developer.apple.com/documentation/visionos/adopting-best-practices-for-privacy"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://mitpress.mit.edu/9780262661157/affective-computing/"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://www.etsi.org/deliver/etsi_gs/MEC/001_099/003/04.01.01_60/gs_MEC003v040101p.pdf"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://portal.etsi.org/Portals/0/TBpages/MEC/Docs/ISG_MEC_ToR_Approved_20241014.pdf?ver=N94_zZFk4LJxFeHTuBDgZA=="
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://etsi.org/deliver/etsi_gr/MEC/001_099/043/04.01.01_60/gr_MEC043v040101p.pdf"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/965105.807503"
+    },
+    {
+      "id": "13",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/mmi-arch/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1706.03762"
+    },
+    {
+      "id": "15",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/WCAG22/"
+    },
+    {
+      "id": "16",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/wcag-3.0/"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-5"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://ai-act-service-desk.ec.europa.eu/sites/default/files/2026-01/guide-prohibited_en.pdf"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/navigating-ai-act"
+    }
+  ]
 }

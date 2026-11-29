@@ -21,7 +21,6 @@ enables:
   - urn:ngm:class:authentication
 contrastsWith:
   - urn:ngm:class:trusted-execution-environment
-  - urn:ngm:class:trusted-execution-environment
 uses:
   - urn:ngm:class:encryption
 supports:

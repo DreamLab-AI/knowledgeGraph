@@ -4,7 +4,7 @@ type: Class
 title: Attention Weight
 resource: urn:ngm:class:attention-weight
 domain: artificial-intelligence
-description: A scalar coefficient produced by an attention mechanism that quantifies the relevance of one position (key/value) to another (query) in a sequence or across modalities. Attention weights are computed via a softmax over scaled dot-products of query and key vectors, and govern how much each value contributes to the output representation. They are the core computational primitive of Transformer-based
+description: An attention weight is a non-negative scalar, produced by an attention mechanism, that states how much one position in a sequence (the query) draws on another (a key and its value) when building its output representation. In transformers the weights are obtained by a softmax over scaled query-key dot products, so they sum to one for each query, and they are the means by which the model routes info
 maturity: established
 quality: 0.88
 is-a:
@@ -24,7 +24,7 @@ enables:
   - urn:ngm:class:explainable-ai
   - urn:ngm:class:machine-translation
   - urn:ngm:class:image-captioning
-  - urn:ngm:class:speech-recognition
+  - urn:ngm:class:automatic-speech-recognition
   - urn:ngm:class:natural-language-processing
   - urn:ngm:class:sequence-to-sequence-learning
   - urn:ngm:class:computer-vision
@@ -39,7 +39,7 @@ implements:
   - urn:ngm:class:token-alignment
 contrastsWith:
   - urn:ngm:class:recurrent-neural-network
-  - urn:ngm:class:long-short-term-memory
+  - urn:ngm:class:lstm
   - urn:ngm:class:state-space-model
   - urn:ngm:class:convolutional-neural-network
 bridgesTo:
@@ -63,7 +63,7 @@ supports:
   - urn:ngm:class:multimodal-ai-architecture-ai
   - urn:ngm:class:graph-neural-network
   - urn:ngm:class:protein-structure-prediction
-  - urn:ngm:class:speech-recognition
+  - urn:ngm:class:automatic-speech-recognition
 standardizedBy:
   - urn:ngm:class:iso-iec-22989-2022
   - urn:ngm:class:nist-ai-risk-management-framework
@@ -97,10 +97,10 @@ relatedTo:
   - urn:ngm:class:tokenization
   - urn:ngm:class:fine-tuning
   - urn:ngm:class:prompt-engineering
-  - urn:ngm:class:chain-of-thought-reasoning
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:chain-of-thought
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:00:54Z"}
 ---
 
 # Attention Weight
 
-A scalar coefficient produced by an attention mechanism that quantifies the relevance of one position (key/value) to another (query) in a sequence or across modalities. Attention weights are computed via a softmax over scaled dot-products of query and key vectors, and govern how much each value contributes to the output representation. They are the core computational primitive of Transformer-based models.
+An attention weight is a non-negative scalar, produced by an attention mechanism, that states how much one position in a sequence (the query) draws on another (a key and its value) when building its output representation. In transformers the weights are obtained by a softmax over scaled query-key dot products, so they sum to one for each query, and they are the means by which the model routes information between tokens, image patches or other elements.

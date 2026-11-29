@@ -10,12 +10,12 @@ quality: 0.72
 is-a:
   - urn:ngm:class:property-rights
 hasPart:
-  - urn:ngm:class:non-fungible-token
+  - urn:ngm:class:nft
   - urn:ngm:class:ownership-record
 requires:
   - urn:ngm:class:blockchain-network
   - urn:ngm:class:digital-wallet
-  - urn:ngm:class:smart-contracts
+  - urn:ngm:class:smart-contract
   - urn:ngm:class:cryptographic-key-management
   - urn:ngm:class:token-standard
 enables:
@@ -38,7 +38,7 @@ bridgesTo:
   - urn:ngm:class:supply-chain-provenance
   - urn:ngm:class:data-sovereignty
 supports:
-  - urn:ngm:class:tokenised-real-world-assets
+  - urn:ngm:class:real-world-asset
   - urn:ngm:class:digital-rights-management
 relatedTo:
   - urn:ngm:class:decentralised-finance

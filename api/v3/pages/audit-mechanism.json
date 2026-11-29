@@ -127,8 +127,8 @@
     ],
     "partOf": [
       {
-        "id": "urn:ngm:class:security-information-and-event-management",
-        "label": "Security Information and Event Management"
+        "id": "urn:ngm:class:siem",
+        "label": "SIEM"
       }
     ],
     "relatedTo": [
@@ -201,8 +201,8 @@
         "label": "Audit Finding"
       },
       {
-        "id": "urn:ngm:class:audit-log",
-        "label": "Audit Log"
+        "id": "urn:ngm:class:audit-logging",
+        "label": "Audit Logging"
       },
       {
         "id": "urn:ngm:class:audit-opinion",
@@ -395,12 +395,16 @@
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:audit-log",
-        "label": "Audit Log"
+        "id": "urn:ngm:class:audit-logging",
+        "label": "Audit Logging"
       },
       {
         "id": "urn:ngm:class:audit-trail",
         "label": "Audit Trail"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -447,10 +451,6 @@
         "label": "International Standards on Auditing"
       },
       {
-        "id": "urn:ngm:class:iso-iec-27001",
-        "label": "ISO/IEC 27001"
-      },
-      {
         "id": "urn:ngm:class:soc-2",
         "label": "SOC 2"
       },
@@ -469,6 +469,10 @@
       {
         "id": "urn:ngm:class:iso-iec-42001",
         "label": "ISO IEC 42001"
+      },
+      {
+        "id": "urn:ngm:class:itil",
+        "label": "ITIL"
       }
     ],
     "partOf": [
@@ -485,10 +489,6 @@
       {
         "id": "urn:ngm:class:fraud-detection",
         "label": "Fraud Detection"
-      },
-      {
-        "id": "urn:ngm:class:zero-trust",
-        "label": "Zero Trust"
       },
       {
         "id": "urn:ngm:class:zero-trust-architecture",
@@ -509,6 +509,10 @@
       {
         "id": "urn:ngm:class:algorithmic-bias",
         "label": "Algorithmic Bias"
+      },
+      {
+        "id": "urn:ngm:class:governance-framework",
+        "label": "Governance Framework"
       }
     ]
   },

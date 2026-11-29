@@ -149,7 +149,7 @@
         "label": "Temporal Calibration"
       },
       {
-        "id": "urn:ngm:class:imu",
+        "id": "urn:ngm:class:inertial-measurement-unit",
         "label": "IMU"
       },
       {
@@ -171,10 +171,6 @@
         "label": "Error Model"
       },
       {
-        "id": "urn:ngm:class:ground-truth",
-        "label": "Ground Truth"
-      },
-      {
         "id": "urn:ngm:class:ground-truth-labels",
         "label": "Ground Truth"
       },
@@ -183,8 +179,8 @@
         "label": "Reference Standard"
       },
       {
-        "id": "urn:ngm:class:actuators",
-        "label": "Actuators"
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
       },
       {
         "id": "urn:ngm:class:control-system",
@@ -195,8 +191,12 @@
         "label": "Kinematics"
       },
       {
-        "id": "urn:ngm:class:sensors",
-        "label": "Sensors"
+        "id": "urn:ngm:class:sensor",
+        "label": "Sensor"
+      },
+      {
+        "id": "urn:ngm:class:agile-software-development",
+        "label": "Agile Methodology"
       }
     ],
     "enables": [
@@ -217,8 +217,8 @@
         "label": "Sensor Fusion"
       },
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
       },
       {
         "id": "urn:ngm:class:localisation",
@@ -317,7 +317,7 @@
         "label": "Fiducial Marker"
       },
       {
-        "id": "urn:ngm:class:imu",
+        "id": "urn:ngm:class:inertial-measurement-unit",
         "label": "IMU"
       },
       {
@@ -347,12 +347,12 @@
         "label": "Autonomous Driving"
       },
       {
-        "id": "urn:ngm:class:medical-imaging",
-        "label": "Medical Imaging"
+        "id": "urn:ngm:class:manipulation",
+        "label": "Manipulation"
       },
       {
-        "id": "urn:ngm:class:robotic-manipulation",
-        "label": "Robotic Manipulation"
+        "id": "urn:ngm:class:medical-imaging",
+        "label": "Medical Imaging"
       },
       {
         "id": "urn:ngm:class:business-process-management",
@@ -401,8 +401,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -463,6 +463,10 @@
     {
       "slug": "resolution-test-chart",
       "label": "Resolution Test Chart"
+    },
+    {
+      "slug": "visual-fidelity",
+      "label": "Visual Fidelity"
     }
   ],
   "reviewBinding": {

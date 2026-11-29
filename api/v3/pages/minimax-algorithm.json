@@ -22,8 +22,8 @@
       "label": "AI Technique"
     },
     {
-      "id": "urn:ngm:class:search-algorithms",
-      "label": "Search Algorithms"
+      "id": "urn:ngm:class:search-algorithm",
+      "label": "Search Algorithm"
     }
   ],
   "entityType": "Class",
@@ -105,6 +105,10 @@
         "label": "Heuristic Functions"
       },
       {
+        "id": "urn:ngm:class:state-space",
+        "label": "State Space"
+      },
+      {
         "id": "urn:ngm:class:computational-infrastructure",
         "label": "Computational Infrastructure"
       },
@@ -127,8 +131,20 @@
         "label": "Game Playing"
       },
       {
+        "id": "urn:ngm:class:monte-carlo-tree-search",
+        "label": "Monte Carlo Tree Search"
+      },
+      {
+        "id": "urn:ngm:class:navigation",
+        "label": "Navigation"
+      },
+      {
         "id": "urn:ngm:class:pathfinding",
         "label": "Pathfinding"
+      },
+      {
+        "id": "urn:ngm:class:planning",
+        "label": "Planning"
       },
       {
         "id": "urn:ngm:class:planning-and-scheduling",
@@ -137,18 +153,6 @@
       {
         "id": "urn:ngm:class:autonomous-system",
         "label": "Autonomous System"
-      },
-      {
-        "id": "urn:ngm:class:decision-support",
-        "label": "Decision Support"
-      },
-      {
-        "id": "urn:ngm:class:intelligent-automation",
-        "label": "Intelligent Automation"
-      },
-      {
-        "id": "urn:ngm:class:personalisation",
-        "label": "Personalisation"
       }
     ],
     "dependsOn": [
@@ -163,11 +167,31 @@
     ],
     "implements": [
       {
+        "id": "urn:ngm:class:a-star-algorithm",
+        "label": "A* Algorithm"
+      },
+      {
+        "id": "urn:ngm:class:beam-search",
+        "label": "Beam Search"
+      },
+      {
+        "id": "urn:ngm:class:breadth-first-search",
+        "label": "Breadth-First Search"
+      },
+      {
+        "id": "urn:ngm:class:depth-first-search",
+        "label": "Depth-First Search"
+      },
+      {
         "id": "urn:ngm:class:dynamic-programming",
         "label": "Dynamic Programming"
       }
     ],
     "contrastsWith": [
+      {
+        "id": "urn:ngm:class:gradient-descent",
+        "label": "Gradient Descent"
+      },
       {
         "id": "urn:ngm:class:random-sampling",
         "label": "Random Sampling"
@@ -181,6 +205,10 @@
       {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
+      },
+      {
+        "id": "urn:ngm:class:route-planning",
+        "label": "Route Planning"
       },
       {
         "id": "urn:ngm:class:blockchain",
@@ -199,6 +227,22 @@
       {
         "id": "urn:ngm:class:data-structure",
         "label": "Data Structures"
+      },
+      {
+        "id": "urn:ngm:class:dynamic-programming",
+        "label": "Dynamic Programming"
+      },
+      {
+        "id": "urn:ngm:class:graph-search",
+        "label": "Graph Search"
+      },
+      {
+        "id": "urn:ngm:class:heuristic-methods",
+        "label": "Heuristic Methods"
+      },
+      {
+        "id": "urn:ngm:class:priority-queue",
+        "label": "Priority Queue"
       }
     ],
     "supports": [
@@ -217,16 +261,24 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
       },
       {
+        "id": "urn:ngm:class:artificial-intelligence",
+        "label": "Artificial Intelligence"
+      },
+      {
+        "id": "urn:ngm:class:combinatorial-optimisation",
+        "label": "Combinatorial Optimisation"
+      },
+      {
         "id": "urn:ngm:class:computational-complexity-theory",
         "label": "Complexity Theory"
+      },
+      {
+        "id": "urn:ngm:class:constraint",
+        "label": "Constraint"
       },
       {
         "id": "urn:ngm:class:reinforcement-learning",
@@ -235,14 +287,6 @@
       {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
-      },
-      {
-        "id": "urn:ngm:class:ai-technique",
-        "label": "AI Technique"
-      },
-      {
-        "id": "urn:ngm:class:responsible-ai",
-        "label": "Responsible AI"
       }
     ]
   },

@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "System property denoting the capability of a computing or distributed system to continue providing correct service in the presence of component failures, encompassing the formal failure-model taxonomy enumerated by Cristian (fail-stop, fail-silent, omission, crash-recovery, timing, Byzantine arbi...",
+  "definition": "Fault tolerance is the ability of a system to continue delivering correct service in the presence of faults. It is achieved through error detection and system recovery (error handling and fault handling), typically supported by redundancy, and is one of the four means of dependability alongside fault prevention, fault removal and fault forecasting.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:infra-computing-and-cloud",
@@ -86,10 +86,6 @@
       {
         "id": "urn:ngm:class:heartbeat",
         "label": "Heartbeat"
-      },
-      {
-        "id": "urn:ngm:class:write-ahead-logging",
-        "label": "Write Ahead Log"
       }
     ],
     "requires": [
@@ -278,8 +274,8 @@
         "label": "Reed-Solomon Coding"
       },
       {
-        "id": "urn:ngm:class:vector-clocks",
-        "label": "Vector Clocks"
+        "id": "urn:ngm:class:vector-clock",
+        "label": "Vector Clock"
       },
       {
         "id": "urn:ngm:class:gossip-protocol",
@@ -294,8 +290,8 @@
         "label": "Lamport Clocks"
       },
       {
-        "id": "urn:ngm:class:reed-solomon-codes",
-        "label": "Reed-Solomon Coding"
+        "id": "urn:ngm:class:failover",
+        "label": "Failover"
       }
     ],
     "supports": [
@@ -328,16 +324,12 @@
         "label": "Cloud Computing"
       },
       {
-        "id": "urn:ngm:class:avionics",
-        "label": "Aerospace Avionics"
-      },
-      {
         "id": "urn:ngm:class:autonomous-vehicle",
         "label": "Autonomous Vehicles"
       },
       {
-        "id": "urn:ngm:class:financial-trading",
-        "label": "Financial Trading Systems"
+        "id": "urn:ngm:class:graceful-degradation",
+        "label": "Graceful Degradation"
       }
     ],
     "standardizedBy": [
@@ -401,12 +393,16 @@
         "label": "Site Reliability Engineering"
       },
       {
-        "id": "urn:ngm:class:linearizability",
-        "label": "Linearisability"
-      },
-      {
         "id": "urn:ngm:class:spacecraft-redundancy",
         "label": "Spacecraft Redundancy"
+      },
+      {
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
+      },
+      {
+        "id": "urn:ngm:class:crash-fault-tolerance",
+        "label": "Crash Fault Tolerance"
       }
     ]
   },
@@ -484,8 +480,8 @@
         "label": "GPU Compute"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:quantum-computing",
@@ -532,12 +528,12 @@
         "label": "API Gateway"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:platform-engineering",
@@ -566,8 +562,8 @@
         "label": "Redundancy"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:monitoring",
@@ -592,16 +588,20 @@
         "label": "Blockchain Scalability"
       },
       {
+        "id": "urn:ngm:class:centralised-database",
+        "label": "Centralised Database"
+      },
+      {
+        "id": "urn:ngm:class:traditional-financial-system",
+        "label": "Traditional Financial System"
+      },
+      {
         "id": "urn:ngm:class:application-layer",
         "label": "Application Layer"
       },
       {
         "id": "urn:ngm:class:project-management",
         "label": "Project Management"
-      },
-      {
-        "id": "urn:ngm:class:software-engineering",
-        "label": "Software Engineering"
       }
     ],
     "bridgesTo": [
@@ -724,6 +724,10 @@
         "label": "MIL-HDBK-217"
       },
       {
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
+      },
+      {
         "id": "urn:ngm:class:acm",
         "label": "ACM"
       },
@@ -734,10 +738,6 @@
       {
         "id": "urn:ngm:class:iso-iec",
         "label": "ISO/IEC"
-      },
-      {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
       }
     ],
     "partOf": [
@@ -1273,6 +1273,10 @@
   ],
   "backlinks": [
     {
+      "slug": "availability",
+      "label": "Availability"
+    },
+    {
       "slug": "byzantine-fault-tolerance",
       "label": "Byzantine Fault Tolerance"
     },
@@ -1299,6 +1303,10 @@
     {
       "slug": "consensus-algorithm",
       "label": "Consensus Algorithm"
+    },
+    {
+      "slug": "consistency-protocols",
+      "label": "Consistency Protocols"
     },
     {
       "slug": "container",
@@ -1353,6 +1361,14 @@
       "label": "Fallback"
     },
     {
+      "slug": "mainframe-computing",
+      "label": "Mainframe Computing"
+    },
+    {
+      "slug": "offline-operation",
+      "label": "Offline Operation"
+    },
+    {
       "slug": "partition-tolerance",
       "label": "Partition Tolerance"
     },
@@ -1369,6 +1385,10 @@
       "label": "State Machine"
     },
     {
+      "slug": "state-persistence",
+      "label": "State Persistence"
+    },
+    {
       "slug": "swarm-robotics",
       "label": "Swarm Robotics"
     }
@@ -1377,5 +1397,167 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "avizienis-2004-taxonomy",
+      "rel": "reference",
+      "resource": "http://www.diag.uniroma1.it/~deluca/pHRI_elective/IEEE_TDSC04_Dependability_Avizienis_etal.pdf"
+    },
+    {
+      "id": "avizienis-terminology-nasa",
+      "rel": "reference",
+      "resource": "https://www.nasa.gov/wp-content/uploads/2015/04/640147main_day_3-algirdas_avizienis-2.pdf"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2407.21783"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://lamport.azurewebsites.net/pubs/byz.pdf"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/3149.214121"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/226643.226647"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/564585.564601"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://sigops.org/s/conferences/hotos/2021/papers/hotos21-s01-hochschild.pdf"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2102.11245"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/50202.50214"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/800027.808467"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://ieeexplore.ieee.org/document/6312924"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.usenix.org/conference/hotos-ix/crash-only-software"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/98163.98167"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://lamport.azurewebsites.net/pubs/paxos-simple.pdf"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.usenix.org/conference/atc14/technical-sessions/presentation/ongaro"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.usenix.org/conference/osdi-99/practical-byzantine-fault-tolerance"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/3293611.3331591"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/1294261.1294281"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://ieeexplore.ieee.org/document/1353004"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://ieeexplore.ieee.org/document/1028914"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/128765.128770"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/38713.38742"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://www.usenix.org/conference/osdi12/technical-sessions/presentation/corbett"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://www.usenix.org/conference/osdi-06/chubby-lock-service-loosely-coupled-distributed-systems"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://www.usenix.org/conference/usenix-atc-10/zookeeper-wait-free-coordination-internet-scale-systems"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/3035918.3056101"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://kafka.apache.org/blog/2025/03/18/apache-kafka-4.0.0-release-announcement/"
+    },
+    {
+      "id": "28",
+      "rel": "standard",
+      "resource": "https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/digital-operational-resilience-act-dora"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://sre.google/sre-book/table-of-contents/"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://aws.amazon.com/message/101925/"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/2815400.2815428"
+    }
+  ]
 }

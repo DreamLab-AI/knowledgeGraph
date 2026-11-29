@@ -14,7 +14,7 @@ hasPart:
   - urn:ngm:class:vertex-shader
   - urn:ngm:class:pixel-shader
 requires:
-  - urn:ngm:class:graphics-processing-unit
+  - urn:ngm:class:gpu
   - urn:ngm:class:shader-compiler
 enables:
   - urn:ngm:class:physics-simulation

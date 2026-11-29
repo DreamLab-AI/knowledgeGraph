@@ -16,7 +16,7 @@ requires:
   - urn:ngm:class:proxemics
 uses:
   - urn:ngm:class:reinforcement-learning
-  - urn:ngm:class:slam
+  - urn:ngm:class:simultaneous-localisation-and-mapping
   - urn:ngm:class:sensor-fusion
 partOf:
   - urn:ngm:class:robotics

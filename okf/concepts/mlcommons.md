@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: MLCommons
 resource: urn:ngm:class:mlcommons
-domain: ai
+domain: artificial-intelligence
 description: MLCommons is an open engineering consortium that builds benchmarks, datasets, and best practices to accelerate machine learning innovation in a fair and reproducible way. It is best known for the MLPerf benchmark suites, which measure training and inference performance across hardware and software stacks. Membership includes major chip vendors, cloud providers, and research institutions.
 maturity: established
 quality: 0.74
@@ -36,7 +36,7 @@ standardizedBy:
   - urn:ngm:class:industry-consortium
 relatedTo:
   - urn:ngm:class:compute-infrastructure
-  - urn:ngm:class:evaluation-benchmarks-and-leaderboards
+  - urn:ngm:class:benchmark-evaluation
   - urn:ngm:class:machine-learning
   - urn:ngm:class:neural-network
   - urn:ngm:class:training-data

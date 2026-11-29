@@ -4,7 +4,7 @@ type: Class
 title: Cybersecurity Risk Management
 resource: urn:ngm:class:cybersecurity-risk-management
 domain: artificial-intelligence
-description: A structured discipline for identifying, assessing, prioritising, and treating risks to information systems, data assets, and digital infrastructure arising from threats such as malicious actors, system vulnerabilities, and operational failures. Cybersecurity risk management integrates threat modelling, vulnerability assessment, control selection, and residual risk acceptance into a repeatable gov
+description: Cybersecurity risk management is the organisational discipline of identifying, assessing, treating and monitoring risks to the confidentiality, integrity and availability of information systems and the data they hold. It turns technical findings about threats, vulnerabilities and controls into decisions that a named owner can accept, reduce, transfer or avoid, and it links security operations to b
 maturity: established
 quality: 0.9
 is-a:
@@ -37,6 +37,7 @@ enables:
   - urn:ngm:class:accountability
   - urn:ngm:class:governance
   - urn:ngm:class:resilience
+  - urn:ngm:class:regulatory-compliance
 dependsOn:
   - urn:ngm:class:security-operations
   - urn:ngm:class:threat-detection
@@ -44,6 +45,7 @@ dependsOn:
   - urn:ngm:class:siem
   - urn:ngm:class:soar
   - urn:ngm:class:continuous-monitoring
+  - urn:ngm:class:threat-intelligence
 implements:
   - urn:ngm:class:risk-management
   - urn:ngm:class:information-security-management
@@ -89,9 +91,9 @@ relatedTo:
   - urn:ngm:class:incident-response
   - urn:ngm:class:continuous-monitoring
   - urn:ngm:class:risk-assessment-methodology
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:00:54Z"}
 ---
 
 # Cybersecurity Risk Management
 
-A structured discipline for identifying, assessing, prioritising, and treating risks to information systems, data assets, and digital infrastructure arising from threats such as malicious actors, system vulnerabilities, and operational failures. Cybersecurity risk management integrates threat modelling, vulnerability assessment, control selection, and residual risk acceptance into a repeatable governance cycle aligned with organisational risk appetite. Frameworks such as NIST CSF, ISO 27005, and FAIR provide structured methodologies. It bridges technical security practice with executive governance and regulatory compliance.
+Cybersecurity risk management is the organisational discipline of identifying, assessing, treating and monitoring risks to the confidentiality, integrity and availability of information systems and the data they hold. It turns technical findings about threats, vulnerabilities and controls into decisions that a named owner can accept, reduce, transfer or avoid, and it links security operations to board-level governance and regulatory obligations.

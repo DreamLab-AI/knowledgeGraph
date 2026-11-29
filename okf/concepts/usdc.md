@@ -10,7 +10,7 @@ quality: 0.72
 is-a:
   - urn:ngm:class:stablecoin
 hasPart:
-  - urn:ngm:class:erc-20-tokens
+  - urn:ngm:class:erc-20
   - urn:ngm:class:redemption-mechanism
 requires:
   - urn:ngm:class:universal-scene-description

@@ -40,7 +40,7 @@
         "label": "Asset Optimization"
       },
       {
-        "id": "urn:ngm:class:content-delivery-network-cdn",
+        "id": "urn:ngm:class:content-delivery-network",
         "label": "CDN Distribution"
       },
       {
@@ -48,8 +48,8 @@
         "label": "3D Modeling"
       },
       {
-        "id": "urn:ngm:class:render-pipeline",
-        "label": "Render Pipeline"
+        "id": "urn:ngm:class:rendering-pipeline",
+        "label": "Rendering Pipeline"
       },
       {
         "id": "urn:ngm:class:texture-baking",
@@ -62,10 +62,6 @@
       {
         "id": "urn:ngm:class:content-storage",
         "label": "Content Storage"
-      },
-      {
-        "id": "urn:ngm:class:content-delivery-network-cdn",
-        "label": "CDN Distribution"
       },
       {
         "id": "urn:ngm:class:runtime-loading",
@@ -88,10 +84,6 @@
       {
         "id": "urn:ngm:class:real-time-rendering-engine",
         "label": "Real-Time Rendering Engine"
-      },
-      {
-        "id": "urn:ngm:class:authoring-tool",
-        "label": "3D Authoring Tools"
       },
       {
         "id": "urn:ngm:class:asset-compression",
@@ -142,8 +134,8 @@
         "label": "Shader Pipeline"
       },
       {
-        "id": "urn:ngm:class:metadata-standards",
-        "label": "Metadata Standards"
+        "id": "urn:ngm:class:metadata-standard",
+        "label": "Metadata Standard"
       }
     ],
     "implements": [],
@@ -577,8 +569,8 @@
       "label": "Procedural Generation"
     },
     {
-      "slug": "render-pipeline",
-      "label": "Render Pipeline"
+      "slug": "rendering-pipeline",
+      "label": "Rendering Pipeline"
     }
   ],
   "backlinks": [

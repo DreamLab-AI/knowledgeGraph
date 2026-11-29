@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "DWPose is a whole-body 2D human pose estimation model developed by IDEA-Research that detects 133 keypoints spanning body, hands, face, and feet using a two-stage teacher-student knowledge distillation scheme. Its skeletal conditioning maps are widely used to drive spatial-conditioning systems such as ControlNet in diffusion-based image and video generation pipelines.",
+  "definition": "DWPose is a family of whole-body two-dimensional human pose estimators released in 2023 by IDEA-Research. Built on the RTMPose architecture and trained with a two-stage knowledge distillation scheme, it predicts 133 COCO-WholeBody keypoints covering body, feet, face and hands. Its lasting influence comes from replacing OpenPose as the skeleton extractor in ControlNet workflows for Stable Diffusion, where its finger and facial keypoints improved the rendering of hands and faces.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:computer-vision",
@@ -185,16 +185,12 @@
         "label": "Stable Diffusion"
       },
       {
-        "id": "urn:ngm:class:stable-diffusion",
-        "label": "Stable Diffusion"
-      },
-      {
         "id": "urn:ngm:class:diffusion-transformer",
         "label": "Diffusion Transformer"
       },
       {
-        "id": "urn:ngm:class:hugging-face-hub",
-        "label": "Hugging Face Hub"
+        "id": "urn:ngm:class:hugging-face-model-hub",
+        "label": "Hugging Face Model Hub"
       }
     ],
     "supports": [
@@ -203,7 +199,7 @@
         "label": "Stable Diffusion"
       },
       {
-        "id": "urn:ngm:class:animatediff",
+        "id": "urn:ngm:class:temporal-motion-diffusion-adapter",
         "label": "AnimateDiff"
       },
       {
@@ -321,11 +317,6 @@
       "slug": "perception"
     },
     {
-      "id": "urn:ngm:class:spatial-computing-paradigm",
-      "label": "Spatial Computing Paradigm",
-      "slug": "spatial-computing-paradigm"
-    },
-    {
       "id": "urn:ngm:class:artificial-intelligence",
       "label": "Artificial Intelligence",
       "slug": "artificial-intelligence"
@@ -379,11 +370,6 @@
       "id": "urn:ngm:class:automation",
       "label": "Automation",
       "slug": "automation"
-    },
-    {
-      "id": "urn:ngm:class:complex-systems-science",
-      "label": "Complex Systems Science",
-      "slug": "complex-systems-science"
     },
     {
       "id": "urn:ngm:class:complexity-science",
@@ -478,12 +464,12 @@
         "label": "6DoF Estimation"
       },
       {
-        "id": "urn:ngm:class:6dof-estimation",
-        "label": "6DoF Estimation"
-      },
-      {
         "id": "urn:ngm:class:mesh-recovery",
         "label": "Mesh Recovery"
+      },
+      {
+        "id": "urn:ngm:class:risk-intensity-heatmap-regression",
+        "label": "Heatmap Regression"
       }
     ],
     "requires": [
@@ -512,12 +498,12 @@
         "label": "Camera Calibration"
       },
       {
-        "id": "urn:ngm:class:image-features",
-        "label": "Image Features"
+        "id": "urn:ngm:class:camera-model",
+        "label": "Camera Model"
       },
       {
-        "id": "urn:ngm:class:training-data",
-        "label": "Training Data"
+        "id": "urn:ngm:class:image-features",
+        "label": "Image Features"
       }
     ],
     "enables": [
@@ -594,23 +580,11 @@
         "label": "4D-Humans"
       },
       {
-        "id": "urn:ngm:class:4d-humans",
-        "label": "4D-Humans"
-      },
-      {
         "id": "urn:ngm:class:center-pose",
         "label": "CenterPose"
       },
       {
-        "id": "urn:ngm:class:centerpose",
-        "label": "CenterPose"
-      },
-      {
         "id": "urn:ngm:class:foundation-pose",
-        "label": "FoundationPose"
-      },
-      {
-        "id": "urn:ngm:class:foundationpose",
         "label": "FoundationPose"
       },
       {
@@ -620,6 +594,18 @@
       {
         "id": "urn:ngm:class:hrnet",
         "label": "HRNet"
+      },
+      {
+        "id": "urn:ngm:class:media-pipe-pose",
+        "label": "MediaPipe Pose"
+      },
+      {
+        "id": "urn:ngm:class:open-pose",
+        "label": "OpenPose"
+      },
+      {
+        "id": "urn:ngm:class:rtmpose",
+        "label": "RTMPose"
       }
     ],
     "contrastsWith": [
@@ -640,12 +626,12 @@
         "label": "Optical Motion Capture"
       },
       {
-        "id": "urn:ngm:class:model-pruning",
-        "label": "Model Pruning"
-      },
-      {
         "id": "urn:ngm:class:parameter-efficient-fine-tuning",
         "label": "Parameter-Efficient Fine-Tuning"
+      },
+      {
+        "id": "urn:ngm:class:pruning",
+        "label": "Pruning"
       },
       {
         "id": "urn:ngm:class:quantisation",
@@ -670,7 +656,7 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
@@ -716,12 +702,12 @@
         "label": "ViT Backbone"
       },
       {
-        "id": "urn:ngm:class:vit-backbone",
-        "label": "ViT Backbone"
-      },
-      {
         "id": "urn:ngm:class:cross-entropy-loss",
         "label": "Cross-Entropy Loss"
+      },
+      {
+        "id": "urn:ngm:class:kullback-leibler-divergence",
+        "label": "Kullback-Leibler Divergence"
       }
     ],
     "supports": [
@@ -750,8 +736,8 @@
         "label": "Sports Science"
       },
       {
-        "id": "urn:ngm:class:decentralized-ai",
-        "label": "Decentralized AI"
+        "id": "urn:ngm:class:decentralised-ai",
+        "label": "Decentralised Ai"
       },
       {
         "id": "urn:ngm:class:federated-learning",
@@ -761,10 +747,6 @@
     "standardizedBy": [
       {
         "id": "urn:ngm:class:3-dpw-benchmark",
-        "label": "3DPW Benchmark"
-      },
-      {
-        "id": "urn:ngm:class:3dpw-benchmark",
         "label": "3DPW Benchmark"
       },
       {
@@ -780,16 +762,20 @@
         "label": "Human3.6M"
       },
       {
-        "id": "urn:ngm:class:human3-6m",
-        "label": "Human3.6M"
-      },
-      {
         "id": "urn:ngm:class:mpii-human-pose-dataset",
         "label": "MPII Human Pose Dataset"
       },
       {
         "id": "urn:ngm:class:ycb-video-dataset",
         "label": "YCB-Video Dataset"
+      },
+      {
+        "id": "urn:ngm:class:iso-iec-22989-2022",
+        "label": "ISO/IEC 22989:2022"
+      },
+      {
+        "id": "urn:ngm:class:nist-ai-standards",
+        "label": "NIST AI Standards"
       }
     ],
     "partOf": [
@@ -810,20 +796,20 @@
         "label": "Multi-Agent System"
       },
       {
-        "id": "urn:ngm:class:complex-systems-science",
-        "label": "Complex Systems Science"
-      },
-      {
         "id": "urn:ngm:class:complexity-science",
         "label": "Complexity Science"
+      },
+      {
+        "id": "urn:ngm:class:computational-intelligence",
+        "label": "Computational Intelligence"
       },
       {
         "id": "urn:ngm:class:computational-social-science",
         "label": "Computational Social Science"
       },
       {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
+        "id": "urn:ngm:class:simulation",
+        "label": "Simulation"
       }
     ],
     "relatedTo": [
@@ -1007,8 +993,8 @@
       "label": "AlgorithmLayer"
     },
     {
-      "slug": "hugging-face-hub",
-      "label": "Hugging Face Hub"
+      "slug": "hugging-face-model-hub",
+      "label": "Hugging Face Model Hub"
     },
     {
       "slug": "depth-estimation",
@@ -1023,10 +1009,6 @@
       "label": "SMPL"
     },
     {
-      "slug": "computer-vision",
-      "label": "Computer Vision"
-    },
-    {
       "slug": "ai-grounded-domain",
       "label": "AI-GroundedDomain"
     },
@@ -1036,6 +1018,10 @@
     }
   ],
   "backlinks": [
+    {
+      "slug": "conditioning-preprocessor",
+      "label": "Conditioning Preprocessor"
+    },
     {
       "slug": "control-net-conditioning",
       "label": "ControlNet Conditioning"
@@ -1051,11 +1037,97 @@
     {
       "slug": "rtmpose",
       "label": "RTMPose"
+    },
+    {
+      "slug": "spatial-conditioning",
+      "label": "Spatial Conditioning"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2007.11858"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1611.08050"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2302.05543"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2307.15880"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://openaccess.thecvf.com/content/ICCV2023W/CV4Metaverse/papers/Yang_Effective_Whole-Body_Pose_Estimation_with_Two-Stages_Distillation_ICCVW_2023_paper.pdf"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2303.07399"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1503.02531"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://github.com/IDEA-Research/DWPose"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2408.12569"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://github.com/EricRollei/Eric_Composer_Studio/blob/main/README.md"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2311.17117"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2502.04847"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2403.14781"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2407.08634v1"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2204.12484"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2509.24980v1"
+    }
+  ]
 }

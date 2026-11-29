@@ -8,7 +8,7 @@ description: Asynchronous Coordination is the alignment of distributed agents or
 maturity: established
 quality: 0.72
 is-a:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
 relatedTo:
   - urn:ngm:class:decentralized-swarm-control
   - urn:ngm:class:decentralised-coordination

@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Bitcoin As Money is the analytical framework within monetary economics and philosophy that interrogates wher Bitcoin \u2014 the fixed-supply, decentralised, proof-of-work-secured digital commodity created by Satoshi Nakamoto \u2014 satisfies the classical three functions of money: medium of exchang...",
+  "definition": "Bitcoin As Money is the body of monetary theory, empirical evidence and policy argument that tests whether bitcoin, a fixed-supply digital bearer asset secured by proof-of-work and issued by no central authority, performs the classical functions of money: store of value, medium of exchange and unit of account. The question bears on how regulators, accountants, banks and states classify and treat the asset.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:bc-defi-and-economics",
@@ -132,8 +132,8 @@
         "label": "Financial Inclusion"
       },
       {
-        "id": "urn:ngm:class:micropayments",
-        "label": "Micropayments"
+        "id": "urn:ngm:class:micropayment",
+        "label": "Micropayment"
       },
       {
         "id": "urn:ngm:class:sovereign-reserve-asset",
@@ -146,10 +146,6 @@
       {
         "id": "urn:ngm:class:machine-commerce",
         "label": "Machine Commerce"
-      },
-      {
-        "id": "urn:ngm:class:cross-border-payments",
-        "label": "Borderless Payments"
       }
     ],
     "dependsOn": [
@@ -180,6 +176,10 @@
       {
         "id": "urn:ngm:class:price-stability",
         "label": "Price Stability"
+      },
+      {
+        "id": "urn:ngm:class:bitcoin",
+        "label": "Bitcoin"
       }
     ],
     "implements": [
@@ -202,10 +202,6 @@
       {
         "id": "urn:ngm:class:commodity-money-model",
         "label": "Commodity Money Model"
-      },
-      {
-        "id": "urn:ngm:class:programmable-money",
-        "label": "Programmable Money Paradigm"
       }
     ],
     "contrastsWith": [
@@ -250,8 +246,8 @@
         "label": "Fedimint"
       },
       {
-        "id": "urn:ngm:class:l-402-protocol",
-        "label": "L402 Protocol"
+        "id": "urn:ngm:class:l-402",
+        "label": "L402"
       },
       {
         "id": "urn:ngm:class:rgb-protocol",
@@ -322,24 +318,12 @@
         "label": "Nakamoto 2008 Whitepaper"
       },
       {
-        "id": "urn:ngm:class:nakamoto-2008-bitcoin-whitepaper",
-        "label": "Nakamoto 2008 Whitepaper"
-      },
-      {
         "id": "urn:ngm:class:bip32-hd-wallets",
         "label": "BIP32 HD Wallets"
-      },
-      {
-        "id": "urn:ngm:class:bolt-specifications",
-        "label": "Lightning Network BOLT Specifications"
       }
     ],
     "partOf": [],
     "relatedTo": [
-      {
-        "id": "urn:ngm:class:austrian-economics",
-        "label": "Austrian Economics"
-      },
       {
         "id": "urn:ngm:class:digital-gold",
         "label": "Digital Gold"
@@ -365,10 +349,6 @@
         "label": "Remittances"
       },
       {
-        "id": "urn:ngm:class:sound-money",
-        "label": "Sound Money"
-      },
-      {
         "id": "urn:ngm:class:bitcoin-proof-of-work-protocol",
         "label": "Bitcoin Proof-of-Work Protocol"
       },
@@ -388,11 +368,6 @@
       "id": "urn:ngm:class:economics",
       "label": "Economics",
       "slug": "economics"
-    },
-    {
-      "id": "urn:ngm:class:economics-domain",
-      "label": "Economics Domain",
-      "slug": "economics-domain"
     },
     {
       "id": "urn:ngm:class:monetary-system",
@@ -474,8 +449,8 @@
         "label": "Decentralised Exchange"
       },
       {
-        "id": "urn:ngm:class:decentralized-finance-de-fi",
-        "label": "Decentralized Finance (DeFi)"
+        "id": "urn:ngm:class:decentralised-finance",
+        "label": "Decentralised Finance"
       },
       {
         "id": "urn:ngm:class:digital-asset-lending",
@@ -508,6 +483,10 @@
         "label": "Scarcity"
       },
       {
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
+      },
+      {
         "id": "urn:ngm:class:cryptographic-hash-function",
         "label": "Cryptographic Hash Function"
       },
@@ -516,12 +495,8 @@
         "label": "Distributed Consensus"
       },
       {
-        "id": "urn:ngm:class:peer-to-peer-network",
-        "label": "Peer-to-Peer Network"
-      },
-      {
-        "id": "urn:ngm:class:contract-theory",
-        "label": "Contract Theory"
+        "id": "urn:ngm:class:immutability",
+        "label": "Immutability"
       }
     ],
     "enables": [
@@ -538,8 +513,16 @@
         "label": "Hyperbitcoinization"
       },
       {
+        "id": "urn:ngm:class:blockchain-provenance",
+        "label": "Blockchain Provenance"
+      },
+      {
         "id": "urn:ngm:class:cryptocurrency",
         "label": "Cryptocurrency"
+      },
+      {
+        "id": "urn:ngm:class:decentralised-autonomous-organisation",
+        "label": "Decentralised Autonomous Organisation"
       },
       {
         "id": "urn:ngm:class:decentralised-finance",
@@ -548,14 +531,6 @@
       {
         "id": "urn:ngm:class:digital-asset",
         "label": "Digital Asset"
-      },
-      {
-        "id": "urn:ngm:class:supply-chain-transparency",
-        "label": "Supply Chain Transparency"
-      },
-      {
-        "id": "urn:ngm:class:token-economics",
-        "label": "Token Economics"
       }
     ],
     "dependsOn": [
@@ -652,12 +627,12 @@
         "label": "Monetary Sovereignty"
       },
       {
-        "id": "urn:ngm:class:legal-reasoning",
-        "label": "Legal Reasoning"
+        "id": "urn:ngm:class:centralised-database",
+        "label": "Centralised Database"
       },
       {
-        "id": "urn:ngm:class:pure-computer-science",
-        "label": "Pure Computer Science"
+        "id": "urn:ngm:class:traditional-financial-system",
+        "label": "Traditional Financial System"
       }
     ],
     "bridgesTo": [
@@ -678,20 +653,20 @@
         "label": "Cryptographic Proof of Work"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:ai-energy-optimisation",
         "label": "AI Energy Optimisation"
       },
       {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
+        "id": "urn:ngm:class:digital-identity",
+        "label": "Digital Identity"
       },
       {
-        "id": "urn:ngm:class:telecollaboration",
-        "label": "Telecollaboration"
+        "id": "urn:ngm:class:digital-twin",
+        "label": "Digital Twin"
       }
     ],
     "uses": [
@@ -708,24 +683,24 @@
         "label": "Blockchain Transaction"
       },
       {
-        "id": "urn:ngm:class:agent-based-models",
-        "label": "Agent-Based Models"
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
       },
       {
-        "id": "urn:ngm:class:causal-inference",
-        "label": "Causal Inference"
+        "id": "urn:ngm:class:cryptographic-hash",
+        "label": "Cryptographic Hash"
       },
       {
-        "id": "urn:ngm:class:complexity-modelling",
-        "label": "Complexity Modelling"
+        "id": "urn:ngm:class:digital-signature",
+        "label": "Digital Signature"
       },
       {
-        "id": "urn:ngm:class:econometrics",
-        "label": "Econometrics"
+        "id": "urn:ngm:class:merkle-tree",
+        "label": "Merkle Tree"
       },
       {
-        "id": "urn:ngm:class:empirical-io",
-        "label": "Empirical IO"
+        "id": "urn:ngm:class:peer-to-peer-network",
+        "label": "Peer-to-Peer Network"
       }
     ],
     "supports": [
@@ -764,16 +739,20 @@
     ],
     "standardizedBy": [
       {
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
+      },
+      {
+        "id": "urn:ngm:class:bank-for-international-settlements",
+        "label": "Bank for International Settlements"
+      },
+      {
         "id": "urn:ngm:class:bank-of-england",
         "label": "Bank of England"
       },
       {
-        "id": "urn:ngm:class:bis",
-        "label": "BIS"
-      },
-      {
-        "id": "urn:ngm:class:financial-conduct-authority",
-        "label": "Financial Conduct Authority"
+        "id": "urn:ngm:class:fca",
+        "label": "FCA"
       },
       {
         "id": "urn:ngm:class:hm-treasury",
@@ -790,10 +769,6 @@
       {
         "id": "urn:ngm:class:uk-competition-and-markets-authority",
         "label": "UK Competition and Markets Authority"
-      },
-      {
-        "id": "urn:ngm:class:world-bank",
-        "label": "World Bank"
       }
     ],
     "partOf": [
@@ -832,8 +807,8 @@
         "label": "ERC-721"
       },
       {
-        "id": "urn:ngm:class:bitcoin-proof-of-work-protocol-standard",
-        "label": "Bitcoin Standard"
+        "id": "urn:ngm:class:austrian-economics",
+        "label": "Austrian Economics"
       }
     ]
   },
@@ -1083,10 +1058,6 @@
       "label": "IMF Crypto Asset Classification Framework"
     },
     {
-      "slug": "international-monetary-fund",
-      "label": "International Monetary Fund"
-    },
-    {
       "slug": "jack-mallers",
       "label": "Jack Mallers"
     },
@@ -1105,10 +1076,6 @@
     {
       "slug": "l402",
       "label": "L402"
-    },
-    {
-      "slug": "l402-protocol",
-      "label": "L402 Protocol"
     },
     {
       "slug": "layered-bitcoin-architecture",
@@ -1359,7 +1326,7 @@
       "label": "MicroStrategy"
     },
     {
-      "slug": "micropayments",
+      "slug": "micropayment",
       "label": "Micropayments"
     },
     {
@@ -1377,12 +1344,8 @@
       "label": "Bitcoin Distribution"
     },
     {
-      "slug": "bitcoin-distribution",
-      "label": "Bitcoin Distribution"
-    },
-    {
-      "slug": "decentralized-finance-de-fi",
-      "label": "Decentralized Finance (DeFi)"
+      "slug": "decentralised-finance",
+      "label": "decentralised finance"
     },
     {
       "slug": "gold",
@@ -1397,12 +1360,12 @@
       "label": "Lightning Network"
     },
     {
-      "slug": "micropayments",
-      "label": "Micropayments"
+      "slug": "micropayment",
+      "label": "Micropayment"
     },
     {
-      "slug": "stable-coins",
-      "label": "Stable Coins"
+      "slug": "stablecoin",
+      "label": "Stablecoin"
     },
     {
       "slug": "suggested-reading-order",
@@ -1417,5 +1380,137 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://bitcoin.org/bitcoin.pdf"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://en.bitcoin.it/wiki/Controlled_supply"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.bis.org/publ/arpdf/ar2018e5.htm"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.nber.org/papers/w19747"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.aeaweb.org/articles?id=10.1257/jep.29.2.213"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://lightning.network/lightning-network-paper.pdf"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.sec.gov/newsroom/speeches-statements/gensler-statement-spot-bitcoin-011023"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://crozax.com/blog/bitcoin-etf-outflows-record-november-2026"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.odaily.news/en/post/5214092"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.sec.gov/Archives/edgar/data/0001050446/000119312526452693/mstr-20261109.htm"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://storage.fasb.org/ASU%202023-08.pdf"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.whitehouse.gov/presidential-actions/2025/03/establishment-of-the-strategic-bitcoin-reserve-and-united-states-digital-asset-stockpile/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://coinpaprika.com/education/bitcoin-el-salvador"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://help.blockstream.com/education/layers/lightning-network/lightning-network-capacity-and-adoption"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://coinpaprika.com/education/bitcoin-lightning-network"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://finews.io/2026/10/bitcoin-lightning-network-statistics-2026-capacity-nodes-and-payment-growth/"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.imf.org/en/news/articles/2026/10/01/pr26316-el-salvador-imf-concludes-2nd-and-3rd-reviews-under-the-eff"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.elibrary.imf.org/view/journals/002/2026/258/article-A000-en.pdf"
+    },
+    {
+      "id": "19",
+      "rel": "standard",
+      "resource": "https://github.com/lightninglabs/L402"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.nber.org/papers/w24877"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://gammalaw.com/why-does-mica-and-the-genius-act-ban-stablecoin-interest/"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://tazapay.com/blog/stablecoin-payments-legal-guide"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://www.fca.org.uk/firms/new-regime-cryptoasset-regulation"
+    },
+    {
+      "id": "24",
+      "rel": "standard",
+      "resource": "https://www.legislation.gov.uk/uksi/2026/102/pdfs/uksiem_20260102_en_001.pdf"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://www.bankofengland.co.uk/the-digital-pound/progress-update-digital-pound-design-phase"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://www.citigroup.com/rcs/citigpa/storage/public/Ongoing-Developments-in-Financial-Services-Regulation-in-the-EU-and-UK-Part-1.pdf"
+    }
+  ]
 }

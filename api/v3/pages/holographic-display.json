@@ -284,16 +284,16 @@
         "label": "Passthrough AR"
       },
       {
-        "id": "urn:ngm:class:spatial-computing-paradigm",
-        "label": "Spatial Computing Paradigm"
-      },
-      {
         "id": "urn:ngm:class:edge-computing",
         "label": "Edge Computing"
       },
       {
         "id": "urn:ngm:class:embedded-system",
         "label": "Embedded System"
+      },
+      {
+        "id": "urn:ngm:class:hardware-acceleration",
+        "label": "Hardware Acceleration"
       }
     ],
     "dependsOn": [
@@ -308,10 +308,6 @@
       {
         "id": "urn:ngm:class:gpu",
         "label": "GPU"
-      },
-      {
-        "id": "urn:ngm:class:semiconductor-fabrication",
-        "label": "Semiconductor Fabrication"
       },
       {
         "id": "urn:ngm:class:supply-chain",

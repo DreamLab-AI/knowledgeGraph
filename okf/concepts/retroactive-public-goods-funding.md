@@ -17,8 +17,6 @@ enables:
   - urn:ngm:class:open-source-sustainability
   - urn:ngm:class:revenue-distribution
   - urn:ngm:class:incentive-alignment
-  - urn:ngm:class:revenue-distribution
-  - urn:ngm:class:incentive-alignment
 contrastsWith:
   - urn:ngm:class:quadratic-funding
   - urn:ngm:class:prospective-grant-funding
@@ -42,7 +40,6 @@ relatedTo:
   - urn:ngm:class:mechanism-design
   - urn:ngm:class:ethereum
   - urn:ngm:class:coordination-failure
-  - urn:ngm:class:ethereum
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

@@ -34,7 +34,7 @@ uses:
   - urn:ngm:class:tokenization
   - urn:ngm:class:cryptographic-proof
 relatedTo:
-  - urn:ngm:class:intellectual-property-rights-framework
+  - urn:ngm:class:intellectual-property-rights
   - urn:ngm:class:data-sovereignty
   - urn:ngm:class:regulatory-compliance
   - urn:ngm:class:land-registry

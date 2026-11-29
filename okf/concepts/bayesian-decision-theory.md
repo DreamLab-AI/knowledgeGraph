@@ -4,7 +4,7 @@ type: Class
 title: Bayesian Decision Theory
 resource: urn:ngm:class:bayesian-decision-theory
 domain: machine-learning
-description: Bayesian decision theory is a framework for making decisions under uncertainty by combining probabilities of outcomes with a loss or utility function to choose actions that minimise expected loss. It uses Bayesian updating to incorporate evidence.
+description: Bayesian decision theory is the normative framework for choosing actions under uncertainty by combining a probability distribution over unknown states, updated by evidence with Bayes' theorem, with a loss or utility function that scores outcomes. The rational action is the one that minimises posterior expected loss, or equivalently maximises expected utility. It underlies optimal classification, e
 maturity: established
 quality: 0.6
 is-a:
@@ -65,12 +65,11 @@ supports:
 relatedTo:
   - urn:ngm:class:game-theory
   - urn:ngm:class:information-theory
-  - urn:ngm:class:statistical-decision-theory
   - urn:ngm:class:gaussian-process
   - urn:ngm:class:neural-network
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:59:51Z"}
 ---
 
 # Bayesian Decision Theory
 
-Bayesian decision theory is a framework for making decisions under uncertainty by combining probabilities of outcomes with a loss or utility function to choose actions that minimise expected loss. It uses Bayesian updating to incorporate evidence.
+Bayesian decision theory is the normative framework for choosing actions under uncertainty by combining a probability distribution over unknown states, updated by evidence with Bayes' theorem, with a loss or utility function that scores outcomes. The rational action is the one that minimises posterior expected loss, or equivalently maximises expected utility. It underlies optimal classification, estimation, sequential decision making, experimental design and value-of-information analysis.

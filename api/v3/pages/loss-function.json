@@ -24,7 +24,7 @@
   ],
   "entityType": "Class",
   "qualityScore": 0.72,
-  "maturity": "stable",
+  "maturity": "established",
   "relationships": {
     "hasPart": [
       {
@@ -115,8 +115,8 @@
     ],
     "partOf": [
       {
-        "id": "urn:ngm:class:model-training-pipeline",
-        "label": "Model Training Pipeline"
+        "id": "urn:ngm:class:training-pipeline",
+        "label": "Training Pipeline"
       }
     ],
     "relatedTo": [
@@ -241,10 +241,6 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
       },
@@ -270,8 +266,8 @@
   ],
   "backlinks": [
     {
-      "slug": "ai-model-development",
-      "label": "AI Model Development"
+      "slug": "ai-development",
+      "label": "AI Development"
     },
     {
       "slug": "ai-model",
@@ -366,12 +362,20 @@
       "label": "Depth Estimation"
     },
     {
+      "slug": "empirical-risk-minimisation",
+      "label": "Empirical Risk Minimisation"
+    },
+    {
       "slug": "feature-attribution",
       "label": "Feature Attribution"
     },
     {
       "slug": "feed-forward-network",
       "label": "Feed Forward Network"
+    },
+    {
+      "slug": "goodhart-s-law",
+      "label": "Goodhart's Law"
     },
     {
       "slug": "imitation-learning",
@@ -390,12 +394,24 @@
       "label": "Mean Squared Error"
     },
     {
+      "slug": "midas-depth-estimation",
+      "label": "MiDaS Depth Estimation"
+    },
+    {
       "slug": "model-training",
       "label": "Model Training"
     },
     {
+      "slug": "physics-informed-neural-network",
+      "label": "Physics-Informed Neural Network"
+    },
+    {
       "slug": "recurrent-neural-network",
       "label": "Recurrent Neural Network"
+    },
+    {
+      "slug": "statistical-decision-theory",
+      "label": "Statistical Decision Theory"
     },
     {
       "slug": "training-and-fine-tuning",

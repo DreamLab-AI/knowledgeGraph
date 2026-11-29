@@ -35,7 +35,7 @@ supports:
   - urn:ngm:class:distributed-system
   - urn:ngm:class:consensus-mechanism
 partOf:
-  - urn:ngm:class:blockchain-node
+  - urn:ngm:class:node
 relatedTo:
   - urn:ngm:class:smart-contract-execution
   - urn:ngm:class:ethereum-smart-contract-platform-virtual-machine

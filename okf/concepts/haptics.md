@@ -22,7 +22,6 @@ enables:
   - urn:ngm:class:force-feedback
   - urn:ngm:class:physical-presence
   - urn:ngm:class:haptic-feedback
-  - urn:ngm:class:haptic-feedback
   - urn:ngm:class:texture-simulation
 dependsOn:
   - urn:ngm:class:real-time-processing

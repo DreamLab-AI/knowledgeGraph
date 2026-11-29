@@ -4,18 +4,18 @@
   "slug": "acquisition-function",
   "public": true,
   "classIri": "urn:ngm:class:acquisition-function",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "An acquisition function is a utility function used in Bayesian optimisation that determines which point in the input space to evaluate next by balancing exploration of uncertain regions against exploitation of known promising areas. It transforms the surrogate model's posterior distribution into a scalar score, guiding the sequential selection of experiments or evaluations. Common forms include Expected Improvement, Upper Confidence Bound, and Probability of Improvement.",
+  "definition": "An acquisition function is the decision rule in Bayesian optimisation and related sequential design methods that scores every candidate input by how useful it would be to evaluate next. It turns the posterior of a probabilistic surrogate model, usually a Gaussian process, into a single number that balances exploring uncertain regions against exploiting promising ones. The candidate with the highest score is evaluated, the surrogate is updated, and the cycle repeats.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:optimisation-algorithm",
@@ -175,10 +175,6 @@
         "label": "Materials Science"
       },
       {
-        "id": "urn:ngm:class:material-science",
-        "label": "Materials Science"
-      },
-      {
         "id": "urn:ngm:class:protein-engineering",
         "label": "Protein Engineering"
       },
@@ -218,10 +214,6 @@
       {
         "id": "urn:ngm:class:information-theory",
         "label": "Information Theory"
-      },
-      {
-        "id": "urn:ngm:class:exploration-exploitation-tradeoff",
-        "label": "Exploration-Exploitation Trade-off"
       },
       {
         "id": "urn:ngm:class:bandit-algorithm",
@@ -265,6 +257,10 @@
         "label": "Adam Optimiser"
       },
       {
+        "id": "urn:ngm:class:backpropagation",
+        "label": "Backpropagation"
+      },
+      {
         "id": "urn:ngm:class:gradient-descent",
         "label": "Gradient Descent"
       },
@@ -287,10 +283,6 @@
       {
         "id": "urn:ngm:class:ai-alignment",
         "label": "AI Alignment"
-      },
-      {
-        "id": "urn:ngm:class:ai-safety",
-        "label": "AI Safety"
       }
     ],
     "requires": [
@@ -329,8 +321,16 @@
         "label": "Deep Learning"
       },
       {
+        "id": "urn:ngm:class:fine-tuning",
+        "label": "Fine-Tuning"
+      },
+      {
         "id": "urn:ngm:class:hyperparameter-optimisation",
         "label": "Hyperparameter Optimisation"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning",
+        "label": "Machine Learning"
       },
       {
         "id": "urn:ngm:class:machine-learning-discipline-model",
@@ -347,14 +347,6 @@
       {
         "id": "urn:ngm:class:reinforcement-learning",
         "label": "Reinforcement Learning"
-      },
-      {
-        "id": "urn:ngm:class:autonomous-system",
-        "label": "Autonomous System"
-      },
-      {
-        "id": "urn:ngm:class:decision-support",
-        "label": "Decision Support"
       }
     ],
     "dependsOn": [
@@ -423,6 +415,10 @@
         "label": "Mini-Batch"
       },
       {
+        "id": "urn:ngm:class:neural-network",
+        "label": "Neural Network"
+      },
+      {
         "id": "urn:ngm:class:regularisation",
         "label": "Regularisation"
       },
@@ -438,6 +434,10 @@
       }
     ],
     "relatedTo": [
+      {
+        "id": "urn:ngm:class:ai-technique",
+        "label": "AI Technique"
+      },
       {
         "id": "urn:ngm:class:convergence",
         "label": "Convergence"
@@ -465,10 +465,6 @@
       {
         "id": "urn:ngm:class:gradient-descent",
         "label": "Gradient Descent"
-      },
-      {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
       }
     ]
   },
@@ -656,5 +652,127 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1012.2599"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.cambridge.org/core/books/bayesian-optimization/11AED383B208E7F22A4CE1B5BCBADB44"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1115/1.3653121"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1007/3-540-07165-2_55"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1023/A:1008306431147"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/0912.3995"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1206.2944"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.jmlr.org/papers/v12/bull11a.html"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1807.02811"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://jmlr.org/papers/v13/hennig12a.html"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1703.01968"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1406.2541"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1805.10196"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1910.06403"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2310.20708"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://botorch.org/docs/optimization"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2006.05078"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1910.04534"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/pdf/10.1145/3097983.3098043"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2408.11527v1"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://optuna.readthedocs.io/en/stable/reference/samplers/generated/optuna.samplers.TPESampler.html"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://optuna.readthedocs.io/en/stable/reference/samplers/generated/optuna.samplers.GPSampler.html"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2406.04824"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2603.13501"
+    }
+  ]
 }

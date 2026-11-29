@@ -4,7 +4,7 @@
   "slug": "uncertainty-quantification",
   "public": true,
   "classIri": "urn:ngm:class:uncertainty-quantification",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
@@ -38,8 +38,8 @@
         "label": "Risk Assessment"
       },
       {
-        "id": "urn:ngm:class:model-robustness",
-        "label": "Model Robustness"
+        "id": "urn:ngm:class:robustness",
+        "label": "Robustness"
       }
     ],
     "dependsOn": [
@@ -143,8 +143,20 @@
         "label": "Estimation Theory"
       },
       {
+        "id": "urn:ngm:class:exploratory-data-analysis",
+        "label": "Exploratory Data Analysis"
+      },
+      {
+        "id": "urn:ngm:class:hypothesis-testing",
+        "label": "Hypothesis Testing"
+      },
+      {
         "id": "urn:ngm:class:regression",
         "label": "Regression Analysis"
+      },
+      {
+        "id": "urn:ngm:class:statistical-inference",
+        "label": "Statistical Inference"
       },
       {
         "id": "urn:ngm:class:central-limit-theorem",
@@ -153,18 +165,6 @@
       {
         "id": "urn:ngm:class:markov-chain",
         "label": "Markov Chain"
-      },
-      {
-        "id": "urn:ngm:class:probability-distribution",
-        "label": "Probability Distribution"
-      },
-      {
-        "id": "urn:ngm:class:random-variable",
-        "label": "Random Variable"
-      },
-      {
-        "id": "urn:ngm:class:stochastic-process",
-        "label": "Stochastic Process"
       }
     ],
     "requires": [
@@ -313,6 +313,10 @@
     ],
     "uses": [
       {
+        "id": "urn:ngm:class:statistical-model",
+        "label": "Statistical Model"
+      },
+      {
         "id": "urn:ngm:class:convergence",
         "label": "Convergence Theorems"
       }
@@ -321,6 +325,10 @@
       {
         "id": "urn:ngm:class:causal-inference",
         "label": "Causal Inference"
+      },
+      {
+        "id": "urn:ngm:class:statistical-process-control",
+        "label": "Statistical Process Control"
       },
       {
         "id": "urn:ngm:class:bayesian-networks",
@@ -355,8 +363,12 @@
         "label": "Data Science"
       },
       {
-        "id": "urn:ngm:class:stochastic-processes",
-        "label": "Stochastic Processes"
+        "id": "urn:ngm:class:econometrics",
+        "label": "Econometrics"
+      },
+      {
+        "id": "urn:ngm:class:stochastic-process",
+        "label": "Stochastic Process"
       },
       {
         "id": "urn:ngm:class:bayesian-decision-theory",
@@ -377,10 +389,6 @@
       {
         "id": "urn:ngm:class:statistics",
         "label": "Statistics"
-      },
-      {
-        "id": "urn:ngm:class:fourier-analysis",
-        "label": "Fourier Analysis"
       }
     ]
   },
@@ -397,10 +405,6 @@
     {
       "slug": "agent-based-modelling",
       "label": "Agent-Based Modelling"
-    },
-    {
-      "slug": "agent-based-models",
-      "label": "Agent-Based Models"
     },
     {
       "slug": "bayes-filter",
@@ -439,12 +443,36 @@
       "label": "Decision Theory"
     },
     {
+      "slug": "distribution-shift",
+      "label": "Distribution Shift"
+    },
+    {
+      "slug": "expert-elicitation",
+      "label": "Expert Elicitation"
+    },
+    {
+      "slug": "laplace-approximation",
+      "label": "Laplace Approximation"
+    },
+    {
+      "slug": "mathematical-model",
+      "label": "Mathematical Model"
+    },
+    {
       "slug": "medical-ai",
       "label": "Medical AI"
     },
     {
+      "slug": "negative-log-likelihood",
+      "label": "Negative Log-Likelihood"
+    },
+    {
       "slug": "perception-system",
       "label": "Perception System"
+    },
+    {
+      "slug": "physics-informed-neural-network",
+      "label": "Physics-Informed Neural Network"
     },
     {
       "slug": "probabilistic-inference",
@@ -459,12 +487,28 @@
       "label": "Probabilistic Modelling"
     },
     {
+      "slug": "siam",
+      "label": "SIAM"
+    },
+    {
       "slug": "sampling",
       "label": "Sampling"
     },
     {
+      "slug": "social-simulation",
+      "label": "Social Simulation"
+    },
+    {
+      "slug": "statistical-decision-theory",
+      "label": "Statistical Decision Theory"
+    },
+    {
       "slug": "stochastic-process",
       "label": "Stochastic Process"
+    },
+    {
+      "slug": "systems-biology",
+      "label": "Systems Biology"
     },
     {
       "slug": "uncertainty",

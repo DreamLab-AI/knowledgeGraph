@@ -4,7 +4,7 @@ type: Class
 title: Initial Coin Offering
 resource: urn:ngm:class:initial-coin-offering
 domain: blockchain
-description: An initial coin offering (ICO) is a blockchain-based fundraising mechanism in which a project issues and sells newly created cryptographic tokens to early backers, typically in exchange for established cryptocurrencies such as Bitcoin or Ether. Tokens are usually distributed via smart contracts and may grant utility within a planned protocol, governance rights, or speculative value. Pioneered arou
+description: An initial coin offering (ICO) is a fundraising method in which a blockchain project sells newly created digital tokens to the public, usually for established cryptocurrencies such as Bitcoin or Ether, and typically before the promised network or product exists. The tokens may confer access, governance rights or speculative exposure. ICOs boomed in 2017 and 2018, drew securities enforcement, and h
 maturity: established
 quality: 0.62
 is-a:
@@ -12,33 +12,53 @@ is-a:
 hasPart:
   - urn:ngm:class:token-sale
   - urn:ngm:class:whitepaper
+  - urn:ngm:class:tokenomics
 requires:
   - urn:ngm:class:cryptocurrency-wallet
+  - urn:ngm:class:smart-contract
+  - urn:ngm:class:erc-20
+  - urn:ngm:class:aml-kyc-compliance
 enables:
   - urn:ngm:class:decentralised-fundraising
   - urn:ngm:class:capital-formation
+  - urn:ngm:class:token-distribution
 dependsOn:
   - urn:ngm:class:ethereum
 contrastsWith:
   - urn:ngm:class:initial-public-offering
   - urn:ngm:class:security-token-offering
+  - urn:ngm:class:mi-ca
+  - urn:ngm:class:venture-capital
 bridgesTo:
   - urn:ngm:class:initial-exchange-offering
   - urn:ngm:class:initial-dex-offering
+  - urn:ngm:class:crowdfunding
+  - urn:ngm:class:securities-law
 uses:
   - urn:ngm:class:smart-contract
   - urn:ngm:class:erc-20
+  - urn:ngm:class:blockchain
+  - urn:ngm:class:cryptocurrency
+  - urn:ngm:class:multi-signature-wallet
 supports:
   - urn:ngm:class:utility-token
   - urn:ngm:class:protocol-bootstrapping
+standardizedBy:
+  - urn:ngm:class:securities-and-exchange-commission
+  - urn:ngm:class:fca
 partOf:
-  - urn:ngm:class:token-economics
+  - urn:ngm:class:tokenomics
 relatedTo:
   - urn:ngm:class:crowdfunding
   - urn:ngm:class:securities-regulation
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:crypto-token
+  - urn:ngm:class:security-token-offering
+  - urn:ngm:class:financial-regulation
+  - urn:ngm:class:blockchain-economics
+  - urn:ngm:class:initial-dex-offering
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:00:00Z"}
 ---
 
 # Initial Coin Offering
 
-An initial coin offering (ICO) is a blockchain-based fundraising mechanism in which a project issues and sells newly created cryptographic tokens to early backers, typically in exchange for established cryptocurrencies such as Bitcoin or Ether. Tokens are usually distributed via smart contracts and may grant utility within a planned protocol, governance rights, or speculative value. Pioneered around 2013–2017, ICOs enabled permissionless global capital formation but attracted intense regulatory scrutiny over investor protection and securities classification, prompting more structured successors such as security token offerings and initial exchange offerings.
+An initial coin offering (ICO) is a fundraising method in which a blockchain project sells newly created digital tokens to the public, usually for established cryptocurrencies such as Bitcoin or Ether, and typically before the promised network or product exists. The tokens may confer access, governance rights or speculative exposure. ICOs boomed in 2017 and 2018, drew securities enforcement, and have returned since 2025 in more regulated, platform-mediated token sales.

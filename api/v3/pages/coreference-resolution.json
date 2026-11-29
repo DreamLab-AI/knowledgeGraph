@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Coreference resolution is the natural language processing task of identifying all expressions in a text that refer to the same real-world entity, grouping noun phrases, pronouns, definite descriptions, and other referring expressions into coreference clusters so that downstream systems can maintain coherent entity representations across sentences and documents. It is a foundational subtask of information extraction, question answering, summarisation, and knowledge graph population, enabling models to track entities without re-identifying them from scratch at each mention.",
+  "definition": "Coreference resolution is the task in [[Natural Language Processing]] of finding every expression in a text that refers to the same real-world entity and grouping those expressions into clusters. Names, pronouns, definite descriptions and other referring expressions are linked so that later processing can follow an entity across sentences and documents. It underpins information extraction, question answering, summarisation and knowledge graph construction, and is evaluated mainly on the OntoNotes and CorefUD benchmarks.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:natural-language-processing",
@@ -70,8 +70,8 @@
         "label": "Span Representation"
       },
       {
-        "id": "urn:ngm:class:word-embeddings",
-        "label": "Word Embeddings"
+        "id": "urn:ngm:class:word-embedding",
+        "label": "Word Embedding"
       }
     ],
     "enables": [
@@ -112,6 +112,10 @@
       {
         "id": "urn:ngm:class:named-entity-recognition",
         "label": "Named Entity Recognition"
+      },
+      {
+        "id": "urn:ngm:class:tokenization",
+        "label": "Tokenization"
       }
     ],
     "implements": [
@@ -157,8 +161,8 @@
         "label": "BERT"
       },
       {
-        "id": "urn:ngm:class:word-embeddings",
-        "label": "Word Embeddings"
+        "id": "urn:ngm:class:word-embedding",
+        "label": "Word Embedding"
       },
       {
         "id": "urn:ngm:class:part-of-speech-tagging",
@@ -205,14 +209,6 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:natural-language-processing",
-        "label": "Natural Language Processing"
-      },
-      {
-        "id": "urn:ngm:class:natural-language-understanding",
-        "label": "Natural Language Understanding"
-      },
-      {
         "id": "urn:ngm:class:relation-extraction",
         "label": "Relation Extraction"
       },
@@ -249,12 +245,12 @@
   "inheritedRelations": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:machine-translation",
-        "label": "Machine Translation"
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       },
       {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
+        "id": "urn:ngm:class:machine-translation",
+        "label": "Machine Translation"
       },
       {
         "id": "urn:ngm:class:text-classification",
@@ -367,8 +363,8 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:knowledge-graphs",
-        "label": "Knowledge Graphs"
+        "id": "urn:ngm:class:knowledge-graph",
+        "label": "Knowledge Graph"
       },
       {
         "id": "urn:ngm:class:multimodal-ai-architecture-ai",
@@ -411,14 +407,6 @@
       {
         "id": "urn:ngm:class:knowledge-graph",
         "label": "Knowledge Graph"
-      },
-      {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
-      },
-      {
-        "id": "urn:ngm:class:word-embedding",
-        "label": "Word Embedding"
       }
     ],
     "partOf": [
@@ -576,11 +564,110 @@
     {
       "slug": "knowledge-graphing",
       "label": "Knowledge Graphing"
+    },
+    {
+      "slug": "linguistics",
+      "label": "Linguistics"
+    },
+    {
+      "slug": "semantic-role-labelling",
+      "label": "Semantic Role Labelling"
+    },
+    {
+      "slug": "word-sense-disambiguation",
+      "label": "Word Sense Disambiguation"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/J95-2003/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/2021.emnlp-main.605/"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/J13-4004.pdf"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://aclanthology.org/W12-4501/"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/2024.acl-long.722/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://nlp.stanford.edu/pubs/conllst2011-coref.pdf"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/D17-1018/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/2020.tacl-1.5/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/2023.tacl-1.13.pdf"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/2025.crac-1.9.pdf"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2605.21369v2"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/2025.acl-long.1197.pdf"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/pdf/2509.17858"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2509.17505"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/2025.findings-emnlp.934.pdf"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/2025.emnlp-main.1737/"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/J08-1001.pdf"
+    }
+  ]
 }

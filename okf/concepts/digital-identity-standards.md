@@ -9,7 +9,7 @@ maturity: draft
 quality: 0.68
 is-a:
   - urn:ngm:class:infra-security-and-identity
-  - urn:ngm:class:technical-standards
+  - urn:ngm:class:technical-standard
 hasPart:
   - urn:ngm:class:decentralised-identifier
   - urn:ngm:class:verifiable-credentials
@@ -19,24 +19,21 @@ requires:
   - urn:ngm:class:standards-body
   - urn:ngm:class:public-key-infrastructure
   - urn:ngm:class:cryptographic-signature
-  - urn:ngm:class:standards-bodies
-  - urn:ngm:class:protocol-specifications
-  - urn:ngm:class:standards-conformance-testing
+  - urn:ngm:class:protocol-specification
 enables:
   - urn:ngm:class:credential-exchange
   - urn:ngm:class:trust-framework
   - urn:ngm:class:self-sovereign-identity
   - urn:ngm:class:cross-platform-authentication
   - urn:ngm:class:identity-interoperability
-  - urn:ngm:class:trust-frameworks
 implements:
-  - urn:ngm:class:w3-c-did-core
+  - urn:ngm:class:w3-c-did
   - urn:ngm:class:e-idas-2-0
   - urn:ngm:class:iso-27001
 contrastsWith:
   - urn:ngm:class:centralized-identity-provider
 bridgesTo:
-  - urn:ngm:class:technical-standards
+  - urn:ngm:class:technical-standard
   - urn:ngm:class:blockchain
   - urn:ngm:class:distributed-collaboration
   - urn:ngm:class:did-nostr-identity
@@ -44,7 +41,7 @@ standardizedBy:
   - urn:ngm:class:world-wide-web-consortium
   - urn:ngm:class:metaverse-standards-forum
 partOf:
-  - urn:ngm:class:technical-standards
+  - urn:ngm:class:technical-standard
 relatedTo:
   - urn:ngm:class:did-nostr-identity
   - urn:ngm:class:zero-knowledge-proof

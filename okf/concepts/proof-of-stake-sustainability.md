@@ -13,16 +13,15 @@ is-a:
   - urn:ngm:class:consensus-mechanism
   - urn:ngm:class:environmental-technology
 hasPart:
-  - urn:ngm:class:slashing-conditions
+  - urn:ngm:class:slashing-condition
   - urn:ngm:class:staking
   - urn:ngm:class:validator-selection
   - urn:ngm:class:reward-distribution
-  - urn:ngm:class:staking
   - urn:ngm:class:delegation-protocol
 requires:
   - urn:ngm:class:network-security
   - urn:ngm:class:proof-of-stake
-  - urn:ngm:class:token-economics
+  - urn:ngm:class:tokenomics
   - urn:ngm:class:validator-infrastructure
 enables:
   - urn:ngm:class:institutional-adoption

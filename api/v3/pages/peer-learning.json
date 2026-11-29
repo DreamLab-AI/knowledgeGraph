@@ -18,8 +18,8 @@
   "definition": "Peer learning refers to settings where multiple agents improve by exchanging information or imitating each other rather than relying on a central teacher. In multi-agent systems it covers cooperative protocols for sharing experience.",
   "subClassOf": [
     {
-      "id": "urn:ngm:class:collaborative-systems-modality-learning",
-      "label": "Collaborative Learning"
+      "id": "urn:ngm:class:collective-learning",
+      "label": "Collective Learning"
     }
   ],
   "entityType": "Class",
@@ -29,8 +29,8 @@
     "hasPart": [],
     "requires": [
       {
-        "id": "urn:ngm:class:collaborative-systems-modality-learning",
-        "label": "Collaborative Learning"
+        "id": "urn:ngm:class:collective-learning",
+        "label": "Collective Learning"
       }
     ],
     "enables": [
@@ -48,8 +48,8 @@
     "contrastsWith": [],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:multi-agent-systems",
-        "label": "Multi-Agent Systems"
+        "id": "urn:ngm:class:multi-agent-system",
+        "label": "Multi-Agent System"
       },
       {
         "id": "urn:ngm:class:reinforcement-learning",
@@ -64,9 +64,24 @@
   },
   "inferredSuperClasses": [
     {
+      "id": "urn:ngm:class:ai-technique",
+      "label": "AI Technique",
+      "slug": "ai-technique"
+    },
+    {
       "id": "urn:ngm:class:educational-methodology",
       "label": "Educational Methodology",
       "slug": "educational-methodology"
+    },
+    {
+      "id": "urn:ngm:class:ai-research-area",
+      "label": "AI Research Area",
+      "slug": "ai-research-area"
+    },
+    {
+      "id": "urn:ngm:class:artificial-intelligence",
+      "label": "Artificial Intelligence",
+      "slug": "artificial-intelligence"
     },
     {
       "id": "urn:ngm:class:sc-content-and-assets",
@@ -82,57 +97,51 @@
       "id": "urn:ngm:class:human-computer-interaction",
       "label": "Human Computer Interaction",
       "slug": "human-computer-interaction"
-    },
-    {
-      "id": "urn:ngm:class:ai-research-area",
-      "label": "AI Research Area",
-      "slug": "ai-research-area"
-    },
-    {
-      "id": "urn:ngm:class:artificial-intelligence",
-      "label": "Artificial Intelligence",
-      "slug": "artificial-intelligence"
     }
   ],
   "inheritedRelations": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:3-d-asset",
-        "label": "3D Asset"
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
       },
       {
-        "id": "urn:ngm:class:avatar",
-        "label": "Avatar"
+        "id": "urn:ngm:class:deep-learning",
+        "label": "Deep Learning"
       },
       {
-        "id": "urn:ngm:class:digital-asset",
-        "label": "Digital Asset"
+        "id": "urn:ngm:class:federated-learning",
+        "label": "Federated Learning"
       },
       {
-        "id": "urn:ngm:class:digital-content-creation",
-        "label": "Digital Content Creation"
+        "id": "urn:ngm:class:generative-ai",
+        "label": "Generative AI"
       },
       {
-        "id": "urn:ngm:class:nft",
-        "label": "NFT"
+        "id": "urn:ngm:class:machine-learning",
+        "label": "Machine Learning"
       },
       {
-        "id": "urn:ngm:class:rendering-pipeline",
-        "label": "Rendering Pipeline"
+        "id": "urn:ngm:class:natural-language-processing",
+        "label": "Natural Language Processing"
       },
       {
-        "id": "urn:ngm:class:6-do-f-tracking",
-        "label": "6DoF Tracking"
+        "id": "urn:ngm:class:reasoning",
+        "label": "Reasoning"
       },
       {
-        "id": "urn:ngm:class:augmented-reality",
-        "label": "Augmented Reality"
+        "id": "urn:ngm:class:reinforcement-learning",
+        "label": "Reinforcement Learning"
       }
     ],
     "requires": [
       {
         "id": "urn:ngm:class:communication-tools",
         "label": "Communication Tools"
+      },
+      {
+        "id": "urn:ngm:class:learning-management-system",
+        "label": "Learning Management System"
       },
       {
         "id": "urn:ngm:class:shared-workspace",
@@ -147,23 +156,23 @@
         "label": "Virtual Environment"
       },
       {
-        "id": "urn:ngm:class:depth-sensing",
-        "label": "Depth Sensing"
+        "id": "urn:ngm:class:computational-infrastructure",
+        "label": "Computational Infrastructure"
       },
       {
-        "id": "urn:ngm:class:low-latency",
-        "label": "Low Latency"
+        "id": "urn:ngm:class:neural-network",
+        "label": "Neural Network"
       },
       {
-        "id": "urn:ngm:class:real-time-rendering",
-        "label": "Real-Time Rendering"
-      },
-      {
-        "id": "urn:ngm:class:sensor-fusion",
-        "label": "Sensor Fusion"
+        "id": "urn:ngm:class:training-data",
+        "label": "Training Data"
       }
     ],
     "enables": [
+      {
+        "id": "urn:ngm:class:collaboration",
+        "label": "Global Collaboration"
+      },
       {
         "id": "urn:ngm:class:collective-intelligence",
         "label": "Collective Intelligence"
@@ -185,16 +194,12 @@
         "label": "Generative Content"
       },
       {
-        "id": "urn:ngm:class:immersive-entertainment",
-        "label": "Immersive Entertainment"
+        "id": "urn:ngm:class:autonomous-system",
+        "label": "Autonomous System"
       },
       {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
-      },
-      {
-        "id": "urn:ngm:class:immersive-computing",
-        "label": "Immersive Computing"
+        "id": "urn:ngm:class:decision-support",
+        "label": "Decision Support"
       }
     ],
     "dependsOn": [
@@ -219,6 +224,10 @@
     ],
     "bridgesTo": [
       {
+        "id": "urn:ngm:class:educational-methodology",
+        "label": "Educational Methodology"
+      },
+      {
         "id": "urn:ngm:class:federated-learning",
         "label": "Federated Learning"
       },
@@ -227,28 +236,24 @@
         "label": "Telecollaboration"
       },
       {
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
+      },
+      {
+        "id": "urn:ngm:class:digital-twin",
+        "label": "Digital Twin"
+      },
+      {
+        "id": "urn:ngm:class:robotics",
+        "label": "Robotics"
+      },
+      {
         "id": "urn:ngm:class:3-d-reconstruction",
         "label": "3D Reconstruction"
       },
       {
         "id": "urn:ngm:class:earth-observation-and-geospatial-sensing",
         "label": "Earth Observation and Geospatial Sensing"
-      },
-      {
-        "id": "urn:ngm:class:extended-reality",
-        "label": "Extended Reality"
-      },
-      {
-        "id": "urn:ngm:class:extended-reality-xr",
-        "label": "Extended Reality (XR)"
-      },
-      {
-        "id": "urn:ngm:class:geodesy",
-        "label": "Geodesy"
-      },
-      {
-        "id": "urn:ngm:class:gesture-recognition",
-        "label": "Gesture Recognition"
       }
     ],
     "uses": [
@@ -325,6 +330,14 @@
         "label": "Metaverse"
       },
       {
+        "id": "urn:ngm:class:ai-application",
+        "label": "AI Application"
+      },
+      {
+        "id": "urn:ngm:class:neural-network",
+        "label": "Neural Network"
+      },
+      {
         "id": "urn:ngm:class:augmented-reality",
         "label": "Augmented Reality"
       },
@@ -333,31 +346,23 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:avatar-system",
-        "label": "Avatar System"
+        "id": "urn:ngm:class:ai-governance",
+        "label": "AI Governance"
       },
       {
-        "id": "urn:ngm:class:digital-asset-management",
-        "label": "Digital Asset Management"
+        "id": "urn:ngm:class:ai-technique",
+        "label": "AI Technique"
       },
       {
-        "id": "urn:ngm:class:extended-reality",
-        "label": "Extended Reality"
-      },
-      {
-        "id": "urn:ngm:class:immersive-experience",
-        "label": "Immersive Experience"
-      },
-      {
-        "id": "urn:ngm:class:positioning-navigation-and-timing",
-        "label": "Positioning Navigation and Timing"
+        "id": "urn:ngm:class:responsible-ai",
+        "label": "Responsible AI"
       }
     ]
   },
   "wikilinks": [
     {
-      "slug": "collaborative-learning",
-      "label": "Collaborative Learning"
+      "slug": "collective-learning",
+      "label": "Collective Learning"
     },
     {
       "slug": "multi-agent-coordination",
@@ -366,10 +371,6 @@
     {
       "slug": "knowledge-sharing",
       "label": "Knowledge Sharing"
-    },
-    {
-      "slug": "multi-agent-systems",
-      "label": "Multi-Agent Systems"
     },
     {
       "slug": "reinforcement-learning",
@@ -386,12 +387,16 @@
       "label": "Breakout Room"
     },
     {
-      "slug": "collaborative-document-editing",
-      "label": "Collaborative Document Editing"
+      "slug": "collaborative-editing",
+      "label": "Collaborative Editing"
     },
     {
       "slug": "collective-learning",
       "label": "Collective Learning"
+    },
+    {
+      "slug": "traditional-classroom-instruction",
+      "label": "Traditional Classroom Instruction"
     }
   ],
   "reviewBinding": {

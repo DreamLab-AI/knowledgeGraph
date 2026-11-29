@@ -4,7 +4,7 @@ type: Class
 title: Kinematics Model
 resource: urn:ngm:class:kinematics-model
 domain: robotics
-description: KinematicsModel is a mathematical representation of the geometric relationships between a robot's joint configuration space and its end-effector pose in Cartesian workspace coordinates, abstracting away forces and inertial effects to describe pure motion geometry.
+description: "A kinematics model is the geometric description of a robot's motion: it relates joint variables to the poses and velocities of its links and end-effector, using only the mechanism's geometry and ignoring forces, torques and inertia. It supports forward and inverse kinematics, Jacobians, singularity and workspace analysis, calibration, and the planning and control layers built on them, for serial a"
 maturity: established
 quality: 0.52
 is-a:
@@ -40,8 +40,6 @@ enables:
   - urn:ngm:class:teleoperation
   - urn:ngm:class:trajectory-generation
   - urn:ngm:class:visual-servoing
-  - urn:ngm:class:calibration
-  - urn:ngm:class:impedance-control
 dependsOn:
   - urn:ngm:class:linear-algebra
   - urn:ngm:class:differential-geometry
@@ -54,7 +52,6 @@ implements:
   - urn:ngm:class:dh-convention
   - urn:ngm:class:iterative-jacobian-solver
   - urn:ngm:class:closed-form-ik
-  - urn:ngm:class:inverse-kinematics
 contrastsWith:
   - urn:ngm:class:dynamics-model
   - urn:ngm:class:kinetics-model
@@ -69,7 +66,6 @@ uses:
   - urn:ngm:class:sdf
   - urn:ngm:class:urdf
   - urn:ngm:class:pinocchio-library
-  - urn:ngm:class:gazebo-simulator
 supports:
   - urn:ngm:class:autonomous-mobile-robots
   - urn:ngm:class:exoskeleton-control
@@ -81,18 +77,16 @@ standardizedBy:
   - urn:ngm:class:ieee-robotics-and-automation-society
   - urn:ngm:class:ros-industrial
   - urn:ngm:class:urdf
-  - urn:ngm:class:ros-industrial
-  - urn:ngm:class:urdf
 relatedTo:
   - urn:ngm:class:calibration
   - urn:ngm:class:rb-0032-manipulability
   - urn:ngm:class:task-space-control
   - urn:ngm:class:workspace-analysis
   - urn:ngm:class:collision-detection
-  - urn:ngm:class:rb-0032-manipulability
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:contact-mechanics
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:12:19Z"}
 ---
 
 # Kinematics Model
 
-KinematicsModel is a mathematical representation of the geometric relationships between a robot's joint configuration space and its end-effector pose in Cartesian workspace coordinates, abstracting away forces and inertial effects to describe pure motion geometry.
+A kinematics model is the geometric description of a robot's motion: it relates joint variables to the poses and velocities of its links and end-effector, using only the mechanism's geometry and ignoring forces, torques and inertia. It supports forward and inverse kinematics, Jacobians, singularity and workspace analysis, calibration, and the planning and control layers built on them, for serial arms, parallel mechanisms, legged and continuum robots.

@@ -63,8 +63,8 @@
         "label": "Automatic Speech Recognition"
       },
       {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       }
     ],
     "contrastsWith": [
@@ -99,8 +99,8 @@
         "label": "Privacy-Preserving AI"
       },
       {
-        "id": "urn:ngm:class:real-time-ai-inference",
-        "label": "Real-Time AI Inference"
+        "id": "urn:ngm:class:real-time-inference",
+        "label": "Real-Time Inference"
       }
     ],
     "standardizedBy": [],
@@ -109,10 +109,6 @@
       {
         "id": "urn:ngm:class:graph-embedding",
         "label": "Graph Embedding"
-      },
-      {
-        "id": "urn:ngm:class:embeddings",
-        "label": "Embeddings"
       },
       {
         "id": "urn:ngm:class:embedding-search",
@@ -165,6 +161,10 @@
   "inheritedRelations": {
     "hasPart": [
       {
+        "id": "urn:ngm:class:code-embedding",
+        "label": "Code Embedding"
+      },
+      {
         "id": "urn:ngm:class:embedding-model",
         "label": "Embedding Model"
       },
@@ -173,31 +173,31 @@
         "label": "Encoder"
       },
       {
+        "id": "urn:ngm:class:knowledge-graph-embedding",
+        "label": "Knowledge Graph Embedding"
+      },
+      {
         "id": "urn:ngm:class:latent-space",
         "label": "Latent Space"
       },
       {
-        "id": "urn:ngm:class:vector-embedding",
-        "label": "Vector Embedding"
+        "id": "urn:ngm:class:multimodal-embedding",
+        "label": "Multimodal Embedding"
       },
       {
-        "id": "urn:ngm:class:bag-of-words",
-        "label": "Bag of Words"
+        "id": "urn:ngm:class:positional-encoding",
+        "label": "Positional Encoding"
       },
       {
-        "id": "urn:ngm:class:principal-component-analysis",
-        "label": "Principal Component Analysis"
-      },
-      {
-        "id": "urn:ngm:class:wavelet-transform",
-        "label": "Wavelet Transform"
-      },
-      {
-        "id": "urn:ngm:class:backpropagation",
-        "label": "Backpropagation"
+        "id": "urn:ngm:class:sentence-embedding",
+        "label": "Sentence Embedding"
       }
     ],
     "requires": [
+      {
+        "id": "urn:ngm:class:gpu-computing",
+        "label": "GPU Accelerated Computing"
+      },
       {
         "id": "urn:ngm:class:loss-function",
         "label": "Loss Function"
@@ -223,12 +223,8 @@
         "label": "Computational Infrastructure"
       },
       {
-        "id": "urn:ngm:class:optimisation-algorithm",
-        "label": "Optimisation Algorithm"
-      },
-      {
-        "id": "urn:ngm:class:dataset-curation",
-        "label": "Dataset Curation"
+        "id": "urn:ngm:class:neural-network-architecture",
+        "label": "Neural Network Architecture"
       }
     ],
     "enables": [
@@ -245,27 +241,35 @@
         "label": "Cross-Modal Retrieval"
       },
       {
+        "id": "urn:ngm:class:dense-retrieval",
+        "label": "Dense Retrieval"
+      },
+      {
+        "id": "urn:ngm:class:document-retrieval",
+        "label": "Document Retrieval"
+      },
+      {
         "id": "urn:ngm:class:embedding-search",
         "label": "Embedding Search"
       },
       {
+        "id": "urn:ngm:class:knowledge-graph",
+        "label": "Knowledge Graph"
+      },
+      {
         "id": "urn:ngm:class:knowledge-graph-embedding",
         "label": "Knowledge Graph Embedding"
-      },
-      {
-        "id": "urn:ngm:class:recommendation-system",
-        "label": "Recommendation System"
-      },
-      {
-        "id": "urn:ngm:class:retrieval-augmented-generation",
-        "label": "Retrieval-Augmented Generation"
-      },
-      {
-        "id": "urn:ngm:class:semantic-search",
-        "label": "Semantic Search"
       }
     ],
     "dependsOn": [
+      {
+        "id": "urn:ngm:class:attention-mechanism",
+        "label": "Attention Mechanism"
+      },
+      {
+        "id": "urn:ngm:class:backpropagation",
+        "label": "Backpropagation"
+      },
       {
         "id": "urn:ngm:class:contrastive-learning",
         "label": "Contrastive Learning"
@@ -289,20 +293,16 @@
       {
         "id": "urn:ngm:class:signal-processing",
         "label": "Signal Processing"
-      },
-      {
-        "id": "urn:ngm:class:data-pipeline",
-        "label": "Data Pipeline"
-      },
-      {
-        "id": "urn:ngm:class:feature-engineering",
-        "label": "Feature Engineering"
       }
     ],
     "implements": [
       {
         "id": "urn:ngm:class:contrastive-learning",
         "label": "Contrastive Learning"
+      },
+      {
+        "id": "urn:ngm:class:distributional-hypothesis",
+        "label": "Distributional Hypothesis"
       },
       {
         "id": "urn:ngm:class:masked-language-modelling",
@@ -327,13 +327,13 @@
       {
         "id": "urn:ngm:class:backpropagation",
         "label": "Backpropagation"
-      },
-      {
-        "id": "urn:ngm:class:bayesian-inference",
-        "label": "Bayesian Inference"
       }
     ],
     "contrastsWith": [
+      {
+        "id": "urn:ngm:class:bag-of-words",
+        "label": "Bag of Words"
+      },
       {
         "id": "urn:ngm:class:feature-engineering",
         "label": "Feature Engineering"
@@ -347,34 +347,42 @@
         "label": "Sparse Representation"
       },
       {
+        "id": "urn:ngm:class:sparse-vector",
+        "label": "Sparse Vector"
+      },
+      {
         "id": "urn:ngm:class:symbolic-ai",
         "label": "Symbolic AI"
       },
       {
-        "id": "urn:ngm:class:tf-idf-retrieval",
+        "id": "urn:ngm:class:symbolic-representation",
+        "label": "Symbolic Representation"
+      },
+      {
+        "id": "urn:ngm:class:tf-idf",
         "label": "TF-IDF Retrieval"
-      },
-      {
-        "id": "urn:ngm:class:data-processing",
-        "label": "Raw Data Processing"
-      },
-      {
-        "id": "urn:ngm:class:expert-systems",
-        "label": "Expert System"
-      },
-      {
-        "id": "urn:ngm:class:rule-based-systems",
-        "label": "Rule-Based System"
       }
     ],
     "bridgesTo": [
+      {
+        "id": "urn:ngm:class:embodied-ai",
+        "label": "Embodied AI"
+      },
       {
         "id": "urn:ngm:class:knowledge-graph",
         "label": "Knowledge Graph"
       },
       {
+        "id": "urn:ngm:class:knowledge-graph-embedding",
+        "label": "Knowledge Graph Embedding"
+      },
+      {
         "id": "urn:ngm:class:semantic-search",
         "label": "Semantic Search"
+      },
+      {
+        "id": "urn:ngm:class:spatial-computing",
+        "label": "Spatial Computing"
       },
       {
         "id": "urn:ngm:class:spatial-index",
@@ -385,20 +393,8 @@
         "label": "Vector Database"
       },
       {
-        "id": "urn:ngm:class:computer-vision",
-        "label": "Computer Vision"
-      },
-      {
-        "id": "urn:ngm:class:geospatial-feature-extraction",
-        "label": "Geospatial Feature Extraction"
-      },
-      {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
-      },
-      {
-        "id": "urn:ngm:class:association-rule-learning",
-        "label": "Association Rule Learning"
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       }
     ],
     "uses": [
@@ -419,6 +415,10 @@
         "label": "Encoder"
       },
       {
+        "id": "urn:ngm:class:natural-language-processing",
+        "label": "Natural Language Processing"
+      },
+      {
         "id": "urn:ngm:class:nearest-neighbor-search",
         "label": "Approximate Nearest Neighbour"
       },
@@ -427,15 +427,15 @@
         "label": "Neural Network"
       },
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
-      },
-      {
-        "id": "urn:ngm:class:autoencoder",
-        "label": "Autoencoder"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       }
     ],
     "supports": [
+      {
+        "id": "urn:ngm:class:computational-biology",
+        "label": "Computational Biology"
+      },
       {
         "id": "urn:ngm:class:computer-vision",
         "label": "Computer Vision"
@@ -449,24 +449,20 @@
         "label": "Information Retrieval"
       },
       {
+        "id": "urn:ngm:class:knowledge-graph",
+        "label": "Knowledge Graph"
+      },
+      {
+        "id": "urn:ngm:class:large-language-model",
+        "label": "Large Language Model"
+      },
+      {
         "id": "urn:ngm:class:multimodal-ai-architecture-ai",
         "label": "Multimodal AI"
       },
       {
-        "id": "urn:ngm:class:natural-language-processing",
-        "label": "Natural Language Processing"
-      },
-      {
-        "id": "urn:ngm:class:decision-support",
-        "label": "Decision Support"
-      },
-      {
-        "id": "urn:ngm:class:intelligent-automation",
-        "label": "Intelligent Automation"
-      },
-      {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
+        "id": "urn:ngm:class:multimodal-ai-architecture-learning",
+        "label": "Multimodal Learning"
       }
     ],
     "standardizedBy": [
@@ -475,16 +471,24 @@
         "label": "BEIR Benchmark"
       },
       {
+        "id": "urn:ngm:class:hugging-face-model-hub",
+        "label": "Hugging Face Model Hub"
+      },
+      {
         "id": "urn:ngm:class:mteb-benchmark",
         "label": "MTEB Benchmark"
+      },
+      {
+        "id": "urn:ngm:class:sentence-transformers",
+        "label": "Sentence Transformers"
       },
       {
         "id": "urn:ngm:class:sts-benchmark",
         "label": "STS Benchmark"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -515,32 +519,32 @@
         "label": "BERT"
       },
       {
-        "id": "urn:ngm:class:feature-extraction",
-        "label": "Feature Extraction"
+        "id": "urn:ngm:class:cosine-similarity",
+        "label": "Cosine Similarity"
+      },
+      {
+        "id": "urn:ngm:class:deep-learning",
+        "label": "Deep Learning"
+      },
+      {
+        "id": "urn:ngm:class:fine-tuning",
+        "label": "Fine-Tuning"
       },
       {
         "id": "urn:ngm:class:foundation-model",
         "label": "Foundation Model"
       },
       {
+        "id": "urn:ngm:class:knowledge-graph",
+        "label": "Knowledge Graph"
+      },
+      {
         "id": "urn:ngm:class:knowledge-graph-embedding",
         "label": "Knowledge Graph Embedding"
       },
       {
-        "id": "urn:ngm:class:latent-space",
-        "label": "Latent Space"
-      },
-      {
-        "id": "urn:ngm:class:nearest-neighbor-search",
-        "label": "Approximate Nearest Neighbour"
-      },
-      {
-        "id": "urn:ngm:class:representation-learning",
-        "label": "Representation Learning"
-      },
-      {
-        "id": "urn:ngm:class:transfer-learning",
-        "label": "Transfer Learning"
+        "id": "urn:ngm:class:latent-diffusion",
+        "label": "Latent Diffusion Model"
       }
     ]
   },

@@ -4,7 +4,7 @@ type: Class
 title: Bayesian Knowledge Tracing
 resource: urn:ngm:class:bayesian-knowledge-tracing
 domain: artificial-intelligence
-description: Bayesian Knowledge Tracing (BKT) is a probabilistic modelling technique that estimates a learner's mastery of a skill over time by treating knowledge as a latent binary state inferred from a sequence of correct and incorrect responses. Using a hidden Markov model with parameters for prior knowledge, learning, guessing, and slipping, BKT updates the probability that a student has mastered each skil
+description: Bayesian Knowledge Tracing (BKT) is a probabilistic student model that estimates whether a learner has mastered a skill from the sequence of their correct and incorrect answers. It treats mastery as a hidden two-state variable in a hidden Markov model with four parameters per skill (prior knowledge, learning, guessing and slipping), and updates the probability of mastery after every response. Deve
 maturity: established
 quality: 0.91
 is-a:
@@ -20,8 +20,9 @@ hasPart:
   - urn:ngm:class:bayesian-inference
   - urn:ngm:class:expectation-maximisation
   - urn:ngm:class:mastery-learning
+  - urn:ngm:class:parameter-estimation
 requires:
-  - urn:ngm:class:educational-technology
+  - urn:ngm:class:education-technology
   - urn:ngm:class:knowledge-component-model
   - urn:ngm:class:formative-assessment
   - urn:ngm:class:psychometrics
@@ -101,9 +102,9 @@ relatedTo:
   - urn:ngm:class:affective-computing
   - urn:ngm:class:federated-learning
   - urn:ngm:class:content-repository
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T22:00:00Z"}
 ---
 
 # Bayesian Knowledge Tracing
 
-Bayesian Knowledge Tracing (BKT) is a probabilistic modelling technique that estimates a learner's mastery of a skill over time by treating knowledge as a latent binary state inferred from a sequence of correct and incorrect responses. Using a hidden Markov model with parameters for prior knowledge, learning, guessing, and slipping, BKT updates the probability that a student has mastered each skill after every interaction. It is a cornerstone of intelligent tutoring systems and adaptive learning, enabling personalised pacing and content selection.
+Bayesian Knowledge Tracing (BKT) is a probabilistic student model that estimates whether a learner has mastered a skill from the sequence of their correct and incorrect answers. It treats mastery as a hidden two-state variable in a hidden Markov model with four parameters per skill (prior knowledge, learning, guessing and slipping), and updates the probability of mastery after every response. Developed at Carnegie Mellon in the early 1990s, it underpins mastery-based pacing in intelligent tutoring systems.

@@ -4,18 +4,18 @@
   "slug": "creative-ai",
   "public": true,
   "classIri": "urn:ngm:class:creative-ai",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Creative AI refers to artificial intelligence systems designed to generate, augment, or evaluate creative artefacts \u2014 including images, music, text, video, and interactive experiences \u2014 by learning latent representations of aesthetic structure from large corpora of human-produced works. Drawing on generative architectures such as diffusion models, large language models, transformers, and generative adversarial networks, these systems can synthesise novel content that extends or stylistically mimics human creative practice. They are deployed across professional creative pipelines in entertainment, advertising, game development, and design, while simultaneously raising contested questions of authorship, copyright, and economic disruption for human creators. Creative AI represents the convergence of machine learning research with aesthetic domains historically regarded as uniquely human, positioning it as both a technical milestone and a socio-cultural inflection point.",
+  "definition": "Creative AI is the use of machine-learning systems to generate, transform or evaluate creative artefacts such as images, video, music, speech, text, 3D assets and game content. Built on deep generative models trained on large corpora of human-made works, it is applied in design, entertainment, advertising and software tools, and it raises unresolved questions of authorship, licensing of training data, provenance and the economics of creative work.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:generative-ai",
@@ -48,8 +48,8 @@
         "label": "Variational Autoencoder"
       },
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
         "id": "urn:ngm:class:large-language-model",
@@ -112,8 +112,8 @@
         "label": "Text-to-Speech"
       },
       {
-        "id": "urn:ngm:class:procedural-content-generation",
-        "label": "Procedural Content Generation"
+        "id": "urn:ngm:class:procedural-generation",
+        "label": "Procedural Generation"
       },
       {
         "id": "urn:ngm:class:video-generation",
@@ -185,8 +185,8 @@
         "label": "Large Language Model"
       },
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
         "id": "urn:ngm:class:variational-autoencoder",
@@ -241,10 +241,6 @@
       {
         "id": "urn:ngm:class:creative-industries",
         "label": "Creative Industries"
-      },
-      {
-        "id": "urn:ngm:class:computational-creativity",
-        "label": "Computational Creativity"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",
@@ -317,14 +313,6 @@
   "inheritedRelations": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:diffusion-models",
-        "label": "Diffusion Models"
-      },
-      {
-        "id": "urn:ngm:class:gan",
-        "label": "GAN"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
       },
@@ -347,6 +335,14 @@
       {
         "id": "urn:ngm:class:loss-function",
         "label": "Loss Function"
+      },
+      {
+        "id": "urn:ngm:class:model-architecture",
+        "label": "Model Architecture"
+      },
+      {
+        "id": "urn:ngm:class:optimiser",
+        "label": "Optimizer"
       }
     ],
     "requires": [
@@ -393,6 +389,10 @@
         "label": "Synthetic Media"
       },
       {
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
+      },
+      {
         "id": "urn:ngm:class:computer-vision",
         "label": "Computer Vision"
       },
@@ -411,10 +411,6 @@
       {
         "id": "urn:ngm:class:object-detection",
         "label": "Object Detection"
-      },
-      {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
       }
     ],
     "dependsOn": [
@@ -513,6 +509,10 @@
     ],
     "bridgesTo": [
       {
+        "id": "urn:ngm:class:copyright",
+        "label": "Copyright"
+      },
+      {
         "id": "urn:ngm:class:decentralised-storage",
         "label": "Decentralised Storage"
       },
@@ -533,19 +533,23 @@
         "label": "Blockchain Validation"
       },
       {
-        "id": "urn:ngm:class:decentralized-ai",
-        "label": "Decentralized AI"
+        "id": "urn:ngm:class:decentralised-ai",
+        "label": "Decentralised Ai"
       },
       {
         "id": "urn:ngm:class:computer-vision",
         "label": "Computer Vision"
-      },
-      {
-        "id": "urn:ngm:class:human-computer-interaction",
-        "label": "Human-Computer Interaction"
       }
     ],
     "uses": [
+      {
+        "id": "urn:ngm:class:fine-tuning",
+        "label": "Fine-Tuning"
+      },
+      {
+        "id": "urn:ngm:class:self-supervised-learning",
+        "label": "Self-Supervised Learning"
+      },
       {
         "id": "urn:ngm:class:cognitive-ai",
         "label": "Cognitive AI"
@@ -569,20 +573,12 @@
       {
         "id": "urn:ngm:class:reinforcement-learning",
         "label": "Reinforcement Learning"
-      },
-      {
-        "id": "urn:ngm:class:deep-learning",
-        "label": "Deep Learning"
-      },
-      {
-        "id": "urn:ngm:class:brain-computer-interface",
-        "label": "Brain Computer Interface"
       }
     ],
     "supports": [
       {
-        "id": "urn:ngm:class:decentralized-ai",
-        "label": "Decentralized AI"
+        "id": "urn:ngm:class:decentralised-ai",
+        "label": "Decentralised Ai"
       },
       {
         "id": "urn:ngm:class:federated-learning",
@@ -631,8 +627,8 @@
         "label": "EU AI Act"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -651,6 +647,26 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:ai-safety",
+        "label": "AI Safety"
+      },
+      {
+        "id": "urn:ngm:class:deepfakes",
+        "label": "Deepfakes"
+      },
+      {
+        "id": "urn:ngm:class:hallucination",
+        "label": "Hallucination"
+      },
+      {
+        "id": "urn:ngm:class:model-collapse",
+        "label": "Model Collapse"
+      },
+      {
+        "id": "urn:ngm:class:multimodal-ai-architecture-ai",
+        "label": "Multimodal AI"
+      },
+      {
         "id": "urn:ngm:class:attention-mechanism",
         "label": "Attention Mechanism"
       },
@@ -661,26 +677,6 @@
       {
         "id": "urn:ngm:class:diffusion-model",
         "label": "Diffusion Model"
-      },
-      {
-        "id": "urn:ngm:class:federated-learning",
-        "label": "Federated Learning"
-      },
-      {
-        "id": "urn:ngm:class:generative-adversarial-network",
-        "label": "Generative Adversarial Network"
-      },
-      {
-        "id": "urn:ngm:class:large-language-model",
-        "label": "Large Language Model"
-      },
-      {
-        "id": "urn:ngm:class:recurrent-neural-network",
-        "label": "Recurrent Neural Network"
-      },
-      {
-        "id": "urn:ngm:class:transformer-architecture",
-        "label": "Transformer Architecture"
       }
     ]
   },
@@ -688,10 +684,6 @@
     {
       "slug": "generative-ai",
       "label": "Generative AI"
-    },
-    {
-      "slug": "diffusion-models",
-      "label": "Diffusion Model"
     },
     {
       "slug": "generative-adversarial-networks",
@@ -702,7 +694,7 @@
       "label": "Large Language Models"
     },
     {
-      "slug": "transformer",
+      "slug": "transformer-architecture",
       "label": "Transformer"
     },
     {
@@ -884,6 +876,10 @@
       "label": "Adobe Firefly"
     },
     {
+      "slug": "comfy-org-github-organisation",
+      "label": "Comfy-Org GitHub Organisation"
+    },
+    {
       "slug": "computational-creativity",
       "label": "Computational Creativity"
     },
@@ -928,5 +924,122 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1406.2661"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1503.03585"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2006.11239"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2112.10752"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1508.06576"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2103.00020"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-app-discontinuation"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://helpx.adobe.com/creative-cloud/apps/generative-ai/non-adobe-models-in-adobe-products.html"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.panoptixai.com/comparisons/best-ai-image-and-video-generators"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://rtdjournal.com/disney-adobe-private-firefly-ai-models/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2025/2863"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://apnews.com/article/ai-anthropic-copyright-settlement-claude-books-bartz-74b140444023898aeba8579b6e9f0d63"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.musicbusinessworldwide.com/four-music-datasets-holding-millions-of-tracks-are-being-shared-among-ai-developers-the-atlantic-reports/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.reuters.com/legal/litigation/warner-music-group-settles-copyright-case-with-suno-licensed-ai-music-2025-11-25/"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.reuters.com/legal/litigation/musicians-union-sues-record-labels-over-ai-licensing-2026-06-05/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.copyright.gov/ai/Copyright-and-Artificial-Intelligence-Part-2-Copyrightability-Report.pdf"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://copyright.gov/reports/annual/2025/ar2025.pdf"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/publications/report-and-impact-assessment-on-copyright-and-artificial-intelligence/report-on-copyright-and-artificial-intelligence"
+    },
+    {
+      "id": "19",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.goodwinlaw.com/en/insights/publications/2026/08/alerts-technology-dpc-eu-ai-act-transparency-obligations-now-in-force"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/signing-code-practice-transparency-ai-generated-content"
+    },
+    {
+      "id": "22",
+      "rel": "standard",
+      "resource": "https://spec.c2pa.org/specifications/specifications/2.4/specs/C2PA_Specification.html"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Content_Credentials"
+    }
+  ]
 }

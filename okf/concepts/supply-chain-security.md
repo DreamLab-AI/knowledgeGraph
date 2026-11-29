@@ -14,7 +14,7 @@ hasPart:
   - urn:ngm:class:reproducible-builds
   - urn:ngm:class:provenance
 requires:
-  - urn:ngm:class:cryptographic-signing
+  - urn:ngm:class:cryptographic-signature
   - urn:ngm:class:code-signing
   - urn:ngm:class:vulnerability-management
 enables:

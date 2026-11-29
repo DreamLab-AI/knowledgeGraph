@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A voting system is a method for collecting and aggregating participants' preferences into a collective decision, used in governance, elections, and on-chain protocols.",
+  "definition": "A voting system is the set of rules, procedures and technology by which a group of eligible participants expresses choices and those choices are aggregated into a binding or advisory result. In its electronic and blockchain-based forms it adds cryptographic authentication, encrypted ballots, verifiable tallies and tamper-evident ledgers, and is used for public elections, shareholder meetings and the governance of decentralised organisations, where its security properties remain contested.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:governance",
@@ -28,21 +28,60 @@
   "relationships": {
     "hasPart": [],
     "requires": [],
-    "enables": [],
+    "enables": [
+      {
+        "id": "urn:ngm:class:on-chain-governance",
+        "label": "On-chain Governance"
+      },
+      {
+        "id": "urn:ngm:class:decentralised-autonomous-organisation",
+        "label": "Decentralised Autonomous Organisation"
+      }
+    ],
     "dependsOn": [],
     "implements": [],
     "contrastsWith": [],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:governance-frameworks",
-        "label": "Governance Frameworks"
+        "id": "urn:ngm:class:governance-framework",
+        "label": "Governance Framework"
       }
     ],
-    "uses": [],
+    "uses": [
+      {
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
+      },
+      {
+        "id": "urn:ngm:class:zero-knowledge-proof",
+        "label": "Zero-Knowledge Proof"
+      },
+      {
+        "id": "urn:ngm:class:self-sovereign-identity",
+        "label": "Self Sovereign Identity"
+      }
+    ],
     "supports": [],
     "standardizedBy": [],
     "partOf": [],
-    "relatedTo": []
+    "relatedTo": [
+      {
+        "id": "urn:ngm:class:bc-governance-and-regulation",
+        "label": "Governance and Regulation"
+      },
+      {
+        "id": "urn:ngm:class:blockchain-governance",
+        "label": "Blockchain Governance"
+      },
+      {
+        "id": "urn:ngm:class:privacy",
+        "label": "Privacy"
+      },
+      {
+        "id": "urn:ngm:class:governance-token",
+        "label": "Governance Token"
+      }
+    ]
   },
   "inferredSuperClasses": [
     {
@@ -232,6 +271,12 @@
         "label": "Digital Twin"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:fault-tolerance",
@@ -260,8 +305,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -307,6 +352,38 @@
     {
       "slug": "governance",
       "label": "Governance"
+    },
+    {
+      "slug": "bc-0142-smart-contract",
+      "label": "BC-0142-smart-contract"
+    },
+    {
+      "slug": "bc-0456-self-sovereign-identity",
+      "label": "BC-0456-self-sovereign-identity"
+    },
+    {
+      "slug": "bc-0457-decentralized-identifiers",
+      "label": "BC-0457-decentralized-identifiers"
+    },
+    {
+      "slug": "bc-0458-verifiable-credentials",
+      "label": "BC-0458-verifiable-credentials"
+    },
+    {
+      "slug": "bc-0462-on-chain-voting",
+      "label": "BC-0462-on-chain-voting"
+    },
+    {
+      "slug": "bc-0463-governance-token",
+      "label": "BC-0463-governance-token"
+    },
+    {
+      "slug": "bc-0470-dao-legal-structures",
+      "label": "BC-0470-dao-legal-structures"
+    },
+    {
+      "slug": "blockchain",
+      "label": "BlockchainDomain"
     }
   ],
   "backlinks": [
@@ -315,8 +392,8 @@
       "label": "Collaborative Whiteboard"
     },
     {
-      "slug": "community-governance-model",
-      "label": "Community Governance Model"
+      "slug": "community-governance",
+      "label": "Community Governance"
     },
     {
       "slug": "conviction-voting",
@@ -327,5 +404,107 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://rm.coe.int/0900001680726f6f"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://national-policies.eacea.ec.europa.eu/youthwiki/chapters/estonia/52-youth-participation-in-representative-democracy"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://odihr.osce.org/sites/default/files/f/documents/f/f/551179_0.pdf"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://resources.osce.org/sites/default/files/f/documents/e/a/593435.pdf"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.usenix.org/conference/usenixsecurity20/presentation/specter"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.nass.org/sites/default/files/2019-02/white-paper-voatz-nass-winter19.pdf"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://blog.trailofbits.com/2020/03/13/our-full-report-on-the-voatz-mobile-voting-platform/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://myvoteforward.org/cases/west-virginia-mobile-voting-pilot/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://members.loria.fr/PGaudry/moscow/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/1908.05127"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.bk.admin.ch/dam/en/sd-web/6ZTD-c4lTQFx/Final%20Report%20PIT_August%202019.pdf"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.unimelb.edu.au/newsroom/news/2019/march/researchers-find-trapdoor-in-swissvote-election-system"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://dl.gi.de/server/api/core/bitstreams/705b66cf-d573-4c77-beb9-39b92b533e8a/content"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://digital-solutions.post.ch/en/e-government/digitization-solutions/e-voting/publications-and-source-code?shortcut=redirect-publikationen-und-quellcode"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://academic.oup.com/cybersecurity/article/7/1/tyaa025/6137886"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.nationalacademies.org/news/securing-the-vote-new-report"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://ir.nasdaq.com/news-releases/news-release-details/nasdaqs-blockchain-technology-transform-republic-estonias-e"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/pdf/2412.10611"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://maci.pse.dev/docs/introduction"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://rm.coe.int/conference-on-e-voting-and-use-of-ict-in-elections-taking-stock-and-mo/1680abedd9"
+    }
+  ]
 }

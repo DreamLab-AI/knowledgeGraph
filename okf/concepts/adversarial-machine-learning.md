@@ -18,7 +18,7 @@ requires:
   - urn:ngm:class:threat-modelling
 enables:
   - urn:ngm:class:adversarial-robustness
-  - urn:ngm:class:model-robustness
+  - urn:ngm:class:robustness
   - urn:ngm:class:red-teaming
   - urn:ngm:class:trustworthy-ai
 dependsOn:
@@ -29,7 +29,7 @@ contrastsWith:
 bridgesTo:
   - urn:ngm:class:artificial-intelligence
 uses:
-  - urn:ngm:class:adversarial-attacks
+  - urn:ngm:class:adversarial-attack
   - urn:ngm:class:data-poisoning
   - urn:ngm:class:gradient-descent
   - urn:ngm:class:neural-network

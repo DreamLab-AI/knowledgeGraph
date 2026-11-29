@@ -14,7 +14,6 @@ hasPart:
   - urn:ngm:class:encoder
   - urn:ngm:class:decoder-network
   - urn:ngm:class:latent-vector
-  - urn:ngm:class:encoder
   - urn:ngm:class:latent-code
 requires:
   - urn:ngm:class:encoder-decoder
@@ -28,16 +27,13 @@ enables:
   - urn:ngm:class:disentangled-representation
   - urn:ngm:class:style-transfer
 implements:
-  - urn:ngm:class:variational-autoencoders
+  - urn:ngm:class:variational-autoencoder
   - urn:ngm:class:diffusion-model
   - urn:ngm:class:generative-adversarial-network
 contrastsWith:
   - urn:ngm:class:symbolic-ai
   - urn:ngm:class:knowledge-representation
-  - urn:ngm:class:knowledge-representation
 bridgesTo:
-  - urn:ngm:class:scene-understanding
-  - urn:ngm:class:spatial-data-representation
   - urn:ngm:class:scene-understanding
 uses:
   - urn:ngm:class:embedding-model
@@ -49,7 +45,6 @@ partOf:
 relatedTo:
   - urn:ngm:class:embedding
   - urn:ngm:class:principal-component-analysis
-  - urn:ngm:class:embedding
   - urn:ngm:class:manifold-hypothesis
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:lcr-swarm/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---

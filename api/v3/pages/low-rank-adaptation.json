@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Low-Rank Adaptation (LoRA) is a parameter-efficient fine-tuning method that injects trainable low-rank decomposition matrices into the weight matrices of a frozen pre-trained model, enabling task adaptation with a fraction of the trainable parameters required by full fine-tuning.",
+  "definition": "Low-Rank Adaptation (LoRA) is a parameter-efficient fine-tuning method that freezes the weights of a pre-trained neural network and learns the change needed for a new task as the product of two small matrices injected alongside selected weight matrices. Introduced by Microsoft researchers in 2021 for large language models, it cuts trainable parameters and optimiser memory by orders of magnitude, and its adapters can be merged into the base weights or swapped at serving time.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:parameter-efficient-fine-tuning",
@@ -56,6 +56,10 @@
       {
         "id": "urn:ngm:class:large-language-model",
         "label": "Large Language Model"
+      },
+      {
+        "id": "urn:ngm:class:pretraining",
+        "label": "Pretraining"
       }
     ],
     "enables": [
@@ -74,6 +78,10 @@
       {
         "id": "urn:ngm:class:instruction-tuning",
         "label": "Instruction Tuning"
+      },
+      {
+        "id": "urn:ngm:class:domain-adaptation",
+        "label": "Domain Adaptation"
       }
     ],
     "dependsOn": [
@@ -175,6 +183,10 @@
       {
         "id": "urn:ngm:class:model-compression",
         "label": "Model Compression"
+      },
+      {
+        "id": "urn:ngm:class:model-training",
+        "label": "Model Training"
       }
     ]
   },
@@ -195,10 +207,6 @@
       {
         "id": "urn:ngm:class:lo-ra-do-ra-etc",
         "label": "AdaLoRA"
-      },
-      {
-        "id": "urn:ngm:class:lo-ra-fine-tuning",
-        "label": "LoRA Fine-Tuning"
       },
       {
         "id": "urn:ngm:class:prefix-tuning",
@@ -223,6 +231,10 @@
       {
         "id": "urn:ngm:class:federated-learning",
         "label": "Federated Learning"
+      },
+      {
+        "id": "urn:ngm:class:generative-ai",
+        "label": "Generative AI"
       }
     ],
     "requires": [
@@ -303,7 +315,7 @@
         "label": "Model Training"
       },
       {
-        "id": "urn:ngm:class:neural-network-quantisation",
+        "id": "urn:ngm:class:quantisation",
         "label": "Model Quantisation"
       }
     ],
@@ -327,10 +339,6 @@
       {
         "id": "urn:ngm:class:ai-application",
         "label": "AI Application"
-      },
-      {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
       },
       {
         "id": "urn:ngm:class:neural-network",
@@ -382,17 +390,118 @@
   ],
   "backlinks": [
     {
+      "slug": "ai-development",
+      "label": "AI Development"
+    },
+    {
+      "slug": "answer-ai",
+      "label": "Answer AI"
+    },
+    {
+      "slug": "blip-2-captioner",
+      "label": "BLIP-2 Captioner"
+    },
+    {
+      "slug": "civitai-workflow-sharing",
+      "label": "Civitai Workflow Sharing"
+    },
+    {
+      "slug": "comfy-ui",
+      "label": "Comfy Ui"
+    },
+    {
+      "slug": "conditional-image-generation",
+      "label": "Conditional Image Generation"
+    },
+    {
+      "slug": "cross-lingual-transfer",
+      "label": "Cross-Lingual Transfer"
+    },
+    {
+      "slug": "inference-orchestration-system",
+      "label": "Inference Orchestration System"
+    },
+    {
       "slug": "kohya-dreambooth-and-similar",
       "label": "KOHYA Dreambooth and similar"
     },
     {
+      "slug": "laplace-approximation",
+      "label": "Laplace Approximation"
+    },
+    {
+      "slug": "open-generative-ai-tools",
+      "label": "Open Generative AI tools"
+    },
+    {
       "slug": "training-and-fine-tuning",
       "label": "Training and fine tuning"
+    },
+    {
+      "slug": "workflow-json-format",
+      "label": "Workflow JSON Format"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2106.09685"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://huggingface.co/docs/peft/main/developer_guides/lora"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2305.14314"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2402.09353"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://icml.cc/virtual/2024/session/35286"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2405.09673"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://thinkingmachines.ai/blog/lora/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2506.06105"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://pub.sakana.ai/doc-to-lora/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://vllm.ai/blog/2026-02-26-multi-lora"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2604.07173v1"
+    }
+  ]
 }

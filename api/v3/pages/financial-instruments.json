@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Financial instruments are contractual agreements or documents that convey a monetary claim, obligation, or ownership right between parties, encompassing equities, debt securities, derivatives, currencies, and commodities. In contemporary digital finance they extend to programmable on-chain instruments encoded as smart contracts, including decentralised lending protocols, synthetic assets, and tokenised representations of traditional financial claims. Their valuation, transferability, and settlement properties are governed by both legal frameworks and, increasingly, algorithmic rules embedded in blockchain protocols. International Accounting Standard 32 defines them as any contract that gives rise to a financial asset of one entity and a financial liability or equity instrument of another.",
+  "definition": "A financial instrument is a contract that creates a financial asset for one party and a financial liability or equity instrument for another. The category covers cash, shares, bonds, loans, derivatives and currency contracts. Instruments let capital move from savers to users, transfer risk between parties and allow claims on future cash flows to be priced, traded and settled. Law and accounting standards define them, and tokenisation now records some of them on distributed ledgers.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:financial-services",
@@ -58,8 +58,8 @@
         "label": "Clearing and Settlement"
       },
       {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       }
     ],
     "enables": [
@@ -115,8 +115,8 @@
         "label": "Blockchain"
       },
       {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       }
     ],
     "uses": [],
@@ -211,30 +211,26 @@
         "label": "Payment Systems"
       },
       {
-        "id": "urn:ngm:class:token-economics",
-        "label": "Token Economics"
-      },
-      {
         "id": "urn:ngm:class:tokenomics",
         "label": "Tokenomics"
       },
       {
         "id": "urn:ngm:class:edge-computing",
         "label": "Edge Computing"
+      },
+      {
+        "id": "urn:ngm:class:game-engine",
+        "label": "Game Engine"
       }
     ],
     "requires": [
       {
+        "id": "urn:ngm:class:aml-kyc-compliance",
+        "label": "AML KYC Compliance"
+      },
+      {
         "id": "urn:ngm:class:financial-infrastructure",
         "label": "Financial Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:kyc-aml",
-        "label": "KYC/AML"
-      },
-      {
-        "id": "urn:ngm:class:smart-contract",
-        "label": "Smart Contract"
       },
       {
         "id": "urn:ngm:class:depth-sensing",
@@ -255,6 +251,10 @@
       {
         "id": "urn:ngm:class:cognitive-science",
         "label": "Cognitive Science"
+      },
+      {
+        "id": "urn:ngm:class:user-research",
+        "label": "User Research"
       }
     ],
     "enables": [
@@ -353,8 +353,8 @@
         "label": "Cryptography"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       },
       {
         "id": "urn:ngm:class:machine-learning",
@@ -447,8 +447,8 @@
   "wikilinks": [],
   "backlinks": [
     {
-      "slug": "digital-money",
-      "label": "Digital Money"
+      "slug": "digital-currency",
+      "label": "Digital Currency"
     },
     {
       "slug": "foreign-exchange",
@@ -459,5 +459,62 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias32.html"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/dir/2014/65/oj"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-9-financial-instruments/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.congress.gov/bill/111th-congress/house-bill/4173"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2023/1114/oj"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2025/2075/oj/eng"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.sec.gov/files/tm/no-action/dtc-nal-121125.pdf"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.dtcc.com/press-releases/2026/dtcc-tokenization-service-goes-live"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.congress.gov/bill/119th-congress/senate-bill/1582/text/pl"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.fca.org.uk/publication/policy/ps26-7.pdf"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.legislation.gov.uk/ukpga/2025/29"
+    }
+  ]
 }

@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "An Application-Specific Integrated Circuit (ASIC) is a custom integrated circuit designed and fabricated at the transistor and mask level to perform a specific function or narrow set of functions with maximum efficiency, in contrast to general-purpose processors such as CPUs and GPUs that are optimised for programmable flexibility. ASICs achieve superior performance-per-watt and cost efficiency at production volume by eliminating logic not required for the target workload, at the expense of reconfigurability. Design is conducted using hardware description languages (VHDL, SystemVerilog), electronic design automation suites, and a foundry-specific tape-out flow; non-recurring engineering costs at advanced nodes (5nm, 3nm) can exceed tens of millions of pounds, making economic viability contingent on volume or uniquely demanding performance requirements. ASICs are central to cryptocurrency mining, AI inference and training acceleration, high-speed networking switch fabric, signal processing, and consumer electronics where power, cost, and performance constraints demand purpose-built silicon.",
+  "definition": "An application-specific integrated circuit (ASIC) is a chip designed and fabricated for one function or a narrow family of functions, rather than for general programmability. Its logic is fixed at the mask level, so it can deliver higher performance per watt and lower unit cost than a CPU, GPU or FPGA on the workload it targets, at the price of large up-front engineering cost and no ability to change the circuit after manufacture. ASICs underpin AI accelerators, network switches, cryptocurrency miners and the system-on-chip devices in phones.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:hardware",
@@ -54,8 +54,8 @@
         "label": "Hardware Description Language"
       },
       {
-        "id": "urn:ngm:class:foundry",
-        "label": "Semiconductor Foundry"
+        "id": "urn:ngm:class:energy-consumption",
+        "label": "Energy Consumption"
       }
     ],
     "enables": [
@@ -78,6 +78,22 @@
       {
         "id": "urn:ngm:class:high-speed-networking",
         "label": "High-Speed Networking"
+      },
+      {
+        "id": "urn:ngm:class:parallel-processing",
+        "label": "Parallel Processing"
+      },
+      {
+        "id": "urn:ngm:class:digital-signal-processing",
+        "label": "Digital Signal Processing"
+      },
+      {
+        "id": "urn:ngm:class:proof-of-work",
+        "label": "Proof of Work"
+      },
+      {
+        "id": "urn:ngm:class:mining",
+        "label": "Mining"
       }
     ],
     "dependsOn": [
@@ -100,8 +116,12 @@
         "label": "Cryptographic Hashing"
       },
       {
-        "id": "urn:ngm:class:cryptographic-hash-function",
-        "label": "Cryptographic Hashing"
+        "id": "urn:ngm:class:sha-256",
+        "label": "SHA-256"
+      },
+      {
+        "id": "urn:ngm:class:hardware-acceleration",
+        "label": "Hardware Acceleration"
       }
     ],
     "contrastsWith": [
@@ -116,6 +136,10 @@
       {
         "id": "urn:ngm:class:central-processing-unit",
         "label": "Central Processing Unit"
+      },
+      {
+        "id": "urn:ngm:class:gpu",
+        "label": "GPU"
       }
     ],
     "bridgesTo": [
@@ -136,9 +160,30 @@
       {
         "id": "urn:ngm:class:advanced-packaging",
         "label": "Advanced Packaging"
+      },
+      {
+        "id": "urn:ngm:class:cryptographic-hash-function",
+        "label": "Cryptographic Hash Function"
+      },
+      {
+        "id": "urn:ngm:class:sha-256",
+        "label": "SHA-256"
       }
     ],
-    "supports": [],
+    "supports": [
+      {
+        "id": "urn:ngm:class:bitcoin",
+        "label": "Bitcoin"
+      },
+      {
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
+      },
+      {
+        "id": "urn:ngm:class:block-reward",
+        "label": "Block Reward"
+      }
+    ],
     "standardizedBy": [],
     "partOf": [
       {
@@ -148,6 +193,10 @@
       {
         "id": "urn:ngm:class:system-on-chip",
         "label": "System-on-Chip"
+      },
+      {
+        "id": "urn:ngm:class:mining",
+        "label": "Mining"
       }
     ],
     "relatedTo": [
@@ -166,6 +215,18 @@
       {
         "id": "urn:ngm:class:node-shrink",
         "label": "Node Shrink"
+      },
+      {
+        "id": "urn:ngm:class:computer-hardware",
+        "label": "Computer Hardware"
+      },
+      {
+        "id": "urn:ngm:class:mining-hardware",
+        "label": "Mining Hardware"
+      },
+      {
+        "id": "urn:ngm:class:gpu",
+        "label": "GPU"
       }
     ]
   },
@@ -301,8 +362,8 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:semiconductor-fabrication",
-        "label": "Semiconductor Fabrication"
+        "id": "urn:ngm:class:semiconductor-manufacturing",
+        "label": "Semiconductor Manufacturing"
       },
       {
         "id": "urn:ngm:class:supply-chain",
@@ -509,6 +570,10 @@
       "label": "MicroBT"
     },
     {
+      "slug": "processor",
+      "label": "Processor"
+    },
+    {
       "slug": "proof-of-stake-sustainability",
       "label": "Proof Of Stake Sustainability"
     },
@@ -529,5 +594,87 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1704.04760"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://docs.cloud.google.com/tpu/docs/release-notes"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://thenextweb.com/news/google-ironwood-tpu-inference-cloud-next"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.tomshardware.com/tech-industry/semiconductors/custom-ai-asics-examined-from-broadcom-to-mtia"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://techcrunch.com/2025/12/24/nvidia-acquires-ai-chip-challenger-groq-for-20b-report-says/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.tomshardware.com/tech-industry/semiconductors/nvidia-confirms-20-billion-groq-deal-to-bolster-ai-inference-dominance"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.cerebras.ai/chip"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.cerebras.ai/press-release/cerebras-unveils-cs-4-up-to-30-times-faster-than-gpu-based-solutions-3347356"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.broadcom.com/company/news/product-releases/64031"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.broadcom.com/company/news/product-releases/63626"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://support.bitmain.com/hc/en-us/articles/34523540504857-S21-XP-Hyd-Specification"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://www.businesswire.com/news/home/20250805909613/en/UCIe-Consortium-Introduces-3.0-Specification-With-64-GTs-Performance-and-Enhanced-Manageability"
+    },
+    {
+      "id": "13",
+      "rel": "standard",
+      "resource": "https://www.uciexpress.org/specifications"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.tomshardware.com/tech-industry/semiconductors/leading-edge-foundry-roadmaps-for-tsmc-intel-and-samsung-outlining-the-path-to-1-4nm-nodes-and-beyond"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/european-chips-act"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/library/proposal-chips-act-20"
+    }
+  ]
 }

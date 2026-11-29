@@ -4,7 +4,7 @@ type: Class
 title: WebAssembly
 resource: urn:ngm:class:web-assembly
 domain: infrastructure
-description: WebAssembly (Wasm) is a binary instruction format for a stack-based virtual machine, standardised by the W3C, that provides a portable compilation target for high-level languages such as C, C++, Rust, and Go, enabling near-native execution speed inside Web Browser sandboxes and server-side ru...
+description: WebAssembly (Wasm) is a safe, portable, low-level binary instruction format for a stack-based virtual machine, developed under the W3C as a compilation target for languages such as C, C++ and Rust. Modules are validated at load time and run in a memory-safe sandbox with no ambient access to the host, so the same binary can execute at near-native speed in web browsers and in server-side or edge run
 maturity: established
 quality: 0.72
 is-a:
@@ -21,14 +21,10 @@ requires:
   - urn:ngm:class:binary-encoding
   - urn:ngm:class:runtime-environment
   - urn:ngm:class:virtual-machine
-  - urn:ngm:class:virtual-machine
-  - urn:ngm:class:binary-encoding
-  - urn:ngm:class:runtime-environment
 enables:
   - urn:ngm:class:interoperability
   - urn:ngm:class:edge-inference
   - urn:ngm:class:sandboxed-agent-execution
-  - urn:ngm:class:interoperability
   - urn:ngm:class:deterministic-replay
 dependsOn:
   - urn:ngm:class:llvm-compiler-toolchain
@@ -52,12 +48,13 @@ supports:
 partOf:
   - urn:ngm:class:edge-computing
   - urn:ngm:class:vision-claw-agentic-container
-  - urn:ngm:class:edge-computing
 relatedTo:
   - urn:ngm:class:runtime-environment
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:web-browser
+  - urn:ngm:class:compiler
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # WebAssembly
 
-WebAssembly (Wasm) is a binary instruction format for a stack-based virtual machine, standardised by the W3C, that provides a portable compilation target for high-level languages such as C, C++, Rust, and Go, enabling near-native execution speed inside Web Browser sandboxes and server-side ru...
+WebAssembly (Wasm) is a safe, portable, low-level binary instruction format for a stack-based virtual machine, developed under the W3C as a compilation target for languages such as C, C++ and Rust. Modules are validated at load time and run in a memory-safe sandbox with no ambient access to the host, so the same binary can execute at near-native speed in web browsers and in server-side or edge runtimes.

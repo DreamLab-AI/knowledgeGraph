@@ -24,10 +24,6 @@
     {
       "id": "urn:ngm:class:telecollaboration",
       "label": "Telecollaboration"
-    },
-    {
-      "id": "urn:ngm:class:tc-0001-telecollaboration-domain",
-      "label": "TC-0001-telecollaboration-domain"
     }
   ],
   "entityType": "Class",
@@ -37,11 +33,7 @@
     "hasPart": [],
     "requires": [
       {
-        "id": "urn:ngm:class:communication-protocols",
-        "label": "TC-0040-Communication-Protocols"
-      },
-      {
-        "id": "urn:ngm:class:communication-protocols",
+        "id": "urn:ngm:class:communication-protocol",
         "label": "TC-0040-Communication-Protocols"
       }
     ],
@@ -157,10 +149,6 @@
         "label": "Real-Time Protocols"
       },
       {
-        "id": "urn:ngm:class:communication-protocol",
-        "label": "Communication Protocol"
-      },
-      {
         "id": "urn:ngm:class:identity-and-access-management",
         "label": "Identity and Access Management"
       },
@@ -175,6 +163,10 @@
       {
         "id": "urn:ngm:class:collaboration-platform",
         "label": "Collaboration Platform"
+      },
+      {
+        "id": "urn:ngm:class:agile-software-development",
+        "label": "Agile Methodology"
       }
     ],
     "enables": [
@@ -261,8 +253,8 @@
         "label": "Decentralised Autonomous Organisation"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:spatial-computing",
@@ -283,7 +275,7 @@
         "label": "Edge Computing"
       },
       {
-        "id": "urn:ngm:class:conflict-free-replicated-data-type",
+        "id": "urn:ngm:class:crdt",
         "label": "Conflict-Free Replicated Data Type"
       },
       {
@@ -355,8 +347,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -377,6 +369,10 @@
         "label": "Computer-Supported Cooperative Work"
       },
       {
+        "id": "urn:ngm:class:social-presence-theory",
+        "label": "Social Presence Theory"
+      },
+      {
         "id": "urn:ngm:class:groupware",
         "label": "Groupware"
       },
@@ -387,10 +383,6 @@
       {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
-      },
-      {
-        "id": "urn:ngm:class:virtual-collaboration",
-        "label": "Virtual Collaboration"
       }
     ]
   },
@@ -440,7 +432,7 @@
       "label": "TELE-251-smart-contract-coordination"
     },
     {
-      "slug": "tele-252-dao-governance-telecollaboration",
+      "slug": "dao-governance-for-telecollaboration",
       "label": "TELE-252-dao-governance-telecollaboration"
     },
     {

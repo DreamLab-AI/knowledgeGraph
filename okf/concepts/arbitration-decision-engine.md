@@ -13,9 +13,7 @@ is-a:
 requires:
   - urn:ngm:class:blockchain
   - urn:ngm:class:authentication
-  - urn:ngm:class:authentication
   - urn:ngm:class:rule-encoding
-  - urn:ngm:class:blockchain
 enables:
   - urn:ngm:class:self-enforcing-awards
   - urn:ngm:class:decentralized-arbitration

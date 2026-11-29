@@ -3,8 +3,8 @@ okf_version: "0.2"
 type: Class
 title: Behaviour Tree
 resource: urn:ngm:class:behaviour-tree
-domain: ai
-description: A Behaviour Tree (BT) is a hierarchical, directed acyclic graph structure used to model the decision-making logic of autonomous agents, non-player characters (NPCs), and robots. Internal nodes represent control-flow composites — Sequence, Selector, Parallel, and Decorator — while leaf nodes represent atomic Actions or Conditions; execution propagates through the tree and each node returns Success,
+domain: artificial-intelligence
+description: A behaviour tree (BT) is a hierarchical control structure for deciding what an autonomous agent does next. Internal nodes direct the flow of control, and leaf nodes carry out actions or test conditions. The tree is evaluated repeatedly from its root, and every node reports success, failure or running to its parent. Developed in computer-game AI and later analysed formally in robotics, behaviour tr
 maturity: established
 quality: 0.72
 is-a:
@@ -41,6 +41,7 @@ enables:
   - urn:ngm:class:task-execution
   - urn:ngm:class:recovery-behaviour
   - urn:ngm:class:concurrent-task-execution
+  - urn:ngm:class:task-and-motion-planning
 dependsOn:
   - urn:ngm:class:pathfinding-algorithm
   - urn:ngm:class:motion-planning
@@ -70,7 +71,7 @@ bridgesTo:
   - urn:ngm:class:explainable-ai
 uses:
   - urn:ngm:class:pathfinding-algorithm
-  - urn:ngm:class:ai-agents
+  - urn:ngm:class:ai-agent
   - urn:ngm:class:goal-oriented-action-planning
   - urn:ngm:class:blackboard
   - urn:ngm:class:pddl
@@ -94,7 +95,6 @@ relatedTo:
   - urn:ngm:class:nav2
   - urn:ngm:class:intelligent-npc
   - urn:ngm:class:ai-game-agent
-  - urn:ngm:class:automated-planning
   - urn:ngm:class:teleo-reactive-program
   - urn:ngm:class:belief-desire-intention
   - urn:ngm:class:cognitive-architecture
@@ -103,9 +103,10 @@ relatedTo:
   - urn:ngm:class:reinforcement-learning
   - urn:ngm:class:imitation-learning
   - urn:ngm:class:formal-verification
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:robot-control
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T22:00:00Z"}
 ---
 
 # Behaviour Tree
 
-A Behaviour Tree (BT) is a hierarchical, directed acyclic graph structure used to model the decision-making logic of autonomous agents, non-player characters (NPCs), and robots. Internal nodes represent control-flow composites — Sequence, Selector, Parallel, and Decorator — while leaf nodes represent atomic Actions or Conditions; execution propagates through the tree and each node returns Success, Failure, or Running to its parent. Behaviour Trees superseded Finite State Machines (FSMs) in many game and robotics contexts because they offer superior modularity, reusability, and comprehensibility: sub-trees encapsulate coherent behaviours that can be composed without explicit inter-state transition wiring. First popularised in the game-development community circa 2005 and later formalised in robotics frameworks such as BehaviorTree.CPP, BTs are now a standard control architecture in both real-time interactive media and autonomous robotic systems.
+A behaviour tree (BT) is a hierarchical control structure for deciding what an autonomous agent does next. Internal nodes direct the flow of control, and leaf nodes carry out actions or test conditions. The tree is evaluated repeatedly from its root, and every node reports success, failure or running to its parent. Developed in computer-game AI and later analysed formally in robotics, behaviour trees are a modular alternative to finite state machines for non-player characters, robots and, more recently, language-model agents.

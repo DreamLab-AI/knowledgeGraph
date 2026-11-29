@@ -47,8 +47,8 @@
         "label": "Privacy Preserving ML"
       },
       {
-        "id": "urn:ngm:class:collaborative-systems-modality-learning",
-        "label": "Collaborative Learning"
+        "id": "urn:ngm:class:collective-learning",
+        "label": "Collective Learning"
       },
       {
         "id": "urn:ngm:class:data-sovereignty",
@@ -138,8 +138,8 @@
         "label": "Distributed Learning"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:transfer-learning",
@@ -258,10 +258,6 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
       },
@@ -345,8 +341,8 @@
       "label": "BlockchainNetwork"
     },
     {
-      "slug": "collaborative-learning",
-      "label": "CollaborativeLearning"
+      "slug": "collective-learning",
+      "label": "Collective Learning"
     },
     {
       "slug": "consensus-protocol",
@@ -463,6 +459,10 @@
       "label": "Distributed Decision Making"
     },
     {
+      "slug": "distribution-shift",
+      "label": "Distribution Shift"
+    },
+    {
       "slug": "edge-computing",
       "label": "Edge Computing"
     },
@@ -519,8 +519,12 @@
       "label": "Real-time Translation"
     },
     {
-      "slug": "variational-autoencoders",
-      "label": "Variational Autoencoders"
+      "slug": "spam-filtering",
+      "label": "Spam Filtering"
+    },
+    {
+      "slug": "variational-autoencoder",
+      "label": "Variational Autoencoder"
     },
     {
       "slug": "ai-core-concepts",

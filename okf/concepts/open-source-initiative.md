@@ -8,7 +8,7 @@ description: The Open Source Initiative is a non-profit organisation that stewar
 maturity: established
 quality: 0.62
 is-a:
-  - urn:ngm:class:standards-organization
+  - urn:ngm:class:standards-body
 enables:
   - urn:ngm:class:open-source-licence
   - urn:ngm:class:licensing

@@ -3,8 +3,8 @@ okf_version: "0.2"
 type: Class
 title: Synthetic Data Generation
 resource: urn:ngm:class:synthetic-data-generation
-domain: ai
-description: Synthetic Data Generation is the process of algorithmically producing artificial datasets that statistically mirror real-world distributions without exposing sensitive personal information. Techniques include generative adversarial networks, diffusion models, physics simulation, and rule-based sampling, enabling model training where real data is scarce, private, or costly to label.
+domain: artificial-intelligence
+description: Synthetic data generation is the production of artificial datasets by a purpose-built model or algorithm, such as a statistical sampler, a deep generative model or a simulator, so that the output can stand in for real data in training, testing, analysis or sharing. It is used where real data is scarce, costly to label, legally restricted or too sensitive to release, and its value depends on how cl
 maturity: established
 quality: 0.72
 is-a:
@@ -27,6 +27,8 @@ contrastsWith:
 bridgesTo:
   - urn:ngm:class:privacy-law
   - urn:ngm:class:digital-twin
+  - urn:ngm:class:robotics-simulation
+  - urn:ngm:class:sim-to-real-transfer
 uses:
   - urn:ngm:class:generative-model
   - urn:ngm:class:diffusion-model
@@ -34,6 +36,8 @@ uses:
   - urn:ngm:class:simulation
   - urn:ngm:class:data-pipeline
   - urn:ngm:class:variational-autoencoder
+  - urn:ngm:class:large-language-model
+  - urn:ngm:class:domain-randomisation
 supports:
   - urn:ngm:class:ai-safety
   - urn:ngm:class:regulatory-compliance
@@ -42,9 +46,12 @@ relatedTo:
   - urn:ngm:class:differential-privacy
   - urn:ngm:class:deep-generative-model
   - urn:ngm:class:transfer-learning
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:model-collapse
+  - urn:ngm:class:anonymisation
+  - urn:ngm:class:knowledge-distillation
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T15:45:00Z"}
 ---
 
 # Synthetic Data Generation
 
-Synthetic Data Generation is the process of algorithmically producing artificial datasets that statistically mirror real-world distributions without exposing sensitive personal information. Techniques include generative adversarial networks, diffusion models, physics simulation, and rule-based sampling, enabling model training where real data is scarce, private, or costly to label.
+Synthetic data generation is the production of artificial datasets by a purpose-built model or algorithm, such as a statistical sampler, a deep generative model or a simulator, so that the output can stand in for real data in training, testing, analysis or sharing. It is used where real data is scarce, costly to label, legally restricted or too sensitive to release, and its value depends on how closely the synthetic records preserve the properties that matter while disclosing nothing about real individuals.

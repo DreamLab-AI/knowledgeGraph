@@ -9,21 +9,21 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "RGB and Client-Side Validation (CSV) is a Bitcoin-native Layer 3 smart contract system and cryptographic architecture invented by Dr. Peter Todd (foundational client-side validation theory, 2016\u20132019) and brought to production implementation by Dr.",
+  "definition": "RGB is a smart-contract and asset-issuance system for Bitcoin and the Lightning Network built on client-side validation, in which contract state and history are kept and checked off-chain by the parties concerned, while the blockchain supplies only a tamper-evident commitment that each piece of state can be advanced once. The approach descends from Peter Todd's single-use seal work and was developed by the LNP/BP Standards Association.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:bc-protocol-and-consensus",
       "label": "Protocol and Consensus"
     },
     {
-      "id": "urn:ngm:class:client-side-validation-theory",
-      "label": "Client-Side Validation Theory"
+      "id": "urn:ngm:class:client-side-validation",
+      "label": "Client-Side Validation"
     },
     {
       "id": "urn:ngm:class:network-component",
@@ -34,8 +34,8 @@
       "label": "Bitcoin Proof-of-Work Protocol"
     },
     {
-      "id": "urn:ngm:class:smart-contracts",
-      "label": "Smart Contracts"
+      "id": "urn:ngm:class:smart-contract",
+      "label": "Smart Contract"
     },
     {
       "id": "urn:ngm:class:layer-3",
@@ -122,10 +122,6 @@
       {
         "id": "urn:ngm:class:tapret-commitment",
         "label": "Tapret Commitment"
-      },
-      {
-        "id": "urn:ngm:class:opret-commitment",
-        "label": "OpRet Commitment"
       }
     ],
     "requires": [
@@ -196,10 +192,6 @@
         "label": "DAO Governance"
       },
       {
-        "id": "urn:ngm:class:bitcoin-native-defi",
-        "label": "Bitcoin-Native DeFi"
-      },
-      {
         "id": "urn:ngm:class:atomic-swap",
         "label": "Atomic Swaps"
       },
@@ -234,14 +226,18 @@
         "label": "Merkle Tree Commitments"
       },
       {
-        "id": "urn:ngm:class:schnorr-signatures",
-        "label": "Schnorr Signatures"
+        "id": "urn:ngm:class:schnorr-signature",
+        "label": "Schnorr Signature"
+      },
+      {
+        "id": "urn:ngm:class:bitcoin",
+        "label": "Bitcoin"
       }
     ],
     "implements": [
       {
-        "id": "urn:ngm:class:client-side-validation-theory",
-        "label": "Client-Side Validation Theory"
+        "id": "urn:ngm:class:client-side-validation",
+        "label": "Client-Side Validation"
       },
       {
         "id": "urn:ngm:class:deterministic-bitcoin-commitment",
@@ -290,8 +286,8 @@
         "label": "Liquid Network"
       },
       {
-        "id": "urn:ngm:class:evm",
-        "label": "EVM"
+        "id": "urn:ngm:class:ethereum-smart-contract-platform-virtual-machine",
+        "label": "Ethereum Virtual Machine"
       },
       {
         "id": "urn:ngm:class:colored-coins",
@@ -337,20 +333,8 @@
         "label": "OpRet"
       },
       {
-        "id": "urn:ngm:class:pedersen-commitments",
-        "label": "Pedersen Commitments"
-      },
-      {
-        "id": "urn:ngm:class:stark",
-        "label": "STARK Proofs"
-      },
-      {
         "id": "urn:ngm:class:zk-aluvm",
         "label": "zk-AluVM"
-      },
-      {
-        "id": "urn:ngm:class:hash-time-locked-contracts",
-        "label": "Hash Time-Locked Contracts"
       }
     ],
     "supports": [
@@ -373,14 +357,6 @@
       {
         "id": "urn:ngm:class:bitcoin-layer-3-ecosystem",
         "label": "Bitcoin Layer 3 Ecosystem"
-      },
-      {
-        "id": "urn:ngm:class:privacy-preserving",
-        "label": "Privacy-Preserving Transactions"
-      },
-      {
-        "id": "urn:ngm:class:decentralised-exchange",
-        "label": "Decentralised Exchange"
       },
       {
         "id": "urn:ngm:class:micropayment-infrastructure",
@@ -409,32 +385,12 @@
         "label": "Strict Types Specification"
       },
       {
-        "id": "urn:ngm:class:lnp-bp-standards-association",
-        "label": "LNP/BP Standards"
-      },
-      {
         "id": "urn:ngm:class:rgb-wg-github",
         "label": "RGB-WG GitHub"
       },
       {
-        "id": "urn:ngm:class:rgb-protocol",
-        "label": "RGB Specification"
-      },
-      {
-        "id": "urn:ngm:class:rgb",
-        "label": "RGB Blackpaper"
-      },
-      {
         "id": "urn:ngm:class:iacr-eprint-2025-1400",
         "label": "IACR ePrint 2025/1400"
-      },
-      {
-        "id": "urn:ngm:class:alu-vm",
-        "label": "AluVM Specification"
-      },
-      {
-        "id": "urn:ngm:class:strict-types",
-        "label": "Strict Types Specification"
       }
     ],
     "partOf": [],
@@ -466,10 +422,6 @@
       {
         "id": "urn:ngm:class:kaleidoswap",
         "label": "Kaleidoswap"
-      },
-      {
-        "id": "urn:ngm:class:usdt",
-        "label": "Tether USDT"
       },
       {
         "id": "urn:ngm:class:rgb-working-group",
@@ -507,14 +459,19 @@
       "slug": "cryptocurrency"
     },
     {
+      "id": "urn:ngm:class:data-integrity",
+      "label": "Data Integrity",
+      "slug": "data-integrity"
+    },
+    {
       "id": "urn:ngm:class:dc-protocol-and-infra",
       "label": "Protocol and Infrastructure",
       "slug": "dc-protocol-and-infra"
     },
     {
-      "id": "urn:ngm:class:distributed-computing",
-      "label": "Distributed Computing",
-      "slug": "distributed-computing"
+      "id": "urn:ngm:class:digital-agreement",
+      "label": "Digital Agreement",
+      "slug": "digital-agreement"
     },
     {
       "id": "urn:ngm:class:distributed-data-structure",
@@ -522,9 +479,24 @@
       "slug": "distributed-data-structure"
     },
     {
+      "id": "urn:ngm:class:distributed-system",
+      "label": "Distributed System",
+      "slug": "distributed-system"
+    },
+    {
+      "id": "urn:ngm:class:executable-code",
+      "label": "Executable Code",
+      "slug": "executable-code"
+    },
+    {
       "id": "urn:ngm:class:network-architecture",
       "label": "Network Architecture",
       "slug": "network-architecture"
+    },
+    {
+      "id": "urn:ngm:class:protocol",
+      "label": "Protocol",
+      "slug": "protocol"
     },
     {
       "id": "urn:ngm:class:ai-model-architecture",
@@ -542,24 +514,14 @@
       "slug": "bearer-instrument"
     },
     {
-      "id": "urn:ngm:class:blockchain-technology",
-      "label": "Blockchain Technology",
-      "slug": "blockchain-technology"
-    },
-    {
-      "id": "urn:ngm:class:concurrent-computing",
-      "label": "Concurrent Computing",
-      "slug": "concurrent-computing"
-    },
-    {
-      "id": "urn:ngm:class:coordination-systems",
-      "label": "Coordination Systems",
-      "slug": "coordination-systems"
-    },
-    {
       "id": "urn:ngm:class:cryptoasset",
       "label": "Cryptoasset",
       "slug": "cryptoasset"
+    },
+    {
+      "id": "urn:ngm:class:data-quality",
+      "label": "Data Quality",
+      "slug": "data-quality"
     },
     {
       "id": "urn:ngm:class:digital-asset",
@@ -572,6 +534,11 @@
       "slug": "distributed-collaboration"
     },
     {
+      "id": "urn:ngm:class:distributed-ledger",
+      "label": "Distributed Ledger",
+      "slug": "distributed-ledger"
+    },
+    {
       "id": "urn:ngm:class:distributed-ledger-native-token",
       "label": "Distributed Ledger Native Token",
       "slug": "distributed-ledger-native-token"
@@ -582,14 +549,9 @@
       "slug": "infra-computing-and-cloud"
     },
     {
-      "id": "urn:ngm:class:infra-network-and-comms",
-      "label": "Network and Communication",
-      "slug": "infra-network-and-comms"
-    },
-    {
-      "id": "urn:ngm:class:networked-systems",
-      "label": "Networked Systems",
-      "slug": "networked-systems"
+      "id": "urn:ngm:class:open-standard",
+      "label": "Open Standard",
+      "slug": "open-standard"
     },
     {
       "id": "urn:ngm:class:permissionless-asset",
@@ -602,6 +564,11 @@
       "slug": "ai-research-area"
     },
     {
+      "id": "urn:ngm:class:append-only-log",
+      "label": "Append-Only Log",
+      "slug": "append-only-log"
+    },
+    {
       "id": "urn:ngm:class:artificial-intelligence",
       "label": "Artificial Intelligence",
       "slug": "artificial-intelligence"
@@ -612,9 +579,14 @@
       "slug": "cat-ai-infrastructure"
     },
     {
-      "id": "urn:ngm:class:distributed-ledger-technology",
-      "label": "Distributed Ledger Technology",
-      "slug": "distributed-ledger-technology"
+      "id": "urn:ngm:class:data-management",
+      "label": "Data Management",
+      "slug": "data-management"
+    },
+    {
+      "id": "urn:ngm:class:data-structure",
+      "label": "Data Structure",
+      "slug": "data-structure"
     },
     {
       "id": "urn:ngm:class:infrastructure",
@@ -622,14 +594,104 @@
       "slug": "infrastructure"
     },
     {
-      "id": "urn:ngm:class:distributed-systems",
-      "label": "Distributed Systems",
-      "slug": "distributed-systems"
+      "id": "urn:ngm:class:multi-party-database",
+      "label": "Multi-Party Database",
+      "slug": "multi-party-database"
     },
     {
-      "id": "urn:ngm:class:digital-infrastructure",
-      "label": "Digital Infrastructure",
-      "slug": "digital-infrastructure"
+      "id": "urn:ngm:class:sc-standards-and-interop",
+      "label": "Standards and Interoperability",
+      "slug": "sc-standards-and-interop"
+    },
+    {
+      "id": "urn:ngm:class:state-machine-replication",
+      "label": "State Machine Replication",
+      "slug": "state-machine-replication"
+    },
+    {
+      "id": "urn:ngm:class:technical-standard",
+      "label": "Technical Standard",
+      "slug": "technical-standard"
+    },
+    {
+      "id": "urn:ngm:class:distributed-computing",
+      "label": "Distributed Computing",
+      "slug": "distributed-computing"
+    },
+    {
+      "id": "urn:ngm:class:infra-data-management",
+      "label": "Data Management (Infrastructure)",
+      "slug": "infra-data-management"
+    },
+    {
+      "id": "urn:ngm:class:infra-legal-and-regulatory",
+      "label": "Legal and Regulatory",
+      "slug": "infra-legal-and-regulatory"
+    },
+    {
+      "id": "urn:ngm:class:software-engineering",
+      "label": "Software Engineering",
+      "slug": "software-engineering"
+    },
+    {
+      "id": "urn:ngm:class:spatial-computing",
+      "label": "Spatial Computing",
+      "slug": "spatial-computing"
+    },
+    {
+      "id": "urn:ngm:class:specification",
+      "label": "Specification",
+      "slug": "specification"
+    },
+    {
+      "id": "urn:ngm:class:computer-science",
+      "label": "Computer Science",
+      "slug": "computer-science"
+    },
+    {
+      "id": "urn:ngm:class:concurrent-computing",
+      "label": "Concurrent Computing",
+      "slug": "concurrent-computing"
+    },
+    {
+      "id": "urn:ngm:class:coordination-systems",
+      "label": "Coordination Systems",
+      "slug": "coordination-systems"
+    },
+    {
+      "id": "urn:ngm:class:human-computer-interaction",
+      "label": "Human Computer Interaction",
+      "slug": "human-computer-interaction"
+    },
+    {
+      "id": "urn:ngm:class:infra-network-and-comms",
+      "label": "Network and Communication",
+      "slug": "infra-network-and-comms"
+    },
+    {
+      "id": "urn:ngm:class:infra-software-engineering",
+      "label": "Software Engineering (Infrastructure)",
+      "slug": "infra-software-engineering"
+    },
+    {
+      "id": "urn:ngm:class:networked-systems",
+      "label": "Networked Systems",
+      "slug": "networked-systems"
+    },
+    {
+      "id": "urn:ngm:class:technical-documentation",
+      "label": "Technical Documentation",
+      "slug": "technical-documentation"
+    },
+    {
+      "id": "urn:ngm:class:documentation",
+      "label": "Documentation",
+      "slug": "documentation"
+    },
+    {
+      "id": "urn:ngm:class:data",
+      "label": "Data",
+      "slug": "data"
     }
   ],
   "inheritedRelations": {
@@ -673,8 +735,16 @@
         "label": "Blockchain"
       },
       {
+        "id": "urn:ngm:class:blockchain-consensus",
+        "label": "Blockchain Consensus"
+      },
+      {
         "id": "urn:ngm:class:blockchain-oracle",
         "label": "Blockchain Oracle"
+      },
+      {
+        "id": "urn:ngm:class:compiler",
+        "label": "Compiler"
       },
       {
         "id": "urn:ngm:class:consensus-mechanism",
@@ -689,26 +759,34 @@
         "label": "Digital Signature"
       },
       {
-        "id": "urn:ngm:class:public-key-cryptography",
-        "label": "Public Key Cryptography"
-      },
-      {
-        "id": "urn:ngm:class:distributed-consensus",
-        "label": "Distributed Consensus"
-      },
-      {
-        "id": "urn:ngm:class:peer-to-peer-network",
-        "label": "Peer-to-Peer Network"
+        "id": "urn:ngm:class:gas",
+        "label": "Gas"
       }
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       },
       {
         "id": "urn:ngm:class:immutability",
         "label": "Immutability"
+      },
+      {
+        "id": "urn:ngm:class:block-trails",
+        "label": "Block Trails"
+      },
+      {
+        "id": "urn:ngm:class:rgb-protocol",
+        "label": "RGB Protocol"
+      },
+      {
+        "id": "urn:ngm:class:web-contracts",
+        "label": "Web Contracts"
+      },
+      {
+        "id": "urn:ngm:class:zero-knowledge-proof",
+        "label": "Zero-Knowledge Proof"
       },
       {
         "id": "urn:ngm:class:block-propagation",
@@ -717,25 +795,25 @@
       {
         "id": "urn:ngm:class:consensus-mechanism",
         "label": "Consensus Mechanism"
-      },
-      {
-        "id": "urn:ngm:class:content-delivery-network",
-        "label": "Content Delivery Network"
-      },
-      {
-        "id": "urn:ngm:class:distributed-system",
-        "label": "Distributed System"
-      },
-      {
-        "id": "urn:ngm:class:edge-computing",
-        "label": "Edge Computing"
-      },
-      {
-        "id": "urn:ngm:class:internet-of-things",
-        "label": "Internet of Things"
       }
     ],
     "dependsOn": [
+      {
+        "id": "urn:ngm:class:bitcoin-proof-of-work-protocol-network",
+        "label": "Bitcoin Network"
+      },
+      {
+        "id": "urn:ngm:class:consensus-algorithm",
+        "label": "Consensus Algorithm"
+      },
+      {
+        "id": "urn:ngm:class:cryptographic-proof",
+        "label": "Cryptographic Proof"
+      },
+      {
+        "id": "urn:ngm:class:ecdsa",
+        "label": "ECDSA Signature"
+      },
       {
         "id": "urn:ngm:class:ethereum",
         "label": "Ethereum"
@@ -745,62 +823,46 @@
         "label": "Ethereum Virtual Machine"
       },
       {
-        "id": "urn:ngm:class:layer-1",
-        "label": "Layer 1"
-      },
-      {
-        "id": "urn:ngm:class:distributed-ledger",
-        "label": "Distributed Ledger"
+        "id": "urn:ngm:class:formal-verification",
+        "label": "Formal Verification"
       },
       {
         "id": "urn:ngm:class:merkle-tree",
         "label": "Merkle Tree"
-      },
-      {
-        "id": "urn:ngm:class:elliptic-curve-cryptography",
-        "label": "Elliptic Curve Cryptography"
-      },
-      {
-        "id": "urn:ngm:class:internet",
-        "label": "Internet"
-      },
-      {
-        "id": "urn:ngm:class:mining-hardware",
-        "label": "Mining Hardware"
       }
     ],
     "implements": [
       {
+        "id": "urn:ngm:class:eip-2535-diamond",
+        "label": "EIP-2535 Diamond"
+      },
+      {
+        "id": "urn:ngm:class:erc-1967-proxy",
+        "label": "ERC-1967 Proxy"
+      },
+      {
+        "id": "urn:ngm:class:erc-20",
+        "label": "ERC-20"
+      },
+      {
+        "id": "urn:ngm:class:erc-4337",
+        "label": "ERC-4337"
+      },
+      {
+        "id": "urn:ngm:class:erc-4337-account-abstraction",
+        "label": "ERC-4337 Account Abstraction"
+      },
+      {
+        "id": "urn:ngm:class:erc-721",
+        "label": "ERC-721"
+      },
+      {
+        "id": "urn:ngm:class:open-zeppelin",
+        "label": "OpenZeppelin Standards"
+      },
+      {
         "id": "urn:ngm:class:token-standard",
         "label": "ERC Token Standard"
-      },
-      {
-        "id": "urn:ngm:class:custom-execution-environment",
-        "label": "Custom Execution Environment"
-      },
-      {
-        "id": "urn:ngm:class:cryptographic-ownership",
-        "label": "Cryptographic Ownership"
-      },
-      {
-        "id": "urn:ngm:class:double-spend-prevention",
-        "label": "Double-Spending Prevention"
-      },
-      {
-        "id": "urn:ngm:class:emission-schedule",
-        "label": "Predictable Issuance Schedule"
-      },
-      {
-        "id": "urn:ngm:class:hard-money",
-        "label": "Hard Money Property"
-      },
-      {
-        "id": "urn:ngm:class:trustless-settlement",
-        "label": "Trustless Settlement"
-      },
-      {
-        "id": "urn:ngm:class:actor-model",
-        "label": "Actor Model"
       }
     ],
     "contrastsWith": [
@@ -813,28 +875,28 @@
         "label": "Bitcoin Centralisation Risks"
       },
       {
+        "id": "urn:ngm:class:centralised-database",
+        "label": "Centralised Database"
+      },
+      {
+        "id": "urn:ngm:class:custodial-service",
+        "label": "Custodial Service"
+      },
+      {
+        "id": "urn:ngm:class:legal-framework",
+        "label": "Legal Framework"
+      },
+      {
+        "id": "urn:ngm:class:traditional-contract",
+        "label": "Traditional Contract"
+      },
+      {
+        "id": "urn:ngm:class:trusted-third-party",
+        "label": "Trusted Third Party"
+      },
+      {
         "id": "urn:ngm:class:general-purpose-smart-contract-platform",
         "label": "General-Purpose Smart Contract Platform"
-      },
-      {
-        "id": "urn:ngm:class:account-model",
-        "label": "Account-Based Model"
-      },
-      {
-        "id": "urn:ngm:class:decentralized-finance-de-fi",
-        "label": "Decentralized Finance (DeFi)"
-      },
-      {
-        "id": "urn:ngm:class:bank-deposit",
-        "label": "Bank Deposit"
-      },
-      {
-        "id": "urn:ngm:class:central-bank-digital-currency",
-        "label": "Central Bank Digital Currency"
-      },
-      {
-        "id": "urn:ngm:class:fiat-currency",
-        "label": "Fiat Currency"
       }
     ],
     "bridgesTo": [
@@ -863,8 +925,8 @@
         "label": "Virtual Economy"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:ai-energy-optimisation",
@@ -872,6 +934,22 @@
       }
     ],
     "uses": [
+      {
+        "id": "urn:ngm:class:cryptographic-commitment",
+        "label": "Cryptographic Commitment"
+      },
+      {
+        "id": "urn:ngm:class:cryptographic-proof",
+        "label": "Cryptographic Proof"
+      },
+      {
+        "id": "urn:ngm:class:json-data-interchange-format-schema",
+        "label": "JSON Schema"
+      },
+      {
+        "id": "urn:ngm:class:utxo",
+        "label": "Bitcoin UTXO"
+      },
       {
         "id": "urn:ngm:class:communication-protocol",
         "label": "Communication Protocol"
@@ -887,59 +965,67 @@
       {
         "id": "urn:ngm:class:consensus-mechanism",
         "label": "Consensus Mechanism"
-      },
-      {
-        "id": "urn:ngm:class:cryptography",
-        "label": "Cryptography"
-      },
-      {
-        "id": "urn:ngm:class:cryptographic-hash-function",
-        "label": "Cryptographic Hash Function"
-      },
-      {
-        "id": "urn:ngm:class:digital-signature",
-        "label": "Digital Signature"
-      },
-      {
-        "id": "urn:ngm:class:formal-verification",
-        "label": "Formal Verification"
       }
     ],
     "supports": [
       {
-        "id": "urn:ngm:class:parametric-insurance",
-        "label": "Parametric Insurance"
+        "id": "urn:ngm:class:privacy-preserving-computation",
+        "label": "Privacy-Preserving Computation"
       },
       {
-        "id": "urn:ngm:class:supply-chain-automation",
-        "label": "Supply Chain Automation"
+        "id": "urn:ngm:class:blockchain-interoperability",
+        "label": "Blockchain Interoperability"
+      },
+      {
+        "id": "urn:ngm:class:carbon-credit-tracking",
+        "label": "Carbon Credit Tracking"
+      },
+      {
+        "id": "urn:ngm:class:cold-chain-monitoring",
+        "label": "Cold Chain Monitoring"
       },
       {
         "id": "urn:ngm:class:decentralised-finance",
-        "label": "Decentralised Finance"
+        "label": "DeFi"
       },
       {
-        "id": "urn:ngm:class:depin",
-        "label": "DePIN"
+        "id": "urn:ngm:class:identity-management",
+        "label": "Identity Management"
       },
       {
-        "id": "urn:ngm:class:neural-network-text-tokenisation",
-        "label": "Neural Network Text Tokenisation"
+        "id": "urn:ngm:class:insurance-automation",
+        "label": "Insurance Automation"
       },
       {
-        "id": "urn:ngm:class:non-fungible-token",
-        "label": "Non-Fungible Token"
-      },
-      {
-        "id": "urn:ngm:class:smart-contract",
-        "label": "Smart Contract"
-      },
-      {
-        "id": "urn:ngm:class:stablecoin",
-        "label": "Stablecoin"
+        "id": "urn:ngm:class:nft",
+        "label": "NFT"
       }
     ],
     "standardizedBy": [
+      {
+        "id": "urn:ngm:class:eip-process",
+        "label": "EIP Process"
+      },
+      {
+        "id": "urn:ngm:class:erc-standards",
+        "label": "ERC Standards"
+      },
+      {
+        "id": "urn:ngm:class:ethereum-smart-contract-platform-foundation",
+        "label": "Ethereum Foundation"
+      },
+      {
+        "id": "urn:ngm:class:open-zeppelin",
+        "label": "OpenZeppelin"
+      },
+      {
+        "id": "urn:ngm:class:w3-c-did",
+        "label": "W3C DID Spec"
+      },
+      {
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
+      },
       {
         "id": "urn:ngm:class:bitcoin-proof-of-work-protocol-improvement-proposals",
         "label": "Bitcoin Improvement Proposals"
@@ -947,30 +1033,6 @@
       {
         "id": "urn:ngm:class:ethereum",
         "label": "Ethereum Request for Comments"
-      },
-      {
-        "id": "urn:ngm:class:fasb-asu-2023-08",
-        "label": "FASB ASU 2023-08"
-      },
-      {
-        "id": "urn:ngm:class:fatf-travel-rule",
-        "label": "FATF Travel Rule"
-      },
-      {
-        "id": "urn:ngm:class:fca-cryptoasset-promotions-regime-ps23-6",
-        "label": "FCA Cryptoasset Promotions Regime PS23-6"
-      },
-      {
-        "id": "urn:ngm:class:iso-24165",
-        "label": "ISO 24165 Digital Token Identifier"
-      },
-      {
-        "id": "urn:ngm:class:mi-ca-regulation",
-        "label": "MiCA Regulation"
-      },
-      {
-        "id": "urn:ngm:class:apache-software-foundation",
-        "label": "Apache Software Foundation"
       }
     ],
     "partOf": [
@@ -995,8 +1057,8 @@
         "label": "Decentralised Application"
       },
       {
-        "id": "urn:ngm:class:decentralized-finance-de-fi",
-        "label": "Decentralized Finance (DeFi)"
+        "id": "urn:ngm:class:decentralised-finance",
+        "label": "Decentralised Finance"
       },
       {
         "id": "urn:ngm:class:layer2",
@@ -1021,24 +1083,24 @@
         "label": "Blockchain Scalability"
       },
       {
+        "id": "urn:ngm:class:bc-protocol-and-consensus",
+        "label": "Protocol and Consensus"
+      },
+      {
+        "id": "urn:ngm:class:layer2",
+        "label": "Layer 2"
+      },
+      {
+        "id": "urn:ngm:class:taproot-assets",
+        "label": "Taproot Assets"
+      },
+      {
+        "id": "urn:ngm:class:zero-knowledge",
+        "label": "Zero Knowledge"
+      },
+      {
         "id": "urn:ngm:class:blockchain-entity",
         "label": "Blockchain Entity"
-      },
-      {
-        "id": "urn:ngm:class:blockchain-network",
-        "label": "Blockchain Network"
-      },
-      {
-        "id": "urn:ngm:class:blockchain-protocol",
-        "label": "Blockchain Protocol"
-      },
-      {
-        "id": "urn:ngm:class:cybersecurity",
-        "label": "Cybersecurity"
-      },
-      {
-        "id": "urn:ngm:class:digital-infrastructure",
-        "label": "Digital Infrastructure"
       }
     ]
   },
@@ -1104,10 +1166,6 @@
       "label": "BitcoinDomain"
     },
     {
-      "slug": "bitcoin-domain",
-      "label": "Bitcoin Domain"
-    },
-    {
       "slug": "bitcoin-layer-3-ecosystem",
       "label": "Bitcoin Layer 3 Ecosystem"
     },
@@ -1148,22 +1206,6 @@
       "label": "client-side validation"
     },
     {
-      "slug": "client-side-validation",
-      "label": "Client-side validation"
-    },
-    {
-      "slug": "client-side-validation",
-      "label": "client-side validation"
-    },
-    {
-      "slug": "client-side-validation-theory",
-      "label": "Client-Side Validation Theory"
-    },
-    {
-      "slug": "client-side-validation-theory",
-      "label": "Client-Side Validation Theory"
-    },
-    {
       "slug": "colored-coins",
       "label": "Colored Coins"
     },
@@ -1184,10 +1226,6 @@
       "label": "consignment"
     },
     {
-      "slug": "consignment",
-      "label": "Consignment"
-    },
-    {
       "slug": "consignment-protocol",
       "label": "Consignment Protocol"
     },
@@ -1200,16 +1238,8 @@
       "label": "contract schema"
     },
     {
-      "slug": "contract-schema",
-      "label": "Contract Schema"
-    },
-    {
       "slug": "contract-state",
       "label": "contract state"
-    },
-    {
-      "slug": "contract-state",
-      "label": "Contract state"
     },
     {
       "slug": "contractum-language",
@@ -1236,10 +1266,6 @@
       "label": "decentralised exchange"
     },
     {
-      "slug": "decentralised-exchange",
-      "label": "Decentralised Exchange"
-    },
-    {
       "slug": "decentralised-identity",
       "label": "Decentralised Identity"
     },
@@ -1254,10 +1280,6 @@
     {
       "slug": "deterministic-commitment-scheme",
       "label": "Deterministic Commitment Scheme"
-    },
-    {
-      "slug": "dex",
-      "label": "DEX"
     },
     {
       "slug": "diba-inc",
@@ -1280,7 +1302,7 @@
       "label": "Ethereum Smart Contracts"
     },
     {
-      "slug": "evm",
+      "slug": "ethereum-virtual-machine",
       "label": "EVM"
     },
     {
@@ -1296,10 +1318,6 @@
       "label": "global state"
     },
     {
-      "slug": "global-state",
-      "label": "Global State"
-    },
-    {
       "slug": "hash-time-locked-contracts",
       "label": "Hash Time-Locked Contracts"
     },
@@ -1308,7 +1326,7 @@
       "label": "Hexa Wallet"
     },
     {
-      "slug": "htlc",
+      "slug": "hash-time-locked-contract",
       "label": "HTLC"
     },
     {
@@ -1322,10 +1340,6 @@
     {
       "slug": "l402",
       "label": "L402"
-    },
-    {
-      "slug": "l402-protocol",
-      "label": "L402 Protocol"
     },
     {
       "slug": "layer-1-bitcoin",
@@ -1424,20 +1438,12 @@
       "label": "NFT Issuance"
     },
     {
-      "slug": "non-fungible-token",
-      "label": "non-fungible token"
-    },
-    {
       "slug": "nostr",
       "label": "Nostr"
     },
     {
       "slug": "off-chain-protocol",
       "label": "Off-Chain Protocol"
-    },
-    {
-      "slug": "off-chain-protocol",
-      "label": "off-chain protocol"
     },
     {
       "slug": "off-chain-state-storage",
@@ -1458,10 +1464,6 @@
     {
       "slug": "owned-state",
       "label": "owned state"
-    },
-    {
-      "slug": "owned-state",
-      "label": "Owned State"
     },
     {
       "slug": "pandora",
@@ -1556,10 +1558,6 @@
       "label": "RGB stash"
     },
     {
-      "slug": "rgb-stash",
-      "label": "RGB Stash"
-    },
-    {
       "slug": "rgb-token",
       "label": "RGB token"
     },
@@ -1628,20 +1626,12 @@
       "label": "schema"
     },
     {
-      "slug": "schema",
-      "label": "Schema"
-    },
-    {
       "slug": "schema-1",
       "label": "Schema 1"
     },
     {
       "slug": "schema-1-standard",
       "label": "Schema 1 Standard"
-    },
-    {
-      "slug": "schnorr-signatures",
-      "label": "Schnorr Signatures"
     },
     {
       "slug": "schnorr-signatures",
@@ -1658,14 +1648,6 @@
     {
       "slug": "single-use-seals",
       "label": "single-use seals"
-    },
-    {
-      "slug": "single-use-seals",
-      "label": "Single-Use Seals"
-    },
-    {
-      "slug": "single-use-seals",
-      "label": "Single-use seals"
     },
     {
       "slug": "smart-contract-domain",
@@ -1788,10 +1770,6 @@
       "label": "blockchain"
     },
     {
-      "slug": "blockchain",
-      "label": "BlockchainDomain"
-    },
-    {
       "slug": "chat-gpt",
       "label": "ChatGPT"
     },
@@ -1906,5 +1884,97 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://bitcoinops.org/en/topics/client-side-validation/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://github.com/RGB-Tools/client_side_validation/blob/static/single_use_seals/README.md"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://docs.lightning.engineering/the-lightning-network/taproot-assets"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://docs.lightning.engineering/the-lightning-network/taproot-assets/taproot-assets-protocol"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://docs.lightning.engineering/lightning-network-tools/taproot-assets/universes"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://petertodd.org/2016/closed-seal-sets-and-truth-lists-for-privacy"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://petertodd.org/2017/scalable-single-use-seal-asset-transfer"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://mirror.b10c.me/lists/bitcoindev/ZH4k0Zv6r2wgHqr5@petertodd.org/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.iacr.org/news/index.php?next=26355"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://dblp.org/rec/journals/iacr/Orlovsky25.html"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://github.com/RGB-WG/rgb-core/releases/tag/v0.12.0"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://docs.rs/crate/rgb-core/latest/source/CHANGELOG.md"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.spark.money/research/rgb-protocol-bitcoin-smart-contracts"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://rgb.info/rgb-faq/"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://rgb.info/rgb-vs-rgbpp/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://github.com/rgb-protocol"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://tether.io/news/tether-to-launch-usdt-on-rgb-expanding-native-bitcoin-stablecoin-support/"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://rgbprotocol.org/rgb-protocol-association-news-october-2026/"
+    }
+  ]
 }

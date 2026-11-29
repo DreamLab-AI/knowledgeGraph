@@ -39,10 +39,6 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:orbital-dynamics",
-        "label": "Orbital Dynamics"
-      },
-      {
         "id": "urn:ngm:class:differential-equations",
         "label": "Differential Equations"
       }

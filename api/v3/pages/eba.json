@@ -28,7 +28,7 @@
   "relationships": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:technical-standards",
+        "id": "urn:ngm:class:technical-standard",
         "label": "Binding Technical Standards"
       },
       {
@@ -82,7 +82,7 @@
     ],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:ecb",
+        "id": "urn:ngm:class:european-central-bank",
         "label": "ECB Banking Supervision"
       },
       {
@@ -128,8 +128,8 @@
         "label": "Regulatory Framework"
       },
       {
-        "id": "urn:ngm:class:mi-ca-regulation",
-        "label": "MiCA Regulation"
+        "id": "urn:ngm:class:mi-ca",
+        "label": "MiCA"
       },
       {
         "id": "urn:ngm:class:anti-money-laundering",
@@ -322,12 +322,12 @@
         "label": "Decentralised Finance"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       },
       {
-        "id": "urn:ngm:class:regtech",
-        "label": "RegTech"
+        "id": "urn:ngm:class:regulatory-technology",
+        "label": "Regulatory Technology"
       },
       {
         "id": "urn:ngm:class:ai-governance-and-ethics",
@@ -346,6 +346,12 @@
         "label": "Internet Governance"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:fault-tolerance",
@@ -361,10 +367,6 @@
       }
     ],
     "standardizedBy": [
-      {
-        "id": "urn:ngm:class:basel-committee",
-        "label": "Basel Committee"
-      },
       {
         "id": "urn:ngm:class:basel-committee-on-banking-supervision",
         "label": "Basel Committee on Banking Supervision"
@@ -392,6 +394,10 @@
       {
         "id": "urn:ngm:class:iso-iec",
         "label": "ISO/IEC"
+      },
+      {
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [

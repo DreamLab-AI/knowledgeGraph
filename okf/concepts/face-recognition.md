@@ -4,7 +4,7 @@ type: Class
 title: Face Recognition
 resource: urn:ngm:class:face-recognition
 domain: artificial-intelligence
-description: Face recognition is a biometric identification and verification technology that locates human faces in images or video frames, extracts a compact numerical embedding of facial geometry and texture, and compares that embedding against one or more enrolled templates to establish identity. It is a specialised subfield of Computer Vision and Biometric Authentication that combines deep convolutional fe
+description: Face recognition is a biometric technique that establishes or confirms a person's identity by locating a face in an image or video frame, converting it into a compact numerical embedding, and comparing that embedding with one or more enrolled templates. Modern systems train deep neural networks with angular-margin metric-learning losses, and are used for one-to-one verification, one-to-many identi
 maturity: established
 quality: 0.92
 is-a:
@@ -28,6 +28,7 @@ enables:
   - urn:ngm:class:surveillance-systems
   - urn:ngm:class:emotion-recognition
   - urn:ngm:class:access-control
+  - urn:ngm:class:fraud-detection
 dependsOn:
   - urn:ngm:class:annotated-dataset
   - urn:ngm:class:gpu-computing
@@ -41,6 +42,7 @@ supports:
   - urn:ngm:class:biometric-authentication
   - urn:ngm:class:facial-action-coding-system
   - urn:ngm:class:affective-computing
+  - urn:ngm:class:digital-identity-framework
 standardizedBy:
   - urn:ngm:class:iso-iec-19794
   - urn:ngm:class:nist-frvt
@@ -57,9 +59,9 @@ relatedTo:
   - urn:ngm:class:semantic-segmentation
   - urn:ngm:class:medical-imaging-ai
   - urn:ngm:class:transfer-learning
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T01:00:00Z"}
 ---
 
 # Face Recognition
 
-Face recognition is a biometric identification and verification technology that locates human faces in images or video frames, extracts a compact numerical embedding of facial geometry and texture, and compares that embedding against one or more enrolled templates to establish identity. It is a specialised subfield of Computer Vision and Biometric Authentication that combines deep convolutional feature learning with metric-learning loss functions such as ArcFace and AdaFace to achieve sub-second, high-accuracy identification at scale.
+Face recognition is a biometric technique that establishes or confirms a person's identity by locating a face in an image or video frame, converting it into a compact numerical embedding, and comparing that embedding with one or more enrolled templates. Modern systems train deep neural networks with angular-margin metric-learning losses, and are used for one-to-one verification, one-to-many identification, access control, border processing, and policing.

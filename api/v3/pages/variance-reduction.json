@@ -123,8 +123,16 @@
         "label": "Quasi-Monte Carlo"
       },
       {
+        "id": "urn:ngm:class:fast-fourier-transform",
+        "label": "Fast Fourier Transform"
+      },
+      {
         "id": "urn:ngm:class:interpolation",
         "label": "Interpolation"
+      },
+      {
+        "id": "urn:ngm:class:monte-carlo-integration",
+        "label": "Monte Carlo Integration"
       },
       {
         "id": "urn:ngm:class:numerical-integration",
@@ -137,14 +145,6 @@
       {
         "id": "urn:ngm:class:numerical-optimisation",
         "label": "Numerical Optimisation"
-      },
-      {
-        "id": "urn:ngm:class:ai-alignment",
-        "label": "AI Alignment"
-      },
-      {
-        "id": "urn:ngm:class:ai-safety",
-        "label": "AI Safety"
       }
     ],
     "requires": [
@@ -265,12 +265,12 @@
         "label": "Deep Learning"
       },
       {
-        "id": "urn:ngm:class:gradient-descent",
-        "label": "Gradient Descent"
+        "id": "urn:ngm:class:fluid-simulation",
+        "label": "Fluid Simulation"
       },
       {
-        "id": "urn:ngm:class:motion-planning",
-        "label": "Robotics Motion Planning"
+        "id": "urn:ngm:class:gradient-descent",
+        "label": "Gradient Descent"
       }
     ],
     "uses": [
@@ -281,6 +281,14 @@
       {
         "id": "urn:ngm:class:error-analysis",
         "label": "Error Analysis"
+      },
+      {
+        "id": "urn:ngm:class:singular-value-decomposition",
+        "label": "Singular Value Decomposition"
+      },
+      {
+        "id": "urn:ngm:class:sparse-matrix",
+        "label": "Sparse Matrix"
       }
     ],
     "supports": [
@@ -307,6 +315,14 @@
       {
         "id": "urn:ngm:class:statistical-estimation",
         "label": "Statistical Estimation"
+      },
+      {
+        "id": "urn:ngm:class:convex-optimisation",
+        "label": "Convex Optimisation"
+      },
+      {
+        "id": "urn:ngm:class:monte-carlo-methods",
+        "label": "Monte Carlo Methods"
       },
       {
         "id": "urn:ngm:class:parallel-computing",

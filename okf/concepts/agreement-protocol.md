@@ -14,7 +14,7 @@ hasPart:
   - urn:ngm:class:consensus-mechanism
   - urn:ngm:class:consensus-algorithm
 requires:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:fault-tolerance
   - urn:ngm:class:byzantine-fault-tolerance
 enables:

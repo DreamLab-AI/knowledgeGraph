@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Decentralized Governance is a class of collective decision-making systems in which authority, rule-setting, and enforcement mechanisms are distributed across a network of participants rather than concentrated in a single central actor, implemented through formal on-chain voting protocols (token-w...",
+  "definition": "Decentralised governance is a form of collective decision-making in which the power to set rules, allocate resources and change a system is spread across many participants instead of held by one actor. In blockchain settings it is implemented through on-chain token voting, off-chain signalling and forum-based consensus, and it draws on Elinor Ostrom's work on polycentric governance of common-pool resources.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:governance-framework",
@@ -30,8 +30,8 @@
       "label": "Governance"
     },
     {
-      "id": "urn:ngm:class:distributed-systems",
-      "label": "Distributed Systems"
+      "id": "urn:ngm:class:distributed-system",
+      "label": "Distributed System"
     },
     {
       "id": "urn:ngm:class:institutional-economics",
@@ -118,8 +118,8 @@
         "label": "Consensus Mechanism"
       },
       {
-        "id": "urn:ngm:class:cryptographic-proofs",
-        "label": "Cryptographic Proofs"
+        "id": "urn:ngm:class:cryptographic-proof",
+        "label": "Cryptographic Proof"
       },
       {
         "id": "urn:ngm:class:sybil-resistance",
@@ -130,16 +130,12 @@
         "label": "Blockchain Network"
       },
       {
-        "id": "urn:ngm:class:identity-systems",
-        "label": "Identity Systems"
+        "id": "urn:ngm:class:identity-system",
+        "label": "Identity System"
       },
       {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
-      },
-      {
-        "id": "urn:ngm:class:token-economics",
-        "label": "Token Economics"
+        "id": "urn:ngm:class:tokenomics",
+        "label": "Tokenomics"
       }
     ],
     "enables": [
@@ -154,10 +150,6 @@
       {
         "id": "urn:ngm:class:permissionless-participation",
         "label": "Permissionless Participation"
-      },
-      {
-        "id": "urn:ngm:class:decentralised-autonomous-organisation",
-        "label": "Decentralised Autonomous Organisation"
       },
       {
         "id": "urn:ngm:class:decentralised-finance",
@@ -200,6 +192,14 @@
       {
         "id": "urn:ngm:class:identity-verification",
         "label": "Identity Verification"
+      },
+      {
+        "id": "urn:ngm:class:blockchain-consensus",
+        "label": "Blockchain Consensus"
+      },
+      {
+        "id": "urn:ngm:class:token-standard",
+        "label": "Token Standard"
       }
     ],
     "implements": [
@@ -264,8 +264,8 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:collective-intelligence",
@@ -290,16 +290,16 @@
         "label": "Quadratic Voting"
       },
       {
-        "id": "urn:ngm:class:erc-20-tokens",
-        "label": "ERC-20 Tokens"
+        "id": "urn:ngm:class:erc-20",
+        "label": "ERC-20"
       },
       {
         "id": "urn:ngm:class:open-zeppelin-governor-contracts",
         "label": "Governor Contracts"
       },
       {
-        "id": "urn:ngm:class:multisignature-wallets",
-        "label": "Multisignature Wallets"
+        "id": "urn:ngm:class:multi-signature-wallet",
+        "label": "Multi-Signature Wallet"
       },
       {
         "id": "urn:ngm:class:snapshot",
@@ -314,16 +314,8 @@
         "label": "Timelock"
       },
       {
-        "id": "urn:ngm:class:open-zeppelin-governor-contracts",
-        "label": "Governor Contracts"
-      },
-      {
         "id": "urn:ngm:class:discourse-forums",
         "label": "Discourse Forums"
-      },
-      {
-        "id": "urn:ngm:class:timelocks",
-        "label": "Timelocks"
       }
     ],
     "supports": [
@@ -334,6 +326,10 @@
       {
         "id": "urn:ngm:class:open-source-governance",
         "label": "Open Source Governance"
+      },
+      {
+        "id": "urn:ngm:class:public-goods-funding",
+        "label": "Public Goods Funding"
       }
     ],
     "standardizedBy": [],
@@ -351,10 +347,6 @@
       {
         "id": "urn:ngm:class:stakeholder-participation",
         "label": "Stakeholder Participation"
-      },
-      {
-        "id": "urn:ngm:class:common-pool-resources",
-        "label": "Common Pool Resources"
       },
       {
         "id": "urn:ngm:class:compound",
@@ -383,10 +375,6 @@
       {
         "id": "urn:ngm:class:uniswap",
         "label": "Uniswap"
-      },
-      {
-        "id": "urn:ngm:class:compound",
-        "label": "Compound Finance"
       }
     ]
   },
@@ -402,14 +390,14 @@
       "slug": "coordination-mechanisms"
     },
     {
-      "id": "urn:ngm:class:digital-infrastructure",
-      "label": "Digital Infrastructure",
-      "slug": "digital-infrastructure"
-    },
-    {
       "id": "urn:ngm:class:economics",
       "label": "Economics",
       "slug": "economics"
+    },
+    {
+      "id": "urn:ngm:class:infra-computing-and-cloud",
+      "label": "Computing and Cloud",
+      "slug": "infra-computing-and-cloud"
     },
     {
       "id": "urn:ngm:class:infra-legal-and-regulatory",
@@ -450,11 +438,6 @@
       "id": "urn:ngm:class:information-theory",
       "label": "Information Theory",
       "slug": "information-theory"
-    },
-    {
-      "id": "urn:ngm:class:infra-computing-and-cloud",
-      "label": "Computing and Cloud",
-      "slug": "infra-computing-and-cloud"
     },
     {
       "id": "urn:ngm:class:infrastructure",
@@ -554,19 +537,23 @@
         "label": "Stakeholder Participation"
       },
       {
-        "id": "urn:ngm:class:network-protocol",
-        "label": "Network Protocol"
+        "id": "urn:ngm:class:cryptographic-hash",
+        "label": "Cryptographic Hash"
       },
       {
-        "id": "urn:ngm:class:time-synchronisation",
-        "label": "Clock Synchronisation"
+        "id": "urn:ngm:class:data-replication",
+        "label": "Data Replication"
       },
       {
-        "id": "urn:ngm:class:bounded-rationality",
-        "label": "Bounded Rationality"
+        "id": "urn:ngm:class:fault-tolerance",
+        "label": "Fault Tolerance"
       }
     ],
     "enables": [
+      {
+        "id": "urn:ngm:class:regulatory-compliance",
+        "label": "Regulatory Compliance"
+      },
       {
         "id": "urn:ngm:class:resource-management",
         "label": "Resource Management"
@@ -594,10 +581,6 @@
       {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
-      },
-      {
-        "id": "urn:ngm:class:high-availability",
-        "label": "High Availability"
       }
     ],
     "dependsOn": [
@@ -630,8 +613,8 @@
         "label": "Information Exchange"
       },
       {
-        "id": "urn:ngm:class:open-source-software",
-        "label": "Open Source Software"
+        "id": "urn:ngm:class:behavioural-science",
+        "label": "Behavioural Science"
       }
     ],
     "implements": [
@@ -652,6 +635,10 @@
         "label": "Transparency"
       },
       {
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
+      },
+      {
         "id": "urn:ngm:class:cap-theorem",
         "label": "CAP Theorem"
       },
@@ -660,12 +647,8 @@
         "label": "Eventual Consistency"
       },
       {
-        "id": "urn:ngm:class:containerisation",
-        "label": "Containerisation"
-      },
-      {
-        "id": "urn:ngm:class:infrastructure-as-code",
-        "label": "Infrastructure as Code"
+        "id": "urn:ngm:class:auction-theory",
+        "label": "Auction Theory"
       }
     ],
     "contrastsWith": [
@@ -682,6 +665,10 @@
         "label": "Centralised Computing"
       },
       {
+        "id": "urn:ngm:class:centralised-system",
+        "label": "Centralised System"
+      },
+      {
         "id": "urn:ngm:class:monolithic-architecture",
         "label": "Monolithic Architecture"
       },
@@ -696,13 +683,13 @@
       {
         "id": "urn:ngm:class:individual-rationality",
         "label": "Individual Rationality"
-      },
-      {
-        "id": "urn:ngm:class:tragedy-of-the-commons",
-        "label": "Tragedy of the Commons"
       }
     ],
     "bridgesTo": [
+      {
+        "id": "urn:ngm:class:ai-governance",
+        "label": "AI Governance"
+      },
       {
         "id": "urn:ngm:class:ai-governance-and-ethics",
         "label": "AI Governance and Ethics"
@@ -720,54 +707,50 @@
         "label": "Blockchain"
       },
       {
+        "id": "urn:ngm:class:blockchain-network",
+        "label": "Blockchain Network"
+      },
+      {
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
+      },
+      {
         "id": "urn:ngm:class:federated-learning",
         "label": "Federated Learning"
-      },
-      {
-        "id": "urn:ngm:class:platform-governance",
-        "label": "Digital Platform Governance"
-      },
-      {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
-      },
-      {
-        "id": "urn:ngm:class:distributed-collaboration",
-        "label": "Distributed Collaboration"
       }
     ],
     "uses": [
       {
+        "id": "urn:ngm:class:consensus-algorithm",
+        "label": "Consensus Algorithm"
+      },
+      {
+        "id": "urn:ngm:class:distributed-hash-table",
+        "label": "Distributed Hash Table"
+      },
+      {
+        "id": "urn:ngm:class:gossip-protocol",
+        "label": "Gossip Protocol"
+      },
+      {
+        "id": "urn:ngm:class:leader-election",
+        "label": "Leader Election"
+      },
+      {
+        "id": "urn:ngm:class:load-balancing",
+        "label": "Load Balancing"
+      },
+      {
+        "id": "urn:ngm:class:logical-clock",
+        "label": "Logical Clock"
+      },
+      {
+        "id": "urn:ngm:class:quorum-system",
+        "label": "Quorum System"
+      },
+      {
         "id": "urn:ngm:class:remote-procedure-call",
         "label": "Remote Procedure Call"
-      },
-      {
-        "id": "urn:ngm:class:service-discovery",
-        "label": "Service Discovery"
-      },
-      {
-        "id": "urn:ngm:class:contract-theory",
-        "label": "Contract Theory"
-      },
-      {
-        "id": "urn:ngm:class:game-theory",
-        "label": "Game Theory"
-      },
-      {
-        "id": "urn:ngm:class:principal-agent-theory",
-        "label": "Principal-Agent Theory"
-      },
-      {
-        "id": "urn:ngm:class:coordination-protocol",
-        "label": "Coordination Protocol"
-      },
-      {
-        "id": "urn:ngm:class:smart-contract",
-        "label": "Smart Contract"
-      },
-      {
-        "id": "urn:ngm:class:voting-mechanism",
-        "label": "Voting Mechanism"
       }
     ],
     "supports": [
@@ -776,8 +759,8 @@
         "label": "Edge Computing"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:stream-processing",
@@ -826,16 +809,16 @@
         "label": "OECD Principles on AI"
       },
       {
-        "id": "urn:ngm:class:cloud-native-computing-foundation",
-        "label": "Cloud Native Computing Foundation"
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
       },
       {
-        "id": "urn:ngm:class:ieee",
-        "label": "IEEE"
+        "id": "urn:ngm:class:bank-for-international-settlements",
+        "label": "Bank for International Settlements"
       },
       {
-        "id": "urn:ngm:class:ietf",
-        "label": "IETF"
+        "id": "urn:ngm:class:bank-of-england",
+        "label": "Bank of England"
       }
     ],
     "partOf": [
@@ -854,12 +837,28 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:ai-governance",
+        "label": "AI Governance"
+      },
+      {
         "id": "urn:ngm:class:change-management",
         "label": "Change Management"
       },
       {
+        "id": "urn:ngm:class:corporate-governance",
+        "label": "Corporate Governance"
+      },
+      {
+        "id": "urn:ngm:class:data-governance",
+        "label": "Data Governance"
+      },
+      {
         "id": "urn:ngm:class:enterprise-architecture",
         "label": "Enterprise Architecture"
+      },
+      {
+        "id": "urn:ngm:class:governance",
+        "label": "Governance"
       },
       {
         "id": "urn:ngm:class:regulatory-compliance",
@@ -868,22 +867,6 @@
       {
         "id": "urn:ngm:class:bc-defi-and-economics",
         "label": "DeFi and Economics"
-      },
-      {
-        "id": "urn:ngm:class:bc-protocol-and-consensus",
-        "label": "Protocol and Consensus"
-      },
-      {
-        "id": "urn:ngm:class:regulatory-technology",
-        "label": "Regulatory Technology"
-      },
-      {
-        "id": "urn:ngm:class:algorithmic-accountability",
-        "label": "Algorithmic Accountability"
-      },
-      {
-        "id": "urn:ngm:class:corporate-governance",
-        "label": "Corporate Governance"
       }
     ]
   },
@@ -903,10 +886,6 @@
     {
       "slug": "decentralisation",
       "label": "Decentralisation"
-    },
-    {
-      "slug": "decentralised-autonomous-organisation",
-      "label": "DAO"
     },
     {
       "slug": "governance-framework",
@@ -1205,8 +1184,8 @@
       "label": "Snapshot Voting"
     },
     {
-      "slug": "token-economics",
-      "label": "Token Economics"
+      "slug": "tokenomics",
+      "label": "Tokenomics"
     },
     {
       "slug": "treasury-management",
@@ -1235,17 +1214,159 @@
       "label": "Reputation System"
     },
     {
-      "slug": "token-economics",
-      "label": "Token Economics"
-    },
-    {
       "slug": "token-governance",
       "label": "Token Governance"
+    },
+    {
+      "slug": "tokenomics",
+      "label": "Tokenomics"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "kiayias-lazos-sok-governance",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2201.07188v4"
+    },
+    {
+      "id": "ostrom-nobel-lecture-2009",
+      "rel": "reference",
+      "resource": "https://www.nobelprize.org/prizes/economic-sciences/2009/ostrom/lecture/"
+    },
+    {
+      "id": "ostrom-aer-2010",
+      "rel": "reference",
+      "resource": "https://spia.uga.edu/faculty_pages/tyler.scott/teaching/PADP6950_Fall2016_Tuesday/readings/Ostrom%202010.pdf"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://docs.compound.xyz/v2/governance/"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://caper.network/wiki/daos/lending/compound-dao"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://docs.snapshot.box/faq"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://caper.network/wiki/dao-governance/tooling/voting/snapshot"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://ercs.ethereum.org/ERCS/eip-1"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://docs.tezos.com/architecture/governance"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://docs.cosmos.network/hub/latest/governance/process"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://developers.polkadot.com/wiki/learn/learn-polkadot-opengov/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://docs.arbitrum.foundation/dao-constitution"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.sec.gov/Archives/edgar/data/1389545/000143774926031972/ex_1016832.htm"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://vote.uniswapfoundation.org/proposals/93"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://cointelegraph.com/news/uniswap-executes-100m-uni-burn-after-fee-switch-approval"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://community.optimism.io/docs/citizen-house/"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://gov.optimism.io/t/joint-house-community-calls-summaries-season-7/9650"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://optimism.io/blog/retro-funding-2025"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.aeaweb.org/articles?id=10.1257/pandp.20181002"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://coloradosun.com/2019/05/28/quadratic-voting-colorado-house-budget/"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://github.com/1Hive/conviction-voting-cadcad/blob/master/README.md"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://onlinelibrary.wiley.com/doi/abs/10.1111/jopp.12008"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://maci.pse.dev/docs/introduction"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://www.merklescience.com/blog/hack-track-analysis-of-beanstalk-flash-loan-attack"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://lawcom.gov.uk/project/decentralised-autonomous-organisations-daos/"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://www.twobirds.com/en/insights/2024/uk/wrapping-the-dao-decentralised-autonomous-organisations-under-english-law"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://www.amf-france.org/en/news-publications/depth/mica"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://www.esma.europa.eu/publications-data/questions-answers/2671"
+    }
+  ]
 }

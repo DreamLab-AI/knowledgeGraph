@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: State Space
 resource: urn:ngm:class:state-space
-domain: ai
+domain: artificial-intelligence
 description: A state space is the mathematical set of all possible configurations (states) of a dynamical system, together with the transition rules that govern how the system evolves from one state to another over time. In control theory it is represented by first-order differential or difference equations relating state variables, inputs, and outputs; in artificial intelligence it denotes the complete set of
 maturity: mature
 quality: 0.8

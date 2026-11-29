@@ -8,7 +8,7 @@ description: A liquidity provider is an entity — individual, institution, or a
 maturity: established
 quality: 0.8
 is-a:
-  - urn:ngm:class:decentralized-finance-de-fi
+  - urn:ngm:class:decentralised-finance
 hasPart:
   - urn:ngm:class:liquidity-position
 requires:
@@ -32,7 +32,7 @@ uses:
   - urn:ngm:class:lp-token
   - urn:ngm:class:smart-contract
 partOf:
-  - urn:ngm:class:decentralized-finance-de-fi
+  - urn:ngm:class:decentralised-finance
   - urn:ngm:class:blockchain
 relatedTo:
   - urn:ngm:class:impermanent-loss

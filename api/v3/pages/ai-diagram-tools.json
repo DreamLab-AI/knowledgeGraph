@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "AI Diagram Tools are a class of generative AI applications that translate natural-language descriptions, source code, screenshots, or structured specifications into machine-renderable diagram artefacts (flowcharts, sequence diagrams, entity-relationship models, class diagrams, mind maps, architec...",
+  "definition": "AI diagram tools are generative AI applications that turn natural-language descriptions, source files, documents or images into editable diagrams such as flowcharts, sequence diagrams, entity-relationship models and architecture views. Most use a large language model to write a declarative diagram grammar, typically Mermaid, PlantUML, Graphviz DOT or D2, which a deterministic layout engine then renders, so the result stays editable text rather than a flat picture.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-application",
@@ -84,14 +84,6 @@
       {
         "id": "urn:ngm:class:layout-engine",
         "label": "Layout Engine"
-      },
-      {
-        "id": "urn:ngm:class:markdown-diagramming-as-code-tool",
-        "label": "Mermaid Syntax"
-      },
-      {
-        "id": "urn:ngm:class:large-language-model",
-        "label": "Large Language Model"
       },
       {
         "id": "urn:ngm:class:markdown-diagramming-as-code-tool",
@@ -268,10 +260,6 @@
         "label": "Software Architecture Documentation"
       },
       {
-        "id": "urn:ngm:class:technical-documentation",
-        "label": "Technical Writing"
-      },
-      {
         "id": "urn:ngm:class:system-design-interview-prep",
         "label": "System Design Interview Prep"
       },
@@ -294,24 +282,12 @@
         "label": "Structurizr DSL Specification"
       },
       {
-        "id": "urn:ngm:class:markdown-diagramming-as-code-tool",
-        "label": "Mermaid Specification"
-      },
-      {
         "id": "urn:ngm:class:plantuml-standard",
         "label": "PlantUML Standard"
       },
       {
         "id": "urn:ngm:class:omg-uml-2-5",
         "label": "OMG UML 2.5"
-      },
-      {
-        "id": "urn:ngm:class:c4-model",
-        "label": "C4 Model Convention"
-      },
-      {
-        "id": "urn:ngm:class:structurizr-dsl",
-        "label": "Structurizr DSL Specification"
       }
     ],
     "partOf": [],
@@ -353,20 +329,8 @@
         "label": "Lucidchart AI"
       },
       {
-        "id": "urn:ngm:class:miro",
-        "label": "Miro AI"
-      },
-      {
         "id": "urn:ngm:class:napkin-ai",
         "label": "Napkin AI"
-      },
-      {
-        "id": "urn:ngm:class:markdown-diagramming-as-code-tool",
-        "label": "Mermaid Chart"
-      },
-      {
-        "id": "urn:ngm:class:claude",
-        "label": "Claude Artifacts"
       }
     ]
   },
@@ -940,8 +904,8 @@
       "label": "Fashion"
     },
     {
-      "slug": "micropayments",
-      "label": "Micropayments"
+      "slug": "micropayment",
+      "label": "Micropayment"
     },
     {
       "slug": "open-generative-ai-tools",
@@ -960,5 +924,177 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://mermaid.js.org/intro/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Mermaid_(software)"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://mermaid.ai/docs/getting-started/generate-diagram-with-ai"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://marketplace.visualstudio.com/items?itemName=MermaidChart.vscode-mermaid-chart"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://docs.eraser.io/ai-diagrams"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.eraser.io/diagramgpt"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://mermaid.ai/blog/posts/mermaid-v11-is-out"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://mermaid.ai/blog/posts/mermaid-v11-13-0-two-new-diagram-types-and-our-most-polished-release-yet"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://github.com/mermaid-js/mermaid/blob/develop/packages/mermaid/CHANGELOG.md"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://github.com/mermaid-js/mermaid-cli/releases"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://graphviz.org/docs/layouts/_print/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://graphviz.org/documentation/TSE93.pdf"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://plantuml.com/"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://github.com/d2lang/d2"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://github.com/d2lang/d2/releases"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://c4model.com/abstractions"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://docs.structurizr.com/dsl/language"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://kroki.io/"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://eclipse.dev/elk/reference/algorithms/org-eclipse-elk-layered.html"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://eclipse.dev/elk/blog/posts/2025/25-08-21-layered.html"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://ar5iv.labs.arxiv.org/html/2311.00533"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://plus.excalidraw.com/use-cases/mermaid-diagrams"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://github.com/excalidraw/mermaid-to-excalidraw"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://tldraw.dev/blog/make-real-the-story-so-far"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://www.napkin.ai/"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2310.00367v2"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://openaccess.thecvf.com/content/CVPR2025/papers/Wei_From_Words_to_Structured_Visuals_A_Benchmark_and_Framework_for_CVPR_2025_paper.pdf"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://web3.arxiv.org/abs/2511.14967"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/2026.wnut-1.18.pdf"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2604.05514v1"
+    },
+    {
+      "id": "32",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2512.02170"
+    },
+    {
+      "id": "33",
+      "rel": "reference",
+      "resource": "https://onlinelibrary.wiley.com/doi/10.1111/j.1551-6708.1987.tb00863.x"
+    },
+    {
+      "id": "34",
+      "rel": "standard",
+      "resource": "https://www.omg.org/news/releases/pr2025/07-21-25.htm"
+    }
+  ]
 }

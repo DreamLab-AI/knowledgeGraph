@@ -4,7 +4,7 @@ type: Class
 title: Particle Filter
 resource: urn:ngm:class:particle-filter
 domain: artificial-intelligence
-description: ParticleFilter denotes a class of Sequential Monte Carlo (SMC) algorithms that approximate the posterior probability distribution bel(x_t) = p(x_t | z_{1:t}, u_{1:t}) over the hidden state x_t of a stochastic dynamical system by maintaining a weighted empirical measure {(x_t^(i), w_t^(i))}_{i...
+description: A particle filter is a sequential Monte Carlo algorithm that estimates the changing state of a dynamical system by representing its probability distribution with a cloud of weighted random samples, called particles. Each particle is moved by a model of the system's dynamics, reweighted by how well it explains new observations, and periodically resampled. Because it needs neither linear dynamics no
 maturity: established
 quality: 0.52
 is-a:
@@ -22,7 +22,6 @@ hasPart:
   - urn:ngm:class:observation-model
   - urn:ngm:class:proposal-distribution
   - urn:ngm:class:particle-set
-  - urn:ngm:class:importance-sampling
   - urn:ngm:class:resampling-scheme
 requires:
   - urn:ngm:class:likelihood-function
@@ -31,14 +30,12 @@ requires:
   - urn:ngm:class:state-space-model
   - urn:ngm:class:resampling-algorithm
 enables:
-  - urn:ngm:class:slam
+  - urn:ngm:class:simultaneous-localisation-and-mapping
   - urn:ngm:class:global-localisation
   - urn:ngm:class:target-tracking
   - urn:ngm:class:robot-localisation
   - urn:ngm:class:monte-carlo-localization
-  - urn:ngm:class:slam
   - urn:ngm:class:kidnapped-robot-recovery
-  - urn:ngm:class:target-tracking
 dependsOn:
   - urn:ngm:class:probability-theory
   - urn:ngm:class:monte-carlo-integration
@@ -49,12 +46,10 @@ dependsOn:
 implements:
   - urn:ngm:class:sampling
   - urn:ngm:class:importance-sampling
-  - urn:ngm:class:importance-sampling
   - urn:ngm:class:sequential-importance-sampling
   - urn:ngm:class:rao-blackwellisation
   - urn:ngm:class:auxiliary-variable-method
   - urn:ngm:class:mcmc-move-step
-  - urn:ngm:class:sampling
 contrastsWith:
   - urn:ngm:class:kalman-filter
   - urn:ngm:class:extended-kalman-filter
@@ -64,13 +59,13 @@ contrastsWith:
 bridgesTo:
   - urn:ngm:class:robo-navigation-and-planning
 uses:
-  - urn:ngm:class:imu
+  - urn:ngm:class:inertial-measurement-unit
   - urn:ngm:class:occupancy-grid
   - urn:ngm:class:gyroscope
   - urn:ngm:class:lidar
   - urn:ngm:class:odometry
   - urn:ngm:class:sensor-fusion
-  - urn:ngm:class:slam
+  - urn:ngm:class:simultaneous-localisation-and-mapping
 supports:
   - urn:ngm:class:autonomous-navigation
   - urn:ngm:class:autonomous-robot
@@ -93,9 +88,9 @@ relatedTo:
   - urn:ngm:class:monte-carlo-tree-search
   - urn:ngm:class:simulation
   - urn:ngm:class:state-estimation
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T23:30:00Z"}
 ---
 
 # Particle Filter
 
-ParticleFilter denotes a class of Sequential Monte Carlo (SMC) algorithms that approximate the posterior probability distribution bel(x_t) = p(x_t | z_{1:t}, u_{1:t}) over the hidden state x_t of a stochastic dynamical system by maintaining a weighted empirical measure {(x_t^(i), w_t^(i))}_{i...
+A particle filter is a sequential Monte Carlo algorithm that estimates the changing state of a dynamical system by representing its probability distribution with a cloud of weighted random samples, called particles. Each particle is moved by a model of the system's dynamics, reweighted by how well it explains new observations, and periodically resampled. Because it needs neither linear dynamics nor Gaussian noise, it handles nonlinear, multimodal problems such as robot localisation and target tracking.

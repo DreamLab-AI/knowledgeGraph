@@ -24,10 +24,6 @@
     {
       "id": "urn:ngm:class:environmental-k-p-i",
       "label": "Environmental K P I"
-    },
-    {
-      "id": "urn:ngm:class:environmental-kpi",
-      "label": "Environmental KPI"
     }
   ],
   "entityType": "Class",
@@ -195,8 +191,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",

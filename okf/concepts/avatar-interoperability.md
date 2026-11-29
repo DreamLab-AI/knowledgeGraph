@@ -15,7 +15,7 @@ hasPart:
   - urn:ngm:class:appearance-translation
   - urn:ngm:class:behavior-mapping
 requires:
-  - urn:ngm:class:data-serialization
+  - urn:ngm:class:serialisation
   - urn:ngm:class:avatar-standard
   - urn:ngm:class:identity-protocol
   - urn:ngm:class:platform-api

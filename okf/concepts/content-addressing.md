@@ -4,7 +4,7 @@ type: Class
 title: Content Addressing
 resource: urn:ngm:class:content-addressing
 domain: blockchain
-description: The fundamental principle (R1 in ADR-013) that derives a resource's URI deterministically from its Content Hash|cryptographic content hash (SHA-256), ensuring immutability, tamper-detection, and deduplication, enabling VisionClaw Agentic Container|VisionClaw artefacts (credentials, receip...
+description: Content addressing is a way of naming data in which the identifier is derived from the content itself, normally as a cryptographic hash of its bytes, rather than from where the content is stored. The same content therefore always yields the same identifier and any change yields a different one, which supports immutability, tamper detection and deduplication; in VisionClaw it is the basis for deriv
 maturity: established
 quality: 0.92
 is-a:
@@ -13,7 +13,6 @@ hasPart:
   - urn:ngm:class:content-identifier
   - urn:ngm:class:deterministic-serialisation
   - urn:ngm:class:sha-256-hashing
-  - urn:ngm:class:content-identifier
   - urn:ngm:class:hash-minting
 requires:
   - urn:ngm:class:canonical-json
@@ -25,20 +24,23 @@ enables:
   - urn:ngm:class:tamper-detection
   - urn:ngm:class:immutability
   - urn:ngm:class:permanent-referenceability
-  - urn:ngm:class:decentralised-storage
+  - urn:ngm:class:data-integrity-verification
+  - urn:ngm:class:deduplication
 implements:
   - urn:ngm:class:content-addressed-storage
   - urn:ngm:class:ipfs-content-addressing
   - urn:ngm:class:git-object-addressing
-  - urn:ngm:class:content-addressed-storage
 bridgesTo:
   - urn:ngm:class:data-layer
   - urn:ngm:class:blockchain-hash-functions
   - urn:ngm:class:merkle-tree
   - urn:ngm:class:distributed-hash-table
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+relatedTo:
+  - urn:ngm:class:ipfs
+  - urn:ngm:class:merkle-dag
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T15:20:00Z"}
 ---
 
 # Content Addressing
 
-The fundamental principle (R1 in ADR-013) that derives a resource's URI deterministically from its Content Hash|cryptographic content hash (SHA-256), ensuring immutability, tamper-detection, and deduplication, enabling VisionClaw Agentic Container|VisionClaw artefacts (credentials, receip...
+Content addressing is a way of naming data in which the identifier is derived from the content itself, normally as a cryptographic hash of its bytes, rather than from where the content is stored. The same content therefore always yields the same identifier and any change yields a different one, which supports immutability, tamper detection and deduplication; in VisionClaw it is the basis for deriving resource URIs from a SHA-256 content hash.

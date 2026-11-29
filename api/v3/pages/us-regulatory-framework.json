@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "The US Regulatory Framework for cryptocurrency operates through a fragmented multi-agency structure in which the SEC applies securities law to tokens, FinCEN supervises money transmission and anti-money laundering compliance, the CFTC regulates commodity-classified digital assets and derivatives, and the OCC addresses banking integration. This jurisdictional overlap creates significant compliance complexity for exchanges, DeFi protocols, and digital asset issuers absent comprehensive Congressional legislation.",
+  "definition": "The US regulatory framework for crypto-assets is the patchwork of federal statutes, agency interpretations, court decisions and state licensing regimes that governs how digital assets are issued, traded, held, taxed and policed in the United States. It has no single regulator. The SEC, CFTC, FinCEN, banking supervisors, the IRS and state authorities each cover part of the field, and since 2025 the system has moved from enforcement-led uncertainty towards statutory and rule-based categories.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:bc-governance-and-regulation",
@@ -110,6 +110,10 @@
     ],
     "requires": [
       {
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
+      },
+      {
         "id": "urn:ngm:class:cryptographic-hash-function",
         "label": "Cryptographic Hash Function"
       },
@@ -118,14 +122,34 @@
         "label": "Distributed Consensus"
       },
       {
+        "id": "urn:ngm:class:immutability",
+        "label": "Immutability"
+      },
+      {
+        "id": "urn:ngm:class:network-node",
+        "label": "Network Node"
+      },
+      {
+        "id": "urn:ngm:class:node",
+        "label": "Node"
+      },
+      {
         "id": "urn:ngm:class:peer-to-peer-network",
         "label": "Peer-to-Peer Network"
       }
     ],
     "enables": [
       {
+        "id": "urn:ngm:class:blockchain-provenance",
+        "label": "Blockchain Provenance"
+      },
+      {
         "id": "urn:ngm:class:cryptocurrency",
         "label": "Cryptocurrency"
+      },
+      {
+        "id": "urn:ngm:class:decentralised-autonomous-organisation",
+        "label": "Decentralised Autonomous Organisation"
       },
       {
         "id": "urn:ngm:class:decentralised-finance",
@@ -136,30 +160,88 @@
         "label": "Digital Asset"
       },
       {
-        "id": "urn:ngm:class:supply-chain-transparency",
-        "label": "Supply Chain Transparency"
+        "id": "urn:ngm:class:nft",
+        "label": "NFT"
       },
       {
-        "id": "urn:ngm:class:token-economics",
-        "label": "Token Economics"
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
+      },
+      {
+        "id": "urn:ngm:class:supply-chain-transparency",
+        "label": "Supply Chain Transparency"
+      }
+    ],
+    "contrastsWith": [
+      {
+        "id": "urn:ngm:class:centralised-database",
+        "label": "Centralised Database"
+      },
+      {
+        "id": "urn:ngm:class:traditional-financial-system",
+        "label": "Traditional Financial System"
       }
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:ai-energy-optimisation",
         "label": "AI Energy Optimisation"
       },
       {
+        "id": "urn:ngm:class:digital-identity",
+        "label": "Digital Identity"
+      },
+      {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
       },
       {
+        "id": "urn:ngm:class:federated-learning",
+        "label": "Federated Learning"
+      },
+      {
+        "id": "urn:ngm:class:supply-chain-management",
+        "label": "Supply Chain Management"
+      },
+      {
         "id": "urn:ngm:class:telecollaboration",
         "label": "Telecollaboration"
+      }
+    ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
+      },
+      {
+        "id": "urn:ngm:class:cryptographic-hash",
+        "label": "Cryptographic Hash"
+      },
+      {
+        "id": "urn:ngm:class:digital-signature",
+        "label": "Digital Signature"
+      },
+      {
+        "id": "urn:ngm:class:merkle-tree",
+        "label": "Merkle Tree"
+      },
+      {
+        "id": "urn:ngm:class:peer-to-peer-network",
+        "label": "Peer-to-Peer Network"
+      },
+      {
+        "id": "urn:ngm:class:public-key-cryptography",
+        "label": "Public Key Cryptography"
+      }
+    ],
+    "standardizedBy": [
+      {
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
       }
     ],
     "relatedTo": [
@@ -174,6 +256,26 @@
       {
         "id": "urn:ngm:class:regulatory-technology",
         "label": "Regulatory Technology"
+      },
+      {
+        "id": "urn:ngm:class:bitcoin",
+        "label": "Bitcoin"
+      },
+      {
+        "id": "urn:ngm:class:blockchain-interoperability",
+        "label": "Blockchain Interoperability"
+      },
+      {
+        "id": "urn:ngm:class:cryptocurrency",
+        "label": "Cryptocurrency"
+      },
+      {
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
+      },
+      {
+        "id": "urn:ngm:class:ethereum",
+        "label": "Ethereum"
       }
     ]
   },
@@ -203,7 +305,7 @@
       "label": "BC-0481-fatf-recommendations"
     },
     {
-      "slug": "mica-regulation",
+      "slug": "mica",
       "label": "BC-0482-eu-mica-regulation"
     },
     {
@@ -213,10 +315,6 @@
     {
       "slug": "cbdc",
       "label": "CBDC"
-    },
-    {
-      "slug": "cftc",
-      "label": "CFTC"
     },
     {
       "slug": "cftc",
@@ -237,10 +335,6 @@
     {
       "slug": "fatf",
       "label": "FATF"
-    },
-    {
-      "slug": "fin-cen",
-      "label": "FinCEN"
     },
     {
       "slug": "fin-cen",
@@ -277,10 +371,6 @@
     {
       "slug": "occ",
       "label": "OCC"
-    },
-    {
-      "slug": "sec",
-      "label": "SEC"
     },
     {
       "slug": "sec",
@@ -328,5 +418,112 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://www.fincen.gov/system/files/guidance/FIN-2013-G001.pdf"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26369"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.justice.gov/usao-wdwa/pr/binance-and-ceo-plead-guilty-federal-charges-4b-resolution"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://home.treasury.gov/news/press-releases/jy1925"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.cftc.gov/PressRoom/PressReleases/8825-23"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://www.dfs.ny.gov/apps_and_licensing/virtual_currency_businesses"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.sec.gov/newsroom/press-releases/2025-47"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.legal500.com/intelligence/united-states/technology/treasury-department-delists-tornado-cash-following-the-fifth-circuit's-decision"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://home.treasury.gov/news/press-releases/sb0057"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.sec.gov/newsroom/press-releases/2025-121-sec-approves-generic-listing-standards-commodity-based-trust-shares"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://www.sec.gov/files/rules/interp/2026/33-11412.pdf"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.sec.gov/newsroom/speeches-statements/atkins-111225-securities-exchange-commissions-approach-digital-assets-inside-project-crypto"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.sec.gov/newsroom/press-releases/2026-30-sec-clarifies-application-federal-securities-laws-crypto-assets"
+    },
+    {
+      "id": "14",
+      "rel": "standard",
+      "resource": "https://www.sec.gov/files/rules/interp/2026/33-11412.pdf#staking-receipt-tokens"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.sec.gov/newsroom/press-releases/2026-76-sec-proposes-new-regulation-crypto-assets"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.congress.gov/crs_external_products/R/PDF/R49351/R49351.1.pdf"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://occ.gov/news-issuances/news-releases/2026/nr-occ-2026-92.html"
+    },
+    {
+      "id": "18",
+      "rel": "standard",
+      "resource": "https://www.congress.gov/bill/119th-congress/house-bill/3633/all-info"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.dlapiper.com/en/insights/publications/2026/09/senate-fails-to-advance-the-clarity-act"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.irs.gov/newsroom/final-regulations-and-related-irs-guidance-for-reporting-by-brokers-on-sales-and-exchanges-of-digital-assets"
+    },
+    {
+      "id": "21",
+      "rel": "standard",
+      "resource": "https://www.irs.gov/instructions/i1099da"
+    }
+  ]
 }

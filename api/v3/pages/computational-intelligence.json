@@ -4,18 +4,18 @@
   "slug": "computational-intelligence",
   "public": true,
   "classIri": "urn:ngm:class:computational-intelligence",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Computational Intelligence (CI) is an umbrella field encompassing bio-inspired and nature-analogous algorithmic paradigms\u2014principally neural networks, fuzzy logic, and evolutionary computation\u2014that equip machines with adaptive, learning, and reasoning capabilities. Unlike classical symbolic AI, CI techniques tolerate imprecision, uncertainty, and partial truth, deriving solutions through iterative adaptation rather than explicit programming.",
+  "definition": "Computational intelligence is a family of adaptive, biologically and linguistically inspired computing methods, centred on neural networks, fuzzy systems and evolutionary computation, with swarm intelligence and hybrid systems usually included. Unlike symbolic AI, which reasons over explicit logical knowledge, these methods learn or search from data and experience and tolerate imprecise, noisy or incomplete information. The term is institutionalised in the IEEE Computational Intelligence Society and its World Congress.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:artificial-intelligence",
@@ -124,10 +124,6 @@
         "label": "Decision Support"
       },
       {
-        "id": "urn:ngm:class:autonomous-system",
-        "label": "Autonomous Systems"
-      },
-      {
         "id": "urn:ngm:class:control-system",
         "label": "Control Systems"
       },
@@ -180,8 +176,8 @@
         "label": "Convolutional Neural Network"
       },
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
         "id": "urn:ngm:class:deep-neural-network",
@@ -206,7 +202,7 @@
         "label": "Rule-Based Systems"
       },
       {
-        "id": "urn:ngm:class:classical-ai",
+        "id": "urn:ngm:class:symbolic-ai",
         "label": "Classical AI"
       }
     ],
@@ -217,8 +213,8 @@
         "label": "Convolutional Neural Network"
       },
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
         "id": "urn:ngm:class:generative-ai",
@@ -253,10 +249,6 @@
       {
         "id": "urn:ngm:class:applied-machine-learning",
         "label": "Applied Machine Learning"
-      },
-      {
-        "id": "urn:ngm:class:control-system",
-        "label": "Control Systems"
       },
       {
         "id": "urn:ngm:class:computational-creativity",
@@ -429,10 +421,6 @@
         "label": "Anomaly Detection"
       },
       {
-        "id": "urn:ngm:class:computer-vision-domain",
-        "label": "Computer Vision Domain"
-      },
-      {
         "id": "urn:ngm:class:demand-forecasting",
         "label": "Demand Forecasting"
       },
@@ -451,6 +439,10 @@
       {
         "id": "urn:ngm:class:time-series-analysis",
         "label": "Time Series Analysis"
+      },
+      {
+        "id": "urn:ngm:class:adaptive-npcs",
+        "label": "Adaptive NPCs"
       }
     ],
     "dependsOn": [
@@ -557,16 +549,16 @@
         "label": "Association Rule Learning"
       },
       {
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
+      },
+      {
         "id": "urn:ngm:class:data-governance",
         "label": "Data Governance"
       },
       {
         "id": "urn:ngm:class:geospatial-feature-extraction",
         "label": "Geospatial Feature Extraction"
-      },
-      {
-        "id": "urn:ngm:class:responsible-ai",
-        "label": "Responsible AI"
       }
     ],
     "uses": [
@@ -643,8 +635,8 @@
         "label": "NIST AI Standards"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -802,7 +794,7 @@
       "label": "Stochastic Gradient Descent"
     },
     {
-      "slug": "transformer",
+      "slug": "transformer-architecture",
       "label": "Transformer"
     },
     {
@@ -868,8 +860,8 @@
   ],
   "backlinks": [
     {
-      "slug": "agent-based-models",
-      "label": "Agent-Based Models"
+      "slug": "agent-based-modelling",
+      "label": "Agent-Based Modelling"
     },
     {
       "slug": "computational-creativity",
@@ -880,6 +872,10 @@
       "label": "Control Algorithm"
     },
     {
+      "slug": "ieee-cig",
+      "label": "IEEE CIG"
+    },
+    {
       "slug": "learning-algorithm",
       "label": "Learning Algorithm"
     }
@@ -888,5 +884,157 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://cis.ieee.org/committees/history-committee/history/evolution"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://ieeexplore.ieee.org/document/5337829"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://attend.ieee.org/wcci-2026/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1038/323533a0"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1162/neco.1997.9.8.1735"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1512.03385"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1706.03762"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/S0019-9958(65)90241-X"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/4235.996017"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1162/106365601750190398"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1162/106365602320169811"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/ICNN.1995.488968"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/21.256541"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1037/h0042519"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1162/neco.1989.1.4.541"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1038/nature14236"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1038/nature16961"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1038/s41586-021-03819-2"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.nobelprize.org/prizes/chemistry/2024/press-release/"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1038/s41586-024-07487-w"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1703.03864"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2506.13131"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2511.02864"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/4235.585893"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1007/BF02551274"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1611.03530"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1506.02142"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://fuzzieee2025.conf.lip6.fr/"
+    },
+    {
+      "id": "29",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://www.europarl.europa.eu/news/en/press-room/20260427IPR42011/ai-act-deal-on-simplification-measures-ban-on-nudifier-apps"
+    }
+  ]
 }

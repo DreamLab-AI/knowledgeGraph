@@ -39,10 +39,6 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:enterprise-ai",
-        "label": "Enterprise Ai"
-      },
-      {
         "id": "urn:ngm:class:ai-governance-law-and-privacy",
         "label": "AI Governance Law and Privacy"
       }
@@ -127,8 +123,8 @@
         "label": "Agentic Workflow"
       },
       {
-        "id": "urn:ngm:class:ai-agents",
-        "label": "AI Agents"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:ai-governance-framework",
@@ -247,8 +243,8 @@
     ],
     "implements": [
       {
-        "id": "urn:ngm:class:ai-agents",
-        "label": "AI Agents"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:foundation-model",
@@ -333,7 +329,7 @@
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:ai-agents",
+        "id": "urn:ngm:class:ai-agent",
         "label": "AI Agents"
       },
       {
@@ -409,8 +405,8 @@
         "label": "GDPR"
       },
       {
-        "id": "urn:ngm:class:iso-42001",
-        "label": "ISO 42001"
+        "id": "urn:ngm:class:iso-iec-42001",
+        "label": "ISO IEC 42001"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",

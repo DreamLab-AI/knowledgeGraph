@@ -10,7 +10,6 @@ quality: 0.6
 is-a:
   - urn:ngm:class:spatial-computing
   - urn:ngm:class:wearable-device-integration
-  - urn:ngm:class:spatial-computing-domain
 requires:
   - urn:ngm:class:edge-computing
 enables:

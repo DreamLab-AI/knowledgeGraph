@@ -4,12 +4,12 @@ type: Class
 title: Imitation Learning
 resource: urn:ngm:class:imitation-learning
 domain: artificial-intelligence
-description: Imitation Learning (IL), also termed Learning from Demonstration (LfD) or Programming by Demonstration (PbD), is the sequential-decision-making paradigm in which an autonomous agent acquires a policy π(a|s) mapping observations to actions by mimicking expert demonstrations rather than by maximisi...
+description: Imitation learning, also called learning from demonstration, is a branch of machine learning for sequential decision making in which an agent acquires a policy mapping observations to actions by reproducing the behaviour of an expert, supplied as demonstrations, instead of maximising a hand-specified reward. Its main families are behavioural cloning, which treats the task as supervised learning on
 maturity: established
 quality: 0.52
 is-a:
   - urn:ngm:class:ai-technique
-  - urn:ngm:class:ai-agent-system
+  - urn:ngm:class:ai-agent
   - urn:ngm:class:machine-learning
   - urn:ngm:class:sequential-decision-making
   - urn:ngm:class:policy-learning
@@ -21,11 +21,6 @@ hasPart:
   - urn:ngm:class:encoder
   - urn:ngm:class:policy-network
   - urn:ngm:class:teleoperation
-  - urn:ngm:class:learning-from-demonstration
-  - urn:ngm:class:training-dataset
-  - urn:ngm:class:teleoperation
-  - urn:ngm:class:decoder
-  - urn:ngm:class:encoder
 requires:
   - urn:ngm:class:action-space
   - urn:ngm:class:function-approximator
@@ -46,7 +41,7 @@ dependsOn:
   - urn:ngm:class:statistical-learning-theory
   - urn:ngm:class:no-regret-online-learning
   - urn:ngm:class:maximum-entropy-principle
-  - urn:ngm:class:generative-adversarial-networks
+  - urn:ngm:class:generative-adversarial-network
   - urn:ngm:class:transformer-architecture
 implements:
   - urn:ngm:class:action-chunking-transformer
@@ -67,24 +62,21 @@ contrastsWith:
 uses:
   - urn:ngm:class:inverse-dynamics-model
   - urn:ngm:class:neural-network
-  - urn:ngm:class:transformer
+  - urn:ngm:class:transformer-architecture
   - urn:ngm:class:vision-language-model
-  - urn:ngm:class:diffusion-models
+  - urn:ngm:class:diffusion-model
   - urn:ngm:class:teleoperation
   - urn:ngm:class:neural-network
-  - urn:ngm:class:transformer
-  - urn:ngm:class:vision-language-models
 supports:
   - urn:ngm:class:autonomous-driving
   - urn:ngm:class:dexterous-manipulation
   - urn:ngm:class:humanoid-control
-  - urn:ngm:class:robot-manipulation
+  - urn:ngm:class:manipulation
   - urn:ngm:class:surgical-robotics
   - urn:ngm:class:drone-acrobatics
 standardizedBy:
   - urn:ngm:class:training-dataset
   - urn:ngm:class:open-x-embodiment
-  - urn:ngm:class:training-dataset
   - urn:ngm:class:robomimic-benchmark
   - urn:ngm:class:rlbench
   - urn:ngm:class:calvin
@@ -97,9 +89,10 @@ relatedTo:
   - urn:ngm:class:sim-to-real-transfer
   - urn:ngm:class:vision-language-action-models
   - urn:ngm:class:foundation-model
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:reward-function
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Imitation Learning
 
-Imitation Learning (IL), also termed Learning from Demonstration (LfD) or Programming by Demonstration (PbD), is the sequential-decision-making paradigm in which an autonomous agent acquires a policy π(a|s) mapping observations to actions by mimicking expert demonstrations rather than by maximisi...
+Imitation learning, also called learning from demonstration, is a branch of machine learning for sequential decision making in which an agent acquires a policy mapping observations to actions by reproducing the behaviour of an expert, supplied as demonstrations, instead of maximising a hand-specified reward. Its main families are behavioural cloning, which treats the task as supervised learning on expert state-action pairs; inverse reinforcement learning, which infers a reward under which the expert is near-optimal; and adversarial or distribution-matching methods such as GAIL. Because the learner's own actions shape the states it later meets, behavioural cloning suffers covariate shift and compounding error, which interactive methods such as DAgger address.

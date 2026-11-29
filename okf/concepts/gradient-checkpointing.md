@@ -10,11 +10,11 @@ quality: 0.74
 is-a:
   - urn:ngm:class:backpropagation
 hasPart:
-  - urn:ngm:class:model-checkpoint
+  - urn:ngm:class:checkpoints
 requires:
   - urn:ngm:class:backpropagation
   - urn:ngm:class:automatic-differentiation
-  - urn:ngm:class:computational-graph
+  - urn:ngm:class:computation-graph
 enables:
   - urn:ngm:class:large-language-model-training
   - urn:ngm:class:model-scaling
@@ -33,7 +33,7 @@ uses:
   - urn:ngm:class:memory-management
   - urn:ngm:class:recomputation
 supports:
-  - urn:ngm:class:transformer
+  - urn:ngm:class:transformer-architecture
   - urn:ngm:class:recurrent-neural-network
   - urn:ngm:class:convolutional-neural-network
 partOf:

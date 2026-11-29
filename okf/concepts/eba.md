@@ -10,7 +10,7 @@ quality: 0.72
 is-a:
   - urn:ngm:class:financial-regulation
 hasPart:
-  - urn:ngm:class:technical-standards
+  - urn:ngm:class:technical-standard
   - urn:ngm:class:stress-testing
   - urn:ngm:class:convergence
 requires:
@@ -26,7 +26,7 @@ implements:
   - urn:ngm:class:capital-requirements-regulation
   - urn:ngm:class:operational-resilience
 contrastsWith:
-  - urn:ngm:class:ecb
+  - urn:ngm:class:european-central-bank
   - urn:ngm:class:esma
 bridgesTo:
   - urn:ngm:class:blockchain
@@ -39,7 +39,7 @@ standardizedBy:
   - urn:ngm:class:european-commission
 relatedTo:
   - urn:ngm:class:regulatory-framework
-  - urn:ngm:class:mi-ca-regulation
+  - urn:ngm:class:mi-ca
   - urn:ngm:class:anti-money-laundering
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---

@@ -117,9 +117,9 @@
       "slug": "rasterization"
     },
     {
-      "id": "urn:ngm:class:real-time-systems",
-      "label": "Real Time Systems",
-      "slug": "real-time-systems"
+      "id": "urn:ngm:class:real-time",
+      "label": "Real Time",
+      "slug": "real-time"
     },
     {
       "id": "urn:ngm:class:sc-display-and-rendering",
@@ -137,9 +137,24 @@
       "slug": "computer-science"
     },
     {
+      "id": "urn:ngm:class:control-system",
+      "label": "Control System",
+      "slug": "control-system"
+    },
+    {
+      "id": "urn:ngm:class:cyber-physical-systems",
+      "label": "Cyber Physical Systems",
+      "slug": "cyber-physical-systems"
+    },
+    {
       "id": "urn:ngm:class:embedded-system",
       "label": "Embedded System",
       "slug": "embedded-system"
+    },
+    {
+      "id": "urn:ngm:class:infra-computing-and-cloud",
+      "label": "Computing and Cloud",
+      "slug": "infra-computing-and-cloud"
     },
     {
       "id": "urn:ngm:class:metaverse",
@@ -147,9 +162,14 @@
       "slug": "metaverse"
     },
     {
-      "id": "urn:ngm:class:sc-platform-and-environment",
-      "label": "Platform and Environment",
-      "slug": "sc-platform-and-environment"
+      "id": "urn:ngm:class:operating-system",
+      "label": "Operating System",
+      "slug": "operating-system"
+    },
+    {
+      "id": "urn:ngm:class:safety-critical-systems",
+      "label": "Safety-Critical Systems",
+      "slug": "safety-critical-systems"
     },
     {
       "id": "urn:ngm:class:spatial-computing",
@@ -167,19 +187,24 @@
       "slug": "digital-infrastructure"
     },
     {
+      "id": "urn:ngm:class:feedback-systems",
+      "label": "Feedback Systems",
+      "slug": "feedback-systems"
+    },
+    {
       "id": "urn:ngm:class:human-computer-interaction",
       "label": "Human Computer Interaction",
       "slug": "human-computer-interaction"
     },
     {
-      "id": "urn:ngm:class:infra-computing-and-cloud",
-      "label": "Computing and Cloud",
-      "slug": "infra-computing-and-cloud"
-    },
-    {
       "id": "urn:ngm:class:infra-software-engineering",
       "label": "Software Engineering (Infrastructure)",
       "slug": "infra-software-engineering"
+    },
+    {
+      "id": "urn:ngm:class:infrastructure",
+      "label": "Infrastructure",
+      "slug": "infrastructure"
     },
     {
       "id": "urn:ngm:class:multiverse",
@@ -192,9 +217,29 @@
       "slug": "real-time-control"
     },
     {
+      "id": "urn:ngm:class:robo-actuation-and-control",
+      "label": "Actuation and Control",
+      "slug": "robo-actuation-and-control"
+    },
+    {
+      "id": "urn:ngm:class:robotic-system",
+      "label": "Robotic System",
+      "slug": "robotic-system"
+    },
+    {
       "id": "urn:ngm:class:robotics",
       "label": "Robotics",
       "slug": "robotics"
+    },
+    {
+      "id": "urn:ngm:class:sc-platform-and-environment",
+      "label": "Platform and Environment",
+      "slug": "sc-platform-and-environment"
+    },
+    {
+      "id": "urn:ngm:class:systems-engineering",
+      "label": "Systems Engineering",
+      "slug": "systems-engineering"
     },
     {
       "id": "urn:ngm:class:ai-research-area",
@@ -212,44 +257,19 @@
       "slug": "automation"
     },
     {
-      "id": "urn:ngm:class:control-system",
-      "label": "Control System",
-      "slug": "control-system"
+      "id": "urn:ngm:class:robo-robot-type",
+      "label": "Robot Type",
+      "slug": "robo-robot-type"
     },
     {
-      "id": "urn:ngm:class:infrastructure",
-      "label": "Infrastructure",
-      "slug": "infrastructure"
-    },
-    {
-      "id": "urn:ngm:class:semantic-spatial-web-layer",
-      "label": "Semantic Spatial Web Layer",
-      "slug": "semantic-spatial-web-layer"
-    },
-    {
-      "id": "urn:ngm:class:feedback-systems",
-      "label": "Feedback Systems",
-      "slug": "feedback-systems"
-    },
-    {
-      "id": "urn:ngm:class:robo-actuation-and-control",
-      "label": "Actuation and Control",
-      "slug": "robo-actuation-and-control"
-    },
-    {
-      "id": "urn:ngm:class:robotic-system",
-      "label": "Robotic System",
-      "slug": "robotic-system"
+      "id": "urn:ngm:class:spatial-web",
+      "label": "Spatial Web",
+      "slug": "spatial-web"
     },
     {
       "id": "urn:ngm:class:software-engineering",
       "label": "Software Engineering",
       "slug": "software-engineering"
-    },
-    {
-      "id": "urn:ngm:class:robo-robot-type",
-      "label": "Robot Type",
-      "slug": "robo-robot-type"
     }
   ],
   "inheritedRelations": {
@@ -279,12 +299,12 @@
         "label": "Fragment Shader"
       },
       {
-        "id": "urn:ngm:class:rasteriser",
-        "label": "Rasteriser"
+        "id": "urn:ngm:class:post-processing",
+        "label": "Post Processing"
       },
       {
-        "id": "urn:ngm:class:ray-tracing-stage",
-        "label": "Ray Tracing Stage"
+        "id": "urn:ngm:class:rasteriser",
+        "label": "Rasteriser"
       }
     ],
     "requires": [
@@ -305,6 +325,10 @@
         "label": "Memory Bandwidth"
       },
       {
+        "id": "urn:ngm:class:scene-graph",
+        "label": "Scene Graph"
+      },
+      {
         "id": "urn:ngm:class:shader-compilation",
         "label": "Shader Compilation"
       },
@@ -315,10 +339,6 @@
       {
         "id": "urn:ngm:class:vertex-buffer",
         "label": "Vertex Buffer"
-      },
-      {
-        "id": "urn:ngm:class:3-d-geometry",
-        "label": "3D Geometry"
       }
     ],
     "enables": [
@@ -329,6 +349,10 @@
       {
         "id": "urn:ngm:class:global-illumination",
         "label": "Global Illumination"
+      },
+      {
+        "id": "urn:ngm:class:immersive-experience",
+        "label": "Immersive Experience"
       },
       {
         "id": "urn:ngm:class:neural-rendering",
@@ -349,10 +373,6 @@
       {
         "id": "urn:ngm:class:ray-tracing",
         "label": "Ray Tracing"
-      },
-      {
-        "id": "urn:ngm:class:real-time-rendering",
-        "label": "Real-Time Rendering"
       }
     ],
     "dependsOn": [
@@ -361,12 +381,20 @@
         "label": "BVH Acceleration Structure"
       },
       {
+        "id": "urn:ngm:class:driver-model",
+        "label": "Driver Model"
+      },
+      {
         "id": "urn:ngm:class:gpu-architecture",
         "label": "GPU Architecture"
       },
       {
         "id": "urn:ngm:class:linear-algebra",
         "label": "Linear Algebra"
+      },
+      {
+        "id": "urn:ngm:class:memory-bandwidth",
+        "label": "Memory Bandwidth"
       },
       {
         "id": "urn:ngm:class:memory-hierarchy",
@@ -379,14 +407,6 @@
       {
         "id": "urn:ngm:class:simd-processing",
         "label": "SIMD Processing"
-      },
-      {
-        "id": "urn:ngm:class:cache-coherence",
-        "label": "Cache Coherence"
-      },
-      {
-        "id": "urn:ngm:class:synchronisation-primitive",
-        "label": "Synchronisation Primitive"
       }
     ],
     "implements": [
@@ -419,8 +439,8 @@
         "label": "Visibility Buffer Rendering"
       },
       {
-        "id": "urn:ngm:class:communication-protocol",
-        "label": "Communication Protocol"
+        "id": "urn:ngm:class:constant-bandwidth-server",
+        "label": "Constant Bandwidth Server"
       }
     ],
     "contrastsWith": [
@@ -463,12 +483,16 @@
         "label": "GPU Compute"
       },
       {
-        "id": "urn:ngm:class:computer-vision",
-        "label": "Computer Vision"
+        "id": "urn:ngm:class:machine-learning-accelerator",
+        "label": "Machine Learning Accelerator"
       },
       {
         "id": "urn:ngm:class:neural-rendering",
         "label": "Neural Rendering"
+      },
+      {
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
       },
       {
         "id": "urn:ngm:class:ray-tracing",
@@ -485,13 +509,13 @@
       {
         "id": "urn:ngm:class:gpu-computing",
         "label": "GPU Computing"
-      },
-      {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
       }
     ],
     "uses": [
+      {
+        "id": "urn:ngm:class:3-d-rendering-engine",
+        "label": "3D Rendering Engine"
+      },
       {
         "id": "urn:ngm:class:directx-12",
         "label": "DirectX 12"
@@ -517,12 +541,8 @@
         "label": "Metal"
       },
       {
-        "id": "urn:ngm:class:spir-v",
-        "label": "SPIR-V"
-      },
-      {
-        "id": "urn:ngm:class:vulkan",
-        "label": "Vulkan"
+        "id": "urn:ngm:class:metal-api",
+        "label": "Metal Api"
       }
     ],
     "supports": [
@@ -585,12 +605,12 @@
         "label": "W3C WebGPU"
       },
       {
-        "id": "urn:ngm:class:siggraph",
-        "label": "SIGGRAPH"
+        "id": "urn:ngm:class:world-wide-web-consortium",
+        "label": "World Wide Web Consortium"
       },
       {
-        "id": "urn:ngm:class:acm",
-        "label": "ACM"
+        "id": "urn:ngm:class:siggraph",
+        "label": "SIGGRAPH"
       }
     ],
     "partOf": [
@@ -637,8 +657,16 @@
         "label": "Compute Shader"
       },
       {
+        "id": "urn:ngm:class:level-of-detail",
+        "label": "Level of Detail"
+      },
+      {
         "id": "urn:ngm:class:neural-rendering",
         "label": "Neural Rendering"
+      },
+      {
+        "id": "urn:ngm:class:occlusion-culling",
+        "label": "Occlusion Culling"
       },
       {
         "id": "urn:ngm:class:photorealistic-rendering",
@@ -649,16 +677,8 @@
         "label": "Physically Based Rendering"
       },
       {
-        "id": "urn:ngm:class:pixel-shader",
-        "label": "Pixel Shader"
-      },
-      {
-        "id": "urn:ngm:class:real-time-rendering-pipeline",
-        "label": "Real-Time Rendering Pipeline"
-      },
-      {
-        "id": "urn:ngm:class:render-pipeline",
-        "label": "Render Pipeline"
+        "id": "urn:ngm:class:physics-engine",
+        "label": "Physics Engine"
       }
     ]
   },

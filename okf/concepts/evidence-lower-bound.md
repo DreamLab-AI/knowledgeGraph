@@ -4,7 +4,7 @@ type: Class
 title: Evidence Lower Bound
 resource: urn:ngm:class:evidence-lower-bound
 domain: machine-learning
-description: The evidence lower bound (ELBO) is a tractable lower bound on the log marginal likelihood of observed data under a probabilistic model with latent variables. Maximising the ELBO is equivalent to minimising the divergence between an approximate posterior and the true posterior, making intractable inference tractable. It is the training objective of variational autoencoders and a cornerstone of vari
+description: "The evidence lower bound (ELBO) is a tractable lower bound on the log marginal likelihood, or evidence, of observed data under a latent-variable probabilistic model. It is the objective that variational inference maximises: raising it tightens the bound and, equivalently, brings an approximate posterior closer to the true posterior in Kullback-Leibler divergence. It is the training loss of variati"
 maturity: established
 quality: 0.62
 is-a:
@@ -54,7 +54,7 @@ uses:
   - urn:ngm:class:reparameterisation-trick
   - urn:ngm:class:monte-carlo-estimation
   - urn:ngm:class:mean-field-approximation
-  - urn:ngm:class:normalising-flows
+  - urn:ngm:class:normalising-flow
 supports:
   - urn:ngm:class:variational-autoencoder
   - urn:ngm:class:generative-model
@@ -74,9 +74,9 @@ relatedTo:
   - urn:ngm:class:information-theory
   - urn:ngm:class:latent-variable-model
   - urn:ngm:class:expectation-maximisation
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:30:00Z"}
 ---
 
 # Evidence Lower Bound
 
-The evidence lower bound (ELBO) is a tractable lower bound on the log marginal likelihood of observed data under a probabilistic model with latent variables. Maximising the ELBO is equivalent to minimising the divergence between an approximate posterior and the true posterior, making intractable inference tractable. It is the training objective of variational autoencoders and a cornerstone of variational inference.
+The evidence lower bound (ELBO) is a tractable lower bound on the log marginal likelihood, or evidence, of observed data under a latent-variable probabilistic model. It is the objective that variational inference maximises: raising it tightens the bound and, equivalently, brings an approximate posterior closer to the true posterior in Kullback-Leibler divergence. It is the training loss of variational autoencoders and underlies the standard objectives of diffusion models.

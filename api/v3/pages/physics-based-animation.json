@@ -28,8 +28,8 @@
   "relationships": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:collision-detection-system",
-        "label": "Collision Detection System"
+        "id": "urn:ngm:class:collision-detection",
+        "label": "Collision Detection"
       },
       {
         "id": "urn:ngm:class:constraint-solver",
@@ -72,8 +72,8 @@
         "label": "Dynamic Character Animation"
       },
       {
-        "id": "urn:ngm:class:particle-systems",
-        "label": "Particle Systems"
+        "id": "urn:ngm:class:particle-system",
+        "label": "Particle System"
       }
     ],
     "dependsOn": [
@@ -222,8 +222,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",
@@ -381,8 +381,8 @@
       "label": "Cloth Simulation"
     },
     {
-      "slug": "collision-detection-system",
-      "label": "Collision Detection System"
+      "slug": "collision-detection",
+      "label": "Collision Detection"
     },
     {
       "slug": "constraint-solver",

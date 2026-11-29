@@ -4,11 +4,11 @@ type: Class
 title: AI Scrapers
 resource: urn:ngm:class:ai-scrapers
 domain: artificial-intelligence
-description: AI Scrapers are automated software agents (web crawlers, retrieval bots, and content-fetching pipelines) operated by foundation-model laboratories, AI search vendors, retrieval-augmented-generation services, dataset aggregators, and synthetic-media producers for the purpose of harvesting publicly...
+description: "AI scrapers are automated web clients operated by AI developers, AI search products and data brokers to collect web content for model training, retrieval and answer generation. They differ from classic search crawlers mainly in purpose: the content they fetch is used to build or ground generative models, which may answer users directly rather than send traffic back to the source. This has made the"
 maturity: established
 quality: 0.52
 is-a:
-  - urn:ngm:class:ai-agent-system
+  - urn:ngm:class:ai-agent
   - urn:ngm:class:web-crawler
   - urn:ngm:class:automated-agent
   - urn:ngm:class:data-acquisition-pipeline
@@ -45,7 +45,7 @@ dependsOn:
 implements:
   - urn:ngm:class:content-type-negotiation
   - urn:ngm:class:de-duplication-hashing
-  - urn:ngm:class:http-protocol
+  - urn:ngm:class:http
   - urn:ngm:class:politeness-throttling
   - urn:ngm:class:robots-exclusion-protocol
 contrastsWith:
@@ -68,8 +68,6 @@ supports:
   - urn:ngm:class:rag-pipeline
   - urn:ngm:class:ai-search
   - urn:ngm:class:generative-ai
-  - urn:ngm:class:multimodal-model-training
-  - urn:ngm:class:rag-pipelines
 standardizedBy:
   - urn:ngm:class:eu-ai-act-regulatory-instrument-article-53
   - urn:ngm:class:gpai-code-of-practice
@@ -83,9 +81,9 @@ relatedTo:
   - urn:ngm:class:web-scraping
   - urn:ngm:class:data-protection
   - urn:ngm:class:training-data
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T23:30:00Z"}
 ---
 
 # AI Scrapers
 
-AI Scrapers are automated software agents (web crawlers, retrieval bots, and content-fetching pipelines) operated by foundation-model laboratories, AI search vendors, retrieval-augmented-generation services, dataset aggregators, and synthetic-media producers for the purpose of harvesting publicly...
+AI scrapers are automated web clients operated by AI developers, AI search products and data brokers to collect web content for model training, retrieval and answer generation. They differ from classic search crawlers mainly in purpose: the content they fetch is used to build or ground generative models, which may answer users directly rather than send traffic back to the source. This has made their identification, permissioning and compensation a central issue in web governance and copyright law.

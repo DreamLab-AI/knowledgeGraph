@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Software Engineering Agents
 resource: urn:ngm:class:software-engineering-agents
-domain: ai
+domain: artificial-intelligence
 description: Software engineering agents are autonomous or semi-autonomous AI systems built on large language models that perform software development tasks — reading and editing codebases, running tests, debugging, and opening pull requests — by planning multi-step actions and invoking developer tools. They operate over real repositories using file navigation, shell execution, and version-control integration,
 maturity: emerging
 quality: 0.8

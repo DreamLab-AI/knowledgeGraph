@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A software library that provides the building blocks for defining, training and deploying deep neural networks, including tensor operations, automatic differentiation and hardware acceleration.",
+  "definition": "A deep learning framework is a software library for defining, training and deploying neural networks. It supplies multi-dimensional array (tensor) operations, an automatic differentiation engine that computes gradients of a loss function, optimisers, reusable layer definitions and backends that run the computation on CPUs, GPUs and other accelerators. Frameworks differ chiefly in how they represent computation: as a graph built while the program runs, a graph declared in advance, or a set of composable function transformations.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:deep-learning",
@@ -24,10 +24,6 @@
     {
       "id": "urn:ngm:class:machine-learning-software",
       "label": "Machine Learning Software"
-    },
-    {
-      "id": "urn:ngm:class:deep-learning-domain",
-      "label": "Deep Learning Domain"
     },
     {
       "id": "urn:ngm:class:machine-learning",
@@ -96,8 +92,8 @@
         "label": "Neural Network Training"
       },
       {
-        "id": "urn:ngm:class:model-inference",
-        "label": "Model Inference"
+        "id": "urn:ngm:class:inference",
+        "label": "Inference"
       },
       {
         "id": "urn:ngm:class:transfer-learning",
@@ -136,8 +132,8 @@
         "label": "Convolutional Neural Network"
       },
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
         "id": "urn:ngm:class:recurrent-neural-network",
@@ -334,11 +330,15 @@
         "label": "Computational Infrastructure"
       },
       {
-        "id": "urn:ngm:class:optimisation-algorithm",
-        "label": "Optimisation Algorithm"
+        "id": "urn:ngm:class:neural-network-architecture",
+        "label": "Neural Network Architecture"
       }
     ],
     "enables": [
+      {
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
+      },
       {
         "id": "urn:ngm:class:computer-vision",
         "label": "Computer Vision"
@@ -356,20 +356,16 @@
         "label": "Object Detection"
       },
       {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
+        "id": "urn:ngm:class:adaptive-npcs",
+        "label": "Adaptive NPCs"
       },
       {
         "id": "urn:ngm:class:autonomous-system",
         "label": "Autonomous Systems"
       },
       {
-        "id": "urn:ngm:class:deep-learning",
-        "label": "Deep Learning"
-      },
-      {
-        "id": "urn:ngm:class:generative-ai",
-        "label": "Generative AI"
+        "id": "urn:ngm:class:content-generation",
+        "label": "Content Generation"
       }
     ],
     "dependsOn": [
@@ -468,8 +464,8 @@
         "label": "Blockchain Validation"
       },
       {
-        "id": "urn:ngm:class:decentralized-ai",
-        "label": "Decentralized AI"
+        "id": "urn:ngm:class:decentralised-ai",
+        "label": "Decentralised Ai"
       },
       {
         "id": "urn:ngm:class:lightning-network",
@@ -484,16 +480,16 @@
         "label": "Association Rule Learning"
       },
       {
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
+      },
+      {
         "id": "urn:ngm:class:data-governance",
         "label": "Data Governance"
       },
       {
         "id": "urn:ngm:class:geospatial-feature-extraction",
         "label": "Geospatial Feature Extraction"
-      },
-      {
-        "id": "urn:ngm:class:responsible-ai",
-        "label": "Responsible AI"
       }
     ],
     "uses": [
@@ -532,8 +528,8 @@
     ],
     "supports": [
       {
-        "id": "urn:ngm:class:decentralized-ai",
-        "label": "Decentralized AI"
+        "id": "urn:ngm:class:decentralised-ai",
+        "label": "Decentralised Ai"
       },
       {
         "id": "urn:ngm:class:decision-support",
@@ -574,8 +570,8 @@
         "label": "NIST AI Standards"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -693,7 +689,7 @@
       "label": "Convolutional Neural Network"
     },
     {
-      "slug": "transformer",
+      "slug": "transformer-architecture",
       "label": "Transformer"
     },
     {
@@ -709,8 +705,8 @@
       "label": "Transfer Learning"
     },
     {
-      "slug": "model-inference",
-      "label": "Model Inference"
+      "slug": "inference",
+      "label": "Inference"
     },
     {
       "slug": "mixed-precision-training",
@@ -815,5 +811,122 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1502.05767"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/323533a0"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1412.6980"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1711.05101"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1710.03740"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1605.02688"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1408.5093"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1605.08695"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1912.01703"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://github.com/jax-ml/jax"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/3315508.3329973"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://docs.jax.dev/en/latest/changelog.html"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://pytorch.org/foundation/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://developers.googleblog.com/whats-new-in-tensorflow-221/"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://keras.io/keras_3/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://axiomi.si/guides/best-ml-frameworks-python"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1910.02054"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1909.08053"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2205.14135"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2106.09685"
+    },
+    {
+      "id": "21",
+      "rel": "standard",
+      "resource": "https://onnx.ai/news.html"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://github.com/microsoft/onnxruntime/releases/"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://pytorch.org/newsletter/november-2026/"
+    }
+  ]
 }

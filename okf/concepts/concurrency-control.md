@@ -8,7 +8,7 @@ description: Concurrency control is the set of techniques that coordinate simult
 maturity: mature
 quality: 0.62
 is-a:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
 requires:
   - urn:ngm:class:transaction
   - urn:ngm:class:data-consistency
@@ -21,13 +21,13 @@ implements:
 contrastsWith:
   - urn:ngm:class:conflict-resolution
 bridgesTo:
-  - urn:ngm:class:database-system
+  - urn:ngm:class:database
 uses:
   - urn:ngm:class:transaction
 supports:
-  - urn:ngm:class:database-system
+  - urn:ngm:class:database
 partOf:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
 relatedTo:
   - urn:ngm:class:conflict-resolution
   - urn:ngm:class:state-synchronisation

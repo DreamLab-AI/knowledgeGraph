@@ -11,7 +11,7 @@ is-a:
   - urn:ngm:class:blockchain
   - urn:ngm:class:sidechain
 requires:
-  - urn:ngm:class:evm
+  - urn:ngm:class:ethereum-smart-contract-platform-virtual-machine
   - urn:ngm:class:proof-of-stake
 bridgesTo:
   - urn:ngm:class:gnosis-safe

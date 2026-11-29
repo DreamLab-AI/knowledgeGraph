@@ -11,7 +11,6 @@ is-a:
   - urn:ngm:class:bc-protocol-and-consensus
   - urn:ngm:class:blockchain-entity
   - urn:ngm:class:network-component
-  - urn:ngm:class:network-component
 requires:
   - urn:ngm:class:block
   - urn:ngm:class:blockchain-network
@@ -26,10 +25,11 @@ contrastsWith:
 bridgesTo:
   - urn:ngm:class:game-theory
   - urn:ngm:class:mechanism-design
-  - urn:ngm:class:distributed-systems
-  - urn:ngm:class:ai-agent-system
+  - urn:ngm:class:distributed-system
+  - urn:ngm:class:ai-agent
 partOf:
   - urn:ngm:class:security
+  - urn:ngm:class:blockchain
 relatedTo:
   - urn:ngm:class:51-attack
   - urn:ngm:class:mining-pool
@@ -39,7 +39,7 @@ relatedTo:
   - urn:ngm:class:hash-rate
   - urn:ngm:class:proof-of-work
   - urn:ngm:class:nakamoto-consensus
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:owl-lift/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Selfish Mining

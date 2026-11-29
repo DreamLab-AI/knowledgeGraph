@@ -44,8 +44,8 @@
         "label": "Warehouse Automation"
       },
       {
-        "id": "urn:ngm:class:logistics-management",
-        "label": "Logistics Management"
+        "id": "urn:ngm:class:logistics",
+        "label": "Logistics"
       }
     ],
     "dependsOn": [
@@ -65,10 +65,6 @@
       {
         "id": "urn:ngm:class:warehouse-automation",
         "label": "Warehouse Automation"
-      },
-      {
-        "id": "urn:ngm:class:fleet-management",
-        "label": "Robot Fleet Management"
       },
       {
         "id": "urn:ngm:class:fleet-management",

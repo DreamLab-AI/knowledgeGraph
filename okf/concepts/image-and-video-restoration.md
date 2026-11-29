@@ -4,7 +4,7 @@ type: Class
 title: Image and Video Restoration
 resource: urn:ngm:class:image-and-video-restoration
 domain: artificial-intelligence
-description: Image and Video Restoration is a computational imaging discipline within the artificial-intelligence and computer-vision domain concerned with recovering high-quality, perceptually faithful visual content from degraded observations, where degradation encompasses noise corruption (Gaussian/Poisson...
+description: "Image and video restoration is the part of [[Computer Vision]] and [[Computational Photography]] that recovers a clean, high-quality image or video sequence from a degraded observation. The degradation may be noise, blur, low resolution, compression artefacts, scratches or missing regions. Because many clean signals can explain the same degraded input, restoration is an ill-posed inverse problem, "
 maturity: established
 quality: 0.52
 is-a:
@@ -23,8 +23,6 @@ hasPart:
   - urn:ngm:class:perceptual-loss-function
   - urn:ngm:class:quality-assessment-metric
   - urn:ngm:class:super-resolution
-  - urn:ngm:class:super-resolution
-  - urn:ngm:class:inpainting
 requires:
   - urn:ngm:class:deep-learning-framework
   - urn:ngm:class:degradation-prior
@@ -41,9 +39,9 @@ enables:
 dependsOn:
   - urn:ngm:class:convolutional-neural-network
   - urn:ngm:class:transformer-architecture
-  - urn:ngm:class:diffusion-models
+  - urn:ngm:class:diffusion-model
   - urn:ngm:class:perceptual-loss
-  - urn:ngm:class:generative-adversarial-networks
+  - urn:ngm:class:generative-adversarial-network
   - urn:ngm:class:self-attention-mechanism
 implements:
   - urn:ngm:class:code-former
@@ -53,7 +51,6 @@ implements:
   - urn:ngm:class:swinir
   - urn:ngm:class:nafnet
   - urn:ngm:class:lama-inpainting
-  - urn:ngm:class:stable-diffusion
   - urn:ngm:class:dncnn
   - urn:ngm:class:stablesr
   - urn:ngm:class:difface
@@ -79,7 +76,6 @@ supports:
   - urn:ngm:class:immersive-media
   - urn:ngm:class:medical-imaging
   - urn:ngm:class:remote-sensing
-  - urn:ngm:class:film-production
 standardizedBy:
   - urn:ngm:class:cvpr
   - urn:ngm:class:eccv
@@ -90,13 +86,13 @@ standardizedBy:
 relatedTo:
   - urn:ngm:class:computational-imaging
   - urn:ngm:class:image-enhancement
-  - urn:ngm:class:diffusion-models
-  - urn:ngm:class:generative-adversarial-networks
+  - urn:ngm:class:diffusion-model
+  - urn:ngm:class:generative-adversarial-network
   - urn:ngm:class:generative-ai
   - urn:ngm:class:computer-vision-video-analysis
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:59:51Z"}
 ---
 
 # Image and Video Restoration
 
-Image and Video Restoration is a computational imaging discipline within the artificial-intelligence and computer-vision domain concerned with recovering high-quality, perceptually faithful visual content from degraded observations, where degradation encompasses noise corruption (Gaussian/Poisson...
+Image and video restoration is the part of [[Computer Vision]] and [[Computational Photography]] that recovers a clean, high-quality image or video sequence from a degraded observation. The degradation may be noise, blur, low resolution, compression artefacts, scratches or missing regions. Because many clean signals can explain the same degraded input, restoration is an ill-posed inverse problem, solved with priors that are either hand-designed or learned from data. In video the output must also stay consistent from frame to frame.

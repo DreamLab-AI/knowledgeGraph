@@ -3,8 +3,8 @@ okf_version: "0.2"
 type: Class
 title: AUTOMATIC1111 WebUI
 resource: urn:ngm:class:automatic-1111-web-ui
-domain: ai
-description: AUTOMATIC1111 WebUI (also referred to as sd-webui or A1111) is an open-source, community-maintained browser-based graphical interface for running Stable Diffusion latent diffusion models locally on consumer and professional GPU hardware. Built in Python with a Gradio front end, it wraps the core Stable Diffusion inference pipeline in an accessible point-and-click UI that exposes text-to-image gene
+domain: artificial-intelligence
+description: AUTOMATIC1111 WebUI, also called stable-diffusion-webui, sd-webui or A1111, is an open-source browser interface for running Stable Diffusion image models on local hardware. Written in Python on PyTorch with a Gradio front end, it provides text-to-image generation, image-to-image transformation, inpainting, upscaling, model-training tabs, a REST API and an extension mechanism. First released in Aug
 maturity: established
 quality: 0.85
 is-a:
@@ -28,6 +28,7 @@ requires:
   - urn:ngm:class:clip
   - urn:ngm:class:variational-autoencoder
   - urn:ngm:class:u-net
+  - urn:ngm:class:python-runtime
 enables:
   - urn:ngm:class:image-to-image
   - urn:ngm:class:inpainting
@@ -37,6 +38,7 @@ enables:
   - urn:ngm:class:kohya-dreambooth-and-similar
   - urn:ngm:class:local-ai
   - urn:ngm:class:textual-inversion
+  - urn:ngm:class:text-to-image-generation
 dependsOn:
   - urn:ngm:class:python
   - urn:ngm:class:gradio
@@ -52,7 +54,6 @@ implements:
 contrastsWith:
   - urn:ngm:class:comfy-ui
   - urn:ngm:class:invoke-ai
-  - urn:ngm:class:comfy-ui
 uses:
   - urn:ngm:class:lora
   - urn:ngm:class:textual-inversion
@@ -83,10 +84,10 @@ relatedTo:
   - urn:ngm:class:prompt-engineering
   - urn:ngm:class:latent-diffusion
   - urn:ngm:class:stable-diffusion
-  - urn:ngm:class:image-generation
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:hugging-face-model-hub
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:30:00Z"}
 ---
 
 # AUTOMATIC1111 WebUI
 
-AUTOMATIC1111 WebUI (also referred to as sd-webui or A1111) is an open-source, community-maintained browser-based graphical interface for running Stable Diffusion latent diffusion models locally on consumer and professional GPU hardware. Built in Python with a Gradio front end, it wraps the core Stable Diffusion inference pipeline in an accessible point-and-click UI that exposes text-to-image generation, image-to-image transformation, inpainting, outpainting, upscaling, model training tabs, and an extensible plugin architecture. Since its first public release in August 2022, it has accumulated over 160,000 GitHub stars, making it one of the most-starred open-source AI repositories in history and the dominant entry point for local Stable Diffusion experimentation.
+AUTOMATIC1111 WebUI, also called stable-diffusion-webui, sd-webui or A1111, is an open-source browser interface for running Stable Diffusion image models on local hardware. Written in Python on PyTorch with a Gradio front end, it provides text-to-image generation, image-to-image transformation, inpainting, upscaling, model-training tabs, a REST API and an extension mechanism. First released in August 2022, it became the default way to run Stable Diffusion locally and is now a feature-stable legacy platform.

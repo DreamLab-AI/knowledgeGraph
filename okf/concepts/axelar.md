@@ -8,7 +8,7 @@ description: Axelar is a decentralised cross-chain communication network that en
 maturity: emerging
 quality: 0.72
 is-a:
-  - urn:ngm:class:cross-chain-interoperability
+  - urn:ngm:class:blockchain-interoperability
 hasPart:
   - urn:ngm:class:smart-contract
   - urn:ngm:class:token
@@ -37,7 +37,7 @@ uses:
   - urn:ngm:class:consensus-mechanism
   - urn:ngm:class:message-passing
 supports:
-  - urn:ngm:class:evm
+  - urn:ngm:class:ethereum-smart-contract-platform-virtual-machine
   - urn:ngm:class:non-evm-chain
   - urn:ngm:class:defi-protocol
 partOf:

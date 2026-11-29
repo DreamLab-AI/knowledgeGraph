@@ -14,7 +14,6 @@ requires:
   - urn:ngm:class:glsl
   - urn:ngm:class:java-script
   - urn:ngm:class:html-canvas
-  - urn:ngm:class:glsl
 enables:
   - urn:ngm:class:real-time-rendering
   - urn:ngm:class:web-xr
@@ -39,9 +38,7 @@ uses:
   - urn:ngm:class:shader
   - urn:ngm:class:texture-mapping
   - urn:ngm:class:rasterization
-  - urn:ngm:class:shader
   - urn:ngm:class:vertex-buffer-object
-  - urn:ngm:class:rasterization
 standardizedBy:
   - urn:ngm:class:khronos-group
 relatedTo:

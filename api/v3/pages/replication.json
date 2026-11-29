@@ -38,8 +38,8 @@
         "label": "Consensus Protocol"
       },
       {
-        "id": "urn:ngm:class:network-partition-tolerance",
-        "label": "Network Partition Tolerance"
+        "id": "urn:ngm:class:partition-tolerance",
+        "label": "Partition Tolerance"
       }
     ],
     "enables": [
@@ -54,6 +54,14 @@
       {
         "id": "urn:ngm:class:scalability",
         "label": "Read Scalability"
+      },
+      {
+        "id": "urn:ngm:class:fault-tolerance",
+        "label": "Fault Tolerance"
+      },
+      {
+        "id": "urn:ngm:class:high-availability",
+        "label": "High Availability"
       }
     ],
     "dependsOn": [
@@ -64,9 +72,22 @@
       {
         "id": "urn:ngm:class:leader-election",
         "label": "Leader Election"
+      },
+      {
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
+      },
+      {
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
       }
     ],
-    "implements": [],
+    "implements": [
+      {
+        "id": "urn:ngm:class:data-replication",
+        "label": "Data Replication"
+      }
+    ],
     "contrastsWith": [
       {
         "id": "urn:ngm:class:sharding",
@@ -109,8 +130,8 @@
         "label": "High Availability"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       }
     ],
     "relatedTo": [
@@ -123,12 +144,20 @@
         "label": "CAP Theorem"
       },
       {
-        "id": "urn:ngm:class:raft-consensus",
+        "id": "urn:ngm:class:raft",
         "label": "RAFT Consensus"
       },
       {
         "id": "urn:ngm:class:paxos",
         "label": "Paxos"
+      },
+      {
+        "id": "urn:ngm:class:data-management",
+        "label": "Data Management"
+      },
+      {
+        "id": "urn:ngm:class:database",
+        "label": "Database"
       }
     ]
   },
@@ -296,10 +325,6 @@
         "label": "Durability"
       },
       {
-        "id": "urn:ngm:class:high-availability",
-        "label": "High Availability"
-      },
-      {
         "id": "urn:ngm:class:zero-downtime-deployment",
         "label": "Zero Downtime Deployment"
       },
@@ -310,6 +335,10 @@
       {
         "id": "urn:ngm:class:risk-assessment",
         "label": "Risk Assessment"
+      },
+      {
+        "id": "urn:ngm:class:safety-assurance",
+        "label": "Safety Assurance"
       }
     ],
     "dependsOn": [
@@ -342,8 +371,8 @@
         "label": "Redundancy"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:monitoring",
+        "label": "Monitoring"
       }
     ],
     "implements": [
@@ -454,6 +483,10 @@
         "label": "Erasure Coding"
       },
       {
+        "id": "urn:ngm:class:failover",
+        "label": "Failover"
+      },
+      {
         "id": "urn:ngm:class:gossip-protocol",
         "label": "Gossip Protocol"
       },
@@ -474,12 +507,8 @@
         "label": "Reed-Solomon Coding"
       },
       {
-        "id": "urn:ngm:class:vector-clocks",
-        "label": "Vector Clocks"
-      },
-      {
-        "id": "urn:ngm:class:knowledge-graph",
-        "label": "Knowledge Graph"
+        "id": "urn:ngm:class:vector-clock",
+        "label": "Vector Clock"
       }
     ],
     "supports": [
@@ -508,12 +537,12 @@
         "label": "Financial Trading Systems"
       },
       {
-        "id": "urn:ngm:class:medical-devices",
-        "label": "Medical Devices"
+        "id": "urn:ngm:class:graceful-degradation",
+        "label": "Graceful Degradation"
       },
       {
-        "id": "urn:ngm:class:ai-trustworthiness-dimensions",
-        "label": "AI Trustworthiness Dimensions"
+        "id": "urn:ngm:class:medical-devices",
+        "label": "Medical Devices"
       }
     ],
     "standardizedBy": [
@@ -558,12 +587,20 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
+      },
+      {
         "id": "urn:ngm:class:byzantine-generals-problem",
         "label": "Byzantine Generals Problem"
       },
       {
         "id": "urn:ngm:class:chaos-engineering",
         "label": "Chaos Engineering"
+      },
+      {
+        "id": "urn:ngm:class:crash-fault-tolerance",
+        "label": "Crash Fault Tolerance"
       },
       {
         "id": "urn:ngm:class:distributed-consensus",
@@ -580,19 +617,19 @@
       {
         "id": "urn:ngm:class:linearizability",
         "label": "Linearisability"
-      },
-      {
-        "id": "urn:ngm:class:site-reliability-engineering",
-        "label": "Site Reliability Engineering"
-      },
-      {
-        "id": "urn:ngm:class:spacecraft-redundancy",
-        "label": "Spacecraft Redundancy"
       }
     ]
   },
   "wikilinks": [],
   "backlinks": [
+    {
+      "slug": "availability",
+      "label": "Availability"
+    },
+    {
+      "slug": "fault-tolerance-system",
+      "label": "Fault Tolerance System"
+    },
     {
       "slug": "fault-tolerance",
       "label": "Fault Tolerance"
@@ -600,6 +637,10 @@
     {
       "slug": "graph-database",
       "label": "Graph Database"
+    },
+    {
+      "slug": "offline-operation",
+      "label": "Offline Operation"
     },
     {
       "slug": "reproducibility",

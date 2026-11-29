@@ -35,14 +35,14 @@ bridgesTo:
   - urn:ngm:class:digital-identity
   - urn:ngm:class:data-governance
 uses:
-  - urn:ngm:class:distributed-ledger-technology
+  - urn:ngm:class:distributed-ledger
   - urn:ngm:class:cryptographic-hash-function
   - urn:ngm:class:public-key-infrastructure
 supports:
   - urn:ngm:class:supply-chain-management
   - urn:ngm:class:trade-finance
 partOf:
-  - urn:ngm:class:enterprise-blockchain-architecture
+  - urn:ngm:class:enterprise-blockchain
 relatedTo:
   - urn:ngm:class:blockchain
   - urn:ngm:class:distributed-consensus

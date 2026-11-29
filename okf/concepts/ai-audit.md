@@ -4,7 +4,7 @@ type: Class
 title: AI Audit
 resource: urn:ngm:class:ai-audit
 domain: artificial-intelligence
-description: A systematic, independent examination and evaluation of an artificial intelligence system's design, development processes, deployment procedures, operational performance, documentation, governance arrangements, and compliance with applicable requirements, conducted by qualified assessors to verify conformity with specified standards, regulations, ethical principles, or organisational policies, and
+description: An AI audit is a systematic, evidence-based and ideally independent examination of an artificial intelligence system and the organisation that builds or uses it. Auditors test the system's behaviour, data and documentation, review the surrounding processes and governance, and compare what they find against criteria such as law, standards or internal policy. The output is a report of findings and r
 maturity: draft
 quality: 0.7
 is-a:
@@ -13,7 +13,6 @@ hasPart:
   - urn:ngm:class:compliance-audit
 requires:
   - urn:ngm:class:ai-documentation-standards
-  - urn:ngm:class:ai-documentation
   - urn:ngm:class:access-to-systems-and-personnel
 enables:
   - urn:ngm:class:accountability
@@ -21,11 +20,11 @@ enables:
   - urn:ngm:class:third-party-certification
   - urn:ngm:class:conformity-assessment
 implements:
-  - urn:ngm:class:iso-iec-42001-2023
+  - urn:ngm:class:iso-iec-42001
 contrastsWith:
   - urn:ngm:class:internal-audit
 bridgesTo:
-  - urn:ngm:class:ai-agent-system
+  - urn:ngm:class:ai-agent
   - urn:ngm:class:eu-ai-act
 uses:
   - urn:ngm:class:ai-monitoring
@@ -41,9 +40,9 @@ partOf:
   - urn:ngm:class:ai-governance
 relatedTo:
   - urn:ngm:class:algorithmic-accountability
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T22:00:00Z"}
 ---
 
 # AI Audit
 
-A systematic, independent examination and evaluation of an artificial intelligence system's design, development processes, deployment procedures, operational performance, documentation, governance arrangements, and compliance with applicable requirements, conducted by qualified assessors to verify conformity with specified standards, regulations, ethical principles, or organisational policies, and to identify deficiencies, risks, or opportunities for improvement, producing documented findings and recommendations that support accountability, transparency, and continuous enhancement of AI system trustworthiness.
+An AI audit is a systematic, evidence-based and ideally independent examination of an artificial intelligence system and the organisation that builds or uses it. Auditors test the system's behaviour, data and documentation, review the surrounding processes and governance, and compare what they find against criteria such as law, standards or internal policy. The output is a report of findings and recommendations that supports accountability and corrective action.

@@ -4,18 +4,18 @@
   "slug": "computational-biology",
   "public": true,
   "classIri": "urn:ngm:class:computational-biology",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Computational biology is the application of computational methods, mathematical modelling, statistical inference, and data analysis to understand biological systems and processes at every scale of organisation, from individual molecules and cells through tissues, organisms, populations, and ecosystems. It develops algorithms and models to interpret molecular, cellular, and organismal data, spanning sequence analysis, structural prediction, systems modelling, and simulation. The discipline increasingly relies on machine learning and deep learning to extract patterns from large and complex biological datasets, and is the parent domain of bioinformatics.",
+  "definition": "Computational biology is the discipline that develops and applies algorithms, mathematical models, statistical inference and simulation to understand biological systems at scales from molecules and cells to organisms, populations and ecosystems. It turns sequencing, imaging, proteomic and clinical data into testable models and predictions, and increasingly relies on machine learning. Bioinformatics, the analysis of sequence and other biological data, is its largest and oldest component.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:data-science",
@@ -397,10 +397,6 @@
         "label": "Genomics"
       },
       {
-        "id": "urn:ngm:class:data-science",
-        "label": "Data Science"
-      },
-      {
         "id": "urn:ngm:class:drug-discovery",
         "label": "Drug Discovery"
       },
@@ -702,7 +698,7 @@
         "label": "GPU Computing"
       },
       {
-        "id": "urn:ngm:class:mpi",
+        "id": "urn:ngm:class:message-passing-interface",
         "label": "MPI"
       },
       {
@@ -770,8 +766,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -794,6 +790,10 @@
         "label": "Unsupervised Learning"
       },
       {
+        "id": "urn:ngm:class:data-science",
+        "label": "Data Science"
+      },
+      {
         "id": "urn:ngm:class:big-data",
         "label": "Big Data"
       },
@@ -808,10 +808,6 @@
       {
         "id": "urn:ngm:class:ai-hardware",
         "label": "AI Hardware"
-      },
-      {
-        "id": "urn:ngm:class:ai-infrastructure",
-        "label": "AI Infrastructure"
       }
     ]
   },
@@ -1001,11 +997,150 @@
     {
       "slug": "computational-modelling",
       "label": "Computational Modelling"
+    },
+    {
+      "slug": "proteomics",
+      "label": "Proteomics"
+    },
+    {
+      "slug": "sequence-alignment",
+      "label": "Sequence Alignment"
+    },
+    {
+      "slug": "systems-biology",
+      "label": "Systems Biology"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/0022-2836(70)90057-4"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/0022-2836(81)90087-5"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/S0022-2836(05)80360-2"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1006/jmbi.1994.1104"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1186/s13059-014-0550-8"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1038/171737a0"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1038/35057062"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.genome.gov/about-genomics/fact-sheets/Sequencing-Human-Genome-cost"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://pubmed-d.ncbi.nlm.nih.gov/35357919/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41586-021-03819-2"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41586-021-03828-1"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://alphafold.ebi.ac.uk/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41586-024-07487-w"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.nobelprize.org/prizes/chemistry/2024/press-release/"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1126/science.ade2574"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.science.org/doi/10.1126/science.ads0018"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41586-023-06139-9"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.biorxiv.org/content/10.1101/2025.02.18.638918v1.full"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arcinstitute.org/tools/evo"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arcinstitute.org/news/evo-2-in-context-learning"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.reuters.com/business/healthcare-pharmaceuticals/google-backed-ai-drug-discovery-startup-isomorphic-labs-delays-clinical-trial-2026-01-20/"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://www.rdworldonline.com/isomorphic-labs-president-says-all-drugs-will-be-ai-designed-as-first-trials-near-a-year-end-target/"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/publications/code-on-genetic-testing-and-insurance-3-year-review-2025/code-on-genetic-testing-and-insurance-3-year-review-2025"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://www.england.nhs.uk/long-read/update-of-nhs-genomics-programme-november-2026/"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://predictioncenter.org/casp17/"
+    }
+  ]
 }

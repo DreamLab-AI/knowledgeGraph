@@ -8,7 +8,7 @@ description: Data consistency is the guarantee that data remains valid, coherent
 maturity: established
 quality: 0.72
 is-a:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
 relatedTo:
   - urn:ngm:class:fault-tolerance
   - urn:ngm:class:data-layer

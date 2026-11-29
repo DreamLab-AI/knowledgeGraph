@@ -18,7 +18,7 @@ requires:
 enables:
   - urn:ngm:class:deep-learning
   - urn:ngm:class:generalisation
-  - urn:ngm:class:model-robustness
+  - urn:ngm:class:robustness
 dependsOn:
   - urn:ngm:class:cross-validation
   - urn:ngm:class:gradient-descent
@@ -36,7 +36,7 @@ supports:
 partOf:
   - urn:ngm:class:model-training
 relatedTo:
-  - urn:ngm:class:training
+  - urn:ngm:class:model-training
   - urn:ngm:class:bias-variance-tradeoff
   - urn:ngm:class:model-complexity
   - urn:ngm:class:dropout

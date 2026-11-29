@@ -12,7 +12,7 @@ is-a:
 enables:
   - urn:ngm:class:augmented-reality
   - urn:ngm:class:visual-odometry
-  - urn:ngm:class:slam
+  - urn:ngm:class:simultaneous-localisation-and-mapping
 uses:
   - urn:ngm:class:feature-detection
   - urn:ngm:class:optical-flow

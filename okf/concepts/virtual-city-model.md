@@ -13,7 +13,7 @@ is-a:
 requires:
   - urn:ngm:class:real-time-rendering
 enables:
-  - urn:ngm:class:digital-twin-technology
+  - urn:ngm:class:digital-twin
   - urn:ngm:class:metaverse-platform
 uses:
   - urn:ngm:class:lidar

@@ -11,9 +11,8 @@ is-a:
   - urn:ngm:class:bc-defi-and-economics
 hasPart:
   - urn:ngm:class:virtual-currency
-  - urn:ngm:class:non-fungible-token
+  - urn:ngm:class:nft
   - urn:ngm:class:digital-marketplace
-  - urn:ngm:class:play-to-earn-p2-e
   - urn:ngm:class:play-to-earn-p2-e
 requires:
   - urn:ngm:class:digital-ownership
@@ -25,7 +24,7 @@ enables:
   - urn:ngm:class:user-generated-content
 dependsOn:
   - urn:ngm:class:blockchain
-  - urn:ngm:class:distributed-ledger-technology
+  - urn:ngm:class:distributed-ledger
   - urn:ngm:class:interoperability
 contrastsWith:
   - urn:ngm:class:fiat-currency

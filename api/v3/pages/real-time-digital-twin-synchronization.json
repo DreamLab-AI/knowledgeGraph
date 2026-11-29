@@ -22,8 +22,8 @@
       "label": "Platform and Environment"
     },
     {
-      "id": "urn:ngm:class:digital-twin-technology",
-      "label": "Digital Twin Technology"
+      "id": "urn:ngm:class:digital-twin",
+      "label": "Digital Twin"
     }
   ],
   "entityType": "Class",
@@ -43,8 +43,8 @@
     "contrastsWith": [],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:digital-twin-technology",
-        "label": "Digital Twin Technology"
+        "id": "urn:ngm:class:digital-twin",
+        "label": "Digital Twin"
       }
     ],
     "uses": [],
@@ -55,19 +55,9 @@
   },
   "inferredSuperClasses": [
     {
-      "id": "urn:ngm:class:cyber-physical-systems",
-      "label": "Cyber Physical Systems",
-      "slug": "cyber-physical-systems"
-    },
-    {
       "id": "urn:ngm:class:spatial-computing",
       "label": "Spatial Computing",
       "slug": "spatial-computing"
-    },
-    {
-      "id": "urn:ngm:class:embedded-system",
-      "label": "Embedded System",
-      "slug": "embedded-system"
     },
     {
       "id": "urn:ngm:class:human-computer-interaction",
@@ -80,79 +70,9 @@
       "slug": "ai-research-area"
     },
     {
-      "id": "urn:ngm:class:infra-computing-and-cloud",
-      "label": "Computing and Cloud",
-      "slug": "infra-computing-and-cloud"
-    },
-    {
-      "id": "urn:ngm:class:real-time-control",
-      "label": "Real-Time Control",
-      "slug": "real-time-control"
-    },
-    {
-      "id": "urn:ngm:class:robotics",
-      "label": "Robotics",
-      "slug": "robotics"
-    },
-    {
       "id": "urn:ngm:class:artificial-intelligence",
       "label": "Artificial Intelligence",
       "slug": "artificial-intelligence"
-    },
-    {
-      "id": "urn:ngm:class:automation",
-      "label": "Automation",
-      "slug": "automation"
-    },
-    {
-      "id": "urn:ngm:class:cat-ai-infrastructure",
-      "label": "AI Infrastructure (Artificial Intelligence)",
-      "slug": "cat-ai-infrastructure"
-    },
-    {
-      "id": "urn:ngm:class:control-system",
-      "label": "Control System",
-      "slug": "control-system"
-    },
-    {
-      "id": "urn:ngm:class:infrastructure",
-      "label": "Infrastructure",
-      "slug": "infrastructure"
-    },
-    {
-      "id": "urn:ngm:class:feedback-systems",
-      "label": "Feedback Systems",
-      "slug": "feedback-systems"
-    },
-    {
-      "id": "urn:ngm:class:robo-actuation-and-control",
-      "label": "Actuation and Control",
-      "slug": "robo-actuation-and-control"
-    },
-    {
-      "id": "urn:ngm:class:robotic-system",
-      "label": "Robotic System",
-      "slug": "robotic-system"
-    },
-    {
-      "id": "urn:ngm:class:software-engineering",
-      "label": "Software Engineering",
-      "slug": "software-engineering"
-    },
-    {
-      "id": "urn:ngm:class:computer-science",
-      "label": "Computer Science",
-      "slug": "computer-science"
-    },
-    {
-      "id": "urn:ngm:class:infra-software-engineering",
-      "label": "Software Engineering (Infrastructure)",
-      "slug": "infra-software-engineering"
-    },
-    {
-      "id": "urn:ngm:class:robo-robot-type",
-      "label": "Robot Type",
-      "slug": "robo-robot-type"
     }
   ],
   "inheritedRelations": {
@@ -192,6 +112,10 @@
     ],
     "requires": [
       {
+        "id": "urn:ngm:class:3d-visualisation",
+        "label": "3D Visualisation"
+      },
+      {
         "id": "urn:ngm:class:cloud-computing",
         "label": "Cloud Computing"
       },
@@ -200,28 +124,24 @@
         "label": "Cyber Physical Systems"
       },
       {
+        "id": "urn:ngm:class:data-aggregation",
+        "label": "Data Aggregation"
+      },
+      {
         "id": "urn:ngm:class:internet-of-things",
         "label": "Internet of Things"
       },
       {
+        "id": "urn:ngm:class:io-t-infrastructure",
+        "label": "IoT Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning",
+        "label": "Machine Learning"
+      },
+      {
         "id": "urn:ngm:class:real-time-streaming",
         "label": "Real-Time Data Streaming"
-      },
-      {
-        "id": "urn:ngm:class:formal-verification",
-        "label": "Formal Verification"
-      },
-      {
-        "id": "urn:ngm:class:functional-safety",
-        "label": "Functional Safety"
-      },
-      {
-        "id": "urn:ngm:class:real-time-computing",
-        "label": "Real-Time Computing"
-      },
-      {
-        "id": "urn:ngm:class:wireless-communication",
-        "label": "Wireless Communication"
       }
     ],
     "enables": [
@@ -238,6 +158,10 @@
         "label": "Autonomous Systems"
       },
       {
+        "id": "urn:ngm:class:collaborative-systems-modality-design",
+        "label": "Collaborative Design"
+      },
+      {
         "id": "urn:ngm:class:industrial-metaverse",
         "label": "Industrial Metaverse"
       },
@@ -250,64 +174,8 @@
         "label": "Predictive Maintenance"
       },
       {
-        "id": "urn:ngm:class:smart-city",
-        "label": "Smart City"
-      },
-      {
-        "id": "urn:ngm:class:autonomous-vehicle",
-        "label": "Autonomous Vehicle"
-      }
-    ],
-    "dependsOn": [
-      {
-        "id": "urn:ngm:class:edge-computing",
-        "label": "Edge Computing"
-      },
-      {
-        "id": "urn:ngm:class:internet-of-things",
-        "label": "Internet of Things"
-      },
-      {
-        "id": "urn:ngm:class:network-protocol",
-        "label": "Network Protocols"
-      },
-      {
-        "id": "urn:ngm:class:firmware",
-        "label": "Firmware"
-      },
-      {
-        "id": "urn:ngm:class:hardware-abstraction-layer",
-        "label": "Hardware Abstraction Layer"
-      },
-      {
-        "id": "urn:ngm:class:rtos",
-        "label": "RTOS"
-      },
-      {
-        "id": "urn:ngm:class:feedback-loop",
-        "label": "Feedback Loops"
-      },
-      {
-        "id": "urn:ngm:class:logic",
-        "label": "Programmable Logic Controllers"
-      }
-    ],
-    "implements": [
-      {
-        "id": "urn:ngm:class:feedback-control",
-        "label": "Feedback Control"
-      },
-      {
-        "id": "urn:ngm:class:pid-controller",
-        "label": "Pid Controller"
-      },
-      {
-        "id": "urn:ngm:class:communication-protocol",
-        "label": "Communication Protocol"
-      },
-      {
-        "id": "urn:ngm:class:control-loop",
-        "label": "Control Loop"
+        "id": "urn:ngm:class:process-optimisation",
+        "label": "Process Optimisation"
       }
     ],
     "contrastsWith": [
@@ -316,47 +184,19 @@
         "label": "Building Information Modelling"
       },
       {
-        "id": "urn:ngm:class:building-information-modelling",
-        "label": "Building Information Modelling"
-      },
-      {
         "id": "urn:ngm:class:simulation-modelling",
         "label": "Simulation Modelling"
-      },
-      {
-        "id": "urn:ngm:class:information-technology",
-        "label": "Information Technology"
-      },
-      {
-        "id": "urn:ngm:class:operational-technology",
-        "label": "Operational Technology"
       },
       {
         "id": "urn:ngm:class:pervasive-computing",
         "label": "Pervasive Computing"
       },
       {
-        "id": "urn:ngm:class:cloud-computing",
-        "label": "Cloud Computing"
-      },
-      {
-        "id": "urn:ngm:class:general-purpose-computing",
-        "label": "General-Purpose Computing"
+        "id": "urn:ngm:class:autonomous-agent",
+        "label": "Autonomous Agent"
       }
     ],
     "bridgesTo": [
-      {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
-      },
-      {
-        "id": "urn:ngm:class:extended-reality",
-        "label": "Extended Reality"
-      },
-      {
-        "id": "urn:ngm:class:spatial-computing",
-        "label": "Spatial Computing"
-      },
       {
         "id": "urn:ngm:class:artificial-intelligence",
         "label": "Artificial Intelligence"
@@ -366,16 +206,28 @@
         "label": "Blockchain"
       },
       {
+        "id": "urn:ngm:class:digital-twin-data-assimilation",
+        "label": "Digital Twin Data Assimilation"
+      },
+      {
+        "id": "urn:ngm:class:extended-reality",
+        "label": "Extended Reality"
+      },
+      {
+        "id": "urn:ngm:class:robotics",
+        "label": "Robotics"
+      },
+      {
+        "id": "urn:ngm:class:spatial-computing",
+        "label": "Spatial Computing"
+      },
+      {
+        "id": "urn:ngm:class:telecollaboration",
+        "label": "Telecollaboration"
+      },
+      {
         "id": "urn:ngm:class:3-d-reconstruction",
         "label": "3D Reconstruction"
-      },
-      {
-        "id": "urn:ngm:class:earth-observation-and-geospatial-sensing",
-        "label": "Earth Observation and Geospatial Sensing"
-      },
-      {
-        "id": "urn:ngm:class:extended-reality-xr",
-        "label": "Extended Reality (XR)"
       }
     ],
     "uses": [
@@ -396,39 +248,23 @@
         "label": "Machine Learning"
       },
       {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
-      },
-      {
-        "id": "urn:ngm:class:model-predictive-control",
-        "label": "Model Predictive Control"
-      },
-      {
         "id": "urn:ngm:class:eye-tracking",
         "label": "Eye Tracking"
       },
       {
         "id": "urn:ngm:class:geospatial-technology",
         "label": "Geospatial Technology"
+      },
+      {
+        "id": "urn:ngm:class:gpu-computing",
+        "label": "GPU Computing"
+      },
+      {
+        "id": "urn:ngm:class:hand-tracking",
+        "label": "Hand Tracking"
       }
     ],
     "supports": [
-      {
-        "id": "urn:ngm:class:industrial-io-t",
-        "label": "Industrial Internet of Things"
-      },
-      {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
-      },
-      {
-        "id": "urn:ngm:class:edge-computing",
-        "label": "Edge Computing"
-      },
-      {
-        "id": "urn:ngm:class:power-management",
-        "label": "Power Management"
-      },
       {
         "id": "urn:ngm:class:ai-ethics",
         "label": "AI Ethics"
@@ -436,14 +272,6 @@
       {
         "id": "urn:ngm:class:explainable-ai",
         "label": "Explainable AI"
-      },
-      {
-        "id": "urn:ngm:class:business-process-management",
-        "label": "Business Process Management"
-      },
-      {
-        "id": "urn:ngm:class:supply-chain-management",
-        "label": "Supply Chain Management"
       }
     ],
     "standardizedBy": [
@@ -456,38 +284,12 @@
         "label": "ISO/IEC JTC 1"
       },
       {
-        "id": "urn:ngm:class:iec-61508",
-        "label": "IEC 61508"
-      },
-      {
-        "id": "urn:ngm:class:iso-26262",
-        "label": "ISO 26262"
-      },
-      {
         "id": "urn:ngm:class:open-xr",
         "label": "OpenXR"
       },
       {
         "id": "urn:ngm:class:web-xr",
         "label": "WebXR"
-      },
-      {
-        "id": "urn:ngm:class:iso-iec",
-        "label": "ISO/IEC"
-      },
-      {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
-      }
-    ],
-    "partOf": [
-      {
-        "id": "urn:ngm:class:control-system",
-        "label": "Control System"
-      },
-      {
-        "id": "urn:ngm:class:internet-of-things",
-        "label": "Internet of Things"
       }
     ],
     "relatedTo": [
@@ -508,16 +310,16 @@
         "label": "Asset Lifecycle Management"
       },
       {
+        "id": "urn:ngm:class:cyber-physical-systems",
+        "label": "Cyber Physical Systems"
+      },
+      {
+        "id": "urn:ngm:class:digital-elevation-model",
+        "label": "Digital Elevation Model"
+      },
+      {
         "id": "urn:ngm:class:model-based-engineering",
         "label": "Model-Based Engineering"
-      },
-      {
-        "id": "urn:ngm:class:scada",
-        "label": "SCADA"
-      },
-      {
-        "id": "urn:ngm:class:security",
-        "label": "Cyber Security"
       },
       {
         "id": "urn:ngm:class:positioning-navigation-and-timing",
@@ -531,8 +333,8 @@
       "label": "Virtual Real Interaction"
     },
     {
-      "slug": "digital-twin-technology",
-      "label": "Digital Twin Technology"
+      "slug": "digital-twin",
+      "label": "Digital Twin"
     },
     {
       "slug": "metaverse",

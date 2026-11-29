@@ -4,7 +4,7 @@ type: Class
 title: Reward Model
 resource: urn:ngm:class:reward-model
 domain: machine-learning
-description: A neural network trained to predict scalar rewards for model outputs based on human feedback, used to provide learning signals in reinforcement learning from human feedback (RLHF). The reward model serves as a proxy for human preferences, enabling efficient optimisation without constant human evaluation.
+description: A reward model is a learned function that assigns a scalar score to a model output, usually conditioned on the prompt that produced it. Trained on human or machine preference judgements, it stands in for the judgements of people when a language model is fine-tuned with reinforcement learning, and it is also used to rank candidate outputs, filter training data and evaluate models. It is the central
 maturity: emerging
 quality: 0.72
 is-a:
@@ -39,9 +39,9 @@ relatedTo:
   - urn:ngm:class:reward-hacking
   - urn:ngm:class:preference-learning
   - urn:ngm:class:constitutional-ai
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T22:00:00Z"}
 ---
 
 # Reward Model
 
-A neural network trained to predict scalar rewards for model outputs based on human feedback, used to provide learning signals in reinforcement learning from human feedback (RLHF). The reward model serves as a proxy for human preferences, enabling efficient optimisation without constant human evaluation.
+A reward model is a learned function that assigns a scalar score to a model output, usually conditioned on the prompt that produced it. Trained on human or machine preference judgements, it stands in for the judgements of people when a language model is fine-tuned with reinforcement learning, and it is also used to rank candidate outputs, filter training data and evaluate models. It is the central component of reinforcement learning from human feedback.

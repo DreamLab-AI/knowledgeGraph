@@ -10,7 +10,7 @@ quality: 0.6
 is-a:
   - urn:ngm:class:conversational-ai
 requires:
-  - urn:ngm:class:speech-recognition
+  - urn:ngm:class:automatic-speech-recognition
   - urn:ngm:class:natural-language-processing
 enables:
   - urn:ngm:class:user-experience

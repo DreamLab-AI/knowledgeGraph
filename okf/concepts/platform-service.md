@@ -29,23 +29,20 @@ dependsOn:
   - urn:ngm:class:container-orchestration
   - urn:ngm:class:infrastructure-as-code
 implements:
-  - urn:ngm:class:microservices-architecture
+  - urn:ngm:class:microservices
   - urn:ngm:class:event-driven-architecture
 contrastsWith:
   - urn:ngm:class:infrastructure-as-a-service
   - urn:ngm:class:software-as-a-service
 bridgesTo:
-  - urn:ngm:class:ai-inference
+  - urn:ngm:class:inference
   - urn:ngm:class:spatial-computing
-  - urn:ngm:class:ai-inference
 uses:
   - urn:ngm:class:restful-api
   - urn:ngm:class:g-rpc
   - urn:ngm:class:oauth-2-0
-  - urn:ngm:class:oauth-2-0
 supports:
   - urn:ngm:class:observability
-  - urn:ngm:class:horizontal-scalability
   - urn:ngm:class:horizontal-scalability
 standardizedBy:
   - urn:ngm:class:openapi
@@ -56,7 +53,6 @@ partOf:
 relatedTo:
   - urn:ngm:class:serverless-architecture
   - urn:ngm:class:edge-computing
-  - urn:ngm:class:serverless-architecture
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

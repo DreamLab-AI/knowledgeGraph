@@ -3,17 +3,29 @@ okf_version: "0.2"
 type: Class
 title: Agent Loop
 resource: urn:ngm:class:agent-loop
-domain: ai
-description: The agent loop is the repeating control cycle — observe, plan, act, evaluate — through which an autonomous agent perceives its environment, selects a next action or tool call, executes it, and incorporates the result before repeating. It is the core execution pattern underlying agentic systems, terminal coding agents, and retrieval-augmented reasoning, continuing until a termination condition such
+domain: artificial-intelligence
+description: "The agent loop is the repeating control cycle in which a language-model-driven agent assembles context, reasons about the next step, executes an action (usually a tool call), observes the result and feeds it back into the next iteration, until the task is complete or a stopping condition is reached. It is what distinguishes an agent from a single model call: the model, not a developer-fixed script"
 maturity: established
 quality: 0.6
 is-a:
   - urn:ngm:class:agent-harness
+requires:
+  - urn:ngm:class:context-window
+bridgesTo:
+  - urn:ngm:class:feedback-loop
+uses:
+  - urn:ngm:class:function-calling
+  - urn:ngm:class:tool-use
+  - urn:ngm:class:re-act
 partOf:
   - urn:ngm:class:agent-harness
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:lcr-swarm/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+relatedTo:
+  - urn:ngm:class:reflection-loop
+  - urn:ngm:class:planning
+  - urn:ngm:class:agentic-workflow
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T15:20:00Z"}
 ---
 
 # Agent Loop
 
-The agent loop is the repeating control cycle — observe, plan, act, evaluate — through which an autonomous agent perceives its environment, selects a next action or tool call, executes it, and incorporates the result before repeating. It is the core execution pattern underlying agentic systems, terminal coding agents, and retrieval-augmented reasoning, continuing until a termination condition such as task completion or a step budget is reached. The loop's design governs how an agent balances exploration, tool use, and convergence toward a goal.
+The agent loop is the repeating control cycle in which a language-model-driven agent assembles context, reasons about the next step, executes an action (usually a tool call), observes the result and feeds it back into the next iteration, until the task is complete or a stopping condition is reached. It is what distinguishes an agent from a single model call: the model, not a developer-fixed script, decides at runtime what happens next.

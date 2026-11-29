@@ -13,7 +13,7 @@ enables:
   - urn:ngm:class:telecollaboration
   - urn:ngm:class:video-conferencing
 dependsOn:
-  - urn:ngm:class:networking-infrastructure
+  - urn:ngm:class:network-infrastructure
 uses:
   - urn:ngm:class:network-protocol
   - urn:ngm:class:communication-protocol

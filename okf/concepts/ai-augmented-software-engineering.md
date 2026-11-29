@@ -11,7 +11,7 @@ is-a:
   - urn:ngm:class:ai-application
   - urn:ngm:class:artificial-intelligence
 enables:
-  - urn:ngm:class:software-development-process
+  - urn:ngm:class:software-development
   - urn:ngm:class:rapid-ai-deployment
   - urn:ngm:class:workflow-automation
 bridgesTo:

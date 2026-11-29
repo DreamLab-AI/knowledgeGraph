@@ -4,7 +4,7 @@ type: Class
 title: AI Governance Framework
 resource: urn:ngm:class:ai-governance-framework
 domain: artificial-intelligence
-description: Set of policies and procedures ensuring responsible development and operation of AI components in the metaverse.
+description: "An AI governance framework is the set of structures, policies, processes and technical controls through which an organisation directs, constrains and evidences the development and use of its artificial intelligence systems. It assigns accountability to named roles, classifies systems by risk, requires documentation, testing and human oversight, and maps these controls onto laws and standards such "
 maturity: established
 quality: 0.35
 is-a:
@@ -33,11 +33,9 @@ requires:
   - urn:ngm:class:model-documentation
 enables:
   - urn:ngm:class:ai-accountability
-  - urn:ngm:class:ai-transparency-framework
+  - urn:ngm:class:transparency
   - urn:ngm:class:ethical-ai
   - urn:ngm:class:responsible-ai
-  - urn:ngm:class:ethical-ai
-  - urn:ngm:class:ai-transparency-framework
   - urn:ngm:class:trustworthy-ai
   - urn:ngm:class:ai-safety
   - urn:ngm:class:explainable-ai
@@ -57,7 +55,7 @@ contrastsWith:
   - urn:ngm:class:unregulated-deployment
 bridgesTo:
   - urn:ngm:class:ai-governance
-  - urn:ngm:class:ai-agent-system
+  - urn:ngm:class:ai-agent
   - urn:ngm:class:smart-contract
   - urn:ngm:class:data-governance
 uses:
@@ -86,11 +84,11 @@ relatedTo:
   - urn:ngm:class:ai-governance-maturity-model
   - urn:ngm:class:responsible-ai
   - urn:ngm:class:gdpr
-  - urn:ngm:class:ai-agent-system
+  - urn:ngm:class:ai-agent
   - urn:ngm:class:explainability
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # AI Governance Framework
 
-Set of policies and procedures ensuring responsible development and operation of AI components in the metaverse.
+An AI governance framework is the set of structures, policies, processes and technical controls through which an organisation directs, constrains and evidences the development and use of its artificial intelligence systems. It assigns accountability to named roles, classifies systems by risk, requires documentation, testing and human oversight, and maps these controls onto laws and standards such as the EU AI Act, ISO/IEC 42001 and the NIST AI Risk Management Framework.

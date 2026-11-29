@@ -9,7 +9,7 @@ maturity: emerging
 quality: 0.5
 is-a:
   - urn:ngm:class:sc-platform-and-environment
-  - urn:ngm:class:technical-standards
+  - urn:ngm:class:technical-standard
 requires:
   - urn:ngm:class:interoperability
 enables:

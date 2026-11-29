@@ -84,12 +84,8 @@
         "label": "Carbon Offset Procurement"
       },
       {
-        "id": "urn:ngm:class:decarbonization",
-        "label": "Decarbonization"
-      },
-      {
-        "id": "urn:ngm:class:net-zero-targets",
-        "label": "Net Zero Achievement"
+        "id": "urn:ngm:class:decarbonisation",
+        "label": "Decarbonisation"
       }
     ],
     "dependsOn": [],

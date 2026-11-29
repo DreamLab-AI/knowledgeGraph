@@ -39,10 +39,6 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:ai-ecosystem",
-        "label": "AI Ecosystem"
-      },
-      {
         "id": "urn:ngm:class:ai-policy",
         "label": "AI Policy"
       },
@@ -96,10 +92,6 @@
         "label": "Agent Frameworks"
       },
       {
-        "id": "urn:ngm:class:ai-inference",
-        "label": "AI Inference"
-      },
-      {
         "id": "urn:ngm:class:ai-research",
         "label": "AI Research"
       },
@@ -122,6 +114,10 @@
       {
         "id": "urn:ngm:class:foundation-model",
         "label": "Foundation Model"
+      },
+      {
+        "id": "urn:ngm:class:gpu-computing",
+        "label": "GPU Computing"
       }
     ],
     "requires": [
@@ -306,12 +302,12 @@
         "label": "AI Chips"
       },
       {
-        "id": "urn:ngm:class:ai-inference",
-        "label": "AI Inference"
-      },
-      {
         "id": "urn:ngm:class:cloud-computing",
         "label": "Cloud Computing"
+      },
+      {
+        "id": "urn:ngm:class:inference",
+        "label": "Inference"
       },
       {
         "id": "urn:ngm:class:large-language-model",

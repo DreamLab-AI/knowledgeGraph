@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "OpenXR is the Khronos Group's open, royalty-free API standard for cross-platform access to extended reality (XR) hardware \u2014 encompassing virtual reality (VR) headsets, augmented reality (AR) glasses, and mixed reality (MR) devices \u2014 that defines a unified application-to-runtime interface, elimina...",
+  "definition": "OpenXR is a royalty-free, open application programming interface standard from the Khronos Group that connects virtual, augmented and mixed reality applications to the runtimes of XR devices. It specifies how an application discovers a device, tracks poses, receives input, submits rendered frames and negotiates optional features, so that software written once runs on any conformant headset or display without vendor-specific code. Version 1.1, published in 2024, remains the current major line.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:sc-standards-and-interop",
@@ -82,20 +82,8 @@
         "label": "XR Runtime"
       },
       {
-        "id": "urn:ngm:class:xr-runtime-environment",
-        "label": "XR Runtime"
-      },
-      {
-        "id": "urn:ngm:class:xr-hardware",
-        "label": "XR Hardware Device"
-      },
-      {
-        "id": "urn:ngm:class:vulkan",
-        "label": "Vulkan API"
-      },
-      {
-        "id": "urn:ngm:class:open-gl",
-        "label": "OpenGL ES"
+        "id": "urn:ngm:class:khronos-open-xr",
+        "label": "Khronos OpenXR"
       }
     ],
     "enables": [
@@ -120,16 +108,16 @@
         "label": "Spatial Computing"
       },
       {
-        "id": "urn:ngm:class:hardware-platform-agnostic",
-        "label": "Hardware-Agnostic XR Development"
-      },
-      {
-        "id": "urn:ngm:class:spatial-computing-paradigm",
-        "label": "Spatial Computing Paradigm"
-      },
-      {
         "id": "urn:ngm:class:extended-reality",
         "label": "Extended Reality"
+      },
+      {
+        "id": "urn:ngm:class:virtual-reality",
+        "label": "Virtual Reality"
+      },
+      {
+        "id": "urn:ngm:class:augmented-reality",
+        "label": "Augmented Reality"
       }
     ],
     "dependsOn": [
@@ -151,14 +139,6 @@
       }
     ],
     "implements": [
-      {
-        "id": "urn:ngm:class:khronos-open-xr-1-1-specification",
-        "label": "Khronos OpenXR 1.0 Specification"
-      },
-      {
-        "id": "urn:ngm:class:khronos-open-xr-1-1-specification",
-        "label": "Khronos OpenXR 1.0 Specification"
-      },
       {
         "id": "urn:ngm:class:openxr-extension-registry",
         "label": "OpenXR Extension Registry"
@@ -185,6 +165,10 @@
       {
         "id": "urn:ngm:class:web-xr",
         "label": "WebXR"
+      },
+      {
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "uses": [],
@@ -198,10 +182,6 @@
       {
         "id": "urn:ngm:class:metaverse-infrastructure",
         "label": "Metaverse Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:technology-stack",
-        "label": "XR Technology Stack"
       }
     ],
     "relatedTo": [
@@ -212,6 +192,18 @@
       {
         "id": "urn:ngm:class:xr-headset",
         "label": "XR Headset"
+      },
+      {
+        "id": "urn:ngm:class:open-vr",
+        "label": "OpenVR"
+      },
+      {
+        "id": "urn:ngm:class:head-mounted-display",
+        "label": "Head-Mounted Display"
+      },
+      {
+        "id": "urn:ngm:class:khronos-open-xr",
+        "label": "Khronos OpenXR"
       }
     ]
   },
@@ -247,14 +239,9 @@
       "slug": "specification"
     },
     {
-      "id": "urn:ngm:class:standards-organization",
-      "label": "Standards Organization",
-      "slug": "standards-organization"
-    },
-    {
-      "id": "urn:ngm:class:ai-governance-and-ethics",
-      "label": "AI Governance and Ethics",
-      "slug": "ai-governance-and-ethics"
+      "id": "urn:ngm:class:standards-body",
+      "label": "Standards Body",
+      "slug": "standards-body"
     },
     {
       "id": "urn:ngm:class:ai-research-area",
@@ -329,7 +316,7 @@
         "label": "glTF (3D File Format)"
       },
       {
-        "id": "urn:ngm:class:open-usd",
+        "id": "urn:ngm:class:universal-scene-description",
         "label": "OpenUSD"
       },
       {
@@ -345,6 +332,10 @@
       {
         "id": "urn:ngm:class:intellectual-property-policy",
         "label": "Intellectual Property Policy"
+      },
+      {
+        "id": "urn:ngm:class:open-governance",
+        "label": "Open Governance"
       },
       {
         "id": "urn:ngm:class:depth-sensing",
@@ -365,10 +356,6 @@
       {
         "id": "urn:ngm:class:governance-framework",
         "label": "Governance Framework"
-      },
-      {
-        "id": "urn:ngm:class:cognitive-science",
-        "label": "Cognitive Science"
       }
     ],
     "enables": [
@@ -397,15 +384,31 @@
         "label": "Ecosystem Competition"
       },
       {
-        "id": "urn:ngm:class:interoperability",
-        "label": "Interoperability"
+        "id": "urn:ngm:class:gl-tf",
+        "label": "glTF"
       },
       {
-        "id": "urn:ngm:class:vendor-neutrality",
-        "label": "Vendor Neutrality"
+        "id": "urn:ngm:class:interoperability",
+        "label": "Interoperability"
       }
     ],
     "dependsOn": [
+      {
+        "id": "urn:ngm:class:intellectual-property-rights",
+        "label": "Intellectual Property Rights"
+      },
+      {
+        "id": "urn:ngm:class:open-source",
+        "label": "Open Source"
+      },
+      {
+        "id": "urn:ngm:class:stakeholder-participation",
+        "label": "Stakeholder Participation"
+      },
+      {
+        "id": "urn:ngm:class:technical-expertise",
+        "label": "Technical Expertise"
+      },
       {
         "id": "urn:ngm:class:data",
         "label": "Data"
@@ -417,8 +420,16 @@
     ],
     "implements": [
       {
-        "id": "urn:ngm:class:best-practices",
-        "label": "Best Practices"
+        "id": "urn:ngm:class:frand-licensing",
+        "label": "FRAND Licensing"
+      },
+      {
+        "id": "urn:ngm:class:royalty-free-licensing",
+        "label": "Royalty-Free Licensing"
+      },
+      {
+        "id": "urn:ngm:class:best-practice",
+        "label": "Best Practice"
       },
       {
         "id": "urn:ngm:class:specification",
@@ -431,6 +442,10 @@
       {
         "id": "urn:ngm:class:artificial-intelligence",
         "label": "Artificial Intelligence"
+      },
+      {
+        "id": "urn:ngm:class:open-governance",
+        "label": "Open Governance"
       }
     ],
     "contrastsWith": [
@@ -455,16 +470,16 @@
         "label": "Proprietary Format"
       },
       {
+        "id": "urn:ngm:class:proprietary-standard",
+        "label": "Proprietary Standard"
+      },
+      {
         "id": "urn:ngm:class:vendor-lock-in",
         "label": "Vendor Lock-in"
       },
       {
         "id": "urn:ngm:class:pervasive-computing",
         "label": "Pervasive Computing"
-      },
-      {
-        "id": "urn:ngm:class:de-facto-standard",
-        "label": "De Facto Standard"
       }
     ],
     "bridgesTo": [
@@ -481,27 +496,35 @@
         "label": "Metaverse Infrastructure"
       },
       {
+        "id": "urn:ngm:class:decentralised-identity",
+        "label": "Decentralised Identity"
+      },
+      {
+        "id": "urn:ngm:class:federated-learning",
+        "label": "Federated Learning"
+      },
+      {
         "id": "urn:ngm:class:gl-tf",
         "label": "glTF"
       },
       {
-        "id": "urn:ngm:class:3-d-reconstruction",
-        "label": "3D Reconstruction"
+        "id": "urn:ngm:class:onnx-standard",
+        "label": "ONNX Standard"
       },
       {
-        "id": "urn:ngm:class:earth-observation-and-geospatial-sensing",
-        "label": "Earth Observation and Geospatial Sensing"
-      },
-      {
-        "id": "urn:ngm:class:extended-reality",
-        "label": "Extended Reality"
-      },
-      {
-        "id": "urn:ngm:class:extended-reality-xr",
-        "label": "Extended Reality (XR)"
+        "id": "urn:ngm:class:spatiotemporal-asset-catalogue",
+        "label": "Spatiotemporal Asset Catalogue"
       }
     ],
     "uses": [
+      {
+        "id": "urn:ngm:class:request-for-comments",
+        "label": "Request for Comments"
+      },
+      {
+        "id": "urn:ngm:class:technical-committee",
+        "label": "Technical Committee"
+      },
       {
         "id": "urn:ngm:class:computer-vision",
         "label": "Computer Vision"
@@ -525,14 +548,6 @@
       {
         "id": "urn:ngm:class:haptic-feedback",
         "label": "Haptic Feedback"
-      },
-      {
-        "id": "urn:ngm:class:head-mounted-display",
-        "label": "Head-Mounted Display"
-      },
-      {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
       }
     ],
     "supports": [
@@ -557,16 +572,16 @@
         "label": "Virtual Reality"
       },
       {
+        "id": "urn:ngm:class:digital-sovereignty",
+        "label": "Digital Sovereignty"
+      },
+      {
+        "id": "urn:ngm:class:technology-transfer",
+        "label": "Technology Transfer"
+      },
+      {
         "id": "urn:ngm:class:certification",
         "label": "Certification"
-      },
-      {
-        "id": "urn:ngm:class:procurement",
-        "label": "Procurement"
-      },
-      {
-        "id": "urn:ngm:class:regulatory-compliance",
-        "label": "Regulatory Compliance"
       }
     ],
     "standardizedBy": [
@@ -605,8 +620,24 @@
     ],
     "partOf": [
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:standards",
+        "label": "Standards Ecosystem"
+      },
+      {
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
+      },
+      {
+        "id": "urn:ngm:class:governance",
+        "label": "Governance"
+      },
+      {
+        "id": "urn:ngm:class:governance-ecosystem",
+        "label": "Governance Ecosystem"
+      },
+      {
+        "id": "urn:ngm:class:regulatory-framework",
+        "label": "Regulatory Framework"
       }
     ],
     "relatedTo": [
@@ -668,14 +699,6 @@
     {
       "slug": "khronos-group-standard",
       "label": "Khronos Group Standard"
-    },
-    {
-      "slug": "khronos-open-xr-1-0-specification",
-      "label": "Khronos OpenXR 1.0 Specification"
-    },
-    {
-      "slug": "khronos-open-xr-1-1-specification",
-      "label": "Khronos OpenXR 1.1 Specification"
     },
     {
       "slug": "monado-open-source-runtime",
@@ -820,9 +843,29 @@
     {
       "slug": "extended-reality",
       "label": "Extended Reality"
+    },
+    {
+      "slug": "khronos-open-xr",
+      "label": "Khronos OpenXR"
+    },
+    {
+      "slug": "virtual-reality",
+      "label": "Virtual Reality"
+    },
+    {
+      "slug": "augmented-reality",
+      "label": "Augmented Reality"
+    },
+    {
+      "slug": "open-standards",
+      "label": "Open Standards"
     }
   ],
   "backlinks": [
+    {
+      "slug": "ar-frame",
+      "label": "AR Frame"
+    },
     {
       "slug": "adoption-of-convergent-technologies",
       "label": "Adoption of Convergent Technologies"
@@ -836,6 +879,10 @@
       "label": "Cross Domain Bridge"
     },
     {
+      "slug": "digital-objects",
+      "label": "Digital Objects"
+    },
+    {
       "slug": "etsi-domain-virtual-society",
       "label": "ETSI_Domain_Virtual_Society"
     },
@@ -846,10 +893,6 @@
     {
       "slug": "gazebo-simulator",
       "label": "Gazebo Simulator"
-    },
-    {
-      "slug": "khronos-open-xr-1-1-specification",
-      "label": "Khronos OpenXR 1.1 Specification"
     },
     {
       "slug": "khronos-open-xr",
@@ -888,5 +931,62 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "khronos-openxr",
+      "rel": "reference",
+      "resource": "https://www.khronos.org/openxr/"
+    },
+    {
+      "id": "openxr-1-1-release",
+      "rel": "reference",
+      "resource": "https://www.khronos.org/news/press/khronos-releases-openxr-1.1-to-further-streamline-cross-platform-xr-development"
+    },
+    {
+      "id": "openxr-1-1-spec",
+      "rel": "standard",
+      "resource": "https://registry.khronos.org/OpenXR/specs/1.1-khr/html/xrspec.html"
+    },
+    {
+      "id": "openxr-registry",
+      "rel": "reference",
+      "resource": "https://registry.khronos.org/OpenXR/"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://github.com/KhronosGroup/OpenXR-Registry/releases/tag/release-1.1.65"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.khronos.org/conformance/adopters/conformant-products/openxr"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.khronos.org/assets/uploads/developers/presentations/OpenXR_BOF_v2_SIGG_2026_-_Slides.pdf"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://developer.android.com/develop/xr/openxr"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.khronos.org/news/permalink/android-xr-adopts-openxr"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://news.samsung.com/us/introducing-galaxy-xr-opening-new-worlds/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://archive.fosdem.org/2026/events/attachments/T38AKM-monado-and-beyond/slides/267345/monado_an_tfzl8ak.pdf"
+    }
+  ]
 }

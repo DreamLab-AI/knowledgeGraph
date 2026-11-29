@@ -13,9 +13,9 @@ is-a:
 hasPart:
   - urn:ngm:class:gpu-resources
   - urn:ngm:class:compute-layer
-  - urn:ngm:class:cpu
+  - urn:ngm:class:central-processing-unit
   - urn:ngm:class:memory-bandwidth
-  - urn:ngm:class:network-bandwidth
+  - urn:ngm:class:bandwidth
 requires:
   - urn:ngm:class:power-infrastructure
   - urn:ngm:class:cooling-system

@@ -4,7 +4,7 @@ type: Class
 title: Collective Intelligence System
 resource: urn:ngm:class:collective-intelligence-system
 domain: artificial-intelligence
-description: Mechanism enabling groups of humans and agents to solve problems collaboratively using shared data through swarm intelligence and emergent decision-making.
+description: A collective intelligence system is a sociotechnical architecture that combines the contributions of many participants (people, software agents, AI models and sensors) so that the group reaches judgements or solves problems better than its members would alone. It differs from simple crowd-sourcing in that it deliberately structures interaction, aggregation and feedback, and it differs from a singl
 maturity: established
 quality: 0.9
 is-a:
@@ -17,8 +17,6 @@ hasPart:
   - urn:ngm:class:human-computer-interface
   - urn:ngm:class:swarm-coordination-engine
   - urn:ngm:class:knowledge-aggregation-module
-  - urn:ngm:class:distributed-decision-making
-  - urn:ngm:class:human-computer-interface
   - urn:ngm:class:emergent-pattern-detector
   - urn:ngm:class:consensus-mechanism
   - urn:ngm:class:shared-knowledge-base
@@ -47,6 +45,7 @@ implements:
   - urn:ngm:class:stigmergy
   - urn:ngm:class:ant-colony-optimisation
   - urn:ngm:class:mixture-of-agents
+  - urn:ngm:class:byzantine-fault-tolerance
 contrastsWith:
   - urn:ngm:class:centralised-ai
   - urn:ngm:class:agent
@@ -74,17 +73,15 @@ standardizedBy:
 partOf:
   - urn:ngm:class:collaborative-systems-modality
   - urn:ngm:class:multi-agent-system
-  - urn:ngm:class:collaborative-systems-modality
   - urn:ngm:class:distributed-computing
 relatedTo:
   - urn:ngm:class:emergence
   - urn:ngm:class:agent-based-modelling
   - urn:ngm:class:wisdom-of-crowds
-  - urn:ngm:class:distributed-artificial-intelligence
   - urn:ngm:class:human-computer-interaction
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:00:54Z"}
 ---
 
 # Collective Intelligence System
 
-Mechanism enabling groups of humans and agents to solve problems collaboratively using shared data through swarm intelligence and emergent decision-making.
+A collective intelligence system is a sociotechnical architecture that combines the contributions of many participants (people, software agents, AI models and sensors) so that the group reaches judgements or solves problems better than its members would alone. It differs from simple crowd-sourcing in that it deliberately structures interaction, aggregation and feedback, and it differs from a single centralised AI in distributing both knowledge and decision authority across a population.

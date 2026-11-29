@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A systematic, independent examination of records, systems, processes, or controls carried out by a qualified party to assess their accuracy, completeness, and conformance with applicable standards, regulations, or policies. Audits generate structured, documented evidence that supports accountability, risk management, and informed decision-making by management, stakeholders, and regulators. The discipline spans financial, operational, information-security, algorithmic, and sustainability domains, each governed by domain-specific professional standards and methodologies. Audit outputs \u2014 opinions, findings, and recommendations \u2014 are foundational instruments of organisational governance and public trust.",
+  "definition": "An audit is a systematic, independent examination of records, systems, processes or controls by a qualified party, who tests them against a stated standard and reports the result. Its findings give management, investors, regulators and the public documented evidence on whether financial statements, security controls, sustainability disclosures or algorithmic systems can be relied upon. Financial, internal, information-security, sustainability and algorithmic audits each follow their own professional standards.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:accountability-mechanism",
@@ -32,8 +32,8 @@
         "label": "Audit Trail"
       },
       {
-        "id": "urn:ngm:class:audit-log",
-        "label": "Audit Log"
+        "id": "urn:ngm:class:audit-logging",
+        "label": "Audit Logging"
       },
       {
         "id": "urn:ngm:class:audit-mechanism",
@@ -152,8 +152,8 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:iso-iec-27001",
-        "label": "ISO/IEC 27001"
+        "id": "urn:ngm:class:iso-27001",
+        "label": "ISO 27001"
       },
       {
         "id": "urn:ngm:class:cobit",
@@ -180,10 +180,6 @@
       },
       {
         "id": "urn:ngm:class:zero-trust-architecture",
-        "label": "Zero Trust"
-      },
-      {
-        "id": "urn:ngm:class:zero-trust",
         "label": "Zero Trust"
       }
     ]
@@ -322,6 +318,10 @@
         "label": "Trustworthy AI"
       },
       {
+        "id": "urn:ngm:class:regulatory-compliance",
+        "label": "Regulatory Compliance"
+      },
+      {
         "id": "urn:ngm:class:resource-management",
         "label": "Resource Management"
       },
@@ -332,10 +332,6 @@
       {
         "id": "urn:ngm:class:compliance-verification",
         "label": "Compliance Verification"
-      },
-      {
-        "id": "urn:ngm:class:privacy-framework",
-        "label": "Privacy Framework"
       }
     ],
     "dependsOn": [
@@ -420,12 +416,16 @@
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:audit-log",
-        "label": "Audit Log"
+        "id": "urn:ngm:class:audit-logging",
+        "label": "Audit Logging"
       },
       {
         "id": "urn:ngm:class:audit-trail",
         "label": "Audit Trail"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -492,8 +492,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -556,6 +556,10 @@
       "label": "Corporate Governance"
     },
     {
+      "slug": "disclosure",
+      "label": "Disclosure"
+    },
+    {
       "slug": "esg",
       "label": "ESG"
     },
@@ -568,5 +572,117 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.iaasb.org/news-events/2026-10/iaasb-enews-october-2026"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://www.iaasb.org/consultations-projects/iaasb-completed-projects"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://www.theiia.org/en/standards/"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://www.theiia.org/en/content/standards/complete-global-internal-audit-standards/"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://www.iaasb.org/news-events/2026-10/iaasb-2026-handbook-now-available-online-access-and-print-orders"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.charteredaccountants.ie/News/technical-roundup-17-april"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.ifac.org/taxonomy/term/230?page=46"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://pcaobus.org/news-events/news-releases/news-release-detail/pcaob-postpones-effective-date-of-qc-1000-and-related-standards--rules--and-forms"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://pcaobus.org/oversight/standards/qc-standards/details/qc-1000--a-firms-system-of-quality-control"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://pcaobus.org/oversight/standards/standard-setting-research-rulemaking-related-activities/quality-control"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.gleim.com/cpa-review/blog/new-pcaob-standards-qc-1000-as-2901/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://commonslibrary.parliament.uk/research-briefings/cbp-8385/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.xbrl.org/news/uk-drops-audit-reform-legislation/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/consultations/assurance-of-sustainability-reporting/outcome/developing-an-oversight-regime-for-assurance-of-sustainability-related-financial-disclosures-government-response-to-consultation-web-version"
+    },
+    {
+      "id": "15",
+      "rel": "standard",
+      "resource": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.smartsuite.com/frameworks/soc-2-system-and-organization-controls-for-trust-services-criteria"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.ukas.com/resources/technical-bulletins/transition-arrangements-for-iso-iec-270012022/"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://viewpoint.pwc.com/gx/en/pwc/in-briefs/ib_int202527.html"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/navigating-ai-act"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.europarl.europa.eu/legislative-train/package-digital-omnibus/file-digital-omnibus-on-ai"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.holisticai.com/blog/conformity-assessments-in-the-eu-ai-act"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/pdf/10.1145/3351095.3372873"
+    }
+  ]
 }

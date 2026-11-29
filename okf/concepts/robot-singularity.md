@@ -9,7 +9,6 @@ maturity: emerging
 quality: 0.35
 is-a:
   - urn:ngm:class:robo-actuation-and-control
-  - urn:ngm:class:roboticsdomain
 hasPart:
   - urn:ngm:class:kinematics
 requires:

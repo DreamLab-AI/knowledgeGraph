@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "The process of making AI systems' behaviour and goals consistent with human values, preferences, and intentions. AI alignment encompasses technical methods and research aimed at ensuring AI systems act in accordance with human interests, even as they become more capable.",
+  "definition": "AI alignment is the field of research and engineering concerned with making artificial intelligence systems pursue the goals, preferences and constraints their developers and users actually intend, including as systems become more capable and autonomous. It covers the specification of objectives, training methods, oversight, evaluation and the detection of deceptive behaviour, and forms the core technical programme within AI safety.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-safety",
@@ -38,6 +38,14 @@
       {
         "id": "urn:ngm:class:scalable-oversight",
         "label": "Scalable Oversight"
+      },
+      {
+        "id": "urn:ngm:class:reward-modelling",
+        "label": "Reward Modelling"
+      },
+      {
+        "id": "urn:ngm:class:corrigibility",
+        "label": "Corrigibility"
       }
     ],
     "requires": [
@@ -52,6 +60,18 @@
       {
         "id": "urn:ngm:class:human-oversight",
         "label": "Human Oversight"
+      },
+      {
+        "id": "urn:ngm:class:human-feedback",
+        "label": "Human Feedback"
+      },
+      {
+        "id": "urn:ngm:class:interpretability",
+        "label": "Interpretability"
+      },
+      {
+        "id": "urn:ngm:class:mechanistic-interpretability",
+        "label": "Mechanistic Interpretability"
       }
     ],
     "enables": [
@@ -62,14 +82,76 @@
       {
         "id": "urn:ngm:class:trustworthy-ai",
         "label": "Trustworthy AI"
+      },
+      {
+        "id": "urn:ngm:class:ai-safety",
+        "label": "AI Safety"
+      },
+      {
+        "id": "urn:ngm:class:responsible-ai",
+        "label": "Responsible AI"
+      },
+      {
+        "id": "urn:ngm:class:aisi-frontier-ai-safety-framework",
+        "label": "AISI Frontier AI Safety Framework"
       }
     ],
-    "dependsOn": [],
-    "implements": [],
+    "dependsOn": [
+      {
+        "id": "urn:ngm:class:reinforcement-learning-from-human-feedback",
+        "label": "Reinforcement Learning from Human Feedback"
+      },
+      {
+        "id": "urn:ngm:class:mechanistic-interpretability",
+        "label": "Mechanistic Interpretability"
+      },
+      {
+        "id": "urn:ngm:class:deep-learning",
+        "label": "Deep Learning"
+      },
+      {
+        "id": "urn:ngm:class:sparse-autoencoders",
+        "label": "Sparse Autoencoder"
+      }
+    ],
+    "implements": [
+      {
+        "id": "urn:ngm:class:reinforcement-learning-from-human-feedback",
+        "label": "Reinforcement Learning from Human Feedback"
+      },
+      {
+        "id": "urn:ngm:class:constitutional-ai",
+        "label": "Constitutional AI"
+      },
+      {
+        "id": "urn:ngm:class:direct-preference-optimisation",
+        "label": "Direct Preference Optimisation"
+      },
+      {
+        "id": "urn:ngm:class:inverse-reinforcement-learning",
+        "label": "Inverse Reinforcement Learning"
+      }
+    ],
     "contrastsWith": [
       {
         "id": "urn:ngm:class:instrumental-convergence",
         "label": "Instrumental Convergence"
+      },
+      {
+        "id": "urn:ngm:class:reward-hacking",
+        "label": "Reward Hacking"
+      },
+      {
+        "id": "urn:ngm:class:mesa-optimisation",
+        "label": "Mesa-Optimisation"
+      },
+      {
+        "id": "urn:ngm:class:alignment-faking",
+        "label": "Alignment Faking"
+      },
+      {
+        "id": "urn:ngm:class:sycophancy",
+        "label": "Sycophancy"
       }
     ],
     "bridgesTo": [
@@ -82,8 +164,12 @@
         "label": "Ethics"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
+      },
+      {
+        "id": "urn:ngm:class:human-oversight",
+        "label": "Human Oversight"
       }
     ],
     "uses": [
@@ -98,6 +184,30 @@
       {
         "id": "urn:ngm:class:interpretability",
         "label": "Interpretability"
+      },
+      {
+        "id": "urn:ngm:class:model-evaluation",
+        "label": "Model Evaluation"
+      },
+      {
+        "id": "urn:ngm:class:sparse-autoencoders",
+        "label": "Sparse Autoencoder"
+      },
+      {
+        "id": "urn:ngm:class:debate",
+        "label": "Debate"
+      },
+      {
+        "id": "urn:ngm:class:iterated-amplification",
+        "label": "Iterated Amplification"
+      },
+      {
+        "id": "urn:ngm:class:preference-learning",
+        "label": "Preference Learning"
+      },
+      {
+        "id": "urn:ngm:class:reward-model",
+        "label": "Reward Model"
       }
     ],
     "supports": [
@@ -108,6 +218,22 @@
       {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
+      },
+      {
+        "id": "urn:ngm:class:ai-governance-framework",
+        "label": "AI Governance Framework"
+      },
+      {
+        "id": "urn:ngm:class:ai-regulation",
+        "label": "AI Regulation"
+      },
+      {
+        "id": "urn:ngm:class:eu-ai-act",
+        "label": "EU AI Act"
+      },
+      {
+        "id": "urn:ngm:class:nist-ai-risk-management-framework",
+        "label": "NIST AI Risk Management Framework"
       }
     ],
     "standardizedBy": [],
@@ -119,6 +245,10 @@
       {
         "id": "urn:ngm:class:ai-governance-and-ethics",
         "label": "AI Governance and Ethics"
+      },
+      {
+        "id": "urn:ngm:class:ai-safety-research",
+        "label": "AI Safety Research"
       }
     ],
     "relatedTo": [
@@ -133,6 +263,50 @@
       {
         "id": "urn:ngm:class:mesa-optimisation",
         "label": "Mesa-Optimisation"
+      },
+      {
+        "id": "urn:ngm:class:ai-safety-research",
+        "label": "AI Safety Research"
+      },
+      {
+        "id": "urn:ngm:class:frontier-ai",
+        "label": "Frontier AI"
+      },
+      {
+        "id": "urn:ngm:class:large-language-model",
+        "label": "Large Language Model"
+      },
+      {
+        "id": "urn:ngm:class:existential-risk",
+        "label": "Existential Risk"
+      },
+      {
+        "id": "urn:ngm:class:distributional-shift",
+        "label": "Distributional Shift"
+      },
+      {
+        "id": "urn:ngm:class:robustness",
+        "label": "Robustness"
+      },
+      {
+        "id": "urn:ngm:class:bletchley-declaration",
+        "label": "Bletchley Declaration"
+      },
+      {
+        "id": "urn:ngm:class:apollo-research",
+        "label": "Apollo Research"
+      },
+      {
+        "id": "urn:ngm:class:redwood-research",
+        "label": "Redwood Research"
+      },
+      {
+        "id": "urn:ngm:class:agentic-misalignment",
+        "label": "Agentic Misalignment"
+      },
+      {
+        "id": "urn:ngm:class:weak-to-strong-generalisation",
+        "label": "Weak-to-Strong Generalisation"
       }
     ]
   },
@@ -156,10 +330,6 @@
   "inheritedRelations": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:corrigibility",
-        "label": "Corrigibility"
-      },
-      {
         "id": "urn:ngm:class:formal-verification",
         "label": "Formal Verification"
       },
@@ -180,22 +350,22 @@
         "label": "AI Ethics"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
-      },
-      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
+      },
+      {
+        "id": "urn:ngm:class:ai-regulation",
+        "label": "AI Regulation"
+      },
+      {
+        "id": "urn:ngm:class:ai-risk-management",
+        "label": "AI Risk Management"
       }
     ],
     "requires": [
       {
         "id": "urn:ngm:class:formal-verification",
         "label": "Formal Verification"
-      },
-      {
-        "id": "urn:ngm:class:interpretability",
-        "label": "Interpretability"
       },
       {
         "id": "urn:ngm:class:robustness",
@@ -224,10 +394,6 @@
         "label": "Model Evaluation"
       },
       {
-        "id": "urn:ngm:class:responsible-ai",
-        "label": "Responsible AI"
-      },
-      {
         "id": "urn:ngm:class:autonomous-system",
         "label": "Autonomous System"
       },
@@ -254,40 +420,14 @@
         "label": "AI System"
       },
       {
-        "id": "urn:ngm:class:deep-learning",
-        "label": "Deep Learning"
-      },
-      {
         "id": "urn:ngm:class:value-alignment",
         "label": "Value Alignment"
-      }
-    ],
-    "implements": [
-      {
-        "id": "urn:ngm:class:constitutional-ai",
-        "label": "Constitutional AI"
-      },
-      {
-        "id": "urn:ngm:class:direct-preference-optimisation",
-        "label": "Direct Preference Optimisation"
-      },
-      {
-        "id": "urn:ngm:class:reinforcement-learning-from-human-feedback",
-        "label": "Reinforcement Learning from Human Feedback"
       }
     ],
     "contrastsWith": [
       {
         "id": "urn:ngm:class:ai-capabilities-research",
         "label": "AI Capabilities Research"
-      },
-      {
-        "id": "urn:ngm:class:mesa-optimisation",
-        "label": "Mesa-Optimisation"
-      },
-      {
-        "id": "urn:ngm:class:reward-hacking",
-        "label": "Reward Hacking"
       }
     ],
     "bridgesTo": [
@@ -328,20 +468,12 @@
       {
         "id": "urn:ngm:class:reinforcement-learning-from-human-feedback",
         "label": "Reinforcement Learning from Human Feedback"
-      },
-      {
-        "id": "urn:ngm:class:sparse-autoencoders",
-        "label": "Sparse Autoencoder"
       }
     ],
     "supports": [
       {
         "id": "urn:ngm:class:ai-ethics",
         "label": "AI Ethics"
-      },
-      {
-        "id": "urn:ngm:class:ai-regulation",
-        "label": "AI Regulation"
       },
       {
         "id": "urn:ngm:class:explainable-ai",
@@ -386,10 +518,6 @@
         "label": "AI Security Institute"
       },
       {
-        "id": "urn:ngm:class:apollo-research",
-        "label": "Apollo Research"
-      },
-      {
         "id": "urn:ngm:class:autonomous-robot",
         "label": "Autonomous Robot"
       },
@@ -398,23 +526,27 @@
         "label": "Corrigibility"
       },
       {
-        "id": "urn:ngm:class:distributional-shift",
+        "id": "urn:ngm:class:distribution-shift",
         "label": "Distributional Shift"
       },
       {
-        "id": "urn:ngm:class:existential-risk",
-        "label": "Existential Risk"
+        "id": "urn:ngm:class:scalable-oversight",
+        "label": "Scalable Oversight"
       },
       {
-        "id": "urn:ngm:class:large-language-model",
-        "label": "Large Language Model"
+        "id": "urn:ngm:class:security",
+        "label": "Cyber Security"
+      },
+      {
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       }
     ]
   },
   "wikilinks": [
     {
-      "slug": "ai-agent-system",
-      "label": "AI Agent System"
+      "slug": "ai-agent",
+      "label": "AI Agent"
     },
     {
       "slug": "metaverse",
@@ -423,6 +555,182 @@
     {
       "slug": "natural-language-processing",
       "label": "natural language processing"
+    },
+    {
+      "slug": "ai-safety",
+      "label": "AI Safety"
+    },
+    {
+      "slug": "ai-safety-research",
+      "label": "AI Safety Research"
+    },
+    {
+      "slug": "reinforcement-learning-from-human-feedback",
+      "label": "Reinforcement Learning from Human Feedback"
+    },
+    {
+      "slug": "constitutional-ai-training-methodology",
+      "label": "Constitutional AI"
+    },
+    {
+      "slug": "scalable-oversight",
+      "label": "Scalable Oversight"
+    },
+    {
+      "slug": "reward-modelling",
+      "label": "Reward Modelling"
+    },
+    {
+      "slug": "interpretability",
+      "label": "Interpretability"
+    },
+    {
+      "slug": "mechanistic-interpretability",
+      "label": "Mechanistic Interpretability"
+    },
+    {
+      "slug": "red-teaming",
+      "label": "Red Teaming"
+    },
+    {
+      "slug": "model-evaluation",
+      "label": "Model Evaluation"
+    },
+    {
+      "slug": "reward-hacking",
+      "label": "Reward Hacking"
+    },
+    {
+      "slug": "frontier-ai",
+      "label": "Frontier AI"
+    },
+    {
+      "slug": "large-language-model",
+      "label": "Large Language Model"
+    },
+    {
+      "slug": "existential-risk",
+      "label": "Existential Risk"
+    },
+    {
+      "slug": "ai-governance",
+      "label": "AI Governance"
+    },
+    {
+      "slug": "ai-governance-framework",
+      "label": "AI Governance Framework"
+    },
+    {
+      "slug": "ai-regulation",
+      "label": "AI Regulation"
+    },
+    {
+      "slug": "trustworthy-ai",
+      "label": "Trustworthy AI"
+    },
+    {
+      "slug": "value-alignment",
+      "label": "Value Alignment"
+    },
+    {
+      "slug": "corrigibility",
+      "label": "Corrigibility"
+    },
+    {
+      "slug": "mesa-optimisation",
+      "label": "Mesa-Optimisation"
+    },
+    {
+      "slug": "direct-preference-optimisation",
+      "label": "Direct Preference Optimisation"
+    },
+    {
+      "slug": "human-oversight",
+      "label": "Human Oversight"
+    },
+    {
+      "slug": "sparse-autoencoder",
+      "label": "Sparse Autoencoder"
+    },
+    {
+      "slug": "distributional-shift",
+      "label": "Distributional Shift"
+    },
+    {
+      "slug": "robustness",
+      "label": "Robustness"
+    },
+    {
+      "slug": "eu-ai-act",
+      "label": "EU AI Act"
+    },
+    {
+      "slug": "nist-ai-rmf",
+      "label": "NIST AI RMF"
+    },
+    {
+      "slug": "human-feedback",
+      "label": "Human Feedback"
+    },
+    {
+      "slug": "deep-learning",
+      "label": "Deep Learning"
+    },
+    {
+      "slug": "responsible-ai",
+      "label": "Responsible AI"
+    },
+    {
+      "slug": "aisi-frontier-ai-safety-framework",
+      "label": "AISI Frontier AI Safety Framework"
+    },
+    {
+      "slug": "bletchley-declaration",
+      "label": "Bletchley Declaration"
+    },
+    {
+      "slug": "apollo-research",
+      "label": "Apollo Research"
+    },
+    {
+      "slug": "redwood-research",
+      "label": "Redwood Research"
+    },
+    {
+      "slug": "alignment-faking",
+      "label": "Alignment Faking"
+    },
+    {
+      "slug": "inverse-reinforcement-learning",
+      "label": "Inverse Reinforcement Learning"
+    },
+    {
+      "slug": "debate",
+      "label": "Debate"
+    },
+    {
+      "slug": "iterated-amplification",
+      "label": "Iterated Amplification"
+    },
+    {
+      "slug": "weak-to-strong-generalisation",
+      "label": "Weak-to-Strong Generalisation"
+    },
+    {
+      "slug": "preference-learning",
+      "label": "Preference Learning"
+    },
+    {
+      "slug": "reward-model",
+      "label": "Reward Model"
+    },
+    {
+      "slug": "sycophancy",
+      "label": "Sycophancy"
+    },
+    {
+      "slug": "agentic-misalignment",
+      "label": "Agentic Misalignment"
     }
   ],
   "backlinks": [
@@ -443,10 +751,6 @@
       "label": "AI Agent"
     },
     {
-      "slug": "ai-agents",
-      "label": "ai agents"
-    },
-    {
       "slug": "ai-model",
       "label": "AI Model"
     },
@@ -455,8 +759,8 @@
       "label": "ai policy"
     },
     {
-      "slug": "ai-risks",
-      "label": "AI Risks"
+      "slug": "ai-risk",
+      "label": "AI Risk"
     },
     {
       "slug": "ai-safety-institute",
@@ -471,16 +775,16 @@
       "label": "AI Safety"
     },
     {
+      "slug": "agent",
+      "label": "Agent"
+    },
+    {
       "slug": "agentic-ai",
       "label": "agentic ai"
     },
     {
       "slug": "agentic-workflow",
       "label": "Agentic Workflow"
-    },
-    {
-      "slug": "agents",
-      "label": "Agents"
     },
     {
       "slug": "ai-governance-principle",
@@ -491,12 +795,12 @@
       "label": "Alignment Research"
     },
     {
-      "slug": "alignment",
-      "label": "Alignment"
-    },
-    {
       "slug": "anthropic",
       "label": "anthropic"
+    },
+    {
+      "slug": "apollo-research",
+      "label": "Apollo Research"
     },
     {
       "slug": "artificial-general-intelligence",
@@ -521,6 +825,14 @@
     {
       "slug": "autonomous-task-execution",
       "label": "Autonomous Task Execution"
+    },
+    {
+      "slug": "autonomy-level",
+      "label": "Autonomy Level"
+    },
+    {
+      "slug": "benchmark-evaluation",
+      "label": "Benchmark Evaluation"
     },
     {
       "slug": "bias-in-large-language-models",
@@ -551,6 +863,10 @@
       "label": "Constitutional AI"
     },
     {
+      "slug": "content-generation",
+      "label": "Content Generation"
+    },
+    {
       "slug": "corrigibility",
       "label": "Corrigibility"
     },
@@ -567,6 +883,10 @@
       "label": "Existential AI Risk"
     },
     {
+      "slug": "goodhart-s-law",
+      "label": "Goodhart's Law"
+    },
+    {
       "slug": "history-and-path-to-agi",
       "label": "History and Path to AGI"
     },
@@ -579,12 +899,20 @@
       "label": "Jailbreaking"
     },
     {
+      "slug": "metr",
+      "label": "METR"
+    },
+    {
       "slug": "ms-phi-models",
       "label": "MS Phi models"
     },
     {
       "slug": "mesa-optimisation",
       "label": "Mesa-Optimisation"
+    },
+    {
+      "slug": "model-training",
+      "label": "Model Training"
     },
     {
       "slug": "prompt-engineering",
@@ -603,5 +931,97 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1906.01820"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2310.19852"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1606.06565"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1706.03741"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2203.02155"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2212.08073"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2305.18290"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2312.09390"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2412.14093"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2412.04984"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2509.15541"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://internationalaisafetyreport.org/publication/international-ai-safety-report-2026"
+    },
+    {
+      "id": "13",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.science.org/doi/10.1126/science.131.3410.1355"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2412.16339"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.anthropic.com/news/claude-new-constitution"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.aisi.gov.uk/research/aisi-frontier-ai-trends-report-2025"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.aisi.gov.uk/blog"
+    }
+  ]
 }

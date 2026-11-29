@@ -16,7 +16,7 @@ requires:
   - urn:ngm:class:public-key-infrastructure
   - urn:ngm:class:certificate-authority
   - urn:ngm:class:x-509-certificate
-  - urn:ngm:class:asymmetric-cryptography
+  - urn:ngm:class:asymmetric-encryption
   - urn:ngm:class:digital-certificate
 enables:
   - urn:ngm:class:encryption
@@ -27,7 +27,6 @@ enables:
   - urn:ngm:class:http
   - urn:ngm:class:network-security
   - urn:ngm:class:mutual-tls
-  - urn:ngm:class:http
   - urn:ngm:class:secure-communication
 implements:
   - urn:ngm:class:forward-secrecy
@@ -54,7 +53,7 @@ supports:
   - urn:ngm:class:secure-email
   - urn:ngm:class:api-security
 standardizedBy:
-  - urn:ngm:class:internet-engineering-task-force
+  - urn:ngm:class:ietf
   - urn:ngm:class:rfc-8446
 relatedTo:
   - urn:ngm:class:certificate-revocation

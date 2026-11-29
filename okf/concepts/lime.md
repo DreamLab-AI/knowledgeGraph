@@ -8,7 +8,7 @@ description: Local Interpretable Model-agnostic Explanations, a technique that e
 maturity: established
 quality: 0.72
 is-a:
-  - urn:ngm:class:model-interpretability
+  - urn:ngm:class:interpretability
 requires:
   - urn:ngm:class:machine-learning
   - urn:ngm:class:black-box-model
@@ -28,10 +28,9 @@ bridgesTo:
 uses:
   - urn:ngm:class:surrogate-model
 supports:
-  - urn:ngm:class:ai-fairness
+  - urn:ngm:class:fairness
   - urn:ngm:class:responsible-ai
 relatedTo:
-  - urn:ngm:class:interpretability
   - urn:ngm:class:feature-importance
   - urn:ngm:class:counterfactual-explanation
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}

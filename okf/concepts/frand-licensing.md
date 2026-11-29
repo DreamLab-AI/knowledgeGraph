@@ -13,7 +13,7 @@ requires:
   - urn:ngm:class:standards-body
   - urn:ngm:class:transparency
 dependsOn:
-  - urn:ngm:class:intellectual-property-rights-framework
+  - urn:ngm:class:intellectual-property-rights
 implements:
   - urn:ngm:class:licensing
   - urn:ngm:class:intellectual-property-rights
@@ -24,7 +24,7 @@ uses:
   - urn:ngm:class:royalty-mechanism
 supports:
   - urn:ngm:class:interoperability
-  - urn:ngm:class:open-standards
+  - urn:ngm:class:open-standard
 relatedTo:
   - urn:ngm:class:patent
   - urn:ngm:class:fairness

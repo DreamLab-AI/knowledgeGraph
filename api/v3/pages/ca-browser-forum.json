@@ -107,10 +107,6 @@
       {
         "id": "urn:ngm:class:extended-validation",
         "label": "Extended Validation"
-      },
-      {
-        "id": "urn:ngm:class:x-509-certificate",
-        "label": "X.509"
       }
     ]
   },
@@ -331,6 +327,12 @@
         "label": "Data"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:regulatory-compliance",
@@ -379,8 +381,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [

@@ -17,12 +17,12 @@ hasPart:
 requires:
   - urn:ngm:class:explainable-ai
   - urn:ngm:class:algorithmic-bias
-  - urn:ngm:class:model-robustness
+  - urn:ngm:class:robustness
 enables:
   - urn:ngm:class:responsible-ai
   - urn:ngm:class:ai-governance
 bridgesTo:
-  - urn:ngm:class:ai-agent-system
+  - urn:ngm:class:ai-agent
 standardizedBy:
   - urn:ngm:class:ai-regulation
 relatedTo:

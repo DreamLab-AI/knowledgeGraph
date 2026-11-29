@@ -9,7 +9,6 @@ maturity: established
 quality: 0.72
 is-a:
   - urn:ngm:class:ai-research-area
-  - urn:ngm:class:owl-thing
 hasPart:
   - urn:ngm:class:modular-arithmetic
   - urn:ngm:class:prime-number
@@ -21,7 +20,6 @@ enables:
   - urn:ngm:class:public-key-cryptography
   - urn:ngm:class:digital-signature
   - urn:ngm:class:hash-function
-  - urn:ngm:class:cryptography-domain
 contrastsWith:
   - urn:ngm:class:applied-mathematics
 bridgesTo:

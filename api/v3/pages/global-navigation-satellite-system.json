@@ -60,8 +60,8 @@
     "implements": [],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
       }
     ],
     "bridgesTo": [
@@ -106,8 +106,8 @@
         "label": "Autonomous Navigation"
       },
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
       }
     ]
   },
@@ -224,14 +224,14 @@
         "label": "Simultaneous Localisation and Mapping"
       },
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
+        "id": "urn:ngm:class:trajectory-planning",
+        "label": "Trajectory Planning"
       }
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
       },
       {
         "id": "urn:ngm:class:coordinate-frame",
@@ -250,7 +250,7 @@
         "label": "Sensor System"
       },
       {
-        "id": "urn:ngm:class:imu",
+        "id": "urn:ngm:class:inertial-measurement-unit",
         "label": "IMU"
       },
       {
@@ -322,8 +322,8 @@
         "label": "Linear Algebra"
       },
       {
-        "id": "urn:ngm:class:stochastic-processes",
-        "label": "Stochastic Processes"
+        "id": "urn:ngm:class:stochastic-process",
+        "label": "Stochastic Process"
       },
       {
         "id": "urn:ngm:class:bayes-theorem",
@@ -498,8 +498,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -520,10 +520,6 @@
         "label": "Geolocation Accuracy"
       },
       {
-        "id": "urn:ngm:class:localisation",
-        "label": "Localization"
-      },
-      {
         "id": "urn:ngm:class:map-matching",
         "label": "Map Matching"
       },
@@ -534,6 +530,10 @@
       {
         "id": "urn:ngm:class:pose-estimation",
         "label": "Pose Estimation"
+      },
+      {
+        "id": "urn:ngm:class:relative-spacecraft-navigation",
+        "label": "Relative Spacecraft Navigation"
       }
     ]
   },
@@ -551,7 +551,7 @@
   },
   "sources": [
     {
-      "id": "reference",
+      "id": "s1",
       "rel": "reference",
       "resource": "https://gssc.esa.int/navipedia/index.php/Category:Fundamentals"
     },
@@ -561,17 +561,17 @@
       "resource": "https://gssc.esa.int/navipedia/index.php/Category:Fundamentals"
     },
     {
-      "id": "reference",
+      "id": "s3",
       "rel": "reference",
       "resource": "https://www.esa.int/Applications/Satellite_navigation/Navigation_tech_for_the_future_of_mobility"
     },
     {
-      "id": "reference",
+      "id": "s4",
       "rel": "reference",
       "resource": "https://gssc.esa.int/navipedia/index.php/Digital_Signal_Processing"
     },
     {
-      "id": "reference",
+      "id": "s5",
       "rel": "reference",
       "resource": "https://gssc.esa.int/navipedia/index.php/PPP_Fundamentals"
     },

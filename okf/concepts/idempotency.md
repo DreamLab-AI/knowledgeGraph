@@ -8,7 +8,7 @@ description: Idempotency is the property of an operation whereby applying it mul
 maturity: established
 quality: 0.72
 is-a:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
 enables:
   - urn:ngm:class:fault-tolerance
 relatedTo:

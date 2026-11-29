@@ -74,7 +74,7 @@
         "label": "Human Robot Interaction"
       },
       {
-        "id": "urn:ngm:class:ai-agents",
+        "id": "urn:ngm:class:ai-agent",
         "label": "AI Agents"
       },
       {
@@ -222,7 +222,12 @@
       "label": "Artificial Intelligence"
     }
   ],
-  "backlinks": [],
+  "backlinks": [
+    {
+      "slug": "knowledge-work-augmentation",
+      "label": "Knowledge Work Augmentation"
+    }
+  ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,

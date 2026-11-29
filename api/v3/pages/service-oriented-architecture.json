@@ -34,8 +34,8 @@
     "requires": [],
     "enables": [
       {
-        "id": "urn:ngm:class:system-interoperability",
-        "label": "System Interoperability"
+        "id": "urn:ngm:class:interoperability",
+        "label": "Interoperability"
       }
     ],
     "dependsOn": [],
@@ -389,8 +389,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -444,8 +444,8 @@
       "label": "Software Architecture"
     },
     {
-      "slug": "system-interoperability",
-      "label": "System Interoperability"
+      "slug": "interoperability",
+      "label": "Interoperability"
     }
   ],
   "backlinks": [

@@ -11,14 +11,14 @@ is-a:
   - urn:ngm:class:robo-navigation-and-planning
   - urn:ngm:class:robotics
 hasPart:
-  - urn:ngm:class:rb-0051-trajectory-planning
+  - urn:ngm:class:trajectory-planning
   - urn:ngm:class:path-planning
   - urn:ngm:class:rb-0052-collision-avoidance
 enables:
   - urn:ngm:class:rb-0103-collaborative-operation
 uses:
   - urn:ngm:class:rrt-algorithm
-  - urn:ngm:class:rb-0021-robot-kinematics
+  - urn:ngm:class:robot-kinematics
 relatedTo:
   - urn:ngm:class:task-planning
   - urn:ngm:class:obstacle-avoidance

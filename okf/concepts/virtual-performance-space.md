@@ -17,15 +17,12 @@ hasPart:
   - urn:ngm:class:virtual-stage
   - urn:ngm:class:visual-effects
   - urn:ngm:class:audience-seating
-  - urn:ngm:class:dynamic-lighting
-  - urn:ngm:class:social-interaction
 requires:
   - urn:ngm:class:real-time-streaming
   - urn:ngm:class:social-presence
   - urn:ngm:class:3-d-rendering-engine
   - urn:ngm:class:avatar-system
   - urn:ngm:class:spatial-audio
-  - urn:ngm:class:social-presence
 enables:
   - urn:ngm:class:virtual-concerts
   - urn:ngm:class:virtual-theater

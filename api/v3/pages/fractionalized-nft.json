@@ -102,8 +102,8 @@
     "standardizedBy": [],
     "partOf": [
       {
-        "id": "urn:ngm:class:tokenization-system",
-        "label": "Tokenization System"
+        "id": "urn:ngm:class:tokenization",
+        "label": "Tokenization"
       },
       {
         "id": "urn:ngm:class:shared-ownership-model",
@@ -233,8 +233,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       }
     ],
     "contrastsWith": [
@@ -416,8 +416,8 @@
       "label": "Ownership Registry"
     },
     {
-      "slug": "tokenization-system",
-      "label": "Tokenization System"
+      "slug": "tokenization",
+      "label": "Tokenization"
     },
     {
       "slug": "blockchain",

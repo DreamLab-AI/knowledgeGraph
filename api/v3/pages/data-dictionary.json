@@ -367,12 +367,12 @@
         "label": "OpenMetadata"
       },
       {
-        "id": "urn:ngm:class:openmetadata",
-        "label": "OpenMetadata"
-      },
-      {
         "id": "urn:ngm:class:unity-catalog",
         "label": "Unity Catalog"
+      },
+      {
+        "id": "urn:ngm:class:togaf",
+        "label": "TOGAF"
       }
     ],
     "contrastsWith": [
@@ -415,8 +415,16 @@
         "label": "Enterprise Architecture"
       },
       {
+        "id": "urn:ngm:class:geospatial-metadata",
+        "label": "Geospatial Metadata"
+      },
+      {
         "id": "urn:ngm:class:ai-governance-and-ethics",
         "label": "AI Governance and Ethics"
+      },
+      {
+        "id": "urn:ngm:class:artificial-intelligence",
+        "label": "Artificial Intelligence"
       },
       {
         "id": "urn:ngm:class:blockchain",
@@ -427,20 +435,12 @@
         "label": "Federated Learning"
       },
       {
+        "id": "urn:ngm:class:security",
+        "label": "Security"
+      },
+      {
         "id": "urn:ngm:class:data-archiving",
         "label": "Data Archiving"
-      },
-      {
-        "id": "urn:ngm:class:earth-observation-data-archive",
-        "label": "Earth Observation Data Archive"
-      },
-      {
-        "id": "urn:ngm:class:earth-observation-data-cube",
-        "label": "Earth Observation Data Cube"
-      },
-      {
-        "id": "urn:ngm:class:metaverse-technology",
-        "label": "Metaverse Technology"
       }
     ],
     "uses": [
@@ -449,8 +449,20 @@
         "label": "Apache Kafka"
       },
       {
+        "id": "urn:ngm:class:data-catalogue",
+        "label": "Data Catalogue"
+      },
+      {
         "id": "urn:ngm:class:json-data-interchange-format-ld",
         "label": "JSON-LD"
+      },
+      {
+        "id": "urn:ngm:class:metadata-registry",
+        "label": "Metadata Registry"
+      },
+      {
+        "id": "urn:ngm:class:metadata-repository",
+        "label": "Metadata Repository"
       },
       {
         "id": "urn:ngm:class:owl",
@@ -463,18 +475,6 @@
       {
         "id": "urn:ngm:class:rest-api",
         "label": "REST API"
-      },
-      {
-        "id": "urn:ngm:class:sparql",
-        "label": "SPARQL"
-      },
-      {
-        "id": "urn:ngm:class:w3-c-prov",
-        "label": "W3C PROV"
-      },
-      {
-        "id": "urn:ngm:class:entity-resolution",
-        "label": "Entity Resolution"
       }
     ],
     "supports": [
@@ -495,20 +495,20 @@
         "label": "Data Mesh"
       },
       {
+        "id": "urn:ngm:class:data-quality-management",
+        "label": "Data Quality Management"
+      },
+      {
+        "id": "urn:ngm:class:fair-data-principles",
+        "label": "FAIR Data Principles"
+      },
+      {
         "id": "urn:ngm:class:machine-learning",
         "label": "Machine Learning"
       },
       {
         "id": "urn:ngm:class:mlops",
         "label": "MLOps"
-      },
-      {
-        "id": "urn:ngm:class:regulatory-compliance",
-        "label": "Regulatory Compliance"
-      },
-      {
-        "id": "urn:ngm:class:ai-infrastructure",
-        "label": "AI Infrastructure"
       }
     ],
     "standardizedBy": [
@@ -589,8 +589,8 @@
         "label": "Feature Store"
       },
       {
-        "id": "urn:ngm:class:data-archiving",
-        "label": "Data Archiving"
+        "id": "urn:ngm:class:master-data-management",
+        "label": "Master Data Management"
       }
     ]
   },

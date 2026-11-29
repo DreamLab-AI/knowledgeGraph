@@ -4,7 +4,7 @@
   "slug": "optical-flow",
   "public": true,
   "classIri": "urn:ngm:class:optical-flow",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
@@ -30,8 +30,8 @@
     "requires": [],
     "enables": [
       {
-        "id": "urn:ngm:class:motion-capture-technology",
-        "label": "Motion Capture Technology"
+        "id": "urn:ngm:class:motion-capture",
+        "label": "Motion Capture"
       },
       {
         "id": "urn:ngm:class:autonomous-driving-perception",
@@ -230,10 +230,6 @@
       {
         "id": "urn:ngm:class:ai-application",
         "label": "AI Application"
-      },
-      {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
       },
       {
         "id": "urn:ngm:class:neural-network",

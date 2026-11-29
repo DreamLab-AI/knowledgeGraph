@@ -4,7 +4,7 @@ type: Class
 title: Algorithmic Transparency Index
 resource: urn:ngm:class:algorithmic-transparency-index
 domain: artificial-intelligence
-description: A structured metrics framework for measuring and evaluating the explainability, documentation, and disclosure levels of AI algorithms and automated decision-making systems across multiple transparency dimensions.
+description: "An algorithmic transparency index is a structured scoring instrument that turns the broad principle of algorithmic transparency into measurable indicators. It rates how fully an organisation, system or class of systems discloses its development process, data, model behaviour, decisions and governance, producing a composite score and sub-scores that regulators, auditors, researchers and the public "
 maturity: draft
 quality: 0.35
 is-a:
@@ -19,7 +19,6 @@ hasPart:
   - urn:ngm:class:documentation-standards
   - urn:ngm:class:performance-metrics
   - urn:ngm:class:explainability-metrics
-  - urn:ngm:class:bias-detection-methods
   - urn:ngm:class:data-provenance
   - urn:ngm:class:decision-logging
   - urn:ngm:class:model-documentation
@@ -56,7 +55,7 @@ contrastsWith:
   - urn:ngm:class:unexplainable-system
 bridgesTo:
   - urn:ngm:class:blockchain
-  - urn:ngm:class:audit-log
+  - urn:ngm:class:audit-logging
   - urn:ngm:class:smart-contract
 uses:
   - urn:ngm:class:explainability-metrics
@@ -77,8 +76,7 @@ standardizedBy:
 partOf:
   - urn:ngm:class:algorithmic-accountability
   - urn:ngm:class:ai-governance-framework
-  - urn:ngm:class:algorithmic-accountability
-  - urn:ngm:class:trustworthy-ai-framework
+  - urn:ngm:class:trustworthy-ai
 relatedTo:
   - urn:ngm:class:algorithmic-transparency
   - urn:ngm:class:algorithmic-transparency-reports
@@ -89,9 +87,9 @@ relatedTo:
   - urn:ngm:class:data-governance
   - urn:ngm:class:ai-accountability
   - urn:ngm:class:responsible-ai
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:00:00Z"}
 ---
 
 # Algorithmic Transparency Index
 
-A structured metrics framework for measuring and evaluating the explainability, documentation, and disclosure levels of AI algorithms and automated decision-making systems across multiple transparency dimensions.
+An algorithmic transparency index is a structured scoring instrument that turns the broad principle of algorithmic transparency into measurable indicators. It rates how fully an organisation, system or class of systems discloses its development process, data, model behaviour, decisions and governance, producing a composite score and sub-scores that regulators, auditors, researchers and the public can compare across developers or over time.

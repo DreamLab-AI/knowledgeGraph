@@ -15,7 +15,7 @@ hasPart:
   - urn:ngm:class:monitoring-system
   - urn:ngm:class:load-balancer
 requires:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:edge-computing
   - urn:ngm:class:container-orchestration
   - urn:ngm:class:networking
@@ -40,7 +40,7 @@ supports:
   - urn:ngm:class:mlops
   - urn:ngm:class:devops
 relatedTo:
-  - urn:ngm:class:microservices-architecture
+  - urn:ngm:class:microservices
   - urn:ngm:class:kubernetes
   - urn:ngm:class:security-architecture
   - urn:ngm:class:model-architecture

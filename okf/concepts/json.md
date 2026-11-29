@@ -27,19 +27,16 @@ contrastsWith:
   - urn:ngm:class:yaml
   - urn:ngm:class:protocol-buffer
   - urn:ngm:class:messagepack
-  - urn:ngm:class:protocol-buffer
 bridgesTo:
   - urn:ngm:class:linked-data
   - urn:ngm:class:ontology
   - urn:ngm:class:rdf
-  - urn:ngm:class:semantic-web
   - urn:ngm:class:semantic-web
 uses:
   - urn:ngm:class:unicode
   - urn:ngm:class:utf-8-encoding
 relatedTo:
   - urn:ngm:class:serialisation
-  - urn:ngm:class:data-format
   - urn:ngm:class:java-script
   - urn:ngm:class:serialisation-format
   - urn:ngm:class:data-interchange

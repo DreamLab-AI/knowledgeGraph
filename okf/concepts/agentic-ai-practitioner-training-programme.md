@@ -13,9 +13,9 @@ enables:
   - urn:ngm:class:agentic-ai
   - urn:ngm:class:generative-ai
 bridgesTo:
-  - urn:ngm:class:ai-agent-system
+  - urn:ngm:class:ai-agent
 uses:
-  - urn:ngm:class:ai-agent-system
+  - urn:ngm:class:ai-agent
   - urn:ngm:class:large-language-model
 supports:
   - urn:ngm:class:ai-governance-and-ethics

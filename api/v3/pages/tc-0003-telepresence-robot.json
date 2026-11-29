@@ -54,21 +54,9 @@
       {
         "id": "urn:ngm:class:motor-controller",
         "label": "Motor Controller"
-      },
-      {
-        "id": "urn:ngm:class:camera",
-        "label": "Camera System"
-      },
-      {
-        "id": "urn:ngm:class:manipulation",
-        "label": "Manipulation Mechanism"
       }
     ],
     "requires": [
-      {
-        "id": "urn:ngm:class:autonomous-navigation",
-        "label": "Autonomous Navigation Support"
-      },
       {
         "id": "urn:ngm:class:autonomous-navigation",
         "label": "Autonomous Navigation Support"
@@ -90,10 +78,6 @@
     ],
     "dependsOn": [],
     "implements": [
-      {
-        "id": "urn:ngm:class:computer-vision",
-        "label": "Computer Vision Understanding"
-      },
       {
         "id": "urn:ngm:class:computer-vision",
         "label": "Computer Vision Understanding"
@@ -235,8 +219,8 @@
         "label": "Display Technology"
       },
       {
-        "id": "urn:ngm:class:low-latency-networking",
-        "label": "Low-Latency Networking"
+        "id": "urn:ngm:class:low-latency-network",
+        "label": "Low-Latency Network"
       },
       {
         "id": "urn:ngm:class:real-time-communication",
@@ -481,16 +465,12 @@
         "label": "ANSI/RIA R15.08"
       },
       {
-        "id": "urn:ngm:class:iso-8373-2021",
-        "label": "ISO 8373 2021"
+        "id": "urn:ngm:class:iso-8373",
+        "label": "ISO 8373"
       },
       {
         "id": "urn:ngm:class:iec-62061",
         "label": "IEC 62061"
-      },
-      {
-        "id": "urn:ngm:class:iso-8373",
-        "label": "ISO 8373"
       },
       {
         "id": "urn:ngm:class:ieee-std-730",
@@ -499,6 +479,10 @@
       {
         "id": "urn:ngm:class:iso-iec-12207",
         "label": "ISO/IEC 12207"
+      },
+      {
+        "id": "urn:ngm:class:swebok",
+        "label": "SWEBOK"
       }
     ],
     "partOf": [

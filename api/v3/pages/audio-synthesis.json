@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Audio synthesis is the generation of audio signals, including speech, music, and sound effects, from symbolic, textual, or latent representations. Contemporary approaches use deep generative models such as autoregressive networks, diffusion models, and neural vocoders to produce high-fidelity waveforms. It underpins text-to-speech, music generation, and sound design, and is a core modality of generative artificial intelligence.",
+  "definition": "Audio synthesis is the artificial generation of sound signals, including speech, music and sound effects, from symbolic, textual or learned latent descriptions. It spans classical signal-generation methods such as additive, subtractive, frequency-modulation and physical-modelling synthesis, and modern statistical and neural approaches in which deep generative models produce waveforms or discrete audio tokens. It underpins text-to-speech, music generation, sound design and voice cloning.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:generative-ai",
@@ -54,6 +54,10 @@
       {
         "id": "urn:ngm:class:noise-schedule",
         "label": "Noise Schedule"
+      },
+      {
+        "id": "urn:ngm:class:neural-vocoder",
+        "label": "Neural Vocoder"
       }
     ],
     "requires": [
@@ -96,10 +100,6 @@
         "label": "Voice Cloning"
       },
       {
-        "id": "urn:ngm:class:speech-synthesis",
-        "label": "Speech Synthesis"
-      },
-      {
         "id": "urn:ngm:class:adaptive-music",
         "label": "Adaptive Music"
       },
@@ -118,8 +118,8 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
         "id": "urn:ngm:class:autoregressive-model",
@@ -140,19 +140,19 @@
     ],
     "implements": [
       {
-        "id": "urn:ngm:class:diffusion-models",
-        "label": "Diffusion Models"
+        "id": "urn:ngm:class:diffusion-model",
+        "label": "Diffusion Model"
       },
       {
-        "id": "urn:ngm:class:gan",
-        "label": "GAN"
+        "id": "urn:ngm:class:generative-adversarial-network",
+        "label": "Generative Adversarial Network"
       },
       {
         "id": "urn:ngm:class:variational-autoencoder",
         "label": "Variational Autoencoder"
       },
       {
-        "id": "urn:ngm:class:score-based-model",
+        "id": "urn:ngm:class:score-based-generative-model",
         "label": "Score-Based Model"
       },
       {
@@ -162,8 +162,8 @@
     ],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:audio-signal-processing",
-        "label": "Audio Signal Processing"
+        "id": "urn:ngm:class:audio-processing",
+        "label": "Audio Processing"
       },
       {
         "id": "urn:ngm:class:source-separation",
@@ -182,8 +182,8 @@
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:diffusion-models",
-        "label": "Diffusion Models"
+        "id": "urn:ngm:class:diffusion-model",
+        "label": "Diffusion Model"
       },
       {
         "id": "urn:ngm:class:deep-learning",
@@ -258,12 +258,8 @@
         "label": "Audio Processing"
       },
       {
-        "id": "urn:ngm:class:gan",
-        "label": "GAN"
-      },
-      {
-        "id": "urn:ngm:class:audio-signal-processing",
-        "label": "Audio Signal Processing"
+        "id": "urn:ngm:class:generative-adversarial-network",
+        "label": "Generative Adversarial Network"
       },
       {
         "id": "urn:ngm:class:audio-deepfake",
@@ -328,12 +324,12 @@
   "inheritedRelations": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:diffusion-models",
-        "label": "Diffusion Models"
+        "id": "urn:ngm:class:diffusion-model",
+        "label": "Diffusion Model"
       },
       {
-        "id": "urn:ngm:class:gan",
-        "label": "GAN"
+        "id": "urn:ngm:class:generative-adversarial-network",
+        "label": "Generative Adversarial Network"
       },
       {
         "id": "urn:ngm:class:large-language-model",
@@ -352,12 +348,12 @@
         "label": "VAE"
       },
       {
-        "id": "urn:ngm:class:diffusion-model",
-        "label": "Diffusion Model"
+        "id": "urn:ngm:class:latent-diffusion-model",
+        "label": "Latent Diffusion Model"
       },
       {
-        "id": "urn:ngm:class:generative-adversarial-network",
-        "label": "Generative Adversarial Network"
+        "id": "urn:ngm:class:normalising-flow",
+        "label": "Normalising Flow"
       }
     ],
     "requires": [
@@ -488,12 +484,12 @@
         "label": "Autoregressive Model"
       },
       {
-        "id": "urn:ngm:class:diffusion-model",
-        "label": "Diffusion Model"
+        "id": "urn:ngm:class:generative-model",
+        "label": "Generative Model"
       },
       {
-        "id": "urn:ngm:class:generative-adversarial-network",
-        "label": "Generative Adversarial Network"
+        "id": "urn:ngm:class:reinforcement-learning",
+        "label": "Reinforcement Learning"
       }
     ],
     "contrastsWith": [
@@ -504,10 +500,6 @@
       {
         "id": "urn:ngm:class:discriminative-model",
         "label": "Discriminative Model"
-      },
-      {
-        "id": "urn:ngm:class:audio-processing",
-        "label": "Audio Processing"
       },
       {
         "id": "urn:ngm:class:image-generation",
@@ -528,9 +520,17 @@
       {
         "id": "urn:ngm:class:expert-systems",
         "label": "Expert System"
+      },
+      {
+        "id": "urn:ngm:class:rule-based-systems",
+        "label": "Rule-Based System"
       }
     ],
     "bridgesTo": [
+      {
+        "id": "urn:ngm:class:copyright",
+        "label": "Copyright"
+      },
       {
         "id": "urn:ngm:class:decentralised-storage",
         "label": "Decentralised Storage"
@@ -558,13 +558,25 @@
       {
         "id": "urn:ngm:class:synthetic-media",
         "label": "Synthetic Media"
-      },
-      {
-        "id": "urn:ngm:class:ethical-ai",
-        "label": "Ethical AI"
       }
     ],
     "uses": [
+      {
+        "id": "urn:ngm:class:fine-tuning",
+        "label": "Fine-Tuning"
+      },
+      {
+        "id": "urn:ngm:class:foundation-model",
+        "label": "Foundation Model"
+      },
+      {
+        "id": "urn:ngm:class:self-supervised-learning",
+        "label": "Self-Supervised Learning"
+      },
+      {
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
+      },
       {
         "id": "urn:ngm:class:attention-mechanism",
         "label": "Attention Mechanism"
@@ -580,22 +592,6 @@
       {
         "id": "urn:ngm:class:encoder-decoder",
         "label": "Encoder-Decoder Architecture"
-      },
-      {
-        "id": "urn:ngm:class:evidence-lower-bound",
-        "label": "Evidence Lower Bound"
-      },
-      {
-        "id": "urn:ngm:class:reparameterisation-trick",
-        "label": "Reparameterisation Trick"
-      },
-      {
-        "id": "urn:ngm:class:score-matching",
-        "label": "Score Matching"
-      },
-      {
-        "id": "urn:ngm:class:stochastic-gradient-descent",
-        "label": "Stochastic Gradient Descent"
       }
     ],
     "supports": [
@@ -612,6 +608,10 @@
         "label": "Spatial Computing"
       },
       {
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
+      },
+      {
         "id": "urn:ngm:class:extended-reality",
         "label": "Extended Reality"
       },
@@ -626,10 +626,6 @@
       {
         "id": "urn:ngm:class:natural-language-processing",
         "label": "Natural Language Processing"
-      },
-      {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
       }
     ],
     "standardizedBy": [
@@ -658,8 +654,8 @@
         "label": "NIST AI Standards"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -678,6 +674,22 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:ai-safety",
+        "label": "AI Safety"
+      },
+      {
+        "id": "urn:ngm:class:deepfakes",
+        "label": "Deepfakes"
+      },
+      {
+        "id": "urn:ngm:class:hallucination",
+        "label": "Hallucination"
+      },
+      {
+        "id": "urn:ngm:class:model-collapse",
+        "label": "Model Collapse"
+      },
+      {
         "id": "urn:ngm:class:consistency-distillation",
         "label": "Consistency Distillation"
       },
@@ -692,22 +704,6 @@
       {
         "id": "urn:ngm:class:foundation-model",
         "label": "Foundation Model"
-      },
-      {
-        "id": "urn:ngm:class:large-language-model",
-        "label": "Large Language Model"
-      },
-      {
-        "id": "urn:ngm:class:representation-learning",
-        "label": "Representation Learning"
-      },
-      {
-        "id": "urn:ngm:class:score-matching",
-        "label": "Score Matching"
-      },
-      {
-        "id": "urn:ngm:class:spatial-computing",
-        "label": "Spatial Computing"
       }
     ]
   },
@@ -719,10 +715,6 @@
     {
       "slug": "diffusion-model",
       "label": "Diffusion Model"
-    },
-    {
-      "slug": "diffusion-models",
-      "label": "Diffusion Models"
     },
     {
       "slug": "deep-learning",
@@ -749,7 +741,7 @@
       "label": "Audio Processing"
     },
     {
-      "slug": "gan",
+      "slug": "generative-adversarial-network",
       "label": "GAN"
     },
     {
@@ -761,16 +753,12 @@
       "label": "Content Generation"
     },
     {
-      "slug": "transformer",
+      "slug": "transformer-architecture",
       "label": "Transformer"
     },
     {
       "slug": "natural-language-processing",
       "label": "Natural Language Processing"
-    },
-    {
-      "slug": "audio-signal-processing",
-      "label": "Audio Signal Processing"
     },
     {
       "slug": "neural-audio-codec",
@@ -823,10 +811,6 @@
     {
       "slug": "audio-generation",
       "label": "Audio Generation"
-    },
-    {
-      "slug": "generative-adversarial-network",
-      "label": "Generative Adversarial Network"
     },
     {
       "slug": "latent-diffusion",
@@ -923,8 +907,8 @@
   ],
   "backlinks": [
     {
-      "slug": "audio-signal-processing",
-      "label": "Audio Signal Processing"
+      "slug": "audio-processing",
+      "label": "Audio Processing"
     },
     {
       "slug": "creative-ai",
@@ -943,21 +927,185 @@
       "label": "Deep Generative Model"
     },
     {
-      "slug": "diffusion-models",
-      "label": "Diffusion Models"
+      "slug": "diffusion-model",
+      "label": "Diffusion Model"
+    },
+    {
+      "slug": "mel-spectrogram",
+      "label": "Mel-Spectrogram"
     },
     {
       "slug": "neural-vocoder",
       "label": "Neural Vocoder"
     },
     {
-      "slug": "variational-autoencoders",
-      "label": "Variational Autoencoders"
+      "slug": "source-separation",
+      "label": "Source Separation"
+    },
+    {
+      "slug": "synthid",
+      "label": "SynthID"
+    },
+    {
+      "slug": "variational-autoencoder",
+      "label": "Variational Autoencoder"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1609.03499"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1712.05884"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2106.06103"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://ccrma.stanford.edu/~jos/pasp/"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.frontiersin.org/articles/10.3389/frsip.2023.1284100/full"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1711.10433"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1910.06711"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2010.05646"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2206.04658"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2009.09761"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2107.03312"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2210.13438"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2209.03143"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2301.02111"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2306.05284"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2301.12503"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2407.14358"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2309.03199"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2410.06885"
+    },
+    {
+      "id": "20",
+      "rel": "standard",
+      "resource": "https://www.itu.int/rec/T-REC-P.800"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2204.02152"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1812.08466"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://aiwiki.ai/wiki/best_open_weight_tts_models"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://apnews.com/article/udio-suno-ai-music-universal-b90f9f5f968101ef617e41c5369da02a"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://www.reuters.com/legal/litigation/warner-music-group-settles-copyright-case-with-suno-licensed-ai-music-2025-11-25/"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://www.musicbusinessworldwide.com/warner-music-settles-udio-lawsuit-strikes-licensing-deal-with-ai-platform/"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://assets.publishing.service.gov.uk/media/69ba692226909a14239612e4/CP2602959_-_Report_on_Copyright_and_Artificial_Intelligence_web.pdf"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/code-practice-transparency-ai-generated-content"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2401.17264"
+    }
+  ]
 }

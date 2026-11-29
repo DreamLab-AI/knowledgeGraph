@@ -4,7 +4,7 @@ type: Class
 title: FIPA ACL
 resource: urn:ngm:class:fipa-acl
 domain: artificial-intelligence
-description: FIPA ACL is the Agent Communication Language standardised by the Foundation for Intelligent Physical Agents, defining a message format and a library of communicative acts that autonomous software agents use to exchange information and coordinate behaviour. Each message carries a performative such as inform, request, or propose, drawn from speech-act theory, together with parameters identifying sen
+description: FIPA ACL is the agent communication language specified by the Foundation for Intelligent Physical Agents (FIPA), now maintained as a standards committee of the IEEE Computer Society. It defines a message structure of named parameters and a library of 22 communicative acts, or performatives, derived from speech act theory, with a formal semantics in terms of agents' beliefs and intentions. Software
 maturity: established
 quality: 0.88
 is-a:
@@ -36,7 +36,7 @@ enables:
   - urn:ngm:class:negotiation-protocol
   - urn:ngm:class:task-delegation
 dependsOn:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:autonomous-agent
   - urn:ngm:class:agent-platform
   - urn:ngm:class:ontology
@@ -74,21 +74,18 @@ standardizedBy:
 partOf:
   - urn:ngm:class:multi-agent-system
 relatedTo:
-  - urn:ngm:class:agent-communication-language
-  - urn:ngm:class:communication-protocol
   - urn:ngm:class:semantic-web
   - urn:ngm:class:agent2-agent-protocol
   - urn:ngm:class:model-context-protocol
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:multi-agent-orchestration-frameworks
   - urn:ngm:class:distributed-decision-making
-  - urn:ngm:class:inter-agent-communication
   - urn:ngm:class:bdi-agent-architecture
   - urn:ngm:class:multi-agent-reinforcement-learning
   - urn:ngm:class:distributed-collaboration
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:45:00Z"}
 ---
 
 # FIPA ACL
 
-FIPA ACL is the Agent Communication Language standardised by the Foundation for Intelligent Physical Agents, defining a message format and a library of communicative acts that autonomous software agents use to exchange information and coordinate behaviour. Each message carries a performative such as inform, request, or propose, drawn from speech-act theory, together with parameters identifying sender, receiver, content language, and ontology. It provides the interoperability layer that lets heterogeneous agents in a multi-agent system understand one another's intentions.
+FIPA ACL is the agent communication language specified by the Foundation for Intelligent Physical Agents (FIPA), now maintained as a standards committee of the IEEE Computer Society. It defines a message structure of named parameters and a library of 22 communicative acts, or performatives, derived from speech act theory, with a formal semantics in terms of agents' beliefs and intentions. Software agents on different platforms use it to exchange information, requests and negotiation proposals.

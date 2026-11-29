@@ -8,7 +8,7 @@ description: A BIP-340 Schnorr Keypair is the 32-byte public key and associated 
 maturity: established
 quality: 0.72
 is-a:
-  - urn:ngm:class:cryptographic-keys
+  - urn:ngm:class:cryptographic-key
 requires:
   - urn:ngm:class:secp256k1-elliptic-curve
   - urn:ngm:class:private-key
@@ -17,7 +17,7 @@ enables:
   - urn:ngm:class:multi-sig-governance
   - urn:ngm:class:bip-342-tapscript
   - urn:ngm:class:mu-sig-2
-  - urn:ngm:class:nostr-protocol
+  - urn:ngm:class:nostr
   - urn:ngm:class:key-aggregation
 dependsOn:
   - urn:ngm:class:hash-function

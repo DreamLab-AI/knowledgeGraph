@@ -22,7 +22,7 @@ contrastsWith:
 uses:
   - urn:ngm:class:graph-theory
 supports:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
 relatedTo:
   - urn:ngm:class:git
   - urn:ngm:class:consensus-mechanism

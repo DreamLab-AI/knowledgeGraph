@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Control Theory is the interdisciplinary mathematical framework for analysing and synthesising dynamical systems that automatically regulate themselves toward desired behaviour in the presence of disturbances, model uncertainty, sensor noise, and parameter variation, formalising the closed-loop fe...",
+  "definition": "Control Theory is the branch of applied mathematics and control engineering that studies how to choose the inputs of a dynamical system so that its outputs follow a reference or settle at a desired state, using feedback and feedforward to limit delay, overshoot and steady-state error. It supplies the models, stability criteria and design methods (classical frequency-domain, state-space, optimal, robust, adaptive and predictive) that keep systems stable despite disturbances, noise and model uncertainty.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:robo-actuation-and-control",
@@ -30,8 +30,8 @@
       "label": "Applied Mathematics"
     },
     {
-      "id": "urn:ngm:class:dynamical-systems-theory",
-      "label": "Dynamical Systems Theory"
+      "id": "urn:ngm:class:dynamical-systems",
+      "label": "Dynamical Systems"
     },
     {
       "id": "urn:ngm:class:systems-engineering",
@@ -82,6 +82,14 @@
       {
         "id": "urn:ngm:class:disturbance-model",
         "label": "Disturbance Model"
+      },
+      {
+        "id": "urn:ngm:class:optimal-control",
+        "label": "Optimal Control"
+      },
+      {
+        "id": "urn:ngm:class:robust-control",
+        "label": "Robust Control"
       }
     ],
     "requires": [
@@ -106,8 +114,8 @@
         "label": "Probability Theory"
       },
       {
-        "id": "urn:ngm:class:real-time-computation",
-        "label": "Real-Time Computation"
+        "id": "urn:ngm:class:real-time-computing",
+        "label": "Real-Time Computing"
       },
       {
         "id": "urn:ngm:class:sensor",
@@ -138,10 +146,6 @@
       {
         "id": "urn:ngm:class:flight-stability",
         "label": "Flight Stability"
-      },
-      {
-        "id": "urn:ngm:class:closed-loop-control",
-        "label": "Closed-Loop Operation"
       },
       {
         "id": "urn:ngm:class:robust-performance",
@@ -328,14 +332,6 @@
       {
         "id": "urn:ngm:class:isa-95",
         "label": "ISA-95"
-      },
-      {
-        "id": "urn:ngm:class:iec-61508",
-        "label": "IEC 61508 Functional Safety"
-      },
-      {
-        "id": "urn:ngm:class:do-178-c",
-        "label": "DO-178C Avionics"
       }
     ],
     "partOf": [],
@@ -383,9 +379,9 @@
       "slug": "feedback-systems"
     },
     {
-      "id": "urn:ngm:class:mathematical-physics",
-      "label": "Mathematical Physics",
-      "slug": "mathematical-physics"
+      "id": "urn:ngm:class:mathematical-model",
+      "label": "Mathematical Model",
+      "slug": "mathematical-model"
     },
     {
       "id": "urn:ngm:class:mathematical-science",
@@ -426,6 +422,11 @@
       "id": "urn:ngm:class:machine-learning",
       "label": "Machine Learning",
       "slug": "machine-learning"
+    },
+    {
+      "id": "urn:ngm:class:model",
+      "label": "Model",
+      "slug": "model"
     },
     {
       "id": "urn:ngm:class:robo-robot-type",
@@ -613,6 +614,10 @@
         "label": "Simulation"
       },
       {
+        "id": "urn:ngm:class:bifurcation-analysis",
+        "label": "Bifurcation Analysis"
+      },
+      {
         "id": "urn:ngm:class:bifurcation-theory",
         "label": "Bifurcation Theory"
       },
@@ -623,10 +628,6 @@
       {
         "id": "urn:ngm:class:floquet-theory",
         "label": "Floquet Theory"
-      },
-      {
-        "id": "urn:ngm:class:lyapunov-stability-theory",
-        "label": "Lyapunov Stability Theory"
       }
     ],
     "contrastsWith": [
@@ -643,6 +644,10 @@
         "label": "Algebraic Topology"
       },
       {
+        "id": "urn:ngm:class:discrete-event-simulation",
+        "label": "Discrete Event Simulation"
+      },
+      {
         "id": "urn:ngm:class:equilibrium-analysis",
         "label": "Equilibrium Analysis"
       },
@@ -651,22 +656,18 @@
         "label": "Static Optimisation"
       },
       {
-        "id": "urn:ngm:class:stochastic-processes",
-        "label": "Stochastic Processes"
+        "id": "urn:ngm:class:statistical-learning-theory",
+        "label": "Statistical Learning"
       },
       {
-        "id": "urn:ngm:class:project-management",
-        "label": "Project Management"
-      },
-      {
-        "id": "urn:ngm:class:software-engineering",
-        "label": "Software Engineering"
+        "id": "urn:ngm:class:stochastic-process",
+        "label": "Stochastic Process"
       }
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:robotic-system",
@@ -677,8 +678,8 @@
         "label": "Functional Analysis"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:robotics",
@@ -749,8 +750,8 @@
         "label": "Bayesian Optimisation"
       },
       {
-        "id": "urn:ngm:class:diffusion-models",
-        "label": "Diffusion Models"
+        "id": "urn:ngm:class:diffusion-model",
+        "label": "Diffusion Model"
       },
       {
         "id": "urn:ngm:class:gradient-descent",
@@ -779,6 +780,10 @@
         "label": "Henri Poincare"
       },
       {
+        "id": "urn:ngm:class:siam",
+        "label": "Society for Industrial and Applied Mathematics"
+      },
+      {
         "id": "urn:ngm:class:stephen-smale",
         "label": "Stephen Smale"
       },
@@ -793,10 +798,6 @@
       {
         "id": "urn:ngm:class:open-standard",
         "label": "Open Standard"
-      },
-      {
-        "id": "urn:ngm:class:international-federation-of-automatic-control",
-        "label": "International Federation of Automatic Control"
       }
     ],
     "partOf": [
@@ -974,8 +975,8 @@
       "label": "Doyle Glover Khargonekar Francis 1989 DGKF H-infinity"
     },
     {
-      "slug": "dynamical-systems-theory",
-      "label": "Dynamical Systems Theory"
+      "slug": "dynamical-systems",
+      "label": "Dynamical Systems"
     },
     {
       "slug": "embedded-systems-layer",
@@ -1174,8 +1175,8 @@
       "label": "Rawlings Mayne Diehl 2017 MPC Textbook"
     },
     {
-      "slug": "real-time-computation",
-      "label": "Real-Time Computation"
+      "slug": "real-time-computing",
+      "label": "Real-Time Computing"
     },
     {
       "slug": "reference-signal",
@@ -1282,10 +1283,6 @@
       "label": "Robotics"
     },
     {
-      "slug": "robotics",
-      "label": "RoboticsDomain"
-    },
-    {
       "slug": "sensor",
       "label": "Sensor"
     },
@@ -1300,8 +1297,8 @@
   ],
   "backlinks": [
     {
-      "slug": "access-control-system",
-      "label": "Access Control System"
+      "slug": "access-control",
+      "label": "Access Control"
     },
     {
       "slug": "action-space",
@@ -1380,8 +1377,8 @@
       "label": "Feedback Loop"
     },
     {
-      "slug": "feedback-loop",
-      "label": "Feedback Loop"
+      "slug": "goodhart-s-law",
+      "label": "Goodhart's Law"
     },
     {
       "slug": "humanoid-robot",
@@ -1398,6 +1395,18 @@
     {
       "slug": "kalman-filter",
       "label": "Kalman Filter"
+    },
+    {
+      "slug": "lagrangian-mechanics",
+      "label": "Lagrangian Mechanics"
+    },
+    {
+      "slug": "lyapunov-stability-theory",
+      "label": "Lyapunov Stability Theory"
+    },
+    {
+      "slug": "mathematical-model",
+      "label": "Mathematical Model"
     },
     {
       "slug": "mechanical-component",
@@ -1448,8 +1457,20 @@
       "label": "Robot Control"
     },
     {
+      "slug": "siam",
+      "label": "SIAM"
+    },
+    {
+      "slug": "sequential-decision-making",
+      "label": "Sequential Decision Making"
+    },
+    {
       "slug": "stochastic-process",
       "label": "Stochastic Process"
+    },
+    {
+      "slug": "systems-biology",
+      "label": "Systems Biology"
     },
     {
       "slug": "trajectory-optimisation",
@@ -1460,5 +1481,157 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "wikipedia-control-theory",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Control_theory"
+    },
+    {
+      "id": "raginsky-kalman-1960",
+      "rel": "reference",
+      "resource": "http://maxim.ece.illinois.edu/pubs/Kalman_1960_Raginsky.pdf"
+    },
+    {
+      "id": "atlas-feedback-history",
+      "rel": "reference",
+      "resource": "https://atlasofengineering.com/automation-and-control-engineering/history-of-feedback-control/"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1098/rspl.1867.0055"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1002/j.1538-7305.1932.tb02344.x"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1115/1.3662552"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/TAC.1977.1101446"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/TAC.1981.1102603"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/9.29425"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/0005-1098(89)90002-2"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/S0967-0661(02)00186-7"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/S0005-1098(99)00214-9"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/j.automatica.2004.08.019"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://sites.engineering.ucsb.edu/~jbraw/mpc/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1146/annurev-control-090419-075625"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1903.11199"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1509.02971"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1801.01290"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1707.06347"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2301.04104"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://deepmind.google/discover/blog/deepmind-ai-reduces-google-data-centre-cooling-bill-by-40/"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1810.13400"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2303.04137"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1910.13753"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1007/s12532-018-0139-4"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://ifac-control.org/wp-content/uploads/2026/10/IFAC_Newsletter_2026_5_October.pdf"
+    },
+    {
+      "id": "26",
+      "rel": "standard",
+      "resource": "https://iss.rs/en/project/show/iec:proj:113072"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://gofore.com/en/understanding-iec-61508-the-foundation-of-functional-safety/"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://www.europarl.europa.eu/legislative-train/spotlight-Simplification%202024-2029/file-digital-omnibus-on-ai"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1910754"
+    }
+  ]
 }

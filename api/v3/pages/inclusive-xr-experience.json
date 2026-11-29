@@ -36,10 +36,6 @@
       {
         "id": "urn:ngm:class:equitable-access",
         "label": "Equitable Metaverse Access"
-      },
-      {
-        "id": "urn:ngm:class:equitable-access",
-        "label": "Equitable Metaverse Access"
       }
     ],
     "dependsOn": [],
@@ -159,8 +155,8 @@
         "label": "Multimodal Interfaces"
       },
       {
-        "id": "urn:ngm:class:multimodal-interfaces",
-        "label": "Multimodal Interfaces"
+        "id": "urn:ngm:class:depth-sensing",
+        "label": "Depth Sensing"
       }
     ],
     "enables": [

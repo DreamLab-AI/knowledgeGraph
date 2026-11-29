@@ -14,14 +14,12 @@ hasPart:
   - urn:ngm:class:ckks-scheme
 requires:
   - urn:ngm:class:lattice-cryptography
-  - urn:ngm:class:lattice-cryptography
   - urn:ngm:class:learning-with-errors
 enables:
-  - urn:ngm:class:secure-multi-party-computation
+  - urn:ngm:class:multi-party-computation
   - urn:ngm:class:federated-learning
   - urn:ngm:class:homomorphic-encryption-for-machine-learning
   - urn:ngm:class:private-information-retrieval
-  - urn:ngm:class:homomorphic-encryption-for-machine-learning
 dependsOn:
   - urn:ngm:class:post-quantum-cryptography
   - urn:ngm:class:noise-management
@@ -29,7 +27,6 @@ contrastsWith:
   - urn:ngm:class:differential-privacy
   - urn:ngm:class:secure-enclave
   - urn:ngm:class:garbled-circuits
-  - urn:ngm:class:secure-enclave
 bridgesTo:
   - urn:ngm:class:federated-learning
   - urn:ngm:class:zero-knowledge-proof
@@ -44,9 +41,8 @@ supports:
 standardizedBy:
   - urn:ngm:class:iso-iec-jtc-1
   - urn:ngm:class:homomorphicencryption-org
-  - urn:ngm:class:iso-iec-jtc-1
 partOf:
-  - urn:ngm:class:privacy-preserving-technology
+  - urn:ngm:class:privacy-preserving
 relatedTo:
   - urn:ngm:class:zero-knowledge-proof
   - urn:ngm:class:oblivious-ram

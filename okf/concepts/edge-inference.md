@@ -4,17 +4,16 @@ type: Class
 title: Edge Inference
 resource: urn:ngm:class:edge-inference
 domain: machine-learning
-description: The execution of machine learning model inference on local edge devices rather than in centralised cloud infrastructure, close to where data is generated, enabling low-latency, privacy-preserving and bandwidth-efficient AI applications.
-maturity: growing
+description: Edge inference is the execution of a trained machine-learning model on or near the device that produces the data, such as a phone, microcontroller, camera, vehicle or gateway, instead of in a centralised cloud data centre. It trades the elastic compute of the cloud for lower latency, offline operation, reduced bandwidth and tighter control of personal data, and it depends on model compression, spe
+maturity: emerging
 quality: 0.72
 is-a:
   - urn:ngm:class:edge-ai
   - urn:ngm:class:inference
   - urn:ngm:class:distributed-computing
 hasPart:
-  - urn:ngm:class:neural-network-quantisation
-  - urn:ngm:class:model-pruning
-  - urn:ngm:class:neural-network-quantisation
+  - urn:ngm:class:quantisation
+  - urn:ngm:class:pruning
   - urn:ngm:class:knowledge-distillation
   - urn:ngm:class:neural-architecture-search
   - urn:ngm:class:inference-engine
@@ -24,7 +23,7 @@ hasPart:
 requires:
   - urn:ngm:class:inference-engine
   - urn:ngm:class:knowledge-distillation
-  - urn:ngm:class:neural-network-quantisation
+  - urn:ngm:class:quantisation
   - urn:ngm:class:hardware-accelerator
   - urn:ngm:class:neural-processing-unit
   - urn:ngm:class:embedded-system
@@ -36,8 +35,7 @@ enables:
   - urn:ngm:class:real-time-ai
   - urn:ngm:class:on-device-inference
   - urn:ngm:class:edge-ai
-  - urn:ngm:class:real-time-ai-inference
-  - urn:ngm:class:on-device-inference
+  - urn:ngm:class:real-time-inference
   - urn:ngm:class:federated-learning
   - urn:ngm:class:autonomous-vehicle
   - urn:ngm:class:smart-manufacturing
@@ -53,7 +51,6 @@ dependsOn:
   - urn:ngm:class:internet-of-things
   - urn:ngm:class:hardware-acceleration
 implements:
-  - urn:ngm:class:inference
   - urn:ngm:class:inference
   - urn:ngm:class:deep-learning
   - urn:ngm:class:forward-pass-computation
@@ -83,7 +80,7 @@ supports:
   - urn:ngm:class:augmented-reality
   - urn:ngm:class:virtual-reality
   - urn:ngm:class:computer-vision
-  - urn:ngm:class:speech-recognition
+  - urn:ngm:class:automatic-speech-recognition
 standardizedBy:
   - urn:ngm:class:mlperf
   - urn:ngm:class:etsi-mec
@@ -104,9 +101,9 @@ relatedTo:
   - urn:ngm:class:differential-privacy
   - urn:ngm:class:federated-learning
   - urn:ngm:class:5-g-network
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Edge Inference
 
-The execution of machine learning model inference on local edge devices rather than in centralised cloud infrastructure, close to where data is generated, enabling low-latency, privacy-preserving and bandwidth-efficient AI applications.
+Edge inference is the execution of a trained machine-learning model on or near the device that produces the data, such as a phone, microcontroller, camera, vehicle or gateway, instead of in a centralised cloud data centre. It trades the elastic compute of the cloud for lower latency, offline operation, reduced bandwidth and tighter control of personal data, and it depends on model compression, specialised accelerators and portable runtimes to fit models within tight memory and power budgets.

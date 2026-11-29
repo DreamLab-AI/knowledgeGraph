@@ -4,7 +4,7 @@ type: Class
 title: Adaptive Control
 resource: urn:ngm:class:adaptive-control
 domain: robotics
-description: A control strategy that automatically adjusts its parameters in real-time to maintain desired performance as system dynamics change or uncertainties are encountered. The controller learns and adapts to variations in the system or environment, using mechanisms such as system identification, parameter estimation, and online learning to compensate for model uncertainty and external disturbances.
+description: Adaptive control is a form of [[Closed-Loop Control]], studied within [[Control Theory]], in which the controller adjusts its own parameters online from measured signals of the running system, so that performance holds when the plant's dynamics are uncertain or change over time. It differs from a fixed-gain design in that the controller itself changes during operation, through an adaptation law dr
 maturity: established
 quality: 0.72
 is-a:
@@ -30,10 +30,12 @@ implements:
 contrastsWith:
   - urn:ngm:class:robust-control
   - urn:ngm:class:pid-control
+  - urn:ngm:class:sliding-mode-control
 bridgesTo:
   - urn:ngm:class:machine-learning
   - urn:ngm:class:reinforcement-learning
-  - urn:ngm:class:ai-agent-system
+  - urn:ngm:class:ai-agent
+  - urn:ngm:class:neural-network
 uses:
   - urn:ngm:class:parameter-estimation
   - urn:ngm:class:system-identification
@@ -43,9 +45,11 @@ partOf:
   - urn:ngm:class:control-theory
 relatedTo:
   - urn:ngm:class:adaptive-systems
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:computed-torque-control
+  - urn:ngm:class:impedance-control
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T15:45:00Z"}
 ---
 
 # Adaptive Control
 
-A control strategy that automatically adjusts its parameters in real-time to maintain desired performance as system dynamics change or uncertainties are encountered. The controller learns and adapts to variations in the system or environment, using mechanisms such as system identification, parameter estimation, and online learning to compensate for model uncertainty and external disturbances.
+Adaptive control is a form of [[Closed-Loop Control]], studied within [[Control Theory]], in which the controller adjusts its own parameters online from measured signals of the running system, so that performance holds when the plant's dynamics are uncertain or change over time. It differs from a fixed-gain design in that the controller itself changes during operation, through an adaptation law driven by tracking error or by an identified model of the plant.

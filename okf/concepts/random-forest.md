@@ -32,7 +32,6 @@ supports:
 partOf:
   - urn:ngm:class:supervised-learning
 relatedTo:
-  - urn:ngm:class:decision-tree
   - urn:ngm:class:feature-importance
   - urn:ngm:class:cross-validation
   - urn:ngm:class:biodiversity-monitoring

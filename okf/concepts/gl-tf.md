@@ -29,7 +29,6 @@ enables:
   - urn:ngm:class:content-delivery
   - urn:ngm:class:cross-platform-content
   - urn:ngm:class:digital-twin
-  - urn:ngm:class:cross-platform-content
 dependsOn:
   - urn:ngm:class:web-gl
   - urn:ngm:class:json
@@ -46,8 +45,8 @@ bridgesTo:
   - urn:ngm:class:digital-twin
   - urn:ngm:class:web-xr
   - urn:ngm:class:3-d-asset-standard
-  - urn:ngm:class:neural-radiance-fields
-  - urn:ngm:class:gaussian-splatting
+  - urn:ngm:class:neural-radiance-field
+  - urn:ngm:class:3-d-gaussian-splatting
 uses:
   - urn:ngm:class:data-compression
   - urn:ngm:class:physically-based-rendering

@@ -3,8 +3,8 @@ okf_version: "0.2"
 type: Class
 title: Accessibility Tree
 resource: urn:ngm:class:accessibility-tree
-domain: ai
-description: The Accessibility Tree is a structured, platform-independent semantic representation of a user interface that browsers and native application runtimes construct in parallel with the visual render tree, exposing each element's role, name, description, state, and value to platform accessibility APIs and programmatic automation clients. Derived from the Document Object Model by filtering out presenta
+domain: artificial-intelligence
+description: The accessibility tree is a hierarchical, platform-neutral model of a user interface that a browser or application runtime builds alongside its visual rendering. Each node carries a role, an accessible name and description, states and properties, and relationships to other nodes. Platform accessibility APIs expose the tree to assistive technology such as screen readers, braille displays, voice con
 maturity: established
 quality: 0.92
 is-a:
@@ -93,9 +93,9 @@ relatedTo:
   - urn:ngm:class:large-language-model
   - urn:ngm:class:accessibility-audit-tool
   - urn:ngm:class:universal-design
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:00:00Z"}
 ---
 
 # Accessibility Tree
 
-The Accessibility Tree is a structured, platform-independent semantic representation of a user interface that browsers and native application runtimes construct in parallel with the visual render tree, exposing each element's role, name, description, state, and value to platform accessibility APIs and programmatic automation clients. Derived from the Document Object Model by filtering out presentational and layout-only nodes, it is the authoritative conduit through which screen readers, braille displays, switch-access devices, voice-control systems, and AI browser agents perceive and interact with software interfaces without parsing raw pixels.
+The accessibility tree is a hierarchical, platform-neutral model of a user interface that a browser or application runtime builds alongside its visual rendering. Each node carries a role, an accessible name and description, states and properties, and relationships to other nodes. Platform accessibility APIs expose the tree to assistive technology such as screen readers, braille displays, voice control and switch devices, and since the mid-2020s it has also served as a text-based view of pages for automated testing tools and AI browser agents.

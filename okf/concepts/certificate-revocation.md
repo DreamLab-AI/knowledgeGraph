@@ -11,7 +11,7 @@ is-a:
   - urn:ngm:class:security
 hasPart:
   - urn:ngm:class:certificate-revocation-list
-  - urn:ngm:class:ocsp
+  - urn:ngm:class:online-certificate-status-protocol
 requires:
   - urn:ngm:class:certificate-authority
   - urn:ngm:class:cryptographic-protocol
@@ -30,7 +30,6 @@ supports:
 standardizedBy:
   - urn:ngm:class:x509
   - urn:ngm:class:rfc-5280
-  - urn:ngm:class:x-509-certificate
 relatedTo:
   - urn:ngm:class:public-key-infrastructure
   - urn:ngm:class:digital-certificate

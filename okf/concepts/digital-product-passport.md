@@ -13,7 +13,6 @@ requires:
   - urn:ngm:class:data-interoperability
   - urn:ngm:class:open-standard
   - urn:ngm:class:unique-product-identifier
-  - urn:ngm:class:open-standard
 enables:
   - urn:ngm:class:circular-economy
   - urn:ngm:class:supply-chain-traceability
@@ -28,8 +27,7 @@ contrastsWith:
   - urn:ngm:class:paper-based-certification
 bridgesTo:
   - urn:ngm:class:blockchain
-  - urn:ngm:class:distributed-ledger-technology
-  - urn:ngm:class:semantic-web
+  - urn:ngm:class:distributed-ledger
   - urn:ngm:class:semantic-web
   - urn:ngm:class:verifiable-credentials
   - urn:ngm:class:decentralised-identifier
@@ -42,7 +40,6 @@ uses:
 standardizedBy:
   - urn:ngm:class:gs-1-standards
   - urn:ngm:class:eu-espr
-  - urn:ngm:class:iso-iec
   - urn:ngm:class:iso-iec
 relatedTo:
   - urn:ngm:class:life-cycle-assessment

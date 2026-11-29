@@ -46,6 +46,14 @@
       {
         "id": "urn:ngm:class:data-lineage",
         "label": "Data Lineage"
+      },
+      {
+        "id": "urn:ngm:class:access-control",
+        "label": "Access Control"
+      },
+      {
+        "id": "urn:ngm:class:data-classification",
+        "label": "Data Classification"
       }
     ],
     "requires": [
@@ -60,6 +68,18 @@
       {
         "id": "urn:ngm:class:data-ownership",
         "label": "Data Ownership"
+      },
+      {
+        "id": "urn:ngm:class:data-lineage",
+        "label": "Data Lineage"
+      },
+      {
+        "id": "urn:ngm:class:metadata-registry",
+        "label": "Metadata Registry"
+      },
+      {
+        "id": "urn:ngm:class:data-catalogue",
+        "label": "Data Catalogue"
       }
     ],
     "enables": [
@@ -80,8 +100,20 @@
         "label": "Machine Learning"
       },
       {
-        "id": "urn:ngm:class:data-analytics",
-        "label": "Analytics"
+        "id": "urn:ngm:class:privacy-and-data-governance",
+        "label": "Privacy and Data Governance"
+      },
+      {
+        "id": "urn:ngm:class:gdpr-compliance",
+        "label": "GDPR Compliance"
+      },
+      {
+        "id": "urn:ngm:class:compliance-monitoring",
+        "label": "Compliance Monitoring"
+      },
+      {
+        "id": "urn:ngm:class:regulatory-reporting",
+        "label": "Regulatory Reporting"
       }
     ],
     "dependsOn": [
@@ -113,10 +145,40 @@
       {
         "id": "urn:ngm:class:federated-learning",
         "label": "Federated Learning"
+      },
+      {
+        "id": "urn:ngm:class:artificial-intelligence",
+        "label": "Artificial Intelligence"
+      },
+      {
+        "id": "urn:ngm:class:security",
+        "label": "Security"
       }
     ],
-    "uses": [],
-    "supports": [],
+    "uses": [
+      {
+        "id": "urn:ngm:class:metadata-management",
+        "label": "Metadata Management"
+      },
+      {
+        "id": "urn:ngm:class:data-mesh",
+        "label": "Data Mesh"
+      },
+      {
+        "id": "urn:ngm:class:data-pipeline",
+        "label": "Data Pipeline"
+      }
+    ],
+    "supports": [
+      {
+        "id": "urn:ngm:class:trustworthy-ai",
+        "label": "Trustworthy AI"
+      },
+      {
+        "id": "urn:ngm:class:data-sovereignty",
+        "label": "Data Sovereignty"
+      }
+    ],
     "standardizedBy": [
       {
         "id": "urn:ngm:class:dama-dmbok",
@@ -156,6 +218,18 @@
       {
         "id": "urn:ngm:class:data-archiving",
         "label": "Data Archiving"
+      },
+      {
+        "id": "urn:ngm:class:data-protection",
+        "label": "Data Protection"
+      },
+      {
+        "id": "urn:ngm:class:ai-governance-framework",
+        "label": "AI Governance Framework"
+      },
+      {
+        "id": "urn:ngm:class:data-ethics",
+        "label": "Data Ethics"
       }
     ]
   },
@@ -209,8 +283,8 @@
         "label": "Data Storage"
       },
       {
-        "id": "urn:ngm:class:database-system",
-        "label": "Database System"
+        "id": "urn:ngm:class:database",
+        "label": "Database"
       },
       {
         "id": "urn:ngm:class:etl-pipeline",
@@ -273,6 +347,10 @@
         "label": "Distributed Collaboration"
       },
       {
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
+      },
+      {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
       },
@@ -281,12 +359,8 @@
         "label": "Spatial Computing"
       },
       {
-        "id": "urn:ngm:class:autonomous-system",
-        "label": "Autonomous System"
-      },
-      {
-        "id": "urn:ngm:class:decision-support",
-        "label": "Decision Support"
+        "id": "urn:ngm:class:technology-ecosystem",
+        "label": "Technology Ecosystem"
       }
     ],
     "contrastsWith": [
@@ -333,6 +407,12 @@
         "label": "Robotics"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:ai-infrastructure",
@@ -365,8 +445,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -452,6 +532,10 @@
       "label": "Activity Data"
     },
     {
+      "slug": "adoption-of-convergent-technologies",
+      "label": "Adoption of Convergent Technologies"
+    },
+    {
       "slug": "ai-governance-principle",
       "label": "Ai Governance Principle"
     },
@@ -488,6 +572,10 @@
       "label": "Component"
     },
     {
+      "slug": "consent-management",
+      "label": "Consent Management"
+    },
+    {
       "slug": "content-discovery",
       "label": "Content Discovery"
     },
@@ -510,6 +598,10 @@
     {
       "slug": "customer-experience",
       "label": "Customer Experience"
+    },
+    {
+      "slug": "customs-trade-facilitation",
+      "label": "Customs Trade Facilitation"
     },
     {
       "slug": "dicom",
@@ -568,12 +660,12 @@
       "label": "Governance Structure"
     },
     {
-      "slug": "master-data-management",
-      "label": "Master Data Management"
+      "slug": "knowledge-grounding",
+      "label": "Knowledge Grounding"
     },
     {
-      "slug": "metadata-management",
-      "label": "Metadata Management"
+      "slug": "master-data-management",
+      "label": "Master Data Management"
     },
     {
       "slug": "metadata-management",
@@ -596,8 +688,8 @@
       "label": "Privacy Filter"
     },
     {
-      "slug": "regulatory-reporting",
-      "label": "Regulatory Reporting"
+      "slug": "privacy-preserving-analytics",
+      "label": "Privacy Preserving Analytics"
     },
     {
       "slug": "regulatory-reporting",
@@ -612,8 +704,12 @@
       "label": "Storage Infrastructure"
     },
     {
-      "slug": "training-data",
-      "label": "Training Data"
+      "slug": "supervisory-technology",
+      "label": "Supervisory Technology"
+    },
+    {
+      "slug": "technology-policy",
+      "label": "Technology Policy"
     },
     {
       "slug": "training-data",

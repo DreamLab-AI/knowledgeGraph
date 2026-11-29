@@ -4,7 +4,7 @@ type: Class
 title: Artificial General Intelligence
 resource: urn:ngm:class:artificial-general-intelligence
 domain: artificial-intelligence
-description: Artificial General Intelligence (AGI) denotes a hypothesised class of computational systems whose cognitive competence is broad rather than narrow — capable of matching or exceeding human performance across the full distribution of economically and intellectually significant tasks rather than exc...
+description: "Artificial General Intelligence is a hypothesised class of artificial intelligence systems whose competence is broad rather than confined to a single task or domain, able to learn and transfer skills across a wide range of intellectual work at or above human level. No single definition is agreed: OpenAI's Charter describes \"highly autonomous systems that outperform humans at most economically valu"
 maturity: established
 quality: 0.52
 is-a:
@@ -21,7 +21,6 @@ hasPart:
   - urn:ngm:class:generalisation-capability
   - urn:ngm:class:cross-domain-transfer
   - urn:ngm:class:autonomous-reasoning
-  - urn:ngm:class:tool-use
 requires:
   - urn:ngm:class:alignment-techniques
   - urn:ngm:class:large-scale-compute
@@ -44,13 +43,12 @@ dependsOn:
   - urn:ngm:class:reinforcement-learning-from-human-feedback
   - urn:ngm:class:benchmarks
 implements:
-  - urn:ngm:class:chain-of-thought-reasoning
+  - urn:ngm:class:chain-of-thought
   - urn:ngm:class:inference-compute
   - urn:ngm:class:multimodal-ai-architecture-learning
   - urn:ngm:class:constitutional-ai
   - urn:ngm:class:mixture-of-experts
   - urn:ngm:class:scaling-hypothesis
-  - urn:ngm:class:inference-compute
 contrastsWith:
   - urn:ngm:class:narrow-ai
   - urn:ngm:class:weak-ai
@@ -80,15 +78,20 @@ standardizedBy:
 relatedTo:
   - urn:ngm:class:existential-risk
   - urn:ngm:class:foundation-model
-  - urn:ngm:class:frontier-ai
   - urn:ngm:class:recursive-self-improvement
   - urn:ngm:class:superintelligence
   - urn:ngm:class:transformative-ai
   - urn:ngm:class:ai-alignment
-  - urn:ngm:class:foundation-model
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:intelligence-explosion
+  - urn:ngm:class:agi-timelines
+  - urn:ngm:class:ai-safety
+  - urn:ngm:class:cognitive-science
+  - urn:ngm:class:philosophy-of-mind
+  - urn:ngm:class:large-language-model
+  - urn:ngm:class:autonomous-system
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Artificial General Intelligence
 
-Artificial General Intelligence (AGI) denotes a hypothesised class of computational systems whose cognitive competence is broad rather than narrow — capable of matching or exceeding human performance across the full distribution of economically and intellectually significant tasks rather than exc...
+Artificial General Intelligence is a hypothesised class of artificial intelligence systems whose competence is broad rather than confined to a single task or domain, able to learn and transfer skills across a wide range of intellectual work at or above human level. No single definition is agreed: OpenAI's Charter describes "highly autonomous systems that outperform humans at most economically valuable work", while Google DeepMind's Levels of AGI framework classifies systems by the depth (performance) and breadth (generality) of their capabilities.

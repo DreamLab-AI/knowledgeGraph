@@ -40,7 +40,6 @@ uses:
 partOf:
   - urn:ngm:class:machine-learning
   - urn:ngm:class:artificial-intelligence
-  - urn:ngm:class:machine-learning
 relatedTo:
   - urn:ngm:class:reinforcement-learning-from-human-feedback
   - urn:ngm:class:multi-agent-system

@@ -3,8 +3,8 @@ okf_version: "0.2"
 type: Class
 title: Harness Configuration Packs
 resource: urn:ngm:class:harness-configuration-packs
-domain: ai
-description: Skill packs, slash-command libraries, and meta-prompting frameworks that enhance existing coding agents with structured workflows, multi-role capabilities, and progressive disclosure — includes Superpowers, Everything Claude Code, GStack, Anthropic Skills, Get-Shit-Done (GSD), wshobson/agents, and pmstack.
+domain: artificial-intelligence
+description: A harness configuration pack is a versioned, distributable bundle of plain-text configuration that changes how an existing coding agent behaves without altering the agent itself. A pack typically combines instruction files, skills, slash commands, lifecycle hooks, subagent definitions and tool-server registrations, and is installed through the interfaces the agent already exposes. Examples include
 maturity: emerging
 quality: 0.9
 is-a:
@@ -49,6 +49,7 @@ implements:
   - urn:ngm:class:chain-of-thought
   - urn:ngm:class:multi-agent-orchestration-frameworks
   - urn:ngm:class:tree-of-thoughts
+  - urn:ngm:class:multi-agent-orchestration
 contrastsWith:
   - urn:ngm:class:internal-ai-harness
   - urn:ngm:class:external-ai-harness
@@ -78,12 +79,11 @@ relatedTo:
   - urn:ngm:class:software-engineering
   - urn:ngm:class:agent-evaluation-benchmarks
   - urn:ngm:class:large-language-model
-  - urn:ngm:class:agentic-ai
   - urn:ngm:class:agent-memory-layers
   - urn:ngm:class:autonomous-coding
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Harness Configuration Packs
 
-Skill packs, slash-command libraries, and meta-prompting frameworks that enhance existing coding agents with structured workflows, multi-role capabilities, and progressive disclosure — includes Superpowers, Everything Claude Code, GStack, Anthropic Skills, Get-Shit-Done (GSD), wshobson/agents, and pmstack.
+A harness configuration pack is a versioned, distributable bundle of plain-text configuration that changes how an existing coding agent behaves without altering the agent itself. A pack typically combines instruction files, skills, slash commands, lifecycle hooks, subagent definitions and tool-server registrations, and is installed through the interfaces the agent already exposes. Examples include Superpowers, gstack, Get Shit Done and the wshobson/agents marketplace.

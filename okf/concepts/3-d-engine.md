@@ -16,14 +16,13 @@ hasPart:
   - urn:ngm:class:animation-system
 requires:
   - urn:ngm:class:computational-geometry
-  - urn:ngm:class:graphics-processing-unit
+  - urn:ngm:class:gpu
   - urn:ngm:class:shader
   - urn:ngm:class:linear-algebra
 enables:
   - urn:ngm:class:virtual-reality
   - urn:ngm:class:augmented-reality
   - urn:ngm:class:digital-twin
-  - urn:ngm:class:3-d-engine
 bridgesTo:
   - urn:ngm:class:machine-learning
   - urn:ngm:class:robotics

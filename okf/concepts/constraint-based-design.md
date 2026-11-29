@@ -4,7 +4,7 @@ type: Class
 title: Constraint Based Design
 resource: urn:ngm:class:constraint-based-design
 domain: artificial-intelligence
-description: Constraint based design is an engineering and AI methodology in which the valid solution space is explicitly defined by a set of constraints — physical laws, geometric relationships, functional requirements, regulatory bounds, manufacturing limits, or performance thresholds — that any acceptable design must simultaneously satisfy. Constraint solvers, optimisation algorithms, and AI planners traver
+description: "Constraint based design is an engineering and artificial intelligence methodology in which a design problem is specified as a set of constraints (physical laws, geometric relations, functional requirements, regulatory limits, manufacturing rules and performance thresholds) that every acceptable design must satisfy together. Solvers then find, verify or optimise designs within the feasible region, "
 maturity: established
 quality: 0.9
 is-a:
@@ -20,6 +20,7 @@ hasPart:
   - urn:ngm:class:feasibility
   - urn:ngm:class:design-space-exploration
   - urn:ngm:class:optimisation-algorithm
+  - urn:ngm:class:objective-function
 requires:
   - urn:ngm:class:constraint-satisfaction
   - urn:ngm:class:optimisation-algorithm
@@ -35,7 +36,7 @@ enables:
   - urn:ngm:class:participatory-design
   - urn:ngm:class:co-design
   - urn:ngm:class:additive-manufacturing
-  - urn:ngm:class:multi-objective-optimization
+  - urn:ngm:class:multi-objective-optimisation
   - urn:ngm:class:deep-learning
   - urn:ngm:class:graph-neural-network
 dependsOn:
@@ -53,7 +54,6 @@ contrastsWith:
   - urn:ngm:class:rule-based-systems
   - urn:ngm:class:generative-design-tool
   - urn:ngm:class:reinforcement-learning
-  - urn:ngm:class:rule-based-systems
 bridgesTo:
   - urn:ngm:class:robotics
   - urn:ngm:class:simulation-engine
@@ -96,9 +96,9 @@ relatedTo:
   - urn:ngm:class:co-design
   - urn:ngm:class:backtracking-search
   - urn:ngm:class:variable-ordering-heuristic
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T01:15:00Z"}
 ---
 
 # Constraint Based Design
 
-Constraint based design is an engineering and AI methodology in which the valid solution space is explicitly defined by a set of constraints — physical laws, geometric relationships, functional requirements, regulatory bounds, manufacturing limits, or performance thresholds — that any acceptable design must simultaneously satisfy. Constraint solvers, optimisation algorithms, and AI planners traverse or prune this feasible region to discover configurations meeting all constraints, optionally optimising an objective within the feasible space. The method is foundational to parametric CAD, generative design tools, topology optimisation, robotics motion planning, and cyber-physical system validation, and is increasingly integrated with machine learning to learn constraint representations from data and guide search with neural heuristics.
+Constraint based design is an engineering and artificial intelligence methodology in which a design problem is specified as a set of constraints (physical laws, geometric relations, functional requirements, regulatory limits, manufacturing rules and performance thresholds) that every acceptable design must satisfy together. Solvers then find, verify or optimise designs within the feasible region, separating what is required from how it is computed.

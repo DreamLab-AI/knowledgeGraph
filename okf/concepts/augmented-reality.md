@@ -13,20 +13,33 @@ is-a:
 hasPart:
   - urn:ngm:class:spatial-mapping
   - urn:ngm:class:marker-based-tracking
+  - urn:ngm:class:environmental-sensor
+  - urn:ngm:class:ar-display-device
+  - urn:ngm:class:digital-content-overlay
+  - urn:ngm:class:spatial-tracking
 requires:
   - urn:ngm:class:computer-vision
   - urn:ngm:class:inertial-measurement-unit
   - urn:ngm:class:real-time-rendering
+  - urn:ngm:class:camera
+  - urn:ngm:class:spatial-mapping
 enables:
   - urn:ngm:class:remote-assistance
-  - urn:ngm:class:immersive-experiences
+  - urn:ngm:class:immersive-experience
   - urn:ngm:class:surgical-navigation
   - urn:ngm:class:industrial-maintenance
   - urn:ngm:class:contextual-information-display
+  - urn:ngm:class:object-recognition
+  - urn:ngm:class:spatial-anchoring
+  - urn:ngm:class:contextual-information-overlay
+  - urn:ngm:class:interactive-holograms
 dependsOn:
   - urn:ngm:class:simultaneous-localisation-and-mapping
   - urn:ngm:class:gpu
   - urn:ngm:class:edge-computing
+  - urn:ngm:class:6-do-f-tracking
+  - urn:ngm:class:depth-sensing
+  - urn:ngm:class:environmental-understanding
 contrastsWith:
   - urn:ngm:class:virtual-reality
   - urn:ngm:class:mixed-reality
@@ -34,6 +47,7 @@ bridgesTo:
   - urn:ngm:class:artificial-intelligence
   - urn:ngm:class:internet-of-things
   - urn:ngm:class:digital-twin
+  - urn:ngm:class:sensor-input
 uses:
   - urn:ngm:class:machine-learning
   - urn:ngm:class:head-mounted-display
@@ -47,9 +61,11 @@ standardizedBy:
 partOf:
   - urn:ngm:class:spatial-computing
   - urn:ngm:class:metaverse
+  - urn:ngm:class:extended-reality-xr
 relatedTo:
   - urn:ngm:class:gesture-recognition
   - urn:ngm:class:scene-understanding
+  - urn:ngm:class:sc-platform-and-environment
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

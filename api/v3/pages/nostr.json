@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Nostr (Notes and Other Stuff Transmitted by Relays) is an open, censorship-resistant social-messaging protocol in which user identity is a secp256k1 cryptographic key pair and all user activity consists of signed JSON events published to one or more relay servers over WebSocket connections. The protocol has no central authority: identity is purely the public key, relays are interchangeable infrastructure that store and forward events without requiring account registration, and clients subscribe using filter objects to receive matching events. Nostr Improvement Proposals (NIPs) extend the core event-kind system to cover short-form notes, long-form articles, encrypted direct messages, Lightning Network zap payments, community moderation, and decentralised identity verification. Its radical simplicity, cryptographic self-sovereignty, and tight integration with the Bitcoin and Lightning ecosystem have made Nostr the dominant open social layer for value-aligned decentralised communication.",
+  "definition": "Nostr (Notes and Other Stuff Transmitted by Relays) is an open protocol for signed, relay-distributed messages in which a user's identity is a secp256k1 key pair rather than an account on a server. Clients publish JSON events, signed with Schnorr signatures, to any number of relays over WebSocket, and query them with filters. Features such as direct messages, payments and identity checks are specified as optional, separately numbered extensions rather than as one fixed system.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:infra-network-and-comms",
@@ -38,6 +38,18 @@
       {
         "id": "urn:ngm:class:nostr-improvement-proposal",
         "label": "Nostr Improvement Proposal"
+      },
+      {
+        "id": "urn:ngm:class:schnorr-signature",
+        "label": "Schnorr Signature"
+      },
+      {
+        "id": "urn:ngm:class:web-id-profile",
+        "label": "WebID Profile"
+      },
+      {
+        "id": "urn:ngm:class:nip-architecture",
+        "label": "NIP Architecture"
       }
     ],
     "requires": [
@@ -48,6 +60,22 @@
       {
         "id": "urn:ngm:class:event-signing",
         "label": "Event Signing"
+      },
+      {
+        "id": "urn:ngm:class:json-data-interchange-format-serialisation",
+        "label": "JSON Serialisation"
+      },
+      {
+        "id": "urn:ngm:class:schnorr-signature",
+        "label": "Schnorr Signature"
+      },
+      {
+        "id": "urn:ngm:class:secp256k1-elliptic-curve",
+        "label": "secp256k1 Elliptic Curve"
+      },
+      {
+        "id": "urn:ngm:class:web-socket",
+        "label": "WebSocket"
       }
     ],
     "enables": [
@@ -70,6 +98,22 @@
       {
         "id": "urn:ngm:class:micropayment",
         "label": "Micropayment"
+      },
+      {
+        "id": "urn:ngm:class:inter-agent-communication",
+        "label": "Agent-to-Agent Communication"
+      },
+      {
+        "id": "urn:ngm:class:censorship-resistant-messaging",
+        "label": "Censorship-Resistant Messaging"
+      },
+      {
+        "id": "urn:ngm:class:data-vending-machine",
+        "label": "Data Vending Machine"
+      },
+      {
+        "id": "urn:ngm:class:lightning-network",
+        "label": "Lightning Zap Payments"
       }
     ],
     "dependsOn": [
@@ -80,6 +124,18 @@
       {
         "id": "urn:ngm:class:bitcoin",
         "label": "Bitcoin"
+      },
+      {
+        "id": "urn:ngm:class:web-socket",
+        "label": "WebSocket"
+      },
+      {
+        "id": "urn:ngm:class:eprosima-fast-dds",
+        "label": "eProsima Fast DDS"
+      },
+      {
+        "id": "urn:ngm:class:secp256k1-library",
+        "label": "secp256k1 Library"
       }
     ],
     "implements": [
@@ -90,6 +146,26 @@
       {
         "id": "urn:ngm:class:open-protocol",
         "label": "Open Protocol"
+      },
+      {
+        "id": "urn:ngm:class:identity-verification",
+        "label": "NIP-05 Identity Verification"
+      },
+      {
+        "id": "urn:ngm:class:identity-system",
+        "label": "Cryptographic Identity System"
+      },
+      {
+        "id": "urn:ngm:class:nip-01-core-protocol",
+        "label": "NIP-01 Core Protocol"
+      },
+      {
+        "id": "urn:ngm:class:nip-47-wallet-connect",
+        "label": "NIP-47 Wallet Connect"
+      },
+      {
+        "id": "urn:ngm:class:nip-90-data-vending-machines",
+        "label": "NIP-90 Data Vending Machines"
       }
     ],
     "contrastsWith": [
@@ -100,10 +176,6 @@
       {
         "id": "urn:ngm:class:matrix-protocol",
         "label": "Matrix Protocol"
-      },
-      {
-        "id": "urn:ngm:class:federated-social-networks",
-        "label": "Federated Social Network"
       },
       {
         "id": "urn:ngm:class:federated-social-networks",
@@ -136,8 +208,20 @@
         "label": "JavaScript Solid Server"
       },
       {
-        "id": "urn:ngm:class:inter-agent-communication",
-        "label": "Agent-to-Agent Communication"
+        "id": "urn:ngm:class:did-nostr-identity",
+        "label": "DID Nostr Identity"
+      },
+      {
+        "id": "urn:ngm:class:lightning-network",
+        "label": "Lightning Network"
+      },
+      {
+        "id": "urn:ngm:class:model-context-protocol",
+        "label": "Model Context Protocol"
+      },
+      {
+        "id": "urn:ngm:class:solid-pod",
+        "label": "Solid Pod"
       }
     ],
     "uses": [
@@ -160,15 +244,20 @@
       {
         "id": "urn:ngm:class:json",
         "label": "JSON"
-      },
-      {
-        "id": "urn:ngm:class:json",
-        "label": "JSON"
       }
     ],
     "supports": [],
     "standardizedBy": [],
-    "partOf": [],
+    "partOf": [
+      {
+        "id": "urn:ngm:class:bitcoin-proof-of-work-protocol",
+        "label": "Bitcoin Ecosystem"
+      },
+      {
+        "id": "urn:ngm:class:decentralised-web",
+        "label": "Decentralised Social Web"
+      }
+    ],
     "relatedTo": [
       {
         "id": "urn:ngm:class:did-nostr-identity",
@@ -181,6 +270,22 @@
       {
         "id": "urn:ngm:class:value-for-value",
         "label": "Value-for-Value"
+      },
+      {
+        "id": "urn:ngm:class:bc-protocol-and-consensus",
+        "label": "Protocol and Consensus"
+      },
+      {
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
+      },
+      {
+        "id": "urn:ngm:class:decentralised-communication-protocol",
+        "label": "Decentralised Communication Protocol"
+      },
+      {
+        "id": "urn:ngm:class:identity-system",
+        "label": "Cryptographic Identity System"
       }
     ]
   },
@@ -281,6 +386,10 @@
         "label": "Distributed Collaboration"
       },
       {
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
+      },
+      {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
       },
@@ -289,16 +398,12 @@
         "label": "Spatial Computing"
       },
       {
+        "id": "urn:ngm:class:technology-ecosystem",
+        "label": "Technology Ecosystem"
+      },
+      {
         "id": "urn:ngm:class:autonomous-system",
         "label": "Autonomous System"
-      },
-      {
-        "id": "urn:ngm:class:decision-support",
-        "label": "Decision Support"
-      },
-      {
-        "id": "urn:ngm:class:intelligent-automation",
-        "label": "Intelligent Automation"
       }
     ],
     "contrastsWith": [
@@ -333,6 +438,12 @@
         "label": "Telecollaboration"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:fault-tolerance",
@@ -353,8 +464,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -379,20 +490,201 @@
         "label": "Edge Computing"
       },
       {
-        "id": "urn:ngm:class:microservices",
-        "label": "Microservices"
+        "id": "urn:ngm:class:infra-computing-and-cloud",
+        "label": "Computing and Cloud"
       },
       {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
+        "id": "urn:ngm:class:infrastructure-as-code",
+        "label": "Infrastructure as Code"
       },
       {
-        "id": "urn:ngm:class:ai-technique",
-        "label": "AI Technique"
+        "id": "urn:ngm:class:kubernetes",
+        "label": "Kubernetes"
       }
     ]
   },
-  "wikilinks": [],
+  "wikilinks": [
+    {
+      "slug": "agent-to-agent-communication",
+      "label": "Agent-to-Agent Communication"
+    },
+    {
+      "slug": "ai-agent",
+      "label": "AI agent"
+    },
+    {
+      "slug": "ai-domain",
+      "label": "AI Domain"
+    },
+    {
+      "slug": "bip-340-schnorr-keypair",
+      "label": "BIP-340 Schnorr Keypair"
+    },
+    {
+      "slug": "bitcoin-ecosystem",
+      "label": "Bitcoin Ecosystem"
+    },
+    {
+      "slug": "lightning-network",
+      "label": "Lightning Network"
+    },
+    {
+      "slug": "censorship-resistant-messaging",
+      "label": "Censorship-Resistant Messaging"
+    },
+    {
+      "slug": "cryptographic-identity-system",
+      "label": "Cryptographic Identity System"
+    },
+    {
+      "slug": "data-vending-machine",
+      "label": "Data Vending Machine"
+    },
+    {
+      "slug": "decentralised-communication-protocol",
+      "label": "Decentralised Communication Protocol"
+    },
+    {
+      "slug": "decentralised-social-web",
+      "label": "Decentralised Social Web"
+    },
+    {
+      "slug": "did-nostr-did-method",
+      "label": "did:nostr DID Method"
+    },
+    {
+      "slug": "e-prosima-fast-dds",
+      "label": "eProsima Fast DDS"
+    },
+    {
+      "slug": "identity-layer",
+      "label": "IdentityLayer"
+    },
+    {
+      "slug": "json-serialisation",
+      "label": "JSON Serialisation"
+    },
+    {
+      "slug": "large-language-model",
+      "label": "Large Language Model"
+    },
+    {
+      "slug": "lightning-zap-payments",
+      "label": "Lightning Zap Payments"
+    },
+    {
+      "slug": "nip-01-core-protocol",
+      "label": "NIP-01 Core Protocol"
+    },
+    {
+      "slug": "nip-01-core-specification",
+      "label": "NIP-01 Core Specification"
+    },
+    {
+      "slug": "nip-05-identity-verification",
+      "label": "NIP-05 Identity Verification"
+    },
+    {
+      "slug": "nip-47-wallet-connect",
+      "label": "NIP-47 Wallet Connect"
+    },
+    {
+      "slug": "nip-90-data-vending-machines",
+      "label": "NIP-90 Data Vending Machines"
+    },
+    {
+      "slug": "nip-architecture",
+      "label": "NIP Architecture"
+    },
+    {
+      "slug": "nostr-event",
+      "label": "Nostr Event"
+    },
+    {
+      "slug": "nostr-protocol-git-hub",
+      "label": "Nostr Protocol GitHub"
+    },
+    {
+      "slug": "nostr-relay",
+      "label": "Nostr Relay"
+    },
+    {
+      "slug": "schnorr-signatures",
+      "label": "Schnorr Signatures"
+    },
+    {
+      "slug": "secp256k1",
+      "label": "secp256k1"
+    },
+    {
+      "slug": "secp256k1-elliptic-curve",
+      "label": "secp256k1 Elliptic Curve"
+    },
+    {
+      "slug": "secp256k1-library",
+      "label": "secp256k1 Library"
+    },
+    {
+      "slug": "taproot",
+      "label": "Taproot"
+    },
+    {
+      "slug": "w3-c-nostr-community-group",
+      "label": "W3C Nostr Community Group"
+    },
+    {
+      "slug": "web-id-profile",
+      "label": "WebID Profile"
+    },
+    {
+      "slug": "web-socket",
+      "label": "WebSocket"
+    },
+    {
+      "slug": "blockchain",
+      "label": "Blockchain Domain"
+    },
+    {
+      "slug": "did-nostr-identity",
+      "label": "DID Nostr Identity"
+    },
+    {
+      "slug": "metaverse",
+      "label": "Metaverse Domain"
+    },
+    {
+      "slug": "model-context-protocol",
+      "label": "Model Context Protocol"
+    },
+    {
+      "slug": "infrastructure",
+      "label": "NGM Domain"
+    },
+    {
+      "slug": "protocol-layer",
+      "label": "ProtocolLayer"
+    },
+    {
+      "slug": "solid-pod",
+      "label": "Solid Pod"
+    },
+    {
+      "slug": "telecollaboration",
+      "label": "Telecollaboration Domain"
+    },
+    {
+      "slug": "uri-canonicaliser",
+      "label": "URI Canonicaliser"
+    },
+    {
+      "slug": "vision-claw-agentic-container",
+      "label": "VisionClaw Agentic Container"
+    },
+    {
+      "slug": "web-rtc",
+      "label": "WebRTC"
+    }
+  ],
   "backlinks": [
     {
       "slug": "ai-user",
@@ -451,5 +743,117 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://github.com/nostr-protocol/nips/blob/master/01.md"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://github.com/bitcoin/bips/blob/master/bip-0340.mediawiki"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://github.com/nostr-protocol/nips/tree/master"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://github.com/nostr-protocol/nostr"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://nostrcompass.org/en/newsletters/2025-12-31-newsletter/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://github.com/nostr-protocol/nips/blob/master/README.md"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://github.com/nostr-protocol/nips/blob/master/65.md"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://github.com/nostr-protocol/nips/blob/master/05.md"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://nostrcompass.org/en/newsletters/2026-02-11-newsletter/"
+    },
+    {
+      "id": "10",
+      "rel": "standard",
+      "resource": "https://github.com/nostr-protocol/nips/blob/master/44.md"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://github.com/nostr-protocol/nips/blob/master/59.md"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://github.com/nostr-protocol/nips/blob/master/17.md"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://nostrcompass.org/en/newsletters/2026-07-01-newsletter/"
+    },
+    {
+      "id": "14",
+      "rel": "standard",
+      "resource": "https://github.com/nostr-protocol/nips/blob/master/EE.md"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://nostrcompass.org/en/newsletters/2026-02-25-newsletter/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://nostrcompass.org/en/newsletters/2026-05-21-newsletter/"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://nostrcompass.org/en/newsletters/2026-04-01-newsletter/"
+    },
+    {
+      "id": "18",
+      "rel": "standard",
+      "resource": "https://github.com/nostr-protocol/nips/blob/master/57.md"
+    },
+    {
+      "id": "19",
+      "rel": "standard",
+      "resource": "https://github.com/nostr-protocol/nips/blob/master/47.md"
+    },
+    {
+      "id": "20",
+      "rel": "standard",
+      "resource": "https://github.com/nostr-protocol/nips/blob/master/90.md"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://nostrcompass.org/en/newsletters/2026-02-25-newsletter/#agents"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://nostrcompass.org/en/newsletters/2026-05-28-newsletter/"
+    }
+  ]
 }

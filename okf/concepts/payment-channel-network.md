@@ -14,7 +14,7 @@ hasPart:
   - urn:ngm:class:hash-time-locked-contract
   - urn:ngm:class:onion-routing
 requires:
-  - urn:ngm:class:multisignature-wallets
+  - urn:ngm:class:multi-signature-wallet
   - urn:ngm:class:smart-contract
   - urn:ngm:class:timelock
 enables:
@@ -26,13 +26,13 @@ dependsOn:
   - urn:ngm:class:peer-to-peer-network
   - urn:ngm:class:digital-signature
 implements:
-  - urn:ngm:class:layer-2-protocol
+  - urn:ngm:class:layer2
   - urn:ngm:class:state-channel
 contrastsWith:
   - urn:ngm:class:rollup
   - urn:ngm:class:sidechain
 bridgesTo:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:finance
 uses:
   - urn:ngm:class:source-routing

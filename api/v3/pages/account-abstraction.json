@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A paradigm shift in ereum account architecture standardized through ERC-4337 (March 2023) enabling smart contract wallets with programmable transaction validation logic, decoupled gas payment mechanisms, and flexible account recovery, eliminating the distinction between externally owned accounts ...",
+  "definition": "Account abstraction is the design principle, in Ethereum and other smart-contract blockchains, that user accounts should be programmable rather than fixed to a single private-key signature scheme. It lets an account define its own rules for validating transactions, paying fees, batching calls and recovering access. On Ethereum it is delivered mainly through the ERC-4337 application-layer standard and the protocol-level EIP-7702, and natively on some rollups.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:bc-protocol-and-consensus",
@@ -58,8 +58,8 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:evm",
-        "label": "EVM"
+        "id": "urn:ngm:class:ethereum-smart-contract-platform-virtual-machine",
+        "label": "Ethereum Virtual Machine"
       },
       {
         "id": "urn:ngm:class:digital-signature-verification",
@@ -74,10 +74,6 @@
         "label": "Smart Contract"
       },
       {
-        "id": "urn:ngm:class:digital-signature-verification",
-        "label": "Signature Verification"
-      },
-      {
         "id": "urn:ngm:class:gas-abstraction",
         "label": "Gas Abstraction"
       }
@@ -88,16 +84,16 @@
         "label": "Social Recovery"
       },
       {
-        "id": "urn:ngm:class:gasless-transactions",
-        "label": "Gasless Transactions"
+        "id": "urn:ngm:class:gasless-transaction",
+        "label": "Gasless Transaction"
       },
       {
         "id": "urn:ngm:class:batch-operations",
         "label": "Batch Operations"
       },
       {
-        "id": "urn:ngm:class:session-keys",
-        "label": "Session Keys"
+        "id": "urn:ngm:class:session-key",
+        "label": "Session Key"
       },
       {
         "id": "urn:ngm:class:programmable-validation",
@@ -140,10 +136,6 @@
         "label": "Account Model"
       },
       {
-        "id": "urn:ngm:class:mempool",
-        "label": "UserOperation Mempool"
-      },
-      {
         "id": "urn:ngm:class:gas-sponsorship",
         "label": "Gas Sponsorship"
       }
@@ -151,15 +143,20 @@
     "contrastsWith": [],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       }
     ],
     "uses": [],
     "supports": [],
     "standardizedBy": [],
     "partOf": [],
-    "relatedTo": []
+    "relatedTo": [
+      {
+        "id": "urn:ngm:class:externally-owned-account",
+        "label": "Externally Owned Account"
+      }
+    ]
   },
   "inferredSuperClasses": [
     {
@@ -173,9 +170,9 @@
       "slug": "digital-agreement"
     },
     {
-      "id": "urn:ngm:class:distributed-systems",
-      "label": "Distributed Systems",
-      "slug": "distributed-systems"
+      "id": "urn:ngm:class:distributed-system",
+      "label": "Distributed System",
+      "slug": "distributed-system"
     },
     {
       "id": "urn:ngm:class:executable-code",
@@ -203,9 +200,9 @@
       "slug": "dc-protocol-and-infra"
     },
     {
-      "id": "urn:ngm:class:digital-infrastructure",
-      "label": "Digital Infrastructure",
-      "slug": "digital-infrastructure"
+      "id": "urn:ngm:class:infra-computing-and-cloud",
+      "label": "Computing and Cloud",
+      "slug": "infra-computing-and-cloud"
     },
     {
       "id": "urn:ngm:class:network-architecture",
@@ -213,9 +210,9 @@
       "slug": "network-architecture"
     },
     {
-      "id": "urn:ngm:class:open-standards",
-      "label": "Open Standards",
-      "slug": "open-standards"
+      "id": "urn:ngm:class:open-standard",
+      "label": "Open Standard",
+      "slug": "open-standard"
     },
     {
       "id": "urn:ngm:class:ai-model-architecture",
@@ -223,19 +220,29 @@
       "slug": "ai-model-architecture"
     },
     {
+      "id": "urn:ngm:class:cat-ai-infrastructure",
+      "label": "AI Infrastructure (Artificial Intelligence)",
+      "slug": "cat-ai-infrastructure"
+    },
+    {
       "id": "urn:ngm:class:distributed-collaboration",
       "label": "Distributed Collaboration",
       "slug": "distributed-collaboration"
     },
     {
-      "id": "urn:ngm:class:infra-computing-and-cloud",
-      "label": "Computing and Cloud",
-      "slug": "infra-computing-and-cloud"
+      "id": "urn:ngm:class:infrastructure",
+      "label": "Infrastructure",
+      "slug": "infrastructure"
     },
     {
-      "id": "urn:ngm:class:standards",
-      "label": "Standards",
-      "slug": "standards"
+      "id": "urn:ngm:class:sc-standards-and-interop",
+      "label": "Standards and Interoperability",
+      "slug": "sc-standards-and-interop"
+    },
+    {
+      "id": "urn:ngm:class:technical-standard",
+      "label": "Technical Standard",
+      "slug": "technical-standard"
     },
     {
       "id": "urn:ngm:class:ai-research-area",
@@ -248,34 +255,9 @@
       "slug": "artificial-intelligence"
     },
     {
-      "id": "urn:ngm:class:cat-ai-infrastructure",
-      "label": "AI Infrastructure (Artificial Intelligence)",
-      "slug": "cat-ai-infrastructure"
-    },
-    {
-      "id": "urn:ngm:class:infrastructure",
-      "label": "Infrastructure",
-      "slug": "infrastructure"
-    },
-    {
-      "id": "urn:ngm:class:metaverse",
-      "label": "Metaverse",
-      "slug": "metaverse"
-    },
-    {
-      "id": "urn:ngm:class:sc-standards-and-interop",
-      "label": "Standards and Interoperability",
-      "slug": "sc-standards-and-interop"
-    },
-    {
-      "id": "urn:ngm:class:multiverse",
-      "label": "Multiverse",
-      "slug": "multiverse"
-    },
-    {
-      "id": "urn:ngm:class:sc-platform-and-environment",
-      "label": "Platform and Environment",
-      "slug": "sc-platform-and-environment"
+      "id": "urn:ngm:class:infra-legal-and-regulatory",
+      "label": "Legal and Regulatory",
+      "slug": "infra-legal-and-regulatory"
     },
     {
       "id": "urn:ngm:class:spatial-computing",
@@ -283,14 +265,39 @@
       "slug": "spatial-computing"
     },
     {
+      "id": "urn:ngm:class:specification",
+      "label": "Specification",
+      "slug": "specification"
+    },
+    {
       "id": "urn:ngm:class:human-computer-interaction",
       "label": "Human Computer Interaction",
       "slug": "human-computer-interaction"
     },
     {
-      "id": "urn:ngm:class:semantic-spatial-web-layer",
-      "label": "Semantic Spatial Web Layer",
-      "slug": "semantic-spatial-web-layer"
+      "id": "urn:ngm:class:technical-documentation",
+      "label": "Technical Documentation",
+      "slug": "technical-documentation"
+    },
+    {
+      "id": "urn:ngm:class:documentation",
+      "label": "Documentation",
+      "slug": "documentation"
+    },
+    {
+      "id": "urn:ngm:class:data",
+      "label": "Data",
+      "slug": "data"
+    },
+    {
+      "id": "urn:ngm:class:data-management",
+      "label": "Data Management",
+      "slug": "data-management"
+    },
+    {
+      "id": "urn:ngm:class:infra-data-management",
+      "label": "Data Management (Infrastructure)",
+      "slug": "infra-data-management"
     }
   ],
   "inheritedRelations": {
@@ -334,6 +341,14 @@
         "label": "Blockchain"
       },
       {
+        "id": "urn:ngm:class:blockchain-consensus",
+        "label": "Blockchain Consensus"
+      },
+      {
+        "id": "urn:ngm:class:blockchain-oracle",
+        "label": "Blockchain Oracle"
+      },
+      {
         "id": "urn:ngm:class:compiler",
         "label": "Compiler"
       },
@@ -350,22 +365,14 @@
         "label": "Digital Signature"
       },
       {
-        "id": "urn:ngm:class:gas-mechanism",
-        "label": "Gas Mechanism"
-      },
-      {
-        "id": "urn:ngm:class:virtual-machine",
-        "label": "Virtual Machine"
-      },
-      {
-        "id": "urn:ngm:class:distributed-consensus",
-        "label": "Distributed Consensus"
+        "id": "urn:ngm:class:gas",
+        "label": "Gas"
       }
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       },
       {
         "id": "urn:ngm:class:immutability",
@@ -384,16 +391,16 @@
         "label": "Carbon Credit Tracking"
       },
       {
+        "id": "urn:ngm:class:dao-governance",
+        "label": "DAO Governance"
+      },
+      {
+        "id": "urn:ngm:class:decentralised-application",
+        "label": "Decentralised Application"
+      },
+      {
         "id": "urn:ngm:class:decentralised-autonomous-organisation",
         "label": "Decentralised Autonomous Organisation"
-      },
-      {
-        "id": "urn:ngm:class:decentralised-exchange",
-        "label": "Decentralised Exchange"
-      },
-      {
-        "id": "urn:ngm:class:decentralised-finance",
-        "label": "Decentralised Finance"
       }
     ],
     "dependsOn": [
@@ -410,6 +417,14 @@
         "label": "ECDSA Signature"
       },
       {
+        "id": "urn:ngm:class:ethereum",
+        "label": "Ethereum"
+      },
+      {
+        "id": "urn:ngm:class:ethereum-smart-contract-platform-virtual-machine",
+        "label": "Ethereum Virtual Machine"
+      },
+      {
         "id": "urn:ngm:class:formal-verification",
         "label": "Formal Verification"
       },
@@ -418,16 +433,8 @@
         "label": "Merkle Tree"
       },
       {
-        "id": "urn:ngm:class:open-source-software",
-        "label": "Open Source Software"
-      },
-      {
-        "id": "urn:ngm:class:backpropagation",
-        "label": "Backpropagation"
-      },
-      {
-        "id": "urn:ngm:class:gradient-descent",
-        "label": "Gradient Descent"
+        "id": "urn:ngm:class:security-audit",
+        "label": "Security Audit"
       }
     ],
     "implements": [
@@ -444,6 +451,10 @@
         "label": "ERC-20"
       },
       {
+        "id": "urn:ngm:class:erc-4337-account-abstraction",
+        "label": "ERC-4337 Account Abstraction"
+      },
+      {
         "id": "urn:ngm:class:erc-721",
         "label": "ERC-721"
       },
@@ -452,16 +463,12 @@
         "label": "OpenZeppelin Standards"
       },
       {
-        "id": "urn:ngm:class:cap-theorem",
-        "label": "CAP Theorem"
+        "id": "urn:ngm:class:token-standard",
+        "label": "ERC Token Standard"
       },
       {
-        "id": "urn:ngm:class:eventual-consistency",
-        "label": "Eventual Consistency"
-      },
-      {
-        "id": "urn:ngm:class:interoperability-standard",
-        "label": "Interoperability Standard"
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
       }
     ],
     "contrastsWith": [
@@ -486,56 +493,68 @@
         "label": "Trusted Third Party"
       },
       {
+        "id": "urn:ngm:class:traditional-financial-system",
+        "label": "Traditional Financial System"
+      },
+      {
         "id": "urn:ngm:class:centralised-computing",
         "label": "Centralised Computing"
       },
       {
-        "id": "urn:ngm:class:monolithic-architecture",
-        "label": "Monolithic Architecture"
-      },
-      {
-        "id": "urn:ngm:class:symbolic-ai",
-        "label": "Symbolic AI"
+        "id": "urn:ngm:class:centralised-system",
+        "label": "Centralised System"
       }
     ],
     "bridgesTo": [
       {
+        "id": "urn:ngm:class:distributed-computing",
+        "label": "Distributed Computing"
+      },
+      {
+        "id": "urn:ngm:class:zero-knowledge-proof",
+        "label": "Zero-Knowledge Proof"
+      },
+      {
         "id": "urn:ngm:class:ai-energy-optimisation",
         "label": "AI Energy Optimisation"
+      },
+      {
+        "id": "urn:ngm:class:digital-identity",
+        "label": "Digital Identity"
       },
       {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:telecollaboration",
-        "label": "Telecollaboration"
-      },
-      {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
-      },
-      {
-        "id": "urn:ngm:class:decentralised-governance",
-        "label": "Decentralised Governance"
-      },
-      {
         "id": "urn:ngm:class:federated-learning",
         "label": "Federated Learning"
       },
       {
-        "id": "urn:ngm:class:network-infrastructure",
-        "label": "Network Infrastructure"
+        "id": "urn:ngm:class:supply-chain-management",
+        "label": "Supply Chain Management"
       },
       {
-        "id": "urn:ngm:class:interoperability",
-        "label": "Interoperability"
+        "id": "urn:ngm:class:telecollaboration",
+        "label": "Telecollaboration"
       }
     ],
     "uses": [
       {
         "id": "urn:ngm:class:cairo-language",
         "label": "Cairo Language"
+      },
+      {
+        "id": "urn:ngm:class:cryptographic-hash-function",
+        "label": "Cryptographic Hash Function"
+      },
+      {
+        "id": "urn:ngm:class:digital-signature",
+        "label": "Digital Signature"
+      },
+      {
+        "id": "urn:ngm:class:formal-verification",
+        "label": "Formal Verification"
       },
       {
         "id": "urn:ngm:class:ink",
@@ -552,21 +571,13 @@
       {
         "id": "urn:ngm:class:solidity",
         "label": "Solidity"
-      },
-      {
-        "id": "urn:ngm:class:vyper",
-        "label": "Vyper"
-      },
-      {
-        "id": "urn:ngm:class:web-assembly",
-        "label": "WebAssembly"
-      },
-      {
-        "id": "urn:ngm:class:remote-procedure-call",
-        "label": "Remote Procedure Call"
       }
     ],
     "supports": [
+      {
+        "id": "urn:ngm:class:blockchain-interoperability",
+        "label": "Blockchain Interoperability"
+      },
       {
         "id": "urn:ngm:class:carbon-credit-tracking",
         "label": "Carbon Credit Tracking"
@@ -592,12 +603,8 @@
         "label": "NFT"
       },
       {
-        "id": "urn:ngm:class:prediction-markets",
-        "label": "Prediction Markets"
-      },
-      {
-        "id": "urn:ngm:class:supply-chain",
-        "label": "Supply Chain"
+        "id": "urn:ngm:class:parametric-insurance",
+        "label": "Parametric Insurance"
       }
     ],
     "standardizedBy": [
@@ -618,16 +625,16 @@
         "label": "OpenZeppelin"
       },
       {
-        "id": "urn:ngm:class:w3-c-did-specification",
+        "id": "urn:ngm:class:w3-c-did",
         "label": "W3C DID Spec"
       },
       {
-        "id": "urn:ngm:class:internet-engineering-task-force",
-        "label": "Internet Engineering Task Force"
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
       },
       {
-        "id": "urn:ngm:class:cloud-native-computing-foundation",
-        "label": "Cloud Native Computing Foundation"
+        "id": "urn:ngm:class:ietf",
+        "label": "IETF"
       },
       {
         "id": "urn:ngm:class:ieee",
@@ -635,6 +642,14 @@
       }
     ],
     "partOf": [
+      {
+        "id": "urn:ngm:class:decentralised-application",
+        "label": "Decentralised Application"
+      },
+      {
+        "id": "urn:ngm:class:decentralised-finance",
+        "label": "Decentralised Finance"
+      },
       {
         "id": "urn:ngm:class:blockchain-network",
         "label": "Blockchain Network"
@@ -652,20 +667,12 @@
         "label": "Telecommunications Infrastructure"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       },
       {
         "id": "urn:ngm:class:deep-learning",
         "label": "Deep Learning System"
-      },
-      {
-        "id": "urn:ngm:class:standards",
-        "label": "Standards Ecosystem"
-      },
-      {
-        "id": "urn:ngm:class:governance",
-        "label": "Governance"
       }
     ],
     "relatedTo": [
@@ -682,24 +689,24 @@
         "label": "Blockchain Scalability"
       },
       {
-        "id": "urn:ngm:class:agent-frameworks",
-        "label": "Agent Frameworks"
+        "id": "urn:ngm:class:agent",
+        "label": "Agent"
       },
       {
-        "id": "urn:ngm:class:agents",
-        "label": "Agents"
+        "id": "urn:ngm:class:agent-frameworks",
+        "label": "Agent Frameworks"
       },
       {
         "id": "urn:ngm:class:blockchain-network",
         "label": "Blockchain Network"
       },
       {
-        "id": "urn:ngm:class:ethereum",
-        "label": "Ethereum"
+        "id": "urn:ngm:class:decentralised-application",
+        "label": "Decentralised Application"
       },
       {
-        "id": "urn:ngm:class:flash-loan",
-        "label": "Flash Loan"
+        "id": "urn:ngm:class:decentralised-finance",
+        "label": "Decentralised Finance"
       }
     ]
   },
@@ -761,7 +768,7 @@
       "label": "Ethereum Foundation Account Abstraction Documentation"
     },
     {
-      "slug": "evm",
+      "slug": "ethereum-virtual-machine",
       "label": "EVM"
     },
     {
@@ -841,8 +848,8 @@
       "label": "Account Model"
     },
     {
-      "slug": "ai-agent-system",
-      "label": "AI Agent System"
+      "slug": "ai-agent",
+      "label": "AI Agent"
     },
     {
       "slug": "application-layer",
@@ -875,8 +882,8 @@
       "label": "DAO Tooling"
     },
     {
-      "slug": "layer2",
-      "label": "Layer2"
+      "slug": "layer-2",
+      "label": "Layer 2"
     },
     {
       "slug": "safe",
@@ -903,5 +910,112 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://eips.ethereum.org/EIPS/eip-86"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://eips.ethereum.org/EIPS/eip-2938"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://eips.ethereum.org/EIPS/eip-4337"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://github.com/eth-infinitism/account-abstraction/releases"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://ethereum.org/roadmap/pectra/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://ethereum.org/roadmap/fusaka/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://crypto.training/blog/2026-02-17-eip-4337-evolution/"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://eips.ethereum.org/EIPS/eip-7562"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2611.04033"
+    },
+    {
+      "id": "10",
+      "rel": "standard",
+      "resource": "https://eips.ethereum.org/EIPS/eip-7702"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://blog.ethereum.org/2025/04/23/pectra-mainnet"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://docs.zksync.io/zksync-protocol/era-vm/account-abstraction"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://docs.zksync.io/build/developer-reference/account-abstraction/design"
+    },
+    {
+      "id": "14",
+      "rel": "standard",
+      "resource": "https://eips.ethereum.org/EIPS/eip-7951"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://x.com/i/article/2087586273842327747"
+    },
+    {
+      "id": "16",
+      "rel": "standard",
+      "resource": "https://ercs.ethereum.org/ERCS/erc-7579"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.alchemy.com/overviews/what-is-account-abstraction"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://coinpaprika.com/education/smart-accounts"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2512.12174"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://onchainattack.org/document/examples/2025-05-eip7702-crimeenjoyor-delegation-phishing-cohort/"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.openzeppelin.com/news/web3-security-auditors-2025-rewind"
+    }
+  ]
 }

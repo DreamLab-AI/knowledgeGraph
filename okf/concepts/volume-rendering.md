@@ -16,7 +16,7 @@ requires:
   - urn:ngm:class:graphics-pipeline
   - urn:ngm:class:gpu-compute
 enables:
-  - urn:ngm:class:neural-radiance-fields
+  - urn:ngm:class:neural-radiance-field
   - urn:ngm:class:volumetric-video
   - urn:ngm:class:medical-imaging
   - urn:ngm:class:scientific-visualisation

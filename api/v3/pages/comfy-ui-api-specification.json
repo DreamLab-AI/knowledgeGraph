@@ -4,18 +4,18 @@
   "slug": "comfy-ui-api-specification",
   "public": true,
   "classIri": "urn:ngm:class:node-based-diffusion-pipeline-interface-api-specification",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "The programmatic interface specification for ComfyUI, a node-based generative AI workflow engine, defining JSON-serialised graph representations (prompt API), WebSocket-based progress streaming, queue management endpoints, and model loading conventions that allow headless or remote execution of image and video generation pipelines.",
+  "definition": "The ComfyUI API Specification is the set of HTTP, WebSocket and, more recently, versioned job interfaces through which external programs submit node-graph workflows to a ComfyUI server, follow their execution and collect generated images, video, audio or 3D output. It began as the internal protocol between ComfyUI's browser canvas and its Python backend, and now includes the self-hosted server routes, the Comfy Cloud interface and the versioned Comfy API v2.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:node-based-diffusion-pipeline-interface-workflows",
@@ -44,8 +44,8 @@
         "label": "Prompt Endpoint"
       },
       {
-        "id": "urn:ngm:class:web-socket-protocol",
-        "label": "WebSocket Protocol"
+        "id": "urn:ngm:class:web-socket",
+        "label": "WebSocket"
       },
       {
         "id": "urn:ngm:class:queue-management-api",
@@ -94,10 +94,6 @@
         "label": "Python Runtime"
       },
       {
-        "id": "urn:ngm:class:comfy-ui",
-        "label": "ComfyUI"
-      },
-      {
         "id": "urn:ngm:class:aiohttp",
         "label": "aiohttp"
       },
@@ -110,8 +106,8 @@
         "label": "Diffusion Model"
       },
       {
-        "id": "urn:ngm:class:model-checkpoint",
-        "label": "Model Checkpoint"
+        "id": "urn:ngm:class:checkpoints",
+        "label": "Checkpoints"
       }
     ],
     "enables": [
@@ -174,8 +170,8 @@
         "label": "Stable Diffusion"
       },
       {
-        "id": "urn:ngm:class:model-checkpoint",
-        "label": "Model Checkpoint"
+        "id": "urn:ngm:class:checkpoints",
+        "label": "Checkpoints"
       },
       {
         "id": "urn:ngm:class:latent-diffusion-pipeline",
@@ -200,11 +196,11 @@
         "label": "REST API"
       },
       {
-        "id": "urn:ngm:class:web-socket-protocol",
-        "label": "WebSocket Protocol"
+        "id": "urn:ngm:class:web-socket",
+        "label": "WebSocket"
       },
       {
-        "id": "urn:ngm:class:node-based-visual-programming",
+        "id": "urn:ngm:class:node-graph-visual-programming-interface",
         "label": "Node-Based Visual Programming"
       }
     ],
@@ -237,8 +233,8 @@
         "label": "aiohttp"
       },
       {
-        "id": "urn:ngm:class:web-socket-protocol",
-        "label": "WebSocket Protocol"
+        "id": "urn:ngm:class:web-socket",
+        "label": "WebSocket"
       },
       {
         "id": "urn:ngm:class:rest-api",
@@ -279,7 +275,7 @@
         "label": "Flux.1"
       },
       {
-        "id": "urn:ngm:class:animatediff",
+        "id": "urn:ngm:class:temporal-motion-diffusion-adapter",
         "label": "AnimateDiff"
       },
       {
@@ -315,10 +311,6 @@
       {
         "id": "urn:ngm:class:comfy-org-git-hub-organisation",
         "label": "Comfy-Org GitHub Organisation"
-      },
-      {
-        "id": "urn:ngm:class:comfy-org-github-organisation",
-        "label": "Comfy-Org GitHub Organisation"
       }
     ],
     "partOf": [],
@@ -344,8 +336,8 @@
         "label": "ComfyUI Client"
       },
       {
-        "id": "urn:ngm:class:hugging-face-hub",
-        "label": "Hugging Face Hub"
+        "id": "urn:ngm:class:hugging-face-model-hub",
+        "label": "Hugging Face Model Hub"
       },
       {
         "id": "urn:ngm:class:openart-workflow-registry",
@@ -356,7 +348,7 @@
         "label": "Civitai Workflow Sharing"
       },
       {
-        "id": "urn:ngm:class:node-based-visual-programming",
+        "id": "urn:ngm:class:node-graph-visual-programming-interface",
         "label": "Node-Based Visual Programming"
       },
       {
@@ -403,14 +395,24 @@
       "slug": "generative-model"
     },
     {
+      "id": "urn:ngm:class:model-serving",
+      "label": "Model Serving",
+      "slug": "model-serving"
+    },
+    {
       "id": "urn:ngm:class:node-based-diffusion-pipeline-interface",
       "label": "Node-Based Diffusion Pipeline Interface",
       "slug": "node-based-diffusion-pipeline-interface"
     },
     {
-      "id": "urn:ngm:class:node-based-visual-programming",
-      "label": "Node-Based Visual Programming",
-      "slug": "node-based-visual-programming"
+      "id": "urn:ngm:class:node-graph-visual-programming-interface",
+      "label": "Node-Graph Visual Programming Interface",
+      "slug": "node-graph-visual-programming-interface"
+    },
+    {
+      "id": "urn:ngm:class:orchestration-layer",
+      "label": "Orchestration Layer",
+      "slug": "orchestration-layer"
     },
     {
       "id": "urn:ngm:class:software-engineering",
@@ -443,6 +445,11 @@
       "slug": "computer-science"
     },
     {
+      "id": "urn:ngm:class:inference-layer",
+      "label": "Inference Layer",
+      "slug": "inference-layer"
+    },
+    {
       "id": "urn:ngm:class:infra-software-engineering",
       "label": "Software Engineering (Infrastructure)",
       "slug": "infra-software-engineering"
@@ -451,6 +458,21 @@
       "id": "urn:ngm:class:machine-learning",
       "label": "Machine Learning",
       "slug": "machine-learning"
+    },
+    {
+      "id": "urn:ngm:class:model-deployment",
+      "label": "Model Deployment",
+      "slug": "model-deployment"
+    },
+    {
+      "id": "urn:ngm:class:orchestration",
+      "label": "Orchestration",
+      "slug": "orchestration"
+    },
+    {
+      "id": "urn:ngm:class:ai-infrastructure",
+      "label": "AI Infrastructure",
+      "slug": "ai-infrastructure"
     },
     {
       "id": "urn:ngm:class:ai-technique",
@@ -468,9 +490,24 @@
       "slug": "cat-ai-infrastructure"
     },
     {
+      "id": "urn:ngm:class:infra-computing-and-cloud",
+      "label": "Computing and Cloud",
+      "slug": "infra-computing-and-cloud"
+    },
+    {
       "id": "urn:ngm:class:infrastructure",
       "label": "Infrastructure",
       "slug": "infrastructure"
+    },
+    {
+      "id": "urn:ngm:class:mlops",
+      "label": "MLOps",
+      "slug": "mlops"
+    },
+    {
+      "id": "urn:ngm:class:digital-infrastructure",
+      "label": "Digital Infrastructure",
+      "slug": "digital-infrastructure"
     }
   ],
   "inheritedRelations": {
@@ -594,6 +631,10 @@
         "label": "SDXL"
       },
       {
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
+      },
+      {
         "id": "urn:ngm:class:vae-encoder",
         "label": "VAE Encoder"
       },
@@ -604,10 +645,6 @@
       {
         "id": "urn:ngm:class:observability",
         "label": "Observability"
-      },
-      {
-        "id": "urn:ngm:class:planning-and-scheduling",
-        "label": "Planning and Scheduling"
       }
     ],
     "implements": [
@@ -640,8 +677,8 @@
         "label": "Representational State Transfer"
       },
       {
-        "id": "urn:ngm:class:directed-acyclic-graph",
-        "label": "Directed Acyclic Graph"
+        "id": "urn:ngm:class:self-supervised-learning",
+        "label": "Self-Supervised Learning"
       }
     ],
     "contrastsWith": [
@@ -704,12 +741,12 @@
         "label": "Smart Contract"
       },
       {
-        "id": "urn:ngm:class:content-creation",
-        "label": "Content Creation"
+        "id": "urn:ngm:class:artificial-intelligence",
+        "label": "Artificial Intelligence"
       },
       {
-        "id": "urn:ngm:class:synthetic-data",
-        "label": "Synthetic Data"
+        "id": "urn:ngm:class:c2-pa",
+        "label": "C2PA"
       }
     ],
     "uses": [
@@ -718,7 +755,7 @@
         "label": "CUDA"
       },
       {
-        "id": "urn:ngm:class:hugging-face-hub",
+        "id": "urn:ngm:class:hugging-face-model-hub",
         "label": "HuggingFace Hub"
       },
       {
@@ -768,22 +805,26 @@
         "label": "ESRGAN Upscaling"
       },
       {
-        "id": "urn:ngm:class:temporal-motion-diffusion-adapter",
-        "label": "Temporal Motion Diffusion Adapter"
-      },
-      {
         "id": "urn:ngm:class:wan2-1-video",
         "label": "Wan2.1 Video"
       },
       {
         "id": "urn:ngm:class:api-gateway",
         "label": "API Gateway"
+      },
+      {
+        "id": "urn:ngm:class:content-negotiation",
+        "label": "Content Negotiation"
       }
     ],
     "standardizedBy": [
       {
         "id": "urn:ngm:class:civitai-workflow-sharing",
         "label": "Civitai Workflow Sharing"
+      },
+      {
+        "id": "urn:ngm:class:comfy-org-github-organisation",
+        "label": "Comfy-Org GitHub Organisation"
       },
       {
         "id": "urn:ngm:class:openart-workflow-registry",
@@ -808,13 +849,13 @@
       {
         "id": "urn:ngm:class:swebok",
         "label": "SWEBOK"
-      },
-      {
-        "id": "urn:ngm:class:acm",
-        "label": "ACM"
       }
     ],
     "partOf": [
+      {
+        "id": "urn:ngm:class:mlops",
+        "label": "MLOps"
+      },
       {
         "id": "urn:ngm:class:generative-ai-toolchain",
         "label": "Generative AI Toolchain"
@@ -822,12 +863,24 @@
       {
         "id": "urn:ngm:class:artificial-intelligence",
         "label": "Artificial Intelligence"
+      },
+      {
+        "id": "urn:ngm:class:cloud-native",
+        "label": "Cloud Native Computing"
+      },
+      {
+        "id": "urn:ngm:class:ai-lifecycle",
+        "label": "AI Lifecycle"
       }
     ],
     "relatedTo": [
       {
         "id": "urn:ngm:class:ai-upscaling-and-super-resolution",
         "label": "AI Upscaling and Super-Resolution"
+      },
+      {
+        "id": "urn:ngm:class:comfy-ui",
+        "label": "Comfy Ui"
       },
       {
         "id": "urn:ngm:class:control-net-and-similar-spatial-conditioning-systems",
@@ -852,10 +905,6 @@
       {
         "id": "urn:ngm:class:sdxl",
         "label": "SDXL"
-      },
-      {
-        "id": "urn:ngm:class:stable-diffusion",
-        "label": "Stable Diffusion"
       }
     ]
   },
@@ -893,8 +942,8 @@
       "label": "REST API"
     },
     {
-      "slug": "web-socket-protocol",
-      "label": "WebSocket Protocol"
+      "slug": "web-socket",
+      "label": "WebSocket"
     },
     {
       "slug": "json-serialisation",
@@ -1005,8 +1054,8 @@
       "label": "Inpainting"
     },
     {
-      "slug": "model-checkpoint",
-      "label": "Model Checkpoint"
+      "slug": "checkpoints",
+      "label": "Checkpoints"
     },
     {
       "slug": "invoke-ai",
@@ -1017,8 +1066,8 @@
       "label": "AUTOMATIC1111 WebUI"
     },
     {
-      "slug": "hugging-face-hub",
-      "label": "Hugging Face Hub"
+      "slug": "hugging-face-model-hub",
+      "label": "Hugging Face Model Hub"
     },
     {
       "slug": "batch-image-processing",
@@ -1111,5 +1160,112 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://docs.comfy.org/development/comfyui-server/comms_overview"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://docs.comfy.org/development/comfyui-server/comms_routes"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://docs.comfy.org/development/comfyui-server/api-examples"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://docs.comfy.org/development/comfyui-server/comms_messages"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://docs.comfy.org/specs/workflow_json"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://docs.comfy.org/specs/workflow_json_0.4"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://docs.comfy.org/api-reference/v2/overview"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://docs.comfy.org/development/api-development/sdks-design"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://docs.comfy.org/development/comfy-api/overview"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://docs.comfy.org/development/run-workflows/overview"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://docs.comfy.org/development/cloud/api-reference"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://docs.comfy.org/api-reference/v2/jobs/submit-a-workflow-for-execution"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://docs.comfy.org/development/api-development/sdks"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://docs.comfy.org/agent-tools/mcp"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://github.com/Comfy-Org/comfy-mcp"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://censys.com/blog/comfyui-servers-cryptomining-proxy-botnet"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://nvd.nist.gov/vuln/detail/cve-2025-67303"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.globenewswire.com/news-release/2026/04/24/3281014/0/en/ComfyUI-Raises-30M-at-500M-Valuation-to-Scale-Open-Source-AI-for-Creative-Production.html"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://techcrunch.com/2026/04/24/comfyui-hits-500m-valuation-as-creators-seek-more-control-over-ai-generated-media/"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://github.com/SaladTechnologies/comfyui-api"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2409.01392"
+    }
+  ]
 }

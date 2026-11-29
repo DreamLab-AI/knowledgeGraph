@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "ESG Reporting is the composite corporate disclosure discipline by which obligated and voluntary entities \u2014 listed companies, large private undertakings, banks, insurers, asset managers, investment funds and a rapidly expanding perimeter of public-interest organisations \u2014 measure, assure and publi...",
+  "definition": "ESG Reporting is the corporate disclosure practice in which an organisation measures, assures and publishes information on its environmental, social and governance performance, risks and impacts against codified frameworks and regulations. Its main reference points are the EU Corporate Sustainability Reporting Directive with the European Sustainability Reporting Standards (which use double materiality), the ISSB's IFRS S1 and S2 (which centre on investor-relevant financial materiality), and voluntary standards such as GRI, SASB and the GHG Protocol.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:bc-governance-and-regulation",
@@ -88,10 +88,6 @@
         "label": "Transition Plan"
       },
       {
-        "id": "urn:ngm:class:science-based-target",
-        "label": "Science-Based Target"
-      },
-      {
         "id": "urn:ngm:class:sustainability-statement",
         "label": "Sustainability Statement"
       },
@@ -102,10 +98,6 @@
       {
         "id": "urn:ngm:class:reasonable-assurance-opinion",
         "label": "Reasonable Assurance Opinion"
-      },
-      {
-        "id": "urn:ngm:class:xbrl",
-        "label": "XBRL Digital Tagging"
       },
       {
         "id": "urn:ngm:class:principal-adverse-impact-statement",
@@ -130,10 +122,6 @@
         "label": "Sustainability Data Collection"
       },
       {
-        "id": "urn:ngm:class:carbon-accounting",
-        "label": "Internal Carbon Accounting"
-      },
-      {
         "id": "urn:ngm:class:value-chain-mapping",
         "label": "Value Chain Mapping"
       },
@@ -151,10 +139,6 @@
       }
     ],
     "enables": [
-      {
-        "id": "urn:ngm:class:decision-support",
-        "label": "Investor Decision Support"
-      },
       {
         "id": "urn:ngm:class:decision-support",
         "label": "Investor Decision Support"
@@ -190,8 +174,8 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:greenhouse-gas-protocol",
-        "label": "Greenhouse Gas Protocol"
+        "id": "urn:ngm:class:ghg-protocol",
+        "label": "GHG Protocol"
       },
       {
         "id": "urn:ngm:class:emission-factor-database",
@@ -252,10 +236,6 @@
         "label": "TNFD Recommendations"
       },
       {
-        "id": "urn:ngm:class:tcfd",
-        "label": "TCFD Recommendations"
-      },
-      {
         "id": "urn:ngm:class:esrs-standards",
         "label": "ESRS Standards"
       },
@@ -266,10 +246,6 @@
       {
         "id": "urn:ngm:class:cdp-questionnaires",
         "label": "CDP Questionnaires"
-      },
-      {
-        "id": "urn:ngm:class:tnfd",
-        "label": "TNFD Recommendations"
       },
       {
         "id": "urn:ngm:class:pcaf-methodology",
@@ -334,10 +310,6 @@
         "label": "XBRL Inline Reporting"
       },
       {
-        "id": "urn:ngm:class:xbrl",
-        "label": "XBRL Inline Reporting"
-      },
-      {
         "id": "urn:ngm:class:esg-data-management-platform",
         "label": "ESG Data Management Platform"
       },
@@ -352,10 +324,6 @@
       {
         "id": "urn:ngm:class:materiality-heatmap",
         "label": "Materiality Heatmap"
-      },
-      {
-        "id": "urn:ngm:class:climate-modelling",
-        "label": "Climate Scenario Modelling"
       },
       {
         "id": "urn:ngm:class:ai-sustainability-copilot",
@@ -430,10 +398,6 @@
         "label": "ESRS Delegated Regulation 2023/2772"
       },
       {
-        "id": "urn:ngm:class:eu-taxonomy",
-        "label": "EU Taxonomy Regulation 2020/852"
-      },
-      {
         "id": "urn:ngm:class:sfdr-2019-2088",
         "label": "SFDR 2019/2088"
       },
@@ -444,10 +408,6 @@
       {
         "id": "urn:ngm:class:fca-sdr-ps23-16",
         "label": "FCA SDR PS23/16"
-      },
-      {
-        "id": "urn:ngm:class:gri-standards",
-        "label": "GRI Universal Standards 2021"
       },
       {
         "id": "urn:ngm:class:issa-5000-assurance-standard",
@@ -501,11 +461,7 @@
         "label": "TNFD"
       },
       {
-        "id": "urn:ngm:class:gri-standards",
-        "label": "GRI"
-      },
-      {
-        "id": "urn:ngm:class:cdp",
+        "id": "urn:ngm:class:chrome-devtools-protocol",
         "label": "CDP"
       },
       {
@@ -571,6 +527,14 @@
       {
         "id": "urn:ngm:class:corporate-sustainability-due-diligence-directive",
         "label": "Corporate Sustainability Due Diligence Directive"
+      },
+      {
+        "id": "urn:ngm:class:corporate-sustainability-reporting-directive",
+        "label": "Corporate Sustainability Reporting Directive"
+      },
+      {
+        "id": "urn:ngm:class:corporate-sustainability-reporting",
+        "label": "Corporate Sustainability Reporting"
       }
     ]
   },
@@ -641,6 +605,11 @@
       "slug": "economic-systems"
     },
     {
+      "id": "urn:ngm:class:financial-technology",
+      "label": "Financial Technology",
+      "slug": "financial-technology"
+    },
+    {
       "id": "urn:ngm:class:infrastructure",
       "label": "Infrastructure",
       "slug": "infrastructure"
@@ -654,6 +623,11 @@
       "id": "urn:ngm:class:artificial-intelligence",
       "label": "Artificial Intelligence",
       "slug": "artificial-intelligence"
+    },
+    {
+      "id": "urn:ngm:class:digital-economy",
+      "label": "Digital Economy",
+      "slug": "digital-economy"
     },
     {
       "id": "urn:ngm:class:infra-data-management",
@@ -737,12 +711,12 @@
         "label": "XBRL"
       },
       {
-        "id": "urn:ngm:class:cryptographic-hash-function",
-        "label": "Cryptographic Hash Function"
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
       },
       {
-        "id": "urn:ngm:class:distributed-consensus",
-        "label": "Distributed Consensus"
+        "id": "urn:ngm:class:cryptographic-hash-function",
+        "label": "Cryptographic Hash Function"
       }
     ],
     "enables": [
@@ -771,12 +745,12 @@
         "label": "Systemic Risk Monitoring"
       },
       {
-        "id": "urn:ngm:class:cryptocurrency",
-        "label": "Cryptocurrency"
+        "id": "urn:ngm:class:blockchain-provenance",
+        "label": "Blockchain Provenance"
       },
       {
-        "id": "urn:ngm:class:decentralised-finance",
-        "label": "Decentralised Finance"
+        "id": "urn:ngm:class:cryptocurrency",
+        "label": "Cryptocurrency"
       }
     ],
     "dependsOn": [
@@ -831,20 +805,20 @@
         "label": "EMIR Refit"
       },
       {
-        "id": "urn:ngm:class:eu-mi-ca-regulation",
-        "label": "EU MiCA Regulation"
-      },
-      {
         "id": "urn:ngm:class:fatf-recommendations",
         "label": "FATF Recommendations"
       },
       {
-        "id": "urn:ngm:class:mi-ca-regulation",
-        "label": "MiCA Regulation"
+        "id": "urn:ngm:class:mi-ca",
+        "label": "MiCA"
       },
       {
         "id": "urn:ngm:class:mi-fid-ii",
         "label": "MiFID II"
+      },
+      {
+        "id": "urn:ngm:class:prudential-regulation",
+        "label": "Prudential Regulation"
       }
     ],
     "contrastsWith": [
@@ -861,6 +835,14 @@
         "label": "Voluntary Disclosure"
       },
       {
+        "id": "urn:ngm:class:centralised-database",
+        "label": "Centralised Database"
+      },
+      {
+        "id": "urn:ngm:class:traditional-financial-system",
+        "label": "Traditional Financial System"
+      },
+      {
         "id": "urn:ngm:class:data-anarchy",
         "label": "Data Anarchy"
       },
@@ -871,14 +853,6 @@
       {
         "id": "urn:ngm:class:shadow-banking",
         "label": "Shadow Banking"
-      },
-      {
-        "id": "urn:ngm:class:legal-technology",
-        "label": "Legal Technology"
-      },
-      {
-        "id": "urn:ngm:class:manual-compliance",
-        "label": "Manual Compliance"
       }
     ],
     "bridgesTo": [
@@ -887,32 +861,32 @@
         "label": "Control System"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:ai-energy-optimisation",
         "label": "AI Energy Optimisation"
       },
       {
+        "id": "urn:ngm:class:digital-identity",
+        "label": "Digital Identity"
+      },
+      {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:telecollaboration",
-        "label": "Telecollaboration"
-      },
-      {
-        "id": "urn:ngm:class:ai-governance-and-ethics",
-        "label": "AI Governance and Ethics"
-      },
-      {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
-      },
-      {
         "id": "urn:ngm:class:federated-learning",
         "label": "Federated Learning"
+      },
+      {
+        "id": "urn:ngm:class:supply-chain-management",
+        "label": "Supply Chain Management"
+      },
+      {
+        "id": "urn:ngm:class:telecollaboration",
+        "label": "Telecollaboration"
       }
     ],
     "uses": [
@@ -933,6 +907,10 @@
         "label": "Legal Entity Identifier"
       },
       {
+        "id": "urn:ngm:class:natural-language-processing",
+        "label": "Natural Language Processing"
+      },
+      {
         "id": "urn:ngm:class:rest-api",
         "label": "REST API"
       },
@@ -941,12 +919,8 @@
         "label": "SFTP"
       },
       {
-        "id": "urn:ngm:class:api-economy",
-        "label": "API Economy"
-      },
-      {
-        "id": "urn:ngm:class:cryptography",
-        "label": "Cryptography"
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
       }
     ],
     "supports": [
@@ -975,18 +949,18 @@
         "label": "Operational Resilience"
       },
       {
-        "id": "urn:ngm:class:compliance-framework",
-        "label": "Compliance Framework"
+        "id": "urn:ngm:class:data-sovereignty",
+        "label": "Data Sovereignty"
       },
       {
-        "id": "urn:ngm:class:data-protection-regulation",
-        "label": "Data Protection Regulation"
+        "id": "urn:ngm:class:trustworthy-ai",
+        "label": "Trustworthy AI"
       }
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:bis",
-        "label": "BIS"
+        "id": "urn:ngm:class:bank-for-international-settlements",
+        "label": "Bank for International Settlements"
       },
       {
         "id": "urn:ngm:class:eba",
@@ -1013,8 +987,18 @@
         "label": "IOSCO"
       },
       {
-        "id": "urn:ngm:class:mas",
-        "label": "MAS"
+        "id": "urn:ngm:class:multi-agent-system",
+        "label": "Multi-Agent System"
+      }
+    ],
+    "partOf": [
+      {
+        "id": "urn:ngm:class:regulatory-compliance",
+        "label": "Regulatory Compliance"
+      },
+      {
+        "id": "urn:ngm:class:financial-services",
+        "label": "Financial Services"
       }
     ],
     "relatedTo": [
@@ -1047,8 +1031,8 @@
         "label": "Stablecoin Regulation"
       },
       {
-        "id": "urn:ngm:class:data-archiving",
-        "label": "Data Archiving"
+        "id": "urn:ngm:class:bitcoin",
+        "label": "Bitcoin"
       }
     ]
   },
@@ -1270,8 +1254,8 @@
       "label": "Green Bond Issuance"
     },
     {
-      "slug": "greenhouse-gas-protocol",
-      "label": "Greenhouse Gas Protocol"
+      "slug": "ghg-protocol",
+      "label": "GHG Protocol"
     },
     {
       "slug": "greenwashing",
@@ -1684,5 +1668,147 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "esrs-delegated-regulation-eur-lex",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg_del/2023/2772/oj/eng"
+    },
+    {
+      "id": "issb-ifrs-s1-s2-issue",
+      "rel": "reference",
+      "resource": "https://www.ifrs.org/news-and-events/news/2023/06/issb-issues-ifrs-s1-ifrs-s2/"
+    },
+    {
+      "id": "ifrs-issb-introduction",
+      "rel": "reference",
+      "resource": "https://www.ifrs.org/sustainability/knowledge-hub/introduction-to-issb-and-ifrs-sustainability-disclosure-standards/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.ifrs.org/sustainability/tcfd/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://ghgprotocol.org/blog/scope-2-market-based-method-update-2025-2026-public-consultation-current-status"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://ghgprotocol.org/standards/scope-3-standard"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/dir/2014/95/oj"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/dir/2022/2464/oj"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.jonesday.com/en/insights/2026/09/rescinded-required-pending-mapping-us-climate-disclosure-rules-in-2026"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.ifrs.org/content/dam/ifrs/meetings/2026/april/ac/ac5-issb-update.pdf"
+    },
+    {
+      "id": "13",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2020/852/oj"
+    },
+    {
+      "id": "14",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2019/2088/oj"
+    },
+    {
+      "id": "15",
+      "rel": "standard",
+      "resource": "https://www.iaasb.org/consultations-projects/issa-5000-adoption-and-implementation"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.europarl.europa.eu/legislative-train/spotlight-Simplification%202024-2029/file-first-omnibus-package-on-sustainability-proposal-amending-csrd-and-csddd"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://skribi.consilium.europa.eu/en/press/press-releases/2026/02/24/council-signs-off-simplification-of-sustainability-reporting-and-due-diligence-requirements-to-boost-eu-competitiveness/"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://oeil.europarl.europa.eu/oeil/en/procedure-document-summary/pdf?id=1890047"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:52026SC0500"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://iasplus.com/content/74d91bcf-d7a0-4d3c-9d4c-92ddb862b36c"
+    },
+    {
+      "id": "21",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202601563"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://finance.ec.europa.eu/news/commission-adopts-revised-sustainability-reporting-standards-reduce-administrative-burdens-eu-2026-07-03_en"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://accountancyeurope.eu/wp-content/uploads/2026/01/260129-Omnibus-explained-CSDDD-factseet.pdf"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://finance.ec.europa.eu/news/commission-welcomes-political-agreement-simplify-transparency-rules-sustainable-financial-products-2026-11-20_en"
+    },
+    {
+      "id": "25",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601119"
+    },
+    {
+      "id": "26",
+      "rel": "standard",
+      "resource": "https://www.ifrs.org/news-and-events/news/2025/12/issb-issues-targeted-amendments-ifrs-s2/"
+    },
+    {
+      "id": "27",
+      "rel": "standard",
+      "resource": "https://www.gov.uk/government/publications/uk-sustainability-reporting-standards-uk-srs-s1-and-uk-srs-s2"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://www.fca.org.uk/publications/policy-statements/ps26-19-aligning-listed-issuers-sustainability-disclosures-international-standards"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://www.learnsignal.com/blog/tcfd-disbanded-what-replaced-it/"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://ghgprotocol.org/sites/default/files/2026-07/S2-ExecutiveSummary-PublicConsultation%20ummaryofFeedback-2026.07.29.pdf"
+    }
+  ]
 }

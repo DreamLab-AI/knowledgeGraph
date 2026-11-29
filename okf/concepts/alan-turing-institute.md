@@ -4,7 +4,7 @@ type: Class
 title: Alan Turing Institute
 resource: urn:ngm:class:alan-turing-institute
 domain: artificial-intelligence
-description: The United Kingdom's national institute for data science and artificial intelligence, founded in 2015 and headquartered in London, convening research across partner universities and applying AI and data science methods to challenges in health, defence, security, and the public sector.
+description: The Alan Turing Institute is the United Kingdom's national institute for data science and artificial intelligence, an independent charity and company limited by guarantee based at the British Library in London. Founded in 2015 as a joint venture between five universities and a research council, and named after the mathematician Alan Turing, it was given an artificial intelligence remit in 2017. Si
 maturity: established
 quality: 0.88
 is-a:
@@ -77,15 +77,14 @@ partOf:
 relatedTo:
   - urn:ngm:class:alan-turing
   - urn:ngm:class:ai-governance
-  - urn:ngm:class:research-institute
   - urn:ngm:class:algorithmic-bias
   - urn:ngm:class:uk-national-ai-strategy
   - urn:ngm:class:responsible-ai
   - urn:ngm:class:explainable-ai
   - urn:ngm:class:algorithmic-fairness
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Alan Turing Institute
 
-The United Kingdom's national institute for data science and artificial intelligence, founded in 2015 and headquartered in London, convening research across partner universities and applying AI and data science methods to challenges in health, defence, security, and the public sector.
+The Alan Turing Institute is the United Kingdom's national institute for data science and artificial intelligence, an independent charity and company limited by guarantee based at the British Library in London. Founded in 2015 as a joint venture between five universities and a research council, and named after the mathematician Alan Turing, it was given an artificial intelligence remit in 2017. Since 2025 it has been steered by government and its main funder towards defence, security and national resilience.

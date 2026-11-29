@@ -14,11 +14,9 @@ hasPart:
   - urn:ngm:class:best-practice
   - urn:ngm:class:implementation-examples
   - urn:ngm:class:design-recommendation
-  - urn:ngm:class:implementation-example
 requires:
   - urn:ngm:class:accessibility-audit-tool
   - urn:ngm:class:user-research
-  - urn:ngm:class:accessibility-audit-tool
 enables:
   - urn:ngm:class:assistive-technology-integration
   - urn:ngm:class:universal-access

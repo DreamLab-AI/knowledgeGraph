@@ -4,7 +4,7 @@ type: Class
 title: Game Theory
 resource: urn:ngm:class:game-theory
 domain: artificial-intelligence
-description: Game theory is the mathematical study of strategic interaction among rational agents, providing formal models for analysing decisions when outcomes depend on the choices of multiple actors with potentially conflicting interests. Founded by von Neumann and Morgenstern (1944) and extended by Nash's equilibrium concept (1950), it encompasses non-cooperative and cooperative game theory, mechanism desi
+description: "Game theory is the mathematical study of strategic interaction, in which the outcome for each decision-maker depends on the choices of the others. It supplies formal models built from players, strategies, information and payoffs, together with solution concepts such as the Nash equilibrium that predict or prescribe behaviour. Developed in economics and mathematics from the 1920s, it now underpins "
 maturity: mature
 quality: 0.72
 is-a:
@@ -39,10 +39,9 @@ relatedTo:
   - urn:ngm:class:agent-based-modelling
   - urn:ngm:class:economics
   - urn:ngm:class:social-choice-theory
-  - urn:ngm:class:economics
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Game Theory
 
-Game theory is the mathematical study of strategic interaction among rational agents, providing formal models for analysing decisions when outcomes depend on the choices of multiple actors with potentially conflicting interests. Founded by von Neumann and Morgenstern (1944) and extended by Nash's equilibrium concept (1950), it encompasses non-cooperative and cooperative game theory, mechanism design, and evolutionary dynamics. Its core solution concepts — Nash equilibrium, dominant strategy equilibrium, subgame-perfect equilibrium, and correlated equilibrium — are applied across economics, computer science, evolutionary biology, AI alignment research, and blockchain protocol design.
+Game theory is the mathematical study of strategic interaction, in which the outcome for each decision-maker depends on the choices of the others. It supplies formal models built from players, strategies, information and payoffs, together with solution concepts such as the Nash equilibrium that predict or prescribe behaviour. Developed in economics and mathematics from the 1920s, it now underpins auction and market design, network and protocol analysis, evolutionary biology and multi-agent machine learning.

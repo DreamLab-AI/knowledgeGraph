@@ -8,7 +8,7 @@ description: A network switch is a hardware device that connects devices within 
 maturity: mature
 quality: 0.62
 is-a:
-  - urn:ngm:class:networking-infrastructure
+  - urn:ngm:class:network-infrastructure
 hasPart:
   - urn:ngm:class:network-interface-card
   - urn:ngm:class:packet-switching
@@ -24,9 +24,9 @@ uses:
   - urn:ngm:class:network-protocol
 supports:
   - urn:ngm:class:network-topology
-  - urn:ngm:class:low-latency-networking
+  - urn:ngm:class:low-latency-network
 partOf:
-  - urn:ngm:class:networking-infrastructure
+  - urn:ngm:class:network-infrastructure
   - urn:ngm:class:data-centre
 relatedTo:
   - urn:ngm:class:software-defined-networking

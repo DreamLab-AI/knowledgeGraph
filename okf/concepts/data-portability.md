@@ -10,7 +10,7 @@ quality: 0.72
 is-a:
   - urn:ngm:class:data-management
 requires:
-  - urn:ngm:class:open-standards
+  - urn:ngm:class:open-standard
   - urn:ngm:class:interoperability
   - urn:ngm:class:data-format
 enables:

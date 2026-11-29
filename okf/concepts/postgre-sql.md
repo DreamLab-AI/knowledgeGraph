@@ -8,7 +8,7 @@ description: PostgreSQL is an open-source, ACID-compliant object-relational data
 maturity: established
 quality: 0.72
 is-a:
-  - urn:ngm:class:database-system
+  - urn:ngm:class:database
 requires:
   - urn:ngm:class:storage-engine
 enables:
@@ -19,7 +19,7 @@ contrastsWith:
   - urn:ngm:class:nosql-database
 bridgesTo:
   - urn:ngm:class:machine-learning
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
 uses:
   - urn:ngm:class:b-tree-index
   - urn:ngm:class:write-ahead-logging

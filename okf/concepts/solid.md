@@ -4,16 +4,16 @@ type: Class
 title: Solid
 resource: urn:ngm:class:solid
 domain: infrastructure
-description: Solid (Social Linked Data) is an open-source, W3C-specification-grounded decentralised web architecture conceived by Sir Tim Berners-Lee at MIT CSAIL (Massachusetts Institute of Technology Computer Science and Artificial Intelligence Laboratory) commercialised through the startup Inrupt and steer...
+description: Solid is a set of specifications from the W3C Solid Community Group that lets applications read and write permissioned data held in user-controlled storage servers called pods, so that data is separated from the applications that use it. It builds on HTTP, Linked Data and RDF, identifies agents with WebIDs, authenticates them with Solid-OIDC, and controls access through mechanisms such as Web Acce
 maturity: established
 quality: 0.52
 is-a:
   - urn:ngm:class:infra-network-and-comms
   - urn:ngm:class:data-sovereignty
-  - urn:ngm:class:decentralized-web
+  - urn:ngm:class:decentralised-web
   - urn:ngm:class:linked-data
   - urn:ngm:class:semantic-web
-  - urn:ngm:class:web-standards
+  - urn:ngm:class:web-standard
   - urn:ngm:class:privacy-by-design
   - urn:ngm:class:decentralised-protocol
 hasPart:
@@ -28,7 +28,6 @@ hasPart:
   - urn:ngm:class:web-access-control
   - urn:ngm:class:web-id
   - urn:ngm:class:web-id-profile
-  - urn:ngm:class:solid-pod
   - urn:ngm:class:solid-protocol-specification
 requires:
   - urn:ngm:class:http
@@ -52,7 +51,7 @@ enables:
   - urn:ngm:class:knowledge-graph
   - urn:ngm:class:privacy-by-design
 dependsOn:
-  - urn:ngm:class:w-3-c-standards
+  - urn:ngm:class:w-3-c-standard
   - urn:ngm:class:semantic-web
   - urn:ngm:class:public-key-infrastructure
   - urn:ngm:class:rest-architecture
@@ -85,21 +84,18 @@ uses:
   - urn:ngm:class:rdf
   - urn:ngm:class:sparql
   - urn:ngm:class:turtle
-  - urn:ngm:class:web-sockets
-  - urn:ngm:class:rest
+  - urn:ngm:class:web-socket
   - urn:ngm:class:dpop-token
+  - urn:ngm:class:sparql-endpoint
 supports:
   - urn:ngm:class:data-portability
   - urn:ngm:class:gdpr-compliance
   - urn:ngm:class:open-data
   - urn:ngm:class:data-management
   - urn:ngm:class:digital-identity
-  - urn:ngm:class:data-management
-  - urn:ngm:class:open-data
   - urn:ngm:class:personal-data-management
   - urn:ngm:class:smart-data-schemes
   - urn:ngm:class:nhs-data-strategy
-  - urn:ngm:class:data-portability
 standardizedBy:
   - urn:ngm:class:ietf
   - urn:ngm:class:open-data-institute
@@ -109,18 +105,17 @@ standardizedBy:
 relatedTo:
   - urn:ngm:class:foaf
   - urn:ngm:class:gdpr
-  - urn:ngm:class:linked-data
   - urn:ngm:class:open-data
   - urn:ngm:class:sh-ex
   - urn:ngm:class:agent-frameworks
   - urn:ngm:class:decentralised-identifier
   - urn:ngm:class:knowledge-graph
-  - urn:ngm:class:semantic-web
   - urn:ngm:class:verifiable-credentials
   - urn:ngm:class:shape-trees
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:personal-data-store
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Solid
 
-Solid (Social Linked Data) is an open-source, W3C-specification-grounded decentralised web architecture conceived by Sir Tim Berners-Lee at MIT CSAIL (Massachusetts Institute of Technology Computer Science and Artificial Intelligence Laboratory) commercialised through the startup Inrupt and steer...
+Solid is a set of specifications from the W3C Solid Community Group that lets applications read and write permissioned data held in user-controlled storage servers called pods, so that data is separated from the applications that use it. It builds on HTTP, Linked Data and RDF, identifies agents with WebIDs, authenticates them with Solid-OIDC, and controls access through mechanisms such as Web Access Control. The Solid Protocol is a Community Group draft, not a W3C Standard.

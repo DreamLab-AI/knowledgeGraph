@@ -36,10 +36,6 @@
         "label": "Forty Recommendations"
       },
       {
-        "id": "urn:ngm:class:fatf-40-recommendations",
-        "label": "Forty Recommendations"
-      },
-      {
         "id": "urn:ngm:class:mutual-evaluation",
         "label": "Mutual Evaluation"
       },
@@ -78,9 +74,22 @@
       {
         "id": "urn:ngm:class:proliferation-financing-controls",
         "label": "Proliferation Financing Controls"
+      },
+      {
+        "id": "urn:ngm:class:compliance",
+        "label": "Compliance"
+      },
+      {
+        "id": "urn:ngm:class:know-your-customer",
+        "label": "Know Your Customer"
       }
     ],
-    "dependsOn": [],
+    "dependsOn": [
+      {
+        "id": "urn:ngm:class:regulatory-framework",
+        "label": "Regulatory Framework"
+      }
+    ],
     "implements": [
       {
         "id": "urn:ngm:class:financial-intelligence-unit",
@@ -89,6 +98,14 @@
       {
         "id": "urn:ngm:class:risk-based-approach",
         "label": "Risk-Based Approach"
+      },
+      {
+        "id": "urn:ngm:class:anti-money-laundering",
+        "label": "Anti-Money Laundering"
+      },
+      {
+        "id": "urn:ngm:class:travel-rule",
+        "label": "Travel Rule"
       }
     ],
     "contrastsWith": [
@@ -105,6 +122,10 @@
       {
         "id": "urn:ngm:class:digital-identity",
         "label": "Digital Identity"
+      },
+      {
+        "id": "urn:ngm:class:governance",
+        "label": "Governance"
       }
     ],
     "uses": [],
@@ -120,12 +141,20 @@
       {
         "id": "urn:ngm:class:financial-crime-prevention",
         "label": "Financial Crime Prevention"
+      },
+      {
+        "id": "urn:ngm:class:financial-regulation",
+        "label": "Financial Regulation"
+      },
+      {
+        "id": "urn:ngm:class:anti-money-laundering",
+        "label": "Anti-Money Laundering"
       }
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:standards-organization",
-        "label": "Standards Organization"
+        "id": "urn:ngm:class:standards-body",
+        "label": "Standards Body"
       },
       {
         "id": "urn:ngm:class:financial-stability-board",
@@ -134,6 +163,10 @@
       {
         "id": "urn:ngm:class:g7",
         "label": "G7"
+      },
+      {
+        "id": "urn:ngm:class:regulatory-framework",
+        "label": "Regulatory Framework"
       }
     ],
     "partOf": [],
@@ -159,8 +192,20 @@
         "label": "Central Bank Digital Currency"
       },
       {
-        "id": "urn:ngm:class:bc-0456-virtual-asset-service-providers",
-        "label": "Virtual Asset Service Provider"
+        "id": "urn:ngm:class:standards-body",
+        "label": "Standards Body"
+      },
+      {
+        "id": "urn:ngm:class:anti-money-laundering",
+        "label": "Anti-Money Laundering"
+      },
+      {
+        "id": "urn:ngm:class:compliance",
+        "label": "Compliance"
+      },
+      {
+        "id": "urn:ngm:class:travel-rule",
+        "label": "Travel Rule"
       }
     ]
   },
@@ -199,6 +244,10 @@
   "inheritedRelations": {
     "hasPart": [
       {
+        "id": "urn:ngm:class:compliance",
+        "label": "Compliance Obligations"
+      },
+      {
         "id": "urn:ngm:class:disclosure-requirements",
         "label": "Disclosure Requirements"
       },
@@ -211,24 +260,20 @@
         "label": "Prudential Regulation"
       },
       {
+        "id": "urn:ngm:class:regulatory-requirements",
+        "label": "Regulatory Requirements"
+      },
+      {
+        "id": "urn:ngm:class:supervisory-authority",
+        "label": "Supervisory Authority"
+      },
+      {
         "id": "urn:ngm:class:ai-regulation",
         "label": "AI Regulation"
       },
       {
         "id": "urn:ngm:class:breach-notification",
         "label": "Breach Notification"
-      },
-      {
-        "id": "urn:ngm:class:data-protection-regulation",
-        "label": "Data Protection Regulation"
-      },
-      {
-        "id": "urn:ngm:class:compliance-framework",
-        "label": "Compliance Framework"
-      },
-      {
-        "id": "urn:ngm:class:gdpr-compliance",
-        "label": "GDPR Compliance"
       }
     ],
     "requires": [
@@ -241,8 +286,16 @@
         "label": "Compliance"
       },
       {
+        "id": "urn:ngm:class:data-governance",
+        "label": "Data Governance"
+      },
+      {
         "id": "urn:ngm:class:licensing",
         "label": "Licensing"
+      },
+      {
+        "id": "urn:ngm:class:risk-assessment",
+        "label": "Risk Assessment"
       },
       {
         "id": "urn:ngm:class:data-protection-officer",
@@ -255,17 +308,13 @@
       {
         "id": "urn:ngm:class:data-centre",
         "label": "Data Center"
-      },
-      {
-        "id": "urn:ngm:class:hardware",
-        "label": "Hardware"
-      },
-      {
-        "id": "urn:ngm:class:operating-system",
-        "label": "Operating System"
       }
     ],
     "enables": [
+      {
+        "id": "urn:ngm:class:accountability",
+        "label": "Accountability"
+      },
       {
         "id": "urn:ngm:class:consumer-protection",
         "label": "Consumer Protection"
@@ -277,10 +326,6 @@
       {
         "id": "urn:ngm:class:market-integrity",
         "label": "Market Integrity"
-      },
-      {
-        "id": "urn:ngm:class:accountability",
-        "label": "Accountability"
       },
       {
         "id": "urn:ngm:class:data-subject-rights",
@@ -305,6 +350,14 @@
         "label": "Legal Jurisdiction"
       },
       {
+        "id": "urn:ngm:class:legal-system",
+        "label": "Legal System"
+      },
+      {
+        "id": "urn:ngm:class:standards",
+        "label": "Standards"
+      },
+      {
         "id": "urn:ngm:class:supervisory-authority",
         "label": "Supervisory Authority"
       },
@@ -315,12 +368,20 @@
     ],
     "implements": [
       {
-        "id": "urn:ngm:class:eu-mi-ca-regulation",
-        "label": "EU MiCA Regulation"
-      },
-      {
         "id": "urn:ngm:class:genius-act",
         "label": "GENIUS Act"
+      },
+      {
+        "id": "urn:ngm:class:international-agreements",
+        "label": "International Agreements"
+      },
+      {
+        "id": "urn:ngm:class:mi-ca",
+        "label": "MiCA"
+      },
+      {
+        "id": "urn:ngm:class:policy",
+        "label": "Policy"
       },
       {
         "id": "urn:ngm:class:privacy-by-design",
@@ -337,6 +398,10 @@
     ],
     "contrastsWith": [
       {
+        "id": "urn:ngm:class:co-regulation",
+        "label": "Co-Regulation"
+      },
+      {
         "id": "urn:ngm:class:regulatory-arbitrage",
         "label": "Regulatory Arbitrage"
       },
@@ -351,12 +416,24 @@
     ],
     "bridgesTo": [
       {
+        "id": "urn:ngm:class:ai-governance",
+        "label": "AI Governance"
+      },
+      {
         "id": "urn:ngm:class:central-bank-digital-currency",
         "label": "Central Bank Digital Currency"
       },
       {
+        "id": "urn:ngm:class:data-protection",
+        "label": "Data Protection"
+      },
+      {
         "id": "urn:ngm:class:decentralised-finance",
         "label": "Decentralised Finance"
+      },
+      {
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       },
       {
         "id": "urn:ngm:class:ai-ethics",
@@ -367,23 +444,25 @@
         "label": "Cybersecurity Policy"
       },
       {
-        "id": "urn:ngm:class:smart-contract",
-        "label": "Smart Contract"
-      },
-      {
         "id": "urn:ngm:class:data",
         "label": "Data"
-      },
+      }
+    ],
+    "uses": [
       {
-        "id": "urn:ngm:class:governance",
-        "label": "Governance"
-      },
-      {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
+      {
+        "id": "urn:ngm:class:interoperability",
+        "label": "Interoperability"
+      },
+      {
+        "id": "urn:ngm:class:trust",
+        "label": "Trust"
+      },
       {
         "id": "urn:ngm:class:data-governance",
         "label": "Data Governance"
@@ -411,12 +490,16 @@
         "label": "Bank for International Settlements"
       },
       {
-        "id": "urn:ngm:class:financial-action-task-force",
-        "label": "Financial Action Task Force"
-      },
-      {
         "id": "urn:ngm:class:international-organization-of-securities-commissions",
         "label": "International Organization of Securities Commissions"
+      },
+      {
+        "id": "urn:ngm:class:iso-standards",
+        "label": "Iso Standards"
+      },
+      {
+        "id": "urn:ngm:class:oecd-guidelines",
+        "label": "OECD Guidelines"
       },
       {
         "id": "urn:ngm:class:eu-ai-act",
@@ -431,11 +514,25 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
+      }
+    ],
+    "partOf": [
+      {
+        "id": "urn:ngm:class:governance",
+        "label": "Governance"
+      },
+      {
+        "id": "urn:ngm:class:policy-infrastructure",
+        "label": "Policy Infrastructure"
       }
     ],
     "relatedTo": [
+      {
+        "id": "urn:ngm:class:audit",
+        "label": "Audit"
+      },
       {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
@@ -445,28 +542,24 @@
         "label": "Cryptoasset"
       },
       {
+        "id": "urn:ngm:class:regulation",
+        "label": "Regulation"
+      },
+      {
+        "id": "urn:ngm:class:risk-management",
+        "label": "Risk Management"
+      },
+      {
         "id": "urn:ngm:class:stablecoin",
         "label": "Stablecoin"
       },
       {
+        "id": "urn:ngm:class:transparency",
+        "label": "Transparency"
+      },
+      {
         "id": "urn:ngm:class:audit-trail",
         "label": "Audit Trail"
-      },
-      {
-        "id": "urn:ngm:class:consent-management",
-        "label": "Consent Management"
-      },
-      {
-        "id": "urn:ngm:class:compliance-monitoring",
-        "label": "Compliance Monitoring"
-      },
-      {
-        "id": "urn:ngm:class:data-governance",
-        "label": "Data Governance"
-      },
-      {
-        "id": "urn:ngm:class:software-engineering",
-        "label": "Software Engineering"
       }
     ]
   },
@@ -515,6 +608,10 @@
     {
       "slug": "securities-regulation",
       "label": "Securities Regulation"
+    },
+    {
+      "slug": "travel-rule",
+      "label": "Travel Rule"
     },
     {
       "slug": "us-regulatory-framework",

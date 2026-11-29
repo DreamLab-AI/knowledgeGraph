@@ -253,10 +253,6 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
       },
@@ -326,6 +322,10 @@
       "label": "Accuracy"
     },
     {
+      "slug": "bertscore",
+      "label": "BERTScore"
+    },
+    {
       "slug": "backlash",
       "label": "Backlash"
     },
@@ -338,16 +338,36 @@
       "label": "F1 Score"
     },
     {
+      "slug": "logistic-regression",
+      "label": "Logistic Regression"
+    },
+    {
+      "slug": "measurement-instrument",
+      "label": "Measurement Instrument"
+    },
+    {
       "slug": "model-performance",
       "label": "Model Performance"
+    },
+    {
+      "slug": "multi-label-classification",
+      "label": "Multi-Label Classification"
     },
     {
       "slug": "precision-recall-curve",
       "label": "Precision-Recall Curve"
     },
     {
+      "slug": "rouge",
+      "label": "ROUGE"
+    },
+    {
       "slug": "recall",
       "label": "Recall"
+    },
+    {
+      "slug": "spam-filtering",
+      "label": "Spam Filtering"
     },
     {
       "slug": "specificity",

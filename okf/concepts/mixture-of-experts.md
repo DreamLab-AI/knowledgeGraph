@@ -4,7 +4,7 @@ type: Class
 title: Mixture of Experts
 resource: urn:ngm:class:mixture-of-experts
 domain: machine-learning
-description: A sparse neural network architecture in which a learned router (gating network) dispatches each input — in modern transformers, each token at each MoE layer — to a small subset of many parallel expert sub-networks, so that total parameter count can grow enormously while per-token computation stays roughly constant; introduced by Jacobs and Jordan in 1991 and revived at scale by Shazeer's sparsely-
+description: Mixture of Experts (MoE) is a neural network architecture built on conditional computation. A learned router, or gating network, sends each input to a small subset of many parallel expert sub-networks and combines their outputs. In modern transformers the experts replace the dense feed-forward block, so total parameter count can grow far beyond the number of parameters used per token. The design d
 maturity: established
 quality: 0.8
 is-a:
@@ -24,7 +24,7 @@ contrastsWith:
   - urn:ngm:class:monolithic-ai
   - urn:ngm:class:deep-learning
 bridgesTo:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
 uses:
   - urn:ngm:class:transformer-architecture
   - urn:ngm:class:attention-mechanism
@@ -33,12 +33,12 @@ partOf:
 relatedTo:
   - urn:ngm:class:transformer-architecture
   - urn:ngm:class:ensemble-methods
-  - urn:ngm:class:attention-mechanisms
-  - urn:ngm:class:transformer
+  - urn:ngm:class:attention-mechanism
+  - urn:ngm:class:transformer-architecture
   - urn:ngm:class:federated-learning
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:lcr-swarm/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Mixture of Experts
 
-A sparse neural network architecture in which a learned router (gating network) dispatches each input — in modern transformers, each token at each MoE layer — to a small subset of many parallel expert sub-networks, so that total parameter count can grow enormously while per-token computation stays roughly constant; introduced by Jacobs and Jordan in 1991 and revived at scale by Shazeer's sparsely-gated MoE and the Switch Transformer, it underpins frontier models such as Mixtral and DeepSeek-V3.
+Mixture of Experts (MoE) is a neural network architecture built on conditional computation. A learned router, or gating network, sends each input to a small subset of many parallel expert sub-networks and combines their outputs. In modern transformers the experts replace the dense feed-forward block, so total parameter count can grow far beyond the number of parameters used per token. The design dates from 1991 and now underlies most frontier-scale language models.

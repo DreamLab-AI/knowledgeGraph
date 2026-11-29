@@ -28,8 +28,8 @@
   "relationships": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:audit-log",
-        "label": "Audit Log"
+        "id": "urn:ngm:class:audit-logging",
+        "label": "Audit Logging"
       },
       {
         "id": "urn:ngm:class:alerting",
@@ -89,8 +89,8 @@
         "label": "Telemetry"
       },
       {
-        "id": "urn:ngm:class:security-information-and-event-management",
-        "label": "Security Information and Event Management"
+        "id": "urn:ngm:class:siem",
+        "label": "SIEM"
       },
       {
         "id": "urn:ngm:class:siem",
@@ -143,16 +143,8 @@
   "inheritedRelations": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:audit-logging",
-        "label": "Logging"
-      },
-      {
         "id": "urn:ngm:class:distributed-tracing",
         "label": "Distributed Tracing"
-      },
-      {
-        "id": "urn:ngm:class:logging",
-        "label": "Logging"
       },
       {
         "id": "urn:ngm:class:metrics",
@@ -173,6 +165,14 @@
       {
         "id": "urn:ngm:class:reliability-block-diagram",
         "label": "Reliability Block Diagram"
+      },
+      {
+        "id": "urn:ngm:class:interface-management",
+        "label": "Interface Management"
+      },
+      {
+        "id": "urn:ngm:class:requirements-engineering",
+        "label": "Requirements Engineering"
       }
     ],
     "requires": [
@@ -239,14 +239,14 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:system-of-systems",
-        "label": "System of Systems"
+        "id": "urn:ngm:class:infrastructure",
+        "label": "Infrastructure"
       }
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:microservices",
@@ -357,8 +357,8 @@
         "label": "Weibull Analysis"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:formal-methods",

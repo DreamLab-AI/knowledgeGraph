@@ -21,7 +21,7 @@ dependsOn:
   - urn:ngm:class:transport-infrastructure
   - urn:ngm:class:broadband-connectivity
 bridgesTo:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:knowledge-graph
   - urn:ngm:class:ai-cluster
 supports:

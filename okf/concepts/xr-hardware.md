@@ -4,7 +4,7 @@ type: Class
 title: XR Hardware
 resource: urn:ngm:class:xr-hardware
 domain: spatial-computing
-description: "XR Hardware comprises the physical computing and sensing devices — including head-mounted displays, spatial computing headsets, hand-tracking controllers, haptic peripherals, and body-worn sensors — that enable augmented, mixed, and virtual reality experiences across the extended reality spectrum. These devices integrate high-resolution micro-display optics, inertial measurement units, inside-out "
+description: "XR hardware is the physical equipment that delivers augmented, virtual and mixed reality: head-worn displays and glasses, together with the cameras, inertial sensors, eye and hand trackers, processors, audio and wireless links that let them place digital content in a user's surroundings. Devices range from tethered and standalone headsets to video passthrough computers and lightweight display or d"
 maturity: emerging
 quality: 0.72
 is-a:
@@ -32,13 +32,11 @@ contrastsWith:
 bridgesTo:
   - urn:ngm:class:edge-inference
   - urn:ngm:class:digital-twin
-  - urn:ngm:class:edge-inference
 uses:
   - urn:ngm:class:spatial-computing
   - urn:ngm:class:inside-out-tracking
   - urn:ngm:class:simultaneous-localisation-and-mapping
   - urn:ngm:class:neural-processing-unit
-  - urn:ngm:class:spatial-computing-paradigm
 supports:
   - urn:ngm:class:spatial-audio
   - urn:ngm:class:hand-tracking
@@ -47,12 +45,11 @@ standardizedBy:
   - urn:ngm:class:open-xr
   - urn:ngm:class:khronos-group
 relatedTo:
-  - urn:ngm:class:sc-display-and-rendering
   - urn:ngm:class:wearable-computing
   - urn:ngm:class:human-computer-interaction
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:12:19Z"}
 ---
 
 # XR Hardware
 
-XR Hardware comprises the physical computing and sensing devices — including head-mounted displays, spatial computing headsets, hand-tracking controllers, haptic peripherals, and body-worn sensors — that enable augmented, mixed, and virtual reality experiences across the extended reality spectrum. These devices integrate high-resolution micro-display optics, inertial measurement units, inside-out positional tracking cameras, and wireless connectivity stacks to deliver low-latency immersive spatial content. Modern XR hardware increasingly embeds dedicated neural processing units for on-device spatial AI inference, eye-tracking modules for foveated rendering, and environmental depth sensors for real-time world reconstruction. The category spans standalone untethered headsets, tethered PC-class systems, and lightweight optical see-through spectacles optimised for always-on wearability.
+XR hardware is the physical equipment that delivers augmented, virtual and mixed reality: head-worn displays and glasses, together with the cameras, inertial sensors, eye and hand trackers, processors, audio and wireless links that let them place digital content in a user's surroundings. Devices range from tethered and standalone headsets to video passthrough computers and lightweight display or display-less smart glasses, and they run on shared runtimes such as OpenXR.

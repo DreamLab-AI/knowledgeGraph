@@ -12,19 +12,15 @@ is-a:
 hasPart:
   - urn:ngm:class:liquidity
   - urn:ngm:class:constant-product-formula
-  - urn:ngm:class:constant-product-formula
   - urn:ngm:class:reserve-pool
   - urn:ngm:class:supply-function
-  - urn:ngm:class:liquidity
 requires:
   - urn:ngm:class:price-oracle
   - urn:ngm:class:reserve-asset
   - urn:ngm:class:smart-contract
-  - urn:ngm:class:reserve-asset
 enables:
   - urn:ngm:class:liquidity
   - urn:ngm:class:decentralised-exchange
-  - urn:ngm:class:liquidity
   - urn:ngm:class:predictable-pricing
   - urn:ngm:class:automated-trading
 dependsOn:

@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Gold (chemical symbol Au, atomic number 79, ISO currency code XAU) is a dense, corrosion-resistant transition metal that has served as the pre-eminent monetary commodity for at least years and \u20132026 occupies a unique dual role as both the world's third-largest reserve asset by value (approximatel...",
+  "definition": "Gold (symbol Au, atomic number 79) is a dense, corrosion-resistant metallic element that has served for millennia as money, jewellery and a store of value. It is traded as a commodity under the ISO 4217 code XAU, held in bullion form by central banks, funds and individuals, and used in electronics. It is also the reference asset for tokenised, blockchain-based claims on vaulted bullion, and is the usual benchmark against which Bitcoin's \"digital gold\" claim is judged.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:bc-token-and-asset",
@@ -176,10 +176,6 @@
         "label": "ICE LBMA Gold Price Benchmark"
       },
       {
-        "id": "urn:ngm:class:iso-4217",
-        "label": "ISO 4217 XAU Currency Code"
-      },
-      {
         "id": "urn:ngm:class:comex-futures-contract-standard",
         "label": "COMEX Futures Contract Standard"
       }
@@ -231,10 +227,6 @@
       {
         "id": "urn:ngm:class:smart-contract",
         "label": "Smart Contract"
-      },
-      {
-        "id": "urn:ngm:class:stellar",
-        "label": "Stellar Network"
       }
     ],
     "supports": [
@@ -251,8 +243,8 @@
         "label": "Central Bank Digital Currency"
       },
       {
-        "id": "urn:ngm:class:decentralized-finance-de-fi",
-        "label": "Decentralized Finance (DeFi)"
+        "id": "urn:ngm:class:decentralised-finance",
+        "label": "Decentralised Finance"
       },
       {
         "id": "urn:ngm:class:smart-contract",
@@ -275,10 +267,6 @@
       {
         "id": "urn:ngm:class:lbma-good-delivery-rules",
         "label": "LBMA Good Delivery Rules"
-      },
-      {
-        "id": "urn:ngm:class:basel-iii",
-        "label": "BIS Basel III CRE20"
       },
       {
         "id": "urn:ngm:class:comex-contract-specifications",
@@ -320,12 +308,8 @@
         "label": "Central Bank Digital Currency"
       },
       {
-        "id": "urn:ngm:class:decentralized-finance-de-fi",
-        "label": "Decentralized Finance (DeFi)"
-      },
-      {
-        "id": "urn:ngm:class:digital-asset",
-        "label": "Digital Asset"
+        "id": "urn:ngm:class:decentralised-finance",
+        "label": "Decentralised Finance"
       },
       {
         "id": "urn:ngm:class:stablecoin",
@@ -334,6 +318,10 @@
       {
         "id": "urn:ngm:class:oecd-due-diligence-guidance",
         "label": "OECD Due Diligence Guidance"
+      },
+      {
+        "id": "urn:ngm:class:bitcoin",
+        "label": "Bitcoin"
       }
     ]
   },
@@ -369,24 +357,54 @@
       "slug": "crypto-token"
     },
     {
-      "id": "urn:ngm:class:blockchain-technology",
-      "label": "Blockchain Technology",
-      "slug": "blockchain-technology"
+      "id": "urn:ngm:class:distributed-ledger",
+      "label": "Distributed Ledger",
+      "slug": "distributed-ledger"
     },
     {
-      "id": "urn:ngm:class:distributed-ledger-technology",
-      "label": "Distributed Ledger Technology",
-      "slug": "distributed-ledger-technology"
+      "id": "urn:ngm:class:append-only-log",
+      "label": "Append-Only Log",
+      "slug": "append-only-log"
     },
     {
-      "id": "urn:ngm:class:distributed-systems",
-      "label": "Distributed Systems",
-      "slug": "distributed-systems"
+      "id": "urn:ngm:class:data-structure",
+      "label": "Data Structure",
+      "slug": "data-structure"
     },
     {
-      "id": "urn:ngm:class:digital-infrastructure",
-      "label": "Digital Infrastructure",
-      "slug": "digital-infrastructure"
+      "id": "urn:ngm:class:distributed-system",
+      "label": "Distributed System",
+      "slug": "distributed-system"
+    },
+    {
+      "id": "urn:ngm:class:multi-party-database",
+      "label": "Multi-Party Database",
+      "slug": "multi-party-database"
+    },
+    {
+      "id": "urn:ngm:class:network-component",
+      "label": "Network Component",
+      "slug": "network-component"
+    },
+    {
+      "id": "urn:ngm:class:state-machine-replication",
+      "label": "State Machine Replication",
+      "slug": "state-machine-replication"
+    },
+    {
+      "id": "urn:ngm:class:bc-network-component",
+      "label": "Network Component (Blockchain)",
+      "slug": "bc-network-component"
+    },
+    {
+      "id": "urn:ngm:class:dc-protocol-and-infra",
+      "label": "Protocol and Infrastructure",
+      "slug": "dc-protocol-and-infra"
+    },
+    {
+      "id": "urn:ngm:class:distributed-computing",
+      "label": "Distributed Computing",
+      "slug": "distributed-computing"
     },
     {
       "id": "urn:ngm:class:infra-computing-and-cloud",
@@ -394,14 +412,64 @@
       "slug": "infra-computing-and-cloud"
     },
     {
+      "id": "urn:ngm:class:network-architecture",
+      "label": "Network Architecture",
+      "slug": "network-architecture"
+    },
+    {
+      "id": "urn:ngm:class:software-engineering",
+      "label": "Software Engineering",
+      "slug": "software-engineering"
+    },
+    {
+      "id": "urn:ngm:class:ai-model-architecture",
+      "label": "AI Model Architecture",
+      "slug": "ai-model-architecture"
+    },
+    {
       "id": "urn:ngm:class:cat-ai-infrastructure",
       "label": "AI Infrastructure (Artificial Intelligence)",
       "slug": "cat-ai-infrastructure"
     },
     {
+      "id": "urn:ngm:class:computer-science",
+      "label": "Computer Science",
+      "slug": "computer-science"
+    },
+    {
+      "id": "urn:ngm:class:concurrent-computing",
+      "label": "Concurrent Computing",
+      "slug": "concurrent-computing"
+    },
+    {
+      "id": "urn:ngm:class:coordination-systems",
+      "label": "Coordination Systems",
+      "slug": "coordination-systems"
+    },
+    {
+      "id": "urn:ngm:class:distributed-collaboration",
+      "label": "Distributed Collaboration",
+      "slug": "distributed-collaboration"
+    },
+    {
+      "id": "urn:ngm:class:infra-network-and-comms",
+      "label": "Network and Communication",
+      "slug": "infra-network-and-comms"
+    },
+    {
+      "id": "urn:ngm:class:infra-software-engineering",
+      "label": "Software Engineering (Infrastructure)",
+      "slug": "infra-software-engineering"
+    },
+    {
       "id": "urn:ngm:class:infrastructure",
       "label": "Infrastructure",
       "slug": "infrastructure"
+    },
+    {
+      "id": "urn:ngm:class:networked-systems",
+      "label": "Networked Systems",
+      "slug": "networked-systems"
     },
     {
       "id": "urn:ngm:class:ai-research-area",
@@ -467,6 +535,10 @@
         "label": "Smart Contract"
       },
       {
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
+      },
+      {
         "id": "urn:ngm:class:cryptographic-hash-function",
         "label": "Cryptographic Hash Function"
       },
@@ -475,12 +547,8 @@
         "label": "Distributed Consensus"
       },
       {
-        "id": "urn:ngm:class:peer-to-peer-network",
-        "label": "Peer-to-Peer Network"
-      },
-      {
-        "id": "urn:ngm:class:incentive-compatibility",
-        "label": "Incentive Compatibility"
+        "id": "urn:ngm:class:immutability",
+        "label": "Immutability"
       }
     ],
     "enables": [
@@ -505,16 +573,16 @@
         "label": "Stablecoin"
       },
       {
+        "id": "urn:ngm:class:blockchain-provenance",
+        "label": "Blockchain Provenance"
+      },
+      {
         "id": "urn:ngm:class:cryptocurrency",
         "label": "Cryptocurrency"
       },
       {
-        "id": "urn:ngm:class:digital-asset",
-        "label": "Digital Asset"
-      },
-      {
-        "id": "urn:ngm:class:supply-chain-transparency",
-        "label": "Supply Chain Transparency"
+        "id": "urn:ngm:class:decentralised-autonomous-organisation",
+        "label": "Decentralised Autonomous Organisation"
       }
     ],
     "dependsOn": [
@@ -535,20 +603,20 @@
         "label": "Smart Contract"
       },
       {
-        "id": "urn:ngm:class:ledger",
-        "label": "Decentralized Ledger"
+        "id": "urn:ngm:class:blockchain-network",
+        "label": "Blockchain Network"
       },
       {
-        "id": "urn:ngm:class:monetary-policy",
-        "label": "Monetary Policy"
+        "id": "urn:ngm:class:central-bank-policy",
+        "label": "Central Bank Policy"
       },
       {
-        "id": "urn:ngm:class:peg-mechanism",
-        "label": "Peg Mechanism"
+        "id": "urn:ngm:class:custodian",
+        "label": "Custodian"
       },
       {
-        "id": "urn:ngm:class:reserve-asset",
-        "label": "Reserve Asset"
+        "id": "urn:ngm:class:interest-rate-environment",
+        "label": "Interest Rate Environment"
       }
     ],
     "implements": [
@@ -561,28 +629,28 @@
         "label": "Mechanism Design"
       },
       {
+        "id": "urn:ngm:class:algorithmic-stabilisation",
+        "label": "Algorithmic Stabilisation"
+      },
+      {
+        "id": "urn:ngm:class:dollar-peg-mechanism",
+        "label": "Dollar Peg Mechanism"
+      },
+      {
         "id": "urn:ngm:class:fiat-backed-token",
         "label": "Fiat-Backed Token"
       },
       {
-        "id": "urn:ngm:class:byzantine-fault-tolerance",
-        "label": "Byzantine Fault Tolerance"
+        "id": "urn:ngm:class:fractional-reserve-model",
+        "label": "Fractional Reserve Model"
       },
       {
-        "id": "urn:ngm:class:immutability",
-        "label": "Immutability"
+        "id": "urn:ngm:class:over-collateralisation",
+        "label": "Overcollateralisation"
       },
       {
-        "id": "urn:ngm:class:cap-theorem",
-        "label": "CAP Theorem"
-      },
-      {
-        "id": "urn:ngm:class:eventual-consistency",
-        "label": "Eventual Consistency"
-      },
-      {
-        "id": "urn:ngm:class:containerisation",
-        "label": "Containerisation"
+        "id": "urn:ngm:class:real-world-asset-tokenisation",
+        "label": "Real-World Asset Tokenisation"
       }
     ],
     "contrastsWith": [
@@ -603,20 +671,20 @@
         "label": "Traditional Financial System"
       },
       {
-        "id": "urn:ngm:class:payment-system",
-        "label": "Traditional Payment System"
+        "id": "urn:ngm:class:bitcoin-proof-of-work-protocol-as-money",
+        "label": "Bitcoin As Money"
       },
       {
-        "id": "urn:ngm:class:centralised-computing",
-        "label": "Centralised Computing"
+        "id": "urn:ngm:class:commercial-bank-money",
+        "label": "Commercial Bank Money"
       },
       {
-        "id": "urn:ngm:class:monolithic-architecture",
-        "label": "Monolithic Architecture"
+        "id": "urn:ngm:class:deflationary-token",
+        "label": "Deflationary Token"
       },
       {
-        "id": "urn:ngm:class:application-layer",
-        "label": "Application Layer"
+        "id": "urn:ngm:class:inflationary-token",
+        "label": "Inflationary Token"
       }
     ],
     "bridgesTo": [
@@ -637,20 +705,20 @@
         "label": "Monetary Policy"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:ai-energy-optimisation",
         "label": "AI Energy Optimisation"
       },
       {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
+        "id": "urn:ngm:class:digital-identity",
+        "label": "Digital Identity"
       },
       {
-        "id": "urn:ngm:class:telecollaboration",
-        "label": "Telecollaboration"
+        "id": "urn:ngm:class:digital-twin",
+        "label": "Digital Twin"
       }
     ],
     "uses": [
@@ -667,24 +735,24 @@
         "label": "Token Standard"
       },
       {
-        "id": "urn:ngm:class:automated-market-maker",
-        "label": "Automated Market Maker"
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
       },
       {
-        "id": "urn:ngm:class:staking-reward",
-        "label": "Staking Reward"
+        "id": "urn:ngm:class:cryptographic-hash",
+        "label": "Cryptographic Hash"
       },
       {
-        "id": "urn:ngm:class:over-collateralisation",
-        "label": "Overcollateralization"
+        "id": "urn:ngm:class:digital-signature",
+        "label": "Digital Signature"
       },
       {
-        "id": "urn:ngm:class:proof-of-reserve",
-        "label": "Proof of Reserve"
+        "id": "urn:ngm:class:merkle-tree",
+        "label": "Merkle Tree"
       },
       {
-        "id": "urn:ngm:class:cryptographic-commitment",
-        "label": "Cryptographic Commitment"
+        "id": "urn:ngm:class:peer-to-peer-network",
+        "label": "Peer-to-Peer Network"
       }
     ],
     "supports": [
@@ -697,28 +765,28 @@
         "label": "Network Security"
       },
       {
+        "id": "urn:ngm:class:decentralised-exchange",
+        "label": "Decentralised Exchange"
+      },
+      {
+        "id": "urn:ngm:class:emerging-market-finance",
+        "label": "Emerging Market Finance"
+      },
+      {
         "id": "urn:ngm:class:liquidity-provision",
         "label": "Liquidity Provision"
+      },
+      {
+        "id": "urn:ngm:class:metaverse-payments",
+        "label": "Metaverse Payments"
       },
       {
         "id": "urn:ngm:class:payment-settlement",
         "label": "Payment Settlement"
       },
       {
-        "id": "urn:ngm:class:edge-computing",
-        "label": "Edge Computing"
-      },
-      {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
-      },
-      {
-        "id": "urn:ngm:class:stream-processing",
-        "label": "Stream Processing"
-      },
-      {
-        "id": "urn:ngm:class:artificial-intelligence",
-        "label": "Artificial Intelligence"
+        "id": "urn:ngm:class:remittances",
+        "label": "Remittances"
       }
     ],
     "standardizedBy": [
@@ -731,28 +799,28 @@
         "label": "ERC-721"
       },
       {
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
+      },
+      {
+        "id": "urn:ngm:class:fasb-asc-350-60",
+        "label": "FASB ASC 350-60"
+      },
+      {
+        "id": "urn:ngm:class:genius-act",
+        "label": "GENIUS Act 2025"
+      },
+      {
         "id": "urn:ngm:class:iso-24165",
         "label": "ISO 24165"
       },
       {
+        "id": "urn:ngm:class:mi-ca",
+        "label": "MiCA"
+      },
+      {
         "id": "urn:ngm:class:regulatory-framework",
         "label": "FSB Regulatory Framework"
-      },
-      {
-        "id": "urn:ngm:class:ieee-blockchain-initiative",
-        "label": "IEEE Blockchain Initiative"
-      },
-      {
-        "id": "urn:ngm:class:iso-tc-307",
-        "label": "ISO TC 307"
-      },
-      {
-        "id": "urn:ngm:class:cloud-native-computing-foundation",
-        "label": "Cloud Native Computing Foundation"
-      },
-      {
-        "id": "urn:ngm:class:ieee",
-        "label": "IEEE"
       }
     ],
     "partOf": [
@@ -777,11 +845,23 @@
         "label": "Blockchain Network"
       },
       {
-        "id": "urn:ngm:class:tokenization-system",
-        "label": "Tokenization System"
+        "id": "urn:ngm:class:tokenization",
+        "label": "Tokenization"
+      },
+      {
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
+      },
+      {
+        "id": "urn:ngm:class:computer-science",
+        "label": "Computer Science"
       }
     ],
     "relatedTo": [
+      {
+        "id": "urn:ngm:class:digital-asset",
+        "label": "Digital Asset"
+      },
       {
         "id": "urn:ngm:class:erc-20",
         "label": "ERC-20"
@@ -807,12 +887,8 @@
         "label": "Tokenomics"
       },
       {
-        "id": "urn:ngm:class:gas-mechanism",
-        "label": "Gas Mechanism"
-      },
-      {
-        "id": "urn:ngm:class:proof-of-stake",
-        "label": "Proof of Stake"
+        "id": "urn:ngm:class:blockchain-interoperability",
+        "label": "Blockchain Interoperability"
       }
     ]
   },
@@ -1108,5 +1184,127 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.federalreservehistory.org/essays/gold-convertibility-ends"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.federalreservehistory.org/essays/smithsonian-agreement"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://www.lbma.org.uk/publications/good-delivery-rules/technical-specifications"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.govinfo.gov/content/pkg/FR-2017-09-15/html/2017-19585.htm"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.sec.gov/Archives/edgar/data/1222333/000143774925036305/gld20250930_10k.htm"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-full-year-2025/supply"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://www.lbma.org.uk/articles/lbma-launches-responsible-gold-guidance-version-9"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.unep.org/globalmercurypartnership/what-we-do/artisanal-and-small-scale-gold-mining-asgm"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-full-year-2025"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.gold.org/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-full-year-2025/central-banks"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.gold.org/news-and-events/press-releases/central-bank-buying-and-etf-inflows-support-gold-demand-q3"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://businesstats.com/gold-reserves-by-country/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/10"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.gold.org/goldhub/gold-focus/2025/06/you-asked-we-answered-does-gold-qualify-hqla-under-basel-iii"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://governancedocs.com/basel-iii-gold/"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.paxos.com/assets/paxg"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://castlelabs.io/research/glossary/tokenized-gold"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://gov.ethenafoundation.com/t/proposal-expand-usde-backing-with-tokenized-gold-paxg-xaut/779"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.rbz.co.zw/documents/press/2024/April/Questions_on_the_Structured_Currency_APRIL_2024.pdf"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1540-6288.2010.00244.x"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://www.nber.org/papers/w18706"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://www.reuters.com/world/china/global-gold-demand-hits-record-high-2025-wgc-says-2026-01-29/"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://247wallst.com/investing/2026/11/25/gold-is-having-its-worst-november-since-at-least-2000/"
+    }
+  ]
 }

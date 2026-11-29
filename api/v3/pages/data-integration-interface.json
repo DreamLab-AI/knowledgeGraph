@@ -20,10 +20,6 @@
     {
       "id": "urn:ngm:class:data-management",
       "label": "Data Management"
-    },
-    {
-      "id": "urn:ngm:class:data-management",
-      "label": "Data Management"
     }
   ],
   "entityType": "Class",
@@ -74,10 +70,6 @@
       {
         "id": "urn:ngm:class:cross-platform-data-exchange",
         "label": "Cross-Platform Data Exchange"
-      },
-      {
-        "id": "urn:ngm:class:real-time-synchronisation",
-        "label": "Real-Time Synchronization"
       }
     ],
     "dependsOn": [
@@ -243,8 +235,8 @@
         "label": "Distributed Collaboration"
       },
       {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
       }
     ],
     "contrastsWith": [
@@ -291,6 +283,12 @@
         "label": "Robotics"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:ai-infrastructure",
@@ -331,8 +329,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [

@@ -4,18 +4,18 @@
   "slug": "affective-computing-system",
   "public": true,
   "classIri": "urn:ngm:class:affective-computing-system",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "An Affective Computing System is a computational architecture that can recognise, interpret, simulate, or respond to human emotional and affective states through the integration of multimodal physiological and behavioural signals with machine learning models. Such systems aim to make human-computer interaction more natural and context-sensitive by treating emotion as a first-class computational variable.",
+  "definition": "An affective computing system is a computational system that senses signals associated with human emotion, such as facial movement, voice, language, physiology and behaviour, infers an affective state from them, and adapts its own behaviour or reports the inference. It is the engineered realisation of the field of affective computing, combining signal processing, machine learning and models of emotion, and it is now constrained as much by scientific validity and regulation as by technical capability.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:affective-computing",
@@ -58,6 +58,10 @@
       {
         "id": "urn:ngm:class:emotional-analytics-engine",
         "label": "Emotional Analytics Engine"
+      },
+      {
+        "id": "urn:ngm:class:sensor-fusion-layer",
+        "label": "Sensor Fusion Layer"
       }
     ],
     "requires": [
@@ -74,12 +78,12 @@
         "label": "Machine Learning"
       },
       {
-        "id": "urn:ngm:class:annotated-dataset",
-        "label": "Annotated Dataset"
-      },
-      {
         "id": "urn:ngm:class:sensor-fusion",
         "label": "Sensor Fusion"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-pipeline",
+        "label": "Machine Learning Pipeline"
       }
     ],
     "enables": [
@@ -126,7 +130,12 @@
         "label": "Physiological Signal Processing"
       }
     ],
-    "implements": [],
+    "implements": [
+      {
+        "id": "urn:ngm:class:facial-action-coding-system",
+        "label": "Facial Action Coding System"
+      }
+    ],
     "contrastsWith": [
       {
         "id": "urn:ngm:class:rational-agent",
@@ -177,8 +186,8 @@
         "label": "Deep Learning"
       },
       {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       },
       {
         "id": "urn:ngm:class:physiological-signal-processing",
@@ -348,11 +357,6 @@
       "slug": "ai-technique"
     },
     {
-      "id": "urn:ngm:class:complex-systems-science",
-      "label": "Complex Systems Science",
-      "slug": "complex-systems-science"
-    },
-    {
       "id": "urn:ngm:class:complexity-science",
       "label": "Complexity Science",
       "slug": "complexity-science"
@@ -488,11 +492,6 @@
       "slug": "pre-trained-model"
     },
     {
-      "id": "urn:ngm:class:machine-learning-discipline-models",
-      "label": "Machine Learning Models",
-      "slug": "machine-learning-discipline-models"
-    },
-    {
       "id": "urn:ngm:class:model",
       "label": "Model",
       "slug": "model"
@@ -505,7 +504,7 @@
         "label": "Biometric Sensing"
       },
       {
-        "id": "urn:ngm:class:multimodal-ai-architecture",
+        "id": "urn:ngm:class:multimodal-ai-architecture-ai",
         "label": "Multimodal Fusion"
       },
       {
@@ -759,16 +758,16 @@
         "label": "Bayesian Inference"
       },
       {
+        "id": "urn:ngm:class:embedding",
+        "label": "Embedding"
+      },
+      {
         "id": "urn:ngm:class:production-system",
         "label": "Production System"
       },
       {
         "id": "urn:ngm:class:semantic-network",
         "label": "Semantic Network"
-      },
-      {
-        "id": "urn:ngm:class:spreading-activation",
-        "label": "Spreading Activation"
       }
     ],
     "supports": [
@@ -849,16 +848,20 @@
         "label": "Artificial Intelligence"
       },
       {
-        "id": "urn:ngm:class:complex-systems-science",
-        "label": "Complex Systems Science"
-      },
-      {
         "id": "urn:ngm:class:complexity-science",
         "label": "Complexity Science"
       },
       {
+        "id": "urn:ngm:class:computational-intelligence",
+        "label": "Computational Intelligence"
+      },
+      {
         "id": "urn:ngm:class:computational-social-science",
         "label": "Computational Social Science"
+      },
+      {
+        "id": "urn:ngm:class:simulation",
+        "label": "Simulation"
       },
       {
         "id": "urn:ngm:class:machine-learning",
@@ -867,10 +870,6 @@
       {
         "id": "urn:ngm:class:machine-learning-discipline-pipeline",
         "label": "Machine Learning Pipeline"
-      },
-      {
-        "id": "urn:ngm:class:deep-learning",
-        "label": "Deep Learning"
       }
     ],
     "relatedTo": [
@@ -954,8 +953,8 @@
       "label": "Deep Learning"
     },
     {
-      "slug": "speech-recognition",
-      "label": "Speech Recognition"
+      "slug": "automatic-speech-recognition",
+      "label": "Automatic Speech Recognition"
     },
     {
       "slug": "physiological-signal-processing",
@@ -1116,5 +1115,87 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://mitpress.mit.edu/9780262661157/affective-computing/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1177/1529100619832930"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/T-AFFC.2011.15"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1007/s10579-008-9076-6"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/TAFFC.2017.2740923"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2006.11477"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/library/commission-publishes-guidelines-prohibited-artificial-intelligence-ai-practices-defined-ai-act"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/news/ai-omnibus-enters-force"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://azure.microsoft.com/en-us/blog/responsible-ai-investments-and-safeguards-for-facial-recognition/"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2019/2144/oj"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/special-category-data/what-is-special-category-data/what-is-biometric-data/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2504.19423"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2507.15470"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2603.09874"
+    }
+  ]
 }

@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "BIP-340 is the Bitcoin Improvement Proposal that standardises Schnorr signatures for use on the Bitcoin network using the secp256k1 elliptic curve, defining a deterministic 64-byte signature scheme that is provably secure in the random oracle model. It introduces x-only 32-byte public key encoding, a tagged hash nonce-generation procedure, and rigorous test vectors to guarantee cross-implementation compatibility. BIP-340 is a strict prerequisite for Taproot (BIP-341) and Tapscript (BIP-342), enabling key aggregation via MuSig2 and linear signature composition that makes multisignature spends indistinguishable on-chain from single-key spends. The proposal represents the most significant cryptographic upgrade to Bitcoin since its inception, substantially improving privacy, efficiency, and the expressiveness of multi-party signing protocols.",
+  "definition": "BIP-340 is the Bitcoin Improvement Proposal that specifies a Schnorr signature scheme over the secp256k1 curve. Written by Pieter Wuille, Jonas Nick and Tim Ruffing, it defines 64-byte signatures, 32-byte x-only public keys and a domain-separated tagged-hash construction, with test vectors for independent implementations. It was deployed in November 2021 as part of the Taproot soft fork and underpins key aggregation, threshold signing and Nostr event signatures.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:cryptographic-protocol",
@@ -69,14 +69,6 @@
       {
         "id": "urn:ngm:class:threshold-signature-scheme",
         "label": "Threshold Signature"
-      },
-      {
-        "id": "urn:ngm:class:point-time-locked-contracts",
-        "label": "Point Time-Locked Contract"
-      },
-      {
-        "id": "urn:ngm:class:threshold-signature-scheme",
-        "label": "Threshold Signature"
       }
     ],
     "dependsOn": [],
@@ -106,8 +98,8 @@
         "label": "Zero-Knowledge Proof"
       },
       {
-        "id": "urn:ngm:class:secure-multi-party-computation",
-        "label": "Secure Multi-Party Computation"
+        "id": "urn:ngm:class:multi-party-computation",
+        "label": "Multi-Party Computation"
       }
     ],
     "uses": [
@@ -145,10 +137,6 @@
       }
     ],
     "partOf": [
-      {
-        "id": "urn:ngm:class:taproot",
-        "label": "Taproot Soft Fork"
-      },
       {
         "id": "urn:ngm:class:taproot",
         "label": "Taproot Soft Fork"
@@ -244,8 +232,20 @@
         "label": "Commitment Scheme"
       },
       {
+        "id": "urn:ngm:class:diffie-hellman-key-exchange",
+        "label": "Diffie-Hellman Key Exchange"
+      },
+      {
+        "id": "urn:ngm:class:ipsec",
+        "label": "IPsec"
+      },
+      {
         "id": "urn:ngm:class:key-exchange",
         "label": "Key Exchange Protocol"
+      },
+      {
+        "id": "urn:ngm:class:transport-layer-security",
+        "label": "TLS (Transport Layer Security)"
       },
       {
         "id": "urn:ngm:class:asymmetric-encryption",
@@ -254,24 +254,20 @@
       {
         "id": "urn:ngm:class:digital-signature",
         "label": "Digital Signature"
-      },
-      {
-        "id": "urn:ngm:class:hash-function",
-        "label": "Hash Function"
-      },
-      {
-        "id": "urn:ngm:class:symmetric-encryption",
-        "label": "Symmetric Encryption"
-      },
-      {
-        "id": "urn:ngm:class:zero-knowledge-proof",
-        "label": "Zero-Knowledge Proof"
       }
     ],
     "requires": [
       {
+        "id": "urn:ngm:class:cryptographic-hash-function",
+        "label": "Cryptographic Hash Functions"
+      },
+      {
         "id": "urn:ngm:class:digital-signature",
         "label": "Digital Signature"
+      },
+      {
+        "id": "urn:ngm:class:encryption",
+        "label": "Encryption"
       },
       {
         "id": "urn:ngm:class:encryption-scheme",
@@ -292,17 +288,13 @@
       {
         "id": "urn:ngm:class:key-management",
         "label": "Key Management"
-      },
-      {
-        "id": "urn:ngm:class:hardware-security-module",
-        "label": "Hardware Security Module"
-      },
-      {
-        "id": "urn:ngm:class:random-number-generation",
-        "label": "Random Number Generation"
       }
     ],
     "enables": [
+      {
+        "id": "urn:ngm:class:authentication",
+        "label": "Authentication"
+      },
       {
         "id": "urn:ngm:class:blockchain-security",
         "label": "Blockchain Security"
@@ -312,28 +304,24 @@
         "label": "Consensus Protocol"
       },
       {
+        "id": "urn:ngm:class:kerberos",
+        "label": "Kerberos"
+      },
+      {
+        "id": "urn:ngm:class:key-exchange",
+        "label": "Key Exchange"
+      },
+      {
+        "id": "urn:ngm:class:non-repudiation",
+        "label": "Non-Repudiation"
+      },
+      {
         "id": "urn:ngm:class:privacy-preservation",
         "label": "Privacy Preservation"
       },
       {
         "id": "urn:ngm:class:secure-communication",
         "label": "Secure Communication"
-      },
-      {
-        "id": "urn:ngm:class:zero-knowledge-proof",
-        "label": "Zero-Knowledge Proof"
-      },
-      {
-        "id": "urn:ngm:class:authentication",
-        "label": "Authentication"
-      },
-      {
-        "id": "urn:ngm:class:cryptographic-protocol",
-        "label": "Cryptographic Protocol"
-      },
-      {
-        "id": "urn:ngm:class:digital-asset",
-        "label": "Digital Asset"
       }
     ],
     "dependsOn": [
@@ -372,12 +360,20 @@
     ],
     "implements": [
       {
+        "id": "urn:ngm:class:message-authentication-code",
+        "label": "Message Authentication Codes"
+      },
+      {
         "id": "urn:ngm:class:security-framework",
         "label": "Security Framework"
       },
       {
         "id": "urn:ngm:class:trust-model",
         "label": "Trust Model"
+      },
+      {
+        "id": "urn:ngm:class:zero-knowledge-proof",
+        "label": "Zero-Knowledge Proofs"
       },
       {
         "id": "urn:ngm:class:blockchain",
@@ -389,6 +385,10 @@
       }
     ],
     "contrastsWith": [
+      {
+        "id": "urn:ngm:class:obfuscation",
+        "label": "Obfuscation"
+      },
       {
         "id": "urn:ngm:class:post-quantum-cryptography",
         "label": "Post-Quantum Cryptography"
@@ -416,16 +416,20 @@
       {
         "id": "urn:ngm:class:self-organisation",
         "label": "Self-Organisation"
-      },
-      {
-        "id": "urn:ngm:class:application-layer",
-        "label": "Application Layer"
       }
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:multi-party-computation",
-        "label": "Multi-Party Computation"
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
+      },
+      {
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
+      },
+      {
+        "id": "urn:ngm:class:network-security",
+        "label": "Network Security"
       },
       {
         "id": "urn:ngm:class:post-quantum-cryptography",
@@ -440,23 +444,19 @@
         "label": "Machine Learning"
       },
       {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
-      },
-      {
         "id": "urn:ngm:class:decentralised-identity",
         "label": "Decentralised Identity"
       },
       {
         "id": "urn:ngm:class:federated-learning",
         "label": "Federated Learning"
-      },
-      {
-        "id": "urn:ngm:class:ai-governance-law-and-privacy",
-        "label": "AI Governance Law and Privacy"
       }
     ],
     "uses": [
+      {
+        "id": "urn:ngm:class:asymmetric-encryption",
+        "label": "Asymmetric Key Cryptography"
+      },
       {
         "id": "urn:ngm:class:ecdsa",
         "label": "ECDSA"
@@ -474,6 +474,10 @@
         "label": "Schnorr Signature"
       },
       {
+        "id": "urn:ngm:class:symmetric-encryption",
+        "label": "Symmetric Key Cryptography"
+      },
+      {
         "id": "urn:ngm:class:cryptographic-primitive",
         "label": "Cryptographic Primitive"
       },
@@ -484,8 +488,16 @@
     ],
     "supports": [
       {
+        "id": "urn:ngm:class:data-integrity",
+        "label": "Data Integrity"
+      },
+      {
         "id": "urn:ngm:class:digital-asset",
         "label": "Digital Asset"
+      },
+      {
+        "id": "urn:ngm:class:network-security",
+        "label": "Network Security"
       },
       {
         "id": "urn:ngm:class:smart-contract",
@@ -506,17 +518,17 @@
       {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
-      },
-      {
-        "id": "urn:ngm:class:decentralised-application",
-        "label": "Decentralised Application"
-      },
-      {
-        "id": "urn:ngm:class:privacy-framework",
-        "label": "Privacy Framework"
       }
     ],
     "standardizedBy": [
+      {
+        "id": "urn:ngm:class:ietf",
+        "label": "IETF"
+      },
+      {
+        "id": "urn:ngm:class:nist",
+        "label": "NIST"
+      },
       {
         "id": "urn:ngm:class:nist-post-quantum-cryptography",
         "label": "NIST Post-Quantum Cryptography"
@@ -528,14 +540,6 @@
       {
         "id": "urn:ngm:class:iso-iec",
         "label": "ISO/IEC"
-      },
-      {
-        "id": "urn:ngm:class:nist",
-        "label": "NIST"
-      },
-      {
-        "id": "urn:ngm:class:ietf",
-        "label": "IETF"
       },
       {
         "id": "urn:ngm:class:iso-27001",
@@ -574,6 +578,14 @@
         "label": "Digital Infrastructure"
       },
       {
+        "id": "urn:ngm:class:formal-verification",
+        "label": "Formal Verification"
+      },
+      {
+        "id": "urn:ngm:class:post-quantum-cryptography",
+        "label": "Post-Quantum Cryptography"
+      },
+      {
         "id": "urn:ngm:class:homomorphic-encryption",
         "label": "Homomorphic Encryption"
       },
@@ -588,14 +600,6 @@
       {
         "id": "urn:ngm:class:access-control",
         "label": "Access Control"
-      },
-      {
-        "id": "urn:ngm:class:network-security",
-        "label": "Network Security"
-      },
-      {
-        "id": "urn:ngm:class:threat-model",
-        "label": "Threat Model"
       }
     ]
   },
@@ -634,5 +638,82 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://www.secg.org/sec2-v2.pdf"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://github.com/bitcoin/bips/blob/master/bip-0340.mediawiki"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://bitcoinops.org/en/topics/schnorr-signatures/"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://github.com/bitcoin/bips/blob/master/bip-0341.mediawiki"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://github.com/bitcoin/bips/blob/master/bip-0342.mediawiki"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://github.com/bitcoin/bips/blob/master/bip-0327.mediawiki"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.spark.money/tools/bitcoin-schnorr-musig2-reference"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc9591"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://github.com/siv2r/bip-frost-signing"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.spark.money/research/bitcoin-mpc-vs-multisig-custody"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://hoge.gg/musig2-frost-taproot-invisible-multisig-2026/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://bitcoinops.org/en/topics/musig/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://bitcoinops.org/en/topics/adaptor-signatures/"
+    },
+    {
+      "id": "14",
+      "rel": "standard",
+      "resource": "https://github.com/nostr-protocol/nips/blob/master/01.md"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://hrf.org/wp-content/uploads/2025/03/CISA-Industry-Paper-V4.pdf"
+    }
+  ]
 }

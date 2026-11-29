@@ -22,7 +22,6 @@ contrastsWith:
   - urn:ngm:class:proof-of-stake-sustainability
 relatedTo:
   - urn:ngm:class:proof-of-work
-  - urn:ngm:class:blockchain-energy-consumption
   - urn:ngm:class:carbon-footprint-measurement
   - urn:ngm:class:environmental-impact-metric
   - urn:ngm:class:bitcoin-proof-of-work-protocol-environmental-issues

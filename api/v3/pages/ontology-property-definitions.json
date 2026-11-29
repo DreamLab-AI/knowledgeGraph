@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Comprehensive definitions of object properties and datatype properties used throughout the Disruptive Technology Ontology, establishing formal semantic relationships between concepts across AI, blockchain, robotics, and metaverse domains. Properties define typed, directional links (enables, requires, hasPart, uses, etc.) with explicit domains, ranges, inverse relationships, and logical characteristics enabling automated reasoning and knowledge graph traversal.",
+  "definition": "Ontology property definitions are the formal declarations of the relationships and attributes that an ontology permits between its classes and individuals. Each definition names a property, states what it relates, and records logical characteristics such as inverses, transitivity and symmetry that a reasoner can exploit. In the Disruptive Technology Ontology they form a shared vocabulary of typed, directional links, such as enables, requires and hasPart, spanning AI, blockchain, robotics and metaverse concepts.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:software-engineering",
@@ -133,8 +133,8 @@
         "label": "DevOps"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:programming-language",
@@ -193,12 +193,12 @@
         "label": "API Gateway"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:platform-engineering",
@@ -289,6 +289,10 @@
       {
         "id": "urn:ngm:class:type-theory",
         "label": "Type Theory"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -331,8 +335,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -401,5 +405,77 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/owl2-syntax/"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://www.w3.org/2012/pdf/REC-owl2-primer-20121211.pdf"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://www.w3.org/2012/pdf/REC-owl2-rdf-based-semantics-20121211.pdf"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1006/knac.1993.1008"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/S1570-8268(03)00010-7"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://www.dublincore.org/specifications/dublin-core/dcmi-terms/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.dublincore.org/resources/userguide/publishing_metadata/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.w3.org/groups/wg/rdf-star/publications/"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/rdf12-schema/"
+    },
+    {
+      "id": "10",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/2026/WD-shacl12-core-20261030/"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/2026/WD-shacl12-rules-20260617/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1007/978-3-031-78952-6_4"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2503.05388"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://eprints.whiterose.ac.uk/id/eprint/232666/"
+    }
+  ]
 }

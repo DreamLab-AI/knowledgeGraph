@@ -20,10 +20,6 @@
     {
       "id": "urn:ngm:class:financial-infrastructure",
       "label": "Financial Infrastructure"
-    },
-    {
-      "id": "urn:ngm:class:financial-infrastructure-domain",
-      "label": "Financial Infrastructure Domain"
     }
   ],
   "entityType": "Class",
@@ -99,10 +95,6 @@
       }
     ],
     "bridgesTo": [
-      {
-        "id": "urn:ngm:class:payment-systems-domain",
-        "label": "Payment Systems Domain"
-      },
       {
         "id": "urn:ngm:class:iso-20022",
         "label": "ISO 20022"
@@ -215,8 +207,8 @@
         "label": "Cryptographic Protocol"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       },
       {
         "id": "urn:ngm:class:network-security",
@@ -269,12 +261,12 @@
         "label": "Distributed Collaboration"
       },
       {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
       },
       {
-        "id": "urn:ngm:class:spatial-computing",
-        "label": "Spatial Computing"
+        "id": "urn:ngm:class:robotics",
+        "label": "Robotics"
       }
     ],
     "dependsOn": [
@@ -335,6 +327,12 @@
         "label": "Robotics"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:capital-markets",
@@ -375,15 +373,11 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
-      {
-        "id": "urn:ngm:class:economic-layer",
-        "label": "Economic Layer"
-      },
       {
         "id": "urn:ngm:class:financial-regulation",
         "label": "Financial Regulation"
@@ -411,6 +405,10 @@
       {
         "id": "urn:ngm:class:infra-network-and-comms",
         "label": "Network and Communication"
+      },
+      {
+        "id": "urn:ngm:class:devops",
+        "label": "DevOps"
       }
     ]
   },

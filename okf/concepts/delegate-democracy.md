@@ -4,7 +4,7 @@ type: Class
 title: Delegate Democracy
 resource: urn:ngm:class:delegate-democracy
 domain: blockchain
-description: Delegate Democracy (also known as liquid democracy, delegative democracy, or proxy democracy) is a hybrid political and organisational governance model — formalised in modern computer-mediated form by Bryan Ford in his 2002 paper Delegative Democracy (Yale, later Swiss EPFL) and intellectuall...
+description: Delegate democracy, also called liquid democracy or delegative democracy, is a collective decision procedure in which every member keeps the right to vote directly on any question but may instead assign that vote to a trusted proxy, who may in turn pass it on. Delegations can be revoked at any time and, in full implementations, can differ by topic. It sits between direct and representative democra
 maturity: established
 quality: 0.52
 is-a:
@@ -20,13 +20,10 @@ hasPart:
   - urn:ngm:class:checkpoints
   - urn:ngm:class:delegate
   - urn:ngm:class:delegator
-  - urn:ngm:class:checkpoints
-  - urn:ngm:class:vote-delegation
-  - urn:ngm:class:revocation-mechanism
   - urn:ngm:class:domain-specific-delegation
   - urn:ngm:class:delegate-discovery
 requires:
-  - urn:ngm:class:quorum-mechanism
+  - urn:ngm:class:quorum
   - urn:ngm:class:proposal-system
   - urn:ngm:class:membership-cryptographic-identity
   - urn:ngm:class:voting-power-accounting
@@ -35,8 +32,6 @@ enables:
   - urn:ngm:class:accountability
   - urn:ngm:class:vote-delegation
   - urn:ngm:class:expert-aggregation
-  - urn:ngm:class:vote-delegation
-  - urn:ngm:class:accountability
   - urn:ngm:class:specialised-governance-domains
   - urn:ngm:class:reduced-voter-fatigue
   - urn:ngm:class:professional-governance-class
@@ -66,12 +61,7 @@ uses:
   - urn:ngm:class:erc20-votes-standard
   - urn:ngm:class:snapshot-off-chain-voting
   - urn:ngm:class:tally
-  - urn:ngm:class:erc20-votes-standard
-  - urn:ngm:class:compound-governor-bravo
-  - urn:ngm:class:snapshot-off-chain-voting
-  - urn:ngm:class:tally
   - urn:ngm:class:karma-delegate-analytics
-  - urn:ngm:class:project-agora
   - urn:ngm:class:liquidfeedback-platform
   - urn:ngm:class:democracyos-platform
   - urn:ngm:class:decidim-platform
@@ -80,7 +70,6 @@ supports:
   - urn:ngm:class:decentralised-autonomous-organisation
   - urn:ngm:class:polycentric-governance
   - urn:ngm:class:public-goods-funding
-  - urn:ngm:class:decentralised-autonomous-organisation
   - urn:ngm:class:subsidiarity
 standardizedBy:
   - urn:ngm:class:compound-governor-bravo
@@ -88,8 +77,6 @@ standardizedBy:
   - urn:ngm:class:open-zeppelin-governor-contracts
   - urn:ngm:class:snapshot
   - urn:ngm:class:erc-712-typed-structured-data-signing
-  - urn:ngm:class:compound-governor-bravo
-  - urn:ngm:class:snapshot
 relatedTo:
   - urn:ngm:class:aragon
   - urn:ngm:class:compound-governor-bravo
@@ -99,10 +86,7 @@ relatedTo:
   - urn:ngm:class:open-rights-group
   - urn:ngm:class:optimism-collective
   - urn:ngm:class:uniswap-governance
-  - urn:ngm:class:compound-governor-bravo
-  - urn:ngm:class:optimism-collective
   - urn:ngm:class:optimism-token-house
-  - urn:ngm:class:aragon
   - urn:ngm:class:liquidfeedback
   - urn:ngm:class:democracyos
   - urn:ngm:class:better-reykjavik
@@ -110,9 +94,9 @@ relatedTo:
   - urn:ngm:class:ai16z-dao
   - urn:ngm:class:olas-autonolas
   - urn:ngm:class:sortition-foundation
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:21:15Z"}
 ---
 
 # Delegate Democracy
 
-Delegate Democracy (also known as liquid democracy, delegative democracy, or proxy democracy) is a hybrid political and organisational governance model — formalised in modern computer-mediated form by Bryan Ford in his 2002 paper Delegative Democracy (Yale, later Swiss EPFL) and intellectuall...
+Delegate democracy, also called liquid democracy or delegative democracy, is a collective decision procedure in which every member keeps the right to vote directly on any question but may instead assign that vote to a trusted proxy, who may in turn pass it on. Delegations can be revoked at any time and, in full implementations, can differ by topic. It sits between direct and representative democracy and is used by political parties, civic platforms and blockchain-based organisations.

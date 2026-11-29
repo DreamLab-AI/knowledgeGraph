@@ -10,7 +10,7 @@ quality: 0.8
 is-a:
   - urn:ngm:class:project-management
 enables:
-  - urn:ngm:class:software-development-process
+  - urn:ngm:class:software-development
   - urn:ngm:class:collaboration
 uses:
   - urn:ngm:class:software-development

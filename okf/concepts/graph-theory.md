@@ -9,12 +9,10 @@ maturity: established
 quality: 0.72
 is-a:
   - urn:ngm:class:ai-research-area
-  - urn:ngm:class:owl-thing
 hasPart:
   - urn:ngm:class:path-planning
   - urn:ngm:class:graph-algorithms
   - urn:ngm:class:tree
-  - urn:ngm:class:path-planning
   - urn:ngm:class:graph-colouring
 requires:
   - urn:ngm:class:combinatorics
@@ -29,11 +27,10 @@ contrastsWith:
   - urn:ngm:class:relational-algebra
   - urn:ngm:class:euclidean-geometry
 bridgesTo:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:cryptography
   - urn:ngm:class:blockchain
   - urn:ngm:class:linear-algebra
-  - urn:ngm:class:distributed-systems-domain
 uses:
   - urn:ngm:class:linear-algebra
   - urn:ngm:class:adjacency-matrix

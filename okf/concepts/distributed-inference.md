@@ -17,11 +17,11 @@ requires:
 enables:
   - urn:ngm:class:large-language-model
 dependsOn:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
 implements:
   - urn:ngm:class:model-parallelism
 bridgesTo:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
 uses:
   - urn:ngm:class:pipeline-parallelism
 supports:

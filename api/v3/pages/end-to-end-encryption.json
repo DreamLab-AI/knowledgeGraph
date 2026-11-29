@@ -86,7 +86,7 @@
         "label": "Decentralised Identity"
       },
       {
-        "id": "urn:ngm:class:secure-multi-party-computation",
+        "id": "urn:ngm:class:multi-party-computation",
         "label": "Secure Multiparty Computation"
       }
     ],
@@ -104,8 +104,8 @@
         "label": "Signal Protocol"
       },
       {
-        "id": "urn:ngm:class:asymmetric-cryptography",
-        "label": "Asymmetric Cryptography"
+        "id": "urn:ngm:class:asymmetric-encryption",
+        "label": "Asymmetric Encryption"
       },
       {
         "id": "urn:ngm:class:diffie-hellman-key-exchange",
@@ -443,11 +443,15 @@
       {
         "id": "urn:ngm:class:digital-certificate",
         "label": "Digital Certificate"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
       {
-        "id": "urn:ngm:class:secure-multi-party-computation",
+        "id": "urn:ngm:class:multi-party-computation",
         "label": "Secure Multiparty Computation"
       },
       {
@@ -509,8 +513,8 @@
         "label": "OECD Principles on AI"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -549,8 +553,8 @@
         "label": "Network Security"
       },
       {
-        "id": "urn:ngm:class:threat-model",
-        "label": "Threat Model"
+        "id": "urn:ngm:class:threat-modelling",
+        "label": "Threat Modelling"
       },
       {
         "id": "urn:ngm:class:supply-chain-security",
@@ -571,6 +575,10 @@
     {
       "slug": "health-metaverse-application",
       "label": "Health Metaverse Application"
+    },
+    {
+      "slug": "online-safety",
+      "label": "Online Safety"
     },
     {
       "slug": "telecollaboration-and-telepresence",

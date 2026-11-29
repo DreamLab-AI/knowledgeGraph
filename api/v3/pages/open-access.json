@@ -42,10 +42,6 @@
       {
         "id": "urn:ngm:class:intellectual-property-rights",
         "label": "Intellectual Property"
-      },
-      {
-        "id": "urn:ngm:class:intellectual-property",
-        "label": "Intellectual Property"
       }
     ],
     "implements": [
@@ -57,10 +53,6 @@
     "contrastsWith": [
       {
         "id": "urn:ngm:class:intellectual-property-rights",
-        "label": "Intellectual Property"
-      },
-      {
-        "id": "urn:ngm:class:intellectual-property",
         "label": "Intellectual Property"
       }
     ],
@@ -305,6 +297,14 @@
     ],
     "uses": [
       {
+        "id": "urn:ngm:class:api",
+        "label": "API"
+      },
+      {
+        "id": "urn:ngm:class:data-catalogue",
+        "label": "Data Catalogue"
+      },
+      {
         "id": "urn:ngm:class:linked-data",
         "label": "Linked Data"
       },
@@ -315,6 +315,10 @@
       {
         "id": "urn:ngm:class:sparql",
         "label": "SPARQL"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -369,8 +373,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -393,6 +397,10 @@
         "label": "FAIR Data Principles"
       },
       {
+        "id": "urn:ngm:class:linked-open-data",
+        "label": "Linked Open Data"
+      },
+      {
         "id": "urn:ngm:class:solid",
         "label": "Solid"
       },
@@ -411,15 +419,15 @@
       {
         "id": "urn:ngm:class:etl-pipeline",
         "label": "ETL"
-      },
-      {
-        "id": "urn:ngm:class:information-management",
-        "label": "Information Management"
       }
     ]
   },
   "wikilinks": [],
   "backlinks": [
+    {
+      "slug": "siam",
+      "label": "SIAM"
+    },
     {
       "slug": "x402-and-l402-payment-protocols",
       "label": "x402 and l402 payment protocols"

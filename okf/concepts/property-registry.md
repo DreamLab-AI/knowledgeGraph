@@ -4,7 +4,7 @@ type: Class
 title: Property Registry
 resource: urn:ngm:class:property-registry
 domain: blockchain
-description: Blockchain-based land title recording systems employing immutable distributed ledgers, cryptographic signatures, and timestamp verification to create tamper-proof property ownership records, reduce fraud, and accelerate transaction processing from 30–90 days to 72 hours. Dubai processed 188,000+ transactions worth AED 625 billion in 2024; Georgia was the first country to adopt blockchain land admi
+description: "A property registry is an official record of who holds rights in land or buildings, and a blockchain property registry is one that uses a shared, append-only ledger to anchor, timestamp or administer those records. In practice the ledger usually supplies tamper-evidence, auditability and workflow automation, while the legally decisive entry remains with the state registrar. Deployments range from "
 maturity: emerging
 quality: 0.5
 is-a:
@@ -22,9 +22,9 @@ uses:
 relatedTo:
   - urn:ngm:class:decentralised-identity
   - urn:ngm:class:digital-identity
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:21:15Z"}
 ---
 
 # Property Registry
 
-Blockchain-based land title recording systems employing immutable distributed ledgers, cryptographic signatures, and timestamp verification to create tamper-proof property ownership records, reduce fraud, and accelerate transaction processing from 30–90 days to 72 hours. Dubai processed 188,000+ transactions worth AED 625 billion in 2024; Georgia was the first country to adopt blockchain land administration at national scale.
+A property registry is an official record of who holds rights in land or buildings, and a blockchain property registry is one that uses a shared, append-only ledger to anchor, timestamp or administer those records. In practice the ledger usually supplies tamper-evidence, auditability and workflow automation, while the legally decisive entry remains with the state registrar. Deployments range from anchoring of title records to tokenised fractional ownership.

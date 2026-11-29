@@ -45,8 +45,8 @@
         "label": "Database Infrastructure"
       },
       {
-        "id": "urn:ngm:class:unique-identifiers",
-        "label": "Unique Identifiers"
+        "id": "urn:ngm:class:unique-identifier",
+        "label": "Unique Identifier"
       }
     ],
     "enables": [
@@ -69,12 +69,16 @@
       {
         "id": "urn:ngm:class:market-transparency",
         "label": "Market Transparency"
+      },
+      {
+        "id": "urn:ngm:class:regulatory-compliance",
+        "label": "Regulatory Compliance"
       }
     ],
     "dependsOn": [],
     "implements": [
       {
-        "id": "urn:ngm:class:verra-vcs-standard",
+        "id": "urn:ngm:class:verified-carbon-standard",
         "label": "VCS Standard"
       },
       {
@@ -100,6 +104,10 @@
       {
         "id": "urn:ngm:class:smart-contract",
         "label": "Smart Contract"
+      },
+      {
+        "id": "urn:ngm:class:verified-carbon-standard",
+        "label": "Verified Carbon Standard"
       }
     ],
     "uses": [],
@@ -124,6 +132,10 @@
       {
         "id": "urn:ngm:class:greenhouse-gas-accounting",
         "label": "Greenhouse Gas Accounting"
+      },
+      {
+        "id": "urn:ngm:class:carbon-markets",
+        "label": "Carbon Markets"
       }
     ]
   },
@@ -245,8 +257,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",
@@ -434,12 +446,32 @@
     {
       "slug": "metaverse",
       "label": "metaverse"
+    },
+    {
+      "slug": "regulatory-compliance",
+      "label": "Regulatory Compliance"
+    },
+    {
+      "slug": "verified-carbon-standard",
+      "label": "Verified Carbon Standard"
+    },
+    {
+      "slug": "sustainability",
+      "label": "Sustainability Domain"
+    },
+    {
+      "slug": "carbon-markets",
+      "label": "Carbon Markets"
     }
   ],
   "backlinks": [
     {
       "slug": "carbon-credit-token",
       "label": "Carbon Credit Token"
+    },
+    {
+      "slug": "carbon-credit-tracking",
+      "label": "Carbon Credit Tracking"
     },
     {
       "slug": "carbon-neutral-blockchain",
@@ -450,12 +482,12 @@
       "label": "Carbon Offset Trading"
     },
     {
-      "slug": "traditional-carbon-registry",
-      "label": "Traditional Carbon Registry"
+      "slug": "green-blockchain-initiatives",
+      "label": "Green Blockchain Initiatives"
     },
     {
-      "slug": "verra-vcs-standard",
-      "label": "Verra VCS Standard"
+      "slug": "verified-carbon-standard",
+      "label": "Verified Carbon Standard"
     }
   ],
   "reviewBinding": {

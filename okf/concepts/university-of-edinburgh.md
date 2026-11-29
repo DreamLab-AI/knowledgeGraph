@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: University of Edinburgh
 resource: urn:ngm:class:university-of-edinburgh
-domain: ai
+domain: artificial-intelligence
 description: The University of Edinburgh is a public research university in Edinburgh, Scotland, founded by royal charter in 1582, making it one of the oldest universities in the English-speaking world and the sixth-oldest in the United Kingdom. It is a member of the Russell Group and is internationally recognised for research in informatics, artificial intelligence, machine learning, natural language processi
 maturity: established
 quality: 0.72

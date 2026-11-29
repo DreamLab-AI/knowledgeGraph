@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "An Extract-Transform-Load pipeline that automates the movement of data from heterogeneous source systems, applies normalisation and enrichment transformations, and loads the results into target data stores such as data warehouses or feature stores. ETL pipelines are foundational to data engineering and AI/ML workflows.",
+  "definition": "An ETL pipeline is an automated data workflow that extracts records from one or more source systems, transforms them by cleansing, conforming and enriching them to fit a target model, and loads the result into a destination such as a data warehouse, data lake or feature store. It is the classic form of data integration in data engineering. The variant ELT reverses the last two steps, loading raw data first and transforming it inside the target.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-infrastructure",
@@ -82,6 +82,10 @@
       {
         "id": "urn:ngm:class:orchestration-engine",
         "label": "Orchestration Engine"
+      },
+      {
+        "id": "urn:ngm:class:change-data-capture",
+        "label": "Change Data Capture"
       }
     ],
     "requires": [
@@ -162,12 +166,16 @@
         "label": "Apache Airflow"
       },
       {
-        "id": "urn:ngm:class:distributed-systems-domain",
-        "label": "Distributed Systems Domain"
-      },
-      {
         "id": "urn:ngm:class:stream-processing",
         "label": "Stream Processing"
+      },
+      {
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
+      },
+      {
+        "id": "urn:ngm:class:cloud-infrastructure",
+        "label": "Cloud Infrastructure"
       }
     ],
     "implements": [
@@ -190,6 +198,10 @@
       {
         "id": "urn:ngm:class:schema-evolution-handling",
         "label": "Schema Evolution Handling"
+      },
+      {
+        "id": "urn:ngm:class:change-data-capture",
+        "label": "Change Data Capture"
       }
     ],
     "contrastsWith": [
@@ -312,8 +324,8 @@
         "label": "Data Versioning"
       },
       {
-        "id": "urn:ngm:class:database-system",
-        "label": "Database System"
+        "id": "urn:ngm:class:database",
+        "label": "Database"
       },
       {
         "id": "urn:ngm:class:stream-processing",
@@ -344,11 +356,6 @@
       "id": "urn:ngm:class:digital-infrastructure",
       "label": "Digital Infrastructure",
       "slug": "digital-infrastructure"
-    },
-    {
-      "id": "urn:ngm:class:infrastructure-domain",
-      "label": "Infrastructure Domain",
-      "slug": "infrastructure-domain"
     },
     {
       "id": "urn:ngm:class:ai-research-area",
@@ -640,8 +647,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -701,10 +708,122 @@
       "label": "Digital Twin"
     }
   ],
-  "backlinks": [],
+  "backlinks": [
+    {
+      "slug": "apache-airflow",
+      "label": "Apache Airflow"
+    }
+  ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://debezium.io/documentation/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://kafka.apache.org/documentation/"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.vldb.org/pvldb/vol13/p3411-armbrust.pdf"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://iceberg.apache.org/spec/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/j.tcs.2004.10.033"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.usenix.org/system/files/conference/nsdi12/nsdi12-final138.pdf"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://docs.getdbt.com/docs/introduction"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://asterios.katsifodimos.com/assets/publications/flink-deb.pdf"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.vldb.org/pvldb/vol8/p1792-Akidau.pdf"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.databricks.com/glossary/medallion-architecture"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://openlineage.io/docs/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.fivetran.com/press/fivetran-signs-agreement-to-acquire-census-delivering-the-first-end-to-end-data-movement-platform-for-the-ai-era"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://papers.nips.cc/paper/5656-hidden-technical-debt-in-machine-learning-systems.pdf"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://airflow.apache.org/docs/apache-airflow/stable//release_notes.html"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://spark.apache.org/releases/spark-release-4-0-0.html"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://flink.apache.org/2025/03/24/apache-flink-2.0.0-a-new-era-of-real-time-data-processing/"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.fivetran.com/press/fivetran-dbt-labs-complete-merger-to-create-the-data-infrastructure-for-trusted-ai-agents"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.techtarget.com/news/Fivetran-DBT-Labs-complete-merger-to-form-data-layer-for-AI/842165/"
+    },
+    {
+      "id": "20",
+      "rel": "standard",
+      "resource": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/"
+    },
+    {
+      "id": "21",
+      "rel": "standard",
+      "resource": "https://www.dsptoolkit.nhs.uk/News/release-notes"
+    }
+  ]
 }

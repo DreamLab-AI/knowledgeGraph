@@ -38,10 +38,6 @@
       {
         "id": "urn:ngm:class:failure-mode-and-effects-analysis",
         "label": "Failure Mode and Effects Analysis"
-      },
-      {
-        "id": "urn:ngm:class:failure-mode-and-effects-analysis",
-        "label": "Failure Mode and Effects Analysis"
       }
     ],
     "requires": [
@@ -268,8 +264,8 @@
         "label": "Stakeholder Analysis"
       },
       {
-        "id": "urn:ngm:class:threat-model",
-        "label": "Threat Model"
+        "id": "urn:ngm:class:threat-modelling",
+        "label": "Threat Modelling"
       },
       {
         "id": "urn:ngm:class:documentation",
@@ -536,8 +532,8 @@
         "label": "FCA PS21/3"
       },
       {
-        "id": "urn:ngm:class:fsb",
-        "label": "FSB"
+        "id": "urn:ngm:class:financial-stability-board",
+        "label": "Financial Stability Board"
       },
       {
         "id": "urn:ngm:class:iso-31000",
@@ -576,8 +572,8 @@
         "label": "AI Liability"
       },
       {
-        "id": "urn:ngm:class:ai-risks",
-        "label": "AI Risks"
+        "id": "urn:ngm:class:ai-risk",
+        "label": "AI Risk"
       },
       {
         "id": "urn:ngm:class:bias-in-large-language-models",

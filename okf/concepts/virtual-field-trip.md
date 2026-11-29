@@ -9,7 +9,7 @@ maturity: emerging
 quality: 0
 is-a:
   - urn:ngm:class:sc-platform-and-environment
-  - urn:ngm:class:educational-technology
+  - urn:ngm:class:education-technology
 requires:
   - urn:ngm:class:immersive-technology
   - urn:ngm:class:virtual-environment

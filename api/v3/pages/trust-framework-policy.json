@@ -102,8 +102,8 @@
     "standardizedBy": [],
     "partOf": [
       {
-        "id": "urn:ngm:class:federated-identity-system",
-        "label": "Federated Identity System"
+        "id": "urn:ngm:class:federated-identity",
+        "label": "Federated Identity"
       }
     ],
     "relatedTo": []
@@ -221,8 +221,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",
@@ -392,8 +392,8 @@
       "label": "EU eIDAS 2.0"
     },
     {
-      "slug": "federated-identity-system",
-      "label": "Federated Identity System"
+      "slug": "federated-identity",
+      "label": "Federated Identity"
     },
     {
       "slug": "interoperable-authentication",

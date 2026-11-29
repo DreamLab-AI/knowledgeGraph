@@ -29,7 +29,7 @@ bridgesTo:
   - urn:ngm:class:blockchain
 uses:
   - urn:ngm:class:payment-system
-  - urn:ngm:class:token-economics
+  - urn:ngm:class:tokenomics
 supports:
   - urn:ngm:class:digital-commerce
 partOf:

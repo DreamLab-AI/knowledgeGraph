@@ -12,7 +12,7 @@ is-a:
   - urn:ngm:class:multirotor-uav
 hasPart:
   - urn:ngm:class:pid-controller
-  - urn:ngm:class:imu
+  - urn:ngm:class:inertial-measurement-unit
   - urn:ngm:class:inertial-measurement-unit
 enables:
   - urn:ngm:class:autonomous-navigation
@@ -22,7 +22,7 @@ uses:
   - urn:ngm:class:embedded-system
 relatedTo:
   - urn:ngm:class:computer-vision
-  - urn:ngm:class:slam
+  - urn:ngm:class:simultaneous-localisation-and-mapping
   - urn:ngm:class:aerial-robot
   - urn:ngm:class:lidar
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}

@@ -9,17 +9,17 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A discriminator network is the adversarial component of a generative adversarial network that learns to distinguish real data samples from those synthesised by the generator. Trained as a binary classifier, it outputs a probability that a given input is genuine, and its gradients provide the learning signal that pushes the generator toward producing more realistic outputs. The discriminator and generator are locked in a minimax game whose equilibrium yields a generator whose samples are indistinguishable from real data.",
+  "definition": "A discriminator network is the classifier half of a generative adversarial network. It receives a sample that is either real or produced by the generator and outputs a score for how likely it is to be real. Trained against the generator in a minimax game, it acts as a learned loss function: its gradients are the generator's only training signal. Variants such as the Wasserstein critic and patch discriminator change what it scores, and it also appears in domain adaptation and diffusion distillation.",
   "subClassOf": [
     {
-      "id": "urn:ngm:class:generative-adversarial-networks",
-      "label": "Generative Adversarial Networks"
+      "id": "urn:ngm:class:generative-adversarial-network",
+      "label": "Generative Adversarial Network"
     },
     {
       "id": "urn:ngm:class:neural-network",
@@ -328,18 +328,14 @@
     ],
     "partOf": [
       {
-        "id": "urn:ngm:class:generative-adversarial-networks",
-        "label": "Generative Adversarial Networks"
+        "id": "urn:ngm:class:generative-adversarial-network",
+        "label": "Generative Adversarial Network"
       }
     ],
     "relatedTo": [
       {
         "id": "urn:ngm:class:deep-learning",
         "label": "Deep Learning"
-      },
-      {
-        "id": "urn:ngm:class:gan",
-        "label": "GAN"
       },
       {
         "id": "urn:ngm:class:generative-ai",
@@ -381,11 +377,6 @@
   },
   "inferredSuperClasses": [
     {
-      "id": "urn:ngm:class:adversarial-learning-system",
-      "label": "Adversarial Learning System",
-      "slug": "adversarial-learning-system"
-    },
-    {
       "id": "urn:ngm:class:ai-model-architecture",
       "label": "AI Model Architecture",
       "slug": "ai-model-architecture"
@@ -399,21 +390,6 @@
       "id": "urn:ngm:class:generative-ai",
       "label": "Generative AI",
       "slug": "generative-ai"
-    },
-    {
-      "id": "urn:ngm:class:generative-model",
-      "label": "Generative Model",
-      "slug": "generative-model"
-    },
-    {
-      "id": "urn:ngm:class:implicit-density-model",
-      "label": "Implicit Density Model",
-      "slug": "implicit-density-model"
-    },
-    {
-      "id": "urn:ngm:class:unsupervised-learning",
-      "label": "Unsupervised Learning",
-      "slug": "unsupervised-learning"
     },
     {
       "id": "urn:ngm:class:ai-application",
@@ -453,6 +429,10 @@
         "label": "Adversarial Loss"
       },
       {
+        "id": "urn:ngm:class:adversarial-training",
+        "label": "Adversarial Training"
+      },
+      {
         "id": "urn:ngm:class:generator-network",
         "label": "Generator Network"
       },
@@ -475,10 +455,6 @@
       {
         "id": "urn:ngm:class:hidden-layer",
         "label": "Hidden Layer"
-      },
-      {
-        "id": "urn:ngm:class:neuron",
-        "label": "Neuron"
       }
     ],
     "requires": [
@@ -487,16 +463,16 @@
         "label": "Gradient Descent"
       },
       {
+        "id": "urn:ngm:class:neural-network",
+        "label": "Neural Network"
+      },
+      {
         "id": "urn:ngm:class:training-data",
         "label": "Training Data"
       },
       {
         "id": "urn:ngm:class:latent-space",
         "label": "Latent Space"
-      },
-      {
-        "id": "urn:ngm:class:neural-network",
-        "label": "Neural Network"
       },
       {
         "id": "urn:ngm:class:probabilistic-inference",
@@ -517,8 +493,24 @@
     ],
     "enables": [
       {
+        "id": "urn:ngm:class:deepfakes",
+        "label": "Deepfake"
+      },
+      {
         "id": "urn:ngm:class:image-to-image-translation",
         "label": "Image to Image Translation"
+      },
+      {
+        "id": "urn:ngm:class:synthetic-data",
+        "label": "Synthetic Data"
+      },
+      {
+        "id": "urn:ngm:class:synthetic-media",
+        "label": "Synthetic Media"
+      },
+      {
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       },
       {
         "id": "urn:ngm:class:computer-vision",
@@ -531,22 +523,6 @@
       {
         "id": "urn:ngm:class:natural-language-processing",
         "label": "Natural Language Processing"
-      },
-      {
-        "id": "urn:ngm:class:pattern-recognition",
-        "label": "Pattern Recognition"
-      },
-      {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
-      },
-      {
-        "id": "urn:ngm:class:audio-synthesis",
-        "label": "Audio Synthesis"
-      },
-      {
-        "id": "urn:ngm:class:drug-discovery",
-        "label": "Drug Discovery"
       }
     ],
     "dependsOn": [
@@ -589,6 +565,10 @@
         "label": "Implicit Density Estimation"
       },
       {
+        "id": "urn:ngm:class:unsupervised-learning",
+        "label": "Unsupervised Learning"
+      },
+      {
         "id": "urn:ngm:class:variational-inference",
         "label": "Variational Inference"
       },
@@ -611,13 +591,13 @@
       {
         "id": "urn:ngm:class:transfer-learning",
         "label": "Transfer Learning"
-      },
-      {
-        "id": "urn:ngm:class:unsupervised-learning",
-        "label": "Unsupervised Learning"
       }
     ],
     "contrastsWith": [
+      {
+        "id": "urn:ngm:class:autoencoder",
+        "label": "Autoencoder"
+      },
       {
         "id": "urn:ngm:class:decision-tree",
         "label": "Decision Tree"
@@ -643,15 +623,31 @@
         "label": "Symbolic AI"
       },
       {
-        "id": "urn:ngm:class:supervised-learning",
-        "label": "Supervised Learning"
-      },
-      {
-        "id": "urn:ngm:class:reinforcement-learning",
-        "label": "Reinforcement Learning"
+        "id": "urn:ngm:class:expert-systems",
+        "label": "Expert System"
       }
     ],
     "bridgesTo": [
+      {
+        "id": "urn:ngm:class:deepfakes",
+        "label": "Deepfake"
+      },
+      {
+        "id": "urn:ngm:class:federated-learning",
+        "label": "Federated Learning"
+      },
+      {
+        "id": "urn:ngm:class:privacy-preserving-ai",
+        "label": "Privacy-Preserving AI"
+      },
+      {
+        "id": "urn:ngm:class:procedural-generation",
+        "label": "Procedural Generation"
+      },
+      {
+        "id": "urn:ngm:class:synthetic-data",
+        "label": "Synthetic Data"
+      },
       {
         "id": "urn:ngm:class:edge-computing",
         "label": "Edge Computing"
@@ -663,29 +659,13 @@
       {
         "id": "urn:ngm:class:governance",
         "label": "Governance"
-      },
-      {
-        "id": "urn:ngm:class:privacy-preserving-machine-learning",
-        "label": "Privacy-Preserving Machine Learning"
-      },
-      {
-        "id": "urn:ngm:class:synthetic-media",
-        "label": "Synthetic Media"
-      },
-      {
-        "id": "urn:ngm:class:blockchain-validation",
-        "label": "Blockchain Validation"
-      },
-      {
-        "id": "urn:ngm:class:decentralized-ai",
-        "label": "Decentralized AI"
-      },
-      {
-        "id": "urn:ngm:class:lightning-network",
-        "label": "Lightning Network"
       }
     ],
     "uses": [
+      {
+        "id": "urn:ngm:class:adversarial-training",
+        "label": "Adversarial Training"
+      },
       {
         "id": "urn:ngm:class:convolution",
         "label": "Convolution"
@@ -713,10 +693,6 @@
       {
         "id": "urn:ngm:class:encoder-decoder",
         "label": "Encoder-Decoder Architecture"
-      },
-      {
-        "id": "urn:ngm:class:evidence-lower-bound",
-        "label": "Evidence Lower Bound"
       }
     ],
     "supports": [
@@ -749,8 +725,8 @@
         "label": "Spatial Computing"
       },
       {
-        "id": "urn:ngm:class:decentralized-ai",
-        "label": "Decentralized AI"
+        "id": "urn:ngm:class:decentralised-ai",
+        "label": "Decentralised Ai"
       }
     ],
     "standardizedBy": [
@@ -771,8 +747,8 @@
         "label": "NIST AI Standards"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -799,49 +775,196 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:style-transfer",
-        "label": "Style Transfer"
+        "id": "urn:ngm:class:adversarial-learning-system",
+        "label": "Adversarial Learning System"
       },
       {
-        "id": "urn:ngm:class:convolutional-neural-network",
-        "label": "Convolutional Neural Network"
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
       },
       {
-        "id": "urn:ngm:class:large-language-model",
-        "label": "Large Language Model"
+        "id": "urn:ngm:class:deep-generative-model",
+        "label": "Deep Generative Model"
       },
       {
-        "id": "urn:ngm:class:recurrent-neural-network",
-        "label": "Recurrent Neural Network"
+        "id": "urn:ngm:class:generative-model",
+        "label": "Generative Model"
       },
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:implicit-density-model",
+        "label": "Implicit Density Model"
       },
       {
-        "id": "urn:ngm:class:consistency-distillation",
-        "label": "Consistency Distillation"
+        "id": "urn:ngm:class:model-collapse",
+        "label": "Mode Collapse"
       },
       {
-        "id": "urn:ngm:class:density-estimation",
-        "label": "Density Estimation"
+        "id": "urn:ngm:class:natural-language-processing",
+        "label": "Natural Language Processing"
       },
       {
-        "id": "urn:ngm:class:flow-matching",
-        "label": "Flow Matching"
+        "id": "urn:ngm:class:neural-network",
+        "label": "Neural Network"
       }
     ]
   },
   "wikilinks": [],
   "backlinks": [
     {
-      "slug": "generative-adversarial-networks",
-      "label": "Generative Adversarial Networks"
+      "slug": "generative-adversarial-network",
+      "label": "Generative Adversarial Network"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1406.2661"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1511.06434"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1606.03498"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1701.07875"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1704.00028"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1802.05957"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1801.04406"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1710.10196"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1706.08500"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1606.00709"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1611.07004"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1711.11585"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1805.08318"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1802.05637"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1809.11096"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1912.04958"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2006.06676"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2311.17042"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1703.10593"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1609.04802"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1809.00219"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2107.10833"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1703.05921"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1505.07818"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1907.00503"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1904.06991"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2112.07804"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2501.05441"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2001.06937"
+    }
+  ]
 }

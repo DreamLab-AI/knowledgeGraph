@@ -23,7 +23,7 @@ enables:
   - urn:ngm:class:scalability
   - urn:ngm:class:fault-tolerance
 dependsOn:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:software-engineering
 contrastsWith:
   - urn:ngm:class:devops

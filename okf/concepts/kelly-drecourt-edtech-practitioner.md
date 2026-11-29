@@ -10,7 +10,7 @@ quality: 0.35
 is-a:
   - urn:ngm:class:software-engineering
 uses:
-  - urn:ngm:class:educational-technology
+  - urn:ngm:class:education-technology
 relatedTo:
   - urn:ngm:class:learning-management-system
   - urn:ngm:class:artificial-intelligence

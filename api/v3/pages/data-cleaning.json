@@ -200,6 +200,10 @@
         "label": "Deep Learning"
       },
       {
+        "id": "urn:ngm:class:generalisation",
+        "label": "Generalisation"
+      },
+      {
         "id": "urn:ngm:class:model-accuracy",
         "label": "Model Accuracy"
       },
@@ -222,10 +226,6 @@
       {
         "id": "urn:ngm:class:autonomous-system",
         "label": "Autonomous System"
-      },
-      {
-        "id": "urn:ngm:class:decision-support",
-        "label": "Decision Support"
       }
     ],
     "dependsOn": [
@@ -412,6 +412,10 @@
         "label": "Natural Language Processing"
       },
       {
+        "id": "urn:ngm:class:recommendation-system",
+        "label": "Recommendation System"
+      },
+      {
         "id": "urn:ngm:class:time-series-analysis",
         "label": "Time Series Analysis"
       },
@@ -426,10 +430,6 @@
       {
         "id": "urn:ngm:class:a-b-testing",
         "label": "A-B Testing"
-      },
-      {
-        "id": "urn:ngm:class:model-governance",
-        "label": "Model Governance"
       }
     ],
     "standardizedBy": [
@@ -454,8 +454,8 @@
         "label": "GDPR"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -476,10 +476,6 @@
       {
         "id": "urn:ngm:class:ai-application",
         "label": "AI Application"
-      },
-      {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
       },
       {
         "id": "urn:ngm:class:neural-network",
@@ -504,6 +500,10 @@
       {
         "id": "urn:ngm:class:differential-privacy",
         "label": "Differential Privacy"
+      },
+      {
+        "id": "urn:ngm:class:fairness",
+        "label": "Fairness"
       }
     ]
   },

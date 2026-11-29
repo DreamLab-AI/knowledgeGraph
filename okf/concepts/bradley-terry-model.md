@@ -4,7 +4,7 @@ type: Class
 title: Bradley Terry Model
 resource: urn:ngm:class:bradley-terry-model
 domain: machine-learning
-description: "The Bradley-Terry model is a probabilistic model for paired comparisons that estimates a latent strength or quality score for each item and predicts the probability that one item beats another via the logistic of their score difference. Fitted by maximum-likelihood from observed comparison outcomes, it produces a global ranking from local pairwise data. In machine learning it underpins preference "
+description: The Bradley-Terry model is a probabilistic model of paired comparisons. It assigns each item a positive latent strength and states that the probability of one item beating another is its strength divided by the sum of the two, which is the logistic function of the difference between their log-strengths. Fitted by maximum likelihood to observed win and loss data, it turns sparse pairwise outcomes i
 maturity: established
 quality: 0.62
 is-a:
@@ -66,7 +66,6 @@ uses:
 supports:
   - urn:ngm:class:reward-model
   - urn:ngm:class:reinforcement-learning-from-human-feedback
-  - urn:ngm:class:reinforcement-learning-from-human-feedback
   - urn:ngm:class:process-reward-model
   - urn:ngm:class:constitutional-ai
 standardizedBy:
@@ -74,8 +73,6 @@ standardizedBy:
   - urn:ngm:class:icml
   - urn:ngm:class:neur-ips
 relatedTo:
-  - urn:ngm:class:probabilistic-model
-  - urn:ngm:class:statistical-model
   - urn:ngm:class:preference-learning
   - urn:ngm:class:bayesian-inference
   - urn:ngm:class:logistic-regression
@@ -84,9 +81,9 @@ relatedTo:
   - urn:ngm:class:human-feedback
   - urn:ngm:class:discrete-choice-model
   - urn:ngm:class:luce-choice-axiom
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:23:26Z"}
 ---
 
 # Bradley Terry Model
 
-The Bradley-Terry model is a probabilistic model for paired comparisons that estimates a latent strength or quality score for each item and predicts the probability that one item beats another via the logistic of their score difference. Fitted by maximum-likelihood from observed comparison outcomes, it produces a global ranking from local pairwise data. In machine learning it underpins preference modelling and reward learning from human comparisons.
+The Bradley-Terry model is a probabilistic model of paired comparisons. It assigns each item a positive latent strength and states that the probability of one item beating another is its strength divided by the sum of the two, which is the logistic function of the difference between their log-strengths. Fitted by maximum likelihood to observed win and loss data, it turns sparse pairwise outcomes into a global ranking, and it underlies sports ratings, crowdsourced ranking, reward models for language-model alignment and human-preference leaderboards.

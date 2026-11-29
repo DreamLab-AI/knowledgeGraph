@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Technology Transfer
 resource: urn:ngm:class:technology-transfer
-domain: ai
+domain: artificial-intelligence
 description: Technology transfer is the process of moving knowledge, skills, methods and inventions from the setting where they are created, such as a university or research laboratory, to organisations that can develop and commercialise them. It encompasses the legal, organisational and economic mechanisms, including licensing, spin-outs and collaborative research, by which research outputs become products, s
 maturity: established
 quality: 0.62

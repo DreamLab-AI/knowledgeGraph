@@ -104,16 +104,16 @@
         "label": "Service Mesh"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:feature-store",
         "label": "Feature Store"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       }
     ],
     "requires": [
@@ -122,12 +122,12 @@
         "label": "API Design"
       },
       {
-        "id": "urn:ngm:class:data-serialization",
-        "label": "Data Serialisation"
-      },
-      {
         "id": "urn:ngm:class:identity-federation",
         "label": "Identity Federation"
+      },
+      {
+        "id": "urn:ngm:class:serialisation",
+        "label": "Data Serialisation"
       },
       {
         "id": "urn:ngm:class:data-pipeline",
@@ -160,8 +160,8 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:interoperability",
@@ -382,8 +382,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [

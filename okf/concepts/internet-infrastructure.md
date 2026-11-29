@@ -11,17 +11,17 @@ is-a:
   - urn:ngm:class:digital-infrastructure
 hasPart:
   - urn:ngm:class:edge-computing
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:content-delivery-network
   - urn:ngm:class:data-centre
   - urn:ngm:class:internet-exchange-point
 requires:
   - urn:ngm:class:network-protocol
-  - urn:ngm:class:domain-name-system
+  - urn:ngm:class:dns
 enables:
   - urn:ngm:class:machine-learning-discipline-infrastructure
   - urn:ngm:class:distributed-computing
-  - urn:ngm:class:real-time-ai-inference
+  - urn:ngm:class:real-time-inference
 dependsOn:
   - urn:ngm:class:5-g-network
 bridgesTo:
@@ -35,7 +35,7 @@ supports:
   - urn:ngm:class:spatial-computing
   - urn:ngm:class:internet-of-things
 standardizedBy:
-  - urn:ngm:class:internet-engineering-task-force
+  - urn:ngm:class:ietf
 relatedTo:
   - urn:ngm:class:network-security
   - urn:ngm:class:latency

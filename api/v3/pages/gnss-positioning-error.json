@@ -37,12 +37,7 @@
     "supports": [],
     "standardizedBy": [],
     "partOf": [],
-    "relatedTo": [
-      {
-        "id": "urn:ngm:class:positioning-navigation-and-timing",
-        "label": "Positioning Navigation and Timing"
-      }
-    ]
+    "relatedTo": []
   },
   "inferredSuperClasses": [
     {
@@ -98,42 +93,42 @@
   },
   "sources": [
     {
-      "id": "reference",
+      "id": "2",
       "rel": "reference",
       "resource": "https://gssc.esa.int/navipedia/index.php/GNSS_Measurements_Modelling"
     },
     {
-      "id": "reference",
+      "id": "1",
       "rel": "reference",
       "resource": "https://gssc.esa.int/navipedia/index.php?title=Positioning_Error"
     },
     {
-      "id": "reference",
+      "id": "s3",
       "rel": "reference",
       "resource": "https://gssc.esa.int/navipedia/index.php/Code_Based_Positioning_(SPS)"
     },
     {
-      "id": "reference",
+      "id": "4",
       "rel": "reference",
       "resource": "https://gssc.esa.int/navipedia/index.php/EGNOS_User_Segment"
     },
     {
-      "id": "reference",
+      "id": "6",
       "rel": "reference",
       "resource": "https://www.gps.gov/performance-standards-specifications"
     },
     {
-      "id": "reference",
+      "id": "7",
       "rel": "reference",
       "resource": "https://www.gps.gov/sites/default/files/2025-07/2020-SPS-performance-standard.pdf"
     },
     {
-      "id": "reference",
+      "id": "5",
       "rel": "reference",
       "resource": "https://www.gsc-europa.eu/sites/default/files/sites/all/files/Galileo-OS-SDD_in_force.pdf"
     },
     {
-      "id": "reference",
+      "id": "8",
       "rel": "reference",
       "resource": "https://www.gsc-europa.eu/sites/default/files/sites/all/files/Galileo-OS-Quarterly-Performance_Report-Q2-2026.pdf"
     }

@@ -16,13 +16,19 @@ hasPart:
 requires:
   - urn:ngm:class:greenhouse-gas-inventory
   - urn:ngm:class:emissions-factor
+  - urn:ngm:class:scope-3-emissions
+  - urn:ngm:class:materiality-assessment
 enables:
   - urn:ngm:class:esg-reporting
   - urn:ngm:class:science-based-targets
   - urn:ngm:class:carbon-offsetting
   - urn:ngm:class:carbon-neutral-certification
+  - urn:ngm:class:sustainability-reporting
+dependsOn:
+  - urn:ngm:class:carbon-accounting
 implements:
   - urn:ngm:class:corporate-sustainability-reporting
+  - urn:ngm:class:tcfd
 contrastsWith:
   - urn:ngm:class:iso-14067
   - urn:ngm:class:pas-2060
@@ -32,12 +38,17 @@ bridgesTo:
   - urn:ngm:class:blockchain-carbon-credits
   - urn:ngm:class:supply-chain-decarbonisation
   - urn:ngm:class:supply-chain-environmental-accounting
+  - urn:ngm:class:climate-risk
 uses:
   - urn:ngm:class:life-cycle-assessment
   - urn:ngm:class:carbon-footprint-measurement
+supports:
+  - urn:ngm:class:net-zero
+  - urn:ngm:class:carbon-credits
 standardizedBy:
   - urn:ngm:class:iso-14064
   - urn:ngm:class:world-resources-institute
+  - urn:ngm:class:disclosure
 partOf:
   - urn:ngm:class:carbon-accounting
 relatedTo:
@@ -47,6 +58,11 @@ relatedTo:
   - urn:ngm:class:cdp-reporting
   - urn:ngm:class:supply-chain
   - urn:ngm:class:digital-product-passport
+  - urn:ngm:class:carbon-accounting
+  - urn:ngm:class:issb
+  - urn:ngm:class:climate-change
+  - urn:ngm:class:emissions-trading-scheme
+  - urn:ngm:class:esg
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

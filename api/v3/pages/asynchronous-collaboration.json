@@ -9,21 +9,17 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Time-independent collaboration mode where distributed participants contribute at different times through shared persistent artifacts, enabling flexible schedules, deep work periods, and global accessibility while maintaining coordination through explicit documentation and version control.",
+  "definition": "Asynchronous collaboration is a mode of joint work in which contributors act at different times and coordinate through durable shared artefacts, such as documents, repositories, issues and written proposals, rather than through simultaneous interaction. It contrasts with synchronous collaboration, trades immediacy for flexibility, searchable records and uninterrupted focus, and underpins distributed software development, open-source projects, standards bodies and all-remote organisations.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:telecollaboration",
       "label": "Telecollaboration"
-    },
-    {
-      "id": "urn:ngm:class:tc-0001-telecollaboration-domain",
-      "label": "TC-0001-telecollaboration-domain"
     }
   ],
   "entityType": "Class",
@@ -32,7 +28,7 @@
   "relationships": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:tc-0002-collaborative-document-editing",
+        "id": "urn:ngm:class:collaborative-editing",
         "label": "Collaborative Document Editing"
       },
       {
@@ -70,10 +66,6 @@
       {
         "id": "urn:ngm:class:open-source-development",
         "label": "Open Source Development"
-      },
-      {
-        "id": "urn:ngm:class:accessibility",
-        "label": "Global Accessibility"
       }
     ],
     "dependsOn": [],
@@ -94,13 +86,13 @@
         "label": "Knowledge Graph"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       }
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:conflict-free-replicated-data-type",
+        "id": "urn:ngm:class:crdt",
         "label": "Conflict-Free Replicated Data Type"
       },
       {
@@ -202,10 +194,6 @@
         "label": "Virtual Workspace"
       },
       {
-        "id": "urn:ngm:class:virtual-workspaces",
-        "label": "Virtual Workspaces"
-      },
-      {
         "id": "urn:ngm:class:asynchronous-communication",
         "label": "Asynchronous Communication"
       },
@@ -216,6 +204,10 @@
       {
         "id": "urn:ngm:class:immersive-communication",
         "label": "Immersive Communication"
+      },
+      {
+        "id": "urn:ngm:class:mqtt",
+        "label": "MQTT"
       }
     ],
     "requires": [
@@ -426,11 +418,19 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
+      {
+        "id": "urn:ngm:class:computer-supported-cooperative-work",
+        "label": "Computer-Supported Cooperative Work"
+      },
+      {
+        "id": "urn:ngm:class:social-presence-theory",
+        "label": "Social Presence Theory"
+      },
       {
         "id": "urn:ngm:class:collaboration-technology",
         "label": "Collaboration Technology"
@@ -452,16 +452,8 @@
         "label": "Virtual Collaboration"
       },
       {
-        "id": "urn:ngm:class:computer-supported-cooperative-work",
-        "label": "Computer-Supported Cooperative Work"
-      },
-      {
         "id": "urn:ngm:class:groupware",
         "label": "Groupware"
-      },
-      {
-        "id": "urn:ngm:class:social-software",
-        "label": "Social Software"
       }
     ]
   },
@@ -553,5 +545,77 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/1357054.1357072"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://git-scm.com/book/en/v2/Getting-Started-A-Short-History-of-Git.html"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://docs.kernel.org/process/submitting-patches.html"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://docs.kernel.org/process/howto.html"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc7282.html"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://link.springer.com/10.1007/978-3-642-24550-3_29"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/abs/10.1145/2491411.2491444"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions.html"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://handbook.gitlab.com/handbook/company/culture/all-remote/guide/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://handbook.gitlab.com/handbook/company/culture/all-remote/non-linear-workday/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://github.blog/news-insights/octoverse/what-986-million-code-pushes-say-about-the-developer-workflow-in-2025/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://github.blog/news-insights/octoverse/octoverse-a-new-developer-joins-github-every-second-as-ai-leads-typescript-to-1/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://github.blog/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://survey.stackoverflow.co/2025/ai"
+    }
+  ]
 }

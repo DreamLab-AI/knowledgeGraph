@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Systematic and repeatable errors in AI systems that create unfair outcomes favouring or discriminating against particular groups or individuals. Bias manifests through historical bias, representation gaps, measurement proxies, aggregation errors, and feedback loops, and is detected through statistical auditing, counterfactual testing, and fairness metrics.",
+  "definition": "Algorithmic bias is a systematic and repeatable error in an automated or machine-learned system that produces unfair outcomes, favouring or disadvantaging particular groups or individuals relative to others. It arises from data, design choices, measurement proxies and deployment context rather than from random error. Practitioners detect it by comparing outcomes and error rates across groups, and they manage it through data governance, technical mitigation, independent audit and law.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-governance-and-ethics",
@@ -96,8 +96,8 @@
         "label": "Algorithmic Fairness"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
+        "id": "urn:ngm:class:fairness",
+        "label": "Fairness"
       }
     ],
     "dependsOn": [
@@ -116,8 +116,8 @@
     ],
     "implements": [
       {
-        "id": "urn:ngm:class:algorithmic-impact-assessment",
-        "label": "Algorithmic Impact Assessment"
+        "id": "urn:ngm:class:ai-impact-assessment",
+        "label": "AI Impact Assessment"
       },
       {
         "id": "urn:ngm:class:fairness-constraints",
@@ -172,8 +172,8 @@
     ],
     "supports": [
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
+        "id": "urn:ngm:class:fairness",
+        "label": "Fairness"
       },
       {
         "id": "urn:ngm:class:responsible-ai",
@@ -212,10 +212,6 @@
     ],
     "partOf": [],
     "relatedTo": [
-      {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
-      },
       {
         "id": "urn:ngm:class:fairness",
         "label": "Fairness"
@@ -297,10 +293,6 @@
         "label": "AI Ethics"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
-      },
-      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
       },
@@ -319,6 +311,10 @@
       {
         "id": "urn:ngm:class:algorithmic-accountability",
         "label": "Algorithmic Accountability"
+      },
+      {
+        "id": "urn:ngm:class:fairness",
+        "label": "Fairness"
       }
     ],
     "requires": [
@@ -387,8 +383,8 @@
     ],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:artificial-superintelligence-theory",
-        "label": "Artificial Superintelligence Theory"
+        "id": "urn:ngm:class:superintelligence",
+        "label": "Superintelligence"
       },
       {
         "id": "urn:ngm:class:surveillance-capitalism",
@@ -397,8 +393,8 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:data-governance",
@@ -427,8 +423,8 @@
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:algorithmic-impact-assessment",
-        "label": "Algorithmic Impact Assessment"
+        "id": "urn:ngm:class:ai-impact-assessment",
+        "label": "AI Impact Assessment"
       },
       {
         "id": "urn:ngm:class:bias-mitigation-techniques",
@@ -469,8 +465,8 @@
         "label": "AI Governance Framework"
       },
       {
-        "id": "urn:ngm:class:ai-transparency-framework",
-        "label": "Ai Transparency Framework"
+        "id": "urn:ngm:class:transparency",
+        "label": "Transparency"
       },
       {
         "id": "urn:ngm:class:ai-risk",
@@ -520,8 +516,8 @@
       "label": "Smart Contract"
     },
     {
-      "slug": "ai-fairness",
-      "label": "AI Fairness"
+      "slug": "fairness",
+      "label": "Fairness"
     },
     {
       "slug": "algorithmic-fairness",
@@ -602,10 +598,6 @@
       "label": "AI Risk"
     },
     {
-      "slug": "ai-risks",
-      "label": "AI Risks"
-    },
-    {
       "slug": "ai-surveillance",
       "label": "AI Surveillance"
     },
@@ -630,12 +622,16 @@
       "label": "Algorithmic Accountability"
     },
     {
-      "slug": "bias-in-ai",
-      "label": "Bias in AI"
+      "slug": "behavioural-science",
+      "label": "Behavioural Science"
     },
     {
       "slug": "bias-in-large-language-models",
       "label": "Bias in Large Language Models"
+    },
+    {
+      "slug": "bias",
+      "label": "Bias"
     },
     {
       "slug": "call-centres",
@@ -646,6 +642,14 @@
       "label": "Content Discovery"
     },
     {
+      "slug": "credit-scoring",
+      "label": "Credit Scoring"
+    },
+    {
+      "slug": "differentiated-instruction",
+      "label": "Differentiated Instruction"
+    },
+    {
       "slug": "digital-society-harms",
       "label": "Digital Society Harms"
     },
@@ -654,13 +658,339 @@
       "label": "EU AI Act"
     },
     {
+      "slug": "face-detection",
+      "label": "Face Detection"
+    },
+    {
+      "slug": "imagenet",
+      "label": "ImageNet"
+    },
+    {
       "slug": "ms-phi-models",
       "label": "MS Phi models"
+    },
+    {
+      "slug": "opaque-ai",
+      "label": "Opaque AI"
+    },
+    {
+      "slug": "post-market-monitoring",
+      "label": "Post-Market Monitoring"
+    },
+    {
+      "slug": "unregulated-deployment",
+      "label": "Unregulated Deployment"
+    },
+    {
+      "slug": "word2vec",
+      "label": "Word2Vec"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://doi.org/10.6028/NIST.SP.1270"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1901.10002"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1908.09635"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.science.org/doi/10.1126/science.aax2342"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1706.09847"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1136/amiajnl-2011-000089"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/1401890.1401959"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://supreme.justia.com/cases/federal/us/401/424/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1301.6822"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.propublica.org/article/machine-bias-risk-assessments-in-criminal-sentencing"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://proceedings.mlr.press/v81/buolamwini18a.html"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.reuters.com/article/us-amazon-com-jobs-automation-insight-idUSKCN1MK08G"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://doi.org/10.6028/NIST.IR.8280"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1610.02413"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1104.3913"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1703.06856"
+    },
+    {
+      "id": "17",
+      "rel": "standard",
+      "resource": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XIV/part-1607"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1609.05807"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1703.00056"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://fairmlbook.org/"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://chicagounbound.uchicago.edu/uclf/vol1989/iss1/8/"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1711.05144"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1007/s10115-011-0463-8"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1412.3756"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://proceedings.mlr.press/v28/zemel13.html"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1801.07593"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1803.02453"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1709.02012"
+    },
+    {
+      "id": "29",
+      "rel": "standard",
+      "resource": "https://www.evs.ee/en/cen-clc-iso-iec-ts-12791-2024"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/how-do-we-ensure-fairness-in-ai/"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1810.01943"
+    },
+    {
+      "id": "32",
+      "rel": "reference",
+      "resource": "https://fairlearn.org/"
+    },
+    {
+      "id": "33",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1811.05577"
+    },
+    {
+      "id": "34",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1810.03993"
+    },
+    {
+      "id": "35",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1803.09010"
+    },
+    {
+      "id": "36",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1607.06520"
+    },
+    {
+      "id": "37",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2009.11462"
+    },
+    {
+      "id": "38",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/3442188.3445922"
+    },
+    {
+      "id": "39",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1804.06876"
+    },
+    {
+      "id": "40",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2110.08193"
+    },
+    {
+      "id": "41",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2212.08073"
+    },
+    {
+      "id": "42",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    },
+    {
+      "id": "43",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/3287560.3287598"
+    },
+    {
+      "id": "44",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1803.04383"
+    },
+    {
+      "id": "45",
+      "rel": "reference",
+      "resource": "https://clearinghouse.net/case/44074/"
+    },
+    {
+      "id": "46",
+      "rel": "reference",
+      "resource": "https://www.bailii.org/ew/cases/EWCA/Civ/2020/1058.html"
+    },
+    {
+      "id": "47",
+      "rel": "reference",
+      "resource": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBDHA:2020:1878"
+    },
+    {
+      "id": "49",
+      "rel": "reference",
+      "resource": "https://www.europarl.europa.eu/RegData/etudes/BRIE/2026/782651/EPRS_BRI(2026)782651_EN.pdf"
+    },
+    {
+      "id": "50",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "51",
+      "rel": "standard",
+      "resource": "https://www.legislation.gov.uk/ukpga/2010/15/section/19"
+    },
+    {
+      "id": "52",
+      "rel": "standard",
+      "resource": "https://www.legislation.gov.uk/ukpga/2010/15/section/149"
+    },
+    {
+      "id": "53",
+      "rel": "reference",
+      "resource": "https://ico.org.uk/about-the-ico/what-we-do/legislation-we-cover/data-use-and-access-act-2025/the-data-use-and-access-act-2025-duaa-summary-of-the-changes/data-protection/"
+    },
+    {
+      "id": "54",
+      "rel": "reference",
+      "resource": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/automated-decision-making/"
+    },
+    {
+      "id": "55",
+      "rel": "standard",
+      "resource": "https://www.gov.uk/government/publications/algorithmic-transparency-recording-standard-mandatory-scope-and-exemptions-policy"
+    },
+    {
+      "id": "56",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/publications/cdei-publishes-review-into-bias-in-algorithmic-decision-making"
+    },
+    {
+      "id": "57",
+      "rel": "standard",
+      "resource": "https://www.nist.gov/itl/ai-risk-management-framework"
+    },
+    {
+      "id": "58",
+      "rel": "reference",
+      "resource": "https://www.bakerbotts.com/thought-leadership/publications/2026/january/us-ai-law-update"
+    },
+    {
+      "id": "59",
+      "rel": "reference",
+      "resource": "https://www.ropesdataphiles.com/2026/05/colorado-scales-back-ai-law-with-targeted-implications-for-health-care/"
+    },
+    {
+      "id": "60",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/77607.html"
+    },
+    {
+      "id": "61",
+      "rel": "standard",
+      "resource": "https://standards.ieee.org/ieee/7003/11357/"
+    }
+  ]
 }

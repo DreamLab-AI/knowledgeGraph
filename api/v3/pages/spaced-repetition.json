@@ -29,8 +29,8 @@
     "hasPart": [],
     "requires": [
       {
-        "id": "urn:ngm:class:educational-technology",
-        "label": "Educational Technology"
+        "id": "urn:ngm:class:education-technology",
+        "label": "Education Technology"
       },
       {
         "id": "urn:ngm:class:cognitive-science",
@@ -85,8 +85,8 @@
         "label": "Adaptive Learning"
       },
       {
-        "id": "urn:ngm:class:educational-technology",
-        "label": "Educational Technology"
+        "id": "urn:ngm:class:education-technology",
+        "label": "Education Technology"
       }
     ],
     "relatedTo": [
@@ -217,8 +217,8 @@
         "label": "Psychometrics"
       },
       {
-        "id": "urn:ngm:class:real-time-data-processing",
-        "label": "Real-Time Data Processing"
+        "id": "urn:ngm:class:real-time-processing",
+        "label": "Real-time Processing"
       },
       {
         "id": "urn:ngm:class:accessibility",
@@ -251,8 +251,8 @@
         "label": "Metacognition"
       },
       {
-        "id": "urn:ngm:class:collaborative-systems-modality-learning",
-        "label": "Collaborative Learning"
+        "id": "urn:ngm:class:collective-learning",
+        "label": "Collective Learning"
       },
       {
         "id": "urn:ngm:class:competency-based-education",
@@ -383,16 +383,16 @@
         "label": "Augmented Reality"
       },
       {
+        "id": "urn:ngm:class:data-governance",
+        "label": "Data Governance"
+      },
+      {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:virtual-reality",
-        "label": "Virtual Reality"
-      },
-      {
-        "id": "urn:ngm:class:association-rule-learning",
-        "label": "Association Rule Learning"
+        "id": "urn:ngm:class:machine-learning",
+        "label": "Machine Learning"
       }
     ],
     "uses": [
@@ -493,8 +493,8 @@
         "label": "xAPI"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       }
     ],
     "partOf": [
@@ -529,8 +529,8 @@
         "label": "Gamification"
       },
       {
-        "id": "urn:ngm:class:multi-modal-learning",
-        "label": "Multi-Modal Learning"
+        "id": "urn:ngm:class:multimodal-ai-architecture-learning",
+        "label": "Multimodal Learning"
       },
       {
         "id": "urn:ngm:class:open-learner-model",

@@ -14,7 +14,7 @@ hasPart:
   - urn:ngm:class:proof-of-stake
   - urn:ngm:class:nakamoto-consensus
   - urn:ngm:class:delegated-proof-of-stake
-  - urn:ngm:class:practical-byzantine-fault-tolerance
+  - urn:ngm:class:pbft
   - urn:ngm:class:tendermint
 requires:
   - urn:ngm:class:peer-to-peer-network
@@ -31,17 +31,17 @@ dependsOn:
   - urn:ngm:class:merkle-tree
 contrastsWith:
   - urn:ngm:class:centralised-database
-  - urn:ngm:class:raft-consensus
+  - urn:ngm:class:raft
   - urn:ngm:class:paxos
 bridgesTo:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:decentralised-governance
 uses:
   - urn:ngm:class:game-theory
   - urn:ngm:class:public-key-cryptography
 partOf:
   - urn:ngm:class:blockchain-protocol
-  - urn:ngm:class:distributed-ledger-technology
+  - urn:ngm:class:distributed-ledger
 relatedTo:
   - urn:ngm:class:blockchain-ledger
   - urn:ngm:class:fork-choice-rule

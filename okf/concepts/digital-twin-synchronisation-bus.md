@@ -14,8 +14,6 @@ hasPart:
   - urn:ngm:class:message-broker
   - urn:ngm:class:state-synchronisation
   - urn:ngm:class:event-stream-processor
-  - urn:ngm:class:state-synchronisation
-  - urn:ngm:class:conflict-resolution
 requires:
   - urn:ngm:class:event-log
   - urn:ngm:class:message-queue

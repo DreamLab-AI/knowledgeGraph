@@ -10,7 +10,6 @@ quality: 0.72
 is-a:
   - urn:ngm:class:blockchain-infrastructure
   - urn:ngm:class:network-component
-  - urn:ngm:class:blockchain-domain
 hasPart:
   - urn:ngm:class:price-oracle
   - urn:ngm:class:data-feed
@@ -26,7 +25,7 @@ enables:
   - urn:ngm:class:cross-chain-bridge
 dependsOn:
   - urn:ngm:class:external-data-source
-  - urn:ngm:class:provider
+  - urn:ngm:class:ai-provider
 implements:
   - urn:ngm:class:oracle-network
 contrastsWith:

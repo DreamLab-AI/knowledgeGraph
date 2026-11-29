@@ -4,7 +4,7 @@ type: Class
 title: Bayesian Optimisation
 resource: urn:ngm:class:bayesian-optimisation
 domain: machine-learning
-description: Bayesian Optimisation is a sequential, sample-efficient strategy for optimising expensive black-box objective functions by constructing a probabilistic surrogate model — most commonly a Gaussian Process — over the function's input space, then using an acquisition function to select the next evaluation point by trading off exploration of uncertain regions against exploitation of known optima. The m
+description: "Bayesian optimisation is a sequential strategy for finding the maximum or minimum of an expensive black-box function using few evaluations. It fits a probabilistic surrogate model, usually a Gaussian process, to the observations made so far, then uses an acquisition function to choose the next point by balancing exploration of uncertain regions against exploitation of promising ones. It is widely "
 maturity: established
 quality: 0.93
 is-a:
@@ -35,7 +35,6 @@ enables:
   - urn:ngm:class:automated-design
   - urn:ngm:class:multi-objective-optimisation
   - urn:ngm:class:self-driving-laboratory
-  - urn:ngm:class:automated-design
   - urn:ngm:class:drug-discovery
   - urn:ngm:class:material-science
   - urn:ngm:class:protein-engineering
@@ -81,7 +80,6 @@ supports:
   - urn:ngm:class:drug-discovery
   - urn:ngm:class:material-science
   - urn:ngm:class:robotics
-  - urn:ngm:class:material-science
   - urn:ngm:class:hyperparameter-tuning
   - urn:ngm:class:auto-ml
   - urn:ngm:class:model-predictive-control
@@ -96,15 +94,14 @@ relatedTo:
   - urn:ngm:class:exploration-exploitation-tradeoff
   - urn:ngm:class:uncertainty-quantification
   - urn:ngm:class:transfer-learning
-  - urn:ngm:class:exploration-exploitation-tradeoff
   - urn:ngm:class:multi-fidelity-optimisation
   - urn:ngm:class:gaussian-process-regression
   - urn:ngm:class:hyperparameter-optimisation
   - urn:ngm:class:variational-inference
   - urn:ngm:class:sparse-gaussian-process
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Bayesian Optimisation
 
-Bayesian Optimisation is a sequential, sample-efficient strategy for optimising expensive black-box objective functions by constructing a probabilistic surrogate model — most commonly a Gaussian Process — over the function's input space, then using an acquisition function to select the next evaluation point by trading off exploration of uncertain regions against exploitation of known optima. The method accumulates knowledge about the objective between evaluations, making it uniquely valuable when each function evaluation is computationally or financially costly. It maintains a posterior distribution over the objective that quantifies uncertainty and guides convergence to a global optimum with far fewer evaluations than grid search or random search. Applications span hyperparameter tuning, neural architecture search, drug discovery, materials science, and robotics controller design.
+Bayesian optimisation is a sequential strategy for finding the maximum or minimum of an expensive black-box function using few evaluations. It fits a probabilistic surrogate model, usually a Gaussian process, to the observations made so far, then uses an acquisition function to choose the next point by balancing exploration of uncertain regions against exploitation of promising ones. It is widely used for hyperparameter tuning, experiment design and autonomous laboratories.

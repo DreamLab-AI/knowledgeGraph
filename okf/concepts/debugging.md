@@ -18,7 +18,7 @@ dependsOn:
 implements:
   - urn:ngm:class:software-testing
 contrastsWith:
-  - urn:ngm:class:testing
+  - urn:ngm:class:software-testing
 bridgesTo:
   - urn:ngm:class:devops
 uses:

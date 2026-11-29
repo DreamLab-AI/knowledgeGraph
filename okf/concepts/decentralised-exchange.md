@@ -4,7 +4,7 @@ type: Class
 title: Decentralised Exchange
 resource: urn:ngm:class:decentralised-exchange
 domain: blockchain
-description: A Decentralized Exchange (DEX) is a peer-to-peer cryptoasset trading protocol implemented as a set of Smart Contract state machines on one or more public blockchains that enables non-custodial atomic swaps between digital assets without a centralised matching engine, custodial wallet, or oper...
+description: A decentralised exchange (DEX) is a non-custodial cryptoasset trading venue implemented as smart contracts on a public blockchain, in which users swap tokens directly from their own wallets and settlement happens on-chain without a custodial operator. Most DEXs price trades against liquidity pools using an automated market maker formula, while others match orders on an on-chain or hybrid order boo
 maturity: established
 quality: 0.72
 is-a:
@@ -12,7 +12,7 @@ is-a:
   - urn:ngm:class:bc-defi-and-economics
   - urn:ngm:class:marketplace
   - urn:ngm:class:financial-protocol
-  - urn:ngm:class:blockchain-application
+  - urn:ngm:class:decentralised-application
   - urn:ngm:class:decentralised-finance-primitive
   - urn:ngm:class:trading-venue
 hasPart:
@@ -26,7 +26,8 @@ hasPart:
   - urn:ngm:class:smart-contract
   - urn:ngm:class:pool-manager
   - urn:ngm:class:liquidity-provider-token
-  - urn:ngm:class:concentrated-liquidity
+  - urn:ngm:class:price-oracle
+  - urn:ngm:class:trading-interface
 requires:
   - urn:ngm:class:smart-contract
   - urn:ngm:class:liquidity-pool
@@ -39,7 +40,9 @@ requires:
   - urn:ngm:class:gas-fee-market
   - urn:ngm:class:smart-contract-platform
   - urn:ngm:class:token-standard
-  - urn:ngm:class:self-custody
+  - urn:ngm:class:blockchain
+  - urn:ngm:class:consensus-mechanism
+  - urn:ngm:class:digital-wallet
 enables:
   - urn:ngm:class:permissionless-trading
   - urn:ngm:class:self-custody
@@ -50,10 +53,19 @@ enables:
   - urn:ngm:class:liquidity-provision
   - urn:ngm:class:composable-finance
   - urn:ngm:class:long-tail-asset-listing
+  - urn:ngm:class:decentralized-trading
+  - urn:ngm:class:price-discovery
+dependsOn:
+  - urn:ngm:class:ethereum
+  - urn:ngm:class:ethereum-smart-contract-platform-virtual-machine
+  - urn:ngm:class:solana
+  - urn:ngm:class:erc-20
+  - urn:ngm:class:smart-contract
+  - urn:ngm:class:cryptographic-signature
+  - urn:ngm:class:blockchain-oracle
 implements:
   - urn:ngm:class:decentralised-finance
   - urn:ngm:class:concentrated-liquidity
-  - urn:ngm:class:constant-product-formula
   - urn:ngm:class:constant-product-formula
   - urn:ngm:class:batch-auction-matching
   - urn:ngm:class:intent-based-execution
@@ -70,6 +82,7 @@ bridgesTo:
   - urn:ngm:class:financial-market
   - urn:ngm:class:automated-market-maker
   - urn:ngm:class:order-book
+  - urn:ngm:class:blockchain
 uses:
   - urn:ngm:class:consensus-mechanism
   - urn:ngm:class:cryptographic-signature
@@ -78,13 +91,14 @@ uses:
   - urn:ngm:class:dutch-auction
   - urn:ngm:class:stable-swap-invariant
   - urn:ngm:class:threshold-signature-scheme
-  - urn:ngm:class:stable-swap-invariant
   - urn:ngm:class:geometric-mean-invariant
   - urn:ngm:class:tick-based-liquidity
   - urn:ngm:class:flash-accounting
   - urn:ngm:class:hooks-pattern
+supports:
+  - urn:ngm:class:composability
 relatedTo:
-  - urn:ngm:class:miner-extractable-value
+  - urn:ngm:class:mev
   - urn:ngm:class:impermanent-loss
   - urn:ngm:class:slippage
   - urn:ngm:class:governance-token
@@ -95,9 +109,10 @@ relatedTo:
   - urn:ngm:class:stablecoin
   - urn:ngm:class:vampire-attack
   - urn:ngm:class:aggregator
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:smart-contract
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Decentralised Exchange
 
-A Decentralized Exchange (DEX) is a peer-to-peer cryptoasset trading protocol implemented as a set of Smart Contract state machines on one or more public blockchains that enables non-custodial atomic swaps between digital assets without a centralised matching engine, custodial wallet, or oper...
+A decentralised exchange (DEX) is a non-custodial cryptoasset trading venue implemented as smart contracts on a public blockchain, in which users swap tokens directly from their own wallets and settlement happens on-chain without a custodial operator. Most DEXs price trades against liquidity pools using an automated market maker formula, while others match orders on an on-chain or hybrid order book.

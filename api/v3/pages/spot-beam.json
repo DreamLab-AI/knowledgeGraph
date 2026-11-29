@@ -74,22 +74,22 @@
   },
   "sources": [
     {
-      "id": "reference",
+      "id": "1",
       "rel": "reference",
       "resource": "https://www.itu.int/dms_pubrec/itu-r/rec/s/R-REC-S.1782-1-201909-I!!PDF-E.pdf"
     },
     {
-      "id": "reference",
+      "id": "2",
       "rel": "reference",
       "resource": "https://www.esa.int/Applications/Connectivity_and_Secure_Communications/Hylas/Overview"
     },
     {
-      "id": "reference",
+      "id": "3",
       "rel": "reference",
       "resource": "https://www.esa.int/Enabling_Support/Space_Engineering_Technology/Multiple_Access_Telecom_Reconfigurable_Intersatellites"
     },
     {
-      "id": "reference",
+      "id": "4",
       "rel": "reference",
       "resource": "https://www.itu.int/dms_pub/itu-r/opb/rep/R-REP-M.2205-2010-PDF-E.pdf"
     }

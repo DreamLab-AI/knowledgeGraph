@@ -13,11 +13,11 @@ requires:
   - urn:ngm:class:edge-computing
   - urn:ngm:class:embedded-system
 enables:
-  - urn:ngm:class:edge-ai-system
+  - urn:ngm:class:edge-ai
   - urn:ngm:class:embedded-ai-frameworks
   - urn:ngm:class:federated-edge-learning
 uses:
-  - urn:ngm:class:npu
+  - urn:ngm:class:neural-processing-unit
   - urn:ngm:class:hardware-acceleration
   - urn:ngm:class:knowledge-distillation
   - urn:ngm:class:model-compression-for-edge
@@ -25,7 +25,7 @@ uses:
 relatedTo:
   - urn:ngm:class:ai-energy-scarcity
   - urn:ngm:class:sustainable-technology
-  - urn:ngm:class:io-t-sensors
+  - urn:ngm:class:iot-sensor
   - urn:ngm:class:edge-ai-accelerator
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---

@@ -11,10 +11,10 @@ is-a:
   - urn:ngm:class:cross-chain-bridge
 enables:
   - urn:ngm:class:cross-chain-asset-transfer
-  - urn:ngm:class:cross-chain-interoperability
+  - urn:ngm:class:blockchain-interoperability
 dependsOn:
   - urn:ngm:class:ethereum
-  - urn:ngm:class:layer-2-solutions
+  - urn:ngm:class:layer2
 uses:
   - urn:ngm:class:liquidity-pool
   - urn:ngm:class:liquidity-provider

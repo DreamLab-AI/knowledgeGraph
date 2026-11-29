@@ -3,13 +3,13 @@ okf_version: "0.2"
 type: Class
 title: DiLoCo
 resource: urn:ngm:class:di-lo-co
-domain: ai
-description: DiLoCo (Distributed Low-Communication training) is a method for training large language models across loosely connected, geographically distributed compute clusters with minimal inter-node communication. Workers perform many local optimisation steps before periodically synchronising via an outer optimiser, drastically reducing the bandwidth and latency demands of conventional data-parallel trainin
-maturity: active-research
+domain: artificial-intelligence
+description: DiLoCo (Distributed Low-Communication training) is an optimisation algorithm, introduced by Google DeepMind researchers in 2023, for training language models on several poorly connected clusters of accelerators. Each worker runs many steps of a local AdamW optimiser, then the workers average their weight changes and apply them through an outer Nesterov-momentum optimiser. Communication therefore h
+maturity: emerging
 quality: 0.95
 is-a:
   - urn:ngm:class:distributed-computing
-  - urn:ngm:class:distributed-ai-training
+  - urn:ngm:class:distributed-training
   - urn:ngm:class:federated-learning
   - urn:ngm:class:distributed-training
 hasPart:
@@ -51,6 +51,7 @@ implements:
   - urn:ngm:class:data-parallelism
   - urn:ngm:class:gradient-descent
   - urn:ngm:class:nesterov-momentum
+  - urn:ngm:class:gradient-aggregation
 contrastsWith:
   - urn:ngm:class:synchronous-data-parallelism
   - urn:ngm:class:centralised-training
@@ -79,8 +80,6 @@ standardizedBy:
   - urn:ngm:class:apache-license-2-0
 relatedTo:
   - urn:ngm:class:prime-intellect
-  - urn:ngm:class:distributed-ai-training
-  - urn:ngm:class:federated-learning
   - urn:ngm:class:bittensor
   - urn:ngm:class:asynchronous-rl
   - urn:ngm:class:gradient-compression
@@ -89,14 +88,13 @@ relatedTo:
   - urn:ngm:class:ai-energy-optimisation
   - urn:ngm:class:decentralised-ai
   - urn:ngm:class:federated-edge-learning
-  - urn:ngm:class:distributed-training
   - urn:ngm:class:collective-communication
   - urn:ngm:class:asynchronous-communication
   - urn:ngm:class:adam-optimiser
   - urn:ngm:class:ai-energy-scarcity
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:30:00Z"}
 ---
 
 # DiLoCo
 
-DiLoCo (Distributed Low-Communication training) is a method for training large language models across loosely connected, geographically distributed compute clusters with minimal inter-node communication. Workers perform many local optimisation steps before periodically synchronising via an outer optimiser, drastically reducing the bandwidth and latency demands of conventional data-parallel training. It enables collaborative model training over the public internet rather than within a single tightly coupled datacentre.
+DiLoCo (Distributed Low-Communication training) is an optimisation algorithm, introduced by Google DeepMind researchers in 2023, for training language models on several poorly connected clusters of accelerators. Each worker runs many steps of a local AdamW optimiser, then the workers average their weight changes and apply them through an outer Nesterov-momentum optimiser. Communication therefore happens once per few hundred steps rather than every step, which makes training across the public internet practical.

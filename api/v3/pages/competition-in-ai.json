@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Competition in AI is the multi-dimensional race dynamics \u2014 geopolitical, corporate, research, and regulatory \u2014 through which nation-states, hyperscaler enterprises, independent laboratories, open-source collectives, and frontier-model providers compete for technological leadership in artificial i...",
+  "definition": "Competition in AI is the rivalry among nation-states, large technology firms, independent laboratories and open-source communities for technological leadership in artificial intelligence, played out over frontier models and their critical inputs: compute, data, talent and capital. It is shaped by export controls, regulation and competition-law oversight, and regulators such as the UK Competition and Markets Authority have warned that control of those inputs by a few incumbents could restrict entry and choice in foundation model markets.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-governance-and-ethics",
@@ -72,8 +72,8 @@
         "label": "Export Controls"
       },
       {
-        "id": "urn:ngm:class:frontier-models",
-        "label": "Frontier Models"
+        "id": "urn:ngm:class:frontier-ai",
+        "label": "Frontier AI"
       },
       {
         "id": "urn:ngm:class:open-source-ai",
@@ -86,6 +86,10 @@
       {
         "id": "urn:ngm:class:ai-safety",
         "label": "AI Safety"
+      },
+      {
+        "id": "urn:ngm:class:frontier-ai-competition",
+        "label": "Frontier AI Competition"
       }
     ],
     "requires": [
@@ -112,10 +116,6 @@
       {
         "id": "urn:ngm:class:training-data",
         "label": "Training Data"
-      },
-      {
-        "id": "urn:ngm:class:regulatory-frameworks",
-        "label": "Regulatory Frameworks"
       }
     ],
     "enables": [
@@ -218,12 +218,16 @@
       {
         "id": "urn:ngm:class:geopolitics",
         "label": "Geopolitics"
+      },
+      {
+        "id": "urn:ngm:class:ai-geopolitics",
+        "label": "AI Geopolitics"
       }
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:agentic-ai-systems",
-        "label": "Agentic AI Systems"
+        "id": "urn:ngm:class:agentic-ai",
+        "label": "Agentic AI"
       },
       {
         "id": "urn:ngm:class:inference-optimisation",
@@ -256,7 +260,7 @@
         "label": "Innovation Ecosystems"
       },
       {
-        "id": "urn:ngm:class:national-ai-strategies",
+        "id": "urn:ngm:class:national-ai-strategy",
         "label": "National AI Strategies"
       },
       {
@@ -280,10 +284,6 @@
       {
         "id": "urn:ngm:class:eu-ai-act",
         "label": "EU AI Act"
-      },
-      {
-        "id": "urn:ngm:class:nist-ai-risk-management-framework",
-        "label": "NIST AI Risk Management Framework"
       }
     ],
     "partOf": [],
@@ -305,12 +305,8 @@
         "label": "Anthropic"
       },
       {
-        "id": "urn:ngm:class:frontier-models",
-        "label": "Frontier Models"
-      },
-      {
-        "id": "urn:ngm:class:geopolitics",
-        "label": "Geopolitics"
+        "id": "urn:ngm:class:frontier-ai",
+        "label": "Frontier AI"
       },
       {
         "id": "urn:ngm:class:meta-ai",
@@ -329,8 +325,8 @@
         "label": "OpenAI Research Organisation"
       },
       {
-        "id": "urn:ngm:class:mistral-ai-open-weight-model-family",
-        "label": "Mistral AI"
+        "id": "urn:ngm:class:ai-model-competition",
+        "label": "AI Model Competition"
       }
     ]
   },
@@ -387,10 +383,6 @@
         "label": "AI Ethics"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
-      },
-      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
       },
@@ -405,6 +397,10 @@
       {
         "id": "urn:ngm:class:algorithmic-bias",
         "label": "Algorithmic Bias"
+      },
+      {
+        "id": "urn:ngm:class:fairness",
+        "label": "Fairness"
       },
       {
         "id": "urn:ngm:class:ai-audit",
@@ -571,6 +567,12 @@
         "label": "Data Governance"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:ai-alignment",
@@ -631,8 +633,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -645,8 +647,8 @@
         "label": "AI Governance Framework"
       },
       {
-        "id": "urn:ngm:class:ai-transparency-framework",
-        "label": "Ai Transparency Framework"
+        "id": "urn:ngm:class:transparency",
+        "label": "Transparency"
       },
       {
         "id": "urn:ngm:class:ai-alignment",
@@ -672,8 +674,8 @@
   },
   "wikilinks": [
     {
-      "slug": "agentic-ai-systems",
-      "label": "Agentic AI Systems"
+      "slug": "agentic-ai",
+      "label": "Agentic AI"
     },
     {
       "slug": "ai-chips",
@@ -736,8 +738,8 @@
       "label": "Export Controls"
     },
     {
-      "slug": "frontier-models",
-      "label": "Frontier Models"
+      "slug": "frontier-ai",
+      "label": "Frontier AI"
     },
     {
       "slug": "geopolitics",
@@ -950,8 +952,8 @@
       "label": "MS Phi models"
     },
     {
-      "slug": "micropayments",
-      "label": "Micropayments"
+      "slug": "micropayment",
+      "label": "Micropayment"
     },
     {
       "slug": "model-training",
@@ -994,6 +996,10 @@
       "label": "Talent Concentration"
     },
     {
+      "slug": "technology-policy",
+      "label": "Technology Policy"
+    },
+    {
       "slug": "training-data",
       "label": "Training Data"
     },
@@ -1006,5 +1012,117 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "cma-fm-update-2024",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/news/cma-outlines-growing-concerns-in-markets-for-ai-foundation-models"
+    },
+    {
+      "id": "cma-fm-initial-report-2023",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/publications/ai-foundation-models-initial-report"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2001.08361"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2203.15556"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.bis.gov/press-release/department-commerce-revises-license-review-policy-semiconductors-exported-china"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://www.govinfo.gov/content/pkg/FR-2026-01-15/html/2026-00789.htm"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.cov.com/news-and-insights/insights/2026/01/us-commerce-department-revises-license-review-policy-for-exports-of-certain-advanced-computing-commodities-to-china-and-macau"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.edgepedia.org/deepseek-r1"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.techspot.com/news/109542-rare-disclosure-deepseek-claims-r1-model-training-cost.html"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://nomad.sc/resources/research/deepseek-moment-january-2025"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://neadoo.com/post/deepseek-what-it-is-how-it-works-chinese-ai-model-impact"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://hai.stanford.edu/ai-index/2026-ai-index-report"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://news.crunchbase.com/ai/record-breaking-funding-ai-global-q1-2026/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://news.crunchbase.com/venture/foundational-ai-startup-funding-doubled-openai-anthropic-xai-q1-2026/"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://news.crunchbase.com/venture/funding-surges-all-stages-ai-north-america-q1-2026/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://report-ai.org/indexes/state-of-ai/state-of-ai-finance/"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://hai.stanford.edu/news/inside-the-ai-index-12-takeaways-from-the-2026-report"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2212.08073"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/guidelines-gpai-providers"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.europarl.europa.eu/RegData/etudes/BRIE/2026/782651/EPRS_BRI(2026)782651_EN.pdf"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/news/tackling-ai-security-risks-to-unleash-growth-and-deliver-plan-for-change"
+    }
+  ]
 }

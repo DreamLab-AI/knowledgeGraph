@@ -13,10 +13,9 @@ is-a:
 requires:
   - urn:ngm:class:blockchain-infrastructure
   - urn:ngm:class:digital-wallet
-  - urn:ngm:class:smart-contracts
+  - urn:ngm:class:smart-contract
 enables:
   - urn:ngm:class:customer-retention
-  - urn:ngm:class:token
   - urn:ngm:class:token
   - urn:ngm:class:cross-platform-rewards
 bridgesTo:

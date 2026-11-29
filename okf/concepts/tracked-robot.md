@@ -19,7 +19,7 @@ contrastsWith:
 uses:
   - urn:ngm:class:motion-planning
   - urn:ngm:class:perception-system
-  - urn:ngm:class:slam
+  - urn:ngm:class:simultaneous-localisation-and-mapping
 partOf:
   - urn:ngm:class:robotics
 relatedTo:

@@ -66,8 +66,8 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:graphics-processing-unit",
-        "label": "Graphics Processing Unit"
+        "id": "urn:ngm:class:gpu",
+        "label": "GPU"
       },
       {
         "id": "urn:ngm:class:cloud-computing",
@@ -78,8 +78,8 @@
     "contrastsWith": [],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:non-fungible-token",
-        "label": "Non-Fungible Token"
+        "id": "urn:ngm:class:nft",
+        "label": "NFT"
       },
       {
         "id": "urn:ngm:class:distributed-storage",
@@ -96,8 +96,8 @@
         "label": "Generative AI"
       },
       {
-        "id": "urn:ngm:class:rendering-technology",
-        "label": "Rendering Technology"
+        "id": "urn:ngm:class:rendering",
+        "label": "Rendering"
       },
       {
         "id": "urn:ngm:class:physically-based-rendering",
@@ -131,7 +131,7 @@
         "label": "Digital Content Layer"
       },
       {
-        "id": "urn:ngm:class:open-usd",
+        "id": "urn:ngm:class:universal-scene-description",
         "label": "OpenUSD"
       },
       {
@@ -257,8 +257,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",

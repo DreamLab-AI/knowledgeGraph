@@ -10,7 +10,7 @@ quality: 0.8
 is-a:
   - urn:ngm:class:digital-infrastructure
 hasPart:
-  - urn:ngm:class:content-delivery-network-cdn
+  - urn:ngm:class:content-delivery-network
   - urn:ngm:class:edge-computing
 enables:
   - urn:ngm:class:video-streaming

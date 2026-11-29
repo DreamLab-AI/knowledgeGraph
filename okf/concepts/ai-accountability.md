@@ -3,8 +3,8 @@ okf_version: "0.2"
 type: Class
 title: AI Accountability
 resource: urn:ngm:class:ai-accountability
-domain: ai
-description: AI Accountability is the set of mechanisms, obligations, and institutional structures that ensure developers, deployers, and operators of AI systems can be held responsible for the outcomes those systems produce. It encompasses technical auditability, legal liability, organisational governance, and redress pathways for harms caused by algorithmic decisions. Accountability frameworks bind technical
+domain: artificial-intelligence
+description: AI accountability is the set of legal duties, organisational roles and technical records that allow the developers, providers and deployers of an artificial intelligence system to be identified, questioned and made answerable for what the system does. It differs from explainability and transparency, which describe what can be known about a system, in that it attaches consequences, such as sanction
 maturity: emerging
 quality: 0.87
 is-a:
@@ -19,7 +19,6 @@ hasPart:
   - urn:ngm:class:conformity-assessment
   - urn:ngm:class:post-market-monitoring
   - urn:ngm:class:redress-mechanism
-  - urn:ngm:class:ai-model-card
   - urn:ngm:class:ai-ethics-board
 requires:
   - urn:ngm:class:explainability
@@ -47,7 +46,6 @@ implements:
   - urn:ngm:class:iso-iec-42001
   - urn:ngm:class:gdpr
   - urn:ngm:class:oecd-ai-principles
-  - urn:ngm:class:nist-ai-risk-management-framework
 contrastsWith:
   - urn:ngm:class:voluntary-transparency
   - urn:ngm:class:self-regulation
@@ -71,20 +69,18 @@ standardizedBy:
   - urn:ngm:class:nist-ai-risk-management-framework
   - urn:ngm:class:iso-iec-42001
 relatedTo:
-  - urn:ngm:class:ai-governance
   - urn:ngm:class:ai-ethics
   - urn:ngm:class:algorithmic-accountability
   - urn:ngm:class:bias-mitigation-techniques
   - urn:ngm:class:liability
-  - urn:ngm:class:bias-mitigation-techniques
   - urn:ngm:class:ai-ethics-board
   - urn:ngm:class:information-commissioner-s-office
   - urn:ngm:class:centre-for-data-ethics-and-innovation
   - urn:ngm:class:iso-iec-jtc-1-sc-42
   - urn:ngm:class:gdpr
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:45:00Z"}
 ---
 
 # AI Accountability
 
-AI Accountability is the set of mechanisms, obligations, and institutional structures that ensure developers, deployers, and operators of AI systems can be held responsible for the outcomes those systems produce. It encompasses technical auditability, legal liability, organisational governance, and redress pathways for harms caused by algorithmic decisions. Accountability frameworks bind technical transparency measures to enforceable consequences, distinguishing it from voluntary explainability efforts. Effective AI accountability requires clear assignment of responsibility across the AI value chain—from data collection through deployment and monitoring.
+AI accountability is the set of legal duties, organisational roles and technical records that allow the developers, providers and deployers of an artificial intelligence system to be identified, questioned and made answerable for what the system does. It differs from explainability and transparency, which describe what can be known about a system, in that it attaches consequences, such as sanctions, liability and redress, to the people and institutions responsible for it.

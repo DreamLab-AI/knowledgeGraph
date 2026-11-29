@@ -9,7 +9,6 @@ maturity: established
 quality: 0.72
 is-a:
   - urn:ngm:class:ai-research-area
-  - urn:ngm:class:owl-thing
 hasPart:
   - urn:ngm:class:singular-value-decomposition
   - urn:ngm:class:tensor
@@ -26,7 +25,6 @@ enables:
   - urn:ngm:class:neural-network
   - urn:ngm:class:dimensionality-reduction
   - urn:ngm:class:regression
-  - urn:ngm:class:computer-vision-domain
 bridgesTo:
   - urn:ngm:class:graph-theory
   - urn:ngm:class:information-theory

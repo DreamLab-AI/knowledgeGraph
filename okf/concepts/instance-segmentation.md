@@ -15,7 +15,7 @@ requires:
   - urn:ngm:class:convolutional-neural-network
 enables:
   - urn:ngm:class:scene-understanding
-  - urn:ngm:class:robotic-manipulation
+  - urn:ngm:class:manipulation
   - urn:ngm:class:autonomous-driving
   - urn:ngm:class:medical-image-analysis
 dependsOn:

@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "RobotStandard is a normative technical instrument \u2014 a specification, guideline, or regulation \u2014 issued by a recognised standards development organisation (SDO) or regulatory body to define mandatory or voluntary safety requirements, performance criteria, interoperability protocols, and terminolog...",
+  "definition": "A robot standard is a published technical document, issued by an international, regional or national standards body, that sets out safety requirements, terminology, test methods, performance criteria or data models for robots and robot systems. Most are voluntary, but standards cited as harmonised under product legislation, such as the EU Machinery Regulation, give manufacturers a recognised route to presume conformity with legal safety requirements.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:robo-safety-and-standards",
@@ -132,10 +132,6 @@
       {
         "id": "urn:ngm:class:risk-assessment",
         "label": "Risk Assessment"
-      },
-      {
-        "id": "urn:ngm:class:safety-measure",
-        "label": "Protective Measure"
       }
     ],
     "enables": [
@@ -164,10 +160,6 @@
         "label": "Safe Human-Robot Collaboration"
       },
       {
-        "id": "urn:ngm:class:human-robot-collaboration",
-        "label": "Safe Human-Robot Collaboration"
-      },
-      {
         "id": "urn:ngm:class:robot-interoperability",
         "label": "Robot Interoperability"
       },
@@ -178,10 +170,6 @@
       {
         "id": "urn:ngm:class:robot-skill-transfer",
         "label": "Robot Skill Transfer"
-      },
-      {
-        "id": "urn:ngm:class:io-t-integration",
-        "label": "IIoT Integration"
       }
     ],
     "dependsOn": [
@@ -256,20 +244,8 @@
         "label": "EHSR Framework"
       },
       {
-        "id": "urn:ngm:class:owl-2-web-ontology-language",
-        "label": "OWL Ontology"
-      },
-      {
         "id": "urn:ngm:class:opc-ua-nodeset",
         "label": "OPC UA NodeSet"
-      },
-      {
-        "id": "urn:ngm:class:rb-0105-speed-and-separation-monitoring",
-        "label": "Speed and Separation Monitoring"
-      },
-      {
-        "id": "urn:ngm:class:rb-0101-performance-level",
-        "label": "Performance Level Method"
       }
     ],
     "contrastsWith": [
@@ -291,7 +267,7 @@
       },
       {
         "id": "urn:ngm:class:ros-industrial",
-        "label": "ROS Industrial"
+        "label": "ROS-Industrial"
       },
       {
         "id": "urn:ngm:class:voluntary-guideline",
@@ -337,20 +313,12 @@
         "label": "Risk Graph Method"
       },
       {
-        "id": "urn:ngm:class:rb-0101-performance-level",
-        "label": "Performance Level"
-      },
-      {
-        "id": "urn:ngm:class:force-torque-sensor",
-        "label": "Force Torque Sensing"
-      },
-      {
         "id": "urn:ngm:class:slam-navigation",
         "label": "SLAM Navigation"
       },
       {
-        "id": "urn:ngm:class:owl-2-web-ontology-language",
-        "label": "OWL 2 DL"
+        "id": "urn:ngm:class:fault-tree-analysis",
+        "label": "Fault Tree Analysis"
       }
     ],
     "supports": [
@@ -379,24 +347,8 @@
         "label": "Swarm Robotics"
       },
       {
-        "id": "urn:ngm:class:collaborative-systems-modality-robot",
-        "label": "Collaborative Robot"
-      },
-      {
-        "id": "urn:ngm:class:industrial-robots",
-        "label": "Industrial Robots"
-      },
-      {
         "id": "urn:ngm:class:personal-care-robots",
         "label": "Personal Care Robots"
-      },
-      {
-        "id": "urn:ngm:class:exoskeletons",
-        "label": "Exoskeletons"
-      },
-      {
-        "id": "urn:ngm:class:surgical-robots",
-        "label": "Surgical Robots"
       },
       {
         "id": "urn:ngm:class:driverless-industrial-trucks",
@@ -435,10 +387,6 @@
       {
         "id": "urn:ngm:class:ria",
         "label": "RIA"
-      },
-      {
-        "id": "urn:ngm:class:bsi-germany",
-        "label": "BSI"
       },
       {
         "id": "urn:ngm:class:din",
@@ -536,20 +484,12 @@
         "label": "IEC 62061"
       },
       {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
-      },
-      {
         "id": "urn:ngm:class:collaborative-systems-modality-robot",
         "label": "Collaborative Robot"
       },
       {
         "id": "urn:ngm:class:autonomous-mobile-robots",
         "label": "Autonomous Mobile Robots"
-      },
-      {
-        "id": "urn:ngm:class:industrial-safety",
-        "label": "Industrial Safety"
       },
       {
         "id": "urn:ngm:class:functional-safety",
@@ -725,16 +665,16 @@
         "label": "rb 0090 emergency stop"
       },
       {
+        "id": "urn:ngm:class:gl-tf",
+        "label": "glTF"
+      },
+      {
         "id": "urn:ngm:class:standards-conformance",
         "label": "Conformance Clause"
       },
       {
-        "id": "urn:ngm:class:collaborative-systems-modality-robotics",
-        "label": "Collaborative Robotics"
-      },
-      {
-        "id": "urn:ngm:class:computer-vision",
-        "label": "Computer Vision"
+        "id": "urn:ngm:class:web-xr",
+        "label": "WebXR"
       }
     ],
     "requires": [
@@ -747,8 +687,16 @@
         "label": "Governance Framework"
       },
       {
-        "id": "urn:ngm:class:actuators",
-        "label": "Actuators"
+        "id": "urn:ngm:class:reference-implementation",
+        "label": "Reference Implementation"
+      },
+      {
+        "id": "urn:ngm:class:standards-conformance-testing",
+        "label": "Conformance Testing"
+      },
+      {
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
       },
       {
         "id": "urn:ngm:class:control-system",
@@ -759,16 +707,8 @@
         "label": "Kinematics"
       },
       {
-        "id": "urn:ngm:class:sensors",
-        "label": "Sensors"
-      },
-      {
-        "id": "urn:ngm:class:data-centre",
-        "label": "Data Center"
-      },
-      {
-        "id": "urn:ngm:class:hardware",
-        "label": "Hardware"
+        "id": "urn:ngm:class:sensor",
+        "label": "Sensor"
       }
     ],
     "enables": [
@@ -777,8 +717,16 @@
         "label": "Compliance"
       },
       {
+        "id": "urn:ngm:class:cross-platform-interoperability",
+        "label": "Cross-Platform Interoperability"
+      },
+      {
         "id": "urn:ngm:class:interoperability",
         "label": "Interoperability"
+      },
+      {
+        "id": "urn:ngm:class:protocol-compatibility",
+        "label": "Protocol Compatibility"
       },
       {
         "id": "urn:ngm:class:quality-assurance",
@@ -789,20 +737,12 @@
         "label": "Safety"
       },
       {
+        "id": "urn:ngm:class:vendor-neutrality",
+        "label": "Vendor Neutrality"
+      },
+      {
         "id": "urn:ngm:class:autonomous-manufacturing",
         "label": "Autonomous Manufacturing"
-      },
-      {
-        "id": "urn:ngm:class:humanoid-robotics",
-        "label": "Humanoid Robotics"
-      },
-      {
-        "id": "urn:ngm:class:industrial-automation",
-        "label": "IndustrialAutomation"
-      },
-      {
-        "id": "urn:ngm:class:precision-manufacturing",
-        "label": "Precision Engineering"
       }
     ],
     "dependsOn": [
@@ -825,8 +765,8 @@
     ],
     "implements": [
       {
-        "id": "urn:ngm:class:best-practices",
-        "label": "Best Practices"
+        "id": "urn:ngm:class:best-practice",
+        "label": "Best Practice"
       },
       {
         "id": "urn:ngm:class:specification",
@@ -839,8 +779,16 @@
     ],
     "contrastsWith": [
       {
+        "id": "urn:ngm:class:proprietary-protocol",
+        "label": "Proprietary Protocol"
+      },
+      {
         "id": "urn:ngm:class:proprietary-specification",
         "label": "Proprietary Specification"
+      },
+      {
+        "id": "urn:ngm:class:vendor-lock-in",
+        "label": "Vendor Lock-In"
       },
       {
         "id": "urn:ngm:class:human-in-the-loop",
@@ -873,8 +821,16 @@
         "label": "Data Format"
       },
       {
+        "id": "urn:ngm:class:governance",
+        "label": "Governance"
+      },
+      {
         "id": "urn:ngm:class:security-protocol",
         "label": "Security Protocol"
+      },
+      {
+        "id": "urn:ngm:class:security-standards",
+        "label": "Security Standard"
       },
       {
         "id": "urn:ngm:class:artificial-intelligence",
@@ -887,14 +843,6 @@
       {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
-      },
-      {
-        "id": "urn:ngm:class:io-t-sensors",
-        "label": "IoT Sensors"
-      },
-      {
-        "id": "urn:ngm:class:agents",
-        "label": "Intelligent Agents"
       }
     ],
     "uses": [
@@ -911,6 +859,10 @@
         "label": "Natural Language Processing"
       },
       {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      },
+      {
         "id": "urn:ngm:class:containerisation",
         "label": "Containerisation"
       },
@@ -925,10 +877,6 @@
       {
         "id": "urn:ngm:class:static-analysis",
         "label": "Static Analysis"
-      },
-      {
-        "id": "urn:ngm:class:formal-methods",
-        "label": "Formal Methods"
       }
     ],
     "supports": [
@@ -967,42 +915,42 @@
     ],
     "standardizedBy": [
       {
+        "id": "urn:ngm:class:3-d-asset-standard",
+        "label": "3D Asset Standard"
+      },
+      {
         "id": "urn:ngm:class:ieee",
         "label": "IEEE"
+      },
+      {
+        "id": "urn:ngm:class:ieee-standards-association",
+        "label": "IEEE Standards Association"
       },
       {
         "id": "urn:ngm:class:ietf",
         "label": "IETF"
       },
       {
+        "id": "urn:ngm:class:interoperability-standard",
+        "label": "Interoperability Standard"
+      },
+      {
         "id": "urn:ngm:class:iso",
         "label": "ISO"
       },
       {
+        "id": "urn:ngm:class:khronos-group",
+        "label": "Khronos Group"
+      },
+      {
         "id": "urn:ngm:class:world-wide-web-consortium",
         "label": "World Wide Web Consortium"
-      },
-      {
-        "id": "urn:ngm:class:iso-iec",
-        "label": "ISO/IEC"
-      },
-      {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
-      },
-      {
-        "id": "urn:ngm:class:ieee-std-730",
-        "label": "IEEE Std 730"
-      },
-      {
-        "id": "urn:ngm:class:iso-iec-12207",
-        "label": "ISO/IEC 12207"
       }
     ],
     "partOf": [
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -1023,20 +971,20 @@
         "label": "Robot Type"
       },
       {
+        "id": "urn:ngm:class:3-d-file-format",
+        "label": "3D File Format"
+      },
+      {
+        "id": "urn:ngm:class:metaverse-standards-forum",
+        "label": "Metaverse Standards Forum"
+      },
+      {
         "id": "urn:ngm:class:open-standard",
         "label": "Open Standard"
       },
       {
         "id": "urn:ngm:class:protocol",
         "label": "Protocol"
-      },
-      {
-        "id": "urn:ngm:class:artificial-intelligence",
-        "label": "Artificial Intelligence"
-      },
-      {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
       }
     ]
   },
@@ -1492,5 +1440,112 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2023/1230/oj/eng"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.spilma.com/en/guides/industrial-robotics-iso-10218-15066"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/73933.html"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://www.iso.org/publication/PUB200102.html"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/pdf/2602.17822"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.automate.org/robotics/news/new-ansi-a3-r15-06-2025-american-national-standard-for-industrial-robot-safety-now-available-for-purchase"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/83545.html"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/88615.html"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.iso.org/committee/5915511/x/catalogue/p/1/u/1/w/0/d/0"
+    },
+    {
+      "id": "10",
+      "rel": "standard",
+      "resource": "https://committee.iso.org/standard/53820.html"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/83498.html"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/75539.html"
+    },
+    {
+      "id": "13",
+      "rel": "standard",
+      "resource": "https://reference.opcfoundation.org/specs/OPC-40010-1/full"
+    },
+    {
+      "id": "14",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/92366.html"
+    },
+    {
+      "id": "15",
+      "rel": "standard",
+      "resource": "https://standards.ieee.org/ieee/1872/5354/"
+    },
+    {
+      "id": "16",
+      "rel": "standard",
+      "resource": "https://standards.ieee.org/ieee/1872.2/7094/"
+    },
+    {
+      "id": "17",
+      "rel": "standard",
+      "resource": "https://reference.opcfoundation.org/specs/OPC-40010-1"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1910754&ref=apar.tv"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/publications/product-regulations-by-sector-and-current-approaches-to-product-marking-ukca-and-ce-regimes/product-regulations-by-sector-and-current-approaches-to-product-marking-ukca-and-ce-regimes"
+    },
+    {
+      "id": "21",
+      "rel": "standard",
+      "resource": "https://www.legislation.gov.uk/uksi/2026/867/made/data.htm"
+    }
+  ]
 }

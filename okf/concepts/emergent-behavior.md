@@ -3,14 +3,14 @@ okf_version: "0.2"
 type: Class
 title: Emergent Behavior
 resource: urn:ngm:class:emergent-behavior
-domain: ai
-description: "Emergent Behavior is complex, system-level behaviour that arises from the interactions of many simpler components or agents and is not explicitly programmed into any individual part. In AI-driven game agents and open-world simulations it produces lifelike, unscripted dynamics from local rules and agent decisions. Emergence is valued for richness and replayability but can be hard to predict, test, "
+domain: artificial-intelligence
+description: Emergent behaviour is system-level behaviour that arises from the interactions of many simpler components and is not specified in, or readily predicted from, the rules governing any single component. It is the central phenomenon of complex systems science, seen in flocks, markets, ecosystems and simulated worlds, and it now also arises in populations of interacting AI agents. Emergence can be valu
 maturity: emerging
 quality: 0.72
 is-a:
-  - urn:ngm:class:ai-agent-system
+  - urn:ngm:class:ai-agent
   - urn:ngm:class:complex-adaptive-systems
-  - urn:ngm:class:complex-systems-science
+  - urn:ngm:class:complexity-science
 hasPart:
   - urn:ngm:class:self-organisation
   - urn:ngm:class:feedback-loop
@@ -43,7 +43,7 @@ implements:
 contrastsWith:
   - urn:ngm:class:scripted-behavior
   - urn:ngm:class:top-down-design
-  - urn:ngm:class:centralised-control
+  - urn:ngm:class:centralised-governance
   - urn:ngm:class:explicit-programming
 uses:
   - urn:ngm:class:cellular-automata
@@ -74,9 +74,9 @@ relatedTo:
   - urn:ngm:class:nonlinear-dynamics
   - urn:ngm:class:network-science
   - urn:ngm:class:chaos-theory
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:00:54Z"}
 ---
 
 # Emergent Behavior
 
-Emergent Behavior is complex, system-level behaviour that arises from the interactions of many simpler components or agents and is not explicitly programmed into any individual part. In AI-driven game agents and open-world simulations it produces lifelike, unscripted dynamics from local rules and agent decisions. Emergence is valued for richness and replayability but can be hard to predict, test, and control.
+Emergent behaviour is system-level behaviour that arises from the interactions of many simpler components and is not specified in, or readily predicted from, the rules governing any single component. It is the central phenomenon of complex systems science, seen in flocks, markets, ecosystems and simulated worlds, and it now also arises in populations of interacting AI agents. Emergence can be valuable, giving richness and adaptability, but it makes systems hard to predict, test and control.

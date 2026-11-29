@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Performance metric representing the time delay between a stimulus (user action, network request, or computation trigger) and the corresponding system response; a fundamental constraint in networked, real-time, and interactive systems spanning communication networks, distributed computing, and immersive environments.",
+  "definition": "Latency is the elapsed time between a stimulus, such as a user action, a network request or a computation trigger, and the corresponding response or effect. It is a performance metric measured in time units and applies to communication networks, memory and storage, distributed services and interactive systems.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:network-performance-metrics",
@@ -133,6 +133,10 @@
       {
         "id": "urn:ngm:class:delay-tolerant-space-networking",
         "label": "Delay-tolerant Space Networking"
+      },
+      {
+        "id": "urn:ngm:class:memory-hierarchy",
+        "label": "Memory Hierarchy"
       }
     ],
     "uses": [],
@@ -160,6 +164,18 @@
       {
         "id": "urn:ngm:class:content-delivery-network",
         "label": "Content Delivery Network"
+      },
+      {
+        "id": "urn:ngm:class:latency-optimisation",
+        "label": "Latency Optimisation"
+      },
+      {
+        "id": "urn:ngm:class:caching",
+        "label": "Caching"
+      },
+      {
+        "id": "urn:ngm:class:load-balancing",
+        "label": "Load Balancing"
       }
     ]
   },
@@ -207,12 +223,24 @@
         "label": "Content Delivery Network"
       },
       {
+        "id": "urn:ngm:class:dns",
+        "label": "DNS"
+      },
+      {
         "id": "urn:ngm:class:edge-computing",
         "label": "Edge Computing"
       },
       {
+        "id": "urn:ngm:class:load-balancer",
+        "label": "Load Balancer"
+      },
+      {
         "id": "urn:ngm:class:network-component",
         "label": "Network Component"
+      },
+      {
+        "id": "urn:ngm:class:network-function-virtualization",
+        "label": "Network Function Virtualisation"
       },
       {
         "id": "urn:ngm:class:network-protocol",
@@ -221,18 +249,6 @@
       {
         "id": "urn:ngm:class:software-defined-networking",
         "label": "Software-Defined Networking"
-      },
-      {
-        "id": "urn:ngm:class:communication-protocol",
-        "label": "Communication Protocol"
-      },
-      {
-        "id": "urn:ngm:class:distributed-system",
-        "label": "Distributed System"
-      },
-      {
-        "id": "urn:ngm:class:internet-of-things",
-        "label": "Internet of Things"
       }
     ],
     "requires": [
@@ -261,12 +277,12 @@
         "label": "Physical Layer"
       },
       {
-        "id": "urn:ngm:class:data-centre",
-        "label": "Data Center"
+        "id": "urn:ngm:class:quality-of-service",
+        "label": "Quality Of Service"
       },
       {
-        "id": "urn:ngm:class:hardware",
-        "label": "Hardware"
+        "id": "urn:ngm:class:traffic-engineering",
+        "label": "Traffic Engineering"
       }
     ],
     "enables": [
@@ -275,8 +291,8 @@
         "label": "Latency-Aware Edge AI"
       },
       {
-        "id": "urn:ngm:class:low-latency-networking",
-        "label": "Low-Latency Networking"
+        "id": "urn:ngm:class:low-latency-network",
+        "label": "Low-Latency Network"
       },
       {
         "id": "urn:ngm:class:real-time",
@@ -295,12 +311,12 @@
         "label": "Cloud Computing"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
-        "id": "urn:ngm:class:internet-of-things",
-        "label": "Internet of Things"
+        "id": "urn:ngm:class:federated-learning",
+        "label": "Federated Learning"
       }
     ],
     "dependsOn": [
@@ -309,8 +325,16 @@
         "label": "Packet Switching"
       },
       {
-        "id": "urn:ngm:class:routing",
-        "label": "Routing"
+        "id": "urn:ngm:class:bandwidth-adaptation",
+        "label": "Bandwidth Adaptation"
+      },
+      {
+        "id": "urn:ngm:class:network-protocol",
+        "label": "Network Protocol"
+      },
+      {
+        "id": "urn:ngm:class:optical-fibre",
+        "label": "Optical Fibre"
       },
       {
         "id": "urn:ngm:class:power-infrastructure",
@@ -337,8 +361,16 @@
         "label": "Best-Effort Delivery"
       },
       {
+        "id": "urn:ngm:class:compute-infrastructure",
+        "label": "Compute Infrastructure"
+      },
+      {
         "id": "urn:ngm:class:overlay-network",
         "label": "Overlay Network"
+      },
+      {
+        "id": "urn:ngm:class:storage-infrastructure",
+        "label": "Storage Infrastructure"
       },
       {
         "id": "urn:ngm:class:application-layer",
@@ -355,8 +387,16 @@
         "label": "Blockchain Network"
       },
       {
+        "id": "urn:ngm:class:decentralised-network",
+        "label": "Decentralised Network"
+      },
+      {
         "id": "urn:ngm:class:federated-learning",
         "label": "Federated Learning"
+      },
+      {
+        "id": "urn:ngm:class:inference-infrastructure",
+        "label": "AI Inference Infrastructure"
       },
       {
         "id": "urn:ngm:class:data",
@@ -369,14 +409,6 @@
       {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
-      },
-      {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
-      },
-      {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
       }
     ],
     "uses": [
@@ -391,6 +423,10 @@
       {
         "id": "urn:ngm:class:traffic-shaping",
         "label": "Traffic Shaping"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -423,8 +459,8 @@
         "label": "Autonomous Systems"
       },
       {
-        "id": "urn:ngm:class:spatial-computing",
-        "label": "Spatial Computing"
+        "id": "urn:ngm:class:internet-of-things",
+        "label": "Internet of Things"
       }
     ],
     "standardizedBy": [
@@ -445,8 +481,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -473,6 +509,10 @@
         "label": "Network Congestion"
       },
       {
+        "id": "urn:ngm:class:5-g-network",
+        "label": "5G Networks"
+      },
+      {
         "id": "urn:ngm:class:cybersecurity",
         "label": "Cybersecurity"
       },
@@ -483,10 +523,6 @@
       {
         "id": "urn:ngm:class:quality-of-service",
         "label": "Quality Of Service"
-      },
-      {
-        "id": "urn:ngm:class:cloud-infrastructure",
-        "label": "Cloud Infrastructure"
       }
     ]
   },
@@ -496,8 +532,8 @@
       "label": "Bandwidth"
     },
     {
-      "slug": "etsi-arf-010",
-      "label": "ETSI ARF 010"
+      "slug": "etsi-gr-arf-010",
+      "label": "ETSI GR ARF 010"
     },
     {
       "slug": "measurement-tools",
@@ -594,6 +630,10 @@
       "label": "Fibre Optic Network"
     },
     {
+      "slug": "high-speed-interconnect",
+      "label": "High-Speed Interconnect"
+    },
+    {
       "slug": "inference-serving",
       "label": "Inference Serving"
     },
@@ -608,6 +648,10 @@
     {
       "slug": "model-serving",
       "label": "Model Serving"
+    },
+    {
+      "slug": "offline-operation",
+      "label": "Offline Operation"
     },
     {
       "slug": "presence",
@@ -630,6 +674,10 @@
       "label": "Transmission Delay"
     },
     {
+      "slug": "visual-fidelity",
+      "label": "Visual Fidelity"
+    },
+    {
       "slug": "v-llm",
       "label": "vLLM"
     }
@@ -638,5 +686,27 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "rfc7679-one-way-delay",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc7679.txt"
+    },
+    {
+      "id": "tail-at-scale",
+      "rel": "reference",
+      "resource": "https://cacm.acm.org/research/the-tail-at-scale/"
+    },
+    {
+      "id": "ietf-llm-benchmarking-terminology",
+      "rel": "reference",
+      "resource": "https://datatracker.ietf.org/doc/draft-gaikwad-llm-benchmarking-terminology/01/"
+    },
+    {
+      "id": "nvidia-nim-llm-metrics",
+      "rel": "reference",
+      "resource": "https://docs.nvidia.com/nim/benchmarking/llm/metrics"
+    }
+  ]
 }

@@ -44,14 +44,14 @@
     "bridgesTo": [],
     "uses": [
       {
-        "id": "urn:ngm:class:rb-0066-robot-sensor",
-        "label": "rb 0066 robot sensor"
+        "id": "urn:ngm:class:robot-sensor",
+        "label": "Robot Sensor"
       }
     ],
     "supports": [
       {
-        "id": "urn:ngm:class:rb-0047-feedback-control",
-        "label": "rb 0047 feedback control"
+        "id": "urn:ngm:class:feedback-control",
+        "label": "Feedback Control"
       },
       {
         "id": "urn:ngm:class:rb-0054-position-control",
@@ -169,7 +169,7 @@
   "inheritedRelations": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:imu",
+        "id": "urn:ngm:class:inertial-measurement-unit",
         "label": "IMU"
       },
       {
@@ -185,8 +185,8 @@
         "label": "Sensor Fusion"
       },
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
       },
       {
         "id": "urn:ngm:class:stereo-camera",
@@ -227,12 +227,12 @@
         "label": "Signal Conditioning"
       },
       {
-        "id": "urn:ngm:class:actuators",
-        "label": "Actuators"
-      },
-      {
         "id": "urn:ngm:class:control-system",
         "label": "Control System"
+      },
+      {
+        "id": "urn:ngm:class:kinematics",
+        "label": "Kinematics"
       }
     ],
     "enables": [
@@ -321,7 +321,7 @@
         "label": "Quadrature Encoding"
       },
       {
-        "id": "urn:ngm:class:series-elastic-actuation",
+        "id": "urn:ngm:class:series-elastic-actuator",
         "label": "Series Elastic Actuation"
       },
       {
@@ -377,7 +377,7 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
@@ -385,16 +385,16 @@
         "label": "Edge Computing"
       },
       {
+        "id": "urn:ngm:class:internet-of-things",
+        "label": "Internet of Things"
+      },
+      {
+        "id": "urn:ngm:class:lidar",
+        "label": "Lidar"
+      },
+      {
         "id": "urn:ngm:class:machine-learning",
         "label": "Machine Learning"
-      },
-      {
-        "id": "urn:ngm:class:spatial-computing",
-        "label": "Spatial Computing"
-      },
-      {
-        "id": "urn:ngm:class:agents",
-        "label": "Intelligent Agents"
       }
     ],
     "uses": [
@@ -415,7 +415,7 @@
         "label": "I2C"
       },
       {
-        "id": "urn:ngm:class:self-sovereign-identity-ssi",
+        "id": "urn:ngm:class:self-sovereign-identity",
         "label": "SSI Protocol"
       },
       {
@@ -461,8 +461,8 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:business-process-management",
-        "label": "Business Process Management"
+        "id": "urn:ngm:class:object-detection",
+        "label": "Object Detection"
       }
     ],
     "standardizedBy": [
@@ -475,7 +475,7 @@
         "label": "IEEE 1451 Sensor Standard"
       },
       {
-        "id": "urn:ngm:class:iso-9283-manipulating-industrial-robots-performance-criteria",
+        "id": "urn:ngm:class:iso-9283",
         "label": "ISO 9283 Robot Performance Standard"
       },
       {
@@ -503,6 +503,14 @@
       {
         "id": "urn:ngm:class:iot-device",
         "label": "IoT Device"
+      },
+      {
+        "id": "urn:ngm:class:perception-system",
+        "label": "Perception System"
+      },
+      {
+        "id": "urn:ngm:class:robotic-system",
+        "label": "Robotic System"
       },
       {
         "id": "urn:ngm:class:robotics-systems",

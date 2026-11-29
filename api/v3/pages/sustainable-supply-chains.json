@@ -120,6 +120,10 @@
     {
       "slug": "sustainable-procurement",
       "label": "Sustainable Procurement"
+    },
+    {
+      "slug": "systems-thinking",
+      "label": "Systems Thinking"
     }
   ],
   "reviewBinding": {

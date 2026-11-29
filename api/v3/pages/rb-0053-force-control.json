@@ -37,8 +37,8 @@
         "label": "rb 0067 force torque sensor"
       },
       {
-        "id": "urn:ngm:class:rb-0047-feedback-control",
-        "label": "rb 0047 feedback control"
+        "id": "urn:ngm:class:feedback-control",
+        "label": "Feedback Control"
       }
     ],
     "enables": [],
@@ -57,8 +57,8 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:rb-0056-impedance-control",
-        "label": "rb 0056 impedance control"
+        "id": "urn:ngm:class:impedance-control",
+        "label": "Impedance Control"
       },
       {
         "id": "urn:ngm:class:rb-0057-admittance-control",
@@ -177,8 +177,8 @@
         "label": "Actuator Output"
       },
       {
-        "id": "urn:ngm:class:real-time-computation",
-        "label": "Real-Time Computation"
+        "id": "urn:ngm:class:real-time-computing",
+        "label": "Real-Time Computing"
       },
       {
         "id": "urn:ngm:class:sensor-input",
@@ -201,8 +201,8 @@
         "label": "Localisation and Mapping"
       },
       {
-        "id": "urn:ngm:class:actuators",
-        "label": "Actuators"
+        "id": "urn:ngm:class:control-system",
+        "label": "Control System"
       }
     ],
     "enables": [
@@ -289,8 +289,8 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:robotic-system",
@@ -317,7 +317,7 @@
         "label": "Computer Vision"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       }
     ],
@@ -415,18 +415,14 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
       {
         "id": "urn:ngm:class:control-theory",
         "label": "Control Theory"
-      },
-      {
-        "id": "urn:ngm:class:impedance-control",
-        "label": "Impedance Control"
       },
       {
         "id": "urn:ngm:class:kinematics",
@@ -441,7 +437,7 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
@@ -451,6 +447,10 @@
       {
         "id": "urn:ngm:class:autonomous-system",
         "label": "Autonomous Systems"
+      },
+      {
+        "id": "urn:ngm:class:internet-of-things",
+        "label": "Internet of Things"
       }
     ]
   },

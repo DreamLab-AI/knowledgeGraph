@@ -17,7 +17,7 @@ hasPart:
 requires:
   - urn:ngm:class:version-control
   - urn:ngm:class:open-source-licence
-  - urn:ngm:class:software-development-process
+  - urn:ngm:class:software-development
 enables:
   - urn:ngm:class:open-source-ai
   - urn:ngm:class:collaboration-platform
@@ -29,7 +29,7 @@ bridgesTo:
   - urn:ngm:class:ai-model
   - urn:ngm:class:supply-chain-security
 uses:
-  - urn:ngm:class:software-development-process
+  - urn:ngm:class:software-development
   - urn:ngm:class:version-control
   - urn:ngm:class:software-bill-of-materials
 supports:

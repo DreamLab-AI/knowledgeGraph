@@ -4,7 +4,7 @@ type: Class
 title: Competency Based Education
 resource: urn:ngm:class:competency-based-education
 domain: artificial-intelligence
-description: Competency-Based Education is an instructional model that grants progression and credentials based on demonstrated mastery of defined competencies rather than time spent in instruction. Learners advance when they can prove they have met explicit, measurable outcomes, often supported by personalised pacing and frequent assessment. The approach relies on learning analytics and educational technology
+description: Competency-based education is an instructional model in which learners progress and earn credentials by demonstrating mastery of explicitly defined competencies, rather than by accumulating time in class. Time to mastery varies while the standard is held constant, and assessment is criterion-referenced against published outcomes. Programmes range from mastery-gated courses measured in credit hours
 maturity: established
 quality: 0.9
 is-a:
@@ -50,7 +50,6 @@ dependsOn:
 implements:
   - urn:ngm:class:mastery-learning
   - urn:ngm:class:bloom-taxonomy
-  - urn:ngm:class:bloom-s-taxonomy
   - urn:ngm:class:differentiated-instruction
   - urn:ngm:class:scaffolding
   - urn:ngm:class:zone-of-proximal-development
@@ -96,9 +95,9 @@ relatedTo:
   - urn:ngm:class:explainable-ai
   - urn:ngm:class:data-privacy
   - urn:ngm:class:machine-learning
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:00:54Z"}
 ---
 
 # Competency Based Education
 
-Competency-Based Education is an instructional model that grants progression and credentials based on demonstrated mastery of defined competencies rather than time spent in instruction. Learners advance when they can prove they have met explicit, measurable outcomes, often supported by personalised pacing and frequent assessment. The approach relies on learning analytics and educational technology to track and verify competency attainment.
+Competency-based education is an instructional model in which learners progress and earn credentials by demonstrating mastery of explicitly defined competencies, rather than by accumulating time in class. Time to mastery varies while the standard is held constant, and assessment is criterion-referenced against published outcomes. Programmes range from mastery-gated courses measured in credit hours to direct assessment programmes, and are supported by learner models, adaptive sequencing and verifiable digital credentials.

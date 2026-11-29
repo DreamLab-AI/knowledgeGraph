@@ -4,7 +4,7 @@ type: Class
 title: Threshold Cryptography
 resource: urn:ngm:class:threshold-cryptography
 domain: security
-description: Threshold cryptography is a branch of cryptography in which a secret — such as a private key, decryption key, or signing capability — is distributed among a set of n parties such that any qualifying subset of at least t parties can jointly perform the cryptographic operation, while no coalition of fewer than t parties can do so alone. The t-of-n structure provides both redundancy and distributed a
+description: Threshold cryptography is the branch of [[Cryptographic Primitive|cryptography]] in which a secret, such as a private signing or decryption key, is divided among n parties so that any t of them can jointly perform the cryptographic operation while fewer than t cannot. Because no single party holds the whole key, the scheme removes a single point of theft, loss or coercion. It covers threshold sign
 maturity: established
 quality: 0.75
 is-a:
@@ -14,12 +14,12 @@ hasPart:
   - urn:ngm:class:threshold-signature-scheme
   - urn:ngm:class:secret-sharing
 requires:
-  - urn:ngm:class:secure-multi-party-computation
+  - urn:ngm:class:multi-party-computation
   - urn:ngm:class:byzantine-fault-tolerance
 enables:
   - urn:ngm:class:cryptocurrency-storage
   - urn:ngm:class:distributed-validator-technology
-  - urn:ngm:class:privacy-preserving-technology
+  - urn:ngm:class:privacy-preserving
   - urn:ngm:class:decentralised-identity
 dependsOn:
   - urn:ngm:class:cryptographic-key-management
@@ -44,9 +44,9 @@ supports:
 relatedTo:
   - urn:ngm:class:federated-learning
   - urn:ngm:class:homomorphic-encryption
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:30:00Z"}
 ---
 
 # Threshold Cryptography
 
-Threshold cryptography is a branch of cryptography in which a secret — such as a private key, decryption key, or signing capability — is distributed among a set of n parties such that any qualifying subset of at least t parties can jointly perform the cryptographic operation, while no coalition of fewer than t parties can do so alone. The t-of-n structure provides both redundancy and distributed access control: no single party holds complete key material, eliminating single points of compromise from theft, coercion, or insider malfeasance. The three primary primitives are threshold signatures, threshold decryption, and distributed key generation (DKG), with applications spanning cryptocurrency custody, distributed certificate authorities, multi-party computation protocols, and confidential smart contract execution. Modern protocols such as CGGMP21, GG20, and FROST have brought threshold operations to practical round counts suitable for production deployment.
+Threshold cryptography is the branch of [[Cryptographic Primitive|cryptography]] in which a secret, such as a private signing or decryption key, is divided among n parties so that any t of them can jointly perform the cryptographic operation while fewer than t cannot. Because no single party holds the whole key, the scheme removes a single point of theft, loss or coercion. It covers threshold signatures, threshold decryption and distributed key generation.

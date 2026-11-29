@@ -9,13 +9,12 @@ maturity: established
 quality: 0.72
 is-a:
   - urn:ngm:class:mlops
-  - urn:ngm:class:mlops
 hasPart:
   - urn:ngm:class:metadata
 requires:
   - urn:ngm:class:data-versioning
   - urn:ngm:class:empirical-experimental-design-tracking
-  - urn:ngm:class:model-training-pipeline
+  - urn:ngm:class:training-pipeline
 enables:
   - urn:ngm:class:model-deployment
   - urn:ngm:class:model-serving
@@ -42,7 +41,6 @@ supports:
 partOf:
   - urn:ngm:class:mlops
 relatedTo:
-  - urn:ngm:class:mlops
   - urn:ngm:class:model-monitoring
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---

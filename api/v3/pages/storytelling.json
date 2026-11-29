@@ -65,8 +65,8 @@
         "label": "Narrative Content"
       },
       {
-        "id": "urn:ngm:class:storytelling-structure",
-        "label": "Storytelling Structure"
+        "id": "urn:ngm:class:narrative-structure",
+        "label": "Narrative Structure"
       }
     ]
   },
@@ -183,8 +183,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",

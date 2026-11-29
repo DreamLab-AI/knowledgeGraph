@@ -9,7 +9,6 @@ maturity: mature
 quality: 0.72
 is-a:
   - urn:ngm:class:ai-research-area
-  - urn:ngm:class:owl-thing
 requires:
   - urn:ngm:class:first-order-logic
   - urn:ngm:class:predicate-logic

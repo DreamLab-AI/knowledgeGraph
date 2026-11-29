@@ -4,7 +4,7 @@ type: Class
 title: Entropy
 resource: urn:ngm:class:entropy
 domain: machine-learning
-description: A measure of disorder or uncertainty. In thermodynamics it quantifies the unavailable energy in a system, and in information theory it quantifies the average uncertainty or information content of a source.
+description: Entropy is a measure of the number of microscopic arrangements compatible with a system's observed state, or equivalently of the average uncertainty in the outcome of a random variable. It originated in nineteenth-century thermodynamics as a state function governing the direction of heat flow, was given a statistical meaning by Boltzmann and Gibbs, and was re-derived by Claude Shannon in 1948 as t
 maturity: established
 quality: 0.6
 is-a:
@@ -39,7 +39,7 @@ dependsOn:
   - urn:ngm:class:expectation
 implements:
   - urn:ngm:class:cross-entropy-loss
-  - urn:ngm:class:kl-divergence
+  - urn:ngm:class:kullback-leibler-divergence
   - urn:ngm:class:mutual-information
   - urn:ngm:class:information-gain
   - urn:ngm:class:information-bottleneck
@@ -74,14 +74,13 @@ standardizedBy:
 relatedTo:
   - urn:ngm:class:channel-capacity
   - urn:ngm:class:mutual-information
-  - urn:ngm:class:kl-divergence
+  - urn:ngm:class:kullback-leibler-divergence
   - urn:ngm:class:thermodynamics
-  - urn:ngm:class:statistical-mechanics
   - urn:ngm:class:coding-theory
   - urn:ngm:class:rate-distortion-theory
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:00:00Z"}
 ---
 
 # Entropy
 
-A measure of disorder or uncertainty. In thermodynamics it quantifies the unavailable energy in a system, and in information theory it quantifies the average uncertainty or information content of a source.
+Entropy is a measure of the number of microscopic arrangements compatible with a system's observed state, or equivalently of the average uncertainty in the outcome of a random variable. It originated in nineteenth-century thermodynamics as a state function governing the direction of heat flow, was given a statistical meaning by Boltzmann and Gibbs, and was re-derived by Claude Shannon in 1948 as the central quantity of information theory, with the same mathematical form.

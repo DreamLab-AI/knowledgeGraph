@@ -5,11 +5,10 @@ title: JAX
 resource: urn:ngm:class:jax
 domain: machine-learning
 description: A Python library from Google for high-performance numerical computing and machine learning research, combining NumPy-style array operations with automatic differentiation and just-in-time compilation targeting CPUs, GPUs, and TPUs via the XLA compiler.
-maturity: growing
+maturity: emerging
 quality: 0.72
 is-a:
   - urn:ngm:class:deep-learning
-  - urn:ngm:class:deep-learning-domain
 requires:
   - urn:ngm:class:automatic-differentiation
   - urn:ngm:class:hardware-acceleration

@@ -90,10 +90,6 @@
       {
         "id": "urn:ngm:class:dynamic-storytelling",
         "label": "Dynamic Storytelling"
-      },
-      {
-        "id": "urn:ngm:class:personalized-experiences",
-        "label": "Personalized Experience"
       }
     ],
     "dependsOn": [
@@ -257,8 +253,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       }
     ],
     "contrastsWith": [
@@ -506,8 +502,8 @@
   ],
   "backlinks": [
     {
-      "slug": "ai-agent-system",
-      "label": "AI Agent System"
+      "slug": "ai-agent",
+      "label": "AI Agent"
     },
     {
       "slug": "ai-game-agent",

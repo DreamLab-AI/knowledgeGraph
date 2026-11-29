@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Cross-domain marker for metaverse components combining artificial intelligence with governance frameworks including AI ics, explainability, bias detection, regulatory compliance, and responsible AI systems.",
+  "definition": "ETSI Domain AI + Governance is a cross-domain classification in this vault's ETSI-style domain taxonomy. It marks artificial intelligence components that carry governance duties: explainability, transparency, bias management, human oversight, security, auditability and regulatory compliance. The marker is a labelling device rather than a standard. Its content comes from ETSI's Securing AI standards, the EU AI Act, ISO/IEC management-system standards and national regimes such as the UK's.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-governance-and-ethics",
@@ -28,10 +28,6 @@
     {
       "id": "urn:ngm:class:ai-governance",
       "label": "AI Governance"
-    },
-    {
-      "id": "urn:ngm:class:trustandgovernancedomain",
-      "label": "TrustAndGovernanceDomain"
     }
   ],
   "entityType": "Class",
@@ -227,7 +223,7 @@
       },
       {
         "id": "urn:ngm:class:privacy-preserving-machine-learning",
-        "label": "Privacy Preserving Machine Learning"
+        "label": "Privacy-Preserving Machine Learning"
       },
       {
         "id": "urn:ngm:class:federated-learning",
@@ -343,11 +339,6 @@
       "slug": "artificial-intelligence"
     },
     {
-      "id": "urn:ngm:class:computationandintelligencedomain",
-      "label": "ComputationAndIntelligenceDomain",
-      "slug": "computationandintelligencedomain"
-    },
-    {
       "id": "urn:ngm:class:governance-framework",
       "label": "Governance Framework",
       "slug": "governance-framework"
@@ -389,10 +380,6 @@
         "label": "AI Ethics"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
-      },
-      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
       },
@@ -411,6 +398,10 @@
       {
         "id": "urn:ngm:class:algorithmic-accountability",
         "label": "Algorithmic Accountability"
+      },
+      {
+        "id": "urn:ngm:class:algorithmic-bias",
+        "label": "Algorithmic Bias"
       }
     ],
     "requires": [
@@ -482,10 +473,6 @@
       }
     ],
     "dependsOn": [
-      {
-        "id": "urn:ngm:class:computationandintelligencedomain",
-        "label": "ComputationAndIntelligenceDomain"
-      },
       {
         "id": "urn:ngm:class:etsi-domain-taxonomy",
         "label": "ETSI Domain Taxonomy"
@@ -637,8 +624,8 @@
         "label": "EU AI Act"
       },
       {
-        "id": "urn:ngm:class:harmonised-standards",
-        "label": "Harmonised Standards"
+        "id": "urn:ngm:class:harmonised-standard",
+        "label": "Harmonised Standard"
       },
       {
         "id": "urn:ngm:class:interoperability",
@@ -687,8 +674,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -703,8 +690,8 @@
         "label": "Accountability"
       },
       {
-        "id": "urn:ngm:class:ai-transparency-framework",
-        "label": "Ai Transparency Framework"
+        "id": "urn:ngm:class:transparency",
+        "label": "Transparency"
       },
       {
         "id": "urn:ngm:class:ai-governance",
@@ -723,12 +710,12 @@
         "label": "Computational Intelligence"
       },
       {
-        "id": "urn:ngm:class:etsi-arf-010",
-        "label": "ETSI ARF 010"
-      },
-      {
         "id": "urn:ngm:class:etsi-eni-008",
         "label": "ETSI ENI 008"
+      },
+      {
+        "id": "urn:ngm:class:etsi-gr-arf-010",
+        "label": "ETSI GR ARF 010"
       }
     ]
   },
@@ -780,5 +767,132 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://etsi.org/deliver/etsi_gr/SAI/001_099/007/01.01.01_60/gr_SAI007v010101p.pdf"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://www.etsi.org/deliver/etsi_ts/104200_104299/104224/01.01.01_60/ts_104224v010101p.pdf"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://www.etsi.org/deliver/etsi_tr/104000_104099/104065/01.01.01_60/tr_104065v010101p.pdf"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://www.etsi.org/deliver/etsi_TS/104200_104299/104223/01.01.01_60/ts_104223v010101p.pdf"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://www.etsi.org/deliver/etsi_en/304200_304299/304223/02.01.01_60/en_304223v020101p.pdf"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.etsi.org/enjoy-magazine/articles/ai-cybersecurity-standard-etsi-en-304-223/"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://www.etsi.org/deliver/etsi_tr/104100_104199/104128/01.01.01_60/tr_104128v010101p.pdf"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.etsi.org/technical-groups/sai/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/navigating-ai-act"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.europarl.europa.eu/RegData/etudes/BRIE/2026/782651/EPRS_BRI(2026)782651_EN.pdf"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/enforcement-ai-act"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.cencenelec.eu/news-events/news/2026/en-in-the-spotlight/2026-10-15-en-18286-2026-published-in-ojeu"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/ai-act-standardisation"
+    },
+    {
+      "id": "15",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/42001"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2608.07515v1"
+    },
+    {
+      "id": "17",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/42006"
+    },
+    {
+      "id": "18",
+      "rel": "standard",
+      "resource": "https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/pdf/2509.11332"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s42256-019-0088-2"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://ar5iv.labs.arxiv.org/html/1810.03993"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/1803.09010"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/calls-for-evidence/ai-growth-lab/ai-growth-lab"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://www.dacbeachcroft.com/en/What-we-think/The-approach-to-the-regulation-of-AI-in-the-UK"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://ojetech.com/ai/ai-and-the-law"
+    }
+  ]
 }

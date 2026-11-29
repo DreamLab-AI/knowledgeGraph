@@ -37,7 +37,6 @@ uses:
   - urn:ngm:class:scikit-learn
   - urn:ngm:class:jupyter-notebook
   - urn:ngm:class:pandas
-  - urn:ngm:class:py-torch
 supports:
   - urn:ngm:class:rest-api
   - urn:ngm:class:infrastructure-as-code

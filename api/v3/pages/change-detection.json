@@ -48,10 +48,6 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:earth-observation-processing",
-        "label": "Earth Observation Processing"
-      },
-      {
         "id": "urn:ngm:class:anomaly-detection",
         "label": "Anomaly Detection"
       }

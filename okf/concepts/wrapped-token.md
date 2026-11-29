@@ -13,14 +13,14 @@ requires:
   - urn:ngm:class:custodian
   - urn:ngm:class:mint-burn-mechanism
 enables:
-  - urn:ngm:class:decentralized-finance-de-fi
+  - urn:ngm:class:decentralised-finance
   - urn:ngm:class:decentralised-exchange
-  - urn:ngm:class:cross-chain-interoperability
+  - urn:ngm:class:blockchain-interoperability
   - urn:ngm:class:yield-farming
   - urn:ngm:class:liquidity-pool
 dependsOn:
   - urn:ngm:class:oracle
-  - urn:ngm:class:proof-of-reserve
+  - urn:ngm:class:proof-of-reserves
 contrastsWith:
   - urn:ngm:class:synthetic-asset
   - urn:ngm:class:native-token

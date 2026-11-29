@@ -40,10 +40,6 @@
         "label": "Rendering Engine"
       },
       {
-        "id": "urn:ngm:class:shader",
-        "label": "Shader System"
-      },
-      {
         "id": "urn:ngm:class:display-manager",
         "label": "Display Manager"
       }
@@ -64,8 +60,8 @@
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:immersive-experiences",
-        "label": "Immersive Experiences"
+        "id": "urn:ngm:class:immersive-experience",
+        "label": "Immersive Experience"
       },
       {
         "id": "urn:ngm:class:visual-output",
@@ -217,8 +213,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",

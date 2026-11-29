@@ -4,7 +4,7 @@ type: Class
 title: Kalman Filter
 resource: urn:ngm:class:kalman-filter
 domain: machine-learning
-description: An optimal recursive Bayesian filter that estimates the state of a linear dynamic system from a series of noisy measurements. It minimizes the mean squared error of the estimated state by combining a model-based prediction step with a measurement update step, weighting each by their respective uncertainty covariances to yield the minimum-variance unbiased estimate.
+description: The Kalman filter is a recursive Bayesian estimator that infers the hidden state of a linear dynamic system from a stream of noisy measurements. It alternates a model-based prediction with a measurement update weighted by the relative uncertainties, and under linear-Gaussian assumptions it gives the minimum mean-squared-error estimate.
 maturity: established
 quality: 0.72
 is-a:
@@ -21,7 +21,7 @@ requires:
   - urn:ngm:class:linear-system-model
 enables:
   - urn:ngm:class:sensor-fusion
-  - urn:ngm:class:slam
+  - urn:ngm:class:simultaneous-localisation-and-mapping
   - urn:ngm:class:target-tracking
   - urn:ngm:class:navigation
 dependsOn:
@@ -51,9 +51,12 @@ relatedTo:
   - urn:ngm:class:localisation
   - urn:ngm:class:closed-loop-control
   - urn:ngm:class:earth-observation-data-assimilation
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:hidden-markov-model
+  - urn:ngm:class:linear-quadratic-regulator
+  - urn:ngm:class:inertial-measurement-unit
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T15:20:00Z"}
 ---
 
 # Kalman Filter
 
-An optimal recursive Bayesian filter that estimates the state of a linear dynamic system from a series of noisy measurements. It minimizes the mean squared error of the estimated state by combining a model-based prediction step with a measurement update step, weighting each by their respective uncertainty covariances to yield the minimum-variance unbiased estimate.
+The Kalman filter is a recursive Bayesian estimator that infers the hidden state of a linear dynamic system from a stream of noisy measurements. It alternates a model-based prediction with a measurement update weighted by the relative uncertainties, and under linear-Gaussian assumptions it gives the minimum mean-squared-error estimate.

@@ -41,10 +41,6 @@
       {
         "id": "urn:ngm:class:remote-collaboration",
         "label": "RemoteDesignReview"
-      },
-      {
-        "id": "urn:ngm:class:remote-collaboration",
-        "label": "RemoteDesignReview"
       }
     ],
     "dependsOn": [],
@@ -110,8 +106,8 @@
         "label": "Display Technology"
       },
       {
-        "id": "urn:ngm:class:low-latency-networking",
-        "label": "Low-Latency Networking"
+        "id": "urn:ngm:class:low-latency-network",
+        "label": "Low-Latency Network"
       },
       {
         "id": "urn:ngm:class:real-time-communication",
@@ -226,8 +222,8 @@
         "label": "Decentralised Autonomous Organisation"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:spatial-computing",
@@ -359,7 +355,7 @@
       "label": "TELE-021-augmented-reality-collaboration"
     },
     {
-      "slug": "tele-026-microsoft-mesh",
+      "slug": "microsoft-mesh",
       "label": "TELE-026-microsoft-mesh"
     },
     {

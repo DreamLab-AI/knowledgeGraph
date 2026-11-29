@@ -11,7 +11,7 @@ is-a:
   - urn:ngm:class:language-model
   - urn:ngm:class:ai-model-architecture
 hasPart:
-  - urn:ngm:class:transformer
+  - urn:ngm:class:transformer-architecture
 requires:
   - urn:ngm:class:self-supervised-learning
   - urn:ngm:class:deep-learning
@@ -25,7 +25,7 @@ implements:
   - urn:ngm:class:gpt
   - urn:ngm:class:ro-berta
 uses:
-  - urn:ngm:class:transformer
+  - urn:ngm:class:transformer-architecture
   - urn:ngm:class:self-supervised-learning
   - urn:ngm:class:neural-network
 partOf:

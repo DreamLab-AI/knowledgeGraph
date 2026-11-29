@@ -16,15 +16,13 @@ hasPart:
   - urn:ngm:class:standards-conformance-testing
   - urn:ngm:class:format-validation
   - urn:ngm:class:protocol-compatibility-checks
-  - urn:ngm:class:interoperability
   - urn:ngm:class:cross-platform-testing
 requires:
   - urn:ngm:class:standards-conformance
   - urn:ngm:class:validation-tools
   - urn:ngm:class:compatibility-standards
   - urn:ngm:class:test-specifications
-  - urn:ngm:class:reference-implementations
-  - urn:ngm:class:standards-conformance
+  - urn:ngm:class:reference-implementation
 enables:
   - urn:ngm:class:asset-portability
   - urn:ngm:class:ecosystem-connectivity
@@ -32,8 +30,8 @@ enables:
   - urn:ngm:class:standards-compliance
   - urn:ngm:class:system-integration
 dependsOn:
-  - urn:ngm:class:technical-standards
-  - urn:ngm:class:api-specifications
+  - urn:ngm:class:technical-standard
+  - urn:ngm:class:api-specification
   - urn:ngm:class:data-format-schemas
   - urn:ngm:class:protocol-definitions
   - urn:ngm:class:interoperability-framework

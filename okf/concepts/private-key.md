@@ -22,7 +22,7 @@ enables:
 dependsOn:
   - urn:ngm:class:discrete-logarithm-problem
 implements:
-  - urn:ngm:class:asymmetric-cryptography
+  - urn:ngm:class:asymmetric-encryption
   - urn:ngm:class:public-key-infrastructure
 contrastsWith:
   - urn:ngm:class:public-key
@@ -38,13 +38,14 @@ standardizedBy:
   - urn:ngm:class:nist-fips-186
 partOf:
   - urn:ngm:class:cryptographic-system
-  - urn:ngm:class:asymmetric-key-pair
+  - urn:ngm:class:key-pair
+  - urn:ngm:class:blockchain
 relatedTo:
-  - urn:ngm:class:cryptographic-keys
+  - urn:ngm:class:cryptographic-key
   - urn:ngm:class:cryptographic-key-management
   - urn:ngm:class:hierarchical-deterministic-wallet
   - urn:ngm:class:hardware-security-module
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:owl-lift/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Private Key

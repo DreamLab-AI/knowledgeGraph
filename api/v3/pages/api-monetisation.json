@@ -69,11 +69,6 @@
   },
   "inferredSuperClasses": [
     {
-      "id": "urn:ngm:class:technology-infrastructure",
-      "label": "Technology Infrastructure",
-      "slug": "technology-infrastructure"
-    },
-    {
       "id": "urn:ngm:class:infra-computing-and-cloud",
       "label": "Computing and Cloud",
       "slug": "infra-computing-and-cloud"
@@ -118,20 +113,20 @@
         "label": "Monitoring System"
       },
       {
-        "id": "urn:ngm:class:distributed-computing",
-        "label": "Distributed Computing"
-      },
-      {
-        "id": "urn:ngm:class:edge-computing",
-        "label": "Edge Computing"
-      },
-      {
         "id": "urn:ngm:class:cloud-infrastructure",
         "label": "Cloud Infrastructure"
       },
       {
         "id": "urn:ngm:class:cloud-native-applications",
         "label": "Cloud-Native Applications"
+      },
+      {
+        "id": "urn:ngm:class:distributed-computing",
+        "label": "Distributed Computing"
+      },
+      {
+        "id": "urn:ngm:class:edge-computing",
+        "label": "Edge Computing"
       }
     ],
     "requires": [
@@ -174,16 +169,8 @@
         "label": "API Integration"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
-      },
-      {
-        "id": "urn:ngm:class:metaverse-and-telecollaboration",
-        "label": "Metaverse and Telecollaboration"
-      },
-      {
-        "id": "urn:ngm:class:technology-ecosystem",
-        "label": "Technology Ecosystem"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:artificial-intelligence",
@@ -198,8 +185,16 @@
         "label": "Distributed Collaboration"
       },
       {
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
+      },
+      {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
+      },
+      {
+        "id": "urn:ngm:class:spatial-computing",
+        "label": "Spatial Computing"
       }
     ],
     "dependsOn": [
@@ -320,28 +315,20 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
       {
-        "id": "urn:ngm:class:cloud-native-architecture",
-        "label": "Cloud-Native Architecture"
+        "id": "urn:ngm:class:cloud-native",
+        "label": "Cloud Native"
       }
     ],
     "relatedTo": [
       {
         "id": "urn:ngm:class:container-orchestration",
         "label": "Container Orchestration"
-      },
-      {
-        "id": "urn:ngm:class:systems-engineering",
-        "label": "Systems Engineering"
-      },
-      {
-        "id": "urn:ngm:class:technical-architecture-framework",
-        "label": "Technical Architecture Framework"
       },
       {
         "id": "urn:ngm:class:compute-infrastructure",
@@ -362,6 +349,14 @@
       {
         "id": "urn:ngm:class:edge-computing",
         "label": "Edge Computing"
+      },
+      {
+        "id": "urn:ngm:class:infra-computing-and-cloud",
+        "label": "Computing and Cloud"
+      },
+      {
+        "id": "urn:ngm:class:infrastructure-as-code",
+        "label": "Infrastructure as Code"
       }
     ]
   },

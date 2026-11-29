@@ -99,8 +99,8 @@
         "label": "Database Query"
       },
       {
-        "id": "urn:ngm:class:sparql-examples",
-        "label": "SPARQL EXAMPLES"
+        "id": "urn:ngm:class:sparql",
+        "label": "SPARQL"
       }
     ]
   },
@@ -173,12 +173,12 @@
         "label": "glTF (3D File Format)"
       },
       {
-        "id": "urn:ngm:class:open-usd",
-        "label": "OpenUSD"
-      },
-      {
         "id": "urn:ngm:class:open-xr",
         "label": "OpenXR"
+      },
+      {
+        "id": "urn:ngm:class:universal-scene-description",
+        "label": "OpenUSD"
       }
     ],
     "requires": [
@@ -337,8 +337,8 @@
     ],
     "supports": [
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:data-registry",
@@ -395,8 +395,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [

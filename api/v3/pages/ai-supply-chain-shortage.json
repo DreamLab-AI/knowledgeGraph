@@ -39,10 +39,6 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:open-source",
-        "label": "Open Source"
-      },
-      {
         "id": "urn:ngm:class:software-supply-chain",
         "label": "Software Supply Chain"
       }
@@ -109,20 +105,20 @@
         "label": "Version Control"
       },
       {
+        "id": "urn:ngm:class:continuous-deployment",
+        "label": "Continuous Deployment"
+      },
+      {
+        "id": "urn:ngm:class:continuous-integration",
+        "label": "Continuous Integration"
+      },
+      {
         "id": "urn:ngm:class:requirements-engineering",
         "label": "Requirements Engineering"
       },
       {
         "id": "urn:ngm:class:software-architecture",
         "label": "Software Architecture"
-      },
-      {
-        "id": "urn:ngm:class:software-testing",
-        "label": "Software Testing"
-      },
-      {
-        "id": "urn:ngm:class:code-generation",
-        "label": "Code Generation"
       }
     ],
     "requires": [
@@ -135,6 +131,10 @@
         "label": "Version Control"
       },
       {
+        "id": "urn:ngm:class:code-review",
+        "label": "Code Review"
+      },
+      {
         "id": "urn:ngm:class:programming-paradigm",
         "label": "Programming Paradigm"
       },
@@ -143,20 +143,16 @@
         "label": "Software Design Pattern"
       },
       {
+        "id": "urn:ngm:class:software-engineering",
+        "label": "Software Engineering"
+      },
+      {
         "id": "urn:ngm:class:agile-software-development",
         "label": "Agile Methodology"
       },
       {
-        "id": "urn:ngm:class:code-review",
-        "label": "Code Review"
-      },
-      {
         "id": "urn:ngm:class:discrete-mathematics",
         "label": "Discrete Mathematics"
-      },
-      {
-        "id": "urn:ngm:class:logic",
-        "label": "Logic"
       }
     ],
     "enables": [
@@ -181,19 +177,23 @@
         "label": "AI-Augmented Software Engineering"
       },
       {
+        "id": "urn:ngm:class:ai-deployment",
+        "label": "AI Deployment"
+      },
+      {
         "id": "urn:ngm:class:cloud-native-applications",
         "label": "Cloud-Native Application"
       },
       {
         "id": "urn:ngm:class:devops",
         "label": "DevOps"
-      },
-      {
-        "id": "urn:ngm:class:open-source-software",
-        "label": "Open Source Software"
       }
     ],
     "dependsOn": [
+      {
+        "id": "urn:ngm:class:agile-software-development",
+        "label": "Agile Development"
+      },
       {
         "id": "urn:ngm:class:cloud-computing",
         "label": "Cloud Computing"
@@ -201,6 +201,20 @@
       {
         "id": "urn:ngm:class:containerisation",
         "label": "Containerisation"
+      },
+      {
+        "id": "urn:ngm:class:project-management",
+        "label": "Project Management"
+      }
+    ],
+    "implements": [
+      {
+        "id": "urn:ngm:class:devops",
+        "label": "DevOps"
+      },
+      {
+        "id": "urn:ngm:class:mlops",
+        "label": "MLOps"
       }
     ],
     "contrastsWith": [
@@ -239,12 +253,16 @@
         "label": "Open-Source AI"
       },
       {
-        "id": "urn:ngm:class:ai-code-generation",
+        "id": "urn:ngm:class:code-generation",
         "label": "AI Code Generation"
       },
       {
-        "id": "urn:ngm:class:code-generation",
-        "label": "AI Code Generation"
+        "id": "urn:ngm:class:data-governance",
+        "label": "Data Governance"
+      },
+      {
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:machine-learning-engineering",
@@ -253,10 +271,6 @@
       {
         "id": "urn:ngm:class:security-engineering",
         "label": "Security Engineering"
-      },
-      {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
       }
     ],
     "uses": [
@@ -273,24 +287,24 @@
         "label": "Issue Tracking"
       },
       {
+        "id": "urn:ngm:class:ai-development-tools",
+        "label": "AI Development Tools"
+      },
+      {
+        "id": "urn:ngm:class:empirical-experimental-design-tracking",
+        "label": "Experiment Tracking"
+      },
+      {
         "id": "urn:ngm:class:integrated-development-environment",
         "label": "Integrated Development Environment"
       },
       {
+        "id": "urn:ngm:class:machine-learning-discipline-pipeline",
+        "label": "Machine Learning Pipeline"
+      },
+      {
         "id": "urn:ngm:class:programming-language",
         "label": "Programming Language"
-      },
-      {
-        "id": "urn:ngm:class:software-development-process",
-        "label": "Software Development Process"
-      },
-      {
-        "id": "urn:ngm:class:version-control",
-        "label": "Version Control"
-      },
-      {
-        "id": "urn:ngm:class:containerisation",
-        "label": "Containerisation"
       }
     ],
     "supports": [
@@ -311,16 +325,20 @@
         "label": "Digital Transformation"
       },
       {
+        "id": "urn:ngm:class:reproducibility",
+        "label": "Reproducibility"
+      },
+      {
+        "id": "urn:ngm:class:standards-conformance-testing",
+        "label": "Standards Conformance Testing"
+      },
+      {
         "id": "urn:ngm:class:fault-tolerance",
         "label": "Fault Tolerance"
       },
       {
         "id": "urn:ngm:class:high-availability",
         "label": "High Availability"
-      },
-      {
-        "id": "urn:ngm:class:scalability",
-        "label": "Scalability"
       }
     ],
     "standardizedBy": [
@@ -389,20 +407,20 @@
         "label": "Agile Methodology"
       },
       {
+        "id": "urn:ngm:class:ai-infrastructure",
+        "label": "AI Infrastructure"
+      },
+      {
         "id": "urn:ngm:class:open-source-development",
         "label": "Open Source Development"
       },
       {
+        "id": "urn:ngm:class:software-architecture",
+        "label": "Software Architecture"
+      },
+      {
         "id": "urn:ngm:class:technical-debt",
         "label": "Technical Debt"
-      },
-      {
-        "id": "urn:ngm:class:cloud-infrastructure",
-        "label": "Cloud Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:distributed-system",
-        "label": "Distributed System"
       }
     ]
   },

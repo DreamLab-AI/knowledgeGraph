@@ -17,7 +17,7 @@ enables:
   - urn:ngm:class:financial-transparency
   - urn:ngm:class:decision-making
 contrastsWith:
-  - urn:ngm:class:mi-ca-regulation
+  - urn:ngm:class:mi-ca
 bridgesTo:
   - urn:ngm:class:blockchain
   - urn:ngm:class:governance

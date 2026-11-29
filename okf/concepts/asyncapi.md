@@ -26,7 +26,7 @@ uses:
   - urn:ngm:class:schema-validation
 supports:
   - urn:ngm:class:event-driven-architecture
-  - urn:ngm:class:asynchronous-messaging
+  - urn:ngm:class:asynchronous-communication
 standardizedBy:
   - urn:ngm:class:interoperability-standard
 relatedTo:

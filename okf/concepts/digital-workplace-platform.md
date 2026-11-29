@@ -4,7 +4,7 @@ type: Class
 title: Digital Workplace Platform
 resource: urn:ngm:class:digital-workplace-platform
 domain: distributed-collaboration
-description: Digital Workplace Platform (DWP) is an integrated software environment — combining communication, collaboration, content management, workflow automation, and people analytics into a unified, identity-governed ecosystem — that serves as the primary operational substrate for distributed knowledge-w...
+description: A digital workplace platform is an integrated software environment that lets employees do their jobs from any device and location under a single identity and policy boundary. It combines communication, content, coordination, automation and search, and since 2023 increasingly AI assistants and agents, in one governed service. Examples include Microsoft 365, Google Workspace and Slack-centred stacks
 maturity: established
 quality: 0.52
 is-a:
@@ -26,13 +26,8 @@ hasPart:
   - urn:ngm:class:workflow-automation
   - urn:ngm:class:video-conferencing
   - urn:ngm:class:unified-messaging
-  - urn:ngm:class:tc-0002-collaborative-document-editing
-  - urn:ngm:class:workflow-automation
-  - urn:ngm:class:domain-expert-contact-index
-  - urn:ngm:class:api-integration
   - urn:ngm:class:mobile-client
   - urn:ngm:class:ai-copilot-layer
-  - urn:ngm:class:portal-system
 requires:
   - urn:ngm:class:identity-and-access-management
   - urn:ngm:class:network-connectivity
@@ -63,13 +58,9 @@ implements:
   - urn:ngm:class:open-id-connect
   - urn:ngm:class:rest-api
   - urn:ngm:class:role-based-access-control
-  - urn:ngm:class:saml-2-0
+  - urn:ngm:class:saml
   - urn:ngm:class:webhook
   - urn:ngm:class:zero-trust-architecture
-  - urn:ngm:class:saml-2-0
-  - urn:ngm:class:rest-api
-  - urn:ngm:class:webhook
-  - urn:ngm:class:workflow-orchestration
 contrastsWith:
   - urn:ngm:class:physical-office
   - urn:ngm:class:siloed-productivity-tools
@@ -90,14 +81,13 @@ uses:
   - urn:ngm:class:onedrive
   - urn:ngm:class:google-drive
   - urn:ngm:class:viva-insights
-  - urn:ngm:class:gemini-multimodal-language-model
+  - urn:ngm:class:event-driven-architecture
 supports:
   - urn:ngm:class:knowledge-management-system
   - urn:ngm:class:project-management
   - urn:ngm:class:collaborative-systems-modality-whiteboard
   - urn:ngm:class:meeting-ai-assistant
   - urn:ngm:class:screen-sharing
-  - urn:ngm:class:knowledge-management-systems
   - urn:ngm:class:employee-wellbeing
   - urn:ngm:class:talent-retention
   - urn:ngm:class:dei-analytics
@@ -105,12 +95,10 @@ standardizedBy:
   - urn:ngm:class:gdpr
   - urn:ngm:class:iso-27001
   - urn:ngm:class:open-id-connect
-  - urn:ngm:class:saml-2-0
+  - urn:ngm:class:saml
   - urn:ngm:class:wcag-2-2
   - urn:ngm:class:soc-2-type-ii
-  - urn:ngm:class:wcag-2-2
   - urn:ngm:class:owasp-application-security
-  - urn:ngm:class:open-id-connect
 relatedTo:
   - urn:ngm:class:enterprise-content-management
   - urn:ngm:class:future-of-work
@@ -119,9 +107,9 @@ relatedTo:
   - urn:ngm:class:employee-engagement
   - urn:ngm:class:workplace-analytics
   - urn:ngm:class:digital-employee-experience
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:47:38Z"}
 ---
 
 # Digital Workplace Platform
 
-Digital Workplace Platform (DWP) is an integrated software environment — combining communication, collaboration, content management, workflow automation, and people analytics into a unified, identity-governed ecosystem — that serves as the primary operational substrate for distributed knowledge-w...
+A digital workplace platform is an integrated software environment that lets employees do their jobs from any device and location under a single identity and policy boundary. It combines communication, content, coordination, automation and search, and since 2023 increasingly AI assistants and agents, in one governed service. Examples include Microsoft 365, Google Workspace and Slack-centred stacks. It contrasts with the physical office and with fragmented point tools.

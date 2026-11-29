@@ -30,7 +30,7 @@ uses:
 partOf:
   - urn:ngm:class:robot-dynamics
 relatedTo:
-  - urn:ngm:class:robot-manipulation
+  - urn:ngm:class:manipulation
   - urn:ngm:class:trajectory-control
   - urn:ngm:class:rb-0032-manipulability
   - urn:ngm:class:redundancy-resolution

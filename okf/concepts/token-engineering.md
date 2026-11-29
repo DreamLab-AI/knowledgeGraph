@@ -12,7 +12,7 @@ is-a:
 requires:
   - urn:ngm:class:mechanism-design
 enables:
-  - urn:ngm:class:token-economics
+  - urn:ngm:class:tokenomics
 bridgesTo:
   - urn:ngm:class:token
   - urn:ngm:class:decentralised-finance

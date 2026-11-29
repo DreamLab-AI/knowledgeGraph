@@ -22,7 +22,7 @@ bridgesTo:
 uses:
   - urn:ngm:class:neural-rendering
   - urn:ngm:class:neural-radiance-field
-  - urn:ngm:class:gaussian-splatting
+  - urn:ngm:class:3-d-gaussian-splatting
 relatedTo:
   - urn:ngm:class:tele020virtualrealitytelepresence
   - urn:ngm:class:real-time-rendering

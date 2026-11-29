@@ -9,7 +9,6 @@ maturity: established
 quality: 0.6
 is-a:
   - urn:ngm:class:robo-navigation-and-planning
-  - urn:ngm:class:owl-thing
 bridgesTo:
   - urn:ngm:class:reinforcement-learning
   - urn:ngm:class:scene-understanding

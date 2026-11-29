@@ -23,7 +23,6 @@ supports:
   - urn:ngm:class:esg
 standardizedBy:
   - urn:ngm:class:sustainability-reporting
-  - urn:ngm:class:sustainability-reporting
 partOf:
   - urn:ngm:class:sustainability
 relatedTo:

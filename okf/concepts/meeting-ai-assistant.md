@@ -4,7 +4,7 @@ type: Class
 title: Meeting AI Assistant
 resource: urn:ngm:class:meeting-ai-assistant
 domain: distributed-collaboration
-description: An AI-powered software agent that attends synchronous and asynchronous Virtual Meetings either as an autonomous bot participant or as capability embedded within a Meeting Platform, providing continuous Automated Transcription via large-vocabulary Automatic Speech Recognition (ASR)...
+description: "A Meeting AI Assistant is software that listens to spoken meetings, either as a bot that joins a call or as a feature built into a conferencing platform, and turns the audio into a transcript, a summary, decisions and action items. It combines speech recognition, speaker attribution and language-model summarisation, and usually pushes its output into calendars, task trackers and customer records. "
 maturity: established
 quality: 0.52
 is-a:
@@ -29,16 +29,12 @@ requires:
   - urn:ngm:class:natural-language-processing
   - urn:ngm:class:audio-stream
   - urn:ngm:class:meeting-platform-access
-  - urn:ngm:class:speaker-diarisation
-  - urn:ngm:class:meeting-transcription
   - urn:ngm:class:llm-based-text-generation
 enables:
   - urn:ngm:class:audit-trail
   - urn:ngm:class:tc-0080-team-coordination
   - urn:ngm:class:knowledge-preservation
   - urn:ngm:class:asynchronous-meeting-access
-  - urn:ngm:class:audit-trail
-  - urn:ngm:class:tc-0080-team-coordination
   - urn:ngm:class:meeting-automation
   - urn:ngm:class:post-meeting-workflow
 dependsOn:
@@ -57,26 +53,21 @@ implements:
   - urn:ngm:class:speaker-diarisation
   - urn:ngm:class:named-entity-recognition
   - urn:ngm:class:extractive-summarisation
-  - urn:ngm:class:text-summarisation
-  - urn:ngm:class:intent-recognition
 contrastsWith:
   - urn:ngm:class:manual-note-taking
   - urn:ngm:class:human-minute-taker
   - urn:ngm:class:post-hoc-recording-review
   - urn:ngm:class:email-thread-summaries
 bridgesTo:
-  - urn:ngm:class:ai-agents
+  - urn:ngm:class:ai-agent
 uses:
   - urn:ngm:class:speaker-diarisation
   - urn:ngm:class:real-time-transcription
   - urn:ngm:class:speech-processing
   - urn:ngm:class:text-summarisation
-  - urn:ngm:class:transformer
+  - urn:ngm:class:transformer-architecture
   - urn:ngm:class:knowledge-graph
   - urn:ngm:class:natural-language-processing
-  - urn:ngm:class:transformer
-  - urn:ngm:class:speaker-diarisation
-  - urn:ngm:class:text-summarisation
 supports:
   - urn:ngm:class:distributed-teams
   - urn:ngm:class:remote-work
@@ -88,22 +79,21 @@ supports:
 standardizedBy:
   - urn:ngm:class:ccpa
   - urn:ngm:class:gdpr
-  - urn:ngm:class:iso-iec-27001
+  - urn:ngm:class:iso-27001
   - urn:ngm:class:uk-data-protection-act-2018
   - urn:ngm:class:ico-guidance-on-workplace-monitoring-2024
 relatedTo:
-  - urn:ngm:class:crm-systems
+  - urn:ngm:class:crm
   - urn:ngm:class:gdpr
   - urn:ngm:class:project-management
   - urn:ngm:class:uk-gdpr
   - urn:ngm:class:virtual-meeting
   - urn:ngm:class:knowledge-management
-  - urn:ngm:class:virtual-meeting
   - urn:ngm:class:employee-monitoring
   - urn:ngm:class:workplace-privacy
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:45:00Z"}
 ---
 
 # Meeting AI Assistant
 
-An AI-powered software agent that attends synchronous and asynchronous Virtual Meetings either as an autonomous bot participant or as capability embedded within a Meeting Platform, providing continuous Automated Transcription via large-vocabulary Automatic Speech Recognition (ASR)...
+A Meeting AI Assistant is software that listens to spoken meetings, either as a bot that joins a call or as a feature built into a conferencing platform, and turns the audio into a transcript, a summary, decisions and action items. It combines speech recognition, speaker attribution and language-model summarisation, and usually pushes its output into calendars, task trackers and customer records. It differs from manual minute-taking by capturing every meeting by default.

@@ -256,8 +256,8 @@
         "label": "Human Robot Interaction"
       },
       {
-        "id": "urn:ngm:class:robotic-manipulation",
-        "label": "Robotic Manipulation"
+        "id": "urn:ngm:class:manipulation",
+        "label": "Manipulation"
       },
       {
         "id": "urn:ngm:class:autonomous-manufacturing",
@@ -348,11 +348,11 @@
         "label": "Computer Vision"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
-        "id": "urn:ngm:class:agents",
+        "id": "urn:ngm:class:agent",
         "label": "Intelligent Agents"
       },
       {
@@ -366,36 +366,36 @@
     ],
     "uses": [
       {
+        "id": "urn:ngm:class:a-star-algorithm",
+        "label": "A Star Algorithm"
+      },
+      {
+        "id": "urn:ngm:class:collision-detection",
+        "label": "Collision Detection"
+      },
+      {
+        "id": "urn:ngm:class:costmap",
+        "label": "Costmap"
+      },
+      {
         "id": "urn:ngm:class:dijkstra-algorithm",
         "label": "Dijkstra Algorithm"
       },
       {
+        "id": "urn:ngm:class:heuristic-search",
+        "label": "Heuristic Search"
+      },
+      {
+        "id": "urn:ngm:class:model-predictive-control",
+        "label": "Model Predictive Control"
+      },
+      {
+        "id": "urn:ngm:class:occupancy-grid",
+        "label": "Occupancy Grid"
+      },
+      {
         "id": "urn:ngm:class:probabilistic-roadmap",
         "label": "Probabilistic Roadmap"
-      },
-      {
-        "id": "urn:ngm:class:rrt-algorithm",
-        "label": "RRT Algorithm"
-      },
-      {
-        "id": "urn:ngm:class:search-algorithm",
-        "label": "A* Search"
-      },
-      {
-        "id": "urn:ngm:class:optimisation-algorithm",
-        "label": "Optimization Algorithm"
-      },
-      {
-        "id": "urn:ngm:class:sampling-based-planning",
-        "label": "Sampling-Based Planning"
-      },
-      {
-        "id": "urn:ngm:class:lidar",
-        "label": "Lidar"
-      },
-      {
-        "id": "urn:ngm:class:navigation",
-        "label": "Navigation"
       }
     ],
     "supports": [
@@ -454,8 +454,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -470,12 +470,20 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:kinematics",
+        "label": "Kinematics"
+      },
+      {
         "id": "urn:ngm:class:multi-robot-coordination",
         "label": "Multi-Robot Coordination"
       },
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
+        "id": "urn:ngm:class:nav2",
+        "label": "Nav2"
+      },
+      {
+        "id": "urn:ngm:class:robot-operating-system",
+        "label": "Robot Operating System"
       },
       {
         "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
@@ -492,14 +500,6 @@
       {
         "id": "urn:ngm:class:robo-actuation-and-control",
         "label": "Actuation and Control"
-      },
-      {
-        "id": "urn:ngm:class:robo-perception",
-        "label": "Perception and Sensing"
-      },
-      {
-        "id": "urn:ngm:class:artificial-intelligence",
-        "label": "Artificial Intelligence"
       }
     ]
   },

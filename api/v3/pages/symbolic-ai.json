@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Symbolic AI (Good Old-Fashioned AI, GOFAI) is an approach to artificial intelligence based on explicit symbolic representations of knowledge, logical inference rules, and search algorithms. It underpins expert systems, automated planning, knowledge graphs, and formal reasoning systems, and is currently experiencing a renaissance as a complement to neural approaches in neurosymbolic AI.",
+  "definition": "Symbolic AI, also called Good Old-Fashioned AI (GOFAI) or classical AI, is the family of artificial intelligence methods that represent problems as human-readable symbols and solve them by applying explicit logic, rules and search. It underlies expert systems, automated theorem proving, planning and ontologies, and it is distinguished from sub-symbolic approaches such as neural networks by its inspectable, rule-governed reasoning.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-technique",
@@ -121,6 +121,10 @@
       {
         "id": "urn:ngm:class:knowledge-graph",
         "label": "Knowledge Graph"
+      },
+      {
+        "id": "urn:ngm:class:business-rules-engine",
+        "label": "Business Rules Engine"
       }
     ],
     "uses": [
@@ -131,6 +135,14 @@
       {
         "id": "urn:ngm:class:inference-engine",
         "label": "Inference Engine"
+      },
+      {
+        "id": "urn:ngm:class:classical-planning",
+        "label": "Classical Planning"
+      },
+      {
+        "id": "urn:ngm:class:hierarchical-task-network",
+        "label": "Hierarchical Task Network"
       }
     ],
     "supports": [],
@@ -153,6 +165,30 @@
       {
         "id": "urn:ngm:class:cognitive-architecture",
         "label": "Cognitive Architecture"
+      },
+      {
+        "id": "urn:ngm:class:automated-reasoning",
+        "label": "Automated Reasoning"
+      },
+      {
+        "id": "urn:ngm:class:commonsense-reasoning",
+        "label": "Commonsense Reasoning"
+      },
+      {
+        "id": "urn:ngm:class:description-logic",
+        "label": "Description Logic"
+      },
+      {
+        "id": "urn:ngm:class:large-language-model",
+        "label": "Large Language Model"
+      },
+      {
+        "id": "urn:ngm:class:fuzzy-logic",
+        "label": "Fuzzy Logic"
+      },
+      {
+        "id": "urn:ngm:class:semantic-web",
+        "label": "Semantic Web"
       }
     ]
   },
@@ -256,10 +292,6 @@
       {
         "id": "urn:ngm:class:ai-application",
         "label": "AI Application"
-      },
-      {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
       },
       {
         "id": "urn:ngm:class:neural-network",
@@ -375,6 +407,10 @@
       "label": "Programming Paradigm"
     },
     {
+      "slug": "situated-cognition",
+      "label": "Situated Cognition"
+    },
+    {
       "slug": "task-planning",
       "label": "Task Planning"
     }
@@ -383,5 +419,37 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "wikipedia-symbolic-ai",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Symbolic_artificial_intelligence"
+    },
+    {
+      "id": "perslis-history",
+      "rel": "reference",
+      "resource": "https://www.perslis.com/history-of-symbolic-ai"
+    },
+    {
+      "id": "ultralytics-symbolic-ai",
+      "rel": "reference",
+      "resource": "https://www.ultralytics.com/glossary/symbolic-ai"
+    },
+    {
+      "id": "alphageometry-nature",
+      "rel": "evidence",
+      "resource": "https://www.nature.com/articles/s41586-023-06747-5"
+    },
+    {
+      "id": "neurosymbolic-review-2024",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2501.05435"
+    },
+    {
+      "id": "alphageometry2-arxiv",
+      "rel": "evidence",
+      "resource": "https://arxiv.org/abs/2502.03544"
+    }
+  ]
 }

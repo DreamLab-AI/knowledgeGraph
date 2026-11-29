@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Exteroceptive sensors are robot perception transducers that measure information about the external environment surrounding the robot rather than its internal kinematic, dynamic, or energetic state, providing the raw signals from which obstacle maps, semantic scene representations, object poses, t...",
+  "definition": "An exteroceptive sensor is a transducer that measures the world outside a robot or machine's own body, converting light, sound, radio waves, contact forces, heat or chemical concentrations into electrical signals. Its output feeds perception, mapping and navigation. It is distinguished from proprioceptive sensors, which report a robot's own joint and motion state, and from interoceptive sensors, which report internal conditions such as battery charge or motor temperature.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:robo-perception",
@@ -68,10 +68,6 @@
         "label": "Sensing Element"
       },
       {
-        "id": "urn:ngm:class:interface",
-        "label": "Data Interface"
-      },
-      {
         "id": "urn:ngm:class:optical-window",
         "label": "Optical Window"
       }
@@ -117,7 +113,7 @@
       },
       {
         "id": "urn:ngm:class:visual-servoing",
-        "label": "VisualServoing"
+        "label": "Visual Servoing"
       },
       {
         "id": "urn:ngm:class:object-detection",
@@ -194,10 +190,6 @@
       {
         "id": "urn:ngm:class:vision-sensing",
         "label": "Vision Sensing"
-      },
-      {
-        "id": "urn:ngm:class:radar",
-        "label": "Radar Sensing"
       }
     ],
     "contrastsWith": [
@@ -296,14 +288,6 @@
       {
         "id": "urn:ngm:class:sae-j-3016",
         "label": "SAE J3016"
-      },
-      {
-        "id": "urn:ngm:class:robot-operating-system",
-        "label": "ROS sensor_msgs"
-      },
-      {
-        "id": "urn:ngm:class:iso-21448",
-        "label": "ISO 21448 SOTIF"
       }
     ],
     "partOf": [],
@@ -325,12 +309,8 @@
         "label": "Computer Vision"
       },
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
-      },
-      {
-        "id": "urn:ngm:class:multi-modal-learning",
-        "label": "Multi-Modal Learning"
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
       }
     ]
   },
@@ -394,7 +374,7 @@
   "inheritedRelations": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:imu",
+        "id": "urn:ngm:class:inertial-measurement-unit",
         "label": "IMU"
       },
       {
@@ -410,8 +390,8 @@
         "label": "Sensor Fusion"
       },
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
       },
       {
         "id": "urn:ngm:class:stereo-camera",
@@ -452,8 +432,8 @@
         "label": "Hardware Abstraction Layer"
       },
       {
-        "id": "urn:ngm:class:actuators",
-        "label": "Actuators"
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
       },
       {
         "id": "urn:ngm:class:control-system",
@@ -478,20 +458,20 @@
         "label": "Perception"
       },
       {
+        "id": "urn:ngm:class:perception-system",
+        "label": "Perception System"
+      },
+      {
+        "id": "urn:ngm:class:real-time-control",
+        "label": "Real-Time Control"
+      },
+      {
         "id": "urn:ngm:class:sensor-fusion",
         "label": "Sensor Fusion"
       },
       {
         "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
         "label": "Simultaneous Localisation and Mapping"
-      },
-      {
-        "id": "urn:ngm:class:closed-loop-control",
-        "label": "Closed-Loop Control"
-      },
-      {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
       }
     ],
     "dependsOn": [
@@ -508,8 +488,8 @@
         "label": "Robot Operating System"
       },
       {
-        "id": "urn:ngm:class:semiconductor-fabrication",
-        "label": "Semiconductor Fabrication"
+        "id": "urn:ngm:class:semiconductor-manufacturing",
+        "label": "Semiconductor Manufacturing"
       },
       {
         "id": "urn:ngm:class:supply-chain-management",
@@ -556,42 +536,46 @@
     ],
     "bridgesTo": [
       {
+        "id": "urn:ngm:class:digital-twin",
+        "label": "Digital Twin"
+      },
+      {
         "id": "urn:ngm:class:edge-computing",
         "label": "Edge Computing"
+      },
+      {
+        "id": "urn:ngm:class:internet-of-things",
+        "label": "Internet of Things"
+      },
+      {
+        "id": "urn:ngm:class:lidar",
+        "label": "Lidar"
       },
       {
         "id": "urn:ngm:class:machine-learning",
         "label": "Machine Learning"
       },
       {
+        "id": "urn:ngm:class:radar",
+        "label": "Radar"
+      },
+      {
         "id": "urn:ngm:class:spatial-computing",
         "label": "Spatial Computing"
       },
       {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
-      },
-      {
-        "id": "urn:ngm:class:ai-accelerator",
-        "label": "AI Accelerator"
-      },
-      {
-        "id": "urn:ngm:class:gpu-compute",
-        "label": "GPU Compute"
-      },
-      {
-        "id": "urn:ngm:class:neuromorphic-chip",
-        "label": "Neuromorphic Chip"
-      },
-      {
-        "id": "urn:ngm:class:artificial-intelligence",
-        "label": "Artificial Intelligence"
+        "id": "urn:ngm:class:sensor",
+        "label": "Sensor"
       }
     ],
     "uses": [
       {
         "id": "urn:ngm:class:kalman-filter",
         "label": "Kalman Filter"
+      },
+      {
+        "id": "urn:ngm:class:point-cloud",
+        "label": "Point Cloud"
       },
       {
         "id": "urn:ngm:class:real-time-operating-system",
@@ -616,10 +600,6 @@
       {
         "id": "urn:ngm:class:machine-learning",
         "label": "Machine Learning"
-      },
-      {
-        "id": "urn:ngm:class:natural-language-processing",
-        "label": "Natural Language Processing"
       }
     ],
     "supports": [
@@ -630,6 +610,14 @@
       {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
+      },
+      {
+        "id": "urn:ngm:class:object-detection",
+        "label": "Object Detection"
+      },
+      {
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
       },
       {
         "id": "urn:ngm:class:autonomous-navigation",
@@ -646,14 +634,6 @@
       {
         "id": "urn:ngm:class:operating-system",
         "label": "Operating System"
-      },
-      {
-        "id": "urn:ngm:class:business-process-management",
-        "label": "Business Process Management"
-      },
-      {
-        "id": "urn:ngm:class:edge-computing",
-        "label": "Edge Computing"
       }
     ],
     "standardizedBy": [
@@ -682,8 +662,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       },
       {
         "id": "urn:ngm:class:ieee-std-730",
@@ -696,12 +676,16 @@
         "label": "IoT Device"
       },
       {
-        "id": "urn:ngm:class:robotics-systems",
-        "label": "Robotics Systems"
+        "id": "urn:ngm:class:perception-system",
+        "label": "Perception System"
       },
       {
         "id": "urn:ngm:class:robotic-system",
         "label": "Robotic System"
+      },
+      {
+        "id": "urn:ngm:class:robotics-systems",
+        "label": "Robotics Systems"
       },
       {
         "id": "urn:ngm:class:robotics",
@@ -738,16 +722,16 @@
         "label": "Data Acquisition"
       },
       {
-        "id": "urn:ngm:class:telemetry",
-        "label": "Telemetry"
+        "id": "urn:ngm:class:machine-learning",
+        "label": "Machine Learning"
       },
       {
-        "id": "urn:ngm:class:control-system",
-        "label": "Control System"
+        "id": "urn:ngm:class:robotics",
+        "label": "Robotics"
       },
       {
-        "id": "urn:ngm:class:force-torque-sensor",
-        "label": "Force Torque Sensor"
+        "id": "urn:ngm:class:sensor-technology",
+        "label": "Sensor Technology"
       }
     ]
   },
@@ -877,7 +861,7 @@
       "label": "IEC 61496"
     },
     {
-      "slug": "imu",
+      "slug": "inertial-measurement-unit",
       "label": "IMU"
     },
     {
@@ -1165,7 +1149,7 @@
       "label": "Sensor Fusion"
     },
     {
-      "slug": "slam",
+      "slug": "simultaneous-localisation-and-mapping",
       "label": "SLAM"
     },
     {
@@ -1187,10 +1171,6 @@
       "label": "Proprioceptive Sensor"
     },
     {
-      "slug": "proprioceptive-sensor",
-      "label": "Proprioceptive Sensor"
-    },
-    {
       "slug": "tactile-sensor",
       "label": "Tactile Sensor"
     }
@@ -1199,5 +1179,137 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.mdpi.com/1424-8220/17/12/2762"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1904.08405"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.microsoft.com/en-us/research/publication/a-flexible-new-technique-for-camera-calibration/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.reuters.com/business/realsense-spins-out-intel-secures-50-million-drive-ai-vision-robotics-2025-07-11/"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.tesla.com/en_CA/support/transitioning-tesla-vision"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://waymo.com/blog/2024/08/meet-the-6th-generation-waymo-driver/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.prophesee.ai/event-based-sensors/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1911.10150"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2008.05711"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2203.17270"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2205.13542"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1812.05784"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2006.11275"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1903.11027"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2007.11898"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://docs.ros.org/en/lyrical/Releases.html"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2304.02643"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2307.15818"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2406.09246"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.selfdrivingcars360.com/waymo-begins-fully-autonomous-ops-with-6th-gen-driver-targets-1m-weekly-rides"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.yolegroup.com/press-release/china-takes-the-lead-in-automotive-lidar-a-market-set-to-quadruple-by-2030/"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://optics.org/news/chinese-firms-maintain-automotive-lidar-market-domination"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://uobkh.com.hk/strapi-uploads/automobile260715_102722e6a5.pdf"
+    },
+    {
+      "id": "24",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/73933.html"
+    },
+    {
+      "id": "25",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/73934.html"
+    },
+    {
+      "id": "26",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/83303.html"
+    }
+  ]
 }

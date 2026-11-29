@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Crypto regulation is the body of laws and supervisory rules governing the issuance, trading, custody and use of crypto-assets, including authorisation of service providers, disclosure requirements, market conduct rules, client-asset custody standards, and anti-money-laundering obligations.",
+  "definition": "Crypto regulation is the body of statutes, supervisory rules and international standards that govern the issuance, trading, custody and use of crypto-assets. It is a branch of [[Financial Regulation]] that covers authorisation of service providers, disclosure, market conduct, safeguarding of client assets, prudential treatment, taxation and anti-money-laundering controls, and it differs sharply between jurisdictions, from purpose-built licensing regimes to the application of existing financial law.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:financial-regulation",
@@ -42,8 +42,8 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:regulatory-frameworks",
-        "label": "Regulatory Frameworks"
+        "id": "urn:ngm:class:regulatory-framework",
+        "label": "Regulatory Framework"
       },
       {
         "id": "urn:ngm:class:compliance",
@@ -70,12 +70,16 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:financial-action-task-force",
-        "label": "Financial Action Task Force"
+        "id": "urn:ngm:class:fatf",
+        "label": "FATF"
       },
       {
         "id": "urn:ngm:class:financial-stability-board",
         "label": "Financial Stability Board"
+      },
+      {
+        "id": "urn:ngm:class:cryptocurrency",
+        "label": "Cryptocurrency"
       }
     ],
     "implements": [
@@ -118,8 +122,8 @@
         "label": "Blockchain"
       },
       {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       }
     ],
     "supports": [
@@ -164,6 +168,10 @@
       {
         "id": "urn:ngm:class:cybersecurity",
         "label": "Cybersecurity"
+      },
+      {
+        "id": "urn:ngm:class:regulation",
+        "label": "Regulation"
       }
     ]
   },
@@ -344,12 +352,12 @@
         "label": "Decentralised Finance"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       },
       {
-        "id": "urn:ngm:class:regtech",
-        "label": "RegTech"
+        "id": "urn:ngm:class:regulatory-technology",
+        "label": "Regulatory Technology"
       },
       {
         "id": "urn:ngm:class:ai-governance-and-ethics",
@@ -372,6 +380,12 @@
         "label": "Data"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:fault-tolerance",
@@ -387,10 +401,6 @@
       }
     ],
     "standardizedBy": [
-      {
-        "id": "urn:ngm:class:basel-committee",
-        "label": "Basel Committee"
-      },
       {
         "id": "urn:ngm:class:fatf",
         "label": "FATF"
@@ -416,8 +426,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -479,6 +489,14 @@
     {
       "slug": "https-www-fsb-org-work-of-the-fsb-financial-innovation-and-structural-change-crypto-assets-and-global-stablecoins",
       "label": "https://www.fsb.org/work-of-the-fsb/financial-innovation-and-structural-change/crypto-assets-and-global-stablecoins/"
+    },
+    {
+      "slug": "cryptocurrency",
+      "label": "Cryptocurrency"
+    },
+    {
+      "slug": "regulation",
+      "label": "Regulation"
     }
   ],
   "backlinks": [
@@ -491,12 +509,12 @@
       "label": "Bitcoin related links"
     },
     {
-      "slug": "eu-mi-ca-regulation",
-      "label": "EU MiCA Regulation"
-    },
-    {
       "slug": "genius-act",
       "label": "GENIUS Act"
+    },
+    {
+      "slug": "mi-ca",
+      "label": "MiCA"
     },
     {
       "slug": "stablecoin-regulation",
@@ -511,5 +529,117 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://www.sec.gov/rules/interp/2026/33-11412.pdf"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://www.fatf-gafi.org/en/topics/virtual-assets.html"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.fatf-gafi.org/en/news/targeted-updated-va-vasps-2026.html"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.fatf-gafi.org/en/publications/Fatfrecommendations/launch-targeted-review-strengthen-standards-virtual-assets.html"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://www.bis.org/committees/bcbs/basel-framework/standard/sco/60/inforce/2026-01-01/published/2024-11-27"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.bis.org/events/20260930/24th-international-conference-banking-supervisors-icbs/icbs2026-workshop-5-crypto.pdf"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.esma.europa.eu/sites/default/files/2026-04/ESMA75-113276571-1679_Statement_on_the_end_of_transitional_periods_under_MiCA.pdf"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.esma.europa.eu/sites/default/files/2026-06/ESMA75-113276571-1710_Public_Statement_MiCA_transitional_period_ends.pdf"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.ledger.com/academy/topics/economics-and-regulation/mica-regulation-explained"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.esma.europa.eu/sites/default/files/2026-09/ESMA75-113276571-1721_Response_to_the_EC_consultation_MiCA_regulation_review.pdf"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.blockchaincounsel.net/cryptocurrency-regulation-in-the-united-states/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.bpm.com/insights/digital-asset-regulation-2027/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.paulhastings.com/thought-leadership/genius-act-final-rules-reach-oira-senate-holds-sec-cftc-nominee-hearings"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://aminagroup.com/research/2026-us-midterm-elections-democrats-did-not-reverse-us-crypto-policy-they-took-control-of-its-implementation/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.davispolk.com/insights/resource-centers/crypto-regulation-hub"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.tradingview.com/news/coinpedia:3c932d5f9094b:0-crypto-regulations-in-the-usa-2026/"
+    },
+    {
+      "id": "18",
+      "rel": "standard",
+      "resource": "https://www.fca.org.uk/publications/policy-statements/cryptoasset-regime/printable/print"
+    },
+    {
+      "id": "19",
+      "rel": "standard",
+      "resource": "https://www.fca.org.uk/publications/policy-statements/ps26-18-cryptoasset-perimeter-guidance"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.fca.org.uk/news/press-releases/fca-opens-gateway-regulated-crypto"
+    },
+    {
+      "id": "21",
+      "rel": "standard",
+      "resource": "https://www.bankofengland.co.uk/paper/2026/ps/sterling-denominated-systemic-stablecoins"
+    },
+    {
+      "id": "22",
+      "rel": "standard",
+      "resource": "https://www.bankofengland.co.uk/paper/2026/boe-and-fcas-approach-to-joint-regulation-of-systemic-stablecoin-issuers"
+    }
+  ]
 }

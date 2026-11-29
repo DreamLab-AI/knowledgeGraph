@@ -33,7 +33,7 @@ uses:
   - urn:ngm:class:event-driven-architecture
   - urn:ngm:class:consensus-protocol
 relatedTo:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:message-queue
   - urn:ngm:class:audit-trail
   - urn:ngm:class:cap-theorem

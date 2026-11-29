@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "The bias-variance tradeoff is the central principle in supervised learning describing how a model's expected generalisation error decomposes into bias, variance, and irreducible noise, and how reducing one component tends to increase the other. Bias is error from overly simplistic assumptions that cause systematic underfitting, while variance is error from excessive sensitivity to the training sample that causes overfitting. Effective model selection seeks a complexity sweet spot that minimises total expected error on unseen data, balancing these competing sources rather than eliminating either alone.",
+  "definition": "The bias-variance tradeoff is a result in statistical learning theory that splits a predictor's expected squared error on unseen data into squared bias, variance and irreducible noise. Bias is the systematic gap between the average learned function and the truth, and variance is the sensitivity of the learned function to the particular training sample. Within a fixed model class, reducing one component often raises the other, which motivates choosing model complexity and regularisation strength deliberately.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:statistical-learning-theory",
@@ -169,10 +169,6 @@
         "label": "Ensemble Methods"
       },
       {
-        "id": "urn:ngm:class:regularisation",
-        "label": "Regularization"
-      },
-      {
         "id": "urn:ngm:class:l1-regularization",
         "label": "L1 Regularization"
       },
@@ -228,10 +224,6 @@
         "label": "Regularization"
       },
       {
-        "id": "urn:ngm:class:hyperparameter-tuning",
-        "label": "Hyperparameter Tuning"
-      },
-      {
         "id": "urn:ngm:class:pac-learning",
         "label": "PAC Learning"
       },
@@ -246,10 +238,6 @@
       {
         "id": "urn:ngm:class:bayesian-inference",
         "label": "Bayesian Inference"
-      },
-      {
-        "id": "urn:ngm:class:regularisation",
-        "label": "Regularization"
       },
       {
         "id": "urn:ngm:class:random-forest",
@@ -370,12 +358,16 @@
         "label": "Supervised Learning"
       },
       {
-        "id": "urn:ngm:class:model-generalisation",
-        "label": "Model Generalisation"
+        "id": "urn:ngm:class:generalisation",
+        "label": "Generalisation"
       },
       {
         "id": "urn:ngm:class:neural-architecture-search",
         "label": "Neural Architecture Search"
+      },
+      {
+        "id": "urn:ngm:class:adaptive-npcs",
+        "label": "Adaptive NPCs"
       },
       {
         "id": "urn:ngm:class:autonomous-system",
@@ -386,12 +378,8 @@
         "label": "Computer Vision"
       },
       {
-        "id": "urn:ngm:class:generative-ai",
-        "label": "Generative AI"
-      },
-      {
-        "id": "urn:ngm:class:natural-language-processing",
-        "label": "Natural Language Processing"
+        "id": "urn:ngm:class:content-generation",
+        "label": "Content Generation"
       }
     ],
     "dependsOn": [
@@ -420,15 +408,35 @@
         "label": "Feature Engineering"
       },
       {
-        "id": "urn:ngm:class:machine-learning-discipline-pipeline",
-        "label": "Machine Learning Pipeline"
+        "id": "urn:ngm:class:large-language-model",
+        "label": "Large Language Model"
       },
       {
-        "id": "urn:ngm:class:active-learning",
-        "label": "Active Learning"
+        "id": "urn:ngm:class:machine-learning-discipline-pipeline",
+        "label": "Machine Learning Pipeline"
       }
     ],
     "implements": [
+      {
+        "id": "urn:ngm:class:adversarial-testing",
+        "label": "Adversarial Evaluation"
+      },
+      {
+        "id": "urn:ngm:class:bradley-terry-model",
+        "label": "Bradley-Terry Model"
+      },
+      {
+        "id": "urn:ngm:class:dynamic-evaluation",
+        "label": "Dynamic Evaluation"
+      },
+      {
+        "id": "urn:ngm:class:elo-rating",
+        "label": "ELO Rating"
+      },
+      {
+        "id": "urn:ngm:class:uncertainty-quantification",
+        "label": "Uncertainty Quantification"
+      },
       {
         "id": "urn:ngm:class:active-learning",
         "label": "Active Learning"
@@ -440,26 +448,6 @@
       {
         "id": "urn:ngm:class:backpropagation",
         "label": "Backpropagation"
-      },
-      {
-        "id": "urn:ngm:class:bayesian-inference",
-        "label": "Bayesian Inference"
-      },
-      {
-        "id": "urn:ngm:class:continual-learning",
-        "label": "Continual Learning"
-      },
-      {
-        "id": "urn:ngm:class:data-driven-learning",
-        "label": "Data-Driven Learning"
-      },
-      {
-        "id": "urn:ngm:class:reinforcement-learning",
-        "label": "Reinforcement Learning"
-      },
-      {
-        "id": "urn:ngm:class:transformer-architecture",
-        "label": "Transformer Architecture"
       }
     ],
     "contrastsWith": [
@@ -478,6 +466,18 @@
       {
         "id": "urn:ngm:class:symbolic-ai",
         "label": "Symbolic AI"
+      },
+      {
+        "id": "urn:ngm:class:benchmark-contamination",
+        "label": "Benchmark Contamination"
+      },
+      {
+        "id": "urn:ngm:class:benchmark-saturation",
+        "label": "Benchmark Saturation"
+      },
+      {
+        "id": "urn:ngm:class:goodhart-s-law",
+        "label": "Goodhart's Law"
       },
       {
         "id": "urn:ngm:class:model-training",
@@ -510,12 +510,12 @@
         "label": "Association Rule Learning"
       },
       {
-        "id": "urn:ngm:class:data-governance",
-        "label": "Data Governance"
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
       },
       {
-        "id": "urn:ngm:class:geospatial-feature-extraction",
-        "label": "Geospatial Feature Extraction"
+        "id": "urn:ngm:class:data-governance",
+        "label": "Data Governance"
       }
     ],
     "uses": [
@@ -574,22 +574,22 @@
         "label": "Robotics"
       },
       {
-        "id": "urn:ngm:class:mlops",
-        "label": "MLOps"
+        "id": "urn:ngm:class:ai-benchmark-epistemological-critique",
+        "label": "AI Benchmark Epistemological Critique"
       },
       {
-        "id": "urn:ngm:class:responsible-ai",
-        "label": "Responsible AI"
+        "id": "urn:ngm:class:bias",
+        "label": "Bias"
       },
       {
-        "id": "urn:ngm:class:ai-ethics",
-        "label": "AI Ethics"
+        "id": "urn:ngm:class:distribution-shift",
+        "label": "Distribution Shift"
       }
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -616,8 +616,28 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:benign-overfitting",
+        "label": "Benign Overfitting"
+      },
+      {
+        "id": "urn:ngm:class:generalisation",
+        "label": "Generalisation"
+      },
+      {
+        "id": "urn:ngm:class:inductive-bias",
+        "label": "Inductive Bias"
+      },
+      {
         "id": "urn:ngm:class:information-theory",
         "label": "Information Theory"
+      },
+      {
+        "id": "urn:ngm:class:scaling-laws",
+        "label": "Scaling Laws"
+      },
+      {
+        "id": "urn:ngm:class:stochastic-gradient-descent",
+        "label": "Stochastic Gradient Descent"
       },
       {
         "id": "urn:ngm:class:distributed-training",
@@ -626,26 +646,6 @@
       {
         "id": "urn:ngm:class:empirical-experimental-design-tracking",
         "label": "Experiment Tracking"
-      },
-      {
-        "id": "urn:ngm:class:meta-learning",
-        "label": "Meta-Learning"
-      },
-      {
-        "id": "urn:ngm:class:transfer-learning",
-        "label": "Transfer Learning"
-      },
-      {
-        "id": "urn:ngm:class:federated-learning",
-        "label": "Federated Learning"
-      },
-      {
-        "id": "urn:ngm:class:knowledge-representation",
-        "label": "Knowledge Representation"
-      },
-      {
-        "id": "urn:ngm:class:bias-and-fairness",
-        "label": "Bias and Fairness"
       }
     ]
   },
@@ -817,6 +817,14 @@
       "label": "Decision Tree"
     },
     {
+      "slug": "empirical-risk-minimisation",
+      "label": "Empirical Risk Minimisation"
+    },
+    {
+      "slug": "k-nearest-neighbours",
+      "label": "K-Nearest Neighbours"
+    },
+    {
       "slug": "vc-dimension",
       "label": "VC Dimension"
     }
@@ -825,5 +833,92 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://hastie.su.domains/ElemStatLearn/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.dam.brown.edu/people/documents/bias-variance.pdf"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1111/j.2517-6161.1974.tb00994.x"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1111/j.2517-6161.1996.tb02080.x"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1111/j.1467-9868.2005.00503.x"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://link.springer.com/article/10.1007/BF00058655"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://link.springer.com/article/10.1023/A:1010933404324"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://projecteuclid.org/euclid.aos/1013203451"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://jmlr.org/papers/v15/srivastava14a.html"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/3446776"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1810.08591"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6689936/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1912.02292"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1906.11300"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1806.07572"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2503.02113"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2509.25216"
+    }
+  ]
 }

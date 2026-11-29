@@ -25,7 +25,6 @@ enables:
 dependsOn:
   - urn:ngm:class:data-integration
   - urn:ngm:class:etl-pipeline
-  - urn:ngm:class:etl-pipeline
 contrastsWith:
   - urn:ngm:class:data-debt
   - urn:ngm:class:dark-data
@@ -41,7 +40,6 @@ uses:
 supports:
   - urn:ngm:class:decision-support
   - urn:ngm:class:data-warehouse
-  - urn:ngm:class:decision-support
 standardizedBy:
   - urn:ngm:class:iso-8000
   - urn:ngm:class:dama-dmbok

@@ -13,7 +13,6 @@ is-a:
 hasPart:
   - urn:ngm:class:json-data-interchange-format-schema
   - urn:ngm:class:data-contracts
-  - urn:ngm:class:data-contracts
 requires:
   - urn:ngm:class:data-schema
   - urn:ngm:class:json-data-interchange-format-schema
@@ -31,7 +30,6 @@ uses:
   - urn:ngm:class:openapi
 supports:
   - urn:ngm:class:api-specification
-  - urn:ngm:class:data-contracts
   - urn:ngm:class:data-contracts
 standardizedBy:
   - urn:ngm:class:json-data-interchange-format-schema

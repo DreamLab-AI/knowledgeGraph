@@ -74,22 +74,22 @@
   },
   "sources": [
     {
-      "id": "reference",
+      "id": "1",
       "rel": "reference",
       "resource": "https://www.itu.int/dms_pubrec/itu-r/rec/p/R-REC-P.525-5-202411-I%21%21PDF-E.pdf"
     },
     {
-      "id": "reference",
+      "id": "2",
       "rel": "reference",
       "resource": "https://www.nasa.gov/smallsat-institute/sst-soa/ground-data-systems-and-mission-operations/"
     },
     {
-      "id": "reference",
+      "id": "3",
       "rel": "reference",
       "resource": "https://ntrs.nasa.gov/api/citations/20040066071/downloads/20040066071.pdf?attachment=true"
     },
     {
-      "id": "reference",
+      "id": "4",
       "rel": "reference",
       "resource": "https://tmo.jpl.nasa.gov/2010-2019/progress_report/42-208/208B.pdf"
     }

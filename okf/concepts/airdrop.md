@@ -19,7 +19,7 @@ contrastsWith:
   - urn:ngm:class:initial-coin-offering
 uses:
   - urn:ngm:class:token
-  - urn:ngm:class:crypto-wallet
+  - urn:ngm:class:cryptocurrency-wallet
 supports:
   - urn:ngm:class:sybil-attack
 partOf:

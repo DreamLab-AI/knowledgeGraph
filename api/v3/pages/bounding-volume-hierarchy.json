@@ -574,10 +574,6 @@
       "label": "Collision Detection"
     },
     {
-      "slug": "collision-detection",
-      "label": "Collision Detection"
-    },
-    {
       "slug": "spatial-index",
       "label": "Spatial Index"
     }

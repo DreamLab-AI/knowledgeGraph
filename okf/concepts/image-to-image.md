@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Image-to-Image
 resource: urn:ngm:class:image-to-image
-domain: ai
+domain: artificial-intelligence
 description: Image-to-image is a class of generative tasks where a model transforms an input image into an output image, conditioned on the input and often a text prompt. Examples include style transfer, editing and translation between domains.
 maturity: established
 quality: 0.6

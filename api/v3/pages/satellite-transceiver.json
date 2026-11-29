@@ -74,17 +74,17 @@
   },
   "sources": [
     {
-      "id": "reference",
+      "id": "1",
       "rel": "reference",
       "resource": "https://www.nasa.gov/smallsat-institute/sst-soa/soa-communications/"
     },
     {
-      "id": "reference",
+      "id": "2",
       "rel": "reference",
       "resource": "https://science.nasa.gov/learn/basics-of-space-flight/chapter11-2/"
     },
     {
-      "id": "reference",
+      "id": "3",
       "rel": "reference",
       "resource": "https://www.gov.uk/government/news/dstl-achieves-uks-first-optical-downlink-from-space"
     }

@@ -29,7 +29,7 @@ uses:
 supports:
   - urn:ngm:class:database-management-system
 partOf:
-  - urn:ngm:class:database-system
+  - urn:ngm:class:database
 relatedTo:
   - urn:ngm:class:graph-database
   - urn:ngm:class:postgre-sql

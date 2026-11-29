@@ -1,5 +1,5 @@
 {
-  "total_pages": 9609,
+  "total_pages": 9290,
   "total_journals": 0,
   "skipped": [
     {
@@ -7,19 +7,16 @@
       "reason": "excluded_directory"
     }
   ],
-  "pages_with_ontology": 9609,
-  "public_pages": 9595,
-  "total_issues": 31184,
+  "pages_with_ontology": 9290,
+  "public_pages": 9276,
+  "total_issues": 28477,
   "errors": 0,
-  "warnings": 28805,
-  "info": 2379,
+  "warnings": 26335,
+  "info": 2142,
   "by_code": {
-    "DANGLING_LINK": 20441,
-    "INVALID_ENUM": 38,
-    "MULTI_PARENT": 2379,
-    "PUBLIC_LINKS_PRIVATE": 2,
-    "UNTERMINATED_FENCE": 1,
-    "UNVERIFIED_STABLE": 8323
+    "DANGLING_LINK": 18468,
+    "MULTI_PARENT": 2142,
+    "UNVERIFIED_STABLE": 7867
   },
   "issues": []
 }

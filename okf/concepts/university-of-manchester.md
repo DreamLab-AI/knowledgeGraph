@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: University of Manchester
 resource: urn:ngm:class:university-of-manchester
-domain: ai
+domain: artificial-intelligence
 description: The University of Manchester is a public research university in Manchester, England, formed in 2004 by the merger of the Victoria University of Manchester and UMIST, with institutional roots tracing to 1824. It is a founding member of the Russell Group and a global leader in artificial intelligence, machine learning, materials science, and computer science, housing the Alan Turing Institute affili
 maturity: established
 quality: 0.74
@@ -12,7 +12,6 @@ is-a:
 hasPart:
   - urn:ngm:class:computer-science
   - urn:ngm:class:alan-turing-institute
-  - urn:ngm:class:computer-science
   - urn:ngm:class:manchester-institute-of-biotechnology
 requires:
   - urn:ngm:class:research-funding
@@ -26,7 +25,7 @@ contrastsWith:
 bridgesTo:
   - urn:ngm:class:blockchain
   - urn:ngm:class:spatial-computing
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
 uses:
   - urn:ngm:class:graphene
   - urn:ngm:class:stored-program-computer

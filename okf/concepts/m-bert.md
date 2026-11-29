@@ -4,7 +4,7 @@ type: Class
 title: mBERT
 resource: urn:ngm:class:m-bert
 domain: artificial-intelligence
-description: "Multilingual BERT (mBERT) is a variant of the BERT encoder pre-trained jointly on Wikipedia text in 104 languages using masked language modelling and next-sentence prediction objectives. By sharing a single vocabulary and model weights across all languages, mBERT learns cross-lingually aligned representations that support zero-shot cross-lingual transfer: a model fine-tuned for a task in one langu"
+description: "Multilingual BERT (mBERT) is a single [[BERT]] encoder model released by Google in 2018 and pretrained on the concatenated Wikipedias of 104 languages with a shared subword vocabulary and no language labels. Although it was never given parallel text or any explicit cross-lingual objective, it supports zero-shot cross-lingual transfer: a classifier or tagger fine-tuned on labelled data in one langu"
 maturity: emerging
 quality: 0.7
 is-a:
@@ -23,9 +23,9 @@ relatedTo:
   - urn:ngm:class:natural-language-processing
   - urn:ngm:class:albert
   - urn:ngm:class:embedding-model
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:21:15Z"}
 ---
 
 # mBERT
 
-Multilingual BERT (mBERT) is a variant of the BERT encoder pre-trained jointly on Wikipedia text in 104 languages using masked language modelling and next-sentence prediction objectives. By sharing a single vocabulary and model weights across all languages, mBERT learns cross-lingually aligned representations that support zero-shot cross-lingual transfer: a model fine-tuned for a task in one language can be applied directly to another language without that language's labelled data. mBERT is the foundational benchmark for evaluating multilingual language understanding and cross-lingual transfer learning.
+Multilingual BERT (mBERT) is a single [[BERT]] encoder model released by Google in 2018 and pretrained on the concatenated Wikipedias of 104 languages with a shared subword vocabulary and no language labels. Although it was never given parallel text or any explicit cross-lingual objective, it supports zero-shot cross-lingual transfer: a classifier or tagger fine-tuned on labelled data in one language can be applied to others. It became the standard baseline for multilingual language understanding.

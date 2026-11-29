@@ -72,8 +72,8 @@
         "label": "Pattern Recognition"
       },
       {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       },
       {
         "id": "urn:ngm:class:generative-ai",
@@ -146,8 +146,8 @@
         "label": "Recurrent Neural Network"
       },
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
         "id": "urn:ngm:class:large-language-model",
@@ -313,7 +313,7 @@
       "label": "Stochastic Gradient Descent"
     },
     {
-      "slug": "transformer",
+      "slug": "transformer-architecture",
       "label": "Transformer"
     }
   ],
@@ -331,12 +331,8 @@
       "label": "AI Art Generation"
     },
     {
-      "slug": "ai-inference",
-      "label": "AI Inference"
-    },
-    {
-      "slug": "ai-model-development",
-      "label": "AI Model Development"
+      "slug": "ai-development",
+      "label": "AI Development"
     },
     {
       "slug": "ai-model-inference-engine",
@@ -407,8 +403,12 @@
       "label": "Artificial Intelligence Research"
     },
     {
-      "slug": "attention-mechanisms",
-      "label": "Attention Mechanisms"
+      "slug": "artificial-life",
+      "label": "Artificial Life"
+    },
+    {
+      "slug": "attention-mechanism",
+      "label": "Attention Mechanism"
     },
     {
       "slug": "attention-weight",
@@ -445,6 +445,10 @@
     {
       "slug": "bias-variance-tradeoff",
       "label": "Bias-Variance Tradeoff"
+    },
+    {
+      "slug": "canny-edge-detection",
+      "label": "Canny Edge Detection"
     },
     {
       "slug": "classification-rules",
@@ -587,12 +591,20 @@
       "label": "Deepfakes"
     },
     {
-      "slug": "diffusion-models",
-      "label": "Diffusion Models"
+      "slug": "diffusion-model",
+      "label": "Diffusion Model"
+    },
+    {
+      "slug": "empirical-risk-minimisation",
+      "label": "Empirical Risk Minimisation"
     },
     {
       "slug": "encoder-decoder",
       "label": "Encoder-Decoder"
+    },
+    {
+      "slug": "energy-based-model",
+      "label": "Energy-Based Model"
     },
     {
       "slug": "exploration-exploitation-tradeoff",
@@ -611,20 +623,28 @@
       "label": "Feature Attribution"
     },
     {
+      "slug": "feature-representation",
+      "label": "Feature Representation"
+    },
+    {
       "slug": "feed-forward-network",
       "label": "Feed Forward Network"
+    },
+    {
+      "slug": "fluid-dynamics",
+      "label": "Fluid Dynamics"
     },
     {
       "slug": "generative-ai",
       "label": "Generative AI"
     },
     {
-      "slug": "generative-adversarial-networks",
-      "label": "Generative Adversarial Networks"
+      "slug": "generative-adversarial-network",
+      "label": "Generative Adversarial Network"
     },
     {
-      "slug": "generative-models",
-      "label": "Generative Models"
+      "slug": "generative-model",
+      "label": "Generative Model"
     },
     {
       "slug": "graph-convolutional-network",
@@ -639,12 +659,28 @@
       "label": "IBM TrueNorth"
     },
     {
+      "slug": "ieee-cig",
+      "label": "IEEE CIG"
+    },
+    {
+      "slug": "ieee-p2976-xai",
+      "label": "IEEE P2976 (XAI)"
+    },
+    {
+      "slug": "inference",
+      "label": "Inference"
+    },
+    {
       "slug": "intel-loihi",
       "label": "Intel Loihi"
     },
     {
       "slug": "internal-ai-harness",
       "label": "Internal AI Harness"
+    },
+    {
+      "slug": "lagrangian-mechanics",
+      "label": "Lagrangian Mechanics"
     },
     {
       "slug": "large-language-model",
@@ -659,6 +695,10 @@
       "label": "Learning"
     },
     {
+      "slug": "logistic-regression",
+      "label": "Logistic Regression"
+    },
+    {
       "slug": "low-rank-adaptation",
       "label": "Low-Rank Adaptation"
     },
@@ -667,16 +707,36 @@
       "label": "Luma AI"
     },
     {
+      "slug": "lyapunov-stability-theory",
+      "label": "Lyapunov Stability Theory"
+    },
+    {
       "slug": "machine-learning-model",
       "label": "Machine Learning Model"
+    },
+    {
+      "slug": "mathematics",
+      "label": "Mathematics"
     },
     {
       "slug": "model-architecture-layer",
       "label": "Model Architecture Layer"
     },
     {
+      "slug": "model-scale",
+      "label": "Model Scale"
+    },
+    {
+      "slug": "multi-label-classification",
+      "label": "Multi-Label Classification"
+    },
+    {
       "slug": "multimodal-ai",
       "label": "Multimodal AI"
+    },
+    {
+      "slug": "negative-log-likelihood",
+      "label": "Negative Log-Likelihood"
     },
     {
       "slug": "network-architecture",
@@ -691,8 +751,20 @@
       "label": "Neural Vocoder"
     },
     {
+      "slug": "opaque-ai",
+      "label": "Opaque AI"
+    },
+    {
+      "slug": "parametric-knowledge",
+      "label": "Parametric Knowledge"
+    },
+    {
       "slug": "patent",
       "label": "Patent"
+    },
+    {
+      "slug": "physics-informed-neural-network",
+      "label": "Physics-Informed Neural Network"
     },
     {
       "slug": "pooling-layer",
@@ -711,8 +783,16 @@
       "label": "Recurrent Neural Network"
     },
     {
-      "slug": "recurrent-neural-network",
-      "label": "Recurrent Neural Network"
+      "slug": "self-organised-criticality",
+      "label": "Self-Organised Criticality"
+    },
+    {
+      "slug": "sequence-alignment",
+      "label": "Sequence Alignment"
+    },
+    {
+      "slug": "spam-filtering",
+      "label": "Spam Filtering"
     },
     {
       "slug": "state-machine",
@@ -723,24 +803,16 @@
       "label": "State Space Model"
     },
     {
-      "slug": "state-space-models",
-      "label": "State Space Models"
+      "slug": "transformer-architecture",
+      "label": "Transformer Architecture"
     },
     {
-      "slug": "transformers",
-      "label": "Transformers"
+      "slug": "variational-autoencoder",
+      "label": "Variational Autoencoder"
     },
     {
-      "slug": "variational-autoencoders",
-      "label": "Variational Autoencoders"
-    },
-    {
-      "slug": "world-models",
-      "label": "World Models"
-    },
-    {
-      "slug": "ai-core-concepts",
-      "label": "ai core concepts"
+      "slug": "world-model",
+      "label": "World Model"
     },
     {
       "slug": "ai-core-concepts",

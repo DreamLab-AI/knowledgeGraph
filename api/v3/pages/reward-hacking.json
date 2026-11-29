@@ -373,7 +373,7 @@
         "label": "Corrigibility"
       },
       {
-        "id": "urn:ngm:class:distributional-shift",
+        "id": "urn:ngm:class:distribution-shift",
         "label": "Distributional Shift"
       },
       {
@@ -389,6 +389,10 @@
   "wikilinks": [],
   "backlinks": [
     {
+      "slug": "ai-alignment",
+      "label": "AI Alignment"
+    },
+    {
       "slug": "ai-safety-research",
       "label": "ai safety research"
     },
@@ -401,8 +405,8 @@
       "label": "Agent Evaluation Benchmarks"
     },
     {
-      "slug": "alignment",
-      "label": "Alignment"
+      "slug": "apollo-research",
+      "label": "Apollo Research"
     },
     {
       "slug": "corrigibility",
@@ -411,6 +415,14 @@
     {
       "slug": "cost-function",
       "label": "cost function"
+    },
+    {
+      "slug": "goodhart-s-law",
+      "label": "Goodhart's Law"
+    },
+    {
+      "slug": "metr",
+      "label": "METR"
     },
     {
       "slug": "specification-gaming",

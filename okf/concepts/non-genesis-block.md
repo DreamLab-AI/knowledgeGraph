@@ -18,7 +18,7 @@ requires:
   - urn:ngm:class:cryptographic-hash
 enables:
   - urn:ngm:class:transaction-confirmation
-  - urn:ngm:class:transaction-finality
+  - urn:ngm:class:finality
 contrastsWith:
   - urn:ngm:class:genesis-block
 relatedTo:

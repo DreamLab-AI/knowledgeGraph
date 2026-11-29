@@ -13,9 +13,9 @@ is-a:
 hasPart:
   - urn:ngm:class:rotary-encoder
 uses:
-  - urn:ngm:class:rb-0066-robot-sensor
+  - urn:ngm:class:robot-sensor
 supports:
-  - urn:ngm:class:rb-0047-feedback-control
+  - urn:ngm:class:feedback-control
   - urn:ngm:class:rb-0054-position-control
   - urn:ngm:class:rb-0093-speed-limitation
 relatedTo:

@@ -39,10 +39,6 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:competition-in-ai",
-        "label": "Competition in AI"
-      },
-      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
       }
@@ -151,8 +147,8 @@
         "label": "Export Controls"
       },
       {
-        "id": "urn:ngm:class:frontier-models",
-        "label": "Frontier Models"
+        "id": "urn:ngm:class:frontier-ai",
+        "label": "Frontier AI"
       }
     ],
     "requires": [
@@ -177,16 +173,16 @@
         "label": "Regulatory Framework"
       },
       {
-        "id": "urn:ngm:class:regulatory-frameworks",
-        "label": "Regulatory Frameworks"
-      },
-      {
         "id": "urn:ngm:class:training-data",
         "label": "Training Data"
       },
       {
         "id": "urn:ngm:class:ai-ethics",
         "label": "AI Ethics"
+      },
+      {
+        "id": "urn:ngm:class:human-oversight",
+        "label": "Human Oversight"
       }
     ],
     "enables": [
@@ -327,6 +323,10 @@
     ],
     "bridgesTo": [
       {
+        "id": "urn:ngm:class:ai-geopolitics",
+        "label": "AI Geopolitics"
+      },
+      {
         "id": "urn:ngm:class:geopolitics",
         "label": "Geopolitics"
       },
@@ -353,16 +353,12 @@
       {
         "id": "urn:ngm:class:telecollaboration",
         "label": "Telecollaboration"
-      },
-      {
-        "id": "urn:ngm:class:ai-governance-and-ethics",
-        "label": "AI Governance and Ethics"
       }
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:agentic-ai-systems",
-        "label": "Agentic AI Systems"
+        "id": "urn:ngm:class:agentic-ai",
+        "label": "Agentic AI"
       },
       {
         "id": "urn:ngm:class:foundation-model",
@@ -379,6 +375,10 @@
       {
         "id": "urn:ngm:class:reinforcement-learning-from-human-feedback",
         "label": "Reinforcement Learning from Human Feedback"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -399,7 +399,7 @@
         "label": "Innovation Ecosystems"
       },
       {
-        "id": "urn:ngm:class:national-ai-strategies",
+        "id": "urn:ngm:class:national-ai-strategy",
         "label": "National AI Strategies"
       },
       {
@@ -459,6 +459,10 @@
         "label": "AI Investment"
       },
       {
+        "id": "urn:ngm:class:ai-model-competition",
+        "label": "AI Model Competition"
+      },
+      {
         "id": "urn:ngm:class:ai-regulation",
         "label": "AI Regulation"
       },
@@ -467,12 +471,8 @@
         "label": "Anthropic"
       },
       {
-        "id": "urn:ngm:class:frontier-models",
-        "label": "Frontier Models"
-      },
-      {
-        "id": "urn:ngm:class:geopolitics",
-        "label": "Geopolitics"
+        "id": "urn:ngm:class:frontier-ai",
+        "label": "Frontier AI"
       },
       {
         "id": "urn:ngm:class:google-ai-technology-corporation-deep-mind",

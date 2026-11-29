@@ -4,7 +4,7 @@ type: Class
 title: Decentralised file storage
 resource: urn:ngm:class:decentralised-file-storage
 domain: infrastructure
-description: Decentralised file storage denotes a class of infrastructure protocols and networks that disaggregate object/blob persistence across geographically distributed, mutually untrusting node operators using content-addressing, cryptographic accountability, and (in most implementations) crypto-economic...
+description: "Decentralised file storage is a family of protocols and networks that keep files across many independently operated machines instead of a single provider. Files are normally addressed by a cryptographic hash of their contents, so clients can verify what they receive from any peer. Persistence is secured by pinning, paid storage markets, endowments or erasure coding. Representative systems include "
 maturity: established
 quality: 0.52
 is-a:
@@ -52,7 +52,7 @@ contrastsWith:
   - urn:ngm:class:centralised-file-server
   - urn:ngm:class:network-attached-storage
 uses:
-  - urn:ngm:class:cid
+  - urn:ngm:class:content-identifier
   - urn:ngm:class:ipld
   - urn:ngm:class:multihash
   - urn:ngm:class:car-file
@@ -62,22 +62,21 @@ supports:
   - urn:ngm:class:decentralised-web
   - urn:ngm:class:nft
   - urn:ngm:class:decentralised-storage
-  - urn:ngm:class:decentralized-web
   - urn:ngm:class:ai-dataset-distribution
+  - urn:ngm:class:video-streaming
 standardizedBy:
   - urn:ngm:class:ietf
   - urn:ngm:class:ipld
   - urn:ngm:class:multiformats
-  - urn:ngm:class:ipld
   - urn:ngm:class:ucan-working-group
 relatedTo:
   - urn:ngm:class:decentralised-identity
-  - urn:ngm:class:distributed-ledger-technology
+  - urn:ngm:class:distributed-ledger
   - urn:ngm:class:smart-contract
   - urn:ngm:class:tokenomics
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:00:54Z"}
 ---
 
 # Decentralised file storage
 
-Decentralised file storage denotes a class of infrastructure protocols and networks that disaggregate object/blob persistence across geographically distributed, mutually untrusting node operators using content-addressing, cryptographic accountability, and (in most implementations) crypto-economic...
+Decentralised file storage is a family of protocols and networks that keep files across many independently operated machines instead of a single provider. Files are normally addressed by a cryptographic hash of their contents, so clients can verify what they receive from any peer. Persistence is secured by pinning, paid storage markets, endowments or erasure coding. Representative systems include IPFS, Filecoin, Arweave, Storj, Sia, Swarm and Walrus.

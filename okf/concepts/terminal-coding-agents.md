@@ -3,8 +3,8 @@ okf_version: "0.2"
 type: Class
 title: Terminal Coding Agents
 resource: urn:ngm:class:terminal-coding-agents
-domain: ai
-description: Terminal-native AI coding agents that operate through CLI interfaces with tool-call loops, providing autonomous software development capabilities via text-based interaction — includes opencode, Gemini CLI, Codex, crush, Open Interpreter, goose, and aider.
+domain: artificial-intelligence
+description: "Terminal coding agents are software tools that let a large language model plan, edit code and run commands on a developer's machine from a command-line interface. Instead of suggesting snippets in an editor, the agent works in a loop: it reads files, calls tools such as the shell, a search command and git, observes the results, and repeats until the task is done or the developer intervenes. Exampl"
 maturity: established
 quality: 0.91
 is-a:
@@ -17,7 +17,7 @@ hasPart:
   - urn:ngm:class:tool-use
   - urn:ngm:class:file-system
   - urn:ngm:class:code-execution
-  - urn:ngm:class:sandboxed-code-execution
+  - urn:ngm:class:sandboxed-execution
   - urn:ngm:class:harness-configuration-packs
   - urn:ngm:class:agent-memory
   - urn:ngm:class:git
@@ -28,7 +28,7 @@ requires:
   - urn:ngm:class:large-language-model
   - urn:ngm:class:tool-use
   - urn:ngm:class:agent-loop
-  - urn:ngm:class:sandboxed-code-execution
+  - urn:ngm:class:sandboxed-execution
   - urn:ngm:class:foundation-model
   - urn:ngm:class:function-calling
   - urn:ngm:class:context-window
@@ -38,7 +38,7 @@ enables:
   - urn:ngm:class:task-automation
   - urn:ngm:class:autonomous-agent
   - urn:ngm:class:workflow-orchestration
-  - urn:ngm:class:multi-agent-systems
+  - urn:ngm:class:multi-agent-system
   - urn:ngm:class:durable-execution
   - urn:ngm:class:agentic-ai
 dependsOn:
@@ -84,12 +84,11 @@ relatedTo:
   - urn:ngm:class:multi-agent-orchestration-frameworks
   - urn:ngm:class:agent-evaluation-benchmarks
   - urn:ngm:class:prompt-injection
-  - urn:ngm:class:agentic-ai
   - urn:ngm:class:lang-graph
   - urn:ngm:class:foundation-model
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T21:00:00Z"}
 ---
 
 # Terminal Coding Agents
 
-Terminal-native AI coding agents that operate through CLI interfaces with tool-call loops, providing autonomous software development capabilities via text-based interaction — includes opencode, Gemini CLI, Codex, crush, Open Interpreter, goose, and aider.
+Terminal coding agents are software tools that let a large language model plan, edit code and run commands on a developer's machine from a command-line interface. Instead of suggesting snippets in an editor, the agent works in a loop: it reads files, calls tools such as the shell, a search command and git, observes the results, and repeats until the task is done or the developer intervenes. Examples include Claude Code, Codex CLI, OpenCode, Aider and goose.

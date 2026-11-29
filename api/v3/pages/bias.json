@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Systematic deviation from fairness, objectivity, or expected outcomes in an AI system that leads to prejudiced results favouring or disfavouring particular groups, individuals, or outcomes, arising from data, algorithms, or deployment contexts.",
+  "definition": "Bias, in artificial intelligence, is a systematic deviation in the behaviour or outputs of a data-driven system that disadvantages or favours particular groups, individuals or outcomes without justification. It can enter through training data, measurement, model design, evaluation, deployment context or the way people use a system's output. It is distinct from the statistical or inductive sense of bias, and it is the principal concern of algorithmic fairness research and of AI regulation.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-governance-and-ethics",
@@ -65,8 +65,8 @@
     "implements": [],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
+        "id": "urn:ngm:class:fairness",
+        "label": "Fairness"
       },
       {
         "id": "urn:ngm:class:algorithmic-fairness",
@@ -81,6 +81,10 @@
       {
         "id": "urn:ngm:class:human-rights",
         "label": "Human Rights"
+      },
+      {
+        "id": "urn:ngm:class:responsible-ai",
+        "label": "Responsible AI"
       }
     ],
     "uses": [
@@ -110,8 +114,8 @@
     ],
     "partOf": [
       {
-        "id": "urn:ngm:class:ai-risks",
-        "label": "AI Risks"
+        "id": "urn:ngm:class:ai-risk",
+        "label": "AI Risk"
       }
     ],
     "relatedTo": [
@@ -120,8 +124,8 @@
         "label": "Bias in Large Language Models"
       },
       {
-        "id": "urn:ngm:class:ai-risks",
-        "label": "AI Risks"
+        "id": "urn:ngm:class:ai-risk",
+        "label": "AI Risk"
       },
       {
         "id": "urn:ngm:class:transparency",
@@ -134,6 +138,22 @@
       {
         "id": "urn:ngm:class:safety-and-alignment",
         "label": "Safety and alignment"
+      },
+      {
+        "id": "urn:ngm:class:ai-ethics",
+        "label": "AI Ethics"
+      },
+      {
+        "id": "urn:ngm:class:algorithmic-bias",
+        "label": "Algorithmic Bias"
+      },
+      {
+        "id": "urn:ngm:class:healthcare-ai",
+        "label": "Healthcare AI"
+      },
+      {
+        "id": "urn:ngm:class:synthetic-data",
+        "label": "Synthetic Data"
       }
     ]
   },
@@ -160,10 +180,6 @@
         "label": "AI Ethics"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
-      },
-      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
       },
@@ -182,6 +198,10 @@
       {
         "id": "urn:ngm:class:algorithmic-accountability",
         "label": "Algorithmic Accountability"
+      },
+      {
+        "id": "urn:ngm:class:fairness",
+        "label": "Fairness"
       }
     ],
     "requires": [
@@ -242,10 +262,6 @@
       {
         "id": "urn:ngm:class:ai-governance-framework",
         "label": "AI Governance Framework"
-      },
-      {
-        "id": "urn:ngm:class:ai-transparency-framework",
-        "label": "Ai Transparency Framework"
       },
       {
         "id": "urn:ngm:class:ai-governance",
@@ -313,6 +329,30 @@
     {
       "slug": "safety-and-alignment",
       "label": "Safety and alignment"
+    },
+    {
+      "slug": "ai-ethics",
+      "label": "AI Ethics"
+    },
+    {
+      "slug": "algorithmic-bias",
+      "label": "Algorithmic Bias"
+    },
+    {
+      "slug": "responsible-ai",
+      "label": "Responsible AI"
+    },
+    {
+      "slug": "synthetic-data",
+      "label": "Synthetic Data"
+    },
+    {
+      "slug": "healthcare-ai",
+      "label": "Healthcare AI"
+    },
+    {
+      "slug": "content-moderation",
+      "label": "Content Moderation"
     }
   ],
   "backlinks": [
@@ -323,10 +363,6 @@
     {
       "slug": "ai-development",
       "label": "AI Development"
-    },
-    {
-      "slug": "ai-evaluation",
-      "label": "AI Evaluation"
     },
     {
       "slug": "ai-monitoring",
@@ -353,13 +389,146 @@
       "label": "Boosting"
     },
     {
+      "slug": "content-moderation",
+      "label": "Content Moderation"
+    },
+    {
       "slug": "dataset",
       "label": "Dataset"
+    },
+    {
+      "slug": "helm",
+      "label": "HELM"
+    },
+    {
+      "slug": "imagenet",
+      "label": "ImageNet"
+    },
+    {
+      "slug": "model-evaluation",
+      "label": "Model Evaluation"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.1270.pdf"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/77607.html"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1908.09635"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1901.10002"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://blogs.microsoft.com/blog/2016/03/25/learning-tays-introduction/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1607.06520"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.propublica.org/article/machine-bias-risk-assessments-in-criminal-sentencing"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://proceedings.mlr.press/v81/buolamwini18a.html"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.reuters.com/article/us-amazon-com-jobs-automation-insight-idUSKCN1MK08G"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/pulse-oximeters-medical-purposes-non-clinical-and-clinical-performance-testing-labeling-and"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XIV/part-1607"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1609.05807"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1610.07524"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://aif360.res.ibm.com/"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://fairlearn.org/"
+    },
+    {
+      "id": "16",
+      "rel": "standard",
+      "resource": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf"
+    },
+    {
+      "id": "17",
+      "rel": "standard",
+      "resource": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
+    },
+    {
+      "id": "18",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/77304.html"
+    },
+    {
+      "id": "19",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/81230.html"
+    },
+    {
+      "id": "20",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.europarl.europa.eu/legislative-train/theme-a-europe-fit-for-the-digital-age/file-digital-omnibus-on-ai"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://data.consilium.europa.eu/doc/document/ST-9034-2026-INIT/en/pdf"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://www.edpb.europa.eu/system/files/2026-04/edpb_edps_jointopinion_202601_proposal_ai-omnibus_en.pdf"
+    }
+  ]
 }

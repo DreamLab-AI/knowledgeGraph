@@ -30,7 +30,7 @@ uses:
   - urn:ngm:class:collision-detection
   - urn:ngm:class:graph-search
 supports:
-  - urn:ngm:class:robot-manipulation
+  - urn:ngm:class:manipulation
   - urn:ngm:class:high-dimensional-planning
 relatedTo:
   - urn:ngm:class:rapidly-exploring-random-tree

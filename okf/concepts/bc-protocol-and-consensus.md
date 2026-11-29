@@ -22,7 +22,7 @@ hasPart:
   - urn:ngm:class:utxo-model
 enables:
   - urn:ngm:class:immutability
-  - urn:ngm:class:distributed-ledger-technology
+  - urn:ngm:class:distributed-ledger
 relatedTo:
   - urn:ngm:class:bc-defi-and-economics
   - urn:ngm:class:blockchain-scalability

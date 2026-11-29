@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Agent-based modelling (ABM) is a computational simulation methodology in which a system is represented as a collection of autonomous, heterogeneous agents that each follow local behavioural rules and interact with one another and with their environment. The global dynamics of interest \u2014 such as market prices, epidemic spread, or traffic congestion \u2014 emerge from these micro-level interactions rather than being specified analytically. ABM bridges individual behaviour and system-level phenomena, making it particularly powerful for studying complex adaptive systems where aggregate equations cannot capture heterogeneity or non-linear feedback loops. The approach is distinct from equation-based modelling in that agents are discrete, can differ individually, and can adapt their strategies through reinforcement or learning mechanisms.",
+  "definition": "Agent-based modelling (ABM) is a computational simulation method that represents a system as many autonomous, individually differing agents, each following local rules and interacting with one another and a shared environment. System-level patterns such as epidemics, segregation, market fluctuations or congestion are not specified in the model but emerge from those interactions. It is used where heterogeneity, spatial structure, adaptation and feedback matter more than the tractability of aggregate equations.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:simulation",
@@ -26,7 +26,7 @@
       "label": "Complexity Science"
     },
     {
-      "id": "urn:ngm:class:complex-systems-science",
+      "id": "urn:ngm:class:complexity-science",
       "label": "Complex Systems Science"
     },
     {
@@ -84,6 +84,10 @@
       {
         "id": "urn:ngm:class:stochastic-process",
         "label": "Stochastic Process"
+      },
+      {
+        "id": "urn:ngm:class:computational-modelling",
+        "label": "Computational Modelling"
       }
     ],
     "enables": [
@@ -122,6 +126,10 @@
       {
         "id": "urn:ngm:class:economic-model",
         "label": "Economic Model"
+      },
+      {
+        "id": "urn:ngm:class:emergence",
+        "label": "Emergence"
       }
     ],
     "dependsOn": [
@@ -138,12 +146,16 @@
         "label": "Behavioural Modelling"
       },
       {
-        "id": "urn:ngm:class:behavioral-modeling",
-        "label": "Behavioural Modelling"
-      },
-      {
         "id": "urn:ngm:class:scientific-computing",
         "label": "Scientific Computing"
+      },
+      {
+        "id": "urn:ngm:class:complex-adaptive-systems",
+        "label": "Complex Adaptive Systems"
+      },
+      {
+        "id": "urn:ngm:class:network-science",
+        "label": "Network Science"
       }
     ],
     "implements": [
@@ -176,7 +188,7 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:multi-agent-systems",
+        "id": "urn:ngm:class:multi-agent-system",
         "label": "Multi-Agent Systems"
       },
       {
@@ -228,6 +240,18 @@
       {
         "id": "urn:ngm:class:machine-learning",
         "label": "Machine Learning"
+      },
+      {
+        "id": "urn:ngm:class:autonomous-agent",
+        "label": "Autonomous Agent"
+      },
+      {
+        "id": "urn:ngm:class:behavioral-modeling",
+        "label": "Behavioral Modeling"
+      },
+      {
+        "id": "urn:ngm:class:scientific-computing",
+        "label": "Scientific Computing"
       }
     ],
     "supports": [
@@ -254,6 +278,10 @@
       {
         "id": "urn:ngm:class:epidemiological-modelling",
         "label": "Epidemiological Modelling"
+      },
+      {
+        "id": "urn:ngm:class:crowd-simulation",
+        "label": "Crowd Simulation"
       }
     ],
     "standardizedBy": [],
@@ -267,12 +295,16 @@
         "label": "Computational Social Science"
       },
       {
-        "id": "urn:ngm:class:complex-systems-science",
+        "id": "urn:ngm:class:complexity-science",
         "label": "Complex Systems Science"
       },
       {
         "id": "urn:ngm:class:artificial-intelligence",
         "label": "Artificial Intelligence"
+      },
+      {
+        "id": "urn:ngm:class:computational-intelligence",
+        "label": "Computational Intelligence"
       }
     ],
     "relatedTo": [
@@ -293,10 +325,6 @@
         "label": "Machine Learning"
       },
       {
-        "id": "urn:ngm:class:agent-based-models",
-        "label": "Agent-Based Models"
-      },
-      {
         "id": "urn:ngm:class:swarm-intelligence",
         "label": "Swarm Intelligence"
       },
@@ -315,6 +343,14 @@
       {
         "id": "urn:ngm:class:emergence",
         "label": "Emergence"
+      },
+      {
+        "id": "urn:ngm:class:computational-intelligence",
+        "label": "Computational Intelligence"
+      },
+      {
+        "id": "urn:ngm:class:multi-agent-system",
+        "label": "Multi-Agent Systems"
       }
     ]
   },
@@ -398,23 +434,19 @@
         "label": "Computational Fluid Dynamics"
       },
       {
+        "id": "urn:ngm:class:computational-geometry",
+        "label": "Computational Geometry"
+      },
+      {
         "id": "urn:ngm:class:data-assimilation",
         "label": "Data Assimilation"
       },
       {
         "id": "urn:ngm:class:finite-element-analysis",
         "label": "Finite Element Analysis"
-      },
-      {
-        "id": "urn:ngm:class:molecular-dynamics",
-        "label": "Molecular Dynamics"
       }
     ],
     "requires": [
-      {
-        "id": "urn:ngm:class:computational-model",
-        "label": "Computational Model"
-      },
       {
         "id": "urn:ngm:class:high-performance-computing",
         "label": "High-Performance Computing"
@@ -422,6 +454,14 @@
       {
         "id": "urn:ngm:class:real-time-computing",
         "label": "Real-Time Computing"
+      },
+      {
+        "id": "urn:ngm:class:algorithm",
+        "label": "Algorithm"
+      },
+      {
+        "id": "urn:ngm:class:computational-geometry",
+        "label": "Computational Geometry"
       },
       {
         "id": "urn:ngm:class:differential-equations",
@@ -438,10 +478,6 @@
       {
         "id": "urn:ngm:class:mathematical-optimisation",
         "label": "Mathematical Optimisation"
-      },
-      {
-        "id": "urn:ngm:class:statistics",
-        "label": "Statistics"
       }
     ],
     "enables": [
@@ -514,6 +550,10 @@
     ],
     "implements": [
       {
+        "id": "urn:ngm:class:algorithm",
+        "label": "Algorithm"
+      },
+      {
         "id": "urn:ngm:class:bayesian-inference",
         "label": "Bayesian Inference"
       },
@@ -540,10 +580,6 @@
       {
         "id": "urn:ngm:class:deep-learning",
         "label": "Deep Learning"
-      },
-      {
-        "id": "urn:ngm:class:active-learning",
-        "label": "Active Learning"
       }
     ],
     "contrastsWith": [
@@ -560,6 +596,14 @@
         "label": "Simulation"
       },
       {
+        "id": "urn:ngm:class:bim-virtual-model",
+        "label": "Building Information Modelling"
+      },
+      {
+        "id": "urn:ngm:class:simulation-modelling",
+        "label": "Simulation Modelling"
+      },
+      {
         "id": "urn:ngm:class:expert-systems",
         "label": "Expert System"
       },
@@ -570,14 +614,6 @@
       {
         "id": "urn:ngm:class:symbolic-ai",
         "label": "Symbolic AI"
-      },
-      {
-        "id": "urn:ngm:class:pervasive-computing",
-        "label": "Pervasive Computing"
-      },
-      {
-        "id": "urn:ngm:class:autonomous-agent",
-        "label": "Autonomous Agent"
       }
     ],
     "bridgesTo": [
@@ -602,16 +638,16 @@
         "label": "Synthetic Data"
       },
       {
+        "id": "urn:ngm:class:machine-learning",
+        "label": "Machine Learning"
+      },
+      {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
       },
       {
         "id": "urn:ngm:class:telecollaboration",
         "label": "Telecollaboration"
-      },
-      {
-        "id": "urn:ngm:class:artificial-intelligence",
-        "label": "Artificial Intelligence"
       }
     ],
     "uses": [
@@ -624,12 +660,16 @@
         "label": "Physics Engine"
       },
       {
-        "id": "urn:ngm:class:procedural-content-generation",
-        "label": "Procedural Content Generation"
+        "id": "urn:ngm:class:procedural-generation",
+        "label": "Procedural Generation"
       },
       {
-        "id": "urn:ngm:class:render-pipeline",
-        "label": "Render Pipeline"
+        "id": "urn:ngm:class:rendering-pipeline",
+        "label": "Rendering Pipeline"
+      },
+      {
+        "id": "urn:ngm:class:algorithm",
+        "label": "Algorithm"
       },
       {
         "id": "urn:ngm:class:bayesian-inference",
@@ -642,13 +682,13 @@
       {
         "id": "urn:ngm:class:gpu-acceleration",
         "label": "GPU Acceleration"
-      },
-      {
-        "id": "urn:ngm:class:graph-neural-network",
-        "label": "Graph Neural Network"
       }
     ],
     "supports": [
+      {
+        "id": "urn:ngm:class:autonomous-vehicle-testing",
+        "label": "Autonomous Vehicle Testing"
+      },
       {
         "id": "urn:ngm:class:complex-systems",
         "label": "Complex Systems"
@@ -676,10 +716,6 @@
       {
         "id": "urn:ngm:class:differential-equations",
         "label": "Differential Equations"
-      },
-      {
-        "id": "urn:ngm:class:scientific-computing",
-        "label": "Scientific Computing"
       }
     ],
     "standardizedBy": [
@@ -688,8 +724,16 @@
         "label": "SIAM"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:industrial-internet-consortium",
+        "label": "Industrial Internet Consortium"
+      },
+      {
+        "id": "urn:ngm:class:iso-iec-jtc-1",
+        "label": "ISO/IEC JTC 1"
+      },
+      {
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -710,6 +754,10 @@
     ],
     "partOf": [
       {
+        "id": "urn:ngm:class:simulation",
+        "label": "Simulation"
+      },
+      {
         "id": "urn:ngm:class:machine-learning",
         "label": "Machine Learning"
       }
@@ -718,10 +766,6 @@
       {
         "id": "urn:ngm:class:augmented-reality",
         "label": "Augmented Reality"
-      },
-      {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
       },
       {
         "id": "urn:ngm:class:mixed-reality",
@@ -746,6 +790,10 @@
       {
         "id": "urn:ngm:class:collaborative-systems-modality-simulation",
         "label": "Collaborative Simulation"
+      },
+      {
+        "id": "urn:ngm:class:computational-biology",
+        "label": "Computational Biology"
       }
     ]
   },
@@ -761,10 +809,6 @@
     {
       "slug": "economic-model",
       "label": "Economic Model"
-    },
-    {
-      "slug": "multi-agent-systems",
-      "label": "Multi-Agent Systems"
     },
     {
       "slug": "computational-modelling",
@@ -875,10 +919,6 @@
       "label": "Urban Computing"
     },
     {
-      "slug": "agent-based-models",
-      "label": "Agent-Based Models"
-    },
-    {
       "slug": "computational-social-science",
       "label": "Computational Social Science"
     },
@@ -913,20 +953,32 @@
     {
       "slug": "machine-learning",
       "label": "Machine Learning"
+    },
+    {
+      "slug": "computational-intelligence",
+      "label": "Computational Intelligence"
     }
   ],
   "backlinks": [
     {
-      "slug": "agent-based-models",
-      "label": "Agent-Based Models"
+      "slug": "adaptive-behaviour",
+      "label": "Adaptive Behaviour"
     },
     {
       "slug": "agentic-ai",
       "label": "agentic ai"
     },
     {
+      "slug": "artificial-life",
+      "label": "Artificial Life"
+    },
+    {
       "slug": "autonomous-behavior",
       "label": "Autonomous Behavior"
+    },
+    {
+      "slug": "behavioural-science",
+      "label": "Behavioural Science"
     },
     {
       "slug": "complex-adaptive-systems",
@@ -941,6 +993,10 @@
       "label": "Economic Model"
     },
     {
+      "slug": "economics",
+      "label": "Economics"
+    },
+    {
       "slug": "emergence",
       "label": "Emergence"
     },
@@ -949,17 +1005,175 @@
       "label": "Innovation Diffusion"
     },
     {
+      "slug": "mathematical-model",
+      "label": "Mathematical Model"
+    },
+    {
+      "slug": "social-simulation",
+      "label": "Social Simulation"
+    },
+    {
       "slug": "supply-chain-simulation",
       "label": "Supply Chain Simulation"
     },
     {
       "slug": "system-dynamics",
       "label": "System Dynamics"
+    },
+    {
+      "slug": "systems-biology",
+      "label": "Systems Biology"
+    },
+    {
+      "slug": "systems-thinking",
+      "label": "Systems Thinking"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1080/0022250X.1971.9989794"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/37401.37406"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://doi.org/10.7551/mitpress/3374.001.0001"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://ccl.northwestern.edu/timeline.shtml"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://ar5iv.labs.arxiv.org/html/cond-mat/9805244"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.imperial.ac.uk/media/imperial-college/medicine/mrc-gida/2020-03-16-COVID19-Report-9.pdf"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/publications/impact-of-non-pharmaceutical-interventions-npis-to-reduce-covid-19-mortality-and-healthcare-demand"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2212.04937v1"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://matsim.org/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://press.princeton.edu/books/paperback/9780691096667/individual-based-modeling-and-ecology"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://www.jasss.org/23/2/7.html"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.usgs.gov/publications/pattern-oriented-modeling-agent-based-complex-systems-lessons-ecology"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://ar5iv.labs.arxiv.org/html/1703.10639"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2207.09714"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://github.com/mesa/mesa/releases?page=3"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://mesa.readthedocs.io/latest/"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://pypi.org/project/Mesa/"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://docs.netlogo.org/7.0.0/netlogo7intro.html"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://groups.google.com/g/netlogo-users/c/iREKnc_RWbA"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/abs/10.1177/00375497211068820"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://pubmed.ncbi.nlm.nih.gov/20123941/"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://onlinelibrary.wiley.com/doi/abs/10.1002/spe.3207"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2304.03442"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://arxiv.org/pdf/2411.10109v1"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2312.03664"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://link.springer.com/article/10.1007/s10462-025-11412-6"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://scholarworks.brandeis.edu/esploro/outputs/journalArticle/Time-series-properties-of-an-artificial/9924036593701921"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2411.10109"
+    }
+  ]
 }

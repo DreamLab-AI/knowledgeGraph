@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "The Middleware Layer is the stratum of software infrastructure that sits between low-level platform services or network protocols and the application-facing interfaces that consume them, providing integration, abstraction, orchestration, and interoperability services. It decouples system components by standardising communication contracts through APIs, messaging buses, and RPC frameworks, and bridges heterogeneous subsystems \u2014 including on-chain protocols, off-chain data sources, and cross-network boundaries \u2014 without requiring changes to the underlying protocol or the consuming application. In distributed and blockchain architectures the layer encompasses API gateways, oracle networks, cross-chain bridges, indexing services, wallet connectors, and transaction orchestration utilities that collectively raise the abstraction level available to developers. Its maturity is well-established in enterprise computing and rapidly maturing in decentralised ecosystems.",
+  "definition": "The middleware layer is the tier of software infrastructure that sits between operating systems, network protocols or blockchain nodes and the applications that use them. It supplies shared services such as messaging, request routing, authentication, data translation and observability, so that components written in different languages, on different platforms or on different networks can interoperate through stable contracts rather than bespoke point-to-point integrations.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:infra-computing-and-cloud",
@@ -58,8 +58,8 @@
         "label": "Network Protocol"
       },
       {
-        "id": "urn:ngm:class:application-programming-interface",
-        "label": "Application Programming Interface"
+        "id": "urn:ngm:class:api",
+        "label": "API"
       }
     ],
     "enables": [
@@ -118,10 +118,6 @@
       {
         "id": "urn:ngm:class:oracle-network",
         "label": "Oracle Network"
-      },
-      {
-        "id": "urn:ngm:class:inference",
-        "label": "Machine Learning Inference"
       },
       {
         "id": "urn:ngm:class:inference",
@@ -227,8 +223,8 @@
         "label": "GPU Compute"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:quantum-computing",
@@ -275,6 +271,10 @@
         "label": "Distributed Collaboration"
       },
       {
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
+      },
+      {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
       },
@@ -283,16 +283,12 @@
         "label": "Spatial Computing"
       },
       {
+        "id": "urn:ngm:class:technology-ecosystem",
+        "label": "Technology Ecosystem"
+      },
+      {
         "id": "urn:ngm:class:autonomous-system",
         "label": "Autonomous System"
-      },
-      {
-        "id": "urn:ngm:class:decision-support",
-        "label": "Decision Support"
-      },
-      {
-        "id": "urn:ngm:class:intelligent-automation",
-        "label": "Intelligent Automation"
       }
     ],
     "bridgesTo": [
@@ -321,6 +317,12 @@
         "label": "Telecollaboration"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:fault-tolerance",
@@ -341,8 +343,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -367,16 +369,16 @@
         "label": "Edge Computing"
       },
       {
-        "id": "urn:ngm:class:microservices",
-        "label": "Microservices"
+        "id": "urn:ngm:class:infra-computing-and-cloud",
+        "label": "Computing and Cloud"
       },
       {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
+        "id": "urn:ngm:class:infrastructure-as-code",
+        "label": "Infrastructure as Code"
       },
       {
-        "id": "urn:ngm:class:ai-technique",
-        "label": "AI Technique"
+        "id": "urn:ngm:class:kubernetes",
+        "label": "Kubernetes"
       }
     ]
   },
@@ -423,8 +425,8 @@
       "label": "Collective Memory Archive"
     },
     {
-      "slug": "community-governance-model",
-      "label": "Community Governance Model"
+      "slug": "community-governance",
+      "label": "Community Governance"
     },
     {
       "slug": "compliance-audit-trail",
@@ -471,8 +473,8 @@
       "label": "Data Anonymization Pipeline"
     },
     {
-      "slug": "data-fabric-architecture",
-      "label": "Data Fabric Architecture"
+      "slug": "data-fabric",
+      "label": "Data Fabric"
     },
     {
       "slug": "data-integration-interface",
@@ -487,16 +489,16 @@
       "label": "Data Provenance"
     },
     {
+      "slug": "decentralised-exchange",
+      "label": "Decentralised Exchange"
+    },
+    {
+      "slug": "decentralised-identity",
+      "label": "decentralised identity"
+    },
+    {
       "slug": "decentralization-layer",
       "label": "Decentralization Layer"
-    },
-    {
-      "slug": "decentralized-exchange-dex",
-      "label": "Decentralized Exchange (DEX)"
-    },
-    {
-      "slug": "decentralized-identity-did",
-      "label": "Decentralized Identity (DID)"
     },
     {
       "slug": "deepfakes",
@@ -555,8 +557,8 @@
       "label": "Digital Well-Being Index"
     },
     {
-      "slug": "dispute-resolution-mechanism",
-      "label": "Dispute Resolution Mechanism"
+      "slug": "dispute-resolution",
+      "label": "Dispute Resolution"
     },
     {
       "slug": "e-contract-arbitration",
@@ -611,8 +613,8 @@
       "label": "Identity Graph"
     },
     {
-      "slug": "identity-provider-id-p",
-      "label": "Identity Provider (IdP)"
+      "slug": "identity-provider",
+      "label": "Identity Provider"
     },
     {
       "slug": "inference-layer",
@@ -667,16 +669,16 @@
       "label": "NFT Wrapping"
     },
     {
+      "slug": "nft",
+      "label": "nft"
+    },
+    {
       "slug": "navigation",
       "label": "Navigation"
     },
     {
       "slug": "network-layer",
       "label": "Network Layer"
-    },
-    {
-      "slug": "non-fungible-token-nft",
-      "label": "Non-Fungible Token (NFT)"
     },
     {
       "slug": "open-webui-and-pipelines",
@@ -823,17 +825,74 @@
       "label": "XR Accessibility Guideline"
     },
     {
-      "slug": "zero-knowledge-proof-zkp",
-      "label": "Zero-Knowledge Proof (ZKP)"
+      "slug": "zero-trust-architecture",
+      "label": "zero trust architecture"
     },
     {
-      "slug": "zero-trust-architecture-zta",
-      "label": "Zero-Trust Architecture (ZTA)"
+      "slug": "zero-knowledge-proof",
+      "label": "Zero-Knowledge Proof"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://spec.openapis.org/oas/latest.html"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://www.oasis-open.org/standard/amqp/"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://ethereum.github.io/execution-apis/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://docs.chain.link/ccip/concepts/architecture/overview"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://istio.io/latest/blog/2024/ambient-reaches-ga/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://preliminary.istio.io/latest/blog/2026/closing-the-gap-bringing-sidecar-level-tracing-to-istio-ambient-and-kiali/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.cncf.io/announcements/2023/10/11/cloud-native-computing-foundation-announces-cilium-graduation/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://kubernetes.io/blog/2023/10/31/gateway-api-ga/"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://gateway-api.sigs.k8s.io/docs/mesh/mesh-overview/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://docs.aws.amazon.com/app-mesh/latest/userguide/what-is-app-mesh.html"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://modelcontextprotocol.io/specification/2025-11-25"
+    }
+  ]
 }

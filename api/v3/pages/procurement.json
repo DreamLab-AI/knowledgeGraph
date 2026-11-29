@@ -182,6 +182,10 @@
       "label": "Request for Quotation"
     },
     {
+      "slug": "shadow-it",
+      "label": "Shadow IT"
+    },
+    {
       "slug": "sourcing-and-procurement",
       "label": "Sourcing and Procurement"
     },

@@ -26,11 +26,11 @@ dependsOn:
 implements:
   - urn:ngm:class:message-passing
   - urn:ngm:class:interoperability-protocol
-  - urn:ngm:class:ibc
+  - urn:ngm:class:inter-blockchain-communication
 contrastsWith:
   - urn:ngm:class:blockchain-oracle
 bridgesTo:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:infrastructure
 uses:
   - urn:ngm:class:light-client

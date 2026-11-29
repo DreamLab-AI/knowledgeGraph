@@ -11,7 +11,7 @@ is-a:
   - urn:ngm:class:identifier
 dependsOn:
   - urn:ngm:class:certificate-authority
-  - urn:ngm:class:domain-name-system
+  - urn:ngm:class:dns
 contrastsWith:
   - urn:ngm:class:decentralised-identifier
 relatedTo:

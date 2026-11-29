@@ -72,14 +72,6 @@
       {
         "id": "urn:ngm:class:privacy-framework",
         "label": "Privacy Framework"
-      },
-      {
-        "id": "urn:ngm:class:consent-management",
-        "label": "User Consent Management"
-      },
-      {
-        "id": "urn:ngm:class:analytics-engine",
-        "label": "Data Analytics Engine"
       }
     ],
     "enables": [
@@ -102,10 +94,6 @@
       {
         "id": "urn:ngm:class:social-compatibility-matching",
         "label": "Social Compatibility Matching"
-      },
-      {
-        "id": "urn:ngm:class:content-delivery",
-        "label": "Adaptive Content Delivery"
       }
     ],
     "dependsOn": [
@@ -251,8 +239,8 @@
         "label": "Evidence Based VR Treatment"
       },
       {
-        "id": "urn:ngm:class:evaluation-benchmarks-and-leaderboards",
-        "label": "Evaluation benchmarks and leaderboards"
+        "id": "urn:ngm:class:benchmark-evaluation",
+        "label": "Benchmark Evaluation"
       },
       {
         "id": "urn:ngm:class:immersive-entertainment",

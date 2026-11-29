@@ -102,10 +102,6 @@
         "label": "AI Ethics"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
-      },
-      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
       },
@@ -124,73 +120,97 @@
       {
         "id": "urn:ngm:class:algorithmic-accountability",
         "label": "Algorithmic Accountability"
+      },
+      {
+        "id": "urn:ngm:class:algorithmic-bias",
+        "label": "Algorithmic Bias"
       }
     ],
     "requires": [
+      {
+        "id": "urn:ngm:class:algorithmic-auditing",
+        "label": "Algorithmic Auditing"
+      },
+      {
+        "id": "urn:ngm:class:capability-evaluation",
+        "label": "Capability Evaluations"
+      },
       {
         "id": "urn:ngm:class:human-oversight",
         "label": "Human Oversight"
       },
       {
-        "id": "urn:ngm:class:computational-infrastructure",
-        "label": "Computational Infrastructure"
+        "id": "urn:ngm:class:incident-reporting",
+        "label": "Incident Reporting"
       },
       {
-        "id": "urn:ngm:class:neural-network",
-        "label": "Neural Network"
+        "id": "urn:ngm:class:red-teaming",
+        "label": "Red Teaming"
       },
       {
-        "id": "urn:ngm:class:training-data",
-        "label": "Training Data"
+        "id": "urn:ngm:class:risk-assessment-methodology",
+        "label": "Risk Assessment Methodology"
       },
       {
-        "id": "urn:ngm:class:data-governance",
-        "label": "Data Governance"
+        "id": "urn:ngm:class:stakeholder-consultation",
+        "label": "Stakeholder Consultation"
       },
       {
-        "id": "urn:ngm:class:explainability",
-        "label": "Explainability"
-      },
-      {
-        "id": "urn:ngm:class:transparency",
-        "label": "Transparency"
+        "id": "urn:ngm:class:threat-modelling",
+        "label": "Threat Modelling"
       }
     ],
     "enables": [
+      {
+        "id": "urn:ngm:class:ai-impact-assessment",
+        "label": "Algorithmic Impact Assessments"
+      },
+      {
+        "id": "urn:ngm:class:ai-liability",
+        "label": "AI Liability Frameworks"
+      },
       {
         "id": "urn:ngm:class:ai-risk-assessment",
         "label": "AI Risk Assessment"
       },
       {
+        "id": "urn:ngm:class:compute-governance",
+        "label": "Compute Governance"
+      },
+      {
+        "id": "urn:ngm:class:frontier-model-regulation",
+        "label": "Frontier Model Regulation"
+      },
+      {
+        "id": "urn:ngm:class:pre-deployment-evaluation",
+        "label": "Pre-deployment Evaluation"
+      },
+      {
+        "id": "urn:ngm:class:responsible-scaling-policy",
+        "label": "Responsible Scaling Policy"
+      },
+      {
         "id": "urn:ngm:class:autonomous-system",
         "label": "Autonomous System"
-      },
-      {
-        "id": "urn:ngm:class:decision-support",
-        "label": "Decision Support"
-      },
-      {
-        "id": "urn:ngm:class:intelligent-automation",
-        "label": "Intelligent Automation"
-      },
-      {
-        "id": "urn:ngm:class:personalisation",
-        "label": "Personalisation"
-      },
-      {
-        "id": "urn:ngm:class:predictive-analytics",
-        "label": "Predictive Analytics"
-      },
-      {
-        "id": "urn:ngm:class:ai-trustworthiness",
-        "label": "AI Trustworthiness"
-      },
-      {
-        "id": "urn:ngm:class:regulatory-compliance",
-        "label": "Regulatory Compliance"
       }
     ],
     "dependsOn": [
+      {
+        "id": "urn:ngm:class:compute-infrastructure",
+        "label": "Compute Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:deployment-context",
+        "label": "Deployment Context"
+      },
+      {
+        "id": "urn:ngm:class:foundation-model",
+        "label": "Foundation Model"
+      },
+      {
+        "id": "urn:ngm:class:frontier-ai-systems",
+        "label": "Frontier AI Systems"
+      },
       {
         "id": "urn:ngm:class:high-risk-ai-system",
         "label": "High Risk AI System"
@@ -200,15 +220,19 @@
         "label": "Large Language Model"
       },
       {
-        "id": "urn:ngm:class:risk-register",
-        "label": "Risk Register"
+        "id": "urn:ngm:class:machine-learning",
+        "label": "Machine Learning"
       },
       {
-        "id": "urn:ngm:class:threat-modelling",
-        "label": "Threat Modeling"
+        "id": "urn:ngm:class:training-data",
+        "label": "Training Data"
       }
     ],
     "implements": [
+      {
+        "id": "urn:ngm:class:defence-in-depth",
+        "label": "Defence in Depth"
+      },
       {
         "id": "urn:ngm:class:iso-iec-23894",
         "label": "ISO-IEC 23894"
@@ -216,12 +240,44 @@
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
         "label": "NIST AI Risk Management Framework"
+      },
+      {
+        "id": "urn:ngm:class:precautionary-principle",
+        "label": "Precautionary Principle"
+      },
+      {
+        "id": "urn:ngm:class:risk-based-regulation",
+        "label": "Risk-Based Regulation"
+      },
+      {
+        "id": "urn:ngm:class:sociotechnical-analysis",
+        "label": "Sociotechnical Analysis"
+      },
+      {
+        "id": "urn:ngm:class:tiered-capability-thresholds",
+        "label": "Tiered Capability Thresholds"
       }
     ],
     "contrastsWith": [
       {
+        "id": "urn:ngm:class:ai-benefits",
+        "label": "AI Benefits"
+      },
+      {
+        "id": "urn:ngm:class:ai-capabilities",
+        "label": "AI Capabilities"
+      },
+      {
+        "id": "urn:ngm:class:ai-for-good",
+        "label": "AI for Good"
+      },
+      {
         "id": "urn:ngm:class:ai-safety",
         "label": "AI Safety"
+      },
+      {
+        "id": "urn:ngm:class:beneficial-ai",
+        "label": "Beneficial AI"
       }
     ],
     "bridgesTo": [
@@ -260,20 +316,36 @@
     ],
     "uses": [
       {
+        "id": "urn:ngm:class:adversarial-robustness",
+        "label": "Adversarial Robustness Testing"
+      },
+      {
+        "id": "urn:ngm:class:benchmarks",
+        "label": "Benchmarks"
+      },
+      {
+        "id": "urn:ngm:class:capability-elicitation",
+        "label": "Capability Elicitation"
+      },
+      {
+        "id": "urn:ngm:class:evaluation-frameworks",
+        "label": "Evaluation Frameworks"
+      },
+      {
         "id": "urn:ngm:class:explainable-ai",
         "label": "Explainable AI"
+      },
+      {
+        "id": "urn:ngm:class:mechanistic-interpretability",
+        "label": "Mechanistic Interpretability"
       },
       {
         "id": "urn:ngm:class:red-teaming",
         "label": "Red Teaming"
       },
       {
-        "id": "urn:ngm:class:bias-detection-methods",
-        "label": "Bias Detection"
-      },
-      {
-        "id": "urn:ngm:class:failure-mode-analysis",
-        "label": "Failure Mode Analysis"
+        "id": "urn:ngm:class:risk-register",
+        "label": "Risk Registers"
       }
     ],
     "supports": [
@@ -282,23 +354,43 @@
         "label": "AI Ethics"
       },
       {
+        "id": "urn:ngm:class:ai-policy",
+        "label": "AI Policy"
+      },
+      {
+        "id": "urn:ngm:class:ai-safety-research",
+        "label": "AI Safety Research"
+      },
+      {
         "id": "urn:ngm:class:ai-trustworthiness",
         "label": "AI Trustworthiness"
       },
       {
-        "id": "urn:ngm:class:ai-safety",
-        "label": "AI Safety"
+        "id": "urn:ngm:class:insurance-underwriting",
+        "label": "Insurance Underwriting"
       },
       {
-        "id": "urn:ngm:class:compliance-framework",
-        "label": "Compliance Framework"
+        "id": "urn:ngm:class:international-coordination",
+        "label": "International Coordination"
       },
       {
-        "id": "urn:ngm:class:stakeholder-trust",
-        "label": "Stakeholder Trust"
+        "id": "urn:ngm:class:knowledge-graph-publication-classifier",
+        "label": "Public Awareness"
+      },
+      {
+        "id": "urn:ngm:class:liability-adjudication",
+        "label": "Liability Adjudication"
       }
     ],
     "standardizedBy": [
+      {
+        "id": "urn:ngm:class:bletchley-declaration",
+        "label": "Bletchley Declaration"
+      },
+      {
+        "id": "urn:ngm:class:council-of-europe-ai-convention",
+        "label": "Council of Europe AI Convention"
+      },
       {
         "id": "urn:ngm:class:eu-ai-act",
         "label": "EU AI Act"
@@ -308,8 +400,20 @@
         "label": "GDPR"
       },
       {
-        "id": "urn:ngm:class:iso-31000",
-        "label": "ISO 31000"
+        "id": "urn:ngm:class:iso-iec-23894",
+        "label": "ISO-IEC 23894"
+      },
+      {
+        "id": "urn:ngm:class:iso-iec-42001",
+        "label": "ISO IEC 42001"
+      },
+      {
+        "id": "urn:ngm:class:mit-ai-risk-repository",
+        "label": "MIT AI Risk Repository"
+      },
+      {
+        "id": "urn:ngm:class:nist-ai-risk-management-framework",
+        "label": "NIST AI Risk Management Framework"
       }
     ],
     "partOf": [
@@ -332,28 +436,28 @@
         "label": "AI Governance Framework"
       },
       {
-        "id": "urn:ngm:class:ai-transparency-framework",
-        "label": "Ai Transparency Framework"
+        "id": "urn:ngm:class:transparency",
+        "label": "Transparency"
       },
       {
         "id": "urn:ngm:class:ai-alignment",
         "label": "Model Alignment"
       },
       {
-        "id": "urn:ngm:class:ai-regulation",
-        "label": "AI Regulation"
-      },
-      {
-        "id": "urn:ngm:class:responsible-ai",
-        "label": "Responsible AI"
+        "id": "urn:ngm:class:ai-ethics",
+        "label": "AI Ethics"
       },
       {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
       },
       {
-        "id": "urn:ngm:class:ai-technique",
-        "label": "AI Technique"
+        "id": "urn:ngm:class:ai-governance-and-ethics",
+        "label": "AI Governance and Ethics"
+      },
+      {
+        "id": "urn:ngm:class:ai-regulation",
+        "label": "AI Regulation"
       }
     ]
   },
@@ -371,8 +475,8 @@
       "label": "OECD AI Incident Monitor"
     },
     {
-      "slug": "ai-agent-system",
-      "label": "AI Agent System"
+      "slug": "ai-agent",
+      "label": "AI Agent"
     },
     {
       "slug": "metaverse",
@@ -383,6 +487,14 @@
     {
       "slug": "ai-risk",
       "label": "AI Risk"
+    },
+    {
+      "slug": "post-market-monitoring",
+      "label": "Post-Market Monitoring"
+    },
+    {
+      "slug": "unregulated-deployment",
+      "label": "Unregulated Deployment"
     }
   ],
   "reviewBinding": {

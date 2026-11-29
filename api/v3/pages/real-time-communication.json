@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Real-time communication (RTC) is the exchange of audio, video, and arbitrary data between two or more endpoints with latency low enough to support interactive, synchronous engagement \u2014 typically under 150 ms end-to-end for voice and video. It encompasses the protocols, codecs, signalling mechanisms, and network transport layers that jointly minimise delay, jitter, and packet loss while adapting to dynamic network conditions. Modern RTC systems span peer-to-peer browser sessions via WebRTC, carrier-grade VoIP infrastructure built on SIP and RTP, and real-time data channels used in collaborative applications, gaming, and distributed control systems. Quality of experience is governed by congestion control algorithms, forward error correction, jitter buffering, and adaptive bitrate strategies.",
+  "definition": "Real-time communication (RTC) is the interactive exchange of audio, video, text and arbitrary data between endpoints with delay low enough for participants to converse as if simultaneous. It is a class of protocols, codecs, signalling mechanisms and transport techniques that hold latency, jitter and loss within tolerable bounds on best-effort networks. Its main families are browser-native WebRTC, carrier and enterprise telephony built on SIP and RTP, and newer QUIC-based media transports.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:communication-protocol",
@@ -48,10 +48,6 @@
         "label": "Signalling"
       },
       {
-        "id": "urn:ngm:class:transport-protocol",
-        "label": "Real-Time Transport Protocol"
-      },
-      {
         "id": "urn:ngm:class:transport-layer",
         "label": "Transport Layer"
       },
@@ -66,10 +62,6 @@
       {
         "id": "urn:ngm:class:media-codec",
         "label": "Media Codec"
-      },
-      {
-        "id": "urn:ngm:class:presence",
-        "label": "Presence System"
       }
     ],
     "requires": [
@@ -148,17 +140,13 @@
       {
         "id": "urn:ngm:class:ice-protocol",
         "label": "ICE Framework"
-      },
-      {
-        "id": "urn:ngm:class:ice-protocol",
-        "label": "ICE Framework"
       }
     ],
     "implements": [],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:asynchronous-messaging",
-        "label": "Asynchronous Messaging"
+        "id": "urn:ngm:class:asynchronous-communication",
+        "label": "Asynchronous Communication"
       },
       {
         "id": "urn:ngm:class:batch-processing",
@@ -195,10 +183,6 @@
       {
         "id": "urn:ngm:class:congestion-control",
         "label": "Congestion Control"
-      },
-      {
-        "id": "urn:ngm:class:transport-protocol",
-        "label": "Secure Real-Time Transport Protocol"
       },
       {
         "id": "urn:ngm:class:data-channel",
@@ -312,11 +296,6 @@
       "slug": "robotics"
     },
     {
-      "id": "urn:ngm:class:roboticsdomain",
-      "label": "RoboticsDomain",
-      "slug": "roboticsdomain"
-    },
-    {
       "id": "urn:ngm:class:automation",
       "label": "Automation",
       "slug": "automation"
@@ -354,8 +333,16 @@
         "label": "Addressing Scheme"
       },
       {
+        "id": "urn:ngm:class:application-layer",
+        "label": "Application Layer"
+      },
+      {
         "id": "urn:ngm:class:congestion-control",
         "label": "Congestion Control"
+      },
+      {
+        "id": "urn:ngm:class:data-link-layer",
+        "label": "Data Link Layer"
       },
       {
         "id": "urn:ngm:class:error-correction",
@@ -366,20 +353,12 @@
         "label": "Message Format"
       },
       {
+        "id": "urn:ngm:class:session-management",
+        "label": "Session Management"
+      },
+      {
         "id": "urn:ngm:class:communication-protocol",
         "label": "Communication Protocol"
-      },
-      {
-        "id": "urn:ngm:class:content-delivery-network",
-        "label": "Content Delivery Network"
-      },
-      {
-        "id": "urn:ngm:class:distributed-system",
-        "label": "Distributed System"
-      },
-      {
-        "id": "urn:ngm:class:edge-computing",
-        "label": "Edge Computing"
       }
     ],
     "requires": [
@@ -388,16 +367,24 @@
         "label": "Bandwidth Constraints"
       },
       {
-        "id": "urn:ngm:class:data-serialization",
-        "label": "Data Serialisation"
+        "id": "urn:ngm:class:data-encoding",
+        "label": "Data Encoding"
       },
       {
         "id": "urn:ngm:class:fault-tolerance",
         "label": "Fault Tolerance"
       },
       {
+        "id": "urn:ngm:class:network-infrastructure",
+        "label": "Network Infrastructure"
+      },
+      {
         "id": "urn:ngm:class:physical-layer",
         "label": "Network Physical Layer"
+      },
+      {
+        "id": "urn:ngm:class:serialisation",
+        "label": "Data Serialisation"
       },
       {
         "id": "urn:ngm:class:synchronisation",
@@ -406,20 +393,20 @@
       {
         "id": "urn:ngm:class:safety-metrics",
         "label": "Safety Metrics"
-      },
-      {
-        "id": "urn:ngm:class:safetymetrics",
-        "label": "SafetyMetrics"
-      },
-      {
-        "id": "urn:ngm:class:shared-workspace",
-        "label": "Shared Workspace"
       }
     ],
     "enables": [
       {
         "id": "urn:ngm:class:distributed-control",
         "label": "Distributed Control"
+      },
+      {
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
+      },
+      {
+        "id": "urn:ngm:class:interoperability",
+        "label": "Interoperability"
       },
       {
         "id": "urn:ngm:class:sensor-fusion",
@@ -440,14 +427,6 @@
       {
         "id": "urn:ngm:class:communication-tools",
         "label": "Communication Tools"
-      },
-      {
-        "id": "urn:ngm:class:collaborative-systems-modality-robot",
-        "label": "Collaborative Robot"
-      },
-      {
-        "id": "urn:ngm:class:safety-metrics",
-        "label": "Safety Metrics"
       }
     ],
     "dependsOn": [
@@ -494,6 +473,14 @@
         "label": "Information Architecture"
       },
       {
+        "id": "urn:ngm:class:internet-protocol-suite",
+        "label": "Internet Protocol Suite"
+      },
+      {
+        "id": "urn:ngm:class:osi-model",
+        "label": "OSI Model"
+      },
+      {
         "id": "urn:ngm:class:containerisation",
         "label": "Containerisation"
       },
@@ -503,6 +490,10 @@
       }
     ],
     "contrastsWith": [
+      {
+        "id": "urn:ngm:class:proprietary-interface",
+        "label": "Proprietary Interface"
+      },
       {
         "id": "urn:ngm:class:autonomous-robot",
         "label": "Autonomous Robot"
@@ -534,12 +525,28 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:agent-communication-language",
+        "label": "Agent Communication Language"
+      },
+      {
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
+      },
+      {
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
+      },
+      {
+        "id": "urn:ngm:class:spatial-computing",
+        "label": "Spatial Computing"
       },
       {
         "id": "urn:ngm:class:augmented-reality",
         "label": "Augmented Reality"
+      },
+      {
+        "id": "urn:ngm:class:conversational-ai",
+        "label": "Conversational AI"
       },
       {
         "id": "urn:ngm:class:human-computer-interaction",
@@ -548,25 +555,21 @@
       {
         "id": "urn:ngm:class:virtual-reality",
         "label": "Virtual Reality"
-      },
-      {
-        "id": "urn:ngm:class:knowledge-graph",
-        "label": "Knowledge Graph"
-      },
-      {
-        "id": "urn:ngm:class:spatial-computing",
-        "label": "Spatial Computing"
-      },
-      {
-        "id": "urn:ngm:class:data",
-        "label": "Data"
-      },
-      {
-        "id": "urn:ngm:class:governance",
-        "label": "Governance"
       }
     ],
     "uses": [
+      {
+        "id": "urn:ngm:class:cryptographic-handshake",
+        "label": "Cryptographic Handshake"
+      },
+      {
+        "id": "urn:ngm:class:error-correction",
+        "label": "Error Correction"
+      },
+      {
+        "id": "urn:ngm:class:flow-control",
+        "label": "Flow Control"
+      },
       {
         "id": "urn:ngm:class:5-g-network",
         "label": "5G Network"
@@ -586,21 +589,21 @@
       {
         "id": "urn:ngm:class:natural-language-processing",
         "label": "Natural Language Processing"
-      },
-      {
-        "id": "urn:ngm:class:faceted-classification",
-        "label": "Faceted Classification"
-      },
-      {
-        "id": "urn:ngm:class:ontology",
-        "label": "Ontology"
-      },
-      {
-        "id": "urn:ngm:class:semantic-web",
-        "label": "Semantic Web"
       }
     ],
     "supports": [
+      {
+        "id": "urn:ngm:class:cloud-computing",
+        "label": "Cloud Computing"
+      },
+      {
+        "id": "urn:ngm:class:edge-computing",
+        "label": "Edge Computing"
+      },
+      {
+        "id": "urn:ngm:class:internet-of-things",
+        "label": "Internet of Things"
+      },
       {
         "id": "urn:ngm:class:assistive-robotics",
         "label": "Assistive Robotics"
@@ -620,21 +623,17 @@
       {
         "id": "urn:ngm:class:high-availability",
         "label": "High Availability"
-      },
-      {
-        "id": "urn:ngm:class:scalability",
-        "label": "Scalability"
-      },
-      {
-        "id": "urn:ngm:class:artificial-intelligence",
-        "label": "Artificial Intelligence"
-      },
-      {
-        "id": "urn:ngm:class:deep-learning",
-        "label": "Deep Learning"
       }
     ],
     "standardizedBy": [
+      {
+        "id": "urn:ngm:class:ieee",
+        "label": "IEEE"
+      },
+      {
+        "id": "urn:ngm:class:iso",
+        "label": "ISO"
+      },
       {
         "id": "urn:ngm:class:dublin-core",
         "label": "Dublin Core"
@@ -648,24 +647,16 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       },
       {
         "id": "urn:ngm:class:cloud-native-computing-foundation",
         "label": "Cloud Native Computing Foundation"
       },
       {
-        "id": "urn:ngm:class:ieee",
-        "label": "IEEE"
-      },
-      {
         "id": "urn:ngm:class:ieee-std-730",
         "label": "IEEE Std 730"
-      },
-      {
-        "id": "urn:ngm:class:iso-iec-12207",
-        "label": "ISO/IEC 12207"
       }
     ],
     "partOf": [
@@ -675,6 +666,26 @@
       }
     ],
     "relatedTo": [
+      {
+        "id": "urn:ngm:class:g-rpc",
+        "label": "gRPC"
+      },
+      {
+        "id": "urn:ngm:class:http",
+        "label": "HTTP"
+      },
+      {
+        "id": "urn:ngm:class:message-queue",
+        "label": "Message Queue"
+      },
+      {
+        "id": "urn:ngm:class:mqtt",
+        "label": "MQTT"
+      },
+      {
+        "id": "urn:ngm:class:network-protocol",
+        "label": "Network Protocol"
+      },
       {
         "id": "urn:ngm:class:spacecraft-data-bus",
         "label": "Spacecraft Data Bus"
@@ -686,26 +697,6 @@
       {
         "id": "urn:ngm:class:data-management",
         "label": "Data Management"
-      },
-      {
-        "id": "urn:ngm:class:infra-security-and-identity",
-        "label": "Security and Identity"
-      },
-      {
-        "id": "urn:ngm:class:bandwidth-optimization",
-        "label": "Bandwidth Optimization"
-      },
-      {
-        "id": "urn:ngm:class:network-communication",
-        "label": "Network Communication"
-      },
-      {
-        "id": "urn:ngm:class:cognitive-ergonomics",
-        "label": "Cognitive Ergonomics"
-      },
-      {
-        "id": "urn:ngm:class:intent-recognition",
-        "label": "Intent Recognition"
       }
     ]
   },
@@ -765,5 +756,112 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc3550"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc8825"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc8445"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc8831"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc3261"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc6716"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc7874"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc7742"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc8836"
+    },
+    {
+      "id": "10",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/2025/REC-webrtc-20250313/"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/info/rfc9725/"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://datatracker.ietf.org/doc/draft-ietf-wish-whep/"
+    },
+    {
+      "id": "13",
+      "rel": "standard",
+      "resource": "https://datatracker.ietf.org/doc/draft-ietf-moq-transport/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://blog.cloudflare.com/moq/"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://blog.cloudflare.com/moq-relays/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://webkit.org/blog/17862/webkit-features-for-safari-26-4/"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://web-platform-dx.github.io/web-features-explorer/features/webtransport.json"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://developers.openai.com/api/docs/models/gpt-realtime"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/realtime-2"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://sinch.com/blog/rcs-security/"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.gsma.com/newsroom/press-release/ios-26-5-brings-e2ee-for-rcs-a-new-milestone-for-secure-cross%E2%80%91platform-messaging/"
+    }
+  ]
 }

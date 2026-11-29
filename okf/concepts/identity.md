@@ -4,7 +4,7 @@ type: Class
 title: Identity
 resource: urn:ngm:class:identity
 domain: security
-description: Identity is the complete, verifiable representation of a principal — person, organisation, device, or agent — within a digital system, constituted by a set of attributes, credentials, and cryptographically anchored claims that distinguish that principal from all others. Digital identity underpins authentication, authorisation, and accountability across networked systems, and increasingly extends t
+description: Identity, in computing, is the set of attributes, identifiers and credentials by which a person, organisation, device or software agent is recognised within a digital system and distinguished from every other principal. It is the anchor for authentication, authorisation and accountability. Identity systems range from centralised directories through federated single sign-on to wallet-based decentra
 maturity: mature
 quality: 0.72
 is-a:
@@ -12,7 +12,6 @@ is-a:
 hasPart:
   - urn:ngm:class:verifiable-credential-standard
   - urn:ngm:class:decentralised-identifier
-  - urn:ngm:class:verifiable-credential-standard
   - urn:ngm:class:verifiable-claim
 requires:
   - urn:ngm:class:authentication
@@ -38,18 +37,17 @@ bridgesTo:
   - urn:ngm:class:avatar
   - urn:ngm:class:ai-agent
 standardizedBy:
-  - urn:ngm:class:w3-c-did-core
+  - urn:ngm:class:w3-c-did
   - urn:ngm:class:verifiable-credentials
 relatedTo:
   - urn:ngm:class:identity-management
   - urn:ngm:class:decentralised-identity
   - urn:ngm:class:digital-twin
   - urn:ngm:class:reputation-system
-  - urn:ngm:class:reputation-system
   - urn:ngm:class:supply-chain
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:47:38Z"}
 ---
 
 # Identity
 
-Identity is the complete, verifiable representation of a principal — person, organisation, device, or agent — within a digital system, constituted by a set of attributes, credentials, and cryptographically anchored claims that distinguish that principal from all others. Digital identity underpins authentication, authorisation, and accountability across networked systems, and increasingly extends to self-sovereign, decentralised forms in which control of the identity record rests with the subject rather than a centralised authority. In spatial computing and metaverse contexts, identity further encompasses persistent avatars, reputational history, and cross-platform portability anchored to decentralised identifiers (DIDs). The coherent management of identity is the foundation upon which access control, trust hierarchies, and privacy-preserving interactions are built.
+Identity, in computing, is the set of attributes, identifiers and credentials by which a person, organisation, device or software agent is recognised within a digital system and distinguished from every other principal. It is the anchor for authentication, authorisation and accountability. Identity systems range from centralised directories through federated single sign-on to wallet-based decentralised models in which the subject holds the credentials and presents them selectively to those who need to verify them.

@@ -10,7 +10,7 @@ quality: 0.62
 is-a:
   - urn:ngm:class:parallel-computing
 hasPart:
-  - urn:ngm:class:cpu
+  - urn:ngm:class:central-processing-unit
 requires:
   - urn:ngm:class:semiconductor
 enables:
@@ -29,8 +29,7 @@ supports:
 partOf:
   - urn:ngm:class:hardware
 relatedTo:
-  - urn:ngm:class:parallel-computing
-  - urn:ngm:class:graphics-processing-unit
+  - urn:ngm:class:gpu
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

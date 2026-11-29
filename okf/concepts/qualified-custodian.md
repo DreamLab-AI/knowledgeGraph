@@ -22,12 +22,11 @@ contrastsWith:
   - urn:ngm:class:custodial-wallet
 uses:
   - urn:ngm:class:cold-storage
-  - urn:ngm:class:proof-of-reserve
+  - urn:ngm:class:proof-of-reserves
 supports:
   - urn:ngm:class:asset-management
   - urn:ngm:class:custody
 relatedTo:
-  - urn:ngm:class:digital-asset-custody
   - urn:ngm:class:custodial-exchange
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---

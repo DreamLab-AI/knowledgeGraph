@@ -13,7 +13,7 @@ is-a:
 hasPart:
   - urn:ngm:class:query-interface
   - urn:ngm:class:version-control
-  - urn:ngm:class:access-control-system
+  - urn:ngm:class:access-control
   - urn:ngm:class:metadata-registry
   - urn:ngm:class:ontology-storage-system
   - urn:ngm:class:validation-engine

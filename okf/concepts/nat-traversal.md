@@ -22,9 +22,8 @@ uses:
 supports:
   - urn:ngm:class:blockchain-network
   - urn:ngm:class:decentralisation
-  - urn:ngm:class:decentralisation
 partOf:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
 relatedTo:
   - urn:ngm:class:full-node
   - urn:ngm:class:network-protocol

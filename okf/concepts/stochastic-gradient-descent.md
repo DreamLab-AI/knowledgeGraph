@@ -23,7 +23,7 @@ enables:
   - urn:ngm:class:federated-learning
 dependsOn:
   - urn:ngm:class:automatic-differentiation
-  - urn:ngm:class:computational-graph
+  - urn:ngm:class:computation-graph
 implements:
   - urn:ngm:class:first-order-optimisation
 contrastsWith:

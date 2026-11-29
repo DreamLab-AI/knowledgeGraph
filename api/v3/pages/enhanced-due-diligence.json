@@ -312,12 +312,12 @@
         "label": "Control"
       },
       {
-        "id": "urn:ngm:class:biometric-verification",
-        "label": "Biometric Verification"
+        "id": "urn:ngm:class:audit-logging",
+        "label": "Audit Logging"
       },
       {
-        "id": "urn:ngm:class:database-verification",
-        "label": "Database Verification"
+        "id": "urn:ngm:class:biometric-verification",
+        "label": "Biometric Verification"
       }
     ],
     "requires": [
@@ -428,8 +428,8 @@
         "label": "Regulation"
       },
       {
-        "id": "urn:ngm:class:standard",
-        "label": "Standard"
+        "id": "urn:ngm:class:standards",
+        "label": "Standards"
       },
       {
         "id": "urn:ngm:class:e-idas-2-0",
@@ -444,16 +444,16 @@
         "label": "ICAO 9303"
       },
       {
+        "id": "urn:ngm:class:identity-proofing",
+        "label": "Identity Proofing"
+      },
+      {
         "id": "urn:ngm:class:iso-iec",
         "label": "ISO/IEC 30107"
       },
       {
         "id": "urn:ngm:class:iso-iec-19794",
         "label": "ISO/IEC 19794"
-      },
-      {
-        "id": "urn:ngm:class:nist-800-63",
-        "label": "NIST 800-63"
       }
     ],
     "contrastsWith": [
@@ -478,16 +478,16 @@
         "label": "Non-Conformance"
       },
       {
+        "id": "urn:ngm:class:authentication",
+        "label": "Authentication"
+      },
+      {
         "id": "urn:ngm:class:authorisation",
         "label": "Authorisation"
       },
       {
         "id": "urn:ngm:class:identity-authentication",
         "label": "Identity Authentication"
-      },
-      {
-        "id": "urn:ngm:class:automated-control",
-        "label": "Automated Control"
       }
     ],
     "bridgesTo": [
@@ -576,6 +576,10 @@
         "label": "Financial Services Onboarding"
       },
       {
+        "id": "urn:ngm:class:fraud-detection",
+        "label": "Fraud Detection"
+      },
+      {
         "id": "urn:ngm:class:gambling-regulation",
         "label": "Gambling Regulation"
       },
@@ -586,10 +590,6 @@
       {
         "id": "urn:ngm:class:online-safety-act-2023",
         "label": "Online Safety Act"
-      },
-      {
-        "id": "urn:ngm:class:telecommunications",
-        "label": "Telecommunications"
       }
     ],
     "standardizedBy": [
@@ -602,8 +602,8 @@
         "label": "Basel Committee on Banking Supervision"
       },
       {
-        "id": "urn:ngm:class:financial-action-task-force",
-        "label": "Financial Action Task Force"
+        "id": "urn:ngm:class:eidas-regulation",
+        "label": "eIDAS Regulation"
       },
       {
         "id": "urn:ngm:class:etsi",
@@ -618,8 +618,8 @@
         "label": "ICAO"
       },
       {
-        "id": "urn:ngm:class:ico",
-        "label": "ICO"
+        "id": "urn:ngm:class:initial-coin-offering",
+        "label": "Initial Coin Offering"
       },
       {
         "id": "urn:ngm:class:iso",
@@ -634,6 +634,10 @@
       {
         "id": "urn:ngm:class:governance",
         "label": "Governance"
+      },
+      {
+        "id": "urn:ngm:class:identity-management",
+        "label": "Identity Management"
       },
       {
         "id": "urn:ngm:class:identity-verification",
@@ -654,10 +658,6 @@
       {
         "id": "urn:ngm:class:system-architecture",
         "label": "System Architecture"
-      },
-      {
-        "id": "urn:ngm:class:software-engineering",
-        "label": "Software Engineering"
       }
     ],
     "relatedTo": [
@@ -678,8 +678,8 @@
         "label": "Politically Exposed Person"
       },
       {
-        "id": "urn:ngm:class:regtech",
-        "label": "RegTech"
+        "id": "urn:ngm:class:regulatory-technology",
+        "label": "Regulatory Technology"
       },
       {
         "id": "urn:ngm:class:certification",
@@ -700,6 +700,10 @@
     {
       "slug": "aml-kyc-compliance",
       "label": "AML KYC Compliance"
+    },
+    {
+      "slug": "onboarding",
+      "label": "Onboarding"
     }
   ],
   "reviewBinding": {

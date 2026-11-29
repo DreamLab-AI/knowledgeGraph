@@ -283,7 +283,7 @@
         "label": "EU AI Act"
       },
       {
-        "id": "urn:ngm:class:g7-hiroshima-ai-process",
+        "id": "urn:ngm:class:hiroshima-ai-process",
         "label": "G7 Hiroshima AI Process"
       },
       {
@@ -309,6 +309,10 @@
         "label": "Carbon Registry"
       },
       {
+        "id": "urn:ngm:class:ai-governance",
+        "label": "AI Governance"
+      },
+      {
         "id": "urn:ngm:class:ai-governance-framework",
         "label": "AI Governance Framework"
       },
@@ -317,20 +321,16 @@
         "label": "AI Risk Management"
       },
       {
+        "id": "urn:ngm:class:compliance",
+        "label": "Compliance"
+      },
+      {
         "id": "urn:ngm:class:data-protection",
         "label": "Data Protection"
       },
       {
         "id": "urn:ngm:class:accountability",
         "label": "Accountability"
-      },
-      {
-        "id": "urn:ngm:class:ai-transparency-framework",
-        "label": "Ai Transparency Framework"
-      },
-      {
-        "id": "urn:ngm:class:ai-alignment",
-        "label": "AI Alignment"
       }
     ]
   },

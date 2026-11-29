@@ -13,7 +13,7 @@ requires:
   - urn:ngm:class:reliability
   - urn:ngm:class:fault-tolerance
 enables:
-  - urn:ngm:class:asynchronous-messaging
+  - urn:ngm:class:asynchronous-communication
   - urn:ngm:class:loose-coupling
 implements:
   - urn:ngm:class:amqp

@@ -17,7 +17,6 @@ hasPart:
 requires:
   - urn:ngm:class:probabilistic-risk-assessment
   - urn:ngm:class:data-collection
-  - urn:ngm:class:data-collection
 enables:
   - urn:ngm:class:risk-assessment
   - urn:ngm:class:predictive-maintenance
@@ -38,7 +37,6 @@ uses:
   - urn:ngm:class:markov-chain
   - urn:ngm:class:monte-carlo-simulation
   - urn:ngm:class:weibull-analysis
-  - urn:ngm:class:markov-chain
 supports:
   - urn:ngm:class:functional-safety
   - urn:ngm:class:maintenance-engineering

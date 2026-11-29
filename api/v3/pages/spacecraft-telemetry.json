@@ -48,8 +48,8 @@
         "label": "Satellite Communication"
       },
       {
-        "id": "urn:ngm:class:time-series-data",
-        "label": "Time Series Data"
+        "id": "urn:ngm:class:time-series",
+        "label": "Time Series"
       }
     ]
   },
@@ -83,27 +83,27 @@
   },
   "sources": [
     {
-      "id": "reference",
+      "id": "1",
       "rel": "reference",
       "resource": "https://www.esa.int/Enabling_Support/Space_Engineering_Technology/Onboard_Computers_and_Data_Handling/Telemetry_Telecommand"
     },
     {
-      "id": "reference",
+      "id": "2",
       "rel": "reference",
       "resource": "https://www.nasa.gov/directorates/somd/space-communications-navigation-program/dsn-functions/"
     },
     {
-      "id": "reference",
+      "id": "3",
       "rel": "reference",
       "resource": "https://www.esa.int/About_Us/ESOC/Ground_segment_preparing_for_launch"
     },
     {
-      "id": "reference",
+      "id": "4",
       "rel": "reference",
       "resource": "https://ccsds.org/Pubs/132x0b3.pdf"
     },
     {
-      "id": "reference",
+      "id": "5",
       "rel": "reference",
       "resource": "https://www.esa.int/Education/SSETI_Express/Ground_segment"
     }

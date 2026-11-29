@@ -4,7 +4,7 @@ type: Class
 title: Autonomous Agent
 resource: urn:ngm:class:autonomous-agent
 domain: spatial-computing
-description: Software entity capable of acting autonomously to achieve goals within a metaverse, exhibiting goal-directed behavior, decision-making, and adaptive responses without continuous human intervention.
+description: An autonomous agent is a system situated in an environment that senses it and acts on it over time, pursuing its own agenda or delegated goals without step-by-step human direction. In current practice the term covers robots, simulated characters and software agents, including those built around large language models that choose their own steps and tool calls in a feedback loop.
 maturity: established
 quality: 0.35
 is-a:
@@ -32,13 +32,26 @@ dependsOn:
   - urn:ngm:class:knowledge-base
 bridgesTo:
   - urn:ngm:class:autonomous-robot
+  - urn:ngm:class:reinforcement-learning
+  - urn:ngm:class:agent-based-modelling
+uses:
+  - urn:ngm:class:large-language-model
+  - urn:ngm:class:tool-use
+  - urn:ngm:class:agent-loop
+  - urn:ngm:class:agent-memory
 partOf:
   - urn:ngm:class:ai-system
   - urn:ngm:class:autonomous-system
   - urn:ngm:class:intelligent-environment
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+relatedTo:
+  - urn:ngm:class:agent-task
+  - urn:ngm:class:agent-intent
+  - urn:ngm:class:agentic-ai
+  - urn:ngm:class:ai-agent
+  - urn:ngm:class:belief-desire-intention
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T15:20:00Z"}
 ---
 
 # Autonomous Agent
 
-Software entity capable of acting autonomously to achieve goals within a metaverse, exhibiting goal-directed behavior, decision-making, and adaptive responses without continuous human intervention.
+An autonomous agent is a system situated in an environment that senses it and acts on it over time, pursuing its own agenda or delegated goals without step-by-step human direction. In current practice the term covers robots, simulated characters and software agents, including those built around large language models that choose their own steps and tool calls in a feedback loop.

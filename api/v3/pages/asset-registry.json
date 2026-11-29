@@ -9,21 +9,21 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "An Asset Registry is a cryptographically-secured, on-chain or hybrid on/off-chain system for recording, authenticating, and transferring legal ownership rights and provenance metadata for real-world or digital assets, implemented through Smart Contracts, Distributed Ledger infrastruct...",
+  "definition": "An asset registry is an authoritative record of who owns which assets and under what conditions those assets may be transferred. Traditional registries are kept by land authorities, company registrars, depositories and custodians. Blockchain-based registries record ownership as tokens or ledger entries in a shared database, so that rights can be verified without asking the operator and transfers can be made conditional on programmed rules. Most production systems are hybrid, with legal documents held off-chain.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:bc-token-and-asset",
       "label": "Token and Asset"
     },
     {
-      "id": "urn:ngm:class:blockchain-application",
-      "label": "Blockchain Application"
+      "id": "urn:ngm:class:decentralised-application",
+      "label": "Decentralised Application"
     },
     {
       "id": "urn:ngm:class:distributed-ledger",
@@ -48,8 +48,8 @@
         "label": "Asset Tokenisation"
       },
       {
-        "id": "urn:ngm:class:access-control-system",
-        "label": "Access Control System"
+        "id": "urn:ngm:class:access-control",
+        "label": "Access Control"
       },
       {
         "id": "urn:ngm:class:compliance-monitoring",
@@ -100,8 +100,8 @@
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:automated-compliance",
-        "label": "Automated Compliance"
+        "id": "urn:ngm:class:compliance-automation",
+        "label": "Compliance Automation"
       },
       {
         "id": "urn:ngm:class:cross-border-settlement",
@@ -166,10 +166,6 @@
       {
         "id": "urn:ngm:class:esg-reporting",
         "label": "ESG Reporting"
-      },
-      {
-        "id": "urn:ngm:class:erc3643-standard",
-        "label": "ERC-3643 Standard"
       }
     ],
     "contrastsWith": [
@@ -189,8 +185,8 @@
     "bridgesTo": [],
     "uses": [
       {
-        "id": "urn:ngm:class:access-control-system",
-        "label": "Access Control System"
+        "id": "urn:ngm:class:access-control",
+        "label": "Access Control"
       },
       {
         "id": "urn:ngm:class:digital-signature",
@@ -249,14 +245,6 @@
         "label": "Hyperledger Indy"
       },
       {
-        "id": "urn:ngm:class:erc3643-standard",
-        "label": "ERC-3643 Standard"
-      },
-      {
-        "id": "urn:ngm:class:token-standard",
-        "label": "CMTA Token Standard"
-      },
-      {
         "id": "urn:ngm:class:polymesh-protocol",
         "label": "Polymesh Protocol"
       }
@@ -312,11 +300,6 @@
       "id": "urn:ngm:class:data-structure",
       "label": "Data Structure",
       "slug": "data-structure"
-    },
-    {
-      "id": "urn:ngm:class:distributed-application",
-      "label": "Distributed Application",
-      "slug": "distributed-application"
     },
     {
       "id": "urn:ngm:class:distributed-system",
@@ -471,6 +454,14 @@
     ],
     "requires": [
       {
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
+      },
+      {
+        "id": "urn:ngm:class:blockchain-network",
+        "label": "Blockchain Network"
+      },
+      {
         "id": "urn:ngm:class:consensus-mechanism",
         "label": "Consensus Mechanism"
       },
@@ -483,34 +474,42 @@
         "label": "Gas Fee"
       },
       {
+        "id": "urn:ngm:class:wallet",
+        "label": "Cryptographic Wallet"
+      },
+      {
         "id": "urn:ngm:class:byzantine-fault-tolerance",
         "label": "Byzantine Fault Tolerance"
       },
       {
-        "id": "urn:ngm:class:cryptographic-primitive",
-        "label": "Cryptographic Primitive"
-      },
-      {
-        "id": "urn:ngm:class:digital-signatures",
-        "label": "Digital Signatures"
-      },
-      {
-        "id": "urn:ngm:class:network-layer",
-        "label": "Network Layer"
-      },
-      {
-        "id": "urn:ngm:class:node-software",
-        "label": "Node Software"
+        "id": "urn:ngm:class:cryptographic-algorithm",
+        "label": "Cryptographic Algorithm"
       }
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:non-fungible-token",
-        "label": "Non-Fungible Token"
+        "id": "urn:ngm:class:blockchain-governance",
+        "label": "Blockchain Governance"
+      },
+      {
+        "id": "urn:ngm:class:decentralised-autonomous-organisation",
+        "label": "Decentralised Autonomous Organisation"
+      },
+      {
+        "id": "urn:ngm:class:decentralised-finance",
+        "label": "Decentralised Finance"
+      },
+      {
+        "id": "urn:ngm:class:nft",
+        "label": "NFT"
       },
       {
         "id": "urn:ngm:class:tokenization",
         "label": "Tokenization"
+      },
+      {
+        "id": "urn:ngm:class:tokenized-asset",
+        "label": "Tokenized Asset"
       },
       {
         "id": "urn:ngm:class:web3",
@@ -519,22 +518,6 @@
       {
         "id": "urn:ngm:class:atomic-settlement",
         "label": "Atomic Settlement"
-      },
-      {
-        "id": "urn:ngm:class:central-bank-digital-currency",
-        "label": "Central Bank Digital Currency"
-      },
-      {
-        "id": "urn:ngm:class:cross-border-payments",
-        "label": "Cross-Border Payments"
-      },
-      {
-        "id": "urn:ngm:class:immutable-record",
-        "label": "Immutable Record"
-      },
-      {
-        "id": "urn:ngm:class:neural-network-text-tokenisation",
-        "label": "Neural Network Text Tokenisation"
       }
     ],
     "dependsOn": [
@@ -551,58 +534,58 @@
         "label": "Cryptographic Hash Function"
       },
       {
+        "id": "urn:ngm:class:decentralised-storage",
+        "label": "Decentralised Storage"
+      },
+      {
         "id": "urn:ngm:class:peer-to-peer-network",
         "label": "Peer-to-Peer Network"
       },
       {
-        "id": "urn:ngm:class:governance-framework",
-        "label": "Governance Framework"
+        "id": "urn:ngm:class:token-standard",
+        "label": "Token Standard"
       },
       {
-        "id": "urn:ngm:class:network-connectivity",
-        "label": "Network Connectivity"
+        "id": "urn:ngm:class:cryptography",
+        "label": "Cryptography"
       },
       {
-        "id": "urn:ngm:class:node-operators",
-        "label": "Node Operators"
-      },
-      {
-        "id": "urn:ngm:class:public-key-cryptography",
-        "label": "Public Key Cryptography"
+        "id": "urn:ngm:class:data-replication",
+        "label": "Data Replication"
       }
     ],
     "implements": [
+      {
+        "id": "urn:ngm:class:censorship-resistance",
+        "label": "Censorship Resistance"
+      },
       {
         "id": "urn:ngm:class:distributed-ledger",
         "label": "Distributed Ledger"
       },
       {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
+        "id": "urn:ngm:class:open-source-software",
+        "label": "Open Source Software"
+      },
+      {
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
+      },
+      {
+        "id": "urn:ngm:class:trustless-execution",
+        "label": "Trustless Execution"
+      },
+      {
+        "id": "urn:ngm:class:web3",
+        "label": "Web3 Protocol"
+      },
+      {
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
       },
       {
         "id": "urn:ngm:class:channel-isolation-pattern",
         "label": "Channel Isolation Pattern"
-      },
-      {
-        "id": "urn:ngm:class:consensus-algorithm",
-        "label": "Consensus Algorithm"
-      },
-      {
-        "id": "urn:ngm:class:cryptographic-commitment",
-        "label": "Cryptographic Commitment"
-      },
-      {
-        "id": "urn:ngm:class:merkle-tree",
-        "label": "Merkle Tree Structure"
-      },
-      {
-        "id": "urn:ngm:class:notary-service",
-        "label": "Notary Validation Pattern"
-      },
-      {
-        "id": "urn:ngm:class:state-machine-replication",
-        "label": "State Replication Protocol"
       }
     ],
     "contrastsWith": [
@@ -627,50 +610,50 @@
         "label": "Federated Database"
       },
       {
+        "id": "urn:ngm:class:payment-system",
+        "label": "Traditional Payment System"
+      },
+      {
         "id": "urn:ngm:class:traditional-database",
         "label": "Traditional Database"
       },
       {
         "id": "urn:ngm:class:shadow-banking",
         "label": "Shadow Banking"
-      },
-      {
-        "id": "urn:ngm:class:centralised-system",
-        "label": "Centralised System"
       }
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
+      },
+      {
+        "id": "urn:ngm:class:digital-governance",
+        "label": "Digital Governance"
       },
       {
         "id": "urn:ngm:class:distributed-collaboration",
         "label": "Distributed Collaboration"
       },
       {
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
+      },
+      {
+        "id": "urn:ngm:class:peer-to-peer-network",
+        "label": "Peer-to-Peer Network"
+      },
+      {
         "id": "urn:ngm:class:supply-chain-management",
         "label": "Supply Chain Management"
-      },
-      {
-        "id": "urn:ngm:class:blockchain-interoperability",
-        "label": "Blockchain Interoperability"
-      },
-      {
-        "id": "urn:ngm:class:lightning-network",
-        "label": "Lightning Network"
-      },
-      {
-        "id": "urn:ngm:class:smart-contract",
-        "label": "Smart Contract"
       },
       {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
       },
       {
-        "id": "urn:ngm:class:ai-energy-optimisation",
-        "label": "AI Energy Optimisation"
+        "id": "urn:ngm:class:federated-learning",
+        "label": "Federated Learning"
       }
     ],
     "uses": [
@@ -679,32 +662,32 @@
         "label": "Blockchain Transaction"
       },
       {
+        "id": "urn:ngm:class:account-abstraction",
+        "label": "Account Abstraction"
+      },
+      {
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
+      },
+      {
         "id": "urn:ngm:class:blockchain-infrastructure",
         "label": "Blockchain Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:ethereum",
+        "label": "Ethereum"
       },
       {
         "id": "urn:ngm:class:ethereum-smart-contract-platform-virtual-machine",
         "label": "Ethereum Virtual Machine"
       },
       {
+        "id": "urn:ngm:class:ipfs",
+        "label": "IPFS"
+      },
+      {
         "id": "urn:ngm:class:layer-2-scaling",
         "label": "Layer 2 Scaling"
-      },
-      {
-        "id": "urn:ngm:class:digital-signatures",
-        "label": "Digital Signatures"
-      },
-      {
-        "id": "urn:ngm:class:hash-pointers",
-        "label": "Hash Pointers"
-      },
-      {
-        "id": "urn:ngm:class:merkle-tree",
-        "label": "Merkle Tree"
-      },
-      {
-        "id": "urn:ngm:class:multi-party-computation",
-        "label": "Multi-Party Computation"
       }
     ],
     "supports": [
@@ -721,6 +704,10 @@
         "label": "Identity Management"
       },
       {
+        "id": "urn:ngm:class:real-world-asset",
+        "label": "Real World Asset"
+      },
+      {
         "id": "urn:ngm:class:retail-cbdc",
         "label": "Retail CBDC"
       },
@@ -731,10 +718,6 @@
       {
         "id": "urn:ngm:class:tokenised-deposits",
         "label": "Tokenised Deposits"
-      },
-      {
-        "id": "urn:ngm:class:tokenised-real-world-assets",
-        "label": "Tokenised Real World Assets"
       },
       {
         "id": "urn:ngm:class:trade-finance",
@@ -749,6 +732,10 @@
       {
         "id": "urn:ngm:class:fatf-travel-rule",
         "label": "FATF Travel Rule"
+      },
+      {
+        "id": "urn:ngm:class:ieee-blockchain-initiative",
+        "label": "IEEE Blockchain Initiative"
       },
       {
         "id": "urn:ngm:class:ieee-p2418",
@@ -769,16 +756,12 @@
       {
         "id": "urn:ngm:class:iso-tr-23244",
         "label": "ISO TR 23244"
-      },
-      {
-        "id": "urn:ngm:class:iso-ts-23258",
-        "label": "ISO TS 23258"
       }
     ],
     "partOf": [
       {
-        "id": "urn:ngm:class:decentralized-finance-de-fi",
-        "label": "Decentralized Finance (DeFi)"
+        "id": "urn:ngm:class:decentralised-finance",
+        "label": "Decentralised Finance"
       },
       {
         "id": "urn:ngm:class:web3",
@@ -823,24 +806,24 @@
         "label": "ERC-721"
       },
       {
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
+      },
+      {
+        "id": "urn:ngm:class:censorship-resistance",
+        "label": "Censorship Resistance"
+      },
+      {
         "id": "urn:ngm:class:decentralised-autonomous-organisation",
         "label": "Decentralised Autonomous Organisation"
       },
       {
-        "id": "urn:ngm:class:decentralized-finance-de-fi",
-        "label": "Decentralized Finance (DeFi)"
+        "id": "urn:ngm:class:decentralised-finance",
+        "label": "DeFi"
       },
       {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
-      },
-      {
-        "id": "urn:ngm:class:atomic-swap",
-        "label": "Atomic Swap"
-      },
-      {
-        "id": "urn:ngm:class:cross-chain-bridge",
-        "label": "Cross-Chain Bridge"
+        "id": "urn:ngm:class:distributed-application",
+        "label": "Distributed Application"
       }
     ]
   },
@@ -850,8 +833,8 @@
       "label": "Asset Tokenisation"
     },
     {
-      "slug": "automated-compliance",
-      "label": "Automated Compliance"
+      "slug": "compliance-automation",
+      "label": "Compliance Automation"
     },
     {
       "slug": "centralised-database",
@@ -930,8 +913,8 @@
       "label": "Traditional Title Systems"
     },
     {
-      "slug": "access-control-system",
-      "label": "Access Control System"
+      "slug": "access-control",
+      "label": "Access Control"
     },
     {
       "slug": "aml-kyc-compliance",
@@ -946,12 +929,8 @@
       "label": "ApplicationLayer"
     },
     {
-      "slug": "asset-registry",
-      "label": "Asset Registry"
-    },
-    {
-      "slug": "blockchain-application",
-      "label": "Blockchain Application"
+      "slug": "decentralised-application",
+      "label": "Decentralised Application"
     },
     {
       "slug": "blockchain",
@@ -1026,10 +1005,6 @@
       "label": "Ethical Sourcing"
     },
     {
-      "slug": "financial-infrastructure",
-      "label": "Financial Infrastructure"
-    },
-    {
       "slug": "graph-database",
       "label": "Graph Database"
     },
@@ -1072,8 +1047,8 @@
       "label": "Cold Chain Monitoring"
     },
     {
-      "slug": "decentralized-finance-de-fi",
-      "label": "Decentralized Finance (DeFi)"
+      "slug": "decentralised-finance",
+      "label": "decentralised finance"
     },
     {
       "slug": "digital-asset-workflow",
@@ -1100,5 +1075,142 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.sec.gov/exams/educationhelpguidesfaqs/t1-faq"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://eips.ethereum.org/EIPS/eip-3643"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.erc3643.org/the-standard"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.newsd.admin.ch/newsd/message/attachments/60601.pdf"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.loc.gov/item/global-legal-monitor/2021-03-03/switzerland-new-amending-law-adapts-several-acts-to-developments-in-distributed-ledger-technology/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.legislation.gov.uk/ukpga/2025/29"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://lawcom.gov.uk/news/the-property-digital-assets-etc-act-2025-has-received-royal-assent/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.computerweekly.com/news/450421958/Sweden-trials-blockchain-for-land-registry-management"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://proofoftalk.io/blog/blockchain-public-sector-development/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://hmlandregistry.blog.gov.uk/2019/05/24/could-blockchain-be-the-future-of-the-property-market/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://discovery.ucl.ac.uk/id/eprint/10160676/1/HMLR%20White%20Paper.pdf"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://app.rwa.xyz/index"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.mas.gov.sg/-/media/mas-media-library/development/fintech/guardian/project-guardian-operationalising-tokenised-funds"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.onedayadvisor.com/2026/04/tokenization-of-real-world-assets-rwa.html"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.spglobal.com/energy/en/news-research/latest-news/energy-transition/052522-as-verra-halts-tokenization-of-carbon-credits-toucan-vows-to-keep-web3-ethos-alive"
+    },
+    {
+      "id": "16",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:32024R1781"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.stobox.io/reports/state-of-rwa-2026"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://coinpaprika.com/education/rwa-crypto-market-size"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.fca.org.uk/firms/innovation/digital-securities-sandbox"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.bankofengland.co.uk/-/media/boe/files/letter/2026/letter-from-sarah%20breeden-to-baroness-noakes.pdf"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://www.bankofengland.co.uk/financial-stability/digital-securities-sandbox/digital-securities-sandbox-dashboard"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://www.esma.europa.eu/sites/default/files/2025-06/ESMA75-117376770-460_Report_on_the_functioning_and_review_of_the_DLTR_-_Art.14.pdf"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:52025PC0943"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://data.consilium.europa.eu/doc/document/WK-2365-2026-INIT/en/pdf"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://www.mas.gov.sg/schemes-and-initiatives/project-guardian"
+    },
+    {
+      "id": "27",
+      "rel": "standard",
+      "resource": "https://www.w3.org/news/2025/the-verifiable-credentials-2-0-family-of-specifications-is-now-a-w3c-recommendation/"
+    },
+    {
+      "id": "28",
+      "rel": "standard",
+      "resource": "https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards"
+    }
+  ]
 }

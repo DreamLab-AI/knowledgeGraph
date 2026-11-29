@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Inference Algorithm
 resource: urn:ngm:class:inference-algorithm
-domain: ai
+domain: artificial-intelligence
 description: An inference algorithm is a computational procedure for deriving conclusions about unobserved quantities from a model and observed data, typically by computing or approximating posterior distributions in probabilistic models. Common families include exact methods (variable elimination, belief propagation), sampling methods (Markov chain Monte Carlo, importance sampling), and variational approximat
 maturity: established
 quality: 0.72

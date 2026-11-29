@@ -4,7 +4,7 @@ type: Class
 title: AI Search
 resource: urn:ngm:class:ai-search
 domain: artificial-intelligence
-description: AI Search (also termed generative search, answer engine, conversational search, or retrieval-augmented search) is the class of web-scale information-access systems that pair a large language model (LLM) with a live retrieval layer over web indexes, document stores, or proprietary corpora to produ...
+description: AI Search is a class of information-access systems that pair a large language model with live retrieval over web indexes or private corpora, so that a query returns a synthesised natural-language answer with citations to its sources instead of a ranked list of links. It is typically built as a retrieve, rerank and generate pipeline, an application of retrieval-augmented generation, and supports fo
 maturity: established
 quality: 0.52
 is-a:
@@ -17,11 +17,10 @@ is-a:
   - urn:ngm:class:search-engine
 hasPart:
   - urn:ngm:class:dense-retrieval
-  - urn:ngm:class:reranker
+  - urn:ngm:class:reranking
   - urn:ngm:class:query-understanding-module
   - urn:ngm:class:web-index
   - urn:ngm:class:embedding-index
-  - urn:ngm:class:dense-retrieval
   - urn:ngm:class:sparse-retriever
   - urn:ngm:class:llm-generator
   - urn:ngm:class:citation-grounding-layer
@@ -35,8 +34,6 @@ requires:
   - urn:ngm:class:tokeniser
   - urn:ngm:class:vector-database
   - urn:ngm:class:web-crawler
-  - urn:ngm:class:large-language-model
-  - urn:ngm:class:content-licensing
 enables:
   - urn:ngm:class:conversational-web-access
   - urn:ngm:class:citation-grounded-answers
@@ -53,10 +50,10 @@ dependsOn:
   - urn:ngm:class:web-crawling
   - urn:ngm:class:common-crawl
 implements:
-  - urn:ngm:class:chain-of-thought-reasoning
+  - urn:ngm:class:chain-of-thought
   - urn:ngm:class:cross-encoder-reranking
   - urn:ngm:class:dense-passage-retrieval
-  - urn:ngm:class:hybrid-retrieval
+  - urn:ngm:class:hybrid-search
   - urn:ngm:class:retrieval-augmented-generation
   - urn:ngm:class:tool-use
 contrastsWith:
@@ -70,10 +67,9 @@ uses:
   - urn:ngm:class:caching
   - urn:ngm:class:cosine-similarity
   - urn:ngm:class:reciprocal-rank-fusion
-  - urn:ngm:class:embeddings
+  - urn:ngm:class:embedding
   - urn:ngm:class:function-calling
   - urn:ngm:class:prompt-engineering
-  - urn:ngm:class:embeddings
   - urn:ngm:class:streaming-generation
 supports:
   - urn:ngm:class:customer-support
@@ -83,15 +79,12 @@ supports:
   - urn:ngm:class:academic-research
   - urn:ngm:class:journalism
   - urn:ngm:class:medical-information-retrieval
-  - urn:ngm:class:knowledge-management
 standardizedBy:
   - urn:ngm:class:c2-pa-content-credentials
   - urn:ngm:class:eu-ai-act-regulatory-instrument-article-50
   - urn:ngm:class:ico-ai-guidance
   - urn:ngm:class:nist-ai-risk-management-framework
-  - urn:ngm:class:uk-online-safety-act
-  - urn:ngm:class:uk-online-safety-act
-  - urn:ngm:class:nist-ai-risk-management-framework
+  - urn:ngm:class:online-safety-act-2023
   - urn:ngm:class:trec-rag-track
 relatedTo:
   - urn:ngm:class:large-language-model
@@ -100,12 +93,14 @@ relatedTo:
   - urn:ngm:class:generative-ai
   - urn:ngm:class:knowledge-graph
   - urn:ngm:class:semantic-search
-  - urn:ngm:class:large-language-model
   - urn:ngm:class:agentic-browser
   - urn:ngm:class:digital-twin
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:hallucination
+  - urn:ngm:class:search-engine-optimisation
+  - urn:ngm:class:generative-engine-optimization
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # AI Search
 
-AI Search (also termed generative search, answer engine, conversational search, or retrieval-augmented search) is the class of web-scale information-access systems that pair a large language model (LLM) with a live retrieval layer over web indexes, document stores, or proprietary corpora to produ...
+AI Search is a class of information-access systems that pair a large language model with live retrieval over web indexes or private corpora, so that a query returns a synthesised natural-language answer with citations to its sources instead of a ranked list of links. It is typically built as a retrieve, rerank and generate pipeline, an application of retrieval-augmented generation, and supports follow-up questions within a conversation; examples include Google AI Overviews and AI Mode, Perplexity and ChatGPT Search.

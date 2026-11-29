@@ -48,8 +48,8 @@
     "bridgesTo": [],
     "uses": [
       {
-        "id": "urn:ngm:class:rb-0056-impedance-control",
-        "label": "rb 0056 impedance control"
+        "id": "urn:ngm:class:impedance-control",
+        "label": "Impedance Control"
       },
       {
         "id": "urn:ngm:class:rb-0067-force-torque-sensor",
@@ -70,8 +70,8 @@
         "label": "Human Robot Interaction"
       },
       {
-        "id": "urn:ngm:class:rb-0007-collaborative-robot",
-        "label": "rb 0007 collaborative robot"
+        "id": "urn:ngm:class:collaborative-systems-modality-robot",
+        "label": "Collaborative Robot"
       },
       {
         "id": "urn:ngm:class:service-robot",
@@ -184,8 +184,8 @@
         "label": "Real-Time Control"
       },
       {
-        "id": "urn:ngm:class:actuators",
-        "label": "Actuators"
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
       },
       {
         "id": "urn:ngm:class:control-system",
@@ -200,8 +200,8 @@
         "label": "Biomechanics"
       },
       {
-        "id": "urn:ngm:class:sensors",
-        "label": "Sensors"
+        "id": "urn:ngm:class:sensor",
+        "label": "Sensor"
       }
     ],
     "enables": [
@@ -284,7 +284,7 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
@@ -296,7 +296,7 @@
         "label": "Soft Robotics"
       },
       {
-        "id": "urn:ngm:class:agents",
+        "id": "urn:ngm:class:agent",
         "label": "Intelligent Agents"
       }
     ],
@@ -386,8 +386,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -422,7 +422,7 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {

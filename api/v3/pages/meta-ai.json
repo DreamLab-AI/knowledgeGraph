@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Meta AI is the artificial intelligence research and applied AI division of Meta Platforms, Inc., encompassing the Fundamental AI Research (FAIR) laboratory for long-horizon academic research and multiple applied AI teams that embed machine-learning capabilities into Meta products including Facebook, Instagram, and WhatsApp. The division is best known for its open-weight large language model series LLaMA, the zero-shot image segmentation model Segment Anything (SAM), the multimodal joint-embedding model ImageBind, and early contributions to the broader AI ecosystem including the PyTorch deep-learning framework and fastText word embeddings. Meta AI's open-weight release strategy has materially shaped the open-source AI ecosystem by enabling community fine-tuning, on-device deployment, and proliferation of derivative models without dependence on proprietary inference APIs.",
+  "definition": "Meta AI is the artificial intelligence research and product effort of Meta Platforms, spanning the long-running Fundamental AI Research (FAIR) laboratory, applied teams that build assistants and ranking systems for Facebook, Instagram and WhatsApp, and, since 2025, Meta Superintelligence Labs. It is known for the Llama open-weight language models, the Segment Anything, ImageBind and Seamless research models, the PyTorch framework, and a 2026 move towards proprietary Muse models.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-research-area",
@@ -42,10 +42,6 @@
       {
         "id": "urn:ngm:class:imagebind",
         "label": "ImageBind"
-      },
-      {
-        "id": "urn:ngm:class:meta-llama-model-family",
-        "label": "LLaMA"
       }
     ],
     "requires": [
@@ -85,10 +81,6 @@
       {
         "id": "urn:ngm:class:ai-model-card",
         "label": "Model Card"
-      },
-      {
-        "id": "urn:ngm:class:ai-model-card",
-        "label": "Model Card"
       }
     ],
     "contrastsWith": [
@@ -103,10 +95,6 @@
       {
         "id": "urn:ngm:class:anthropic",
         "label": "Anthropic"
-      },
-      {
-        "id": "urn:ngm:class:openai-research-organisation",
-        "label": "OpenAI"
       }
     ],
     "bridgesTo": [
@@ -139,10 +127,6 @@
       {
         "id": "urn:ngm:class:py-torch",
         "label": "PyTorch"
-      },
-      {
-        "id": "urn:ngm:class:py-torch",
-        "label": "PyTorch"
       }
     ],
     "supports": [
@@ -155,8 +139,8 @@
         "label": "Computer Vision"
       },
       {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       }
     ],
     "standardizedBy": [],
@@ -175,7 +159,7 @@
         "label": "AI Safety"
       },
       {
-        "id": "urn:ngm:class:open-weight-model",
+        "id": "urn:ngm:class:open-weight-models",
         "label": "Open-Weight Model"
       },
       {
@@ -326,6 +310,10 @@
       "label": "Competition in AI"
     },
     {
+      "slug": "source-separation",
+      "label": "Source Separation"
+    },
+    {
       "slug": "virtual-production",
       "label": "Virtual Production"
     }
@@ -334,5 +322,127 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://fortune.com/2025/12/19/yann-lecun-ami-labs-ai-startup-valuation-meta-departure/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://ai.meta.com/blog/pytorch-foundation/"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2305.05665"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2305.13516v1"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2308.11596"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2312.05187"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2511.16719"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://ai.meta.com/blog/sam-3d/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://ai.meta.com/blog/segment-anything-model-3"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Meta_Superintelligence_Labs"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://ai.meta.com/llama/license/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arstechnica.com/information-technology/2023/07/meta-launches-llama-2-an-open-source-ai-model-that-allows-commercial-applications/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://ai.meta.com/blog/llama-4-multimodal-intelligence"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.reuters.com/business/finance/meta-finalizes-investment-scale-ai-valuing-startup-29-billion-2025-06-13/"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Meta_Superintelligence_Labs#Models"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://apnews.com/article/meta-ai-yann-lecun-313159512bb9961f324e0c93bccf4cf5"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://ai.meta.com/blog/introducing-muse-spark-msl"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://about.fb.com/news/2026/04/introducing-muse-spark-meta-superintelligence-labs/"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://ai.meta.com/static-resource/muse-spark-1-1-evaluation-report/"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://dev.meta.ai/resources/blog/build-with-muse-spark"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://research.meta.ai/blog/introducing-muse-spark-1-3"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://dev.meta.ai/resources/blog/build-with-muse-spark-open"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://www.reuters.com/sustainability/boards-policy-regulation/microsoft-likely-sign-eu-ai-code-practice-meta-rebuffs-guidelines-2025-07-18/"
+    }
+  ]
 }

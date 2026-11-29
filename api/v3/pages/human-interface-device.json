@@ -36,20 +36,12 @@
         "label": "Input Sensors"
       },
       {
-        "id": "urn:ngm:class:actuators",
+        "id": "urn:ngm:class:actuator",
         "label": "Output Actuators"
       },
       {
         "id": "urn:ngm:class:haptics",
         "label": "Haptics"
-      },
-      {
-        "id": "urn:ngm:class:sensor-input",
-        "label": "Input Sensors"
-      },
-      {
-        "id": "urn:ngm:class:actuators",
-        "label": "Output Actuators"
       },
       {
         "id": "urn:ngm:class:tracking-components",
@@ -237,8 +229,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       }
     ],
     "contrastsWith": [

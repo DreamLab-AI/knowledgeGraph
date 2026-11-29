@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "FIPA ACL is the Agent Communication Language standardised by the Foundation for Intelligent Physical Agents, defining a message format and a library of communicative acts that autonomous software agents use to exchange information and coordinate behaviour. Each message carries a performative such as inform, request, or propose, drawn from speech-act theory, together with parameters identifying sender, receiver, content language, and ontology. It provides the interoperability layer that lets heterogeneous agents in a multi-agent system understand one another's intentions.",
+  "definition": "FIPA ACL is the agent communication language specified by the Foundation for Intelligent Physical Agents (FIPA), now maintained as a standards committee of the IEEE Computer Society. It defines a message structure of named parameters and a library of 22 communicative acts, or performatives, derived from speech act theory, with a formal semantics in terms of agents' beliefs and intentions. Software agents on different platforms use it to exchange information, requests and negotiation proposals.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:agent-communication-language",
@@ -126,8 +126,8 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:autonomous-agent",
@@ -265,14 +265,6 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:agent-communication-language",
-        "label": "Agent Communication Language"
-      },
-      {
-        "id": "urn:ngm:class:communication-protocol",
-        "label": "Communication Protocol"
-      },
-      {
         "id": "urn:ngm:class:semantic-web",
         "label": "Semantic Web"
       },
@@ -285,8 +277,8 @@
         "label": "Model Context Protocol"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:multi-agent-orchestration-frameworks",
@@ -295,10 +287,6 @@
       {
         "id": "urn:ngm:class:distributed-decision-making",
         "label": "Distributed Decision Making"
-      },
-      {
-        "id": "urn:ngm:class:inter-agent-communication",
-        "label": "Inter-Agent Communication"
       },
       {
         "id": "urn:ngm:class:bdi-agent-architecture",
@@ -354,11 +342,6 @@
       "id": "urn:ngm:class:robotics",
       "label": "Robotics",
       "slug": "robotics"
-    },
-    {
-      "id": "urn:ngm:class:roboticsdomain",
-      "label": "RoboticsDomain",
-      "slug": "roboticsdomain"
     },
     {
       "id": "urn:ngm:class:artificial-intelligence",
@@ -417,8 +400,16 @@
         "label": "Addressing Scheme"
       },
       {
+        "id": "urn:ngm:class:application-layer",
+        "label": "Application Layer"
+      },
+      {
         "id": "urn:ngm:class:congestion-control",
         "label": "Congestion Control"
+      },
+      {
+        "id": "urn:ngm:class:data-link-layer",
+        "label": "Data Link Layer"
       },
       {
         "id": "urn:ngm:class:error-correction",
@@ -429,16 +420,8 @@
         "label": "Message Format"
       },
       {
-        "id": "urn:ngm:class:accessibility",
-        "label": "Accessibility"
-      },
-      {
-        "id": "urn:ngm:class:collaborative-systems-modality-robot",
-        "label": "Collaborative Robot"
-      },
-      {
-        "id": "urn:ngm:class:gesture-recognition",
-        "label": "Gesture Recognition"
+        "id": "urn:ngm:class:session-management",
+        "label": "Session Management"
       }
     ],
     "requires": [
@@ -451,8 +434,8 @@
         "label": "Bandwidth Constraints"
       },
       {
-        "id": "urn:ngm:class:data-serialization",
-        "label": "Data Serialisation"
+        "id": "urn:ngm:class:data-encoding",
+        "label": "Data Encoding"
       },
       {
         "id": "urn:ngm:class:fault-tolerance",
@@ -463,22 +446,30 @@
         "label": "Latency Tolerance"
       },
       {
+        "id": "urn:ngm:class:network-infrastructure",
+        "label": "Network Infrastructure"
+      },
+      {
         "id": "urn:ngm:class:physical-layer",
         "label": "Network Physical Layer"
       },
       {
-        "id": "urn:ngm:class:synchronisation",
-        "label": "Synchronisation Mechanism"
-      },
-      {
-        "id": "urn:ngm:class:agent-identity",
-        "label": "Agent Identity"
+        "id": "urn:ngm:class:serialisation",
+        "label": "Data Serialisation"
       }
     ],
     "enables": [
       {
         "id": "urn:ngm:class:distributed-control",
         "label": "Distributed Control"
+      },
+      {
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
+      },
+      {
+        "id": "urn:ngm:class:real-time-communication",
+        "label": "Real-Time Communication"
       },
       {
         "id": "urn:ngm:class:sensor-fusion",
@@ -499,14 +490,6 @@
       {
         "id": "urn:ngm:class:collaborative-reasoning",
         "label": "Collaborative Reasoning"
-      },
-      {
-        "id": "urn:ngm:class:orchestration",
-        "label": "Orchestration"
-      },
-      {
-        "id": "urn:ngm:class:cloud-computing",
-        "label": "Cloud Computing"
       }
     ],
     "dependsOn": [
@@ -531,16 +514,16 @@
         "label": "Concurrency"
       },
       {
+        "id": "urn:ngm:class:game-theory",
+        "label": "Game Theory"
+      },
+      {
+        "id": "urn:ngm:class:mechanism-design",
+        "label": "Mechanism Design"
+      },
+      {
         "id": "urn:ngm:class:cloud-computing",
         "label": "Cloud Computing"
-      },
-      {
-        "id": "urn:ngm:class:data-centre",
-        "label": "Data Centre"
-      },
-      {
-        "id": "urn:ngm:class:feedback-loop",
-        "label": "Feedback Loops"
       }
     ],
     "implements": [
@@ -557,23 +540,31 @@
         "label": "Information Architecture"
       },
       {
+        "id": "urn:ngm:class:internet-protocol-suite",
+        "label": "Internet Protocol Suite"
+      },
+      {
+        "id": "urn:ngm:class:osi-model",
+        "label": "OSI Model"
+      },
+      {
         "id": "urn:ngm:class:kqml",
         "label": "KQML"
       },
       {
+        "id": "urn:ngm:class:belief-desire-intention",
+        "label": "Belief-Desire-Intention"
+      },
+      {
         "id": "urn:ngm:class:contract-net-protocol",
         "label": "Contract Net Protocol"
-      },
-      {
-        "id": "urn:ngm:class:containerisation",
-        "label": "Containerisation"
-      },
-      {
-        "id": "urn:ngm:class:infrastructure-as-code",
-        "label": "Infrastructure as Code"
       }
     ],
     "contrastsWith": [
+      {
+        "id": "urn:ngm:class:proprietary-interface",
+        "label": "Proprietary Interface"
+      },
       {
         "id": "urn:ngm:class:monolithic-ai",
         "label": "Monolithic AI"
@@ -601,10 +592,6 @@
       {
         "id": "urn:ngm:class:centralised-ai",
         "label": "Centralised AI"
-      },
-      {
-        "id": "urn:ngm:class:general-purpose-computing",
-        "label": "General-Purpose Computing"
       }
     ],
     "bridgesTo": [
@@ -613,8 +600,20 @@
         "label": "Interoperability Protocol"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:agent-communication-language",
+        "label": "Agent Communication Language"
+      },
+      {
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
+      },
+      {
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
+      },
+      {
+        "id": "urn:ngm:class:spatial-computing",
+        "label": "Spatial Computing"
       },
       {
         "id": "urn:ngm:class:microservices",
@@ -627,24 +626,24 @@
       {
         "id": "urn:ngm:class:augmented-reality",
         "label": "Augmented Reality"
-      },
-      {
-        "id": "urn:ngm:class:human-computer-interaction",
-        "label": "Human Computer Interaction"
-      },
-      {
-        "id": "urn:ngm:class:virtual-reality",
-        "label": "Virtual Reality"
-      },
-      {
-        "id": "urn:ngm:class:knowledge-graph",
-        "label": "Knowledge Graph"
       }
     ],
     "uses": [
       {
         "id": "urn:ngm:class:api",
         "label": "API"
+      },
+      {
+        "id": "urn:ngm:class:cryptographic-handshake",
+        "label": "Cryptographic Handshake"
+      },
+      {
+        "id": "urn:ngm:class:error-correction",
+        "label": "Error Correction"
+      },
+      {
+        "id": "urn:ngm:class:flow-control",
+        "label": "Flow Control"
       },
       {
         "id": "urn:ngm:class:function-calling",
@@ -661,24 +660,24 @@
       {
         "id": "urn:ngm:class:rest-api",
         "label": "REST API"
-      },
-      {
-        "id": "urn:ngm:class:tool-use",
-        "label": "Tool Use"
-      },
-      {
-        "id": "urn:ngm:class:web-socket",
-        "label": "WebSocket"
-      },
-      {
-        "id": "urn:ngm:class:5-g-network",
-        "label": "5G Network"
       }
     ],
     "supports": [
       {
         "id": "urn:ngm:class:decision-making",
         "label": "Decision Making"
+      },
+      {
+        "id": "urn:ngm:class:cloud-computing",
+        "label": "Cloud Computing"
+      },
+      {
+        "id": "urn:ngm:class:edge-computing",
+        "label": "Edge Computing"
+      },
+      {
+        "id": "urn:ngm:class:internet-of-things",
+        "label": "Internet of Things"
       },
       {
         "id": "urn:ngm:class:swarm-intelligence",
@@ -695,24 +694,20 @@
       {
         "id": "urn:ngm:class:telepresence",
         "label": "Telepresence"
-      },
-      {
-        "id": "urn:ngm:class:algorithmic-trading",
-        "label": "Algorithmic Trading"
-      },
-      {
-        "id": "urn:ngm:class:smart-grid",
-        "label": "Smart Grid"
-      },
-      {
-        "id": "urn:ngm:class:warehouse-automation",
-        "label": "Warehouse Automation"
       }
     ],
     "standardizedBy": [
       {
         "id": "urn:ngm:class:fipa",
         "label": "FIPA"
+      },
+      {
+        "id": "urn:ngm:class:ietf",
+        "label": "IETF"
+      },
+      {
+        "id": "urn:ngm:class:iso",
+        "label": "ISO"
       },
       {
         "id": "urn:ngm:class:dublin-core",
@@ -727,20 +722,12 @@
         "label": "Cloud Native Computing Foundation"
       },
       {
-        "id": "urn:ngm:class:ietf",
-        "label": "IETF"
-      },
-      {
         "id": "urn:ngm:class:ieee-std-730",
         "label": "IEEE Std 730"
       },
       {
         "id": "urn:ngm:class:iso-iec-12207",
         "label": "ISO/IEC 12207"
-      },
-      {
-        "id": "urn:ngm:class:swebok",
-        "label": "SWEBOK"
       }
     ],
     "partOf": [
@@ -763,24 +750,24 @@
         "label": "Network Protocol"
       },
       {
+        "id": "urn:ngm:class:g-rpc",
+        "label": "gRPC"
+      },
+      {
+        "id": "urn:ngm:class:http",
+        "label": "HTTP"
+      },
+      {
+        "id": "urn:ngm:class:message-queue",
+        "label": "Message Queue"
+      },
+      {
+        "id": "urn:ngm:class:mqtt",
+        "label": "MQTT"
+      },
+      {
         "id": "urn:ngm:class:spacecraft-data-bus",
         "label": "Spacecraft Data Bus"
-      },
-      {
-        "id": "urn:ngm:class:message-passing",
-        "label": "Message Passing"
-      },
-      {
-        "id": "urn:ngm:class:semantic-interoperability",
-        "label": "Semantic Interoperability"
-      },
-      {
-        "id": "urn:ngm:class:speech-act-theory",
-        "label": "Speech Act Theory"
-      },
-      {
-        "id": "urn:ngm:class:bandwidth-optimization",
-        "label": "Bandwidth Optimization"
       }
     ]
   },
@@ -868,10 +855,6 @@
   ],
   "backlinks": [
     {
-      "slug": "a2-a-protocol",
-      "label": "A2A Protocol"
-    },
-    {
       "slug": "agent-communication-protocol",
       "label": "Agent Communication Protocol"
     },
@@ -884,13 +867,129 @@
       "label": "Agent-to-Agent Protocol"
     },
     {
-      "slug": "agents",
-      "label": "Agents"
+      "slug": "agent",
+      "label": "Agent"
+    },
+    {
+      "slug": "agent2-agent-protocol",
+      "label": "Agent2Agent Protocol"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "http://www.fipa.org/index.html"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://ppgia.pucpr.br/~fabricio/ftp/Aulas/Mestrado/AS/Aula3/SC00061G_FIPA_ACL.pdf"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "http://www.fipa.org/repository/standardspecs.html"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://agent-comms.anuna.io/papers/acl/fipa-acl-specifications/"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://ptacts.uspto.gov/ptacts/public-informations/petitions/1524581/download-documents?artifactId=mAFcp83DjfjSWipt5FGgyfLcg-iSu5gdYeGK2kap9GUGdJFhtFcO6SI"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "http://www.fipa.org/specs/fipa00037/SC00037J.html"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "http://www.fipa.org/subgroups/ROFS-SG-docs/ROFS-Doc.pdf"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.edgepedia.org/fipa"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://ebiquity.umbc.edu/paper/html/id/256/Agent-Communication-Languages-the-Current-Landscape"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/pdf/1111.0041"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://hal.science/hal-05751265v2/document"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://standards.ieee.org/wp-content/uploads/import/governance/audcom/pnp/FIPA_SC_PandP.pdf"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Java_Agent_Development_Framework"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://github.com/dpsframework/jade-platform/releases"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://federicocalo.dev/en/blog/sistemi-multi-agente-03-jade-framework-implementing-the-first-agent"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://pypi.org/project/spade/"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://spadeagents.eu/"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://spadeagents.eu/docs/spade/history.html"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://spade-mas.readthedocs.io/en/latest/agents.html"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2511.19699v3"
+    },
+    {
+      "id": "21",
+      "rel": "standard",
+      "resource": "https://a2a-protocol.org/latest/specification/"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2606.31498"
+    }
+  ]
 }

@@ -3,8 +3,8 @@ okf_version: "0.2"
 type: Class
 title: Computational Intelligence
 resource: urn:ngm:class:computational-intelligence
-domain: ai
-description: Computational Intelligence (CI) is an umbrella field encompassing bio-inspired and nature-analogous algorithmic paradigms—principally neural networks, fuzzy logic, and evolutionary computation—that equip machines with adaptive, learning, and reasoning capabilities. Unlike classical symbolic AI, CI techniques tolerate imprecision, uncertainty, and partial truth, deriving solutions through iterative
+domain: artificial-intelligence
+description: "Computational intelligence is a family of adaptive, biologically and linguistically inspired computing methods, centred on neural networks, fuzzy systems and evolutionary computation, with swarm intelligence and hybrid systems usually included. Unlike symbolic AI, which reasons over explicit logical knowledge, these methods learn or search from data and experience and tolerate imprecise, noisy or "
 maturity: mature
 quality: 0.9
 is-a:
@@ -35,7 +35,6 @@ enables:
   - urn:ngm:class:intelligent-automation
   - urn:ngm:class:robotics
   - urn:ngm:class:decision-support
-  - urn:ngm:class:autonomous-system
   - urn:ngm:class:control-system
   - urn:ngm:class:drug-discovery
   - urn:ngm:class:materials-discovery
@@ -50,17 +49,17 @@ implements:
   - urn:ngm:class:reinforcement-learning
   - urn:ngm:class:stochastic-gradient-descent
   - urn:ngm:class:convolutional-neural-network
-  - urn:ngm:class:transformer
+  - urn:ngm:class:transformer-architecture
   - urn:ngm:class:deep-neural-network
   - urn:ngm:class:large-language-model
   - urn:ngm:class:foundation-model
 contrastsWith:
   - urn:ngm:class:symbolic-ai
   - urn:ngm:class:rule-based-systems
-  - urn:ngm:class:classical-ai
+  - urn:ngm:class:symbolic-ai
 uses:
   - urn:ngm:class:convolutional-neural-network
-  - urn:ngm:class:transformer
+  - urn:ngm:class:transformer-architecture
   - urn:ngm:class:generative-ai
   - urn:ngm:class:large-language-model
   - urn:ngm:class:deep-neural-network
@@ -70,7 +69,6 @@ supports:
   - urn:ngm:class:natural-language-processing
   - urn:ngm:class:control-system
   - urn:ngm:class:applied-machine-learning
-  - urn:ngm:class:control-system
   - urn:ngm:class:computational-creativity
   - urn:ngm:class:explainable-ai
   - urn:ngm:class:robotics
@@ -90,9 +88,9 @@ relatedTo:
   - urn:ngm:class:cognitive-architecture
   - urn:ngm:class:representation-learning
   - urn:ngm:class:knowledge-representation
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:12:19Z"}
 ---
 
 # Computational Intelligence
 
-Computational Intelligence (CI) is an umbrella field encompassing bio-inspired and nature-analogous algorithmic paradigms—principally neural networks, fuzzy logic, and evolutionary computation—that equip machines with adaptive, learning, and reasoning capabilities. Unlike classical symbolic AI, CI techniques tolerate imprecision, uncertainty, and partial truth, deriving solutions through iterative adaptation rather than explicit programming.
+Computational intelligence is a family of adaptive, biologically and linguistically inspired computing methods, centred on neural networks, fuzzy systems and evolutionary computation, with swarm intelligence and hybrid systems usually included. Unlike symbolic AI, which reasons over explicit logical knowledge, these methods learn or search from data and experience and tolerate imprecise, noisy or incomplete information. The term is institutionalised in the IEEE Computational Intelligence Society and its World Congress.

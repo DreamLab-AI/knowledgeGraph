@@ -31,7 +31,6 @@ dependsOn:
   - urn:ngm:class:control-theory
 contrastsWith:
   - urn:ngm:class:teleoperated-robot
-  - urn:ngm:class:teleoperated-robot
   - urn:ngm:class:semi-autonomous-system
 bridgesTo:
   - urn:ngm:class:ai-safety
@@ -48,11 +47,9 @@ supports:
 standardizedBy:
   - urn:ngm:class:iso-iec-42010
   - urn:ngm:class:sae-j-3016
-  - urn:ngm:class:sae-j-3016
 relatedTo:
   - urn:ngm:class:robot-safety
   - urn:ngm:class:functional-safety
-  - urn:ngm:class:cyber-physical-systems
   - urn:ngm:class:cyber-physical-systems
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---

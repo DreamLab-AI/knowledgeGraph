@@ -19,7 +19,7 @@ dependsOn:
   - urn:ngm:class:ethereum
 implements:
   - urn:ngm:class:blockchain-scalability
-  - urn:ngm:class:transaction-finality
+  - urn:ngm:class:finality
 contrastsWith:
   - urn:ngm:class:optimistic-rollup
 uses:

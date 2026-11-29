@@ -51,16 +51,12 @@
         "label": "Retargetable AR Experiences"
       },
       {
-        "id": "urn:ngm:class:semantic-scene-understanding",
-        "label": "Semantic Scene Understanding"
+        "id": "urn:ngm:class:scene-understanding",
+        "label": "Scene Understanding"
       },
       {
         "id": "urn:ngm:class:context-aware-ar",
         "label": "Context-Aware AR"
-      },
-      {
-        "id": "urn:ngm:class:ar-experiences",
-        "label": "Retargetable AR Experiences"
       }
     ],
     "dependsOn": [],
@@ -464,8 +460,8 @@
       "label": "Retargetable AR Experiences"
     },
     {
-      "slug": "semantic-scene-understanding",
-      "label": "Semantic Scene Understanding"
+      "slug": "scene-understanding",
+      "label": "Scene Understanding"
     },
     {
       "slug": "spatial-relationships",

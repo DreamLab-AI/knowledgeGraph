@@ -11,7 +11,7 @@ is-a:
   - urn:ngm:class:robo-safety-and-standards
   - urn:ngm:class:light-curtain
 requires:
-  - urn:ngm:class:rb-0066-robot-sensor
+  - urn:ngm:class:robot-sensor
   - urn:ngm:class:rb-0095-safety-zone
 enables:
   - urn:ngm:class:rb-0103-collaborative-operation

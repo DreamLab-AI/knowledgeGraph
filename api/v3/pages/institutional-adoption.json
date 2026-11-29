@@ -57,10 +57,6 @@
       {
         "id": "urn:ngm:class:price-discovery",
         "label": "Price Discovery"
-      },
-      {
-        "id": "urn:ngm:class:liquidity",
-        "label": "Market Liquidity"
       }
     ],
     "dependsOn": [
@@ -75,10 +71,6 @@
       {
         "id": "urn:ngm:class:know-your-customer",
         "label": "Know Your Customer"
-      },
-      {
-        "id": "urn:ngm:class:settlement",
-        "label": "Settlement Infrastructure"
       }
     ],
     "implements": [],
@@ -112,8 +104,8 @@
         "label": "Smart Contract"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       },
       {
         "id": "urn:ngm:class:exchange-traded-fund",
@@ -208,16 +200,12 @@
         "label": "Infrastructure"
       },
       {
+        "id": "urn:ngm:class:model-training",
+        "label": "Model Training"
+      },
+      {
         "id": "urn:ngm:class:stakeholder",
         "label": "Stakeholder Buy-In"
-      },
-      {
-        "id": "urn:ngm:class:technology-infrastructure",
-        "label": "Technology Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:training",
-        "label": "Training"
       },
       {
         "id": "urn:ngm:class:communication-protocol",
@@ -308,8 +296,8 @@
         "label": "Decentralised Autonomous Organisation"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:spatial-computing",
@@ -322,7 +310,7 @@
         "label": "Decentralised Identifier"
       },
       {
-        "id": "urn:ngm:class:conflict-free-replicated-data-type",
+        "id": "urn:ngm:class:crdt",
         "label": "Conflict-Free Replicated Data Type"
       },
       {

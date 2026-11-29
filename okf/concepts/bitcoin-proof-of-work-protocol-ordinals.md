@@ -32,7 +32,7 @@ uses:
   - urn:ngm:class:bitcoin-script
   - urn:ngm:class:blockchain-transaction
   - urn:ngm:class:taproot
-  - urn:ngm:class:seg-wit
+  - urn:ngm:class:segregated-witness
   - urn:ngm:class:utxo
 partOf:
   - urn:ngm:class:blockchain

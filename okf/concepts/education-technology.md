@@ -4,7 +4,7 @@ type: Class
 title: Education Technology
 resource: urn:ngm:class:education-technology
 domain: artificial-intelligence
-description: Education Technology (EdTech) is the systematic application of digital tools, AI-driven systems, data analytics, and immersive platforms to enhance teaching efficacy, personalise learning pathways, and streamline educational administration across formal, informal, and professional learning contexts. Modern EdTech leverages adaptive learning algorithms that adjust content difficulty and pacing to i
+description: Education technology (EdTech) is the design, deployment and evaluation of digital tools and systems that support teaching, learning, assessment and the administration of education. It covers learning management platforms, tutoring and adaptive-practice software, learning analytics, simulation and immersive environments, digital credentials and, since 2023, tutors and assistants built on large lang
 maturity: established
 quality: 0.74
 is-a:
@@ -20,20 +20,26 @@ hasPart:
   - urn:ngm:class:immersive-learning
   - urn:ngm:class:gamification
   - urn:ngm:class:open-educational-resources
-  - urn:ngm:class:recommendation-systems
+  - urn:ngm:class:recommendation-system
+  - urn:ngm:class:virtual-classroom
 requires:
   - urn:ngm:class:data-privacy
   - urn:ngm:class:digital-infrastructure
   - urn:ngm:class:accessibility
   - urn:ngm:class:natural-language-processing
   - urn:ngm:class:machine-learning
+  - urn:ngm:class:learning-management-system
+  - urn:ngm:class:network-infrastructure
+  - urn:ngm:class:digital-identity
 enables:
   - urn:ngm:class:personalised-learning
-  - urn:ngm:class:collaborative-systems-modality-learning
+  - urn:ngm:class:collective-learning
   - urn:ngm:class:remote-education
   - urn:ngm:class:competency-based-education
   - urn:ngm:class:lifelong-learning
   - urn:ngm:class:scalable-education
+  - urn:ngm:class:immersive-learning
+  - urn:ngm:class:skills-assessment
 dependsOn:
   - urn:ngm:class:cloud-computing
   - urn:ngm:class:data-privacy
@@ -55,16 +61,24 @@ bridgesTo:
   - urn:ngm:class:virtual-reality
   - urn:ngm:class:large-language-model
   - urn:ngm:class:digital-twin
+  - urn:ngm:class:machine-learning
+  - urn:ngm:class:natural-language-processing
+  - urn:ngm:class:data-governance
 uses:
   - urn:ngm:class:natural-language-processing
   - urn:ngm:class:machine-learning
   - urn:ngm:class:immersive-learning
-  - urn:ngm:class:speech-recognition
-  - urn:ngm:class:recommendation-systems
+  - urn:ngm:class:automatic-speech-recognition
+  - urn:ngm:class:recommendation-system
   - urn:ngm:class:computer-vision
   - urn:ngm:class:large-language-model
   - urn:ngm:class:knowledge-graph
   - urn:ngm:class:digital-twin
+  - urn:ngm:class:virtual-reality
+  - urn:ngm:class:augmented-reality
+  - urn:ngm:class:simulation
+  - urn:ngm:class:artificial-intelligence
+  - urn:ngm:class:adaptive-learning
 supports:
   - urn:ngm:class:k-12-education
   - urn:ngm:class:higher-education
@@ -84,9 +98,13 @@ relatedTo:
   - urn:ngm:class:open-educational-resources
   - urn:ngm:class:learning-science
   - urn:ngm:class:human-computer-interaction
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:metaverse-technology
+  - urn:ngm:class:extended-reality
+  - urn:ngm:class:accessibility
+  - urn:ngm:class:digital-twin
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T01:00:00Z"}
 ---
 
 # Education Technology
 
-Education Technology (EdTech) is the systematic application of digital tools, AI-driven systems, data analytics, and immersive platforms to enhance teaching efficacy, personalise learning pathways, and streamline educational administration across formal, informal, and professional learning contexts. Modern EdTech leverages adaptive learning algorithms that adjust content difficulty and pacing to individual learner performance, natural language processing for automated tutoring and essay scoring, and extended-reality environments that create immersive simulations for fields such as medicine, engineering, and the sciences. It bridges pedagogical theory with computational infrastructure, drawing on learning science research to design interventions at scale while grappling with data-privacy obligations and algorithmic-bias risks inherent in learner-profiling systems.
+Education technology (EdTech) is the design, deployment and evaluation of digital tools and systems that support teaching, learning, assessment and the administration of education. It covers learning management platforms, tutoring and adaptive-practice software, learning analytics, simulation and immersive environments, digital credentials and, since 2023, tutors and assistants built on large language models. It is an applied field, drawing on learning science, computing and standards work, and operates under data-protection, accessibility and safeguarding rules.

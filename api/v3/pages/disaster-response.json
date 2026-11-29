@@ -239,10 +239,6 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:geospatial-information",
-        "label": "Geospatial Information"
-      },
-      {
         "id": "urn:ngm:class:sensor-fusion",
         "label": "Sensor Fusion"
       }

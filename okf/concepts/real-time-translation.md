@@ -4,7 +4,7 @@ type: Class
 title: Real-time Translation
 resource: urn:ngm:class:real-time-translation
 domain: distributed-collaboration
-description: Real-time translation is the automatic conversion of spoken or written language content into one or more target languages with latency low enough to sustain live human communication, defined operationally as end-to-end processing delay below milliseconds for speech-to-speech pipelines and below 5...
+description: Real-time translation is the automatic rendering of speech or text from one language into another quickly enough to keep pace with live communication, so that listeners receive the translation while the speaker is still talking or within a few seconds of finishing. It combines speech recognition, machine translation and speech synthesis, or a single end-to-end model, under a latency budget that fo
 maturity: established
 quality: 0.52
 is-a:
@@ -22,9 +22,7 @@ hasPart:
   - urn:ngm:class:machine-translation
   - urn:ngm:class:speaker-diarisation
   - urn:ngm:class:text-to-speech
-  - urn:ngm:class:text-to-speech
   - urn:ngm:class:language-detection
-  - urn:ngm:class:machine-translation
   - urn:ngm:class:streaming-asr
   - urn:ngm:class:audio-buffering
   - urn:ngm:class:confidence-scoring
@@ -37,16 +35,10 @@ requires:
   - urn:ngm:class:parallel-corpus
   - urn:ngm:class:inference
   - urn:ngm:class:transformer-architecture
-  - urn:ngm:class:low-latency
-  - urn:ngm:class:language-model
-  - urn:ngm:class:inference
-  - urn:ngm:class:inference-hardware
 enables:
   - urn:ngm:class:remote-work
   - urn:ngm:class:market-expansion
   - urn:ngm:class:video-conferencing
-  - urn:ngm:class:video-conferencing
-  - urn:ngm:class:remote-work
   - urn:ngm:class:cross-language-collaboration
   - urn:ngm:class:equitable-global-meetings
   - urn:ngm:class:reduced-code-switching
@@ -83,10 +75,9 @@ uses:
   - urn:ngm:class:parallel-corpus
   - urn:ngm:class:benchmark-evaluation
   - urn:ngm:class:flores-200
-  - urn:ngm:class:benchmark-evaluation
-  - urn:ngm:class:parallel-corpus
   - urn:ngm:class:ccaligned-dataset
   - urn:ngm:class:average-lagging-metric
+  - urn:ngm:class:multi-head-attention
 supports:
   - urn:ngm:class:customer-support
   - urn:ngm:class:education-technology
@@ -95,7 +86,6 @@ supports:
   - urn:ngm:class:telemedicine
   - urn:ngm:class:video-conferencing
   - urn:ngm:class:conference-interpreting
-  - urn:ngm:class:distributed-teams
   - urn:ngm:class:international-diplomacy
 standardizedBy:
   - urn:ngm:class:google-ai-technology-corporation-cloud
@@ -104,24 +94,19 @@ standardizedBy:
   - urn:ngm:class:itu-t
   - urn:ngm:class:azure
   - urn:ngm:class:w3-c-web-speech-api
-  - urn:ngm:class:w3c-webspeech-api
-  - urn:ngm:class:ietf
-  - urn:ngm:class:itu-t
-  - urn:ngm:class:azure
-  - urn:ngm:class:google-ai-technology-corporation-cloud
 relatedTo:
   - urn:ngm:class:dialogue-system
   - urn:ngm:class:domain-adaptation
   - urn:ngm:class:low-resource-nlp
   - urn:ngm:class:multilingual-models
   - urn:ngm:class:natural-language-understanding
-  - urn:ngm:class:speech-recognition
-  - urn:ngm:class:dialogue-systems
+  - urn:ngm:class:automatic-speech-recognition
   - urn:ngm:class:code-switching
   - urn:ngm:class:accent-adaptation
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:accessibility
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:09:53Z"}
 ---
 
 # Real-time Translation
 
-Real-time translation is the automatic conversion of spoken or written language content into one or more target languages with latency low enough to sustain live human communication, defined operationally as end-to-end processing delay below milliseconds for speech-to-speech pipelines and below 5...
+Real-time translation is the automatic rendering of speech or text from one language into another quickly enough to keep pace with live communication, so that listeners receive the translation while the speaker is still talking or within a few seconds of finishing. It combines speech recognition, machine translation and speech synthesis, or a single end-to-end model, under a latency budget that forces the system to translate before a sentence is complete.

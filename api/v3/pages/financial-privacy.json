@@ -270,8 +270,8 @@
         "label": "Message Authentication Code"
       },
       {
-        "id": "urn:ngm:class:post-quantum-cryptography",
-        "label": "Post-Quantum Cryptography"
+        "id": "urn:ngm:class:multi-party-computation",
+        "label": "Multi-Party Computation"
       }
     ],
     "requires": [
@@ -406,7 +406,7 @@
         "label": "ML-KEM"
       },
       {
-        "id": "urn:ngm:class:nist-fips-205-slh-dsa-sphincs",
+        "id": "urn:ngm:class:nist-fips-205",
         "label": "SLH-DSA"
       }
     ],
@@ -496,8 +496,8 @@
         "label": "Modular Arithmetic"
       },
       {
-        "id": "urn:ngm:class:polynomial-commitments",
-        "label": "Polynomial Commitments"
+        "id": "urn:ngm:class:polynomial-commitment",
+        "label": "Polynomial Commitment"
       },
       {
         "id": "urn:ngm:class:secure-enclave",

@@ -10,7 +10,7 @@ quality: 0.8
 is-a:
   - urn:ngm:class:digital-society-harms
 dependsOn:
-  - urn:ngm:class:recommendation-systems
+  - urn:ngm:class:recommendation-system
   - urn:ngm:class:personalisation
 partOf:
   - urn:ngm:class:death-of-the-internet

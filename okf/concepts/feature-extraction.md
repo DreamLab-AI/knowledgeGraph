@@ -29,7 +29,7 @@ contrastsWith:
   - urn:ngm:class:data-processing
 bridgesTo:
   - urn:ngm:class:computer-vision
-  - urn:ngm:class:speech-recognition
+  - urn:ngm:class:automatic-speech-recognition
   - urn:ngm:class:geospatial-feature-extraction
 uses:
   - urn:ngm:class:convolutional-neural-network

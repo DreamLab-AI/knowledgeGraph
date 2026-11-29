@@ -4,18 +4,18 @@
   "slug": "automatic-prompt-optimisation",
   "public": true,
   "classIri": "urn:ngm:class:automatic-prompt-optimisation",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Automatic Prompt Optimisation (APO) is the family of algorithmic techniques that search for, refine, or generate the most effective natural-language or soft-token instructions for a large language model, replacing manual prompt crafting with automated search processes guided by an objective function. Methods span gradient-free discrete search (APE, OPRO, ProTeGi), evolutionary self-improvement loops (PromptBreeder, GEPA), LLM-as-optimiser meta-prompting, textual back-propagation (TextGrad), and compiler-based programmatic optimisation (DSPy), each scoring candidate prompts against a held-out evaluation metric and iteratively retaining the highest-performing variants. APO addresses the brittleness and labour cost of hand-tuned prompting and has become a core component of production LLM pipelines, enabling measurable, reproducible performance gains without requiring access to model weights.",
+  "definition": "Automatic Prompt Optimisation (APO) is the use of search or learning algorithms to find prompts that make a language model perform a task better, replacing manual trial and error with a loop that proposes candidate instructions or demonstrations, scores them against a metric on example data and keeps the best. Methods treat prompts as discrete text or as continuous embeddings, and they range from LLM-driven rewriting and evolutionary search to compiler-style frameworks such as DSPy.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-technique",
@@ -106,7 +106,7 @@
         "label": "Large Language Model"
       },
       {
-        "id": "urn:ngm:class:evaluation-benchmarks-and-leaderboards",
+        "id": "urn:ngm:class:benchmark-evaluation",
         "label": "Evaluation Benchmarks"
       },
       {
@@ -124,8 +124,8 @@
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:agents",
-        "label": "Agents"
+        "id": "urn:ngm:class:agent",
+        "label": "Agent"
       },
       {
         "id": "urn:ngm:class:retrieval-augmented-generation",
@@ -146,6 +146,10 @@
       {
         "id": "urn:ngm:class:tool-use",
         "label": "Tool Use"
+      },
+      {
+        "id": "urn:ngm:class:reasoning-trace",
+        "label": "Reasoning Trace"
       }
     ],
     "dependsOn": [
@@ -184,10 +188,6 @@
         "label": "Reinforcement Learning"
       },
       {
-        "id": "urn:ngm:class:evolutionary-algorithm",
-        "label": "Evolutionary Algorithms"
-      },
-      {
         "id": "urn:ngm:class:active-learning",
         "label": "Active Learning"
       }
@@ -204,6 +204,10 @@
       {
         "id": "urn:ngm:class:prefix-tuning",
         "label": "Prefix Tuning"
+      },
+      {
+        "id": "urn:ngm:class:full-fine-tuning",
+        "label": "Full Fine Tuning"
       }
     ],
     "bridgesTo": [],
@@ -235,8 +239,16 @@
         "label": "Model Optimisation and Performance"
       },
       {
-        "id": "urn:ngm:class:evaluation-benchmarks-and-leaderboards",
-        "label": "Evaluation Benchmarks and Leaderboards"
+        "id": "urn:ngm:class:benchmark-evaluation",
+        "label": "Benchmark Evaluation"
+      },
+      {
+        "id": "urn:ngm:class:hallucination-reduction",
+        "label": "Hallucination Reduction"
+      },
+      {
+        "id": "urn:ngm:class:prompt-caching",
+        "label": "Prompt Caching"
       }
     ],
     "standardizedBy": [
@@ -245,8 +257,8 @@
         "label": "DSPy"
       },
       {
-        "id": "urn:ngm:class:evaluation-benchmarks-and-leaderboards",
-        "label": "Evaluation Benchmarks and Leaderboards"
+        "id": "urn:ngm:class:benchmark-evaluation",
+        "label": "Benchmark Evaluation"
       }
     ],
     "partOf": [],
@@ -319,6 +331,11 @@
       "slug": "computational-efficiency"
     },
     {
+      "id": "urn:ngm:class:generative-ai-engineering",
+      "label": "Generative AI Engineering",
+      "slug": "generative-ai-engineering"
+    },
+    {
       "id": "urn:ngm:class:human-computer-interaction",
       "label": "Human Computer Interaction",
       "slug": "human-computer-interaction"
@@ -339,9 +356,9 @@
       "slug": "mlops"
     },
     {
-      "id": "urn:ngm:class:neural-network-quantisation",
-      "label": "Model Quantisation",
-      "slug": "neural-network-quantisation"
+      "id": "urn:ngm:class:quantisation",
+      "label": "Quantisation",
+      "slug": "quantisation"
     },
     {
       "id": "urn:ngm:class:systems-engineering",
@@ -379,11 +396,6 @@
       "slug": "meta-learning"
     },
     {
-      "id": "urn:ngm:class:model-compression",
-      "label": "Model Compression",
-      "slug": "model-compression"
-    },
-    {
       "id": "urn:ngm:class:ai-governance-and-ethics",
       "label": "AI Governance and Ethics",
       "slug": "ai-governance-and-ethics"
@@ -402,16 +414,6 @@
       "id": "urn:ngm:class:machine-learning-discipline-technique",
       "label": "Machine Learning Technique",
       "slug": "machine-learning-discipline-technique"
-    },
-    {
-      "id": "urn:ngm:class:model-optimization",
-      "label": "Model Optimization",
-      "slug": "model-optimization"
-    },
-    {
-      "id": "urn:ngm:class:model-deployment",
-      "label": "Model Deployment",
-      "slug": "model-deployment"
     }
   ],
   "inheritedRelations": {
@@ -451,8 +453,8 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:attention",
-        "label": "Attention"
+        "id": "urn:ngm:class:attention-mechanism",
+        "label": "Attention Mechanism"
       },
       {
         "id": "urn:ngm:class:natural-language-processing",
@@ -467,6 +469,10 @@
         "label": "RLHF"
       },
       {
+        "id": "urn:ngm:class:tokenization",
+        "label": "Tokenization"
+      },
+      {
         "id": "urn:ngm:class:transformer-architecture",
         "label": "Transformer Architecture"
       },
@@ -477,10 +483,6 @@
       {
         "id": "urn:ngm:class:cuda",
         "label": "CUDA Runtime"
-      },
-      {
-        "id": "urn:ngm:class:floating-point-arithmetic",
-        "label": "Floating-Point Arithmetic"
       }
     ],
     "enables": [
@@ -489,8 +491,8 @@
         "label": "Agentic Internet"
       },
       {
-        "id": "urn:ngm:class:chatbots",
-        "label": "Chatbots"
+        "id": "urn:ngm:class:chatbot",
+        "label": "Chatbot"
       },
       {
         "id": "urn:ngm:class:cli-multi-agent-systems",
@@ -523,8 +525,12 @@
         "label": "Artificial General Intelligence"
       },
       {
-        "id": "urn:ngm:class:attention",
-        "label": "Attention"
+        "id": "urn:ngm:class:attention-mechanism",
+        "label": "Attention Mechanism"
+      },
+      {
+        "id": "urn:ngm:class:instruction-tuning",
+        "label": "Instruction Tuning"
       },
       {
         "id": "urn:ngm:class:neural-network-text-tokenisation",
@@ -545,10 +551,6 @@
       {
         "id": "urn:ngm:class:information-theory",
         "label": "Information Theory"
-      },
-      {
-        "id": "urn:ngm:class:linear-algebra",
-        "label": "Linear Algebra"
       }
     ],
     "implements": [
@@ -569,6 +571,10 @@
         "label": "Instruction Following"
       },
       {
+        "id": "urn:ngm:class:prompt-caching",
+        "label": "Prompt Caching"
+      },
+      {
         "id": "urn:ngm:class:re-act",
         "label": "ReAct"
       },
@@ -579,10 +585,6 @@
       {
         "id": "urn:ngm:class:attention-tiling",
         "label": "Attention Tiling"
-      },
-      {
-        "id": "urn:ngm:class:graph-optimisation",
-        "label": "Graph Optimisation"
       }
     ],
     "contrastsWith": [
@@ -593,6 +595,10 @@
       {
         "id": "urn:ngm:class:model-optimisation-and-performance",
         "label": "Model Optimisation and Performance"
+      },
+      {
+        "id": "urn:ngm:class:prompt-tuning",
+        "label": "Prompt Tuning"
       },
       {
         "id": "urn:ngm:class:reinforcement-learning-from-human-feedback",
@@ -613,10 +619,6 @@
       {
         "id": "urn:ngm:class:single-request-batching",
         "label": "Single-Request Batching"
-      },
-      {
-        "id": "urn:ngm:class:expert-systems",
-        "label": "Expert System"
       }
     ],
     "bridgesTo": [
@@ -627,6 +629,10 @@
       {
         "id": "urn:ngm:class:association-rule-learning",
         "label": "Association Rule Learning"
+      },
+      {
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
       },
       {
         "id": "urn:ngm:class:data-governance",
@@ -647,10 +653,6 @@
       {
         "id": "urn:ngm:class:supply-chain-optimisation",
         "label": "Supply Chain Optimisation"
-      },
-      {
-        "id": "urn:ngm:class:knowledge-graphs",
-        "label": "Knowledge Graphs"
       }
     ],
     "uses": [
@@ -705,6 +707,10 @@
         "label": "Cognitive AI"
       },
       {
+        "id": "urn:ngm:class:multimodal-ai-architecture-reasoning",
+        "label": "Multimodal Reasoning"
+      },
+      {
         "id": "urn:ngm:class:retrieval-augmented-generation",
         "label": "Retrieval-Augmented Generation"
       },
@@ -715,10 +721,6 @@
       {
         "id": "urn:ngm:class:conversational-ai",
         "label": "Conversational AI"
-      },
-      {
-        "id": "urn:ngm:class:large-language-model",
-        "label": "Large Language Model"
       }
     ],
     "standardizedBy": [
@@ -769,6 +771,10 @@
         "label": "AI Safety"
       },
       {
+        "id": "urn:ngm:class:ai-safety-research",
+        "label": "AI Safety Research"
+      },
+      {
         "id": "urn:ngm:class:foundation-model",
         "label": "Foundation Model"
       },
@@ -777,16 +783,12 @@
         "label": "AI Lifecycle"
       },
       {
-        "id": "urn:ngm:class:model-optimization",
-        "label": "Model Optimization"
+        "id": "urn:ngm:class:mlops",
+        "label": "MLOps"
       },
       {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
-      },
-      {
-        "id": "urn:ngm:class:model-deployment",
-        "label": "Model Deployment"
+        "id": "urn:ngm:class:model-compression",
+        "label": "Model Compression"
       }
     ],
     "relatedTo": [
@@ -795,24 +797,24 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
       },
       {
-        "id": "urn:ngm:class:agents",
-        "label": "Agents"
+        "id": "urn:ngm:class:agent",
+        "label": "Agent"
+      },
+      {
+        "id": "urn:ngm:class:agentic-ai",
+        "label": "Agentic AI"
       },
       {
         "id": "urn:ngm:class:ai-adoption",
         "label": "AI Adoption"
       },
       {
-        "id": "urn:ngm:class:ai-risks",
-        "label": "AI Risks"
+        "id": "urn:ngm:class:ai-risk",
+        "label": "AI Risk"
       },
       {
         "id": "urn:ngm:class:ai-scrapers",
@@ -870,15 +872,15 @@
       "label": "Reinforcement Learning"
     },
     {
-      "slug": "evaluation-benchmarks-and-leaderboards",
-      "label": "Evaluation Benchmarks and Leaderboards"
+      "slug": "benchmark-evaluation",
+      "label": "Benchmark Evaluation"
     },
     {
       "slug": "retrieval-augmented-generation",
       "label": "Retrieval Augmented Generation"
     },
     {
-      "slug": "agents",
+      "slug": "agent",
       "label": "Agents"
     },
     {
@@ -1020,5 +1022,112 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2104.08786"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2202.12837"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2406.06608"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2211.01910"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2305.03495"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2309.03409"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2309.16797"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2310.03714"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2406.07496"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2501.16673"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2505.18524"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2507.19457"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://iclr.cc/virtual/2026/poster/10009493"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2406.11695"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://dspy.ai/api/optimizers/GEPA/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2101.00190"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2104.08691"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://claude.com/resources/articles/prompt-improver"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://platform.openai.com/docs/guides/prompt-optimizer"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2502.16923"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2302.12173"
+    }
+  ]
 }

@@ -4,7 +4,7 @@ type: Class
 title: Proprietary Large Language Models
 resource: urn:ngm:class:proprietary-large-language-models
 domain: artificial-intelligence
-description: Proprietary Large Language Models (PLLMs) are closed-weight, commercially deployed Foundation Models trained on multi--token corpora by well-resourced AI laboratories, where model weights, training data composition, and architectural specifics are withheld from the public under commercial lic...
+description: Proprietary large language models are transformer-based [[Large Language Model|language models]] whose weights are withheld by the developer and offered only through paid interfaces such as application programming interfaces, subscriptions and cloud marketplaces. Training data, exact architecture and post-training recipes are generally undisclosed beyond technical reports and system cards. The cat
 maturity: established
 quality: 0.52
 is-a:
@@ -21,7 +21,7 @@ hasPart:
   - urn:ngm:class:system-prompt
   - urn:ngm:class:tokeniser
   - urn:ngm:class:api-gateway
-  - urn:ngm:class:attention
+  - urn:ngm:class:attention-mechanism
   - urn:ngm:class:constitutional-ai
   - urn:ngm:class:context-window
   - urn:ngm:class:reinforcement-learning
@@ -33,7 +33,6 @@ requires:
   - urn:ngm:class:reinforcement-learning-from-human-feedback
   - urn:ngm:class:red-teaming
   - urn:ngm:class:supervised-fine-tuning
-  - urn:ngm:class:human-feedback
   - urn:ngm:class:safety-testing
 enables:
   - urn:ngm:class:agent-frameworks
@@ -42,10 +41,14 @@ enables:
   - urn:ngm:class:ai-companions
   - urn:ngm:class:ai-diagram-tools
   - urn:ngm:class:ai-search
-  - urn:ngm:class:chatbots
+  - urn:ngm:class:chatbot
   - urn:ngm:class:cli-multi-agent-systems
   - urn:ngm:class:cognitive-ai
   - urn:ngm:class:prompt-engineering
+  - urn:ngm:class:enterprise-ai-adoption
+  - urn:ngm:class:agentic-workflow
+  - urn:ngm:class:multi-step-reasoning
+  - urn:ngm:class:multimodal-ai-architecture-understanding
 dependsOn:
   - urn:ngm:class:transformer-architecture
   - urn:ngm:class:supervised-fine-tuning
@@ -58,12 +61,12 @@ implements:
   - urn:ngm:class:chain-of-thought
   - urn:ngm:class:retrieval-augmented-generation
   - urn:ngm:class:tool-use
-  - urn:ngm:class:attention
+  - urn:ngm:class:attention-mechanism
   - urn:ngm:class:constitutional-ai
-  - urn:ngm:class:multimodal-ai-architecture
+  - urn:ngm:class:multimodal-ai-architecture-ai
   - urn:ngm:class:reinforcement-learning
   - urn:ngm:class:supervised-fine-tuning
-  - urn:ngm:class:multimodal-ai-architecture
+  - urn:ngm:class:multimodal
 contrastsWith:
   - urn:ngm:class:open-source-ai
   - urn:ngm:class:meta-llama-model-family-3
@@ -77,10 +80,14 @@ uses:
   - urn:ngm:class:reinforcement-learning-from-human-feedback
   - urn:ngm:class:tokeniser
   - urn:ngm:class:tool-use
-  - urn:ngm:class:attention
+  - urn:ngm:class:attention-mechanism
   - urn:ngm:class:constitutional-ai
-  - urn:ngm:class:multimodal-ai-architecture
-  - urn:ngm:class:multimodal-ai-architecture
+  - urn:ngm:class:multimodal-ai-architecture-ai
+  - urn:ngm:class:multimodal
+  - urn:ngm:class:scaled-dot-product-attention
+  - urn:ngm:class:speculative-decoding
+  - urn:ngm:class:grouped-query-attention
+  - urn:ngm:class:mixture-of-experts
 supports:
   - urn:ngm:class:agentic-internet
   - urn:ngm:class:ai-adoption
@@ -91,6 +98,8 @@ supports:
   - urn:ngm:class:carbon-footprint-measurement
   - urn:ngm:class:cognitive-ai
   - urn:ngm:class:competition-in-ai
+  - urn:ngm:class:customer-service-automation
+  - urn:ngm:class:code-generation
 standardizedBy:
   - urn:ngm:class:iso-iec-42001
   - urn:ngm:class:nist-ai-risk-management-framework
@@ -101,18 +110,18 @@ standardizedBy:
 relatedTo:
   - urn:ngm:class:ai-companies
   - urn:ngm:class:ai-liability
-  - urn:ngm:class:ai-risks
+  - urn:ngm:class:ai-risk
   - urn:ngm:class:constitutional-ai-training-methodology-language-model-family
   - urn:ngm:class:artificial-general-intelligence
-  - urn:ngm:class:artificial-superintelligence-theory
+  - urn:ngm:class:superintelligence
   - urn:ngm:class:bias-in-large-language-models
   - urn:ngm:class:brain-computer-interfaces
   - urn:ngm:class:instruction-following-conversational-ai-system
   - urn:ngm:class:competition-in-ai
   - urn:ngm:class:superintelligence
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Proprietary Large Language Models
 
-Proprietary Large Language Models (PLLMs) are closed-weight, commercially deployed Foundation Models trained on multi--token corpora by well-resourced AI laboratories, where model weights, training data composition, and architectural specifics are withheld from the public under commercial lic...
+Proprietary large language models are transformer-based [[Large Language Model|language models]] whose weights are withheld by the developer and offered only through paid interfaces such as application programming interfaces, subscriptions and cloud marketplaces. Training data, exact architecture and post-training recipes are generally undisclosed beyond technical reports and system cards. The category contrasts with [[Open-Weight Models|open-weight models]], and includes the frontier families from OpenAI, Anthropic and Google DeepMind.

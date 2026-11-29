@@ -64,10 +64,6 @@
       {
         "id": "urn:ngm:class:architecture",
         "label": "Layered Architecture"
-      },
-      {
-        "id": "urn:ngm:class:architecture",
-        "label": "Layered Architecture"
       }
     ],
     "enables": [
@@ -104,8 +100,8 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:microservices",
@@ -234,8 +230,8 @@
         "label": "Deep Learning"
       },
       {
-        "id": "urn:ngm:class:model-inference",
-        "label": "Model Inference"
+        "id": "urn:ngm:class:inference",
+        "label": "Inference"
       },
       {
         "id": "urn:ngm:class:transfer-learning",
@@ -290,8 +286,8 @@
         "label": "Recurrent Neural Network"
       },
       {
-        "id": "urn:ngm:class:transformers",
-        "label": "Transformers"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       }
     ],
     "contrastsWith": [
@@ -399,8 +395,8 @@
   ],
   "backlinks": [
     {
-      "slug": "metaverse-architecture-stack",
-      "label": "Metaverse Architecture Stack"
+      "slug": "metaverse-stack",
+      "label": "Metaverse Stack"
     },
     {
       "slug": "networking-layer",

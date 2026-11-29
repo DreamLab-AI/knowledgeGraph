@@ -379,8 +379,8 @@
         "label": "Risk Management"
       },
       {
-        "id": "urn:ngm:class:ai-governance-and-ethics",
-        "label": "AI Governance and Ethics"
+        "id": "urn:ngm:class:ai-governance",
+        "label": "AI Governance"
       }
     ],
     "uses": [
@@ -399,6 +399,10 @@
       {
         "id": "urn:ngm:class:supply-chain-transparency",
         "label": "Supply Chain Transparency"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -477,16 +481,16 @@
         "label": "Stewardship"
       },
       {
+        "id": "urn:ngm:class:ai-governance",
+        "label": "AI Governance"
+      },
+      {
         "id": "urn:ngm:class:change-management",
         "label": "Change Management"
       },
       {
-        "id": "urn:ngm:class:enterprise-architecture",
-        "label": "Enterprise Architecture"
-      },
-      {
-        "id": "urn:ngm:class:regulatory-compliance",
-        "label": "Regulatory Compliance"
+        "id": "urn:ngm:class:corporate-governance",
+        "label": "Corporate Governance"
       }
     ]
   },
@@ -495,6 +499,10 @@
     {
       "slug": "carbon-footprint-measurement",
       "label": "Carbon Footprint Measurement"
+    },
+    {
+      "slug": "disclosure",
+      "label": "Disclosure"
     },
     {
       "slug": "esg-reporting",

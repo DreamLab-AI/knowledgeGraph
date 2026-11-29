@@ -169,12 +169,12 @@
         "label": "API Design"
       },
       {
-        "id": "urn:ngm:class:data-serialization",
-        "label": "Data Serialisation"
-      },
-      {
         "id": "urn:ngm:class:identity-federation",
         "label": "Identity Federation"
+      },
+      {
+        "id": "urn:ngm:class:serialisation",
+        "label": "Data Serialisation"
       },
       {
         "id": "urn:ngm:class:data-pipeline",
@@ -211,8 +211,8 @@
         "label": "Composable Architecture"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:interoperability",

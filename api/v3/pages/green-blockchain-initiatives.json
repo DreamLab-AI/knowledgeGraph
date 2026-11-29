@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Green Blockchain Initiatives encompass the coordinated technological, economic, and governance efforts aimed at eliminating or materially reducing the environmental footprint of distributed ledger systems, spanning four principal intervention vectors: (1) consensus mechanism replacement \u2014 transit...",
+  "definition": "Green blockchain initiatives are the technical, commercial and regulatory efforts to reduce the environmental footprint of distributed ledgers or to use them for environmental benefit. They fall into two groups: protocol-level work, chiefly replacing energy-intensive proof of work with proof of stake and cleaning up the power supply of miners, and application-level work, such as tokenised carbon credits, on-chain monitoring and verification, and tokenised green bonds. Standards bodies and regulators now shape both groups.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:bc-governance-and-regulation",
@@ -38,8 +38,8 @@
       "label": "Environmental Technology"
     },
     {
-      "id": "urn:ngm:class:distributed-ledger-technology",
-      "label": "Distributed Ledger Technology"
+      "id": "urn:ngm:class:distributed-ledger",
+      "label": "Distributed Ledger"
     }
   ],
   "entityType": "Class",
@@ -114,20 +114,12 @@
         "label": "Consensus Mechanism"
       },
       {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
-      },
-      {
-        "id": "urn:ngm:class:monitoring-infrastructure",
-        "label": "Energy Monitoring Infrastructure"
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       },
       {
         "id": "urn:ngm:class:carbon-accounting-standards",
         "label": "Carbon Accounting Standards"
-      },
-      {
-        "id": "urn:ngm:class:renewable-energy",
-        "label": "Renewable Energy Supply"
       }
     ],
     "enables": [
@@ -148,16 +140,8 @@
         "label": "Carbon Neutral Blockchain"
       },
       {
-        "id": "urn:ngm:class:carbon-markets",
-        "label": "Tokenised Carbon Markets"
-      },
-      {
         "id": "urn:ngm:class:esg-compliant-defi",
         "label": "ESG-Compliant DeFi"
-      },
-      {
-        "id": "urn:ngm:class:climate-finance",
-        "label": "Climate Finance Innovation"
       },
       {
         "id": "urn:ngm:class:biodiversity-credit-markets",
@@ -182,8 +166,8 @@
         "label": "Carbon Credits"
       },
       {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       },
       {
         "id": "urn:ngm:class:blockchain-interoperability",
@@ -202,7 +186,7 @@
         "label": "Satellite Imagery"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       }
     ],
@@ -238,10 +222,6 @@
       {
         "id": "urn:ngm:class:gold-standard-digital-assets",
         "label": "Gold Standard Digital Assets"
-      },
-      {
-        "id": "urn:ngm:class:icvcm-core-carbon-principles",
-        "label": "Core Carbon Principles"
       }
     ],
     "contrastsWith": [
@@ -258,8 +238,8 @@
         "label": "Energy-Intensive Consensus"
       },
       {
-        "id": "urn:ngm:class:traditional-carbon-registry",
-        "label": "Traditional Carbon Registry"
+        "id": "urn:ngm:class:carbon-registry",
+        "label": "Carbon Registry"
       },
       {
         "id": "urn:ngm:class:legacy-credit-markets",
@@ -306,12 +286,16 @@
         "label": "Zero-Knowledge Proof"
       },
       {
-        "id": "urn:ngm:class:multi-sig-wallets",
-        "label": "Multi-Sig Wallets"
+        "id": "urn:ngm:class:multi-signature-wallet",
+        "label": "Multi-Signature Wallet"
       },
       {
         "id": "urn:ngm:class:dclimate-network",
         "label": "dClimate Network"
+      },
+      {
+        "id": "urn:ngm:class:tokenization",
+        "label": "Tokenization"
       }
     ],
     "supports": [
@@ -342,10 +326,6 @@
       {
         "id": "urn:ngm:class:sfdr-disclosure",
         "label": "SFDR Disclosure"
-      },
-      {
-        "id": "urn:ngm:class:tcfd",
-        "label": "TCFD Reporting"
       },
       {
         "id": "urn:ngm:class:kunming-montreal-gbf",
@@ -386,12 +366,8 @@
         "label": "TCFD"
       },
       {
-        "id": "urn:ngm:class:verra-vcs-standard",
-        "label": "Verra VCS Standard"
-      },
-      {
-        "id": "urn:ngm:class:gold-standard",
-        "label": "Gold Standard Foundation"
+        "id": "urn:ngm:class:verified-carbon-standard",
+        "label": "Verified Carbon Standard"
       },
       {
         "id": "urn:ngm:class:ccri-methodology",
@@ -460,24 +436,29 @@
   },
   "inferredSuperClasses": [
     {
+      "id": "urn:ngm:class:append-only-log",
+      "label": "Append-Only Log",
+      "slug": "append-only-log"
+    },
+    {
       "id": "urn:ngm:class:blockchain",
       "label": "Blockchain",
       "slug": "blockchain"
     },
     {
-      "id": "urn:ngm:class:byzantine-fault-tolerant-system",
-      "label": "Byzantine Fault Tolerant System",
-      "slug": "byzantine-fault-tolerant-system"
+      "id": "urn:ngm:class:byzantine-fault-tolerance",
+      "label": "Byzantine Fault Tolerance",
+      "slug": "byzantine-fault-tolerance"
+    },
+    {
+      "id": "urn:ngm:class:data-structure",
+      "label": "Data Structure",
+      "slug": "data-structure"
     },
     {
       "id": "urn:ngm:class:distributed-system",
       "label": "Distributed System",
       "slug": "distributed-system"
-    },
-    {
-      "id": "urn:ngm:class:distributed-systems",
-      "label": "Distributed Systems",
-      "slug": "distributed-systems"
     },
     {
       "id": "urn:ngm:class:fault-tolerance-system",
@@ -488,6 +469,11 @@
       "id": "urn:ngm:class:financial-regulation",
       "label": "Financial Regulation",
       "slug": "financial-regulation"
+    },
+    {
+      "id": "urn:ngm:class:multi-party-database",
+      "label": "Multi-Party Database",
+      "slug": "multi-party-database"
     },
     {
       "id": "urn:ngm:class:network-component",
@@ -505,6 +491,11 @@
       "slug": "peer-to-peer-network"
     },
     {
+      "id": "urn:ngm:class:state-machine-replication",
+      "label": "State Machine Replication",
+      "slug": "state-machine-replication"
+    },
+    {
       "id": "urn:ngm:class:sustainability",
       "label": "Sustainability",
       "slug": "sustainability"
@@ -520,14 +511,24 @@
       "slug": "blockchain-entity"
     },
     {
+      "id": "urn:ngm:class:consensus-mechanism",
+      "label": "Consensus Mechanism",
+      "slug": "consensus-mechanism"
+    },
+    {
       "id": "urn:ngm:class:dc-protocol-and-infra",
       "label": "Protocol and Infrastructure",
       "slug": "dc-protocol-and-infra"
     },
     {
-      "id": "urn:ngm:class:digital-infrastructure",
-      "label": "Digital Infrastructure",
-      "slug": "digital-infrastructure"
+      "id": "urn:ngm:class:distributed-agreement",
+      "label": "Distributed Agreement",
+      "slug": "distributed-agreement"
+    },
+    {
+      "id": "urn:ngm:class:distributed-computing",
+      "label": "Distributed Computing",
+      "slug": "distributed-computing"
     },
     {
       "id": "urn:ngm:class:governance",
@@ -550,9 +551,14 @@
       "slug": "network-architecture"
     },
     {
-      "id": "urn:ngm:class:networking-infrastructure",
-      "label": "Networking Infrastructure",
-      "slug": "networking-infrastructure"
+      "id": "urn:ngm:class:network-infrastructure",
+      "label": "Network Infrastructure",
+      "slug": "network-infrastructure"
+    },
+    {
+      "id": "urn:ngm:class:software-engineering",
+      "label": "Software Engineering",
+      "slug": "software-engineering"
     },
     {
       "id": "urn:ngm:class:ai-model-architecture",
@@ -560,14 +566,44 @@
       "slug": "ai-model-architecture"
     },
     {
-      "id": "urn:ngm:class:blockchain-technology",
-      "label": "Blockchain Technology",
-      "slug": "blockchain-technology"
+      "id": "urn:ngm:class:atomic-broadcast",
+      "label": "Atomic Broadcast",
+      "slug": "atomic-broadcast"
+    },
+    {
+      "id": "urn:ngm:class:bc-protocol-and-consensus",
+      "label": "Protocol and Consensus",
+      "slug": "bc-protocol-and-consensus"
     },
     {
       "id": "urn:ngm:class:cat-ai-infrastructure",
       "label": "AI Infrastructure (Artificial Intelligence)",
       "slug": "cat-ai-infrastructure"
+    },
+    {
+      "id": "urn:ngm:class:computer-science",
+      "label": "Computer Science",
+      "slug": "computer-science"
+    },
+    {
+      "id": "urn:ngm:class:concurrent-computing",
+      "label": "Concurrent Computing",
+      "slug": "concurrent-computing"
+    },
+    {
+      "id": "urn:ngm:class:coordination-protocol",
+      "label": "Coordination Protocol",
+      "slug": "coordination-protocol"
+    },
+    {
+      "id": "urn:ngm:class:coordination-systems",
+      "label": "Coordination Systems",
+      "slug": "coordination-systems"
+    },
+    {
+      "id": "urn:ngm:class:distributed-algorithm",
+      "label": "Distributed Algorithm",
+      "slug": "distributed-algorithm"
     },
     {
       "id": "urn:ngm:class:distributed-collaboration",
@@ -585,6 +621,16 @@
       "slug": "infra-network-and-comms"
     },
     {
+      "id": "urn:ngm:class:infra-software-engineering",
+      "label": "Software Engineering (Infrastructure)",
+      "slug": "infra-software-engineering"
+    },
+    {
+      "id": "urn:ngm:class:networked-systems",
+      "label": "Networked Systems",
+      "slug": "networked-systems"
+    },
+    {
       "id": "urn:ngm:class:ai-research-area",
       "label": "AI Research Area",
       "slug": "ai-research-area"
@@ -593,6 +639,51 @@
       "id": "urn:ngm:class:artificial-intelligence",
       "label": "Artificial Intelligence",
       "slug": "artificial-intelligence"
+    },
+    {
+      "id": "urn:ngm:class:communication-protocol",
+      "label": "Communication Protocol",
+      "slug": "communication-protocol"
+    },
+    {
+      "id": "urn:ngm:class:communication-infrastructure",
+      "label": "Communication Infrastructure",
+      "slug": "communication-infrastructure"
+    },
+    {
+      "id": "urn:ngm:class:human-robot-interaction",
+      "label": "Human Robot Interaction",
+      "slug": "human-robot-interaction"
+    },
+    {
+      "id": "urn:ngm:class:information-architecture",
+      "label": "Information Architecture",
+      "slug": "information-architecture"
+    },
+    {
+      "id": "urn:ngm:class:ai-infrastructure",
+      "label": "AI Infrastructure",
+      "slug": "ai-infrastructure"
+    },
+    {
+      "id": "urn:ngm:class:knowledge-organization-system",
+      "label": "Knowledge Organization System",
+      "slug": "knowledge-organization-system"
+    },
+    {
+      "id": "urn:ngm:class:robotics",
+      "label": "Robotics",
+      "slug": "robotics"
+    },
+    {
+      "id": "urn:ngm:class:automation",
+      "label": "Automation",
+      "slug": "automation"
+    },
+    {
+      "id": "urn:ngm:class:digital-infrastructure",
+      "label": "Digital Infrastructure",
+      "slug": "digital-infrastructure"
     }
   ],
   "inheritedRelations": {
@@ -670,12 +761,12 @@
         "label": "Censorship Resistance"
       },
       {
-        "id": "urn:ngm:class:decentralized-finance-de-fi",
-        "label": "Decentralized Finance (DeFi)"
+        "id": "urn:ngm:class:decentralised-finance",
+        "label": "Decentralised Finance"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       },
       {
         "id": "urn:ngm:class:immutability",
@@ -712,16 +803,16 @@
         "label": "Game Theory"
       },
       {
+        "id": "urn:ngm:class:internet-protocol-suite",
+        "label": "Internet Protocol Suite"
+      },
+      {
         "id": "urn:ngm:class:network-theory",
         "label": "Network Theory"
       },
       {
         "id": "urn:ngm:class:quic",
         "label": "QUIC Protocol"
-      },
-      {
-        "id": "urn:ngm:class:tcp-ip",
-        "label": "TCP-IP"
       },
       {
         "id": "urn:ngm:class:paris-agreement",
@@ -788,22 +879,30 @@
         "label": "Conventional Finance"
       },
       {
-        "id": "urn:ngm:class:payment-system",
-        "label": "Traditional Payment System"
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
       },
       {
-        "id": "urn:ngm:class:crash-fault-tolerant-system",
-        "label": "Crash Fault Tolerant System"
+        "id": "urn:ngm:class:centralised-ledger",
+        "label": "Centralised Ledger"
       },
       {
-        "id": "urn:ngm:class:paxos",
-        "label": "Paxos Consensus"
+        "id": "urn:ngm:class:cloud-database",
+        "label": "Cloud Database"
       }
     ],
     "bridgesTo": [
       {
         "id": "urn:ngm:class:audit",
         "label": "Audit"
+      },
+      {
+        "id": "urn:ngm:class:green-finance",
+        "label": "Green Finance"
+      },
+      {
+        "id": "urn:ngm:class:supply-chain-due-diligence",
+        "label": "Supply Chain Due Diligence"
       },
       {
         "id": "urn:ngm:class:climate-science",
@@ -814,24 +913,16 @@
         "label": "Tokenised Green Bonds"
       },
       {
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
+      },
+      {
         "id": "urn:ngm:class:federated-learning",
         "label": "Federated Learning"
       },
       {
         "id": "urn:ngm:class:internet-of-things",
         "label": "Internet of Things"
-      },
-      {
-        "id": "urn:ngm:class:zero-knowledge-proof",
-        "label": "Zero-Knowledge Proof"
-      },
-      {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
-      },
-      {
-        "id": "urn:ngm:class:ai-energy-optimisation",
-        "label": "AI Energy Optimisation"
       }
     ],
     "uses": [
@@ -864,11 +955,15 @@
         "label": "TLS Encryption"
       },
       {
-        "id": "urn:ngm:class:esg",
-        "label": "ESG"
+        "id": "urn:ngm:class:ghg-protocol",
+        "label": "GHG Protocol"
       }
     ],
     "supports": [
+      {
+        "id": "urn:ngm:class:bitcoin",
+        "label": "Bitcoin"
+      },
       {
         "id": "urn:ngm:class:bitcoin-proof-of-work-protocol",
         "label": "Bitcoin Proof-of-Work Protocol"
@@ -886,8 +981,8 @@
         "label": "Hyperledger Fabric"
       },
       {
-        "id": "urn:ngm:class:layer-2-solutions",
-        "label": "Layer 2 Solutions"
+        "id": "urn:ngm:class:layer2",
+        "label": "Layer 2"
       },
       {
         "id": "urn:ngm:class:lightning-network",
@@ -896,10 +991,6 @@
       {
         "id": "urn:ngm:class:polkadot",
         "label": "Polkadot"
-      },
-      {
-        "id": "urn:ngm:class:solana",
-        "label": "Solana"
       }
     ],
     "standardizedBy": [
@@ -924,12 +1015,12 @@
         "label": "NIST SP 800-188"
       },
       {
-        "id": "urn:ngm:class:icma-green-bond-principles",
-        "label": "ICMA Green Bond Principles"
+        "id": "urn:ngm:class:issb",
+        "label": "Issb"
       },
       {
-        "id": "urn:ngm:class:issb",
-        "label": "ISSB"
+        "id": "urn:ngm:class:icma-green-bond-principles",
+        "label": "ICMA Green Bond Principles"
       },
       {
         "id": "urn:ngm:class:ngfs",
@@ -937,6 +1028,22 @@
       }
     ],
     "partOf": [
+      {
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
+      },
+      {
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
+      },
+      {
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
+      },
+      {
+        "id": "urn:ngm:class:computer-science",
+        "label": "Computer Science"
+      },
       {
         "id": "urn:ngm:class:blockchain-network",
         "label": "Blockchain Network"
@@ -952,14 +1059,6 @@
       {
         "id": "urn:ngm:class:telecommunications-infrastructure",
         "label": "Telecommunications Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
-      },
-      {
-        "id": "urn:ngm:class:deep-learning",
-        "label": "Deep Learning System"
       }
     ],
     "relatedTo": [
@@ -980,20 +1079,20 @@
         "label": "Blockchain"
       },
       {
+        "id": "urn:ngm:class:blockchain-ledger",
+        "label": "Blockchain Ledger"
+      },
+      {
+        "id": "urn:ngm:class:blockchain-protocol",
+        "label": "Blockchain Protocol"
+      },
+      {
         "id": "urn:ngm:class:eclipse-attack",
         "label": "Eclipse Attack"
       },
       {
         "id": "urn:ngm:class:finality",
         "label": "Finality"
-      },
-      {
-        "id": "urn:ngm:class:fork",
-        "label": "Fork"
-      },
-      {
-        "id": "urn:ngm:class:mining",
-        "label": "Mining"
       }
     ]
   },
@@ -1011,8 +1110,8 @@
       "label": "Biodiversity Credit Markets"
     },
     {
-      "slug": "bitcoin-lightning-network",
-      "label": "Bitcoin Lightning Network"
+      "slug": "lightning-network",
+      "label": "Lightning Network"
     },
     {
       "slug": "bc-defi-and-economics",
@@ -1083,8 +1182,8 @@
       "label": "Decentralised Governance"
     },
     {
-      "slug": "distributed-ledger-technology",
-      "label": "Distributed Ledger Technology"
+      "slug": "distributed-ledger",
+      "label": "Distributed Ledger"
     },
     {
       "slug": "energy-attribute-certificates",
@@ -1283,16 +1382,16 @@
       "label": "Toucan Protocol"
     },
     {
-      "slug": "traditional-carbon-registry",
-      "label": "Traditional Carbon Registry"
+      "slug": "carbon-registry",
+      "label": "Carbon Registry"
     },
     {
       "slug": "verra-vcs-methodology",
       "label": "Verra VCS Methodology"
     },
     {
-      "slug": "verra-vcs-standard",
-      "label": "Verra VCS Standard"
+      "slug": "verified-carbon-standard",
+      "label": "Verified Carbon Standard"
     },
     {
       "slug": "voluntary-carbon-market",
@@ -1385,5 +1484,132 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/j.joule.2019.05.012"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/j.joule.2018.04.016"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://ethereum.org/roadmap/merge/"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://eips.ethereum.org/EIPS/eip-3675"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://ethereum.org/energy-consumption/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.jbs.cam.ac.uk/2025/cambridge-study-sustainable-energy-rising-in-bitcoin-mining/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.jbs.cam.ac.uk/faculty-research/centres/alternative-finance/publications/cambridge-digital-mining-industry-report/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.crusoe.ai/resources/blog/minimizing-harm-of-methane-emissions-through-flare-reduction"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg_del/2025/422/oj/eng"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://fintechs.fi/crypto-climate-accord-initiative-aims-to-decarbonise-crypto-industry-by-2030/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://cryptoclimate.org/accord/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://rmi.org/our-work/climate-intelligence/commodity-market-transformation-initiative/crypto-sector/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://verra.org/verra-addresses-crypto-instruments-and-tokens/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.spglobal.com/energy/en/news-research/latest-news/energy-transition/052522-as-verra-halts-tokenization-of-carbon-credits-toucan-vows-to-keep-web3-ethos-alive"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.reuters.com/world/what-happened-when-crypto-companies-entered-carbon-market--trfn-2022-09-13/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.stobox.io/blog/what-are-carbon-credits-and-how-to-tokenize-them"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://icvcm.org/integrity-council-reveals-first-carbon-crediting-programs/"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://icvcm.org/integrity-council-announces-first-high-integrity-ccp-labelled-carbon-credits-as-assessments-continue/"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://icvcm.org/integrity-council-announces-new-batch-of-assessment-decisions/"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://docs.regen.network/modules/ecocredit/"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.bis.org/project/genesis-1"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://www.hkgb.gov.hk/en/news/greenbondpress/press_20230216.html"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://proofoftalk.io/blog/blockchain-public-sector-development/"
+    },
+    {
+      "id": "24",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2023/2631"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://docs.celo.org/learn/celo-l1"
+    }
+  ]
 }

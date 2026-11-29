@@ -381,12 +381,12 @@
         "label": "Heuristics"
       },
       {
-        "id": "urn:ngm:class:constraint-solver",
-        "label": "Constraint Solver"
+        "id": "urn:ngm:class:statistical-model",
+        "label": "Statistical Model"
       },
       {
-        "id": "urn:ngm:class:heuristic-methods",
-        "label": "Heuristic Methods"
+        "id": "urn:ngm:class:constraint-solver",
+        "label": "Constraint Solver"
       }
     ],
     "supports": [
@@ -433,8 +433,8 @@
         "label": "Von Neumann-Morgenstern Axioms"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -477,10 +477,6 @@
         "label": "Neural Network"
       },
       {
-        "id": "urn:ngm:class:statistical-decision-theory",
-        "label": "Statistical Decision Theory"
-      },
-      {
         "id": "urn:ngm:class:autonomous-agent",
         "label": "Autonomous Agent"
       },
@@ -491,6 +487,10 @@
       {
         "id": "urn:ngm:class:cognitive-science",
         "label": "Cognitive Science"
+      },
+      {
+        "id": "urn:ngm:class:control-theory",
+        "label": "Control Theory"
       }
     ]
   },
@@ -503,6 +503,18 @@
     {
       "slug": "bayesian-decision-theory",
       "label": "Bayesian Decision Theory"
+    },
+    {
+      "slug": "logistic-regression",
+      "label": "Logistic Regression"
+    },
+    {
+      "slug": "spam-filtering",
+      "label": "Spam Filtering"
+    },
+    {
+      "slug": "statistical-decision-theory",
+      "label": "Statistical Decision Theory"
     }
   ],
   "reviewBinding": {

@@ -24,13 +24,13 @@ enables:
   - urn:ngm:class:telepresence
   - urn:ngm:class:voice-user-interface
 dependsOn:
-  - urn:ngm:class:low-latency-networking
+  - urn:ngm:class:low-latency-network
 bridgesTo:
   - urn:ngm:class:natural-language-processing
   - urn:ngm:class:inference
 uses:
   - urn:ngm:class:signal-processing
-  - urn:ngm:class:speech-recognition
+  - urn:ngm:class:automatic-speech-recognition
   - urn:ngm:class:head-related-transfer-function
   - urn:ngm:class:ambisonics
 supports:

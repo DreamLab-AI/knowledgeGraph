@@ -4,13 +4,13 @@ type: Class
 title: Enterprise Smart Contracts
 resource: urn:ngm:class:enterprise-smart-contracts
 domain: blockchain
-description: Enterprise smart contracts are self-executing code artefacts deployed on permissioned Distributed Ledger Technology platforms — Hyperledger Fabric chaincode (Go/Node.js/Java), R3 Corda CorDapps (Kotlin/JVM), Quorum Blockchain and Hyperledger Besu (EVM permissioned with Tessera...
+description: Enterprise smart contracts are programs that run on permissioned distributed ledgers, where participants are identified and bound by legal agreements, to automate the lifecycle of multi-party business agreements. They differ from public-chain contracts in assuming known counterparties, confidential data, regulatory oversight and the need to correct or upgrade code. Main platforms include Hyperledg
 maturity: established
 quality: 0.52
 is-a:
   - urn:ngm:class:network-component
   - urn:ngm:class:blockchain
-  - urn:ngm:class:smart-contracts
+  - urn:ngm:class:smart-contract
   - urn:ngm:class:distributed-application
   - urn:ngm:class:permissioned-compute-artefact
   - urn:ngm:class:business-logic-code
@@ -23,7 +23,6 @@ hasPart:
   - urn:ngm:class:notary-service
   - urn:ngm:class:private-data-collection
   - urn:ngm:class:ricardian-contract-template
-  - urn:ngm:class:solidity
   - urn:ngm:class:solidity
   - urn:ngm:class:contract-state
 requires:
@@ -59,10 +58,6 @@ implements:
   - urn:ngm:class:erc-3643
   - urn:ngm:class:isda-common-domain-model
   - urn:ngm:class:ricardian-contracts
-  - urn:ngm:class:erc-3643
-  - urn:ngm:class:erc-1400
-  - urn:ngm:class:erc-3475
-  - urn:ngm:class:isda-common-domain-model
 contrastsWith:
   - urn:ngm:class:public-smart-contracts
   - urn:ngm:class:ethereum-mainnet-contracts
@@ -84,11 +79,9 @@ uses:
   - urn:ngm:class:solidity
   - urn:ngm:class:tessera
   - urn:ngm:class:web-assembly
-  - urn:ngm:class:hsbc-orion
-  - urn:ngm:class:open-zeppelin-contracts
 supports:
   - urn:ngm:class:consortium-governance
-  - urn:ngm:class:cross-chain-interoperability
+  - urn:ngm:class:blockchain-interoperability
   - urn:ngm:class:multi-party-workflow
   - urn:ngm:class:confidential-computing
   - urn:ngm:class:regulatory-compliance
@@ -100,10 +93,9 @@ standardizedBy:
   - urn:ngm:class:erc-1400
   - urn:ngm:class:erc-3475
   - urn:ngm:class:erc-3643
-  - urn:ngm:class:isda-cdm
+  - urn:ngm:class:isda-common-domain-model
   - urn:ngm:class:hyperledger-foundation
   - urn:ngm:class:iso-tc-307
-  - urn:ngm:class:isda-cdm
 relatedTo:
   - urn:ngm:class:b3i
   - urn:ngm:class:contour
@@ -117,12 +109,10 @@ relatedTo:
   - urn:ngm:class:project-rosalind
   - urn:ngm:class:trade-lens
   - urn:ngm:class:we-trade
-  - urn:ngm:class:dtcc
-  - urn:ngm:class:finastra-fusion-lendercomm
   - urn:ngm:class:supply-chain
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:12:19Z"}
 ---
 
 # Enterprise Smart Contracts
 
-Enterprise smart contracts are self-executing code artefacts deployed on permissioned Distributed Ledger Technology platforms — Hyperledger Fabric chaincode (Go/Node.js/Java), R3 Corda CorDapps (Kotlin/JVM), Quorum Blockchain and Hyperledger Besu (EVM permissioned with Tessera...
+Enterprise smart contracts are programs that run on permissioned distributed ledgers, where participants are identified and bound by legal agreements, to automate the lifecycle of multi-party business agreements. They differ from public-chain contracts in assuming known counterparties, confidential data, regulatory oversight and the need to correct or upgrade code. Main platforms include Hyperledger Fabric, R3 Corda and permissioned Ethereum clients, alongside in-house bank systems.

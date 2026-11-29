@@ -10,7 +10,6 @@ quality: 0.72
 is-a:
   - urn:ngm:class:network-component
   - urn:ngm:class:blockchain-entity
-  - urn:ngm:class:network-component
 hasPart:
   - urn:ngm:class:gossip-protocol
   - urn:ngm:class:peer-discovery
@@ -23,7 +22,7 @@ hasPart:
 requires:
   - urn:ngm:class:network-protocol
   - urn:ngm:class:node
-  - urn:ngm:class:tcp-ip
+  - urn:ngm:class:internet-protocol-suite
 enables:
   - urn:ngm:class:blockchain-network
   - urn:ngm:class:nakamoto-consensus
@@ -45,7 +44,7 @@ uses:
 relatedTo:
   - urn:ngm:class:blockchain
   - urn:ngm:class:consensus-protocol
-  - urn:ngm:class:distributed-ledger-technology
+  - urn:ngm:class:distributed-ledger
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

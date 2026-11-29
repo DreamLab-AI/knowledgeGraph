@@ -94,16 +94,16 @@
         "label": "Ray Tracing"
       },
       {
-        "id": "urn:ngm:class:render-pipeline",
-        "label": "Render Pipeline"
+        "id": "urn:ngm:class:rendering-pipeline",
+        "label": "Rendering Pipeline"
       },
       {
         "id": "urn:ngm:class:global-illumination",
         "label": "Global Illumination"
       },
       {
-        "id": "urn:ngm:class:rendering-pipeline",
-        "label": "Rendering Pipeline"
+        "id": "urn:ngm:class:shader",
+        "label": "Shader"
       }
     ],
     "requires": [
@@ -112,8 +112,8 @@
         "label": "Depth Buffer"
       },
       {
-        "id": "urn:ngm:class:graphics-processing-unit",
-        "label": "Graphics Processing Unit"
+        "id": "urn:ngm:class:gpu",
+        "label": "GPU"
       },
       {
         "id": "urn:ngm:class:virtual-lighting-model",
@@ -122,10 +122,6 @@
       {
         "id": "urn:ngm:class:3-d-geometry",
         "label": "3D Geometry"
-      },
-      {
-        "id": "urn:ngm:class:gpu",
-        "label": "GPU"
       },
       {
         "id": "urn:ngm:class:linear-algebra",
@@ -138,6 +134,10 @@
       {
         "id": "urn:ngm:class:low-latency",
         "label": "Low Latency"
+      },
+      {
+        "id": "urn:ngm:class:real-time-rendering",
+        "label": "Real-Time Rendering"
       }
     ],
     "enables": [

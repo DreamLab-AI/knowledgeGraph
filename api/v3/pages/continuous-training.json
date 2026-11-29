@@ -9,18 +9,14 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Continuous training is an MLOps practice in which machine-learning models are automatically retrained on fresh data on a recurring or event-driven basis to maintain predictive accuracy over time. It extends continuous integration and delivery to the model lifecycle, triggering retraining when new data arrives or when monitoring detects data or model drift. The retrained model is validated and promoted through automated pipelines before deployment.",
+  "definition": "Continuous training is the MLOps practice of automatically retraining a machine-learning model on fresh data, on a schedule or in response to events such as new data arriving or measured drift, so that its predictive performance keeps pace with a changing world. A pipeline retrains, validates and registers each candidate model and, if it passes automated gates, promotes it to serving without manual intervention.",
   "subClassOf": [
-    {
-      "id": "urn:ngm:class:mlops",
-      "label": "MLOps"
-    },
     {
       "id": "urn:ngm:class:mlops",
       "label": "MLOps"
@@ -36,8 +32,8 @@
   "relationships": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:model-training-pipeline",
-        "label": "Model Training Pipeline"
+        "id": "urn:ngm:class:training-pipeline",
+        "label": "Training Pipeline"
       },
       {
         "id": "urn:ngm:class:drift-detection",
@@ -152,8 +148,8 @@
     ],
     "implements": [
       {
-        "id": "urn:ngm:class:ci-cd-automation",
-        "label": "CI-CD Automation"
+        "id": "urn:ngm:class:ci-cd",
+        "label": "CI CD"
       },
       {
         "id": "urn:ngm:class:devops",
@@ -189,8 +185,8 @@
         "label": "Model Training"
       },
       {
-        "id": "urn:ngm:class:ci-cd-automation",
-        "label": "CI-CD Automation"
+        "id": "urn:ngm:class:ci-cd",
+        "label": "CI CD"
       },
       {
         "id": "urn:ngm:class:empirical-experimental-design-tracking",
@@ -633,8 +629,8 @@
         "label": "Platform Engineering"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:fda-software-as-medical-device",
@@ -650,10 +646,6 @@
       }
     ],
     "uses": [
-      {
-        "id": "urn:ngm:class:ci-cd",
-        "label": "CI/CD"
-      },
       {
         "id": "urn:ngm:class:cloud-computing",
         "label": "Cloud Computing"
@@ -675,12 +667,16 @@
         "label": "Workflow Orchestration"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:containerisation",
         "label": "Containerisation"
+      },
+      {
+        "id": "urn:ngm:class:gpu-computing",
+        "label": "Accelerated Computing"
       }
     ],
     "supports": [
@@ -723,8 +719,8 @@
         "label": "ISO-IEC 23053"
       },
       {
-        "id": "urn:ngm:class:iso-iec-42001-2023",
-        "label": "ISO-IEC 42001 2023"
+        "id": "urn:ngm:class:iso-iec-42001",
+        "label": "ISO IEC 42001"
       },
       {
         "id": "urn:ngm:class:iso-iec-5338-2023",
@@ -735,10 +731,6 @@
         "label": "NIST AI Risk Management Framework"
       },
       {
-        "id": "urn:ngm:class:iso-iec-42001",
-        "label": "ISO IEC 42001"
-      },
-      {
         "id": "urn:ngm:class:oecd-ai-principles",
         "label": "OECD AI Principles"
       },
@@ -747,8 +739,12 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
+      },
+      {
+        "id": "urn:ngm:class:alan-turing-institute",
+        "label": "Alan Turing Institute"
       }
     ],
     "partOf": [
@@ -830,12 +826,12 @@
       "label": "Feature Store"
     },
     {
-      "slug": "model-training-pipeline",
-      "label": "Model Training Pipeline"
+      "slug": "training-pipeline",
+      "label": "Training Pipeline"
     },
     {
-      "slug": "ci-cd-automation",
-      "label": "CI-CD Automation"
+      "slug": "ci-cd",
+      "label": "CI CD"
     },
     {
       "slug": "continuous-deployment",
@@ -976,13 +972,158 @@
   ],
   "backlinks": [
     {
-      "slug": "model-retraining",
-      "label": "Model Retraining"
+      "slug": "apache-airflow",
+      "label": "Apache Airflow"
+    },
+    {
+      "slug": "kubeflow",
+      "label": "Kubeflow"
+    },
+    {
+      "slug": "retraining",
+      "label": "Retraining"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/2523813"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://papers.nips.cc/paper/2015/hash/86df7dcfd896fcaf2674f757a2463eba-Abstract.html"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://cloud.google.com/architecture/mlops-continuous-delivery-and-automation-pipelines-in-machine-learning"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/3097983.3098021"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://docs.seldon.io/projects/alibi-detect/en/stable/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://docs.evidentlyai.com/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1810.11953"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://airflow.apache.org/docs/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.kubeflow.org/docs/components/pipelines/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://mlflow.org/docs/latest/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://docs.aws.amazon.com/sagemaker/latest/dg/model-monitor.html"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://cloud.google.com/vertex-ai/docs/model-monitoring/overview"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://docs.feast.dev/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1612.00796"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1909.08383"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2106.09685"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2305.14314"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2005.11401"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2004.10964"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2308.08747"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2404.16789"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1602.05629"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://flower.ai/docs/"
+    },
+    {
+      "id": "24",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"
+    },
+    {
+      "id": "25",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng"
+    },
+    {
+      "id": "26",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/81230.html"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://docs.greatexpectations.io/"
+    }
+  ]
 }

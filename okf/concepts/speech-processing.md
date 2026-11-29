@@ -12,7 +12,7 @@ is-a:
 requires:
   - urn:ngm:class:audio-processing
 enables:
-  - urn:ngm:class:speech-recognition
+  - urn:ngm:class:automatic-speech-recognition
   - urn:ngm:class:text-to-speech
 bridgesTo:
   - urn:ngm:class:natural-language-processing

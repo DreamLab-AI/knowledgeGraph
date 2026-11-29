@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A presence indicator is a real-time signal encoding a user's availability, attention, and engagement state in a collaborative system, enabling other participants to determine the optimal channel and urgency of communication before initiating contact.",
+  "definition": "A presence indicator is a signal, usually a coloured dot, icon or short status string, that tells other users of a communication system whether a person is online and whether they are likely to respond. It is derived from device activity, application state, calendar entries or manual choices, and is distributed to authorised watchers by a presence service. Its purpose is to let a sender choose a channel and judge whether an interruption is appropriate.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:dc-communication",
@@ -72,24 +72,8 @@
         "label": "Status State Machine"
       },
       {
-        "id": "urn:ngm:class:state-machine",
-        "label": "Status State Machine"
-      },
-      {
-        "id": "urn:ngm:class:timestamp",
-        "label": "Last Seen Timestamp"
-      },
-      {
-        "id": "urn:ngm:class:presence",
-        "label": "Presence API"
-      },
-      {
         "id": "urn:ngm:class:activity-monitor",
         "label": "Activity Monitor"
-      },
-      {
-        "id": "urn:ngm:class:notification-system",
-        "label": "Notification Suppression"
       },
       {
         "id": "urn:ngm:class:availability-scheduler",
@@ -120,10 +104,6 @@
       {
         "id": "urn:ngm:class:client-activity-tracking",
         "label": "Client Activity Tracking"
-      },
-      {
-        "id": "urn:ngm:class:state-synchronisation",
-        "label": "Distributed State Synchronisation"
       }
     ],
     "enables": [
@@ -148,24 +128,12 @@
         "label": "Telepresence"
       },
       {
-        "id": "urn:ngm:class:awareness",
-        "label": "Interruptibility Awareness"
-      },
-      {
         "id": "urn:ngm:class:meeting-avoidance",
         "label": "Meeting Avoidance"
       },
       {
         "id": "urn:ngm:class:deep-work-protection",
         "label": "Deep Work Protection"
-      },
-      {
-        "id": "urn:ngm:class:notification-system",
-        "label": "Notification Routing"
-      },
-      {
-        "id": "urn:ngm:class:orchestration",
-        "label": "Communication Orchestration"
       }
     ],
     "dependsOn": [
@@ -265,14 +233,6 @@
         "label": "Microphone State"
       },
       {
-        "id": "urn:ngm:class:inference",
-        "label": "Activity Inference"
-      },
-      {
-        "id": "urn:ngm:class:microphone",
-        "label": "Microphone State"
-      },
-      {
         "id": "urn:ngm:class:keyboard-activity",
         "label": "Keyboard Activity"
       },
@@ -305,10 +265,6 @@
       {
         "id": "urn:ngm:class:meeting-ai-assistant",
         "label": "Meeting AI Assistant"
-      },
-      {
-        "id": "urn:ngm:class:virtual-office-spaces",
-        "label": "Virtual Office"
       }
     ],
     "standardizedBy": [
@@ -331,18 +287,10 @@
       {
         "id": "urn:ngm:class:rfc-3921",
         "label": "RFC 3921"
-      },
-      {
-        "id": "urn:ngm:class:presence",
-        "label": "Microsoft Graph Presence API"
       }
     ],
     "partOf": [],
     "relatedTo": [
-      {
-        "id": "urn:ngm:class:ambient-awareness",
-        "label": "Ambient Awareness"
-      },
       {
         "id": "urn:ngm:class:work-life-balance",
         "label": "Work-Life Balance"
@@ -362,10 +310,6 @@
       {
         "id": "urn:ngm:class:telepresence",
         "label": "Telepresence"
-      },
-      {
-        "id": "urn:ngm:class:spatial-computing-paradigm",
-        "label": "Spatial Computing Paradigm"
       }
     ]
   },
@@ -444,11 +388,6 @@
       "id": "urn:ngm:class:robotics",
       "label": "Robotics",
       "slug": "robotics"
-    },
-    {
-      "id": "urn:ngm:class:roboticsdomain",
-      "label": "RoboticsDomain",
-      "slug": "roboticsdomain"
     },
     {
       "id": "urn:ngm:class:automation",
@@ -628,6 +567,14 @@
         "label": "Information Architecture"
       },
       {
+        "id": "urn:ngm:class:internet-protocol-suite",
+        "label": "Internet Protocol Suite"
+      },
+      {
+        "id": "urn:ngm:class:osi-model",
+        "label": "OSI Model"
+      },
+      {
         "id": "urn:ngm:class:containerisation",
         "label": "Containerisation"
       },
@@ -638,8 +585,8 @@
     ],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:asynchronous-messaging",
-        "label": "Asynchronous Messaging"
+        "id": "urn:ngm:class:asynchronous-communication",
+        "label": "Asynchronous Communication"
       },
       {
         "id": "urn:ngm:class:batch-processing",
@@ -650,16 +597,16 @@
         "label": "Store and Forward"
       },
       {
+        "id": "urn:ngm:class:proprietary-interface",
+        "label": "Proprietary Interface"
+      },
+      {
         "id": "urn:ngm:class:centralised-workflow",
         "label": "Centralised Workflow"
       },
       {
         "id": "urn:ngm:class:co-located-collaboration",
         "label": "Co-Located Collaboration"
-      },
-      {
-        "id": "urn:ngm:class:asynchronous-communication",
-        "label": "Asynchronous Communication"
       },
       {
         "id": "urn:ngm:class:co-location",
@@ -688,20 +635,20 @@
         "label": "Spatial Audio"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:agent-communication-language",
+        "label": "Agent Communication Language"
       },
       {
-        "id": "urn:ngm:class:ai-assisted-collaboration",
-        "label": "AI-Assisted Collaboration"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
-        "id": "urn:ngm:class:decentralised-autonomous-organisation",
-        "label": "Decentralised Autonomous Organisation"
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:spatial-computing",
+        "label": "Spatial Computing"
       }
     ],
     "uses": [
@@ -740,6 +687,18 @@
     ],
     "supports": [
       {
+        "id": "urn:ngm:class:cloud-computing",
+        "label": "Cloud Computing"
+      },
+      {
+        "id": "urn:ngm:class:edge-computing",
+        "label": "Edge Computing"
+      },
+      {
+        "id": "urn:ngm:class:internet-of-things",
+        "label": "Internet of Things"
+      },
+      {
         "id": "urn:ngm:class:knowledge-management",
         "label": "Knowledge Management"
       },
@@ -758,18 +717,6 @@
       {
         "id": "urn:ngm:class:telemedicine",
         "label": "Telemedicine"
-      },
-      {
-        "id": "urn:ngm:class:assistive-robotics",
-        "label": "Assistive Robotics"
-      },
-      {
-        "id": "urn:ngm:class:social-robotics",
-        "label": "Social Robotics"
-      },
-      {
-        "id": "urn:ngm:class:telepresence",
-        "label": "Telepresence"
       }
     ],
     "standardizedBy": [
@@ -780,6 +727,14 @@
       {
         "id": "urn:ngm:class:world-wide-web-consortium",
         "label": "World Wide Web Consortium"
+      },
+      {
+        "id": "urn:ngm:class:ieee",
+        "label": "IEEE"
+      },
+      {
+        "id": "urn:ngm:class:iso",
+        "label": "ISO"
       },
       {
         "id": "urn:ngm:class:itu-t",
@@ -796,14 +751,6 @@
       {
         "id": "urn:ngm:class:iso-iec",
         "label": "ISO/IEC"
-      },
-      {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
-      },
-      {
-        "id": "urn:ngm:class:cloud-native-computing-foundation",
-        "label": "Cloud Native Computing Foundation"
       }
     ],
     "partOf": [
@@ -1151,5 +1098,122 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/143457.143468"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://idlepilot.com/research/can-employers-detect-mouse-jigglers/"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://api.dev.slack.com/apis/presence-and-status"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://datatracker.ietf.org/doc/html/rfc2778"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://datatracker.ietf.org/doc/html/rfc6121/"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://datatracker.ietf.org/group/xmpp/documents/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://learn.microsoft.com/en-us/graph/api/resources/presence"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://learn.microsoft.com/en-us/graph/api/presence-get?view=graph-rest-1.0"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://learn.microsoft.com/en-us/graph/api/presence-setpresence?view=graph-rest-1.0"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://learn.microsoft.com/en-us/graph/changenotifications-for-presence"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://learn.microsoft.com/en-us/graph/change-notifications-overview"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://api.slack.com/methods/users.getPresence/test"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://docs.discord.com/developers/events/gateway-events"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.meta.com/help/quest/2464765133873078/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.microsoft.com/en-us/microsoft-teams/immersive"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.metaversewatcher.io/microsoft-teams-immersive-events-avatars-retire-april-2-2027-mesh-successor/"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://mouse-jiggler.org/mouse-jiggler-for-teams/"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://ico.org.uk/media2/migrated/4026921/monitoring-at-work-impact-assessment-202310.pdf"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/employment/monitoring-workers/data-protection-and-monitoring-workers"
+    },
+    {
+      "id": "21",
+      "rel": "standard",
+      "resource": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-5"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://ai-act-service-desk.ec.europa.eu/sites/default/files/2026-01/guide-prohibited_en.pdf"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://digital-markets-act.ec.europa.eu/businesses-portal/messaging-interoperability_en"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://digital-markets-act.ec.europa.eu/document/download/788ff6d9-f0bf-47d2-80a8-611d5ee5bc51_en"
+    }
+  ]
 }

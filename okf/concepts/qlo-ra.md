@@ -12,7 +12,7 @@ is-a:
   - urn:ngm:class:parameter-efficient-fine-tuning
 requires:
   - urn:ngm:class:quantisation
-  - urn:ngm:class:neural-network-quantisation
+  - urn:ngm:class:quantisation
 enables:
   - urn:ngm:class:federated-learning
   - urn:ngm:class:domain-adaptation

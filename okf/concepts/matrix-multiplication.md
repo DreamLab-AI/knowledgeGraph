@@ -14,7 +14,7 @@ requires:
 enables:
   - urn:ngm:class:neural-network
   - urn:ngm:class:deep-learning
-  - urn:ngm:class:transformer
+  - urn:ngm:class:transformer-architecture
   - urn:ngm:class:backpropagation
 dependsOn:
   - urn:ngm:class:gpu-acceleration
@@ -24,7 +24,7 @@ implements:
   - urn:ngm:class:self-attention
 uses:
   - urn:ngm:class:tensor-processing-unit
-  - urn:ngm:class:tpu
+  - urn:ngm:class:tensor-processing-unit
   - urn:ngm:class:gpu
 supports:
   - urn:ngm:class:machine-learning

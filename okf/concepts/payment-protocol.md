@@ -8,9 +8,9 @@ description: A payment protocol is a defined set of rules and message formats go
 maturity: established
 quality: 0.6
 is-a:
-  - urn:ngm:class:communication-protocols
+  - urn:ngm:class:communication-protocol
 requires:
-  - urn:ngm:class:cryptographic-protocols
+  - urn:ngm:class:cryptographic-protocol
 enables:
   - urn:ngm:class:stablecoin
 bridgesTo:

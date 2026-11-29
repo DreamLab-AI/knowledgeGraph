@@ -4,7 +4,7 @@ type: Class
 title: Design Software
 resource: urn:ngm:class:design-software
 domain: spatial-computing
-description: Design software comprises applications used to create, edit, visualise, and publish visual, spatial, or interactive artefacts across disciplines including graphic design, user interface and user experience design, 3D modelling, architectural drafting, motion graphics, and industrial product design. These tools span 2D vector and raster editors, parametric and direct-modelling CAD environments, scu
+description: Design software is the family of applications used to create, edit, visualise and publish graphic, interface, spatial and engineering artefacts. It spans raster and vector editors, interface prototyping tools, 3D modelling, sculpting, animation and procedural suites, and parametric computer-aided design. It forms the authoring layer of digital content pipelines in media, architecture, manufacturin
 maturity: mature
 quality: 0
 is-a:
@@ -14,9 +14,8 @@ hasPart:
   - urn:ngm:class:animation-software
   - urn:ngm:class:cad-software
   - urn:ngm:class:vector-graphics-editor
-  - urn:ngm:class:cad-software
 requires:
-  - urn:ngm:class:graphics-processing-unit
+  - urn:ngm:class:gpu
   - urn:ngm:class:file-format-standard
 enables:
   - urn:ngm:class:3-d-content-generation
@@ -35,7 +34,6 @@ uses:
   - urn:ngm:class:generative-ai
   - urn:ngm:class:procedural-generation
   - urn:ngm:class:rasterization
-  - urn:ngm:class:rasterization
 supports:
   - urn:ngm:class:extended-reality
   - urn:ngm:class:spatial-computing
@@ -43,14 +41,13 @@ supports:
 partOf:
   - urn:ngm:class:technology-stack
   - urn:ngm:class:content-pipeline
-  - urn:ngm:class:technology-stack
 relatedTo:
   - urn:ngm:class:digital-asset-management
   - urn:ngm:class:rendering-pipeline
   - urn:ngm:class:colour-management
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:00:54Z"}
 ---
 
 # Design Software
 
-Design software comprises applications used to create, edit, visualise, and publish visual, spatial, or interactive artefacts across disciplines including graphic design, user interface and user experience design, 3D modelling, architectural drafting, motion graphics, and industrial product design. These tools span 2D vector and raster editors, parametric and direct-modelling CAD environments, sculpting and procedural-generation suites, prototyping platforms, and real-time 3D authoring environments that feed directly into game engines and extended reality runtimes. Modern design software increasingly integrates generative AI assistance for layout suggestion, texture synthesis, mesh generation, and design-variant exploration. The category sits at the intersection of creative practice, software engineering, and spatial computing infrastructure, making it a foundational enabler of digital content pipelines across entertainment, architecture, manufacturing, and immersive media.
+Design software is the family of applications used to create, edit, visualise and publish graphic, interface, spatial and engineering artefacts. It spans raster and vector editors, interface prototyping tools, 3D modelling, sculpting, animation and procedural suites, and parametric computer-aided design. It forms the authoring layer of digital content pipelines in media, architecture, manufacturing and immersive computing, and increasingly embeds generative AI assistants and agent interfaces.

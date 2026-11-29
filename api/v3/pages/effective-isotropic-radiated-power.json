@@ -74,17 +74,17 @@
   },
   "sources": [
     {
-      "id": "reference",
+      "id": "3",
       "rel": "reference",
       "resource": "https://www.itu.int/dms_pubrec/itu-r/rec/p/R-REC-P.525-5-202411-I%21%21PDF-E.pdf"
     },
     {
-      "id": "reference",
+      "id": "1",
       "rel": "reference",
       "resource": "https://search.itu.int/history/HistoryDigitalCollectionDocLibrary/1.49.48.en.101.pdf"
     },
     {
-      "id": "reference",
+      "id": "2",
       "rel": "reference",
       "resource": "https://ntrs.nasa.gov/api/citations/20040066071/downloads/20040066071.pdf?attachment=true"
     }

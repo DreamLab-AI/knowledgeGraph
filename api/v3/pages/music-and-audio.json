@@ -8,13 +8,14 @@
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
-    "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a"
+    "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Music and Audio (AI-driven) is a domain within artificial intelligence encompassing the generation, transformation, classification, and production of musical audio using deep generative models, large language models conditioned on audio, latent diffusion architectures, and audio-language foundati...",
+  "definition": "Music and audio AI is the branch of generative artificial intelligence that synthesises, transforms, separates and labels musical sound using neural networks. Systems typically compress audio with a neural codec, then model the compressed representation with transformers or diffusion models conditioned on text, melody or metadata. Applications range from prompt-to-song services and production tools to stem separation and watermarking, and the field is shaped by litigation, licensing and transparency regulation.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-application",
@@ -33,8 +34,8 @@
       "label": "Foundation Model"
     },
     {
-      "id": "urn:ngm:class:audio-signal-processing",
-      "label": "Audio Signal Processing"
+      "id": "urn:ngm:class:audio-processing",
+      "label": "Audio Processing"
     },
     {
       "id": "urn:ngm:class:deep-learning",
@@ -87,10 +88,6 @@
         "label": "Audio Watermarking"
       },
       {
-        "id": "urn:ngm:class:speech-synthesis",
-        "label": "Vocal Synthesis"
-      },
-      {
         "id": "urn:ngm:class:clap-embeddings",
         "label": "CLAP Embeddings"
       }
@@ -113,24 +110,20 @@
         "label": "Neural Audio Codec"
       },
       {
-        "id": "urn:ngm:class:attention",
-        "label": "Attention"
+        "id": "urn:ngm:class:attention-mechanism",
+        "label": "Attention Mechanism"
       },
       {
         "id": "urn:ngm:class:training-data",
         "label": "Training Data"
       },
       {
-        "id": "urn:ngm:class:transformers",
-        "label": "Transformers"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
         "id": "urn:ngm:class:clap-audio-embeddings",
         "label": "CLAP Audio Embeddings"
-      },
-      {
-        "id": "urn:ngm:class:large-scale-datasets",
-        "label": "Large-Scale Audio Datasets"
       }
     ],
     "enables": [
@@ -163,10 +156,6 @@
         "label": "Podcast Music Generation"
       },
       {
-        "id": "urn:ngm:class:procedural-audio-generator",
-        "label": "Game Audio Procedural Generation"
-      },
-      {
         "id": "urn:ngm:class:ai-mastering",
         "label": "AI Mastering"
       }
@@ -185,12 +174,12 @@
         "label": "Compute Infrastructure"
       },
       {
-        "id": "urn:ngm:class:audio-signal-processing",
-        "label": "Audio Signal Processing"
+        "id": "urn:ngm:class:audio-processing",
+        "label": "Audio Processing"
       },
       {
-        "id": "urn:ngm:class:attention",
-        "label": "Attention"
+        "id": "urn:ngm:class:attention-mechanism",
+        "label": "Attention Mechanism"
       },
       {
         "id": "urn:ngm:class:neural-network-text-tokenisation",
@@ -215,12 +204,12 @@
         "label": "Latent Diffusion"
       },
       {
-        "id": "urn:ngm:class:variational-autoencoders",
-        "label": "Variational Autoencoders"
+        "id": "urn:ngm:class:variational-autoencoder",
+        "label": "Variational Autoencoder"
       },
       {
-        "id": "urn:ngm:class:transformers",
-        "label": "Transformers"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
         "id": "urn:ngm:class:contrastive-language-audio-pre-training",
@@ -229,10 +218,6 @@
       {
         "id": "urn:ngm:class:residual-vector-quantisation",
         "label": "Residual Vector Quantisation"
-      },
-      {
-        "id": "urn:ngm:class:variational-autoencoder",
-        "label": "Variational Autoencoder"
       }
     ],
     "contrastsWith": [
@@ -259,8 +244,8 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:audio-signal-processing",
-        "label": "Audio Signal Processing"
+        "id": "urn:ngm:class:audio-processing",
+        "label": "Audio Processing"
       }
     ],
     "uses": [
@@ -277,10 +262,6 @@
         "label": "EnCodec"
       },
       {
-        "id": "urn:ngm:class:neural-audio-codec",
-        "label": "DAC Codec"
-      },
-      {
         "id": "urn:ngm:class:soundstream",
         "label": "SoundStream"
       },
@@ -291,10 +272,6 @@
       {
         "id": "urn:ngm:class:spectrogram-diffusion",
         "label": "Spectrogram Diffusion"
-      },
-      {
-        "id": "urn:ngm:class:text-encoder",
-        "label": "T5 Text Encoder"
       },
       {
         "id": "urn:ngm:class:clap",
@@ -355,10 +332,6 @@
       {
         "id": "urn:ngm:class:synthid-audio",
         "label": "SynthID Audio"
-      },
-      {
-        "id": "urn:ngm:class:c2-pa-standard",
-        "label": "C2PA Audio Standard"
       }
     ],
     "partOf": [],
@@ -372,8 +345,8 @@
         "label": "AI Video"
       },
       {
-        "id": "urn:ngm:class:intellectual-property-rights-framework",
-        "label": "Intellectual Property Rights Framework"
+        "id": "urn:ngm:class:intellectual-property-rights",
+        "label": "Intellectual Property Rights"
       },
       {
         "id": "urn:ngm:class:deepfakes-and-fraudulent-content",
@@ -398,6 +371,14 @@
       {
         "id": "urn:ngm:class:copyright",
         "label": "Copyright"
+      },
+      {
+        "id": "urn:ngm:class:intellectual-property-rights-framework-law",
+        "label": "Copyright Law"
+      },
+      {
+        "id": "urn:ngm:class:creator-economy",
+        "label": "Creator Economy"
       }
     ]
   },
@@ -423,14 +404,14 @@
       "slug": "artificial-intelligence"
     },
     {
-      "id": "urn:ngm:class:audio-processing",
-      "label": "Audio Processing",
-      "slug": "audio-processing"
-    },
-    {
       "id": "urn:ngm:class:computational-creativity",
       "label": "Computational Creativity",
       "slug": "computational-creativity"
+    },
+    {
+      "id": "urn:ngm:class:digital-signal-processing",
+      "label": "Digital Signal Processing",
+      "slug": "digital-signal-processing"
     },
     {
       "id": "urn:ngm:class:machine-learning",
@@ -461,16 +442,6 @@
       "id": "urn:ngm:class:cognitive-science",
       "label": "Cognitive Science",
       "slug": "cognitive-science"
-    },
-    {
-      "id": "urn:ngm:class:digital-signal-processing",
-      "label": "Digital Signal Processing",
-      "slug": "digital-signal-processing"
-    },
-    {
-      "id": "urn:ngm:class:machine-learning-discipline-models",
-      "label": "Machine Learning Models",
-      "slug": "machine-learning-discipline-models"
     },
     {
       "id": "urn:ngm:class:model",
@@ -544,12 +515,12 @@
         "label": "Self-Supervised Learning"
       },
       {
-        "id": "urn:ngm:class:digital-signal-processor",
-        "label": "Digital Signal Processor"
+        "id": "urn:ngm:class:analogue-to-digital-conversion",
+        "label": "Analogue-to-Digital Conversion"
       },
       {
-        "id": "urn:ngm:class:fourier-analysis",
-        "label": "Fourier Analysis"
+        "id": "urn:ngm:class:digital-signal-processor",
+        "label": "Digital Signal Processor"
       }
     ],
     "enables": [
@@ -578,8 +549,8 @@
         "label": "Music Generation"
       },
       {
-        "id": "urn:ngm:class:procedural-content-generation",
-        "label": "Procedural Content Generation"
+        "id": "urn:ngm:class:procedural-generation",
+        "label": "Procedural Generation"
       },
       {
         "id": "urn:ngm:class:text-to-image",
@@ -672,20 +643,20 @@
         "label": "Task-Specific Model"
       },
       {
+        "id": "urn:ngm:class:analogue-signal-processing",
+        "label": "Analogue Signal Processing"
+      },
+      {
         "id": "urn:ngm:class:audio-synthesis",
         "label": "Audio Synthesis"
       },
       {
+        "id": "urn:ngm:class:image-processing",
+        "label": "Image Processing"
+      },
+      {
         "id": "urn:ngm:class:shallow-machine-learning",
         "label": "Shallow Machine Learning"
-      },
-      {
-        "id": "urn:ngm:class:symbolic-ai",
-        "label": "Symbolic AI"
-      },
-      {
-        "id": "urn:ngm:class:analogue-signal-processing",
-        "label": "Analogue Signal Processing"
       }
     ],
     "bridgesTo": [
@@ -702,6 +673,10 @@
         "label": "Metaverse"
       },
       {
+        "id": "urn:ngm:class:copyright",
+        "label": "Copyright"
+      },
+      {
         "id": "urn:ngm:class:decentralised-storage",
         "label": "Decentralised Storage"
       },
@@ -716,10 +691,6 @@
       {
         "id": "urn:ngm:class:smart-contract",
         "label": "Smart Contract"
-      },
-      {
-        "id": "urn:ngm:class:ai-alignment",
-        "label": "AI Alignment"
       }
     ],
     "uses": [
@@ -792,6 +763,14 @@
     ],
     "standardizedBy": [
       {
+        "id": "urn:ngm:class:mpeg-h-audio",
+        "label": "MPEG-H Audio"
+      },
+      {
+        "id": "urn:ngm:class:opus-codec",
+        "label": "Opus Codec"
+      },
+      {
         "id": "urn:ngm:class:telecommunications",
         "label": "Telecommunications"
       },
@@ -804,20 +783,12 @@
         "label": "NIST AI Standards"
       },
       {
-        "id": "urn:ngm:class:mpeg-h-audio",
-        "label": "MPEG-H Audio"
-      },
-      {
-        "id": "urn:ngm:class:opus-codec",
-        "label": "Opus Codec"
-      },
-      {
         "id": "urn:ngm:class:c2pa-provenance-standard",
         "label": "C2PA Provenance Standard"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -864,10 +835,6 @@
         "label": "AI Ethics"
       },
       {
-        "id": "urn:ngm:class:computational-creativity",
-        "label": "Computational Creativity"
-      },
-      {
         "id": "urn:ngm:class:creative-industries",
         "label": "Creative Industries"
       },
@@ -878,6 +845,10 @@
       {
         "id": "urn:ngm:class:multimodal-model",
         "label": "Multimodal Model"
+      },
+      {
+        "id": "urn:ngm:class:prompt-engineering",
+        "label": "Prompt Engineering"
       }
     ]
   },
@@ -907,8 +878,8 @@
       "label": "AudioSeal Watermarking"
     },
     {
-      "slug": "audio-signal-processing",
-      "label": "Audio Signal Processing"
+      "slug": "audio-processing",
+      "label": "Audio Processing"
     },
     {
       "slug": "audio-signal-processing-domain",
@@ -1135,7 +1106,7 @@
       "label": "ApplicationLayer"
     },
     {
-      "slug": "attention",
+      "slug": "attention-mechanism",
       "label": "Attention"
     },
     {
@@ -1179,7 +1150,7 @@
       "label": "Generative AI"
     },
     {
-      "slug": "micropayments",
+      "slug": "micropayment",
       "label": "Micropayments"
     },
     {
@@ -1215,7 +1186,7 @@
       "label": "Training Data"
     },
     {
-      "slug": "transformers",
+      "slug": "transformer-architecture",
       "label": "Transformers"
     }
   ],
@@ -1245,5 +1216,237 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2107.03312"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2210.13438"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2306.06546"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2206.04769"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2208.12415"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1809.04281"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2002.00212"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2306.08620"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1609.03499"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2005.00341"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2301.11325"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2306.05284"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.riffusion.com/about"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2308.05734"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2404.10301"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://stability.ai/news-updates/introducing-stable-audio-open"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://stability.ai/news-updates/stable-audio-open-research-paper"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://apnews.com/article/udio-suno-ai-music-universal-b90f9f5f968101ef617e41c5369da02a"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.reuters.com/legal/litigation/warner-music-group-settles-copyright-case-with-suno-licensed-ai-music-2025-11-25/"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.federico-coderoni.com/journal/the-ai-music-copyright-crisis/"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.billboard.com/pro/elevenlabs-ai-music-model-merlin-kobalt-licenses-details/"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://newsroom.spotify.com/2025-09-25/spotify-strengthens-ai-protections/"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2211.08553"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://zenodo.org/records/3338373"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://www.apple.com/newsroom/2024/05/logic-pro-takes-music-making-to-the-next-level-with-new-ai-features/"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1812.08466"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1810.12247"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://newsroom.spotify.com/2026-08-11/ai-persona-badges-transparency/"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2401.17264"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://deepmind.google/models/synthid/"
+    },
+    {
+      "id": "31",
+      "rel": "standard",
+      "resource": "https://c2pa.org/specifications/specifications/2.1/index.html"
+    },
+    {
+      "id": "32",
+      "rel": "standard",
+      "resource": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50"
+    },
+    {
+      "id": "33",
+      "rel": "reference",
+      "resource": "https://www.paulweiss.com/media/204bwi3d/eu_finalises_transparency_rules_for_ai_generated_content.pdf"
+    },
+    {
+      "id": "34",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/code-practice-transparency-ai-generated-content"
+    },
+    {
+      "id": "35",
+      "rel": "standard",
+      "resource": "https://www.law.cornell.edu/uscode/text/17/504"
+    },
+    {
+      "id": "36",
+      "rel": "reference",
+      "resource": "https://www.musicbusinessworldwide.com/four-music-datasets-holding-millions-of-tracks-are-being-shared-among-ai-developers-the-atlantic-reports/"
+    },
+    {
+      "id": "37",
+      "rel": "reference",
+      "resource": "https://www.musicbusinessworldwide.com/warner-music-settles-udio-lawsuit-strikes-licensing-deal-with-ai-platform"
+    },
+    {
+      "id": "38",
+      "rel": "reference",
+      "resource": "https://www.musicbusinessworldwide.com/warner-music-group-settles-with-suno-strikes-first-of-its-kind-deal-with-ai-song-generator"
+    },
+    {
+      "id": "39",
+      "rel": "reference",
+      "resource": "https://www.musicbusinessworldwide.com/musicians-union-sues-umg-and-warner-music-alleging-member-recordings-were-licensed-to-suno-and-udio-without-compensation-or-credit/"
+    },
+    {
+      "id": "40",
+      "rel": "reference",
+      "resource": "https://www.gema.de/en/w/gema-prevails-over-suno"
+    },
+    {
+      "id": "41",
+      "rel": "reference",
+      "resource": "https://www.wipo.int/wipolex/en/text/600716"
+    },
+    {
+      "id": "42",
+      "rel": "reference",
+      "resource": "https://www.reuters.com/world/german-court-rules-ai-music-firm-suno-broke-copyright-rules-2026-07-31/"
+    },
+    {
+      "id": "43",
+      "rel": "reference",
+      "resource": "https://www.dw.com/en/german-court-rules-that-ai-music-firm-suno-violated-copyrights/a-78152227"
+    },
+    {
+      "id": "44",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/publications/report-and-impact-assessment-on-copyright-and-artificial-intelligence/report-on-copyright-and-artificial-intelligence"
+    },
+    {
+      "id": "45",
+      "rel": "reference",
+      "resource": "https://www.copyright.gov/ai/Copyright-and-Artificial-Intelligence-Part-2-Copyrightability-Report.pdf"
+    },
+    {
+      "id": "46",
+      "rel": "reference",
+      "resource": "https://copyright.gov/policy/artificial-intelligence/"
+    }
+  ]
 }

@@ -70,7 +70,7 @@
     ],
     "supports": [
       {
-        "id": "urn:ngm:class:ocsp",
+        "id": "urn:ngm:class:online-certificate-status-protocol",
         "label": "OCSP"
       },
       {
@@ -169,8 +169,8 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:cryptographic-keys",
-        "label": "Cryptographic Keys"
+        "id": "urn:ngm:class:cryptographic-key",
+        "label": "Cryptographic Key"
       },
       {
         "id": "urn:ngm:class:digital-signature",
@@ -363,7 +363,7 @@
         "label": "IETF"
       },
       {
-        "id": "urn:ngm:class:web-standards",
+        "id": "urn:ngm:class:web-standard",
         "label": "W3C Web Standards"
       },
       {

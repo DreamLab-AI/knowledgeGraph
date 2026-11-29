@@ -24,7 +24,7 @@ uses:
   - urn:ngm:class:seed-phrase
 supports:
   - urn:ngm:class:ethereum
-  - urn:ngm:class:multisig-wallet
+  - urn:ngm:class:multi-signature-wallet
 relatedTo:
   - urn:ngm:class:non-custodial-wallet
   - urn:ngm:class:hardware-wallet

@@ -66,7 +66,7 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:ai-transparency-framework",
+        "id": "urn:ngm:class:transparency",
         "label": "AI Transparency"
       },
       {
@@ -117,8 +117,8 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:iso-42001",
-        "label": "ISO 42001"
+        "id": "urn:ngm:class:iso-iec-42001",
+        "label": "ISO IEC 42001"
       }
     ],
     "partOf": [
@@ -186,12 +186,12 @@
         "label": "AI Ethics"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
-      },
-      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
+      },
+      {
+        "id": "urn:ngm:class:ai-regulation",
+        "label": "AI Regulation"
       }
     ],
     "requires": [
@@ -407,6 +407,10 @@
     {
       "slug": "model-card",
       "label": "Model Card"
+    },
+    {
+      "slug": "post-market-monitoring",
+      "label": "Post-Market Monitoring"
     },
     {
       "slug": "responsible-ai",

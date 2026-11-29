@@ -18,8 +18,8 @@
   "definition": "An NVIDIA GPU is a graphics processing unit designed and manufactured by NVIDIA, providing massively parallel computation that has become the dominant hardware substrate for machine learning training and inference. These devices expose thousands of cores together with specialised tensor units optimised for the dense matrix multiplications central to deep learning. They are programmed predominantly through the CUDA platform and serve as the primary accelerator in modern data centres and high-performance computing systems.",
   "subClassOf": [
     {
-      "id": "urn:ngm:class:graphics-processing-unit",
-      "label": "Graphics Processing Unit"
+      "id": "urn:ngm:class:gpu",
+      "label": "GPU"
     },
     {
       "id": "urn:ngm:class:hardware-component",
@@ -81,8 +81,8 @@
     ],
     "supports": [
       {
-        "id": "urn:ngm:class:training",
-        "label": "Training"
+        "id": "urn:ngm:class:model-training",
+        "label": "Model Training"
       },
       {
         "id": "urn:ngm:class:inference",
@@ -110,10 +110,6 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:gpu",
-        "label": "GPU"
-      },
-      {
         "id": "urn:ngm:class:gpu-computing",
         "label": "GPU Computing"
       },
@@ -124,11 +120,6 @@
     ]
   },
   "inferredSuperClasses": [
-    {
-      "id": "urn:ngm:class:computing-infrastructure",
-      "label": "Computing Infrastructure",
-      "slug": "computing-infrastructure"
-    },
     {
       "id": "urn:ngm:class:graphics-processing",
       "label": "Graphics Processing",
@@ -160,11 +151,6 @@
       "slug": "spatial-computing"
     },
     {
-      "id": "urn:ngm:class:spatial-computing-domain",
-      "label": "Spatial Computing Domain",
-      "slug": "spatial-computing-domain"
-    },
-    {
       "id": "urn:ngm:class:ai-research-area",
       "label": "AI Research Area",
       "slug": "ai-research-area"
@@ -191,6 +177,14 @@
         "label": "Shader"
       },
       {
+        "id": "urn:ngm:class:tensor-core",
+        "label": "Tensor Core"
+      },
+      {
+        "id": "urn:ngm:class:video-memory",
+        "label": "Video Memory"
+      },
+      {
         "id": "urn:ngm:class:display-hardware",
         "label": "Display Hardware"
       },
@@ -205,20 +199,20 @@
       {
         "id": "urn:ngm:class:power-management",
         "label": "Power Management Unit"
-      },
-      {
-        "id": "urn:ngm:class:processor",
-        "label": "Processor"
-      },
-      {
-        "id": "urn:ngm:class:sensor",
-        "label": "Sensor"
       }
     ],
     "requires": [
       {
         "id": "urn:ngm:class:device-drivers",
         "label": "Device Driver"
+      },
+      {
+        "id": "urn:ngm:class:gpu-driver",
+        "label": "GPU Driver"
+      },
+      {
+        "id": "urn:ngm:class:parallel-programming-model",
+        "label": "Parallel Programming Model"
       },
       {
         "id": "urn:ngm:class:shader",
@@ -239,14 +233,6 @@
       {
         "id": "urn:ngm:class:power-supply",
         "label": "Power Supply"
-      },
-      {
-        "id": "urn:ngm:class:gpu",
-        "label": "GPU"
-      },
-      {
-        "id": "urn:ngm:class:rendering-pipeline",
-        "label": "Rendering Pipeline"
       }
     ],
     "enables": [
@@ -255,8 +241,16 @@
         "label": "Compute Shader"
       },
       {
+        "id": "urn:ngm:class:neural-network-inference",
+        "label": "Neural Network Inference"
+      },
+      {
         "id": "urn:ngm:class:neural-network-training",
         "label": "Neural Network Training"
+      },
+      {
+        "id": "urn:ngm:class:rasterization",
+        "label": "Rasterization"
       },
       {
         "id": "urn:ngm:class:ray-tracing",
@@ -267,23 +261,19 @@
         "label": "Real-Time Rendering"
       },
       {
+        "id": "urn:ngm:class:scientific-computing",
+        "label": "Scientific Computing"
+      },
+      {
         "id": "urn:ngm:class:spatial-computing",
         "label": "Spatial Computing"
-      },
-      {
-        "id": "urn:ngm:class:edge-inference",
-        "label": "Edge Inference"
-      },
-      {
-        "id": "urn:ngm:class:haptic-feedback",
-        "label": "Haptic Feedback"
-      },
-      {
-        "id": "urn:ngm:class:real-time-processing",
-        "label": "Real-time Processing"
       }
     ],
     "dependsOn": [
+      {
+        "id": "urn:ngm:class:central-processing-unit",
+        "label": "Central Processing Unit"
+      },
       {
         "id": "urn:ngm:class:open-gl",
         "label": "OpenGL"
@@ -293,8 +283,8 @@
         "label": "PCIe Bus"
       },
       {
-        "id": "urn:ngm:class:semiconductor-fabrication",
-        "label": "Semiconductor Fabrication"
+        "id": "urn:ngm:class:semiconductor-manufacturing",
+        "label": "Semiconductor Manufacturing"
       },
       {
         "id": "urn:ngm:class:supply-chain-management",
@@ -313,6 +303,10 @@
       {
         "id": "urn:ngm:class:parallel-computing",
         "label": "Parallel Computing"
+      },
+      {
+        "id": "urn:ngm:class:single-instruction-multiple-thread",
+        "label": "Single-Instruction Multiple-Thread"
       }
     ],
     "contrastsWith": [
@@ -355,16 +349,20 @@
         "label": "Extended Reality"
       },
       {
-        "id": "urn:ngm:class:gpu",
-        "label": "GPU"
-      },
-      {
         "id": "urn:ngm:class:machine-learning-accelerator",
         "label": "Machine Learning Accelerator"
       },
       {
+        "id": "urn:ngm:class:mining",
+        "label": "Blockchain Mining"
+      },
+      {
         "id": "urn:ngm:class:open-gl",
         "label": "OpenGL"
+      },
+      {
+        "id": "urn:ngm:class:spatial-computing",
+        "label": "Spatial Computing"
       },
       {
         "id": "urn:ngm:class:ai-accelerator",
@@ -377,10 +375,6 @@
       {
         "id": "urn:ngm:class:neuromorphic-chip",
         "label": "Neuromorphic Chip"
-      },
-      {
-        "id": "urn:ngm:class:artificial-intelligence",
-        "label": "Artificial Intelligence"
       }
     ],
     "uses": [
@@ -391,6 +385,14 @@
       {
         "id": "urn:ngm:class:memory-bandwidth",
         "label": "Memory Bandwidth"
+      },
+      {
+        "id": "urn:ngm:class:opencl",
+        "label": "OpenCL"
+      },
+      {
+        "id": "urn:ngm:class:vulkan",
+        "label": "Vulkan"
       },
       {
         "id": "urn:ngm:class:bus-interface",
@@ -407,24 +409,28 @@
       {
         "id": "urn:ngm:class:rasterization",
         "label": "Rasterisation"
-      },
-      {
-        "id": "urn:ngm:class:texture-mapping",
-        "label": "Texture Mapping"
-      },
-      {
-        "id": "urn:ngm:class:computer-vision",
-        "label": "Computer Vision"
       }
     ],
     "supports": [
+      {
+        "id": "urn:ngm:class:augmented-reality",
+        "label": "Augmented Reality"
+      },
       {
         "id": "urn:ngm:class:directx",
         "label": "DirectX"
       },
       {
+        "id": "urn:ngm:class:machine-learning",
+        "label": "Machine Learning"
+      },
+      {
         "id": "urn:ngm:class:opencl",
         "label": "OpenCL"
+      },
+      {
+        "id": "urn:ngm:class:virtual-reality",
+        "label": "Virtual Reality"
       },
       {
         "id": "urn:ngm:class:vulkan",
@@ -437,21 +443,13 @@
       {
         "id": "urn:ngm:class:operating-system",
         "label": "Operating System"
-      },
-      {
-        "id": "urn:ngm:class:power-management",
-        "label": "Power Management"
-      },
-      {
-        "id": "urn:ngm:class:sustainability",
-        "label": "Sustainability"
-      },
-      {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
       }
     ],
     "standardizedBy": [
+      {
+        "id": "urn:ngm:class:khronos-group",
+        "label": "Khronos Group"
+      },
       {
         "id": "urn:ngm:class:ieee-standards",
         "label": "IEEE Standards"
@@ -477,12 +475,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
-      },
-      {
-        "id": "urn:ngm:class:open-xr",
-        "label": "OpenXR"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -501,16 +495,28 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:compute-shader",
+        "label": "Compute Shader"
+      },
+      {
+        "id": "urn:ngm:class:computing-infrastructure",
+        "label": "Computing Infrastructure"
+      },
+      {
         "id": "urn:ngm:class:cuda",
         "label": "CUDA"
+      },
+      {
+        "id": "urn:ngm:class:graphics-pipeline",
+        "label": "Graphics Pipeline"
       },
       {
         "id": "urn:ngm:class:tensor-core",
         "label": "Tensor Core"
       },
       {
-        "id": "urn:ngm:class:field-programmable-gate-array",
-        "label": "Field-Programmable Gate Array"
+        "id": "urn:ngm:class:fpga",
+        "label": "FPGA"
       },
       {
         "id": "urn:ngm:class:printed-circuit-board",
@@ -519,18 +525,6 @@
       {
         "id": "urn:ngm:class:system-on-chip",
         "label": "System-on-Chip"
-      },
-      {
-        "id": "urn:ngm:class:cloud-infrastructure",
-        "label": "Cloud Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:digital-infrastructure",
-        "label": "Digital Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:distributed-computing",
-        "label": "Distributed Computing"
       }
     ]
   },

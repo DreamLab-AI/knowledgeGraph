@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Force Control is the family of robotic control paradigms that regulate the contact force and/or torque exerted by a manipulator, end-effector, joint or whole-body system on its environment rather than (or in addition to) regulating Cartesian or joint position, formalised through a closed-loop rel...",
+  "definition": "Force Control is the family of robot control methods that regulate the contact force or torque a manipulator exerts on its environment, either directly by tracking a force reference or indirectly by shaping the relation between force and motion. Direct schemes include hybrid and parallel force/position control, while indirect schemes include impedance and admittance control; impedance control suits torque-controlled robots and admittance control suits position- or velocity-controlled robots.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:robo-actuation-and-control",
@@ -70,10 +70,6 @@
       {
         "id": "urn:ngm:class:reference-wrench",
         "label": "Reference Wrench"
-      },
-      {
-        "id": "urn:ngm:class:compliance-framework",
-        "label": "Compliance Frame"
       }
     ],
     "requires": [
@@ -86,8 +82,8 @@
         "label": "Coordinate Transformation"
       },
       {
-        "id": "urn:ngm:class:real-time-computation",
-        "label": "Real-Time Computation"
+        "id": "urn:ngm:class:real-time-computing",
+        "label": "Real-Time Computing"
       },
       {
         "id": "urn:ngm:class:robot-dynamics",
@@ -96,10 +92,6 @@
       {
         "id": "urn:ngm:class:inverse-kinematics",
         "label": "Inverse Kinematics"
-      },
-      {
-        "id": "urn:ngm:class:robot-dynamics",
-        "label": "Robot Dynamics Model"
       },
       {
         "id": "urn:ngm:class:force-measurement",
@@ -214,7 +206,12 @@
         "label": "Torque-Only Control"
       }
     ],
-    "bridgesTo": [],
+    "bridgesTo": [
+      {
+        "id": "urn:ngm:class:haptics",
+        "label": "Haptics"
+      }
+    ],
     "uses": [
       {
         "id": "urn:ngm:class:differential-dynamic-programming",
@@ -241,16 +238,8 @@
         "label": "Whole-Body Controller"
       },
       {
-        "id": "urn:ngm:class:force-torque-sensor",
-        "label": "Six-Axis Force Torque Sensor"
-      },
-      {
         "id": "urn:ngm:class:remote-centre-of-compliance",
         "label": "Remote Centre of Compliance"
-      },
-      {
-        "id": "urn:ngm:class:whole-body-control",
-        "label": "Whole-Body Controller"
       }
     ],
     "supports": [
@@ -289,8 +278,8 @@
         "label": "ICRA"
       },
       {
-        "id": "urn:ngm:class:ieee-ras",
-        "label": "IEEE RAS"
+        "id": "urn:ngm:class:ieee-robotics-and-automation-society",
+        "label": "IEEE Robotics And Automation Society"
       },
       {
         "id": "urn:ngm:class:iros",
@@ -371,11 +360,6 @@
       "id": "urn:ngm:class:robotic-system",
       "label": "Robotic System",
       "slug": "robotic-system"
-    },
-    {
-      "id": "urn:ngm:class:roboticsdomain",
-      "label": "RoboticsDomain",
-      "slug": "roboticsdomain"
     },
     {
       "id": "urn:ngm:class:robo-robot-type",
@@ -497,16 +481,16 @@
         "label": "Collaborative Robot"
       },
       {
+        "id": "urn:ngm:class:manipulation",
+        "label": "Manipulation"
+      },
+      {
         "id": "urn:ngm:class:multi-robot-systems",
         "label": "Multi-Robot Systems"
       },
       {
         "id": "urn:ngm:class:robot-locomotion",
         "label": "Robot Locomotion"
-      },
-      {
-        "id": "urn:ngm:class:robot-manipulation",
-        "label": "Robot Manipulation"
       },
       {
         "id": "urn:ngm:class:accuracy",
@@ -621,8 +605,8 @@
         "label": "Reinforcement Learning"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:digital-twin",
@@ -637,12 +621,12 @@
         "label": "Augmented Reality"
       },
       {
-        "id": "urn:ngm:class:human-computer-interaction",
-        "label": "Human Computer Interaction"
+        "id": "urn:ngm:class:conversational-ai",
+        "label": "Conversational AI"
       },
       {
-        "id": "urn:ngm:class:virtual-reality",
-        "label": "Virtual Reality"
+        "id": "urn:ngm:class:human-computer-interaction",
+        "label": "Human Computer Interaction"
       }
     ],
     "uses": [
@@ -715,7 +699,7 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:iso-8373-2021",
+        "id": "urn:ngm:class:iso-8373",
         "label": "ISO 8373:2021"
       },
       {
@@ -743,8 +727,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -910,8 +894,8 @@
       "label": "ICRA"
     },
     {
-      "slug": "ieee-ras",
-      "label": "IEEE RAS"
+      "slug": "ieee-robotics-and-automation-society",
+      "label": "IEEE Robotics And Automation Society"
     },
     {
       "slug": "ifr-world-robotics-2024",
@@ -1038,8 +1022,8 @@
       "label": "Raibert & Craig 1981 Hybrid Position Force Control"
     },
     {
-      "slug": "real-time-computation",
-      "label": "Real-time Computation"
+      "slug": "real-time-computing",
+      "label": "Real-Time Computing"
     },
     {
       "slug": "reference-wrench",
@@ -1248,12 +1232,12 @@
       "label": "Kinematics Model"
     },
     {
-      "slug": "manipulator-arm",
-      "label": "Manipulator Arm"
+      "slug": "lagrangian-mechanics",
+      "label": "Lagrangian Mechanics"
     },
     {
-      "slug": "mechanical-component",
-      "label": "Mechanical Component"
+      "slug": "manipulator-arm",
+      "label": "Manipulator Arm"
     },
     {
       "slug": "mechanical-component",
@@ -1272,5 +1256,127 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "compliant-force-control-survey-2025",
+      "rel": "reference",
+      "resource": "https://doaj.org/article/7d4aafc820804b4ca8528fc118630627"
+    },
+    {
+      "id": "survey-manipulation-in-contact",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2112.01942v3"
+    },
+    {
+      "id": "active-compliant-control-review",
+      "rel": "reference",
+      "resource": "https://www.sim.informatik.tu-darmstadt.de/publ/download/2019_An_Introductory_Review_of_Active_Compliant_Control_Preprint.pdf"
+    },
+    {
+      "id": "variable-impedance-review",
+      "rel": "reference",
+      "resource": "https://ar5iv.labs.arxiv.org/html/2010.06246"
+    },
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1115/1.3140702"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/TSMC.1981.4308708"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1115/1.3139652"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/JRA.1987.1087068"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/IROS.1995.525827"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://doi.org/10.3390/s17122762"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1812.03201"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2303.04137"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2304.13705"
+    },
+    {
+      "id": "13",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/62996.html"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://isrg.intuitive.com/node/20696/pdf"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://isrg.intuitive.com/news-releases/news-release-details/intuitive-introduces-real-time-surgical-insights-da-vinci-5/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.intuitive.com/en-gb/about-us/newsroom/Intuitive-advances-da-vinci-5-innovations-in-europe"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1126/scirobotics.abj2908"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://bostondynamics.com/blog/boston-dynamics-unveils-new-atlas-robot-to-revolutionize-industry/"
+    },
+    {
+      "id": "19",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/73933.html"
+    },
+    {
+      "id": "20",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/73934.html"
+    },
+    {
+      "id": "21",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2023/1230/oj"
+    },
+    {
+      "id": "22",
+      "rel": "standard",
+      "resource": "https://www.din.de/en/getting-involved/standards-committees/nam/projects/wdc-proj:din21:400666335"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://isrg.intuitive.com/static-files/d01bbc25-f8cf-433b-8ebb-b5afc1926236"
+    }
+  ]
 }

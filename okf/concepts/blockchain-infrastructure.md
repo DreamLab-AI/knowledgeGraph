@@ -10,22 +10,22 @@ quality: 0.72
 is-a:
   - urn:ngm:class:blockchain
   - urn:ngm:class:network-component
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
 hasPart:
-  - urn:ngm:class:blockchain-node
+  - urn:ngm:class:node
   - urn:ngm:class:consensus-mechanism
-  - urn:ngm:class:smart-contracts
+  - urn:ngm:class:smart-contract
   - urn:ngm:class:cross-chain-bridge
 requires:
   - urn:ngm:class:cryptography
   - urn:ngm:class:peer-to-peer-network
   - urn:ngm:class:distributed-ledger
 enables:
-  - urn:ngm:class:blockchain-application
+  - urn:ngm:class:decentralised-application
   - urn:ngm:class:decentralised-finance
   - urn:ngm:class:layer-2-scaling
   - urn:ngm:class:tokenization
-  - urn:ngm:class:smart-contracts
+  - urn:ngm:class:smart-contract
 dependsOn:
   - urn:ngm:class:network-protocol
   - urn:ngm:class:digital-signature
@@ -46,12 +46,11 @@ uses:
   - urn:ngm:class:peer-to-peer-network
 supports:
   - urn:ngm:class:decentralised-autonomous-organisation
-  - urn:ngm:class:non-fungible-token
+  - urn:ngm:class:nft
 partOf:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:web-3-infrastructure
 relatedTo:
-  - urn:ngm:class:blockchain
   - urn:ngm:class:modular-blockchain
   - urn:ngm:class:consensus-mechanism
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}

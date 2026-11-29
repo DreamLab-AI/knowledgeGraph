@@ -4,7 +4,7 @@ type: Class
 title: Real-Time Communication
 resource: urn:ngm:class:real-time-communication
 domain: infrastructure
-description: Real-time communication (RTC) is the exchange of audio, video, and arbitrary data between two or more endpoints with latency low enough to support interactive, synchronous engagement — typically under 150 ms end-to-end for voice and video. It encompasses the protocols, codecs, signalling mechanisms, and network transport layers that jointly minimise delay, jitter, and packet loss while adapting to
+description: "Real-time communication (RTC) is the interactive exchange of audio, video, text and arbitrary data between endpoints with delay low enough for participants to converse as if simultaneous. It is a class of protocols, codecs, signalling mechanisms and transport techniques that hold latency, jitter and loss within tolerable bounds on best-effort networks. Its main families are browser-native WebRTC, "
 maturity: mature
 quality: 0.74
 is-a:
@@ -15,12 +15,10 @@ hasPart:
   - urn:ngm:class:session-initiation-protocol
   - urn:ngm:class:transport-protocol
   - urn:ngm:class:signalling
-  - urn:ngm:class:transport-protocol
   - urn:ngm:class:transport-layer
   - urn:ngm:class:presence
   - urn:ngm:class:signalling-protocol
   - urn:ngm:class:media-codec
-  - urn:ngm:class:presence
 requires:
   - urn:ngm:class:video-compression
   - urn:ngm:class:audio-codec
@@ -42,9 +40,8 @@ dependsOn:
   - urn:ngm:class:wireless-connectivity
   - urn:ngm:class:content-delivery-network
   - urn:ngm:class:ice-protocol
-  - urn:ngm:class:ice-protocol
 contrastsWith:
-  - urn:ngm:class:asynchronous-messaging
+  - urn:ngm:class:asynchronous-communication
   - urn:ngm:class:batch-processing
   - urn:ngm:class:store-and-forward
 bridgesTo:
@@ -55,7 +52,6 @@ bridgesTo:
 uses:
   - urn:ngm:class:transport-protocol
   - urn:ngm:class:congestion-control
-  - urn:ngm:class:transport-protocol
   - urn:ngm:class:data-channel
   - urn:ngm:class:web-rtc
   - urn:ngm:class:session-initiation-protocol
@@ -71,9 +67,9 @@ relatedTo:
   - urn:ngm:class:quality-of-service
   - urn:ngm:class:end-to-end-encryption
   - urn:ngm:class:content-delivery-network
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Real-Time Communication
 
-Real-time communication (RTC) is the exchange of audio, video, and arbitrary data between two or more endpoints with latency low enough to support interactive, synchronous engagement — typically under 150 ms end-to-end for voice and video. It encompasses the protocols, codecs, signalling mechanisms, and network transport layers that jointly minimise delay, jitter, and packet loss while adapting to dynamic network conditions. Modern RTC systems span peer-to-peer browser sessions via WebRTC, carrier-grade VoIP infrastructure built on SIP and RTP, and real-time data channels used in collaborative applications, gaming, and distributed control systems. Quality of experience is governed by congestion control algorithms, forward error correction, jitter buffering, and adaptive bitrate strategies.
+Real-time communication (RTC) is the interactive exchange of audio, video, text and arbitrary data between endpoints with delay low enough for participants to converse as if simultaneous. It is a class of protocols, codecs, signalling mechanisms and transport techniques that hold latency, jitter and loss within tolerable bounds on best-effort networks. Its main families are browser-native WebRTC, carrier and enterprise telephony built on SIP and RTP, and newer QUIC-based media transports.

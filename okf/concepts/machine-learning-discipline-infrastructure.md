@@ -18,7 +18,7 @@ requires:
   - urn:ngm:class:container-orchestration
   - urn:ngm:class:data-pipeline
 enables:
-  - urn:ngm:class:model-inference
+  - urn:ngm:class:inference
   - urn:ngm:class:federated-learning
   - urn:ngm:class:scalable-ai-training
 dependsOn:

@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Telecollaboration and Telepresence are complementary technologies enabling geographically distributed participants to share a common virtual or augmented workspace with a sense of physical co-presence. They combine real-time audiovisual communication, spatial audio, avatar embodiment, and low-latency networking to support synchronous collaborative tasks across professional, educational, and social domains.",
+  "definition": "Telecollaboration and telepresence are the technologies and practices by which geographically separated people work together as if sharing a space. Telepresence aims to give a remote participant the sense of being in, or acting upon, another location through video, spatial audio, avatars, robots or haptics; telecollaboration is the wider activity of joint work across distance, from video meetings and shared documents to immersive virtual rooms and remote operation of machinery.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:sc-platform-and-environment",
@@ -200,8 +200,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       }
     ],
     "contrastsWith": [
@@ -847,8 +847,8 @@
       "label": "Biometric Privacy"
     },
     {
-      "slug": "bitcoin-lightning-network",
-      "label": "Bitcoin Lightning Network"
+      "slug": "lightning-network",
+      "label": "Lightning Network"
     },
     {
       "slug": "bitcoin-paid-robot-services",
@@ -979,7 +979,7 @@
       "label": "Cicero"
     },
     {
-      "slug": "cid",
+      "slug": "content-identifier",
       "label": "CID"
     },
     {
@@ -1175,7 +1175,7 @@
       "label": "DAOs"
     },
     {
-      "slug": "dapp",
+      "slug": "decentralised-application",
       "label": "DApp"
     },
     {
@@ -1255,7 +1255,7 @@
       "label": "Device Power Consumption"
     },
     {
-      "slug": "dex",
+      "slug": "decentralised-exchange",
       "label": "DEX"
     },
     {
@@ -1487,7 +1487,7 @@
       "label": "Events"
     },
     {
-      "slug": "evm",
+      "slug": "ethereum-virtual-machine",
       "label": "EVM"
     },
     {
@@ -2159,10 +2159,6 @@
       "label": "L402 Micropayments"
     },
     {
-      "slug": "l402-protocol",
-      "label": "L402 Protocol"
-    },
-    {
       "slug": "labor-x",
       "label": "LaborX"
     },
@@ -2583,8 +2579,8 @@
       "label": "Mural"
     },
     {
-      "slug": "ne-rf",
-      "label": "NeRF"
+      "slug": "neural-radiance-field",
+      "label": "Neural Radiance Field"
     },
     {
       "slug": "ne-rf-capture",
@@ -3299,8 +3295,8 @@
       "label": "Secure Enclave"
     },
     {
-      "slug": "seg-wit",
-      "label": "SegWit"
+      "slug": "segregated-witness",
+      "label": "Segregated Witness"
     },
     {
       "slug": "segmented-dimming",
@@ -3713,10 +3709,6 @@
     {
       "slug": "transcription",
       "label": "Transcription"
-    },
-    {
-      "slug": "trusted-execution-environment",
-      "label": "Trusted Execution Environment"
     },
     {
       "slug": "trusted-setup",
@@ -4259,10 +4251,6 @@
       "label": "Delegated Proof of Stake"
     },
     {
-      "slug": "diffusion-models",
-      "label": "Diffusion Models"
-    },
-    {
       "slug": "digital-twin",
       "label": "Digital Twin"
     },
@@ -4373,10 +4361,6 @@
     {
       "slug": "level-of-detail",
       "label": "Level of Detail"
-    },
-    {
-      "slug": "lightning-network",
-      "label": "Lightning Network"
     },
     {
       "slug": "liquidity-pool",
@@ -4575,10 +4559,6 @@
       "label": "Spatial Computing"
     },
     {
-      "slug": "speech-recognition",
-      "label": "Speech Recognition"
-    },
-    {
       "slug": "stablecoin",
       "label": "Stablecoin"
     },
@@ -4627,7 +4607,7 @@
       "label": "Transaction Fee"
     },
     {
-      "slug": "transformer",
+      "slug": "transformer-architecture",
       "label": "Transformer"
     },
     {
@@ -4637,10 +4617,6 @@
     {
       "slug": "verifiable-credentials",
       "label": "Verifiable Credentials"
-    },
-    {
-      "slug": "video-conferencing",
-      "label": "Video Conferencing"
     },
     {
       "slug": "virtual-reality",
@@ -4667,7 +4643,7 @@
       "label": "Zero-Knowledge Proof"
     },
     {
-      "slug": "zk-snarks",
+      "slug": "zk-snark",
       "label": "zk-SNARKs"
     }
   ],
@@ -4676,5 +4652,157 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://universaar.uni-saarland.de/bitstream/20.500.11880/40432/1/feduc-08-1286594.pdf"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://patricklowenthal.com/publications/2010/2010--The-Evolution-and-Influence-of-Social-Presence-Theory-on-Online-Learning.pdf"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://socialmedialab.sites.stanford.edu/sites/g/files/sbiybj22976/files/media/file/walther-jc-how-do-communication.pdf"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13661728/"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.forasoft.com/learn/video-streaming/articles-streaming/webrtc-explained"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc8825.html"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc8835.txt"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.forasoft.com/learn/video-streaming/articles-streaming/webtransport-whip"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://www.3gpp.org/news-events/3gpp-news/sa1-6g-road"
+    },
+    {
+      "id": "10",
+      "rel": "standard",
+      "resource": "https://www.3gpp.org/specifications-technologies/releases/release-20"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2610.05694"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.meta.com/help/quest/2464765133873078/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.meta.com/blog/an-update-on-meta-for-work/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://bestinxr.com/post/best-xr-companies"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.uploadvr.com/apple-didnt-cancel-the-vision-headset-line-forever/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.macobserver.com/tips/is-apple-vision-pro-discontinued-in-2026-sales-updates"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://research.academyimmersive.org/immersive-ecosystem/3d-headworn/"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://bestinxr.com/post/microsoft-hololens"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.metaversewatcher.io/microsoft-teams-immersive-events-avatars-retire-april-2-2027-mesh-successor/"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://blog.richardvanhooijdonk.com/en/will-holographic-video-calls-soon-become-part-of-our-daily-lives/"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://vrarwiki.com/wiki/Codec_Avatars"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2003.08934"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/3592433"
+    },
+    {
+      "id": "24",
+      "rel": "standard",
+      "resource": "https://github.com/KhronosGroup/glTF/blob/main/extensions/2.0/Khronos/KHR_gaussian_splatting/README.md"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://www.khronos.org/news/press/gltf-gaussian-splatting-press-release"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://www.forasoft.com/learn/ai-for-video-engineering/articles-ai/real-time-multilingual-speech-translation-in-calls"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13186150/"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://link.springer.com/content/pdf/10.1007/s11701-025-03126-2.pdf"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/eu-ai-act-implementation-timeline"
+    }
+  ]
 }

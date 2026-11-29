@@ -9,7 +9,6 @@ maturity: emerging
 quality: 0
 is-a:
   - urn:ngm:class:software-engineering
-  - urn:ngm:class:software-engineering
 requires:
   - urn:ngm:class:software-engineering
 enables:

@@ -4,7 +4,7 @@ type: Class
 title: Computability Theory
 resource: urn:ngm:class:computability-theory
 domain: artificial-intelligence
-description: Computability theory, also known as recursion theory, is the branch of mathematical logic and theoretical computer science that studies which problems can be solved algorithmically in principle, independent of resource constraints. It defines models of computation such as the Turing machine, establishes the existence of undecidable problems like the halting problem, and characterises the limits of
+description: "Computability theory, also called recursion theory, is the branch of mathematical logic and theoretical computer science that determines which functions and decision problems can be solved by an effective procedure, whatever the time or memory required. It defines formal models of computation, proves that some well-posed problems have no algorithmic solution, and classifies unsolvable problems by "
 maturity: mature
 quality: 0.9
 is-a:
@@ -103,9 +103,9 @@ relatedTo:
   - urn:ngm:class:natural-language-processing
   - urn:ngm:class:deep-learning
   - urn:ngm:class:cellular-automata
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:47:38Z"}
 ---
 
 # Computability Theory
 
-Computability theory, also known as recursion theory, is the branch of mathematical logic and theoretical computer science that studies which problems can be solved algorithmically in principle, independent of resource constraints. It defines models of computation such as the Turing machine, establishes the existence of undecidable problems like the halting problem, and characterises the limits of effective procedures via the Church-Turing thesis. It contrasts with complexity theory, which asks how efficiently solvable problems can be solved.
+Computability theory, also called recursion theory, is the branch of mathematical logic and theoretical computer science that determines which functions and decision problems can be solved by an effective procedure, whatever the time or memory required. It defines formal models of computation, proves that some well-posed problems have no algorithmic solution, and classifies unsolvable problems by their degree of difficulty. It is distinct from complexity theory, which asks how efficiently solvable problems can be solved.

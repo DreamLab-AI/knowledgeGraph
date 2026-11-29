@@ -156,8 +156,8 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:application-programming-interface",
-        "label": "Application Programming Interface"
+        "id": "urn:ngm:class:api",
+        "label": "API"
       },
       {
         "id": "urn:ngm:class:digital-infrastructure",
@@ -386,6 +386,10 @@
     {
       "slug": "bitcoin-related-links",
       "label": "Bitcoin related links"
+    },
+    {
+      "slug": "labour-economics",
+      "label": "Labour Economics"
     }
   ],
   "reviewBinding": {

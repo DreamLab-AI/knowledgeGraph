@@ -26,7 +26,7 @@ bridgesTo:
   - urn:ngm:class:data-compression
   - urn:ngm:class:information-theory
 uses:
-  - urn:ngm:class:transformer
+  - urn:ngm:class:transformer-architecture
 supports:
   - urn:ngm:class:natural-language-processing
 partOf:

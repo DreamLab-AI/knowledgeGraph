@@ -22,7 +22,7 @@ supports:
   - urn:ngm:class:financial-stability
   - urn:ngm:class:risk-management
 standardizedBy:
-  - urn:ngm:class:fsb
+  - urn:ngm:class:financial-stability-board
   - urn:ngm:class:g20
 relatedTo:
   - urn:ngm:class:monetary-policy

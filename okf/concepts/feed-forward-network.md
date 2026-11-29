@@ -4,7 +4,7 @@ type: Class
 title: Feed Forward Network
 resource: urn:ngm:class:feed-forward-network
 domain: artificial-intelligence
-description: A feed-forward network (FFN) is a class of artificial neural network in which information propagates strictly in one direction — from input nodes through one or more hidden layers to output nodes — with no feedback cycles, recurrent connections, or lateral synapses between units at the same layer.
+description: A feed-forward network is an artificial [[Neural Network]] in which signals travel in one direction only, from input units through zero or more hidden layers to output units, with no cycles or recurrent connections. Each layer applies a learned linear map followed by a non-linear activation. Trained by [[Backpropagation]], feed-forward networks stand alone as multilayer perceptrons and form the po
 maturity: established
 quality: 0.52
 is-a:
@@ -46,7 +46,6 @@ implements:
   - urn:ngm:class:swi-glu
   - urn:ngm:class:mixture-of-experts
   - urn:ngm:class:residual-connection
-  - urn:ngm:class:multilayer-perceptron
   - urn:ngm:class:position-wise-ffn
 contrastsWith:
   - urn:ngm:class:recurrent-neural-network
@@ -58,14 +57,13 @@ uses:
   - urn:ngm:class:attention-mechanism
   - urn:ngm:class:dropout
   - urn:ngm:class:layer-normalisation
-  - urn:ngm:class:re-lu-activation
   - urn:ngm:class:gelu
 supports:
   - urn:ngm:class:computer-vision
   - urn:ngm:class:generative-ai
   - urn:ngm:class:natural-language-processing
   - urn:ngm:class:reinforcement-learning
-  - urn:ngm:class:speech-recognition
+  - urn:ngm:class:automatic-speech-recognition
 standardizedBy:
   - urn:ngm:class:iclr
   - urn:ngm:class:icml
@@ -74,14 +72,12 @@ standardizedBy:
 relatedTo:
   - urn:ngm:class:diffusion-model
   - urn:ngm:class:large-language-model
-  - urn:ngm:class:variational-autoencoders
-  - urn:ngm:class:autoencoder
-  - urn:ngm:class:transformer
-  - urn:ngm:class:large-language-model
   - urn:ngm:class:variational-autoencoder
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:autoencoder
+  - urn:ngm:class:transformer-architecture
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:45:00Z"}
 ---
 
 # Feed Forward Network
 
-A feed-forward network (FFN) is a class of artificial neural network in which information propagates strictly in one direction — from input nodes through one or more hidden layers to output nodes — with no feedback cycles, recurrent connections, or lateral synapses between units at the same layer.
+A feed-forward network is an artificial [[Neural Network]] in which signals travel in one direction only, from input units through zero or more hidden layers to output units, with no cycles or recurrent connections. Each layer applies a learned linear map followed by a non-linear activation. Trained by [[Backpropagation]], feed-forward networks stand alone as multilayer perceptrons and form the position-wise sub-layer inside every Transformer block.

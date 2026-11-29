@@ -33,8 +33,8 @@
         "label": "Spatial Mesh"
       },
       {
-        "id": "urn:ngm:class:spatial-anchors",
-        "label": "Spatial Anchors"
+        "id": "urn:ngm:class:spatial-anchor",
+        "label": "Spatial Anchor"
       }
     ],
     "enables": [
@@ -118,8 +118,8 @@
         "label": "Micro-OLED Display"
       },
       {
-        "id": "urn:ngm:class:spatial-audio-system",
-        "label": "Spatial Audio System"
+        "id": "urn:ngm:class:spatial-audio",
+        "label": "Spatial Audio"
       },
       {
         "id": "urn:ngm:class:tracking-system",
@@ -250,12 +250,12 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:ai-inference",
-        "label": "AI Inference"
-      },
-      {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
+      },
+      {
+        "id": "urn:ngm:class:inference",
+        "label": "Inference"
       },
       {
         "id": "urn:ngm:class:metaverse",
@@ -392,16 +392,16 @@
         "label": "Human Computer Interaction"
       },
       {
-        "id": "urn:ngm:class:sc-display-and-rendering",
-        "label": "Display and Rendering"
-      },
-      {
         "id": "urn:ngm:class:wearable-computing",
         "label": "Wearable Computing"
       },
       {
         "id": "urn:ngm:class:positioning-navigation-and-timing",
         "label": "Positioning Navigation and Timing"
+      },
+      {
+        "id": "urn:ngm:class:affective-computing",
+        "label": "Affective Computing"
       }
     ]
   },

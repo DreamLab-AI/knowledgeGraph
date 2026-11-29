@@ -13,7 +13,6 @@ hasPart:
   - urn:ngm:class:dai
   - urn:ngm:class:peg-stability-module
   - urn:ngm:class:mkr-token
-  - urn:ngm:class:dai
   - urn:ngm:class:subdao
 requires:
   - urn:ngm:class:over-collateralisation
@@ -21,7 +20,7 @@ requires:
   - urn:ngm:class:on-chain-governance
 enables:
   - urn:ngm:class:stablecoin
-  - urn:ngm:class:decentralized-finance-de-fi
+  - urn:ngm:class:decentralised-finance
   - urn:ngm:class:real-world-asset-tokenisation
   - urn:ngm:class:algorithmic-stablecoin
 contrastsWith:

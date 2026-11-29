@@ -13,13 +13,11 @@ is-a:
 requires:
   - urn:ngm:class:digital-wallet
   - urn:ngm:class:blockchain-infrastructure
-  - urn:ngm:class:smart-contracts
-  - urn:ngm:class:digital-wallets
+  - urn:ngm:class:smart-contract
 enables:
   - urn:ngm:class:nft-trading
   - urn:ngm:class:virtual-asset-trading
   - urn:ngm:class:creator-economy
-  - urn:ngm:class:virtual-asset-trading
 bridgesTo:
   - urn:ngm:class:blockchain
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}

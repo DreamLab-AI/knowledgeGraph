@@ -4,18 +4,18 @@
   "slug": "instruction-following-conversational-ai-system",
   "public": true,
   "classIri": "urn:ngm:class:instruction-following-conversational-ai-system",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "An instruction-following conversational AI system is a natural language processing architecture trained to interpret, decompose, and execute open-ended user directives within a multi-turn dialogue context, producing contextually coherent and task-appropriate responses. Such systems combine large-scale pre-training on diverse corpora with alignment techniques \u2014 notably reinforcement learning from human feedback (RLHF) and instruction fine-tuning \u2014 to bridge the gap between raw language modelling capability and safe, helpful behaviour. They are distinguished from earlier rule-based chatbots by their generalisation across task types (summarisation, coding, question-answering, reasoning) without requiring task-specific engineering. Representative instances include OpenAI's ChatGPT, Google's Gemini, and Anthropic's Claude.",
+  "definition": "An instruction-following conversational AI system is a language-model-based assistant that interprets open-ended natural-language directives across multi-turn dialogue and carries them out, whether the task is summarising, coding, answering questions or operating tools. It is built by pretraining a large language model and then aligning it with instruction tuning and preference-based training, so that one general model replaces task-specific engineering. ChatGPT, Gemini and Claude are the best-known examples.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:conversational-ai",
@@ -47,7 +47,7 @@
         "label": "Agentic Workflow"
       },
       {
-        "id": "urn:ngm:class:ai-agents",
+        "id": "urn:ngm:class:ai-agent",
         "label": "AI Agents"
       },
       {
@@ -78,14 +78,6 @@
       {
         "id": "urn:ngm:class:dialogue-system",
         "label": "Retrieval-Based Dialogue System"
-      },
-      {
-        "id": "urn:ngm:class:chatbot",
-        "label": "Rule-Based Chatbot"
-      },
-      {
-        "id": "urn:ngm:class:dialogue-system",
-        "label": "Retrieval-Based Dialogue System"
       }
     ],
     "bridgesTo": [
@@ -96,16 +88,12 @@
       {
         "id": "urn:ngm:class:human-computer-interaction",
         "label": "Human Computer Interaction"
-      },
-      {
-        "id": "urn:ngm:class:eu-ai-act",
-        "label": "EU AI Act"
       }
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
         "id": "urn:ngm:class:large-language-model",
@@ -177,10 +165,6 @@
       {
         "id": "urn:ngm:class:anthropic-claude",
         "label": "Anthropic Claude"
-      },
-      {
-        "id": "urn:ngm:class:hallucination",
-        "label": "Hallucination in Language Models"
       }
     ]
   },
@@ -209,12 +193,12 @@
   "inheritedRelations": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:chatbot",
-        "label": "Chatbot"
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       },
       {
-        "id": "urn:ngm:class:chatbots",
-        "label": "Chatbots"
+        "id": "urn:ngm:class:chatbot",
+        "label": "Chatbot"
       },
       {
         "id": "urn:ngm:class:context-management",
@@ -413,8 +397,8 @@
         "label": "Augmented Reality"
       },
       {
-        "id": "urn:ngm:class:knowledge-graphs",
-        "label": "Knowledge Graphs"
+        "id": "urn:ngm:class:knowledge-graph",
+        "label": "Knowledge Graph"
       }
     ],
     "uses": [
@@ -439,16 +423,16 @@
         "label": "Speech Processing"
       },
       {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
-      },
-      {
         "id": "urn:ngm:class:text-to-speech",
         "label": "Text-to-Speech"
       },
       {
-        "id": "urn:ngm:class:transformer-architecture",
-        "label": "Transformer Architecture"
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning",
+        "label": "Machine Learning"
       }
     ],
     "supports": [
@@ -536,5 +520,117 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2109.01652"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1706.03741"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2203.02155"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1707.06347"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2404.13208"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://openai.com/index/chatgpt/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.reuters.com/technology/chatgpt-sets-record-fastest-growing-user-base-analyst-note-2023-02-01/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2212.08073"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2305.18290"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2411.15124"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2501.12948"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2311.07911"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://proceedings.neurips.cc/paper_files/paper/2025/file/46499a0622ecf568b72d17b61e45dbd5-Paper-Datasets_and_Benchmarks_Track.pdf"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2505.16944"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arize.com/blog/llm-instruction-following-benchmark-2026/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation"
+    },
+    {
+      "id": "17",
+      "rel": "standard",
+      "resource": "https://a2a-protocol.org/v1.0.0/announcing-1.0/"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://a2a-protocol.org/latest/blog/2026/08/27/a-new-chapter-for-a2a-joining-the-agentic-ai-foundation/"
+    },
+    {
+      "id": "19",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "20",
+      "rel": "standard",
+      "resource": "https://www.europarl.europa.eu/legislative-train/spotlight-Simplification%202024-2029/file-digital-omnibus-on-ai"
+    },
+    {
+      "id": "21",
+      "rel": "standard",
+      "resource": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2310.13548"
+    }
+  ]
 }

@@ -4,7 +4,7 @@ type: Class
 title: Bounding Box Regression
 resource: urn:ngm:class:bounding-box-regression
 domain: machine-learning
-description: Bounding Box Regression is the supervised learning task within object detection of predicting the precise coordinates of axis-aligned rectangular boxes that tightly enclose detected objects. A model outputs four continuous values — typically centre x, centre y, width, and height relative to an anchor — and is trained using smooth-L1 or IoU-based loss functions that penalise deviation from ground-t
+description: "Bounding box regression is the part of [[Object Detection]] that predicts the coordinates of an axis-aligned rectangle enclosing an object. A network outputs four continuous values, such as centre position, width and height or the distances to the four box edges, usually as offsets from a reference anchor, proposal or query. It is trained with a regression loss against ground-truth boxes, and the "
 maturity: established
 quality: 0.62
 is-a:
@@ -18,7 +18,6 @@ hasPart:
   - urn:ngm:class:feature-pyramid-network
   - urn:ngm:class:anchor-box
   - urn:ngm:class:iou-loss
-  - urn:ngm:class:risk-intensity-heatmap-regression
   - urn:ngm:class:roi-pooling
   - urn:ngm:class:giou-loss
   - urn:ngm:class:ciou-loss
@@ -58,7 +57,6 @@ contrastsWith:
   - urn:ngm:class:regression-testing
   - urn:ngm:class:risk-intensity-heatmap-regression
   - urn:ngm:class:semantic-segmentation
-  - urn:ngm:class:risk-intensity-heatmap-regression
   - urn:ngm:class:image-classification
   - urn:ngm:class:panoptic-segmentation
 uses:
@@ -71,7 +69,7 @@ uses:
   - urn:ngm:class:attention-mechanism
   - urn:ngm:class:bipartite-matching
 supports:
-  - urn:ngm:class:real-time-ai-inference
+  - urn:ngm:class:real-time-inference
   - urn:ngm:class:real-time-ai
   - urn:ngm:class:augmented-reality
   - urn:ngm:class:medical-image-analysis
@@ -100,9 +98,9 @@ relatedTo:
   - urn:ngm:class:retinanet
   - urn:ngm:class:fcos
   - urn:ngm:class:centernet
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:59:51Z"}
 ---
 
 # Bounding Box Regression
 
-Bounding Box Regression is the supervised learning task within object detection of predicting the precise coordinates of axis-aligned rectangular boxes that tightly enclose detected objects. A model outputs four continuous values — typically centre x, centre y, width, and height relative to an anchor — and is trained using smooth-L1 or IoU-based loss functions that penalise deviation from ground-truth boxes. It is jointly trained with an object classification head and combined with [[Non Maximum Suppression]] to produce the final detections. Accurate regression is critical for downstream tasks such as instance segmentation and 3-D pose estimation that consume the predicted boxes.
+Bounding box regression is the part of [[Object Detection]] that predicts the coordinates of an axis-aligned rectangle enclosing an object. A network outputs four continuous values, such as centre position, width and height or the distances to the four box edges, usually as offsets from a reference anchor, proposal or query. It is trained with a regression loss against ground-truth boxes, and the result is scored by intersection over union.

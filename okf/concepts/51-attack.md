@@ -4,7 +4,7 @@ type: Class
 title: 51 Percent Attack
 resource: urn:ngm:class:51-attack
 domain: blockchain
-description: "A 51% Attack is a consensus-layer attack on a Proof-of-Work blockchain in which a single entity or coalition controls more than half of the network's hash rate, enabling double-spending, transaction censorship, and chain reorganisation. The attack exploits the longest-chain rule: the attacker mines a private fork containing fraudulent transactions and, once it exceeds the honest chain in cumulativ"
+description: "A 51 percent attack, also called a majority attack, is an attack on a proof-of-work blockchain in which one miner or coalition controls more than half of the network's hash rate. With that majority the attacker can out-mine the honest network, build a longer private chain and publish it to replace recent blocks. This allows double-spending and censorship of transactions, but not theft of coins or "
 maturity: emerging
 quality: 0.72
 is-a:
@@ -37,9 +37,9 @@ relatedTo:
   - urn:ngm:class:finality
   - urn:ngm:class:transaction
   - urn:ngm:class:ethereum-smart-contract-platform-classic
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T22:00:00Z"}
 ---
 
 # 51 Percent Attack
 
-A 51% Attack is a consensus-layer attack on a Proof-of-Work blockchain in which a single entity or coalition controls more than half of the network's hash rate, enabling double-spending, transaction censorship, and chain reorganisation. The attack exploits the longest-chain rule: the attacker mines a private fork containing fraudulent transactions and, once it exceeds the honest chain in cumulative work, broadcasts it to override confirmed history.
+A 51 percent attack, also called a majority attack, is an attack on a proof-of-work blockchain in which one miner or coalition controls more than half of the network's hash rate. With that majority the attacker can out-mine the honest network, build a longer private chain and publish it to replace recent blocks. This allows double-spending and censorship of transactions, but not theft of coins or changes to protocol rules.

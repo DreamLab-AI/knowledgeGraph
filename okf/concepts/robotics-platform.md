@@ -4,7 +4,7 @@ type: Class
 title: Robotics Platform
 resource: urn:ngm:class:robotics-platform
 domain: robotics
-description: RoboticsPlatform is an integrated hardware–software–middleware ecosystem providing standardised communication layers, hardware abstraction, simulation environments, motion-planning stacks, real-time control loops, and cloud-edge orchestration that collectively reduce engineering effort for robot ...
+description: A robotics platform is the reusable software and hardware foundation on which robots are programmed, simulated, validated, deployed and operated. It combines a real-time execution layer, middleware, a hardware abstraction layer, perception, motion planning, navigation, simulation and fleet tooling behind standard interfaces, so that applications written once can run on different robots. The best-k
 maturity: established
 quality: 0.52
 is-a:
@@ -26,8 +26,9 @@ hasPart:
   - urn:ngm:class:robot-operating-system
   - urn:ngm:class:sensor-fusion
   - urn:ngm:class:gripper-control
+  - urn:ngm:class:real-time-control-loop
 requires:
-  - urn:ngm:class:dds
+  - urn:ngm:class:data-distribution-service
   - urn:ngm:class:ethernet
   - urn:ngm:class:gpu-compute
   - urn:ngm:class:inertial-measurement-unit
@@ -37,7 +38,7 @@ requires:
   - urn:ngm:class:lidar
 enables:
   - urn:ngm:class:fleet-management
-  - urn:ngm:class:robot-manipulation
+  - urn:ngm:class:manipulation
   - urn:ngm:class:sim-to-real-transfer
   - urn:ngm:class:autonomous-navigation
   - urn:ngm:class:digital-twin
@@ -53,6 +54,7 @@ dependsOn:
   - urn:ngm:class:omniverse-usd
   - urn:ngm:class:pcl
   - urn:ngm:class:eigen-layer
+  - urn:ngm:class:physics-engine
 implements:
   - urn:ngm:class:behaviour-tree
   - urn:ngm:class:micro-ros
@@ -63,7 +65,8 @@ implements:
   - urn:ngm:class:urdf
   - urn:ngm:class:imitation-learning
   - urn:ngm:class:reinforcement-learning
-  - urn:ngm:class:slam
+  - urn:ngm:class:simultaneous-localisation-and-mapping
+  - urn:ngm:class:slam-toolbox
 contrastsWith:
   - urn:ngm:class:proprietary-robot-controller
   - urn:ngm:class:plc
@@ -83,8 +86,6 @@ uses:
   - urn:ngm:class:rust-systems-programming-language
   - urn:ngm:class:c
   - urn:ngm:class:pcl
-  - urn:ngm:class:eigen-layer
-  - urn:ngm:class:openai-research-organisation
 supports:
   - urn:ngm:class:agricultural-robotics
   - urn:ngm:class:assistive-robotics
@@ -92,16 +93,14 @@ supports:
   - urn:ngm:class:space-robotics
   - urn:ngm:class:surgical-robotics
   - urn:ngm:class:warehouse-robotics
-  - urn:ngm:class:industrial-automation
   - urn:ngm:class:field-robotics
 standardizedBy:
   - urn:ngm:class:iec-61508
   - urn:ngm:class:ieee-1872
   - urn:ngm:class:iso-10218
   - urn:ngm:class:iso-9283
-  - urn:ngm:class:dds
+  - urn:ngm:class:data-distribution-service
   - urn:ngm:class:ros-rep
-  - urn:ngm:class:dds
   - urn:ngm:class:vda-5050
 relatedTo:
   - urn:ngm:class:5-g
@@ -112,9 +111,9 @@ relatedTo:
   - urn:ngm:class:edge-computing
   - urn:ngm:class:machine-learning
   - urn:ngm:class:autonomous-vehicle
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:23:26Z"}
 ---
 
 # Robotics Platform
 
-RoboticsPlatform is an integrated hardware–software–middleware ecosystem providing standardised communication layers, hardware abstraction, simulation environments, motion-planning stacks, real-time control loops, and cloud-edge orchestration that collectively reduce engineering effort for robot ...
+A robotics platform is the reusable software and hardware foundation on which robots are programmed, simulated, validated, deployed and operated. It combines a real-time execution layer, middleware, a hardware abstraction layer, perception, motion planning, navigation, simulation and fleet tooling behind standard interfaces, so that applications written once can run on different robots. The best-known open example is the Robot Operating System 2 ecosystem; commercial vendors add proprietary SDKs and GPU-accelerated toolchains.

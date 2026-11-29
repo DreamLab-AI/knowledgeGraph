@@ -25,7 +25,6 @@ dependsOn:
   - urn:ngm:class:compute-budget
 contrastsWith:
   - urn:ngm:class:emergent-capabilities
-  - urn:ngm:class:emergent-capabilities
   - urn:ngm:class:diminishing-returns
 bridgesTo:
   - urn:ngm:class:ai-safety
@@ -37,7 +36,6 @@ uses:
 supports:
   - urn:ngm:class:foundation-model
   - urn:ngm:class:neural-architecture-search
-  - urn:ngm:class:foundation-model
   - urn:ngm:class:ai-infrastructure-planning
 relatedTo:
   - urn:ngm:class:model-compression

@@ -4,18 +4,18 @@ type: Class
 title: Identity Provider
 resource: urn:ngm:class:identity-provider
 domain: infrastructure
-description: An Identity Provider (IdP) is a specialised security system that authenticates principals — humans, service accounts, devices, and workloads — and issues cryptographically signed tokens or assertions that downstream service providers accept as proof of identity and authorised attributes, oper...
+description: An identity provider (IdP) is a system entity that creates, maintains and manages identity information for principals, and authenticates them on behalf of relying applications within a federation or distributed network. Applications outsource the sign-in step to the IdP, which vouches for the user by issuing assertions or tokens (for example SAML assertions or OpenID Connect ID tokens), and so ena
 maturity: established
 quality: 0.52
 is-a:
   - urn:ngm:class:infra-security-and-identity
   - urn:ngm:class:security-infrastructure
-  - urn:ngm:class:identity-management-system
-  - urn:ngm:class:access-control-system
+  - urn:ngm:class:identity-management
+  - urn:ngm:class:access-control
   - urn:ngm:class:authentication-service
   - urn:ngm:class:trust-service
 hasPart:
-  - urn:ngm:class:audit-log
+  - urn:ngm:class:audit-logging
   - urn:ngm:class:credential-store
   - urn:ngm:class:session-manager
   - urn:ngm:class:user-directory
@@ -24,12 +24,18 @@ hasPart:
   - urn:ngm:class:mfa-module
   - urn:ngm:class:federation-gateway
   - urn:ngm:class:risk-engine
+  - urn:ngm:class:policy-engine
+  - urn:ngm:class:authentication-server
+  - urn:ngm:class:token-issuer
 requires:
   - urn:ngm:class:directory-service
   - urn:ngm:class:hardware-security-module
   - urn:ngm:class:network-security
   - urn:ngm:class:cryptographic-key-management
   - urn:ngm:class:public-key-infrastructure
+  - urn:ngm:class:authentication-protocol
+  - urn:ngm:class:cryptographic-key-store
+  - urn:ngm:class:user-database
 enables:
   - urn:ngm:class:continuous-authentication
   - urn:ngm:class:authorisation
@@ -39,14 +45,18 @@ enables:
   - urn:ngm:class:privileged-access-management
   - urn:ngm:class:single-sign-on
   - urn:ngm:class:zero-trust-architecture
-  - urn:ngm:class:authorisation
-  - urn:ngm:class:identity-and-access-management
+  - urn:ngm:class:multi-factor-authentication
+  - urn:ngm:class:user-provisioning
+  - urn:ngm:class:access-control
+  - urn:ngm:class:identity-federation
 dependsOn:
   - urn:ngm:class:digital-certificate
   - urn:ngm:class:cryptographic-hash-function
   - urn:ngm:class:json-data-interchange-format-web-token
   - urn:ngm:class:transport-layer-security
   - urn:ngm:class:directory-service
+  - urn:ngm:class:pki-infrastructure
+  - urn:ngm:class:credential-schema
 implements:
   - urn:ngm:class:fido2
   - urn:ngm:class:kerberos
@@ -57,7 +67,7 @@ implements:
   - urn:ngm:class:scim
   - urn:ngm:class:web-authn
 contrastsWith:
-  - urn:ngm:class:decentralized-identity-did
+  - urn:ngm:class:decentralised-identity
   - urn:ngm:class:self-sovereign-identity
   - urn:ngm:class:distributed-authentication-architecture
 uses:
@@ -81,17 +91,21 @@ standardizedBy:
   - urn:ngm:class:oasis
   - urn:ngm:class:open-id-foundation
   - urn:ngm:class:world-wide-web-consortium
+partOf:
+  - urn:ngm:class:federated-identity
+  - urn:ngm:class:identity-management
+  - urn:ngm:class:federation-infrastructure
 relatedTo:
   - urn:ngm:class:aml-kyc-compliance
   - urn:ngm:class:cross-platform-identity
   - urn:ngm:class:digital-identity
   - urn:ngm:class:digital-identity-framework
   - urn:ngm:class:identity-federation
-  - urn:ngm:class:identity-management
   - urn:ngm:class:identity-verification
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:relying-party
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Identity Provider
 
-An Identity Provider (IdP) is a specialised security system that authenticates principals — humans, service accounts, devices, and workloads — and issues cryptographically signed tokens or assertions that downstream service providers accept as proof of identity and authorised attributes, oper...
+An identity provider (IdP) is a system entity that creates, maintains and manages identity information for principals, and authenticates them on behalf of relying applications within a federation or distributed network. Applications outsource the sign-in step to the IdP, which vouches for the user by issuing assertions or tokens (for example SAML assertions or OpenID Connect ID tokens), and so enables single sign-on across the applications that trust it.

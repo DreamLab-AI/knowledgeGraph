@@ -4,7 +4,7 @@
   "slug": "journey-mapping",
   "public": true,
   "classIri": "urn:ngm:class:journey-mapping",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
@@ -463,10 +463,6 @@
         "label": "CRM"
       },
       {
-        "id": "urn:ngm:class:customer-experience-management",
-        "label": "Customer Experience Management"
-      },
-      {
         "id": "urn:ngm:class:customer-rewards",
         "label": "Customer Rewards"
       },
@@ -489,6 +485,10 @@
       {
         "id": "urn:ngm:class:service-design",
         "label": "Service Design"
+      },
+      {
+        "id": "urn:ngm:class:customer-lifetime-value",
+        "label": "Customer Lifetime Value"
       }
     ]
   },

@@ -4,18 +4,18 @@
   "slug": "dynamic-pricing",
   "public": true,
   "classIri": "urn:ngm:class:dynamic-pricing",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Dynamic Pricing is a strategy in which the price of a good or service is adjusted in real time based on demand, supply, competitor prices, inventory, and customer signals. It is typically driven by machine-learning models that forecast willingness to pay and optimise revenue or other objectives. Common in e-commerce, ride-hailing, travel, and logistics, it relies on continuous data feeds and automated decisioning.",
+  "definition": "Dynamic pricing is the practice of changing the price of a good or service over time, often automatically, in response to demand, remaining supply, competitors' prices, time to use and, in some systems, information about the buyer. It treats pricing as a repeated decision problem rather than a fixed list, and it is built on demand forecasting, optimisation and, increasingly, machine learning. It is routine in aviation, hospitality, ride-hailing, retail and electricity retailing, and is now a focus of consumer and competition regulation.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-application",
@@ -108,8 +108,8 @@
         "label": "Capacity Utilisation"
       },
       {
-        "id": "urn:ngm:class:personalised-experiences",
-        "label": "Personalised Experiences"
+        "id": "urn:ngm:class:personalized-experiences",
+        "label": "Personalized Experiences"
       },
       {
         "id": "urn:ngm:class:supply-chain-planning",
@@ -591,8 +591,8 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -659,5 +659,117 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1007/b139000"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1287/mnsc.40.8.999"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/j.sorms.2015.03.001"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1007/BF00992698"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1287/mnsc.2020.3922"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.uber.com/us/en/marketplace/pricing/surge-pricing/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.uber.com/us/en/marketplace/pricing/upfront-pricing/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.energy-review.co.uk/tariffs/octopus/agile?region=north-west"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://www.fca.org.uk/publication/policy/ps21-5.pdf"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/cma-cases/ticketmaster-consumer-protection-case"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/news/cma-secures-changes-from-ticketmaster-following-oasis-tickets-investigation"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://assets.publishing.service.gov.uk/media/691b9bd821ef5aaa6543ee6f/Unfair_commercial_practices_CMA207_18_Nov_2025__2_.pdf"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/news/cma-launches-major-consumer-protection-drive-focused-on-online-pricing-practices"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.aeaweb.org/articles?id=10.1257/aer.20190623"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://brodies.com/insights/competition-and-antitrust/cma-launches-investigation-into-suspected-competition-law-breaches-in-the-hotels-sector/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.wfw.com/articles/uk-cma-investigation-into-collusion-by-hotel-chains/"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.shoosmiths.com/perspectives/stories/articles/algorithmic-collusion-cma-investigation-lessons-from-us-settlements"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.justice.gov/opa/pr/justice-department-requires-realpage-end-sharing-competitively-sensitive-information-and"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.justice.gov/opa/pr/justice-department-reaches-proposed-consent-decree-pinnacle-one-americas-largest-landlords"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://news.bloomberglaw.com/ip-law/ny-algorithmic-pricing-law-decision-provides-map-for-compliance"
+    },
+    {
+      "id": "21",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://www.europarl.europa.eu/legislative-train/spotlight-Simplification%202024-2029/file-digital-omnibus-on-ai"
+    }
+  ]
 }

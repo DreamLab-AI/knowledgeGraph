@@ -4,14 +4,14 @@ type: Class
 title: Reliability
 resource: urn:ngm:class:reliability
 domain: infrastructure
-description: The degree to which an AI system performs its intended function consistently and accurately over time and across repeated operations, producing predictable and dependable results under specified conditions.
+description: Reliability is the degree to which a system, including an artificial intelligence system, performs its intended function consistently and correctly over time and across repeated operations under stated conditions. It is a quality attribute in software and systems engineering standards and one of the characteristics of trustworthy AI. It is distinct from robustness, which concerns behaviour under c
 maturity: draft
 quality: 0.68
 is-a:
   - urn:ngm:class:sc-content-and-assets
 requires:
   - urn:ngm:class:monitoring
-  - urn:ngm:class:testing
+  - urn:ngm:class:software-testing
   - urn:ngm:class:fault-tolerance
   - urn:ngm:class:redundancy
   - urn:ngm:class:validation-ai-0095
@@ -38,9 +38,9 @@ relatedTo:
   - urn:ngm:class:quality-assurance
   - urn:ngm:class:uncertainty-quantification
   - urn:ngm:class:observability
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:30:00Z"}
 ---
 
 # Reliability
 
-The degree to which an AI system performs its intended function consistently and accurately over time and across repeated operations, producing predictable and dependable results under specified conditions.
+Reliability is the degree to which a system, including an artificial intelligence system, performs its intended function consistently and correctly over time and across repeated operations under stated conditions. It is a quality attribute in software and systems engineering standards and one of the characteristics of trustworthy AI. It is distinct from robustness, which concerns behaviour under changed conditions, and from validity, which concerns whether results are correct rather than repeatable.

@@ -11,8 +11,8 @@ is-a:
   - urn:ngm:class:ai-infrastructure
 hasPart:
   - urn:ngm:class:io-t-sensor-network
-  - urn:ngm:class:io-t-sensors
-  - urn:ngm:class:edge-ai-system
+  - urn:ngm:class:iot-sensor
+  - urn:ngm:class:edge-ai
 requires:
   - urn:ngm:class:internet-of-things
   - urn:ngm:class:embedded-system

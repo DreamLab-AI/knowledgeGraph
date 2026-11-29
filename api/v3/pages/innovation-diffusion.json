@@ -115,16 +115,12 @@
         "label": "Infrastructure"
       },
       {
+        "id": "urn:ngm:class:model-training",
+        "label": "Model Training"
+      },
+      {
         "id": "urn:ngm:class:stakeholder",
         "label": "Stakeholder Buy-In"
-      },
-      {
-        "id": "urn:ngm:class:technology-infrastructure",
-        "label": "Technology Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:training",
-        "label": "Training"
       },
       {
         "id": "urn:ngm:class:communication-protocol",
@@ -211,8 +207,8 @@
         "label": "Decentralised Autonomous Organisation"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:spatial-computing",
@@ -225,7 +221,7 @@
         "label": "Decentralised Identifier"
       },
       {
-        "id": "urn:ngm:class:conflict-free-replicated-data-type",
+        "id": "urn:ngm:class:crdt",
         "label": "Conflict-Free Replicated Data Type"
       },
       {
@@ -318,12 +314,16 @@
       "label": "Agent-Based Modelling"
     },
     {
-      "slug": "agent-based-models",
-      "label": "Agent-Based Models"
+      "slug": "social-simulation",
+      "label": "Social Simulation"
     },
     {
       "slug": "technology-adoption",
       "label": "Technology Adoption"
+    },
+    {
+      "slug": "technology-policy",
+      "label": "Technology Policy"
     }
   ],
   "reviewBinding": {

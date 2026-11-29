@@ -10,19 +10,19 @@ quality: 0.72
 is-a:
   - urn:ngm:class:computer-hardware
 hasPart:
-  - urn:ngm:class:graphics-processing-unit
+  - urn:ngm:class:gpu
   - urn:ngm:class:tensor-processing-unit
   - urn:ngm:class:neural-processing-unit
-  - urn:ngm:class:field-programmable-gate-array
+  - urn:ngm:class:fpga
   - urn:ngm:class:high-bandwidth-memory
 requires:
-  - urn:ngm:class:semiconductor-fabrication
+  - urn:ngm:class:semiconductor-manufacturing
   - urn:ngm:class:cooling-system
 enables:
   - urn:ngm:class:large-language-model
   - urn:ngm:class:deep-learning
   - urn:ngm:class:neural-network-training
-  - urn:ngm:class:ai-inference
+  - urn:ngm:class:inference
   - urn:ngm:class:autonomous-robot
 dependsOn:
   - urn:ngm:class:supply-chain

@@ -26,7 +26,7 @@ bridgesTo:
   - urn:ngm:class:spatial-computing
 uses:
   - urn:ngm:class:computer-vision
-  - urn:ngm:class:slam
+  - urn:ngm:class:simultaneous-localisation-and-mapping
 supports:
   - urn:ngm:class:spatial-mapping
 partOf:

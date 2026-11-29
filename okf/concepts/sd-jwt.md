@@ -22,7 +22,7 @@ implements:
   - urn:ngm:class:oauth-working-group-specification
 contrastsWith:
   - urn:ngm:class:zero-knowledge-proof
-  - urn:ngm:class:bbs-signatures
+  - urn:ngm:class:bbs-signature
   - urn:ngm:class:iso-mdoc
 bridgesTo:
   - urn:ngm:class:digital-identity-governance
@@ -39,7 +39,7 @@ supports:
   - urn:ngm:class:open-id4-vp
 relatedTo:
   - urn:ngm:class:credential-format-standard
-  - urn:ngm:class:w-3-c-verifiable-credentials-2-0
+  - urn:ngm:class:w-3-c-verifiable-credentials-data-model
   - urn:ngm:class:decentralised-identifier
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---

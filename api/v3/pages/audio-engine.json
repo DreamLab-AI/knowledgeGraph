@@ -48,8 +48,8 @@
     "bridgesTo": [],
     "uses": [
       {
-        "id": "urn:ngm:class:audio-signal-processing",
-        "label": "Audio Signal Processing"
+        "id": "urn:ngm:class:audio-processing",
+        "label": "Audio Processing"
       },
       {
         "id": "urn:ngm:class:digital-signal-processing",
@@ -167,8 +167,8 @@
         "label": "Augmented Reality"
       },
       {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       },
       {
         "id": "urn:ngm:class:telecollaboration",
@@ -353,8 +353,8 @@
       "label": "Audio Parameters"
     },
     {
-      "slug": "audio-signal-processing",
-      "label": "Audio Signal Processing"
+      "slug": "audio-processing",
+      "label": "Audio Processing"
     },
     {
       "slug": "game-engine",

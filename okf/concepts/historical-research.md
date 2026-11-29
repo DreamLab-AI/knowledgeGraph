@@ -8,7 +8,7 @@ description: Historical research is the systematic investigation of past events,
 maturity: established
 quality: 0.72
 is-a:
-  - urn:ngm:class:educational-technology
+  - urn:ngm:class:education-technology
 relatedTo:
   - urn:ngm:class:digital-archive
   - urn:ngm:class:archaeological-site-reconstruction

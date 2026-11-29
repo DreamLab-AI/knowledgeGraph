@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Research University
 resource: urn:ngm:class:research-university
-domain: ai
+domain: artificial-intelligence
 description: A research university is a higher-education institution whose mission combines teaching with the production of original scholarship, conducting basic and applied research across disciplines and training postgraduate researchers. Such universities operate laboratories, secure competitive grant funding, publish peer-reviewed scholarship, and frequently anchor regional innovation ecosystems through t
 maturity: mature
 quality: 0.62
@@ -23,13 +23,12 @@ dependsOn:
   - urn:ngm:class:peer-review
 bridgesTo:
   - urn:ngm:class:technology-transfer
-  - urn:ngm:class:innovation-ecosystem
+  - urn:ngm:class:innovation-ecosystems
 supports:
-  - urn:ngm:class:innovation-ecosystem
+  - urn:ngm:class:innovation-ecosystems
   - urn:ngm:class:scientific-publication
 relatedTo:
   - urn:ngm:class:artificial-intelligence
-  - urn:ngm:class:research-institution
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

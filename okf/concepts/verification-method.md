@@ -27,7 +27,6 @@ uses:
   - urn:ngm:class:cryptographic-proof
 supports:
   - urn:ngm:class:verifiable-credentials
-  - urn:ngm:class:verifiable-credentials
 standardizedBy:
   - urn:ngm:class:decentralised-identifier
 partOf:

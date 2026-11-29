@@ -8,17 +8,17 @@ description: The general problem of getting distributed processes to agree on a 
 maturity: established
 quality: 0.72
 is-a:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
 hasPart:
   - urn:ngm:class:leader-election
   - urn:ngm:class:voting-round
 requires:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:fault-tolerance
   - urn:ngm:class:quorum
   - urn:ngm:class:message-passing
 enables:
-  - urn:ngm:class:consensus-mechanisms
+  - urn:ngm:class:consensus-mechanism
   - urn:ngm:class:distributed-ledger
   - urn:ngm:class:state-machine-replication
   - urn:ngm:class:atomic-broadcast

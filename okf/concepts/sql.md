@@ -8,7 +8,7 @@ description: "SQL (Structured Query Language) is a declarative, domain-specific 
 maturity: mature
 quality: 0.62
 is-a:
-  - urn:ngm:class:database-system
+  - urn:ngm:class:database
 hasPart:
   - urn:ngm:class:data-definition-language
   - urn:ngm:class:data-manipulation-language
@@ -28,14 +28,13 @@ bridgesTo:
   - urn:ngm:class:object-relational-mapping
 uses:
   - urn:ngm:class:indexing
-  - urn:ngm:class:acid-transactions
+  - urn:ngm:class:acid-properties
 supports:
   - urn:ngm:class:business-intelligence
   - urn:ngm:class:data-warehouse
 standardizedBy:
   - urn:ngm:class:iso-iec-9075
   - urn:ngm:class:ansi
-  - urn:ngm:class:iso-iec-9075
 partOf:
   - urn:ngm:class:relational-database
 relatedTo:

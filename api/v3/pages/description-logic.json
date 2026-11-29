@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A family of formal knowledge representation languages used to describe concepts, roles, and individuals with well-defined model-theoretic semantics, providing decidable fragments of first-order logic tailored to structured knowledge representation and automated reasoning.",
+  "definition": "Description logics are a family of formal languages for representing structured knowledge as concepts (classes), roles (binary relations) and individuals. Most are decidable fragments of first-order logic with model-theoretic semantics, and each trades expressive power against the cost of automated reasoning. They provide the logical foundation of the W3C OWL ontology languages and underpin classification, consistency checking and query answering in large biomedical and enterprise ontologies.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-research-area",
@@ -86,10 +86,6 @@
       {
         "id": "urn:ngm:class:role-hierarchy",
         "label": "Role Hierarchy"
-      },
-      {
-        "id": "urn:ngm:class:concrete-domain",
-        "label": "Concrete Domain"
       },
       {
         "id": "urn:ngm:class:alc",
@@ -408,10 +404,6 @@
       {
         "id": "urn:ngm:class:linked-data",
         "label": "Linked Data"
-      },
-      {
-        "id": "urn:ngm:class:modal-logic",
-        "label": "Modal Logic"
       },
       {
         "id": "urn:ngm:class:computational-complexity-theory",
@@ -799,5 +791,87 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/owl2-overview/"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/owl2-profiles/"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "http://www.cs.ox.ac.uk/files/2175/paper.pdf"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "http://www.cs.ox.ac.uk/files/6666/tractability-ISWC.pdf"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.cs.ox.ac.uk/isg/people/yevgeny.kazakov/publications/reports/KazKroSim11Concurrent_TR.pdf"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.uni-ulm.de/fileadmin/website_uni_ulm/iui.inst.090/Publikationen/2014/KazKroSim13ELK_JAR.pdf"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://d-nb.info/1367543592/34"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.mdpi.com/2076-3417/16/4/1821"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.w3.org/groups/wg/rdf-star/activity/"
+    },
+    {
+      "id": "10",
+      "rel": "standard",
+      "resource": "https://www.w3.org/groups/wg/rdf-star/publications/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1201.4089"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.uni-ulm.de/en/elkreasoner/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "http://www.cs.ox.ac.uk/files/4770/ModClassDL12.pdf"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://github.com/aks-builds/awesome-deductive-classifiers"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://neurosymbolic-ai-journal.com/system/files/nai-paper-1022.pdf"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "http://www.cs.ox.ac.uk/projects/ConDOR/"
+    }
+  ]
 }

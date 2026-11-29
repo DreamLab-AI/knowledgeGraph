@@ -24,7 +24,6 @@ uses:
 supports:
   - urn:ngm:class:generative-adversarial-network
   - urn:ngm:class:normalising-flow
-  - urn:ngm:class:normalising-flow
 partOf:
   - urn:ngm:class:machine-learning
 relatedTo:

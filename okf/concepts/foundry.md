@@ -16,8 +16,7 @@ hasPart:
   - urn:ngm:class:chisel
 requires:
   - urn:ngm:class:solidity
-  - urn:ngm:class:evm
-  - urn:ngm:class:rust-systems-programming-language
+  - urn:ngm:class:ethereum-smart-contract-platform-virtual-machine
   - urn:ngm:class:rust-systems-programming-language
 enables:
   - urn:ngm:class:smart-contract
@@ -27,8 +26,7 @@ enables:
   - urn:ngm:class:deployment-scripting
 dependsOn:
   - urn:ngm:class:ethereum
-  - urn:ngm:class:evm
-  - urn:ngm:class:evm
+  - urn:ngm:class:ethereum-smart-contract-platform-virtual-machine
 contrastsWith:
   - urn:ngm:class:hardhat
   - urn:ngm:class:truffle
@@ -44,7 +42,6 @@ uses:
 supports:
   - urn:ngm:class:defi-protocol
   - urn:ngm:class:nft
-  - urn:ngm:class:evm-compatible-blockchain
   - urn:ngm:class:evm-compatible-blockchain
 relatedTo:
   - urn:ngm:class:smart-contract-development-framework

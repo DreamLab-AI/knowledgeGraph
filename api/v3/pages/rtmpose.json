@@ -81,11 +81,6 @@
       "slug": "perception"
     },
     {
-      "id": "urn:ngm:class:spatial-computing-paradigm",
-      "label": "Spatial Computing Paradigm",
-      "slug": "spatial-computing-paradigm"
-    },
-    {
       "id": "urn:ngm:class:ai-research-area",
       "label": "AI Research Area",
       "slug": "ai-research-area"
@@ -144,11 +139,6 @@
       "id": "urn:ngm:class:automation",
       "label": "Automation",
       "slug": "automation"
-    },
-    {
-      "id": "urn:ngm:class:complex-systems-science",
-      "label": "Complex Systems Science",
-      "slug": "complex-systems-science"
     },
     {
       "id": "urn:ngm:class:complexity-science",
@@ -223,10 +213,6 @@
         "label": "6DoF Estimation"
       },
       {
-        "id": "urn:ngm:class:6dof-estimation",
-        "label": "6DoF Estimation"
-      },
-      {
         "id": "urn:ngm:class:keypoint-detection",
         "label": "Keypoint Detection"
       },
@@ -249,6 +235,10 @@
       {
         "id": "urn:ngm:class:temporal-smoothing",
         "label": "Temporal Smoothing"
+      },
+      {
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
       }
     ],
     "requires": [
@@ -265,6 +255,10 @@
         "label": "Camera Calibration"
       },
       {
+        "id": "urn:ngm:class:camera-model",
+        "label": "Camera Model"
+      },
+      {
         "id": "urn:ngm:class:convolutional-neural-network",
         "label": "Convolutional Neural Network"
       },
@@ -277,12 +271,8 @@
         "label": "Training Data"
       },
       {
-        "id": "urn:ngm:class:feature-extraction",
-        "label": "Feature Extraction"
-      },
-      {
-        "id": "urn:ngm:class:image-processing",
-        "label": "Image Processing"
+        "id": "urn:ngm:class:training-dataset",
+        "label": "Training Dataset"
       }
     ],
     "enables": [
@@ -359,15 +349,7 @@
         "label": "4D-Humans"
       },
       {
-        "id": "urn:ngm:class:4d-humans",
-        "label": "4D-Humans"
-      },
-      {
         "id": "urn:ngm:class:center-pose",
-        "label": "CenterPose"
-      },
-      {
-        "id": "urn:ngm:class:centerpose",
         "label": "CenterPose"
       },
       {
@@ -379,12 +361,20 @@
         "label": "FoundationPose"
       },
       {
-        "id": "urn:ngm:class:foundationpose",
-        "label": "FoundationPose"
-      },
-      {
         "id": "urn:ngm:class:gdr-net",
         "label": "GDR-Net"
+      },
+      {
+        "id": "urn:ngm:class:hrnet",
+        "label": "HRNet"
+      },
+      {
+        "id": "urn:ngm:class:media-pipe-pose",
+        "label": "MediaPipe Pose"
+      },
+      {
+        "id": "urn:ngm:class:open-pose",
+        "label": "OpenPose"
       }
     ],
     "contrastsWith": [
@@ -435,7 +425,7 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
@@ -451,8 +441,8 @@
         "label": "Blockchain Validation"
       },
       {
-        "id": "urn:ngm:class:decentralized-ai",
-        "label": "Decentralized AI"
+        "id": "urn:ngm:class:decentralised-ai",
+        "label": "Decentralised Ai"
       }
     ],
     "uses": [
@@ -481,12 +471,12 @@
         "label": "ViT Backbone"
       },
       {
-        "id": "urn:ngm:class:vit-backbone",
-        "label": "ViT Backbone"
-      },
-      {
         "id": "urn:ngm:class:computer-vision",
         "label": "Computer Vision"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning",
+        "label": "Machine Learning"
       }
     ],
     "supports": [
@@ -515,8 +505,8 @@
         "label": "Sports Science"
       },
       {
-        "id": "urn:ngm:class:decentralized-ai",
-        "label": "Decentralized AI"
+        "id": "urn:ngm:class:decentralised-ai",
+        "label": "Decentralised Ai"
       },
       {
         "id": "urn:ngm:class:federated-learning",
@@ -526,10 +516,6 @@
     "standardizedBy": [
       {
         "id": "urn:ngm:class:3-dpw-benchmark",
-        "label": "3DPW Benchmark"
-      },
-      {
-        "id": "urn:ngm:class:3dpw-benchmark",
         "label": "3DPW Benchmark"
       },
       {
@@ -545,16 +531,20 @@
         "label": "Human3.6M"
       },
       {
-        "id": "urn:ngm:class:human3-6m",
-        "label": "Human3.6M"
-      },
-      {
         "id": "urn:ngm:class:mpii-human-pose-dataset",
         "label": "MPII Human Pose Dataset"
       },
       {
         "id": "urn:ngm:class:ycb-video-dataset",
         "label": "YCB-Video Dataset"
+      },
+      {
+        "id": "urn:ngm:class:iso-iec-22989-2022",
+        "label": "ISO/IEC 22989:2022"
+      },
+      {
+        "id": "urn:ngm:class:nist-ai-standards",
+        "label": "NIST AI Standards"
       }
     ],
     "partOf": [
@@ -567,16 +557,20 @@
         "label": "Multi-Agent System"
       },
       {
-        "id": "urn:ngm:class:complex-systems-science",
-        "label": "Complex Systems Science"
-      },
-      {
         "id": "urn:ngm:class:complexity-science",
         "label": "Complexity Science"
       },
       {
+        "id": "urn:ngm:class:computational-intelligence",
+        "label": "Computational Intelligence"
+      },
+      {
         "id": "urn:ngm:class:computational-social-science",
         "label": "Computational Social Science"
+      },
+      {
+        "id": "urn:ngm:class:simulation",
+        "label": "Simulation"
       },
       {
         "id": "urn:ngm:class:machine-learning",

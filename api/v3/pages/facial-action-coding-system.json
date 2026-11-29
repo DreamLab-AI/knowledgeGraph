@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "The Facial Action Coding System (FACS) is a comprehensive, anatomically grounded taxonomy for objectively describing and encoding visible facial movements by decomposing expressions into discrete Action Units (AUs), each corresponding to the contraction of one or more specific facial muscles. Developed originally by Swedish anatomist Carl-Herman Hjortsj\u00f6 and systematised by psychologists Paul Ekman and Wallace V. Friesen in 1978, FACS provides a muscle-based, observer-independent vocabulary for facial behaviour that separates objective biomechanical measurement from subjective emotional interpretation. It is the foundational measurement framework for automated Emotion Recognition, avatar facial animation, clinical pain and depression assessment, and affective computing research.",
+  "definition": "The Facial Action Coding System (FACS) is an anatomically based scheme for describing visible facial movement. Observers, or increasingly algorithms, record which numbered Action Units appear in a face, and at what intensity and timing, without deciding what emotion the movement means. Developed by Paul Ekman and Wallace Friesen from earlier anatomical work, it is the standard label vocabulary for behavioural research, clinical pain measurement, facial animation and automated facial behaviour analysis.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:affective-computing",
@@ -68,6 +68,10 @@
       {
         "id": "urn:ngm:class:annotated-dataset",
         "label": "Annotated Dataset"
+      },
+      {
+        "id": "urn:ngm:class:image-processing",
+        "label": "Image Processing"
       }
     ],
     "enables": [
@@ -175,10 +179,6 @@
         "label": "Empathetic AI"
       },
       {
-        "id": "urn:ngm:class:computer-vision",
-        "label": "Computer Vision"
-      },
-      {
         "id": "urn:ngm:class:multimodal-ai-architecture-ai",
         "label": "Multimodal AI"
       },
@@ -189,14 +189,6 @@
       {
         "id": "urn:ngm:class:cognitive-science",
         "label": "Cognitive Science"
-      },
-      {
-        "id": "urn:ngm:class:multimodal-ai-architecture-ai",
-        "label": "Multimodal AI"
-      },
-      {
-        "id": "urn:ngm:class:facial-action-coding-system",
-        "label": "Facial Action Coding System"
       },
       {
         "id": "urn:ngm:class:deepfake-detection",
@@ -259,7 +251,7 @@
         "label": "Emotional Analytics Engine"
       },
       {
-        "id": "urn:ngm:class:multimodal-ai-architecture",
+        "id": "urn:ngm:class:multimodal-ai-architecture-ai",
         "label": "Multimodal Fusion"
       },
       {
@@ -293,10 +285,6 @@
         "label": "Transfer Learning"
       },
       {
-        "id": "urn:ngm:class:image-processing",
-        "label": "Image Processing"
-      },
-      {
         "id": "urn:ngm:class:pattern-recognition",
         "label": "Pattern Recognition"
       },
@@ -307,6 +295,10 @@
       {
         "id": "urn:ngm:class:information-theory",
         "label": "Information Theory"
+      },
+      {
+        "id": "urn:ngm:class:neuroscience",
+        "label": "Neuroscience"
       }
     ],
     "enables": [
@@ -473,6 +465,10 @@
         "label": "Attention Mechanism"
       },
       {
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
+      },
+      {
         "id": "urn:ngm:class:computer-vision",
         "label": "Computer Vision"
       },
@@ -495,10 +491,6 @@
       {
         "id": "urn:ngm:class:large-language-model",
         "label": "Large Language Model"
-      },
-      {
-        "id": "urn:ngm:class:natural-language-processing",
-        "label": "Natural Language Processing"
       }
     ],
     "supports": [
@@ -636,5 +628,82 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://www.paulekman.com/product/facial-action-coding-system/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/34.908962"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1037/0022-3514.58.2.342"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/j.pain.2007.09.008"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2506.02891"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://link.springer.com/article/10.1007/s42761-023-00191-4"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/T-AFFC.2013.4"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/j.imavis.2014.06.002"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2405.13289"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://developer.apple.com/documentation/arkit/arfaceanchor/blendshapelocation"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://journals.sagepub.com/doi/10.1177/1529100619832930"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://ai-act-service-desk.ec.europa.eu/sites/default/files/2026-01/guide-prohibited_en.pdf"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/biometric-data-guidance/"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2022/02/ico-warns-of-the-risks-of-immature-biometric-technologies/"
+    }
+  ]
 }

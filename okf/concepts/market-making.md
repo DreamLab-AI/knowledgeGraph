@@ -20,7 +20,6 @@ enables:
   - urn:ngm:class:price-discovery
   - urn:ngm:class:liquidity
   - urn:ngm:class:trade-execution
-  - urn:ngm:class:liquidity
 contrastsWith:
   - urn:ngm:class:high-frequency-trading
 bridgesTo:

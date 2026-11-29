@@ -241,8 +241,8 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:cpu",
-        "label": "CPU"
+        "id": "urn:ngm:class:central-processing-unit",
+        "label": "Central Processing Unit"
       },
       {
         "id": "urn:ngm:class:hardware",
@@ -369,6 +369,10 @@
       {
         "id": "urn:ngm:class:virtualisation",
         "label": "Virtualisation"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -403,8 +407,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -451,6 +455,10 @@
     {
       "slug": "motion-control",
       "label": "Motion Control"
+    },
+    {
+      "slug": "processor",
+      "label": "Processor"
     },
     {
       "slug": "proprioceptive-sensor",

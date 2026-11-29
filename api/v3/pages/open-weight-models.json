@@ -39,12 +39,20 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:gpt",
-        "label": "GPT"
-      },
-      {
         "id": "urn:ngm:class:ai-policy",
         "label": "AI Policy"
+      },
+      {
+        "id": "urn:ngm:class:model",
+        "label": "Model"
+      },
+      {
+        "id": "urn:ngm:class:large-language-model",
+        "label": "Large Language Model"
+      },
+      {
+        "id": "urn:ngm:class:generative-model",
+        "label": "Generative Model"
       }
     ]
   },
@@ -252,10 +260,6 @@
         "label": "Deep Learning"
       },
       {
-        "id": "urn:ngm:class:large-language-model",
-        "label": "Large Language Model"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
       },
@@ -266,11 +270,20 @@
       {
         "id": "urn:ngm:class:ai-technique",
         "label": "AI Technique"
+      },
+      {
+        "id": "urn:ngm:class:responsible-ai",
+        "label": "Responsible AI"
       }
     ]
   },
   "wikilinks": [],
-  "backlinks": [],
+  "backlinks": [
+    {
+      "slug": "proprietary-ai",
+      "label": "Proprietary AI"
+    }
+  ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,

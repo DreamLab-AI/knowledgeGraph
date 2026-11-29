@@ -29,7 +29,7 @@ bridgesTo:
   - urn:ngm:class:model-registry
 uses:
   - urn:ngm:class:rest-api
-  - urn:ngm:class:http-protocol
+  - urn:ngm:class:http
   - urn:ngm:class:storage-tiering
 relatedTo:
   - urn:ngm:class:cloud-storage

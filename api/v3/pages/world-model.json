@@ -4,7 +4,7 @@
   "slug": "world-model",
   "public": true,
   "classIri": "urn:ngm:class:world-model",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
@@ -44,6 +44,14 @@
       {
         "id": "urn:ngm:class:training-data",
         "label": "Training Data"
+      },
+      {
+        "id": "urn:ngm:class:neural-network",
+        "label": "Neural Network"
+      },
+      {
+        "id": "urn:ngm:class:reinforcement-learning",
+        "label": "Reinforcement Learning"
       }
     ],
     "enables": [
@@ -62,6 +70,10 @@
       {
         "id": "urn:ngm:class:counterfactual-reasoning",
         "label": "Counterfactual Reasoning"
+      },
+      {
+        "id": "urn:ngm:class:planning",
+        "label": "Planning"
       }
     ],
     "dependsOn": [],
@@ -89,6 +101,14 @@
       {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
+      },
+      {
+        "id": "urn:ngm:class:reinforcement-learning",
+        "label": "Reinforcement Learning"
+      },
+      {
+        "id": "urn:ngm:class:generative-model",
+        "label": "Generative Model"
       }
     ],
     "uses": [
@@ -194,10 +214,6 @@
       {
         "id": "urn:ngm:class:computational-infrastructure",
         "label": "Computational Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:neural-network",
-        "label": "Neural Network"
       }
     ],
     "enables": [
@@ -339,7 +355,24 @@
       }
     ]
   },
-  "wikilinks": [],
+  "wikilinks": [
+    {
+      "slug": "neural-network",
+      "label": "Neural Network"
+    },
+    {
+      "slug": "reinforcement-learning",
+      "label": "Reinforcement Learning"
+    },
+    {
+      "slug": "planning",
+      "label": "Planning"
+    },
+    {
+      "slug": "generative-models",
+      "label": "Generative Models"
+    }
+  ],
   "backlinks": [
     {
       "slug": "ai-video",
@@ -366,12 +399,16 @@
       "label": "Embodied Minds"
     },
     {
-      "slug": "task-planning",
-      "label": "Task Planning"
+      "slug": "mathematical-model",
+      "label": "Mathematical Model"
     },
     {
-      "slug": "world-models",
-      "label": "World Models"
+      "slug": "situated-cognition",
+      "label": "Situated Cognition"
+    },
+    {
+      "slug": "task-planning",
+      "label": "Task Planning"
     }
   ],
   "reviewBinding": {

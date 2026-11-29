@@ -18,20 +18,24 @@ requires:
   - urn:ngm:class:system-identification
   - urn:ngm:class:optimisation
   - urn:ngm:class:dynamic-model
-  - urn:ngm:class:mathematical-optimisation
 enables:
   - urn:ngm:class:trajectory-control
   - urn:ngm:class:robot-control
   - urn:ngm:class:autonomous-driving
   - urn:ngm:class:energy-management
+  - urn:ngm:class:rb-0049-motion-planning
+  - urn:ngm:class:impedance-control
 dependsOn:
   - urn:ngm:class:feedback-control
   - urn:ngm:class:linear-algebra
   - urn:ngm:class:quadratic-programming
+  - urn:ngm:class:rb-0022-robot-dynamics
+  - urn:ngm:class:trajectory-planning
 contrastsWith:
   - urn:ngm:class:pid-control
   - urn:ngm:class:state-space-control
-  - urn:ngm:class:state-space-control
+  - urn:ngm:class:pid-controller
+  - urn:ngm:class:rb-0063-sliding-mode-control
 bridgesTo:
   - urn:ngm:class:neural-network
   - urn:ngm:class:digital-twin
@@ -39,13 +43,16 @@ uses:
   - urn:ngm:class:kalman-filter
   - urn:ngm:class:state-space-model
   - urn:ngm:class:quadratic-programming
-  - urn:ngm:class:quadratic-programming
 partOf:
   - urn:ngm:class:optimal-control
 relatedTo:
   - urn:ngm:class:reinforcement-learning
   - urn:ngm:class:whole-body-control
   - urn:ngm:class:motion-planning
+  - urn:ngm:class:robo-actuation-and-control
+  - urn:ngm:class:rb-0060-optimal-control
+  - urn:ngm:class:rb-0061-nonlinear-control
+  - urn:ngm:class:state-space-control
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

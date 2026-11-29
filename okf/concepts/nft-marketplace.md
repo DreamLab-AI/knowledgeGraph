@@ -4,7 +4,7 @@ type: Class
 title: NFT Marketplace
 resource: urn:ngm:class:nft-marketplace
 domain: blockchain
-description: A digital platform enabling the creation, listing, buying, selling, and auctioning of non-fungible tokens (NFTs). NFT marketplaces provide discovery, escrow, royalty enforcement, and settlement infrastructure for unique digital assets, typically integrating smart contracts for trustless ownership transfer and on-chain provenance tracking.
+description: "An NFT marketplace is a platform on which users list, discover, bid for, buy and sell non-fungible tokens, with a smart contract moving the token and the payment on chain when an order is matched. Most are non-custodial: the seller keeps the token in their own wallet until a sale settles, and the marketplace supplies discovery, order matching, fee collection and, where it chooses, creator-royalty "
 maturity: established
 quality: 0.8
 is-a:
@@ -17,18 +17,27 @@ hasPart:
 enables:
   - urn:ngm:class:fractionalized-nft
   - urn:ngm:class:nft-renting
+bridgesTo:
+  - urn:ngm:class:creator-economy
+  - urn:ngm:class:digital-art
 uses:
   - urn:ngm:class:smart-contract
   - urn:ngm:class:erc-721
   - urn:ngm:class:erc-1155
+  - urn:ngm:class:eip-712
+  - urn:ngm:class:order-book
+  - urn:ngm:class:eip-2981
 relatedTo:
   - urn:ngm:class:digital-asset-trading
   - urn:ngm:class:decentralised-exchange
   - urn:ngm:class:digital-marketplace
-  - urn:ngm:class:non-fungible-token-nft
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:nft
+  - urn:ngm:class:open-sea
+  - urn:ngm:class:creator-royalties
+  - urn:ngm:class:gas-fee
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T15:20:00Z"}
 ---
 
 # NFT Marketplace
 
-A digital platform enabling the creation, listing, buying, selling, and auctioning of non-fungible tokens (NFTs). NFT marketplaces provide discovery, escrow, royalty enforcement, and settlement infrastructure for unique digital assets, typically integrating smart contracts for trustless ownership transfer and on-chain provenance tracking.
+An NFT marketplace is a platform on which users list, discover, bid for, buy and sell non-fungible tokens, with a smart contract moving the token and the payment on chain when an order is matched. Most are non-custodial: the seller keeps the token in their own wallet until a sale settles, and the marketplace supplies discovery, order matching, fee collection and, where it chooses, creator-royalty payment.

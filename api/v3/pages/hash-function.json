@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A Hash Function is a deterministic computational mapping H: {0,1}* \u2192 {0,1}^n from arbitrary-length input strings (preimages, messages) to fixed-length output strings (digests, hashes, fingerprints) of n bits (typically n \u2208 {128, 160, 224, 256, 384, 512}), whose security and utility derive fro...",
+  "definition": "A hash function is a deterministic function that maps a bit string of arbitrary length to a fixed-length bit string, called the digest or hash value. A cryptographic hash function is further designed to be collision resistant, preimage resistant and second-preimage resistant, which makes it suitable for integrity checking, digital signatures, commitments and blockchain data structures.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:cryptographic-primitive",
@@ -140,8 +140,8 @@
         "label": "Password Storage"
       },
       {
-        "id": "urn:ngm:class:key-derivation-function",
-        "label": "Key Derivation"
+        "id": "urn:ngm:class:transaction-validation",
+        "label": "Transaction Validation"
       }
     ],
     "dependsOn": [
@@ -184,10 +184,6 @@
         "label": "Collision Resistance"
       },
       {
-        "id": "urn:ngm:class:pre-image-resistance",
-        "label": "Pre-Image Resistance"
-      },
-      {
         "id": "urn:ngm:class:second-pre-image-resistance",
         "label": "Second Pre-Image Resistance"
       },
@@ -226,8 +222,8 @@
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:merkle-damg-rd-construction",
-        "label": "Merkle-Damg\u00e5rd Construction"
+        "id": "urn:ngm:class:merkle-damgard-construction",
+        "label": "Merkle-Damgard Construction"
       },
       {
         "id": "urn:ngm:class:sponge-construction",
@@ -286,6 +282,10 @@
       {
         "id": "urn:ngm:class:zero-knowledge-proof",
         "label": "Zero-Knowledge Proofs"
+      },
+      {
+        "id": "urn:ngm:class:bitcoin",
+        "label": "Bitcoin"
       }
     ],
     "standardizedBy": [
@@ -347,6 +347,14 @@
       {
         "id": "urn:ngm:class:length-extension-attack",
         "label": "Length-Extension Attack"
+      },
+      {
+        "id": "urn:ngm:class:hmac",
+        "label": "HMAC"
+      },
+      {
+        "id": "urn:ngm:class:cryptography",
+        "label": "Cryptography"
       }
     ]
   },
@@ -465,6 +473,10 @@
         "label": "Preimage Resistance"
       },
       {
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
+      },
+      {
         "id": "urn:ngm:class:cryptographic-hash-function",
         "label": "Cryptographic Hash Function"
       },
@@ -473,12 +485,8 @@
         "label": "Distributed Consensus"
       },
       {
-        "id": "urn:ngm:class:peer-to-peer-network",
-        "label": "Peer-to-Peer Network"
-      },
-      {
-        "id": "urn:ngm:class:digital-signature",
-        "label": "Digital-Signature"
+        "id": "urn:ngm:class:immutability",
+        "label": "Immutability"
       }
     ],
     "enables": [
@@ -495,12 +503,12 @@
         "label": "Cryptographic Protocol"
       },
       {
-        "id": "urn:ngm:class:public-key-infrastructure",
-        "label": "Public Key Infrastructure"
+        "id": "urn:ngm:class:multi-party-computation",
+        "label": "Multi-Party Computation"
       },
       {
-        "id": "urn:ngm:class:secure-multi-party-computation",
-        "label": "Secure Multi-Party Computation"
+        "id": "urn:ngm:class:public-key-infrastructure",
+        "label": "Public Key Infrastructure"
       },
       {
         "id": "urn:ngm:class:zero-knowledge-proof",
@@ -573,6 +581,14 @@
         "label": "Trapdoor Function"
       },
       {
+        "id": "urn:ngm:class:centralised-database",
+        "label": "Centralised Database"
+      },
+      {
+        "id": "urn:ngm:class:traditional-financial-system",
+        "label": "Traditional Financial System"
+      },
+      {
         "id": "urn:ngm:class:post-quantum-cryptography",
         "label": "Post-Quantum Cryptography"
       },
@@ -583,20 +599,12 @@
       {
         "id": "urn:ngm:class:attack-vector",
         "label": "Attack Vector"
-      },
-      {
-        "id": "urn:ngm:class:threat-actor",
-        "label": "Threat Actor"
-      },
-      {
-        "id": "urn:ngm:class:anarchy",
-        "label": "Anarchy"
       }
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:cryptography",
@@ -607,24 +615,24 @@
         "label": "Blockchain"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:ai-energy-optimisation",
         "label": "AI Energy Optimisation"
       },
       {
+        "id": "urn:ngm:class:digital-identity",
+        "label": "Digital Identity"
+      },
+      {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:telecollaboration",
-        "label": "Telecollaboration"
-      },
-      {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
+        "id": "urn:ngm:class:federated-learning",
+        "label": "Federated Learning"
       }
     ],
     "uses": [
@@ -633,12 +641,32 @@
         "label": "Cryptographic Protocol"
       },
       {
-        "id": "urn:ngm:class:cryptographic-primitive",
-        "label": "Cryptographic Primitive"
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
       },
       {
-        "id": "urn:ngm:class:digital-certificate",
-        "label": "Digital Certificate"
+        "id": "urn:ngm:class:cryptographic-hash",
+        "label": "Cryptographic Hash"
+      },
+      {
+        "id": "urn:ngm:class:digital-signature",
+        "label": "Digital Signature"
+      },
+      {
+        "id": "urn:ngm:class:merkle-tree",
+        "label": "Merkle Tree"
+      },
+      {
+        "id": "urn:ngm:class:peer-to-peer-network",
+        "label": "Peer-to-Peer Network"
+      },
+      {
+        "id": "urn:ngm:class:public-key-cryptography",
+        "label": "Public Key Cryptography"
+      },
+      {
+        "id": "urn:ngm:class:cryptographic-primitive",
+        "label": "Cryptographic Primitive"
       }
     ],
     "supports": [
@@ -677,8 +705,12 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:internet-engineering-task-force",
-        "label": "Internet Engineering Task Force"
+        "id": "urn:ngm:class:ietf",
+        "label": "IETF"
+      },
+      {
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
       },
       {
         "id": "urn:ngm:class:iso-iec",
@@ -687,10 +719,6 @@
       {
         "id": "urn:ngm:class:nist",
         "label": "NIST"
-      },
-      {
-        "id": "urn:ngm:class:ietf",
-        "label": "IETF"
       },
       {
         "id": "urn:ngm:class:iso-27001",
@@ -1016,10 +1044,6 @@
       "label": "NIST FIPS 205"
     },
     {
-      "slug": "nist-fips-205-slh-dsa-sphincs",
-      "label": "NIST FIPS 205 SLH-DSA SPHINCS+"
-    },
-    {
       "slug": "nist-sp-800-185-sha-3-derived-functions",
       "label": "NIST SP 800-185 SHA-3 Derived Functions"
     },
@@ -1148,20 +1172,12 @@
       "label": "Content Addressing"
     },
     {
-      "slug": "cryptography",
-      "label": "Cryptography"
-    },
-    {
       "slug": "digital-signature",
       "label": "Digital Signature"
     },
     {
       "slug": "ethereum",
       "label": "Ethereum"
-    },
-    {
-      "slug": "hash-function",
-      "label": "Hash Function"
     },
     {
       "slug": "merkle-tree",
@@ -1182,6 +1198,18 @@
     {
       "slug": "quantum-computing",
       "label": "Quantum Computing"
+    },
+    {
+      "slug": "transaction-validation",
+      "label": "Transaction Validation"
+    },
+    {
+      "slug": "https-csrc-nist-gov-projects-hash-functions",
+      "label": "https://csrc.nist.gov/projects/hash-functions"
+    },
+    {
+      "slug": "https-en-wikipedia-org-wiki-cryptographic-hash-function",
+      "label": "https://en.wikipedia.org/wiki/Cryptographic_hash_function"
     }
   ],
   "backlinks": [
@@ -1238,20 +1266,12 @@
       "label": "Digital Signature"
     },
     {
-      "slug": "digital-signatures",
-      "label": "Digital Signatures"
-    },
-    {
       "slug": "distributed-identity",
       "label": "Distributed Identity"
     },
     {
-      "slug": "htlc",
-      "label": "HTLC"
-    },
-    {
-      "slug": "hash-functions",
-      "label": "Hash Functions"
+      "slug": "hash-time-locked-contract",
+      "label": "Hash Time-Locked Contract"
     },
     {
       "slug": "hashcash",
@@ -1318,5 +1338,237 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "nist-sp-800-107r1",
+      "rel": "standard",
+      "resource": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-107r1.pdf"
+    },
+    {
+      "id": "nist-csrc-hash-functions",
+      "rel": "reference",
+      "resource": "https://csrc.nist.gov/Projects/Hash-Functions/"
+    },
+    {
+      "id": "nist-csrc-glossary-hash",
+      "rel": "reference",
+      "resource": "https://csrc.nist.gov/glossary/term/Cryptographic_hash_function"
+    },
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://csrc.nist.gov/pubs/fips/180-4/upd1/final"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/168588.168596"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1007/0-387-34805-0_39"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1007/0-387-34805-0_40"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc2104"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://keccak.team/files/SpongeFunctions.pdf"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://csrc.nist.gov/pubs/fips/202/final"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc7693"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://github.com/BLAKE3-team/BLAKE3-specs/blob/master/blake3.pdf"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://csrc.nist.gov/projects/hash-functions"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.password-hashing.net/"
+    },
+    {
+      "id": "13",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc9106"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://marc-stevens.nl/research/shattered.io/"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://eprint.iacr.org/2020/014"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.nist.gov/news-events/news/2022/12/nist-transitioning-away-sha-1-all-applications"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://csrc.nist.gov/projects/hash-functions/nist-policy-on-hash-functions"
+    },
+    {
+      "id": "18",
+      "rel": "standard",
+      "resource": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-131Ar3.ipd.pdf"
+    },
+    {
+      "id": "19",
+      "rel": "standard",
+      "resource": "https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8547.pdf"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://bitcoin.org/bitcoin.pdf"
+    },
+    {
+      "id": "21",
+      "rel": "standard",
+      "resource": "https://csrc.nist.gov/pubs/sp/800/185/final"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://blog.ethereum.org/en/2026/11/24/pqai-1"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://github.com/Cyan4973/xxHash"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://www.usenix.org/legacy/events/sec03/tech/full_papers/crosby/crosby.pdf"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://131002.net/siphash/siphash.pdf"
+    },
+    {
+      "id": "26",
+      "rel": "standard",
+      "resource": "https://peps.python.org/pep-0456/"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://www.usenix.org/legacy/events/usenix99/provos/provos.pdf"
+    },
+    {
+      "id": "28",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc7914"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html"
+    },
+    {
+      "id": "30",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc8018"
+    },
+    {
+      "id": "31",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc5869"
+    },
+    {
+      "id": "32",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc6962"
+    },
+    {
+      "id": "33",
+      "rel": "reference",
+      "resource": "https://git-scm.com/docs/hash-function-transition"
+    },
+    {
+      "id": "34",
+      "rel": "reference",
+      "resource": "https://git-scm.com/docs/BreakingChanges"
+    },
+    {
+      "id": "35",
+      "rel": "reference",
+      "resource": "https://eprint.iacr.org/2016/492"
+    },
+    {
+      "id": "36",
+      "rel": "reference",
+      "resource": "https://eprint.iacr.org/2019/458"
+    },
+    {
+      "id": "37",
+      "rel": "reference",
+      "resource": "https://www.poseidon-initiative.info/"
+    },
+    {
+      "id": "38",
+      "rel": "reference",
+      "resource": "https://quantumobserver.com/ethereum-drops-poseidon-hash/"
+    },
+    {
+      "id": "39",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc8391"
+    },
+    {
+      "id": "40",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc8554"
+    },
+    {
+      "id": "41",
+      "rel": "standard",
+      "resource": "https://csrc.nist.gov/pubs/sp/800/208/final"
+    },
+    {
+      "id": "42",
+      "rel": "standard",
+      "resource": "https://csrc.nist.gov/pubs/fips/205/final"
+    },
+    {
+      "id": "43",
+      "rel": "reference",
+      "resource": "https://csrc.nist.gov/projects/post-quantum-cryptography"
+    },
+    {
+      "id": "44",
+      "rel": "reference",
+      "resource": "https://csrc.nist.gov/Projects/post-quantum-cryptography/publications"
+    }
+  ]
 }

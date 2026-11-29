@@ -14,7 +14,7 @@ enables:
   - urn:ngm:class:procedural-generation
 uses:
   - urn:ngm:class:parametric-design-methodology-modeling
-  - urn:ngm:class:procedural-content-generation
+  - urn:ngm:class:procedural-generation
 relatedTo:
   - urn:ngm:class:spatial-computing
   - urn:ngm:class:rendering-engine

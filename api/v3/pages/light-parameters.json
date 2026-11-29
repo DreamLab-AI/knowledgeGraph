@@ -22,8 +22,8 @@
       "label": "Display and Rendering"
     },
     {
-      "id": "urn:ngm:class:rendering-technology",
-      "label": "Rendering Technology"
+      "id": "urn:ngm:class:rendering",
+      "label": "Rendering"
     }
   ],
   "entityType": "Class",
@@ -169,8 +169,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       }
     ],
     "contrastsWith": [
@@ -285,6 +285,10 @@
         "label": "Virtual Reality"
       },
       {
+        "id": "urn:ngm:class:scene-representation",
+        "label": "Scene Representation"
+      },
+      {
         "id": "urn:ngm:class:positioning-navigation-and-timing",
         "label": "Positioning Navigation and Timing"
       },
@@ -299,10 +303,6 @@
       {
         "id": "urn:ngm:class:user-experience-design",
         "label": "User Experience Design"
-      },
-      {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
       }
     ]
   },
@@ -316,8 +316,8 @@
       "label": "metaverse"
     },
     {
-      "slug": "rendering-technology",
-      "label": "Rendering Technology"
+      "slug": "rendering",
+      "label": "Rendering"
     }
   ],
   "backlinks": [

@@ -9,13 +9,12 @@ maturity: established
 quality: 0.72
 is-a:
   - urn:ngm:class:systems-theory
-  - urn:ngm:class:owl-thing
 hasPart:
   - urn:ngm:class:feedback-loop
-  - urn:ngm:class:agent-based-models
+  - urn:ngm:class:agent-based-modelling
   - urn:ngm:class:phase-transition
 requires:
-  - urn:ngm:class:dynamical-systems-theory
+  - urn:ngm:class:dynamical-systems
   - urn:ngm:class:network-theory
 enables:
   - urn:ngm:class:emergence
@@ -27,7 +26,7 @@ dependsOn:
   - urn:ngm:class:statistical-mechanics
 bridgesTo:
   - urn:ngm:class:artificial-intelligence
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:ecology
   - urn:ngm:class:economics
   - urn:ngm:class:feedback-loop

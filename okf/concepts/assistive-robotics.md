@@ -26,7 +26,6 @@ dependsOn:
   - urn:ngm:class:machine-learning
   - urn:ngm:class:real-time-control
   - urn:ngm:class:battery-management-system
-  - urn:ngm:class:battery-management-system
 contrastsWith:
   - urn:ngm:class:industrial-robotics
 bridgesTo:
@@ -37,7 +36,6 @@ uses:
   - urn:ngm:class:brain-computer-interfaces
   - urn:ngm:class:electromyography
   - urn:ngm:class:natural-language-processing
-  - urn:ngm:class:brain-computer-interfaces
 supports:
   - urn:ngm:class:disability-inclusion
   - urn:ngm:class:elderly-care

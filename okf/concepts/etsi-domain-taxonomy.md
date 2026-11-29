@@ -4,7 +4,7 @@ type: Class
 title: ETSI Domain Taxonomy
 resource: urn:ngm:class:etsi-domain-taxonomy
 domain: artificial-intelligence
-description: The ETSI Domain Taxonomy is a hierarchical classification framework produced by the European Telecommunications Standards Institute for systematically organising AI-related technical specifications, standards, and work items across application domains such as transportation, healthcare, telecommunications, and public safety. It provides a controlled vocabulary and structured ontology enabling cons
+description: The ETSI Domain Taxonomy is a polyhierarchical classification scheme for organising the AI-related deliverables of the European Telecommunications Standards Institute by technical and application domain. It defines domain classes such as AI, data, security and privacy, and identity and trust, plus cross-domain classes for their intersections. Used as a controlled vocabulary, it helps providers, re
 maturity: emerging
 quality: 0.72
 is-a:
@@ -18,7 +18,6 @@ hasPart:
   - urn:ngm:class:etsi-domain-data
   - urn:ngm:class:etsi-domain-security-and-privacy
   - urn:ngm:class:etsi-domain-identity-and-trust
-  - urn:ngm:class:ai-application
   - urn:ngm:class:domain-classification-hierarchy
   - urn:ngm:class:etsi-domain-ai-creative-media
   - urn:ngm:class:etsi-domain-ai-data-mgmt
@@ -36,7 +35,6 @@ enables:
   - urn:ngm:class:conformity-assessment
   - urn:ngm:class:standards-gap-analysis
   - urn:ngm:class:cross-domain-applicability
-  - urn:ngm:class:conformity-assessment
   - urn:ngm:class:ai-service-classification
   - urn:ngm:class:intelligence-layer-categorization
 dependsOn:
@@ -58,24 +56,20 @@ uses:
   - urn:ngm:class:ontology
   - urn:ngm:class:semantic-web
   - urn:ngm:class:knowledge-representation
-  - urn:ngm:class:semantic-web
   - urn:ngm:class:controlled-vocabulary
 supports:
   - urn:ngm:class:ai-regulation
   - urn:ngm:class:interoperability
   - urn:ngm:class:eu-ai-act
-  - urn:ngm:class:harmonised-standards
-  - urn:ngm:class:eu-ai-act
+  - urn:ngm:class:harmonised-standard
   - urn:ngm:class:ai-risk-classification
 standardizedBy:
   - urn:ngm:class:etsi
-  - urn:ngm:class:iso-iec-jtc-1-sc-42
   - urn:ngm:class:iso-iec-jtc-1-sc-42
 partOf:
   - urn:ngm:class:etsi
   - urn:ngm:class:european-ai-standards-ecosystem
 relatedTo:
-  - urn:ngm:class:ai-governance-and-ethics
   - urn:ngm:class:cen-cenelec
   - urn:ngm:class:ieee-standards
   - urn:ngm:class:etsi-isg-eni
@@ -84,15 +78,15 @@ relatedTo:
   - urn:ngm:class:itu-t-ai-standards
   - urn:ngm:class:mlops
   - urn:ngm:class:data-governance
-  - urn:ngm:class:etsi-arf-010
+  - urn:ngm:class:etsi-gr-arf-010
   - urn:ngm:class:etsi-gr-arf-007
   - urn:ngm:class:etsi-gr-arf-010
   - urn:ngm:class:etsi-gr-arf-012
   - urn:ngm:class:etsi-eni-008
   - urn:ngm:class:etsi-gr-mec-032
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:47:38Z"}
 ---
 
 # ETSI Domain Taxonomy
 
-The ETSI Domain Taxonomy is a hierarchical classification framework produced by the European Telecommunications Standards Institute for systematically organising AI-related technical specifications, standards, and work items across application domains such as transportation, healthcare, telecommunications, and public safety. It provides a controlled vocabulary and structured ontology enabling consistent referencing of AI standards across ETSI technical committees and supports cross-domain applicability analysis. The taxonomy underpins ETSI's AI standardisation roadmap and aligns with CEN-CENELEC and ISO/IEC JTC 1/SC 42 standardisation activities. As a living classification instrument, it maps broad application sectors down to specific sub-domains, allowing AI systems and standards to receive multiple domain affiliations and enabling gap analysis across the European standardisation ecosystem.
+The ETSI Domain Taxonomy is a polyhierarchical classification scheme for organising the AI-related deliverables of the European Telecommunications Standards Institute by technical and application domain. It defines domain classes such as AI, data, security and privacy, and identity and trust, plus cross-domain classes for their intersections. Used as a controlled vocabulary, it helps providers, regulators and standards bodies locate the responsible ETSI group and relevant specifications, and supports gap analysis and alignment with European AI regulation.

@@ -178,8 +178,8 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:actuators",
-        "label": "Actuators"
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
       },
       {
         "id": "urn:ngm:class:control-system",
@@ -190,8 +190,8 @@
         "label": "Kinematics"
       },
       {
-        "id": "urn:ngm:class:sensors",
-        "label": "Sensors"
+        "id": "urn:ngm:class:sensor",
+        "label": "Sensor"
       },
       {
         "id": "urn:ngm:class:agile-software-development",
@@ -282,11 +282,11 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
-        "id": "urn:ngm:class:agents",
+        "id": "urn:ngm:class:agent",
         "label": "Intelligent Agents"
       },
       {
@@ -388,8 +388,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -414,7 +414,7 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
@@ -453,10 +453,6 @@
       "label": "control algorithms"
     },
     {
-      "slug": "control-algorithms",
-      "label": "Control Algorithms"
-    },
-    {
       "slug": "convolutional-neural-networks",
       "label": "Convolutional Neural Networks"
     },
@@ -491,10 +487,6 @@
     {
       "slug": "model-predictive-control",
       "label": "model predictive control"
-    },
-    {
-      "slug": "model-predictive-control",
-      "label": "Model Predictive Control"
     },
     {
       "slug": "multi-agent-robotics",
@@ -589,8 +581,8 @@
       "label": "Deep Learning"
     },
     {
-      "slug": "digital-twin-technology",
-      "label": "Digital Twin Technology"
+      "slug": "digital-twin",
+      "label": "Digital Twin"
     },
     {
       "slug": "lidar",
@@ -605,10 +597,6 @@
       "label": "motion planning"
     },
     {
-      "slug": "motion-planning",
-      "label": "Motion Planning"
-    },
-    {
       "slug": "optimal-control",
       "label": "optimal control"
     },
@@ -621,20 +609,12 @@
       "label": "Robotics"
     },
     {
-      "slug": "robotics",
-      "label": "RoboticsDomain"
-    },
-    {
       "slug": "robust-control",
       "label": "Robust Control"
     },
     {
       "slug": "sensor-fusion",
       "label": "sensor fusion"
-    },
-    {
-      "slug": "sensor-fusion",
-      "label": "Sensor Fusion"
     },
     {
       "slug": "soft-robotics",
@@ -651,12 +631,12 @@
       "label": "Admittance Control"
     },
     {
-      "slug": "behaviour-trees",
-      "label": "Behaviour Trees"
+      "slug": "behaviour-tree",
+      "label": "Behaviour Tree"
     },
     {
-      "slug": "hri",
-      "label": "HRI"
+      "slug": "human-robot-interaction",
+      "label": "Human Robot Interaction"
     },
     {
       "slug": "inverse-kinematics",
@@ -665,6 +645,10 @@
     {
       "slug": "kinematics-model",
       "label": "Kinematics Model"
+    },
+    {
+      "slug": "lagrangian-mechanics",
+      "label": "Lagrangian Mechanics"
     },
     {
       "slug": "model-based-control",

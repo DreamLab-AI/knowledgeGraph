@@ -84,10 +84,6 @@
         "label": "Emergent Abilities"
       },
       {
-        "id": "urn:ngm:class:emergent-capabilities",
-        "label": "Emergent Abilities"
-      },
-      {
         "id": "urn:ngm:class:diminishing-returns",
         "label": "Diminishing Returns"
       }
@@ -124,10 +120,6 @@
       {
         "id": "urn:ngm:class:neural-architecture-search",
         "label": "Neural Architecture Search"
-      },
-      {
-        "id": "urn:ngm:class:foundation-model",
-        "label": "Foundation Model"
       },
       {
         "id": "urn:ngm:class:ai-infrastructure-planning",
@@ -293,8 +285,24 @@
       "label": "History and Path to AGI"
     },
     {
+      "slug": "metr",
+      "label": "METR"
+    },
+    {
+      "slug": "mmlu",
+      "label": "MMLU"
+    },
+    {
+      "slug": "model-scale",
+      "label": "Model Scale"
+    },
+    {
       "slug": "model-training",
       "label": "Model Training"
+    },
+    {
+      "slug": "parametric-knowledge",
+      "label": "Parametric Knowledge"
     },
     {
       "slug": "training-and-fine-tuning",

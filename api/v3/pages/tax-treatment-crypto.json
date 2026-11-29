@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "The application of domestic and international taxation principles, regulations, and compliance frameworks to transactions involving cryptocurrency and digital assets, encompassing capital gains taxation, income taxation, value-added tax treatment, and reporting obligations under frameworks such as HMRC guidance, IRS Notice 2014-21, and the OECD Crypto-Asset Reporting Framework.",
+  "definition": "Tax treatment of crypto is the set of rules by which tax authorities classify cryptocurrencies and other digital assets and charge tax on their disposal, receipt and use. Most jurisdictions treat tokens as property or capital assets, so sales, swaps and spending trigger gains or losses, while mining, staking and similar rewards are income. Rates, allowances and cost-basis methods vary by country, and reporting by intermediaries under the OECD Crypto-Asset Reporting Framework is expanding enforcement.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:bc-governance-and-regulation",
@@ -171,16 +171,16 @@
         "label": "Transaction Monitoring"
       },
       {
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
+      },
+      {
         "id": "urn:ngm:class:cryptographic-hash-function",
         "label": "Cryptographic Hash Function"
       },
       {
         "id": "urn:ngm:class:distributed-consensus",
         "label": "Distributed Consensus"
-      },
-      {
-        "id": "urn:ngm:class:peer-to-peer-network",
-        "label": "Peer-to-Peer Network"
       }
     ],
     "enables": [
@@ -193,8 +193,16 @@
         "label": "Regulatory Clarity"
       },
       {
+        "id": "urn:ngm:class:blockchain-provenance",
+        "label": "Blockchain Provenance"
+      },
+      {
         "id": "urn:ngm:class:cryptocurrency",
         "label": "Cryptocurrency"
+      },
+      {
+        "id": "urn:ngm:class:decentralised-autonomous-organisation",
+        "label": "Decentralised Autonomous Organisation"
       },
       {
         "id": "urn:ngm:class:decentralised-finance",
@@ -205,16 +213,8 @@
         "label": "Digital Asset"
       },
       {
-        "id": "urn:ngm:class:supply-chain-transparency",
-        "label": "Supply Chain Transparency"
-      },
-      {
-        "id": "urn:ngm:class:token-economics",
-        "label": "Token Economics"
-      },
-      {
-        "id": "urn:ngm:class:accountability",
-        "label": "Accountability"
+        "id": "urn:ngm:class:nft",
+        "label": "NFT"
       }
     ],
     "dependsOn": [
@@ -279,6 +279,14 @@
         "label": "Privacy Coin"
       },
       {
+        "id": "urn:ngm:class:centralised-database",
+        "label": "Centralised Database"
+      },
+      {
+        "id": "urn:ngm:class:traditional-financial-system",
+        "label": "Traditional Financial System"
+      },
+      {
         "id": "urn:ngm:class:agentic-ai",
         "label": "Agentic AI"
       },
@@ -301,24 +309,24 @@
         "label": "Telecollaboration"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:ai-energy-optimisation",
         "label": "AI Energy Optimisation"
       },
       {
+        "id": "urn:ngm:class:digital-identity",
+        "label": "Digital Identity"
+      },
+      {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
-      },
-      {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
+        "id": "urn:ngm:class:federated-learning",
+        "label": "Federated Learning"
       }
     ],
     "uses": [
@@ -339,20 +347,20 @@
         "label": "Zero-Knowledge Proof"
       },
       {
-        "id": "urn:ngm:class:ai-impact-assessment",
-        "label": "AI Impact Assessment"
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
       },
       {
-        "id": "urn:ngm:class:interpretability",
-        "label": "Interpretability"
+        "id": "urn:ngm:class:cryptographic-hash",
+        "label": "Cryptographic Hash"
       },
       {
-        "id": "urn:ngm:class:model-evaluation",
-        "label": "Model Evaluation"
+        "id": "urn:ngm:class:digital-signature",
+        "label": "Digital Signature"
       },
       {
-        "id": "urn:ngm:class:red-teaming",
-        "label": "Red Teaming"
+        "id": "urn:ngm:class:merkle-tree",
+        "label": "Merkle Tree"
       }
     ],
     "supports": [
@@ -387,6 +395,10 @@
         "label": "FATF (Financial Action Task Force)"
       },
       {
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
+      },
+      {
         "id": "urn:ngm:class:bletchley-declaration",
         "label": "Bletchley Declaration"
       },
@@ -395,7 +407,7 @@
         "label": "EU AI Act"
       },
       {
-        "id": "urn:ngm:class:g7-hiroshima-ai-process",
+        "id": "urn:ngm:class:hiroshima-ai-process",
         "label": "G7 Hiroshima AI Process"
       },
       {
@@ -405,10 +417,6 @@
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
         "label": "NIST AI Risk Management Framework"
-      },
-      {
-        "id": "urn:ngm:class:oecd-ai-principles",
-        "label": "OECD AI Principles"
       }
     ],
     "relatedTo": [
@@ -441,8 +449,8 @@
         "label": "Securities Regulation"
       },
       {
-        "id": "urn:ngm:class:ai-governance-framework",
-        "label": "AI Governance Framework"
+        "id": "urn:ngm:class:bitcoin",
+        "label": "Bitcoin"
       }
     ]
   },
@@ -521,5 +529,147 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://www.irs.gov/pub/irs-drop/rr-23-14.pdf"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://www.irs.gov/pub/irs-drop/rr-19-24.pdf"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://www.irs.gov/pub/irs-drop/rp-24-28.pdf"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/hmrc-internal-manuals/cryptoassets-manual"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://www.law.cornell.edu/uscode/text/26/1091"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://www.irs.gov/pub/irs-drop/n-14-21.pdf"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.irs.gov/newsroom/final-regulations-and-related-irs-guidance-for-reporting-by-brokers-on-sales-and-exchanges-of-digital-assets"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://www.irs.gov/pub/irs-drop/n-25-33.pdf"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.irs.gov/irb/2025-31_IRB"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/guidance/capital-gains-tax-rates-and-allowances"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/capital-gains-tax/allowances"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/hmrc-internal-manuals/cryptoassets-manual/crypto61000"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/guidance/reporting-cryptoasset-user-and-transaction-data"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://curia.europa.eu/juris/liste.jsf?num=C-264/14"
+    },
+    {
+      "id": "15",
+      "rel": "standard",
+      "resource": "https://www.gesetze-im-internet.de/estg/__23.html"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/BMF_Schreiben/Steuerarten/Einkommensteuer/2022-05-10-einzelfragen-ertragsteuerrechtliche-behandlung-virtueller-waehrungen-und-sonstiger-token.html"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.impots.gouv.fr/particulier/actifs-numeriques"
+    },
+    {
+      "id": "18",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/dir/2023/2226/oj/eng"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://taxation-customs.ec.europa.eu/taxation/tax-transparency-cooperation/administrative-co-operation-and-mutual-assistance/directive-administrative-cooperation-dac/dac8_en"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1524.htm"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/income-from-digital-tokens"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://www.ird.gov.hk/eng/tax/bus_cpt.htm"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://www.ato.gov.au/individuals-and-families/investments-and-assets/crypto-asset-investments"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://www.ato.gov.au/forms-and-instructions/capital-gains-tax-discount"
+    },
+    {
+      "id": "25",
+      "rel": "standard",
+      "resource": "https://www.incometaxindia.gov.in/w/income-tax-act-1961"
+    },
+    {
+      "id": "26",
+      "rel": "standard",
+      "resource": "https://www.oecd.org/content/dam/oecd/en/networks/global-forum-tax-transparency/step-by-step-guide-understanding-implementing-crypto-asset-reporting-framework.pdf"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://www.oecd.org/content/dam/oecd/en/networks/global-forum-tax-transparency/commitments-carf.pdf"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://www.oecd.org/content/dam/oecd/en/networks/global-forum-tax-transparency/crypto-asset-reporting-framework-monitoring-implementation-update-2025.pdf"
+    }
+  ]
 }

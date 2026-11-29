@@ -29,8 +29,8 @@
     "hasPart": [],
     "requires": [
       {
-        "id": "urn:ngm:class:centralised-control",
-        "label": "Centralised Control"
+        "id": "urn:ngm:class:centralised-governance",
+        "label": "Centralised Governance"
       }
     ],
     "enables": [],
@@ -254,6 +254,10 @@
         "label": "Principal Agent Problem"
       },
       {
+        "id": "urn:ngm:class:stakeholder-mapping",
+        "label": "Stakeholder Mapping"
+      },
+      {
         "id": "urn:ngm:class:stakeholder-theory",
         "label": "Stakeholder Theory"
       },
@@ -268,10 +272,6 @@
       {
         "id": "urn:ngm:class:data-governance",
         "label": "Data Governance"
-      },
-      {
-        "id": "urn:ngm:class:policy-management",
-        "label": "Policy Management"
       }
     ],
     "enables": [
@@ -288,6 +288,10 @@
         "label": "Community Governance"
       },
       {
+        "id": "urn:ngm:class:conflict-resolution",
+        "label": "Conflict Resolution"
+      },
+      {
         "id": "urn:ngm:class:dao-governance",
         "label": "DAO Governance"
       },
@@ -302,10 +306,6 @@
       {
         "id": "urn:ngm:class:digital-governance",
         "label": "Digital Governance"
-      },
-      {
-        "id": "urn:ngm:class:compliance",
-        "label": "Compliance"
       }
     ],
     "dependsOn": [
@@ -348,8 +348,8 @@
         "label": "COBIT Framework"
       },
       {
-        "id": "urn:ngm:class:iso-42001",
-        "label": "ISO 42001"
+        "id": "urn:ngm:class:iso-iec-42001",
+        "label": "ISO IEC 42001"
       },
       {
         "id": "urn:ngm:class:itil-framework",
@@ -364,16 +364,16 @@
         "label": "OECD Corporate Governance Principles"
       },
       {
+        "id": "urn:ngm:class:quadratic-voting",
+        "label": "Quadratic Voting"
+      },
+      {
+        "id": "urn:ngm:class:token-weighted-voting",
+        "label": "Token-Weighted Voting"
+      },
+      {
         "id": "urn:ngm:class:uk-corporate-governance-code",
         "label": "UK Corporate Governance Code"
-      },
-      {
-        "id": "urn:ngm:class:eu-ai-act",
-        "label": "EU AI Act"
-      },
-      {
-        "id": "urn:ngm:class:gdpr",
-        "label": "GDPR"
       }
     ],
     "contrastsWith": [
@@ -424,6 +424,10 @@
         "label": "Smart Contract"
       },
       {
+        "id": "urn:ngm:class:ai-governance",
+        "label": "AI Governance"
+      },
+      {
         "id": "urn:ngm:class:ai-governance-and-ethics",
         "label": "AI Governance and Ethics"
       },
@@ -438,10 +442,6 @@
       {
         "id": "urn:ngm:class:strategic-planning",
         "label": "Strategic Planning"
-      },
-      {
-        "id": "urn:ngm:class:infra-security-and-identity",
-        "label": "Security and Identity"
       }
     ],
     "uses": [
@@ -462,12 +462,12 @@
         "label": "Smart Contract"
       },
       {
-        "id": "urn:ngm:class:voting-systems",
-        "label": "Voting Systems"
+        "id": "urn:ngm:class:voting-system",
+        "label": "Voting System"
       },
       {
-        "id": "urn:ngm:class:audit-log",
-        "label": "Audit Log"
+        "id": "urn:ngm:class:audit-logging",
+        "label": "Audit Logging"
       },
       {
         "id": "urn:ngm:class:audit-trail",
@@ -484,8 +484,8 @@
         "label": "AI Governance Maturity Model"
       },
       {
-        "id": "urn:ngm:class:community-governance-model",
-        "label": "Community Governance Model"
+        "id": "urn:ngm:class:community-governance",
+        "label": "Community Governance"
       },
       {
         "id": "urn:ngm:class:compliance-monitoring",
@@ -500,16 +500,16 @@
         "label": "Digital Regulation"
       },
       {
+        "id": "urn:ngm:class:esg-reporting",
+        "label": "ESG Reporting"
+      },
+      {
         "id": "urn:ngm:class:ai-ethics",
         "label": "AI Ethics"
       },
       {
         "id": "urn:ngm:class:information-security",
         "label": "Information Security"
-      },
-      {
-        "id": "urn:ngm:class:privacy-engineering",
-        "label": "Privacy Engineering"
       }
     ],
     "standardizedBy": [
@@ -534,8 +534,8 @@
         "label": "ISO 27001"
       },
       {
-        "id": "urn:ngm:class:iso-42001",
-        "label": "ISO 42001"
+        "id": "urn:ngm:class:iso-iec-42001",
+        "label": "ISO IEC 42001"
       },
       {
         "id": "urn:ngm:class:nist-cybersecurity-framework",
@@ -578,6 +578,10 @@
         "label": "Data Protection Regulation"
       },
       {
+        "id": "urn:ngm:class:political-economy",
+        "label": "Political Economy"
+      },
+      {
         "id": "urn:ngm:class:tokenomics-governance",
         "label": "Tokenomics Governance"
       },
@@ -588,10 +592,6 @@
       {
         "id": "urn:ngm:class:regulatory-framework",
         "label": "Regulatory Framework"
-      },
-      {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
       }
     ]
   },
@@ -601,8 +601,8 @@
       "label": "Governance Structure"
     },
     {
-      "slug": "centralised-control",
-      "label": "Centralised Control"
+      "slug": "centralised-governance",
+      "label": "Centralised Governance"
     },
     {
       "slug": "decentralised-coordination",

@@ -71,10 +71,6 @@
       {
         "id": "urn:ngm:class:inference-compute",
         "label": "Inference-Time Compute"
-      },
-      {
-        "id": "urn:ngm:class:inference-compute",
-        "label": "Inference-Time Compute"
       }
     ],
     "implements": [
@@ -103,8 +99,8 @@
         "label": "RESTful API"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       }
     ],
     "uses": [
@@ -133,10 +129,6 @@
     ],
     "standardizedBy": [],
     "partOf": [
-      {
-        "id": "urn:ngm:class:multi-agent-orchestration",
-        "label": "Agent Orchestration"
-      },
       {
         "id": "urn:ngm:class:multi-agent-orchestration",
         "label": "Agent Orchestration"
@@ -262,10 +254,6 @@
       {
         "id": "urn:ngm:class:ai-application",
         "label": "AI Application"
-      },
-      {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
       },
       {
         "id": "urn:ngm:class:neural-network",

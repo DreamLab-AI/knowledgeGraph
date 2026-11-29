@@ -16,7 +16,6 @@ hasPart:
 requires:
   - urn:ngm:class:digital-identity
   - urn:ngm:class:graph-algorithms
-  - urn:ngm:class:graph-algorithms
 enables:
   - urn:ngm:class:community-detection
   - urn:ngm:class:recommendation-system
@@ -33,7 +32,7 @@ bridgesTo:
   - urn:ngm:class:decentralised-identity
   - urn:ngm:class:virtual-community-platform
 uses:
-  - urn:ngm:class:nostr-protocol
+  - urn:ngm:class:nostr
   - urn:ngm:class:activity-pub
   - urn:ngm:class:pagerank
 supports:

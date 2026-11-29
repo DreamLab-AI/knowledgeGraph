@@ -4,7 +4,7 @@ type: Class
 title: Fungible Token
 resource: urn:ngm:class:fungible-token
 domain: blockchain
-description: A blockchain token where each unit is identical and fully interchangeable with any other unit of the same type, analogous to traditional fiat currency. Fungibility is enforced at the protocol level via standards such as ERC-20, ensuring uniform value and seamless divisibility across all holders.
+description: A fungible token is a [[Token]] recorded on a [[Blockchain]] in which every unit is interchangeable with every other unit of the same type, so one unit is always worth exactly as much as another. Ownership is held as a balance rather than as a distinct item, which is what separates it from a [[NFT|Non-Fungible Token]].
 maturity: established
 quality: 0.72
 is-a:
@@ -41,10 +41,15 @@ relatedTo:
   - urn:ngm:class:deflationary-token
   - urn:ngm:class:tokenomics
   - urn:ngm:class:token-standard
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:erc-1155
+  - urn:ngm:class:erc-4626
+  - urn:ngm:class:asset-tokenisation
+  - urn:ngm:class:brc-20
+  - urn:ngm:class:solana
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T15:45:00Z"}
 verified: [{"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","at":"2026-10-05T18:59:14.000Z"}]
 ---
 
 # Fungible Token
 
-A blockchain token where each unit is identical and fully interchangeable with any other unit of the same type, analogous to traditional fiat currency. Fungibility is enforced at the protocol level via standards such as ERC-20, ensuring uniform value and seamless divisibility across all holders.
+A fungible token is a [[Token]] recorded on a [[Blockchain]] in which every unit is interchangeable with every other unit of the same type, so one unit is always worth exactly as much as another. Ownership is held as a balance rather than as a distinct item, which is what separates it from a [[NFT|Non-Fungible Token]].

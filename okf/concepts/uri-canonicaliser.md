@@ -9,20 +9,16 @@ maturity: established
 quality: 0.89
 is-a:
   - urn:ngm:class:infra-network-and-comms
-  - urn:ngm:class:identity-systems
+  - urn:ngm:class:identity-system
 hasPart:
   - urn:ngm:class:cryptographic-hash-function
   - urn:ngm:class:content-addressing
   - urn:ngm:class:scope-bearer
   - urn:ngm:class:slug-derivation
-  - urn:ngm:class:cryptographic-hash-function
 requires:
   - urn:ngm:class:bip-340
   - urn:ngm:class:json-data-interchange-format-serialisation
   - urn:ngm:class:sha-256
-  - urn:ngm:class:sha-256
-  - urn:ngm:class:json-data-interchange-format-serialisation
-  - urn:ngm:class:bip-340
   - urn:ngm:class:uri-rfc-8141
 enables:
   - urn:ngm:class:deterministic-serialisation
@@ -30,7 +26,7 @@ enables:
   - urn:ngm:class:content-addressing
   - urn:ngm:class:decentralised-resolution
 implements:
-  - urn:ngm:class:w3-c-did-core
+  - urn:ngm:class:w3-c-did
   - urn:ngm:class:rfc-8141-urn-syntax
   - urn:ngm:class:ietf-content-addressable-architecture
 bridgesTo:

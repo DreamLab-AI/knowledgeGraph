@@ -17,12 +17,12 @@ hasPart:
 requires:
   - urn:ngm:class:bandwidth
 enables:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:cloud-computing
 dependsOn:
   - urn:ngm:class:internet-protocol
 uses:
-  - urn:ngm:class:tcp-ip
+  - urn:ngm:class:internet-protocol-suite
 supports:
   - urn:ngm:class:real-time-communication
   - urn:ngm:class:interoperability

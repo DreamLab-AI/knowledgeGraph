@@ -9,7 +9,6 @@ maturity: emerging
 quality: 0.65
 is-a:
   - urn:ngm:class:ai-research-area
-  - urn:ngm:class:owl-thing
 hasPart:
   - urn:ngm:class:ontology
 requires:

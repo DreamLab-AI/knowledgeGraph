@@ -15,7 +15,7 @@ enables:
 contrastsWith:
   - urn:ngm:class:ro-berta
 bridgesTo:
-  - urn:ngm:class:ai-agent-system
+  - urn:ngm:class:ai-agent
 uses:
   - urn:ngm:class:transformer-architecture
   - urn:ngm:class:natural-language-processing

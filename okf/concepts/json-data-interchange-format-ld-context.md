@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: JSON-LD Context
 resource: urn:ngm:class:json-data-interchange-format-ld-context
-domain: ai
+domain: artificial-intelligence
 description: A JSON-LD Context is the machine-readable document or inline object that maps the shorthand terms and prefixes used in a JSON-LD document to their fully qualified IRIs in a target vocabulary or ontology. It serves as the bridge between the compact, human-readable JSON representation and the globally unambiguous RDF data model, enabling semantic interoperability across disparate systems. Contexts m
 maturity: established
 quality: 0.8
@@ -13,7 +13,7 @@ enables:
   - urn:ngm:class:knowledge-graph
   - urn:ngm:class:semantic-interoperability
 uses:
-  - urn:ngm:class:json-data-interchange-format-ld-1-1
+  - urn:ngm:class:json-data-interchange-format-ld
   - urn:ngm:class:sparql
 supports:
   - urn:ngm:class:ontology

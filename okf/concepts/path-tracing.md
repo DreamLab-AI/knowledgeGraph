@@ -19,7 +19,6 @@ implements:
   - urn:ngm:class:global-illumination
 contrastsWith:
   - urn:ngm:class:rasterization
-  - urn:ngm:class:rasterization
 bridgesTo:
   - urn:ngm:class:computer-graphics
 uses:

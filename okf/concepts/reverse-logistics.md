@@ -16,7 +16,7 @@ enables:
   - urn:ngm:class:deposit-return-scheme
   - urn:ngm:class:secondary-market
 dependsOn:
-  - urn:ngm:class:logistics-management
+  - urn:ngm:class:logistics
   - urn:ngm:class:supply-chain-visibility
 bridgesTo:
   - urn:ngm:class:artificial-intelligence

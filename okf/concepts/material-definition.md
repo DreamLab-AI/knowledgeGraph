@@ -16,7 +16,7 @@ hasPart:
   - urn:ngm:class:bidirectional-reflectance-distribution-function
   - urn:ngm:class:normal-map
 requires:
-  - urn:ngm:class:render-pipeline
+  - urn:ngm:class:rendering-pipeline
   - urn:ngm:class:gpu
 enables:
   - urn:ngm:class:photorealistic-rendering
@@ -35,7 +35,7 @@ standardizedBy:
   - urn:ngm:class:khronos-group
   - urn:ngm:class:material-x
 relatedTo:
-  - urn:ngm:class:open-usd
+  - urn:ngm:class:universal-scene-description
   - urn:ngm:class:gl-tf
   - urn:ngm:class:3-d-rendering
   - urn:ngm:class:scene-graph

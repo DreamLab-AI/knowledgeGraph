@@ -9,21 +9,17 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Equations relating a function to its derivatives, used to model how quantities change with respect to one or more independent variables; foundational to physics, engineering, biology, and modern machine-learning architectures such as neural ODEs.",
+  "definition": "A differential equation is an equation that relates an unknown function to one or more of its derivatives, so that the way a quantity changes determines the quantity itself. Differential equations are the standard mathematical language for dynamics in physics, engineering, biology, economics and, increasingly, machine learning. They divide into ordinary equations in one independent variable, partial equations in several, and stochastic equations driven by noise.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-research-area",
       "label": "AI Research Area"
-    },
-    {
-      "id": "urn:ngm:class:owl-thing",
-      "label": "owl:Thing"
     },
     {
       "id": "urn:ngm:class:mathematics",
@@ -64,8 +60,8 @@
         "label": "Initial Value Problem"
       },
       {
-        "id": "urn:ngm:class:neural-ode",
-        "label": "Neural ODE"
+        "id": "urn:ngm:class:neural-ordinary-differential-equation",
+        "label": "Neural Ordinary Differential Equation"
       }
     ],
     "requires": [
@@ -96,11 +92,11 @@
         "label": "Numerical Methods"
       },
       {
-        "id": "urn:ngm:class:dynamical-systems-theory",
-        "label": "Dynamical Systems Theory"
+        "id": "urn:ngm:class:dynamical-systems",
+        "label": "Dynamical Systems"
       },
       {
-        "id": "urn:ngm:class:neural-ode",
+        "id": "urn:ngm:class:neural-ordinary-differential-equation",
         "label": "Neural ODE"
       },
       {
@@ -186,8 +182,8 @@
         "label": "Difference Equations"
       },
       {
-        "id": "urn:ngm:class:stochastic-processes",
-        "label": "Stochastic Processes"
+        "id": "urn:ngm:class:stochastic-process",
+        "label": "Stochastic Process"
       },
       {
         "id": "urn:ngm:class:discrete-mathematics",
@@ -216,10 +212,6 @@
       {
         "id": "urn:ngm:class:laplace-transform",
         "label": "Laplace Transform"
-      },
-      {
-        "id": "urn:ngm:class:finite-element-analysis",
-        "label": "Finite Element Method"
       },
       {
         "id": "urn:ngm:class:fourier-analysis",
@@ -274,7 +266,7 @@
         "label": "IEEE"
       },
       {
-        "id": "urn:ngm:class:society-for-industrial-and-applied-mathematics",
+        "id": "urn:ngm:class:siam",
         "label": "Society for Industrial and Applied Mathematics"
       }
     ],
@@ -597,12 +589,12 @@
         "label": "Association Rule Learning"
       },
       {
-        "id": "urn:ngm:class:data-governance",
-        "label": "Data Governance"
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
       },
       {
-        "id": "urn:ngm:class:geospatial-feature-extraction",
-        "label": "Geospatial Feature Extraction"
+        "id": "urn:ngm:class:data-governance",
+        "label": "Data Governance"
       }
     ],
     "uses": [
@@ -627,7 +619,7 @@
         "label": "GPU Computing"
       },
       {
-        "id": "urn:ngm:class:mpi",
+        "id": "urn:ngm:class:message-passing-interface",
         "label": "MPI"
       },
       {
@@ -657,8 +649,8 @@
         "label": "Bayesian Optimisation"
       },
       {
-        "id": "urn:ngm:class:diffusion-models",
-        "label": "Diffusion Models"
+        "id": "urn:ngm:class:diffusion-model",
+        "label": "Diffusion Model"
       },
       {
         "id": "urn:ngm:class:gradient-descent",
@@ -675,8 +667,8 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -691,8 +683,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -746,8 +738,8 @@
       "label": "Numerical Methods"
     },
     {
-      "slug": "dynamical-systems-theory",
-      "label": "Dynamical Systems Theory"
+      "slug": "dynamical-systems",
+      "label": "Dynamical Systems"
     },
     {
       "slug": "complex-systems",
@@ -780,12 +772,36 @@
       "label": "Control Theory"
     },
     {
-      "slug": "dynamical-systems-theory",
-      "label": "Dynamical Systems Theory"
+      "slug": "dynamical-systems",
+      "label": "Dynamical Systems"
+    },
+    {
+      "slug": "fluid-dynamics",
+      "label": "Fluid Dynamics"
+    },
+    {
+      "slug": "lagrangian-mechanics",
+      "label": "Lagrangian Mechanics"
+    },
+    {
+      "slug": "lyapunov-stability-theory",
+      "label": "Lyapunov Stability Theory"
+    },
+    {
+      "slug": "mathematics",
+      "label": "Mathematics"
     },
     {
       "slug": "numerical-methods",
       "label": "Numerical Methods"
+    },
+    {
+      "slug": "physics-informed-neural-network",
+      "label": "Physics-Informed Neural Network"
+    },
+    {
+      "slug": "siam",
+      "label": "SIAM"
     },
     {
       "slug": "stochastic-process",
@@ -796,5 +812,137 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://journals.ametsoc.org/view/journals/atsc/20/2/1520-0469_1963_020_0130_dnf_2_0_co_2.xml"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.claymath.org/news/navier-stokes-announcement/"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://mathworld.wolfram.com/MillenniumPrizeProblems.html"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.jstor.org/stable/1831029"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1303.5113"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/0771-050X(80)90013-3"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://sciml.ai/news/2026/07/28/OrdinaryDiffEqv7/index.html"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1806.07366"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://github.com/rtqichen/torchdiffeq"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1907.03907"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1810.01367"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2005.08926"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1905.09883"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2202.02435"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2006.11239"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2011.13456"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2206.00927"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2210.02747"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2403.03206"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.sciencedirect.com/science/article/pii/S0021999118307125"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2010.08895"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1707.02568"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1708.07469"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2001.04385"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://www.ecmwf.int/en/about/media-centre/news/2025/ecmwfs-ensemble-ai-forecasts-become-operational"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://www.ecmwf.int/en/forecasts/dataset/aifs-machine-learning-data"
+    }
+  ]
 }

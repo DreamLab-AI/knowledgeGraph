@@ -4,7 +4,7 @@ type: Class
 title: Human in the Loop
 resource: urn:ngm:class:human-in-the-loop
 domain: artificial-intelligence
-description: A design pattern and operational approach for artificial intelligence systems in which human judgment, decision-making, or validation is integrated as an essential component of the AI system's decision cycle, requiring active human participation at critical points before AI-generated outputs are finalised or actions are executed, thereby ensuring meaningful human control, accountability, and the a
+description: Human in the loop (HITL) is a design pattern for automated and AI systems in which a person takes part in each consequential decision cycle, reviewing, approving, correcting or supplying data before an output is finalised or an action executed. It differs from human-on-the-loop supervision, where a person monitors an autonomous system and intervenes only by exception. The term covers both live dec
 maturity: draft
 quality: 0.72
 is-a:
@@ -16,11 +16,10 @@ requires:
   - urn:ngm:class:human-computer-interaction
 enables:
   - urn:ngm:class:error-correction
-  - urn:ngm:class:alignment
+  - urn:ngm:class:ai-alignment
   - urn:ngm:class:accountability
   - urn:ngm:class:ai-governance
   - urn:ngm:class:audit-trail
-  - urn:ngm:class:alignment
 dependsOn:
   - urn:ngm:class:ai-monitoring
 contrastsWith:
@@ -40,9 +39,9 @@ relatedTo:
   - urn:ngm:class:employment-social-contract-under-automation
   - urn:ngm:class:annotated-dataset
   - urn:ngm:class:informed-consent
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T01:00:00Z"}
 ---
 
 # Human in the Loop
 
-A design pattern and operational approach for artificial intelligence systems in which human judgment, decision-making, or validation is integrated as an essential component of the AI system's decision cycle, requiring active human participation at critical points before AI-generated outputs are finalised or actions are executed, thereby ensuring meaningful human control, accountability, and the application of human values and contextual understanding to consequential AI-assisted decisions.
+Human in the loop (HITL) is a design pattern for automated and AI systems in which a person takes part in each consequential decision cycle, reviewing, approving, correcting or supplying data before an output is finalised or an action executed. It differs from human-on-the-loop supervision, where a person monitors an autonomous system and intervenes only by exception. The term covers both live decision oversight and human input during training, such as labelling and feedback.

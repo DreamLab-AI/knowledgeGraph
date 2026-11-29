@@ -10,7 +10,6 @@ quality: 0.72
 is-a:
   - urn:ngm:class:blockchain
   - urn:ngm:class:network-component
-  - urn:ngm:class:blockchain-domain
 requires:
   - urn:ngm:class:bitcoin-proof-of-work-protocol
   - urn:ngm:class:federation
@@ -26,17 +25,16 @@ implements:
   - urn:ngm:class:sidechain
   - urn:ngm:class:confidential-transactions
 contrastsWith:
-  - urn:ngm:class:bitcoin-proof-of-work-protocol-lightning-network
+  - urn:ngm:class:lightning-network
   - urn:ngm:class:rollup
 bridgesTo:
   - urn:ngm:class:digital-asset
   - urn:ngm:class:institutional-finance
   - urn:ngm:class:exchange-infrastructure
-  - urn:ngm:class:bitcoin-proof-of-work-protocol-lightning-network
-  - urn:ngm:class:digital-asset-domain
+  - urn:ngm:class:lightning-network
 uses:
   - urn:ngm:class:elements-project
-  - urn:ngm:class:multisig
+  - urn:ngm:class:multisignature
 partOf:
   - urn:ngm:class:bitcoin-proof-of-work-protocol-layer-2
 relatedTo:

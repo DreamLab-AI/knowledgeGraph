@@ -18,7 +18,7 @@ requires:
   - urn:ngm:class:network-connectivity
   - urn:ngm:class:stratum-protocol
 enables:
-  - urn:ngm:class:distributed-ledger-technology
+  - urn:ngm:class:distributed-ledger
   - urn:ngm:class:block-validation
 dependsOn:
   - urn:ngm:class:hash-rate
@@ -39,6 +39,7 @@ uses:
 partOf:
   - urn:ngm:class:proof-of-work
   - urn:ngm:class:blockchain-network
+  - urn:ngm:class:blockchain
 relatedTo:
   - urn:ngm:class:block-reward
   - urn:ngm:class:transaction-fee
@@ -46,7 +47,7 @@ relatedTo:
   - urn:ngm:class:mempool
   - urn:ngm:class:51-attack
   - urn:ngm:class:difficulty-adjustment
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:owl-lift/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Mining Pool

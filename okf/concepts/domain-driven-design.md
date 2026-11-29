@@ -21,16 +21,15 @@ implements:
 contrastsWith:
   - urn:ngm:class:domain-model
 bridgesTo:
-  - urn:ngm:class:microservices-architecture
+  - urn:ngm:class:microservices
 uses:
   - urn:ngm:class:entity
 supports:
   - urn:ngm:class:microservices
-  - urn:ngm:class:microservices-architecture
+  - urn:ngm:class:microservices
 partOf:
   - urn:ngm:class:software-architecture
 relatedTo:
-  - urn:ngm:class:software-architecture
   - urn:ngm:class:event-sourcing
   - urn:ngm:class:cqrs
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}

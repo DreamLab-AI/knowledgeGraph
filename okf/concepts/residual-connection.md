@@ -4,7 +4,7 @@ type: Class
 title: Residual Connection
 resource: urn:ngm:class:residual-connection
 domain: artificial-intelligence
-description: A neural network connection that adds the input of a layer directly to its output, forming a skip connection that enables stable gradient flow during backpropagation in very deep architectures. Residual connections mitigate the vanishing gradient problem and allow networks of hundreds of layers to be trained effectively, forming a foundational component of ResNet and Transformer architectures.
+description: A residual connection, also called a skip connection or shortcut, is a path in a neural network that adds the input of a layer or block to that block's output, so the block learns only a correction to its input. Introduced with ResNet in 2015, it keeps gradients flowing through very deep networks and is now a standard part of convolutional, Transformer and many other architectures.
 maturity: emerging
 quality: 0.5
 is-a:
@@ -19,9 +19,9 @@ partOf:
 relatedTo:
   - urn:ngm:class:layer-normalisation
   - urn:ngm:class:activation-function
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:30:00Z"}
 ---
 
 # Residual Connection
 
-A neural network connection that adds the input of a layer directly to its output, forming a skip connection that enables stable gradient flow during backpropagation in very deep architectures. Residual connections mitigate the vanishing gradient problem and allow networks of hundreds of layers to be trained effectively, forming a foundational component of ResNet and Transformer architectures.
+A residual connection, also called a skip connection or shortcut, is a path in a neural network that adds the input of a layer or block to that block's output, so the block learns only a correction to its input. Introduced with ResNet in 2015, it keeps gradients flowing through very deep networks and is now a standard part of convolutional, Transformer and many other architectures.

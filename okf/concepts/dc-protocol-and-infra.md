@@ -10,7 +10,7 @@ quality: 0.8
 is-a:
   - urn:ngm:class:distributed-collaboration
 hasPart:
-  - urn:ngm:class:nostr-protocol
+  - urn:ngm:class:nostr
   - urn:ngm:class:ipfs
   - urn:ngm:class:crdt
   - urn:ngm:class:version-control

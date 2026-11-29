@@ -12,7 +12,7 @@ is-a:
 enables:
   - urn:ngm:class:tiny-ml
   - urn:ngm:class:on-device-learning
-  - urn:ngm:class:edge-ai-system
+  - urn:ngm:class:edge-ai
 uses:
   - urn:ngm:class:neural-network
   - urn:ngm:class:transfer-learning
@@ -20,7 +20,7 @@ uses:
 relatedTo:
   - urn:ngm:class:model-compression-for-edge
   - urn:ngm:class:model-pruning-for-edge-deployment
-  - urn:ngm:class:neural-network-quantisation
+  - urn:ngm:class:quantisation
   - urn:ngm:class:edge-computing
   - urn:ngm:class:deep-learning
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}

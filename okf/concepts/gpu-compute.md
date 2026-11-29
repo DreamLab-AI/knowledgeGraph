@@ -13,7 +13,6 @@ hasPart:
   - urn:ngm:class:tensor-core
   - urn:ngm:class:cuda
   - urn:ngm:class:high-bandwidth-memory
-  - urn:ngm:class:cuda
 requires:
   - urn:ngm:class:cuda
   - urn:ngm:class:nvlink
@@ -27,7 +26,7 @@ enables:
   - urn:ngm:class:scientific-computing
   - urn:ngm:class:diffusion-model
 contrastsWith:
-  - urn:ngm:class:tpu
+  - urn:ngm:class:tensor-processing-unit
   - urn:ngm:class:cpu-compute
   - urn:ngm:class:neuromorphic-computing
 bridgesTo:

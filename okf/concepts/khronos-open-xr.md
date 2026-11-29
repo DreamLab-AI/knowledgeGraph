@@ -10,7 +10,6 @@ quality: 0.6
 is-a:
   - urn:ngm:class:spatial-computing
   - urn:ngm:class:sc-standards-and-interop
-  - urn:ngm:class:spatial-computing-domain
 requires:
   - urn:ngm:class:open-xr
 enables:

@@ -21,7 +21,7 @@ enables:
 dependsOn:
   - urn:ngm:class:internet-of-things
 bridgesTo:
-  - urn:ngm:class:mesh-networking
+  - urn:ngm:class:mesh-network
 uses:
   - urn:ngm:class:rfid
   - urn:ngm:class:bluetooth-low-energy

@@ -20,10 +20,6 @@
     {
       "id": "urn:ngm:class:ai-research-area",
       "label": "AI Research Area"
-    },
-    {
-      "id": "urn:ngm:class:owl-thing",
-      "label": "owl:Thing"
     }
   ],
   "entityType": "Class",
@@ -60,8 +56,8 @@
         "label": "Probability Theory"
       },
       {
-        "id": "urn:ngm:class:stochastic-processes",
-        "label": "Stochastic Processes"
+        "id": "urn:ngm:class:stochastic-process",
+        "label": "Stochastic Process"
       },
       {
         "id": "urn:ngm:class:information-theory",
@@ -278,6 +274,10 @@
       "label": "Bayes Filter"
     },
     {
+      "slug": "mathematics",
+      "label": "Mathematics"
+    },
+    {
       "slug": "number-theory",
       "label": "Number Theory"
     },
@@ -292,10 +292,6 @@
     {
       "slug": "stochastic-process",
       "label": "Stochastic Process"
-    },
-    {
-      "slug": "stochastic-processes",
-      "label": "Stochastic Processes"
     }
   ],
   "reviewBinding": {

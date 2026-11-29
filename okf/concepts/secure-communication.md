@@ -22,7 +22,7 @@ dependsOn:
 implements:
   - urn:ngm:class:end-to-end-encryption
   - urn:ngm:class:signal-protocol
-  - urn:ngm:class:vpn
+  - urn:ngm:class:virtual-private-network
 bridgesTo:
   - urn:ngm:class:data-governance
   - urn:ngm:class:iot-security

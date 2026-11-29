@@ -12,11 +12,10 @@ is-a:
 hasPart:
   - urn:ngm:class:content-generation
   - urn:ngm:class:behavioural-analytics
-  - urn:ngm:class:content-generation
 requires:
   - urn:ngm:class:user-profiling
-  - urn:ngm:class:recommendation-systems
-  - urn:ngm:class:real-time-data-processing
+  - urn:ngm:class:recommendation-system
+  - urn:ngm:class:real-time-processing
   - urn:ngm:class:data-collection
 enables:
   - urn:ngm:class:user-engagement
@@ -28,7 +27,6 @@ dependsOn:
   - urn:ngm:class:edge-computing
 contrastsWith:
   - urn:ngm:class:shared-virtual-space
-  - urn:ngm:class:shared-virtual-space
   - urn:ngm:class:static-virtual-experience
 bridgesTo:
   - urn:ngm:class:federated-identity
@@ -39,7 +37,6 @@ uses:
   - urn:ngm:class:natural-language-processing
   - urn:ngm:class:avatar-system
   - urn:ngm:class:spatial-audio
-  - urn:ngm:class:avatar-system
 relatedTo:
   - urn:ngm:class:metaverse
   - urn:ngm:class:extended-reality

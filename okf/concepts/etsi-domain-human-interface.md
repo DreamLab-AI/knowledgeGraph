@@ -11,7 +11,7 @@ is-a:
   - urn:ngm:class:sc-interaction
 hasPart:
   - urn:ngm:class:etsi-domain-human-interface-ux
-  - urn:ngm:class:accessibility-standards
+  - urn:ngm:class:accessibility-standard
 requires:
   - urn:ngm:class:virtual-environment
   - urn:ngm:class:telecollaboration

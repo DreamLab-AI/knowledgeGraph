@@ -15,7 +15,7 @@ requires:
   - urn:ngm:class:real-time-rendering
 enables:
   - urn:ngm:class:virtual-scouting
-  - urn:ngm:class:virtual-production-pipeline
+  - urn:ngm:class:virtual-production-workflow
 uses:
   - urn:ngm:class:game-engine
   - urn:ngm:class:virtual-production-volume

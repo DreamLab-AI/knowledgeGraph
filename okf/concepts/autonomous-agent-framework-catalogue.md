@@ -4,7 +4,7 @@ type: Class
 title: Autonomous Agent Framework Catalogue
 resource: urn:ngm:class:autonomous-agent-framework-catalogue
 domain: artificial-intelligence
-description: A curated catalogue of open-source and commercial autonomous agent frameworks and projects, spanning general-purpose agents (AutoGPT, BabyAGI, CAMEL), coding agents (GPT Engineer, SWE-Agent), productivity agents, research agents, and DIY framework scaffolds (CrewAI, MetaGPT, AutoGen). The list provides practitioners with an entry point into the rapidly expanding agentic AI ecosystem.
+description: An autonomous agent framework catalogue is a classified survey of the open-source and commercial software projects that wrap a large language model in a loop of planning, tool use and memory so that it can pursue a goal with limited human supervision. It groups projects by purpose (general-purpose agents, multi-agent scaffolds, coding agents and memory systems) and records how the field has consol
 maturity: emerging
 quality: 0.5
 is-a:
@@ -18,9 +18,9 @@ uses:
 relatedTo:
   - urn:ngm:class:reinforcement-learning
   - urn:ngm:class:natural-language-processing
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:21:15Z"}
 ---
 
 # Autonomous Agent Framework Catalogue
 
-A curated catalogue of open-source and commercial autonomous agent frameworks and projects, spanning general-purpose agents (AutoGPT, BabyAGI, CAMEL), coding agents (GPT Engineer, SWE-Agent), productivity agents, research agents, and DIY framework scaffolds (CrewAI, MetaGPT, AutoGen). The list provides practitioners with an entry point into the rapidly expanding agentic AI ecosystem.
+An autonomous agent framework catalogue is a classified survey of the open-source and commercial software projects that wrap a large language model in a loop of planning, tool use and memory so that it can pursue a goal with limited human supervision. It groups projects by purpose (general-purpose agents, multi-agent scaffolds, coding agents and memory systems) and records how the field has consolidated since the 2023 wave of experiments.

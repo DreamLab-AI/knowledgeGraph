@@ -100,8 +100,8 @@
         "label": "Spatial Presence"
       },
       {
-        "id": "urn:ngm:class:teleoperation-systems",
-        "label": "Teleoperation Systems"
+        "id": "urn:ngm:class:teleoperation",
+        "label": "Teleoperation"
       }
     ],
     "requires": [
@@ -110,8 +110,8 @@
         "label": "Display Technology"
       },
       {
-        "id": "urn:ngm:class:low-latency-networking",
-        "label": "Low-Latency Networking"
+        "id": "urn:ngm:class:low-latency-network",
+        "label": "Low-Latency Network"
       },
       {
         "id": "urn:ngm:class:real-time-communication",
@@ -226,8 +226,8 @@
         "label": "Decentralised Autonomous Organisation"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:spatial-computing",
@@ -389,8 +389,8 @@
   ],
   "backlinks": [
     {
-      "slug": "teleoperation-systems",
-      "label": "Teleoperation Systems"
+      "slug": "teleoperation",
+      "label": "Teleoperation"
     }
   ],
   "reviewBinding": {

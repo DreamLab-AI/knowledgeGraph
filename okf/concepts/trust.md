@@ -4,7 +4,7 @@ type: Class
 title: Trust
 resource: urn:ngm:class:trust
 domain: governance
-description: Trust is a cognitive, relational, and institutional disposition in which an agent accepts vulnerability to the actions of another party based on a positive expectation that the trusted party will act competently, honestly, and benevolently toward the trusting party's interests. In sociotechnical and AI contexts, trust extends beyond interpersonal relationships to encompass institutional trust in o
+description: "Trust is a willingness to accept vulnerability to the actions of another party, based on a positive expectation that the party will act competently, honestly and with regard for one's interests. It operates between individuals, towards institutions, and towards technical systems, and it is both a psychological state and a design property of engineered arrangements. In computing it is increasingly "
 maturity: established
 quality: 0.74
 is-a:
@@ -47,10 +47,9 @@ relatedTo:
   - urn:ngm:class:reputation-system
   - urn:ngm:class:accountability
   - urn:ngm:class:legitimacy
-  - urn:ngm:class:reputation-system
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T22:00:00Z"}
 ---
 
 # Trust
 
-Trust is a cognitive, relational, and institutional disposition in which an agent accepts vulnerability to the actions of another party based on a positive expectation that the trusted party will act competently, honestly, and benevolently toward the trusting party's interests. In sociotechnical and AI contexts, trust extends beyond interpersonal relationships to encompass institutional trust in organisations, systems trust in technological artefacts, and algorithmic trust in AI decision-making processes. Trust is simultaneously a psychological state, a social institution, and a design property of engineered systems; its calibration — whether systems are trusted appropriately, excessively, or insufficiently — carries profound implications for human welfare, democratic function, and the responsible deployment of AI. Across distributed and decentralised architectures, trust is increasingly operationalised via cryptographic attestation, verifiable credentials, and reputation mechanisms that replace reliance on a single central authority.
+Trust is a willingness to accept vulnerability to the actions of another party, based on a positive expectation that the party will act competently, honestly and with regard for one's interests. It operates between individuals, towards institutions, and towards technical systems, and it is both a psychological state and a design property of engineered arrangements. In computing it is increasingly supported by cryptographic attestation, credentials and reputation mechanisms rather than by personal acquaintance.

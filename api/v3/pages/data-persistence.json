@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Data Persistence is the property of data surviving beyond the lifetime of the process, session, or physical medium that created it, encompassing all mechanisms and design patterns \u2014 relational databases, distributed file systems, append-only event logs, object stores, and key-value stores \u2014 that guarantee this durability. In transactional systems, persistence is formalised through the ACID properties (Atomicity, Consistency, Isolation, Durability), where the Durability guarantee ensures committed transactions survive system failure by means of write-ahead logging and fsync operations. Beyond single-node databases, distributed systems trade aspects of consistency for availability and partition tolerance as described in the CAP theorem and the PACELC model, producing a spectrum of persistence strategies from strongly consistent relational systems to eventually consistent distributed NoSQL stores. The selection of a persistence strategy profoundly shapes a system's fault tolerance, latency, throughput, and operational complexity.",
+  "definition": "Data persistence is the property of data outliving the process, session or machine that created it, so that it can be read back after a restart, power loss or hardware failure. It is delivered by a layered set of mechanisms: logging and flushing on a single node, replication and consensus across nodes, and redundant object or file stores at cloud scale. Choosing among them fixes a system's durability, latency, consistency and operating cost.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:data-management",
@@ -46,8 +46,8 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:database-system",
-        "label": "Database System"
+        "id": "urn:ngm:class:database",
+        "label": "Database"
       },
       {
         "id": "urn:ngm:class:storage-engine",
@@ -152,8 +152,8 @@
         "label": "CQRS Pattern"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       }
     ],
     "standardizedBy": [],
@@ -173,20 +173,16 @@
         "label": "Distributed Computing"
       },
       {
-        "id": "urn:ngm:class:replication-system",
-        "label": "Replication System"
+        "id": "urn:ngm:class:replication",
+        "label": "Replication"
       },
       {
-        "id": "urn:ngm:class:data-serialization",
+        "id": "urn:ngm:class:serialisation",
         "label": "Data Serialisation"
       },
       {
         "id": "urn:ngm:class:backup-and-recovery",
         "label": "Backup and Recovery"
-      },
-      {
-        "id": "urn:ngm:class:data-serialization",
-        "label": "Data Serialisation"
       }
     ]
   },
@@ -316,8 +312,8 @@
         "label": "Distributed Collaboration"
       },
       {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
       }
     ],
     "contrastsWith": [
@@ -364,6 +360,12 @@
         "label": "Digital Twin"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:ai-infrastructure",
@@ -404,8 +406,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -454,12 +456,16 @@
       "label": "Data Storage"
     },
     {
-      "slug": "database-system",
-      "label": "Database System"
+      "slug": "database",
+      "label": "Database"
     },
     {
       "slug": "memory-bank",
       "label": "Memory Bank"
+    },
+    {
+      "slug": "state-persistence",
+      "label": "State Persistence"
     },
     {
       "slug": "storage-layer",
@@ -474,5 +480,102 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.postgresql.org/docs/current/wal-intro.html"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.postgresql.org/docs/current/high-availability.html"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://raft.github.io/raft.pdf"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://research.google/pubs/spanner-googles-globally-distributed-database/"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/564585.564601"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.cs.umd.edu/~abadi/papers/abadi-pacelc.pdf"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/DataDurability.html"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://aws.amazon.com/s3/faqs/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/3035918.3056101"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://neon.com/storage"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.databricks.com/blog/databricks-neon"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.databricks.com/blog/databricks-lakebase-generally-available"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://kafka.apache.org/blog/2025/03/18/apache-kafka-4.0.0-release-announcement/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.tomshardware.com/pc-components/ssds/intel-schedules-the-end-of-its-200-series-optane-memory-dimms-shipments-to-draw-to-an-end-in-late-2025"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://computeexpresslink.org/blog/from-nvdimm-n-to-cxl-persistent-memory-bringing-persistence-to-the-memory-fabric-4635/"
+    },
+    {
+      "id": "16",
+      "rel": "standard",
+      "resource": "https://computeexpresslink.org/wp-content/uploads/2024/12/CXL_3.2-Spec-Announcement_FINAL-1.pdf"
+    },
+    {
+      "id": "17",
+      "rel": "standard",
+      "resource": "https://www.businesswire.com/news/home/20251118275848/en/CXL-Consortium-Releases-the-Compute-Express-Link-4.0-Specification-Increasing-Speed-and-Bandwidth"
+    },
+    {
+      "id": "18",
+      "rel": "standard",
+      "resource": "https://gdpr-info.eu/art-17-gdpr/"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.postgresql.org/about/news/postgresql-18-released-3142/"
+    }
+  ]
 }

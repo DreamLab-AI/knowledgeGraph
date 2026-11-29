@@ -4,7 +4,7 @@
   "slug": "informed-decision-making",
   "public": true,
   "classIri": "urn:ngm:class:informed-decision-making",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
@@ -164,16 +164,16 @@
         "label": "Multi-Criteria Decision Analysis"
       },
       {
+        "id": "urn:ngm:class:reward-function",
+        "label": "Reward Function"
+      },
+      {
         "id": "urn:ngm:class:utility-theory",
         "label": "Utility Theory"
       },
       {
         "id": "urn:ngm:class:value-function",
         "label": "Value Function"
-      },
-      {
-        "id": "urn:ngm:class:autonomous-driving",
-        "label": "Autonomous Driving"
       }
     ],
     "requires": [
@@ -462,8 +462,8 @@
         "label": "NIST AI Risk Management Framework"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:alan-turing-institute",
@@ -490,10 +490,6 @@
         "label": "Predictive Analytics"
       },
       {
-        "id": "urn:ngm:class:cognitive-science",
-        "label": "Cognitive Science"
-      },
-      {
         "id": "urn:ngm:class:control-theory",
         "label": "Control Theory"
       },
@@ -510,8 +506,12 @@
         "label": "Natural Language Processing"
       },
       {
-        "id": "urn:ngm:class:operations-research",
-        "label": "Operations Research"
+        "id": "urn:ngm:class:spatial-computing",
+        "label": "Spatial Computing"
+      },
+      {
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       }
     ]
   },

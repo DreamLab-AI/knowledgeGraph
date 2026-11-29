@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A Digital Identity Wallet is a software application \u2014 typically running on a smartphone, secure element, or cloud-hosted enclave \u2014 that stores, manages, and selectively presents cryptographically signed digital credentials (verifiable credentials, mobile driving licences, electronic identity atte...",
+  "definition": "A Digital Identity Wallet is a holder-controlled software application, usually on a smartphone, that securely stores cryptographic keys and digitally signed credentials (such as identity attributes, mobile driving licences and attestations) and presents them to relying parties, disclosing only the attributes a transaction needs. In the European Union its regulated form is the European Digital Identity Wallet defined in Regulation (EU) 2024/1183, which requires each Member State to provide at least one wallet within 24 months of the entry into force of the Commission's implementing acts.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:network-component",
@@ -26,8 +26,8 @@
       "label": "Token and Asset"
     },
     {
-      "id": "urn:ngm:class:identity-management-system",
-      "label": "Identity Management System"
+      "id": "urn:ngm:class:identity-management",
+      "label": "Identity Management"
     },
     {
       "id": "urn:ngm:class:cryptographic-key-container",
@@ -70,10 +70,6 @@
       {
         "id": "urn:ngm:class:private-key-store",
         "label": "Private Key Store"
-      },
-      {
-        "id": "urn:ngm:class:biometric-authentication",
-        "label": "Biometric Authentication Subsystem"
       },
       {
         "id": "urn:ngm:class:credential-schema-registry",
@@ -170,8 +166,8 @@
         "label": "Decentralised Identifier"
       },
       {
-        "id": "urn:ngm:class:trust-frameworks",
-        "label": "Trust Frameworks"
+        "id": "urn:ngm:class:trust-framework",
+        "label": "Trust Framework"
       },
       {
         "id": "urn:ngm:class:hardware-security-module",
@@ -296,8 +292,8 @@
         "label": "GDPR"
       },
       {
-        "id": "urn:ngm:class:nist-800-63",
-        "label": "NIST 800-63"
+        "id": "urn:ngm:class:nist-sp-800-63",
+        "label": "NIST SP 800-63"
       },
       {
         "id": "urn:ngm:class:online-safety-act-2023",
@@ -375,19 +371,10 @@
       {
         "id": "urn:ngm:class:self-sovereign-identity",
         "label": "Self Sovereign Identity"
-      },
-      {
-        "id": "urn:ngm:class:wallet",
-        "label": "Payment Wallet"
       }
     ]
   },
   "inferredSuperClasses": [
-    {
-      "id": "urn:ngm:class:access-control-system",
-      "label": "Access Control System",
-      "slug": "access-control-system"
-    },
     {
       "id": "urn:ngm:class:bc-network-component",
       "label": "Network Component (Blockchain)",
@@ -409,16 +396,6 @@
       "slug": "dc-protocol-and-infra"
     },
     {
-      "id": "urn:ngm:class:digital-infrastructure",
-      "label": "Digital Infrastructure",
-      "slug": "digital-infrastructure"
-    },
-    {
-      "id": "urn:ngm:class:governance-framework",
-      "label": "Governance Framework",
-      "slug": "governance-framework"
-    },
-    {
       "id": "urn:ngm:class:infra-security-and-identity",
       "label": "Security and Identity",
       "slug": "infra-security-and-identity"
@@ -429,24 +406,9 @@
       "slug": "network-architecture"
     },
     {
-      "id": "urn:ngm:class:security-architecture",
-      "label": "Security Architecture",
-      "slug": "security-architecture"
-    },
-    {
-      "id": "urn:ngm:class:zero-trust-architecture",
-      "label": "Zero Trust Architecture",
-      "slug": "zero-trust-architecture"
-    },
-    {
       "id": "urn:ngm:class:ai-model-architecture",
       "label": "AI Model Architecture",
       "slug": "ai-model-architecture"
-    },
-    {
-      "id": "urn:ngm:class:authorisation-mechanism",
-      "label": "Authorisation Mechanism",
-      "slug": "authorisation-mechanism"
     },
     {
       "id": "urn:ngm:class:cat-ai-infrastructure",
@@ -454,29 +416,9 @@
       "slug": "cat-ai-infrastructure"
     },
     {
-      "id": "urn:ngm:class:cybersecurity",
-      "label": "Cybersecurity",
-      "slug": "cybersecurity"
-    },
-    {
       "id": "urn:ngm:class:distributed-collaboration",
       "label": "Distributed Collaboration",
       "slug": "distributed-collaboration"
-    },
-    {
-      "id": "urn:ngm:class:governance-control",
-      "label": "Governance Control",
-      "slug": "governance-control"
-    },
-    {
-      "id": "urn:ngm:class:information-security-system",
-      "label": "Information Security System",
-      "slug": "information-security-system"
-    },
-    {
-      "id": "urn:ngm:class:infra-computing-and-cloud",
-      "label": "Computing and Cloud",
-      "slug": "infra-computing-and-cloud"
     },
     {
       "id": "urn:ngm:class:infra-data-management",
@@ -484,34 +426,9 @@
       "slug": "infra-data-management"
     },
     {
-      "id": "urn:ngm:class:infra-legal-and-regulatory",
-      "label": "Legal and Regulatory",
-      "slug": "infra-legal-and-regulatory"
-    },
-    {
       "id": "urn:ngm:class:infrastructure",
       "label": "Infrastructure",
       "slug": "infrastructure"
-    },
-    {
-      "id": "urn:ngm:class:organisational-framework",
-      "label": "Organisational Framework",
-      "slug": "organisational-framework"
-    },
-    {
-      "id": "urn:ngm:class:sc-governance-and-safety",
-      "label": "Governance and Safety",
-      "slug": "sc-governance-and-safety"
-    },
-    {
-      "id": "urn:ngm:class:security-control",
-      "label": "Security Control",
-      "slug": "security-control"
-    },
-    {
-      "id": "urn:ngm:class:system-architecture",
-      "label": "System Architecture",
-      "slug": "system-architecture"
     },
     {
       "id": "urn:ngm:class:ai-research-area",
@@ -522,36 +439,6 @@
       "id": "urn:ngm:class:artificial-intelligence",
       "label": "Artificial Intelligence",
       "slug": "artificial-intelligence"
-    },
-    {
-      "id": "urn:ngm:class:information-security",
-      "label": "Information Security",
-      "slug": "information-security"
-    },
-    {
-      "id": "urn:ngm:class:software-architecture",
-      "label": "Software Architecture",
-      "slug": "software-architecture"
-    },
-    {
-      "id": "urn:ngm:class:spatial-computing",
-      "label": "Spatial Computing",
-      "slug": "spatial-computing"
-    },
-    {
-      "id": "urn:ngm:class:ai-governance-and-ethics",
-      "label": "AI Governance and Ethics",
-      "slug": "ai-governance-and-ethics"
-    },
-    {
-      "id": "urn:ngm:class:ai-infrastructure",
-      "label": "AI Infrastructure",
-      "slug": "ai-infrastructure"
-    },
-    {
-      "id": "urn:ngm:class:human-computer-interaction",
-      "label": "Human Computer Interaction",
-      "slug": "human-computer-interaction"
     }
   ],
   "inheritedRelations": {
@@ -595,6 +482,10 @@
         "label": "API Gateway"
       },
       {
+        "id": "urn:ngm:class:cryptographic-key-management",
+        "label": "Cryptographic Key Management"
+      },
+      {
         "id": "urn:ngm:class:cryptographic-protocol",
         "label": "Cryptographic Protocol"
       },
@@ -617,10 +508,6 @@
       {
         "id": "urn:ngm:class:authorisation",
         "label": "Authorisation"
-      },
-      {
-        "id": "urn:ngm:class:data-portability",
-        "label": "Data Portability"
       }
     ],
     "enables": [
@@ -663,8 +550,16 @@
         "label": "API Gateway"
       },
       {
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
+      },
+      {
         "id": "urn:ngm:class:cryptographic-protocol",
         "label": "Cryptographic Protocol"
+      },
+      {
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       },
       {
         "id": "urn:ngm:class:distributed-system",
@@ -681,14 +576,6 @@
       {
         "id": "urn:ngm:class:public-key-infrastructure",
         "label": "Public Key Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:cryptography",
-        "label": "Cryptography"
-      },
-      {
-        "id": "urn:ngm:class:directory-service",
-        "label": "Directory Service"
       }
     ],
     "implements": [
@@ -713,19 +600,23 @@
         "label": "OpenID Connect"
       },
       {
-        "id": "urn:ngm:class:saml-2-0",
-        "label": "SAML 2.0"
+        "id": "urn:ngm:class:saml",
+        "label": "SAML"
       },
       {
         "id": "urn:ngm:class:scim-2-0",
         "label": "SCIM 2.0"
       },
       {
-        "id": "urn:ngm:class:web-authn",
-        "label": "WebAuthn"
+        "id": "urn:ngm:class:w3-c-did",
+        "label": "W3C DID"
       }
     ],
     "contrastsWith": [
+      {
+        "id": "urn:ngm:class:centralised-identity",
+        "label": "Centralised Identity"
+      },
       {
         "id": "urn:ngm:class:decentralised-identity",
         "label": "Decentralised Identity"
@@ -747,22 +638,26 @@
         "label": "Data Broker"
       },
       {
-        "id": "urn:ngm:class:capability-based-security",
-        "label": "Capability-Based Security"
+        "id": "urn:ngm:class:traditional-financial-system",
+        "label": "Traditional Financial System"
       },
       {
-        "id": "urn:ngm:class:decentralised-identifier",
-        "label": "Decentralised Identifier"
-      },
-      {
-        "id": "urn:ngm:class:passwordless-authentication",
-        "label": "Passwordless Authentication"
+        "id": "urn:ngm:class:data-hoarding",
+        "label": "Data Hoarding"
       }
     ],
     "bridgesTo": [
       {
         "id": "urn:ngm:class:network-infrastructure",
         "label": "Network Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:artificial-intelligence-ethics",
+        "label": "Artificial Intelligence Ethics"
+      },
+      {
+        "id": "urn:ngm:class:governance",
+        "label": "Governance"
       },
       {
         "id": "urn:ngm:class:decentralised-autonomous-organisation",
@@ -773,24 +668,16 @@
         "label": "Federated Machine Learning"
       },
       {
-        "id": "urn:ngm:class:control-theory",
-        "label": "Control Theory"
-      },
-      {
-        "id": "urn:ngm:class:smart-contract",
-        "label": "Smart Contract"
-      },
-      {
-        "id": "urn:ngm:class:training-data",
-        "label": "Training Data"
-      },
-      {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:ai-energy-optimisation",
         "label": "AI Energy Optimisation"
+      },
+      {
+        "id": "urn:ngm:class:digital-identity",
+        "label": "Digital Identity"
       }
     ],
     "uses": [
@@ -833,6 +720,10 @@
         "label": "Cloud Computing"
       },
       {
+        "id": "urn:ngm:class:data-protection",
+        "label": "Data Protection"
+      },
+      {
         "id": "urn:ngm:class:decentralised-identity",
         "label": "Decentralised Identity"
       },
@@ -855,10 +746,6 @@
       {
         "id": "urn:ngm:class:consent-management",
         "label": "Consent Management"
-      },
-      {
-        "id": "urn:ngm:class:data-sovereignty",
-        "label": "Data Sovereignty"
       }
     ],
     "standardizedBy": [
@@ -869,6 +756,10 @@
       {
         "id": "urn:ngm:class:ietf",
         "label": "IETF"
+      },
+      {
+        "id": "urn:ngm:class:iso-iec-24760",
+        "label": "ISO-IEC 24760"
       },
       {
         "id": "urn:ngm:class:oasis",
@@ -883,16 +774,12 @@
         "label": "W3C Solid"
       },
       {
-        "id": "urn:ngm:class:w3-c-did-core",
+        "id": "urn:ngm:class:w3-c-did",
         "label": "W3C DID Core"
       },
       {
-        "id": "urn:ngm:class:ansi-incits-359",
-        "label": "ANSI INCITS 359"
-      },
-      {
-        "id": "urn:ngm:class:ietf-rfc-6749",
-        "label": "IETF RFC 6749"
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
       }
     ],
     "partOf": [
@@ -915,18 +802,6 @@
       {
         "id": "urn:ngm:class:deep-learning",
         "label": "Deep Learning System"
-      },
-      {
-        "id": "urn:ngm:class:system-architecture",
-        "label": "System Architecture"
-      },
-      {
-        "id": "urn:ngm:class:risk-management",
-        "label": "Risk Management"
-      },
-      {
-        "id": "urn:ngm:class:software-engineering",
-        "label": "Software Engineering"
       }
     ],
     "relatedTo": [
@@ -1162,8 +1037,8 @@
       "label": "NIST"
     },
     {
-      "slug": "nist-800-63",
-      "label": "NIST 800-63"
+      "slug": "nist-sp-800-63",
+      "label": "NIST SP 800-63"
     },
     {
       "slug": "nist-sp-800-63-4-draft",
@@ -1366,10 +1241,6 @@
       "label": "W3C Verifiable Credentials Data Model"
     },
     {
-      "slug": "w3-c-verifiable-credentials-data-model-2-0",
-      "label": "W3C Verifiable Credentials Data Model 2.0"
-    },
-    {
       "slug": "zero-knowledge-proofs",
       "label": "Zero-Knowledge Proofs"
     },
@@ -1398,8 +1269,8 @@
       "label": "Elliptic Curve Cryptography"
     },
     {
-      "slug": "identity-management-system",
-      "label": "Identity Management System"
+      "slug": "identity-management",
+      "label": "Identity Management"
     },
     {
       "slug": "personal-data-store",
@@ -1426,6 +1297,10 @@
     {
       "slug": "asset-registry",
       "label": "Asset Registry"
+    },
+    {
+      "slug": "credential-management",
+      "label": "Credential Management"
     },
     {
       "slug": "decentralised-identifier",
@@ -1468,5 +1343,152 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "eur-lex-2024-1183",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2024/1183/"
+    },
+    {
+      "id": "ec-eudi-legal-technical-road",
+      "rel": "reference",
+      "resource": "https://ec.europa.eu/digital-building-blocks/sites/spaces/EUDIGITALIDENTITYWALLET/pages/915931903/The+legal+and+technical+road+to+EU+Digital+Identity+Wallets"
+    },
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2024/1183/oj"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/news/commission-adopts-technical-standards-cross-border-european-digital-identity-wallets"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://ec.europa.eu/digital-building-blocks/sites/spaces/EUDIGITALIDENTITYWALLET/pages/909706465/New+round+of+EU+Digital+Identity+Wallet+implementing+regulations+adopted"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://ecorpit.com/eudi-wallet-acceptance-banks-telcos-december-2027/"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://ec.europa.eu/digital-building-blocks/sites/spaces/EUDIGITALIDENTITYWALLET/pages/694487738/EU+Digital+Identity+Wallet+Home"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://startwithidentity.com/guides/fundamentals/what-is-decentralized-identity/"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/vc-data-model-2.0/"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/did-core/"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://datatracker.ietf.org/doc/rfc9901/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://ecdsa.com/learn/sd-jwt-vc-and-eudi-wallet"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://datatracker.ietf.org/doc/draft-ietf-oauth-sd-jwt-vc/"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/69084.html"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://openid.net/wp-content/uploads/2026/11/OIDF-GDC-DCHP.pptx.pdf"
+    },
+    {
+      "id": "14",
+      "rel": "standard",
+      "resource": "https://openid.net/specs/openid-4-verifiable-credential-issuance-1_0.html"
+    },
+    {
+      "id": "15",
+      "rel": "standard",
+      "resource": "https://openid.net/specs/openid-4-verifiable-presentations-1_0.html"
+    },
+    {
+      "id": "16",
+      "rel": "standard",
+      "resource": "https://openid.net/specs/openid4vc-high-assurance-interoperability-profile-1_0.html"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://eudigo.eu/en/developers/spec-tracker/"
+    },
+    {
+      "id": "18",
+      "rel": "standard",
+      "resource": "https://datatracker.ietf.org/doc/draft-irtf-cfrg-bbs-signatures/"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.tsa.gov/digital-id/participating-states"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://astreax.com/blog/digital-drivers-license-states"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/consultations/making-public-services-work-for-you-with-your-digital-identity/making-public-services-work-for-you-with-your-digital-identity"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/news/new-digital-id-scheme-to-be-rolled-out-across-uk"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://publications.parliament.uk/pa/cm5902/cmselect/cmhaff/660/report.html"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://stackgo.io/regulations/uk-digital-id-scheme/"
+    },
+    {
+      "id": "25",
+      "rel": "standard",
+      "resource": "https://www.legislation.gov.uk/ukpga/2023/50"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://www.digitalindia.gov.in/initiative/digilocker/"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://eprint.iacr.org/2023/275"
+    }
+  ]
 }

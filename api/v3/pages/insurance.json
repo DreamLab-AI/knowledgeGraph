@@ -151,12 +151,12 @@
         "label": "AI Ethics"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
-      },
-      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
+      },
+      {
+        "id": "urn:ngm:class:ai-regulation",
+        "label": "AI Regulation"
       }
     ],
     "requires": [
@@ -353,6 +353,10 @@
     {
       "slug": "blockchain-oracle",
       "label": "Blockchain Oracle"
+    },
+    {
+      "slug": "liability",
+      "label": "Liability"
     }
   ],
   "reviewBinding": {

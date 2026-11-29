@@ -96,10 +96,6 @@
       {
         "id": "urn:ngm:class:monte-carlo-methods",
         "label": "Monte Carlo Method"
-      },
-      {
-        "id": "urn:ngm:class:monte-carlo-methods",
-        "label": "Monte Carlo Method"
       }
     ]
   },
@@ -292,8 +288,8 @@
         "label": "Deep Learning"
       },
       {
-        "id": "urn:ngm:class:model-generalisation",
-        "label": "Model Generalisation"
+        "id": "urn:ngm:class:generalisation",
+        "label": "Generalisation"
       },
       {
         "id": "urn:ngm:class:neural-architecture-search",
@@ -530,8 +526,8 @@
         "label": "NIST AI Risk Management Framework"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:aistats",

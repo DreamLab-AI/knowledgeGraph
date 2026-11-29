@@ -20,7 +20,7 @@ requires:
 enables:
   - urn:ngm:class:scene-understanding
   - urn:ngm:class:autonomous-driving
-  - urn:ngm:class:robot-perception
+  - urn:ngm:class:robotics-perception
   - urn:ngm:class:augmented-reality
 dependsOn:
   - urn:ngm:class:deep-learning

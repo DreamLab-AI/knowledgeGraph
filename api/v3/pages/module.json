@@ -52,8 +52,8 @@
         "label": "Software Architecture"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       }
     ],
     "dependsOn": [],
@@ -151,6 +151,10 @@
         "label": "AI System Component"
       },
       {
+        "id": "urn:ngm:class:attention-head",
+        "label": "Attention Head"
+      },
+      {
         "id": "urn:ngm:class:attention-mechanism",
         "label": "Attention Mechanism"
       },
@@ -173,10 +177,6 @@
       {
         "id": "urn:ngm:class:inference-engine",
         "label": "Inference Engine"
-      },
-      {
-        "id": "urn:ngm:class:model-registry",
-        "label": "Model Registry"
       }
     ],
     "requires": [
@@ -457,8 +457,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -471,10 +471,6 @@
       {
         "id": "urn:ngm:class:ai-framework",
         "label": "AI Framework"
-      },
-      {
-        "id": "urn:ngm:class:ai-infrastructure",
-        "label": "AI Infrastructure"
       },
       {
         "id": "urn:ngm:class:benchmarks",
@@ -499,6 +495,10 @@
       {
         "id": "urn:ngm:class:feature-engineering",
         "label": "Feature Engineering"
+      },
+      {
+        "id": "urn:ngm:class:inference-engine",
+        "label": "Inference Engine"
       }
     ]
   },

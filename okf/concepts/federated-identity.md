@@ -4,22 +4,20 @@ type: Class
 title: Federated Identity
 resource: urn:ngm:class:federated-identity
 domain: security
-description: Federated Identity is an architectural paradigm in which a user authenticates once with a trusted Identity Provider and receives a signed assertion that is accepted by multiple independent relying-party services across organisational or administrative boundaries, eliminating per-service credential stores. The federation relationship is governed by bilateral or multilateral trust agreements and imp
+description: Federated identity is an arrangement in which a user authenticates once with a trusted identity provider and that provider vouches for them, through a signed assertion or token, to independent services in other organisations or administrative domains. Trust between the parties is established through agreed protocols, cryptographic keys and, often, governing policy frameworks. The services never ha
 maturity: established
 quality: 0.74
 is-a:
   - urn:ngm:class:identity-management
 hasPart:
   - urn:ngm:class:identity-provider
-  - urn:ngm:class:provider
+  - urn:ngm:class:ai-provider
   - urn:ngm:class:trust-framework
-  - urn:ngm:class:provider
   - urn:ngm:class:security-assertion
 requires:
   - urn:ngm:class:public-key-infrastructure
   - urn:ngm:class:digital-certificate
   - urn:ngm:class:authentication-standards
-  - urn:ngm:class:digital-certificate
 enables:
   - urn:ngm:class:single-sign-on
   - urn:ngm:class:cross-domain-authentication
@@ -53,11 +51,11 @@ relatedTo:
   - urn:ngm:class:privileged-access-management
   - urn:ngm:class:directory-service
   - urn:ngm:class:scim
-  - urn:ngm:class:privileged-access-management
-  - urn:ngm:class:directory-service
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:federated-credential-exchange
+  - urn:ngm:class:trust-framework-policy
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T22:00:00Z"}
 ---
 
 # Federated Identity
 
-Federated Identity is an architectural paradigm in which a user authenticates once with a trusted Identity Provider and receives a signed assertion that is accepted by multiple independent relying-party services across organisational or administrative boundaries, eliminating per-service credential stores. The federation relationship is governed by bilateral or multilateral trust agreements and implemented through standard protocols such as SAML 2.0, OpenID Connect, and OAuth 2.0, which define how authentication tokens are issued, transported, and cryptographically verified. Federated identity is foundational to enterprise single sign-on, cross-institutional academic collaboration, and consumer social-login ecosystems, and is actively converging with decentralised-identity models that replace central providers with holder-controlled cryptographic credentials.
+Federated identity is an arrangement in which a user authenticates once with a trusted identity provider and that provider vouches for them, through a signed assertion or token, to independent services in other organisations or administrative domains. Trust between the parties is established through agreed protocols, cryptographic keys and, often, governing policy frameworks. The services never handle the user's primary credentials. It underpins enterprise single sign-on, research and education access, social login and national digital identity schemes.

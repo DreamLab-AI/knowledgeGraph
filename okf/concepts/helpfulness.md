@@ -4,7 +4,7 @@ type: Class
 title: Helpfulness
 resource: urn:ngm:class:helpfulness
 domain: artificial-intelligence
-description: An alignment objective ensuring AI systems provide useful, relevant, and informative responses to user queries. Helpfulness represents a key dimension of AI utility that must be balanced against harmlessness and honesty.
+description: "Helpfulness is an alignment objective for AI assistants: the degree to which a system's responses serve what its users actually need, by being relevant, accurate, informative and appropriately actionable. In modern language-model practice it is trained and measured alongside harmlessness and honesty, and it is understood as a structured judgement about user intent and wellbeing rather than literal"
 maturity: emerging
 quality: 0
 is-a:
@@ -21,9 +21,9 @@ supports:
 relatedTo:
   - urn:ngm:class:harmlessness
   - urn:ngm:class:honesty
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:09:53Z"}
 ---
 
 # Helpfulness
 
-An alignment objective ensuring AI systems provide useful, relevant, and informative responses to user queries. Helpfulness represents a key dimension of AI utility that must be balanced against harmlessness and honesty.
+Helpfulness is an alignment objective for AI assistants: the degree to which a system's responses serve what its users actually need, by being relevant, accurate, informative and appropriately actionable. In modern language-model practice it is trained and measured alongside harmlessness and honesty, and it is understood as a structured judgement about user intent and wellbeing rather than literal instruction-following or pleasing the user.

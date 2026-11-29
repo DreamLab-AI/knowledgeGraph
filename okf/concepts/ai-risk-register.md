@@ -4,7 +4,7 @@ type: Class
 title: AI Risk Register
 resource: urn:ngm:class:ai-risk-register
 domain: artificial-intelligence
-description: An AI Risk Register is a structured artefact that systematically documents, tracks, and manages identified risks associated with AI systems throughout their lifecycle. Each entry records a risk identifier, description, affected systems and stakeholders, likelihood and consequence ratings, overall risk level, assigned owner, current mitigation controls, residual risk, and review history. The regist
+description: An AI risk register is a structured, maintained record of the risks that an artificial intelligence system poses to people, to the organisation operating it and to wider society. Each entry names the risk, the affected system, its likelihood and consequence, the controls in place, the residual risk, an accountable owner and a review history. It adapts enterprise risk registers to the failure modes
 maturity: established
 quality: 0
 is-a:
@@ -34,12 +34,10 @@ implements:
   - urn:ngm:class:iso-31000
   - urn:ngm:class:iso-iec-23894
   - urn:ngm:class:nist-ai-risk-management-framework
-  - urn:ngm:class:iso-iec-23894
 uses:
   - urn:ngm:class:red-teaming
   - urn:ngm:class:algorithmic-auditing
   - urn:ngm:class:continuous-monitoring
-  - urn:ngm:class:bias-detection-methods
   - urn:ngm:class:bias-detection-methods
 supports:
   - urn:ngm:class:ai-governance-framework
@@ -55,9 +53,9 @@ relatedTo:
   - urn:ngm:class:enterprise-risk-management
   - urn:ngm:class:model-drift
   - urn:ngm:class:eu-ai-act
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T01:15:00Z"}
 ---
 
 # AI Risk Register
 
-An AI Risk Register is a structured artefact that systematically documents, tracks, and manages identified risks associated with AI systems throughout their lifecycle. Each entry records a risk identifier, description, affected systems and stakeholders, likelihood and consequence ratings, overall risk level, assigned owner, current mitigation controls, residual risk, and review history. The register supports risk-based governance by enabling prioritisation of mitigation efforts, regulatory compliance demonstration, and continuous monitoring across technical, ethical, legal, operational, security, and societal risk categories.
+An AI risk register is a structured, maintained record of the risks that an artificial intelligence system poses to people, to the organisation operating it and to wider society. Each entry names the risk, the affected system, its likelihood and consequence, the controls in place, the residual risk, an accountable owner and a review history. It adapts enterprise risk registers to the failure modes of learned models and underpins AI governance, audit and regulatory compliance.

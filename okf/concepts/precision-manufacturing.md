@@ -19,7 +19,7 @@ requires:
 enables:
   - urn:ngm:class:industrial-robot
   - urn:ngm:class:digital-twin
-  - urn:ngm:class:semiconductor-fabrication
+  - urn:ngm:class:semiconductor-manufacturing
 bridgesTo:
   - urn:ngm:class:robotics
   - urn:ngm:class:artificial-intelligence

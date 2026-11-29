@@ -4,18 +4,18 @@
   "slug": "content-creation",
   "public": true,
   "classIri": "urn:ngm:class:content-creation",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Content Creation is the structured process of conceiving, producing, and distributing communicative artefacts\u2014including text, imagery, audio, video, and interactive media\u2014designed to inform, entertain, educate, or persuade defined audiences. It spans the complete production lifecycle from ideation, research, and scripting through asset generation, editing, quality assurance, and multichannel distribution. In AI-augmented workflows, generative models assist at every stage, lowering production costs and accelerating iteration cycles while demanding rigorous editorial oversight for accuracy and brand consistency. Effective content creation integrates creative vision, platform-specific optimisation, audience psychology, and provenance management to maximise reach, trust, and impact.",
+  "definition": "Content creation is the planned production of communicative artefacts (text, images, audio, video and interactive media) for defined audiences, taken from brief through research, drafting, asset production, review, publication and measurement. It differs from curation, which arranges existing material, and from user-generated content, which is not editorially governed. Since 2022 generative models have taken over much of drafting and asset production, moving the main human work to direction, verification and accountability.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:digital-content",
@@ -134,8 +134,8 @@
         "label": "Natural Language Processing"
       },
       {
-        "id": "urn:ngm:class:recommendation-systems",
-        "label": "Recommendation Systems"
+        "id": "urn:ngm:class:recommendation-system",
+        "label": "Recommendation System"
       }
     ],
     "implements": [
@@ -249,20 +249,12 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:digital-content-creation",
-        "label": "Digital Content Creation"
-      },
-      {
         "id": "urn:ngm:class:generative-content",
         "label": "Generative Content"
       },
       {
         "id": "urn:ngm:class:etsi-domain-creative-media",
         "label": "ETSI Domain: Creative Media"
-      },
-      {
-        "id": "urn:ngm:class:media-production",
-        "label": "Media Production"
       },
       {
         "id": "urn:ngm:class:content-strategy",
@@ -273,8 +265,8 @@
         "label": "Content Discovery"
       },
       {
-        "id": "urn:ngm:class:recommendation-systems",
-        "label": "Recommendation Systems"
+        "id": "urn:ngm:class:recommendation-system",
+        "label": "Recommendation System"
       },
       {
         "id": "urn:ngm:class:algorithmic-accountability",
@@ -426,8 +418,8 @@
         "label": "Encoding"
       },
       {
-        "id": "urn:ngm:class:graphics-processing-unit",
-        "label": "Graphics Processing Unit"
+        "id": "urn:ngm:class:gpu",
+        "label": "GPU"
       }
     ],
     "contrastsWith": [
@@ -458,10 +450,6 @@
         "label": "Distributed Storage"
       },
       {
-        "id": "urn:ngm:class:non-fungible-token",
-        "label": "Non-Fungible Token"
-      },
-      {
         "id": "urn:ngm:class:3-d-reconstruction",
         "label": "3D Reconstruction"
       },
@@ -472,6 +460,10 @@
       {
         "id": "urn:ngm:class:extended-reality",
         "label": "Extended Reality"
+      },
+      {
+        "id": "urn:ngm:class:extended-reality-xr",
+        "label": "Extended Reality (XR)"
       }
     ],
     "uses": [
@@ -496,8 +488,8 @@
         "label": "Physically Based Rendering"
       },
       {
-        "id": "urn:ngm:class:rendering-technology",
-        "label": "Rendering Technology"
+        "id": "urn:ngm:class:rendering",
+        "label": "Rendering"
       },
       {
         "id": "urn:ngm:class:eye-tracking",
@@ -560,7 +552,7 @@
         "label": "Content Moderation"
       },
       {
-        "id": "urn:ngm:class:intellectual-property-rights-framework",
+        "id": "urn:ngm:class:intellectual-property-rights",
         "label": "Intellectual Property"
       },
       {
@@ -584,8 +576,8 @@
         "label": "Digital Content Layer"
       },
       {
-        "id": "urn:ngm:class:open-usd",
-        "label": "OpenUSD"
+        "id": "urn:ngm:class:real-time-rendering",
+        "label": "Real-Time Rendering"
       }
     ]
   },
@@ -809,5 +801,132 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1080/21670811.2015.1096748"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1703.09902"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/WCAG22/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1706.03762"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2203.02155"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2005.00661"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2005.11401"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2006.11239"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2112.10752"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2103.00020"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1609.03499"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2306.05284"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2204.14198"
+    },
+    {
+      "id": "14",
+      "rel": "standard",
+      "resource": "https://spec.c2pa.org/specifications/specifications/2.4/specs/_attachments/C2PA_Specification.pdf"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2301.10226"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://eur-lex.europa.eu/eli/C/2026/6005/oj"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/code-practice-transparency-ai-generated-content"
+    },
+    {
+      "id": "19",
+      "rel": "standard",
+      "resource": "http://leginfo.legislature.ca.gov/faces/billVersionsCompareClient.xhtml?bill_id=202520260AB853"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.copyright.gov/ai/Copyright-and-Artificial-Intelligence-Part-2-Copyrightability-Report.pdf"
+    },
+    {
+      "id": "21",
+      "rel": "standard",
+      "resource": "https://www.legislation.gov.uk/ukpga/1988/48/section/9"
+    },
+    {
+      "id": "22",
+      "rel": "standard",
+      "resource": "https://www.legislation.gov.uk/ukpga/2025/18/part/7/crossheading/copyright-works-and-artificial-intelligence"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/publications/report-and-impact-assessment-on-copyright-and-artificial-intelligence"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2025/2863"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11244532/"
+    }
+  ]
 }

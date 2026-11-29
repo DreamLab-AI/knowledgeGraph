@@ -28,7 +28,6 @@ supports:
 partOf:
   - urn:ngm:class:reinforcement-learning
 relatedTo:
-  - urn:ngm:class:reinforcement-learning
   - urn:ngm:class:value-function
   - urn:ngm:class:agent
   - urn:ngm:class:dynamic-programming

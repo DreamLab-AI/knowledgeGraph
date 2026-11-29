@@ -4,14 +4,14 @@ type: Class
 title: Continuous Integration
 resource: urn:ngm:class:continuous-integration
 domain: infrastructure
-description: Continuous Integration (CI) is a software engineering practice in which developers frequently merge code changes into a shared repository — typically multiple times per day — triggering automated build and test pipelines that provide rapid feedback on integration correctness. CI reduces the cost and risk of integration by detecting conflicts, regressions, and build failures early, and serves as th
+description: Continuous Integration (CI) is a software development practice in which each member of a team merges changes into a shared mainline at least daily, and every merge is verified by an automated build that includes tests. Its aim is to expose integration errors within minutes rather than weeks. It originated in Extreme Programming and is now the base layer of continuous delivery and DevOps pipelines.
 maturity: mature
 quality: 0.74
 is-a:
   - urn:ngm:class:software-engineering
 hasPart:
   - urn:ngm:class:build-automation
-  - urn:ngm:class:automated-testing
+  - urn:ngm:class:test-automation
   - urn:ngm:class:static-code-analysis
   - urn:ngm:class:pipeline-as-code
 requires:
@@ -40,8 +40,6 @@ uses:
   - urn:ngm:class:jenkins
   - urn:ngm:class:docker-containerisation-platform
   - urn:ngm:class:kubernetes
-  - urn:ngm:class:git-hub-actions
-  - urn:ngm:class:docker-containerisation-platform
 supports:
   - urn:ngm:class:agile-software-development
   - urn:ngm:class:extreme-programming
@@ -50,12 +48,12 @@ partOf:
   - urn:ngm:class:devops
   - urn:ngm:class:software-delivery-lifecycle
 relatedTo:
-  - urn:ngm:class:ci-cd-automation
+  - urn:ngm:class:ci-cd
   - urn:ngm:class:feature-flags
   - urn:ngm:class:observability
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Continuous Integration
 
-Continuous Integration (CI) is a software engineering practice in which developers frequently merge code changes into a shared repository — typically multiple times per day — triggering automated build and test pipelines that provide rapid feedback on integration correctness. CI reduces the cost and risk of integration by detecting conflicts, regressions, and build failures early, and serves as the foundation of broader continuous delivery and DevOps workflows. Originating in Extreme Programming, the practice has become a cornerstone of modern software delivery, enabling teams to maintain a consistently releasable main branch through disciplined automation.
+Continuous Integration (CI) is a software development practice in which each member of a team merges changes into a shared mainline at least daily, and every merge is verified by an automated build that includes tests. Its aim is to expose integration errors within minutes rather than weeks. It originated in Extreme Programming and is now the base layer of continuous delivery and DevOps pipelines.

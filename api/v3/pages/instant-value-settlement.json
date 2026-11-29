@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Instant value settlement is the process by which the transfer of economic value between counterparties \u2014 wher central-bank fiat currency, commercial bank money, tokenised deposits, stablecoins, securities, or programmable digital money \u2014 is completed in real time (sub-second to at most a few seco...",
+  "definition": "Instant value settlement is the completion of a transfer of money or tokenised assets between counterparties within seconds, and with finality, so that the payee can use the funds at once. It covers retail instant-payment schemes run by central banks and payment operators, tokenised bank and central-bank money on shared ledgers, stablecoin transfers on public blockchains, and off-chain channel networks such as the Lightning Network. It reduces settlement risk and trapped liquidity but moves fraud and compliance controls ahead of settlement.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:bc-defi-and-economics",
@@ -72,8 +72,12 @@
         "label": "Smart Contract"
       },
       {
-        "id": "urn:ngm:class:stable-coins",
-        "label": "Stable Coins"
+        "id": "urn:ngm:class:stablecoin",
+        "label": "Stablecoin"
+      },
+      {
+        "id": "urn:ngm:class:payment-channel",
+        "label": "Payment Channel"
       }
     ],
     "requires": [
@@ -104,6 +108,22 @@
       {
         "id": "urn:ngm:class:regulatory-reporting",
         "label": "Regulatory Reporting"
+      },
+      {
+        "id": "urn:ngm:class:cryptography",
+        "label": "Cryptography"
+      },
+      {
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
+      },
+      {
+        "id": "urn:ngm:class:network-connectivity",
+        "label": "Network Connectivity"
+      },
+      {
+        "id": "urn:ngm:class:regulatory-compliance",
+        "label": "Regulatory Compliance"
       }
     ],
     "enables": [
@@ -124,24 +144,28 @@
         "label": "Decentralised Exchange"
       },
       {
-        "id": "urn:ngm:class:micropayments",
-        "label": "Micropayments"
+        "id": "urn:ngm:class:micropayment",
+        "label": "Micropayment"
       },
       {
-        "id": "urn:ngm:class:nostr-protocol",
-        "label": "Nostr Protocol"
+        "id": "urn:ngm:class:nostr",
+        "label": "Nostr"
       },
       {
         "id": "urn:ngm:class:smart-contract",
         "label": "Smart Contract"
       },
       {
-        "id": "urn:ngm:class:stable-coins",
-        "label": "Stable Coins"
+        "id": "urn:ngm:class:stablecoin",
+        "label": "Stablecoin"
       },
       {
         "id": "urn:ngm:class:treasury-management",
         "label": "Treasury Management"
+      },
+      {
+        "id": "urn:ngm:class:smart-contract-execution",
+        "label": "Smart Contract Execution"
       }
     ],
     "dependsOn": [
@@ -162,8 +186,8 @@
         "label": "Lightning Network"
       },
       {
-        "id": "urn:ngm:class:stable-coins",
-        "label": "Stable Coins"
+        "id": "urn:ngm:class:stablecoin",
+        "label": "Stablecoin"
       },
       {
         "id": "urn:ngm:class:digital-identity",
@@ -172,6 +196,10 @@
       {
         "id": "urn:ngm:class:blockchain-interoperability",
         "label": "Blockchain Interoperability"
+      },
+      {
+        "id": "urn:ngm:class:iso-20022",
+        "label": "ISO 20022"
       }
     ],
     "implements": [
@@ -202,6 +230,14 @@
       {
         "id": "urn:ngm:class:smart-contract",
         "label": "Smart Contract"
+      },
+      {
+        "id": "urn:ngm:class:payment-channel-network",
+        "label": "Payment Channel Network"
+      },
+      {
+        "id": "urn:ngm:class:iso-20022",
+        "label": "ISO 20022"
       }
     ],
     "contrastsWith": [
@@ -262,8 +298,8 @@
         "label": "Smart Contract"
       },
       {
-        "id": "urn:ngm:class:stable-coins",
-        "label": "Stable Coins"
+        "id": "urn:ngm:class:stablecoin",
+        "label": "Stablecoin"
       }
     ],
     "supports": [
@@ -284,16 +320,16 @@
         "label": "Decentralised Exchange"
       },
       {
-        "id": "urn:ngm:class:micropayments",
-        "label": "Micropayments"
+        "id": "urn:ngm:class:micropayment",
+        "label": "Micropayment"
       },
       {
         "id": "urn:ngm:class:regulatory-reporting",
         "label": "Regulatory Reporting"
       },
       {
-        "id": "urn:ngm:class:stable-coins",
-        "label": "Stable Coins"
+        "id": "urn:ngm:class:stablecoin",
+        "label": "Stablecoin"
       },
       {
         "id": "urn:ngm:class:treasury-management",
@@ -361,16 +397,16 @@
         "label": "Cross-Chain Bridge"
       },
       {
-        "id": "urn:ngm:class:micropayments",
-        "label": "Micropayments"
+        "id": "urn:ngm:class:micropayment",
+        "label": "Micropayment"
       },
       {
-        "id": "urn:ngm:class:nostr-protocol",
-        "label": "Nostr Protocol"
+        "id": "urn:ngm:class:nostr",
+        "label": "Nostr"
       },
       {
-        "id": "urn:ngm:class:stable-coins",
-        "label": "Stable Coins"
+        "id": "urn:ngm:class:stablecoin",
+        "label": "Stablecoin"
       },
       {
         "id": "urn:ngm:class:stablecoin-regulation",
@@ -403,11 +439,6 @@
       "id": "urn:ngm:class:distributed-system",
       "label": "Distributed System",
       "slug": "distributed-system"
-    },
-    {
-      "id": "urn:ngm:class:distributed-systems",
-      "label": "Distributed Systems",
-      "slug": "distributed-systems"
     },
     {
       "id": "urn:ngm:class:economic-layer",
@@ -450,11 +481,6 @@
       "slug": "dc-protocol-and-infra"
     },
     {
-      "id": "urn:ngm:class:digital-infrastructure",
-      "label": "Digital Infrastructure",
-      "slug": "digital-infrastructure"
-    },
-    {
       "id": "urn:ngm:class:distributed-computing",
       "label": "Distributed Computing",
       "slug": "distributed-computing"
@@ -470,9 +496,9 @@
       "slug": "network-architecture"
     },
     {
-      "id": "urn:ngm:class:open-standards",
-      "label": "Open Standards",
-      "slug": "open-standards"
+      "id": "urn:ngm:class:open-standard",
+      "label": "Open Standard",
+      "slug": "open-standard"
     },
     {
       "id": "urn:ngm:class:software-engineering",
@@ -530,9 +556,14 @@
       "slug": "networked-systems"
     },
     {
-      "id": "urn:ngm:class:standards",
-      "label": "Standards",
-      "slug": "standards"
+      "id": "urn:ngm:class:sc-standards-and-interop",
+      "label": "Standards and Interoperability",
+      "slug": "sc-standards-and-interop"
+    },
+    {
+      "id": "urn:ngm:class:technical-standard",
+      "label": "Technical Standard",
+      "slug": "technical-standard"
     },
     {
       "id": "urn:ngm:class:ai-research-area",
@@ -545,24 +576,9 @@
       "slug": "artificial-intelligence"
     },
     {
-      "id": "urn:ngm:class:metaverse",
-      "label": "Metaverse",
-      "slug": "metaverse"
-    },
-    {
-      "id": "urn:ngm:class:sc-standards-and-interop",
-      "label": "Standards and Interoperability",
-      "slug": "sc-standards-and-interop"
-    },
-    {
-      "id": "urn:ngm:class:multiverse",
-      "label": "Multiverse",
-      "slug": "multiverse"
-    },
-    {
-      "id": "urn:ngm:class:sc-platform-and-environment",
-      "label": "Platform and Environment",
-      "slug": "sc-platform-and-environment"
+      "id": "urn:ngm:class:infra-legal-and-regulatory",
+      "label": "Legal and Regulatory",
+      "slug": "infra-legal-and-regulatory"
     },
     {
       "id": "urn:ngm:class:spatial-computing",
@@ -570,14 +586,39 @@
       "slug": "spatial-computing"
     },
     {
+      "id": "urn:ngm:class:specification",
+      "label": "Specification",
+      "slug": "specification"
+    },
+    {
       "id": "urn:ngm:class:human-computer-interaction",
       "label": "Human Computer Interaction",
       "slug": "human-computer-interaction"
     },
     {
-      "id": "urn:ngm:class:semantic-spatial-web-layer",
-      "label": "Semantic Spatial Web Layer",
-      "slug": "semantic-spatial-web-layer"
+      "id": "urn:ngm:class:technical-documentation",
+      "label": "Technical Documentation",
+      "slug": "technical-documentation"
+    },
+    {
+      "id": "urn:ngm:class:documentation",
+      "label": "Documentation",
+      "slug": "documentation"
+    },
+    {
+      "id": "urn:ngm:class:data",
+      "label": "Data",
+      "slug": "data"
+    },
+    {
+      "id": "urn:ngm:class:data-management",
+      "label": "Data Management",
+      "slug": "data-management"
+    },
+    {
+      "id": "urn:ngm:class:infra-data-management",
+      "label": "Data Management (Infrastructure)",
+      "slug": "infra-data-management"
     }
   ],
   "inheritedRelations": {
@@ -599,8 +640,8 @@
         "label": "Decentralised Exchange"
       },
       {
-        "id": "urn:ngm:class:decentralized-finance-de-fi",
-        "label": "Decentralized Finance (DeFi)"
+        "id": "urn:ngm:class:decentralised-finance",
+        "label": "Decentralised Finance"
       },
       {
         "id": "urn:ngm:class:digital-asset-lending",
@@ -611,8 +652,8 @@
         "label": "Liquidity Pool"
       },
       {
-        "id": "urn:ngm:class:stablecoin",
-        "label": "Stablecoin"
+        "id": "urn:ngm:class:tokenization",
+        "label": "Tokenization"
       }
     ],
     "requires": [
@@ -621,32 +662,32 @@
         "label": "Byzantine Fault Tolerance"
       },
       {
-        "id": "urn:ngm:class:cryptographic-primitive",
-        "label": "Cryptographic Primitive"
+        "id": "urn:ngm:class:cryptographic-algorithm",
+        "label": "Cryptographic Algorithm"
       },
       {
-        "id": "urn:ngm:class:digital-signatures",
-        "label": "Digital Signatures"
+        "id": "urn:ngm:class:cryptographic-primitive",
+        "label": "Cryptographic Primitive"
       },
       {
         "id": "urn:ngm:class:network-layer",
         "label": "Network Layer"
       },
       {
+        "id": "urn:ngm:class:network-protocol",
+        "label": "Network Protocol"
+      },
+      {
         "id": "urn:ngm:class:node-software",
         "label": "Node Software"
       },
       {
-        "id": "urn:ngm:class:time-ordering",
-        "label": "Time Ordering"
+        "id": "urn:ngm:class:peer-to-peer-network",
+        "label": "Peer-to-Peer Network"
       },
       {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
-      },
-      {
-        "id": "urn:ngm:class:compiler",
-        "label": "Compiler"
+        "id": "urn:ngm:class:public-key-cryptography",
+        "label": "Public Key Cryptography"
       }
     ],
     "enables": [
@@ -659,34 +700,46 @@
         "label": "Cross-Border Payments"
       },
       {
+        "id": "urn:ngm:class:cryptocurrency",
+        "label": "Cryptocurrency"
+      },
+      {
+        "id": "urn:ngm:class:decentralised-application",
+        "label": "Decentralised Application"
+      },
+      {
+        "id": "urn:ngm:class:decentralised-finance",
+        "label": "Decentralised Finance"
+      },
+      {
+        "id": "urn:ngm:class:digital-asset",
+        "label": "Digital Asset"
+      },
+      {
         "id": "urn:ngm:class:immutable-record",
         "label": "Immutable Record"
       },
       {
         "id": "urn:ngm:class:neural-network-text-tokenisation",
         "label": "Neural Network Text Tokenisation"
-      },
-      {
-        "id": "urn:ngm:class:programmable-money",
-        "label": "Programmable Money"
-      },
-      {
-        "id": "urn:ngm:class:real-time-gross-settlement",
-        "label": "Real-Time Gross Settlement"
-      },
-      {
-        "id": "urn:ngm:class:state-synchronisation",
-        "label": "State Synchronisation"
-      },
-      {
-        "id": "urn:ngm:class:transaction-history",
-        "label": "Transaction History"
       }
     ],
     "dependsOn": [
       {
         "id": "urn:ngm:class:cryptographic-hash-function",
         "label": "Cryptographic Hash Function"
+      },
+      {
+        "id": "urn:ngm:class:cryptography",
+        "label": "Cryptography"
+      },
+      {
+        "id": "urn:ngm:class:data-replication",
+        "label": "Data Replication"
+      },
+      {
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:governance-framework",
@@ -697,27 +750,19 @@
         "label": "Network Connectivity"
       },
       {
+        "id": "urn:ngm:class:network-infrastructure",
+        "label": "Network Infrastructure"
+      },
+      {
         "id": "urn:ngm:class:node-operators",
         "label": "Node Operators"
-      },
-      {
-        "id": "urn:ngm:class:public-key-cryptography",
-        "label": "Public Key Cryptography"
-      },
-      {
-        "id": "urn:ngm:class:consensus-algorithm",
-        "label": "Consensus Algorithm"
-      },
-      {
-        "id": "urn:ngm:class:cryptographic-proof",
-        "label": "Cryptographic Proof"
-      },
-      {
-        "id": "urn:ngm:class:ecdsa",
-        "label": "ECDSA Signature"
       }
     ],
     "implements": [
+      {
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
+      },
       {
         "id": "urn:ngm:class:channel-isolation-pattern",
         "label": "Channel Isolation Pattern"
@@ -731,6 +776,10 @@
         "label": "Cryptographic Commitment"
       },
       {
+        "id": "urn:ngm:class:immutability",
+        "label": "Immutability"
+      },
+      {
         "id": "urn:ngm:class:merkle-tree",
         "label": "Merkle Tree Structure"
       },
@@ -741,20 +790,16 @@
       {
         "id": "urn:ngm:class:state-machine-replication",
         "label": "State Replication Protocol"
-      },
-      {
-        "id": "urn:ngm:class:eip-2535-diamond",
-        "label": "EIP-2535 Diamond"
-      },
-      {
-        "id": "urn:ngm:class:erc-1967-proxy",
-        "label": "ERC-1967 Proxy"
       }
     ],
     "contrastsWith": [
       {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
+      },
+      {
+        "id": "urn:ngm:class:centralised-database",
+        "label": "Centralised Database"
       },
       {
         "id": "urn:ngm:class:centralised-ledger",
@@ -769,23 +814,39 @@
         "label": "Federated Database"
       },
       {
+        "id": "urn:ngm:class:payment-system",
+        "label": "Traditional Payment System"
+      },
+      {
         "id": "urn:ngm:class:traditional-database",
         "label": "Traditional Database"
       },
       {
-        "id": "urn:ngm:class:centralised-database",
-        "label": "Centralised Database"
-      },
-      {
         "id": "urn:ngm:class:custodial-service",
         "label": "Custodial Service"
-      },
-      {
-        "id": "urn:ngm:class:legal-framework",
-        "label": "Legal Framework"
       }
     ],
     "bridgesTo": [
+      {
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
+      },
+      {
+        "id": "urn:ngm:class:federated-learning",
+        "label": "Federated Learning"
+      },
+      {
+        "id": "urn:ngm:class:internet-of-things",
+        "label": "Internet of Things"
+      },
+      {
+        "id": "urn:ngm:class:zero-knowledge-proof",
+        "label": "Zero-Knowledge Proof"
+      },
+      {
+        "id": "urn:ngm:class:distributed-computing",
+        "label": "Distributed Computing"
+      },
       {
         "id": "urn:ngm:class:blockchain-interoperability",
         "label": "Blockchain Interoperability"
@@ -797,26 +858,6 @@
       {
         "id": "urn:ngm:class:smart-contract",
         "label": "Smart Contract"
-      },
-      {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
-      },
-      {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
-      },
-      {
-        "id": "urn:ngm:class:ai-energy-optimisation",
-        "label": "AI Energy Optimisation"
-      },
-      {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
-      },
-      {
-        "id": "urn:ngm:class:telecollaboration",
-        "label": "Telecollaboration"
       }
     ],
     "uses": [
@@ -827,10 +868,6 @@
       {
         "id": "urn:ngm:class:incentive-alignment",
         "label": "Incentive Alignment"
-      },
-      {
-        "id": "urn:ngm:class:digital-signatures",
-        "label": "Digital Signatures"
       },
       {
         "id": "urn:ngm:class:hash-pointers",
@@ -851,12 +888,20 @@
       {
         "id": "urn:ngm:class:zero-knowledge-proof",
         "label": "Zero-Knowledge Proof"
+      },
+      {
+        "id": "urn:ngm:class:cairo-language",
+        "label": "Cairo Language"
       }
     ],
     "supports": [
       {
         "id": "urn:ngm:class:identity-management",
         "label": "Identity Management"
+      },
+      {
+        "id": "urn:ngm:class:real-world-asset",
+        "label": "Real World Asset"
       },
       {
         "id": "urn:ngm:class:retail-cbdc",
@@ -873,10 +918,6 @@
       {
         "id": "urn:ngm:class:tokenised-deposits",
         "label": "Tokenised Deposits"
-      },
-      {
-        "id": "urn:ngm:class:tokenised-real-world-assets",
-        "label": "Tokenised Real World Assets"
       },
       {
         "id": "urn:ngm:class:trade-finance",
@@ -897,6 +938,10 @@
         "label": "FATF Travel Rule"
       },
       {
+        "id": "urn:ngm:class:ieee-blockchain-initiative",
+        "label": "IEEE Blockchain Initiative"
+      },
+      {
         "id": "urn:ngm:class:ieee-p2418",
         "label": "IEEE P2418"
       },
@@ -915,13 +960,17 @@
       {
         "id": "urn:ngm:class:iso-tr-23244",
         "label": "ISO TR 23244"
-      },
-      {
-        "id": "urn:ngm:class:iso-ts-23258",
-        "label": "ISO TS 23258"
       }
     ],
     "partOf": [
+      {
+        "id": "urn:ngm:class:decentralised-application",
+        "label": "Decentralised Application"
+      },
+      {
+        "id": "urn:ngm:class:decentralised-finance",
+        "label": "Decentralised Finance"
+      },
       {
         "id": "urn:ngm:class:distributed-ledger",
         "label": "Distributed Ledger"
@@ -945,14 +994,6 @@
       {
         "id": "urn:ngm:class:telecommunications-infrastructure",
         "label": "Telecommunications Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
-      },
-      {
-        "id": "urn:ngm:class:deep-learning",
-        "label": "Deep Learning System"
       }
     ],
     "relatedTo": [
@@ -973,20 +1014,20 @@
         "label": "Atomic Swap"
       },
       {
+        "id": "urn:ngm:class:data-integrity",
+        "label": "Data Integrity"
+      },
+      {
         "id": "urn:ngm:class:decentralised-finance",
         "label": "Decentralised Finance"
       },
       {
-        "id": "urn:ngm:class:neural-network-text-tokenisation",
-        "label": "Neural Network Text Tokenisation"
+        "id": "urn:ngm:class:digital-asset",
+        "label": "Digital Asset"
       },
       {
-        "id": "urn:ngm:class:stablecoin",
-        "label": "Stablecoin"
-      },
-      {
-        "id": "urn:ngm:class:supply-chain",
-        "label": "Supply Chain"
+        "id": "urn:ngm:class:distributed-data-structure",
+        "label": "Distributed Data Structure"
       }
     ]
   },
@@ -1120,16 +1161,12 @@
       "label": "Liquidity Provision"
     },
     {
-      "slug": "micropayments",
+      "slug": "micropayment",
       "label": "Micropayments"
     },
     {
       "slug": "network-layer",
       "label": "NetworkLayer"
-    },
-    {
-      "slug": "nostr-protocol",
-      "label": "Nostr protocol"
     },
     {
       "slug": "protocol-layer",
@@ -1161,5 +1198,97 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.bis.org/publications/qr-202606/uncovering-fx-settlement-risk-new-measures-2025-bis-triennial-survey"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.cls-group.com/media/mhroszpe/cls-group-holdings-ag-consolidated-annual-report_-2025.pdf"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.frbservices.org/news/press-releases/090525-fednow-transaction-limit-increase/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://paymentbrief.com/articles/payout-disbursement-rail-selection-marketplaces/"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://www.ecb.europa.eu/paym/retail/instant_payments/html/instant_payments_regulation.en.html"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.bis.org/project/agora"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.bis.org/publications/aer-2026/anchoring-trust-money"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260921~e754847a7b.sl.html"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp260323~a88f20c049.en.html"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://ethereum.org/roadmap/security/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://developers.circle.com/cctp/concepts/finality-and-block-confirmations"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.spark.money/research/lightning-network-2026-state"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.fatf-gafi.org/en/news/targeted-updated-va-vasps-2026.html"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.congress.gov/crs-product/IN12553"
+    },
+    {
+      "id": "15",
+      "rel": "standard",
+      "resource": "https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-50.html"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://publications.parliament.uk/pa/ld5902/ldselect/ldfsrc/6/604.htm"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.bankofengland.co.uk/news/2026/june/bank-of-england-launches-policy-statement-and-draft-rules-on-regulating-systemic-stablecoins"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://thepaypers.com/payments/expert-views/real-time-payments-infrastructure-and-scheme-evolution"
+    }
+  ]
 }

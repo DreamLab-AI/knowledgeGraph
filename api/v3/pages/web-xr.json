@@ -24,10 +24,6 @@
     {
       "id": "urn:ngm:class:sc-standards-and-interop",
       "label": "Standards and Interoperability"
-    },
-    {
-      "id": "urn:ngm:class:spatial-computing-domain",
-      "label": "Spatial Computing Domain"
     }
   ],
   "entityType": "Class",
@@ -55,6 +51,10 @@
       {
         "id": "urn:ngm:class:xr-hardware",
         "label": "XR Hardware"
+      },
+      {
+        "id": "urn:ngm:class:world-wide-web-consortium",
+        "label": "World Wide Web Consortium"
       }
     ],
     "enables": [
@@ -100,10 +100,6 @@
       {
         "id": "urn:ngm:class:web-platform",
         "label": "Web Platform"
-      },
-      {
-        "id": "urn:ngm:class:spatial-computing-paradigm",
-        "label": "Spatial Computing Paradigm"
       }
     ],
     "uses": [
@@ -141,6 +137,10 @@
       {
         "id": "urn:ngm:class:babylon-js",
         "label": "Babylon.js"
+      },
+      {
+        "id": "urn:ngm:class:technical-standard",
+        "label": "Technical Standard"
       }
     ]
   },
@@ -252,8 +252,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",
@@ -421,9 +421,25 @@
     {
       "slug": "spatial-computing-domain",
       "label": "Spatial Computing Domain"
+    },
+    {
+      "slug": "w-3-c",
+      "label": "W3C"
+    },
+    {
+      "slug": "technical-standard",
+      "label": "Technical Standard"
     }
   ],
   "backlinks": [
+    {
+      "slug": "ar-frame",
+      "label": "AR Frame"
+    },
+    {
+      "slug": "etsi-domain-interoperability-creative",
+      "label": "ETSI_Domain_Interoperability_Creative"
+    },
     {
       "slug": "khronos-open-xr",
       "label": "Khronos OpenXR"

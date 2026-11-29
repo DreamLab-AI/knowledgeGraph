@@ -44,10 +44,6 @@
         "label": "Latent Vector"
       },
       {
-        "id": "urn:ngm:class:encoder",
-        "label": "Encoder Network"
-      },
-      {
         "id": "urn:ngm:class:latent-code",
         "label": "Latent Code"
       }
@@ -95,8 +91,8 @@
     "dependsOn": [],
     "implements": [
       {
-        "id": "urn:ngm:class:variational-autoencoders",
-        "label": "Variational Autoencoders"
+        "id": "urn:ngm:class:variational-autoencoder",
+        "label": "Variational Autoencoder"
       },
       {
         "id": "urn:ngm:class:diffusion-model",
@@ -115,21 +111,9 @@
       {
         "id": "urn:ngm:class:knowledge-representation",
         "label": "Explicit Knowledge Representation"
-      },
-      {
-        "id": "urn:ngm:class:knowledge-representation",
-        "label": "Explicit Knowledge Representation"
       }
     ],
     "bridgesTo": [
-      {
-        "id": "urn:ngm:class:scene-understanding",
-        "label": "3D Scene Understanding"
-      },
-      {
-        "id": "urn:ngm:class:spatial-data-representation",
-        "label": "Spatial Data Representation"
-      },
       {
         "id": "urn:ngm:class:scene-understanding",
         "label": "3D Scene Understanding"
@@ -169,10 +153,6 @@
       {
         "id": "urn:ngm:class:principal-component-analysis",
         "label": "Principal Component Analysis"
-      },
-      {
-        "id": "urn:ngm:class:embedding",
-        "label": "Semantic Embedding"
       },
       {
         "id": "urn:ngm:class:manifold-hypothesis",
@@ -260,20 +240,20 @@
         "label": "AI Infrastructure"
       },
       {
+        "id": "urn:ngm:class:neural-network-architecture",
+        "label": "Neural Network Architecture"
+      },
+      {
         "id": "urn:ngm:class:optimisation-algorithm",
         "label": "Optimisation Algorithm"
       },
       {
-        "id": "urn:ngm:class:dataset-curation",
-        "label": "Dataset Curation"
+        "id": "urn:ngm:class:data-curation",
+        "label": "Data Curation"
       },
       {
         "id": "urn:ngm:class:gpu-compute",
         "label": "GPU Compute"
-      },
-      {
-        "id": "urn:ngm:class:gradient-descent",
-        "label": "Gradient Descent"
       }
     ],
     "enables": [
@@ -422,8 +402,8 @@
         "label": "Association Rule Learning"
       },
       {
-        "id": "urn:ngm:class:data-governance",
-        "label": "Data Governance"
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
       }
     ],
     "uses": [
@@ -440,8 +420,8 @@
         "label": "Deep Learning"
       },
       {
-        "id": "urn:ngm:class:embeddings",
-        "label": "Embeddings"
+        "id": "urn:ngm:class:embedding",
+        "label": "Embedding"
       },
       {
         "id": "urn:ngm:class:transformer-architecture",
@@ -496,8 +476,8 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -536,16 +516,16 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
       },
       {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
+      },
+      {
+        "id": "urn:ngm:class:ai-technique",
+        "label": "AI Technique"
       }
     ]
   },
@@ -592,8 +572,12 @@
       "label": "Deep Generative Model"
     },
     {
-      "slug": "generative-adversarial-networks",
-      "label": "Generative Adversarial Networks"
+      "slug": "generative-adversarial-network",
+      "label": "Generative Adversarial Network"
+    },
+    {
+      "slug": "ksampler",
+      "label": "KSampler"
     },
     {
       "slug": "machine-learning",
@@ -612,16 +596,16 @@
       "label": "Proprietary AI Video"
     },
     {
+      "slug": "residual-vector-quantisation",
+      "label": "Residual Vector Quantisation"
+    },
+    {
       "slug": "text-generation",
       "label": "Text Generation"
     },
     {
-      "slug": "variational-autoencoders",
-      "label": "Variational Autoencoders"
-    },
-    {
-      "slug": "variational-autoencoders",
-      "label": "Variational Autoencoders"
+      "slug": "variational-autoencoder",
+      "label": "Variational Autoencoder"
     }
   ],
   "reviewBinding": {

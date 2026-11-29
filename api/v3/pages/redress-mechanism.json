@@ -15,7 +15,7 @@
     "state": "pending",
     "keys": []
   },
-  "definition": "A redress mechanism is a structured process that lets individuals affected by an automated or algorithmic decision contest it, seek an explanation, and obtain correction or remedy when harm or error has occurred. It operationalises accountability in AI governance by combining channels for complaint, human review of contested outcomes, and remediation such as reversal, compensation, or model adjustment. Effective redress requires transparency about how decisions are made, due process for the affected person, and feedback loops that surface systemic problems for harm mitigation.",
+  "definition": "A Redress Procedure is a formalised mechanism enabling individuals or groups adversely affected by AI system decisions to challenge those decisions, seek explanations, request human review, and obtain remedies including correction, compensation, or policy changes. Redress procedures embody accountability by ensuring that consequential algorithmic decisions\u2014in employment, credit, housing, criminal justice, and public services\u2014remain contestable rather than treated as unappealable automated verdicts. Effective procedures must be accessible (understandable without legal expertise), timely (preventing irreversible harm), thorough (genuine rather than perfunctory human review), and proportionate, with escalation pathways from internal review through independent ombudsman services to judicial challenge.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:accountability",
@@ -44,6 +44,14 @@
       {
         "id": "urn:ngm:class:fairness",
         "label": "Fairness"
+      },
+      {
+        "id": "urn:ngm:class:human-oversight",
+        "label": "Human Oversight"
+      },
+      {
+        "id": "urn:ngm:class:transparency",
+        "label": "Transparency"
       }
     ],
     "enables": [
@@ -54,6 +62,10 @@
       {
         "id": "urn:ngm:class:algorithmic-accountability",
         "label": "Algorithmic Accountability"
+      },
+      {
+        "id": "urn:ngm:class:trustworthy-ai",
+        "label": "Trustworthy AI"
       }
     ],
     "dependsOn": [
@@ -74,6 +86,10 @@
       {
         "id": "urn:ngm:class:regulatory-compliance",
         "label": "Regulatory Compliance"
+      },
+      {
+        "id": "urn:ngm:class:human-rights",
+        "label": "Human Rights"
       }
     ],
     "standardizedBy": [],
@@ -87,6 +103,38 @@
       {
         "id": "urn:ngm:class:fairness",
         "label": "Fairness"
+      },
+      {
+        "id": "urn:ngm:class:ai-governance-and-ethics",
+        "label": "AI Governance and Ethics"
+      },
+      {
+        "id": "urn:ngm:class:ai-governance-principle",
+        "label": "Ai Governance Principle"
+      },
+      {
+        "id": "urn:ngm:class:ai-ethics",
+        "label": "AI Ethics"
+      },
+      {
+        "id": "urn:ngm:class:ai-impact-assessment",
+        "label": "AI Impact Assessment"
+      },
+      {
+        "id": "urn:ngm:class:audit-trail",
+        "label": "Audit Trail"
+      },
+      {
+        "id": "urn:ngm:class:diversity-non-discrimination-and-fairness",
+        "label": "Diversity, Non-Discrimination, and Fairness"
+      },
+      {
+        "id": "urn:ngm:class:algorithmic-transparency-reports",
+        "label": "Algorithmic Transparency Reports"
+      },
+      {
+        "id": "urn:ngm:class:risk-assessment",
+        "label": "Risk Assessment"
       }
     ]
   },
@@ -173,14 +221,6 @@
         "label": "Audit Trail"
       },
       {
-        "id": "urn:ngm:class:human-oversight",
-        "label": "Human Oversight"
-      },
-      {
-        "id": "urn:ngm:class:transparency",
-        "label": "Transparency (AI-0062)"
-      },
-      {
         "id": "urn:ngm:class:ai-ethics",
         "label": "AI Ethics"
       },
@@ -199,6 +239,14 @@
       {
         "id": "urn:ngm:class:data-centre",
         "label": "Data Center"
+      },
+      {
+        "id": "urn:ngm:class:hardware",
+        "label": "Hardware"
+      },
+      {
+        "id": "urn:ngm:class:operating-system",
+        "label": "Operating System"
       }
     ],
     "enables": [
@@ -219,8 +267,8 @@
         "label": "Responsible AI"
       },
       {
-        "id": "urn:ngm:class:trustworthy-ai",
-        "label": "Trustworthy AI"
+        "id": "urn:ngm:class:regulatory-compliance",
+        "label": "Regulatory Compliance"
       },
       {
         "id": "urn:ngm:class:resource-management",
@@ -295,6 +343,10 @@
         "label": "Decentralised Autonomous Organisation"
       },
       {
+        "id": "urn:ngm:class:ai-governance",
+        "label": "AI Governance"
+      },
+      {
         "id": "urn:ngm:class:ai-governance-and-ethics",
         "label": "AI Governance and Ethics"
       },
@@ -309,10 +361,12 @@
       {
         "id": "urn:ngm:class:governance",
         "label": "Governance"
-      },
+      }
+    ],
+    "uses": [
       {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -418,7 +472,72 @@
       }
     ]
   },
-  "wikilinks": [],
+  "wikilinks": [
+    {
+      "slug": "ai-governance-principle",
+      "label": "AI Governance Principle"
+    },
+    {
+      "slug": "algorithmic-accountability-act",
+      "label": "Algorithmic Accountability Act"
+    },
+    {
+      "slug": "alternative-dispute-resolution",
+      "label": "Alternative Dispute Resolution"
+    },
+    {
+      "slug": "complaint-mechanism",
+      "label": "Complaint Mechanism"
+    },
+    {
+      "slug": "decision-appeal",
+      "label": "Decision Appeal"
+    },
+    {
+      "slug": "explanation-provision",
+      "label": "Explanation Provision"
+    },
+    {
+      "slug": "gdpr-article-22",
+      "label": "GDPR Article 22"
+    },
+    {
+      "slug": "human-review-process",
+      "label": "Human Review Process"
+    },
+    {
+      "slug": "iso-iec-42001",
+      "label": "ISO/IEC 42001"
+    },
+    {
+      "slug": "judicial-review",
+      "label": "Judicial Review"
+    },
+    {
+      "slug": "oecd-ai-principles",
+      "label": "OECD AI Principles"
+    },
+    {
+      "slug": "ombudsman-service",
+      "label": "Ombudsman Service"
+    },
+    {
+      "slug": "remedy-implementation",
+      "label": "Remedy Implementation"
+    },
+    {
+      "slug": "ai-governance-and-ethics",
+      "label": "AIEthicsDomain"
+    },
+    {
+      "slug": "conceptual-layer",
+      "label": "ConceptualLayer"
+    },
+    {
+      "slug": "eu-ai-act",
+      "label": "EU AI Act"
+    }
+  ],
   "backlinks": [
     {
       "slug": "ai-accountability",

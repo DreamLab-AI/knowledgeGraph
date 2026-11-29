@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A class of machine learning models that learn the underlying probability distribution of training data and can sample novel instances from that distribution. Architectures include generative adversarial networks, variational autoencoders, diffusion models, normalising flows, and autoregressive transformers, covering domains such as text, image, audio, and code generation.",
+  "definition": "A generative model is a statistical or machine learning model that represents the probability distribution of its training data, either the joint distribution of inputs and labels or the distribution of the inputs alone, so that it can assign likelihoods to examples and sample new ones. It contrasts with a discriminative model, which represents only the conditional distribution of a label given an input.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:machine-learning",
@@ -62,6 +62,10 @@
       {
         "id": "urn:ngm:class:normalising-flow",
         "label": "Normalising Flow"
+      },
+      {
+        "id": "urn:ngm:class:autoregressive-model",
+        "label": "Autoregressive Model"
       }
     ],
     "requires": [
@@ -98,6 +102,14 @@
       {
         "id": "urn:ngm:class:data-augmentation",
         "label": "Data Augmentation"
+      },
+      {
+        "id": "urn:ngm:class:generative-ai",
+        "label": "Generative AI"
+      },
+      {
+        "id": "urn:ngm:class:synthetic-data",
+        "label": "Synthetic Data"
       }
     ],
     "dependsOn": [
@@ -112,9 +124,22 @@
       {
         "id": "urn:ngm:class:latent-space",
         "label": "Latent Space"
+      },
+      {
+        "id": "urn:ngm:class:backpropagation",
+        "label": "Backpropagation"
       }
     ],
-    "implements": [],
+    "implements": [
+      {
+        "id": "urn:ngm:class:unsupervised-learning",
+        "label": "Unsupervised Learning"
+      },
+      {
+        "id": "urn:ngm:class:self-supervised-learning",
+        "label": "Self-Supervised Learning"
+      }
+    ],
     "contrastsWith": [
       {
         "id": "urn:ngm:class:discriminative-model",
@@ -133,16 +158,53 @@
       {
         "id": "urn:ngm:class:content-creation",
         "label": "Content Creation"
+      },
+      {
+        "id": "urn:ngm:class:eu-ai-act",
+        "label": "EU AI Act"
+      },
+      {
+        "id": "urn:ngm:class:c2-pa",
+        "label": "C2PA"
+      },
+      {
+        "id": "urn:ngm:class:copyright",
+        "label": "Copyright"
+      },
+      {
+        "id": "urn:ngm:class:spatial-computing",
+        "label": "Spatial Computing"
+      },
+      {
+        "id": "urn:ngm:class:robotics",
+        "label": "Robotics"
+      },
+      {
+        "id": "urn:ngm:class:artificial-intelligence",
+        "label": "Artificial Intelligence"
+      },
+      {
+        "id": "urn:ngm:class:diffusion-model",
+        "label": "Diffusion Model"
+      },
+      {
+        "id": "urn:ngm:class:generative-adversarial-network",
+        "label": "Generative Adversarial Network"
       }
     ],
-    "uses": [],
+    "uses": [
+      {
+        "id": "urn:ngm:class:maximum-likelihood-estimation",
+        "label": "Maximum Likelihood Estimation"
+      }
+    ],
     "supports": [],
     "standardizedBy": [],
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
         "id": "urn:ngm:class:foundation-model",
@@ -151,6 +213,22 @@
       {
         "id": "urn:ngm:class:reinforcement-learning-from-human-feedback",
         "label": "Reinforcement Learning from Human Feedback"
+      },
+      {
+        "id": "urn:ngm:class:density-estimation",
+        "label": "Density Estimation"
+      },
+      {
+        "id": "urn:ngm:class:latent-variable-model",
+        "label": "Latent Variable Model"
+      },
+      {
+        "id": "urn:ngm:class:generative-ai",
+        "label": "Generative AI"
+      },
+      {
+        "id": "urn:ngm:class:large-language-model",
+        "label": "Large Language Model"
       }
     ]
   },
@@ -221,12 +299,16 @@
         "label": "Computational Infrastructure"
       },
       {
+        "id": "urn:ngm:class:neural-network-architecture",
+        "label": "Neural Network Architecture"
+      },
+      {
         "id": "urn:ngm:class:optimisation-algorithm",
         "label": "Optimisation Algorithm"
       },
       {
-        "id": "urn:ngm:class:dataset-curation",
-        "label": "Dataset Curation"
+        "id": "urn:ngm:class:data-curation",
+        "label": "Data Curation"
       },
       {
         "id": "urn:ngm:class:gpu-compute",
@@ -239,13 +321,13 @@
       {
         "id": "urn:ngm:class:information-theory",
         "label": "Information Theory"
-      },
-      {
-        "id": "urn:ngm:class:loss-function",
-        "label": "Loss Function"
       }
     ],
     "enables": [
+      {
+        "id": "urn:ngm:class:adaptive-npcs",
+        "label": "Adaptive NPCs"
+      },
       {
         "id": "urn:ngm:class:autonomous-system",
         "label": "Autonomous Systems"
@@ -255,28 +337,24 @@
         "label": "Computer Vision"
       },
       {
-        "id": "urn:ngm:class:deep-learning",
-        "label": "Deep Learning"
+        "id": "urn:ngm:class:content-generation",
+        "label": "Content Generation"
       },
       {
-        "id": "urn:ngm:class:generative-ai",
-        "label": "Generative AI"
+        "id": "urn:ngm:class:deep-learning",
+        "label": "Deep Learning"
       },
       {
         "id": "urn:ngm:class:natural-language-processing",
         "label": "Natural Language Processing"
       },
       {
+        "id": "urn:ngm:class:personalized-experiences",
+        "label": "Personalized Experiences"
+      },
+      {
         "id": "urn:ngm:class:predictive-analytics",
         "label": "Predictive Analytics"
-      },
-      {
-        "id": "urn:ngm:class:recommendation-system",
-        "label": "Recommendation System"
-      },
-      {
-        "id": "urn:ngm:class:fine-tuning",
-        "label": "Fine-Tuning"
       }
     ],
     "dependsOn": [
@@ -367,6 +445,10 @@
         "label": "Association Rule Learning"
       },
       {
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
+      },
+      {
         "id": "urn:ngm:class:data-governance",
         "label": "Data Governance"
       },
@@ -389,10 +471,6 @@
       {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
-      },
-      {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
       }
     ],
     "uses": [
@@ -465,8 +543,8 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -501,10 +579,6 @@
         "label": "Deep Learning"
       },
       {
-        "id": "urn:ngm:class:large-language-model",
-        "label": "Large Language Model"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
       },
@@ -515,6 +589,10 @@
       {
         "id": "urn:ngm:class:ai-technique",
         "label": "AI Technique"
+      },
+      {
+        "id": "urn:ngm:class:responsible-ai",
+        "label": "Responsible AI"
       }
     ]
   },
@@ -526,6 +604,26 @@
     {
       "slug": "machine-learning",
       "label": "Machine Learning"
+    },
+    {
+      "slug": "neural-network",
+      "label": "Neural Network"
+    },
+    {
+      "slug": "generative-ai",
+      "label": "Generative AI"
+    },
+    {
+      "slug": "image-generation",
+      "label": "Image Generation"
+    },
+    {
+      "slug": "diffusion-model",
+      "label": "Diffusion Model"
+    },
+    {
+      "slug": "generative-adversarial-network",
+      "label": "Generative Adversarial Network"
     }
   ],
   "backlinks": [
@@ -578,20 +676,24 @@
       "label": "Embodied Minds"
     },
     {
+      "slug": "energy-based-model",
+      "label": "Energy-Based Model"
+    },
+    {
       "slug": "fid-benchmark-protocol",
       "label": "FID Benchmark Protocol"
     },
     {
-      "slug": "gan",
-      "label": "GAN"
-    },
-    {
-      "slug": "generative-models",
-      "label": "Generative Models"
+      "slug": "generative-adversarial-network",
+      "label": "Generative Adversarial Network"
     },
     {
       "slug": "image-synthesis",
       "label": "Image Synthesis"
+    },
+    {
+      "slug": "logistic-regression",
+      "label": "Logistic Regression"
     },
     {
       "slug": "ms-phi-models",
@@ -618,16 +720,16 @@
       "label": "Score Matching"
     },
     {
+      "slug": "source-separation",
+      "label": "Source Separation"
+    },
+    {
       "slug": "synthetic-data-generator",
       "label": "Synthetic Data Generator"
     },
     {
       "slug": "variational-autoencoder",
       "label": "Variational Autoencoder"
-    },
-    {
-      "slug": "variational-autoencoders",
-      "label": "Variational Autoencoders"
     },
     {
       "slug": "ai-core-concepts",
@@ -638,5 +740,47 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "google-gen-model",
+      "rel": "reference",
+      "resource": "https://developers.google.com/machine-learning/gan/generative"
+    },
+    {
+      "id": "wikipedia-generative-model",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Generative_model"
+    },
+    {
+      "id": "cmu-10315-notes",
+      "rel": "reference",
+      "resource": "https://www.cs.cmu.edu/~10315/notes/10315_S25_Notes_Probabilistic_Generative_Models.pdf"
+    },
+    {
+      "id": "kingma-welling-vae",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1312.6114"
+    },
+    {
+      "id": "goodfellow-gan",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1406.2661"
+    },
+    {
+      "id": "ddpm-ho-2020",
+      "rel": "reference",
+      "resource": "https://ar5iv.labs.arxiv.org/html/2006.11239"
+    },
+    {
+      "id": "c2pa",
+      "rel": "standard",
+      "resource": "https://c2pa.org/"
+    },
+    {
+      "id": "eu-ai-act-entry",
+      "rel": "reference",
+      "resource": "https://commission.europa.eu/news/ai-act-enters-force-2024-08-01_en"
+    }
+  ]
 }

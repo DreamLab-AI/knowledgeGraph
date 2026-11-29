@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "WebID is a decentralised identity mechanism in which a person or agent is identified by an HTTP(S) URI that dereferences to a machine-readable profile document describing them in RDF. Combined with authentication methods such as WebID-TLS or WebID-OIDC, it lets users prove control of their identifier without a central identity provider. WebID is a foundational building block of the Solid project and the broader linked-data web, enabling user-controlled identity, profiles, and access control across decentralised applications.",
+  "definition": "A WebID is an HTTP(S) URI that denotes an agent, such as a person, organisation or piece of software, and that dereferences to a machine-readable profile document describing that agent in RDF. Because the identifier is an ordinary web address, control of it can be proved without a central identity provider. WebID is the primary identifier of the Solid ecosystem, where it links a user to their profile, storage and trusted authentication issuers.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:decentralised-identity",
@@ -79,10 +79,6 @@
       {
         "id": "urn:ngm:class:solid-pod",
         "label": "Solid Pod"
-      },
-      {
-        "id": "urn:ngm:class:decentralized-identity-did",
-        "label": "Decentralized Identity (DID)"
       },
       {
         "id": "urn:ngm:class:rdf",
@@ -172,6 +168,18 @@
         "label": "DID Document"
       },
       {
+        "id": "urn:ngm:class:did-method",
+        "label": "DID Method"
+      },
+      {
+        "id": "urn:ngm:class:did-resolver",
+        "label": "DID Resolver"
+      },
+      {
+        "id": "urn:ngm:class:did-uri",
+        "label": "DID URI"
+      },
+      {
         "id": "urn:ngm:class:didcomm",
         "label": "DIDComm"
       },
@@ -182,21 +190,13 @@
       {
         "id": "urn:ngm:class:verifiable-credentials",
         "label": "Verifiable Credential"
-      },
-      {
-        "id": "urn:ngm:class:archival-node",
-        "label": "Archival Node"
-      },
-      {
-        "id": "urn:ngm:class:bootstrap-node",
-        "label": "Bootstrap Node"
-      },
-      {
-        "id": "urn:ngm:class:full-node",
-        "label": "Full Node"
       }
     ],
     "requires": [
+      {
+        "id": "urn:ngm:class:cryptographic-key",
+        "label": "Cryptographic Key"
+      },
       {
         "id": "urn:ngm:class:cryptographic-key-management",
         "label": "Cryptographic Key Management"
@@ -210,30 +210,34 @@
         "label": "DID Method"
       },
       {
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
+      },
+      {
+        "id": "urn:ngm:class:public-key-infrastructure",
+        "label": "Public Key Infrastructure"
+      },
+      {
         "id": "urn:ngm:class:verifiable-data-registry",
         "label": "Verifiable Data Registry"
       },
       {
-        "id": "urn:ngm:class:cryptographic-hash-function",
-        "label": "Cryptographic Hash Function"
-      },
-      {
-        "id": "urn:ngm:class:distributed-consensus",
-        "label": "Distributed Consensus"
-      },
-      {
-        "id": "urn:ngm:class:peer-to-peer-network",
-        "label": "Peer-to-Peer Network"
-      },
-      {
-        "id": "urn:ngm:class:credential-storage",
-        "label": "Credential Storage"
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
       }
     ],
     "enables": [
       {
         "id": "urn:ngm:class:cross-border-authentication",
         "label": "Cross-Border Authentication"
+      },
+      {
+        "id": "urn:ngm:class:cross-domain-identity",
+        "label": "Cross-Domain Identity"
+      },
+      {
+        "id": "urn:ngm:class:decentralised-authentication",
+        "label": "Decentralised Authentication"
       },
       {
         "id": "urn:ngm:class:digital-identity",
@@ -248,26 +252,26 @@
         "label": "Privacy-Preserving Authentication"
       },
       {
+        "id": "urn:ngm:class:privacy-preserving-identity",
+        "label": "Privacy-Preserving Identity"
+      },
+      {
         "id": "urn:ngm:class:selective-disclosure",
         "label": "Selective Disclosure"
-      },
-      {
-        "id": "urn:ngm:class:self-sovereign-identity",
-        "label": "Self Sovereign Identity"
-      },
-      {
-        "id": "urn:ngm:class:block-propagation",
-        "label": "Block Propagation"
-      },
-      {
-        "id": "urn:ngm:class:consensus-mechanism",
-        "label": "Consensus Mechanism"
       }
     ],
     "dependsOn": [
       {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
+      },
+      {
+        "id": "urn:ngm:class:json-data-interchange-format-ld",
+        "label": "JSON-LD"
+      },
+      {
+        "id": "urn:ngm:class:w3-c-did",
+        "label": "W3C DID"
       },
       {
         "id": "urn:ngm:class:zero-knowledge-proof",
@@ -288,10 +292,6 @@
       {
         "id": "urn:ngm:class:latency-management-protocol",
         "label": "Latency Management"
-      },
-      {
-        "id": "urn:ngm:class:distributed-ledger",
-        "label": "Distributed Ledger"
       }
     ],
     "implements": [
@@ -304,8 +304,8 @@
         "label": "Verifiable Credentials Data Model"
       },
       {
-        "id": "urn:ngm:class:w3-c-did-specification",
-        "label": "W3C DID Specification"
+        "id": "urn:ngm:class:w3-c-did",
+        "label": "W3C DID"
       },
       {
         "id": "urn:ngm:class:did-nostr-identity",
@@ -342,6 +342,14 @@
         "label": "OAuth"
       },
       {
+        "id": "urn:ngm:class:centralised-database",
+        "label": "Centralised Database"
+      },
+      {
+        "id": "urn:ngm:class:traditional-financial-system",
+        "label": "Traditional Financial System"
+      },
+      {
         "id": "urn:ngm:class:symbolic-ai",
         "label": "Symbolic AI"
       },
@@ -352,14 +360,6 @@
       {
         "id": "urn:ngm:class:co-located-collaboration",
         "label": "Co-Located Collaboration"
-      },
-      {
-        "id": "urn:ngm:class:anonymity",
-        "label": "Anonymity"
-      },
-      {
-        "id": "urn:ngm:class:pseudonymity",
-        "label": "Pseudonymity"
       }
     ],
     "bridgesTo": [
@@ -368,8 +368,12 @@
         "label": "Access Control"
       },
       {
-        "id": "urn:ngm:class:ai-agent-identity",
+        "id": "urn:ngm:class:agent-identity",
         "label": "AI Agent Identity"
+      },
+      {
+        "id": "urn:ngm:class:did-nostr-identity",
+        "label": "DID Nostr Identity"
       },
       {
         "id": "urn:ngm:class:iot-device-authentication",
@@ -388,12 +392,8 @@
         "label": "Network Infrastructure"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
-      },
-      {
-        "id": "urn:ngm:class:ai-energy-optimisation",
-        "label": "AI Energy Optimisation"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       }
     ],
     "uses": [
@@ -402,8 +402,8 @@
         "label": "Blockchain"
       },
       {
-        "id": "urn:ngm:class:cryptographic-keys",
-        "label": "Cryptographic Keys"
+        "id": "urn:ngm:class:cryptographic-key",
+        "label": "Cryptographic Key"
       },
       {
         "id": "urn:ngm:class:did-document",
@@ -414,8 +414,8 @@
         "label": "Digital Identity Wallet"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       },
       {
         "id": "urn:ngm:class:public-key-cryptography",
@@ -474,31 +474,39 @@
         "label": "World Wide Web Consortium"
       },
       {
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
+      },
+      {
         "id": "urn:ngm:class:w-3-c-verifiable-credentials-data-model",
         "label": "W3C Verifiable Credentials Data Model"
       },
       {
-        "id": "urn:ngm:class:w3-c-did-specification",
-        "label": "W3C DID Specification"
+        "id": "urn:ngm:class:w3-c-did",
+        "label": "W3C DID"
       },
       {
         "id": "urn:ngm:class:verifiable-credentials",
         "label": "Verifiable Credential"
       },
       {
-        "id": "urn:ngm:class:w3-c-did-core",
-        "label": "W3C DID Core"
-      },
-      {
         "id": "urn:ngm:class:iso-iec",
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
+      {
+        "id": "urn:ngm:class:identity-management",
+        "label": "Identity Management"
+      },
+      {
+        "id": "urn:ngm:class:self-sovereign-identity",
+        "label": "Self Sovereign Identity"
+      },
       {
         "id": "urn:ngm:class:blockchain-network",
         "label": "Blockchain Network"
@@ -542,6 +550,10 @@
         "label": "Federated Identity"
       },
       {
+        "id": "urn:ngm:class:infra-security-and-identity",
+        "label": "Security and Identity"
+      },
+      {
         "id": "urn:ngm:class:oauth-2-0",
         "label": "OAuth 2.0"
       },
@@ -552,10 +564,6 @@
       {
         "id": "urn:ngm:class:trust-framework",
         "label": "Trust Framework"
-      },
-      {
-        "id": "urn:ngm:class:blockchain-entity",
-        "label": "Blockchain Entity"
       }
     ]
   },
@@ -583,5 +591,72 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://www.w3.org/2005/Incubator/webid/spec/identity/"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://solid.github.io/webid-profile/"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.w3.org/community/webid/2014/04/30/updated-specs/"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://www.w3.org/2005/Incubator/webid/spec/tls/"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.w3.org/wiki/WebID"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.w3.org/2005/Incubator/webid/spec/"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://solidproject.org/TR/protocol"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://solid.github.io/solid-oidc/"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://solidproject.org/TR/oidc"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://solidproject.org/TR"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://github.com/solid/specification/blob/main/meetings/2026-04-22.md"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.w3.org/groups/cg/solid/activity/2026/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.w3.org/2024/09/linked-web-storage-wg-charter.html"
+    }
+  ]
 }

@@ -25,7 +25,6 @@ supports:
 partOf:
   - urn:ngm:class:monetary-system
 relatedTo:
-  - urn:ngm:class:money
   - urn:ngm:class:inflation
   - urn:ngm:class:finance
   - urn:ngm:class:monetary-policy

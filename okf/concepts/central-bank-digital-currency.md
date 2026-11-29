@@ -4,7 +4,7 @@ type: Class
 title: Central Bank Digital Currency
 resource: urn:ngm:class:central-bank-digital-currency
 domain: finance
-description: A digital form of sovereign fiat money issued directly by a nation's central bank, representing a liability of the monetary authority that can serve as legal tender for retail payments or wholesale settlement, distinct from commercial bank deposits and decentralized cryptocurrencies.
+description: A central bank digital currency (CBDC) is a digital form of a country's national currency issued directly by its central bank and recorded as a liability of that bank. It can be designed for the public (retail) or for financial institutions (wholesale). It differs from commercial bank deposits, which are claims on private banks, and from private stablecoins and cryptocurrencies, which have no cent
 maturity: draft
 quality: 0.68
 is-a:
@@ -25,26 +25,22 @@ hasPart:
   - urn:ngm:class:offline-cbdc
   - urn:ngm:class:cbdc-api
   - urn:ngm:class:distribution-tier
-  - urn:ngm:class:identity-systems
+  - urn:ngm:class:identity-system
   - urn:ngm:class:payment-protocol
   - urn:ngm:class:validator
   - urn:ngm:class:digital-currency-ledger
-  - urn:ngm:class:identity-system
-  - urn:ngm:class:validator
 requires:
   - urn:ngm:class:central-bank-infrastructure
   - urn:ngm:class:payment-network
   - urn:ngm:class:digital-identity
-  - urn:ngm:class:distributed-ledger-technology
-  - urn:ngm:class:kyc-aml-compliance
+  - urn:ngm:class:distributed-ledger
+  - urn:ngm:class:aml-kyc-compliance
   - urn:ngm:class:central-bank
   - urn:ngm:class:financial-regulation
   - urn:ngm:class:payment-infrastructure
-  - urn:ngm:class:aml-kyc-compliance
   - urn:ngm:class:cryptographic-security
   - urn:ngm:class:monetary-sovereignty
   - urn:ngm:class:digital-wallet
-  - urn:ngm:class:distributed-ledger
   - urn:ngm:class:identity-verification
   - urn:ngm:class:regulatory-framework
 enables:
@@ -55,25 +51,27 @@ enables:
   - urn:ngm:class:programmable-money
   - urn:ngm:class:real-time-settlement
   - urn:ngm:class:smart-contract-execution
-  - urn:ngm:class:micropayments
+  - urn:ngm:class:micropayment
   - urn:ngm:class:offline-payments
   - urn:ngm:class:monetary-policy-implementation
+dependsOn:
+  - urn:ngm:class:legal-framework
+  - urn:ngm:class:digital-infrastructure
 implements:
   - urn:ngm:class:monetary-sovereignty
   - urn:ngm:class:legal-tender
-  - urn:ngm:class:distributed-ledger-technology-dlt
+  - urn:ngm:class:distributed-ledger
   - urn:ngm:class:interoperability-protocol
   - urn:ngm:class:two-tier-distribution-model
   - urn:ngm:class:privacy-by-design
   - urn:ngm:class:tiered-anonymity
-  - urn:ngm:class:distributed-ledger-technology-dlt
   - urn:ngm:class:centralised-ledger-design
   - urn:ngm:class:payment-system
 contrastsWith:
   - urn:ngm:class:cryptocurrency
   - urn:ngm:class:stablecoin
   - urn:ngm:class:commercial-bank-deposit
-  - urn:ngm:class:stable-coins
+  - urn:ngm:class:stablecoin
   - urn:ngm:class:commercial-bank-deposits
   - urn:ngm:class:physical-cash
   - urn:ngm:class:e-money
@@ -87,15 +85,16 @@ uses:
   - urn:ngm:class:cryptographic-key-management
   - urn:ngm:class:smart-contract
   - urn:ngm:class:api-standard
-  - urn:ngm:class:dlt
+  - urn:ngm:class:distributed-ledger
   - urn:ngm:class:privacy-enhancing-technologies
   - urn:ngm:class:zero-knowledge-proof
   - urn:ngm:class:permissioned-blockchain
   - urn:ngm:class:neural-network-text-tokenisation
   - urn:ngm:class:zero-knowledge-proof
-  - urn:ngm:class:api-standards
+  - urn:ngm:class:tokenization
 supports:
   - urn:ngm:class:financial-stability
+  - urn:ngm:class:anti-money-laundering
 standardizedBy:
   - urn:ngm:class:bank-for-international-settlements
   - urn:ngm:class:international-monetary-fund
@@ -115,10 +114,9 @@ relatedTo:
   - urn:ngm:class:project-nexus
   - urn:ngm:class:privacy
   - urn:ngm:class:digital-yuan
-  - urn:ngm:class:mbridge
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Central Bank Digital Currency
 
-A digital form of sovereign fiat money issued directly by a nation's central bank, representing a liability of the monetary authority that can serve as legal tender for retail payments or wholesale settlement, distinct from commercial bank deposits and decentralized cryptocurrencies.
+A central bank digital currency (CBDC) is a digital form of a country's national currency issued directly by its central bank and recorded as a liability of that bank. It can be designed for the public (retail) or for financial institutions (wholesale). It differs from commercial bank deposits, which are claims on private banks, and from private stablecoins and cryptocurrencies, which have no central bank issuer. Designs vary in privacy, ledger technology and limits on holdings.

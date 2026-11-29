@@ -14,18 +14,20 @@ is-a:
 enables:
   - urn:ngm:class:fungible-token
   - urn:ngm:class:nft-minting
-  - urn:ngm:class:token-economics
+  - urn:ngm:class:tokenomics
 contrastsWith:
   - urn:ngm:class:deflationary-token
 uses:
   - urn:ngm:class:smart-contract
   - urn:ngm:class:erc-20
   - urn:ngm:class:erc-721
+partOf:
+  - urn:ngm:class:blockchain
 relatedTo:
   - urn:ngm:class:tokenomics
   - urn:ngm:class:inflation
   - urn:ngm:class:token-standard
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:owl-lift/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Minting

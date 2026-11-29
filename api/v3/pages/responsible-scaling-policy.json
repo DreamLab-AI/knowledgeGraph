@@ -43,10 +43,6 @@
       {
         "id": "urn:ngm:class:third-party-verification",
         "label": "Third-Party Audit"
-      },
-      {
-        "id": "urn:ngm:class:third-party-verification",
-        "label": "Third-Party Audit"
       }
     ],
     "enables": [
@@ -65,16 +61,12 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:frontier-models",
+        "id": "urn:ngm:class:frontier-ai",
         "label": "Frontier Model"
       },
       {
         "id": "urn:ngm:class:interpretability",
         "label": "Interpretability"
-      },
-      {
-        "id": "urn:ngm:class:frontier-models",
-        "label": "Frontier Model"
       }
     ],
     "implements": [
@@ -95,10 +87,6 @@
       {
         "id": "urn:ngm:class:compute-governance",
         "label": "Compute Governance"
-      },
-      {
-        "id": "urn:ngm:class:ai-regulation",
-        "label": "Mandatory AI Regulation"
       }
     ],
     "bridgesTo": [
@@ -149,10 +137,6 @@
       {
         "id": "urn:ngm:class:ai-safety-institute",
         "label": "AI Safety Institute"
-      },
-      {
-        "id": "urn:ngm:class:ai-model-card",
-        "label": "Model Card"
       },
       {
         "id": "urn:ngm:class:ai-model-card",
@@ -305,10 +289,6 @@
         "label": "AI Accountability"
       },
       {
-        "id": "urn:ngm:class:ai-transparency-framework",
-        "label": "AI Transparency"
-      },
-      {
         "id": "urn:ngm:class:ethical-ai",
         "label": "Ethical AI Operation"
       },
@@ -319,6 +299,10 @@
       {
         "id": "urn:ngm:class:responsible-ai",
         "label": "Responsible AI"
+      },
+      {
+        "id": "urn:ngm:class:transparency",
+        "label": "AI Transparency"
       },
       {
         "id": "urn:ngm:class:trustworthy-ai",
@@ -421,8 +405,8 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:ai-governance",
@@ -473,6 +457,10 @@
       {
         "id": "urn:ngm:class:red-teaming",
         "label": "Red Teaming"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -563,8 +551,8 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:ai-ethics",
@@ -607,6 +595,10 @@
       "label": "anthropic"
     },
     {
+      "slug": "benchmark-evaluation",
+      "label": "Benchmark Evaluation"
+    },
+    {
       "slug": "claude",
       "label": "Claude"
     },
@@ -615,8 +607,16 @@
       "label": "Competition in AI"
     },
     {
-      "slug": "evaluation-benchmarks-and-leaderboards",
-      "label": "Evaluation benchmarks and leaderboards"
+      "slug": "metr",
+      "label": "METR"
+    },
+    {
+      "slug": "model-scale",
+      "label": "Model Scale"
+    },
+    {
+      "slug": "proprietary-ai",
+      "label": "Proprietary AI"
     },
     {
       "slug": "safety-and-alignment",

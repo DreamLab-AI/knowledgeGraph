@@ -18,7 +18,6 @@ enables:
   - urn:ngm:class:asset-digitization
   - urn:ngm:class:real-time-monitoring
   - urn:ngm:class:virtual-replica
-  - urn:ngm:class:virtual-replica
 bridgesTo:
   - urn:ngm:class:3-d-content-pipeline
   - urn:ngm:class:computer-vision

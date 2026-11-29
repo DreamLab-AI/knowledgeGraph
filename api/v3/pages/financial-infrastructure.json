@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Financial Infrastructure comprises the foundational systems, networks, institutions, and regulatory frameworks that enable the creation, transfer, settlement, and custody of financial value at scale. It encompasses payment clearing and settlement networks, central securities depositories, central counterparty clearinghouses, correspondent banking rails, central bank digital currency platforms, and blockchain-based settlement layers. These components collectively underpin both legacy financial systems and emerging decentralised finance ecosystems, ensuring liquidity, finality, and systemic resilience. The integrity of financial infrastructure is a prerequisite for efficient capital allocation, monetary policy transmission, and macroeconomic stability.",
+  "definition": "Financial infrastructure is the set of shared systems, institutions and rules through which money, securities and other financial obligations are transferred, cleared, settled and held. It includes payment networks, central bank settlement systems, central securities depositories, clearing houses, messaging standards and custody arrangements, together with the legal and operational frameworks that give transactions finality. It sits beneath financial products and services, and its failure can propagate across the wider economy.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:economic-layer",
@@ -58,22 +58,14 @@
         "label": "Network Security"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       }
     ],
     "enables": [
       {
         "id": "urn:ngm:class:monetary-policy",
         "label": "Monetary Policy"
-      },
-      {
-        "id": "urn:ngm:class:cross-border-payments",
-        "label": "Cross-Border Payment"
-      },
-      {
-        "id": "urn:ngm:class:tokenization",
-        "label": "Tokenisation"
       },
       {
         "id": "urn:ngm:class:cross-border-payments",
@@ -146,18 +138,10 @@
       {
         "id": "urn:ngm:class:swift",
         "label": "SWIFT Network"
-      },
-      {
-        "id": "urn:ngm:class:swift",
-        "label": "SWIFT Network"
       }
     ],
     "partOf": [],
     "relatedTo": [
-      {
-        "id": "urn:ngm:class:economic-layer",
-        "label": "Economic Layer"
-      },
       {
         "id": "urn:ngm:class:systemic-risk",
         "label": "Systemic Risk"
@@ -274,6 +258,10 @@
         "label": "Distributed Collaboration"
       },
       {
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
+      },
+      {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
       },
@@ -282,12 +270,8 @@
         "label": "Spatial Computing"
       },
       {
-        "id": "urn:ngm:class:autonomous-system",
-        "label": "Autonomous System"
-      },
-      {
-        "id": "urn:ngm:class:decision-support",
-        "label": "Decision Support"
+        "id": "urn:ngm:class:technology-ecosystem",
+        "label": "Technology Ecosystem"
       }
     ],
     "contrastsWith": [
@@ -322,6 +306,12 @@
         "label": "Telecollaboration"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:fault-tolerance",
@@ -342,8 +332,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -376,8 +366,8 @@
         "label": "Edge Computing"
       },
       {
-        "id": "urn:ngm:class:microservices",
-        "label": "Microservices"
+        "id": "urn:ngm:class:infra-computing-and-cloud",
+        "label": "Computing and Cloud"
       }
     ]
   },
@@ -388,10 +378,6 @@
     }
   ],
   "backlinks": [
-    {
-      "slug": "asset-registry",
-      "label": "Asset Registry"
-    },
     {
       "slug": "asset-registry",
       "label": "Asset Registry"
@@ -429,10 +415,6 @@
       "label": "Lightning Network"
     },
     {
-      "slug": "lightning-network",
-      "label": "Lightning Network"
-    },
-    {
       "slug": "r3-corda",
       "label": "R3 Corda"
     },
@@ -453,5 +435,77 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://www.bis.org/cpmi/publ/d101.htm"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.bankofengland.co.uk/payments/rtgs-renewal-programme/iso-20022"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.bankofengland.co.uk/payments/payments-innovation/innovation-in-wholesale-markets"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/digital-operational-resilience-act-dora"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2023/1114/oj"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.occ.treas.gov/news-issuances/bulletins/2026/bulletin-2026-50.html"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.govinfo.gov/content/pkg/FR-2026-10-23/html/2026-21706.htm"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.bis.org/media-releases/20260527-project-agora-shows-how-tokenisation-can-improve-wholesale-cross-border-payments-work-will"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.bis.org/project/agora"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.bis.org/publications/aer-2026/anchoring-trust-money"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.esma.europa.eu/press-news/esma-news/one-year-go-t1-settlement-regulatory-framework-complete-now-lets-make-it"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.bankofengland.co.uk/paper/2026/ps/extending-rtgs-and-chaps-settlement-hours-early-morning-extension"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.bankofengland.co.uk/paper/2026/cp/extending-rtgs-and-chaps-settlement-hours-next-steps"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.fsb.org/2026/11/g20-roadmap-for-enhancing-cross-border-payments-consolidated-progress-report-for-2026/"
+    }
+  ]
 }

@@ -87,10 +87,6 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:transaction-processing",
-        "label": "Transaction Processing"
-      },
-      {
         "id": "urn:ngm:class:atomic-settlement",
         "label": "Atomic Settlement"
       }
@@ -150,8 +146,8 @@
         "label": "GPU Compute"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:quantum-computing",
@@ -198,12 +194,12 @@
         "label": "Decentralised Finance"
       },
       {
-        "id": "urn:ngm:class:payment-system",
-        "label": "Payment System"
+        "id": "urn:ngm:class:finality",
+        "label": "Finality"
       },
       {
-        "id": "urn:ngm:class:transaction-finality",
-        "label": "Transaction Finality"
+        "id": "urn:ngm:class:payment-system",
+        "label": "Payment System"
       },
       {
         "id": "urn:ngm:class:artificial-intelligence",
@@ -218,12 +214,12 @@
         "label": "Distributed Collaboration"
       },
       {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
       },
       {
-        "id": "urn:ngm:class:spatial-computing",
-        "label": "Spatial Computing"
+        "id": "urn:ngm:class:robotics",
+        "label": "Robotics"
       }
     ],
     "contrastsWith": [
@@ -274,6 +270,10 @@
       {
         "id": "urn:ngm:class:transaction-pool",
         "label": "Transaction Pool"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -296,8 +296,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -322,21 +322,26 @@
         "label": "Edge Computing"
       },
       {
-        "id": "urn:ngm:class:microservices",
-        "label": "Microservices"
+        "id": "urn:ngm:class:infra-computing-and-cloud",
+        "label": "Computing and Cloud"
       },
       {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
+        "id": "urn:ngm:class:infrastructure-as-code",
+        "label": "Infrastructure as Code"
       },
       {
-        "id": "urn:ngm:class:ai-technique",
-        "label": "AI Technique"
+        "id": "urn:ngm:class:kubernetes",
+        "label": "Kubernetes"
       }
     ]
   },
   "wikilinks": [],
-  "backlinks": [],
+  "backlinks": [
+    {
+      "slug": "consistency-protocols",
+      "label": "Consistency Protocols"
+    }
+  ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,

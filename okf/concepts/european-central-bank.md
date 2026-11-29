@@ -11,8 +11,11 @@ is-a:
   - urn:ngm:class:central-bank
 requires:
   - urn:ngm:class:open-market-operations
+  - urn:ngm:class:central-bank
 enables:
   - urn:ngm:class:digital-euro
+  - urn:ngm:class:monetary-policy
+  - urn:ngm:class:financial-stability
 dependsOn:
   - urn:ngm:class:monetary-policy
 implements:
@@ -21,6 +24,7 @@ contrastsWith:
   - urn:ngm:class:bank-of-england
 bridgesTo:
   - urn:ngm:class:digital-euro
+  - urn:ngm:class:financial-system
 uses:
   - urn:ngm:class:interest-rate
   - urn:ngm:class:quantitative-easing

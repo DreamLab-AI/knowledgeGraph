@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A hierarchical taxonomic framework organizing the fundamental conceptual domains within robotics science and engineering, comprising ten core subdomains structured into four primary categories\u2014autonomous systems (encompassing independent robotic platforms implementing path planning algorithms suc...",
+  "definition": "Robotics core concepts are the foundational ideas from which robotic systems are built and taught: the mechanics of bodies and actuators, the estimation of state from sensors, the planning and control of motion, the learning of behaviour, and the coordination of robots with each other and with people. This article organises them into four groups, autonomous systems, manipulation and actuation, perception and intelligence, and coordination and interaction, and describes the standards, industry and research that surround them.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:robo-actuation-and-control",
@@ -68,8 +68,8 @@
         "label": "Sensor Fusion"
       },
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
       },
       {
         "id": "urn:ngm:class:soft-robotics",
@@ -82,38 +82,6 @@
       {
         "id": "urn:ngm:class:teleoperation",
         "label": "Teleoperation"
-      },
-      {
-        "id": "urn:ngm:class:autonomous-robot",
-        "label": "AutonomousRobot"
-      },
-      {
-        "id": "urn:ngm:class:path-planning",
-        "label": "PathPlanning"
-      },
-      {
-        "id": "urn:ngm:class:manipulator-arm",
-        "label": "ManipulatorArm"
-      },
-      {
-        "id": "urn:ngm:class:soft-robotics",
-        "label": "SoftRobotics"
-      },
-      {
-        "id": "urn:ngm:class:sensor-fusion",
-        "label": "SensorFusion"
-      },
-      {
-        "id": "urn:ngm:class:robot-learning",
-        "label": "RobotLearning"
-      },
-      {
-        "id": "urn:ngm:class:swarm-robotics",
-        "label": "SwarmRobotics"
-      },
-      {
-        "id": "urn:ngm:class:human-robot-interaction",
-        "label": "HumanRobotInteraction"
       }
     ],
     "requires": [
@@ -134,24 +102,8 @@
         "label": "Software Engineering"
       },
       {
-        "id": "urn:ngm:class:mathematical-foundations",
-        "label": "MathematicalFoundations"
-      },
-      {
-        "id": "urn:ngm:class:physics-simulation",
-        "label": "PhysicsModeling"
-      },
-      {
         "id": "urn:ngm:class:computationalmethods",
         "label": "ComputationalMethods"
-      },
-      {
-        "id": "urn:ngm:class:hardware-design",
-        "label": "HardwareDesign"
-      },
-      {
-        "id": "urn:ngm:class:software-engineering",
-        "label": "SoftwareEngineering"
       }
     ],
     "enables": [
@@ -174,14 +126,6 @@
       {
         "id": "urn:ngm:class:roboticsresearch",
         "label": "RoboticsResearch"
-      },
-      {
-        "id": "urn:ngm:class:servicerobotics",
-        "label": "ServiceRobotics"
-      },
-      {
-        "id": "urn:ngm:class:autonomousvehicles",
-        "label": "AutonomousVehicles"
       }
     ],
     "dependsOn": [],
@@ -452,16 +396,16 @@
         "label": "Open-World Assumption"
       },
       {
+        "id": "urn:ngm:class:owl",
+        "label": "OWL 2 Semantics"
+      },
+      {
         "id": "urn:ngm:class:rdf-schema",
         "label": "RDF Schema"
       },
       {
         "id": "urn:ngm:class:skos-vocabulary",
         "label": "SKOS Concept Scheme"
-      },
-      {
-        "id": "urn:ngm:class:w-3-c-owl-2",
-        "label": "OWL 2 Semantics"
       },
       {
         "id": "urn:ngm:class:containerisation",
@@ -520,8 +464,16 @@
         "label": "Blockchain"
       },
       {
+        "id": "urn:ngm:class:knowledge-organization",
+        "label": "Knowledge Organization"
+      },
+      {
         "id": "urn:ngm:class:semantic-web",
         "label": "Semantic Web"
+      },
+      {
+        "id": "urn:ngm:class:telecollaboration",
+        "label": "Telecollaboration"
       },
       {
         "id": "urn:ngm:class:data-archiving",
@@ -530,14 +482,6 @@
       {
         "id": "urn:ngm:class:earth-observation-data-archive",
         "label": "Earth Observation Data Archive"
-      },
-      {
-        "id": "urn:ngm:class:earth-observation-data-cube",
-        "label": "Earth Observation Data Cube"
-      },
-      {
-        "id": "urn:ngm:class:metaverse-technology",
-        "label": "Metaverse Technology"
       }
     ],
     "uses": [
@@ -554,6 +498,10 @@
         "label": "Ontology Design Patterns"
       },
       {
+        "id": "urn:ngm:class:owl",
+        "label": "OWL 2"
+      },
+      {
         "id": "urn:ngm:class:prot-g",
         "label": "Prot\u00e9g\u00e9"
       },
@@ -568,10 +516,6 @@
       {
         "id": "urn:ngm:class:shacl",
         "label": "SHACL"
-      },
-      {
-        "id": "urn:ngm:class:sparql",
-        "label": "SPARQL"
       }
     ],
     "supports": [
@@ -630,16 +574,16 @@
         "label": "OBO Foundry"
       },
       {
-        "id": "urn:ngm:class:w-3-c-owl-2",
-        "label": "W3C OWL 2"
+        "id": "urn:ngm:class:owl",
+        "label": "OWL"
       },
       {
-        "id": "urn:ngm:class:w-3-c-rdf-1-1",
-        "label": "W3C RDF 1.1"
+        "id": "urn:ngm:class:rdf",
+        "label": "RDF"
       },
       {
-        "id": "urn:ngm:class:w-3-c-sparql-1-1",
-        "label": "W3C SPARQL 1.1"
+        "id": "urn:ngm:class:sparql",
+        "label": "SPARQL"
       }
     ],
     "partOf": [
@@ -717,8 +661,8 @@
       "label": "International Federation of Robotics IFR"
     },
     {
-      "slug": "iso-8373-robotics-vocabulary",
-      "label": "ISO 8373 Robotics Vocabulary"
+      "slug": "iso-8373",
+      "label": "ISO 8373"
     },
     {
       "slug": "mathematical-foundations",
@@ -789,7 +733,7 @@
       "label": "SensorFusion"
     },
     {
-      "slug": "slam",
+      "slug": "simultaneous-localisation-and-mapping",
       "label": "SLAM"
     },
     {
@@ -823,5 +767,97 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/75539.html"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://ar5iv.labs.arxiv.org/html/1606.05830"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://ar5iv.labs.arxiv.org/html/1105.1186"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1038/nature14543"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2303.04137"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2307.15818"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2310.08864v4/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2410.24164"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2503.14734"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://metaprompt.ai/posts/how-vision-language-action-models-work"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://committee.iso.org/standard/73933.html"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://webstore.ansi.org/preview-pages/ISO/preview_ISO+10218-2-2025.pdf"
+    },
+    {
+      "id": "13",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2023/1230/2026-07-27/eng"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.taylorwessing.com/en/insights-and-events/insights/2026/11/machinery-regulation-status"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://ifr.org/img/worldrobotics/Executive_Summary_WR_2025_Industrial_Robots.pdf"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://ifr.org/news/five-million-robots-now-operate-in-factories-globally"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://ifr.org/img/worldrobotics/Executive_Summary_WR_2025_Service_Robots.pdf"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://ifr.org/news/global-sales-of-professional-service-robots-surge-24-percent/1st"
+    }
+  ]
 }

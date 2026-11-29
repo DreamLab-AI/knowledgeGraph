@@ -4,7 +4,7 @@ type: Class
 title: Scene Graph
 resource: urn:ngm:class:scene-graph
 domain: spatial-computing
-description: A hierarchical tree-based data structure organizing and describing the spatial, logical, and rendering relationships among objects in a 3D scene, enabling efficient traversal, culling, and rendering operations.
+description: A scene graph is a hierarchical data structure, usually a tree or directed acyclic graph, whose nodes represent the objects, transforms, lights, cameras and groupings of a 3D (or 2D) scene and whose edges express parent-child relationships, so that an operation or transform applied to a node propagates to everything beneath it. Renderers, game engines and interchange formats traverse it to positio
 maturity: established
 quality: 0.35
 is-a:
@@ -30,15 +30,26 @@ dependsOn:
   - urn:ngm:class:graphics-api
   - urn:ngm:class:coordinate-system
   - urn:ngm:class:rendering-pipeline
+supports:
+  - urn:ngm:class:skeletal-animation
 partOf:
   - urn:ngm:class:3-d-engine
   - urn:ngm:class:game-engine
   - urn:ngm:class:gl-tf-3-d-file-format
   - urn:ngm:class:rendering-engine
   - urn:ngm:class:virtual-world
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+relatedTo:
+  - urn:ngm:class:directed-acyclic-graph
+  - urn:ngm:class:scene-management
+  - urn:ngm:class:scene-representation
+  - urn:ngm:class:scene-graph-format
+  - urn:ngm:class:bounding-volume-hierarchy
+  - urn:ngm:class:scene-optimization
+  - urn:ngm:class:scene-understanding
+  - urn:ngm:class:spatial-computing
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Scene Graph
 
-A hierarchical tree-based data structure organizing and describing the spatial, logical, and rendering relationships among objects in a 3D scene, enabling efficient traversal, culling, and rendering operations.
+A scene graph is a hierarchical data structure, usually a tree or directed acyclic graph, whose nodes represent the objects, transforms, lights, cameras and groupings of a 3D (or 2D) scene and whose edges express parent-child relationships, so that an operation or transform applied to a node propagates to everything beneath it. Renderers, game engines and interchange formats traverse it to position, cull, animate and draw the scene.

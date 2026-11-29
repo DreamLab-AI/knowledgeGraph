@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Ecosystem enabling individuals and organizations to design, build, and monetize virtual content and experiences through digital marketplaces, tokenization, and economic incentive structures.",
+  "definition": "The creator economy is the economic system in which individuals publish content for digital consumption, build their own audiences and earn income from them through platform revenue shares, brand partnerships, fan payments, commerce and licensing. It marks a shift of influence and monetisation from traditional media organisations towards independent, often single-person, content businesses.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:sc-platform-and-environment",
@@ -58,10 +58,6 @@
       {
         "id": "urn:ngm:class:monetization-system",
         "label": "Monetization System"
-      },
-      {
-        "id": "urn:ngm:class:content-distribution",
-        "label": "Content Distribution Platform"
       }
     ],
     "requires": [
@@ -102,8 +98,8 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:decentralized-exchange-dex",
-        "label": "Decentralized Exchange (DEX)"
+        "id": "urn:ngm:class:decentralised-exchange",
+        "label": "Decentralised Exchange"
       },
       {
         "id": "urn:ngm:class:virtual-currency",
@@ -120,13 +116,47 @@
       {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
+      },
+      {
+        "id": "urn:ngm:class:attention-economy",
+        "label": "Attention Economy"
+      },
+      {
+        "id": "urn:ngm:class:copyright",
+        "label": "Copyright"
       }
     ],
-    "uses": [],
+    "uses": [
+      {
+        "id": "urn:ngm:class:content-monetisation",
+        "label": "Content Monetisation"
+      },
+      {
+        "id": "urn:ngm:class:advertising",
+        "label": "Advertising"
+      },
+      {
+        "id": "urn:ngm:class:content-discovery",
+        "label": "Content Discovery"
+      }
+    ],
     "supports": [],
     "standardizedBy": [],
     "partOf": [],
-    "relatedTo": []
+    "relatedTo": [
+      {
+        "id": "urn:ngm:class:platform-economy",
+        "label": "Platform Economy"
+      },
+      {
+        "id": "urn:ngm:class:gig-economy",
+        "label": "Gig Economy"
+      },
+      {
+        "id": "urn:ngm:class:content-creation",
+        "label": "Content Creation"
+      }
+    ]
   },
   "inferredSuperClasses": [
     {
@@ -249,8 +279,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       }
     ],
     "contrastsWith": [
@@ -428,8 +458,8 @@
       "label": "Creator Royalty Token"
     },
     {
-      "slug": "decentralized-exchange-dex",
-      "label": "Decentralized Exchange (DEX)"
+      "slug": "decentralised-exchange",
+      "label": "Decentralised Exchange"
     },
     {
       "slug": "digital-asset-trading",
@@ -490,6 +520,10 @@
       "label": "Automated Podcasting"
     },
     {
+      "slug": "civitai-workflow-sharing",
+      "label": "Civitai Workflow Sharing"
+    },
+    {
       "slug": "content-creation",
       "label": "Content Creation"
     },
@@ -518,10 +552,6 @@
       "label": "ETSI_Domain_Virtual_Economy"
     },
     {
-      "slug": "etsi-domain-virtual-economy",
-      "label": "ETSI_Domain_Virtual_Economy"
-    },
-    {
       "slug": "metaverse-content-pipeline",
       "label": "Metaverse Content Pipeline"
     },
@@ -530,8 +560,8 @@
       "label": "Metaverse"
     },
     {
-      "slug": "micropayments",
-      "label": "Micropayments"
+      "slug": "micropayment",
+      "label": "Micropayment"
     },
     {
       "slug": "multi-party-royalties",
@@ -554,5 +584,37 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "goldman-2025-creator-economy",
+      "rel": "reference",
+      "resource": "https://creatorswithinfluence.com/wp-content/uploads/2025/04/Goldman-Sachs-Global-Investment-Research-Creator-Economy-Framing-Market-Opportunity-Download-Report-March-26-2025.pdf"
+    },
+    {
+      "id": "goldman-2023-half-trillion",
+      "rel": "reference",
+      "resource": "https://www.goldmansachs.com/insights/articles/the-creator-economy-could-approach-half-a-trillion-dollars-by-2027"
+    },
+    {
+      "id": "madison-wall-116bn",
+      "rel": "reference",
+      "resource": "https://madisonandwall.substack.com/p/marketers-to-spend-116-billion-on"
+    },
+    {
+      "id": "youtube-partner-earnings",
+      "rel": "reference",
+      "resource": "https://support.google.com/youtube/answer/72902?hl=en"
+    },
+    {
+      "id": "youtube-us-impact-2024",
+      "rel": "reference",
+      "resource": "https://services.google.com/fh/files/misc/progress_impact_us_full_report.pdf"
+    },
+    {
+      "id": "like-subscribe-2025",
+      "rel": "reference",
+      "resource": "https://likeandsubscribenews.substack.com/p/year-of-the-creator-economy-inside-2025-top-deals-platform-wars"
+    }
+  ]
 }

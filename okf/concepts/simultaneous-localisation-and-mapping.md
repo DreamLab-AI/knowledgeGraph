@@ -4,26 +4,32 @@ type: Class
 title: Simultaneous Localisation and Mapping
 resource: urn:ngm:class:simultaneous-localisation-and-mapping
 domain: robotics
-description: Simultaneous Localisation and Mapping (SLAM) is a computational technique by which a mobile robot or autonomous agent concurrently estimates its own pose and constructs a consistent map of a previously unknown environment from sequential sensor observations, resolving the fundamental circular dependency between localisation (which requires a map) and mapping (which requires a known pose). SLAM alg
+description: Simultaneous Localisation and Mapping (SLAM) is the problem of building a map of an unknown environment while estimating the position and orientation of the moving platform within it, using only onboard sensors such as cameras, lidar and inertial units. The two estimates depend on each other, so they are solved jointly, usually as probabilistic inference over a trajectory and a map. SLAM underpins
 maturity: established
 quality: 0.74
 is-a:
   - urn:ngm:class:robo-navigation-and-planning
+hasPart:
+  - urn:ngm:class:localisation
+  - urn:ngm:class:occupancy-grid
 requires:
   - urn:ngm:class:sensor-fusion
   - urn:ngm:class:loop-closure-detection
   - urn:ngm:class:pose-estimation
-  - urn:ngm:class:loop-closure-detection
+  - urn:ngm:class:state-estimation
 enables:
   - urn:ngm:class:autonomous-navigation
   - urn:ngm:class:visual-odometry
   - urn:ngm:class:autonomous-vehicle
   - urn:ngm:class:augmented-reality
   - urn:ngm:class:semantic-mapping
-  - urn:ngm:class:autonomous-vehicle
+  - urn:ngm:class:autonomous-robot
+  - urn:ngm:class:digital-twin
 dependsOn:
   - urn:ngm:class:computer-vision
   - urn:ngm:class:non-linear-optimisation
+  - urn:ngm:class:inertial-measurement-unit
+  - urn:ngm:class:point-cloud-processing
 contrastsWith:
   - urn:ngm:class:dead-reckoning
   - urn:ngm:class:gps-navigation
@@ -31,6 +37,8 @@ bridgesTo:
   - urn:ngm:class:spatial-computing
   - urn:ngm:class:digital-twin
   - urn:ngm:class:neural-radiance-field
+  - urn:ngm:class:metaverse
+  - urn:ngm:class:virtual-environment
 uses:
   - urn:ngm:class:kalman-filter
   - urn:ngm:class:particle-filter
@@ -39,16 +47,22 @@ uses:
   - urn:ngm:class:inertial-measurement-unit
   - urn:ngm:class:bayesian-inference
   - urn:ngm:class:point-cloud
+  - urn:ngm:class:deep-learning
+  - urn:ngm:class:pose-estimation
+  - urn:ngm:class:visual-odometry
+partOf:
+  - urn:ngm:class:spatial-computing
 relatedTo:
   - urn:ngm:class:localisation
   - urn:ngm:class:odometry
   - urn:ngm:class:occupancy-grid
   - urn:ngm:class:structure-from-motion
   - urn:ngm:class:visual-place-recognition
-  - urn:ngm:class:visual-place-recognition
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:spatial-mapping
+  - urn:ngm:class:computer-vision
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Simultaneous Localisation and Mapping
 
-Simultaneous Localisation and Mapping (SLAM) is a computational technique by which a mobile robot or autonomous agent concurrently estimates its own pose and constructs a consistent map of a previously unknown environment from sequential sensor observations, resolving the fundamental circular dependency between localisation (which requires a map) and mapping (which requires a known pose). SLAM algorithms process data from sensors such as LiDAR, stereo cameras, RGB-D cameras, and inertial measurement units using probabilistic and optimisation-based frameworks — including extended Kalman filters, particle filters, and pose-graph optimisation — to maintain joint estimates of agent state and environmental structure. The problem is formulated as Bayesian inference over a high-dimensional joint distribution of robot trajectory and landmark positions, typically approximated through factor graphs. SLAM is foundational to autonomous vehicles, mobile robotics, augmented reality, and any system that must navigate without prior maps or GPS.
+Simultaneous Localisation and Mapping (SLAM) is the problem of building a map of an unknown environment while estimating the position and orientation of the moving platform within it, using only onboard sensors such as cameras, lidar and inertial units. The two estimates depend on each other, so they are solved jointly, usually as probabilistic inference over a trajectory and a map. SLAM underpins mobile robots, driver assistance and augmented reality.

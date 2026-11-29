@@ -4,7 +4,7 @@ type: Class
 title: Anti Counterfeiting
 resource: urn:ngm:class:anti-counterfeiting
 domain: blockchain
-description: Blockchain-based systems employing cryptographic verification, immutable ledgers, and physical-digital integration technologies (NFC tags, QR codes, RFID) to authenticate products, prevent counterfeiting, and establish verifiable supply chain provenance across pharmaceuticals, luxury goods, electronics, and consumer products.
+description: Anti-counterfeiting is the set of technical, legal and organisational measures used to prove that a product is genuine and to keep fakes out of legitimate supply chains. Physical features such as tamper-evident packaging, serialised barcodes and cryptographic tags identify each item. Shared records, increasingly held on distributed ledgers, show where it has been. Regulators in medicines, batterie
 maturity: emerging
 quality: 0.5
 is-a:
@@ -27,9 +27,9 @@ relatedTo:
   - urn:ngm:class:supply-chain
   - urn:ngm:class:dscsa-compliance
   - urn:ngm:class:global-trade-item-number
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:21:15Z"}
 ---
 
 # Anti Counterfeiting
 
-Blockchain-based systems employing cryptographic verification, immutable ledgers, and physical-digital integration technologies (NFC tags, QR codes, RFID) to authenticate products, prevent counterfeiting, and establish verifiable supply chain provenance across pharmaceuticals, luxury goods, electronics, and consumer products.
+Anti-counterfeiting is the set of technical, legal and organisational measures used to prove that a product is genuine and to keep fakes out of legitimate supply chains. Physical features such as tamper-evident packaging, serialised barcodes and cryptographic tags identify each item. Shared records, increasingly held on distributed ledgers, show where it has been. Regulators in medicines, batteries and consumer goods now require parts of this approach.

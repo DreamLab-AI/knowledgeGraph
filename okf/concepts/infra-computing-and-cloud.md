@@ -16,10 +16,10 @@ hasPart:
   - urn:ngm:class:distributed-computing
   - urn:ngm:class:edge-computing
   - urn:ngm:class:serverless-architecture
-  - urn:ngm:class:microservices-architecture
+  - urn:ngm:class:microservices
   - urn:ngm:class:gpu-compute
   - urn:ngm:class:quantum-computing
-  - urn:ngm:class:tpu
+  - urn:ngm:class:tensor-processing-unit
   - urn:ngm:class:fpga
 relatedTo:
   - urn:ngm:class:data-management

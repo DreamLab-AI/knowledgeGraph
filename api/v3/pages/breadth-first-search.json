@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Breadth-first search (BFS) is a graph and tree traversal algorithm that explores all neighbours of a node before moving to nodes at the next depth level, expanding the search frontier in order of increasing distance from the source. It is implemented with a first-in-first-out queue and, on unweighted graphs, finds the shortest path in terms of edge count from the start vertex to every reachable vertex. BFS runs in time linear in the number of vertices and edges and is foundational to pathfinding, connectivity analysis and level-order processing.",
+  "definition": "Breadth-first search (BFS) is a graph and tree traversal algorithm that visits every vertex at distance k from a start vertex before any vertex at distance k+1, using a first-in-first-out queue to hold the frontier. It runs in time linear in the number of vertices and edges and, on unweighted graphs, yields a shortest path, measured in edges, to every reachable vertex. It underlies pathfinding, connectivity analysis, web crawling and many other graph algorithms.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:graph-algorithms",
@@ -269,10 +269,6 @@
         "label": "Dijkstra Algorithm"
       },
       {
-        "id": "urn:ngm:class:search-algorithms",
-        "label": "Search Algorithms"
-      },
-      {
         "id": "urn:ngm:class:node",
         "label": "Node"
       },
@@ -330,12 +326,24 @@
   "inheritedRelations": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:informed-search",
-        "label": "Informed Search"
+        "id": "urn:ngm:class:a-star-algorithm",
+        "label": "A-Star Algorithm"
       },
       {
         "id": "urn:ngm:class:depth-first-search",
         "label": "Depth-First Search"
+      },
+      {
+        "id": "urn:ngm:class:informed-search",
+        "label": "Informed Search"
+      },
+      {
+        "id": "urn:ngm:class:minimax-algorithm",
+        "label": "Minimax Algorithm"
+      },
+      {
+        "id": "urn:ngm:class:monte-carlo-tree-search",
+        "label": "Monte Carlo Tree Search"
       },
       {
         "id": "urn:ngm:class:dijkstra-algorithm",
@@ -348,21 +356,13 @@
       {
         "id": "urn:ngm:class:computer-vision",
         "label": "Computer Vision"
-      },
-      {
-        "id": "urn:ngm:class:deep-learning",
-        "label": "Deep Learning"
-      },
-      {
-        "id": "urn:ngm:class:federated-learning",
-        "label": "Federated Learning"
-      },
-      {
-        "id": "urn:ngm:class:generative-ai",
-        "label": "Generative AI"
       }
     ],
     "requires": [
+      {
+        "id": "urn:ngm:class:heuristic-methods",
+        "label": "Heuristic Functions"
+      },
       {
         "id": "urn:ngm:class:state-space",
         "label": "State Space"
@@ -414,11 +414,19 @@
         "label": "Planning"
       },
       {
-        "id": "urn:ngm:class:game-tree-search",
-        "label": "Game Tree Search"
+        "id": "urn:ngm:class:planning-and-scheduling",
+        "label": "Planning and Scheduling"
       }
     ],
     "dependsOn": [
+      {
+        "id": "urn:ngm:class:optimisation",
+        "label": "Optimization"
+      },
+      {
+        "id": "urn:ngm:class:state-space-representation",
+        "label": "State Space Representation"
+      },
       {
         "id": "urn:ngm:class:data-structure",
         "label": "Data Structures"
@@ -440,6 +448,10 @@
       {
         "id": "urn:ngm:class:depth-first-search",
         "label": "Depth-First Search"
+      },
+      {
+        "id": "urn:ngm:class:dynamic-programming",
+        "label": "Dynamic Programming"
       }
     ],
     "contrastsWith": [
@@ -466,6 +478,10 @@
         "label": "Information Retrieval"
       },
       {
+        "id": "urn:ngm:class:robotics",
+        "label": "Robotics"
+      },
+      {
         "id": "urn:ngm:class:route-planning",
         "label": "Route Planning"
       },
@@ -486,10 +502,6 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
-      },
-      {
         "id": "urn:ngm:class:telecollaboration",
         "label": "Telecollaboration"
       }
@@ -502,6 +514,10 @@
       {
         "id": "urn:ngm:class:sparql",
         "label": "SPARQL"
+      },
+      {
+        "id": "urn:ngm:class:data-structure",
+        "label": "Data Structures"
       },
       {
         "id": "urn:ngm:class:dynamic-programming",
@@ -525,6 +541,14 @@
       }
     ],
     "supports": [
+      {
+        "id": "urn:ngm:class:machine-learning",
+        "label": "Machine Learning"
+      },
+      {
+        "id": "urn:ngm:class:natural-language-processing",
+        "label": "Natural Language Processing"
+      },
       {
         "id": "urn:ngm:class:automated-planning",
         "label": "Automated Planning"
@@ -554,6 +578,10 @@
         "label": "Neural Network"
       },
       {
+        "id": "urn:ngm:class:artificial-intelligence",
+        "label": "Artificial Intelligence"
+      },
+      {
         "id": "urn:ngm:class:combinatorial-optimisation",
         "label": "Combinatorial Optimisation"
       },
@@ -572,10 +600,6 @@
       {
         "id": "urn:ngm:class:satisfiability",
         "label": "Satisfiability"
-      },
-      {
-        "id": "urn:ngm:class:ai-application",
-        "label": "AI Application"
       }
     ]
   },
@@ -590,5 +614,102 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Breadth-first_search"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://mitpress.mit.edu/9780262046305/introduction-to-algorithms/"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://aima.cs.berkeley.edu/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/TEC.1961.5219222"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/0004-3702(85)90084-0"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://ieeexplore.ieee.org/document/6468458/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1508.03619"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1511.06495"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2507.12925"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1606.04718"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1007/BF01386390"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/321694.321699"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1137/0202019"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/368996.369025"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://movingai.com/benchmarks/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1111.4570"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://graph500.org/?page_id=1410"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2305.10601"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2404.16130"
+    }
+  ]
 }

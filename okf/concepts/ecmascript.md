@@ -15,11 +15,11 @@ enables:
 dependsOn:
   - urn:ngm:class:programming-language
 implements:
-  - urn:ngm:class:web-standards
+  - urn:ngm:class:web-standard
 bridgesTo:
   - urn:ngm:class:devops
 uses:
-  - urn:ngm:class:web-standards
+  - urn:ngm:class:web-standard
 supports:
   - urn:ngm:class:user-interface
   - urn:ngm:class:html

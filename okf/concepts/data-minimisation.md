@@ -4,7 +4,7 @@ type: Class
 title: Data Minimisation
 resource: urn:ngm:class:data-minimisation
 domain: data
-description: Data Minimisation is a privacy principle and GDPR requirement (Article 5(1)(c)) mandating that personal data collection and processing be limited to what is adequate, relevant, and necessary for specified purposes, reducing privacy risks by avoiding accumulation of excessive data that could be misused, breached, or enable function creep.
+description: Data minimisation is the privacy principle that personal data collected and processed must be adequate, relevant and limited to what is necessary for the specified purposes of processing. It is laid down in Article 5(1)(c) of the GDPR and its UK equivalent, and appears as a named principle in ISO/IEC 29100, where it also extends to limiting who can access the data and how long it is kept.
 maturity: established
 quality: 0.72
 is-a:
@@ -23,18 +23,19 @@ enables:
   - urn:ngm:class:knowledge-distillation
 dependsOn:
   - urn:ngm:class:lifecycle-management
-  - urn:ngm:class:data-governance-framework
+  - urn:ngm:class:data-governance
 implements:
   - urn:ngm:class:iso-29100
 contrastsWith:
   - urn:ngm:class:personal-data-store
 bridgesTo:
   - urn:ngm:class:machine-learning-discipline-pipeline
-  - urn:ngm:class:secure-multi-party-computation
+  - urn:ngm:class:multi-party-computation
 uses:
   - urn:ngm:class:data-anonymization-pipeline
   - urn:ngm:class:dimensionality-reduction
   - urn:ngm:class:sampling
+  - urn:ngm:class:privacy-enhancing-technologies
 supports:
   - urn:ngm:class:data-protection
   - urn:ngm:class:privacy-framework
@@ -49,9 +50,15 @@ relatedTo:
   - urn:ngm:class:privacy-impact-assessment
   - urn:ngm:class:right-to-erasure
   - urn:ngm:class:data-subject-rights
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:gdpr-article-25
+  - urn:ngm:class:pseudonymisation
+  - urn:ngm:class:anonymisation
+  - urn:ngm:class:synthetic-data
+  - urn:ngm:class:data-protection-impact-assessment
+  - urn:ngm:class:data-lifecycle
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T15:10:00Z"}
 ---
 
 # Data Minimisation
 
-Data Minimisation is a privacy principle and GDPR requirement (Article 5(1)(c)) mandating that personal data collection and processing be limited to what is adequate, relevant, and necessary for specified purposes, reducing privacy risks by avoiding accumulation of excessive data that could be misused, breached, or enable function creep.
+Data minimisation is the privacy principle that personal data collected and processed must be adequate, relevant and limited to what is necessary for the specified purposes of processing. It is laid down in Article 5(1)(c) of the GDPR and its UK equivalent, and appears as a named principle in ISO/IEC 29100, where it also extends to limiting who can access the data and how long it is kept.

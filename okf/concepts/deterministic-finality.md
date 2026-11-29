@@ -8,14 +8,14 @@ description: Transaction finality achieved through explicit protocol mechanisms 
 maturity: draft
 quality: 0.72
 is-a:
-  - urn:ngm:class:transaction-finality
+  - urn:ngm:class:finality
   - urn:ngm:class:blockchain
 requires:
   - urn:ngm:class:validator-set
   - urn:ngm:class:byzantine-fault-tolerance
   - urn:ngm:class:proof-of-stake
 enables:
-  - urn:ngm:class:transaction-finality
+  - urn:ngm:class:finality
   - urn:ngm:class:cross-chain-bridge
 implements:
   - urn:ngm:class:tendermint
@@ -25,7 +25,7 @@ contrastsWith:
   - urn:ngm:class:nakamoto-consensus
   - urn:ngm:class:longest-chain-rule
 bridgesTo:
-  - urn:ngm:class:ai-agent-system
+  - urn:ngm:class:ai-agent
   - urn:ngm:class:decentralised-finance
   - urn:ngm:class:virtual-economy
 uses:

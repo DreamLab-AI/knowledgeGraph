@@ -165,8 +165,8 @@
         "label": "Cross-Platform Identity"
       },
       {
-        "id": "urn:ngm:class:interoperability-standards",
-        "label": "Interoperability Standards"
+        "id": "urn:ngm:class:interoperability-standard",
+        "label": "Interoperability Standard"
       },
       {
         "id": "urn:ngm:class:interoperability",
@@ -207,6 +207,10 @@
       {
         "id": "urn:ngm:class:web3",
         "label": "Web3"
+      },
+      {
+        "id": "urn:ngm:class:artificial-intelligence",
+        "label": "Artificial Intelligence"
       },
       {
         "id": "urn:ngm:class:open-governance",
@@ -275,12 +279,16 @@
         "label": "Decentralised Autonomous Organisation"
       },
       {
-        "id": "urn:ngm:class:non-fungible-token",
-        "label": "Non-Fungible Token"
+        "id": "urn:ngm:class:nft",
+        "label": "NFT"
       },
       {
         "id": "urn:ngm:class:smart-contract",
         "label": "Smart Contract"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -323,8 +331,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -355,6 +363,10 @@
         "label": "Open Metaverse Interoperability Group"
       },
       {
+        "id": "urn:ngm:class:ai-governance-and-ethics",
+        "label": "AI Governance and Ethics"
+      },
+      {
         "id": "urn:ngm:class:certification-scheme",
         "label": "Certification Scheme"
       },
@@ -367,12 +379,8 @@
         "label": "Industry Consortium"
       },
       {
-        "id": "urn:ngm:class:policy-framework",
-        "label": "Policy Framework"
-      },
-      {
-        "id": "urn:ngm:class:compliance-monitoring",
-        "label": "Compliance Monitoring"
+        "id": "urn:ngm:class:khronos-group",
+        "label": "Khronos Group"
       }
     ]
   },

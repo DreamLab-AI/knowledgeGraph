@@ -57,8 +57,8 @@
         "label": "Physics Engine"
       },
       {
-        "id": "urn:ngm:class:spatial-tracking-technology",
-        "label": "Spatial Tracking Technology"
+        "id": "urn:ngm:class:spatial-tracking",
+        "label": "Spatial Tracking"
       }
     ],
     "supports": [],
@@ -342,7 +342,7 @@
         "label": "Animation"
       },
       {
-        "id": "urn:ngm:class:real-time-systems",
+        "id": "urn:ngm:class:real-time",
         "label": "Real-Time Systems"
       },
       {

@@ -11,12 +11,12 @@ is-a:
   - urn:ngm:class:sc-content-and-assets
   - urn:ngm:class:digital-preservation
 hasPart:
-  - urn:ngm:class:metadata-catalog
+  - urn:ngm:class:data-catalogue
   - urn:ngm:class:digital-objects
   - urn:ngm:class:preservation-policy
 requires:
   - urn:ngm:class:access-control
-  - urn:ngm:class:metadata-standards
+  - urn:ngm:class:metadata-standard
   - urn:ngm:class:storage-infrastructure
   - urn:ngm:class:integrity-verification
   - urn:ngm:class:format-migration

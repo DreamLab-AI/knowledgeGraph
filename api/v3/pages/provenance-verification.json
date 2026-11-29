@@ -42,14 +42,6 @@
       {
         "id": "urn:ngm:class:ledger-record-verification",
         "label": "Ledger Record Verification"
-      },
-      {
-        "id": "urn:ngm:class:chain-of-custody",
-        "label": "Chain of Custody Tracking"
-      },
-      {
-        "id": "urn:ngm:class:content-authenticity",
-        "label": "Authenticity Checking"
       }
     ],
     "requires": [
@@ -62,12 +54,12 @@
         "label": "Blockchain"
       },
       {
-        "id": "urn:ngm:class:digital-signatures",
-        "label": "Digital Signatures"
+        "id": "urn:ngm:class:digital-signature",
+        "label": "Digital Signature"
       },
       {
-        "id": "urn:ngm:class:metadata-standards",
-        "label": "Metadata Standards"
+        "id": "urn:ngm:class:metadata-standard",
+        "label": "Metadata Standard"
       }
     ],
     "enables": [
@@ -229,8 +221,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",
@@ -392,8 +384,8 @@
       "label": "Compliance Auditing"
     },
     {
-      "slug": "etsi-arf-010",
-      "label": "ETSI ARF 010"
+      "slug": "etsi-gr-arf-010",
+      "label": "ETSI GR ARF 010"
     },
     {
       "slug": "iso-19115",
@@ -420,8 +412,8 @@
       "label": "Trust Establishment"
     },
     {
-      "slug": "w3-c-prov-o",
-      "label": "W3C PROV-O"
+      "slug": "provenance-ontology-prov-o",
+      "label": "Provenance Ontology (PROV-O)"
     },
     {
       "slug": "asset-management",

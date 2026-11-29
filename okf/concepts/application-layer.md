@@ -4,7 +4,7 @@ type: Class
 title: Application Layer
 resource: urn:ngm:class:application-layer
 domain: spatial-computing
-description: Software layer providing domain-specific application interfaces and services for metaverse experiences including education, commerce, healthcare, and entertainment applications.
+description: The Application Layer is the topmost tier of a layered architecture, where software delivers user-facing functions and domain-specific services over the layers beneath it. In the metaverse stack it is the layer in which education, commerce, healthcare, manufacturing and entertainment applications run on top of compute, storage, network and platform services; in the Internet protocol suite it is th
 maturity: established
 quality: 0.35
 is-a:
@@ -24,17 +24,29 @@ enables:
   - urn:ngm:class:user-experience
   - urn:ngm:class:cross-platform-interoperability
 dependsOn:
-  - urn:ngm:class:platform-services
-  - urn:ngm:class:identity-services
+  - urn:ngm:class:platform-service
+  - urn:ngm:class:identity-service
   - urn:ngm:class:content-delivery
+  - urn:ngm:class:middleware
 bridgesTo:
   - urn:ngm:class:telecollaboration
+  - urn:ngm:class:internet-protocol-suite
+uses:
+  - urn:ngm:class:api
+  - urn:ngm:class:open-xr
+  - urn:ngm:class:web-xr
+supports:
+  - urn:ngm:class:metaverse-application
 partOf:
-  - urn:ngm:class:metaverse-architecture-stack
   - urn:ngm:class:metaverse-stack
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+relatedTo:
+  - urn:ngm:class:osi-model
+  - urn:ngm:class:presentation-layer
+  - urn:ngm:class:spatial-computing
+  - urn:ngm:class:http
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Application Layer
 
-Software layer providing domain-specific application interfaces and services for metaverse experiences including education, commerce, healthcare, and entertainment applications.
+The Application Layer is the topmost tier of a layered architecture, where software delivers user-facing functions and domain-specific services over the layers beneath it. In the metaverse stack it is the layer in which education, commerce, healthcare, manufacturing and entertainment applications run on top of compute, storage, network and platform services; in the Internet protocol suite it is the layer holding protocols such as HTTP, SMTP and DNS.

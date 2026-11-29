@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A Shader Language is a domain-specific programming language designed to express GPU-executable programs that control one or more programmable stages of a graphics or compute pipeline. Shader languages provide specialised type systems encompassing vectors, matrices, samplers, and atomic types, while deliberately restricting features incompatible with massively parallel execution such as dynamic memory allocation and unbounded recursion. Major production languages include GLSL (OpenGL Shading Language) for OpenGL and WebGL, HLSL (High-Level Shading Language) for DirectX, Metal Shading Language for Apple silicon and macOS/iOS platforms, and the emerging WGSL (WebGPU Shading Language) for the web-native WebGPU API. Modern shader toolchains commonly cross-compile to the hardware-agnostic intermediate representation SPIR-V, enabling portability across vendors and runtime environments.",
+  "definition": "A shader language is a domain-specific programming language for writing programs that run on a GPU and control programmable stages of a graphics or compute pipeline. Its type system centres on vectors, matrices, textures and samplers, and it omits features that suit CPUs better than massively parallel hardware, such as unrestricted recursion. Principal examples are GLSL, HLSL, the Metal Shading Language, WGSL and Slang. Compilers often translate between them or to intermediate formats such as SPIR-V.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:sc-display-and-rendering",
@@ -46,10 +46,6 @@
       {
         "id": "urn:ngm:class:tessellation-shader",
         "label": "Tessellation Shader"
-      },
-      {
-        "id": "urn:ngm:class:pixel-shader",
-        "label": "Fragment Shader"
       }
     ],
     "requires": [
@@ -122,10 +118,6 @@
         "label": "General-Purpose Programming Language"
       },
       {
-        "id": "urn:ngm:class:programming-language",
-        "label": "General-Purpose Programming Language"
-      },
-      {
         "id": "urn:ngm:class:opencl-c",
         "label": "OpenCL C"
       }
@@ -173,8 +165,8 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:graphics-processing-unit",
-        "label": "Graphics Processing Unit"
+        "id": "urn:ngm:class:gpu",
+        "label": "GPU"
       },
       {
         "id": "urn:ngm:class:texture-mapping",
@@ -295,8 +287,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",
@@ -467,5 +459,82 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://devblogs.microsoft.com/directx/standardizing-hlsl/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://gpuopen.com/learn/mesh_shaders/mesh_shaders-from_vertex_shader_to_mesh_shader/"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://docs.vulkan.org/spec/latest/proposals/proposals/VK_EXT_mesh_shader.html"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://developer-mdn.apple.com/metal/Metal-Shading-Language-Specification.pdf"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://devblogs.microsoft.com/directx/shader-model-6-9-retail-and-more/"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://microsoft.github.io/DirectX-Specs/d3d/HLSL_ShaderModel6_9.html"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://devblogs.microsoft.com/directx/shader-model-6-9-and-the-future-of-cooperative-vector/"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://hlsl-tc57.github.io/tc57/spec/hlsl.pdf"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/WebGPU"
+    },
+    {
+      "id": "10",
+      "rel": "standard",
+      "resource": "https://www.w3.org/standards/history/WGSL/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.khronos.org/news/press/khronos-group-launches-slang-initiative-hosting-open-source-compiler-contributed-by-nvidia"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.khronos.org/blog/shader-ecosystem-survey-results-2026"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://members.khronos.org/document/dl/36688"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.lunarg.com/wp-content/uploads/2026/03/2026-Ecosystem-Survey-Results-Published.pdf"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.khronos.org/blog/khronos-at-siggraph-2026"
+    }
+  ]
 }

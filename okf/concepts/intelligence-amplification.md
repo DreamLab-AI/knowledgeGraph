@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Intelligence Amplification
 resource: urn:ngm:class:intelligence-amplification
-domain: ai
+domain: artificial-intelligence
 description: Intelligence amplification is the use of computational tools to augment and extend human cognitive abilities rather than to replace them with autonomous machine intelligence. It frames AI as a partner that enhances human reasoning, memory, and decision-making through interfaces, recommendation, and on-demand expertise. Contrasted with fully autonomous AI, it is a recurring vision in human-computer
 maturity: emerging
 quality: 0.72

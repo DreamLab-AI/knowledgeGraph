@@ -21,12 +21,12 @@ requires:
 enables:
   - urn:ngm:class:deep-learning
   - urn:ngm:class:transfer-learning
-  - urn:ngm:class:model-inference
+  - urn:ngm:class:inference
 dependsOn:
   - urn:ngm:class:backpropagation
   - urn:ngm:class:gradient-descent
 implements:
-  - urn:ngm:class:transformers
+  - urn:ngm:class:transformer-architecture
   - urn:ngm:class:neural-network
   - urn:ngm:class:convolutional-neural-network
   - urn:ngm:class:recurrent-neural-network

@@ -3,8 +3,8 @@ okf_version: "0.2"
 type: Class
 title: Autonomous Behavior
 resource: urn:ngm:class:autonomous-behavior
-domain: ai
-description: The capacity of an agent, robot, or AI system to select and execute actions in pursuit of goals without continuous human instruction, using internal models of the world, perception of environmental state, and learned or programmed decision policies. Autonomous behaviour spans a continuum from simple reactive reflexes to deliberative planning over extended time horizons.
+domain: artificial-intelligence
+description: Autonomous behaviour is the capacity of a robot, software agent or other artificial system to select and carry out actions in pursuit of goals without continuous human instruction. It rests on perceiving the environment, maintaining some internal model of it, and choosing actions through programmed rules, search, learned policies or language-model reasoning. It ranges from simple reflexes to delib
 maturity: emerging
 quality: 0.9
 is-a:
@@ -21,6 +21,7 @@ hasPart:
   - urn:ngm:class:policy-network
   - urn:ngm:class:world-model
   - urn:ngm:class:execution-monitor
+  - urn:ngm:class:communication-interface
 requires:
   - urn:ngm:class:perception-system
   - urn:ngm:class:planning-module
@@ -30,13 +31,18 @@ requires:
   - urn:ngm:class:world-model
   - urn:ngm:class:goal-representation
   - urn:ngm:class:decision-making
+  - urn:ngm:class:goal-specification
 enables:
   - urn:ngm:class:autonomous-agent
   - urn:ngm:class:autonomous-task-execution
   - urn:ngm:class:swarm-intelligence
-  - urn:ngm:class:multi-agent-systems
+  - urn:ngm:class:multi-agent-system
   - urn:ngm:class:embodied-ai
   - urn:ngm:class:agent-based-modelling
+  - urn:ngm:class:multi-agent-coordination
+  - urn:ngm:class:adaptive-behaviour
+  - urn:ngm:class:autonomous-vehicle
+  - urn:ngm:class:financial-trading
 dependsOn:
   - urn:ngm:class:perception-system
   - urn:ngm:class:reinforcement-learning
@@ -51,6 +57,7 @@ implements:
   - urn:ngm:class:ooda-loop
   - urn:ngm:class:sense-plan-act-loop
   - urn:ngm:class:hybrid-deliberative-reactive-architecture
+  - urn:ngm:class:reactive-systems
 contrastsWith:
   - urn:ngm:class:teleoperation
   - urn:ngm:class:human-in-the-loop
@@ -67,7 +74,7 @@ uses:
   - urn:ngm:class:task-planning
 supports:
   - urn:ngm:class:agentic-ai
-  - urn:ngm:class:multi-agent-systems
+  - urn:ngm:class:multi-agent-system
   - urn:ngm:class:agent-based-modelling
   - urn:ngm:class:ai-safety
   - urn:ngm:class:human-in-the-loop
@@ -78,7 +85,6 @@ standardizedBy:
   - urn:ngm:class:nist-ai-risk-management-framework
   - urn:ngm:class:sae-j-3016
 relatedTo:
-  - urn:ngm:class:agentic-ai
   - urn:ngm:class:behavioral-modeling
   - urn:ngm:class:goal
   - urn:ngm:class:ai-safety
@@ -89,9 +95,9 @@ relatedTo:
   - urn:ngm:class:agent-based-modelling
   - urn:ngm:class:embodied-ai
   - urn:ngm:class:bdi-model
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:59:51Z"}
 ---
 
 # Autonomous Behavior
 
-The capacity of an agent, robot, or AI system to select and execute actions in pursuit of goals without continuous human instruction, using internal models of the world, perception of environmental state, and learned or programmed decision policies. Autonomous behaviour spans a continuum from simple reactive reflexes to deliberative planning over extended time horizons.
+Autonomous behaviour is the capacity of a robot, software agent or other artificial system to select and carry out actions in pursuit of goals without continuous human instruction. It rests on perceiving the environment, maintaining some internal model of it, and choosing actions through programmed rules, search, learned policies or language-model reasoning. It ranges from simple reflexes to deliberate planning over long horizons, and is always bounded by the conditions in which the system has been designed and validated.

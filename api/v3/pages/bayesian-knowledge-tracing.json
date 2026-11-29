@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Bayesian Knowledge Tracing (BKT) is a probabilistic modelling technique that estimates a learner's mastery of a skill over time by treating knowledge as a latent binary state inferred from a sequence of correct and incorrect responses. Using a hidden Markov model with parameters for prior knowledge, learning, guessing, and slipping, BKT updates the probability that a student has mastered each skill after every interaction. It is a cornerstone of intelligent tutoring systems and adaptive learning, enabling personalised pacing and content selection.",
+  "definition": "Bayesian Knowledge Tracing (BKT) is a probabilistic student model that estimates whether a learner has mastered a skill from the sequence of their correct and incorrect answers. It treats mastery as a hidden two-state variable in a hidden Markov model with four parameters per skill (prior knowledge, learning, guessing and slipping), and updates the probability of mastery after every response. Developed at Carnegie Mellon in the early 1990s, it underpins mastery-based pacing in intelligent tutoring systems.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:adaptive-learning",
@@ -66,12 +66,16 @@
       {
         "id": "urn:ngm:class:mastery-learning",
         "label": "Mastery Learning"
+      },
+      {
+        "id": "urn:ngm:class:parameter-estimation",
+        "label": "Parameter Estimation"
       }
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:educational-technology",
-        "label": "Educational Technology"
+        "id": "urn:ngm:class:education-technology",
+        "label": "Education Technology"
       },
       {
         "id": "urn:ngm:class:knowledge-component-model",
@@ -515,16 +519,16 @@
         "label": "Learner Model"
       },
       {
-        "id": "urn:ngm:class:real-time-data-processing",
-        "label": "Real-Time Data Processing"
+        "id": "urn:ngm:class:real-time-processing",
+        "label": "Real-time Processing"
       },
       {
         "id": "urn:ngm:class:automatic-differentiation",
         "label": "Automatic Differentiation"
       },
       {
-        "id": "urn:ngm:class:computational-graph",
-        "label": "Computational Graph"
+        "id": "urn:ngm:class:computation-graph",
+        "label": "Computation Graph"
       }
     ],
     "enables": [
@@ -677,6 +681,10 @@
         "label": "Association Rule Learning"
       },
       {
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
+      },
+      {
         "id": "urn:ngm:class:data-governance",
         "label": "Data Governance"
       },
@@ -691,10 +699,6 @@
       {
         "id": "urn:ngm:class:smart-grid",
         "label": "Smart Grid"
-      },
-      {
-        "id": "urn:ngm:class:supply-chain-optimisation",
-        "label": "Supply Chain Optimisation"
       }
     ],
     "uses": [
@@ -827,8 +831,8 @@
         "label": "Cognitive Load Theory"
       },
       {
-        "id": "urn:ngm:class:multi-modal-learning",
-        "label": "Multi-Modal Learning"
+        "id": "urn:ngm:class:multimodal-ai-architecture-learning",
+        "label": "Multimodal Learning"
       },
       {
         "id": "urn:ngm:class:open-learner-model",
@@ -882,8 +886,8 @@
       "label": "Bayesian Inference"
     },
     {
-      "slug": "educational-technology",
-      "label": "Educational Technology"
+      "slug": "education-technology",
+      "label": "Education Technology"
     },
     {
       "slug": "item-response-theory",
@@ -1042,11 +1046,72 @@
     {
       "slug": "education-and-ai",
       "label": "Education and AI"
+    },
+    {
+      "slug": "ieee-ltsc",
+      "label": "IEEE LTSC"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://link.springer.com/article/10.1007/BF01099821"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://journals.sagepub.com/doi/10.3102/0013189X013006004"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/fullHtml/10.1145/3569576"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://link.springer.com/article/10.1007/s11257-023-09389-4"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.cs.cmu.edu/~rsbaker/BCA2008V.pdf"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://people.csail.mit.edu/zp/papers/UMAP2011_IDEM.pdf"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://educationaldatamining.org/EDM2021/virtual/static/pdf/EDM21_paper_237.pdf"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://pypi.org/project/pyBKT/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://proceedings.neurips.cc/paper/2015/hash/bac9162b47c56fc8a4d2a519803d51b3-Abstract.html"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/3394486.3403282"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2605.23048"
+    }
+  ]
 }

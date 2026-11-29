@@ -23,10 +23,8 @@ enables:
   - urn:ngm:class:assistive-robotics
   - urn:ngm:class:flexible-manufacturing
   - urn:ngm:class:human-robot-collaboration
-  - urn:ngm:class:human-robot-collaboration
 contrastsWith:
   - urn:ngm:class:industrial-robot
-  - urn:ngm:class:autonomous-mobile-robots
   - urn:ngm:class:autonomous-mobile-robots
 bridgesTo:
   - urn:ngm:class:digital-twin

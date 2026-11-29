@@ -21,7 +21,7 @@ dependsOn:
 uses:
   - urn:ngm:class:flash-loan
   - urn:ngm:class:decentralised-exchange
-  - urn:ngm:class:dex
+  - urn:ngm:class:decentralised-exchange
 supports:
   - urn:ngm:class:decentralised-finance
   - urn:ngm:class:digital-asset-trading

@@ -28,12 +28,12 @@ enables:
   - urn:ngm:class:cryptographic-protocol
   - urn:ngm:class:zero-knowledge-proof
   - urn:ngm:class:public-key-infrastructure
-  - urn:ngm:class:secure-multi-party-computation
+  - urn:ngm:class:multi-party-computation
   - urn:ngm:class:blockchain
   - urn:ngm:class:consensus-mechanism
 bridgesTo:
   - urn:ngm:class:cryptography
-  - urn:ngm:class:ai-agent-system
+  - urn:ngm:class:ai-agent
 uses:
   - urn:ngm:class:cryptographic-protocol
 partOf:

@@ -62,8 +62,8 @@
         "label": "Perception System"
       },
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
       }
     ],
     "supports": [],
@@ -269,8 +269,8 @@
         "label": "Obstacle Avoidance"
       },
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
       },
       {
         "id": "urn:ngm:class:terrain-interaction-model",
@@ -375,7 +375,7 @@
         "label": "RTAB-Map"
       },
       {
-        "id": "urn:ngm:class:slam",
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
         "label": "Cartographer SLAM"
       },
       {
@@ -401,7 +401,7 @@
         "label": "Marine Robot"
       },
       {
-        "id": "urn:ngm:class:soft-robot",
+        "id": "urn:ngm:class:soft-robotics",
         "label": "Soft Robot"
       },
       {

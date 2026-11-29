@@ -29,11 +29,7 @@ implements:
 contrastsWith:
   - urn:ngm:class:ccpa
   - urn:ngm:class:hipaa
-  - urn:ngm:class:ccpa
-  - urn:ngm:class:hipaa
 bridgesTo:
-  - urn:ngm:class:eu-ai-act
-  - urn:ngm:class:privacy-enhancing-technologies
   - urn:ngm:class:eu-ai-act
   - urn:ngm:class:privacy-enhancing-technologies
 supports:

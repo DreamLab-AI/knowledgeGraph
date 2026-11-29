@@ -16,7 +16,7 @@ hasPart:
   - urn:ngm:class:linked-data-encoder
   - urn:ngm:class:uri-canonicaliser
 requires:
-  - urn:ngm:class:json-data-interchange-format-ld-1-1-standard
+  - urn:ngm:class:json-data-interchange-format-ld
   - urn:ngm:class:w-3-c-vocabulary
   - urn:ngm:class:http-endpoint
 enables:
@@ -24,11 +24,9 @@ enables:
   - urn:ngm:class:blockchain-oracle
   - urn:ngm:class:cross-system-querying
   - urn:ngm:class:linked-data-consumption
-  - urn:ngm:class:monitoring
-  - urn:ngm:class:blockchain-oracle
   - urn:ngm:class:knowledge-graph-federation
 implements:
-  - urn:ngm:class:json-data-interchange-format-ld-1-1
+  - urn:ngm:class:json-data-interchange-format-ld
   - urn:ngm:class:w-3-c-linked-data-platform
 bridgesTo:
   - urn:ngm:class:knowledge-graph

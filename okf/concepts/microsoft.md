@@ -8,8 +8,8 @@ description: Microsoft is a multinational technology corporation that develops a
 maturity: established
 quality: 0.72
 is-a:
-  - urn:ngm:class:distributed-systems
-  - urn:ngm:class:standards-organization
+  - urn:ngm:class:distributed-system
+  - urn:ngm:class:standards-body
 hasPart:
   - urn:ngm:class:azure
   - urn:ngm:class:operating-system
@@ -19,7 +19,6 @@ enables:
   - urn:ngm:class:augmented-reality
   - urn:ngm:class:cloud-computing
   - urn:ngm:class:enterprise-software-platform
-  - urn:ngm:class:spatial-computing-paradigm
 implements:
   - urn:ngm:class:large-language-model
   - urn:ngm:class:zero-trust-architecture
@@ -29,14 +28,14 @@ contrastsWith:
 bridgesTo:
   - urn:ngm:class:artificial-intelligence
   - urn:ngm:class:metaverse
-  - urn:ngm:class:standards-organization
+  - urn:ngm:class:standards-body
   - urn:ngm:class:graphics-api
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
 uses:
   - urn:ngm:class:graphics-api
   - urn:ngm:class:openai-research-organisation
 supports:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:devops
   - urn:ngm:class:open-source-software
 relatedTo:

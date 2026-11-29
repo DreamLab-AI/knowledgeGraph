@@ -39,10 +39,6 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:gpt",
-        "label": "GPT"
-      },
-      {
         "id": "urn:ngm:class:transformer-architecture",
         "label": "Transformer Architecture"
       },
@@ -278,6 +274,10 @@
     {
       "slug": "agentic-rag",
       "label": "Agentic RAG"
+    },
+    {
+      "slug": "hook-system",
+      "label": "Hook System"
     }
   ],
   "reviewBinding": {

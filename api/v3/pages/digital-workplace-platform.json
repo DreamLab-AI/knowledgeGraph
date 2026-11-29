@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Digital Workplace Platform (DWP) is an integrated software environment \u2014 combining communication, collaboration, content management, workflow automation, and people analytics into a unified, identity-governed ecosystem \u2014 that serves as the primary operational substrate for distributed knowledge-w...",
+  "definition": "A digital workplace platform is an integrated software environment that lets employees do their jobs from any device and location under a single identity and policy boundary. It combines communication, content, coordination, automation and search, and since 2023 increasingly AI assistants and agents, in one governed service. Examples include Microsoft 365, Google Workspace and Slack-centred stacks. It contrasts with the physical office and with fragmented point tools.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:dc-workspace-tools",
@@ -92,32 +92,12 @@
         "label": "Unified Messaging"
       },
       {
-        "id": "urn:ngm:class:tc-0002-collaborative-document-editing",
-        "label": "Collaborative Document Editing"
-      },
-      {
-        "id": "urn:ngm:class:workflow-automation",
-        "label": "Workflow Automation Engine"
-      },
-      {
-        "id": "urn:ngm:class:domain-expert-contact-index",
-        "label": "People Analytics Dashboard"
-      },
-      {
-        "id": "urn:ngm:class:api-integration",
-        "label": "Integration APIs"
-      },
-      {
         "id": "urn:ngm:class:mobile-client",
         "label": "Mobile Client"
       },
       {
         "id": "urn:ngm:class:ai-copilot-layer",
         "label": "AI Copilot Layer"
-      },
-      {
-        "id": "urn:ngm:class:portal-system",
-        "label": "Intranet Portal"
       }
     ],
     "requires": [
@@ -232,7 +212,7 @@
         "label": "Role-Based Access Control"
       },
       {
-        "id": "urn:ngm:class:saml-2-0",
+        "id": "urn:ngm:class:saml",
         "label": "SAML 2.0 Federation"
       },
       {
@@ -242,22 +222,6 @@
       {
         "id": "urn:ngm:class:zero-trust-architecture",
         "label": "Zero Trust Architecture"
-      },
-      {
-        "id": "urn:ngm:class:saml-2-0",
-        "label": "SAML 2.0 Federation"
-      },
-      {
-        "id": "urn:ngm:class:rest-api",
-        "label": "REST API Integration"
-      },
-      {
-        "id": "urn:ngm:class:webhook",
-        "label": "Webhook Automation"
-      },
-      {
-        "id": "urn:ngm:class:workflow-orchestration",
-        "label": "Low-Code Workflow Orchestration"
       }
     ],
     "contrastsWith": [
@@ -334,8 +298,8 @@
         "label": "Viva Insights"
       },
       {
-        "id": "urn:ngm:class:gemini-multimodal-language-model",
-        "label": "Gemini for Workspace"
+        "id": "urn:ngm:class:event-driven-architecture",
+        "label": "Event Driven Architecture"
       }
     ],
     "supports": [
@@ -358,10 +322,6 @@
       {
         "id": "urn:ngm:class:screen-sharing",
         "label": "Screen Sharing"
-      },
-      {
-        "id": "urn:ngm:class:knowledge-management-systems",
-        "label": "Knowledge Management Systems"
       },
       {
         "id": "urn:ngm:class:employee-wellbeing",
@@ -390,8 +350,8 @@
         "label": "OpenID Connect 1.0"
       },
       {
-        "id": "urn:ngm:class:saml-2-0",
-        "label": "SAML 2.0"
+        "id": "urn:ngm:class:saml",
+        "label": "SAML"
       },
       {
         "id": "urn:ngm:class:wcag-2-2",
@@ -402,16 +362,8 @@
         "label": "SOC 2 Type II"
       },
       {
-        "id": "urn:ngm:class:wcag-2-2",
-        "label": "WCAG 2.2 Accessibility"
-      },
-      {
         "id": "urn:ngm:class:owasp-application-security",
         "label": "OWASP Application Security"
-      },
-      {
-        "id": "urn:ngm:class:open-id-connect",
-        "label": "OpenID Connect 1.0"
       }
     ],
     "partOf": [],
@@ -638,10 +590,6 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:ai-inference-infrastructure",
-        "label": "AI Inference Infrastructure"
-      },
-      {
         "id": "urn:ngm:class:foundation-model",
         "label": "Foundation Model"
       },
@@ -662,12 +610,16 @@
         "label": "Decentralised Autonomous Organisation"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:data",
         "label": "Data"
+      },
+      {
+        "id": "urn:ngm:class:governance",
+        "label": "Governance"
       }
     ],
     "uses": [
@@ -696,7 +648,7 @@
         "label": "Version Control"
       },
       {
-        "id": "urn:ngm:class:conflict-free-replicated-data-type",
+        "id": "urn:ngm:class:crdt",
         "label": "Conflict-Free Replicated Data Type"
       },
       {
@@ -756,8 +708,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -819,8 +771,8 @@
       "label": "Cloud Storage"
     },
     {
-      "slug": "collaborative-document-editing",
-      "label": "Collaborative Document Editing"
+      "slug": "collaborative-editing",
+      "label": "Collaborative Editing"
     },
     {
       "slug": "confluence",
@@ -1039,8 +991,8 @@
       "label": "Role-Based Access Control"
     },
     {
-      "slug": "saml-2-0",
-      "label": "SAML 2.0"
+      "slug": "saml",
+      "label": "SAML"
     },
     {
       "slug": "saml-2-0-federation",
@@ -1151,10 +1103,6 @@
       "label": "Digital Transformation"
     },
     {
-      "slug": "digital-workplace-platform",
-      "label": "Digital Workplace Platform"
-    },
-    {
       "slug": "identity-provider",
       "label": "Identity Provider"
     },
@@ -1205,5 +1153,97 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://docs.oasis-open.org/security/saml/v2.0/saml-core-2.0-os.pdf"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://openid.net/specs/openid-connect-core-1_0.html"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc7644"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://modelcontextprotocol.io/specification"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.salesforce.com/in/news/stories/fy26-q3-highlights/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.microsoft.com/en-us/copilot/blog/2025/01/15/copilot-for-all-introducing-microsoft-365-copilot-chat/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.microsoft.com/en-us/microsoft-365-copilot/pricing"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.microsoft.com/en-us/copilot/blog/2025/11/18/microsoft-ignite-2025-copilot-and-agents-built-to-power-the-frontier-firm/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.microsoft.com/en-us/copilot/blog/2025/12/04/advancing-microsoft-365-new-capabilities-and-pricing-update/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://workspace.google.com/blog/product-announcements/empowering-businesses-with-AI"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://csrc.nist.gov/pubs/sp/800/207/final"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/27001"
+    },
+    {
+      "id": "13",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "15",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/WCAG22/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_25_2048/IP_25_2048_E"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.microsoft.com/en-us/microsoft-365/blog/2025/09/12/evolving-our-productivity-offerings-to-resolve-european-competition-concerns-about-teams/"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://finance.yahoo.com/technology/ai/articles/benioff-says-226k-custom-agents-155204823.html"
+    }
+  ]
 }

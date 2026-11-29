@@ -4,7 +4,7 @@ type: Class
 title: Class Imbalance
 resource: urn:ngm:class:class-imbalance
 domain: machine-learning
-description: Class imbalance is the condition in a classification dataset where the number of examples in one class greatly exceeds that of another, causing learning algorithms to favour the majority class. It is common in problems such as fraud detection, medical diagnosis, and anomaly detection, where the events of interest are rare. Class imbalance undermines naive accuracy as an evaluation metric and motiv
+description: Class imbalance is the condition in a classification dataset where one class has far more examples than another, so that standard learning algorithms and evaluation measures are dominated by the majority class. It arises wherever the event of interest is rare, as in fraud, disease screening, intrusion and fault detection, and in long-tailed label sets. It is handled through resampling, cost-sensit
 maturity: established
 quality: 0.62
 is-a:
@@ -29,7 +29,8 @@ enables:
   - urn:ngm:class:fraud-detection
   - urn:ngm:class:medical-diagnosis-ai
   - urn:ngm:class:predictive-maintenance
-  - urn:ngm:class:intrusion-detection-system
+  - urn:ngm:class:intrusion-detection
+  - urn:ngm:class:intrusion-detection
 dependsOn:
   - urn:ngm:class:data-preprocessing
   - urn:ngm:class:feature-engineering
@@ -76,9 +77,10 @@ relatedTo:
   - urn:ngm:class:active-learning
   - urn:ngm:class:data-augmentation
   - urn:ngm:class:concept-drift
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:algorithmic-fairness
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:48:39Z"}
 ---
 
 # Class Imbalance
 
-Class imbalance is the condition in a classification dataset where the number of examples in one class greatly exceeds that of another, causing learning algorithms to favour the majority class. It is common in problems such as fraud detection, medical diagnosis, and anomaly detection, where the events of interest are rare. Class imbalance undermines naive accuracy as an evaluation metric and motivates remedies such as resampling, cost-sensitive learning, and the use of precision-recall-oriented metrics.
+Class imbalance is the condition in a classification dataset where one class has far more examples than another, so that standard learning algorithms and evaluation measures are dominated by the majority class. It arises wherever the event of interest is rare, as in fraud, disease screening, intrusion and fault detection, and in long-tailed label sets. It is handled through resampling, cost-sensitive weighting, adjusted losses, ensembles, threshold selection and imbalance-aware metrics.

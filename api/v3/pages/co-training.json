@@ -179,10 +179,6 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
       },
@@ -256,10 +252,6 @@
     {
       "slug": "copyright",
       "label": "Copyright"
-    },
-    {
-      "slug": "copyright",
-      "label": "copyright"
     },
     {
       "slug": "data-management",

@@ -4,7 +4,7 @@ type: Class
 title: Accuracy
 resource: urn:ngm:class:accuracy
 domain: artificial-intelligence
-description: A classification performance metric representing the proportion of correct predictions made by an artificial intelligence model across all instances in a dataset, calculated as the ratio of the sum of true positives and true negatives to the total number of predictions, providing an aggregate measure of overall model correctness but potentially obscuring performance disparities across classes, par
+description: Accuracy is the evaluation metric that reports the proportion of a classifier's predictions that match the ground truth, computed as the number of correct predictions divided by the total number of predictions. It is the simplest and most widely reported measure of classification quality, but a single aggregate figure can conceal poor performance on minority classes, so it is normally read alongsi
 maturity: draft
 quality: 0.68
 is-a:
@@ -40,9 +40,9 @@ relatedTo:
   - urn:ngm:class:sensitivity
   - urn:ngm:class:specificity
   - urn:ngm:class:fairness
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T22:00:00Z"}
 ---
 
 # Accuracy
 
-A classification performance metric representing the proportion of correct predictions made by an artificial intelligence model across all instances in a dataset, calculated as the ratio of the sum of true positives and true negatives to the total number of predictions, providing an aggregate measure of overall model correctness but potentially obscuring performance disparities across classes, particularly in datasets with imbalanced class distributions or asymmetric misclassification costs.
+Accuracy is the evaluation metric that reports the proportion of a classifier's predictions that match the ground truth, computed as the number of correct predictions divided by the total number of predictions. It is the simplest and most widely reported measure of classification quality, but a single aggregate figure can conceal poor performance on minority classes, so it is normally read alongside class-sensitive measures and a stated test methodology.

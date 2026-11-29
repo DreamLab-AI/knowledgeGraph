@@ -72,14 +72,6 @@
         "label": "Latency Reduction"
       },
       {
-        "id": "urn:ngm:class:latency",
-        "label": "Latency Reduction"
-      },
-      {
-        "id": "urn:ngm:class:distributed-computing",
-        "label": "Distributed Processing"
-      },
-      {
         "id": "urn:ngm:class:regional-compute",
         "label": "Regional Compute"
       }
@@ -215,8 +207,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       }
     ],
     "contrastsWith": [
@@ -370,8 +362,8 @@
       "label": "Distributed Processing"
     },
     {
-      "slug": "etsi-arf-010",
-      "label": "ETSI ARF 010"
+      "slug": "etsi-gr-arf-010",
+      "label": "ETSI GR ARF 010"
     },
     {
       "slug": "ieee-p2048-3",

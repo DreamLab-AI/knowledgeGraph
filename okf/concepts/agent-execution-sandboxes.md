@@ -4,7 +4,7 @@ type: Class
 title: Agent Execution Sandboxes
 resource: urn:ngm:class:agent-execution-sandboxes
 domain: infrastructure
-description: Isolated execution environments providing secure, ephemeral containers and virtual machines for AI-generated code execution, tool use, and autonomous agent operation — including E2B, Daytona, Docker MCP Gateway, Cloudflare Sandboxes, Modal, Vercel Sandbox, and Fly Machines — with hardware-level isolation via Firecracker microVMs, gVisor syscall interception, or Kata Containers to prevent escape to
+description: An agent execution sandbox is an isolated environment, such as a container, user-space kernel or microVM, in which an AI agent runs code, shell commands and tools so that mistakes, hostile inputs or deliberate misbehaviour cannot reach the host, other tenants or sensitive data. It combines a kernel-level isolation boundary with filesystem scoping, network egress control, credential handling and re
 maturity: emerging
 quality: 0.9
 is-a:
@@ -28,7 +28,7 @@ enables:
   - urn:ngm:class:agentic-workflow
   - urn:ngm:class:autonomous-coding
   - urn:ngm:class:terminal-coding-agents
-  - urn:ngm:class:multi-agent-systems
+  - urn:ngm:class:multi-agent-system
   - urn:ngm:class:autonomous-agent
   - urn:ngm:class:agentic-ai
   - urn:ngm:class:retrieval-augmented-generation
@@ -38,7 +38,7 @@ dependsOn:
   - urn:ngm:class:serverless-architecture
   - urn:ngm:class:container-orchestration
   - urn:ngm:class:docker-containerisation-platform
-  - urn:ngm:class:microservices-architecture
+  - urn:ngm:class:microservices
 implements:
   - urn:ngm:class:model-context-protocol
   - urn:ngm:class:open-container-initiative
@@ -77,17 +77,17 @@ relatedTo:
   - urn:ngm:class:agent-development-sdks
   - urn:ngm:class:multi-agent-orchestration-frameworks
   - urn:ngm:class:model-context-protocol
-  - urn:ngm:class:llm-application-frameworks
+  - urn:ngm:class:llm-application-framework
   - urn:ngm:class:terminal-coding-agents
   - urn:ngm:class:vision-claw-agentic-container
   - urn:ngm:class:decentralised-agentic-infrastructure-stack
   - urn:ngm:class:swe-bench
   - urn:ngm:class:edge-computing
-  - urn:ngm:class:multi-agent-systems
+  - urn:ngm:class:multi-agent-system
   - urn:ngm:class:agentic-rag
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Agent Execution Sandboxes
 
-Isolated execution environments providing secure, ephemeral containers and virtual machines for AI-generated code execution, tool use, and autonomous agent operation — including E2B, Daytona, Docker MCP Gateway, Cloudflare Sandboxes, Modal, Vercel Sandbox, and Fly Machines — with hardware-level isolation via Firecracker microVMs, gVisor syscall interception, or Kata Containers to prevent escape to host infrastructure.
+An agent execution sandbox is an isolated environment, such as a container, user-space kernel or microVM, in which an AI agent runs code, shell commands and tools so that mistakes, hostile inputs or deliberate misbehaviour cannot reach the host, other tenants or sensitive data. It combines a kernel-level isolation boundary with filesystem scoping, network egress control, credential handling and resource limits, and is offered as a hosted service, a local runtime or a Kubernetes resource.

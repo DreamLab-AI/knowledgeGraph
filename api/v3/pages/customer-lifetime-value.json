@@ -88,10 +88,6 @@
         "label": "CRM Integration"
       },
       {
-        "id": "urn:ngm:class:crm-systems",
-        "label": "CRM Systems"
-      },
-      {
         "id": "urn:ngm:class:code-generation",
         "label": "Code Generation"
       },
@@ -104,8 +100,8 @@
         "label": "DevOps"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:programming-language",
@@ -114,6 +110,10 @@
       {
         "id": "urn:ngm:class:requirements-engineering",
         "label": "Requirements Engineering"
+      },
+      {
+        "id": "urn:ngm:class:software-architecture",
+        "label": "Software Architecture"
       }
     ],
     "requires": [
@@ -164,12 +164,12 @@
         "label": "API Gateway"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:platform-engineering",
@@ -328,11 +328,15 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
+      {
+        "id": "urn:ngm:class:ai-application",
+        "label": "AI Application"
+      },
       {
         "id": "urn:ngm:class:business-intelligence",
         "label": "Business Intelligence"
@@ -340,6 +344,10 @@
       {
         "id": "urn:ngm:class:data-warehouse",
         "label": "Data Warehouse"
+      },
+      {
+        "id": "urn:ngm:class:meeting-ai-assistant",
+        "label": "Meeting AI Assistant"
       },
       {
         "id": "urn:ngm:class:blockchain-as-a-service",
@@ -356,14 +364,6 @@
       {
         "id": "urn:ngm:class:distributed-system",
         "label": "Distributed System"
-      },
-      {
-        "id": "urn:ngm:class:domain-driven-design",
-        "label": "Domain-Driven Design"
-      },
-      {
-        "id": "urn:ngm:class:infra-legal-and-regulatory",
-        "label": "Legal and Regulatory"
       }
     ]
   },

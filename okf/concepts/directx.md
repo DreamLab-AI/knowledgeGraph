@@ -12,7 +12,7 @@ is-a:
 hasPart:
   - urn:ngm:class:rendering-pipeline
 requires:
-  - urn:ngm:class:graphics-processing-unit
+  - urn:ngm:class:gpu
 enables:
   - urn:ngm:class:real-time-rendering
   - urn:ngm:class:game-development

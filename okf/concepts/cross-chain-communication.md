@@ -29,7 +29,7 @@ contrastsWith:
   - urn:ngm:class:layer-2-scaling
   - urn:ngm:class:sidechain
 bridgesTo:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:distributed-collaboration
 uses:
   - urn:ngm:class:hash-time-locked-contract

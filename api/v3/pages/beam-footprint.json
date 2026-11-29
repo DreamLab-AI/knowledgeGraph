@@ -74,22 +74,22 @@
   },
   "sources": [
     {
-      "id": "reference",
+      "id": "1",
       "rel": "reference",
       "resource": "https://www.itu.int/dms_pubrec/itu-r/rec/s/R-REC-S.1782-1-201909-I!!PDF-E.pdf"
     },
     {
-      "id": "reference",
+      "id": "2",
       "rel": "reference",
       "resource": "https://search.itu.int/history/HistoryDigitalCollectionDocLibrary/1.49.48.en.104.pdf"
     },
     {
-      "id": "reference",
+      "id": "3",
       "rel": "reference",
       "resource": "https://www.itu.int/en/ITU-R/space/Pages/FAQspace.aspx"
     },
     {
-      "id": "reference",
+      "id": "4",
       "rel": "reference",
       "resource": "https://its.ntia.gov/publications/details?pub=2034"
     }

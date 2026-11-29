@@ -39,10 +39,6 @@
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:world-model",
-        "label": "World Model"
-      },
-      {
         "id": "urn:ngm:class:compute-resources",
         "label": "Compute Resources"
       },
@@ -106,6 +102,14 @@
     ],
     "requires": [
       {
+        "id": "urn:ngm:class:neural-network",
+        "label": "Neural Network"
+      },
+      {
+        "id": "urn:ngm:class:reinforcement-learning",
+        "label": "Reinforcement Learning"
+      },
+      {
         "id": "urn:ngm:class:state-representation",
         "label": "State Representation"
       },
@@ -124,10 +128,6 @@
       {
         "id": "urn:ngm:class:computational-infrastructure",
         "label": "Computational Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:neural-network",
-        "label": "Neural Network"
       }
     ],
     "enables": [
@@ -144,6 +144,10 @@
         "label": "Model Based Control"
       },
       {
+        "id": "urn:ngm:class:planning",
+        "label": "Planning"
+      },
+      {
         "id": "urn:ngm:class:planning-and-scheduling",
         "label": "Planning and Scheduling"
       },
@@ -158,10 +162,6 @@
       {
         "id": "urn:ngm:class:expert-systems",
         "label": "Expert System"
-      },
-      {
-        "id": "urn:ngm:class:explainable-ai",
-        "label": "Explainable AI"
       }
     ],
     "implements": [
@@ -206,6 +206,14 @@
         "label": "Digital Twin"
       },
       {
+        "id": "urn:ngm:class:generative-model",
+        "label": "Generative Model"
+      },
+      {
+        "id": "urn:ngm:class:reinforcement-learning",
+        "label": "Reinforcement Learning"
+      },
+      {
         "id": "urn:ngm:class:database-schema",
         "label": "Database Schema"
       },
@@ -220,10 +228,6 @@
       {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
-      },
-      {
-        "id": "urn:ngm:class:telecollaboration",
-        "label": "Telecollaboration"
       }
     ],
     "uses": [

@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "ProprioceptiveSensor is a transducer or sensing system that measures a robot's internal physical state \u2014 encompassing joint angle, angular velocity, linear and angular acceleration, motor torque, drive current, strain, and contact force \u2014 without reference to external landmarks or environmental f...",
+  "definition": "A proprioceptive sensor measures the internal mechanical state of a robot or machine, such as joint angle, joint velocity, motor current, joint torque, strain or body acceleration, rather than features of the external environment. The term borrows from physiology, where proprioception is the sense of one's own body position and effort. Encoders, inertial units, torque and current sensors form the feedback layer on which motion control and state estimation depend.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:robo-perception",
@@ -142,10 +142,6 @@
       {
         "id": "urn:ngm:class:torque-control",
         "label": "Torque Control"
-      },
-      {
-        "id": "urn:ngm:class:safe-human-robot-interaction",
-        "label": "Safe Physical Human-Robot Interaction"
       }
     ],
     "dependsOn": [
@@ -188,16 +184,12 @@
         "label": "Quadrature Encoding"
       },
       {
-        "id": "urn:ngm:class:series-elastic-actuation",
+        "id": "urn:ngm:class:series-elastic-actuator",
         "label": "Series Elastic Actuation"
       },
       {
         "id": "urn:ngm:class:wheatstone-bridge-measurement",
         "label": "Wheatstone Bridge Measurement"
-      },
-      {
-        "id": "urn:ngm:class:gyroscope",
-        "label": "MEMS Gyroscope"
       }
     ],
     "contrastsWith": [
@@ -233,7 +225,7 @@
         "label": "EtherCAT"
       },
       {
-        "id": "urn:ngm:class:self-sovereign-identity-ssi",
+        "id": "urn:ngm:class:self-sovereign-identity",
         "label": "SSI Protocol"
       },
       {
@@ -247,10 +239,6 @@
       {
         "id": "urn:ngm:class:biss-c-protocol",
         "label": "BiSS-C Protocol"
-      },
-      {
-        "id": "urn:ngm:class:self-sovereign-identity-ssi",
-        "label": "SSI Protocol"
       }
     ],
     "supports": [
@@ -285,20 +273,8 @@
         "label": "IEEE 1451 Sensor Standard"
       },
       {
-        "id": "urn:ngm:class:iso-9283-manipulating-industrial-robots-performance-criteria",
+        "id": "urn:ngm:class:iso-9283",
         "label": "ISO 9283 Robot Performance Standard"
-      },
-      {
-        "id": "urn:ngm:class:ieee-1451",
-        "label": "IEEE 1451 Sensor Standard"
-      },
-      {
-        "id": "urn:ngm:class:iso-9283-manipulating-industrial-robots-performance-criteria",
-        "label": "ISO 9283 Robot Performance Standard"
-      },
-      {
-        "id": "urn:ngm:class:iec-61800-adjustable-speed-electrical-power-drive-systems",
-        "label": "IEC 61800 Adjustable Speed Drives"
       }
     ],
     "partOf": [],
@@ -385,10 +361,6 @@
   "inheritedRelations": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:imu",
-        "label": "IMU"
-      },
-      {
         "id": "urn:ngm:class:lidar",
         "label": "Lidar"
       },
@@ -401,8 +373,8 @@
         "label": "Sensor Fusion"
       },
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
       },
       {
         "id": "urn:ngm:class:stereo-camera",
@@ -415,6 +387,10 @@
       {
         "id": "urn:ngm:class:adaptive-control",
         "label": "Adaptive Control"
+      },
+      {
+        "id": "urn:ngm:class:feedback-control",
+        "label": "Feedback Control"
       }
     ],
     "requires": [
@@ -435,10 +411,6 @@
         "label": "Power Supply"
       },
       {
-        "id": "urn:ngm:class:actuators",
-        "label": "Actuators"
-      },
-      {
         "id": "urn:ngm:class:control-system",
         "label": "Control System"
       },
@@ -447,8 +419,12 @@
         "label": "Kinematics"
       },
       {
-        "id": "urn:ngm:class:sensors",
-        "label": "Sensors"
+        "id": "urn:ngm:class:sensor",
+        "label": "Sensor"
+      },
+      {
+        "id": "urn:ngm:class:data-centre",
+        "label": "Data Center"
       }
     ],
     "enables": [
@@ -473,16 +449,16 @@
         "label": "Perception"
       },
       {
+        "id": "urn:ngm:class:perception-system",
+        "label": "Perception System"
+      },
+      {
+        "id": "urn:ngm:class:real-time-control",
+        "label": "Real-Time Control"
+      },
+      {
         "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
         "label": "Simultaneous Localisation and Mapping"
-      },
-      {
-        "id": "urn:ngm:class:edge-inference",
-        "label": "Edge Inference"
-      },
-      {
-        "id": "urn:ngm:class:haptic-feedback",
-        "label": "Haptic Feedback"
       }
     ],
     "dependsOn": [
@@ -495,8 +471,8 @@
         "label": "Power Management"
       },
       {
-        "id": "urn:ngm:class:semiconductor-fabrication",
-        "label": "Semiconductor Fabrication"
+        "id": "urn:ngm:class:semiconductor-manufacturing",
+        "label": "Semiconductor Manufacturing"
       },
       {
         "id": "urn:ngm:class:supply-chain-management",
@@ -539,12 +515,28 @@
     ],
     "bridgesTo": [
       {
+        "id": "urn:ngm:class:digital-twin",
+        "label": "Digital Twin"
+      },
+      {
         "id": "urn:ngm:class:edge-computing",
         "label": "Edge Computing"
       },
       {
+        "id": "urn:ngm:class:internet-of-things",
+        "label": "Internet of Things"
+      },
+      {
+        "id": "urn:ngm:class:lidar",
+        "label": "Lidar"
+      },
+      {
         "id": "urn:ngm:class:machine-learning",
         "label": "Machine Learning"
+      },
+      {
+        "id": "urn:ngm:class:radar",
+        "label": "Radar"
       },
       {
         "id": "urn:ngm:class:spatial-computing",
@@ -553,22 +545,6 @@
       {
         "id": "urn:ngm:class:ai-accelerator",
         "label": "AI Accelerator"
-      },
-      {
-        "id": "urn:ngm:class:gpu-compute",
-        "label": "GPU Compute"
-      },
-      {
-        "id": "urn:ngm:class:neuromorphic-chip",
-        "label": "Neuromorphic Chip"
-      },
-      {
-        "id": "urn:ngm:class:artificial-intelligence",
-        "label": "Artificial Intelligence"
-      },
-      {
-        "id": "urn:ngm:class:computer-vision",
-        "label": "Computer Vision"
       }
     ],
     "uses": [
@@ -585,6 +561,10 @@
         "label": "Kalman Filter"
       },
       {
+        "id": "urn:ngm:class:point-cloud",
+        "label": "Point Cloud"
+      },
+      {
         "id": "urn:ngm:class:real-time-operating-system",
         "label": "Real-Time Operating System"
       },
@@ -599,10 +579,6 @@
       {
         "id": "urn:ngm:class:computer-vision",
         "label": "Computer Vision"
-      },
-      {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
       }
     ],
     "supports": [
@@ -613,6 +589,14 @@
       {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
+      },
+      {
+        "id": "urn:ngm:class:object-detection",
+        "label": "Object Detection"
+      },
+      {
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
       },
       {
         "id": "urn:ngm:class:device-drivers",
@@ -629,14 +613,6 @@
       {
         "id": "urn:ngm:class:edge-computing",
         "label": "Edge Computing"
-      },
-      {
-        "id": "urn:ngm:class:supply-chain-management",
-        "label": "Supply Chain Management"
-      },
-      {
-        "id": "urn:ngm:class:fault-tolerance",
-        "label": "Fault Tolerance"
       }
     ],
     "standardizedBy": [
@@ -657,8 +633,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       },
       {
         "id": "urn:ngm:class:ieee-std-730",
@@ -677,6 +653,14 @@
       {
         "id": "urn:ngm:class:iot-device",
         "label": "IoT Device"
+      },
+      {
+        "id": "urn:ngm:class:perception-system",
+        "label": "Perception System"
+      },
+      {
+        "id": "urn:ngm:class:robotic-system",
+        "label": "Robotic System"
       },
       {
         "id": "urn:ngm:class:robotics-systems",
@@ -848,10 +832,6 @@
       "label": "Reinforcement Learning for Robotics"
     },
     {
-      "slug": "reinforcement-learning-for-robotics",
-      "label": "Reinforcement Learning for Robotics"
-    },
-    {
       "slug": "resolver",
       "label": "Resolver"
     },
@@ -868,8 +848,8 @@
       "label": "Sensor Calibration"
     },
     {
-      "slug": "series-elastic-actuation",
-      "label": "Series Elastic Actuation"
+      "slug": "series-elastic-actuator",
+      "label": "Series Elastic Actuator"
     },
     {
       "slug": "signal-conditioning",
@@ -930,10 +910,6 @@
     {
       "slug": "digital-twin",
       "label": "Digital Twin"
-    },
-    {
-      "slug": "exteroceptive-sensor",
-      "label": "Exteroceptive Sensor"
     },
     {
       "slug": "exteroceptive-sensor",
@@ -1026,5 +1002,92 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://archive.org/details/integrativeactio00sher"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://ieeexplore.ieee.org/document/525827"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://ieeexplore.ieee.org/document/7827048"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1909.06586"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://roboticsproceedings.org/rss08/p03.html"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://par.nsf.gov/servlets/purl/10158784"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://ar5iv.labs.arxiv.org/html/2010.11251"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2107.04034"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://dspace.mit.edu/handle/1721.1/59425"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2005.14679"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2411.02479v1"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://datasheet.datasheetarchive.com/originals/crawler/ichaus.de/6d6b2e0c8f500382d142296ee2c58fde.pdf"
+    },
+    {
+      "id": "13",
+      "rel": "standard",
+      "resource": "https://www.heidenhain.de/fileadmin/pdf/en/01_Products/Technische_Dokumentation/TI_EnDat_2-2_ID383942_en.pdf"
+    },
+    {
+      "id": "14",
+      "rel": "standard",
+      "resource": "https://www.heidenhain.de/fileadmin/pdf/en/01_Products/Technische_Dokumentation/TI_EnDat3_ID1305415_en.pdf"
+    },
+    {
+      "id": "15",
+      "rel": "standard",
+      "resource": "https://www.ethercat.org/en/technology.html"
+    },
+    {
+      "id": "16",
+      "rel": "standard",
+      "resource": "https://webstore.ansi.org/preview-pages/ISO/preview_ISO+10218-1-2025.pdf"
+    },
+    {
+      "id": "17",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/73934.html"
+    }
+  ]
 }

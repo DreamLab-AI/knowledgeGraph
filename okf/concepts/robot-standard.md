@@ -4,7 +4,7 @@ type: Class
 title: Robot Standard
 resource: urn:ngm:class:robot-standard
 domain: robotics
-description: RobotStandard is a normative technical instrument — a specification, guideline, or regulation — issued by a recognised standards development organisation (SDO) or regulatory body to define mandatory or voluntary safety requirements, performance criteria, interoperability protocols, and terminolog...
+description: A robot standard is a published technical document, issued by an international, regional or national standards body, that sets out safety requirements, terminology, test methods, performance criteria or data models for robots and robot systems. Most are voluntary, but standards cited as harmonised under product legislation, such as the EU Machinery Regulation, give manufacturers a recognised route
 maturity: established
 quality: 0.52
 is-a:
@@ -37,7 +37,6 @@ requires:
   - urn:ngm:class:safety-function
   - urn:ngm:class:technical-documentation
   - urn:ngm:class:risk-assessment
-  - urn:ngm:class:safety-measure
 enables:
   - urn:ngm:class:ce-marking
   - urn:ngm:class:cobot-deployment
@@ -45,11 +44,9 @@ enables:
   - urn:ngm:class:io-t-integration
   - urn:ngm:class:market-access
   - urn:ngm:class:human-robot-collaboration
-  - urn:ngm:class:human-robot-collaboration
   - urn:ngm:class:robot-interoperability
   - urn:ngm:class:autonomous-mobile-robot-safety
   - urn:ngm:class:robot-skill-transfer
-  - urn:ngm:class:io-t-integration
 dependsOn:
   - urn:ngm:class:machinery-directive
   - urn:ngm:class:functional-safety
@@ -69,10 +66,7 @@ implements:
   - urn:ngm:class:force-control
   - urn:ngm:class:eu-machinery-regulation
   - urn:ngm:class:ehsr-framework
-  - urn:ngm:class:owl-2-web-ontology-language
   - urn:ngm:class:opc-ua-nodeset
-  - urn:ngm:class:rb-0105-speed-and-separation-monitoring
-  - urn:ngm:class:rb-0101-performance-level
 contrastsWith:
   - urn:ngm:class:de-facto-standard
   - urn:ngm:class:open-source-middleware
@@ -90,10 +84,8 @@ uses:
   - urn:ngm:class:time-sensitive-networking
   - urn:ngm:class:laser-scanner
   - urn:ngm:class:risk-graph-method
-  - urn:ngm:class:rb-0101-performance-level
-  - urn:ngm:class:force-torque-sensor
   - urn:ngm:class:slam-navigation
-  - urn:ngm:class:owl-2-web-ontology-language
+  - urn:ngm:class:fault-tree-analysis
 supports:
   - urn:ngm:class:autonomous-mobile-robots
   - urn:ngm:class:collaborative-systems-modality-robot
@@ -101,11 +93,7 @@ supports:
   - urn:ngm:class:industrial-robot
   - urn:ngm:class:surgical-robot
   - urn:ngm:class:swarm-robotics
-  - urn:ngm:class:collaborative-systems-modality-robot
-  - urn:ngm:class:industrial-robots
   - urn:ngm:class:personal-care-robots
-  - urn:ngm:class:exoskeletons
-  - urn:ngm:class:surgical-robots
   - urn:ngm:class:driverless-industrial-trucks
   - urn:ngm:class:modular-robots
 standardizedBy:
@@ -116,7 +104,6 @@ standardizedBy:
   - urn:ngm:class:iso-tc-299
   - urn:ngm:class:opc-foundation
   - urn:ngm:class:ria
-  - urn:ngm:class:bsi-germany
   - urn:ngm:class:din
 relatedTo:
   - urn:ngm:class:iec-61508
@@ -141,10 +128,8 @@ relatedTo:
   - urn:ngm:class:opc-ua-robotics
   - urn:ngm:class:eu-machinery-regulation
   - urn:ngm:class:iec-62061
-  - urn:ngm:class:robotics
   - urn:ngm:class:collaborative-systems-modality-robot
   - urn:ngm:class:autonomous-mobile-robots
-  - urn:ngm:class:industrial-safety
   - urn:ngm:class:functional-safety
   - urn:ngm:class:ontology-engineering
   - urn:ngm:class:human-robot-interaction
@@ -163,9 +148,9 @@ relatedTo:
   - urn:ngm:class:ria
   - urn:ngm:class:opc-foundation
   - urn:ngm:class:niosh
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:12:19Z"}
 ---
 
 # Robot Standard
 
-RobotStandard is a normative technical instrument — a specification, guideline, or regulation — issued by a recognised standards development organisation (SDO) or regulatory body to define mandatory or voluntary safety requirements, performance criteria, interoperability protocols, and terminolog...
+A robot standard is a published technical document, issued by an international, regional or national standards body, that sets out safety requirements, terminology, test methods, performance criteria or data models for robots and robot systems. Most are voluntary, but standards cited as harmonised under product legislation, such as the EU Machinery Regulation, give manufacturers a recognised route to presume conformity with legal safety requirements.

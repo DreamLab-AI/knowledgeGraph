@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "MechanicalComponent is the ontological superclass for all physical structural, kinematic, and power-transmission elements constituting robotic hardware systems.",
+  "definition": "A mechanical component in robotics is any physical part that carries load, constrains motion, transmits force or torque, or interfaces with the environment: links and frames, bearings, gear reducers, screws, couplings, springs, cable drives, housings and end-effectors. Unlike software or electronics, its behaviour is bounded by material strength, wear, friction, stiffness and thermal expansion, so it fixes the achievable speed, precision, efficiency, safety and service life of a robot.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:robo-actuation-and-control",
@@ -156,7 +156,7 @@
         "label": "Quasi-Direct Drive"
       },
       {
-        "id": "urn:ngm:class:series-elastic-actuation",
+        "id": "urn:ngm:class:series-elastic-actuator",
         "label": "Series Elastic Actuation"
       },
       {
@@ -236,7 +236,7 @@
         "label": "Quasi-Direct Drive"
       },
       {
-        "id": "urn:ngm:class:series-elastic-actuation",
+        "id": "urn:ngm:class:series-elastic-actuator",
         "label": "Series Elastic Actuation"
       },
       {
@@ -346,18 +346,6 @@
       {
         "id": "urn:ngm:class:soft-robotics",
         "label": "Soft Robotics"
-      },
-      {
-        "id": "urn:ngm:class:collaborative-systems-modality-robot",
-        "label": "Collaborative Robot"
-      },
-      {
-        "id": "urn:ngm:class:industrial-robot",
-        "label": "Industrial Manipulators"
-      },
-      {
-        "id": "urn:ngm:class:humanoid-robots",
-        "label": "Humanoid Robots"
       }
     ],
     "standardizedBy": [
@@ -397,8 +385,8 @@
         "label": "Force Sensing"
       },
       {
-        "id": "urn:ngm:class:proprioceptive-sensing",
-        "label": "Proprioceptive Sensing"
+        "id": "urn:ngm:class:proprioception",
+        "label": "Proprioception"
       },
       {
         "id": "urn:ngm:class:robot-design",
@@ -472,11 +460,6 @@
       "id": "urn:ngm:class:control-system",
       "label": "Control System",
       "slug": "control-system"
-    },
-    {
-      "id": "urn:ngm:class:cyber-physical-system",
-      "label": "Cyber Physical System",
-      "slug": "cyber-physical-system"
     },
     {
       "id": "urn:ngm:class:cyber-physical-systems",
@@ -619,11 +602,6 @@
       "slug": "software-engineering"
     },
     {
-      "id": "urn:ngm:class:technology-domain",
-      "label": "Technology Domain",
-      "slug": "technology-domain"
-    },
-    {
       "id": "urn:ngm:class:ai-technique",
       "label": "AI Technique",
       "slug": "ai-technique"
@@ -704,7 +682,7 @@
         "label": "EtherCAT"
       },
       {
-        "id": "urn:ngm:class:imu",
+        "id": "urn:ngm:class:inertial-measurement-unit",
         "label": "IMU Sensor"
       },
       {
@@ -1075,24 +1053,8 @@
       "label": "Actuator"
     },
     {
-      "slug": "actuator",
-      "label": "Actuator"
-    },
-    {
       "slug": "additive-manufacturing",
       "label": "Additive Manufacturing"
-    },
-    {
-      "slug": "additive-manufacturing",
-      "label": "Additive Manufacturing"
-    },
-    {
-      "slug": "additive-manufacturing",
-      "label": "Additive Manufacturing"
-    },
-    {
-      "slug": "aluminium-alloy",
-      "label": "Aluminium Alloy"
     },
     {
       "slug": "aluminium-alloy",
@@ -1107,20 +1069,8 @@
       "label": "Ball Screw"
     },
     {
-      "slug": "ball-screw",
-      "label": "Ball Screw"
-    },
-    {
       "slug": "ball-screw-mechanism",
       "label": "Ball Screw Mechanism"
-    },
-    {
-      "slug": "bearing",
-      "label": "Bearing"
-    },
-    {
-      "slug": "bearing",
-      "label": "Bearing"
     },
     {
       "slug": "bearing",
@@ -1135,22 +1085,6 @@
       "label": "Cable Drive"
     },
     {
-      "slug": "cable-drive",
-      "label": "Cable Drive"
-    },
-    {
-      "slug": "carbon-fibre-composite",
-      "label": "Carbon Fibre Composite"
-    },
-    {
-      "slug": "carbon-fibre-composite",
-      "label": "Carbon Fibre Composite"
-    },
-    {
-      "slug": "carbon-fibre-composite",
-      "label": "Carbon Fibre Composite"
-    },
-    {
       "slug": "carbon-fibre-composite",
       "label": "Carbon Fibre Composite"
     },
@@ -1163,22 +1097,6 @@
       "label": "Collaborative Robots"
     },
     {
-      "slug": "collaborative-robots",
-      "label": "Collaborative Robots"
-    },
-    {
-      "slug": "compliant-mechanism",
-      "label": "Compliant Mechanism"
-    },
-    {
-      "slug": "compliant-mechanism",
-      "label": "Compliant Mechanism"
-    },
-    {
-      "slug": "compliant-mechanism",
-      "label": "Compliant Mechanism"
-    },
-    {
       "slug": "compliant-mechanism",
       "label": "Compliant Mechanism"
     },
@@ -1189,30 +1107,6 @@
     {
       "slug": "coupling",
       "label": "Coupling"
-    },
-    {
-      "slug": "coupling",
-      "label": "Coupling"
-    },
-    {
-      "slug": "cycloidal-drive",
-      "label": "Cycloidal Drive"
-    },
-    {
-      "slug": "cycloidal-drive",
-      "label": "Cycloidal Drive"
-    },
-    {
-      "slug": "cycloidal-drive",
-      "label": "Cycloidal Drive"
-    },
-    {
-      "slug": "cycloidal-drive",
-      "label": "Cycloidal Drive"
-    },
-    {
-      "slug": "cycloidal-drive",
-      "label": "Cycloidal Drive"
     },
     {
       "slug": "cycloidal-drive",
@@ -1255,44 +1149,12 @@
       "label": "Harmonic Drive"
     },
     {
-      "slug": "harmonic-drive",
-      "label": "Harmonic Drive"
-    },
-    {
-      "slug": "harmonic-drive",
-      "label": "Harmonic Drive"
-    },
-    {
-      "slug": "harmonic-drive",
-      "label": "Harmonic Drive"
-    },
-    {
-      "slug": "humanoid-robots",
-      "label": "Humanoid Robots"
-    },
-    {
-      "slug": "humanoid-robots",
-      "label": "Humanoid Robots"
-    },
-    {
       "slug": "humanoid-robots",
       "label": "Humanoid Robots"
     },
     {
       "slug": "ieee-robotics-standards",
       "label": "IEEE Robotics Standards"
-    },
-    {
-      "slug": "industrial-manipulators",
-      "label": "Industrial Manipulators"
-    },
-    {
-      "slug": "industrial-manipulators",
-      "label": "Industrial Manipulators"
-    },
-    {
-      "slug": "industrial-manipulators",
-      "label": "Industrial Manipulators"
     },
     {
       "slug": "industrial-manipulators",
@@ -1327,22 +1189,6 @@
       "label": "Legged Robotics"
     },
     {
-      "slug": "legged-robotics",
-      "label": "Legged Robotics"
-    },
-    {
-      "slug": "legged-robotics",
-      "label": "Legged Robotics"
-    },
-    {
-      "slug": "legged-robotics",
-      "label": "Legged Robotics"
-    },
-    {
-      "slug": "legged-robotics",
-      "label": "Legged Robotics"
-    },
-    {
       "slug": "lubrication",
       "label": "Lubrication"
     },
@@ -1365,10 +1211,6 @@
     {
       "slug": "mechanical-engineering",
       "label": "Mechanical Engineering"
-    },
-    {
-      "slug": "robo-actuation-and-control",
-      "label": "MechanicalEngineeringDomain"
     },
     {
       "slug": "mechatronic-system",
@@ -1395,48 +1237,12 @@
       "label": "Planetary Gearbox"
     },
     {
-      "slug": "planetary-gearbox",
-      "label": "Planetary Gearbox"
-    },
-    {
-      "slug": "planetary-gearbox",
-      "label": "Planetary Gearbox"
-    },
-    {
-      "slug": "planetary-gearbox",
-      "label": "Planetary Gearbox"
-    },
-    {
-      "slug": "planetary-gearbox",
-      "label": "Planetary Gearbox"
-    },
-    {
-      "slug": "planetary-gearbox",
-      "label": "Planetary Gearbox"
-    },
-    {
       "slug": "positional-accuracy",
       "label": "Positional Accuracy"
     },
     {
-      "slug": "proprioceptive-sensing",
-      "label": "Proprioceptive Sensing"
-    },
-    {
-      "slug": "proprioceptive-sensing",
-      "label": "Proprioceptive Sensing"
-    },
-    {
-      "slug": "prosthetics",
-      "label": "Prosthetics"
-    },
-    {
-      "slug": "prosthetics",
-      "label": "Prosthetics"
-    },
-    {
-      "slug": "prosthetics",
-      "label": "Prosthetics"
+      "slug": "proprioception",
+      "label": "Proprioception"
     },
     {
       "slug": "prosthetics",
@@ -1445,34 +1251,6 @@
     {
       "slug": "quasi-direct-drive",
       "label": "Quasi-Direct Drive"
-    },
-    {
-      "slug": "quasi-direct-drive",
-      "label": "Quasi-Direct Drive"
-    },
-    {
-      "slug": "quasi-direct-drive",
-      "label": "Quasi-Direct Drive"
-    },
-    {
-      "slug": "quasi-direct-drive",
-      "label": "Quasi-Direct Drive"
-    },
-    {
-      "slug": "quasi-direct-drive",
-      "label": "Quasi-Direct Drive"
-    },
-    {
-      "slug": "quasi-direct-drive",
-      "label": "Quasi-Direct Drive"
-    },
-    {
-      "slug": "robot-design",
-      "label": "Robot Design"
-    },
-    {
-      "slug": "robot-design",
-      "label": "Robot Design"
     },
     {
       "slug": "robot-design",
@@ -1483,48 +1261,12 @@
       "label": "Sensor Housing"
     },
     {
-      "slug": "series-elastic-actuation",
-      "label": "Series Elastic Actuation"
-    },
-    {
-      "slug": "series-elastic-actuator",
-      "label": "Series Elastic Actuator"
-    },
-    {
-      "slug": "series-elastic-actuator",
-      "label": "Series Elastic Actuator"
-    },
-    {
-      "slug": "series-elastic-actuator",
-      "label": "Series Elastic Actuator"
-    },
-    {
-      "slug": "series-elastic-actuator",
-      "label": "Series Elastic Actuator"
-    },
-    {
       "slug": "series-elastic-actuator",
       "label": "Series Elastic Actuator"
     },
     {
       "slug": "shape-memory-alloy",
       "label": "Shape Memory Alloy"
-    },
-    {
-      "slug": "shape-memory-alloy",
-      "label": "Shape Memory Alloy"
-    },
-    {
-      "slug": "shape-memory-alloy",
-      "label": "Shape Memory Alloy"
-    },
-    {
-      "slug": "shape-memory-alloy",
-      "label": "Shape Memory Alloy"
-    },
-    {
-      "slug": "software-component",
-      "label": "Software Component"
     },
     {
       "slug": "software-component",
@@ -1547,36 +1289,8 @@
       "label": "Structural Frame"
     },
     {
-      "slug": "structural-frame",
-      "label": "Structural Frame"
-    },
-    {
       "slug": "surface-finishing",
       "label": "Surface Finishing"
-    },
-    {
-      "slug": "surgical-robotics",
-      "label": "Surgical Robotics"
-    },
-    {
-      "slug": "surgical-robotics",
-      "label": "Surgical Robotics"
-    },
-    {
-      "slug": "surgical-robotics",
-      "label": "Surgical Robotics"
-    },
-    {
-      "slug": "surgical-robotics",
-      "label": "Surgical Robotics"
-    },
-    {
-      "slug": "surgical-robotics",
-      "label": "Surgical Robotics"
-    },
-    {
-      "slug": "surgical-robotics",
-      "label": "Surgical Robotics"
     },
     {
       "slug": "surgical-robotics",
@@ -1603,10 +1317,6 @@
       "label": "Transmission"
     },
     {
-      "slug": "transmission",
-      "label": "Transmission"
-    },
-    {
       "slug": "tribology",
       "label": "Tribology"
     },
@@ -1623,32 +1333,12 @@
       "label": "Digital Twin"
     },
     {
-      "slug": "digital-twin",
-      "label": "Digital Twin"
-    },
-    {
-      "slug": "end-effector",
-      "label": "End-Effector"
-    },
-    {
-      "slug": "end-effector",
-      "label": "End-Effector"
-    },
-    {
       "slug": "end-effector",
       "label": "End-Effector"
     },
     {
       "slug": "force-control",
       "label": "Force Control"
-    },
-    {
-      "slug": "force-control",
-      "label": "Force Control"
-    },
-    {
-      "slug": "human-robot-interaction",
-      "label": "Human Robot Interaction"
     },
     {
       "slug": "human-robot-interaction",
@@ -1663,20 +1353,8 @@
       "label": "Impedance Control"
     },
     {
-      "slug": "impedance-control",
-      "label": "Impedance Control"
-    },
-    {
       "slug": "physical-layer",
       "label": "PhysicalLayer"
-    },
-    {
-      "slug": "predictive-maintenance",
-      "label": "Predictive Maintenance"
-    },
-    {
-      "slug": "predictive-maintenance",
-      "label": "Predictive Maintenance"
     },
     {
       "slug": "predictive-maintenance",
@@ -1695,20 +1373,8 @@
       "label": "Robot Kinematics"
     },
     {
-      "slug": "robot-kinematics",
-      "label": "Robot Kinematics"
-    },
-    {
-      "slug": "robot-kinematics",
-      "label": "Robot Kinematics"
-    },
-    {
       "slug": "robotics",
       "label": "RoboticsDomain"
-    },
-    {
-      "slug": "sensor",
-      "label": "Sensor"
     },
     {
       "slug": "sensor",
@@ -1737,5 +1403,77 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://humanoid.guide/humanoid-actuator-supplier-landscape/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Strain_wave_gearing"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://legacy.harmonicdrive.net/aboutus/musser/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://humanoid.guide/humanoid-robot-actuation-report/"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://groups.csail.mit.edu/lbr/hrg/1995/mattw-nelastic.pdf"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://dspace.mit.edu/entities/publication/8b15bcc8-c288-43aa-b923-69ce3c13b818"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://humanoid.guide/quasi-direct-drive-actuators-humanoid-robots/"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://preview.sist.si/sist-preview/38102/19bd8675eaa845478e827e04e1e6d893/ISO-281-2007.pdf"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/94537.html"
+    },
+    {
+      "id": "10",
+      "rel": "standard",
+      "resource": "https://preview.sist.si/sist-preview/22244/d058a9d8bacf41cd85def67ab70afc87/ISO-9283-1998.pdf"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://webstore.ansi.org/preview-pages/ISO/preview_ISO+10218-1-2025.pdf"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/pdf/2602.17822"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://humanoid.guide/wp-content/uploads/2026/08/Report-Actuation-Motor-Gear-preview.pdf"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.globenewswire.com/de/news-release/2026/11/03/3394436/28124/en/global-humanoid-robot-actuators-market-assessment-2026-2036-evaluates-actuator-content-per-robot-cost-down-strategies-component-supply-chains-sourcing-models-standards-patents-inve.html"
+    }
+  ]
 }

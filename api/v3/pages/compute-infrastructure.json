@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Compute Infrastructure in the artificial intelligence era denotes the integrated stack of accelerated silicon, high-bandwidth interconnect fabrics, multi-megawatt power and cooling plant, and orchestration software that hosts the training and inference of frontier neural-network models at ind...",
+  "definition": "Compute Infrastructure is the integrated physical and software stack that hosts large-scale computation, in the AI era comprising accelerators (GPUs and ASICs), high-bandwidth memory, low-latency interconnect and network fabrics, storage, power delivery, cooling and orchestration software. It differs from general-purpose IT infrastructure in being built for dense, parallel training and inference workloads, which raise rack power and cooling demands well above those of CPU-centric servers.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:infra-computing-and-cloud",
@@ -72,10 +72,6 @@
         "label": "Storage Systems"
       },
       {
-        "id": "urn:ngm:class:asic",
-        "label": "AI ASIC"
-      },
-      {
         "id": "urn:ngm:class:infiniband",
         "label": "InfiniBand"
       },
@@ -90,6 +86,18 @@
       {
         "id": "urn:ngm:class:datacentre-network",
         "label": "Datacentre Network"
+      },
+      {
+        "id": "urn:ngm:class:cooling-system",
+        "label": "Cooling System"
+      },
+      {
+        "id": "urn:ngm:class:high-bandwidth-interconnect",
+        "label": "High Bandwidth Interconnect"
+      },
+      {
+        "id": "urn:ngm:class:ai-hardware",
+        "label": "AI Hardware"
       }
     ],
     "requires": [
@@ -116,10 +124,6 @@
       {
         "id": "urn:ngm:class:skilled-operators",
         "label": "Skilled Operators"
-      },
-      {
-        "id": "urn:ngm:class:high-bandwidth-memory",
-        "label": "HBM Memory"
       },
       {
         "id": "urn:ngm:class:cowos-packaging",
@@ -238,7 +242,12 @@
         "label": "FP64-Optimised HPC"
       }
     ],
-    "bridgesTo": [],
+    "bridgesTo": [
+      {
+        "id": "urn:ngm:class:compute-governance",
+        "label": "Compute Governance"
+      }
+    ],
     "uses": [
       {
         "id": "urn:ngm:class:floating-point-arithmetic",
@@ -259,10 +268,6 @@
       {
         "id": "urn:ngm:class:fp8-arithmetic",
         "label": "FP8 Arithmetic"
-      },
-      {
-        "id": "urn:ngm:class:floating-point-arithmetic",
-        "label": "FP4 Arithmetic"
       },
       {
         "id": "urn:ngm:class:gpudirect",
@@ -356,12 +361,20 @@
         "label": "Hyperscaler"
       },
       {
-        "id": "urn:ngm:class:nuclear-energy",
-        "label": "Nuclear Power"
-      },
-      {
         "id": "urn:ngm:class:ai-supply-chain",
         "label": "AI Supply Chain"
+      },
+      {
+        "id": "urn:ngm:class:ai-data-center-infrastructure",
+        "label": "AI Data Center Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:compute-cluster",
+        "label": "Compute Cluster"
+      },
+      {
+        "id": "urn:ngm:class:gpu-cluster",
+        "label": "GPU Cluster"
       }
     ]
   },
@@ -409,8 +422,8 @@
         "label": "GPU Compute"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:quantum-computing",
@@ -473,16 +486,16 @@
         "label": "Distributed Collaboration"
       },
       {
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
+      },
+      {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
       },
       {
         "id": "urn:ngm:class:spatial-computing",
         "label": "Spatial Computing"
-      },
-      {
-        "id": "urn:ngm:class:cloud-computing",
-        "label": "Cloud Computing"
       }
     ],
     "dependsOn": [
@@ -545,6 +558,10 @@
     ],
     "uses": [
       {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      },
+      {
         "id": "urn:ngm:class:gpu",
         "label": "GPU"
       },
@@ -605,12 +622,12 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       },
       {
-        "id": "urn:ngm:class:iso-iec-27001",
-        "label": "ISO/IEC 27001"
+        "id": "urn:ngm:class:iso-27001",
+        "label": "ISO 27001"
       },
       {
         "id": "urn:ngm:class:tier-classification-standard",
@@ -653,8 +670,8 @@
         "label": "DevOps"
       },
       {
-        "id": "urn:ngm:class:microservices",
-        "label": "Microservices"
+        "id": "urn:ngm:class:infra-computing-and-cloud",
+        "label": "Computing and Cloud"
       }
     ]
   },
@@ -666,10 +683,6 @@
     {
       "slug": "ai-asic",
       "label": "AI ASIC"
-    },
-    {
-      "slug": "ai-factory",
-      "label": "AI Factory"
     },
     {
       "slug": "ai-factory",
@@ -938,10 +951,6 @@
     {
       "slug": "hbm3e",
       "label": "HBM3e"
-    },
-    {
-      "slug": "high-bandwidth-memory",
-      "label": "High-Bandwidth Memory"
     },
     {
       "slug": "high-bandwidth-memory",
@@ -1396,10 +1405,6 @@
       "label": "Cloud Computing"
     },
     {
-      "slug": "compute-infrastructure",
-      "label": "Compute Infrastructure"
-    },
-    {
       "slug": "computing-infrastructure",
       "label": "Computing Infrastructure"
     },
@@ -1454,8 +1459,8 @@
       "label": "AI Model"
     },
     {
-      "slug": "ai-risks",
-      "label": "AI Risks"
+      "slug": "ai-risk",
+      "label": "AI Risk"
     },
     {
       "slug": "ai-scrapers",
@@ -1478,16 +1483,16 @@
       "label": "Authoring Tool"
     },
     {
+      "slug": "benchmark-evaluation",
+      "label": "Benchmark Evaluation"
+    },
+    {
       "slug": "death-of-the-internet",
       "label": "Death of the Internet"
     },
     {
       "slug": "digital-workplace-platform",
       "label": "Digital Workplace Platform"
-    },
-    {
-      "slug": "evaluation-benchmarks-and-leaderboards",
-      "label": "Evaluation benchmarks and leaderboards"
     },
     {
       "slug": "game-engine",
@@ -1512,6 +1517,10 @@
     {
       "slug": "middleware",
       "label": "Middleware"
+    },
+    {
+      "slug": "model-scale",
+      "label": "Model Scale"
     },
     {
       "slug": "model-training",
@@ -1558,5 +1567,187 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "wikipedia-ai-infrastructure",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/AI_infrastructure"
+    },
+    {
+      "id": "nvidia-ai-infrastructure-glossary",
+      "rel": "reference",
+      "resource": "https://www.nvidia.com/en-au/glossary/ai-infrastructure/"
+    },
+    {
+      "id": "keysight-ai-data-center-infrastructure",
+      "rel": "reference",
+      "resource": "https://www.keysight.com/blogs/en/tech/educ/ai-data-center-infrastructure"
+    },
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1710.03740"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2001.08361"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2203.15556"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1909.08053"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1910.02054"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2304.11277"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.nvidia.com/en-gb/data-center/h100/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.nvidia.com/en-us/data-center/gb200-nvl72/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.nvidia.com/en-eu/data-center/gb300-nvl72/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://lenovopress.lenovo.com/lp2357.pdf"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.networkworld.com/article/3848394/nvidia-details-its-gpu-cpu-and-system-roadmap-for-the-next-three-years.html"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.datacenterdynamics.com/en/news/amd-launches-instinct-mi350-gpus-unveils-double-wide-helios-ai-rack-scale-system/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.cerebras.ai/press-release/cerebras-announces-third-generation-wafer-scale-engine"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://cloud.google.com/blog/products/compute/Ironwood-tpus-and-new-axion-based-vms-for-your-ai-workloads"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://docs.cloud.google.com/tpu/docs/tpu7x"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.aboutamazon.com/news/aws/aws-project-rainier-ai-trainium-chips-compute-cluster"
+    },
+    {
+      "id": "17",
+      "rel": "standard",
+      "resource": "https://ualinkconsortium.org/wp-content/uploads/2025/04/UALink-1.0-Specification-PR_FINAL.pdf"
+    },
+    {
+      "id": "18",
+      "rel": "standard",
+      "resource": "https://ultraethernet.org/wp-content/uploads/sites/20/2025/06/UE-Specification-6.11.25.pdf"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2309.06180"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2407.21783"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.iea.org/reports/energy-and-ai/energy-demand-from-ai"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://www.reuters.com/business/energy/constellation-ask-regulators-help-speeding-up-three-mile-island-nuclear-power-2026-03-31/"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://www.reuters.com/sustainability/climate-energy/shut-three-mile-island-nuclear-plant-may-restart-2027-owner-says-2025-06-25/"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://www.newsfromthestates.com/article/concern-persists-former-three-mile-island-nuclear-plant-progresses-toward-2027-restart"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://hyperscalerscapex.com/"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://llmpulse.ai/blog/stargate-data-centers/"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://www.bis.gov/press-release/department-commerce-announces-rescission-biden-era-artificial-intelligence-diffusion-rule-strengthens"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://www.akingump.com/en/insights/alerts/bis-issues-interim-final-rule-restricting-remote-access-to-advanced-semiconductors-adding-five-countries-to-advanced-computing-license-requirements-and-formally-rescinding-ai-diffusion-rule"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/ai-factories"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://www.eurohpc-ju.europa.eu/eurohpc-joint-undertaking-launches-ai-gigafactories-call-2026-07-30_en"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/publications/uk-compute-roadmap/uk-compute-roadmap"
+    },
+    {
+      "id": "32",
+      "rel": "reference",
+      "resource": "https://www.bristol.ac.uk/research/centres/bristol-supercomputing/articles/2025/isambard-ai-launches-july-2025.html"
+    },
+    {
+      "id": "33",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/publications/ai-opportunities-action-plan-one-year-on/ai-opportunities-action-plan-one-year-on"
+    }
+  ]
 }

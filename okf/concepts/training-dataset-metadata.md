@@ -20,7 +20,7 @@ requires:
   - urn:ngm:class:data-pipeline
 enables:
   - urn:ngm:class:model-transparency
-  - urn:ngm:class:ai-fairness
+  - urn:ngm:class:fairness
   - urn:ngm:class:model-evaluation-results
 partOf:
   - urn:ngm:class:ai-model-card

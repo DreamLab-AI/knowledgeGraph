@@ -26,15 +26,15 @@ contrastsWith:
   - urn:ngm:class:central-bank-digital-currency
   - urn:ngm:class:payment-hub
 bridgesTo:
-  - urn:ngm:class:distributed-ledger-technology
+  - urn:ngm:class:distributed-ledger
   - urn:ngm:class:blockchain
 uses:
   - urn:ngm:class:swift
   - urn:ngm:class:iso-20022
   - urn:ngm:class:real-time-gross-settlement
 standardizedBy:
-  - urn:ngm:class:financial-action-task-force
-  - urn:ngm:class:basel-committee
+  - urn:ngm:class:fatf
+  - urn:ngm:class:basel-committee-on-banking-supervision
 relatedTo:
   - urn:ngm:class:financial-inclusion
   - urn:ngm:class:de-risking

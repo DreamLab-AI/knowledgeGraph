@@ -21,7 +21,7 @@ enables:
   - urn:ngm:class:sovereign-debt-management
 dependsOn:
   - urn:ngm:class:bank-of-england
-  - urn:ngm:class:financial-conduct-authority
+  - urn:ngm:class:fca
 contrastsWith:
   - urn:ngm:class:european-central-bank
   - urn:ngm:class:us-treasury

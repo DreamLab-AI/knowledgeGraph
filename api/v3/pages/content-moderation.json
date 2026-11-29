@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Content Moderation is a systematic sociotechnical process for reviewing, classifying, filtering, and actioning user-generated and AI-generated media to enforce community standards, legal requirements, and platform policies, combining [[Machine Learning Models]], [[Natural Language Processing]], computer vision classifiers, and [[Human Moderators]] in hybrid pipelines that balance [[Harmful Content Prevention]] with [[Regulatory Compliance]] and freedom of expression, operating at scale under obligations imposed by frameworks including the [[EU AI Act]], the EU Digital Services Act, and the UK Online Safety Act.",
+  "definition": "Content moderation is the set of policies, tools and human processes by which online services decide what user-generated and AI-generated material may stay visible, and act on what may not. It combines user reports, hash matching, machine-learning classifiers and human reviewers, and is increasingly shaped by statute, notably the EU Digital Services Act, the UK Online Safety Act 2023 and the transparency rules of the EU AI Act.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-governance-and-ethics",
@@ -86,8 +86,8 @@
         "label": "Content Analysis Tools"
       },
       {
-        "id": "urn:ngm:class:machine-learning-discipline-models",
-        "label": "Machine Learning Models"
+        "id": "urn:ngm:class:machine-learning-discipline-model",
+        "label": "Machine Learning Model"
       },
       {
         "id": "urn:ngm:class:reviewer-training-program",
@@ -134,8 +134,8 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:machine-learning-discipline-models",
-        "label": "Machine Learning Models"
+        "id": "urn:ngm:class:machine-learning-discipline-model",
+        "label": "Machine Learning Model"
       },
       {
         "id": "urn:ngm:class:human-moderators",
@@ -154,8 +154,8 @@
         "label": "Reinforcement Learning from Human Feedback"
       },
       {
-        "id": "urn:ngm:class:bias-in-ai",
-        "label": "Bias in AI"
+        "id": "urn:ngm:class:bias",
+        "label": "Bias"
       }
     ],
     "implements": [
@@ -218,8 +218,8 @@
         "label": "Watermarking"
       },
       {
-        "id": "urn:ngm:class:bias-in-ai",
-        "label": "Bias in AI"
+        "id": "urn:ngm:class:bias",
+        "label": "Bias"
       },
       {
         "id": "urn:ngm:class:large-language-model",
@@ -286,8 +286,8 @@
         "label": "AI Ethics"
       },
       {
-        "id": "urn:ngm:class:bias-in-ai",
-        "label": "Bias in AI"
+        "id": "urn:ngm:class:bias",
+        "label": "Bias"
       },
       {
         "id": "urn:ngm:class:explainable-ai",
@@ -296,10 +296,6 @@
       {
         "id": "urn:ngm:class:synthetic-media",
         "label": "Synthetic Media"
-      },
-      {
-        "id": "urn:ngm:class:ai-safety",
-        "label": "AI Safety"
       },
       {
         "id": "urn:ngm:class:eu-ai-act",
@@ -380,10 +376,6 @@
         "label": "AI Ethics"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
-      },
-      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
       },
@@ -402,6 +394,10 @@
       {
         "id": "urn:ngm:class:algorithmic-accountability",
         "label": "Algorithmic Accountability"
+      },
+      {
+        "id": "urn:ngm:class:algorithmic-bias",
+        "label": "Algorithmic Bias"
       }
     ],
     "requires": [
@@ -600,6 +596,10 @@
       {
         "id": "urn:ngm:class:sparse-autoencoders",
         "label": "Sparse Autoencoder"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -686,8 +686,8 @@
         "label": "AI Governance Framework"
       },
       {
-        "id": "urn:ngm:class:ai-transparency-framework",
-        "label": "Ai Transparency Framework"
+        "id": "urn:ngm:class:transparency",
+        "label": "Transparency"
       },
       {
         "id": "urn:ngm:class:ai-regulation",
@@ -853,8 +853,8 @@
       "label": "Reinforcement Learning from Human Feedback"
     },
     {
-      "slug": "bias-in-ai",
-      "label": "Bias in AI"
+      "slug": "bias",
+      "label": "Bias"
     },
     {
       "slug": "deep-learning",
@@ -895,8 +895,12 @@
       "label": "Autonomous Agent"
     },
     {
-      "slug": "bias-in-ai",
-      "label": "Bias in AI"
+      "slug": "bias",
+      "label": "Bias"
+    },
+    {
+      "slug": "civitai-workflow-sharing",
+      "label": "Civitai Workflow Sharing"
     },
     {
       "slug": "community-standards",
@@ -931,8 +935,24 @@
       "label": "Metaverse Safety Protocol"
     },
     {
+      "slug": "multi-label-classification",
+      "label": "Multi-Label Classification"
+    },
+    {
+      "slug": "online-safety",
+      "label": "Online Safety"
+    },
+    {
       "slug": "proprietary-image-generation",
       "label": "Proprietary Image Generation"
+    },
+    {
+      "slug": "response-generation",
+      "label": "Response Generation"
+    },
+    {
+      "slug": "spam-filtering",
+      "label": "Spam Filtering"
     },
     {
       "slug": "toxicity-detection",
@@ -947,5 +967,232 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.microsoft.com/en-us/photodna"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.mdpi.com/2624-800X/5/4/92"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/publications/updates-to-the-illegal-content-and-protection-of-children-codes-of-practice/updates-to-the-illegal-content-and-protection-of-children-codes-of-practice-explanatory-memorandum"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2503.01623"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2208.03274"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2309.14517v2"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2312.06674"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://openai.com/index/introducing-gpt-oss-safeguard/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://vdf.ai/blog/open-weight-guard-models-on-premises-ai/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://yalebooks.yale.edu/book/9780300261479/behind-the-screen/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://news.microsoft.com/on-the-issues/2018/09/12/how-photodna-for-video-is-being-used-to-fight-online-child-exploitation/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1810.04805"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2012.10289"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2203.09509"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.perspectiveapi.com/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.reuters.com/technology/meta-ends-third-party-fact-checking-program-adopts-x-like-community-notes-model-2025-01-07/"
+    },
+    {
+      "id": "17",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2022/2065/oj"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/news/digital-services-act-commission-launches-transparency-database"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/news/harmonised-transparency-reporting-rules-under-digital-services-act-now-effect"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/news/harmonised-transparency-reports-under-dsa-bring-enhanced-clarity-content-moderation-practices"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2404.02894v1"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/news/commission-fines-x-eu120-million-under-digital-services-act"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/news/commission-investigates-grok-and-xs-recommender-systems-under-digital-services-act"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/news/commission-accepts-xs-corrective-measures-terminate-breaches-dsa"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/collections/online-safety-act"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://www.ofcom.org.uk/online-safety/illegal-and-harmful-content/important-dates-for-online-safety-compliance"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://www.ofcom.org.uk/online-safety/illegal-and-harmful-content/enforcing-the-online-safety-act-ofcom-opens-9-new-investigations"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://www.ofcom.org.uk/online-safety/illegal-and-harmful-content/ofcom-issues-update-on-online-safety-act-investigations"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://www.ofcom.org.uk/online-safety/illegal-and-harmful-content/online-safety-industry-bulletins/online-safety-industry-bulletin-march-2026"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://www.ofcom.org.uk/cy/online-safety/illegal-and-harmful-content/online-safety-industry-bulletins/online-safety-industry-bulletin-june-2026?language=cy"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://www.ofcom.org.uk/online-safety/illegal-and-harmful-content/ofcom-launches-investigation-into-x-over-grok-sexualised-imagery"
+    },
+    {
+      "id": "32",
+      "rel": "reference",
+      "resource": "https://www.ofcom.org.uk/online-safety/illegal-and-harmful-content/investigation-into-x-and-scope-of-the-online-safety-act"
+    },
+    {
+      "id": "33",
+      "rel": "reference",
+      "resource": "https://edition.cnn.com/2026/02/16/business/uk-ai-chatbots-online-safety-act-intl"
+    },
+    {
+      "id": "34",
+      "rel": "reference",
+      "resource": "https://questions-statements.parliament.uk/written-questions/detail/2026-04-10/124967/"
+    },
+    {
+      "id": "35",
+      "rel": "reference",
+      "resource": "https://www.ofcom.org.uk/online-safety/illegal-and-harmful-content/ofcom-update-monitoring-xs-response-to-hate-and-terror-content-and-grok-investigation-latest"
+    },
+    {
+      "id": "36",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act"
+    },
+    {
+      "id": "37",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/code-practice-transparency-ai-generated-content"
+    },
+    {
+      "id": "38",
+      "rel": "standard",
+      "resource": "https://spec.c2pa.org/specifications/specifications/2.4/specs/C2PA_Specification.html"
+    },
+    {
+      "id": "39",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/90726.html"
+    },
+    {
+      "id": "40",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2503.01623"
+    },
+    {
+      "id": "41",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2605.28830v1"
+    },
+    {
+      "id": "42",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2412.06056v1"
+    },
+    {
+      "id": "43",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2604.25580v1"
+    },
+    {
+      "id": "44",
+      "rel": "reference",
+      "resource": "https://apnews.com/article/kenya-facebook-content-moderation-lawsuit-8215445b191fce9df4ebe35183d8b322"
+    },
+    {
+      "id": "45",
+      "rel": "reference",
+      "resource": "https://www.cambridge.org/core/journals/international-journal-of-law-in-context/article/resisting-meta-content-moderation-diffraction-and-the-constitutive-power-of-kenyan-law-within-the-global-south/A19D6B252FC638918024C5BDA63666B0"
+    }
+  ]
 }

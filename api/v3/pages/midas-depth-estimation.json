@@ -1,0 +1,662 @@
+{
+  "id": "urn:visionflow:page:87ec852dc4c47d935f77e28b37d9b9fcc5fb437cf38d0e4e8cc1b6f6c86c1758",
+  "title": "MiDaS Depth Estimation",
+  "slug": "midas-depth-estimation",
+  "public": true,
+  "classIri": "urn:ngm:class:midas-depth-estimation",
+  "domain": "artificial-intelligence",
+  "provenance": {
+    "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
+    "label": "jjohare",
+    "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
+    "via": "agent:fill-mesh/1.0"
+  },
+  "certification": {
+    "state": "pending",
+    "keys": []
+  },
+  "definition": "MiDaS is a family of open neural networks, developed at Intel Labs, that predict a relative inverse-depth map from a single RGB photograph. Its distinguishing feature is training on a mixture of many datasets with incompatible depth annotations, using a scale-and-shift-invariant objective, so that it generalises to unseen scenes without fine-tuning. It became a widely used depth preprocessor for image-generation tools such as ControlNet.",
+  "subClassOf": [
+    {
+      "id": "urn:ngm:class:monocular-depth-estimation",
+      "label": "Monocular Depth Estimation"
+    }
+  ],
+  "entityType": "Class",
+  "qualityScore": 0.0,
+  "maturity": "emerging",
+  "relationships": {
+    "hasPart": [],
+    "requires": [],
+    "enables": [],
+    "dependsOn": [],
+    "implements": [],
+    "contrastsWith": [],
+    "bridgesTo": [],
+    "uses": [],
+    "supports": [],
+    "standardizedBy": [],
+    "partOf": [],
+    "relatedTo": []
+  },
+  "inferredSuperClasses": [
+    {
+      "id": "urn:ngm:class:depth-estimation",
+      "label": "Depth Estimation",
+      "slug": "depth-estimation"
+    },
+    {
+      "id": "urn:ngm:class:3-d-perception",
+      "label": "3D Perception",
+      "slug": "3-d-perception"
+    },
+    {
+      "id": "urn:ngm:class:ai-technique",
+      "label": "AI Technique",
+      "slug": "ai-technique"
+    },
+    {
+      "id": "urn:ngm:class:computer-vision",
+      "label": "Computer Vision",
+      "slug": "computer-vision"
+    },
+    {
+      "id": "urn:ngm:class:dense-prediction",
+      "label": "Dense Prediction",
+      "slug": "dense-prediction"
+    },
+    {
+      "id": "urn:ngm:class:geometric-vision",
+      "label": "Geometric Vision",
+      "slug": "geometric-vision"
+    },
+    {
+      "id": "urn:ngm:class:scene-understanding",
+      "label": "Scene Understanding",
+      "slug": "scene-understanding"
+    },
+    {
+      "id": "urn:ngm:class:ai-research-area",
+      "label": "AI Research Area",
+      "slug": "ai-research-area"
+    },
+    {
+      "id": "urn:ngm:class:artificial-intelligence",
+      "label": "Artificial Intelligence",
+      "slug": "artificial-intelligence"
+    },
+    {
+      "id": "urn:ngm:class:perception-system",
+      "label": "Perception System",
+      "slug": "perception-system"
+    }
+  ],
+  "inheritedRelations": {
+    "hasPart": [
+      {
+        "id": "urn:ngm:class:camera-extrinsics",
+        "label": "Camera Extrinsics"
+      },
+      {
+        "id": "urn:ngm:class:camera-intrinsics",
+        "label": "Camera Intrinsics"
+      },
+      {
+        "id": "urn:ngm:class:cost-volume",
+        "label": "Cost Volume"
+      },
+      {
+        "id": "urn:ngm:class:depth-map",
+        "label": "Depth Map"
+      },
+      {
+        "id": "urn:ngm:class:disparity-map",
+        "label": "Disparity Map"
+      },
+      {
+        "id": "urn:ngm:class:epipolar-geometry",
+        "label": "Epipolar Geometry"
+      },
+      {
+        "id": "urn:ngm:class:loss-function",
+        "label": "Photometric Loss"
+      },
+      {
+        "id": "urn:ngm:class:point-cloud",
+        "label": "Point Cloud"
+      }
+    ],
+    "requires": [
+      {
+        "id": "urn:ngm:class:convolutional-neural-network",
+        "label": "Convolutional Neural Network"
+      },
+      {
+        "id": "urn:ngm:class:camera-calibration",
+        "label": "Camera Calibration"
+      },
+      {
+        "id": "urn:ngm:class:feature-matching",
+        "label": "Feature Matching"
+      },
+      {
+        "id": "urn:ngm:class:image-pair",
+        "label": "Image Pair"
+      },
+      {
+        "id": "urn:ngm:class:loss-function",
+        "label": "Loss Function"
+      },
+      {
+        "id": "urn:ngm:class:optimisation",
+        "label": "Optimization"
+      },
+      {
+        "id": "urn:ngm:class:training-data",
+        "label": "Training Data"
+      },
+      {
+        "id": "urn:ngm:class:feature-extraction",
+        "label": "Feature Extraction"
+      }
+    ],
+    "enables": [
+      {
+        "id": "urn:ngm:class:scene-understanding",
+        "label": "Scene Understanding"
+      },
+      {
+        "id": "urn:ngm:class:3-d-reconstruction",
+        "label": "3D Reconstruction"
+      },
+      {
+        "id": "urn:ngm:class:ar-occlusion",
+        "label": "AR Occlusion"
+      },
+      {
+        "id": "urn:ngm:class:bokeh-rendering",
+        "label": "Bokeh Rendering"
+      },
+      {
+        "id": "urn:ngm:class:free-space-estimation",
+        "label": "Free-Space Estimation"
+      },
+      {
+        "id": "urn:ngm:class:grasp-planning",
+        "label": "Grasp Planning"
+      },
+      {
+        "id": "urn:ngm:class:novel-view-synthesis",
+        "label": "Novel View Synthesis"
+      },
+      {
+        "id": "urn:ngm:class:obstacle-avoidance",
+        "label": "Obstacle Avoidance"
+      }
+    ],
+    "dependsOn": [
+      {
+        "id": "urn:ngm:class:bundle-adjustment",
+        "label": "Bundle Adjustment"
+      },
+      {
+        "id": "urn:ngm:class:convolutional-neural-network",
+        "label": "Convolutional Neural Networks"
+      },
+      {
+        "id": "urn:ngm:class:diffusion-model",
+        "label": "Diffusion Model"
+      },
+      {
+        "id": "urn:ngm:class:epipolar-geometry",
+        "label": "Epipolar Geometry"
+      },
+      {
+        "id": "urn:ngm:class:photometric-consistency",
+        "label": "Photometric Consistency"
+      },
+      {
+        "id": "urn:ngm:class:vision-transformer",
+        "label": "Vision Transformer"
+      },
+      {
+        "id": "urn:ngm:class:deep-learning",
+        "label": "Deep Learning"
+      },
+      {
+        "id": "urn:ngm:class:neural-network",
+        "label": "Neural Networks"
+      }
+    ],
+    "implements": [
+      {
+        "id": "urn:ngm:class:block-matching",
+        "label": "Block Matching"
+      },
+      {
+        "id": "urn:ngm:class:depth-anything",
+        "label": "Depth Anything"
+      },
+      {
+        "id": "urn:ngm:class:dpt",
+        "label": "DPT"
+      },
+      {
+        "id": "urn:ngm:class:marigold",
+        "label": "Marigold"
+      },
+      {
+        "id": "urn:ngm:class:monodepth",
+        "label": "MonoDepth"
+      },
+      {
+        "id": "urn:ngm:class:multi-view-stereo",
+        "label": "Multi-View Stereo"
+      },
+      {
+        "id": "urn:ngm:class:psmnet",
+        "label": "PSMNet"
+      },
+      {
+        "id": "urn:ngm:class:semi-global-matching",
+        "label": "Semi-Global Matching"
+      }
+    ],
+    "contrastsWith": [
+      {
+        "id": "urn:ngm:class:lidar",
+        "label": "LiDAR"
+      },
+      {
+        "id": "urn:ngm:class:stereo-vision",
+        "label": "Stereo Vision"
+      },
+      {
+        "id": "urn:ngm:class:3-d-reconstruction",
+        "label": "3D Reconstruction"
+      },
+      {
+        "id": "urn:ngm:class:optical-flow",
+        "label": "Optical Flow"
+      },
+      {
+        "id": "urn:ngm:class:pose-estimation",
+        "label": "Pose Estimation"
+      },
+      {
+        "id": "urn:ngm:class:semantic-segmentation",
+        "label": "Semantic Segmentation"
+      },
+      {
+        "id": "urn:ngm:class:surface-normal-estimation",
+        "label": "Surface Normal Estimation"
+      },
+      {
+        "id": "urn:ngm:class:object-recognition",
+        "label": "Object Recognition"
+      }
+    ],
+    "bridgesTo": [
+      {
+        "id": "urn:ngm:class:augmented-reality",
+        "label": "Augmented Reality"
+      },
+      {
+        "id": "urn:ngm:class:robotics-perception",
+        "label": "Robotics Perception"
+      },
+      {
+        "id": "urn:ngm:class:artificial-intelligence",
+        "label": "Artificial Intelligence"
+      },
+      {
+        "id": "urn:ngm:class:change-detection",
+        "label": "Change Detection"
+      },
+      {
+        "id": "urn:ngm:class:digital-twin",
+        "label": "Digital Twin"
+      },
+      {
+        "id": "urn:ngm:class:iot-sensor",
+        "label": "IoT Sensors"
+      },
+      {
+        "id": "urn:ngm:class:optical-spacecraft-navigation",
+        "label": "Optical Spacecraft Navigation"
+      },
+      {
+        "id": "urn:ngm:class:robotics",
+        "label": "Robotics"
+      }
+    ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:convolutional-neural-network",
+        "label": "Convolutional Neural Network"
+      },
+      {
+        "id": "urn:ngm:class:self-supervised-learning",
+        "label": "Self-Supervised Learning"
+      },
+      {
+        "id": "urn:ngm:class:kinect",
+        "label": "Kinect"
+      },
+      {
+        "id": "urn:ngm:class:lidar",
+        "label": "Lidar"
+      },
+      {
+        "id": "urn:ngm:class:realsense",
+        "label": "RealSense"
+      },
+      {
+        "id": "urn:ngm:class:rgb-d-camera",
+        "label": "RGB-D Camera"
+      },
+      {
+        "id": "urn:ngm:class:stereo-camera",
+        "label": "Stereo Camera"
+      },
+      {
+        "id": "urn:ngm:class:structured-light",
+        "label": "Structured Light"
+      }
+    ],
+    "supports": [
+      {
+        "id": "urn:ngm:class:augmented-reality",
+        "label": "Augmented Reality"
+      },
+      {
+        "id": "urn:ngm:class:scene-understanding",
+        "label": "Scene Understanding"
+      },
+      {
+        "id": "urn:ngm:class:arcore",
+        "label": "ARCore"
+      },
+      {
+        "id": "urn:ngm:class:arkit",
+        "label": "ARKit"
+      },
+      {
+        "id": "urn:ngm:class:autonomous-driving",
+        "label": "Autonomous Driving"
+      },
+      {
+        "id": "urn:ngm:class:digital-twin",
+        "label": "Digital Twin"
+      },
+      {
+        "id": "urn:ngm:class:manipulation",
+        "label": "Manipulation"
+      },
+      {
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
+      }
+    ],
+    "standardizedBy": [
+      {
+        "id": "urn:ngm:class:da-2k",
+        "label": "DA-2K"
+      },
+      {
+        "id": "urn:ngm:class:eth3d",
+        "label": "ETH3D"
+      },
+      {
+        "id": "urn:ngm:class:kitti-benchmark",
+        "label": "KITTI Benchmark"
+      },
+      {
+        "id": "urn:ngm:class:nyu-depth-v2",
+        "label": "NYU Depth v2"
+      },
+      {
+        "id": "urn:ngm:class:scannet",
+        "label": "ScanNet"
+      },
+      {
+        "id": "urn:ngm:class:sintel",
+        "label": "Sintel"
+      },
+      {
+        "id": "urn:ngm:class:stereo-vision",
+        "label": "Middlebury Stereo"
+      },
+      {
+        "id": "urn:ngm:class:iso-21448",
+        "label": "ISO 21448"
+      }
+    ],
+    "partOf": [
+      {
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
+      },
+      {
+        "id": "urn:ngm:class:depth-estimation",
+        "label": "Depth Estimation"
+      },
+      {
+        "id": "urn:ngm:class:autonomous-system",
+        "label": "Autonomous Systems"
+      },
+      {
+        "id": "urn:ngm:class:perception-system",
+        "label": "Perception System"
+      },
+      {
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
+      },
+      {
+        "id": "urn:ngm:class:intelligent-virtual-entity",
+        "label": "Intelligent Virtual Entity"
+      },
+      {
+        "id": "urn:ngm:class:robotics-systems",
+        "label": "Robotics Systems"
+      }
+    ],
+    "relatedTo": [
+      {
+        "id": "urn:ngm:class:depth-sensing",
+        "label": "Depth Sensing"
+      },
+      {
+        "id": "urn:ngm:class:point-cloud",
+        "label": "Point Cloud"
+      },
+      {
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
+      },
+      {
+        "id": "urn:ngm:class:structure-from-motion",
+        "label": "Structure From Motion"
+      },
+      {
+        "id": "urn:ngm:class:3-d-gaussian-splatting",
+        "label": "3D Gaussian Splatting"
+      },
+      {
+        "id": "urn:ngm:class:depth-completion",
+        "label": "Depth Completion"
+      },
+      {
+        "id": "urn:ngm:class:neural-radiance-field",
+        "label": "Neural Radiance Field"
+      },
+      {
+        "id": "urn:ngm:class:object-detection",
+        "label": "Monocular 3D Object Detection"
+      }
+    ]
+  },
+  "wikilinks": [
+    {
+      "slug": "monocular-depth-estimation",
+      "label": "Monocular Depth Estimation"
+    },
+    {
+      "slug": "depth-map",
+      "label": "Depth Map"
+    },
+    {
+      "slug": "stereo-vision",
+      "label": "Stereo Vision"
+    },
+    {
+      "slug": "encoder-decoder",
+      "label": "Encoder-Decoder"
+    },
+    {
+      "slug": "convolutional-neural-network",
+      "label": "Convolutional Neural Network"
+    },
+    {
+      "slug": "loss-function",
+      "label": "Loss Function"
+    },
+    {
+      "slug": "vision-transformer",
+      "label": "Vision Transformer"
+    },
+    {
+      "slug": "hugging-face",
+      "label": "Hugging Face"
+    },
+    {
+      "slug": "image-generation",
+      "label": "Image Generation"
+    },
+    {
+      "slug": "controlnet",
+      "label": "ControlNet"
+    },
+    {
+      "slug": "openpose",
+      "label": "OpenPose"
+    },
+    {
+      "slug": "stable-diffusion",
+      "label": "Stable Diffusion"
+    },
+    {
+      "slug": "controlnet-conditioning",
+      "label": "ControlNet Conditioning"
+    },
+    {
+      "slug": "controlnet-and-similar-spatial-conditioning-systems",
+      "label": "ControlNet and Similar Spatial Conditioning Systems"
+    },
+    {
+      "slug": "automatic1111",
+      "label": "Automatic1111"
+    },
+    {
+      "slug": "comfyui-workflows",
+      "label": "ComfyUI Workflows"
+    },
+    {
+      "slug": "3d-reconstruction",
+      "label": "3D Reconstruction"
+    },
+    {
+      "slug": "augmented-reality",
+      "label": "Augmented Reality"
+    },
+    {
+      "slug": "depth-camera",
+      "label": "Depth Camera"
+    },
+    {
+      "slug": "embedded-system",
+      "label": "Embedded System"
+    },
+    {
+      "slug": "pytorch",
+      "label": "PyTorch"
+    },
+    {
+      "slug": "knowledge-distillation",
+      "label": "Knowledge Distillation"
+    },
+    {
+      "slug": "foundation-model",
+      "label": "Foundation Model"
+    }
+  ],
+  "backlinks": [
+    {
+      "slug": "control-net-conditioning",
+      "label": "ControlNet Conditioning"
+    }
+  ],
+  "reviewBinding": {
+    "current": 0,
+    "stale": 0,
+    "unbound": 0
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://pytorch.org/hub/intelisl_midas_v2/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1907.01341"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://github.com/isl-org/MiDaS"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://huggingface.co/docs/transformers/en/model_doc/dpt"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://huggingface.co/Intel/dpt-hybrid-midas"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://github.com/isl-org/MiDaS/releases/tag/v3_1"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2307.14460"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2401.10891"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2406.09414"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2511.10647"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://github.com/lllyasviel/controlnet"
+    }
+  ]
+}

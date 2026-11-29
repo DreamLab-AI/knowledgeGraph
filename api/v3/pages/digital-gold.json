@@ -336,20 +336,20 @@
         "label": "Tokenised Deposit"
       },
       {
-        "id": "urn:ngm:class:traditional-security",
-        "label": "Traditional Security"
+        "id": "urn:ngm:class:traditional-securities",
+        "label": "Traditional Securities"
       },
       {
         "id": "urn:ngm:class:physical-asset",
         "label": "Physical Asset"
       },
       {
-        "id": "urn:ngm:class:symbolic-ai",
-        "label": "Symbolic AI"
+        "id": "urn:ngm:class:centralised-database",
+        "label": "Centralised Database"
       },
       {
-        "id": "urn:ngm:class:centralised-workflow",
-        "label": "Centralised Workflow"
+        "id": "urn:ngm:class:traditional-financial-system",
+        "label": "Traditional Financial System"
       }
     ],
     "bridgesTo": [
@@ -370,20 +370,20 @@
         "label": "Network Infrastructure"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:ai-energy-optimisation",
         "label": "AI Energy Optimisation"
       },
       {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
+        "id": "urn:ngm:class:digital-identity",
+        "label": "Digital Identity"
       },
       {
-        "id": "urn:ngm:class:telecollaboration",
-        "label": "Telecollaboration"
+        "id": "urn:ngm:class:digital-twin",
+        "label": "Digital Twin"
       }
     ],
     "uses": [
@@ -434,8 +434,8 @@
         "label": "Neural Network Text Tokenisation"
       },
       {
-        "id": "urn:ngm:class:non-fungible-token",
-        "label": "Non-Fungible Token"
+        "id": "urn:ngm:class:nft",
+        "label": "NFT"
       },
       {
         "id": "urn:ngm:class:smart-contract",
@@ -446,12 +446,12 @@
         "label": "Stablecoin"
       },
       {
-        "id": "urn:ngm:class:web3",
-        "label": "Web3"
+        "id": "urn:ngm:class:tokenization",
+        "label": "Tokenization"
       },
       {
-        "id": "urn:ngm:class:model-compression",
-        "label": "Model Compression"
+        "id": "urn:ngm:class:web3",
+        "label": "Web3"
       }
     ],
     "standardizedBy": [
@@ -480,8 +480,8 @@
         "label": "ISO 24165 Digital Token Identifier"
       },
       {
-        "id": "urn:ngm:class:mi-ca-regulation",
-        "label": "MiCA Regulation"
+        "id": "urn:ngm:class:mi-ca",
+        "label": "MiCA"
       },
       {
         "id": "urn:ngm:class:erc-20",
@@ -512,6 +512,10 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:bitcoin",
+        "label": "Bitcoin"
+      },
+      {
         "id": "urn:ngm:class:bitcoin-proof-of-work-protocol",
         "label": "Bitcoin Proof-of-Work Protocol"
       },
@@ -520,28 +524,24 @@
         "label": "Centralised Exchange"
       },
       {
+        "id": "urn:ngm:class:crypto-regulation",
+        "label": "Crypto Regulation"
+      },
+      {
+        "id": "urn:ngm:class:cryptocurrency-mining",
+        "label": "Cryptocurrency Mining"
+      },
+      {
+        "id": "urn:ngm:class:cryptocurrency-wallet",
+        "label": "Cryptocurrency Wallet"
+      },
+      {
         "id": "urn:ngm:class:decentralised-exchange",
         "label": "Decentralised Exchange"
       },
       {
-        "id": "urn:ngm:class:ethereum",
-        "label": "Ethereum"
-      },
-      {
-        "id": "urn:ngm:class:micro-strategy",
-        "label": "MicroStrategy"
-      },
-      {
-        "id": "urn:ngm:class:neural-network-text-tokenisation",
-        "label": "Neural Network Text Tokenisation"
-      },
-      {
-        "id": "urn:ngm:class:real-world-asset",
-        "label": "Real-World Asset"
-      },
-      {
-        "id": "urn:ngm:class:smart-contract",
-        "label": "Smart Contract"
+        "id": "urn:ngm:class:digital-currency",
+        "label": "Digital Currency"
       }
     ]
   },

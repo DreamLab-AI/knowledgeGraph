@@ -112,7 +112,7 @@
         "label": "Groupware"
       },
       {
-        "id": "urn:ngm:class:conflict-free-replicated-data-type",
+        "id": "urn:ngm:class:crdt",
         "label": "Conflict-Free Replicated Data Type"
       },
       {
@@ -131,10 +131,6 @@
       }
     ],
     "standardizedBy": [
-      {
-        "id": "urn:ngm:class:ieee",
-        "label": "IEEE (Institute of Electrical and Electronics Engineers)"
-      },
       {
         "id": "urn:ngm:class:ieee",
         "label": "IEEE (Institute of Electrical and Electronics Engineers)"
@@ -254,8 +250,8 @@
         "label": "AI-Assisted Collaboration"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:spatial-computing",
@@ -345,6 +341,10 @@
       "label": "Cryptography"
     },
     {
+      "slug": "dao-governance-for-telecollaboration",
+      "label": "DAO Governance for Telecollaboration"
+    },
+    {
       "slug": "machine-learning",
       "label": "Machine Learning"
     },
@@ -355,10 +355,6 @@
     {
       "slug": "tele-005-common-ground-theory",
       "label": "TELE-005-common-ground-theory"
-    },
-    {
-      "slug": "tele-252-dao-governance-telecollaboration",
-      "label": "TELE-252-dao-governance-telecollaboration"
     },
     {
       "slug": "telecollaboration-and-telepresence",

@@ -3,13 +3,13 @@ okf_version: "0.2"
 type: Class
 title: Deep Research
 resource: urn:ngm:class:deep-research
-domain: ai
-description: Deep research is an agentic AI capability in which a language model autonomously plans and executes multi-step investigations, browsing the web, reading sources, and synthesising a cited report on a topic. The agent decomposes a query into sub-questions, iteratively gathers evidence across many pages, and reconciles findings rather than answering from parametric memory alone. It trades latency for
+domain: artificial-intelligence
+description: Deep research is an agentic capability in which a [[Large Language Model]] plans and carries out a multi-step investigation on its own, issuing searches, reading web pages and documents, reconciling what it finds, and writing a cited report. It differs from single-shot retrieval-augmented answering in that the retrieval strategy, scope and structure of the output are decided by the agent during th
 maturity: emerging
 quality: 0.72
 is-a:
   - urn:ngm:class:ai-application
-  - urn:ngm:class:agents
+  - urn:ngm:class:agent
   - urn:ngm:class:agentic-workflow
 hasPart:
   - urn:ngm:class:research-plan
@@ -79,7 +79,6 @@ standardizedBy:
   - urn:ngm:class:gaia-benchmark
   - urn:ngm:class:researchrubrics-benchmark
 relatedTo:
-  - urn:ngm:class:agents
   - urn:ngm:class:computer-use-and-browser-agents
   - urn:ngm:class:multi-agent-orchestration
   - urn:ngm:class:agentic-ai
@@ -90,9 +89,9 @@ relatedTo:
   - urn:ngm:class:multi-agent-system
   - urn:ngm:class:tool-augmented-llm
   - urn:ngm:class:cognitive-architecture
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T01:15:00Z"}
 ---
 
 # Deep Research
 
-Deep research is an agentic AI capability in which a language model autonomously plans and executes multi-step investigations, browsing the web, reading sources, and synthesising a cited report on a topic. The agent decomposes a query into sub-questions, iteratively gathers evidence across many pages, and reconciles findings rather than answering from parametric memory alone. It trades latency for depth, breadth of sources, and verifiable citations.
+Deep research is an agentic capability in which a [[Large Language Model]] plans and carries out a multi-step investigation on its own, issuing searches, reading web pages and documents, reconciling what it finds, and writing a cited report. It differs from single-shot retrieval-augmented answering in that the retrieval strategy, scope and structure of the output are decided by the agent during the run, trading minutes of latency for breadth, depth and traceable sources.

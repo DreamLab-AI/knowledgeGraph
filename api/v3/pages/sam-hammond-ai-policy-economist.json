@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Sam Hammond is a senior economist and policy analyst specialising in the intersection of transformative technology and governance, known for work at the Foundation for American Innovation. His analysis explores AI-driven economic disruption, techno-feudalism, the co-evolution of state institutions with autonomous systems, and the geopolitical implications of superintelligence, offering a libertarian-leaning but empirically grounded perspective on long-horizon AI futures.",
+  "definition": "Samuel Hammond is a Canadian-born, Washington-based economist and technology-policy writer, currently Chief Economist and Director of Super Intelligence Policy at the Foundation for American Innovation. He publishes the Second Best newsletter and is best known for the \"AI and Leviathan\" essay series, which uses institutional economics to argue that advanced AI will force a choice between centralised state power, private fragmentation (\"techno-feudalism\") and a managed co-evolution of state and society.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-governance-and-ethics",
@@ -85,10 +85,6 @@
         "label": "AI Ethics"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
-      },
-      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
       },
@@ -107,6 +103,10 @@
       {
         "id": "urn:ngm:class:algorithmic-accountability",
         "label": "Algorithmic Accountability"
+      },
+      {
+        "id": "urn:ngm:class:algorithmic-bias",
+        "label": "Algorithmic Bias"
       }
     ],
     "requires": [
@@ -173,8 +173,8 @@
         "label": "AI Governance Framework"
       },
       {
-        "id": "urn:ngm:class:ai-transparency-framework",
-        "label": "Ai Transparency Framework"
+        "id": "urn:ngm:class:transparency",
+        "label": "Transparency"
       },
       {
         "id": "urn:ngm:class:ai-governance",
@@ -201,5 +201,62 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.thefai.org/profile/Samuel-Hammond"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.secondbest.ca/about"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.secondbest.ca/p/ai-and-leviathan-part-i"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.secondbest.ca/p/ai-and-leviathan-part-ii"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.secondbest.ca/p/ai-and-leviathan-part-iii"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.mercatus.org/macro-musings/sam-hammond-ai-techno-feudalism-and-future-state"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.secondbest.ca/p/the-limits-of-explosive-growth"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://oversight.house.gov/wp-content/uploads/2025/09/Hammond-Written-Testimony.pdf"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://oversight.house.gov/release/hearing-wrap-up-the-u-s-must-develop-and-advance-artificial-intelligence-to-dominate-the-tech-race/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.thefai.org/posts/reacting-to-the-ai-action-plan"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.nber.org/system/files/working_papers/w23928/w23928.pdf"
+    }
+  ]
 }

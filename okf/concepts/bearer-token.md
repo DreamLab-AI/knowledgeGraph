@@ -29,7 +29,6 @@ supports:
 standardizedBy:
   - urn:ngm:class:standards
 relatedTo:
-  - urn:ngm:class:token
   - urn:ngm:class:oauth
   - urn:ngm:class:authentication
   - urn:ngm:class:identity

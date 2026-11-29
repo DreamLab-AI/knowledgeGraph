@@ -4,7 +4,7 @@
   "slug": "psychology",
   "public": true,
   "classIri": "urn:ngm:class:psychology",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
@@ -151,6 +151,10 @@
   "wikilinks": [],
   "backlinks": [
     {
+      "slug": "behavioural-science",
+      "label": "Behavioural Science"
+    },
+    {
       "slug": "behaviourism",
       "label": "Behaviourism"
     },
@@ -161,6 +165,10 @@
     {
       "slug": "human-factors",
       "label": "Human Factors"
+    },
+    {
+      "slug": "linguistics",
+      "label": "Linguistics"
     }
   ],
   "reviewBinding": {

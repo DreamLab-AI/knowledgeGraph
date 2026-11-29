@@ -4,7 +4,7 @@
   "slug": "gfpgan",
   "public": true,
   "classIri": "urn:ngm:class:gfpgan",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
@@ -22,8 +22,8 @@
       "label": "Generative Model"
     },
     {
-      "id": "urn:ngm:class:generative-adversarial-networks",
-      "label": "Generative Adversarial Networks"
+      "id": "urn:ngm:class:generative-adversarial-network",
+      "label": "Generative Adversarial Network"
     }
   ],
   "entityType": "Class",
@@ -54,39 +54,14 @@
   },
   "inferredSuperClasses": [
     {
-      "id": "urn:ngm:class:adversarial-learning-system",
-      "label": "Adversarial Learning System",
-      "slug": "adversarial-learning-system"
-    },
-    {
       "id": "urn:ngm:class:ai-model-architecture",
       "label": "AI Model Architecture",
       "slug": "ai-model-architecture"
     },
     {
-      "id": "urn:ngm:class:deep-generative-model",
-      "label": "Deep Generative Model",
-      "slug": "deep-generative-model"
-    },
-    {
-      "id": "urn:ngm:class:implicit-density-model",
-      "label": "Implicit Density Model",
-      "slug": "implicit-density-model"
-    },
-    {
       "id": "urn:ngm:class:machine-learning",
       "label": "Machine Learning",
       "slug": "machine-learning"
-    },
-    {
-      "id": "urn:ngm:class:neural-network",
-      "label": "Neural Network",
-      "slug": "neural-network"
-    },
-    {
-      "id": "urn:ngm:class:unsupervised-learning",
-      "label": "Unsupervised Learning",
-      "slug": "unsupervised-learning"
     },
     {
       "id": "urn:ngm:class:ai-research-area",
@@ -107,21 +82,6 @@
       "id": "urn:ngm:class:artificial-intelligence-core",
       "label": "Artificial Intelligence Core",
       "slug": "artificial-intelligence-core"
-    },
-    {
-      "id": "urn:ngm:class:deep-learning",
-      "label": "Deep Learning",
-      "slug": "deep-learning"
-    },
-    {
-      "id": "urn:ngm:class:generative-ai",
-      "label": "Generative AI",
-      "slug": "generative-ai"
-    },
-    {
-      "id": "urn:ngm:class:ai-application",
-      "label": "AI Application",
-      "slug": "ai-application"
     }
   ],
   "inheritedRelations": {
@@ -129,6 +89,10 @@
       {
         "id": "urn:ngm:class:autoencoder",
         "label": "Autoencoder"
+      },
+      {
+        "id": "urn:ngm:class:autoregressive-model",
+        "label": "Autoregressive Model"
       },
       {
         "id": "urn:ngm:class:deep-generative-model",
@@ -153,10 +117,6 @@
       {
         "id": "urn:ngm:class:normalising-flow",
         "label": "Normalising Flow"
-      },
-      {
-        "id": "urn:ngm:class:variational-autoencoder",
-        "label": "Variational Autoencoder"
       }
     ],
     "requires": [
@@ -185,12 +145,12 @@
         "label": "GPU Compute"
       },
       {
-        "id": "urn:ngm:class:stochastic-gradient-descent",
-        "label": "Stochastic Gradient Descent"
+        "id": "urn:ngm:class:gradient-descent",
+        "label": "Gradient Descent"
       },
       {
-        "id": "urn:ngm:class:training-data-distribution",
-        "label": "Training Data Distribution"
+        "id": "urn:ngm:class:stochastic-gradient-descent",
+        "label": "Stochastic Gradient Descent"
       }
     ],
     "enables": [
@@ -207,8 +167,16 @@
         "label": "Data Augmentation"
       },
       {
+        "id": "urn:ngm:class:generative-ai",
+        "label": "Generative AI"
+      },
+      {
         "id": "urn:ngm:class:image-generation",
         "label": "Image Generation"
+      },
+      {
+        "id": "urn:ngm:class:synthetic-data",
+        "label": "Synthetic Data"
       },
       {
         "id": "urn:ngm:class:text-generation",
@@ -217,17 +185,13 @@
       {
         "id": "urn:ngm:class:anomaly-detection",
         "label": "Anomaly Detection"
-      },
-      {
-        "id": "urn:ngm:class:domain-adaptation",
-        "label": "Domain Adaptation"
-      },
-      {
-        "id": "urn:ngm:class:image-synthesis",
-        "label": "Image Synthesis"
       }
     ],
     "dependsOn": [
+      {
+        "id": "urn:ngm:class:backpropagation",
+        "label": "Backpropagation"
+      },
       {
         "id": "urn:ngm:class:deep-learning",
         "label": "Deep Learning"
@@ -255,13 +219,17 @@
       {
         "id": "urn:ngm:class:optimal-transport",
         "label": "Optimal Transport"
-      },
-      {
-        "id": "urn:ngm:class:probability-theory",
-        "label": "Probability Theory"
       }
     ],
     "implements": [
+      {
+        "id": "urn:ngm:class:self-supervised-learning",
+        "label": "Self-Supervised Learning"
+      },
+      {
+        "id": "urn:ngm:class:unsupervised-learning",
+        "label": "Unsupervised Learning"
+      },
       {
         "id": "urn:ngm:class:implicit-density-estimation",
         "label": "Implicit Density Estimation"
@@ -283,14 +251,6 @@
         "label": "Wasserstein Distance Minimisation"
       },
       {
-        "id": "urn:ngm:class:supervised-learning",
-        "label": "Supervised Learning"
-      },
-      {
-        "id": "urn:ngm:class:universal-function-approximation",
-        "label": "Universal Function Approximation"
-      },
-      {
         "id": "urn:ngm:class:active-learning",
         "label": "Active Learning"
       }
@@ -303,6 +263,10 @@
       {
         "id": "urn:ngm:class:supervised-learning",
         "label": "Supervised Learning"
+      },
+      {
+        "id": "urn:ngm:class:autoencoder",
+        "label": "Autoencoder"
       },
       {
         "id": "urn:ngm:class:autoregressive-model",
@@ -321,52 +285,56 @@
         "label": "Variational Autoencoder"
       },
       {
-        "id": "urn:ngm:class:classifier",
-        "label": "Classifier"
-      },
-      {
         "id": "urn:ngm:class:expert-systems",
         "label": "Expert System"
       }
     ],
     "bridgesTo": [
       {
+        "id": "urn:ngm:class:artificial-intelligence",
+        "label": "Artificial Intelligence"
+      },
+      {
+        "id": "urn:ngm:class:c2-pa",
+        "label": "C2PA"
+      },
+      {
         "id": "urn:ngm:class:content-creation",
         "label": "Content Creation"
       },
       {
-        "id": "urn:ngm:class:synthetic-data",
-        "label": "Synthetic Data"
+        "id": "urn:ngm:class:copyright",
+        "label": "Copyright"
       },
       {
-        "id": "urn:ngm:class:governance",
-        "label": "Governance"
+        "id": "urn:ngm:class:diffusion-model",
+        "label": "Diffusion Model"
       },
       {
-        "id": "urn:ngm:class:privacy-preserving-machine-learning",
-        "label": "Privacy-Preserving Machine Learning"
+        "id": "urn:ngm:class:eu-ai-act",
+        "label": "EU AI Act"
       },
       {
-        "id": "urn:ngm:class:synthetic-media",
-        "label": "Synthetic Media"
+        "id": "urn:ngm:class:generative-adversarial-network",
+        "label": "Generative Adversarial Network"
       },
       {
-        "id": "urn:ngm:class:association-rule-learning",
-        "label": "Association Rule Learning"
-      },
-      {
-        "id": "urn:ngm:class:data-governance",
-        "label": "Data Governance"
-      },
-      {
-        "id": "urn:ngm:class:geospatial-feature-extraction",
-        "label": "Geospatial Feature Extraction"
+        "id": "urn:ngm:class:robotics",
+        "label": "Robotics"
       }
     ],
     "uses": [
       {
+        "id": "urn:ngm:class:maximum-likelihood-estimation",
+        "label": "Maximum Likelihood Estimation"
+      },
+      {
         "id": "urn:ngm:class:adam-optimiser",
         "label": "Adam Optimiser"
+      },
+      {
+        "id": "urn:ngm:class:adversarial-training",
+        "label": "Adversarial Training"
       },
       {
         "id": "urn:ngm:class:batch-normalisation",
@@ -377,24 +345,16 @@
         "label": "Convolution"
       },
       {
+        "id": "urn:ngm:class:convolutional-neural-network",
+        "label": "Convolutional Neural Network"
+      },
+      {
         "id": "urn:ngm:class:gradient-penalty",
         "label": "Gradient Penalty"
       },
       {
-        "id": "urn:ngm:class:re-lu-activation",
-        "label": "ReLU Activation"
-      },
-      {
-        "id": "urn:ngm:class:spectral-normalisation",
-        "label": "Spectral Normalisation"
-      },
-      {
-        "id": "urn:ngm:class:attention-mechanism",
-        "label": "Attention Mechanism"
-      },
-      {
-        "id": "urn:ngm:class:backpropagation",
-        "label": "Backpropagation"
+        "id": "urn:ngm:class:latent-space",
+        "label": "Latent Space"
       }
     ],
     "supports": [
@@ -423,12 +383,12 @@
         "label": "Scientific Simulation"
       },
       {
-        "id": "urn:ngm:class:foundation-model",
-        "label": "Foundation Model"
+        "id": "urn:ngm:class:decision-support",
+        "label": "Decision Support"
       },
       {
-        "id": "urn:ngm:class:large-language-model",
-        "label": "Large Language Model"
+        "id": "urn:ngm:class:intelligent-automation",
+        "label": "Intelligent Automation"
       }
     ],
     "standardizedBy": [
@@ -453,16 +413,16 @@
         "label": "NeurIPS"
       },
       {
-        "id": "urn:ngm:class:eu-ai-act",
-        "label": "EU AI Act"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
-        "id": "urn:ngm:class:governance",
-        "label": "Governance"
+        "id": "urn:ngm:class:nist-ai-risk-management-framework",
+        "label": "NIST AI Risk Management Framework"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:alan-turing-institute",
+        "label": "Alan Turing Institute"
       }
     ],
     "partOf": [
@@ -481,36 +441,36 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:density-estimation",
+        "label": "Density Estimation"
+      },
+      {
         "id": "urn:ngm:class:foundation-model",
         "label": "Foundation Model"
-      },
-      {
-        "id": "urn:ngm:class:reinforcement-learning-from-human-feedback",
-        "label": "Reinforcement Learning from Human Feedback"
-      },
-      {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
       },
       {
         "id": "urn:ngm:class:generative-ai",
         "label": "Generative AI"
       },
       {
-        "id": "urn:ngm:class:representation-learning",
-        "label": "Representation Learning"
+        "id": "urn:ngm:class:large-language-model",
+        "label": "Large Language Model"
       },
       {
-        "id": "urn:ngm:class:style-transfer",
-        "label": "Style Transfer"
+        "id": "urn:ngm:class:latent-variable-model",
+        "label": "Latent Variable Model"
       },
       {
-        "id": "urn:ngm:class:synthetic-media",
-        "label": "Synthetic Media"
+        "id": "urn:ngm:class:reinforcement-learning-from-human-feedback",
+        "label": "Reinforcement Learning from Human Feedback"
       },
       {
-        "id": "urn:ngm:class:attention-mechanism",
-        "label": "Attention Mechanism"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
+      },
+      {
+        "id": "urn:ngm:class:adversarial-learning-system",
+        "label": "Adversarial Learning System"
       }
     ]
   },

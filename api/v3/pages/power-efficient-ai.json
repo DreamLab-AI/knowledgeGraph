@@ -39,8 +39,8 @@
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:edge-ai-system",
-        "label": "Edge AI System"
+        "id": "urn:ngm:class:edge-ai",
+        "label": "Edge AI"
       },
       {
         "id": "urn:ngm:class:embedded-ai-frameworks",
@@ -57,8 +57,8 @@
     "bridgesTo": [],
     "uses": [
       {
-        "id": "urn:ngm:class:npu",
-        "label": "NPU"
+        "id": "urn:ngm:class:neural-processing-unit",
+        "label": "Neural Processing Unit"
       },
       {
         "id": "urn:ngm:class:hardware-acceleration",
@@ -90,8 +90,8 @@
         "label": "Sustainable Technology"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
-        "label": "Io T Sensors"
+        "id": "urn:ngm:class:iot-sensor",
+        "label": "IoT Sensor"
       },
       {
         "id": "urn:ngm:class:edge-ai-accelerator",
@@ -204,10 +204,6 @@
       {
         "id": "urn:ngm:class:ai-application",
         "label": "AI Application"
-      },
-      {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
       },
       {
         "id": "urn:ngm:class:neural-network",

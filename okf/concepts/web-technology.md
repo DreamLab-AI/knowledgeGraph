@@ -4,7 +4,7 @@ type: Class
 title: Web Technology
 resource: urn:ngm:class:web-technology
 domain: infrastructure
-description: Web Technology encompasses the protocols, standards, frameworks, and distributed infrastructure that enable the authoring, delivery, and interaction of resources on the World Wide Web and its decentralised successors. It spans the foundational internet protocols (HTTP/HTTPS, DNS, TLS), client-side and server-side execution environments (browsers, JavaScript runtimes, WebAssembly), and the emerging
+description: Web Technology is the set of protocols, document formats, programming languages, browser interfaces and server-side services that let resources be published, addressed, delivered and executed over the World Wide Web. It covers the transport and naming layers beneath the Web, the client-side platform of HTML, CSS, JavaScript and WebAssembly, the API styles used between services, and a decentralised
 maturity: established
 quality: 0.72
 is-a:
@@ -21,7 +21,7 @@ hasPart:
 requires:
   - urn:ngm:class:dns
   - urn:ngm:class:transport-layer-security
-  - urn:ngm:class:tcp-ip
+  - urn:ngm:class:internet-protocol-suite
 enables:
   - urn:ngm:class:decentralised-identity
   - urn:ngm:class:content-addressing
@@ -47,9 +47,9 @@ relatedTo:
   - urn:ngm:class:web-browser
   - urn:ngm:class:content-delivery-network
   - urn:ngm:class:web-server
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:21:15Z"}
 ---
 
 # Web Technology
 
-Web Technology encompasses the protocols, standards, frameworks, and distributed infrastructure that enable the authoring, delivery, and interaction of resources on the World Wide Web and its decentralised successors. It spans the foundational internet protocols (HTTP/HTTPS, DNS, TLS), client-side and server-side execution environments (browsers, JavaScript runtimes, WebAssembly), and the emerging Web3 stack (content-addressed storage, blockchain naming, decentralised identity) that shifts data sovereignty from centralised operators to individual users. Together these layers define how information is addressed, transmitted, rendered, and secured across heterogeneous networked devices at planetary scale.
+Web Technology is the set of protocols, document formats, programming languages, browser interfaces and server-side services that let resources be published, addressed, delivered and executed over the World Wide Web. It covers the transport and naming layers beneath the Web, the client-side platform of HTML, CSS, JavaScript and WebAssembly, the API styles used between services, and a decentralised family of technologies that replaces centrally operated storage, naming and identity with content addressing and blockchains.

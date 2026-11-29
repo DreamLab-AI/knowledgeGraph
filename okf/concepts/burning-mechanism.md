@@ -22,7 +22,7 @@ enables:
   - urn:ngm:class:tokenomics
 dependsOn:
   - urn:ngm:class:eip-1559
-  - urn:ngm:class:token-economics
+  - urn:ngm:class:tokenomics
 contrastsWith:
   - urn:ngm:class:block-reward
   - urn:ngm:class:inflationary-token

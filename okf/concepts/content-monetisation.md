@@ -10,7 +10,7 @@ quality: 0.62
 is-a:
   - urn:ngm:class:governance
 requires:
-  - urn:ngm:class:intellectual-property-rights-framework
+  - urn:ngm:class:intellectual-property-rights
   - urn:ngm:class:content-authentication
 enables:
   - urn:ngm:class:creator-economy

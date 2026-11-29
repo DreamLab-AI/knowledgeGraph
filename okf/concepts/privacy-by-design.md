@@ -4,7 +4,7 @@ type: Class
 title: Privacy By Design
 resource: urn:ngm:class:privacy-by-design
 domain: governance
-description: Privacy by Design is a proactive privacy framework and GDPR requirement (Article 25) mandating that data protection be embedded into system architecture, business practices, and technologies from inception rather than bolted on as afterthought, implementing privacy as the default setting. The framework comprises seven foundational principles articulated by Ann Cavoukian — including proactive preve
+description: Privacy by Design is an engineering and governance approach in which privacy protection is built into the architecture, business practices and default settings of a system from the earliest design stage, rather than added after deployment. Formulated by Ann Cavoukian as seven foundational principles, its core idea is enacted in law as data protection by design and by default under Article 25 of th
 maturity: established
 quality: 0.73
 is-a:
@@ -29,6 +29,9 @@ uses:
   - urn:ngm:class:access-control
   - urn:ngm:class:encryption
   - urn:ngm:class:federated-learning
+  - urn:ngm:class:threat-modelling
+  - urn:ngm:class:privacy-enhancing-technologies
+  - urn:ngm:class:data-protection-impact-assessment
 supports:
   - urn:ngm:class:algorithmic-accountability
   - urn:ngm:class:data-subject-rights
@@ -39,9 +42,12 @@ relatedTo:
   - urn:ngm:class:transparency-and-explainability
   - urn:ngm:class:ai-governance-and-ethics
   - urn:ngm:class:privacy-impact-assessment
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:privacy-engineering
+  - urn:ngm:class:security-by-design
+  - urn:ngm:class:privacy-controls
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Privacy By Design
 
-Privacy by Design is a proactive privacy framework and GDPR requirement (Article 25) mandating that data protection be embedded into system architecture, business practices, and technologies from inception rather than bolted on as afterthought, implementing privacy as the default setting. The framework comprises seven foundational principles articulated by Ann Cavoukian — including proactive prevention, privacy as default, full functionality (positive-sum), end-to-end lifecycle security, visibility and transparency, and respect for user privacy — requiring engineers and product teams to treat privacy as a core design constraint from the earliest specification stage.
+Privacy by Design is an engineering and governance approach in which privacy protection is built into the architecture, business practices and default settings of a system from the earliest design stage, rather than added after deployment. Formulated by Ann Cavoukian as seven foundational principles, its core idea is enacted in law as data protection by design and by default under Article 25 of the GDPR, and set out as requirements in the international standard ISO 31700-1:2023.

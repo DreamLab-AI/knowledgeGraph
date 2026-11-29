@@ -24,25 +24,21 @@ enables:
   - urn:ngm:class:high-availability
   - urn:ngm:class:storage-efficiency
 dependsOn:
-  - urn:ngm:class:distributed-systems
-  - urn:ngm:class:failure-domain
+  - urn:ngm:class:distributed-system
 implements:
   - urn:ngm:class:forward-error-correction
   - urn:ngm:class:data-durability
 contrastsWith:
   - urn:ngm:class:data-replication
   - urn:ngm:class:replication
-  - urn:ngm:class:replication
 bridgesTo:
   - urn:ngm:class:distributed-ledger
   - urn:ngm:class:danksharding
-  - urn:ngm:class:data-availability
   - urn:ngm:class:data-availability
 uses:
   - urn:ngm:class:polynomial-commitment
   - urn:ngm:class:kzg-commitment
   - urn:ngm:class:linear-algebra
-  - urn:ngm:class:kzg-commitment
 supports:
   - urn:ngm:class:ipfs
   - urn:ngm:class:filecoin
@@ -55,7 +51,6 @@ relatedTo:
   - urn:ngm:class:replication
   - urn:ngm:class:network-coding
   - urn:ngm:class:secret-sharing
-  - urn:ngm:class:replication
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

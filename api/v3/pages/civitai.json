@@ -4,18 +4,18 @@
   "slug": "civitai",
   "public": true,
   "classIri": "urn:ngm:class:civitai",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Civitai is a community-driven online platform for sharing, discovering, and downloading fine-tuned generative AI image models, primarily Stable Diffusion checkpoints, LoRA adaptors, embeddings, and VAEs, enabling practitioners and artists to distribute specialised model weights trained on specific styles, characters, or concepts without requiring the infrastructure overhead of operating their own model registry. It functions as both a social network for AI artists and a technical marketplace for model artefacts.",
+  "definition": "Civitai is a US-based online platform and company for sharing, discovering and running community-made generative image and video models. Its catalogue consists mainly of fine-tuned checkpoints and low-rank adaptation (LoRA) files built on open-weight diffusion models, alongside embeddings and conditioning networks. It also operates an on-site generator, a LoRA trainer, a bounty and commission market, and an internal currency called Buzz, which together make it both a model registry and a creator economy.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:generative-ai",
@@ -36,8 +36,8 @@
         "label": "Fine-Tuning"
       },
       {
-        "id": "urn:ngm:class:lo-ra-fine-tuning",
-        "label": "LoRA Fine-Tuning"
+        "id": "urn:ngm:class:low-rank-adaptation",
+        "label": "Low-Rank Adaptation"
       },
       {
         "id": "urn:ngm:class:diffusion-model",
@@ -46,6 +46,10 @@
       {
         "id": "urn:ngm:class:text-to-image",
         "label": "Text-to-Image"
+      },
+      {
+        "id": "urn:ngm:class:checkpoints",
+        "label": "Checkpoints"
       }
     ],
     "requires": [
@@ -78,6 +82,14 @@
       {
         "id": "urn:ngm:class:open-source-ai",
         "label": "Open-Source AI"
+      },
+      {
+        "id": "urn:ngm:class:text-to-image-generation",
+        "label": "Text-to-Image Generation"
+      },
+      {
+        "id": "urn:ngm:class:video-generation",
+        "label": "Video Generation"
       }
     ],
     "dependsOn": [
@@ -141,8 +153,8 @@
         "label": "Image Generation"
       },
       {
-        "id": "urn:ngm:class:lo-ra-fine-tuning",
-        "label": "LoRA Fine-Tuning"
+        "id": "urn:ngm:class:low-rank-adaptation",
+        "label": "Low-Rank Adaptation"
       },
       {
         "id": "urn:ngm:class:generative-model",
@@ -181,8 +193,8 @@
         "label": "Stable Diffusion"
       },
       {
-        "id": "urn:ngm:class:safetensors-format",
-        "label": "SafeTensors Format"
+        "id": "urn:ngm:class:safetensors",
+        "label": "Safetensors"
       },
       {
         "id": "urn:ngm:class:eu-ai-act",
@@ -307,12 +319,8 @@
   "inheritedRelations": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:diffusion-models",
-        "label": "Diffusion Models"
-      },
-      {
-        "id": "urn:ngm:class:gan",
-        "label": "GAN"
+        "id": "urn:ngm:class:generative-adversarial-network",
+        "label": "Generative Adversarial Network"
       },
       {
         "id": "urn:ngm:class:large-language-model",
@@ -337,6 +345,10 @@
       {
         "id": "urn:ngm:class:autonomous-driving",
         "label": "Autonomous Driving"
+      },
+      {
+        "id": "urn:ngm:class:autonomous-system",
+        "label": "Autonomous System"
       }
     ],
     "requires": [
@@ -361,8 +373,8 @@
         "label": "Experiment Tracking"
       },
       {
-        "id": "urn:ngm:class:model-training-pipeline",
-        "label": "Model Training Pipeline"
+        "id": "urn:ngm:class:training-pipeline",
+        "label": "Training Pipeline"
       },
       {
         "id": "urn:ngm:class:computational-infrastructure",
@@ -511,6 +523,10 @@
     ],
     "bridgesTo": [
       {
+        "id": "urn:ngm:class:copyright",
+        "label": "Copyright"
+      },
+      {
         "id": "urn:ngm:class:decentralised-storage",
         "label": "Decentralised Storage"
       },
@@ -537,13 +553,21 @@
       {
         "id": "urn:ngm:class:feature-store",
         "label": "Feature Store"
-      },
-      {
-        "id": "urn:ngm:class:mlops",
-        "label": "MLOps"
       }
     ],
     "uses": [
+      {
+        "id": "urn:ngm:class:foundation-model",
+        "label": "Foundation Model"
+      },
+      {
+        "id": "urn:ngm:class:self-supervised-learning",
+        "label": "Self-Supervised Learning"
+      },
+      {
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
+      },
       {
         "id": "urn:ngm:class:data-lineage-tracking",
         "label": "Model Lineage Tracking"
@@ -563,18 +587,6 @@
       {
         "id": "urn:ngm:class:bayesian-inference",
         "label": "Bayesian Inference"
-      },
-      {
-        "id": "urn:ngm:class:feature-engineering",
-        "label": "Feature Engineering"
-      },
-      {
-        "id": "urn:ngm:class:gradient-descent",
-        "label": "Gradient Descent"
-      },
-      {
-        "id": "urn:ngm:class:neural-network",
-        "label": "Neural Network"
       }
     ],
     "supports": [
@@ -591,8 +603,8 @@
         "label": "Model Lifecycle Management"
       },
       {
-        "id": "urn:ngm:class:decentralized-ai",
-        "label": "Decentralized AI"
+        "id": "urn:ngm:class:decentralised-ai",
+        "label": "Decentralised Ai"
       },
       {
         "id": "urn:ngm:class:federated-learning",
@@ -621,8 +633,8 @@
         "label": "NIST AI Standards"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -637,8 +649,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       },
       {
         "id": "urn:ngm:class:cloud-native-computing-foundation",
@@ -661,8 +673,24 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:mlops",
-        "label": "MLOps"
+        "id": "urn:ngm:class:ai-safety",
+        "label": "AI Safety"
+      },
+      {
+        "id": "urn:ngm:class:deepfakes",
+        "label": "Deepfakes"
+      },
+      {
+        "id": "urn:ngm:class:hallucination",
+        "label": "Hallucination"
+      },
+      {
+        "id": "urn:ngm:class:model-collapse",
+        "label": "Model Collapse"
+      },
+      {
+        "id": "urn:ngm:class:multimodal-ai-architecture-ai",
+        "label": "Multimodal AI"
       },
       {
         "id": "urn:ngm:class:model-monitoring",
@@ -673,24 +701,8 @@
         "label": "AI Infrastructure"
       },
       {
-        "id": "urn:ngm:class:ai-safety",
-        "label": "AI Safety"
-      },
-      {
         "id": "urn:ngm:class:machine-learning",
         "label": "Machine Learning"
-      },
-      {
-        "id": "urn:ngm:class:attention-mechanism",
-        "label": "Attention Mechanism"
-      },
-      {
-        "id": "urn:ngm:class:convolutional-neural-network",
-        "label": "Convolutional Neural Network"
-      },
-      {
-        "id": "urn:ngm:class:diffusion-model",
-        "label": "Diffusion Model"
       }
     ]
   },
@@ -705,17 +717,166 @@
       "label": "Automatic1111"
     },
     {
+      "slug": "civitai-workflow-sharing",
+      "label": "Civitai Workflow Sharing"
+    },
+    {
       "slug": "kohya-dreambooth-and-similar",
       "label": "KOHYA Dreambooth and similar"
     },
     {
       "slug": "open-generative-ai-tools",
       "label": "Open Generative AI tools"
+    },
+    {
+      "slug": "openart-workflow-registry",
+      "label": "OpenArt Workflow Registry"
+    },
+    {
+      "slug": "workflow-json-format",
+      "label": "Workflow JSON Format"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://techcrunch.com/2023/11/14/andreessen-horowitz-backs-civitai-a-generative-ai-content-marketplace-with-millions-of-users/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Civitai"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2112.10752"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2106.09685"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2208.01618"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2208.12242"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2302.05543"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2309.14859"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://huggingface.co/docs/safetensors/index"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://github.com/civitai/civitai/wiki/REST-API-Reference"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2307.01952"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://huggingface.co/black-forest-labs/FLUX.1-dev"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2503.20314"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://civitai.com/articles/7078/introducing-civitai-green-our-continued-commitment-to-community-safety"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://civitai.com/articles/10372/civitai-2024-transparency-report"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://civitai.com/articles/22350/three-years-of-building-in-the-storm"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://note.com/aigenerate_adult/n/n126300cdda73?hl=en"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://porn.tools/tools/civitai/"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://civitai.com/articles/15022/policy-update-removal-of-real-person-likeness-content"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://civitai.com/content/rules/real-people"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://civitai.com/articles/28369/two-front-doors-civitaicom-civitaired-and-whats-next"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://education.civitai.com/buzz-colors-blue-yellow-and-green/"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://www.technologyreview.com/2026/01/30/1131945/inside-the-marketplace-powering-bespoke-ai-deepfakes-of-real-women/"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2601.09117"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2212.03860"
+    },
+    {
+      "id": "26",
+      "rel": "standard",
+      "resource": "https://www.legislation.gov.uk/ukpga/2023/50/contents"
+    },
+    {
+      "id": "27",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    }
+  ]
 }

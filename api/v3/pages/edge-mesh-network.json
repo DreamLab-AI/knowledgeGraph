@@ -44,10 +44,6 @@
         "label": "Edge Computing Node"
       },
       {
-        "id": "urn:ngm:class:mesh-routing-software",
-        "label": "Mesh Router"
-      },
-      {
         "id": "urn:ngm:class:failover-mechanism",
         "label": "Failover Mechanism"
       }
@@ -64,10 +60,6 @@
       {
         "id": "urn:ngm:class:service-discovery",
         "label": "Service Discovery"
-      },
-      {
-        "id": "urn:ngm:class:coordination-protocol",
-        "label": "Distributed Coordination Protocol"
       }
     ],
     "enables": [
@@ -78,10 +70,6 @@
       {
         "id": "urn:ngm:class:fault-tolerance",
         "label": "Fault Tolerance"
-      },
-      {
-        "id": "urn:ngm:class:load-balancing",
-        "label": "Dynamic Load Balancing"
       },
       {
         "id": "urn:ngm:class:redundant-processing",
@@ -223,8 +211,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       }
     ],
     "contrastsWith": [
@@ -374,8 +362,8 @@
       "label": "Dynamic Load Balancing"
     },
     {
-      "slug": "etsi-arf-010",
-      "label": "ETSI ARF 010"
+      "slug": "etsi-gr-arf-010",
+      "label": "ETSI GR ARF 010"
     },
     {
       "slug": "failover-mechanism",

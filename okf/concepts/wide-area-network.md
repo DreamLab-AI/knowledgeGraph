@@ -8,7 +8,7 @@ description: "A wide area network (WAN) is a telecommunications network that int
 maturity: mature
 quality: 0.8
 is-a:
-  - urn:ngm:class:networking-infrastructure
+  - urn:ngm:class:network-infrastructure
 hasPart:
   - urn:ngm:class:local-area-network
 contrastsWith:

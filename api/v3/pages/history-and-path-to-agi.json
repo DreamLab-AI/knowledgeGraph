@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "History and Path to AGI is the intellectual and institutional chronicle of artificial intelligence research from its philosophical origins through contemporary frontier AI development, tracing the succession of paradigms, breakthroughs, and failures that collectively constitute the discipline's t...",
+  "definition": "The history of artificial intelligence is the account of how research into machine intelligence moved from symbolic reasoning, through expert systems and two funding collapses, to statistical learning, deep neural networks and large-scale language models. The path to artificial general intelligence (AGI) is the contested question of whether, when and by what methods systems with human-level competence across most cognitive tasks will be built, and how they can be governed.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-research-area",
@@ -36,10 +36,6 @@
     {
       "id": "urn:ngm:class:cognitive-science",
       "label": "Cognitive Science"
-    },
-    {
-      "id": "urn:ngm:class:scientific-paradigm",
-      "label": "Scientific Paradigm"
     }
   ],
   "entityType": "Class",
@@ -134,10 +130,6 @@
       {
         "id": "urn:ngm:class:artificial-general-intelligence",
         "label": "Artificial General Intelligence"
-      },
-      {
-        "id": "urn:ngm:class:frontier-model-evaluation",
-        "label": "Frontier AI Evaluation"
       },
       {
         "id": "urn:ngm:class:autonomous-system",
@@ -308,16 +300,12 @@
         "label": "AI Adoption"
       },
       {
-        "id": "urn:ngm:class:ai-risks",
-        "label": "AI Risks"
+        "id": "urn:ngm:class:ai-risk",
+        "label": "AI Risk"
       },
       {
         "id": "urn:ngm:class:constitutional-ai-training-methodology-language-model-family",
         "label": "Constitutional AI Language Model Family"
-      },
-      {
-        "id": "urn:ngm:class:artificial-general-intelligence",
-        "label": "Artificial General Intelligence"
       },
       {
         "id": "urn:ngm:class:instruction-following-conversational-ai-system",
@@ -389,11 +377,6 @@
       "id": "urn:ngm:class:machine-learning",
       "label": "Machine Learning",
       "slug": "machine-learning"
-    },
-    {
-      "id": "urn:ngm:class:machine-learning-discipline-models",
-      "label": "Machine Learning Models",
-      "slug": "machine-learning-discipline-models"
     },
     {
       "id": "urn:ngm:class:model",
@@ -545,7 +528,7 @@
     ],
     "implements": [
       {
-        "id": "urn:ngm:class:chain-of-thought-reasoning",
+        "id": "urn:ngm:class:chain-of-thought",
         "label": "Chain-of-Thought Reasoning"
       },
       {
@@ -573,8 +556,8 @@
         "label": "Transformer Architecture"
       },
       {
-        "id": "urn:ngm:class:statistical-learning-theory",
-        "label": "Statistical Learning Theory"
+        "id": "urn:ngm:class:reinforcement-learning",
+        "label": "Reinforcement Learning"
       }
     ],
     "contrastsWith": [
@@ -597,6 +580,14 @@
       {
         "id": "urn:ngm:class:edge-ai",
         "label": "Edge AI"
+      },
+      {
+        "id": "urn:ngm:class:open-source-ai",
+        "label": "Open-Source AI Models"
+      },
+      {
+        "id": "urn:ngm:class:small-language-models",
+        "label": "Small Language Models"
       },
       {
         "id": "urn:ngm:class:task-specific-model",
@@ -625,8 +616,8 @@
         "label": "Information Processing"
       },
       {
-        "id": "urn:ngm:class:knowledge-graphs",
-        "label": "Knowledge Graphs"
+        "id": "urn:ngm:class:knowledge-graph",
+        "label": "Knowledge Graph"
       },
       {
         "id": "urn:ngm:class:large-language-model",
@@ -731,8 +722,8 @@
         "label": "Frontier Model Forum"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:alan-turing-institute",
@@ -771,24 +762,24 @@
         "label": "Responsible AI"
       },
       {
+        "id": "urn:ngm:class:agi-timelines",
+        "label": "AGI Timelines"
+      },
+      {
         "id": "urn:ngm:class:ai-alignment",
         "label": "AI Alignment"
       },
       {
-        "id": "urn:ngm:class:existential-risk",
-        "label": "Existential Risk"
+        "id": "urn:ngm:class:ai-safety",
+        "label": "AI Safety"
       },
       {
-        "id": "urn:ngm:class:foundation-model",
-        "label": "Foundation Model"
+        "id": "urn:ngm:class:autonomous-system",
+        "label": "Autonomous System"
       },
       {
-        "id": "urn:ngm:class:frontier-ai",
-        "label": "Frontier AI"
-      },
-      {
-        "id": "urn:ngm:class:recursive-self-improvement",
-        "label": "Recursive Self-Improvement"
+        "id": "urn:ngm:class:cognitive-science",
+        "label": "Cognitive Science"
       }
     ]
   },
@@ -1076,6 +1067,10 @@
   ],
   "backlinks": [
     {
+      "slug": "mathematics",
+      "label": "Mathematics"
+    },
+    {
       "slug": "singularity",
       "label": "Singularity"
     }
@@ -1084,5 +1079,217 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1093/mind/LIX.236.433"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "http://jmc.stanford.edu/articles/dartmouth/dartmouth.pdf"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/360018.360022"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.chilton-computing.org.uk/inf/literature/reports/lighthill_report/p001.htm"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/323533a0"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.science.org/doi/10.1126/science.1127647"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://papers.nips.cc/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1512.03385"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/nature14236"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/nature16961"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/nature24270"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1712.01815"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1706.03762"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1810.04805"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2005.14165"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2203.15556"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1706.03741"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2203.02155"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2212.08073"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2305.18290"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2303.08774"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://futureoflife.org/open-letter/pause-giant-ai-experiments/"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/publications/ai-safety-summit-2023-the-bletchley-declaration"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/news/tackling-ai-security-risks-to-unleash-growth-and-deliver-plan-for-change"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41586-021-03819-2"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://www.nobelprize.org/prizes/chemistry/2024/press-release/"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://www.nobelprize.org/prizes/physics/2024/press-release/"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "http://www.incompleteideas.net/IncIdeas/BitterLesson.html"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://situational-awareness.ai/"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2009.03300"
+    },
+    {
+      "id": "31",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2311.12022"
+    },
+    {
+      "id": "32",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1911.01547"
+    },
+    {
+      "id": "33",
+      "rel": "reference",
+      "resource": "https://arcprize.org/blog/oai-o3-pub-breakthrough"
+    },
+    {
+      "id": "34",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2501.14249"
+    },
+    {
+      "id": "35",
+      "rel": "reference",
+      "resource": "https://hai.stanford.edu/assets/files/ai_index_report_2026_chapter_2_technical.pdf"
+    },
+    {
+      "id": "36",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    },
+    {
+      "id": "37",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "38",
+      "rel": "reference",
+      "resource": "https://www.whitehouse.gov/presidential-actions/2025/01/initial-rescissions-of-harmful-executive-orders-and-actions/"
+    },
+    {
+      "id": "39",
+      "rel": "reference",
+      "resource": "https://transformer-circuits.pub/2024/scaling-monosemanticity/"
+    },
+    {
+      "id": "40",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41586-023-06735-9"
+    },
+    {
+      "id": "41",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41586-023-06747-5"
+    },
+    {
+      "id": "42",
+      "rel": "reference",
+      "resource": "https://www.iea.org/reports/energy-and-ai"
+    }
+  ]
 }

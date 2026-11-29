@@ -4,7 +4,7 @@ type: Class
 title: Ethereum Virtual Machine
 resource: urn:ngm:class:ethereum-smart-contract-platform-virtual-machine
 domain: blockchain
-description: The Ethereum Virtual Machine (EVM) is a deterministic, quasi-Turing-complete, stack-based virtual machine that serves as the sandboxed runtime environment for executing compiled smart contract bytecode on the Ethereum blockchain. Every full node in the network independently executes the same sequence of EVM opcodes and must converge to an identical post-execution world state, enforcing global cons
+description: The Ethereum Virtual Machine (EVM) is the deterministic, stack-based, quasi-Turing-complete runtime that executes smart contract bytecode on Ethereum. Every node applies the same transactions to the same state and must reach an identical result, while a resource-metering unit called gas bounds each computation. Its instruction set and state-transition rules are specified in the Ethereum Yellow Pap
 maturity: mature
 quality: 0.76
 is-a:
@@ -13,25 +13,35 @@ hasPart:
   - urn:ngm:class:evm-stack
   - urn:ngm:class:evm-memory
   - urn:ngm:class:world-state
+  - urn:ngm:class:gas-metering
 requires:
   - urn:ngm:class:gas
   - urn:ngm:class:ethereum-account
   - urn:ngm:class:merkle-patricia-trie
+  - urn:ngm:class:ethereum-node
+  - urn:ngm:class:consensus-mechanism
 enables:
   - urn:ngm:class:ethereum-smart-contract-platform-smart-contracts
   - urn:ngm:class:decentralised-finance
-  - urn:ngm:class:non-fungible-token
+  - urn:ngm:class:nft
   - urn:ngm:class:decentralised-application
+  - urn:ngm:class:smart-contract-execution
+  - urn:ngm:class:smart-contract
+  - urn:ngm:class:smart-contract-platform
 dependsOn:
   - urn:ngm:class:ethereum-consensus
   - urn:ngm:class:proof-of-stake
 implements:
   - urn:ngm:class:smart-contract-platform
   - urn:ngm:class:ethereum-yellow-paper
+  - urn:ngm:class:ethereum-improvement-proposal
 contrastsWith:
   - urn:ngm:class:web-assembly
   - urn:ngm:class:move-virtual-machine
   - urn:ngm:class:solana-sealevel
+  - urn:ngm:class:bitcoin-script
+  - urn:ngm:class:wasm
+  - urn:ngm:class:move-vm
 bridgesTo:
   - urn:ngm:class:zero-knowledge-proof
   - urn:ngm:class:formal-verification
@@ -39,13 +49,26 @@ uses:
   - urn:ngm:class:solidity
   - urn:ngm:class:keccak-256
   - urn:ngm:class:ethereum-bytecode
+  - urn:ngm:class:opcodes
+  - urn:ngm:class:bytecode
+  - urn:ngm:class:gas
+  - urn:ngm:class:merkle-patricia-trie
+supports:
+  - urn:ngm:class:rollup
+  - urn:ngm:class:zk-rollup
+  - urn:ngm:class:optimistic-rollup
+standardizedBy:
+  - urn:ngm:class:enterprise-ethereum-alliance
 relatedTo:
   - urn:ngm:class:layer-2-scaling
   - urn:ngm:class:evm-compatible-blockchain
-  - urn:ngm:class:evm-compatible-blockchain
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+  - urn:ngm:class:gas-optimization
+  - urn:ngm:class:vyper
+  - urn:ngm:class:evm-object-format
+  - urn:ngm:class:solidity-abi
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:00:00Z"}
 ---
 
 # Ethereum Virtual Machine
 
-The Ethereum Virtual Machine (EVM) is a deterministic, quasi-Turing-complete, stack-based virtual machine that serves as the sandboxed runtime environment for executing compiled smart contract bytecode on the Ethereum blockchain. Every full node in the network independently executes the same sequence of EVM opcodes and must converge to an identical post-execution world state, enforcing global consensus over account balances, contract storage, and transaction receipts. Execution is metered by a resource-accounting unit called Gas, which prevents denial-of-service attacks and prices computational work proportionally to its cost. The EVM's instruction set and state transition function have become a de-facto industry standard, with dozens of EVM-compatible chains and Layer 2 networks implementing the same specification to enable cross-chain portability of smart contracts.
+The Ethereum Virtual Machine (EVM) is the deterministic, stack-based, quasi-Turing-complete runtime that executes smart contract bytecode on Ethereum. Every node applies the same transactions to the same state and must reach an identical result, while a resource-metering unit called gas bounds each computation. Its instruction set and state-transition rules are specified in the Ethereum Yellow Paper and evolve through Ethereum Improvement Proposals. Many other blockchains and rollups reuse it.

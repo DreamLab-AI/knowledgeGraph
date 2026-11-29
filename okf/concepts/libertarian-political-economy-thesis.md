@@ -4,7 +4,7 @@ type: Class
 title: Libertarian Political Economy Thesis
 resource: urn:ngm:class:libertarian-political-economy-thesis
 domain: infrastructure
-description: "The Libertarian Thesis, as represented here by Hans-Hermann Hoppe's 'Democracy: The God That Failed', argues that democratic governance systematically expands state power and erodes individual liberties relative to private property-based natural order, and that radical decentralisation, covenant communities, and privatisation of public goods offer a more consistent path to a free society."
+description: "The Libertarian Political Economy Thesis, in the form set out by Hans-Hermann Hoppe in \"Democracy: The God That Failed\" (2001), holds that democratic government systematically expands state power and consumes private capital, and that a society of privately owned property, covenant communities, secession and privately supplied security would protect liberty and prosperity better. It is a contested"
 maturity: emerging
 quality: 0.5
 is-a:
@@ -16,9 +16,9 @@ contrastsWith:
   - urn:ngm:class:ai-governance
 relatedTo:
   - urn:ngm:class:economics
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:21:15Z"}
 ---
 
 # Libertarian Political Economy Thesis
 
-The Libertarian Thesis, as represented here by Hans-Hermann Hoppe's 'Democracy: The God That Failed', argues that democratic governance systematically expands state power and erodes individual liberties relative to private property-based natural order, and that radical decentralisation, covenant communities, and privatisation of public goods offer a more consistent path to a free society.
+The Libertarian Political Economy Thesis, in the form set out by Hans-Hermann Hoppe in "Democracy: The God That Failed" (2001), holds that democratic government systematically expands state power and consumes private capital, and that a society of privately owned property, covenant communities, secession and privately supplied security would protect liberty and prosperity better. It is a contested argument within Austrian-school libertarianism and political economy.

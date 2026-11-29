@@ -4,13 +4,13 @@ type: Class
 title: Embedded AI Frameworks
 resource: urn:ngm:class:embedded-ai-frameworks
 domain: artificial-intelligence
-description: Software infrastructure and tooling optimised for deploying and running machine learning models on resource-constrained embedded systems and edge devices, with footprints of 100 KB to 10 MB, supporting INT8/FP16 quantisation, NPU/FPGA/DSP hardware acceleration abstraction, and streamlined memory allocation to avoid heap fragmentation on microcontrollers.
+description: Embedded AI frameworks are the software toolchains and runtimes that convert, compress and execute trained machine learning models on resource-constrained devices such as microcontrollers, wearables, sensors, phones and edge gateways. They combine model conversion, quantisation, static memory planning, optimised kernels and delegation to hardware accelerators, so that inference runs locally within
 maturity: established
 quality: 0.8
 is-a:
   - urn:ngm:class:ai-infrastructure
   - urn:ngm:class:edge-ai
-  - urn:ngm:class:ai-inference
+  - urn:ngm:class:inference
   - urn:ngm:class:ai-model-inference-engine
 hasPart:
   - urn:ngm:class:tiny-ml
@@ -26,18 +26,18 @@ requires:
   - urn:ngm:class:machine-learning
   - urn:ngm:class:deep-learning
   - urn:ngm:class:quantisation
-  - urn:ngm:class:model-pruning
+  - urn:ngm:class:pruning
   - urn:ngm:class:onnx-standard
   - urn:ngm:class:hardware-acceleration
   - urn:ngm:class:embedded-system
 enables:
-  - urn:ngm:class:edge-ai-system
+  - urn:ngm:class:edge-ai
   - urn:ngm:class:real-time-inference-at-edge
   - urn:ngm:class:autonomous-robot
   - urn:ngm:class:latency-aware-edge-ai
   - urn:ngm:class:digital-twin
   - urn:ngm:class:io-t-ai-integration
-  - urn:ngm:class:ai-inference
+  - urn:ngm:class:inference
   - urn:ngm:class:distributed-inference
   - urn:ngm:class:edge-ai-for-smart-cities
 dependsOn:
@@ -45,15 +45,15 @@ dependsOn:
   - urn:ngm:class:neural-network-architecture
   - urn:ngm:class:fpga
   - urn:ngm:class:embedded-system
-  - urn:ngm:class:edge-computing-architecture
+  - urn:ngm:class:edge-computing
   - urn:ngm:class:hardware-acceleration
 implements:
-  - urn:ngm:class:ai-inference
+  - urn:ngm:class:inference
   - urn:ngm:class:onnx
   - urn:ngm:class:tensor-flow-lite
   - urn:ngm:class:hardware-acceleration
   - urn:ngm:class:batch-inference
-  - urn:ngm:class:neural-network-quantisation
+  - urn:ngm:class:quantisation
 contrastsWith:
   - urn:ngm:class:tensor-flow
   - urn:ngm:class:deep-learning
@@ -69,31 +69,26 @@ uses:
   - urn:ngm:class:tiny-ml
   - urn:ngm:class:quantisation
   - urn:ngm:class:post-training-quantisation
-  - urn:ngm:class:model-pruning
+  - urn:ngm:class:pruning
 supports:
   - urn:ngm:class:autonomous-robot
   - urn:ngm:class:digital-twin
   - urn:ngm:class:edge-ai-for-smart-cities
-  - urn:ngm:class:aiethicsdomain
   - urn:ngm:class:io-t-ai-integration
   - urn:ngm:class:edge-ai-security
-  - urn:ngm:class:edge-ai-accelerators
+  - urn:ngm:class:edge-ai-accelerator
 standardizedBy:
   - urn:ngm:class:onnx-standard
-  - urn:ngm:class:aiethicsdomain
 relatedTo:
   - urn:ngm:class:io-t-ai-integration
   - urn:ngm:class:edge-computing
-  - urn:ngm:class:edge-ai
-  - urn:ngm:class:edge-computing-architecture
+  - urn:ngm:class:edge-computing
   - urn:ngm:class:edge-ai-security
   - urn:ngm:class:digital-twin
   - urn:ngm:class:autonomous-robot
   - urn:ngm:class:edge-ai-for-smart-cities
-  - urn:ngm:class:ai-model-inference-engine
   - urn:ngm:class:distributed-inference
   - urn:ngm:class:tiny-ml
-  - urn:ngm:class:edge-ai-system
   - urn:ngm:class:edge-ai-accelerator
   - urn:ngm:class:tensor-flow-lite
   - urn:ngm:class:onnx
@@ -101,17 +96,16 @@ relatedTo:
   - urn:ngm:class:onnx-standard
   - urn:ngm:class:quantisation
   - urn:ngm:class:post-training-quantisation
-  - urn:ngm:class:neural-network-quantisation
-  - urn:ngm:class:model-pruning
+  - urn:ngm:class:quantisation
+  - urn:ngm:class:pruning
   - urn:ngm:class:model-pruning-for-edge-deployment
   - urn:ngm:class:hardware-acceleration
   - urn:ngm:class:fpga
   - urn:ngm:class:embedded-system
-  - urn:ngm:class:ai-inference
   - urn:ngm:class:federated-learning
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:47:38Z"}
 ---
 
 # Embedded AI Frameworks
 
-Software infrastructure and tooling optimised for deploying and running machine learning models on resource-constrained embedded systems and edge devices, with footprints of 100 KB to 10 MB, supporting INT8/FP16 quantisation, NPU/FPGA/DSP hardware acceleration abstraction, and streamlined memory allocation to avoid heap fragmentation on microcontrollers.
+Embedded AI frameworks are the software toolchains and runtimes that convert, compress and execute trained machine learning models on resource-constrained devices such as microcontrollers, wearables, sensors, phones and edge gateways. They combine model conversion, quantisation, static memory planning, optimised kernels and delegation to hardware accelerators, so that inference runs locally within tight limits on memory, compute and power, without depending on a network connection.

@@ -51,11 +51,6 @@
       "slug": "ai-technique"
     },
     {
-      "id": "urn:ngm:class:dynamical-system",
-      "label": "Dynamical System",
-      "slug": "dynamical-system"
-    },
-    {
       "id": "urn:ngm:class:dynamical-systems",
       "label": "Dynamical Systems",
       "slug": "dynamical-systems"
@@ -86,11 +81,6 @@
       "slug": "ai-research-area"
     },
     {
-      "id": "urn:ngm:class:applied-mathematics-domain",
-      "label": "Applied Mathematics Domain",
-      "slug": "applied-mathematics-domain"
-    },
-    {
       "id": "urn:ngm:class:artificial-intelligence",
       "label": "Artificial Intelligence",
       "slug": "artificial-intelligence"
@@ -101,9 +91,14 @@
       "slug": "data-analysis"
     },
     {
-      "id": "urn:ngm:class:mathematical-modelling",
-      "label": "Mathematical Modelling",
-      "slug": "mathematical-modelling"
+      "id": "urn:ngm:class:mathematical-model",
+      "label": "Mathematical Model",
+      "slug": "mathematical-model"
+    },
+    {
+      "id": "urn:ngm:class:model",
+      "label": "Model",
+      "slug": "model"
     },
     {
       "id": "urn:ngm:class:process",
@@ -144,6 +139,10 @@
   "inheritedRelations": {
     "hasPart": [
       {
+        "id": "urn:ngm:class:brownian-motion",
+        "label": "Brownian Motion"
+      },
+      {
         "id": "urn:ngm:class:filtration",
         "label": "Filtration"
       },
@@ -170,10 +169,6 @@
       {
         "id": "urn:ngm:class:poisson-process",
         "label": "Poisson Process"
-      },
-      {
-        "id": "urn:ngm:class:sample-path",
-        "label": "Sample Path"
       }
     ],
     "requires": [
@@ -194,6 +189,10 @@
         "label": "Probability Space"
       },
       {
+        "id": "urn:ngm:class:probability-theory",
+        "label": "Probability Theory"
+      },
+      {
         "id": "urn:ngm:class:sigma-algebra",
         "label": "Sigma-Algebra"
       },
@@ -204,20 +203,20 @@
       {
         "id": "urn:ngm:class:calculus",
         "label": "Calculus"
-      },
-      {
-        "id": "urn:ngm:class:linear-algebra",
-        "label": "Linear Algebra"
       }
     ],
     "enables": [
+      {
+        "id": "urn:ngm:class:bayesian-inference",
+        "label": "Bayesian Inference"
+      },
       {
         "id": "urn:ngm:class:bayesian-optimisation",
         "label": "Bayesian Optimisation"
       },
       {
-        "id": "urn:ngm:class:diffusion-models",
-        "label": "Diffusion Models"
+        "id": "urn:ngm:class:diffusion-model",
+        "label": "Diffusion Model"
       },
       {
         "id": "urn:ngm:class:financial-derivatives-pricing",
@@ -236,18 +235,18 @@
         "label": "Neural SDE"
       },
       {
-        "id": "urn:ngm:class:reinforcement-learning",
-        "label": "Reinforcement Learning"
-      },
-      {
-        "id": "urn:ngm:class:uncertainty-quantification",
-        "label": "Uncertainty Quantification"
+        "id": "urn:ngm:class:quantitative-finance",
+        "label": "Quantitative Finance"
       }
     ],
     "dependsOn": [
       {
         "id": "urn:ngm:class:differential-equations",
         "label": "Differential Equations"
+      },
+      {
+        "id": "urn:ngm:class:filtration",
+        "label": "Filtration"
       },
       {
         "id": "urn:ngm:class:functional-analysis",
@@ -270,12 +269,8 @@
         "label": "Real Analysis"
       },
       {
-        "id": "urn:ngm:class:numerical-integration",
-        "label": "Numerical Integration"
-      },
-      {
-        "id": "urn:ngm:class:set-theory",
-        "label": "Axiomatic Set Theory"
+        "id": "urn:ngm:class:sigma-algebra",
+        "label": "Sigma-Algebra"
       }
     ],
     "implements": [
@@ -318,6 +313,10 @@
         "label": "Autoregressive Model"
       },
       {
+        "id": "urn:ngm:class:chaos-theory",
+        "label": "Chaos Theory"
+      },
+      {
         "id": "urn:ngm:class:deterministic-dynamical-system",
         "label": "Deterministic Dynamical System"
       },
@@ -330,20 +329,16 @@
         "label": "Ordinary Differential Equation"
       },
       {
+        "id": "urn:ngm:class:algebraic-topology",
+        "label": "Algebraic Topology"
+      },
+      {
         "id": "urn:ngm:class:discrete-event-simulation",
         "label": "Discrete Event Simulation"
       },
       {
-        "id": "urn:ngm:class:statistical-learning-theory",
-        "label": "Statistical Learning"
-      },
-      {
-        "id": "urn:ngm:class:symbolic-ai",
-        "label": "Symbolic AI"
-      },
-      {
-        "id": "urn:ngm:class:deterministic-computation",
-        "label": "Deterministic Computation"
+        "id": "urn:ngm:class:equilibrium-analysis",
+        "label": "Equilibrium Analysis"
       }
     ],
     "bridgesTo": [
@@ -352,32 +347,32 @@
         "label": "Data Management"
       },
       {
-        "id": "urn:ngm:class:functional-analysis",
-        "label": "Functional Analysis"
+        "id": "urn:ngm:class:diffusion-model",
+        "label": "Diffusion Model"
       },
       {
-        "id": "urn:ngm:class:quantitative-finance",
-        "label": "Quantitative Finance"
+        "id": "urn:ngm:class:machine-learning",
+        "label": "Machine Learning"
       },
       {
-        "id": "urn:ngm:class:quantum-mechanics",
-        "label": "Quantum Mechanics"
+        "id": "urn:ngm:class:statistical-mechanics",
+        "label": "Statistical Mechanics"
       },
       {
-        "id": "urn:ngm:class:conformal-prediction",
-        "label": "Conformal Prediction"
+        "id": "urn:ngm:class:time-series",
+        "label": "Time Series"
       },
       {
-        "id": "urn:ngm:class:diffusion-models",
-        "label": "Diffusion Models"
+        "id": "urn:ngm:class:time-series-analysis",
+        "label": "Time Series Analysis"
       },
       {
-        "id": "urn:ngm:class:financial-mathematics",
-        "label": "Financial Mathematics"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
-        "id": "urn:ngm:class:signal-processing",
-        "label": "Signal Processing"
+        "id": "urn:ngm:class:robotics",
+        "label": "Robotics"
       }
     ],
     "uses": [
@@ -390,28 +385,28 @@
         "label": "Kernel Methods"
       },
       {
+        "id": "urn:ngm:class:markov-decision-process",
+        "label": "Markov Decision Process"
+      },
+      {
         "id": "urn:ngm:class:monte-carlo-methods",
         "label": "Monte Carlo Methods"
+      },
+      {
+        "id": "urn:ngm:class:random-variable",
+        "label": "Random Variable"
       },
       {
         "id": "urn:ngm:class:stochastic-gradient-descent",
         "label": "Stochastic Gradient Descent"
       },
       {
+        "id": "urn:ngm:class:time-series-analysis",
+        "label": "Time-Series Analysis"
+      },
+      {
         "id": "urn:ngm:class:variational-inference",
         "label": "Variational Inference"
-      },
-      {
-        "id": "urn:ngm:class:wiener-process",
-        "label": "Wiener Process"
-      },
-      {
-        "id": "urn:ngm:class:koopman-operator",
-        "label": "Koopman Operator"
-      },
-      {
-        "id": "urn:ngm:class:lyapunov-function",
-        "label": "Lyapunov Function"
       }
     ],
     "supports": [
@@ -466,20 +461,20 @@
         "label": "Stochastic Processes and their Applications"
       },
       {
+        "id": "urn:ngm:class:aleksandr-lyapunov",
+        "label": "Aleksandr Lyapunov"
+      },
+      {
+        "id": "urn:ngm:class:george-birkhoff",
+        "label": "George Birkhoff"
+      },
+      {
+        "id": "urn:ngm:class:henri-poincare",
+        "label": "Henri Poincare"
+      },
+      {
         "id": "urn:ngm:class:ieee-control-systems-society",
         "label": "IEEE Control Systems Society"
-      },
-      {
-        "id": "urn:ngm:class:ifac",
-        "label": "IFAC"
-      },
-      {
-        "id": "urn:ngm:class:society-for-industrial-and-applied-mathematics",
-        "label": "Society for Industrial and Applied Mathematics"
-      },
-      {
-        "id": "urn:ngm:class:iso-iec",
-        "label": "ISO/IEC"
       }
     ],
     "partOf": [
@@ -506,8 +501,16 @@
         "label": "Deep Learning"
       },
       {
-        "id": "urn:ngm:class:diffusion-models",
-        "label": "Diffusion Models"
+        "id": "urn:ngm:class:diffusion-model",
+        "label": "Diffusion Model"
+      },
+      {
+        "id": "urn:ngm:class:ergodic-theory",
+        "label": "Ergodic Theory"
+      },
+      {
+        "id": "urn:ngm:class:gaussian-process",
+        "label": "Gaussian Processes"
       },
       {
         "id": "urn:ngm:class:information-theory",
@@ -520,14 +523,6 @@
       {
         "id": "urn:ngm:class:statistical-physics",
         "label": "Statistical Physics"
-      },
-      {
-        "id": "urn:ngm:class:ai-application",
-        "label": "AI Application"
-      },
-      {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
       }
     ]
   },

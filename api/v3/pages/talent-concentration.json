@@ -206,8 +206,8 @@
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:ai-model-development",
-        "label": "AI Model Development"
+        "id": "urn:ngm:class:ai-development",
+        "label": "AI Development"
       },
       {
         "id": "urn:ngm:class:ai-safety-research",
@@ -282,8 +282,8 @@
         "label": "Immigration Policy"
       },
       {
-        "id": "urn:ngm:class:national-ai-strategies",
-        "label": "National AI Strategies"
+        "id": "urn:ngm:class:national-ai-strategy",
+        "label": "National Ai Strategy"
       },
       {
         "id": "urn:ngm:class:auction-theory",
@@ -324,8 +324,8 @@
         "label": "Pure Engineering"
       },
       {
-        "id": "urn:ngm:class:technical-standards",
-        "label": "Technical Standards"
+        "id": "urn:ngm:class:technical-standard",
+        "label": "Technical Standard"
       },
       {
         "id": "urn:ngm:class:pervasive-computing",
@@ -404,8 +404,8 @@
         "label": "Simulation"
       },
       {
-        "id": "urn:ngm:class:agent-based-models",
-        "label": "Agent-Based Models"
+        "id": "urn:ngm:class:agent-based-modelling",
+        "label": "Agent-Based Modelling"
       }
     ],
     "supports": [
@@ -448,20 +448,20 @@
         "label": "AI Policy"
       },
       {
-        "id": "urn:ngm:class:national-ai-strategies",
-        "label": "National AI Strategies"
+        "id": "urn:ngm:class:national-ai-strategy",
+        "label": "National Ai Strategy"
+      },
+      {
+        "id": "urn:ngm:class:bank-for-international-settlements",
+        "label": "Bank for International Settlements"
       },
       {
         "id": "urn:ngm:class:bank-of-england",
         "label": "Bank of England"
       },
       {
-        "id": "urn:ngm:class:bis",
-        "label": "BIS"
-      },
-      {
-        "id": "urn:ngm:class:financial-conduct-authority",
-        "label": "Financial Conduct Authority"
+        "id": "urn:ngm:class:fca",
+        "label": "FCA"
       },
       {
         "id": "urn:ngm:class:hm-treasury",

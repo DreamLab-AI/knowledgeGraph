@@ -14,16 +14,16 @@ is-a:
 hasPart:
   - urn:ngm:class:force-torque-sensor
   - urn:ngm:class:end-effector
-  - urn:ngm:class:collision-detection-system
+  - urn:ngm:class:collision-detection
 requires:
   - urn:ngm:class:iso-ts-15066
   - urn:ngm:class:rb-0094-power-and-force-limiting
   - urn:ngm:class:rb-0105-speed-and-separation-monitoring
   - urn:ngm:class:force-torque-sensor
   - urn:ngm:class:safety-controller
-  - urn:ngm:class:iso-ts-15066
-  - urn:ngm:class:sensors
-  - urn:ngm:class:actuators
+  - urn:ngm:class:sensor
+  - urn:ngm:class:actuator
+  - urn:ngm:class:rb-0089-risk-assessment
 enables:
   - urn:ngm:class:human-robot-collaboration
   - urn:ngm:class:flexible-assembly
@@ -32,6 +32,9 @@ enables:
 implements:
   - urn:ngm:class:iso-10218
   - urn:ngm:class:rb-0104-hand-guiding
+  - urn:ngm:class:rb-0103-collaborative-operation
+  - urn:ngm:class:rb-0093-speed-limitation
+  - urn:ngm:class:rb-0094-power-and-force-limiting
 contrastsWith:
   - urn:ngm:class:autonomous-mobile-robots
 bridgesTo:
@@ -46,11 +49,16 @@ uses:
 standardizedBy:
   - urn:ngm:class:iso
   - urn:ngm:class:ieee
+  - urn:ngm:class:iso-ts-15066
+  - urn:ngm:class:rb-0087-safety-standard
 partOf:
-  - urn:ngm:class:collaborative-systems-modality
   - urn:ngm:class:collaborative-systems-modality
 relatedTo:
   - urn:ngm:class:teleoperation
+  - urn:ngm:class:robo-robot-type
+  - urn:ngm:class:impedance-control
+  - urn:ngm:class:rb-0105-speed-and-separation-monitoring
+  - urn:ngm:class:human-robot-interaction
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

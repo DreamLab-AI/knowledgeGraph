@@ -4,18 +4,18 @@
   "slug": "evaluation-metric",
   "public": true,
   "classIri": "urn:ngm:class:evaluation-metric",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "An evaluation metric is a quantitative or qualitative measure used to assess the performance, quality, or behaviour of a machine learning model, algorithm, or system against a defined objective. Metrics are computed over held-out test data or through human judgement protocols and provide the empirical basis for model comparison, selection, and deployment decisions. The choice of metric directly shapes what properties a model optimises for during training and what trade-offs are made between competing objectives such as accuracy, fairness, and calibration. Metric selection is therefore a first-class design decision whose consequences cascade from training dynamics through to safety, governance, and societal impact.",
+  "definition": "An evaluation metric is a quantitative score used to judge how well a machine learning model or AI system performs a defined task, computed on held-out data, against reference answers or through structured human judgement. Unlike a training loss, it need not be differentiable and is chosen to reflect what matters in deployment. Metric choice shapes model selection, tuning, comparison, reporting and regulatory documentation.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:performance-metrics",
@@ -96,14 +96,6 @@
       {
         "id": "urn:ngm:class:test-dataset",
         "label": "Test Dataset"
-      },
-      {
-        "id": "urn:ngm:class:evaluation-harness",
-        "label": "Evaluation Protocol"
-      },
-      {
-        "id": "urn:ngm:class:ground-truth-labels",
-        "label": "Ground Truth Label"
       },
       {
         "id": "urn:ngm:class:evaluation-harness",
@@ -232,10 +224,6 @@
         "label": "Responsible AI"
       },
       {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
-      },
-      {
         "id": "urn:ngm:class:regulatory-compliance",
         "label": "Regulatory Compliance"
       },
@@ -247,7 +235,7 @@
     "standardizedBy": [
       {
         "id": "urn:ngm:class:iso-iec-22989-2022",
-        "label": "ISO IEC 22989 2022"
+        "label": "ISO-IEC 22989 2022"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -289,19 +277,11 @@
         "label": "Model Card"
       },
       {
-        "id": "urn:ngm:class:goodhart-s-law",
-        "label": "Goodhart's Law"
-      },
-      {
-        "id": "urn:ngm:class:ai-model-card",
-        "label": "Model Card"
-      },
-      {
         "id": "urn:ngm:class:data-drift",
         "label": "Data Drift"
       },
       {
-        "id": "urn:ngm:class:distributional-shift",
+        "id": "urn:ngm:class:distribution-shift",
         "label": "Distributional Shift"
       }
     ]
@@ -390,16 +370,16 @@
         "label": "Training Data"
       },
       {
+        "id": "urn:ngm:class:ai-model-card",
+        "label": "Model Card"
+      },
+      {
+        "id": "urn:ngm:class:calibration",
+        "label": "Calibration"
+      },
+      {
         "id": "urn:ngm:class:empirical-experimental-design-tracking",
         "label": "Experiment Tracking"
-      },
-      {
-        "id": "urn:ngm:class:ground-truth",
-        "label": "Ground Truth"
-      },
-      {
-        "id": "urn:ngm:class:labelled-data",
-        "label": "Labelled Data"
       }
     ],
     "enables": [
@@ -442,16 +422,24 @@
         "label": "Logging"
       },
       {
-        "id": "urn:ngm:class:logging",
-        "label": "Logging"
-      },
-      {
         "id": "urn:ngm:class:observability",
         "label": "Observability"
       },
       {
+        "id": "urn:ngm:class:large-language-model",
+        "label": "Large Language Model"
+      },
+      {
         "id": "urn:ngm:class:machine-learning-discipline-pipeline",
         "label": "Machine Learning Pipeline"
+      },
+      {
+        "id": "urn:ngm:class:reinforcement-learning-from-human-feedback",
+        "label": "Reinforcement Learning from Human Feedback"
+      },
+      {
+        "id": "urn:ngm:class:reward-model",
+        "label": "Reward Model"
       },
       {
         "id": "urn:ngm:class:training-data",
@@ -460,17 +448,29 @@
       {
         "id": "urn:ngm:class:data-pipeline",
         "label": "Data Pipeline"
-      },
-      {
-        "id": "urn:ngm:class:feature-engineering",
-        "label": "Feature Engineering"
-      },
-      {
-        "id": "urn:ngm:class:active-learning",
-        "label": "Active Learning"
       }
     ],
     "implements": [
+      {
+        "id": "urn:ngm:class:adversarial-testing",
+        "label": "Adversarial Evaluation"
+      },
+      {
+        "id": "urn:ngm:class:bradley-terry-model",
+        "label": "Bradley-Terry Model"
+      },
+      {
+        "id": "urn:ngm:class:dynamic-evaluation",
+        "label": "Dynamic Evaluation"
+      },
+      {
+        "id": "urn:ngm:class:elo-rating",
+        "label": "ELO Rating"
+      },
+      {
+        "id": "urn:ngm:class:uncertainty-quantification",
+        "label": "Uncertainty Quantification"
+      },
       {
         "id": "urn:ngm:class:active-learning",
         "label": "Active Learning"
@@ -482,26 +482,6 @@
       {
         "id": "urn:ngm:class:backpropagation",
         "label": "Backpropagation"
-      },
-      {
-        "id": "urn:ngm:class:bayesian-inference",
-        "label": "Bayesian Inference"
-      },
-      {
-        "id": "urn:ngm:class:continual-learning",
-        "label": "Continual Learning"
-      },
-      {
-        "id": "urn:ngm:class:data-driven-learning",
-        "label": "Data-Driven Learning"
-      },
-      {
-        "id": "urn:ngm:class:reinforcement-learning",
-        "label": "Reinforcement Learning"
-      },
-      {
-        "id": "urn:ngm:class:transformer-architecture",
-        "label": "Transformer Architecture"
       }
     ],
     "contrastsWith": [
@@ -514,6 +494,18 @@
         "label": "Qualitative Assessment"
       },
       {
+        "id": "urn:ngm:class:benchmark-contamination",
+        "label": "Benchmark Contamination"
+      },
+      {
+        "id": "urn:ngm:class:benchmark-saturation",
+        "label": "Benchmark Saturation"
+      },
+      {
+        "id": "urn:ngm:class:goodhart-s-law",
+        "label": "Goodhart's Law"
+      },
+      {
         "id": "urn:ngm:class:model-training",
         "label": "Model Training"
       },
@@ -524,14 +516,6 @@
       {
         "id": "urn:ngm:class:expert-systems",
         "label": "Expert System"
-      },
-      {
-        "id": "urn:ngm:class:rule-based-systems",
-        "label": "Rule-Based System"
-      },
-      {
-        "id": "urn:ngm:class:symbolic-ai",
-        "label": "Symbolic AI"
       }
     ],
     "bridgesTo": [
@@ -578,28 +562,28 @@
         "label": "Statistical Testing"
       },
       {
+        "id": "urn:ngm:class:aime",
+        "label": "AIME"
+      },
+      {
+        "id": "urn:ngm:class:arena-hard",
+        "label": "Arena-Hard"
+      },
+      {
         "id": "urn:ngm:class:benchmarks",
         "label": "Benchmarks"
+      },
+      {
+        "id": "urn:ngm:class:chatbot-arena",
+        "label": "Chatbot Arena"
       },
       {
         "id": "urn:ngm:class:cross-validation",
         "label": "Cross-Validation"
       },
       {
-        "id": "urn:ngm:class:test-dataset",
-        "label": "Test Dataset"
-      },
-      {
-        "id": "urn:ngm:class:bayesian-inference",
-        "label": "Bayesian Inference"
-      },
-      {
-        "id": "urn:ngm:class:feature-engineering",
-        "label": "Feature Engineering"
-      },
-      {
-        "id": "urn:ngm:class:gradient-descent",
-        "label": "Gradient Descent"
+        "id": "urn:ngm:class:eleutherai-lm-evaluation-harness",
+        "label": "EleutherAI LM Evaluation Harness"
       }
     ],
     "supports": [
@@ -616,30 +600,30 @@
         "label": "Monitoring Dashboard"
       },
       {
+        "id": "urn:ngm:class:ai-benchmark-epistemological-critique",
+        "label": "AI Benchmark Epistemological Critique"
+      },
+      {
+        "id": "urn:ngm:class:bias",
+        "label": "Bias"
+      },
+      {
+        "id": "urn:ngm:class:distribution-shift",
+        "label": "Distribution Shift"
+      },
+      {
         "id": "urn:ngm:class:decision-support",
         "label": "Decision Support"
       },
       {
         "id": "urn:ngm:class:intelligent-automation",
         "label": "Intelligent Automation"
-      },
-      {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
-      },
-      {
-        "id": "urn:ngm:class:ai-ethics",
-        "label": "AI Ethics"
-      },
-      {
-        "id": "urn:ngm:class:ai-policy",
-        "label": "AI Policy"
       }
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:alan-turing-institute",
@@ -694,10 +678,6 @@
       "label": "ADE20K"
     },
     {
-      "slug": "ai-evaluation",
-      "label": "AI Evaluation"
-    },
-    {
       "slug": "arc-agi",
       "label": "ARC-AGI"
     },
@@ -712,6 +692,10 @@
     {
       "slug": "auto-ml",
       "label": "AutoML"
+    },
+    {
+      "slug": "bertscore",
+      "label": "BERTScore"
     },
     {
       "slug": "benchmark-dataset",
@@ -734,8 +718,32 @@
       "label": "FID Benchmark Protocol"
     },
     {
+      "slug": "goodhart-s-law",
+      "label": "Goodhart's Law"
+    },
+    {
       "slug": "learning-algorithm",
       "label": "Learning Algorithm"
+    },
+    {
+      "slug": "model-evaluation",
+      "label": "Model Evaluation"
+    },
+    {
+      "slug": "multi-label-classification",
+      "label": "Multi-Label Classification"
+    },
+    {
+      "slug": "rouge",
+      "label": "ROUGE"
+    },
+    {
+      "slug": "source-separation",
+      "label": "Source Separation"
+    },
+    {
+      "slug": "trec-deep-learning-track",
+      "label": "TREC Deep Learning Track"
     },
     {
       "slug": "time-series-forecasting",
@@ -750,5 +758,147 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/P02-1040"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/W04-1013"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://openreview.net/forum?id=SkeHuCVFDr"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/2020.acl-main.704"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://papers.nips.cc/paper/2017/hash/8a1d694707eb0fefe65871369074926d-Abstract.html"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1511.01844"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/1143844.1143874"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1706.04599"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://papers.nips.cc/paper/2016/hash/9d2682367c3935defcb1f9e247a97c0d-Abstract.html"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1808.00023"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://openreview.net/forum?id=rJ4km2R5t7"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2009.03300"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2206.04615"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2211.09110"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/2021.naacl-main.316"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.nist.gov/document/caisi-evaluation-deepseek-ai-models-report"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2405.00332"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/P18-1128"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.nist.gov/news-events/news/2026/01/towards-best-practices-automated-benchmark-evaluations"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.nist.gov/news-events/news/2026/02/international-network-advanced-ai-measurement-evaluation-and-science"
+    },
+    {
+      "id": "21",
+      "rel": "standard",
+      "resource": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.200-2.ipd.pdf"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2306.05685"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://www.aisi.gov.uk/blog/inspect-evals"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/3287560.3287596"
+    },
+    {
+      "id": "25",
+      "rel": "standard",
+      "resource": "https://doi.org/10.6028/NIST.AI.100-1"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/navigating-ai-act"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://arxiv.org/pdf/2604.04604"
+    },
+    {
+      "id": "28",
+      "rel": "standard",
+      "resource": "https://publications.europa.eu/resource/cellar/b459c07f-86fb-11f1-bf5e-01aa75ed71a1.0006.01/DOC_1"
+    }
+  ]
 }

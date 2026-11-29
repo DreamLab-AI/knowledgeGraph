@@ -50,8 +50,8 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:zero-trust-architecture-zta",
-        "label": "Zero-Trust Architecture (ZTA)"
+        "id": "urn:ngm:class:zero-trust-architecture",
+        "label": "Zero Trust Architecture"
       },
       {
         "id": "urn:ngm:class:privacy-enhancing-computation-pec",
@@ -191,8 +191,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",
@@ -390,8 +390,8 @@
       "label": "Token Custody Service"
     },
     {
-      "slug": "zero-trust-architecture-zta",
-      "label": "Zero-Trust Architecture (ZTA)"
+      "slug": "zero-trust-architecture",
+      "label": "Zero Trust Architecture"
     }
   ],
   "backlinks": [],

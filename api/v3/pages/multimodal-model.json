@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:lcr-swarm/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A machine learning model that ingests, aligns, or generates information across two or more modalities \u2014 text, images, audio, video, or 3D \u2014 within a single architecture, typically by encoding each modality into a shared representation space processed by a transformer backbone. Spanning contrastive dual encoders such as CLIP, text-to-image generators, and natively multimodal frontier models like GPT-4o and Gemini, multimodal models underpin image understanding, cross-modal search, and modern creative tooling.",
+  "definition": "A multimodal model is a machine-learning system that ingests, aligns or generates information in two or more modalities, such as text, images, audio, video and sensor data, within one architecture. Modality-specific encoders or tokenisers map each input into a shared representation, usually processed by a transformer backbone. The family spans contrastive dual encoders, language models extended with vision, natively multimodal frontier models and cross-modal generators.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:foundation-model",
@@ -42,24 +42,16 @@
       {
         "id": "urn:ngm:class:projection-layer",
         "label": "Projection Layer"
-      },
-      {
-        "id": "urn:ngm:class:decoder",
-        "label": "Multimodal Decoder"
       }
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
         "id": "urn:ngm:class:cross-attention",
         "label": "Cross Attention"
-      },
-      {
-        "id": "urn:ngm:class:training-data",
-        "label": "Paired Training Data"
       },
       {
         "id": "urn:ngm:class:training-data",
@@ -88,11 +80,7 @@
         "label": "Image Captioning"
       },
       {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Audio-Visual Speech Recognition"
-      },
-      {
-        "id": "urn:ngm:class:speech-recognition",
+        "id": "urn:ngm:class:automatic-speech-recognition",
         "label": "Audio-Visual Speech Recognition"
       },
       {
@@ -120,8 +108,8 @@
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:transformer",
-        "label": "Transformer"
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
       },
       {
         "id": "urn:ngm:class:encoder",
@@ -138,10 +126,6 @@
       {
         "id": "urn:ngm:class:embedding-space",
         "label": "Embedding Space"
-      },
-      {
-        "id": "urn:ngm:class:encoder",
-        "label": "Vision Encoder"
       }
     ],
     "supports": [],
@@ -161,8 +145,8 @@
         "label": "CLIP"
       },
       {
-        "id": "urn:ngm:class:diffusion-models",
-        "label": "Diffusion Models"
+        "id": "urn:ngm:class:diffusion-model",
+        "label": "Diffusion Model"
       },
       {
         "id": "urn:ngm:class:instruction-tuning",
@@ -207,11 +191,6 @@
       "slug": "machine-learning"
     },
     {
-      "id": "urn:ngm:class:machine-learning-discipline-models",
-      "label": "Machine Learning Models",
-      "slug": "machine-learning-discipline-models"
-    },
-    {
       "id": "urn:ngm:class:model",
       "label": "Model",
       "slug": "model"
@@ -241,6 +220,10 @@
         "label": "Transformer Architecture"
       },
       {
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
+      },
+      {
         "id": "urn:ngm:class:computer-vision",
         "label": "Computer Vision"
       },
@@ -251,10 +234,6 @@
       {
         "id": "urn:ngm:class:natural-language-processing",
         "label": "Natural Language Processing"
-      },
-      {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
       }
     ],
     "requires": [
@@ -271,6 +250,14 @@
         "label": "Self-Supervised Learning"
       },
       {
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
+      },
+      {
+        "id": "urn:ngm:class:large-language-model",
+        "label": "Large Language Model"
+      },
+      {
         "id": "urn:ngm:class:computational-infrastructure",
         "label": "Computational Infrastructure"
       },
@@ -281,14 +268,6 @@
       {
         "id": "urn:ngm:class:compute-infrastructure",
         "label": "Compute Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:loss-function",
-        "label": "Loss Function"
-      },
-      {
-        "id": "urn:ngm:class:big-data",
-        "label": "Big Data"
       }
     ],
     "enables": [
@@ -339,34 +318,34 @@
         "label": "Transfer Learning"
       },
       {
+        "id": "urn:ngm:class:data-preprocessing",
+        "label": "Data Preprocessing"
+      },
+      {
+        "id": "urn:ngm:class:hyperparameter-tuning",
+        "label": "Hyperparameter Tuning"
+      },
+      {
+        "id": "urn:ngm:class:loss-function",
+        "label": "Loss Function"
+      },
+      {
         "id": "urn:ngm:class:optimisation-algorithm",
         "label": "Optimisation Algorithm"
       },
       {
         "id": "urn:ngm:class:supervised-learning",
         "label": "Supervised Learning"
-      },
-      {
-        "id": "urn:ngm:class:model-training",
-        "label": "Model Training"
-      },
-      {
-        "id": "urn:ngm:class:representation-learning",
-        "label": "Representation Learning"
-      },
-      {
-        "id": "urn:ngm:class:data-pipeline",
-        "label": "Data Pipeline"
       }
     ],
     "implements": [
       {
-        "id": "urn:ngm:class:statistical-learning-theory",
-        "label": "Statistical Learning Theory"
-      },
-      {
         "id": "urn:ngm:class:reinforcement-learning",
         "label": "Reinforcement Learning"
+      },
+      {
+        "id": "urn:ngm:class:statistical-learning-theory",
+        "label": "Statistical Learning Theory"
       },
       {
         "id": "urn:ngm:class:supervised-learning",
@@ -403,16 +382,16 @@
         "label": "Task-Specific Model"
       },
       {
+        "id": "urn:ngm:class:expert-systems",
+        "label": "Expert System"
+      },
+      {
         "id": "urn:ngm:class:rule-based-systems",
         "label": "Rule-Based System"
       },
       {
         "id": "urn:ngm:class:symbolic-ai",
         "label": "Symbolic AI"
-      },
-      {
-        "id": "urn:ngm:class:expert-systems",
-        "label": "Expert System"
       }
     ],
     "bridgesTo": [
@@ -445,8 +424,8 @@
         "label": "Telecollaboration"
       },
       {
-        "id": "urn:ngm:class:large-language-model",
-        "label": "Large Language Model"
+        "id": "urn:ngm:class:artificial-intelligence",
+        "label": "Artificial Intelligence"
       }
     ],
     "uses": [
@@ -459,7 +438,7 @@
         "label": "Domain Adaptation"
       },
       {
-        "id": "urn:ngm:class:lo-ra-fine-tuning",
+        "id": "urn:ngm:class:low-rank-adaptation",
         "label": "LoRA Fine-Tuning"
       },
       {
@@ -497,30 +476,30 @@
         "label": "Prompt Engineering"
       },
       {
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
+      },
+      {
         "id": "urn:ngm:class:edge-deployment",
         "label": "Edge Deployment"
-      },
-      {
-        "id": "urn:ngm:class:model-inference",
-        "label": "Model Inference"
-      },
-      {
-        "id": "urn:ngm:class:fine-tuning",
-        "label": "Fine-Tuning"
       },
       {
         "id": "urn:ngm:class:inference",
         "label": "Inference"
       },
       {
-        "id": "urn:ngm:class:decision-support",
-        "label": "Decision Support"
+        "id": "urn:ngm:class:natural-language-processing",
+        "label": "Natural Language Processing"
+      },
+      {
+        "id": "urn:ngm:class:fine-tuning",
+        "label": "Fine-Tuning"
       }
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -559,12 +538,16 @@
         "label": "Deep Learning"
       },
       {
-        "id": "urn:ngm:class:diffusion-model",
-        "label": "Diffusion Model"
-      },
-      {
         "id": "urn:ngm:class:generative-model",
         "label": "Generative Model"
+      },
+      {
+        "id": "urn:ngm:class:ai-model-architecture",
+        "label": "AI Model Architecture"
+      },
+      {
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       },
       {
         "id": "urn:ngm:class:neural-network",
@@ -573,10 +556,6 @@
       {
         "id": "urn:ngm:class:sensor-fusion",
         "label": "Sensor Fusion"
-      },
-      {
-        "id": "urn:ngm:class:attention-mechanism",
-        "label": "Attention Mechanism"
       }
     ]
   },
@@ -586,7 +565,7 @@
       "label": "Foundation Model"
     },
     {
-      "slug": "transformer",
+      "slug": "transformer-architecture",
       "label": "Transformer"
     },
     {
@@ -620,6 +599,10 @@
   ],
   "backlinks": [
     {
+      "slug": "alternative-text",
+      "label": "Alternative Text"
+    },
+    {
       "slug": "control-net",
       "label": "controlnet"
     },
@@ -630,11 +613,105 @@
     {
       "slug": "creative-tools",
       "label": "creative tools"
+    },
+    {
+      "slug": "helm",
+      "label": "HELM"
+    },
+    {
+      "slug": "imagenet",
+      "label": "ImageNet"
+    },
+    {
+      "slug": "source-separation",
+      "label": "Source Separation"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2010.11929"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2212.04356"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2103.00020"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2303.15343"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2204.14198"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2301.12597"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2304.08485"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2405.09818"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2312.11805"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2410.21276"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2112.10752"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2302.05543"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2307.15818"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://github.com/zli12321/Vision-Language-Models-Overview"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2311.16502"
+    },
+    {
+      "id": "16",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    }
+  ]
 }

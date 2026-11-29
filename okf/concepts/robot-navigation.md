@@ -18,17 +18,17 @@ enables:
   - urn:ngm:class:autonomous-navigation
   - urn:ngm:class:mobile-robot
 dependsOn:
-  - urn:ngm:class:robot-perception
-  - urn:ngm:class:environmental-mapping
+  - urn:ngm:class:robotics-perception
+  - urn:ngm:class:environment-mapping
 implements:
   - urn:ngm:class:motion-planning
 uses:
-  - urn:ngm:class:slam
+  - urn:ngm:class:simultaneous-localisation-and-mapping
   - urn:ngm:class:sensor-fusion
   - urn:ngm:class:lidar
   - urn:ngm:class:odometry
 supports:
-  - urn:ngm:class:wheeled-mobile-robot
+  - urn:ngm:class:wheeled-robot
   - urn:ngm:class:manipulation
 partOf:
   - urn:ngm:class:robotics

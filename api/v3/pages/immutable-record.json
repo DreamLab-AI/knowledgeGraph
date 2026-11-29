@@ -30,8 +30,8 @@
     "requires": [],
     "enables": [
       {
-        "id": "urn:ngm:class:audit-log",
-        "label": "Audit Log"
+        "id": "urn:ngm:class:audit-logging",
+        "label": "Audit Logging"
       },
       {
         "id": "urn:ngm:class:data-provenance",
@@ -204,36 +204,36 @@
   "inheritedRelations": {
     "hasPart": [
       {
+        "id": "urn:ngm:class:block-structure",
+        "label": "Block Structure"
+      },
+      {
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
+      },
+      {
         "id": "urn:ngm:class:consensus-mechanism",
         "label": "Consensus Mechanism"
+      },
+      {
+        "id": "urn:ngm:class:consensus-protocol",
+        "label": "Consensus Protocol"
       },
       {
         "id": "urn:ngm:class:cryptographic-hash",
         "label": "Cryptographic Hash"
       },
       {
-        "id": "urn:ngm:class:notary-service",
-        "label": "Notary Service"
+        "id": "urn:ngm:class:cryptographic-hash-function",
+        "label": "Cryptographic Hash Function"
       },
       {
-        "id": "urn:ngm:class:peer-to-peer-network",
-        "label": "Peer-to-Peer Network"
+        "id": "urn:ngm:class:distributed-network",
+        "label": "Distributed Network"
       },
       {
-        "id": "urn:ngm:class:state-transition-function",
-        "label": "State Transition Function"
-      },
-      {
-        "id": "urn:ngm:class:transaction-pool",
-        "label": "Transaction Pool"
-      },
-      {
-        "id": "urn:ngm:class:validator-set",
-        "label": "Validator Set"
-      },
-      {
-        "id": "urn:ngm:class:tensor",
-        "label": "Tensor"
+        "id": "urn:ngm:class:merkle-tree",
+        "label": "Merkle Tree"
       }
     ],
     "requires": [
@@ -242,32 +242,32 @@
         "label": "Byzantine Fault Tolerance"
       },
       {
+        "id": "urn:ngm:class:cryptographic-algorithm",
+        "label": "Cryptographic Algorithm"
+      },
+      {
         "id": "urn:ngm:class:cryptographic-primitive",
         "label": "Cryptographic Primitive"
       },
       {
-        "id": "urn:ngm:class:digital-signatures",
-        "label": "Digital Signatures"
+        "id": "urn:ngm:class:digital-signature",
+        "label": "Digital Signature"
       },
       {
         "id": "urn:ngm:class:network-layer",
         "label": "Network Layer"
       },
       {
+        "id": "urn:ngm:class:network-protocol",
+        "label": "Network Protocol"
+      },
+      {
         "id": "urn:ngm:class:node-software",
         "label": "Node Software"
       },
       {
-        "id": "urn:ngm:class:time-ordering",
-        "label": "Time Ordering"
-      },
-      {
-        "id": "urn:ngm:class:data-integrity",
-        "label": "Data Integrity"
-      },
-      {
-        "id": "urn:ngm:class:algorithm",
-        "label": "Algorithm"
+        "id": "urn:ngm:class:peer-to-peer-network",
+        "label": "Peer-to-Peer Network"
       }
     ],
     "enables": [
@@ -284,30 +284,42 @@
         "label": "Cross-Border Payments"
       },
       {
+        "id": "urn:ngm:class:cryptocurrency",
+        "label": "Cryptocurrency"
+      },
+      {
+        "id": "urn:ngm:class:decentralised-application",
+        "label": "Decentralised Application"
+      },
+      {
+        "id": "urn:ngm:class:decentralised-finance",
+        "label": "Decentralised Finance"
+      },
+      {
+        "id": "urn:ngm:class:digital-asset",
+        "label": "Digital Asset"
+      },
+      {
         "id": "urn:ngm:class:neural-network-text-tokenisation",
         "label": "Neural Network Text Tokenisation"
-      },
-      {
-        "id": "urn:ngm:class:programmable-money",
-        "label": "Programmable Money"
-      },
-      {
-        "id": "urn:ngm:class:real-time-gross-settlement",
-        "label": "Real-Time Gross Settlement"
-      },
-      {
-        "id": "urn:ngm:class:state-synchronisation",
-        "label": "State Synchronisation"
-      },
-      {
-        "id": "urn:ngm:class:transaction-history",
-        "label": "Transaction History"
       }
     ],
     "dependsOn": [
       {
         "id": "urn:ngm:class:cryptographic-hash-function",
         "label": "Cryptographic Hash Function"
+      },
+      {
+        "id": "urn:ngm:class:cryptography",
+        "label": "Cryptography"
+      },
+      {
+        "id": "urn:ngm:class:data-replication",
+        "label": "Data Replication"
+      },
+      {
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:governance-framework",
@@ -318,27 +330,19 @@
         "label": "Network Connectivity"
       },
       {
+        "id": "urn:ngm:class:network-infrastructure",
+        "label": "Network Infrastructure"
+      },
+      {
         "id": "urn:ngm:class:node-operators",
         "label": "Node Operators"
-      },
-      {
-        "id": "urn:ngm:class:public-key-cryptography",
-        "label": "Public Key Cryptography"
-      },
-      {
-        "id": "urn:ngm:class:memory-allocation",
-        "label": "Memory Allocation"
-      },
-      {
-        "id": "urn:ngm:class:type-system",
-        "label": "Type System"
-      },
-      {
-        "id": "urn:ngm:class:byzantine-generals-problem",
-        "label": "Byzantine Generals Problem"
       }
     ],
     "implements": [
+      {
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
+      },
       {
         "id": "urn:ngm:class:channel-isolation-pattern",
         "label": "Channel Isolation Pattern"
@@ -352,6 +356,10 @@
         "label": "Cryptographic Commitment"
       },
       {
+        "id": "urn:ngm:class:immutability",
+        "label": "Immutability"
+      },
+      {
         "id": "urn:ngm:class:merkle-tree",
         "label": "Merkle Tree Structure"
       },
@@ -362,20 +370,16 @@
       {
         "id": "urn:ngm:class:state-machine-replication",
         "label": "State Replication Protocol"
-      },
-      {
-        "id": "urn:ngm:class:event-sourcing",
-        "label": "Event Sourcing"
-      },
-      {
-        "id": "urn:ngm:class:immutability",
-        "label": "Immutability"
       }
     ],
     "contrastsWith": [
       {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
+      },
+      {
+        "id": "urn:ngm:class:centralised-database",
+        "label": "Centralised Database"
       },
       {
         "id": "urn:ngm:class:centralised-ledger",
@@ -390,26 +394,34 @@
         "label": "Federated Database"
       },
       {
+        "id": "urn:ngm:class:payment-system",
+        "label": "Traditional Payment System"
+      },
+      {
         "id": "urn:ngm:class:traditional-database",
         "label": "Traditional Database"
       },
       {
-        "id": "urn:ngm:class:centralised-system",
-        "label": "Centralised System"
-      },
-      {
-        "id": "urn:ngm:class:monolithic-architecture",
-        "label": "Monolithic Architecture"
-      },
-      {
-        "id": "urn:ngm:class:eventual-consistency",
-        "label": "Eventual Consistency"
+        "id": "urn:ngm:class:centralised-computing",
+        "label": "Centralised Computing"
       }
     ],
     "bridgesTo": [
       {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
+      },
+      {
+        "id": "urn:ngm:class:federated-learning",
+        "label": "Federated Learning"
+      },
+      {
+        "id": "urn:ngm:class:internet-of-things",
+        "label": "Internet of Things"
+      },
+      {
+        "id": "urn:ngm:class:zero-knowledge-proof",
+        "label": "Zero-Knowledge Proof"
       },
       {
         "id": "urn:ngm:class:distributed-storage",
@@ -426,24 +438,12 @@
       {
         "id": "urn:ngm:class:decentralised-autonomous-organisation",
         "label": "Decentralised Autonomous Organisation"
-      },
-      {
-        "id": "urn:ngm:class:federated-learning",
-        "label": "Federated Learning"
-      },
-      {
-        "id": "urn:ngm:class:network-infrastructure",
-        "label": "Network Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:distributed-ai-training",
-        "label": "Distributed AI Training"
       }
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:digital-signatures",
-        "label": "Digital Signatures"
+        "id": "urn:ngm:class:digital-signature",
+        "label": "Digital Signature"
       },
       {
         "id": "urn:ngm:class:hash-pointers",
@@ -480,6 +480,10 @@
         "label": "Identity Management"
       },
       {
+        "id": "urn:ngm:class:real-world-asset",
+        "label": "Real World Asset"
+      },
+      {
         "id": "urn:ngm:class:retail-cbdc",
         "label": "Retail CBDC"
       },
@@ -494,10 +498,6 @@
       {
         "id": "urn:ngm:class:tokenised-deposits",
         "label": "Tokenised Deposits"
-      },
-      {
-        "id": "urn:ngm:class:tokenised-real-world-assets",
-        "label": "Tokenised Real World Assets"
       },
       {
         "id": "urn:ngm:class:trade-finance",
@@ -518,6 +518,10 @@
         "label": "FATF Travel Rule"
       },
       {
+        "id": "urn:ngm:class:ieee-blockchain-initiative",
+        "label": "IEEE Blockchain Initiative"
+      },
+      {
         "id": "urn:ngm:class:ieee-p2418",
         "label": "IEEE P2418"
       },
@@ -536,10 +540,6 @@
       {
         "id": "urn:ngm:class:iso-tr-23244",
         "label": "ISO TR 23244"
-      },
-      {
-        "id": "urn:ngm:class:iso-ts-23258",
-        "label": "ISO TS 23258"
       }
     ],
     "partOf": [
@@ -578,6 +578,14 @@
         "label": "Atomic Swap"
       },
       {
+        "id": "urn:ngm:class:blockchain-governance",
+        "label": "Blockchain Governance"
+      },
+      {
+        "id": "urn:ngm:class:cbdc-frameworks",
+        "label": "CBDC Frameworks"
+      },
+      {
         "id": "urn:ngm:class:central-bank-digital-currency",
         "label": "Central Bank Digital Currency"
       },
@@ -590,29 +598,17 @@
         "label": "Decentralised Finance"
       },
       {
-        "id": "urn:ngm:class:neural-network-text-tokenisation",
-        "label": "Neural Network Text Tokenisation"
+        "id": "urn:ngm:class:digital-asset",
+        "label": "Digital Asset"
       },
       {
-        "id": "urn:ngm:class:smart-contract",
-        "label": "Smart Contract"
-      },
-      {
-        "id": "urn:ngm:class:stablecoin",
-        "label": "Stablecoin"
-      },
-      {
-        "id": "urn:ngm:class:supply-chain",
-        "label": "Supply Chain"
+        "id": "urn:ngm:class:distributed-data-structure",
+        "label": "Distributed Data Structure"
       }
     ]
   },
   "wikilinks": [],
   "backlinks": [
-    {
-      "slug": "distributed-ledger-technology-dlt",
-      "label": "Distributed Ledger Technology (DLT)"
-    },
     {
       "slug": "distributed-ledger",
       "label": "Distributed Ledger"

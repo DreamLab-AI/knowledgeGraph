@@ -18,7 +18,7 @@
   "definition": "Conversational AI interfaces integrated into e-commerce platforms that assist consumers in product discovery, comparison, and purchase decisions.",
   "subClassOf": [
     {
-      "id": "urn:ngm:class:ai-agents",
+      "id": "urn:ngm:class:ai-agent",
       "label": "AI Agents"
     }
   ],
@@ -38,10 +38,6 @@
     "standardizedBy": [],
     "partOf": [],
     "relatedTo": [
-      {
-        "id": "urn:ngm:class:ai-agents",
-        "label": "AI Agents"
-      },
       {
         "id": "urn:ngm:class:workflow-automation",
         "label": "Workflow Automation"
@@ -107,6 +103,10 @@
         "label": "Action Execution"
       },
       {
+        "id": "urn:ngm:class:action-executor",
+        "label": "Action Executor"
+      },
+      {
         "id": "urn:ngm:class:agent-loop",
         "label": "Agent Loop"
       },
@@ -115,30 +115,42 @@
         "label": "Agent Memory"
       },
       {
-        "id": "urn:ngm:class:observation-interface",
-        "label": "Observation Interface"
+        "id": "urn:ngm:class:communication-protocol",
+        "label": "Communication Protocol"
       },
       {
-        "id": "urn:ngm:class:orchestration",
-        "label": "Orchestration"
+        "id": "urn:ngm:class:decision-engine",
+        "label": "Decision Engine"
       },
       {
-        "id": "urn:ngm:class:perception",
-        "label": "Perception"
+        "id": "urn:ngm:class:goal-planner",
+        "label": "Goal Planner"
       },
       {
-        "id": "urn:ngm:class:planning-and-scheduling",
-        "label": "Planning and Scheduling"
-      },
-      {
-        "id": "urn:ngm:class:sandboxing",
-        "label": "Sandboxing"
+        "id": "urn:ngm:class:knowledge-base",
+        "label": "Knowledge Base"
       }
     ],
     "requires": [
       {
+        "id": "urn:ngm:class:action-space",
+        "label": "Action Space"
+      },
+      {
+        "id": "urn:ngm:class:api-access",
+        "label": "API Access"
+      },
+      {
+        "id": "urn:ngm:class:authentication-system",
+        "label": "Authentication System"
+      },
+      {
         "id": "urn:ngm:class:context-window",
         "label": "Context Window"
+      },
+      {
+        "id": "urn:ngm:class:environment-model",
+        "label": "Environment Model"
       },
       {
         "id": "urn:ngm:class:foundation-model",
@@ -149,58 +161,42 @@
         "label": "Function Calling"
       },
       {
-        "id": "urn:ngm:class:large-language-model",
-        "label": "Large Language Model"
-      },
-      {
-        "id": "urn:ngm:class:memory",
-        "label": "Memory"
-      },
-      {
-        "id": "urn:ngm:class:memory-store",
-        "label": "Memory Store"
-      },
-      {
-        "id": "urn:ngm:class:reasoning",
-        "label": "Reasoning"
-      },
-      {
-        "id": "urn:ngm:class:tool-use",
-        "label": "Tool Use"
+        "id": "urn:ngm:class:goal-specification",
+        "label": "Goal Specification"
       }
     ],
     "enables": [
+      {
+        "id": "urn:ngm:class:adaptive-behaviour",
+        "label": "Adaptive Behavior"
+      },
+      {
+        "id": "urn:ngm:class:automated-planning",
+        "label": "Automated Planning"
+      },
       {
         "id": "urn:ngm:class:autonomous-decision-making",
         "label": "Autonomous Decision Making"
       },
       {
+        "id": "urn:ngm:class:autonomous-operation",
+        "label": "Autonomous Operation"
+      },
+      {
+        "id": "urn:ngm:class:browser-automation",
+        "label": "Browser Automation"
+      },
+      {
+        "id": "urn:ngm:class:code-generation",
+        "label": "Code Generation"
+      },
+      {
+        "id": "urn:ngm:class:database-interaction",
+        "label": "Database Interaction"
+      },
+      {
         "id": "urn:ngm:class:emergent-behavior",
         "label": "Emergent Behaviour"
-      },
-      {
-        "id": "urn:ngm:class:multi-agent-systems",
-        "label": "Multi-Agent Systems"
-      },
-      {
-        "id": "urn:ngm:class:scientific-discovery",
-        "label": "Scientific Discovery"
-      },
-      {
-        "id": "urn:ngm:class:software-engineering-automation",
-        "label": "Software Engineering Automation"
-      },
-      {
-        "id": "urn:ngm:class:task-automation",
-        "label": "Task Automation"
-      },
-      {
-        "id": "urn:ngm:class:workflow-automation",
-        "label": "Workflow Automation"
-      },
-      {
-        "id": "urn:ngm:class:autonomous-behavior",
-        "label": "Autonomous Behavior"
       }
     ],
     "dependsOn": [
@@ -209,8 +205,16 @@
         "label": "Agent Frameworks"
       },
       {
+        "id": "urn:ngm:class:api",
+        "label": "API Interface"
+      },
+      {
         "id": "urn:ngm:class:cognitive-architecture",
         "label": "Cognitive Architecture"
+      },
+      {
+        "id": "urn:ngm:class:foundation-model",
+        "label": "Foundation Model"
       },
       {
         "id": "urn:ngm:class:function-calling",
@@ -221,52 +225,52 @@
         "label": "Task Planning"
       },
       {
-        "id": "urn:ngm:class:vector-databases",
-        "label": "Vector Databases"
+        "id": "urn:ngm:class:vector-database",
+        "label": "Vector Database"
       },
       {
         "id": "urn:ngm:class:ai-framework",
         "label": "AI Framework"
-      },
-      {
-        "id": "urn:ngm:class:data-source",
-        "label": "Data Source"
-      },
-      {
-        "id": "urn:ngm:class:knowledge-base",
-        "label": "Knowledge Base"
       }
     ],
     "implements": [
       {
+        "id": "urn:ngm:class:active-learning",
+        "label": "Active Learning"
+      },
+      {
+        "id": "urn:ngm:class:autonomous-behavior",
+        "label": "Autonomous Behavior"
+      },
+      {
         "id": "urn:ngm:class:belief-desire-intention",
         "label": "Belief-Desire-Intention"
+      },
+      {
+        "id": "urn:ngm:class:decision-making",
+        "label": "Decision Making"
+      },
+      {
+        "id": "urn:ngm:class:imitation-learning",
+        "label": "Imitation Learning"
+      },
+      {
+        "id": "urn:ngm:class:meta-learning",
+        "label": "Meta-Learning"
       },
       {
         "id": "urn:ngm:class:plan-and-execute",
         "label": "Plan and Execute"
       },
       {
-        "id": "urn:ngm:class:re-act",
-        "label": "ReAct Framework"
-      },
-      {
-        "id": "urn:ngm:class:reflexion",
-        "label": "Reflexion Pattern"
-      },
-      {
-        "id": "urn:ngm:class:tree-of-thoughts",
-        "label": "Tree of Thoughts"
-      },
-      {
-        "id": "urn:ngm:class:bdi-model",
-        "label": "BDI Model"
+        "id": "urn:ngm:class:planning-algorithm",
+        "label": "Planning Algorithm"
       }
     ],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:chatbots",
-        "label": "Chatbots"
+        "id": "urn:ngm:class:chatbot",
+        "label": "Chatbot"
       },
       {
         "id": "urn:ngm:class:conversational-ai",
@@ -277,16 +281,24 @@
         "label": "Robotic Process Automation"
       },
       {
-        "id": "urn:ngm:class:single-agent-systems",
-        "label": "Single-Agent Systems"
+        "id": "urn:ngm:class:rule-based-systems",
+        "label": "Rule-Based System"
       },
       {
-        "id": "urn:ngm:class:pervasive-computing",
-        "label": "Pervasive Computing"
+        "id": "urn:ngm:class:single-agent-system",
+        "label": "Single-Agent System"
       },
       {
-        "id": "urn:ngm:class:autonomous-agent",
-        "label": "Autonomous Agent"
+        "id": "urn:ngm:class:digital-assistant-siri-alexa",
+        "label": "Digital Assistant (Siri/Alexa)"
+      },
+      {
+        "id": "urn:ngm:class:static-inference-pipeline",
+        "label": "Static Inference Pipeline"
+      },
+      {
+        "id": "urn:ngm:class:workflow-automation",
+        "label": "Workflow Automation"
       }
     ],
     "bridgesTo": [
@@ -295,32 +307,32 @@
         "label": "Agentic Internet"
       },
       {
-        "id": "urn:ngm:class:computer-use",
-        "label": "Computer Use"
+        "id": "urn:ngm:class:algorithmic-trading",
+        "label": "Algorithmic Trading"
       },
       {
-        "id": "urn:ngm:class:decentralised-autonomous-organisation",
-        "label": "Decentralised Autonomous Organisations"
-      },
-      {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
-      },
-      {
-        "id": "urn:ngm:class:robotic-system",
-        "label": "Robotic Systems"
-      },
-      {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
-      },
-      {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
+        "id": "urn:ngm:class:autonomous-economic-agent",
+        "label": "Autonomous Economic Agent"
       },
       {
         "id": "urn:ngm:class:autonomous-robot",
         "label": "Autonomous Robot"
+      },
+      {
+        "id": "urn:ngm:class:bitcoin-proof-of-work-protocol",
+        "label": "Bitcoin Proof-of-Work Protocol"
+      },
+      {
+        "id": "urn:ngm:class:bitcoin-trading-bot",
+        "label": "Bitcoin Trading Bot"
+      },
+      {
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
+      },
+      {
+        "id": "urn:ngm:class:computer-use",
+        "label": "Computer Use"
       }
     ],
     "uses": [
@@ -331,6 +343,10 @@
       {
         "id": "urn:ngm:class:chain-of-thought",
         "label": "Chain of Thought"
+      },
+      {
+        "id": "urn:ngm:class:function-calling",
+        "label": "Function Calling"
       },
       {
         "id": "urn:ngm:class:orchestration",
@@ -349,12 +365,8 @@
         "label": "Sandboxing"
       },
       {
-        "id": "urn:ngm:class:deep-learning",
-        "label": "Deep Learning"
-      },
-      {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
+        "id": "urn:ngm:class:vector-database",
+        "label": "Vector Database"
       }
     ],
     "supports": [
@@ -375,16 +387,20 @@
         "label": "Human-in-the-Loop"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
-        "id": "urn:ngm:class:ai-ethics",
-        "label": "AI Ethics"
+        "id": "urn:ngm:class:customer-service-automation",
+        "label": "Customer Service Automation"
       },
       {
-        "id": "urn:ngm:class:explainable-ai",
-        "label": "Explainable AI"
+        "id": "urn:ngm:class:drug-discovery",
+        "label": "Drug Discovery"
+      },
+      {
+        "id": "urn:ngm:class:enterprise-workflow",
+        "label": "Enterprise Workflow"
       }
     ],
     "standardizedBy": [
@@ -405,12 +421,20 @@
         "label": "Model Context Protocol"
       },
       {
-        "id": "urn:ngm:class:open-xr",
-        "label": "OpenXR"
+        "id": "urn:ngm:class:agent2-agent-protocol",
+        "label": "Agent2Agent Protocol"
       },
       {
-        "id": "urn:ngm:class:web-xr",
-        "label": "WebXR"
+        "id": "urn:ngm:class:fipa-acl-2002",
+        "label": "FIPA-ACL (2002)"
+      },
+      {
+        "id": "urn:ngm:class:owasp-llm-top-10-2025",
+        "label": "OWASP LLM Top 10 2025"
+      },
+      {
+        "id": "urn:ngm:class:open-xr",
+        "label": "OpenXR"
       }
     ],
     "partOf": [
@@ -437,12 +461,12 @@
         "label": "Agentic AI"
       },
       {
-        "id": "urn:ngm:class:ai-agent",
-        "label": "AI Agent"
-      },
-      {
         "id": "urn:ngm:class:ai-safety",
         "label": "AI Safety"
+      },
+      {
+        "id": "urn:ngm:class:artificial-intelligence-core",
+        "label": "Artificial Intelligence Core"
       },
       {
         "id": "urn:ngm:class:coordination-protocol",
@@ -453,16 +477,16 @@
         "label": "Deep Reinforcement Learning"
       },
       {
+        "id": "urn:ngm:class:digital-twin",
+        "label": "Digital Twin"
+      },
+      {
         "id": "urn:ngm:class:emergence",
         "label": "Emergence"
       },
       {
         "id": "urn:ngm:class:human-in-the-loop",
         "label": "Human in the Loop"
-      },
-      {
-        "id": "urn:ngm:class:multi-agent-reinforcement-learning",
-        "label": "Multi-Agent Reinforcement Learning"
       }
     ]
   },

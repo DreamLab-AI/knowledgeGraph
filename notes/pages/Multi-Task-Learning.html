@@ -1,728 +1,76 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr"><head><title>Multi Task Learning</title><meta charset="utf-8"/><link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com"/><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted Grotesk:wght@400;700&amp;family=Source Sans Pro:ital,wght@0,400;0,600;1,400;1,600&amp;family=IBM Plex Mono:wght@400;600&amp;display=swap"/><link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin="anonymous"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><meta name="og:site_name" content="Narrative Goldmine"/><meta property="og:title" content="Multi Task Learning"/><meta property="og:type" content="website"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="Multi Task Learning"/><meta name="twitter:description" content="Multi Task Learning is a machine learning paradigm where a single model is trained simultaneously on multiple related tasks, sharing intermediate representations to improve generalisation, sample efficiency, and regularisation relative to independently trained single-task models."/><meta property="og:description" content="Multi Task Learning is a machine learning paradigm where a single model is trained simultaneously on multiple related tasks, sharing intermediate representations to improve generalisation, sample efficiency, and regularisation relative to independently trained single-task models."/><meta property="og:image:alt" content="Multi Task Learning is a machine learning paradigm where a single model is trained simultaneously on multiple related tasks, sharing intermediate representations to improve generalisation, sample efficiency, and regularisation relative to independently trained single-task models."/><meta property="og:image" content="https://narrativegoldmine.com/notes/static/og-image.png"/><meta property="og:image:url" content="https://narrativegoldmine.com/notes/static/og-image.png"/><meta name="twitter:image" content="https://narrativegoldmine.com/notes/static/og-image.png"/><meta property="og:image:type" content="image/.png"/><meta property="twitter:domain" content="narrativegoldmine.com/notes"/><meta property="og:url" content="https://narrativegoldmine.com/notes/pages/Multi-Task-Learning"/><meta property="twitter:url" content="https://narrativegoldmine.com/notes/pages/Multi-Task-Learning"/><link rel="icon" href="../static/icon.png"/><meta name="description" content="Multi Task Learning is a machine learning paradigm where a single model is trained simultaneously on multiple related tasks, sharing intermediate representations to improve generalisation, sample efficiency, and regularisation relative to independently trained single-task models."/><meta name="generator" content="Quartz"/><link href="../index.css" rel="stylesheet" type="text/css" spa-preserve/><link href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" rel="stylesheet" type="text/css" spa-preserve/><script src="../prescript.js" type="application/javascript" spa-preserve></script><script type="application/javascript" spa-preserve>const fetchData = fetch("../static/contentIndex.json").then(data => data.json())</script><link rel="alternate" type="application/rss+xml" title="RSS Feed" href="https://narrativegoldmine.com/notes/index.xml"/></head><body data-slug="pages/Multi-Task-Learning"><div id="quartz-root" class="page"><div id="quartz-body"><div class="left sidebar"><h2 class="page-title"><a href="..">Narrative Goldmine</a></h2><div class="spacer mobile-only"></div><div class="flex-component" style="flex-direction: row; flex-wrap: nowrap; gap: 1rem;"><div style="flex-grow: 1; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><div class="search"><button class="search-button"><svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 19.9 19.7"><title>Search</title><g class="search-path" fill="none"><path stroke-linecap="square" d="M18.5 18.3l-5.4-5.4"></path><circle cx="8" cy="8" r="7"></circle></g></svg><p>Search</p></button><div class="search-container"><div class="search-space"><input autocomplete="off" class="search-bar" name="search" type="text" aria-label="Search for something" placeholder="Search for something"/><div class="search-layout" data-preview="true"></div></div></div></div></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="darkmode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="dayIcon" x="0px" y="0px" viewBox="0 0 35 35" style="enable-background:new 0 0 35 35" xml:space="preserve" aria-label="Dark mode"><title>Dark mode</title><path d="M6,17.5C6,16.672,5.328,16,4.5,16h-3C0.672,16,0,16.672,0,17.5    S0.672,19,1.5,19h3C5.328,19,6,18.328,6,17.5z M7.5,26c-0.414,0-0.789,0.168-1.061,0.439l-2,2C4.168,28.711,4,29.086,4,29.5    C4,30.328,4.671,31,5.5,31c0.414,0,0.789-0.168,1.06-0.44l2-2C8.832,28.289,9,27.914,9,27.5C9,26.672,8.329,26,7.5,26z M17.5,6    C18.329,6,19,5.328,19,4.5v-3C19,0.672,18.329,0,17.5,0S16,0.672,16,1.5v3C16,5.328,16.671,6,17.5,6z M27.5,9    c0.414,0,0.789-0.168,1.06-0.439l2-2C30.832,6.289,31,5.914,31,5.5C31,4.672,30.329,4,29.5,4c-0.414,0-0.789,0.168-1.061,0.44    l-2,2C26.168,6.711,26,7.086,26,7.5C26,8.328,26.671,9,27.5,9z M6.439,8.561C6.711,8.832,7.086,9,7.5,9C8.328,9,9,8.328,9,7.5    c0-0.414-0.168-0.789-0.439-1.061l-2-2C6.289,4.168,5.914,4,5.5,4C4.672,4,4,4.672,4,5.5c0,0.414,0.168,0.789,0.439,1.06    L6.439,8.561z M33.5,16h-3c-0.828,0-1.5,0.672-1.5,1.5s0.672,1.5,1.5,1.5h3c0.828,0,1.5-0.672,1.5-1.5S34.328,16,33.5,16z     M28.561,26.439C28.289,26.168,27.914,26,27.5,26c-0.828,0-1.5,0.672-1.5,1.5c0,0.414,0.168,0.789,0.439,1.06l2,2    C28.711,30.832,29.086,31,29.5,31c0.828,0,1.5-0.672,1.5-1.5c0-0.414-0.168-0.789-0.439-1.061L28.561,26.439z M17.5,29    c-0.829,0-1.5,0.672-1.5,1.5v3c0,0.828,0.671,1.5,1.5,1.5s1.5-0.672,1.5-1.5v-3C19,29.672,18.329,29,17.5,29z M17.5,7    C11.71,7,7,11.71,7,17.5S11.71,28,17.5,28S28,23.29,28,17.5S23.29,7,17.5,7z M17.5,25c-4.136,0-7.5-3.364-7.5-7.5    c0-4.136,3.364-7.5,7.5-7.5c4.136,0,7.5,3.364,7.5,7.5C25,21.636,21.636,25,17.5,25z"></path></svg><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="nightIcon" x="0px" y="0px" viewBox="0 0 100 100" style="enable-background:new 0 0 100 100" xml:space="preserve" aria-label="Light mode"><title>Light mode</title><path d="M96.76,66.458c-0.853-0.852-2.15-1.064-3.23-0.534c-6.063,2.991-12.858,4.571-19.655,4.571  C62.022,70.495,50.88,65.88,42.5,57.5C29.043,44.043,25.658,23.536,34.076,6.47c0.532-1.08,0.318-2.379-0.534-3.23  c-0.851-0.852-2.15-1.064-3.23-0.534c-4.918,2.427-9.375,5.619-13.246,9.491c-9.447,9.447-14.65,22.008-14.65,35.369  c0,13.36,5.203,25.921,14.65,35.368s22.008,14.65,35.368,14.65c13.361,0,25.921-5.203,35.369-14.65  c3.872-3.871,7.064-8.328,9.491-13.246C97.826,68.608,97.611,67.309,96.76,66.458z"></path></svg></button></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="readermode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="readerIcon" fill="currentColor" stroke="currentColor" stroke-width="0.2" stroke-linecap="round" stroke-linejoin="round" width="64px" height="64px" viewBox="0 0 24 24" aria-label="Reader mode"><title>Reader mode</title><g transform="translate(-1.8, -1.8) scale(1.15, 1.2)"><path d="M8.9891247,2.5 C10.1384702,2.5 11.2209868,2.96705384 12.0049645,3.76669482 C12.7883914,2.96705384 13.8709081,2.5 15.0202536,2.5 L18.7549359,2.5 C19.1691495,2.5 19.5049359,2.83578644 19.5049359,3.25 L19.5046891,4.004 L21.2546891,4.00457396 C21.6343849,4.00457396 21.9481801,4.28672784 21.9978425,4.6528034 L22.0046891,4.75457396 L22.0046891,20.25 C22.0046891,20.6296958 21.7225353,20.943491 21.3564597,20.9931534 L21.2546891,21 L2.75468914,21 C2.37499337,21 2.06119817,20.7178461 2.01153575,20.3517706 L2.00468914,20.25 L2.00468914,4.75457396 C2.00468914,4.37487819 2.28684302,4.061083 2.65291858,4.01142057 L2.75468914,4.00457396 L4.50368914,4.004 L4.50444233,3.25 C4.50444233,2.87030423 4.78659621,2.55650904 5.15267177,2.50684662 L5.25444233,2.5 L8.9891247,2.5 Z M4.50368914,5.504 L3.50468914,5.504 L3.50468914,19.5 L10.9478955,19.4998273 C10.4513189,18.9207296 9.73864328,18.5588115 8.96709342,18.5065584 L8.77307039,18.5 L5.25444233,18.5 C4.87474657,18.5 4.56095137,18.2178461 4.51128895,17.8517706 L4.50444233,17.75 L4.50368914,5.504 Z M19.5049359,17.75 C19.5049359,18.1642136 19.1691495,18.5 18.7549359,18.5 L15.2363079,18.5 C14.3910149,18.5 13.5994408,18.8724714 13.0614828,19.4998273 L20.5046891,19.5 L20.5046891,5.504 L19.5046891,5.504 L19.5049359,17.75 Z M18.0059359,3.999 L15.0202536,4 L14.8259077,4.00692283 C13.9889509,4.06666544 13.2254227,4.50975805 12.7549359,5.212 L12.7549359,17.777 L12.7782651,17.7601316 C13.4923805,17.2719483 14.3447024,17 15.2363079,17 L18.0059359,16.999 L18.0056891,4.798 L18.0033792,4.75457396 L18.0056891,4.71 L18.0059359,3.999 Z M8.9891247,4 L6.00368914,3.999 L6.00599909,4.75457396 L6.00599909,4.75457396 L6.00368914,4.783 L6.00368914,16.999 L8.77307039,17 C9.57551536,17 10.3461406,17.2202781 11.0128313,17.6202194 L11.2536891,17.776 L11.2536891,5.211 C10.8200889,4.56369974 10.1361548,4.13636104 9.37521067,4.02745763 L9.18347055,4.00692283 L8.9891247,4 Z"></path></g></svg></button></div></div><div class="explorer" data-behavior="link" data-collapsed="collapsed" data-savestate="true" data-data-fns="{&quot;order&quot;:[&quot;filter&quot;,&quot;map&quot;,&quot;sort&quot;],&quot;sortFn&quot;:&quot;(a,b)=>!a.isFolder&amp;&amp;!b.isFolder||a.isFolder&amp;&amp;b.isFolder?a.displayName.localeCompare(b.displayName,void 0,{numeric:!0,sensitivity:\&quot;base\&quot;}):!a.isFolder&amp;&amp;b.isFolder?1:-1&quot;,&quot;filterFn&quot;:&quot;node=>node.slugSegment!==\&quot;tags\&quot;&quot;,&quot;mapFn&quot;:&quot;node=>node&quot;}"><button type="button" class="explorer-toggle mobile-explorer hide-until-loaded" data-mobile="true" aria-controls="explorer-5713"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide-menu"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg></button><button type="button" class="title-button explorer-toggle desktop-explorer" data-mobile="false" aria-expanded="true"><h2>Explorer</h2><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><div id="explorer-5713" class="explorer-content" aria-expanded="false" role="group"><ul class="explorer-ul overflow" id="list-0"><li class="overflow-end"></li></ul></div><template id="template-file"><li><a href="#"></a></li></template><template id="template-folder"><li><div class="folder-container"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="folder-icon"><polyline points="6 9 12 15 18 9"></polyline></svg><div><button class="folder-button"><span class="folder-title"></span></button></div></div><div class="folder-outer"><ul class="content"></ul></div></li></template></div></div><div class="center"><div class="page-header"><div class="popover-hint"><nav class="breadcrumb-container" aria-label="breadcrumbs"><div class="breadcrumb-element"><a href="../">Home</a><p> ❯ </p></div><div class="breadcrumb-element"><a href="../pages/">pages</a><p> ❯ </p></div><div class="breadcrumb-element"><a href>Multi Task Learning</a></div></nav><h1 class="article-title">Multi Task Learning</h1><p show-comma="true" class="content-meta"><time datetime="2026-11-26T20:34:01.068Z">26 Nov 2026</time><span>14 min read</span></p><div class="properties"><h3 class="properties-title">Properties</h3><table class="properties-table"><tbody><tr><th scope="row">Type</th><td><ul class="properties-values"><li><span>Class</span></li></ul></td></tr><tr><th scope="row">Resource</th><td><ul class="properties-values"><li><span>urn:ngm:class:multi-task-learning</span></li></ul></td></tr><tr><th scope="row">Domain</th><td><ul class="properties-values"><li><span>artificial-intelligence</span></li></ul></td></tr><tr><th scope="row">Status</th><td><ul class="properties-values"><li><span>stable</span></li></ul></td></tr><tr><th scope="row">Maturity</th><td><ul class="properties-values"><li><span>emerging</span></li></ul></td></tr><tr><th scope="row">Is a</th><td><ul class="properties-values"><li><a href="../AI-Technique" class="internal">AI Technique</a></li></ul></td></tr><tr><th scope="row">Enables</th><td><ul class="properties-values"><li><a href="../pages/Multimodal-AI" class="internal">Multimodal AI</a></li></ul></td></tr><tr><th scope="row">Generated</th><td><ul class="properties-values"><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">by:</span> <span>did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a</span></span><span class="properties-entry"> · <span class="properties-entry-key">via:</span> <span>agent:ontology-mesh/1</span></span><span class="properties-entry"> · <span class="properties-entry-key">process:</span> <span>process:vault-migrate/1.0</span></span><span class="properties-entry"> · <span class="properties-entry-key">at:</span> <span>2026-09-22T12:41:39.024503178Z</span></span></li></ul></td></tr><tr><th scope="row">Contrasts with</th><td><ul class="properties-values"><li><a href="../pages/Overfitting" class="internal">Overfitting</a></li></ul></td></tr><tr><th scope="row">Legacy term id</th><td><ul class="properties-values"><li><span>AI-0259</span></li></ul></td></tr><tr><th scope="row">Links</th><td><ul class="properties-values"><li><a href="../metaverse" class="internal">MetaverseDomain</a></li><li><a href="../working/multimodal" class="internal">Multimodal</a></li></ul></td></tr><tr><th scope="row">Related to</th><td><ul class="properties-values"><li><a href="../pages/Transfer-Learning" class="internal">Transfer Learning</a></li><li><a href="../pages/Supervised-Learning" class="internal">Supervised Learning</a></li></ul></td></tr><tr><th scope="row">Uses</th><td><ul class="properties-values"><li><a href="../pages/Neural-Network-Architecture" class="internal">Neural Network Architecture</a></li></ul></td></tr></tbody></table></div></div></div><article class="popover-hint"><p>Multi Task Learning is a machine learning paradigm where a single model is trained simultaneously on multiple related tasks, sharing intermediate representations to improve generalisation, sample efficiency, and regularisation relative to independently trained single-task models.</p>
-<h3 id="semantic-classification">Semantic Classification<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#semantic-classification" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
-<h3 id="content">Content<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#content" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
-<ul>
-<li>A machine learning paradigm where a model is trained simultaneously on multiple related tasks, sharing representations across tasks to improve generalization and efficiency. Multi-task learning leverages task relatedness to learn better features than training on each task independently.</li>
-</ul>
-<h3 id="website-builders--landing-pages">Website Builders &amp; Landing Pages<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#website-builders--landing-pages" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
-<ul>
-<li><em>Task:</em> Create websites or landing pages quickly, often with AI assistance and without extensive coding knowledge.</li>
-<li><strong>Wegic</strong>
-<ul>
-<li><em>Description:</em> AI-powered website builder using natural language chat prompts to generate multi-page websites in various languages. Allows editing and section redesign via chat.</li>
-<li><em>Cost:</em> Check website for pricing (likely subscription tiers).</li>
-<li><em>Website:</em> <a href="https://wegic.ai/" class="external">Wegic<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></li>
-</ul>
-</li>
-<li><strong>Musho</strong>
-<ul>
-<li><em>Description:</em> AI tool to build customisable webpages from a single prompt, aimed at simplifying landing page creation.</li>
-<li><em>Cost:</em> Check website for pricing.</li>
-<li><em>Website:</em> <a href="https://musho.ai/" class="external">Musho<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></li>
-</ul>
-</li>
-<li><strong>Lando</strong>
-<ul>
-<li><em>Description:</em> Quickly generates and launches a landing page for an app by simply linking to the app store page.</li>
-<li><em>Cost:</em> Check website for pricing (may be one-time or subscription).</li>
-<li><em>Website:</em> <a href="https://lando.dev/" class="external">Lando<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></li>
-</ul>
-</li>
-<li><strong>Butternut AI</strong>
-<ul>
-<li><em>Description:</em> Builds multi-page websites from a simple prompt and keywords. Allows editing sections, multi-lingual copy, and payment integration.</li>
-<li><em>Cost:</em> Check website for pricing.</li>
-<li><em>Website:</em> <a href="https://www.butternut.ai/" class="external">Butternut AI<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></li>
-</ul>
-</li>
-<li><strong>Dora</strong>
-<ul>
-<li><em>Description:</em> No-code website builder with a focus on creating sites with 3D animations and interactions without coding.</li>
-<li><em>Cost:</em> Free plan available. Paid plans unlock features, starting around $12 USD/month (billed annually).</li>
-<li><em>Website:</em> <a href="https://dora.run/" class="external">Dora<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></li>
-</ul>
-</li>
-<li><strong>Wix ADI (Artificial Design Intelligence)</strong>
-<ul>
-<li><em>Description:</em> AI component within the Wix website builder that streamlines the design process by asking questions and automatically generating a website draft.</li>
-<li><em>Cost:</em> Wix offers free plans (with limitations/ads). Paid plans vary based on features (e.g., e-commerce). ADI feature is part of the platform.</li>
-<li><em>Website:</em> <a href="https://www.wix.com/" class="external">Wix<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></li>
-</ul>
-</li>
-<li><strong>Framer (AI features)</strong>
-<ul>
-<li><em>Description:</em> Web design and building tool popular for interactive prototypes. Includes AI features to generate or import website designs, potentially from prompts or existing sites, and helps build pages faster. Used in business idea testing flow.</li>
-<li><em>Cost:</em> Free plan available. Paid plans start around £15 GBP/site/month (billed annually).</li>
-<li><em>Website:</em> <a href="https://www.framer.com/" class="external">Framer<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></li>
-</ul>
-</li>
-<li><strong>Gamma</strong>
-<ul>
-<li><em>Description:</em> Can also generate basic websites from prompts. (See Presentation Creation).</li>
-<li><em>Cost:</em> Free and paid plans.</li>
-<li><em>Website:</em> <a href="https://gamma.app/" class="external">Gamma<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></li>
-</ul>
-</li>
-<li><strong>Mixo / Durable</strong> (<em>Comparison tools</em>)
-<ul>
-<li><em>Description:</em> Other AI-powered website builders mentioned in comparisons, focused on rapidly generating sites from prompts.</li>
-<li><em>Cost:</em> Mixo: Starts free, paid plans ~<span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">9</span><span class="mord mathnormal" style="margin-right:0.10903em;">U</span><span class="mord mathnormal" style="margin-right:0.05764em;">S</span><span class="mord mathnormal" style="margin-right:0.02778em;">D</span><span class="mord">/</span><span class="mord mathnormal">m</span><span class="mord mathnormal">o</span><span class="mord mathnormal">n</span><span class="mord mathnormal">t</span><span class="mord mathnormal">h</span><span class="mord">.</span><span class="mord mathnormal" style="margin-right:0.02778em;">D</span><span class="mord mathnormal">u</span><span class="mord mathnormal" style="margin-right:0.02778em;">r</span><span class="mord mathnormal">ab</span><span class="mord mathnormal" style="margin-right:0.01968em;">l</span><span class="mord mathnormal">e</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">:</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal">St</span><span class="mord mathnormal">a</span><span class="mord mathnormal" style="margin-right:0.02778em;">r</span><span class="mord mathnormal">t</span><span class="mord mathnormal">s</span><span class="mspace nobreak"> </span></span></span></span>12 USD/month.</li>
-<li><em>Website:</em> <a href="https://www.mixo.io/" class="external">Mixo<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a>, <a href="https://durable.co/" class="external">Durable<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></li>
-</ul>
-</li>
-</ul>
-<h1 id="multi-viewpoint-immersive-ai-research-platform">Multi-Viewpoint Immersive AI Research Platform<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#multi-viewpoint-immersive-ai-research-platform" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h1>
-<h3 id="workflow-encapsulation">Workflow Encapsulation<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#workflow-encapsulation" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
-<ul>
-<li>MCP encourages encapsulating entire workflows rather than exposing granular API endpoints. Instead of requiring multiple API calls to complete a task, MCP servers should provide single endpoints that handle complete business processes.</li>
-</ul>
-<h3 id="website-builders--landing-pages-1">Website Builders &amp; Landing Pages<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#website-builders--landing-pages-1" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
-<ul>
-<li><em>Task:</em> Create websites or landing pages quickly, often with AI assistance and without extensive coding knowledge.</li>
-<li><strong>Wegic</strong>
-<ul>
-<li><em>Description:</em> AI-powered website builder using natural language chat prompts to generate multi-page websites in various languages. Allows editing and section redesign via chat.</li>
-<li><em>Cost:</em> Check website for pricing (likely subscription tiers).</li>
-<li><em>Website:</em> <a href="https://wegic.ai/" class="external">Wegic<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></li>
-</ul>
-</li>
-<li><strong>Musho</strong>
-<ul>
-<li><em>Description:</em> AI tool to build customisable webpages from a single prompt, aimed at simplifying landing page creation.</li>
-<li><em>Cost:</em> Check website for pricing.</li>
-<li><em>Website:</em> <a href="https://musho.ai/" class="external">Musho<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></li>
-</ul>
-</li>
-<li><strong>Lando</strong>
-<ul>
-<li><em>Description:</em> Quickly generates and launches a landing page for an app by simply linking to the app store page.</li>
-<li><em>Cost:</em> Check website for pricing (may be one-time or subscription).</li>
-<li><em>Website:</em> <a href="https://lando.dev/" class="external">Lando<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></li>
-</ul>
-</li>
-<li><strong>Butternut AI</strong>
-<ul>
-<li><em>Description:</em> Builds multi-page websites from a simple prompt and keywords. Allows editing sections, multi-lingual copy, and payment integration.</li>
-<li><em>Cost:</em> Check website for pricing.</li>
-<li><em>Website:</em> <a href="https://www.butternut.ai/" class="external">Butternut AI<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></li>
-</ul>
-</li>
-<li><strong>Dora</strong>
-<ul>
-<li><em>Description:</em> No-code website builder with a focus on creating sites with 3D animations and interactions without coding.</li>
-<li><em>Cost:</em> Free plan available. Paid plans unlock features, starting around $12 USD/month (billed annually).</li>
-<li><em>Website:</em> <a href="https://dora.run/" class="external">Dora<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></li>
-</ul>
-</li>
-<li><strong>Wix ADI (Artificial Design Intelligence)</strong>
-<ul>
-<li><em>Description:</em> AI component within the Wix website builder that streamlines the design process by asking questions and automatically generating a website draft.</li>
-<li><em>Cost:</em> Wix offers free plans (with limitations/ads). Paid plans vary based on features (e.g., e-commerce). ADI feature is part of the platform.</li>
-<li><em>Website:</em> <a href="https://www.wix.com/" class="external">Wix<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></li>
-</ul>
-</li>
-<li><strong>Framer (AI features)</strong>
-<ul>
-<li><em>Description:</em> Web design and building tool popular for interactive prototypes. Includes AI features to generate or import website designs, potentially from prompts or existing sites, and helps build pages faster. Used in business idea testing flow.</li>
-<li><em>Cost:</em> Free plan available. Paid plans start around £15 GBP/site/month (billed annually).</li>
-<li><em>Website:</em> <a href="https://www.framer.com/" class="external">Framer<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></li>
-</ul>
-</li>
-<li><strong>Gamma</strong>
-<ul>
-<li><em>Description:</em> Can also generate basic websites from prompts. (See Presentation Creation).</li>
-<li><em>Cost:</em> Free and paid plans.</li>
-<li><em>Website:</em> <a href="https://gamma.app/" class="external">Gamma<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></li>
-</ul>
-</li>
-<li><strong>Mixo / Durable</strong> (<em>Comparison tools</em>)
-<ul>
-<li><em>Description:</em> Other AI-powered website builders mentioned in comparisons, focused on rapidly generating sites from prompts.</li>
-<li><em>Cost:</em> Mixo: Starts free, paid plans ~<span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">9</span><span class="mord mathnormal" style="margin-right:0.10903em;">U</span><span class="mord mathnormal" style="margin-right:0.05764em;">S</span><span class="mord mathnormal" style="margin-right:0.02778em;">D</span><span class="mord">/</span><span class="mord mathnormal">m</span><span class="mord mathnormal">o</span><span class="mord mathnormal">n</span><span class="mord mathnormal">t</span><span class="mord mathnormal">h</span><span class="mord">.</span><span class="mord mathnormal" style="margin-right:0.02778em;">D</span><span class="mord mathnormal">u</span><span class="mord mathnormal" style="margin-right:0.02778em;">r</span><span class="mord mathnormal">ab</span><span class="mord mathnormal" style="margin-right:0.01968em;">l</span><span class="mord mathnormal">e</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">:</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal">St</span><span class="mord mathnormal">a</span><span class="mord mathnormal" style="margin-right:0.02778em;">r</span><span class="mord mathnormal">t</span><span class="mord mathnormal">s</span><span class="mspace nobreak"> </span></span></span></span>12 USD/month.</li>
-<li><em>Website:</em> <a href="https://www.mixo.io/" class="external">Mixo<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a>, <a href="https://durable.co/" class="external">Durable<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></li>
-</ul>
-</li>
-</ul>
-<h1 id="multi-viewpoint-immersive-ai-research-platform-1">Multi-Viewpoint Immersive AI Research Platform<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#multi-viewpoint-immersive-ai-research-platform-1" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h1>
-<h3 id="workflow-encapsulation-1">Workflow Encapsulation<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#workflow-encapsulation-1" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
-<ul>
-<li>MCP encourages encapsulating entire workflows rather than exposing granular API endpoints. Instead of requiring multiple API calls to complete a task, MCP servers should provide single endpoints that handle complete business processes.</li>
-</ul>
-<h3 id="marketer-side-components">Marketer-Side Components<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#marketer-side-components" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
-<ul>
-<li><a href="../Multimodal" class="internal" data-slug="Multimodal">Multimodal</a> Product Representation</li>
-<li>Marketers create rich, multi-modal representations of their products, capturing visual appearance, textual descriptions, and other relevant attributes.</li>
-</ul>
-<h1 id="multi-viewpoint-immersive-ai-research-platform-2">Multi-Viewpoint Immersive AI Research Platform<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#multi-viewpoint-immersive-ai-research-platform-2" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h1>
-<h3 id="workflow-encapsulation-2">Workflow Encapsulation<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#workflow-encapsulation-2" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
-<ul>
-<li>MCP encourages encapsulating entire workflows rather than exposing granular API endpoints. Instead of requiring multiple API calls to complete a task, MCP servers should provide single endpoints that handle complete business processes.</li>
-</ul>
-<h3 id="workflow-encapsulation-3">Workflow Encapsulation<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#workflow-encapsulation-3" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
-<ul>
-<li>MCP encourages encapsulating entire workflows rather than exposing granular API endpoints. Instead of requiring multiple API calls to complete a task, MCP servers should provide single endpoints that handle complete business processes.</li>
-</ul>
-<h3 id="decision-framework">Decision Framework<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#decision-framework" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
-<ul>
-<li>Choose workflows when:
-<ul>
-<li>You’re replacing comprehensive job functions</li>
-<li>Flexibility and adaptation are essential</li>
-</ul>
-</li>
-<li>Before deploying an agent, thoroughly understand how humans currently perform the task:
-<ul>
-<li>Graph database traversal for relationship-based retrieval</li>
-<li>Hybrid approaches combining multiple methods</li>
-</ul>
-</li>
-</ul>
-<h3 id="music-and-sound-effects">Music and Sound Effects<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#music-and-sound-effects" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
-<ul>
-<li>AI can be used to generate royalty-free music and sound effects for podcasts.</li>
-<li>An all-in-one audio and video editor that uses AI to automate many tasks.</li>
-</ul>
-<h2 id="task-adaptation-generalization-and-evaluation">Task Adaptation, Generalization, and Evaluation**<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#task-adaptation-generalization-and-evaluation" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-<ul>
-<li><strong>Semantic Transfer Learning for LLMs</strong></li>
-<li>Leveraging knowledge across domains [26]</li>
-<li>Techniques for cross-domain adaptation [27]</li>
-<li><strong>Zero-shot and Few-shot Learning with Knowledge Support</strong></li>
-<li>Knowledge graphs as a source of background information [28]</li>
-<li>Hybrid approaches combining implicit and explicit knowledge [29]</li>
-<li><strong>Evaluation of Semantically-Enhanced LLMs</strong></li>
-<li>Benchmarks beyond standard NLP tasks [30]</li>
-<li>Measuring factual correctness and reasoning ability [31]</li>
-</ul>
-<h5 id="multiview-barrier-lenticular">Multiview barrier lenticular<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#multiview-barrier-lenticular" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h5>
-<h2 id="task-adaptation-generalization-and-evaluation-1">Task Adaptation, Generalization, and Evaluation**<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#task-adaptation-generalization-and-evaluation-1" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-<ul>
-<li><strong>Semantic Transfer Learning for LLMs</strong></li>
-<li>Leveraging knowledge across domains [26]</li>
-<li>Techniques for cross-domain adaptation [27]</li>
-<li><strong>Zero-shot and Few-shot Learning with Knowledge Support</strong></li>
-<li>Knowledge graphs as a source of background information [28]</li>
-<li>Hybrid approaches combining implicit and explicit knowledge [29]</li>
-<li><strong>Evaluation of Semantically-Enhanced LLMs</strong></li>
-<li>Benchmarks beyond standard NLP tasks [30]</li>
-<li>Measuring factual correctness and reasoning ability [31]</li>
-</ul>
-<h2 id="task-adaptation-generalization-and-evaluation-2">Task Adaptation, Generalization, and Evaluation**<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#task-adaptation-generalization-and-evaluation-2" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-<ul>
-<li>
-<p><strong>Semantic Transfer Learning for LLMs</strong></p>
-</li>
-<li>
-<p>Leveraging knowledge across domains [26]</p>
-</li>
-<li>
-<p>Techniques for cross-domain adaptation [27]</p>
-</li>
-<li>
-<p><strong>Zero-shot and Few-shot Learning with Knowledge Support</strong></p>
-</li>
-<li>
-<p>Knowledge graphs as a source of background information [28]</p>
-</li>
-<li>
-<p>Hybrid approaches combining implicit and explicit knowledge [29]</p>
-</li>
-<li>
-<p><strong>Evaluation of Semantically-Enhanced LLMs</strong></p>
-</li>
-<li>
-<p>Benchmarks beyond standard NLP tasks [30]</p>
-</li>
-<li>
-<p>Measuring factual correctness and reasoning ability [31]</p>
-<h4 id="key-characteristics">Key Characteristics<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#key-characteristics" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h4>
-</li>
-<li>
-<p>Trains on multiple tasks simultaneously</p>
-<ul>
-<li>
-<p>Shares parameters across tasks (typically base model)</p>
-</li>
-<li>
-<p>Task-specific components (e.g., separate heads)</p>
-</li>
-<li>
-<p>Improves sample efficiency</p>
-</li>
-<li>
-<p>Acts as regularization</p>
-</li>
-<li>
-<p>Enables knowledge transfer between tasks</p>
-<h2 id="technical-details">Technical Details<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#technical-details" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-<p><strong>Architecture Pattern</strong>:</p>
-<pre><code>Input
-↓
-Shared Encoder/Base Model (learned jointly)
-↓
-Task 1 Head | Task 2 Head | Task 3 Head
-↓             ↓             ↓
-Output 1     Output 2      Output 3
-</code></pre>
-<p><strong>Training</strong>:</p>
-</li>
-<li>
-<p>Alternate or mix examples from different tasks</p>
-</li>
-<li>
-<p>Compute loss for each task</p>
-</li>
-<li>
-<p>Aggregate losses (weighted sum, average)</p>
-</li>
-<li>
-<p>Backpropagate through shared and task-specific parameters</p>
-<h2 id="usage-in-aiml">Usage in AI/ML<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#usage-in-aiml" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-<p>Multi-task learning is employed in language models to simultaneously learn parsing, named entity recognition, and sentiment analysis, improving performance on all tasks through shared linguistic representations.</p>
-<h4 id="academic-context">Academic Context<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#academic-context" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h4>
-<p>Multi-task learning emerged from the observation that learning multiple related tasks jointly can improve performance on all tasks by enabling the model to discover shared structure and regularizing through task diversity.</p>
-<h4 id="related-concepts">Related Concepts<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#related-concepts" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h4>
-</li>
-</ul>
-</li>
-<li>
-<p><strong>Transfer Learning</strong>: Knowledge transfer paradigm</p>
-<ul>
-<li>
-<p><strong>Task-Specific Head</strong>: Per-task output layers</p>
-</li>
-<li>
-<p><strong>Auxiliary Tasks</strong>: Supporting tasks for main objective</p>
-</li>
-<li>
-<p><strong>Meta-Learning</strong>: Learning to learn across tasks</p>
-</li>
-<li>
-<p><strong>Continual Learning</strong>: Sequential task learning</p>
-<h2 id="multi-task-learning-variants">Multi-Task Learning Variants<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#multi-task-learning-variants" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-<p><strong>Hard Parameter Sharing</strong>:</p>
-</li>
-<li>
-<p>Shared base model</p>
-</li>
-<li>
-<p>Separate task-specific heads</p>
-</li>
-<li>
-<p>Most common approach</p>
-</li>
-<li>
-<p>Strong regularization</p>
-<p><strong>Soft Parameter Sharing</strong>:</p>
-</li>
-<li>
-<p>Separate models per task</p>
-</li>
-<li>
-<p>Regularization encourages similarity</p>
-</li>
-<li>
-<p>More flexible but complex</p>
-<p><strong>Hierarchical Multi-Task</strong>:</p>
-</li>
-<li>
-<p>Tasks organized in hierarchy</p>
-</li>
-<li>
-<p>Lower-level tasks inform higher-level</p>
-</li>
-<li>
-<p>Reflects task relationships</p>
-<h2 id="loss-aggregation-strategies">Loss Aggregation Strategies<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#loss-aggregation-strategies" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-<p><strong>Uniform Weighting</strong>:</p>
-<pre><code>L = L₁ + L₂ + L₃
-</code></pre>
-<p><strong>Task Weighting</strong>:</p>
-<pre><code>L = w₁L₁ + w₂L₂ + w₃L₃
-</code></pre>
-<p><strong>Dynamic Weighting</strong>:</p>
-</li>
-<li>
-<p>Adjust weights during training</p>
-</li>
-<li>
-<p>Based on task difficulty or uncertainty</p>
-</li>
-<li>
-<p>Balances task learning rates</p>
-<p><strong>Uncertainty Weighting</strong>:</p>
-<pre><code>L = Σᵢ (1/2σᵢ²)Lᵢ + Σᵢ log(σᵢ)
-</code></pre>
-<p>Learn task uncertainties σᵢ</p>
-<h2 id="advantages">Advantages<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#advantages" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-<p><strong>Performance</strong>:</p>
-</li>
-<li>
-<p>Improved generalization through shared knowledge</p>
-</li>
-<li>
-<p>Better sample efficiency per task</p>
-</li>
-<li>
-<p>Regularization from task diversity</p>
-</li>
-<li>
-<p>Discovers more robust features</p>
-<p><strong>Efficiency</strong>:</p>
-</li>
-<li>
-<p>Single model serves multiple tasks</p>
-</li>
-<li>
-<p>Shared computation during inference</p>
-</li>
-<li>
-<p>Reduced storage vs. separate models</p>
-</li>
-<li>
-<p>Faster deployment for related tasks</p>
-<h2 id="challenges">Challenges<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#challenges" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-<p><strong>Negative Transfer</strong>:</p>
-</li>
-<li>
-<p>Unrelated tasks can hurt performance</p>
-</li>
-<li>
-<p>Task interference</p>
-</li>
-<li>
-<p>Requires task relatedness</p>
-<p><strong>Optimization Difficulties</strong>:</p>
-</li>
-<li>
-<p>Balancing task losses</p>
-</li>
-<li>
-<p>Different task difficulties</p>
-</li>
-<li>
-<p>Conflicting task gradients</p>
-</li>
-<li>
-<p>Requires careful tuning</p>
-<p><strong>Architecture Design</strong>:</p>
-</li>
-<li>
-<p>Deciding what to share</p>
-</li>
-<li>
-<p>How much capacity per task</p>
-</li>
-<li>
-<p>Managing task-specific needs</p>
-<h2 id="best-practices">Best Practices<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#best-practices" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-<p><strong>Task Selection</strong>:</p>
-</li>
-<li>
-<p>Choose related tasks</p>
-</li>
-<li>
-<p>Verify positive transfer empirically</p>
-</li>
-<li>
-<p>Consider auxiliary tasks strategically</p>
-<p><strong>Loss Weighting</strong>:</p>
-</li>
-<li>
-<p>Start with uniform weighting</p>
-</li>
-<li>
-<p>Adjust based on task importance/difficulty</p>
-</li>
-<li>
-<p>Consider dynamic weighting methods</p>
-<p><strong>Monitoring</strong>:</p>
-</li>
-<li>
-<p>Track per-task performance</p>
-</li>
-<li>
-<p>Watch for negative transfer</p>
-</li>
-<li>
-<p>Validate on held-out data per task</p>
-<h2 id="applications-in-modern-llms">Applications in Modern LLMs<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#applications-in-modern-llms" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-<p><strong>Pre-Training</strong>:</p>
-</li>
-<li>
-<p>Multiple objectives (MLM, NSP, etc.)</p>
-</li>
-<li>
-<p>Diverse data sources</p>
-</li>
-<li>
-<p>Implicit multi-task through data mixing</p>
-<p><strong>Instruction Tuning</strong>:</p>
-</li>
-<li>
-<p>Diverse instruction types</p>
-</li>
-<li>
-<p>Multiple capability dimensions</p>
-</li>
-<li>
-<p>Cross-task generalization</p>
-<p><strong>Alignment</strong>:</p>
-</li>
-<li>
-<p>Helpfulness + harmlessness + honesty</p>
-</li>
-<li>
-<p>Multiple safety objectives</p>
-</li>
-<li>
-<p>Balanced optimization</p>
-<h2 id="relationship-to-peft">Relationship to PEFT<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#relationship-to-peft" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-<p><strong>Multi-Task PEFT</strong>:</p>
-</li>
-<li>
-<p>Shared frozen base model</p>
-</li>
-<li>
-<p>Separate adapters/LoRA per task</p>
-</li>
-<li>
-<p>Efficient multi-task deployment</p>
-</li>
-<li>
-<p>Fast task switching</p>
-<p><strong>Best of Both</strong>:</p>
-</li>
-<li>
-<p>Parameter efficiency of PEFT</p>
-</li>
-<li>
-<p>Knowledge sharing of multi-task</p>
-</li>
-<li>
-<p>Modular task management</p>
-<h2 id="historical-development">Historical Development<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#historical-development" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-</li>
-<li>
-<p>1990s: Early multi-task neural networks</p>
-</li>
-<li>
-<p>2010s: Deep multi-task learning</p>
-</li>
-<li>
-<p>2018+: Integration with pre-trained models</p>
-</li>
-<li>
-<p>2020+: Large-scale multi-task instruction tuning</p>
-</li>
-<li>
-<p>2023+: Sophisticated multi-task alignment</p>
-<h2 id="task-relatedness">Task Relatedness<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#task-relatedness" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-<p><strong>High Relatedness</strong> (beneficial):</p>
-</li>
-<li>
-<p>Sentiment analysis + emotion detection</p>
-</li>
-<li>
-<p>NER + part-of-speech tagging</p>
-</li>
-<li>
-<p>Translation + summarization (same language)</p>
-<p><strong>Low Relatedness</strong> (risky):</p>
-</li>
-<li>
-<p>Image classification + text generation</p>
-</li>
-<li>
-<p>Unrelated domains</p>
-</li>
-<li>
-<p>Conflicting objectives</p>
-<h2 id="significance">Significance<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#significance" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-<p>Multi-task learning demonstrates that models can leverage task relatedness to learn better representations than single-task training, improving both efficiency and generalization across related problems.</p>
-<h2 id="owl-functional-syntax">OWL Functional Syntax<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#owl-functional-syntax" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-<h2 id="uk-english-notes">UK English Notes<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#uk-english-notes" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-</li>
-<li>
-<p>“Generalisation” (not “generalization”)</p>
-</li>
-<li>
-<p>“Optimisation” (not “optimization”)</p>
-</li>
-<li>
-<p>“Regularisation” (not “regularization”)</p>
-<p><strong>Last Updated</strong>: 2025-10-27
-<strong>Verification Status</strong>: Verified against multi-task learning literature</p>
-<h2 id="academic-context-1">Academic Context<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#academic-context-1" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-</li>
-</ul>
-</li>
-<li>
-<p>Brief contextual overview</p>
-</li>
-<li>
-<p>Multi-task learning (MTL) is a machine learning paradigm where a single model is trained to perform multiple related tasks simultaneously, sharing representations and leveraging task relatedness to improve generalisation and efficiency</p>
-</li>
-<li>
-<p>The approach is inspired by human learning, where skills and knowledge transfer between related activities, such as learning both piano and music theory to enhance overall musicianship</p>
-</li>
-<li>
-<p>Key developments and current state</p>
-</li>
-<li>
-<p>MTL has evolved from early theoretical foundations to become a standard technique in deep learning, particularly in domains with limited data or where tasks share underlying features</p>
-</li>
-<li>
-<p>Modern MTL architectures typically employ shared feature extractors and task-specific heads, allowing models to capture both commonalities and unique aspects of each task</p>
-</li>
-<li>
-<p>Academic foundations</p>
-</li>
-<li>
-<p>The concept is rooted in the idea that learning multiple tasks together can lead to better generalisation than learning them separately, as the model is exposed to a broader range of features and less likely to overfit to a single task</p>
-</li>
-<li>
-<p>MTL is related to, but distinct from, transfer learning, multi-label learning, and multi-output regression, each with its own characteristics and applications</p>
-<h2 id="current-landscape-2025">Current Landscape (2025)<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#current-landscape-2025" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-</li>
-<li>
-<p>Industry adoption and implementations</p>
-</li>
-<li>
-<p>MTL is widely adopted in industries such as healthcare, finance, and technology, where it is used to improve the performance of models in tasks like natural language processing, computer vision, and predictive analytics</p>
-</li>
-<li>
-<p>Notable organisations and platforms include Google, Microsoft, and Amazon, which use MTL in their AI systems to enhance efficiency and accuracy</p>
-</li>
-<li>
-<p>UK and North England examples where relevant</p>
-</li>
-<li>
-<p>In the UK, MTL is used by companies like DeepMind and Babylon Health to develop more robust and efficient AI models for healthcare applications</p>
-</li>
-<li>
-<p>North England innovation hubs, such as those in Manchester, Leeds, Newcastle, and Sheffield, are actively researching and implementing MTL in various sectors, including healthcare, finance, and smart cities</p>
-</li>
-<li>
-<p>Technical capabilities and limitations</p>
-</li>
-<li>
-<p>MTL can significantly improve model performance and efficiency, especially when tasks are related and data is limited</p>
-</li>
-<li>
-<p>However, MTL can also introduce challenges, such as the need for careful task selection and the potential for negative transfer if tasks are too dissimilar</p>
-</li>
-<li>
-<p>Standards and frameworks</p>
-</li>
-<li>
-<p>Popular deep learning frameworks like TensorFlow and PyTorch provide built-in support for MTL, making it easier for researchers and practitioners to implement and experiment with MTL architectures</p>
-<h2 id="research--literature">Research &amp; Literature<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#research--literature" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-</li>
-<li>
-<p>Key academic papers and sources</p>
-</li>
-<li>
-<p>Caruana, R. (1997). Multitask Learning. Machine Learning, 28(1), 41-75. <a href="https://doi.org/10.1023/A:1007379606734" class="external">https://doi.org/10.1023/A:1007379606734<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></p>
-</li>
-<li>
-<p>Zhang, Y., &amp; Yang, Q. (2018). A Survey on Multi-Task Learning. IEEE Transactions on Knowledge and Data Engineering, 31(1), 5-27. <a href="https://doi.org/10.1109/TKDE.2017.2755622" class="external">https://doi.org/10.1109/TKDE.2017.2755622<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></p>
-</li>
-<li>
-<p>Ruder, S. (2017). An Overview of Multi-Task Learning in Deep Neural Networks. arXiv preprint arXiv:1706.05098. <a href="https://arxiv.org/abs/1706.05098" class="external">https://arxiv.org/abs/1706.05098<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></p>
-</li>
-<li>
-<p>Ongoing research directions</p>
-</li>
-<li>
-<p>Current research focuses on improving task selection, mitigating negative transfer, and developing more efficient and scalable MTL architectures</p>
-</li>
-<li>
-<p>There is also growing interest in applying MTL to new domains, such as reinforcement learning and unsupervised learning</p>
-<h2 id="uk-context">UK Context<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#uk-context" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-</li>
-<li>
-<p>British contributions and implementations</p>
-</li>
-<li>
-<p>UK researchers have made significant contributions to the development and application of MTL, particularly in healthcare and natural language processing</p>
-</li>
-<li>
-<p>Institutions like the University of Cambridge, University College London, and the Alan Turing Institute are at the forefront of MTL research</p>
-</li>
-<li>
-<p>North England innovation hubs (if relevant)</p>
-</li>
-<li>
-<p>North England is home to several innovation hubs that are actively researching and implementing MTL, including the Manchester Institute of Biotechnology, the Leeds Institute for Data Analytics, and the Newcastle University Centre for In Vivo Imaging</p>
-</li>
-<li>
-<p>These hubs are collaborating with local industries to develop MTL solutions for healthcare, finance, and smart city applications</p>
-</li>
-<li>
-<p>Regional case studies</p>
-</li>
-<li>
-<p>In Manchester, MTL is being used to develop AI models for early disease detection and personalized medicine</p>
-</li>
-<li>
-<p>In Leeds, MTL is being applied to financial risk assessment and fraud detection</p>
-</li>
-<li>
-<p>In Newcastle, MTL is being used to improve the accuracy of environmental monitoring systems</p>
-<h2 id="future-directions">Future Directions<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#future-directions" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-</li>
-<li>
-<p>Emerging trends and developments</p>
-</li>
-<li>
-<p>There is a growing trend towards using MTL in combination with other advanced techniques, such as transfer learning and reinforcement learning, to further enhance model performance</p>
-</li>
-<li>
-<p>The development of more efficient and scalable MTL architectures is expected to drive wider adoption in industry and academia</p>
-</li>
-<li>
-<p>Anticipated challenges</p>
-</li>
-<li>
-<p>One of the main challenges is the need for careful task selection to avoid negative transfer and ensure that tasks are sufficiently related</p>
-</li>
-<li>
-<p>Another challenge is the need for more robust and interpretable MTL models, particularly in high-stakes applications like healthcare and finance</p>
-</li>
-<li>
-<p>Research priorities</p>
-</li>
-<li>
-<p>Key research priorities include improving task selection, mitigating negative transfer, and developing more efficient and scalable MTL architectures</p>
-</li>
-<li>
-<p>There is also a need for more empirical studies to evaluate the performance of MTL in real-world applications and to identify best practices for its implementation</p>
-<h2 id="references">References<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#references" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<html lang="en" dir="ltr"><head><title>Multi Task Learning</title><meta charset="utf-8"/><link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com"/><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted Grotesk:wght@400;700&amp;family=Source Sans Pro:ital,wght@0,400;0,600;1,400;1,600&amp;family=IBM Plex Mono:wght@400;600&amp;display=swap"/><link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin="anonymous"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><meta name="og:site_name" content="Narrative Goldmine"/><meta property="og:title" content="Multi Task Learning"/><meta property="og:type" content="website"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="Multi Task Learning"/><meta name="twitter:description" content="Multi Task Learning is a machine learning paradigm in which one model is trained on several related tasks at once, so that the tasks share parameters or intermediate representations."/><meta property="og:description" content="Multi Task Learning is a machine learning paradigm in which one model is trained on several related tasks at once, so that the tasks share parameters or intermediate representations."/><meta property="og:image:alt" content="Multi Task Learning is a machine learning paradigm in which one model is trained on several related tasks at once, so that the tasks share parameters or intermediate representations."/><meta property="og:image" content="https://narrativegoldmine.com/notes/static/og-image.png"/><meta property="og:image:url" content="https://narrativegoldmine.com/notes/static/og-image.png"/><meta name="twitter:image" content="https://narrativegoldmine.com/notes/static/og-image.png"/><meta property="og:image:type" content="image/.png"/><meta property="twitter:domain" content="narrativegoldmine.com/notes"/><meta property="og:url" content="https://narrativegoldmine.com/notes/pages/Multi-Task-Learning"/><meta property="twitter:url" content="https://narrativegoldmine.com/notes/pages/Multi-Task-Learning"/><link rel="icon" href="../static/icon.png"/><meta name="description" content="Multi Task Learning is a machine learning paradigm in which one model is trained on several related tasks at once, so that the tasks share parameters or intermediate representations."/><meta name="generator" content="Quartz"/><link href="../index.css" rel="stylesheet" type="text/css" spa-preserve/><link href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" rel="stylesheet" type="text/css" spa-preserve/><script src="../prescript.js" type="application/javascript" spa-preserve></script><script type="application/javascript" spa-preserve>const fetchData = fetch("../static/contentIndex.json").then(data => data.json())</script><link rel="alternate" type="application/rss+xml" title="RSS Feed" href="https://narrativegoldmine.com/notes/index.xml"/></head><body data-slug="pages/Multi-Task-Learning"><div id="quartz-root" class="page"><div id="quartz-body"><div class="left sidebar"><h2 class="page-title"><a href="..">Narrative Goldmine</a></h2><div class="spacer mobile-only"></div><div class="flex-component" style="flex-direction: row; flex-wrap: nowrap; gap: 1rem;"><div style="flex-grow: 1; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><div class="search"><button class="search-button"><svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 19.9 19.7"><title>Search</title><g class="search-path" fill="none"><path stroke-linecap="square" d="M18.5 18.3l-5.4-5.4"></path><circle cx="8" cy="8" r="7"></circle></g></svg><p>Search</p></button><div class="search-container"><div class="search-space"><input autocomplete="off" class="search-bar" name="search" type="text" aria-label="Search for something" placeholder="Search for something"/><div class="search-layout" data-preview="true"></div></div></div></div></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="darkmode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="dayIcon" x="0px" y="0px" viewBox="0 0 35 35" style="enable-background:new 0 0 35 35" xml:space="preserve" aria-label="Dark mode"><title>Dark mode</title><path d="M6,17.5C6,16.672,5.328,16,4.5,16h-3C0.672,16,0,16.672,0,17.5    S0.672,19,1.5,19h3C5.328,19,6,18.328,6,17.5z M7.5,26c-0.414,0-0.789,0.168-1.061,0.439l-2,2C4.168,28.711,4,29.086,4,29.5    C4,30.328,4.671,31,5.5,31c0.414,0,0.789-0.168,1.06-0.44l2-2C8.832,28.289,9,27.914,9,27.5C9,26.672,8.329,26,7.5,26z M17.5,6    C18.329,6,19,5.328,19,4.5v-3C19,0.672,18.329,0,17.5,0S16,0.672,16,1.5v3C16,5.328,16.671,6,17.5,6z M27.5,9    c0.414,0,0.789-0.168,1.06-0.439l2-2C30.832,6.289,31,5.914,31,5.5C31,4.672,30.329,4,29.5,4c-0.414,0-0.789,0.168-1.061,0.44    l-2,2C26.168,6.711,26,7.086,26,7.5C26,8.328,26.671,9,27.5,9z M6.439,8.561C6.711,8.832,7.086,9,7.5,9C8.328,9,9,8.328,9,7.5    c0-0.414-0.168-0.789-0.439-1.061l-2-2C6.289,4.168,5.914,4,5.5,4C4.672,4,4,4.672,4,5.5c0,0.414,0.168,0.789,0.439,1.06    L6.439,8.561z M33.5,16h-3c-0.828,0-1.5,0.672-1.5,1.5s0.672,1.5,1.5,1.5h3c0.828,0,1.5-0.672,1.5-1.5S34.328,16,33.5,16z     M28.561,26.439C28.289,26.168,27.914,26,27.5,26c-0.828,0-1.5,0.672-1.5,1.5c0,0.414,0.168,0.789,0.439,1.06l2,2    C28.711,30.832,29.086,31,29.5,31c0.828,0,1.5-0.672,1.5-1.5c0-0.414-0.168-0.789-0.439-1.061L28.561,26.439z M17.5,29    c-0.829,0-1.5,0.672-1.5,1.5v3c0,0.828,0.671,1.5,1.5,1.5s1.5-0.672,1.5-1.5v-3C19,29.672,18.329,29,17.5,29z M17.5,7    C11.71,7,7,11.71,7,17.5S11.71,28,17.5,28S28,23.29,28,17.5S23.29,7,17.5,7z M17.5,25c-4.136,0-7.5-3.364-7.5-7.5    c0-4.136,3.364-7.5,7.5-7.5c4.136,0,7.5,3.364,7.5,7.5C25,21.636,21.636,25,17.5,25z"></path></svg><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="nightIcon" x="0px" y="0px" viewBox="0 0 100 100" style="enable-background:new 0 0 100 100" xml:space="preserve" aria-label="Light mode"><title>Light mode</title><path d="M96.76,66.458c-0.853-0.852-2.15-1.064-3.23-0.534c-6.063,2.991-12.858,4.571-19.655,4.571  C62.022,70.495,50.88,65.88,42.5,57.5C29.043,44.043,25.658,23.536,34.076,6.47c0.532-1.08,0.318-2.379-0.534-3.23  c-0.851-0.852-2.15-1.064-3.23-0.534c-4.918,2.427-9.375,5.619-13.246,9.491c-9.447,9.447-14.65,22.008-14.65,35.369  c0,13.36,5.203,25.921,14.65,35.368s22.008,14.65,35.368,14.65c13.361,0,25.921-5.203,35.369-14.65  c3.872-3.871,7.064-8.328,9.491-13.246C97.826,68.608,97.611,67.309,96.76,66.458z"></path></svg></button></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="readermode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="readerIcon" fill="currentColor" stroke="currentColor" stroke-width="0.2" stroke-linecap="round" stroke-linejoin="round" width="64px" height="64px" viewBox="0 0 24 24" aria-label="Reader mode"><title>Reader mode</title><g transform="translate(-1.8, -1.8) scale(1.15, 1.2)"><path d="M8.9891247,2.5 C10.1384702,2.5 11.2209868,2.96705384 12.0049645,3.76669482 C12.7883914,2.96705384 13.8709081,2.5 15.0202536,2.5 L18.7549359,2.5 C19.1691495,2.5 19.5049359,2.83578644 19.5049359,3.25 L19.5046891,4.004 L21.2546891,4.00457396 C21.6343849,4.00457396 21.9481801,4.28672784 21.9978425,4.6528034 L22.0046891,4.75457396 L22.0046891,20.25 C22.0046891,20.6296958 21.7225353,20.943491 21.3564597,20.9931534 L21.2546891,21 L2.75468914,21 C2.37499337,21 2.06119817,20.7178461 2.01153575,20.3517706 L2.00468914,20.25 L2.00468914,4.75457396 C2.00468914,4.37487819 2.28684302,4.061083 2.65291858,4.01142057 L2.75468914,4.00457396 L4.50368914,4.004 L4.50444233,3.25 C4.50444233,2.87030423 4.78659621,2.55650904 5.15267177,2.50684662 L5.25444233,2.5 L8.9891247,2.5 Z M4.50368914,5.504 L3.50468914,5.504 L3.50468914,19.5 L10.9478955,19.4998273 C10.4513189,18.9207296 9.73864328,18.5588115 8.96709342,18.5065584 L8.77307039,18.5 L5.25444233,18.5 C4.87474657,18.5 4.56095137,18.2178461 4.51128895,17.8517706 L4.50444233,17.75 L4.50368914,5.504 Z M19.5049359,17.75 C19.5049359,18.1642136 19.1691495,18.5 18.7549359,18.5 L15.2363079,18.5 C14.3910149,18.5 13.5994408,18.8724714 13.0614828,19.4998273 L20.5046891,19.5 L20.5046891,5.504 L19.5046891,5.504 L19.5049359,17.75 Z M18.0059359,3.999 L15.0202536,4 L14.8259077,4.00692283 C13.9889509,4.06666544 13.2254227,4.50975805 12.7549359,5.212 L12.7549359,17.777 L12.7782651,17.7601316 C13.4923805,17.2719483 14.3447024,17 15.2363079,17 L18.0059359,16.999 L18.0056891,4.798 L18.0033792,4.75457396 L18.0056891,4.71 L18.0059359,3.999 Z M8.9891247,4 L6.00368914,3.999 L6.00599909,4.75457396 L6.00599909,4.75457396 L6.00368914,4.783 L6.00368914,16.999 L8.77307039,17 C9.57551536,17 10.3461406,17.2202781 11.0128313,17.6202194 L11.2536891,17.776 L11.2536891,5.211 C10.8200889,4.56369974 10.1361548,4.13636104 9.37521067,4.02745763 L9.18347055,4.00692283 L8.9891247,4 Z"></path></g></svg></button></div></div><div class="explorer" data-behavior="link" data-collapsed="collapsed" data-savestate="true" data-data-fns="{&quot;order&quot;:[&quot;filter&quot;,&quot;map&quot;,&quot;sort&quot;],&quot;sortFn&quot;:&quot;(a,b)=>!a.isFolder&amp;&amp;!b.isFolder||a.isFolder&amp;&amp;b.isFolder?a.displayName.localeCompare(b.displayName,void 0,{numeric:!0,sensitivity:\&quot;base\&quot;}):!a.isFolder&amp;&amp;b.isFolder?1:-1&quot;,&quot;filterFn&quot;:&quot;node=>node.slugSegment!==\&quot;tags\&quot;&quot;,&quot;mapFn&quot;:&quot;node=>node&quot;}"><button type="button" class="explorer-toggle mobile-explorer hide-until-loaded" data-mobile="true" aria-controls="explorer-5446"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide-menu"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg></button><button type="button" class="title-button explorer-toggle desktop-explorer" data-mobile="false" aria-expanded="true"><h2>Explorer</h2><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><div id="explorer-5446" class="explorer-content" aria-expanded="false" role="group"><ul class="explorer-ul overflow" id="list-0"><li class="overflow-end"></li></ul></div><template id="template-file"><li><a href="#"></a></li></template><template id="template-folder"><li><div class="folder-container"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="folder-icon"><polyline points="6 9 12 15 18 9"></polyline></svg><div><button class="folder-button"><span class="folder-title"></span></button></div></div><div class="folder-outer"><ul class="content"></ul></div></li></template></div></div><div class="center"><div class="page-header"><div class="popover-hint"><nav class="breadcrumb-container" aria-label="breadcrumbs"><div class="breadcrumb-element"><a href="../">Home</a><p> ❯ </p></div><div class="breadcrumb-element"><a href="../pages/">pages</a><p> ❯ </p></div><div class="breadcrumb-element"><a href>Multi Task Learning</a></div></nav><h1 class="article-title">Multi Task Learning</h1><p show-comma="true" class="content-meta"><time datetime="2026-11-29T08:31:28.865Z">29 Nov 2026</time><span>12 min read</span></p><div class="properties"><h3 class="properties-title">Properties</h3><table class="properties-table"><tbody><tr><th scope="row">Type</th><td><ul class="properties-values"><li><span>Class</span></li></ul></td></tr><tr><th scope="row">Resource</th><td><ul class="properties-values"><li><span>urn:ngm:class:multi-task-learning</span></li></ul></td></tr><tr><th scope="row">Domain</th><td><ul class="properties-values"><li><span>artificial-intelligence</span></li></ul></td></tr><tr><th scope="row">Status</th><td><ul class="properties-values"><li><span>stable</span></li></ul></td></tr><tr><th scope="row">Maturity</th><td><ul class="properties-values"><li><span>emerging</span></li></ul></td></tr><tr><th scope="row">Is a</th><td><ul class="properties-values"><li><a href="../AI-Technique" class="internal">AI Technique</a></li></ul></td></tr><tr><th scope="row">Enables</th><td><ul class="properties-values"><li><a href="../pages/Multimodal-AI" class="internal">Multimodal AI</a></li></ul></td></tr><tr><th scope="row">Sources</th><td><ul class="properties-values"><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">id:</span> <span>1</span></span><span class="properties-entry"> · <span class="properties-entry-key">resource:</span> <span>https://doi.org/10.1023/A:1007379606734</span></span></li><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">id:</span> <span>2</span></span><span class="properties-entry"> · <span class="properties-entry-key">resource:</span> <span>https://arxiv.org/abs/1706.05098</span></span></li><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">id:</span> <span>3</span></span><span class="properties-entry"> · <span class="properties-entry-key">resource:</span> <span>https://arxiv.org/abs/1707.08114</span></span></li><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">id:</span> <span>4</span></span><span class="properties-entry"> · <span class="properties-entry-key">resource:</span> <span>https://arxiv.org/abs/1705.07115</span></span></li><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">id:</span> <span>5</span></span><span class="properties-entry"> · <span class="properties-entry-key">resource:</span> <span>https://arxiv.org/abs/1711.02257</span></span></li><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">id:</span> <span>6</span></span><span class="properties-entry"> · <span class="properties-entry-key">resource:</span> <span>https://arxiv.org/html/2111.10603v1</span></span></li><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">id:</span> <span>7</span></span><span class="properties-entry"> · <span class="properties-entry-key">resource:</span> <span>https://arxiv.org/abs/1810.04650</span></span></li><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">id:</span> <span>8</span></span><span class="properties-entry"> · <span class="properties-entry-key">resource:</span> <span>https://papers.nips.cc/paper/2020/file/3fe78a8acf5fda99de95303940a2420c-Paper.pdf</span></span></li><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">id:</span> <span>9</span></span><span class="properties-entry"> · <span class="properties-entry-key">resource:</span> <span>https://papers.nips.cc/paper/2021/file/9d27fdf2477ffbff837d73ef7ae23db9-Paper.pdf</span></span></li><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">id:</span> <span>10</span></span><span class="properties-entry"> · <span class="properties-entry-key">resource:</span> <span>https://arxiv.org/abs/1901.11504</span></span></li><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">id:</span> <span>11</span></span><span class="properties-entry"> · <span class="properties-entry-key">resource:</span> <span>https://arxiv.org/html/2109.01652v5</span></span></li><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">id:</span> <span>12</span></span><span class="properties-entry"> · <span class="properties-entry-key">resource:</span> <span>https://jmlr.org/papers/v25/23-0870.html</span></span></li><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">id:</span> <span>13</span></span><span class="properties-entry"> · <span class="properties-entry-key">resource:</span> <span>http://proceedings.mlr.press/v202/longpre23a/longpre23a.pdf</span></span></li></ul></td></tr><tr><th scope="row">Generated</th><td><ul class="properties-values"><li class="properties-object"><span class="properties-entry"><span class="properties-entry-key">by:</span> <span>did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a</span></span><span class="properties-entry"> · <span class="properties-entry-key">via:</span> <span>agent:fill-mesh/1.0</span></span><span class="properties-entry"> · <span class="properties-entry-key">at:</span> <span>2026-11-28T20:09:53Z</span></span></li></ul></td></tr><tr><th scope="row">Contrasts with</th><td><ul class="properties-values"><li><a href="../pages/Overfitting" class="internal">Overfitting</a></li></ul></td></tr><tr><th scope="row">Legacy term id</th><td><ul class="properties-values"><li><span>AI-0259</span></li></ul></td></tr><tr><th scope="row">Links</th><td><ul class="properties-values"><li><a href="../metaverse" class="internal">MetaverseDomain</a></li><li><a href="../working/multimodal" class="internal">Multimodal</a></li></ul></td></tr><tr><th scope="row">Related to</th><td><ul class="properties-values"><li><a href="../pages/Transfer-Learning" class="internal">Transfer Learning</a></li><li><a href="../pages/Supervised-Learning" class="internal">Supervised Learning</a></li></ul></td></tr><tr><th scope="row">Uses</th><td><ul class="properties-values"><li><a href="../pages/Neural-Network-Architecture" class="internal">Neural Network Architecture</a></li></ul></td></tr></tbody></table></div></div></div><article class="popover-hint"><p>Multi Task Learning is a machine learning paradigm in which one model is trained on several related tasks at once, so that the tasks share parameters or intermediate representations. The shared structure acts as an inductive bias and a regulariser: signal from each task helps the others learn features that generalise, usually improving sample efficiency and reducing overfitting compared with training a separate model for each task.</p>
+<h2 id="how-it-works">How it works<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#how-it-works" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>In its standard form a multi-task model has a shared body and several task-specific outputs. The body is typically an encoder or backbone from a <a href="../pages/Neural-Network-Architecture" class="internal alias" data-slug="pages/Neural-Network-Architecture">Neural Network Architecture</a> such as a convolutional network or a transformer, and it is trained jointly on all tasks. On top of it sit task heads: small output layers, each responsible for one task such as a class label, a regression target or a sequence. A forward pass through the shared body produces a representation that every head consumes.</p>
+<p>Training mixes examples from the different tasks, either within the same batch or by alternating batches between tasks. Each task contributes its own <a href="../pages/Loss-Function" class="internal alias" data-slug="pages/Loss-Function">Loss Function</a>, and the per-task losses are combined into a single objective, most simply by summing them. <a href="../pages/Backpropagation" class="internal" data-slug="pages/Backpropagation">Backpropagation</a> then sends gradients from every head into the shared parameters, so the body is pulled towards features that serve all tasks at once, while each head’s own parameters receive gradient only from its task.</p>
+<p>Rich Caruana’s 1997 paper, the usual starting point for the modern literature, described the idea as improving generalisation by using the training signals of related tasks as an inductive bias, and showed that learning tasks in parallel with a shared representation can beat learning them one at a time.<sup><a href="#user-content-fn-1" id="user-content-fnref-1" data-footnote-ref aria-describedby="footnote-label" class="internal alias">1</a></sup> The mechanism is partly a form of <a href="../pages/Regularisation" class="internal" data-slug="pages/Regularisation">Regularisation</a>: a representation that must explain several tasks is less free to fit the noise of any single one, which makes multi-task learning a practical counterweight to <a href="../pages/Overfitting" class="internal" data-slug="pages/Overfitting">Overfitting</a>. It also lets a task with little labelled data borrow structure learned from a task with more, and it can encourage the shared layers to discover features that a single task would not reward on its own.</p>
+<p>Multi-task learning is related to, but distinct from, <a href="../pages/Transfer-Learning" class="internal alias" data-slug="pages/Transfer-Learning">Transfer Learning</a>. Transfer learning is usually sequential: a model is trained on a source task and then adapted to a target. Multi-task learning optimises all tasks together and is judged on every task, not only on a designated target. It also differs from multi-label classification and multi-output regression, which can be seen as special cases where the outputs share inputs and are predicted jointly. A task added purely to help a main objective is called an auxiliary task; it is trained alongside the main task and often discarded at inference time.</p>
+<h2 id="parameter-sharing">Parameter sharing<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#parameter-sharing" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>Surveys of the field distinguish two broad ways of sharing parameters in deep networks.<sup><a href="#user-content-fn-2" id="user-content-fnref-2" data-footnote-ref aria-describedby="footnote-label" class="internal alias">2</a></sup> In hard parameter sharing, the most common approach, the hidden layers are literally shared and only the output layers are separate. It is the cheapest option, and it strongly regularises the model because the shared layers must serve every task. In soft parameter sharing each task keeps its own model and parameters, and a penalty, such as a distance between corresponding weights, encourages the models to stay similar. Soft sharing is more flexible and tolerates less related tasks, at the price of more parameters and a more complicated training setup.</p>
+<p>Between these poles lie architectures that learn what to share. Some place task-specific modules at different depths, some learn how much each task draws from each layer or from a pool of expert sub-networks, and some arrange tasks hierarchically so that low-level tasks supply features to higher-level ones. <a href="../pages/Mixture-of-Experts" class="internal alias" data-slug="pages/Mixture-of-Experts">Mixture of Experts</a> designs fit naturally here, because a gating network can route each task or input to a different subset of experts and so soften the competition for shared capacity. The right choice depends on how related the tasks are, how much data each has and what the deployment budget allows. A broader review of methods, covering feature-based, low-rank, task-clustering and decomposition approaches as well as deep models, is given by Zhang and Yang.<sup><a href="#user-content-fn-3" id="user-content-fnref-3" data-footnote-ref aria-describedby="footnote-label" class="internal alias">3</a></sup></p>
+<h2 id="balancing-the-objective">Balancing the objective<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#balancing-the-objective" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>The hard part of multi-task learning in practice is that the tasks compete for the same parameters. A plain sum of losses lets the task with the largest loss magnitude or steepest gradients dominate, and tasks that learn at different speeds can leave some under-trained while others overfit. A sizeable body of work therefore addresses how to weight and combine the objectives.</p>
+<p>Static weighting assigns a fixed coefficient to each loss, tuned by hand or by search. Uncertainty weighting, introduced by Kendall, Gal and Cipolla for scene geometry and semantics, treats each task’s weight as learnable and derives it from the homoscedastic (task-dependent) uncertainty of that task, so noisier tasks are automatically down-weighted.<sup><a href="#user-content-fn-4" id="user-content-fnref-4" data-footnote-ref aria-describedby="footnote-label" class="internal alias">4</a></sup> GradNorm instead adjusts the weights during training so that the gradient norms of the tasks stay balanced and tasks train at similar rates.<sup><a href="#user-content-fn-5" id="user-content-fnref-5" data-footnote-ref aria-describedby="footnote-label" class="internal alias">5</a></sup> Dynamic Weight Average sets weights from the rate of change of each task’s loss. A comparison of eight representative weighting strategies under a common experimental protocol found that the methods differ in how they generate weights, by solving an optimisation problem, by calculation from gradients, or by learning, and it remains a useful map of the options.<sup><a href="#user-content-fn-6" id="user-content-fnref-6" data-footnote-ref aria-describedby="footnote-label" class="internal alias">6</a></sup></p>
+<p>A second family works on the gradients directly. The multiple-gradient descent algorithm, applied to deep multi-task learning by Sener and Koltun, treats the problem as multi-objective optimisation and looks for an update that does not worsen any task.<sup><a href="#user-content-fn-7" id="user-content-fnref-7" data-footnote-ref aria-describedby="footnote-label" class="internal alias">7</a></sup> Yu and colleagues identified conflicting gradients, meaning task gradients with negative cosine similarity, as a major source of interference, and proposed PCGrad, which projects each task’s gradient onto the normal plane of any gradient it conflicts with before averaging.<sup><a href="#user-content-fn-8" id="user-content-fnref-8" data-footnote-ref aria-describedby="footnote-label" class="internal alias">8</a></sup> Conflict-averse gradient descent (CAGrad) minimises the average loss while using the worst local improvement across tasks to regularise the trajectory.<sup><a href="#user-content-fn-9" id="user-content-fnref-9" data-footnote-ref aria-describedby="footnote-label" class="internal alias">9</a></sup> Subsequent work has proposed further variants, among them gradient sign dropout and gradient vaccine, but the empirical picture is mixed: careful tuning of simple loss weights is often competitive with more elaborate gradient manipulation, so the choice should be validated for each problem.</p>
+<h2 id="history">History<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#history" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>Multi-task learning has roots in the 1990s, when Caruana and others showed that small neural networks trained on related outputs generalised better than networks trained on one output at a time.<sup><a href="#user-content-fn-1" id="user-content-fnref-1-2" data-footnote-ref aria-describedby="footnote-label" class="internal alias">1</a></sup> Through the 2000s the idea developed in kernel methods and Bayesian models, where task relatedness was encoded in shared priors or low-rank structure. The deep learning era from the early 2010s made joint training of a shared encoder routine, first in natural language processing, where one network could be trained for tagging, chunking and parsing, and in computer vision, where detection, segmentation and depth estimation share a backbone. Ruder’s 2017 overview consolidated the practice for deep networks, covering hard and soft sharing, auxiliary tasks and the reasons the approach helps.<sup><a href="#user-content-fn-2" id="user-content-fnref-2-2" data-footnote-ref aria-describedby="footnote-label" class="internal alias">2</a></sup></p>
+<p>The arrival of large pre-trained models changed the framing. Multi-Task Deep Neural Networks (MT-DNN) fine-tuned a shared <a href="../pages/BERT" class="internal" data-slug="pages/BERT">BERT</a>-style encoder on several language-understanding tasks at once and improved over single-task fine-tuning on the GLUE benchmark.<sup><a href="#user-content-fn-10" id="user-content-fnref-10" data-footnote-ref aria-describedby="footnote-label" class="internal alias">10</a></sup> From there, the line between multi-task learning and general-purpose model training became thin: a <a href="../pages/Foundation-Model" class="internal alias" data-slug="pages/Foundation-Model">Foundation Model</a> pre-trained on a mixture of data and objectives is a multi-task learner in all but name.</p>
+<h2 id="instruction-tuning-and-large-language-models">Instruction tuning and large language models<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#instruction-tuning-and-large-language-models" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>The most visible use of multi-task training today is <a href="../pages/Instruction-Tuning" class="internal alias" data-slug="pages/Instruction-Tuning">Instruction Tuning</a> of a <a href="../pages/Large-Language-Model" class="internal alias" data-slug="pages/Large-Language-Model">Large Language Model</a>. Here many tasks are rewritten as natural-language instructions and the model is <a href="../pages/Fine-Tuning" class="internal alias" data-slug="pages/Fine-Tuning">fine-tuned</a> on the mixture. Google’s FLAN work took a 137-billion-parameter pre-trained model, tuned it on more than sixty datasets verbalised with instruction templates, and found that it improved zero-shot performance on unseen task types and surpassed zero-shot GPT-3 175B on 20 of the 25 datasets evaluated. The authors explicitly describe instruction tuning as a formulation of multi-task learning.<sup><a href="#user-content-fn-11" id="user-content-fnref-11" data-footnote-ref aria-describedby="footnote-label" class="internal alias">11</a></sup></p>
+<p>The follow-up study “Scaling Instruction-Finetuned Language Models” examined three axes: the number of tasks, model size and chain-of-thought data. It combined 1,836 tasks drawn from 473 datasets, and reported that Flan-PaLM 540B tuned on 1.8 thousand tasks outperformed PaLM 540B by 9.4 per cent on average across its evaluation benchmarks. It also released Flan-T5 checkpoints that achieve strong few-shot performance even compared with much larger models.<sup><a href="#user-content-fn-12" id="user-content-fnref-12" data-footnote-ref aria-describedby="footnote-label" class="internal alias">12</a></sup> A later analysis of the Flan collection concluded that performance on held-out tasks rose roughly log-linearly with the number of tasks, while performance on held-in tasks peaked at around 200 tasks and then declined as more were added, with larger models peaking later and declining less. It also identified training with mixed zero-shot, few-shot and chain-of-thought templates, and balanced task mixtures, as components that matter.<sup><a href="#user-content-fn-13" id="user-content-fnref-13" data-footnote-ref aria-describedby="footnote-label" class="internal alias">13</a></sup></p>
+<p>Other stages of large-model development have a multi-task character as well. Pre-training combines objectives and data sources, and the mixing proportions of the corpus act as task weights. Alignment training balances several goals at once, such as helpfulness, harmlessness and honesty, which pull in different directions in the same way that task losses do. <a href="../pages/Parameter-Efficient-Fine-Tuning" class="internal alias" data-slug="pages/Parameter-Efficient-Fine-Tuning">Parameter-Efficient Fine-Tuning</a> methods such as <a href="../pages/Low-Rank-Adaptation" class="internal alias" data-slug="pages/Low-Rank-Adaptation">Low-Rank Adaptation</a> add another option: a frozen shared base model with a separate small adapter per task, which gives modular task management and fast switching at the cost of not sharing knowledge between adapters unless they are deliberately combined.</p>
+<h2 id="applications">Applications<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#applications" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>In <a href="../pages/Natural-Language-Processing" class="internal alias" data-slug="pages/Natural-Language-Processing">Natural Language Processing</a>, classic combinations include <a href="../pages/Named-Entity-Recognition" class="internal alias" data-slug="pages/Named-Entity-Recognition">Named Entity Recognition</a> with part-of-speech tagging, <a href="../pages/Sentiment-Analysis" class="internal alias" data-slug="pages/Sentiment-Analysis">Sentiment Analysis</a> with emotion detection, and <a href="../pages/Machine-Translation" class="internal alias" data-slug="pages/Machine-Translation">Machine Translation</a> alongside related generation tasks. In <a href="../pages/Computer-Vision" class="internal alias" data-slug="pages/Computer-Vision">Computer Vision</a>, a shared backbone commonly serves <a href="../pages/Object-Detection" class="internal alias" data-slug="pages/Object-Detection">Object Detection</a>, <a href="../pages/Semantic-Segmentation" class="internal alias" data-slug="pages/Semantic-Segmentation">Semantic Segmentation</a> and depth estimation, which is how Kendall and colleagues motivated uncertainty weighting for scene geometry and semantics.<sup><a href="#user-content-fn-4" id="user-content-fnref-4-2" data-footnote-ref aria-describedby="footnote-label" class="internal alias">4</a></sup> Perception stacks for <a href="../pages/Autonomous-Driving" class="internal alias" data-slug="pages/Autonomous-Driving">Autonomous Driving</a> follow the same pattern, since running one backbone for several outputs saves computation at inference time. In <a href="../pages/Reinforcement-Learning" class="internal alias" data-slug="pages/Reinforcement-Learning">Reinforcement Learning</a>, agents can be trained on several environments or with auxiliary prediction objectives that shape the shared representation. In recommendation and advertising, a model often predicts several user behaviours, such as clicks and conversions, from one shared representation. Multi-task training is also a route to <a href="../pages/Multimodal-AI" class="internal alias" data-slug="pages/Multimodal-AI">Multimodal AI</a>, where one model must handle several input and output modalities.</p>
+<h2 id="variants-and-neighbours">Variants and neighbours<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#variants-and-neighbours" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>Several neighbouring paradigms are easily confused with multi-task learning. <a href="../pages/Meta-Learning" class="internal" data-slug="pages/Meta-Learning">Meta-Learning</a> learns how to learn across a distribution of tasks so that new ones can be picked up quickly, whereas multi-task learning aims at good performance on a fixed set of tasks. <a href="../pages/Continual-Learning" class="internal alias" data-slug="pages/Continual-Learning">Continual Learning</a> presents tasks one after another and must avoid forgetting earlier ones; training on all tasks jointly is often treated as an upper bound for continual methods. <a href="../pages/Few-Shot-Learning" class="internal alias" data-slug="pages/Few-Shot-Learning">Few-Shot Learning</a> benefits from multi-task pre-training, because broad task coverage produces representations that adapt quickly. <a href="../pages/Supervised-Learning" class="internal alias" data-slug="pages/Supervised-Learning">Supervised Learning</a> is the usual setting, but the idea extends to self-supervised objectives; combining a supervised target with a <a href="../pages/Self-Supervised-Learning" class="internal alias" data-slug="pages/Self-Supervised-Learning">Self-Supervised Learning</a> auxiliary task is a common way of enriching the shared representation.</p>
+<h2 id="limitations">Limitations<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#limitations" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>The central risk is negative transfer, where training on tasks together leaves one or more of them worse off than a single-task model. It tends to occur when tasks are unrelated or have conflicting objectives, when one task dominates through data volume or loss scale, or when the shared capacity is too small. Tasks that look closely related, such as named entity recognition and part-of-speech tagging, usually help each other, while combining unrelated domains such as image classification and text generation in a small shared body is riskier. Recent empirical studies in materials-property prediction, for example, find that multi-task models can underperform independent models for precise regression and that gradient-conflict methods help mainly for minority tasks.</p>
+<p>Design and tuning costs are real. Deciding what to share, how much capacity each task receives and how to weight the losses are all hyper-parameters, and the answers interact. Practical guidance that follows from the literature is to select related tasks, start with uniform weighting and move to dynamic weighting only if it helps, track per-task validation performance to detect negative transfer early, and always compare against single-task baselines. Interpretability and fairness are further concerns: a shared representation can transmit biases from one task to others, and per-task attribution is harder.</p>
+<h2 id="outlook">Outlook<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#outlook" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>Research continues on task grouping, which tries to predict which tasks should be trained together and which should be kept apart, and on scalable optimisers that handle dozens or hundreds of tasks. In large language models, multi-task training has become the default way of building general capability, and open questions concern how task diversity, data mixing and model size trade off, and how to evaluate generalisation to genuinely unseen tasks. The same ideas are being applied to <a href="../pages/Knowledge-Graph" class="internal alias" data-slug="pages/Knowledge-Graph">Knowledge Graph</a>-supported systems, agents with many tools, and multimodal models, where a single <a href="../pages/Embedding" class="internal" data-slug="pages/Embedding">Embedding</a> space is trained against many objectives.</p>
+<section data-footnotes class="footnotes"><h2 class="sr-only" id="footnote-label">Footnotes<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#footnote-label" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
 <ol>
-<li>Caruana, R. (1997). Multitask Learning. Machine Learning, 28(1), 41-75. <a href="https://doi.org/10.1023/A:1007379606734" class="external">https://doi.org/10.1023/A:1007379606734<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></li>
-<li>Zhang, Y., &amp; Yang, Q. (2018). A Survey on Multi-Task Learning. IEEE Transactions on Knowledge and Data Engineering, 31(1), 5-27. <a href="https://doi.org/10.1109/TKDE.2017.2755622" class="external">https://doi.org/10.1109/TKDE.2017.2755622<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></li>
-<li>Ruder, S. (2017). An Overview of Multi-Task Learning in Deep Neural Networks. arXiv preprint arXiv:1706.05098. <a href="https://arxiv.org/abs/1706.05098" class="external">https://arxiv.org/abs/1706.05098<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></li>
-<li>Zhang, Y., &amp; Yang, Q. (2020). A Survey on Multi-Task Learning: From Traditional Methods to Deep Learning. ACM Computing Surveys, 53(2), 1-35. <a href="https://doi.org/10.1145/3371891" class="external">https://doi.org/10.1145/3371891<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></li>
-<li>Zhang, Y., &amp; Yang, Q. (2021). Multi-Task Learning: A Survey. IEEE Transactions on Knowledge and Data Engineering, 33(1), 1-20. <a href="https://doi.org/10.1109/TKDE.2019.2946158" class="external">https://doi.org/10.1109/TKDE.2019.2946158<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></li>
+<li id="user-content-fn-1">
+<p>Rich Caruana, “Multitask Learning”, Machine Learning 28, 41-75 (1997). <a href="https://doi.org/10.1023/A:1007379606734" class="external">https://doi.org/10.1023/A:1007379606734<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-1" data-footnote-backref aria-label="Back to reference 1" class="data-footnote-backref internal alias">↩</a> <a href="#user-content-fnref-1-2" data-footnote-backref aria-label="Back to reference 1-2" class="data-footnote-backref internal">↩<sup>2</sup></a></p>
+</li>
+<li id="user-content-fn-2">
+<p>Sebastian Ruder, “An Overview of Multi-Task Learning in Deep Neural Networks”, arXiv:1706.05098 (2017). <a href="https://arxiv.org/abs/1706.05098" class="external">https://arxiv.org/abs/1706.05098<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-2" data-footnote-backref aria-label="Back to reference 2" class="data-footnote-backref internal alias">↩</a> <a href="#user-content-fnref-2-2" data-footnote-backref aria-label="Back to reference 2-2" class="data-footnote-backref internal">↩<sup>2</sup></a></p>
+</li>
+<li id="user-content-fn-3">
+<p>Yu Zhang and Qiang Yang, “A Survey on Multi-Task Learning”, arXiv:1707.08114. <a href="https://arxiv.org/abs/1707.08114" class="external">https://arxiv.org/abs/1707.08114<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-3" data-footnote-backref aria-label="Back to reference 3" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-4">
+<p>Alex Kendall, Yarin Gal and Roberto Cipolla, “Multi-Task Learning Using Uncertainty to Weigh Losses for Scene Geometry and Semantics”, CVPR 2018. <a href="https://arxiv.org/abs/1705.07115" class="external">https://arxiv.org/abs/1705.07115<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-4" data-footnote-backref aria-label="Back to reference 4" class="data-footnote-backref internal alias">↩</a> <a href="#user-content-fnref-4-2" data-footnote-backref aria-label="Back to reference 4-2" class="data-footnote-backref internal">↩<sup>2</sup></a></p>
+</li>
+<li id="user-content-fn-5">
+<p>Zhao Chen et al., “GradNorm: Gradient Normalization for Adaptive Loss Balancing in Deep Multitask Networks”, ICML 2018. <a href="https://arxiv.org/abs/1711.02257" class="external">https://arxiv.org/abs/1711.02257<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-5" data-footnote-backref aria-label="Back to reference 5" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-6">
+<p>Baijiong Lin et al., “A Closer Look at Loss Weighting in Multi-Task Learning”, arXiv:2111.10603. <a href="https://arxiv.org/html/2111.10603v1" class="external">https://arxiv.org/html/2111.10603v1<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-6" data-footnote-backref aria-label="Back to reference 6" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-7">
+<p>Ozan Sener and Vladlen Koltun, “Multi-Task Learning as Multi-Objective Optimization”, NeurIPS 2018. <a href="https://arxiv.org/abs/1810.04650" class="external">https://arxiv.org/abs/1810.04650<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-7" data-footnote-backref aria-label="Back to reference 7" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-8">
+<p>Tianhe Yu et al., “Gradient Surgery for Multi-Task Learning”, NeurIPS 2020. <a href="https://papers.nips.cc/paper/2020/file/3fe78a8acf5fda99de95303940a2420c-Paper.pdf" class="external">https://papers.nips.cc/paper/2020/file/3fe78a8acf5fda99de95303940a2420c-Paper.pdf<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-8" data-footnote-backref aria-label="Back to reference 8" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-9">
+<p>Bo Liu et al., “Conflict-Averse Gradient Descent for Multi-task Learning”, NeurIPS 2021. <a href="https://papers.nips.cc/paper/2021/file/9d27fdf2477ffbff837d73ef7ae23db9-Paper.pdf" class="external">https://papers.nips.cc/paper/2021/file/9d27fdf2477ffbff837d73ef7ae23db9-Paper.pdf<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-9" data-footnote-backref aria-label="Back to reference 9" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-10">
+<p>Xiaodong Liu et al., “Multi-Task Deep Neural Networks for Natural Language Understanding”, arXiv:1901.11504 (2019). <a href="https://arxiv.org/abs/1901.11504" class="external">https://arxiv.org/abs/1901.11504<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-10" data-footnote-backref aria-label="Back to reference 10" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-11">
+<p>Jason Wei et al., “Finetuned Language Models Are Zero-Shot Learners”, arXiv:2109.01652. <a href="https://arxiv.org/html/2109.01652v5" class="external">https://arxiv.org/html/2109.01652v5<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-11" data-footnote-backref aria-label="Back to reference 11" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-12">
+<p>Hyung Won Chung et al., “Scaling Instruction-Finetuned Language Models”, Journal of Machine Learning Research 25. <a href="https://jmlr.org/papers/v25/23-0870.html" class="external">https://jmlr.org/papers/v25/23-0870.html<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-12" data-footnote-backref aria-label="Back to reference 12" class="data-footnote-backref internal alias">↩</a></p>
+</li>
+<li id="user-content-fn-13">
+<p>Shayne Longpre et al., “The Flan Collection: Designing Data and Methods for Effective Instruction Tuning”, ICML 2023. <a href="http://proceedings.mlr.press/v202/longpre23a/longpre23a.pdf" class="external">http://proceedings.mlr.press/v202/longpre23a/longpre23a.pdf<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> <a href="#user-content-fnref-13" data-footnote-backref aria-label="Back to reference 13" class="data-footnote-backref internal alias">↩</a></p>
+</li>
 </ol>
-<h2 id="metadata">Metadata<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#metadata" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-</li>
-<li>
-<p><strong>Last Updated</strong>: 2025-11-11</p>
-</li>
-<li>
-<p><strong>Review Status</strong>: Comprehensive editorial review</p>
-</li>
-<li>
-<p><strong>Verification</strong>: Academic sources verified</p>
-</li>
-<li>
-<p><strong>Regional Context</strong>: UK/North England where applicable</p>
-</li>
-</ul>
-<h3 id="provenance">Provenance<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#provenance" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3></article><hr/><div class="page-footer"><div class="sidebar-fold"><button type="button" class="sidebar-fold-button" data-side="left" aria-label="Fold the left sidebar" title="Fold or unfold the left sidebar"><span class="when-open">«</span><span class="when-folded">»</span></button><button type="button" class="sidebar-fold-button" data-side="right" aria-label="Fold the right sidebar" title="Fold or unfold the right sidebar"><span class="when-open">»</span><span class="when-folded">«</span></button></div></div></div><div class="right sidebar"><div class="graph"><h3>Graph View</h3><div class="graph-outer"><div class="graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:1,&quot;scale&quot;:1.1,&quot;repelForce&quot;:0.5,&quot;centerForce&quot;:0.3,&quot;linkDistance&quot;:30,&quot;fontSize&quot;:0.6,&quot;opacityScale&quot;:1,&quot;showTags&quot;:true,&quot;removeTags&quot;:[],&quot;focusOnHover&quot;:false,&quot;enableRadial&quot;:false}"></div><button class="global-graph-icon" aria-label="Global Graph"><svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 55 55" fill="currentColor" xml:space="preserve"><path d="M49,0c-3.309,0-6,2.691-6,6c0,1.035,0.263,2.009,0.726,2.86l-9.829,9.829C32.542,17.634,30.846,17,29,17
+</section></article><hr/><div class="page-footer"><div class="sidebar-fold"><button type="button" class="sidebar-fold-button" data-side="left" aria-label="Fold the left sidebar" title="Fold or unfold the left sidebar"><span class="when-open">«</span><span class="when-folded">»</span></button><button type="button" class="sidebar-fold-button" data-side="right" aria-label="Fold the right sidebar" title="Fold or unfold the right sidebar"><span class="when-open">»</span><span class="when-folded">«</span></button></div></div></div><div class="right sidebar"><div class="graph"><h3>Graph View</h3><div class="graph-outer"><div class="graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:1,&quot;scale&quot;:1.1,&quot;repelForce&quot;:0.5,&quot;centerForce&quot;:0.3,&quot;linkDistance&quot;:30,&quot;fontSize&quot;:0.6,&quot;opacityScale&quot;:1,&quot;showTags&quot;:true,&quot;removeTags&quot;:[],&quot;focusOnHover&quot;:false,&quot;enableRadial&quot;:false}"></div><button class="global-graph-icon" aria-label="Global Graph"><svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 55 55" fill="currentColor" xml:space="preserve"><path d="M49,0c-3.309,0-6,2.691-6,6c0,1.035,0.263,2.009,0.726,2.86l-9.829,9.829C32.542,17.634,30.846,17,29,17
                 s-3.542,0.634-4.898,1.688l-7.669-7.669C16.785,10.424,17,9.74,17,9c0-2.206-1.794-4-4-4S9,6.794,9,9s1.794,4,4,4
                 c0.74,0,1.424-0.215,2.019-0.567l7.669,7.669C21.634,21.458,21,23.154,21,25s0.634,3.542,1.688,4.897L10.024,42.562
                 C8.958,41.595,7.549,41,6,41c-3.309,0-6,2.691-6,6s2.691,6,6,6s6-2.691,6-6c0-1.035-0.263-2.009-0.726-2.86l12.829-12.829
@@ -732,5 +80,5 @@ Output 1     Output 2      Output 3
                 C46.042,11.405,47.451,12,49,12c3.309,0,6-2.691,6-6S52.309,0,49,0z M11,9c0-1.103,0.897-2,2-2s2,0.897,2,2s-0.897,2-2,2
                 S11,10.103,11,9z M6,51c-2.206,0-4-1.794-4-4s1.794-4,4-4s4,1.794,4,4S8.206,51,6,51z M33,49c0,2.206-1.794,4-4,4s-4-1.794-4-4
                 s1.794-4,4-4S33,46.794,33,49z M29,31c-3.309,0-6-2.691-6-6s2.691-6,6-6s6,2.691,6,6S32.309,31,29,31z M47,41c0,1.103-0.897,2-2,2
-                s-2-0.897-2-2s0.897-2,2-2S47,39.897,47,41z M49,10c-2.206,0-4-1.794-4-4s1.794-4,4-4s4,1.794,4,4S51.206,10,49,10z"></path></svg></button></div><div class="global-graph-outer"><div class="global-graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:-1,&quot;scale&quot;:0.9,&quot;repelForce&quot;:0.5,&quot;centerForce&quot;:0.2,&quot;linkDistance&quot;:30,&quot;fontSize&quot;:0.6,&quot;opacityScale&quot;:1,&quot;showTags&quot;:true,&quot;removeTags&quot;:[],&quot;focusOnHover&quot;:true,&quot;enableRadial&quot;:true}"></div></div></div><div class="toc desktop-only"><button type="button" class="toc-header" aria-controls="toc-3906" aria-expanded="true"><h3>Table of Contents</h3><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><ul id="list-1" class="toc-content overflow"><li class="depth-2"><a href="#semantic-classification" data-for="semantic-classification">Semantic Classification</a></li><li class="depth-2"><a href="#content" data-for="content">Content</a></li><li class="depth-2"><a href="#website-builders--landing-pages" data-for="website-builders--landing-pages">Website Builders &amp; Landing Pages</a></li><li class="depth-0"><a href="#multi-viewpoint-immersive-ai-research-platform" data-for="multi-viewpoint-immersive-ai-research-platform">Multi-Viewpoint Immersive AI Research Platform</a></li><li class="depth-2"><a href="#workflow-encapsulation" data-for="workflow-encapsulation">Workflow Encapsulation</a></li><li class="depth-2"><a href="#website-builders--landing-pages-1" data-for="website-builders--landing-pages-1">Website Builders &amp; Landing Pages</a></li><li class="depth-0"><a href="#multi-viewpoint-immersive-ai-research-platform-1" data-for="multi-viewpoint-immersive-ai-research-platform-1">Multi-Viewpoint Immersive AI Research Platform</a></li><li class="depth-2"><a href="#workflow-encapsulation-1" data-for="workflow-encapsulation-1">Workflow Encapsulation</a></li><li class="depth-2"><a href="#marketer-side-components" data-for="marketer-side-components">Marketer-Side Components</a></li><li class="depth-0"><a href="#multi-viewpoint-immersive-ai-research-platform-2" data-for="multi-viewpoint-immersive-ai-research-platform-2">Multi-Viewpoint Immersive AI Research Platform</a></li><li class="depth-2"><a href="#workflow-encapsulation-2" data-for="workflow-encapsulation-2">Workflow Encapsulation</a></li><li class="depth-2"><a href="#workflow-encapsulation-3" data-for="workflow-encapsulation-3">Workflow Encapsulation</a></li><li class="depth-2"><a href="#decision-framework" data-for="decision-framework">Decision Framework</a></li><li class="depth-2"><a href="#music-and-sound-effects" data-for="music-and-sound-effects">Music and Sound Effects</a></li><li class="depth-1"><a href="#task-adaptation-generalization-and-evaluation" data-for="task-adaptation-generalization-and-evaluation">Task Adaptation, Generalization, and Evaluation**</a></li><li class="depth-1"><a href="#task-adaptation-generalization-and-evaluation-1" data-for="task-adaptation-generalization-and-evaluation-1">Task Adaptation, Generalization, and Evaluation**</a></li><li class="depth-1"><a href="#task-adaptation-generalization-and-evaluation-2" data-for="task-adaptation-generalization-and-evaluation-2">Task Adaptation, Generalization, and Evaluation**</a></li><li class="depth-1"><a href="#technical-details" data-for="technical-details">Technical Details</a></li><li class="depth-1"><a href="#usage-in-aiml" data-for="usage-in-aiml">Usage in AI/ML</a></li><li class="depth-1"><a href="#multi-task-learning-variants" data-for="multi-task-learning-variants">Multi-Task Learning Variants</a></li><li class="depth-1"><a href="#loss-aggregation-strategies" data-for="loss-aggregation-strategies">Loss Aggregation Strategies</a></li><li class="depth-1"><a href="#advantages" data-for="advantages">Advantages</a></li><li class="depth-1"><a href="#challenges" data-for="challenges">Challenges</a></li><li class="depth-1"><a href="#best-practices" data-for="best-practices">Best Practices</a></li><li class="depth-1"><a href="#applications-in-modern-llms" data-for="applications-in-modern-llms">Applications in Modern LLMs</a></li><li class="depth-1"><a href="#relationship-to-peft" data-for="relationship-to-peft">Relationship to PEFT</a></li><li class="depth-1"><a href="#historical-development" data-for="historical-development">Historical Development</a></li><li class="depth-1"><a href="#task-relatedness" data-for="task-relatedness">Task Relatedness</a></li><li class="depth-1"><a href="#significance" data-for="significance">Significance</a></li><li class="depth-1"><a href="#owl-functional-syntax" data-for="owl-functional-syntax">OWL Functional Syntax</a></li><li class="depth-1"><a href="#uk-english-notes" data-for="uk-english-notes">UK English Notes</a></li><li class="depth-1"><a href="#academic-context" data-for="academic-context">Academic Context</a></li><li class="depth-1"><a href="#current-landscape-2025" data-for="current-landscape-2025">Current Landscape (2025)</a></li><li class="depth-1"><a href="#research--literature" data-for="research--literature">Research &amp; Literature</a></li><li class="depth-1"><a href="#uk-context" data-for="uk-context">UK Context</a></li><li class="depth-1"><a href="#future-directions" data-for="future-directions">Future Directions</a></li><li class="depth-1"><a href="#references" data-for="references">References</a></li><li class="depth-1"><a href="#metadata" data-for="metadata">Metadata</a></li><li class="depth-2"><a href="#provenance" data-for="provenance">Provenance</a></li><li class="overflow-end"></li></ul></div><div class="backlinks"><h3>Backlinks</h3><ul id="list-2" class="overflow"><li><a href="../pages/Continual-Learning" class="internal">Continual Learning</a></li><li><a href="../pages/Domain-Adaptation" class="internal">domain adaptation</a></li><li class="overflow-end"></li></ul></div></div><footer class><p>Created with <a href="https://quartz.jzhao.xyz/">Quartz v4.5.2</a> © 2026</p><ul><li><a href="https://narrativegoldmine.com/data/ontology.ttl">Ontology (Turtle)</a></li><li><a href="https://narrativegoldmine.com/api/search-index.json">Search index</a></li><li><a href="https://narrativegoldmine.com/context/v2.jsonld">JSON-LD context</a></li><li><a href="https://narrativegoldmine.com/">Explorer</a></li><li><a href="https://narrativegoldmine.com/contact/">Contact</a></li></ul></footer></div></div></body><script type="application/javascript">function n(){let t=this.parentElement;t.classList.toggle("is-collapsed");let e=t.getElementsByClassName("callout-content")[0];if(!e)return;let l=t.classList.contains("is-collapsed");e.style.gridTemplateRows=l?"0fr":"1fr"}function c(){let t=document.getElementsByClassName("callout is-collapsible");for(let e of t){let l=e.getElementsByClassName("callout-title")[0],s=e.getElementsByClassName("callout-content")[0];if(!l||!s)continue;l.addEventListener("click",n),window.addCleanup(()=>l.removeEventListener("click",n));let o=e.classList.contains("is-collapsed");s.style.gridTemplateRows=o?"0fr":"1fr"}}document.addEventListener("nav",c);
+                s-2-0.897-2-2s0.897-2,2-2S47,39.897,47,41z M49,10c-2.206,0-4-1.794-4-4s1.794-4,4-4s4,1.794,4,4S51.206,10,49,10z"></path></svg></button></div><div class="global-graph-outer"><div class="global-graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:-1,&quot;scale&quot;:0.9,&quot;repelForce&quot;:0.5,&quot;centerForce&quot;:0.2,&quot;linkDistance&quot;:30,&quot;fontSize&quot;:0.6,&quot;opacityScale&quot;:1,&quot;showTags&quot;:true,&quot;removeTags&quot;:[],&quot;focusOnHover&quot;:true,&quot;enableRadial&quot;:true}"></div></div></div><div class="toc desktop-only"><button type="button" class="toc-header" aria-controls="toc-2885" aria-expanded="true"><h3>Table of Contents</h3><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><ul id="list-1" class="toc-content overflow"><li class="depth-0"><a href="#how-it-works" data-for="how-it-works">How it works</a></li><li class="depth-0"><a href="#parameter-sharing" data-for="parameter-sharing">Parameter sharing</a></li><li class="depth-0"><a href="#balancing-the-objective" data-for="balancing-the-objective">Balancing the objective</a></li><li class="depth-0"><a href="#history" data-for="history">History</a></li><li class="depth-0"><a href="#instruction-tuning-and-large-language-models" data-for="instruction-tuning-and-large-language-models">Instruction tuning and large language models</a></li><li class="depth-0"><a href="#applications" data-for="applications">Applications</a></li><li class="depth-0"><a href="#variants-and-neighbours" data-for="variants-and-neighbours">Variants and neighbours</a></li><li class="depth-0"><a href="#limitations" data-for="limitations">Limitations</a></li><li class="depth-0"><a href="#outlook" data-for="outlook">Outlook</a></li><li class="overflow-end"></li></ul></div><div class="backlinks"><h3>Backlinks</h3><ul id="list-2" class="overflow"><li><a href="../pages/Curriculum-Learning" class="internal">Curriculum Learning</a></li><li><a href="../pages/Domain-Adaptation" class="internal">domain adaptation</a></li><li><a href="../pages/Instruction-Tuning" class="internal">Instruction Tuning</a></li><li><a href="../pages/Low-Rank-Adaptation-Variants" class="internal">Low-Rank Adaptation Variants</a></li><li><a href="../pages/Low-Rank-Adaptation" class="internal">Low-Rank Adaptation</a></li><li><a href="../pages/Training-and-fine-tuning" class="internal">Training and fine tuning</a></li><li class="overflow-end"></li></ul></div></div><footer class><p>Created with <a href="https://quartz.jzhao.xyz/">Quartz v4.5.2</a> © 2026</p><ul><li><a href="https://narrativegoldmine.com/data/ontology.ttl">Ontology (Turtle)</a></li><li><a href="https://narrativegoldmine.com/api/search-index.json">Search index</a></li><li><a href="https://narrativegoldmine.com/context/v2.jsonld">JSON-LD context</a></li><li><a href="https://narrativegoldmine.com/">Explorer</a></li><li><a href="https://narrativegoldmine.com/contact/">Contact</a></li></ul></footer></div></div></body><script type="application/javascript">function n(){let t=this.parentElement;t.classList.toggle("is-collapsed");let e=t.getElementsByClassName("callout-content")[0];if(!e)return;let l=t.classList.contains("is-collapsed");e.style.gridTemplateRows=l?"0fr":"1fr"}function c(){let t=document.getElementsByClassName("callout is-collapsible");for(let e of t){let l=e.getElementsByClassName("callout-title")[0],s=e.getElementsByClassName("callout-content")[0];if(!l||!s)continue;l.addEventListener("click",n),window.addCleanup(()=>l.removeEventListener("click",n));let o=e.classList.contains("is-collapsed");s.style.gridTemplateRows=o?"0fr":"1fr"}}document.addEventListener("nav",c);
 </script><script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/copy-tex.min.js" type="application/javascript"></script><script src="../postscript.js" type="module"></script></html>

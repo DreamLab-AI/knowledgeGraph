@@ -170,12 +170,28 @@
       "label": "Computational Modelling"
     },
     {
+      "slug": "mathematics",
+      "label": "Mathematics"
+    },
+    {
+      "slug": "physics-informed-neural-network",
+      "label": "Physics-Informed Neural Network"
+    },
+    {
+      "slug": "siam",
+      "label": "SIAM"
+    },
+    {
       "slug": "stochastic-optimisation",
       "label": "Stochastic Optimisation"
     },
     {
       "slug": "supply-chain-network-design",
       "label": "Supply Chain Network Design"
+    },
+    {
+      "slug": "systems-biology",
+      "label": "Systems Biology"
     }
   ],
   "reviewBinding": {

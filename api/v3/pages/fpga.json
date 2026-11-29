@@ -26,7 +26,12 @@
   "qualityScore": 0.72,
   "maturity": "draft",
   "relationships": {
-    "hasPart": [],
+    "hasPart": [
+      {
+        "id": "urn:ngm:class:integrated-circuit",
+        "label": "Integrated Circuit"
+      }
+    ],
     "requires": [
       {
         "id": "urn:ngm:class:hardware-description-language",
@@ -39,7 +44,7 @@
         "label": "Real-Time Inference"
       },
       {
-        "id": "urn:ngm:class:neural-network-quantisation",
+        "id": "urn:ngm:class:quantisation",
         "label": "Neural Network Quantization"
       },
       {
@@ -49,6 +54,10 @@
       {
         "id": "urn:ngm:class:custom-neural-architectures",
         "label": "Custom Neural Architectures"
+      },
+      {
+        "id": "urn:ngm:class:parallel-computing",
+        "label": "Parallel Computing"
       }
     ],
     "dependsOn": [],
@@ -68,8 +77,8 @@
         "label": "ASIC"
       },
       {
-        "id": "urn:ngm:class:graphics-processing-unit",
-        "label": "Graphics Processing Unit"
+        "id": "urn:ngm:class:gpu",
+        "label": "GPU"
       },
       {
         "id": "urn:ngm:class:central-processing-unit",
@@ -92,9 +101,22 @@
       {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
+      },
+      {
+        "id": "urn:ngm:class:asic",
+        "label": "ASIC"
       }
     ],
-    "uses": [],
+    "uses": [
+      {
+        "id": "urn:ngm:class:hardware-description-language",
+        "label": "Hardware Description Language"
+      },
+      {
+        "id": "urn:ngm:class:reconfigurable-computing",
+        "label": "Reconfigurable Computing"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:edge-ai",
@@ -107,6 +129,10 @@
       {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
+      },
+      {
+        "id": "urn:ngm:class:digital-signal-processing",
+        "label": "Digital Signal Processing"
       }
     ],
     "standardizedBy": [],
@@ -118,12 +144,24 @@
       {
         "id": "urn:ngm:class:edge-computing",
         "label": "Edge Computing Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:reconfigurable-computing",
+        "label": "Reconfigurable Computing"
       }
     ],
     "relatedTo": [
       {
         "id": "urn:ngm:class:system-on-chip",
         "label": "System on Chip"
+      },
+      {
+        "id": "urn:ngm:class:hardware-accelerator",
+        "label": "Hardware Accelerator"
+      },
+      {
+        "id": "urn:ngm:class:integrated-circuit",
+        "label": "Integrated Circuit"
       }
     ]
   },
@@ -189,12 +227,8 @@
         "label": "Tensor Core"
       },
       {
-        "id": "urn:ngm:class:field-programmable-gate-array",
-        "label": "Field-Programmable Gate Array"
-      },
-      {
-        "id": "urn:ngm:class:graphics-processing-unit",
-        "label": "Graphics Processing Unit"
+        "id": "urn:ngm:class:gpu",
+        "label": "GPU"
       },
       {
         "id": "urn:ngm:class:tensor-processing-unit",
@@ -207,6 +241,10 @@
       {
         "id": "urn:ngm:class:edge-computing",
         "label": "Edge Computing"
+      },
+      {
+        "id": "urn:ngm:class:gpu-compute",
+        "label": "GPU Compute"
       }
     ],
     "requires": [
@@ -215,16 +253,16 @@
         "label": "Inference Runtime"
       },
       {
-        "id": "urn:ngm:class:neural-network-quantisation",
-        "label": "Model Quantisation"
+        "id": "urn:ngm:class:quantisation",
+        "label": "Quantisation"
       },
       {
         "id": "urn:ngm:class:cooling-system",
         "label": "Cooling System"
       },
       {
-        "id": "urn:ngm:class:semiconductor-fabrication",
-        "label": "Semiconductor Fabrication"
+        "id": "urn:ngm:class:semiconductor-manufacturing",
+        "label": "Semiconductor Manufacturing"
       },
       {
         "id": "urn:ngm:class:distributed-storage",
@@ -261,16 +299,16 @@
         "label": "Real-Time AI"
       },
       {
-        "id": "urn:ngm:class:ai-inference",
-        "label": "AI Inference"
-      },
-      {
         "id": "urn:ngm:class:autonomous-robot",
         "label": "Autonomous Robot"
       },
       {
         "id": "urn:ngm:class:deep-learning",
         "label": "Deep Learning"
+      },
+      {
+        "id": "urn:ngm:class:inference",
+        "label": "Inference"
       },
       {
         "id": "urn:ngm:class:large-language-model",
@@ -322,10 +360,6 @@
       }
     ],
     "contrastsWith": [
-      {
-        "id": "urn:ngm:class:gpu",
-        "label": "General-Purpose GPU"
-      },
       {
         "id": "urn:ngm:class:training-hardware",
         "label": "Training Hardware"
@@ -455,8 +489,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -471,6 +505,10 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:data-storage",
+        "label": "Data Storage"
+      },
+      {
         "id": "urn:ngm:class:energy-efficiency",
         "label": "Energy Efficiency"
       },
@@ -479,8 +517,16 @@
         "label": "Federated Learning"
       },
       {
+        "id": "urn:ngm:class:inference-infrastructure",
+        "label": "Inference Infrastructure"
+      },
+      {
         "id": "urn:ngm:class:model-compression",
         "label": "Model Compression"
+      },
+      {
+        "id": "urn:ngm:class:nvidia-blackwell-gpus",
+        "label": "Nvidia Blackwell GPUs"
       },
       {
         "id": "urn:ngm:class:energy-consumption",
@@ -489,18 +535,6 @@
       {
         "id": "urn:ngm:class:distributed-computing",
         "label": "Distributed Computing"
-      },
-      {
-        "id": "urn:ngm:class:training",
-        "label": "Training"
-      },
-      {
-        "id": "urn:ngm:class:cloud-infrastructure",
-        "label": "Cloud Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:empirical-experimental-design-tracking",
-        "label": "Experiment Tracking"
       }
     ]
   },
@@ -524,12 +558,28 @@
   ],
   "backlinks": [
     {
+      "slug": "bitcoin-mining",
+      "label": "Bitcoin Mining"
+    },
+    {
+      "slug": "integrated-circuit",
+      "label": "Integrated Circuit"
+    },
+    {
       "slug": "optical-sensor-array",
       "label": "Optical Sensor Array"
     },
     {
+      "slug": "processor",
+      "label": "Processor"
+    },
+    {
       "slug": "real-time",
       "label": "Real Time"
+    },
+    {
+      "slug": "sequence-alignment",
+      "label": "Sequence Alignment"
     }
   ],
   "reviewBinding": {

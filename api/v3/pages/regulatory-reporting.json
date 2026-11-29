@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Regulatory Reporting is the structured, machine-readable submission of financial transaction data, prudential metrics, operational incidents, and suspicious-activity indicators to supervisory authorities under legally mandated frameworks, spanning the full spectrum from trade-level derivatives re...",
+  "definition": "Regulatory Reporting is the legally mandated submission of structured financial, transaction, prudential, operational-incident and suspicious-activity data by regulated entities to supervisory authorities, financial intelligence units and designated intermediaries such as trade repositories, so that authorities can monitor systemic risk, market integrity and compliance. In the EU it covers prudential returns such as COREP and FINREP and transaction reports under EMIR and MiFIR, typically submitted in standardised machine-readable formats such as XBRL and ISO 20022.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:infra-legal-and-regulatory",
@@ -68,16 +68,8 @@
         "label": "XBRL Taxonomy"
       },
       {
-        "id": "urn:ngm:class:suspicious-activity-report",
-        "label": "Suspicious Activity Reports"
-      },
-      {
         "id": "urn:ngm:class:prudential-reporting",
         "label": "Prudential Reporting"
-      },
-      {
-        "id": "urn:ngm:class:xbrl",
-        "label": "XBRL Taxonomy"
       },
       {
         "id": "urn:ngm:class:regulatory-data-model",
@@ -134,10 +126,6 @@
       {
         "id": "urn:ngm:class:supervisory-analytics",
         "label": "Supervisory Analytics"
-      },
-      {
-        "id": "urn:ngm:class:cross-border-data-transfer",
-        "label": "Cross-Border Data Sharing"
       }
     ],
     "dependsOn": [
@@ -192,16 +180,8 @@
         "label": "AML KYC Compliance"
       },
       {
-        "id": "urn:ngm:class:mi-ca-regulation",
-        "label": "MiCA Regulation"
-      },
-      {
-        "id": "urn:ngm:class:mifid-ii",
-        "label": "MiFID II"
-      },
-      {
-        "id": "urn:ngm:class:eu-mi-ca-regulation",
-        "label": "EU MiCA Regulation"
+        "id": "urn:ngm:class:mi-ca",
+        "label": "MiCA"
       }
     ],
     "contrastsWith": [
@@ -252,6 +232,10 @@
       {
         "id": "urn:ngm:class:xbrl",
         "label": "XBRL"
+      },
+      {
+        "id": "urn:ngm:class:natural-language-processing",
+        "label": "Natural Language Processing"
       }
     ],
     "supports": [
@@ -282,8 +266,8 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:bis",
-        "label": "BIS"
+        "id": "urn:ngm:class:bank-for-international-settlements",
+        "label": "Bank for International Settlements"
       },
       {
         "id": "urn:ngm:class:eba",
@@ -310,8 +294,8 @@
         "label": "IOSCO"
       },
       {
-        "id": "urn:ngm:class:mas",
-        "label": "MAS"
+        "id": "urn:ngm:class:multi-agent-system",
+        "label": "Multi-Agent System"
       },
       {
         "id": "urn:ngm:class:sec",
@@ -374,6 +358,11 @@
       "slug": "economic-systems"
     },
     {
+      "id": "urn:ngm:class:financial-technology",
+      "label": "Financial Technology",
+      "slug": "financial-technology"
+    },
+    {
       "id": "urn:ngm:class:infrastructure",
       "label": "Infrastructure",
       "slug": "infrastructure"
@@ -387,6 +376,11 @@
       "id": "urn:ngm:class:artificial-intelligence",
       "label": "Artificial Intelligence",
       "slug": "artificial-intelligence"
+    },
+    {
+      "id": "urn:ngm:class:digital-economy",
+      "label": "Digital Economy",
+      "slug": "digital-economy"
     },
     {
       "id": "urn:ngm:class:infra-data-management",
@@ -428,8 +422,8 @@
         "label": "GDPR Compliance"
       },
       {
-        "id": "urn:ngm:class:intellectual-property-rights-framework",
-        "label": "Intellectual Property Rights Framework"
+        "id": "urn:ngm:class:intellectual-property-rights",
+        "label": "Intellectual Property Rights"
       },
       {
         "id": "urn:ngm:class:legal-framework",
@@ -466,16 +460,16 @@
         "label": "Financial Regulation"
       },
       {
-        "id": "urn:ngm:class:kyc-aml",
-        "label": "KYC/AML"
-      },
-      {
         "id": "urn:ngm:class:audit-trail",
         "label": "Audit Trail"
       },
       {
         "id": "urn:ngm:class:data-governance",
         "label": "Data Governance"
+      },
+      {
+        "id": "urn:ngm:class:identity-management",
+        "label": "Identity Management"
       }
     ],
     "enables": [
@@ -504,18 +498,18 @@
         "label": "Risk Management"
       },
       {
-        "id": "urn:ngm:class:automated-compliance",
-        "label": "Automated Compliance"
+        "id": "urn:ngm:class:anti-money-laundering",
+        "label": "Anti-Money Laundering"
       },
       {
-        "id": "urn:ngm:class:regulatory-sandbox",
-        "label": "Regulatory Sandbox"
+        "id": "urn:ngm:class:compliance-automation",
+        "label": "Compliance Automation"
       }
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:application-programming-interface",
-        "label": "Application Programming Interface"
+        "id": "urn:ngm:class:api",
+        "label": "API"
       },
       {
         "id": "urn:ngm:class:data-standardisation",
@@ -547,6 +541,10 @@
       }
     ],
     "implements": [
+      {
+        "id": "urn:ngm:class:prudential-regulation",
+        "label": "Prudential Regulation"
+      },
       {
         "id": "urn:ngm:class:ai-ethics",
         "label": "AI Ethics"
@@ -620,8 +618,8 @@
         "label": "Cryptocurrency"
       },
       {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       },
       {
         "id": "urn:ngm:class:tokenization",
@@ -632,16 +630,16 @@
         "label": "AI Governance"
       },
       {
+        "id": "urn:ngm:class:anti-money-laundering",
+        "label": "Anti-Money Laundering"
+      },
+      {
         "id": "urn:ngm:class:decentralised-finance",
         "label": "Decentralised Finance"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
-      },
-      {
-        "id": "urn:ngm:class:ai-governance-and-ethics",
-        "label": "AI Governance and Ethics"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       }
     ],
     "uses": [
@@ -654,34 +652,38 @@
         "label": "Cryptography"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       },
       {
         "id": "urn:ngm:class:machine-learning",
         "label": "Machine Learning"
       },
       {
-        "id": "urn:ngm:class:application-programming-interface",
-        "label": "Application Programming Interface"
+        "id": "urn:ngm:class:api",
+        "label": "API"
+      },
+      {
+        "id": "urn:ngm:class:artificial-intelligence",
+        "label": "Artificial Intelligence"
+      },
+      {
+        "id": "urn:ngm:class:automation",
+        "label": "Automation"
       },
       {
         "id": "urn:ngm:class:cloud-computing",
         "label": "Cloud Computing"
-      },
-      {
-        "id": "urn:ngm:class:natural-language-processing",
-        "label": "Natural Language Processing"
-      },
-      {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
       }
     ],
     "supports": [
       {
         "id": "urn:ngm:class:compliance-framework",
         "label": "Compliance Framework"
+      },
+      {
+        "id": "urn:ngm:class:compliance-verification",
+        "label": "Compliance Verification"
       },
       {
         "id": "urn:ngm:class:data-protection-regulation",
@@ -696,20 +698,16 @@
         "label": "Open Banking"
       },
       {
+        "id": "urn:ngm:class:data-sovereignty",
+        "label": "Data Sovereignty"
+      },
+      {
+        "id": "urn:ngm:class:trustworthy-ai",
+        "label": "Trustworthy AI"
+      },
+      {
         "id": "urn:ngm:class:corrigibility",
         "label": "Corrigibility"
-      },
-      {
-        "id": "urn:ngm:class:explainable-ai",
-        "label": "Explainable AI"
-      },
-      {
-        "id": "urn:ngm:class:human-in-the-loop",
-        "label": "Human-in-the-Loop"
-      },
-      {
-        "id": "urn:ngm:class:human-oversight",
-        "label": "Human Oversight"
       }
     ],
     "standardizedBy": [
@@ -746,6 +744,16 @@
         "label": "EU AI Act"
       }
     ],
+    "partOf": [
+      {
+        "id": "urn:ngm:class:regulatory-compliance",
+        "label": "Regulatory Compliance"
+      },
+      {
+        "id": "urn:ngm:class:financial-services",
+        "label": "Financial Services"
+      }
+    ],
     "relatedTo": [
       {
         "id": "urn:ngm:class:data-governance",
@@ -756,6 +764,10 @@
         "label": "Software Engineering"
       },
       {
+        "id": "urn:ngm:class:ai-governance",
+        "label": "AI Governance"
+      },
+      {
         "id": "urn:ngm:class:ai-governance-framework",
         "label": "AI Governance Framework"
       },
@@ -764,20 +776,16 @@
         "label": "AI Risk Management"
       },
       {
+        "id": "urn:ngm:class:compliance",
+        "label": "Compliance"
+      },
+      {
         "id": "urn:ngm:class:data-protection",
         "label": "Data Protection"
       },
       {
         "id": "urn:ngm:class:open-banking",
         "label": "Open Banking"
-      },
-      {
-        "id": "urn:ngm:class:regulatory-technology",
-        "label": "Regulatory Technology"
-      },
-      {
-        "id": "urn:ngm:class:algorithmic-auditing",
-        "label": "Algorithmic Auditing"
       }
     ]
   },
@@ -791,7 +799,7 @@
       "label": "Basel IV"
     },
     {
-      "slug": "bis",
+      "slug": "bank-for-international-settlements",
       "label": "BIS"
     },
     {
@@ -907,7 +915,7 @@
       "label": "Market Integrity"
     },
     {
-      "slug": "mas",
+      "slug": "multi-agent-system",
       "label": "MAS"
     },
     {
@@ -1023,10 +1031,6 @@
       "label": "Cryptography"
     },
     {
-      "slug": "data-governance",
-      "label": "Data Governance"
-    },
-    {
       "slug": "data-layer",
       "label": "DataLayer"
     },
@@ -1047,8 +1051,8 @@
       "label": "ESG Reporting"
     },
     {
-      "slug": "eu-mi-ca-regulation",
-      "label": "EU MiCA Regulation"
+      "slug": "mi-ca",
+      "label": "MiCA"
     },
     {
       "slug": "infrastructure-layer",
@@ -1111,11 +1115,202 @@
     {
       "slug": "r3-corda",
       "label": "R3 Corda"
+    },
+    {
+      "slug": "supervisory-technology",
+      "label": "Supervisory Technology"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "eu-fitness-check-supervisory-reporting",
+      "rel": "reference",
+      "resource": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52019SC0402"
+    },
+    {
+      "id": "eba-supervisory-reporting",
+      "rel": "reference",
+      "resource": "https://eba.europa.eu/regulation-and-policy/supervisory-reporting"
+    },
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.esma.europa.eu/data-reporting/emir-reporting"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://www.bis.org/publications/201301-guidelines-principles-effective-risk-data-aggregation-and-risk-reporting"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.bis.org/publications/implementation-principles-effective-risk-data-aggregation-and-risk-reporting-bcbs-239-principles"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://www.fatf-gafi.org/content/dam/fatf-gafi/recommendations/FATF%20Recommendations%202012.pdf.coredownload.inline.pdf"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.emirreporting.eu/emir-refit/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.simmons-simmons.com/en/publications/clp76gf8n02z0udeos8p4zej2/emir-refit-reporting-changes-recap-and-timeline"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://www.esma.europa.eu/publications-and-data/interactive-single-rulebook/mifir/article-26-obligation-report-transactions"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.esma.europa.eu/sites/default/files/2024-10/ESMA12-2121844265-3745_Consultation_Paper_Review_of_RTS_22_on_transaction_data_reporting.pdf"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.cssf.lu/fr/2026/01/controle-de-la-qualite-des-declarations-de-transactions-recues-en-vertu-de-larticle-26-de-mifir-4/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.esma.europa.eu/sites/default/files/2026-07/ESMA12-1406959660-3235_Final_Report_on_the_Call_for_Evidence_on_a_comprehensive_approach_for_the_simplification_of_financial_transaction_reporting.pdf"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.fca.org.uk/publications/policy-statements/ps26-15-improving-uk-transaction-reporting-regime"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.cssf.lu/wp-content/uploads/Reporting_requirements_final_tc.pdf"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.eba.europa.eu/risk-and-data-analysis/reporting/reporting-frameworks/reporting-framework-40"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.eba.europa.eu/sites/default/files/2025-07/94dda71a-e6ba-4881-a7b7-c14d5c75960a/FAQ%20for%20reporting%20innovations%20and%20upcoming%20releases.pdf"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.eba.europa.eu/risk-and-data-analysis/reporting/reporting-frameworks"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/february/future-banking-data-discussion-paper"
+    },
+    {
+      "id": "17",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg_del/2025/0301/oj"
+    },
+    {
+      "id": "18",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg_impl/2025/302/oj/eng"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.nationalcrimeagency.gov.uk/who-we-are/publications/747-sars-annual-report-2024/file"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.nationalcrimeagency.gov.uk/who-we-are/publications/786-sars-annual-report-2025/file"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://bsaefiling.fincen.gov/resources/FinCENSARFilingInstructions.pdf"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://www.amla.europa.eu/about-amla_en"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://taxation-customs.ec.europa.eu/taxation/tax-transparency-cooperation/administrative-co-operation-and-mutual-assistance/directive-administrative-cooperation-dac/dac8_en"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://www.oecd.org/content/dam/oecd/en/networks/global-forum-tax-transparency/commitments-carf.pdf"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://www.gleif.org/en/newsroom/blog/the-lei-in-numbers-q3-2026-data-shows-an-expanding-more-connected-global-lei-system"
+    },
+    {
+      "id": "26",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg_del/2019/815/oj"
+    },
+    {
+      "id": "27",
+      "rel": "standard",
+      "resource": "https://webgate.ec.europa.eu/regdel/web/delegatedActs/2892/documents/latest?lang=en"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://www.ecb.europa.eu/stats/ecb_statistics/reporting/IReF/html/index.en.html"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://www.ecb.europa.eu/pub/pdf/other/ecb.iref_overview122021~215b23a3fb.en.pdf"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://www.bankofengland.co.uk/prudential-regulation/how-are-we-improving-data-collection"
+    },
+    {
+      "id": "32",
+      "rel": "reference",
+      "resource": "https://www.fca.org.uk/innovation/regtech/digital-regulatory-reporting"
+    },
+    {
+      "id": "33",
+      "rel": "reference",
+      "resource": "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/transforming-data-collection/digital-regulatory-reporting-2023-update"
+    },
+    {
+      "id": "34",
+      "rel": "reference",
+      "resource": "https://www.bis.org/publications/project-ellipse-integrated-regulatory-data-and-analytics-platform"
+    },
+    {
+      "id": "35",
+      "rel": "reference",
+      "resource": "https://www.bis.org/project/ellipse-dkp"
+    },
+    {
+      "id": "36",
+      "rel": "reference",
+      "resource": "https://www.bis.org/publications/use-artificial-intelligence-policy-purposes.pdf"
+    }
+  ]
 }

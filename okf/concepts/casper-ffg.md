@@ -25,7 +25,6 @@ uses:
 supports:
   - urn:ngm:class:ethereum
   - urn:ngm:class:pos-consensus
-  - urn:ngm:class:proof-of-stake
 partOf:
   - urn:ngm:class:consensus-mechanism
 relatedTo:

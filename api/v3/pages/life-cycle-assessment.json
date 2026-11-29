@@ -44,10 +44,6 @@
         "label": "Life Cycle Impact Assessment"
       },
       {
-        "id": "urn:ngm:class:scope-definition",
-        "label": "Goal and Scope Definition"
-      },
-      {
         "id": "urn:ngm:class:lca-interpretation",
         "label": "LCA Interpretation"
       },
@@ -61,10 +57,6 @@
       }
     ],
     "requires": [
-      {
-        "id": "urn:ngm:class:functional-unit",
-        "label": "Functional Unit"
-      },
       {
         "id": "urn:ngm:class:system-boundary",
         "label": "System Boundary"
@@ -128,10 +120,6 @@
       {
         "id": "urn:ngm:class:blockchain-provenance",
         "label": "Blockchain Provenance"
-      },
-      {
-        "id": "urn:ngm:class:industrial-io-t",
-        "label": "Industrial Internet of Things"
       },
       {
         "id": "urn:ngm:class:industrial-io-t",
@@ -200,16 +188,8 @@
         "label": "Supply Chain Traceability"
       },
       {
-        "id": "urn:ngm:class:environmental-assessment",
-        "label": "Environmental Impact Assessment"
-      },
-      {
         "id": "urn:ngm:class:carbon-accounting",
         "label": "Carbon Accounting"
-      },
-      {
-        "id": "urn:ngm:class:environmental-assessment",
-        "label": "Environmental Impact Assessment"
       },
       {
         "id": "urn:ngm:class:climate-action",
@@ -552,6 +532,10 @@
     {
       "slug": "esg-reporting",
       "label": "ESG Reporting"
+    },
+    {
+      "slug": "systems-thinking",
+      "label": "Systems Thinking"
     }
   ],
   "reviewBinding": {

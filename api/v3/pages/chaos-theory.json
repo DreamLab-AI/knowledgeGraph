@@ -172,6 +172,14 @@
     {
       "slug": "emergence",
       "label": "Emergence"
+    },
+    {
+      "slug": "fluid-dynamics",
+      "label": "Fluid Dynamics"
+    },
+    {
+      "slug": "lyapunov-stability-theory",
+      "label": "Lyapunov Stability Theory"
     }
   ],
   "reviewBinding": {

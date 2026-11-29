@@ -26,7 +26,7 @@ enables:
 contrastsWith:
   - urn:ngm:class:discriminator-network
   - urn:ngm:class:diffusion-model
-  - urn:ngm:class:variational-autoencoders
+  - urn:ngm:class:variational-autoencoder
 bridgesTo:
   - urn:ngm:class:spatial-computing
   - urn:ngm:class:robotics

@@ -56,8 +56,8 @@
         "label": "Virtual Production"
       },
       {
-        "id": "urn:ngm:class:virtual-production-pipeline",
-        "label": "Virtual Production Pipeline"
+        "id": "urn:ngm:class:virtual-production-workflow",
+        "label": "Virtual Production Workflow"
       }
     ],
     "dependsOn": [],
@@ -342,8 +342,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [

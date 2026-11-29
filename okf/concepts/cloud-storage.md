@@ -13,7 +13,6 @@ hasPart:
   - urn:ngm:class:object-storage
   - urn:ngm:class:block-storage
   - urn:ngm:class:file-system
-  - urn:ngm:class:file-system
 requires:
   - urn:ngm:class:cloud-computing
   - urn:ngm:class:network-infrastructure
@@ -22,7 +21,6 @@ enables:
   - urn:ngm:class:cloud-native-applications
   - urn:ngm:class:data-lake
   - urn:ngm:class:backup-and-recovery
-  - urn:ngm:class:cloud-native-applications
 contrastsWith:
   - urn:ngm:class:distributed-storage
   - urn:ngm:class:content-addressed-storage

@@ -21,8 +21,6 @@ requires:
   - urn:ngm:class:power-supply
   - urn:ngm:class:mechanical-load
   - urn:ngm:class:motor-driver
-  - urn:ngm:class:power-supply
-  - urn:ngm:class:motor-driver
   - urn:ngm:class:heat-dissipation
 enables:
   - urn:ngm:class:joint-actuation
@@ -33,7 +31,7 @@ dependsOn:
   - urn:ngm:class:electromagnetic-theory
   - urn:ngm:class:power-electronics
 bridgesTo:
-  - urn:ngm:class:ai-agent-system
+  - urn:ngm:class:ai-agent
 relatedTo:
   - urn:ngm:class:reaction-wheel
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}

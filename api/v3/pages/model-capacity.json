@@ -170,10 +170,6 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
       },
@@ -201,7 +197,12 @@
       "label": "Digital Twin"
     }
   ],
-  "backlinks": [],
+  "backlinks": [
+    {
+      "slug": "empirical-risk-minimisation",
+      "label": "Empirical Risk Minimisation"
+    }
+  ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,

@@ -4,7 +4,7 @@ type: Class
 title: Component
 resource: urn:ngm:class:component
 domain: artificial-intelligence
-description: A discrete, modular unit within an AI system or infrastructure that provides a specific capability, can be developed and tested independently, and interacts with other components through defined interfaces. Components include hardware accelerators, software modules, model artefacts, data pipelines, and monitoring subsystems.
+description: A component is a discrete, replaceable unit of a system that provides a specific capability and is reached only through a defined interface, so that it can be developed, tested, deployed and substituted independently of the rest. In artificial intelligence systems, components span hardware accelerators, data pipelines, model artefacts, serving runtimes, orchestration layers and monitoring tools, a
 maturity: established
 quality: 0.9
 is-a:
@@ -27,6 +27,7 @@ hasPart:
   - urn:ngm:class:monitoring
   - urn:ngm:class:feature-engineering
   - urn:ngm:class:model-registry
+  - urn:ngm:class:attention-head
 requires:
   - urn:ngm:class:interface
   - urn:ngm:class:api
@@ -89,12 +90,10 @@ partOf:
   - urn:ngm:class:ai-system-eu-definition
 relatedTo:
   - urn:ngm:class:ai-framework
-  - urn:ngm:class:ai-infrastructure
   - urn:ngm:class:machine-learning-discipline-pipeline
   - urn:ngm:class:machine-learning-discipline-framework
   - urn:ngm:class:embedded-system
   - urn:ngm:class:microservices
-  - urn:ngm:class:software-architecture
   - urn:ngm:class:event-driven-architecture
   - urn:ngm:class:feature-engineering
   - urn:ngm:class:transformer-architecture
@@ -115,9 +114,9 @@ relatedTo:
   - urn:ngm:class:knowledge-distillation
   - urn:ngm:class:responsible-ai
   - urn:ngm:class:benchmarks
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:09:53Z"}
 ---
 
 # Component
 
-A discrete, modular unit within an AI system or infrastructure that provides a specific capability, can be developed and tested independently, and interacts with other components through defined interfaces. Components include hardware accelerators, software modules, model artefacts, data pipelines, and monitoring subsystems.
+A component is a discrete, replaceable unit of a system that provides a specific capability and is reached only through a defined interface, so that it can be developed, tested, deployed and substituted independently of the rest. In artificial intelligence systems, components span hardware accelerators, data pipelines, model artefacts, serving runtimes, orchestration layers and monitoring tools, and their contracts must cover statistical behaviour as well as function signatures.

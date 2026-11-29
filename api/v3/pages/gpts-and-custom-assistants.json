@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "GPTs and Custom Assistants are a family of user-configured task-specific applications built on top of foundation large language models in which a vendor exposes a no-code or low-code authoring surface that lets a user, an enterprise administrator, or a third-party developer compose a persistent a...",
+  "definition": "GPTs and custom assistants are persistent, user-configured applications built on a general-purpose large language model. An author combines a written system prompt, a small set of reference files and optional connections to external tools or data, without changing the model's weights. Vendors including OpenAI, Anthropic, Google and Microsoft each offer an authoring surface for this pattern, which sits between a raw model API and a fully autonomous agent.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-application",
@@ -72,10 +72,6 @@
         "label": "Vector Store"
       },
       {
-        "id": "urn:ngm:class:openapi",
-        "label": "OpenAPI Schema"
-      },
-      {
         "id": "urn:ngm:class:conversation-starter",
         "label": "Conversation Starter"
       },
@@ -104,10 +100,6 @@
       {
         "id": "urn:ngm:class:function-calling",
         "label": "Function Calling"
-      },
-      {
-        "id": "urn:ngm:class:foundation-model",
-        "label": "Foundation Model"
       }
     ],
     "enables": [
@@ -190,8 +182,8 @@
         "label": "Fine-Tuned Models"
       },
       {
-        "id": "urn:ngm:class:agents",
-        "label": "Agents"
+        "id": "urn:ngm:class:agent",
+        "label": "Agent"
       },
       {
         "id": "urn:ngm:class:rule-based-chatbots",
@@ -209,8 +201,8 @@
         "label": "Chunking"
       },
       {
-        "id": "urn:ngm:class:embeddings",
-        "label": "Embeddings"
+        "id": "urn:ngm:class:embedding",
+        "label": "Embedding"
       },
       {
         "id": "urn:ngm:class:gpt-5",
@@ -279,17 +271,13 @@
       {
         "id": "urn:ngm:class:model-context-protocol",
         "label": "Model Context Protocol"
-      },
-      {
-        "id": "urn:ngm:class:openapi",
-        "label": "OpenAPI 3.0"
       }
     ],
     "partOf": [],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:google-ai-technology-corporation-gemini",
-        "label": "Google Gemini"
+        "id": "urn:ngm:class:gemini-multimodal-language-model",
+        "label": "Gemini Multimodal Language Model"
       },
       {
         "id": "urn:ngm:class:agent-frameworks",
@@ -525,7 +513,7 @@
       "label": "Embedding Model"
     },
     {
-      "slug": "embeddings",
+      "slug": "embedding",
       "label": "Embeddings"
     },
     {
@@ -541,8 +529,8 @@
       "label": "Foundation Model"
     },
     {
-      "slug": "google-gemini",
-      "label": "Google Gemini"
+      "slug": "gemini-multimodal-language-model",
+      "label": "Gemini Multimodal Language Model"
     },
     {
       "slug": "google-gemini-gems-august-2024",
@@ -769,7 +757,7 @@
       "label": "Agent Frameworks"
     },
     {
-      "slug": "agents",
+      "slug": "agent",
       "label": "Agents"
     },
     {
@@ -845,11 +833,137 @@
     {
       "slug": "graph-neural-network",
       "label": "Graph Neural Network"
+    },
+    {
+      "slug": "healthcare-triage",
+      "label": "Healthcare Triage"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2005.11401"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://help.openai.com/en/articles/8554407-create-a-custom-gpt"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/overview-declarative-agent"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.anthropic.com/news/projects"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://blog.google/products/gemini/google-gemini-update-august-2024/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://help.openai.com/en/articles/6825453"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://community.openai.com/t/assistants-api-beta-deprecation-august-26-2026-sunset/1354666"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://platform.openai.com/docs/assistants"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.microsoft.com/en-us/microsoft-copilot/blog/copilot-studio/microsoft-power-virtual-agents-now-part-of-microsoft-copilot-studio/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://learn.microsoft.com/en-us/microsoft-365-copilot/extensibility/agents-overview"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://workspaceupdates.googleblog.com/2024/08/customize-gemini-with-gems.html"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://openai.com/index/introducing-apps-in-chatgpt/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://openai.com/index/developers-can-now-submit-apps-to-chatgpt"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://simonwillison.net/2025/Dec/19/agent-skills/"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2311.11538"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2211.09527"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2302.12173"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2307.03172"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/3544548.3581388"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2302.04761"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2210.03629"
+    }
+  ]
 }

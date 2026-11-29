@@ -16,7 +16,7 @@ requires:
 enables:
   - urn:ngm:class:3-d-reconstruction
   - urn:ngm:class:point-cloud
-  - urn:ngm:class:slam
+  - urn:ngm:class:simultaneous-localisation-and-mapping
   - urn:ngm:class:augmented-reality
   - urn:ngm:class:gesture-recognition
   - urn:ngm:class:object-detection
@@ -28,7 +28,7 @@ bridgesTo:
 uses:
   - urn:ngm:class:lidar
   - urn:ngm:class:stereo-camera
-  - urn:ngm:class:time-of-flight-sensor
+  - urn:ngm:class:time-of-flight
   - urn:ngm:class:structured-light
   - urn:ngm:class:infrared-sensor
   - urn:ngm:class:infrared-sensor

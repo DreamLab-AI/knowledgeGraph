@@ -11,7 +11,7 @@ is-a:
   - urn:ngm:class:sc-platform-and-environment
 hasPart:
   - urn:ngm:class:tokenomics
-  - urn:ngm:class:token-economics
+  - urn:ngm:class:tokenomics
 requires:
   - urn:ngm:class:smart-contract
 relatedTo:

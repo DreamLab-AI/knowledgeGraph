@@ -147,8 +147,8 @@
         "label": "Light Field Display"
       },
       {
-        "id": "urn:ngm:class:gaussian-splatting",
-        "label": "Gaussian Splatting"
+        "id": "urn:ngm:class:3-d-gaussian-splatting",
+        "label": "3D Gaussian Splatting"
       }
     ]
   },
@@ -453,10 +453,6 @@
     {
       "slug": "360-video",
       "label": "360 Video"
-    },
-    {
-      "slug": "etsi-domain-virtual-society",
-      "label": "ETSI_Domain_Virtual_Society"
     },
     {
       "slug": "etsi-domain-virtual-society",

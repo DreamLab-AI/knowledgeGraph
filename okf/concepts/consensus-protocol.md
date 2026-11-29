@@ -29,10 +29,9 @@ dependsOn:
 implements:
   - urn:ngm:class:state-machine-replication
   - urn:ngm:class:distributed-agreement
-  - urn:ngm:class:state-machine-replication
 contrastsWith:
   - urn:ngm:class:centralised-database
-  - urn:ngm:class:raft-consensus
+  - urn:ngm:class:raft
 bridgesTo:
   - urn:ngm:class:federated-learning
   - urn:ngm:class:multi-agent-coordination

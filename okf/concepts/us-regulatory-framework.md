@@ -4,7 +4,7 @@ type: Class
 title: US Regulatory Framework
 resource: urn:ngm:class:us-regulatory-framework
 domain: blockchain
-description: "The US Regulatory Framework for cryptocurrency operates through a fragmented multi-agency structure in which the SEC applies securities law to tokens, FinCEN supervises money transmission and anti-money laundering compliance, the CFTC regulates commodity-classified digital assets and derivatives, and the OCC addresses banking integration. This jurisdictional overlap creates significant compliance "
+description: The US regulatory framework for crypto-assets is the patchwork of federal statutes, agency interpretations, court decisions and state licensing regimes that governs how digital assets are issued, traded, held, taxed and policed in the United States. It has no single regulator. The SEC, CFTC, FinCEN, banking supervisors, the IRS and state authorities each cover part of the field, and since 2025 the
 maturity: emerging
 quality: 0
 is-a:
@@ -18,9 +18,9 @@ relatedTo:
   - urn:ngm:class:securities-regulation
   - urn:ngm:class:stablecoin-regulation
   - urn:ngm:class:digital-asset
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:09:53Z"}
 ---
 
 # US Regulatory Framework
 
-The US Regulatory Framework for cryptocurrency operates through a fragmented multi-agency structure in which the SEC applies securities law to tokens, FinCEN supervises money transmission and anti-money laundering compliance, the CFTC regulates commodity-classified digital assets and derivatives, and the OCC addresses banking integration. This jurisdictional overlap creates significant compliance complexity for exchanges, DeFi protocols, and digital asset issuers absent comprehensive Congressional legislation.
+The US regulatory framework for crypto-assets is the patchwork of federal statutes, agency interpretations, court decisions and state licensing regimes that governs how digital assets are issued, traded, held, taxed and policed in the United States. It has no single regulator. The SEC, CFTC, FinCEN, banking supervisors, the IRS and state authorities each cover part of the field, and since 2025 the system has moved from enforcement-led uncertainty towards statutory and rule-based categories.

@@ -20,7 +20,6 @@ enables:
   - urn:ngm:class:censorship-resistance
 implements:
   - urn:ngm:class:confidential-transactions
-  - urn:ngm:class:confidential-transactions
   - urn:ngm:class:cryptonote-protocol
   - urn:ngm:class:randomx
 contrastsWith:
@@ -30,7 +29,7 @@ contrastsWith:
   - urn:ngm:class:dash
 bridgesTo:
   - urn:ngm:class:zero-knowledge-proof
-  - urn:ngm:class:secure-multi-party-computation
+  - urn:ngm:class:multi-party-computation
 uses:
   - urn:ngm:class:elliptic-curve-cryptography
   - urn:ngm:class:bulletproofs

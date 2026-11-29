@@ -11,7 +11,7 @@ is-a:
   - urn:ngm:class:cryptographic-proof
 enables:
   - urn:ngm:class:light-client-verification
-  - urn:ngm:class:cross-chain-interoperability
+  - urn:ngm:class:blockchain-interoperability
 uses:
   - urn:ngm:class:merkle-tree
   - urn:ngm:class:vector-commitment

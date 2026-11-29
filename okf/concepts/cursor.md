@@ -4,7 +4,7 @@ type: Class
 title: Cursor
 resource: urn:ngm:class:cursor
 domain: artificial-intelligence
-description: Cursor is an AI-native code editor developed by Anysphere, built on a Visual Studio Code foundation and deeply integrated with large language models to provide inline code completion, multi-file agentic editing, natural-language chat over the codebase, and autonomous background agents. As of 2026, Cursor is the leading independent AI coding assistant by revenue, having reached $2 billion ARR and a
+description: Cursor is an AI-native code editor and agent platform made by Anysphere, built as a fork of Visual Studio Code. It combines inline completion, natural-language editing, a codebase-wide semantic index and autonomous agents that run locally or in cloud sandboxes. Launched in 2023, it grew into one of the most widely used AI coding tools and, since August 2026, has been a wholly owned part of SpaceX.
 maturity: established
 quality: 0.9
 is-a:
@@ -21,7 +21,6 @@ requires:
   - urn:ngm:class:large-language-model
   - urn:ngm:class:transformer-architecture
   - urn:ngm:class:retrieval-augmented-generation
-  - urn:ngm:class:large-language-model
   - urn:ngm:class:natural-language-processing
 enables:
   - urn:ngm:class:software-development
@@ -55,14 +54,12 @@ supports:
 standardizedBy:
   - urn:ngm:class:model-context-protocol
 relatedTo:
-  - urn:ngm:class:generative-ai
-  - urn:ngm:class:agentic-ai
   - urn:ngm:class:llm-agents
   - urn:ngm:class:tool-augmented-llm
   - urn:ngm:class:llm-application-framework
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:59:51Z"}
 ---
 
 # Cursor
 
-Cursor is an AI-native code editor developed by Anysphere, built on a Visual Studio Code foundation and deeply integrated with large language models to provide inline code completion, multi-file agentic editing, natural-language chat over the codebase, and autonomous background agents. As of 2026, Cursor is the leading independent AI coding assistant by revenue, having reached $2 billion ARR and a $29.3 billion Series D valuation, and is used by over 64% of Fortune 500 companies.
+Cursor is an AI-native code editor and agent platform made by Anysphere, built as a fork of Visual Studio Code. It combines inline completion, natural-language editing, a codebase-wide semantic index and autonomous agents that run locally or in cloud sandboxes. Launched in 2023, it grew into one of the most widely used AI coding tools and, since August 2026, has been a wholly owned part of SpaceX.

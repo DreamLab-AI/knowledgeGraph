@@ -18,8 +18,8 @@
   "definition": "Interpretability techniques that explain individual model predictions for specific instances, providing insight into why a particular input produced a given output without necessarily characterising the model's global behaviour. Methods such as LIME and SHAP generate feature-attribution scores scoped to the neighbourhood of a single query point.",
   "subClassOf": [
     {
-      "id": "urn:ngm:class:model-interpretability",
-      "label": "Model Interpretability"
+      "id": "urn:ngm:class:interpretability",
+      "label": "Interpretability"
     }
   ],
   "entityType": "Class",
@@ -70,11 +70,6 @@
   },
   "inferredSuperClasses": [
     {
-      "id": "urn:ngm:class:explainable-ai",
-      "label": "Explainable AI",
-      "slug": "explainable-ai"
-    },
-    {
       "id": "urn:ngm:class:ai-governance-and-ethics",
       "label": "AI Governance and Ethics",
       "slug": "ai-governance-and-ethics"
@@ -101,8 +96,20 @@
         "label": "Global Explanation"
       },
       {
+        "id": "urn:ngm:class:global-interpretability",
+        "label": "Global Interpretability"
+      },
+      {
         "id": "urn:ngm:class:intrinsic-interpretability",
         "label": "Intrinsic Interpretability"
+      },
+      {
+        "id": "urn:ngm:class:local-interpretability",
+        "label": "Local Interpretability"
+      },
+      {
+        "id": "urn:ngm:class:mechanistic-interpretability",
+        "label": "Mechanistic Interpretability"
       },
       {
         "id": "urn:ngm:class:post-hoc-explanation",
@@ -111,21 +118,13 @@
       {
         "id": "urn:ngm:class:surrogate-model",
         "label": "Surrogate Model"
-      },
-      {
-        "id": "urn:ngm:class:feature-attribution",
-        "label": "Feature Attribution"
-      },
-      {
-        "id": "urn:ngm:class:ai-alignment",
-        "label": "AI Alignment"
-      },
-      {
-        "id": "urn:ngm:class:ai-ethics",
-        "label": "AI Ethics"
       }
     ],
     "requires": [
+      {
+        "id": "urn:ngm:class:feature-engineering",
+        "label": "Feature Engineering"
+      },
       {
         "id": "urn:ngm:class:machine-learning",
         "label": "Machine Learning"
@@ -135,12 +134,8 @@
         "label": "Predictive Model"
       },
       {
-        "id": "urn:ngm:class:algorithmic-transparency",
-        "label": "Algorithmic Transparency"
-      },
-      {
-        "id": "urn:ngm:class:model-interpretability",
-        "label": "Model Interpretability"
+        "id": "urn:ngm:class:transparency",
+        "label": "Transparency"
       },
       {
         "id": "urn:ngm:class:computational-infrastructure",
@@ -165,50 +160,44 @@
         "label": "Algorithmic Accountability"
       },
       {
-        "id": "urn:ngm:class:human-ai-collaboration",
-        "label": "Human-AI Collaboration"
-      },
-      {
         "id": "urn:ngm:class:algorithmic-auditing",
         "label": "AI Auditing"
       },
       {
-        "id": "urn:ngm:class:bias-detection-methods",
-        "label": "Bias Detection Methods"
+        "id": "urn:ngm:class:debugging",
+        "label": "Debugging"
       },
       {
-        "id": "urn:ngm:class:autonomous-system",
-        "label": "Autonomous System"
+        "id": "urn:ngm:class:human-ai-collaboration",
+        "label": "Human-AI Collaboration"
       },
       {
-        "id": "urn:ngm:class:decision-support",
-        "label": "Decision Support"
+        "id": "urn:ngm:class:human-oversight",
+        "label": "Human Oversight"
       },
       {
-        "id": "urn:ngm:class:intelligent-automation",
-        "label": "Intelligent Automation"
+        "id": "urn:ngm:class:model-validation",
+        "label": "Model Validation"
+      },
+      {
+        "id": "urn:ngm:class:trust",
+        "label": "Trust"
       }
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
-      }
-    ],
-    "implements": [
-      {
-        "id": "urn:ngm:class:lime",
-        "label": "LIME"
-      },
-      {
-        "id": "urn:ngm:class:shap",
-        "label": "SHAP"
+        "id": "urn:ngm:class:model-complexity",
+        "label": "Model Complexity"
       }
     ],
     "contrastsWith": [
       {
         "id": "urn:ngm:class:black-box-model",
         "label": "Black-Box Model"
+      },
+      {
+        "id": "urn:ngm:class:explainability",
+        "label": "Explainability"
       },
       {
         "id": "urn:ngm:class:model-complexity",
@@ -225,12 +214,12 @@
         "label": "Medical Decision Support"
       },
       {
-        "id": "urn:ngm:class:gdpr-compliance",
-        "label": "GDPR Compliance"
+        "id": "urn:ngm:class:governance",
+        "label": "Governance"
       },
       {
-        "id": "urn:ngm:class:healthcare-ai",
-        "label": "Healthcare AI"
+        "id": "urn:ngm:class:human-computer-interaction",
+        "label": "Human Computer Interaction"
       },
       {
         "id": "urn:ngm:class:blockchain",
@@ -255,15 +244,27 @@
         "label": "Attention Mechanism"
       },
       {
+        "id": "urn:ngm:class:decision-tree",
+        "label": "Decision Tree"
+      },
+      {
         "id": "urn:ngm:class:lime",
         "label": "LIME"
       },
       {
-        "id": "urn:ngm:class:causal-inference",
-        "label": "Causal Inference"
+        "id": "urn:ngm:class:sparse-autoencoders",
+        "label": "Sparse Autoencoder"
       }
     ],
     "supports": [
+      {
+        "id": "urn:ngm:class:accountability",
+        "label": "Accountability"
+      },
+      {
+        "id": "urn:ngm:class:ai-safety",
+        "label": "AI Safety"
+      },
       {
         "id": "urn:ngm:class:algorithmic-bias",
         "label": "Algorithmic Bias Detection"
@@ -275,30 +276,22 @@
       {
         "id": "urn:ngm:class:regulatory-compliance",
         "label": "Regulatory Compliance"
-      },
-      {
-        "id": "urn:ngm:class:ai-governance-framework",
-        "label": "AI Governance Framework"
-      },
-      {
-        "id": "urn:ngm:class:ai-safety",
-        "label": "AI Safety"
       }
     ],
     "partOf": [
       {
-        "id": "urn:ngm:class:responsible-ai",
-        "label": "Responsible AI"
-      },
-      {
-        "id": "urn:ngm:class:trustworthy-ai",
-        "label": "Trustworthy AI"
+        "id": "urn:ngm:class:ai-trustworthiness",
+        "label": "AI Trustworthiness"
       }
     ],
     "relatedTo": [
       {
         "id": "urn:ngm:class:causal-inference",
         "label": "Causal Inference"
+      },
+      {
+        "id": "urn:ngm:class:explainable-ai",
+        "label": "Explainable AI"
       },
       {
         "id": "urn:ngm:class:interpretable-ai",
@@ -317,16 +310,12 @@
         "label": "AI Governance Framework"
       },
       {
-        "id": "urn:ngm:class:ai-transparency-framework",
-        "label": "Ai Transparency Framework"
+        "id": "urn:ngm:class:transparency",
+        "label": "Transparency"
       },
       {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
-      },
-      {
-        "id": "urn:ngm:class:ai-technique",
-        "label": "AI Technique"
       }
     ]
   },
@@ -368,8 +357,8 @@
       "label": "MetaverseDomain"
     },
     {
-      "slug": "model-interpretability",
-      "label": "Model Interpretability"
+      "slug": "interpretability",
+      "label": "Interpretability"
     }
   ],
   "backlinks": [
@@ -378,8 +367,8 @@
       "label": "Global Explanation"
     },
     {
-      "slug": "model-interpretability",
-      "label": "Model Interpretability"
+      "slug": "interpretability",
+      "label": "Interpretability"
     }
   ],
   "reviewBinding": {

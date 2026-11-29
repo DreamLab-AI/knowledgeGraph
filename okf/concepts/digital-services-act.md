@@ -15,7 +15,6 @@ requires:
   - urn:ngm:class:reporting-mechanisms
   - urn:ngm:class:risk-assessment
   - urn:ngm:class:algorithmic-transparency
-  - urn:ngm:class:content-moderation
 enables:
   - urn:ngm:class:content-transparency
   - urn:ngm:class:platform-accountability

@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A manipulator is a mechanically programmable device comprising a series of rigid links connected by actuated joints arranged in a serial or parallel kinematic chain, capable of displacing objects or tools through a defined workspace. The distal end carries an end-effector that interfaces directly with the task environment, enabling grasping, welding, assembly, or other physical interactions. Manipulators are parameterised by their degrees of freedom, workspace geometry, payload capacity, and control architecture, and are the foundational actuator subsystem in industrial, collaborative, and service robots. The ISO 8373:2021 standard defines a manipulator as the machine mechanism of a robot.",
+  "definition": "A manipulator is the mechanical arm of a robot: an arrangement of rigid segments connected by jointed or sliding joints and driven by actuators, which positions and orients a tool or gripper within a working volume. It is defined as a mechanism, distinct from the controller, sensors and software that make up a complete robot, and it is the foundation of industrial, collaborative, surgical and research robotics.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:robot",
@@ -44,14 +44,6 @@
         "label": "Actuator"
       },
       {
-        "id": "urn:ngm:class:robot-joint",
-        "label": "Joint"
-      },
-      {
-        "id": "urn:ngm:class:robot-link",
-        "label": "Link"
-      },
-      {
         "id": "urn:ngm:class:wrist",
         "label": "Wrist"
       }
@@ -68,10 +60,6 @@
       {
         "id": "urn:ngm:class:trajectory-planning",
         "label": "Trajectory Planning"
-      },
-      {
-        "id": "urn:ngm:class:kinematic-model",
-        "label": "Kinematic Model"
       }
     ],
     "enables": [
@@ -108,12 +96,8 @@
     ],
     "implements": [
       {
-        "id": "urn:ngm:class:iso-8373-2021",
-        "label": "ISO 8373 2021"
-      },
-      {
-        "id": "urn:ngm:class:denavit-hartenberg-parameters",
-        "label": "Denavit-Hartenberg Convention"
+        "id": "urn:ngm:class:iso-8373",
+        "label": "ISO 8373"
       },
       {
         "id": "urn:ngm:class:denavit-hartenberg-parameters",
@@ -124,10 +108,6 @@
       {
         "id": "urn:ngm:class:mobile-robot",
         "label": "Mobile Robot"
-      },
-      {
-        "id": "urn:ngm:class:mobile-manipulator",
-        "label": "Autonomous Mobile Manipulator"
       },
       {
         "id": "urn:ngm:class:mobile-manipulator",
@@ -295,16 +275,16 @@
         "label": "Real-Time Control"
       },
       {
-        "id": "urn:ngm:class:actuators",
-        "label": "Actuators"
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
       },
       {
         "id": "urn:ngm:class:control-system",
         "label": "Control System"
       },
       {
-        "id": "urn:ngm:class:sensors",
-        "label": "Sensors"
+        "id": "urn:ngm:class:sensor",
+        "label": "Sensor"
       },
       {
         "id": "urn:ngm:class:agile-software-development",
@@ -403,11 +383,11 @@
         "label": "Computer Vision"
       },
       {
-        "id": "urn:ngm:class:io-t-sensors",
+        "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
-        "id": "urn:ngm:class:agents",
+        "id": "urn:ngm:class:agent",
         "label": "Intelligent Agents"
       },
       {
@@ -560,8 +540,8 @@
   },
   "wikilinks": [
     {
-      "slug": "iso-8373-2021",
-      "label": "ISO 8373:2021"
+      "slug": "iso-8373",
+      "label": "ISO 8373"
     },
     {
       "slug": "robot-rb-0001",
@@ -578,6 +558,10 @@
       "label": "Joint Configuration"
     },
     {
+      "slug": "lagrangian-mechanics",
+      "label": "Lagrangian Mechanics"
+    },
+    {
       "slug": "mobile-manipulation",
       "label": "Mobile Manipulation"
     },
@@ -590,5 +574,72 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://standards.iteh.ai/catalog/standards/iso/45d6d293-56e4-47ad-b09f-b86c54d86371/iso-8373-2021"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://github.com/moveit/moveit2"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://spectrum.ieee.org/unimation-robot"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://ifr.org/news/five-million-robots-now-operate-in-factories-globally"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2410.24164"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2503.20020"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2510.03342v3"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2503.14734"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/73933.html"
+    },
+    {
+      "id": "10",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/73934.html"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/pdf/2602.17822"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://webstore.ansi.org/standards/ria/ansia3r15062025"
+    },
+    {
+      "id": "13",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/cra-summary"
+    }
+  ]
 }

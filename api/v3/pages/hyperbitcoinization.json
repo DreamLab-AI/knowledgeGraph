@@ -136,11 +136,6 @@
       "slug": "economics"
     },
     {
-      "id": "urn:ngm:class:economics-domain",
-      "label": "Economics Domain",
-      "slug": "economics-domain"
-    },
-    {
       "id": "urn:ngm:class:monetary-system",
       "label": "Monetary System",
       "slug": "monetary-system"
@@ -254,8 +249,8 @@
   "inheritedRelations": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:block-reward-halving",
-        "label": "Block Reward Halving"
+        "id": "urn:ngm:class:bitcoin-proof-of-work-protocol-halving",
+        "label": "Bitcoin Halving"
       },
       {
         "id": "urn:ngm:class:censorship-resistance",
@@ -356,7 +351,7 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:asic-hardware",
+        "id": "urn:ngm:class:asic",
         "label": "ASIC Mining Hardware"
       },
       {
@@ -508,8 +503,8 @@
         "label": "L402"
       },
       {
-        "id": "urn:ngm:class:multisignature-wallets",
-        "label": "Multisignature Wallets"
+        "id": "urn:ngm:class:multi-signature-wallet",
+        "label": "Multi-Signature Wallet"
       },
       {
         "id": "urn:ngm:class:self-custody",
@@ -520,8 +515,8 @@
         "label": "Spot Bitcoin ETF"
       },
       {
-        "id": "urn:ngm:class:spot-bitcoin-etfs",
-        "label": "Spot Bitcoin ETFs"
+        "id": "urn:ngm:class:x-402",
+        "label": "X402"
       }
     ],
     "supports": [
@@ -542,6 +537,10 @@
         "label": "Gridless"
       },
       {
+        "id": "urn:ngm:class:human-rights",
+        "label": "Human Rights"
+      },
+      {
         "id": "urn:ngm:class:human-rights-foundation-bitcoin-fund",
         "label": "Human Rights Foundation Bitcoin Fund"
       },
@@ -552,10 +551,6 @@
       {
         "id": "urn:ngm:class:micro-strategy",
         "label": "MicroStrategy"
-      },
-      {
-        "id": "urn:ngm:class:strategic-bitcoin-reserve",
-        "label": "Strategic Bitcoin Reserve"
       }
     ],
     "standardizedBy": [
@@ -588,8 +583,8 @@
         "label": "ERC-721"
       },
       {
-        "id": "urn:ngm:class:ethereum",
-        "label": "Ethereum Request for Comments"
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
       }
     ],
     "partOf": [
@@ -628,16 +623,16 @@
         "label": "Austrian Economics"
       },
       {
+        "id": "urn:ngm:class:bitcoin-proof-of-work-protocol-halving",
+        "label": "Bitcoin Halving"
+      },
+      {
         "id": "urn:ngm:class:bitcoin-proof-of-work-protocol-mining",
         "label": "Bitcoin Mining"
       },
       {
         "id": "urn:ngm:class:black-rock-bitcoin-etf",
         "label": "BlackRock Bitcoin ETF"
-      },
-      {
-        "id": "urn:ngm:class:block-reward-halving",
-        "label": "Block Reward Halving"
       },
       {
         "id": "urn:ngm:class:digital-gold",

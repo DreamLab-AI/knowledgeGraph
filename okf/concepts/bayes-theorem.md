@@ -4,7 +4,7 @@ type: Class
 title: Bayes Theorem
 resource: urn:ngm:class:bayes-theorem
 domain: artificial-intelligence
-description: Bayes' theorem is a fundamental result in probability theory that describes how to update the probability of a hypothesis in light of new evidence. It expresses the posterior probability as proportional to the product of the prior probability and the likelihood of the evidence, normalised by the total probability of the evidence. The theorem is the mathematical foundation of Bayesian inference and
+description: Bayes' theorem is a result in [[Probability Theory|probability theory]] that gives the probability of a hypothesis after evidence has been observed, in terms of its probability before the evidence, the probability of the evidence if the hypothesis were true, and the overall probability of the evidence. It is the rule by which beliefs are revised under Bayesian inference, and it underlies a wide fa
 maturity: mature
 quality: 0.62
 is-a:
@@ -32,8 +32,10 @@ dependsOn:
   - urn:ngm:class:probability-theory
   - urn:ngm:class:conditional-probability
   - urn:ngm:class:probabilistic-model
+  - urn:ngm:class:measure-theory
 implements:
   - urn:ngm:class:bayesian-inference
+  - urn:ngm:class:probabilistic-reasoning
 contrastsWith:
   - urn:ngm:class:frequentist-statistics
   - urn:ngm:class:maximum-likelihood-estimation
@@ -54,15 +56,14 @@ standardizedBy:
 partOf:
   - urn:ngm:class:probability-theory
 relatedTo:
-  - urn:ngm:class:statistical-inference
   - urn:ngm:class:maximum-likelihood-estimation
   - urn:ngm:class:expectation-maximisation
   - urn:ngm:class:markov-chain-monte-carlo
   - urn:ngm:class:variational-inference
   - urn:ngm:class:artificial-intelligence
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:00:54Z"}
 ---
 
 # Bayes Theorem
 
-Bayes' theorem is a fundamental result in probability theory that describes how to update the probability of a hypothesis in light of new evidence. It expresses the posterior probability as proportional to the product of the prior probability and the likelihood of the evidence, normalised by the total probability of the evidence. The theorem is the mathematical foundation of Bayesian inference and probabilistic reasoning in artificial intelligence.
+Bayes' theorem is a result in [[Probability Theory|probability theory]] that gives the probability of a hypothesis after evidence has been observed, in terms of its probability before the evidence, the probability of the evidence if the hypothesis were true, and the overall probability of the evidence. It is the rule by which beliefs are revised under Bayesian inference, and it underlies a wide family of statistical and machine-learning methods.

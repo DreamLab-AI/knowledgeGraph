@@ -4,7 +4,7 @@ type: Class
 title: Asset Tokenisation
 resource: urn:ngm:class:asset-tokenisation
 domain: blockchain
-description: Asset tokenisation is the process of representing ownership, revenue rights, or access rights in a real-world or digital asset as a cryptographically secured blockchain token governed by a smart contract. The token encodes legally binding claims — to real estate, private equity, bonds, commodities, or intellectual property — while embedding compliance logic such as KYC whitelisting and transfer re
+description: Asset tokenisation is the representation of ownership, revenue or redemption rights in a financial or physical asset as a token recorded on a blockchain or other distributed ledger and governed by a smart contract. The token is the digital form of a legal claim, usually held through an issuing vehicle, so it remains subject to securities, custody and anti-money-laundering law. Compliance rules can
 maturity: emerging
 quality: 0.74
 is-a:
@@ -37,13 +37,13 @@ bridgesTo:
   - urn:ngm:class:digital-twin
   - urn:ngm:class:artificial-intelligence-in-finance
 uses:
-  - urn:ngm:class:smart-contracts
+  - urn:ngm:class:smart-contract
   - urn:ngm:class:token-standard
-  - urn:ngm:class:distributed-ledger-technology
-  - urn:ngm:class:non-fungible-token
+  - urn:ngm:class:distributed-ledger
+  - urn:ngm:class:nft
   - urn:ngm:class:digital-wallet
 standardizedBy:
-  - urn:ngm:class:financial-action-task-force
+  - urn:ngm:class:fatf
   - urn:ngm:class:erc-20
   - urn:ngm:class:erc-721
   - urn:ngm:class:erc-1400
@@ -54,9 +54,9 @@ relatedTo:
   - urn:ngm:class:stablecoin
   - urn:ngm:class:anti-money-laundering
   - urn:ngm:class:real-world-asset-tokenisation
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:30:00Z"}
 ---
 
 # Asset Tokenisation
 
-Asset tokenisation is the process of representing ownership, revenue rights, or access rights in a real-world or digital asset as a cryptographically secured blockchain token governed by a smart contract. The token encodes legally binding claims — to real estate, private equity, bonds, commodities, or intellectual property — while embedding compliance logic such as KYC whitelisting and transfer restrictions directly on-chain. Tokenisation enables fractional ownership, continuous secondary trading, and automated settlement without traditional intermediaries, sitting at the convergence of securities regulation, distributed ledger infrastructure, and programmable finance.
+Asset tokenisation is the representation of ownership, revenue or redemption rights in a financial or physical asset as a token recorded on a blockchain or other distributed ledger and governed by a smart contract. The token is the digital form of a legal claim, usually held through an issuing vehicle, so it remains subject to securities, custody and anti-money-laundering law. Compliance rules can be encoded in the token, enabling fractional holdings, programmable income distribution and faster settlement.

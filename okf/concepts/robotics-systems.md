@@ -9,7 +9,6 @@ maturity: established
 quality: 0.8
 is-a:
   - urn:ngm:class:robo-actuation-and-control
-  - urn:ngm:class:technology-domain
 hasPart:
   - urn:ngm:class:manipulator
   - urn:ngm:class:mobile-robot

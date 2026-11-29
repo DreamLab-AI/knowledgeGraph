@@ -3,8 +3,8 @@ okf_version: "0.2"
 type: Class
 title: Expectation Maximisation
 resource: urn:ngm:class:expectation-maximisation
-domain: ai
-description: Expectation Maximisation (EM) is an iterative algorithm for finding maximum-likelihood or maximum-a-posteriori estimates of parameters in statistical models with latent (unobserved) variables. It alternates between an E-step, which computes the expected value of the complete-data log-likelihood given current parameters, and an M-step, which maximises that expectation to update the parameters. EM i
+domain: artificial-intelligence
+description: "Expectation Maximisation (EM) is an iterative algorithm for estimating the parameters of a statistical model that depends on latent or missing data. Each cycle alternates an expectation step, which averages the complete-data log-likelihood over the latent variables under the current parameters, with a maximisation step, which re-estimates the parameters to maximise that average. The observed-data "
 maturity: established
 quality: 0.72
 is-a:
@@ -25,7 +25,7 @@ requires:
   - urn:ngm:class:probability-theory
 enables:
   - urn:ngm:class:gaussian-mixture-model
-  - urn:ngm:class:hidden-markov-models
+  - urn:ngm:class:hidden-markov-model
   - urn:ngm:class:factor-analysis
   - urn:ngm:class:soft-clustering
   - urn:ngm:class:missing-data-imputation
@@ -52,7 +52,7 @@ supports:
   - urn:ngm:class:graphical-model
   - urn:ngm:class:variational-autoencoder
   - urn:ngm:class:graphical-model
-  - urn:ngm:class:speech-recognition
+  - urn:ngm:class:automatic-speech-recognition
   - urn:ngm:class:bioinformatics
 standardizedBy:
   - urn:ngm:class:journal-of-machine-learning-research
@@ -63,11 +63,11 @@ relatedTo:
   - urn:ngm:class:probabilistic-model
   - urn:ngm:class:optimisation
   - urn:ngm:class:deep-learning
-  - urn:ngm:class:stochastic-processes
+  - urn:ngm:class:stochastic-process
   - urn:ngm:class:computational-statistics
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:47:38Z"}
 ---
 
 # Expectation Maximisation
 
-Expectation Maximisation (EM) is an iterative algorithm for finding maximum-likelihood or maximum-a-posteriori estimates of parameters in statistical models with latent (unobserved) variables. It alternates between an E-step, which computes the expected value of the complete-data log-likelihood given current parameters, and an M-step, which maximises that expectation to update the parameters. EM is guaranteed to monotonically increase the likelihood at each iteration and is widely used for Gaussian mixture models, hidden Markov models, and missing-data problems.
+Expectation Maximisation (EM) is an iterative algorithm for estimating the parameters of a statistical model that depends on latent or missing data. Each cycle alternates an expectation step, which averages the complete-data log-likelihood over the latent variables under the current parameters, with a maximisation step, which re-estimates the parameters to maximise that average. The observed-data likelihood never decreases, but the procedure converges only to a stationary point, often a local maximum.

@@ -4,7 +4,7 @@ type: Class
 title: Compliance
 resource: urn:ngm:class:compliance
 domain: governance
-description: Compliance is the organisational practice of adhering to laws, regulations, standards, and internal policies that govern the conduct of systems, processes, and personnel. It encompasses the identification of applicable obligations, the implementation of controls to satisfy them, continuous monitoring to verify ongoing conformance, and documented evidence to demonstrate that conformance to internal
+description: Compliance is the organisational discipline of identifying the laws, regulations, standards, contracts and internal policies that bind an organisation, implementing controls to meet them, monitoring those controls, and keeping evidence that they work. It is a branch of governance that spans data protection, financial conduct, cybersecurity, sustainability reporting and, increasingly, artificial in
 maturity: mature
 quality: 0.72
 is-a:
@@ -27,7 +27,7 @@ dependsOn:
   - urn:ngm:class:data-protection
 implements:
   - urn:ngm:class:regulation
-  - urn:ngm:class:standard
+  - urn:ngm:class:standards
 contrastsWith:
   - urn:ngm:class:non-conformance
 bridgesTo:
@@ -45,9 +45,9 @@ relatedTo:
   - urn:ngm:class:ethics
   - urn:ngm:class:certification
   - urn:ngm:class:reporting
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Compliance
 
-Compliance is the organisational practice of adhering to laws, regulations, standards, and internal policies that govern the conduct of systems, processes, and personnel. It encompasses the identification of applicable obligations, the implementation of controls to satisfy them, continuous monitoring to verify ongoing conformance, and documented evidence to demonstrate that conformance to internal and external stakeholders. Modern compliance programmes span regulatory domains including data protection, financial services, cybersecurity, environmental obligations, and increasingly AI-specific requirements.
+Compliance is the organisational discipline of identifying the laws, regulations, standards, contracts and internal policies that bind an organisation, implementing controls to meet them, monitoring those controls, and keeping evidence that they work. It is a branch of governance that spans data protection, financial conduct, cybersecurity, sustainability reporting and, increasingly, artificial intelligence, and it is judged by regulators, auditors and counterparties.

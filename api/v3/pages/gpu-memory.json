@@ -143,11 +143,6 @@
       "slug": "spatial-computing"
     },
     {
-      "id": "urn:ngm:class:spatial-computing-domain",
-      "label": "Spatial Computing Domain",
-      "slug": "spatial-computing-domain"
-    },
-    {
       "id": "urn:ngm:class:ai-research-area",
       "label": "AI Research Area",
       "slug": "ai-research-area"
@@ -166,6 +161,10 @@
   "inheritedRelations": {
     "hasPart": [
       {
+        "id": "urn:ngm:class:compute-shader",
+        "label": "Compute Shader"
+      },
+      {
         "id": "urn:ngm:class:shader",
         "label": "Shader"
       },
@@ -176,10 +175,6 @@
       {
         "id": "urn:ngm:class:video-memory",
         "label": "Video Memory"
-      },
-      {
-        "id": "urn:ngm:class:compute-shader",
-        "label": "Compute Shader"
       },
       {
         "id": "urn:ngm:class:vertex-processing",
@@ -200,6 +195,10 @@
     ],
     "requires": [
       {
+        "id": "urn:ngm:class:device-drivers",
+        "label": "Device Driver"
+      },
+      {
         "id": "urn:ngm:class:gpu-driver",
         "label": "GPU Driver"
       },
@@ -212,6 +211,10 @@
         "label": "Shader"
       },
       {
+        "id": "urn:ngm:class:video-memory",
+        "label": "Video Memory"
+      },
+      {
         "id": "urn:ngm:class:rendering-pipeline",
         "label": "Rendering Pipeline"
       },
@@ -222,17 +225,13 @@
       {
         "id": "urn:ngm:class:hardware",
         "label": "Hardware"
-      },
-      {
-        "id": "urn:ngm:class:operating-system",
-        "label": "Operating System"
-      },
-      {
-        "id": "urn:ngm:class:depth-sensing",
-        "label": "Depth Sensing"
       }
     ],
     "enables": [
+      {
+        "id": "urn:ngm:class:compute-shader",
+        "label": "Compute Shader"
+      },
       {
         "id": "urn:ngm:class:deep-learning",
         "label": "Deep Learning Training"
@@ -258,18 +257,18 @@
         "label": "Scientific Computing"
       },
       {
-        "id": "urn:ngm:class:3-d-rendering",
-        "label": "3D Rendering"
-      },
-      {
-        "id": "urn:ngm:class:augmented-reality",
-        "label": "Augmented Reality"
+        "id": "urn:ngm:class:spatial-computing",
+        "label": "Spatial Computing"
       }
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:cpu",
-        "label": "CPU"
+        "id": "urn:ngm:class:central-processing-unit",
+        "label": "Central Processing Unit"
+      },
+      {
+        "id": "urn:ngm:class:open-gl",
+        "label": "OpenGL"
       },
       {
         "id": "urn:ngm:class:pcie-bus",
@@ -286,14 +285,18 @@
     ],
     "implements": [
       {
+        "id": "urn:ngm:class:parallel-computing",
+        "label": "Parallel Computing"
+      },
+      {
         "id": "urn:ngm:class:single-instruction-multiple-thread",
         "label": "Single-Instruction Multiple-Thread"
       }
     ],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:cpu",
-        "label": "CPU"
+        "id": "urn:ngm:class:central-processing-unit",
+        "label": "Central Processing Unit"
       },
       {
         "id": "urn:ngm:class:neural-processing-unit",
@@ -318,12 +321,20 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:graphics-processing-unit",
-        "label": "Graphics Processing Unit"
+        "id": "urn:ngm:class:extended-reality",
+        "label": "Extended Reality"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-accelerator",
+        "label": "Machine Learning Accelerator"
       },
       {
         "id": "urn:ngm:class:mining",
         "label": "Blockchain Mining"
+      },
+      {
+        "id": "urn:ngm:class:open-gl",
+        "label": "OpenGL"
       },
       {
         "id": "urn:ngm:class:spatial-computing",
@@ -340,20 +351,20 @@
       {
         "id": "urn:ngm:class:neural-rendering",
         "label": "Neural Rendering"
-      },
-      {
-        "id": "urn:ngm:class:data",
-        "label": "Data"
-      },
-      {
-        "id": "urn:ngm:class:governance",
-        "label": "Governance"
       }
     ],
     "uses": [
       {
         "id": "urn:ngm:class:cuda",
         "label": "CUDA"
+      },
+      {
+        "id": "urn:ngm:class:floating-point-arithmetic",
+        "label": "Floating-Point Arithmetic"
+      },
+      {
+        "id": "urn:ngm:class:memory-bandwidth",
+        "label": "Memory Bandwidth"
       },
       {
         "id": "urn:ngm:class:opencl",
@@ -374,14 +385,6 @@
       {
         "id": "urn:ngm:class:texture-mapping",
         "label": "Texture Mapping"
-      },
-      {
-        "id": "urn:ngm:class:computer-vision",
-        "label": "Computer Vision"
-      },
-      {
-        "id": "urn:ngm:class:eye-tracking",
-        "label": "Eye Tracking"
       }
     ],
     "supports": [
@@ -390,12 +393,24 @@
         "label": "Augmented Reality"
       },
       {
+        "id": "urn:ngm:class:directx",
+        "label": "DirectX"
+      },
+      {
         "id": "urn:ngm:class:machine-learning",
         "label": "Machine Learning"
       },
       {
+        "id": "urn:ngm:class:opencl",
+        "label": "OpenCL"
+      },
+      {
         "id": "urn:ngm:class:virtual-reality",
         "label": "Virtual Reality"
+      },
+      {
+        "id": "urn:ngm:class:vulkan",
+        "label": "Vulkan"
       },
       {
         "id": "urn:ngm:class:digital-twin",
@@ -404,18 +419,6 @@
       {
         "id": "urn:ngm:class:game-engine",
         "label": "Game Engine"
-      },
-      {
-        "id": "urn:ngm:class:fault-tolerance",
-        "label": "Fault Tolerance"
-      },
-      {
-        "id": "urn:ngm:class:high-availability",
-        "label": "High Availability"
-      },
-      {
-        "id": "urn:ngm:class:scalability",
-        "label": "Scalability"
       }
     ],
     "standardizedBy": [
@@ -440,8 +443,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       },
       {
         "id": "urn:ngm:class:open-xr",
@@ -452,14 +455,28 @@
         "label": "WebXR"
       }
     ],
+    "partOf": [
+      {
+        "id": "urn:ngm:class:graphics-pipeline",
+        "label": "Graphics Pipeline"
+      }
+    ],
     "relatedTo": [
       {
         "id": "urn:ngm:class:compute-shader",
         "label": "Compute Shader"
       },
       {
+        "id": "urn:ngm:class:computing-infrastructure",
+        "label": "Computing Infrastructure"
+      },
+      {
         "id": "urn:ngm:class:graphics-pipeline",
         "label": "Graphics Pipeline"
+      },
+      {
+        "id": "urn:ngm:class:tensor-core",
+        "label": "Tensor Core"
       },
       {
         "id": "urn:ngm:class:display-technology",
@@ -476,14 +493,6 @@
       {
         "id": "urn:ngm:class:infra-network-and-comms",
         "label": "Network and Communication"
-      },
-      {
-        "id": "urn:ngm:class:devops",
-        "label": "DevOps"
-      },
-      {
-        "id": "urn:ngm:class:edge-computing",
-        "label": "Edge Computing"
       }
     ]
   },

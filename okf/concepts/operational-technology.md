@@ -29,7 +29,6 @@ uses:
 supports:
   - urn:ngm:class:industrial-automation
   - urn:ngm:class:predictive-maintenance
-  - urn:ngm:class:industrial-automation
 standardizedBy:
   - urn:ngm:class:iec-62443
 relatedTo:

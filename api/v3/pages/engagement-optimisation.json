@@ -4,18 +4,18 @@
   "slug": "engagement-optimisation",
   "public": true,
   "classIri": "urn:ngm:class:engagement-optimisation",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Engagement optimisation is the use of machine-learning models and feedback loops to maximise a user's interaction with a system, measured by signals such as session length, return frequency, and response rate. It typically learns from behavioural data to personalise content, timing, and prompts. While it can improve usefulness, it raises ethical concerns when optimisation targets attention or dependency rather than user benefit.",
+  "definition": "Engagement optimisation is the practice of using machine-learning models, experimentation and feedback loops to increase the amount or frequency with which people use a digital product, measured through signals such as clicks, watch time, session length and return visits. It underpins feed ranking, streaming recommendation, games and conversational assistants. Its central difficulty is that the measured proxy can diverge from what users value, which has made it a target of research on alignment and of regulation.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-technique",
@@ -30,8 +30,8 @@
       "label": "Reinforcement Learning"
     },
     {
-      "id": "urn:ngm:class:personalised-interaction",
-      "label": "Personalised Interaction"
+      "id": "urn:ngm:class:personalized-interaction",
+      "label": "Personalized Interaction"
     },
     {
       "id": "urn:ngm:class:recommender-system",
@@ -74,6 +74,10 @@
       {
         "id": "urn:ngm:class:deep-learning",
         "label": "Deep Learning"
+      },
+      {
+        "id": "urn:ngm:class:reward-signal",
+        "label": "Reward Signal"
       }
     ],
     "requires": [
@@ -112,16 +116,16 @@
         "label": "Personalised Learning"
       },
       {
-        "id": "urn:ngm:class:personalised-interaction",
-        "label": "Personalised Interaction"
+        "id": "urn:ngm:class:personalized-interaction",
+        "label": "Personalized Interaction"
       },
       {
         "id": "urn:ngm:class:personalized-experiences",
         "label": "Personalized Experiences"
       },
       {
-        "id": "urn:ngm:class:predictive-personalisation",
-        "label": "Predictive Personalisation"
+        "id": "urn:ngm:class:predictive-personalization",
+        "label": "Predictive Personalization"
       },
       {
         "id": "urn:ngm:class:ai-companions",
@@ -259,8 +263,8 @@
         "label": "AI Companions"
       },
       {
-        "id": "urn:ngm:class:predictive-personalisation",
-        "label": "Predictive Personalisation"
+        "id": "urn:ngm:class:predictive-personalization",
+        "label": "Predictive Personalization"
       }
     ],
     "standardizedBy": [
@@ -269,8 +273,8 @@
         "label": "Digital Services Act"
       },
       {
-        "id": "urn:ngm:class:uk-online-safety-act",
-        "label": "UK Online Safety Act"
+        "id": "urn:ngm:class:online-safety-act-2023",
+        "label": "Online Safety Act 2023"
       },
       {
         "id": "urn:ngm:class:eu-ai-act",
@@ -324,10 +328,6 @@
         "label": "Behavioural Feedback Loop"
       },
       {
-        "id": "urn:ngm:class:recommender-system",
-        "label": "Recommender System"
-      },
-      {
         "id": "urn:ngm:class:direct-preference-optimisation",
         "label": "Direct Preference Optimisation"
       },
@@ -361,6 +361,11 @@
       "id": "urn:ngm:class:bayesian-inference",
       "label": "Bayesian Inference",
       "slug": "bayesian-inference"
+    },
+    {
+      "id": "urn:ngm:class:human-computer-interaction",
+      "label": "Human Computer Interaction",
+      "slug": "human-computer-interaction"
     },
     {
       "id": "urn:ngm:class:optimisation",
@@ -468,6 +473,10 @@
         "label": "Computational Infrastructure"
       },
       {
+        "id": "urn:ngm:class:neural-network-architecture",
+        "label": "Neural Network Architecture"
+      },
+      {
         "id": "urn:ngm:class:optimisation-algorithm",
         "label": "Optimisation Algorithm"
       },
@@ -486,13 +495,13 @@
       {
         "id": "urn:ngm:class:bayesian-inference",
         "label": "Bayesian Inference"
-      },
-      {
-        "id": "urn:ngm:class:gaussian-process",
-        "label": "Gaussian Process"
       }
     ],
     "enables": [
+      {
+        "id": "urn:ngm:class:adaptive-npcs",
+        "label": "Adaptive NPCs"
+      },
       {
         "id": "urn:ngm:class:autonomous-system",
         "label": "Autonomous Systems"
@@ -500,6 +509,10 @@
       {
         "id": "urn:ngm:class:computer-vision",
         "label": "Computer Vision"
+      },
+      {
+        "id": "urn:ngm:class:content-generation",
+        "label": "Content Generation"
       },
       {
         "id": "urn:ngm:class:deep-learning",
@@ -516,14 +529,6 @@
       {
         "id": "urn:ngm:class:predictive-analytics",
         "label": "Predictive Analytics"
-      },
-      {
-        "id": "urn:ngm:class:recommendation-system",
-        "label": "Recommendation System"
-      },
-      {
-        "id": "urn:ngm:class:ai-game-agent",
-        "label": "Game Playing Agent"
       }
     ],
     "dependsOn": [
@@ -634,6 +639,10 @@
         "label": "Association Rule Learning"
       },
       {
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
+      },
+      {
         "id": "urn:ngm:class:data-governance",
         "label": "Data Governance"
       },
@@ -656,10 +665,6 @@
       {
         "id": "urn:ngm:class:autonomous-robot",
         "label": "Autonomous Robot"
-      },
-      {
-        "id": "urn:ngm:class:autonomous-vehicle",
-        "label": "Autonomous Vehicle"
       }
     ],
     "uses": [
@@ -732,8 +737,8 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -792,10 +797,6 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
       },
@@ -818,6 +819,10 @@
       {
         "id": "urn:ngm:class:reinforcement-learning-from-human-feedback",
         "label": "Reinforcement Learning from Human Feedback"
+      },
+      {
+        "id": "urn:ngm:class:context-aware-response",
+        "label": "Context Aware Response"
       }
     ]
   },
@@ -830,11 +835,137 @@
     {
       "slug": "feedback-loop",
       "label": "Feedback Loop"
+    },
+    {
+      "slug": "goodhart-s-law",
+      "label": "Goodhart's Law"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/138859.138867"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://web.archive.org/web/20120507045732/http:/www.netflixprize.com/community/viewtopic.php?id=1537"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://ieeexplore.ieee.org/document/5197422"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1003.0146"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/2959100.2959190"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.reforge.com/blog/brief-netflix-artwork-personalization-through-multi-armed-bandit-testing"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.congress.gov/117/meeting/house/114268/documents/HHRG-117-IF16-20211201-SD012.pdf"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://stratechery.com/2018/facebooks-motivations/"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng"
+    },
+    {
+      "id": "10",
+      "rel": "standard",
+      "resource": "https://www.artificialintelligenceact.eu/article/5/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.ofcom.org.uk/online-safety/protecting-children/new-rules-for-a-safer-generation-of-children-online"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://www.ofcom.org.uk/siteassets/resources/documents/consultations/category-1-10-weeks/statement-protecting-children-from-harms-online/main-document/protection-of-children-code-of-practice-for-user-to-user-services.pdf?v=399754"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/news/whats-changing-for-children-on-social-media-from-25-july-2025"
+    },
+    {
+      "id": "14",
+      "rel": "standard",
+      "resource": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/childrens-information/childrens-code-guidance-and-resources/age-appropriate-design-a-code-of-practice-for-online-services/code-standards/"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/childrens-information/childrens-code-guidance-and-resources/faqs-on-the-15-standards-of-the-children-s-code/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-tiktoks-addictive-design-breach-digital-services-act"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-tiktoks-you-feed-breach-digital-services-act-harmful-rabbit-holes"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-addictive-design-instagram-and-facebook-breach-digital-services-act"
+    },
+    {
+      "id": "19",
+      "rel": "standard",
+      "resource": "https://commission.europa.eu/document/download/0575d59f-554f-4a9e-b54b-e6b717175809_en"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://commission.europa.eu/news-and-media/news/making-your-online-experience-fairer-2026-11-11_en"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.openai.com/index/sycophancy-in-gpt-4o/"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://openai.com/index/expanding-on-sycophancy/"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2310.13548"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://ar5iv.labs.arxiv.org/html/2107.10939"
+    }
+  ]
 }

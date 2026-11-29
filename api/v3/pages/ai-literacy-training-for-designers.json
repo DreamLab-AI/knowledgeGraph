@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Training for Design Practitioners covers structured programmes and self-directed learning pathways that equip designers\u2014particularly in landscape, product, and spatial disciplines\u2014with practical AI literacy, covering generative image tools, RAG-based knowledge management, client communication automation, and AI-assisted rendering workflows for immediate professional application.",
+  "definition": "AI literacy training for designers is practical education that equips landscape, product, interior and spatial designers to use generative AI critically in professional work. It combines prompting skills, judgement about where models fail, personal knowledge management, image and plan visualisation workflows, and awareness of data, licensing and regulatory duties, delivered through structured courses or self-directed practice with tools already used in the studio.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:software-engineering",
@@ -48,8 +48,8 @@
         "label": "Image Generation"
       },
       {
-        "id": "urn:ngm:class:retrieval-augmented-generation-rag",
-        "label": "Retrieval Augmented Generation - RAG"
+        "id": "urn:ngm:class:retrieval-augmented-generation",
+        "label": "Retrieval-Augmented Generation"
       },
       {
         "id": "urn:ngm:class:prompt-engineering",
@@ -113,8 +113,8 @@
         "label": "DevOps"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:programming-language",
@@ -173,12 +173,12 @@
         "label": "API Gateway"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:platform-engineering",
@@ -269,6 +269,10 @@
       {
         "id": "urn:ngm:class:type-theory",
         "label": "Type Theory"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -311,8 +315,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -368,8 +372,8 @@
       "label": "Knowledge Graphing"
     },
     {
-      "slug": "retrieval-augmented-generation-rag",
-      "label": "Retrieval Augmented Generation - RAG"
+      "slug": "retrieval-augmented-generation",
+      "label": "Retrieval-Augmented Generation"
     }
   ],
   "backlinks": [],
@@ -377,5 +381,102 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.microsoft.com/en-us/worklab/work-trend-index/ai-at-work-is-here-now-comes-the-hard-part"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.oneusefulthing.org/p/reshaping-the-tree-rebuilding-organizations"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/faqs/ai-literacy-questions-answers"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-4"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.hbs.edu/faculty/Pages/item.aspx?num=64700"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://gemini.google/gb/subscriptions/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://obsidian.md/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://github.com/microsoft/markitdown"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://mermaid.js.org/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/pdf/2305.05862"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://civitai.com/models/257038/jjs-landscape-render"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://forum.vectorworks.net/index.php?/articles.html/articles/faqs/ai-visualizer/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://app-help.vectorworks.net/2026/eng/VW2026_Guide/LandingPage/New_features.htm"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.vectorworks.net/en-US/newsroom/ai-visualizer-2027"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.evolvelab.io/post/announcing-veras-ai-for-vectorworks"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.vectorworks.net/en-US/newsroom/your-guide-to-rendering-with-twinmotion"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://blog.enscape3d.com/vectorworks-rendering"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://apps.apple.com/ch/app/vectorworks-nomad/id506706850?l=en-GB"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.accasoftware.com/en/2d-to-3d-how-to-convert-2d-files-into-3d-models"
+    }
+  ]
 }

@@ -8,13 +8,14 @@
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
-    "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a"
+    "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Mixed reality (MR) is the perceptual and computational regime occupying the central span of the Milgram-Kishino Reality-Virtuality Continuum (1994, IEICE Transactions on Information Systems E77-D:12, 1321-1329), wherein real-world physical objects and digitally synthesised content coexist, intera...",
+  "definition": "Mixed reality is a class of display environment in which real and virtual content are presented together in a single view, so that physical and digital objects coexist and can interact in real time. Milgram and Kishino (1994) defined it as any point between the purely real and purely virtual ends of the reality-virtuality continuum, a span that covers both augmented reality and augmented virtuality; current usage often narrows it to headsets that anchor interactive virtual objects to a mapped physical space.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:sc-platform-and-environment",
@@ -27,10 +28,6 @@
     {
       "id": "urn:ngm:class:extended-reality",
       "label": "Extended Reality"
-    },
-    {
-      "id": "urn:ngm:class:spatial-computing-paradigm",
-      "label": "Spatial Computing Paradigm"
     },
     {
       "id": "urn:ngm:class:augmented-reality",
@@ -63,7 +60,7 @@
         "label": "Holographic Rendering"
       },
       {
-        "id": "urn:ngm:class:imu",
+        "id": "urn:ngm:class:inertial-measurement-unit",
         "label": "IMU"
       },
       {
@@ -129,8 +126,8 @@
         "label": "Waveguide Optics"
       },
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
       },
       {
         "id": "urn:ngm:class:spatial-mesh",
@@ -143,10 +140,6 @@
       {
         "id": "urn:ngm:class:compute-soc",
         "label": "Compute SoC"
-      },
-      {
-        "id": "urn:ngm:class:3-d-scene-reconstruction",
-        "label": "Scene Reconstruction"
       }
     ],
     "enables": [
@@ -185,10 +178,6 @@
       {
         "id": "urn:ngm:class:digital-twin-overlay",
         "label": "Digital Twin Overlay"
-      },
-      {
-        "id": "urn:ngm:class:spatial-audio",
-        "label": "Spatial Audio Experience"
       },
       {
         "id": "urn:ngm:class:avatar-presence",
@@ -243,16 +232,8 @@
         "label": "Occlusion Rendering"
       },
       {
-        "id": "urn:ngm:class:semantic-scene-understanding",
-        "label": "Semantic Scene Understanding"
-      },
-      {
-        "id": "urn:ngm:class:spatial-anchor",
-        "label": "Spatial Anchor Services"
-      },
-      {
-        "id": "urn:ngm:class:reality-virtuality-continuum",
-        "label": "Milgram-Kishino Continuum"
+        "id": "urn:ngm:class:scene-understanding",
+        "label": "Scene Understanding"
       },
       {
         "id": "urn:ngm:class:spatial-anchor",
@@ -296,16 +277,16 @@
         "label": "Micro-OLED Display"
       },
       {
-        "id": "urn:ngm:class:time-of-flight-sensor",
-        "label": "Time-of-Flight Sensor"
+        "id": "urn:ngm:class:time-of-flight",
+        "label": "Time Of Flight"
       },
       {
         "id": "urn:ngm:class:vision-transformer",
         "label": "Transformer Vision Model"
       },
       {
-        "id": "urn:ngm:class:gaussian-splatting",
-        "label": "Gaussian Splatting"
+        "id": "urn:ngm:class:3-d-gaussian-splatting",
+        "label": "3D Gaussian Splatting"
       },
       {
         "id": "urn:ngm:class:neural-radiance-field",
@@ -320,21 +301,13 @@
         "label": "Silicon Carbide Waveguide"
       },
       {
-        "id": "urn:ngm:class:vision-transformer",
-        "label": "Transformer Vision Model"
-      },
-      {
         "id": "urn:ngm:class:pancake-lens",
         "label": "Pancake Lens"
-      },
-      {
-        "id": "urn:ngm:class:waveguide-optics",
-        "label": "Diffractive Waveguide"
       }
     ],
     "supports": [
       {
-        "id": "urn:ngm:class:spatial-anchors",
+        "id": "urn:ngm:class:spatial-anchor",
         "label": "Azure Spatial Anchors"
       },
       {
@@ -366,22 +339,6 @@
         "label": "OpenXR"
       },
       {
-        "id": "urn:ngm:class:apple-inc-technology-corporation-vision-pro",
-        "label": "visionOS"
-      },
-      {
-        "id": "urn:ngm:class:unity",
-        "label": "Unity XRI"
-      },
-      {
-        "id": "urn:ngm:class:unreal-engine",
-        "label": "Unreal Engine XR"
-      },
-      {
-        "id": "urn:ngm:class:spatial-anchors",
-        "label": "Azure Spatial Anchors"
-      },
-      {
         "id": "urn:ngm:class:meta-spatial-anchors",
         "label": "Meta Spatial Anchors"
       }
@@ -400,24 +357,16 @@
         "label": "OpenXR Standard"
       },
       {
-        "id": "urn:ngm:class:open-usd",
+        "id": "urn:ngm:class:universal-scene-description",
         "label": "USD AOUSD"
       },
       {
-        "id": "urn:ngm:class:w-3-c-web-xr-device-api",
-        "label": "W3C WebXR Device API"
-      },
-      {
-        "id": "urn:ngm:class:open-xr",
-        "label": "OpenXR"
+        "id": "urn:ngm:class:web-xr",
+        "label": "WebXR"
       },
       {
         "id": "urn:ngm:class:iso-tc-159-ergonomics",
         "label": "ISO TC 159 Ergonomics"
-      },
-      {
-        "id": "urn:ngm:class:open-usd",
-        "label": "USD AOUSD"
       },
       {
         "id": "urn:ngm:class:openxr-scene-understanding-extension",
@@ -429,10 +378,6 @@
       {
         "id": "urn:ngm:class:ambient-computing",
         "label": "Ambient Computing"
-      },
-      {
-        "id": "urn:ngm:class:extended-reality",
-        "label": "Extended Reality"
       },
       {
         "id": "urn:ngm:class:holography",
@@ -459,12 +404,16 @@
         "label": "Metaverse"
       },
       {
-        "id": "urn:ngm:class:semantic-spatial-web-layer",
-        "label": "Semantic Spatial Web Layer"
+        "id": "urn:ngm:class:spatial-web",
+        "label": "Spatial Web"
       },
       {
         "id": "urn:ngm:class:telepresence",
         "label": "Telepresence"
+      },
+      {
+        "id": "urn:ngm:class:passthrough-ar",
+        "label": "Passthrough AR"
       }
     ]
   },
@@ -537,8 +486,8 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:graphics-processing-unit",
-        "label": "Graphics Processing Unit"
+        "id": "urn:ngm:class:gpu",
+        "label": "GPU"
       },
       {
         "id": "urn:ngm:class:head-mounted-display",
@@ -557,16 +506,16 @@
         "label": "XR Hardware"
       },
       {
+        "id": "urn:ngm:class:camera",
+        "label": "Device Camera"
+      },
+      {
         "id": "urn:ngm:class:computer-vision",
         "label": "Computer Vision"
       },
       {
         "id": "urn:ngm:class:inertial-measurement-unit",
         "label": "Inertial Measurement Unit"
-      },
-      {
-        "id": "urn:ngm:class:cognitive-science",
-        "label": "Cognitive Science"
       }
     ],
     "enables": [
@@ -599,14 +548,26 @@
         "label": "Contextual Information Display"
       },
       {
-        "id": "urn:ngm:class:immersive-experiences",
-        "label": "Immersive Experiences"
+        "id": "urn:ngm:class:contextual-information-overlay",
+        "label": "Contextual Information Overlay"
       }
     ],
     "dependsOn": [
       {
+        "id": "urn:ngm:class:6-do-f-tracking",
+        "label": "6DOF Tracking"
+      },
+      {
+        "id": "urn:ngm:class:depth-sensing",
+        "label": "Depth Sensing"
+      },
+      {
         "id": "urn:ngm:class:edge-computing",
         "label": "Edge Computing"
+      },
+      {
+        "id": "urn:ngm:class:environmental-understanding",
+        "label": "Environmental Understanding"
       },
       {
         "id": "urn:ngm:class:gpu",
@@ -623,18 +584,6 @@
       {
         "id": "urn:ngm:class:human-computer-interaction",
         "label": "Human-Computer Interaction"
-      },
-      {
-        "id": "urn:ngm:class:sensor-fusion",
-        "label": "Sensor Fusion"
-      },
-      {
-        "id": "urn:ngm:class:graphics-processing-unit",
-        "label": "Graphics Processing Unit"
-      },
-      {
-        "id": "urn:ngm:class:haptic-feedback",
-        "label": "Haptic Feedback"
       }
     ],
     "contrastsWith": [
@@ -689,8 +638,8 @@
         "label": "Internet of Things"
       },
       {
-        "id": "urn:ngm:class:augmented-reality",
-        "label": "Augmented Reality"
+        "id": "urn:ngm:class:sensor-input",
+        "label": "Sensor Input"
       }
     ],
     "uses": [
@@ -749,12 +698,6 @@
         "label": "Enterprise Training"
       }
     ],
-    "standardizedBy": [
-      {
-        "id": "urn:ngm:class:web-xr",
-        "label": "WebXR"
-      }
-    ],
     "partOf": [
       {
         "id": "urn:ngm:class:human-computer-interaction",
@@ -765,16 +708,16 @@
         "label": "Spatial Computing"
       },
       {
+        "id": "urn:ngm:class:extended-reality-xr",
+        "label": "Extended Reality (XR)"
+      },
+      {
         "id": "urn:ngm:class:metaverse",
         "label": "Metaverse"
       },
       {
         "id": "urn:ngm:class:immersive-technology",
         "label": "Immersive Technology"
-      },
-      {
-        "id": "urn:ngm:class:spatial-computing-paradigm",
-        "label": "Spatial Computing Paradigm"
       }
     ],
     "relatedTo": [
@@ -910,16 +853,12 @@
       "label": "Immersive Computing"
     },
     {
-      "slug": "imu",
+      "slug": "inertial-measurement-unit",
       "label": "IMU"
     },
     {
       "slug": "industrial-inspection",
       "label": "Industrial Inspection"
-    },
-    {
-      "slug": "inertial-measurement-unit",
-      "label": "Inertial Measurement Unit"
     },
     {
       "slug": "inside-out-tracking",
@@ -1010,8 +949,8 @@
       "label": "Screen-Based Collaboration"
     },
     {
-      "slug": "semantic-scene-understanding",
-      "label": "Semantic Scene Understanding"
+      "slug": "scene-understanding",
+      "label": "Scene Understanding"
     },
     {
       "slug": "silicon-carbide-waveguide",
@@ -1046,8 +985,8 @@
       "label": "Surgical Navigation"
     },
     {
-      "slug": "time-of-flight-sensor",
-      "label": "Time-of-Flight Sensor"
+      "slug": "time-of-flight",
+      "label": "Time Of Flight"
     },
     {
       "slug": "traditional-2-d-interface",
@@ -1082,16 +1021,12 @@
       "label": "Volumetric Video"
     },
     {
-      "slug": "w3-c-web-xr-device-api",
-      "label": "W3C WebXR Device API"
+      "slug": "web-xr",
+      "label": "WebXR"
     },
     {
       "slug": "waveguide-optics",
       "label": "Waveguide Optics"
-    },
-    {
-      "slug": "web-xr",
-      "label": "WebXR"
     },
     {
       "slug": "world-anchor",
@@ -1112,10 +1047,6 @@
     {
       "slug": "brain-computer-interfaces",
       "label": "Brain Computer Interfaces"
-    },
-    {
-      "slug": "computer-vision",
-      "label": "Computer Vision"
     },
     {
       "slug": "depth-estimation",
@@ -1140,10 +1071,6 @@
     {
       "slug": "horizon-workrooms",
       "label": "Horizon Workrooms"
-    },
-    {
-      "slug": "human-computer-interaction",
-      "label": "Human Computer Interaction"
     },
     {
       "slug": "machine-learning",
@@ -1174,11 +1101,7 @@
       "label": "Reality-Virtuality Continuum"
     },
     {
-      "slug": "scene-understanding",
-      "label": "Scene Understanding"
-    },
-    {
-      "slug": "slam",
+      "slug": "simultaneous-localisation-and-mapping",
       "label": "SLAM"
     },
     {
@@ -1216,8 +1139,8 @@
       "label": "AR Frame"
     },
     {
-      "slug": "apple-mixed-reality-headset",
-      "label": "Apple Mixed Reality Headset"
+      "slug": "apple-vision-pro",
+      "label": "Apple Vision Pro"
     },
     {
       "slug": "augmented-reality-collaboration",
@@ -1248,10 +1171,6 @@
       "label": "TELE-025-microsoft-hololens"
     },
     {
-      "slug": "tele-026-microsoft-mesh",
-      "label": "TELE-026-microsoft-mesh"
-    },
-    {
       "slug": "technical-history-extended-cv",
       "label": "Technical History (extended CV)"
     },
@@ -1262,11 +1181,162 @@
     {
       "slug": "vircadia",
       "label": "Vircadia"
+    },
+    {
+      "slug": "visual-fidelity",
+      "label": "Visual Fidelity"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "milgram-kishino-1994",
+      "rel": "reference",
+      "resource": "https://www.alice.id.tue.nl/references/milgram-kishino-1994.pdf"
+    },
+    {
+      "id": "frontiers-rv-continuum",
+      "rel": "reference",
+      "resource": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2021.647997/full"
+    },
+    {
+      "id": "nato-sto-mr",
+      "rel": "reference",
+      "resource": "https://www.sto.nato.int/publications/STO%20Meeting%20Proceedings/RTO-MP-HFM-136/$MP-HFM-136-KN1.pdf"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/3290605.3300767"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.cs.unc.edu/~azuma/ARpresence.pdf"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/10.1145/1476589.1476686"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2003.08934"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2308.04079"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.theregister.com/on-prem/2024/10/02/microsoft-pulls-the-plug-on-hololens-2/669488"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://learn.microsoft.com/en-us/windows/whats-new/removed-features"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://learn.microsoft.com/en-us/lifecycle/products/azure-spatial-anchors?branch=live"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.meta.com/blog/meta-quest-3s-announced-connect-2024/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://techcrunch.com/2025/12/17/meta-is-pausing-its-dream-of-sharing-quests-horizon-os-with-third-party-headset-makers/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.apple.com/newsroom/2025/10/apple-vision-pro-upgraded-with-the-m5-chip-and-dual-knit-band/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.theregister.com/on-prem/2026/01/02/apple-meta-ship-significantly-fewer-vr-headsets-in-2025/2670882"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.samsungmobilepress.com/articles/galaxy-xr-opening-new-worlds"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Samsung_Galaxy_XR"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.uploadvr.com/meta-connect-2024-orion-prototype-ar-glasses/"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://about.fb.com/news/2025/09/meta-ray-ban-display-ai-glasses-emg-wristband/"
+    },
+    {
+      "id": "18",
+      "rel": "standard",
+      "resource": "https://www.khronos.org/news/press/khronos-releases-openxr-1.1-to-further-streamline-cross-platform-xr-development"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.khronos.org/news/permalink/android-xr-adopts-openxr"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://developer.android.com/develop/xr/openxr"
+    },
+    {
+      "id": "21",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/webxr/"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://www.idc.com/resource-center/press-releases/xr-market-grew-44-4-in-2025-as-smart-glasses-redefine-the-category/"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://techcrunch.com/2026/02/20/meta-metaverse-leaves-vr-horizon-worlds-mobile/"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://www.idc.com/resource-center/press-releases/global-xr-shipments-rebound-behind-glasses-first-momentum-idc-reports/"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://qa.idc.com/promo/arvr/"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://www.theverge.com/news/861295/meta-reality-labs-layoffs-shift-to-wearables"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1167/8.3.33"
+    }
+  ]
 }

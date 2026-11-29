@@ -47,14 +47,6 @@
       {
         "id": "urn:ngm:class:gpu",
         "label": "GPU Support"
-      },
-      {
-        "id": "urn:ngm:class:gpu",
-        "label": "GPU Support"
-      },
-      {
-        "id": "urn:ngm:class:driver-software",
-        "label": "Driver Implementation"
       }
     ],
     "enables": [
@@ -211,6 +203,14 @@
         "label": "Governance Framework"
       },
       {
+        "id": "urn:ngm:class:reference-implementation",
+        "label": "Reference Implementation"
+      },
+      {
+        "id": "urn:ngm:class:standards-conformance-testing",
+        "label": "Conformance Testing"
+      },
+      {
         "id": "urn:ngm:class:depth-sensing",
         "label": "Depth Sensing"
       },
@@ -225,14 +225,6 @@
       {
         "id": "urn:ngm:class:sensor-fusion",
         "label": "Sensor Fusion"
-      },
-      {
-        "id": "urn:ngm:class:cognitive-science",
-        "label": "Cognitive Science"
-      },
-      {
-        "id": "urn:ngm:class:user-research",
-        "label": "User Research"
       }
     ],
     "enables": [
@@ -245,6 +237,10 @@
         "label": "Compliance"
       },
       {
+        "id": "urn:ngm:class:cross-platform-interoperability",
+        "label": "Cross-Platform Interoperability"
+      },
+      {
         "id": "urn:ngm:class:interoperability",
         "label": "Interoperability"
       },
@@ -253,20 +249,16 @@
         "label": "Market Access"
       },
       {
+        "id": "urn:ngm:class:protocol-compatibility",
+        "label": "Protocol Compatibility"
+      },
+      {
         "id": "urn:ngm:class:quality-assurance",
         "label": "Quality Assurance"
       },
       {
         "id": "urn:ngm:class:safety",
         "label": "Safety"
-      },
-      {
-        "id": "urn:ngm:class:compliance-verification",
-        "label": "Compliance Verification"
-      },
-      {
-        "id": "urn:ngm:class:privacy-framework",
-        "label": "Privacy Framework"
       }
     ],
     "dependsOn": [
@@ -281,8 +273,8 @@
     ],
     "implements": [
       {
-        "id": "urn:ngm:class:best-practices",
-        "label": "Best Practices"
+        "id": "urn:ngm:class:best-practice",
+        "label": "Best Practice"
       },
       {
         "id": "urn:ngm:class:specification",
@@ -299,8 +291,16 @@
         "label": "De Facto Standard"
       },
       {
+        "id": "urn:ngm:class:proprietary-protocol",
+        "label": "Proprietary Protocol"
+      },
+      {
         "id": "urn:ngm:class:proprietary-specification",
         "label": "Proprietary Specification"
+      },
+      {
+        "id": "urn:ngm:class:vendor-lock-in",
+        "label": "Vendor Lock-In"
       },
       {
         "id": "urn:ngm:class:pervasive-computing",
@@ -317,10 +317,6 @@
       {
         "id": "urn:ngm:class:tribal-knowledge",
         "label": "Tribal Knowledge"
-      },
-      {
-        "id": "urn:ngm:class:data-hoarding",
-        "label": "Data Hoarding"
       }
     ],
     "bridgesTo": [
@@ -333,8 +329,16 @@
         "label": "Data Format"
       },
       {
+        "id": "urn:ngm:class:governance",
+        "label": "Governance"
+      },
+      {
         "id": "urn:ngm:class:security-protocol",
         "label": "Security Protocol"
+      },
+      {
+        "id": "urn:ngm:class:security-standards",
+        "label": "Security Standard"
       },
       {
         "id": "urn:ngm:class:3-d-reconstruction",
@@ -347,14 +351,6 @@
       {
         "id": "urn:ngm:class:extended-reality",
         "label": "Extended Reality"
-      },
-      {
-        "id": "urn:ngm:class:extended-reality-xr",
-        "label": "Extended Reality (XR)"
-      },
-      {
-        "id": "urn:ngm:class:geodesy",
-        "label": "Geodesy"
       }
     ],
     "uses": [
@@ -427,42 +423,42 @@
     ],
     "standardizedBy": [
       {
+        "id": "urn:ngm:class:3-d-asset-standard",
+        "label": "3D Asset Standard"
+      },
+      {
         "id": "urn:ngm:class:ieee",
         "label": "IEEE"
+      },
+      {
+        "id": "urn:ngm:class:ieee-standards-association",
+        "label": "IEEE Standards Association"
       },
       {
         "id": "urn:ngm:class:ietf",
         "label": "IETF"
       },
       {
+        "id": "urn:ngm:class:interoperability-standard",
+        "label": "Interoperability Standard"
+      },
+      {
         "id": "urn:ngm:class:iso",
         "label": "ISO"
       },
       {
+        "id": "urn:ngm:class:khronos-group",
+        "label": "Khronos Group"
+      },
+      {
         "id": "urn:ngm:class:world-wide-web-consortium",
         "label": "World Wide Web Consortium"
-      },
-      {
-        "id": "urn:ngm:class:open-xr",
-        "label": "OpenXR"
-      },
-      {
-        "id": "urn:ngm:class:web-xr",
-        "label": "WebXR"
-      },
-      {
-        "id": "urn:ngm:class:iso-iec",
-        "label": "ISO/IEC"
-      },
-      {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
       }
     ],
     "partOf": [
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [

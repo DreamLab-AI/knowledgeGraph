@@ -12,7 +12,6 @@ is-a:
 enables:
   - urn:ngm:class:real-time-rendering
   - urn:ngm:class:rasterization
-  - urn:ngm:class:rasterization
 implements:
   - urn:ngm:class:rendering-pipeline
   - urn:ngm:class:graphics-pipeline

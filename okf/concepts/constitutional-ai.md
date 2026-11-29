@@ -4,7 +4,7 @@ type: Class
 title: Constitutional AI
 resource: urn:ngm:class:constitutional-ai
 domain: artificial-intelligence
-description: "An alignment training method, introduced by Anthropic in 2022, in which a language model is steered by an explicit written set of principles (a constitution) rather than solely by human preference labels: the model critiques and revises its own outputs against the principles during supervised learning, then a preference model trained on AI-generated comparisons (RLAIF) provides the reinforcement s"
+description: Constitutional AI is an alignment method, introduced by Anthropic in 2022, that steers a language model with an explicit written list of principles instead of relying only on human labels of harmful outputs. The model critiques and revises its own responses against those principles, and AI-generated preference judgements then supply the reinforcement signal. The aim is a harmless but non-evasive a
 maturity: emerging
 quality: 0.8
 is-a:
@@ -15,7 +15,7 @@ hasPart:
 requires:
   - urn:ngm:class:reinforcement-learning
   - urn:ngm:class:large-language-model
-  - urn:ngm:class:chain-of-thought-reasoning
+  - urn:ngm:class:chain-of-thought
 enables:
   - urn:ngm:class:ai-safety
   - urn:ngm:class:ai-alignment
@@ -41,9 +41,9 @@ relatedTo:
   - urn:ngm:class:corrigibility
   - urn:ngm:class:instruction-following
   - urn:ngm:class:safety-evaluation
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:lcr-swarm/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Constitutional AI
 
-An alignment training method, introduced by Anthropic in 2022, in which a language model is steered by an explicit written set of principles (a constitution) rather than solely by human preference labels: the model critiques and revises its own outputs against the principles during supervised learning, then a preference model trained on AI-generated comparisons (RLAIF) provides the reinforcement signal, yielding harmlessness that is transparent, auditable, and scalable with far less human labelling.
+Constitutional AI is an alignment method, introduced by Anthropic in 2022, that steers a language model with an explicit written list of principles instead of relying only on human labels of harmful outputs. The model critiques and revises its own responses against those principles, and AI-generated preference judgements then supply the reinforcement signal. The aim is a harmless but non-evasive assistant whose governing values can be read, criticised and amended.

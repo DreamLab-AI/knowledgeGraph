@@ -8,9 +8,9 @@ description: Clarity is a decidable smart contract language designed so that con
 maturity: established
 quality: 0.6
 is-a:
-  - urn:ngm:class:smart-contracts
+  - urn:ngm:class:smart-contract
 requires:
-  - urn:ngm:class:smart-contracts
+  - urn:ngm:class:smart-contract
 enables:
   - urn:ngm:class:verifiable-computation
 bridgesTo:

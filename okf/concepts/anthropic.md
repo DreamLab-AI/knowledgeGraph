@@ -4,7 +4,7 @@ type: Class
 title: Anthropic
 resource: urn:ngm:class:anthropic
 domain: artificial-intelligence
-description: Anthropic is a frontier AI safety company and public-benefit corporation founded in 2021 by Dario Amodei, Daniela Amodei, and colleagues formerly at OpenAI, whose primary mission is the responsible development and maintenance of advanced AI for the long-term benefit of humanity. The company develops and deploys the Claude family of large language models, distinguished by a Constitutional AI traini
+description: Anthropic is a San Francisco artificial intelligence company, incorporated as a public benefit corporation, that develops the Claude family of large language models. Founded in 2021 by former OpenAI staff, it combines commercial model deployment with published research on alignment, interpretability and catastrophic-risk governance. It operates a self-imposed Responsible Scaling Policy, created th
 maturity: established
 quality: 0.9
 is-a:
@@ -21,17 +21,15 @@ requires:
   - urn:ngm:class:transformer-architecture
   - urn:ngm:class:foundation-model
   - urn:ngm:class:frontier-model-training
-  - urn:ngm:class:frontier-models
+  - urn:ngm:class:frontier-ai
 enables:
   - urn:ngm:class:claude
   - urn:ngm:class:agentic-ai
   - urn:ngm:class:frontier-model-evaluation
-  - urn:ngm:class:claude
   - urn:ngm:class:agentic-workflow
   - urn:ngm:class:language-model-alignment
   - urn:ngm:class:ai-safety
 dependsOn:
-  - urn:ngm:class:reinforcement-learning-from-human-feedback
   - urn:ngm:class:reinforcement-learning-from-human-feedback
   - urn:ngm:class:instruction-tuning
   - urn:ngm:class:direct-preference-optimisation
@@ -70,20 +68,17 @@ standardizedBy:
   - urn:ngm:class:frontier-model-forum
 relatedTo:
   - urn:ngm:class:interpretability
-  - urn:ngm:class:frontier-ai
   - urn:ngm:class:frontier-model-forum
   - urn:ngm:class:ai-safety
   - urn:ngm:class:compute-governance
   - urn:ngm:class:frontier-model-training
-  - urn:ngm:class:frontier-models
-  - urn:ngm:class:ai-safety-research
   - urn:ngm:class:ai-governance
   - urn:ngm:class:responsible-scaling-policy
   - urn:ngm:class:reinforcement-learning-from-human-feedback
   - urn:ngm:class:agentic-workflow
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Anthropic
 
-Anthropic is a frontier AI safety company and public-benefit corporation founded in 2021 by Dario Amodei, Daniela Amodei, and colleagues formerly at OpenAI, whose primary mission is the responsible development and maintenance of advanced AI for the long-term benefit of humanity. The company develops and deploys the Claude family of large language models, distinguished by a Constitutional AI training methodology that uses AI self-critique and revision against explicit principles to systematically reduce harmful outputs. Anthropic's research agenda spans mechanistic interpretability, scalable oversight, red-teaming, and the Responsible Scaling Policy — a formal commitment tying capability advancement to mandatory safety evaluations at defined dangerous-capability thresholds. By mid-2026 Anthropic had reached a valuation of approximately $965 billion, filed confidential IPO documentation, and maintained partnerships with Amazon Web Services, Google, Microsoft, and Nvidia. As a public-benefit corporation, Anthropic occupies a distinctive position among frontier AI laboratories by integrating commercial model deployment with open publication of alignment and interpretability research.
+Anthropic is a San Francisco artificial intelligence company, incorporated as a public benefit corporation, that develops the Claude family of large language models. Founded in 2021 by former OpenAI staff, it combines commercial model deployment with published research on alignment, interpretability and catastrophic-risk governance. It operates a self-imposed Responsible Scaling Policy, created the Model Context Protocol, and became a publicly listed company on the Nasdaq in November 2026.

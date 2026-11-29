@@ -12,7 +12,7 @@ is-a:
 hasPart:
   - urn:ngm:class:virtual-economy
   - urn:ngm:class:creator-economy
-  - urn:ngm:class:non-fungible-token-nft
+  - urn:ngm:class:nft
   - urn:ngm:class:smart-contract
 enables:
   - urn:ngm:class:marketplace

@@ -12,9 +12,8 @@ is-a:
 enables:
   - urn:ngm:class:decentralised-identifier
 contrastsWith:
-  - urn:ngm:class:open-standards
+  - urn:ngm:class:open-standard
 bridgesTo:
-  - urn:ngm:class:json-data-interchange-format-ld
   - urn:ngm:class:json-data-interchange-format-ld
 supports:
   - urn:ngm:class:web-authn

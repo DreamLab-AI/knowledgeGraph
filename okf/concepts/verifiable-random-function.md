@@ -27,7 +27,7 @@ contrastsWith:
   - urn:ngm:class:trusted-execution-environment
 bridgesTo:
   - urn:ngm:class:decentralised-autonomous-organisation
-  - urn:ngm:class:non-fungible-token
+  - urn:ngm:class:nft
 uses:
   - urn:ngm:class:public-key-cryptography
   - urn:ngm:class:cryptographic-commitment

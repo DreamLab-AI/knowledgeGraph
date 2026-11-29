@@ -9,17 +9,17 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "The Internet of Things (IoT) is a distributed computing paradigm in which physical objects embedded with sensors, actuators, microcontrollers, and wireless communication modules collect, exchange, and act upon data autonomously over IP networks. IoT deployments span a layered architecture from resource-constrained end-devices through edge gateways to cloud analytics platforms, relying on lightweight protocols such as MQTT, CoAP, AMQP, and LwM2M designed for low-bandwidth, high-latency, or lossy network environments. The paradigm encompasses consumer IoT (smart home devices, wearables), Industrial IoT (IIoT) for manufacturing and critical infrastructure, and urban-scale deployments in smart cities and precision agriculture. Security, interoperability, and device lifecycle management are defining engineering challenges across all IoT segments.",
+  "definition": "The Internet of Things (IoT) is the networking of physical objects that carry sensors, actuators, embedded processors and communication hardware, so that they can report on their surroundings and be monitored or controlled over IP-based networks with little human involvement. It is a distributed system running from battery-powered end-devices through gateways to cloud platforms, and it spans consumer, industrial, urban, agricultural and clinical uses.",
   "subClassOf": [
     {
-      "id": "urn:ngm:class:distributed-systems",
-      "label": "Distributed Systems"
+      "id": "urn:ngm:class:distributed-system",
+      "label": "Distributed System"
     }
   ],
   "entityType": "Class",
@@ -94,10 +94,6 @@
       {
         "id": "urn:ngm:class:predictive-maintenance",
         "label": "Predictive Maintenance"
-      },
-      {
-        "id": "urn:ngm:class:telemetry-and-analytics",
-        "label": "Telemetry and Analytics"
       },
       {
         "id": "urn:ngm:class:industrial-automation",
@@ -218,7 +214,7 @@
         "label": "Sensor Fusion"
       },
       {
-        "id": "urn:ngm:class:time-series-data",
+        "id": "urn:ngm:class:time-series",
         "label": "Time-Series Data"
       },
       {
@@ -232,11 +228,6 @@
     ]
   },
   "inferredSuperClasses": [
-    {
-      "id": "urn:ngm:class:digital-infrastructure",
-      "label": "Digital Infrastructure",
-      "slug": "digital-infrastructure"
-    },
     {
       "id": "urn:ngm:class:infra-computing-and-cloud",
       "label": "Computing and Cloud",
@@ -270,6 +261,10 @@
         "label": "Consensus Mechanism"
       },
       {
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
+      },
+      {
         "id": "urn:ngm:class:fault-tolerance",
         "label": "Fault Tolerance"
       },
@@ -278,38 +273,38 @@
         "label": "Message Passing"
       },
       {
+        "id": "urn:ngm:class:peer-to-peer-network",
+        "label": "Peer-to-Peer Network"
+      },
+      {
         "id": "urn:ngm:class:replication",
         "label": "Replication"
       },
       {
-        "id": "urn:ngm:class:cloud-storage",
-        "label": "Cloud Storage"
+        "id": "urn:ngm:class:cloud-infrastructure",
+        "label": "Cloud Infrastructure"
       },
       {
-        "id": "urn:ngm:class:content-delivery-network",
-        "label": "Content Delivery Network"
-      },
-      {
-        "id": "urn:ngm:class:data-centre",
-        "label": "Data Centre"
-      },
-      {
-        "id": "urn:ngm:class:edge-computing",
-        "label": "Edge Computing"
+        "id": "urn:ngm:class:cloud-native-applications",
+        "label": "Cloud-Native Applications"
       }
     ],
     "requires": [
       {
+        "id": "urn:ngm:class:cryptographic-hash",
+        "label": "Cryptographic Hash"
+      },
+      {
+        "id": "urn:ngm:class:data-replication",
+        "label": "Data Replication"
+      },
+      {
+        "id": "urn:ngm:class:fault-tolerance",
+        "label": "Fault Tolerance"
+      },
+      {
         "id": "urn:ngm:class:time-synchronisation",
         "label": "Clock Synchronisation"
-      },
-      {
-        "id": "urn:ngm:class:cooling-system",
-        "label": "Cooling Systems"
-      },
-      {
-        "id": "urn:ngm:class:power-grid",
-        "label": "Power Grid"
       },
       {
         "id": "urn:ngm:class:data-centre",
@@ -326,16 +321,20 @@
       {
         "id": "urn:ngm:class:computational-infrastructure",
         "label": "Computational Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:neural-network",
-        "label": "Neural Network"
       }
     ],
     "enables": [
       {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
+      },
+      {
+        "id": "urn:ngm:class:cloud-computing",
+        "label": "Cloud Computing"
+      },
+      {
+        "id": "urn:ngm:class:distributed-databases",
+        "label": "Distributed Database"
       },
       {
         "id": "urn:ngm:class:high-availability",
@@ -346,33 +345,23 @@
         "label": "Horizontal Scalability"
       },
       {
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
+      },
+      {
         "id": "urn:ngm:class:orchestration",
         "label": "Orchestration"
       },
       {
-        "id": "urn:ngm:class:cloud-computing",
-        "label": "Cloud Computing"
-      },
-      {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
-      },
-      {
         "id": "urn:ngm:class:artificial-intelligence",
         "label": "Artificial Intelligence"
-      },
-      {
-        "id": "urn:ngm:class:distributed-collaboration",
-        "label": "Distributed Collaboration"
-      }
-    ],
-    "dependsOn": [
-      {
-        "id": "urn:ngm:class:open-source-software",
-        "label": "Open Source Software"
       }
     ],
     "implements": [
+      {
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
+      },
       {
         "id": "urn:ngm:class:cap-theorem",
         "label": "CAP Theorem"
@@ -380,20 +369,16 @@
       {
         "id": "urn:ngm:class:eventual-consistency",
         "label": "Eventual Consistency"
-      },
-      {
-        "id": "urn:ngm:class:containerisation",
-        "label": "Containerisation"
-      },
-      {
-        "id": "urn:ngm:class:infrastructure-as-code",
-        "label": "Infrastructure as Code"
       }
     ],
     "contrastsWith": [
       {
         "id": "urn:ngm:class:centralised-computing",
         "label": "Centralised Computing"
+      },
+      {
+        "id": "urn:ngm:class:centralised-system",
+        "label": "Centralised System"
       },
       {
         "id": "urn:ngm:class:monolithic-architecture",
@@ -406,8 +391,20 @@
     ],
     "bridgesTo": [
       {
+        "id": "urn:ngm:class:blockchain-network",
+        "label": "Blockchain Network"
+      },
+      {
+        "id": "urn:ngm:class:decentralised-autonomous-organisation",
+        "label": "Decentralised Autonomous Organisation"
+      },
+      {
         "id": "urn:ngm:class:decentralised-governance",
         "label": "Decentralised Governance"
+      },
+      {
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       },
       {
         "id": "urn:ngm:class:federated-learning",
@@ -424,28 +421,40 @@
       {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
-      },
-      {
-        "id": "urn:ngm:class:telecollaboration",
-        "label": "Telecollaboration"
       }
     ],
     "uses": [
       {
+        "id": "urn:ngm:class:consensus-algorithm",
+        "label": "Consensus Algorithm"
+      },
+      {
+        "id": "urn:ngm:class:distributed-hash-table",
+        "label": "Distributed Hash Table"
+      },
+      {
+        "id": "urn:ngm:class:gossip-protocol",
+        "label": "Gossip Protocol"
+      },
+      {
+        "id": "urn:ngm:class:leader-election",
+        "label": "Leader Election"
+      },
+      {
+        "id": "urn:ngm:class:load-balancing",
+        "label": "Load Balancing"
+      },
+      {
+        "id": "urn:ngm:class:logical-clock",
+        "label": "Logical Clock"
+      },
+      {
+        "id": "urn:ngm:class:quorum-system",
+        "label": "Quorum System"
+      },
+      {
         "id": "urn:ngm:class:remote-procedure-call",
         "label": "Remote Procedure Call"
-      },
-      {
-        "id": "urn:ngm:class:service-discovery",
-        "label": "Service Discovery"
-      },
-      {
-        "id": "urn:ngm:class:kubernetes",
-        "label": "Kubernetes"
-      },
-      {
-        "id": "urn:ngm:class:serverless-architecture",
-        "label": "Serverless Computing"
       }
     ],
     "supports": [
@@ -454,20 +463,12 @@
         "label": "Edge Computing"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:stream-processing",
         "label": "Stream Processing"
-      },
-      {
-        "id": "urn:ngm:class:artificial-intelligence",
-        "label": "Artificial Intelligence"
-      },
-      {
-        "id": "urn:ngm:class:distributed-collaboration",
-        "label": "Distributed Collaboration"
       },
       {
         "id": "urn:ngm:class:fault-tolerance",
@@ -484,23 +485,19 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:cloud-native-computing-foundation",
-        "label": "Cloud Native Computing Foundation"
-      },
-      {
-        "id": "urn:ngm:class:ietf",
-        "label": "IETF"
-      },
-      {
         "id": "urn:ngm:class:iso-iec",
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
+      {
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
+      },
       {
         "id": "urn:ngm:class:cloud-computing",
         "label": "Cloud Computing"
@@ -510,28 +507,24 @@
         "label": "Digital Infrastructure"
       },
       {
+        "id": "urn:ngm:class:distributed-computing",
+        "label": "Distributed Computing"
+      },
+      {
+        "id": "urn:ngm:class:distributed-systems-security",
+        "label": "Distributed Systems Security"
+      },
+      {
+        "id": "urn:ngm:class:distributed-systems-theory",
+        "label": "Distributed Systems Theory"
+      },
+      {
+        "id": "urn:ngm:class:linearizability",
+        "label": "Linearizability"
+      },
+      {
         "id": "urn:ngm:class:peer-to-peer-network",
         "label": "Peer-to-Peer Network"
-      },
-      {
-        "id": "urn:ngm:class:cybersecurity",
-        "label": "Cybersecurity"
-      },
-      {
-        "id": "urn:ngm:class:data-governance",
-        "label": "Data Governance"
-      },
-      {
-        "id": "urn:ngm:class:compute-infrastructure",
-        "label": "Compute Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:data-management",
-        "label": "Data Management"
-      },
-      {
-        "id": "urn:ngm:class:infra-network-and-comms",
-        "label": "Network and Communication"
       }
     ]
   },
@@ -552,14 +545,6 @@
     {
       "slug": "conflict-mineral-tracking",
       "label": "Conflict Mineral Tracking"
-    },
-    {
-      "slug": "convergence",
-      "label": "Convergence"
-    },
-    {
-      "slug": "convergence",
-      "label": "Convergence"
     },
     {
       "slug": "convergence",
@@ -594,10 +579,6 @@
       "label": "Home Assistant"
     },
     {
-      "slug": "io-t-sensors",
-      "label": "Io T Sensors"
-    },
-    {
       "slug": "iot-platform",
       "label": "IoT Platform"
     },
@@ -606,12 +587,24 @@
       "label": "IoT Sensor Network"
     },
     {
+      "slug": "iot-sensor",
+      "label": "IoT Sensor"
+    },
+    {
       "slug": "luxury-goods-authentication",
       "label": "Luxury Goods Authentication"
     },
     {
+      "slug": "measurement-instrument",
+      "label": "Measurement Instrument"
+    },
+    {
       "slug": "ngsi-ld",
       "label": "NGSI-LD"
+    },
+    {
+      "slug": "offline-operation",
+      "label": "Offline Operation"
     },
     {
       "slug": "pharmaceutical-traceability",
@@ -638,8 +631,8 @@
       "label": "Smart City"
     },
     {
-      "slug": "variational-autoencoders",
-      "label": "Variational Autoencoders"
+      "slug": "variational-autoencoder",
+      "label": "Variational Autoencoder"
     },
     {
       "slug": "ve-chain",
@@ -662,5 +655,107 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.rfidjournal.com/expert-views/that-internet-of-things-thing/73881/"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://resources.lora-alliance.org/technical-specifications/lorawan-specification-v1-1"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.iot-now.com/wp-content/uploads/2024/03/Sony-WP3-1.pdf"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://docs.oasis-open.org/mqtt/mqtt/v5.0/mqtt-v5.0.html"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://datatracker.ietf.org/doc/html/rfc7252"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://www.openmobilealliance.org/media/news/"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/wot-thing-description11/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://iot-analytics.com/state-of-enterprise-iot-from-iot-autonomous-connected-operations/"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://csa-iot.org/newsroom/matter-1-5-introduces-cameras-closures-and-enhanced-energy-management-capabilities/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://9to5mac.com/2026/06/17/matter-1-6-and-product-security-1-1-officially-announced-heres-whats-new/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.gsma.com/solutions-and-impact/technologies/internet-of-things/wp-content/uploads/2025/03/RedCap-for-IoT-Updated.pdf"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://www.gsma.com/solutions-and-impact/technologies/esim/wp-content/uploads/2024/04/SGP.32-v1.1.0.pdf"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://jhalderm.com/pub/papers/mirai-sec17.pdf"
+    },
+    {
+      "id": "14",
+      "rel": "standard",
+      "resource": "https://shop.standards.ie/en-ie/standards/etsi-en-303-645-v3-1-3-2024-09--1380032_saig_etsi_etsi_3457299/"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/publications/the-uk-product-security-and-telecommunications-infrastructure-product-security-regime"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/cra-reporting"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/cra-summary"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.fcc.gov/CyberTrustMark"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://iot-analytics.com/number-connected-iot-devices/"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.thalesgroup.com/en/news-centre/insights/enterprise/mobile-communications/5g-ai-and-dedicated-chipsets-factors-powering"
+    }
+  ]
 }

@@ -4,7 +4,7 @@
   "slug": "symbol-grounding",
   "public": true,
   "classIri": "urn:ngm:class:symbol-grounding",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
@@ -24,7 +24,7 @@
   ],
   "entityType": "Class",
   "qualityScore": 0.72,
-  "maturity": "experimental",
+  "maturity": "emerging",
   "relationships": {
     "hasPart": [],
     "requires": [],
@@ -160,6 +160,14 @@
     {
       "slug": "cognitive-ai",
       "label": "Cognitive AI"
+    },
+    {
+      "slug": "knowledge-grounding",
+      "label": "Knowledge Grounding"
+    },
+    {
+      "slug": "situated-cognition",
+      "label": "Situated Cognition"
     }
   ],
   "reviewBinding": {

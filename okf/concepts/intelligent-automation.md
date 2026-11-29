@@ -3,7 +3,7 @@ okf_version: "0.2"
 type: Class
 title: Intelligent Automation
 resource: urn:ngm:class:intelligent-automation
-domain: ai
+domain: artificial-intelligence
 description: "Intelligent automation is the combination of process automation with artificial intelligence so that workflows can handle unstructured inputs, make context-dependent decisions, and adapt over time. It extends rule-based robotic process automation with machine learning, natural language processing, and computer vision to automate tasks that previously required human judgement. It is widely applied "
 maturity: established
 quality: 0.72

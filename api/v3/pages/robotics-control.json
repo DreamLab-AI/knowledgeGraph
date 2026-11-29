@@ -64,8 +64,8 @@
         "label": "Autonomous Robot"
       },
       {
-        "id": "urn:ngm:class:robot-manipulation",
-        "label": "Robot Manipulation"
+        "id": "urn:ngm:class:manipulation",
+        "label": "Manipulation"
       },
       {
         "id": "urn:ngm:class:human-robot-interaction",
@@ -293,8 +293,8 @@
   ],
   "backlinks": [
     {
-      "slug": "agents",
-      "label": "Agents"
+      "slug": "agent",
+      "label": "Agent"
     }
   ],
   "reviewBinding": {

@@ -8,7 +8,7 @@ description: Privacy Enhancing Technologies (PETs) are a family of cryptographic
 maturity: established
 quality: 0.72
 is-a:
-  - urn:ngm:class:privacy-preserving-technology
+  - urn:ngm:class:privacy-preserving
 enables:
   - urn:ngm:class:privacy-preserving-analytics
   - urn:ngm:class:data-minimisation
@@ -24,7 +24,7 @@ uses:
   - urn:ngm:class:zero-knowledge-proof
   - urn:ngm:class:differential-privacy
   - urn:ngm:class:homomorphic-encryption
-  - urn:ngm:class:secure-multi-party-computation
+  - urn:ngm:class:multi-party-computation
   - urn:ngm:class:trusted-execution-environment
   - urn:ngm:class:pseudonymisation
   - urn:ngm:class:synthetic-data

@@ -12,7 +12,7 @@ is-a:
 enables:
   - urn:ngm:class:mixture-of-experts
 dependsOn:
-  - urn:ngm:class:transformer
+  - urn:ngm:class:transformer-architecture
   - urn:ngm:class:hyperparameter
 contrastsWith:
   - urn:ngm:class:model-depth

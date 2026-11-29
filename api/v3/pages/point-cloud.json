@@ -135,8 +135,8 @@
     ],
     "supports": [
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
       },
       {
         "id": "urn:ngm:class:augmented-reality",
@@ -159,8 +159,8 @@
     ],
     "partOf": [
       {
-        "id": "urn:ngm:class:3-d-scene-representation",
-        "label": "3D Scene Representation"
+        "id": "urn:ngm:class:scene-representation",
+        "label": "Scene Representation"
       }
     ],
     "relatedTo": [
@@ -291,8 +291,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",
@@ -439,6 +439,10 @@
   "wikilinks": [],
   "backlinks": [
     {
+      "slug": "3-d-gaussian-splatting",
+      "label": "3D Gaussian Splatting"
+    },
+    {
       "slug": "3-d-generation",
       "label": "3D Generation"
     },
@@ -453,10 +457,6 @@
     {
       "slug": "depth-estimation",
       "label": "Depth Estimation"
-    },
-    {
-      "slug": "gaussian-splatting",
-      "label": "Gaussian Splatting"
     },
     {
       "slug": "light-field",

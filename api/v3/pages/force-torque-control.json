@@ -34,14 +34,14 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:actuators",
-        "label": "Actuators"
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
       }
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:robot-manipulation",
-        "label": "Robot Manipulation"
+        "id": "urn:ngm:class:manipulation",
+        "label": "Manipulation"
       }
     ],
     "dependsOn": [
@@ -163,11 +163,6 @@
       "slug": "robotic-system"
     },
     {
-      "id": "urn:ngm:class:roboticsdomain",
-      "label": "RoboticsDomain",
-      "slug": "roboticsdomain"
-    },
-    {
       "id": "urn:ngm:class:robo-robot-type",
       "label": "Robot Type",
       "slug": "robo-robot-type"
@@ -261,20 +256,20 @@
         "label": "Inverse Kinematics"
       },
       {
-        "id": "urn:ngm:class:real-time-computation",
-        "label": "Real-Time Computation"
+        "id": "urn:ngm:class:real-time-computing",
+        "label": "Real-Time Computing"
       },
       {
         "id": "urn:ngm:class:robot-dynamics",
         "label": "Robot Dynamics Model"
       },
       {
-        "id": "urn:ngm:class:actuator",
-        "label": "Actuator"
-      },
-      {
         "id": "urn:ngm:class:controller",
         "label": "Controller"
+      },
+      {
+        "id": "urn:ngm:class:feedback-mechanism",
+        "label": "Feedback Mechanism"
       }
     ],
     "enables": [
@@ -415,8 +410,8 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:digital-twin",
@@ -439,12 +434,12 @@
         "label": "Augmented Reality"
       },
       {
-        "id": "urn:ngm:class:human-computer-interaction",
-        "label": "Human Computer Interaction"
+        "id": "urn:ngm:class:conversational-ai",
+        "label": "Conversational AI"
       },
       {
-        "id": "urn:ngm:class:virtual-reality",
-        "label": "Virtual Reality"
+        "id": "urn:ngm:class:human-computer-interaction",
+        "label": "Human Computer Interaction"
       }
     ],
     "uses": [
@@ -525,8 +520,8 @@
         "label": "ICRA"
       },
       {
-        "id": "urn:ngm:class:ieee-ras",
-        "label": "IEEE RAS"
+        "id": "urn:ngm:class:ieee-robotics-and-automation-society",
+        "label": "IEEE Robotics And Automation Society"
       },
       {
         "id": "urn:ngm:class:iros",
@@ -545,7 +540,7 @@
         "label": "RSS"
       },
       {
-        "id": "urn:ngm:class:iso-8373-2021",
+        "id": "urn:ngm:class:iso-8373",
         "label": "ISO 8373:2021"
       }
     ],

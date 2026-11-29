@@ -17,7 +17,7 @@ enables:
   - urn:ngm:class:path-planning
   - urn:ngm:class:obstacle-avoidance
 dependsOn:
-  - urn:ngm:class:slam
+  - urn:ngm:class:simultaneous-localisation-and-mapping
   - urn:ngm:class:localisation
 contrastsWith:
   - urn:ngm:class:move-base

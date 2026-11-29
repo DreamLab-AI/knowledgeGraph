@@ -40,12 +40,8 @@
         "label": "Object Storage Service"
       },
       {
-        "id": "urn:ngm:class:database-system",
-        "label": "Database System"
-      },
-      {
-        "id": "urn:ngm:class:object-storage",
-        "label": "Object Storage Service"
+        "id": "urn:ngm:class:database",
+        "label": "Database"
       },
       {
         "id": "urn:ngm:class:blockchain-storage",
@@ -68,10 +64,6 @@
       {
         "id": "urn:ngm:class:storage-hardware",
         "label": "Storage Hardware"
-      },
-      {
-        "id": "urn:ngm:class:backup-and-recovery",
-        "label": "Backup Systems"
       }
     ],
     "enables": [
@@ -94,10 +86,6 @@
       {
         "id": "urn:ngm:class:user-profile-storage",
         "label": "User Profile Storage"
-      },
-      {
-        "id": "urn:ngm:class:state-management",
-        "label": "World State Management"
       }
     ],
     "dependsOn": [
@@ -449,6 +437,10 @@
         "label": "Cypher"
       },
       {
+        "id": "urn:ngm:class:database",
+        "label": "Database"
+      },
+      {
         "id": "urn:ngm:class:graph-ql",
         "label": "GraphQL"
       },
@@ -467,10 +459,6 @@
       {
         "id": "urn:ngm:class:orm-frameworks",
         "label": "ORM Frameworks"
-      },
-      {
-        "id": "urn:ngm:class:reed-solomon-codes",
-        "label": "Reed-Solomon Codes"
       }
     ],
     "supports": [
@@ -648,8 +636,8 @@
       "label": "Data Layer"
     },
     {
-      "slug": "database-system",
-      "label": "Database System"
+      "slug": "database",
+      "label": "Database"
     },
     {
       "slug": "infrastructure",

@@ -247,8 +247,8 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:semiconductor-fabrication",
-        "label": "Semiconductor Fabrication"
+        "id": "urn:ngm:class:semiconductor-manufacturing",
+        "label": "Semiconductor Manufacturing"
       },
       {
         "id": "urn:ngm:class:supply-chain",
@@ -425,6 +425,10 @@
     {
       "slug": "hardware-and-edge",
       "label": "Hardware and Edge"
+    },
+    {
+      "slug": "processor",
+      "label": "Processor"
     },
     {
       "slug": "rendering-pipeline",

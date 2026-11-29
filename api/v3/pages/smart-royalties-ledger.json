@@ -48,18 +48,14 @@
         "label": "Distribution Queue"
       },
       {
-        "id": "urn:ngm:class:settlement",
-        "label": "Settlement System"
-      },
-      {
         "id": "urn:ngm:class:audit-record",
         "label": "Audit Record"
       }
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:identity-systems",
-        "label": "Identity Systems"
+        "id": "urn:ngm:class:identity-system",
+        "label": "Identity System"
       },
       {
         "id": "urn:ngm:class:payment-gateway",
@@ -72,14 +68,6 @@
       {
         "id": "urn:ngm:class:smart-royalty-contract",
         "label": "Smart Royalty Contract"
-      },
-      {
-        "id": "urn:ngm:class:identity-system",
-        "label": "Identity System"
-      },
-      {
-        "id": "urn:ngm:class:transaction-processing",
-        "label": "Transaction Processor"
       }
     ],
     "enables": [
@@ -94,10 +82,6 @@
       {
         "id": "urn:ngm:class:transparent-revenue-sharing",
         "label": "Transparent Revenue Sharing"
-      },
-      {
-        "id": "urn:ngm:class:creator-compensation",
-        "label": "Automated Creator Compensation"
       },
       {
         "id": "urn:ngm:class:cross-platform-attribution",
@@ -185,8 +169,8 @@
         "label": "GPU Compute"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:quantum-computing",
@@ -237,6 +221,10 @@
         "label": "Distributed Collaboration"
       },
       {
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
+      },
+      {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
       },
@@ -245,12 +233,8 @@
         "label": "Spatial Computing"
       },
       {
-        "id": "urn:ngm:class:autonomous-system",
-        "label": "Autonomous System"
-      },
-      {
-        "id": "urn:ngm:class:decision-support",
-        "label": "Decision Support"
+        "id": "urn:ngm:class:technology-ecosystem",
+        "label": "Technology Ecosystem"
       }
     ],
     "contrastsWith": [
@@ -285,6 +269,12 @@
         "label": "Telecollaboration"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:fault-tolerance",
@@ -305,8 +295,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -339,8 +329,8 @@
         "label": "Edge Computing"
       },
       {
-        "id": "urn:ngm:class:microservices",
-        "label": "Microservices"
+        "id": "urn:ngm:class:infra-computing-and-cloud",
+        "label": "Computing and Cloud"
       }
     ]
   },

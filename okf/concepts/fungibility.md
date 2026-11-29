@@ -19,7 +19,7 @@ dependsOn:
 implements:
   - urn:ngm:class:token-standard
 contrastsWith:
-  - urn:ngm:class:non-fungible-token
+  - urn:ngm:class:nft
 bridgesTo:
   - urn:ngm:class:erc-20
 uses:

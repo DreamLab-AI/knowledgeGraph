@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Cybernetics is the transdisciplinary science of regulatory systems, feedback mechanisms, and goal-directed behaviour in animals, machines, and organisations, founded by Norbert Wiener in 1948 to provide a unified framework for understanding how systems use information to maintain stability and achieve purposes across biological, mechanical, and social domains. It centres on the study of circular causal processes \u2014 feedback loops \u2014 through which a system compares its actual state against a desired state and acts to reduce the discrepancy, extending naturally to concepts of information, communication, control, and self-organisation. Second-order cybernetics extends this to include the observer as a participant in the system being observed, influencing systems theory, cognitive science, constructivism, and AI.",
+  "definition": "Cybernetics is the transdisciplinary study of regulation, communication and goal-directed behaviour in animals, machines and organisations. Founded as a named field by Norbert Wiener in 1948, it analyses circular causal processes in which a system compares its actual state with a desired one and acts to reduce the difference. Its central tools are feedback, information and models of the regulated system. Its successors include control engineering, parts of artificial intelligence, cognitive science and management science.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:systems-theory",
@@ -54,6 +54,10 @@
       {
         "id": "urn:ngm:class:adaptive-control",
         "label": "Adaptive Control"
+      },
+      {
+        "id": "urn:ngm:class:error-signal",
+        "label": "Error Signal"
       }
     ],
     "requires": [
@@ -70,8 +74,8 @@
         "label": "Signal Processing"
       },
       {
-        "id": "urn:ngm:class:dynamical-systems-theory",
-        "label": "Dynamical Systems Theory"
+        "id": "urn:ngm:class:dynamical-systems",
+        "label": "Dynamical Systems"
       }
     ],
     "enables": [
@@ -161,8 +165,8 @@
         "label": "Information Theory"
       },
       {
-        "id": "urn:ngm:class:dynamical-systems-theory",
-        "label": "Dynamical Systems Theory"
+        "id": "urn:ngm:class:dynamical-systems",
+        "label": "Dynamical Systems"
       },
       {
         "id": "urn:ngm:class:chaos-theory",
@@ -183,12 +187,8 @@
         "label": "Robotics"
       },
       {
-        "id": "urn:ngm:class:autonomous-system",
-        "label": "Autonomous Systems"
-      },
-      {
-        "id": "urn:ngm:class:multi-agent-systems",
-        "label": "Multi-Agent Systems"
+        "id": "urn:ngm:class:multi-agent-system",
+        "label": "Multi-Agent System"
       },
       {
         "id": "urn:ngm:class:cognitive-architecture",
@@ -293,8 +293,8 @@
         "label": "DevOps"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:programming-language",
@@ -353,12 +353,12 @@
         "label": "API Gateway"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:platform-engineering",
@@ -449,6 +449,10 @@
       {
         "id": "urn:ngm:class:type-theory",
         "label": "Type Theory"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -491,8 +495,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -616,10 +620,6 @@
       "label": "Cognitive Architecture"
     },
     {
-      "slug": "multi-agent-systems",
-      "label": "Multi-Agent Systems"
-    },
-    {
       "slug": "evolutionary-computation",
       "label": "Evolutionary Computation"
     },
@@ -632,8 +632,8 @@
       "label": "Chaos Theory"
     },
     {
-      "slug": "dynamical-systems-theory",
-      "label": "Dynamical Systems Theory"
+      "slug": "dynamical-systems",
+      "label": "Dynamical Systems"
     },
     {
       "slug": "statistical-mechanics",
@@ -678,13 +678,131 @@
       "label": "Feedback Loop"
     },
     {
+      "slug": "goodhart-s-law",
+      "label": "Goodhart's Law"
+    },
+    {
+      "slug": "self-organised-criticality",
+      "label": "Self-Organised Criticality"
+    },
+    {
+      "slug": "situated-cognition",
+      "label": "Situated Cognition"
+    },
+    {
       "slug": "systems-theory",
       "label": "Systems Theory"
+    },
+    {
+      "slug": "systems-thinking",
+      "label": "Systems Thinking"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://mitpress.mit.edu/9780262537841/cybernetics-or-control-and-communication-in-the-animal-and-the-machine/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Cybernetics"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://press.uchicago.edu/ucp/books/book/distributed/C/bo269830784.html"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://journals.univie.ac.at/index.php/oezg/article/download/3916/3663"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://onlinelibrary.wiley.com/doi/full/10.1002/j.1538-7305.1948.tb01338.x"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "http://www.panarchy.org/ashby/variety.1956.html"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://pure.tue.nl/ws/portalfiles/portal/3352000/588941.pdf"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.tandfonline.com/doi/full/10.1080/00207727008920220"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://bclillinois.vercel.app/mueller/index.htm"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://distributedmuseum.illinois.edu/exhibit/biological_computer_laboratory/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://link.springer.com/book/10.1007/978-94-009-8947-4"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://cabinetmagazine.org/issues/46/medina.php"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://asymmetricleadership.com/2023/04/21/limitations-with-viable-systems-modeling/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/Project_Cybersyn"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://ijoc.org/index.php/ijoc/article/download/14902/3074/45308"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/nrn2787"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://ar5iv.labs.arxiv.org/html/2605.10754"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "19",
+      "rel": "standard",
+      "resource": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-14"
+    },
+    {
+      "id": "20",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng"
+    }
+  ]
 }

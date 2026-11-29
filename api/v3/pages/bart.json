@@ -211,6 +211,10 @@
   ],
   "backlinks": [
     {
+      "slug": "rouge",
+      "label": "ROUGE"
+    },
+    {
       "slug": "telecollaboration-and-telepresence",
       "label": "Telecollaboration and Telepresence"
     },
@@ -219,8 +223,8 @@
       "label": "Text Summarisation"
     },
     {
-      "slug": "transformers",
-      "label": "Transformers"
+      "slug": "transformer-architecture",
+      "label": "Transformer Architecture"
     }
   ],
   "reviewBinding": {

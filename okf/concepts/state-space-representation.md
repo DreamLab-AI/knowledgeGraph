@@ -8,7 +8,7 @@ description: State space representation is a mathematical model that describes a
 maturity: mature
 quality: 0.62
 is-a:
-  - urn:ngm:class:dynamical-systems-theory
+  - urn:ngm:class:dynamical-systems
 hasPart:
   - urn:ngm:class:motion-model
 requires:
@@ -18,9 +18,9 @@ enables:
   - urn:ngm:class:model-predictive-control
   - urn:ngm:class:closed-loop-control
 dependsOn:
-  - urn:ngm:class:dynamical-systems-theory
+  - urn:ngm:class:dynamical-systems
 contrastsWith:
-  - urn:ngm:class:search-algorithms
+  - urn:ngm:class:search-algorithm
 bridgesTo:
   - urn:ngm:class:robotics
 uses:
@@ -30,7 +30,7 @@ supports:
   - urn:ngm:class:path-planning
   - urn:ngm:class:motion-planning
 partOf:
-  - urn:ngm:class:dynamical-systems-theory
+  - urn:ngm:class:dynamical-systems
 relatedTo:
   - urn:ngm:class:markov-decision-process
   - urn:ngm:class:optimal-control

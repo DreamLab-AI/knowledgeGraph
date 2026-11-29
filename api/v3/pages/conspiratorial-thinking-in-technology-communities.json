@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Conspiracies, in the context of technology communities, refers to the recurring pattern of conspiratorial thinking that attaches to emerging technologies such as cryptocurrency and AI. Often rooted in legitimate governance concerns, such thinking can escalate into disinformation ecosystems, creating tensions within technology policy, AI safety debates, and open-source governance.",
+  "definition": "Conspiratorial thinking in technology communities is the recurring tendency of online groups formed around emerging technologies, notably cryptocurrency and artificial intelligence, to explain disputes over governance, regulation and rival camps as the work of hidden coordinated enemies. It often grows from genuine distrust of institutions and can harden into purity tests, disinformation and polarised policy fights.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:software-engineering",
@@ -113,8 +113,8 @@
         "label": "DevOps"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:programming-language",
@@ -173,12 +173,12 @@
         "label": "API Gateway"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:platform-engineering",
@@ -269,6 +269,10 @@
       {
         "id": "urn:ngm:class:type-theory",
         "label": "Type Theory"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -311,8 +315,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -381,5 +385,82 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://harpers.org/archive/1964/11/the-paranoid-style-in-american-politics/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.sciencedirect.com/science/article/pii/S0191886921008321"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11221751/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://blog.lopp.net/history-of-bitcoin-maximalism/"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.wired.com/story/thermodynamic-computing-ai-guillaume-verdon-based-beff-jezos/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.brookings.edu/articles/misrepresentations-of-californias-ai-safety-bill/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://apcp.assembly.ca.gov/system/files/2024-06/sb-1047-wiener-apcp-analysis_0.pdf"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.brookings.edu/articles/misrepresentations-of-californias-ai-safety-bill/#perjury"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.gov.ca.gov/wp-content/uploads/2024/09/SB-1047-Veto-Message.pdf"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.gov.ca.gov/2025/09/29/governor-newsom-signs-sb-53-advancing-californias-world-leading-artificial-intelligence-industry/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.commerce.gov/news/press-releases/2024/04/us-commerce-secretary-gina-raimondo-announces-expansion-us-ai-safety"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arstechnica.com/tech-policy/2024/04/feds-appoint-ai-doomer-to-run-us-ai-safety-institute/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.commerce.gov/news/press-releases/2025/06/statement-us-secretary-commerce-howard-lutnick-transforming-us-ai"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.whitehouse.gov/presidential-actions/2025/12/eliminating-state-law-obstruction-of-national-artificial-intelligence-policy/"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.nhpr.org/2025-12-11/trump-is-trying-to-preempt-state-ai-laws-via-an-executive-order-it-may-not-be-legal"
+    }
+  ]
 }

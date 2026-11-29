@@ -13,7 +13,7 @@ enables:
   - urn:ngm:class:fine-tuning
   - urn:ngm:class:lo-ra-do-ra-etc
 bridgesTo:
-  - urn:ngm:class:ai-agent-system
+  - urn:ngm:class:ai-agent
 uses:
   - urn:ngm:class:generative-ai
   - urn:ngm:class:large-language-model
@@ -22,7 +22,7 @@ supports:
   - urn:ngm:class:ai-governance-and-ethics
 relatedTo:
   - urn:ngm:class:music-and-audio
-  - urn:ngm:class:ai-agent-system
+  - urn:ngm:class:ai-agent
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

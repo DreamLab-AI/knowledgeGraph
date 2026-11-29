@@ -11,7 +11,7 @@ is-a:
   - urn:ngm:class:user-experience
 enables:
   - urn:ngm:class:loyalty-programs
-  - urn:ngm:class:recommendation-systems
+  - urn:ngm:class:recommendation-system
   - urn:ngm:class:hyper-personalisation
 uses:
   - urn:ngm:class:digital-content

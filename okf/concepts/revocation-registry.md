@@ -21,7 +21,7 @@ implements:
   - urn:ngm:class:certificate-revocation-list
 bridgesTo:
   - urn:ngm:class:blockchain
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
 uses:
   - urn:ngm:class:cryptographic-proof
   - urn:ngm:class:selective-disclosure

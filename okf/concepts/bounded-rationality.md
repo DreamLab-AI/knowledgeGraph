@@ -3,8 +3,8 @@ okf_version: "0.2"
 type: Class
 title: Bounded Rationality
 resource: urn:ngm:class:bounded-rationality
-domain: ai
-description: Bounded rationality is the principle that decision-makers are constrained by limited information, finite cognitive resources and time pressure, and therefore seek satisfactory rather than optimal outcomes. It contrasts with the idealised fully rational agent of classical economics and informs models of human and artificial decision behaviour. The concept grounds heuristics, satisficing and resourc
+domain: artificial-intelligence
+description: Bounded rationality is the principle that real decision-makers, whether people, organisations or machines, choose under limits on information, computation and time, and so cannot optimise over every alternative. Introduced by Herbert Simon in the 1950s as an alternative to the omniscient agent of classical economics, it holds that choices are made with simplified procedures that aim at satisfactor
 maturity: established
 quality: 0.62
 is-a:
@@ -75,7 +75,6 @@ partOf:
   - urn:ngm:class:decision-making
   - urn:ngm:class:behavioural-economics
 relatedTo:
-  - urn:ngm:class:cognitive-science
   - urn:ngm:class:economics
   - urn:ngm:class:artificial-intelligence
   - urn:ngm:class:markov-decision-process
@@ -89,9 +88,9 @@ relatedTo:
   - urn:ngm:class:operations-research
   - urn:ngm:class:neuroscience
   - urn:ngm:class:large-language-model
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:45:00Z"}
 ---
 
 # Bounded Rationality
 
-Bounded rationality is the principle that decision-makers are constrained by limited information, finite cognitive resources and time pressure, and therefore seek satisfactory rather than optimal outcomes. It contrasts with the idealised fully rational agent of classical economics and informs models of human and artificial decision behaviour. The concept grounds heuristics, satisficing and resource-rational approaches to reasoning.
+Bounded rationality is the principle that real decision-makers, whether people, organisations or machines, choose under limits on information, computation and time, and so cannot optimise over every alternative. Introduced by Herbert Simon in the 1950s as an alternative to the omniscient agent of classical economics, it holds that choices are made with simplified procedures that aim at satisfactory outcomes. It underpins behavioural economics, heuristics research and resource-limited models of artificial agents.

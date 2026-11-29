@@ -14,7 +14,7 @@ hasPart:
 requires:
   - urn:ngm:class:public-key-infrastructure
   - urn:ngm:class:certificate-authority
-  - urn:ngm:class:asymmetric-cryptography
+  - urn:ngm:class:asymmetric-encryption
   - urn:ngm:class:digital-signature
 enables:
   - urn:ngm:class:authentication

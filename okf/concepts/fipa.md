@@ -13,19 +13,19 @@ hasPart:
   - urn:ngm:class:fipa-acl
   - urn:ngm:class:interaction-protocol
 enables:
-  - urn:ngm:class:multi-agent-systems
+  - urn:ngm:class:multi-agent-system
 implements:
   - urn:ngm:class:agent-communication-language
   - urn:ngm:class:coordination-protocol
 uses:
   - urn:ngm:class:ontology
 supports:
-  - urn:ngm:class:multi-agent-systems
+  - urn:ngm:class:multi-agent-system
 standardizedBy:
   - urn:ngm:class:ieee
 partOf:
   - urn:ngm:class:standards
-  - urn:ngm:class:multi-agent-systems
+  - urn:ngm:class:multi-agent-system
 relatedTo:
   - urn:ngm:class:kqml
   - urn:ngm:class:software-agent

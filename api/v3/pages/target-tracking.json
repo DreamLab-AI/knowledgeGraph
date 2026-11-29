@@ -4,7 +4,7 @@
   "slug": "target-tracking",
   "public": true,
   "classIri": "urn:ngm:class:target-tracking",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
@@ -48,8 +48,8 @@
         "label": "Trajectory Tracking"
       },
       {
-        "id": "urn:ngm:class:spatial-tracking-system",
-        "label": "Spatial Tracking System"
+        "id": "urn:ngm:class:spatial-tracking",
+        "label": "Spatial Tracking"
       }
     ],
     "supports": [],
@@ -360,6 +360,10 @@
     {
       "slug": "particle-filter",
       "label": "Particle Filter"
+    },
+    {
+      "slug": "tracking",
+      "label": "Tracking"
     }
   ],
   "reviewBinding": {

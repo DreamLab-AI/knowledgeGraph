@@ -4,7 +4,7 @@
   "slug": "video-production-pipeline",
   "public": true,
   "classIri": "urn:ngm:class:video-production-pipeline",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",

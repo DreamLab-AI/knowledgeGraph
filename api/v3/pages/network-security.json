@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Network security is the practice of protecting computer networks and the data transmitted across them from unauthorised access, misuse, modification, or denial of service through a combination of hardware controls, software policies, and operational procedures. It encompasses perimeter defence, intrusion detection and prevention, traffic analysis, encryption of data in transit, and access control applied at network boundaries and within internal segments. As networks have evolved from isolated LANs to globally distributed cloud and edge architectures, network security has broadened to encompass zero-trust models, software-defined perimeters, and AI-driven anomaly detection. It forms a foundational layer of broader cybersecurity strategy, intersecting with identity management, cryptographic standards, and regulatory compliance frameworks.",
+  "definition": "Network security is the branch of [[Cybersecurity]] concerned with protecting computer networks, and the data that crosses them, from unauthorised access, interception, tampering and disruption. It combines boundary and internal controls such as filtering, segmentation, encrypted transport, authentication and traffic monitoring with operational practice, and it has shifted from defending a trusted perimeter to verifying every connection and to preparing for quantum-capable adversaries.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:cybersecurity",
@@ -32,8 +32,8 @@
         "label": "Firewall"
       },
       {
-        "id": "urn:ngm:class:intrusion-detection-system",
-        "label": "Intrusion Detection System"
+        "id": "urn:ngm:class:intrusion-detection",
+        "label": "Intrusion Detection"
       },
       {
         "id": "urn:ngm:class:virtual-private-network",
@@ -44,8 +44,8 @@
         "label": "Network Segmentation"
       },
       {
-        "id": "urn:ngm:class:security-information-and-event-management",
-        "label": "Security Information and Event Management"
+        "id": "urn:ngm:class:siem",
+        "label": "SIEM"
       }
     ],
     "requires": [
@@ -136,8 +136,8 @@
         "label": "NIST Cybersecurity Framework"
       },
       {
-        "id": "urn:ngm:class:iso-iec-27001",
-        "label": "ISO/IEC 27001"
+        "id": "urn:ngm:class:iso-27001",
+        "label": "ISO 27001"
       }
     ],
     "partOf": [],
@@ -224,16 +224,16 @@
         "label": "Cryptography"
       },
       {
-        "id": "urn:ngm:class:intrusion-detection",
-        "label": "Intrusion Detection"
-      },
-      {
         "id": "urn:ngm:class:vulnerability-management",
         "label": "Vulnerability Management"
       },
       {
         "id": "urn:ngm:class:ai-alignment",
         "label": "AI Alignment"
+      },
+      {
+        "id": "urn:ngm:class:ai-ethics",
+        "label": "AI Ethics"
       }
     ],
     "requires": [
@@ -332,8 +332,8 @@
         "label": "AI Governance and Ethics"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:gnss-spoofing",
@@ -370,8 +370,8 @@
         "label": "Firewall"
       },
       {
-        "id": "urn:ngm:class:intrusion-detection-system",
-        "label": "Intrusion Detection System"
+        "id": "urn:ngm:class:intrusion-detection",
+        "label": "Intrusion Detection"
       },
       {
         "id": "urn:ngm:class:differential-privacy",
@@ -382,8 +382,8 @@
         "label": "Federated Learning"
       },
       {
-        "id": "urn:ngm:class:secure-multi-party-computation",
-        "label": "Secure Multi-Party Computation"
+        "id": "urn:ngm:class:multi-party-computation",
+        "label": "Multi-Party Computation"
       },
       {
         "id": "urn:ngm:class:cryptographic-primitive",
@@ -422,16 +422,12 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:iso-27001",
-        "label": "ISO 27001"
-      },
-      {
         "id": "urn:ngm:class:iso-iec",
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -494,8 +490,8 @@
       "label": "Consensus Algorithm"
     },
     {
-      "slug": "cryptographic-protocols",
-      "label": "Cryptographic Protocols"
+      "slug": "cryptographic-protocol",
+      "label": "Cryptographic Protocol"
     },
     {
       "slug": "cyber-security-and-cryptography",
@@ -546,5 +542,57 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://csrc.nist.gov/pubs/sp/800/207/final"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/subjects/tls/"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://www.nist.gov/publications/implementing-zero-trust-architecture-high-level-document"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://patchandproof.com/research/frameworks-and-standards/"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.nist.gov/programs-projects/zero-trust-networks"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://csrc.nist.gov/publications/sp"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://www.middlebury.edu/sites/default/files/2025-01/PCI-DSS-v4_0_1.pdf"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.paloaltonetworks.com/resources/research/unit-42-incident-response-report"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.paloaltonetworks.com/company/press/2026/unit-42-report--ai-and-attack-surface-complexity-fuel-majority-of-breaches"
+    },
+    {
+      "id": "10",
+      "rel": "standard",
+      "resource": "https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8547.pdf"
+    }
+  ]
 }

@@ -25,8 +25,7 @@ dependsOn:
   - urn:ngm:class:kademlia-dht
   - urn:ngm:class:multihash
 contrastsWith:
-  - urn:ngm:class:hypertext-transfer-protocol
-  - urn:ngm:class:cloud-storage
+  - urn:ngm:class:http
   - urn:ngm:class:cloud-storage
 bridgesTo:
   - urn:ngm:class:blockchain

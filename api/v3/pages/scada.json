@@ -32,8 +32,8 @@
         "label": "Real-Time Monitoring"
       },
       {
-        "id": "urn:ngm:class:data-serialization",
-        "label": "Data Serialization"
+        "id": "urn:ngm:class:serialisation",
+        "label": "Serialisation"
       },
       {
         "id": "urn:ngm:class:sensor",
@@ -90,16 +90,12 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:standards-organization",
-        "label": "Standards Organization"
+        "id": "urn:ngm:class:standards-body",
+        "label": "Standards Body"
       }
     ],
     "partOf": [],
     "relatedTo": [
-      {
-        "id": "urn:ngm:class:industrial-automation",
-        "label": "IndustrialAutomation"
-      },
       {
         "id": "urn:ngm:class:control-system",
         "label": "Control System"
@@ -519,8 +515,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       },
       {
         "id": "urn:ngm:class:ieee-std-730",
@@ -579,12 +575,20 @@
       "label": "Fieldbus"
     },
     {
+      "slug": "manual-control",
+      "label": "Manual Control"
+    },
+    {
       "slug": "ot-cybersecurity-framework",
       "label": "OT Cybersecurity Framework"
     },
     {
       "slug": "robotics-platform",
       "label": "Robotics Platform"
+    },
+    {
+      "slug": "supervised-automation",
+      "label": "Supervised Automation"
     }
   ],
   "reviewBinding": {

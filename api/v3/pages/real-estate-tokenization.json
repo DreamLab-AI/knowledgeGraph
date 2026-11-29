@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Blockchain-based systems employing security tokens (ERC-3643, ERC-1400, ERC-20 standards) to represent fractional ownership interests in real estate properties, enabling automated dividend distribution through smart contracts, reducing investment minimums from tens of thousands to \u00a350, and creati...",
+  "definition": "Real estate tokenization is the representation of an interest in a property, or in a vehicle that owns property, as transferable digital tokens recorded on a blockchain. Each token normally confers a fractional economic right, such as a share of rent or sale proceeds, enforced through a legal wrapper and smart-contract rules that restrict who may hold or transfer it. In most jurisdictions such tokens are treated as securities.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:bc-token-and-asset",
@@ -62,8 +62,8 @@
     "bridgesTo": [],
     "uses": [
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       },
       {
         "id": "urn:ngm:class:consensus-mechanism",
@@ -119,6 +119,10 @@
     ],
     "requires": [
       {
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
+      },
+      {
         "id": "urn:ngm:class:cryptographic-hash-function",
         "label": "Cryptographic Hash Function"
       },
@@ -127,40 +131,90 @@
         "label": "Distributed Consensus"
       },
       {
+        "id": "urn:ngm:class:immutability",
+        "label": "Immutability"
+      },
+      {
+        "id": "urn:ngm:class:network-node",
+        "label": "Network Node"
+      },
+      {
+        "id": "urn:ngm:class:node",
+        "label": "Node"
+      },
+      {
         "id": "urn:ngm:class:peer-to-peer-network",
         "label": "Peer-to-Peer Network"
       }
     ],
     "enables": [
       {
+        "id": "urn:ngm:class:blockchain-provenance",
+        "label": "Blockchain Provenance"
+      },
+      {
         "id": "urn:ngm:class:cryptocurrency",
         "label": "Cryptocurrency"
+      },
+      {
+        "id": "urn:ngm:class:decentralised-autonomous-organisation",
+        "label": "Decentralised Autonomous Organisation"
       },
       {
         "id": "urn:ngm:class:digital-asset",
         "label": "Digital Asset"
       },
       {
+        "id": "urn:ngm:class:nft",
+        "label": "NFT"
+      },
+      {
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
+      },
+      {
         "id": "urn:ngm:class:supply-chain-transparency",
         "label": "Supply Chain Transparency"
       },
       {
-        "id": "urn:ngm:class:token-economics",
-        "label": "Token Economics"
+        "id": "urn:ngm:class:tokenization",
+        "label": "Tokenisation"
+      }
+    ],
+    "contrastsWith": [
+      {
+        "id": "urn:ngm:class:centralised-database",
+        "label": "Centralised Database"
+      },
+      {
+        "id": "urn:ngm:class:traditional-financial-system",
+        "label": "Traditional Financial System"
       }
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:ai-energy-optimisation",
         "label": "AI Energy Optimisation"
       },
       {
+        "id": "urn:ngm:class:digital-identity",
+        "label": "Digital Identity"
+      },
+      {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
+      },
+      {
+        "id": "urn:ngm:class:federated-learning",
+        "label": "Federated Learning"
+      },
+      {
+        "id": "urn:ngm:class:supply-chain-management",
+        "label": "Supply Chain Management"
       },
       {
         "id": "urn:ngm:class:telecollaboration",
@@ -171,6 +225,32 @@
       {
         "id": "urn:ngm:class:blockchain-transaction",
         "label": "Blockchain Transaction"
+      },
+      {
+        "id": "urn:ngm:class:cryptographic-hash",
+        "label": "Cryptographic Hash"
+      },
+      {
+        "id": "urn:ngm:class:digital-signature",
+        "label": "Digital Signature"
+      },
+      {
+        "id": "urn:ngm:class:merkle-tree",
+        "label": "Merkle Tree"
+      },
+      {
+        "id": "urn:ngm:class:peer-to-peer-network",
+        "label": "Peer-to-Peer Network"
+      },
+      {
+        "id": "urn:ngm:class:public-key-cryptography",
+        "label": "Public Key Cryptography"
+      }
+    ],
+    "standardizedBy": [
+      {
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
       }
     ],
     "relatedTo": [
@@ -189,6 +269,22 @@
       {
         "id": "urn:ngm:class:erc-721",
         "label": "ERC-721"
+      },
+      {
+        "id": "urn:ngm:class:bitcoin",
+        "label": "Bitcoin"
+      },
+      {
+        "id": "urn:ngm:class:blockchain-interoperability",
+        "label": "Blockchain Interoperability"
+      },
+      {
+        "id": "urn:ngm:class:cryptocurrency",
+        "label": "Cryptocurrency"
+      },
+      {
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       }
     ]
   },
@@ -231,5 +327,107 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://eips.ethereum.org/EIPS/eip-3643"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.erc3643.org/the-standard"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.businesswire.com/news/home/20200722005476/en/tZERO-Partners-with-Aspen-Digital-Inc.-to-Enable-the-Trading-of-the-St.-Regis-Aspen-Digital-Security"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.businesswire.com/news/home/20200824005320/en/tZERO-ATS-Begins-Trading-the-St.-Regis-Aspen-Digital-Security"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://8blocks.io/audits/aspd-aspen-coin-rwa-token-audit"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://tokenization-architect.vercel.app/cases/realt/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://dubailand.gov.ae/en/news-media/dld-launches-the-mena-s-first-tokenized-real-estate-project-through-the-prypco-mint-platform/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://dubailand.gov.ae/en/news-media/dubai-land-department-achieves-world-first-with-instant-sell-out-of-tokenized-real-estate/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://thefintechtimes.com/tokenised-property-goes-live-in-dubai-with-ctrl-alt-and-xrpl/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.compliancecorylated.com/news/tokenised-real-estate-accelerates-with-green-light%CA%BC-from-dubai-regulator/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.sec.gov/resources-small-businesses/smallbiz-essentials-what-pathways-are-available-raise-capital-investors"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://coinpaprika.com/education/tokenized-real-estate"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://finance.ec.europa.eu/document/download/62be7015-f066-4fac-b74e-71bacdbcc9f5_en?filename=2026-mica-review-targeted-consultation-document_en.pdf"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.esma.europa.eu/sites/default/files/2025-06/ESMA75-117376770-460_Report_on_the_functioning_and_review_of_the_DLTR_-_Art.14.pdf"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.mas.gov.sg/schemes-and-initiatives/project-guardian"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.mas.gov.sg/news/speeches/2026/building-trusted-foundations-for-digital-finance"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.theasianbanker.com/updates-and-articles/elliptic-strengthens-the-market-integrity-foundations-for-tokenised-finance-in-asia"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.stobox.io/blog/rwa-tokenization-digest-sep-9-15-2026"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://coinpaprika.com/education/top-tokenized-real-estate/"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.theasianbanker.com/updates-and-articles/citi-institute-projects-5-5t-tokenised-asset-market-by-2030-as-dtcc-nyse-and-nasdaq-embed-tokenisation-in-core-infrastructure"
+    }
+  ]
 }

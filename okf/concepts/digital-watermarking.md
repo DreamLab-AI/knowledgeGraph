@@ -4,7 +4,7 @@ type: Class
 title: Digital Watermarking
 resource: urn:ngm:class:digital-watermarking
 domain: artificial-intelligence
-description: "Digital watermarking is the technique of embedding identifying or authenticating information directly into digital content such as images, audio, video, text, or model outputs, ideally so the mark is imperceptible yet recoverable. A watermark may be robust, surviving compression and editing, or fragile, breaking on tampering to signal alteration. It is increasingly used to mark AI-generated media "
+description: Digital watermarking is the practice of embedding a signal, usually a short identifier or a statistical pattern, into digital content such as images, audio, video, text or model outputs so that a detector holding the right key or algorithm can later recover it. Unlike metadata, the mark lives in the content itself. Marks may be robust, surviving compression and editing, or fragile, breaking to rev
 maturity: emerging
 quality: 0.62
 is-a:
@@ -51,7 +51,7 @@ implements:
   - urn:ngm:class:spread-spectrum-signalling
 contrastsWith:
   - urn:ngm:class:visible-watermark
-  - urn:ngm:class:cryptographic-signing
+  - urn:ngm:class:cryptographic-signature
   - urn:ngm:class:steganography
   - urn:ngm:class:c2pa-manifest
   - urn:ngm:class:fingerprinting
@@ -85,16 +85,15 @@ relatedTo:
   - urn:ngm:class:synthetic-media
   - urn:ngm:class:generative-ai
   - urn:ngm:class:digital-rights-management
-  - urn:ngm:class:content-provenance
   - urn:ngm:class:data-provenance
   - urn:ngm:class:c2-pa
   - urn:ngm:class:deepfakes
   - urn:ngm:class:eu-ai-act
   - urn:ngm:class:information-security
   - urn:ngm:class:neural-network
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:45:00Z"}
 ---
 
 # Digital Watermarking
 
-Digital watermarking is the technique of embedding identifying or authenticating information directly into digital content such as images, audio, video, text, or model outputs, ideally so the mark is imperceptible yet recoverable. A watermark may be robust, surviving compression and editing, or fragile, breaking on tampering to signal alteration. It is increasingly used to mark AI-generated media for provenance and to support copyright protection and content authentication.
+Digital watermarking is the practice of embedding a signal, usually a short identifier or a statistical pattern, into digital content such as images, audio, video, text or model outputs so that a detector holding the right key or algorithm can later recover it. Unlike metadata, the mark lives in the content itself. Marks may be robust, surviving compression and editing, or fragile, breaking to reveal tampering, and are now central to labelling AI-generated media.

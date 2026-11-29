@@ -3,8 +3,8 @@ okf_version: "0.2"
 type: Class
 title: ADE20K
 resource: urn:ngm:class:ade20-k
-domain: ai
-description: ADE20K is a large-scale image segmentation dataset containing over 27,000 images annotated with 150 semantic categories covering both indoor and outdoor scenes, released by MIT CSAIL in 2017. It provides pixel-level semantic, instance, and part-level annotations enabling training and benchmarking of scene parsing and semantic segmentation models. ADE20K serves as the foundational benchmark for the
+domain: artificial-intelligence
+description: ADE20K is a densely annotated scene-understanding dataset from the MIT Computer Vision group at CSAIL. It contains more than 27,000 photographs in which every object and stuff region, and many object parts, are labelled at pixel level using an open vocabulary of thousands of classes. A 150-class subset, SceneParse150, is the standard benchmark for semantic segmentation, and the 847-class variant i
 maturity: mature
 quality: 0.9
 is-a:
@@ -23,6 +23,7 @@ requires:
   - urn:ngm:class:crowdsourcing
   - urn:ngm:class:sun-database
   - urn:ngm:class:places-dataset
+  - urn:ngm:class:human-annotator
 enables:
   - urn:ngm:class:semantic-segmentation
   - urn:ngm:class:panoptic-segmentation
@@ -56,7 +57,7 @@ supports:
   - urn:ngm:class:deep-learning
   - urn:ngm:class:convolutional-neural-network
   - urn:ngm:class:transformer-architecture
-  - urn:ngm:class:vision-transformers
+  - urn:ngm:class:vision-transformer
   - urn:ngm:class:attention-mechanism
   - urn:ngm:class:foundation-model
   - urn:ngm:class:neural-network
@@ -75,9 +76,9 @@ relatedTo:
   - urn:ngm:class:autonomous-navigation
   - urn:ngm:class:robotics-perception
   - urn:ngm:class:augmented-reality
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:27:59Z"}
 ---
 
 # ADE20K
 
-ADE20K is a large-scale image segmentation dataset containing over 27,000 images annotated with 150 semantic categories covering both indoor and outdoor scenes, released by MIT CSAIL in 2017. It provides pixel-level semantic, instance, and part-level annotations enabling training and benchmarking of scene parsing and semantic segmentation models. ADE20K serves as the foundational benchmark for the ImageNet Scene Parsing Challenge and has driven significant advances in dense prediction architectures, with state-of-the-art models achieving 62.8 mIoU by 2022 (BEiT-3).
+ADE20K is a densely annotated scene-understanding dataset from the MIT Computer Vision group at CSAIL. It contains more than 27,000 photographs in which every object and stuff region, and many object parts, are labelled at pixel level using an open vocabulary of thousands of classes. A 150-class subset, SceneParse150, is the standard benchmark for semantic segmentation, and the 847-class variant is widely used to test open-vocabulary methods.

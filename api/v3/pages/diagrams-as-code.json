@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Diagrams as Code (DaC) is a software-engineering discipline and tooling category in which technical diagrams (architecture, sequence, state, deployment, entity-relationship, Gantt, wireframe, timing, dataflow) are authored as plain-text source artefacts in a constrained, machine-readable grammar ...",
+  "definition": "Diagrams as code is the practice of defining technical diagrams, such as architecture, sequence, state, entity-relationship and deployment diagrams, as plain-text source in a constrained grammar that a renderer turns into images. Because the source lives in the same repository as the system it describes, diagrams can be diffed, reviewed, merged, linted and rebuilt in the same workflow as code, in contrast to drag-and-drop tools that store opaque binary or coordinate-heavy files.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:software-engineering",
@@ -120,10 +120,6 @@
         "label": "Runbook"
       },
       {
-        "id": "urn:ngm:class:code-review",
-        "label": "Pull Request Review"
-      },
-      {
         "id": "urn:ngm:class:living-documentation",
         "label": "Living Documentation"
       },
@@ -222,7 +218,7 @@
         "label": "Lucidchart Drag-Drop"
       },
       {
-        "id": "urn:ngm:class:generative-models",
+        "id": "urn:ngm:class:generative-model",
         "label": "Generative Image Models"
       },
       {
@@ -309,10 +305,6 @@
         "label": "World Wide Web Consortium"
       },
       {
-        "id": "urn:ngm:class:markdown-diagramming-as-code-tool",
-        "label": "Mermaid Open-Source Project"
-      },
-      {
         "id": "urn:ngm:class:omg",
         "label": "OMG"
       },
@@ -326,10 +318,6 @@
       {
         "id": "urn:ngm:class:c4-model",
         "label": "C4 Model"
-      },
-      {
-        "id": "urn:ngm:class:documentation-as-code",
-        "label": "Documentation As Code"
       },
       {
         "id": "urn:ngm:class:excalidraw",
@@ -358,6 +346,14 @@
       {
         "id": "urn:ngm:class:static-site-generator",
         "label": "Static Site Generator"
+      },
+      {
+        "id": "urn:ngm:class:infrastructure-as-code",
+        "label": "Infrastructure as Code"
+      },
+      {
+        "id": "urn:ngm:class:policy-as-code",
+        "label": "Policy As Code"
       }
     ]
   },
@@ -413,8 +409,8 @@
         "label": "DevOps"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:programming-language",
@@ -459,12 +455,12 @@
         "label": "Software Design Pattern"
       },
       {
-        "id": "urn:ngm:class:data-centre",
-        "label": "Data Center"
+        "id": "urn:ngm:class:software-engineering",
+        "label": "Software Engineering"
       },
       {
-        "id": "urn:ngm:class:hardware",
-        "label": "Hardware"
+        "id": "urn:ngm:class:data-centre",
+        "label": "Data Center"
       }
     ],
     "enables": [
@@ -473,12 +469,12 @@
         "label": "API Gateway"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:platform-engineering",
@@ -503,12 +499,30 @@
     ],
     "dependsOn": [
       {
+        "id": "urn:ngm:class:agile-software-development",
+        "label": "Agile Development"
+      },
+      {
         "id": "urn:ngm:class:cloud-computing",
         "label": "Cloud Computing"
       },
       {
         "id": "urn:ngm:class:containerisation",
         "label": "Containerisation"
+      },
+      {
+        "id": "urn:ngm:class:project-management",
+        "label": "Project Management"
+      }
+    ],
+    "implements": [
+      {
+        "id": "urn:ngm:class:devops",
+        "label": "DevOps"
+      },
+      {
+        "id": "urn:ngm:class:mlops",
+        "label": "MLOps"
       }
     ],
     "contrastsWith": [
@@ -547,16 +561,16 @@
         "label": "Spatial Computing"
       },
       {
-        "id": "urn:ngm:class:ai-code-generation",
-        "label": "AI Code Generation"
-      },
-      {
         "id": "urn:ngm:class:code-generation",
         "label": "AI Code Generation"
       },
       {
-        "id": "urn:ngm:class:data",
-        "label": "Data"
+        "id": "urn:ngm:class:data-governance",
+        "label": "Data Governance"
+      },
+      {
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       }
     ],
     "uses": [
@@ -585,12 +599,12 @@
         "label": "Type Theory"
       },
       {
-        "id": "urn:ngm:class:continuous-integration",
-        "label": "Continuous Integration"
+        "id": "urn:ngm:class:ai-development-tools",
+        "label": "AI Development Tools"
       },
       {
-        "id": "urn:ngm:class:integrated-development-environment",
-        "label": "Integrated Development Environment"
+        "id": "urn:ngm:class:continuous-integration",
+        "label": "Continuous Integration"
       }
     ],
     "supports": [
@@ -599,8 +613,16 @@
         "label": "Digital Transformation"
       },
       {
+        "id": "urn:ngm:class:reproducibility",
+        "label": "Reproducibility"
+      },
+      {
         "id": "urn:ngm:class:software-supply-chain",
         "label": "Software Supply Chain"
+      },
+      {
+        "id": "urn:ngm:class:standards-conformance-testing",
+        "label": "Standards Conformance Testing"
       },
       {
         "id": "urn:ngm:class:fault-tolerance",
@@ -637,8 +659,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -683,10 +705,6 @@
     ]
   },
   "wikilinks": [
-    {
-      "slug": "adr",
-      "label": "ADR"
-    },
     {
       "slug": "adr",
       "label": "ADR"
@@ -742,10 +760,6 @@
     {
       "slug": "build-system-layer",
       "label": "BuildSystemLayer"
-    },
-    {
-      "slug": "c4-model",
-      "label": "C4 Model"
     },
     {
       "slug": "c4-model",
@@ -814,10 +828,6 @@
     {
       "slug": "domain-specific-language",
       "label": "Domain-Specific Language"
-    },
-    {
-      "slug": "eclipse-layout-kernel",
-      "label": "Eclipse Layout Kernel"
     },
     {
       "slug": "eclipse-layout-kernel",
@@ -1084,10 +1094,6 @@
       "label": "Runbook"
     },
     {
-      "slug": "runbook",
-      "label": "Runbook"
-    },
-    {
       "slug": "satyanarayan-moritz-wongsuphasawat-heer-2017-vega-lite-grammar-ieee-info-vis",
       "label": "Satyanarayan Moritz Wongsuphasawat Heer 2017 Vega-Lite Grammar IEEE InfoVis"
     },
@@ -1286,5 +1292,157 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.cognitect.com/blog/2011/11/15/documenting-architecture-decisions"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.thoughtworks.com/radar/techniques/diagrams-as-code"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2023/09/tr_technology_radar_vol_29_en.pdf"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://eclipse.dev/elk/reference/algorithms/org-eclipse-elk-layered.html"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://eclipse.dev/elk/blog/posts/2025/25-08-21-layered.html"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.graphviz.org/documentation/TSE93.pdf"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.edgepedia.org/graphviz"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://ar5iv.labs.arxiv.org/html/2311.00533"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://d2lang.com/blog/tala-is-open-source"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://penrose.cs.cmu.edu/siggraph20"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.edgepedia.org/graphviz#history"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://plantuml.com/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.taskade.com/blog/history-of-mermaid"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://github.blog/developer-skills/github/include-diagrams-markdown-files-mermaid/"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://github.blog/changelog/2022-02-28-gists-now-support-mermaid-diagrams/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://mermaid.js.org/config/layouts"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://github.com/mermaid-js/mermaid/releases/tag/mermaid@12.0.0"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://mermaid.js.org/syntax/usecase.html"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://mermaid.js.org/config/usage"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://mermaid.ai/open-source/intro/v13-alpha.html"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://gigazine.net/gsc_news/en/20261127-d2/"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2025/04/tr_technology_radar_vol_32_en.pdf"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://structurizr.com/"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://diagrams.mingrammer.com/"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://pikchr.org/darkmode/doc/trunk/doc/userman.md"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://c4model.com/introduction"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://kroki.io/"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://docs.kroki.io/kroki/diagram-types/"
+    },
+    {
+      "id": "29",
+      "rel": "reference",
+      "resource": "https://adr.github.io/adr-templates/"
+    },
+    {
+      "id": "30",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2310.00367"
+    }
+  ]
 }

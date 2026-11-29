@@ -33,8 +33,8 @@
         "label": "Frontier AI"
       },
       {
-        "id": "urn:ngm:class:ai-evaluation",
-        "label": "AI Evaluation"
+        "id": "urn:ngm:class:model-evaluation",
+        "label": "Model Evaluation"
       }
     ],
     "enables": [
@@ -106,10 +106,6 @@
       {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
-      },
-      {
-        "id": "urn:ngm:class:ai-policy",
-        "label": "Government AI Policy"
       },
       {
         "id": "urn:ngm:class:ai-policy",
@@ -395,7 +391,7 @@
         "label": "Corrigibility"
       },
       {
-        "id": "urn:ngm:class:distributional-shift",
+        "id": "urn:ngm:class:distribution-shift",
         "label": "Distributional Shift"
       },
       {
@@ -452,6 +448,18 @@
       "label": "Compute Infrastructure"
     },
     {
+      "slug": "expert-elicitation",
+      "label": "Expert Elicitation"
+    },
+    {
+      "slug": "metr",
+      "label": "METR"
+    },
+    {
+      "slug": "proprietary-ai",
+      "label": "Proprietary AI"
+    },
+    {
       "slug": "risk-assessment",
       "label": "Risk Assessment"
     },
@@ -460,8 +468,16 @@
       "label": "Safety and alignment"
     },
     {
+      "slug": "technology-policy",
+      "label": "Technology Policy"
+    },
+    {
       "slug": "us-ai-safety-institute",
       "label": "US AI Safety Institute"
+    },
+    {
+      "slug": "unregulated-deployment",
+      "label": "Unregulated Deployment"
     }
   ],
   "reviewBinding": {

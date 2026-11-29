@@ -11,7 +11,7 @@ is-a:
   - urn:ngm:class:sc-standards-and-interop
   - urn:ngm:class:standards
 requires:
-  - urn:ngm:class:technical-standards
+  - urn:ngm:class:technical-standard
 enables:
   - urn:ngm:class:interoperability
   - urn:ngm:class:quality-assurance

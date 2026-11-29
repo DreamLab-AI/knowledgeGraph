@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "GS1 is the global not-for-profit standards organisation responsible for designing, administering, and maintaining the world's most widely deployed open supply chain identification system, used by over two million companies in more than 150 countries. Its core standards define globally unique identification schemes for trade items (GTIN), locations (GLN), logistic units (SSCC), and assets (GIAI), encoding them in barcodes (EAN-13, ITF-14, GS1-128), two-dimensional symbols (GS1 DataMatrix, GS1 QR), and digital web URIs via GS1 Digital Link. GS1 also governs EPCIS (Electronic Product Code Information Services), the event-data exchange standard that captures What, Where, When, Why, and How across the supply chain, and underpins regulatory traceability mandates in pharmaceuticals, food safety, and sustainable products across the EU, US, and beyond.",
+  "definition": "GS1 is a neutral, not-for-profit standards organisation, headquartered in Brussels, that develops and maintains the global system of identification keys, barcodes and RFID data carriers, and supply chain data-sharing standards used in retail, healthcare, food and logistics. It descends from the Uniform Code Council and EAN International, which merged in 2005, and works through a federation of national member organisations that allocate company prefixes and support local users.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:standards-body",
@@ -46,10 +46,6 @@
       {
         "id": "urn:ngm:class:gs1-digital-link",
         "label": "GS1 Digital Link"
-      },
-      {
-        "id": "urn:ngm:class:gs1-epcis",
-        "label": "EPCIS"
       }
     ],
     "requires": [
@@ -83,8 +79,8 @@
     "dependsOn": [],
     "implements": [
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       },
       {
         "id": "urn:ngm:class:data-interoperability",
@@ -96,10 +92,6 @@
       {
         "id": "urn:ngm:class:decentralised-identifier",
         "label": "Decentralised Identifier"
-      },
-      {
-        "id": "urn:ngm:class:verifiable-credentials",
-        "label": "Verifiable Credential"
       },
       {
         "id": "urn:ngm:class:verifiable-credentials",
@@ -126,10 +118,6 @@
       }
     ],
     "standardizedBy": [
-      {
-        "id": "urn:ngm:class:iso-standards",
-        "label": "ISO Standard"
-      },
       {
         "id": "urn:ngm:class:iso-standards",
         "label": "ISO Standard"
@@ -230,8 +218,8 @@
         "label": "GDPR Compliance"
       },
       {
-        "id": "urn:ngm:class:intellectual-property-rights-framework",
-        "label": "Intellectual Property Rights Framework"
+        "id": "urn:ngm:class:intellectual-property-rights",
+        "label": "Intellectual Property Rights"
       }
     ],
     "requires": [
@@ -314,6 +302,10 @@
     ],
     "implements": [
       {
+        "id": "urn:ngm:class:artificial-intelligence",
+        "label": "Artificial Intelligence"
+      },
+      {
         "id": "urn:ngm:class:open-governance",
         "label": "Open Governance"
       }
@@ -366,6 +358,12 @@
         "label": "Robotics"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:api-specification",
@@ -398,8 +396,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -418,6 +416,10 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:ai-governance-and-ethics",
+        "label": "AI Governance and Ethics"
+      },
+      {
         "id": "urn:ngm:class:certification-scheme",
         "label": "Certification Scheme"
       },
@@ -430,24 +432,20 @@
         "label": "Industry Consortium"
       },
       {
+        "id": "urn:ngm:class:khronos-group",
+        "label": "Khronos Group"
+      },
+      {
         "id": "urn:ngm:class:policy-framework",
         "label": "Policy Framework"
       },
       {
-        "id": "urn:ngm:class:compliance-monitoring",
-        "label": "Compliance Monitoring"
+        "id": "urn:ngm:class:web-standard",
+        "label": "Web Standard"
       },
       {
-        "id": "urn:ngm:class:data-governance",
-        "label": "Data Governance"
-      },
-      {
-        "id": "urn:ngm:class:software-engineering",
-        "label": "Software Engineering"
-      },
-      {
-        "id": "urn:ngm:class:devops",
-        "label": "DevOps"
+        "id": "urn:ngm:class:world-wide-web-consortium",
+        "label": "World Wide Web Consortium"
       }
     ]
   },
@@ -486,5 +484,112 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.gs1.org/about"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.gs1au.org/resources/faqs/identical-adoption"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://ref.gs1.org/standards/genspecs/21.0.1/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.gs1uk.org/about-us/who-we-are/50years"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.gs1.org/sites/default/files/docs/epc/epc_gen2v2_fact_sheet.pdf"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://quantlix.com/en/standards/gs1-epcis/"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://ref.gs1.org/standards/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://gs1.eu/wp-content/uploads/2025/04/GS1-Standards-Enabling-DPP-V2.2-April-2025.pdf"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://gs1it.org/content/public/3f/56/3f56c9b4-6955-4bf9-b139-00e4f823bc9e/timeline_storia_gs1_1.pdf"
+    },
+    {
+      "id": "10",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/85557.html"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://www.evs.ee/en/StandardDownload/DownloadPreview?productId=155197&language=EnglishLanguage"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.gs1.org/industries/retail/solution-provider-2d-readiness"
+    },
+    {
+      "id": "13",
+      "rel": "standard",
+      "resource": "https://ref.gs1.org/sme-guidance/2d-playbook/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://documents.gs1us.org/adobe/assets/deliver/urn:aaid:aem:24e150cc-390c-482b-b7d2-0bc277adcfb8/GS1-US-Sunrise-2027-One-Pager.pdf"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.fda.gov/media/194424/download"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.fda.gov/media/182584/download"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.fda.gov/food/food-safety-modernization-act-fsma/fsma-final-rule-requirements-additional-traceability-records-certain-foods"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport_en"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://gs1.eu/wp-content/uploads/2024/07/GS1-Enabling-DPP-White-Paper.pdf"
+    },
+    {
+      "id": "20",
+      "rel": "standard",
+      "resource": "https://www.gs1.org/standards/standards-emerging-regulations/DPP"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.gs1au.org/digital-product-passport"
+    }
+  ]
 }

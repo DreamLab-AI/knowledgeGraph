@@ -339,6 +339,10 @@
     {
       "slug": "digital-workplace-platform",
       "label": "Digital Workplace Platform"
+    },
+    {
+      "slug": "knowledge-work-augmentation",
+      "label": "Knowledge Work Augmentation"
     }
   ],
   "reviewBinding": {

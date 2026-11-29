@@ -19,7 +19,7 @@ requires:
 enables:
   - urn:ngm:class:object-detection
   - urn:ngm:class:computer-vision
-  - urn:ngm:class:speech-recognition
+  - urn:ngm:class:automatic-speech-recognition
   - urn:ngm:class:anomaly-detection
   - urn:ngm:class:biometric-identification
 dependsOn:

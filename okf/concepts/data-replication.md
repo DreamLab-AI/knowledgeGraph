@@ -9,7 +9,7 @@ maturity: draft
 quality: 0.72
 is-a:
   - urn:ngm:class:data-management
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
 hasPart:
   - urn:ngm:class:leader-election
   - urn:ngm:class:log-replication
@@ -18,7 +18,7 @@ requires:
   - urn:ngm:class:storage-systems
   - urn:ngm:class:consensus-algorithm
   - urn:ngm:class:network-infrastructure
-  - urn:ngm:class:network-bandwidth
+  - urn:ngm:class:bandwidth
 enables:
   - urn:ngm:class:data-availability
   - urn:ngm:class:fault-tolerance
@@ -26,7 +26,7 @@ enables:
   - urn:ngm:class:high-availability
   - urn:ngm:class:consistency-guarantees
 dependsOn:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:cap-theorem
 contrastsWith:
   - urn:ngm:class:sharding

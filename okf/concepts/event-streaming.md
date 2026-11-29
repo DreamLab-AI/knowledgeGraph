@@ -32,14 +32,14 @@ contrastsWith:
   - urn:ngm:class:batch-processing
   - urn:ngm:class:request-response-pattern
 bridgesTo:
-  - urn:ngm:class:distributed-systems
+  - urn:ngm:class:distributed-system
   - urn:ngm:class:infrastructure
 uses:
   - urn:ngm:class:apache-kafka
   - urn:ngm:class:apache-pulsar
   - urn:ngm:class:schema-registry
 supports:
-  - urn:ngm:class:microservices-architecture
+  - urn:ngm:class:microservices
   - urn:ngm:class:data-mesh
 relatedTo:
   - urn:ngm:class:message-broker

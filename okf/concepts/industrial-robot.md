@@ -4,7 +4,7 @@ type: Class
 title: Industrial Robot
 resource: urn:ngm:class:industrial-robot
 domain: robotics
-description: Industrial Robot is a reprogrammable, automatically controlled manipulator programmable in three or more axes, fixed in place or mobile, for use in industrial automation applications as defined by ISO 8373:2012.
+description: "An industrial robot is an automatically controlled, reprogrammable, multipurpose manipulator with three or more programmable axes, fixed in place or mounted on a mobile platform, used for automation in industrial settings. Servo-driven joints, a real-time controller and an interchangeable end effector let one machine welding, handling, assembling or inspecting parts be redeployed to a new task by "
 maturity: established
 quality: 0.52
 is-a:
@@ -30,7 +30,6 @@ requires:
   - urn:ngm:class:safety-standard
   - urn:ngm:class:motion-planning
   - urn:ngm:class:robot-operating-system
-  - urn:ngm:class:safety-standards
 enables:
   - urn:ngm:class:flexible-manufacturing
   - urn:ngm:class:mass-customisation
@@ -62,7 +61,6 @@ uses:
   - urn:ngm:class:opc-ua
   - urn:ngm:class:profinet
   - urn:ngm:class:ros-industrial
-  - urn:ngm:class:mqtt
 supports:
   - urn:ngm:class:logistics-automation
   - urn:ngm:class:automotive-manufacturing
@@ -79,11 +77,11 @@ relatedTo:
   - urn:ngm:class:machine-vision
   - urn:ngm:class:ground-robot
   - urn:ngm:class:hydraulic-actuator
-  - urn:ngm:class:teleoperation-systems
+  - urn:ngm:class:teleoperation
   - urn:ngm:class:computer-numerical-control
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T22:00:00Z"}
 ---
 
 # Industrial Robot
 
-Industrial Robot is a reprogrammable, automatically controlled manipulator programmable in three or more axes, fixed in place or mobile, for use in industrial automation applications as defined by ISO 8373:2012.
+An industrial robot is an automatically controlled, reprogrammable, multipurpose manipulator with three or more programmable axes, fixed in place or mounted on a mobile platform, used for automation in industrial settings. Servo-driven joints, a real-time controller and an interchangeable end effector let one machine welding, handling, assembling or inspecting parts be redeployed to a new task by changing software and tooling rather than rebuilding hardware.

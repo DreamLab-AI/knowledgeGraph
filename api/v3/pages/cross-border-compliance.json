@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Multi-jurisdictional regulatory compliance framework governing organisations operating across national boundaries, requiring simultaneous adherence to overlapping and often conflicting legal regimes including data protection law (GDPR, UK GDPR, CCPA, PIPL, DPDPA 2023), AI regu...",
+  "definition": "Cross border compliance is the discipline of identifying, meeting and evidencing the legal obligations that apply when an organisation's customers, data, systems, assets or staff span more than one jurisdiction. It covers data protection and transfer rules, AI regulation, financial licensing, anti-money laundering, sanctions and tax reporting. Because each regime has its own authority, timetable and penalties, the work combines legal mapping with decisions about corporate structure, data architecture and monitoring.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:infra-legal-and-regulatory",
@@ -82,7 +82,7 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:kyc-aml",
+        "id": "urn:ngm:class:aml-kyc-compliance",
         "label": "KYC AML Framework"
       },
       {
@@ -108,10 +108,6 @@
       {
         "id": "urn:ngm:class:data-residency-infrastructure",
         "label": "Data Residency Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:kyc-aml",
-        "label": "KYC AML Framework"
       }
     ],
     "enables": [
@@ -196,20 +192,12 @@
         "label": "OECD AI Principles"
       },
       {
-        "id": "urn:ngm:class:standard-contractual-clauses",
-        "label": "GDPR Standard Contractual Clauses"
-      },
-      {
         "id": "urn:ngm:class:mica-passporting",
         "label": "MiCA Passporting"
       },
       {
         "id": "urn:ngm:class:oecd-carf-reporting",
         "label": "OECD CARF Reporting"
-      },
-      {
-        "id": "urn:ngm:class:basel-iii",
-        "label": "Basel III Standards"
       }
     ],
     "contrastsWith": [
@@ -265,12 +253,8 @@
         "label": "Adequacy Decisions"
       },
       {
-        "id": "urn:ngm:class:regtech",
-        "label": "RegTech"
-      },
-      {
-        "id": "urn:ngm:class:legal-entity-structure",
-        "label": "Legal Entity Architecture"
+        "id": "urn:ngm:class:regulatory-technology",
+        "label": "Regulatory Technology"
       }
     ],
     "supports": [
@@ -297,24 +281,12 @@
       {
         "id": "urn:ngm:class:ai-trustworthiness",
         "label": "AI Trustworthiness"
-      },
-      {
-        "id": "urn:ngm:class:eu-digital-single-market",
-        "label": "Digital Single Market"
-      },
-      {
-        "id": "urn:ngm:class:corporate-tax-compliance-framework",
-        "label": "Tax Transparency"
-      },
-      {
-        "id": "urn:ngm:class:data-protection",
-        "label": "Data Protection Rights"
       }
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:basel-committee",
-        "label": "Basel Committee"
+        "id": "urn:ngm:class:basel-committee-on-banking-supervision",
+        "label": "Basel Committee on Banking Supervision"
       },
       {
         "id": "urn:ngm:class:fatf",
@@ -325,8 +297,8 @@
         "label": "Financial Stability Board"
       },
       {
-        "id": "urn:ngm:class:ico",
-        "label": "ICO"
+        "id": "urn:ngm:class:initial-coin-offering",
+        "label": "Initial Coin Offering"
       },
       {
         "id": "urn:ngm:class:iosco",
@@ -436,8 +408,8 @@
         "label": "GDPR Compliance"
       },
       {
-        "id": "urn:ngm:class:intellectual-property-rights-framework",
-        "label": "Intellectual Property Rights Framework"
+        "id": "urn:ngm:class:intellectual-property-rights",
+        "label": "Intellectual Property Rights"
       },
       {
         "id": "urn:ngm:class:legal-framework",
@@ -504,6 +476,10 @@
         "label": "Stakeholder Trust"
       },
       {
+        "id": "urn:ngm:class:regulatory-compliance",
+        "label": "Regulatory Compliance"
+      },
+      {
         "id": "urn:ngm:class:resource-management",
         "label": "Resource Management"
       },
@@ -514,10 +490,6 @@
       {
         "id": "urn:ngm:class:strategic-alignment",
         "label": "Strategic Alignment"
-      },
-      {
-        "id": "urn:ngm:class:artificial-intelligence",
-        "label": "Artificial Intelligence"
       }
     ],
     "dependsOn": [
@@ -580,6 +552,10 @@
         "label": "Risk Management"
       },
       {
+        "id": "urn:ngm:class:ai-governance",
+        "label": "AI Governance"
+      },
+      {
         "id": "urn:ngm:class:ai-governance-and-ethics",
         "label": "AI Governance and Ethics"
       },
@@ -590,10 +566,12 @@
       {
         "id": "urn:ngm:class:decentralised-autonomous-organisation",
         "label": "Decentralised Autonomous Organisation"
-      },
+      }
+    ],
+    "uses": [
       {
-        "id": "urn:ngm:class:data",
-        "label": "Data"
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -640,8 +618,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -672,16 +650,16 @@
         "label": "Stewardship"
       },
       {
+        "id": "urn:ngm:class:ai-governance",
+        "label": "AI Governance"
+      },
+      {
         "id": "urn:ngm:class:change-management",
         "label": "Change Management"
       },
       {
-        "id": "urn:ngm:class:enterprise-architecture",
-        "label": "Enterprise Architecture"
-      },
-      {
-        "id": "urn:ngm:class:regulatory-compliance",
-        "label": "Regulatory Compliance"
+        "id": "urn:ngm:class:corporate-governance",
+        "label": "Corporate Governance"
       }
     ]
   },
@@ -703,8 +681,8 @@
       "label": "Bank Secrecy Act"
     },
     {
-      "slug": "basel-committee",
-      "label": "Basel Committee"
+      "slug": "basel-committee-on-banking-supervision",
+      "label": "Basel Committee on Banking Supervision"
     },
     {
       "slug": "basel-iii-standards",
@@ -931,7 +909,7 @@
       "label": "IAPP"
     },
     {
-      "slug": "ico",
+      "slug": "initial-coin-offering",
       "label": "ICO"
     },
     {
@@ -991,7 +969,7 @@
       "label": "Level Playing Field"
     },
     {
-      "slug": "mas",
+      "slug": "multi-agent-system",
       "label": "MAS"
     },
     {
@@ -1047,8 +1025,8 @@
       "label": "Privacy Shield"
     },
     {
-      "slug": "reg-tech",
-      "label": "RegTech"
+      "slug": "regulatory-technology",
+      "label": "Regulatory Technology"
     },
     {
       "slug": "regulation",
@@ -1173,5 +1151,117 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    },
+    {
+      "id": "2",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://global.oup.com/academic/product/the-brussels-effect-9780190088583"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/dec_impl/2021/914/oj"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62018CJ0311"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.edpb.europa.eu/our-work-tools/our-documents/recommendations/recommendations-012020-measures-supplement-transfer_en"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/dec_impl/2023/1795/oj"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://infocuria.curia.europa.eu/tabs/affair?lang=EN&searchTerm=%22C-703/25%20P%22"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://eur-lex.europa.eu/eli/C/2025/6610/oj"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_25_3059/IP_25_3059_EN.pdf"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2190655"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.consilium.europa.eu/en/press/press-releases/2026/06/29/artificial-intelligence-council-gives-final-green-light-to-simplify-and-streamline-rules/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "14",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2023/1114/oj"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.fca.org.uk/news/press-releases/fca-opens-gateway-regulated-crypto"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.fca.org.uk/firms/new-regime-cryptoasset-regulation"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.fatf-gafi.org/content/fatf-gafi/en/publications/Fatfrecommendations/targeted-update-virtual-assets-vasps-2025.html"
+    },
+    {
+      "id": "18",
+      "rel": "standard",
+      "resource": "https://www.fatf-gafi.org/en/publications/Fatfrecommendations/update-Recommendation-16-payment-transparency-june-2025.html"
+    },
+    {
+      "id": "19",
+      "rel": "standard",
+      "resource": "https://www.oecd.org/tax/automatic-exchange/crypto-asset-reporting-framework-and-amendments-to-the-common-reporting-standard.htm"
+    },
+    {
+      "id": "20",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/dir/2023/2226/oj"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.cftc.gov/PressRoom/PressReleases/8825-23"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://www.justice.gov/archives/opa/speech/attorney-general-merrick-b-garland-delivers-remarks-announcing-binance-and-ceo-guilty"
+    }
+  ]
 }

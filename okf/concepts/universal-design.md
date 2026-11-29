@@ -12,7 +12,7 @@ is-a:
 enables:
   - urn:ngm:class:inclusive-xr-experience
   - urn:ngm:class:inclusive-participation
-  - urn:ngm:class:xr-accessibility-standards
+  - urn:ngm:class:accessibility-standard
   - urn:ngm:class:digital-technology-access-equity
   - urn:ngm:class:assistive-technology
 implements:
@@ -35,7 +35,7 @@ standardizedBy:
   - urn:ngm:class:xr-accessibility-user-requirements
 relatedTo:
   - urn:ngm:class:accessibility
-  - urn:ngm:class:accessibility-standards
+  - urn:ngm:class:accessibility-standard
   - urn:ngm:class:user-experience
   - urn:ngm:class:inclusive-design
   - urn:ngm:class:human-centred-design

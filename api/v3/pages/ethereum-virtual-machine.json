@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "The Ethereum Virtual Machine (EVM) is a deterministic, quasi-Turing-complete, stack-based virtual machine that serves as the sandboxed runtime environment for executing compiled smart contract bytecode on the Ethereum blockchain. Every full node in the network independently executes the same sequence of EVM opcodes and must converge to an identical post-execution world state, enforcing global consensus over account balances, contract storage, and transaction receipts. Execution is metered by a resource-accounting unit called Gas, which prevents denial-of-service attacks and prices computational work proportionally to its cost. The EVM's instruction set and state transition function have become a de-facto industry standard, with dozens of EVM-compatible chains and Layer 2 networks implementing the same specification to enable cross-chain portability of smart contracts.",
+  "definition": "The Ethereum Virtual Machine (EVM) is the deterministic, stack-based, quasi-Turing-complete runtime that executes smart contract bytecode on Ethereum. Every node applies the same transactions to the same state and must reach an identical result, while a resource-metering unit called gas bounds each computation. Its instruction set and state-transition rules are specified in the Ethereum Yellow Paper and evolve through Ethereum Improvement Proposals. Many other blockchains and rollups reuse it.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:virtual-machine",
@@ -38,6 +38,10 @@
       {
         "id": "urn:ngm:class:world-state",
         "label": "World State"
+      },
+      {
+        "id": "urn:ngm:class:gas-metering",
+        "label": "Gas Metering"
       }
     ],
     "requires": [
@@ -52,6 +56,14 @@
       {
         "id": "urn:ngm:class:merkle-patricia-trie",
         "label": "Merkle Patricia Trie"
+      },
+      {
+        "id": "urn:ngm:class:ethereum-node",
+        "label": "Ethereum Node"
+      },
+      {
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
       }
     ],
     "enables": [
@@ -64,12 +76,24 @@
         "label": "Decentralised Finance"
       },
       {
-        "id": "urn:ngm:class:non-fungible-token",
-        "label": "Non-Fungible Token"
+        "id": "urn:ngm:class:nft",
+        "label": "NFT"
       },
       {
         "id": "urn:ngm:class:decentralised-application",
         "label": "Decentralised Application"
+      },
+      {
+        "id": "urn:ngm:class:smart-contract-execution",
+        "label": "Smart Contract Execution"
+      },
+      {
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
+      },
+      {
+        "id": "urn:ngm:class:smart-contract-platform",
+        "label": "Smart Contract Platform"
       }
     ],
     "dependsOn": [
@@ -90,6 +114,10 @@
       {
         "id": "urn:ngm:class:ethereum-yellow-paper",
         "label": "Ethereum Yellow Paper"
+      },
+      {
+        "id": "urn:ngm:class:ethereum-improvement-proposal",
+        "label": "Ethereum Improvement Proposal"
       }
     ],
     "contrastsWith": [
@@ -104,6 +132,18 @@
       {
         "id": "urn:ngm:class:solana-sealevel",
         "label": "Solana Sealevel"
+      },
+      {
+        "id": "urn:ngm:class:bitcoin-script",
+        "label": "Bitcoin Script"
+      },
+      {
+        "id": "urn:ngm:class:wasm",
+        "label": "WASM"
+      },
+      {
+        "id": "urn:ngm:class:move-vm",
+        "label": "Move VM"
       }
     ],
     "bridgesTo": [
@@ -128,10 +168,44 @@
       {
         "id": "urn:ngm:class:ethereum-bytecode",
         "label": "Ethereum Bytecode"
+      },
+      {
+        "id": "urn:ngm:class:opcodes",
+        "label": "Opcodes"
+      },
+      {
+        "id": "urn:ngm:class:bytecode",
+        "label": "Bytecode"
+      },
+      {
+        "id": "urn:ngm:class:gas",
+        "label": "Gas"
+      },
+      {
+        "id": "urn:ngm:class:merkle-patricia-trie",
+        "label": "Merkle Patricia Trie"
       }
     ],
-    "supports": [],
-    "standardizedBy": [],
+    "supports": [
+      {
+        "id": "urn:ngm:class:rollup",
+        "label": "Layer 2 Rollup"
+      },
+      {
+        "id": "urn:ngm:class:zk-rollup",
+        "label": "ZK-Rollup"
+      },
+      {
+        "id": "urn:ngm:class:optimistic-rollup",
+        "label": "Optimistic Rollup"
+      }
+    ],
+    "standardizedBy": [
+      {
+        "id": "urn:ngm:class:enterprise-ethereum-alliance",
+        "label": "Enterprise Ethereum Alliance"
+      }
+    ],
     "partOf": [],
     "relatedTo": [
       {
@@ -143,8 +217,20 @@
         "label": "EVM-Compatible Chain"
       },
       {
-        "id": "urn:ngm:class:evm-compatible-blockchain",
-        "label": "EVM-Compatible Chain"
+        "id": "urn:ngm:class:gas-optimization",
+        "label": "Gas Optimization"
+      },
+      {
+        "id": "urn:ngm:class:vyper",
+        "label": "Vyper"
+      },
+      {
+        "id": "urn:ngm:class:evm-object-format",
+        "label": "EVM Object Format"
+      },
+      {
+        "id": "urn:ngm:class:solidity-abi",
+        "label": "Solidity ABI"
       }
     ]
   },
@@ -191,10 +277,6 @@
         "label": "Network Infrastructure"
       },
       {
-        "id": "urn:ngm:class:networking-infrastructure",
-        "label": "Networking Infrastructure"
-      },
-      {
         "id": "urn:ngm:class:storage-infrastructure",
         "label": "Storage Infrastructure"
       },
@@ -213,6 +295,10 @@
       {
         "id": "urn:ngm:class:edge-computing",
         "label": "Edge Computing"
+      },
+      {
+        "id": "urn:ngm:class:fpga",
+        "label": "FPGA"
       }
     ],
     "requires": [
@@ -255,10 +341,6 @@
         "label": "Programmable Blockchain"
       },
       {
-        "id": "urn:ngm:class:smart-contract",
-        "label": "Smart Contract"
-      },
-      {
         "id": "urn:ngm:class:ai-infrastructure",
         "label": "AI Infrastructure"
       },
@@ -273,6 +355,10 @@
       {
         "id": "urn:ngm:class:distributed-collaboration",
         "label": "Distributed Collaboration"
+      },
+      {
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
       },
       {
         "id": "urn:ngm:class:robotics",
@@ -343,16 +429,12 @@
         "label": "Blockchain"
       },
       {
-        "id": "urn:ngm:class:bytecode",
-        "label": "Bytecode"
-      },
-      {
         "id": "urn:ngm:class:cryptography",
         "label": "Cryptography"
       },
       {
-        "id": "urn:ngm:class:opcodes",
-        "label": "Opcode"
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -391,14 +473,14 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
       {
-        "id": "urn:ngm:class:blockchain-node",
-        "label": "Blockchain Node"
+        "id": "urn:ngm:class:node",
+        "label": "Node"
       }
     ],
     "relatedTo": [
@@ -456,12 +538,32 @@
   ],
   "backlinks": [
     {
+      "slug": "account-abstraction",
+      "label": "Account Abstraction"
+    },
+    {
+      "slug": "bnb-chain",
+      "label": "BNB Chain"
+    },
+    {
       "slug": "btc-layer-3",
       "label": "BTC Layer 3"
     },
     {
       "slug": "dao-tooling",
       "label": "DAO Tooling"
+    },
+    {
+      "slug": "decentralised-exchange",
+      "label": "Decentralised Exchange"
+    },
+    {
+      "slug": "decentralised-finance",
+      "label": "decentralised finance"
+    },
+    {
+      "slug": "erc-20",
+      "label": "erc-20"
     },
     {
       "slug": "ethereum-classic",
@@ -472,12 +574,40 @@
       "label": "Ethereum Smart Contracts"
     },
     {
-      "slug": "gas-mechanism",
-      "label": "Gas Mechanism"
+      "slug": "gas",
+      "label": "Gas"
+    },
+    {
+      "slug": "gnosis-chain",
+      "label": "Gnosis Chain"
+    },
+    {
+      "slug": "interoperability",
+      "label": "Interoperability"
+    },
+    {
+      "slug": "layer-2",
+      "label": "Layer 2"
+    },
+    {
+      "slug": "optimistic-rollup",
+      "label": "Optimistic Rollup"
+    },
+    {
+      "slug": "permissionless-blockchain",
+      "label": "Permissionless Blockchain"
+    },
+    {
+      "slug": "private-blockchain",
+      "label": "Private Blockchain"
     },
     {
       "slug": "quorum-blockchain",
       "label": "Quorum Blockchain"
+    },
+    {
+      "slug": "rgb-and-client-side-validation",
+      "label": "RGB and Client Side Validation"
     },
     {
       "slug": "rootstock",
@@ -488,6 +618,14 @@
       "label": "Smart Contract Layer"
     },
     {
+      "slug": "telecollaboration-and-telepresence",
+      "label": "Telecollaboration and Telepresence"
+    },
+    {
+      "slug": "virtual-machine",
+      "label": "Virtual Machine"
+    },
+    {
       "slug": "vyper",
       "label": "Vyper"
     }
@@ -496,5 +634,122 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://ethereum.github.io/yellowpaper/paper.pdf"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://ethereum.org/whitepaper/"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://ethereum.org/developers/docs/evm/"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://eips.ethereum.org/EIPS/eip-150"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://eips.ethereum.org/EIPS/eip-2929"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://eips.ethereum.org/EIPS/eip-1559"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://eips.ethereum.org/EIPS/eip-3855"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://eips.ethereum.org/EIPS/eip-1153"
+    },
+    {
+      "id": "9",
+      "rel": "standard",
+      "resource": "https://eips.ethereum.org/EIPS/eip-4844"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://ethereum.org/ethereum-forks/"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://eips.ethereum.org/EIPS/eip-6780"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://ethereum.org/latest/building-on-ethereum-in-2026/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://ethereum.org/roadmap/fusaka/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://blog.ethereum.org/2025/11/06/fusaka-mainnet-announcement"
+    },
+    {
+      "id": "15",
+      "rel": "standard",
+      "resource": "https://eips.ethereum.org/EIPS/eip-3540"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://ethereum-magicians.org/t/interop-testing-34-april-28-2025/23822"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://docs.soliditylang.org/en/latest/080-breaking-changes.html"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://github.com/ethereum/execution-specs"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://ethereum.org/roadmap/glamsterdam/"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.chainsecurity.com/blog/glamsterdam-gas/"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://blog.hakhub.net/en/blog/glamsterdam-gas-model/"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://tech.yahoo.com/science/articles/ethereum-roadmap-glamsterdam-hegota-beyond-160104856.html"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://ethereum.org/roadmap/security/"
+    }
+  ]
 }

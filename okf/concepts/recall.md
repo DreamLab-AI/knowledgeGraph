@@ -4,7 +4,7 @@ type: Class
 title: Recall
 resource: urn:ngm:class:recall
 domain: machine-learning
-description: "A classification performance metric representing the proportion of actual positive instances that an artificial intelligence model correctly identifies, calculated as the ratio of true positives to all actual positives (true positives plus false negatives), measuring the model's completeness in detecting positive cases, particularly critical in applications where missing positive instances (false "
+description: Recall is an evaluation metric for classification and retrieval systems that gives the proportion of all actual positive cases which the system correctly identifies. It is computed as true positives divided by the sum of true positives and false negatives. Also called sensitivity or the true positive rate, it measures completeness of detection and is used wherever missing a positive case is costly
 maturity: draft
 quality: 0.72
 is-a:
@@ -42,9 +42,9 @@ partOf:
 relatedTo:
   - urn:ngm:class:information-retrieval
   - urn:ngm:class:imbalanced-classification
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:30:00Z"}
 ---
 
 # Recall
 
-A classification performance metric representing the proportion of actual positive instances that an artificial intelligence model correctly identifies, calculated as the ratio of true positives to all actual positives (true positives plus false negatives), measuring the model's completeness in detecting positive cases, particularly critical in applications where missing positive instances (false negatives) carries significant cost or consequences.
+Recall is an evaluation metric for classification and retrieval systems that gives the proportion of all actual positive cases which the system correctly identifies. It is computed as true positives divided by the sum of true positives and false negatives. Also called sensitivity or the true positive rate, it measures completeness of detection and is used wherever missing a positive case is costly, from medical screening to document retrieval.

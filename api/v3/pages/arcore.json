@@ -51,8 +51,8 @@
     ],
     "implements": [
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
       }
     ],
     "contrastsWith": [],
@@ -63,8 +63,8 @@
         "label": "Visual SLAM"
       },
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
       },
       {
         "id": "urn:ngm:class:depth-estimation",
@@ -72,10 +72,6 @@
       }
     ],
     "supports": [
-      {
-        "id": "urn:ngm:class:spatial-anchors",
-        "label": "Spatial Anchors"
-      },
       {
         "id": "urn:ngm:class:spatial-anchor",
         "label": "Spatial Anchor"
@@ -95,8 +91,8 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:spatial-anchors",
-        "label": "Spatial Anchors"
+        "id": "urn:ngm:class:spatial-anchor",
+        "label": "Spatial Anchor"
       }
     ]
   },
@@ -155,6 +151,18 @@
   "inheritedRelations": {
     "hasPart": [
       {
+        "id": "urn:ngm:class:ar-display-device",
+        "label": "Ar Display Device"
+      },
+      {
+        "id": "urn:ngm:class:digital-content-overlay",
+        "label": "Digital Content Overlay"
+      },
+      {
+        "id": "urn:ngm:class:environmental-sensor",
+        "label": "Environmental Sensor"
+      },
+      {
         "id": "urn:ngm:class:marker-based-tracking",
         "label": "Marker Tracking"
       },
@@ -163,31 +171,23 @@
         "label": "Spatial Mapping"
       },
       {
+        "id": "urn:ngm:class:spatial-tracking",
+        "label": "Spatial Tracking"
+      },
+      {
         "id": "urn:ngm:class:augmented-reality",
         "label": "Augmented Reality"
       },
       {
         "id": "urn:ngm:class:mixed-reality",
         "label": "Mixed Reality"
-      },
-      {
-        "id": "urn:ngm:class:virtual-reality",
-        "label": "Virtual Reality"
-      },
-      {
-        "id": "urn:ngm:class:web-xr",
-        "label": "WebXR"
-      },
-      {
-        "id": "urn:ngm:class:augmented-reality-ar",
-        "label": "Augmented Reality (AR)"
-      },
-      {
-        "id": "urn:ngm:class:mixed-reality-mr",
-        "label": "Mixed Reality (MR)"
       }
     ],
     "requires": [
+      {
+        "id": "urn:ngm:class:camera",
+        "label": "Device Camera"
+      },
       {
         "id": "urn:ngm:class:computer-vision",
         "label": "Computer Vision"
@@ -201,16 +201,12 @@
         "label": "Real-Time Rendering"
       },
       {
-        "id": "urn:ngm:class:ar-display-device",
-        "label": "Ar Display Device"
-      },
-      {
-        "id": "urn:ngm:class:ar-display-devices",
-        "label": "AR Display Devices"
-      },
-      {
         "id": "urn:ngm:class:spatial-mapping",
         "label": "Spatial Mapping"
+      },
+      {
+        "id": "urn:ngm:class:ar-display-device",
+        "label": "Ar Display Device"
       },
       {
         "id": "urn:ngm:class:spatial-tracking",
@@ -227,38 +223,50 @@
         "label": "Contextual Information Display"
       },
       {
-        "id": "urn:ngm:class:immersive-experiences",
-        "label": "Immersive Experiences"
+        "id": "urn:ngm:class:contextual-information-overlay",
+        "label": "Contextual Information Overlay"
+      },
+      {
+        "id": "urn:ngm:class:immersive-experience",
+        "label": "Immersive Experience"
       },
       {
         "id": "urn:ngm:class:industrial-maintenance",
         "label": "Industrial Maintenance"
       },
       {
+        "id": "urn:ngm:class:interactive-holograms",
+        "label": "Interactive Holograms"
+      },
+      {
+        "id": "urn:ngm:class:object-recognition",
+        "label": "Object Recognition"
+      },
+      {
         "id": "urn:ngm:class:remote-assistance",
         "label": "Remote Assistance"
       },
       {
-        "id": "urn:ngm:class:surgical-navigation",
-        "label": "Surgical Guidance"
-      },
-      {
-        "id": "urn:ngm:class:contextual-information",
-        "label": "Contextual Information"
-      },
-      {
-        "id": "urn:ngm:class:enhanced-visualization",
-        "label": "Enhanced Visualization"
-      },
-      {
-        "id": "urn:ngm:class:interactive-learning",
-        "label": "Interactive Learning"
+        "id": "urn:ngm:class:spatial-anchoring",
+        "label": "Spatial Anchoring"
       }
     ],
     "dependsOn": [
       {
+        "id": "urn:ngm:class:6-do-f-tracking",
+        "label": "6DOF Tracking"
+      },
+      {
+        "id": "urn:ngm:class:depth-sensing",
+        "label": "Depth Sensing"
+      },
+      {
         "id": "urn:ngm:class:edge-computing",
         "label": "Edge Computing"
+      },
+      {
+        "id": "urn:ngm:class:environmental-understanding",
+        "label": "Environmental Understanding"
       },
       {
         "id": "urn:ngm:class:gpu",
@@ -275,18 +283,6 @@
       {
         "id": "urn:ngm:class:graphics-processing",
         "label": "Graphics Processing"
-      },
-      {
-        "id": "urn:ngm:class:human-computer-interaction",
-        "label": "Human-Computer Interaction"
-      },
-      {
-        "id": "urn:ngm:class:sensor-fusion",
-        "label": "Sensor Fusion"
-      },
-      {
-        "id": "urn:ngm:class:graphics-processing-unit",
-        "label": "Graphics Processing Unit"
       }
     ],
     "contrastsWith": [
@@ -375,12 +371,12 @@
         "label": "Haptics"
       },
       {
-        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
-        "label": "Simultaneous Localisation and Mapping"
-      },
-      {
         "id": "urn:ngm:class:computer-vision",
         "label": "Computer Vision"
+      },
+      {
+        "id": "urn:ngm:class:web-xr",
+        "label": "WebXR"
       }
     ],
     "supports": [
@@ -413,13 +409,13 @@
       {
         "id": "urn:ngm:class:web-xr",
         "label": "WebXR"
-      },
-      {
-        "id": "urn:ngm:class:w-3-c-web-xr-device-api",
-        "label": "WebXR Device API"
       }
     ],
     "partOf": [
+      {
+        "id": "urn:ngm:class:extended-reality-xr",
+        "label": "Extended Reality (XR)"
+      },
       {
         "id": "urn:ngm:class:metaverse",
         "label": "Metaverse"
@@ -431,16 +427,16 @@
       {
         "id": "urn:ngm:class:immersive-technology",
         "label": "Immersive Technology"
-      },
-      {
-        "id": "urn:ngm:class:spatial-computing-paradigm",
-        "label": "Spatial Computing Paradigm"
       }
     ],
     "relatedTo": [
       {
         "id": "urn:ngm:class:gesture-recognition",
         "label": "Gesture Recognition"
+      },
+      {
+        "id": "urn:ngm:class:sc-platform-and-environment",
+        "label": "Platform and Environment"
       },
       {
         "id": "urn:ngm:class:scene-understanding",
@@ -461,10 +457,6 @@
       {
         "id": "urn:ngm:class:presence",
         "label": "Presence"
-      },
-      {
-        "id": "urn:ngm:class:spatial-computing",
-        "label": "Spatial Computing"
       },
       {
         "id": "urn:ngm:class:sc-display-and-rendering",

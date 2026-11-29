@@ -14,7 +14,6 @@ hasPart:
   - urn:ngm:class:quadtree
   - urn:ngm:class:bounding-volume-hierarchy
   - urn:ngm:class:r-tree-structure
-  - urn:ngm:class:octree-spatial-index
   - urn:ngm:class:grid-based-index
 requires:
   - urn:ngm:class:distance-metric
@@ -27,8 +26,6 @@ enables:
   - urn:ngm:class:collision-detection
   - urn:ngm:class:fast-spatial-queries
   - urn:ngm:class:proximity-search
-  - urn:ngm:class:frustum-culling
-  - urn:ngm:class:level-of-detail
 dependsOn:
   - urn:ngm:class:data-structure
   - urn:ngm:class:computational-geometry

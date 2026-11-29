@@ -37,12 +37,7 @@
     "supports": [],
     "standardizedBy": [],
     "partOf": [],
-    "relatedTo": [
-      {
-        "id": "urn:ngm:class:orbital-dynamics",
-        "label": "Orbital Dynamics"
-      }
-    ]
+    "relatedTo": []
   },
   "inferredSuperClasses": [
     {
@@ -74,7 +69,12 @@
     ]
   },
   "wikilinks": [],
-  "backlinks": [],
+  "backlinks": [
+    {
+      "slug": "tracking",
+      "label": "Tracking"
+    }
+  ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
@@ -82,32 +82,32 @@
   },
   "sources": [
     {
-      "id": "reference",
+      "id": "s1",
       "rel": "reference",
       "resource": "https://science.nasa.gov/learn/basics-of-space-flight/chapter3-1/"
     },
     {
-      "id": "reference",
+      "id": "s2",
       "rel": "reference",
       "resource": "https://www.esa.int/About_Us/ESAC/Space_Situational_Awareness_-_SSA"
     },
     {
-      "id": "nspoc-about",
+      "id": "4",
       "rel": "reference",
       "resource": "https://www.gov.uk/government/organisations/national-space-operations-centre/about"
     },
     {
-      "id": "esa-sst-segment",
+      "id": "2",
       "rel": "reference",
       "resource": "https://www.esa.int/Space_Safety/Space_Surveillance_and_Tracking_-_SST_Segment"
     },
     {
-      "id": "nasa-cara-risk-assessment",
+      "id": "3",
       "rel": "reference",
       "resource": "https://www.nasa.gov/cara/step-2-close-approach-risk-assessment/"
     },
     {
-      "id": "uk-monitor-space-hazards",
+      "id": "5",
       "rel": "reference",
       "resource": "https://www.gov.uk/government/news/monitor-space-hazards-new-feature-satellite-manoeuvre-support"
     }

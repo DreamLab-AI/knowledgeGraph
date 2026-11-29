@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "ControlNet is a trainable adapter architecture that attaches conditional spatial control to pre-trained text-to-image diffusion models by duplicating the U-Net encoder into a locked copy and a trainable copy, connecting them through zero-convolution layers initialised to exactly zero weight and bias. The zero initialisation guarantees that at the start of training no gradient noise corrupts the pre-trained backbone, allowing fine-tuning on relatively small paired datasets of (control map, image) pairs. Input control maps include Canny edge maps, depth maps, human pose skeletons, semantic segmentation masks, surface normal maps, line-art, and scribbles, each producing spatially precise, prompt-steerable image generation. The result is a modular conditioning mechanism that can be composed \u2014 multiple ControlNets with weighted merging \u2014 and transplanted across base diffusion model checkpoints without retraining.",
+  "definition": "ControlNet is a neural network architecture that adds spatial conditioning, such as edge maps, depth maps or body poses, to a large pretrained text-to-image diffusion model without retraining it. It locks the original model, trains a copy of its encoder on paired control and image data, and joins the two through zero-initialised convolutions so that training starts from the unmodified model's behaviour. Introduced by Lvmin Zhang, Anyi Rao and Maneesh Agrawala in 2023.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-technique",
@@ -128,10 +128,6 @@
         "label": "Medical Imaging Synthesis"
       },
       {
-        "id": "urn:ngm:class:image-synthesis",
-        "label": "Conditional Image Synthesis"
-      },
-      {
         "id": "urn:ngm:class:spatially-guided-generation",
         "label": "Spatially Guided Generation"
       },
@@ -164,10 +160,6 @@
       {
         "id": "urn:ngm:class:variational-autoencoder",
         "label": "Variational Autoencoder"
-      },
-      {
-        "id": "urn:ngm:class:diffusion-model",
-        "label": "Denoising Diffusion"
       },
       {
         "id": "urn:ngm:class:classifier-free-guidance",
@@ -270,10 +262,6 @@
         "label": "Attention Mechanism"
       },
       {
-        "id": "urn:ngm:class:stable-diffusion",
-        "label": "Stable Diffusion"
-      },
-      {
         "id": "urn:ngm:class:open-pose",
         "label": "OpenPose"
       },
@@ -312,7 +300,7 @@
         "label": "Fooocus"
       },
       {
-        "id": "urn:ngm:class:animatediff",
+        "id": "urn:ngm:class:temporal-motion-diffusion-adapter",
         "label": "AnimateDiff"
       },
       {
@@ -349,10 +337,6 @@
         "label": "Semantic Segmentation"
       },
       {
-        "id": "urn:ngm:class:adapter-tuning",
-        "label": "Adapter Tuning"
-      },
-      {
         "id": "urn:ngm:class:noise-schedule",
         "label": "Noise Schedule"
       },
@@ -371,10 +355,6 @@
       {
         "id": "urn:ngm:class:control-net-conditioning",
         "label": "ControlNet Conditioning"
-      },
-      {
-        "id": "urn:ngm:class:controlnet",
-        "label": "ControlNet++"
       },
       {
         "id": "urn:ngm:class:controlnet-xs",
@@ -508,11 +488,6 @@
       "id": "urn:ngm:class:ai-infrastructure",
       "label": "AI Infrastructure",
       "slug": "ai-infrastructure"
-    },
-    {
-      "id": "urn:ngm:class:machine-learning-discipline-models",
-      "label": "Machine Learning Models",
-      "slug": "machine-learning-discipline-models"
     },
     {
       "id": "urn:ngm:class:mathematical-science",
@@ -674,22 +649,26 @@
         "label": "Transfer Learning"
       },
       {
-        "id": "urn:ngm:class:deep-learning",
-        "label": "Deep Learning"
+        "id": "urn:ngm:class:backpropagation",
+        "label": "Backpropagation"
       },
       {
-        "id": "urn:ngm:class:latent-space",
-        "label": "Latent Space"
+        "id": "urn:ngm:class:deep-learning",
+        "label": "Deep Learning"
       }
     ],
     "implements": [
       {
-        "id": "urn:ngm:class:reinforcement-learning",
-        "label": "Reinforcement Learning"
-      },
-      {
         "id": "urn:ngm:class:self-supervised-learning",
         "label": "Self-Supervised Learning"
+      },
+      {
+        "id": "urn:ngm:class:unsupervised-learning",
+        "label": "Unsupervised Learning"
+      },
+      {
+        "id": "urn:ngm:class:reinforcement-learning",
+        "label": "Reinforcement Learning"
       },
       {
         "id": "urn:ngm:class:supervised-learning",
@@ -698,10 +677,6 @@
       {
         "id": "urn:ngm:class:transfer-learning",
         "label": "Transfer Learning"
-      },
-      {
-        "id": "urn:ngm:class:unsupervised-learning",
-        "label": "Unsupervised Learning"
       },
       {
         "id": "urn:ngm:class:convolutional-neural-network",
@@ -718,8 +693,8 @@
     ],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:multitask-learning",
-        "label": "Multitask Learning"
+        "id": "urn:ngm:class:multi-task-learning",
+        "label": "Multi Task Learning"
       },
       {
         "id": "urn:ngm:class:training-from-scratch",
@@ -768,20 +743,20 @@
         "label": "Style Transfer"
       },
       {
+        "id": "urn:ngm:class:artificial-intelligence",
+        "label": "Artificial Intelligence"
+      },
+      {
+        "id": "urn:ngm:class:c2-pa",
+        "label": "C2PA"
+      },
+      {
         "id": "urn:ngm:class:content-creation",
         "label": "Content Creation"
       },
       {
-        "id": "urn:ngm:class:synthetic-data",
-        "label": "Synthetic Data"
-      },
-      {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
-      },
-      {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
+        "id": "urn:ngm:class:copyright",
+        "label": "Copyright"
       }
     ],
     "uses": [
@@ -810,18 +785,18 @@
         "label": "Low-Rank Adaptation"
       },
       {
-        "id": "urn:ngm:class:hyperparameter",
-        "label": "Hyperparameter"
+        "id": "urn:ngm:class:maximum-likelihood-estimation",
+        "label": "Maximum Likelihood Estimation"
       },
       {
-        "id": "urn:ngm:class:bayesian-inference",
-        "label": "Bayesian Inference"
+        "id": "urn:ngm:class:hyperparameter",
+        "label": "Hyperparameter"
       }
     ],
     "supports": [
       {
-        "id": "urn:ngm:class:decentralized-ai",
-        "label": "Decentralized AI"
+        "id": "urn:ngm:class:decentralised-ai",
+        "label": "Decentralised Ai"
       },
       {
         "id": "urn:ngm:class:federated-learning",
@@ -840,16 +815,16 @@
         "label": "Robotics"
       },
       {
-        "id": "urn:ngm:class:multi-modal-learning",
+        "id": "urn:ngm:class:multimodal-ai-architecture-learning",
         "label": "Multi-Modal Learning"
+      },
+      {
+        "id": "urn:ngm:class:agent",
+        "label": "Agent"
       },
       {
         "id": "urn:ngm:class:agent-frameworks",
         "label": "Agent Frameworks"
-      },
-      {
-        "id": "urn:ngm:class:agents",
-        "label": "Agents"
       }
     ],
     "standardizedBy": [
@@ -862,8 +837,8 @@
         "label": "NIST AI Standards"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -892,8 +867,8 @@
         "label": "Cross-Modal Conditioning"
       },
       {
-        "id": "urn:ngm:class:model-training-pipeline",
-        "label": "Model Training Pipeline"
+        "id": "urn:ngm:class:training-pipeline",
+        "label": "Training Pipeline"
       },
       {
         "id": "urn:ngm:class:artificial-intelligence",
@@ -926,10 +901,6 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
       },
@@ -939,7 +910,7 @@
       },
       {
         "id": "urn:ngm:class:lo-ra-do-ra-etc",
-        "label": "LoRA DoRA etc"
+        "label": "Low-Rank Adaptation Variants"
       },
       {
         "id": "urn:ngm:class:continual-learning",
@@ -952,6 +923,10 @@
       {
         "id": "urn:ngm:class:model-compression",
         "label": "Model Compression"
+      },
+      {
+        "id": "urn:ngm:class:ai-alignment",
+        "label": "Model Alignment"
       }
     ]
   },
@@ -1155,8 +1130,8 @@
       "label": "Cross-Modal Conditioning"
     },
     {
-      "slug": "diffusion-models",
-      "label": "Diffusion Models"
+      "slug": "diffusion-model",
+      "label": "Diffusion Model"
     },
     {
       "slug": "face-swap",
@@ -1187,5 +1162,77 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2302.05543"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://openaccess.thecvf.com/content/ICCV2023/papers/Zhang_Adding_Conditional_Control_to_Text-to-Image_Diffusion_Models_ICCV_2023_paper.pdf"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.thecvf.com/?page_id=413"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://github.com/lllyasviel/controlnet"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.semanticscholar.org/paper/Adding-Conditional-Control-to-Text-to-Image-Models-Zhang-Rao/efbe97d20c4ffe356e8826c01dc550bacc405add"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://huggingface.co/docs/diffusers/using-diffusers/controlnet"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://huggingface.co/docs/diffusers/v0.19.3/en/api/pipelines/controlnet"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2501.08426"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://ojs.aaai.org/index.php/AAAI/article/download/28226/28447"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/12254_ECCV_2024_paper.php"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2312.06573v1"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2404.07987"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2408.06070v3"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://huggingface.co/InstantX/Qwen-Image-ControlNet-Union"
+    }
+  ]
 }

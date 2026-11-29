@@ -18,16 +18,19 @@ requires:
   - urn:ngm:class:backpropagation
   - urn:ngm:class:backpropagation-through-time
   - urn:ngm:class:gradient-descent
+  - urn:ngm:class:deep-learning
 enables:
-  - urn:ngm:class:speech-recognition
+  - urn:ngm:class:automatic-speech-recognition
   - urn:ngm:class:machine-translation
   - urn:ngm:class:time-series-forecasting
-  - urn:ngm:class:language-modelling
+  - urn:ngm:class:language-modeling
   - urn:ngm:class:handwriting-recognition
+  - urn:ngm:class:natural-language-processing
 contrastsWith:
-  - urn:ngm:class:transformer
+  - urn:ngm:class:transformer-architecture
   - urn:ngm:class:gated-recurrent-unit
   - urn:ngm:class:vanilla-rnn
+  - urn:ngm:class:attention-mechanism
 bridgesTo:
   - urn:ngm:class:anomaly-detection
   - urn:ngm:class:edge-inference
@@ -35,16 +38,17 @@ uses:
   - urn:ngm:class:dropout
   - urn:ngm:class:sigmoid-activation
   - urn:ngm:class:tanh-activation
-  - urn:ngm:class:dropout
 partOf:
   - urn:ngm:class:deep-learning
   - urn:ngm:class:sequence-modelling
+  - urn:ngm:class:recurrent-neural-network
+  - urn:ngm:class:ai-model-architecture
 relatedTo:
   - urn:ngm:class:attention-mechanism
   - urn:ngm:class:encoder-decoder
   - urn:ngm:class:vanishing-gradient-problem
   - urn:ngm:class:natural-language-processing
-  - urn:ngm:class:encoder-decoder
+  - urn:ngm:class:ai-model-architecture
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

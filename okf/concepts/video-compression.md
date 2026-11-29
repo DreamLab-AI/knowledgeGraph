@@ -30,7 +30,6 @@ implements:
   - urn:ngm:class:av1-codec
   - urn:ngm:class:h-264-avc
   - urn:ngm:class:h-265-hevc
-  - urn:ngm:class:av1-codec
   - urn:ngm:class:vp9-codec
 contrastsWith:
   - urn:ngm:class:lossless-compression

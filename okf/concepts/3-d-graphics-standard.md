@@ -15,8 +15,6 @@ is-a:
 requires:
   - urn:ngm:class:driver-software
   - urn:ngm:class:gpu
-  - urn:ngm:class:gpu
-  - urn:ngm:class:driver-software
 enables:
   - urn:ngm:class:cross-platform-compatibility
   - urn:ngm:class:hardware-acceleration

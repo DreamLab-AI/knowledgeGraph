@@ -196,10 +196,6 @@
         "label": "Computer Vision"
       },
       {
-        "id": "urn:ngm:class:computer-vision-domain",
-        "label": "Computer Vision Domain"
-      },
-      {
         "id": "urn:ngm:class:dimensionality-reduction",
         "label": "Dimensionality Reduction"
       },
@@ -210,6 +206,10 @@
       {
         "id": "urn:ngm:class:principal-component-analysis",
         "label": "Principal Component Analysis"
+      },
+      {
+        "id": "urn:ngm:class:regression",
+        "label": "Least Squares Regression"
       }
     ],
     "dependsOn": [

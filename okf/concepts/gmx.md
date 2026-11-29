@@ -9,7 +9,6 @@ maturity: established
 quality: 0.72
 is-a:
   - urn:ngm:class:decentralised-finance
-  - urn:ngm:class:decentralised-finance-domain
 hasPart:
   - urn:ngm:class:liquidity-pool
 requires:
@@ -34,7 +33,7 @@ contrastsWith:
   - urn:ngm:class:order-book-exchange
   - urn:ngm:class:centralised-exchange
 bridgesTo:
-  - urn:ngm:class:token-economics
+  - urn:ngm:class:tokenomics
   - urn:ngm:class:risk-management
   - urn:ngm:class:d-yd-x
   - urn:ngm:class:automated-market-maker

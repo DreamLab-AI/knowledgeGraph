@@ -39,10 +39,6 @@
       {
         "id": "urn:ngm:class:unique-product-identifier",
         "label": "Unique Product Identifier"
-      },
-      {
-        "id": "urn:ngm:class:open-standard",
-        "label": "Open Data Standard"
       }
     ],
     "enables": [
@@ -94,12 +90,8 @@
         "label": "Blockchain"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
-      },
-      {
-        "id": "urn:ngm:class:semantic-web",
-        "label": "Semantic Web"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       },
       {
         "id": "urn:ngm:class:semantic-web",
@@ -145,10 +137,6 @@
       {
         "id": "urn:ngm:class:eu-espr",
         "label": "EU ESPR"
-      },
-      {
-        "id": "urn:ngm:class:iso-iec",
-        "label": "ISO/IEC Standards"
       },
       {
         "id": "urn:ngm:class:iso-iec",

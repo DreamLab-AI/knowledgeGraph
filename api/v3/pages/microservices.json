@@ -42,6 +42,14 @@
       {
         "id": "urn:ngm:class:circuit-breaker",
         "label": "Circuit Breaker"
+      },
+      {
+        "id": "urn:ngm:class:container",
+        "label": "Container"
+      },
+      {
+        "id": "urn:ngm:class:message-broker",
+        "label": "Message Broker"
       }
     ],
     "requires": [
@@ -56,6 +64,14 @@
       {
         "id": "urn:ngm:class:observability",
         "label": "Observability"
+      },
+      {
+        "id": "urn:ngm:class:continuous-integration",
+        "label": "Continuous Integration and Delivery"
+      },
+      {
+        "id": "urn:ngm:class:distributed-tracing",
+        "label": "Distributed Tracing"
       }
     ],
     "enables": [
@@ -76,12 +92,30 @@
         "label": "Polyglot Persistence"
       },
       {
-        "id": "urn:ngm:class:persistence",
-        "label": "Polyglot Persistence"
+        "id": "urn:ngm:class:scalable-applications",
+        "label": "Scalable Applications"
       }
     ],
-    "dependsOn": [],
-    "implements": [],
+    "dependsOn": [
+      {
+        "id": "urn:ngm:class:kubernetes",
+        "label": "Kubernetes"
+      },
+      {
+        "id": "urn:ngm:class:docker-containerisation-platform",
+        "label": "Docker"
+      }
+    ],
+    "implements": [
+      {
+        "id": "urn:ngm:class:domain-driven-design",
+        "label": "Domain-Driven Design"
+      },
+      {
+        "id": "urn:ngm:class:event-driven-architecture",
+        "label": "Event Driven Architecture"
+      }
+    ],
     "contrastsWith": [
       {
         "id": "urn:ngm:class:monolithic-architecture",
@@ -93,10 +127,6 @@
       }
     ],
     "bridgesTo": [
-      {
-        "id": "urn:ngm:class:serverless-architecture",
-        "label": "Serverless Computing"
-      },
       {
         "id": "urn:ngm:class:serverless-architecture",
         "label": "Serverless Computing"
@@ -132,11 +162,20 @@
         "label": "Docker"
       },
       {
-        "id": "urn:ngm:class:docker-containerisation-platform",
-        "label": "Docker"
+        "id": "urn:ngm:class:saga-pattern",
+        "label": "Saga Pattern"
       }
     ],
-    "supports": [],
+    "supports": [
+      {
+        "id": "urn:ngm:class:devops",
+        "label": "DevOps"
+      },
+      {
+        "id": "urn:ngm:class:observability",
+        "label": "Observability"
+      }
+    ],
     "standardizedBy": [],
     "partOf": [
       {
@@ -144,8 +183,12 @@
         "label": "Cloud-Native Applications"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
+      },
+      {
+        "id": "urn:ngm:class:cloud-native",
+        "label": "Cloud-Native Computing"
       }
     ],
     "relatedTo": [
@@ -160,6 +203,14 @@
       {
         "id": "urn:ngm:class:twelve-factor-app",
         "label": "Twelve-Factor App"
+      },
+      {
+        "id": "urn:ngm:class:system-architecture",
+        "label": "System Architecture"
+      },
+      {
+        "id": "urn:ngm:class:circuit-breaker-pattern",
+        "label": "Circuit Breaker Pattern"
       }
     ]
   },
@@ -203,16 +254,12 @@
   "inheritedRelations": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:feature-store",
         "label": "Feature Store"
-      },
-      {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
       },
       {
         "id": "urn:ngm:class:model-registry",
@@ -233,6 +280,10 @@
       {
         "id": "urn:ngm:class:mlops",
         "label": "MLOps"
+      },
+      {
+        "id": "urn:ngm:class:model-serving",
+        "label": "Model Serving"
       }
     ],
     "requires": [
@@ -299,8 +350,8 @@
         "label": "Cloud Computing"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       }
     ],
     "dependsOn": [
@@ -325,10 +376,6 @@
       {
         "id": "urn:ngm:class:design-pattern",
         "label": "Design Pattern"
-      },
-      {
-        "id": "urn:ngm:class:event-driven-architecture",
-        "label": "Event Driven Architecture"
       },
       {
         "id": "urn:ngm:class:containerisation",
@@ -403,6 +450,10 @@
       {
         "id": "urn:ngm:class:serverless-architecture",
         "label": "Serverless Computing"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -457,8 +508,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -502,19 +553,48 @@
       }
     ]
   },
-  "wikilinks": [],
+  "wikilinks": [
+    {
+      "slug": "scalable-applications",
+      "label": "Scalable Applications"
+    },
+    {
+      "slug": "metaverse",
+      "label": "metaverse"
+    },
+    {
+      "slug": "system-architecture",
+      "label": "System Architecture"
+    }
+  ],
   "backlinks": [
+    {
+      "slug": "ai-system-component",
+      "label": "AI System Component"
+    },
     {
       "slug": "api-gateway",
       "label": "API Gateway"
     },
     {
-      "slug": "api-gateway",
-      "label": "API Gateway"
+      "slug": "adapter-slot",
+      "label": "Adapter Slot"
     },
     {
       "slug": "agent-communication-protocol",
       "label": "Agent Communication Protocol"
+    },
+    {
+      "slug": "agent-execution-sandboxes",
+      "label": "Agent Execution Sandboxes"
+    },
+    {
+      "slug": "agent-to-agent-protocol",
+      "label": "Agent-to-Agent Protocol"
+    },
+    {
+      "slug": "agent2-agent-protocol",
+      "label": "Agent2Agent Protocol"
     },
     {
       "slug": "blockchain-as-a-service",
@@ -537,20 +617,36 @@
       "label": "Data Layer"
     },
     {
-      "slug": "database-systems",
-      "label": "Database Systems"
+      "slug": "database",
+      "label": "Database"
     },
     {
       "slug": "distributed-computing",
       "label": "Distributed Computing"
     },
     {
+      "slug": "external-ai-harness",
+      "label": "External AI Harness"
+    },
+    {
+      "slug": "llm-application-framework",
+      "label": "LLM Application Framework"
+    },
+    {
       "slug": "load-balancer",
       "label": "Load Balancer"
     },
     {
+      "slug": "multi-agent-orchestration-frameworks",
+      "label": "Multi-Agent Orchestration Frameworks"
+    },
+    {
       "slug": "rest",
       "label": "REST"
+    },
+    {
+      "slug": "service-layer",
+      "label": "Service Layer"
     },
     {
       "slug": "software-architecture",

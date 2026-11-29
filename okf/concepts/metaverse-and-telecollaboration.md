@@ -4,7 +4,7 @@ type: Class
 title: Metaverse and Telecollaboration
 resource: urn:ngm:class:metaverse-and-telecollaboration
 domain: spatial-computing
-description: "The convergence of persistent, shared virtual environments with real-time remote collaboration technologies, enabling geographically distributed participants to interact through embodied avatars, spatial audio, and shared 3D workspaces. Metaverse telecollaboration combines immersive XR hardware, low-latency networking, avatar systems, and spatial computing to replicate the social and spatial cues "
+description: Metaverse telecollaboration is the use of persistent, shared three-dimensional virtual or mixed-reality spaces for geographically distributed people to work, meet and learn together as embodied participants. It combines avatars, spatial audio, shared 3D content and real-time networking in an attempt to restore the gaze, posture and proximity cues that flat video conferencing loses. As of late 2026
 maturity: emerging
 quality: 0.72
 is-a:
@@ -21,7 +21,7 @@ requires:
 enables:
   - urn:ngm:class:co-presence
   - urn:ngm:class:remote-collaboration
-  - urn:ngm:class:distributed-teamwork
+  - urn:ngm:class:distributed-teams
 dependsOn:
   - urn:ngm:class:spatial-computing
   - urn:ngm:class:identity-and-avatar-representation
@@ -43,9 +43,9 @@ relatedTo:
   - urn:ngm:class:immersive-communication
   - urn:ngm:class:digital-twin
   - urn:ngm:class:open-metaverse
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:00:00Z"}
 ---
 
 # Metaverse and Telecollaboration
 
-The convergence of persistent, shared virtual environments with real-time remote collaboration technologies, enabling geographically distributed participants to interact through embodied avatars, spatial audio, and shared 3D workspaces. Metaverse telecollaboration combines immersive XR hardware, low-latency networking, avatar systems, and spatial computing to replicate the social and spatial cues of co-presence across distances.
+Metaverse telecollaboration is the use of persistent, shared three-dimensional virtual or mixed-reality spaces for geographically distributed people to work, meet and learn together as embodied participants. It combines avatars, spatial audio, shared 3D content and real-time networking in an attempt to restore the gaze, posture and proximity cues that flat video conferencing loses. As of late 2026 it is a niche, enterprise-led practice, after major vendors withdrew their general-purpose virtual meeting products.

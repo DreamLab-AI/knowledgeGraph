@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "ERC-20 is the Ethereum Request for Comments token standard that defines a mandatory six-function interface \u2014 totalSupply, balanceOf, transfer, transferFrom, approve, and allowance \u2014 plus optional name, symbol, and decimals metadata, enabling any conformant fungible token to interoperate seamlessly with wallets, decentralised exchanges, and smart-contract protocols without bespoke integration. Proposed by Fabian Vogelsteller and Vitalik Buterin in November 2015 and formalised as Ethereum Improvement Proposal 20 (EIP-20), it became the foundational primitive of the DeFi ecosystem and the predominant format for utility tokens, governance tokens, stablecoins, and wrapped assets. The standard defines a delegated-transfer pattern via approve and transferFrom that allows smart contracts to spend tokens on a holder's behalf, and it underpins the liquidity infrastructure of all major decentralised exchanges, lending protocols, and yield-aggregators on EVM-compatible networks.",
+  "definition": "ERC-20 is the Ethereum token standard that specifies a common interface for fungible tokens implemented as smart contracts. It defines how balances are queried, how tokens are transferred directly, and how a holder can authorise another address to spend a set allowance on their behalf. Proposed in November 2015 by Fabian Vogelsteller and Vitalik Buterin and now Final as EIP-20, it lets wallets, exchanges and other contracts handle any conforming token without bespoke integration.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:token-standard",
@@ -60,6 +60,18 @@
       {
         "id": "urn:ngm:class:smart-contract",
         "label": "Smart Contract"
+      },
+      {
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
+      },
+      {
+        "id": "urn:ngm:class:token-standard",
+        "label": "Token Standard"
+      },
+      {
+        "id": "urn:ngm:class:ethereum",
+        "label": "Ethereum"
       }
     ],
     "enables": [
@@ -92,8 +104,8 @@
         "label": "Asset Tokenisation"
       },
       {
-        "id": "urn:ngm:class:decentralized-exchange-dex",
-        "label": "Decentralized Exchange (DEX)"
+        "id": "urn:ngm:class:decentralised-exchange",
+        "label": "Decentralised Exchange"
       },
       {
         "id": "urn:ngm:class:token-composability",
@@ -102,6 +114,14 @@
       {
         "id": "urn:ngm:class:initial-coin-offering",
         "label": "Initial Coin Offering"
+      },
+      {
+        "id": "urn:ngm:class:transaction",
+        "label": "Transaction"
+      },
+      {
+        "id": "urn:ngm:class:wallet",
+        "label": "Wallet"
       }
     ],
     "dependsOn": [],
@@ -145,18 +165,14 @@
         "label": "SPL Token"
       },
       {
-        "id": "urn:ngm:class:erc-721",
-        "label": "ERC-721"
+        "id": "urn:ngm:class:nft",
+        "label": "NFT"
       }
     ],
     "bridgesTo": [
       {
         "id": "urn:ngm:class:on-chain-governance",
         "label": "On-chain Governance"
-      },
-      {
-        "id": "urn:ngm:class:tokenization",
-        "label": "Tokenisation"
       },
       {
         "id": "urn:ngm:class:tokenization",
@@ -181,10 +197,6 @@
         "label": "EVM-Compatible Network"
       },
       {
-        "id": "urn:ngm:class:ethereum",
-        "label": "Ethereum"
-      },
-      {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
       },
@@ -195,6 +207,14 @@
       {
         "id": "urn:ngm:class:evm-compatible-blockchain",
         "label": "EVM-Compatible Blockchain"
+      },
+      {
+        "id": "urn:ngm:class:gas",
+        "label": "Gas"
+      },
+      {
+        "id": "urn:ngm:class:tokenomics",
+        "label": "Tokenomics"
       }
     ],
     "supports": [
@@ -224,20 +244,12 @@
         "label": "Wrapped Token"
       },
       {
-        "id": "urn:ngm:class:erc-2612-permit",
-        "label": "ERC-2612"
-      },
-      {
         "id": "urn:ngm:class:token-approval",
         "label": "Token Approval"
       },
       {
-        "id": "urn:ngm:class:erc-20",
-        "label": "ERC-20"
-      },
-      {
-        "id": "urn:ngm:class:erc1400-standard",
-        "label": "ERC1400 Standard"
+        "id": "urn:ngm:class:erc-1400",
+        "label": "ERC-1400"
       },
       {
         "id": "urn:ngm:class:governance-token",
@@ -254,6 +266,30 @@
       {
         "id": "urn:ngm:class:stablecoin",
         "label": "Stablecoin"
+      },
+      {
+        "id": "urn:ngm:class:fungible-token",
+        "label": "Fungible Token"
+      },
+      {
+        "id": "urn:ngm:class:stablecoin",
+        "label": "Stablecoin"
+      },
+      {
+        "id": "urn:ngm:class:security-token",
+        "label": "Security Token"
+      },
+      {
+        "id": "urn:ngm:class:payment-token",
+        "label": "Payment Token"
+      },
+      {
+        "id": "urn:ngm:class:liquidity-pool",
+        "label": "Liquidity Pool"
+      },
+      {
+        "id": "urn:ngm:class:technical-standard",
+        "label": "Technical Standard"
       }
     ]
   },
@@ -389,8 +425,8 @@
         "label": "Token Issuer Agent"
       },
       {
-        "id": "urn:ngm:class:cryptographic-hash-function",
-        "label": "Cryptographic Hash Function"
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
       }
     ],
     "enables": [
@@ -467,16 +503,16 @@
         "label": "Fungibility"
       },
       {
+        "id": "urn:ngm:class:aml-kyc-compliance",
+        "label": "AML KYC Compliance"
+      },
+      {
         "id": "urn:ngm:class:financial-instruments",
         "label": "Regulated Financial Instrument"
       },
       {
         "id": "urn:ngm:class:investor-accreditation-verification",
         "label": "Investor Accreditation Verification"
-      },
-      {
-        "id": "urn:ngm:class:kyc-aml-compliance",
-        "label": "KYC/AML Compliance"
       },
       {
         "id": "urn:ngm:class:securities-regulation",
@@ -539,28 +575,28 @@
         "label": "Digital Asset Standard"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:ai-energy-optimisation",
         "label": "AI Energy Optimisation"
       },
       {
+        "id": "urn:ngm:class:digital-identity",
+        "label": "Digital Identity"
+      },
+      {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:telecollaboration",
-        "label": "Telecollaboration"
+        "id": "urn:ngm:class:federated-learning",
+        "label": "Federated Learning"
       },
       {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
-      },
-      {
-        "id": "urn:ngm:class:decentralised-finance",
-        "label": "Decentralised Finance"
+        "id": "urn:ngm:class:supply-chain-management",
+        "label": "Supply Chain Management"
       }
     ],
     "uses": [
@@ -724,7 +760,7 @@
       "label": "Balance Tracking"
     },
     {
-      "slug": "evm",
+      "slug": "ethereum-virtual-machine",
       "label": "EVM"
     },
     {
@@ -742,6 +778,14 @@
     {
       "slug": "smart-contract",
       "label": "Smart Contract"
+    },
+    {
+      "slug": "fungible-token",
+      "label": "Fungible Token"
+    },
+    {
+      "slug": "technical-standard",
+      "label": "Technical Standard"
     }
   ],
   "backlinks": [
@@ -766,8 +810,8 @@
       "label": "Interoperability"
     },
     {
-      "slug": "layer2",
-      "label": "Layer2"
+      "slug": "layer-2",
+      "label": "Layer 2"
     },
     {
       "slug": "rgb-and-client-side-validation",
@@ -794,5 +838,87 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://eips.ethereum.org/EIPS/eip-20"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://ethereum.org/content/developers/docs/standards/tokens/erc-20/index.md"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://eips.ethereum.org/EIPS/eip-777"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://eips.ethereum.org/EIPS/eip-6093"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://eips.ethereum.org/EIPS/eip-2612"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://eips.ethereum.org/EIPS/eip-4626"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://ethereum.org/developers/docs/standards/tokens/erc-4626/"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://eips.ethereum.org/EIPS/eip-3643"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://docs.openzeppelin.com/contracts/5.x/changelog"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://docs.openzeppelin.com/contracts/5.x/api/token/erc20"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://developers.uniswap.org/docs/protocols/permit2/overview"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://ethereum.org/roadmap/pectra/7702/"
+    },
+    {
+      "id": "13",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/legal-content/en/LSU/?uri=CELEX:32023R1114"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.occ.treas.gov/news-issuances/news-releases/2026/nr-occ-2026-92.html"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-92a.pdf"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.fincen.gov/system/files/2026-04/PPSI-AMLCFT-NPRM.pdf"
+    }
+  ]
 }

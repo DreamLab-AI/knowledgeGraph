@@ -18,7 +18,7 @@ requires:
   - urn:ngm:class:real-time-rendering
 enables:
   - urn:ngm:class:virtual-production
-  - urn:ngm:class:virtual-production-pipeline
+  - urn:ngm:class:virtual-production-workflow
 bridgesTo:
   - urn:ngm:class:production-facility
 uses:

@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Energy and Power, within the Infrastructure domain, denotes the integrated sociotechnical system governing the generation, transmission, distribution, storage, and consumption of electrical energy in contexts directly relevant to AI Data Centres, Bitcoin Mining operations, and the bro...",
+  "definition": "Energy and Power is the electricity supply chain that determines whether large digital loads, chiefly AI data centres and cryptocurrency mining, can be served: generation, transmission and distribution, storage, grid connection, power contracts and the regulation and carbon accounting around them. In the 2020s it has become the binding constraint on computing growth, because demand arrives in months while grid connections and generating plant take years.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:infra-computing-and-cloud",
@@ -94,10 +94,6 @@
       {
         "id": "urn:ngm:class:carbon-intensity",
         "label": "Carbon Intensity"
-      },
-      {
-        "id": "urn:ngm:class:liquid-cooling",
-        "label": "Water Cooling"
       }
     ],
     "requires": [
@@ -152,8 +148,8 @@
         "label": "Digital Economy"
       },
       {
-        "id": "urn:ngm:class:ai-data-centres",
-        "label": "AI Data Centres"
+        "id": "urn:ngm:class:ai-data-centers",
+        "label": "AI Data Centers"
       },
       {
         "id": "urn:ngm:class:hyperscaler-operations",
@@ -162,6 +158,10 @@
       {
         "id": "urn:ngm:class:electrification",
         "label": "Electrification"
+      },
+      {
+        "id": "urn:ngm:class:ai-training-infrastructure",
+        "label": "AI Training Infrastructure"
       }
     ],
     "dependsOn": [
@@ -208,8 +208,8 @@
         "label": "Renewable Energy Certificates"
       },
       {
-        "id": "urn:ngm:class:power-purchase-agreements",
-        "label": "Power Purchase Agreements"
+        "id": "urn:ngm:class:power-purchase-agreement",
+        "label": "Power Purchase Agreement"
       },
       {
         "id": "urn:ngm:class:capacity-markets",
@@ -230,8 +230,8 @@
         "label": "Bitcoin Environmental Issues"
       },
       {
-        "id": "urn:ngm:class:ai-risks",
-        "label": "AI Risks"
+        "id": "urn:ngm:class:ai-risk",
+        "label": "AI Risk"
       },
       {
         "id": "urn:ngm:class:carbon-credit-tracking",
@@ -297,6 +297,10 @@
       {
         "id": "urn:ngm:class:instruction-following-conversational-ai-system",
         "label": "Instruction-Following Conversational AI System"
+      },
+      {
+        "id": "urn:ngm:class:renewable-energy-integration",
+        "label": "Renewable Energy Integration"
       }
     ],
     "standardizedBy": [
@@ -438,8 +442,8 @@
         "label": "GPU Compute"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:quantum-computing",
@@ -486,12 +490,12 @@
         "label": "API Gateway"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:platform-engineering",
@@ -602,8 +606,8 @@
         "label": "Federated Learning"
       },
       {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       },
       {
         "id": "urn:ngm:class:blockchain",
@@ -628,6 +632,10 @@
         "label": "Static Analysis"
       },
       {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      },
+      {
         "id": "urn:ngm:class:formal-methods",
         "label": "Formal Methods"
       },
@@ -638,10 +646,6 @@
       {
         "id": "urn:ngm:class:kubernetes",
         "label": "Kubernetes"
-      },
-      {
-        "id": "urn:ngm:class:serverless-architecture",
-        "label": "Serverless Computing"
       }
     ],
     "supports": [
@@ -692,8 +696,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       },
       {
         "id": "urn:ngm:class:ghg-protocol",
@@ -1043,5 +1047,127 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.iea.org/reports/energy-and-ai/executive-summary"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.iea.org/news/data-centre-electricity-use-surged-in-2025-even-with-tightening-bottlenecks-driving-a-scramble-for-solutions"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://sustainability.google/files/google-2026-environmental-report/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://blog.google/company-news/outreach-and-initiatives/sustainability/environmental-report-2025/"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.neso.energy/industry-information/connections-reform/connections-reform-results"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://connections.nationalgrid.co.uk/connections-reform/understanding-connections-reform"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.ofgem.gov.uk/sites/default/files/2026-04/Open_letter_from_DESNZ_and_Ofgem_on_connections_reform_delivery.pdf"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.cru.ie/about-us/news/the-cru-publishes-its-decision-on-new-electricity-connection-policy-for-data-centres/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.ferc.gov/news-events/news/ferc-directs-nations-largest-grid-operator-create-new-rules-embrace-innovation-and"
+    },
+    {
+      "id": "10",
+      "rel": "standard",
+      "resource": "https://ghgprotocol.org/sites/default/files/2026-07/S2-ExecutiveSummary-PublicConsultation%20ummaryofFeedback-2026.07.29.pdf"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://ghgprotocol.org/sites/default/files/2026-10/S2-Market-Based-Method-Update-20261006.pdf"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.sec.gov/Archives/edgar/data/1622536/000162828025030559/a20250611pressreleasebusin.htm"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.constellationenergy.com/news/2025/09/one-year-later-crane-clean-energy-center-still-in-the-spotlight-and-ahead-of-schedule.html"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.nrc.gov/sites/default/files/cdn/doc-collection-news/2026/26-061.pdf"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.nrc.gov/docs/ML2518/ML25189A246.pdf"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://stage.energy.gov/ne/articles/one-year-after-executive-orders-us-nuclear-energy-renaissance-full-swing"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/guidance/new-nuclear-power-stations-assessing-reactor-designs"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.onr.org.uk/news/all-news/2025/11/onr-comment-on-smr-siting-announcement"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.iea.org/commentaries/battery-storage-is-scaling-up-and-taking-on-a-larger-system-role"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.iea.org/news/global-energy-demand-growth-was-met-by-diverse-range-of-sources-in-2025-led-by-solar-and-then-gas"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/publications/clean-power-2030-action-plan/clean-power-2030-action-plan-a-new-era-of-clean-electricity-main-report"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/collections/ai-growth-zones"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/publications/ai-opportunities-action-plan-one-year-on/ai-opportunities-action-plan-one-year-on"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/publications/uk-compute-roadmap/uk-compute-roadmap"
+    }
+  ]
 }

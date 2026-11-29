@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A research and funding node documenting monetary theory, digital currency mechanisms, and value-exchange models relevant to digital society contexts. It examines base money, fiduciary media, cryptocurrency properties, and the interplay between decentralised and state-backed monetary systems in virtual and metaverse economies.",
+  "definition": "Digital society monetary theory is the study of what money is and how it is created, and of how bank money, stablecoins, central bank digital currencies and bitcoin might carry value inside online and virtual economies. It compares commodity and credit accounts of money, the layered structure of base money and fiduciary media, and the cross-border payment infrastructure that connects them. It also sets out the regulation that now shapes each form of digital money.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:software-engineering",
@@ -122,8 +122,8 @@
         "label": "DevOps"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:programming-language",
@@ -182,12 +182,12 @@
         "label": "API Gateway"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:platform-engineering",
@@ -278,6 +278,10 @@
       {
         "id": "urn:ngm:class:type-theory",
         "label": "Type Theory"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -320,8 +324,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -370,5 +374,132 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://www.bankofengland.co.uk/knowledgebank/what-is-money"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://www.bankofengland.co.uk/quarterly-bulletin/2014/q1/money-creation-in-the-modern-economy"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.swift.com/about-us/history"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://www.swift.com/standards/iso-20022/iso-20022-faqs/implementation"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.federalreserve.gov/paymentsystems/fednow_about.htm"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.federalreserve.gov/apps/proposals/comments/FR-2026-0011-01-C21"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://defillama.com/stablecoins"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-50.html"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.occ.gov/news-issuances/federal-register/2026/91fr10202.pdf"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.esma.europa.eu/sites/default/files/2026-04/ESMA75-113276571-1679_Statement_on_the_end_of_transitional_periods_under_MiCA.pdf"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.bankofengland.co.uk/paper/2026/ps/sterling-denominated-systemic-stablecoins"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.bis.org/publ/arpdf/ar2022e3.pdf"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://committees.parliament.uk/publications/8443/documents/85604/default/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.bankofengland.co.uk/paper/2023/the-digital-pound-consultation-paper"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.bankofengland.co.uk/minutes/2026/january/cbdc-academic-advisory-group-january-2026"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://www.bis.org/about/bisih/topics/cbdc/rosalind.htm"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.govinfo.gov/content/pkg/DCPD-202500169/html/DCPD-202500169.htm"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.congress.gov/crs-product/IF11471"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.congress.gov/bill/119th-congress/house-bill/1919/text"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.europarl.europa.eu/legislative-train/theme-a-europe-fit-for-the-digital-age/file-digital-euro"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in260713~d928475792.it.html"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://www.piie.com/blogs/realtime-economics/2026/china-gives-state-backed-digital-cash-us-and-europe-should-take-note"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://www.tandfonline.com/doi/full/10.1080/13563467.2026.2737138"
+    },
+    {
+      "id": "24",
+      "rel": "standard",
+      "resource": "https://bitcoin.org/bitcoin.pdf"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://www.regulationasia.com/shanghai-court-says-bitcoin-is-protected-by-law-as-virtual-property/"
+    }
+  ]
 }

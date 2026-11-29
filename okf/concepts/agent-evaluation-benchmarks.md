@@ -3,8 +3,8 @@ okf_version: "0.2"
 type: Class
 title: Agent Evaluation Benchmarks
 resource: urn:ngm:class:agent-evaluation-benchmarks
-domain: ai
-description: Standardised benchmark suites and evaluation frameworks for measuring autonomous agent capabilities across software engineering, web navigation, reasoning, and general task completion — includes SWE-bench, WebArena, ARC-AGI-2, inspect_ai, AgentBench, and VitaBench.
+domain: artificial-intelligence
+description: Agent evaluation benchmarks are standardised task suites, environments and scoring rules for measuring how well an AI system pursues goals autonomously, by calling tools, acting in software environments and recovering from errors over many steps. They differ from static question-answering tests by grading the outcome of actions, such as passing tests or a changed application state. Prominent examp
 maturity: emerging
 quality: 0.9
 is-a:
@@ -20,9 +20,6 @@ hasPart:
   - urn:ngm:class:vita-bench
   - urn:ngm:class:metr-hcast
   - urn:ngm:class:inspect-ai
-  - urn:ngm:class:webarena
-  - urn:ngm:class:agentbench
-  - urn:ngm:class:vitabench
   - urn:ngm:class:tau-bench
   - urn:ngm:class:terminal-bench
   - urn:ngm:class:arc-agi
@@ -76,15 +73,14 @@ standardizedBy:
   - urn:ngm:class:metr-hcast
   - urn:ngm:class:ai-safety-institute
 relatedTo:
-  - urn:ngm:class:evaluation-harness
   - urn:ngm:class:agent-development-sdks
   - urn:ngm:class:multi-agent-orchestration-frameworks
-  - urn:ngm:class:ai-agent-system
+  - urn:ngm:class:ai-agent
   - urn:ngm:class:autonomous-agent
   - urn:ngm:class:agent-frameworks
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Agent Evaluation Benchmarks
 
-Standardised benchmark suites and evaluation frameworks for measuring autonomous agent capabilities across software engineering, web navigation, reasoning, and general task completion — includes SWE-bench, WebArena, ARC-AGI-2, inspect_ai, AgentBench, and VitaBench.
+Agent evaluation benchmarks are standardised task suites, environments and scoring rules for measuring how well an AI system pursues goals autonomously, by calling tools, acting in software environments and recovering from errors over many steps. They differ from static question-answering tests by grading the outcome of actions, such as passing tests or a changed application state. Prominent examples cover software engineering, web and desktop use, general assistance, customer service and long-horizon autonomy.

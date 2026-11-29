@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Decentralised Autonomous Organisation operating through transparent code-based rules and distributed governance rather than hierarchical management, enabling community coordination at scale via smart contracts, token-based voting, and on-chain treasury management.",
+  "definition": "A decentralised autonomous organisation (DAO) is a member-governed collective whose rules, voting and treasury are enforced at least in part by code on a blockchain rather than by a managerial hierarchy. Participants, usually holders of a governance token, propose and vote on changes, and approved decisions can execute automatically through smart contracts. In practice most DAOs combine on-chain mechanisms with off-chain discussion, human contributors and, increasingly, a legal wrapper.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:bc-governance-and-regulation",
@@ -36,10 +36,6 @@
         "label": "Voting Mechanism"
       },
       {
-        "id": "urn:ngm:class:governance",
-        "label": "Governance Module"
-      },
-      {
         "id": "urn:ngm:class:treasury-contract",
         "label": "Treasury Contract"
       },
@@ -56,8 +52,8 @@
         "label": "Proposal System"
       },
       {
-        "id": "urn:ngm:class:multisig-wallet",
-        "label": "Multisig Wallet"
+        "id": "urn:ngm:class:multi-signature-wallet",
+        "label": "Multi-Signature Wallet"
       },
       {
         "id": "urn:ngm:class:governance-proposal",
@@ -82,8 +78,8 @@
         "label": "Cryptographic Key Management"
       },
       {
-        "id": "urn:ngm:class:smart-contracts",
-        "label": "Smart Contracts"
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       },
       {
         "id": "urn:ngm:class:governance-token",
@@ -180,8 +176,8 @@
         "label": "Distributed Collaboration"
       },
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:metaverse-governance-and-safeguarding",
@@ -198,8 +194,8 @@
         "label": "Governance Token"
       },
       {
-        "id": "urn:ngm:class:multisig-wallet",
-        "label": "Multisig Wallet"
+        "id": "urn:ngm:class:multi-signature-wallet",
+        "label": "Multi-Signature Wallet"
       },
       {
         "id": "urn:ngm:class:quadratic-voting",
@@ -247,8 +243,8 @@
         "label": "Web3"
       },
       {
-        "id": "urn:ngm:class:token-economics",
-        "label": "Token Economics"
+        "id": "urn:ngm:class:tokenomics",
+        "label": "Tokenomics"
       },
       {
         "id": "urn:ngm:class:defi-protocol",
@@ -308,8 +304,24 @@
     ],
     "requires": [
       {
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
+      },
+      {
         "id": "urn:ngm:class:cryptographic-hash-function",
         "label": "Cryptographic Hash Function"
+      },
+      {
+        "id": "urn:ngm:class:immutability",
+        "label": "Immutability"
+      },
+      {
+        "id": "urn:ngm:class:network-node",
+        "label": "Network Node"
+      },
+      {
+        "id": "urn:ngm:class:node",
+        "label": "Node"
       },
       {
         "id": "urn:ngm:class:peer-to-peer-network",
@@ -317,6 +329,10 @@
       }
     ],
     "enables": [
+      {
+        "id": "urn:ngm:class:blockchain-provenance",
+        "label": "Blockchain Provenance"
+      },
       {
         "id": "urn:ngm:class:cryptocurrency",
         "label": "Cryptocurrency"
@@ -330,12 +346,30 @@
         "label": "Digital Asset"
       },
       {
+        "id": "urn:ngm:class:nft",
+        "label": "NFT"
+      },
+      {
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
+      },
+      {
         "id": "urn:ngm:class:supply-chain-transparency",
         "label": "Supply Chain Transparency"
       },
       {
-        "id": "urn:ngm:class:token-economics",
-        "label": "Token Economics"
+        "id": "urn:ngm:class:tokenization",
+        "label": "Tokenisation"
+      }
+    ],
+    "contrastsWith": [
+      {
+        "id": "urn:ngm:class:centralised-database",
+        "label": "Centralised Database"
+      },
+      {
+        "id": "urn:ngm:class:traditional-financial-system",
+        "label": "Traditional Financial System"
       }
     ],
     "bridgesTo": [
@@ -344,12 +378,52 @@
         "label": "AI Energy Optimisation"
       },
       {
+        "id": "urn:ngm:class:digital-identity",
+        "label": "Digital Identity"
+      },
+      {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
       },
       {
+        "id": "urn:ngm:class:federated-learning",
+        "label": "Federated Learning"
+      },
+      {
+        "id": "urn:ngm:class:supply-chain-management",
+        "label": "Supply Chain Management"
+      },
+      {
         "id": "urn:ngm:class:telecollaboration",
         "label": "Telecollaboration"
+      }
+    ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:cryptographic-hash",
+        "label": "Cryptographic Hash"
+      },
+      {
+        "id": "urn:ngm:class:digital-signature",
+        "label": "Digital Signature"
+      },
+      {
+        "id": "urn:ngm:class:merkle-tree",
+        "label": "Merkle Tree"
+      },
+      {
+        "id": "urn:ngm:class:peer-to-peer-network",
+        "label": "Peer-to-Peer Network"
+      },
+      {
+        "id": "urn:ngm:class:public-key-cryptography",
+        "label": "Public Key Cryptography"
+      }
+    ],
+    "standardizedBy": [
+      {
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
       }
     ],
     "relatedTo": [
@@ -364,6 +438,26 @@
       {
         "id": "urn:ngm:class:regulatory-technology",
         "label": "Regulatory Technology"
+      },
+      {
+        "id": "urn:ngm:class:bitcoin",
+        "label": "Bitcoin"
+      },
+      {
+        "id": "urn:ngm:class:blockchain-interoperability",
+        "label": "Blockchain Interoperability"
+      },
+      {
+        "id": "urn:ngm:class:cryptocurrency",
+        "label": "Cryptocurrency"
+      },
+      {
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
+      },
+      {
+        "id": "urn:ngm:class:ethereum",
+        "label": "Ethereum"
       }
     ]
   },
@@ -397,8 +491,8 @@
       "label": "Distributed Governance"
     },
     {
-      "slug": "ai-agent-system",
-      "label": "AI Agent System"
+      "slug": "ai-agent",
+      "label": "AI Agent"
     },
     {
       "slug": "blockchain",
@@ -419,10 +513,6 @@
     {
       "slug": "consensus-voting",
       "label": "Consensus Voting"
-    },
-    {
-      "slug": "daos",
-      "label": "DAOs"
     },
     {
       "slug": "distributed-consensus",
@@ -467,10 +557,6 @@
       "label": "Decentralised Governance"
     },
     {
-      "slug": "decentralised-governance",
-      "label": "Decentralised Governance"
-    },
-    {
       "slug": "etsi-domain-virtual-society",
       "label": "ETSI_Domain_Virtual_Society"
     },
@@ -481,10 +567,6 @@
     {
       "slug": "gnosis-safe",
       "label": "Gnosis Safe"
-    },
-    {
-      "slug": "governance-token",
-      "label": "Governance Token"
     },
     {
       "slug": "governance-token",
@@ -507,6 +589,10 @@
       "label": "KlimaDAO"
     },
     {
+      "slug": "liability",
+      "label": "Liability"
+    },
+    {
       "slug": "lido-dao",
       "label": "Lido DAO"
     },
@@ -523,12 +609,8 @@
       "label": "On Chain Voting"
     },
     {
-      "slug": "on-chain-voting",
-      "label": "On Chain Voting"
-    },
-    {
-      "slug": "on-chain-voting",
-      "label": "On Chain Voting"
+      "slug": "permissionless-blockchain",
+      "label": "Permissionless Blockchain"
     },
     {
       "slug": "proposal-system",
@@ -559,10 +641,6 @@
       "label": "Stakeholder Coordination"
     },
     {
-      "slug": "tele-252-dao-governance-telecollaboration",
-      "label": "TELE-252-dao-governance-telecollaboration"
-    },
-    {
       "slug": "tally",
       "label": "Tally"
     },
@@ -585,14 +663,6 @@
     {
       "slug": "tokenomics-governance",
       "label": "Tokenomics Governance"
-    },
-    {
-      "slug": "tokenomics-governance",
-      "label": "Tokenomics Governance"
-    },
-    {
-      "slug": "treasury-management",
-      "label": "Treasury Management"
     },
     {
       "slug": "treasury-management",
@@ -619,5 +689,117 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2211.15993v3"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://blog.ethereum.org/2016/06/17/critical-update-re-dao-vulnerability"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://onchainattack.org/document/examples/2016-06-the-dao/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.sec.gov/litigation/investreport/34-81207.pdf"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://docs.bisq.network/dao-technical-overview"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://blockworks.com/news/maker-rebrands-as-sky-dai-will-be-changed-to-usds"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://gov.uniswap.org/t/executed-unification-proposal/25881/1.md"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.theblock.co/news/ecosystems/2025-12-25-uniswap-passes-unification-proposal-383742"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.cftc.gov/media/8741/enfookidaojudgment060923/download"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.fenwick.com/insights/publications/the-legal-landscape-for-daos-key-lessons-from-lido-dao-and-ooki-dao"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://astraea.law/insights/dao-liability-after-lido-legal-wrapper-guide"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://wiki.private.law/en/wyoming-dao-llc"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://trustswap.com/strategy/dao-legal-structure-wrapping-governance-in-a-foundation"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://uncitral.un.org/sites/default/files/2026-06/1267.pdf"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://crokefairchild.com/2026/06/daos-as-legal-persons/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://lawcom.gov.uk/project/decentralised-autonomous-organisations-daos/"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.twobirds.com/en/insights/2024/uk/wrapping-the-dao-decentralised-autonomous-organisations-under-english-law"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://veridise.com/blog/audit-insights/flash_loan_governance_vulnerability_beanstalk_182m/"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/pdf/10.1145/3589335.3651481"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.aeaweb.org/conference/2026/program/paper/D55S6dSe"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2305.17655v4"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2604.25959"
+    }
+  ]
 }

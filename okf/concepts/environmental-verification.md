@@ -14,7 +14,7 @@ dependsOn:
   - urn:ngm:class:verification-standard
 uses:
   - urn:ngm:class:optical-tracking
-  - urn:ngm:class:slam
+  - urn:ngm:class:simultaneous-localisation-and-mapping
 supports:
   - urn:ngm:class:xr-runtime-environment
   - urn:ngm:class:spatial-computing

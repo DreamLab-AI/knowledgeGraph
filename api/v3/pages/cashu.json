@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Cashu is a free and open-source Chaumian ecash protocol designed for Bitcoin and the Lightning Network, first released in October 2022 by the pseudonymous developer Calle (alias @calle), a PhD physicist and Bitcoin developer.",
+  "definition": "Cashu is an open-source protocol for Chaumian [[ecash]] on [[Bitcoin]]. Independent operators run mints that accept payment, usually over the [[Lightning Network]], and issue bearer tokens denominated in satoshis. The mint signs them with blind signatures, so it cannot later link a token to the person who obtained it. Cashu is defined by a series of numbered specifications called NUTs. Any compliant wallet can use any compliant mint, and holders carry the custodial risk of the mint they choose.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:bc-token-and-asset",
@@ -26,8 +26,8 @@
       "label": "Bitcoin Layer 2"
     },
     {
-      "id": "urn:ngm:class:chaumianecash",
-      "label": "ChaumianEcash"
+      "id": "urn:ngm:class:chaumian-ecash",
+      "label": "Chaumian Ecash"
     },
     {
       "id": "urn:ngm:class:bitcoinprivacytools",
@@ -36,10 +36,6 @@
     {
       "id": "urn:ngm:class:lightningapplications",
       "label": "LightningApplications"
-    },
-    {
-      "id": "urn:ngm:class:chaumian-ecash",
-      "label": "Chaumian Ecash"
     },
     {
       "id": "urn:ngm:class:bearer-instrument",
@@ -80,10 +76,6 @@
         "label": "Cashu NUT Specifications"
       },
       {
-        "id": "urn:ngm:class:ecash",
-        "label": "Ecash Token"
-      },
-      {
         "id": "urn:ngm:class:keyset",
         "label": "Keyset"
       },
@@ -118,12 +110,8 @@
         "label": "Lightning Network"
       },
       {
-        "id": "urn:ngm:class:blind-signatures",
-        "label": "Blind Signature Scheme"
-      },
-      {
-        "id": "urn:ngm:class:hash-functions",
-        "label": "Hash Functions"
+        "id": "urn:ngm:class:bitcoin",
+        "label": "Bitcoin"
       }
     ],
     "enables": [
@@ -132,8 +120,8 @@
         "label": "Financial Privacy"
       },
       {
-        "id": "urn:ngm:class:micropayments",
-        "label": "Micropayments"
+        "id": "urn:ngm:class:micropayment",
+        "label": "Micropayment"
       },
       {
         "id": "urn:ngm:class:anonymous-payments",
@@ -172,6 +160,10 @@
       {
         "id": "urn:ngm:class:opensats",
         "label": "OpenSats"
+      },
+      {
+        "id": "urn:ngm:class:open-source-development",
+        "label": "Open Source Development"
       }
     ],
     "implements": [
@@ -180,12 +172,8 @@
         "label": "Chaumian Blind Signature Scheme"
       },
       {
-        "id": "urn:ngm:class:cryptographic-proofs",
+        "id": "urn:ngm:class:cryptographic-proof",
         "label": "DLEQ Proofs"
-      },
-      {
-        "id": "urn:ngm:class:blind-signatures",
-        "label": "Chaumian Blind Signature Scheme"
       },
       {
         "id": "urn:ngm:class:bearer-token-model",
@@ -194,10 +182,6 @@
       {
         "id": "urn:ngm:class:nut-protocol-specifications",
         "label": "NUT Protocol Specifications"
-      },
-      {
-        "id": "urn:ngm:class:cryptographic-proofs",
-        "label": "DLEQ Proofs"
       },
       {
         "id": "urn:ngm:class:pay-to-pubkey-spending-conditions",
@@ -250,8 +234,8 @@
         "label": "BOLT12"
       },
       {
-        "id": "urn:ngm:class:web-sockets",
-        "label": "WebSockets"
+        "id": "urn:ngm:class:web-socket",
+        "label": "WebSocket"
       },
       {
         "id": "urn:ngm:class:lightning-invoices",
@@ -262,8 +246,8 @@
         "label": "NFC Payments"
       },
       {
-        "id": "urn:ngm:class:qr-codes",
-        "label": "QR Codes"
+        "id": "urn:ngm:class:qr-code",
+        "label": "QR Code"
       }
     ],
     "supports": [
@@ -349,8 +333,8 @@
         "label": "DeterministicSecrets"
       },
       {
-        "id": "urn:ngm:class:htlcs",
-        "label": "HTLCs"
+        "id": "urn:ngm:class:hash-time-locked-contract",
+        "label": "Hash Time-Locked Contract"
       },
       {
         "id": "urn:ngm:class:paytopublickey",
@@ -417,20 +401,12 @@
         "label": "Privacy"
       },
       {
-        "id": "urn:ngm:class:digital-cash",
-        "label": "Digital Cash"
+        "id": "urn:ngm:class:bearer-token",
+        "label": "Bearer Token"
       },
       {
-        "id": "urn:ngm:class:chaumian-ecash",
-        "label": "Chaumian Ecash"
-      },
-      {
-        "id": "urn:ngm:class:bearer-tokens",
-        "label": "Bearer Tokens"
-      },
-      {
-        "id": "urn:ngm:class:cryptographic-protocols",
-        "label": "Cryptographic Protocols"
+        "id": "urn:ngm:class:cryptographic-protocol",
+        "label": "Cryptographic Protocol"
       },
       {
         "id": "urn:ngm:class:financial-privacy",
@@ -578,6 +554,10 @@
     ],
     "requires": [
       {
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
+      },
+      {
         "id": "urn:ngm:class:cryptographic-hash-function",
         "label": "Cryptographic Hash Function"
       },
@@ -586,42 +566,46 @@
         "label": "Distributed Consensus"
       },
       {
+        "id": "urn:ngm:class:immutability",
+        "label": "Immutability"
+      },
+      {
+        "id": "urn:ngm:class:network-node",
+        "label": "Network Node"
+      },
+      {
+        "id": "urn:ngm:class:node",
+        "label": "Node"
+      },
+      {
         "id": "urn:ngm:class:peer-to-peer-network",
         "label": "Peer-to-Peer Network"
       },
       {
         "id": "urn:ngm:class:digital-signature",
         "label": "Digital Signature"
-      },
-      {
-        "id": "urn:ngm:class:encryption-scheme",
-        "label": "Encryption Scheme"
-      },
-      {
-        "id": "urn:ngm:class:public-key-infrastructure",
-        "label": "Public Key Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:random-number-generator",
-        "label": "Random Number Generator"
-      },
-      {
-        "id": "urn:ngm:class:key-management",
-        "label": "Key Management"
       }
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       },
       {
         "id": "urn:ngm:class:immutability",
         "label": "Immutability"
       },
       {
+        "id": "urn:ngm:class:blockchain-provenance",
+        "label": "Blockchain Provenance"
+      },
+      {
         "id": "urn:ngm:class:cryptocurrency",
         "label": "Cryptocurrency"
+      },
+      {
+        "id": "urn:ngm:class:decentralised-autonomous-organisation",
+        "label": "Decentralised Autonomous Organisation"
       },
       {
         "id": "urn:ngm:class:decentralised-finance",
@@ -632,16 +616,8 @@
         "label": "Digital Asset"
       },
       {
-        "id": "urn:ngm:class:supply-chain-transparency",
-        "label": "Supply Chain Transparency"
-      },
-      {
-        "id": "urn:ngm:class:token-economics",
-        "label": "Token Economics"
-      },
-      {
-        "id": "urn:ngm:class:blockchain-security",
-        "label": "Blockchain Security"
+        "id": "urn:ngm:class:nft",
+        "label": "NFT"
       }
     ],
     "dependsOn": [
@@ -680,12 +656,20 @@
     ],
     "implements": [
       {
+        "id": "urn:ngm:class:message-authentication-code",
+        "label": "Message Authentication Codes"
+      },
+      {
         "id": "urn:ngm:class:security-framework",
         "label": "Security Framework"
       },
       {
         "id": "urn:ngm:class:trust-model",
         "label": "Trust Model"
+      },
+      {
+        "id": "urn:ngm:class:zero-knowledge-proof",
+        "label": "Zero-Knowledge Proofs"
       },
       {
         "id": "urn:ngm:class:blockchain",
@@ -697,6 +681,18 @@
       }
     ],
     "contrastsWith": [
+      {
+        "id": "urn:ngm:class:centralised-database",
+        "label": "Centralised Database"
+      },
+      {
+        "id": "urn:ngm:class:traditional-financial-system",
+        "label": "Traditional Financial System"
+      },
+      {
+        "id": "urn:ngm:class:obfuscation",
+        "label": "Obfuscation"
+      },
       {
         "id": "urn:ngm:class:post-quantum-cryptography",
         "label": "Post-Quantum Cryptography"
@@ -716,52 +712,40 @@
       {
         "id": "urn:ngm:class:threat-actor",
         "label": "Threat Actor"
-      },
-      {
-        "id": "urn:ngm:class:anarchy",
-        "label": "Anarchy"
-      },
-      {
-        "id": "urn:ngm:class:self-organisation",
-        "label": "Self-Organisation"
-      },
-      {
-        "id": "urn:ngm:class:application-layer",
-        "label": "Application Layer"
       }
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:ai-energy-optimisation",
         "label": "AI Energy Optimisation"
       },
       {
+        "id": "urn:ngm:class:digital-identity",
+        "label": "Digital Identity"
+      },
+      {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
+      },
+      {
+        "id": "urn:ngm:class:federated-learning",
+        "label": "Federated Learning"
+      },
+      {
+        "id": "urn:ngm:class:supply-chain-management",
+        "label": "Supply Chain Management"
       },
       {
         "id": "urn:ngm:class:telecollaboration",
         "label": "Telecollaboration"
       },
       {
-        "id": "urn:ngm:class:multi-party-computation",
-        "label": "Multi-Party Computation"
-      },
-      {
-        "id": "urn:ngm:class:post-quantum-cryptography",
-        "label": "Post-Quantum-Cryptography"
-      },
-      {
-        "id": "urn:ngm:class:quantum-computing",
-        "label": "Quantum Computing"
-      },
-      {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
       }
     ],
     "uses": [
@@ -770,34 +754,46 @@
         "label": "Blockchain Transaction"
       },
       {
-        "id": "urn:ngm:class:ecdsa",
-        "label": "ECDSA"
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
       },
       {
-        "id": "urn:ngm:class:ed-dsa",
-        "label": "EdDSA"
+        "id": "urn:ngm:class:cryptographic-hash",
+        "label": "Cryptographic Hash"
       },
       {
-        "id": "urn:ngm:class:hmac",
-        "label": "HMAC"
+        "id": "urn:ngm:class:digital-signature",
+        "label": "Digital Signature"
       },
       {
-        "id": "urn:ngm:class:schnorr-signature",
-        "label": "Schnorr Signature"
+        "id": "urn:ngm:class:merkle-tree",
+        "label": "Merkle Tree"
       },
       {
-        "id": "urn:ngm:class:cryptographic-primitive",
-        "label": "Cryptographic Primitive"
+        "id": "urn:ngm:class:peer-to-peer-network",
+        "label": "Peer-to-Peer Network"
       },
       {
-        "id": "urn:ngm:class:digital-certificate",
-        "label": "Digital Certificate"
+        "id": "urn:ngm:class:public-key-cryptography",
+        "label": "Public Key Cryptography"
+      },
+      {
+        "id": "urn:ngm:class:asymmetric-encryption",
+        "label": "Asymmetric Key Cryptography"
       }
     ],
     "supports": [
       {
+        "id": "urn:ngm:class:data-integrity",
+        "label": "Data Integrity"
+      },
+      {
         "id": "urn:ngm:class:digital-asset",
         "label": "Digital Asset"
+      },
+      {
+        "id": "urn:ngm:class:network-security",
+        "label": "Network Security"
       },
       {
         "id": "urn:ngm:class:smart-contract",
@@ -818,17 +814,21 @@
       {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
-      },
-      {
-        "id": "urn:ngm:class:decentralised-application",
-        "label": "Decentralised Application"
-      },
-      {
-        "id": "urn:ngm:class:privacy-framework",
-        "label": "Privacy Framework"
       }
     ],
     "standardizedBy": [
+      {
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
+      },
+      {
+        "id": "urn:ngm:class:ietf",
+        "label": "IETF"
+      },
+      {
+        "id": "urn:ngm:class:nist",
+        "label": "NIST"
+      },
       {
         "id": "urn:ngm:class:nist-post-quantum-cryptography",
         "label": "NIST Post-Quantum Cryptography"
@@ -842,24 +842,12 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:nist",
-        "label": "NIST"
-      },
-      {
-        "id": "urn:ngm:class:ietf",
-        "label": "IETF"
-      },
-      {
         "id": "urn:ngm:class:iso-27001",
         "label": "ISO 27001"
       },
       {
         "id": "urn:ngm:class:nist-cybersecurity-framework",
         "label": "NIST Cybersecurity Framework"
-      },
-      {
-        "id": "urn:ngm:class:iso-iec-38500",
-        "label": "ISO-IEC 38500"
       }
     ],
     "partOf": [
@@ -906,8 +894,8 @@
         "label": "Blockchain Scalability"
       },
       {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
+        "id": "urn:ngm:class:bitcoin",
+        "label": "Bitcoin"
       }
     ]
   },
@@ -1433,7 +1421,7 @@
       "label": "vnprc"
     },
     {
-      "slug": "vpn",
+      "slug": "virtual-private-network",
       "label": "VPN"
     },
     {
@@ -1481,7 +1469,7 @@
       "label": "Elliptic Curve Cryptography"
     },
     {
-      "slug": "layer2",
+      "slug": "layer-2",
       "label": "Layer2"
     },
     {
@@ -1489,7 +1477,7 @@
       "label": "Lightning Network"
     },
     {
-      "slug": "micropayments",
+      "slug": "micropayment",
       "label": "Micropayments"
     },
     {
@@ -1539,20 +1527,20 @@
       "label": "Metaverse Ontology"
     },
     {
-      "slug": "micropayments",
-      "label": "Micropayments"
+      "slug": "micropayment",
+      "label": "Micropayment"
     },
     {
       "slug": "multi-sig-governance",
       "label": "Multi Sig Governance"
     },
     {
-      "slug": "stable-coins",
-      "label": "Stable Coins"
-    },
-    {
       "slug": "stablecoin-regulation",
       "label": "Stablecoin Regulation"
+    },
+    {
+      "slug": "stablecoin",
+      "label": "Stablecoin"
     },
     {
       "slug": "ecash",
@@ -1563,5 +1551,132 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "standard",
+      "resource": "https://cashubtc.github.io/nuts/00/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://chaum.com/wp-content/uploads/2022/01/Chaum-blind-signatures.pdf"
+    },
+    {
+      "id": "3",
+      "rel": "standard",
+      "resource": "https://cashubtc.github.io/nuts/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/DigiCash"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://en.wikipedia.org/wiki/David_Chaum"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://opensats.org/projects/cashu"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://opensats.org/blog/cashu-calle-receives-lts-grant"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://opensats.org/blog/8th-wave-of-bitcoin-grants"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://opensats.org/blog/21-grants-supporting-bitcoin-software-hardware-and-education"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.tftc.io/opensats-long-term-support-calle-william-casarin"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://cashubtc.github.io/nuts/02/"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://meridian2140.org/atlas/cashu"
+    },
+    {
+      "id": "13",
+      "rel": "standard",
+      "resource": "https://cashubtc.github.io/nuts/29/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://github.com/cashubtc/nutshell/releases"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://blog.cashu.space/q1-2026-highlights/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://blog.cashu.space/q3-2026-highlights/"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://blog.cashu.space/q2-2026-highlights/"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://blog.cashu.space/q4-2025-highlights/"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.spark.money/tools/bitcoin-cashu-vs-fedimint-comparison"
+    },
+    {
+      "id": "20",
+      "rel": "standard",
+      "resource": "https://nips.nostr.com/60"
+    },
+    {
+      "id": "21",
+      "rel": "standard",
+      "resource": "https://nips.nostr.com/61"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://github.com/nostr-protocol/nips/pull/1369"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://blog.cashu.space/"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://www.spark.money/research/fedimint-federated-ecash"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://www.bis.org/project/tourbillon"
+    }
+  ]
 }

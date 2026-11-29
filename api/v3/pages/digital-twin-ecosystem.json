@@ -57,10 +57,6 @@
       {
         "id": "urn:ngm:class:cross-platform-analytics",
         "label": "Cross-Platform Analytics"
-      },
-      {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Enterprise Digital Twins"
       }
     ],
     "dependsOn": [],
@@ -340,8 +336,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [

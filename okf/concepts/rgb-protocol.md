@@ -17,7 +17,7 @@ enables:
   - urn:ngm:class:asset-tokenisation
   - urn:ngm:class:smart-contract
   - urn:ngm:class:layer-2-scaling
-  - urn:ngm:class:non-fungible-token
+  - urn:ngm:class:nft
   - urn:ngm:class:privacy-preserving-computation
 implements:
   - urn:ngm:class:client-side-validation
@@ -27,8 +27,6 @@ contrastsWith:
   - urn:ngm:class:ethereum-smart-contract-platform-smart-contracts
   - urn:ngm:class:ordinals
   - urn:ngm:class:runes-protocol
-  - urn:ngm:class:ethereum-smart-contract-platform-smart-contracts
-  - urn:ngm:class:ordinals
 bridgesTo:
   - urn:ngm:class:decentralised-finance
   - urn:ngm:class:digital-asset-management
@@ -38,14 +36,12 @@ uses:
   - urn:ngm:class:utxo-model
   - urn:ngm:class:cryptographic-commitment
   - urn:ngm:class:single-use-seals
-  - urn:ngm:class:single-use-seals
   - urn:ngm:class:alu-vm
 relatedTo:
   - urn:ngm:class:rgb-and-client-side-validation
   - urn:ngm:class:lnp-bp-standards-association
   - urn:ngm:class:zero-knowledge-proof
   - urn:ngm:class:coloured-coins
-  - urn:ngm:class:lnp-bp-standards-association
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

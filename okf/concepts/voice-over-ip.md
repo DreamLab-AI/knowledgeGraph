@@ -16,13 +16,13 @@ requires:
   - urn:ngm:class:network-protocol
 enables:
   - urn:ngm:class:real-time-messaging
-  - urn:ngm:class:real-time-systems
-  - urn:ngm:class:communication-protocols
+  - urn:ngm:class:real-time
+  - urn:ngm:class:communication-protocol
 dependsOn:
   - urn:ngm:class:infrastructure
   - urn:ngm:class:io-t-infrastructure
 contrastsWith:
-  - urn:ngm:class:real-time-collaborative-editing
+  - urn:ngm:class:collaborative-editing
 bridgesTo:
   - urn:ngm:class:automatic-speech-recognition
 uses:

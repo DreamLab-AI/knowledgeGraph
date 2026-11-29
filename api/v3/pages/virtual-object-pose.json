@@ -24,10 +24,6 @@
     {
       "id": "urn:ngm:class:physics-simulation",
       "label": "Physics Simulation"
-    },
-    {
-      "id": "urn:ngm:class:spatial-computing-paradigm",
-      "label": "Spatial Computing Paradigm"
     }
   ],
   "entityType": "Class",
@@ -41,8 +37,8 @@
         "label": "Sensor Fusion"
       },
       {
-        "id": "urn:ngm:class:slam",
-        "label": "SLAM"
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
       }
     ],
     "enables": [
@@ -342,7 +338,7 @@
         "label": "Animation"
       },
       {
-        "id": "urn:ngm:class:real-time-systems",
+        "id": "urn:ngm:class:real-time",
         "label": "Real-Time Systems"
       },
       {

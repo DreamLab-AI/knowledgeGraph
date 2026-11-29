@@ -76,8 +76,8 @@
     ],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:vpn",
-        "label": "VPN"
+        "id": "urn:ngm:class:virtual-private-network",
+        "label": "Virtual Private Network"
       },
       {
         "id": "urn:ngm:class:i2p",
@@ -86,8 +86,8 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:infrastructure",
@@ -361,6 +361,10 @@
       {
         "id": "urn:ngm:class:routing-algorithm",
         "label": "Routing Algorithm"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -411,8 +415,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [

@@ -25,7 +25,7 @@ contrastsWith:
   - urn:ngm:class:federal-reserve
 bridgesTo:
   - urn:ngm:class:ai-governance
-  - urn:ngm:class:distributed-ledger-technology
+  - urn:ngm:class:distributed-ledger
 uses:
   - urn:ngm:class:real-time-gross-settlement
   - urn:ngm:class:interest-rate-policy

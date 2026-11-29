@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Constraint based design is an engineering and AI methodology in which the valid solution space is explicitly defined by a set of constraints \u2014 physical laws, geometric relationships, functional requirements, regulatory bounds, manufacturing limits, or performance thresholds \u2014 that any acceptable design must simultaneously satisfy. Constraint solvers, optimisation algorithms, and AI planners traverse or prune this feasible region to discover configurations meeting all constraints, optionally optimising an objective within the feasible space. The method is foundational to parametric CAD, generative design tools, topology optimisation, robotics motion planning, and cyber-physical system validation, and is increasingly integrated with machine learning to learn constraint representations from data and guide search with neural heuristics.",
+  "definition": "Constraint based design is an engineering and artificial intelligence methodology in which a design problem is specified as a set of constraints (physical laws, geometric relations, functional requirements, regulatory limits, manufacturing rules and performance thresholds) that every acceptable design must satisfy together. Solvers then find, verify or optimise designs within the feasible region, separating what is required from how it is computed.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-technique",
@@ -66,6 +66,10 @@
       {
         "id": "urn:ngm:class:optimisation-algorithm",
         "label": "Optimisation Algorithm"
+      },
+      {
+        "id": "urn:ngm:class:objective-function",
+        "label": "Objective Function"
       }
     ],
     "requires": [
@@ -124,8 +128,8 @@
         "label": "Additive Manufacturing"
       },
       {
-        "id": "urn:ngm:class:multi-objective-optimization",
-        "label": "Multi-Objective Optimization"
+        "id": "urn:ngm:class:multi-objective-optimisation",
+        "label": "Multi Objective Optimisation"
       },
       {
         "id": "urn:ngm:class:deep-learning",
@@ -188,10 +192,6 @@
       {
         "id": "urn:ngm:class:reinforcement-learning",
         "label": "Reinforcement Learning"
-      },
-      {
-        "id": "urn:ngm:class:rule-based-systems",
-        "label": "Rule Based System"
       }
     ],
     "bridgesTo": [
@@ -661,8 +661,8 @@
         "label": "Supply Chain Optimisation"
       },
       {
-        "id": "urn:ngm:class:knowledge-graph",
-        "label": "Knowledge Graph"
+        "id": "urn:ngm:class:business-rules-engine",
+        "label": "Business Rules Engine"
       }
     ],
     "uses": [
@@ -679,6 +679,10 @@
         "label": "Heuristic"
       },
       {
+        "id": "urn:ngm:class:heuristics",
+        "label": "Heuristics"
+      },
+      {
         "id": "urn:ngm:class:inference-engine",
         "label": "Inference Engine"
       },
@@ -693,10 +697,6 @@
       {
         "id": "urn:ngm:class:machine-learning-discipline-model",
         "label": "Machine Learning Model"
-      },
-      {
-        "id": "urn:ngm:class:microservices-architecture",
-        "label": "Microservices Architecture"
       }
     ],
     "supports": [
@@ -759,12 +759,12 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       }
     ],
     "partOf": [
@@ -795,10 +795,6 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:ai-research-area",
-        "label": "AI Research Area"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
       },
@@ -821,6 +817,10 @@
       {
         "id": "urn:ngm:class:integer-programming",
         "label": "Integer Programming"
+      },
+      {
+        "id": "urn:ngm:class:logic-programming",
+        "label": "Logic Programming"
       }
     ]
   },
@@ -1008,6 +1008,10 @@
   ],
   "backlinks": [
     {
+      "slug": "answer-set-programming",
+      "label": "Answer Set Programming"
+    },
+    {
       "slug": "automated-design",
       "label": "Automated Design"
     },
@@ -1020,6 +1024,10 @@
       "label": "Generative Design Tool"
     },
     {
+      "slug": "minizinc",
+      "label": "MiniZinc"
+    },
+    {
       "slug": "model-based-systems-engineering",
       "label": "Model-Based Systems Engineering"
     }
@@ -1028,5 +1036,72 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/0004-3702(77)90007-8"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1016/0045-7825(88)90086-2"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1007/s00158-013-0978-6"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "http://planning.cs.uiuc.edu/"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://github.com/google/or-tools/releases/tag/v9.15"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://www.minizinc.org/challenge/2025/results/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://www.minizinc.org/challenge/2026/results/"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/TEVC.2013.2281535"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.research.autodesk.com/app/uploads/2025/10/Aligning-Constraint-Generation-with-Design-Intent-in-Parametric-CAD.pdf"
+    },
+    {
+      "id": "10",
+      "rel": "standard",
+      "resource": "https://www.omg.org/news/releases/pr2025/07-21-25.htm"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://github.com/Systems-Modeling/SysML-v2-Release"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12355488/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2507.05494"
+    }
+  ]
 }

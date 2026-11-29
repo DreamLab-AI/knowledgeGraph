@@ -3,8 +3,8 @@ okf_version: "0.2"
 type: Class
 title: Collaborative Filtering
 resource: urn:ngm:class:collaborative-systems-modality-filtering
-domain: ai
-description: Collaborative filtering is a machine learning technique for building recommendation systems that generates predictions about user preferences by aggregating the behaviour or ratings of many users, without requiring explicit knowledge of item content. Memory-based approaches compute similarity between users (user-based) or items (item-based) using rating vectors; model-based approaches such as matr
+domain: artificial-intelligence
+description: Collaborative filtering is a family of methods in [[Recommendation System|recommender systems]] that predicts what a user will like from the recorded behaviour of many users, rather than from descriptions of the items. It rests on the assumption that people who agreed in the past tend to agree again. Techniques range from neighbourhood methods over rating vectors to latent-factor models, deep netw
 maturity: established
 quality: 0.9
 is-a:
@@ -17,14 +17,14 @@ hasPart:
   - urn:ngm:class:latent-factor-model
   - urn:ngm:class:neighbourhood-method
   - urn:ngm:class:user-behaviour-data
-  - urn:ngm:class:embeddings
+  - urn:ngm:class:embedding
   - urn:ngm:class:nearest-neighbor-search
   - urn:ngm:class:variational-autoencoder
   - urn:ngm:class:attention-mechanism
   - urn:ngm:class:stochastic-gradient-descent
 requires:
   - urn:ngm:class:user-behaviour-data
-  - urn:ngm:class:embeddings
+  - urn:ngm:class:embedding
   - urn:ngm:class:sparse-data
   - urn:ngm:class:loss-function
   - urn:ngm:class:regularisation
@@ -59,7 +59,7 @@ uses:
   - urn:ngm:class:machine-learning
   - urn:ngm:class:gradient-descent
   - urn:ngm:class:approximate-nearest-neighbour-search
-  - urn:ngm:class:embeddings
+  - urn:ngm:class:embedding
   - urn:ngm:class:vector-database
   - urn:ngm:class:knowledge-graph
   - urn:ngm:class:large-language-model
@@ -75,9 +75,9 @@ supports:
   - urn:ngm:class:data-privacy
   - urn:ngm:class:gdpr
 standardizedBy:
-  - urn:ngm:class:recommendation-systems
+  - urn:ngm:class:recommendation-system
 relatedTo:
-  - urn:ngm:class:recommendation-systems
+  - urn:ngm:class:recommendation-system
   - urn:ngm:class:data-privacy
   - urn:ngm:class:privacy-preserving-data-mining
   - urn:ngm:class:filter-bubble
@@ -88,9 +88,9 @@ relatedTo:
   - urn:ngm:class:social-media-platform-infrastructure
   - urn:ngm:class:data-pipeline
   - urn:ngm:class:cold-start-problem
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:00:00Z"}
 ---
 
 # Collaborative Filtering
 
-Collaborative filtering is a machine learning technique for building recommendation systems that generates predictions about user preferences by aggregating the behaviour or ratings of many users, without requiring explicit knowledge of item content. Memory-based approaches compute similarity between users (user-based) or items (item-based) using rating vectors; model-based approaches such as matrix factorisation decompose the user-item interaction matrix into latent factor spaces. The method operates on the assumption that users who agreed in the past will agree in the future, and is the foundational algorithm behind recommendation engines at Netflix, Spotify, and Amazon.
+Collaborative filtering is a family of methods in [[Recommendation System|recommender systems]] that predicts what a user will like from the recorded behaviour of many users, rather than from descriptions of the items. It rests on the assumption that people who agreed in the past tend to agree again. Techniques range from neighbourhood methods over rating vectors to latent-factor models, deep networks, graph models and generative sequence models.

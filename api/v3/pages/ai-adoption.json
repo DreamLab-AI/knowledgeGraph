@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "AI Adoption is the multi-dimensional socio-technical process by which organisations, sectors, national economies and individual workers progressively integrate artificial-intelligence systems \u2014 classical machine learning, deep learning, foundation models, generative AI and agentic AI \u2014 into produ...",
+  "definition": "AI Adoption is the socio-technical process by which organisations, sectors, economies and individual workers progressively integrate artificial-intelligence systems (machine learning, foundation models, generative and agentic AI) into productive work. It is distinct from a one-off technology purchase: it depends on data, skills, governance and organisational change, and is measured by breadth of use, depth of integration and value captured. In McKinsey's 2025 global survey, 88 per cent of respondents reported regular AI use in at least one business function, yet nearly two-thirds said their organisations had not begun scaling AI beyond experimentation or pilots.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-governance-and-ethics",
@@ -34,8 +34,8 @@
       "label": "Innovation Diffusion"
     },
     {
-      "id": "urn:ngm:class:organisational-change",
-      "label": "Organisational Change"
+      "id": "urn:ngm:class:organizational-change",
+      "label": "Organizational Change"
     },
     {
       "id": "urn:ngm:class:socio-technical-process",
@@ -72,20 +72,8 @@
         "label": "AI Use Case Portfolio"
       },
       {
-        "id": "urn:ngm:class:mlops",
-        "label": "MLOps Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:ai-talent",
-        "label": "AI Talent Capacity"
-      },
-      {
         "id": "urn:ngm:class:data-foundation",
         "label": "Data Foundation"
-      },
-      {
-        "id": "urn:ngm:class:change-management",
-        "label": "Change Management Programme"
       },
       {
         "id": "urn:ngm:class:ai-vendor-stack",
@@ -148,10 +136,6 @@
         "label": "Decision Augmentation"
       },
       {
-        "id": "urn:ngm:class:customer-experience",
-        "label": "Customer Experience Enhancement"
-      },
-      {
         "id": "urn:ngm:class:innovation-velocity",
         "label": "Innovation Velocity"
       }
@@ -210,7 +194,7 @@
         "label": "AI Rejection"
       },
       {
-        "id": "urn:ngm:class:manual-operation",
+        "id": "urn:ngm:class:manual-control",
         "label": "Manual Operation"
       },
       {
@@ -264,10 +248,6 @@
       {
         "id": "urn:ngm:class:predictive-analytics",
         "label": "Predictive Analytics"
-      },
-      {
-        "id": "urn:ngm:class:microsoft-copilot",
-        "label": "Copilot Systems"
       }
     ],
     "supports": [
@@ -290,16 +270,12 @@
       {
         "id": "urn:ngm:class:workforce-transformation",
         "label": "Workforce Transformation"
-      },
-      {
-        "id": "urn:ngm:class:knowledge-graph-publication-classifier",
-        "label": "Public Service Modernisation"
       }
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:iso-iec-42001-ai-management-system",
-        "label": "ISO IEC 42001 AI Management System"
+        "id": "urn:ngm:class:iso-iec-42001",
+        "label": "ISO IEC 42001"
       },
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
@@ -316,10 +292,6 @@
       {
         "id": "urn:ngm:class:eu-ai-act",
         "label": "EU AI Act"
-      },
-      {
-        "id": "urn:ngm:class:nist-ai-risk-management-framework",
-        "label": "NIST AI Risk Management Framework"
       },
       {
         "id": "urn:ngm:class:us-ai-action-plan-2025",
@@ -353,20 +325,8 @@
         "label": "AI Safety"
       },
       {
-        "id": "urn:ngm:class:generative-ai",
-        "label": "Generative AI Boom"
-      },
-      {
         "id": "urn:ngm:class:ai-productivity-paradox",
         "label": "AI Productivity Paradox"
-      },
-      {
-        "id": "urn:ngm:class:ai-investment",
-        "label": "AI Investment Cycle"
-      },
-      {
-        "id": "urn:ngm:class:foundation-model",
-        "label": "Foundation Model Race"
       }
     ]
   },
@@ -387,16 +347,6 @@
       "slug": "dc-protocol-and-infra"
     },
     {
-      "id": "urn:ngm:class:organizational-change",
-      "label": "Organizational Change",
-      "slug": "organizational-change"
-    },
-    {
-      "id": "urn:ngm:class:distributed-collaboration",
-      "label": "Distributed Collaboration",
-      "slug": "distributed-collaboration"
-    },
-    {
       "id": "urn:ngm:class:software-engineering",
       "label": "Software Engineering",
       "slug": "software-engineering"
@@ -405,6 +355,11 @@
       "id": "urn:ngm:class:computer-science",
       "label": "Computer Science",
       "slug": "computer-science"
+    },
+    {
+      "id": "urn:ngm:class:distributed-collaboration",
+      "label": "Distributed Collaboration",
+      "slug": "distributed-collaboration"
     },
     {
       "id": "urn:ngm:class:infra-software-engineering",
@@ -433,10 +388,6 @@
         "label": "AI Ethics"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
-      },
-      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
       },
@@ -455,6 +406,10 @@
       {
         "id": "urn:ngm:class:algorithmic-accountability",
         "label": "Algorithmic Accountability"
+      },
+      {
+        "id": "urn:ngm:class:algorithmic-bias",
+        "label": "Algorithmic Bias"
       }
     ],
     "requires": [
@@ -463,16 +418,12 @@
         "label": "Infrastructure"
       },
       {
+        "id": "urn:ngm:class:model-training",
+        "label": "Model Training"
+      },
+      {
         "id": "urn:ngm:class:stakeholder",
         "label": "Stakeholder Buy-In"
-      },
-      {
-        "id": "urn:ngm:class:technology-infrastructure",
-        "label": "Technology Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:training",
-        "label": "Training"
       },
       {
         "id": "urn:ngm:class:cloud-computing",
@@ -489,6 +440,10 @@
       {
         "id": "urn:ngm:class:technology-adoption",
         "label": "Technology Adoption"
+      },
+      {
+        "id": "urn:ngm:class:governance",
+        "label": "Governance"
       }
     ],
     "enables": [
@@ -521,8 +476,8 @@
         "label": "Agent-Based Modelling"
       },
       {
-        "id": "urn:ngm:class:autonomous-system",
-        "label": "Autonomous System"
+        "id": "urn:ngm:class:distributed-work",
+        "label": "Distributed Work"
       }
     ],
     "dependsOn": [
@@ -557,16 +512,16 @@
         "label": "Enterprise Architecture"
       },
       {
+        "id": "urn:ngm:class:hardware-engineering",
+        "label": "Hardware Engineering"
+      },
+      {
         "id": "urn:ngm:class:centralised-workflow",
         "label": "Centralised Workflow"
       },
       {
         "id": "urn:ngm:class:co-located-collaboration",
         "label": "Co-Located Collaboration"
-      },
-      {
-        "id": "urn:ngm:class:hardware-engineering",
-        "label": "Hardware Engineering"
       },
       {
         "id": "urn:ngm:class:application-layer",
@@ -625,20 +580,20 @@
         "label": "Decentralised Identifier"
       },
       {
-        "id": "urn:ngm:class:conflict-free-replicated-data-type",
-        "label": "Conflict-Free Replicated Data Type"
+        "id": "urn:ngm:class:containerisation",
+        "label": "Containerisation"
       },
       {
-        "id": "urn:ngm:class:end-to-end-encryption",
-        "label": "End-to-End Encryption"
+        "id": "urn:ngm:class:infrastructure-as-code",
+        "label": "Infrastructure as Code"
       },
       {
-        "id": "urn:ngm:class:operational-transformation",
-        "label": "Operational Transformation"
+        "id": "urn:ngm:class:observability",
+        "label": "Observability"
       },
       {
-        "id": "urn:ngm:class:real-time-messaging",
-        "label": "Real-Time Messaging"
+        "id": "urn:ngm:class:static-analysis",
+        "label": "Static Analysis"
       }
     ],
     "supports": [
@@ -689,8 +644,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -703,8 +658,8 @@
         "label": "AI Governance Framework"
       },
       {
-        "id": "urn:ngm:class:ai-transparency-framework",
-        "label": "Ai Transparency Framework"
+        "id": "urn:ngm:class:transparency",
+        "label": "Transparency"
       },
       {
         "id": "urn:ngm:class:enterprise-architecture",
@@ -723,8 +678,8 @@
         "label": "AI Governance"
       },
       {
-        "id": "urn:ngm:class:ai-technique",
-        "label": "AI Technique"
+        "id": "urn:ngm:class:collaboration-platform",
+        "label": "Collaboration Platform"
       }
     ]
   },
@@ -922,8 +877,8 @@
       "label": "Investor Capital"
     },
     {
-      "slug": "iso-iec-42001-ai-management-system",
-      "label": "ISO/IEC 42001 AI Management System"
+      "slug": "iso-iec-42001",
+      "label": "ISO IEC 42001"
     },
     {
       "slug": "manual-operation",
@@ -1221,11 +1176,11 @@
     },
     {
       "slug": "lo-ra-do-ra-etc",
-      "label": "LoRA DoRA etc"
+      "label": "Low-Rank Adaptation Variants"
     },
     {
-      "slug": "micropayments",
-      "label": "Micropayments"
+      "slug": "micropayment",
+      "label": "Micropayment"
     },
     {
       "slug": "model-control-protocols-like-mcp",
@@ -1264,5 +1219,167 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "mckinsey-state-of-ai-2025",
+      "rel": "reference",
+      "resource": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai-2025"
+    },
+    {
+      "id": "oecd-technology-diffusion",
+      "rel": "reference",
+      "resource": "https://www.oecd.org/en/topics/technology-diffusion.html"
+    },
+    {
+      "id": "oecd-ai-adoption-sme-2025",
+      "rel": "reference",
+      "resource": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/12/ai-adoption-by-small-and-medium-sized-enterprises_9c48eae6/426399c1-en.pdf"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://hai.stanford.edu/ai-index/2026-ai-index-report"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://openai.com/index/chatgpt/"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://doi.org/10.2307/249008"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://doi.org/10.2307/30036540"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://doi.org/10.2307/2095101"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1287/orsc.2.1.71"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1257/mac.20180386"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.nber.org/papers/w31161"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://www.science.org/doi/10.1126/science.adh2586"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.nber.org/papers/w32487"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai?issue=64"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://services.google.com/fh/files/misc/2024_final_dora_report.pdf"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://hai.stanford.edu/news/inside-the-ai-index-12-takeaways-from-the-2026-report"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://hai.stanford.edu/ai-index/2026-ai-index-report/economy"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/publications/ai-opportunities-action-plan/ai-opportunities-action-plan"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/publications/ai-opportunities-action-plan-government-response/ai-opportunities-action-plan-government-response"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.gov.uk/government/publications/ai-opportunities-action-plan-one-year-on/ai-opportunities-action-plan-one-year-on"
+    },
+    {
+      "id": "21",
+      "rel": "reference",
+      "resource": "https://www.aisi.gov.uk/frontier-ai-trends-report"
+    },
+    {
+      "id": "22",
+      "rel": "reference",
+      "resource": "https://digital.gov/topics/artificial-intelligence"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://www.whitehouse.gov/wp-content/uploads/2025/07/Americas-AI-Action-Plan.pdf"
+    },
+    {
+      "id": "24",
+      "rel": "reference",
+      "resource": "https://oecd.org/content/dam/oecd/en/publications/reports/2026/04/empowering-smes-in-the-age-of-ai_7f58652c/bf5a9816-en.pdf/"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2025.pdf"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act"
+    },
+    {
+      "id": "28",
+      "rel": "reference",
+      "resource": "https://www.consilium.europa.eu/en/press/press-releases/2026/06/29/artificial-intelligence-council-gives-final-green-light-to-simplify-and-streamline-rules/"
+    },
+    {
+      "id": "29",
+      "rel": "standard",
+      "resource": "https://legalinstruments.oecd.org/public/doc/648/648.en.pdf"
+    },
+    {
+      "id": "30",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/42001"
+    },
+    {
+      "id": "31",
+      "rel": "standard",
+      "resource": "https://doi.org/10.6028/NIST.AI.100-1"
+    }
+  ]
 }

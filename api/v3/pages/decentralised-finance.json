@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Decentralised Finance (DeFi) encompasses financial services and instruments\u2014including lending, borrowing, trading, derivatives, and yield generation\u2014implemented as permissionless, non-custodial smart contracts on public blockchains, eliminating the need for traditional financial intermediaries such as banks, brokers, clearinghouses, and custodians. Protocol logic is encoded directly in on-chain code that executes deterministically and transparently, allowing any party with an internet connection to inspect the rules governing their assets. DeFi protocols achieve composability by adhering to shared token standards and interacting through standardised interfaces, enabling complex multi-step financial strategies assembled from interoperable building blocks. The sector operates without central points of control, exposing users to smart-contract risk, oracle manipulation, and governance attacks in place of traditional counterparty risk.",
+  "definition": "Decentralised finance (DeFi) is a class of financial services built as open, non-custodial smart contracts on public blockchains, chiefly Ethereum and its rollups. It offers exchange, lending, stablecoins, derivatives and asset management without banks, brokers or clearing houses acting as intermediaries. Anyone with a wallet can use the protocols. Their code and state are publicly auditable, and shared token standards let them be combined. Counterparty and institutional risk are replaced by smart-contract, oracle, governance and market-structure risk.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:bc-defi-and-economics",
@@ -54,6 +54,30 @@
       {
         "id": "urn:ngm:class:yield-aggregator",
         "label": "Yield Aggregator"
+      },
+      {
+        "id": "urn:ngm:class:liquidity-mining",
+        "label": "Liquidity Mining"
+      },
+      {
+        "id": "urn:ngm:class:oracle",
+        "label": "Oracle"
+      },
+      {
+        "id": "urn:ngm:class:real-world-asset-tokenisation",
+        "label": "RWA Tokenisation"
+      },
+      {
+        "id": "urn:ngm:class:governance-token",
+        "label": "Governance Token"
+      },
+      {
+        "id": "urn:ngm:class:mev",
+        "label": "MEV"
+      },
+      {
+        "id": "urn:ngm:class:stablecoin",
+        "label": "Stablecoin"
       }
     ],
     "requires": [
@@ -74,16 +98,40 @@
         "label": "Cryptographic Wallet"
       },
       {
-        "id": "urn:ngm:class:wallet",
-        "label": "Cryptographic Wallet"
-      },
-      {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
       },
       {
         "id": "urn:ngm:class:oracle",
         "label": "Oracle"
+      },
+      {
+        "id": "urn:ngm:class:collateral",
+        "label": "Collateral"
+      },
+      {
+        "id": "urn:ngm:class:cryptographic-oracle",
+        "label": "Cryptographic Oracle"
+      },
+      {
+        "id": "urn:ngm:class:gas-fee",
+        "label": "Gas Fee"
+      },
+      {
+        "id": "urn:ngm:class:liquidity-provider",
+        "label": "Liquidity Provider"
+      },
+      {
+        "id": "urn:ngm:class:ethereum",
+        "label": "Ethereum"
+      },
+      {
+        "id": "urn:ngm:class:public-blockchain",
+        "label": "Public Blockchain"
+      },
+      {
+        "id": "urn:ngm:class:gas-fee",
+        "label": "Gas Fees"
       }
     ],
     "enables": [
@@ -104,10 +152,6 @@
         "label": "Real-World Asset Tokenization"
       },
       {
-        "id": "urn:ngm:class:real-world-asset-tokenisation",
-        "label": "Real-World Asset Tokenization"
-      },
-      {
         "id": "urn:ngm:class:yield-farming",
         "label": "Yield Farming"
       },
@@ -122,6 +166,30 @@
       {
         "id": "urn:ngm:class:on-chain-derivatives",
         "label": "On-Chain Derivatives"
+      },
+      {
+        "id": "urn:ngm:class:atomic-composability",
+        "label": "Atomic Composability"
+      },
+      {
+        "id": "urn:ngm:class:on-chain-governance",
+        "label": "On-chain Governance"
+      },
+      {
+        "id": "urn:ngm:class:programmable-money",
+        "label": "Programmable Money"
+      },
+      {
+        "id": "urn:ngm:class:real-world-asset",
+        "label": "Real World Asset"
+      },
+      {
+        "id": "urn:ngm:class:trustless-trading",
+        "label": "Trustless Trading"
+      },
+      {
+        "id": "urn:ngm:class:yield-optimisation",
+        "label": "Yield Optimisation"
       }
     ],
     "dependsOn": [
@@ -136,9 +204,58 @@
       {
         "id": "urn:ngm:class:interoperability-protocol",
         "label": "Interoperability Protocol"
+      },
+      {
+        "id": "urn:ngm:class:layer2",
+        "label": "Layer 2"
+      },
+      {
+        "id": "urn:ngm:class:blockchain-oracle",
+        "label": "Blockchain Oracle"
+      },
+      {
+        "id": "urn:ngm:class:cryptographic-proof",
+        "label": "Cryptographic Proof"
+      },
+      {
+        "id": "urn:ngm:class:token-standards-erc-20",
+        "label": "Token Standards (ERC-20)"
+      },
+      {
+        "id": "urn:ngm:class:gas-fee-mechanisms",
+        "label": "Gas Fee Mechanisms"
+      },
+      {
+        "id": "urn:ngm:class:gas-fee-market",
+        "label": "Gas Fee Market"
       }
     ],
-    "implements": [],
+    "implements": [
+      {
+        "id": "urn:ngm:class:algorithmic-stablecoin",
+        "label": "Algorithmic Stablecoin"
+      },
+      {
+        "id": "urn:ngm:class:concentrated-liquidity",
+        "label": "Concentrated Liquidity"
+      },
+      {
+        "id": "urn:ngm:class:flash-loan-arbitrage",
+        "label": "Flash Loan Arbitrage"
+      },
+      {
+        "id": "urn:ngm:class:liquidity-mining",
+        "label": "Liquidity Mining Incentives"
+      },
+      {
+        "id": "urn:ngm:class:overcollateralised-lending",
+        "label": "Overcollateralised Lending"
+      },
+      {
+        "id": "urn:ngm:class:automated-market-maker",
+        "label": "Automated Market Maker"
+      }
+    ],
     "contrastsWith": [
       {
         "id": "urn:ngm:class:centralised-finance",
@@ -155,6 +272,22 @@
       {
         "id": "urn:ngm:class:traditional-finance",
         "label": "Traditional Finance"
+      },
+      {
+        "id": "urn:ngm:class:cefi",
+        "label": "CeFi"
+      },
+      {
+        "id": "urn:ngm:class:central-bank",
+        "label": "Central Bank"
+      },
+      {
+        "id": "urn:ngm:class:traditional-banking",
+        "label": "Commercial Banking"
+      },
+      {
+        "id": "urn:ngm:class:aml-kyc-compliance",
+        "label": "AML KYC Compliance"
       }
     ],
     "bridgesTo": [
@@ -169,6 +302,10 @@
       {
         "id": "urn:ngm:class:digital-identity",
         "label": "Digital Identity"
+      },
+      {
+        "id": "urn:ngm:class:cryptographic-protocol",
+        "label": "Cryptographic Protocol"
       }
     ],
     "uses": [
@@ -191,10 +328,88 @@
       {
         "id": "urn:ngm:class:ethereum-smart-contract-platform-virtual-machine",
         "label": "Ethereum Virtual Machine"
+      },
+      {
+        "id": "urn:ngm:class:chainlink",
+        "label": "Chainlink"
+      },
+      {
+        "id": "urn:ngm:class:ipfs",
+        "label": "IPFS"
+      },
+      {
+        "id": "urn:ngm:class:merkle-tree",
+        "label": "Merkle Tree"
+      },
+      {
+        "id": "urn:ngm:class:solidity",
+        "label": "Solidity"
+      },
+      {
+        "id": "urn:ngm:class:zero-knowledge-proof",
+        "label": "Zero-Knowledge Proof"
+      },
+      {
+        "id": "urn:ngm:class:zero-knowledge-proof",
+        "label": "Zero Knowledge Proofs"
+      },
+      {
+        "id": "urn:ngm:class:merkle-tree",
+        "label": "Merkle Trees"
+      },
+      {
+        "id": "urn:ngm:class:chainlink-oracles",
+        "label": "Chainlink Oracles"
       }
     ],
-    "supports": [],
-    "standardizedBy": [],
+    "supports": [
+      {
+        "id": "urn:ngm:class:asset-registry",
+        "label": "Asset Registry"
+      },
+      {
+        "id": "urn:ngm:class:bitcoin-proof-of-work-protocol-as-money",
+        "label": "Bitcoin As Money"
+      },
+      {
+        "id": "urn:ngm:class:blockchain-as-a-service",
+        "label": "Blockchain As A Service"
+      },
+      {
+        "id": "urn:ngm:class:blockchain-interoperability",
+        "label": "Blockchain Interoperability"
+      },
+      {
+        "id": "urn:ngm:class:carbon-credit-tracking",
+        "label": "Carbon Credit Tracking"
+      },
+      {
+        "id": "urn:ngm:class:central-bank-digital-currency",
+        "label": "Central Bank Digital Currency"
+      }
+    ],
+    "standardizedBy": [
+      {
+        "id": "urn:ngm:class:eip-1559",
+        "label": "EIP-1559"
+      },
+      {
+        "id": "urn:ngm:class:erc-20",
+        "label": "ERC-20"
+      },
+      {
+        "id": "urn:ngm:class:fatf-guidance-on-virtual-assets",
+        "label": "FATF Guidance on Virtual Assets"
+      },
+      {
+        "id": "urn:ngm:class:mi-ca",
+        "label": "MiCA"
+      },
+      {
+        "id": "urn:ngm:class:iosco-defi-report-2023",
+        "label": "IOSCO DeFi Report 2023"
+      }
+    ],
     "partOf": [],
     "relatedTo": [
       {
@@ -202,8 +417,8 @@
         "label": "Decentralised Autonomous Organisation"
       },
       {
-        "id": "urn:ngm:class:non-fungible-token",
-        "label": "Non-Fungible Token"
+        "id": "urn:ngm:class:nft",
+        "label": "NFT"
       },
       {
         "id": "urn:ngm:class:web3",
@@ -226,8 +441,8 @@
         "label": "DAO Governance"
       },
       {
-        "id": "urn:ngm:class:token-economics",
-        "label": "Token Economics"
+        "id": "urn:ngm:class:tokenomics",
+        "label": "Tokenomics"
       },
       {
         "id": "urn:ngm:class:maximal-extractable-value",
@@ -236,6 +451,50 @@
       {
         "id": "urn:ngm:class:cross-chain-bridge",
         "label": "Cross-Chain Bridge"
+      },
+      {
+        "id": "urn:ngm:class:token-economy",
+        "label": "Token Economy"
+      },
+      {
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
+      },
+      {
+        "id": "urn:ngm:class:financial-technology",
+        "label": "Financial Technology"
+      },
+      {
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
+      },
+      {
+        "id": "urn:ngm:class:cryptographic-protocol",
+        "label": "Cryptographic Protocol"
+      },
+      {
+        "id": "urn:ngm:class:asset-registry",
+        "label": "Asset Registry"
+      },
+      {
+        "id": "urn:ngm:class:bitcoin-proof-of-work-protocol-technical-overview",
+        "label": "Bitcoin Technical Overview"
+      },
+      {
+        "id": "urn:ngm:class:blockchain-network",
+        "label": "Blockchain Network"
+      },
+      {
+        "id": "urn:ngm:class:btc-layer-3",
+        "label": "BTC Layer 3"
+      },
+      {
+        "id": "urn:ngm:class:carbon-neutral-blockchain",
+        "label": "Carbon Neutral Blockchain"
+      },
+      {
+        "id": "urn:ngm:class:cbdc-frameworks",
+        "label": "CBDC Frameworks"
       }
     ]
   },
@@ -257,16 +516,8 @@
         "label": "Decentralised Autonomous Organisation"
       },
       {
-        "id": "urn:ngm:class:decentralized-finance-de-fi",
-        "label": "Decentralized Finance (DeFi)"
-      },
-      {
         "id": "urn:ngm:class:digital-asset-lending",
         "label": "Digital Asset Lending"
-      },
-      {
-        "id": "urn:ngm:class:stablecoin",
-        "label": "Stablecoin"
       },
       {
         "id": "urn:ngm:class:tokenization",
@@ -277,11 +528,23 @@
         "label": "Block"
       },
       {
+        "id": "urn:ngm:class:block-header",
+        "label": "Block Header"
+      },
+      {
         "id": "urn:ngm:class:consensus-mechanism",
         "label": "Consensus Mechanism"
+      },
+      {
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       }
     ],
     "requires": [
+      {
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
+      },
       {
         "id": "urn:ngm:class:cryptographic-hash-function",
         "label": "Cryptographic Hash Function"
@@ -291,32 +554,70 @@
         "label": "Distributed Consensus"
       },
       {
+        "id": "urn:ngm:class:immutability",
+        "label": "Immutability"
+      },
+      {
+        "id": "urn:ngm:class:network-node",
+        "label": "Network Node"
+      },
+      {
+        "id": "urn:ngm:class:node",
+        "label": "Node"
+      },
+      {
         "id": "urn:ngm:class:peer-to-peer-network",
         "label": "Peer-to-Peer Network"
       }
     ],
     "enables": [
       {
+        "id": "urn:ngm:class:blockchain-provenance",
+        "label": "Blockchain Provenance"
+      },
+      {
         "id": "urn:ngm:class:cryptocurrency",
         "label": "Cryptocurrency"
+      },
+      {
+        "id": "urn:ngm:class:decentralised-autonomous-organisation",
+        "label": "Decentralised Autonomous Organisation"
       },
       {
         "id": "urn:ngm:class:digital-asset",
         "label": "Digital Asset"
       },
       {
+        "id": "urn:ngm:class:nft",
+        "label": "NFT"
+      },
+      {
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
+      },
+      {
         "id": "urn:ngm:class:supply-chain-transparency",
         "label": "Supply Chain Transparency"
       },
       {
-        "id": "urn:ngm:class:token-economics",
-        "label": "Token Economics"
+        "id": "urn:ngm:class:tokenization",
+        "label": "Tokenisation"
+      }
+    ],
+    "contrastsWith": [
+      {
+        "id": "urn:ngm:class:centralised-database",
+        "label": "Centralised Database"
+      },
+      {
+        "id": "urn:ngm:class:traditional-financial-system",
+        "label": "Traditional Financial System"
       }
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:ai-energy-optimisation",
@@ -325,6 +626,14 @@
       {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
+      },
+      {
+        "id": "urn:ngm:class:federated-learning",
+        "label": "Federated Learning"
+      },
+      {
+        "id": "urn:ngm:class:supply-chain-management",
+        "label": "Supply Chain Management"
       },
       {
         "id": "urn:ngm:class:telecollaboration",
@@ -339,6 +648,32 @@
       {
         "id": "urn:ngm:class:incentive-alignment",
         "label": "Incentive Alignment"
+      },
+      {
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
+      },
+      {
+        "id": "urn:ngm:class:cryptographic-hash",
+        "label": "Cryptographic Hash"
+      },
+      {
+        "id": "urn:ngm:class:digital-signature",
+        "label": "Digital Signature"
+      },
+      {
+        "id": "urn:ngm:class:peer-to-peer-network",
+        "label": "Peer-to-Peer Network"
+      },
+      {
+        "id": "urn:ngm:class:public-key-cryptography",
+        "label": "Public Key Cryptography"
+      }
+    ],
+    "standardizedBy": [
+      {
+        "id": "urn:ngm:class:iso-iec-23257-2021",
+        "label": "ISO-IEC 23257 2021"
       }
     ],
     "relatedTo": [
@@ -351,16 +686,321 @@
         "label": "Blockchain Governance"
       },
       {
-        "id": "urn:ngm:class:smart-contract",
-        "label": "Smart Contract"
+        "id": "urn:ngm:class:bitcoin",
+        "label": "Bitcoin"
+      },
+      {
+        "id": "urn:ngm:class:blockchain-interoperability",
+        "label": "Blockchain Interoperability"
+      },
+      {
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
+      },
+      {
+        "id": "urn:ngm:class:ethereum",
+        "label": "Ethereum"
+      },
+      {
+        "id": "urn:ngm:class:layer-2-scaling",
+        "label": "Layer 2 Scaling"
+      },
+      {
+        "id": "urn:ngm:class:sidechain",
+        "label": "Sidechain"
       }
     ]
   },
-  "wikilinks": [],
+  "wikilinks": [
+    {
+      "slug": "algorithmic-stablecoin",
+      "label": "Algorithmic Stablecoin"
+    },
+    {
+      "slug": "atomic-composability",
+      "label": "Atomic Composability"
+    },
+    {
+      "slug": "ce-fi",
+      "label": "CeFi"
+    },
+    {
+      "slug": "central-bank",
+      "label": "Central Bank"
+    },
+    {
+      "slug": "chainlink",
+      "label": "Chainlink"
+    },
+    {
+      "slug": "collateral",
+      "label": "Collateral"
+    },
+    {
+      "slug": "commercial-banking",
+      "label": "Commercial Banking"
+    },
+    {
+      "slug": "concentrated-liquidity",
+      "label": "Concentrated Liquidity"
+    },
+    {
+      "slug": "cryptographic-oracle",
+      "label": "Cryptographic Oracle"
+    },
+    {
+      "slug": "cryptographic-proofs",
+      "label": "Cryptographic Proofs"
+    },
+    {
+      "slug": "cryptographic-protocols",
+      "label": "CryptographicProtocols"
+    },
+    {
+      "slug": "decentralised-exchange",
+      "label": "Decentralised Exchange"
+    },
+    {
+      "slug": "eip-1559",
+      "label": "EIP-1559"
+    },
+    {
+      "slug": "erc-20-token-standard",
+      "label": "ERC-20 Token Standard"
+    },
+    {
+      "slug": "ethereum-virtual-machine",
+      "label": "EVM"
+    },
+    {
+      "slug": "fatf-guidance-on-virtual-assets",
+      "label": "FATF Guidance on Virtual Assets"
+    },
+    {
+      "slug": "flash-loan-arbitrage",
+      "label": "Flash Loan Arbitrage"
+    },
+    {
+      "slug": "flash-loans",
+      "label": "Flash Loans"
+    },
+    {
+      "slug": "gas-fee-mechanisms",
+      "label": "Gas Fee Mechanisms"
+    },
+    {
+      "slug": "gas-fees",
+      "label": "Gas Fees"
+    },
+    {
+      "slug": "iosco-de-fi-report-2023",
+      "label": "IOSCO DeFi Report 2023"
+    },
+    {
+      "slug": "ipfs",
+      "label": "IPFS"
+    },
+    {
+      "slug": "layer2",
+      "label": "Layer 2"
+    },
+    {
+      "slug": "lending-protocol",
+      "label": "Lending Protocol"
+    },
+    {
+      "slug": "liquidity-mining",
+      "label": "Liquidity Mining"
+    },
+    {
+      "slug": "liquidity-mining-incentives",
+      "label": "Liquidity Mining Incentives"
+    },
+    {
+      "slug": "liquidity-provider",
+      "label": "Liquidity Provider"
+    },
+    {
+      "slug": "merkle-trees",
+      "label": "Merkle Trees"
+    },
+    {
+      "slug": "mi-ca",
+      "label": "MiCA"
+    },
+    {
+      "slug": "on-chain-governance",
+      "label": "On-Chain Governance"
+    },
+    {
+      "slug": "oracle",
+      "label": "Oracle"
+    },
+    {
+      "slug": "overcollateralised-lending",
+      "label": "Overcollateralised Lending"
+    },
+    {
+      "slug": "permissionless-lending",
+      "label": "Permissionless Lending"
+    },
+    {
+      "slug": "programmable-money",
+      "label": "Programmable Money"
+    },
+    {
+      "slug": "rwa-tokenisation",
+      "label": "RWA Tokenisation"
+    },
+    {
+      "slug": "smart-contract-layer",
+      "label": "SmartContractLayer"
+    },
+    {
+      "slug": "solidity",
+      "label": "Solidity"
+    },
+    {
+      "slug": "token-economy",
+      "label": "Token Economy"
+    },
+    {
+      "slug": "token-standards-erc-20",
+      "label": "Token Standards (ERC-20)"
+    },
+    {
+      "slug": "real-world-asset",
+      "label": "Real World Asset"
+    },
+    {
+      "slug": "traditional-finance",
+      "label": "Traditional Finance"
+    },
+    {
+      "slug": "trustless-trading",
+      "label": "Trustless Trading"
+    },
+    {
+      "slug": "yield-farming",
+      "label": "Yield Farming"
+    },
+    {
+      "slug": "yield-optimisation",
+      "label": "Yield Optimisation"
+    },
+    {
+      "slug": "zero-knowledge-proofs",
+      "label": "Zero Knowledge Proofs"
+    },
+    {
+      "slug": "agent-frameworks",
+      "label": "Agent Frameworks"
+    },
+    {
+      "slug": "aml-kyc-compliance",
+      "label": "AML KYC Compliance"
+    },
+    {
+      "slug": "application-layer",
+      "label": "ApplicationLayer"
+    },
+    {
+      "slug": "asset-registry",
+      "label": "Asset Registry"
+    },
+    {
+      "slug": "automated-market-maker",
+      "label": "Automated Market Maker"
+    },
+    {
+      "slug": "bitcoin-as-money",
+      "label": "Bitcoin As Money"
+    },
+    {
+      "slug": "bitcoin-technical-overview",
+      "label": "Bitcoin Technical Overview"
+    },
+    {
+      "slug": "blockchain",
+      "label": "Blockchain"
+    },
+    {
+      "slug": "blockchain-as-a-service",
+      "label": "Blockchain As A Service"
+    },
+    {
+      "slug": "blockchain-interoperability",
+      "label": "Blockchain Interoperability"
+    },
+    {
+      "slug": "blockchain-network",
+      "label": "Blockchain Network"
+    },
+    {
+      "slug": "blockchain-oracle",
+      "label": "Blockchain Oracle"
+    },
+    {
+      "slug": "btc-layer-3",
+      "label": "BTC Layer 3"
+    },
+    {
+      "slug": "carbon-credit-tracking",
+      "label": "Carbon Credit Tracking"
+    },
+    {
+      "slug": "carbon-neutral-blockchain",
+      "label": "Carbon Neutral Blockchain"
+    },
+    {
+      "slug": "cbdc-frameworks",
+      "label": "CBDC Frameworks"
+    },
+    {
+      "slug": "central-bank-digital-currency",
+      "label": "CBDCs"
+    },
+    {
+      "slug": "ethereum",
+      "label": "Ethereum"
+    },
+    {
+      "slug": "financial-technology",
+      "label": "FinancialTechnology"
+    },
+    {
+      "slug": "governance-token",
+      "label": "Governance Token"
+    },
+    {
+      "slug": "liquidity-pool",
+      "label": "Liquidity Pool"
+    },
+    {
+      "slug": "mev",
+      "label": "MEV"
+    },
+    {
+      "slug": "protocol-layer",
+      "label": "ProtocolLayer"
+    },
+    {
+      "slug": "public-blockchain",
+      "label": "Public Blockchain"
+    },
+    {
+      "slug": "smart-contracts",
+      "label": "Smart Contracts"
+    },
+    {
+      "slug": "stablecoin",
+      "label": "Stablecoin"
+    }
+  ],
   "backlinks": [
     {
-      "slug": "ai-agent-system",
-      "label": "AI Agent System"
+      "slug": "ai-agent",
+      "label": "AI Agent"
     },
     {
       "slug": "arbitrum",
@@ -443,6 +1083,10 @@
       "label": "Optimism"
     },
     {
+      "slug": "permissionless-blockchain",
+      "label": "Permissionless Blockchain"
+    },
+    {
       "slug": "polygon",
       "label": "Polygon"
     },
@@ -487,10 +1131,6 @@
       "label": "Tokenomics Governance"
     },
     {
-      "slug": "tokenomics-governance",
-      "label": "Tokenomics Governance"
-    },
-    {
       "slug": "travel-rule",
       "label": "Travel Rule"
     },
@@ -519,5 +1159,142 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://bitcoin.org/bitcoin.pdf"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.20955/r.103.153-74"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.congress.gov/crs-product/R48883"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1911.03380"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://uniswap.org/whitepaper-v3.pdf"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2111.09192"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://blog.uniswap.org/uniswap-v4-is-here"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://compound.finance/documents/Compound.Whitepaper.pdf"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://aave.com/blog/aave-v4-live-ethereum"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.federalreserve.gov/econres/notes/feds-notes/stablecoins-in-2025-developments-and-financial-stability-implications-20260408.html"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3888752"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2006.12388"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2101.08778"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://symbiosis.finance/blog/defi-in-2025-2026-what-changed-technically"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://www.theblock.co/post/383120/2026-defi-outlook"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/SP40000.2020.00040"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1109/SP46214.2022.9833734"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://www.bis.org/publ/qtrpdf/r_qt2112b.htm"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.fsb.org/2023/02/the-financial-stability-risks-of-decentralised-finance/"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://www.esrb.europa.eu/pub/pdf/reports/esrb.report202510_cryptoassets.en.pdf"
+    },
+    {
+      "id": "21",
+      "rel": "standard",
+      "resource": "https://www.iosco.org/library/pubdocs/pdf/IOSCOPD754.pdf"
+    },
+    {
+      "id": "22",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2023/1114/oj"
+    },
+    {
+      "id": "23",
+      "rel": "reference",
+      "resource": "https://www.weforum.org/stories/financial-and-monetary-systems/us-genius-act-eu-mica-convergence-crypto-rules/"
+    },
+    {
+      "id": "24",
+      "rel": "standard",
+      "resource": "https://www.congress.gov/bill/119th-congress/senate-bill/1582"
+    },
+    {
+      "id": "25",
+      "rel": "reference",
+      "resource": "https://www.fca.org.uk/publications/policy-statements/cryptoasset-regime"
+    },
+    {
+      "id": "26",
+      "rel": "reference",
+      "resource": "https://www.fca.org.uk/publications/guidance-consultations/gc26-7-decentralised-finance-guidance"
+    },
+    {
+      "id": "27",
+      "rel": "reference",
+      "resource": "https://www.dwellir.com/blog/state-of-defi-2026"
+    }
+  ]
 }

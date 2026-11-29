@@ -16,9 +16,6 @@ hasPart:
   - urn:ngm:class:api-gateway
   - urn:ngm:class:search-index
   - urn:ngm:class:asset-catalog
-  - urn:ngm:class:provenance-tracking
-  - urn:ngm:class:ownership-record
-  - urn:ngm:class:metadata-repository
 requires:
   - urn:ngm:class:authentication-service
   - urn:ngm:class:blockchain-infrastructure

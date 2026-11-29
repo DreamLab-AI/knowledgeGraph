@@ -19,7 +19,7 @@ requires:
 enables:
   - urn:ngm:class:information-security
   - urn:ngm:class:confidential-computing
-  - urn:ngm:class:secure-multi-party-computation
+  - urn:ngm:class:multi-party-computation
 dependsOn:
   - urn:ngm:class:hardware
   - urn:ngm:class:encryption
@@ -41,7 +41,7 @@ uses:
   - urn:ngm:class:public-key-infrastructure
 supports:
   - urn:ngm:class:zero-knowledge-proof
-  - urn:ngm:class:secure-multi-party-computation
+  - urn:ngm:class:multi-party-computation
 partOf:
   - urn:ngm:class:intel
   - urn:ngm:class:confidential-computing

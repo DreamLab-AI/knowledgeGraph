@@ -4,7 +4,7 @@ type: Class
 title: Batch Inference
 resource: urn:ngm:class:batch-inference
 domain: machine-learning
-description: The process of applying a trained machine learning model to a collection of inputs simultaneously rather than processing each input individually in real time. Batch inference amortises per-request overhead by grouping inputs into tensors that saturate GPU or accelerator memory bandwidth, significantly reducing per-sample latency at scale. It is the dominant serving pattern for offline analytics, e
+description: "Batch inference is the practice of running a trained machine-learning model over many inputs together, rather than answering each input as it arrives. Grouping inputs lets accelerators reuse each loaded set of weights across the whole group, which raises throughput and cuts cost per prediction at the price of waiting time. It suits offline work such as embedding corpora, scoring datasets and bulk "
 maturity: established
 quality: 0.93
 is-a:
@@ -56,15 +56,13 @@ partOf:
   - urn:ngm:class:mlops
 relatedTo:
   - urn:ngm:class:throughput-optimisation
-  - urn:ngm:class:neural-network-quantisation
+  - urn:ngm:class:quantisation
   - urn:ngm:class:distributed-training
   - urn:ngm:class:latency
-  - urn:ngm:class:neural-network-quantisation
   - urn:ngm:class:tensor-parallelism
-  - urn:ngm:class:neural-network-quantisation
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:47:38Z"}
 ---
 
 # Batch Inference
 
-The process of applying a trained machine learning model to a collection of inputs simultaneously rather than processing each input individually in real time. Batch inference amortises per-request overhead by grouping inputs into tensors that saturate GPU or accelerator memory bandwidth, significantly reducing per-sample latency at scale. It is the dominant serving pattern for offline analytics, embedding generation, and large-scale data enrichment pipelines where latency deadlines are relaxed. Contrast with online inference, which prioritises low single-request latency over throughput.
+Batch inference is the practice of running a trained machine-learning model over many inputs together, rather than answering each input as it arrives. Grouping inputs lets accelerators reuse each loaded set of weights across the whole group, which raises throughput and cuts cost per prediction at the price of waiting time. It suits offline work such as embedding corpora, scoring datasets and bulk generation with large language models, where a result is needed in minutes or hours rather than milliseconds.

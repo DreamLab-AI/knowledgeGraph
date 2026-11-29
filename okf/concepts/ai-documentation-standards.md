@@ -4,7 +4,7 @@ type: Class
 title: AI Documentation Standards
 resource: urn:ngm:class:ai-documentation-standards
 domain: artificial-intelligence
-description: AI Documentation Standards are structured frameworks and templates for comprehensively documenting AI systems, datasets, and models to ensure transparency, accountability, reproducibility, and informed stakeholder decision-making throughout the AI lifecycle.
+description: AI documentation standards are the structured templates, schemas and regulatory requirements used to record what an AI system, model or dataset is, how it was built, how it was evaluated and where it should not be used. They include voluntary artefacts such as model cards and datasheets, management-system and risk standards, and legal obligations such as the technical documentation required of hig
 maturity: established
 quality: 0.92
 is-a:
@@ -62,7 +62,7 @@ uses:
   - urn:ngm:class:documentation-as-code
   - urn:ngm:class:model-context-protocol
   - urn:ngm:class:documentation-standards
-  - urn:ngm:class:ai-transparency-framework
+  - urn:ngm:class:transparency
 supports:
   - urn:ngm:class:explainable-ai
   - urn:ngm:class:ai-safety
@@ -78,8 +78,6 @@ standardizedBy:
   - urn:ngm:class:eu-ai-act
   - urn:ngm:class:iso-iec-23053
 relatedTo:
-  - urn:ngm:class:documentation-standards
-  - urn:ngm:class:ai-governance-framework
   - urn:ngm:class:eu-ai-act
   - urn:ngm:class:iso-iec-23053
   - urn:ngm:class:iso-iec-42001
@@ -87,14 +85,14 @@ relatedTo:
   - urn:ngm:class:nist-ai-risk-management-framework
   - urn:ngm:class:gdpr
   - urn:ngm:class:model-cards-mitchell-et-al
-  - urn:ngm:class:ai-transparency-framework
+  - urn:ngm:class:transparency
   - urn:ngm:class:ai-ecosystem
   - urn:ngm:class:ai-ethics-board
   - urn:ngm:class:algorithmic-transparency-index
   - urn:ngm:class:ai-governance-law-and-privacy
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:30:00Z"}
 ---
 
 # AI Documentation Standards
 
-AI Documentation Standards are structured frameworks and templates for comprehensively documenting AI systems, datasets, and models to ensure transparency, accountability, reproducibility, and informed stakeholder decision-making throughout the AI lifecycle.
+AI documentation standards are the structured templates, schemas and regulatory requirements used to record what an AI system, model or dataset is, how it was built, how it was evaluated and where it should not be used. They include voluntary artefacts such as model cards and datasheets, management-system and risk standards, and legal obligations such as the technical documentation required of high-risk systems under the EU AI Act.

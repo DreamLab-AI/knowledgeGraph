@@ -38,10 +38,6 @@
       {
         "id": "urn:ngm:class:high-bandwidth-memory",
         "label": "High Bandwidth Memory"
-      },
-      {
-        "id": "urn:ngm:class:cuda",
-        "label": "CUDA Kernel"
       }
     ],
     "requires": [
@@ -92,8 +88,8 @@
     "implements": [],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:tpu",
-        "label": "TPU"
+        "id": "urn:ngm:class:tensor-processing-unit",
+        "label": "Tensor Processing Unit"
       },
       {
         "id": "urn:ngm:class:cpu-compute",
@@ -287,8 +283,8 @@
         "label": "Cloud Computing"
       },
       {
-        "id": "urn:ngm:class:distributed-systems",
-        "label": "Distributed Systems"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       },
       {
         "id": "urn:ngm:class:orchestration",
@@ -391,6 +387,10 @@
       {
         "id": "urn:ngm:class:serverless-architecture",
         "label": "Serverless Computing"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
       }
     ],
     "supports": [
@@ -437,8 +437,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -478,6 +478,10 @@
   },
   "wikilinks": [],
   "backlinks": [
+    {
+      "slug": "3-d-gaussian-splatting",
+      "label": "3D Gaussian Splatting"
+    },
     {
       "slug": "3-d-generation",
       "label": "3D Generation"
@@ -519,8 +523,8 @@
       "label": "Artificial Intelligence Research"
     },
     {
-      "slug": "attention",
-      "label": "Attention"
+      "slug": "attention-mechanism",
+      "label": "Attention Mechanism"
     },
     {
       "slug": "audio-generation",
@@ -599,8 +603,8 @@
       "label": "Deepfakes and fraudulent content"
     },
     {
-      "slug": "diffusion-models",
-      "label": "Diffusion Models"
+      "slug": "diffusion-model",
+      "label": "Diffusion Model"
     },
     {
       "slug": "fsdp",
@@ -611,16 +615,12 @@
       "label": "Face Swap"
     },
     {
-      "slug": "gaussian-splatting",
-      "label": "Gaussian Splatting"
-    },
-    {
       "slug": "generative-ai",
       "label": "Generative AI"
     },
     {
-      "slug": "generative-adversarial-networks",
-      "label": "Generative Adversarial Networks"
+      "slug": "generative-adversarial-network",
+      "label": "Generative Adversarial Network"
     },
     {
       "slug": "graphics-api",
@@ -639,6 +639,10 @@
       "label": "Image and Video Restoration"
     },
     {
+      "slug": "inference-orchestration-system",
+      "label": "Inference Orchestration System"
+    },
+    {
       "slug": "inpainting",
       "label": "Inpainting"
     },
@@ -649,6 +653,10 @@
     {
       "slug": "large-language-model",
       "label": "Large Language Model"
+    },
+    {
+      "slug": "latent-diffusion-pipeline",
+      "label": "Latent Diffusion Pipeline"
     },
     {
       "slug": "light-field",
@@ -691,8 +699,8 @@
       "label": "Scene Capture and Reconstruction"
     },
     {
-      "slug": "transformers",
-      "label": "Transformers"
+      "slug": "transformer-architecture",
+      "label": "Transformer Architecture"
     },
     {
       "slug": "translation",

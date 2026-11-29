@@ -13,7 +13,7 @@ is-a:
 requires:
   - urn:ngm:class:matching-algorithm
   - urn:ngm:class:trust-mechanism
-  - urn:ngm:class:smart-contracts
+  - urn:ngm:class:smart-contract
 enables:
   - urn:ngm:class:peer-to-peer-trading
   - urn:ngm:class:virtual-economy

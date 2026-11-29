@@ -24,7 +24,6 @@ enables:
 dependsOn:
   - urn:ngm:class:climate-policy
   - urn:ngm:class:multilateral-development-banks
-  - urn:ngm:class:climate-policy
 contrastsWith:
   - urn:ngm:class:fossil-fuel-subsidies
 bridgesTo:
@@ -38,7 +37,6 @@ supports:
 standardizedBy:
   - urn:ngm:class:paris-agreement
   - urn:ngm:class:unfccc
-  - urn:ngm:class:eu-taxonomy
   - urn:ngm:class:eu-taxonomy
 partOf:
   - urn:ngm:class:green-finance

@@ -160,12 +160,12 @@
         "label": "SAML Protocol"
       },
       {
-        "id": "urn:ngm:class:identity-provider",
-        "label": "Identity Provider"
+        "id": "urn:ngm:class:ai-provider",
+        "label": "Service Provider"
       },
       {
-        "id": "urn:ngm:class:provider",
-        "label": "Service Provider"
+        "id": "urn:ngm:class:identity-provider",
+        "label": "Identity Provider"
       },
       {
         "id": "urn:ngm:class:security-assertion",
@@ -176,8 +176,8 @@
         "label": "Trust Framework"
       },
       {
-        "id": "urn:ngm:class:decentralised-identifier",
-        "label": "Decentralised Identifier"
+        "id": "urn:ngm:class:audit-trail",
+        "label": "Audit Trail"
       }
     ],
     "requires": [
@@ -190,6 +190,14 @@
         "label": "XML"
       },
       {
+        "id": "urn:ngm:class:xml-digital-signature",
+        "label": "XML Digital Signature"
+      },
+      {
+        "id": "urn:ngm:class:xml-encryption",
+        "label": "XML Encryption"
+      },
+      {
         "id": "urn:ngm:class:authentication-standards",
         "label": "Authentication Standards"
       },
@@ -198,20 +206,12 @@
         "label": "Digital Certificates"
       },
       {
+        "id": "urn:ngm:class:api-gateway",
+        "label": "API Gateway"
+      },
+      {
         "id": "urn:ngm:class:cryptographic-key-management",
         "label": "Cryptographic Key Management"
-      },
-      {
-        "id": "urn:ngm:class:data-centre",
-        "label": "Data Center"
-      },
-      {
-        "id": "urn:ngm:class:hardware",
-        "label": "Hardware"
-      },
-      {
-        "id": "urn:ngm:class:operating-system",
-        "label": "Operating System"
       }
     ],
     "enables": [
@@ -232,30 +232,54 @@
         "label": "Zero Trust Architecture"
       },
       {
+        "id": "urn:ngm:class:audit-trail",
+        "label": "Audit Trail"
+      },
+      {
+        "id": "urn:ngm:class:passwordless-authentication",
+        "label": "Passwordless Authentication"
+      },
+      {
         "id": "urn:ngm:class:privacy-preserving-authentication",
         "label": "Privacy-Preserving Authentication"
       },
       {
-        "id": "urn:ngm:class:self-sovereign-identity",
-        "label": "Self Sovereign Identity"
-      },
-      {
-        "id": "urn:ngm:class:zero-knowledge-proof",
-        "label": "Zero-Knowledge Proof"
-      },
-      {
-        "id": "urn:ngm:class:artificial-intelligence",
-        "label": "Artificial Intelligence"
+        "id": "urn:ngm:class:privileged-access-management",
+        "label": "Privileged Access Management"
       }
     ],
     "dependsOn": [
+      {
+        "id": "urn:ngm:class:api-gateway",
+        "label": "API Gateway"
+      },
       {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger-technology",
-        "label": "Distributed Ledger Technology"
+        "id": "urn:ngm:class:cryptographic-protocol",
+        "label": "Cryptographic Protocol"
+      },
+      {
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
+      },
+      {
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
+      },
+      {
+        "id": "urn:ngm:class:graph-database",
+        "label": "Graph Database"
+      },
+      {
+        "id": "urn:ngm:class:metadata-management",
+        "label": "Metadata Management"
+      },
+      {
+        "id": "urn:ngm:class:public-key-infrastructure",
+        "label": "Public Key Infrastructure"
       }
     ],
     "implements": [
@@ -264,12 +288,32 @@
         "label": "Identity Federation"
       },
       {
+        "id": "urn:ngm:class:fapi-2-0",
+        "label": "FAPI 2.0"
+      },
+      {
+        "id": "urn:ngm:class:fido2",
+        "label": "FIDO2"
+      },
+      {
+        "id": "urn:ngm:class:ldap",
+        "label": "LDAP"
+      },
+      {
+        "id": "urn:ngm:class:oauth-2-0",
+        "label": "OAuth 2.0"
+      },
+      {
         "id": "urn:ngm:class:open-id-connect",
         "label": "OpenID Connect"
       },
       {
-        "id": "urn:ngm:class:w3-c-did-specification",
-        "label": "W3C DID Specification"
+        "id": "urn:ngm:class:saml",
+        "label": "SAML"
+      },
+      {
+        "id": "urn:ngm:class:scim-2-0",
+        "label": "SCIM 2.0"
       }
     ],
     "contrastsWith": [
@@ -286,6 +330,10 @@
         "label": "OpenID Connect"
       },
       {
+        "id": "urn:ngm:class:ws-federation",
+        "label": "WS-Federation"
+      },
+      {
         "id": "urn:ngm:class:centralised-identity",
         "label": "Centralised Identity"
       },
@@ -294,12 +342,12 @@
         "label": "Siloed Identity"
       },
       {
-        "id": "urn:ngm:class:federated-identity",
-        "label": "Federated Identity"
+        "id": "urn:ngm:class:decentralised-identity",
+        "label": "Decentralised Identity"
       },
       {
-        "id": "urn:ngm:class:application-layer",
-        "label": "Application Layer"
+        "id": "urn:ngm:class:federated-identity",
+        "label": "Federated Identity"
       }
     ],
     "bridgesTo": [
@@ -310,6 +358,10 @@
       {
         "id": "urn:ngm:class:decentralised-identity",
         "label": "Decentralised Identity"
+      },
+      {
+        "id": "urn:ngm:class:zero-trust-architecture",
+        "label": "Zero Trust Architecture"
       },
       {
         "id": "urn:ngm:class:self-sovereign-identity",
@@ -330,13 +382,13 @@
       {
         "id": "urn:ngm:class:data",
         "label": "Data"
-      },
-      {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
       }
     ],
     "uses": [
+      {
+        "id": "urn:ngm:class:http",
+        "label": "HTTP"
+      },
       {
         "id": "urn:ngm:class:http-post-binding",
         "label": "HTTP POST Binding"
@@ -344,6 +396,14 @@
       {
         "id": "urn:ngm:class:http-redirect-binding",
         "label": "HTTP Redirect Binding"
+      },
+      {
+        "id": "urn:ngm:class:soap",
+        "label": "SOAP"
+      },
+      {
+        "id": "urn:ngm:class:transport-layer-security",
+        "label": "Transport Layer Security"
       },
       {
         "id": "urn:ngm:class:xml-encryption",
@@ -356,18 +416,6 @@
       {
         "id": "urn:ngm:class:cryptographic-signature",
         "label": "Cryptographic Signature"
-      },
-      {
-        "id": "urn:ngm:class:json-data-interchange-format-web-token",
-        "label": "JSON Web Token"
-      },
-      {
-        "id": "urn:ngm:class:oauth-2-0",
-        "label": "OAuth 2.0"
-      },
-      {
-        "id": "urn:ngm:class:open-id-connect",
-        "label": "OpenID Connect"
       }
     ],
     "supports": [
@@ -388,20 +436,20 @@
         "label": "User Provisioning"
       },
       {
+        "id": "urn:ngm:class:cloud-computing",
+        "label": "Cloud Computing"
+      },
+      {
         "id": "urn:ngm:class:data-protection",
         "label": "Data Protection"
       },
       {
-        "id": "urn:ngm:class:regulatory-compliance",
-        "label": "Regulatory Compliance"
+        "id": "urn:ngm:class:decentralised-identity",
+        "label": "Decentralised Identity"
       },
       {
-        "id": "urn:ngm:class:fault-tolerance",
-        "label": "Fault Tolerance"
-      },
-      {
-        "id": "urn:ngm:class:high-availability",
-        "label": "High Availability"
+        "id": "urn:ngm:class:dev-sec-ops",
+        "label": "DevSecOps"
       }
     ],
     "standardizedBy": [
@@ -422,20 +470,20 @@
         "label": "OpenID Foundation"
       },
       {
+        "id": "urn:ngm:class:fido-alliance",
+        "label": "FIDO Alliance"
+      },
+      {
         "id": "urn:ngm:class:iso-iec-24760",
         "label": "ISO-IEC 24760"
       },
       {
+        "id": "urn:ngm:class:nist",
+        "label": "NIST"
+      },
+      {
         "id": "urn:ngm:class:world-wide-web-consortium",
         "label": "World Wide Web Consortium"
-      },
-      {
-        "id": "urn:ngm:class:iso-iec",
-        "label": "ISO/IEC"
-      },
-      {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
       }
     ],
     "partOf": [
@@ -446,6 +494,22 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:access-control",
+        "label": "Access Control"
+      },
+      {
+        "id": "urn:ngm:class:ai-provider",
+        "label": "Service Provider"
+      },
+      {
+        "id": "urn:ngm:class:attribute-based-access-control",
+        "label": "Attribute-Based Access Control"
+      },
+      {
+        "id": "urn:ngm:class:directory-service",
+        "label": "Directory Services"
+      },
+      {
         "id": "urn:ngm:class:identity-and-access-management",
         "label": "Access Management"
       },
@@ -454,28 +518,12 @@
         "label": "Identity Management"
       },
       {
-        "id": "urn:ngm:class:zero-trust",
-        "label": "Zero Trust"
-      },
-      {
         "id": "urn:ngm:class:zero-trust-architecture",
         "label": "Zero Trust"
       },
       {
-        "id": "urn:ngm:class:directory-service",
-        "label": "Directory Services"
-      },
-      {
-        "id": "urn:ngm:class:privileged-access-management",
-        "label": "Privilege Access Management"
-      },
-      {
-        "id": "urn:ngm:class:scim",
-        "label": "SCIM"
-      },
-      {
-        "id": "urn:ngm:class:access-control",
-        "label": "Access Control"
+        "id": "urn:ngm:class:federated-credential-exchange",
+        "label": "Federated Credential Exchange"
       }
     ]
   },

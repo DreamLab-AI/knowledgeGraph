@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:ontology-mesh/1"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A technique for aligning language models with human preferences by training a reward model from human rankings of outputs and using reinforcement learning (typically PPO) to optimise the policy towards maximising predicted human preference. RLHF enables models to learn complex alignment objectives that are difficult to specify explicitly, forming a three-stage pipeline of supervised fine-tuning, reward model training, and RL optimisation.",
+  "definition": "Reinforcement learning from human feedback (RLHF) is a post-training method that aligns a model with human preferences by learning a reward signal from human judgements, usually rankings of alternative outputs, and then optimising the model against that signal with reinforcement learning. It was developed for control tasks and then adopted for language models, where it turned raw pretrained systems into instruction-following assistants. Since 2024 its components have been simplified, replaced or supplemented by direct preference optimisation, AI feedback and verifiable rewards.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-alignment",
@@ -140,16 +140,12 @@
         "label": "Large Language Model"
       },
       {
-        "id": "urn:ngm:class:kl-divergence",
+        "id": "urn:ngm:class:kullback-leibler-divergence",
         "label": "KL Divergence"
       },
       {
         "id": "urn:ngm:class:preference-data",
         "label": "Preference Data"
-      },
-      {
-        "id": "urn:ngm:class:human-annotation",
-        "label": "Human Annotation"
       },
       {
         "id": "urn:ngm:class:human-annotation",
@@ -197,14 +193,6 @@
       {
         "id": "urn:ngm:class:policy-gradient-methods",
         "label": "Policy Gradient"
-      },
-      {
-        "id": "urn:ngm:class:policy-gradient-methods",
-        "label": "Policy Gradient"
-      },
-      {
-        "id": "urn:ngm:class:instructgpt",
-        "label": "InstructGPT"
       }
     ]
   },
@@ -237,6 +225,14 @@
         "label": "Constitutional AI"
       },
       {
+        "id": "urn:ngm:class:corrigibility",
+        "label": "Corrigibility"
+      },
+      {
+        "id": "urn:ngm:class:reward-modelling",
+        "label": "Reward Modelling"
+      },
+      {
         "id": "urn:ngm:class:scalable-oversight",
         "label": "Scalable Oversight"
       },
@@ -249,12 +245,18 @@
         "label": "AI Alignment"
       },
       {
-        "id": "urn:ngm:class:corrigibility",
-        "label": "Corrigibility"
-      },
-      {
         "id": "urn:ngm:class:formal-verification",
         "label": "Formal Verification"
+      },
+      {
+        "id": "urn:ngm:class:interpretability",
+        "label": "Interpretability"
+      }
+    ],
+    "requires": [
+      {
+        "id": "urn:ngm:class:human-oversight",
+        "label": "Human Oversight"
       },
       {
         "id": "urn:ngm:class:interpretability",
@@ -263,12 +265,6 @@
       {
         "id": "urn:ngm:class:mechanistic-interpretability",
         "label": "Mechanistic Interpretability"
-      }
-    ],
-    "requires": [
-      {
-        "id": "urn:ngm:class:human-oversight",
-        "label": "Human Oversight"
       },
       {
         "id": "urn:ngm:class:reward-modelling",
@@ -283,23 +279,23 @@
         "label": "Formal Verification"
       },
       {
-        "id": "urn:ngm:class:interpretability",
-        "label": "Interpretability"
-      },
-      {
         "id": "urn:ngm:class:robustness",
         "label": "Robustness"
       },
       {
         "id": "urn:ngm:class:computational-infrastructure",
         "label": "Computational Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:neural-network",
-        "label": "Neural Network"
       }
     ],
     "enables": [
+      {
+        "id": "urn:ngm:class:aisi-frontier-ai-safety-framework",
+        "label": "AISI Frontier AI Safety Framework"
+      },
+      {
+        "id": "urn:ngm:class:responsible-ai",
+        "label": "Responsible AI"
+      },
       {
         "id": "urn:ngm:class:safe-ai-deployment",
         "label": "Safe AI Deployment"
@@ -317,30 +313,30 @@
         "label": "Model Evaluation"
       },
       {
-        "id": "urn:ngm:class:responsible-ai",
-        "label": "Responsible AI"
-      },
-      {
         "id": "urn:ngm:class:autonomous-system",
         "label": "Autonomous System"
       },
       {
         "id": "urn:ngm:class:decision-support",
         "label": "Decision Support"
-      },
-      {
-        "id": "urn:ngm:class:intelligent-automation",
-        "label": "Intelligent Automation"
       }
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:ai-system",
-        "label": "AI System"
-      },
-      {
         "id": "urn:ngm:class:deep-learning",
         "label": "Deep Learning"
+      },
+      {
+        "id": "urn:ngm:class:mechanistic-interpretability",
+        "label": "Mechanistic Interpretability"
+      },
+      {
+        "id": "urn:ngm:class:sparse-autoencoders",
+        "label": "Sparse Autoencoder"
+      },
+      {
+        "id": "urn:ngm:class:ai-system",
+        "label": "AI System"
       },
       {
         "id": "urn:ngm:class:value-alignment",
@@ -355,16 +351,20 @@
       {
         "id": "urn:ngm:class:direct-preference-optimisation",
         "label": "Direct Preference Optimisation"
+      },
+      {
+        "id": "urn:ngm:class:inverse-reinforcement-learning",
+        "label": "Inverse Reinforcement Learning"
       }
     ],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:instrumental-convergence",
-        "label": "Instrumental Convergence"
+        "id": "urn:ngm:class:alignment-faking",
+        "label": "Alignment Faking"
       },
       {
-        "id": "urn:ngm:class:ai-capabilities-research",
-        "label": "AI Capabilities Research"
+        "id": "urn:ngm:class:instrumental-convergence",
+        "label": "Instrumental Convergence"
       },
       {
         "id": "urn:ngm:class:mesa-optimisation",
@@ -373,16 +373,28 @@
       {
         "id": "urn:ngm:class:reward-hacking",
         "label": "Reward Hacking"
+      },
+      {
+        "id": "urn:ngm:class:sycophancy",
+        "label": "Sycophancy"
+      },
+      {
+        "id": "urn:ngm:class:ai-capabilities-research",
+        "label": "AI Capabilities Research"
       }
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:ai-agent-system",
-        "label": "AI Agent System"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
         "id": "urn:ngm:class:ethics",
         "label": "Ethics"
+      },
+      {
+        "id": "urn:ngm:class:human-oversight",
+        "label": "Human Oversight"
       },
       {
         "id": "urn:ngm:class:autonomous-robot",
@@ -403,13 +415,13 @@
       {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
-      },
-      {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
       }
     ],
     "uses": [
+      {
+        "id": "urn:ngm:class:debate",
+        "label": "Debate"
+      },
       {
         "id": "urn:ngm:class:direct-preference-optimisation",
         "label": "Direct Preference Optimisation"
@@ -419,22 +431,46 @@
         "label": "Interpretability"
       },
       {
+        "id": "urn:ngm:class:iterated-amplification",
+        "label": "Iterated Amplification"
+      },
+      {
+        "id": "urn:ngm:class:model-evaluation",
+        "label": "Model Evaluation"
+      },
+      {
+        "id": "urn:ngm:class:preference-learning",
+        "label": "Preference Learning"
+      },
+      {
         "id": "urn:ngm:class:red-teaming",
         "label": "Red Teaming"
       },
       {
-        "id": "urn:ngm:class:adversarial-machine-learning",
-        "label": "Adversarial Machine Learning"
-      },
-      {
-        "id": "urn:ngm:class:sparse-autoencoders",
-        "label": "Sparse Autoencoder"
+        "id": "urn:ngm:class:reward-model",
+        "label": "Reward Model"
       }
     ],
     "supports": [
       {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
+      },
+      {
+        "id": "urn:ngm:class:ai-governance-framework",
+        "label": "AI Governance Framework"
+      },
+      {
+        "id": "urn:ngm:class:ai-regulation",
+        "label": "AI Regulation"
+      },
+      {
+        "id": "urn:ngm:class:eu-ai-act",
+        "label": "EU AI Act"
+      },
+      {
+        "id": "urn:ngm:class:nist-ai-risk-management-framework",
+        "label": "NIST AI Risk Management Framework"
       },
       {
         "id": "urn:ngm:class:responsible-ai",
@@ -445,16 +481,8 @@
         "label": "AI Ethics"
       },
       {
-        "id": "urn:ngm:class:ai-regulation",
-        "label": "AI Regulation"
-      },
-      {
         "id": "urn:ngm:class:explainable-ai",
         "label": "Explainable AI"
-      },
-      {
-        "id": "urn:ngm:class:risk-management",
-        "label": "Risk Management"
       }
     ],
     "standardizedBy": [
@@ -485,42 +513,46 @@
         "label": "AI Safety"
       },
       {
+        "id": "urn:ngm:class:ai-safety-research",
+        "label": "AI Safety Research"
+      },
+      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
       }
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:agentic-misalignment",
+        "label": "Agentic Misalignment"
+      },
+      {
         "id": "urn:ngm:class:ai-robustness",
         "label": "AI Robustness"
       },
       {
-        "id": "urn:ngm:class:explainable-ai",
-        "label": "Explainable AI"
-      },
-      {
-        "id": "urn:ngm:class:mesa-optimisation",
-        "label": "Mesa-Optimisation"
-      },
-      {
-        "id": "urn:ngm:class:ai-regulation",
-        "label": "AI Regulation"
-      },
-      {
-        "id": "urn:ngm:class:ai-security-institute",
-        "label": "AI Security Institute"
+        "id": "urn:ngm:class:ai-safety-research",
+        "label": "AI Safety Research"
       },
       {
         "id": "urn:ngm:class:apollo-research",
         "label": "Apollo Research"
       },
       {
-        "id": "urn:ngm:class:autonomous-robot",
-        "label": "Autonomous Robot"
+        "id": "urn:ngm:class:bletchley-declaration",
+        "label": "Bletchley Declaration"
       },
       {
-        "id": "urn:ngm:class:corrigibility",
-        "label": "Corrigibility"
+        "id": "urn:ngm:class:distributional-shift",
+        "label": "Distributional Shift"
+      },
+      {
+        "id": "urn:ngm:class:existential-risk",
+        "label": "Existential Risk"
+      },
+      {
+        "id": "urn:ngm:class:explainable-ai",
+        "label": "Explainable AI"
       }
     ]
   },
@@ -532,16 +564,16 @@
   ],
   "backlinks": [
     {
+      "slug": "ai-alignment",
+      "label": "AI Alignment"
+    },
+    {
       "slug": "ai-companies",
       "label": "AI Companies"
     },
     {
-      "slug": "ai-evaluation",
-      "label": "AI Evaluation"
-    },
-    {
-      "slug": "ai-model-development",
-      "label": "AI Model Development"
+      "slug": "ai-development",
+      "label": "AI Development"
     },
     {
       "slug": "ai-model",
@@ -564,10 +596,6 @@
       "label": "AI companions"
     },
     {
-      "slug": "ai-companions",
-      "label": "AI companions"
-    },
-    {
       "slug": "action-space",
       "label": "Action Space"
     },
@@ -584,12 +612,8 @@
       "label": "Affective Computing"
     },
     {
-      "slug": "agents",
-      "label": "Agents"
-    },
-    {
-      "slug": "alignment",
-      "label": "Alignment"
+      "slug": "agent",
+      "label": "Agent"
     },
     {
       "slug": "answer-ai",
@@ -600,16 +624,12 @@
       "label": "anthropic"
     },
     {
-      "slug": "anthropic",
-      "label": "anthropic"
-    },
-    {
       "slug": "artificial-general-intelligence",
       "label": "Artificial General Intelligence"
     },
     {
-      "slug": "attention-mechanisms",
-      "label": "Attention Mechanisms"
+      "slug": "attention-mechanism",
+      "label": "Attention Mechanism"
     },
     {
       "slug": "audio-generation",
@@ -628,8 +648,8 @@
       "label": "CLI Multi-Agent Systems"
     },
     {
-      "slug": "chatbots",
-      "label": "Chatbots"
+      "slug": "chatbot",
+      "label": "Chatbot"
     },
     {
       "slug": "classifier-free-guidance",
@@ -720,6 +740,10 @@
       "label": "Function Calling"
     },
     {
+      "slug": "goodhart-s-law",
+      "label": "Goodhart's Law"
+    },
+    {
       "slug": "history-and-path-to-agi",
       "label": "History and Path to AGI"
     },
@@ -744,12 +768,16 @@
       "label": "Jailbreaking"
     },
     {
-      "slug": "jailbreaking",
-      "label": "Jailbreaking"
+      "slug": "logistic-regression",
+      "label": "Logistic Regression"
     },
     {
       "slug": "machine-learning-techniques-survey",
       "label": "Machine Learning Techniques Survey"
+    },
+    {
+      "slug": "model-evaluation",
+      "label": "Model Evaluation"
     },
     {
       "slug": "model-training",
@@ -780,12 +808,16 @@
       "label": "Proprietary Large Language Models"
     },
     {
-      "slug": "safety-and-alignment",
-      "label": "Safety and alignment"
+      "slug": "response-generation",
+      "label": "Response Generation"
     },
     {
       "slug": "safety-and-alignment",
       "label": "Safety and alignment"
+    },
+    {
+      "slug": "sequential-decision-making",
+      "label": "Sequential Decision Making"
     },
     {
       "slug": "singularity",
@@ -798,11 +830,117 @@
     {
       "slug": "training-and-fine-tuning",
       "label": "Training and fine tuning"
+    },
+    {
+      "slug": "zero-redundancy-optimiser",
+      "label": "ZeRO Redundancy Optimiser"
     }
   ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1706.03741"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2504.12501"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2203.02155"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1707.06347"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2210.10760"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://arxiv.org/html/2504.12501v6"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1145/1597735.1597748"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1811.06521"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1909.08593"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2009.01325"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2204.05862"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2307.15217"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2307.09288"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2604.02507"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2212.08073"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2309.00267"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2411.15124"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2402.03300"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://www.nature.com/articles/s41586-025-09422-z"
+    },
+    {
+      "id": "20",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2310.13548"
+    }
+  ]
 }

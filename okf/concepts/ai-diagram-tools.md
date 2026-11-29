@@ -4,7 +4,7 @@ type: Class
 title: AI Diagram Tools
 resource: urn:ngm:class:ai-diagram-tools
 domain: artificial-intelligence
-description: AI Diagram Tools are a class of generative AI applications that translate natural-language descriptions, source code, screenshots, or structured specifications into machine-renderable diagram artefacts (flowcharts, sequence diagrams, entity-relationship models, class diagrams, mind maps, architec...
+description: AI diagram tools are generative AI applications that turn natural-language descriptions, source files, documents or images into editable diagrams such as flowcharts, sequence diagrams, entity-relationship models and architecture views. Most use a large language model to write a declarative diagram grammar, typically Mermaid, PlantUML, Graphviz DOT or D2, which a deterministic layout engine then re
 maturity: established
 quality: 0.52
 is-a:
@@ -25,8 +25,6 @@ hasPart:
 requires:
   - urn:ngm:class:large-language-model
   - urn:ngm:class:layout-engine
-  - urn:ngm:class:markdown-diagramming-as-code-tool
-  - urn:ngm:class:large-language-model
   - urn:ngm:class:markdown-diagramming-as-code-tool
   - urn:ngm:class:browser-runtime
   - urn:ngm:class:diagram-specification-language
@@ -74,18 +72,14 @@ supports:
   - urn:ngm:class:technical-documentation
   - urn:ngm:class:knowledge-graph-construction
   - urn:ngm:class:software-architecture-documentation
-  - urn:ngm:class:technical-documentation
   - urn:ngm:class:system-design-interview-prep
   - urn:ngm:class:diagram-driven-development
 standardizedBy:
   - urn:ngm:class:c4-model
   - urn:ngm:class:markdown-diagramming-as-code-tool
   - urn:ngm:class:structurizr-dsl
-  - urn:ngm:class:markdown-diagramming-as-code-tool
   - urn:ngm:class:plantuml-standard
   - urn:ngm:class:omg-uml-2-5
-  - urn:ngm:class:c4-model
-  - urn:ngm:class:structurizr-dsl
 relatedTo:
   - urn:ngm:class:c4-model
   - urn:ngm:class:claude
@@ -96,13 +90,10 @@ relatedTo:
   - urn:ngm:class:eraser-diagramgpt
   - urn:ngm:class:whimsical-ai
   - urn:ngm:class:lucidchart-ai
-  - urn:ngm:class:miro
   - urn:ngm:class:napkin-ai
-  - urn:ngm:class:markdown-diagramming-as-code-tool
-  - urn:ngm:class:claude
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:12:19Z"}
 ---
 
 # AI Diagram Tools
 
-AI Diagram Tools are a class of generative AI applications that translate natural-language descriptions, source code, screenshots, or structured specifications into machine-renderable diagram artefacts (flowcharts, sequence diagrams, entity-relationship models, class diagrams, mind maps, architec...
+AI diagram tools are generative AI applications that turn natural-language descriptions, source files, documents or images into editable diagrams such as flowcharts, sequence diagrams, entity-relationship models and architecture views. Most use a large language model to write a declarative diagram grammar, typically Mermaid, PlantUML, Graphviz DOT or D2, which a deterministic layout engine then renders, so the result stays editable text rather than a flat picture.

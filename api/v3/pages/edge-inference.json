@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "The execution of machine learning model inference on local edge devices rather than in centralised cloud infrastructure, close to where data is generated, enabling low-latency, privacy-preserving and bandwidth-efficient AI applications.",
+  "definition": "Edge inference is the execution of a trained machine-learning model on or near the device that produces the data, such as a phone, microcontroller, camera, vehicle or gateway, instead of in a centralised cloud data centre. It trades the elastic compute of the cloud for lower latency, offline operation, reduced bandwidth and tighter control of personal data, and it depends on model compression, specialised accelerators and portable runtimes to fit models within tight memory and power budgets.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:edge-ai",
@@ -32,20 +32,16 @@
   ],
   "entityType": "Class",
   "qualityScore": 0.72,
-  "maturity": "growing",
+  "maturity": "emerging",
   "relationships": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:neural-network-quantisation",
+        "id": "urn:ngm:class:quantisation",
         "label": "Model Quantisation"
       },
       {
-        "id": "urn:ngm:class:model-pruning",
-        "label": "Model Pruning"
-      },
-      {
-        "id": "urn:ngm:class:neural-network-quantisation",
-        "label": "Model Quantisation"
+        "id": "urn:ngm:class:pruning",
+        "label": "Pruning"
       },
       {
         "id": "urn:ngm:class:knowledge-distillation",
@@ -82,7 +78,7 @@
         "label": "Knowledge Distillation"
       },
       {
-        "id": "urn:ngm:class:neural-network-quantisation",
+        "id": "urn:ngm:class:quantisation",
         "label": "Neural Network Compression"
       },
       {
@@ -128,12 +124,8 @@
         "label": "Edge AI"
       },
       {
-        "id": "urn:ngm:class:real-time-ai-inference",
-        "label": "Real-Time AI Inference"
-      },
-      {
-        "id": "urn:ngm:class:on-device-inference",
-        "label": "On-Device Privacy"
+        "id": "urn:ngm:class:real-time-inference",
+        "label": "Real-Time Inference"
       },
       {
         "id": "urn:ngm:class:federated-learning",
@@ -191,10 +183,6 @@
       }
     ],
     "implements": [
-      {
-        "id": "urn:ngm:class:inference",
-        "label": "Machine Learning Inference"
-      },
       {
         "id": "urn:ngm:class:inference",
         "label": "Machine Learning Inference"
@@ -304,8 +292,8 @@
         "label": "Computer Vision"
       },
       {
-        "id": "urn:ngm:class:speech-recognition",
-        "label": "Speech Recognition"
+        "id": "urn:ngm:class:automatic-speech-recognition",
+        "label": "Automatic Speech Recognition"
       }
     ],
     "standardizedBy": [
@@ -465,9 +453,9 @@
       "slug": "network-function-virtualization"
     },
     {
-      "id": "urn:ngm:class:distributed-systems",
-      "label": "Distributed Systems",
-      "slug": "distributed-systems"
+      "id": "urn:ngm:class:distributed-system",
+      "label": "Distributed System",
+      "slug": "distributed-system"
     },
     {
       "id": "urn:ngm:class:network-architecture",
@@ -478,18 +466,21 @@
       "id": "urn:ngm:class:ai-model-architecture",
       "label": "AI Model Architecture",
       "slug": "ai-model-architecture"
-    },
-    {
-      "id": "urn:ngm:class:digital-infrastructure",
-      "label": "Digital Infrastructure",
-      "slug": "digital-infrastructure"
     }
   ],
   "inheritedRelations": {
     "hasPart": [
       {
+        "id": "urn:ngm:class:edge-ai-accelerator",
+        "label": "Edge AI Accelerator"
+      },
+      {
         "id": "urn:ngm:class:edge-deployment",
         "label": "Edge Deployment"
+      },
+      {
+        "id": "urn:ngm:class:embedded-system",
+        "label": "Embedded System"
       },
       {
         "id": "urn:ngm:class:federated-learning",
@@ -500,126 +491,118 @@
         "label": "Hardware Acceleration"
       },
       {
+        "id": "urn:ngm:class:iot-gateway",
+        "label": "IoT Gateway"
+      },
+      {
         "id": "urn:ngm:class:model-compression",
         "label": "Model Compression"
       },
       {
-        "id": "urn:ngm:class:neural-processing-unit",
-        "label": "Neural Processing Unit"
-      },
-      {
-        "id": "urn:ngm:class:forward-pass",
-        "label": "Forward Pass"
-      },
-      {
-        "id": "urn:ngm:class:post-processing",
-        "label": "Post Processing"
-      },
-      {
-        "id": "urn:ngm:class:token-generation",
-        "label": "Token Generation"
+        "id": "urn:ngm:class:model-compression-for-edge",
+        "label": "Model Compression for Edge"
       }
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:fault-tolerance",
-        "label": "Partial Failure Tolerance"
+        "id": "urn:ngm:class:embedded-ai-frameworks",
+        "label": "Embedded AI Frameworks"
       },
       {
-        "id": "urn:ngm:class:identity-and-naming",
-        "label": "Identity and Naming"
+        "id": "urn:ngm:class:machine-learning",
+        "label": "Machine Learning"
       },
       {
-        "id": "urn:ngm:class:message-passing",
-        "label": "Message Passing"
-      },
-      {
-        "id": "urn:ngm:class:network-communication",
-        "label": "Network Communication"
-      },
-      {
-        "id": "urn:ngm:class:serialisation-format",
-        "label": "Serialisation Format"
-      },
-      {
-        "id": "urn:ngm:class:time-synchronisation",
-        "label": "Time Synchronisation"
-      },
-      {
-        "id": "urn:ngm:class:5-g-network",
-        "label": "5G Network"
-      },
-      {
-        "id": "urn:ngm:class:container-runtime",
-        "label": "Container Runtime"
-      }
-    ],
-    "enables": [
-      {
-        "id": "urn:ngm:class:edge-deployment",
-        "label": "Edge Deployment"
-      },
-      {
-        "id": "urn:ngm:class:io-t-ai-integration",
-        "label": "IoT AI Integration"
-      },
-      {
-        "id": "urn:ngm:class:offline-operation",
-        "label": "Offline Operation"
-      },
-      {
-        "id": "urn:ngm:class:privacy-preserving-ai",
-        "label": "Privacy-Preserving AI"
+        "id": "urn:ngm:class:model-compression-for-edge",
+        "label": "Model Compression for Edge"
       },
       {
         "id": "urn:ngm:class:real-time-inference-at-edge",
         "label": "Real-Time Inference at Edge"
       },
       {
-        "id": "urn:ngm:class:ai-deployment",
-        "label": "AI Deployment"
+        "id": "urn:ngm:class:gpu-acceleration",
+        "label": "GPU Acceleration"
       },
       {
-        "id": "urn:ngm:class:distributed-ai-training",
-        "label": "Distributed AI Training"
-      },
-      {
-        "id": "urn:ngm:class:elastic-capacity",
-        "label": "Elastic Capacity"
-      }
-    ],
-    "dependsOn": [
-      {
-        "id": "urn:ngm:class:knowledge-distillation",
-        "label": "Knowledge Distillation"
-      },
-      {
-        "id": "urn:ngm:class:neural-architecture-search",
-        "label": "Neural Architecture Search"
-      },
-      {
-        "id": "urn:ngm:class:neural-network-quantisation",
-        "label": "Model Quantisation"
-      },
-      {
-        "id": "urn:ngm:class:compute-resources",
-        "label": "Compute Resource"
+        "id": "urn:ngm:class:inference-runtime",
+        "label": "Inference Runtime"
       },
       {
         "id": "urn:ngm:class:model-training",
         "label": "Model Training"
       },
       {
-        "id": "urn:ngm:class:neural-network",
-        "label": "Neural Network"
+        "id": "urn:ngm:class:model-weights",
+        "label": "Model Weights"
+      }
+    ],
+    "enables": [
+      {
+        "id": "urn:ngm:class:autonomous-robot",
+        "label": "Autonomous Robot"
       },
       {
-        "id": "urn:ngm:class:trained-model",
-        "label": "Trained Model"
+        "id": "urn:ngm:class:autonomous-system",
+        "label": "Autonomous System"
       },
       {
-        "id": "urn:ngm:class:byzantine-generals-problem",
-        "label": "Byzantine Generals Problem"
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
+      },
+      {
+        "id": "urn:ngm:class:edge-deployment",
+        "label": "Edge Deployment"
+      },
+      {
+        "id": "urn:ngm:class:industrial-automation",
+        "label": "Industrial Automation"
+      },
+      {
+        "id": "urn:ngm:class:io-t-ai-integration",
+        "label": "IoT AI Integration"
+      },
+      {
+        "id": "urn:ngm:class:latency-aware-edge-ai",
+        "label": "Latency-Aware Edge AI"
+      },
+      {
+        "id": "urn:ngm:class:natural-language-processing",
+        "label": "Natural Language Processing"
+      }
+    ],
+    "dependsOn": [
+      {
+        "id": "urn:ngm:class:cloud-computing",
+        "label": "Cloud Computing"
+      },
+      {
+        "id": "urn:ngm:class:knowledge-distillation",
+        "label": "Knowledge Distillation"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning",
+        "label": "Machine Learning"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-model",
+        "label": "Machine Learning Model"
+      },
+      {
+        "id": "urn:ngm:class:neural-architecture-search",
+        "label": "Neural Architecture Search"
+      },
+      {
+        "id": "urn:ngm:class:quantisation",
+        "label": "Quantisation"
+      },
+      {
+        "id": "urn:ngm:class:compute-resources",
+        "label": "Compute Resource"
+      },
+      {
+        "id": "urn:ngm:class:model-deployment",
+        "label": "Model Deployment"
       }
     ],
     "implements": [
@@ -628,35 +611,39 @@
         "label": "Edge Deployment"
       },
       {
+        "id": "urn:ngm:class:federated-learning",
+        "label": "Federated Learning"
+      },
+      {
+        "id": "urn:ngm:class:model-compression-for-edge",
+        "label": "Model Compression for Edge"
+      },
+      {
         "id": "urn:ngm:class:on-device-learning",
         "label": "On-Device Machine Learning"
+      },
+      {
+        "id": "urn:ngm:class:privacy-preserving-ai",
+        "label": "Privacy-Preserving AI"
       },
       {
         "id": "urn:ngm:class:tiny-ml",
         "label": "TinyML"
       },
       {
-        "id": "urn:ngm:class:actor-model",
-        "label": "Actor Model"
+        "id": "urn:ngm:class:distributed-inference",
+        "label": "Distributed Inference"
       },
       {
-        "id": "urn:ngm:class:bulk-synchronous-parallel",
-        "label": "Bulk Synchronous Parallel"
-      },
-      {
-        "id": "urn:ngm:class:crdt",
-        "label": "CRDT"
-      },
-      {
-        "id": "urn:ngm:class:map-reduce",
-        "label": "MapReduce"
-      },
-      {
-        "id": "urn:ngm:class:mapreduce",
-        "label": "MapReduce"
+        "id": "urn:ngm:class:model-serving",
+        "label": "Model Serving"
       }
     ],
     "contrastsWith": [
+      {
+        "id": "urn:ngm:class:centralised-ai-inference",
+        "label": "Centralised AI Inference"
+      },
       {
         "id": "urn:ngm:class:centralised-machine-learning",
         "label": "Centralised Machine Learning"
@@ -666,12 +653,16 @@
         "label": "Cloud AI"
       },
       {
+        "id": "urn:ngm:class:data-centre-ai",
+        "label": "Data Centre AI"
+      },
+      {
         "id": "urn:ngm:class:fine-tuning",
         "label": "Fine-Tuning"
       },
       {
-        "id": "urn:ngm:class:training",
-        "label": "Training"
+        "id": "urn:ngm:class:model-training",
+        "label": "Model Training"
       },
       {
         "id": "urn:ngm:class:centralised-computing",
@@ -680,20 +671,24 @@
       {
         "id": "urn:ngm:class:embarrassingly-parallel-batch",
         "label": "Embarrassingly Parallel Batch"
-      },
-      {
-        "id": "urn:ngm:class:mainframe-computing",
-        "label": "Mainframe Computing"
-      },
-      {
-        "id": "urn:ngm:class:single-machine-multiprocessing",
-        "label": "Single-Machine Multiprocessing"
       }
     ],
     "bridgesTo": [
       {
+        "id": "urn:ngm:class:5-g",
+        "label": "5G"
+      },
+      {
         "id": "urn:ngm:class:autonomous-vehicle",
         "label": "Autonomous Vehicles"
+      },
+      {
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
+      },
+      {
+        "id": "urn:ngm:class:cyber-physical-systems",
+        "label": "Cyber-Physical Systems"
       },
       {
         "id": "urn:ngm:class:digital-twin",
@@ -708,23 +703,23 @@
         "label": "Smart Manufacturing"
       },
       {
-        "id": "urn:ngm:class:edge-computing",
-        "label": "Edge Computing"
-      },
-      {
-        "id": "urn:ngm:class:spatial-ai",
-        "label": "Spatial AI"
-      },
-      {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
-      },
-      {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
+        "id": "urn:ngm:class:cloud-computing",
+        "label": "Cloud Computing"
       }
     ],
     "uses": [
+      {
+        "id": "urn:ngm:class:embedded-ai-frameworks",
+        "label": "Embedded AI Frameworks"
+      },
+      {
+        "id": "urn:ngm:class:federated-edge-learning",
+        "label": "Federated Edge Learning"
+      },
+      {
+        "id": "urn:ngm:class:federated-learning",
+        "label": "Federated Learning"
+      },
       {
         "id": "urn:ngm:class:hardware-acceleration",
         "label": "Hardware Acceleration"
@@ -744,21 +739,25 @@
       {
         "id": "urn:ngm:class:neural-architecture-search",
         "label": "Neural Architecture Search"
-      },
-      {
-        "id": "urn:ngm:class:neural-network-quantisation",
-        "label": "Model Quantisation"
-      },
-      {
-        "id": "urn:ngm:class:onnx",
-        "label": "ONNX"
-      },
-      {
-        "id": "urn:ngm:class:tflite",
-        "label": "TFLite"
       }
     ],
     "supports": [
+      {
+        "id": "urn:ngm:class:autonomous-robot",
+        "label": "Autonomous Robot"
+      },
+      {
+        "id": "urn:ngm:class:healthcare-ai",
+        "label": "Healthcare AI"
+      },
+      {
+        "id": "urn:ngm:class:industrial-automation",
+        "label": "Industrial Automation"
+      },
+      {
+        "id": "urn:ngm:class:internet-of-things",
+        "label": "Internet of Things"
+      },
       {
         "id": "urn:ngm:class:mlops",
         "label": "MLOps"
@@ -772,27 +771,23 @@
         "label": "Spatial Computing"
       },
       {
-        "id": "urn:ngm:class:model-serving",
-        "label": "Model Serving"
-      },
-      {
-        "id": "urn:ngm:class:blockchain-consensus",
-        "label": "Blockchain Consensus"
-      },
-      {
-        "id": "urn:ngm:class:cloud-computing",
-        "label": "Cloud Computing"
-      },
-      {
-        "id": "urn:ngm:class:distributed-ai-training",
-        "label": "Distributed AI Training"
-      },
-      {
-        "id": "urn:ngm:class:distributed-databases",
-        "label": "Distributed Databases"
+        "id": "urn:ngm:class:ai-governance",
+        "label": "AI Governance"
       }
     ],
     "standardizedBy": [
+      {
+        "id": "urn:ngm:class:arm-holdings",
+        "label": "ARM Holdings"
+      },
+      {
+        "id": "urn:ngm:class:etsi",
+        "label": "ETSI"
+      },
+      {
+        "id": "urn:ngm:class:ieee",
+        "label": "IEEE"
+      },
       {
         "id": "urn:ngm:class:iso-iec-22989-2022",
         "label": "ISO/IEC 22989"
@@ -812,21 +807,21 @@
       {
         "id": "urn:ngm:class:mpi-forum",
         "label": "MPI Forum"
-      },
-      {
-        "id": "urn:ngm:class:open-telemetry",
-        "label": "OpenTelemetry"
-      },
-      {
-        "id": "urn:ngm:class:quic",
-        "label": "IETF QUIC"
-      },
-      {
-        "id": "urn:ngm:class:3-gpp",
-        "label": "3GPP"
       }
     ],
     "partOf": [
+      {
+        "id": "urn:ngm:class:mlops",
+        "label": "MLOps"
+      },
+      {
+        "id": "urn:ngm:class:distributed-architecture",
+        "label": "Distributed Architecture"
+      },
+      {
+        "id": "urn:ngm:class:infrastructure",
+        "label": "Infrastructure"
+      },
       {
         "id": "urn:ngm:class:internet-infrastructure",
         "label": "Internet Infrastructure"
@@ -838,36 +833,36 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:ai-infrastructure",
+        "label": "AI Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:autonomous-vehicle",
+        "label": "Autonomous Vehicle"
+      },
+      {
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
+      },
+      {
+        "id": "urn:ngm:class:edge-cloud-collaboration",
+        "label": "Edge-Cloud Collaboration"
+      },
+      {
         "id": "urn:ngm:class:edge-deployment",
         "label": "Edge Deployment"
       },
       {
-        "id": "urn:ngm:class:mlops",
-        "label": "MLOps"
+        "id": "urn:ngm:class:embedded-system",
+        "label": "Embedded System"
       },
       {
-        "id": "urn:ngm:class:model-serving",
-        "label": "Model Serving"
+        "id": "urn:ngm:class:fog-computing",
+        "label": "Fog Computing"
       },
       {
-        "id": "urn:ngm:class:on-device-learning",
-        "label": "On-Device Machine Learning"
-      },
-      {
-        "id": "urn:ngm:class:tiny-ml",
-        "label": "TinyML"
-      },
-      {
-        "id": "urn:ngm:class:latency",
-        "label": "Latency"
-      },
-      {
-        "id": "urn:ngm:class:model-compression",
-        "label": "Model Compression"
-      },
-      {
-        "id": "urn:ngm:class:onnx",
-        "label": "ONNX"
+        "id": "urn:ngm:class:internet-of-things",
+        "label": "Internet of Things"
       }
     ]
   },
@@ -891,10 +886,6 @@
   ],
   "backlinks": [
     {
-      "slug": "ai-inference",
-      "label": "AI Inference"
-    },
-    {
       "slug": "batch-inference",
       "label": "Batch Inference"
     },
@@ -911,8 +902,16 @@
       "label": "Deep Learning Framework"
     },
     {
+      "slug": "inference",
+      "label": "Inference"
+    },
+    {
       "slug": "model-deployment",
       "label": "Model Deployment"
+    },
+    {
+      "slug": "openvino",
+      "label": "OpenVINO"
     },
     {
       "slug": "real-time-translation",
@@ -931,5 +930,92 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1712.05877"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1503.02531"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2106.07597"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://dl.acm.org/doi/full/10.1145/3719664"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://www.raspberrypi.com/products/ai-hat/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://developers.googleblog.com/tensorflow-lite-is-now-litert/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://developers.google.com/edge/litert/overview"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://pytorch.org/blog/executorch-beta/"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://pytorch.org/blog/introducing-executorch-1-0/"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://developer.apple.com/videos/play/wwdc2025/286/"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://machinelearning.apple.com/research/apple-foundation-models-tech-report-2025"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://machinelearning.apple.com/research/apple-foundation-models-2025-updates"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2507.16731"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://mlcommons.org/2025/09/mlperf-tiny-v1-3-tech/"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://mlcommons.org/2025/09/mlperf-tiny-v1-3-results/"
+    },
+    {
+      "id": "17",
+      "rel": "standard",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "18",
+      "rel": "standard",
+      "resource": "https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1910754"
+    }
+  ]
 }

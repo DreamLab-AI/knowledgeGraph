@@ -48,8 +48,8 @@
         "label": "Quorum"
       },
       {
-        "id": "urn:ngm:class:transaction-finality",
-        "label": "Transaction Finality"
+        "id": "urn:ngm:class:finality",
+        "label": "Finality"
       },
       {
         "id": "urn:ngm:class:consensus-mechanism",
@@ -393,8 +393,8 @@
       "label": "Quorum"
     },
     {
-      "slug": "transaction-finality",
-      "label": "Transaction Finality"
+      "slug": "finality",
+      "label": "Finality"
     },
     {
       "slug": "consensus-mechanism",

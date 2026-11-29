@@ -13,11 +13,11 @@ hasPart:
   - urn:ngm:class:simulation
 requires:
   - urn:ngm:class:perception-system
-  - urn:ngm:class:computational-model
+  - urn:ngm:class:computational-modelling
 enables:
   - urn:ngm:class:self-driving-car
 implements:
-  - urn:ngm:class:computational-model
+  - urn:ngm:class:computational-modelling
 bridgesTo:
   - urn:ngm:class:machine-learning
 uses:

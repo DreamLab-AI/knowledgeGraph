@@ -11,7 +11,6 @@ is-a:
   - urn:ngm:class:fallback
 enables:
   - urn:ngm:class:agentic-workflow
-  - urn:ngm:class:agenticworkflow
 relatedTo:
   - urn:ngm:class:rollback
   - urn:ngm:class:guardrail

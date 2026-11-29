@@ -4,18 +4,18 @@
   "slug": "comet-metric",
   "public": true,
   "classIri": "urn:ngm:class:comet-metric",
-  "domain": "ai",
+  "domain": "artificial-intelligence",
   "provenance": {
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "A family of learned, reference-based and reference-free evaluation metrics for machine translation that use pre-trained multilingual language model representations to predict human-quality assessments of translation output. COMET models correlate more strongly with human judgements than n-gram-overlap metrics such as BLEU by capturing semantic and contextual similarity rather than surface string matching.",
+  "definition": "COMET (Crosslingual Optimised Metric for Evaluation of Translation) is a family of learned metrics for machine translation evaluation. Developed by Unbabel and Instituto Superior T\u00e9cnico from 2020, it fine-tunes a multilingual pretrained encoder on human quality judgements so that it predicts the score a human assessor would give a translation, using the source, the machine output and, in most variants, a human reference. Reference-free variants, such as CometKiwi, and error-span variants, such as xCOMET, extend the framework.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:evaluation-metric",
@@ -54,6 +54,10 @@
       {
         "id": "urn:ngm:class:quality-estimation",
         "label": "Quality Estimation"
+      },
+      {
+        "id": "urn:ngm:class:pooling-layer",
+        "label": "Pooling Layer"
       }
     ],
     "requires": [
@@ -86,10 +90,6 @@
       {
         "id": "urn:ngm:class:translation-quality-assurance",
         "label": "Translation Quality Assurance"
-      },
-      {
-        "id": "urn:ngm:class:human-evaluation",
-        "label": "Human Evaluation Correlation"
       },
       {
         "id": "urn:ngm:class:post-editing-workflow",
@@ -260,16 +260,12 @@
         "label": "LLM-as-Judge"
       },
       {
-        "id": "urn:ngm:class:post-editing-workflow",
-        "label": "Post-Editing Workflow"
-      },
-      {
         "id": "urn:ngm:class:translation-quality-assurance",
         "label": "Translation Quality Assurance"
       },
       {
-        "id": "urn:ngm:class:sequence-to-sequence-model",
-        "label": "Sequence-to-Sequence Model"
+        "id": "urn:ngm:class:sequence-to-sequence-learning",
+        "label": "Sequence To Sequence Learning"
       },
       {
         "id": "urn:ngm:class:attention-mechanism",
@@ -447,12 +443,12 @@
         "label": "Logging"
       },
       {
-        "id": "urn:ngm:class:logging",
-        "label": "Logging"
-      },
-      {
         "id": "urn:ngm:class:observability",
         "label": "Observability"
+      },
+      {
+        "id": "urn:ngm:class:large-language-model",
+        "label": "Large Language Model"
       }
     ],
     "implements": [
@@ -465,28 +461,28 @@
         "label": "Scientific Reproducibility"
       },
       {
+        "id": "urn:ngm:class:adversarial-testing",
+        "label": "Adversarial Evaluation"
+      },
+      {
+        "id": "urn:ngm:class:bradley-terry-model",
+        "label": "Bradley-Terry Model"
+      },
+      {
+        "id": "urn:ngm:class:dynamic-evaluation",
+        "label": "Dynamic Evaluation"
+      },
+      {
+        "id": "urn:ngm:class:elo-rating",
+        "label": "ELO Rating"
+      },
+      {
+        "id": "urn:ngm:class:uncertainty-quantification",
+        "label": "Uncertainty Quantification"
+      },
+      {
         "id": "urn:ngm:class:active-learning",
         "label": "Active Learning"
-      },
-      {
-        "id": "urn:ngm:class:attention-mechanism",
-        "label": "Attention Mechanism"
-      },
-      {
-        "id": "urn:ngm:class:backpropagation",
-        "label": "Backpropagation"
-      },
-      {
-        "id": "urn:ngm:class:bayesian-inference",
-        "label": "Bayesian Inference"
-      },
-      {
-        "id": "urn:ngm:class:continual-learning",
-        "label": "Continual Learning"
-      },
-      {
-        "id": "urn:ngm:class:data-driven-learning",
-        "label": "Data-Driven Learning"
       }
     ],
     "contrastsWith": [
@@ -519,8 +515,8 @@
         "label": "Qualitative Assessment"
       },
       {
-        "id": "urn:ngm:class:model-training",
-        "label": "Model Training"
+        "id": "urn:ngm:class:benchmark-contamination",
+        "label": "Benchmark Contamination"
       }
     ],
     "bridgesTo": [
@@ -537,8 +533,8 @@
         "label": "Data Governance"
       },
       {
-        "id": "urn:ngm:class:knowledge-graphs",
-        "label": "Knowledge Graphs"
+        "id": "urn:ngm:class:knowledge-graph",
+        "label": "Knowledge Graph"
       },
       {
         "id": "urn:ngm:class:multimodal-ai-architecture-ai",
@@ -587,8 +583,8 @@
         "label": "Transformer Architecture"
       },
       {
-        "id": "urn:ngm:class:word-embeddings",
-        "label": "Word Embeddings"
+        "id": "urn:ngm:class:word-embedding",
+        "label": "Word Embedding"
       }
     ],
     "supports": [
@@ -632,7 +628,7 @@
       },
       {
         "id": "urn:ngm:class:iso-iec-22989-2022",
-        "label": "ISO IEC 22989 2022"
+        "label": "ISO-IEC 22989 2022"
       },
       {
         "id": "urn:ngm:class:mlcommons",
@@ -643,8 +639,8 @@
         "label": "NIST AI Risk Management Framework"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053-2022",
-        "label": "ISO-IEC 23053 2022"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
         "id": "urn:ngm:class:alan-turing-institute",
@@ -675,12 +671,8 @@
         "label": "Data Drift"
       },
       {
-        "id": "urn:ngm:class:distributional-shift",
+        "id": "urn:ngm:class:distribution-shift",
         "label": "Distributional Shift"
-      },
-      {
-        "id": "urn:ngm:class:goodhart-s-law",
-        "label": "Goodhart's Law"
       },
       {
         "id": "urn:ngm:class:goodharts-law",
@@ -689,14 +681,26 @@
       {
         "id": "urn:ngm:class:model-evaluation-results",
         "label": "Model Evaluation Results"
+      },
+      {
+        "id": "urn:ngm:class:model-performance",
+        "label": "Model Performance"
       }
     ]
   },
   "wikilinks": [],
   "backlinks": [
     {
+      "slug": "bertscore",
+      "label": "BERTScore"
+    },
+    {
       "slug": "quality-estimation",
       "label": "Quality Estimation"
+    },
+    {
+      "slug": "rouge",
+      "label": "ROUGE"
     },
     {
       "slug": "real-time-translation",
@@ -711,5 +715,102 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/2020.emnlp-main.213/"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/2022.wmt-1.2/"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1911.02116"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2104.14478"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2010.15535"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/2022.wmt-1.52/"
+    },
+    {
+      "id": "7",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2209.06243"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2309.11374"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2310.10482"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2004.04696"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2205.00978"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://pypi.org/project/unbabel-comet/"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/2024.wmt-1.2/"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "http://www2.statmt.org/wmt25/pdf/2025.wmt-1.70.pdf"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/2025.wmt-1.22.pdf"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "http://www2.statmt.org/wmt26/pdf/2026.wmt-1.69.pdf"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://aclanthology.org/2026.wmt-main.37.pdf"
+    },
+    {
+      "id": "18",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2408.15366"
+    },
+    {
+      "id": "19",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/2210.15615"
+    }
+  ]
 }

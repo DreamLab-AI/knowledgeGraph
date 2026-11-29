@@ -4,7 +4,7 @@ type: Class
 title: Video Generation
 resource: urn:ngm:class:video-generation
 domain: artificial-intelligence
-description: Video generation is the AI-driven synthesis of temporally coherent video sequences from text prompts, reference images, or other conditioning signals using generative models such as latent diffusion, autoregressive transformers, or flow-matching networks. Unlike image generation, video synthesis must maintain temporal consistency across frames, model object trajectories and camera motion, and prod
+description: Video generation is the machine synthesis of moving images from text, still images, existing clips or other conditioning signals. Modern systems are trained generative models, most often diffusion or flow-matching transformers working in a compressed spatiotemporal latent space, and they must keep objects, lighting and camera motion consistent from frame to frame. Since 2025 the leading systems al
 maturity: emerging
 quality: 0.72
 is-a:
@@ -41,7 +41,6 @@ uses:
   - urn:ngm:class:optical-flow
   - urn:ngm:class:variational-autoencoder
   - urn:ngm:class:variational-autoencoder
-  - urn:ngm:class:convolution
 partOf:
   - urn:ngm:class:generative-ai
   - urn:ngm:class:multimodal-ai-architecture-ai
@@ -49,9 +48,9 @@ relatedTo:
   - urn:ngm:class:video-understanding
   - urn:ngm:class:neural-rendering
   - urn:ngm:class:world-model
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 
 # Video Generation
 
-Video generation is the AI-driven synthesis of temporally coherent video sequences from text prompts, reference images, or other conditioning signals using generative models such as latent diffusion, autoregressive transformers, or flow-matching networks. Unlike image generation, video synthesis must maintain temporal consistency across frames, model object trajectories and camera motion, and produce physically plausible dynamics across variable-length sequences. Contemporary approaches encode video into a compressed spatiotemporal latent space via a 3D variational autoencoder, apply a diffusion or flow-matching process in that space conditioned on text or visual embeddings, then decode to pixel space. Scaling laws, large curated training datasets, and architectural advances such as full spatiotemporal attention have driven rapid capability growth, enabling cinematic-quality outputs at multiple seconds of duration.
+Video generation is the machine synthesis of moving images from text, still images, existing clips or other conditioning signals. Modern systems are trained generative models, most often diffusion or flow-matching transformers working in a compressed spatiotemporal latent space, and they must keep objects, lighting and camera motion consistent from frame to frame. Since 2025 the leading systems also produce synchronised speech, sound effects and music in the same pass as the pictures.

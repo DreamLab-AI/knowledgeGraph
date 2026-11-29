@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "Pseudonymity is the property of operating under a persistent, stable identifier that is not directly linked to a participant's real-world legal identity, enabling consistent reputation and accountability without exposing personal information. Unlike full anonymity \u2014 where individual actions cannot be attributed to any consistent actor \u2014 pseudonymity preserves linkability across interactions under the chosen identifier while severing the mapping to biological or legal selfhood. The pseudonymous identifier may be a username, cryptographic public key, or blockchain address; its strength depends on the isolation of contextual signals that could enable de-anonymisation. Pseudonymity is foundational to privacy-preserving communication, decentralised identity systems, and selective-disclosure credential architectures.",
+  "definition": "Pseudonymity is the use of a pseudonym, an identifier other than a person's real name, as the identifier under which that person acts. Unlike full anonymity, a pseudonym stays stable, so its actions can be linked to one another and can build reputation, while the link to the holder's legal identity is withheld. It underpins online handles, cryptographic keys, blockchain addresses and decentralised identity, and it is only as strong as the separation between contexts.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:privacy",
@@ -64,10 +64,6 @@
       {
         "id": "urn:ngm:class:verifiable-credentials",
         "label": "Verifiable Credential"
-      },
-      {
-        "id": "urn:ngm:class:verifiable-credentials",
-        "label": "Verifiable Credential"
       }
     ],
     "contrastsWith": [
@@ -96,10 +92,6 @@
       {
         "id": "urn:ngm:class:tor",
         "label": "Tor Network"
-      },
-      {
-        "id": "urn:ngm:class:tor",
-        "label": "Tor Network"
       }
     ],
     "uses": [
@@ -123,7 +115,7 @@
     "supports": [],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:w3-c-did-core",
+        "id": "urn:ngm:class:w3-c-did",
         "label": "W3C DID Core"
       },
       {
@@ -206,8 +198,8 @@
         "label": "GDPR Compliance"
       },
       {
-        "id": "urn:ngm:class:intellectual-property-rights-framework",
-        "label": "Intellectual Property Rights Framework"
+        "id": "urn:ngm:class:intellectual-property-rights",
+        "label": "Intellectual Property Rights"
       },
       {
         "id": "urn:ngm:class:legal-framework",
@@ -310,8 +302,8 @@
         "label": "GDPR"
       },
       {
-        "id": "urn:ngm:class:iso-iec-27701",
-        "label": "ISO-IEC 27701"
+        "id": "urn:ngm:class:iso-27701",
+        "label": "ISO 27701"
       },
       {
         "id": "urn:ngm:class:privacy-by-design",
@@ -366,6 +358,12 @@
         "label": "Telecollaboration"
       }
     ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
+        "label": "Machine Learning Infrastructure"
+      }
+    ],
     "supports": [
       {
         "id": "urn:ngm:class:fault-tolerance",
@@ -390,8 +388,8 @@
         "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:open-standards",
-        "label": "Open Standards"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -424,8 +422,8 @@
         "label": "Edge Computing"
       },
       {
-        "id": "urn:ngm:class:microservices",
-        "label": "Microservices"
+        "id": "urn:ngm:class:infra-computing-and-cloud",
+        "label": "Computing and Cloud"
       }
     ]
   },
@@ -473,5 +471,92 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "http://dud.inf.tu-dresden.de/literatur/Anon_Terminology_v0.34.doc"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://datatracker.ietf.org/doc/html/draft-iab-privacy-terminology"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://bitcoin.org/bitcoin.pdf"
+    },
+    {
+      "id": "4",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/did-1.1/"
+    },
+    {
+      "id": "5",
+      "rel": "standard",
+      "resource": "https://www.w3.org/TR/vc-data-model-2.0/"
+    },
+    {
+      "id": "6",
+      "rel": "reference",
+      "resource": "https://securedrop.org/"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    },
+    {
+      "id": "8",
+      "rel": "reference",
+      "resource": "https://www.edpb.europa.eu/documents/guideline/guidelines-012025-on-pseudonymisation_en"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.edpb.europa.eu/system/files/2025-02/edpb_summary_202501_pseudonymisation_en.pdf"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://curia.europa.eu/site/upload/docs/application/pdf/2025-09/cp250107en.pdf"
+    },
+    {
+      "id": "11",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/eudi-regulation"
+    },
+    {
+      "id": "12",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/legal-content/EN/LSU/?uri=CELEX:32024R1183"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://www.w3.org/news/2026/w3c-invites-implementations-of-decentralized-identifiers-dids-v1-1/"
+    },
+    {
+      "id": "14",
+      "rel": "standard",
+      "resource": "https://www.rfc-editor.org/rfc/rfc7800"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/cs/0610105"
+    },
+    {
+      "id": "16",
+      "rel": "reference",
+      "resource": "https://arxiv.org/abs/1107.4524"
+    },
+    {
+      "id": "17",
+      "rel": "reference",
+      "resource": "https://www.microsoft.com/en-us/research/publication/the-sybil-attack/"
+    }
+  ]
 }

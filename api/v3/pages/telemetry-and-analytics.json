@@ -42,10 +42,6 @@
       {
         "id": "urn:ngm:class:performance-metrics",
         "label": "Performance Metrics"
-      },
-      {
-        "id": "urn:ngm:class:data-collection",
-        "label": "Data Collection Pipeline"
       }
     ],
     "requires": [
@@ -78,10 +74,6 @@
       {
         "id": "urn:ngm:class:quality-assurance",
         "label": "Quality Assurance"
-      },
-      {
-        "id": "urn:ngm:class:behavior-analysis",
-        "label": "User Behavior Analysis"
       }
     ],
     "dependsOn": [
@@ -225,8 +217,8 @@
         "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:adaptive-user-interface",
-        "label": "Adaptive User Interface"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
         "id": "urn:ngm:class:human-ai-collaboration",

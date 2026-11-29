@@ -4,7 +4,7 @@ type: Class
 title: Multi Task Learning
 resource: urn:ngm:class:multi-task-learning
 domain: artificial-intelligence
-description: Multi Task Learning is a machine learning paradigm where a single model is trained simultaneously on multiple related tasks, sharing intermediate representations to improve generalisation, sample efficiency, and regularisation relative to independently trained single-task models.
+description: "Multi Task Learning is a machine learning paradigm in which one model is trained on several related tasks at once, so that the tasks share parameters or intermediate representations. The shared structure acts as an inductive bias and a regulariser: signal from each task helps the others learn features that generalise, usually improving sample efficiency and reducing overfitting compared with train"
 maturity: emerging
 quality: 0
 is-a:
@@ -18,9 +18,9 @@ uses:
 relatedTo:
   - urn:ngm:class:transfer-learning
   - urn:ngm:class:supervised-learning
-generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
+generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:09:53Z"}
 ---
 
 # Multi Task Learning
 
-Multi Task Learning is a machine learning paradigm where a single model is trained simultaneously on multiple related tasks, sharing intermediate representations to improve generalisation, sample efficiency, and regularisation relative to independently trained single-task models.
+Multi Task Learning is a machine learning paradigm in which one model is trained on several related tasks at once, so that the tasks share parameters or intermediate representations. The shared structure acts as an inductive bias and a regulariser: signal from each task helps the others learn features that generalise, usually improving sample efficiency and reducing overfitting compared with training a separate model for each task.

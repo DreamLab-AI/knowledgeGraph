@@ -9,13 +9,13 @@
     "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
     "label": "jjohare",
     "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
-    "via": "agent:enrichment-swarm/6"
+    "via": "agent:fill-mesh/1.0"
   },
   "certification": {
     "state": "pending",
     "keys": []
   },
-  "definition": "AI regulation encompasses binding laws, technical standards, and administrative rules imposed by national or supranational bodies to govern the entire lifecycle of artificial intelligence systems \u2014 from design and training through deployment and monitoring. Regulatory instruments range from risk-based frameworks such as the EU AI Act, which imposes tiered obligations proportional to application risk, to sector-specific rules in finance, healthcare, and critical infrastructure. Regulation aims to protect fundamental rights, ensure accountability, and promote systemic safety while preserving innovation capacity. Implementation translates abstract policy obligations into concrete engineering requirements including conformity assessments, audit trails, data governance documentation, and post-market surveillance.",
+  "definition": "AI regulation is the body of binding laws, technical standards and supervisory rules through which public authorities govern how artificial intelligence systems are designed, trained, placed on the market and monitored. It ranges from comprehensive, risk-tiered statutes such as the EU AI Act, through sector-specific supervision and executive or administrative measures, to international treaties and soft-law principles. Its aim is to protect rights and safety while preserving room for innovation.",
   "subClassOf": [
     {
       "id": "urn:ngm:class:ai-governance-and-ethics",
@@ -51,16 +51,12 @@
         "label": "Algorithmic Accountability"
       },
       {
-        "id": "urn:ngm:class:ai-transparency-framework",
+        "id": "urn:ngm:class:transparency",
         "label": "AI Transparency"
       },
       {
         "id": "urn:ngm:class:public-trust-in-ai",
         "label": "Public Trust in AI"
-      },
-      {
-        "id": "urn:ngm:class:ai-transparency-framework",
-        "label": "AI Transparency"
       }
     ],
     "dependsOn": [],
@@ -106,10 +102,6 @@
       {
         "id": "urn:ngm:class:impact-assessment",
         "label": "Impact Assessment"
-      },
-      {
-        "id": "urn:ngm:class:regulatory-sandbox",
-        "label": "Regulatory Sandboxes"
       },
       {
         "id": "urn:ngm:class:audit-and-certification",
@@ -191,10 +183,6 @@
         "label": "AI Ethics"
       },
       {
-        "id": "urn:ngm:class:ai-fairness",
-        "label": "AI Fairness"
-      },
-      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
       },
@@ -213,6 +201,10 @@
       {
         "id": "urn:ngm:class:algorithmic-bias",
         "label": "Algorithmic Bias"
+      },
+      {
+        "id": "urn:ngm:class:fairness",
+        "label": "Fairness"
       }
     ],
     "requires": [
@@ -279,8 +271,8 @@
         "label": "AI Governance Framework"
       },
       {
-        "id": "urn:ngm:class:ai-transparency-framework",
-        "label": "Ai Transparency Framework"
+        "id": "urn:ngm:class:transparency",
+        "label": "Transparency"
       },
       {
         "id": "urn:ngm:class:ai-governance",
@@ -303,8 +295,8 @@
       "label": "AI Adoption"
     },
     {
-      "slug": "ai-ecosystem",
-      "label": "AI Ecosystem"
+      "slug": "ai-alignment",
+      "label": "AI Alignment"
     },
     {
       "slug": "ai-ecosystem",
@@ -355,10 +347,6 @@
       "label": "Ai Governance Principle"
     },
     {
-      "slug": "alignment",
-      "label": "Alignment"
-    },
-    {
       "slug": "anthropic",
       "label": "anthropic"
     },
@@ -387,6 +375,18 @@
       "label": "Jailbreaking"
     },
     {
+      "slug": "liability",
+      "label": "Liability"
+    },
+    {
+      "slug": "online-safety",
+      "label": "Online Safety"
+    },
+    {
+      "slug": "technology-policy",
+      "label": "Technology Policy"
+    },
+    {
       "slug": "transparency-obligation",
       "label": "Transparency Obligation"
     }
@@ -395,5 +395,87 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://oecd.ai/en/ai-principles"
+    },
+    {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "3",
+      "rel": "reference",
+      "resource": "https://www.whitehouse.gov/presidential-actions/2025/01/removing-barriers-to-american-leadership-in-artificial-intelligence/"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://www.coe.int/en/web/artificial-intelligence/the-framework-convention-on-artificial-intelligence"
+    },
+    {
+      "id": "5",
+      "rel": "reference",
+      "resource": "https://artificialintelligenceact.eu/implementation-timeline/"
+    },
+    {
+      "id": "6",
+      "rel": "standard",
+      "resource": "https://artificialintelligenceact.eu/article/51/"
+    },
+    {
+      "id": "7",
+      "rel": "standard",
+      "resource": "https://artificialintelligenceact.eu/article/101/"
+    },
+    {
+      "id": "8",
+      "rel": "standard",
+      "resource": "https://eur-lex.europa.eu/eli/reg/2026/1744"
+    },
+    {
+      "id": "9",
+      "rel": "reference",
+      "resource": "https://www.europarl.europa.eu/legislative-train/spotlight-Simplification%202024-2029/file-digital-omnibus-on-ai"
+    },
+    {
+      "id": "10",
+      "rel": "reference",
+      "resource": "https://www.federalregister.gov/documents/full_text/html/2025/12/16/2025-23092.html"
+    },
+    {
+      "id": "11",
+      "rel": "standard",
+      "resource": "https://www.nist.gov/itl/ai-risk-management-framework"
+    },
+    {
+      "id": "12",
+      "rel": "reference",
+      "resource": "https://www.skadden.com/insights/publications/2026/06/colorado-repeals-and-replaces-its-ai-act"
+    },
+    {
+      "id": "13",
+      "rel": "reference",
+      "resource": "https://datacompliancechina.com/laws/ai-content-labeling-measures.md"
+    },
+    {
+      "id": "14",
+      "rel": "reference",
+      "resource": "https://www.itu.int/epublications/zh/publication/the-annual-ai-governance-report-2025-steering-the-future-of-ai/en"
+    },
+    {
+      "id": "15",
+      "rel": "reference",
+      "resource": "https://internationalaisafetyreport.org/publication/international-ai-safety-report-2026"
+    },
+    {
+      "id": "16",
+      "rel": "standard",
+      "resource": "https://www.iso.org/standard/81230.html"
+    }
+  ]
 }

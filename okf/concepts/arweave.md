@@ -22,13 +22,12 @@ enables:
   - urn:ngm:class:digital-archive
   - urn:ngm:class:censorship-resistance
   - urn:ngm:class:decentralised-application
-  - urn:ngm:class:non-fungible-token
+  - urn:ngm:class:nft
   - urn:ngm:class:smart-contract
 contrastsWith:
   - urn:ngm:class:ipfs
   - urn:ngm:class:filecoin
   - urn:ngm:class:bittorrent
-  - urn:ngm:class:object-storage
   - urn:ngm:class:object-storage
 bridgesTo:
   - urn:ngm:class:knowledge-graph
@@ -36,7 +35,7 @@ bridgesTo:
   - urn:ngm:class:data-provenance
 uses:
   - urn:ngm:class:proof-of-work
-  - urn:ngm:class:token-economics
+  - urn:ngm:class:tokenomics
   - urn:ngm:class:cryptographic-hash-function
   - urn:ngm:class:content-addressing
   - urn:ngm:class:merkle-dag
